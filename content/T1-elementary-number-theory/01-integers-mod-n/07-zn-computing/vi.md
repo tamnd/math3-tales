@@ -1,212 +1,157 @@
 ---
 title: Nhân đôi thay vì đi bộ
+form: 2
+quote: "Cháu đang đếm đến bốn trăm mười hai. Thế rồi có người hỏi trà của cháu có cho đường không."
+by: "Oliver, bên một tách trà đã nguội"
 ---
 
-::: sofar
-**Chuyện đã qua.** Ngày trọng đại là ngày 83, và sáng mai, ăn xong, mười một người đưa tin sẽ mang nó đến các ngọn đồi. Họ đã có sáp đỏ và con dấu sắt. Nhưng con dấu có một dòng trống để ghi số của năm, và thiếu số ấy thì chẳng quả đồi nào tin một lá thư. Năm số không mang số 1. Mỗi năm mới lấy số của năm cũ, nhân ba, rồi vứt các bộ chín mươi bảy đi. Năm nay là năm một nghìn.
+Chiếc bàn trên gác có chín mươi bảy ghế và một lọ muối, và cả hai con số đều là tại ông nội của bà Domgrun. Ông không muốn ai cãi nhau vì lọ muối. Thế là ông đặt ra một quy tắc. *Sau mỗi lần đại tiệc thì đếm lại từ đầu. Tối 0, lọ muối đứng trước ghế 1. Tối sau, ai đang giữ lọ muối thì chuyển cho ghế có số gấp ba số ghế mình, đếm vòng quanh bàn.*
+
+Lọ muối đi từ $1$ đến $3$, $9$, $27$ rồi $81$. Ba lần $81$ là $243$, tức là hai vòng và thêm $49$, nên tối $5$ lọ muối ở ghế $49$. Sau $k$ tối, lọ muối đứng ở $3^k$ modulo $97$, trong đó $3^k$ là tích của $k$ số ba.
+
+![Hình 1. Chiếc bàn chín mươi bảy ghế và năm lần chuyển đầu tiên của lọ muối.](figs/01-vi.svg)
+
+Đại tiệc vừa rồi là tối hôm qua, nên tối nay là tối $0$. Lần tới sẽ là tối $1000$. Bà Domgrun muốn hôm ấy súp được bưng trước tiên đến người đang có muối. Thiếp ghi tên khách phải viết trong hôm nay, nên trước giờ uống trà bà cần biết số ghế của người ấy. Oliver gọt bút chì rồi bắt đầu nhân ba. Có con đường nào đến tối $1000$ mà không phải đi qua tất cả các tối trước đó không?
+
+## Tối ở chính giữa
+
+Giả sử có người biết lọ muối ở ghế nào vào tối $500$, gọi ghế đó là $a$. Thêm năm trăm tối nữa là nhân thêm một lần $3^{500}$. Vậy ghế của tối $1000$ là $a\cdot a$. Alice ghi điều ấy ra giấy, và quãng đường chỉ còn một nửa. Tối $500$ thì tính từ tối $250$, còn tối $250$ tính từ tối $125$.
+
+Số $125$ là số lẻ. Nhưng tối $124$ tính được từ tối $62$, sau đó chỉ còn một lần chuyển nữa: bình phương lên rồi nhân ba. Cứ thế Alice lần xuống đến tối $1$, khi lọ muối ở ghế $3$, rồi mang các con số đi ngược lên.
+
+Hãy làm thật chậm một bước. Tối $3$, lọ muối ở ghế $27$. Tối $6$ xa gấp đôi, nên ghế của tối ấy là $27\cdot27=729$. Đó là bảy vòng và thêm $50$, vì $7\cdot97=679$. Đến tối $7$ thì chuyển thêm một lần: $3\cdot50=150$, tức là ghế $53$. Các bước khác đều làm như vậy.
+
+| Tối | 1 | 3 | 7 | 15 | 31 | 62 | 125 | 250 | 500 | 1000 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Bước | | $a^2\cdot3$ | $a^2\cdot3$ | $a^2\cdot3$ | $a^2\cdot3$ | $a^2$ | $a^2\cdot3$ | $a^2$ | $a^2$ | $a^2$ |
+| Ghế $a$ | 3 | 27 | 53 | 85 | 44 | 93 | 48 | 73 | 91 | 36 |
+
+![Hình 2. Mười bốn phép nhân để đến tối 1000. Mỗi mũi tên là một lần bình phương, mỗi chấm tròn màu lam là thêm một lần chuyển, tức là nhân ba.](figs/02-vi.svg)
+
+Có chín lần bình phương và năm lần nhân với $3$, tổng cộng mười bốn phép nhân thay cho $999$. Cách này gọi là **bình phương liên tiếp**. Nhân đôi số tối tức là bình phương số ghế. Oliver ngó qua vai cô rồi đem số ghế ra gấp đôi luôn, và từ $91$ cậu được $85$. Nhưng năm trăm tối nữa đâu có đưa lọ muối đi thêm $91$ ghế. Năm trăm tối ấy nhân số ghế lên.
+
+Các con số vẫn nhỏ, vì nhân xong lần nào ta cũng quay về bàn lần ấy. Số ghế lớn nhất là $96$, nên bình phương không vượt quá $9216$. Nếu không làm vậy thì phải viết hẳn $3^{1000}$ ra, một số có $478$ chữ số, rồi mới chia.
+
+::: {.verse}
+**Một nửa**
+
+| Một người ghi hết từng đêm,
+| Ghế này ghế nọ, lại thêm một dòng.
+| Người kia chia nửa là xong,
+| Nửa rồi lại nửa, mấy vòng tới nơi.
+| Bốn trăm mười mấy bước rồi,
+| Ấm trà đã nguội, cậu ngồi đếm đêm.
+| Đường xa cũng chẳng dài thêm,
+| Chia đôi vài lượt, tới đêm một nghìn.
 :::
 
-"Thế còn năm ngoái ạ?" Alice hỏi. "Có số của năm ngoái thì cháu chỉ cần một bước."
+## Bà Domgrun và những quả cân
 
-"Đêm giao thừa nào cha ta cũng làm một bước," ông Karrdom nói. "Rồi ông viết số ấy vào một mẩu giấy. Khi ông mất, ta được mẩu giấy, và ta đã cất nó vào một chỗ thật chắc."
+Mới tính một cách thì bà Domgrun chưa tin. Bà có một chiếc cân đĩa với các quả cân $1,2,4,8$ và cứ thế, quả sau nặng gấp đôi quả trước, mỗi loại đúng một quả. Bà đặt $1000$ lên cân: $512+256+128+64+32+8$. Rồi bà bình phương chín lần và được số ghế của các tối ấy.
 
-"Chỗ nào ạ?"
+| Tối | 1 | 2 | 4 | 8 | 16 | 32 | 64 | 128 | 256 | 512 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Ghế | 3 | 9 | 81 | 62 | 61 | 35 | 61 | 35 | 61 | 35 |
 
-Ông Karrdom đặt ngón tay cái lên thắt lưng. Chỗ ấy chắc lắm.
+![Hình 3. Những quả cân hợp thành 1000 và số ghế ứng với từng quả. Tích của sáu số ghế ấy cho ghế của tối 1000.](figs/03-vi.svg)
 
-Vậy là phải bắt đầu từ đầu. Đã chín rưỡi tối, bát đĩa rửa xong, và Oliver đứng dưới chân cầu thang, tay cầm viên phấn. Cầu thang trong tháp có bốn mươi bậc, lên đến tận chỗ quả chuông. Bà Domgrun cho cậu dùng phấn, vì cậu đã hứa sẽ rửa luôn cả cầu thang.
+Tích của sáu số là $62\cdot35\cdot61\cdot35\cdot61\cdot35$. Mà $61\cdot35=2135=22\cdot97+1$ thì ở ghế $1$. Vì thế hai cặp biến mất, chỉ còn $62\cdot35=2170=22\cdot97+36$. Lại là ghế $36$. Cách này cũng mất chín lần bình phương và năm phép nhân.
 
-"Mỗi bậc một năm," cậu nói. "Vừa đi vừa tính thì anh tính giỏi hơn."
+Đường đi như thế dài đến đâu? Mỗi lần số tối gấp đôi, ta chỉ phải làm thêm một hoặc hai phép nhân.
 
-Cậu viết số 1 xuống sàn, đó là năm số không. Cậu bước lên một bậc và viết 3. 9. 27. 81. Đến bậc thứ năm cậu đứng lại một chút. Ba lần 81 là 243, trong đó có hai lần chín mươi bảy. 49. Rồi 50, rồi 53.
+| Tối | Đi bộ | Nhân đôi |
+|---:|---:|---:|
+| 100 | 99 | 8 |
+| 1000 | 999 | 14 |
+| 1 000 000 | 999 999 | 25 |
+| 1 000 000 000 | 999 999 999 | 41 |
 
-"Nó có nhích lên mấy đâu," Alice nói.
+Có một lối tắt nữa nghe rất hợp lý, nhưng lại là cái bẫy. Trọn vòng thì bỏ đi được, vậy sao không thu nhỏ số $1000$ trước đã? Oliver bỏ đi mười vòng $97$, còn lại tối $30$, và cậu tìm ra ghế $47$. Thế nhưng chỉ ghế mới lặp theo vòng $97$. Theo định lý Fermat nhỏ thì $3^{96}$ bằng $1$, nên sau $96$ tối lọ muối đã về chỗ cũ. Vậy tối thì lặp theo vòng $96$, và số tối phải bỏ theo từng vòng $96$. Còn lại tối $40$, và tối ấy lọ muối ở ghế $36$.
 
-"Nó đang khởi động," Oliver nói, và viết 62.
+## Ổ khóa và phép thử
 
-![Hình 1. Chín rưỡi tối. Mỗi bậc là một năm, và trên mỗi bậc có số của năm ấy.](figs/1-stairs.svg)
+Ổ khóa mang tên RSA, dùng để khóa thư trên mạng, cần đến những lũy thừa như thế, với số mũ có khi dài $600$ chữ số. Bà Domgrun sẽ cần bao nhiêu quả cân cho số mũ ấy? Nhân đôi mười lần thì được $1024$, nên cứ mười quả cân lo được chừng ba chữ số, và khoảng $2000$ quả thì đủ. Vậy cần nhiều nhất $4000$ phép nhân. Bạn chưa kịp tìm ra cặp kính thì máy tính đã làm xong.
 
-## Một nửa công việc
+Cách này còn cho một phép thử số nguyên tố nhanh hơn phép thử của Wilson. Nếu $n$ là số nguyên tố lẻ thì $2^{n-1}$ chia cho $n$ dư $1$. Với $91$, Alice tìm được $2^{90}\equiv64$ sau chín phép nhân. Vậy $91$ không phải số nguyên tố, và cô biết điều đó dù chưa thấy một ước nào. Chiều ngược lại thì phải cẩn thận: $2^{340}$ chia cho $341$ đúng là dư $1$, mà $341=11\cdot31$. Trượt phép thử thì chắc chắn không phải số nguyên tố. Qua được thì mới chỉ có thể là số nguyên tố.
 
-Alice ngồi xuống bậc dưới cùng với cái đồng hồ của giáo sư. Mỗi năm cậu mất chừng hai mươi giây. Một nghìn lần hai mươi giây là năm tiếng rưỡi, có dư một chút, mà đấy là chưa kể lúc đi xuống. Lên đến đỉnh, cậu sẽ phải quay lại, đi xuống, rồi bắt đầu lại từ bậc thứ nhất, viết bên cạnh những số cũ. Cậu sẽ phải làm thế hai mươi tư lần.
+## Đường về
 
-Cô nhìn lên. Cậu đang ngân nga hát.
+"Tối đại tiệc, tôi muốn lọ muối đứng trước ghế của tôi," bà Domgrun nói, "mà tôi ngồi ghế $1$." Muốn vậy, lọ muối phải xuất phát từ một ghế $x$ khác, với $36x\equiv1\pmod{97}$. Đó là nghịch đảo của $36$. Lúc này vẫn còn kịp, vì lọ muối chưa bắt đầu đi. Dò từng ghế thì có thể mất tới chín mươi sáu phép nhân. Alice lấy thuật toán Euclid trong truyện về sợi dây ra dùng, và dưới mỗi số dư cô ghi xem đó là mấy lần $36$, không kể các vòng trọn.
 
-"Mình chia đôi đi," cô gọi. "Anh làm năm trăm năm đầu, em làm phần còn lại!"
+| Số dư | 97 | 36 | 25 | 11 | 3 | 2 | 1 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Mấy lần $36$ | 0 | 1 | $-2$ | 3 | $-8$ | 27 | $-35$ |
 
-"Không được đâu," có tiếng từ trên vọng xuống. "Em có biết ở năm năm trăm là số gì đâu. Em phải chờ anh."
+Số $25$ là $97-2\cdot36$, tức là $-2$ lần $36$. Số $11$ là $36-25$, tức là $1-(-2)=3$ lần. Hàng trên làm gì thì hàng dưới làm y như thế. Cách này gọi là **thuật toán Euclid mở rộng**. Cuối cùng $1$ là $-35$ lần $36$, và $-35$ là ghế $62$.
 
-Đúng là thế. Cô tì cằm lên đầu gối. Euclid đi xuống cầu thang, giẫm lên số 27, và mang theo một ít số ấy.
+![Hình 4. Hai hàng cùng đi với nhau. Mỗi số bằng số đứng trước hai chỗ, trừ đi số đứng ngay trước nhân với số ghi bên dưới.](figs/04-vi.svg)
 
-Giả sử nửa ấy là của cô thì cô sẽ làm gì? Cô sẽ nhận từ Oliver một số nào đó, số gì cũng được. Cô sẽ nhân nó với ba, rồi lại nhân ba, cả thảy năm trăm lần. Sau đó vứt các bộ chín mươi bảy đi, mà vứt lúc nào chẳng được, từ hôm thứ Hai đã thế rồi. Vậy nửa của cô chỉ là một con số to, năm trăm số ba nhân lại với nhau. Cô có thể làm sẵn nó. Oliver đến nơi thì cô chỉ còn phải nhân một lần.
+Cách này cũng nhanh, vì mỗi số dư chưa bằng một nửa số đứng trước hai chỗ. Lấy $36$ đứng sau $97$: số này chưa bằng một nửa, và số tiếp theo là $25$ còn nhỏ hơn nữa. Lấy $25$ đứng sau $36$: số này quá một nửa, nên chỉ trừ được một lần, và phần còn lại chưa bằng một nửa. Bà Domgrun mang lọ muối đến ghế $62$ và không nói với ai.
 
-Làm sẵn thế nào? Thì bắt đầu với số 1, rồi nhân ba, năm trăm lần.
+## Con đường đã đi
 
-"Nhưng *anh ấy* đang làm đúng thế còn gì," Alice nói.
+![Hình 5. Từ một lọ muối đến con đường mười bốn phép nhân.](figs/05-vi.svg)
 
-Cô đứng bật dậy. "Anh Oliver! Giống nhau! Nửa của anh với nửa của em là *cùng một nửa!* Anh chỉ cần đi đến năm trăm thôi, rồi lấy số ấy nhân với chính nó!"
+Lúc uống trà, Oliver đang ở tối $412$, ghế $16$. Cậu cầm tách bằng một tay, tay kia vẫn viết. Mười hai giờ đêm kém mười lăm, cậu đến tối $1000$, ghế $36$. Thế là cả ba người có cùng một con số, còn cậu thì có thêm một bản danh sách dài bốn mươi tờ.
 
-"Hai mươi ba," tiếng Oliver đáp. "Đừng nói chuyện với anh, anh đang ở hai mươi ba!"
+::: {.verse}
+**Lọ muối**
 
-Cô lại ngồi xuống. Cô vừa để dành được nửa đêm, mà chẳng ai cần đến. Rồi cô nghĩ ra rằng năm trăm cũng có một nửa.
-
-*1000, 500, 250, 125,* cô viết vào mặt sau một lá thư. Đến đấy thì tắc, vì 125 không có một nửa. Cô bực mình nhìn nó. Vậy mà trên kia Oliver cứ đi từ năm này sang năm sau chẳng khó khăn gì, chỉ bằng cách bước một bậc.
-
-Bạn sẽ đi tiếp thế nào? Bạn được nhân đôi số năm, hoặc bước thêm một năm. Phải mất mấy bước mới đến một nghìn?
-
-::: {.play #year-walk}
-![](figs/play-still.svg)
-
-**Đường đến năm ấy.** Bạn bắt đầu ở năm 1, với số 3. "Nhân đôi" là lấy số ấy nhân với chính nó, và bạn sang năm gấp đôi. "Thêm một" là nhân số ấy với ba, và bạn đi thêm một năm. Hãy đến đúng năm được hỏi, càng ít bước càng tốt. Nếu tắc, hãy bắt đầu từ đích mà nghĩ ngược lại. Nếu chơi trên giấy, hãy viết các năm thành một hàng, bên dưới viết số của năm, và sau mỗi bước thì vứt các bộ chín mươi bảy đi.
+| Ghế một, ba, rồi chín,
+| Đêm đêm muối dời chân.
+| Ông ghế năm ngồi đợi,
+| Muối chẳng khi nào gần.
+|
+| Ghế bảy nhìn, ghế mười
+| Đêm nào cũng ngó theo.
+| Bát súp còn nghi ngút
+| Mà lọ muối đi vèo.
 :::
 
-## Mười bốn bước
+Bản danh sách biết một điều mà mười bốn phép nhân không biết. Đến tối $48$ thì lọ muối về lại ghế $1$, và từ đó mọi thứ lặp lại. Lọ muối chỉ ghé $48$ ghế, một nửa trong số $96$ ghế khác ghế $0$, và ghế $62$ là một trong số đó. Khách ngồi ghế $5$, $7$ và $10$ thì ăn súp nhạt từ thời ông nội đến giờ.
 
-"125 là 62 với 62, và *thêm một*," Alice nói với con mèo.
+![Hình 6. Chín mươi bảy ghế, viết thành hàng. Ô tô đậm là ghế có muối. Có bốn mươi tám ghế như vậy, và bốn mươi tám ghế khác vẫn đang chờ. Ghế 0 viền nét đứt, không tính.](figs/06-vi.svg)
 
-62 là hai lần 31. 31 là 15 với 15, thêm một. 15 là 7 với 7, thêm một, còn 7 là 3 với 3, thêm một. Và 3 là 1 với 1, thêm một, mà ở năm 1 là số 3, cái ấy thì cô thuộc lòng rồi. Cô đã viết cả hàng từ trên xuống dưới. Giờ chỉ việc đi ngược lên.
-
-Cô đặt lá thư lên bậc thang và bắt đầu. Năm 3 là 27. Rồi nhân với chính nó. 27 nhân 27 là 729, tức là bảy lần chín mươi bảy, còn 50. Đó là năm 6. Thêm một, 150, còn 53. Đó là năm 7.
-
-Cô quay lại nhìn. Trên bậc thứ bảy, viết bằng phấn, ngay sát mép bên trái, là số 53.
-
-Từ đó thì chẳng gì giữ cô lại được nữa. Năm 15 là 85. Năm 31 là 44. Để đến năm 62 cô cần 44 nhân 44, và còn dư 93. Cô nhìn số 93 một lúc rồi nhớ đến bánh xe của Oliver, ở đó sáu cũng như là lùi một. Vậy 93 cũng như là lùi bốn. Lùi bốn, nhân lùi bốn, là mười sáu. Cô không phải nhân 93 với 93. Cô chỉ nhân bốn với bốn, rồi thêm một, 48, và thế là năm 125.
-
-48, rồi 73, rồi 91. Đó là năm 500.
-
-91 thì cũng như là lùi sáu.
-
-"Ba mươi sáu," Alice nói.
-
-![Hình 2. Đường của Alice. Mũi tên xanh là nhân với chính nó, mũi tên đỏ là nhân với ba. Chín mũi tên xanh, năm mũi tên đỏ.](figs/2-way.svg)
-
-Trong bếp, bà Domgrun vừa rót trà. Cái đồng hồ sau mấy cây chổi chỉ mười giờ tám phút.
-
-"Cháu đi mười bốn bước," giáo sư nói. Ông đưa lá thư lại sát mũi, rồi lại đưa ra xa. "Cậu ấy sẽ đi một nghìn. Nếu tôi là một quả đồi thì tôi nên tin ai?"
-
-"Cháu có ít chỗ để sai hơn," Alice nói. "Nhưng nếu cháu sai thì cái sai ấy lại nhân với chính nó." Hai tay ôm chén trà, cô nghĩ về điều đó. Rồi cô cầm nến đi ra lần nữa, dù trong bếp đang ấm. Cô không lên chỗ Oliver. Cô đọc các bậc thang, bậc nào cũng đọc số đầu tiên bên trái. Bậc 7, 53. Bậc 15, 85. Bậc 31, 44. Cậu thì đi bộ, cô thì nhảy, mà chỗ nào cả hai cùng đặt chân đến cũng có cùng một con số.
-
-"Anh Oliver," cô gọi. "Anh có muốn biết ra bao nhiêu không?"
-
-Trên kia im lặng một lát.
-
-"*Không!*" Oliver nói.
-
-Thế là cô uống trà. Rồi cô hơ sáp trên ngọn nến, ông Karrdom dồn cả người ấn con dấu xuống, và Alice lấy kim viết số vào dòng trống. Mười một lá thư. *Ngày 83.* Và trên mỗi lá có một số 36 nho nhỏ màu đỏ. Mười một giờ cô đi ngủ.
-
-## Bức tường bên quả chuông
-
-Có ai kéo chân cô. Bên ngoài trời đã mờ sáng, và đó là Oliver, trắng xóa những phấn, trắng đến cả lông mày.
-
-"Là ba mươi sáu," cậu nói.
-
-"Em biết."
-
-"Tất nhiên là em biết. Không phải chuyện ấy. Em phải lên đây cơ."
-
-Họ đi lên bốn mươi bậc, và trên bậc nào cũng có hai mươi lăm con số, từ mép này sang mép kia. Trên cao, quả chuông treo trong ánh sáng đầu tiên, và Euclid ngủ trên xà nhà. Trên bức tường cạnh sợi dây, mỗi lần lên đến đỉnh Oliver lại ghi con số cậu đang có, năm 40, năm 80, và cứ thế, để khỏi lạc. Chỗ ấy vừa đủ cho sáu số một hàng.
-
-"Anh định viết số cuối cùng," cậu nói. "Năm một nghìn. Thế rồi anh thấy nó ở *đây* rồi. Ngay ở đầu. Là số đầu tiên! Anh có nó từ lần đầu tiên lên đến đây. Lúc mười giờ kém mười lăm!"
-
-Alice giơ cây nến lên, dù chẳng cần đến nến nữa. 36, 35, 96, 61, 62, 1. Bên dưới, 36, 35, 96, 61, 62, 1. Bên dưới nữa, lại thế.
-
-![Hình 3. Bức tường bên quả chuông. Mỗi lần lên đến đỉnh Oliver viết một số, từ trái sang phải.](figs/3-wall.svg)
-
-"Số một quay lại," Oliver nói. "Ở năm bốn mươi tám, trên cầu thang ấy. Anh tưởng anh sai, thế là anh tính lại từ đầu. Nhưng đến năm chín mươi sáu nó lại đến, rồi năm một trăm bốn mươi tư. Lần nào cũng sau bốn mươi tám năm. Hai mươi lần. Mà sau số một thì nó phải đi tiếp y như lúc đầu, nó làm gì có cách nào khác."
-
-"Như đi quanh bàn," Alice nói.
-
-"Cái bàn bốn mươi tám ghế. Mà nếu anh vứt các bộ bốn mươi tám đi... một nghìn, trong đó có hai mươi bộ, là chín trăm sáu mươi..." Cậu đếm trên những ngón tay trắng. Rồi cậu ngồi phịch xuống sàn, ngay dưới quả chuông. "Bốn mươi," cậu nói. "Còn bốn mươi. Leo cầu thang đúng một lượt."
-
-Alice ngồi xuống cạnh cậu. Mười một giờ cô đã đi ngủ, và cô cũng có số ba mươi sáu, vậy mà nhìn bức tường cô vẫn hơi ghen tị. Nhảy thì làm sao thấy được một thứ như thế.
-
-"Sao lại là bốn mươi tám?" cô hỏi.
-
-Oliver không biết. Bên dưới có người gõ vào nồi, nghĩa là có cháo.
+Bốn mươi tám và bốn mươi tám, có phải tình cờ không? Vì sao lọ muối chỉ ghé đúng một nửa số ghế?
 
 ## Bí mật toán học
 
-Muốn tính $a^e$ theo môđun $n$, chẳng ai nhân $e$ lần cả. Quy tắc của Alice gọi là **bình phương và nhân**. Cô chỉ dùng
+> **Bình phương liên tiếp.** Cho $e=2f$ hoặc $e=2f+1$. Khi đó $a^e=(a^f)^2$ hoặc $a^e=(a^f)^2\cdot a$. Sau mỗi phép nhân ta lấy số dư modulo $n$.
+>
+> **Số phép tính.** Giả sử $e$ có $L$ chữ số nhị phân, trong đó $s$ chữ số là $1$. Khi đó $L-1$ lần bình phương và $s-1$ phép nhân với $a$ là đủ, tổng cộng nhiều nhất $2\log_2e$.
+>
+> **Thu nhỏ số mũ.** Nếu $\gcd(a,n)=1$ và $e\equiv e'\pmod{\varphi(n)}$ thì $a^e\equiv a^{e'}\pmod n$. Số mũ thu nhỏ được modulo $\varphi(n)$, còn modulo $n$ thì nói chung không được.
+>
+> **Nghịch đảo bằng thuật toán Euclid.** Bắt đầu với hai cặp $(n,0)$ và $(a,1)$. Từ hai cặp $(r,c)$ và $(r',c')$ lập cặp $(r-qr',\,c-qc')$, trong đó $q$ là thương nguyên của $r$ chia cho $r'$. Cặp nào cũng có $r\equiv ca\pmod n$. Khi $r=1$ thì $c$ là nghịch đảo của $a$.
 
-$$a^{2k}=(a^k)^2,\qquad a^{2k+1}=(a^k)^2\cdot a$$
+Cách đọc các ký hiệu: $a^e$ đọc là "a mũ e", và $e$ là số mũ. Chữ số nhị phân là các chữ số $0$ và $1$ khi ta đếm theo hai. Với $1000$ thì đó là $1111101000$, cho biết những quả cân nào nằm trên đĩa. Số $\log_2e$ cho biết phải nhân đôi bao nhiêu lần để đi từ $1$ đến $e$. Dấu phẩy trên như trong $e'$ chỉ để có thêm một tên gọi khác.
 
-và sau mỗi bước cô vứt các bộ $n$ đi, nên trên đường không có số nào lớn hơn $n^2$. Cô chia đôi số mũ cho đến khi còn 1. Viết theo số hai thì 1000 là 1111101000, và đường đi của cô đọc được ngay ở đó. Chữ số 1 đầu tiên là chỗ xuất phát. Sau đó mỗi chữ số là một lần bình phương, và mỗi chữ số 1 kèm thêm một lần nhân với $a$. Vậy là 9 lần bình phương và 5 lần nhân.
+## Sổ tay của Alice
 
-Nói chung thì có nhiều nhất $2\log_2 e$ bước. Người đi bộ thì phải đếm cả số mũ, còn với Alice chỉ độ dài của nó là đáng kể. Nếu $e$ có 600 chữ số, cô cần nhiều nhất chừng 4.000 bước. Còn ai mà đi bộ từ khi có ngôi sao đầu tiên thì đến giờ cũng chưa đi được đoạn nào đáng kể.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Bình phương liên tiếp | Tối ở chính giữa | Đến được lũy thừa lớn sau ít bước |
+| Chữ số nhị phân | Những quả cân của bà Domgrun | Biết cần những bình phương nào |
+| Lấy số dư sau mỗi phép nhân | Không bao giờ vượt quá $9216$ | Giữ cho các số nhỏ |
+| Số mũ modulo $\varphi(n)$ | Số tối bỏ theo vòng 96 | Rút ngắn số mũ mà không sai |
+| Thuật toán Euclid thêm hàng thứ hai | Lọ muối xuất phát từ ghế 62 | Tìm nghịch đảo mà không phải dò |
 
-Đây là cỗ máy nhanh thứ ba trong tuần. Cỗ máy thứ nhất làm phép chia: muốn tìm nghịch đảo của $a$ theo môđun $n$ thì dùng thuật toán Euclid, và số bước của nó cũng chỉ gấp mấy lần độ dài của $n$. Cỗ máy thứ hai ghép các mặt số lại. Nếu biết $x$ theo môđun $m$ và theo môđun $n$, hãy bắt đầu với $x_1$ rồi thêm vào cho đúng số lần $m$, y như Oliver đã làm với 11, 23 và 83. Chẳng bao giờ phải viết ra danh sách mọi cái ghế.
+## Thử nghĩ xem
 
-Điều Oliver tìm thấy trên tường thì thuộc loại khác. Cậu không đi nhanh hơn. Cậu nhìn thấy các lũy thừa của 3 theo môđun 97 trở về 1 sau 48 bước. Vì thế chỉ có $1000 \bmod 48=40$ là đáng kể. Nhưng phải đi trọn một vòng rồi cậu mới biết. Ai có thể nói trước điều ấy? Câu hỏi này có hẳn một chương riêng.
+1. Tính $3^{45}$ modulo $101$. Chia đôi dần thì được $45,22,11,5,2,1$. Bạn cần bao nhiêu phép nhân?
+2. Tìm nghịch đảo của $7$ modulo $20$ bằng cách viết hai hàng.
+3. Hai mặt số cũng ghép được từng bước. Một số chia cho $3$ dư $2$, chia cho $5$ dư $3$, chia cho $7$ dư $2$. Hãy bắt đầu từ $2$, cộng thêm từng $3$ đến khi đúng với $5$, rồi cộng thêm từng $15$ đến khi đúng với $7$.
 
-## Thử tại nhà: một nghìn ngày, mỗi ngày một phần trăm
-
-Cần hai người và hai cái máy tính bỏ túi. Có người cho bạn vay một đồng xu, và mỗi ngày nó nhiều thêm một phần trăm. Vậy mỗi ngày là nhân với 1,01. Sau 1.000 ngày thì có bao nhiêu đồng?
-
-Một người đi bộ, cứ bấm "nhân 1,01" mãi. Người kia đi đường của Alice qua các năm 1, 3, 7, 15, 31, 62, 125, 250, 500, 1000, và sau mỗi bước thì ghi số ra giấy. Hãy đoán trước khi bắt đầu. Khi người kia xong thì người đi bộ mới ở đâu đó quanh ngày thứ 50. Lúc ấy bạn có thể bảo người đi bộ rằng có chừng 20.959 đồng, hoặc hỏi trước xem người ấy có muốn biết không đã.
-
-## Câu đố
-
-1. Năm 100 mang số mấy? Alice cần tám bước.
-2. Alice còn một cách thứ hai. Cô chỉ nhân đôi, và ghi lại số của các năm 1, 2, 4, 8, cứ thế cho đến 512: 3, 9, 81, 62, 61, 35, 61, 35, 61, 35. Rồi cô nói: "Một nghìn là 512 với 256 với 128 với 64 với 32 với 8." Cô phải nhân sáu số nào? Và vì sao chỉ cần một phép nhân, khi cô đã nhận ra 35 lần 61 là 2.135?
-3. Muốn đến năm 15 Alice cần sáu bước: 1, 2, 3, 6, 7, 14, 15. Bây giờ bạn được cộng *hai năm bất kỳ* mà bạn đã có, chứ không phải chỉ nhân đôi hay thêm một. Bạn có làm được trong năm bước không?
-
-::: answers
-**1.** Các năm 1, 3, 6, 12, 25, 50, 100 mang số 3, 27, 50, 75, 94, 9, 81. (94 là lùi ba, nên bình phương của nó là 9.) **2.** Với 512, 256, 128, 64, 32 và 8 thì các số là 35, 61, 35, 61, 35 và 62. 2.135 là $22\cdot 97+1$, nên một số 35 với một số 61 gộp lại là 1. Hai cặp như thế rơi ra ngoài, còn lại $35\cdot 62=2170=22\cdot 97+36$. **3.** 1, 2, 3, 6, 12, 15. Bước cuối là 12 cộng 3. Tấm thẻ thứ nhất kể thêm về chuyện này.
+::: {.answers}
+**Lời giải.** 1. Các ghế lần lượt là $3$, $9$, $41$, $94$, $49$ và $32$, ứng với số mũ $1,2,5,11,22,45$. Đó là năm lần bình phương và ba phép nhân với $3$, tất cả là tám. 2. Các số dư là $20,7,6,1$, và hàng dưới là $0,1,-2,3$. Vậy nghịch đảo là $3$, và $3\cdot7=21$. 3. $2$, $5$, $8$: số $8$ đúng với $3$ và với $5$. Rồi $8$, $23$: số $23$ đúng cả với $7$, vì $23=3\cdot7+2$. Cộng thêm $15$ thì số dư khi chia cho $3$ và cho $5$ không đổi.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Mười bốn bước chưa phải là ít nhất. Nếu được tự do như ở câu đố thứ ba thì mười hai bước là đến một nghìn. Nhưng với máy tính thì hầu như chẳng bõ công đi tìm con đường ngắn nhất, vì tìm còn lâu hơn hai bước ấy.
+**Còn cách nào ngắn hơn không?** Bình phương liên tiếp cần sáu phép nhân để đến $x^{15}$. Thật ra năm là đủ: $x^2$, $x^3$, $x^6$, $x^{12}$ và $x^{15}$, vì $15=12+3$. Một dãy số mũ như vậy, trong đó mỗi số là tổng của hai số đã có trước đó, có thể là cùng một số lấy hai lần, gọi là chuỗi cộng. Một phỏng đoán năm 1937 nêu ra số bước lúc nào cũng đủ để đến $2^n-1$, và năm 2005 Neill Clift báo rằng điều ấy đúng với mọi $n$ nhỏ hơn $5\,784\,689$. Một phỏng đoán mạnh hơn thì nói rằng ít bước hơn thế là không bao giờ đủ. Ngày 1 tháng 7 năm 2024, chính ông đã bác bỏ phỏng đoán này.
 
-Bức tường vừa đủ chỗ cho đúng sáu số là nhờ may. Nếu là năm hay bảy thì vẫn những số ấy đứng đó, nhưng các số một sẽ chạy chéo xuống tường, và vào giờ ấy có lẽ Oliver đã không nhìn ra.
+*Nguồn: Achim Flammenkamp, "Shortest Addition Chains", trang web.*
 
-Còn cách của Alice có một chỗ yếu mà không quả đồi nào biết. "Thêm một" thì mất thời gian. Ai đứng ngoài cửa với một chiếc đồng hồ tốt sẽ nghe ra lúc nào cô làm một phép tính, lúc nào cô làm hai, và như thế là nghe ra số mũ. Với số của năm thì chẳng sao. Với một chìa khóa bí mật thì có sao, và những chương trình cẩn thận lúc nào cũng làm cả phép tính thứ hai, dù làm xong rồi vứt đi.
-
-## Trên bến tàu
-
-Giáo sư đã ngồi bên máng nước cho ngựa, hoặc là vẫn còn ngồi. Trong nhà, trên bàn có mười một lá thư xếp thành hàng, và trước mỗi lá là một cái bát.
-
-Alice trả ông chiếc đồng hồ. "Anh ấy tìm được một thứ," cô nói. "Trong số chín mươi bảy có giấu một cái bàn bốn mươi tám ghế. Bọn cháu không biết vì sao."
-
-"Ồ," giáo sư nói, và nhìn Oliver. Cậu đã ngủ thiếp đi, má tựa lên thành máng. Trên đá in một vết má màu trắng. "Vậy thì để cậu ấy ngủ. Cậu ấy đã đi quanh nó hai mươi vòng rồi."
-
-::: verse
-| Chia đôi được thì chia đi,
-| nửa kia lại cứ nhân thì ra ngay.
-| Lẻ ra một bước cũng hay,
-| nhân đôi rồi bước thêm ngay một lần.
-| Mười bốn bước đã tới gần,
-| thang kia riêng kẻ mỏi chân thuộc lòng.
-:::
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chưa ai biết · Con đường ngắn nhất**
-
-Bắt đầu với 1. Mỗi số mới phải là tổng của hai số bạn đã có, hoặc gấp đôi một số trong đó. Cần mấy bước để đến $n$? Năm 1937 Arnold Scholz hỏi: có phải số $2^n-1$ bao giờ cũng chỉ cần nhiều hơn $n$ không quá $n-1$ bước? Năm 2005 Neill Clift cho biết điều ấy đúng với mọi $n$ dưới 5.784.689. Còn với mọi $n$ thì chưa ai chứng minh được. Có một phỏng đoán chặt hơn, nói rằng bao giờ cũng nhiều hơn đúng $n-1$ bước. Ngày 1 tháng 7 năm 2024 Clift chỉ ra rằng phỏng đoán ấy sai. Với $n=30.978.119$ ông tìm được một con đường ngắn hơn một bước.
-
-*Nguồn: Achim Flammenkamp, "Shortest Addition Chains", Đại học Bielefeld.*
-:::
-
-::: card
-**Hôm nay vẫn dùng · Mười bảy phép nhân**
-
-Nhiều chữ ký số dùng phương pháp RSA. Muốn kiểm tra một chữ ký, máy tính nâng một số lớn lên một lũy thừa cố định, rồi vứt các bội của một số lớn khác đi. Số mũ được khuyên dùng là 65.537. Viết theo số hai thì đó là một chữ số 1, rồi mười lăm số không, rồi một chữ số 1. Vậy chỉ cần mười sáu lần bình phương và một lần nhân. Dan Boneh tính rằng nếu chọn số mũ ngẫu nhiên thì phải chừng 1.000 phép nhân. Số 3 còn nhanh hơn nữa, nhưng có những cách tấn công vào các khóa có số mũ nhỏ như thế.
+**Mười bảy phép nhân.** Ai khóa một lá thư bằng RSA cũng phải nâng lên lũy thừa với số mũ công khai. Số mũ ấy thường là $65\,537$. Trông như chọn bừa, nhưng viết theo nhị phân thì đó là $10000000000000001$, vì số này bằng $2^{16}+1$. Bà Domgrun chỉ cần hai quả cân. Như vậy là mười sáu lần bình phương và thêm một phép nhân. Năm 1999, Dan Boneh viết rằng với số mũ này chỉ mất $17$ phép nhân, trong khi một số mũ chọn ngẫu nhiên cần khoảng $1000$.
 
 *Nguồn: Dan Boneh, "Twenty Years of Attacks on the RSA Cryptosystem", Notices of the American Mathematical Society 46, 1999.*
-:::
-
-::: links
-**Truyện sau:** 1.8, *Những chiếc ghế lập hội*, nơi những người đưa tin đi tìm áo của mình, và ban đêm có tiếng gì vang lên mà không ai tính trước.
-
-**Quay lại:** 1.1, *Ngọn tháp có chiếc bàn tròn*. Nhờ câu "vứt những vòng trọn đi trước khi đếm" mà Alice không bao giờ gặp số nào lớn hơn 9.216.
-
-**Bưu thiếp từ ga D12** (Thuật toán): *"Alice thân mến, chúng tôi tìm một cái tên trong cuốn sách có một triệu tên. Mở ra ở giữa, xé bỏ nửa không có. Xé hai mươi lần thì thấy tên. Sách thì không còn nữa. Edmund & Sons, chi nhánh Sách Xé."*
-
-**Bưu thiếp từ ga F5** (Tính toán được): *"Oliver thân mến, ở đây cũng có người đi bộ. Người thì về đến nhà, người thì đi mãi, và đã chứng minh được rằng không máy nào lúc nào cũng nói trước được ai là ai. Nhớ mang giày tốt. Edmund & Sons, chi nhánh Giày Tốt."*
-
-**Trong Math3 Handbook:** T1, mục 1.7, các thuật toán `alg:zn-power-mod`, `alg:zn-inverse`, `alg:zn-crt` và mệnh đề `prop:zn-power-cost`.
-:::
