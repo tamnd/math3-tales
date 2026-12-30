@@ -7,22 +7,22 @@ from sums import CUBE, pattern, walk
 GREEN = '#398d76'
 TEXT = {
     'en': dict(
-        roof='roof', again='and once more', area='14 less 9 is 5', front='front', back='back', whole='the whole tower y', once='and here y once more', floor='floor', out='534',
-        road=[('Seven labels', 'digits are not enough'), ('The rest returns', 'exactly, for 14'), ('Few chairs', 'P and Q stay small'), ('No label', 'from pattern to number'), ('The mirror', 'the way back is the same'), ('Cube root of 2', 'nobody knows')],
+        roof='roof', again='and once more', area='14 less 9 is 5', zone='between the limits', chair='a chair for a visitor', start='start', whole='the whole tower y', once='and here y once more', floor='floor', out='534',
+        road=[('Seven labels', 'digits are not enough'), ('The rest returns', 'exactly, for 14'), ('Few chairs', 'only four for 14'), ('No label', 'from pattern to number'), ('The mirror', 'forwards and backwards'), ('Cube root of 2', 'nobody knows')],
         titles=['A long scarf with stripes of 3, 1, 2, 1, 6, 1, 2, 1, 6 rows in blue and orange, out of a chest and through a window',
                 'A square with the side root of 14, from which a square of 3 by 3 is cut. The rest is laid out as a long strip',
-                'A number line. Four orange points between minus 1 and 0, four blue points at 1.15, 1.35, 2.87 and 6.74',
+                'Three rows for P = 1, 2, 3 and columns for Q from 1 to 13. Of the eight dots, four lie in the shaded limits: 2 and 5, and 1 and 5',
                 'A round table with four chairs and arrows from chair to chair, marked 1, 2, 1 and 6',
                 'The tower 2 plus 1 over 1 plus 1 over a small box. The small box is a copy of the whole tower',
                 'A ring of eleven beads: 14 at the top, and 1, 4, 3, 1, 2 on each side',
                 'Bars for the floors 0 to 35 of the cube root of 2. The last bar goes out of the picture',
                 'Six steps: seven labels, the rest returns, few chairs, no label, the mirror, the cube root of 2']),
     'vi': dict(
-        roof='nóc', again='lại từ đầu', area='14 trừ 9 bằng 5', front='mặt phải', back='mặt trái', whole='cả ngọn tháp y', once='ở đây lại là y', floor='tầng', out='534',
-        road=[('Bảy cái nhãn', 'chữ số không đủ'), ('Phần dư quay lại', 'đúng y, với số 14'), ('Ít ghế', 'P và Q luôn nhỏ'), ('Mất nhãn', 'từ hoa văn ra số'), ('Tấm gương', 'đường về như đường đi'), ('Căn bậc ba của 2', 'chưa ai biết')],
+        roof='nóc', again='lại từ đầu', area='14 trừ 9 bằng 5', zone='trong giới hạn', chair='ghế có khách', start='bắt đầu', whole='cả ngọn tháp y', once='ở đây lại là y', floor='tầng', out='534',
+        road=[('Bảy cái nhãn', 'chữ số không đủ'), ('Phần dư quay lại', 'bằng đúng, với số 14'), ('Ít ghế', 'số 14 chỉ có bốn'), ('Mất nhãn', 'từ hoa văn ra số'), ('Tấm gương', 'đọc xuôi, đọc ngược'), ('Căn bậc ba của 2', 'chưa ai biết')],
         titles=['Chiếc khăn dài có các sọc 3, 1, 2, 1, 6, 1, 2, 1, 6 hàng màu xanh và cam, từ trong rương ra ngoài cửa sổ',
-                'Hình vuông cạnh căn hai của 14 bị cắt mất một hình vuông 3 nhân 3. Phần còn lại xếp thành một băng dài',
-                'Trục số. Bốn điểm cam nằm giữa âm 1 và 0, bốn điểm xanh ở 1,15; 1,35; 2,87 và 6,74',
+                'Hình vuông cạnh căn bậc hai của 14 bị cắt mất một hình vuông 3 nhân 3. Phần còn lại xếp thành một băng dài',
+                'Ba hàng cho P = 1, 2, 3 và các cột cho Q từ 1 đến 13. Trong tám chấm có bốn chấm nằm trong vùng tô: 2 và 5, rồi 1 và 5',
                 'Bàn tròn có bốn chiếc ghế, mũi tên nối ghế này sang ghế kia ghi 1, 2, 1 và 6',
                 'Ngọn tháp 2 cộng 1 trên 1 cộng 1 trên một ô nhỏ. Ô nhỏ là bản sao của cả ngọn tháp',
                 'Vòng mười một hạt: 14 ở trên đỉnh, hai bên là 1, 4, 3, 1, 2',
@@ -34,17 +34,18 @@ TEXT = {
 def scarf(t, num):
     s, y, h, k = Sheet(700, 260), 96, 56, 20
     x = 114
-    rows = [v[2] for v in walk(14, 10)]
+    rows = [v[2] for v in walk(14, 13)]
     # The window.
-    s.rect(470, 40, 150, 150, '#dfeaf2', INK, 2.5)
-    s.line(545, 40, 545, 190, INK, 1.5)
+    s.rect(470, 30, 150, 128, '#dfeaf2', INK, 2.5)
+    s.line(545, 30, 545, 158, INK, 1.5)
     for i, a in enumerate(rows):
         colour = (BLUE, ORANGE)[i % 2]
-        w = a * k if i < 9 else 700 - x
+        w = min(a * k, 700 - x)
         s.rect(x, y, w, h, colour, opacity=.75)
         for r in range(1, a):
-            s.line(x + r * k, y + 4, x + r * k, y + h - 4, '#ffffff', 1.4)
-        if i < 9:
+            if x + r * k < 700:
+                s.line(x + r * k, y + 4, x + r * k, y + h - 4, '#ffffff', 1.4)
+        if i < 12:
             s.text(x + w / 2, y + h + 24, a, colour, bold=True)
         x += w
     s.rect(18, 128, 92, 74, '#c9a26b', INK, 2, 4)
@@ -81,23 +82,24 @@ def strip(t, num):
     return s
 
 
-def sides(t, num):
-    s, y, x0, k = Sheet(700, 210), 110, 110, 78
-    s.rect(x0 - k, y - 34, k, 68, ORANGE, opacity=.15)
-    s.rect(x0 + k, y - 34, 690 - x0 - k, 68, BLUE, opacity=.1)
-    s.line(16, y, 690, y, INK, 2)
-    for v in range(-1, 8):
-        if x0 + v * k < 690:
-            s.line(x0 + v * k, y - 6, x0 + v * k, y + 6, INK, 1.6)
-            s.text(x0 + v * k, y + 56, str(v).replace('-', '−'), size=15)
-    for i, (p, q, _) in enumerate(walk(14, 5)[1:]):
-        front, back = (sqrt(14) + p) / q, (p - sqrt(14)) / q
-        s.dot(x0 + front * k, y, BLUE, 7)
-        s.dot(x0 + back * k, y, ORANGE, 7)
-        s.text(x0 + front * k + (-4 if i == 2 else 6 if i == 0 else 0), y - 44 - 20 * (i == 0), num(front, 3), BLUE, size=15)
-        s.line(x0 + front * k, y - 9, x0 + front * k + (3 if i == 0 else 0), y - 38 - 20 * (i == 0), BLUE, 1)
-    s.text(x0 - k / 2, 28, t['back'], ORANGE, bold=True)
-    s.text(x0 + 4.4 * k, 28, t['front'], BLUE, bold=True)
+def seats(t, num):
+    s, x0, y0, k, h = Sheet(700, 250), 120, 46, 42, 48
+    for q in range(1, 14):
+        s.text(x0 + (q - .5) * k, 34, q, size=15)
+    s.text(x0 - 16, 34, 'Q', at='end', bold=True)
+    for p in (1, 2, 3):
+        y = y0 + (p - .5) * h
+        low, high = sqrt(14) - p, sqrt(14) + p
+        s.rect(x0 + (low - .5) * k, y - 18, (high - low) * k, 36, BLUE, opacity=.18)
+        s.line(x0, y, x0 + 13 * k, y, '#d8d3c8', 1)
+        s.text(x0 - 16, y + 6, f'P = {p}', at='end', bold=True)
+        for q in range(1, 14):
+            if (14 - p * p) % q == 0:
+                s.dot(x0 + (q - .5) * k, y, ORANGE if low < q < high else GREY, 10)
+    s.rect(60, 212, 34, 20, BLUE, opacity=.18)
+    s.text(102, 228, t['zone'], at='start', size=16)
+    s.dot(395, 222, ORANGE, 9)
+    s.text(412, 228, t['chair'], at='start', size=16)
     return s
 
 
@@ -155,6 +157,9 @@ def ring(t, num):
         colour = ORANGE if i == 0 else [BLUE, GREEN, '#9670b5', '#b58b45', '#4f7f96'][min(i, 11 - i) - 1]
         s.dot(x, y, colour, 24 if i == 0 else 20)
         s.text(x, y + 7, a, '#ffffff', size=20, bold=True)
+    s.path(f'M{cx + 40} 18Q{cx + 74} 26 {cx + 96} 46', stroke=ORANGE, width=2.5)
+    s.arrow(cx + 90, 40, cx + 104, 54, ORANGE, 2.5)
+    s.text(cx + 112, 34, t['start'], ORANGE, 'start', bold=True)
     s.rect(cx - 36, cy - 18, 72, 40, '#ffffff', None)
     s.text(cx, cy + 10, '√61', size=26, bold=True)
     return s
@@ -171,6 +176,8 @@ def cube(t, num):
         s.rect(x, y0 - min(a, 18) * k, 13, min(a, 18) * k, ORANGE if a > 100 else BLUE)
         if i % 5 == 0:
             s.text(x + 6, y0 + 20, i, size=14)
+    xb = x0 + 5 + 17.8 * 35
+    s.poly([(xb - 3, 66), (xb + 16, 54), (xb + 16, 62), (xb - 3, 74)], '#ffffff', None)
     s.text(x0 + 17.8 * 35 - 2, 32, t['out'], ORANGE, 'end', bold=True)
     s.text(690, 262, t['floor'], at='end', size=15)
     return s
@@ -183,7 +190,7 @@ def road(t, num):
 
 
 def draw(lang, t, num):
-    for n, (picture, title) in enumerate(zip((scarf, strip, sides, table, itself, ring, cube, road), t['titles'], strict=True), 1):
+    for n, (picture, title) in enumerate(zip((scarf, strip, seats, table, itself, ring, cube, road), t['titles'], strict=True), 1):
         picture(t, num).save(f'{n:02d}', lang, title)
 
 

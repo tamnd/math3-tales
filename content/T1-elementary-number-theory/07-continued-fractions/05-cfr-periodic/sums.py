@@ -72,6 +72,17 @@ if __name__ == '__main__':
     for p, q, a in walk(14, 5):
         x = (sqrt(14) + p) / q
         print(p, q, a, round(x, 4), 'back', round((p - sqrt(14)) / q, 4))
+    # The three rows of the seating plan: divisors of 14 - P^2, and those between the limits.
+    assert [[q for q in range(1, 14) if (14 - p * p) % q == 0] for p in (1, 2, 3)] == [[1, 13], [1, 2, 5, 10], [1, 5]]
+    # The step from chair to chair, as in the text.
+    assert 1 * 5 - 3 == 2 and (14 - 2 * 2) / 5 == 2 and 2 * 2 - 2 == 2 and (14 - 2 * 2) / 2 == 5
+    # The mirror: y_k = -1 / back(x_k) climbs the tower, y_{k+1} = a_k + 1 / y_k.
+    for d in (13, 14, 19, 61, 62):
+        n, r = len(pattern(d)[1]), sqrt(d)
+        w = walk(d, n + 1)
+        y = [0] + [q / (r - p) for p, q, _ in w[1:]]
+        assert all(abs(y[k + 1] - w[k][2] - 1 / y[k]) < 1e-6 for k in range(1, n))
+        assert abs(y[1] - r - w[0][2]) < 1e-6 and abs(y[n] - 1 / (r - w[0][2])) < 1e-6
     # Floor one million.
     roof, per = pattern(14)
     assert (roof, per) == (3, [1, 2, 1, 6]) and per[(10**6 - 1) % 4] == 6
