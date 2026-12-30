@@ -13,7 +13,7 @@ Cô bé Alice bèn hỏi vậy ông muốn biết gì về con kiến. Victor l�
 
 Một cái khung là một tập hợp các chỗ. Đặt viên đường ở $0$, còn con kiến đi từ bên phải tới, qua $1,\frac12,\frac14,\frac18,\ldots$ Victor vẽ, Alice trả lời.
 
-| Khung quanh | Rốt cuộc có ở hẳn bên trong? | Vì sao |
+| Trong khung có | Rốt cuộc có ở hẳn bên trong? | Vì sao |
 |---|---|---|
 | mọi chỗ từ $0$ đến $1$ | có | nó không hề ra khỏi đó |
 | cái vòng từ $-\frac1{10}$ đến $\frac1{10}$ | có | kể từ giây thứ tư |
@@ -24,35 +24,35 @@ Một cái khung là một tập hợp các chỗ. Đặt viên đường ở $0
 
 Tờ nào được trả lời là có, ông bỏ vào rây. Những tờ khác ông thả xuống gầm bàn. Hai dòng cuối đáng nhìn thêm lần nữa. Một cái khung và phần bên ngoài khung ấy có thể đều không được giữ. Có những câu hỏi mà chuyến đi không trả lời dứt khoát.
 
-![Hình 1. Con kiến và năm cái khung. Đầu nét đứt là đầu không thuộc khung, đầu nét liền thì thuộc khung. Ba khung đầu được giữ.](figs/01-vi.svg)
+![Hình 1. Con kiến và năm khung đầu trong sáu khung. Đầu nét đứt là đầu không thuộc khung, đầu nét liền thì thuộc khung. Ba khung đầu được giữ.](figs/01-vi.svg)
 
 ::: {.verse}
 **Chỉ hỏi ở đâu**
 
 | Đừng khoe lúc trước lúc sau,
 | Tôi đây chỉ hỏi ở đâu cuối cùng.
-| Vẽ khung, kiến ở trong khung,
+| Kiến kia có ở trong khung?
 | Ở luôn thì giữ, lung tung thì thôi.
 |
 | Rộng hơn thì cũng giữ rồi,
-| Phần chung hai tấm cũng ngồi trong rây.
+| Phần chung cũng giữ, khỏi ngồi hỏi thêm.
 :::
 
 ## Ba luật của chiếc rây
 
-Dù chuyến đi là chuyến nào, những tờ trong rây cũng theo đúng ba luật. Luật thứ nhất nói rằng tờ có tất cả mọi chỗ thì được giữ, còn tờ trống thì không. Luật thứ hai nói rằng đã giữ hai tờ thì giữ cả phần chung của chúng. Bởi nếu con kiến ở hẳn trong tờ này kể từ trang $\alpha$, ở hẳn trong tờ kia kể từ trang $\beta$, thì từ một trang chung đứng sau, nó ở trong cả hai. Luật thứ ba nói rằng đã giữ một tờ thì giữ mọi tờ rộng hơn. Một bộ các tập hợp theo đúng ba luật ấy gọi là một **bộ lọc**.
+Dù chuyến đi là chuyến nào, những tờ trong rây cũng theo đúng ba luật. Một: tờ có mọi chỗ thì giữ, tờ trống thì không. Hai: giữ hai tờ thì giữ cả phần chung. Bởi nếu con kiến ở hẳn trong tờ này kể từ trang $\alpha$, ở hẳn trong tờ kia kể từ trang $\beta$, thì từ một trang chung đứng sau, nó ở trong cả hai. Ba: giữ một tờ thì giữ mọi tờ rộng hơn. Một họ tập hợp theo đúng ba luật ấy gọi là một **bộ lọc**, có sách gọi gọn là lọc.
 
-Xin đừng nghĩ tới chiếc rây thật trong bếp. Chiếc ấy xét theo cỡ, và giữ lại những gì to. Giả sử có ba viên đá $a,b,c$, và Victor giữ mọi tập có ít nhất hai viên. Tập nào rộng hơn cũng được giữ, tới đây vẫn ổn. Nhưng $\{a,b\}$ và $\{b,c\}$ đều nằm trong rây, mà phần chung $\{b\}$ chỉ có một viên nên đã lọt xuống. Luật thứ hai bị phạm. Bộ lọc không gom những gì to. Nó gom những gì chắc chắn, và hai điều chắc chắn thì gộp lại vẫn chắc chắn.
+Cũng như chiếc rây trong bếp, chiếc rây này giữ thứ này và để thứ kia lọt xuống. Nhưng rây trong bếp xét theo cỡ, to thì giữ lại, còn rây của Victor thì không được làm thế. Giả sử có ba viên đá $a,b,c$, và Victor giữ mọi tập có ít nhất hai viên. Tập nào rộng hơn cũng được giữ, tới đây vẫn ổn. Nhưng $\{a,b\}$ và $\{b,c\}$ đều nằm trong rây, mà phần chung $\{b\}$ chỉ có một viên nên đã lọt xuống. Luật thứ hai bị phạm. Vậy xét theo cỡ là hỏng. Nằm trong bộ lọc là những điều chắc chắn, mà hai điều đã chắc chắn thì gộp lại vẫn chắc chắn.
 
-![Hình 2. Cả tám tập hợp của ba viên đá. Bên trái, Victor giữ những tập chứa a và b, và đó là một bộ lọc. Bên phải, ông giữ những tập có từ hai viên trở lên, và phần chung của hai tập được giữ lại bị thiếu.](figs/02-vi.svg)
+![Hình 2. Cả tám tập hợp của ba viên đá. Bên trái, Victor giữ những tập chứa a và b, và đó là một bộ lọc. Bên phải, ông giữ những tập có từ hai viên trở lên, nhưng lại thiếu các phần chung {a}, {b} và {c}.](figs/02-vi.svg)
 
 Oliver thương tờ giấy trống nằm dưới gầm bàn. Cậu nghĩ rây càng nhiều thứ càng tốt, nên thừa lúc không ai nhìn, cậu bỏ tờ ấy vào. Hậu quả thật kinh khủng. Tờ nào cũng rộng hơn tờ trống, nên theo luật thứ ba, tờ nào cũng phải vào rây. Thế là con kiến chắc chắn đang ở trong lọ mứt. Nó cũng chắc chắn không ở trong lọ mứt. Câu nào Oliver cũng trả lời là có, và mười phút sau thì cậu nhận ra mình chẳng biết gì hết.
 
 ::: {.verse}
-**Tờ giấy trắng**
+**Tờ giấy trống**
 
-| Cậu giữ tờ giấy trắng,
-| Thế là giữ tất thôi.
+| Cậu giữ tờ giấy trống,
+| Mọi tờ ùa vào ngồi.
 | Kiến ở trong lọ mứt,
 | Kiến ở ngoài lọ rồi.
 |
@@ -66,19 +66,19 @@ Oliver thương tờ giấy trống nằm dưới gầm bàn. Cậu nghĩ rây c
 
 Chiếc rây thường đầy ắp, vì mỗi tờ được giữ kéo theo mọi tờ rộng hơn. Vậy người ta chỉ ghi ra vài tờ nhỏ rồi nói: tờ nào chứa một trong những tờ này thì giữ. Một xấp như thế là một **cơ sở bộ lọc**. Trong xấp không được có tờ trống, và trong phần chung của hai tờ bất kỳ phải có một tờ của xấp nằm gọn.
 
-Với ba viên đá, một tập $\{a,b\}$ đã là một cơ sở. Nó cho bộ lọc gồm $\{a,b\}$ và $\{a,b,c\}$, và bộ lọc này nói: hoặc $a$ hoặc $b$, hơn nữa thì tôi không biết. Xấp gồm $\{a\}$ và $\{b\}$ không phải là cơ sở, vì phần chung của chúng trống, mà tờ trống gây ra chuyện gì thì ta vừa thấy. Tờ đầu càng nhỏ thì càng giữ được nhiều.
+Với ba viên đá, một tập $\{a,b\}$ đã là một cơ sở. Nó cho bộ lọc gồm $\{a,b\}$ và $\{a,b,c\}$, và bộ lọc này nói: hoặc $a$ hoặc $b$, hơn nữa thì tôi không biết. Xấp gồm $\{a\}$ và $\{b\}$ không phải là cơ sở, vì phần chung của chúng trống, mà tờ trống gây ra chuyện gì thì ta vừa thấy. Cơ sở có tờ càng nhỏ thì bộ lọc giữ càng nhiều, vì càng có nhiều tập chứa tờ nhỏ ấy.
 
-Với một chuyến đi, các **đuôi** làm thành một cơ sở: mọi chỗ kể từ giây thứ nhất, mọi chỗ kể từ giây thứ hai, cứ thế tiếp. Với chính các số $1,2,3,\ldots$, các đuôi cho ta **bộ lọc Fréchet**. Nó giữ một tập khi tập ấy chỉ thiếu hữu hạn số. Mọi số trừ $1$, $3$ và $7$ thì được giữ, các số chẵn thì không. Số nào cũng có thể bị bỏ ra, nên không có số nào nằm trong mọi tập của bộ lọc này. Nó biết chắc là ta đi rất xa, thế mà nó không chỉ vào số nào cả.
+Với một chuyến đi, các **đuôi** làm thành một cơ sở: mọi chỗ kể từ giây thứ nhất, mọi chỗ kể từ giây thứ hai, cứ thế tiếp. Với chính các số $1,2,3,\ldots$, các đuôi cho ta **bộ lọc Fréchet**. Nó giữ một tập khi tập ấy chỉ thiếu hữu hạn số. Mọi số trừ $1$, $3$ và $7$ thì được giữ, các số chẵn thì không. Số nào cũng có thể bị bỏ ra, nên không có số nào nằm trong mọi tập của bộ lọc này. Nó chắc chắn rằng dãy số đi xa mãi, nhưng không chỉ ra được số nào.
 
 ## Khi nào chiếc rây đã tới nơi
 
-Giờ đến điểm $p$. Lấy xấp gồm mọi tập mở chứa $p$. Đây cũng là một cơ sở, và những gì nó giữ đúng là các lân cận của $p$. Bộ lọc ấy gọi là **bộ lọc lân cận** của $p$, viết là $\mathcal N(p)$. Ở nơi có thước đo thì lấy các vòng quanh $p$ làm cơ sở là đủ. Một hình vuông được giữ, vì nó chứa một cái vòng, và một hình tròn có vết cắt không chạm tới $p$ cũng vậy.
+Một điểm cũng có chiếc rây của nó, dù chẳng ai đi đâu cả. Gọi điểm ấy là $p$, và lấy xấp gồm mọi tập mở chứa $p$. Đây là một cơ sở, và những gì nó giữ đúng là các lân cận của $p$. Bộ lọc ấy gọi là **bộ lọc lân cận** của $p$, viết là $\mathcal N(p)$. Ở nơi có thước đo thì lấy các vòng quanh $p$ làm cơ sở là đủ. Một hình vuông được giữ, vì nó chứa một cái vòng, và một hình tròn có vết cắt không chạm tới $p$ cũng vậy.
 
 ![Hình 3. Vòng nét đứt quanh p là một tờ của cơ sở. Hình vuông và hình tròn có vết cắt chứa nó nên được giữ. Tập thứ ba có p nằm ngay trên mép nên không được giữ.](figs/03-vi.svg)
 
-Một bộ lọc $\mathcal F$ **hội tụ** đến $p$ nếu nó giữ mọi lân cận của $p$, viết bằng ký hiệu là $\mathcal N(p)\subseteq\mathcal F$. Bạn đọc lại lần nữa mà xem. Trong câu ấy không có giây, không có trang, không có đồng hồ. Bộ lọc của con kiến giữ mọi cái vòng quanh $0$, nên nó hội tụ đến $0$. Câu hỏi của Victor được trả lời trọn vẹn như thế.
+Một bộ lọc $\mathcal F$ **hội tụ** đến $p$ nếu nó giữ mọi lân cận của $p$, viết bằng ký hiệu là $\mathcal N(p)\subseteq\mathcal F$. (Đọc là "$\mathcal N(p)$ nằm trong $\mathcal F$".) Victor hài lòng lắm, vì nói câu ấy chẳng cần đến đồng hồ. Bộ lọc của con kiến giữ mọi cái vòng quanh $0$, nên nó hội tụ đến $0$. Câu hỏi của Victor được trả lời trọn vẹn như thế.
 
-Đừng tưởng lúc nào cũng chỉ có một điểm $p$ như vậy. Lấy một ngôi nhà có ba phòng $a,b,c$ lồng vào nhau. Các tập mở là $\varnothing$, $\{a\}$, $\{a,b\}$ và cả ngôi nhà $X$.
+Đừng tưởng lúc nào cũng chỉ có một điểm $p$ như vậy. Lấy một ngôi nhà có ba phòng $a,b,c$ lồng vào nhau. Các tập mở là tập rỗng $\varnothing$, rồi $\{a\}$, $\{a,b\}$ và cả ngôi nhà $X$.
 
 | Bộ lọc: mọi tập chứa | Nó giữ | Nó hội tụ đến |
 |---|---|---|
@@ -86,37 +86,37 @@ Một bộ lọc $\mathcal F$ **hội tụ** đến $p$ nếu nó giữ mọi l�
 | $\{b\}$ | $\{b\},\{a,b\},\{b,c\},X$ | $b$ và $c$ |
 | $X$ | chỉ $X$ | chỉ $c$ |
 
-Phòng trong cùng $a$ có nhiều lân cận nhất nên đòi hỏi nhiều nhất. Phòng $c$ chỉ có một lân cận là cả ngôi nhà, mà bộ lọc nào cũng giữ cả ngôi nhà. Trong không gian Hausdorff thì không thể có chuyện này: hai giới hạn sẽ có hai lân cận không chung điểm nào, cả hai đều được giữ, vậy phần chung của chúng, là tờ trống, cũng được giữ. Ngược lại, nếu hai điểm không có hai lân cận như thế, thì phần chung của các lân cận của chúng làm thành một cơ sở, và bộ lọc của nó đi tới cả hai điểm.
+Phòng trong cùng $a$ có nhiều lân cận nhất nên đòi hỏi nhiều nhất: muốn tới $a$ phải giữ đủ ngần ấy tập. (Tập $\{a,c\}$ không mở, nhưng vẫn là lân cận của $a$, vì nó chứa tập mở $\{a\}$.) Phòng $c$ chỉ có một lân cận là cả ngôi nhà, mà bộ lọc nào cũng giữ cả ngôi nhà. Trong không gian Hausdorff thì không thể có chuyện này: hai giới hạn sẽ có hai lân cận không chung điểm nào, cả hai đều được giữ, vậy phần chung của chúng, là tờ trống, cũng được giữ. Ngược lại, nếu hai điểm không có hai lân cận như thế, ta lấy mỗi lân cận của điểm này giao với mỗi lân cận của điểm kia. Các phần chung ấy làm thành một cơ sở, và bộ lọc sinh ra đi tới cả hai điểm.
 
 ![Hình 4. Ngôi nhà với các phòng, và ba bộ lọc. Bộ lọc đi tới mọi phòng mà nó giữ hết các lân cận.](figs/04-vi.svg)
 
 ## Biết thêm là tới được một nơi
 
-Con kiến hay quên, cứ hai giây lại chạy về $1$ một lần, cũng có bộ lọc của mình. Tờ nào nó giữ cũng chứa chỗ $1$ và chứa những chỗ gần $0$ tùy ý. Bộ lọc ấy không hội tụ đến đâu, vì nó chưa đủ chắc chắn. Nhưng vòng nào quanh $0$ cũng có điểm chung với mọi tờ được giữ. Một điểm như thế gọi là **điểm tụ** của bộ lọc, và $1$ là một điểm tụ nữa.
+Con kiến hay quên, cứ hai giây lại quay về chỗ $1$, cũng có bộ lọc của mình. Tờ nào nó giữ cũng chứa chỗ $1$ và chứa những chỗ gần $0$ tùy ý. Bộ lọc ấy không hội tụ đến đâu, vì nó chưa đủ chắc chắn. Nhưng vòng nào quanh $0$ cũng có điểm chung với mọi tờ được giữ. Một điểm như thế gọi là **điểm tụ** của bộ lọc, và $1$ là một điểm tụ nữa.
 
 Oliver tưởng thêm điều chắc chắn thì chỉ có thể làm mất giới hạn, chứ sao có thêm được. Thật ra thì ngược lại. Lấy những tờ của con kiến, bỏ thêm vào các vòng quanh $0$, cùng với mọi phần chung. Không phần chung nào trống, vì chữ "điểm tụ" nói đúng điều ấy. Thế là có một bộ lọc mới, giữ mọi thứ mà bộ lọc cũ giữ, và còn giữ thêm. Người ta gọi nó là **mịn hơn**. Nó hội tụ đến $0$. Và nếu một bộ lọc mịn hơn hội tụ đến một điểm, thì điểm ấy là điểm tụ của bộ lọc cũ. Vậy các điểm tụ của một bộ lọc đúng là các giới hạn của những bộ lọc mịn hơn nó. Bộ lọc mịn hơn làm thay việc của lưới con, và không ai phải đánh số trang.
 
 ![Hình 5. Hàng trên là một tờ mà bộ lọc của con kiến hay quên giữ lại, hàng giữa là một vòng quanh 0. Hàng dưới là phần chung, được bộ lọc mịn hơn giữ. Chỗ 1 không còn trong đó.](figs/05-vi.svg)
 
-Đi tới tấm thẻ đỏ trong hộp cũng làm như vậy. Ông Moore phải chọn cho mỗi trang một tấm thẻ trắng. Victor thì chẳng chọn gì. Với mỗi lân cận, ông lấy *mọi* thẻ trắng nằm trong đó, và những tờ ấy làm thành một cơ sở. Trong mọi không gian, một điểm nằm trong bao đóng của $A$ khi và chỉ khi có một bộ lọc giữ $A$ và hội tụ đến điểm đó, mà lần này không có hóa đơn nào phải trả.
+Đi tới tấm thẻ đỏ trong hộp cũng làm như vậy. Ông Moore phải chọn cho mỗi trang một tấm thẻ trắng. Victor thì chẳng chọn gì. Với mỗi lân cận, ông lấy *mọi* thẻ trắng nằm trong đó, và những tờ ấy làm thành một cơ sở. Trong mọi không gian, một điểm nằm trong bao đóng của $A$ khi và chỉ khi có một bộ lọc giữ $A$ và hội tụ đến điểm đó, mà lần này chẳng cần mượn tiên đề chọn.
 
 ## Một khuôn cho mọi giới hạn
 
-Một cỗ máy $f$ mang theo được cả bộ lọc. Một tập $B$ các kết quả được giữ khi tập mọi đầu vào dẫn tới $B$ được giữ. Những tập $B$ được giữ như thế lại làm thành một bộ lọc, gọi là **ảnh** $f(\mathcal F)$. Cỗ máy liên tục tại $p$ khi và chỉ khi $f(\mathcal N(p))$ hội tụ đến $f(p)$.
+Một cỗ máy $f$ mang theo được cả bộ lọc. Lấy một tập $B$ các kết quả. Ta giữ $B$ khi chiếc rây cũ giữ tập các đầu vào dẫn tới $B$. Những tập $B$ như thế lại làm thành một bộ lọc, gọi là **ảnh** $f(\mathcal F)$. Cỗ máy liên tục tại $p$ khi và chỉ khi $f(\mathcal N(p))$ hội tụ đến $f(p)$. Bởi hai câu ấy nói cùng một điều: bạn nêu lân cận $V$ nào của $f(p)$, các đầu vào dẫn tới $V$ cũng làm thành một lân cận của $p$.
 
-![Hình 6. Cỗ máy 1/x và bộ lọc có cơ sở là mọi tia về bên phải. Đầu vào nào lớn hơn 10 cũng cho kết quả nằm giữa 0 và 1/10, nên ở phía kết quả cái vòng được giữ.](figs/06-vi.svg)
+![Hình 6. Cỗ máy 1/x và bộ lọc có cơ sở là mọi tia về bên phải. Đầu vào nào lớn hơn 10 cũng cho kết quả nằm giữa 0 và 1/10. Dải ấy nằm trong vòng quanh 0 có bán kính 1/10, nên cái vòng được giữ.](figs/06-vi.svg)
 
-Hãy thử với $f(x)=\frac1x$. Cho bộ lọc ở phía đầu vào giữ mọi tập chứa một tia $(r,\infty)$. Bộ lọc này không hội tụ đến số nào, điểm tụ cũng không có, vì nó chạy ra xa khỏi mọi số. Nhưng đầu vào lớn hơn $10$ thì cho kết quả nhỏ hơn $\frac1{10}$, đầu vào lớn hơn $1000$ thì cho kết quả nhỏ hơn $\frac1{1000}$. Vậy ảnh của nó hội tụ đến $0$. Ở trường người ta nói $\frac1x$ tiến về $0$ khi $x$ tiến ra vô tận. Thì ra "vô tận" ở đây không phải là một chỗ. Đó là một bộ lọc.
+Hãy thử với $f(x)=\frac1x$. Cho bộ lọc ở phía đầu vào giữ mọi tập chứa một tia $(r,\infty)$, nghĩa là mọi số lớn hơn $r$. Bộ lọc này không hội tụ đến số nào, điểm tụ cũng không có, vì nó chạy ra xa khỏi mọi số. Nhưng đầu vào lớn hơn $10$ thì cho kết quả nhỏ hơn $\frac1{10}$, đầu vào lớn hơn $1000$ thì cho kết quả nhỏ hơn $\frac1{1000}$. Vậy ảnh của nó hội tụ đến $0$. Ở trường người ta nói $\frac1x$ tiến về $0$ khi $x$ tiến ra vô cực. Có thể đọc chữ "vô cực" ấy là một bộ lọc, và thế là khỏi ai phải chỉ xem nó ở đâu.
 
-Bây giờ mới rõ vì sao họa sĩ thích trò này. Khuôn tô cắt một lần, rồi đem tô được bao nhiêu bức tường. Chỉ cần đúng một câu, "ảnh của bộ lọc hội tụ đến $q$". Mỗi lần chỉ việc đặt xuống dưới một bộ lọc khác.
+Bây giờ mới rõ vì sao họa sĩ thích trò này. Khuôn tô cắt một lần, rồi đem tô được bao nhiêu bức tường. Chỉ cần đúng một câu, "ảnh của bộ lọc hội tụ đến giới hạn $q$". Gặp loại giới hạn khác thì đặt xuống dưới một bộ lọc khác.
 
 | Giới hạn | Cơ sở bộ lọc ở phía đầu vào |
 |---|---|
 | của một dãy | mọi số kể từ $n$ |
 | của một lưới | mọi trang đứng sau $\alpha$ |
-| của $f(x)$ khi $x$ tiến ra vô tận | mọi tia $(r,\infty)$ |
+| của $f(x)$ khi $x$ tiến ra vô cực | mọi tia $(r,\infty)$ |
 | của $f(x)$ khi $x$ tiến về $a$, với $x\ne a$ | mọi vòng quanh $a$, bỏ $a$ ra |
-| cũng thế, nhưng chỉ từ bên phải | mọi khoảng $(a,a+r)$ với $r>0$ |
+| cũng thế, nhưng chỉ từ bên phải | mọi số giữa $a$ và $a+r$, với mỗi $r>0$ |
 | của một tổng không có thứ tự | mọi xấp chứa xấp $K$ |
 
 ## Con đường đã đi
@@ -127,15 +127,15 @@ Victor mượn được rây, hớn hở ra về theo lối phòng để thức 
 
 ## Bí mật toán học
 
-> **Bộ lọc.** Một bộ lọc trên tập $X$ là một bộ $\mathcal F$ các tập con của $X$ có $X\in\mathcal F$ và $\varnothing\notin\mathcal F$, sao cho từ $A,B\in\mathcal F$ suy ra $A\cap B\in\mathcal F$, và từ $A\in\mathcal F$ cùng $A\subseteq B\subseteq X$ suy ra $B\in\mathcal F$.
+> **Bộ lọc.** Một bộ lọc trên tập $X$ là một họ $\mathcal F$ các tập con của $X$ có $X\in\mathcal F$ và $\varnothing\notin\mathcal F$, sao cho từ $A,B\in\mathcal F$ suy ra $A\cap B\in\mathcal F$, và từ $A\in\mathcal F$ cùng $A\subseteq B\subseteq X$ suy ra $B\in\mathcal F$.
 >
-> **Cơ sở.** Cơ sở bộ lọc là một bộ các tập hợp, trong bộ có ít nhất một tập và không có tập rỗng, sao cho phần chung của hai tập bất kỳ trong bộ chứa một tập thứ ba của bộ. Các tập chứa một tập của cơ sở làm thành một bộ lọc.
+> **Cơ sở.** Cơ sở bộ lọc là một họ tập hợp, trong họ có ít nhất một tập và không có tập rỗng, sao cho phần chung của hai tập bất kỳ trong họ chứa một tập của họ. Các tập chứa một tập của cơ sở làm thành một bộ lọc.
 >
 > **Hội tụ.** $\mathcal F\to p$ nghĩa là $\mathcal N(p)\subseteq\mathcal F$. Điểm $p$ là điểm tụ nếu mọi lân cận của $p$ đều có điểm chung với mọi tập của $\mathcal F$, và điều này đúng khi và chỉ khi có một bộ lọc mịn hơn $\mathcal G\supseteq\mathcal F$ hội tụ đến $p$.
 >
 > **Bao đóng, liên tục, giới hạn.** $p\in\overline A$ khi và chỉ khi có một bộ lọc với $A\in\mathcal F$ hội tụ đến $p$. Ánh xạ $f$ liên tục tại $p$ khi và chỉ khi $f(\mathcal N(p))\to f(p)$. Một không gian là Hausdorff khi và chỉ khi bộ lọc nào cũng có nhiều nhất một giới hạn.
 
-Ký hiệu $\varnothing$ là tập rỗng, $A\cap B$ là phần chung của $A$ và $B$, còn $A\subseteq B$ nói rằng $B$ chứa trọn $A$. Ảnh là $f(\mathcal F)=\{B:f^{-1}(B)\in\mathcal F\}$, trong đó $f^{-1}(B)$ là tập mọi đầu vào dẫn tới $B$. Chữ cái uốn tròn như $\mathcal F$ chỉ một bộ các tập hợp.
+Ký hiệu $\varnothing$ là tập rỗng, $A\cap B$ là phần chung của $A$ và $B$, còn $A\subseteq B$ nói rằng $B$ chứa trọn $A$. Ảnh là $f(\mathcal F)=\{B:f^{-1}(B)\in\mathcal F\}$, trong đó $f^{-1}(B)$ là tập mọi đầu vào dẫn tới $B$. Chữ cái uốn tròn như $\mathcal F$ chỉ một họ tập hợp.
 
 ## Sổ tay của Alice
 
@@ -160,6 +160,6 @@ Ký hiệu $\varnothing$ là tập rỗng, $A\cap B$ là phần chung của $A$ 
 
 ## Ghi chú lịch sử
 
-**Năm trăm mười hai câu.** Sách giáo khoa có nhiều loại giới hạn: từ bên trái, từ bên phải, có hoặc không kể chính điểm ấy, ra vô tận. Các tác giả của "Mathematics in Lean", một cuốn sách về những chứng minh được máy tính kiểm tra, đã ngồi đếm. Họ lấy tám cách để $x$ đi tới một nơi và tám cách cho $f(x)$, thành ra 64 loại giới hạn. Nếu nối một giới hạn với một giới hạn nữa thì đã có $8\cdot8\cdot8=512$ quy tắc phải chứng minh. Trên lớp, người ta chứng minh hai ba quy tắc rồi bảo những cái còn lại cũng tương tự. Máy tính thì muốn biết "tương tự" nghĩa là gì. Các tác giả trả lời bằng lý thuyết bộ lọc, theo cách trình bày của Bourbaki. Khi ấy một chứng minh là đủ cho cả 512 quy tắc, như chiếc khuôn tô của Victor.
+**Năm trăm mười hai câu.** Sách giáo khoa có nhiều loại giới hạn: từ bên trái, từ bên phải, có hoặc không kể chính điểm ấy, ra vô cực. Các tác giả của "Mathematics in Lean", một cuốn sách về những chứng minh được máy tính kiểm tra, đã ngồi đếm. Họ lấy tám cách để $x$ đi tới một nơi và tám cách cho $f(x)$, thành ra 64 loại giới hạn. Nếu nối một giới hạn với một giới hạn nữa thì đã có $8\cdot8\cdot8=512$ quy tắc phải chứng minh. Trên lớp, người ta chứng minh hai ba quy tắc rồi bảo những cái còn lại cũng tương tự. Máy tính thì muốn biết "tương tự" nghĩa là gì. Các tác giả trả lời bằng lý thuyết bộ lọc, theo cách trình bày của Bourbaki. Khi ấy một chứng minh là đủ cho cả 512 quy tắc, như chiếc khuôn tô của Victor: nếu một cỗ máy đưa bộ lọc thứ nhất tới bộ lọc thứ hai, và cỗ máy khác đưa bộ lọc thứ hai tới bộ lọc thứ ba, thì hai máy nối nhau đưa bộ lọc thứ nhất tới bộ lọc thứ ba.
 
 *Nguồn: J. Avigad và P. Massot, "Mathematics in Lean", chương 11, Topology.*

@@ -13,15 +13,15 @@ Vậy Oliver được giao chép mỗi cuốn nhật ký thành một xấp gi�
 
 Có lần ông Moore đi quanh một cái giếng cổ theo đường xoắn ốc. Tối ngày thứ $n$, ông cắm trại cách giếng $\frac1n$ dặm. Oliver lấy một tờ giấy cho trang thứ nhất, đánh dấu lên đó mọi chỗ được ghi kể từ trang $1$. Trên tờ tiếp theo cậu đánh dấu mọi chỗ kể từ trang $2$, và cứ thế đi hết cuốn sách. Một tờ như vậy là một **đuôi** của cuốn nhật ký.
 
-![Hình 1. Những chỗ ông Moore cắm trại quanh giếng. Các miền tô màu chứa đuôi kể từ trang 1, trang 3 và trang 6. Vòng nét đứt có bán kính 1/5 dặm, và cả cái đuôi kể từ trang 6 nằm trong đó.](figs/01-vi.svg)
+![Hình 1. Những chỗ ông Moore cắm trại quanh giếng. Các miền tô màu chứa đuôi kể từ trang 1, trang 3 và trang 6. Đuôi chỉ là những chỗ cắm trại, còn miền tô màu cho thấy chúng trải rộng đến đâu. Vòng nét đứt có bán kính 1/5 dặm, và cả cái đuôi kể từ trang 6 nằm trong đó.](figs/01-vi.svg)
 
-Các đuôi làm thành một cơ sở bộ lọc. Không đuôi nào trống, vì trang nào cũng có ghi một chỗ. Còn hai đuôi, một kể từ trang $\alpha$, một kể từ trang $\beta$, thì có một trang chung đứng sau, và đuôi kể từ trang này nằm trong cả hai. Vậy chiếc rây của Victor cứ việc giữ mọi tờ chứa một đuôi. Khi nào nó giữ tập $A$? Đúng khi kể từ một trang nào đó, cuốn nhật ký ở hẳn trong $A$.
+Các đuôi làm thành một cơ sở bộ lọc. Không đuôi nào trống, vì trang nào cũng có ghi một chỗ. Còn hai đuôi, một kể từ trang $\alpha$, một kể từ trang $\beta$, thì có một trang chung đứng sau, và đuôi kể từ trang này nằm trong cả hai. Vậy chiếc rây của Victor cứ việc giữ mọi tờ chứa một đuôi, và cả xấp những tờ được giữ thì đặt lên giá bên phải. Khi nào nó giữ tập $A$? Đúng khi kể từ một trang nào đó, cuốn nhật ký ở hẳn trong $A$.
 
-Cần biết có thế thôi. Nhật ký nói: "Với mọi lân cận của $p$, kể từ một trang nào đó, mọi điểm được ghi đều nằm trong lân cận ấy." Chiếc rây nói: "Lân cận nào của $p$ tôi cũng giữ." Đó là một câu trong hai thứ tiếng. Kể từ trang $6$, ông Moore cắm trại trong vòng bán kính $\frac15$ dặm, nên cái vòng được giữ. Giá bên trái và giá bên phải luôn kể ra những giới hạn như nhau.
+Chỉ cần biết thế là đủ. Nhật ký nói: "Với mọi lân cận của $p$, kể từ một trang nào đó, mọi điểm được ghi đều nằm trong lân cận ấy." Chiếc rây nói: "Lân cận nào của $p$ tôi cũng giữ." Đó là một câu trong hai thứ tiếng. Kể từ trang $6$, ông Moore cắm trại trong vòng bán kính $\frac15$ dặm, nên cái vòng được giữ. Giá bên trái và giá bên phải luôn kể ra những giới hạn như nhau.
 
 ## Mười năm, một tờ giấy
 
-Rồi đến một cuốn nhật ký mà ông Moore quý lắm. Suốt mười năm ông đi đi về về giữa lều $0$ và lều $1$, tối nào cũng ghi mình ngủ ở lều nào. Còn hai cuốn nữa cũng thuộc loại này, do các hội viên khác viết.
+Rồi đến một cuốn nhật ký mà ông Moore quý lắm. Suốt mười năm ông đi đi về về giữa lều $0$ và lều $1$, tối nào cũng ghi mình ngủ ở lều nào. Ông định cứ thế đi mãi mãi, và trong truyện này ta chiều ông. Còn hai cuốn nữa cũng thuộc loại này, do các hội viên khác viết.
 
 | Nhật ký | Căn lều mỗi tối | Đuôi nào cũng là | Chiếc rây giữ |
 |---|---|---|---|
@@ -39,7 +39,7 @@ Rồi đến một cuốn nhật ký mà ông Moore quý lắm. Suốt mười n
 | Mười năm đi rồi về,
 | Hai căn lều, một lối.
 | Viết đầy mười cuốn sổ,
-| Nhét căng bao đem tới.
+| Ông khệ nệ mang tới.
 |
 | Dốc ra, còn một tờ,
 | Cả mười năm gọn lại:
@@ -47,17 +47,17 @@ Rồi đến một cuốn nhật ký mà ông Moore quý lắm. Suốt mười n
 | Ông Moore ngồi ngẩn mãi.
 :::
 
-Những gì đã mất không làm hại gì đến giới hạn. Nếu hai căn lều ở cách nhau thì cả ba cuốn đều không có giới hạn, và cả ba có cùng hai điểm tụ. Điểm $p$ là điểm tụ của một cuốn nhật ký nếu sau trang nào cũng còn một trang ghi một điểm nằm trong lân cận của $p$ mà bạn chọn. Nói cách khác, lân cận nào cũng có điểm chung với mọi cái đuôi. Điểm tụ của chiếc rây đúng là như vậy.
+Những gì đã mất không làm hại gì đến giới hạn. Nếu hai căn lều ở cách nhau thì cả ba cuốn đều không có giới hạn, và cả ba có cùng hai điểm tụ. Thế nào là điểm tụ $p$ của một cuốn nhật ký? Bạn chọn lân cận nào của $p$, giở tới trang nào, thì về sau vẫn còn một trang ghi điểm nằm trong lân cận ấy. Nói cách khác, lân cận nào cũng có điểm chung với mọi cái đuôi. Mà tờ nào được giữ cũng chứa một đuôi, nên lân cận ấy có điểm chung với mọi tờ được giữ. Vậy $p$ là điểm tụ của chiếc rây. (Nói rằng $p$ nằm trong bao đóng của mọi tờ được giữ thì cũng thế.)
 
 ## Từ chiếc rây về nhật ký
 
 Phần việc của Alice khó hơn, vì chẳng ai bảo cô phải lấy gì làm số trang. Cô thử một xấp nhỏ trước. Trên ba viên đá $a,b,c$, chiếc rây giữ $\{a,b\}$ và $\{a,b,c\}$. Nó nói: hoặc $a$ hoặc $b$.
 
-"Mỗi tờ một trang," Oliver mách, "trên trang ghi một điểm bất kỳ của tờ ấy." Tờ nhỏ hơn thì đứng sau. Vậy với $\{a,b,c\}$ cô ghi $c$, với $\{a,b\}$ cô ghi $a$, thế là xong cuốn sách. Cô dịch ngược lại ngay cho chắc. Kể từ trang cuối, trong sách chỉ còn $a$. Vậy chiếc rây phải giữ cả $\{a\}$, mà trước đây nó có giữ thế bao giờ. Cuốn nhật ký quả quyết nhiều hơn xấp giấy. Ai chỉ ghi một điểm của mỗi tờ là đã chọn mất rồi, và chọn rồi thì về sau không gỡ ra được.
+"Mỗi tờ một trang," Oliver mách, "trên trang ghi một điểm bất kỳ của tờ ấy." Tờ nhỏ hơn thì đứng sau. Vậy với $\{a,b,c\}$ cô ghi $c$, với $\{a,b\}$ cô ghi $a$, thế là xong cuốn sách. Cô dịch ngược lại ngay cho chắc. Kể từ trang cuối, trong sách chỉ còn $a$. Vậy chiếc rây phải giữ cả $\{a\}$, mà nó có bao giờ giữ tờ ấy đâu. Cuốn nhật ký quả quyết nhiều hơn xấp giấy. Ai chỉ ghi một điểm của mỗi tờ là đã chọn mất rồi, và chọn rồi thì về sau không gỡ ra được.
 
 ![Hình 3. Mỗi tờ một điểm. Dịch ngược lại thì được một chiếc rây giữ cả {a} và {a, c}. Nó biết nhiều hơn chiếc ban đầu.](figs/03-vi.svg)
 
-Thế thì không được bỏ sót điểm nào của tờ. Mỗi tờ có bao nhiêu điểm, Alice viết bấy nhiêu trang. Số trang bây giờ là một cặp $(x,A)$: một tờ được giữ $A$ và một điểm $x$ trên tờ ấy. Trên trang ghi $x$. Trang $(y,B)$ **đứng sau** trang $(x,A)$ nếu tờ $B$ nằm trong tờ $A$.
+Thế thì không được bỏ sót điểm nào của tờ. Mỗi tờ có bao nhiêu điểm, Alice viết bấy nhiêu trang. Số trang bây giờ là một cặp $(x,A)$: một tờ $A$ trong rây và một điểm $x$ trên tờ ấy. Trên trang ghi $x$. Trang $(y,B)$ **đứng sau** trang $(x,A)$ nếu tờ $B$ nằm trong tờ $A$.
 
 | Số trang | Trên trang ghi | Kể từ trang này gặp |
 |---|---|---|
@@ -71,13 +71,13 @@ Hai trang cuối thì trang này đứng sau trang kia, mà trang kia cũng đ�
 
 ![Hình 4. Năm trang. Trong cùng một khung, trang nào cũng đứng sau mọi trang còn lại. Các trang ở khung dưới đứng sau mọi trang ở khung trên.](figs/04-vi.svg)
 
-Hai trang $(x,A)$ và $(y,B)$ có luôn có một trang chung đứng sau không? Lấy phần chung $A\cap B$. Chiếc rây giữ phần chung ấy, nên nó không trống, và trên đó có một điểm $z$. Trang $(z,A\cap B)$ đứng sau cả hai. Ở đây các luật của chiếc rây đều phải ra tay, thế mà Alice cứ tưởng người ta đặt ra chúng chỉ để làm khổ Oliver.
+Hai trang $(x,A)$ và $(y,B)$ có luôn có một trang chung đứng sau không? Lấy phần chung $A\cap B$. Chiếc rây giữ phần chung ấy, nên nó không trống, và trên đó có một điểm $z$. Trang $(z,A\cap B)$ đứng sau cả hai. Luật phần chung và luật cấm tờ trống đều phải ra tay, thế mà Alice cứ tưởng người ta đặt ra chúng chỉ để làm khổ Oliver.
 
 ## Sang rồi về
 
 Giờ đến lúc thử. Lấy một trang $(x,A)$ bất kỳ. Kể từ đó gặp những điểm nào? Trang đứng sau thì có tờ nằm trong $A$, nên chỉ gặp điểm của $A$. Mà điểm $y$ nào của $A$ cũng gặp, vì có trang $(y,A)$, và trang này đứng sau, do $A$ nằm trong $A$. Vậy cái đuôi kể từ trang $(x,A)$ đúng là $A$. Các đuôi của cuốn nhật ký mới đúng là những tờ được giữ. Từ chiếc rây sang nhật ký rồi trở về, ta gặp lại đúng chiếc rây cũ, không sai một tờ.
 
-Theo chiều ngược lại thì không được như thế. Ông Moore đem mười năm của mình sang giá bên phải, rồi Alice chép tờ giấy duy nhất ấy trở lại thành nhật ký. Tờ có hai căn lều thì cho hai trang, $(0,\{0,1\})$ và $(1,\{0,1\})$. Bà thư ký thích mê cuốn sách mỏng. Ông Moore xin một chiếc ghế.
+Đi chiều kia thì khác. Ông Moore đem mười năm của mình sang giá bên phải, rồi Alice chép tờ giấy duy nhất ấy trở lại thành nhật ký. Tờ có hai căn lều thì cho hai trang, $(0,\{0,1\})$ và $(1,\{0,1\})$. Bà thư ký thích mê cuốn sách mỏng. Ông Moore xin một chiếc ghế để ngồi cho khỏi ngã.
 
 ![Hình 5. Hàng trên, từ chiếc rây sang nhật ký rồi về: vẫn chiếc rây ấy. Hàng dưới, từ nhật ký sang chiếc rây rồi về: một cuốn nhật ký khác, có cùng giới hạn và cùng điểm tụ.](figs/05-vi.svg)
 
@@ -91,10 +91,10 @@ Vậy mà về chuyện tới nơi, hai trang nói được đúng bằng mườ
 | Giá bên phải đã quên lâu,
 | Chỉ còn một xấp, ngày đâu mất rồi.
 |
-| Hỏi rằng đường ấy tới nơi
-| Nào không, hai giá trả lời giống nhau.
-| Nghỉ đâu, mất mấy đêm thâu,
-| Xin sang bên trái, phải đâu biết gì.
+| Đem câu này hỏi đôi nơi:
+| "Ông Moore đã tới đích rồi hay chưa?"
+| Giá nào cũng cất tiếng thưa
+| Một câu giống hệt, chẳng thừa chẳng sai.
 :::
 
 ## Ít trang hơn, nhiều tờ hơn
@@ -106,7 +106,7 @@ Giả sử từ cuốn $1,0,1,0,\ldots$ của ông anh họ, ông Moore chỉ ch
 | của ông anh họ | đủ cả | $\{0,1\}$ |
 | bản chép lại | chỉ trang chẵn | $\{0\}$ và $\{0,1\}$ |
 
-Xấp giấy lại dày lên. Ít trang hơn thì ít chuyện xảy ra hơn, nên nhiều điều thành chắc chắn hơn. Nói chung, điều gì đúng với cuốn nhật ký kể từ một trang nào đó, thì cũng đúng với mọi lưới con, kể từ một trang nào đó của lưới con. Vậy chiếc rây của lưới con mịn hơn chiếc rây của cuốn nhật ký. Chiều kia cũng đúng: với mỗi chiếc rây mịn hơn, có thể trích từ cuốn nhật ký ra một lưới con cho đúng chiếc rây ấy. "Có một lưới con đi tới $p$" và "có một bộ lọc mịn hơn đi tới $p$" lại là một câu trong hai thứ tiếng.
+Xấp giấy lại dày lên. Ít trang hơn thì ít chuyện xảy ra hơn, nên nhiều điều thành chắc chắn hơn. Nói chung, điều gì đúng với cuốn nhật ký kể từ một trang nào đó, thì cũng đúng với mọi lưới con, kể từ một trang nào đó của lưới con. Vậy chiếc rây của lưới con mịn hơn chiếc rây của cuốn nhật ký. Chiều kia cũng đúng: đưa ra chiếc rây mịn hơn nào, ta cũng trích được từ nhật ký một lưới con có đúng chiếc rây ấy. Lấy một tờ $A$ trong chiếc rây mịn hơn, chép những trang $\alpha$ ghi điểm nằm trên $A$, và đánh số chúng là $(\alpha,A)$. Giở xa đến đâu cũng còn những trang như thế, vì chiếc rây mịn hơn cũng giữ các đuôi, nên $A$ có điểm chung với mọi đuôi. Gộp hết các trang đã chép thì được một lưới con, và chiếc rây của nó đúng là chiếc mịn hơn kia. Vậy có lưới con đi tới $p$ khi và chỉ khi có bộ lọc mịn hơn đi tới $p$.
 
 ![Hình 6. Nhật ký của ông anh họ và bản chép các trang chẵn, bên cạnh là chiếc rây của mỗi cuốn. Cuốn ngắn hơn có chiếc rây giữ nhiều hơn.](figs/06-vi.svg)
 
@@ -114,9 +114,9 @@ Xấp giấy lại dày lên. Ít trang hơn thì ít chuyện xảy ra hơn, n�
 
 Bấy giờ bà thư ký muốn đốt bớt một giá. Nhưng giá nào cũng làm được một việc mà giá kia làm rất vụng.
 
-Với nhật ký thì tính toán được. Nếu hai cuốn có cùng bộ số trang, các số được ghi là $x_\alpha\to p$ và $y_\alpha\to q$, thì cứ cộng từng trang với nhau là được $x_\alpha+y_\alpha\to p+q$. Một chứng minh về dãy thường chỉ cần viết $\alpha$ thay cho $n$ là xong. Còn túi hóa đơn thì từ lúc ra đời đã là nhật ký.
+Với nhật ký thì tính toán được. Nếu hai cuốn có cùng bộ số trang, các số được ghi là $x_\alpha\to p$ và $y_\alpha\to q$, thì cứ cộng từng trang với nhau là được $x_\alpha+y_\alpha\to p+q$. Một chứng minh về dãy thường chỉ cần viết $\alpha$ thay cho $n$ là xong. Còn túi hóa đơn thì vốn đã là nhật ký rồi.
 
-Với chiếc rây thì không phải chọn. Để tới tấm thẻ đỏ, ông Moore phải chọn cho mỗi lân cận một thẻ trắng, còn Victor thì lấy tất. Lại có thể nhìn bao quát mọi chiếc rây trên một không gian $X$. Mỗi chiếc là một tập gồm những tập con của $X$, nên tất cả gộp lại cũng thành một tập hợp, và ta hỏi được chiếc nào chứa chiếc nào. Tất cả các cuốn nhật ký thì không gộp thành một tập hợp được, vì luôn còn những kiểu số trang dài hơn nữa. Vậy ai muốn tìm chiếc lớn nhất thì phải sang giá bên phải.
+Với chiếc rây thì không phải chọn. Để tới tấm thẻ đỏ, ông Moore phải chọn cho mỗi lân cận một thẻ trắng, còn Victor thì lấy tất. Lại có thể nhìn bao quát mọi chiếc rây trên một không gian $X$. Mỗi chiếc là một tập gồm những tập con của $X$, nên tất cả nằm gọn trên một giá, và ta hỏi được chiếc nào chứa chiếc nào. Với các cuốn nhật ký thì giá dài mấy cũng không đủ, vì cái gì có trước có sau cũng đem làm số trang được. Vậy có ngày nào bạn đi tìm một xấp giấy không thêm được tờ nào nữa thì hãy tìm ở giá bên phải.
 
 Alice treo lên cửa một cuốn từ điển.
 
@@ -133,7 +133,7 @@ Alice treo lên cửa một cuốn từ điển.
 
 ![Hình 7. Từ giá bên trái sang giá bên phải rồi trở về.](figs/07-vi.svg)
 
-Tối đến, Oliver ngồi giữa hai giá sách, chép lại những bản đã chép. Cậu lấy các trang chẵn, rồi cứ hai trang trong số ấy lấy một, rồi lại hai trang lấy một. Nhật ký mỏng dần, còn xấp giấy bên phải thì dày lên toàn những điều chắc chắn. Cậu muốn biết chuyện này có chỗ dừng không. Một chiếc rây không thể thêm vào được gì nữa thì trông như thế nào?
+Tối đến, Oliver ngồi giữa hai giá sách, chép lại những bản đã chép. Cậu lấy các trang chẵn, rồi cứ hai trang trong số ấy lấy một, rồi lại hai trang lấy một. Với cuốn của ông anh họ thì chép một lần là hết chuyện, vì chỉ còn lại lều $0$. Nhưng với cuốn $1,2,3,4,\ldots$ thì chép lần nào xấp giấy bên phải cũng dày thêm. Cậu muốn biết chuyện này có chỗ dừng không. Một chiếc rây không thể thêm vào được gì nữa thì trông như thế nào?
 
 ## Bí mật toán học
 
@@ -169,6 +169,6 @@ Hãy đọc $T_\alpha$ là "mọi điểm được ghi kể từ trang $\alpha$"
 
 ## Ghi chú lịch sử
 
-**Cuốn sách viết xong ở nơi khác.** Giá sách bên trái mang tên "lưới" là nhờ J. L. Kelley. Đại học California đòi mọi người làm việc ở trường phải tuyên thệ rằng mình chưa bao giờ là đảng viên Đảng Cộng sản. Kelley đúng là chưa bao giờ, nhưng ông không chịu thề, và năm 1950 ông mất việc. Ông tìm được một chỗ hai năm ở đại học Tulane, và ở đó ông viết xong cuốn "General Topology", ra mắt năm 1955. Nhiều thế hệ sinh viên đã nhờ cuốn sách ấy mà học cách đi cùng lưới. Cuối năm 1952, tòa án tuyên bố lời thề ấy trái hiến pháp, và năm 1953 Kelley trở lại Berkeley. Còn về bộ lọc, trang 83 của cuốn sách ghi công cho Henri Cartan ở Pháp. Vậy là trong cuốn ấy, hai giá sách đã đứng cạnh nhau.
+**Cuốn sách của người bị đuổi việc.** Giá sách bên trái mang tên "lưới" là nhờ J. L. Kelley. Đại học California đòi mọi người làm việc ở trường phải tuyên thệ rằng mình chưa bao giờ là đảng viên Đảng Cộng sản. Kelley đúng là chưa bao giờ, nhưng ông không chịu thề, và năm 1950 ông mất việc. Ông tìm được một chỗ hai năm ở đại học Tulane, và ở đó ông viết xong cuốn "General Topology", ra mắt năm 1955. Nhiều thế hệ sinh viên đã nhờ cuốn sách ấy mà học cách đi cùng lưới. Tháng 10 năm 1952, tòa án cao nhất của California phán rằng trường không có quyền tự đặt ra lời thề riêng, vì đó là việc của tiểu bang, và năm 1953 Kelley trở lại Berkeley. Còn về chữ "filter", tức bộ lọc, trang 83 của cuốn sách dẫn tới Henri Cartan ở Pháp.
 
-*Nguồn: J. J. O'Connor và E. F. Robertson, "John Leroy Kelley", MacTutor History of Mathematics Archive; J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (F)".*
+*Nguồn: J. J. O'Connor và E. F. Robertson, "John Leroy Kelley", MacTutor History of Mathematics Archive; J. S. Caragozian, "The University of California's Loyalty Oath Fight", California Supreme Court Historical Society; J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (F)".*

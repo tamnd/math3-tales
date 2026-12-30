@@ -13,15 +13,15 @@ So Oliver was told to write each journal over into a heap, and Alice each heap i
 
 Mr Moore once walked round an old well in a spiral. On the evening of day $n$ he camped $\frac1n$ mile from the well. Oliver took a sheet for the first page and marked on it all places noted from page $1$ on. On the next sheet he marked all places from page $2$ on, and so he went through the book. Such a sheet is a **tail** of the journal.
 
-![Figure 1. Moore's camps round the well. The shaded areas hold the tails from page 1, page 3 and page 6. The dashed ring has the radius 1/5 mile, and the whole tail from page 6 lies in it.](figs/01-en.svg)
+![Figure 1. Moore's camps round the well. The shaded areas hold the tails from page 1, page 3 and page 6. A tail is only the camps, and the shading shows how far they reach. The dashed ring has the radius 1/5 mile, and the whole tail from page 6 lies in it.](figs/01-en.svg)
 
-The tails are a filter base. None of them is empty, because on each page there is a note. And two tails, from page $\alpha$ and from page $\beta$, have a common later page, whose tail lies in both. So Victor's sieve may keep everything that contains a tail. When does it keep a set $A$? Exactly when the journal is in $A$ from some page on.
+The tails are a filter base. None of them is empty, because on each page there is a note. And two tails, from page $\alpha$ and from page $\beta$, have a common later page, whose tail lies in both. So Victor's sieve may keep everything that contains a tail, and this whole heap goes on the right shelf. When does it keep a set $A$? Exactly when the journal is in $A$ from some page on.
 
-That is all one has to know. "From some page on, all notes are in each neighbourhood of $p$" says the journal. "The sieve keeps each neighbourhood of $p$" says the sieve. It is one sentence in two languages. In the ring with the radius $\frac15$ mile Moore camps from page $6$ on, and so the ring is kept. The left shelf and the right one always name the same limits.
+Now hear them both. "From some page on, all notes are in each neighbourhood of $p$" says the journal. "The sieve keeps each neighbourhood of $p$" says the sieve. It is one sentence in two languages. In the ring with the radius $\frac15$ mile Moore camps from page $6$ on, and so the ring is kept. The left shelf and the right one always name the same limits.
 
 ## Ten years, one sheet
 
-Now came a journal of which Mr Moore was fond. For ten years he had gone to and fro between hut $0$ and hut $1$, and each evening he had noted the hut. There are two more journals of this kind, by other members.
+Now came a journal of which Mr Moore was fond. For ten years he had gone to and fro between hut $0$ and hut $1$, and each evening he had noted the hut. He meant to go on like this for ever, and in this tale we let him. There are two more journals of this kind, by other members.
 
 | Journal | Hut on each evening | Each tail | The sieve keeps |
 |---|---|---|---|
@@ -43,11 +43,11 @@ Now came a journal of which Mr Moore was fond. For ten years he had gone to and 
 |
 | We turned the sack, and out there fell
 |     One sheet, and that was all:
-| "He's here or there, we cannot tell,
-|     In spring as in the fall."
+| "He's here or there, and who can tell?"
+|     Moore leaned against the wall.
 :::
 
-What was lost does no harm to the limits. No journal of the three has one, if the two huts lie apart, and all three have the same two cluster points. A point $p$ is a cluster point of a journal if in each neighbourhood of $p$ there is a note after each page. In other words, each neighbourhood meets each tail. That is just what a cluster point of the sieve is.
+What was lost does no harm to the limits. No journal of the three has one, if the two huts lie apart, and all three have the same two cluster points. A point $p$ is a cluster point of a journal if in each neighbourhood of $p$ there is a note after each page. In other words, each neighbourhood meets each tail. Then it also meets each kept sheet, because in each kept sheet there lies a tail. So $p$ is a cluster point of the sieve. (That $p$ is in the closure of each kept sheet says the same.)
 
 ## From the sieve to the journal
 
@@ -71,13 +71,13 @@ The last two pages are each later than the other. That looks odd in a book, but 
 
 ![Figure 4. The five pages. Within a box each page is later than each other one. The pages of the lower box are later than all pages of the upper box.](figs/04-en.svg)
 
-Do two pages $(x,A)$ and $(y,B)$ always have a common later one? Take the overlap $A\cap B$. The sieve keeps it, so it is not empty, and there is a point $z$ on it. The page $(z,A\cap B)$ is later than both. All rules of the sieve have been needed here, and Alice had thought they were there only to annoy Oliver.
+Do two pages $(x,A)$ and $(y,B)$ always have a common later one? Take the overlap $A\cap B$. The sieve keeps it, so it is not empty, and there is a point $z$ on it. The page $(z,A\cap B)$ is later than both. The rule of the overlap and the rule against the empty sheet have both been needed here, and Alice had thought they were there only to annoy Oliver.
 
 ## There and back
 
 Now for the test. Take any page $(x,A)$. Which notes come from there on? Later pages have sheets that lie in $A$, so only points of $A$ come. And each point $y$ of $A$ does come, for the page $(y,A)$ is there, and it is later, since $A$ lies in $A$. So the tail from the page $(x,A)$ is exactly $A$. The tails of the new journal are exactly the kept sheets. From the sieve to the journal and back again one gets the same sieve, sheet for sheet.
 
-In the other direction it is not so. Mr Moore brought his ten years to the right shelf, and Alice wrote the one sheet back into a journal. A sheet with two huts on it gives two pages, $(0,\{0,1\})$ and $(1,\{0,1\})$. The secretary was delighted with the slim volume. Moore asked for a chair.
+In the other direction it is not so. Mr Moore brought his ten years to the right shelf, and Alice wrote the one sheet back into a journal. A sheet with two huts on it gives two pages, $(0,\{0,1\})$ and $(1,\{0,1\})$. The secretary was delighted with the slim volume. Moore asked for a chair, so as not to fall down.
 
 ![Figure 5. Above, from the sieve to the journal and back: the same sieve. Below, from the journal to the sieve and back: another journal, with the same limits and the same cluster points.](figs/05-en.svg)
 
@@ -106,7 +106,7 @@ Suppose that Moore copies only the pages with even numbers from the journal $1,0
 | of the cousin | all | $\{0,1\}$ |
 | copied | only the even ones | $\{0\}$ and $\{0,1\}$ |
 
-The heap has grown. With fewer pages less can happen, so more is certain. In general, what a journal does from some page on, each subnet does too, from one of its pages on. So the sieve of a subnet is finer than the sieve of the journal. It also works the other way: for each finer sieve one can cut a subnet out of the journal which has exactly this sieve. "A subnet goes to $p$" and "a finer filter goes to $p$" are again one sentence in two languages.
+The heap has grown. With fewer pages less can happen, so more is certain. In general, what a journal does from some page on, each subnet does too, from one of its pages on. So the sieve of a subnet is finer than the sieve of the journal. It also works the other way. If somebody hands you a finer sieve, take a sheet $A$ from it, copy the pages $\alpha$ whose note lies on $A$, and give them the numbers $(\alpha,A)$. However far you turn, there are such pages, because the finer sieve keeps the tails too, and so $A$ overlaps each tail. All these copies together are a subnet, and its sieve is exactly the finer one. So a subnet goes to $p$ exactly when a finer filter does.
 
 ![Figure 6. The cousin's journal and the copy of its even pages, each with its sieve. The shorter journal has the larger sieve.](figs/06-en.svg)
 
@@ -116,7 +116,7 @@ The secretary now wanted to burn one of the shelves. But each of them can do som
 
 One can calculate with journals. If two journals have the same page numbers, with notes $x_\alpha\to p$ and $y_\alpha\to q$ that are real numbers, one adds them page by page and gets $x_\alpha+y_\alpha\to p+q$. For a proof about sequences one often has only to write $\alpha$ instead of $n$. The bag of bills was a journal by birth.
 
-With sieves one need not choose. For the red card Moore had to pick a white card for each neighbourhood, and Victor took them all. And one can overlook the sieves on a space $X$. Each of them is a set of subsets of $X$, so all of them together form a set too, and one can ask which one contains which. All journals together do not form a set, for there are always still longer kinds of page numbers. So whoever looks for a largest one must go to the right shelf.
+With sieves one need not choose. For the red card Moore had to pick a white card for each neighbourhood, and Victor took them all. And one can overlook the sieves on a space $X$. Each of them is a set of subsets of $X$, so all of them lie together on one shelf, and one can ask which one contains which. For the journals no shelf is long enough, because anything that has a "later" may serve as page numbers. So if you ever look for a heap to which no further sheet can be added, look on the right.
 
 Alice hung a dictionary on the door.
 
@@ -133,7 +133,7 @@ Alice hung a dictionary on the door.
 
 ![Figure 7. From the left shelf to the right one and back.](figs/07-en.svg)
 
-In the evening Oliver sat between the shelves and made copies of copies. He took the even pages, then every second page of these, then again every second. The journals got thinner, and the heaps on the right got thicker with certainty. He wanted to know whether this comes to an end. What does a sieve look like to which nothing more can be added?
+In the evening Oliver sat between the shelves and made copies of copies. He took the even pages, then every second page of these, then again every second. With the journal of the cousin it was over after the first copy, for only the hut $0$ was left. But with the journal $1,2,3,4,\ldots$ the heap on the right grew with each copy. He wanted to know whether this comes to an end. What does a sieve look like to which nothing more can be added?
 
 ## The mathematical secret
 
@@ -169,6 +169,6 @@ Read $T_\alpha$ as "all notes from page $\alpha$ on". The sign $\in$ means "is a
 
 ## History notes
 
-**The book from the wrong university.** The left shelf owes its name to J. L. Kelley. The University of California demanded that everybody on its staff swear never to have been a member of the Communist Party. Kelley had never been one, but he refused to swear, and in 1950 he was dismissed. He found a place for two years at Tulane University, and there he completed his book "General Topology", which came out in 1955. Generations of students learnt from it to travel with nets. At the end of 1952 a court declared the oath unconstitutional, and in 1953 Kelley was back in Berkeley. For the word "filter" his book points, on page 83, to Henri Cartan in France. So both shelves already stood in it side by side.
+**The book from the wrong university.** The left shelf owes its name to J. L. Kelley. The University of California demanded that everybody on its staff swear never to have been a member of the Communist Party. Kelley had never been one, but he refused to swear, and in 1950 he was dismissed. He found a place for two years at Tulane University, and there he completed his book "General Topology", which came out in 1955. Generations of students learnt from it to travel with nets. In October 1952 the highest court of California ruled that the university had no right to demand an oath of its own, for that was a matter for the state, and in 1953 Kelley was back in Berkeley. For the word "filter" his book points, on page 83, to Henri Cartan in France.
 
-*Source: J. J. O'Connor and E. F. Robertson, "John Leroy Kelley", MacTutor History of Mathematics Archive; J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (F)".*
+*Source: J. J. O'Connor and E. F. Robertson, "John Leroy Kelley", MacTutor History of Mathematics Archive; J. S. Caragozian, "The University of California's Loyalty Oath Fight", California Supreme Court Historical Society; J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (F)".*

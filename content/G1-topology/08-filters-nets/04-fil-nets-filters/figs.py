@@ -6,7 +6,7 @@ RED = '#b3261e'
 DASH = 'stroke-dasharray="7 6"'
 TEXT = {
     'en': dict(
-        ring='ring of 1/5 mile', froms=['from page 1 on', 'from page 3 on', 'from page 6 on'], camp='a camp',
+        ring='ring of 1/5 mile', froms=['from page 1 on', 'from page 3 on', 'from page 6 on'], camp='a camp', well='the well',
         who=['Moore', 'his cousin', 'a lazy member'], one='one sheet', sieve='sieve', journal='journal', first='first sieve', back='on the way back',
         sheet='sheet', note='note', upper='pages for {a, b, c}', lower='pages for {a, b}', later='later',
         same='the same sieve', other='another journal', limits='same limits', ten='ten years', all='all pages', evens='even pages only', keeps='the sieve keeps',
@@ -20,7 +20,7 @@ TEXT = {
                 'Above the journal 1, 0, 1, 0 with one kept sheet. Below its even pages 0, 0, 0 with two kept sheets',
                 'Six steps: tails, ten years, pairs, there and back, fewer pages, a dictionary']),
     'vi': dict(
-        ring='vòng 1/5 dặm', froms=['kể từ trang 1', 'kể từ trang 3', 'kể từ trang 6'], camp='chỗ cắm trại',
+        ring='vòng 1/5 dặm', froms=['kể từ trang 1', 'kể từ trang 3', 'kể từ trang 6'], camp='chỗ cắm trại', well='cái giếng',
         who=['ông Moore', 'ông anh họ', 'người lười'], one='một tờ', sieve='chiếc rây', journal='nhật ký', first='chiếc rây ban đầu', back='dịch ngược lại',
         sheet='tờ', note='ghi', upper='các trang của {a, b, c}', lower='các trang của {a, b}', later='đứng sau',
         same='vẫn chiếc rây ấy', other='cuốn nhật ký khác', limits='cùng giới hạn', ten='mười năm', all='mọi trang', evens='chỉ trang chẵn', keeps='chiếc rây giữ',
@@ -71,9 +71,12 @@ def spiral(t, num):
     for n, o in ((1, .14), (3, .22), (6, .4)):
         s.path('M' + 'L'.join(f'{x:.1f} {y:.1f}' for x, y in hull(at[n - 1:])) + 'Z', BLUE, opacity=o)
     s.ring(x0, y0, u / 5, u / 5, ORANGE, 3, '7 6')
-    for k, (x, y) in enumerate(at[:40]):
+    for k, (x, y) in enumerate(at[:28]):
         s.dot(x, y, INK, 5 if k < 8 else 2.5)
-    for n, dx, dy in ((1, 15, 5), (2, -6, -12), (3, -15, 5), (4, -6, 22), (5, 12, 18), (6, 28, 6)):
+    s.line(at[5][0] + 7, at[5][1] + 1, at[5][0] + 38, at[5][1] + 6, INK, 1.4)
+    s.dot(x0, y0, INK, 7)
+    s.dot(x0, y0, '#fff', 4.6)
+    for n, dx, dy in ((1, 15, 5), (2, -6, -12), (3, -15, 5), (4, -6, 22), (5, 12, 18), (6, 48, 13)):
         s.text(at[n - 1][0] + dx, at[n - 1][1] + dy, n, size=15, bold=True)
     x = 440
     for k, (o, label) in enumerate(zip((.14, .32, .6), t['froms'], strict=True)):
@@ -84,6 +87,9 @@ def spiral(t, num):
     s.text(x + 44, 202, t['ring'], at='start', size=16)
     s.dot(x + 15, 240, INK, 5)
     s.text(x + 44, 246, t['camp'], at='start', size=16)
+    s.dot(x + 15, 284, INK, 7)
+    s.dot(x + 15, 284, '#fff', 4.6)
+    s.text(x + 44, 290, t['well'], at='start', size=16)
     return s
 
 
@@ -115,7 +121,8 @@ def single(t, num):
         s.text(256, y + 17, f'{t["note"]} {x}', at='start', size=16, bold=True)
     s.arrow(330, 118, 330, 152, INK, 2.4)
     s.text(342, 141, t['later'], at='start', size=14)
-    s.arrow(422, 186, 512, 150, GREY, 2.4)
+    s.arrow(422, 186, 510, 186, GREY, 2.4)
+    s.path('M528 56H518V248H528', 'none', GREY, 2.4)
     for k, a in enumerate(sorted(built([frozenset('a')]), key=lambda a: (-len(a), sorted(a)))):
         paper(s, 588, 74 + k * 52, words(a), hot=a not in SIEVE)
     return s

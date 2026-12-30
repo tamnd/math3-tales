@@ -36,7 +36,7 @@ Guests: Moore the explorer in 8.1, 8.2 and 8.4, Victor the painter in 8.3, Carta
 | 8.2 | Neighbourhoods can be the page numbers, so a net reaches each point of the closure. This uses a choice for each page | It is a trick for one box | A journal for the red card and a journal for the gate |
 | 8.2 | Continuity by nets. A space is Hausdorff exactly when no net has two limits | Sequences test this too | Two cards whose neighbourhoods always share a card |
 | 8.2 | Frequently, cluster point, subnet, and a point is a cluster point exactly when a subnet goes to it | A subnet is made by crossing out pages | A new journal whose pages point into the old one |
-| 8.2 | Sums without an order, and the integral, are limits of nets | The order of a sum never matters | Bills in a bag |
+| 8.2 | Sums without an order are limits of nets | The order of a sum never matters | Bills in a bag |
 | 8.3 | A filter: three rules, with the reason for each | "Nowhere" is a harmless answer | Victor asks only where. Oliver adds the empty set and becomes sure of everything |
 | 8.3 | A filter base, tails, the Fréchet filter, a filter on a finite set | A filter decides each question | Three stones, and the ant at 1/n |
 | 8.3 | The neighbourhood filter. Convergence means that the filter has each neighbourhood | One limit only | The house with three rooms, and a table of limits |

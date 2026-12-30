@@ -7,7 +7,7 @@ TEXT = {
     'en': dict(
         compass='compass readings m', stars='stars n',
         chairs3='three chairs', chairs2='two chairs', nobody='no group', pea='pea', bean='bean', empty='nobody', nomeet='no common later group',
-        less='error smaller than 1/10', more='error 1/10 or more', row='the first row', corner='from page (21, 21) on',
+        less='wrong by less than 1/10', more='perhaps 1/10 or more', row='the first row', corner='from page (21, 21) on',
         page='page:', card='entry:', later='later', rows=['1, 1/2, 1/4, . . .', '5, 7, 9, . . .', '1, 5, 1/2, 7, 1/4, 9, . . .'],
         of3='neighbourhood of 3', of8='neighbourhood of 8', shared='shared cards', net='a net of shared cards',
         new='new page', old='old page', dist='distance', beyond='beyond old page 10',
@@ -25,7 +25,7 @@ TEXT = {
     'vi': dict(
         compass='số lần xem la bàn m', stars='số sao n',
         chairs3='ba ghế', chairs2='hai ghế', nobody='không ai', pea='đậu', bean='bí', empty='không ai', nomeet='không có nhóm chung đứng sau',
-        less='sai số nhỏ hơn 1/10', more='sai số từ 1/10 trở lên', row='hàng thứ nhất', corner='kể từ trang (21, 21)',
+        less='sai chưa tới 1/10', more='có thể sai từ 1/10 trở lên', row='hàng thứ nhất', corner='kể từ trang (21, 21)',
         page='số trang:', card='trên trang:', later='đứng sau', rows=['1, 1/2, 1/4, . . .', '5, 7, 9, . . .', '1, 5, 1/2, 7, 1/4, 9, . . .'],
         of3='lân cận của 3', of8='lân cận của 8', shared='thẻ chung', net='lưới gồm các thẻ chung',
         new='trang mới', old='trang cũ', dist='khoảng cách', beyond='vượt quá trang cũ 10',
@@ -164,10 +164,10 @@ def pointers(t, num):
 
     def frac(d):
         return '1' if d == 1 else f'1/{d.denominator}'
-    s.rect(112 + 9.5 * ux, y2 - 24, 6 * ux, 48, ORANGE, opacity=.2, r=5)
+    s.rect(112 + 10.5 * ux, y2 - 24, 5 * ux, 48, ORANGE, opacity=.2, r=5)
     for k, p in enumerate(POINTERS):
         a, b = 134 + k * uy, 112 + p * ux
-        s.arrow(a, y1 + 20, b, y2 - 18, BLUE if p >= 10 else GREY, 2.2, head=9)
+        s.arrow(a, y1 + 20, b, y2 - 18, BLUE if k >= 6 else GREY, 2.2, head=9)
         s.rect(a - 19, y1 - 19, 38, 38, BLUE if k >= 6 else SAND, INK, 1.4, 5)
         s.text(a, y1 + 6, k + 1, '#fff' if k >= 6 else INK, bold=True)
         s.text(a, y1 - 30, frac(WALK[p]), size=14)
@@ -175,12 +175,12 @@ def pointers(t, num):
         x = 112 + p * ux
         s.rect(x - 16, y2 - 16, 32, 32, '#fff', INK, 1.3, 4)
         s.text(x, y2 + 6, p, size=15)
-        s.text(x, y2 + 40, frac(WALK[p]) if WALK[p].denominator < 100 else '…', size=14)
+        s.text(x, y2 + 40, frac(WALK[p]), size=14)
     s.text(12, y1 + 5, t['new'], at='start', size=15)
     s.text(12, y1 - 30, t['dist'], GREY, 'start', 14)
     s.text(12, y2 + 5, t['old'], at='start', size=15)
     s.text(12, y2 + 40, t['dist'], GREY, 'start', 14)
-    s.text(112 + 12.5 * ux, y2 + 74, t['beyond'], size=15, bold=True)
+    s.text(112 + 13 * ux, y2 + 74, t['beyond'], size=15, bold=True)
     return s
 
 

@@ -13,7 +13,7 @@ TEXT = {
         road=[('A frame', 'inside in the end?'), ('Three rules', 'without the empty sheet'), ('A few sheets', 'a filter base'),
               ('A place p', 'each neighbourhood kept'), ('A finer filter', 'cluster point'), ('A stencil', 'one rule for all limits')],
         titles=['A line from below 0 to 1 with the places of the ant. Below it five sets: the first three are kept, the last two are not',
-                'The eight sets of three stones, twice. Left: the sets a, b and a, b, c are kept. Right: four sets are kept, and the set b is missing',
+                'The eight sets of three stones, twice. Left: the sets a, b and a, b, c are kept. Right: four sets are kept, and the sets a, b and c are missing',
                 'Three shapes with a dashed ring round p: a square, a disc with a cut, and a shape with p on its edge',
                 'Three times the house with the rooms a, b, c, one inside the other. Orange rooms: all three, then b and c, then only c',
                 'Three lines from 0 to 1: a sheet with two parts, a ring round 0, and their overlap near 0',
@@ -28,7 +28,7 @@ TEXT = {
         road=[('Một cái khung', 'có ở hẳn bên trong?'), ('Ba luật', 'không giữ tờ trống'), ('Vài tờ giấy', 'cơ sở bộ lọc'),
               ('Một điểm p', 'giữ mọi lân cận'), ('Mịn hơn', 'điểm tụ'), ('Khuôn tô', 'một luật cho mọi giới hạn')],
         titles=['Một đường thẳng từ dưới 0 đến 1 với các chỗ của con kiến. Bên dưới là năm tập: ba tập đầu được giữ, hai tập cuối thì không',
-                'Tám tập hợp của ba viên đá, vẽ hai lần. Bên trái giữ a, b và a, b, c. Bên phải giữ bốn tập, và thiếu tập b',
+                'Tám tập hợp của ba viên đá, vẽ hai lần. Bên trái giữ a, b và a, b, c. Bên phải giữ bốn tập, và thiếu các tập a, b, c',
                 'Ba hình có vòng nét đứt quanh p: hình vuông, hình tròn có vết cắt, và một hình có p nằm trên mép',
                 'Ba lần ngôi nhà có các phòng a, b, c lồng nhau. Phòng tô cam: cả ba, rồi b và c, rồi chỉ c',
                 'Ba đường thẳng từ 0 đến 1: một tờ gồm hai phần, một vòng quanh 0, và phần chung của chúng gần 0',
@@ -88,14 +88,14 @@ def stones(t, num):
                 if b > a and len(b) == len(a) + 1:
                     s.line(x1, y1 - 17, x2, y2 + 17, PALE, 2)
         for a, (x, y) in at.items():
-            hot, gone = a in kept, k == 1 and a == {'b'}
+            hot, gone = a in kept, k == 1 and len(a) == 1
             s.rect(x - 42, y - 17, 84, 34, BLUE if hot else SAND, RED if gone else INK, 3.5 if gone else 1.5, 7)
             s.text(x, y + 5, '{' + ', '.join(sorted(a)) + '}' if a else t['empty'], '#fff' if hot else INK, bold=hot)
         s.text(x0, 28, t['right' if k else 'left'], size=17, bold=True)
         s.rect(x0 - 30, 44, 18, 18, BLUE, INK, 1.2, 4)
         s.text(x0 - 6, 58, t['kept'], at='start', size=15)
         if k:
-            s.text(x0, at[frozenset('b')][1] + 36, t['lost'], RED, size=15, bold=True)
+            s.text(x0 + 58, at[frozenset('b')][1] + 40, t['lost'], RED, 'start', 15, True)
     return s
 
 

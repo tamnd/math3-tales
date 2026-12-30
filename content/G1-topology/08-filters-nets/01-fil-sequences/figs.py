@@ -18,14 +18,14 @@ TEXT = {
               ('The red card', 'no list gets there'), ('The gate', 'a stone behind all camps'), ('Sequential spaces', 'the test with lists is true')],
         titles=['A lump of sugar in a dashed ring. Five ants at the distances 1, 1/2, 1/4, 1/8 and 1/16. Only the last one is in the ring',
                 'Two zigzag lines over the seconds 0 to 9. One falls into a grey band and stays there. The other goes back to 1 each second time',
-                'Many crumbs round the point p. Four dashed rings, one inside the other. One numbered crumb is in each ring',
+                'Many crumbs round the point p. Four dashed rings with numbers, one inside the other. One numbered crumb is in each ring',
                 'Two boxes with the red card 0 and many white cards. On the left four other cards are missing, on the right 1, 1/2, 1/4 and 1/8',
                 'A road with the stones 0, 1, 2, 3, omega, omega + 1, gamma and a gate at its end. Three camps stand before gamma. A dashed area after gamma contains the gate',
                 'The cards 5, 3, 0, 0, 0 go into a machine. The lamps are white, white, red, red, red',
                 'Three boxes, one inside the other: all spaces, sequential spaces, first countable spaces, with an example in each',
                 'Six steps: trip, each ring, one crumb a ring, the red card, the gate, sequential spaces']),
     'vi': dict(
-        second='giây', metre='khoảng cách tính bằng mét', sugar='đường', radius='bán kính 1/10', dashed='mép đứt nét: không thuộc tập hợp', solid='mép liền: thuộc tập hợp',
+        second='giây', metre='khoảng cách tính bằng mét', sugar='đường', radius='bán kính 1/10', dashed='mép nét đứt: không thuộc tập hợp', solid='mép liền: thuộc tập hợp',
         tired='kiến mệt', restless='kiến hay quên', seconds='giây', distance='khoảng cách (mét)',
         ring='vòng', rad='bán kính', crumb='mẩu vụn', more='cứ thế mãi',
         box='trong hộp', out='đã lấy ra', some='Lấy ra một danh sách nào đó', his='Lấy ra danh sách của Oliver', whites='Vẫn còn nhiều thẻ trắng.', none='Không còn tấm nào của cậu.',
@@ -33,13 +33,13 @@ TEXT = {
         card='thẻ cho vào', lamp='đèn sáng', lampset='Một mình đèn đỏ thì mở.', cardset='Một mình thẻ đỏ thì không mở.',
         kinds=['mọi không gian', 'không gian dãy', 'thỏa tiên đề đếm được thứ nhất'],
         where=['chiếc hộp đựng thẻ', 'con đường dài với cổng', 'một ví dụ trong cẩm nang', 'mọi thế giới có thước'],
-        road=[('Chuyến đi mãi', 'hết giây này đến giây khác'), ('Mỗi vòng chỉ', 'từ một lúc nào đó ở lại'), ('Mỗi vòng một mẩu', 'đếm được thứ nhất'),
+        road=[('Chuyến đi mãi', 'hết giây này đến giây khác'), ('Vòng nào cũng vậy', 'từ lúc nào đó ở hẳn lại'), ('Mỗi vòng một mẩu', 'đếm được thứ nhất'),
               ('Tấm thẻ đỏ', 'không danh sách nào tới'), ('Cánh cổng', 'cột mốc sau mọi trại'), ('Không gian dãy', 'tin được phép thử')],
-        titles=['Viên đường trong một vòng đứt nét. Năm con kiến ở các khoảng cách 1, 1/2, 1/4, 1/8 và 1/16. Chỉ con cuối ở trong vòng',
+        titles=['Viên đường trong một vòng nét đứt. Năm con kiến ở các khoảng cách 1, 1/2, 1/4, 1/8 và 1/16. Chỉ con cuối ở trong vòng',
                 'Hai đường gấp khúc theo giây 0 đến 9. Một đường xuống dải xám và ở lại. Đường kia cứ cách một giây lại về 1',
-                'Nhiều vụn bánh quanh điểm p. Bốn vòng đứt nét lồng nhau. Mỗi vòng có một mẩu được đánh số',
+                'Nhiều vụn bánh quanh điểm p. Bốn vòng nét đứt lồng nhau, có đánh số. Mỗi vòng có một mẩu được đánh số',
                 'Hai chiếc hộp có thẻ đỏ 0 và nhiều thẻ trắng. Bên trái thiếu bốn thẻ khác, bên phải thiếu 1, 1/2, 1/4 và 1/8',
-                'Con đường có các cột 0, 1, 2, 3, omega, omega + 1, gamma và cánh cổng ở cuối. Ba trại đứng trước gamma. Miền đứt nét sau gamma chứa cổng',
+                'Con đường có các cột 0, 1, 2, 3, omega, omega + 1, gamma và cánh cổng ở cuối. Ba trại đứng trước gamma. Miền nét đứt sau gamma chứa cổng',
                 'Các thẻ 5, 3, 0, 0, 0 đi vào máy. Đèn lần lượt trắng, trắng, đỏ, đỏ, đỏ',
                 'Ba khung lồng nhau: mọi không gian, không gian dãy, không gian thỏa tiên đề đếm được thứ nhất, mỗi khung một ví dụ',
                 'Sáu bước: chuyến đi, mỗi vòng, mỗi vòng một mẩu, thẻ đỏ, cánh cổng, không gian dãy']),
@@ -60,13 +60,6 @@ def frac(x):
     return str(x.numerator) if x.denominator == 1 else f'{x.numerator}/{x.denominator}'
 
 
-def key(s, t, y):
-    s.line(120, y, 160, y, GREY, 2.5, '6 5')
-    s.text(170, y + 5, t['dashed'], at='start', size=14)
-    s.line(470, y, 510, y, GREY, 2.5)
-    s.text(520, y + 5, t['solid'], at='start', size=14)
-
-
 def trip(t, num):
     s, x0, y, u = Sheet(700, 250), 90, 110, 550
     s.add(f'<circle cx="{x0}" cy="{y}" r="{u / 10}" fill="{SAND}"/>')
@@ -77,12 +70,13 @@ def trip(t, num):
     s.text(x0, y - 66, t['radius'], size=14)
     for n, d in enumerate(ANT[:5]):
         x = x0 + float(d) * u
-        ant(s, x, y, BLUE, .8 if n < 4 else .7)
+        ant(s, x, y, BLUE, .8 if n < 4 else .5)
         s.line(x, y + 67, x, y + 77, INK, 1.5)
         s.text(x, y + 94, frac(d), size=14)
         s.text(x + (8 if n < 4 else 6), y - (20 if n < 4 else 44), f"{t['second']} {n}" if n < 1 else n, size=15, bold=True)
     s.text(x0 + .75 * u, y + 94, t['metre'], GREY, size=14)
-    key(s, t, 236)
+    s.line(90, 236, 130, 236, GREY, 2.5, '6 5')
+    s.text(140, 241, t['dashed'], at='start', size=14)
     return s
 
 
@@ -115,6 +109,7 @@ def crumbs(t, num):
     s, x, y, u = Sheet(700, 380), 215, 190, 172
     for n in (1, 2, 3, 4):
         s.ring(x, y, u / n, colour=GREY, width=2)
+    numbers = [(x + u / n * cos(radians(a)), y - u / n * sin(radians(a))) for n, a in ((1, 70), (2, 62), (3, 170), (4, 262))]
     seed = 7
     for _ in range(95):
         seed = (seed * 1103515245 + 12345) % 2**31
@@ -128,6 +123,9 @@ def crumbs(t, num):
     for n, q in enumerate(p, 1):
         s.dot(*q, ORANGE, 10)
         s.text(q[0], q[1] + 5, n, '#fff', size=14, bold=True)
+    for n, q in enumerate(numbers, 1):
+        s.dot(*q, '#fff', 9)
+        s.text(q[0], q[1] + 5, n, GREY, size=14, bold=True)
     s.dot(x, y, INK, 5)
     s.text(x + 4, y - 9, 'p', size=17, bold=True, italic=True)
     for i, words in enumerate((t['ring'], t['rad'], t['crumb'])):

@@ -29,11 +29,11 @@ Alice looked for a way to test such a list. She laid rings of thread round the s
 
 For each ring, however small, there is a second from which on the ant is inside. No ring can keep her out for good. That is what the list has instead of an arrival, and it does not matter that no second is the last.
 
-Oliver thought that a visit should be enough. But there was a second ant on the table, a forgetful one. She went half of the way, remembered something, and went back to her start. Then she came as near as a quarter of the way, and again she went back: $1,\frac12,1,\frac14,1,\frac18,1,\ldots$ She visits each ring, but the small rings do not hold her, and nobody would say that her trip leads to the sugar.
+Oliver thought that a visit should be enough. But there was a second ant on the table, a forgetful one. She went half of the way, remembered something, and went back to her start. The next time she came as near as a quarter of a metre, and again she went back: $1,\frac12,1,\frac14,1,\frac18,1,\ldots$ She visits each ring, but the small rings do not hold her, and nobody would say that her trip leads to the sugar.
 
 ![Figure 2. The distances of the two ants from the sugar, second by second. The grey band is the ring with the radius 1/10. One ant stays in it, and the other one leaves it each time.](figs/02-en.svg)
 
-A ring needs a ruler, and in Topolia nobody has one. But everybody there knows the neighbourhoods of a place. A **neighbourhood** of $p$ is a set in which $p$ has room on all sides, which means that it contains an open set with $p$ in it. So one can say the same thing without a ruler. A list $x_1,x_2,x_3,\ldots$ with one place for each number is a **sequence**. It **converges** to $p$ if for each neighbourhood $U$ of $p$ there is a number $N$ such that $x_n$ lies in $U$ for all $n\ge N$. Then $p$ is a **limit** of the sequence.
+A ring needs a ruler, and in Topolia nobody but Oliver has one. But everybody there knows the neighbourhoods of a place. A **neighbourhood** of $p$ is a set in which $p$ has room on all sides, which means that it contains an open set with $p$ in it. So one can say the same thing without a ruler. A list $x_1,x_2,x_3,\ldots$ with one place for each number is a **sequence**. It **converges** to $p$ if for each neighbourhood $U$ of $p$ there is a number $N$ such that $x_n$ lies in $U$ for all $n\ge N$. Then $p$ is a **limit** of the sequence.
 
 ::: {.verse}
 **The Tired Ant**
@@ -55,9 +55,9 @@ Now turn the question round. There is a place $p$ on the table, and there is a s
 
 Oliver said yes, and he had a method. He lays rings with the radii $1,\frac12,\frac13,\ldots$ round $p$ and takes one crumb from each. The crumb from ring $n$ and all later crumbs lie in ring $n$. So his crumbs form a sequence, and it converges to $p$.
 
-![Figure 3. The dots are the crumbs of A. Oliver takes crumb 1 from the largest ring, crumb 2 from the next one, and so on. The crumbs lead to p.](figs/03-en.svg)
+![Figure 3. The dots are the crumbs of A. The rings have grey numbers. Oliver takes crumb 1 from the largest ring, crumb 2 from the next one, and so on. The crumbs lead to p.](figs/03-en.svg)
 
-This is a good method, and it is worth asking what makes it work. It is not the ruler. It is the fact that the rings stand on a list, ring 1, ring 2, ring 3, and that this list is enough: whatever neighbourhood of $p$ you name, some ring of the list lies inside it. A space in which each point has such a list of neighbourhoods is called **first countable**. (Countable means that it fits on a list with the numbers $1,2,3,\ldots$) Each world with a ruler is first countable. Oliver was sure that every other world is too. To reach a place, he said, one only needs patience, and he had plenty of it.
+This is a good method. It works because the rings stand on a list, ring 1, ring 2, ring 3, and because this list is enough: whatever neighbourhood of $p$ you name, some ring of the list lies inside it. A space in which each point has such a list of neighbourhoods is called **first countable**. (Countable means that it fits on a list with the numbers $1,2,3,\ldots$) Each world with a ruler is first countable. Oliver was sure that every other world is too. To reach a place, he said, one only needs patience, and he had plenty of it.
 
 ## The box with one red card
 
@@ -71,7 +71,7 @@ Oliver took out his notebook, and with great patience he wrote a list of white c
 
 ![Figure 4. On the left a list has been taken out of the box, and there are still white cards round the red one. On the right it was exactly Oliver's list, and none of his cards is left in this neighbourhood.](figs/04-en.svg)
 
-He began a new list, and the professor took out the new list. After that Oliver put his pencil away, because he saw that it was not a matter of patience. *Each* list of white cards can be taken out. So no sequence of white cards converges to the red card. The only sequences that go there are those that finally stay on it, such as $5,3,0,0,0,\ldots$
+He began a new list, and the professor took out the new list. After that Oliver put his pencil away. Patience was no help, for *each* list of white cards can be taken out. So no sequence of white cards converges to the red card. The only sequences that go there are those that finally stay on it, such as $5,3,0,0,0,\ldots$ With every other card $p$ it is the same. If a sequence goes to $p$, take out all of its cards that are not $p$. What stays is a neighbourhood of $p$, so from some step on the sequence is in it, and there it can only be on $p$ itself.
 
 | | A world with a ruler | The box |
 |---|---|---|
@@ -83,11 +83,11 @@ He began a new list, and the professor took out the new list. After that Oliver 
 
 Oliver said that such things happen only in a box that somebody has made for the purpose. Mr Moore shook his head. "I have been walking on a road like that for forty years," he said.
 
-On this road the stones have the numbers $0,1,2,3,\ldots$, and after all of them comes another stone. It is called $\omega$, which is read "omega". Then come $\omega+1$, $\omega+2$ and so on, and after all of these again a stone. Whatever list of stones you make, there is a first stone after all of them. That there is a road like this was found by Cantor too, and we have to believe him here. Two things are true of it. Before each single stone there are only so many stones as fit on a list. But all the stones of the road together do not fit on a list.
+On this road the stones have the numbers $0,1,2,3,\ldots$, and after all of them comes a stone $\omega$, which is read "omega". Then come $\omega+1$, $\omega+2$ and so on, and after all of these again a stone. That there is a road like this was found by Cantor too, and we have to believe him here. Two things are true of it. Before each single stone there are only so many stones as fit on a list. But all the stones of the road together do not fit on a list.
 
-At the end of the road stands a gate with the name $\omega_1$. A neighbourhood of the gate contains the gate and everything from some stone on. So one cannot fence the gate off from the road. Behind each stone there are more stones.
+At the end of the road stands a gate with the name $\omega_1$. A neighbourhood of the gate contains the gate and everything from some stone on. Behind each stone there are more stones, so one cannot fence the gate off from the road.
 
-Moore had put up a camp on stone $\alpha_1$, then one on $\alpha_2$, then one on $\alpha_3$, and so on. Before each camp there is only a list of stones. All these lists together can again be shuffled into one list. But the whole road does not fit on a list, so there must be a stone $\gamma$ behind all of his camps. The neighbourhood of the gate that begins after $\gamma$ contains not one of them.
+Moore had put up a camp on stone $\alpha_1$, then one on $\alpha_2$, then one on $\alpha_3$, and so on. Before each camp there is only a list of stones, and endlessly many lists still make one list: take the first entry of list 1, then the second of list 1 and the first of list 2, then the third of list 1, the second of list 2 and the first of list 3, and so on. But the whole road does not fit on a list, so there must be a stone $\gamma$ behind all of his camps. The neighbourhood of the gate that begins after $\gamma$ contains not one of them.
 
 ![Figure 5. The long road. Before each stone there is only a list of stones. Behind all camps there is a stone γ, and the neighbourhood of the gate that begins after γ contains no camp.](figs/05-en.svg)
 
@@ -95,7 +95,7 @@ The gate lies in the closure of the road, and no sequence of stones converges to
 
 ## A machine that passes every test
 
-One may shrug at this and stay at home. But whoever builds machines has to care. A machine $f$ is **continuous** if it does not tear anything: for each open set of results, the set of all inputs that lead into it is open too. A ruler maker would test this with sequences. If $x_n$ converges to $p$, then $f(x_n)$ must converge to $f(p)$.
+One may shrug at this and stay at home. But whoever builds machines has to care. A machine $f$ is **continuous** if it does not tear anything: for each open set of results, the set of all inputs that lead into it is open too. One can say this with closed sets as well. A set is **closed** if everything outside it is an open set, or, which is the same, if it contains its own closure. So for each closed set of results the inputs that lead into it are closed: look at what is outside. Somebody who is used to a ruler would test the machine with sequences. If $x_n$ converges to $p$, then $f(x_n)$ must converge to $f(p)$.
 
 Here is a machine with two lamps, a red one and a white one. Put in the red card, and the red lamp lights. Put in any other card, and the white lamp lights. Each lamp alone is an open set of results. Now test it with sequences. Those that converge in the box finally stay on one card, so the lamps finally stay as they are too. The machine passes each test that can be made with a sequence.
 
@@ -103,7 +103,7 @@ And yet it tears. The red lamp alone is an open set. The only card that leads to
 
 ![Figure 6. The machine with two lamps. Each sequence that goes to a card also goes to the right lamp. But the red lamp alone is open, and the red card alone is not.](figs/06-en.svg)
 
-So in which worlds may one trust a test with sequences? A space is called **sequential** if a set is already closed when no sequence in it converges to a point outside it. In such a space the test for machines is a true test. (If the results $f(x_n)$ lie in a closed set $C$, so does their limit $f(p)$. So no sequence leaves the set of inputs that lead into $C$, and this set is closed.) Oliver's method shows that each first countable space is sequential. The converse is false: the handbook shows a sequential space that is not first countable. In the box the white cards are not closed, because the red card lies in their closure, and still no sequence leaves them. So the box is not sequential.
+So in which worlds may one trust a test with sequences? A space is called **sequential** if a set is already closed when no sequence in it converges to a point outside it. In such a space the test for machines is a true test. (Take a closed set $C$ of results and a sequence of inputs $x_n$ that lead into $C$. If it converges to $p$, then $f(x_n)$ converges to $f(p)$, and $f(p)$ lies in $C$ because $C$ is closed. So $p$ leads into $C$ too. No limit falls outside the set of these inputs, and therefore it is closed.) Oliver's method shows that each first countable space is sequential. The converse is false: the handbook shows a sequential space that is not first countable. In the box the white cards are not closed, because the red card lies in their closure, and still no sequence of them has a limit outside. So the box is not sequential. Nor is the long road with its gate, for the same reason: the gate lies in the closure of the stones, and no list of stones goes there.
 
 ![Figure 7. Three kinds of spaces, one inside the other, with an example of each.](figs/07-en.svg)
 
@@ -139,7 +139,7 @@ The tired ant was allowed to keep her key, but the club wrote her new address in
 >
 > **Continuity.** A continuous map takes a sequence with limit $p$ to a sequence with limit $f(p)$. If $X$ is sequential, a map with this property is continuous. Each first countable space is sequential.
 
-Here $x\in U$ means that $x$ lies in $U$. The complement of a set consists of everything that is not in it. The box is the first example, and the long road with its gate is the second. $[0,\omega_1]$ contains the gate, and $[0,\omega_1)$ is the road without it. The closed sets are those that contain their own closure.
+Here $x\in U$ means that $x$ lies in $U$. The complement of a set consists of everything that is not in it. The box is the first example, and the long road with its gate is the second. $[0,\omega_1]$ contains the gate, and $[0,\omega_1)$ is the road without it.
 
 ## Alice's notebook
 
