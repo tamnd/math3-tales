@@ -1,244 +1,156 @@
 ---
 title: Zero against Zero
+form: 2
+quote: "The match ended nought to nought. Both sides say that they were better."
+by: "Sports page of a very small newspaper"
 ---
 
-::: sofar
-**The story so far.** The gate stays shut until Saturday at noon, unless somebody explains why the runner sang six times. But the baker has flour for one more day only. The judge will let one sledge through for one drive, if the miller's pony may go beside her mare. She has a question about the first instant. It is Friday, eight in the morning, and so cold that the coffee in the clerk's pot has a skin of ice.
+The race had been over for a week, and they were still quarrelling about its beginning. At the end Alice had been far in front, that much was certain. But there was a photograph. Professor Abel had taken it at the instant when the race began. Two ponies come past the post with their noses side by side, and behind each of them there is a sledge at full speed. On the back the professor had written, in a careful hand: Alice 0 metres, Oliver 0 metres, after 0 seconds. Oliver carried it in his coat and showed it to anybody who asked. At the start, he said, he had been just as quick as she.
+
+How many times quicker is one of them, if both have gone nought metres?
+
+![Figure 1. The photograph. The two noses are at the post, and both ways are nought.](figs/01-en.svg)
+
+## A quotient that says nothing
+
+Oliver divided his way by Alice's, $0$ by $0$. That's $1$, he said, because everything divided by itself is $1$. Then he had second thoughts, for nought divided by anything is nought, and he liked that less. Alice reminded him what dividing means. Six by two is three, because three times two is six. So nought by nought is the number that gives nought when you multiply it by nought. One does that. Five does it too, and so does each number there is.
+
+So $\frac00$ isn't a number. It's a question without enough in it. And one can see that the answer depends on how the two noughts came about. Let $x$ go to $0$ and look at four quotients in which the top and the bottom both go to $0$.
+
+| Quotient | $\frac xx$ | $\frac{5x}x$ | $\frac{x^2}x$ | $\frac x{x^3}$ |
+|---|---:|---:|---:|---:|
+| at $x=0.1$ | 1 | 5 | 0.1 | 100 |
+| at $x=0.01$ | 1 | 5 | 0.01 | 10,000 |
+| where it goes | to 1 | to 5 | to 0 | beyond every number |
+
+::: {.verse}
+**Nought over Nought**
+
+| Nought over nought, it may be three,
+| It may be one or ten.
+| The place alone won't let you see.
+| Step back, and ask again.
+|
+| Who comes to nought at double pace,
+| And who comes there at one?
+| The speeds they have beside that place
+| Will say how it is done.
 :::
 
-"Paragraph eleven," the judge read out above them. "*If two animals set off together from this gate, then at the first instant neither of them may be more than twice as fast as the other.*"
+## A little later
 
-"Why?" asked Alice.
+Then don't look at the photograph, said Alice. Look a little later. She drove at four metres a second all the time, so after $t$ seconds she had gone $g(t)=4t$ metres. Oliver's pony lost its breath from the first step on. His way was $f(t)=4\big(\sqrt{1+t}-1\big)$ metres.
 
-"On account of a goose."
+| Seconds after the post | 1 | 0.1 | 0.01 |
+|---|---:|---:|---:|
+| Alice's way (m) | 4 | 0.4 | 0.04 |
+| Oliver's way (m) | 1.657 | 0.1952 | 0.01995 |
+| Oliver's way divided by hers | 0.4142 | 0.4881 | 0.4988 |
 
-They waited, but nothing more came.
+At the instant $0$ the quotient has no value. But near this instant it is on its way to a number, and that looks like $\frac12$. Where does the half come from? It is on the speedometers. Oliver's speed is $f'(t)=\frac2{\sqrt{1+t}}$, so he passed the post at two metres a second. Alice passed it at four. Two divided by four is one half. The ways are both nought, but the speeds aren't, and close to the start a way is nearly the speed times the time. The time is the same for both and cancels out.
 
-"Is it a good paragraph?" asked Oliver.
+So this is the rule: **if the top and the bottom both go to $0$, look at the quotient of the slopes. If that has a limit, the quotient itself has the same one.** It is called **L'Hôpital's rule**.
 
-"It's the only one we have for two animals," said the judge. "If it's kept, I'll sign. If not, I won't."
+![Figure 2. The two ways just after the post. Near 0 Oliver's curve lies close to a line that climbs half as fast as Alice's.](figs/02-en.svg)
 
-So there they stood. The clerk had poured a line of coffee grounds across the snow. Behind it on the left stood the miller's pony, which looked at everybody. On the right stood the court's mare, which was large and round and looked at nobody. Old Jothsev held both of them by the bridle. Exactly on the line sat Euclid, and he washed one foot.
+## Why the ways must follow the speeds
 
-"Edmund & Sons," said Edmund, "supply first instants, singly or by the dozen."
+"Nearly" isn't a reason. But the chapter has one ready. The mean value theorem had a form for two functions, Cauchy's form: between two instants there is always one at which the speeds have the same quotient as the ways. The first instant is now the start, and there both ways are $0$. So the ways gone since the start are simply $f(t)$ and $g(t)$, and
 
-"Not granted," said the judge.
+$$\frac{f(t)}{g(t)}=\frac{f(t)-f(0)}{g(t)-g(0)}=\frac{f'(c)}{g'(c)}\quad\text{for some }c\text{ between }0\text{ and }t.$$
 
-## Two strips of paper
+This is exact, with no "nearly" in it. After one second the ways have the quotient $0.4142$, and the speeds had this quotient at the instant $c=0.4571$. After a tenth of a second it was at $c=0.0494$, after a hundredth at about $c=0.005$. The instant $c$ is shut in between $0$ and $t$. When $t$ goes to $0$, it has to go along, and there the quotient of the speeds is close to $\frac12$.
 
-The clerk had thought of something in the night. Behind each sledge a strip of paper ran off a roll, and he held a stamp in each hand. When the professor called the time, he brought down both stamps together. So one could read on the strips how far each of them had come.
+![Figure 3. Three times t, each drawn as long as the others. The instant c lies between the start and t, and has nowhere else to go.](figs/03-en.svg)
 
-They let the two animals go for one minute, and then they measured. The pony had gone fifty metres, and the mare forty.
+Oliver tried a bet. He names how near the quotient must be to $\frac12$, and Alice names from where on. "Within one hundredth," he said. She looked at the speeds only. Their quotient is $\frac1{2\sqrt{1+t}}$, and for all times under $0.04$ it is within one hundredth of $\frac12$. If $t$ is under $0.04$, then $c$ is too, so the ways are within one hundredth as well. She can answer each of his numbers in this way, and that is what "limit" means.
 
-"One and a quarter times," said Oliver. "That's less than two! Please sign."
+Two things must be right, or the reason breaks. Top and bottom must both go to $0$, for otherwise the ways since the start aren't $f(t)$ and $g(t)$. And near the place the slope of the bottom mustn't be $0$, because one divides by it. The place itself can be anywhere. At $x=1$ both $x^5-1$ and $x^3-1$ are $0$, their slopes are $5x^4$ and $3x^2$, and so
 
-"I asked about the first instant," said the judge, "and not about the first minute."
+$$\lim_{x\to1}\frac{x^5-1}{x^3-1}=\lim_{x\to1}\frac{5x^4}{3x^2}=\frac53.$$
 
-So they went back to the line, and this time the clerk stamped after half a minute. The pony had gone thirteen metres and seventy-five, the mare eight and seventy-five. That was a bit more than one and a half times. After a tenth of a minute it was fifty-nine centimetres and thirty-one. And in the end he stamped after a hundredth of a minute. He did it so quickly that he had to sit down afterwards, for the third time this week. On one strip there were six millimetres now, and on the other one three.
+## The swing, or twice is allowed
 
-| After | the pony | the mare | how many times |
-|---|---|---|---|
-| one minute | 50 m | 40 m | 1.25 |
-| half a minute | 13.75 m | 8.75 m | 1.57 |
-| a tenth of a minute | 59 cm | 31 cm | 1.90 |
-| a hundredth | 6 mm | 3 mm | 1.99 |
+By how much does a swing rise when you push it only a little? Its ropes are $2$ metres long. If the seat has gone $20$ centimetres along its arc, the angle is $\frac{0.2}2=0.1$. At the angle $x$ the seat hangs $2(1-\cos x)$ metres above its lowest place. How does this compare with $x^2$? At $0$ it is nought against nought again.
 
-"It's growing," said the judge. "It grows and grows, the nearer you come to the line. Who tells me that it won't grow past two?"
+$$\frac{1-\cos x}{x^2}\quad\longrightarrow\quad\frac{\sin x}{2x}\quad\longrightarrow\quad\frac{\cos x}2$$
 
-"Then I'll stamp at the first instant itself," said the clerk from his chair. "Straight away. When they start."
+(The slopes of sine and cosine are taken on trust until Chapter 16.) The first step brings a new quotient, and it is again nought against nought. So the rule may be used on it once more. The third quotient goes to $\frac12$. Now read it backwards: because the third has the limit $\frac12$, the second has it too, and because the second has it, so does the first. For a small angle, then, the seat rises about $2\cdot\frac12x^2=x^2$ metres. At $0.1$ that is one centimetre, and at $0.2$ it is four. Twice as far makes four times as high.
 
-He did, and it was quite easy. He did not even have to call the animals. On both strips the stamp stood on the line.
+![Figure 4. A swing with ropes of two metres. Twenty centimetres along the arc lift the seat by one centimetre, forty lift it by four. On the right the heights are drawn larger than they are.](figs/04-en.svg)
 
-![Figure 1. The line of coffee grounds at the first instant. Nobody has gone anywhere yet, and the cat does not mean to.](figs/1-line.svg)
+In the same way one finds out how wrong "half" is for the root. The quotient $\frac{\sqrt{1+x}-1-\frac x2}{x^2}$ goes to $-\frac18$, after two steps. So $\sqrt{1.1}$ is nearly $1+0.05-\frac{0.01}8=1.04875$. The calculator says $1.04881$.
 
-## Any number you like
+## Oliver at breakfast
 
-"Nought metres," the clerk dictated to himself, "and nought metres. How many times as far is that?"
+A rule with which one never has to think again was just what Oliver had always wanted. The next morning he used it on everything that had a line in the middle. For $\frac{x^2+1}{x+1}$ near $x=1$ he took the slopes $2x$ and $1$ and announced the limit $2$. Alice put in $1$. It gives $\frac22=1$. There is no nought anywhere, and nothing to do. Where there is no $\frac00$, the slopes answer a question that nobody has asked.
 
-"Once," said Oliver. "They're equal."
+| Quotient | Top and bottom go to | Quotient of the slopes | True limit |
+|---|---|---|---:|
+| $\frac{x^5-1}{x^3-1}$ at $1$ | 0 and 0 | goes to $\frac53$ | $\frac53$ |
+| $\frac{x^2+1}{x+1}$ at $1$ | 2 and 2 | goes to 2, not allowed | 1 |
+| $\frac{x^2\sin(1/x)}x$ at $0$ | 0 and 0 | has no limit | 0 |
 
-"Nought times," said the clerk. "Nought divided by something is nought."
+![Figure 5. The quotient of Oliver's breakfast goes through 1. The quotient of the slopes goes through 2 and has nothing to say here.](figs/05-en.svg)
 
-"May I?" said Edmund, and he took his hat off. "A hundred times! Is nought a hundred times nought? It is. You can check it. And we'd be glad to engrave it for you."
+The third row is a finer trap. On top stands the trembling way of the last tale, and its slope has no limit at $0$. The quotient itself is $x\sin\frac1x$, which is at most $|x|$ in size and goes to $0$. So if the quotient of the slopes has no limit, the rule is silent. It doesn't say that there is no limit. It leads in one direction only.
 
-Nobody liked it, but everybody checked it. A hundred times nought is nought. Seven times nought is nought too. Whatever one said, it came out right.
+There are other forms of the rule. It also holds when $x$ grows without end, and when top and bottom both grow beyond every number instead of going to $0$. The second takes more care to prove, and we take it on trust. With it one can see the end of the race. Far out, Oliver's way divided by Alice's follows $\frac1{2\sqrt{1+t}}$, and that goes to $0$. After $99$ seconds it was $\frac1{11}$.
 
-"In thirty years," said the judge, "I've had many witnesses who said nothing. This one says yes to everything. That's worse."
+## The road so far
 
-"It isn't a wrong answer," said the professor. "Nought against nought is simply no answer at all. It is a request to look more closely."
+![Figure 6. From a quotient that says nothing to one that does.](figs/06-en.svg)
 
-"But we *have* looked closely!" said Oliver. "We've got it down to three millimetres. It can't get any closer without being nought!"
+So Alice had been twice as quick, even at the post. Oliver looked at the photograph for a long time. Then he had it framed.
 
-What would you do? The numbers climb, 1.25 and 1.57 and 1.90 and 1.99. Do they stop at two? Or do they stop at two and a hundredth, and then there is no bread? At the line itself you cannot ask. And in front of the line you never come to the end.
+::: {.verse}
+**Oliver's Photograph**
 
-## Two floors down
-
-Alice was squatting beside the cat, and she was looking along the line.
-
-"They've both gone nowhere," she said. "But they aren't both doing the *same* thing there. One is starting off more than the other. How fast are they?"
-
-The professor looked at the four stamps for a while and hummed. Then he wrote two rows in the snow with his stick. Up to the first minute they fitted all four stamps.
-
-> The pony: 60 times the time squared, less 10 times the time cubed.
->
-> The mare: 30 times the time squared, and 10 times the time cubed.
-
-"And tomorrow a horse may do something else," he said. "But this morning it did that."
-
-How to make a speed out of a way, both of them had known since the mill. The squares give twice the time, and the cubes give three times the square. "So the pony's speed is 120 times the time, less 30 times the square," said Alice. "And the mare's is 60 times the time, and 30 times the square. And at the first instant the time's nought. So that makes..."
-
-She stopped.
-
-"Nought," said Oliver. "And nought. Of course. They're standing!"
-
-"Any number you like," said Edmund, delighted.
-
-It was very quiet. The pony looked at Alice. Alice looked at the pony, and then she did what the miller's cup had taught them on Saturday. She did the same thing again.
-
-"One floor down," she said. "How fast does the fast get faster? With the pony it's 120, less 60 times the time. With the mare it's 60, and 60 times the time. And at the first instant..." She jumped up, and the cat put back his ears. "It isn't nought! It's a hundred and twenty against sixty! It's *two*!"
-
-"Exactly two?" asked the judge.
-
-"Exactly."
-
-"*Not more than twice*," said the clerk, and he looked at the paragraph again, to be sure.
-
-![Figure 2. The two ways under the strong glass. On the left one minute, then a tenth, then a hundredth. The nearer one looks, the more exactly the pony's way is twice the mare's.](figs/2-glass.svg)
-
-"Slowly," said the voice above. "You've told me what is on the second floor down. I asked about the ground floor. What has the one got to do with the other?"
-
-## The grey sledge looks sideways
-
-"That's one for the grey sledge," said Oliver.
-
-He drew it between the two animals. "Up to now it always drove at one speed. Today it doesn't. Today it looks at the mare. Whatever she does, it does the same, but one point nine times. She goes a metre, it goes one metre ninety. She gets slower, it gets slower. After a tenth of a minute she's gone thirty-one centimetres, so it's at fifty-nine. And who else is at fifty-nine?"
-
-"The pony," said the clerk.
-
-"Together on the line, and together there. So once in between the two of them were equally fast. We've had that!" He was talking faster and faster. "So at some instant, *before* the tenth of a minute, the pony was one point nine times as fast as the mare. It's the same number! What the ways say at the stamp, the speeds have already said a little earlier."
-
-"And if I stamp sooner?"
-
-"Then it's sooner still. It's always squeezed in between the line and the stamp." He put two fingers together in the snow. "So if the speeds go to two, nearer and nearer the line, the ways can't go anywhere else. And it's the same with the speeds and the floor below them. If it's two down there, then it's two in the middle, and then it's two on top."
-
-![Figure 3. The mare's way to the right, the pony's way upward. The grey line is the grey sledge, which does all that the mare does, but more. Somewhere before the stamp, the pony's curve runs just as steeply.](figs/3-sideways.svg)
-
-"The numbers climb to two," said the judge slowly, "and they never climb past it." One heard the pen, and then a small dry sound, because she had sealed something. "Granted."
-
-The tin box came down on its rope. In it lay a paper: *One drive with flour, today. Out at four o'clock. The gate shuts at 17.27, when the sun does.*
-
-## Alice does it again
-
-"There's one more thing," said the judge. "The road's too narrow for two side by side. So the mare goes in front, with the plough. Her tail is twenty metres from the gate and the pony's nose is ten. At the first instant, how many times as far from the gate as the mare is the pony?"
-
-"I can do that at once," said Alice. She did not even crouch down. She felt as one does when one has been given a new key and all the houses have doors. "Ten metres and the pony's way. Twenty metres and the mare's way. I go one floor down. The ten falls away, and so does the twenty. Then one more floor. A hundred and twenty against sixty. Two!"
-
-"Then the pony is in front of the mare," said the judge.
-
-Everybody looked. The pony was standing behind the mare. It was exactly half as far from the gate, and it was chewing.
-
-"But it was *right* just now," said Alice.
-
-Oliver did not say anything clever. He knew how it was. He went to the gate and took ten long steps, and then he took ten more, to the mare. "Here it's ten against twenty," he said. "It isn't nought against nought. You can simply look."
-
-Alice's face was hot, in spite of the frost. "The rule is only for when there's nothing to see," she said after a while. "And I didn't look whether there was something."
-
-"I'll write that behind paragraph eleven," said the judge. "It's better than the goose."
-
-::: {.play #first-instant}
-![](figs/play-still.svg)
-
-**Bet on the first instant.** Choose two who start together. First bet how many times as fast the upper one is at the first instant. Then push the time towards nought and watch the number. When only nought against nought is left, go one floor down. In one of the pairs this gives a wrong answer. In which one? And what did the goose do? On paper, divide the two rows of the professor by the time squared, and then put in nought.
+| It hangs above my bed, and there
+| I'm not a step behind.
+| Two noses and one post: a pair
+| As equal as you'll find.
+|
+| But near the post, a breath away,
+| She made two steps to one.
+| The noughts were equal, that I'd say.
+| The race was not. She won.
 :::
+
+For the frame he needed a string, and what was left of the string he stretched across the yard, for his trousers had got wet in the race. He pulled as hard as he could. It still hung lower in the middle than at the ends. What do all curves that hang through like this have in common, and what can one do with it?
 
 ## The mathematical secret
 
-> **L'Hôpital's rule.** Let $f(x)\to0$ and $g(x)\to0$ as $x\to a$, and near $a$ let $g'(x)\ne0$. If $\dfrac{f'(x)}{g'(x)}\to L$, then also $\dfrac{f(x)}{g(x)}\to L$.
+> **L'Hôpital's rule.** Let $f$ and $g$ be differentiable on $(a,b)$, and let $g'(x)$ be nowhere $0$ there. If $f(x)\to0$ and $g(x)\to0$ as $x\to a^+$, and if $\dfrac{f'(x)}{g'(x)}\to L$ as $x\to a^+$, then also $\dfrac{f(x)}{g(x)}\to L$. The same holds from the left, from both sides at an inner point, and for $L=\infty$ or $L=-\infty$.
+>
+> **Other forms.** The rule also holds for $x\to\infty$ and $x\to-\infty$. It also holds if $|g(x)|\to\infty$, instead of $f(x)\to0$ and $g(x)\to0$.
+>
+> **What it doesn't say.** If $\dfrac{f'}{g'}$ has no limit, then $\dfrac fg$ may still have one.
 
-The proof is the grey sledge that looks sideways. Put $f(a)=g(a)=0$. For a point $x$ near $a$, the function $f(t)\,g(x)-g(t)\,f(x)$ is 0 at $t=a$ and at $t=x$. So by Rolle's theorem it is level at some $c$ in between, and this means
+The arrow $\to$ is read "goes to", and $x\to a^+$ means that $x$ comes to $a$ from the right. The slopes are taken one by one, top and bottom each for itself. This isn't the rule for the derivative of a quotient. If $f$ and $g$ have no value at $a$, one simply gives them the value $0$ there, and then the reason from the tale works.
 
-$$\frac{f(x)}{g(x)}=\frac{f'(c)}{g'(c)}.$$
+## Alice's notebook
 
-This is Cauchy's mean value theorem. If $x$ goes to $a$, then $c$ is squeezed and has to go there too.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| $\frac00$ says nothing | The photograph at the post | See when more work is needed |
+| Compare the speeds | Two against four metres a second | Find the limit of a quotient |
+| The instant $c$ is shut in | Three bars, all with a dot inside | Know why the rule is true |
+| Twice, then read backwards | The swing | Find out what comes after "nearly" |
+| Check before use | Oliver at breakfast | Not get a wrong limit by a good rule |
 
-In the yard the rule was needed twice:
+## Think about it
 
-$$\frac{60t^2-10t^3}{30t^2+10t^3}\qquad\frac{120t-30t^2}{60t+30t^2}\qquad\frac{120-60t}{60+60t}\to2.$$
+1. Find the limit of $\frac{\sqrt[3]{1+x}-1}x$ as $x$ goes to $0$.
+2. Find the limit of $\frac{x^4-16}{x^3-8}$ as $x$ goes to $2$.
+3. Oliver finds the limit of $\frac{x+3}{x+1}$ at $0$ with the slopes: $\frac11=1$. What is wrong, and what is the limit?
 
-One reads it from right to left. The last quotient goes to 2, so the middle one does, and so the first one does.
-
-![Figure 4. How many times as far, and how many times as fast. Both curves have a hole at the first instant, and both holes are at the height two.](figs/4-hole.svg)
-
-Three things can go wrong. If the form is not nought against nought, the rule does not hold, and Alice's two came out where a half was right. If $g'$ is 0 again and again, one may not divide by it. And if $f'/g'$ comes to no number, the rule says nothing at all. For $f(x)=x^2\sin\frac1x$ and $g(x)=x$ the quotient of the slopes trembles for ever, and yet $f(x)/g(x)=x\sin\frac1x$ goes quietly to 0.
-
-## Puzzles
-
-1. What does $\dfrac{x^4-16}{x^3-8}$ go to as $x$ goes to 2? First check whether you may use the rule.
-2. What does $\dfrac{x^2+1}{x+1}$ go to as $x$ goes to 1? What would you get if you forgot to look?
-3. In the first minute the mare's tail is $20+30t^2+10t^3$ metres from the gate, and the pony's nose is $10+60t^2-10t^3$ metres from it. Does the pony bump into the mare?
-4. The goose flew off at once at 40 metres a minute. How many times as fast as the mare was it at the first instant?
-
-::: answers
-**1.** It is 0 against 0, so you may. One floor down you have $\dfrac{4x^3}{3x^2}$, and at 2 this is $\frac{32}{12}=\frac83$. **2.** It goes to $\frac22=1$. There is no nought in it. The slopes would give $\frac{2x}1$, so 2, and that is wrong. **3.** The gap is $10-30t^2+20t^3=10\,(1-t)^2(1+2t)$. So it is never below 0, and after exactly one minute it is 0. The nose touches the tail, and at this instant both go at 90 metres a minute. It is a very gentle touch. **4.** The mare still has the speed 0, and the goose has 40. The ways give $\dfrac{40t}{30t^2+10t^3}$, and this grows past every number. That is what paragraph eleven was made for.
+::: {.answers}
+**Answers.** 1. Both parts go to $0$. The slopes are $\frac13(1+x)^{-2/3}$ and $1$, so the limit is $\frac13$. 2. Both parts go to $0$. The slopes are $4x^3$ and $3x^2$, so their quotient is $\frac{4x}3$, and it goes to $\frac83$. 3. At $0$ the parts are $3$ and $1$, and not $0$ and $0$, so the rule can't be used. The quotient is continuous at $0$, and the limit is $3$.
 :::
 
-## Where the story is not quite true
+## History notes
 
-No clerk can stamp after a hundredth of a minute by hand, and no animal walks by a formula. Whoever measures gets six millimetres, more or less, and from that nobody can read an exact two. The exact two belongs to the two rows in the snow. That is how it is with horses and with planets. One finds a row that fits, reckons with it exactly, and then one goes out and looks again. Besides, one may do without the rule here. If you divide both rows by the time squared, $\frac{60-10t}{30+10t}$ is left, and you see the two at once. But not every pair can be divided so kindly.
-
-## On the landing
-
-At noon the paper lay under the coffee pot, so that it could not blow away. Until four there was nothing to do. "What did the goose do afterwards?" asked Alice, on the stairs.
-
-"It isn't in the file," said the clerk. "It only says, *Gone*."
-
-She thought about it, and then she wrote on the back of a strip of paper:
-
-::: verse
-| I met two noughts upon a line
-| and asked them both, how much are you?
-| "Oh, any number will be fine,"
-| they said. "A hundred. Seven. Two."
-|
-| I went down one floor in the dark,
-| two noughts sat there, and shook their heads.
-| I went down one floor more, and hark!
-| two numbers sat up in their beds.
-|
-| But if you've something you can see,
-| a ten, a twenty, plain as day,
-| then do not run downstairs like me.
-| Just look at it. And there you stay.
-:::
-
-"Seventeen twenty-seven," said Oliver, who had not been listening. He was reckoning on his fingers. "Nine kilometres down and nine kilometres up. That's easy."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · A rule for three hundred pounds**
-
-On 17 March 1694 the Marquis de L'Hôpital wrote a letter to his young teacher Johann Bernoulli. He offered him 300 pounds a year. For this he wanted some hours of Bernoulli's time and all his discoveries, and nobody else was to hear of them. Bernoulli accepted. In 1696 the first textbook of the differential calculus came out, and it had L'Hôpital's rule in it. In the preface the marquis thanked Bernoulli, and he said that one might take back whatever one liked. Only after his death did Bernoulli say loudly that the book was really his. Not many people took him seriously. In 1921 a copy of his lessons was found, and one saw how closely the book follows them.
+**A rule for three hundred pounds.** The Marquis de L'Hôpital learned the new calculus from the young Johann Bernoulli. On 17 March 1694 he made him an offer by letter: three hundred pounds a year, and in return some hours of his time and his discoveries, which he was to tell nobody else. Bernoulli agreed. In 1696 the first textbook of the differential calculus appeared, and L'Hôpital thanked the Bernoullis in it in a general way. After his death Bernoulli said that the book was in essence his. He wasn't taken very seriously. In 1921 a copy of his old lectures was found, and it showed how closely the book followed them. The rule still has the name of the one who paid.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Guillaume François Antoine Marquis de L'Hôpital", MacTutor.*
-:::
-
-::: card
-**At work today · Not a number**
-
-Ask a computer for 0.0 divided by 0.0, and most of them answer *NaN*. This is short for "not a number", and it has been laid down since the middle of the 1980s in the standard IEEE 754, by which nearly all of them calculate. The inventors thought that any real number in its place would only cause worse confusion. A NaN is catching. If you add one to it, it stays NaN, and so one still sees at the end that something was wrong on the way. It is also the only thing in the machine that is not equal to itself. Programmers use this to find it. They ask, "Are you you?" and it says no.
-
-*Source: W. Kahan, Lecture Notes on the Status of IEEE Standard 754 for Binary Floating-Point Arithmetic, Berkeley, 1997.*
-:::
-
-::: links
-**Next tale:** 8.7, *The Rope That Sags*. Nine kilometres down, nine kilometres up, and a mean that is too good to be true.
-
-**Look back:** 7.6, *How Fast the Fast Gets Faster*. There Alice went one floor down for the first time, because of a cup of tea.
-
-**A postcard from the station S10** (Integers and Rational Numbers): *"Dear Alice, we have had complaints about our noughts. Divided by one another they say yes to everything. We now supply them singly only, in padded boxes. Edmund & Sons, Nought Branch."*
-
-**In the Math3 Handbook:** N1, section 8.6, theorem `thm:lhopital`, example `ex:mvt-lhopital`, pitfall `pit:mvt-lhopital-hypotheses`.
-:::
