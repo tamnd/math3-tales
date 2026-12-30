@@ -93,9 +93,8 @@ def shares(t, num):
         s.text(40 + e * k / 2, y + 21, num(e), size=15)
         s.text(40 + 1.5 * e * k, y + 21, num(e), size=15)
         s.text(56 + max(2 * e, 1) * k, y + 21, f'{num(e)} + {num(e)} = {num(2 * e)}', at='start', size=16, bold=True)
-    for v in (1,):
-        s.line(40 + k, 26, 40 + k, 206, INK, 1.8, '6 5')
-        s.text(40 + k, 226, '1 cm', size=15)
+    s.line(40 + k, 26, 40 + k, 206, INK, 1.8, '6 5')
+    s.text(40 + k, 226, '1 cm', size=15)
     return s
 
 

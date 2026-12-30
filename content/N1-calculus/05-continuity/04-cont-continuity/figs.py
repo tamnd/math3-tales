@@ -191,7 +191,7 @@ def chain(t, num):
             s.text(x + (-18 if x < 200 else 18), q(v) + 5, num(v), at='end' if x < 200 else 'start', size=15)
         s.text(x, 306, word, size=15, bold=True)
         ends.append((x, q(mid + half), q(mid - half)))
-    for (x1, a1, b1), (x2, a2, b2) in zip(ends, ends[1:]):
+    for (x1, a1, b1), (x2, a2, b2) in zip(ends, ends[1:], strict=False):
         s.poly([(x1 + 11, a1), (x2 - 11, a2), (x2 - 11, b2), (x1 + 11, b1)], ORANGE, None, opacity=.15)
         s.arrow(x2 - 35, 135, x1 + 75, 135, GREY, 2)
     return s

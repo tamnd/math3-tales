@@ -28,7 +28,8 @@ if __name__ == '__main__':
     assert all(abs(monday(w(n)) - 240) <= 5 * abs(w(n)) for w in WALKERS for n in range(1, 300))
     assert steady(5) == F(1, 5) and all(abs(monday(steady(n)) - 240) < 1 for n in range(6, 2000))
     # The quarrel: three rules, three reports, for the first 500 stops.
-    for w, height, first in ((INSPECTOR, 240, [F(1, 2), F(1, 3), F(1, 4)]), (PAWS, 230, [F(2, 3), F(2, 7), F(2, 11)]), (CREST, 250, [F(2, 5), F(2, 9), F(2, 13)])):
+    rows = ((INSPECTOR, 240, [F(1, 2), F(1, 3), F(1, 4)]), (PAWS, 230, [F(2, 3), F(2, 7), F(2, 11)]), (CREST, 250, [F(2, 5), F(2, 9), F(2, 13)]))
+    for w, height, first in rows:
         assert [w(n) for n in (1, 2, 3)] == first
         assert all(abs(quarrel(w(n)) - height) < 1e-9 for n in range(1, 500))
     # The curve crosses 240 only at 1/n: between two of them it stays on one side.

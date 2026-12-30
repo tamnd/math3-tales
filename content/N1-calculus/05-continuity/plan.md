@@ -1,6 +1,6 @@
 # Plan: The Pen That Never Lifts
 
-N1, Chapter 5, sections 5.1 to 5.6 and the workshop. This page is for writers. The place is the gauge house on the Long River: a well under the floor, a float, a cord over a wheel, and a pen on a drum that turns once a day. The only guest is Gelsoth, who has kept the gauge for forty years and writes down what he sees and no more. The first question comes from Chapter 4: if a pen has no ink for one instant, can one still say what it would have written?
+N1, Chapter 5, sections 5.1 to 5.6 and the workshop. This page is for writers. The place is the gauge house on the Long River: a well under the floor, a float with a thin rod, and a pen on a drum that turns once a day. The only guest is Gelsoth, who has kept the gauge for forty years and writes down what he sees and no more. The first question comes from Chapter 4: if a pen has no ink for one instant, can one still say what it would have written?
 
 ## The knowledge list
 
@@ -31,7 +31,7 @@ N1, Chapter 5, sections 5.1 to 5.6 and the workshop. This page is for writers. T
 | 5.4 | Continuity belongs to a function and its domain | A lonely point is a break | A wheel that clicks |
 | 5.5 | Removable, jump and essential: two one-sided limits decide | Each break can be mended with ink | The museum of broken sheets |
 | 5.5 | A curve that only rises has a limit from each side at each place, so it can only jump | Many small steps can hide something worse | The rain barrel |
-| 5.5 | In a barrel of 100 cm at most 100 jumps are larger than 1 cm, so all jumps fit in one list | Endless jumps cannot be listed | The list of the jumps by size |
+| 5.5 | In a barrel of 100 cm at most 99 jumps are larger than 1 cm, so all jumps fit in one list | Endless jumps cannot be listed | The list of the jumps by size |
 | 5.6 | A function is a rule. It need not have a drawing | Each function is a curve | The new pen that obeys each rule |
 | 5.6 | Two values that are mixed everywhere leave no limit at any place. A squeeze calms one place | A limit exists at least somewhere | Fractions up, all others down |
 | 5.6 | Above each level there are only a few fractions, so $1/q$ comes to rest at each place | A curve with breaks everywhere is broken everywhere | The rain of points |
@@ -42,11 +42,12 @@ N1, Chapter 5, sections 5.1 to 5.6 and the workshop. This page is for writers. T
 | Tale | Way in | Comic event | The question at the end |
 | --- | --- | --- | --- |
 | 5.1 | The word "hole" stands in the book 14,610 times | By the blot the river stood in the kitchen at noon | How can one test a limit if one cannot make all bets? |
-| 5.2 | Two inspectors who do not speak to each other | The paws of the cat settle the case | What does a third pen say that never touches the water? |
+| 5.2 | Two inspectors who do not speak to each other | The paws of the cat settle the case | If two pens come to rest, does the third one rest too? |
 | 5.3 | A pen without a float | The machine gives a clean zero | What if the hole is not empty, and the value is right? |
 | 5.4 | A duck has built her nest one centimetre above the water | A quarter of a notch at a closed gate fills two shoes | How many ways are there to be broken? |
-| 5.5 | A museum with a ticket and rules | Oliver mends a jump with a drop of ink | How badly can a curve be broken? |
-| 5.6 | A pen comes with a booklet of warnings | The pen empties two bottles of ink | From 800 to 1,300 without a jump: must it pass 1,000? (workshop) |
+| 5.5 | A museum with a ticket and rules | Oliver mends a blot with a drop of ink and fails at a jump | Can a curve be broken at every place it has? |
+| 5.6 | A pen comes with a booklet of warnings | The pen empties two bottles of ink | From 800 to 1,300 without a jump: must it pass 1,000? |
+| Workshop | Three sheets without names | Six drops or six spoons | What do real numbers have that fractions have not? |
 
 ## The numbers that must agree
 
@@ -63,6 +64,7 @@ N1, Chapter 5, sections 5.1 to 5.6 and the workshop. This page is for writers. T
 | Two arms (5.3) | $140+5t$ and $96+2t$, sum $236+7t$. With the lock: 5 up and 5 down |
 | The wheel (5.4) | $x$ notches give $10\sqrt x$ cm: 16 gives 40, 100 gives 100. The mill turns $y^2/80$ times a minute |
 | Boats (5.5) | 2 coins for each hour that has begun |
-| The cat on the drum (5.5) | From 230 to 238 |
+| The basin (5.3, 5.5) | 12 cubic metres, $12/g$ minutes for a stream $g$ |
 | The barrel (5.5) | 100 cm deep |
-| Fractions with $q\le4$ in $[0,1]$ (5.6) | Seven. With $q\le5$ eleven |
+| Fractions in $[0,1]$ (5.6, workshop) | $q\le5$ eleven, $q\le7$ nineteen, $q\le10$ thirty-three, $q\le100$ 3045 |
+| The paper cone (workshop) | $n$ teaspoons of 5 ml stand $2.43\sqrt[3]n$ cm high |

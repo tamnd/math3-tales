@@ -91,7 +91,7 @@ It always goes like this. For a closeness $\varepsilon$ take all fractions with 
 
 So Oliver was right about the fractions and wrong about all the rest. The function is continuous at $\frac{\sqrt2}2$ and has breaks as near to it as one likes. He fetched the brush once more, because removable breaks can be mended with a drop of ink. He would need one drop for each fraction. After the first page of his list he put the brush away and declared that the principle was clear.
 
-May one turn it round and find a function that is continuous at all fractions and broken at all other times? No, there is none. The proof needs more than we have here, and the handbook has it among its hard exercises.
+May one turn it round and find a function that is continuous at all fractions and broken at all other times? No, there is none. The proof needs more than we have here, so for now this has to be taken on trust.
 
 ## What the pen can and cannot tell
 

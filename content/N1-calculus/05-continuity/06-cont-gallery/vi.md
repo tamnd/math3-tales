@@ -91,7 +91,7 @@ Lần nào cũng làm được như vậy. Với sai số $\varepsilon$, ta lấ
 
 Thế là Oliver đúng ở các phân số và sai ở mọi chỗ còn lại. Hàm số liên tục tại $\frac{\sqrt2}2$, vậy mà gần chỗ ấy bao nhiêu tùy thích vẫn có chỗ đứt. Cậu lại đi lấy cây cọ, vì chỗ đứt bỏ được thì chấm một giọt mực là lành. Mỗi phân số cần một giọt. Xong trang đầu của bản danh sách, cậu cất cọ đi và tuyên bố rằng về nguyên tắc thì thế là xong.
 
-Có thể làm ngược lại không, tìm một hàm số liên tục tại mọi phân số và đứt tại mọi thời điểm khác? Không, không có hàm số nào như vậy. Phép chứng minh cần nhiều hơn những gì ta có ở đây. Cuốn sách học xếp nó vào các bài tập khó.
+Có thể làm ngược lại không, tìm một hàm số liên tục tại mọi phân số và đứt tại mọi thời điểm khác? Không, không có hàm số nào như vậy. Phép chứng minh cần nhiều hơn những gì ta có ở đây, nên lúc này bạn đành tạm tin vậy.
 
 ## Cây bút nói được gì và không nói được gì
 

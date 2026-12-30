@@ -38,7 +38,7 @@ if __name__ == '__main__':
     assert all((t * t - 1) / (t - 1) == t + 1 for t in near(1, F(1)))
     # The barrel only rises. Before noon the least upper bound of the levels is 40.
     times = [F(k, 100) for k in range(-400, 401)]
-    assert all(barrel(s) <= barrel(t) for s, t in zip(times, times[1:]))
+    assert all(barrel(s) <= barrel(t) for s, t in zip(times, times[1:], strict=False))
     assert [barrel(-4), barrel(0), barrel(F(2)), barrel(4)] == [20, 52, 66, 70] and 52 + 3 * 2 == 58
     assert all(39 < barrel(t) < 40 for t in near(0, F(1, 5)) if t < 0) and barrel(F(-1, 5)) == 39
     # Leaps of more than 1/n centimetre in a barrel of 100 centimetres: fewer than 100 n.

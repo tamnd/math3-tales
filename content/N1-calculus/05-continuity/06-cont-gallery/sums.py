@@ -39,7 +39,7 @@ if __name__ == '__main__':
     # The bet at half the root of 2.
     assert round(HALF_ROOT, 4) == .7071
     assert [nearest(m) for m in (5, 10, 100)] == [F(2, 3), F(7, 10), F(70, 99)]
-    assert round(HALF_ROOT - 2 / 3, 4) == .0404 and round(.75 - HALF_ROOT, 4) == .0429 and round(HALF_ROOT - .7, 4) == .0071 and round(5 / 7 - HALF_ROOT, 4) == .0072
+    assert [round(abs(x - HALF_ROOT), 4) for x in (2 / 3, .75, .7, 5 / 7)] == [.0404, .0429, .0071, .0072]
     for m, d in ((5, .04), (10, .007), (100, .00003)):
         assert abs(nearest(m) - HALF_ROOT) > d and all(abs(x - HALF_ROOT) >= d for x in fractions(m))
         assert all(rain(x) < F(1, m) for x in fractions(300) if abs(x - HALF_ROOT) < d)

@@ -53,7 +53,8 @@ if __name__ == '__main__':
     assert [F(3) * 2, F('3.1') * F('2.1'), F('3.01') * F('2.01'), F('3.001') * F('2.001')] == [6, F('6.51'), F('6.0501'), F('6.005001')]
     assert F('6.51') - 6 == F('0.1') * 2 + 3 * F('0.1') + F('0.1') ** 2
     # The quotient.
-    assert [F(12) / g for g in (F(3), F('0.02'), F('0.01'))] == [4, 600, 1200] and round(float(12 / F('3.01')), 2) == 3.99 and round(float(12 / F('2.99')), 2) == 4.01
+    assert [F(12) / g for g in (F(3), F('0.02'), F('0.01'))] == [4, 600, 1200]
+    assert round(float(12 / F('3.01')), 2) == 3.99 and round(float(12 / F('2.99')), 2) == 4.01
     for g in near(3, F(3, 2)):
         assert g > F(3, 2) and abs(12 / g - 4) == 4 * abs(3 - g) / g and abs(12 / g - 4) <= F(8, 3) * abs(3 - g)
     # Polynomials and fractions.
