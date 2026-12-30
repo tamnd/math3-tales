@@ -10,7 +10,7 @@ TEXT = {
         rod='the rod', rulers=['Henry', 'William', 'Eleanor'], comma=',', line='what one answer can say', heard='what we heard', near='nearest',
         whole='The space of three measurements', close='The same place from near', close2='and straight from the side', dist='distance',
         answer='Answer', total='area', x='answer x (cm)', y='sum of squares', best='best answer', least='smallest area: 2', cap='cap', all='11 cm together',
-        rule=['least squares: 33.25', 'plain distances: 11.5', 'largest miss: 55'], wild='from behind the stove', once='each counts once', four='William counts four times',
+        rule=['least squares: 35.75', 'plain distances: 11.5', 'largest miss: 60'], wild='from behind the stove', once='each counts once', four='William counts four times',
         road=[('Three rulers', '10, 12, 11'), ('Three equations', 'no common solution'), ('Residual', 'heard minus said'),
               ('Square and add', 'nothing can hide'), ('Smallest sum', 'the nearest point'), ('Best answer', 'here the mean, 11')],
         titles=['A brass rod above three rulers whose marks are not the same: 10, 12 and 11',
@@ -18,14 +18,14 @@ TEXT = {
                 'Squares on the misses of the answers 10, 11 and 12, with the areas 5, 2 and 5',
                 'A curve of the sum of the squares with its lowest point at the answer 11 and the height 2',
                 'Three rods with caps of different lengths and the same total of 11',
-                'Four measurements on a line, 10, 11, 12 and 100, and three answers at 11.5, 33.25 and 55',
+                'Four measurements on a line, 10, 11, 12 and 110, and three answers at 11.5, 35.75 and 60',
                 'Two balances: three equal weights balance at 11, and with four weights at 12 the balance point is 11.5',
                 'Six steps from three rulers to the best answer']),
     'vi': dict(
         rod='thanh đồng', rulers=['Henry', 'William', 'Eleanor'], comma=';', line='điều một con số nói được', heard='điều nghe được', near='gần nhất',
         whole='Không gian của ba lần đo', close='Vẫn chỗ ấy, nhìn gần', close2='và nhìn thẳng từ bên cạnh', dist='khoảng cách',
         answer='Đoán', total='diện tích', x='câu trả lời x (cm)', y='tổng bình phương', best='tốt nhất', least='diện tích nhỏ nhất: 2', cap='mũ', all='cả hai dài 11 cm',
-        rule=['tổng bình phương: 33,25', 'tổng khoảng lệch: 11,5', 'lệch lớn nhất: 55'], wild='sau bếp lò', once='mỗi lời khai tính một lần', four='thước William tính bốn lần',
+        rule=['tổng bình phương: 35,75', 'tổng khoảng lệch: 11,5', 'lệch lớn nhất: 60'], wild='sau bếp lò', once='mỗi lời khai tính một lần', four='thước William tính bốn lần',
         road=[('Ba chiếc thước', '10; 12; 11'), ('Ba phương trình', 'không có nghiệm chung'), ('Phần dư', 'đo được trừ đoán ra'),
               ('Bình phương, cộng', 'hết che cho nhau'), ('Tổng nhỏ nhất', 'điểm gần nhất'), ('Câu trả lời', 'ở đây là trung bình')],
         titles=['Một thanh đồng đặt trên ba chiếc thước có vạch không trùng nhau: 10, 12 và 11',
@@ -33,7 +33,7 @@ TEXT = {
                 'Các hình vuông dựng trên chỗ lệch của ba câu trả lời 10, 11 và 12, có diện tích 5, 2 và 5',
                 'Đường cong tổng bình phương, thấp nhất tại câu trả lời 11 với độ cao 2',
                 'Ba thanh đồng có mũ dài ngắn khác nhau nhưng tổng đều là 11',
-                'Bốn số đo 10, 11, 12 và 100 trên một trục, cùng ba câu trả lời 11,5; 33,25 và 55',
+                'Bốn số đo 10, 11, 12 và 110 trên một trục, cùng ba câu trả lời 11,5; 35,75 và 60',
                 'Hai chiếc cân: ba quả nặng như nhau thăng bằng ở 11, còn khi có bốn quả ở 12 thì điểm thăng bằng là 11,5',
                 'Sáu bước từ ba chiếc thước đến câu trả lời tốt nhất']),
 }
@@ -48,7 +48,7 @@ def rulers(t, num):
         y, u = 84 + i * 76, (end - x0) / v
         s.rect(x0, y, 13.2 * (end - x0) / 13.2 + 95, 44, SAND, INK, 1.2, r=3)
         s.text(x0 - 14, y + 28, who, at='end', bold=True)
-        for k in range(int((end - x0 + 90) / u) + 1):
+        for k in range(int((end - x0 + 80) / u) + 1):
             s.line(x0 + k * u, y, x0 + k * u, y + (18 if k == v else 11), ORANGE if k == v else INK, 3 if k == v else 1.3)
             if k:
                 s.text(x0 + k * u - (0 if k != v else 13), y + (33 if k != v else 35), k, size=19 if k == v else 14, bold=k == v)
@@ -137,7 +137,7 @@ def bowl(t, num):
         if x != 11:
             s.text(at(x, 5)[0] + (16 if x == 12 else -16), at(x, 5)[1] + 6, area(x), at='start' if x == 12 else 'end', bold=True)
     s.text(at(11, 2)[0], at(11, 2)[1] - 16, f"x\u0302 = {num(BEST)}", bold=True, size=17)
-    s.text(at(11, 0)[0] + 12, at(11, 1)[1] + 6, t['least'], at='start', size=15)
+    s.text(at(11, 0)[0] + 12, at(11, 1.5)[1] + 5, t['least'], at='start', size=15)
     return s
 
 
@@ -157,14 +157,14 @@ def cap(t, num):
 
 
 def wild(t, num):
-    s, x0, u, y = Sheet(700, 200), 40, 6.1, 64
-    s.arrow(x0, y, x0 + 103 * u, y, GREY, 1.5, head=8)
-    for k in range(0, 101, 10):
+    s, x0, u, y = Sheet(700, 200), 40, 5.6, 64
+    s.arrow(x0, y, x0 + 113 * u, y, GREY, 1.5, head=8)
+    for k in range(0, 111, 10):
         s.line(x0 + k * u, y - 5, x0 + k * u, y + 5, GREY, 1.5)
         s.text(x0 + k * u, y + 26, k, '#555', size=14)
     for v in FOUR:
         s.dot(x0 + v * u, y - 14, ORANGE, 6)
-    s.text(x0 + 100 * u, y - 32, t['wild'], at='end', size=15)
+    s.text(x0 + 110 * u, y - 32, t['wild'], at='end', size=15)
     s.text(x0 + 11 * u, y - 32, t['heard'], size=15)
     for value, word, high in ((median(FOUR), t['rule'][1], 104), (mean(FOUR), t['rule'][0], 68), (middle(FOUR), t['rule'][2], 104)):
         x = x0 + value * u

@@ -5,7 +5,7 @@ from sums import BEST, MEAN, NEXT, ONE_DAY, SILL, TALL, TOUCHES, WEEKS, area, cu
 GREEN = '#5b8a3c'
 TEXT = {
     'en': dict(
-        week='week', tall='height (cm)', sill='the sill, 12 cm', scope='telescope', his="Oliver's line: y = 2 + t", best='Regression line: y = 1.8 + 1.4t', sum='squares',
+        week='week', tall='height (cm)', sill='the sill, 12 cm', scope='telescope', his="Oliver's line: y = 2 + t", best='Regression line: y = 1.8 + 1.4t', sum='sum of squares',
         one='ones', weeks='weeks', heights='heights', sunday='Sunday', pin='the pin', mean='mean week 2', meany='mean height', same='every slope is as good',
         after='the next Sunday: 9 cm', line='line', bent='curve with t⁴', says='27 cm',
         road=[('Five Sundays', 'weeks and heights'), ('Matrix', 'ones and weeks'), ('Normal equations', 'two for two unknowns'),
@@ -18,14 +18,14 @@ TEXT = {
                 'The regression line and the curve of degree four through five dots. In week 5 the curve is at 27 cm, the line at 8.8, the tree at 9',
                 'Six steps from five Sundays to a forecast']),
     'vi': dict(
-        week='tuần', tall='chiều cao (cm)', sill='bậu cửa, 12 cm', scope='ống kính', his='Đường của Oliver: y = 2 + t', best='Đường hồi quy: y = 1,8 + 1,4t', sum='tổng ô vuông',
-        one='số một', weeks='tuần', heights='chiều cao', sunday='Chủ nhật', pin='chiếc đinh', mean='tuần trung bình 2', meany='chiều cao trung bình', same='độ dốc nào cũng tốt như nhau',
+        week='tuần', tall='chiều cao (cm)', sill='bậu cửa, 12 cm', scope='kính thiên văn', his='Đường của Oliver: y = 2 + t', best='Đường hồi quy: y = 1,8 + 1,4t', sum='tổng bình phương',
+        one='toàn số 1', weeks='tuần', heights='chiều cao', sunday='Chủ nhật', pin='chiếc đinh', mean='tuần trung bình 2', meany='chiều cao trung bình', same='độ dốc nào cũng tốt như nhau',
         after='chủ nhật sau: 9 cm', line='đường thẳng', bent='đường cong có t⁴', says='27 cm',
-        road=[('Năm chủ nhật', 'tuần và chiều cao'), ('Ma trận', 'cột số một, cột tuần'), ('Phương trình chuẩn', 'hai ẩn, hai phương trình'),
+        road=[('Năm chủ nhật', 'tuần và chiều cao'), ('Ma trận', 'cột toàn số 1, cột tuần'), ('Phương trình chuẩn', 'hai ẩn, hai phương trình'),
               ('Đường hồi quy', '1,8 + 1,4t'), ('Một chủ nhật mới', 'chấm điểm quy tắc'), ('Dự đoán', 'gần các chấm thôi')],
-        titles=['Năm cây nhỏ cao 2, 3, 5, 5 và 8 cm. Đường đứt nét ở 12 cm là bậu cửa sổ có ống kính',
+        titles=['Năm cây nhỏ cao 2, 3, 5, 5 và 8 cm. Đường đứt nét ở 12 cm là bậu cửa sổ có kính thiên văn',
                 'Hai đường thẳng qua cùng năm chấm, trên mỗi chỗ lệch có một hình vuông. Đường của Oliver có diện tích 5, đường hồi quy 1,6',
-                'Ma trận có một cột số một và một cột các tuần 0 đến 4, nhân với a và b, bên cạnh các chiều cao 2, 3, 5, 5, 8',
+                'Ma trận có một cột toàn số 1 và một cột các tuần 0 đến 4, nhân với a và b, bên cạnh các chiều cao 2, 3, 5, 5, 8',
                 'Năm chấm, điểm trung bình (2; 4,6) có đinh ghim, đường hồi quy qua đó và các đường khác xoay quanh nó',
                 'Năm chấm đứng trên đầu nhau ở tuần 2 và bốn đường có độ dốc khác nhau qua điểm trung bình',
                 'Đường hồi quy và đường cong bậc bốn qua năm chấm. Ở tuần 5 đường cong lên tới 27 cm, đường thẳng 8,8, cái cây 9',
@@ -105,7 +105,7 @@ def matrix(t, num):
     for i, k in enumerate(WEEKS):
         s.text(104, y + 26 + i * 43, f"{t['sunday']} {k}", at='end', size=15)
     s.matrix(130, y, [[1, k] for k in WEEKS], w, h, lambda i, j: (ORANGE if j else BLUE, .18))
-    s.text(155, y - 18, t['one'], size=15)
+    s.text(150, y - 18, t['one'], size=15)
     s.text(212, y - 18, t['weeks'], size=15)
     s.matrix(272, y + 64, [['a'], ['b']], w, h, lambda i, j: (ORANGE if i else BLUE, .18))
     s.text(353, y + 113, '≈', size=26)
@@ -145,8 +145,8 @@ def oneday(t, num):
         s.line(*p(.15, 5 - 1.85 * slope), *p(3.85, 5 + 1.85 * slope), BLUE, 2.2)
     for v in ONE_DAY:
         s.dot(*p(2, v), ORANGE, 3.6)
-    s.text(560, 172, t['same'].split(' ')[0] + ' ' + ' '.join(t['same'].split(' ')[1:3]), at='start', size=15, bold=True)
-    s.text(560, 192, ' '.join(t['same'].split(' ')[3:]), at='start', size=15, bold=True)
+    s.text(540, 172, t['same'].split(' ')[0] + ' ' + ' '.join(t['same'].split(' ')[1:3]), at='start', size=15, bold=True)
+    s.text(540, 192, ' '.join(t['same'].split(' ')[3:]), at='start', size=15, bold=True)
     return s
 
 
@@ -165,7 +165,7 @@ def wild(t, num):
     x, y = p(5, NEXT)
     s.ring(x, y, 10, 10, INK, 2, '')
     s.line(x + 9, y + 8, x + 14, y + 34, GREY, 1.2)
-    s.text(690, y + 50, t['after'], at='end', size=15)
+    s.text(672, y + 50, t['after'], at='end', size=15)
     s.text(p(3.1, 3)[0], p(3.1, 3)[1], t['line'], at='start', bold=True)
     return s
 

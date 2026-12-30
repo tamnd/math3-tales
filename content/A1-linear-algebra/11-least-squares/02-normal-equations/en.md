@@ -5,7 +5,7 @@ form: 2
 
 The basket lift on the north hill carried parcels, soup and small animals up to the observatory, and its maker was a strict man. He wanted a letter with two numbers: the weight of every passenger, and the weight of every basket that a passenger might sit in. So on Tuesday morning Henry pushed the star maps aside, put his kitchen scales on the table, and asked the cat Euclid to be so kind.
 
-They weighed three times. First the cat stood on the scales alone, but he had left his tail and one hind leg on the table, where he might need them. Then they weighed the empty basket. Then the cat lay down in the basket and could not be moved, so they weighed both together, with Oliver holding on to the edge to keep the peace.
+They weighed three times. First the cat stood on the scales alone, but he had left his tail on the table, where he might need it. Then they weighed the empty basket. Then the cat lay down in the basket and could not be moved, so they weighed both together, with Oliver holding on to the edge to keep the peace.
 
 | On the scales | Reading |
 |---|---:|
@@ -31,7 +31,7 @@ They weighed three times. First the cat stood on the scales alone, but he had le
 | But it only can say what it's fed.
 :::
 
-Oliver wanted to write "cat 3, basket 4" and to forget the third weighing, which had scratched him. Henry shook his head. "Which of the three would you like to forget," he asked, "and how do you know that it is the bad one?"
+Oliver wanted to write "cat 3, basket 4" and to forget the third weighing, which had scratched him. Henry shook his head. The first reading lacked a tail, the third had a hand too much, and the pointer of those scales had never stood quite still for anybody. "Each of them is a little wrong," he said, "and we do not know by how much. Which one would you like to forget?" The honest cure was to weigh the cat again. But the cat was on top of the cupboard by now, and he did not look like somebody who comes down before Wednesday.
 
 ## Two numbers for three readings
 
@@ -39,7 +39,7 @@ Let $c$ be the weight of the cat and $k$ the weight of the basket. The three rea
 
 $$c=3,\qquad k=4,\qquad c+k=10$$
 
-No pair of numbers obeys all three. In such a case we look for the **least squares** answer: the one whose misses, squared and added, make the smallest sum. We could try pairs until the kettle boils. This tale has a quicker way, and its name is the **normal equations**. "Normal" is an old word of geometry. It means "at a right angle".
+No pair of numbers obeys all three. In such a case we look for the **least squares** answer: the one whose misses, squared and added, make the smallest sum. We could try pairs until the kettle boils. This tale has a quicker way, and its name is the **normal equations**. "Normal" is an old word of geometry for "at a right angle", and we shall soon need one.
 
 First we write the readings as $A\mathbf x\approx\mathbf b$. Each unknown has one column, and each weighing has one row. A $1$ says "was on the scales", and a $0$ says "was not".
 
@@ -57,7 +57,7 @@ Professor Abel tied a cord to the lamp and pulled it down to the table, now here
 
 ![Figure 3. The cord to p stands at a right angle to the table. The cord to any other point q is the long side of a right triangle.](figs/03-en.svg)
 
-One can see why it must be so. Let $\mathbf p$ be the foot of the straight cord and $\mathbf q$ any other point of the table. The lamp, $\mathbf p$ and $\mathbf q$ form a triangle with a right angle at $\mathbf p$. The cord to $\mathbf q$ is the long side of this triangle, and the long side is always longer than the other two. Every other place loses.
+One can see why it must be so. Let $\mathbf p$ be the foot of the straight cord and $\mathbf q$ any other point of the table. The lamp, $\mathbf p$ and $\mathbf q$ form a triangle with a right angle at $\mathbf p$. The cord to $\mathbf q$ is the long side of this triangle, and the long side is always longer than each of the other two. So every other point of the table is farther from the lamp than $\mathbf p$.
 
 The straight cord is the residual $\mathbf r=\mathbf b-\mathbf p$, that is, what was read minus what the answer says. So we do not need to search for a small number any more. We need a right angle, and a right angle can be tested.
 
@@ -65,7 +65,7 @@ The straight cord is the residual $\mathbf r=\mathbf b-\mathbf p$, that is, what
 
 But a table has directions without end. Must the cord be tested against each of them? Ask a carpenter. To see whether a leg stands square to a table, he holds his square against one edge and then against another, and goes to lunch.
 
-He is right. Two arrows stand at a right angle when their dot product is $0$. If $\mathbf r$ has the dot product $0$ with the first column and with the second column, then it has the dot product $0$ with $c$ times the first plus $k$ times the second, and that is every arrow in the table. One test for each column is enough. The residual is $\mathbf r=(3-c,\ 4-k,\ 10-c-k)$, so the tests are:
+He is right. Two arrows stand at a right angle when their dot product is $0$. (Multiply number by number and add, as in Chapter 1.) If $\mathbf r$ has the dot product $0$ with the first column and with the second column, then it has the dot product $0$ with $c$ times the first plus $k$ times the second, and that is every arrow in the table. One test for each column is enough. The residual is $\mathbf r=(3-c,\ 4-k,\ 10-c-k)$, so the tests are:
 
 $$\begin{aligned}(1,0,1)\cdot\mathbf r&=(3-c)+(10-c-k)=0\\(0,1,1)\cdot\mathbf r&=(4-k)+(10-c-k)=0\end{aligned}$$
 
@@ -73,7 +73,7 @@ Put the unknowns on one side:
 
 $$\begin{aligned}2c+k&=13\\c+2k&=14\end{aligned}$$
 
-Now there are two equations for two unknowns, and they agree with each other. Twice the first minus the second is $3c=12$, so $c=4$, and then $k=13-8=5$. The best answer is a cat of $4$ kilograms in a basket of $5$. Nobody had read either of these numbers on the scales.
+Now there are two equations for two unknowns, and they agree with each other. Twice the first minus the second is $3c=12$, so $c=4$, and then $k=13-8=5$. The best answer is a cat of $4$ kilograms in a basket of $5$. No weighing had said that the cat is $4$ or that the basket is $5$.
 
 | Which readings Oliver trusts | Cat | Basket | Residual | Sum of squares |
 |---|---:|---:|---:|---:|
@@ -86,7 +86,7 @@ The best answer shares the trouble out. Each reading gives way by one kilogram, 
 
 ## The equations in one line
 
-A matrix can do both tests at once. Lay the columns of $A$ down as rows. This is the transpose, $A^{\mathsf T}$. Each row of $A^{\mathsf T}$ now meets the residual, and "all tests give $0$" is written $A^{\mathsf T}(\mathbf b-A\hat{\mathbf x})=\mathbf 0$. In other words:
+A matrix can do both tests at once. Lay the columns of $A$ down as rows. This is the transpose $A^{\mathsf T}$, which we met in Chapter 3. Each row of $A^{\mathsf T}$ now meets the residual, and "all tests give $0$" is written $A^{\mathsf T}(\mathbf b-A\hat{\mathbf x})=\mathbf 0$. Multiply out the bracket, and bring the part with $\hat{\mathbf x}$ to the other side:
 
 $$A^{\mathsf T}A\,\hat{\mathbf x}=A^{\mathsf T}\mathbf b$$
 
@@ -96,7 +96,7 @@ These are the **normal equations**. The hat on $\hat{\mathbf x}$ says "the best 
 
 The small matrix has a plain meaning here. The cat was on the scales $2$ times, together with the basket $1$ time, and the readings with a cat in them add up to $13$. A thousand weighings of the same cat and the same basket would still give two equations. The size depends on the number of unknowns and not on the number of readings.
 
-For one unknown there is one test. When three rulers say that a rod is $10$, $12$ and $11$ centimetres long, the normal equation is $3\hat x=33$, so $\hat x=11$, the mean. The mean is the smallest member of this family.
+For one unknown there is one test. When three rulers say that a rod is $10$, $12$ and $11$ centimetres long, the normal equation is $3\hat x=33$, so $\hat x=11$, the mean. So the mean of the last tale also comes out of a normal equation.
 
 ## The cat who never leaves the basket
 
@@ -104,19 +104,19 @@ Do the normal equations always have one answer? Suppose the cat refuses to get u
 
 $$3c+3k=27$$
 
-The total is $9$, and that is all we know. It can be a cat of $4$ in a basket of $5$, or a cat of $8$ in a basket of $1$. The table has shrunk to a single line, because the second column shows no new direction.
+The total is $9$, and that is all we know. It can be a cat of $4$ in a basket of $5$, or a cat of $8$ in a basket of $1$. All that the scales can say is now one line in space and no longer a plane, because the second column shows no new direction.
 
 ![Figure 5. When both columns are the same, each point of the line c + k = 9 is a best answer. The fit is the same for all of them.](figs/05-en.svg)
 
-So there is a condition. If the columns of $A$ are **independent**, which means that none of them can be built from the others, there is exactly one best answer. Here is the reason. The matrix $A^{\mathsf T}A$ fails only if it sends some $\mathbf x\ne\mathbf 0$ to $\mathbf 0$. Take the dot product of $\mathbf x$ with $A^{\mathsf T}A\mathbf x$. In our first three weighings it is $c(2c+k)+k(c+2k)$, and this is the same as $c^2+k^2+(c+k)^2$: the three perfect readings, squared and added. It is so for each matrix, because the numbers of $\mathbf x$ only mix the tests with the columns: $\mathbf x\cdot A^{\mathsf T}A\mathbf x=A\mathbf x\cdot A\mathbf x$. If $A^{\mathsf T}A\mathbf x$ is $\mathbf 0$, this sum of squares is $0$. Then each square is $0$, so $A\mathbf x=\mathbf 0$, and one column could be built from the others. The small matrix is blind only where the readings were blind already. And even then the fit $A\hat{\mathbf x}$ is one and the same, because the table still has only one nearest point.
+So there is a condition. If the columns of $A$ are **independent**, which means that none of them can be built from the others, there is exactly one best answer. Here is the reason. A square system can fail to have exactly one answer only if its matrix sends some $\mathbf x\ne\mathbf 0$ to $\mathbf 0$. Suppose that $A^{\mathsf T}A$ does so. Take the dot product of $\mathbf x$ with $A^{\mathsf T}A\mathbf x$. In our first three weighings it is $c(2c+k)+k(c+2k)$, and this is the same as $c^2+k^2+(c+k)^2$: the three perfect readings, squared and added. It is so for each matrix, because the numbers of $\mathbf x$ only mix the tests with the columns: $\mathbf x\cdot A^{\mathsf T}A\mathbf x=A\mathbf x\cdot A\mathbf x$. If $A^{\mathsf T}A\mathbf x$ is $\mathbf 0$, as we supposed, this sum of squares is $0$. Then each square is $0$, so $A\mathbf x=\mathbf 0$, and one column could be built from the others. So with independent columns this cannot happen. With dependent columns there are many best answers, but the fit $A\hat{\mathbf x}$ is one and the same, because the table still has only one nearest point.
 
 ## A machine for shadows
 
-Eleven more passengers wanted to use the lift that week, each with a basket, and each was weighed by the same plan. Only the readings change then, and $A$ stays. Alice did not want to solve twelve systems. With independent columns she could solve them once and for all: $\hat{\mathbf x}=(A^{\mathsf T}A)^{-1}A^{\mathsf T}\mathbf b$. Put $A$ in front of this, and one matrix leads from the readings straight to the fit $A\hat{\mathbf x}$:
+Eleven more passengers wanted to use the lift that week, each with a basket, and each was weighed by the same plan. Only the readings change then, and $A$ stays. Alice did not want to solve twelve systems. With independent columns the small matrix has an inverse (Chapter 3), the matrix that undoes it, and she could solve them once and for all: $\hat{\mathbf x}=(A^{\mathsf T}A)^{-1}A^{\mathsf T}\mathbf b$. Put $A$ in front of this, and one matrix leads from the readings straight to the fit $A\hat{\mathbf x}$:
 
 $$P=A(A^{\mathsf T}A)^{-1}A^{\mathsf T}=\frac13\begin{pmatrix}2&-1&1\\-1&2&1\\1&1&2\end{pmatrix}$$
 
-The numbers can be found one column at a time. For the readings $(1,0,0)$ the tests say $2c+k=1$ and $c+2k=0$, so $c=\frac23$ and $k=-\frac13$. The fit $(c,k,c+k)$ is $\frac13(2,-1,1)$, and that is the first column of $P$. This $P$ is called a **projection matrix**, because it drops every point straight down on the table, like a shadow at noon. The readings $(3,4,10)$ fall on $(4,5,9)$. A point that is already on the table stays where it is, so to use $P$ twice is the same as to use it once.
+The numbers can be found one column at a time. For the readings $(1,0,0)$ the tests say $2c+k=1$ and $c+2k=0$, so $c=\frac23$ and $k=-\frac13$. The fit $(c,k,c+k)$ is $\frac13(2,-1,1)$, and that is the first column of $P$. This $P$ is called a **projection matrix**, because it drops every point straight down on the table, like a shadow when the sun is exactly overhead. The readings $(3,4,10)$ fall on $(4,5,9)$. A point that is already on the table stays where it is, so to use $P$ twice is the same as to use it once.
 
 ![Figure 6. The projection matrix sends the readings to the fit. Used again, it changes nothing.](figs/06-en.svg)
 
@@ -134,7 +134,7 @@ Henry wrote to the lift maker: cat 4, basket 5.
 **The Cord and the Table**
 
 | The shortest cord from lamp to wood
-| Stands up as table legs have stood.
+| Stands upright, as a flagpole should.
 | It's square to this edge, square to that,
 | And so to all that lies there flat.
 | Each column asks one thing of you,
@@ -168,7 +168,7 @@ Read $\lVert\mathbf v\rVert$ as "the length of $\mathbf v$", $A^{\mathsf T}$ as 
 | One test for each column | The carpenter and two edges | Make as many equations as unknowns |
 | Normal equations | How often together on the scales | Calculate the best answer |
 | Independent columns | The cat gets out of the basket | Be sure that there is one answer |
-| Projection matrix | The shadow at noon | Send any readings straight to their fit |
+| Projection matrix | The shadow straight below | Send any readings straight to their fit |
 
 ## Think about it
 
@@ -182,6 +182,6 @@ Read $\lVert\mathbf v\rVert$ as "the length of $\mathbf v$", $A^{\mathsf T}$ as 
 
 ## History notes
 
-**Why "normal"?** Gauss used the name "normal equation" in 1822, so the word has been in the books for two hundred years. In geometry a line is called normal to a plane when it stands at a right angle to it, and this fits our cord above the table very well. But we do not know that Gauss was thinking of the cord. Two historians of statistics, William Kruskal and Stephen Stigler, looked at several explanations and did not find any of them satisfactory. The right angle explains the equation. It does not prove where the name comes from.
+**Why "normal"?** Gauss used the name "normal equation" in 1822, so the word has been in the books for two hundred years. In geometry a line is called normal to a plane when it stands at a right angle to it, and this fits our cord above the table very well. But we do not know that Gauss was thinking of the cord. Two historians of statistics, William Kruskal and Stephen Stigler, looked at several explanations and did not find any of them satisfactory. So the right angle helps us to remember the name, but it may not be the reason for it.
 
 *Source: Jeff Miller, "Earliest Known Uses of Some of the Words of Mathematics", letter N, at MacTutor, which reports on Kruskal and Stigler, "Normative Terminology".*

@@ -21,7 +21,7 @@ Nobody could carry the rod down to him, because the telescope was standing on it
 
 ## The trial
 
-Oliver knew what is done with witnesses who do not agree. He put the three rulers on three chairs, made the cat Euclid the judge, and asked each ruler to say again, slowly, how long the rod was. Each of them said just what it had said before. A ruler has only one opinion, and it is printed on it.
+Oliver knew what is done with witnesses who do not agree. He put the three rulers on three chairs, made the cat Euclid the judge and himself the lawyer, and asked each ruler to say again, slowly, how long the rod was. Each of them said just what it had said before. A ruler has only one opinion, and it is printed on it.
 
 ::: {.verse}
 **The Trial of the Rulers**
@@ -31,9 +31,9 @@ Oliver knew what is done with witnesses who do not agree. He put the three ruler
 | "Eleven," one of them declares.
 |     "It's ten," is the reply.
 |
-| "It's twelve," the third one says, "my dear,
-|     And I was read with care."
-| The judge had nothing in his ear
+| "It's twelve," the third one says. "The light
+|     Was poor. The hand took care."
+| The judge had been awake all night
 |     And slept upon his chair.
 |
 | "Then who is wrong?" the lawyer cried.
@@ -57,7 +57,7 @@ There are three equations and only one unknown, and no number obeys them all. Su
 
 ## Everything that one number can say
 
-Alice wrote the three equations under each other:
+Alice had been listening from the window sill. She did not want to know who was guilty, only what the three had said, and she wrote the equations under each other:
 
 $$\begin{pmatrix}1\\1\\1\end{pmatrix}x=\begin{pmatrix}10\\12\\11\end{pmatrix}$$
 
@@ -101,11 +101,11 @@ The last $2$ is there whatever we choose. The part before it is never negative, 
 
 ![Figure 4. The area for each answer. The curve has one lowest point, at 11, and it does not touch 0, because the witnesses do not agree.](figs/04-en.svg)
 
-The best answer wears a small hat, $\hat x=11$, so that nobody takes it for the true length. And you have met this number before: $(10+12+11)/3=11$. It is the mean. The same calculation works for any list of numbers. So the mean, which most people take out of habit, is also the number with the least sum of squares.
+The best answer is called the **least squares solution**. It wears a small hat, $\hat x=11$, so that nobody takes it for the true length. And you have met this number before: $(10+12+11)/3=11$. It is the mean. With three other numbers, or with thirty, only the numbers in the brackets change: the lowest point is always at the sum divided by how many there are. So the mean, which most people take out of habit, is also the number with the least sum of squares.
 
 ## One nearest place, many ways to it
 
-A straight line always has one point that is nearest to $\mathbf b$. So has a plane. The fit $A\hat{\mathbf x}$ is therefore always there, and there is only one. If the witnesses agree, the distance is $0$, and least squares gives the ordinary solution.
+A straight line always has one point that is nearest to $\mathbf b$. So has a plane. This nearest point $A\hat{\mathbf x}$ is what the best answer says for each witness, in our case $(11,11,11)$, and it is called the **fit**. It is always there, and there is only one. If the witnesses agree, the distance is $0$, and least squares gives the ordinary solution.
 
 But two different answers can lead to the same place. Suppose that the rod wears a brass cap, and that the rulers only measured the rod and the cap together. Now there are two unknowns, $x+y=10$, $x+y=12$ and $x+y=11$. The best total is $11$. It can be a rod of $10$ with a cap of $1$, or a rod of $7$ with a cap of $4$, and no ruler has anything to say about it. Nobody measured the cap alone.
 
@@ -113,21 +113,21 @@ But two different answers can lead to the same place. Suppose that the rod wears
 
 ## The witness from behind the stove
 
-Oliver now brought a fourth ruler, which he had found behind the stove. It said $100$. The mean of the four numbers is $33.25$, and no ruler had said anything like that.
+Oliver now brought a fourth ruler, which he had found behind the stove. It said $110$. The mean of the four numbers is $35.75$, and no ruler had said anything like that.
 
-Squares listen most to the one who is farthest away, because a miss that is ten times as large counts a hundred times. Other rules listen in another way:
+Squares listen most to the one who is farthest away, because a miss that is ten times as large counts a hundred times. Other rules listen in another way. One of them takes the **median**, the number in the middle when all are put in order:
 
-| What we make small | Best for 10, 12, 11 | Best when 100 comes in |
+| What we make small | Best for 10, 12, 11 | Best when 110 comes in |
 |---|---:|---:|
-| Sum of the squares | 11, the mean | 33.25 |
+| Sum of the squares | 11, the mean | 35.75 |
 | Sum of the plain distances | 11, the median | 11.5 |
-| The largest single miss | 11, halfway between the ends | 55 |
+| The largest single miss | 11, halfway between the ends | 60 |
 
-(With four numbers, each answer from $11$ to $12$ has the same sum of plain distances. The **median** is the middle of them, $11.5$.)
+(With four numbers, each answer from $11$ to $12$ has the same sum of plain distances. The median is taken halfway between the two in the middle, at $11.5$.)
 
-![Figure 6. Where the three rules put the answer when one witness says 100. Only the median stays near the others.](figs/06-en.svg)
+![Figure 6. Where the three rules put the answer when one witness says 110. Only the median stays near the others.](figs/06-en.svg)
 
-So least squares does not find the truth. It finds the best answer by one rule, and we chose the rule. Before you calculate, ask the strange witness what it means. Alice turned the ruler over. On the back was written: millimetres. It had been right the whole time, and it agreed with Henry's.
+So least squares does not find the truth. It finds the best answer by one rule, and we chose the rule. Before you calculate, ask the strange witness what it means. Alice turned the ruler over. On the back was written: millimetres. It had said eleven centimetres all along, and nobody had asked it in what.
 
 ## The witness who shouted
 
@@ -143,7 +143,7 @@ A surveyor who measures one field from many corners has Henry's trouble. So has 
 
 ![Figure 8. From three voices to one number.](figs/08-en.svg)
 
-At a quarter to six Henry sent the number $11$ down to the smith, and Oliver let the witnesses go home.
+At a quarter to six Henry sent the number $11$ down to the smith. Oliver let the witnesses go home, the one from behind the stove first.
 
 ::: {.verse}
 **What the Judge Forgot to Say**
@@ -188,7 +188,7 @@ The sign $\lVert\mathbf r\rVert$ is the length of the arrow $\mathbf r$, and $\h
 
 ## Think about it
 
-1. A fifth ruler comes and says $11$. Does the best answer move? What happens to the smallest area?
+1. The ruler from behind the stove is allowed to speak again, in centimetres this time, and says $11$. Does the best answer move? What happens to the smallest area?
 2. Oliver says that the best answer must be one of the numbers that were measured. Find three lengths for which this is wrong.
 3. Can the smallest area be $0$? What does that say about the rulers, and does it prove that the answer is right?
 

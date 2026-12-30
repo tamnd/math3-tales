@@ -10,7 +10,7 @@ TEXT = {
     'en': dict(
         cat='cat', basket='basket', third='both', kg='kg', plane='all that two weights can say', b='b, the readings', column='column', table='table', sep=',',
         side='The same triangle, seen from the side', short='shortest', long='longer', off='tail on the table', hand="Oliver's hand",
-        counts='how often on the scales', sums='sum of the readings', x='cat c (kg)', y='basket k (kg)', fit='fit: 9, 9, 9 at every point', heard='readings', fitted='fit', again='the same',
+        counts='how often on the scales', pair='pale: both at the same time', sums='sum of the readings', x='cat c (kg)', y='basket k (kg)', fit='fit: 9, 9, 9 at every point', heard='readings', fitted='fit', again='the same',
         road=[('Readings', '3, 4, 10'), ('Ax ≈ b', 'one row each'), ('Right angle', 'the shortest cord'),
               ('A test per column', 'its product with r is 0'), ('Normal equations', 'as many as unknowns'), ('Best answer', 'cat 4, basket 5')],
         titles=['Three weighings: the cat alone 3, the basket alone 4, both together 10',
@@ -21,18 +21,18 @@ TEXT = {
                 'The matrix P sends the column 3, 4, 10 to 4, 5, 9, and sends 4, 5, 9 to itself',
                 'Six steps from the readings to the best answer']),
     'vi': dict(
-        cat='mèo', basket='giỏ', third='cả hai', kg='kg', plane='mọi điều hai cân nặng có thể nói', b='b, số đọc được', column='cột', table='mặt bàn', sep=';',
-        side='Vẫn tam giác ấy, nhìn từ bên cạnh', short='ngắn nhất', long='dài hơn', off='đuôi ở ngoài bàn', hand='tay của Oliver',
-        counts='số lần lên cân', sums='tổng các số đọc được', x='mèo c (kg)', y='giỏ k (kg)', fit='giá trị khớp ở mọi điểm: 9; 9; 9', heard='đọc được', fitted='khớp', again='như cũ',
-        road=[('Số đọc được', '3; 4; 10'), ('Ax ≈ b', 'mỗi lần cân một hàng'), ('Góc vuông', 'sợi dây ngắn nhất'),
-              ('Mỗi cột một phép thử', 'tích với r bằng 0'), ('Phương trình chuẩn', 'nhiều bằng số ẩn'), ('Lời giải tốt nhất', 'mèo 4, giỏ 5')],
+        cat='mèo', basket='giỏ', third='cả hai', kg='kg', plane='mọi điều hai cân nặng có thể nói', b='b, ba số chỉ của cân', column='cột', table='mặt bàn', sep=';',
+        side='Vẫn tam giác ấy, nhìn từ bên cạnh', short='ngắn nhất', long='dài hơn', off='đuôi gác trên bàn', hand='tay của Oliver',
+        counts='số lần lên cân', pair='ô nhạt: lên cân cùng nhau', sums='tổng các số chỉ', x='mèo c (kg)', y='giỏ k (kg)', fit='giá trị khớp ở mọi điểm: 9; 9; 9', heard='số chỉ', fitted='khớp', again='như cũ',
+        road=[('Số chỉ của cân', '3; 4; 10'), ('Ax ≈ b', 'mỗi lần cân một hàng'), ('Góc vuông', 'sợi dây ngắn nhất'),
+              ('Mỗi cột một phép thử', 'tích với r bằng 0'), ('Phương trình chuẩn', 'nhiều bằng số ẩn'), ('Nghiệm', 'mèo 4, giỏ 5')],
         titles=['Ba lần cân: mèo 3, giỏ 4, cả hai 10',
                 'Một mặt phẳng với hai mũi tên là hai cột. Bốn lần cột thứ nhất và năm lần cột thứ hai dẫn tới điểm p. Điểm b đứng ngay phía trên p',
                 'Ngọn đèn trên mặt bàn, một sợi dây thẳng góc tới p và các sợi dây xiên tới điểm khác. Bên cạnh là tam giác vuông có các cạnh √3, √2 và √5',
                 'Chuyển vị của A nhân A cho bảng 2, 1, 1, 2. Chuyển vị của A nhân b cho 13 và 14',
                 'Đường thẳng c + k = 9 với các điểm (4; 5), (2; 7) và (8; 1)',
                 'Ma trận P đưa cột 3, 4, 10 tới 4, 5, 9, và giữ nguyên cột 4, 5, 9',
-                'Sáu bước từ số đọc được đến lời giải tốt nhất']),
+                'Sáu bước từ số chỉ của cân đến nghiệm bình phương tối thiểu']),
 }
 STRAW = '#d8b24c'
 
@@ -110,8 +110,8 @@ def above(t, num):
     s.line(*b, *p, INK, 3)
     s.dot(*b, ORANGE, 8)
     s.dot(*p, BLUE, 7)
-    s.text(b[0], b[1] - 40, t['b'], bold=True)
-    s.text(b[0], b[1] - 20, f"({t['sep'].join(map(str, B))})", size=15)
+    s.text(b[0], b[1] - 54, t['b'], bold=True)
+    s.text(b[0], b[1] - 34, f"({t['sep'].join(map(str, B))})", size=15)
     s.text(p[0] + 26, p[1] + 4, 'p', at='start', bold=True, size=17)
     s.text(p[0] + 26, p[1] + 24, f"({t['sep'].join(map(str, NEAR))})", at='start', size=15)
     s.text(686, 312, t['plane'], at='end', size=15)
@@ -177,6 +177,8 @@ def products(t, num):
         for j, name in enumerate(names if square else []):
             s.text(x2 + 55 + j * 55, y + 8, name, size=15)
         s.text(x2 + 30, y + 132, word, at='start', size=15)
+        if square:
+            s.text(x2 + 30, y + 152, t['pair'], at='start', size=15)
     return s
 
 

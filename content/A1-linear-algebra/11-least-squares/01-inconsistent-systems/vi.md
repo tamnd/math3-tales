@@ -3,9 +3,9 @@ title: Những nhân chứng không đồng ý với nhau
 form: 2
 ---
 
-Bác Henry có một chiếc thước, mượn thêm hai chiếc nữa, và từ bữa sáng đến giờ bác giận cả ba. Đã ba mươi năm nay, bác ngắm sao trong đài quan sát nhỏ trên ngọn đồi phía bắc, giữa những ống kính bằng đồng và những tấm bản đồ sao ố vàng như phô mai để lâu. Chiếc kính lớn nhất có một thanh đồng ngắn chống dưới bụng. Chống mãi ba mươi năm, thanh đồng đã bắt đầu cong. Bác thợ rèn dưới thung lũng nhận làm thanh mới, chỉ cần cho biết chiều dài, và đúng sáu giờ chiều thì đóng cửa hiệu.
+Bác Henry có một chiếc thước, mượn thêm hai chiếc nữa, và từ bữa sáng đến giờ bác giận cả ba. Đã ba mươi năm nay, bác ngắm sao trong đài thiên văn nhỏ trên ngọn đồi phía bắc, giữa những chiếc kính thiên văn bằng đồng và những tấm bản đồ sao ố vàng như phô mai để lâu. Chiếc lớn nhất có một thanh đồng ngắn chống dưới bụng. Chống mãi ba mươi năm, thanh đồng đã bắt đầu cong. Bác thợ rèn dưới thung lũng nhận làm thanh mới, chỉ cần cho biết chiều dài, và đúng sáu giờ chiều thì tắt lò.
 
-Không ai mang thanh đồng xuống cho bác thợ rèn được, vì chiếc kính đang đứng trên nó. Thế là bác Henry cầm nến chui xuống gầm kính, đo ba lần bằng ba chiếc thước.
+Không ai mang thanh đồng xuống cho bác thợ rèn được, vì cả chiếc kính thiên văn đang tựa lên đó. Thế là bác Henry cầm nến chui xuống dưới kính thiên văn, đo ba lần bằng ba chiếc thước.
 
 | Thước | Đo được |
 |---|---:|
@@ -21,7 +21,7 @@ Không ai mang thanh đồng xuống cho bác thợ rèn được, vì chiếc k
 
 ## Phiên tòa
 
-Gặp nhân chứng khai mỗi người một phách thì phải mở tòa, Oliver biết rõ như thế. Cậu đặt ba chiếc thước lên ba chiếc ghế, mời mèo Euclid làm quan tòa, rồi yêu cầu từng chiếc khai lại thật chậm xem thanh đồng dài bao nhiêu. Chiếc nào cũng khai y như cũ. Cả đời một chiếc thước chỉ có một ý kiến, và ý kiến ấy đã in sẵn trên mình.
+Gặp nhân chứng khai mỗi người một phách thì phải mở tòa, Oliver biết rõ như thế. Cậu đặt ba chiếc thước lên ba chiếc ghế, mời mèo Euclid làm quan tòa, còn mình làm luật sư, rồi yêu cầu từng chiếc khai lại thật chậm xem thanh đồng dài bao nhiêu. Chiếc nào cũng khai y như cũ. Cả đời một chiếc thước chỉ có một ý kiến, và ý kiến ấy đã in sẵn trên mình.
 
 ::: {.verse}
 **Phiên tòa ba chiếc thước**
@@ -34,7 +34,7 @@ Gặp nhân chứng khai mỗi người một phách thì phải mở tòa, Oliv
 | "Mười!" Thước đầu dõng dạc.
 | "Mười hai!" Thước hai xen.
 | Thước ba thưa: "Mười một,
-| Tôi đọc dưới ánh đèn."
+| Đo kỹ dưới ánh đèn."
 |
 | "Vậy ai là kẻ dối?"
 | "Thưa, nào có ai gian.
@@ -53,17 +53,17 @@ Gọi $x$ là chiều dài thanh đồng. Mỗi chiếc thước cho một phư�
 
 $$x=10,\qquad x=12,\qquad x=11$$
 
-Ba phương trình mà chỉ có một ẩn, và không số nào thỏa mãn được cả ba. Một hệ như thế gọi là **hệ vô nghiệm**. Khi số phương trình nhiều hơn số ẩn, đây là chuyện thường gặp, vì lần đo nào cũng góp thêm một sai số nhỏ của riêng mình. Bỏ cả hệ đi thì bác thợ rèn không có số nào. Giữ một chiếc thước, bỏ hai chiếc, thì mất gần hết những điều đã biết. Vậy ta giữ cả ba, chỉ thôi mong làm vừa lòng cả ba một cách trọn vẹn. Ta đi tìm câu trả lời lệch với chúng ít nhất. Cách làm ấy tên là **bình phương tối thiểu**. Vì sao có tên như vậy thì tan phiên tòa sẽ rõ.
+Ba phương trình mà chỉ có một ẩn, và không số nào thỏa mãn được cả ba. Một hệ như thế gọi là **hệ vô nghiệm**. Khi số phương trình nhiều hơn số ẩn, đây là chuyện thường gặp, vì lần đo nào cũng góp thêm một sai số nhỏ của riêng mình. Bỏ cả hệ đi thì bác thợ rèn không có số nào. Giữ một chiếc thước, bỏ hai chiếc, thì mất gần hết những điều đã biết. Vậy ta giữ cả ba, chỉ thôi mong làm vừa lòng cả ba một cách trọn vẹn. Ta đi tìm câu trả lời ít lệch với cả ba nhất. Cách làm ấy tên là **bình phương tối thiểu**. Vì sao có tên như vậy thì tan phiên tòa sẽ rõ.
 
 ## Những điều một con số có thể nói
 
-Alice viết ba phương trình chồng lên nhau:
+Cô bé Alice nãy giờ ngồi nghe trên bậu cửa sổ. Ai có tội cô không cần biết, cô chỉ muốn biết ba chiếc thước đã nói gì. Cô viết ba phương trình chồng lên nhau:
 
 $$\begin{pmatrix}1\\1\\1\end{pmatrix}x=\begin{pmatrix}10\\12\\11\end{pmatrix}$$
 
 Đây là dạng $A\mathbf x=\mathbf b$ đã gặp ở chương 3: mỗi hàng của $A$ nhân với ẩn, và phải ra một số của $\mathbf b$. Ma trận $A$ chỉ có một cột toàn số $1$, vì mỗi chiếc thước đo thanh đồng đúng một lần. Vector $\mathbf b$ là những gì ta nghe được.
 
-Giả sử thanh đồng dài đúng $x$. Khi ấy ba chiếc thước hoàn hảo sẽ đọc $(x;x;x)$. Đoán $10$ thì ba thước phải đọc $(10;10;10)$, đoán $12$ thì phải đọc $(12;12;12)$, và không con số nào khiến chúng đọc $(10;12;11)$. Bây giờ, hãy coi ba lần đo là ba hướng trong không gian: thước Henry hướng ra trước, thước William sang phải, thước Eleanor lên trên. Mọi điều mà một con số có thể nói đều nằm trên một đường thẳng. Đường thẳng ấy là **không gian cột** của $A$, gồm mọi điểm mà $A\mathbf x$ tới được. Điểm $\mathbf b$ nằm chệch ra ngoài. Hệ vô nghiệm, vẽ ra, trông như thế.
+Giả sử thanh đồng dài đúng $x$. Khi ấy ba chiếc thước hoàn hảo sẽ khai $(x;x;x)$. Đoán $10$ thì ba thước phải khai $(10;10;10)$, đoán $12$ thì phải khai $(12;12;12)$, và đoán số nào thì ba thước cũng không thể khai $(10;12;11)$. Bây giờ, hãy vẽ ba số đo theo ba hướng trong không gian: số của thước Henry đo theo hướng ra trước, số của thước William sang phải, số của thước Eleanor lên trên. Đoán số nào thì điểm ứng với số ấy cũng nằm trên cùng một đường thẳng. Đường thẳng ấy là **không gian cột** của $A$, gồm mọi điểm mà $A\mathbf x$ tới được. Điểm $\mathbf b$ nằm chệch ra ngoài. Hệ vô nghiệm, vẽ ra, trông như thế.
 
 ![Hình 2. Đường thẳng chứa mọi điều mà một con số có thể nói. Điều ta nghe được không nằm trên đó. Các số ở bên phải là khoảng cách từ điều nghe được tới ba điểm của đường thẳng.](figs/02-vi.svg)
 
@@ -83,7 +83,7 @@ Alice thử với ba con số đang có.
 | 11 | −1; 1; 0 | 0 | 2 |
 | 12 | −2; 0; −1 | −3 | 5 |
 
-Oliver liếc cột thứ ba rồi tuyên bố bế mạc. Số $11$ có tổng bằng $0$, mà đã lệch bằng không thì còn ai lệch ít hơn được nữa. Nhưng thử mời ba chiếc thước điên, khai $1$, $21$ và $11$. Đoán $11$ thì phần dư là $-10$, $10$ và $0$, tổng cũng bằng $0$. Chiếc khai thiếu che cho chiếc khai thừa, và cái tổng chẳng nhìn thấy chiếc nào.
+Oliver liếc cột thứ ba rồi tuyên bố bế mạc. Số $11$ có tổng bằng $0$, mà đã lệch bằng $0$ thì còn ai lệch ít hơn được nữa. Nhưng thử mời ba chiếc thước điên, khai $1$, $21$ và $11$. Đoán $11$ thì phần dư là $-10$, $10$ và $0$, tổng cũng bằng $0$. Chiếc khai thiếu che cho chiếc khai thừa, và cái tổng chẳng nhìn thấy chiếc nào.
 
 Bình phương thì không bao giờ âm, nên không thể che cho nhau. Trong Hình 3, mỗi chỗ lệch là cạnh của một tờ giấy vuông. Câu trả lời tốt nhất là câu trả lời tốn ít giấy nhất.
 
@@ -101,11 +101,11 @@ Số $2$ ở cuối lúc nào cũng còn đó, dù ta chọn $x$ thế nào. Ph�
 
 ![Hình 4. Tổng diện tích ứng với mỗi câu trả lời. Đường cong có đúng một chỗ thấp nhất, tại 11. Nó không chạm tới 0, vì các nhân chứng không đồng ý với nhau.](figs/04-vi.svg)
 
-Câu trả lời tốt nhất được đội một chiếc mũ nhỏ, $\hat x=11$, để không ai nhầm nó với chiều dài thật. Mà con số này ta quen từ lâu: $(10+12+11)/3=11$, chính là trung bình cộng. Với dãy số nào cũng tính được như vậy. Hóa ra cái trung bình mà ai cũng lấy theo thói quen lại chính là con số có tổng các bình phương nhỏ nhất.
+Câu trả lời tốt nhất có tên là **nghiệm bình phương tối thiểu**. Nó được đội một chiếc mũ nhỏ, $\hat x=11$, để không ai nhầm nó với chiều dài thật. Mà con số này ta quen từ lâu: $(10+12+11)/3=11$, chính là trung bình cộng. Thay ba số khác, hay ba mươi số, thì chỉ có các số trong ngoặc thay đổi: chỗ thấp nhất bao giờ cũng là tổng chia cho số lần đo. Hóa ra cái trung bình mà ai cũng lấy theo thói quen lại chính là con số có tổng các bình phương nhỏ nhất.
 
 ## Một điểm gần nhất, nhiều lối đi tới
 
-Trên một đường thẳng bao giờ cũng có đúng một điểm gần $\mathbf b$ nhất. Trên một mặt phẳng cũng vậy. Vì thế giá trị khớp $A\hat{\mathbf x}$ lúc nào cũng có, và chỉ có một. Nếu các nhân chứng đồng ý với nhau thì khoảng cách bằng $0$, và bình phương tối thiểu cho lại đúng nghiệm bình thường.
+Trên một đường thẳng bao giờ cũng có đúng một điểm gần $\mathbf b$ nhất. Trên một mặt phẳng cũng vậy. Điểm gần nhất $A\hat{\mathbf x}$ ấy là những gì câu trả lời tốt nhất nói với từng nhân chứng, ở đây là $(11;11;11)$, và được gọi là **giá trị khớp**. Giá trị khớp lúc nào cũng có, và chỉ có một. Nếu các nhân chứng đồng ý với nhau thì khoảng cách bằng $0$, và bình phương tối thiểu cho lại đúng nghiệm bình thường.
 
 Thế nhưng hai câu trả lời khác nhau có thể dẫn tới cùng một điểm. Giả sử đầu thanh đồng có đội một cái mũ đồng, và cả ba thước chỉ đo được thanh lẫn mũ. Bây giờ có hai ẩn: $x+y=10$, $x+y=12$ và $x+y=11$. Tổng tốt nhất vẫn là $11$. Có thể thanh dài $10$ và mũ dài $1$, cũng có thể thanh dài $7$ và mũ dài $4$, ba chiếc thước không cho biết gì thêm. Có ai đo riêng cái mũ đâu.
 
@@ -113,25 +113,25 @@ Thế nhưng hai câu trả lời khác nhau có thể dẫn tới cùng một �
 
 ## Nhân chứng sau bếp lò
 
-Oliver lại dẫn vào chiếc thước thứ tư, cậu mới tìm được phía sau bếp lò. Nó khai $100$. Trung bình của bốn số vọt lên $33{,}25$, một con số mà chẳng chiếc thước nào nói tới.
+Oliver lại dẫn vào chiếc thước thứ tư, cậu mới tìm được phía sau bếp lò. Nó khai $110$. Trung bình của bốn số vọt lên $35{,}75$, một con số mà chẳng chiếc thước nào nói tới.
 
-Bình phương nghe theo kẻ đứng xa nhất, vì lệch gấp mười lần thì bị tính gấp một trăm lần. Có những luật khác, nghe theo cách khác:
+Đã bình phương thì kẻ đứng xa nhất lấn át hết, vì lệch gấp mười lần thì bị tính gấp một trăm lần. Đổi luật thì câu trả lời cũng đổi. Có luật chọn **trung vị**, tức là số đứng giữa khi xếp các số theo thứ tự:
 
-| Ta làm nhỏ nhất | Với 10, 12, 11 | Khi thêm 100 |
+| Ta làm nhỏ nhất | Với 10, 12, 11 | Khi thêm 110 |
 |---|---:|---:|
-| Tổng các bình phương | 11, trung bình | 33,25 |
+| Tổng các bình phương | 11, trung bình | 35,75 |
 | Tổng các khoảng lệch | 11, trung vị | 11,5 |
-| Khoảng lệch lớn nhất | 11, chính giữa hai đầu | 55 |
+| Khoảng lệch lớn nhất | 11, chính giữa hai đầu | 60 |
 
-(Với bốn số này, đoán số nào từ $11$ đến $12$ thì tổng các khoảng lệch cũng như nhau. **Trung vị** lấy điểm chính giữa đoạn ấy, là $11{,}5$.)
+(Với bốn số này, đoán số nào từ $11$ đến $12$ thì tổng các khoảng lệch cũng như nhau. Trung vị lấy điểm chính giữa hai số đứng giữa, là $11{,}5$.)
 
-![Hình 6. Ba luật đặt câu trả lời ở đâu khi có một nhân chứng khai 100. Chỉ trung vị còn đứng gần những chiếc thước kia.](figs/06-vi.svg)
+![Hình 6. Ba luật đặt câu trả lời ở đâu khi có một nhân chứng khai 110. Chỉ trung vị còn đứng gần những chiếc thước kia.](figs/06-vi.svg)
 
-Vậy bình phương tối thiểu không tìm ra sự thật. Nó tìm câu trả lời tốt nhất theo một luật, và luật ấy do ta chọn. Trước khi tính, hãy hỏi nhân chứng lạ xem nó muốn nói gì. Alice lật chiếc thước lại. Mặt sau có ghi: mi-li-mét. Thì ra từ đầu nó vẫn khai đúng, và khai giống hệt chiếc thước của bác Henry.
+Vậy bình phương tối thiểu không tìm ra sự thật. Nó tìm câu trả lời tốt nhất theo một luật, và luật ấy do ta chọn. Trước khi tính, hãy hỏi nhân chứng lạ xem nó muốn nói gì. Alice lật chiếc thước lại. Mặt sau có ghi: mi-li-mét. Thì ra ngay từ đầu nó đã khai mười một xen-ti-mét, chỉ tại không ai hỏi nó đo bằng gì.
 
 ## Nhân chứng nói to
 
-Thước của ông William còn một trò nữa. Nó đếm được bằng nửa xen-ti-mét, và khi ấy nó không khai $x=12$ mà khai $2x=24$. Vẫn là chuyện cũ. Nhưng bây giờ chỗ lệch nào của nó cũng lớn gấp đôi, bình phương lớn gấp bốn, và câu trả lời tốt nhất dời sang $11{,}5$, dù chẳng ai đo lại lần nào.
+Thước của ông William còn một trò nữa. Trên mình thước còn có vạch chia từng nửa xen-ti-mét. Đọc theo vạch ấy thì không phải $x=12$ mà là $2x=24$. Vẫn là chuyện cũ. Nhưng bây giờ chỗ lệch nào của nó cũng lớn gấp đôi, bình phương lớn gấp bốn, và câu trả lời tốt nhất dời sang $11{,}5$, dù chẳng ai đo lại lần nào.
 
 ![Hình 7. Phương trình 2x = 24 kéo mạnh bằng bốn nhân chứng cùng đứng ở vạch 12. Điểm thăng bằng dời từ 11 sang 11,5.](figs/07-vi.svg)
 
@@ -143,19 +143,19 @@ Người đo đạc ngắm một thửa ruộng từ nhiều góc cũng gặp ch
 
 ![Hình 8. Từ ba lời khai đến một con số.](figs/08-vi.svg)
 
-Sáu giờ kém mười lăm, bác Henry gửi con số $11$ xuống cho thợ rèn, còn Oliver cho các nhân chứng ra về.
+Sáu giờ kém mười lăm, bác Henry gửi con số $11$ xuống cho thợ rèn. Oliver cho các nhân chứng ra về, chiếc thước sau bếp lò được về trước tiên.
 
 ::: {.verse}
 **Lời quan tòa quên dặn**
 
 | Số đo trừ số đoán ra,
 | Phần dư còn lại mới là chỗ sai.
-| Đừng đem cộng một với hai,
+| Cộng ngay là hỏng cả bài,
 | Bên thừa bên thiếu xóa hoài lẫn nhau.
 | Bình phương trước, cộng về sau,
-| Chỗ nào bé nhất ta mau ghi vào.
-| Có ai la lớn, hét cao,
-| Hỏi xem chuyện ấy thế nào hãy tin.
+| Nơi nào tổng bé, dừng mau, chớ dời.
+| Có ai la hét vang trời,
+| Hỏi cho rõ chuyện rồi thời hãy tin.
 :::
 
 Với một ẩn, chỉ cần một đường cong có một chỗ thấp nhất. Nhưng bác Henry hiếm khi chỉ tìm một con số. Có hai ẩn, đường cong thành một thung lũng. Có sáu ẩn thì không ai vẽ nổi nữa. Liệu có cách nào đi thẳng tới điểm gần nhất mà không phải dò dẫm? Đó là câu chuyện tiếp theo.
@@ -182,13 +182,13 @@ Ký hiệu $\lVert\mathbf r\rVert$ là độ dài của mũi tên $\mathbf r$, c
 | Không gian cột | Đường thẳng chứa mọi câu trả lời | Biết một câu trả lời nói được những gì |
 | Phần dư | Nghe được trừ đi đoán ra | Biết câu trả lời lệch bao nhiêu |
 | Bình phương tối thiểu | Tốn ít giấy vuông nhất | Chọn một câu trả lời từ nhiều lời khai |
-| Trung bình | Chỗ thấp nhất của đường cong | Tìm một con số thay cho cả dãy |
+| Trung bình | Chỗ thấp nhất của đường cong | Tìm một con số thay cho cả bộ số đo |
 | Một giá trị khớp, nhiều nghiệm | Thanh đồng và cái mũ | Biết điều gì chưa hề được đo |
 | Trọng số | Chiếc thước được tính bốn lần | Tin lời này hơn lời kia |
 
 ## Thử nghĩ xem
 
-1. Có thêm một chiếc thước khai $11$. Câu trả lời tốt nhất có dời chỗ không? Tổng diện tích nhỏ nhất thay đổi thế nào?
+1. Chiếc thước sau bếp lò được khai lại, lần này bằng xen-ti-mét, và nó nói $11$. Câu trả lời tốt nhất có dời chỗ không? Tổng diện tích nhỏ nhất thay đổi thế nào?
 2. Oliver bảo câu trả lời tốt nhất phải là một trong các số đã đo. Hãy tìm ba chiều dài cho thấy cậu nhầm.
 3. Tổng diện tích nhỏ nhất có thể bằng $0$ không? Khi ấy ta biết gì về những chiếc thước, và câu trả lời đã chắc chắn đúng chưa?
 

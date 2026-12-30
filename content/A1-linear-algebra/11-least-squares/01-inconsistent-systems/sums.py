@@ -2,7 +2,7 @@
 from math import isclose
 
 HEARD = [10, 12, 11]
-WILD = 100
+WILD = 110  # millimetres
 WEIGHTS = [1, 4, 1]  # the equation 2x = 24 has misses two times as large, so squares four times as large
 
 
@@ -46,13 +46,13 @@ if __name__ == '__main__':
         assert isclose(area(x), 3 * (x - 11) ** 2 + 2, abs_tol=1e-9) and (k == 0 or area(x) > 2)
     assert {a + b for a, b in CAPS} == {11}
     # the fourth ruler
-    assert mean(FOUR) == 33.25 and median(FOUR) == 11.5 and middle(FOUR) == 55
+    assert mean(FOUR) == 35.75 and median(FOUR) == 11.5 and middle(FOUR) == 60
     assert median(HEARD) == middle(HEARD) == 11
 
     def far(x):
         return sum(abs(r) for r in residual(x, FOUR))
-    assert far(11) == far(11.5) == far(12) < min(far(10.9), far(12.1), far(33.25))
-    assert max(map(abs, residual(55, FOUR))) == 45
+    assert far(11) == far(11.5) == far(12) < min(far(10.9), far(12.1), far(35.75))
+    assert max(map(abs, residual(60, FOUR))) == 50
     # the ruler that counts four times
     assert shouted() == 11.5
 
