@@ -1,6 +1,8 @@
 ---
 title: One Sock from Every Pair
 form: 2
+quote: "Which of us is the left one? Madam, we were hoping that you would tell us."
+by: "A pair of socks, at half past two in the night"
 ---
 
 To find out who chooses in infinitely many foggy rooms, Bernard ordered presents for the whole palace. They came on two sledges, one parcel for each door. The old lady was to keep one thing out of each parcel and to send back the rest.

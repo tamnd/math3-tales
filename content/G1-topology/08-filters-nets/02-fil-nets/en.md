@@ -1,6 +1,8 @@
 ---
 title: The Journal with Two Clocks
 form: 2
+quote: "Sir, I am sending your book back. It has a first page, but after every page come two next ones."
+by: "The bookbinder, to Mr Moore, for the third time"
 ---
 
 "I can tell you when I wrote a page," said Mr Moore, "but not whether it was before or after the others." And he opened the journal that had two numbers on each page.

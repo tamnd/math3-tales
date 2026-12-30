@@ -1,6 +1,8 @@
 ---
 title: Tấm bưu thiếp từ thành phố Ẩn Sĩ
 form: 2
+quote: "Họp thường niên. Không một ai đến dự. Cuộc họp thành công tốt đẹp."
+by: "Biên bản, thành phố Ẩn Sĩ"
 ---
 
 Tấm bưu thiếp không in hình gì, vì người gửi không thích bị ai nhìn. Bưu thiếp gửi từ thành phố Ẩn Sĩ. Ở đó mỗi cư dân sống một mình trong một tập mở, và xưa nay chưa ai gõ cửa nhà ai. Trên các cánh cửa ghi các số từ $0$ đến $1$, không thiếu số nào, mỗi cửa một số. Thành ra ẩn sĩ đông hơn sức chứa của mọi danh sách đánh số, dù danh sách ấy dài đến đâu.

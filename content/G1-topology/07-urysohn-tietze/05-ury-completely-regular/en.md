@@ -1,6 +1,8 @@
 ---
 title: Each House a List of Greys
 form: 2
+quote: "My colleague was sent to the far end of the road. We met on one and the same doorstep. The less said about it, the better."
+by: "A postman, in his daily report"
 ---
 
 "Return to sender" was not possible, for there was no sender on the envelope either. Edmund put the letter on Victor's table and wiped his forehead. A hundred and four stairs, and in thirty years as a postmaster he had not had such a thing. Three painted squares: black, middle grey, white. Not a word besides.

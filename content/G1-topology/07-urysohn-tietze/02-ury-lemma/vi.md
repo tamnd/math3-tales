@@ -1,6 +1,8 @@
 ---
 title: Lúc nào cũng còn chỗ cho một đường viền
 form: 2
+quote: "Cách nhau bao xa thì tôi biết rõ lắm. Có ai thèm hỏi đâu."
+by: "Chiếc thước, qua lỗ khóa ngăn kéo"
 ---
 
 Việc đầu tiên Oliver làm là giật thử ngăn kéo. Ngăn kéo khóa. Chìa khóa nằm trong túi áo gi lê của giáo sư Abel, còn ông thì ngồi uống trà bên cửa sổ, như đã quên cả chìa lẫn thước. Trên bàn là một tấm bản đồ mới: một hòn đảo đen ở giữa biển, và đất trắng bao quanh cả vùng biển. Cạnh đó bác Victor đặt một chồng phim trong, loại mỏng bác hay dùng để vẽ thử. Giáo sư chỉ ra một luật chơi. Với hai hình trên bản đồ, được phép nói hình này nằm trong hình kia. Không ai được nói chúng cách nhau bao xa.

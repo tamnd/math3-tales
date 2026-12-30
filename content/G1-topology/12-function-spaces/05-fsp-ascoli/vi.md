@@ -1,6 +1,8 @@
 ---
 title: Hai điều luật của ông Ascoli
 form: 2
+quote: "Cả đời tôi chưa to tiếng với ai. Hỏi gì tôi cũng chỉ đáp chín. Thế mà vẫn vỡ đèn."
+by: "Máy số 9, bản tường trình"
 ---
 
 Chín giờ mười phút, một cỗ máy đâm thủng chiếc đèn trần.

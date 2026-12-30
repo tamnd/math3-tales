@@ -1,6 +1,8 @@
 ---
 title: Bản đồ của con đường vô tận
 form: 2
+quote: "Việc của tôi là đứng ở chỗ bản đồ sai một độ. Nhờ thế mà tôi được đi ngắm gần khắp nước."
+by: "Lá cờ đỏ, trên xe đạp của Oliver"
 ---
 
 Đơn đặt hàng viết trên một dải giấy, dài đến mức phải gửi làm mười hai bưu kiện. Mười một kiện đã đến, kiện cuối còn trên đường. Người gửi là một xứ sở chỉ có đúng một con đường. Con đường bắt đầu ở dặm số $0$, chạy thẳng mãi và không có điểm cuối. Dân ở đó không thích tốn giấy cho thứ gì ngắn ngủi.

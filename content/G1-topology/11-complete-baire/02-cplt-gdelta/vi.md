@@ -1,6 +1,8 @@
 ---
 title: Mỗi phân số một cánh cửa
 form: 2
+quote: "Bao giờ dỡ xong cánh cửa cuối cùng thì cậu ký vào đây cho tôi. Không vội, tôi chờ được."
+by: "Bác chở hàng, trong ngày đầu tiên"
 ---
 
 Oliver mua mớ cửa ấy trong một buổi thanh lý, và mãi tới khi chuyến xe đầu tiên đỗ giữa sân mới có người hỏi tất cả có mấy cánh. Phiếu giao hàng bắt đầu bằng cửa số 1, cửa số 2, cửa số 3. Phiếu ấy không có dòng cuối.

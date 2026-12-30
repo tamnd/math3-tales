@@ -1,6 +1,8 @@
 ---
 title: Hai giá sách cho một chuyến đi
 form: 2
+quote: "Mười năm của ông, chúng tôi đã nhận đủ. Cho vào phong bì vẫn còn rộng chán."
+by: "Bà thư ký hội quán, giấy biên nhận gửi ông Moore"
 ---
 
 Một chuyến đi nặng bốn cân nếu do ông Moore ghi lại, và nặng mười một gam nếu do họa sĩ Victor ghi. Thư viện hội quán có riêng cho mỗi loại một giá. Bên trái đứng những cuốn nhật ký, bên phải nằm những xấp giấy buộc dây.

@@ -1,6 +1,8 @@
 ---
 title: Vô tận là chẵn hay lẻ?
 form: 2
+quote: "Quán không có phòng nhìn ra cột mốc cuối cùng. Mong quý khách thông cảm."
+by: "Nội quy Quán Vô Tận"
 ---
 
 Con đường không vào được vali là vì thiếu hai đầu. Ông Bernard nghĩ bụng: thiếu đầu thì ta làm thêm đầu. Và ông bắt đầu rất khiêm tốn, bằng một quán trọ.

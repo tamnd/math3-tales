@@ -1,6 +1,8 @@
 ---
 title: Sàn nhà không có viên gạch cuối
 form: 2
+quote: "Thưa bà, sàn đã đúng đến viên 60 rồi ạ. Còn hôm qua viên 1 màu gì, xin bà đừng nhớ kỹ quá."
+by: "Mấy người hầu, sáng thứ Tư"
 ---
 
 Món tiền lớn ấy, bà cụ được hưởng trước tiên: bà có một cái sàn nhà.

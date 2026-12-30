@@ -1,6 +1,8 @@
 ---
 title: Cuốn nhật ký có hai chiếc đồng hồ
 form: 2
+quote: "Thưa ông, tôi xin gửi trả cuốn sách. Trang đầu thì có, nhưng sau trang nào cũng có tới hai trang kế tiếp."
+by: "Người thợ đóng sách, gửi ông Moore, lần thứ ba"
 ---
 
 "Trang nào tôi viết lúc nào thì tôi nói được," ông Moore bảo, "nhưng viết trước hay sau những trang kia thì tôi chịu." Rồi ông mở cuốn nhật ký mà trang nào cũng mang hai số.

@@ -1,6 +1,8 @@
 ---
 title: Thư viện không có lấy một cuốn sách
 form: 2
+quote: "Tôi có một nghìn một trăm bánh răng, một cái còi, một cái chuông, thế mà phải chung thẻ với cái đồ một bánh răng kia."
+by: "Một cỗ máy lớn, đơn khiếu nại"
 ---
 
 Chưa ai từng ngủ gật trên trang sách ở thư viện của ông Ascoli, vì ở đó không có lấy một cuốn sách. Trên các kệ là những cỗ máy bằng đồng, mỗi cỗ to cỡ cái ấm trà. Bên trái máy có một khe để bỏ con số vào, phía trên có tay quay, bên phải có ô cửa nhỏ hiện ra câu trả lời. Các thư viện khác đặt trên bàn một ngọn đèn đọc sách. Ở đây, bàn nào cũng có một bình dầu tra máy.

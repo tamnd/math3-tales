@@ -1,6 +1,8 @@
 ---
 title: Midnight in the Palace
 form: 2
+quote: "My table is four yawns long, and on Monday mornings three. I should like to see a metre do that."
+by: "The palace cook"
 ---
 
 Bernard's note had three pages, and the third was only an apology for the second. As librarian he looked after a palace with the rooms $1,2,3,\dots$ and no last one. In each room hung a ruler that fitted this room and no other. In the drawing room they measured in metres, in the corridor in cat lengths, and in the kitchen in yawns, because the cook had never owned anything longer.

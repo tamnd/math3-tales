@@ -1,6 +1,8 @@
 ---
 title: Chiếc hộp rỗng
 form: 2
+quote: "Hàng trả lại. Đã mở hộp kiểm tra, không thiếu thứ gì."
+by: "Mẩu giấy dán trên chiếc hộp rỗng, lần thứ mười một"
 ---
 
 Trên kệ hàng của ông Nagata có một chiếc hộp rỗng đã bán được mười một lần và bị trả lại cũng đúng mười một lần. Nhãn hộp ghi: *Thước dùng cho mọi thế giới*. Mười một vị khách đã mang hộp về nhà, mà ở thế giới nào hộp cũng thành đồ vô dụng. Ông Nagata làm nghề chế tạo thước. Sáng nào ông cũng phủi bụi chiếc hộp, phủi bên ngoài trước rồi đến bên trong, vì theo ông, chỗ nào không có gì thì bụi mới hiện ra rõ nhất.

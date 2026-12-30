@@ -1,6 +1,8 @@
 ---
 title: Hide and Seek on a Map Full of Threads
 form: 2
+quote: "I went straight through the middle of him, and he was not there."
+by: "Thread number 1, still puzzled"
 ---
 
 The geographers of the castle had one rule for their work: a map is finished when no white is left on it. They did not colour. They laid black silk threads across the sheet, because the last map had been painted and still smelled. One thread stood upright through the middle and one lay across it, then there were two at one third and two at two thirds, and so on, for every fraction. The spools came in a crate with a list, and the list had no last line.

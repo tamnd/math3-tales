@@ -1,6 +1,8 @@
 ---
 title: A Postcard from the City of Hermits
 form: 2
+quote: "Annual meeting. Nobody came, and it was a great success."
+by: "Minutes, City of Hermits"
 ---
 
 The postcard had no picture on it, because the sender did not wish to be looked at. It came from the City of Hermits. There each resident lives alone in an open set, and nobody has ever knocked at a door. On the doors stand the numbers from $0$ to $1$, all of them, one on each door. So there are more hermits than any numbered list can hold, however long it is.

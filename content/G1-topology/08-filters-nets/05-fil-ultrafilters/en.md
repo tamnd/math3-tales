@@ -1,6 +1,8 @@
 ---
 title: The Empty Glass Case
 form: 2
+quote: "Saturday: dusted. The sieve was not seen. All is in order."
+by: "The cleaning book of the glass case"
 ---
 
 The glass case in the hall of the club has three locks, and there is nothing in it. On a red cushion one sees no dent. Below it hangs a label with a golden rim: "Decisive sieve, not built on any stone. Exists."

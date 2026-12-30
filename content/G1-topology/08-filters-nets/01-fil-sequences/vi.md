@@ -1,6 +1,8 @@
 ---
 title: Hội quán của những người chưa tới nơi
 form: 2
+quote: "Từ một phút trước tôi đã bảo là sắp tới. Mỗi giây trôi qua, câu ấy lại đúng thêm một chút."
+by: "Con kiến mệt"
 ---
 
 Hội quán của những người chưa tới nơi chỉ có một điều lệ đáng kể: ai đã tới nơi thì phải trả lại chìa khóa. Hội viên toàn là nhà thám hiểm. Mùa đông họ về đây trú, vì ghế ở đây sâu, súp ở đây nóng, và người nào cũng đang trên đường đến một nơi nào đó. Đã bốn mươi năm, chưa có chiếc chìa khóa nào được trả lại.

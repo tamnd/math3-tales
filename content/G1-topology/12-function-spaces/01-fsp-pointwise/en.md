@@ -1,6 +1,8 @@
 ---
 title: The Library Without a Single Book
 form: 2
+quote: "I have eleven hundred gears, a whistle and a bell, and I must share a card with something that has one gear."
+by: "A large machine, letter of complaint"
 ---
 
 Nobody had ever fallen asleep over a book in Ascoli's library, because there was not a single book in it. The shelves held machines. They were made of brass, each about as large as a teapot, and each had a slot on the left for a number, a crank, and a small window on the right where the answer came up. Instead of a reading lamp, every table had an oil can.

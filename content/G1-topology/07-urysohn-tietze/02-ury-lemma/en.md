@@ -1,6 +1,8 @@
 ---
 title: Room for One More Outline
 form: 2
+quote: "I know exactly how far it is. Nobody has asked me."
+by: "The ruler, through the keyhole of a locked drawer"
 ---
 
 Oliver tried the drawer first. It was locked, and the key to it was in the waistcoat of Professor Abel, who was drinking his tea by the window and seemed to have forgotten both. On the table lay a new map. It showed a black island in the middle of a sea, and white land all round the sea. Beside it Victor had put a pile of clear sheets, the thin kind that he used for trying things out. The professor made one rule. About two shapes on the map one may say that the first lies inside the second. Nobody may say how far apart they are.

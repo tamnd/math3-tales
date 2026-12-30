@@ -1,6 +1,8 @@
 ---
 title: The Ticket without an End
 form: 2
+quote: "Visitors may go up as far as they like. The closing time is posted on the top floor."
+by: "Notice at the foot of the library stairs"
 ---
 
 The librarian had gone up the stairs in the morning to fetch a book, and since the stairs had no end, nobody expected her back before tea. Visitors had to help themselves.

@@ -1,6 +1,8 @@
 ---
 title: A Strip of Cloth Along the Diagonal
 form: 2
+quote: "Wash separately. The colours will stay. The kilometres may run."
+by: "Washing label on a chart of distances"
 ---
 
 After eleven years on the road, Baire's coat was washed, and nobody had looked into the pockets first. What came out of the tub besides the coat was a square of cloth, and Baire turned pale when he saw it. It was his chart of distances.

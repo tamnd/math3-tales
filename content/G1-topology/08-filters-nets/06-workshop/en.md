@@ -1,6 +1,8 @@
 ---
 title: The Last Evening at the Club
 form: 2
+quote: "I have told you five times where it is. Now you might tell me what it is."
+by: "Oliver, helping with an experiment"
 ---
 
 On the last evening of the winter the secretary counted the hooks in the hall. Every hook was empty, so every member still had his key, and nobody had arrived. It had been a good winter.

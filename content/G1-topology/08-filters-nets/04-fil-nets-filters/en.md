@@ -1,6 +1,8 @@
 ---
 title: Two Shelves for One Journey
 form: 2
+quote: "We have received your ten years, Mr Moore. They went into an envelope, and there was room left."
+by: "The secretary of the club, acknowledging a parcel"
 ---
 
 A journey weighs four kilos if Mr Moore has written it down, and eleven grams if Victor has. In the library of the club there is a shelf for each kind. On the left stand the journals, on the right lie the heaps of sheets, tied with string.

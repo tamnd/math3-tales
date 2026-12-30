@@ -1,6 +1,8 @@
 ---
 title: Xưởng vẽ dưới mái nhà
 form: 2
+quote: "Kẻ một đường, trượt. Kẻ đường nữa sát hơn, lại trượt. Mà tôi có nhúc nhích tí nào đâu."
+by: "Một trong năm con bọ trên dải màu"
 ---
 
 Cửa xưởng để ngỏ mà bên trong không có ai. Bác Victor sang nhà thợ đóng khung rồi. Trên chiếc bàn lớn có chồng phim trong, mấy cây cọ, chiếc phong bì với ba màu xám, và chín cái ly uống trà còn trống, ai đó đã xếp thành hàng. Có một mẩu giấy ghi: "Cứ sờ thoải mái. Nhớ rửa ly." Vậy mời bạn vào ngồi.

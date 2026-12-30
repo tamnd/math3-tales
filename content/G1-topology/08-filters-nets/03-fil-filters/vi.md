@@ -1,6 +1,8 @@
 ---
 title: Người họa sĩ chỉ hỏi ở đâu
 form: 2
+quote: "Cho tôi vào rây đi. Hỏi câu nào tôi cũng có lời đáp, lại tặng kèm luôn lời đáp ngược lại."
+by: "Tờ giấy trống, từ dưới gầm bàn"
 ---
 
 Họa sĩ Victor không có đồng hồ, và ông lấy thế làm hãnh diện. Ông sang hỏi mượn một chiếc rây, vì muốn rây bột đá màu lam. Nhưng nhìn thấy mấy cái số trang của ông Moore, ông bực đến nỗi quên cả bột, ngồi phịch xuống bàn bếp.

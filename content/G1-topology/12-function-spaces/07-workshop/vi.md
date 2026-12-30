@@ -1,6 +1,8 @@
 ---
 title: Bàn thợ trên tàu
 form: 2
+quote: "Cứ việc vuốt phẳng chỗ này. Tôi cũng đang định đi chỗ khác."
+by: "Nếp nhăn trên khăn"
 ---
 
 Trong lớp giấy nâu là một chiếc bàn thợ vừa đủ đặt lên hai đầu gối. Bàn bật mở đánh tách một tiếng, đúng lúc đèn trong toa sáng lên và đường hầm nuốt chửng đoàn tàu. Trên bàn là mấy dãy máy bằng đồng, mỗi cỗ chỉ nhỏ bằng hạt mơ, tay quay bé đến mức phải dùng móng tay mà quay. Bên cạnh có một dải kính, một chiếc khăn bếp và một tập giấy kẻ ô. Trên nắp hộp, ông Ascoli dặn rằng đồ ở đây không hỏng được đâu, nên xin quý khách cứ thử. Con mèo Euclid vẫn ngủ. Vậy thì ta thử thôi.

@@ -1,6 +1,8 @@
 ---
 title: The Last Train from Topolia
 form: 2
+quote: "Height: none of our business. Number of pieces: one. Fits into a suitcase: yes."
+by: "Passport of a ring, issued on the last evening"
 ---
 
 Edmund's endless directory took up a table of its own, and when the letter B did not fit on it, a second one.

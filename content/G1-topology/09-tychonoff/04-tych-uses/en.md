@@ -1,6 +1,8 @@
 ---
 title: A Floor Without a Last Tile
 form: 2
+quote: "The floor is right as far as tile 60, madam. We would ask you not to remember tile 1 too closely."
+by: "The servants, on Wednesday morning"
 ---
 
 The first to get something for all that money was the old lady, and what she got was a floor.

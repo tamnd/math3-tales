@@ -1,6 +1,8 @@
 ---
 title: Ngôi nhà ở cuối con đường
 form: 2
+quote: "Mời ông đến dùng trà. Nhà chúng tôi rất dễ đi quá mà không thấy, và đến nay ai cũng làm được cả."
+by: "Tấm thiệp mời, sau mười một năm nằm trong mũ"
 ---
 
 Tấm thiệp mời ghi bốn giờ chiều, và ghi thêm rằng ngôi nhà ấy rất dễ đi quá mà không thấy. Lữ khách Baire đã giắt tấm thiệp trong mũ suốt mười một năm. Đó là một người cao lêu nghêu, áo lúc nào cũng phủ bụi đường. Ông đã đi qua nhiều xứ đến mức không viết nổi hết tên của chúng cho đúng chính tả. Ông có một cuốn sổ để ghi lại mọi lần đến nơi, ngoài bìa đề hai chữ *Đã tới*. Giấy trong sổ còn mới tinh, vì chưa lần nào có gì để ghi.

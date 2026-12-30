@@ -1,6 +1,8 @@
 ---
 title: The Last Evening in the Kitchen
 form: 2
+quote: "There are eight of us, and we are playing a corridor without end. Nobody asked whether we would rather hold tea."
+by: "The cups on the kitchen table"
 ---
 
 The kitchen was packed last, because one cannot eat supper in a suitcase. All that was left of the palace on this evening was a table, eight cups, a bag of beans, a pair of scissors and a strip of paper.

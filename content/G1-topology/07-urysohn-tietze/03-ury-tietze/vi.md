@@ -1,6 +1,8 @@
 ---
 title: Bức tranh nhiều lớp mỏng
 form: 2
+quote: "Chỗ tôi vẽ sai, xin ông đừng sửa. Để tôi sơn đè lên đó một chỗ sai nhỏ hơn."
+by: "Victor, nhắn ông quản lý khách sạn"
 ---
 
 Khách sạn cạnh nhà ga trả tiền bức tranh từ ba năm trước, và đã mua sẵn cả cái đinh. Bác Victor vẽ xong thung lũng, vì thung lũng thì bác thuộc. Bác cũng vẽ xong tuyết, vì tuyết dễ vẽ. Ở giữa là một mảng trắng rộng bằng cái khay trà. Bao nhiêu buổi sáng bác đã đứng trước mảng trắng ấy với cây cọ đẫm màu. Nghĩ ra màu nào cũng thấy lệch ở một chỗ nào đó trên mép, thế là bác lại quay tranh vào tường.

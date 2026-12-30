@@ -1,6 +1,8 @@
 ---
 title: Cỗ máy có hai khe
 form: 2
+quote: "Khe rộng: chỉ nhận máy. Khe hẹp: chỉ nhận số. Bánh mì kẹp: không có khe nào cả."
+by: "Tấm biển trên cỗ máy lớn nhất thư viện"
 ---
 
 Suốt bốn mươi năm, cỗ máy lớn nhất thư viện đã nuốt mười một nghìn con số, hai cây bút chì và một chiếc bánh mì kẹp. Con số thì đúng là thức ăn của máy rồi. Những món còn lại thì ông Ascoli đổ tại khách tham quan.
