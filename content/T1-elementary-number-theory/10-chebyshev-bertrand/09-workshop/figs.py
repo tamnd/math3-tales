@@ -17,7 +17,7 @@ TEXT = {
                 'Two pairs of rows. The first pair differs a little at the end, the second pair seems to be equal',
                 'A door with a card, and Oliver, Alice and the cat in front of it']),
     'vi': dict(
-        out='đèn sáng đến mốc 124', dark='hết sáng', cups=['1 chén', '2 chén'], names=['mọi mốc', 'các nhà', 'số chính phương'], ten='10 lần rót:',
+        out='đèn sáng đến mốc 124', dark='đèn tắt', cups=['1 chén', '2 chén'], names=['mọi mốc', 'các nhà', 'số chính phương'], ten='10 lần rót:',
         sums=['2,02 chén', '1,53 chén', '0,56 chén'], houses='mười ngôi nhà', powers='thêm các lũy thừa', cm='xentimét', pair='{} băng số 2, {} băng số 3', ask='Ở mốc này có nhà không?',
         titles=['Cái bàn có con đường 160 mốc và các nhà nối nhau bằng những cung tròn, bên cạnh là chiếc ghế với nhà 163',
                 'Các mốc từ 113 đến 127. Đèn sáng đến mốc 124, còn nhà ở mốc 127 thì tối',
@@ -59,7 +59,7 @@ def table(t, num):
         s.path(f'M{x(a):.1f} {y0}Q{m:.1f} {y0 - 1.55 * (x(b) - x(a)) ** .86:.1f} {x(b) if b < 160 else 640:.1f} {y1}', stroke=ORANGE, width=2.5)
     for p in (23, 43, 83):
         s.text(x(p), 182, p, size=16, bold=True)
-    s.text(8, 182, '2, 3, 5, 7, 13', at='start', size=14)
+    s.text(16, 182, '2, 3, 5, 7, 13', at='start', size=13)
     s.text(x(160) - 20, 182, 160, size=16)
     house(s, 648, 178, 24)
     s.text(650, 208, 163, size=16, bold=True)
@@ -140,7 +140,7 @@ def equal(t, num):
         end = 28 + u * max(a * log(2), b * log(3))
         s.line(end, y - 10, end, y + 76, INK, 1.2)
         s.text(28, y - 10, t['pair'].format(a, b), at='start', size=16, bold=True)
-        s.text(end - 6, y + 90, f'{num(round(a * log(2), 2))} | {num(round(b * log(3), 2))} cm', at='end', size=16)
+        s.text(end - 6, y + 90, f'2: {num(round(a * log(2), 2))} cm, 3: {num(round(b * log(3), 2))} cm', at='end', size=16)
     return s
 
 

@@ -60,7 +60,7 @@ Tales.start('last-light', (box, lang) => {
   }
   box.append(svg, say,
     el('div', { class: 'row' }, near, last),
-    el('p', {}, vi ? 'Dầu đủ cho chừng này quãng đã đi:' : 'Oil for this part of the way so far:'),
+    el('p', {}, vi ? 'Lượng dầu, so với quãng đã đi:' : 'Oil for this part of the way so far:'),
     el('div', { class: 'row' }, ...cans),
     el('div', { class: 'row' }, el('label', {}, (vi ? 'Mốc xuất phát ' : 'Start at stone '), slide, ' ', out), again));
   all();
