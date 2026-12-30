@@ -11,7 +11,7 @@ RUST, NAVY, TIN = '#a8492e', '#1f4f7a', '#dfe5e8'
 TEXT = {
     'en': dict(
         side='12 cm', bend='bend up', high='x high', bottom='12 − 2x', cube='the cube, x = 4', low='the box, x = 2',
-        size='x in cm', holds='volume in cm³', up='slope 60', down='slope −36', level='slope 0', lost='no bottom left',
+        size='x in cm', holds='volume in cm³', up='slope 60', down='slope −36', level='slope 0', lost='the bottom is gone',
         river='river', bump='bump', dip='dip', door='doorstep', metres='metres', tens='tens of metres',
         flat=['x³ at 0', 'level, no top'], fold=['|x| at 0', 'lowest, no slope'], end=['the end', 'highest, slope 6'],
         coal='kg of coal for 1 km', speed='km/h', best='level at 10',
@@ -26,11 +26,11 @@ TEXT = {
                 'The steps of the tale in six boxes']),
     'vi': dict(
         side='12 cm', bend='bẻ lên', high='cao x', bottom='12 − 2x', cube='hình lập phương, x = 4', low='hộp có x = 2',
-        size='x (cm)', holds='thể tích (cm³)', up='hệ số góc 60', down='hệ số góc −36', level='hệ số góc 0', lost='hết đáy',
+        size='x (cm)', holds='thể tích (cm³)', up='độ dốc 60', down='độ dốc −36', level='độ dốc 0', lost='không còn đáy',
         river='bờ sông', bump='cái gò', dip='chỗ trũng', door='bậc cửa', metres='mét', tens='x (chục mét)',
-        flat=['x³ tại 0', 'phẳng, không phải đỉnh'], fold=['|x| tại 0', 'thấp nhất, không có hệ số góc'], end=['đầu mút', 'cao nhất, hệ số góc 6'],
+        flat=['x³ tại 0', 'phẳng, không phải đỉnh'], fold=['|x| tại 0', 'thấp nhất, không có độ dốc'], end=['đầu mút', 'cao nhất, độ dốc 6'],
         coal='kg than cho 1 km', speed='km/h', best='nằm ngang ở 10',
-        steps=[('Tấm sắt tây', 'x từ 0 đến 6'), ('Bước thử một bước', 'bên nào cũng xuống'), ('Quy tắc Fermat', 'đỉnh bên trong thì phẳng'),
+        steps=[('Tấm sắt tây', 'x từ 0 đến 6'), ('Bước thử', 'bên nào cũng xuống'), ('Định lý Fermat', 'đỉnh bên trong thì phẳng'),
                ('Cái gò', 'chỉ là cực đại địa phương'), ('Danh sách', 'chỗ phẳng, gãy góc, đầu mút'), ('So sánh', 'giá trị lớn nhất thắng')],
         titles=['Tấm sắt tây hình vuông có bốn ô vuông nhỏ ở bốn góc, và cái hộp không nắp bẻ từ tấm sắt ấy',
                 'Hình lập phương cạnh 4 xentimét đựng được 64 và cái hộp thấp 8 nhân 8 nhân 2 đựng được 128',
@@ -119,9 +119,12 @@ def garden(t, num):
     s = Sheet(700, 330)
     p = Plane(70, 270, 175, 44)
     pts = [p(k / 100, path(k / 100)) for k in range(301)]
-    s.poly([p(0, -.5)] + pts + [p(3.3, 4.5), p(3.3, -.5)], '#dfe9d2')
+    s.poly([p(0, -.5)] + pts + [p(3, -.5)], '#dfe9d2')
+    # the doorstep: a stone in front of the house, and the path ends at its edge
+    s.rect(p(3, 0)[0], p(3, 4.5)[1], 60, p(0, -.5)[1] - p(3, 4.5)[1], '#cfd0cc')
+    s.rect(p(3, 0)[0] + 60, 14, 40, p(0, -.5)[1] - 14, '#a47a4c', INK, 1.5)
     s.rect(0, 262, 70, 30, '#dcebf0')
-    s.curve(pts + [p(3.3, 4.5)], '#6c8a4a', 5)
+    s.curve(pts, '#6c8a4a', 5)
     s.line(*p(3, 0), *p(3, 4.5), GREY, 1.5, '4 5')
     for x in (1, 2):
         s.line(*p(x, 0), *p(x, path(x)), GREY, 1.5, '4 5')
@@ -180,7 +183,7 @@ def steamer(t, num):
     for v in (5, 8, 10, 12.5, 20):
         s.dot(*at(v, coal(v)), INK, 5)
         side = -1 if v > 12 else 1
-        s.text(at(v, 0)[0] + 12 * side, at(v, coal(v))[1] - 11, num(coal(v)), at='start' if side > 0 else 'end', size=15, bold=v == 10)
+        s.text(at(v, 0)[0] + 12 * side, at(v, coal(v))[1] + (6 if v == 5 else -11), num(coal(v)), at='start' if side > 0 else 'end', size=15, bold=v == 10)
     s.text(at(10, 0)[0], at(10, 20)[1] + 28, t['best'], RUST, bold=True)
     s.text(at(4.5, 0)[0] + 10, 30, t['coal'], at='start', size=15)
     s.text(676, 294, t['speed'], at='end', size=15)

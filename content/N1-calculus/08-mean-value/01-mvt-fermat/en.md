@@ -24,7 +24,7 @@ cubic centimetres, and $x$ can be anything from $0$ to $6$. At $0$ nothing has b
 | Side of the bottom | 12 | 10 | 8 | 6 | 4 | 2 | 0 |
 | Holds, in cm³ | 0 | 100 | **128** | 108 | 64 | 20 | 0 |
 
-Oliver had bet on the cube, because a cube favours nobody: as long as it is wide, and as wide as it is high. In the table it stands at $x=4$. It holds $64$, exactly half of what the box with $x=2$ holds.
+Oliver had bet on the cube, because its length, width and height are all the same, and that looked fair to him. In the table it stands at $x=4$. It holds $64$, exactly half of what the box with $x=2$ holds.
 
 ![Figure 2. Oliver's cube and the box with x = 2, cut from sheets of the same size. The low box holds twice as much.](figs/02-en.svg)
 
@@ -34,37 +34,37 @@ Among the whole numbers $2$ wins. But the tin doesn't care about whole numbers. 
 
 Alice drew all the boxes at once, as a curve. The size $x$ goes to the right and the volume goes up. Then she asked each size the same question: what happens if the squares get a little larger?
 
-At $x=1$ the curve goes up, so a little larger is better, and $1$ isn't the best size. At $x=3$ it goes down. There a little smaller is better, and $3$ isn't the best size either. How steeply a curve goes up is its slope, and the slope at a single place is the derivative $V'(x)$: the number that $\frac{V(x+h)-V(x)}h$ comes close to when the step $h$ gets small. From $V(x)=4x^3-48x^2+144x$ comes
+At $x=1$ the curve goes up, so a little larger is better, and $1$ isn't the best size. At $x=3$ it goes down. There a little smaller is better, and $3$ isn't the best size either. How steeply a curve goes up is its slope, and the slope at a single place is the derivative $V'(x)$: the number that $\frac{V(x+h)-V(x)}h$ comes close to when the step $h$ gets small. Multiplied out, $V(x)=4x^3-48x^2+144x$. Chapter 7 gives the slope of $x^3$ as $3x^2$, that of $x^2$ as $2x$ and that of $x$ as $1$. So
 
 $$V'(x)=12x^2-96x+144=12\,(x-2)(x-6).$$
 
-At $1$ it is $60$, and at $3$ it is $-36$. The best size must be where the curve goes neither up nor down. The slope there is $0$, and that happens only at $2$ and at $6$.
+At $1$ it is $60$, and at $3$ it is $-36$. At both ends, $0$ and $6$, the box is empty, so the best size lies between them. There the curve can go neither up nor down. So the slope is $0$, and that happens only at $2$ and at $6$.
 
 ![Figure 3. The volumes of all boxes. At 1 the curve goes up, at 3 it goes down, and at 2 the line that touches it is level.](figs/03-en.svg)
 
-At $6$ the box is empty. So only $2$ is left, and that's the end of the search. But is it certain that a curve is level at its highest place? Couldn't it be a little crooked at the top? Alice stood at $x=2$ and took steps in both directions.
+The $6$ is already out. So only $2$ is left, and that's the end of the search. But is it certain that a curve is level at its highest place? Couldn't it be a little crooked at the top? Alice stood at $x=2$ and took steps in both directions.
 
 | Step $h$ from $x=2$ | −1 | −0.1 | −0.01 | 0.01 | 0.1 | 1 |
 |---|---:|---:|---:|---:|---:|---:|
 | Change of the volume | −28 | −0.244 | −0.002404 | −0.002396 | −0.236 | −20 |
 | Change divided by $h$ | 28 | 2.44 | 0.2404 | −0.2396 | −2.36 | −20 |
 
-The change is negative on both sides, for at the top every step leads down. But on the right we divide it by a positive step, and on the left by a negative one. So the slopes from the right are all below $0$, and the slopes from the left are all above $0$. Both rows of numbers come close to the slope at $2$ itself, and there is only one such number.
+The change is negative on both sides, for at the top every step leads down. But on the right we divide it by a positive step, and on the left by a negative one. So the slopes from the right are all below $0$, and the slopes from the left are all above $0$. Read the last row from both ends towards the middle. From the left and from the right the numbers come close to the slope at $2$ itself, and there is only one such number.
 
-Now forget the tin. Let $c$ be the place of a top, and let the curve go on a little on both sides. No value near $c$ is higher than $f(c)$, so for small steps $f(c+h)-f(c)\le0$. For $h>0$ the quotient is $\le0$, and a limit of numbers that are never above $0$ isn't above $0$ either. So $f'(c)\le0$. For $h<0$ the quotient is $\ge0$, so $f'(c)\ge0$. Only one number is both, and it's $0$. This is **Fermat's rule**: at a top that isn't at the end, a curve with a slope has the slope $0$. At a lowest place it's the same, with both signs turned round.
+The same reason holds for every curve. Call its height at the place $x$ now $f(x)$. Let $c$ be the place of a top, and let the curve go on a little on both sides. No height near $c$ is above $f(c)$, so for small steps $f(c+h)-f(c)\le0$, that is, at most $0$. Now divide by $h$. For $h>0$ the quotient is $\le0$, and a limit of numbers that are never above $0$ isn't above $0$ either. So $f'(c)\le0$. For $h<0$ the quotient is $\ge0$, so $f'(c)\ge0$. Only one number is both, and it's $0$. This is **Fermat's rule**: at a top that isn't at the end, a curve with a slope has the slope $0$. At a lowest place it's the same, with both signs turned round.
 
 ::: {.verse}
 **At the Top**
 
-| Step to the right, and down you go.
-| Step to the left, the same.
-| What rises here? I'd like to know.
-| No slope will give its name.
+| If it went up, then to the right
+| A higher place would be.
+| If it went down, the left side might
+| Look down on you and me.
 |
-| It can't be more than nought, you see,
-| It can't be less, so there:
-| Whoever has a slope must be
-| As level as a chair.
+| But nothing near looks down on us,
+| Not here and not from there.
+| So it is level. Why the fuss?
+| It's here I'll put my chair.
 :::
 
 ## The bump and the doorstep
@@ -75,7 +75,7 @@ After ten metres Oliver stood on a bump. In front of him it went down, and behin
 
 ![Figure 4. The garden path. The bump is a top for its neighbours, but the doorstep is higher.](figs/04-en.svg)
 
-The bump has a name for all that. A place $c$ is a **local maximum** if there is some distance $\delta>0$ (a small Greek d, "delta") so that nothing nearer to $c$ than $\delta$ is higher. On the bump $\delta=1$ will do, ten metres in each direction. In the same way the dip at $x=2$ is a **local minimum**. Fermat's rule needs no more than that, because it looks only at small steps. That's also why it can't tell a bump from the highest place of all.
+The bump has a name of its own. A place $c$ is a **local maximum** if there is some distance $\delta>0$ (a small Greek d, "delta") so that nothing nearer to $c$ than $\delta$ is higher. On the bump $\delta=1$ will do, ten metres in each direction. In the same way the dip at $x=2$ is a **local minimum**. Fermat's rule needs no more than that, because it looks only at small steps. That's also why it can't tell a bump from the highest place of all.
 
 And the doorstep? The slope there is $f'(3)=6$, which is anything but level. The rule isn't broken. At the end of the path one can step only to the left, and one of our two inequalities is missing.
 
@@ -90,11 +90,11 @@ The highest and the lowest place are both at the ends. Oliver took his box and w
 
 ## Flat is only a suspicion
 
-A slope of $0$ makes a place suspicious. It proves nothing yet. The curve $x^3$ comes up from below, lies level for an instant at $0$, and goes on up, like a path with a resting place. And the lowest place of a gutter with a sharp fold, $|x|$, has no slope at all: from the left the slopes are all $-1$, from the right all $1$. So one also puts the corners on the list.
+A slope of $0$ makes a place suspicious, but it is no proof of a top. The curve $x^3$ comes up from below, lies level for an instant at $0$, and goes on up, like a path with a resting place. And think of a gutter with a sharp fold. Its curve is $|x|$, the number $x$ without its minus sign, so $|-2|=2$ and $|2|=2$. At its lowest place it has no slope at all: from the left the slopes are all $-1$, from the right all $1$. So one also puts the corners on the list.
 
 ![Figure 5. Level and no top. A lowest place without a slope. A highest place that is steep, because it is the end.](figs/05-en.svg)
 
-With this list people look for the best of anything that has a price. A small steamer burns $100$ kilograms of coal an hour for its fire and its lamps, and at $v$ kilometres an hour another $v^2$ kilograms. For one kilometre it is on the way $\frac1v$ hours, so the kilometre costs $\frac{100}v+v$ kilograms. The slower the thriftier, says Oliver. But at $5$ kilometres an hour the fire burns for ever. The slope is $-\frac{100}{v^2}+1$, and it is $0$ at $v=10$.
+The same list finds the cheapest speed for a ship. A small steamer burns $100$ kilograms of coal an hour for its fire and its lamps, and at $v$ kilometres an hour another $v^2$ kilograms. One kilometre takes it $\frac1v$ hours, so the kilometre costs $\frac{100}v+v$ kilograms. The slower the thriftier, says Oliver. But a slow ship keeps its fire burning for longer. The slope is $-\frac{100}{v^2}+1$, and it is $0$ at $v=10$.
 
 | Speed, km/h | 5 | 8 | 10 | 12.5 | 20 |
 |---|---:|---:|---:|---:|---:|
@@ -108,25 +108,20 @@ There's one more thing that a flat top gives away for nothing. Near $2$ the box 
 
 ![Figure 7. From the sheet of tin to the list of suspects.](figs/07-en.svg)
 
-The sandwich was eaten on the doorstep, and the box was empty for less than a minute. Euclid is a good deal larger than $128$ cubic centimetres. He sat in it all the same.
+The sandwich was eaten on the doorstep, and the box was empty for less than a minute. Euclid is a good deal larger than $128$ cubic centimetres, and he sat down in it.
 
 ::: {.verse}
 **The List**
 
-| Where is the best? Don't search the lot,
-| But write a list instead:
-| Each inner place that's flat. (It's not
-| A proof, as has been said.)
+| Where is the best? Don't walk it all,
+| A list will do instead:
+| Each flat place, be it large or small,
+| Each corner, Alice said.
 |
-| Each corner where no slope is known,
-| And then, before you go,
-| Both ends, for there a slope alone
-| Can't tell you yes or no.
-|
-| Compare them all. The largest one
-| Is largest anywhere.
-| And if you find, when that is done,
-| A cat on it, be fair.
+| Both ends come last, however steep.
+| Then read the heights with care.
+| The largest is the one to keep,
+| Unless a cat sits there.
 :::
 
 For the box we knew the formula, and the formula told us where the flat place is. But suppose somebody hides the formula and tells us only this: it went up, and later it was back at the same height. A thing like that lies in the kitchen every Sunday, in the pan. Must there have been a flat place too, even if nobody can say where?
@@ -139,7 +134,7 @@ For the box we knew the formula, and the formula told us where the flat place is
 >
 > **The search on $[a,b]$.** Let $f$ be continuous on $[a,b]$ and differentiable in $(a,b)$. The largest and the smallest value exist. Each of them is taken at $a$, at $b$, or at a critical point, a place $c$ in $(a,b)$ with $f'(c)=0$. Where $f'$ is missing at some inner points, these points go on the list too.
 
-The bars in $|x-c|$ mean the distance from $x$ to $c$. The square brackets of $[a,b]$ say that the ends belong to it, and the round ones of $(a,b)$ say that they don't.
+The domain is the set of all $x$ that one may put in. "Continuous" means without a jump, and "differentiable" means that there is a slope. The bars in $|x-c|$ mean the distance from $x$ to $c$. The square brackets of $[a,b]$ say that the ends belong to it, and the round ones of $(a,b)$ say that they don't.
 
 ## Alice's notebook
 
