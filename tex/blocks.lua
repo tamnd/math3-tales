@@ -22,6 +22,11 @@ function Blocks(blocks)
       out:extend(block.content)
       out:insert(pandoc.RawBlock('latex', '\\end{tale' .. class .. '}'))
     else
+      -- a page can end between a heading and a table, so the heading asks for room for itself and the first rows
+      local after = blocks[i + 1]
+      if block.t == 'Header' and after and after.t == 'Table' then
+        out:insert(pandoc.RawBlock('latex', '\\needspace{9\\baselineskip}'))
+      end
       out:insert(block)
     end
   end

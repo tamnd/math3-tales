@@ -98,6 +98,8 @@ content/A1-linear-algebra/
       en.md  vi.md  figs.py  sums.py  play.js
 ```
 
+When all chapters of a volume have new tales, add the line `front: finished` to its `volume.yaml`. The volume then opens with the page in `content/front/finished/`, which does not speak of older tales.
+
 The names of the folders are the names in the handbook. The file `handbook/sections.tsv` has the full list. The number of the workshop is the number of the last section plus one.
 
 ## The text
