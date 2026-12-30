@@ -94,7 +94,7 @@ And if an end is missing? At the last place on the list there is only a ditch. I
 
 ![Figure 8. Two reasons that do not need each other. One looks at the side as a whole, the other at each piece by itself, and both win the bet.](figs/08-en.svg)
 
-The list was done, and three contracts lay on the table. Then the baker came along the road. He did not want a whole meadow, he wanted the first thirty metres of one, and the miller wanted the garden, but he had an old debt with the Road Office. If a meadow is cut up and sold in pieces, do the areas of the pieces make the area of the whole? And what is the area of land that is owed?
+The list was done, and three contracts lay on the table. Then the baker came along the road. He did not want a whole meadow, only the first thirty metres of Professor Abel's. Behind him came the miller with an old paper. It said that whoever owns that meadow owes him the garden across the road. If a meadow is cut up and sold, do the areas of the pieces make the area of the whole? And how does one count land that is owed?
 
 ## The mathematical secret
 

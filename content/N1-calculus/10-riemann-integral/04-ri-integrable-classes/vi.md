@@ -94,7 +94,7 @@ Còn nếu thiếu mất một đầu thì sao? Chỗ cuối cùng trong danh s�
 
 ![Hình 8. Hai lý do không cần đến nhau. Một lý do nhìn cả mép đất, một lý do xem từng mẩu, và cả hai đều thắng cược.](figs/08-vi.svg)
 
-Danh sách đã xong, trên bàn có ba tờ hợp đồng. Vừa lúc ấy ông thợ làm bánh đi tới. Ông không muốn mua cả cánh đồng, ông chỉ muốn ba mươi mét đầu. Còn ông chủ cối xay thì muốn khu vườn, nhưng ông lại có một món nợ cũ với Sở Đường Bộ. Nếu cánh đồng bị cắt ra bán từng mảnh thì diện tích các mảnh cộng lại có bằng diện tích cả cánh đồng không? Và mảnh đất còn nợ thì diện tích là bao nhiêu?
+Danh sách đã xong, trên bàn có ba tờ hợp đồng. Vừa lúc ấy ông thợ làm bánh đi tới. Ông không muốn mua cả một cánh đồng, ông chỉ muốn ba mươi mét đầu trong cánh đồng của giáo sư Abel. Theo sau ông là ông chủ cối xay với một tờ giấy cũ. Giấy viết rằng ai làm chủ cánh đồng ấy thì nợ ông khu vườn bên kia đường. Nếu cánh đồng bị cắt ra đem bán thì diện tích các mảnh cộng lại có bằng diện tích cả cánh đồng không? Và mảnh đất còn nợ thì tính thế nào?
 
 ## Bí mật toán học
 
