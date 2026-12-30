@@ -22,7 +22,7 @@ TEXT = {
                 'Bars for votes and for weight. The Baker has 13 votes and is last of the four in weight. The Doctor is first with 26 per cent',
                 'Six steps: votes, matrix, jump, one steady state, power method, list']),
     'vi': dict(
-        who=['Nhà thiên văn', 'Thợ bánh', 'Thuyền trưởng', 'Bác sĩ'], sisters=['Mận', 'Mơ'], from_='từ', to='đến', sum='tổng 1', half='một nửa', all='tất cả',
+        who=['Nhà thiên văn', 'Thợ bánh', 'Thuyền trưởng', 'Bác sĩ'], sisters=['Fay', 'May'], from_='từ', to='đến', sum='tổng 1', half='một nửa', all='tất cả',
         faults=['Người không giới thiệu ai', 'Nhóm khép kín', 'Vòng lặp'], stop='cuộc đi tắc lại', caught='có vào mà không có ra', turn='qua lại mãi mãi', city='thành phố',
         no='không có bi đen', yes='có ba viên bi đen trong hai mươi viên', share='tỉ lệ số lần ghé, phần trăm',
         memory='Ảnh hưởng còn lại của điểm xuất phát, phần trăm (nhiều nhất)', rounds='số lượt', votes='số phiếu', weight='trọng lượng, phần trăm',
@@ -34,7 +34,7 @@ TEXT = {
                 'Vẫn bốn người ấy với trọng lượng 2, 1, 2 và 2, trên mỗi mũi tên có phần đi theo mũi tên ấy',
                 'Ma trận M có bốn cột. Cột của nhà thiên văn có một nửa cho thợ bánh và một nửa cho bác sĩ',
                 'Ba bản đồ nhỏ: cuộc đi dừng ở người không có mũi tên ra, nhóm có đường vào mà không có đường ra, hai người đẩy khách qua lại',
-                'Các thanh cho sáu người, khi không có và khi có bi đen. Không có bi đen thì chỉ cô Mận và cô Mơ có phần, mỗi người 50',
+                'Các thanh cho sáu người, khi không có và khi có bi đen. Không có bi đen thì chỉ cô Fay và cô May có phần, mỗi người 50',
                 'Ba đường đi xuống: lũy thừa của 0,5 giảm nhanh nhất, của 0,99 chậm nhất',
                 'Các thanh cho số phiếu và trọng lượng. Thợ bánh có 13 phiếu mà trọng lượng đứng cuối trong bốn người. Bác sĩ đứng đầu với 26 phần trăm',
                 'Sáu bước: lá phiếu, ma trận, bước nhảy, một trạng thái dừng, phương pháp lũy thừa, bảng xếp hạng']),

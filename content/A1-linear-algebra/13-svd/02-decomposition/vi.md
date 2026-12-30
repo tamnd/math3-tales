@@ -21,7 +21,7 @@ Ba người làm hết buổi sáng, và tháo gần hết cỗ thứ mười ba
 
 Máy xoay giữ nguyên mọi độ dài và mọi góc vuông. Muốn chỉnh máy thì vặn **mặt số**, tròn và có kim như mặt đồng hồ. Mỗi máy xoay có một mặt số để chọn góc, máy giữa có hai mặt số để chọn hai độ dài. Ký hiệu $\Sigma$ là chữ xích-ma viết hoa, vì hai độ dài ấy chính là hai giá trị kỳ dị.
 
-![Hình 1. Ba cỗ máy trên bánh xe, chỉnh để thay cho máy 3 0 / 4 5. Vật đi vào từ bên trái và đi ra ở bên phải.](figs/01-vi.svg)
+![Hình 1. Ba cỗ máy trên bánh xe, chỉnh để thay cho máy $\begin{pmatrix}3&0\\4&5\end{pmatrix}$. Vật đi vào từ bên trái và đi ra ở bên phải.](figs/01-vi.svg)
 
 Kế hoạch là thế này. Xoay sang trái là xoay ngược chiều kim đồng hồ, xoay sang phải là xoay cùng chiều kim đồng hồ. Với cỗ máy đã làm hỏng bữa trưa, chữ thập đặc biệt lúc đi vào nghiêng $45$ độ. Máy giữa thì quá đơn giản, chỉ biết nắm vật nằm ngang hoặc đứng thẳng. Vậy máy đầu phải xoay chữ thập $45$ độ sang phải, cho một cánh nằm ngang, một cánh đứng thẳng. Bây giờ máy giữa kéo cánh nằm thành $6{,}71$ và cánh đứng thành $2{,}24$. Cuối cùng, máy thứ ba xoay cả hai cánh về đúng chỗ. Cánh dài đang nằm ngang, mà phải chỉ theo hướng $(1;3)$, tức là ngang một bước thì lên ba bước. Muốn vậy phải xoay $71{,}6$ độ sang trái.
 
@@ -86,14 +86,14 @@ Giờ thì khách cứ việc đến. Ông thợ may nhận được cỗ máy l
 
 | Biển của máy | Máy đầu xoay sang phải | Máy giữa kéo | Máy cuối xoay sang trái |
 |---|---:|---:|---:|
-| 3 0 / 4 5 | 45° | 6,71 và 2,24 | 71,6° |
-| 1 2 / 0 1 | 67,5° | 2,41 và 0,41 | 22,5° |
-| 0 −1 / 1 0 | 0° | 1 và 1 | 90° |
-| 2 0 / 0 0 | 0° | 2 và 0 | 0° |
+| $\begin{pmatrix}3&0\\4&5\end{pmatrix}$ | 45° | 6,71 và 2,24 | 71,6° |
+| $\begin{pmatrix}1&2\\0&1\end{pmatrix}$ | 67,5° | 2,41 và 0,41 | 22,5° |
+| $\begin{pmatrix}0&-1\\1&0\end{pmatrix}$ | 0° | 1 và 1 | 90° |
+| $\begin{pmatrix}2&0\\0&0\end{pmatrix}$ | 0° | 2 và 0 | 0° |
 
-Máy 0 −1 / 1 0 chỉ làm một việc là xoay một góc vuông. Oliver tìm ra cách khác: xoay $20$ độ sang phải rồi xoay $110$ độ sang trái. Cũng đúng. Khi hai độ dài bằng nhau, chữ thập nào cũng vẫn là chữ thập, nên muốn chọn chữ thập nào thì chọn. Chỉ có hai độ dài là không chọn được. Ai tính cũng ra đúng hai số ấy.
+Máy $\begin{pmatrix}0&-1\\1&0\end{pmatrix}$ chỉ làm một việc là xoay một góc vuông. Oliver tìm ra cách khác: xoay $20$ độ sang phải rồi xoay $110$ độ sang trái. Cũng đúng. Khi hai độ dài bằng nhau, chữ thập nào cũng vẫn là chữ thập, nên muốn chọn chữ thập nào thì chọn. Chỉ có hai độ dài là không chọn được. Ai tính cũng ra đúng hai số ấy.
 
-Một ông khách ở bưu điện cần máy 0 1 / 1 0 để lật sấp mọi lá thư. Xoay kiểu gì cũng không lật được. Thế là máy xoay có thêm một cái cần gạt bên hông để lật mặt đồ vật, giống như soi gương. Lật thì cũng chẳng kéo gì cả, nên từ đây hễ nói máy xoay là tính cả phép lật. Muốn biết có phải gạt cần không thì xem định thức ở chương 7: định thức âm nghĩa là hình bị lật mặt, và phải gạt cần một lần.
+Một ông khách ở bưu điện cần máy $\begin{pmatrix}0&1\\1&0\end{pmatrix}$ để lật sấp mọi lá thư. Xoay kiểu gì cũng không lật được. Thế là máy xoay có thêm một cái cần gạt bên hông để lật mặt đồ vật, giống như soi gương. Lật thì cũng chẳng kéo gì cả, nên từ đây hễ nói máy xoay là tính cả phép lật. Muốn biết có phải gạt cần không thì xem định thức ở chương 7: định thức âm nghĩa là hình bị lật mặt, và phải gạt cần một lần.
 
 ## Tấm biển của cô nặn tượng
 
@@ -117,9 +117,9 @@ Mũi tên nào cũng có độ cao bằng $0$, vì vậy hàng số $0$ trong $\
 
 ## Cách tháo máy đã học từ trước
 
-"Nhưng bọn mình đã biết tháo máy rồi mà," Oliver nói. Cậu nói đúng, đó là ở chương 8, với các vector riêng. Khi ấy cỗ máy được viết thành $A=PDP^{-1}$, và các mũi tên trong $P$ dùng cho cả lối vào lẫn lối ra. Cách này rất hợp khi máy phải chạy một trăm lần liên tiếp, vì lối ra của lần này và lối vào của lần sau triệt tiêu nhau. Nhưng các mũi tên trong $P$ có thể xiên xẹo, và có những máy, chẳng hạn 1 2 / 0 1, không có đủ mũi tên như thế. Ba cỗ máy thì cần tới hai chữ thập. Đổi lại, góc nào cũng vuông và tấm biển nào cũng nhận.
+"Nhưng bọn mình đã biết tháo máy rồi mà," Oliver nói. Cậu nói đúng, đó là ở chương 8, với các vector riêng. Khi ấy cỗ máy được viết thành $A=PDP^{-1}$, và các mũi tên trong $P$ dùng cho cả lối vào lẫn lối ra. Cách này rất hợp khi máy phải chạy một trăm lần liên tiếp, vì lối ra của lần này và lối vào của lần sau triệt tiêu nhau. Nhưng các mũi tên trong $P$ có thể xiên xẹo, và có những máy, chẳng hạn $\begin{pmatrix}1&2\\0&1\end{pmatrix}$, không có đủ mũi tên như thế. Ba cỗ máy thì cần tới hai chữ thập. Đổi lại, góc nào cũng vuông và tấm biển nào cũng nhận.
 
-Còn một lời dặn cho ai nhờ máy tính làm hộ. Thử lấy tấm biển 1 1 / 0 0,00001 và một chiếc máy tính bỏ túi chỉ giữ tám chữ số sau dấu phẩy. Trong $A^{\mathsf T}A$ có số $1+0{,}0000000001$, và máy ghi là $1$. Kết quả là giá trị kỳ dị thứ hai thành $0$, trong khi đúng ra phải là khoảng $0{,}000007$. Bản thân số ấy thì máy ghi được, nhưng bình phương của số ấy thì quá nhỏ. Vì vậy các chương trình tốt tìm hai chữ thập mà không tính $A^{\mathsf T}A$ trước. Còn tính tay trên giấy thì cách trên là đúng cách.
+Còn một lời dặn cho ai nhờ máy tính làm hộ. Thử lấy tấm biển $\begin{pmatrix}1&1\\0&0{,}00001\end{pmatrix}$ và một chiếc máy tính bỏ túi chỉ giữ tám chữ số sau dấu phẩy. Trong $A^{\mathsf T}A$ có số $1+0{,}0000000001$, và máy ghi là $1$. Kết quả là giá trị kỳ dị thứ hai thành $0$, trong khi đúng ra phải là khoảng $0{,}000007$. Bản thân số ấy thì máy ghi được, nhưng bình phương của số ấy thì quá nhỏ. Vì vậy các chương trình tốt tìm hai chữ thập mà không tính $A^{\mathsf T}A$ trước. Còn tính tay trên giấy thì cách trên là đúng cách.
 
 ## Con đường đã đi
 
@@ -177,12 +177,12 @@ Chữ $I$ là cỗ máy không làm thay đổi gì cả, nên $U^{\mathsf T}U=I
 3. Có người tính được $\sigma_1=4$ và $\sigma_2=4$ cho một cỗ máy bốn con số. Cỗ máy ấy làm gì với hình vẽ một con mèo?
 
 ::: {.answers}
-**Lời giải.** 1. Mũi tên $(1;0)$ thành $(3;0)$ rồi thành $(0;3)$. Mũi tên $(0;1)$ thành $(0;2)$ rồi thành $(-2;0)$. Đó là hai cột, nên tấm biển là 0 −2 / 3 0. 2. Đường viền có hình dạng và kích thước đúng, nhưng nằm sai hướng. Con mèo được kéo đúng cách, chỉ cần xoay cả chiếc bánh là xong. 3. Hình vẽ rộng gấp bốn và cao gấp bốn, có thể bị xoay hoặc bị lật mặt. Con mèo giữ nguyên hình dáng, vì được kéo đều theo mọi hướng.
+**Lời giải.** 1. Mũi tên $(1;0)$ thành $(3;0)$ rồi thành $(0;3)$. Mũi tên $(0;1)$ thành $(0;2)$ rồi thành $(-2;0)$. Đó là hai cột, nên tấm biển là $\begin{pmatrix}0&-2\\3&0\end{pmatrix}$. 2. Đường viền có hình dạng và kích thước đúng, nhưng nằm sai hướng. Con mèo được kéo đúng cách, chỉ cần xoay cả chiếc bánh là xong. 3. Hình vẽ rộng gấp bốn và cao gấp bốn, có thể bị xoay hoặc bị lật mặt. Con mèo giữ nguyên hình dáng, vì được kéo đều theo mọi hướng.
 :::
 
 ## Ghi chú lịch sử
 
-**Một bài viết cho sinh viên.** Eugenio Beltrami công bố phân tích đầu tiên thuộc loại này năm 1873, trên một tạp chí dành cho sinh viên các trường đại học Ý. Ông muốn khuyến khích sinh viên làm quen với dạng song tuyến tính. Đó là những công thức như $3xu+4yu+5yv$, các số trong đó xếp lại thành một bảng, ở đây là 3 0 / 4 5. Ông chỉ xét những bảng vuông có nghịch đảo và có các giá trị kỳ dị đôi một khác nhau. Năm sau, Camille Jordan công bố công trình của mình, độc lập với Beltrami và đầy đủ hơn. Vậy là trong hai năm, ba cỗ máy được tìm ra hai lần.
+**Một bài viết cho sinh viên.** Eugenio Beltrami công bố phân tích đầu tiên thuộc loại này năm 1873, trên một tạp chí dành cho sinh viên các trường đại học Ý. Ông muốn khuyến khích sinh viên làm quen với dạng song tuyến tính. Đó là những công thức như $3xu+4yu+5yv$, các số trong đó xếp lại thành một bảng, ở đây là $\begin{pmatrix}3&0\\4&5\end{pmatrix}$. Ông chỉ xét những bảng vuông có nghịch đảo và có các giá trị kỳ dị đôi một khác nhau. Năm sau, Camille Jordan công bố công trình của mình, độc lập với Beltrami và đầy đủ hơn. Vậy là trong hai năm, ba cỗ máy được tìm ra hai lần.
 
 *Nguồn: G. W. Stewart, "On the Early History of the Singular Value Decomposition", SIAM Review 35, 1993, trang 551 đến 566.*
 
