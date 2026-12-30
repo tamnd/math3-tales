@@ -6,7 +6,7 @@ OUT = ((1, -1), (1, 1))
 ROUND = ((.8, -.6), (.6, .8))
 IN = ((.6, -.6), (.6, .6))
 LEAN = ((1, -2), (1, -1))
-SWING = ((0, -.95), (.95, 0))
+SWING = ((0, .95), (-.95, 0))
 
 
 def go(m, v):
@@ -42,6 +42,8 @@ if __name__ == '__main__':
     assert [round(hypot(*path(m, (1, 0), 8)[-1]), 2) for m in (OUT, ROUND, IN)] == [16, 1, .27]
     assert (3 + 2j) * 1j == -2 + 3j and (1 + 1j) * (1 + 1j) == 2j
     assert path(LEAN, (1, 0), 4) == [(1, 0), (1, 1), (-1, 0), (-1, -1), (1, 0)] and roots(LEAN) == (1j, -1j)
+    assert go(LEAN, (2, 1)) == (0, 1) and go(LEAN, (0, 1)) == (-2, -1) and go(LEAN, (2, 1 - 1j)) == (2j, 1 + 1j)
+    assert [.5j - .5j, .5j * -1j - .5j * 1j] == [0, 1]
     assert all(isclose(x * x - 2 * x * y + 2 * y * y, 1) for x, y in path(LEAN, (1, 0), 4))
     assert abs(roots(SWING)[0] - .95j) < 1e-12 and round(.95 ** 4, 2) == .81 and .95 ** 13 > .5 > .95 ** 14
     space = ((0, -1, 0), (1, 0, 0), (0, 0, 1))

@@ -14,9 +14,9 @@ TEXT = {
                        'The points of two farms come close to one line', 'The road from the recurrence to the formula']),
     'vi': dict(months=['tháng Ba', 'tháng Tư', 'tháng Năm', 'tháng Sáu', 'tháng Bảy', 'tháng Tám'], pairs=['1 đôi', '1 đôi', '2 đôi', '3 đôi', '5 đôi', '8 đôi'],
                young='một đôi non', grown='một đôi trưởng thành', month='tháng thứ', number='số đôi', double='gấp đôi', add='tháng này + tháng trước',
-               this='tháng này', last='tháng trước', before='lúc đầu', after='sau một vòng', top='tổng: 3 + 2', copy='số trên lúc trước',
-               quotient='mỗi tháng chia cho tháng liền trước', edmund='trại của bác Edmund', other='trại của ông hàng xóm', line='đường thẳng của (φ; 1)',
-               road=[('Hệ thức truy hồi', 'tháng này + tháng trước'), ('Hai số, một mũi tên', 'hệ thức thành ma trận'), ('Trị riêng φ và ψ', 'tăng đều, nhảy nhỏ'),
+               this='tháng này', last='tháng trước', before='lúc đầu', after='sau một vòng', top='tổng: 3 + 2', copy='số trên cũ',
+               quotient='số thỏ tháng này : tháng trước', edmund='trại của bác Edmund', other='trại của ông hàng xóm', line='đường thẳng của (φ; 1)',
+               road=[('Hệ thức truy hồi', 'tháng này + tháng trước'), ('Hai số, một mũi tên', 'hệ thức thành ma trận'), ('Trị riêng φ và ψ', 'đều đặn, và dao động'),
                      ('Công thức', 'đi thẳng đến tháng 100'), ('Về lâu dài', 'chỉ còn lại φ')],
                titles=['Sáu tháng của đàn thỏ, mỗi tháng một hàng', 'Gấp đôi và cộng, từ tháng thứ 1 đến tháng thứ 8',
                        'Mũi tên của tháng thứ 4 thành mũi tên của tháng thứ 5', 'Các thương số nhảy qua nhảy lại hai bên tỷ lệ vàng',
@@ -51,7 +51,7 @@ def months(t, num):
 
 def two_rules(t, num):
     s = Sheet(700, 360)
-    x0, y0, u, v = 80, 310, 62, 2
+    x0, y0, u, v = 60, 310, 46, 2
     for j in range(0, 129, 32):
         s.line(x0, y0 - v * j, x0 + 8.4 * u, y0 - v * j, '#e6e6e6', 1)
         s.text(x0 - 10, y0 - v * j + 5, num(j), GREY, at='end', size=14)
@@ -61,14 +61,13 @@ def two_rules(t, num):
     for k in range(1, 9):
         s.text(x0 + u * k, y0 + 21, num(k), GREY, size=14)
     s.text(x0 + 8.4 * u + 8, y0 + 21, t['month'], at='start', size=15)
-    for values, colour in (([2 ** (k - 1) for k in range(1, 9)], GREY), (F[1:9], ORANGE)):
+    for values, colour, words in (([2 ** (k - 1) for k in range(1, 9)], GREY, t['double']), (F[1:9], ORANGE, t['add'])):
         pts = [(x0 + u * k, y0 - v * a) for k, a in enumerate(values, 1)]
         s.curve(pts, colour, 2)
         for x, y in pts:
             s.dot(x, y, colour, 5)
-        s.text(pts[-1][0] + 12, pts[-1][1] + 5, num(values[-1]), at='start', bold=True)
-    s.text(x0 + 6.6 * u, y0 - v * 82, t['double'], at='end', bold=True)
-    s.text(694, y0 - v * 43, t['add'], at='end', bold=True)
+        s.text(pts[-1][0] + 14, pts[-1][1] + 5, num(values[-1]), at='start', bold=True)
+        s.text(pts[-1][0] + 48, pts[-1][1] + 5, words, at='start')
     return s
 
 

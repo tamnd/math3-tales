@@ -48,6 +48,7 @@ if __name__ == '__main__':
     assert other[:7] == [1, 3, 4, 7, 11, 18, 29] and round(29 / 18, 3) == 1.611 and round(other[11] / other[10], 3) == 1.618
     two = run(1, 2, 0, 1, 20)
     assert two[1:9] == [1, 1, 3, 5, 11, 21, 43, 85] and all(3 * a == 2 ** k - (-1) ** k for k, a in enumerate(two))
+    assert (2 ** 5 + 1) / 3 == two[5]
     double = run(4, -4, 0, 1, 20)
     assert double[1:6] == [1, 4, 12, 32, 80] and all(2 * a == k * 2 ** k for k, a in enumerate(double))
     # question: stairs with steps of one or two

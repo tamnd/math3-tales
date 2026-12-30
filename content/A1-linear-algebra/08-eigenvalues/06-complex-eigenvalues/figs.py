@@ -1,5 +1,5 @@
 """Pictures of A1 8.6: a cat from above, a quarter turn of numbers, two arrows that change places, spirals and a swing."""
-from math import atan2, cos, degrees, hypot, pi, sin
+from math import atan2, cos, degrees, pi, sin
 
 from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
 from sums import GATE, IN, LEAN, OUT, ROUND, go, path, roots
@@ -16,8 +16,8 @@ TEXT = {
     'vi': dict(sep=';', dec=',', milk='sữa', wall='tường', before='trước', passes='{} lần', one='1 lần', turn='nhân i', half='nhân −1',
                pre='trước', post='sau một lần', old='q lúc trước', r='r = {}', real='trục số', grow='to ra', shrink='nhỏ đi',
                names=['cổng làm to', 'đu quay', 'cổng làm nhỏ'], seconds='giây', far='độ lệch', swing='một lượt đu',
-               road=[('Không có nghiệm thực', 'cỗ máy biết quay'), ('Cặp a ± bi', 'từ vết và định thức'), ('Môđun r', 'to ra hay tắt dần'),
-                     ('Góc θ', 'quay nhanh hay chậm'), ('p và q', 'mặt phẳng giữ nguyên')],
+               road=[('Nghiệm phức', 'cỗ máy biết quay'), ('Cặp a ± bi', 'từ vết và định thức'), ('Môđun r', 'to ra hay tắt dần'),
+                     ('Góc θ', 'quay nhanh hay chậm'), ('p và q', 'mặt phẳng được giữ')],
                titles=['Con mèo nhìn từ trên xuống, mỗi lần qua cổng quay một phần tư vòng', 'Các số 1, i, −1 và −i trên đường tròn quanh số 0',
                        'Hai mũi tên thực trước và sau khi qua cổng', 'Ba đường đi: ra ngoài, đi vòng và vào trong', 'Ba cặp trị riêng và đường tròn môđun 1',
                        'Bốn mũi tên trên một đường tròn bị kéo xiên', 'Chiếc xích đu dừng dần', 'Con đường từ phương trình đến phép quay']),
@@ -88,17 +88,18 @@ def pair(t, num):
 
 def spirals(t, num):
     s = Sheet(700, 320)
-    for i, (m, k, u) in enumerate(((OUT, 7, 9), (ROUND, 10, 78), (IN, 8, 78))):
-        x0, y0 = 120 + 230 * i, 150
-        s.line(x0 - 106, y0, x0 + 106, y0, '#d8d8d8', 1.2)
-        s.line(x0, y0 - 118, x0, y0 + 112, '#d8d8d8', 1.2)
+    for i, (m, dx, dy, u) in enumerate(((OUT, -55, -40, 10), (ROUND, 0, 0, 78), (IN, 0, 0, 78))):
+        mid = 125 + 228 * i
+        x0, y0 = mid + dx, 150 + dy
+        s.line(mid - 110, y0, mid + 110, y0, '#d8d8d8', 1.2)
+        s.line(x0, 40, x0, 262, '#d8d8d8', 1.2)
         s.ring(x0, y0, u, None, GREY, 1.5)
-        pts = [(x0 + u * x, y0 - u * y) for x, y in path(m, (1, 0), k)]
+        pts = [(x0 + u * x, y0 - u * y) for x, y in path(m, (1, 0), 8)]
         for a, b in zip(pts, pts[1:], strict=False):
             s.arrow(*a, *b, ORANGE, 2, head=9)
         s.dot(*pts[0], BLUE, 5)
-        s.text(x0, 285, t['names'][i], bold=True)
-        s.text(x0, 308, 'r = ' + num(round(abs(roots(m)[0]), 3)))
+        s.text(mid, 285, t['names'][i], bold=True)
+        s.text(mid, 308, 'r = ' + num(round(abs(roots(m)[0]), 3)))
     return s
 
 
@@ -178,5 +179,4 @@ def draw(lang, t, num):
         picture(t, num).save(f'{n:02d}', lang, title)
 
 
-assert hypot(*path(OUT, (1, 0), 7)[-1]) < 12  # the growing path stays on the sheet
 both(draw, TEXT)

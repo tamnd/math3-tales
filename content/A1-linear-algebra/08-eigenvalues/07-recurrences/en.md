@@ -58,17 +58,19 @@ $$M=\begin{pmatrix}1&1\\1&0\end{pmatrix},\qquad M\begin{pmatrix}\text{this}\\\te
 
 ![Figure 3. One turn of the handle. The sum goes to the top, and the old top moves down.](figs/03-en.svg)
 
-In month $1$ the arrow is $(1,0)$, for the month before had no rabbits. Then come $(1,1)$, $(2,1)$, $(3,2)$, $(5,3)$ and so on. After $k-1$ turns we have $F_k$ on top. The whole history of the farm is one matrix that is used again and again, and we know what to do with such a thing. We look for its eigenvalues, that is, for arrows that the machine only makes longer.
+In month $1$ the arrow is $(1,0)$, for the month before had no rabbits. Then come $(1,1)$, $(2,1)$, $(3,2)$, $(5,3)$ and so on. After $k-1$ turns we have $F_k$ on top. The whole history of the farm is one matrix that is used again and again, and we know what to do with such a thing. We look for its eigenvectors, the arrows that keep their line, and for the numbers by which they are multiplied, the eigenvalues.
 
 ## The two numbers of the farm
 
-The trace of $M$ is $1$ and the determinant is $1\cdot0-1\cdot1=-1$, so the characteristic equation (see tale 8.2) is
+The trace of $M$ is $1$ and the determinant is $1\cdot0-1\cdot1=-1$, so the characteristic equation is $\lambda^2-\lambda-1=0$. The formula for such equations takes half the trace, which is $\tfrac12$, and goes to both sides of it by the root of $\tfrac14+1=\tfrac54$, which is $\tfrac12\sqrt5$ (see tale 8.2):
 
-$$\lambda^2-\lambda-1=0,\qquad\varphi=\frac{1+\sqrt5}2\approx1.618,\qquad\psi=\frac{1-\sqrt5}2\approx-0.618$$
+$$\varphi=\frac{1+\sqrt5}2\approx1.618,\qquad\psi=\frac{1-\sqrt5}2\approx-0.618$$
 
 The first one is the famous **golden ratio** $\varphi$ (say "fie"), and the second one is called $\psi$ (say "psi"). For the eigenvectors try an arrow $(x,1)$. The machine makes $(x+1,\,x)$ out of it. Below, the $1$ has become $x$, so the factor can only be $x$. Then above, $x+1$ must be $x$ times $x$. This is our equation once more, so $x$ is $\varphi$ or $\psi$, and the eigenvectors are $(\varphi,1)$ and $(\psi,1)$.
 
-What does it mean for the farm? If this month were exactly $\varphi$ times last month, then next month would be $\varphi$ times this month, and so on for ever. The number $\varphi$ is the rate at which such a crowd can grow evenly. No real farm can start like this, because $\varphi$ is not a fraction. But every start can be taken apart into the two eigenvectors. For the first page, $(1,0)$, the lower numbers must cancel, so the two shares are opposite, $c$ and $-c$. The upper numbers must give $1$, so $c\,(\varphi-\psi)=1$, and since $\varphi-\psi=\sqrt5$, the share $c$ is $1/\sqrt5$:
+What does it mean for the farm? If this month were exactly $\varphi$ times last month, then next month would be $\varphi$ times this month, and so on for ever. The number $\varphi$ is the rate at which such a crowd can grow evenly. No real farm can start like this. A farm has whole numbers of rabbits, so one month divided by another is a fraction, and $\varphi$ is not a fraction, because $\sqrt5$ is none.
+
+But every start can be taken apart along the two eigenvectors. For the first page, $(1,0)$, take $c$ times $(\varphi,1)$ and $d$ times $(\psi,1)$. The lower numbers say $c+d=0$, so $d=-c$. The upper numbers say $c\varphi-c\psi=1$, and since $\varphi-\psi=\sqrt5$, this gives $c=1/\sqrt5$:
 
 $$\begin{pmatrix}1\\0\end{pmatrix}=\frac1{\sqrt5}\begin{pmatrix}\varphi\\1\end{pmatrix}-\frac1{\sqrt5}\begin{pmatrix}\psi\\1\end{pmatrix}$$
 
@@ -112,9 +114,9 @@ Nothing here depended on rabbits. Every rule of the form $a_{k+2}=p\,a_{k+1}+q\,
 | $a_{k+2}=a_{k+1}+2a_k$ | 0, 1, 1, 3, 5, 11 | 2 and −1 | $(2^k-(-1)^k)/3$ |
 | $a_{k+2}=4a_{k+1}-4a_k$ | 0, 1, 4, 12, 32, 80 | 2, twice | $k\,2^{k-1}$ |
 
-The second line belongs to rabbits that have two pairs of young each month. In their first year they come closer to Oliver's guess than his own rabbits did, for here the number $2$ is really the growth. The third line has a double eigenvalue with only one direction of eigenvectors. So one part is missing, and a factor $k$ comes in, as in tale 8.5.
+The second line belongs to rabbits that have two pairs of young each month. Its equation $\lambda^2-\lambda-2=0$ has the solutions $2$ and $-1$. So the formula must be $c\cdot2^k+d\cdot(-1)^k$, and the start gives $c$ and $d$. For $k=0$ the list has $0$, so $c+d=0$. For $k=1$ it has $1$, so $2c-d=1$. Hence $c=\tfrac13$ and $d=-\tfrac13$. Try $k=5$: $(32+1)/3=11$. Here Oliver would have been right about the growth, for in the long run these rabbits do double every month. The third line has a double eigenvalue with only one direction of eigenvectors. So one part is missing, and a factor $k$ comes in, as in tale 8.5.
 
-People use this for much more than hutches. How many ways are there to climb a staircase in steps of one and two? How large is a savings account when some money is paid in and the interest is added? How many young, grown and old fish will be in the lake? For three ages you take an arrow with three numbers. If the start has a part that belongs to the eigenvalue with the largest size, this part tells the fate. With a size above $1$ the numbers grow in the long run, and below $1$ they die out.
+People use this for much more than hutches. How many ways are there to climb a staircase in steps of one and two? How many young, grown and old fish will be in the lake? For three ages you take an arrow with three numbers. If the start has a part that belongs to the eigenvalue with the largest size, this part tells the fate. With a size above $1$ the numbers grow in the long run, and below $1$ they die out.
 
 ## What the notebook leaves out
 
@@ -122,7 +124,7 @@ If Edmund turns the handle for two years, the machine promises $46{,}368$ pairs.
 
 ## The road so far
 
-![Figure 6. From a rule that looks back to a formula that does not.](figs/06-en.svg)
+![Figure 6. The way from the rule of the farm to a formula for any month.](figs/06-en.svg)
 
 On the last page of the notebook, where there was no room for a cabbage, Edmund wrote:
 
@@ -180,11 +182,11 @@ Here $a_k$ is simply the number in place $k$ of the list. The formula says: rais
 3. Edmund's rule is changed: from now on, half of all pairs die each month before the count, young and old, after the births. By what number does the crowd grow in the long run?
 
 ::: {.answers}
-**Answers.** 1. With $w_n$ ways for $n$ stairs we have $w_n=w_{n-1}+w_{n-2}$, and $w_1=1$, $w_2=2$. So $w_3=3$, $w_4=5$, $w_5=8$. 2. The equation $\lambda^2-5\lambda+6=0$ has the solutions $2$ and $3$. The start $0,1$ gives $a_k=3^k-2^k$. 3. Write the young and the grown pairs into one arrow. The old rule sends $(y,g)$ to $(g,y+g)$, and this matrix has the eigenvalues $\varphi$ and $\psi$ as well. Now it is multiplied by $\tfrac12$, and so are its eigenvalues. The largest is $\varphi/2\approx0.81$. This is below $1$, and the farm dies out.
+**Answers.** 1. With $w_n$ ways for $n$ stairs we have $w_n=w_{n-1}+w_{n-2}$, and $w_1=1$, $w_2=2$. So $w_3=3$, $w_4=5$, $w_5=8$. 2. The equation $\lambda^2-5\lambda+6=0$ has the solutions $2$ and $3$. The start $0,1$ gives $a_k=3^k-2^k$. 3. Write the $y$ young and the $g$ grown pairs into one arrow $(y,g)$. By the old rule there are next month $g$ young pairs, one from each grown pair, and $y+g$ grown ones. The matrix of this is $\begin{pmatrix}0&1\\1&1\end{pmatrix}$, with the trace $1$ and the determinant $-1$, so its eigenvalues are again $\varphi$ and $\psi$. Now it is multiplied by $\tfrac12$, and so are its eigenvalues. The largest is $\varphi/2\approx0.81$. This is below $1$, and the farm dies out.
 :::
 
 ## History notes
 
-**Older than the rabbits.** In 1202 Leonardo of Pisa, whom we call Fibonacci, asked in his book *Liber abaci* how many pairs of rabbits come from one pair in a year, if the pair is kept in a place with a wall all round. The numbers are older than this question. About fifty years before, Gopala and Hemachandra had studied them in India, where they belong to the art of Sanskrit verse. A long syllable takes two beats and a short one takes one, so counting the rhythms of a line is the same as counting the ways up the stairs. The formula with $\sqrt5$ is called after Jacques Binet, who found it in 1843. By then the rabbits had been multiplying for more than six hundred years.
+**Older than the rabbits.** In 1202 Leonardo of Pisa, whom we call Fibonacci, asked in his book *Liber abaci* how many pairs of rabbits come from one pair in a year, if the pair is kept in a place with a wall all round. The numbers are older than this question. About fifty years before, Gopala and Hemachandra had studied them in India, where they belong to the art of Sanskrit verse. A long syllable takes two beats and a short one takes one, so counting the rhythms of a line is the same as counting the ways up the stairs. The formula with $\sqrt5$ is called after Jacques Binet, who gave it in 1843. By then the rabbits had been multiplying for more than six hundred years.
 
 *Source: MacTutor, "Leonardo Pisano Fibonacci" and "Jacques Philippe Marie Binet"; K. Gopalakrishnan, "Gopala-Hemachandra codes revisited", arXiv 2004.00821.*

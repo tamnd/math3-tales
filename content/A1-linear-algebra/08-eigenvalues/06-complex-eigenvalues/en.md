@@ -12,17 +12,17 @@ Every gate behind the station has a label with an equation, and the solutions of
 ::: {.verse}
 **Euclid at the Round Gate**
 
-| A cat who set out for his tea
-| Walked in at the gate, and said he:
-|     "I went in quite straight,
+| Said a cat who came out at a wall,
+| "There is no milk behind it at all.
+|     I went in quite straight,
 |     So it must be the gate
-| That has pointed the wrong way at me."
+| That is trying to make me look small."
 |
-| He tried it again, and went down
+| He tried it once more, and sat down
 | With his tail to the milk and a frown.
 |     A third, and a fourth,
 |     And his nose pointed north,
-| And he drank like a mayor in his gown.
+| And he drank like the mayor of the town.
 :::
 
 ## Nobody keeps his line
@@ -37,13 +37,13 @@ Now look at two passes together. They make a half turn, and a half turn sends ev
 
 ## One step above nought
 
-Where can such a number be? Draw the line of the ordinary numbers and put your finger on $1$. Multiplying by $-1$ carries it over to $-1$. You may think of this as a jump. You may also think of it as a half turn round $0$, and then it can be done in two halves. After the first half your finger is not on the line at all. It is one step above $0$. The number that lives there is called $i$.
+Where can such a number be? Draw the line of the ordinary numbers and put your finger on $1$. Multiplying by $-1$ carries it over to $-1$. It can get there by a half turn round $0$, and a half turn can be done in two halves. After the first half your finger has left the line and is one step above $0$. The number that lives there is called $i$.
 
 ![Figure 2. Multiplying by i is a quarter turn round 0. Two of them lead from 1 to −1, and four lead back to 1.](figs/02-en.svg)
 
-It is reached from $1$ by a quarter turn, and by one more you come to $-1$, so $i^2=-1$. No trick was needed. We only stopped insisting that all numbers must stand in one line. A **complex number** $a+bi$ is a point in the plane, $a$ steps to the right and $b$ steps up. You calculate with it as usual and write $-1$ wherever $i^2$ turns up. For example, $i\cdot(3+2i)=3i+2i^2=-2+3i$. The point $(3,2)$ has gone to $(-2,3)$, which is a quarter turn, as it should be.
+It is reached from $1$ by a quarter turn, and by one more you come to $-1$, so $i^2=-1$. We have only stopped asking that all numbers stand in one line. A **complex number** $a+bi$ is a point in the plane, $a$ steps to the right and $b$ steps up. You calculate with it as usual and write $-1$ wherever $i^2$ turns up. For example, $i\cdot(3+2i)=3i+2i^2=-2+3i$. The point $(3,2)$ has gone to $(-2,3)$, which is a quarter turn, as it should be.
 
-| Passes | Where Euclid looks | Number so far |
+| Passes | Where Euclid looks | All passes multiplied |
 |---:|---|---:|
 | 0 | north, to the milk | $1$ |
 | 1 | west, to the wall | $i$ |
@@ -63,17 +63,27 @@ What is an arrow with an $i$ in it? You cannot chalk it on the floor. But you ca
 
 $$\begin{pmatrix}1\\-i\end{pmatrix}=\mathbf p+i\,\mathbf q,\qquad\mathbf p=\begin{pmatrix}1\\0\end{pmatrix},\quad\mathbf q=\begin{pmatrix}0\\-1\end{pmatrix}$$
 
-Multiplying by $i$ gives $i\mathbf p-\mathbf q$. So the equation says two ordinary things: the gate sends $\mathbf p$ to $-\mathbf q$, and it sends $\mathbf q$ to $\mathbf p$. The two arrows hand their places on to each other. A complex eigenvector is a pair of real arrows that belong together, and together they span a plane that the machine keeps, although it keeps no line in it.
+The gate works on both parts, and this gives $R\mathbf p+i\,R\mathbf q$. Multiplying by $i$ gives $i\mathbf p+i^2\mathbf q$. The two must be the same:
+
+$$R\mathbf p+i\,R\mathbf q=-\mathbf q+i\,\mathbf p$$
+
+The parts without $i$ must agree, and so must the parts with $i$. So $R\mathbf p=-\mathbf q$ and $R\mathbf q=\mathbf p$, and these are two ordinary statements about chalk arrows. The two arrows hand their places on to each other. A complex eigenvector is a pair of real arrows that belong together, and together they span a plane that the machine keeps, although it keeps no line in it.
 
 ![Figure 3. The two real arrows inside the complex eigenvector. After one pass, q lies where p was, and p lies opposite the old q.](figs/03-en.svg)
 
-With $-i$ it is the same story in the other direction, with the arrow $(1,i)$. The two numbers are different, so the two arrows are independent, and the gate can be diagonalized if we allow complex numbers. We send in a real arrow, it is cut into two complex parts, and when the parts are put together again, everything with $i$ cancels. What comes out is real.
+With $-i$ it is the same story in the other direction, with the arrow $(1,i)$. The two numbers are different, so the two arrows are independent, and the gate can be diagonalized if we allow complex numbers. Send in a real arrow such as $(1,0)$. It is cut into two complex parts, one part is multiplied by $i$ and the other by $-i$, and then they are put together again:
+
+$$\begin{pmatrix}1\\0\end{pmatrix}=\tfrac12\begin{pmatrix}1\\-i\end{pmatrix}+\tfrac12\begin{pmatrix}1\\i\end{pmatrix}\quad\longrightarrow\quad\tfrac i2\begin{pmatrix}1\\-i\end{pmatrix}-\tfrac i2\begin{pmatrix}1\\i\end{pmatrix}=\begin{pmatrix}0\\1\end{pmatrix}$$
+
+Above stand $\tfrac i2-\tfrac i2=0$, and below $\tfrac12+\tfrac12=1$. The $i$ has cancelled, and what comes out is the real arrow to the north.
 
 ## Gates that turn and stretch
 
 The town has more round gates, and some of them change your size as well. They look like this, with two real numbers $a$ and $b$:
 
-$$C=\begin{pmatrix}a&-b\\b&a\end{pmatrix},\qquad\lambda=a\pm bi$$
+$$C=\begin{pmatrix}a&-b\\b&a\end{pmatrix}$$
+
+The equation on the label is $(\lambda-a)^2+b^2=0$. So $\lambda-a$ is a number whose square is $-b^2$, that is $bi$ or $-bi$, and the eigenvalues are $a+bi$ and $a-bi$, in short $a\pm bi$.
 
 The arrow $(1,0)$ goes to $(a,b)$, which is the point where the number $a+bi$ lives. Its distance from $0$ is $r=\sqrt{a^2+b^2}$, called the **modulus**, and the angle that it makes with the line of $1$ is $\theta$. The arrow $(0,1)$ goes to $(-b,a)$, which is $(a,b)$ after a further quarter turn. So the two short arrows are still at a right angle and still equally long. The whole square between them is turned by $\theta$ and made $r$ times as large in one piece, and every arrow is carried along with it.
 
@@ -83,7 +93,7 @@ The arrow $(1,0)$ goes to $(a,b)$, which is the point where the number $a+bi$ li
 | Carousel | $0.8\pm0.6i$ | 1 | 36.9° | 1 |
 | Shrinking gate | $0.6\pm0.6i$ | 0.849 | 45° | 0.27 |
 
-![Figure 4. The path of the arrow (1, 0) through three gates. It winds outwards when r is above 1, inwards when r is below 1, and stays on the circle when r is 1. The dashed circle has the radius 1, so the picture on the left is drawn much smaller.](figs/04-en.svg)
+![Figure 4. The path of the arrow (1, 0) through three gates, eight passes each. It winds outwards when r is above 1, inwards when r is below 1, and stays on the circle when r is 1. The dashed circle has the radius 1, so the picture on the left is drawn much smaller.](figs/04-en.svg)
 
 Oliver had expected that a complex eigenvalue always means going round in a circle. That is only so when $r=1$. Euclid was offered the shrinking gate with a fish behind it, and he declined.
 
@@ -93,9 +103,18 @@ Why does the number $a-bi$ always come with $a+bi$? Take the growing gate. Its l
 
 ![Figure 5. The eigenvalues of the three gates. Each has its twin under the line, and the dashed circle divides growing from shrinking.](figs/05-en.svg)
 
-Two things follow. If a machine has two rows, the sum of the pair is $2a$ and the product is $a^2+b^2$, so you can read both numbers from the trace and the determinant. And if the number of rows is odd, the pairs cannot use up all the eigenvalues. One at least must stay alone, and it is real. That is why every turning in space has an axis. Turn a ball by a quarter turn. The matrix has three rows, so one number at least is real. Multiplied together, the three numbers give the determinant. For a turning this is $1$, because it changes no volume and makes no mirror image. The pair has the product $a^2+b^2=1$, because no length changes. So the third number is $1$, and its line is the axis: every arrow on it stays where it is. Any other angle gives the same result. In a half turn the pair is $-1$ and $-1$, with the product $1$ again.
+If a machine has two rows and such a pair, the sum of the pair is $2a$ and the product is $a^2+b^2$. So you can read both numbers from the trace and the determinant.
 
-And no number is missing any more. With complex numbers, every machine with $n$ rows has exactly $n$ eigenvalues, if a number that solves the equation twice is counted twice. The proof of this belongs to another book.
+## Why every ball has an axis
+
+With complex numbers no eigenvalue is missing any more. Every machine with $n$ rows has exactly $n$ of them, if each is counted as often as its root occurs. The proof of this belongs to another book, but something nice follows from it. If the number of rows is odd, the pairs cannot use up all the eigenvalues. At least one must stay alone, and it is real. Now turn a ball in any way you like.
+
+1. The matrix of the turning has three rows, so it has three eigenvalues, a pair and one real number.
+2. Multiplied together, all three give the determinant (see tale 8.2). For a turning this is $1$, because no volume changes and nothing is reversed as in a mirror.
+3. The pair has the product $a^2+b^2=r^2$. A turning makes nothing longer or shorter, so $r=1$, and this product is $1$ as well.
+4. So the third number is $1$. Every arrow on its line stays where it is, and this line is the axis.
+
+In a half turn the pair is $-1$ and $-1$, two real numbers for once, but with the product $1$ again.
 
 ## A turn in disguise
 
@@ -107,15 +126,21 @@ Its trace is $0$ and its determinant is $-1+2=1$, so its label says $\lambda^2+1
 
 ![Figure 6. The machine L leads the arrow (1, 0) round in four passes. The path is a circle that has been pulled aslant.](figs/06-en.svg)
 
-It is the round gate, seen through a crooked window. The same holds for every real machine with two rows and a complex pair: describe it along the right two arrows, and it turns by $\theta$ and stretches by $r$.
+The same label need not mean the same machine, as we saw with two crates in tale 8.5. But this label names two different numbers, $i$ and $-i$. Two different numbers bring two independent eigenvectors, and so $L$ and $R$ have the same diagonal form. We can even see the gate inside $L$. The eigenvector $(2,1-i)$ belongs to $i$, and its parts are $\mathbf p=(2,1)$ and $\mathbf q=(0,-1)$. The machine sends $(2,1)$ to $(0,1)$, and it sends $(0,1)$ to $(-2,-1)$. The round gate does just this with $(1,0)$ and $(0,1)$. So $L$ is the round gate, seen through a crooked window.
+
+Every real machine with two rows and a complex pair can be treated in this way. Describe it along $\mathbf p$ and $-\mathbf q$, and it turns by $\theta$ and stretches by $r$.
 
 ## A swing that comes to rest
 
-A thing that swings gently is such a machine. A swing has a place and a speed. At the lowest point it has all its speed and no distance, a moment later all its distance and no speed. So the pair (place, speed) goes round and round, and since the air slows it down, it also shrinks. Suppose that in convenient units one second multiplies the pair by the matrix with the eigenvalues $\pm0.95i$. Then each second is a quarter turn, a whole swing takes four seconds, and after it the swing goes only $0.95^4\approx0.81$ times as far as before.
+A thing that swings gently is such a machine. A swing has a place and a speed. At the lowest point it has all its speed and no distance, a moment later all its distance and no speed. So the pair (place, speed) goes round and round, and since the air slows it down, it also shrinks. Suppose that in convenient units one second does this to the pair:
+
+$$\begin{pmatrix}0&0.95\\-0.95&0\end{pmatrix},\qquad\lambda=\pm0.95\,i$$
+
+Then each second is a quarter turn, a whole swing takes four seconds, and after it the swing goes only $0.95^4\approx0.81$ times as far as before.
 
 ![Figure 7. How far the swing is from the middle, second by second. The angle gives the time of one swing, and the modulus tells how fast it dies away.](figs/07-en.svg)
 
-It is the same with the string of a guitar, only faster. There the angle decides how high the note is, and the modulus how long it can be heard. Whoever builds a bridge calculates such pairs as well, and takes care that no modulus is above $1$.
+The string of a guitar does the same, only faster. The angle decides how high the note is, and the modulus how long it rings. Whoever builds a bridge calculates such pairs as well. No modulus may be above $1$, or the swinging would grow and grow.
 
 ## The road so far
 
@@ -137,12 +162,12 @@ Oliver opened the book again, crossed out "none" and wrote "$i$ and $-i$". Someb
 |     And where one goes, the two must go.
 |
 | "The angle tells how fast you spin,
-|     The modulus, if you grow or fade:
+|     And $r$ decides: you grow or fade.
 | Above one, out. Below one, in.
 |     At one, for ever on parade."
 :::
 
-So the gate does have its numbers. They were not on the line, and $i^4=1$ is the reason why Euclid gets his milk after four times. A farmer called Edmund had been waiting behind the cat with a notebook under his arm. He had started with a single pair of rabbits, he said, and he was not sure how many he had now. Did they keep a machine here that could tell him how many there would be in a year?
+So the gate does have its numbers, and $i^4=1$ is the reason why Euclid gets his milk after four times. A farmer called Edmund had been waiting behind the cat with a notebook under his arm. He had started with a single pair of rabbits, he said, and he was not sure how many he had now. Did they keep a machine here that could tell him how many there would be in a year?
 
 ## The mathematical secret
 
@@ -180,6 +205,6 @@ The sign $\pm$ means that there are two numbers, one with plus and one with minu
 
 ## History notes
 
-**A surveyor finds the place of i.** Caspar Wessel was a Norwegian who measured land and drew maps for the Danish Academy. He wrote a single mathematical paper. It was read to the Academy on 10 March 1797, not by himself, because he was not a member, and it was published in 1799. In it the complex numbers had for the first time a geometrical meaning. Jean Robert Argand found the same idea again in 1806, and because his work was the one that people read, the picture of the plane got his name. Wessel's paper was not noticed until 1895. So the step above nought had been drawn almost a hundred years before anybody thanked him for it, and he had come to it from the measuring of land.
+**A surveyor finds the place of i.** Caspar Wessel was a Norwegian who measured land and drew maps for the Danish Academy. He wrote a single mathematical paper. It was read to the Academy on 10 March 1797, not by himself, because he was not a member, and it was published in 1799. According to MacTutor it gave the complex numbers a geometrical meaning for the first time. Jean Robert Argand found the same idea again in 1806, and because his work was the one that people read, the picture of the plane got his name. Wessel's paper was not noticed until 1895. So the step above nought had been drawn almost a hundred years before anybody thanked him for it, and he had come to it from the measuring of land.
 
 *Source: MacTutor, "Caspar Wessel".*
