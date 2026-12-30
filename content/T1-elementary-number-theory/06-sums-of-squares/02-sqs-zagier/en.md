@@ -11,11 +11,11 @@ On evenings when there was no village to lay, Rennagrun built windmills. He told
 
 "It is only thirteen tiles," he said. "One can make three different mills from them, and I have made them all. There is one that I like best, because it stops being a mill."
 
-He moved the cat, laid the third mill and gave each sail a push, and Alice saw a floor of nine and a floor of four. Then she remembered the guests on their chairs, and all that multiplying in the air. Could the windmills themselves say why a prime that leaves $1$ is always a sum of two squares?
+He moved the cat, laid the third mill and gave each sail a push, and Alice saw a floor of nine and a floor of four. Then she remembered the guests on their chairs. Could the windmills themselves say why a prime that leaves $1$ is always a sum of two squares?
 
 ## A mill that stops being a mill
 
-This is how a windmill is made. In the middle there is a square floor with side $x$. At each of its four corners a sail begins. A sail is a rectangle that lies $y$ tiles along the middle and stands $z$ tiles out from it. All four sails are equal, and each one is the last one after a quarter turn. A sail may be longer than the middle, and then it sticks out over the corner.
+This is how a windmill is made. In the middle there is a square floor with side $x$. At each of its four corners a sail begins. A sail is a rectangle that lies $y$ tiles along the middle and stands $z$ tiles out from it. All four sails are equal, and each one is the previous one after a quarter turn. A sail may be longer than the middle, and then it sticks out over the corner.
 
 ![Figure 1. A windmill with the numbers x = 3, y = 4, z = 2. It has 9 tiles in the middle and 8 tiles in each sail, which makes 41.](figs/01-en.svg)
 
@@ -37,7 +37,7 @@ These are the three mills with $13$ tiles:
 | $(1,3,1)$ | $1$ | $4\times3$ | no |
 | $(3,1,1)$ | $9$ | $4\times1$ | yes |
 
-So the question has a new form. *Take a prime that leaves $1$ when it is divided by $4$. Is there always a mill with square sails among its mills?* Oliver went to fetch more tiles. He thought that they would have to look for such a mill each time, and that some prime with a bad character would hide it well. But one can know that something is there without looking for it, and the reason for this came in through the door just then, with cold fingers.
+So the question has a new form. *Take a prime that leaves $1$ when it is divided by $4$. Is there always a mill with square sails among its mills?* Oliver went to fetch more tiles. He thought that they would have to look for such a mill each time. But one can know that something is there without looking for it, and the reason for this came in through the door just then, with cold fingers.
 
 ## Nine gloves
 
@@ -65,11 +65,13 @@ And is the number of mills odd? For $13$ it is $3$. For another prime we would h
 
 ## The second dance: keep the outline
 
-Euclid found it. He had come back to his middle tile in the mill $(1,3,1)$, and then he stretched. A cat that stretches needs more than one tile. Rennagrun said sorry, rubbed out some chalk lines and drew new ones, and now the cat had a middle of three by three. The sails had become shorter. But no tile had moved, and the outline was the same.
+Euclid found it. He had come back to his middle tile in the mill $(1,3,1)$, and then he stretched. Rennagrun said sorry, rubbed out some chalk lines and drew new ones, and now the cat had a middle of three by three. The sails had become shorter. But no tile had moved, and the outline was the same.
 
-![Figure 5. One outline, two mills. On the left the middle has 1 tile and the sails have 3. On the right the middle has 9 tiles and the sails have 1.](figs/05-en.svg)
+![Figure 5. One outline, two mills. In the upper row the middle grows from 1 tile to 9. In the lower row it shrinks from 9 tiles to 1, and the new mill turns the other way round.](figs/05-en.svg)
 
-In the second dance, the partner of a mill is the other mill with the same outline. If the sails stick out far, one can make the middle larger. If the middle is large, one can make it smaller again and give the tiles to the sails. Here is the recipe, with an example from the mills with $17$ tiles:
+In the second dance, the partner of a mill is the other mill with the same outline, perhaps as a mirror image. If the sails stick out far, one can make the middle larger. If the middle is large, one can make it smaller again and give the tiles to the sails.
+
+The lower row of Figure 5 shows where the mirror comes in. The mill $(3,2,1)$ has a middle of nine tiles and thin sails. Draw a middle of one tile in the same outline, and the sails become two tiles thick, but now they turn the other way round. We agreed that a mirror image is the same mill, so the partner is $(1,2,2)$. Here is the recipe, with examples from the mills with $17$ tiles:
 
 | If | the new mill is | Example |
 |---|---|---|
@@ -77,13 +79,13 @@ In the second dance, the partner of a mill is the other mill with the same outli
 | $y-z<x<2y$ | $(2y-x,\ y,\ x-y+z)$ | $(3,2,1)\to(1,2,2)$ |
 | $x>2y$ | $(x-2y,\ x-y+z,\ y)$ | $(3,1,2)\to(1,4,1)$ |
 
-The first line and the last one undo each other, and the middle line undoes itself. In the middle line the new mill can turn the other way round, like a mirror image, but we agreed that this is the same mill. Two cases are missing. If $x=y-z$, the number of tiles is $(y-z)^2+4yz=(y+z)^2$, and that is a square. If $x=2y$, the number is a multiple of $4$. An odd prime is neither, so for our mills the recipe never fails.
+The first line and the last one undo each other, and the middle line, the one with the mirror, undoes itself. Two cases are missing. If $x=y-z$, the number of tiles is $(y-z)^2+4yz=(y+z)^2$, and that is a square. If $x=2y$, the number is a multiple of $4$. An odd prime is neither, so for our mills the recipe never fails.
 
-Who stays alone in this dance? A mill with $x=y$. Its sails are just as wide as its middle, so it is a cross, and a cross can be read in one way only. Its number of tiles is
+Who stays alone in this dance? The first line and the last one always change the middle, by $2z$ or by $2y$. In the middle line the new $x$ is $2y-x$, and that is the old $x$ only if $x=y$. Then $x-y+z=z$, and nothing changes at all. So a mill with $x=y$ is alone. Its sails are just as wide as its middle, so it is a cross. Its number of tiles is
 
 $$x^2+4xz=x\,(x+4z)$$
 
-Now $p$ is a prime, and if a prime is a product, then one factor is $1$. The factor $x+4z$ is too large for this. So $x=1$, and $1+4z=p$. This cross exists because $p$ leaves $1$, and there is only one of it. Both conditions have done their work in one line.
+Now $p$ is a prime, and if a prime is a product, then one factor is $1$. The factor $x+4z$ is too large for this. So $x=1$, and $1+4z=p$. There is such a cross because $p$ leaves $1$, and there is only one because $p$ is a prime.
 
 ## The proof on the floor
 
@@ -114,15 +116,15 @@ Oliver was not satisfied. A proof that says "there is one" and does not say whic
 
 But he could dance. He started at the cross, since it is the one mill that everybody knows. He danced the first dance, then the second, then the first again, and wrote down where he was.
 
-![Figure 6. The walk through the mills with 17 tiles. It begins at the cross and ends at the mill with square sails.](figs/06-en.svg)
+![Figure 6. The walk through the mills with 17 tiles. It begins at the cross and ends at the mill with square sails. In the last step the outline stays, but the new mill turns the other way round.](figs/06-en.svg)
 
-At each mill there is at most one partner in the first dance, and at most one in the second. So the walk never has a choice, and it can never come back to a mill it has already left, because both doors of that mill have been used. The number of mills is finite, so the walk must stop, at a mill that has no partner. In the second dance the cross is the only mill of this kind. So the walk stops in the first dance, at square sails. For $17$ it stops at $(1,2,2)$, and $17=1^2+4^2$. The proof is a method now, and Rennagrun can use it with a piece of chalk. For large loads it is a slow one: for $1{,}153$ tiles Oliver would have to dance $158$ times.
+At each mill there is at most one partner in the first dance, and at most one in the second. So the walk never has a choice. Think of a mill as a room with one door for each dance. The walk comes in through one door and goes out through the other, so both are used, and it can never come back. The number of mills is finite, so the walk must stop, at a mill that has no partner. In the second dance the cross is the only mill of this kind. So the walk stops in the first dance, at square sails. For $17$ it stops at $(1,2,2)$, and $17=1^2+4^2$. The proof is a method now, and Rennagrun can use it with a piece of chalk. For large loads it is a slow one: for $1{,}153$ tiles Oliver would have to dance $158$ times.
 
 And where does the walk go for $21$?
 
 ![Figure 7. The walk through the four mills with 21 tiles begins at one cross and ends at the other.](figs/07-en.svg)
 
-The two lonely crosses are the two ends of the same walk. So this is why a second cross spoils everything: it is where the walk goes instead.
+The two lonely crosses are the two ends of the same walk. The second cross spoils everything, because the walk ends there.
 
 ## The road so far
 
@@ -133,10 +135,10 @@ Rennagrun does not hide his windmills any more. When a load is a prime and leave
 ::: {.verse}
 **Nine Gloves**
 
-| When every glove has found its mate,
-|     The gloves upon the bench are even.
-| If one has come alone and late,
-|     You count them up, and there are seven.
+| Lay gloves in pairs along a line:
+|     They always make an even sum.
+| But if you count and there are nine,
+|     Then there is one whose mate won't come.
 |
 | So let the mills dance two by two:
 |     One cross is left without a friend.
@@ -183,10 +185,10 @@ What must you check yourself? First, that each new triple has positive numbers a
 
 ## History notes
 
-**A proof in one sentence.** In February 1990 the *American Mathematical Monthly* printed a proof by Don Zagier with the title "A one-sentence proof that every prime $p\equiv1\pmod4$ is a sum of two squares". The two dances are in that sentence, as formulas. The checks, he wrote, "are immediate and have been left to the reader". It made an older proof by Roger Heath-Brown shorter, which goes back to ideas of Joseph Liouville. The sentence has no windmills in it. Those came in 2007, when Alexander Spivak found the picture for a lecture with the name "Winged Squares". So the cat had to wait for seventeen years until the middle was large enough.
+**A proof in one sentence.** In February 1990 the *American Mathematical Monthly* printed a proof by Don Zagier with the title "A one-sentence proof that every prime $p\equiv1\pmod4$ is a sum of two squares". The two dances are in that sentence, as formulas. The checks, he wrote, "are immediate and have been left to the reader". It made an older proof by Roger Heath-Brown shorter, which goes back to ideas of Joseph Liouville. The sentence has no windmills in it. Those came in 2007, when Alexander Spivak found the picture for a lecture with the name "Winged Squares".
 
 *Source: D. Zagier, American Mathematical Monthly 97 (1990), p. 144; H. L. Chan, "Windmills of the minds", arXiv 2112.02556.*
 
-**The walk and the computer.** Zagier says himself that his proof does not show how to find the two squares. But the two involutions, used in turn, do lead there. Hing Lun Chan wrote the theorem, the windmills and the walk in the language of a proof assistant, a program that accepts no step without a reason. It was published in 2022. Such a program does not find a proof beautiful, and it leaves nothing to the reader. It asked for each of the immediate checks, and it got them.
+**The walk and the computer.** Zagier says himself that his proof does not show how to find the two squares. But the two involutions, used in turn, do lead there. Hing Lun Chan wrote the theorem, the windmills and the walk in the language of a proof assistant, a program that accepts no step without a reason. It was published in 2022. The program asked for each of the "immediate" checks.
 
 *Source: H. L. Chan, "Windmills of the minds: an algorithm for Fermat's two squares theorem", CPP 2022, arXiv 2112.02556.*

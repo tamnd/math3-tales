@@ -7,7 +7,7 @@ GREEN = '#398d76'
 TEXT = {
     'en': dict(
         middle='middle', along='y = 4 along the middle', out='z = 2 out', side='x = 3', total='9 + 4 · 8 = 41', mill='(3, 1, 1): 13 tiles', push='push', nine='9', four='4',
-        pairs='four pairs', lonely='one alone', partners='partners', alone='alone', same='same outline', one='1 + 4 · 3 = 13', two='9 + 4 · 1 = 13',
+        pairs='four pairs', lonely='one alone', partners='partners', alone='alone', same='same outline', mirror='mirror image', one='1 + 4 · 3 = 13', two='9 + 4 · 1 = 13',
         start='start', end='end', first='first dance', second='second dance', cross='cross', square='square sails',
         road=[('Windmill', 'middle and four sails'), ('Square sails', 'two square floors'), ('Pairs', 'even or odd'),
               ('Second dance', 'one cross alone: odd'), ('First dance', 'odd: somebody is alone'), ('The walk', 'finds the two floors')],
@@ -15,21 +15,21 @@ TEXT = {
                 'A windmill with a middle of nine tiles and four single tiles, and beside it a floor of nine and a floor of four',
                 'Nine gloves: four pairs and one glove that is alone',
                 'Two windmills whose sails turn into each other, and one windmill with square sails that does not change',
-                'The same outline twice: once with a middle of one tile and long sails, once with a middle of nine tiles and short sails, with a cat in each middle',
+                'The same outline twice: once with a middle of one tile and long sails, once with a middle of nine tiles and short sails, with a cat in each middle. Below, another outline twice: with a middle of nine tiles, and as a mirror image with a middle of one tile',
                 'Five windmills with 17 tiles in a row, joined in turn by the first and the second dance, from the cross to the mill with square sails',
                 'Four windmills with 21 tiles in a row, from one cross to another cross',
                 'Six steps: windmill, square sails, pairs, second dance, first dance, the walk']),
     'vi': dict(
         middle='sàn giữa', along='y = 4 nằm dọc sàn giữa', out='z = 2 vươn ra', side='x = 3', total='9 + 4 · 8 = 41', mill='(3, 1, 1): 13 viên', push='đẩy lại', nine='9', four='4',
-        pairs='bốn đôi', lonely='một chiếc lẻ', partners='nhảy với nhau', alone='đứng một mình', same='cùng đường viền', one='1 + 4 · 3 = 13', two='9 + 4 · 1 = 13',
+        pairs='bốn đôi', lonely='một chiếc lẻ', partners='nhảy với nhau', alone='đứng một mình', same='cùng đường viền', mirror='ảnh trong gương', one='1 + 4 · 3 = 13', two='9 + 4 · 1 = 13',
         start='bắt đầu', end='kết thúc', first='điệu thứ nhất', second='điệu thứ hai', cross='chữ thập', square='cánh vuông',
         road=[('Cối xay gió', 'sàn giữa và bốn cánh'), ('Cánh vuông', 'hai sàn vuông'), ('Ghép đôi', 'chẵn hay lẻ'),
-              ('Điệu thứ hai', 'một chữ thập: số lẻ'), ('Điệu thứ nhất', 'lẻ: có chiếc một mình'), ('Chuyến đi', 'tìm ra hai sàn')],
+              ('Điệu thứ hai', 'chỉ một chữ thập: số cối lẻ'), ('Điệu thứ nhất', 'lẻ: có chiếc đứng một mình'), ('Chuyến đi', 'tìm ra hai sàn')],
         titles=['Một chiếc cối có sàn giữa ba nhân ba và bốn cánh bốn nhân hai viên, kèm ba số đo',
                 'Một chiếc cối có sàn giữa chín viên và bốn viên lẻ, bên cạnh là một sàn chín viên và một sàn bốn viên',
                 'Chín chiếc găng tay: bốn đôi và một chiếc lẻ',
                 'Hai chiếc cối xoay cánh thì biến thành nhau, và một chiếc cối cánh vuông không thay đổi',
-                'Cùng một đường viền vẽ hai lần: một lần sàn giữa một viên và cánh dài, một lần sàn giữa chín viên và cánh ngắn, giữa mỗi sàn có một con mèo',
+                'Cùng một đường viền vẽ hai lần: một lần sàn giữa một viên và cánh dài, một lần sàn giữa chín viên và cánh ngắn, giữa mỗi sàn có một con mèo. Bên dưới, một đường viền khác vẽ hai lần: sàn giữa chín viên, và ảnh trong gương với sàn giữa một viên',
                 'Năm chiếc cối có 17 viên xếp hàng, nối nhau lần lượt bằng điệu thứ nhất và điệu thứ hai, từ hình chữ thập đến chiếc cối cánh vuông',
                 'Bốn chiếc cối có 21 viên xếp hàng, từ một hình chữ thập đến một hình chữ thập khác',
                 'Sáu bước: cối xay gió, cánh vuông, ghép đôi, điệu thứ hai, điệu thứ nhất, chuyến đi']),
@@ -125,15 +125,19 @@ def first_dance(t, num):
 
 
 def second_dance(t, num):
-    s, k = Sheet(700, 260), 36
-    for x, m, words in ((150, (1, 3, 1), t['one']), (550, (3, 1, 1), t['two'])):
-        mill(s, x, 105, k, m)
-        s.text(x, 224, '({}, {}, {})'.format(*m), bold=True)
-        s.text(x, 248, words)
-    s.add(kit.cat(150, 116, .38), kit.cat(550, 142, .95))
-    s.arrow(285, 105, 415, 105)
-    s.arrow(415, 122, 285, 122)
-    s.text(350, 90, t['same'])
+    s, k = Sheet(700, 478), 32
+    assert shape((1, 2, 2), True) == shape((3, 2, 1), False) != shape((1, 2, 2), False)
+    for x, y, m, mirror, words in ((150, 92, (1, 3, 1), False, t['one']), (550, 92, (3, 1, 1), False, t['two']),
+                                   (150, 332, (3, 2, 1), False, '9 + 4 · 2 = 17'), (550, 332, (1, 2, 2), True, '1 + 4 · 4 = 17')):
+        mill(s, x, y, k, m, mirror=mirror)
+        s.text(x, y + 108, '({}, {}, {})'.format(*m), bold=True)
+        s.text(x, y + 131, words)
+    s.add(kit.cat(150, 102, .34), kit.cat(550, 126, .85))
+    for y in (92, 332):
+        s.arrow(285, y, 415, y)
+        s.arrow(415, y + 17, 285, y + 17)
+        s.text(350, y - 15, t['same'])
+    s.text(350, 372, t['mirror'], ORANGE, bold=True)
     return s
 
 
@@ -156,7 +160,7 @@ def chain(t, p, ks, h, ends):
             s.text(step * i, y - 8 if low else y - 4, word, size=14)
             s.arrow(step * i - 26, y + 4, step * i + 26, y + 4, ORANGE if i % 2 else BLUE, 2.5)
     s.text(step / 2, h - 14, f"{t['start']}: {t['cross']}", size=15)
-    s.text(692, h - 14, f"{t['end']}: {ends}", at='end', size=15)
+    s.text(684, h - 14, f"{t['end']}: {ends}", at='end', size=15)
     return s
 
 

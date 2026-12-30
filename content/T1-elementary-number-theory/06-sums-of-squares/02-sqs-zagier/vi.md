@@ -7,11 +7,11 @@ by: "Vợ bác Rennagrun, người đã biết chuyện từ ba mươi năm nay"
 
 Chính giữa sàn là một viên gạch, và trên viên gạch có một con mèo đang nằm.
 
-Tối nào không có làng nào cần lát sàn, bác Rennagrun lại xếp cối xay gió. Bác giấu chuyện này với mọi người. Lệ làng đòi hình vuông, nên một thợ lát sàn lén chơi cối xay gió thấy mình có tội như kẻ săn trộm. Nhưng tối nay Alice và Oliver ra kho trả cái khay, thế là bắt gặp: một viên ở giữa, bốn cánh xung quanh, mỗi cánh dài ba viên. Trên viên giữa là Euclid, con mèo đã quyết định rằng chỗ ấy là của mình. Bác Rennagrun đỏ mặt. Bác xin lỗi hai bạn, rồi xin lỗi con mèo.
+Những tối không làng nào gọi, bác Rennagrun lại xếp cối xay gió. Bác giấu chuyện này với mọi người. Lệ làng đòi hình vuông, nên một thợ lát sàn lén chơi cối xay gió thấy mình có tội như kẻ săn trộm. Nhưng tối nay Alice và Oliver ra kho trả cái khay, thế là bắt gặp: một viên ở giữa, bốn cánh xung quanh, mỗi cánh dài ba viên. Trên viên giữa là Euclid, con mèo đã quyết định rằng chỗ ấy là của mình. Bác Rennagrun đỏ mặt. Bác xin lỗi hai bạn, rồi xin lỗi con mèo.
 
-"Có mười ba viên thôi mà," bác nói. "Từ ngần ấy gạch xếp được ba cối khác nhau, bác xếp đủ cả rồi. Có một cối bác thích nhất, vì xếp xong là thôi không còn cối xay nữa."
+"Có mười ba viên thôi mà," bác nói. "Từ ngần ấy gạch xếp được ba cối khác nhau, bác xếp đủ cả rồi. Có một cối bác thích nhất, vì đẩy một cái là nó hết làm cối xay."
 
-Bác nhấc con mèo ra, xếp chiếc cối thứ ba, rồi đẩy nhẹ từng cánh. Trước mắt cô bé Alice hiện ra một sàn chín viên và một sàn bốn viên. Cô nhớ lại những vị khách trên ghế, và bao nhiêu phép nhân diễn ra trên không trung. Liệu chính những chiếc cối này có thể cho biết vì sao số nguyên tố dư $1$ nào cũng là tổng của hai bình phương không?
+Bác nhấc con mèo ra, xếp chiếc cối thứ ba, rồi đẩy nhẹ từng cánh. Trước mắt cô bé Alice hiện ra một sàn chín viên và một sàn bốn viên. Cô nhớ lại những vị khách trên ghế. Liệu chính những chiếc cối xay này có thể cho biết vì sao số nguyên tố dư $1$ nào cũng là tổng của hai bình phương không?
 
 ## Chiếc cối thôi làm cối xay
 
@@ -37,7 +37,7 @@ Bây giờ hãy xem khi các cánh là hình vuông, tức là khi $y=z$. Ta có
 | $(1,3,1)$ | $1$ | $4\times3$ | không |
 | $(3,1,1)$ | $9$ | $4\times1$ | có |
 
-Câu hỏi nay có dạng mới. *Lấy một số nguyên tố chia cho $4$ dư $1$. Trong các cối của số ấy, có phải lúc nào cũng có một chiếc cánh vuông không?* Oliver đi lấy thêm gạch. Cậu nghĩ rằng gặp số nào cũng phải tìm từ đầu, và thế nào cũng có một số nguyên tố xấu tính giấu chiếc cối ấy thật kỹ. Nhưng ta có thể biết chắc là có một thứ mà không cần đi tìm. Lý do của chuyện đó vừa bước qua cửa, mười đầu ngón tay lạnh cóng.
+Câu hỏi nay có dạng mới. *Lấy một số nguyên tố chia cho $4$ dư $1$. Trong các cối của số ấy, có phải lúc nào cũng có một chiếc cánh vuông không?* Oliver đi lấy thêm gạch. Cậu nghĩ rằng gặp số nào cũng phải tìm từ đầu. Nhưng ta có thể biết chắc là có một thứ mà không cần đi tìm. Lý do của chuyện đó vừa bước qua cửa, mười đầu ngón tay lạnh cóng.
 
 ## Chín chiếc găng tay
 
@@ -49,7 +49,7 @@ Găng tay đi theo đôi. Thứ gì đi theo đôi thì có số lượng chẵn
 
 Điều này dùng được theo cả hai chiều. Nếu số lượng tất cả là lẻ thì số vật lẻ bạn cũng lẻ. Còn nếu tình cờ biết rằng có đúng một vật lẻ bạn, ta biết ngay số lượng tất cả là lẻ, dù chưa hề đếm.
 
-Vậy ta chỉ cần một quy tắc ghép mỗi chiếc cối với một bạn nhảy. Quy tắc phải công bằng: bạn nhảy của bạn nhảy tôi chính là tôi. Các nhà toán học gọi một quy tắc như thế là **phép đối hợp**. Cứ hình dung một điệu nhảy đôi, và chiếc cối nào phải nhảy với chính mình thì coi như đứng một mình. Những chiếc cối này biết hai điệu.
+Vậy ta chỉ cần một quy tắc ghép mỗi chiếc cối xay với một bạn nhảy. Quy tắc phải công bằng: tôi nhảy với ai thì người ấy nhảy với tôi. Các nhà toán học gọi một quy tắc như thế là **phép đối hợp**. Cứ hình dung một điệu nhảy đôi, và chiếc cối nào phải nhảy với chính mình thì coi như đứng một mình. Những chiếc cối này biết hai điệu.
 
 ## Điệu thứ nhất: xoay cánh
 
@@ -57,19 +57,21 @@ Trong điệu thứ nhất, mỗi cánh xoay một phần tư vòng quanh góc c
 
 $$(x,\ y,\ z)\longleftrightarrow(x,\ z,\ y)$$
 
-![Hình 4. Trong điệu thứ nhất, hai cối (3, 1, 2) và (3, 2, 1) nhảy với nhau. Cối cánh vuông xoay xong vẫn y nguyên, nên đứng một mình.](figs/04-vi.svg)
+![Hình 4. Trong điệu thứ nhất, hai cối xay (3, 1, 2) và (3, 2, 1) nhảy với nhau. Cối cánh vuông xoay xong vẫn y nguyên, nên đứng một mình.](figs/04-vi.svg)
 
-Ai đứng một mình ở điệu này? Chiếc cối xoay cánh rồi mà chẳng thay đổi gì, tức là chiếc cối có $y=z$. Đó đúng là những chiếc ta cần. Vậy nếu số cối có $p$ viên là số lẻ thì trong điệu thứ nhất phải có chiếc đứng một mình, và ta có hai sàn.
+Ai đứng một mình ở điệu này? Chiếc cối xay nào xoay cánh rồi mà chẳng thay đổi gì, tức là có $y=z$. Đó đúng là những chiếc ta cần. Vậy nếu số cối có $p$ viên là số lẻ thì trong điệu thứ nhất phải có chiếc đứng một mình, và ta có hai sàn.
 
 Mà số cối có lẻ không? Với $13$ thì có $3$ chiếc. Với số nguyên tố khác, ta sẽ phải đếm hết các cối, và việc đó cũng mệt chẳng kém gì đi tìm chiếc cánh vuông. Trừ khi có điệu thứ hai.
 
 ## Điệu thứ hai: giữ nguyên đường viền
 
-Người tìm ra điệu này là Euclid. Con mèo đã quay về viên giữa của chiếc cối $(1,3,1)$, rồi vươn vai. Mèo mà vươn vai thì một viên gạch không đủ. Bác Rennagrun nói xin lỗi, xóa mấy vạch phấn, kẻ mấy vạch mới, và thế là con mèo có một sàn giữa ba nhân ba. Các cánh ngắn lại. Nhưng không viên gạch nào xê dịch, và đường viền vẫn như cũ.
+Người tìm ra điệu này là Euclid. Con mèo đã quay về viên giữa của chiếc cối xay $(1,3,1)$, rồi vươn vai. Bác Rennagrun nói xin lỗi, xóa mấy vạch phấn, kẻ mấy vạch mới, và thế là con mèo có một sàn giữa ba nhân ba. Các cánh ngắn lại. Nhưng không viên gạch nào xê dịch, và đường viền vẫn như cũ.
 
-![Hình 5. Một đường viền, hai chiếc cối. Bên trái, sàn giữa có 1 viên và mỗi cánh 3 viên. Bên phải, sàn giữa có 9 viên và mỗi cánh 1 viên.](figs/05-vi.svg)
+![Hình 5. Một đường viền, hai chiếc cối xay. Ở hàng trên, sàn giữa nới từ 1 viên thành 9 viên. Ở hàng dưới, sàn giữa thu từ 9 viên còn 1 viên, và cánh của cối mới xoay theo chiều ngược lại.](figs/05-vi.svg)
 
-Trong điệu thứ hai, bạn nhảy của một chiếc cối là chiếc cối kia có cùng đường viền. Nếu các cánh thò ra xa, ta có thể nới sàn giữa cho rộng hơn. Nếu sàn giữa rộng, ta có thể thu hẹp lại và trả gạch cho các cánh. Dưới đây là công thức, với ví dụ lấy từ các cối có $17$ viên:
+Trong điệu thứ hai, bạn nhảy của một chiếc cối là chiếc cối kia có cùng đường viền, có khi phải soi qua gương. Nếu các cánh thò ra xa, ta có thể nới sàn giữa cho rộng hơn. Nếu sàn giữa rộng, ta có thể thu hẹp lại và trả gạch cho các cánh.
+
+Hàng dưới của Hình 5 cho thấy tấm gương có mặt ở đâu. Cối $(3,2,1)$ có sàn giữa chín viên và bốn cánh mỏng. Giữ nguyên đường viền mà kẻ sàn giữa một viên thì mỗi cánh dày thành hai viên, nhưng các cánh lại xoay theo chiều ngược. Ta đã giao hẹn rằng ảnh trong gương vẫn là cùng một chiếc, nên bạn nhảy là $(1,2,2)$. Dưới đây là công thức, với ví dụ lấy từ các cối có $17$ viên:
 
 | Nếu | thì cối mới là | Ví dụ |
 |---|---|---|
@@ -77,19 +79,19 @@ Trong điệu thứ hai, bạn nhảy của một chiếc cối là chiếc cố
 | $y-z<x<2y$ | $(2y-x,\ y,\ x-y+z)$ | $(3,2,1)\to(1,2,2)$ |
 | $x>2y$ | $(x-2y,\ x-y+z,\ y)$ | $(3,1,2)\to(1,4,1)$ |
 
-Dòng đầu và dòng cuối đảo ngược lẫn nhau, còn dòng giữa tự đảo ngược chính mình. Ở dòng giữa, cối mới có thể quay theo chiều ngược lại, như ảnh trong gương, nhưng ta đã giao hẹn rằng đó vẫn là cùng một chiếc. Còn thiếu hai trường hợp. Nếu $x=y-z$ thì số viên gạch là $(y-z)^2+4yz=(y+z)^2$, một số chính phương. Nếu $x=2y$ thì số ấy là bội của $4$. Một số nguyên tố lẻ không rơi vào trường hợp nào trong hai trường hợp này, nên với các cối của ta, công thức không bao giờ hỏng.
+Dòng đầu và dòng cuối đảo ngược lẫn nhau, còn dòng giữa, dòng có tấm gương, tự đảo ngược chính mình. Còn thiếu hai trường hợp. Nếu $x=y-z$ thì số viên gạch là $(y-z)^2+4yz=(y+z)^2$, một số chính phương. Nếu $x=2y$ thì số ấy là bội của $4$. Số nguyên tố lẻ không rơi vào trường hợp nào như thế, nên với các cối của ta, công thức không bao giờ hỏng.
 
-Ai đứng một mình ở điệu này? Chiếc cối có $x=y$. Cánh rộng đúng bằng sàn giữa, nên đó là một hình chữ thập, mà hình chữ thập thì chỉ có một cách nhìn. Số viên gạch là
+Ai đứng một mình ở điệu này? Dòng đầu và dòng cuối lúc nào cũng đổi sàn giữa, thêm $2z$ hoặc bớt $2y$. Ở dòng giữa, $x$ mới là $2y-x$, và nó chỉ bằng $x$ cũ khi $x=y$. Lúc đó $x-y+z=z$, nên không có gì thay đổi. Vậy chiếc cối có $x=y$ thì đứng một mình. Cánh của nó rộng đúng bằng sàn giữa, nên đó là một hình chữ thập. Số viên gạch là
 
 $$x^2+4xz=x\,(x+4z)$$
 
-Nhưng $p$ là số nguyên tố, và khi một số nguyên tố viết thành tích thì một thừa số phải bằng $1$. Thừa số $x+4z$ quá lớn, không thể bằng $1$. Vậy $x=1$ và $1+4z=p$. Hình chữ thập này có mặt vì $p$ dư $1$, và chỉ có một hình như thế. Cả hai điều kiện đã làm xong việc của mình trong một dòng.
+Nhưng $p$ là số nguyên tố, và khi một số nguyên tố viết thành tích thì một thừa số phải bằng $1$. Thừa số $x+4z$ quá lớn, không thể bằng $1$. Vậy $x=1$ và $1+4z=p$. Có hình chữ thập này vì $p$ dư $1$, và chỉ có một hình vì $p$ là số nguyên tố.
 
 ## Chứng minh nằm trên sàn
 
 Bây giờ cho hai điệu nhảy nối tiếp nhau.
 
-Trong điệu thứ hai, đúng một chiếc cối đứng một mình, đó là hình chữ thập. Vậy số cối là số lẻ.
+Trong điệu thứ hai, đúng một chiếc cối xay đứng một mình, đó là hình chữ thập. Vậy số cối là số lẻ.
 
 Sang điệu thứ nhất, số cối vẫn lẻ. Vậy ở đó phải có chiếc đứng một mình. Chiếc ấy có cánh vuông, và bốn cánh vuông ghép thành một sàn.
 
@@ -112,17 +114,17 @@ Số $21=3\times7$ không phải số nguyên tố nên có hai hình chữ th�
 
 Oliver chưa hài lòng. Một chứng minh chỉ nói "có một chiếc" mà không nói chiếc nào thì cậu thấy giống tấm bản đồ kho báu chỉ ghi mỗi chữ *có*. Thứ bảy này phải lát sàn, cậu cần chính chiếc cối ấy.
 
-Nhưng nhảy thì cậu biết. Cậu bắt đầu từ hình chữ thập, vì đó là chiếc cối ai cũng biết. Cậu nhảy điệu thứ nhất, rồi điệu thứ hai, rồi lại điệu thứ nhất, và ghi lại mình đang ở đâu.
+Nhưng nhảy thì cậu biết. Cậu bắt đầu từ hình chữ thập, vì đó là chiếc cối xay ai cũng biết. Cậu nhảy điệu thứ nhất, rồi điệu thứ hai, rồi lại điệu thứ nhất, và ghi lại mình đang ở đâu.
 
-![Hình 6. Chuyến đi qua các cối có 17 viên. Chuyến đi bắt đầu ở hình chữ thập và dừng ở chiếc cối cánh vuông.](figs/06-vi.svg)
+![Hình 6. Chuyến đi qua các cối có 17 viên. Chuyến đi bắt đầu ở hình chữ thập và dừng ở chiếc cối cánh vuông. Ở bước cuối, đường viền giữ nguyên nhưng cánh của cối mới xoay theo chiều ngược lại.](figs/06-vi.svg)
 
-Ở mỗi chiếc cối, điệu thứ nhất cho nhiều nhất một bạn nhảy, điệu thứ hai cũng vậy. Vì thế chuyến đi không bao giờ gặp ngã ba, và không thể quay lại một chiếc cối đã rời khỏi, vì cả hai cửa của chiếc ấy đều đã dùng rồi. Số cối là hữu hạn, nên chuyến đi phải dừng, ở một chiếc cối không có bạn nhảy. Trong điệu thứ hai, chỉ có hình chữ thập là như thế. Vậy chuyến đi dừng ở điệu thứ nhất, tại một chiếc cối cánh vuông. Với $17$, đó là $(1,2,2)$, và $17=1^2+4^2$. Chứng minh nay đã thành một phương pháp, bác Rennagrun dùng được với một mẩu phấn. Với số lớn thì phương pháp này chậm: có $1153$ viên, Oliver sẽ phải nhảy $158$ lần.
+Ở mỗi chiếc cối, điệu thứ nhất cho nhiều nhất một bạn nhảy, điệu thứ hai cũng vậy. Vì thế chuyến đi không bao giờ gặp ngã ba. Hãy hình dung mỗi chiếc cối là một căn phòng có hai cửa, mỗi điệu một cửa. Vào bằng cửa này, ra bằng cửa kia là hết cửa, nên không thể quay lại phòng cũ. Số cối là hữu hạn, nên chuyến đi phải dừng, ở một chiếc cối không có bạn nhảy. Trong điệu thứ hai, chỉ có hình chữ thập là như thế. Vậy chuyến đi dừng ở điệu thứ nhất, tại một chiếc cối cánh vuông. Với $17$, đó là $(1,2,2)$, và $17=1^2+4^2$. Chứng minh nay đã thành một phương pháp, bác Rennagrun dùng được với một mẩu phấn. Với số lớn thì phương pháp này chậm: có $1153$ viên, Oliver sẽ phải nhảy $158$ lần.
 
 Còn với $21$ thì chuyến đi dẫn về đâu?
 
 ![Hình 7. Chuyến đi qua bốn chiếc cối có 21 viên bắt đầu ở một hình chữ thập và dừng ở hình chữ thập kia.](figs/07-vi.svg)
 
-Hai hình chữ thập lẻ bạn là hai đầu của cùng một chuyến đi. Đó là lý do hình chữ thập thứ hai làm hỏng tất cả: chuyến đi rẽ về đấy mất rồi.
+Hai hình chữ thập lẻ bạn là hai đầu của cùng một chuyến đi. Hình chữ thập thứ hai làm hỏng tất cả, vì chuyến đi dừng ở đấy.
 
 ## Con đường đã đi
 
@@ -134,7 +136,7 @@ Bác Rennagrun không giấu cối xay gió nữa. Gặp xe gạch là số nguy
 **Chín chiếc găng tay**
 
 | Găng tay từng cặp sóng đôi,
-| Đếm lên số chẵn, chẳng rời một ai.
+| Đếm ra số chẵn, chẳng rời một ai.
 | Nếu mà đếm chín, thở dài:
 | Có người lẻ bạn đứng ngoài bậc thềm.
 |
@@ -183,10 +185,10 @@ Bạn cần tự kiểm tra những gì? Thứ nhất, bộ ba mới gồm toàn
 
 ## Ghi chú lịch sử
 
-**Chứng minh trong một câu.** Tháng 2 năm 1990, tạp chí *American Mathematical Monthly* in một chứng minh của Don Zagier với nhan đề nghĩa là "Chứng minh trong một câu rằng mọi số nguyên tố $p\equiv1\pmod4$ là tổng của hai bình phương". Hai điệu nhảy nằm trong câu ấy, dưới dạng công thức. Còn các bước kiểm tra thì ông viết là "thấy ngay được, và xin dành cho bạn đọc". Đó là bản rút gọn một chứng minh trước đó của Roger Heath-Brown, vốn bắt nguồn từ những ý tưởng của Joseph Liouville. Trong câu ấy chưa có cối xay gió nào. Đến năm 2007, Alexander Spivak mới tìm ra hình vẽ này cho một bài giảng mang tên "Những hình vuông có cánh". Vậy là con mèo phải chờ mười bảy năm mới có sàn giữa đủ rộng.
+**Chứng minh trong một câu.** Tháng 2 năm 1990, tạp chí *American Mathematical Monthly* in một chứng minh của Don Zagier nhan đề dịch ra là "Chứng minh trong một câu rằng mọi số nguyên tố $p\equiv1\pmod4$ là tổng của hai bình phương". Hai điệu nhảy nằm trong câu ấy, dưới dạng công thức. Còn các bước kiểm tra thì ông viết là "thấy ngay được, và xin dành cho bạn đọc". Đó là bản rút gọn một chứng minh trước đó của Roger Heath-Brown, vốn bắt nguồn từ những ý tưởng của Joseph Liouville. Trong câu ấy chưa có cối xay gió nào. Đến năm 2007, Alexander Spivak mới tìm ra hình vẽ này cho một bài giảng mang tên "Những hình vuông có cánh".
 
 *Nguồn: D. Zagier, American Mathematical Monthly 97 (1990), tr. 144; H. L. Chan, "Windmills of the minds", arXiv 2112.02556.*
 
-**Chuyến đi và chiếc máy tính.** Chính Zagier nói rằng chứng minh của ông không chỉ ra cách tìm hai bình phương. Nhưng nếu dùng luân phiên hai phép đối hợp thì ta đến được đó. Hing Lun Chan đã viết lại định lý, những chiếc cối và cả chuyến đi bằng ngôn ngữ của một trợ lý chứng minh, tức là một chương trình không chấp nhận bước nào thiếu lý do. Công trình được công bố năm 2022. Một chương trình như thế không biết khen chứng minh là đẹp, và cũng không dành lại gì cho bạn đọc. Bước nào "thấy ngay được" chương trình cũng đòi xem, và đã được xem đủ.
+**Chuyến đi và chiếc máy tính.** Chính Zagier nói rằng chứng minh của ông không chỉ ra cách tìm hai bình phương. Nhưng nếu dùng luân phiên hai phép đối hợp thì ta đến được đó. Hing Lun Chan đã viết lại định lý, những chiếc cối và cả chuyến đi bằng ngôn ngữ của một trợ lý chứng minh, tức là một chương trình không chấp nhận bước nào thiếu lý do. Công trình được công bố năm 2022. Bước nào "thấy ngay được", chương trình cũng đòi xem.
 
 *Nguồn: H. L. Chan, "Windmills of the minds: an algorithm for Fermat's two squares theorem", CPP 2022, arXiv 2112.02556.*
