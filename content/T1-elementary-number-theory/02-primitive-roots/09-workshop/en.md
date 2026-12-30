@@ -1,7 +1,7 @@
 ---
 title: The Yard after the Feast
 form: 2
-quote: "Before the feast I was round. Now I am a lesson."
+quote: "Before the feast I was round. Then somebody asked how many notches I could catch."
 by: "The ball of thread"
 ---
 
@@ -29,11 +29,11 @@ This is what comes out. Read it after your guess.
 | Steps of dancer 2 | 12 | 8 | 18 | 11 | **5** |
 | So many times shorter | 1 | 2 | 1 | 2 | 6 |
 
-The largest dial has the shortest way. On 31 stones he goes 1, 2, 4, 8, 16, and twice 16 is 32, which is 1 already. The size of the dial does not tell how long the way is. It only tells which lengths are possible, for the number of steps always divides the number in the second line. On 13 and 19 stones dancer 2 is a primitive root, on the other three he is not.
+The largest dial has the shortest way. On 31 stones he goes 1, 2, 4, 8, 16, and twice 16 is 32, which is 1 already. The size of the dial tells only which lengths are possible, for the number of steps always divides the number in the second line. On 13 and 19 stones dancer 2 is a primitive root, on the other three he is not.
 
 ### 2. Dealing cards home
 
-Take eight cards and lay them in a row in order: ace, 2, 3, up to 8. Now deal like this. The first four go to the left tray, the last four to the right tray, without changing their order. Then lay a new row, one card from the left, one from the right, one from the left, until both trays are empty. The row is now A, 5, 2, 6, 3, 7, 4, 8. Do the same with the new row, and once more. After the third time the cards are in order again.
+Take eight cards and lay them in a row in order: ace, 2, 3, up to 8. Now cut the row in the middle. Push the first four together and put them on the left tray as one packet, and the last four on the right tray, both face up and in the same order as before. Then lay a new row: the first card of the left packet, the first of the right one, the second of the left one, and so on, until both trays are empty. All this together is one deal. The row is now A, 5, 2, 6, 3, 7, 4, 8. Do the same with the new row, and once more. After the third time the cards are in order again.
 
 ![Figure 1. Eight cards and three deals. The ace and the 8 never move, and all the others come home together.](figs/02-en.svg)
 
@@ -45,11 +45,11 @@ How many deals will the full pack of 52 cards need? It has more than six times a
 
 Eight deals are enough. But if somebody has left the two jokers in the pack, one needs 52.
 
-To see the reason, count the places from 0, so that the ace lies at place 0. A card from the first half at place $k$ gets $k$ cards of its own tray in front of it, and as many of the other. So it comes to place $2k$. In a pack of 52 the second half begins at place 26. The card at place 26 comes to place 1, the one at 27 to place 3, and in general the card at $k$ comes to $2k-51$. But this is doubling and throwing away 51. The cards are dancer 2 on a dial with 51 stones, where each card starts on another stone. The card at place 1 is home when $2^s$ is 1 there, and then all the others are home too, because their places are multiplied by the same $2^s$. (The first and the last card never leave their places at all.) Now $2^8=256=5\cdot51+1$, and no smaller power will do. For 54 cards the dial has 53 stones, and there dancer 2 visits all 52.
+To see the reason, count the places from 0, so that the ace lies at place 0. A card from the first half at place $k$ gets $k$ cards of its own tray in front of it, and as many of the other. So it comes to place $2k$. In a pack of 52 the second half begins at place 26. The card at place 26 comes to place 1, the one at 27 to place 3, and in general the card at $k$ comes to $2k-51$. But this is doubling and throwing away 51. The cards are dancer 2 on a dial with 51 stones, where each card starts on another stone. After $s$ deals the card from place $k$ lies at place $2^s\cdot k$. As soon as $2^s$ is 1 on this dial, that is place $k$ again, for all the cards at the same time. (The first and the last card never leave their places at all.) Now $2^8=256=5\cdot51+1$, and no smaller power will do. For 54 cards the dial has 53 stones, and there dancer 2 visits all 52.
 
 ### 3. A thread on a paper plate
 
-Cut twelve notches in the rim of a paper plate, as on a clock, and number them from 0 to 11. Fix the end of a thread in notch 0. Then choose a step, say 5, and pull the thread each time five notches further: 5, 10, 3, 8 and so on, until it is back at 0. With step 5 one single thread catches all twelve notches, and a star appears. With step 3 it is back after four notches, and to catch the other eight one needs two more threads. For which steps is one thread enough?
+Cut twelve notches in the rim of a paper plate, as on a clock, and number them from 0 to 11. Fix the end of a thread in notch 0. Then choose a step, say 5, and pull the thread straight across the plate to the notch that is five further, and again and again: 5, 10, 3, 8 and so on, until it is back at 0. With step 5 one single thread catches all twelve notches, and a star appears. With step 3 it is back after four notches, and to catch the other eight one needs two more threads. For which steps is one thread enough?
 
 ![Figure 2. The same plate with the steps 5, 3 and 8. The thread begins at the orange notch.](figs/03-en.svg)
 
@@ -58,13 +58,15 @@ Cut twelve notches in the rim of a paper plate, as on a clock, and number them f
 | Notches on one thread | 12 | 6 | 4 | 3 | 12 | 2 |
 | Threads for all notches | 1 | 2 | 3 | 4 | 1 | 6 |
 
-The steps 7 to 11 give the same pictures as 5 to 1, wound the other way around. The number of threads is the greatest common divisor of the step and 12, so one thread is enough for the steps 1, 5, 7 and 11.
+The steps 7 to 11 give the same pictures as 5 to 1, wound the other way around. So step 8 in the picture is step 4 backwards.
 
-Now take a pencil and write beside the notches 0 to 11 the stones of dancer 2 on the dial of 13: 1, 2, 4, 8, 3, 6, 12, 11, 9, 5, 10, 7. Follow the thread with step 3 once more, and read the pencil numbers: 1, 8, 12, 5. That is the way of dancer 8, who stands beside notch 3. The thread with step 5 is the way of dancer 6, who visits everybody. The plate knows nothing of multiplication, and still it shows the way of each dancer on the thirteen stones.
+The last line is the greatest common divisor of the step and 12, and the jump rule says why. One thread catches as many notches as 12 divided by this common divisor. With step 3 these are $12:3=4$ notches, so one needs 3 threads for all twelve. One thread is enough for the steps 1, 5, 7 and 11.
+
+Now take a pencil and write beside the notches 0 to 11 the stones of dancer 2 on the dial of 13: 1, 2, 4, 8, 3, 6, 12, 11, 9, 5, 10, 7. Follow the thread with step 3 once more, and read the pencil numbers: 1, 8, 12, 5. That is the way of dancer 8, who stands beside notch 3. The thread with step 5 is the way of dancer 6, who visits everybody. So the plate shows the way of each dancer on the thirteen stones, for to go five notches further is to multiply by 6.
 
 ## Puzzles
 
-The first ones are easy. For the last three it is good to have a chair and a biscuit.
+The first ones are easy. From the fifth one on it is good to have a chair and a biscuit.
 
 1. On 17 stones dancer 2 comes home after 8 steps. On which stone is he after 100 beats?
 2. On a dial with $n$ stones, three or more, dancer $n-1$ begins to dance. How many steps does he need?
@@ -83,11 +85,11 @@ The first ones are easy. For the last three it is good to have a chair and a bis
 2. Two. His stone is one place before 0, so $n-1$ is $-1$, and $(-1)\cdot(-1)=1$. One step is not enough, because $n-1$ is not 1.
 3. The dial has 13 stones, so 12 deals. After six $2^6=64$ is 12, that is $-1$, and the card from place $k$ lies at place $13-k$. The twelve cards in the middle lie in the opposite order, and the first and the last lie where they were.
 4. $4\cdot10=40$ is 1, and dancer 1 needs one step. $9\cdot12=108$ is 4, and dancer 4 needs six. The rule "multiply the steps" is sure only if the two numbers of steps have no common divisor.
-5. Stone 10 has beat 10. Twice the beat of $x$ must be 10 or $10+12=22$, so it is 5 or 11, and the stones are 6 and 7. In the second one, 5 has beat 9 and 8 has beat 3. $9x$ must leave the remainder 3 when it is divided by 12, and this is so for $x=3$, $7$ and $11$.
+5. In the list stone 10 has beat 10. If $x$ has beat $i$, then $x^2$ has beat $2i$, counted on the clock with twelve beats. So $2i$ must be 10 or $10+12=22$. Then $i$ is 5 or 11, and the stones there are 6 and 7. In the second question 5 has beat 9, so $5^x$ has beat $9x$, and 8 has beat 3. So $9x$ must leave the remainder 3 when it is divided by 12, and this is so for $x=3$, $7$ and $11$.
 6. The number of steps divides 22, so it is 1, 2, 11 or 22. After 2 steps he is on $25-23=2$. After 4 he is on 4, after 8 on 16, and $11=8+2+1$, so after 11 he is on $16\cdot2\cdot5=160=6\cdot23+22$. He is home neither at 2 nor at 11, so he needs 22.
-7. For 7 dancer 10 needs six steps, so for 49 he needs a multiple of 6 that divides $\varphi(49)=42$, and that is 6 or 42. But $10^6=20408\cdot49+8$, so it is 42. For 77 he has one foot on 7 and one on 11, with six and two steps, so 6.
+7. If dancer 10 is home on the dial of 49, then he is home on the dial of 7 too, because 7 divides 49. On the dial of 7 he is home only at the multiples of 6. So on 49 he needs a multiple of 6 that divides $\varphi(49)=42$, and that is 6 or 42. But $10^6=20408\cdot49+8$, so it is 42. For 77 he has one foot on 7 and one on 11, with six and two steps, so 6.
 8. Those who can come home are not divisible by 2 or by 3. One foot is on the dial of 3, where the units are 1 and $-1$, the other on the dial of 8, where 1, 3, 5 and 7 all have the square 1. So both feet are home after two steps. On 48 stones it does not hold: $5^2=25$ is not 1.
-9. $2\cdot6\cdot7\cdot11=924=71\cdot13+1$, so 1. If $g$ is a primitive root, then the stone that undoes $g$ is one too, because it goes the same way backwards. The two are different, because otherwise $g^2=1$, and with $p-1>2$ units this is too early. So the primitive roots stand in pairs, and each pair gives 1.
+9. $2\cdot6\cdot7\cdot11=924=71\cdot13+1$, so 1. Now let $g$ be a primitive root for a prime $p$, and let $h$ be the stone that undoes it, so $g\cdot h=1$. Dancer $h$ takes back one step of $g$ at each beat, so he visits the same stones in the opposite order. He is a primitive root too. Could $g$ and $h$ be the same? Then $g^2=1$, and $g$ would be home after two steps, but he needs $p-1$ steps, and that is more than two. So the primitive roots stand in pairs $g$, $h$, and each pair gives 1.
 :::
 
 ## The notebook of the chapter
@@ -107,22 +109,22 @@ The first ones are easy. For the last three it is good to have a chair and a bis
 ::: {.verse}
 **The Yard after the Feast**
 
-| The cards came home in eight, no more,
-| The thread came home in three or four,
-| The dancer who had doubled long
-| Came home to stone one, like a song.
+| The cards were home in eight, no more,
+| One thread caught twelve, another four,
+| The dancer doubled, stone by stone,
+| Until he stood on One, alone.
 |
 | How far they go, how long they roam,
 | The dial does not say.
-| It says: all those who can come home
-| Come home by their own way.
+| It only says: they all get home
+| Who can undo their way.
 :::
 
 ## The next door
 
-Early in the morning Oliver went over the thirteen stones with a soup spoon and knocked on each of them. He had no plan. But some stones sounded clear, as if there was a cellar under them, and others sounded dull. The clear ones were 1, 3, 4, 9, 10 and 12.
+Early in the morning Oliver went over the thirteen stones with a soup spoon and knocked on each of them. He had no plan. But some stones sounded clear, because the ground was hollow under them, and others sounded dull. The clear ones were 1, 3, 4, 9, 10 and 12.
 
-Alice looked at the six numbers for a while. Then she took the rest of the chalk and multiplied each stone by itself.
+Whoever had built the yard had chosen just these six. Alice looked at the numbers for a while. Then she took the rest of the chalk and multiplied each stone by itself.
 
 ![Figure 3. The stones with a clear sound are blue. On the right each stone is multiplied by itself on the dial of thirteen.](figs/04-en.svg)
 
