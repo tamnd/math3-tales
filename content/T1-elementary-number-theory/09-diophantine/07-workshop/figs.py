@@ -36,7 +36,7 @@ def strings(t, num):
         s.dot(ox - r, oy, INK, 7)
         s.dot(px, py, ORANGE, 7)
         s.text((ox + px) / 2, oy + 21, a, bold=True, size=18)
-        s.text(px - 8, (oy + py) / 2 + 14, b, at='end', bold=True, size=18)
+        s.text(px + 8, (oy + py) / 2 + 14, b, at='start', bold=True, size=18)
         s.text(ox - r + 12, oy + 22, t['first'], at='start', size=15)
         s.text(ox, 292, t['slope'].format(slope.numerator, slope.denominator), bold=True)
     return s
