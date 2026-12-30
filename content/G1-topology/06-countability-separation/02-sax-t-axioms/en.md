@@ -9,7 +9,7 @@ It was nobody's fault. The two men lived in Fog Street, where the fog comes up f
 
 "The directory has no noses," said Professor Abel.
 
-That was the trouble. In Topolia the postman finds a person by the open districts, the neighbourhoods in which each resident has some room on all sides. And Fog Street had only two open districts: the empty one, and the whole street. Whatever district had Alfred in it, had Wilfred in it too.
+That was the trouble. In Topolia the postman finds a person by the open districts. Each town decides for itself which districts are open. The only law is that the empty district and the whole town are open, and that whatever is joined from open districts, or shared by two of them, is open again. And Fog Street had only these two: the empty one, and the whole street. Whatever district had Alfred in it, had Wilfred in it too.
 
 ![Figure 1. Fog Street. The only open district that is not empty holds both men. A dashed edge is the edge of an open district.](figs/01-en.svg)
 
@@ -60,7 +60,7 @@ For Fog Street that is the end of the story. If a town has only finitely many pe
 
 Beyond the tram stop lies a suburb with a house for each of the numbers $1,2,3$ and so on. It is a thrifty place: an open district may leave out only finitely many houses, or else it is empty. You can leave out any one house you like, so the suburb is $T_1$. Oliver thought that its postman must be the happiest in the land.
 
-He is the most famous. He walks from house $1$ to house $2$ to house $3$, and never turns back. Take any open district around Mrs Finch. It leaves out only finitely many houses, so some day he has passed the last of them, and from then on he never leaves her district again. By the rule of the last tale, he **converges** to Mrs Finch. By the same reasoning he converges to the baker, and to everybody else. One single walk arrives at every house in the suburb.
+The man could not even say where he was going. He walks from house $1$ to house $2$ to house $3$, and never turns back. Take any open district around Mrs Finch. It leaves out only finitely many houses, so some day he has passed the last of them, and from then on he never leaves her district again. That is what it means that a walk, a sequence of points, **converges** to Mrs Finch. By the same reasoning he converges to the baker, and to everybody else. One single walk arrives at every house in the suburb.
 
 ![Figure 4. Two open districts of the suburb. Each leaves out a few houses, and no two that are not empty can avoid each other: here houses 1, 4, 6 and all from 9 on are in both.](figs/04-en.svg)
 
@@ -70,27 +70,27 @@ The two districts of two neighbours always meet, and that is the reason. So the 
 
 ## Districts that do not want to meet
 
-Now it was no longer only about persons. Whole groups had begun to complain about each other, and a group that wants a fence must be closed. The council wrote two more tests.
+Now it was no longer only about persons. Whole groups had begun to complain about each other. The council heard only closed groups (the next tale shows why), and it wrote two more tests.
 
-A space is **regular** if it is $T_1$ and each point $x$ and each closed set $F$ without $x$ have open sets around them with no common point. It is **normal** if it is $T_1$ and any two closed sets $F$ and $G$ with no common point have such open sets.
+A space is **regular** if it is $T_1$ and each point $x$ and each closed set $F$ without $x$ have open sets around them with no common point. It is **normal** if it is $T_1$ and any two closed sets $F$ and $G$ with no common point have such open sets. On Long Street, the street with a house for each real number, the house $0$ and the closed group $[1,2]$ get $(-0.5,\ 0.5)$ and $(0.5,\ 2.5)$. A second closed group $[3,4]$ gets $(2.5,\ 4.5)$, and it does not meet the district of $[1,2]$ either.
 
 ![Figure 6. On the left the test of a regular space, a point and a closed set. On the right the test of a normal space, two closed sets. Solid edges are closed, dashed edges are open.](figs/06-en.svg)
 
-Why does $T_1$ stand there again? Oliver called it a waste of ink. Then try the two tests on Fog Street as it was in the old days. The closed sets there are nobody and everybody. There is no point outside "everybody" and no second group to be parted from it, so there is nothing to separate, and Fog Street passes both tests without lifting a finger. It would have won a medal for normality. So here, as in the handbook that these tales follow, $T_1$ is a part of regular and a part of normal. Some books use the two words for the test alone. It is wise to look at the first page.
+Why does $T_1$ stand there again? Oliver called it a waste of ink. Then try the two tests on Fog Street as it was in the old days. The closed sets there are nobody and everybody. There is no point outside "everybody" and no second group to be parted from it, so there is nothing to separate, and Fog Street passes both tests without lifting a finger. It would have won a medal for normality. So here, as in the handbook that these tales follow, $T_1$ is a part of regular and a part of normal. Some books use the two words for the test alone.
 
 With $T_1$ on board, each step contains the ones below. Points are closed, so the test for two closed sets includes the test for a point and a closed set, and this includes the test for two points.
 
 ## The trombone at number 0
 
-Does it also go up by itself? Any two persons can be kept apart on Long Street, the street with a house for each real number. A trombonist lives at number $0$. The guild of the light sleepers lives at $1,\frac12,\frac13,\frac14$ and so on, for ever closer to the trombone. So the sleepers asked the council for a favour, and got it: besides the old open districts, each old interval with the sleepers taken out is now also open, and so are all unions of these.
+Does it also go up by itself? Any two persons can be kept apart on Long Street. A trombonist lives at number $0$. The guild of the light sleepers lives at $1,\frac12,\frac13,\frac14$ and so on, for ever closer to the trombone. So the sleepers asked the council for a favour, and got it. All old open districts stay open. New ones come from the old intervals: take the houses of the guild out of an interval, and what is left counts as open too. For example, $(-0.3,\ 0.3)$ without $\frac14,\frac15,\frac16,\ldots$ is now open. And so is every union of old and new ones.
 
 All the old districts are still there, so the street is still Hausdorff. And the sleepers have become a closed set, because everybody else together is now open. The trombonist is not one of them. Can we part him from the guild?
 
-His district $U$ must hold an interval around $0$, perhaps without its sleepers. Say it holds $(-0.3,\ 0.3)$ without them. The guild's district $V$ must hold the sleeper at $\frac14$. No district without sleepers is of any use to a sleeper, so $V$ holds a whole old interval around $\frac14$, perhaps only $(0.24,\ 0.26)$. But the house $0.255$ belongs to no sleeper, and so it lies in $U$ and also in $V$.
+His district $U$ must hold an interval around $0$, perhaps without its sleepers. Say it holds $(-0.3,\ 0.3)$ without them. The guild's district $V$ must hold the sleeper at $\frac14$. The new intervals have no sleepers in them, so none of them holds him, and $V$ must hold a whole old interval around $\frac14$, perhaps only $(0.24,\ 0.26)$. But the house $0.255$ belongs to no sleeper, and so it lies in $U$ and also in $V$.
 
-![Figure 7. The trombonist at 0 and the light sleepers. The district U may leave out each sleeper, but the district V needs some room around each of them, and there the two meet.](figs/07-en.svg)
+![Figure 7. The trombonist at 0 and the first twelve light sleepers. The district U may leave out each sleeper, but the district V needs some room around each of them, and there the two meet.](figs/07-en.svg)
 
-However small a district the trombonist chooses, some sleeper $\frac1n$ lies between its ends, and the same thing happens there. The street is Hausdorff and not regular. Every light sleeper can be protected from the trombone, and the guild cannot.
+However small a district the trombonist chooses, some sleeper $\frac1n$ lies between its ends, and the same thing happens there. The street is Hausdorff and not regular. Each light sleeper alone can be protected from the trombone, but the whole guild at once cannot.
 
 ## The road so far
 
@@ -100,18 +100,18 @@ Each step of the ladder now has a town that stops on it. The one that is regular
 
 | Step | What can be kept apart | Who stops here |
 |---|---|---|
-| Below the ladder | nothing | Fog Street in the old days |
+| Below the ladder | not even one of two points, for some two of them | Fog Street in the old days |
 | $T_0$ | one of two points, we cannot choose which | Fog Street with one plate |
 | $T_1$ | each of two points, but their districts may meet | The suburb |
 | Hausdorff, $T_2$ | any two points | The street of the trombone |
 | Regular | a point and a closed set | The two clocks of tale 6.4 |
-| Normal | two closed sets | This is the top: Long Street |
+| Normal | two closed sets | This is the top: Long Street, as tale 6.3 shows |
 
 ::: {.verse}
 **The Ladder**
 
-| On T nought, one of two gets out,
-|     On T one, either can.
+| On step T nought just one gets out,
+|     On T one either can.
 | On Hausdorff's step two hedges grow,
 |     One round each single man.
 |
@@ -122,11 +122,11 @@ Each step of the ladder now has a town that stops on it. The one that is regular
 |
 | And on the ground in Fog Street sit
 |     Two men with cups of tea,
-| Whom nobody can tell apart.
-|     And neither, he says, can he.
+| The postman asks which one is which,
+|     And both of them say: "Me."
 :::
 
-The aunt, by the way, now had two people who answered her letters. She had always thought that Wilfred's handwriting changed with the weather.
+The aunt, by the way, soon missed something. All her answers now came in one hand, and she had always thought that Wilfred's handwriting changed with the weather.
 
 When they came back to the post office, a brick lay on the counter, and there was a hole in the window. Round the brick was a paper: *To the blacksmiths. We wish to sleep. The astronomers.* Here were two whole closed sets with no common person. In which towns can one be certain that there is a fence between them?
 
@@ -148,7 +148,7 @@ When they came back to the post office, a brick lay on the counter, and there wa
 
 How to read the signs: $U\ni x$ is $x\in U$ read from the other side, "the set $U$ holds $x$". $x\notin F$ says that $x$ is not in $F$. $V\supseteq F$ says that $V$ holds all of $F$. $U\cap V$ is the part that $U$ and $V$ share, and $\varnothing$ is the empty set.
 
-There is a second way to say regular, and it is handy in proofs. A $T_1$ space is regular exactly when each point $x$ with an open set $U$ around it has a smaller open set $V$ around it with $x\in V\subseteq\overline V\subseteq U$: a hedge inside the hedge, whose closure still fits. For a normal space the same is true with a closed set in the place of $x$.
+There is a second way to say regular, and it is handy in proofs. A $T_1$ space is regular exactly when each point $x$ with an open set $U$ around it has a smaller open set $V$ around it with $x\in V\subseteq\overline V\subseteq U$: a hedge inside the hedge, whose closure still fits. (Put everybody outside $U$ into the test as the closed set $F$.) For a normal space the same is true with a closed set in the place of $x$.
 
 ## Alice's notebook
 
@@ -158,7 +158,7 @@ There is a second way to say regular, and it is handy in proofs. A $T_1$ space i
 | $T_1$ | Each person can be left out | Make each point a closed set |
 | Hausdorff | Two hedges round two men | A walk arrives at one place at most |
 | Regular | One sleeper and a noisy crowd | Fit a smaller closure inside each open set |
-| Normal | Two crowds, two fences | Prepare the way for paintings between black and white |
+| Normal | Two crowds, two fences | Part any two closed sets that share no point |
 | $T_1$ inside regular and normal | Fog Street gets no medal | Make the ladder a ladder |
 
 ## Think about it
@@ -173,10 +173,10 @@ There is a second way to say regular, and it is handy in proofs. A $T_1$ space i
 
 ## History notes
 
-**A letter with two meanings.** The names $T_0$ to $T_4$ look like a good filing system, and they are not quite one. The trouble begins on the fourth step. For some authors "regular" and "$T_3$" are the same thing, for others $T_3$ means regular and $T_1$, and for a third group regular means $T_3$ and $T_1$. The *Encyclopedia of Mathematics* warns its readers that there is no single convention, and it names a textbook for each of the three. The step $T_0$ is called after Andrey Kolmogorov, and $T_2$ after Felix Hausdorff. So a committee can repair Fog Street, but not the names of the repairs.
+**A letter with two meanings.** The names $T_0$ to $T_4$ look like a good filing system, with $T_3$ for regular and $T_4$ for normal, and they are not quite one. The trouble begins with $T_3$. For some authors "regular" and "$T_3$" are the same thing, for others $T_3$ means regular and $T_1$, and for a third group regular means $T_3$ and $T_1$. The *Encyclopedia of Mathematics* warns its readers that there is no single convention, and it names a textbook for each of the three. The step $T_0$ is called after Andrey Kolmogorov, and $T_2$ after Felix Hausdorff. So a committee can repair Fog Street, but not the names of the repairs.
 
 *Source: Encyclopedia of Mathematics, "Separation axiom" and "Kolmogorov space".*
 
-**Two hedges from the start.** When Felix Hausdorff set down his laws for a space in 1914, one of them was that two different points have neighbourhoods without a common point. So Fog Street was not a space for him at all, and neither was the suburb. The weaker and the stronger steps came in the years after, when people began to study places without a ruler. Hausdorff was a professor in Bonn. In 1935 a law of the Nazi regime forced him out because he was a Jew. He went on working, but his results could no longer be printed in Germany. In January 1942, when he was to be interned, he, his wife and her sister took their own lives. The third step of the ladder bears his name.
+**Two hedges from the start.** When Felix Hausdorff set down his laws for a space in 1914, one of them was that two different points have neighbourhoods without a common point. So Fog Street was not a space for him at all, and neither was the suburb. The weaker and the stronger steps came in the years after, when people began to study places without a ruler. Hausdorff was a professor in Bonn. In 1935 a law of the Nazi regime forced him out because he was a Jew. He went on working, but his results could no longer be printed in Germany. In January 1942, when he was to be interned, he, his wife and her sister took their own lives.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Felix Hausdorff", MacTutor History of Mathematics; Math 3.0 Handbook, G1, notes to Chapter 6.*

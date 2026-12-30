@@ -25,16 +25,16 @@ TEXT = {
     'vi': dict(
         ask='Alfred hay Wilfred?', only='khu phố mở duy nhất có người ở', panels=['ngày xưa', 'một tấm biển', 'hai tấm biển'], yes='có', no='không',
         others='mỗi người khác có một khu không chứa y', rest='mọi người trừ y: mở', one='một mình y: đóng', houses='nhà', both='cả hai', from9='và mọi nhà từ 9 trở đi',
-        walk='chuyến đi', regular='chính quy (gồm cả T₁)', normal='chuẩn tắc (gồm cả T₁)', far='Con phố', near='Đoạn từ 0,24 đến 0,26, nhìn thật gần', sleepers='người tỉnh ngủ', trombone='kèn trombone',
+        walk='chuyến đi', regular='chính quy (gồm cả T₁)', normal='chuẩn tắc (gồm cả T₁)', far='Con phố', near='Đoạn từ 0,24 đến 0,26, nhìn thật gần', sleepers='người thính ngủ', trombone='kèn trombone',
         steps=['', 'T₀', 'T₁', 'Hausdorff', 'chính quy', 'chuẩn tắc'],
-        towns=[('phố Sương Mù', 'ngày xưa'), ('phố Sương Mù', 'có một biển'), ('vùng ngoại ô', ''), ('con phố có', 'cây kèn'), ('hai chiếc đồng', 'hồ (truyện 6.4)'), ('phố Dài', '')],
+        towns=[('phố Sương Mù', 'ngày xưa'), ('phố Sương Mù', 'có một tấm biển'), ('vùng ngoại ô', ''), ('con phố có', 'cây kèn'), ('hai chiếc', 'đồng hồ (6.4)'), ('phố Dài', '')],
         titles=['Hai người đàn ông cùng áo cùng mũ trên phố sương mù, trong một viền nét đứt, và ông Edmund đang phân vân',
                 'Ba khung có hai, ba và bốn khu mở của ông Alfred và ông Wilfred, cùng câu trả lời cho T0 và T1',
                 'Bên trái, sáu người quanh y, mỗi người trong một khu nét đứt không chứa y. Bên phải, hợp của chúng là mọi người trừ y',
                 'Ba hàng nhà số 1 đến 13: hàng đầu bỏ nhà 2 và 5, hàng thứ hai bỏ nhà 3, 7 và 8, hàng thứ ba là các nhà thuộc cả hai',
                 'Hai vòng tròn nét đứt không gặp nhau. Những bước có số của chuyến đi vào vòng quanh x rồi ở lại đó',
                 'Trái: một điểm và một tập đóng trong hai khu nét đứt. Phải: hai tập đóng trong hai khu nét đứt',
-                'Trục số có cây kèn ở 0 và người tỉnh ngủ ở 1, 1/2, 1/3 và cứ thế. Khu U và khu V gặp nhau gần mỗi người ở bên trái 0,3. Phía dưới, chỗ 1/4 được phóng to',
+                'Trục số có cây kèn ở 0 và người thính ngủ ở 1, 1/2, 1/3 và cứ thế. Khu U và khu V gặp nhau gần mỗi người ở bên trái 0,3. Phía dưới, chỗ 1/4 được phóng to',
                 'Cầu thang sáu mức, từ phố Sương Mù dưới đất đến phố Dài trên đỉnh']),
 }
 OPEN = 'stroke-dasharray="7 6"'
@@ -186,14 +186,14 @@ def sleepers(t, num):
         return x0 + unit * float(v)
     s.text(16, 26, t['far'], at='start', bold=True)
     line, high = 178, 28
-    names = [n for n in range(1, 60)]
+    names = [n for n in range(1, 13)]
     gap = {n: min(.012, .3 / (n * (n + 1))) for n in names}
     s.rect(at(-EPS), 52, at(EPS) - at(-EPS), high, BLUE, opacity=.18)
     s.path(f'M{at(-EPS)} 52H{at(EPS)}V{52 + high}H{at(-EPS)}z', stroke=BLUE, width=1.6, extra='stroke-dasharray="5 5"')
     for n in names:
-        if 1 / n < EPS and n < 30:
+        if 1 / n < EPS:
             s.line(at(1 / n), 52, at(1 / n), 52 + high, '#fff', 2.2)
-        w = max(gap[n] * unit, .5)
+        w = max(gap[n] * unit, .8)
         s.rect(at(1 / n) - w, 100, 2 * w, high, ORANGE, opacity=.45)
         if n < 5:
             s.path(f'M{at(1 / n) - w:.1f} 100h{2 * w:.1f}v{high}h{-2 * w:.1f}z', stroke=ORANGE, width=1.4, extra='stroke-dasharray="3 3"')
@@ -202,7 +202,10 @@ def sleepers(t, num):
     s.arrow(30, line, 690, line, GREY, 1.5, head=8)
     s.line(at(COMMON), 44, at(COMMON), 134, INK, 1.8, '2 4')
     for n in names:
-        s.dot(at(1 / n), line, ORANGE, 6 if n < 9 else 4)
+        s.dot(at(1 / n), line, ORANGE, 6 if n < 6 else 3)
+    for x in (.018, .036, .054):
+        s.dot(at(x), 114, ORANGE, 1.6)
+        s.dot(at(x), line, ORANGE, 1.6)
     s.dot(at(0), line, BLUE, 7)
     trombone(s, 160, 146, .8)
     s.text(16, 152, t['trombone'], at='start', size=14)
