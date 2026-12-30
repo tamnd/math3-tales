@@ -1,4 +1,4 @@
-"""The numbers of T1 5.8: the drawer and its hoops, one card at a time, the hoop for 4, three ladders and the rings of four beads."""
+"""The numbers of T1 5.8: the drawer and its hoops, one card at a time, the hoop for 4 and the rings of four beads."""
 from itertools import combinations, product
 from math import comb, gcd, prod
 
@@ -36,14 +36,6 @@ def free(n, hoops=HOOPS):
     return [c for c in range(1, n + 1) if all(c % h for h in hoops)]
 
 
-def stamps(steps, below):
-    """The stamps of an ordered set with a lowest step: it gets 1, and each other step makes the sum of all below and itself 0."""
-    out = {}
-    for x in steps:
-        out[x] = -sum(out[y] for y in out if below(y, x)) if out else 1
-    return out
-
-
 def mu(n):
     p, sign = 2, 1
     while n > 1:
@@ -77,9 +69,6 @@ def unchanged(n, k, a=2):
 
 RINGS = rings(4)
 CUTS = {r: len({turn(r, k) for k in range(4)}) for r in RINGS}
-LADDER = stamps((1, 2, 3, 4, 5), lambda y, x: y < x)
-SETS = stamps(choices(HOOPS), lambda y, x: set(y) < set(x))
-TWELVE = stamps(divisors(12), lambda y, x: x % y == 0 and y < x)
 
 
 if __name__ == '__main__':
@@ -105,10 +94,6 @@ if __name__ == '__main__':
     # the hoop for 4 changes nothing
     assert len(called(360, (4,))) == len(called(360, (2, 4))) == 90 and left(360, (2, 3, 4, 5)) == 96
     assert all(len(called(360, (*c, 4))) == len(called(360, (*c, 2, 4))) for c in choices((3, 5)))
-    # three ladders
-    assert list(LADDER.values()) == [1, -1, 0, 0, 0]
-    assert all(v == (-1) ** len(c) for c, v in SETS.items())
-    assert TWELVE == {d: mu(d) for d in divisors(12)} == {1: 1, 2: -1, 3: -1, 4: 0, 6: 1, 12: 0}
     # rings of four and of six beads
     assert len(RINGS) == 6 and 2 ** 4 // 4 == 4 and sorted(CUTS.values()) == [1, 1, 2, 4, 4, 4]
     assert [unchanged(4, k) for k in range(4)] == [16, 2, 4, 2] and (16 + 2 + 4 + 2) // 4 == 6

@@ -57,10 +57,11 @@ if __name__ == '__main__':
     assert all(abs(folded(x) / x / log(x) - 1) <= 1 / log(x) for x in range(2, 3000))
     gaps = [harmonic(x) - log(x) for x in (1, 10, 100, 1000)]
     assert [round(g, 3) for g in gaps] == [1, .626, .582, .578] and round(GAMMA, 3) == .577 and round(1 - GAMMA, 3) == .423
-    assert all(GAMMA < harmonic(x) - log(x) < GAMMA + 1 / x for x in range(1, 2000)) and round(GAMMA - (1 - GAMMA), 3) == .154
+    assert all(GAMMA < harmonic(x) - log(x) < GAMMA + 1 / x for x in range(1, 2000))
     assert round(harmonic(100) - RATIOS[100], 3) == .367 and round(harmonic(1000) - RATIOS[1000], 3) == .416
     assert max(abs(f) / sqrt(x) for x, f in enumerate(fence(100000)) if x) < 1
     phi = phis(10000)
+    assert phi[1:11] == [1, 1, 2, 2, 4, 2, 6, 4, 6, 4] and sum(phi[1:11]) == 32
     assert [2 * sum(phi[1:n + 1]) - 1 for n in (10, 100, 1000, 10000)] == [63, 6087, 608383, 60794971] and round(6 / pi ** 2, 4) == .6079
     assert sum(gcd(a, b) == 1 for a in range(1, 101) for b in range(1, 101)) == 6087 and round(3 / pi ** 2, 3) == .304
     product, rows = 1, []

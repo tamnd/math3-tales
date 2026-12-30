@@ -1,9 +1,9 @@
-"""The eight pictures of T1 5.8: three heaps longer than the drawer, thirty cards in three hoops, the balance of four cards, the choices in pairs,
-the hoop for 4, three ladders, six rings, the road."""
+"""The seven pictures of T1 5.8: three heaps longer than the drawer, thirty cards in three hoops, the balance of four cards, the choices in pairs,
+the hoop for 4, six rings, the road."""
 from math import cos, pi, sin
 
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
-from sums import CUTS, HOOPS, LADDER, SETS, TWELVE, balance, free, rounds
+from sums import CUTS, HOOPS, balance, free, rounds
 
 GREEN = '#2f8462'
 WOOD = '#7a4a2b'
@@ -12,21 +12,19 @@ DASH = {2: '', 3: '10 5', 5: '2 5'}
 BEAD = (BLUE, ORANGE)
 TEXT = {
     'en': dict(
-        drawer='the drawer: 360', heaps='the three heaps together: 372', over='12 too many', card='card', rounds='hoops at once',
-        without='without the 2', withit='with the 2', none='no hoop', two='hoop for 2', four='hoop for 4',
-        ladders=['an ordinary ladder', 'choices of three hoops', 'the divisors of 12'], empty='none',
+        drawer='the drawer: 360', heaps='the three heaps together: 372', over='12 too many', card='card', rounds='after round',
+        without='without the 2', withit='with the 2', none='no hoop', nil='no hoop', two='hoop for 2', four='hoop for 4',
         strings=['1 string', '2 strings', '4 strings'], turns=['1 turn', '2 turns', '4 turns'],
-        road=[('Minus twelve cards', '180 + 120 + 72 = 372'), ('One card at a time', '1 − 3 + 3 − 1 = 0'), ('A favourite hoop', 'every pair gives 0'), ('The stamps', 'μ writes the signs'), ('Three ladders', 'one rule for all'), ('Six rings', '24 ÷ 4 = 6')],
+        road=[('Minus twelve cards', '180 + 120 + 72 = 372'), ('One card at a time', '1 − 3 + 3 − 1 = 0'), ('A favourite hoop', 'every pair gives 0'), ('The stamps', 'μ writes the signs'), ('The hoop for 4', 'it changes nothing'), ('Six rings', '24 ÷ 4 = 6')],
         titles=['A long bar for the drawer and below it three bars end to end that stick out', 'The cards 1 to 30 lying in three overlapping hoops', 'Four small graphs of the sum for the cards 7, 4, 6 and 30', 'Eight choices of hoops in four pairs with opposite signs',
-                'A hoop for 4 that lies inside the hoop for 2, with the cards 1 to 16', 'A ladder, the choices of three hoops and the divisors of 12, each step with its stamp', 'The six rings of four beads with their strings and turns', 'The steps of the tale']),
+                'A hoop for 4 that lies inside the hoop for 2, with the cards 1 to 16', 'The six rings of four beads with their strings and turns', 'The steps of the tale']),
     'vi': dict(
-        drawer='ngăn kéo: 360', heaps='ba chồng thẻ nối lại: 372', over='thừa 12', card='thẻ', rounds='số vòng cùng gọi',
-        without='không có vòng 2', withit='có vòng 2', none='không vòng nào', two='vòng số 2', four='vòng số 4',
-        ladders=['chiếc thang bình thường', 'các cách chọn ba vòng', 'các ước của 12'], empty='không',
+        drawer='ngăn kéo: 360', heaps='ba chồng thẻ nối lại: 372', over='thừa 12', card='thẻ', rounds='sau lượt',
+        without='không có vành 2', withit='có vành 2', none='không vành nào', nil='không chọn', two='vành số 2', four='vành số 4',
         strings=['1 chuỗi', '2 chuỗi', '4 chuỗi'], turns=['1 phép xoay', '2 phép xoay', '4 phép xoay'],
-        road=[('Âm mười hai tấm', '180 + 120 + 72 = 372'), ('Từng tấm thẻ một', '1 − 3 + 3 − 1 = 0'), ('Vòng yêu thích', 'cặp nào cũng bằng 0'), ('Những con dấu', 'μ viết các dấu'), ('Ba chiếc thang', 'chung một quy tắc'), ('Sáu chiếc vòng', '24 : 4 = 6')],
-        titles=['Một thanh dài cho ngăn kéo, bên dưới là ba thanh nối nhau dài hơn', 'Các thẻ từ 1 đến 30 nằm trong ba chiếc vòng gối lên nhau', 'Bốn đồ thị nhỏ về tổng của các thẻ 7, 4, 6 và 30', 'Tám cách chọn vòng xếp thành bốn cặp mang dấu trái nhau',
-                'Vòng số 4 nằm gọn trong vòng số 2, cùng các thẻ từ 1 đến 16', 'Chiếc thang, các cách chọn ba vòng và các ước của 12, mỗi bậc có con dấu', 'Sáu vòng bốn hạt với số chuỗi và số phép xoay', 'Các chặng của câu chuyện']),
+        road=[('Âm mười hai tấm', '180 + 120 + 72 = 372'), ('Từng tấm thẻ một', '1 − 3 + 3 − 1 = 0'), ('Vành yêu thích', 'cặp nào cũng bằng 0'), ('Những con dấu', 'μ viết các dấu'), ('Vành số 4', 'không làm đổi gì'), ('Sáu chiếc vòng', '24 : 4 = 6')],
+        titles=['Một thanh dài cho ngăn kéo, bên dưới là ba thanh nối nhau dài hơn', 'Các thẻ từ 1 đến 30 nằm trong ba chiếc vành gối lên nhau', 'Bốn đồ thị nhỏ về tổng của các thẻ 7, 4, 6 và 30', 'Tám cách chọn vành xếp thành bốn cặp mang dấu trái nhau',
+                'Vành số 4 nằm gọn trong vành số 2, cùng các thẻ từ 1 đến 16', 'Sáu vòng bốn hạt với số chuỗi và số phép xoay', 'Các chặng của câu chuyện']),
 }
 
 
@@ -119,7 +117,7 @@ def pairs(t, num):
             for k, p in enumerate(d):
                 hoop(s, x + 56 - 17 * (len(d) - 1) + 34 * k, y + 26, p, 14)
             if not d:
-                s.text(x + 56, y + 31, t['none'], GREY, size=14)
+                s.text(x + 56, y + 31, t['nil'], GREY, size=14)
             stamp(s, x + 56, y + 61, (-1) ** len(d), 12)
         s.arrow(x + 40, 108, x + 40, 143, GREY, 2)
         hoop(s, x + 68, 126, 2, 11)
@@ -138,38 +136,6 @@ def barrel(t, num):
     s.text(438, 39, t['two'], '#1f4f8f', 'start', bold=True)
     s.line(357, 118, 430, 88, '#7b3fa0', 1.6)
     s.text(438, 92, t['four'], '#5f2d80', 'start', bold=True)
-    return s
-
-
-def step(s, x, y, label, v, w=34):
-    s.rect(x - w / 2, y - 14, w, 28, '#fbf6ea', WOOD, 1.8, r=5)
-    s.text(x, y + 5, label, size=14, bold=True)
-    stamp(s, x + w / 2 + 4, y - 14, v, 9)
-
-
-def three(t, num):
-    s = Sheet(700, 306)
-    for x, words in zip((98, 336, 588), t['ladders'], strict=True):
-        s.text(x, 298, words, bold=True, size=15)
-    for x in (72, 112):
-        s.line(x, 262, x, 22, WOOD, 4)
-    for i, (n, v) in enumerate(list(LADDER.items())[:4]):
-        y = 236 - 62 * i
-        s.line(72, y, 112, y, WOOD, 4)
-        step(s, 92, y, n, v, 30)
-    at = {c: (336 + (0 if len(c) in (0, 3) else 84 * i), 236 - 62 * len(c))
-          for k in range(4) for i, c in zip((-1, 0, 1), [c for c in SETS if len(c) == k], strict=False)}
-    for a, (x, y) in at.items():
-        for b, (u, v) in at.items():
-            if len(b) == len(a) + 1 and set(a) < set(b):
-                s.line(x, y, u, v, GREY, 1.8)
-    for c, (x, y) in at.items():
-        step(s, x, y, ', '.join(map(str, c)) or t['empty'], SETS[c], 58)
-    place = {1: (588, 236), 2: (548, 174), 3: (628, 174), 4: (548, 112), 6: (628, 112), 12: (588, 50)}
-    for a, b in ((1, 2), (1, 3), (2, 4), (2, 6), (3, 6), (4, 12), (6, 12)):
-        s.line(*place[a], *place[b], GREY, 1.8)
-    for d, (x, y) in place.items():
-        step(s, x, y, d, TWELVE[d])
     return s
 
 
@@ -204,7 +170,7 @@ def road(t, num):
 
 
 def draw(lang, t, num):
-    for n, (picture, title) in enumerate(zip((heaps, thirty, rest, pairs, barrel, three, six, road), t['titles'], strict=True), 1):
+    for n, (picture, title) in enumerate(zip((heaps, thirty, rest, pairs, barrel, six, road), t['titles'], strict=True), 1):
         picture(t, num).save(f'{n:02d}', lang, title)
 
 
