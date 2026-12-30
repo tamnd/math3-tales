@@ -1,102 +1,164 @@
-"""The pictures of N1 7.5: the sheet from the front and from behind, the rulers on its back, and the loaf on Edmund's sledge."""
-from math import cos, pi, sin
+"""The pictures of N1 7.5: the book in two directions, the triangle turned over, three bad days, the grandmother."""
+import os
+import sys
 
-from kit import BLUE, INK, RED, SOFT, WOOD, cat, line, person, save, text
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import kit
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import grandmother, sacks
 
-SKY, SNOW, BRASS, WALL, SACK = '#dce6ee', '#f6f8fa', '#c79a2b', '#efe6d3', '#e6d7b4'
-MILLER = ('clara', dict(coat='#efe9dc', hair='#8a7f74'))
-
-
-def curve(pts, c=BLUE, w=2.4, extra=''):
-    return f'<path d="M{" L".join(f"{x:.1f} {y:.1f}" for x, y in pts)}" fill="none" stroke="{c}" stroke-width="{w}" stroke-linecap="round" stroke-linejoin="round" {extra}/>'
-
-
-def pony(x, y, s=1.0, c='#8d6a48', look=1):    # a small pony, x is its middle and y the ground
-    b = f'<g transform="translate({x} {y}) scale({s*look} {s})">'
-    b += ''.join(f'<path d="M{a} -40 L{a+d} -20 L{a+d} -3 L{a+d+5} -3" fill="none" stroke="{k}" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>' for a, d, k in ((-24, -5, '#6f5236'), (24, 6, '#6f5236'), (-30, 2, c), (30, -3, c)))
-    b += '<path d="M-42 -66 C-58 -62 -56 -36 -50 -22" fill="none" stroke="#4a3626" stroke-width="8" stroke-linecap="round"/>'
-    b += f'<path d="M-42 -62 C-40 -78 20 -76 30 -72 L48 -100 C52 -108 62 -106 66 -100 L82 -84 C86 -78 80 -70 72 -72 L60 -76 L46 -48 C40 -32 -30 -28 -40 -42 C-44 -48 -44 -56 -42 -62 Z" fill="{c}"/>'
-    b += '<path d="M24 -76 C30 -92 40 -104 54 -110 L62 -102 L52 -98 C46 -90 40 -80 36 -72 Z" fill="#4a3626"/>'+f'<path d="M50 -103 L51 -116 L59 -106 Z" fill="{c}"/><circle cx="64" cy="-94" r="2.3" fill="{INK}"/><path d="M75 -75 q-5 1 -7 -2" fill="none" stroke="{INK}" stroke-width="1.4"/>'
-    return b+'<path d="M30 -73 C26 -60 30 -46 40 -40" fill="none" stroke="#9b2f3f" stroke-width="5"/></g>'
-
-
-def sledge(x, y, s=1.0):                       # x is the back, y the ground
-    b = [f'<path d="M{x} {y} H{x+92*s} Q{x+112*s} {y} {x+110*s} {y-20*s}" fill="none" stroke="{INK}" stroke-width="{4.5*s}" stroke-linecap="round"/>']+[line(x+d*s, y, x+d*s, y-20*s, INK, 3.4*s) for d in (16, 80)]
-    return b+[f'<rect x="{x+2*s}" y="{y-26*s}" width="{96*s}" height="{8*s}" rx="2" fill="{WOOD}" stroke="{INK}" stroke-width="1.6"/>']
+MILLER = ('nell', dict(h=142, coat='#7d6247', hair='#cfc8b8'))
+TEXT = {
+    'en': dict(titles=['The book of the miller, read in two directions', 'The tenth sack after 13 minutes and after 19 and a half', 'The sacks by the hours and the hours by the sacks', 'Three bad days', 'The sacks of the grandmother by the hours', 'The steps of the tale'],
+               minutes='minutes', said='Oliver', true='full', leave='the sledge leaves', hours='hours', sacks='sacks', f='f: how many?', g='g: how long?', days=('nine sacks twice', 'never eleven sacks', 'flat becomes upright'), slope='slope', road=[
+                   ('The window', 'from sacks to hours'), ('Turned over', '3 an hour, 1/3 hour each'), ('The right place', 'first back to the hours'), ('Bad days', 'fewer, leap, standstill'),
+                   ('All roots', 'powers with a fraction'), ('No formula', 'one value, one slope')]),
+    'vi': dict(titles=['Cuốn sổ của bà thợ xay, đọc theo hai chiều', 'Bao thứ mười sau 13 phút và sau 19 phút rưỡi', 'Số bao theo số giờ và số giờ theo số bao', 'Ba ngày xấu', 'Số bao của cụ theo số giờ', 'Các bước của câu chuyện'],
+               minutes='phút', said='Oliver', true='đầy bao', leave='xe trượt đi', hours='số giờ', sacks='số bao', f='f: mấy bao?', g='g: mấy giờ?', days=('9 bao: hai thời điểm', '11 bao: không lúc nào', 'chỗ phẳng thành đứng'), slope='độ dốc', road=[
+                   ('Khung cửa sổ', 'từ số bao về số giờ'), ('Lật ngược', '3 bao/giờ, 1/3 giờ/bao'), ('Đúng chỗ', 'quay về số giờ trước'), ('Ngày xấu', 'bớt đi, nhảy, đứng yên'),
+                   ('Mọi căn', 'số mũ là phân số'), ('Không công thức', 'một giá trị, một độ dốc')]),
+}
 
 
-def clock(x, y, r, at=None):                   # a small clock face; at = place of the hand in minutes, of ten
-    u = 2*pi*(1/8 if at is None else at/10)
-    return [f'<circle cx="{x}" cy="{y}" r="{r}" fill="#fff" stroke="{INK}" stroke-width="{max(1.6, r/9):.1f}"/>', line(x, y, x+.72*r*sin(u), y-.72*r*cos(u), RED if at is not None else INK, max(1.8, r/8))]+([line(x, y, x, y-.62*r, INK, 1.8)] if at is None else [line(x+.84*r*sin(2*pi*k/10), y-.84*r*cos(2*pi*k/10), x+.95*r*sin(2*pi*k/10), y-.95*r*cos(2*pi*k/10), INK, 1.8) for k in range(10)])
-
-
-def sack(x, y, s=1.0):                         # x its middle, y the ground
-    return [f'<path d="M{x-17*s} {y} C{x-24*s} {y-18*s} {x-16*s} {y-34*s} {x-7*s} {y-38*s} L{x-11*s} {y-48*s} H{x+11*s} L{x+7*s} {y-38*s} C{x+16*s} {y-34*s} {x+24*s} {y-18*s} {x+17*s} {y} Z" fill="{SACK}" stroke="{INK}" stroke-width="1.6" stroke-linejoin="round"/>', line(x-7*s, y-38*s, x+7*s, y-38*s, RED, 2.6)]
-
-
-def sheet(x, y, a, c, back, dots=True):        # the sheet with its lower left corner at (x, y): a px for an hour, c px for a sack
-    p = (lambda t, n: (x+n*c, y-t*a)) if back else (lambda t, n: (x+t*a, y-n*c))
-    w, h = (16*c, 4*a) if back else (4*a, 16*c)
-    b = [f'<rect x="{x}" y="{y-h}" width="{w}" height="{h}" fill="#fff" stroke="{INK}" stroke-width="1.6"/>']
-    b += [line(*p(t, 0), *p(t, 16), SOFT, 1.2) for t in (1, 2, 3)]+[line(*p(0, n), *p(4, n), SOFT, 1.2) for n in (4, 8, 12)]
-    b += [curve([p(t/20, t*t/400) for t in range(81)], BLUE, 5)]
-    return p, b+([f'<circle cx="{q[0]:.1f}" cy="{q[1]:.1f}" r="4.6" fill="{INK}"/>' for q in (p(t, t*t) for t in range(5))] if dots else [])
-
-
-def ruler(p, t, d, w=9):                       # along the line at t, d hours to each side
-    (x0, y0), (x1, y1) = p(t-d, t*t-2*t*d), p(t+d, t*t+2*t*d)
-    return [line(x0, y0, x1, y1, INK, w+3), line(x0, y0, x1, y1, '#e0b865', w)]
-
-
-if __name__ == '__main__':
-    # 1: the sheet, front and back
-    W, H = 640, 356
-    b = [f'<rect width="{W}" height="{H}" fill="{WALL}"/>']
-    for x, y, back in ((62, 306, False), (326, 256, True)):
-        p, s = sheet(x, y, 41, 16, back, False)
-        b += s+ruler(p, 2, .86)
-        q, r, m = p(2, 4), p(3, 4) if not back else p(2, 8), p(3, 8)
-        b += [line(*q, *r, RED, 3), line(*r, *m, RED, 3), f'<circle cx="{q[0]}" cy="{q[1]}" r="6.5" fill="{RED}" stroke="#fff" stroke-width="1.4"/>']
-        if back:
-            b += [text((q[0]+r[0])/2+6, q[1]+22, '4', 22, RED), text(r[0]+14, (r[1]+m[1])/2+8, '1', 22, RED)]
+def book(s, lang, t, num):
+    x, y, w, h = 170, 58, 110, 40
+    s.rect(x - 14, 14, 2 * w + 128, 226, SAND, INK, 2, 8)
+    s.text(x + w / 2, 42, t['hours'], bold=True)
+    s.text(x + w + 100 + w / 2, 42, t['sacks'], bold=True)
+    for i, k in enumerate((2, 4, 6, 8)):
+        top = y + 44 * i
+        hot = k == 6
+        s.cell(x, top, w, h, k, ORANGE if hot else BLUE, .35 if hot else .12, bold=hot)
+        s.cell(x + w + 100, top, w, h, int(sacks(k)), ORANGE if hot else BLUE, .35 if hot else .12, bold=hot)
+        if hot:
+            s.arrow(x + w + 92, top + 20, x + w + 8, top + 20, ORANGE, 3)
         else:
-            b += [text((q[0]+r[0])/2+3, q[1]+22, '1', 22, RED), text(r[0]+14, (r[1]+m[1])/2+8, '4', 22, RED)]
-        for t in (2, 4):
-            u = p(t, 0)
-            b += [text(u[0]-12, u[1]+7, str(t), 19, INK, 'end') if back else text(u[0], u[1]+24, str(t), 19, INK)]
-        for n in (4, 16):
-            u = p(0, n)
-            b += [text(u[0], u[1]+24, str(n), 19, INK) if back else text(u[0]-10, u[1]+7, str(n), 19, INK, 'end')]
-        b += clock(*((x-22, y-4*41-26) if back else (x+4*41+30, y+2)), 13)+sack(*((x+16*16+30, y+38) if back else (x+22, y-16*16-5)), .5)
-    save('1-sheet.svg', W, H, b, 'Two sheets with the same line. On the left sheet hours go along and sacks go up, and a ruler at the red dot rises by 4 for 1. The right sheet lies on its side, sacks go along and hours go up, and the ruler rises by 1 for 4')
+            s.arrow(x + w + 8, top + 20, x + w + 92, top + 20, BLUE, 2)
+    s.text(142, y + 24, t['f'], BLUE, at='end', bold=True)
+    s.text(142, y + 112, t['g'], ORANGE, at='end', bold=True)
+    s.add(kit.person(MILLER, 604, 240, 1.3, look=-1))
 
-    # 2: the rulers on the back
-    W, H = 640, 330
-    p, s = sheet(68, 280, 60, 32, True, False)
-    b = s
-    b += ruler(p, 2, .5)+ruler(p, 3, .42)+[line(*p(0, 0), *p(1.5, 0), INK, 12), line(*p(0, 0), *p(1.5, 0), '#e0b865', 9)]
-    b += [f'<circle cx="{p(t, t*t)[0]}" cy="{p(t, t*t)[1]}" r="6.5" fill="{RED}" stroke="#fff" stroke-width="1.4"/>' for t in (0, 2, 3)]
-    b += [text(p(0, 4)[0]+24, p(2, 0)[1]+42, '15 min', 22, RED, 'start'), text(p(0, 9)[0]+20, p(3, 0)[1]+42, '10 min', 22, RED, 'start'), text(p(0, 0)[0]+22, p(1.32, 0)[1]+6, '?', 30, RED)]
-    b += [text(p(0, n)[0], 306, str(n), 20, INK) for n in (4, 9, 16)]+[text(56, p(t, 0)[1]+7, str(t), 20, INK, 'end') for t in (2, 3, 4)]
-    b += clock(18, 48, 13)+sack(622, 304, .56)
-    save('2-back.svg', W, H, b, 'The line on the back of the sheet, with sacks along the bottom and hours up the side. A ruler at 4 sacks, marked 15 minutes, a flatter one at 9 sacks, marked 10 minutes, and one at the start that stands upright, with a question mark')
 
-    # 3: the loaf
-    W, H = 640, 330
-    b = [f'<rect width="{W}" height="{H}" fill="{SKY}"/>', f'<path d="M0 150 Q170 96 340 136 T640 116 V330 H0 Z" fill="{SNOW}"/>', '<path d="M150 292 H640" stroke="#cfd8df" stroke-width="5"/>']
-    b += sledge(196, 290, 1.7)
-    b += [line(352, 250, 352, 88, INK, 6)]+clock(352, 74, 38, 0)
-    b += sack(222, 246, 1.0)+sack(262, 246, 1.0)+[f'<g transform="translate(0 -44)">{"".join(sack(242, 246, .98))}</g>']
-    b += [person('edmund', 316, 268, .92, -1, 20), f'<rect x="292" y="232" width="50" height="14" fill="{WOOD}" stroke="{INK}" stroke-width="1.6"/>']
-    b += [pony(552, 282, 1.0, '#8f9499'), pony(500, 292, 1.12, '#a9adb1'), line(376, 262, 462, 250, RED, 3.4)]
-    b += [f'<ellipse cx="192" cy="182" rx="24" ry="13" fill="#c98f4e" stroke="{INK}" stroke-width="1.8"/>']+[line(182+10*k, 174, 186+10*k, 182, '#8a5a2b', 2) for k in range(3)]
-    b += [person(MILLER, 116, 300, 1.2, 1, 10), person('alice', 44, 300, 1.05, 1, -40)]
-    save('3-loaf.svg', W, H, b, 'A sledge with three sacks and two grey horses. On a pole hangs a clock with its hand at the top. The miller holds out a loaf, and Edmund on the seat looks at it')
+def wait(s, lang, t, num):
+    X = lambda m: 60 + 21 * m
+    s.arrow(60, 206, 640, 206, INK, 2)
+    for m in range(0, 26, 5):
+        s.line(X(m), 200, X(m), 212, INK, 1.5)
+        s.text(X(m), 230, m, GREY, size=14)
+    s.text(692, 230, t['minutes'], at='end', size=15)
+    for m, name in ((0, ''), (13, t['said']), (19.5, t['true'])):
+        full = float(min(sacks(6 + m / 60) - 9, 1))
+        x, low, w, h = X(m), 176, 74, 112
+        if full:
+            # the flour stops at the outline of the sack
+            half = [(w / 2 - 2 * (1 - v) ** 2 + 16 * v * (1 - v) - 6 * v * v, low - h * v) for v in (full * i / 24 for i in range(25))]
+            s.poly([(x + a, b) for a, b in half] + [(x - a, b) for a, b in reversed(half)], ORANGE, None, 0, .4)
+        s.path(f'M{x - w / 2 + 6} {low - h}Q{x - w / 2 - 8} {low - h / 2} {x - w / 2 + 2} {low}H{x + w / 2 - 2}Q{x + w / 2 + 8} {low - h / 2} {x + w / 2 - 6} {low - h}Z', 'none', INK, 2.5)
+        s.line(x, low + 4, x, 206, ORANGE, 2)
+        s.dot(x, 206, ORANGE, 6)
+        s.text(x, low - h - 14, name, bold=True)
+        s.text(x, low - 10 if full else low - h / 2, f'{num(round(100 * full))}%', bold=True)
+    s.line(X(25), 120, X(25), 206, GREY, 2, '6 5')
+    s.text(X(25), 108, t['leave'], size=15)
+    s.add(kit.person('oliver', 205, 182, .85))
 
-    # the play on paper: the sheet at the window
-    W, H = 620, 220
-    b = [f'<rect x="196" y="8" width="228" height="190" fill="{SKY}" stroke="{WOOD}" stroke-width="9"/>', line(310, 12, 310, 194, WOOD, 5), line(200, 103, 420, 103, WOOD, 5)]
-    p, s = sheet(228, 160, 29, 10.4, True, False)
-    b += s+ruler(p, 2, .7, 7)+[f'<circle cx="{p(2, 4)[0]}" cy="{p(2, 4)[1]}" r="5.5" fill="{RED}" stroke="#fff" stroke-width="1.2"/>', text(p(0, 4)[0], 182, '4', 19, INK), text(p(0, 4)[0]+44, 134, '?', 26, RED)]
-    b += [person(MILLER, 140, 206, 1.12, 1, -28), person('oliver', 482, 206, 1.05, -1, -24), cat(556, 206, .8, INK, -1), line(14, 207, 606, 207, SOFT, 2)]
-    save('play-still.svg', W, H, b, 'The miller and Oliver hold a sheet with a curved line against a window. A ruler lies on the line above 4, with a question mark')
+
+def pair(s, lang, t, num):
+    u = 19
+    left = s.plane(60, 262, u, (0, 8), (0, 12), step=2)
+    right = s.plane(350, 262, u, (0, 12), (0, 8), step=2)
+    s.text(72, 24, t['sacks'], at='start')
+    s.text(left(8, 0)[0] + 24, 267, t['hours'], at='start')
+    s.text(362, 100, t['hours'], at='start')
+    s.text(right(12, 0)[0] + 24, 267, t['sacks'], at='start')
+    ts = [i / 20 for i in range(0, 139)]
+    for p, turn in ((left, False), (right, True)):
+        q = (lambda a, b, p=p: p(b, a)) if turn else p
+        s.poly([q(6, 9), q(7, 9), q(7, 12)], ORANGE, None, 0, .35)
+        s.curve([q(v, sacks(v)) for v in ts], BLUE, 3.5)
+        s.line(*p(0, 0), *p(8, 8), GREY, 2, '6 5')
+        s.line(*q(4, 3), *q(7, 12), ORANGE, 2.5)
+        s.dot(*q(6, 9), INK, 6)
+    s.text((left(6, 0)[0] + left(7, 0)[0]) / 2, left(0, 9)[1] + 18, 1, bold=True)
+    s.text(left(7, 0)[0] + 8, left(0, 10.5)[1] + 5, 3, at='start', bold=True)
+    s.text(right(10.5, 0)[0], right(0, 7)[1] - 8, 3, bold=True)
+    s.text(right(9, 0)[0] - 8, right(0, 6.5)[1] + 2, 1, at='end', bold=True)
+    s.text(left(5.4, 0)[0], left(0, 9)[1] + 2, '(6, 9)' if lang == 'en' else '(6; 9)', at='end', size=15)
+    s.text(right(9.4, 0)[0], right(0, 6)[1] + 24, '(9, 6)' if lang == 'en' else '(9; 6)', at='start', size=15)
+
+
+def axes(s, x, y, w, h, across, up):
+    s.arrow(x, y, x + w, y, GREY, 1.5, head=8)
+    s.arrow(x, y, x, y - h, GREY, 1.5, head=8)
+    s.text(x + w, y + 20, across, GREY, at='end', size=14)
+    s.text(x + 8, y - h + 8, up, GREY, at='start', size=14)
+
+
+def bad(s, lang, t, num):
+    y = 220
+    for i, x in enumerate((40, 270)):
+        axes(s, x, y, 180, 190, t['hours'], t['sacks'])
+        s.text(x + 90, 270, t['days'][i], bold=True)
+    unit = 11
+    # the first day: up to 9, down to 7, up again
+    day = lambda v: 9 * (1 - (1 - v) ** 2) if v <= 1 else (9 - 2 * (3 * (v - 1) ** 2 - 2 * (v - 1) ** 3) if v <= 2 else 7 + 5 * (v - 2) ** 2)
+    s.curve([(40 + 56 * v / 50, y - unit * day(v / 50)) for v in range(146)], BLUE, 3.5)
+    s.line(40, y - 9 * unit, 210, y - 9 * unit, ORANGE, 2, '7 5')
+    s.text(32, y - 9 * unit + 5, 9, at='end', size=15)
+    for v in (1, 2 + (2 / 5) ** .5):
+        s.dot(40 + 56 * v, y - 9 * unit, ORANGE, 6)
+        s.line(40 + 56 * v, y - 9 * unit, 40 + 56 * v, y, ORANGE, 1.5, '4 4')
+    # the second day: a leap from 9 to 12
+    s.curve([(270 + v, y - unit * 9 * (v / 90) ** 2) for v in range(91)], BLUE, 3.5)
+    s.curve([(360 + v, y - unit * (12 + 2.5 * v / 70)) for v in range(71)], BLUE, 3.5)
+    s.ring(360, y - 9 * unit, 5, colour=BLUE, width=2.5, dash='')
+    s.dot(360, y - 12 * unit, BLUE, 6)
+    s.line(270, y - 11 * unit, 440, y - 11 * unit, ORANGE, 2, '7 5')
+    s.text(262, y - 11 * unit + 5, 11, at='end', size=15)
+    # the third: the flat start and its mirror image
+    axes(s, 496, y, 86, 190, t['hours'], t['sacks'])
+    s.curve([(496 + 20 * v / 20, y - 20 * float(sacks(v / 20))) for v in range(74)], BLUE, 3.5)
+    axes(s, 600, y, 94, 190, t['sacks'], t['hours'])
+    s.curve([(600 + 20 * v / 20 * v / 80, y - 20 * v / 20) for v in range(74)], BLUE, 3.5)
+    s.line(488, y, 540, y, ORANGE, 3)
+    s.line(600, y + 8, 600, y - 52, ORANGE, 3)
+    s.dot(496, y, INK, 5)
+    s.dot(600, y, INK, 5)
+    s.text(594, 270, t['days'][2], bold=True)
+
+
+def grand(s, lang, t, num):
+    X, Y = (lambda v: 90 + 210 * v), (lambda v: 262 - 22 * v)
+    for v in range(0, 11, 2):
+        s.line(90, Y(v), 560, Y(v), PALE, 1)
+        s.text(80, Y(v) + 5, v, GREY, at='end', size=14)
+    for v in (1, 2):
+        s.line(X(v), Y(0), X(v), Y(10.4), PALE, 1)
+        s.text(X(v), 282, v, GREY, size=14)
+    s.arrow(90, 262, 590, 262, GREY, 1.5, head=8)
+    s.arrow(90, 262, 90, 14, GREY, 1.5, head=8)
+    s.text(102, 24, t['sacks'], at='start')
+    s.text(600, 267, t['hours'], at='start')
+    s.curve([(X(v / 50), Y(grandmother(v / 50))) for v in range(102)], BLUE, 3.5)
+    s.line(X(.5), Y(0), X(2.1), Y(6.4), ORANGE, 2.5)
+    s.line(X(1.7), Y(6.1), X(2.05), Y(10.65), GREY, 2, '6 5')
+    s.arrow(92, Y(2), X(1) - 8, Y(2), ORANGE, 2.5, '7 5')
+    s.arrow(X(1), Y(2) + 8, X(1), 260, ORANGE, 2.5, '5 4', head=8)
+    s.dot(X(1), Y(2), INK, 6)
+    s.dot(X(2), Y(10), GREY, 6)
+    s.text(X(1.5) + 14, Y(4) + 22, f'{t["slope"]} 4', ORANGE, at='start', bold=True)
+    s.text(X(2) + 16, Y(9.6), f'{t["slope"]} 13', GREY, at='start', bold=True)
+
+
+def road(s, lang, t, num):
+    s.road(t['road'])
+
+
+def draw(lang, t, num):
+    for i, (picture, h) in enumerate(((book, 254), (wait, 246), (pair, 295), (bad, 285), (grand, 296), (road, 215))):
+        s = Sheet(700, h)
+        picture(s, lang, t, num)
+        s.save(f'{i + 1:02d}', lang, t['titles'][i])
+
+
+both(draw, TEXT)
