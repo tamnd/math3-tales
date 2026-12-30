@@ -1,6 +1,8 @@
 ---
 title: Khi hai thế giới kết hợp
 form: 2
+quote: "Quý khách muốn chọn nhiệt độ cho bao nhiêu thùng cũng được, miễn là có lúc chọn xong."
+by: "Giấy dán trên máy làm kem"
 ---
 
 Tiệm kem ở quảng trường Topolia có ba vị kem, hai kiểu ốc quế và một quan điểm: người nào vội thì không nên ăn kem. Khách xếp hàng đều đồng ý. Họ mang sẵn ghế theo.

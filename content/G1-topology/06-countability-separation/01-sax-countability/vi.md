@@ -1,6 +1,8 @@
 ---
 title: Cuốn danh bạ chở bằng mười một cỗ xe
 form: 2
+quote: "Vô số trang thì cũng được thôi. Tôi chỉ xin các trang đến lần lượt, từng trang một."
+by: "Bác thợ đóng sách, trên cỗ xe thứ chín"
 ---
 
 Cuốn danh bạ mới của Topolia được chở đến bưu điện bằng mười một cỗ xe, mà đó mới chỉ là vần A.

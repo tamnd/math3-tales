@@ -1,6 +1,8 @@
 ---
 title: Người thợ may dán các đường biên
 form: 2
+quote: "Phải, đây là cột số 0. Bạn cháu cũng đang ở cột số 0. Không, không phải ở đây."
+by: "Ông chủ quán xanh"
 ---
 
 Súp đã nguội hẳn khi ông Möbius hỏi có ai còn cần hai cái bát không. Kim thì ông đã xâu chỉ xong rồi, nên chẳng ai nỡ bảo là còn.

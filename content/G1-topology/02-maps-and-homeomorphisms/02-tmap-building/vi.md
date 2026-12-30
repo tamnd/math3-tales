@@ -1,6 +1,8 @@
 ---
 title: Chiếc máy nhả cúc áo
 form: 2
+quote: "Khiếu nại xin bỏ vào phễu. Quý khách sẽ nhận được một chiếc cúc."
+by: "Chiếc máy ở cửa"
 ---
 
 Chiếc máy ở cửa nuốt mũ của Oliver rồi nhả ra một chiếc cúc áo. Máy làm việc ấy rất trang trọng, chỉ quên nói cảm ơn. Oliver vốn chỉ định vào nhà kho của bà Weyla xem cho biết. Cậu ngỡ có nhầm lẫn gì, bèn đưa thử chiếc ô. Cậu được chiếc cúc thứ hai, giống hệt chiếc thứ nhất.

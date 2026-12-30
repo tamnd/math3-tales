@@ -1,6 +1,8 @@
 ---
 title: Nguyện vọng nào cũng nhận
 form: 2
+quote: "Mời anh lên trước. Không, tôi nói thật đấy. Mời tất cả lên trước tôi."
+by: "Bà khách mang ghế gấp"
 ---
 
 Oliver và Alice chất đống mảnh vụn lên xe cút kít, đẩy đến phòng tiếp nhận. Ở Topolia, ai muốn có một danh sách khu phố mới thì phải nộp đơn ở đó, mà bác thợ còn đang bận với cái bánh xe. Trước cửa có một hàng người. Sau quầy không có ai. Chỉ có một tấm biển: *Nguyện vọng thế nào cũng nhận.*

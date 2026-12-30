@@ -1,6 +1,8 @@
 ---
 title: Chuyến đi đến đâu cũng tới
 form: 2
+quote: "Chỉ đường: xuất phát từ đâu cũng được, thấy bánh thì dừng."
+by: "Henry, bản nháp thứ hai của tấm thiệp"
 ---
 
 Tiệc sinh nhật của Henry bắt đầu lúc bốn giờ, và đến sáu giờ thì Oliver đã gõ cửa mười một nhà. Cả thị trấn có mười hai nhà, nên nhà tiếp theo chắc chắn phải đúng. Đúng thật. Henry, nhà thiên văn thuê nhà ở Topolia mùa hè này, đứng ở cửa, đầu đội vương miện giấy. Sau lưng ông, Alice đã ăn đến miếng bánh thứ hai, vì cô chỉ việc đi theo mùi bánh.

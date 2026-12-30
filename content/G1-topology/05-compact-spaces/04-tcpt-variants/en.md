@@ -1,6 +1,8 @@
 ---
 title: Three Notes in the Lid
 form: 2
+quote: "Please do not push. There are already two of us in here."
+by: "A pair of shoes, box 5"
 ---
 
 The quicker test had been lying under Bernard's nose for forty years. In the lid of the suitcase there is a pocket for ties. Bernard owns no tie, so he had never looked into it. Alice did, and she found three notes in the faded ink of some earlier librarian. Each of them promised to tell whether a world can be packed, and two of them could do without a customer and his rugs.

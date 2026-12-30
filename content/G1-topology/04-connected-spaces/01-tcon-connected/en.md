@@ -1,6 +1,8 @@
 ---
 title: Three Months of Crumpled Maps
 form: 2
+quote: "I don't mind which country I live in, if both my arms may come too."
+by: "The baker on the line"
 ---
 
 By the third month nobody could remember the colour of the carpet in the map room. It lay under crumpled maps, up to the knees of the royal geographers, and a footman with the tea had to wade. The palace of Topolia stands on a low hill, and the man who built it had such a dislike of straight lines that the path from the gate winds round seven fountains, and round one of them twice. So Alice, Oliver and Professor Abel came late and a little giddy, and one more map flew past their ears.

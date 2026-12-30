@@ -1,6 +1,8 @@
 ---
 title: When Two Worlds Combine
 form: 2
+quote: "Customers may choose the temperature of as many tubs as they like, provided that they finish."
+by: "Notice on the endless ice cream machine"
 ---
 
 The ice cream shop on the square of Topolia has three flavours, two shapes of cone and one opinion, which is that a person who hurries should not eat ice cream. The queue agreed with this. It had brought chairs.

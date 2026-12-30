@@ -1,6 +1,8 @@
 ---
 title: Thợ rèn và nhà thiên văn
 form: 2
+quote: "Chúng tôi với cánh thợ rèn chẳng có điểm nào chung. Xin ông rào kỹ chỗ ấy lại."
+by: "Các nhà thiên văn, đơn gửi trưởng bưu điện"
 ---
 
 Sáu giờ sáng, các ông thợ rèn ở Topolia bắt đầu nện búa. Cũng đúng sáu giờ sáng, các nhà thiên văn bắt đầu đi ngủ. Mọi rắc rối chỉ có thế.

@@ -1,6 +1,8 @@
 ---
 title: Triển lãm những thành phố trục trặc
 form: 2
+quote: "Xin đừng sờ vào hiện vật. Hiện vật này không có, và chúng tôi chứng minh được."
+by: "Biển đặt trên một cái bệ trống"
 ---
 
 Vé vào cửa giá một xu, và người khách đầu tiên vừa vào đã đòi lại đồng xu của mình.

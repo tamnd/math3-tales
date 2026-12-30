@@ -1,6 +1,8 @@
 ---
 title: The Exhibition of the Towns That Failed
 form: 2
+quote: "Please do not touch the exhibit. It does not exist, and we can prove it."
+by: "Sign on an empty pedestal"
 ---
 
 The tickets cost a penny, and the very first visitor wanted her penny back.

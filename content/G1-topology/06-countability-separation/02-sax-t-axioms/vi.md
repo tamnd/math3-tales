@@ -1,6 +1,8 @@
 ---
 title: Hai người ở phố Sương Mù
 form: 2
+quote: "Tôi là Alfred. Còn nếu trong gói có bánh thì tôi là Wilfred."
+by: "Một trong hai ông ở phố Sương Mù"
 ---
 
 Suốt chín năm trời ông Alfred đọc thư của ông Wilfred, và ông đã đâm ra quý mến bà cô của ông Wilfred.

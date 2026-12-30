@@ -1,6 +1,8 @@
 ---
 title: Hai độc giả trên một chiếc ghế
 form: 2
+quote: "Tôi gặm đúng một đường, trên đúng một cái ghế, mà đến chỗ những hai ông. Lỗi tại cái ghế."
+by: "Con mọt sách, thưa với thủ thư"
 ---
 
 Tiếng thì thầm hóa ra là vì mấy ngọn đèn. Trong phòng đọc ở Topolia, ai cũng được xin một ngọn đèn riêng, và vùng sáng của mỗi ngọn là một **tập mở**: người ngồi trong đó thấy phía nào cũng sáng thêm được một chút, còn đúng mép vùng sáng thì đã tối rồi. Ông khách ở ghế số 2 đang đọc truyện ma nên thích tranh tối tranh sáng. Bà khách ở ghế số 5 đọc sách nấu ăn thì muốn nhìn cho rõ cái bánh. Chẳng ai chịu để đèn của người kia chiếu sang mình.

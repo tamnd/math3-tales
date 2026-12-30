@@ -1,6 +1,8 @@
 ---
 title: Chiếc xe chở toàn gạch tròn
 form: 2
+quote: "Bà hỏi nền vuông lát gạch tròn thì hết mấy viên ạ? Dạ, hết tất cả."
+by: "Bác thợ, trong bản báo giá"
 ---
 
 Cái nền phải vuông, mà gạch trên xe thì viên nào cũng tròn. Bà Margaret đặt làm nền này cho cái chòi mát trong vườn. Bác thợ người nhỏ, tạp dề to, chẳng thấy có gì lạ. Bác vừa dỡ gạch vừa ngân nga.

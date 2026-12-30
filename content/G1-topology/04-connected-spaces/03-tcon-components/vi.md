@@ -1,6 +1,8 @@
 ---
 title: Nhà vua cắt băng khánh thành
 form: 2
+quote: "Có bao nhiêu đảo tôi thuộc hết. Trong đầu thì không, trong bụng thì có."
+by: "Con hải âu đã ăn bản danh sách"
 ---
 
 Một con hải âu đã ăn mất bản danh sách các hòn đảo. Con chim đậu trên lan can thuyền của nhà vua, vẻ mặt no nê đến mức ai cũng tin là danh sách không thiếu đảo nào. Ở vùng biển này, thứ gì nhô lên khỏi mặt nước đều là của nhà vua, thế mà bây giờ ngài chẳng biết mình có bao nhiêu. Cậu bé Oliver được cử trèo lên cột buồm để đếm. Cậu gọi xuống rằng có bảy. Cô bé Alice thì chèo xuồng đi một vòng, đếm được năm, và cả năm cô đều đã đặt tay vào.

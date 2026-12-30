@@ -1,6 +1,8 @@
 ---
 title: Bảy chiếc tách và một bữa sáng dở dang
 form: 2
+quote: "Tôi có chống gì tô pô đâu. Tôi chỉ hỏi được uống cà phê bằng thị trấn nào."
+by: "Giáo sư Abel, tay cầm cái muôi canh"
 ---
 
 Giáo sư Abel có bảy chiếc tách, và cho đến sáng nay ông vẫn đinh ninh sẽ được uống cà phê bằng một trong bảy chiếc ấy. Giờ chúng úp thành một hàng trên bàn bếp, mỗi chiếc mang một số từ $0$ đến $6$. Alice giải thích rằng tách là nhà. Cô còn tìm được cái kéo, một quả bóng bay và bảy đồng xu, bên cạnh là cuộn dây mua ở cửa hàng nhà ga.

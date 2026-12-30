@@ -1,6 +1,8 @@
 ---
 title: Nhà vua không ngủ được
 form: 2
+quote: "Tìm điểm lạc: không dài, không rộng, không có đặc điểm gì khác."
+by: "Giáo sư Abel, giấy dán cửa bếp"
 ---
 
 Mười một giờ đêm, nhà vua khoác áo ngủ xuống bếp, vì ngài cứ nghĩ mãi về mấy sợi dây. Cô bé Alice và cậu bé Oliver đã ở đó rồi. Giáo sư Abel thì tháo tung cái kẹp gắp đường ra để tìm cái điểm bị thiếu.

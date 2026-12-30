@@ -1,6 +1,8 @@
 ---
 title: A Cart Full of Discs
 form: 2
+quote: "How many round tiles for one square floor? All of them, madam."
+by: "The builder, sending in his estimate"
 ---
 
 The floor was to be square, and all the tiles on the cart were round. Margaret had ordered it for her summer house. The builder, a small man with a large apron, saw nothing wrong with this. He unloaded his cart and hummed.

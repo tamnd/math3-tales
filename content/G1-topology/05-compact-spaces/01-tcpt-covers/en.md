@@ -1,6 +1,8 @@
 ---
 title: A Thousand Rugs and One Bare Millimetre
 form: 2
+quote: "Room for two shirts, a pair of shoes and infinitely many points. Please fold the shirts."
+by: "Label inside the suitcase"
 ---
 
 Bernard's library owns eleven thousand books and one suitcase, and it is the suitcase that has a waiting list. It is brown, it has two brass locks, and it has room for two shirts and a pair of shoes. Yet people come to the desk with whole worlds and ask him to pack them. Some of these worlds go in. Others stay out, and it is no use sitting on the lid. In his forty years as a librarian Bernard has kept a list.

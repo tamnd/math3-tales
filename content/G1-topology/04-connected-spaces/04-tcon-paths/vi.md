@@ -1,6 +1,8 @@
 ---
 title: Con đường rung
 form: 2
+quote: "Chưa có ai đi hết con đường của tôi mà quay lại phàn nàn."
+by: "Viên kỹ sư của nhà vua"
 ---
 
 Con dê đưa thư bốn mươi năm nay chưa trễ lần nào, và ông cụ bảo khổ là khổ ở chỗ ấy. Giá mà dê trễ một lần thì ông đã tự mình đi rồi. Thế là ông cứ ngồi ở mũi phía tây của hòn đảo hình lưỡi liềm, bà cụ ngồi ở mũi phía đông, và con dê đi đi về về ở giữa.

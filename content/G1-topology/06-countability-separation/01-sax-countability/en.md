@@ -1,6 +1,8 @@
 ---
 title: The Directory in Eleven Carts
 form: 2
+quote: "Infinitely many pages are no trouble. I only ask that they come one at a time."
+by: "The bookbinder, on the ninth cart"
 ---
 
 The new directory of Topolia was delivered to the post office in eleven carts, and that was only the letter A.

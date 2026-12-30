@@ -1,6 +1,8 @@
 ---
 title: Ten Strips and a Tin of Biscuits
 form: 2
+quote: "A few biscuits are always enough. That is a theorem, Oliver. Now close the tin."
+by: "Bernard, beside the tin"
 ---
 
 One can, but first somebody has to move the jam. Behind the reading room Bernard has a kitchen with a long table, a shelf of cups, and a tin of biscuits that he guards more strictly than the rare books. It was the last evening before the library closed for the summer. The suitcase stood packed at the door. On the table lay the piece of string that had been left over, and Oliver had already asked twice what was in the tin.

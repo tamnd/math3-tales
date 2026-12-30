@@ -1,6 +1,8 @@
 ---
 title: Mười dải giấy và một hộp bánh quy
 form: 2
+quote: "Vài cái bánh là đủ. Định lý đấy, Oliver ạ. Giờ thì đậy nắp hộp lại đi."
+by: "Ông Bernard, bên hộp bánh quy"
 ---
 
 Được chứ, nhưng phải có người dọn lọ mứt đi đã. Sau phòng đọc, ông Bernard có một gian bếp. Trong bếp có một chiếc bàn dài, một giá để cốc và một hộp bánh quy mà ông canh còn kỹ hơn sách quý. Hôm ấy là buổi tối cuối cùng trước khi thư viện nghỉ hè. Chiếc vali xếp xong đã đứng cạnh cửa. Trên bàn còn mẩu dây thừa, và Oliver đã hỏi hai lần xem trong hộp có gì.

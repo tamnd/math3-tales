@@ -1,6 +1,8 @@
 ---
 title: Three Matchboxes and a Pencil
 form: 2
+quote: "Wanted: one more open district. It must get on with the ones we have."
+by: "Card on a town of three matchboxes"
 ---
 
 On Monday the towns went home, each on its own cart, and only number 2 was left on its pedestal. It was so small that the carter had overlooked it.

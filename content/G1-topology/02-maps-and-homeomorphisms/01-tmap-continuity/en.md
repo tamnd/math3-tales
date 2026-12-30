@@ -1,6 +1,8 @@
 ---
 title: The Postman Who Vanished
 form: 2
+quote: "I have never been late at number three. I have never been at number three."
+by: "The second postman, to the complaints office"
 ---
 
 In Weyla's house one had to ask before one sat down, because anything might be a model. The footstool was a town hall. The butter dish was a proposal for a swimming bath, and on the first morning Oliver had already put jam on a roof. Weyla was an architect, the sister of Clara the lamp maker, and she had taken in three travellers: Alice, Oliver and Professor Abel. She had her sister's grey hair and clay under her nails, and she spoke so seldom that everybody turned round when she did.

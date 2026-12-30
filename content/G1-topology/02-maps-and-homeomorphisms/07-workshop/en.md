@@ -1,6 +1,8 @@
 ---
 title: The Table after Supper
 form: 2
+quote: "Take one E. Bend until it is a T. Bake until brown."
+by: "Weyla's cookery book, chapter on letters"
 ---
 
 The following things on Weyla's table must not be eaten: the cup, the ring, the ball, the doll's house, the dough while it is raw, and the letter X, for she wanted it back after the first experiment. Everything else could be eaten, and nothing of it is left.

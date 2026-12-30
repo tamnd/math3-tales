@@ -1,6 +1,8 @@
 ---
 title: Places That Become One
 form: 2
+quote: "I guard two borders and have one chair. It has always been enough."
+by: "The only customs officer of the kingdom"
 ---
 
 There is a kingdom with two customs houses on the map and one customs officer in the world. He is not overworked. The house in the west and the house in the east are the same house, so when he sits down in one of them, he has sat down in the other.

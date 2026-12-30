@@ -1,6 +1,8 @@
 ---
 title: The Letter That Came Too Early
 form: 2
+quote: "Mr. Pell is not at home. He is not anywhere yet."
+by: "The young woman at number 5"
 ---
 
 The letter had come to the right street and to the right house, and it was forty years too early.

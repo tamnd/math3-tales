@@ -1,6 +1,8 @@
 ---
 title: The Cup That Was a Ring
 form: 2
+quote: "For sale: one ring, hardly worn. Holds a quarter of a litre."
+by: "Small advertisement, Topolian evening paper"
 ---
 
 On Tuesday, shortly after breakfast, Oliver became engaged to a cup. He had only wanted to know whether his finger would go through the handle. It did, as far as the knuckle and a little further, and then it would not come out again. While he was still pulling, the neighbours came in from the street, shook his free hand, and wished him joy of the ring.

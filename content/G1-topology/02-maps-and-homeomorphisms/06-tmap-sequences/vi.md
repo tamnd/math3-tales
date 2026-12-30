@@ -1,6 +1,8 @@
 ---
 title: Con kiến tới nơi
 form: 2
+quote: "Tôi sắp đến rồi đây. Mai tôi cũng sắp đến."
+by: "Con kiến thứ nhất, ở trạm tám mươi"
 ---
 
 Còn đúng một viên đường, và một con kiến đã nhìn thấy trước. Viên đường nằm trên chiếc bàn dài của bà Weyla, phía sau chiếc cốc, chiếc nhẫn và ngôi nhà búp bê, và kiến ta lên đường từ chỗ cách đó đúng một mét. Giáo sư Abel đang cần viên đường cho tách trà của mình. Nhưng ông là người công bằng, và ông nói không nỡ giành viên đường của một con kiến sắp tới nơi.

@@ -1,6 +1,8 @@
 ---
 title: Chỗ hẹp nhất trong lối đi
 form: 2
+quote: "Thang này to quá, xin đổi thang mảnh hơn. Không, mảnh hơn nữa cơ."
+by: "Bảng treo ở lối đi không có trần"
 ---
 
 Một bức tường rộng bằng một sợi dây và cao bằng một sợi dây. Đấy không phải câu đố, mà là cách ông Bernard ghi vào phiếu: $[0,1]\times[0,1]$. Mỗi điểm của bức tường có hai con số, số thứ nhất nói điểm ấy ở cách bao xa dọc theo sàn, số thứ hai nói điểm ấy ở cao bao nhiêu. Một thế giới ghép từ hai thế giới khác theo cách này gọi là **tích** của chúng, còn hai thế giới kia là hai **thừa số**.

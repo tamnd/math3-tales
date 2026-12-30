@@ -1,6 +1,8 @@
 ---
 title: The Narrowest Place in the Aisle
 form: 2
+quote: "This ladder is too wide. Please bring a thinner one. No, thinner than that."
+by: "Notice in the aisle without a ceiling"
 ---
 
 A wall is a string wide and a string high. That is not a riddle, it is how Bernard writes it on the form: $[0,1]\times[0,1]$. Each point of the wall has two numbers, the first says how far it is along the floor and the second how high it is. A world that is put together from two others in this way is called their **product**, and the two are its **factors**.

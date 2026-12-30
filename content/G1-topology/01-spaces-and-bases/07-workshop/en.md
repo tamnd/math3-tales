@@ -1,6 +1,8 @@
 ---
 title: Seven Cups and No Breakfast
 form: 2
+quote: "I have nothing against topology. I only ask which of these towns I may drink from."
+by: "Professor Abel, with a soup ladle"
 ---
 
 Professor Abel owned seven cups, and until this morning he had counted on having his coffee from one of them. Now they stood in a row on the kitchen table, upside down, and on each was a number from $0$ to $6$. The cups, Alice explained, were houses. She had also found the scissors, a balloon and seven coins, and next to them lay the string from the station shop.

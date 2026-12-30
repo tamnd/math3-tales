@@ -1,6 +1,8 @@
 ---
 title: Cánh cổng vừa mở vừa đóng
 form: 2
+quote: "Tôi có làm phiền ai đâu, chỉ đúng cái tập đóng nhỏ nhất chứa tôi thôi."
+by: "Ông thổi kèn, trả lời đơn khiếu nại"
 ---
 
 Tấm biển trên cổng vườn nhà bà Margaret do ba người viết, và cả ba đang giận nhau. Người thứ nhất viết MỞ, người thứ hai viết ĐÓNG. Người thứ ba thích hòa thuận, nên đêm qua đã chen thêm chữ VÀ vào giữa.

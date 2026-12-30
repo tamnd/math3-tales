@@ -1,6 +1,8 @@
 ---
 title: Chiếc thước trong túi Oliver
 form: 2
+quote: "Con quạ bảo năm, tôi bảo bảy. Vẫn thị trấn ấy cả, có điều quạ chở thì không lấy tiền."
+by: "Bác tài xế taxi"
 ---
 
 Chiếc thước đã nằm trong túi Oliver suốt cả tuần. Thước bằng gỗ, dài ba mươi xăng-ti-mét, có một vết mẻ ở số $17$. Cậu đặt thước lên mặt quầy vắng người, vẻ mặt như muốn thưa: cháu có lấy trộm đâu, cháu chỉ quên nói sớm thôi.

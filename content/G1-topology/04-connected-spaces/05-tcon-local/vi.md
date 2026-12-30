@@ -1,6 +1,8 @@
 ---
 title: Con bọ chét trên chiếc lược
 form: 2
+quote: "Nhà bạn cách nhà tôi có một sợi tóc, nên xin bạn đi sớm cho kịp."
+by: "Cô bọ chét, thiệp mời lần hai"
 ---
 
 Tấm thiệp mời bé đến nỗi giáo sư Abel phải lấy mặt kính đồng hồ soi mới đọc được cho cả nhà nghe. "Mời tất cả những ai ở gần tôi, bốn giờ chiều đến uống trà." Ký tên là một cô bọ chét, địa chỉ ghi hàng rào bến cảng, thanh cuối cùng, lưng chừng thanh.
