@@ -84,7 +84,7 @@ Cô nghĩ một lát, lật ngửa cái khuôn lại, và nó vừa khít.
 
 ![Hình 7. Máy thứ tư lật người bánh qua đường đứt nét. Bây giờ cậu ta giơ tay bên kia.](figs/07-vi.svg)
 
-Máy này không xoay mà **lật**. Đường thẳng theo hướng $(2;1)$ ở yên, còn mọi thứ khác sang phía bên kia của nó, như trong gương. Định thức nhận ra ngay điều đó. Ma trận trực giao giữ nguyên mọi diện tích, nên định thức chỉ có thể là $1$ hoặc $-1$, và dấu của nó cho biết người bánh đang ngửa hay sấp.
+Máy này không xoay mà **lật**. Sách phổ thông gọi đó là phép đối xứng trục. Đường thẳng theo hướng $(2;1)$ ở yên, còn mọi thứ khác sang phía bên kia của nó, như trong gương. Định thức nhận ra ngay điều đó. Ma trận trực giao giữ nguyên mọi diện tích, nên định thức chỉ có thể là $1$ hoặc $-1$, và dấu của nó cho biết người bánh đang ngửa hay sấp.
 
 | | phép quay | phép lật |
 |---|---|---|

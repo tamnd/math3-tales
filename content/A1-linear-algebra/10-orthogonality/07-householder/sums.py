@@ -1,66 +1,91 @@
-"""The numbers of A1 10.7. Each number in the tale and in the puzzles is checked here."""
+"""The numbers of A1 10.7: a signpost, two mirrors and a staircase of zeros."""
 from fractions import Fraction as F
-from math import atan2, degrees, hypot, sqrt
+from math import acos, copysign, degrees, sqrt
+
+POST = (3, 4)                                  # the signpost, seen from its nail
+RIGHT, WRONG = (-2, 4), (8, 4)                 # the normals of the two mirrors
+A = ((1, -4, -3), (2, 2, -1), (2, 3, 1))
+FIRST = ((-3, -2, 1), (0, 3, 1), (0, 4, 3))    # after the first mirror
+SECOND = ((-3, -2, 1), (0, -5, -3), (0, 0, 1))  # after the second mirror
 
 
 def dot(u, v):
-    return sum(a*b for a, b in zip(u, v, strict=True))
-
-
-def less(u, v):
-    return tuple(a-b for a, b in zip(u, v, strict=True))
+    total = 0
+    for a, b in zip(u, v, strict=True):         # a plain loop: sum() has a correction of its own
+        total += a * b
+    return total
 
 
 def mirror(v, x):
-    """The Householder reflection with the normal v: take the shadow on v away twice."""
-    c = 2*F(dot(v, x))/dot(v, v)
-    return tuple(a-c*b for a, b in zip(x, v, strict=True))
+    """The image of x in the mirror with the normal v."""
+    c = 2 * dot(v, x) / F(dot(v, v)) if all(isinstance(a, int | F) for a in (*v, *x)) else 2 * dot(v, x) / dot(v, v)
+    return tuple(a - c * b for a, b in zip(x, v, strict=True))
 
 
-def table(v):
-    return tuple(mirror(v, e) for e in ((1, 0), (0, 1)))
+def columns(m):
+    return list(zip(*m, strict=True))
 
 
-# the fold: (3, 4) goes to (5, 0), and the crease goes through (4, 2), one up for two forward
-x, near, far = (3, 4), (5, 0), (-5, 0)
-v = less(x, near)
-assert v == (-2, 4) and dot(v, (4, 2)) == 0 and tuple(F(a+b, 2) for a, b in zip(x, near, strict=True)) == (4, 2)
-assert dot(x, v) == 10 and dot(v, v) == 20 and mirror(v, x) == near and mirror(v, near) == x
-assert table(v) == ((F(3, 5), F(4, 5)), (F(4, 5), F(-3, 5)))
-assert mirror(v, (4, 2)) == (4, 2) and mirror(v, v) == (2, -4)
+def fractions(n):
+    """The n columns (1, 1/2, 1/3, ...), (1/2, 1/3, 1/4, ...) and so on."""
+    return [[1 / (i + j + 1) for i in range(n)] for j in range(n)]
 
-# the other mirror sends it backwards
-w = less(x, far)
-assert w == (8, 4) and mirror(w, x) == far and table(w) == ((F(-3, 5), F(-4, 5)), (F(-4, 5), F(3, 5)))
-# both mirrors one after the other turn everything half round
-assert all(mirror(w, mirror(v, e)) == (-e[0], -e[1]) for e in ((1, 0), (0, 1), (3, 4)))
 
-# the high strings: five forward and a fifth up. On squared paper of 5 mm the tips are 1 mm apart
-h = hypot(5, .2)
-assert round(h, 3) == 5.004 and round((5-h)*5, 2) == -.02 and round(.2*5) == 1
-assert round((5+h)*5) == 50
-# half a millimetre at the tip: the near crease can be wrong by more than twenty degrees, the far one by half a degree
-assert degrees(atan2(.5, 1)) > 20 and .5 < degrees(atan2(.5, 50)) < .6
-# the high notes pass the last row: thirty metres away they are more than a metre too high
-assert 30*.2/5 == 1.2
+def straightened(bars):
+    """The Gram-Schmidt process of tale 10.5, in the arithmetic of a computer."""
+    done = []
+    for a in bars:
+        u = list(a)
+        for q in done:
+            c = dot(q, a)
+            u = [x - c * y for x, y in zip(u, q, strict=True)]
+        size = sqrt(dot(u, u))
+        done.append([x / size for x in u])
+    return done
 
-# the pencil row of the concert: two Waves, three Marches and seven Strangers
-wave, march, stranger, row = (1, 1, -1, -1), (1, -1, 1, -1), (1, -1, -1, 1), (12, -8, -6, 2)
-assert [F(dot(row, t), 4) for t in (wave, march, stranger)] == [2, 3, 7] and dot(wave, stranger) == dot(march, stranger) == 0
-assert dot((10, -6, -4, 0), stranger) == 20
 
-# QR with one mirror
-assert mirror((8, 4), (1, 3)) == (-3, 1)
-# the example of the handbook for the wrong sign
-y = (1.0, 1e-9)
-assert y[0]-hypot(*y) == 0.0 and y[0]+hypot(*y) == 2.0
+def mirrored(bars):
+    """The columns of Q from mirrors, always the mirror that is far away."""
+    n = len(bars)
+    r, q = [list(b) for b in bars], [[float(i == j) for i in range(n)] for j in range(n)]
+    for k in range(n - 1):
+        x = r[k][k:]
+        v = [x[0] + copysign(sqrt(dot(x, x)), x[0]), *x[1:]]
+        for b in r + q:
+            b[k:] = mirror(v, b[k:])
+    return columns(q)
 
-# puzzle 1
-p = (5, 12)
-assert hypot(*p) == 13 and mirror((-8, 12), p) == (13, 0) and mirror((18, 12), p) == (-13, 0)
-# puzzle 3: a mirror for lists with four numbers
-ones, u = (1, 1, 1, 1), (3, 1, 1, 1)
-assert less(ones, (-2, 0, 0, 0)) == u and mirror(u, ones) == (-2, 0, 0, 0)
-assert mirror(u, march) == (0, F(-4, 3), F(2, 3), F(-4, 3)) and dot(march, ones) == 0
-assert dot(mirror(u, march), mirror(u, march)) == 4 and sqrt(4) == 2
-print('A1 10.7: all numbers agree')
+
+def worst(bars):
+    """The angle in degrees of the two bars that are farthest from a right angle."""
+    n = len(bars)
+    return min(degrees(acos(min(1, abs(dot(bars[i], bars[j]))))) for i in range(n) for j in range(i))
+
+
+if __name__ == '__main__':
+    # the tower and the pebble of tale 10.4: once to the mirror, once more behind it
+    v, x = (-1, 2), (4, 3)
+    assert (dot(v, x), dot(v, v)) == (2, 5) and mirror(v, x) == (F(24, 5), F(7, 5)) and mirror(v, mirror(v, x)) == x
+    assert tuple((a + b) / 2 for a, b in zip(x, mirror(v, x), strict=True)) == (F(22, 5), F(11, 5))
+    assert mirror(v, (2, 1)) == (2, 1) and mirror(v, v) == (1, -2)
+    # the two mirrors for the signpost
+    assert mirror(RIGHT, POST) == (5, 0) and mirror(WRONG, POST) == (-5, 0) and dot(RIGHT, WRONG) == 0
+    assert (dot(RIGHT, POST), dot(RIGHT, RIGHT)) == (10, 20)
+    assert columns([mirror(RIGHT, e) for e in ((1, 0), (0, 1))]) == [(F(3, 5), F(4, 5)), (F(4, 5), F(-3, 5))]
+    assert columns([mirror(WRONG, e) for e in ((1, 0), (0, 1))]) == [(F(-3, 5), F(-4, 5)), (F(-4, 5), F(3, 5))]
+    # nearly level, with two decimals
+    y = (5, .2)
+    assert round(sqrt(dot(y, y)), 3) == 5.004 and round(sqrt(dot(y, y)), 2) == 5
+    near, far = mirror((0, .2), y), mirror((10, .2), y)
+    assert [round(a, 2) for a in near] == [5, -.2] and [round(a, 2) for a in far] == [-5, 0] and abs(far[1]) < .0001
+    # the staircase
+    v1, v2 = (4, 2, 2), (0, 8, 4)
+    assert [mirror(v1, c) for c in columns(A)] == columns(FIRST) and [mirror(v2, c) for c in columns(FIRST)] == columns(SECOND)
+    assert mirror(v1, mirror(v2, columns(SECOND)[1])) == columns(A)[1]
+    assert dot((1, 2, 2), (1, 2, 2)) == 9
+    # columns that are nearly dependent
+    assert [round(worst(straightened(fractions(n)))) for n in (4, 6)] == [90, 90] and all(worst(straightened(fractions(n))) < 1 for n in (8, 10, 12))
+    assert all(90 - worst(mirrored(fractions(n))) < 1e-12 for n in range(2, 13))
+    # think about it
+    assert mirror((-1, 1), (0, 1)) == (1, 0) and mirror((-8, 4), (-3, 4)) == (5, 0) and mirror((1, 1, 1), (1, 2, 3)) == (-3, -2, -1)
+    print('ok')

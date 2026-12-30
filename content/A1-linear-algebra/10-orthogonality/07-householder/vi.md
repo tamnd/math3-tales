@@ -1,274 +1,183 @@
 ---
 title: Tấm gương của ông Householder
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Cây đàn đã đứng đúng chỗ dấu thập, nhưng mất mười một sợi dây. Cô Verity chỉ có mười. Một phím đàn câm, chín trăm vé đã bán, còn cô Eleanor về nhà không nói một lời. Trong nắp đàn chỉ còn lại một dòng: *Xoay tấm ván cho đến khi hàng ghế cuối nghe được điều hàng ghế đầu nghe.*
+Oliver đã đứng cãi nhau với tấm gương lớn ngoài hành lang được mười phút, và cậu đang thua.
+
+Cậu quả quyết rằng gương đổi trái thành phải. Cậu giơ tay phải thì cậu bé trong gương giơ tay trái, còn phải chứng minh gì nữa. Cậu bé trong gương không cãi.
+
+"Nó cố tình làm thế đấy," Oliver nói.
+
+Nhưng Alice hỏi: vậy sao cậu ta không đứng lộn đầu xuống đất? Gương đâu biết phía nào là trên. Đã đổi trái với phải thì cũng phải đổi trên với dưới chứ.
+
+Hai đứa bèn thử từng hướng một. Cửa sổ ở bên cạnh Oliver, trần nhà ở trên đầu.
+
+| Oliver chỉ | Cậu bé trong gương chỉ |
+|---|---|
+| lên trần nhà | lên trần nhà |
+| sang cửa sổ bên cạnh | sang cửa sổ bên cạnh |
+| thẳng vào gương | thẳng vào Oliver |
+
+Trên vẫn là trên, cửa sổ vẫn là cửa sổ. Chỉ có đúng một hướng bị quay ngược, là hướng đâm thẳng vào mặt gương. Chẳng ai đổi tay của ai cả. Oliver nhìn vào thì cậu bé kia nhìn ra, rồi chính chúng ta gọi bàn tay ấy là tay trái.
+
+![Hình 1. Mũi tên chỉ lên trên thì vẫn chỉ lên trên. Mũi tên đâm thẳng vào gương thì quay ngược lại, cánh tay Oliver cũng vậy.](figs/01-vi.svg)
+
+Sau lưng hai đứa là tấm biển "Lối ra vườn", vẫn đang chỉ lên trần nhà. Chúng đến đây là vì nó. Cả hành lang chỉ có mỗi tấm gương là dùng được, và giờ ít ra đã biết gương làm gì. Liệu gương có đưa được một tấm biển về nằm ngang?
+
+## Một lần tới mặt gương, một lần nữa ra sau gương
+
+Hướng đi thẳng ra khỏi mặt gương gọi là **pháp tuyến** của gương, ta viết nó bằng một mũi tên $\mathbf v$. Với mũi tên $\mathbf x$ bất kỳ, ta làm như đã làm với ngọn tháp: tách nó thành phần dọc theo $\mathbf v$, tức là hình chiếu của nó lên $\mathbf v$, và phần còn lại vuông góc với $\mathbf v$. Phần còn lại nằm trong mặt gương nên ở yên. Còn hình chiếu thì quay ngược.
+
+Muốn cho nó quay ngược, ta bớt nó đi hai lần. Bớt lần thứ nhất, đầu mũi tên chạm mặt gương. Bớt lần thứ hai, nó ra sau gương một quãng đúng bằng quãng trước:
+
+$$H\mathbf x=\mathbf x-2\,\frac{\langle\mathbf v,\mathbf x\rangle}{\langle\mathbf v,\mathbf v\rangle}\,\mathbf v$$
+
+Hãy dựng một tấm gương dọc theo con đường cũ dẫn tới tháp. Đường có hướng $(2;1)$, nên $\mathbf v=(-1;2)$ là một pháp tuyến. Ngọn tháp ở $\mathbf x=(4;3)$. Hai tích là $\langle\mathbf v,\mathbf x\rangle=2$ và $\langle\mathbf v,\mathbf v\rangle=5$. Bớt $\tfrac25\mathbf v$ một lần thì tới $(4{,}4;\ 2{,}2)$, nơi có viên sỏi trắng. Bớt lần nữa thì tới $(4{,}8;\ 1{,}4)$, nơi ngọn tháp trong gương đứng.
+
+![Hình 2. Đường đi của ngọn tháp qua gương. Viên sỏi nằm đúng giữa đường.](figs/02-vi.svg)
+
+Pháp tuyến dài ngắn thế nào không quan trọng, vì $\mathbf v$ dài gấp đôi thì phân số nhỏ đi một nửa. Chỉ cần nó khác mũi tên $\mathbf 0$, vì mũi tên $\mathbf 0$ không có hướng.
+
+Gương giữ nguyên mọi độ dài. Hai phần vuông góc với nhau, nên bình phương độ dài bằng tổng bình phương của hai phần, mà bình phương thì không phân biệt mũi tên chỉ tới hay chỉ lui. Vậy cỗ máy $H$ là một ma trận trực giao, và trong mặt phẳng nó chính là phép lật trong bếp hôm nọ. Gương còn một điều hay nữa. Ảnh của ảnh lại là chính vật ấy, nên $HH=I$. Muốn quay về, cứ dùng lại chính cỗ máy này.
+
+## Gương nào đưa biển về nằm ngang?
+
+Tính từ cái đinh, tấm biển là mũi tên $(3;4)$, dài $5$. Nếu nằm ngang và chỉ ra vườn thì nó phải là $(5;0)$. Gương không đời nào biến nó thành $(6;0)$ được, vì gương giữ nguyên độ dài. Nhưng $(5;0)$ thì có được không?
+
+Tấm gương có bánh xe, Oliver đẩy nó hết bên này lại bên kia. Mỗi lần tấm biển trong gương chỉ một hướng khác, nhưng lần nào đầu nó cũng ở trên cùng một đường tròn. Có lần nó chỉ vào hũ mứt mận.
+
+![Hình 3. Ba vị trí của gương và ba ảnh của tấm biển. Ảnh nào cũng nằm trên đường tròn bán kính 5.](figs/03-vi.svg)
+
+Alice không đụng vào gương mà nhìn lên tường. Gương chỉ đẩy mũi tên đi dọc theo pháp tuyến. Vậy quãng đường từ chỗ cũ tới chỗ mới phải chính là hướng của pháp tuyến, và cô chỉ việc viết nó ra:
+
+$$\mathbf v=\mathbf x-\mathbf y=(3;4)-(5;0)=(-2;4)$$
+
+Cô thử lại. Hai tích là $\langle\mathbf v,\mathbf x\rangle=-6+16=10$ và $\langle\mathbf v,\mathbf v\rangle=4+16=20$. Hai lần $\tfrac{10}{20}$ là $1$, nên bớt đi vừa đúng một $\mathbf v$, và $(3;4)-(-2;4)=(5;0)$. Còn tấm gương thì dựng vuông góc với $\mathbf v$, theo hướng $(2;1)$.
+
+![Hình 4. Hiệu của hai mũi tên là pháp tuyến. Gương đi qua điểm chính giữa.](figs/04-vi.svg)
+
+Bớt đi vừa đúng một $\mathbf v$ không phải do may. Hai mũi tên dài bằng nhau, nên hướng tới điểm giữa hai đầu của chúng vuông góc với hiệu của chúng:
+
+$$\langle\mathbf x+\mathbf y,\ \mathbf x-\mathbf y\rangle=\|\mathbf x\|^2-\|\mathbf y\|^2=0$$
+
+Tấm gương đi từ cái đinh qua điểm giữa ấy. Hai mũi tên dài khác nhau thì không ra số $0$, và không tấm gương nào giúp được. Còn nếu $\mathbf x$ và $\mathbf y$ dài bằng nhau mà không trùng nhau, bao giờ cũng có đúng một tấm gương đổi chỗ chúng. Không cần biết góc nào cả, chỉ cần một phép trừ.
+
+Hai đứa đẩy gương vào đúng chỗ. Trong gương, tấm biển giờ nằm ngang, chỉ ra cửa vườn, dù chữ trên đó viết ngược, đã là phép lật thì phải thế. Rồi Oliver xoay tấm biển thật quanh cái đinh cho tới khi nó cùng hướng với ảnh. Giáo sư đi ngang qua, hỏi ai đã đo góc. Chẳng ai đo cả.
+
+## Tấm gương kia
+
+Còn một mũi tên nằm ngang nữa cũng dài $5$, nhưng chỉ về phía ngược lại, vào tủ để chổi: $(-5;0)$. Tấm gương cho nó có pháp tuyến $(3;4)-(-5;0)=(8;4)$. Tích của hai pháp tuyến là $-16+16=0$, nên hai tấm gương vuông góc với nhau.
+
+![Hình 5. Hai tấm gương cho một tấm biển. Một tấm đưa nó ra vườn, một tấm đưa nó vào tủ để chổi.](figs/05-vi.svg)
+
+Nếu tính chính xác thì hai tấm tốt như nhau. Nhưng máy tính chỉ giữ được một số chữ số nhất định, và khi ấy hai tấm khác nhau xa. Giả sử tấm biển đã gần nằm ngang, $\mathbf x=(5;\ 0{,}2)$, và ta chỉ tính với hai chữ số thập phân. Độ dài đúng là $5{,}004$, ta ghi $5{,}00$.
+
+| | gương gần | gương xa |
+|---|---|---|
+| Muốn có | (5,00; 0) | (−5,00; 0) |
+| Số đầu tiên của pháp tuyến | 5 − 5,00 = 0,00 | 5 + 5,00 = 10,00 |
+| Đáng lẽ phải là | −0,004 | 10,004 |
+| Pháp tuyến | (0; 0,2) | (10; 0,2) |
+| Kết quả | (5; −0,20) | (−5,00; 0,00) |
+
+Gương gần phải dựa vào một hiệu rất nhỏ của hai số gần bằng nhau, mà làm tròn đã nuốt mất cả cái hiệu ấy. Ảnh của nó vẫn lệch y như trước, chỉ khác là lệch xuống dưới. Ở gương xa, hai số được cộng lại, và sai $0{,}004$ thì chẳng hại gì tới số $10$. Từ đó có quy tắc: luôn đưa mũi tên sang phía mà nó không ở. Dấu trừ sinh ra lúc ấy không phải là sai số. Ta biết có nó, và cuối cùng đổi lại dấu là được.
+
+![Hình 6. Mũi tên gần nằm ngang, chiều cao vẽ lớn gấp mười lần. Gương gần đưa trượt, gương xa đưa trúng.](figs/06-vi.svg)
+
+::: {.verse}
+**Lời dặn người đẩy gương**
+
+| Biển treo chỉ ngược chỉ xiên,
+| Muốn cho nằm thẳng, chẳng phiền thước đo.
+| Chỗ này trừ chỗ kia, cho
+| Ra cây pháp tuyến, rồi lo dựng gương.
+| Hai nơi gần quá thì nhường,
+| Đưa sang phía ngược là đường chắc hơn.
 :::
 
-Bảy giờ sáng thứ bảy, Oliver bấm chuông nhà cô Eleanor. Cậu đã chuẩn bị sẵn ba câu. Lúc cửa mở, cậu còn đúng một câu.
+## Bậc thang số không
 
-"Tại cháu ạ," cậu nói. "Cháu đọc được một con số mà không hỏi nó đang nói về cái gì."
+Chỉ vì một tấm biển mà làm từng ấy việc thì hơi phí công. Nhưng các cột của ma trận cũng là những tấm biển, và "nằm ngang" lúc này nghĩa là mọi số dưới số đầu tiên đều bằng $0$. Lấy
 
-Cô Eleanor nhìn cậu một lúc. Cô lại mặc áo khoác rồi, hoặc là vẫn chưa cởi ra.
+$$A=\begin{pmatrix}1&-4&-3\\2&2&-1\\2&3&1\end{pmatrix}$$
 
-"Verity có mấy sợi dây?" cô hỏi.
+Cột thứ nhất $(1;2;2)$ dài $3$. Gương xa đưa nó tới $(-3;0;0)$, pháp tuyến là $(4;2;2)$. Cả ba cột cùng đi qua tấm gương này. Sau đó phần dưới của cột thứ hai là $(3;4)$, đúng tấm biển hồi nãy. Tấm gương thứ hai có pháp tuyến $(0;8;4)$ và đưa phần ấy tới $(-5;0)$.
 
-"Mười ạ."
+$$A\ \xrightarrow{\ H_1\ }\ \begin{pmatrix}-3&-2&1\\0&3&1\\0&4&3\end{pmatrix}\ \xrightarrow{\ H_2\ }\ \begin{pmatrix}-3&-2&1\\0&-5&-3\\0&0&1\end{pmatrix}=R$$
 
-"Thế phím nào không có dây?"
+Liệu gương thứ hai có làm hỏng việc của gương thứ nhất? Không thể. Pháp tuyến của nó có số $0$ ở vị trí đầu, nên hàng thứ nhất không bao giờ thay đổi. Còn cột thứ nhất $(-3;0;0)$ có tích với pháp tuyến ấy bằng $0$. Cột ấy nằm trong mặt gương, mà cái gì nằm trong mặt gương thì ở yên.
 
-Cậu nói cho cô biết.
+![Hình 7. Hai tấm gương, và các số không đi xuống như bậc thang. Ô vàng còn đang làm, ô xanh đã xong.](figs/07-vi.svg)
 
-"Ôi, ai lại bỏ *phím ấy*!" cô Eleanor kêu lên, và cô đã xuống hết cầu thang trước cả cậu.
+Cuối cùng ta có một tam giác, như tam giác biên lai trong hộp của bác William, và đúng là cùng một thứ. Ta có $H_2H_1A=R$. Gương nào cũng tự đưa về được, nên $A=H_1H_2R$, và $Q=H_1H_2$ trực giao vì nó ghép từ những máy trực giao. Lại là $A=QR$. Bác William bớt hình chiếu cho tới khi các thanh vuông góc. Còn gương thì làm ra số không cho tới khi chỉ còn một tam giác. Hai cách chỉ có thể khác nhau ở dấu, vì gương xa hay để lại dấu trừ trên đường chéo.
 
-Cô Verity tháo một sợi dây ra, mắc lại vào chỗ cách đó một chút. Bây giờ phím câm là một phím khác, và sau nốt ấy bản nhạc có một dấu lặng. "Người ta sẽ tưởng nhạc viết thế," cô Eleanor nói. Cô cởi áo khoác. Rồi cô đàn một dòng và gọi xuống cuối phòng: "Hàng cuối nghe thấy gì ạ?"
+## Thanh gỗ gần như nằm bẹp
 
-"Chẳng nghe thấy gì," bà Rosamund đáp. Bà phải nói hai lần, vì trên sân khấu cũng chẳng ai nghe thấy bà.
+Còn một lời hứa từ xưởng của bác William. Khi một thanh xiên gần như nằm trong mặt phẳng của các thanh kia, cách của bác để lại một mẩu rất nhỏ, mà mẩu ấy phần lớn là sai số làm tròn. Alice cho máy tính của giáo sư chỉnh các thanh $(1;\tfrac12;\tfrac13;\dots)$, $(\tfrac12;\tfrac13;\tfrac14;\dots)$, $(\tfrac13;\tfrac14;\tfrac15;\dots)$ và cứ thế tiếp tục, càng về sau càng ngả sát vào nhau. Rồi cô tìm trong các thanh mới hai thanh lệch nhất.
 
-## Gấp nó lại
+| Số thanh | Góc tệ nhất, cách của bác William | Góc tệ nhất, dùng gương |
+|---:|---:|---:|
+| 4 | 90° | 90° |
+| 6 | 90° | 90° |
+| 8 | chưa tới 1° | 90° |
+| 10 | chưa tới 1° | 90° |
 
-Tấm ván treo trên cây đàn bằng ba cánh tay, to như cánh cửa kho thóc. Có thể nâng nghiêng nó như cái nắp hộp rồi siết ốc cho chặt. Dưới dòng cuối cùng trên tờ giấy còn một dòng nữa, chữ nhỏ xíu: *Việc này phải nhờ householder.*
+![Hình 8. Hai thanh lệch nhất trong tám thanh mới. Bên trái làm bằng cách bớt hình chiếu, bên phải làm bằng gương.](figs/08-vi.svg)
 
-"Householder là gì ạ?" Alice hỏi.
+Với tám thanh, trong số các thanh "đã vuông góc" có hai thanh gần như chập vào nhau. Còn gương thì không thấy khó khăn gì. Lý do là: pháp tuyến có thế nào thì gương vẫn là gương. Dù sai số làm tròn đẩy pháp tuyến lệch đi một chút, cỗ máy vẫn trực giao, mà máy trực giao không phóng to sai số cũ, như vụn bánh trong bếp đã cho thấy. Với vài thanh chỉ hơi ngả, cách của bác William vẫn tốt và dễ hiểu hơn. Với những ma trận lớn hoặc khó, máy tính dùng gương.
 
-"Là người giữ nhà," bác William nói. "Hồi trước là bà tôi. Giờ là tôi."
+Người ta thậm chí không viết ma trận $H$ ra. Với một cột có một nghìn số, $H$ sẽ có một triệu số. Công thức chỉ cần tích của các dãy số và một phép trừ, cỡ vài nghìn bước nhỏ.
 
-Giáo sư hắng giọng. "Tôi nghĩ cụ viết về *ông* Householder. Phép tính này mang tên ông ấy."
+## Con đường đã đi
 
-"Ông ấy sống ở đây ạ?"
+![Hình 9. Từ một cuộc cãi nhau với gương tới một tam giác số không.](figs/09-vi.svg)
 
-"Không," giáo sư nói. "Ông ấy ở trong ngăn kéo của tôi."
+Tấm biển bây giờ chỉ ra vườn, và Oliver đã làm lành với cậu bé trong gương. Cậu vẫn bảo rằng về hai bàn tay thì cậu nói đúng, chỉ sai có lý do.
 
-Thế là họ đành làm mà không có ông ấy. Bác William nghiêng tấm ván, cô Eleanor đàn, còn bà Rosamund hễ nghe thấy gì thì giơ que đan lên. Đầu tiên âm thanh bay lên trần. Rồi hàng ghế thứ ba được hưởng trọn, rồi đến lượt cái tủ đựng chổi. Đến mười một giờ, bà Rosamund đã đan xong nửa ống tay áo mà chưa giơ que lần nào.
-
-Cô Verity chui xuống dưới nắp đàn, lắng nghe. "Dây trầm hất tiếng lên chéo," cô nói. "Cứ ba bước ra trước thì bốn bước lên cao."
-
-"Mà từ tấm ván thì nó phải đi thẳng ra cuối phòng," bác William nói. "Hàng ghế cuối cao ngang tấm ván."
-
-Alice lấy một tờ chương trình mới in, vẽ vào mặt sau. Từ một điểm, cô vẽ mũi tên họ đang có, $(3,4)$, và mũi tên họ muốn có, $(5,0)$. Cô vẽ chúng dài bằng nhau, vì gương không kéo dài cái gì cả, mà từ hôm qua ai cũng cẩn thận chuyện ấy.
-
-Bây giờ bạn có đúng những gì họ có: một tờ giấy, và hai mũi tên cùng đi ra từ một điểm, cùng dài năm. Đâu đó ở giữa có một tấm gương biến mũi này thành mũi kia. Không được tính toán, bạn tìm nó thế nào?
-
-Oliver vẫn đang nghĩ về mấy sợi dây. Cậu chẳng nghĩ gì đến tờ chương trình trong tay, nên cậu cứ thế mà gấp nó. Cậu gấp qua đúng cái điểm ấy rồi giơ lên trước đèn. Nhìn xuyên giấy thấy cả hai mũi tên, và đầu mũi này nằm gần trùng lên đầu mũi kia.
-
-Cậu đẩy nhẹ một chút cho đến khi chúng trùng khít. Rồi cậu lấy ngón cái miết nếp gấp.
-
-"Nó đây rồi," cậu nói, và chính cậu cũng ngạc nhiên như mọi người. "Nếp gấp là tấm gương. Nó vừa *đặt* mũi này lên mũi kia đấy thôi."
-
-Cậu mở tờ giấy ra. Nếp gấp đi qua chỗ hai mũi tên bắt đầu, và đi qua $(4,2)$, đúng giữa hai đầu mũi tên.
-
-![Hình 1. Đặt đầu mũi tên này lên đầu mũi tên kia rồi miết. Nếp gấp chính là tấm gương.](figs/1-fold.svg)
-
-"Hai bước ra trước, một bước lên cao," bác William nói. Bác đặt ống thủy lên tấm ván, nghiêng nó cho đến khi cứ hai phần ngang thì lên một phần. Rồi bác siết ốc.
-
-Cô Eleanor đàn một dòng bằng tay trái.
-
-Tít cuối phòng, một que đan giơ lên.
-
-## Hai lần cái bóng
-
-"Có cách nào không tốn chương trình không?" ông Edmund hỏi. Chính ông đặt in, và ông đã đếm rồi.
-
-Alice lấy mũi tên này trừ mũi tên kia, đầu trừ đầu, được $(-2,4)$. Mũi tên ấy đứng vuông góc với nếp gấp. "Cái gì nằm dọc theo gương thì ở yên," cô nói. "Cái gì đứng ngang qua gương thì lật sang bên kia. Vậy em cần cái bóng trên mũi tên này. Bỏ bóng đi một lần thì em ở *trên* mặt gương. Bỏ hai lần thì em sang hẳn bên kia."
-
-$$(3,4)-2\cdot\frac{10}{20}\cdot(-2,4)=(5,0)$$
-
-"Thì ra ông bạn của giáo sư làm thế này," cô nói với giáo sư. "Hai lần cái bóng."
-
-"Ông ấy chỉ làm có thế thôi," giáo sư nói.
-
-![Hình 2. Phòng hòa nhạc nhìn từ bên cạnh. Tiếng của dây trầm đi lên tấm ván, rồi đi ngang ra hàng ghế cuối.](figs/2-hall.svg)
-
-## Gần quá
-
-"Tôi chỉ nghe thấy tay trái của cô thôi, cô Eleanor ạ," đến trưa bà Rosamund gọi lên. "Tay phải bay qua mũ tôi mất rồi."
-
-Cô Verity lại chui xuống dưới nắp đàn. Dây cao thì khác hẳn. Chúng gửi tiếng ra gần như nằm ngang, năm bước ra trước mới lên một phần năm bước: $(5;\,0{,}2)$. Thế đã gần đúng rồi. Nhưng căn phòng dài ba mươi mét, và ra đến cuối thì cao quá mất hơn một mét.
-
-"Vậy cho chúng một tấm gương riêng," Oliver nói. Ông Edmund về lấy cái khay bạc to nhất trong tiệm, còn Oliver vẽ mũi tên mới lên một tờ chương trình mới, rồi vẽ bên cạnh mũi tên họ muốn có.
-
-Cậu tìm mãi không biết bắt đầu từ đâu. Hai đầu mũi tên cách nhau một milimét. Cái chấm bút chì của cậu còn to hơn thế.
-
-Cậu cố đặt chấm chồng lên chấm, rồi miết. Để cho chắc, cậu làm lại, và được một nếp khác. Lần thứ ba lại khác nữa. "Ba tấm gương liền," cậu nói, "mà anh làm từ cùng hai mũi tên!"
-
-"Tại chúng gần giống hệt nhau," Alice nói. "Cái mình cần là *chỗ khác nhau*, mà chỗ ấy thì hầu như không có. Toàn là ngón tay cái của anh thôi."
-
-Cô xoay tờ giấy hết chiều này sang chiều khác. Gương đâu chỉ biết làm một việc. Nó gửi mũi tên ra trước được, thì cũng gửi *ngược lại* được. Cô chấm một chấm ở phía bên kia, xa đúng bằng thế và nằm ngay đối diện. Từ đầu mũi tên này sang đầu kia giờ là mười ô. Rộng bằng cả bàn tay cô, và hơn kém một chấm bút chì thì chẳng sao cả.
-
-"Alice," Oliver nói, "thế là em gửi nhạc đi ngược hướng khán giả. Đằng ấy là *bức tường* mà!"
-
-"Vâng," Alice nói. "Thế tường thì làm gì ạ?"
-
-Bác William quay lại nhìn bức tường. Đá trần, thẳng đứng không chê vào đâu được. "Tôi cứ thắc mắc mãi, sao bà không bao giờ cho ai treo rèm ở đấy," bác nói.
-
-Cái khay của ông Edmund được dựng gần như thẳng đứng trước nắp đàn. Tiếng dây cao từ khay đi về phía bức tường, rồi bức tường gửi nó trở lại, bay ngang qua cây đàn, thẳng vào phòng.
-
-Ở cuối phòng, hai que đan giơ lên.
-
-![Hình 3. Bên trái, hai đầu mũi tên sát nhau quá, nên mỗi lần miết lại ra một nếp khác. Bên phải, mũi tên đi về phía bên kia, và chỉ có một nếp gấp.](figs/3-close.svg)
-
-"Máy tính nào cũng làm thế," giáo sư nói. "Có hai tấm gương để chọn, và nó lấy tấm ở xa. Rồi nó đổi dấu, mà đổi dấu thì chẳng mất gì."
-
-Tối hôm ấy, trong nắp đàn, dưới những dòng mực nâu có thêm mấy dòng bút chì:
-
-::: verse
-| Đầu kề đầu, miết một đường,
-| Nếp trên giấy ấy là gương ta cần.
-| Nằm theo gương, chẳng xoay vần,
-| Đứng ngang thì phải một lần sang bên.
-| Đôi khi hai mũi sát liền,
-| Ngón tay chẳng biết miết lên chỗ nào,
-| Bên kia, xa hẳn, gửi vào,
-| Bức tường khắc biết phải trao trả về.
-:::
-
-::: {.play #fold-line}
-![](figs/play-still.svg)
-
-**Nếp gấp.** Xoay nếp gấp quanh điểm gốc cho đến khi mũi tên rơi đúng vào dấu. Rồi bấm nút "Gần quá" và thử lại với một ngón tay cái vụng về. Hãy chấm dấu ở phía bên kia, xem khác thế nào. Làm trên giấy: lấy giấy mỏng, từ một điểm vẽ hai mũi tên dài bằng nhau, đặt đầu trùng đầu, giơ trước đèn rồi miết.
-:::
-
-## Tám giờ tối thứ bảy
-
-Đủ cả chín trăm người. Ngồi hàng đầu có bác thợ bánh mì. Ngồi hàng cuối có bà Rosamund, vì giờ bà không chịu đổi chỗ nữa.
-
-Cô Eleanor bước ra, ngồi xuống, nhìn tấm ván trên đầu, nhìn cái khay, nhìn mười sợi dây mới. Rồi cô bắt đầu. Tay trái chơi điệu Sóng, tay phải chơi Hành Khúc. Hai điệu vuông góc với nhau, và ra đến hàng ghế cuối vẫn còn vuông góc.
-
-Alice chờ phím đàn câm. Nó đến ở dòng thứ chín. Tiếng gỗ gõ khẽ một cái, rồi đến dấu lặng. Và trong khoảng lặng giữa hai nốt nhạc, có thể nghe thấy tiếng một chiếc kéo tỉa vườn.
-
-*Xoẹt.*
-
-Đúng nhịp, không sai một ly. Oliver nhìn Alice. Cửa sổ đóng kín, mà quảng trường Đồng Hồ thì làm gì có vườn. Khi dòng nhạc ấy trở lại, tiếng kéo cũng trở lại, và hình như trong phòng không ai thấy lạ cả.
-
-Giờ nghỉ, bà Rosamund cắp túi len đi xuống chỗ cây đàn.
-
-"Hay lắm, cô Eleanor ạ," bà nói. "Tôi nghe được cả ba."
-
-"Cả ba?" cô Eleanor hỏi.
-
-"Tay trái, tay phải, với cô."
-
-Không ai nói gì. Ông Arthur nhìn xuống đôi giày.
-
-"Cô ngân nga," cuối cùng ông nói. "Mỗi khi cô đàn. Lúc nào cũng thế. Tôi ngồi cạnh cô mười một năm. Tôi cứ tưởng ai cũng nghe thấy. Tôi tưởng *cô* cũng nghe thấy."
-
-"Tôi *không* ngân nga," cô Eleanor nói.
-
-Ông Arthur chẳng nói chẳng rằng, đưa cho Alice tờ giấy ông vừa ghi dòng cuối của tối nay, ghi bằng bút chì, vì lần nào ông cũng ghi. Trên giấy là $(12,-8,-6,2)$. Alice tính không lâu. Hai phần Sóng, như mọi khi, và ba phần Hành Khúc. Phần còn lại là mạnh, nhẹ, nhẹ, mạnh, và nó có mặt bảy lần.
-
-"Người Lạ," Oliver nói.
-
-Cô Eleanor tái mặt đi, rồi đỏ bừng lên. "Nhưng tối nào nó cũng to hơn tối trước!"
-
-"Vì tối nào cô cũng đàn *hay* hơn tối trước," ông Arthur nói. "Cô chỉ ngân nga khi cô quên mất là mình đang ở đó."
-
-"Thế mà tôi đã nghỉ đàn vì nó," cô Eleanor nói chậm rãi. "Tôi tưởng nó làm hỏng hai điệu kia."
-
-"Nó có làm hỏng được đâu ạ," Alice nói. "Nó vuông góc với cả hai mà. Nhân với tay trái của cô thì bằng không, nhân với tay phải cũng bằng không. Nó chưa từng lấy mất của hai tay cô chút gì. Lẽ ra lúc nào cô cũng có đủ cả ba."
-
-Cô Eleanor ngồi xuống ghế đàn. Một lúc lâu. Rồi cô hỏi bà Rosamund:
-
-"Ngồi hàng cuối cũng nghe thấy nó ạ?"
-
-"Không sót nốt nào."
-
-"Tốt," cô Eleanor nói.
-
-![Hình 4. Buổi hòa nhạc, và dãy số bút chì của ông Arthur. W là điệu Sóng, M là Hành Khúc, S là Người Lạ.](figs/4-concert.svg)
+Từ nhà hát tới hành lang này, lần nào cũng chỉ một điều giúp được. Hai hướng vuông góc không quấy rầy nhau, nên cứ hỏi hướng này mà để yên hướng kia. Cuối hành lang có một cánh cửa xưa nay vẫn khóa. Hôm nay nó mở, trên cửa treo tấm thiếp có nét chữ của giáo sư: "Phòng thí nghiệm. Thứ gì cũng được sờ vào." Tự tay xoay tấm gương thì sẽ thấy những gì?
 
 ## Bí mật toán học
 
-Lấy một mũi tên $\mathbf v$ đứng vuông góc với mặt gương. Tấm gương để yên mọi thứ vuông góc với $\mathbf v$, và lật ngược mọi thứ nằm dọc theo $\mathbf v$. Vì thế phải bỏ cái bóng trên $\mathbf v$ đi hai lần:
+> Với $\mathbf v\ne\mathbf 0$, **phép phản xạ Householder** có pháp tuyến $\mathbf v$ là
+>
+> $$H=I-2\,\frac{\mathbf v\mathbf v^{\mathsf T}}{\mathbf v^{\mathsf T}\mathbf v},\qquad H\mathbf x=\mathbf x-2\,\frac{\langle\mathbf v,\mathbf x\rangle}{\langle\mathbf v,\mathbf v\rangle}\,\mathbf v$$
+>
+> Ta có $H^{\mathsf T}=H$ và $HH=I$, nên $H$ trực giao. Nó đưa $\mathbf v$ tới $-\mathbf v$ và giữ yên mọi mũi tên vuông góc với $\mathbf v$.
+>
+> **Đưa tới đích:** nếu $\|\mathbf x\|=\|\mathbf y\|$ và $\mathbf x\ne\mathbf y$ thì với $\mathbf v=\mathbf x-\mathbf y$ ta có $H\mathbf x=\mathbf y$.
+>
+> **Phân tích QR bằng gương:** với ma trận vuông $A$ có $n$ cột, nhiều nhất $n-1$ phép phản xạ là được ma trận tam giác trên, $H_{n-1}\cdots H_1A=R$. Khi đó $A=QR$ với $Q=H_1\cdots H_{n-1}$.
 
-$$H\mathbf x=\mathbf x-2\,\frac{\mathbf v\cdot\mathbf x}{\mathbf v\cdot\mathbf v}\,\mathbf v,\qquad H=I-\frac{2\,\mathbf v\mathbf v^{\mathsf T}}{\mathbf v^{\mathsf T}\mathbf v}$$
+Trong $\mathbf v\mathbf v^{\mathsf T}$, cột đứng trước hàng. Tích này là cả một ma trận, có số $v_iv_j$ ở hàng $i$, cột $j$. Trong $\mathbf v^{\mathsf T}\mathbf v$ thì hàng đứng trước, và đó là con số $\langle\mathbf v,\mathbf v\rangle$. Vậy công thức đầu tiên nói: để nguyên mọi thứ, rồi bớt hình chiếu lên $\mathbf v$ đi hai lần.
 
-Đó là **phép phản xạ Householder**. Soi gương hai lần thì mọi thứ lại như cũ, nên $H^2=I$. Nó không làm thay đổi độ dài nào, nên nó trực giao, và đường về của nó là chính nó. Còn nếu $\mathbf x$ và $\mathbf y$ dài bằng nhau thì $\mathbf v=\mathbf x-\mathbf y$ cho ta đúng tấm gương gửi $\mathbf x$ thành $\mathbf y$. Với $(3,4)$, có hai tấm gương làm nó nằm ngang:
+## Sổ tay của Alice
 
-| Gửi $(3,4)$ đến | Mũi tên $\mathbf v$ | Bảng $H$ |
-| --- | --- | --- |
-| $(5,0)$ | $(-2,4)$ | $\begin{bmatrix}0{,}6&0{,}8\\0{,}8&-0{,}6\end{bmatrix}$ |
-| $(-5,0)$ | $(8,4)$ | $\begin{bmatrix}-0{,}6&-0{,}8\\-0{,}8&0{,}6\end{bmatrix}$ |
+| Ý chính | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Pháp tuyến | Cánh tay chỉ thẳng vào gương | Tả một tấm gương bằng một mũi tên |
+| Bớt đi hai lần | Ngọn tháp, viên sỏi, ngọn tháp trong gương | Tính ảnh |
+| $HH=I$ | Ảnh của ảnh | Quay về bằng chính tấm gương ấy |
+| $\mathbf v=\mathbf x-\mathbf y$ | Tấm gương qua điểm chính giữa | Đưa mũi tên tới chỗ mình muốn |
+| Gương xa | Tấm biển chỉ vào tủ để chổi | Không mất gì khi làm tròn |
+| Dùng gương để có $A=QR$ | Bậc thang số không | Có các cột luôn vuông góc |
 
-Trên giấy, tấm nào cũng tốt như nhau. Nhưng ngón tay cái của máy tính rất to, vì máy phải làm tròn. Nếu số đầu tiên của $\mathbf x$ dương, máy gửi $\mathbf x$ sang phía âm. Khi ấy nó cộng hai số, ở chỗ mà nếu làm cách kia thì phải trừ hai số gần bằng nhau.
+## Thử nghĩ xem
 
-Máy cần mũi tên nằm ngang để làm gì? Để tạo ra số không. Tấm gương thứ nhất biến cột đầu của một bảng thành một số, bên dưới toàn số không. Tấm thứ hai để yên cột ấy và làm hệt như thế với cột sau:
+1. Gương nào đổi chỗ $(0;1)$ và $(1;0)$? Tìm một pháp tuyến và hướng của gương.
+2. Một tấm biển chỉ tới $(-3;4)$. Trong hai đích nằm ngang, đích nào an toàn cho máy tính, và pháp tuyến là gì?
+3. Trong không gian có tấm gương với pháp tuyến $(1;1;1)$. Nó đưa $(1;2;3)$ tới đâu?
 
-$$\begin{bmatrix}-0{,}6&-0{,}8\\-0{,}8&0{,}6\end{bmatrix}\begin{bmatrix}3&1\\4&3\end{bmatrix}=\begin{bmatrix}-5&-3\\0&1\end{bmatrix}$$
-
-Cuối cùng còn lại một tam giác, và đó là $R$ của hôm thứ năm. Các tấm gương gộp lại thành $Q$. Vẫn là $A=QR$ như trong lò rèn, nhưng không có gì bị uốn, cũng không có gì bị cắt đi. Vì vậy các cánh tay vẫn vuông góc, kể cả khi lúc đầu chúng gần như trùng nhau. Đó là cách chữa mà chúng tôi đã hứa với bạn hôm thứ năm.
-
-## Thử ở nhà: tấm gương nói thật
-
-Đứng trước gương và giơ tay phải lên. Người trong gương giơ bàn tay ở cùng phía với bạn, và với người ấy thì đó là tay trái. Bây giờ lấy hai chiếc gương nhỏ, ghép lại như quyển sách mở, thật vuông góc với nhau. Nhìn vào góc giữa hai gương rồi lại giơ tay phải. Lần này người trong gương giơ tay ở phía bên kia, đúng như một người thật đứng đối diện bạn. Hai tấm gương đã lật bạn hai lần, và lật hai lần thì thành quay, không còn là ảnh trong gương nữa.
-
-## Câu đố
-
-1. Tiếng của một sợi dây khác đi theo $(5,12)$, và nó phải nằm ngang. Hai tấm gương nào làm được việc ấy? Máy tính sẽ chọn tấm nào?
-2. Gửi $(3,4)$ qua tấm gương thứ nhất trong bảng ở trên, rồi gửi kết quả qua tấm thứ hai. Nó đến đâu? Còn một mũi tên bất kỳ thì đến đâu?
-3. Bốn phách cũng làm được. Một tấm gương gửi $(1,1,1,1)$ đến $(-2,0,0,0)$. Trước khi tính, hãy nói xem: qua tấm gương ấy, số đầu tiên của Hành Khúc $(1,-1,1,-1)$ phải là số mấy? Rồi tìm nốt các số kia.
-
-::: answers
-**1.** Độ dài là 13. Mũi tên $(-8,12)$ gửi nó đến $(13,0)$, còn $(18,12)$ gửi nó đến $(-13,0)$. Máy tính chọn tấm thứ hai. **2.** Đến $(-3,-4)$. Mũi tên nào cũng đến đúng chỗ đối diện, vì hai tấm gương vuông góc với nhau. Đó chính là quyển sách mở. **3.** Phải là số không. Hành Khúc vuông góc với $(1,1,1,1)$, gương thì giữ nguyên mọi góc vuông, nên Hành Khúc mới vuông góc với $(-2,0,0,0)$. Với $\mathbf v=(3,1,1,1)$, ta được $(0,-\frac43,\frac23,-\frac43)$. Độ dài của nó vẫn là 2.
+::: {.answers}
+**Lời giải.** 1. Hiệu là $(0;1)-(1;0)=(-1;1)$, và gương dựng theo hướng $(1;1)$. 2. Mũi tên chỉ sang trái, nên đích xa là $(5;0)$. Pháp tuyến là $(-3;4)-(5;0)=(-8;4)$. 3. Hai tích là $6$ và $3$, hai lần $\tfrac63$ là $4$. Vậy $(1;2;3)-4\,(1;1;1)=(-3;-2;-1)$. Cả hai mũi tên đều có bình phương độ dài bằng $14$.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Âm thanh không phải mũi tên. Nó tỏa ra mọi phía, và chỉ những nốt cao, có sóng ngắn, mới bị tấm ván hắt lại như ánh sáng bị gương hắt lại. Nốt trầm thì đi vòng qua. Vì thế trong một phòng hòa nhạc thật, người ta sẽ đối xử với hai tay ngược lại, và người ta sẽ đo hàng tuần. Tiếng nhạc từ bức tường trở lại cũng còn phải lọt qua cái khay của ông Edmund, chuyện này trong phòng không ai nhắc tới. Và không ai tách được ba phần của một buổi hòa nhạc chỉ bằng bốn con số bút chì. Nhưng một người có thể ngân nga bên đàn suốt nhiều năm mà không hay biết, chuyện ấy thì có thật. Có một tấm thẻ nói về nó.
+**Nhà triết học giữa các ma trận.** Alston Householder ban đầu học triết. Năm 1937 ông nhận bằng tiến sĩ toán ở Chicago, rồi tám năm liền nghiên cứu toán học của sự sống. Năm 1946 ông về phòng thí nghiệm Oak Ridge ở Tennessee và chuyển sang việc tính toán trên những máy tính mới. Bài báo về những tấm gương ra đời năm 1958. Bài chỉ có bốn trang, từ trang 339 đến trang 342, và dùng đúng cách của Alice: lấy hiệu của hai mũi tên là cả một cột nằm ngang.
 
-## Trên bến tàu
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Alston Scott Householder", MacTutor, Đại học St Andrews; A. S. Householder, "Unitary Triangularization of a Nonsymmetric Matrix", Journal of the ACM 5 (1958), 339 đến 342.*
 
-Chuông báo phần hai đang reo thì có người ngã nhào vào cửa hậu. Đó là bác Henry ở đài thiên văn. Bác không đội mũ, tay ôm chặt một quyển sổ lớn trước ngực.
+**Trật tự giữa đám lộn xộn.** Những năm 1950 có rất nhiều cách giải các hệ phương trình lớn, mà chưa ai so sánh chúng với nhau cho có hệ thống. James Wilkinson, một bậc thầy trong ngành, viết rằng có được trật tự giữa đám lộn xộn ấy trước hết là nhờ Householder. Ông đã chỉ ra nhiều cách trông khác hẳn nhau nhưng thật ra chỉ là một. Tháng 4 năm 1961 ông mời đồng nghiệp khắp thế giới tới Tennessee để bàn những chuyện như vậy. Các cuộc gặp ấy vẫn tiếp tục, và ngày nay mang tên ông. Hai con đường tới $A=QR$, một dùng hình chiếu và một dùng gương, là một ví dụ rất hợp để bàn ở đó.
 
-"Năm đêm," bác nói khi đã thở được. "Cái đốm sáng mới ấy. Tôi đo năm lần, không sai lần nào, mà năm con số chẳng con nào chịu con nào! Tuần sau cả làng muốn *tôi* nói cho biết nó sẽ ở đâu."
-
-"Thế con số nào sai ạ?" Oliver hỏi.
-
-"Chẳng con nào sai cả! Khổ là ở chỗ ấy."
-
-"Ngồi xuống đi bác," cô Eleanor nói. "Lát nữa bác tuyệt vọng cũng còn kịp. Bây giờ là nhạc đã."
-
-Cô bước ra, cô đàn, và lần này thì cô biết. Ở giữa có một bài hát không ghi trên tờ nhạc nào. Cô hát như cô vẫn hát xưa nay, miệng chỉ hé ra một chút, thế mà ngồi tận hàng cuối vẫn nghe rõ từng lời.
-
-::: verse
-| Bàn tay bên trái một đường,
-| Bàn tay bên phải chọn phương của mình.
-| Giữa hai, ai bước lặng thinh,
-| Bao năm tôi chẳng biết hình dáng ai.
-| Chẳng hề vướng nhịp cả hai.
-| Tôi thưa: "Tên gọi là ai, hỡi người?"
-| "Đêm nào ta cũng đây thôi,"
-| Người cười, "ta với người ngồi là ta."
-:::
-
-Bác Henry ngồi giữa Alice và Oliver, trên đầu gối là năm con số. Mãi đến khi hết nhạc bác mới nhớ ra để nhìn chúng.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Người ấy là ai? · Ông Householder thật**
-
-Alston Householder sinh năm 1904 ở Rockford, bang Illinois. Vào đại học, thoạt đầu ông học triết chứ không học toán. Sau khi lấy bằng tiến sĩ năm 1937, ông làm tám năm về toán học của sự sống, và là đồng tác giả một cuốn sách về hệ thần kinh. Năm 1946 ông đến phòng thí nghiệm Oak Ridge và lại đổi nghề lần nữa: có máy tính mới rồi, tính thế nào cho tốt? Khi ấy có rất nhiều phương pháp, và ông chỉ ra rằng không ít phương pháp thật ra chỉ là một, mặc áo khác nhau. Năm 1961 ông mời các chuyên gia về họp ở dãy núi Smoky. Những cuộc họp ấy vẫn tiếp tục cả sau khi ông đã rời đi.
-
-*Nguồn: MacTutor History of Mathematics, "Alston Scott Householder".*
-:::
-
-::: card
-**Lời của chính họ · "Nó cứ thế mà có thôi"**
-
-Nghệ sĩ dương cầm người Canada Glenn Gould vừa đàn vừa hát, và trong các bản thu của ông ta nghe được tiếng hát ấy. Năm 1974, một nhà báo hỏi nếu bỏ được thì ông có bỏ không. Có chứ, Gould đáp, giá mà nó chỉ nằm ở một tần số, một tần số mà cây đàn không cần tới: "Tôi sẽ cắt nó đi ngay trong một giây; với tôi nó chẳng phải vốn quý gì, nó chỉ là một thứ không tránh được, lúc nào cũng đi theo tôi." Hồi ông chín, mười tuổi, người ta đã nói với ông y như bây giờ. Một lần khác ông bảo, không có nó thì ông chơi "kém đi rất nhiều".
-
-*Nguồn: bài phỏng vấn của Jonathan Cott trên Rolling Stone, 1974, và Richard Beaudoin, "Gould's Creaking Chair, Schoenberg's Metric Clarity", Music Theory Online 27.1, 2021.*
-:::
-
-::: links
-**Truyện sau:** 11.1. Bác Henry có năm nhân chứng, ai cũng nói thật, mà không đường thẳng nào đi qua cả năm.
-
-**Quay lại:** 10.1, *Góc giữa hai điệu nhạc*, nơi Người Lạ chưa biết tên mình, và 3.5, *Tấm gương của những con số*, nơi một cái bảng soi gương lần đầu tiên.
-
-**Bưu thiếp từ ga A20** (Những tấm gương không khép lại): *"Alice thân mến, tôi đứng giữa hai tấm gương, và có vô hạn ông tôi. Từ thứ ba đến giờ chúng tôi vẫn đang bàn xem ai phải quét tiệm. Edmund & Sons, và Sons, và Sons, chi nhánh gương."*
-
-**Trong Math3 Handbook:** A1, mục 10.7, định nghĩa `def:householder-reflection`, các mệnh đề `prop:orth-householder` và `prop:orth-householder-target`, ví dụ `ex:orth-reflect-34`, thuật toán `alg:householder-qr`, và cạm bẫy `pit:orth-householder-sign`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Alston Scott Householder", MacTutor, Đại học St Andrews.*
