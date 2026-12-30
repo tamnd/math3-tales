@@ -1,212 +1,207 @@
 ---
-title: Hai cỗ máy đơn giản thay cho một
+title: Một trăm đơn hàng
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Hai đứa trẻ đã tìm ra chỗ của hai cỗ máy bị mất trong bộ đồng hồ của lâu đài. Bảy giờ sáng mai, cỗ xe ngựa của thư viện sẽ rời quảng trường, và trong túi hai đứa là ba dụng cụ nhỏ biết đặt một cây cầu nằm xuống. Nhưng cầu đã nằm xuống thì còn phải nằm yên. Mỗi chuyến hàng chạy qua cầu lại cần hai quả nặng riêng ở phía sau. Danh sách các quả nặng do ông Edmund giữ. Ông có một trăm chuyến hàng, và từ hôm thứ Ba đến giờ ông tính xong bốn.
+Cậu bé Oliver đã gọt sẵn mười cây bút chì, vì trên tấm thảm trước cửa có một trăm tờ phiếu mà cậu thì thích chuẩn bị đâu ra đấy. Tất cả là phiếu đặt hàng gửi ông Edmund. Khách ghi trên phiếu họ muốn bao nhiêu trà, bao nhiêu đường, bao nhiêu nến. Khổ nỗi ông Edmund không gửi hàng lẻ qua bưu điện. Ông có ba loại hộp đóng sẵn, và với mỗi tờ phiếu, ông phải biết cần gửi mấy hộp mỗi loại.
+
+| | Hộp một người | Hộp dã ngoại | Hộp đêm dài |
+|---|---:|---:|---:|
+| Trà | 1 | 2 | 1 |
+| Đường | 2 | 5 | 3 |
+| Nến | 1 | 5 | 6 |
+
+Phiếu đầu tiên ghi 7 trà, 17 đường, 20 nến. Thế là có ba phương trình với ba ẩn, và Oliver giải xong. Phiếu thứ hai ghi 3, 7 và 8, và cậu lại giải từ đầu. Còn chín mươi tám tờ nữa, tờ nào cũng dùng chung bảng này. Có cách nào để phần việc dài nhất chỉ phải làm một lần không?
+
+## Hai, một, ba
+
+Oliver dùng phép khử đã học ở Chương 2. Lấy các hàng dưới trừ đi một bội của hàng trên, cho đến khi góc dưới bên trái toàn số 0:
+
+$$\begin{pmatrix}1&2&1\\2&5&3\\1&5&6\end{pmatrix}\to\begin{pmatrix}1&2&1\\0&1&1\\0&3&5\end{pmatrix}\to\begin{pmatrix}1&2&1\\0&1&1\\0&0&2\end{pmatrix}$$
+
+Đầu tiên, hàng 2 bớt đi 2 lần hàng 1. Tiếp theo, hàng 3 bớt đi 1 lần hàng 1. Cuối cùng, hàng 3 vừa tìm được bớt đi 3 lần hàng 2 vừa tìm được. Ở tờ phiếu đầu, bước nào cậu cũng phải nghĩ. Đến tờ thứ năm thì khỏi cần nghĩ. Đến tờ thứ mười thì cậu ngủ gục, còn tay cậu vẫn viết tiếp.
+
+Cô bé Alice ngồi bên cạnh lắng nghe, vì cậu đang nói mơ. "Hai," cậu nói. "Một. Ba." Sang tờ phiếu sau lại đúng như thế: "Hai. Một. Ba."
+
+![Hình 1. Ba bước khử. Các số 2, 1 và 3 lấy từ bảng ba loại hộp. Tờ phiếu ở dưới chỉ bị kéo theo.](figs/01-vi.svg)
+
+::: {.verse}
+**Lời Oliver nói mơ**
+
+| "Hàng hai bớt hai lần
+| Hàng đầu." Cậu nói mơ.
+| Má kề bên lọ mực,
+| Tay vẫn viết từng tờ.
+|
+| "Hàng ba bớt hàng đầu,
+| Bớt ba lần hàng hai."
+| Cậu ngáy. Tay vẫn viết,
+| Tờ ngắn lẫn tờ dài.
+|
+| Phiếu mỗi tờ một khác,
+| Các bước chẳng đổi thay.
+| Tỉnh dậy, mười một phiếu
+| Xong lúc nào chẳng hay.
 :::
 
-Ông Edmund đặt quyển sổ cái lên bàn thợ, và cái bàn kêu lên một tiếng.
+Tỉnh hẳn rồi, cậu tự nhận ra: đầu ngủ mà tay vẫn làm được, thì hẳn là lần nào cũng làm y như nhau. Người ta chọn các bước sao cho số 0 hiện ra trong *bảng*, mà tờ phiếu nào cũng dùng chung một bảng. Các số trên phiếu chỉ đứng ở bên cạnh và bị kéo theo.
 
-"Hai quả nặng," ông nói. "Quả bên trái và quả bên phải. Và hai dòng, dòng nào cũng phải đúng. Dòng thứ nhất là để cầu khỏi bập bênh. Dòng thứ hai là để dây xích khỏi giật cái tay quay. Quy tắc này có từ hai trăm năm nay rồi. Chuyến hàng nào cũng theo quy tắc ấy. Chỉ có phần bên phải là khác, vì phần ấy do chuyến hàng quyết định."
+## Tấm thẻ và phần còn lại
 
-Ông cho chúng xem chuyến số một, xe chở thư. Gọi $x$ là quả nặng bên trái, $y$ là quả nặng bên phải, tính bằng tạ.
+Alice đã chép ba con số ấy lên một tấm thẻ. Số nào tạo ra số 0 ở chỗ nào thì cô viết vào đúng chỗ ấy. Số 2 đã tạo ra số 0 ở hàng 2, cột 1, nên cô viết số 2 vào đó. Hai số kia cũng vậy. Trên đường chéo chính cô viết toàn số 1. Tấm thẻ được gọi là $L$. Phần còn lại của bảng sau khi khử xong được gọi là $U$:
 
-$$\begin{aligned}2x+y&=3\\4x+5y&=9\end{aligned}$$
+$$L=\begin{pmatrix}1&0&0\\2&1&0\\1&3&1\end{pmatrix}\qquad U=\begin{pmatrix}1&2&1\\0&1&1\\0&0&2\end{pmatrix}$$
 
-"Tôi lấy dòng dưới bớt đi hai lần dòng trên. Còn lại ba $y$, và nó bằng ba. Vậy $y$ là một, rồi $x$ là một. Tôi làm hết hai mươi phút."
+Phía trên đường chéo chính của $L$ toàn số 0, phía dưới đường chéo chính của $U$ cũng toàn số 0. Những ma trận như thế gọi là **ma trận tam giác**: $L$ là tam giác dưới, $U$ là tam giác trên. Hai chữ này lấy từ tiếng Anh, lower là dưới và upper là trên.
 
-"Bốn chuyến là tám mươi phút," Alice nói. "Mà ông làm từ hôm thứ Ba."
+Oliver nhìn tấm thẻ và muốn thêm dấu trừ vào trước mỗi số, vì các bội ấy đều đã *bị bớt đi*. Nhưng tấm thẻ là để cộng trả lại. Hàng 3 của bảng đã mất 1 lần hàng đầu và 3 lần hàng thứ hai của $U$, phần còn lại chính là hàng thứ ba của $U$. Vậy hàng cũ là
 
-"Mỗi chuyến tôi tính ba lần," ông Edmund nói, "vào ba ngày khác nhau. Lần đầu người ta có thể nhầm. Lần thứ hai người ta có thể nhầm lại đúng chỗ ấy." Ông bỏ mũ ra. "Việc mới làm một lần thì coi như chưa làm."
+$$1\cdot(1,2,1)+3\cdot(0,1,1)+1\cdot(0,0,2)=(1,5,6)$$
 
-Oliver bấm đốt ngón tay. "Chín mươi sáu chuyến. Ba lần. Hai mươi phút. Thế là chín mươi sáu *giờ*."
-
-Lúc ấy là bảy giờ tối thứ Sáu, và một lúc lâu không ai nói gì. Giáo sư đi ra ngoài nướng bánh mì.
-
-![Hình 1. Thứ Sáu, bảy giờ tối. Quyển sổ cái, và cái nằm trên nó.](figs/1-ledger.svg)
-
-## Chuyến số hai có con mèo
-
-Họ dọn chỗ trên bàn thợ. Oliver nhận chuyến số năm, còn ông Edmund tính chuyến số một lần thứ tư, để lấy đà. Alice ngồi đối diện, việc của cô là gọt bút chì.
-
-Quyển sổ được cây đèn sưởi ấm, nên Euclid đã nằm lên đó. Nó nằm bên phải trang sổ. Alice muốn tra cái gì thì chỉ nhìn thấy nửa bên trái.
-
-Cô lật một trang ngay dưới bụng nó. Cô lật thêm trang nữa.
-
-"Ông Edmund ơi," cô nói, "ông chép hai lần cùng một trang này."
-
-"Không đời nào. Đây là chuyến số hai, còn kia là chuyến số ba."
-
-"Chuyến số hai có con mèo nằm lên. Cháu không thấy được cái gì làm cho nó là số hai cả. Nhưng chỗ này thì y hệt. Hai với một, bốn với năm. Rồi ông bớt đi hai lần dòng trên. Rồi còn hai với một, không với ba. Rồi cháu lật sang, và lại hai với một, bốn với năm." Cô lật thêm trang nữa. "Ông viết nó mười hai lần rồi. Ông lấy bốn bớt đi hai lần hai, nó ra không, và lần nào ông cũng *ngạc nhiên*."
-
-"Tôi không ngạc nhiên," ông Edmund nói. "Tôi cẩn thận."
-
-Cô nhấc một chân sau của Euclid lên. Bên dưới là các con số của chuyến hàng, và chỉ ở đó mới có cái mới trên mỗi trang.
-
-![Hình 2. Ba chuyến hàng. Bên trái thì trang nào cũng như nhau, từ dòng đầu đến dòng cuối.](figs/2-pages.svg)
-
-"Vế trái đâu có biết mình thuộc chuyến nào," Alice nói. "Nó chẳng bao giờ hỏi. Vậy thì mình làm một lần thôi, rồi *giữ* lấy."
-
-Cô xé một mẩu ở mép giấy và ghi lại phần còn lại của vế trái khi đã làm xong: 2 1, bên dưới là 0 3. Rồi cô nghĩ một lát, và bên dưới nữa cô viết đúng một con số 2.
-
-"Số hai ấy để làm gì?" Oliver hỏi.
-
-"Đó là việc ông ấy đã *làm*. Lấy dòng dưới bớt hai lần dòng trên. Nếu em chỉ giữ lại kết quả thì em không biết bên phải phải làm gì."
-
-Bây giờ đến lượt bạn. Chuyến số năm là xe của thư viện, sáng mai nó đến. Hai con số của nó là 7 và 20. Bạn có mẩu giấy của Alice, và bạn không được đụng đến vế trái nữa. Làm sao tìm ra hai quả nặng? Bạn thử đi đã, rồi hãy đọc tiếp.
-
-## Hai căn phòng
-
-"Trước hết bên phải phải đuổi cho kịp đã," Alice nói. "Hai lần bảy là mười bốn. Hai mươi bớt mười bốn còn sáu. Vậy bây giờ là bảy và sáu. Đấy là phòng thứ nhất." Cô đẩy tờ giấy sang cho Oliver. "Và ở kia có cửa sang phòng anh."
-
-Oliver nhìn phần còn lại:
-
-$$\begin{aligned}2x+y&=7\\3y&=6\end{aligned}$$
-
-Cậu định bắt đầu từ trên, vì ai chẳng bắt đầu từ trên. Nhưng dòng trên có hai quả nặng chưa biết, còn dòng dưới chỉ có một. Thế là cậu bắt đầu từ dưới. "Quả bên phải là hai," cậu nói. "Giờ thì đi lên được rồi. Hai $x$ thêm hai là bảy. Quả bên trái là hai rưỡi."
-
-Cậu nhìn đồng hồ. Xong trước cả mẻ bánh nướng.
-
-"Trong phòng em thì đi xuống," Alice nói, "còn trong phòng anh thì đi lên."
-
-![Hình 3. Xe của thư viện đi qua hai căn phòng. Phòng thứ nhất đi xuống, phòng thứ hai đi lên.](figs/3-rooms.svg)
-
-Giáo sư đặt đĩa bánh vào chỗ trống duy nhất còn lại trên bàn. "Hai căn phòng," ông nói. "Thế trên cửa ghi gì?"
-
-Mỗi phòng là một cỗ máy, mà cỗ máy thì có tấm biển. Phòng của Oliver thì khỏi phải hỏi. Đó là 2 1, bên dưới là 0 3, và cậu cắt nó bằng bìa cứng. Còn phòng của Alice, cậu lấy 1 0, bên dưới là −2 1, vì cô có bớt đi. Rồi cậu cầm hai tấm biển trước sau và nhân lại, vì cả hai gộp vào phải ra cỗ máy của cây cầu như cũ.
-
-$$\begin{pmatrix}1&0\\-2&1\end{pmatrix}\begin{pmatrix}2&1\\0&3\end{pmatrix}=\begin{pmatrix}2&1\\-4&1\end{pmatrix}$$
-
-"Không phải rồi," cậu nói. "Bên dưới phải là bốn và năm chứ."
-
-Alice lấy ngón tay dò lại. Cô bắt đầu từ các quả nặng, vì ở cây cầu mọi việc bắt đầu từ đó. "Chúng treo ở kia, và đi qua tấm biển của *anh* trước. Ra bảy và sáu. Rồi nó phải thành bảy và hai mươi. Vậy là cây cầu *thêm* hai lần bảy vào." Cô cầm lấy bút chì. "Mình chỉ lấy nó ra lại thôi. Mình đang đi xuyên qua ngôi nhà từ cửa sau."
-
-$$\begin{pmatrix}1&0\\2&1\end{pmatrix}\begin{pmatrix}2&1\\0&3\end{pmatrix}=\begin{pmatrix}2&1\\4&5\end{pmatrix}$$
-
-Oliver lấy hộp xì gà trên kệ xuống và nhặt ra cái dụng cụ trượt. Cậu vặn con vít đến số 2 rồi đặt nó cạnh tấm biển. Hai cái y như nhau.
-
-"Một cỗ máy cũ," ông Edmund chậm rãi nói. "Và các cháu biến nó thành hai cỗ. Ở cửa hàng tôi thì thế không gọi là tiết kiệm."
-
-"Nhưng hai cỗ này *đơn giản*," Alice nói. "Một cỗ chỉ biết nhìn lên, còn một cỗ chỉ biết nhìn xuống."
-
-## Mười hai giờ kém hai mươi
-
-Họ làm như người ta vẫn làm khi có đám cháy: đứng thành một dây. Giáo sư đọc hai con số trong sổ. Alice làm phòng thứ nhất, tức là một lần nhân và một lần trừ. Cô đẩy tờ giấy sang trái. Oliver làm phòng thứ hai. Cậu đẩy tiếp cho ông Edmund.
-
-Ông Edmund cầm tờ giấy bằng hai ngón tay.
-
-"Cái này mới làm có một lần," ông nói.
-
-"Ông làm lại cũng được ạ," Oliver nói. "Nhưng thế thì ông làm giống bọn cháu, và nhầm đúng chỗ bọn cháu nhầm."
-
-"Ông làm theo chiều *xuôi* cũng được mà," Alice nói. "Ông lấy hai quả nặng của bọn cháu bỏ vào cỗ máy cũ của ông, cỗ to ấy. Nếu ra đúng chuyến hàng thì đúng. Nếu không thì ông cứ quát."
-
-Ông Edmund nghĩ một lúc. Đó là làm việc. Đó không phải là làm lại việc cũ. Và ông được làm một trăm lần. Ông xắn tay áo. Trông ông gần như vui vẻ.
-
-Đến chuyến ba mươi mốt thì ông quát. Oliver quên chia cho ba.
-
-Đến chuyến năm mươi thì hết bánh, và giáo sư hâm chút sữa cho con mèo. Đến chuyến tám mươi, Alice nhận ra mình cứ nói "hai lần dòng trên" dù chẳng ai hỏi. Lúc này Euclid ngủ bên trái quyển sổ. Chẳng ai cần đến bên ấy nữa.
-
-Mười hai giờ kém hai mươi, giáo sư đọc chuyến số một trăm. "Một cây dương cầm," ông nói. "Kèm người chơi đàn."
-
-::: {.play #ledger-pages}
-![](figs/play-still.svg)
-
-**Quyển sổ của ông Edmund.** Trước hết hãy vặn con vít sao cho góc dưới bên trái thành số 0. Thế là vế trái đã xong, và bạn giữ nó lại. Sau đó có ba chuyến hàng đến. Hãy treo hai quả nặng cho từng chuyến, bắt đầu từ dòng dưới. Cuối cùng bạn sẽ thấy mình tiết kiệm được bao nhiêu bước. Có một bảng hoàn toàn không làm theo cách này được. Đã có một cái nút dành cho nó.
-:::
-
-## Bí mật toán học
-
-Ma trận mà phía trên đường chéo toàn số không gọi là ma trận **tam giác dưới**, ký hiệu là $L$. Ma trận mà phía dưới đường chéo toàn số không gọi là ma trận **tam giác trên**, ký hiệu là $U$. **Phân rã LU** là viết một ma trận thành tích của hai ma trận như thế:
+Các số 1, 3, 1 là hàng thứ ba của tấm thẻ. Hai hàng kia cũng đúng như vậy. Trong một tích, mỗi hàng của ma trận bên trái cho biết phải trộn các hàng của ma trận bên phải thế nào. Vì thế tất cả những điều vừa rồi viết gọn được thành một dòng:
 
 $$A=LU$$
 
-Bạn không phải đi tìm hai ma trận ấy. Khi làm phép khử ở Chương 2, bạn được chúng mà không mất thêm gì. Phần còn lại ở cuối chính là $U$. Còn $L$ là quyển sổ tay. Trên đường chéo của nó là các số một, và mỗi chỗ phía dưới ghi lại bạn đã bớt đi mấy lần dòng trên. Bớt hai lần thì ghi số 2, dấu cộng.
+Đây là **phân tích LU** của ma trận $A$. Tấm thẻ không tốn thêm công nào. Muốn khử thì đằng nào cũng phải tính các số trên đó. Alice chỉ giữ lại, không vứt đi.
 
-![Hình 4. Một bảng đầy số, và hai tam giác làm nên nó.](figs/4-triangles.svg)
+![Hình 2. Hàng thứ ba của tấm thẻ cho biết cần mấy lần mỗi hàng của U để có lại hàng thứ ba của bảng.](figs/02-vi.svg)
 
-Bây giờ $A\mathbf x=\mathbf b$ trở thành hai việc nhỏ:
+## Xuống thang rồi lên thang
 
-$$L\mathbf z=\mathbf b\ \text{ (từ trên xuống)},\qquad U\mathbf x=\mathbf z\ \text{ (từ dưới lên)}$$
+Tấm thẻ giúp gì cho tờ phiếu tiếp theo? Ta cần tìm $\mathbf x$ sao cho $LU\mathbf x=\mathbf b$, với $\mathbf b$ là đơn hàng. Hãy đặt tên cho thứ chưa biết ở giữa: $\mathbf c=U\mathbf x$. Khi đó một câu hỏi tách thành hai. Trước hết giải $L\mathbf c=\mathbf b$, sau đó giải $U\mathbf x=\mathbf c$. Ta viết $c_1$, $c_2$, $c_3$ là ba số của $\mathbf c$ kể từ trên xuống, và với $\mathbf x$ cũng viết như thế.
 
-Mỗi dòng chỉ có một số chưa biết, vì những số khác bạn đều biết rồi.
+Cả hai đều dễ, vì một tam giác thì giống cái cầu thang. Hàng đầu của $L\mathbf c=\mathbf b$ chỉ có một ẩn. Hàng thứ hai có hai ẩn, nhưng lúc ấy ta đã biết một. Cứ thế ta đi xuống từng bậc:
 
-Với hai ẩn số thì chẳng tiết kiệm được mấy. Với một nghìn ẩn số thì khác hẳn. Làm ra hai tam giác tốn chừng $\frac23n^3$ bước, còn đi qua cả hai phòng tốn $2n^2$ bước. Với $n=1000$ và một trăm chuyến hàng, người lần nào cũng làm lại từ đầu cần 66,867 tỷ bước. Người giữ lại vế trái cần 0,867 tỷ. Ít hơn 77 lần.
+$$c_1=7,\qquad c_2=17-2\cdot7=3,\qquad c_3=20-1\cdot7-3\cdot3=4$$
 
-![Hình 5. Vẫn một trăm chuyến hàng, với một nghìn ẩn số. Bên trái là làm lại tất cả mỗi lần, bên phải là giữ lại vế trái.](figs/5-hundred.svg)
+Trong $U\mathbf x=\mathbf c$ thì hàng *cuối cùng* mới là hàng chỉ có một ẩn, nên bây giờ ta đi lên:
 
-Không phải lúc nào cũng làm được ngay. Nếu ở chỗ bạn muốn bắt đầu lại là số không, bạn phải đổi chỗ hai dòng trước. Việc ấy cũng là một ma trận. Nó tên là $P$, nó chỉ đổi thứ tự các dòng, và khi ấy ta có $PA=LU$.
+$$x_3=\tfrac42=2,\qquad x_2=3-1\cdot2=1,\qquad x_1=7-2\cdot1-1\cdot2=3$$
 
-## Thử tại nhà: một bảng giá
+Ba hộp một người, một hộp dã ngoại, hai hộp đêm dài. Lượt đi xuống chính là việc tay Oliver đã làm với các số trên phiếu trong lúc cậu ngủ. Lượt đi lên là đoạn cuối của phép khử nào cũng có. Vậy công việc chia làm hai phần. Các bước khử của bảng chỉ làm một lần, còn hai lượt xuống và lên thì tờ phiếu nào cũng phải làm.
 
-Lấy hai thứ hay có trong bếp, chẳng hạn hạt dẻ và nho khô. Một người khác bí mật đặt ra một quy tắc hai dòng, kiểu như: *dòng thứ nhất là hai hạt dẻ và một quả nho, dòng thứ hai là bốn hạt dẻ và năm quả nho*. Hạt dẻ và nho có giá bí mật, và bạn chỉ được nghe hai tổng tiền.
+![Hình 3. Xuống cầu thang L rồi lên cầu thang U. Mỗi bậc dùng những số đã tìm được ở các bậc trước.](figs/03-vi.svg)
 
-Hãy tìm ra giá, và viết ra hết mọi bước. Rồi người kia đổi giá, nhưng không đổi quy tắc, và đọc cho bạn hai tổng mới. Làm như thế năm lần. Đo xem lần đầu mất bao lâu và lần thứ năm mất bao lâu. Nếu đến lần thứ năm bạn vẫn còn viết lại vế trái thì bạn chính là ông Edmund, và bạn nên được tặng một cái mũ.
+| Phiếu | Đơn hàng $\mathbf b$ | Xuống hết cầu thang, $\mathbf c$ | Lên hết cầu thang, số hộp $\mathbf x$ |
+|---|---|---|---|
+| Thứ nhất | $(7,17,20)$ | $(7,3,4)$ | $(3,1,2)$ |
+| Thứ hai | $(3,7,8)$ | $(3,1,2)$ | $(2,0,1)$ |
+| Một bà ở bên hồ | $(1,1,1)$ | $(1,-1,3)$ | $(\frac92,-\frac52,\frac32)$ |
 
-## Câu đố
+Đơn của bà ở bên hồ thì đành chịu. Không ai gửi được nửa hộp, cũng không ai lấy về được hai hộp rưỡi chưa hề giao. Ông Edmund viết cho bà một lá thư rất lễ phép.
 
-1. Cần cẩu ở bến cảng có quy tắc $\begin{pmatrix}3&1\\6&4\end{pmatrix}$. Hãy làm ra hai tam giác của nó. Rồi tìm hai quả nặng cho chuyến hàng $(5,14)$.
-2. Đây là một quy tắc ba dòng, và việc khó đã làm xong: $\begin{pmatrix}2&1&1\\4&-6&0\\-2&7&2\end{pmatrix}=\begin{pmatrix}1&0&0\\2&1&0\\-1&-1&1\end{pmatrix}\begin{pmatrix}2&1&1\\0&-8&-2\\0&0&1\end{pmatrix}$. Hãy mang chuyến hàng $(5,-2,9)$ đi qua cả hai phòng.
-3. Trang cuối quyển sổ là cổng sau, với quy tắc $\begin{pmatrix}0&1\\1&1\end{pmatrix}$. Vì sao nó không có $L$ và $U$? Bạn làm gì với chuyến hàng $(2,5)$?
+## Tốn bao nhiêu công
 
-::: answers
-**1.** Bớt đi hai lần dòng trên, vậy $L$ là 1 0, bên dưới 2 1, còn $U$ là 3 1, bên dưới 0 2. Phòng thứ nhất biến $(5,14)$ thành $(5,4)$. Đi từ dưới lên, quả bên phải là 2 và quả bên trái là 1. **2.** Ở phòng thứ nhất, số đầu vẫn là 5. Số thứ hai là $-2-2\cdot5=-12$, số thứ ba là $9+5-12=2$. Ở phòng thứ hai bạn bắt đầu từ dưới cùng: 2, rồi $-8y=-12+4$ nên là 1, rồi $2x=5-1-2$ nên là 1. Kết quả là $(1,1,2)$. **3.** Góc trên bên trái là số không, và bạn bớt số không khỏi dòng dưới bao nhiêu lần thì số 1 ở đó vẫn còn. Vậy hãy đổi chỗ hai dòng, và đổi cả chuyến hàng: 1 1, bên dưới 0 1, với $(5,2)$. Thế đã là một tam giác rồi. Quả bên phải là 2 và quả bên trái là 3.
+Với ba loại hộp thì chẳng tiết kiệm được mấy. Nhưng các kỹ sư có những bảng một nghìn hàng, và cùng một cây cầu phải tính với một trăm cách xếp tải khác nhau. Ta thử đếm số phép tính. Mỗi phép cộng, trừ, nhân hay chia đều tính là một.
+
+Khi khử, ta phải làm sạch từng cột trong $n$ cột. Với cột đầu tiên, ta phải sửa gần $n$ hàng, mỗi hàng sửa gần $n$ số, mỗi số tốn một phép nhân và một phép trừ. Nếu cột nào cũng thế thì tốn $2\cdot n\cdot n\cdot n$ phép tính. Nhưng sau mỗi cột, ô vuông các số còn phải sửa lại nhỏ đi. Xếp những ô vuông ấy chồng lên nhau thì được một hình chóp chứ không phải một khối lập phương, mà hình chóp chỉ bằng một phần ba khối lập phương. Vậy tổng cộng chỉ tốn khoảng $\frac23n^3$ phép tính, chưa đến $2n^3$.
+
+Phần của tờ phiếu rẻ hơn nhiều. Một tam giác chỉ có khoảng $\frac12n^2$ số, mỗi số dùng một lần, cho một phép nhân và một phép trừ. Hai tam giác tốn khoảng $2n^2$ phép tính.
+
+| Với $n=1000$ và 100 đơn hàng | Phần của bảng | Phần của phiếu | Tổng, tính bằng triệu phép tính |
+|---|---|---|---:|
+| Lần nào cũng làm lại từ đầu | 100 lần 667 triệu | 100 lần 2 triệu | khoảng $66\,900$ |
+| Giữ lại $L$ và $U$ | một lần 667 triệu | 100 lần 2 triệu | khoảng 870 |
+
+![Hình 4. Số phép tính cho 100 đơn hàng. Thanh dài gấp hơn 70 lần thanh ngắn.](figs/04-vi.svg)
+
+Sao không tìm ma trận nghịch đảo $A^{-1}$, cỗ máy chạy ngược cái bảng, rồi nhân với từng đơn hàng? Cách ấy cũng được. Nhưng nghịch đảo có $n$ cột, và mỗi cột là nghiệm của một hệ phương trình riêng, như ta đã thấy ở 3.3. Vậy là chưa nhận đơn nào đã phải giải thêm $n$ tờ phiếu. Dù bỏ qua mọi phép tính với số 0, tổng cộng vẫn tốn khoảng $2n^3$ phép tính, gấp ba lần việc chỉ tìm $L$ và $U$. Sau đó mỗi đơn hàng vẫn tốn khoảng $2n^2$, đúng bằng khi dùng hai tam giác. Giữ hai tam giác thì rẻ hơn.
+
+## Khi ở góc là số 0
+
+Không phải bảng nào cũng cho ta bắt đầu. Trong bảng
+
+$$\begin{pmatrix}0&1\\1&1\end{pmatrix}$$
+
+ở góc trên bên trái là số 0. Không có bội nào của 0 xóa được số 1 ở bên dưới. Số ở góc mà ta dùng để làm sạch một cột gọi là **phần tử trụ**, và phần tử trụ không được bằng 0. Bảng này không có phân tích $LU$ nào cả. Muốn có thì góc của $U$ phải là 0, và số 1 ở dưới phải là một bội của 0, mà bội nào của 0 cũng là 0.
+
+Sửa thì dễ: viết các hàng theo thứ tự khác. Đường đứng trước trà thì cửa hàng vẫn là cửa hàng ấy. Việc này do món đồ nghề thứ nhất ở 3.4, món cho hai hàng đổi chỗ, đảm nhận. Ta gọi ma trận ấy là $P$:
+
+$$PA=\begin{pmatrix}0&1\\1&0\end{pmatrix}\begin{pmatrix}0&1\\1&1\end{pmatrix}=\begin{pmatrix}1&1\\0&1\end{pmatrix}$$
+
+Bây giờ phần tử trụ là 1, và ở đây tam giác đã xong luôn. Với bảng lớn hơn, có khi nhiều hàng phải đổi chỗ. Khi ấy $P$ ghi lại mọi lần đổi chỗ, và ta có $PA=LU$. Nhưng các số trên mỗi tờ phiếu cũng phải đổi chỗ theo. Có lần Oliver quên, và đơn của một ông khách đặt 3 trà với 10 đường bị cậu giải nhầm thành 10 trà với 3 đường. Đáp số là 10 hộp loại này và âm 7 hộp loại kia, thế là ông Edmund lại phải viết thêm một lá thư lễ phép.
+
+![Hình 5. Hai hàng đổi chỗ, trong bảng và cả trên tờ phiếu.](figs/05-vi.svg)
+
+Phần tử trụ gần bằng 0 còn tệ hơn, vì máy vẫn chạy và chẳng ai báo lỗi. Máy tính bỏ túi của Oliver chỉ giữ được ba chữ số của mỗi số. Số 9999 máy ghi thành $10\,000$, số 9998 cũng thành $10\,000$, còn 0,9999 thành 1. Cậu thử hai phương trình sau, mà nghiệm đúng rất gần với $x=1$, $y=1$:
+
+$$0{,}0001x+y=1,\qquad x+y=2$$
+
+| | Phần tử trụ 0,0001 | Phần tử trụ 1, sau khi hai hàng đổi chỗ |
+|---|---|---|
+| Bớt đi | $10\,000$ lần hàng đầu | 0,0001 lần hàng đầu |
+| Hàng hai phải là | $-9999y=-9998$ | $0{,}9999y=0{,}9998$ |
+| Máy tính chỉ giữ được | $-10\,000y=-10\,000$ | $1y=1$ |
+| Máy tính tìm ra | $y=1$, $x=0$ | $y=1$, $x=1$ |
+
+Trong cột giữa, số $10\,000$ lớn đến nỗi số 1 và số 2 của hàng hai rơi mất khỏi màn hình. Mọi điều hàng ấy nói về $x$ cũng mất theo. Vì vậy các chương trình máy tính thường dò cả cột trước rồi chọn số có giá trị tuyệt đối lớn nhất làm phần tử trụ. Khi ấy không bội nào lớn hơn 1. Nếu bảng có nghịch đảo thì trong cột luôn có một số khác 0 để chọn. Giả sử chẳng có số nào thì cột ấy thiếu phần tử trụ, và đến cuối sẽ còn lại một hàng toàn số 0. Ở 3.4 ta đã thấy bảng như thế chẳng có nghịch đảo.
+
+![Hình 6. Cùng một bài toán, cùng một máy tính bỏ túi. Nghiệm đúng ở gần (1, 1). Dùng phần tử trụ quá nhỏ thì máy sai hẳn một đơn vị.](figs/06-vi.svg)
+
+## Con đường đã đi
+
+![Hình 7. Từ tờ phiếu đến tấm thẻ và hai cầu thang.](figs/07-vi.svg)
+
+Phần việc dài chỉ làm một lần rồi cất trong hai tam giác. Sau đó mỗi tờ phiếu chỉ cần một lượt đi xuống và một lượt đi lên.
+
+::: {.verse}
+**Xuống rồi lên**
+
+| Bậc đầu chỉ một ẩn,
+| Tìm ra, bỏ túi ngay.
+| Bậc sau có hai ẩn,
+| Một đã nằm trong tay.
+|
+| Xuống đến chân cầu thang
+| Thì quay đầu đi lên.
+| Bậc cuối chỉ một ẩn,
+| Tính ra, mang lên trên.
+|
+| Mỗi bậc tìm một số,
+| Không phải tìm cả ba.
+| Lên hết thang thì thấy
+| Có người đã pha trà.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+Sáu giờ chiều, một trăm tờ phiếu đã xong, Oliver mới dùng hết hai trong mười cây bút chì. Mặt sau tờ cuối cùng còn có mấy dòng chữ của bác đưa thư Thomas, người đã mang cả chồng phiếu lên đồi. Bác hỏi từ làng đến lâu đài có bao nhiêu cách đi, vì bác muốn mỗi ngày đi một cách mới. Trong câu hỏi ấy không có hộp nào, cũng không có giá tiền. Ma trận có đếm được cách đi không?
 
-Có ba chỗ. Thứ nhất, với hai quả nặng thì Alice chỉ tiết kiệm được cứ ba bước một bước. Tối hôm ấy nhanh được phần lớn là nhờ không ai tính mỗi chuyến ba lần. Thứ hai, hai tam giác không phải là đường về. Chúng chính là cỗ máy ấy, được tháo rời. Muốn có cỗ máy chạy ngược, bạn vẫn phải đi qua hai phòng cho từng cột của nó, và hầu như chẳng bao giờ đáng công. Thứ ba, máy tính còn đổi chỗ hai dòng cả khi con số ở góc không phải số không mà chỉ là rất nhỏ. Chia cho một số tí hon thì những sai số tí hon thành to.
+## Bí mật toán học
 
-## Trên bến tàu
+> Một ma trận là **tam giác dưới** nếu phía trên đường chéo chính toàn số 0, và là **tam giác trên** nếu phía dưới đường chéo chính toàn số 0.
+>
+> **Phân tích LU:** nếu khi khử một ma trận vuông $A$ ta không gặp phần tử trụ nào bằng 0 thì $A=LU$. $U$ là phần còn lại sau khi khử. $L$ có đường chéo chính toàn số 1, và ở hàng $i$, cột $j$ bên dưới đường chéo ấy là số lần hàng $j$ mà ta đã bớt đi ở hàng $i$.
+>
+> **Giải phương trình:** $A\mathbf x=\mathbf b$ trở thành $L\mathbf c=\mathbf b$, giải từ trên xuống, rồi $U\mathbf x=\mathbf c$, giải từ dưới lên. Muốn vậy, trên đường chéo chính của $U$ không được có số 0.
+>
+> **Công việc:** khoảng $\frac23n^3$ phép tính, một lần, để có $L$ và $U$, rồi khoảng $2n^2$ cho mỗi $\mathbf b$ mới.
+>
+> **Đổi chỗ các hàng:** ma trận khả nghịch nào cũng có $PA=LU$, trong đó $P$ chỉ xếp lại thứ tự các hàng. Khi ấy ta giải $LU\mathbf x=P\mathbf b$.
 
-Bác Thomas đã ngủ thiếp đi trên thùng than. Bác cho danh sách vào túi, một trăm dòng, mỗi dòng hai quả nặng, rồi đạp xe đi. Họ còn thấy ngọn đèn của bác một lúc lâu giữa những hàng cây.
+Ở đây $\mathbf b$ là đơn hàng, $\mathbf x$ là đáp số, còn $\mathbf c$ là kết quả ở giữa đường. Chữ $n$ là số hàng của ma trận. Mỗi phép cộng, trừ, nhân hay chia hai số tính là một phép tính.
 
-Ông Edmund gấp quyển sổ lại. Ông nhìn nó như thể nó vừa mỏng đi.
+## Sổ tay của Alice
 
-"Bốn ngày," ông nói. "Mà nó nằm ngay trên kệ cạnh tôi suốt, cái vế trái ấy."
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Các bước khử thuộc về $A$ | Bàn tay ngủ gật: hai, một, ba | Làm việc dài chỉ một lần |
+| $L$ | Tấm thẻ ghi mọi thứ đã bớt đi | Trả lại, và lặp lại các bước cho đơn hàng mới |
+| $U$ | Phần còn lại của bảng | Lượt đi lên |
+| $L\mathbf c=\mathbf b$, $U\mathbf x=\mathbf c$ | Xuống thang rồi lên thang | Mỗi lúc chỉ giải một ẩn |
+| $\frac23n^3$ và $2n^2$ | Một thanh dài và một trăm lát mỏng | Biết cách nào đỡ tốn công |
+| Phần tử trụ và $PA=LU$ | Viết đường trước trà | Tránh góc bằng 0 hoặc gần bằng 0 |
 
-::: verse
-| Phòng đầu bước xuống từng dòng,
-| Phòng sau ngược bước, thong dong lên thềm.
-| Vế kia làm lại chi thêm,
-| Trăm xe qua hết, nửa đêm chưa tàn.
+## Thử nghĩ xem
+
+1. Tìm $L$ và $U$ của $\begin{pmatrix}2&3\\4&7\end{pmatrix}$, rồi giải hệ phương trình với $\mathbf b=(3,7)$.
+2. Trong ma trận $U$ của chúng ta, số ở góc dưới bên phải là 2. Nếu số ấy bằng 0 thì sao?
+3. Ông Edmund đổi một số trong bảng ba loại hộp. Trong một trăm tờ phiếu, những tờ nào phải tính lại? Còn tấm thẻ thì sao?
+
+::: {.answers}
+**Đáp án.** 1. Hàng 2 bớt đi 2 lần hàng 1. Vậy $L=\begin{pmatrix}1&0\\2&1\end{pmatrix}$ và $U=\begin{pmatrix}2&3\\0&1\end{pmatrix}$. Đi xuống: $c_1=3$, $c_2=7-6=1$. Đi lên: $x_2=1$, $x_1=\frac{3-3}2=0$. 2. Hàng thứ ba của $U$ sẽ toàn số 0, nên $A$ không có nghịch đảo. Bậc đầu tiên của lượt đi lên đòi $0\cdot x_3=c_3$. Với hầu hết đơn hàng thì không có nghiệm, còn khi $c_3=0$ thì có vô số nghiệm. 3. Phải tính lại tất cả, vì đáp số nào cũng lấy từ bảng ra. $U$ thì thế nào cũng đổi. Nếu số ấy nằm ở cột thứ nhất hoặc cột thứ hai thì tấm thẻ cũng đổi. Nhưng ba số 2, 1 và 3 chỉ lấy từ hai cột ấy. Vậy nếu số bị đổi nằm ở cột cuối thì tấm thẻ giữ nguyên, và mọi lượt đi xuống cũng giữ nguyên.
 :::
 
-Ra đến cửa ông quay lại. "Suýt nữa thì quên. Cái này cho cỗ xe sáng mai." Ông cắp dưới nách một cái gói có mùi chuồng ngựa. "Yến mạch. Ba túi. Jonas cho ngựa ăn một túi cho mỗi chặng đường. Không được thừa túi nào, thừa là con ngựa sinh ý."
+## Ghi chú lịch sử
 
-"Chú ấy đi đường nào ạ?" Alice hỏi.
+**Bốn mươi mốt phương trình trong một tuần.** Myrick Hascall Doolittle làm nghề tính thuê, thời ấy có hẳn một nghề như vậy. Từ năm 1873 đến năm 1911 ông làm việc cho Cục Trắc địa và Bờ biển Hoa Kỳ. Năm 1878 ông cho biết mình đã giải 41 phương trình trong một tuần, bằng giấy và bút chì. Năm 1946, bốn nhà toán học, trong đó có Alan Turing, cần khoảng hai tuần cho 18 phương trình, dù có máy tính cơ đặt trên bàn. Doolittle dùng mỗi bội cho cả một hàng số, nên chỉ phải mở bảng nhân in sẵn một lần cho bội ấy. Những số còn dùng nhiều lần thì ông chép riêng ra một bảng. Tấm thẻ của Alice cũng làm đúng việc đó.
 
-"Cái đó thì không ai nói cho cháu được," ông Edmund nói. "Chưa bao giờ ông ta đi hai lần cùng một lối."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Có thật đấy · Mười tám phương trình**
-
-Năm 1946 một hệ mười tám phương trình được gửi đến Phòng thí nghiệm Vật lý Quốc gia ở Anh. Bao nhiêu sai số làm tròn nhỏ như thế liệu có làm hỏng đáp số không? Người ta bàn đi bàn lại một hồi, rồi quyết định thôi bàn mà giải luôn. Bốn nhà toán học ngồi chừng hai tuần bên những chiếc máy làm tính đặt trên bàn. Một người trong số đó là Alan Turing, và ông "tin chắc rằng việc này sẽ thất bại". Đáp số đầu tiên đúng gần đến sáu chữ số. J. H. Wilkinson, một trong bốn người, gọi đó là một trận thua của Turing. Nhưng khoảng một năm sau Turing viết xong một bài báo về loại sai số này. "Hiệp hai thì chắc chắn thuộc về Turing!"
-
-*Nguồn: J. H. Wilkinson, "Some Comments from a Numerical Analyst", Journal of the ACM 18 (1971), tr. 144 và 145; J. F. Grcar, arXiv 0907.2397.*
-:::
-
-::: card
-**Định lý này của ai? · Hai tam giác**
-
-Người ta đã biết lấy dòng này bớt dòng kia từ rất lâu trước khi có ma trận. Còn việc trong đó có giấu tích của hai tam giác thì chỉ nhìn ra được khi phương trình được viết bằng ma trận. J. F. Grcar đã đọc lại các bài báo cũ. Từ cuối những năm 1930, trong một thời gian ngắn, có mấy người cùng mô tả nó. Trong số họ có nhà thiên văn Tadeusz Banachiewicz, người tự nghĩ ra một loại ma trận riêng để tính, và Henry Jensen, người đo đạc đất đai ở Đan Mạch. Rồi đến nhà thống kê Paul Dwyer, và John von Neumann cùng Herman Goldstine. Hai người này gọi phương pháp ấy là "sự kết hợp của hai mẹo". Vậy nên nó không của riêng ai.
-
-*Nguồn: J. F. Grcar, "How Ordinary Elimination Became Gaussian Elimination", arXiv 0907.2397, mục 5.*
-:::
-
-::: links
-**Truyện sau:** 3.8, *Có bao nhiêu đường đến lâu đài?* Ba túi yến mạch, và một người đánh xe không bao giờ đi lại lối cũ.
-
-**Quay lại:** 3.4, *Ba thao tác làm nên mọi chuyện*. Cái dụng cụ trượt có con vít chính là phòng thứ nhất trong hai phòng.
-
-**Bưu thiếp từ ga C1** (Giải tích số): *"Alice thân mến, con số nào cũng bị cắt cụt ở đâu đó. Xin đừng chia cho con số nhỏ nhất trong hộp. Chúng tôi đã thử một lần rồi. Edmund & Sons, chi nhánh Xưởng Sai Số Nhỏ."*
-
-**Bưu thiếp từ ga C3** (Đại số tuyến tính số): *"Oliver thân mến, một triệu dòng trước bữa tối. Vế trái chúng tôi làm xong rồi. Nhớ mang bánh mì nướng. Edmund & Sons, chi nhánh Lò Rèn Ma Trận."*
-
-**Trong Math3 Handbook:** A1, mục 3.7, định nghĩa `def:lu-factorization`, ví dụ `ex:lu-three`, định lý `thm:lu`, định nghĩa `def:permutation-matrix`, và hai chỗ dễ sai `pit:small-pivot`, `pit:lu-not-inverse`.
-:::
+*Nguồn: J. F. Grcar, "How ordinary elimination became Gaussian elimination", arXiv 0907.2397.*

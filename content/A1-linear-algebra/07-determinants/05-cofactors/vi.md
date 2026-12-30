@@ -1,229 +1,195 @@
 ---
 title: Chia lâu đài thành những mảnh nhỏ
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Nhà kho chứa được mười hai xe cỏ khô. Hai anh em đã tìm ra con số ấy nhờ sợi dây thừng, rồi lại tìm ra nó chỉ từ cái bảng, với sáu tích và không ai phải lôi kéo gì. Ông Gregory và bà Queenie đều đã ký. Nhưng một con số chưa đóng dấu thì chưa được tính, mà cả vùng chỉ có một con dấu, nằm trong lâu đài trên đỉnh đồi, nơi đặt Sở Địa chính. Giấy tờ đất phải ký vào trưa Chủ nhật. Hôm nay là thứ Sáu.
+Lâu đài đã qua chín đời chủ, và đời nào cũng thấy còn thiếu một căn phòng. Vì thế phòng nọ chồng lên phòng kia, có cầu thang dẫn thẳng vào tủ áo, và có một cái tháp nghiêng hẳn ra mặt hồ vì người xây tháp thích ngắm nước. Ông chủ thứ mười không cần thêm phòng. Ông chỉ ghét tiếng vang, và ông quyết định nhồi lông vũ cho đầy tháp.
+
+Lông vũ bán theo bao, mỗi bao một mét khối. Bác đo đất đã đo ba cạnh bắt đầu từ chân tháp và ghi thành ba hàng:
+
+$$A=\begin{pmatrix}2&0&1\\3&4&0\\1&2&5\end{pmatrix}$$
+
+Với một mảnh ruộng thì bác thuộc lòng cách tính, chỉ cần $ad-bc$. Liệu có tìm được một định thức lớn khi ta chỉ biết tính những định thức nhỏ?
+
+![Hình 1. Cái tháp nghiêng và ba cạnh của tháp.](figs/01-vi.svg)
+
+## Ai ngồi ghế đầu tiên
+
+Với ma trận này, công thức dài ở truyện 7.4 có sáu tích. Mỗi tích lấy một số ở mỗi hàng và mỗi cột, như khách chia nhau ghế ngồi. Cô bé Alice xếp sáu tích ấy thành nhóm, tùy theo hàng thứ nhất chọn số nào.
+
+Giả sử hàng 1 lấy số ở cột 1, tức là số $2$. Thế là cột 1 đã có chủ. Hàng 2 và hàng 3 chỉ còn cột 2 và cột 3 để chọn. Có hai cách chọn, cho hai tích $2\times4\times5$ và $-2\times0\times2$. Đưa số $2$ chung ra ngoài thì còn $4\times5-0\times2$. Đó lại là một định thức, nhưng nhỏ hơn, chỉ có bốn số. Muốn thấy bốn số ấy, ta gạch bỏ hàng 1 và cột 1.
+
+![Hình 2. Hàng thứ nhất có ba cách chọn. Gạch bỏ hàng và cột của số được chọn thì còn lại bốn số.](figs/02-vi.svg)
+
+Bỏ hàng $i$ và cột $j$, rồi lấy định thức của phần còn lại, ta được **định thức con** $M_{ij}$. Với hàng thứ nhất ta cần ba định thức con:
+
+$$M_{11}=4\times5-0\times2=20,\quad M_{12}=3\times5-0\times1=15,\quad M_{13}=3\times2-4\times1=2$$
+
+Sau đó nhân mỗi định thức con với con số đã chọn ở hàng 1 rồi gộp ba kết quả lại. Ở giữa có một dấu trừ, lát nữa ta sẽ biết vì sao.
+
+$$\det A=2\times20-0\times15+1\times2=42$$
+
+Tháp cần $42$ bao lông vũ. Số $0$ thật được việc. Số ấy xóa luôn cả định thức con đi kèm, nên chẳng cần tính số $15$ làm gì.
+
+Có thể nhìn tận mắt các phần này. Cạnh thứ nhất $(2,0,1)$ đi $2$ về phía đông và $1$ lên cao. Vậy ta tách tháp thành hai cái tháp có chung cạnh thứ hai và cạnh thứ ba. Một tháp có cạnh thứ nhất là $(2,0,0)$, tháp kia có $(0,0,1)$. Ở tháp đầu, ta đẩy hai cạnh còn lại theo hướng đông tây cho đến khi chúng không lệch về phía đông chút nào nữa. Khi đó mặt đáy là một mảnh nằm trong mặt phẳng bắc và cao, có hai cạnh $(4,0)$ và $(2,5)$, diện tích đúng bằng định thức con $20$. Nhân với $2$ mét theo hướng đông, ta được thể tích $40$. Tháp kia có thể tích $2$. Trong hình trông cũng to chẳng kém, nhưng tháp này mỏng như một cánh cửa.
+
+![Hình 3. Tháp lớn bằng hai cái tháp đơn giản hơn gộp lại.](figs/03-vi.svg)
+
+## Phía bên kia của tháp
+
+Ông chủ ưng con số ấy, nhưng ông là người cẩn thận nên đòi tính lại một lần nữa từ phía khác. Oliver nhận việc này. Điều gì đúng với hàng thì cũng đúng với cột, vậy cậu đi dọc cột thứ nhất, qua các số $2$, $3$ và $1$. Số $2$ vẫn có định thức con $20$ như lúc nãy. Với số $3$, cậu gạch bỏ hàng 2 và cột 1. Với số $1$, cậu gạch bỏ hàng 3 và cột 1:
+
+$$M_{21}=0\times5-1\times2=-2,\quad M_{31}=0\times0-1\times4=-4$$
+
+Cậu nhân, cậu cộng tất cả lại, và được
+
+$$2\times20+3\times(-2)+1\times(-4)=30$$
+
+Từ bữa sáng đến giờ cái tháp đã mất mười hai mét khối. Ông chủ chạy ra hồ tìm.
+
+::: {.verse}
+**Tòa tháp bị co**
+
+| Mười giờ, tháp chứa đủ
+| Bốn mươi hai bao lông.
+| Đúng trưa, đo lần nữa,
+| Ba mươi bao là xong!
+|
+| "Hay là tháp gặp lạnh?"
+| "Hay tại trời nắng to?"
+| "Hay là già nên lún?"
+| Ông chủ đi vòng đo.
+|
+| Alice nhìn tờ giấy,
+| Chỉ ô đen hàng hai:
+| "Tháp có co đâu ạ,
+| Dấu trừ bị bỏ ngoài!"
 :::
 
-Không ai xây tòa lâu đài ấy cả. Nó cứ thế mà thành. Suốt ba trăm năm, mỗi ông thư ký của Sở Địa chính lại xây thêm một căn phòng, và chưa ông nào dỡ đi căn nào. Thế nên trong đó có những cầu thang dẫn đến cầu thang, có một gian bếp nằm trong một gian bếp to hơn, và có một ngọn tháp mà muốn lên thì phải chui qua tủ quần áo.
+Cái tháp vẫn to như cũ. Chỗ sai nằm ở số $3$ của hàng 2. Lẽ ra số ấy phải mang dấu trừ:
 
-Ông thư ký bây giờ là một người nhỏ bé mang một chùm chìa khóa to. Ông đọc tờ giấy về nhà kho từ trên xuống dưới. Rồi ông đọc từ dưới lên trên.
+$$2\times20-3\times(-2)+1\times(-4)=40+6-4=42$$
 
-"Thiếu một năm," ông nói.
+## Vì sao có một bàn cờ
 
-"Năm nào ạ?" cô Gwen hỏi.
+Đổi chỗ hai hàng cạnh nhau, hoặc hai cột cạnh nhau, thì định thức đổi dấu. Chỗ đầu tiên của ma trận, ở hàng 1 cột 1, giữ nguyên dấu cộng. Nếu số được chọn nằm ở hàng $i$, cột $j$ thì ta đưa số ấy về chỗ đầu tiên. Hàng chứa số ấy đi lên, vượt qua $i-1$ hàng. Cột chứa số ấy đi sang trái, vượt qua $j-1$ cột. Các hàng, các cột còn lại vẫn theo thứ tự cũ, nên định thức con không hề hấn gì. Cả thảy đổi dấu $i+j-2$ lần, và dấu cuối cùng là $(-1)^{i+j}$.
 
-"Lâu đài không ghi nhà kho to bao nhiêu. Lâu đài ghi nhà kho to bao nhiêu *trong bao lâu*. Kho cho thuê năm năm, mà trong năm năm ấy nó sẽ còn bò thêm một đoạn xuống dốc." Ông rút bút ra. "Ba về phía đông, một về phía bắc, hai lên trên. Đó là cạnh thứ tư. Số năm viết trước tiên, lệ ở đây là thế."
+Chẳng cần lần nào cũng đếm. Bước sang ô bên cạnh, sang phải hay xuống dưới, là thêm một lần đổi chỗ, nên dấu lại đổi. Vì vậy các dấu nằm trên ma trận như màu ô trên bàn cờ, ô góc đầu tiên mang dấu cộng. Ô trắng là cộng, ô đen là trừ.
 
-$$\begin{pmatrix}0&2&1&1\\ 0&2&3&1\\ 0&2&2&4\\ 5&3&1&2\end{pmatrix}$$
+![Hình 4. Dấu của từng chỗ. Cứ bước sang ô bên cạnh là dấu đổi.](figs/04-vi.svg)
 
-"Một cái hộp có *bốn* cạnh," Oliver nói. Cậu cố hình dung ra nó, và hình dung được đến chỗ tai trái của mình thì chịu.
+Định thức con kèm theo dấu của chỗ đã chọn gọi là **phần bù đại số**:
 
-"Còn dấu thì đóng theo nội quy của nhà này," ông thư ký nói. Nội quy treo trên tường sau lưng ông, lồng trong khung.
+$$C_{ij}=(-1)^{i+j}M_{ij}$$
 
-*Một con số được đóng dấu khi có hai con đường dẫn tới nó.*
+Dấu này đi theo chỗ đứng, không đi theo con số đang nằm ở đó. Ở ô đen, một tích âm trở thành dương. Số hạng thứ hai của Oliver đúng vào trường hợp ấy, và vì thế cậu làm mất mười hai chứ không phải sáu.
 
-## Sảnh mười sáu viên đá
+![Hình 5. Tính theo cột thứ nhất: khi quên dấu của bàn cờ và khi nhớ đủ dấu.](figs/05-vi.svg)
 
-Một đường thì họ biết rồi. Họ có thể kéo. Còn đường kia thì ông thư ký mở khóa một cánh cửa, và sau cửa là một gian sảnh lát sàn như bàn cờ. Có mười sáu viên đá, viên sáng viên tối, và trên mỗi viên gắn một con số bằng đồng.
+Có phần bù đại số rồi thì đi theo hàng nào, cột nào cũng ra cùng một số. Hàng nào cũng có thể đưa lên đầu, còn cột thì làm được mọi điều hàng làm được. Ông chủ cho viết cả sáu cách lên tường.
 
-"Bảng của mình này!" Alice nói.
+| Đi theo | Ba số hạng | Tổng |
+|---|---:|---:|
+| hàng 1 | 40 + 0 + 2 | 42 |
+| hàng 2 | 6 + 36 + 0 | 42 |
+| hàng 3 | −4 + 6 + 40 | 42 |
+| cột 1 | 40 + 6 − 4 | 42 |
+| cột 2 | 0 + 36 + 6 | 42 |
+| cột 3 | 2 + 0 + 40 | 42 |
 
-"Ở sảnh này lúc nào cũng là bảng của ai đó," ông thư ký nói. "Chọn một hàng đi. Hàng nào cũng được, cột nào cũng được. Dưới mỗi viên đá trong hàng ấy có một cầu thang."
+Cách tháo một định thức ra như vậy gọi là **khai triển Laplace**.
 
-Oliver chọn hàng đầu, vì nó đứng đầu. Viên đá mang số không không chịu mở. Viên mang số 2 thì mở. Cậu nhòm xuống, và dưới ấy lại là một gian sảnh, lại một bàn cờ, nhưng chỉ có chín viên đá.
+## Tìm hàng nhiều số 0 nhất
 
-"Vẫn là cái sàn này!" cậu gọi vọng lên. "Chỉ mất cái hàng anh vừa đứng thôi. À, mất cả cột nữa!"
+Hàng nào, cột nào cũng cho một đáp số thì cứ chọn chỗ đỡ phải làm nhất. Hãy xem một ma trận cỡ 4, mỗi hàng bốn số. Không ai xây nổi cái tháp bốn chiều, nhưng cách tính thì vẫn thế:
 
-Ở dưới đó cậu chọn một viên, lại đi xuống, và thấy bốn viên đá. Cậu xuống thêm lần nữa. Còn một viên, cạnh nó là một cái tủ, và trong tủ có một mẩu giấy ghi một tích.
+$$\begin{pmatrix}2&0&1&0\\3&4&0&0\\1&2&5&0\\7&8&9&3\end{pmatrix}$$
 
-"Có bao nhiêu tủ hả anh?" Alice gọi.
+Cột cuối chỉ có một số khác $0$. Số ấy nằm ở hàng 4, cột 4, trên một ô trắng. Vậy định thức bằng $3$ nhân với một định thức con, mà định thức con ấy chính là cái tháp lúc nãy: $3\times42=126$. Các số $7$, $8$, $9$ chẳng góp vào chút gì.
 
-"Nhiều lắm!"
+![Hình 6. Ba trong bốn định thức con bị nhân với 0. Cái còn lại là tòa tháp lúc nãy.](figs/06-vi.svg)
 
-Alice ngồi xuống bậc thang trên cùng và cứ ngồi đó mà đếm, không cần xuống. Từ đây có bốn cầu thang. Từ mỗi gian sảnh dưới ấy có ba, rồi hai, rồi một. Bốn nhân ba nhân hai nhân một.
+Hàng nào cũng ít số $0$ thì ta tự tạo thêm. Đẩy không làm đổi định thức, mà cột cũng đẩy được như hàng. Trong ma trận của cái tháp, lấy cột đầu trừ đi hai lần cột cuối. Cột đầu trở thành $2-2\times1=0$, $3-2\times0=3$ và $1-2\times5=-9$. Vậy hàng đầu bây giờ là $(0,0,1)$, và chỉ còn phải tính một định thức nhỏ có hai hàng $(3,4)$ và $(-9,2)$. Định thức nhỏ ấy bằng $3\times2-4\times(-9)=42$. Người tính giỏi làm cả hai việc: đẩy trước, gạch sau.
 
-"Hai mươi tư," cô nói. "Anh Oliver! Đấy là các *cách xếp chỗ*. Mình chọn một số, thế là không ai được ngồi vào hàng của nó, cũng không ai được ngồi vào cột của nó. Vẫn là bữa tối hôm qua, chỉ thêm cầu thang thôi."
+## Quá nhiều phòng
 
-![Hình 1. Gian sảnh hôm thứ Sáu. Viên đá mang số năm đang mở.](figs/1-hall.svg)
+Oliver đã định vẽ một bản kế hoạch cho cỡ 20. Cậu nghĩ cứ mỗi bước bài toán lại nhỏ đi, thế thì việc phải ít dần. Nhưng mỗi bước cũng sinh thêm nhiều bài toán. Một định thức cỡ 4 có bốn định thức con cỡ 3. Mỗi cái lại có ba định thức con cỡ 2, thành mười hai cái, và dưới cùng là $24$ con số đứng riêng.
 
-## Cánh cửa đáng mở
+![Hình 7. Một định thức cỡ 4 tách thành 4 định thức cỡ 3, 12 định thức cỡ 2 và 24 con số.](figs/07-vi.svg)
 
-"Lên xuống hai mươi tư lượt," Oliver nói khi đầu cậu lại nhô lên khỏi sàn. "Thôi, anh chịu. Phải có chỗ nào bắt đầu khôn hơn chứ."
+Ở cỡ 20, bản kế hoạch ấy cần chừng $6\,600\,000\,000\,000\,000\,000$ phép tính, kể cả nhân lẫn cộng. Máy tính làm một tỷ phép tính mỗi giây cũng phải chạy hơn hai trăm năm. Ở truyện 7.3, nếu viết công thức dài ra từng tích một, máy ấy phải chạy hơn 1500 năm. Bản kế hoạch nhanh hơn vì các tích trong cùng một định thức con được tính chung. Phép khử chỉ cần khoảng năm nghìn phép tính để ra cùng con số ấy. Vậy chọn cách nào là tùy ma trận.
 
-Cậu chắp tay sau lưng đi quanh sảnh, y như giáo sư. Bạn đi cùng cậu cũng được. Bảng ở trên kia, và bạn được chọn bất cứ hàng nào hay cột nào. Bạn sẽ xuống ở đâu?
+| Ma trận | Nên dùng | Vì sao |
+|---|---|---|
+| Cỡ 2 hoặc 3 | Khai triển | Chỉ có vài tích |
+| Nhiều số 0 | Khai triển theo hàng hoặc cột nhiều số 0 nhất | Cả định thức con biến mất |
+| Có chữ | Khai triển | Khử thì phải chia cho một chữ có thể bằng 0 |
+| Lớn và đầy số | Phép khử | Số định thức con tăng nhanh như $n!$ |
 
-::: {.play #stones}
-![](figs/play-still.svg)
+Dòng nói về chữ sẽ quan trọng nhất ở phần sau cuốn sách. Một chữ cho phép ta hỏi về rất nhiều ma trận cùng một lúc. Với $t$ nào thì cái tháp này bẹp?
 
-**Sàn ô cờ.** Chọn một hàng hoặc một cột, các viên đá của nó sẽ mở ra. Với mỗi viên, bạn thấy bảng nhỏ nằm bên dưới và con số của bảng ấy. Viên nào mang số không thì đóng im. Bạn phải nói tích của từng viên được cộng vào hay trừ đi. Cứ nhìn sàn mà đoán. Có ba cái sàn. Chơi trên giấy thì cần cái bảng và hai dải giấy để che một hàng và một cột.
+$$\det\begin{pmatrix}t&1&0\\1&t&1\\0&1&t\end{pmatrix}=t\,(t^2-1)-1\,(t-0)=t^3-2t$$
+
+Tháp bẹp khi $t^3-2t=t\,(t^2-2)=0$. Một tích bằng $0$ thì phải có một thừa số bằng $0$. Vậy $t=0$ hoặc $t^2=2$, tức là $t=0$, $t=\sqrt2$ hoặc $t=-\sqrt2$. Ta không phải thử một con số nào.
+
+## Con đường đã đi
+
+![Hình 8. Từ một định thức lớn đến những định thức nhỏ.](figs/08-vi.svg)
+
+Chiều tối, lông vũ được chở đến, đúng bốn mươi hai bao, và tiếng vang dọn xuống hầm rượu. Alice đã ghim một bàn cờ lên cửa tháp, kèm lời nhắn cho ông chủ thứ mười một:
+
+::: {.verse}
+**Cách chia một tòa lâu đài**
+
+| Tìm nơi nhiều nhất số 0,
+| Gặp con số khác, gạch chồng hai đường.
+| Phần còn lại, cứ đo lường,
+| Nhân vào số ấy, dấu nhường bàn cờ.
+| Đen trừ, trắng cộng, đừng ngờ,
+| Phần nào còn lớn, lại nhờ gạch thêm.
+| Lâu đài tháo đến nửa đêm,
+| Cất vào túi áo, nhẹ êm ra về.
 :::
 
-"Cột đầu tiên," Oliver nói. "Không, không, không, năm! Ba viên chẳng mở ra gì hết. Chỉ có mỗi một cầu thang."
-
-Cả bọn cùng xuống, ông thư ký cầm nến đi trước, rồi đến cô Gwen, rồi đến hai anh em. Gian sảnh bên dưới có chín viên đá. Ánh nến lướt qua chúng. Hai, một, một. Hai, ba, một. Hai, hai, bốn.
-
-"Nhà kho đây mà," Alice nói.
-
-Đúng là nhà kho, y như nó đứng hôm thứ Tư, đủ cả ba cạnh sơn màu. Tòa lâu đài bốn nhân bốn đã gấp gọn lại thành năm lần một thứ mà họ biết từ hai hôm trước.
-
-"Năm năm, mười hai xe," Oliver nói. "Sáu mươi!"
-
-"*Trừ* sáu mươi," ông thư ký nói.
-
-"Nhưng có dấu trừ nào đâu ạ!"
-
-Ông thư ký chỉ hạ thấp ngọn nến xuống một chút. Cái cầu thang họ vừa đi chui ra từ một viên đá tối.
-
-"Đá sáng thì cộng, đá tối thì trừ," Alice nói. "Nhưng sao lại thế nhỉ? Khoan đã." Cô nghĩ đến bốn cái ghế. "Số năm ở hàng cuối. Muốn lên trên cùng, chỗ của người thứ nhất, nó phải vượt qua ba người. Thế là ba lần đổi chỗ. *Lẻ.*"
-
-"Vậy đá sáng là đá chẵn," Oliver chậm rãi nói. "Anh quên không nhìn sàn."
-
-"Ai cũng quên cả," ông thư ký nói. "Vì thế chúng tôi mới cho lát hai màu."
-
-Rồi Oliver làm theo cách kia, ba lần đổi chỗ và ba lần kéo, và cậu cũng ra trừ sáu mươi. Ông thư ký hà hơi vào con dấu. Nó giáng xuống nghe như tiếng đóng cửa. *Nhà kho. Năm năm. Sáu mươi.* Dấu trừ chỉ cho biết ai đã viết gì trước thôi.
-
-![Hình 2. Đường đi xuống. Mỗi tầng mất một hàng và một cột, cho đến khi chỉ còn một viên đá.](figs/2-stairs.svg)
-
-## Cái bảng của ngọn đồi
-
-Lúc ấy là bốn giờ, và bà Queenie đã cho người mang lên một cái bánh. "Giờ đến thửa ruộng," cô Gwen nói và đặt tờ giấy kia xuống. "Năm ô vuông. Chúng tôi tìm ra bằng cách cắt ghép, và tìm ra từ các điều luật. Thế là hai đường."
-
-Ông thư ký không đụng đến con dấu.
-
-"Ruộng thì đo trên đồi," ông nói. "Mà đồi thì trôi. Dưới đất có mười cái cọc. Mười năm nay, xuân nào chúng tôi cũng ghi lại chúng đã đi đến đâu, và gộp tất cả lại thì thành *cái này*."
-
-Ông trải một tờ giấy ra khắp bàn, tràn qua mép bàn, rồi ra tận sàn nhà. Có mười hàng. Mỗi hàng có mười con số. Có một chỗ còn lẻ cả nửa.
-
-"Bảng này cũng có con số của nó," ông thư ký nói. "Nếu là số không thì hai ngọn đồi ngày xưa khác nhau, đến hôm nay trông sẽ y hệt nhau. Khi ấy chẳng ai còn nói được bức tường ngày trước đứng ở đâu, và tôi không đóng dấu cho bất cứ giấy tờ nào. Nếu không phải số không thì các vị được lấy thửa ruộng." Ông chỉ lên cái khung trên tường. "Hai con đường."
-
-"Kéo là một rồi ạ," Oliver nói, tay đã xắn áo lên.
-
-Cậu kéo đến lúc người ta thắp đèn, và cậu vẫn kéo khi đèn đã lụi dần. Hết hơn ba trăm phép nhân và phép chia, cái này nối cái kia, viết trên mặt sau những tờ khai thuế cũ. Cô Gwen cầm nến cho cậu. Gần nửa đêm, trên sàn hiện ra một hình tam giác toàn số. Oliver nhân dọc theo đường chéo, rồi gục trán xuống tờ giấy.
-
-"Trừ ba," cậu nói vào tờ giấy. "Không phải số không."
-
-"Tốt," ông thư ký nói. "Thế là một đường."
-
-![Hình 3. Đêm thứ Sáu. Bên trái là bảng của ngọn đồi, bên phải là những cái tủ.](figs/4-night.svg)
-
-Trong lúc ấy Alice đứng trong gian sảnh. Giờ ở đó có một trăm viên đá. Cô đã tìm số không trong từng hàng, từng cột, và tìm đến hai lượt. Không có số nào. Viên nào cũng sẽ mở. Mười cầu thang, từ mỗi sảnh dưới ấy chín cái nữa, rồi tám, rồi bảy. Cô lấy phấn tính lên tường, và bây giờ cô đứng nhìn nó.
-
-"Ba triệu," cô nói, "sáu trăm hai mươi tám nghìn, tám trăm cái tủ."
-
-"Nếu nhanh tay," Oliver nói, "thì anh mở được mỗi giây một cái."
-
-"Em cũng tính cả cái đó rồi. Làm suốt ngày đêm, không ăn." Cô chùi tay vào váy, để lại hai vệt trắng. "Bốn mươi hai ngày."
-
-Không ai nói gì. Đang là thứ Sáu, mà nghe đồng hồ thì biết sắp sang thứ Bảy.
-
-"Cháu kéo theo *cột* được không ạ?" Oliver hỏi. "Thế có tính là đường khác không ạ?"
-
-"Vẫn là sợi dây ấy thôi," ông thư ký nói, và nhìn cũng biết ông chẳng muốn nói câu này. "Tôi rất tiếc. Nửa đêm là tôi đóng cửa."
+Đường về nhà đi qua hai cái cổng, cái nọ đứng sát sau cái kia. Mảnh đất nào qua cổng thứ nhất thì lúc ra rộng gấp sáu. Cổng thứ hai làm mọi mảnh đất rộng gấp đôi. Oliver đi qua cả hai, miệng đã lẩm nhẩm cộng. Cộng như thế có đúng không?
 
 ## Bí mật toán học
 
-Hãy gạch bỏ hàng $i$ và cột $j$ của một ma trận vuông. Định thức của phần còn lại gọi là **định thức con** $M_{ij}$. Gắn thêm dấu của viên đá thì nó thành **phần bù đại số**:
+> **Định nghĩa.** Cho $A$ là ma trận $n\times n$ với $n\ge2$. Định thức con $M_{ij}$ là định thức của ma trận còn lại khi bỏ hàng $i$ và cột $j$ của $A$. Phần bù đại số là $C_{ij}=(-1)^{i+j}M_{ij}$.
+>
+> **Khai triển Laplace.** Với mỗi hàng $i$, $\det A=a_{i1}C_{i1}+a_{i2}C_{i2}+\dots+a_{in}C_{in}$. Với mỗi cột $j$, $\det A=a_{1j}C_{1j}+a_{2j}C_{2j}+\dots+a_{nj}C_{nj}$.
+>
+> **Số phép tính.** Với một ma trận đầy số và $n\ge3$, nếu khai triển mọi định thức con đến tận những con số cuối cùng thì cần hơn $n!$ phép nhân.
 
-$$C_{ij}=(-1)^{i+j}M_{ij}\qquad\qquad\begin{pmatrix}+&-&+&-\\ -&+&-&+\\ +&-&+&-\\ -&+&-&+\end{pmatrix}$$
+Số $a_{ij}$ nằm ở hàng $i$, cột $j$, và chỉ số đứng trước luôn là hàng. Dấu $(-1)^{i+j}$ là cộng nếu $i+j$ chẵn, là trừ nếu $i+j$ lẻ. Chẳng hạn $C_{23}$ mang dấu trừ vì $2+3=5$.
 
-Bây giờ bạn có thể đi dọc theo một hàng bất kỳ, hoặc xuôi theo một cột bất kỳ, nhân mỗi số với phần bù đại số của nó rồi cộng lại. Với hàng $i$ thì là
+## Sổ tay của Alice
 
-$$\det A=a_{i1}C_{i1}+a_{i2}C_{i2}+\cdots+a_{in}C_{in}$$
-
-Chọn hàng nào, cột nào thì cũng ra cùng một số. Vậy nên ta chọn chỗ có nhiều số không nhất. Ở lâu đài, đó là cột đầu tiên:
-
-$$\begin{vmatrix}0&2&1&1\\ 0&2&3&1\\ 0&2&2&4\\ 5&3&1&2\end{vmatrix}=-\,5\cdot\begin{vmatrix}2&1&1\\ 2&3&1\\ 2&2&4\end{vmatrix}=-5\cdot12=-60$$
-
-Cách này gọi là **khai triển** định thức theo một hàng hoặc một cột. Nó là người bạn tốt khi có nhiều số không, và cả khi trong bảng là chữ chứ không phải số. Còn nếu bảng kín đặc thì đó là đường vòng, vì nó mở từng cái một trong $n!$ cái tủ.
-
-| Số hàng | Số tủ | Số phép nhân và chia khi kéo |
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
-| 4 | 24 | 23 |
-| 10 | 3.628.800 | 339 |
+| Định thức con | Hai vạch gạch chéo nhau và phần còn lại | Đưa một định thức lớn về định thức nhỏ hơn |
+| Phần bù đại số | Định thức con nằm trên đúng ô bàn cờ | Đưa mỗi định thức con vào với đúng dấu |
+| Khai triển Laplace | Sáu cách viết trên tường, cách nào cũng ra 42 | Bắt đầu từ hàng nào, cột nào cũng được |
+| Hàng nhiều số 0 | Cột có ba số 0 nằm trên số 3 | Đỡ phải tính cả định thức con |
+| Tạo số 0 trước | Đẩy một cái rồi bút chì mới gạch | Kết hợp phép khử với khai triển |
+| Số phép tính | Cái cây có 24 chiếc lá | Chỉ dùng cho ma trận nhỏ, nhiều số 0 hoặc có chữ |
 
-![Hình 4. Một cái sàn kín đặc có bốn hàng dẫn đến hai mươi tư cái tủ.](figs/3-cupboards.svg)
+## Thử nghĩ xem
 
-## Thử tại nhà: hai dải giấy
+1. Một ma trận có các hàng $(1,2,3)$, $(4,5,6)$ và $(7,8,10)$. Hãy tìm định thức con $M_{23}$ và phần bù đại số $C_{23}$.
+2. Một ma trận có các hàng $(5,0,0)$, $(1,2,3)$ và $(4,0,1)$. Hãy chọn một hàng thuận tiện rồi tính định thức.
+3. Hàng 1 của một ma trận là $(0,0,7)$. Oliver nói định thức bằng $7$ nhân với một định thức con. Alice đòi biết cỡ của ma trận rồi mới chọn dấu. Có cần hỏi thế không?
 
-Viết bảng này lên giấy, thật to, sao cho mỗi số đặt vừa một ngón tay.
-
-$$\begin{pmatrix}2&0&1\\ 3&4&0\\ 1&2&5\end{pmatrix}$$
-
-Cắt hai dải giấy, một dải rộng bằng một hàng, một dải rộng bằng một cột. Khoét một lỗ ở chỗ chúng bắt chéo nhau. Đặt chúng lên bảng sao cho có một số nhìn ra qua lỗ. Còn bốn số không bị che, và đó chính là bảng nhỏ nằm dưới viên đá ấy.
-
-![Hình 5. Hai dải giấy ở ba chỗ trên bảng.](figs/5-strips.svg)
-
-Giờ hãy tìm con số của bảng theo hàng đầu. Dưới số 2 là 20, số không thì đóng im, dưới số 1 là 2. Vậy được $2\cdot20+1\cdot2=42$. Sau đó hãy thử hai hàng kia và ba cột, và nhớ để ý những viên đá tối. Nếu quanh bàn có sáu người thì mỗi người nhận một đường. Ai cũng phải ra 42.
-
-## Câu đố
-
-1. Ở đây bạn chọn hàng nào hay cột nào, và định thức bằng bao nhiêu? $\begin{pmatrix}1&2&7\\0&3&0\\2&5&4\end{pmatrix}$
-2. Một ông thư ký xây thêm một phòng, và bảng từ năm hàng thành sáu hàng. Khi ấy một bảng kín đặc có số tủ gấp mấy lần trước?
-3. Có gian sảnh mà một góc toàn số không. Con số của nó là bao nhiêu, và hai bảng nhỏ nằm trên đường chéo có liên quan gì đến con số ấy? $\begin{pmatrix}2&1&0&0\\5&3&0&0\\9&8&1&2\\7&7&3&4\end{pmatrix}$
-
-::: answers
-**1.** Hàng thứ hai. Chỉ có số 3 mở, và nó nằm trên đá sáng. $3\cdot(1\cdot4-7\cdot2)=-30$. **2.** Gấp sáu lần, 720 thay vì 120. Cứ thêm một phòng là lại như thế. **3.** Con số là $-2$. Bảng nhỏ góc trên bên trái có $2\cdot3-1\cdot5=1$, bảng nhỏ góc dưới bên phải có $1\cdot4-2\cdot3=-2$, và con số của cả sàn là tích của hai số ấy. Số 9, số 8 và hai số bảy chẳng ảnh hưởng gì.
+::: {.answers}
+**Lời giải.** 1. Gạch bỏ hàng 2 và cột 3. Phần còn lại có các hàng $(1,2)$ và $(7,8)$, nên $M_{23}=1\times8-2\times7=-6$. Chỗ ấy là ô đen, nên $C_{23}=6$. 2. Hàng thứ nhất có hai số $0$. Định thức bằng $5\times(2\times1-3\times0)=10$. 3. Không cần hỏi. Hàng có ba số nên ma trận cỡ 3. Số $7$ nằm ở hàng 1, cột 3, trên ô trắng, nên mang dấu cộng: $\det A=7M_{13}$.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Một ông thư ký khôn ngoan sẽ cho người ta kéo một chút ngay trong sảnh. Kéo một lần được một số không, kéo hai lần được hai số không, và thế là bớt cầu thang. Khi tính tay, người ta làm đúng như vậy, nửa bằng dây, nửa bằng cầu thang. Nhưng khi ấy nó không còn là con đường thứ hai chẳng dính gì đến con đường thứ nhất, cho nên nội quy trên tường tuy khắt khe mà có lý. Một lỗi mắc hai lần theo cùng một kiểu thì trông giống hệt sự thật.
+**Hai nơi cùng bắt đầu.** Nhà toán học Nhật Bản Seki Takakazu là người đầu tiên nghiên cứu định thức, vào năm 1683. Ông không đặt tên cho định thức, chỉ giảng bằng những ví dụ từ cỡ 2 đến cỡ 5. Mười năm sau, ở một nơi rất xa, Leibniz viết về định thức trong một bức thư gửi l'Hôpital. Ông tự tìm ra, không dựa vào Seki. Seki dùng định thức để khử một ẩn trong các phương trình. Ông không nghĩ đến thể tích hay lông vũ, nhưng ông cũng phải tìm xem tích nào mang dấu cộng, tích nào mang dấu trừ, và đó là câu hỏi của bàn cờ.
 
-À, 42 ngày là đúng đến từng giây. Tôi không gò cho nó đẹp đâu. $10!$ giây đúng bằng chừng ấy thật.
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Takakazu Seki" và "Matrices and determinants", MacTutor.*
 
-## Trên bến tàu
+**Một Alice khác.** Charles Dodgson dạy toán ở Oxford. Với bút danh Lewis Carroll, ông viết một cuốn sách về cô bé tên là Alice. Cuốn sách ra mắt năm 1865. Một năm sau, ông công bố một cách mới để tính định thức, gọi là phép cô đặc. Cách này chỉ dùng những định thức cỡ 2 lấy từ các số đứng cạnh nhau, rồi chia cho các số ở giữa. Với cái tháp của chúng ta, bốn định thức nhỏ là $8$, $-4$, $2$ và $20$. Khi đó $8\times20-(-4)\times2=168$, chia cho số $4$ ở chính giữa thì được $42$. Nếu số ở giữa bằng $0$ thì cách này tắc.
 
-Đêm ấy hai anh em không chạy xuống bậc thang. Họ đi bộ, và trên trán Oliver có vết mực, một dấu trừ nhỏ và một số ba, viết ngược.
-
-::: verse
-| Mười thang, mỗi ngả một phòng,
-| lại thêm chín lối, một vòng lại xa.
-| Chẳng viên đá đóng cho ta,
-| chùm chìa khóa nặng, ai mà cầm xong?
-:::
-
-"Rõ ràng nó *không* phải số không," Oliver nói. "Mình biết rồi còn gì. Nó là trừ ba, và nó đúng."
-
-"Em biết," Alice nói.
-
-"Thế sao vẫn chẳng được gì?"
-
-Cô không trả lời được. Dưới mặt nước, ngọn đèn của một con thuyền trôi qua, rất chậm. Sau lưng họ, ô cửa sổ cuối cùng của lâu đài tắt sáng.
-
-Nhưng lúc sắp về có một chuyện lạ, và giờ cô mới nhớ ra. Khi cuộn tờ giấy lại, ông thư ký đã nói, như nói với tờ giấy hơn là với họ: "Mười năm gộp làm một. Tiếc thật. Dưới kia vẫn còn từng năm riêng ra đấy."
-
-"Anh Oliver," cô nói, "làm thế nào mà gộp được mười năm vào một cái bảng?"
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Người ấy là ai? · Người viết về Alice, và viết cả về chuyện này**
-
-Charles Dodgson dạy toán ở Oxford. Năm 1865, ông ra một cuốn sách về một cô bé tên Alice và ký tên là Lewis Carroll. Một năm sau, ông gửi đến Hội Hoàng gia một cách tìm định thức mà không cần những cầu thang bất tận. Lấy con số của từng ô vuông nhỏ gồm bốn số kề nhau trong bảng, rồi viết chúng thành một bảng mới, bớt đi một hàng. Từ đó trở đi còn phải chia cho những số nằm bên trong bảng trước đó. Cứ thế, bảng co dần lại cho đến khi chỉ còn một số, trừ phi bên trong ló ra một số không. Ông gọi nó là "một món thêm thắt cho vui vào những cách đã có", còn ngày nay nó mang tên ông.
-
-*Nguồn: MacTutor History of Mathematics, "Charles Lutwidge Dodgson"; C. L. Dodgson, An Elementary Treatise on Determinants, London 1867, Phụ lục II.*
-:::
-
-::: card
-**Định lý này của ai? · Trước Leibniz mười năm**
-
-Ở châu Âu, người ta thích kể chuyện định thức bắt đầu từ Leibniz, người năm 1693 đã dùng những con số như thế để giải nhiều phương trình cùng lúc. Nhưng năm 1683, ở Nhật Bản, Seki Takakazu đã viết về chúng rồi, và cách của ông còn tổng quát hơn. Ông sinh ra trong một gia đình samurai và từ nhỏ được một gia đình khác nhận làm con nuôi. Hai người cách nhau nửa vòng trái đất. Từ "định thức" khi ấy chưa có, cả ở bên này lẫn bên kia.
-
-*Nguồn: MacTutor History of Mathematics, "Takakazu Shinsuke Seki".*
-:::
-
-::: links
-**Truyện sau:** 7.6, *Hai lần biến đổi một mảnh đất*, nơi mười năm đứng cạnh nhau dưới một căn hầm.
-
-**Quay lại:** 7.4, *Bữa tiệc đổi chỗ của những con số*. Mỗi cái tủ là một cách xếp chỗ cho khách.
-
-**Bưu thiếp từ ga F5** (Người thư ký không biết mệt): *"Alice thân mến, bác đã bắt đầu mở tủ của cháu. Bác không biết mệt. Nhưng nghe nói tuần này cháu đã cần đáp số rồi. Edmund & Sons, chi nhánh Văn phòng."*
-
-**Bưu thiếp từ ga A2** (Những chiều không gian vô hình): *"Oliver thân mến, hộp có bốn cạnh thì chẳng có gì phải sợ. Ở đây bọn chú chỉ khổ mỗi chuyện giấy gói thôi. Edmund & Sons, chi nhánh Bưu kiện."*
-
-**Trong Math3 Handbook:** A1, mục 7.5, định nghĩa `def:minor` và `def:cofactor`, mệnh đề `prop:cofactor-expansion` và thuật toán `alg:det-cofactor`. Dấu trừ mà Oliver quên chính là cái bẫy `pit:cofactor-sign`.
-:::
+*Nguồn: E. W. Weisstein, "Condensation", MathWorld. C. L. Dodgson, "An Elementary Treatise on Determinants", 1867.*

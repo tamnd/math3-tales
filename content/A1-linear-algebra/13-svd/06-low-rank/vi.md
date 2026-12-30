@@ -1,242 +1,194 @@
 ---
-title: Sợi dây chở được bao nhiêu
+title: Cái túi đựng bốn mươi con số
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Cánh cổng cuối cùng đã mở, nhưng người giữ sảnh không cho ai đẩy chừng nào chưa có người *biết* sau đó là gì. Ba mươi năm trước, từ ngọn đồi phía bắc, cô Eleanor đã chụp một bức ảnh khu vườn. Bức ảnh treo ở phòng điện báo trên thành phố, đi tàu mất hai đêm. Bây giờ là bảy giờ tối thứ Sáu. Sáu giờ chiều mai đại sảnh đóng cửa cả năm.
+Thung lũng Ngăn Nắp do một ông thợ vườn xếp đặt, và ông này không chịu nổi con số nào chỉ xuất hiện có một lần.
+
+Ông chia thung lũng thành tám hàng, mỗi hàng tám thửa ruộng, rồi đắp hoặc đào cho độ cao mỗi thửa chẵn mét, tính từ sàn hầm nhà máy xay. Khi ông làm xong, độ cao nào đã có mặt thì có mặt đúng tám lần, và nghe nói lúc nhắm mắt ông mãn nguyện lắm. Ông chỉ quên mỗi nước. Mặt nước cao hơn sàn hầm $8$ mét, thửa nào thấp hơn thế thì nước tràn vào. Cho nên thung lũng Ngăn Nắp có tám cái ao, cái nào cũng sâu một mét.
+
+![Hình 1. Độ cao của thung lũng Ngăn Nắp, tính bằng mét. Các thửa màu xanh cao 7 mét và nằm dưới nước.](figs/01-vi.svg)
+
+Giáo sư Abel được mời đến đó nói chuyện. Ông có bản đồ thung lũng, nằm trong một tập bản đồ mà phải hai người khiêng, với điều kiện hai người ấy đang không giận nhau. Nhưng lên tàu thì mỗi khách chỉ được mang một cái túi nhỏ. Xếp đôi dép đi trong nhà vào, xếp bánh mì vào, thì còn chỗ cho đúng $40$ con số. Bản đồ có $64$ số.
+
+## Ba cách xếp túi
+
+Oliver xếp năm hàng phía trên, vì ở đó có tiệm bánh mì, có một người bạn và một cái xích đu. Ba hàng dưới cậu bỏ trống.
+
+"Thế những người ở dưới ấy thì sao?" cô bé Alice hỏi.
+
+"Dưới ấy có xích đu đâu," Oliver đáp.
+
+Alice thì xếp bốn mươi độ cao lớn nhất, vì cô cho rằng số lớn mới là số quan trọng. Nhưng biết một độ cao mà không biết ở thửa nào thì cũng như chưa biết. Ghi thêm số hàng và số cột thì mỗi độ cao chiếm ba chỗ, và mới được mười ba thửa là túi đã đầy. Mọi người tế nhị làm như không nhận ra.
+
+Giáo sư Abel không chọn thửa ruộng nào cả. Ông giơ bản đồ ra xa hết tầm tay, bỏ kính, rồi nhìn cho đến khi mọi thứ nhòe đi vừa đủ. Lúc này chỉ còn bốn khối lớn: cao, thấp, thấp, cao. Ông ghi lại điều ấy bằng $34$ con số, trong túi còn thừa sáu chỗ.
+
+"Bốn khối thì bốn số là đủ chứ ạ," Oliver nói.
+
+"Đủ, nếu đã có người xếp thung lũng thành khối sẵn cho cậu, và ai cũng biết thế," giáo sư đáp. Cách của ông thì không cần ai xếp sẵn. Bảng số nào cũng dùng được, nên tốn hơn một chút.
+
+Muốn so ba cái túi, ta xem ở từng thửa bản đồ mang theo lệch độ cao thật bao nhiêu, thửa bỏ trống thì tính là $0$. Bình phương mọi độ lệch, lấy trung bình, rồi lấy căn. Đây chính là cách đo của giáo sư ở hội chợ, đem chia đều cho các thửa. Ta gọi kết quả là độ lệch điển hình.
+
+| Ai xếp | Trong túi có gì | Bao nhiêu số | Độ lệch điển hình |
+|---|---|---|---|
+| Oliver | năm hàng | 40 | 13,98 m |
+| Alice | bốn mươi số lớn nhất | 40, chưa kể vị trí | 5,60 m |
+| Giáo sư Abel | bản đồ nhòe | 34 | 4,58 m |
+
+![Hình 2. Ba tấm bản đồ đã xếp vào túi. Thửa có gạch chéo là thửa bỏ trống.](figs/02-vi.svg)
+
+## Mỗi mảnh trải khắp thung lũng
+
+Một tấm bản đồ nhòe bất kỳ thì ghi lại bằng cách nào? Không phải bằng cách chọn thửa này bỏ thửa kia. Ta tách thung lũng thành nhiều mảnh chồng lên nhau, mảnh nào cũng trải khắp thung lũng, giống như hôm nọ ta tách một cỗ máy thành các nhạc công.
+
+Một mảnh gồm một dải tám số dọc mép trái, một dải tám số dọc mép trên và một trọng số. Độ cao ở một thửa bằng trọng số nhân với số ở bên trái rồi nhân với số ở phía trên. Trong mảnh thứ nhất, mọi số trên hai dải đều là $1$ và trọng số là $20$. Nghĩa là cả thung lũng cao $20$ mét. Làm bản đồ thì như thế hơi sơ sài, nhưng được cái không thiên vị ai.
+
+Mảnh thứ hai có trọng số $10$, mỗi dải gồm bốn số $1$ rồi đến bốn số $-1$. Thửa nào có hai dấu giống nhau thì được cộng $10$ mét, thửa nào có hai dấu khác nhau thì bị trừ $10$ mét. Chồng hai mảnh lên nhau ta được bốn khối, $30$ và $10$, $10$ và $30$.
+
+![Hình 3. Mảnh thứ hai. Ở mỗi thửa, lấy 10 nhân với số bên trái rồi nhân với số phía trên.](figs/03-vi.svg)
+
+Hai dải số ấy không phải do giáo sư nghĩ ra. Một bảng độ cao cũng có thể xem là một cỗ máy, nhận vào tám số và trả ra tám số. Vì thế bảng cũng có hai chữ thập, và các dải chính là các cánh của hai chữ thập ấy. Thử bằng tích vô hướng như ở chương 10: vuông góc thì phải ra $0$. Dải thứ nhất với dải thứ hai cho bốn số $1$ và bốn số $-1$, cộng lại bằng $0$. Lấy hai dải nào khác trong năm mảnh, cộng và trừ cũng bù nhau như thế.
+
+Một cánh dài $1$, còn dải gồm tám số $1$ hoặc $-1$ thì dài $\sqrt8$. Rút cả hai dải của một mảnh về độ dài $1$ nghĩa là hai lần chia cho $\sqrt8$. Muốn độ cao vẫn như cũ thì trọng số phải lớn gấp $\sqrt8\cdot\sqrt8=8$, và khi đó trọng số chính là giá trị kỳ dị.
+
+| Mảnh | Trọng số trên bản đồ | Giá trị kỳ dị | Thêm vào mỗi thửa |
+|---|---|---|---|
+| 1 | 20 | 160 | 20 ở khắp nơi |
+| 2 | 10 | 80 | 10 hoặc −10 |
+| 3 | 4 | 32 | 4 hoặc −4 |
+| 4 | 2 | 16 | 2 hoặc −2 |
+| 5 | 1 | 8 | 1 hoặc −1 |
+
+Các mảnh được xếp theo trọng số, lớn trước, nhỏ sau. Chồng đủ năm mảnh thì thửa nào cũng đúng đến từng mét, kể cả ao. Dừng sớm hơn thì được một tấm bản đồ thô hơn. Bản đồ gồm $k$ mảnh đầu tiên được ký hiệu là $A_k$.
+
+![Hình 4. Thung lũng sau một, hai, ba, bốn và năm mảnh.](figs/04-vi.svg)
+
+Mỗi mảnh tốn $8+8+1=17$ con số, dù trên đó ghi gì.
+
+| Số mảnh | Bao nhiêu số | Thửa lệch nhiều nhất | Độ lệch điển hình |
+|---|---|---|---|
+| 1 | 17 | 17 m | 11 m |
+| 2 | 34 | 7 m | 4,58 m |
+| 3 | 51 | 3 m | 2,24 m |
+| 4 | 68 | 1 m | 1 m |
+| 5 | 85 | 0 | 0 |
+
+Túi chứa được hai mảnh. Bốn mảnh thì đã tốn hơn cả $64$ độ cao ban đầu, nên cách này chỉ có lợi khi ta cần ít mảnh. Bảng càng lớn thì càng có lợi. Với một nghìn hàng và một nghìn cột, một mảnh tốn $2001$ số, còn cả bảng là một triệu số.
+
+## Chưa nhìn đã biết lệch bao nhiêu
+
+Để tính độ lệch điển hình, ta đã đi qua đủ $64$ thửa. Thật ra không cần. Những gì thiếu trên tấm bản đồ nhỏ chính là những gì để lại ở nhà: mảnh thứ ba, thứ tư và thứ năm. Ba mảnh ấy gộp lại cũng là một bảng số, mà chữ thập và lực kéo của bảng ấy thì ta đã biết sẵn: $32$, $16$ và $8$.
+
+Vậy cứ thế mà đọc ra hai số đo đã gặp ở hội chợ. Chuẩn toán tử của sai số là lực kéo lớn nhất còn sót lại, tức là $32$, và đó chỉ đơn giản là giá trị kỳ dị kế tiếp. Không thửa nào lệch quá con số này, và ở đây thửa lệch nhiều nhất chỉ lệch $7$. Chuẩn Frobenius là căn của tổng các bình phương:
+
+$$\sqrt{32^2+16^2+8^2}=\sqrt{1344}\approx36{,}66$$
+
+Đem chia đều cho $64$ thửa, nghĩa là chia cho căn của $64$, ta lại được $4{,}58$. Cũng có thể hỏi phần mang theo được là bao nhiêu. Bình phương cả năm giá trị kỳ dị rồi cộng lại được $33\,344$, riêng hai số đầu được $32\,000$. Vậy là $96$ phần trăm.
+
+![Hình 5. Năm giá trị kỳ dị. Các thanh màu cam nằm trong túi, các thanh màu xám là sai số.](figs/05-vi.svg)
+
+## Có ai xếp khéo hơn được không?
+
+Oliver tin chắc rằng người nào thật khéo sẽ tìm được hai dải tốt hơn cho mép trái và hai dải tốt hơn cho mép trên. Cậu tìm đến lúc cơm tối nguội ngắt. Không thể tìm được đâu, và có thể hiểu vì sao.
+
+Hãy bắt đầu với bản đồ chỉ có một mảnh, dải số thì ai muốn chọn thế nào cũng được. Xem như một cỗ máy, tấm bản đồ này là một ban nhạc chỉ có một nhạc công, như ở truyện 13.3, và ông ấy có một cái tai. Mũi tên nào đi vào, ông cũng chỉ đo đúng một số, là mũi tên ấy đi được bao xa dọc theo dải trên, rồi mọi thứ khác đều tính từ số ấy. Bây giờ lấy hai cánh mạnh nhất của thung lũng thật, hai cánh được kéo giãn gấp $160$ và gấp $80$, rồi xét mọi mũi tên nằm trên mặt phẳng chứa hai cánh ấy. Mặt phẳng có hai chiều, một cái tai nghe không xuể. Thế nào trên đó cũng có một mũi tên mà cái tai nghe ra số $0$, và bản đồ trả lời $0$. Lấy mũi tên ấy dài $1$. Thung lũng thật kéo giãn mọi mũi tên trên mặt phẳng ấy ít nhất là gấp $80$, vì $80$ là lực kéo của cánh yếu hơn. Vậy thung lũng trả ra một mũi tên dài từ $80$ trở lên, còn bản đồ trả ra $0$, nên sai số của bản đồ có chuẩn toán tử ít nhất là $80$.
+
+![Hình 6. Dù chọn dải số nào, bản đồ một mảnh cũng trả lời 0 trên một đường nét đứt. Còn thung lũng kéo giãn mũi tên trên đường ấy ít nhất là gấp 80.](figs/06-vi.svg)
+
+Có hai mảnh thì có hai cái tai, ta lấy ba cánh mạnh nhất. Ba chiều mà chỉ có hai tai thì vẫn không nghe xuể. Lại có một mũi tên được trả lời là $0$, trong khi thung lũng kéo giãn ít nhất là gấp $32$. Vậy không bản đồ hai mảnh nào có sai số nhỏ hơn $32$, mà sai số ở bản đồ của giáo sư đúng bằng $32$.
+
+Đo theo cách kia, bằng tổng các bình phương, bản đồ này cũng thắng mọi bản đồ có nhiều nhất hai mảnh. Muốn chứng minh điều đó thì cần một lập luận khác, dài hơn, và truyện này không kể. Cũng nên để ý ai được dự cuộc thi: những bản đồ ghép từ nhiều nhất hai mảnh. Còn ai xếp bốn mươi con số theo một lối hoàn toàn khác thì phép chứng minh không nói gì về người ấy.
+
+## Trước khi xếp túi
+
+Cái túi nhỏ có đủ hay không, cứ nhìn bộ giá trị kỳ dị là biết. Ở bảng dưới, lần nào ta cũng giữ hai mảnh.
+
+| Các giá trị kỳ dị | Mang theo được | Nghĩa là gì |
+|---|---|---|
+| 160; 80; 32; 16; 8 | 96% | Giảm nhanh, túi nhỏ là đủ |
+| 100; 90; 80; 70; 60 | 55% | Giảm chậm, gần một nửa bị thiếu |
+| 70; 70; 70; 70; 70 | 40% | Mảnh nào cũng đáng giá như nhau |
+
+![Hình 7. Ba bộ giá trị kỳ dị. Màu cam là hai mảnh được giữ lại.](figs/07-vi.svg)
+
+Ở bộ cuối, đến một cách chọn tốt nhất duy nhất cũng không có. Nếu mảnh cuối giữ lại và mảnh đầu bỏ đi mà nặng bằng nhau thì đổi chỗ chúng cho nhau, sai số vẫn thế. Người khác sẽ mang theo một tấm bản đồ khác, tốt đúng bằng tấm của bạn.
+
+## Giáo sư đi dạo
+
+Ông lên đường với hai mảnh, sáu chỗ trống thì nhét một quả lê. Tàu chạy đúng giờ. Chín rưỡi tối, một tay cầm bản đồ, một tay xách đèn, ông đi dọc hàng ruộng thứ nhất, từ trái sang phải. Ở bốn thửa cuối, bản đồ ghi $10$, mà mặt nước ở mức $8$. Vậy là cao hơn nước những hai mét, nên ông không nhìn xuống chân.
+
+Độ cao thật ở đó là $9$, $7$, $11$ và $13$.
+
+![Hình 8. Bốn thửa cuối của hàng thứ nhất. Đường nét đứt là bản đồ mang theo.](figs/08-vi.svg)
+
+::: {.verse}
+**Trong túi có gì**
+
+| Bản đồ ghi chỗ này khô,
+| Giáo sư cất bước, chẳng dò nông sâu.
+| Đồi cao, bãi thấp thuộc làu,
+| Cái ao bỏ lại phía sau, ở nhà.
+| Nhởn nhơ thêm một bước xa:
+| Ùm! Ông đứng giữa ao nhà người ta.
 :::
 
-*Đã thấy ảnh. Treo ngay trên quầy tôi. Có bốn con ruồi. Hai con chết rồi. Ai hỏi đấy? Zita. (20)*
+Ở thửa ấy bản đồ sai $3$ mét. Như thế còn ít hơn độ lệch điển hình, và chẳng ai thất hứa. Nhưng tổng các bình phương chỉ biết đếm mét, còn nước là gì thì con số ấy chưa nghe nói bao giờ. Với tấm bản đồ, lệch $3$ mét ở đâu cũng như nhau. Với giáo sư, có một chỗ lệch $3$ mét, và chỗ ấy ngập đến hông.
 
-Bác Thomas đưa thư đọc to từ dải giấy. Bác ngồi bên máy điện báo ở phòng sau bưu điện, vì cả làng chỉ có bác là không bao giờ đếm nhầm.
+Cho nên mảnh nhỏ chưa chắc đã là mảnh không quan trọng. Muốn biết đồi nằm ở đâu thì hai mảnh là đủ. Muốn đi đêm thì hãy mang thêm danh sách các ao. Khi chưa biết tấm bản đồ dùng vào việc gì, không ai nói được mảnh nào có thể để ở nhà.
 
-"Hai mươi là gì ạ?" Oliver hỏi.
+Giáo sư vẫn nói chuyện đúng hẹn, trong một chiếc quần đi mượn. Đề tài là sự chính xác.
 
-"Là số tiếng," bác Thomas nói. "Bao giờ cô ấy cũng đếm. Người ta tính tiền theo từng tiếng mà."
+## Con đường đã đi
 
-Trước đây họ chưa nghe đến cô Zita bao giờ, và cũng chẳng bao giờ thấy mặt cô. Chỉ có cái cần đồng nhảy lên nhảy xuống, tạch, tạch, và một dải giấy cứ dài ra.
+![Hình 9. Cách xếp một cái túi nhỏ.](figs/09-vi.svg)
 
-"Hay mình cứ lên đồi mà nhìn?" Oliver hỏi.
+Chủ nhật, cái túi mở miệng nằm phơi, và mèo Euclid nằm trong túi. Mèo vừa khít cái túi, dù chẳng ai đem mèo lên cân.
 
-"Từ ngày ấy cây đã lớn lên rồi," cô Eleanor nói. "Bây giờ đứng trên đó chỉ thấy lá thôi." Cô khoác áo đi cùng họ, hai cây bút chì đỏ vẫn cài trên tóc, và cô chẳng bình tĩnh chút nào. "Bác hỏi cô ấy xem trong bức tường có cái vòm cổng nào không."
-
-Bác Thomas hỏi. Cái cần im một lát.
-
-*Tường thì nhiều. Bóng râm cũng nhiều. Một cái vòm hoặc một con bò. Tôi không đoán. Zita. (18)*
-
-"Cháu cũng không đoán," Alice nói. "Thế thì phải có chính bức ảnh."
-
-![Hình 1. Phòng sau bưu điện. Tấm bảng cạnh máy điện báo có một cánh tay cầm phấn và một cánh tay cầm than.](figs/1-office.svg)
-
-## Năm ngày mười chín giờ
-
-Mà chuyện ấy làm được. Trên tường treo một tấm bảng xám có hai cánh tay mảnh, một cánh cầm phấn, một cánh cầm than, mùa đông nó vẫn vẽ bản đồ thời tiết. Mỗi chấm người ta gửi cho nó một con số. Phấn làm cho chấm ấy sáng lên, hoặc than làm cho nó tối đi.
-
-*Mắt kính đọc được nghìn hàng. Mỗi hàng nghìn chấm. Dây chở hai số một giây. Bắt đầu nhé? Zita. (20)*
-
-"Vâng!" Oliver kêu lên.
-
-"Khoan," Alice nói và níu tay áo cậu. Một nghìn lần một nghìn là một triệu. Mỗi giây hai số. Cô viết lên mặt sau một tờ phiếu gửi hàng. "Thế là năm trăm nghìn giây. Tức là năm ngày mười chín giờ."
-
-Không ai nói gì. Có chiếc xe đi qua ngoài kia, cánh tay cầm phấn khẽ rung.
-
-"Thế nếu cô ấy chỉ gửi mười chấm một chấm thôi?" Oliver nói.
-
-"Thì chắc chắn nó sẽ giống con bò," cô Eleanor nói.
-
-Giáo sư nãy giờ vẫn nâng một con tem trên tay như cân thử. "Cô ấy đang có cái gì nhỉ?" ông nói. "Một nghìn hàng, mỗi hàng một nghìn con số. Nếu nó ở dưới sảnh thì các cháu sẽ bảo đó là tấm biển của một cánh cổng. Một cánh cổng to."
-
-"Mà cánh cổng nào cũng là ba cỗ máy," Alice nói.
-
-"Mà ba cỗ máy thì là những mảnh dẹt," Oliver nói, "mỗi bánh một mảnh, cộng hết vào là xong. Hôm thứ Tư cháu làm rồi." Cậu xòe ngón tay đếm xem một mảnh dẹt gồm những gì. Một cột, một hàng, và con số trên bánh. "Một nghìn với một nghìn với một. Hai nghìn lẻ một con số là được một mảnh cho *cả* bức ảnh. Nếu cô ấy chỉ gửi vài mảnh thôi..."
-
-"Mảnh nào?" cô Eleanor hỏi. "Cô hỏi vì có lần cô đã tháo một bản nhạc ra, và cô biết bỏ nhầm nửa thì còn lại cái gì."
-
-## Tấm thẻ treo trên đinh
-
-*Tháo ảnh ra được,* cô Zita viết. *Dưới hầm có cỗ máy mười năm đếm dân một lần. Giờ nó đang buồn. Phải mất cả đêm. Đây có tấm thẻ nhỏ để thử. Tám nhân tám. Năm mảnh. Xem nhé. Zita. (38)*
-
-Cái cần kêu nửa phút, cho sáu mươi tư con số. Rồi trên bảng hiện ra một thứ trông như sàn nhà lát gạch chỗ sậm chỗ nhạt.
-
-Rồi cô gửi năm mảnh của nó, hết mảnh này đến mảnh khác, mảnh nào cũng kèm sức nặng của nó. Mảnh thứ nhất nặng 20 và xám đều khắp. Nó cho mỗi chấm hai mươi. Mảnh thứ hai nặng 10. Nó làm một nửa số chấm sáng thêm mười, còn nửa kia tối đi mười. Những mảnh sau nặng 4, 2 và 1, cũng làm y như thế, chỉ vụn hơn và nhạt hơn. Chồng cả năm lên nhau thì lại được tấm thẻ, không thiếu gì.
-
-![Hình 2. Tấm thẻ và năm mảnh của nó. Con số dưới mỗi mảnh là sức nặng của mảnh ấy.](figs/2-pieces.svg)
-
-*Đến lượt các bạn,* cô Zita viết. *Tôi chở cho hai mảnh. Chỉ hai thôi. Mảnh dẹt, mảnh nào cũng được, tự làm cũng được. Tôi báo sai bao nhiêu. Zita. (28)*
-
-Cô đếm cái sai theo cách hôm thứ Năm giáo sư đã làm. Lấy chỗ sai của từng chấm, bình phương lên, rồi ghi số trung bình của cả sáu mươi tư chấm. Nếu không gửi gì cả thì được 521.
-
-"Hai mảnh nặng nhất ạ," Alice nói.
-
-*Sai 21. Zita. (3)*
-
-"Trong năm trăm hai mươi mốt!" cô Eleanor nói. "Mà chỉ có *hai* mảnh."
-
-"Thế còn 4, 2 với 1 thì vứt vào sọt rác à?" Oliver nói. Cậu không ưa thế. Cả đời cậu chưa vứt đi một con ốc nào. "Cô ấy bảo *tự làm cũng được*. Vậy cháu không lấy nguyên mảnh thứ hai. Cháu khuấy thêm một ít mảnh thứ ba vào. Thế là ai cũng có phần."
-
-Bạn nghĩ sao? Có thể tự làm ra hai mảnh dẹt nào sát tấm thẻ hơn hai mảnh nặng nhất không? Muốn trộn thế nào cũng được. Còn nếu bạn cho là không thể, thì bạn sẽ giải thích cho Oliver ra sao?
-
-::: {.play #two-pieces}
-![](figs/play-still.svg)
-
-**Chỉ hai mảnh thôi.** Bên trái là tấm thẻ, ở giữa là thứ đến nơi, bên phải là chỗ sai của nó. Hãy chọn hai trong năm mảnh. Rồi lấy mảnh nặng nhất trong số bị bỏ lại, khuấy một ít vào mảnh nhẹ hơn trong hai mảnh đã chọn, và nhìn con số. Có cặp nào mà khuấy vào lại có lợi không? Trên giấy: với hai mảnh nặng nhất, mỗi chấm bị lệch 4, 2 và 1, mỗi số ấy hoặc sáng hơn hoặc tối hơn. Một chấm lệch nhiều nhất là bao nhiêu?
-:::
-
-## Món trộn
-
-Oliver khuấy. Cậu lấy cột của mảnh thứ hai và cột của mảnh thứ ba, mỗi bên một nửa, và với hàng cũng thế. Vẫn là một mảnh dẹt, dẹt đàng hoàng. Sức nặng hợp nhất cho nó là 7, đúng chính giữa 10 và 4.
-
-*Sai 72,* cô Zita viết. *Rất tiếc. Zita. (5)*
-
-"Nhiều quá rồi," Oliver nói. "Một nhúm thôi." Cậu vặn lại cho đến khi mảnh thứ ba chỉ còn thoang thoảng.
-
-*Sai gần 25. Vẫn xa hơn 21. Zita. (8)*
-
-"Như nấu canh ấy," cô Eleanor nói. "Cháu pha loãng cái mười ra để cho cái bốn chen vào."
-
-"Nhưng vẫn có thể có thứ gì *khác hẳn* mà," Oliver nói. "Hai mảnh mà chưa ai nghĩ ra. Làm sao thử hết được."
-
-Alice đã im lặng một lúc. Cô đang nghĩ đến cây thước của bà thắp đèn, cái phần đã đi vào cổng mà không đi ra.
-
-"Không cần thử hết đâu," cô nói. "Anh gửi gì đi nữa thì nó cũng chỉ có hai bánh. Vậy là nó *quên* một cái gì đó."
-
-"Cái gì dẹt mà chẳng quên."
-
-"Khoan đã. Tấm thẻ có ba chiếc căm nặng, 20, 10 và 4. Ba! Còn cái của anh chỉ có hai bánh, khuấy gì vào cũng thế. Ba chiếc căm không chui lọt hai cái bánh được." Cô đặt ba cây bút chì lên quầy, trước mặt chúng là hai con tem. "Vậy có một món trộn từ ba căm ấy bị cái của anh nuốt mất. Lúc nào cũng có. Nó đi ra thành không."
-
-"Được rồi. Rồi sao nữa?"
-
-"Rồi anh đưa *đúng* món trộn ấy qua tấm thẻ. Tấm thẻ không nuốt nó. Ở đó căm nào trong ba căm cũng dài ra ít nhất gấp bốn, nên món trộn cũng vậy. Ít nhất gấp bốn! Anh bảo *không*, tấm thẻ bảo *bốn*. Thế là ở chỗ ấy anh sai mất bốn, và không cách nào tránh được."
-
-Oliver nhìn ba cây bút chì với hai con tem. Cậu xê dịch hai con tem. Chẳng ích gì.
-
-"Còn ai lấy hai mảnh nặng nhất," cậu nói chậm rãi, "thì ở chỗ tệ nhất cũng sai có bốn. Không hơn."
-
-"Vậy thì không thể làm tốt hơn."
-
-*Ai thắng rồi? Zita. (4)*
-
-"Sọt rác ạ," Oliver nói.
-
-![Hình 3. Ba chiếc căm mà chỉ có hai cái bánh. Lúc nào cũng có một món trộn của cả ba bị lọt xuống.](figs/3-falls.svg)
-
-Cái cần im lâu đến nỗi bác Thomas phải lấy ngón tay gõ gõ vào nó. Rồi nó lại kêu, và lần này có nhịp hẳn hoi. Cô Eleanor gật đầu theo.
-
-::: verse
-| Nặng nhất thì xếp trước tiên,
-| nặng nhì xếp tiếp kề bên, đủ rồi.
-| Còi tàu đã giục, đi thôi,
-| cái gì bỏ lại, bạn ơi, nhẹ mà.
-:::
-
-*Thơ của mẹ tôi. Mẹ làm ở phòng gửi hành lý. Hãng tính tiền cả thơ. Zita. (17)*
-
-![Hình 4. Tấm thẻ, rồi thứ hai mảnh làm được, rồi thứ món trộn của Oliver làm được. Các hình nhỏ bên dưới là chỗ sai.](figs/4-compare.svg)
-
-## Mười một giờ
-
-Giáo sư viết công thức cho cỗ máy dưới hầm vào một tờ phiếu. Đưa một hàng số bất kỳ qua bức ảnh, đi rồi về, đi rồi về. Thứ gì lớn lên nhiều nhất là mảnh nặng nhất. Chép nó ra, lấy nó khỏi bức ảnh, rồi làm lại từ đầu.
-
-*Máy hết buồn rồi,* có trả lời ngay. *Mười một giờ sáng mai có hai mươi mảnh nặng nhất. Không sớm hơn được. Lấy bao nhiêu? Zita. (23)*
-
-"Cả hai mươi," cô Eleanor nói. "Tôi muốn nhìn thấy cái vòm cổng của tôi."
-
-Alice đã tính rồi. Hai mươi lần hai nghìn lẻ một là bốn mươi nghìn không trăm hai mươi con số. Không còn là một triệu nữa, chỉ bằng một phần hai mươi lăm. Mỗi giây hai số thì mất năm giờ ba mươi ba phút ba mươi giây.
-
-"Từ mười một giờ," cô nói, "là đến bốn giờ ba mươi ba phút rưỡi chiều. Mà sáu giờ sảnh mới đóng!"
-
-Oliver đã nhảy cẫng lên. Giáo sư thì không.
-
-"Lúc ấy bức ảnh ở đây," ông nói, "trong bưu điện. Còn cánh cổng thì ở kia." Ông chỉ xuống dưới sàn. "Đi bộ đến đó mất bao lâu?"
-
-Ai cũng biết. Tuần này họ đã đi năm lần rồi. Một tiếng rưỡi.
-
-Alice viết thêm vào bên dưới rồi cộng lại. Cô cộng hai lần, lần thứ hai cô ấn mạnh đến nỗi gãy cả đầu bút chì. Sáu giờ ba phút.
-
-*Các bạn còn đấy không? Zita. (6)*
+Alice ghi vào sổ điều cô muốn biết từ hôm trước. Tùy ta hỏi gì mà bỏ nhiều hay bỏ ít, và chưa xếp túi đã đọc được sai số từ những giá trị kỳ dị để ở nhà. Số đầu tiên trong đó là lực kéo lớn nhất của sai số, còn căn của tổng các bình phương là số đo của giáo sư. Nhưng cô chưa tin hẳn cái thung lũng này. Một ông thợ vườn đã xếp mọi thứ ngay ngắn, nên năm mảnh là đủ cho tất cả. Ngoài đời thì chẳng ai xếp sẵn các con số cho ta. Với một bức ảnh thật, cách này có dùng được không?
 
 ## Bí mật toán học
 
-Một ma trận là tổng của những mảnh dẹt, mảnh nặng nhất đứng đầu:
+> Cho $A$ có $m$ hàng, $n$ cột và các giá trị kỳ dị $\sigma_1\ge\sigma_2\ge\dots\ge\sigma_r>0$. Với $k<r$, lấy $k$ mảnh đầu tiên:
+>
+> $$A_k=\sigma_1\mathbf u_1\mathbf v_1^{\mathsf T}+\dots+\sigma_k\mathbf u_k\mathbf v_k^{\mathsf T}$$
+>
+> **Định lý Eckart và Young:** với mọi ma trận $B$ cùng cỡ có hạng không quá $k$,
+>
+> $$\lVert A-B\rVert\ \ge\ \lVert A-A_k\rVert=\sigma_{k+1},\qquad \lVert A-B\rVert_F\ \ge\ \lVert A-A_k\rVert_F=\sqrt{\sigma_{k+1}^2+\dots+\sigma_r^2}$$
+>
+> **Chi phí** cho $A_k$: $k(m+n+1)$ số thay cho $mn$ số.
+>
+> **Nếu $\sigma_k=\sigma_{k+1}$** thì có hơn một ma trận $B$ tốt nhất.
 
-$$A=\sigma_1\mathbf u_1\mathbf v_1^{\mathsf T}+\sigma_2\mathbf u_2\mathbf v_2^{\mathsf T}+\dots+\sigma_r\mathbf u_r\mathbf v_r^{\mathsf T},\qquad \sigma_1\ge\sigma_2\ge\dots\ge\sigma_r>0.$$
+Ở đây $B$ là một tấm bản đồ bất kỳ có nhiều nhất $k$ mảnh, và $A-B$ là bảng các độ lệch. Hai vạch đứng không kèm chữ là chuẩn toán tử, tức lực kéo lớn nhất. Hai vạch đứng kèm chữ $F$ nhỏ là chuẩn Frobenius. Chữ $\mathbf u$ chỉ dải bên trái đã rút về độ dài $1$, còn $\mathbf v^{\mathsf T}$ chỉ dải phía trên.
 
-Gọi $A_k$ là tổng của $k$ mảnh đầu tiên. **Định lý Eckart-Young** nói rằng trong mọi ma trận $B$ có hạng không quá $k$, không ma trận nào gần $A$ hơn $A_k$:
+## Sổ tay của Alice
 
-$$\lVert A-B\rVert\ \ge\ \lVert A-A_k\rVert=\sigma_{k+1},\qquad \lVert A-B\rVert_F\ \ge\ \lVert A-A_k\rVert_F=\sqrt{\sigma_{k+1}^2+\dots+\sigma_r^2}.$$
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Một mảnh | Một dải bên trái, một dải phía trên, một trọng số | Nói về cả bảng bằng ít con số |
+| Bản đồ $A_k$ | Thung lũng thành bốn khối | Giữ nét lớn, bỏ nét nhỏ |
+| Chi phí | Mỗi mảnh 17 con số | Biết khi nào không có lợi |
+| Sai số | Các thanh màu xám để ở nhà | Chưa nhìn đã biết sai bao nhiêu |
+| Tốt nhất | Một cái tai không nghe xuể hai chiều | Thôi đi tìm dải số tốt hơn |
+| Giới hạn | Cái ao ở độ cao 7 mét | Hỏi xem bản đồ dùng để làm gì |
 
-Bên trái là chiếc căm tệ nhất của truyện 13.4, bên phải là hàng dài của giáo sư.
+## Thử nghĩ xem
 
-**Vì sao, với chiếc căm tệ nhất.** Đây là lập luận của Alice. $B$ chỉ có $k$ bánh. Có đến $k+1$ chiếc căm $\mathbf v_1,\dots,\mathbf v_{k+1}$, thừa ra một, nên có một món trộn $\mathbf x=c_1\mathbf v_1+\dots+c_{k+1}\mathbf v_{k+1}$ dài bằng 1 mà $B\mathbf x=\mathbf 0$. Nhưng với $A$ thì
+1. Một bảng số có các giá trị kỳ dị $10$, $3$, $1$ và $0{,}5$. Bạn giữ hai mảnh. Sai số theo chuẩn toán tử là bao nhiêu, theo chuẩn Frobenius là bao nhiêu?
+2. Một bảng có $200$ hàng và $300$ cột. Mười mảnh tốn bao nhiêu số? Từ bao nhiêu mảnh trở đi thì hết có lợi?
+3. Thay cỗ máy 5 0 / 0 5 bằng một mảnh duy nhất. Hãy nêu một mảnh tốt nhất và cho biết sai số. Có phải chỉ có một mảnh như vậy không?
 
-$$\lVert A\mathbf x\rVert^2=\sigma_1^2c_1^2+\dots+\sigma_{k+1}^2c_{k+1}^2\ \ge\ \sigma_{k+1}^2(c_1^2+\dots+c_{k+1}^2)=\sigma_{k+1}^2.$$
-
-Vậy $A-B$ biến chiếc căm $\mathbf x$ thành một thứ dài ít nhất $\sigma_{k+1}$. Với hàng dài thì cần thêm một bước nữa, bước ấy có trong handbook.
-
-Ở tấm thẻ của cô Zita, sức nặng cho biết một mảnh làm mỗi chấm thay đổi bao nhiêu. Các giá trị kỳ dị thì lớn gấp 8, vì tấm thẻ rộng tám chấm và cao tám chấm: 160, 80, 32, 16 và 8. Trung bình của các bình phương đúng bằng $20^2+10^2+4^2+2^2+1^2=521$, và hai mảnh nặng nhất để lại $4^2+2^2+1^2=21$. Chúng giữ 500 trong 521 phần, gần 96 phần trăm.
-
-Với bức ảnh có $m$ hàng và $n$ cột, $k$ mảnh tốn $k(m+n+1)$ con số thay vì $mn$.
-
-## Câu đố
-
-1. Một bảng có các bánh 9, 5, 3, 2 và 1. Bạn được giữ hai mảnh. Khi ấy chiếc căm tệ nhất lệch bao nhiêu? Còn hàng dài, tức là tổng bình phương của những gì bị bỏ, thì bằng bao nhiêu?
-2. Một bức ảnh có 200 hàng, mỗi hàng 300 chấm. Mười mảnh tốn bao nhiêu con số, và cả bức ảnh tốn bao nhiêu?
-3. Tấm thẻ của cô Zita có 64 chấm. Cả năm mảnh của nó tốn bao nhiêu con số? Điều đó cho biết gì về những tấm thẻ nhỏ?
-
-::: answers
-**1.** Lệch 3. Hàng dài cho 9 + 4 + 1 = 14. **2.** Mười lần 501, tức là 5.010. Cả bức ảnh tốn 60.000. **3.** Năm lần 17, tức là 85. Nhiều hơn cả 64! Thẻ nhỏ thế thì gửi luôn các chấm còn hơn. Chia mảnh chỉ có lợi khi bức ảnh to và có ít mảnh nặng.
+::: {.answers}
+**Lời giải.** 1. Theo chuẩn toán tử là $1$, giá trị kỳ dị kế tiếp. Theo chuẩn Frobenius là $\sqrt{1+0{,}25}\approx1{,}118$. 2. Một mảnh tốn $200+300+1=501$ số, mười mảnh tốn $5010$ số thay cho $60\,000$ số. Với $119$ mảnh thì vẫn dưới $60\,000$, với $120$ mảnh thì đã vượt. 3. Mảnh 5 0 / 0 0 có sai số $5$. Không thể tốt hơn, vì giá trị kỳ dị kế tiếp là $5$. Mảnh 0 0 / 0 5 cũng tốt y như thế, nên không phải chỉ có một.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Tấm thẻ của cô Zita được làm riêng cho truyện này. Các hoa văn của nó vốn đã vuông góc với nhau, nên nhìn bằng mắt thường cũng thấy các mảnh. Trong một bức ảnh thật, các mảnh trông như vải dệt, và chẳng ai đoán ra được.
+**Một định lý sinh ra từ ngành tâm lý.** Tháng 9 năm 1936, Carl Eckart và Gale Young công bố một bài báo dài tám trang trong tập đầu tiên của *Psychometrika*, tạp chí về đo lường trong tâm lý học. Tên bài nói đúng điều mà truyện này kể: "Xấp xỉ một ma trận bằng một ma trận khác có hạng thấp hơn". Ma trận họ nghĩ đến là một bảng điểm. Trong phần tóm tắt, họ viết rằng bài toán luôn có lời giải, và lời giải ấy "thường là duy nhất". Chữ "thường" để dành cho trường hợp ta vừa gặp với năm trọng số bằng nhau, khi đổi mảnh này lấy mảnh kia mà không ai nhận ra.
 
-Chữ "gần nhất" ở đây cũng chỉ có nghĩa là sai ít nhất theo hai cách đếm mà ta đã dùng. Một bức ảnh trông có *đẹp mắt* hay không lại là câu hỏi khác, và về chuyện ấy thì định lý im lặng.
+*Nguồn: C. Eckart và G. Young, "The Approximation of One Matrix by Another of Lower Rank", Psychometrika 1, 1936, trang 211 đến 218, trang đầu và phần tóm tắt.*
 
-## Trên bến tàu
+**Tìm ra trước khi được tìm ra.** Định lý mang tên Eckart và Young, nhưng G. W. Stewart cho rằng gọi như thế là không đúng. Erhard Schmidt đã chứng minh định lý này từ năm 1907, trong một công trình về phương trình tích phân. Ở đó, thay cho bảng số là một hàm hai biến, có thể ví như một thung lũng có vô số thửa ruộng, và Schmidt hỏi rằng chỉ với vài mảnh thì ghép lại được giống đến đâu. Eckart và Young tìm lại kết quả ấy cho các bảng số. Năm 1960, Leon Mirsky chỉ ra rằng vẫn ma trận $A_k$ ấy thắng theo mọi cách đo mà phép xoay không làm thay đổi, tức là thắng cả theo chuẩn hạt nhân của vị giám khảo thứ ba ở hội chợ.
 
-Họ đứng ngoài trời tối, và chẳng ai muốn về nhà. Dòng sông vỗ khe khẽ vào chân bến.
-
-"Giá mà bưu điện ở gần cánh cổng hơn," Alice nói.
-
-Oliver ngửa đầu ra sau, vì có lúc làm thế cũng được việc. Từ mái bưu điện thò ra sợi cáp điện báo, đen, to bằng ngón tay cái. Cậu đưa mắt đi theo nó, chẳng để làm gì. Nó chạy dọc bến, từ nhà này sang nhà khác. Đến cửa hàng Edmund & Sons thì nó rẽ, rồi chui vào cửa sổ tầng hầm.
-
-![Hình 5. Sợi cáp ra khỏi bưu điện ở bên trái và chui vào cửa sổ tầng hầm ở bên phải.](figs/5-cable.svg)
-
-"Nó qua sông ở chỗ nào hả bác?" cậu hỏi.
-
-"Có qua đâu," bác Thomas nói. "Nó đi bên dưới."
-
-Im lặng một lúc, vừa đủ đếm đến ba.
-
-"Người giữ sảnh vẫn phơi khăn lau trên nó," Oliver nói.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Định lý này của ai? · Đúng định lý, sai tên người**
-
-Người chứng minh rằng không thể làm tốt hơn những mảnh nặng nhất là Erhard Schmidt, năm 1907. Bài báo của ông nói về phương trình tích phân, ở đó người ta làm việc với hàm số thay cho bảng số. Năm 1936 Carl Eckart và Gale Young tìm lại đúng định lý ấy, lần này cho bảng số, và đăng nó trên một tạp chí tâm lý học. Từ đó nó thường được gọi là định lý Eckart-Young. Nhà toán học G. W. Stewart, người viết lại lịch sử thời đầu của những mảnh này, nói ý mình về cái tên ấy trong một dấu ngoặc ngắn: "không đúng".
-
-*Nguồn: G. W. Stewart, "On the early history of the singular value decomposition", SIAM Review 35, 1993, mục 5 và mục 7.*
-:::
-
-::: card
-**Có thật đấy · Những bức ảnh đi qua sợi cáp dưới đáy biển**
-
-Khoảng năm 1920, một bức ảnh đi tàu thủy từ London sang New York mất hơn một tuần. Rồi Harry Bartholomew và Maynard McFarlane làm một cỗ máy cho các tòa báo. Nó xếp mỗi chấm của bức ảnh vào một trong năm bậc sáng tối và đục thành lỗ trên một băng giấy. Các lỗ ấy chạy qua sợi cáp điện báo dưới đáy Đại Tây Dương, và ở bên kia một máy in ghép bức ảnh lại. Chưa đến ba tiếng là xong. Từ năm 1929 thì có mười lăm bậc. Những bức đầu tiên trông như những mảnh vải thêu nhỏ.
-
-*Nguồn: mục "The Bartlane Transmission System, 1920" trong các trang về lịch sử máy ảnh số ở digicamhistory.com.*
-:::
-
-::: links
-**Truyện sau:** 13.7, *Một triệu con số*, trong đó một bức ảnh từ trên trần chui ra từng mảnh một, và có ai đang đứng trong ảnh.
-
-**Quay lại:** 13.3, *Bánh quay, bánh không quay*, nơi Oliver tháo một cánh cổng thành những mảnh dẹt. Và 13.4, *Chiếc căm tệ nhất*, về hai cách đếm cái sai.
-
-**Bưu thiếp từ ga C26** (Đại số tuyến tính số ngẫu nhiên): *"Alice thân mến, bảng của chúng tôi to đến nỗi chẳng ai đọc hết. Chúng tôi ném vào đó một nắm xúc xắc rồi nhìn cái bóng. Những mảnh nặng hầu như lúc nào cũng nằm trong ấy. Edmund & Sons, chi nhánh Xúc Xắc."*
-
-**Trong Math3 Handbook:** A1, mục 13.6, định lý `thm:eckart-young`, bổ đề `lem:weyl-singular`, cạm bẫy `pit:low-rank-entries`.
-:::
+*Nguồn: G. W. Stewart, "On the Early History of the Singular Value Decomposition", SIAM Review 35, 1993, trang 551 đến 566.*

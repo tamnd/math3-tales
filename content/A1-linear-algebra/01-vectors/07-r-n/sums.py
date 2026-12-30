@@ -1,79 +1,55 @@
-"""Check the numbers of A1 1.7. Run: python3 sums.py"""
-from math import acos, comb, degrees, isclose, sqrt
+"""The numbers of A1 1.7: two apples and a lemon, three days of shopping, the diagonal of a cube, two arrows in four dimensions."""
+from math import acos, degrees, isclose, sqrt
 
-CAT = """
-0010001000
-0011011000
-0011111000
-0010101000
-0011111001
-0001110001
-0011111001
-0111111101
-0111111110
-0110110000"""
+APPLE, SECOND, LEMON = (150, 7, 12, 3, 80), (220, 8, 12, 3, 75), (150, 6, 3, 9, 20)  # grams, centimetres, sugar, sourness, red
+PRICE = (.5, 2, 4.5, 1.25)  # one apple, one loaf, one cheese, one bottle of milk
+MONDAY, TUESDAY, WEDNESDAY = (4, 1, 2, 3), (6, 0, 1, 2), (3, 2, 2, 5)
+WEEK = tuple(map(sum, zip(MONDAY, TUESDAY, WEDNESDAY, strict=True)))
+SIZES = (2, 3, 4, 100)
 
 
-def dot(a, b):
-    return sum(x*y for x, y in zip(a, b, strict=True))
+def dot(u, v):
+    return sum(a * b for a, b in zip(u, v, strict=True))
 
 
-def size(a):
-    return sqrt(dot(a, a))
+def size(u):
+    return sqrt(dot(u, u))
 
 
-def gap(a, b):
-    return size([x-y for x, y in zip(a, b, strict=True)])
+def far(u, v):
+    return size(tuple(a - b for a, b in zip(u, v, strict=True)))
 
 
-wed = [int(c) for c in CAT if c in '01']
-tail = [(4, 9), (5, 9), (6, 9), (7, 9)]
-other = [(4, 0), (5, 0), (6, 0), (7, 0)]
-eye = (3, 5)
-thu = wed[:]
-for r, c in tail:
-    assert thu[10*r+c] == 1
-    thu[10*r+c] = 0
-for r, c in [*other, eye]:
-    assert thu[10*r+c] == 0
-    thu[10*r+c] = 1
+def angle(u, v):
+    return degrees(acos(dot(u, v) / size(u) / size(v)))
 
-assert len(wed) == len(thu) == 100
-assert wed[:4] == thu[:4] == [0, 0, 1, 0]                     # short, short, long, short
-assert sum(wed) == 50 and sum(thu) == 51                      # 50 white buttons on Wednesday, 49 on Thursday: one is missing in the box
-assert wed[99] == thu[99] == 0                                # the last place is white, and there lies the peppermint
-assert ''.join(map(str, wed[:23])) == '00100010000011011000001'   # the 23 buttons of Friday: two ears and a bit
 
-# the two nights
-diff = [x-y for x, y in zip(wed, thu, strict=True)]
-assert sorted(diff) == [-1]*5+[0]*91+[1]*4
-assert gap(wed, thu) == 3
-assert isclose(size(wed), 7.07, abs_tol=.005) and isclose(size(thu), 7.14, abs_tol=.005)
-assert dot(wed, thu) == 46
-cosine = 46/(size(wed)*size(thu))
-assert isclose(cosine, .911, abs_tol=.0005) and isclose(degrees(acos(cosine)), 24.4, abs_tol=.05)
+def kilos(u):
+    return (u[0] / 1000, *u[1:])
 
-# a page from a coin: 52 places differ, and nine or fewer is out of the question
-assert isclose(sqrt(52), 7.2, abs_tol=.02)
-assert sum(comb(100, k) for k in range(10))/2**100 < 2e-18
 
-# the same cat, pushed one button to the left
-left = [x for r in range(10) for x in [*wed[10*r+1:10*r+10], 0]]
-assert sum(left) == 50 and sum(x != y for x, y in zip(wed, left, strict=True)) == 38
-assert isclose(gap(wed, left), 6.16, abs_tol=.005)
+def lean(n):
+    """The angle between an edge of the cube in n dimensions and its diagonal (1, ..., 1)."""
+    return angle((1,) + (0,) * (n - 1), (1,) * n)
 
-# the garden arrow of Monday and the small examples
-assert (3-1)**2+(5-3)**2+(2-1)**2 == 9
-assert 100*100 == 10000
 
-# puzzles
-assert dot((1, -1, 1, -1, 2), (1, -1, 1, -1, 2)) == 8 and isclose(sqrt(8), 2.83, abs_tol=.005)
-assert dot((1, 2, -1, 0), (2, 0, 2, 7)) == 0
-assert dot((.5, 2, 4.5, 1.25), (4, 1, 2, 3)) == 16.75
-assert size([1]*4) == 2 and size([1]*100) == 10
-assert isclose(degrees(acos(1/10)), 84.3, abs_tol=.05) and isclose(degrees(acos(1/sqrt(2))), 45)
+GRAMS = far(APPLE, SECOND), far(APPLE, LEMON)
+KILOS = far(kilos(APPLE), kilos(SECOND)), far(kilos(APPLE), kilos(LEMON))
 
-# the cards
-assert 176*176 == 30976
-assert 23*73 == 1679
-print('sums: ok')
+if __name__ == '__main__':
+    assert WEEK == (13, 3, 5, 10)
+    assert [dot(PRICE, d) for d in (MONDAY, TUESDAY, WEDNESDAY, WEEK)] == [16.75, 10, 20.75, 47.5] and 16.75 + 10 + 20.75 == 47.5
+    assert dot(PRICE, (0, 5, 0, 0)) == 10
+    assert dot(MONDAY, MONDAY) == 30 and dot(WEDNESDAY, WEDNESDAY) == 42 and dot(MONDAY, WEDNESDAY) == 33
+    t = 33 / 42
+    assert round(30 - 33**2 / 42, 2) == 4.07 == round(30 - 2 * t * 33 + t * t * 42, 2) and 33**2 == 1089 < 1260 == 30 * 42
+    assert round(33 / sqrt(30 * 42), 2) == .93 and round(angle(MONDAY, WEDNESDAY)) == 22
+    assert dot((4, 0, 2, 0), (0, 1, 0, 3)) == 0
+    assert [round(x) for x in GRAMS] == [70, 61] and [round(x) for x in KILOS] == [5, 61]
+    assert [round(lean(n)) for n in SIZES] == [45, 55, 60, 84] and isclose(lean(4), 60)
+    assert all(isclose(size((1,) * n), sqrt(n)) for n in SIZES) and size((1,) * 100) == 10
+    a, b = (1, 0, 0, 0), (0, 1, 0, 0)
+    assert all(dot(x, y) == 0 for x in (a, b) for y in ((0, 0, 1, 0), (0, 0, 0, 1)))
+    assert 176 * 176 == 30976 and 23 * 73 == 1679 and 100 * 100 == 10000
+    assert size((1, 1, 1, 1)) == 2 and far((1, 2, 3, 4), (1, 2, 3, 9)) == 5
+    print('ok')

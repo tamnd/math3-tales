@@ -1,50 +1,88 @@
-"""Every number of A1 10.1 that a reader can check."""
-from itertools import product
-from math import acos, degrees, isclose, pi, sin, sqrt
+"""The numbers of A1 10.1: arrows, tones, two rules, and the chord that Eleanor takes apart."""
+from math import acos, cos, degrees, hypot, pi, sin, sqrt
 
-dot = lambda u, v, w=(1, 1, 1, 1): sum(a*b*c for a, b, c in zip(u, v, w, strict=True))
-add = lambda *p: tuple(sum(k*t[i] for k, t in p) for i in range(4))
-WAVE, MARCH, ROW = (1, 1, -1, -1), (1, -1, 1, -1), (10, -6, -4, 0)
+U, V = (3, 1), (1, 2)              # two arrows with an angle of 45 degrees
+S, T = (2, 1), (-1, 2)             # two arrows at a right angle
+LOW = [sin(k * pi / 4) for k in range(8)]   # eight readings of the low fork in one swing
+HIGH = [sin(2 * k * pi / 4) for k in range(8)]  # and of the high fork
+CHORD = (3, 5)                     # 3 of the low tone and 5 of the high one
 
-# the opposite of the Wave, and the March
-assert dot(WAVE, tuple(-x for x in WAVE)) == -4 and dot(WAVE, WAVE) == dot(MARCH, MARCH) == 4
-assert [a*b for a, b in zip(WAVE, MARCH, strict=True)] == [1, -1, -1, 1] and dot(WAVE, MARCH) == 0
 
-# the pencil row of Arthur
-assert [a*b for a, b in zip(ROW, WAVE, strict=True)] == [10, -6, 4, 0] and dot(ROW, WAVE) == 8 == 2*4
-assert [a*b for a, b in zip(ROW, MARCH, strict=True)] == [10, 6, -4, 0] and dot(ROW, MARCH) == 12 == 3*4
-assert add((2, WAVE), (3, MARCH)) == (5, -1, 1, -5)
-left = add((1, ROW), (-2, WAVE), (-3, MARCH))
-assert left == (5, -5, -5, 5) and dot(left, WAVE) == dot(left, MARCH) == 0
-STRANGER = (1, -1, -1, 1)
-assert left == add((5, STRANGER)) and dot(ROW, STRANGER) == 20 == 5*4
+def dot(u, v, weights=None):
+    return sum(a * b * w for a, b, w in zip(u, v, weights or [1] * len(u), strict=True))
 
-# in the corner the first beat counts double
-C = (2, 1, 1, 1)
-assert [a*b*c for a, b, c in zip(WAVE, MARCH, C, strict=True)] == [2, -1, -1, 1] and dot(WAVE, MARCH, C) == 1
-assert dot(WAVE, WAVE, C) == dot(MARCH, MARCH, C) == 5
-assert round(degrees(acos(1/5)), 1) == 78.5
-assert dot(WAVE, STRANGER, C) == dot(MARCH, STRANGER, C) == 1
 
-# the secret: two pure notes, with a sum over a whole period
-n = 1000
-s = sum(sin(2*pi*k/n)*sin(4*pi*k/n) for k in range(n))*2*pi/n
-assert abs(s) < 1e-9 and isclose(sum(sin(2*pi*k/n)**2 for k in range(n))*2*pi/n, pi)
-assert isclose(sqrt(dot(WAVE, WAVE)), 2)
+def angle(u, v):
+    return degrees(acos(dot(u, v) / sqrt(dot(u, u) * dot(v, v))))
 
-# at home: hum and clap; the row of the reader (7, 3, -3, -7) is 5 Wave and 2 March
-assert add((5, WAVE), (2, MARCH)) == (7, 3, -3, -7) and dot((7, 3, -3, -7), WAVE)/4 == 5 and dot((7, 3, -3, -7), MARCH)/4 == 2
 
-# puzzles
-assert dot((3, 1, 1, 3), WAVE) == 0 == dot((3, 1, 1, 3), MARCH)
-B = (0, 1, 1, 1)
-assert dot((1, 0, 0, 0), (1, 0, 0, 0), B) == 0
-assert dot((1, 0, 0, 2), WAVE, C) == 0 == dot((1, 0, 0, 2), MARCH, C)
+def area(f, g, n=4096):
+    """The integral of f times g from 0 to 2 pi, with n strips."""
+    h = 2 * pi / n
+    return h * sum(f((k + .5) * h) * g((k + .5) * h) for k in range(n))
 
-# the play: with whole numbers from -2 to 2
-R = range(-2, 3)
-flat = [t for t in product(R, repeat=4) if any(t) and dot(t, WAVE) == 0 == dot(t, MARCH)]
-corner = [t for t in product(R, repeat=4) if any(t) and dot(t, WAVE, C) == 0 == dot(t, MARCH, C)]
-assert len(flat) == 24 and all(t[0] == t[3] and t[1] == t[2] for t in flat)
-assert corner and all(t[3] == 2*t[0] and t[1] == t[2] for t in corner)
-assert all(t[0] == 0 == t[3] for t in set(flat) & set(corner))
+
+def low(t):
+    return sin(t)
+
+
+def high(t):
+    return sin(2 * t)
+
+
+def chord(t):
+    return CHORD[0] * low(t) + CHORD[1] * high(t)
+
+
+def tone_angle(f, g):
+    return degrees(acos(max(-1, min(1, area(f, g) / sqrt(area(f, f) * area(g, g))))))
+
+
+if __name__ == '__main__':
+    def near(a, b):
+        return abs(a - b) < 1e-9
+
+    # arrows
+    assert dot(U, V) == 5 and dot(U, U) == 10 and dot(V, V) == 5 and near(angle(U, V), 45)
+    assert round(sqrt(10) * sqrt(5), 2) == 7.07 and round(5 / sqrt(50), 3) == .707 == round(cos(pi / 4), 3)
+    assert dot(S, T) == 0
+    for u, v in ((U, V), (S, T)):
+        gap = hypot(u[0] - v[0], u[1] - v[1])
+        assert near(gap ** 2, dot(u, u) + dot(v, v) - 2 * dot(u, v))
+    # eight readings
+    assert [round(x, 2) for x in LOW] == [0, .71, 1, .71, 0, -.71, -1, -.71]
+    assert [round(x) for x in HIGH] == [0, 1, 0, -1, 0, 1, 0, -1]
+    products = [round(a * b, 2) + 0.0 for a, b in zip(LOW, HIGH, strict=True)]
+    assert products == [0, .71, 0, -.71, 0, -.71, 0, .71] and near(dot(LOW, HIGH), 0)
+    # all moments
+    assert near(area(low, high), 0) and near(area(low, low), pi) and near(area(high, high), pi)
+    # the rule of Oliver: only the first beat. The brass band rests for one beat
+    band = (0, 5, 5, 5)
+    assert band[0] * band[0] == 0 and dot(band, band) > 0
+    # the second rule: weights 2 and 3
+    a, b, w = (1, 1), (3, -2), (2, 3)
+    assert dot(a, b) == 1 and dot(a, b, w) == 0 and dot(a, a, w) == 5
+    # the fan of tones
+    fan = [low, lambda t: low(t) + high(t), high, lambda t: -low(t)]
+    assert [round(tone_angle(low, g), 3) for g in fan] == [0, 45, 90, 180]
+    # the squares of two readings a quarter of a swing apart make 1, and the 45 degrees of both forks together
+    assert all(near(LOW[k] ** 2 + LOW[(k + 2) % 8] ** 2, 1) for k in range(8))
+    assert near(area(low, fan[1]), pi) and near(area(fan[1], fan[1]), 2 * pi) and round(1 / sqrt(2), 3) == .707
+    # the signs of the four areas, and a drum on one beat with the weight 0
+    quarter = [sum(sin(x) * sin(2 * x) for x in (pi / 2 * (q + (k + .5) / 64) for k in range(64))) for q in range(4)]
+    assert [q > 0 for q in quarter] == [True, False, False, True] and dot((0, 1), (0, 1), (2, 0)) == 0
+    # the chord
+    assert near(area(chord, low) / pi, 3) and near(area(chord, high) / pi, 5)
+    # a question with two tones that lean on each other: one part low, one part of both together
+    assert near(area(lambda t: low(t) + (low(t) + high(t)), low) / pi, 2)
+    # Cauchy and Schwarz: what is left of v after its part along u
+    c = dot(U, V) / dot(U, U)
+    left = [y - c * x for x, y in zip(U, V, strict=True)]
+    assert near(dot(left, U), 0) and near(dot(left, left), dot(V, V) - dot(U, V) ** 2 / dot(U, U))
+    # think about it
+    later = [cos(k * pi / 4) for k in range(8)]
+    assert near(dot(LOW, later), 0) and near(area(sin, cos), 0)
+    assert 1 * 1 - 1 * 1 == 0
+    other = [4 * x - 2 * y for x, y in zip(LOW, HIGH, strict=True)]
+    assert near(dot(other, LOW) / dot(LOW, LOW), 4) and near(dot(other, HIGH) / dot(HIGH, HIGH), -2)
+    print('ok')
