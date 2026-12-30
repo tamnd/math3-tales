@@ -3,16 +3,15 @@ name: CI
 on:
   push:
     branches: [main]
-  pull_request:
   workflow_dispatch:
 
 permissions: {}
 
 concurrency:
   group: ci-${{ github.ref }}
-  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
+  cancel-in-progress: false
 
-# The rules of the branch main ask for the checks "Tales and documents" and "Build / Books". A job more is a wait more in the queue of the runners.
+# A pull request starts no job, so that a chapter does not wait for a runner. The author runs scripts/ci.sh before the pull request, and this workflow runs it again on main after the merge.
 jobs:
   check:
     name: Tales and documents
@@ -41,13 +40,11 @@ jobs:
       - name: shellcheck
         run: shellcheck scripts/*.sh
 
-  # A pull request builds the volumes that it changes, and a release builds all of them, so a push to main builds nothing.
+  # A release builds the books. To build them without a release, start this workflow by hand.
   build:
     name: Build
-    if: github.event_name != 'push'
+    if: github.event_name == 'workflow_dispatch'
     uses: ./.github/workflows/build.yml
     permissions:
       contents: read
       attestations: read # checks the signature of the last release
-    with:
-      changed-only: ${{ github.event_name == 'pull_request' }}
