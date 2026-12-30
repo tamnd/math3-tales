@@ -37,6 +37,8 @@ if __name__ == '__main__':
     assert abs(pi * (1 / sqrt(3)) ** 2 / 3 - pi / 9) < 1e-12
     assert [round(cone(5 * n), 1) for n in (1, 2, 3, 8)] == [2.4, 3.1, 3.5, 4.9]
     assert [round(cone(5 * n) - cone(5 * n - 5), 1) for n in (1, 2, 3, 8)] == [2.4, .6, .4, .2]
+    assert all(abs(cone(5 * n) - 2.43 * n ** (1 / 3)) < .01 for n in range(1, 15))
+    assert (round(cone(5), 2), round(cone(10), 2), round(cone(10) - cone(5), 2)) == (2.43, 3.06, .63)
     assert round(cone(.05), 1) == .5 and cone(6 * .05) < 1 < cone(7.1 * .05)
     assert .99 < cone(14 * 5) - cone(8 * 5) < 1 < cone(15 * 5) - cone(8 * 5)
     assert cone(.01 * .05) > .1
@@ -47,6 +49,8 @@ if __name__ == '__main__':
         drops = fractions(q)
         assert len(drops) == count and min(drops, key=lambda x: abs(x - a)) == near and round(100 * abs(near - a), 1) == mm
     assert [round(10 / q, 1) for q in range(1, 8)] == [10, 5, 3.3, 2.5, 2, 1.7, 1.4]
+    # Around one half no other drop reaches 4 cm.
+    assert max(F(10, x.denominator) for x in fractions(60) if x != F(1, 2) and 0 < x < 1) == F(10, 3) < 4
     # Puzzles.
     f = F(1, 1000)
     assert (f * f + 5 * f) / f - 5 == f

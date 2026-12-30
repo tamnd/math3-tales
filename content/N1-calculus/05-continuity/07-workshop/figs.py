@@ -7,13 +7,13 @@ from sums import SHEETS, cone, fractions
 
 TEXT = {
     'en': dict(
-        sheet='sheet', noon='noon', hour='1 hour', level='height (cm)', spoons=['1 spoon', '2 spoons', '3 spoons', '8 spoons'], ruler='ruler', mark='7.07 cm', line='place on the line (cm)', high='height (cm)', x='x, fractions only', y='height x²', two='no fraction is here',
+        sheet='sheet', noon='noon', hour='1 hour before', level='height (cm)', spoons=['1 spoon', '2 spoons', '3 spoons', '8 spoons'], ruler='ruler', mark='7.07 cm', line='place on the line (cm)', high='height (cm)', x='x, fractions only', y='height x²', two='no fraction is here',
         titles=['Three curves in the hour before noon with a band of 5 centimetres around 240. The first has waves that become lower, the second is smooth, the third has waves of equal height',
                 'Four paper cones with water after 1, 2, 3 and 8 spoons. The levels are 2.4, 3.1, 3.5 and 4.9 centimetres',
                 'Points above the fractions of a line of 10 centimetres, a ruler at a height of 2 centimetres, and a mark at 7.07 centimetres',
                 'Points of the curve x squared above fractions between 1 and 2. Under a glass there is a gap where the height would be 2']),
     'vi': dict(
-        sheet='tờ', noon='giữa trưa', hour='1 giờ', level='mực nước (cm)', spoons=['1 thìa', '2 thìa', '3 thìa', '8 thìa'], ruler='thước', mark='7,07 cm', line='vị trí trên đường thẳng (cm)', high='độ cao (cm)', x='x, chỉ gồm các phân số', y='độ cao x²', two='ở đây không có phân số',
+        sheet='tờ', noon='giữa trưa', hour='trước trưa 1 giờ', level='mực nước (cm)', spoons=['1 thìa', '2 thìa', '3 thìa', '8 thìa'], ruler='thước', mark='7,07 cm', line='vị trí trên đường thẳng (cm)', high='độ cao (cm)', x='x, chỉ gồm các phân số', y='độ cao x²', two='ở đây không có phân số',
         titles=['Ba đường cong trong một giờ trước giữa trưa với dải 5 xen-ti-mét quanh 240. Đường thứ nhất có sóng thấp dần, đường thứ hai trơn, đường thứ ba có sóng cao bằng nhau',
                 'Bốn chiếc phễu giấy đựng nước sau 1, 2, 3 và 8 thìa. Mực nước là 2,4; 3,1; 3,5 và 4,9 xen-ti-mét',
                 'Các điểm phía trên những phân số của một đoạn thẳng dài 10 xen-ti-mét, một cây thước ở độ cao 2 xen-ti-mét và một dấu ở 7,07 xen-ti-mét',
@@ -76,6 +76,7 @@ def ruler(t, num):
             s.text(80, p(0, x)[1] + 5, num(x), at='end', size=14)
     s.line(*p(0, 0), *p(10, 0), INK, 2)
     s.rect(88, p(0, 2)[1], 582, 26, SAND, INK, 1.4, opacity=.75)
+    s.line(88, p(0, 2)[1], 670, p(0, 2)[1], INK, 3)
     s.text(662, p(0, 2)[1] + 19, t['ruler'], at='end', size=14)
     for x in fractions(7):
         q = x.denominator

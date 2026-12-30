@@ -21,7 +21,7 @@ Each of the three sheets shows the last hour before noon, and somebody claims fo
 On paper it goes like this. The coloured band in each picture is the closeness of $5$ centimetres. Lay a card on one of the three sheets so that it covers the left part. The strip that stays open, from the edge of the card to noon, is your window. Push the card to the right until you see no piece of the curve outside the band. On one of the sheets you will push until the strip has gone.
 :::
 
-This is what comes out. Read it after your guess. The table gives the largest of the five windows that wins.
+This is what comes out. Read it after your guess. Five windows were tried: $60$, $30$, $12$ and $6$ minutes and $36$ seconds. The table gives the largest of them that wins.
 
 | Closeness | Sheet 1 | Sheet 2 | Sheet 3 |
 |---:|---:|---:|---:|
@@ -29,11 +29,11 @@ This is what comes out. Read it after your guess. The table gives the largest of
 | 5 cm | 30 minutes | 60 minutes | none |
 | 1 cm | 6 minutes | 12 minutes | none |
 
-Sheet 3 is the sheet of the quarrel, and it has no limit. Yet with a closeness of $20$ it wins like the others, because its waves are only $10$ centimetres high. One kind closeness tells us nothing. With $5$ it loses in every window, and no strip is so narrow that a whole wave does not fit in. Sheet 1 looks just as wild. But its waves are the tired ones, and they go to $240$ between their two banks. Sheet 2 is the morning of Monday, and nobody was surprised.
+Sheet 3 is the sheet of the quarrel, and it has no limit. Yet with a closeness of $20$ it wins like the others, because its waves are only $10$ centimetres high. A closeness so generous tells us nothing. With $5$ it loses in every window, because even the narrowest window has room for a whole wave. Sheet 1 looks just as wild. But its waves are the tired ones, and they go to $240$ between their two banks. Sheet 2 is the calm morning of Monday.
 
 ### 2. Six drops or six spoons
 
-Everything for this one is in the kitchen. Cut a circle of baking paper, about as large as a dinner plate, fold it in half and then in half again, and open it into a cone, with three layers of paper on one side and one on the other. Stand it in a glass. Pour in water with a teaspoon, one level spoon after another. After each spoon dip a dry wooden skewer down to the tip, and measure how far it is wet.
+Cut a circle of baking paper, about as large as a dinner plate, fold it in half and then in half again, and open it into a cone, with three layers of paper on one side and one on the other. Stand it in a glass. Pour in water with a teaspoon, one level spoon after another. After each spoon dip a dry wooden skewer down to the tip, and measure how far it is wet.
 
 Before you begin, guess: will each spoon lift the water by the same amount?
 
@@ -44,17 +44,17 @@ Before you begin, guess: will each spoon lift the water by the same amount?
 | Level, in cm | 2.4 | 3.1 | 3.5 | 4.9 |
 | The last spoon lifted it by | 2.4 | 0.6 | 0.4 | 0.2 |
 
-A cone is narrow at the tip, so the first spoon has to climb high to find room. Your numbers will be a little different, because spoons are different and paper bends.
+A cone is narrow at the tip, so the first spoon has to climb high to find room. After $n$ spoons the level is about $2.43\cdot\sqrt[3]n$ centimetres. For one and two spoons that is $2.43$ and $3.06$, so the second spoon lifts the water by $0.63$, although the rounded levels in the table seem to say $0.7$. Your numbers will differ a little.
 
-Now it is a bet. The level may be wrong by $1$ centimetre. How much water may you spill into the cone by mistake? With eight spoons in it, six more spoons are still allowed. In the empty cone the answer is six drops. A twentieth of a millilitre is a usual size for a drop, and a single one would already fill the tip to a height of half a centimetre, if it ran down properly. For a closeness of a millimetre even a hundredth of a drop is too much. Is the level then not continuous at the empty cone? It is. For each closeness there is an amount that is small enough, and it is only much smaller than one likes. This is the pond with the closed gate once more, and this time your shoes stay dry.
+Now it is a bet. The level may be wrong by $1$ centimetre. How much water may you add by mistake? With eight spoons in it, six more spoons are still allowed. In the empty cone the answer is six drops. (Twenty drops make about a millilitre.) For a closeness of a millimetre even a hundredth of a drop is too much. Is the level then not continuous at the empty cone? It is. For each closeness there is an amount that is small enough, but it is much smaller than one likes. This is the pond with the closed gate once more.
 
 ### 3. A ruler above the rain
 
-Take squared paper and draw a line of $10$ centimetres. Its left end is $0$ and its right end is $1$. Above each fraction put a dot, at the height of $10$ centimetres divided by its denominator: the halves at $5$ centimetres, the thirds at $3.3$, the fourths at $2.5$, the fifths at $2$, the sixths at $1.7$ and the sevenths at $1.4$. Then draw a small square with sides of $5$ centimetres. Its diagonal is about $7.07$ centimetres long. Lay that off on the line from the left end, and mark the place. It is $\frac{\sqrt2}2$, which is no fraction.
+Take squared paper and draw a line of $10$ centimetres. Its left end is $0$ and its right end is $1$. Above each fraction put a dot, at the height of $10$ centimetres divided by its denominator: the half at $5$ centimetres, the thirds at $3.3$, the fourths at $2.5$, the fifths at $2$, the sixths at $1.7$ and the sevenths at $1.4$. The ends $0$ and $1$ have the denominator $1$, so their dots are at $10$ centimetres. Then draw a small square with sides of $5$ centimetres. Its diagonal is about $7.07$ centimetres long. Lay that off on the line from the left end, and mark the place. It is $\frac{\sqrt2}2$, and this is no fraction, because $\sqrt2$ is none (Chapter 1, "The Landing without a Mark").
 
-Lay the ruler flat across the sheet above all the dots and move it slowly down. At each stop count the dots that lie on its edge or above it, and measure how far your mark is from the nearest of them, along the line.
+Lay the ruler flat across the sheet, with its upper edge above all the dots, and move it slowly down. At each stop count the dots on the upper edge or above it, and measure how far your mark is from the nearest of them, along the line.
 
-![Figure 2. The rain down to the sevenths. The ruler has stopped at the fifths, and eleven drops are on its edge or above it.](figs/03-en.svg)
+![Figure 2. The rain down to the sevenths. The upper edge of the ruler has stopped at 2 centimetres. Eleven drops are on it or above it. The ruler is drawn as if it were glass.](figs/03-en.svg)
 
 | The ruler stops at | Drops on it or above | The nearest one | Its distance from the mark |
 |---:|---:|---:|---:|
@@ -62,9 +62,9 @@ Lay the ruler flat across the sheet above all the dots and move it slowly down. 
 | 2 cm | 11 | 2/3 | 4 mm |
 | 1.4 cm | 19 | 5/7 | 0.7 mm |
 
-The ruler is the closeness. The space up to the nearest drop is the window. However low the ruler stops, the drops above it can be counted, so there is always some space. It never becomes zero, for the mark itself has no drop. Now do the same with the mark at $\frac12$. Does the drop that hangs above the mark itself count?
+The height of the ruler is the closeness, and the space up to the nearest drop is the window. However low the ruler stops, the drops above it can be counted, so there is always some space. The mark itself has no drop. Now put the mark at $\frac12$, under the drop at $5$ centimetres. Does this drop count?
 
-It does not count if you ask for the limit. It does count if you ask whether the function is continuous there, and then the ruler at $2$ centimetres has already found the fault.
+If you ask for the limit, it does not. Leave it out, and the ruler shows the limit $0$ as before. If you ask whether the function is continuous at $\frac12$, the drop is the value, and the closeness is measured from there. For a closeness of $1$ centimetre all neighbours would have to hang between $4$ and $6$ centimetres. But near $\frac12$ every other drop is at $3.3$ centimetres or lower. So the function is broken there.
 
 ## Puzzles
 
@@ -85,7 +85,7 @@ The first ones can be done standing up. For the last three you should sit.
 
 1. For $t\ne0$ the fraction is $t+5$, so the limit is $5$. It is wrong by exactly $|t|$, so the window $0.1$ wins.
 2. The value there is $3$, and the mistake is $2|t|$. The card says $\delta=\varepsilon/2$.
-3. The lower part is $(\sqrt x-3)(\sqrt x+3)$. So for $x\ne9$ the fraction is $\frac1{\sqrt x+3}$, and it goes to $\frac16$.
+3. The bottom is $(\sqrt x-3)(\sqrt x+3)$. So for $x\ne9$ the fraction is $\frac1{\sqrt x+3}$, and it goes to $\frac16$.
 4. From the left comes $4+c$, from the right $6$. They agree for $c=2$. For $c=0$ there is a jump of size $2$.
 5. At most $14$. Fifteen of them would need more than $105$ centimetres, and $14$ jumps of $7.1$ centimetres fit, since they need $99.4$.
 6. Yes. Let $f$ be $1$ for $x\ge0$ and $-1$ for $x<0$. Then $f\cdot f$ is $1$ everywhere.
@@ -100,20 +100,20 @@ The first ones can be done standing up. For the last three you should sit.
 |---|---|---|
 | What belongs into a hole? | The limit: the number to which all neighbours come | The place itself is not asked |
 | How is it proved? | For each closeness $\varepsilon$ a window $\delta$, in this order | A table of good windows is no proof |
-| How does one find out that there is none? | Two walkers with two reports | Many walkers on one road count as one |
-| What about a sum, a product, a quotient? | Take the limits of the parts | Not backwards, and not if the lower limit is $0$ |
+| How does one find out that there is none? | Two walkers whose reports go to different numbers | Many walkers with one number prove nothing |
+| What about a sum, a product, a quotient? | Take the limits of the parts | Not backwards, and not if the bottom goes to $0$ |
 | And if a part has no limit? | Squeeze it between two banks that meet | The banks must really meet |
 | When is nothing wrong at a place? | The value is there and is equal to the limit | The window can be different at each place |
-| What can be wrong? | Removable, jump, essential | A function that only increases can only jump |
+| What can be wrong? | Removable, jump, essential | If a function only increases, each break is a jump |
 | Is a drawing enough? | No, a function is a rule | Some rules cannot be drawn at all |
 
 ::: {.verse}
 **What the Wire Taught**
 
-| Never ask the place itself,
-|     Ask its neighbours, left and right.
-| Let the doubter speak the first,
-|     Then hold up your strip of light.
+| If you want to know the limit,
+|     Ask the neighbours, left and right.
+| Let the doubter name his closeness,
+|     Then you choose your window right.
 |
 | If you fear there is no answer,
 |     Send two walkers out to see.
@@ -130,8 +130,8 @@ The first ones can be done standing up. For the last three you should sit.
 
 The path from the village at $800$ metres up to the pass at $1300$ was still lying in the tray of the perfect pen. It has no jump. "So it goes past $1000$," said Oliver. "Where else should it go?" He looked at the pen while he said this, and then he did not say it again.
 
-Alice tried to find a rule that slips through. She took one of the calmest that she knew, height $x^2$, from $x=1$ to $x=2$. It begins at $1$ and ends at $4$, so it ought to pass $2$ on the way. Then she remembered the brass machine, which knows only fractions, and she let the function have values at fractions alone. At each of them $x^2$ is continuous, by the product rule. At $\frac75$ its height is $1.96$, a little below $2$. At $\frac{17}{12}$ it is about $2.007$, a little above. And at no fraction at all is it $2$, because $\sqrt2$ is not a fraction.
+Alice tried to find a rule that slips through. She took the height $x^2$, from $x=1$ to $x=2$. It begins at $1$ and ends at $4$, so it ought to pass $2$ on the way. Then she remembered the brass machine and let the function have values at fractions alone. At each of them $x^2$ is continuous, by the product rule. At $\frac75$ its height is $1.96$, a little below $2$. At $\frac{17}{12}$ it is about $2.007$, a little above. And at no fraction at all is it $2$, because $\sqrt2$ is not a fraction.
 
-![Figure 3. The height x² on a line that has only fractions. It comes from below 2 to above 2, and it is never 2.](figs/04-en.svg)
+![Figure 3. The height x² on a line that has only fractions. It comes from below 2 to above 2, and it is never 2. Only a few fractions are drawn, but every window holds some.](figs/04-en.svg)
 
-There it was, a path without a jump that starts below a line, ends above it and never stands on it. In the country of the fractions one can walk from the village to the pass and never have been at $1000$ metres. What do real numbers have that fractions have not? And is it enough to make sure that nobody slips through?
+There it was, a path without a jump that starts below a line and ends above it, and never stands on it. In the country of the fractions one can walk from the village to the pass and never have been at $1000$ metres. What do real numbers have that fractions have not? And is it enough to make sure that nobody slips through?
