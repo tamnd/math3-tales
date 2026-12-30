@@ -1,251 +1,203 @@
 ---
-title: The Clock That Knew Only the Next Step
+title: The Clock That Was Right About Everything but the Time
+form: 2
 ---
 
-::: sofar
-**The story so far.** The rope is across, and today Rowan is laying planks on it. But the town clock has stood still since three o'clock on Thursday. Arthur tosses his coin only when it strikes, and so he sits under an awning in Book Square with his suitcase and waits for four o'clock. The parcel for him comes tomorrow. Rosamund has sent a slip of paper down from the tower: something has broken, and she has it in her hand.
+Professor Abel owned a clock that was right about everything but the time. It knew the day of the week, the age of the moon, and the hour of high tide in a harbour that nobody in the house had ever seen. It had only one hand, and this moved only when somebody wound it up. Nobody had done so for years, and it pointed to three o'clock. When the professor wished to know the time, he looked at the clock with respect and then asked his watch.
+
+The handle for it was on the back, and next to it a brass plate. The maker had put on the plate how the hand moves: *The tip goes at right angles to the hand. In one hour it would go as far as the hand is long, if it went straight on.* A small arrow showed the direction, and it was the wrong way round. After this it was easier to understand why nobody asked the clock for the time.
+
+One evening the professor had to leave for a lecture in one hour and twelve minutes. He turned the handle, the hand began to move, and he asked Oliver to put a chalk cross where its tip would be when it was time to go. Oliver measured and calculated and made his cross. It was on the wallpaper, some way outside the clock.
+
+## One step and many steps
+
+The plate gives the speed at each place, and Oliver knew what to do with a speed. He put the middle of the dial at $(0,0)$ and the tip of the hand at $(1,0)$, so that the hand is $1$ long. If the tip is at $(x,y)$, then the arrow at right angles to it is $(-y,x)$. So the plate says, with a small dash for speed,
+
+$$\mathbf x'=A\mathbf x\qquad\text{with}\qquad A=\begin{pmatrix}0&-1\\1&0\end{pmatrix}.$$
+
+At the start this speed is $(0,1)$, straight up. Oliver went on with it for $1.2$ hours and came to $(1,1.2)$. To reach his cross, the hand would have to be more than half as long again.
+
+![Figure 1. The old clock and its plate. The tip moves at right angles to the hand. Oliver's cross is on the wallpaper.](figs/01-en.svg)
+
+The speed that he used was right for the first moment and wrong for all the others, because the hand turns, and the arrow must turn with it. Alice wiped off the cross and took a shorter step. Then she looked at the plate again, and took the next. In a step of length $h$ the point $\mathbf x$ goes to $\mathbf x+hA\mathbf x$. With the identity matrix $I$, which changes nothing, this is $(I+hA)\mathbf x$. So $n$ equal steps are this matrix taken $n$ times.
+
+| Steps | Length of one step | Tip of the hand | How long the hand must be |
+|---:|---:|---:|---:|
+| 1 | 72 minutes | (1.000, 1.200) | 1.562 |
+| 2 | 36 minutes | (0.640, 1.200) | 1.360 |
+| 4 | 18 minutes | (0.468, 1.092) | 1.188 |
+| 12 | 6 minutes | (0.389, 0.988) | 1.062 |
+| 72 | 1 minute | (0.366, 0.941) | 1.010 |
+
+![Figure 2. The same time in 1, 2, 4 and 12 steps. The blue cross is the true place. The path with short steps stays near the circle.](figs/02-en.svg)
+
+The rows come nearer and nearer to one place, and behind the rows the matrices come nearer to one matrix. This happens with every square matrix $A$ and every time $t$. The matrix at the end is called the **matrix exponential** and is written $e^{tA}$:
+
+$$\Bigl(I+\frac tnA\Bigr)^n\longrightarrow e^{tA}\qquad\text{when }n\text{ grows}.$$
+
+It has this name because ordinary numbers do the same. For a number $x$ the product $\bigl(1+\frac xn\bigr)^n$ comes nearer and nearer to $e^x$. With $x=-0.3$ and $n=1000$ this was the $0.9997^{1000}$ of the last tale. And it is the machine that one wishes for when many guests bring many starts, because it does not ask for the start. If a state follows the rule $\mathbf x'=A\mathbf x$, then after the time $t$ it is $e^{tA}\mathbf x(0)$, whatever $\mathbf x(0)$ was.
+
+## A walk that has no last step
+
+But nobody can take infinitely many steps before a lecture. So Alice multiplied the brackets out to see what is in them. Two steps give
+
+$$\Bigl(I+\frac t2A\Bigr)^2=I+tA+\frac{t^2}4A^2.$$
+
+With $n$ steps the beginning $I+tA$ is always the same. To get $A^2$, one must choose two of the $n$ brackets. That can be done in $\frac{n(n-1)}2$ ways, and each way brings $\frac{t^2}{n^2}A^2$. When $n$ is large, this makes very nearly $\frac12t^2A^2$ in all. For $A^3$ one takes three brackets, one after the other, in $n(n-1)(n-2)$ ways. But three brackets can be taken in $1\cdot2\cdot3=6$ orders, and it is the same three each time. So the number in front comes to $\frac16$, and for $A^4$ to $\frac1{24}$, with $1\cdot2\cdot3\cdot4$ under the line. The more steps, the nearer one comes to
+
+$$e^{tA}=I+tA+\frac{t^2}2A^2+\frac{t^3}6A^3+\frac{t^4}{24}A^4+\cdots$$
+
+Does this sum obey the plate? Think of a square with the side $t$. If $t$ grows by a little, the square gets a thin strip on two sides, each $t$ long. So $t^2$ grows with the speed $2t$, and $\frac{t^2}2$ with the speed $t$. A cube gets a thin layer on three faces, so $t^3$ grows with $3t^2$, and $\frac{t^3}6$ with $\frac{t^2}2$. In this way each piece changes with the speed $A$ times the piece before it, and the whole sum with the speed $A$ times the whole sum. That is what the rule $\mathbf x'=A\mathbf x$ demands. At time $0$ only the piece $I$ is there, and the hand is at its start.
+
+For the clock the pieces are arrows. The matrix $A$ turns an arrow to the left by a right angle. The first arrow is the hand itself. The second goes up and is $1.2$ long. The third goes left with $0.72$, the fourth down with $0.288$, the fifth right with $0.086$. The sixth is $0.02$ long, and no chalk is so thin.
+
+![Figure 3. The pieces of the sum, laid end to end. Each turns by a right angle. The sixth can hardly be seen. They end very near the circle.](figs/03-en.svg)
+
+::: {.verse}
+**The Endless Walk**
+
+| It took a step, it turned a square,
+|     It stepped and turned again.
+| Step nine was finer than a hair,
+|     And no one saw step ten.
+|
+| "My steps are endless," it would boast,
+|     And endless they may be.
+| Laid end to end they reach at most
+|     A little more than three.
 :::
 
-What Rosamund had in her hand was half a wheel. The other half had fallen between the floorboards.
+The steps together are $3.32$ times as long as the hand. And it is like this for each matrix and each time. The powers of $tA$ may grow too, but from piece to piece only by some fixed factor at most. Under the line the tenth step brings a factor $10$ and the hundredth a factor $100$, and in the end this wins. So the sum always arrives somewhere. Here it arrives at $(0.362,\,0.932)$, and there Alice made her cross, on the glass.
 
-"Three thousand six hundred teeth," she said. "One for each second. Clara can cut me a new one. She says three weeks."
+The cosine and the sine of $t$ are the two coordinates of a point that starts at $(1,0)$ and walks the way $t$ along a circle of radius $1$. That is what the tip does here. So the pieces that go right and left add up to the cosine of $t$, and those that go up and down to the sine. So for this $A$
 
-It was Friday, two o'clock in the afternoon, and Alice and Oliver had counted the steps again. This time they both had 211. The professor had stopped at the landing, to let the view come to him. The rain was over. From the window of the clock room one could see the channel, and on the rope a very small Rowan, who lay on their stomach and tightened something.
+$$e^{tA}=\begin{pmatrix}\cos t&-\sin t\\\sin t&\cos t\end{pmatrix}.$$
 
-"I've got one other wheel that fits on the axle," said Rosamund. She put it on the table. It had twelve teeth, and they were as large as the teeth of a horse. "Edmund & Sons sent it with the clock. For emergencies, it says. I tried it in the night. I don't recommend it."
+This is a rotation, and it leaves the hand as long as it was. The tip needs $6.28$ hours to go once round.
 
-## The plate
+## The clock that jumped too early
 
-The face of the clock was made of milk glass, and from inside one saw it from behind. So the big hand went round to the left, which Oliver found hard to bear.
+Oliver had meanwhile found the key $e^x$ on his calculator. A matrix has four numbers, so he proposed to press the key four times and to go and have supper. The professor asked him to try it for the time $0$ first.
 
-It was no ordinary hand. It could be pulled out like a telescope. The tip sat on two rods, and one of them pushed it to the right and to the left, and the other one up and down. Between the rods and the wheels there was a plate of brass on the wall, with four numbers.
+At time $0$ all four numbers of $tA$ are $0$, and $e^0=1$. So Oliver's matrix was
 
-$$J=\begin{pmatrix}0&-1\\1&0\end{pmatrix}$$
+$$\begin{pmatrix}1&1\\1&1\end{pmatrix}.$$
 
-"That's all it knows," said Rosamund. "It looks where the tip is, so far to the right, so far up. This goes through the plate, and out comes the direction in which the tip has to go now. To the right goes minus the height. Up goes what was to the right. Then a tooth comes, and the rods give it a push."
+It sends $(1,0)$ to $(1,1)$. The hand jumps up and becomes longer before anybody has started the clock. The true matrix at time $0$ is $I$. The powers of $A$ are products of matrices, and in such a product no number minds only its own business.
 
-Alice tried it with her finger. If the tip was on the right, it had to go up. If it was at the top, it had to go to the left. "Always a quarter turn from the hand itself," she said. "So it goes round. But the plate doesn't say round! It doesn't know anything about a circle."
+![Figure 4. The time is 0. With the true matrix the hand stays at three. With Oliver's keys it jumps.](figs/04-en.svg)
 
-"It only knows the next step," said Oliver. "And how long is a push?"
+There is one case in which the key is allowed. If $D$ has numbers only on its main diagonal, then its powers are taken number by number. So $e^{tD}$ has $e^{\lambda t}$ in each place of the main diagonal where $D$ has $\lambda$, and the zeros outside stay zeros.
 
-"With my old wheel, a second long. With this one, five minutes long." Rosamund hung out the pendulum and gave him the crank. "A bit more than half of the hand. Turn. One turn, one tooth."
+## Tea for every guest
 
-He turned. The tip gave a jump. It was a beautiful, straight jump, exactly in the direction that the plate had said. He turned again. At the fourth turn there was a noise like a fork on a plate, but the plate was three metres across, and downstairs in Clock Square a dog began to bark.
+This case helps with many others. Take the two vessels of Clara, the lamp maker, with the copper rod between them. For their matrix
 
-"It's scraping the ring with the numbers," said Alice. "Oliver, the hand is getting *longer*."
+$$A=\begin{pmatrix}-0.15&0.15\\0.15&-0.15\end{pmatrix}$$
 
-![Figure 1. The clock from inside, with the wheel of twelve teeth. Each push is straight and starts exactly as the plate says. At the fourth one the tip has gone through the ring.](figs/1-kicks.svg)
+the arrow $(1,1)$ is an eigenvector with the eigenvalue $0$, and $(1,-1)$ is one with $-0.3$. Put the two arrows as columns into a matrix $P$ and the eigenvalues into a diagonal matrix $D$. (These are the $P$ and the $D$ of Chapter 8, and have nothing to do with coins and bridges.) Then $A=PDP^{-1}$, and one reads it from the right: $P^{-1}$ divides a state into its two parts, $D$ treats each part by itself, and $P$ puts them together. In $A^2=PDP^{-1}PDP^{-1}$ the middle goes away and leaves $PD^2P^{-1}$, and so it is in each piece of the sum. So in $e^{tA}$ only $D$ changes to $e^{tD}$. For five minutes $e^{-0.3\cdot5}\approx0.223$, and the tea goes this way:
 
-After twelve turns it had gone round nearly once. The hand was a metre long at the beginning, and now it was four metres and twenty-eight, and stuck out of the window.
+$$\begin{pmatrix}80\\20\end{pmatrix}\;\xrightarrow{P^{-1}}\;\begin{pmatrix}50\\30\end{pmatrix}\;\xrightarrow{e^{5D}}\;\begin{pmatrix}50\\6.7\end{pmatrix}\;\xrightarrow{P}\;\begin{pmatrix}56.7\\43.3\end{pmatrix}.$$
 
-"Mine grew too," said Rosamund. "By a good hand's breadth each day. I push it back every morning when I wind the clock." She looked at them. "Don't all clocks do that?"
+The three steps can be multiplied into one matrix:
 
-## Eyes shut
+$$e^{tA}=P\,e^{tD}\,P^{-1}\qquad\text{and for the tea}\qquad e^{5A}\approx\begin{pmatrix}0.612&0.388\\0.388&0.612\end{pmatrix}.$$
 
-"Then we push it back after every tooth," said Oliver.
+This is minute five, for everybody. Read a row: after five minutes the first vessel has $0.612$ of its own temperature and $0.388$ of the other. The next guest brought $90$ and $10$, and Alice had only to multiply once: $58.9$ and $41.1$.
 
-They tried it. Alice pushed and Oliver turned. The hand stayed a metre long, but after twelve teeth, after a whole hour, the clock showed five minutes to.
+![Figure 5. Minute five as a matrix. Each vessel at minute five is a mixture of the two vessels at the start.](figs/05-en.svg)
 
-"It isn't only too long," said Alice. "It's also too *late*."
+Some matrices have too few eigenvectors for a $P$. Take a tea trolley that rolls on a smooth floor, with nobody pushing. Its place $x$ and its speed $v$ obey $x'=v$ and $v'=0$. Then
 
-Oliver sat down on the weight cupboard. He looked out of the other window, the one towards Book Square, and he stayed there for some time.
+$$A=\begin{pmatrix}0&1\\0&0\end{pmatrix},\qquad A^2=\begin{pmatrix}0&0\\0&0\end{pmatrix},\qquad e^{tA}=I+tA=\begin{pmatrix}1&t\\0&1\end{pmatrix}.$$
 
-"He's still there," he said.
+The sum stops after two pieces, and it says something that every waiter knows: the new place is the old place and $t$ times the speed. It works for each square matrix, with or without eigenvectors.
 
-One could see the awning, and the hat below it. Clara stood in front of it with a pot.
+## The handle goes both ways
 
-"She brings him soup," said Rosamund. "Yesterday evening, this morning, and now. He says thank you, and then he asks whether it has struck."
+An hour and then twelve minutes are the same as twelve minutes and then an hour, and both are $1.2$ hours. For the matrices this means
 
-"If it doesn't strike," said Oliver slowly, "he doesn't toss. If he doesn't toss, he doesn't leave. Then we *know* where he is tomorrow at noon. Thomas just takes him the parcel. Nobody has to calculate anything." He looked at the half wheel on the table. "Three weeks, she said."
+$$e^{sA}\,e^{tA}=e^{(s+t)A}.$$
 
-Nobody answered. The pigeon from the big hand had moved to the window sill, and it seemed to be waiting for the answer too.
+Now let $s$ be $-t$. The two times cancel, and $e^{0A}=I$ is left. So $e^{tA}$ always has an inverse, a matrix that undoes its work (Chapter 3), and it is $e^{-tA}$: turn the handle back by the same time. With it one can ask the tea about the past. If Clara's vessels of $80$ and $20$ degrees had already stood there for a minute, they must have begun with $90.5$ and $9.5$.
 
-"He's been waiting for four o'clock for twenty-three hours," said Alice.
+But two different matrices need care. The clock had a picture of its harbour, painted on rubber, with two cranks to pull it. Crank $A$ pushes each point sideways, the higher the faster, $x'=y$. Crank $B$ pushes it up, the farther to the right the faster, $y'=x$. The lighthouse stood at $(1,1)$, and one turn of a crank is the time $1$.
 
-"I know."
+| What Oliver did | Where the lighthouse went |
+|---|---|
+| First $B$, then $A$ | (1, 1), (1, 2), (3, 2) |
+| First $A$, then $B$ | (1, 1), (2, 1), (2, 3) |
+| Both at the same time | (1, 1), straight to (2.72, 2.72) |
 
-"He sits there because he thinks it will come."
+![Figure 6. The harbour before, and after three ways to turn the same two cranks. The dot is the lighthouse.](figs/06-en.svg)
 
-"I *know*," said Oliver. He got up and wiped his nose with his sleeve. "It was only a thought. I'm going to be the hand now. Rosamund, will you please stand in the middle?"
+In the last row the speed at $(1,1)$ is $(1,1)$. So the lighthouse keeps its direction, and in the time $1$ it is multiplied by $e\approx2.72$.
 
-Rosamund went to the middle of the room. She was there most of the time in any case. Oliver stood three paces away from her. "I'm the tip. The rule is that Rosamund has to be exactly on my left. Then I go straight on."
+With numbers, $e^{a+b}=e^ae^b$. With matrices this is certain only if $AB=BA$. In $e^Ae^B$ the right factor acts first, so this is the first row of the table, and each $A$ stands to the left of each $B$. But $(A+B)^2$ is $A^2+AB+BA+B^2$, and there both orders appear. One may sort them only if the order makes no difference, and here it does.
 
-He shut his eyes, because a clock has no eyes, and marched off. After four paces he met the weight cupboard.
+## The road so far
 
-"You're five paces away from her now," said Alice, "and it was three before. But you did set off in the right direction."
+![Figure 7. From the plate to every time.](figs/07-en.svg)
 
-"It *was* right!"
+Alice cleaned the brass plate and found some lines under the dust.
 
-"At the start. After the first pace she wasn't on your left any more. She was behind you a bit. You should have turned in, and you didn't notice it."
+::: {.verse}
+**On the Back of the Clock**
 
-"Because it's my *going* that spoils the direction," said Oliver. He opened his eyes. "The plate only knows where I was. It doesn't know about the push."
-
-"Can one tell it?" asked the professor from the door. He had arrived at step 211, and he held on to it.
-
-It was quiet for a while. A slow wheel turned round once.
-
-"One can put the push into it," said Oliver. "Into the plate! The plate takes any arrow that has a right and an up. We put in the place, and out comes the push. And if we put in the *push* ..." He held out his arm like the push, straight up, and turned it by a quarter to the left. Now it pointed at Rosamund. "Out comes a pull inwards. That's what is missing!"
-
-You can stop here for a moment. The push goes straight, and the plate now also gives an arrow which pulls the tip back in. Must one add the whole of this arrow, or only a part of it? How much?
-
-## The wheels that were left over
-
-"All of it," said Alice.
-
-They tried this on the floor with chalk, two paces straight on and then the whole pull. Now Oliver came out too near to Rosamund.
-
-"But at the beginning, nothing is wrong yet," he said, and he walked it once more, slowly and with his eyes open. "Here I don't need any pull at all. Here I need a bit. And only at the end, here, do I need all of it. The push has to come first, before it can be wrong." He looked at the chalk. "Nothing at the start, all of it at the end. So over the whole way it's half!"
-
-"Half," said Rosamund in a strange voice.
-
-She went to the drawer of the table, and under the string, the candles and the good scissors she found an envelope. It was forty years old and had never been opened. *4 small wheels, left over. The clock goes without them. Edmund & Sons.* Alice shook them out. They were as small as buttons, and a number was stamped on each of them. ½. ⅓. ¼. ⅕.
-
-Behind the plate there were four empty axles. Each morning for forty years, Rosamund had dusted them.
-
-They put on the ½. Oliver turned. The hand made its jump, but now at the end of it something pulled gently inwards. Twelve teeth, one round. The hand had grown by twelve centimetres, and the clock was two and a half minutes fast.
-
-"Better," said Alice. "But not good."
-
-"Of course not," said Oliver. He was red to the tips of his ears, and he was talking faster than she could write. "Because the pull is a push too! It also moves the tip while it's going on. So it needs a correction as well. Put *it* through the plate again. And it isn't there at the beginning, and then it comes slowly, and then faster and faster ..."
-
-"A third," said Alice, and she held up the next wheel. "And that one needs one as well, a quarter. And that one, a fifth. Oliver, that never stops!"
-
-"No," he said. "But look how *small* they get."
-
-| Small wheels | The hand after an hour | The clock |
-|---|---|---|
-| none | $428$ cm | nearly five minutes slow |
-| ½ | $111.8$ cm | two and a half minutes fast |
-| ½, ⅓ | $96.6$ cm | nine seconds fast |
-| ½, ⅓, ¼ | $99.8$ cm | two seconds slow |
-| ½, ⅓, ¼, ⅕ | $100.03$ cm | right |
-
-![Figure 2. One push and its corrections. Each arrow is a quarter turn from the one before it, and it is much shorter. The stairs lead to the place on the circle where the tip has to be.](figs/2-stairs.svg)
-
-With all four wheels, nothing scraped any more. It took twelve steps in an hour, great, blind, straight steps, and each of them came out exactly on the circle.
-
-"I'll have nothing to push back in the morning," said Rosamund. She didn't seem to know yet whether she liked it.
-
-::: {.play #too-long}
-![](figs/play-still.svg)
-
-**The hand that grows.** Choose a wheel and the number of corrections, and let the clock run for an hour. The hand may be wrong by half a centimetre at most, and the time by a quarter of a minute. But the spring of the clock is old. Each push costs one turn and so does each correction, and there are only 60 turns in an hour. Are many small steps better, or a few steps with good corrections? On paper: draw a circle with a radius of 8 cm. From the right-hand end of the radius go 4 cm up, then 1 cm to the left. How far is it from the centre now, and how far was it without the 1 cm?
+| I only tell you how it goes,
+|     I do not tell you where.
+| But ask me every inch, and those
+|     Who ask like that get there.
+|
+| Turn back, and you will find the start.
+|     All hours add up with me.
+| Two cranks at once, two cranks apart
+|     Need not at all agree.
 :::
 
-> *A straight step goes wrong because the rule changes on the way. So send the step through the rule as well, and take half of the result. Send this through the rule and take a third. The corrections never end, but soon you can't see them any more.*
+The professor came to fetch his hat. The tip of the hand stood behind the chalk cross, and he was in time for his lecture.
 
-## Eight o'clock
-
-The sun was low when they hung the pendulum in again. The shadow of the tower lay on the third step of the fountain. "Ten to eight," said Rosamund, and she set the hand and let go.
-
-For five minutes nothing happened. Then it went tock, and the hand gave its jump and stood where it should stand.
-
-Oliver was at the window towards Book Square. He had both hands flat against the glass.
-
-The clock struck eight. It was much louder than one remembered. All over town, people came to their windows. The baker cried. Down on the quay, Rowan stood on the last plank and waved a hammer.
-
-Under the awning the man in the grey coat got up. He gave Clara her bowl back and lifted his hat. Then he threw the coin, and in the last light it was a small spark that went up and came down. He looked at it. He picked up the suitcase, and he went.
-
-"Now we don't know anything any more," said Oliver.
-
-"A third," said Alice softly. "Tomorrow at noon. A third, a third and a third."
-
-"I was the one who repaired it."
-
-"Yes," said Alice, and she stood beside him until the hat had gone round the corner.
-
-![Figure 3. Friday, eight in the evening. The clock strikes, and Book Square is empty.](figs/3-eight.svg)
+Oliver stayed with the handle. One can put any time into the matrix, and he put in a year. The hand of the clock was still going round. The tea stood at $50$ degrees and did not move any more. The trolley had left the country. How can one see on the matrix itself, before one turns the handle, which things will come back to rest?
 
 ## The mathematical secret
 
-The plate says $\mathbf x'=J\mathbf x$, a system like the one with the teapots. Take any matrix $A$ and a step of time $t$. The push is $tA\mathbf x$. The first correction sends the push through $tA$ again and halves it, the second one takes a third of this, and so on. The wheels ½, ⅓, ¼ turn into factorials, because one half of one third is one sixth. All the pieces together are one matrix:
+> **Matrix exponential:** for a square matrix $A$ and a number $t$, $e^{tA}=\sum_{k=0}^{\infty}\dfrac{t^k}{k!}A^k$. The sum has a limit for every $A$ and every $t$, and $\bigl(I+\frac tnA\bigr)^n$ has the same limit.
+>
+> **What it does:** the only solution of $\mathbf x'=A\mathbf x$ with the start $\mathbf x(0)=\mathbf x_0$ is $\mathbf x(t)=e^{tA}\mathbf x_0$.
+>
+> **Rules:** $e^{0A}=I$, $e^{sA}e^{tA}=e^{(s+t)A}$ and $(e^{tA})^{-1}=e^{-tA}$. If $AB=BA$, then $e^{A+B}=e^Ae^B$.
+>
+> **With eigenvectors:** if $A=PDP^{-1}$ and $D$ is diagonal, then $e^{tA}=Pe^{tD}P^{-1}$, and $e^{tD}$ has the numbers $e^{\lambda_it}$ on its main diagonal.
 
-$$e^{tA}=I+tA+\frac{(tA)^2}{2!}+\frac{(tA)^3}{3!}+\frac{(tA)^4}{4!}+\cdots$$
+The sign $\sum$ says that one adds the pieces for $k=0,1,2$ and so on. The number $k!$ is $1\cdot2\cdots k$, with $0!=1$, and $A^0$ is $I$. Why is there only one solution? Take any solution and turn its state at the time $t$ back by $t$, which gives $e^{-tA}\mathbf x(t)$. The two speeds cancel, so this never changes and is always the start $\mathbf x_0$.
 
-This is the **matrix exponential**. The series is the same as the one for the number $e^x$, and it settles down for each square matrix, because the factorials win in the end. The solution of $\mathbf x'=A\mathbf x$ from the start $\mathbf x(0)$ is
+## Alice's notebook
 
-$$\mathbf x(t)=e^{tA}\,\mathbf x(0)$$
-
-It is exact, without any small steps. For the plate of the clock, $J^2=-I$, two quarter turns are a half turn. So $J^3=-J$ and $J^4=I$, and the terms come in a round of four. The even ones add up to the cosine and the odd ones to the sine:
-
-$$e^{tJ}=\begin{pmatrix}\cos t&-\sin t\\\sin t&\cos t\end{pmatrix}$$
-
-This is the rotation by the angle $t$. The plate knows nothing about a circle, and still the circle is in it.
-
-If $A$ has enough eigenvectors, then one doesn't need a series. With $A=PDP^{-1}$, one gets $e^{tA}=Pe^{tD}P^{-1}$, and in $e^{tD}$ there are only the numbers $e^{\lambda t}$ on the diagonal. This was the way of Alice with the teapots. Oliver's way also works if there are not enough eigenvectors.
-
-| | Arthur's coin | Clara's teapots, Rosamund's clock |
+| Idea | Picture to remember | What it is for |
 |---|---|---|
-| The rule | the next stroke, $\mathbf x_{n+1}=P\mathbf x_n$ | the speed now, $\mathbf x'=A\mathbf x$ |
-| After a longer time | $P^n$ | $e^{tA}$ |
-| What an eigenvector does | $\lambda^n$ | $e^{\lambda t}$ |
+| $(I+\frac tnA)^n\to e^{tA}$ | Short steps that stay near the circle | Turn a speed into a state |
+| The series | Arrows that turn and become short | Calculate $e^{tA}$, also without eigenvectors |
+| $e^{tA}\mathbf x_0$ | One table for minute five | Take every start to the same time |
+| $Pe^{tD}P^{-1}$ | The key pressed on the diagonal only | Calculate it for each time at once |
+| $e^{-tA}$ | The handle turned back | Go to an earlier time |
+| $e^{A+B}$ | A harbour and two cranks | Remember that the order can matter |
 
-![Figure 4. How far the corrections reach. The tip starts on the right and takes one single step. With more small wheels it follows the circle for longer before it leaves it.](figs/4-reach.svg)
+## Think about it
 
-## Try it at home: round the chair
+1. Alice has the matrix $e^{5A}$ for the tea. How does she get minute ten without the letter $e$?
+2. What is $e^{tA}$ if all numbers in $A$ are $0$? What does such a clock do?
+3. For the hand of the clock, is there a time $t>0$ at which $e^{tA}=I$? Is there one for the tea?
 
-Put a chair in the middle of a room or a field and tie a string to it. Stand three paces away, so that the chair is exactly on your left. Now shut your eyes (somebody should look after you), and take three paces straight on. Open your eyes, turn until the chair is exactly on your left again, and go on. Measure with the string after each three paces how far away you are. Then do the same with one pace at a time. And then with three paces and a correction: how far must you step to the side, towards the chair, to be back on your circle?
-
-## Puzzles
-
-1. On another plate there are four zeros. The tip is 3 to the right and 4 up. What does this clock do, and which matrix is $e^{tA}$?
-2. With the wheel of twelve teeth and no small wheels, each push makes the hand 1.129 times as long. After how many pushes is it more than twice as long as at the start?
-3. For Clara's teapots and ten minutes, $e^{tA}$ has the entries ¾, ¼ in the first row and ¼, ¾ in the second. Check it with 80 and 20 degrees. What becomes of 90 and 10?
-4. A plate has the rows $0,\,1$ and $0,\,0$. Where does the tip go if it starts at 2 to the right and 3 up? Which small wheels does this clock need?
-
-::: answers
-**1.** It stands still. The push is zero and all corrections are zero, so $e^{tA}=I$. The $I$ at the beginning of the series says "stay where you are", and it is always there. **2.** After six, when it is about 2.07 times as long. **3.** ¾ of 80 and ¼ of 20 are 65, and the other pot has 35. From 90 and 10 come 70 and 30. **4.** To the right go 3 in each unit of time, and up goes nothing. The tip runs along a straight line, and its height never changes. The correction is the push sent through the plate, and that gives zero. So it needs no small wheels at all, and each straight step is exact.
+::: {.answers}
+**Answers.** 1. She multiplies $e^{5A}$ by itself, because times add. The result has $0.525$ and $0.475$ in it, and from $80$ and $20$ degrees it gives $51.5$ and $48.5$. 2. It is $I$ for every $t$. All speeds are $0$, and the hand stands still. 3. For the hand, yes: after $6.28$ hours it is back at its start. For the tea, no. The gap becomes smaller all the time and never returns.
 :::
 
-## Where the story is not quite true
+## History notes
 
-A real tower clock doesn't need a plate, because its wheel is round and turns the hand on an axle. A computer, on the other hand, works just like the clock of Rosamund when it calculates the path of a rocket or the weather: it knows the rule for the next moment, and it takes steps. It also uses corrections, though mostly cleverer ones. And one cannot make the steps as large as one likes. For a very large step, the terms of the series grow enormously before they get small, and then a computer loses the small digits. So it halves the step until it is small, and then it squares the matrix again and again. One more warning: for matrices, $e^{A+B}$ is not always $e^Ae^B$, but only if $AB=BA$.
-
-## On the landing
-
-They sat on the landing at step 120, because nobody wanted to go home yet. Rosamund had come down with them. It was the first time in eleven years, she said, and one could see quite well from here too.
-
-::: verse
-| The first push goes the way it's told,
-| but on the way the news grows old.
-| So take a half, and then a third,
-| until there's hardly one more word.
-:::
-
-"The forecast?" asked the professor, for it lay on the window sill.
-
-"Wind," said Rosamund. "From ten o'clock."
-
-All four looked down at the channel. There hung Rowan's bridge, new and narrow, from Mill Island to Goat Island. There was hardly a breath in the air. It was swinging a little.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Who was it? · The clockmaker's wife and the comet**
-
-Nicole-Reine Lepaute was married to a royal clockmaker in Paris, and for his book on clocks she calculated a table of the swings of a pendulum. In June 1757 the astronomer Jérôme Lalande wanted to know when the comet of Halley would come back. Jupiter and Saturn pull at it all the time, so one had to follow it step by step, for 150 years. "During six months we calculated from morning to night, sometimes even at meals," wrote Lalande, and that he could not have done it without her. In November 1758 Alexis Clairaut announced the result, and at Christmas the comet was seen. Clairaut thanked his helpers in a book. Her name was not on the list.
+**Six months in small steps.** Nicole-Reine Lepaute was married to a clockmaker in Paris, and his book of 1755 contains tables for the pendulum that she calculated. In June 1757 Jérôme Lalande asked her to help with the return of Halley's comet. For six months they calculated "from morning to night, sometimes even at meals": the distances of Jupiter and Saturn from the comet, separately for each degree of its way, for 150 years. In November 1758 the result was ready, the middle of April 1759. The comet was nearest to the sun on 13 April. Clairaut, who had planned the work, left her name out of his list of helpers. Like Alice, she went from place to place in short steps.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Nicole-Reine Etable de Labrière Lepaute", MacTutor.*
-:::
 
-::: card
-**Somebody was wrong · Fifty-nine terms, and all for nothing**
-
-In 1978 Cleve Moler and Charles Van Loan published a paper about nineteen ways to calculate $e^A$, and they called all of them dubious. The first one is the series, as Oliver found it. They gave it to a large computer, with a matrix of two rows that they had chosen with malice. The computer added up 59 terms, until nothing changed any more, and gave an answer. It was wrong altogether: two of the four numbers even had the wrong sign. On the way there had been numbers of more than a million, which cancelled each other, and the rounding errors were left over. Twenty-five years later the two printed the paper again, with an update. There was still no perfect way.
+**Fifty-nine pieces and a wrong sign.** In 1978 Cleve Moler and Charles Van Loan compared nineteen ways to calculate $e^A$, and they called all of them dubious. In one example they added the pieces of the sum on a computer that kept few digits. It took $59$ pieces, and two of the four numbers came out with the wrong sign, because on the way there were pieces of more than a million that had to cancel. If the matrix is large, one uses $e^{sA}e^{tA}=e^{(s+t)A}$ instead: take a very short time, where few pieces are enough, and double it again and again.
 
 *Source: C. Moler and C. Van Loan, "Nineteen Dubious Ways to Compute the Exponential of a Matrix, Twenty-Five Years Later", SIAM Review 45, 2003.*
-:::
-
-::: links
-**Next tale:** 9.6, *The Bridge That Would Not Stand Still*. It is Saturday, there is wind, and at noon the mail ship leaves.
-
-**Look back:** 9.4, *Two Teapots and the Hour That Stood Still*, and 8.6, where a quarter turn had no arrow that stays.
-
-**A postcard from the station S20** (The Endless Staircase): *"Dear Oliver, our stairs have no end, but nobody needs longer than a minute for them. We rent out the last step. Edmund & Sons, Upstairs Branch."*
-
-**A postcard from the station C1** (The Workshop of Small Errors): *"Dear Rosamund, please do not throw away anything that is left over. We have been looking for four very small wheels for forty years. Edmund & Sons, Leftovers Branch."*
-
-**In the Math3 Handbook:** A1, section 9.5, definition `def:matrix-exponential`, the four examples `ex:dyn-exp-examples`, and theorems `thm:exp-diagonal` and `thm:linear-ode`.
-:::

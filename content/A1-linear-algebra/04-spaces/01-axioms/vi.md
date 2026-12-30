@@ -1,238 +1,203 @@
 ---
 title: Những điều luật của một thế giới
+form: 2
 ---
 
-::: riddle
-| Hỏi một lần, sáng cả làng,
-| hỏi hai lần, bỗng lại càng tối thui.
-| Một tôi làm cả hội vui,
-| hai tôi thì bạn xin lui về nhà.
+Trong thư viện của giáo sư Abel có một chiếc đồng hồ, cứ đúng giờ lại cất tiếng chim. Chưa ai bảo cho đồng hồ biết mình là chim gì, nên mỗi giờ nó thử một giọng, và mười giờ sáng chủ nhật hôm ấy nó làm chim cú. Dưới đồng hồ kê một chiếc bàn dài. Giáo sư đã bày sẵn lên bàn năm món: một tấm bản đồ có vẽ mũi tên, một cuốn sổ ghi nhiệt độ, một trang đại số, một hộp màu vẽ và một bản nhạc. Trên cùng ông đặt chiếc kính lúp, để giấy khỏi cuộn lại.
 
-*Chương 4. Lễ hội đèn*
+"Trong mấy món này, món nào là vector?" ông hỏi.
+
+Oliver chẳng cần nghĩ lâu. Suốt mùa hè, cậu biết vector là một mũi tên, hoặc là hai, ba con số để tả mũi tên ấy. Bản đồ thì đầy mũi tên. Mấy món kia không món nào có đầu nhọn. Cậu kéo tấm bản đồ về phía mình, rồi lịch sự đẩy những thứ còn lại ra xa.
+
+Cô bé Alice chưa đẩy món nào. Mũi tên là một loại vector, điều đó cô biết. Cô muốn biết chữ "vector" nghĩa là gì khi trước mặt không có mũi tên nào. Một vật phải làm được những gì thì mới được gọi là vector?
+
+![Hình 1. Năm món trên bàn và chiếc kính lúp. Lúc đầu, Oliver chỉ chắc chắn về một món.](figs/01-vi.svg)
+
+## Hai việc ta vẫn làm với mũi tên
+
+Thử nhớ lại xem có mũi tên trong tay thì ta làm gì. Chỉ có hai việc. Việc thứ nhất là **cộng**: đặt gốc mũi tên sau vào ngọn mũi tên trước, rồi nối từ điểm đầu đến điểm cuối. Việc thứ hai là **nhân với một số**: nhân với hai thì mũi tên dài gấp đôi, nhân với một nửa thì ngắn đi một nửa, nhân với trừ một thì nó quay ngược lại.
+
+Bây giờ mở cuốn sổ ra. Tối nào giáo sư cũng ghi xem buổi sáng, buổi trưa và buổi tối hôm ấy ấm hơn hay lạnh hơn hôm trước mấy độ.
+
+| Mức thay đổi | Sáng | Trưa | Tối |
+|---|---:|---:|---:|
+| Từ thứ hai sang thứ ba | +2 | −1 | 0 |
+| Từ thứ ba sang thứ tư | +1 | +3 | −2 |
+| Từ thứ hai sang thứ tư | +3 | +2 | −2 |
+
+Hàng thứ ba là tổng của hai hàng trên. Chẳng thấy mũi tên đâu, vậy mà cộng vẫn có nghĩa: thay đổi lần này rồi đến lần kia. Nhân cũng có nghĩa. Viết hàng thứ nhất thành một bộ số, $(+2;-1;0)$. Nhân nó với ba thì được $(+6;-3;0)$. Nhân nó với trừ một thì được $(-2;+1;0)$, mức thay đổi đưa mọi thứ về như cũ.
+
+![Hình 2. Phép cộng và phép nhân với một số. Bên trái làm với mũi tên, bên phải làm với mức thay đổi nhiệt độ.](figs/02-vi.svg)
+
+Vậy điều giáo sư muốn hỏi là một vật phải cư xử thế nào thì mới là vector. Ông lấy một tờ giấy mới, viết lên đầu trang mấy chữ: *Hiến pháp của một thế giới*.
+
+## Mười điều luật
+
+Lấy một tập hợp $V$ gồm những vật bất kỳ. Giả sử ta có cách cộng hai vật trong $V$, và có cách nhân một vật với một số thực, tức là một số bất kỳ trên trục số. Nếu mười điều luật dưới đây đều đúng thì $V$ được gọi là một **không gian vector**, và mỗi vật trong đó được gọi là một **vector**. Chữ "vector" chỉ có nghĩa ấy thôi. Một vật là vector vì nó sống trong một thế giới như thế.
+
+Trong bảng, $\mathbf u$, $\mathbf v$, $\mathbf w$ là những vector bất kỳ của $V$, còn $a$, $b$ là những số bất kỳ. Chữ $\mathbf 0$ in đậm là một vector của $V$, gọi là vector-không, chứ không phải số $0$.
+
+| Điều | Nói bằng lời | Viết bằng ký hiệu |
+|---:|---|---|
+| 1 | Tổng của hai thành viên vẫn là thành viên | $\mathbf u+\mathbf v$ thuộc $V$ |
+| 2 | Ai đứng trước cũng được | $\mathbf u+\mathbf v=\mathbf v+\mathbf u$ |
+| 3 | Hai người nào cộng trước cũng được | $(\mathbf u+\mathbf v)+\mathbf w=\mathbf u+(\mathbf v+\mathbf w)$ |
+| 4 | Có một vector $\mathbf 0$, cộng vào ai cũng để người ấy y nguyên | $\mathbf v+\mathbf 0=\mathbf v$ |
+| 5 | Ai cũng có một vector đối | $\mathbf v+(-\mathbf v)=\mathbf 0$ |
+| 6 | Bội của một thành viên vẫn là thành viên | $a\mathbf v$ thuộc $V$ |
+| 7 | Nhân hai lần có thể gộp làm một | $a(b\mathbf v)=(ab)\mathbf v$ |
+| 8 | Nhân với 1 thì ai vẫn là người ấy | $1\mathbf v=\mathbf v$ |
+| 9 | Cộng rồi nhân, hay nhân từng người rồi cộng, đều như nhau | $a(\mathbf u+\mathbf v)=a\mathbf u+a\mathbf v$ |
+| 10 | Cộng hai số rồi nhân, hay nhân với từng số rồi cộng, đều như nhau | $(a+b)\mathbf v=a\mathbf v+b\mathbf v$ |
+
+Đọc lại lần nữa và để ý xem bảng này thiếu gì. Không thấy nói gì đến chiều dài, đến hướng, hay đến đầu nhọn.
+
+![Hình 3. Ba điều luật vẽ bằng mũi tên. Trong mỗi hình, đi hai cách khác nhau vẫn đến cùng một chỗ.](figs/03-vi.svg)
+
+Những mức thay đổi nhiệt độ giữ đúng cả mười điều. Lý do là mỗi mức thay đổi gồm ba con số thường, mà với số thường thì điều nào cũng đã đúng sẵn. Trong cuốn sổ, ta chỉ dùng mỗi điều ba lần: cho buổi sáng, cho buổi trưa và cho buổi tối. Vector $\mathbf 0$ của thế giới này là cái ngày chẳng có gì thay đổi, $(0;0;0)$.
+
+## Những thế giới không đạt
+
+Muốn hiểu một điều luật thì hãy nhìn vào chỗ nó bị phạm. Lấy một tầng kệ cao hơn sàn nhà đúng một bậc, và xét tất cả những mũi tên xuất phát từ góc sàn rồi kết thúc trên tầng ấy. Mũi tên $(2;1)$ đi sang phải hai bước, lên một bậc. Mũi tên $(1;1)$ đi sang phải một bước, lên một bậc. Cả hai đều kết thúc trên tầng thứ nhất. Tổng của chúng là $(3;2)$, tức là đã lên tầng thứ hai. Vậy điều 1 bị phạm. Điều 6 cũng thế, vì hai lần $(1;1)$ là $(2;2)$. Vector-không thì vẫn nằm ở góc sàn, có lên kệ đâu, nên điều 4 bị phạm. Kéo theo đó là điều 5, vì vector đối của $(1;1)$ chỉ xuống dưới sàn.
+
+Bây giờ lấy riêng những mũi tên có tọa độ nguyên, như $(1;0)$ hay $(4;-7)$. Cộng hai mũi tên như thế vẫn ra một mũi tên có tọa độ nguyên, và $\mathbf 0=(0;0)$ cũng có tọa độ nguyên. Nhưng một nửa của $(1;0)$ là $(\tfrac12;0)$, tọa độ không còn nguyên nữa. Chín điều đúng, riêng điều 6 bị phạm.
+
+![Hình 4. Bên trái: hai mũi tên kết thúc trên tầng thứ nhất, tổng của chúng lên tầng thứ hai. Bên phải: một nửa của một mũi tên nguyên rơi vào giữa các điểm.](figs/04-vi.svg)
+
+Điều 1 và điều 6 nói rằng cộng thế nào, nhân thế nào cũng không ra khỏi thế giới. Khi hai điều ấy đúng, ta nói thế giới **đóng** với phép cộng và phép nhân với số. Thế giới có thể đông hay vắng, miễn là làm tính với các thành viên thì kết quả vẫn ở trong.
+
+## Oliver tiết kiệm mực
+
+Oliver thấy mười điều là hơi nhiều. Cậu nghi có vài điều được thêm vào chỉ để cho tròn chục, nhất là điều 8. Một nhân với cái gì mà chẳng ra chính cái ấy, việc gì phải lập hẳn một điều luật? Cậu gạch điều 8 đi. Nhân tiện đang cầm bút, cậu nghĩ ra luôn một cách nhân đỡ tốn mực. Muốn nhân một cặp số, Oliver chỉ nhân số thứ nhất, còn chỗ số thứ hai thì viết $0$:
+
+$$5\cdot(3;2)=(15;0)$$
+
+Phép cộng vẫn để như cũ. Alice dò từ trên xuống để bắt lỗi. Nhân với $5$ rồi nhân với $2$, được $(30;0)$. Nhân thẳng với $10$, cũng được $(30;0)$. Điều 7 không có ý kiến gì. Điều 9 và điều 10 cũng không, vì chúng đúng với số thứ nhất, còn ở chỗ số thứ hai thì vế nào cũng là $0$.
+
+Thế rồi đến $1\cdot(3;2)=(3;0)$. Nhân với $1$ là xin để yên, vậy mà mất một nửa.
+
+![Hình 5. Cách nhân của Oliver qua được chín điều. Chỉ điều 8 nhận ra có một con số đã mất.](figs/05-vi.svg)
+
+Điều 8 sinh ra là vì vậy. Nhờ điều ấy, nhân xong vẫn còn nguyên vector ban đầu để mà nhận ra. Bỏ điều 8 đi, phép nhân có thể đánh rơi một phần của mọi vector mà chín điều kia không hề hay biết. Alice viết xuống cuối tờ giấy của Oliver:
+
+::: {.verse}
+**Điều luật ngủ gật**
+
+| Điều Tám hay ngủ gật,
+| Cả ngày chẳng nói chi.
+| "Nhân với một," ông bảo,
+| "Thì chẳng đổi thay gì."
+|
+| Oliver gạch bỏ,
+| Rồi nhân kiểu của mình.
+| Ba, hai đem nhân một,
+| Hai biến mất thình lình.
+|
+| Chín điều kia gật gù:
+| "Phép này không sai đâu."
+| Chỉ mình ông ngủ gật
+| Đứng dậy và lắc đầu.
 :::
 
-::: sofar
-**Chuyện đã qua.** Oliver và Alice về làng nghỉ hè. Sông cấm thuyền, và chưa ai vào được khu vườn bên kia sông. Hôm thứ Bảy, họ từ tòa lâu đài phía đông trở về với một cuốn sách của thư viện ở đó. Sách tên là *Những điều luật của một thế giới*, và một tuần nữa phải trả. Một tuần nữa cũng là lễ hội đèn. Cô Clara, người làm ra mọi ngọn đèn trong làng, đã hứa năm nay sẽ có một thứ mới, và từ thứ Năm chẳng ai thấy cô ở hàng bánh nữa.
+## Ngăn kéo đựng kính lúp
+
+Mắt giáo sư không còn tinh như xưa, nên ông có cả một ngăn kéo đựng kính lúp. Có chiếc phóng to $2$ lần, có chiếc phóng to $3$ lần, và cỡ nào khác cũng có. Những chiếc có độ phóng to nhỏ hơn $1$ thì làm mọi thứ nhỏ đi. Trong truyện này, nhìn qua hai chiếc kính chồng lên nhau thì độ phóng to của chúng nhân với nhau. Kính $2$ chồng lên kính $3$ thì mọi thứ to gấp $6$.
+
+Alice tự hỏi những chiếc kính có họp thành một thế giới không. "Cộng" hai chiếc kính là dùng chúng cùng một lúc. Cô khoanh một vòng tròn quanh dấu cộng để khỏi ai nhầm với dấu cộng thường: $2\oplus3=6$. "Nhân một chiếc kính với $3$" là dùng nó ba lần, được độ phóng to $2\cdot2\cdot2=2^3=8$. Các vector của thế giới này là tất cả các số dương.
+
+Thế một nửa lần kính $2$ là kính nào? Hai cái "một nửa" ấy chồng lên nhau phải cho lại kính $2$. Vậy đó là chiếc kính có độ phóng to nhân với chính nó thì bằng $2$, tức là $\sqrt2$, khoảng $1{,}41$. Còn trừ một lần kính $2$ phải xóa được tác dụng của kính $2$, nên đó là kính $\tfrac12$. Ở trường, hai số ấy được viết thành lũy thừa: $2^{1/2}=\sqrt2$ và $2^{-1}=\tfrac12$. Trong thế giới này, $a$ lần kính $x$ luôn là kính $x^a$.
+
+Còn vector-không là kính nào? Trong ngăn kéo chẳng có kính nào ghi số $0$. Nhưng điều 4 có đòi số $0$ đâu. Điều ấy chỉ đòi một vector cộng vào ai cũng để người ấy y nguyên, và đó là chiếc kính có độ phóng to $1$: một miếng kính cửa sổ. Vector đối của kính $2$ là kính $\tfrac12$, vì $2\cdot\tfrac12=1$.
+
+| | Mức thay đổi nhiệt độ | Kính lúp |
+|---|---|---|
+| Phép cộng | $(2;-1;0)+(1;3;-2)=(3;2;-2)$ | $2\oplus3=2\cdot3=6$ |
+| Vector $\mathbf 0$ | $(0;0;0)$ | $1$ |
+| Vector đối | của $(2;-1;0)$ là $(-2;1;0)$ | của $2$ là $\tfrac12$ |
+| Nhân với ba | $(2;-1;0)$ thành $(6;-3;0)$ | $2$ thành $2^3=8$ |
+| Điều 7 nói | $a(b\mathbf v)=(ab)\mathbf v$ | $(x^b)^a=x^{ab}$ |
+| Điều 10 nói | $(a+b)\mathbf v=a\mathbf v+b\mathbf v$ | $x^{a+b}=x^a\cdot x^b$ |
+
+Cả mười điều đều đúng. Trong thế giới kính lúp, chúng chính là các quy tắc lũy thừa ta học ở trường. Vậy "vector-không" là tên một chức vụ. Ở mỗi thế giới, ai cộng vào mà không làm người khác đổi thì người ấy giữ chức.
+
+![Hình 6. Thế giới của những chiếc kính. Bước một bước sang phải thì mọi thứ to gấp đôi, và vector-không của thế giới này đứng ở số 1.](figs/06-vi.svg)
+
+## Những điều được tặng thêm
+
+Có thế giới nào có đến hai vector-không chăng? Giả sử hai chiếc kính $\mathbf 0$ và $\mathbf 0'$ cùng nhận chức ấy. Hãy chồng chúng lên nhau. Vì $\mathbf 0'$ không làm ai đổi khác nên kết quả là $\mathbf 0$. Vì $\mathbf 0$ cũng không làm ai đổi khác nên kết quả là $\mathbf 0'$. Kết quả chỉ có một, nên hai chiếc kính ấy là một.
+
+![Hình 7. Hai vector cùng nhận mình là vector-không. Tổng của chúng phải bằng cả hai, nên chúng chỉ là một.](figs/07-vi.svg)
+
+Trong lập luận trên không có gì riêng của kính. Ta chỉ dùng điều 2 và điều 4, nên nó đúng ở mọi thế giới giữ đủ mười điều. Có những điều khác cũng suy ra được như thế.
+
+- **Số $0$ nhân với ai cũng ra vector $\mathbf 0$.** Theo điều 10, $0\mathbf v=(0+0)\mathbf v=0\mathbf v+0\mathbf v$. Bây giờ cộng vào cả hai vế vector đối của $0\mathbf v$. Điều 5 nói rằng có vector ấy, điều 3 và điều 4 giúp thu gọn phần còn lại, và ta được $\mathbf 0=0\mathbf v$. Điều 9 cũng cho $a\mathbf 0=\mathbf 0$ theo cách ấy, từ $a\mathbf 0=a(\mathbf 0+\mathbf 0)=a\mathbf 0+a\mathbf 0$.
+- **Trừ một nhân với một vector ra vector đối của nó.** Theo điều 8 và điều 10, $\mathbf v+(-1)\mathbf v=(1+(-1))\mathbf v=0\mathbf v=\mathbf 0$.
+- **Không ai có hai vector đối.** Giả sử $\mathbf w$ và $\mathbf w'$ cùng là vector đối của $\mathbf v$. Hãy tính $\mathbf w+\mathbf v+\mathbf w'$. Cộng hai vector bên trái trước thì được $\mathbf w'$. Cộng hai vector bên phải trước thì được $\mathbf w$. Vậy hai vector ấy là một.
+
+Bõ công đặt luật là ở chỗ này. Chứng minh một lần, chỉ dựa vào mười điều luật, thì kết quả đúng cho mũi tên, cho nhiệt độ, cho kính lúp, và cho cả những thế giới chưa ai nghĩ ra. Các phương pháp ở phần còn lại của cuốn sách đều thuộc loại ấy.
+
+Giờ thì dọn bàn được rồi. Mũi tên trên bản đồ là vector, mức thay đổi trong cuốn sổ cũng là vector. Trang đại số cũng đạt, vì $1+2x$ và $3-x$ cộng lại được $4+x$, nhân lên cũng được. Còn từng điều luật thì để truyện 4.2. Cả chiếc kính lúp cũng đạt, dù nó chỉ được gọi đến để chặn giấy. Riêng hộp màu vẽ thì không. Đỏ trộn với xanh ra tím, nhưng không có màu nào trộn thêm vào tím mà trả lại được chiếc đĩa sạch. Màu vẽ không có vector đối, điều 5 bị phạm.
+
+## Con đường đã đi
+
+![Hình 8. Từ năm món trên bàn đến những điều luật đúng cho tất cả.](figs/08-vi.svg)
+
+Giáo sư treo bản hiến pháp lên cửa thư viện. Bên dưới, Alice ghim thêm một tờ thông báo cho những vị khách ngại đọc danh sách dài:
+
+::: {.verse}
+**Thông báo ngoài cửa**
+
+| Không cần đầu nhọn, đuôi dài,
+| Cao hay là thấp chẳng ai hỏi gì.
+| Cộng, nhân cho đến mấy khi
+| Vẫn người trong nước, chẳng đi nước ngoài.
+| Cộng vào mà chẳng đổi ai,
+| Là ông Không đó, ngồi ngai giữa tòa.
+| Bước nào đi được ra xa
+| Cũng mang bước đối đưa ta về nhà.
+| Đem nhân với một, vẫn là
+| Chính ta khi trước, chẳng già chẳng non.
+| Năm điều còn lại cỏn con.
+| Mời vào ngồi đã, trà ngon đây rồi.
 :::
 
-Trang đầu của cuốn sách có mười câu, và chẳng câu nào nói về cái gì cả.
-
-Trên xe ngựa Oliver đã đọc chúng hai lượt. Với một cái tên như thế, ít ra cậu cũng mong có tấm bản đồ. "Sách bảo nếu có hai cái thì mình cộng được," cậu nói. "Hai cái *gì* mới được chứ? Sách không nói!"
-
-Thế là sáng Chủ nhật họ mang cuốn sách đến chỗ người biết sách nào nói về cái gì. Bà Linnet trông thư viện của làng đã hai mươi sáu năm. Thư viện là một căn phòng, có những giá sách cao đến trần, một cái thang có bánh xe, và một chiếc đồng hồ cũ cứ tròn giờ thì hót như chim sáo. Mọi thứ trong phòng đều có chỗ của nó, và chỗ nào cũng có một cái nhãn, chữ nhỏ, đứng thẳng. Nghĩa là mọi thứ, trừ năm thứ.
-
-Năm thứ ấy nằm trên chiếc bàn dài dưới cửa sổ. Có tấm bản đồ vịnh, mỗi ngọn gió là một mũi tên. Có hộp màu vẽ. Có một bản nhạc. Có cuốn vở trong đó ai đã ghi lại từng buổi sáng của một năm ấm hay lạnh bao nhiêu độ. Và có một tờ giấy viết đại số, bị bỏ quên trong một cuốn sách dạy nấu ăn.
-
-"Chín năm rồi," bà Linnet nói. Bà chỉ vào một ngăn trống, trên nhãn ghi *Vector*. "Người ta bảo bà rằng trong năm thứ này có vài thứ thuộc về ngăn kia. Họ không bảo là thứ nào. Bà thì không đoán. Một thứ mà để sai chỗ là mất, và nó mất một cách ngăn nắp, mất kiểu ấy mới tệ nhất."
-
-Oliver chỉ cần bốn giây. Từ đầu hè đến giờ cậu đã đẩy, kéo và chèo không biết bao nhiêu mũi tên. Cậu cầm tấm bản đồ lên. "Cái này," cậu nói. "Vector là mũi tên. Còn lại là đồ bỏ." Cậu thấy nét mặt bà Linnet. "Còn lại là thứ khác ạ," cậu nói.
-
-Alice chưa cầm lên thứ gì. Cô đang mở cuốn sách ở cái trang chẳng nói về gì cả.
-
-"Chỗ nào viết là *mũi tên* đâu?" cô hỏi.
-
-## Mười câu
-
-Sách không viết *mũi tên*. Sách cũng không viết *độ dài* hay *hướng*. Sách nói, chẳng hạn, rằng tổng của hai cái lại là một cái như thế, và cộng theo thứ tự nào cũng được. Có một cái mà cộng vào thì chẳng thay đổi gì. Mỗi cái đều có một cái đối, và hai cái ấy gộp lại thành cái chẳng-có-gì kia. Đem một cái nhân với một con số thì kết quả lại là một cái như thế.
-
-"Như luật của một trò chơi ấy," Oliver nói, "mà người ta quên không bảo quân cờ là cái gì."
-
-"Có khi họ không quên đâu," giáo sư Abel nói. Ông đang đứng tít trên đầu thang, vì từ dưới ông đã nhìn thấy một cuốn sách về cá hồi.
-
-Alice kéo cuốn vở lại gần. "Lấy một tuần nhé," cô nói. "Bảy buổi sáng, bảy con số. Em có cộng hai tuần với nhau được không?"
-
-"Cộng để làm gì?" Oliver hỏi.
-
-"Sách không hỏi để làm gì. Sách hỏi có cộng được không."
-
-Cộng được. Thứ Hai với thứ Hai, thứ Ba với thứ Ba, và lại ra bảy con số. Có một tuần chẳng thay đổi gì, gồm bảy số không. Tháng Giêng thì cuốn vở tự nó xuống dưới không độ, chẳng cần ai giúp, nên tuần nào cũng có tuần đối. Họ lần ngón tay qua cả mười câu, và cuốn vở tuân theo hết. Rồi họ lấy tờ giấy đại số. Trên đó viết $1+2x$ và $3-x$, tổng là $4+x$, lại là đại số.
-
-Hộp màu vẽ ngã ở câu thứ tư. Trong hộp chẳng có lọ nào mà pha vào lại không thay đổi gì. Rồi nó ngã tiếp ở câu thứ năm. Đã đổ màu xanh vào màu đỏ thì không màu nào trên đời lấy nó ra được nữa. "Nó ra màu nâu," Oliver nói, "như con bò. Chúng cháu thử rồi."
-
-"Thủ công," bà Linnet nói, và mang hộp màu sang một giá khác. Tấm bản đồ, cuốn vở và tờ đại số thì bà xếp vào ngăn *Vector*, cái nọ cạnh cái kia. Bà đứng nhìn chúng một lúc. Chín năm nay bà chưa có buổi sáng nào như thế này.
-
-![Hình 1. Thư viện sáng Chủ nhật. Ba thứ đã đứng trong ngăn vector, còn bản nhạc vẫn nằm trên bàn.](figs/1-library.svg)
-
-"Chúng có liên quan gì đến nhau đâu," Oliver nói.
-
-"Chúng cư xử giống nhau," Alice nói. "Chẳng ai hỏi chúng *là* cái gì."
-
-"Còn bản nhạc?" bà Linnet hỏi. Tất cả cùng nhìn bản nhạc. Cộng hai bài hát thì cộng thế nào? Không ai biết. "Vậy nó cứ nằm trên bàn," bà nói, "cho đến khi có người biết."
-
-Chiếc đồng hồ trên tường hót mười một tiếng. Đến tiếng cuối cùng thì cửa bật mở.
-
-## Cái lỗ ở giữa
-
-Đó là cô Clara. Cô vẫn đeo chiếc tạp dề của hôm thứ Năm, và cắp dưới tay một chiếc hộp dẹt. "Tôi cần một cuốn sách về sự không vâng lời," cô nói.
-
-Đến lễ hội, làng treo đèn lồng trên quảng trường. Từ hồi nào đến giờ vẫn thế. Năm nay sẽ là đèn điện, một trăm ngọn, mười hàng mười ngọn, mắc trên dây ngang qua quảng trường, vì từ khi cửa cống mở, bánh xe lớn của cối xay lại quay, và nó kéo được một chiếc máy phát điện. Mỗi ngọn đèn có một tay vặn, từ số không, tức là tối, lên đến mười. Có một trăm ngọn đèn thì vẽ được một bức tranh. Chuyện ấy hai anh em biết rõ hơn ai hết.
-
-"Mà tranh này phải biến thành tranh kia ngay trước mắt mọi người," cô Clara nói. "Nên cô chồng tranh thứ hai lên tranh thứ nhất, rồi cô lấy tranh thứ nhất đi. Cô chỉ đòi chúng có thế! Vậy mà chúng không chịu."
-
-Cô mở hộp. Đó là tấm bảng tập của cô, có chín ngọn đèn nhỏ xếp thành ba hàng. Cô vặn năm tay lên sáu, và có một dấu cộng. Cô vặn về không, rồi vặn năm tay khác lên bảy, và có một dấu nhân. Cái nào cũng đúng như phải thế.
-
-"Còn bây giờ thì nhìn này," cô Clara nói. Cô làm lại dấu cộng. Cô chồng dấu nhân lên, vặn mỗi tay trong năm tay của nó thêm bảy nấc. Cả chín ngọn đều sáng, còn ngọn ở giữa, ngọn thuộc về cả hai bức tranh, thì chói đến mức họ phải quay đi. Rồi cô lấy dấu nhân ra. Cô vặn đúng năm tay ấy xuống bảy nấc.
-
-Dấu cộng lại hiện ra. Ở giữa nó có một cái lỗ. Ngọn đèn ở đó chỉ sáng ở nấc ba.
-
-![Hình 2. Tấm bảng tập bốn lần: dấu cộng, dấu nhân, cả hai chồng lên nhau, và dấu cộng sau khi đã lấy dấu nhân đi. Con số là vị trí của tay vặn.](figs/2-hole.svg)
-
-"Lúc đầu nó ở nấc sáu," cô Clara nói. "Cô thêm bảy, rồi cô bớt bảy. Cô đã thay bóng bốn lần. Cô đã nói chuyện với nó rồi."
-
-Bà Linnet đẩy cuốn sách qua bàn cho cô, không nói một lời.
-
-Trên trang sách có mười điều luật, và ngọn đèn nhỏ đã phạm một điều. Thật ra nó phạm mấy điều liền. Điều nào hỏng trước tiên? Bạn biết đủ những gì họ biết lúc ấy: số sáu, số bảy, và một tay vặn dừng ở mười. Hãy nghĩ đi đã, rồi đọc tiếp.
-
-::: {.play #laws}
-![](figs/play-still.svg)
-
-**Chiếc bàn của bà Linnet.** Chọn một thế giới. Thử cộng và nhân trong đó, rồi nói xem nó có được lên giá không. Muốn bảo có luật bị hỏng thì bạn phải tận mắt thấy nó hỏng. Trên giấy thì chơi hai người. Một người nghĩ ra một thế giới, chẳng hạn các số nguyên từ 0 đến 20, và nói ở đó người ta cộng thế nào. Người kia hỏi các tổng và các bội, và đi tìm một cái rơi ra khỏi thế giới.
-:::
-
-Alice viết số sáu lên mu bàn tay, và số bảy ở dưới. "Thế là mười ba," cô nói. "Mười ba ở chỗ nào trên tay vặn ạ?"
-
-Cô Clara nhìn tay vặn. Sau số mười là gỗ.
-
-"Nên nó dừng ở mười," Alice nói, "và mất ba. Rồi cô bớt bảy. Mười bớt bảy còn ba." Cô nhìn ngọn đèn nhỏ, gần như thương nó. "Nó không bướng đâu. Nó *đầy* rồi."
-
-"Tổng của hai cái lại là một cái như thế," bà Linnet đọc. Bà đã lấy lại cuốn sách. "Sáu là một ngọn đèn. Bảy là một ngọn đèn. Mười ba không phải là ngọn đèn nào cả. Và tôi cũng chẳng thấy cái đối đâu, vì không gì tối hơn bóng tối." Bà nhìn chiếc hộp qua gọng kính, như nhìn một người muốn mượn sách mà không có thẻ. "Cái này không phải là một thế giới," bà nói. "Nó không được lên giá."
-
-Cô Clara ngồi xuống bậc thang thấp nhất. Cô mệt lắm rồi. "Thế là tôi không cộng được các bức tranh," cô nói, "mà thứ Bảy thì trên kia có một trăm ngọn đèn, và tôi chỉ nói được với chúng câu chào buổi tối."
-
-## Tính trước đã
-
-Một lúc lâu chỉ nghe tiếng đồng hồ. Alice đang lấy ngón cái chùi phép tính trên tay. Rồi cô dừng lại.
-
-"Nó vẫn còn đây," cô nói.
-
-"Cái gì còn?"
-
-"Số mười ba. Trên tay cháu. Ngọn đèn làm mất ba, nhưng tay cháu thì không." Cô đã đi tìm bút chì. "Cô Clara ơi, cô đang cộng *đèn*. Đừng cộng đèn. Cô cộng số ấy! Số thì có dừng ở mười đâu. Cô làm hết trên giấy, nó muốn lớn bao nhiêu thì lớn, xuống dưới không cũng được. Đèn chẳng cần biết chuyện ấy. Đến cuối cùng chúng mới vào, và sáng được bao nhiêu thì sáng."
-
-![Hình 3. Ngọn đèn ở giữa. Bên trái là tay vặn: nó dừng ở mười, và ba bị mất. Bên phải là tờ giấy: nó lên đến mười ba rồi trở về sáu.](figs/3-paper.svg)
-
-Họ thử ngay, Alice bên tờ giấy, cô Clara bên các tay vặn. Dấu cộng, rồi dấu nhân chồng lên. Trên giấy là mười ba, còn ngọn đèn cho thấy mười, vì nó chỉ có đến thế. Họ lấy dấu nhân đi. Trên giấy là sáu, và cô Clara vặn đèn về sáu.
-
-Không có cái lỗ nào.
-
-Cô Clara nhìn dấu cộng một lúc. "Sáu," cô nói, bằng cái giọng người ta gọi tên một người về nhà muộn.
-
-Giáo sư đã xuống thang. Cạnh cửa có một tấm bảng đen nhỏ, nơi bà Linnet ghi tên những ai còn nợ sách. Ông xin phép, rồi viết xuống dưới cùng: *Tính trước, sáng sau.*
-
-"Một danh sách trăm con số," bà Linnet nói, và bà viết một cái nhãn mới. "*Cái đó* thì được lên giá. Bên cạnh cuốn vở. Mấy ngọn đèn chỉ là cặp kính của nó thôi."
-
-Từ nãy đến giờ Oliver không nói gì. Cuốn sách đang ở chỗ cậu, và cậu đọc câu nói về phép nhân đến lần thứ ba.
-
-"*Với một con số*," cậu nói. "Số loại nào chứ? Một nửa à? Trừ hai à? Căn của cái gì đó à? Sách bảo là cần có số, mà không bảo số nào!"
-
-Họ lật sang trang, rồi xem cả bìa sau. Sách không nói.
-
-"Thế cháu nghĩ là số nào?" giáo sư hỏi.
-
-"Thì số bình thường ạ. Chắc là tất cả."
-
-"*Chắc là*," bà Linnet nói. Bà lấy một mảnh giấy, viết lên đó *Những số nào?*, và kẹp vào sách. "Trong thư viện này, câu hỏi được đặt vào đúng chỗ thiếu câu trả lời," bà nói. "Như thế sẽ có người tìm ra."
+Trên bàn chỉ còn lại bản nhạc. Chiếc đồng hồ vừa thử làm chim họa mi, và kết quả không được hay cho lắm. Giá mà có thể cộng thêm vào một bài hát chút gì, hoặc bớt đi chút gì. Nhưng cộng một bài hát với một bài hát khác thì cộng thế nào?
 
 ## Bí mật toán học
 
-Một **không gian vector** là một tập hợp $V$ gồm những thứ mà bạn cộng được với nhau và nhân được với các con số, sao cho mười điều luật đúng với mọi $\mathbf{u},\mathbf{v},\mathbf{w}$ trong $V$ và mọi số $a,b$. Một **vector** là một thứ sống trong một không gian vector, và ngoài ra chẳng có phép thử nào khác.
+> **Định nghĩa.** Một **không gian vector thực** là một tập hợp $V$ có tổng $\mathbf u+\mathbf v\in V$ với mọi $\mathbf u,\mathbf v\in V$ và có tích $a\mathbf v\in V$ với mọi $a\in\mathbb R$, $\mathbf v\in V$, sao cho với mọi $\mathbf u,\mathbf v,\mathbf w\in V$ và mọi $a,b\in\mathbb R$:
+>
+> $\mathbf u+\mathbf v=\mathbf v+\mathbf u$, $\quad(\mathbf u+\mathbf v)+\mathbf w=\mathbf u+(\mathbf v+\mathbf w)$, $\quad a(b\mathbf v)=(ab)\mathbf v$, $\quad1\mathbf v=\mathbf v$, $\quad a(\mathbf u+\mathbf v)=a\mathbf u+a\mathbf v$, $\quad(a+b)\mathbf v=a\mathbf v+b\mathbf v$,
+>
+> có một vector $\mathbf 0\in V$ với $\mathbf v+\mathbf 0=\mathbf v$ cho mọi $\mathbf v\in V$, và với mỗi $\mathbf v\in V$ có một vector $-\mathbf v\in V$ với $\mathbf v+(-\mathbf v)=\mathbf 0$.
+>
+> **Định lý.** Trong mọi không gian vector, chỉ có duy nhất một vector $\mathbf 0$, mỗi vector có đúng một vector đối, $0\mathbf v=\mathbf 0$, $a\mathbf 0=\mathbf 0$ và $(-1)\mathbf v=-\mathbf v$.
 
-| Luật | Bằng ký hiệu | Bằng lời |
+Cách đọc ký hiệu: $\mathbb R$ là tập hợp tất cả các số thực, còn $\in$ đọc là "thuộc", nên $\mathbf v\in V$ nghĩa là $\mathbf v$ sống trong $V$. Nhiều giáo trình chỉ đếm tám điều, còn điều 1 và điều 6 thì đưa vào câu mở đầu, như ở đây. Luật vẫn là những luật ấy.
+
+## Sổ tay của Alice
+
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
-| 1 | $\mathbf{u}+\mathbf{v}$ thuộc $V$ | Tổng không rơi ra khỏi thế giới |
-| 2 | $\mathbf{u}+\mathbf{v}=\mathbf{v}+\mathbf{u}$ | Thứ tự không quan trọng |
-| 3 | $(\mathbf{u}+\mathbf{v})+\mathbf{w}=\mathbf{u}+(\mathbf{v}+\mathbf{w})$ | Có ba cái thì bắt đầu từ đâu cũng được |
-| 4 | $\mathbf{u}+\mathbf{0}=\mathbf{u}$ | Có một cái chẳng-có-gì |
-| 5 | $\mathbf{u}+(-\mathbf{u})=\mathbf{0}$ | Cái nào cũng có cái đối |
-| 6 | $a\mathbf{u}$ thuộc $V$ | Bội cũng không rơi ra ngoài |
-| 7 | $a(b\mathbf{u})=(ab)\mathbf{u}$ | Gấp đôi rồi lấy một nửa là như cũ |
-| 8 | $1\mathbf{u}=\mathbf{u}$ | Một lần thì không thay đổi gì |
-| 9 | $a(\mathbf{u}+\mathbf{v})=a\mathbf{u}+a\mathbf{v}$ | Nhân cả tổng hay nhân từng phần đều thế |
-| 10 | $(a+b)\mathbf{u}=a\mathbf{u}+b\mathbf{u}$ | Hai cái với ba cái là năm cái |
+| Không gian vector | Bản hiến pháp treo trên cửa thư viện | Nói được vector là gì mà không cần vẽ |
+| Điều 1 và điều 6 | Hai mũi tên lên tầng một, tổng lên tầng hai | Biết chắc kết quả không ra khỏi thế giới |
+| Điều 8 | $(3;2)$ đi vào, $(3;2)$ đi ra | Chặn những phép nhân đánh rơi mất số |
+| Vector $\mathbf 0$ | Miếng kính cửa sổ | Biết ai cộng vào mà để người khác y nguyên |
+| Vector đối | Kính $\tfrac12$ đặt sau kính $2$ | Lấy lại những gì đã cộng |
+| Chứng minh từ luật | Một lập luận cho mọi thế giới | Làm một lần, dùng khắp nơi |
 
-Mũi tên tuân theo các luật ấy. Danh sách bảy con số hay một trăm con số cũng thế, và những đa thức như $1+2x$ cũng thế. Điều gì chỉ suy ra từ các luật thì đúng cho tất cả cùng một lúc, và bạn chỉ phải chứng minh một lần. Chẳng hạn, không nhân với bất cứ thứ gì cũng là chẳng có gì. Luật 10 cho
+## Thử nghĩ xem
 
-$$0\,\mathbf{u}=(0+0)\,\mathbf{u}=0\,\mathbf{u}+0\,\mathbf{u}$$
+1. Thế giới chỉ gồm đúng một vector, có thế giới nào như vậy chăng?
+2. Oliver cải tiến cách nhân. Bây giờ nhân gì cậu cũng viết $0$ cho cả hai số: $5\cdot(3;2)=(0;0)$. Lần này những điều nào bị phạm?
+3. Trong một thế giới nọ có vector $\mathbf v$ với $5\mathbf v=\mathbf 0$. Liệu $\mathbf v$ có thể khác $\mathbf 0$ chăng?
 
-và nếu bớt $0\,\mathbf{u}$ ở cả hai bên thì còn lại $\mathbf{0}=0\,\mathbf{u}$. Trong chứng minh này chẳng ai hỏi $\mathbf{u}$ là một mũi tên, một tuần tháng Giêng hay bức tranh vẽ con mèo.
-
-Muốn chỉ ra rằng một thứ không phải là không gian vector thì một trường hợp là đủ. Với những ngọn đèn, đó là sáu và bảy.
-
-## Thử tại nhà: chiếc điện thoại hay quên
-
-Lấy một chiếc điện thoại và tìm xem nó to tiếng nhất đến đâu. Rồi giảm xuống ba nấc. Đó là số sáu của bạn. Bây giờ bấm *to hơn* năm lần và *nhỏ hơn* năm lần. Lên năm rồi xuống năm thì phải như chưa có gì xảy ra.
-
-![Hình 4. Năm nấc lên và năm nấc xuống. Những nấc vẽ đứt không có thật, nên đường xuống bắt đầu từ chỗ quá thấp.](figs/4-steps.svg)
-
-Cuối cùng nó thấp hơn lúc đầu hai nấc. Hai trong năm lần bấm của bạn đã đụng trần. Không ai đếm chúng, và trên đường xuống thì thiếu chúng. Hãy làm cho một người bạn chưa biết vì sao xem, và nhờ bạn ấy tìm tên trộm.
-
-## Câu đố
-
-1. Chỉ lấy những đa thức có bậc đúng bằng 2, như $x+x^2$ và $1-x^2$. Bà Linnet không cho chúng lên giá. Hai đa thức này cùng nhau phạm điều luật nào?
-2. Chỉ lấy những mũi tên có hai số nguyên, như $(1,0)$ và $(-3,5)$. Các số nhân vào thì là số gì cũng được. Tổng của hai mũi tên luôn là một mũi tên như thế, có cái chẳng-có-gì và có cái đối. Điều luật nào hỏng?
-3. Một người đổi tiền có thế giới của riêng mình. Sống trong đó là các số lớn hơn không. Muốn "cộng" hai số, ông nhân chúng, nên 2 với 5 thành 10. "Lấy $u$ ba lần" với ông là $u\cdot u\cdot u$. Cả mười điều luật đều đúng. Trong thế giới ấy, cái chẳng-có-gì là ai? Cái đối của 5 là ai? Ba lần 2 là bao nhiêu?
-
-::: answers
-**1.** Điều thứ nhất. Tổng là $1+x$, bậc của nó là 1. Cái chẳng-có-gì cũng thiếu, vì trong số không chẳng có $x^2$ nào. **2.** Điều thứ sáu. Một nửa của $(1,0)$ là $(\tfrac12,0)$, và nó không ở trong thế giới ấy. Nếu chỉ được nhân với số nguyên thì lại là câu hỏi khác, và Oliver vừa mới hỏi nó. **3.** Cái chẳng-có-gì là 1, vì nhân với 1 thì không số nào thay đổi. Cái đối của 5 là $\tfrac15$, vì hai số ấy thành 1. Ba lần 2 là 8.
+::: {.answers}
+**Lời giải.** 1. Có, nếu đó là vector $\mathbf 0$. Khi ấy $\mathbf 0+\mathbf 0=\mathbf 0$ và $a\mathbf 0=\mathbf 0$, nên không gì ra khỏi thế giới, và điều nào cũng chỉ nói rằng $\mathbf 0=\mathbf 0$. Tập hợp rỗng thì không phải là thế giới, vì điều 4 đòi phải có một vector. 2. Vẫn chỉ điều 8. Ở các điều 7, 9 và 10, cả hai vế đều là $(0;0)$, chỉ có $1\cdot(3;2)=(3;2)$ là sai. 3. Không. Nhân hai vế với $\tfrac15$. Vế phải là $\tfrac15\mathbf 0=\mathbf 0$. Vế trái, theo điều 7 và điều 8, là $\tfrac15(5\mathbf v)=1\mathbf v=\mathbf v$. Vậy $\mathbf v=\mathbf 0$.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Bạn không cần đủ cả mười điều luật. Điều thứ hai chứng minh được từ những điều còn lại, nếu bạn tính $(1+1)(\mathbf{u}+\mathbf{v})$ bằng hai cách, nhưng gần như sách nào cũng giữ nó vì thương người đọc. Có sách chỉ đếm tám điều, vì họ đưa điều thứ nhất và điều thứ sáu vào ngay câu mở đầu và không đánh số. Một ngọn đèn thật ở nấc mười trông không sáng gấp đôi ở nấc năm, vì con mắt có ý kiến riêng của nó. Và một danh sách nhiệt độ chỉ là vector khi có người dùng đến tổng của hai tuần. Các điều luật không hỏi dùng để làm gì. Thứ chúng cho ta là quyền được tính.
+**Cuốn sách ra đời quá sớm.** Năm 1888, Giuseppe Peano, người dạy toán ở Turin, in một cuốn sách có các điều luật cho thứ mà ông gọi là hệ tuyến tính. Ông không nói các thành viên của hệ là gì. Ông chỉ viết "vật", và kể tên những ý tưởng trước đó đã dẫn đường cho mình, trong đó có ý tưởng của Hermann Grassmann từ năm 1844. Các điều luật ấy gần như y hệt bản treo trên cửa thư viện, và có một điều là $1a=a$, đúng điều mà Oliver gạch đi. Suốt nhiều năm, cuốn sách ít ai để ý. Đến năm 1920, luận án tiến sĩ của Stefan Banach lại xây những không gian như thế từ các điều luật. Peano cũng xếp các hàm số vào hàng những "vật" của mình, mà hàm số thì làm gì có đầu nhọn, cũng như bài hát vậy.
 
-## Trên bến tàu
-
-Oliver rửa bát của ngày Chủ nhật, vì tháng của cậu còn mười hai ngày nữa mới hết, còn Alice lau khô. Cậu thử đọc thuộc lòng các điều luật. Có mười điều, và khi nhớ ra điều thứ bảy thì cậu đã đánh rơi điều thứ ba.
-
-"Anh chỉ cần bốn điều mà người ta hay lỡ tay làm hỏng thôi," Alice nói.
-
-::: verse
-| Cộng hai vẫn ở trong làng,
-| nhân lên mấy bận chẳng sang làng người.
-| Một không đứng đó mà chơi,
-| ai cũng có đối, gặp thời xóa nhau.
-:::
-
-"Thế ngọn đèn là điều nào?" Oliver hỏi.
-
-"Câu đầu. Rồi đến câu cuối."
-
-Cô treo khăn lau lên. Buổi tối yên đến mức nghe được tiếng sông. Rồi họ nghe thấy một tiếng khác.
-
-Nó từ phía quảng trường. Đó là một tiếng trầm, đều đều, như một con ong đất to bằng con ngựa, và nó không dứt. Cửa kính bắt đầu rung lên theo. Đâu đó một con chó tru họa vào.
-
-"*Cái gì* thế?" Oliver hỏi.
-
-"Ông trưởng làng mua hai chiếc loa để đọc diễn văn," giáo sư nói. Ông không quay đầu lại. "Ông ấy bảo năm nay ông ấy muốn được nghe thấy."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện xảy ra thế nào? · Một cuốn sách đến sớm**
-
-Năm 1888, Giuseppe Peano, thầy giáo ở Turin, in một cuốn sách hình học. Trong chương chín, ông viết ra các điều luật của một không gian tuyến tính, cho những thứ mà ông chỉ gọi là "đối tượng". Ông nhường công cho những người khác, trước hết là Hermann Grassmann, người có cuốn sách năm 1844 quá tối nghĩa với phần lớn người đọc. Các điều luật của Peano gần như chính là những điều sinh viên học ngày nay. Suốt nhiều năm hầu như chẳng ai để ý. Phải đến luận án tiến sĩ của Stefan Banach, năm 1920, mới lại có người dựng mọi thứ từ những luật như thế.
-
-*Nguồn: "Abstract linear spaces" và "Giuseppe Peano", MacTutor.*
-:::
-
-::: card
-**Có thật đấy · Thư viện đeo xích**
-
-Bà Linnet nghiêm thật, nhưng sách của bà còn được đi lại. Trong nhà thờ lớn Hereford ở nước Anh có một thư viện từ thế kỷ 17, nơi mỗi cuốn sách đeo một sợi xích ở bìa trước. Đầu kia của sợi xích chạy trên một thanh sắt dọc theo giá. Bạn có thể lấy sách xuống đọc ở bàn, nhưng không mang đi được. Sách đứng quay gáy vào trong, để khi mở ra thì xích không bị xoắn. Đây là thư viện lớn nhất thuộc loại này còn đủ cả xích, thanh sắt và ổ khóa.
-
-*Nguồn: "Chained Library", Hereford Cathedral.*
-:::
-
-::: links
-**Truyện sau:** 4.2, *Khi một bài hát trở thành vector*, nơi có người cộng hai tiếng ồn và được sự im lặng.
-
-**Quay lại:** 1.7, *Sinh vật sống trong một trăm chiều*. Ở đó một danh sách trăm con số là một bức tranh. Ở đây ta được phép cộng hai bức.
-
-**Bưu thiếp từ ga F20** (Nền tảng): *"Bà Linnet thân mến, ở đây chúng tôi cân các điều luật. Trong mười điều của bà có một điều chẳng nặng gì, vì chín điều kia khiêng nó. Xin đừng bỏ nó ra. Người đọc đã quen có nó rồi. Edmund & Sons, chi nhánh Những Chiếc Cân."*
-
-**Bưu thiếp từ ga S10** (Trường học): *"Alice thân mến, dưới số không thì mát, khô, và đồ ăn để được lâu. Ai bảo không gì tối hơn bóng tối là chưa xuống hầm của chúng tôi bao giờ. Edmund & Sons, chi nhánh Hầm Băng."*
-
-**Trong Math3 Handbook:** A1, mục 4.1, định nghĩa `def:vector-space`, các mệnh đề `prop:zero-unique` và `prop:scalar-rules`, cùng ví dụ `ex:not-spaces`.
-:::
+*Nguồn: "Abstract linear spaces" và "Giuseppe Peano", MacTutor History of Mathematics Archive.*

@@ -1,248 +1,203 @@
 ---
-title: Bốn hòn đảo và những đường ống
+title: Những cây cầu biết càu nhàu
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Trên Đảo Bưu Điện có một bưu kiện cho ông Arthur, người chẳng bao giờ biết một giờ nữa mình ở quảng trường nào. Bão đã làm lỏng vài cây cầu ra đảo, mà không ai biết là những cầu nào. Từ cửa sổ tháp đồng hồ, hai đứa trẻ đã thấy bốn hòn đảo, mỗi đảo có một bể nước cắm cờ đỏ. Hai lá cờ ở trên cao, hai lá ở dưới thấp.
+Giữa sông có bốn hòn đảo, và đảo nào cũng tự nhận mình là đất liền. Đó là đảo Cò, đảo Ngỗng, đảo Sậy và đảo Hành. Năm cây cầu nối các đảo với nhau. Lễ khánh thành cây cầu nào cũng có một bài diễn văn chúc mừng mấy hòn đảo xa xôi từ nay được nối vào đất liền.
+
+Người kỹ sư trẻ mua tờ báo tên là Rowan. Rowan trông coi những cây cầu, và lúc nào cũng đeo quả dọi ở cổ như người ta đeo dây chuyền, để bất cứ lúc nào cũng biết đâu là phía dưới. Mùa đông ấy Rowan được giao thêm việc mới. Mỗi đảo có một nhà tắm công cộng, nhưng chỉ nhà tắm ở đảo Cò có lò. Hôm khai trương, người ta đốt lò đúng một lần. Nước ở đảo Cò lên tới $80$ độ, không ai dám xuống. Ở ba đảo kia nước vẫn $20$ độ, không ai muốn xuống.
+
+Dưới mỗi cây cầu có một đường ống cho nhiệt truyền từ bể này sang bể kia. Hội đồng của bốn "đất liền" gửi cho Rowan một lá thư chỉ có một câu hỏi: rồi các bể có ấm bằng nhau không? Xin trả lời trước thứ Sáu.
+
+Hôm ấy đã là thứ Năm, mà xem hết các đường ống thì mất một tuần. Nhưng Rowan có tờ báo in hình vẽ của cô bé Alice, bốn chấm và năm nét, nên tìm đến hỏi cô xem hình ấy kể được những gì.
+
+## Tấm bản đồ không có nước
+
+Trước hết, họ xem hình vẽ đã bỏ đi những gì. Trong hình không có chiều dài của cầu, không có diện tích của đảo, cũng không thấy sông chảy lối nào. Có thể kéo các chấm đi chỗ khác, uốn cong các nét. Miễn là mỗi nét vẫn nối đúng hai chấm cũ thì đối với nhiệt, đó vẫn là một bản đồ.
+
+![Hình 1. Dòng sông và hai cách vẽ. Cả ba cùng cho biết đảo nào nối với đảo nào.](figs/01-vi.svg)
+
+Một hình như thế gọi là **đồ thị**. Mỗi chấm là một **đỉnh**, mỗi nét là một **cạnh**. Trong toán học đã có một thứ khác mang tên đồ thị, là đường cong của một hàm số. Hai thứ ấy chỉ trùng tên mà thôi.
+
+Alice ghi đồ thị vào các bảng số, với những chữ cái mới. Bảng thứ nhất là $A$, có số $1$ nếu hai đảo có cầu nối và số $0$ nếu không. Bảng này là **ma trận kề**, vì nó ghi ai ở kề ai. Bảng thứ hai là $D$, chỉ có số trên đường chéo chính: mỗi đảo có mấy cây cầu. Số cầu ấy gọi là **bậc** của đỉnh. Rồi cô lấy bảng thứ hai trừ bảng thứ nhất,
+
+$$L=D-A,$$
+
+và được **ma trận Laplace** của đồ thị.
+
+![Hình 2. Các ma trận D, A và L của bốn hòn đảo. Trong L, mỗi đảo có số cầu của mình, và −1 cho mỗi đảo kề bên.](figs/02-vi.svg)
+
+Rowan không hiểu sao lại có người muốn lấy số cầu trừ đi hàng xóm. Alice viết bốn nhiệt độ thành một cột, gọi là $\mathbf u$, rồi nhân:
+
+$$L\mathbf u=\begin{pmatrix}3&-1&-1&-1\\-1&2&0&-1\\-1&0&2&-1\\-1&-1&-1&3\end{pmatrix}\begin{pmatrix}80\\20\\20\\20\end{pmatrix}=\begin{pmatrix}180\\-60\\-60\\-60\end{pmatrix}.$$
+
+## Bể nước lạnh cảm thấy gì
+
+Hãy nhìn hàng của đảo Ngỗng. Hàng ấy lấy hai lần nhiệt độ của chính đảo Ngỗng, trừ nhiệt độ đảo Cò, trừ nhiệt độ đảo Hành. Hai lần tức là mỗi cây cầu một lần, nên có thể chia ra như sau:
+
+$$2\cdot20-80-20=(20-80)+(20-20)=-60.$$
+
+Vậy mỗi hàng cộng các độ chênh giữa một bể và những bể kề bên, mỗi cây cầu một độ chênh. Phép trừ lúc nãy là để làm việc ấy. Cả thành phố rộng thế, mà một bể nước chỉ cảm thấy mấy độ chênh này. Đảo Cò ấm hơn mỗi đảo trong ba đảo kề bên $60$ độ, nên nhận số $180$, và mất nhiệt. Ba đảo kia có số $-60$ và được nhận thêm nhiệt.
+
+Rowan thì biết rõ các đường ống. Cứ mười lăm phút, một phần mười độ chênh giữa hai đầu cầu được truyền qua. Đảo Cò mất $18$ độ, mỗi đảo kia thêm $6$ độ, và Alice viết được một lượt thành
+
+$$\mathbf u_{\text{mới}}=\mathbf u-\tfrac1{10}L\mathbf u.$$
+
+| Lượt | Cò | Ngỗng | Sậy | Hành | Trung bình |
+|---:|---:|---:|---:|---:|---:|
+| 0 | 80,0 | 20,0 | 20,0 | 20,0 | 35 |
+| 1 | 62,0 | 26,0 | 26,0 | 26,0 | 35 |
+| 2 | 51,2 | 29,6 | 29,6 | 29,6 | 35 |
+| 5 | 38,5 | 33,8 | 33,8 | 33,8 | 35 |
+| 10 | 35,3 | 34,9 | 34,9 | 34,9 | 35 |
+
+Trung bình không bao giờ đổi, vì đầu này của ống mất bao nhiêu thì đầu kia được bấy nhiêu. (Bốn bể to như nhau.) Ta gặp lại người quen cũ. Gọi $I$ là ma trận đơn vị, ma trận giữ nguyên mọi thứ, thì $I-\tfrac1{10}L$ không có số âm nào và mỗi cột cộng lại bằng $1$. Hơi nóng đi trong thành phố đúng như ông Arthur ngày trước, và trạng thái dừng ở đây là $35$ độ trong mỗi bể.
+
+Nhưng mỗi lượt không được quá dài. Nếu thay $\tfrac1{10}$ bằng $1$ thì chỉ sau một lượt, đảo Cò mất $180$ độ và còn $-100$ độ, chẳng ai gọi thế là bể tắm. Quy tắc này chỉ dùng được khi mỗi lượt đủ ngắn.
+
+![Hình 3. Bốn bể lúc đầu, sau một lượt và sau năm lượt. Đường đứt nét là mức trung bình.](figs/03-vi.svg)
+
+## Lời than của cây cầu
+
+Đêm thứ Năm Rowan không ngủ được, bèn ra đi dạo trên cầu, một tai áp vào lan can. Cây cầu từ đảo Cò sang đảo Ngỗng đang càu nhàu. Cầu sang đảo Sậy cũng vậy, cầu sang đảo Hành cũng vậy. Hai cây cầu còn lại thì ngủ.
+
+::: {.verse}
+**Lời than của cây cầu**
+
+| Chân này ngâm nước nóng,
+| Chân kia lạnh ngắt rồi.
+| Hai chân còn cãi cọ,
+| Ngủ làm sao được, trời!
+|
+| Cùng nóng, tôi ngủ kỹ,
+| Cùng lạnh, cũng ngủ say.
+| Chỉ khi hai chân lệch,
+| Tôi mới gắt đêm ngày.
 :::
 
-"Cây này *chắc là* chịu được," Oliver nói và chỉ cây cầu đầu tiên.
+Thành phố ấm hay lạnh, cây cầu không quan tâm. Cầu chỉ để ý độ chênh giữa hai đầu mình, và chênh nhiều thì khó chịu hơn chênh ít rất nhiều: tiếng càu nhàu bằng bình phương của độ chênh. Cầu Cò và Ngỗng càu nhàu $(80-20)^2=3600$. Cầu Ngỗng và Hành càu nhàu $0$. Cả năm cầu cộng lại là $10\,800$, và sau một lượt chỉ còn $3888$.
 
-Người đứng cạnh cậu tái mặt. "Em đừng nói hai chữ ấy," người ấy bảo. "Nhất là khi đứng gần cầu."
+![Hình 4. Tiếng càu nhàu của từng cây cầu, lúc đầu và sau một lượt. Cầu nối hai bể ấm bằng nhau thì im lặng.](figs/04-vi.svg)
 
-Đó là chú Rowan, kỹ sư cầu, còn trẻ, cổ quàng một sợi dây dọi như người khác quàng khăn. Từ hôm bão đến giờ chú chưa ngủ. Hôm nay là thứ tư, chín giờ sáng, và cả bọn đang đứng trên Đảo Cối Xay, ở cuối con đường đá đắp nối với bờ, vì muốn khô chân thì chỉ ra được đến đây.
+Tiếng ồn ấy có một công thức ngắn, và nhờ công thức này mà $L$ có ích đến thế:
 
-"Trông nó còn nguyên mà," Oliver nói.
+$$\mathbf u^{\mathsf T}L\mathbf u=\text{tổng của }(u_i-u_j)^2\text{ trên mọi cạnh}.$$
 
-"Cái nào *trông* chẳng còn nguyên," chú Rowan nói. "Khổ là khổ ở chỗ ấy."
+Chữ $\mathsf T$ nhỏ ở trên đặt cột $\mathbf u$ nằm ngang thành một hàng. Vế trái lấy mỗi số của $L\mathbf u$ nhân với nhiệt độ của đảo ấy, rồi cộng bốn tích lại: $80\cdot180-3\cdot20\cdot60=10\,800$.
 
-Một con mòng biển từ bầu trời xám sà xuống, tìm chỗ đậu, và chọn đúng giữa cây cầu sang Đảo Dê. Con mòng ấy cỡ vừa phải thôi. Cây cầu kêu khẽ một tiếng như thở dài, gập lại như tờ báo rồi thõng xuống nước ở cả hai đầu. Con mòng thì vẫn ở nguyên chỗ cũ, giữa không trung, vẻ mặt như bị xúc phạm.
+Vì sao đó lại là tiếng ồn của các cây cầu? Hãy theo dõi một cây cầu nối đảo $i$ với đảo $j$. Trong $L\mathbf u$, cầu ấy góp $u_i-u_j$ vào chỗ của đảo $i$, và $u_j-u_i$ vào chỗ của đảo $j$. Nhân phần thứ nhất với $u_i$, phần thứ hai với $u_j$, rồi cộng lại thì được $(u_i-u_j)^2$. Cầu nào cũng thế.
 
-Oliver rụt chân lại.
+Cũng có thể cho mỗi cây cầu một hàng riêng, ghi $1$ ở một đầu và $-1$ ở đầu kia. Bảng này là **ma trận liên thuộc** $B$. Khi ấy $B\mathbf u$ là danh sách các độ chênh:
 
-## Năm cây cầu và năm đường ống
+$$B\mathbf u=\begin{pmatrix}1&-1&0&0\\1&0&-1&0\\1&0&0&-1\\0&1&0&-1\\0&0&1&-1\end{pmatrix}\begin{pmatrix}80\\20\\20\\20\end{pmatrix}=\begin{pmatrix}60\\60\\60\\0\\0\end{pmatrix}.$$
 
-Có năm cây cầu, và bà Sorrel đã chăng xích ngang cả năm. Ba cây đi từ Đảo Cối Xay sang ba đảo kia. Một cây nối Đảo Dê với Đảo Bưu Điện, một cây nối Đảo Pháo Đài với Đảo Bưu Điện.
+Tiếng ồn là tổng các bình phương của chúng, và $L=B^{\mathsf T}B$. Đầu nào ghi $1$ cũng được, vì bình phương rồi thì dấu không còn. Nhờ vậy mà bác thợ in thiếu đầu mũi tên cũng chẳng sao.
 
-"Chú kiểm tra một cây cầu thì mất bao lâu ạ?" Alice hỏi.
+## Sáu cây cầu vẫn chưa đủ
 
-"Một ngày," chú Rowan nói. "Từng con bu lông một. Chú mà vội thì chú bỏ sót một con, rồi lại đến chuyện con mòng, chỉ có điều lúc ấy không phải là con mòng."
+Tổng các bình phương không bao giờ âm, và chỉ bằng $0$ khi từng bình phương đều bằng $0$. Vậy thành phố chỉ im lặng khi hai đầu của mỗi cây cầu ấm bằng nhau. Khi ấy hai bể có cầu nối thì bằng nhau, hàng xóm của hàng xóm cũng bằng, cứ thế lan tới mọi nơi đi bộ đến được. Còn khi có một cây cầu càu nhàu thì nhiệt còn truyền qua cầu ấy, và nếu mỗi lượt đủ ngắn thì tiếng ồn cứ nhỏ dần. (Mục sau sẽ cho thấy vì sao.) Câu hỏi về các bể tắm được trả lời ở đây. Nếu từ mỗi đảo đi bộ được đến mọi đảo khác thì mọi bể tiến gần bao nhiêu cũng được tới cùng một nhiệt độ. Nếu không, mỗi phần tiến tới một nhiệt độ riêng.
 
-"Năm ngày nữa là thứ hai rồi," Alice nói. Bưu kiện nằm đằng kia, trong nhà phân thư, mà trưa thứ bảy tàu thư đã tới. "Thế đi thuyền thì sao ạ?"
+"Thế thì yên tâm rồi," Oliver nói. "Mình có bao nhiêu là cầu. Nhiều cầu thì thành phố phải dính liền chứ."
 
-Bà Sorrel lắc đầu. Bà đút tay trong ống áo, nhìn xuống lạch nước như người ta nhìn một con chó đã từng cắn mình. "Nửa số dây thừng của bến đang trôi trong ấy. Dây dưới nước giữ thuyền còn chắc hơn bà giữ."
+Rowan cho cậu xem bản vẽ sáu hòn đảo khác ở phía thượng nguồn. Bản vẽ có sáu cây cầu.
 
-Thế là họ đứng nhìn mấy lá cờ, vì chẳng còn gì khác để nhìn.
+![Hình 5. Sáu cây cầu thành hai vòng ba đảo, và năm cây cầu nối thành một hàng. Bản vẽ thứ nhất rời ra hai phần. Các bản vẽ khác trong bảng bên dưới thì không vẽ ở đây.](figs/05-vi.svg)
 
-Chú Rowan kể: cối xay trên Đảo Cối Xay bơm nước ngọt, và các đảo khác lấy nước từ đó. Dưới ván của mỗi cây cầu có treo một ống nước. Ván đi đến đâu thì ống đi đến đấy, mà ván sập thì ống gãy, và ở mỗi đầu có một cái nắp tự đóng lại. Trong mỗi bể có một cái phao, phao đội một lá cờ trên cây sào có khắc vạch, để ai ở xa cũng biết bể đầy đến đâu.
+Theo bản vẽ thứ nhất, một bể $80$ độ ở đảo đầu tiên làm cả vòng của mình ấm tới $40$ độ, còn ba đảo kia mãi mãi $20$ độ. Bản vẽ thứ hai ít hơn một cây cầu mà lại dính liền. Sáu hòn đảo cần ít nhất năm cây cầu, nhưng còn phải xem cầu bắc ở đâu.
 
-"Hai bể đứng ở hai mức khác nhau thì nước chảy từ bể cao sang bể thấp," chú Rowan nói. "Cứ mỗi giờ, một phần mười của chỗ chênh chảy qua mỗi ống. Bà nội chú làm ra chúng như thế."
+Mỗi phần dính liền của đồ thị gọi là một **thành phần liên thông**. Và ma trận đếm được các phần ấy. $L\mathbf u=\mathbf 0$ nghĩa là thành phố đã yên, mà khi yên thì mỗi phần được tự chọn nhiệt độ, nhưng chỉ một nhiệt độ thôi. Vậy có bao nhiêu phần thì có bấy nhiêu số được tự do chọn. Nói theo chương trước: đồ thị có bao nhiêu phần thì $L$ có bấy nhiêu trị riêng $0$. Với hai vòng ba đảo, các trị riêng là $0;\ 0;\ 3;\ 3;\ 3;\ 3$. Với bốn đảo của chúng ta là $0;\ 2;\ 4;\ 4$, chỉ có một số $0$. Rowan viết được câu trả lời cho Hội đồng mà chưa phải ướt ủng.
 
-"Thế lúc đầu các bể đầy đến đâu ạ?" Alice hỏi.
+## Cây cầu gánh cả thành phố
 
-"Bão làm cối xay ngừng quay, mọi người cứ uống dần cho đến khi cả bốn bể còn hai mươi vạch. Tám giờ tối chủ nhật chú làm cho cối quay lại được, và chú bơm bể bên này lên tám mươi. Nếu cả năm ống còn nguyên thì trong giờ đầu, Cối Xay mất cho mỗi đảo kia sáu vạch." Chú lấy ngón tay kẻ lên mặt đá ướt.
+Số $0$ đầu tiên lúc nào cũng có. Trị riêng thứ hai, $\lambda_2$, không chỉ trả lời có hay không. Với bốn đảo của chúng ta, $\lambda_2$ bằng $2$, và nhân một lần là kiểm tra được. Cho đảo Ngỗng cao hơn mức trung bình một độ, đảo Sậy thấp hơn một độ, hai đảo còn lại đúng bằng mức trung bình:
 
-| Giờ | Cối Xay | Dê | Pháo Đài | Bưu Điện |
-|---|---|---|---|---|
-| 8 giờ tối chủ nhật | $80$ | $20$ | $20$ | $20$ |
-| 9 giờ tối | $62$ | $26$ | $26$ | $26$ |
-| Tối thứ hai | $35$ | $35$ | $35$ | $35$ |
+$$L\begin{pmatrix}0\\1\\-1\\0\end{pmatrix}=\begin{pmatrix}0-1+1-0\\0+2-0-0\\0+0-2-0\\0-1+1+0\end{pmatrix}=\begin{pmatrix}0\\2\\-2\\0\end{pmatrix}=2\begin{pmatrix}0\\1\\-1\\0\end{pmatrix}.$$
 
-"Sau đó thì chẳng còn gì nữa. Bể nào cũng bằng nhau, và chú đi ngủ," chú Rowan nói. "Chú chưa được đi ngủ."
+Nhân xong, ta gặp lại đúng hình mẫu cũ, chỉ to gấp đôi. Vậy đó là một vector riêng, với trị riêng $2$. Mỗi lượt lấy đi $\tfrac1{10}L\mathbf u$, ở đây là $\tfrac2{10}$ của hình mẫu, và phần còn lại vẫn là hình mẫu ấy, chỉ nhỏ hơn. Nhiệt độ các bể lúc nào cũng là mức trung bình cộng với những hình mẫu như thế (Chương 12 sẽ kể vì sao), và mỗi lượt, mỗi hình mẫu mất một phần bằng $\tfrac1{10}$ trị riêng của mình. Vậy hình mẫu của $\lambda_2$ mất đi chậm nhất.
 
-![Hình 1. Tối chủ nhật, nếu cả năm ống đều lành. Cối Xay có 80 vạch, các đảo khác có 20, và trong giờ đầu, mỗi ống đi ra từ Cối Xay chuyển sáu vạch.](figs/1-before.svg)
+Nếu $\lambda_2$ nhỏ thì đồ thị sắp rời thành nhiều phần. Trong bảng dưới đây, bể thứ nhất lúc đầu $80$ độ, nằm ở đầu hàng hoặc ở xa cây cầu nối hai vòng, còn năm bể kia $20$ độ.
 
-Tất cả ngẩng lên nhìn. Lá cờ trên đầu họ ở vạch năm mươi. Lá cờ trên Đảo Pháo Đài cũng vậy. Hai lá cờ trên Đảo Dê và Đảo Bưu Điện ở vạch hai mươi.
+| Sáu hòn đảo | Số cầu | $\lambda_2$ | Số lượt để các bể chênh nhau dưới 1 độ |
+|---|---:|---:|---:|
+| Hai vòng ba đảo | 6 | 0 | không bao giờ |
+| Một hàng | 5 | 0,27 | 134 |
+| Hai vòng và một cầu nối ở giữa | 7 | 0,44 | 73 |
+| Một vòng sáu đảo | 6 | 1 | 36 |
+| Đảo nào cũng nối với nhau | 15 | 6 | 5 |
 
-"Có phải ba mươi lăm đâu," Oliver nói.
+Lý do lại nằm ở tiếng ồn. Giả sử một nửa số đảo ấm, nửa kia lạnh. Nếu chỉ có một cây cầu nối hai nửa thì chỉ cầu ấy càu nhàu, nên thành phố có thể rất không đều mà vẫn gần như im lặng. Nếu có hai nửa như thế, vector riêng ứng với $\lambda_2$ sẽ chỉ ra hai nửa ấy. Trong bản vẽ hai vòng một cầu, vòng này mang các số $0{,}46$, $0{,}46$ và $0{,}26$, vòng kia mang đúng các số ấy với dấu trừ. Trong mỗi vòng, độ chênh nhiều nhất là $0{,}20$, còn qua cầu thì chênh tới $0{,}52$. Đó là cây cầu Rowan nên kiểm tra trước hết.
 
-## Hai lá cờ nói được gì
+![Hình 6. Vector riêng ứng với λ₂ khi hai vòng có một cầu nối. Dấu chỉ đổi ở cây cầu yếu.](figs/06-vi.svg)
 
-"Hay là chúng còn đang chạy," chú Rowan nói.
+| Đỉnh | Cạnh | $L$ cho biết điều gì |
+|---|---|---|
+| Bể tắm | Đường ống | Nhiệt lan ra thế nào, và chỗ nào nhiệt không tới được |
+| Người | Tình bạn | Nhóm nào gần như chỉ chơi với nhau |
+| Chấm của một bức ảnh | Hai chấm nằm cạnh nhau và giống nhau | Vật này hết ở đâu, vật kia bắt đầu ở đâu |
 
-"Làm sao mà biết được nhỉ?" giáo sư hỏi. Ông ngồi trên một cái cọc buộc thuyền, lưng quay về phía gió, còn con Euclid thì ngồi trên người ông, lưng cũng quay về phía gió.
+Ma trận này không biết được mọi chuyện. Với ma trận, cầu nào cũng tốt như cầu nào. Nếu ống to ống nhỏ khác nhau thì phải ghi độ rộng của ống vào chỗ số $1$, rồi mọi việc lại làm như trước.
 
-"Phải có người nhìn thật lâu ạ," Alice nói. "Nhìn từ trên cao. Mà phải nhìn từ trước rồi cơ." Cô bắt đầu mỉm cười. "Hôm qua lúc ở cầu thang cháu đã hỏi bà ấy. Lần nào lên dây đồng hồ bà Rosamund cũng nhìn mấy lá cờ. Từ tối thứ hai chúng không nhúc nhích."
+## Con đường đã đi
 
-"Vậy là chúng yên rồi," Oliver chậm rãi nói. "Mà đã yên thì không có gì chảy. Không một giọt, không ở đâu hết." Cậu quay sang cây cầu đang thõng xuống nước. "Cối Xay năm mươi, Dê hai mươi. Nếu giữa hai bể có một ống lành thì mỗi giờ ba vạch phải chảy. Mà chẳng có gì chảy. Vậy là gãy!"
+![Hình 7. Từ tấm bản đồ đến câu trả lời. Mọi việc đều đi qua độ chênh giữa hai đỉnh kề nhau.](figs/07-vi.svg)
 
-"Cây ấy thì biết là gãy rồi," chú Rowan nói. "Có con mòng làm chứng."
+Thứ Sáu, Hội đồng nhận được thư trả lời: có, ở ba mươi lăm độ, vì từ mỗi đảo đều đi bộ được đến mọi đảo khác. Cuối thư Rowan chép thêm một bài thơ, theo yêu cầu của các cây cầu:
 
-"Nhưng *không có* con mòng thì cháu cũng biết! Cối Xay với Bưu Điện, năm mươi với hai mươi: gãy. Pháo Đài với Bưu Điện, năm mươi với hai mươi: gãy." Cậu giơ ngón tay đếm, và cứ mỗi ngón chú Rowan lại nắm một sợi xích hơi chùng mà kéo cho căng. "Ba trong năm ngày của chú đấy! Mình đỡ được ba ngày mà chẳng ai phải đặt chân lên cái gì!"
+::: {.verse}
+**Lời những cây cầu**
 
-"Còn cây này thì lành," Alice nói và chỉ cây cầu sang Đảo Pháo Đài. "Pháo Đài lúc đầu ở vạch hai mươi, bây giờ ở vạch năm mươi. Nước phải đến đấy bằng đường nào chứ. Không thể qua Bưu Điện được, vì Bưu Điện có nước đâu."
-
-Lần đầu tiên người ta thấy chú Rowan cười. "Cờ bằng nhau, cầu lành," chú nói. "Cờ khác nhau, cầu gãy. Chú sẽ kẻ câu ấy lên một tấm biển. Mà Dê với Bưu Điện cũng bằng nhau, hai mươi với hai mươi, vậy cây cầu ấy cũng lành, và nếu chú sang được Đảo Dê thì chú sẽ ..."
-
-"Trong túi chú có mấy quả táo ạ?" Alice hỏi.
-
-Chú Rowan thò tay vào xem. "Hai."
-
-"Cháu cũng có hai quả," Alice nói. "Thế giữa chú với cháu có ống nước không ạ?"
-
-Không ai nói gì. Gió lật một trang trong quyển sách của giáo sư, và ông để mặc cho gió lật.
-
-"Dê *vốn đã* ở vạch hai mươi," Alice nói. "Bưu Điện cũng vốn đã ở vạch hai mươi. Cầu lành thì hai bên là hai mươi với hai mươi. Cầu nằm dưới đáy biển thì hai bên vẫn là hai mươi với hai mươi."
-
-Chú Rowan ngồi phịch xuống nền đá ướt. "Vậy là mấy lá cờ cũng chẳng biết."
-
-"Chúng phải làm gì," giáo sư hỏi, "thì cháu mới nhìn ra được?"
-
-![Hình 2. Sáng thứ tư, các đảo xếp thành một hàng. Từ trái sang phải là Pháo Đài, Cối Xay, Dê và Bưu Điện. Từ thứ hai đến giờ, cờ không nhúc nhích.](figs/2-rest.svg)
-
-Bạn có thể dừng ở đây một lát. Không ai sang được Đảo Dê hay Đảo Bưu Điện, và từ đây chỉ nhìn thấy hai lá cờ. Làm sao biết cây cầu giữa hai đảo ấy có lành hay không?
-
-## Món quà cho đàn dê
-
-"Chúng phải nhúc nhích," Oliver nói.
-
-Cậu đã đi hết bến đá hai lượt, cổ áo dựng đứng. "Tại mọi thứ yên quá đấy. Chẳng cái gì động đậy thì làm sao thấy ai dính với ai. Phải *quấy* một cái lên. Mình cho Đảo Dê ít nước. Rồi mình không thèm nhìn Đảo Dê nữa. Mình nhìn Bưu Điện!"
-
-"Đảo Dê lấy nước từ đây," chú Rowan nói. "Qua cái ống vừa rơi xuống biển ấy."
-
-"Thế thì mình cần một cái khác."
-
-Chú Rowan nhìn cậu. Rồi chú chạy. Trong cối xay có treo cái ống mềm dự phòng, dài bốn mươi mét, để dành cho lúc nào gãy ống. Mười chín năm nay không ai được phép nói to ra là nó dùng để làm gì.
-
-Cái ống nhẹ quá nên thả xuống nước thì trôi mất, mà dài quá nên không đẩy sang được. Nhưng ném thì được, nếu người ném đủ to. Họ đi gọi bác Boris.
-
-Trên Đảo Dê có một bà chăn dê với ba mươi mốt con dê. Từ hôm bão họ đã mong tin, và bây giờ cả ba mươi hai đứng thành một hàng trên bờ. Bác Boris cuộn ống quanh cánh tay, quay ba vòng trên đầu rồi thả ra. Cái ống bay qua lạch nước như một ý nghĩ rất dài, rồi rơi xuống đúng giữa hai cái sừng của con dê to nhất.
-
-"Cái này để ăn à?" bà chăn dê gọi sang.
-
-"Không ạ!" chú Rowan, Oliver và bà Sorrel cùng hét.
-
-Chuyện ấy cũng phải giải thích cho cả đàn dê nữa. Cuối cùng bà chăn dê buộc đầu ống vào bể rồi ngồi luôn lên ống cho chắc. Đồng hồ thị trấn đánh một tiếng. Chú Rowan mở vòi.
-
-![Hình 3. Một giờ trưa thứ tư. Cái ống vắt qua chỗ gãy, và đàn dê đang suy nghĩ về nó.](figs/3-hose.svg)
-
-Rồi đến phần dài nhất của cuộc thí nghiệm, là phần chẳng có việc gì để làm. Cô Clara gửi súp ra. Chú Rowan đứng mà ăn.
-
-Đến hai giờ, cờ Cối Xay xuống còn bốn mươi bảy, cờ Đảo Dê lên hai mươi ba. Bưu Điện vẫn ở vạch hai mươi.
-
-"Gãy rồi," chú Rowan nói.
-
-"*Sớm* quá thôi ạ," Alice nói. "Từ nãy đến giờ hai bên bằng nhau, có gì mà chảy. Bây giờ mới có chênh." Cô nằm sấp trên tường bến, mắt dán vào cái ống nhòm của ông Thomas. "Chênh ba vạch. Một phần mười của ba vạch. Khó mà thấy được."
-
-Đến ba giờ cô im lặng một lúc. Rồi cô nói: "Oliver, cậu nhìn đi." Cô đưa ống nhòm cho cậu, và cậu nhìn lâu đến nỗi con Euclid leo lên lưng cậu ngồi.
-
-"Một phần ba vạch," cậu nói. "Lúc trước dưới lá cờ là một vết xước, bây giờ dưới lá cờ có một đoạn sào, *rồi* mới đến vết xước."
-
-"Tại gió," chú Rowan nói.
-
-Đến bốn giờ thì đã gần được một vạch. Gió thì lặng từ một tiếng trước rồi.
-
-| Giờ | Cối Xay | Dê | Pháo Đài | Bưu Điện |
-|---|---|---|---|---|
-| 1 giờ trưa thứ tư | $50$ | $20$ | $50$ | $20$ |
-| 2 giờ | $47$ | $23$ | $50$ | $20$ |
-| 3 giờ | $44{,}9$ | $25{,}1$ | $49{,}7$ | $20{,}3$ |
-| 4 giờ | $43{,}4$ | $26{,}6$ | $49{,}2$ | $20{,}8$ |
-
-"Nhìn cả Pháo Đài nữa kìa," Alice nói. "Nó đang xuống, mà có ai đụng vào nó đâu. Bây giờ cả bốn đều có phần. Cứ để yên thế thì thứ bảy cả bốn lá cờ sẽ ở vạch ba mươi lăm."
-
-"Vậy là cầu từ Đảo Dê sang Bưu Điện còn lành," Oliver nói. "Em không nói *chắc là* đâu nhé. Nó *lành*."
-
-Chú Rowan tháo dây dọi ra, giơ lên, chờ cho nó đứng im, rồi lại quàng vào cổ. Có vẻ như việc ấy làm chú dễ chịu hơn.
-
-::: {.play #pipes-in-fog}
-![](figs/play-still.svg)
-
-**Ống nước trong sương.** Sương che mất năm cây cầu, và mỗi lần gãy những cây khác nhau. Lúc đầu cờ nào cũng ở vạch hai mươi. Hãy đổ nước vào bể, chờ, rồi tô cùng một màu cho những đảo dính với nhau. Sau đó bấm "Kiểm tra". Lần nào cũng chỉ cần chờ một lần là đủ. Vậy phải đổ nước thế nào? Trên giấy: một người bạn bí mật bỏ đi vài ống trong năm ống rồi tính cho bạn các mức nước lúc yên. Những đảo dính với nhau thì chia đều nước cho nhau.
+| Đảo mình có mấy cây cầu,
+| Trừ đi hàng xóm, bắt đầu thế thôi.
+| Mỗi hàng cộng lại mà coi:
+| Chênh bao nhiêu độ với nơi kề bên.
+| Bình phương, cộng hết, đừng quên,
+| Tổng mà hết sạch, cầu liền ngủ khuya.
+| Đếm xem mấy số 0 kia,
+| Bấy nhiêu là mảnh tách lìa nhau ra.
+| Số sau nhỏ xíu, ấy là
+| Chỉ vài cầu níu chúng ta khỏi rời.
 :::
 
-![Hình 4. Bốn lá cờ từ một giờ trưa thứ tư đến mười một giờ thứ bảy. Cờ Đảo Bưu Điện khởi hành sau cùng, vậy mà vẫn đến nơi cùng các cờ khác.](figs/4-hours.svg)
-
-> *Cờ ở hai mức khác nhau mà không nhúc nhích: giữa chúng không có đường. Cờ ở cùng một mức thì chưa nói lên điều gì. Hãy đổ thêm một ít nước vào một bể, rồi xem ai nhúc nhích.*
+Còn một điều làm Rowan băn khoăn. Quy tắc nói theo từng lượt. Cứ mười lăm phút, nhiệt nhảy qua cầu một cái, rồi hình như ngồi xuống chờ lượt sau. Nhưng nước đâu có đeo đồng hồ. Giữa hai tiếng tích tắc thì chuyện gì xảy ra?
 
 ## Bí mật toán học
 
-Mỗi đảo viết một con số, $\mathbf u=(80;20;20;20)$ cho Cối Xay, Dê, Pháo Đài và Bưu Điện. Với mỗi đảo, hãy cộng các chỗ chênh giữa nó và các đảo láng giềng. Cối Xay có ba láng giềng, nên số của nó được tính ba lần, còn mỗi láng giềng bị trừ đi một lần. Thế là ta có một ma trận, nhìn bản đồ mà chép ra được:
+> **Ma trận Laplace:** $L=D-A$, trong đó $A$ là ma trận kề của một đồ thị không có khuyên và $D$ có các bậc trên đường chéo chính. Hàng $i$ của $L\mathbf u$ là tổng các hiệu $u_i-u_j$ với mọi đỉnh $j$ kề với $i$.
+>
+> **Tổng các bình phương:** $\mathbf u^{\mathsf T}L\mathbf u=\sum_{\{i,j\}\in E}(u_i-u_j)^2\ge0$, và $L=B^{\mathsf T}B$, trong đó $B$ là ma trận liên thuộc với chiều của các cạnh chọn tùy ý.
+>
+> **Thành phần liên thông:** $L\mathbf u=\mathbf 0$ khi và chỉ khi $\mathbf u$ có một giá trị duy nhất trên mỗi thành phần liên thông. Trị riêng $0$ xuất hiện đúng bằng số thành phần liên thông.
+>
+> **Trị riêng thứ hai:** với $0=\lambda_1\le\lambda_2\le\dots\le\lambda_n$, đồ thị liên thông khi và chỉ khi $\lambda_2>0$.
 
-$$L=\begin{pmatrix}3&-1&-1&-1\\-1&2&0&-1\\-1&0&2&-1\\-1&-1&-1&3\end{pmatrix}$$
+Chữ $E$ là tập hợp các cạnh, còn dấu $\sum$ bảo ta cộng các bình phương, mỗi cạnh $\{i,j\}$ một số. **Khuyên** là cây cầu đi từ một đảo về chính đảo ấy. Các trị riêng được xếp từ nhỏ đến lớn, số nào xuất hiện hai lần thì viết hai lần.
 
-Trên đường chéo là số ống của mỗi đảo. Ở những chỗ khác, có ống thì viết $-1$, không có ống thì viết $0$. Đó là **ma trận Laplace** của mạng, và nó cho biết nước chảy đi bao nhiêu:
+## Sổ tay của Alice
 
-$$L\begin{pmatrix}80\\20\\20\\20\end{pmatrix}=\begin{pmatrix}180\\-60\\-60\\-60\end{pmatrix}$$
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Đồ thị | Chấm và nét, không có nước | Chỉ giữ lại ai nối với ai |
+| Ma trận Laplace $L=D-A$ | Bể nước cảm thấy các bể kề bên | Cộng các độ chênh ở mỗi nơi |
+| $\mathbf u^{\mathsf T}L\mathbf u$ | Những cây cầu càu nhàu | Đo xem cả đồ thị không đều đến mức nào |
+| Trị riêng $0$ | Hai vòng đảo, mỗi vòng ấm một kiểu | Đếm số phần mà không phải đi bộ |
+| $\lambda_2$ và vector riêng | Một cây cầu giữa bên dương và bên âm | Tìm chỗ yếu, và biết bao lâu thì đều |
 
-Mỗi giờ một phần mười chỗ ấy chảy đi. Cối Xay mất 18 vạch, mỗi đảo kia được 6. Bốn số ở vế phải cộng lại bằng $0$, vì nước có mất đi đâu.
+## Thử nghĩ xem
 
-Khi nào thì không có gì chảy? Đem $\mathbf u$ nhân thêm lần nữa với $L\mathbf u$, tất cả tách ra thành các bình phương, mỗi ống một bình phương:
+1. Bản vẽ của mười hòn đảo có ma trận Laplace với trị riêng $0$ xuất hiện ba lần. Phải xây thêm ít nhất mấy cây cầu để đi bộ được khắp nơi?
+2. Cả bốn bể cùng ấm thêm $10$ độ. $L\mathbf u$ thay đổi thế nào, tiếng ồn thay đổi thế nào?
+3. Cộng các số trên đường chéo chính của $L$. Từ tổng ấy, làm sao biết có bao nhiêu cây cầu?
 
-$$\mathbf u^{\mathsf T}L\mathbf u=\sum_{\text{ống từ }i\text{ đến }j}(u_i-u_j)^2$$
-
-Tối chủ nhật, số ấy là $60^2+60^2+60^2=10{.}800$. Một tổng các bình phương chỉ bằng không khi từng bình phương bằng không. Vậy $L\mathbf u=\mathbf 0$ có nghĩa là hai đầu của mỗi ống đều ngang nhau. Đó là toàn bộ lập luận của Oliver, viết gọn trong một dòng.
-
-Bây giờ hãy đếm xem lúc yên thì còn bao nhiêu tự do. Nếu mọi đảo dính với nhau thì tất cả có chung một mức nước. Nếu chúng rời ra thành hai mảnh thì mỗi mảnh được có mức riêng của mình. Vậy hạt nhân của $L$ có số chiều bằng số **mảnh** của mạng. Ma trận biết các đảo đã rời ra thành mấy mảnh, mà không cần ai vẽ bản đồ. Sáng thứ tư có hai mảnh, và các mức yên $50;20;50;20$ là một vectơ trong cả một mặt phẳng những vectơ như thế. Vectơ $20;20;20;20$ cũng nằm trong mặt phẳng ấy. Vì vậy mà câu quy tắc của chú Rowan không đứng vững: một vectơ trong hạt nhân có thể tình cờ bằng phẳng, chỉ cả hạt nhân mới cho biết các mảnh.
-
-## Thử tại nhà: tấm lưới chỉ
-
-Buộc bốn cái vòng vào nhau bằng chỉ, giống như bốn hòn đảo. Lấy khăn phủ phần ở giữa, sao cho chỉ còn thấy mấy cái vòng, rồi nhờ ai đó luồn kéo xuống dưới khăn cắt vài sợi. Mọi thứ nằm yên, và bạn chẳng thấy sợi nào đã đứt. Bây giờ kéo nhẹ một cái vòng. Vòng nào động đậy, vòng nào nằm yên? Phải kéo mấy lần thì bạn biết hết các mảnh?
-
-## Câu đố
-
-1. Cả năm ống đều lành, và sau giờ đầu các cờ ở vạch 62, 26, 26 và 26. Sau giờ thứ hai chúng ở đâu?
-2. Trong một trận bão khác, các bể lại bắt đầu ở 80, 20, 20 và 20, rồi yên ở 40, 40, 40 và 20, theo thứ tự Cối Xay, Dê, Pháo Đài, Bưu Điện. Trong năm cây cầu, cây nào gãy, cây nào lành? Lần này thì bạn biết chắc được cả năm.
-3. Có thể gãy nhiều nhất mấy ống trong năm ống mà bốn đảo vẫn dính với nhau? Gãy ống nào có quan trọng không?
-4. Có người đổ thêm vào cả bốn bể, mỗi bể năm vạch. Dòng chảy thay đổi thế nào?
-
-::: answers
-**1.** Bây giờ chỗ chênh là 36. Cối Xay cho đi ba lần 3,6 và còn 51,2; các đảo kia ở vạch 29,6. Cộng lại vẫn là 140. **2.** Bưu Điện đang yên mà khác cả ba láng giềng, vậy ba cây cầu của nó đều gãy. Dê và Pháo Đài thì đã lên từ 20 đến 40. Nước ấy chỉ có thể từ Cối Xay sang, vậy hai cây cầu ấy đều lành. Ở đây, biết cờ lúc trước ở đâu là có ích. **3.** Hai ống, vì bốn đảo cần ít nhất ba ống. Nhưng gãy ống nào thì có quan trọng: nếu gãy cả hai ống của Đảo Dê thì đàn dê ở một mình. **4.** Không thay đổi gì. Chỉ có chỗ chênh là đáng kể, và nói bằng ma trận thì $L$ biến bốn số bằng nhau thành không.
+::: {.answers}
+**Lời giải.** 1. Hai. Có ba phần, và mỗi cây cầu mới gộp được hai phần thành một. 2. Cả hai đều giữ nguyên. Ở đây chỉ tính các độ chênh, mà độ chênh nào cũng vẫn như cũ. 3. Chia đôi tổng ấy. Trên đường chéo chính là các bậc, và cây cầu nào cũng được đếm ở cả hai đầu. Với bốn hòn đảo, $3+2+2+3=10$, và có năm cây cầu.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Nước thật không giữ đúng một phần mười chỗ chênh mỗi giờ. Nó chảy nhanh chậm tùy ống to nhỏ, tùy ma sát, tùy hình cái bể. Quy tắc của bà nội chú Rowan là một mô hình đơn giản, và nhiệt trong kim loại nghe theo một quy tắc tương tự còn ngoan hơn nước. Chuyện ống gãy đúng chỗ ván gãy cũng là chuyện trong truyện, và chuyện sáu ngày liền không ai uống nước trong bể, kể cả dê, cũng vậy. Lại có một điều mà bốn lá cờ không bao giờ nói được cho bạn. Nếu tất cả yên ở vạch ba mươi lăm thì mọi đảo dính với nhau, nhưng chưa chắc cầu nào cũng lành. Cầu Cối Xay với Dê và cầu Pháo Đài với Bưu Điện có thể cùng gãy, mà cờ vẫn dừng ở ba mươi lăm. Cờ đếm mảnh, chứ không đếm ống.
+**Một từ đến từ hóa học.** Các nhà hóa học thế kỷ mười chín vẽ phân tử thành những chữ cái có nét nối. Tháng 2 năm 1878, James Joseph Sylvester viết trên tạp chí *Nature* rằng một số công thức đại số có thể biểu diễn bằng "một graph" (đồ thị) giống hệt hình vẽ phân tử như thế. Mãi về sau mới có cuốn sách đầu tiên chỉ viết về đồ thị. Dénes König xuất bản nó năm 1936, hai trăm năm sau bài báo của Euler về bảy cây cầu ở Königsberg. Trong một phân tử, cũng như trên bản đồ của Rowan, chỉ cần biết cái gì nối với cái gì.
 
-## Trên bến tàu
+*Nguồn: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (G)", MacTutor.*
 
-Họ ngồi trên bến đá với chỗ súp còn lại. Alice đã nghĩ ra mấy câu cho tấm biển, vì đằng nào chú Rowan cũng muốn kẻ một tấm.
-
-::: verse
-| Hai cờ thấp, hai cờ cao,
-| Cùng yên thì chẳng lối nào thông nhau.
-| Bằng nhau, chớ vội tin đâu:
-| Rót thêm chút nước, rồi sau hãy nhìn.
-:::
-
-"Vậy là chú chỉ cần *một* cây cầu," chú Rowan nói. "Không phải năm. Từ đây sang Đảo Dê. Từ đó ông Thomas đi bộ sang Bưu Điện, lấy bưu kiện, rồi đi bộ về." Tay chú đã vẽ lia lịa lên mặt đá. "Một cây cầu dây. Chú có sợi thừng treo được cả bác Boris. Tối thứ sáu là chú lát ván xong. Chỉ có điều nó to bằng bắp tay, không ai ném nổi. Phải thả cho nó trôi sang. Mà dòng nước thì mọi người thấy rồi đấy."
-
-"Thuyền thì nó cuốn ngang đi," bà Sorrel nói. "Thừng thì nó cũng cuốn, dù có bác Boris nắm một đầu. Nhưng lúc nước đầy, khi triều sắp quay, nó đứng lại ngẫm nghĩ. Lạch nước phẳng như cái đĩa, được mười phút, và bà chăn dê có thể cầm gậy khều thừng của cháu lên. Mười phút của hôm nay thì qua rồi. Mười phút của ngày mai là bốn giờ chiều."
-
-"Còn thứ sáu thì sao ạ?" Alice hỏi.
-
-"Thứ sáu thì chú có thừng mà không còn giờ lát ván," chú Rowan nói. Chú nhìn mặt nước xám. "Vậy là bốn giờ chiều mai. Không phải bốn giờ kém năm, cũng không phải bốn giờ mười lăm. Làm sao mình biết đúng lúc?"
-
-Bà Sorrel nhìn chú như thể chú vừa hỏi làm sao biết trời đang mưa. "Nghe chuông đồng hồ," bà nói. "Bốn mươi năm nay nó chưa bỏ một tiếng nào."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Từ này ở đâu ra? · Một chữ "graph" từ hóa học**
-
-Những dấu chấm có đường nối với nhau thì tiếng Anh gọi là "graph", tiếng Việt gọi là đồ thị. Chữ ấy được dùng theo nghĩa này lần đầu vào tháng 2 năm 1878, trên tạp chí *Nature*. James Joseph Sylvester nhận thấy các hình vẽ của nhà hóa học, chữ cái là nguyên tử và nét vẽ là liên kết, trông giống một thứ trong đại số của ông. Ông viết rằng mỗi biểu thức của mình "viết ra được bằng một graph giống hệt một sơ đồ Kekulé, hay một chemicograph". Chữ thứ hai không sống được lâu. Quyển sách đầu tiên về lý thuyết đồ thị, của nhà toán học Hungary Dénes König, ra đời năm 1936, hai trăm năm sau bài viết của Euler về các cây cầu ở Königsberg.
-
-*Nguồn: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (G)", MacTutor, mục "graph".*
-:::
-
-::: card
-**Người ấy là ai? · Cậu sinh viên và những dòng điện**
-
-Gustav Kirchhoff sinh năm 1824 ở Königsberg. Năm 1845, khi còn là sinh viên, ông công bố hai định luật về dòng điện trong một mạng dây. Định luật thứ nhất chính là điều mà mỗi hòn đảo làm với nước của mình: chảy vào một điểm bao nhiêu thì chảy ra bấy nhiêu. Về sau, ông cùng Robert Bunsen tìm ra hai nguyên tố mới là xesi và rubiđi, và nhìn ánh nắng mà biết trong khí quyển của mặt trời có những nguyên tố nào. Người vợ đầu của ông, bà Clara, mất năm 1869, và ông một mình nuôi năm người con. Phần lớn cuộc đời ông phải đi nạng hoặc ngồi xe lăn.
+**Chàng sinh viên và những dòng điện.** Gustav Kirchhoff còn là sinh viên ở Königsberg khi công bố các định luật về dòng điện, năm 1845. Một định luật nói về điểm mà nhiều dây dẫn gặp nhau: tổng các dòng điện đi vào điểm ấy bằng tổng các dòng điện đi ra. Ta hãy đặt điện thế vào các đỉnh của một đồ thị, và cho dòng điện trong mỗi dây bằng hiệu điện thế giữa hai đầu dây. Khi ấy mỗi hàng của $L\mathbf u$ là dòng điện rời khỏi một đỉnh, và định luật nói rằng nó bằng $0$ ở những đỉnh không nối với nguồn điện. Cũng như vậy, hàng của đảo Ngỗng cộng lượng nhiệt rời khỏi bể tắm ở đó.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Gustav Robert Kirchhoff", MacTutor.*
-:::
-
-::: links
-**Truyện sau:** 9.4, *Hai ấm trà và cái giờ đứng im*. Sợi thừng cần một cái đồng hồ, còn cái đồng hồ thì có ý khác.
-
-**Quay lại:** 9.2, *Người quan trọng nhất thị trấn*, để nhìn lại từ trên tháp, và 8.8, để gặp những thứ khác rồi cũng yên.
-
-**Bưu thiếp từ ga D3** (Mạng đường): *"Alice thân mến, chúng tôi vẽ mỗi vị khách thành một dấu chấm và mỗi cuộc cãi nhau thành một nét. Trông như đăng ten. Chúng tôi treo nó lên cửa sổ rồi. Edmund & Sons, chi nhánh Chấm và Nét."*
-
-**Bưu thiếp từ ga D18** (Đêm những con đường nối liền): *"Oliver thân mến, hôm qua ở đây có một nghìn ngôi làng. Chúng tôi thêm bừa vài con đường, và sáng nay chỉ còn một. Không ai biết ai là trưởng làng. Edmund & Sons, chi nhánh Qua Đêm."*
-
-**Trong Math3 Handbook:** A1, mục 9.3, định nghĩa `def:graph-laplacian`, mệnh đề `prop:laplacian-form`, ví dụ `ex:lap-square-eigen` có đúng bốn hòn đảo ấy, và định lý `thm:laplacian-components`.
-:::

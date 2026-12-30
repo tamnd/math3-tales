@@ -1,72 +1,176 @@
-"""The pictures of A1 2.4: three witnesses at the stall, the line of answers with its copy through nought, and the three fates."""
-from kit import BLUE, GOLD, GREEN, INK, PAPER, RED, SOFT, WOOD, arrow, line, person, save, text
+"""The seven pictures of A1 2.4, drawn from the receipts of the baker."""
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
+from sums import ALICE, OLIVER, THREE, mix, stairs
+
+PIVOT, HOT, FREE = (BLUE, .45), (ORANGE, .35), '#9670b5'
+APPLE, PEAR = '#c0503c', '#8a9a34'  # each cake also has its letter
+TEXT = {
+    'en': dict(
+        a='A', p='P', first='First receipt', second='Second receipt', coins='coins', rep='the same box again', new='nothing new', r='rank 1',
+        x='price of an apple cake', y='price of a pear cake', plus='pear 1 up', minus='apple 1 down', alice='Alice', oliver='Oliver', mid='half and half', out='outside',
+        cols=['apple', 'pear', 'plum', 'coins'], pivot='pivot', free='free: no pivot', whole='whole prices', stop='price below zero', sep=',',
+        q1=['Is there a row', '0 = c, with c not 0?'], q2=['Does each column', 'have a pivot?'], yes='yes', no='no',
+        ends=[('No solution', 'contradiction'), ('One solution', 'r = n'), ('Infinitely many', 'n − r free')], start='Echelon form',
+        titles=['Two boxes: one apple cake and one pear cake for 10 coins, two of each for 20 coins',
+                'Three equal rows 1 1 10 become one row with a pivot and two rows of zeros',
+                'The line x + y = 10 between the axes, with four marked price lists and a step of one down and one up',
+                'The points (7, 3) and (2, 8) on the line, with the middle point (4.5, 5.5) and the point (9, 1) outside',
+                'A table with pivots in columns 1 and 3 and a free second column',
+                'The part of the line without negative prices has eleven whole points',
+                'A tree with two questions and three ends: no solution, one solution, infinitely many']),
+    'vi': dict(
+        a='T', p='L', first='Hóa đơn thứ nhất', second='Hóa đơn thứ hai', coins='đồng', rep='vẫn là hộp ấy', new='không có gì mới', r='hạng 1',
+        x='giá bánh táo', y='giá bánh lê', plus='lê tăng 1', minus='táo giảm 1', alice='Alice', oliver='Oliver', mid='mỗi bên một nửa', out='nằm ngoài',
+        cols=['táo', 'lê', 'mận', 'đồng'], pivot='phần tử trụ', free='tự do: không có phần tử trụ', whole='giá nguyên', stop='giá âm', sep=';',
+        q1=['Có hàng 0 = c', 'với c khác 0 không?'], q2=['Cột nào cũng có', 'phần tử trụ không?'], yes='có', no='không',
+        ends=[('Vô nghiệm', 'mâu thuẫn'), ('Một nghiệm', 'r = n'), ('Vô số nghiệm', 'n − r ẩn tự do')], start='Dạng bậc thang',
+        titles=['Hai hộp bánh: một bánh táo và một bánh lê giá 10 đồng, mỗi loại hai chiếc giá 20 đồng',
+                'Ba hàng 1 1 10 giống nhau trở thành một hàng có phần tử trụ và hai hàng số 0',
+                'Đường x + y = 10 nằm giữa hai trục, có bốn bảng giá được đánh dấu và một bước táo giảm 1, lê tăng 1',
+                'Hai điểm (7; 3) và (2; 8) trên đường thẳng, cùng điểm chính giữa (4,5; 5,5) và điểm (9; 1) nằm ngoài',
+                'Bảng có phần tử trụ ở cột 1 và cột 3, cột thứ hai tự do',
+                'Phần đường thẳng không có giá âm chứa mười một điểm nguyên',
+                'Sơ đồ có hai câu hỏi và ba kết cục: vô nghiệm, một nghiệm, vô số nghiệm']),
+}
 
 
-def bun(x, y, s=1.0):
-    """A bun of milk dough whose lower middle is (x, y)."""
-    return f'<g transform="translate({x} {y}) scale({s})"><path d="M-17 -3 C-18 -20 18 -20 17 -3 C12 2 -12 2 -17 -3 Z" fill="#d99a4e" stroke="{INK}" stroke-width="1.4"/><path d="M-9 -11 C-4 -15 4 -15 9 -11" fill="none" stroke="#f6d9a5" stroke-width="3" stroke-linecap="round"/></g>'
+def table(s, x, y, rows, num, w=40, h=34, fill=None):
+    """An augmented matrix. It returns its width."""
+    n = len(rows[0]) - 1
+    for i, row in enumerate(rows):
+        for j, v in enumerate(row):
+            s.cell(x + j * (w + 4) + (12 if j == n else 0), y + i * (h + 4), w, h, num(int(v)), *(fill or {}).get((i, j), (SAND, 1)))
+    wide, high = (n + 1) * (w + 4) + 8, len(rows) * (h + 4) - 4
+    s.line(x + n * (w + 4) + 4, y - 3, x + n * (w + 4) + 4, y + high + 3, INK, 1.5)
+    for side, turn in ((x - 6, 6), (x + wide + 6, -6)):
+        s.path(f'M{side + turn} {y - 5}H{side}V{y + high + 5}H{side + turn}', stroke=INK, width=2)
+    return wide
 
 
-def tart(x, y, s=1.0):
-    """A tart with jam whose lower middle is (x, y)."""
-    return f'<g transform="translate({x} {y}) scale({s})"><path d="M-17 -11 L-12 0 H12 L17 -11 Z" fill="#e3bd7c" stroke="{INK}" stroke-width="1.4"/><ellipse cx="0" cy="-11" rx="17" ry="5" fill="#a8324a" stroke="{INK}" stroke-width="1.4"/></g>'
+def cake(s, x, y, letter, colour):
+    """A small cake that stands at (x, y)."""
+    s.path(f'M{x - 23} {y - 24}h46l-7 24h-32z', '#e2b878', INK, 1.5)
+    s.path(f'M{x - 26} {y - 24}q4 -24 26 -24t26 24z', colour, INK, 1.5)
+    s.text(x, y - 27, letter, '#fff', size=15, bold=True)
 
 
-def bubble(x, y, p, q, tip, down=92):
-    """What a witness says: the price of a bun and the price of a tart. The tip shows down to the mouth."""
-    g = f'<path d="M{x-46} {y} h92 a10 10 0 0 1 10 10 v52 a10 10 0 0 1 -10 10 h-34 L{tip} {y+down} L{x-8} {y+72} h-38 a10 10 0 0 1 -10 -10 v-52 a10 10 0 0 1 10 -10 Z" fill="#fffdf4" stroke="{INK}" stroke-width="1.6"/>'
-    return g+bun(x-28, y+30, .9)+text(x+22, y+30, p, 22)+tart(x-28, y+62, .9)+text(x+22, y+62, q, 22)
+def receipts(t, num):
+    s = Sheet(700, 220)
+    for x, count, word, total in ((40, 1, t['first'], 10), (370, 2, t['second'], 20)):
+        s.text(x + 145, 28, word, bold=True)
+        s.rect(x, 48, 290, 104, SAND, INK, 1.5, r=6)
+        for k in range(2 * count):
+            cake(s, x + 145 + (k - count + .5) * 64, 134, *((t['a'], APPLE) if k < count else (t['p'], PEAR)))
+        s.text(x + 145, 186, f"{total} {t['coins']}", size=18, bold=True)
+    return s
 
 
-# ---- 1: the stall
-b = ['<rect width="760" height="400" fill="#d6e4ea"/>', '<rect y="322" width="760" height="78" fill="#c9bfa9"/>', *(line(0, y, 760, y, '#b3a88f', 1.5) for y in (344, 370))]
-b += [f'<rect x="{x}" y="{y}" width="{w}" height="{322-y}" fill="{c}" stroke="#a79c86"/>' for x, y, w, c in ((-6, 60, 140, '#e6d6b8'), (134, 20, 170, '#dcc7a2'), (586, 40, 180, '#e6d6b8'))]
-b += [f'<rect x="{x}" y="{y}" width="30" height="40" fill="#9db7c4" stroke="#a79c86" stroke-width="2"/>' for x, y in ((628, 78), (698, 78))]
-b += [line(344, 130, 344, 322, WOOD, 8), line(556, 130, 556, 322, WOOD, 8), f'<rect x="380" y="24" width="140" height="62" fill="#fdfdfb" stroke="{WOOD}" stroke-width="6"/>', line(400, 86, 400, 104, WOOD, 5), line(500, 86, 500, 104, WOOD, 5)]
-b += [person(('clara', dict(coat='#b05f6d', hair='#8a5a2b')), 450, 372, 1.18, -1, 20)]
-b += [f'<path d="M{326+i*31} 104 h31 l{0} 36 a15.5 11 0 0 1 -31 0 Z" fill="{RED if i % 2 == 0 else "#fdf6e6"}" stroke="{INK}" stroke-width="1.2"/>' for i in range(8)]
-b += [f'<rect x="326" y="284" width="248" height="14" fill="#8a5a34" stroke="{INK}"/><rect x="336" y="298" width="228" height="86" fill="{WOOD}" stroke="{INK}"/>', *(line(x, 298, x, 384, '#8a5a34', 2) for x in (393, 450, 507))]
-b += [bun(350, 284, .85), bun(380, 284, .85), bun(365, 271, .85), tart(520, 284, .85), tart(550, 284, .85), tart(535, 271, .85)]
-b += [f'<g transform="rotate({a} {x} 280)"><rect x="{x-15}" y="{270}" width="30" height="13" fill="#fffdf4" stroke="{INK}"/></g>' for x, a in ((436, -5), (474, 6))]
-b += [person(('edmund', dict(coat='#8a6a3f', hair='#5a4632')), 52, 392, 1.05, 1, 25), person(('nell', dict(coat='#8a3b52', hair='#3b2a26')), 162, 392, 1.02, 1, -20), person(('officer', dict(coat='#2f5a8c', hair='#8d8a86')), 268, 392, 1.05, 1, 35)]
-b += [bubble(66, 142, 5, 5, 62), bubble(172, 40, 7, 3, 166, 196), bubble(270, 152, 6, 4, 276)]
-b += [person('alice', 610, 392, 1.03, -1, 30), person('oliver', 664, 392, 1.05, -1, 10), person(('dealer', dict(coat='#6b7280', hair='#4b5563', h=146)), 722, 392, 1.02, -1, 40)]
-save('1-stall.svg', 760, 400, b, 'A stall with buns, tarts, two receipts and an empty board above it. On the left three people each say two prices, five and five, seven and three, six and four; on the right stand Alice, Oliver and Percy')
+def nothing_new(t, num):
+    s = Sheet(700, 210)
+    rows = [[1, 1, 10]] * 3
+    done = stairs(rows)[0]
+    table(s, 180, 30, rows, num, 48)
+    s.text(160, 91, t['rep'], at='end', size=15)
+    s.text(160, 129, t['rep'], at='end', size=15)
+    s.arrow(364, 84, 420, 84, INK, 2.5)
+    table(s, 444, 30, done, num, 48, fill={(0, 0): PIVOT, **{(i, j): HOT for i in (1, 2) for j in range(3)}})
+    s.text(526, 172, t['new'], size=15)
+    s.text(526, 196, t['r'], bold=True)
+    return s
 
-# ---- 2: the line of answers and the line of changes that cost nought
-ox, oy, k = 122, 306, 25
-X, Y = (lambda x: ox+k*x), (lambda y: oy-k*y)
-b = [line(X(i), Y(-4), X(i), Y(11), '#eee6d4', 1) for i in range(-4, 12)]+[line(X(-4), Y(i), X(11), Y(i), '#eee6d4', 1) for i in range(-4, 12)]
-b += [arrow(X(-4), Y(0), X(11.6), Y(0), INK, 2), arrow(X(0), Y(-4), X(0), Y(11.6), INK, 2)]
-b += [text(X(i), Y(0)+20, i, 14) for i in (4, 6, 8, 10)]+[text(X(0)-9, Y(i)+5, i, 14, INK, 'end') for i in (2, 4, 6, 8, 10)]
-b += [line(X(-3.6), Y(3.6), X(3.6), Y(-3.6), GOLD, 4), line(X(-.8), Y(10.8), X(10.8), Y(-.8), BLUE, 4)]
-b += [arrow(X(0), Y(0), X(6)-6, Y(4)+4, GREEN, 4, 13), arrow(X(0), Y(0), X(1), Y(-1), INK, 3.5, 11), arrow(X(6), Y(4), X(7), Y(3), INK, 3.5, 11)]
-b += [f'<circle cx="{X(x)}" cy="{Y(y)}" r="7" fill="{GREEN if x == 6 else PAPER}" stroke="{INK}" stroke-width="2"/>' for x, y in ((5, 5), (6, 4), (7, 3))]+[f'<circle cx="{X(0)}" cy="{Y(0)}" r="5" fill="{INK}"/>']
-b += [text(X(x)+12, Y(y)-8, s, 17, c, 'start') for x, y, s, c in ((5, 5, '5, 5', INK), (6, 4, '6, 4', GREEN), (7, 3, '7, 3', INK))]
-b += [text(X(1.2), Y(9.6), 'x + y = 10', 17, BLUE, 'start'), text(X(-3.4), Y(-3)+4, 'x + y = 0', 17, '#8f6b12', 'start')]
-save('2-line.svg', 440, 426, b, 'Two parallel lines on squared paper, x plus y equals nought through the origin and x plus y equals ten above it; a green arrow leads from the origin to six, four, and a small arrow one to the right and one down is drawn on both lines')
 
-# ---- 3: the three fates
-b = [f'<rect width="760" height="318" fill="{PAPER}"/>']
-for f, (rows, sign, c) in enumerate((((('1', '0', '6'), ('0', '1', '4')), '1', GREEN), ((('1', '1', '0'), ('0', '0', '1')), '0', RED), ((('1', '1', '10'), ('0', '0', '0')), '∞', '#8f6b12'))):
-    x0 = 20+f*250; X, Y = (lambda x, x0=x0: x0+16+14*x), (lambda y: 206-14*y)
-    b += [f'<rect x="{x0}" y="14" width="220" height="292" rx="12" fill="#f6efdf"/>', f'<rect x="{x0+16}" y="38" width="188" height="168" fill="#fffdf4"/>', arrow(X(0), Y(0), X(13.4), Y(0), INK, 2), arrow(X(0), Y(0), X(0), Y(12.6), INK, 2)]
-    if f == 2: b.append(line(X(0), Y(10), X(10), Y(0), GOLD, 11, 'opacity=".75"'))
-    b.append(line(X(0), Y(10), X(10), Y(0), BLUE, 4))
-    if f == 0: b += [line(X(2.5), Y(11), X(8), Y(0), RED, 4), f'<circle cx="{X(6)}" cy="{Y(4)}" r="8" fill="{GREEN}" stroke="{PAPER}" stroke-width="2"/>']
-    if f == 1: b.append(line(X(0), Y(11.8), X(11.8), Y(0), RED, 4))
-    if f == 2: b += [f'<circle cx="{X(i)}" cy="{Y(10-i)}" r="4.5" fill="{GREEN}"/>' for i in range(1, 10)]
-    for i, r in enumerate(rows): b += [text(x0+36+j*32+(8 if j == 2 else 0), 246+i*32, v, 20) for j, v in enumerate(r)]
-    b += [line(x0+88, 226, x0+88, 286, INK, 2), text(x0+172, 272, sign, 46, c)]
-save('3-fates.svg', 760, 318, b, 'Three small charts with two lines each: the lines cross in one point, they are parallel, they lie on each other. Below each chart is the last table and the number of solutions: one, nought, infinitely many')
+def the_line(s, t, unit=34, x0=150, y0=385):
+    p = s.plane(x0, y0, unit, (0, 11), (0, 10), names=(t['x'], t['y']))
+    s.line(*p(0, 10), *p(10, 0), BLUE, 3)
+    return p
 
-# ---- the play, standing still
-b = [f'<rect width="420" height="300" fill="{PAPER}"/>']
-X, Y = (lambda x: 34+15*x), (lambda y: 224-15*y)
-b += [line(X(i), Y(0), X(i), Y(13), '#eee6d4', 1) for i in range(14)]+[line(X(0), Y(i), X(13), Y(i), '#eee6d4', 1) for i in range(14)]
-b += [line(X(0), Y(0), X(13), Y(0), INK, 2), line(X(0), Y(0), X(0), Y(13), INK, 2), line(X(0), Y(10), X(10), Y(0), GOLD, 10, 'opacity=".6"'), line(X(0), Y(10), X(10), Y(0), BLUE, 3.5)]
-b += [f'<circle cx="{X(i)}" cy="{Y(10-i)}" r="5" fill="{GREEN}"/>' for i in (2, 3, 4, 5, 6)]+[f'<circle cx="{X(7)}" cy="{Y(3)}" r="9" fill="{RED}" stroke="{INK}" stroke-width="1.5"/>']
-b += [f'<rect x="258" y="{y}" width="146" height="{h}" fill="#fffdf4" stroke="{c}" stroke-width="3"/>' for y, h, c in ((40, 56, BLUE), (120, 80, GOLD))]
-b += [bun(284, 76), tart(330, 76), text(380, 77, 10, 22), bun(284, 156), tart(330, 156), bun(284, 186), tart(330, 186), text(380, 172, 20, 22)]
-b += [line(50, 268, 370, 268, SOFT, 6), f'<circle cx="262" cy="268" r="11" fill="{BLUE}" stroke="{INK}"/>']
-save('play-still.svg', 420, 300, b, 'On the left a line on squared paper with a row of green dots and one red point; on the right two receipts, one with a bun and a tart for ten coins and one with two of each for twenty; below is a slider')
+
+def all_answers(t, num):
+    s = Sheet(700, 440)
+    p = the_line(s, t)
+    for x in (10, 7, 5, 0):
+        s.dot(*p(x, 10 - x), BLUE, 6.5)
+        s.text(p(x, 0)[0] + 12, p(0, 10 - x)[1] - 8, f"({x}{t['sep']} {10 - x})", at='start', size=15)
+    s.arrow(*p(7, 3), *p(6, 3), INK, 2, head=8)
+    s.arrow(*p(6, 3), *p(6, 4), INK, 2, head=8)
+    s.text(p(7.1, 0)[0], p(0, 3)[1] + 20, t['minus'], at='end', size=15)
+    s.text(p(6, 0)[0] - 8, p(0, 3.4)[1], t['plus'], at='end', size=15)
+    return s
+
+
+def between(t, num):
+    s = Sheet(700, 440)
+    p = the_line(s, t)
+    mid, out = mix(ALICE, OLIVER, .5), mix(ALICE, OLIVER, -.4)
+    s.line(*p(*ALICE), *p(*OLIVER), ORANGE, 6)
+    for point, word, r in ((OLIVER, t['oliver'], 7), (mid, t['mid'], 7), (ALICE, t['alice'], 7), (out, t['out'], 7)):
+        s.dot(*p(*point), INK, r)
+        s.text(p(point[0], 0)[0] + 14, p(0, point[1])[1] - 8, f"{word} ({num(round(point[0], 1))}{t['sep']} {num(round(point[1], 1))})", at='start', bold=True)
+    return s
+
+
+def long_step(t, num):
+    s = Sheet(700, 250)
+    done, places = stairs(THREE)
+    w, x, y = 74, 180, 60
+    s.rect(x + w + 1, y - 12, w + 6, 102, FREE, FREE, 2, r=6, opacity=.12)
+    table(s, x, y, done, num, w, 38, {(i, j): PIVOT for i, j in enumerate(places)})
+    for j, word in enumerate(t['cols']):
+        s.text(x + j * (w + 4) + w / 2 + (12 if j == 3 else 0), y - 24, word, size=15, bold=True)
+    s.path(f'M{x - 2} {y - 2}V{y + 40}H{x + 2 * (w + 4) - 2}V{y + 82}', stroke=INK, width=3)
+    s.arrow(x + w * 1.5 + 4, 188, x + w * 1.5 + 4, 156, INK, 2, head=9)
+    s.text(x + w * 1.5 + 4, 208, t['free'], bold=True)
+    s.rect(440, 194, 20, 20, PIVOT[0], opacity=PIVOT[1], r=3)
+    s.text(468, 210, t['pivot'], at='start', size=15)
+    return s
+
+
+def whole(t, num):
+    s = Sheet(700, 470)
+    p = s.plane(180, 388, 28, (-2, 12), (-2, 12), names=(t['x'], t['y']), step=2)
+    s.line(*p(-2, 12), *p(12, -2), GREY, 2, '6 6')
+    s.line(*p(0, 10), *p(10, 0), BLUE, 3)
+    for k in range(11):
+        s.dot(*p(k, 10 - k), BLUE, 6)
+    s.text(p(4.4, 0)[0] + 12, p(0, 6.4)[1], t['whole'], at='start', bold=True)
+    s.text(p(11, 0)[0] + 34, p(0, -1.4)[1] + 4, t['stop'], at='start', size=15)
+    s.text(p(-1.6, 0)[0] - 10, p(0, 10.8)[1], t['stop'], at='end', size=15)
+    return s
+
+
+def tree(t, num):
+    s = Sheet(700, 320)
+
+    def box(x, y, w, title, line, fill=SAND):
+        s.rect(x, y, w, 62, fill, INK, r=9)
+        s.text(x + w / 2, y + 27, title, bold=True)
+        s.text(x + w / 2, y + 48, line, size=14 if fill != '#fff' else 15)
+
+    s.rect(20, 20, 150, 62, SAND, INK, r=9)
+    s.text(95, 56, t['start'], bold=True)
+    box(220, 20, 200, *t['q1'], '#fff')
+    box(220, 136, 200, *t['q2'], '#fff')
+    s.arrow(174, 51, 216, 51, INK, 2)
+    s.arrow(424, 51, 492, 51, INK, 2)
+    s.text(456, 40, t['yes'], size=15)
+    s.arrow(320, 86, 320, 132, INK, 2)
+    s.text(332, 114, t['no'], at='start', size=15)
+    s.arrow(424, 167, 492, 167, INK, 2)
+    s.text(456, 156, t['yes'], size=15)
+    s.path('M320 202V277H486', stroke=INK, width=2)
+    s.arrow(480, 277, 492, 277, INK, 2)
+    s.text(332, 236, t['no'], at='start', size=15)
+    for y, end in ((20, 0), (136, 1), (246, 2)):
+        box(496, y, 184, *t['ends'][end])
+    return s
+
+
+PICTURES = [receipts, nothing_new, all_answers, between, long_step, whole, tree]
+
+
+def draw(lang, t, num):
+    for n, picture in enumerate(PICTURES, 1):
+        picture(t, num).save(f'{n:02d}', lang, t['titles'][n - 1])
+
+
+both(draw, TEXT)

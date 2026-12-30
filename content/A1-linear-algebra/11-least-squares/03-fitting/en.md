@@ -1,245 +1,187 @@
 ---
-title: The Line through the Errors
+title: The Straight Line through the Mistakes
+form: 2
 ---
 
-::: sofar
-**The story so far.** Five honest people have measured the new light on five nights. A lath on five elastic cords has found the line that is least wrong, and on Saturday it says 20. Oliver has drawn a circle round that number. But Yarrow, who keeps the nursery of young trees, has looked at the lath and asked why it has to be straight. Nothing that she knows grows like that.
+Henry had planted the tree himself, which made it hard to be angry with it. The observatory sits so deep in the hill that the grass looks in at its window, and the big telescope looks out just over the sill, $12$ centimetres above the ground. This spring it looked at Saturn, and Saturn stood so low over the southern hills that the telescope lay almost flat. Between the two there now stood a very young apple tree, two leaves on a thin stem, and every Sunday it stood a little higher.
+
+Henry had measured it for five Sundays, on his knees in the wet grass, and counted the weeks from the first one.
+
+| Week | 0 | 1 | 2 | 3 | 4 |
+|---|---:|---:|---:|---:|---:|
+| Height (cm) | 2 | 3 | 5 | 5 | 8 |
+
+![Figure 1. The apple tree on five Sundays, and the sill over which the telescope looks.](figs/01-en.svg)
+
+In which week would the leaves cover Saturn? To answer this one needs a rule that leads from the week to the height. But the five numbers do not climb evenly. In one week the tree grew two centimetres, in the next week nothing, and then three.
+
+## The unknowns are not what you think
+
+The simplest rule is a straight line: so much at the beginning, and then so much more in each week.
+
+$$y=a+bt$$
+
+At school $t$ and $y$ are the unknown letters. Here it is the other way round. The weeks $t$ and the heights $y$ stand in Henry's table, and nobody is looking for them. We are looking for $a$, the height at the start, and $b$, the growth in one week, which is called the slope of the line. (This $b$ is a single number and not a list of readings. The readings are called $y$ here.) Each Sunday gives one equation for these two:
+
+$$a=2,\quad a+b=3,\quad a+2b=5,\quad a+3b=5,\quad a+4b=8$$
+
+Two unknowns and five equations: no line obeys them all, for no line goes through all five dots. To choose the line whose misses have the smallest sum of squares is called **fitting a line**. The best one is the **regression line**.
+
+Oliver laid his ruler on the paper and found a line that goes exactly through three dots, $y=2+t$. No line touches more than three. He put his pencil away, for he did not see how anyone could beat three.
+
+![Figure 2. Oliver's line and the regression line. Each miss is measured straight up or down, and each has its square of paper.](figs/02-en.svg)
+
+| Week | Height | Oliver's line | Its miss | Regression line | Its miss |
+|---:|---:|---:|---:|---:|---:|
+| 0 | 2 | 2 | 0 | 1.8 | 0.2 |
+| 1 | 3 | 3 | 0 | 3.2 | −0.2 |
+| 2 | 5 | 4 | 1 | 4.6 | 0.4 |
+| 3 | 5 | 5 | 0 | 6.0 | −1.0 |
+| 4 | 8 | 6 | 2 | 7.4 | 0.6 |
+| **Sum of squares** | | | **5** | | **1.6** |
+
+The better line, $y=1.8+1.4t$, touches no dot at all. Oliver's line pleases three Sundays and forgets the last one, and the last one alone costs him four squares of paper out of five. We want a line that stays near all of them. To touch some of them is worth nothing extra.
+
+Why do we measure the misses straight up and down, and not by the shortest way to the line? Because it was certainly Sunday, but the height is not so certain. Grass is uneven, and a tree with two leaves droops when it is tired. The mistake is in the height, and so the miss is a height too.
+
+## Where the line comes from
+
+Alice did not try lines until one was good. She wrote the five equations as one table. Each Sunday has its row. The numbers beside $a$ form a column of ones, and the numbers beside $b$ form the column of the weeks.
+
+![Figure 3. The five Sundays as a matrix. The fit is a mixture of only two columns.](figs/03-en.svg)
+
+Now the problem is an old friend. There is a point with five coordinates, the heights $(2,3,5,5,8)$. There is a plane, made of all mixtures of the two columns. We look for the point of the plane that is nearest to the heights. For this the residual must stand at a right angle to both columns, and that gives the normal equations $A^{\mathsf T}A\hat{\mathbf x}=A^{\mathsf T}\mathbf y$:
+
+$$\begin{aligned}5a+10b&=23\\10a+30b&=60\end{aligned}$$
+
+The $5$ counts the Sundays, $10$ is the sum of the weeks, $30$ the sum of their squares, and $23$ the sum of the heights. In $60$ each height is multiplied by its week. Take the second equation and subtract the first one twice. That leaves $10b=14$. So $b=1.4$ and $a=1.8$.
+
+The tree grows $1.4$ centimetres a week, as far as a straight line can tell. The $1.8$ is what the line says for week $0$. Henry had measured $2$, and the line is allowed to disagree with him.
+
+## The pin in the middle
+
+Add up the misses of the regression line: $0.2-0.2+0.4-1.0+0.6=0$. This is no luck. One of the columns consists of ones, and the residual stands at a right angle to it. Its dot product with the ones is nothing but the sum of the misses.
+
+If the misses add up to $0$, then the five heights together are exactly as much as the five values of the line together. This is the first normal equation, $23=5a+10b$. Divide it by $5$, and it says $4.6=a+2b$. On the left stands the mean height, and on the right stands what the line says for week $2$, the mean week. So we can put a pin through the paper at $(2,\ 4.6)$. The best line goes through this pin, and we only have to turn it until the slope is right.
+
+![Figure 4. The regression line always goes through the mean point. Only the slope is still to be found.](figs/04-en.svg)
+
+Count weeks and heights from the pin, and one unknown is left, the slope. For one unknown there is one test, and it says $b\cdot10=14$:
+
+| Weeks from the mean | −2 | −1 | 0 | 1 | 2 | Sum |
+|---|---:|---:|---:|---:|---:|---:|
+| Height from the mean | −2.6 | −1.6 | 0.4 | 0.4 | 3.4 | 0 |
+| The two multiplied | 5.2 | 1.6 | 0 | 0.4 | 6.8 | 14 |
+| Weeks multiplied by themselves | 4 | 1 | 0 | 1 | 4 | 10 |
+
+So $b=14/10=1.4$ again. The Sundays far from the middle have more to say about the slope than the Sundays near it, just as one turns a gate by its end and not by its hinge.
+
+Oliver, who did not like to wait for Sundays, once measured the tree five times in one afternoon. He got $4.9$, $5.1$, $5$, $5.2$ and $4.8$. His dots stood exactly above each other. Every line through their mean point is then equally good, the steep ones too, because he had never seen the tree in any other week. The column of weeks was $(2,2,2,2,2)$, two times the column of ones, and the columns were not independent. For a line we need at least two different moments.
+
+![Figure 5. Five measurements at one moment. The height is known well, and the slope not at all.](figs/05-en.svg)
+
+## A curve that forgives nothing
+
+But trees do not grow with a ruler at their backs. Can the best curve be bent? Yes, and nothing in the method changes. For $y=a+bt+ct^2$ we give the matrix one more column, with the squares $0,1,4,9,16$. "Linear" does not mean that the picture is straight. It means that the unknown amounts $a$, $b$ and $c$ each stand alone, multiplied by known numbers and added up. A rule such as $y=a\cdot b^t$, for a thing that doubles and doubles, is not linear: there one unknown is multiplied by the other, and our two tests are not enough.
+
+Oliver was delighted. If one bend made the misses smaller, more bends would make them smaller still. He added $t^3$ and $t^4$, and then he had five columns for five Sundays, and his curve went through every dot. The sum of the squares was $0$. He said that mathematics had now nothing left to improve.
+
+![Figure 6. The line misses every dot. The curve with t⁴ meets every dot, and then it shoots out of the garden.](figs/06-en.svg)
+
+| Highest power | Sum of squares | It says for week 5 | It says for week 6 |
+|---|---:|---:|---:|
+| $t$ | 1.6 | 8.8 cm | 10.2 cm |
+| $t^2$ | 1.31 | 9.8 cm | 12.2 cm |
+| $t^3$ | 0.91 | 12.6 cm | 20.6 cm |
+| $t^4$ | 0 | 27 cm | 83 cm |
+
+On the next Sunday they all went out to look, and Henry knelt down in the grass. The tree was $9$ centimetres high.
+
+The sum of squares never grows when we add a power, because the old curves are still allowed. That does not make the new curve wiser. The heights contain the tree, but they also contain wet grass and tired leaves. With as many unknowns as Sundays, the curve learns all of it by heart, the mistakes too. This is called **overfitting**. A sum of squares of $0$ is no proof that the curve is good, for it only knows the Sundays that were used. A new Sunday knows better. So keep a few measurements back, and let them be the judge.
+
+## How far may one ask?
+
+::: {.verse}
+**The Tree That Went to the Moon**
+
+| A tree stood four weeks in its bed
+| And climbed from two to eight.
+| "Then it will reach the moon," he said,
+| "And I can give the date."
+|
+| He ruled his line through cloud and star,
+| He ruled it past the rain.
+| The moon was waiting, round and far,
+| And he ruled on again.
+|
+| Five hundred million years went by
+| And still his hand was steady.
+| The tree, eleven metres high,
+| Had stopped its growth already.
+|
+| A line can speak of weeks we knew
+| And maybe one week more.
+| But what a tree will later do
+| It has not seen before.
 :::
 
-Yarrow says good morning to her trees one after the other, and this takes until half past nine. After that it is the turn of the people.
+The date was correctly calculated. At $1.4$ centimetres a week the tree needs about $526$ million years. But the five Sundays say nothing about old trees. They cannot know that an apple tree stops growing. The further one goes from the measurements, the less they can promise, and no small sum of squares changes that.
 
-Oliver and Alice waited beside an upturned bucket. The bucket was taken, because Euclid had come early. The nursery begins at the foot of the north hill, and its last bed goes all the way up to the observatory, right under Henry's one low window. In that bed stood a willow. Five weeks ago it had been a stick. Now it had leaves, and it moved when nobody else did.
+Henry's question lies nearer. The line reaches the sill, $12$ centimetres, when $1.8+1.4t=12$, which is a little after week $7$. That is two or three Sundays away. He wrote "Saturn" on every night of the next two weeks, went on measuring, and promised the tree a better place before the winter. In the same way a doctor lays a line through the heights of a child, and an engineer through the lengths of a spring that carries more and more weight. They trust the slope, and beyond the last measurement they become careful.
 
-"And you," said Yarrow to the willow, "are the quickest of them all."
+## The road so far
 
-Beside it a stake was stuck in the ground. Each Wednesday Yarrow lays her hands on it, one flat above the other, until she is level with the top of the tree, and there she cuts a notch. The first time it had been two hands. Then three, five and five. Now she knelt down and counted again.
+![Figure 7. From five Sundays to a forecast.](figs/07-en.svg)
 
-"Eight," she said.
+::: {.verse}
+**What the Line Knows**
 
-![Figure 1. The last bed of the nursery, under the wall of the observatory. Beside the willow stands the stake with its five notches. The sill of the window is twelve hands above the ground.](figs/1-bed.svg)
-
-Oliver had thought about her question half the night. He took out his squared paper, made five marks, and laid his ruler on them as the lath would have wanted it. It started at 1.8 hands and rose by 1.4 each week. Then he looked at it with his head on one side.
-
-"It misses," he said. "It misses all *five* of them! This is the best line there is, and it doesn't touch one single mark." He held the paper up to Yarrow. "You're right. It shouldn't be straight."
-
-"I only asked," said Yarrow.
-
-## A curve without a mistake
-
-"A line has two numbers that I can choose," said Oliver. "Where it begins and how steep it is. With two numbers I can please two marks, and the other three are offended. So I'll take *five* numbers. Then I can please all of them."
-
-He wrote it down. One number stands alone. The next goes with $t$, then one with $t$ times $t$, and so on, up to $t$ taken four times. Each mark gave him one equation. Five equations for five numbers, and for once nobody disagreed with anybody. It took him all morning and four sheets of paper. Then he drew the curve with one long pull, and his tongue between his teeth.
-
-It went through the two. It went through the three, the five, the other five and the eight. The floor of its errors needed no tiles at all.
-
-"Not one mistake," said Oliver. He said it quite softly. After two days of people who were all a little wrong, it did him good.
-
-Alice followed the curve with a grass stalk. "Here at the beginning the tree gets *shorter*."
-
-"It had just been planted. Perhaps it was settling in."
-
-"And here again, in the fourth week."
-
-"It rained," said Oliver. "Look where it goes next!"
-
-He had drawn it on to Saturday. There the curve stood at thirteen hands and a bit.
-
-"Five hands in three days?" said Alice.
-
-"It once did none in a whole week, and then three. It goes in jumps. And now it jumps." He tapped on the paper. "The line can't know that. The line didn't even get *today* right."
-
-![Figure 2. The five marks of the willow. The straight line misses each of them. The curve of Oliver touches them all, and by Saturday it has climbed over the sill of the window. The numbers at the side are hands.](figs/2-curve.svg)
-
-The window beside them opened, and Henry looked out. "What is at thirteen hands?" he asked.
-
-"The top of this tree," said Oliver. "On Saturday."
-
-Henry turned pale. He measured from his sill down to the ground, and it was twelve. "But I need this window," he said. "On Saturday the moon comes up *there*." He pointed over the willow. "When I see its first edge, the dark hour is over, and I have to close the shutter before the light falls into the glass. The person at the telescope would see nothing for a quarter of an hour. I need the window down to its last finger."
-
-They all looked at the willow. It waved.
-
-"Couldn't we tie it down?" asked Alice.
-
-"A tree in its first summer isn't tied down," said Yarrow. "And it isn't cut for something that it hasn't done yet." She looked at Oliver's paper for a long time. She doesn't read many papers. "It can be moved, if it has to be. But then it has to be today. On Saturday there'll be four hundred people on this bed."
-
-"Are you certain?" she asked Oliver.
-
-"It goes through *all* of them," said Oliver.
-
-It was a good answer, but it belonged to another question. What would you have asked the curve before anybody fetched a spade? You may ask it now.
-
-::: {.play #willow-marks}
-![](figs/play-still.svg)
-
-**Ask it something that you know.** Choose how often the curve may bend, and see what it says for Saturday. Then cover the last mark with a hand. The curve is drawn again and does not know about the eight. What does it say for today? On paper: draw the first four marks, 2, 3, 5 and 5, at the weeks 0, 1, 2 and 3. Lay a ruler among them as fairly as you can and read it at week 4. Then draw a smooth curve through all four and follow it to week 4.
+| Go up or down from dots, and see
+| How large each paper square must be.
+| The line that needs the least is best,
+| And on the middle it will rest.
+| Add bend on bend, it meets each dot
+| And thinks it knows what it does not.
 :::
 
-## The spade
-
-It took them an hour.
-
-A willow of five weeks is a small thing above the ground. Below it is not. It had found the place where the rain from the dome runs down the wall, and one long red root had gone there straight. Yarrow dug with her hands at the end. She followed the root as far as the wall, and under the wall it did not let go.
-
-It tore with a very small sound, like a thread.
-
-Yarrow said nothing to the people. She said something to the tree, but they could not hear it. Alice held the wet sacking, and Oliver held the tree, so that its top would not touch the ground. It was lighter than he had thought.
-
-Frederick had come up the hill with a bag of clay on his shoulder. He stopped, and looked at the hole and at the tree. Then he put down the clay, went back down the whole hill, and came up again with the largest pot that he had. He did not say a word about it. He took out a small notebook and wrote something in it, and he drew the willow too.
-
-After that everybody had something to do somewhere else, and Alice and Oliver were alone with a hole in the ground and a stake that no longer belonged to anything.
-
-Alice was tired. She sat down beside the stake and leaned her hand on it, and her hand lay on the top notch.
-
-She looked at it. She looked at the four notches that were left.
-
-"Oliver," she said. "What would it have told us last Wednesday?"
-
-"What would what have told us?"
-
-"Your curve. Last week we'd only have had these four. You'd have had four marks and taken four numbers, and it would have gone through all of them. And you'd have been just as sure. What would it have said for *today*?"
-
-Oliver opened his mouth, and shut it again. He sat down with the paper on his knees. With four marks it was quicker. He did it once, and then again, from the other end. His ears had gone red.
-
-"Nought," he said.
-
-"Nought hands more?"
-
-"Nought hands. It says that today there's no tree here."
-
-They both looked at the pot. There it stood, eight hands high, with its leaves hanging down.
-
-"And the line?" asked Alice. "Give the line only the four marks too."
-
-He laid the ruler anew. It started at 2.1 and rose by 1.1. For today it said six and a half.
-
-"That's wrong too," he said. "By a hand and a half."
-
-"Yes," said Alice. "But it knows that there's a *tree*."
-
-![Figure 3. The last mark is covered with a hand, and both have to say what stands there today. The line says 6.5 and the curve says 0. The notch is at 8.](figs/3-covered.svg)
-
-## Learned by heart
-
-"I thought the curve understood the tree," said Oliver after a while, "because it had every answer right."
-
-"But you'd given it the answers," said Alice. "It's like somebody who learns the answers by heart, and then the teacher asks something else. You had five marks and five numbers. So it had to fit. It would have gone through five marks of anything. Through five potatoes." She pulled a leaf off the sacking. "The line hadn't enough numbers to learn it by heart. It had to leave something out. So it kept what was the same in all of them."
-
-He took the line through all five marks and put in Saturday. Four weeks and three days. He did not want to, but he did it.
-
-"Eight," he said. "Just as high as it is today. Four hands *under* the window."
-
-He got up and went to look for Yarrow, and Alice went with him, but he did the talking. "The tree wouldn't have been in the way," he said. "It was my curve. I asked it only what it knew already. I'm sorry."
-
-Yarrow was filling earth into the pot of Frederick. She went on until it was full.
-
-"I dug," she said. "You only drew." And then, because he was still standing there: "It's a willow. I don't promise you anything. Ask *it*, in a few days."
-
-On the way back Oliver stopped so suddenly that Alice ran into him. "The light!" he said. "The twenty! That's a line too. It misses four nails out of five." He was already feeling for his pencil. "What if it's the *line* that is wrong up there?"
-
-So he bent a curve through the five nails of Henry, one last time, and let it run on to Saturday.
-
-It said four hundred and twenty-two and a half fingers.
-
-"Once round the whole sky is a hundred and eighty," said Alice.
-
-"Then it's going to run round the sky twice by Saturday," said Oliver, "and then a good bit more. And last week it did seven fingers in four nights." He crumpled up the sheet, thought better of it, smoothed it out and wrote *by heart* on it. "I'll take the one that misses."
+Henry copied everything into the big book of the observatory. There the weeks are not counted from a tree. They are counted from the first night, thirty years ago, so his five Sundays were the weeks $1560$ to $1564$. Then he put the numbers into his calculating machine, a brass one with four little windows, to have the slope confirmed. The machine hummed, rattled, and put out its paper tongue. What had it swallowed? That is the next story.
 
 ## The mathematical secret
 
-Put a bar over a letter for the mean. The least squares line $y=a+bt$ through the marks $(t_i,y_i)$ is called the **regression line**, and there is a short rule for it:
+> **The regression line.** Let $(t_1,y_1),\dots,(t_m,y_m)$ be points, not all with the same $t_i$. The line $y=\hat a+\hat bt$ with the smallest sum $\sum(y_i-a-bt_i)^2$ is the only one with $A^{\mathsf T}A\binom{\hat a}{\hat b}=A^{\mathsf T}\mathbf y$, where the $i$-th row of $A$ is $(1,\ t_i)$.
+>
+> **Its formulas.** With the means $\bar t$ and $\bar y$:
+> $$\hat b=\frac{\sum(t_i-\bar t)(y_i-\bar y)}{\sum(t_i-\bar t)^2},\qquad \hat a=\bar y-\hat b\,\bar t$$
+> The line goes through $(\bar t,\bar y)$, and its residuals add up to $0$.
+>
+> **Curves.** For $y=c_0+c_1t+\cdots+c_dt^d$ the $i$-th row of $A$ is $(1,\ t_i,\ t_i^2,\ \dots,\ t_i^d)$. If at least $d+1$ of the $t_i$ are different, there is exactly one best curve. With exactly $d+1$ points at different $t_i$, it goes through all of them.
 
-$$b=\frac{\sum (t_i-\bar t)(y_i-\bar y)}{\sum (t_i-\bar t)^2}\qquad\qquad a=\bar y-b\,\bar t$$
+Read $\sum$ as "add up for all measurements", $\bar t$ as "the mean of the $t_i$", and the hat as "the best". The number $d$ is the highest power. It makes the curve more bent and does not make the problem harder in kind.
 
-It always goes through the mean point $(\bar t,\bar y)$, and its errors add up to nought. For the willow the mean point is $(2,\ 4.6)$, the slope is $14/10=1.4$, and so $a=4.6-2.8=1.8$.
+## Alice's notebook
 
-A curve is found in the same way. Its model is
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Unknowns $a$ and $b$ | The table is known, the line is looked for | Turn dots into equations |
+| Upright misses | Squares of paper on the dots | Compare two lines fairly |
+| Mean point | The pin through the paper | Find the line with one unknown less |
+| Different moments | Five Sundays, not one afternoon | Be sure that there is a slope |
+| More columns | A column for each power | Fit bent things with the same method |
+| Overfitting | The curve that learnt the wet grass by heart | Judge a rule by a new Sunday |
+| Range of a rule | The line near its five dots | Know how far a forecast may go |
 
-$$y=c_0+c_1t+c_2t^2+\dots+c_dt^d$$
+## Think about it
 
-It bends, but the unknown numbers $c_0,\dots,c_d$ stand in it only once and never multiplied by each other. So each mark gives one row $(1,\ t,\ t^2,\dots,t^d)$ of the table $A$, and the normal equations of yesterday do the rest. If there are at least $d+1$ different times, exactly one curve is best. With $d+1$ marks it touches all of them, *whatever they are*. That is why "no mistake" says nothing about the tree.
+1. Another tree is $1$, $2$ and $4$ centimetres high in the weeks $0$, $1$ and $2$. Find the pin and the slope.
+2. Henry's ruler was worn at its end, and each height is $2$ centimetres too small. What happens to $\hat a$ and $\hat b$ when he repairs all the numbers?
+3. A curve goes through all twelve points of a table, and its owner is proud. What do you ask him for?
 
-Each number more makes the errors on the old marks smaller, or leaves them as they are. The willow with its first four marks shows what one pays for it:
-
-| Numbers to choose | Squares on the four marks | It says for today |
-| --- | --- | --- |
-| 2 | 0.7 | 6.5 |
-| 3 | 0.45 | 5.25 |
-| 4 | 0 | 0 |
-
-The notch was at 8. A curve that learns the errors by heart too is called **overfitted**. The cure is that of Alice: keep some marks back, do not show them to the curve, and ask for them afterwards. And take many fewer numbers than marks.
-
-## Try it at home: cover the last one
-
-Write down something once a day for six days, always at the same hour: the height of a bean plant, or the temperature at the window. Fold the paper so that you cannot see the sixth day. Draw the fairest straight line for the first five, and also a smooth curve through all five of them. Let both say something about the sixth day. Then open the paper.
-
-## Puzzles
-
-1. A candle is 9 fingers high, an hour later 8, and after two hours 4. Find the regression line. When does it say that the candle is burnt down?
-2. Write 2, 3, 5, 5, 8 in a row. Under it write the steps from each number to the next, under that the steps of the steps, and so on, until only one number is left. Now let this last number stay the same for ever, and go on with the rows. How high does Oliver's curve make the willow in one week, and how high in two?
-3. The *line* of the willow rises by 1.4 hands each week. A hand is 10 centimetres, and the moon is about 384,400 kilometres away. When does the willow reach the moon? What do you say to somebody who believes it?
-
-::: answers
-**1.** The mean point is $(1,7)$. The slope is $\dfrac{(-1)\cdot 2+0\cdot 1+1\cdot(-3)}{2}=-2.5$, so the line is $9.5-2.5t$, and it is down to nought after 3.8 hours, that is 3 hours and 48 minutes. The errors are $-0.5$, $1$ and $-0.5$. **2.** The steps are 1, 2, 0, 3, then 1, −2, 3, then −3, 5, and then 8. If the 8 stays, the next height is 27 hands, and the one after it is 83. That is more than eight metres in two weeks. **3.** The line needs about 2,750 million weeks, or 53 million years. But no willow is that old. A line too is only good near its marks, and the further away you ask, the less it knows.
+::: {.answers}
+**Answers.** 1. The mean week is $1$ and the mean height is $7/3$. From the mean, the weeks are $-1,0,1$, so $\hat b=(-1\cdot1+0\cdot2+1\cdot4)/2=3/2$, and $\hat a=7/3-3/2=5/6$. (One may use the heights themselves here, because the weeks from the mean add up to $0$.) 2. Every height grows by $2$, and so does $\hat a$. The slope stays, because the differences stay. 3. For a thirteenth point that he did not use. And how many unknowns are in his curve? If there are twelve, it had to go through the points, whatever they were.
 :::
 
-## Where the story is not quite true
+## History notes
 
-Few willows grow by three hands in a week, and none by five in three days. Yarrow must have known that, and she could have said it louder. A real tree does not follow a straight line either. It starts slowly, then it is quick, and in the end it stops. And one covered mark is only one question, and one question can be answered by luck. Cover the nail of Friday on Henry's sheet, for example: the curve through the first four nails says exactly 8.5, and that is right. It is the same curve that wants to go twice round the sky. So people who do this in earnest cover many marks, one after the other.
-
-## On the landing
-
-They sat on the steps of the observatory. The window behind them was open. There was a very good view of the place where the moon would come up, and nobody was pleased with it.
-
-"I'd rather have been wrong by a hand and a half," said Oliver.
-
-"Next time," said Alice, and she gave him half of her bread. He wrote with the other hand.
-
-::: verse
-| I drew a line that went through none
-| and was ashamed of it.
-| I bent a curve through every one.
-| How perfectly it fit!
-|
-| I hid one mark beneath my hand
-| and asked them: what stands there?
-| The line was out, but close at hand.
-| The curve said: empty air.
-:::
-
-Henry came out and stood behind them. He coughed.
-
-"It was my window," he said. "I should have asked as well." Then he looked up at the dome, because that was easier. "Tomorrow you may give your line to the dome. It doesn't know any Mondays, I'm afraid. It has a clock of its own, and it has counted every night since its first one."
-
-"How many are there?" asked Alice.
-
-"A good many," said Henry.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Where the word comes from · A step back, among the peas**
-
-In 1875 Francis Galton gave packets of sweet pea seeds to seven friends. In each packet all the seeds had the same weight. The friends grew them and sent back the new seeds. Galton drew the weights of the daughters against those of the mothers, and they lay near a straight line that was not very steep. Large mothers had large daughters, but as a rule not quite so large. First he called this going back "reversion", and from 1885 "regression". The line has kept the name, also where nothing goes back at all.
-
-*Source: J. M. Stanton, "Galton, Pearson, and the Peas", Journal of Statistics Education 9 (3), 2001; Jeff Miller, "Earliest Known Uses of Some of the Words of Mathematics", letter R.*
-:::
-
-::: card
-**How it happened · A planet behind the sun**
-
-On 1 January 1801 Giuseppe Piazzi found a small new planet, Ceres. He could follow it only over nine degrees of its path. Then it went behind the sun, and nobody knew where to look for it afterwards. Several people made predictions. That of Carl Friedrich Gauss, who was twenty-four, was very different from the others. On 7 December the astronomer Zach found Ceres again, almost exactly where Gauss had said. Gauss had used least squares, but he did not say how he had done it. A path round the sun is an ellipse. It is no curve that bends as it likes, and so there are only a few numbers to choose.
+**A planet found again.** On 1 January 1801 Giuseppe Piazzi discovered the small planet Ceres. He could follow it over only nine degrees of its path before it disappeared behind the sun. Several astronomers predicted where it would come out again. The prediction of Carl Friedrich Gauss was very different from the others, and on 7 December Ceres was found almost exactly where he had said. He had used least squares, although he did not say so at the time. Our apple tree explains a part of this. A path around the sun may not bend as it likes. A few numbers describe it, and so a short piece, if it is measured with care, can already say a great deal.
 
 *Source: MacTutor History of Mathematics, "Johann Carl Friedrich Gauss".*
-:::
-
-::: links
-**Next tale:** 11.4, *The Shorter Way*. The clock of the dome has counted so many nights that a fine adding machine loses the answer.
-
-**Look back:** 11.2, *The Answer Nearest to the Truth*, where a lath on five cords found its line by itself, and 11.1, *One Rod, Three Lengths*, where each error got its square.
-
-**A postcard from the station P2** (The Weights and Doubts Office): *"Dear Oliver, we have two drawers for our numbers. We may look into the first one as often as we like. The second one is opened when we have finished guessing, and only once. The key is in the first drawer, and that was a mistake. Edmund & Sons, Doubts Branch."*
-
-**In the Math3 Handbook:** A1, section 11.3, definition `def:regression-line`, propositions `prop:regression-line` and `prop:lsq-vandermonde`, algorithm `alg:polyfit`.
-:::
