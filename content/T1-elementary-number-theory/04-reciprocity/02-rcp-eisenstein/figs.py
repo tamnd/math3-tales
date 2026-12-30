@@ -94,12 +94,12 @@ def parity(t, num):
     def cell(x, y, v, bold=False):
         s.rect(x, y, w, 36, EVEN if v % 2 == 0 else ODD, GREY if not bold else INK, 1.5, 6)
         s.text(x + w / 2, y + 24, f"{v}  {t['even'] if v % 2 == 0 else t['odd']}", size=15, bold=bold)
-    for x, words in zip(xs, t['head']):
+    for x, words in zip(xs, t['head'], strict=True):
         s.text(x + w / 2, 28, words, size=16, bold=True)
-    rows = [*SUMS, tuple(sum(c) for c in zip(*SUMS))]
+    rows = [*SUMS, tuple(sum(c) for c in zip(*SUMS, strict=True))]
     for i, row in enumerate(rows):
         y = 44 + i * 46 + (14 if i == 5 else 0)
-        for j, (x, v) in enumerate(zip(xs, row)):
+        for j, (x, v) in enumerate(zip(xs, row, strict=True)):
             cell(x, y, v, j in (0, 4) or i == 5)
         for x, sign in ((288, '+'), (420, '+'), (558, '=')):
             s.text(x, y + 25, sign, size=18, bold=True)
@@ -114,7 +114,7 @@ def shuffle(t, num):
     s = Sheet(700, 236)
     for k in range(1, 6):
         x = 150 + k * 90
-        for y, dy in ((56, -1), (180, 1)):
+        for y in (56, 180):
             s.add(f'<circle cx="{x}" cy="{y}" r="19" fill="{SAND}" stroke="{INK}" stroke-width="1.5"/>')
             s.text(x, y + 6, k, size=17, bold=True)
     for k, _, _, _, d, m in SEVEN:

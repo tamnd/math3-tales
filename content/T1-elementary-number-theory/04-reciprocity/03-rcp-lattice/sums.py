@@ -1,50 +1,47 @@
-"""Sums of T1 4.3: fifteen trees, a ditch, and two counts of one field."""
-from math import gcd
+"""T1 4.3: the field between the hills. A tree stands at each pair of whole numbers, and a rope divides them."""
+from math import gcd, sqrt
 
 
-def clicks(a, p): return [k*a//p for k in range(1, (p+1)//2)]
+def primes(bound):
+    return [p for p in range(2, bound) if all(p % d for d in range(2, int(p ** .5) + 1))]
 
 
-def opens(a, p): return a % p in {x*x % p for x in range(1, p)}
+def sign(a, p):
+    return 0 if a % p == 0 else 1 if a % p in {x * x % p for x in range(1, p)} else -1
 
 
-def field(p, q): return [(x, y) for x in range(1, (p+1)//2) for y in range(1, (q+1)//2)]
+def strokes(a, n):
+    """The strokes of the bell for steps of a on a dial with n marks, walk by walk."""
+    return [a * k // n for k in range(1, (n - 1) // 2 + 1)]
 
 
-def sides(p, q):
-    """Trees below, in and above the ditch p*y = q*x."""
-    f = field(p, q)
-    return sum(p*y < q*x for x, y in f), sum(p*y == q*x for x, y in f), sum(p*y > q*x for x, y in f)
+def field(p, q):
+    """The trees of the field for the dials p (columns) and q (rows): below, on and above the rope from the corner towards (p, q)."""
+    trees = [(x, y) for x in range(1, (p - 1) // 2 + 1) for y in range(1, (q - 1) // 2 + 1)]
+    return [t for t in trees if q * t[0] > p * t[1]], [t for t in trees if q * t[0] == p * t[1]], [t for t in trees if q * t[0] < p * t[1]]
 
 
-# the orchard
-assert clicks(7, 11) == [0, 1, 1, 2, 3] and sum(clicks(7, 11)) == 7 and clicks(11, 7) == [1, 3, 4] and sum(clicks(11, 7)) == 8
-assert sides(11, 7) == (7, 0, 8) and len(field(11, 7)) == 15 == 3*5 and 14//11 == 1
-assert not opens(7, 11) and opens(11, 7) and [n for n in range(1, 20) if 7*n % 11 == 0] == [11]
-assert len(field(13, 7)) == 18 and sides(13, 7) == (9, 0, 9)
-# the four Sundays and the fifth
-for p, q, w, h in ((5, 17, 2, 8), (13, 23, 6, 11), (5, 7, 2, 3), (73, 19, 36, 9)):
-    assert ((p-1)//2, (q-1)//2) == (w, h) and w*h % 2 == 0 and opens(p, q) == opens(q, p)
-# figure 3
-assert sides(5, 7) == (3, 0, 3) and sides(3, 7) == (2, 0, 1) and len(field(3, 7)) == 3
-# the whole law, for all pairs of odd primes below 100
-P = [p for p in range(3, 100) if all(p % d for d in range(2, p))]
-for p in P:
-    for q in P:
-        if p != q:
-            b, w, a = sides(p, q)
-            assert w == 0 and b == sum(clicks(q, p)) and a == sum(clicks(p, q)) and a+b == (p-1)//2*((q-1)//2)
-            assert opens(q, p) == (b % 2 == 0) and opens(p, q) == (a % 2 == 0)
-            assert (opens(p, q) == opens(q, p)) == ((p-1)//2*((q-1)//2) % 2 == 0) == (not p % 4 == q % 4 == 3)
-# the chocolate and the puzzles
-assert 3*5 % 2 == 1 and 4*6 % 2 == 0
-assert len(field(5, 7)) == 6 and not opens(5, 7) and not opens(7, 5)
-assert len(field(13, 17)) == 48 and 17 % 13 == 4 and opens(17, 13) and opens(13, 17) and (5-1)//2 == 2
-# the play: a straight ditch through the corner is fair for 6 by 3 and 6 by 5, never for 5 by 3 and 9 by 3
-def fair(m, n):
-    s = sorted({(y/x) for x in range(1, m+1) for y in range(1, n+1)})
-    return any(2*sum(y < (u+v)/2*x for x in range(1, m+1) for y in range(1, n+1)) == m*n for u, v in zip([0]+s, s+[99], strict=True))
+HERS, ROPE, HIS = field(11, 7)
+PAIRS = [(11, 7), (3, 7), (7, 5), (11, 5), (13, 7)]
+ROWS = [(p, q, (p - 1) // 2, (q - 1) // 2, sum(strokes(q, p)), sum(strokes(p, q)), sign(q, p), sign(p, q)) for p, q in PAIRS]
 
-
-assert [fair(*f) for f in ((5, 3), (6, 3), (6, 5), (9, 3))] == [False, True, True, False] and gcd(7, 11) == 1
-print('T1 4.3 ok')
+if __name__ == '__main__':
+    assert strokes(7, 11) == [0, 1, 1, 2, 3] and strokes(11, 7) == [1, 3, 4] and (len(HERS), len(ROPE), len(HIS)) == (7, 0, 8)
+    near = min(((abs(7 * x - 11 * y), x, y) for x, y in HERS + HIS))
+    assert near == (1, 3, 2) and 7 * 3 == 21 and 11 * 2 == 22 and 15 < 200 * 1 / sqrt(7 ** 2 + 11 ** 2) < 15.5
+    assert ROWS == [(11, 7, 5, 3, 7, 8, -1, 1), (3, 7, 1, 3, 2, 1, 1, -1), (7, 5, 3, 2, 3, 3, -1, -1), (11, 5, 5, 2, 4, 6, 1, 1), (13, 7, 6, 3, 9, 9, -1, -1)]
+    assert strokes(15, 9) == [1, 3, 5, 6] and strokes(9, 15) == [0, 1, 1, 2, 3, 3, 4] and 15 + 14 == 29 and 4 * 7 == 28
+    assert [len(x) for x in field(15, 9)] == [13, 1, 14] and field(15, 9)[1] == [(5, 3)] and 9 * 5 == 15 * 3 == 45
+    assert sum(strokes(9, 11)) + sum(strokes(11, 9)) == 20 == 5 * 4
+    for p in range(3, 60, 2):
+        for q in range(3, 60, 2):
+            if gcd(p, q) == 1:
+                below, on, above = field(p, q)
+                assert not on and len(below) == sum(strokes(q, p)) and len(above) == sum(strokes(p, q)) and len(below) + len(above) == (p - 1) * (q - 1) // 4
+                assert ((p - 1) * (q - 1) // 4 % 2 == 1) == (p % 4 == q % 4 == 3)
+                if p in primes(60) and q in primes(60):
+                    assert sign(q, p) == (-1) ** len(below) and sign(p, q) == (-1) ** len(above)
+    # the questions at the end
+    assert [len(x) for x in field(5, 3)] == [1, 0, 1] and sign(3, 5) == sign(5, 3) == -1
+    assert [len(x) for x in field(15, 5)][1] == 2 and field(15, 5)[1] == [(3, 1), (6, 2)]
+    print('ok')

@@ -1,240 +1,168 @@
 ---
 title: Two Counts Fill One Field
+form: 2
+quote: "I am not planting trees with her. I am planting trees. That she is there as well is her affair."
+by: "Pirrakarr, over his shoulder"
 ---
 
-::: sofar
-**The story so far.** The rope for the fourth bell is ready, but its keeper and the keeper of the bell have not spoken for eleven years. Pirrakarr's hall of eleven said no to her seven, and Quennadom's hall of seven said yes to his eleven. He only gives the rope away for a reason. Since yesterday they have half of one: a hall says no if its drum clicks an odd number of times, and yes if it clicks an even number of times. But the two drums stand on two hills. Between them there is a valley with an orchard. It is Tuesday, day 23, and the third bell has to ring at six.
+Nobody had mown the common field for eleven years, because each of the two keepers was waiting for the other to begin. The grass stood as high as Oliver. In the middle of it stood Pirrakarr with a spade, and he was not mowing either. Alice had shown him Quennadom's slate, on which there was one dot for each stroke of the bell, and it had turned out that he had a slate too.
+
+On his own dial with seven marks he had walked with steps of eleven. Three walks are half the way there, of $11$, $22$ and $33$ stones, and they go round the dial once, three times and four times. That makes $1+3+4=8$ strokes, an even number, and so $11$ is a square on his dial. An even number of strokes means a square and an odd number means none: this was yesterday's lemma, and it holds as long as the steps are odd. On her slate were seven dots, an odd number, and $7$ is no square on hers.
+
+A dot on a slate can be wiped off by any sleeve. Pirrakarr wanted something that would stay, and proposed a tree for each dot. Before he had finished the sentence, they heard a second spade beyond the fog, on the western side of the field.
+
+If two people who do not speak plant their trees in one field, how do they keep out of each other's way?
+
+## Two slates, one field
+
+Her slate has the number of the walk along the bottom, from $1$ to $5$, and the strokes going up. The highest dot stands at $3$. His slate has three walks, and his strokes go up to $4$. So the two slates do not have the same shape. But the children had seen what to do on the evening before, when Oliver turned the slate on its side: his walks are counted upwards, along the side of the field, and his strokes go to the right.
+
+Then all dots fit in a field with five columns and three rows. Hers has room for $5$ walks and as many as $3$ strokes, and his has room for $3$ walks and as many as $5$ strokes. That is always so. A walk that takes less than half of the steps round the dial makes less than half as many strokes as there are stones in one step.
+
+![Figure 1. Her slate, and his slate turned on its side. Each has places for five columns and three rows.](figs/01-en.svg)
+
+Oliver was worried. Seven trees and eight trees, planted by two people who refuse to look at each other: he expected the spades to meet, some places to get two trees and others none.
+
+## A rope across the field
+
+To see what happens, take one place, the third column and the second row. Does a tree of hers belong there? Walk $3$ on her dial is $3\cdot7=21$ stones long. A second stroke needs $2\cdot11=22$ stones. She is one stone short, so there is no second stroke, and no tree of hers. And his? Walk $2$ on his dial is $2\cdot11=22$ stones long. A third stroke needs $3\cdot7=21$ stones. He has them, and one to spare. So the tree is his.
+
+Both have compared the same two numbers! At column $x$ and row $y$ the question is always which of $7x$ and $11y$ is greater. If $7x$ is greater, the bell on her dial has rung $y$ times by the end of walk $x$, and the tree is hers. If $11y$ is greater, it is his. No tree can be claimed by both, and none can be forgotten, unless the two numbers are equal somewhere.
+
+| Row, from the top | 1 | 2 | 3 | 4 | 5 |
+|:---|:---:|:---:|:---:|:---:|:---:|
+| $y=3$: compare $33$ with | 7 his | 14 his | 21 his | 28 his | **35 hers** |
+| $y=2$: compare $22$ with | 7 his | 14 his | 21 his | **28 hers** | **35 hers** |
+| $y=1$: compare $11$ with | 7 his | **14 hers** | **21 hers** | **28 hers** | **35 hers** |
+
+Pirrakarr is a rope maker, and he saw it in his own way. The places where $7x=11y$ lie on a straight line. It begins in the corner, at $(0,0)$, and leads to $(11,7)$, far beyond the field. He drove in a peg and stretched a rope. Everything to the right of the rope and below it is hers, and everything above it is his.
+
+![Figure 2. The field with fifteen trees. Those below the rope belong to Quennadom, those above it to Pirrakarr. The rope runs on towards the point (11, 7).](figs/02-en.svg)
+
+In so narrow a field, said Oliver, the rope must run into some tree. It does come close. The trees stand two metres apart, and the rope passes the trunk at $(3,2)$ at a distance of fifteen centimetres. But it touches none, and it cannot. A tree on the rope would have $7x=11y$. Then $11$ would divide $7x$, and because $11$ is prime and does not divide $7$, it would divide $x$. There are only the columns $1$ to $5$.
+
+::: {.verse}
+**The Rope**
+
+| The rope set out at break of day
+|   to cross a field of trees.
+| It did not push a branch away
+|   or say, "Excuse me, please."
+|
+| The third tree saw it coming, too,
+|   with not much room to spare.
+| It held its breath and let it through
+|   and never turned a hair.
+|
+| "Now all of you upon my right
+|   and all upon my left
+| are hers and his. And so, good night,
+|   for no one is bereft."
 :::
 
-They rolled the drum down into the valley, with the whole rope on it. It clicked all the way. Nobody counted, except for two people, and they got the same number and shook hands.
+## Fifteen
 
-At the bottom one could see nothing. The fog was so thick that Euclid was a cat only as far as the shoulders. Somewhere water was trickling. There was a smell of wet leaves, and there was a sound.
+By evening the field was full. On both sides they had planted with their backs to the rope, and neither had said a word, except that Pirrakarr remarked to his spade that somebody was digging late. Seven trees stood below the rope and eight above it. Together they filled the field exactly, five columns of three:
 
-*Snip.*
+$$7+8=5\cdot3=15.$$
 
-Pirrakarr stopped. He held on to the drum as if it might run away. "That's her," he said in a low voice. "She prunes on Tuesdays. So do I."
+Alice looked at this for a while. Fifteen is odd. So the two counts cannot both be even, and they cannot both be odd. One is even, and that is a square. One is odd, and that is none. This is the quarrel of the two hills, and nobody had to know which squares there are on either dial. One only had to know the size of the field.
 
-"Together?" asked Alice.
+And now the numbers $7$ and $11$ can go. Take any two different odd primes $p$ and $q$.
 
-"At the same time."
+- **The strokes.** The bell for steps of $q$ on the dial of $p$ says whether $q$ is a square there, by even or odd. The bell for steps of $p$ on the dial of $q$ says it for $p$.
+- **The trees.** The strokes of the first bell are the trees below the rope from the corner towards $(p,q)$, and those of the second bell are the trees above it. No tree stands on the rope.
+- **The field.** So the two numbers of strokes add up to the number of all trees, $\frac{p-1}2\cdot\frac{q-1}2$.
 
-*Snip*, it said behind the fog.
+If this number is even, both counts are even or both are odd, and the two answers agree. If it is odd, they are opposite. That is the law of quadratic reciprocity, the whole of it, for all primes at once. What was a pattern in a table two days ago is now proved, and with a spade.
 
-"This is the ditch," said Pirrakarr. It was as wide as a table and had a plank over it. "On this side are my pears. Over there are her quinces. The field belonged to our grandparents, to all four of them, and when they had enough of each other they dug the ditch. It goes in at the corner over there, and then straight through. The same for each, they said." His beard got wet, and he wrung it out. "There were fifteen trees. I've got seven."
+![Figure 3. From the bell to the law, in three steps.](figs/03-en.svg)
 
-"And she's got eight?" said Oliver.
+Professor Abel took off his hat to the field. The corners and trees of such a field, the points whose two coordinates are whole numbers, are called **lattice points**, he said, and to count them is one of the oldest tools there is for reasons of this kind.
 
-"I've had it counted. By the postman."
+## Who was to blame
 
-"Then there's one missing on your side."
+For eleven years each hill had known who had begun the quarrel. Now one could look it up.
 
-"*Missing*," said Pirrakarr. "In the year of the seven! A coincidence, I suppose?"
+| Columns, dial of | Rows, dial of | Field | Below and above the rope | The two answers |
+|:---:|:---:|:---:|:---:|:---|
+| 11 | 7 | $5\cdot3=15$ | 7 and 8 | no and yes |
+| 3 | 7 | $1\cdot3=3$ | 2 and 1 | yes and no |
+| 7 | 5 | $3\cdot2=6$ | 3 and 3 | no and no |
+| 11 | 5 | $5\cdot2=10$ | 4 and 6 | yes and yes |
+| 13 | 7 | $6\cdot3=18$ | 9 and 9 | no and no |
 
-![Figure 1. The orchard in the valley. On this side of the ditch there are pears, and on the other side somebody is pruning quinces.](figs/1-valley.svg)
+A product is odd only if both factors are odd. So the answers are opposite only if both sides of the field are odd, and a side $\frac{p-1}2$ is odd exactly when $p$ leaves $3$ on division by four. That is where the strange three came from. Neither Pirrakarr nor Quennadom was to blame. It was the shape of the field.
 
-## By messenger
+![Figure 4. The fields of the five pairs. Only an odd number of columns with an odd number of rows gives an odd number of trees.](figs/04-en.svg)
 
-"You go over," said Pirrakarr to the children. "You're allowed to. Ask her what she's done with my tree. And tell her that I'm not here."
+The table also shows what the field does not say. For $5$ and $7$ it says "agree", and for $5$ and $11$ it says "agree" too, but the first pair agrees on no and the second on yes. To know which, one has to count at least one of the two heaps.
 
-The plank bent a little. On the other side stood a ladder in the fog, and on the ladder stood a broad woman in a green dress and a yellow headscarf, with a pair of scissors that would have been large enough for a sheep.
+## A tree on the rope
 
-"Is that the one with the drum?" asked Quennadom. "He's got to oil it. One hears it up to my kitchen."
+Where did we use that the numbers are primes? Once for the lemma of the bell, and once for the rope. Let us take a field for dials with $15$ and $9$ marks, seven columns and four rows, and stretch the rope from the corner towards $(15,9)$. At $(5,3)$ stands a tree, for $9\cdot5=45=15\cdot3$, and the rope runs through the middle of its trunk. The bell of the one dial claims this tree, and the bell of the other claims it as well. They count $14$ and $15$ strokes, together $29$, and the field has $28$ trees.
 
-"He says that he isn't here," said Alice.
+![Figure 5. A field for 15 and 9 marks. The rope hits the tree at (5, 3), since 15 and 9 have the common factor 3.](figs/05-en.svg)
 
-"That's all right. I'm not here either." She pushed the scarf back over one ear with the handle of the scissors, and one saw that she did this when she wanted to hear something properly. "What does he want?"
+Both numbers contain the factor $3$, and that is why the rope reaches a crossing of rows and columns too early. For $11$ and $9$ nothing of the kind happens, although $9$ is not prime, and the count of the trees is right again: $5\cdot4=20$. So for the field it is enough that the two numbers have no common factor. Whether the bell on a dial with nine marks still knows anything about squares is a different matter, and we shall come to it.
 
-"His tree. The eighth one."
+## The road so far
 
-*Snip*, said the scissors, and a branch fell down that had perhaps not been meant at all. "Tell him that I have eight, because there *are* eight on my side. And if there are only seven over there, he has stolen one from himself. So that I look like a thief."
+![Figure 6. The road so far.](figs/06-en.svg)
 
-They told him. He had to sit down on the drum. "From *myself!*" he said. "Tell her that one can't steal from oneself. Tell her that I'd have noticed."
+::: {.verse}
+**Back to Back**
 
-They went to and fro like this seven or eight times. The professor had sat down on the middle of the plank, with one leg on each side of the ditch, and each time he lifted his hat politely. After the last time they each knew all about a dispute over a jam jar, and there was not one tree more.
-
-"There must be a hole," said Alice. "If somebody has dug it up, there's a hole. Or a stump."
-
-They looked for it for an hour. They crawled from trunk to trunk with one hand on the ground, he on this side and she on that. Oliver found a glove. Alice found the postman's pencil. There was no hole. The grass between the trees was so old that nobody could have dug there for a hundred years.
-
-"Eleven o'clock," said Pirrakarr. "At one I must go, or there'll be no bell."
-
-## The staircase
-
-Because one could see nothing, Alice paced it off. She began in the corner where the ditch came in, and she went along the lower edge of the field, always along the feet of the trees, and at each fifth step she turned off and walked up into the row until she got wet feet.
-
-At the first place there was no tree at all before the water. At the second there was one. At the third there was one. At the fourth there were two.
-
-She stood still. She did not go to the fifth. "Three," she said into the fog.
-
-"How d'you know?" called Oliver.
-
-"Because it's my *beans!* Nothing, one, one, two, three! It's what I laid on your table yesterday, Mr. Pirrakarr. It's the drum!" She ran to the fifth row, and there were three pear trees and then the ditch, and she ran right into it. "Your trees *are* the clicks," she called from below. "One tree for each click!"
-
-"Of course," said Pirrakarr. "I told you that I knew rows like that."
-
-"But *why?*"
-
-He thought about it. "Between my trees it's seven one way for each eleven the other way," he said. "That's how the ditch runs. My grandfather laid the string from the corner, eleven paces along and seven up."
-
-She climbed out and shook herself, and then she drew it for herself on the wet lid of the drum. At the first tree place the ditch has not climbed as high as one row. At the second place it has climbed one full row and a bit more. A tree is standing there, and the bit does not count. "At place two the ditch is two sevens high, and each row is an eleven. So how many elevens go into fourteen? One! It isn't *like* the drum. It asks the same thing."
-
-"Then hers must be..." Oliver did not finish the sentence. He was over the plank already. He did not walk along the lower edge, but up the side, where her rows began. From there he went straight in till he had water in his shoes. *One.* In the second row: one, two, *three.* In the third: *four.*
-
-"Mistress Quennadom!" he called up into the ladder. "If you've got a drum with seven spans, and you wind up an eleven, how often does it click?"
-
-"Once," said the ladder.
-
-"And with twenty-two? And thirty-three?"
-
-"Three times. And four. Why?"
-
-"Because those are your quinces," said Oliver.
-
-![Figure 2. The orchard from above. Below the ditch are his clicks, column by column. Above it are her clicks, row by row. The black dot is the trunk.](figs/2-orchard.svg)
-
-## Nobody has taken a tree
-
-He came back over the plank and trod on the professor's coat. He sat down beside Pirrakarr on the drum. For a while he only moved his lips.
-
-Look at the picture before you read on. Seven and eight trees. How would one have to dig the ditch, from the same corner, so that both have the same number?
-
-"How many rows are there?" asked Oliver.
-
-"Three," said Pirrakarr. "With five in each."
-
-"And there's no tree standing *in* the ditch?"
-
-"In the water? A pear?"
-
-"It can't either," said Alice, who was wringing out her skirt. "For that seven times a place would have to be some full elevens. That only happens at place eleven, and the field ends at five."
-
-"So each tree is on one side or on the other," said Oliver. "All fifteen. And fifteen's odd." He turned to Pirrakarr. "You can dig as you like. If you've got seven, she's got eight. If you've got nine, she's got six. One of you's *always* got an even number and the other an odd one. You can't share out fifteen trees fairly. There isn't one missing. There's never *been* one."
-
-*Snip*, it said behind the fog. Then it did not say anything more.
-
-"One can't cut a pear tree in half," said Pirrakarr slowly.
-
-"And that's the reason," said Oliver, and now he had got up. "That's it, the whole one! Your clicks and her clicks, that's *all* the trees, and there are fifteen. Yours were seven. Odd, so no. Then hers *must* be even. So her hall *has* to say yes. She couldn't do anything about it. If she'd said no, she'd have lied!"
-
-"And with the thirteen?" asked Alice at once. "In place of the eleven. Then six trees would stand in each row. Three times six, eighteen. That's even. Then you're either both odd or both even."
-
-"And we'd say the same." It was Pirrakarr who had said it. He was looking at his hand, on which he had counted. "Five and seventeen, two by eight. Thirteen and twenty-three. Five and seven. Seventy-three and nineteen. All even." He was going through four Sundays. "And the fifth time it was five by three."
-
-"It only comes out odd if both sides are odd," said Oliver. "Five by three. Then both back doors are shut. It's *that*. That's the threes over four."
-
-![Figure 3. Three more fields. If one of the two sides is even, there is an even number of trees, and both hear the same. Only one by three is odd.](figs/3-fields.svg)
-
-::: {.play #fair-ditch}
-![](figs/play-still.svg)
-
-**The fair ditch.** Choose a field and turn the ditch until both have the same number of trees. No tree may stand in the water. If you think that it cannot be done, say so. On paper, draw five by three dots, lay a ruler on the corner in the lower left, one step outside of the dots, and turn it.
+| One planted seven, one planted eight,
+|   and neither turned a head.
+| "Somebody's digging rather late,"
+|   was all that either said.
+|
+| But five times three is odd, and so
+|   one heap must odd remain,
+| the other even: yes and no,
+|   and no one need complain.
 :::
 
-"Tell her," said Pirrakarr, and then he said nothing for such a long time that Alice thought he had forgotten it. "Tell her that she can keep the eighth one."
+The next morning a quince lay on Pirrakarr's side of the rope. He looked at it for some time, and said that it must have rolled. The field is level.
 
-Alice went over the plank. She came back.
-
-"She says that it always was hers. But she says it more softly."
-
-## Over the ditch
-
-At half past twelve the rope went over the ditch. Pirrakarr stood on this side and let it off the drum, ell by ell. On the other side somebody was pulling. One saw only a rope that went off into the fog by itself, quite evenly, and sometimes it stopped for a moment. Then he stopped too.
-
-"She pulls well," he said once. He said it to the drum.
-
-When the last ell had gone over, he let go of the end only after somebody had pulled a second time. Then he put the empty drum on its edge. It was a quarter past one, and he had to be at the top at six. "She has to take it through the large hall," he said to Alice. "Gate 219. I believe it now. Two rows of trees have told me." He nodded to the fog, just in case, and rolled off.
-
-One could hear him for a long time. *Click. Click. Click.*
-
-"He hasn't oiled it," said Quennadom.
+He was not altogether content. He admitted that the trees prove the law. But a tree, he said, does not tell you why two dials should know of each other. It only tells you that the numbers come out. He would like a reason that one can hear. Is there a proof in which nobody counts anything, and in which the squares of a dial speak all at once?
 
 ## The mathematical secret
 
-Let $p$ and $q$ be two different odd primes, $h=\frac{p-1}{2}$ and $k=\frac{q-1}{2}$. We plant a tree at each point $(x,y)$ with whole numbers $1\le x\le h$ and $1\le y\le k$. Such points are called **lattice points**, and there are $hk$ of them. The ditch is the line $py=qx$ from the corner.
+> **Lattice point:** a point $(x,y)$ whose coordinates are both integers.
+>
+> **Two counts fill a rectangle:** let $p$ and $q$ be odd positive integers without a common factor, $h=\frac{p-1}2$ and $k=\frac{q-1}2$. Then
+> $$\sum_{x=1}^{h}\Bigl\lfloor\frac{qx}p\Bigr\rfloor+\sum_{y=1}^{k}\Bigl\lfloor\frac{py}q\Bigr\rfloor=h\cdot k.$$
+>
+> **Proof of the law:** let $p$ and $q$ be different odd primes, and call the two sums $T_1$ and $T_2$. By Eisenstein's lemma $\left(\frac qp\right)=(-1)^{T_1}$ and $\left(\frac pq\right)=(-1)^{T_2}$. So
+> $$\left(\frac pq\right)\left(\frac qp\right)=(-1)^{T_1+T_2}=(-1)^{\frac{p-1}2\cdot\frac{q-1}2}.$$
 
-*No tree stands in the ditch.* If $py=qx$, then $p$ divides $qx$, so it divides $x$. But $x$ is smaller than $p$.
+The symbol $\left(\frac pq\right)$ is no fraction. It is $1$ if $p$ is a square on the dial of $q$, and $-1$ if it is not. The brackets $\lfloor\ \rfloor$ drop everything after the whole number, so $\bigl\lfloor\frac{qx}p\bigr\rfloor$ is the number of trees in column $x$ below the rope.
 
-*The pears.* Below the ditch over the place $x$ stand the trees with $y<\frac{qx}{p}$. There are $\left\lfloor\frac{qx}{p}\right\rfloor$ of them. That is one tree for each click of the drum of $p$. *The quinces.* Above the ditch in row $y$ there are $\left\lfloor\frac{py}{q}\right\rfloor$ trees, the clicks of the drum of $q$. Each tree is on one side, and therefore
+## Alice's notebook
 
-$$\sum_{x=1}^{h}\left\lfloor\frac{qx}{p}\right\rfloor+\sum_{y=1}^{k}\left\lfloor\frac{py}{q}\right\rfloor=hk .$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Two slates, one turned | Walks along the bottom, walks up the side | Puts two counts into one field |
+| $7x$ or $11y$ | Who has one stone to spare | Gives each tree to exactly one keeper |
+| The rope | It passes a tree at fifteen centimetres | No tree is claimed twice, because $11$ is prime |
+| $T_1+T_2=hk$ | $7+8=15$ | Proves the law |
+| Odd times odd | The shape of the field is to blame | Explains the case of the two threes |
+| A tree on the rope | Two bells ring for one trunk | Shows what a common factor destroys |
 
-By Eisenstein's lemma the first sum decides about $\left(\frac qp\right)$, and the second one about $\left(\frac pq\right)$. So
+## Think about it
 
-$$\left(\frac qp\right)\left(\frac pq\right)=(-1)^{hk}=(-1)^{\frac{p-1}{2}\cdot\frac{q-1}{2}} .$$
+1. Draw the field for the dials with $5$ and $3$ marks. How many trees are there, whose are they, and what do they say about $3$ and $5$?
+2. Quennadom knows that the field for $13$ and $7$ has $18$ trees and that $9$ of them are hers. What does she know about the answer on the other hill? Which of the two numbers did she need exactly?
+3. Take the dials with $15$ and $5$ marks. How many trees stand on the rope now? Why can one see this without a drawing?
 
-This is the law of quadratic reciprocity, and now it is proved. The strange exponent is the number of trees. It is odd only if both sides of the field are odd, and that is so when $p$ and $q$ both leave 3 on division by 4.
-
-For $p=11$ and $q=7$ the equation says $7+8=15$.
-
-## Try it at home: sharing chocolate
-
-Take a bar of chocolate with three rows of five pieces. Two people may share it, with a straight cut or a crooked one, as long as no piece is broken. Can it be fair? Now try with a bar of four rows of six. One needs no ruler for this, and no patience. One multiplies once. Then somebody has to eat the fifteenth piece. That is the part of mathematics that is done best by two people who are speaking to each other.
-
-## Puzzles
-
-1. Draw the field for the halls 5 and 7. How many trees are on each side of the ditch? What do both hear?
-2. How many trees has the field for 13 and 17? What follows from this, and what does not?
-3. Is there a field with an odd number of trees for the halls 5 and 23? Say it without a drawing.
-
-::: answers
-**1.** The field has 2 by 3 trees. Three are below the ditch and three are above it. Both numbers are odd, so both hear a no. **2.** There are 6 by 8, so 48. The number is even, so both say the same. It does not say if it is a yes or a no. For this one has to count one side, or look: 17 in the hall of 13 is a 4, and that is a yes. **3.** No. 5 gives 2, and two rows are always an even number.
+::: {.answers}
+**Answers.** 1. It has two columns and one row, so two trees. One is below the rope, $3\cdot2>5\cdot1$, and one above it, $3\cdot1<5\cdot1$. Both counts are $1$ and odd, so $3$ is no square on the dial of $5$, and $5$ is none on the dial of $3$. 2. The other $9$ trees are his, an odd number, so his answer is no, like hers. She needed neither number exactly. It is enough to know that $18$ is even and that her heap is odd. 3. Two, at $(3,1)$ and $(6,2)$. The rope towards $(15,5)$ is also the rope towards $(3,1)$, since both numbers can be divided by $5$. So it meets a tree every three columns, and the field has seven columns.
 :::
 
-## Where the story is not quite true
+## History notes
 
-No grandfather digs a ditch eleven along and seven up just so that his grandson can lose a tree to it eleven years ago. That is luck of the kind that one only finds in tales. But that two people count the same field from two sides, and each of them is sure that the other one cheats, does not need any fog.
+**Three pages with a picture.** The rope and the field are from Gotthold Eisenstein. In 1844 he printed a "geometrical proof" of the law for quadratic residues in a mathematical journal in Berlin, and it is three pages long. He turned twenty-one in that year and had been a student since the autumn before. Gauss had counted in the same way before him, without a drawing. Eisenstein was often ill and died at the age of twenty-nine. About his childhood he told this: "As a boy of six I could understand the proof of a mathematical theorem more readily than that meat had to be cut with one's knife, not one's fork." The knife that cut this field in two is a straight line.
 
-## On the landing
-
-They sat in Quennadom's kitchen on the fourth hill, and the rope lay in the yard and dripped. It was a tidy kitchen. On the shelf were eleven jars of quince jam. One of them had no lid. There was a saucer on it.
-
-"I believe you about the trees," said Quennadom. "You're nice children, and it's a nice thought." She stirred her tea. "But I haven't *seen* it, with this fog. And to be honest, I don't care much for seeing. Seeing is what *he* does."
-
-Oliver hummed what he had sung on the way up, because it was a steep way.
-
-::: verse
-| Five trees along and three trees deep,
-| a ditch runs through from end to end.
-| Fifteen are more than two can keep
-| in equal halves, not foe, not friend.
-:::
-
-It struck six. First came the first bell, far away. Then the second. Then there was a pause, and in the pause Quennadom put down her spoon and pushed the scarf back from her ear. The third bell rang. It was a round, brown note, and it came a little bit too fast.
-
-"He's running," she said. "He was late." She listened until there was nothing left of it. "And he's pulling too hard again."
-
-She pushed the scarf forward.
-
-"Tomorrow I'll show you something that one can *hear*," she said. "I've got a hall with five gates. If one sings in it properly, it answers with all the gates at once. And one can hear how large it is."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · Eight ways to one law**
-
-Carl Friedrich Gauss had the first complete proof of this law in 1796. He was not content with it. In the course of his life he found eight, and he published six. Not that he doubted the law. He was looking for laws of the same kind for cubes and fourth powers, and he hoped that one of the proofs could be carried over. He writes in 1818 that he had looked for such a method for years. With this proof, the sixth, he said goodbye to the squares. The proof with the drum comes from his third one, and Gotthold Eisenstein made it simpler.
-
-*Source: S. Wright, "Quadratic Residues and Non-Residues: Selected Topics", arXiv 1408.0235, chapter 3.*
-:::
-
-::: card
-**At work today · A ditch in the computer**
-
-A drawing machine can only set dots in rows and columns, like trees in an orchard. How does it draw a straight line that goes between them? It asks at each place on which side of the line the next dot lies. In 1962 Jack Bresenham worked in a computer laboratory of IBM in San Jose. A plotter was connected to the computer there, and he wrote a method for it. For each dot it goes one step to the side and counts up how much it is behind. When it is enough, it goes one step up. Programs were freely exchanged in those days, he told later. The printed paper came out in 1965.
-
-*Source: Paul E. Black (ed.), "Bresenham's algorithm", Dictionary of Algorithms and Data Structures, NIST.*
-:::
-
-::: links
-**Next tale:** 4.4, *The Chord of the Cave*, where Oliver expects silence, and it is not silent.
-
-**Look back:** T1 4.1, *The Answer from the Other Side*, where Pirrakarr said that a list is no reason.
-
-**A postcard from the station T8** (Diophantine Approximation): *"Dear Alice, here people dig ditches that never meet a tree, however long they are. But some trees they only just miss. We collect those. Edmund & Sons, Narrow Miss Branch."*
-
-**A postcard from the station D3** (Graph Theory): *"Dear Oliver, we count everything twice here, once from the left and once from the right. If it does not agree, it was the postman. Edmund & Sons, Both Sides Branch."*
-
-**In the Math3 Handbook:** T1, section 4.3, proposition `prop:rcp-lattice-count`, and then the proof of the theorem `thm:rcp-reciprocity`.
-:::
+*Source: G. Eisenstein, "Geometrischer Beweis des Fundamentaltheorems für die quadratischen Reste", Journal für die reine und angewandte Mathematik 28, 1844; J. J. O'Connor and E. F. Robertson, "Ferdinand Gotthold Max Eisenstein", MacTutor.*
