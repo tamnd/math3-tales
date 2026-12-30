@@ -33,8 +33,8 @@ Tales.start('catch-tear', (box, lang) => {
     else {
       s += vi ? `Các thời điểm: ${show1(m[0])} ${m[1] ? '≤' : '<'} t < ${show1(m[2])}. ` : `The moments: ${show1(m[0])} ${m[1] ? '≤' : '<'} t < ${show1(m[2])}. `;
       if (!m[1]) s += vi ? 'Tập này mở, nên quãng này không kết tội được ông.' : 'This set is open, so this piece does not convict him.';
-      else if (b - a === 4) s += vi ? 'Trước 2 giờ hết chỗ, nên tập này không mở. Ông bị bắt, và không có quãng nào dài hơn!' : 'There is no room before 2, so this set is not open. He is caught, and no longer piece can do it!';
-      else s += vi ? `Trước 2 giờ hết chỗ, nên tập này không mở. Ông bị bắt với quãng dài ${show1(b - a)}. Có quãng nào dài hơn không?` : `There is no room before 2, so this set is not open. He is caught with a piece of length ${show1(b - a)}. Is there a longer one?`;
+      else if (b - a === 4) s += vi ? 'Ngay trước 2 giờ ông không ở trong quãng, nên tập này không mở. Ông bị bắt, và không có quãng nào dài hơn!' : 'Just before 2 he is not in the piece, so this set is not open. He is caught, and no longer piece can do it!';
+      else s += vi ? `Ngay trước 2 giờ ông không ở trong quãng, nên tập này không mở. Ông bị bắt với quãng dài ${show1(b - a)}. Có quãng nào dài hơn không?` : `Just before 2 he is not in the piece, so this set is not open. He is caught with a piece of length ${show1(b - a)}. Is there a longer one?`;
     }
     say.textContent = s;
   }
@@ -77,7 +77,7 @@ Tales.start('three-stamps', (box, lang) => {
     NAMES.forEach((name, k) => {
       const x = 274 + 91 * (k % 4), top = 30 + 104 * Math.floor(k / 4), here = name === now;
       kids.push(el('rect', { x, y: top, width: 86, height: 98, fill: found[name] ? SAND : '#fff', stroke: here ? ORANGE : INK, 'stroke-width': here ? 4 : 1.5 }),
-        text(x + 43, top + 28, name, name === NONE ? 15 : 18, name === NONE ? GREY : INK, name === NONE ? 400 : 700));
+        text(x + 43, top + 28, name, name === NONE ? 14 : 18, name === NONE ? GREY : INK, name === NONE ? 400 : 700));
       if (found[name]) kids.push(text(x + 43, top + 70, found[name], 21, ORANGE, 700));
     });
     svg.replaceChildren(...kids);

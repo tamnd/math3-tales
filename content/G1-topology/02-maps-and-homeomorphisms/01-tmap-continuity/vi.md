@@ -5,7 +5,7 @@ form: 2
 
 Ở nhà bà Weyla, muốn ngồi xuống đâu cũng phải hỏi trước, vì thứ gì cũng có thể là một mô hình. Chiếc ghế để chân là tòa thị chính. Đĩa đựng bơ là bản thiết kế một bể bơi, và ngay sáng đầu tiên Oliver đã phết mứt lên một mái nhà. Bà Weyla là kiến trúc sư, em gái bà Clara làm đèn, và ba người khách đang trọ nhà bà là Alice, Oliver và giáo sư Abel. Bà cũng có mái tóc hoa râm như chị, móng tay lúc nào cũng dính đất sét, và bà ít nói đến mức mỗi lần bà mở miệng cả nhà đều quay lại nhìn.
 
-Trên chiếc bàn dài của bà có một cái cốc đất sét, một quả bóng, một chiếc nhẫn và một ngôi nhà búp bê ba phòng. Cô bé Alice đi thẳng đến chỗ cái cốc. Từ hôm ở bến cảng cô đã mang theo một câu hỏi. Dân xứ Topolia bảo rằng cái cốc đất sét và chiếc nhẫn là một, và có thể đi từ cái này sang cái kia mà không xé đất, cũng không dán đất. Làm thế nào được?
+Trên chiếc bàn dài của bà có một chiếc cốc đất sét, một quả bóng, một chiếc nhẫn và một ngôi nhà búp bê ba phòng. Cô bé Alice đi thẳng đến chỗ chiếc cốc. Từ hôm ở bến cảng cô đã mang theo một câu hỏi. Dân xứ Topolia bảo rằng chiếc cốc đất sét và chiếc nhẫn là một, và có thể đi từ cái này sang cái kia mà không xé đất, cũng không dán đất. Làm thế nào được?
 
 Bà Weyla nghĩ một lúc, lau tay, rồi chỉ ra ngoài cửa sổ. Muốn hỏi cách làm một việc sao cho không rách, trước hết phải biết rách là gì. Mà dưới phố lúc ấy, một chỗ rách đang đi ngang qua, vai đeo túi thư.
 
@@ -129,7 +129,7 @@ Alice sơn quy tắc lên mặt sau cổng vườn cho hai người đưa thư �
 | Mảnh nào cũng phải tìm.
 :::
 
-Còn chuyện cái cốc thì vẫn sót lại một chữ trong câu hỏi. Người thứ nhất dồn cả một giờ đồng hồ vào một điểm, và phép thử không hề phản đối. Ánh xạ liên tục không được xé, nhưng ép hay dán thế nào tùy ý. Muốn cấm cả dán thì phải đòi hỏi thêm, và truyện 2.3 sẽ làm việc ấy.
+Còn chuyện chiếc cốc thì vẫn sót lại một chữ trong câu hỏi. Người thứ nhất dồn cả một giờ đồng hồ vào một điểm, và phép thử không hề phản đối. Ánh xạ liên tục không được xé, nhưng ép hay dán thế nào tùy ý. Muốn cấm cả dán thì phải đòi hỏi thêm, và truyện 2.3 sẽ làm việc ấy.
 
 Trước mắt có chuyện gấp hơn. Alice nhẩm xem một ngày ở Topolia gồm những gì: người đi lại, kim đồng hồ quay, bột nở. Mỗi thứ là một ánh xạ, và không gian nào cũng có nhiều tập mở đến mức sơn xanh chẳng đủ mà tô. Chẳng lẽ cứ gặp một ánh xạ mới lại phải thử lại từ đầu?
 
