@@ -1,57 +1,80 @@
-"""The numbers of T1 5.1: the seven lines of the form for 360, 361 and the other visitors of Monday."""
-from math import gcd, isqrt
+"""The numbers of T1 5.1: the answers of the counters for 12, 360, 361 and the numbers beside them."""
+from math import gcd, log
+
+LIMIT = 2000
 
 
-def divisors(n): return [d for d in range(1, n+1) if n % d == 0]
-def strangers(n): return sum(gcd(k, n) == 1 for k in range(1, n+1))
-
-
-def primes(n):
-    """The prime factors of n, each as often as it occurs."""
+def primes_in(n):
+    """The suitcase of n: its primes with their multiplicity, from the smallest one up."""
     out, p = [], 2
     while n > 1:
-        while n % p == 0: out.append(p); n //= p
+        while n % p == 0:
+            out.append(p)
+            n //= p
         p += 1
     return out
 
 
-def sign(n):
-    q = primes(n)
-    return (-1)**len(q) if len(q) == len(set(q)) else 0
+def divisors(n):
+    return [d for d in range(1, n + 1) if n % d == 0]
 
 
-# the visitor 360
-d = divisors(360)
-assert len(d) == 24 and sum(d) == 1170 and sum(d)-360 == 810 and strangers(360) == 96 and 360-96 == 264
-assert primes(360) == [2, 2, 2, 3, 3, 5] and len(set(primes(360))) == 3 and sign(360) == 0
-assert 3*360 == 1080 < 1170 and d[:12] == [1, 2, 3, 4, 5, 6, 8, 9, 10, 12, 15, 18]
-assert all(a*b == 360 for a, b in zip(d, reversed(d), strict=True)) and d[12:][::-1] == [360, 180, 120, 90, 72, 60, 45, 40, 36, 30, 24, 20]
-# Oliver, 361
-assert divisors(361) == [1, 19, 361] and 19*19 == 361 and sum(divisors(361)) == 381 and strangers(361) == 342 and primes(361) == [19, 19] and sign(361) == 0
-assert [361 % k == 0 for k in (2, 3, 5, 7, 11, 13, 17)] == [False]*7
-# only a square has a button in the middle
-assert all((len(divisors(n)) % 2 == 1) == (isqrt(n)**2 == n) for n in range(1, 1500))
-# the visitors of Monday, the professor, and the cups of tea
-assert divisors(5035) == [1, 5, 19, 53, 95, 265, 1007, 5035] and len(divisors(1000)) == 16
-assert sum(5035//k for k in range(1, 5036)) == 43692
-# the table of the first twelve numbers
-assert [len(divisors(n)) for n in range(1, 13)] == [1, 2, 2, 3, 2, 4, 2, 4, 3, 4, 2, 6]
-assert [sum(divisors(n)) for n in range(1, 13)] == [1, 3, 4, 7, 6, 12, 8, 15, 13, 18, 12, 28]
-assert [strangers(n) for n in range(1, 13)] == [1, 1, 2, 2, 4, 2, 6, 4, 6, 4, 10, 4]
-assert [sign(n) for n in range(1, 13)] == [1, -1, -1, 0, -1, 1, -1, 0, 0, 1, -1, 0]
-# at home: the squares up to 100, and the most buttons
-assert [n for n in range(1, 101) if len(divisors(n)) % 2] == [k*k for k in range(1, 11)]
-assert [n for n in range(1, 101) if len(divisors(n)) == 12] == [60, 72, 84, 90, 96] and max(len(divisors(n)) for n in range(1, 101)) == 12
-# puzzles
-assert (len(divisors(30)), sum(divisors(30)), strangers(30), len(set(primes(30))), sign(30)) == (8, 72, 8, 3, -1) and sum(divisors(30))-30 == 42
-assert [n for n in range(1, 101) if len(divisors(n)) == 3] == [4, 9, 25, 49]
-assert 70*70 == 4900 and 71*71 == 5041 > 5035 and [k for k in divisors(5035) if k <= 70] == [1, 5, 19, 53]
-# the play: seven buttons only on 64, and eleven on nobody up to 100
-assert [n for n in range(1, 101) if len(divisors(n)) == 7] == [64] and not [n for n in range(1, 101) if len(divisors(n)) == 11] and len(divisors(1024)) == 11
-# the cards: a circle of 400 parts, and the numbers of Ramanujan
-assert len(divisors(400)) == 15 and 400 % 3 and 400 % 8 == 0 and 360 % 3 == 0
-rec, best = [], 0
-for n in range(1, 721):
-    if len(divisors(n)) > best: rec.append(n); best = len(divisors(n))
-assert rec == [1, 2, 4, 6, 12, 24, 36, 48, 60, 120, 180, 240, 360, 720]
-print('T1 5.1 ok')
+def tau(n):
+    return len(divisors(n))
+
+
+def sigma(n, k=1):
+    return sum(d ** k for d in divisors(n))
+
+
+def phi(n):
+    return sum(gcd(k, n) == 1 for k in range(1, n + 1))
+
+
+def small_omega(n):
+    return len(set(primes_in(n)))
+
+
+def big_omega(n):
+    return len(primes_in(n))
+
+
+def mu(n):
+    return 0 if small_omega(n) < big_omega(n) else (-1) ** big_omega(n)
+
+
+def liouville(n):
+    return (-1) ** big_omega(n)
+
+
+def mangoldt(n):
+    return log(primes_in(n)[0]) if small_omega(n) == 1 else 0.0
+
+
+RANGE = range(349, 372)
+BARS = {n: tau(n) for n in RANGE}
+
+if __name__ == '__main__':
+    assert primes_in(360) == [2, 2, 2, 3, 3, 5] and primes_in(361) == [19, 19] and primes_in(1) == []
+    assert divisors(12) == [1, 2, 3, 4, 6, 12] and [tau(12), sigma(12), phi(12)] == [6, 28, 4] and sigma(12, 2) == 210
+    assert [tau(360), sigma(360), phi(360), small_omega(360), big_omega(360), mu(360), liouville(360), mangoldt(360)] == [24, 1170, 96, 3, 6, 0, 1, 0]
+    assert [small_omega(12), big_omega(12), mu(12), liouville(12), mangoldt(12)] == [2, 3, 0, -1, 0]
+    assert divisors(361) == [1, 19, 361] and tau(400) == 15 and tau(5040) == 60 and [d for d in range(1, 13) if 5040 % d] == [11] and 5038 % 11 == 0
+    assert primes_in(358) == [2, 179] and primes_in(359) == [359] and primes_in(364) == [2, 2, 7, 13] and [tau(n) for n in (358, 359, 361, 364)] == [4, 2, 3, 12]
+    assert all(tau(n) < 24 for n in range(1, 360))  # the record of 360
+    assert [n for n in RANGE if BARS[n] == 2] == [349, 353, 359, 367] and max(BARS.values()) == 24
+    assert [k for k in range(1, 13) if gcd(k, 12) == 1] == [1, 5, 7, 11] and gcd(8, 9) == 1 and phi(1) == 1
+    assert mu(30) == -1 and mu(6) == 1 and mu(1) == 1 and sum(mu(n) == 0 for n in range(1, 101)) == 39
+    assert len([d for d in divisors(360) if d * d <= 360]) == 12 and 18 * 20 == 360
+    # the general claims, checked up to LIMIT
+    for n in range(1, LIMIT + 1):
+        case, count = primes_in(n), 1
+        for p in set(case):
+            count *= case.count(p) + 1
+        assert count == tau(n)
+        assert (small_omega(n) == big_omega(n)) == all(n % (k * k) for k in range(2, 45))
+        assert abs(sum(mangoldt(d) for d in divisors(n)) - log(n)) < 1e-9
+        assert (tau(n) % 2 == 1) == (round(n ** .5) ** 2 == n)
+    # the questions at the end
+    assert primes_in(175) == [5, 5, 7] and tau(175) == tau(12) and mu(175) == mu(12) and phi(175) == 120 and sigma(175) == 248
+    assert tau(361 * 2) == tau(361 * 5) == 6 and tau(19 ** 3) == 4
