@@ -36,9 +36,12 @@ The question of the chapter: which spaces have a ruler that fits their open sets
 | 10.5 Nagata and Smirnov | An uncountable discrete city has a ruler and no countable basis, so Urysohn's plan is not the last word | No list means no ruler | The City of Hermits |
 | 10.5 | One weight for each floor and not for each painting, because on a locally finite floor only finitely many paintings matter near a place | Each painting needs its own weight | The paintings of the hermits hang on one floor |
 | 10.5 | A $\sigma$-locally finite basis: a basis that is a union of countably many locally finite floors | Locally finite as a whole is the same | A library with floors |
-| 10.5 | Each ruler gives such a basis: floor $n$ is a locally finite refinement of the balls with radius $\frac1n$ | The plan needs luck | The surveyor with a disc of one tenth |
-| 10.5 | Theorem: metrizable exactly when regular with a $\sigma$-locally finite basis. The cities without a ruler each fail one part | A useful condition cannot be exact | The museum of cities without a ruler |
+| 10.5 | Each ruler gives such a basis: floor $n$ is a locally finite refinement of the balls with radius $\frac1n$ | The plan needs luck | A room of one tenth and the rugs of floor 21 |
+| 10.5 | Theorem: metrizable exactly when regular with a $\sigma$-locally finite basis. The cities without a ruler each fail one part | A useful condition cannot be exact | A table with two questions on the lid of the empty box |
 | 10.5 | A ruler at each door is not yet one ruler: Smirnov's theorem needs paracompact and Hausdorff | Small rulers can always be joined | The street with two houses at number 0 |
+| Workshop | The three balls of radius 3 hold 25, 29 and 49 crossings, and each ball lies in a ball of each other ruler | The largest ball must mean another list | Sugar lumps on squared paper |
+| Workshop | Each family of questions gives a distance, and one more question repairs a distance 0 | There is one right ruler | Salt, sugar, flour and lentils |
+| Workshop | Near in the palace of lamps is a demand on finitely many lamps | Nearly all lamps must be equal | The play with two corridors |
 
 ## The scenes and the endings
 
@@ -48,6 +51,7 @@ The question of the chapter: which spaces have a ruler that fits their open sets
 | 10.2 | A drawer that opens only if one pulls the one below it | A porter carries infinitely many paintings under one arm | Can one ruler serve a whole palace, when each room has its own? |
 | 10.3 | A note from Bernard the librarian, who wants one ruler for a palace | A clock with a wrong hand that nobody notices for forty years | How can infinitely many helpers come, so that at each door there are only a few? |
 | 10.4 | A small fire | All the brigades of the kingdom come to one waste-paper basket | If a ruler puts the districts in order, can districts in order make a ruler? |
-| 10.5 | A postcard from a city where nobody has a neighbour | Oliver has to hang up more paintings than there are numbers to count | Where does a walk end, if its steps come nearer and nearer? |
+| 10.5 | A postcard from a city where nobody has a neighbour | A porter lays down his pen, because no list has room for all the paintings | Where does a walk end if its steps get shorter and shorter? |
+| Workshop | The one room of Nagata's house in which nothing is measured | Salt and sugar have the distance 0 | What if the steps come nearer and nearer to each other, and there is no place where they arrive? |
 
 New persons: Nagata the ruler maker is the guest of the chapter. He is invented. The history note of 10.1 says who the real Jun-iti Nagata was. Bernard sends only a note in 10.3, and the king speaks in 10.4 only through his decrees. Victor and Urysohn are only named.
