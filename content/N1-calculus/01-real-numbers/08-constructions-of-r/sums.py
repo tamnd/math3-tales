@@ -44,4 +44,12 @@ if __name__ == '__main__':
     assert F(1, 2) + F(1, 3) == F(5, 6)
     # the terms of the first row from number k on lie within 1/10^k of each other
     assert all(abs(low(i) - low(j)) < F(1, 10 ** k) for k in range(6) for i in range(k, 9) for j in range(k, 9))
+    # one third and two thirds, added with rows from below and with rows from above
+    below = [(F(10 ** k // 3, 10 ** k), F(2 * 10 ** k // 3, 10 ** k)) for k in (1, 2, 3)]
+    above = [(a + F(1, 10 ** k), b + F(1, 10 ** k)) for k, (a, b) in enumerate(below, 1)]
+    assert below == [(F('0.3'), F('0.6')), (F('0.33'), F('0.66')), (F('0.333'), F('0.666'))]
+    assert above == [(F('0.4'), F('0.7')), (F('0.34'), F('0.67')), (F('0.334'), F('0.667'))]
+    assert [a + b for a, b in below] == [F('0.9'), F('0.99'), F('0.999')]
+    assert [a + b for a, b in above] == [F('1.1'), F('1.01'), F('1.001')]
+    assert [sum(y) - sum(x) for x, y in zip(below, above)] == [F('0.2'), F('0.02'), F('0.002')]
     print('ok')

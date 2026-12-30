@@ -1,5 +1,6 @@
 import os
 import sys
+from math import gcd
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), *['..'] * 4, 'figs'))
 import kit
@@ -13,25 +14,25 @@ ROOT = 2 ** .5
 TEXT = {
     'en': dict(
         mill='the rook', heap='the heap', rest='the rest', first='first of the rest: 1', none='no first one', tip='all tipped together', bound='nobody passes', heaps='heaps',
-        above='from above', below='from below', term='term', value='value', left='left shed', right='right shed', frac='fractions', other='the gate', ring='two rings, one bolt', ferry='ferry', gate='gate',
+        above='from above', below='from below', times=('10 times', '100 times', '1000 times'), left='left shed', right='right shed', frac='fractions', other='the gate', ring='two rings, one bolt', ferry='ferry', gate='gate',
         steps=[('A pepper mill', 'what moves like a rook'), ('A heap', 'all fractions before'), ('Tip together', 'the twelfth rule holds'),
                ('A row', 'terms near each other'), ('A bundle', 'rows with one goal'), ('One rope', 'the fractions fit')],
         titles=['Professor Abel and Fenoth at a chess board on which a pepper mill stands for the white rook',
                 'Two cuts of the fractions, one at 1 and one at the square root of 2',
                 'Four heaps of growing length, all of them tipped together, and a place that nobody passes',
-                'Two rows of points, one from above and one from below, that come near the same height',
+                'Four lines, each a tenth of the line above drawn ten times as large, with a row from below at the left ends and a row from above at the right ends',
                 'Two ropes with lines between equal fractions and a dashed line between the two marks for the gate',
                 'The ferry at the gate, with a bolt through both rings, a lamp, Fenoth, Alice, Oliver and the cat',
                 'The steps of the tale in six boxes']),
     'vi': dict(
-        mill='quân xe', heap='đống', rest='phần còn lại', first='đầu phần còn lại: 1', none='không có số đầu tiên', tip='đổ tất cả vào một đống', bound='không ai vượt qua', heaps='các đống',
-        above='từ phía trên', below='từ phía dưới', term='số hạng', value='giá trị', left='xưởng trái', right='xưởng phải', frac='phân số', other='cánh cổng', ring='hai vòng, một then', ferry='con đò', gate='cánh cổng',
-        steps=[('Cối xay tiêu', 'đi như xe thì là xe'), ('Một đống', 'mọi phân số ở trước'), ('Đổ vào một', 'được quy tắc mười hai'),
+        mill='quân xe', heap='đống', rest='phần còn lại', first='phần còn lại bắt đầu từ 1', none='không có phân số đầu tiên', tip='đổ chung một đống', bound='không ai vượt qua', heaps='các đống',
+        above='từ phía trên', below='từ phía dưới', times=('10 lần', '100 lần', '1000 lần'), left='xưởng trái', right='xưởng phải', frac='phân số', other='cánh cổng', ring='hai vòng, một then', ferry='con đò', gate='cánh cổng',
+        steps=[('Cối xay tiêu', 'đi như xe thì là xe'), ('Một đống', 'mọi phân số đứng trước'), ('Đổ chung một đống', 'được quy tắc mười hai'),
                ('Một dãy', 'các số hạng gần nhau'), ('Một bó', 'những dãy chung đích'), ('Một sợi dây', 'phân số khớp phân số')],
         titles=['Giáo sư Abel và bà Fenoth bên bàn cờ, cái cối xay tiêu đứng thay quân xe trắng',
                 'Hai lát cắt của các phân số, một ở 1 và một ở căn bậc hai của 2',
-                'Bốn đống dài dần, tất cả đổ vào một đống, và một chỗ không ai vượt qua',
-                'Hai dãy điểm, một từ trên và một từ dưới, cùng đến gần một độ cao',
+                'Bốn đống dài dần, tất cả đổ vào một đống, và một điểm không ai vượt qua',
+                'Bốn đường thẳng, đường sau là một phần mười của đường trước phóng to mười lần, đầu trái là dãy từ phía dưới, đầu phải là dãy từ phía trên',
                 'Hai sợi dây, các phân số bằng nhau được nối với nhau, hai vạch của cánh cổng nối bằng nét đứt',
                 'Con đò ở cánh cổng, then sắt đi qua hai vòng, một ngọn đèn, bà Fenoth, Alice, Oliver và chú mèo',
                 'Sáu ô ghi lại các bước của câu chuyện']),
@@ -86,17 +87,15 @@ def cuts(t, num):
     for y, place, ring in ((76, 1, False), (206, ROOT, True)):
         s.line(30, y, 670, y, PALE, 3)
         s.rect(30, y - 14, at(place) - 30, 28, BLUE, opacity=.28)
-        n = 0
-        for q in range(1, 9):
+        for q in range(1, 17):
             for p in range(-q, 3 * q):
-                if at(p / q) > 34 and at(p / q) < 666 and (q == 1 or p % q):
-                    s.dot(at(p / q), y, BLUE if p / q < place else GREY, 3.2)
-                    n += 1
+                if at(p / q) > 34 and at(p / q) < 666 and gcd(p, q) == 1:
+                    s.dot(at(p / q), y, BLUE if p / q < place else GREY, max(1.3, 5 - .5 * q))
         s.text((30 + at(place)) / 2, y - 26, t['heap'], '#1f4f7a', bold=True)
         s.text((at(place) + 670) / 2 + 30, y - 26, t['rest'], bold=True)
         if ring:
             s.add(f'<circle cx="{at(place):.1f}" cy="{y}" r="7" fill="white" stroke="{ORANGE}" stroke-width="2.5"/>')
-            s.text(at(place), y + 34, f"√2: {t['none']}", '#a8492e', bold=True)
+            s.text(at(place) - 12, y + 34, f"√2: {t['none']}", '#a8492e', bold=True)
         else:
             s.dot(at(place), y, INK, 7)
             s.text(at(place), y + 34, t['first'], bold=True)
@@ -130,26 +129,28 @@ def union(t, num):
 
 
 def rows(t, num):
-    s = Sheet(700, 330)
-
-    def at(n, v):
-        return 110 + (n - 1) * 92, 270 - (float(v) - .9) * 215
-    s.arrow(70, at(1, .9)[1], 670, at(1, .9)[1], INK, 2)
-    s.arrow(70, at(1, .9)[1], 70, 14, INK, 2)
-    s.line(70, at(1, ROOT)[1], 660, at(1, ROOT)[1], GREEN, 2.5, '7 5')
-    for v in (1, 1.5, 2):
-        s.line(65, at(1, v)[1], 75, at(1, v)[1], INK, 2)
-        s.text(58, at(1, v)[1] + 5, num(v), at='end')
-    for n in range(1, 7):
-        x, y = at(n, high(n - 1))
-        s.line(x, y, *at(n, low(n - 1)), PALE, 2)
-        s.dot(x, y, ORANGE, 6)
-        s.dot(*at(n, low(n - 1)), BLUE, 6)
-        s.text(x, 296, n)
-    s.text(at(3.5, 1)[0], 320, t['term'], bold=True)
-    s.text(at(1, 2)[0] + 16, at(1, 2)[1] + 5, t['above'], '#a8492e', at='start', bold=True)
-    s.text(at(1, 1)[0] + 16, at(1, 1)[1] + 5, t['below'], '#1f4f7a', at='start', bold=True)
-    s.text(662, at(1, ROOT)[1] - 14, '√2', '#48662a', at='end', bold=True, size=18)
+    s = Sheet(700, 346)
+    left, right = 130, 540
+    for k in range(4):
+        y = 64 + k * 82
+        lo, hi = low(k), high(k)
+        root = left + (ROOT - float(lo)) * 10 ** k * (right - left)
+        s.line(left - 40, y, right + 40, y, PALE, 3)
+        for i in range(11):
+            s.line(left + i * (right - left) / 10, y - 5, left + i * (right - left) / 10, y + 5, GREY, 1.5)
+        if k < 3:
+            a = left + float((low(k + 1) - lo) * 10 ** k) * (right - left)
+            s.poly([(a, y + 6), (a + (right - left) / 10, y + 6), (right, y + 74), (left, y + 74)], PALE, 'none', 0, opacity=.7)
+        s.line(root, y - 13, root, y + 13, GREEN, 3)
+        s.dot(left, y, BLUE, 7)
+        s.dot(right, y, ORANGE, 7)
+        s.text(left - 12, y - 12, num(float(lo), k), '#1f4f7a', at='end', bold=True)
+        s.text(right + 12, y - 12, num(float(hi), k), '#a8492e', at='start', bold=True)
+        if k:
+            s.text(right + 60, y + 14, t['times'][k - 1], GREY, at='start', size=14)
+    s.text(left - 14, 16, t['below'], '#1f4f7a', at='middle', bold=True)
+    s.text(right + 14, 16, t['above'], '#a8492e', at='middle', bold=True)
+    s.text(left + (ROOT - 1) * (right - left), 38, '√2', '#48662a', bold=True, size=18)
     return s
 
 
@@ -157,7 +158,7 @@ def match(t, num):
     s = Sheet(700, 236)
 
     def at(v):
-        return 150 + v * 240
+        return 172 + v * 226
     for y, words, c in ((60, t['left'], ROPE), (176, t['right'], '#b98a55')):
         s.line(at(-.1), y, at(2.15), y, c, 7)
         s.text(24, y + 5, words, at='start', bold=True)

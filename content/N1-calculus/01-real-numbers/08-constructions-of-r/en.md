@@ -5,13 +5,15 @@ quote: "My husband's rope is exactly like mine, which is exactly what I have aga
 by: "The rope maker in the left shed"
 ---
 
-Since Tuesday the white rook had been a pepper mill. The real one had fallen off the landing during a rash attack, and Professor Abel and Fenoth, the ferrywoman, had to go on playing somehow. "That is not a rook," said Oliver. Fenoth moved the pepper mill five squares straight ahead and took a bishop with it. It moves like a rook, she said, it takes like a rook, and it can be taken like a rook. What more should a rook do?
+Since Tuesday the white rook had been a pepper mill. The real one had fallen off the landing during a rash attack, and Professor Abel and Fenoth, the ferrywoman, had to finish the game with what there was. "That is not a rook," said Oliver. Fenoth moved the pepper mill five squares straight ahead and took a bishop with it. It moves like a rook, she said, it takes like a rook, and it can be taken like a rook. What more should a rook do?
 
-The post lay beside the board. Oliver had written to the rope makers and asked out of what they make the places on their rope, all of them, even those at which there is no fraction. There were two answers. The rope makers are married to each other, and they work in two sheds, because they could not agree on this very point. Each of them wrote that the other one's places were no places at all.
+The post lay beside the board. The new rope was still in its crate on the bank. They knew by now that it has a mark exactly at the gate, but Fenoth would not hang it up before she knew what she was hanging her passengers on. So nobody had landed yet. The week before, Oliver had written to the rope makers and asked out of what they make the places on their rope, all of them, even those at which there is no fraction.
+
+There were two answers. The rope makers are married to each other, and they work in two sheds, because they could not agree on this very point. The rope in the crate was the wife's, from the left shed. Her husband, in the right shed, had sent a second crate with a rope of his own. Each of them wrote that the other one's places were no places at all.
 
 Which of them is right?
 
-![Figure 1. The board on the last evening. The pepper mill stands where a rook stands and moves as a rook moves.](figs/01-en.svg)
+![Figure 1. The board, while the two letters wait. The pepper mill stands where a rook stands and moves as a rook moves.](figs/01-en.svg)
 
 ## The left shed: a heap is a place
 
@@ -36,11 +38,11 @@ Such a heap is called a **Dedekind cut**, because it cuts the fractions in two: 
 | only $\frac12$ and $\frac34$ | no, earlier ones are missing | |
 | all $q\le0$, and all $q$ with $q^2<2$ | yes | $\sqrt2$ |
 
-![Figure 2. Two cuts. Above, the rest begins with the fraction 1. Below, the rest has no first fraction.](figs/02-en.svg)
+![Figure 2. Two cuts. A larger dot is a fraction with a smaller bottom, and there are far more fractions than dots. Above, the rest begins with the fraction 1. Below, the rest has no first fraction.](figs/02-en.svg)
 
 ## Can one work with heaps?
 
-A rook that cannot move is only a piece of wood, and so the heaps had to show what they can do.
+Oliver had believed in the pepper mill only when it took the bishop. So let us see what the heaps can do.
 
 *Which place is earlier?* The one whose heap lies inside the other. Whatever comes before $1$ also comes before $\sqrt2$, but $1.2$ is only in the second heap.
 
@@ -59,9 +61,9 @@ That is all. What had to be demanded of the old rope is, in the left shed, a con
 ::: {.verse}
 **The Pepper Mill**
 
-| The rook was lost, it sank, it drowned.
+| The rook fell in. It made no sound.
 | They looked for something tall and round.
-| "The pepper mill," she said, "will do.
+| "The mill from lunch," she said, "will do.
 | It goes quite straight. It's wooden, too."
 |
 | It took a bishop, then a knight.
@@ -90,11 +92,22 @@ Only there are many who walk to the same gate.
 | 3 | 1.41 | 1.42 | 0.01 |
 | 4 | 1.414 | 1.415 | 0.001 |
 
-![Figure 4. Two rows of fractions that belong to the same place. Their difference goes to 0.](figs/04-en.svg)
+![Figure 4. Two rows of fractions that belong to the same place. Each line shows a tenth of the line above it, drawn ten times as large. The difference goes to 0.](figs/04-en.svg)
 
-If one row were one place, there would again be two bills for one passenger. So the man ties the rows together. Two rows belong to the same bundle if their difference goes to $0$, that is, if it finally gets and stays below each distance you name. The place is the whole bundle. If you want to add two places, you take a row from each and add them term by term. It does not matter which rows you take.
+If one row were one place, there would again be two bills for one passenger. So the man ties the rows together. Two rows belong to the same bundle if their difference goes to $0$, that is, if it finally gets and stays below each distance you name. The place is the whole bundle.
 
-This way is longer to set up. Here, too, the twelfth rule comes out in the end, but one has to work for it. In return it can be used wherever one can say how far two things are apart, even if there is no before and no after.
+If you want to add two places, you take a row from each and add them term by term. Let us add one third and two thirds, once with rows from below and once with rows from above.
+
+| A row for $\frac13$ | A row for $\frac23$ | The sum |
+|---|---|---|
+| 0.3, 0.33, 0.333 | 0.6, 0.66, 0.666 | 0.9, 0.99, 0.999 |
+| 0.4, 0.34, 0.334 | 0.7, 0.67, 0.667 | 1.1, 1.01, 1.001 |
+
+The two sums are different rows. But their differences are $0.2$, $0.02$, $0.002$ and so on, so they are in one bundle, and this bundle is the place $1$. It always comes out like this. If you change to another row of the same bundle, each term of the sum changes by at most the two differences together, and both go to $0$. So it does not matter which rows you take.
+
+And which place is earlier? The row $0.9$, $0.99$, $0.999$ stays below the row $1$, $1$, $1$ all the time, and still they are one place, because the gap closes. So the man is strict. A place is earlier only if its row, from some term on, stays below the other row by a fixed distance, for example always by at least $0.01$.
+
+The twelfth rule holds here, too. Start with a fraction that is passed by one of the given places and with a fraction that none of them passes. Halve the piece between them, keep the half where this is still so, and go on. The left ends make a row, the right ends make a row, and both are in one bundle. This bundle is the first place that nobody passes. To check it takes longer than to tip heaps. In return this way can be used wherever one can say how far two things are apart, even if there is no before and no after, as with points on a map.
 
 ## One rope
 
@@ -105,15 +118,15 @@ This way is longer to set up. Here, too, the twelfth rule comes out in the end, 
 | The sum | each with each | term by term |
 | The twelfth rule | tip together | a longer proof |
 
-Now there were two ropes, and their places do not even look alike. A heap is not a bundle. Did Fenoth have to decide?
+Now there were two ropes, and their places do not even look alike. A heap is not a bundle. Did Fenoth have to choose?
 
 Alice laid the two side by side, in her thoughts, for the ropes are long. Mark $0$ belongs to mark $0$ and mark $1$ to mark $1$. If sums are to fit sums, then $1+1$ belongs to $1+1$, and the halves belong to the halves. So for each fraction there is no choice.
 
-And the others? Take a place $x$ on the left rope. Before it lie certain fractions. The same fractions are on the right rope, too, and some place there is not passed by any of them. The right rope keeps the twelfth rule, so it has a first such place. This is the partner of $x$. Different places have different partners, for between two of them there is always a fraction, and it is before the one and not before the other. And nobody on the right rope is left without a partner, for the same can be done from right to left.
+And the others? Take a place $x$ on the left rope, and take all the fractions before it. Look for the same fractions on the right rope. They do not run on for ever there, so the twelfth rule gives a first place that none of them passes. This is the partner of $x$. Different places have different partners, for between two of them there is always a fraction, and it is before the one and not before the other. And no place on the right rope is left without a partner, for the same can be done from right to left. Sums fit, too, because the fractions before a sum are made from the fractions before its two parts.
 
 ![Figure 5. The two ropes side by side. The fractions belong together, and they draw all other places along.](figs/05-en.svg)
 
-So each two ropes that obey all twelve rules are the same rope, with other names on the marks. You may add on the one and read the answer on the other. The question of what a real number is *really* made of has the same answer as with the rook. It may be made of wood or of pepper. A number is what it does on the board, and the twelve rules say completely what that is.
+So each two ropes that obey all twelve rules are the same rope, with other names on the marks. You may add on the one and read the answer on the other. What is a real number *really* made of? Ask the same about the rook. It may have been carved for the game, or it may have ground pepper until Monday. A number is what it does on the board, and the twelve rules say completely what that is.
 
 This is convenient for everybody who calculates. A program may keep its numbers as rows, and a proof may speak of cuts, and nobody has to translate a theorem.
 
@@ -121,7 +134,7 @@ This is convenient for everybody who calculates. A program may keep its numbers 
 
 ![Figure 6. The bolt goes through both rings. It does so with either rope.](figs/06-en.svg)
 
-It was nearly dark when they tried both ropes. The tooth fell into the mark whose square is $2$. The ring of the ferry and the ring of the gate stood one behind the other, and Fenoth pushed the bolt. It went through. It went through with the left rope, and after a good deal of knotting it went through with the right one. The ferry, which had had a rule for everything except arriving, had arrived.
+"Then we hang up both," said Fenoth, "one after the other." It was nearly dark when the rope from the left shed was over the river. The tooth fell into the mark whose square is $2$. The ring of the ferry and the ring of the gate stood one behind the other, and Fenoth pushed the bolt. It went through. They took the rope down, and after a good deal of knotting the rope from the right shed was in its place. The bolt went through again. The ferry, which had had a rule for everything except arriving, had arrived.
 
 ![Figure 7. From two kinds of yarn to one rope.](figs/07-en.svg)
 
@@ -135,9 +148,9 @@ Nobody knew quite what one says on such an occasion. Alice read something out.
 | And always, when we thought, "We're there,"
 | There was a hair, and then a hair.
 |
-| The rope was full from end to end,
-| And had a hole, as small, my friend,
-| As nothing is. It held us back.
+| We searched it with a microscope
+| And found no gap in all the rope.
+| The gap was there. It held us back.
 | You cannot see so thin a crack.
 |
 | Tonight the bolt went in. It's done.
@@ -156,7 +169,7 @@ Oliver was the last to step off. He was still thinking of the man in the right s
 >
 > **Completeness.** If a set of cuts is not empty and has an upper bound, its supremum is the union of all these cuts.
 >
-> **Cauchy sequences.** A real number can also be defined as a class of Cauchy sequences of rational numbers. Two sequences are in the same class if their difference tends to $0$.
+> **Cauchy sequences.** A real number can also be defined as a class of Cauchy sequences of rational numbers. Two sequences are in the same class if their difference goes to $0$.
 >
 > **Uniqueness.** If $F$ and $G$ are complete ordered fields, there is exactly one way to match all members of $F$ with all members of $G$ so that sums, products and order are kept.
 
@@ -190,6 +203,6 @@ Cuts and classes are two proofs that a complete ordered field exists, provided t
 
 ## History notes
 
-**A date for an idea.** In the autumn of 1858 Richard Dedekind began to teach at the Polytechnikum in Zürich. For the first time he had to teach calculus, and he thought about how to do it. He recounted later that the idea of the cut came to him on 24 November 1858: each real number divides the fractions into those below it and those above it, and so one can use the division itself as the number. He waited until 1872 before he published it, when he saw that others were about to print their own versions. The way with sequences had appeared in 1869, in a paper by Charles Méray. If a row of fractions did not close in on a fraction, he gave it a "fictitious limit". The two sheds have been neighbours ever since.
+**A date for an idea.** In the autumn of 1858 Richard Dedekind began to teach at the Polytechnikum in Zürich. For the first time he had to teach calculus, and he thought about how to do it. He recounted later that the idea of the cut came to him on 24 November 1858: each real number divides the fractions into those below it and those above it (if it is a fraction itself, it may go to either side), and so one can use the division itself as the number. He waited until 1872 before he published it, when he saw that others were about to print their own versions. The way with sequences had appeared in 1869, in a paper by Charles Méray. If a row of fractions did not close in on a fraction, he gave it a "fictitious limit".
 
 *Source: J. J. O'Connor and E. F. Robertson, "Richard Dedekind" and "The real numbers: Stevin to Hilbert", MacTutor History of Mathematics Archive.*
