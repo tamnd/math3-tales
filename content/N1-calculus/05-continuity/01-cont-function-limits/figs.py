@@ -9,9 +9,9 @@ TEXT = {
     'en': dict(
         float='float', rod='rod', pen='pen', drum='drum with the sheet', wire='brass wire', well='well', pipe='pipe to the river', time='hours after noon', height='height (cm)',
         noon='noon', monday='Monday', eps5='closeness 5', eps1='closeness 1', win5='window: 1 hour', win1='window: 0.2 hour', blot='blot: 318', step='doorstep: 300',
-        friday='Friday', left='from the left: 230', right='from the right: 238', days='days after the high water', limit='limit 200', band='closeness 10', day='from day 8 on',
+        friday='Friday', left='from the left: 230', right='from the right: 238', days='days after the high water', limit='limit 200', band='closeness 10', day='after day 8',
         sec='seconds', speed='mean speed (m/s)', none='no value at 1', road=[('A hole', 'noon is not asked'), ('Name ε', 'how close?'), ('Answer δ', 'how near to noon?'),
-              ('One rule for all ε', 'here δ = ε/5'), ('Both sides', 'one number or none')],
+              ('One rule for all ε', 'here δ = ε/5')],
         titles=['A house with a well. A float on the water carries a rod with a pen, and the pen writes on a drum. A brass wire runs down the drum',
                 'The curve of Monday from 237 to 245 with a ring at noon, where the brass wire hides the sheet',
                 'The same curve two times: a band 5 wide on each side of 240 with a window of one hour, and a band 1 wide on each side with a window of 0.2 hour',
@@ -19,13 +19,13 @@ TEXT = {
                 'The sheet of Friday: a level line at 230 before noon and a level line at 238 after noon',
                 'The water sinks from 290 towards 200. After day 8 the curve stays in the band of 10 above 200',
                 'A straight line for the mean speed of the stone, with a hole at the time 1 and the height 10',
-                'Five steps: a hole, name epsilon, answer delta, one rule for all epsilon, both sides']),
+                'Four steps: a hole, name epsilon, answer delta, one rule for all epsilon']),
     'vi': dict(
         float='phao', rod='thanh', pen='bút', drum='trống cuốn giấy', wire='dây đồng', well='giếng', pipe='ống thông ra sông', time='số giờ tính từ trưa', height='mực nước (cm)',
-        noon='đúng trưa', monday='Thứ Hai', eps5='sai số 5', eps1='sai số 1', win5='khoảng: 1 giờ', win1='khoảng: 0,2 giờ', blot='vết mực: 318', step='bậc cửa: 300',
+        noon='đúng trưa', monday='Thứ Hai', eps5='sai số 5', eps1='sai số 1', win5='1 giờ mỗi bên', win1='0,2 giờ mỗi bên', blot='vết mực: 318', step='bậc cửa: 300',
         friday='Thứ Sáu', left='từ bên trái: 230', right='từ bên phải: 238', days='số ngày sau đỉnh lũ', limit='giới hạn 200', band='sai số 10', day='sau ngày thứ 8',
-        sec='giây', speed='vận tốc trung bình (m/s)', none='ở 1 không có giá trị', road=[('Cái lỗ', 'không hỏi đúng trưa'), ('Nêu ε', 'sát đến đâu?'), ('Đáp δ', 'gần trưa đến đâu?'),
-              ('Một quy tắc', 'ở đây δ = ε/5'), ('Hai bên', 'cùng số mới có')],
+        sec='giây', speed='vận tốc trung bình (m/s)', none='không có giá trị', road=[('Cái lỗ', 'không hỏi đúng trưa'), ('Nêu ε', 'sát đến đâu?'), ('Đáp δ', 'gần trưa đến đâu?'),
+              ('Một quy tắc', 'ở đây δ = ε/5')],
         titles=['Ngôi nhà có cái giếng. Phao trên mặt nước đội một thanh gắn bút, bút viết lên trống giấy. Một sợi dây đồng chạy dọc thân trống',
                 'Đường cong thứ Hai đi từ 237 lên 245, có một vòng tròn rỗng lúc đúng trưa, chỗ bị dây đồng che',
                 'Cùng một đường cong vẽ hai lần: dải rộng 5 mỗi bên quanh 240 với khoảng 1 giờ, và dải rộng 1 mỗi bên với khoảng 0,2 giờ',
@@ -33,7 +33,7 @@ TEXT = {
                 'Tờ giấy thứ Sáu: trước trưa là đường ngang ở 230, sau trưa là đường ngang ở 238',
                 'Nước rút dần từ 290 về phía 200. Sau ngày thứ 8, đường cong nằm trong dải rộng 10 phía trên 200',
                 'Đường thẳng vẽ vận tốc trung bình của hòn đá, có lỗ hổng ở thời điểm 1, độ cao 10',
-                'Năm bước: cái lỗ, nêu epsilon, đáp delta, một quy tắc cho mọi epsilon, hai bên']),
+                'Bốn bước: cái lỗ, nêu epsilon, đáp delta, một quy tắc cho mọi epsilon']),
 }
 
 
@@ -170,8 +170,8 @@ def falling(t, num):
 
 
 def road(t, num):
-    s = Sheet(700, 215)
-    s.road(t['road'])
+    s = Sheet(700, 100)
+    s.road(t['road'], each=4, w=150)
     return s
 
 
