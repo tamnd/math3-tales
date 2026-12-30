@@ -1,290 +1,172 @@
 ---
-title: Bánh quay, bánh không quay
+title: Chiếc ô trong cỗ máy
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Ba cái giá đồng trong sảnh làm được việc của mọi cánh cổng: giá đầu xoay, giá giữa kéo, giá cuối xoay. Khi được đặt đúng cho cánh cổng cuối cùng, chúng làm nó ngân lên, và hai cái then bắt đầu trượt. Rồi Oliver muốn có đúng căn bậc hai của năm, và cái bánh nhỏ gãy mất một răng. Bây giờ nó đứng ở số không. Cái then ngắn đã rơi về chỗ cũ, còn cái then dài thì không.
+Bác nông dân cho chiếc ô vào máy, và giờ bác đến đòi lại.
+
+Bác mua mấy cỗ máy cũ chỉ để chặn đống rơm, và lẽ ra chuyện chỉ có thế. Nhưng một cỗ có tấm biển 3 0 / 4 0, nhìn mãi cũng tò mò. Bác đút thử cây chổi, đặt nằm ngang, máy trả ra một cây sào hái lê dài gấp năm. Bác đút cái cào, cũng được như vậy. Đến lúc trời đổ mưa, bác nghĩ: giá có chiếc ô to gấp năm thì che được cả đống rơm. Ô đang ướt nên bác dựng đứng ô mà cho vào, cán chúc xuống dưới. Chẳng có gì chui ra. Bác đợi đến bữa tối, rồi khiêng cỗ máy lên xe bò, chở thẳng đến nhà giáo sư.
+
+Oliver ghé mắt vào khe trước, rồi vòng ra ghé mắt vào khe sau. Nhìn xuyên qua máy thấy rõ đôi ủng của bác nông dân. Vậy chiếc ô ở đâu?
+
+::: {.verse}
+**Lời bác nông dân**
+
+| Tôi đưa chổi, máy trả sào,
+| Cho cào tay ngắn, ra cào dài ghê.
+| Dựng ô cho đứng chỉnh tề,
+| Đợi qua bữa tối, chưa về tới nơi.
+| Nhìn qua khe máy, trời ơi,
+| Thấy luôn bờ giậu, ô tôi chẳng còn.
 :::
 
-Sáng thứ Tư, cô Clara tìm mãi không thấy cái phễu.
+## Đọc các mặt số
 
-Ở chỗ vẫn treo phễu có một mẩu giấy. *Cháu mượn. Có người ốm. O.*
+Lắc máy cũng vô ích. Cô bé Alice tính xem phải chỉnh ba cỗ máy trên bánh xe thế nào để chúng làm đúng việc của cỗ máy này. Cột thứ nhất trên biển là $(3;4)$, dài $5$. Cột thứ hai là $(0;0)$. Vậy mũi tên nằm ngang được kéo thành $5$, mũi tên đứng bị ép về $0$, và máy đầu không cần xoay gì cả. Máy cuối xoay mũi tên nằm ngang về hướng $(3;4)$, tức là $53{,}1$ độ sang trái.
 
-"Ai ốm thế?" giáo sư hỏi.
+Trong hai giá trị kỳ dị có một số bằng $0$, và chiếc ô đã đứng đúng theo hướng ấy. Số lượng giá trị kỳ dị khác $0$ gọi là **hạng** của cỗ máy. Hạng đếm những hướng đôi một vuông góc mà máy còn giữ lại được. Cỗ máy làm hỏng bữa trưa có hạng $2$, cỗ máy này có hạng $1$.
 
-"Tôi chẳng nghe ai ốm cả," cô Clara nói. "Mà nó cũng có mang súp theo đâu."
+Đếm số $0$ trên biển thì không biết được hạng. Tấm biển 1 1 / 1 1 chẳng có số $0$ nào, thế mà hai giá trị kỳ dị lại là $2$ và $0$: máy đưa $(1;1)$ đến $(2;2)$, còn $(1;-1)$ thì đến $(0;0)$.
 
-Mười rưỡi, khi Alice và giáo sư đến cuối sảnh, thứ đầu tiên họ thấy là hai chiếc giày. Phần còn lại của Oliver nằm dưới cái giá giữa. Cậu áp miệng rộng của phễu vào khung đồng, ghé tai vào đầu nhỏ, còn tay kia thì xoay cái bánh lớn, nhích tới một chút, nhích lui một chút.
+![Hình 1. Cỗ máy làm gì với mũi tên nằm ngang và với mũi tên đứng.](figs/01-vi.svg)
 
-"Cậu ấy ở đây từ chín giờ," người giữ sảnh nói khẽ. "Chạy tới đấy. Cậu ấy bảo tôi đừng đánh bóng nữa. Đánh bóng thì ồn."
+## Oliver ngồi đợi với cái rổ
 
-"Anh Oliver?" Alice gọi.
+Oliver chưa chịu. Cậu nghĩ chiếc ô chỉ mắc kẹt, trước sau gì cũng ra. Mấy cây sào đều bay ra theo hướng $(3;4)$. Thế là cậu ôm một cái rổ to, đứng ở phía vuông góc với hướng ấy, chỗ rộng rãi đủ cho một chiếc ô. Cậu đứng suốt một tiếng. Bác nông dân cho vào một cái chĩa, hai cọc đậu và một cái thìa gỗ, thứ thì đặt ngang, thứ thì đặt chéo. Tất cả đều bay vụt qua trước mặt Oliver theo hướng $(3;4)$, hoặc theo hướng ngược hẳn lại.
 
-"Suỵt," Oliver nói. "Bánh này khỏe."
+Trong cả khu vườn, cậu đã chọn đúng cái chỗ mà không món đồ nào từ máy này đến được. Cho gì vào cũng thế, máy giữa làm mọi thứ nằm ngang, rồi máy cuối xoay những thứ nằm ngang vào cùng một đường thẳng. Phía trước khe có hai gian: một gian cho những gì được kéo, một gian cho những gì bị mất. Phía sau khe cũng có hai gian: một gian đồ vật đến được, một gian không bao giờ có gì đến. Mũi tên dài $0$ thì gian nào cũng có. Trong bảng, "chỉ có 0" nghĩa là gian ấy không có gì khác ngoài mũi tên này, coi như bỏ trống.
 
-Cậu chui ra. Quanh tai cậu có một vòng đen, và trông cậu như người cả đêm không ngủ, nhưng không còn cái vẻ của hôm thứ Ba nữa.
+| Gian | Tên gọi | Máy của bác nông dân | Máy 3 0 / 4 5 | Máy của cô nặn tượng |
+|---|---|---|---|---|
+| Phía trước, được kéo | Không gian hàng | đường thẳng qua (1; 0) | cả mặt phẳng | cả mặt phẳng |
+| Phía trước, bị mất | Không gian nghiệm | đường thẳng qua (0; 1) | chỉ có 0 | chỉ có 0 |
+| Phía sau, đến được | Không gian cột | đường thẳng qua (3; 4) | cả mặt phẳng | một mặt phẳng nghiêng |
+| Phía sau, không đến được | Không gian nghiệm trái | đường thẳng qua (−4; 3) | chỉ có 0 | đường thẳng qua (1; −1; −1) |
 
-"Cô Clara bảo trong ấy vẫn còn cái gì đúng," cậu nói. "Anh nghĩ về câu ấy suốt đêm. Hôm qua anh chỉ nhìn vào chỗ hỏng. Chữa máy mà làm thế thì không được! Trước hết phải biết cái gì vẫn chạy. Có thế mới biết chỗ nào khỏi phải đụng vào." Cậu vỗ vỗ cái giá đầu, rồi cái giá cuối. "Hai đứa này vẫn xoay như trước. Anh nghe từng cái răng một rồi. Bánh lớn cũng khỏe. Chỉ có bánh nhỏ thôi."
+![Hình 2. Bốn gian của cỗ máy. Oliver đứng ở gian thứ tư.](figs/02-vi.svg)
 
-"Cái ấy thì hôm qua mình biết rồi mà," Alice nói.
+Đây là bốn không gian con của chương 5. Hồi đó phải khử hết một trang giấy mới tìm ra. Với ba cỗ máy, chúng bày sẵn trước mắt. Nhắc lại chương 4: một số mũi tên sinh ra một gian nếu mọi mũi tên trong gian ấy đều là tổng các bội của chúng, và chúng là cơ sở nếu không mũi tên nào thừa. Trong chữ thập đi vào, những cánh ứng với giá trị kỳ dị khác $0$ sinh ra không gian hàng, các cánh còn lại sinh ra không gian nghiệm. Các cánh của chữ thập đi ra cũng chia như thế thành không gian cột và không gian nghiệm trái. Những cánh này đều dài $1$ và đôi một vuông góc, nên gian nào cũng có một cơ sở rất tiện để đo. Hạng bằng $r$ thì mỗi phía có $r$ cánh dùng được. Các cánh còn lại, ở phía trước thuộc gian bị mất, ở phía sau thuộc gian không đến được.
 
-"Không. Mình biết là nó hỏng. Mình chưa biết bây giờ nó *làm gì*."
+Gian thứ tư cũng có ích. Mọi thứ đi ra từ máy của cô nặn tượng đều vuông góc với $(1;-1;-1)$, nên số thứ nhất luôn bằng tổng hai số kia. Ai đưa cho bạn $(5;1;1)$ thì bạn biết ngay mũi tên ấy không từ máy này mà ra, vì $1+1$ không bằng $5$.
 
-![Hình 1. Oliver lắng nghe. Bánh lớn vẫn quay, còn bánh nhỏ đứng ở số không.](figs/1-funnel.svg)
+## Số nào nhân với 0 cũng bằng 0
 
-## Hai thanh là đủ
+Nếu cầm chiếc ô nghiêng thì sao? Alice thử mũi tên $(1;1)$, tức là một bước theo chiều ngang và một bước lên trên. Máy giữ phần thứ nhất, bỏ phần thứ hai, và trả ra $(3;4)$. Mũi tên $(1;3)$ cũng thành $(3;4)$. Mũi tên $(1;0)$ cũng vậy.
 
-"Mình cho đĩa chạy qua đi," Alice nói. "Hay là một trăm thanh. Rồi sẽ thấy."
+![Hình 3. Ba chiếc ô khác nhau đi vào, lần nào cũng ra cùng một cây sào.](figs/03-vi.svg)
 
-"Anh chỉ gửi hai thanh," Oliver nói.
+Vì thế, người đứng sau máy không cách nào biết được chiếc nào đã đi vào. Phần đứng của chiếc ô không kẹt ở đâu cả. Phần ấy đã bị nhân với $0$, mà số nào nhân với $0$ cũng bằng $0$. Nhìn số $0$ thì không biết trước đó là $1$ hay $3$. Oliver đặt cái rổ xuống. Alice giảng lại cho bác nông dân, bác lịch sự nghe đến hết rồi hỏi bao giờ thì lấy được ô. Giáo sư đưa cho bác chiếc ô của mình.
 
-Cậu đã để sẵn. Đó là hai căm hôm thứ Hai, (1, 3) và (−3, 1), hai căm đi vào vuông góc và đi ra cũng vuông góc. Cậu đặt căm thứ nhất trước ba cái giá rồi đẩy. Nó bị xoay, bị kéo, lại bị xoay, và ra thành (15, 15).
+## Ban nhạc hai người
 
-"Đúng y như cánh cổng làm," giáo sư nói.
+Trời còn mưa nên bác nông dân ở lại uống trà. Bác thổi kèn tuba trong ban nhạc của làng, và bác thấy lạ là ba cỗ máy lại làm việc lần lượt. Trong ban nhạc thì mọi người chơi cùng lúc, người nghe nghe được tổng của tất cả. Alice thử xem có tháo cỗ máy theo kiểu ấy được không. Cô theo riêng cánh thứ nhất đi qua cả ba máy, rồi theo riêng cánh thứ hai. Thế là có hai nhạc công làm việc bên cạnh nhau.
 
-"Vâng. Căm này chẳng nhận thấy có chuyện gì xảy ra hết." Oliver cầm căm thứ hai. "Giờ đến cái này. Đáng ra phải là (−5, 5)."
+Mỗi nhạc công có một cánh $\mathbf v$, một số $\sigma$ và một cánh $\mathbf u$. Họ dùng tích vô hướng của chương 1 để đo xem mũi tên đi được bao xa dọc theo $\mathbf v$, nhân số đo ấy với $\sigma$, rồi gửi kết quả ra theo $\mathbf u$. Trong máy 3 0 / 4 5, người thứ nhất có $\mathbf v_1=(0{,}707;0{,}707)$, $\sigma_1=6{,}708$ và $\mathbf u_1=(0{,}316;0{,}949)$. Người thứ hai có $\mathbf v_2=(-0{,}707;0{,}707)$, $\sigma_2=2{,}236$ và $\mathbf u_2=(-0{,}949;0{,}316)$. Khi mũi tên $(1;0)$ đi vào, cả hai đo được cùng một độ dài, nhưng số đo của người thứ hai mang dấu trừ, vì hình chiếu của mũi tên rơi vào nửa phía sau của cánh (Hình 4).
 
-Cậu đẩy. Họ nghe nó va cộc vào giá đầu. Ở giá giữa thì chẳng nghe gì. Họ nhìn vào phía sau giá cuối, họ chờ, và Euclid nghiêng đầu sang một bên.
-
-Không có gì đi ra.
-
-"Mắc kẹt à?" người giữ sảnh hỏi và đưa cây đèn vào trong cái giá giữa. Trong giá không có gì.
-
-"Không phải là nó ra ngắn hơn," Oliver nói. "Nó không ra. Nó bị nuốt mất rồi."
-
-Cái im lặng này Alice có quen. Cô phải nghĩ một lúc mới nhớ ra đã gặp nó ở đâu. "Căn phòng lặng!" cô nói. "Trong nhà của ông Edmund, chỗ có pho mát ấy! Ở đó mình quay đến mỏi rã tay mà cỗ máy chẳng hay biết gì."
-
-"Chính nó," Oliver nói. "Bây giờ em lấy một thanh khác đi, thanh nào cũng được."
-
-Cô lấy (−2, 4). Nó ra thành (15, 15). Cô lấy (4, 2), và nó cũng ra thành (15, 15). Cô lấy một thanh dài nằm bẹt, (7, 1), và lần thứ ba nhận được đúng thanh ấy.
-
-"Thanh nào cũng là căm lành, có thêm một ít căm bị nuốt," Oliver nói. "Một căm lành cộng một căm kia, hay bớt một, hay bớt hai. Nó chỉ nghe thấy phần của căm lành. Phần còn lại mất hút, mà nó cũng chẳng báo cho mình là có phần còn lại."
-
-![Hình 2. Bên trái có bốn thanh khác nhau đi vào. Thanh đỏ bị nuốt. Ba thanh kia đi ra thành cùng một thanh.](figs/2-swallowed.svg)
-
-## Bốn phòng, đọc là ra
-
-"Hồi ở nhà của ông Edmund, mình mất trọn ngày thứ Sáu mới tìm ra bốn phòng," Alice nói. "Mà bác William còn phải dỡ cả tường."
-
-"Ở đây thì anh đọc ra được," Oliver nói. Cậu không khoe. Nghe giọng thì chính cậu cũng ngạc nhiên. Cậu ngồi xuống, cầm phấn viết bốn dòng lên sàn.
-
-*Nó nghe: (1, 3).*
-
-*Nó nuốt: (−3, 1).*
-
-*Thứ đi ra: luôn nằm trên (1, 1), đường đi lên.*
-
-*Thứ không bao giờ ra: những gì nằm trên (−1, 1), đường đi xuống.*
-
-"Hai dòng đầu là hai căm đi vào," cậu nói, "hai dòng sau là hai đường khắc trên cửa. Một bánh quay, nên có một căm qua được và một đường có thứ tới được. Bánh kia đứng yên, nên một căm bị mất và một đường bỏ không. Chỉ cần nhìn bánh là biết."
-
-"Thế bốn phòng rộng bao nhiêu?" giáo sư hỏi, tuy ông biết rồi.
-
-"Mỗi phòng một bước ạ. Có bao nhiêu bánh quay thì là bấy nhiêu. Đó là cái từ của ông đấy."
-
-"Hạng," giáo sư nói. "Đếm xem mấy bánh không đứng ở số không." Ông nhìn bốn dòng phấn. "Ba mươi năm nay ông dạy cái này bằng một trang rưỡi tính toán."
-
-"Còn trước ba giờ chiều hôm qua, lúc cả hai bánh cùng quay thì sao?" người giữ sảnh hỏi.
-
-"Thì nó nghe được hết, và chẳng có căn phòng lặng nào cả," Alice nói. "Không mất một thanh nào."
-
-Người giữ sảnh ghi câu ấy vào sổ. Đó là điều đầu tiên mà cuốn sổ có được về cánh cổng cuối cùng.
-
-## Thứ còn thiếu
-
-"Vậy là một nửa vẫn lành," Alice nói. "Em muốn biết nửa kia trông thế nào. Cái nửa bị thiếu ấy."
-
-"Thứ bị thiếu thì em định nhìn bằng cách nào?"
-
-"Bằng phấn," Alice nói, và cô lấy viên phấn của Oliver.
-
-Cô biết cánh cổng làm gì với một bước sang phải và một bước lên trên. Bây giờ cô gửi cả hai bước qua ba cái giá hỏng, rồi viết hai kết quả cạnh nhau.
-
-| Đi vào | Cánh cổng làm ra | Ba giá hỏng làm ra | Thiếu |
+| Nhạc công | Đo được | Nhân với σ của mình | Gửi ra |
 |---|---|---|---|
-| (1, 0) | (3, 0) | (1,5; 1,5) | ? |
-| (0, 1) | (4, 5) | (4,5; 4,5) | ? |
+| Người thứ nhất | 0,707 | 0,707 · 6,708 = 4,743 | (1,5; 4,5) |
+| Người thứ hai | −0,707 | −0,707 · 2,236 = −1,581 | (1,5; −0,5) |
+| Cả hai cộng lại | | | (3; 4) |
 
-"Thứ mà ba giá làm ra thì cả hai lần đều nằm trên đường đi lên," cô nói. "Chuyện ấy không lạ. Nhưng em phải thêm cái gì vào thì nó mới đúng lại?"
+![Hình 4. Mũi tên (1; 0) đến với cả hai nhạc công, và hai câu trả lời của họ cộng lại thành (3; 4).](figs/04-vi.svg)
 
-Bạn hãy tính trước khi đọc tiếp. Từ (1,5; 1,5) đến (3, 0) còn bao xa, và từ (4,5; 4,5) đến (4, 5) còn bao xa? Hãy vẽ hai mẩu còn thiếu từ cùng một cái đinh. Bạn thấy gì? Còn nếu bạn muốn làm thợ chữa máy trước đã, thì đây là bốn cỗ máy có người mang đến phàn nàn.
+Cột cuối của bảng được tính như sau: $4{,}743\cdot0{,}316\approx1{,}5$ và $4{,}743\cdot0{,}949\approx4{,}5$. Mỗi nhạc công cũng là một cỗ máy nhỏ, nên cũng có tấm biển của mình. Ta vừa tìm được cột thứ nhất của tấm biển, vì đó là nơi $(1;0)$ đi đến. Muốn có cột thứ hai thì cho mũi tên $(0;1)$ vào. Người thứ nhất lại đo được $0{,}707$ và lại gửi ra $(1{,}5;4{,}5)$. Người thứ hai lần này đo được $+0{,}707$, nên câu trả lời đổi dấu thành $(-1{,}5;0{,}5)$. Hai tấm biển đây:
 
-::: {.play #repair-shop}
-![](figs/play-still.svg)
+$$\begin{pmatrix}3&0\\4&5\end{pmatrix}=\begin{pmatrix}1{,}5&1{,}5\\4{,}5&4{,}5\end{pmatrix}+\begin{pmatrix}1{,}5&-1{,}5\\-0{,}5&0{,}5\end{pmatrix}$$
 
-**Nó nuốt thanh nào?** Xoay thanh bên trái cho đến khi cỗ máy nuốt mất nó, rồi bấm nút. Bốn căn phòng của máy sẽ hiện ra. Hãy để ý thanh bên phải ngay trước và ngay sau lúc nó biến mất. Trong bốn người chủ có một người phàn nàn oan cho máy. Trên giấy: cỗ máy có các hàng 1 2 và 2 4 biến thanh (x, y) thành (x + 2y, 2x + 4y). Những thanh nào ra số không? Mọi thứ còn lại đi ra trên đường nào?
+![Hình 5. Cộng hai tấm biển của hai nhạc công thì được tấm biển của cả cỗ máy.](figs/05-vi.svg)
+
+Tấm biển của một nhạc công là tích của một cột với một hàng, $\sigma\,\mathbf u\mathbf v^{\mathsf T}$. Chẳng hạn, số ở góc trên bên phải bằng $\sigma$ nhân số thứ nhất của $\mathbf u$ nhân số thứ hai của $\mathbf v$. Vì vậy hàng nào cũng là một bội của cùng một hàng $\mathbf v^{\mathsf T}$, và tấm biển có hạng $1$. Còn cỗ máy nào cũng là tổng của các nhạc công như thế, hạng bằng bao nhiêu thì có bấy nhiêu người:
+
+$$A=\sigma_1\mathbf u_1\mathbf v_1^{\mathsf T}+\sigma_2\mathbf u_2\mathbf v_2^{\mathsf T}+\dots+\sigma_r\mathbf u_r\mathbf v_r^{\mathsf T}$$
+
+Máy của bác nông dân chỉ có một nhạc công, và hễ cái gì đứng thẳng là ông này không nghe thấy. Giá trị kỳ dị cho biết ai chơi to, ai chơi nhỏ. Nếu người thứ hai chơi rất nhỏ thì có thể cho ông về nghỉ. Khi ấy thiếu mất bao nhiêu, đến truyện 13.6 ta sẽ tính.
+
+## Diện tích
+
+Cho một hình vuông cạnh $1$ vào máy 3 0 / 4 5. Phép xoay không làm thay đổi diện tích. Phép kéo thì nhân diện tích với $\sqrt{45}\approx6{,}71$ rồi với $\sqrt5\approx2{,}24$, nhân lại là $\sqrt{225}=15$ lần. Vậy với bảng số vuông, tích các giá trị kỳ dị là hệ số nhân của diện tích, và đó cũng là định thức bỏ dấu đi. Bác nông dân cứ nghĩ số trên biển càng lớn thì đồ vật chui ra càng to. Nhưng tấm biển 1000 1000 / 1000 1000 có giá trị kỳ dị $2000$ và $0$, nên cánh đồng nào vào máy cũng thành một đường thẳng, diện tích bằng $0$.
+
+![Hình 6. Qua máy 3 0 / 4 5, hình vuông diện tích 1 thành hình bình hành diện tích 15. Qua máy của bác nông dân, hình vuông chỉ còn là một đoạn thẳng.](figs/06-vi.svg)
+
+## Đường quay về
+
+Muốn làm ngược ba việc thì phải bắt đầu từ việc cuối cùng, như cởi giày rồi mới cởi tất. Máy cuối xoay trở lại, máy giữa đã nhân ở đâu thì chia ở đó, rồi máy đầu xoay trở lại:
+
+$$A^{-1}=V\,\Sigma^{-1}\,U^{\mathsf T}$$
+
+Ở máy 3 0 / 4 5, khi quay về, cánh dài được nhân với $1/6{,}71\approx0{,}15$ và cánh ngắn được nhân với $1/2{,}24\approx0{,}45$. Lúc đi cánh nào được kéo ít nhất thì lúc về phải kéo mạnh nhất. Còn với máy của bác nông dân thì phải chia cho $0$, nên không có đường về.
+
+![Hình 7. Đường quay về. Các máy đứng theo thứ tự ngược lại, và hai độ dài chuyển thành phép chia.](figs/07-vi.svg)
+
+## Con đường đã đi
+
+![Hình 8. Năm điều đọc được từ ba cỗ máy. Đọc điều nào trước cũng được.](figs/08-vi.svg)
+
+Tạnh mưa, bác nông dân đánh xe về, che chiếc ô của giáo sư, cỗ máy lắc lư phía sau. Từ nay bác chỉ dùng máy để làm cọc đậu. Alice viết lời cho buổi hòa nhạc sắp tới của ban nhạc làng, và bác hứa sẽ tự mình thổi phần của người thứ nhất:
+
+::: {.verse}
+**Ban nhạc hai người**
+
+| Ông thứ nhất nghe nốt,
+| Thổi vang khắp cả nhà.
+| Ông thứ hai thổi nhỏ,
+| Chỉ bằng một phần ba.
+|
+| Chẳng ai chờ ai cả,
+| Hai ông cùng cất lên.
+| Cộng hai phần nhạc lại,
+| Ra bảng số còn nguyên.
 :::
 
-"Cái thứ nhất thiếu (1,5; −1,5)," Alice nói. "Cái thứ hai thiếu (−0,5; 0,5)."
-
-Cô vẽ cả hai. Một mẩu chạy xuống về bên phải, mẩu kia chạy lên về bên trái. Cô đặt viên phấn xuống, nhìn cánh cửa, rồi lại nhìn sàn.
-
-"Cả hai đều nằm trên đường đi xuống," Oliver nói.
-
-"Vậy thứ bị thiếu đâu có lộn xộn," Alice nói. "Nó gọn gàng lắm! Nó đặt mọi thứ lên *một* đường, y như cái nửa mình đang có. Nó cũng là một cổng dẹt!"
-
-![Hình 3. Một bước sang phải và một bước lên trên. Xanh là thứ ba giá hỏng làm ra, đỏ là thứ còn thiếu, đen là thứ cánh cổng làm ra.](figs/3-missing.svg)
-
-Tất cả cùng nhìn cánh cổng cuối cùng, với hai đường khắc mảnh cắt nhau vuông góc. Một đường đi lên, một đường đi xuống.
-
-"Nó là hai cổng dẹt," Oliver nói. "Chỉ có thế thôi. Một cổng đặt mọi thứ lên đường dài, cổng kia đặt lên đường ngắn."
-
-"Trong sảnh này có bốn cổng dẹt," người giữ sảnh nói, giọng hơi tủi. "Tôi vẫn thương chúng nó. Chúng làm được ít việc quá."
-
-## Nửa kia
-
-Đúng lúc ấy Oliver nảy ra một ý, và cả khuôn mặt cậu cho biết là có một ý.
-
-"Mình có một cái bánh còn chạy," cậu nói. "Sao lúc nào nó cũng phải làm *cùng một* nửa?"
-
-Cậu đặt bánh lớn ở hai phẩy hai mươi tư, con số đáng ra của bánh nhỏ. Cậu xoay giá đầu một trăm sáu mươi mốt phẩy sáu độ sang phải, để lần này chính cái căm bị nuốt nằm trước cái bánh lành. Cậu xoay giá cuối một trăm ba mươi lăm độ sang trái, để mọi thứ nằm dọc theo đường đi xuống. Rồi cậu cầm căm (−3, 1) và đẩy.
-
-Nó ra thành (−5, 5).
-
-Sau đường đi xuống, cái then ngắn bắt đầu trượt, nhẹ nhàng, rồi dừng với một tiếng tách. Nó mở rồi. Và sau đường đi lên, với một tiếng thịch làm kẹp phơi nảy lên trong giỏ, cái then dài sập xuống.
-
-"Ơ kìa!" Oliver kêu lên. "Có bảo mày đâu!"
-
-Cậu đặt lại như cũ, thế là cái dài mở và cái ngắn rơi. Cậu thử ba lần. Cậu làm nhanh dần lên, nhưng hai cái then còn nhanh hơn.
-
-"Thế thì mình làm một nửa, *rồi* làm nửa kia," Alice nói. "Cho một cái đĩa qua nửa thứ nhất. Mình xoay lại các bánh. Rồi cho chính cái đĩa ấy qua lần nữa, lần này là nửa thứ hai. Thế là nó được cả hai."
-
-Nghe rất phải. Họ lấy căm lành, (1, 3), vì với căm này họ biết mình muốn gì, đó là (15, 15). Nó đi qua nửa thứ nhất và ra thành (15, 15). Oliver đặt lại các bánh, và họ đẩy cái thanh dài ấy qua thêm lần nữa. Phải bốn người mới đẩy nổi.
-
-Nó ra thành (15, −15). Nó nằm trên đường đi xuống, quay lưng lại cánh cổng mà chỉ vào trong sảnh.
-
-"Thế này còn tệ hơn là không có gì," Oliver nói.
-
-Alice đi một vòng quanh thanh đồng dài. Cô bực, và cô bực chính mình. "Nửa thứ hai có được thấy cái căm đâu," cô nói. "Nó chỉ nhận cái mà nửa thứ nhất để lại. Đáng ra nó phải được một căm mới nguyên. Mà với căm mới nguyên ấy thì nó sẽ *chẳng nói gì*, vì căm này đâu phải việc của nó." Cô dừng lại. "Chúng không được làm đứa trước đứa sau. Cả hai phải nhận *cùng một thứ*, cùng một lúc, rồi mình ghép những gì chúng nói lại. Đầu cái này nối vào đuôi cái kia."
-
-Cô vẽ bằng phấn. (1,5; 1,5), và nối vào đầu nó là (1,5; −1,5). Cô đứng ở (3, 0). (4,5; 4,5), và nối vào đầu nó là (−0,5; 0,5). Cô đứng ở (4, 5).
-
-"Đứa trước đứa sau, đó là nhân," giáo sư nói. "Cả hai cùng lúc, đó là *cộng*."
-
-![Hình 4. Một cái que mười ba ô và một cái que bốn ô rưỡi. Đem cộng từng điểm một thì ra quả trứng.](figs/4-sum.svg)
-
-"Thì ra bánh thứ hai là để làm việc ấy," Oliver nói. "Cái giá giữa đâu có kéo hai lần. Nó có hai bánh để hai nửa xảy ra cùng một lúc." Cậu nhìn chỗ trống trên bánh nhỏ. "Nửa nào cháu cũng làm được, nếu làm riêng. Nhưng cháu không ở hai chỗ cùng một lúc được."
-
-::: verse
-| Máy hư xin chớ đập bừa,
-| ghé tai nghe đã, xem vừa hỏng đâu.
-| Nửa nào còn tốt như đầu
-| thì thôi để đấy, khỏi cầu thợ thay.
-:::
-
-Cậu hát khẽ mấy câu ấy trong lúc rút các chốt lên. Cậu bảo là nghe được trong cái phễu.
-
-## Chỉ một cái ở giữa
-
-Bởi vì đó chính là điều cậu muốn biết từ lúc chín giờ. Không phải làm lại cả ba cỗ máy. Làm cả ba thì bác William mất một tuần, mà một tuần thì họ không có. Giá đầu lành, giá cuối cũng lành. Chỉ cần làm lại cái ở giữa, có hai bánh, ngoài ra không cần gì nữa.
-
-"Kịp ngày mai không?" giáo sư hỏi.
-
-"Cháu sẽ hỏi bác ấy," Oliver nói. "Cháu làm hỏng thì cháu đi hỏi."
-
-Họ nhấc cái giá giữa ra khỏi lỗ. Cái then dài rơi xuống, và lần này thì họ đã biết trước. Rồi họ đẩy cái giá đi suốt chiều dài sảnh, qua cổng xô nghiêng, qua cổng gương và bốn cổng dẹt, mất một tiếng rưỡi. Có một bánh lăn cứ kêu kin kít. Euclid ngồi trên giá, vì phải có ai ngồi chứ.
-
-Đến chỗ bốn cổng dẹt, người giữ sảnh, đang cầm đèn đi trước, đứng lại một lúc.
-
-"Hai đứa chúng bay gộp lại là thành một cánh cổng cuối cùng đấy," người giữ sảnh bảo chúng. "Tôi chỉ muốn báo cho biết thế thôi."
-
-![Hình 5. Còn một tiếng rưỡi nữa mới đến cầu thang. Bánh lăn phía sau kêu kin kít.](figs/5-rolling.svg)
+Ra đến cổng, bác nông dân còn ngoái lại. Bác hàng xóm cũng mua một cỗ máy cũ, và từ hôm đó hai người không nhìn mặt nhau, vì ai cũng bảo máy của mình mạnh hơn. Bây giờ các mặt số đã bày ra cả rồi, chắc phải có người phân xử được. Trong hai cỗ máy, cỗ nào mạnh hơn?
 
 ## Bí mật toán học
 
-Viết một bảng thành ba cỗ máy, $A=U\Sigma V^{\mathsf T}$, là đọc ra được gần hết những gì người ta muốn biết về nó. Gọi $r$ là số bánh không đứng ở số không.
+> Cho $A=U\Sigma V^{\mathsf T}$ có $m$ hàng, $n$ cột và có đúng $r$ giá trị kỳ dị dương.
+>
+> **Hạng:** $r$ là hạng của $A$.
+>
+> **Bốn cơ sở:** $\mathbf v_1,\dots,\mathbf v_r$ của không gian hàng và $\mathbf v_{r+1},\dots,\mathbf v_n$ của không gian nghiệm. $\mathbf u_1,\dots,\mathbf u_r$ của không gian cột và $\mathbf u_{r+1},\dots,\mathbf u_m$ của không gian nghiệm trái.
+>
+> **Tổng các phần hạng một:** $A\mathbf x=\sigma_1(\mathbf v_1\cdot\mathbf x)\,\mathbf u_1+\dots+\sigma_r(\mathbf v_r\cdot\mathbf x)\,\mathbf u_r$.
+>
+> **Diện tích, thể tích:** nếu $A$ là ma trận vuông thì $|\det A|=\sigma_1\sigma_2\cdots\sigma_n$.
+>
+> **Nghịch đảo:** nếu $A$ là ma trận vuông và không giá trị kỳ dị nào bằng $0$ thì $A^{-1}=V\Sigma^{-1}U^{\mathsf T}$, với các giá trị kỳ dị là $1/\sigma_n\ge\dots\ge1/\sigma_1$.
 
-| Phòng ở 5.6 | Số chiều | Cơ sở gồm các phương vuông góc | Ba cái giá hỏng |
-|---|---|---|---|
-| Không gian hàng, thứ nó nghe | $r$ | $\mathbf v_1,\dots,\mathbf v_r$ | $(1,3)$ |
-| Không gian không, thứ nó nuốt | $n-r$ | $\mathbf v_{r+1},\dots,\mathbf v_n$ | $(-3,1)$ |
-| Không gian cột, thứ đi ra | $r$ | $\mathbf u_1,\dots,\mathbf u_r$ | $(1,1)$ |
-| Không gian không trái, thứ không bao giờ ra | $m-r$ | $\mathbf u_{r+1},\dots,\mathbf u_m$ | $(-1,1)$ |
+Không gian nghiệm gồm các $\mathbf x$ có $A\mathbf x=\mathbf 0$. Không gian nghiệm trái gồm các $\mathbf y$ có $A^{\mathsf T}\mathbf y=\mathbf 0$, tức là những mũi tên vuông góc với mọi thứ đi ra. Dấu chấm trong $\mathbf v_1\cdot\mathbf x$ là tích vô hướng, cho biết $\mathbf x$ đi được bao xa dọc theo $\mathbf v_1$.
 
-Vậy $r$ chính là **hạng**. Lý do gói trong một dòng: $A\mathbf v_i=\sigma_i\mathbf u_i$. Nếu $\sigma_i$ khác không thì tới được phương $\mathbf u_i$. Nếu nó bằng không thì $\mathbf v_i$ bị nuốt. Cả cỗ máy cắt chìa của ông Edmund xưa nay cũng có hai bánh bên trong. Chúng đứng ở $\sqrt{70}\approx8{,}37$ và ở $0$, vì thế mà hai lưỡi giũa của nó chỉ có một ý kiến.
+Chỉ biết các giá trị kỳ dị thì chưa biết điều gì xảy ra khi máy chạy hai lần. Với máy 3 0 / 4 5, tích $AA$ có tấm biển 9 0 / 32 25, và lực kéo mạnh nhất là $41{,}2$ chứ không phải $6{,}71\cdot6{,}71\approx45$. Mũi tên dài nhất lúc đi ra không trùng với cánh mà máy kéo mạnh nhất, nên lần thứ hai mũi tên ấy không được kéo hết sức nữa. Với cỗ máy phải chạy cả trăm lần, hãy dùng các vector riêng của chương 8.
 
-Điều thứ hai là phép cộng. Nhân $U\Sigma V^{\mathsf T}$ ra, rồi gom những gì thuộc về cùng một bánh, ta được
+## Sổ tay của Alice
 
-$$A=\sigma_1\mathbf u_1\mathbf v_1^{\mathsf T}+\sigma_2\mathbf u_2\mathbf v_2^{\mathsf T}+\dots+\sigma_r\mathbf u_r\mathbf v_r^{\mathsf T}.$$
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Hạng | Số hướng còn sống sót | Xem cỗ máy giữ được bao nhiêu |
+| Không gian nghiệm | Chiếc ô đứng thành số 0 | Biết cái gì bị mất |
+| Không gian cột | Mọi cây sào bay ra theo một đường | Biết những kết quả nào có thể có |
+| Không gian nghiệm trái | Chỗ Oliver đứng đợi hoài | Nhận ra kết quả không thể có |
+| Các phần hạng một | Nhạc công đo, nhân, rồi gửi đi | Tách bảng số thành phần to và phần nhỏ |
+| Tích các $\sigma$ | Hình vuông nhỏ thành hình có diện tích 15 | Tìm hệ số nhân của diện tích |
+| Nghịch đảo | Ba máy theo thứ tự ngược, dùng 1/σ | Quay về, khi không σ nào bằng 0 |
 
-Mỗi mảnh là một cổng dẹt, tức là một bảng hạng một. Nó hỏi trong thứ đi vào có bao nhiêu phần $\mathbf v_i$, nhân số ấy với $\sigma_i$ rồi đặt dọc theo $\mathbf u_i$. Với cánh cổng cuối cùng thì đó là
+## Thử nghĩ xem
 
-$$\begin{pmatrix}3&4\\0&5\end{pmatrix}=\begin{pmatrix}1{,}5&4{,}5\\1{,}5&4{,}5\end{pmatrix}+\begin{pmatrix}1{,}5&-0{,}5\\-1{,}5&0{,}5\end{pmatrix}.$$
+1. Một cỗ máy nhận ba số và trả ra năm số. Các giá trị kỳ dị là $4$, $2$ và $0$. Mỗi gian trong bốn gian của máy cần bao nhiêu mũi tên dài $1$, đôi một vuông góc, để sinh ra?
+2. Cho chiếc ô vào máy 0 3 / 0 0. Cầm ô thế nào thì mất ô, cầm thế nào thì ô được kéo mạnh nhất? Ô đi ra theo hướng nào?
+3. Một cỗ máy vuông có chín con số, với các giá trị kỳ dị $4$, $2$ và $0{,}5$. Máy làm thể tích của một khối lập phương thay đổi thế nào? Trên đường về, lực kéo mạnh nhất là bao nhiêu?
 
-Có nhiều cách viết một bảng thành tổng những bảng dẹt. Trong tổng này thì các mảnh không vướng chân nhau: mảnh này nghe được gì thì các mảnh kia nuốt đi, và mảnh nào cũng viết lên một đường vuông góc với đường của các mảnh khác. Còn các bánh thì cho biết mỗi mảnh nặng bao nhiêu. Đến thứ Bảy ta sẽ cần tổng này.
-
-Trên các bánh còn đọc được hai điều nữa. Nếu bảng vuông thì tích của các bánh là độ lớn của định thức, $|\det A|=\sigma_1\sigma_2\cdots\sigma_n$, vì phép xoay không làm thay đổi diện tích. Ở đây là $3\sqrt5\cdot\sqrt5=15$, con số bằng đồng. Và nếu không bánh nào đứng ở số không thì đường về là $A^{-1}=V\Sigma^{-1}U^{\mathsf T}$. Mỗi bánh lật ngược thành $1/\sigma_i$, và máy cuối làm trước. Có một bánh ở số không thì chẳng có gì mà lật. Chuyện ấy ta sẽ gặp vào thứ Sáu.
-
-## Thử tại nhà: hai cái bóng và một cây bút chì
-
-Gấp tờ giấy hai lần, sao cho hai nếp gấp cắt nhau vuông góc. Đặt cây bút chì nằm xiên trên giấy, đuôi bút ở chỗ hai nếp gấp cắt nhau. Dùng góc vuông của một tờ giấy khác, kẻ từ đầu bút xuống nếp gấp thứ nhất một đường vuông góc với nếp gấp, rồi đánh dấu. Làm như thế với nếp gấp kia.
-
-Bây giờ bạn có hai đoạn, mỗi đoạn nằm trên một nếp gấp. Mỗi đoạn là do một cổng dẹt làm ra. Cắt hai băng giấy dài bằng hai đoạn ấy, đặt chúng nối đuôi nhau, mỗi băng giữ đúng hướng nếp gấp của mình. Bạn sẽ đến đúng đầu cây bút. Rồi tẩy đi một dấu và đưa tờ giấy cho người khác. Đầu bút lúc nãy có thể ở đâu? Người ấy chỉ ra được một đường thẳng, chứ không chỉ ra được một chỗ.
-
-## Câu đố
-
-1. Một cỗ máy có các hàng 3 0 và 4 0. Hãy gửi (1, 0) và (0, 1) qua nó. Hai bánh của nó đứng ở số nào, và bốn phòng của nó là gì?
-2. Một cỗ máy có ba tay quay và năm lưỡi giũa. Các bánh của nó đứng ở 4, 2 và 0. Bốn phòng của nó rộng bao nhiêu?
-3. Một cánh cổng có các bánh 5, 2 và 0,1. Con số bằng đồng của nó là bao nhiêu? Và đường về kéo một vật dài ra nhiều nhất là bao nhiêu lần?
-
-::: answers
-**1.** (1, 0) ra thành (3, 4), còn (0, 1) bị nuốt. Hai bánh đứng ở 5 và ở 0, vì (3, 4) dài năm ô. Nó nghe (1, 0), nuốt (0, 1), mọi thứ đi ra trên đường thẳng qua (3, 4), và không có gì ra trên đường thẳng qua (−4, 3). **2.** Có hai bánh khác không. Vậy căn phòng nó nghe rộng 2, căn phòng nó nuốt rộng 1. Phía lưỡi giũa thì hành lang rộng 2, còn cái tủ rộng 3. **3.** Là 1, vì 5 · 2 · 0,1 bằng 1. Đường về có các bánh 0,2; 0,5 và 10, nên nó kéo được một vật dài ra mười lần. Trên đường về, cái bánh nhỏ nhất lại là cái đắt nhất.
+::: {.answers}
+**Lời giải.** 1. Hạng bằng $2$, nên không gian hàng và không gian cột cần hai mũi tên mỗi bên. Phía trước có ba hướng, vậy không gian nghiệm cần một. Phía sau có năm hướng, vậy không gian nghiệm trái cần ba. 2. Cầm ngang thì mất, vì $(1;0)$ đi đến $(0;0)$. Cầm đứng thì được kéo mạnh nhất, vì $(0;1)$ đi đến $(3;0)$. Ô đi ra nằm ngang. 3. Thể tích được nhân với $4\cdot2\cdot0{,}5=4$. Trên đường về, lực kéo mạnh nhất là $1/0{,}5=2$, ứng với cánh đã bị ép ngắn lại.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Trong truyện, cái bánh hỏng chạy ngược về số không rồi đứng đó. Khi máy tính tìm các bánh của một bảng gồm những số đo được, hầu như chẳng bao giờ có số không trong đó. Có những thứ như 0,0003, và không ai ghi bên cạnh rằng đấy là một sự thật nhỏ hay một sai số đo lớn. Khi ấy phải có người quyết định từ con số nào trở xuống thì coi như bánh đứng yên. Hạng là một số nguyên, nhưng quyết định ấy thì không.
+**Tổng của những tích.** James Joseph Sylvester tìm ra phân tích này năm 1889, và ông nhìn nó từ phía ban nhạc. Tên một bài báo của ông, rất dài, nói đến việc đưa một dạng (tức là một bảng số viết thành tổng của các tích) về "tổng của n tích bằng một phép thế trực giao kép". Phép thế kép chính là hai chữ thập, còn $n$ tích là các nhạc công. Ông gửi một ghi chú về việc này đến tạp chí Comptes Rendus. Mười lăm năm trước, cũng trên tạp chí ấy, Camille Jordan đã thông báo kết quả của mình, và trước đó nữa Eugenio Beltrami đã công bố ở Ý (xem ghi chú của truyện 13.2). Sylvester không biết đến cả hai.
 
-Còn cái thanh bị nuốt thì không đi đâu cả. Đào dưới sàn sảnh lên cũng không thấy.
+*Nguồn: G. W. Stewart, "On the Early History of the Singular Value Decomposition", SIAM Review 35, 1993, trang 557.*
 
-## Trên bến tàu
+**Bốn gian trong một hình vẽ.** Nhiều sinh viên biết đến bốn gian này qua bài giảng của Gilbert Strang ở Viện Công nghệ Massachusetts. Trong bài viết "The Four Fundamental Subspaces: 4 Lines" (Bốn không gian con cơ bản: 4 đường thẳng), ông chọn một bảng có hai hàng, hai cột và hạng một, vì khi ấy cả bốn không gian con đều là đường thẳng trong mặt phẳng, vẽ ra được hết. Ông cũng nói cơ sở tốt nhất lấy từ đâu: từ các vector riêng của $A^{\mathsf T}A$. Cỗ máy nuốt mất chiếc ô chính là một bảng số như thế.
 
-Bác William đi hai vòng quanh cái giá. Bác lấy một ngón tay xoay bánh lớn, còn bánh nhỏ thì bác không xoay.
-
-"Đến mai," bác nói.
-
-"Chỉ cái này thôi ạ," Oliver nói. "Hai cái kia khỏe. Cháu nghe rồi."
-
-Bác William nhìn vòng đen quanh tai cậu và gật đầu, như người ta gật đầu với bạn cùng nghề. "Bác làm hai cái," bác nói. "Trong một đêm thì bác không làm được cái nào cho đúng hẳn. Nhưng làm hai cái thì sẽ có một cái tốt hơn cái kia."
-
-"Làm sao biết là cái nào ạ?" Alice hỏi.
-
-"Thì đo," bác William nói và cởi áo khoác.
-
-Bữa tối, cô Clara nhận lại cái phễu. Cô xoay nó và nhòm vào trong. Rồi cô cúi xuống, áp miệng rộng của phễu lên áo len của Oliver, và nghe khá lâu.
-
-"Sao ạ?" Oliver hỏi.
-
-"Cả hai bánh đều chạy," cô Clara nói. "Ăn đi."
-
-Cậu ăn ba đĩa.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện xảy ra thế nào? · Một ống giấy cuộn**
-
-Năm 1816, một phụ nữ trẻ có dấu hiệu bệnh tim đến gặp thầy thuốc René Laennec, người làm việc ở bệnh viện Necker tại Paris. Về sau ông viết rằng vì tuổi và giới của người bệnh, ông không thể áp tai lên ngực cô. Nhưng ông nhớ ra rằng âm thanh truyền được qua vật rắn. Ông cuộn giấy thành một cái ống chặt, đặt một đầu lên vùng tim, đầu kia ghé vào tai mình, và theo lời ông kể thì ông nghe tim rõ hơn cả khi áp tai trực tiếp. Sau đó ông thử nhiều chất liệu khác và chọn một ống gỗ rỗng. Cuốn sách năm 1819 của ông mô tả các âm thanh và cho biết âm nào thuộc về bệnh nào.
-
-*Nguồn: Historia Medica, bài về ống nghe từ năm 1816 đến 1852; V. Robinson, Pathfinders in Medicine, 1912, trang 226 và 227.*
-:::
-
-::: card
-**Hôm nay vẫn dùng · Hai bài hát trong một rãnh**
-
-Đĩa hát dành cho hai chiếc loa chỉ có một đường rãnh, và chỉ có một cây kim chạy trong đó. Thế mà nó mang được hai âm thanh cùng lúc. Alan Blumlein nộp đơn xin bằng sáng chế ngày 14 tháng 12 năm 1931. Trong đơn ông viết rằng có thể khắc cả hai kênh vào một rãnh, mỗi kênh nghiêng 45° so với mặt đĩa, về hai phía khác nhau của đường vuông góc với mặt đĩa. Vậy một kênh đẩy kim theo một đường đi lên, kênh kia đẩy kim theo một đường đi xuống. Hai đường vuông góc với nhau, và chuyển động của kim là tổng của cả hai. Đến nay người ta vẫn khắc đĩa hát theo cách ấy.
-
-*Nguồn: Bằng sáng chế Anh số 394.325, nộp đơn năm 1931; EMI Archive Trust, bài về ngày 14 tháng 12 năm 1931.*
-:::
-
-::: links
-**Truyện sau:** 13.4, *Chiếc căm tệ nhất*, trong đó bác William mang đến hai cỗ máy và một tờ giấy ghi sai số của từng máy.
-
-**Quay lại:** 5.6, *Ngôi nhà bốn phòng*, nơi phải dùng thước gấp và cái búa mới tìm ra được các phòng.
-
-**Bưu thiếp từ ga C6** (Xử lý tín hiệu): *"Alice thân mến, bản thu của chúng tôi có tiếng xì. Chúng tôi tháo nó ra thành một nghìn cổng dẹt, giữ lại năm cổng nặng nhất, còn lại vứt hết. Tiếng xì nằm trong phần vứt đi. Cháu có muốn lấy không? Edmund & Sons, chi nhánh Phòng Vọng Âm."*
-
-**Trong Math3 Handbook:** A1, mục 13.3, định lý `thm:svd-rank`, các công thức `eq:svd-rank-one-sum`, `eq:svd-det` và `eq:svd-inverse`.
-:::
+*Nguồn: G. Strang, "The Four Fundamental Subspaces: 4 Lines", bài viết trên trang của khóa học 18.06, Viện Công nghệ Massachusetts.*

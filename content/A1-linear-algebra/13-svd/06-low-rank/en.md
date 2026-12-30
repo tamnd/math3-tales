@@ -1,242 +1,197 @@
 ---
-title: What the Wire Can Carry
+title: A Bag for Forty Numbers
+form: 2
 ---
 
-::: sofar
-**The story so far.** The last gate is open, but the keeper lets nobody push until somebody *knows* what is behind it. Thirty years ago Eleanor took a photograph of the garden from the north hill. It hangs in the telegraph office of the city, two nights by train away. It is Friday, seven in the evening. Tomorrow at six the hall closes for the year.
+The Tidy Valley was laid out by a gardener who could not bear a number that occurred only once.
+
+He cut it into eight rows of eight fields and gave each field a height, in whole metres above the cellar of the mill. When he had finished, every height that occurred at all occurred exactly eight times, and he is said to have died happy. He had forgotten only the water. It stands $8$ metres above the cellar and runs into every field that is lower. So the Tidy Valley has eight ponds, each of them one metre deep.
+
+![Figure 1. The heights of the Tidy Valley in metres. The blue fields are 7 metres high and lie under water.](figs/01-en.svg)
+
+Professor Abel was to give a talk there. He owned a map of the valley, in an atlas which two men could lift if they were on good terms. But the train allows one small bag. When the slippers were in it, and the sandwiches, there was room for exactly $40$ numbers. The map has $64$.
+
+## Three ways to pack
+
+Oliver packed the five upper rows, since a baker lived there, and a friend, and a swing. The three lower rows he left empty.
+
+"And what about the people down there?" asked Alice.
+
+"They haven't got a swing," said Oliver.
+
+Alice packed the forty largest heights, because she thought that large numbers are important ones. But a height is of no use if one does not know where it belongs. With the number of its row and the number of its column each height takes up three places, and then the bag is full after thirteen. The others kindly overlooked this.
+
+Professor Abel packed no field at all. He held the map at arm's length, took off his spectacles and looked at it until it was properly blurred. Now there were four large blocks, high, low, low, high. He wrote this down in $34$ numbers, and six places were left over.
+
+"Four blocks are four numbers," said Oliver.
+
+"If somebody has tidied the valley into blocks for you, and everybody knows it," said the professor. His own way asks for no order at all. It works for any table, and that costs a little more.
+
+To compare the three bags, take for each field how far the packed map misses the true height, where an empty field counts as $0$. Square all the misses, take their average, and then the root. This is the professor's measure from the fair, shared out among the fields. We call it the typical miss.
+
+| Who | What is in the bag | Numbers | Typical miss |
+|---|---|---|---|
+| Oliver | five rows | 40 | 13.98 m |
+| Alice | the forty largest | 40, and no places | 5.60 m |
+| Professor Abel | the blurred map | 34 | 4.58 m |
+
+![Figure 2. The three packed maps. Fields with a stroke are empty.](figs/02-en.svg)
+
+## A piece instead of a page
+
+How does one write down any blurred map? One does not choose fields. One takes the valley apart into pieces of which each covers the whole valley, as we took a machine apart into players.
+
+A piece is a strip of eight numbers along the left edge, a strip of eight numbers along the top, and one weight. The height in a field is the weight times the number at its left times the number above it. In the first piece all the numbers on the strips are $1$ and the weight is $20$. So it says that the whole valley is $20$ metres high. As a map this is poor, but it treats everybody alike.
+
+The second piece has the weight $10$, and each of its strips is four times $1$ and then four times $-1$. Where the two signs are the same, it adds $10$ metres, and where they differ, it takes $10$ away. Both pieces together give the four blocks, $30$ and $10$, $10$ and $30$.
+
+![Figure 3. The second piece. Each field is 10 times the number at its left times the number above it.](figs/03-en.svg)
+
+The professor had not invented these strips. A table of heights can also be read as a machine, which takes in eight numbers and gives eight. So it has its two crosses, and the strips are the arms of the crosses. The test is the dot product of chapter 10, which must be $0$ for a right angle. The first strip with the second gives four times $1$ and four times $-1$, together $0$, and with every other pair of the five the plus and the minus cancel as well.
+
+An arm has the length $1$, but a strip of eight numbers $1$ or $-1$ has the length $\sqrt8$. If you shorten both strips of a piece to the length $1$, you divide by $\sqrt8$ twice. To get the same heights, the weight must become $\sqrt8\cdot\sqrt8=8$ times as large, and then it is the singular value.
+
+| Piece | Weight on the map | Singular value | What it adds to a field |
+|---|---|---|---|
+| 1 | 20 | 160 | 20 everywhere |
+| 2 | 10 | 80 | 10 or −10 |
+| 3 | 4 | 32 | 4 or −4 |
+| 4 | 2 | 16 | 2 or −2 |
+| 5 | 1 | 8 | 1 or −1 |
+
+The pieces stand in the order of their weights, and all five together give every field to the metre, ponds included. If you stop earlier, you get a coarser map. If you stop after $k$ pieces, we call the map $A_k$.
+
+![Figure 4. The valley after one, two, three, four and five pieces.](figs/04-en.svg)
+
+A piece costs $8+8+1=17$ numbers, whatever is in it.
+
+| Pieces | Numbers | Largest miss in a field | Typical miss |
+|---|---|---|---|
+| 1 | 17 | 17 m | 11 m |
+| 2 | 34 | 7 m | 4.58 m |
+| 3 | 51 | 3 m | 2.24 m |
+| 4 | 68 | 1 m | 1 m |
+| 5 | 85 | 0 | 0 |
+
+Two pieces fit into the bag. Four pieces already cost more than the $64$ heights themselves, so pieces pay only if one needs few of them. The larger the table, the better they pay. With a thousand rows and a thousand columns, a piece costs $2001$ numbers and the whole table a million.
+
+## How wrong one is, without looking
+
+To find the typical miss we went through all $64$ fields. That was unnecessary. What is missing from the small map is exactly what stayed at home, the pieces three, four and five. Together they are a table too, and we know its crosses and its pulls already, $32$, $16$ and $8$.
+
+So we can read off both measures from the fair. The operator norm of the error is the longest pull that is left, $32$, which is simply the next singular value. No single field can miss by more than that, and here the worst one misses by $7$. The Frobenius norm is the root of the sum of the squares:
+
+$$\sqrt{32^2+16^2+8^2}=\sqrt{1344}\approx36.66$$
+
+Shared out among the $64$ fields, which means divided by the root of $64$, this is $4.58$ again. One can also ask how much came along. The squares of all five singular values add up to $33\,344$, and the first two of them to $32\,000$. That is $96$ percent.
+
+![Figure 5. The five singular values. The orange ones are in the bag, and the grey ones are the error.](figs/05-en.svg)
+
+## Can somebody do better?
+
+Oliver was sure that a clever person could find two better strips for the left and two better ones for the top. He looked for them until his supper was cold. It cannot be done, and one can see why.
+
+Begin with a map of one piece, and let anybody choose its strips. As a machine this is a band with a single player, as in 13.3, and he has one ear. Of an arrow that comes in he measures one number, how far it goes along the upper strip, and everything else depends on this. Now take the two strongest arms of the true valley, those that become $160$ and $80$ times as long, and look at all the arrows in the flat sheet that these two span. A sheet has two directions. For one ear that is too much, so there is an arrow in the sheet for which it hears $0$, and the map answers $0$. Give this arrow the length $1$. The valley makes every arrow of the sheet at least $80$ times as long, because $80$ is the pull of the weaker arm. So the valley answers with an arrow of length $80$ or more, the map answers $0$, and the error of the map has an operator norm of at least $80$.
+
+![Figure 6. A map of one piece answers 0 on the dashed line, whichever strips one chooses. The valley makes the arrow on this line at least 80 times as long.](figs/06-en.svg)
+
+With two pieces there are two ears, and one takes the three strongest arms. Three directions are too many for two ears. Again there is an arrow with the answer $0$, and the valley makes it at least $32$ times as long. So no map of two pieces has an error smaller than $32$, and the professor's has exactly $32$.
+
+By the other measure, the sum of the squares, his map also beats all maps of at most two pieces. For that one needs a second argument, which is longer, and it is not in this tale. And notice who is taking part in the contest: maps that are put together from at most two pieces. About somebody who packs forty numbers in quite another way, the proof says nothing.
+
+## Before you pack
+
+Whether a small bag is enough can be seen from the row of singular values. Here two pieces are kept each time.
+
+| The singular values | What came along | What it means |
+|---|---|---|
+| 160, 80, 32, 16, 8 | 96% | They fall fast, and the bag is enough |
+| 100, 90, 80, 70, 60 | 55% | They fall slowly, and nearly half is missing |
+| 70, 70, 70, 70, 70 | 40% | All pieces are worth the same |
+
+![Figure 7. Three rows of singular values. In orange, the two pieces that are kept.](figs/07-en.svg)
+
+In the last row there is not even one best choice. If the last piece that you keep and the first that you leave have equal weights, you can exchange them and the error stays the same. Somebody else will pack another map, and it will be just as good as yours.
+
+## The professor takes a walk
+
+He left with two pieces, and he put a pear into the empty places. The train was on time. At half past nine in the evening he walked through the first row of fields, with the map in his hand and a lantern, from left to right. For the last four fields the map said $10$, and the water stands at $8$. So it was two metres above the water, and he did not look down.
+
+The true heights there are $9$, $7$, $11$ and $13$.
+
+![Figure 8. The last four fields of the first row. The dashed line is the packed map.](figs/08-en.svg)
+
+::: {.verse}
+**What Was in the Bag**
+
+| The map said ten, the map said dry,
+|     The map was nearly right.
+| He walked along, his chin held high,
+|     At half past nine at night.
+|
+| He had the hills, he had the plain,
+|     He had them neat and small.
+| The pond had missed the morning train
+|     And got him after all.
 :::
 
-*Photograph found. Hangs over my counter. Four flies on it. Two dead. Who asks? Zita. (15)*
+In this field the map was wrong by $3$ metres. That is less than the typical miss, and no promise had been broken. But a sum of squares counts metres, and it has never heard of water. To the map all misses of $3$ metres are equal. To the professor one of them came up to the hip.
 
-Thomas the postman had read it out from the paper strip. He sat at the telegraph in the back room of the post office, because he was the only one in the village who never lost count.
+So a small piece need not be unimportant. If you want to know where the hills are, two pieces are enough. If you want to walk at night, take a list of the ponds with you. Nobody can say which pieces may stay at home before he knows what the map is for.
 
-"What's the fifteen?" asked Oliver.
+The professor gave his talk in borrowed trousers. Its subject was accuracy.
 
-"The words," said Thomas. "She always counts them. One pays by the word."
+## The road so far
 
-They had never heard of Zita before, and they never saw her. There was only the brass key that jumped up and down, tack, tack, and a strip of paper that grew.
+![Figure 9. How to pack a small bag.](figs/09-en.svg)
 
-"Couldn't we just go up the hill and look?" asked Oliver.
+On Sunday the bag stood open to dry, and Euclid lay in it. He filled it completely, although nobody had chosen him for his weight.
 
-"The trees have grown since then," said Eleanor. "From up there you see nothing but leaves today." She had come along in her coat, with both red pencils in her hair, and she was not calm at all. "Ask her whether there's an arch in the wall."
-
-Thomas asked. The key was quiet for a moment.
-
-*Much wall. Much shadow. An arch or a cow. I do not guess. Zita. (14)*
-
-"Nor do I," said Alice. "Then we need the picture itself."
-
-![Figure 1. The back room of the post office. The board beside the telegraph has one arm with chalk and one with coal.](figs/1-office.svg)
-
-## Five days and nineteen hours
-
-It was possible, too. On the wall hung a grey board with two thin arms, one with chalk and one with coal, and in winter it drew the weather maps. One sent it a number for each dot. The chalk made the dot lighter, or the coal made it darker.
-
-*Glass eye reads thousand rows. Thousand dots each. Wire carries two numbers a second. Shall I begin? Zita. (18)*
-
-"Yes!" cried Oliver.
-
-"No," said Alice, and she held on to his sleeve. A thousand times a thousand was a million. Two in a second. She wrote on the back of a parcel form. "That's five hundred thousand seconds. That's five days and nineteen hours."
-
-Nobody said anything. The chalk arm trembled a little when a cart went by outside.
-
-"And if she sends every tenth dot?" said Oliver.
-
-"Then it surely looks like a cow," said Eleanor.
-
-The professor had been weighing a stamp in his hand. "What does she have there?" he said. "A thousand rows with a thousand numbers. If it stood in the hall, you'd say it was a plate over a gate. A large one."
-
-"And each gate is three machines," said Alice.
-
-"And three machines are flat pieces," said Oliver, "one for each wheel, and one adds them up. I did that on Wednesday." He counted on his fingers what a flat piece is made of. A column, a row, and the number on the wheel. "A thousand and a thousand and one. Two thousand and one numbers, and that's a piece for the *whole* picture. If she sends only a few of them..."
-
-"Which?" asked Eleanor. "I'm asking because I once took a piece of music apart, and I know what one gets if one leaves out the wrong half."
-
-## The card on the nail
-
-*Can take picture apart,* wrote Zita. *Machine in cellar counts all people every ten years. Now it is bored. Needs all night. Have small card here for trying. Eight by eight. Five pieces. Look. Zita. (33)*
-
-It ticked for half a minute, for sixty-four numbers. Then something was on the board that looked like a floor of dark and light tiles.
-
-Then she sent its five pieces, one after the other, and with each of them its weight. The first piece had the weight 20 and was grey all over. It gave twenty to every dot. The second had the weight 10. It made half of the dots lighter by ten, and the other half darker by ten. The next ones had 4, 2 and 1, and with them it was the same, only finer and paler. If one laid all five on top of each other, one had the card again, and nothing was missing.
-
-![Figure 2. The card and its five pieces. The number under each piece is its weight.](figs/2-pieces.svg)
-
-*Now you,* wrote Zita. *I carry two pieces for you. Only two. Flat pieces, any you like, also your own. I say how wrong. Zita. (23)*
-
-She counted it as the professor had done it on Thursday. She took the mistake of each dot, squared it, and wrote down the average of all sixty-four. If one sent nothing at all, it was 521.
-
-"The two heaviest," said Alice.
-
-*Wrong by 21. Zita. (4)*
-
-"Out of five hundred and twenty-one!" said Eleanor. "With *two*."
-
-"And the 4, the 2 and the 1 go into the dustbin?" said Oliver. That did not suit him. He had never thrown away a screw in his life. "She said *also your own*. Then I won't take the second piece as it is. I'll stir something of the third into it. Then something of everybody is in it."
-
-What do you think? Can one build two flat pieces oneself that come nearer than the two heaviest? One may mix them as one likes. And if you think that it is impossible: how would you explain that to Oliver?
-
-::: {.play #two-pieces}
-![](figs/play-still.svg)
-
-**Only two pieces.** On the left is the card, in the middle is what arrives, and on the right is what is wrong with it. Choose two of the five pieces. Then stir some of the heaviest one that was left out into the lighter one that you chose, and look at the number. Is there a pair for which stirring helps? On paper: with the two heaviest a dot is wrong by 4, 2 and 1, each of them lighter or darker. How wrong can a dot be at most?
-:::
-
-## The mixture
-
-Oliver stirred. He took the column of the second piece and the column of the third, half and half, and he did the same with the rows. It was one flat piece, and an honest one. The best weight for it was 7, exactly in the middle between 10 and 4.
-
-*Wrong by 72,* wrote Zita. *Sorry. Zita. (5)*
-
-"That was too much," said Oliver. "Only a pinch." He turned it back until there was only a hint of the third piece in it.
-
-*Wrong by almost 25. Colder than 21. Zita. (8)*
-
-"It's like soup," said Eleanor. "You've made the ten thinner so that the four can get in."
-
-"But it could still be something *quite* different," said Oliver. "Two pieces that nobody has thought of yet. One can't try them all."
-
-Alice had not said anything for some time. She was thinking of the lamplighter's rod, which had gone through a gate and had not come out.
-
-"One doesn't have to try them," she said. "Whatever you send, it has only two wheels. So it *forgets* something."
-
-"Everything flat forgets something."
-
-"Wait. The card has three heavy spokes, with 20, 10 and 4. Three! And your thing has only two wheels, whatever you stir into it. Three spokes can't get through two wheels." She laid three pencils on the counter, and in front of them two stamps. "So there's a mixture of the three that your thing swallows. There's always one. It comes out as nothing."
-
-"All right. And then?"
-
-"Then you put the *same* mixture through the card. The card doesn't swallow it. Each of the three comes out at least four times as long there, and so the mixture does too. At least four times! You say *nothing* and the card says *four*. Then you're wrong by four in that place, and you can't do anything about it."
-
-Oliver looked at the three pencils and the two stamps. He moved the stamps about. It did not help.
-
-"And who takes the two heaviest," he said slowly, "is wrong by four in the worst place. Not by more."
-
-"So it can't be done better."
-
-*Has anybody won? Zita. (4)*
-
-"The dustbin," said Oliver.
-
-![Figure 3. Three spokes and only two wheels. Some mixture of the three always falls through.](figs/3-falls.svg)
-
-The key was still for so long that Thomas tapped on it with his finger. Then it began again, and this time it had a beat. Eleanor nodded with it.
-
-::: verse
-| Pack the heaviest thing, and then
-| the next one after, and count to ten.
-| What the train leaves behind on the floor
-| was lighter than all that you packed before.
-:::
-
-*From my mother. She worked in the luggage office. The company charges for poems too. Zita. (16)*
-
-![Figure 4. The card, then what two pieces make of it, then what Oliver's mixture makes of it. The small pictures below show what is wrong.](figs/4-compare.svg)
-
-## Eleven o'clock
-
-The professor wrote the recipe for the cellar on a form. Send any row of numbers through the picture, there and back, there and back. What grows most is the heaviest piece. Write it down, take it away from the picture, and begin again.
-
-*Machine is no longer bored,* came the answer. *Will have the heaviest twenty at eleven tomorrow morning. Not before. How many do you want? Zita. (22)*
-
-"All twenty," said Eleanor. "I want to see my arch."
-
-Alice was already calculating. Twenty times two thousand and one was forty thousand and twenty numbers. It was no longer a million, it was the twenty-fifth part of one. At two in a second that made five hours, thirty-three minutes and thirty seconds.
-
-"From eleven," she said, "that's sixteen thirty-three and a half. And the hall doesn't close until six!"
-
-Oliver was already dancing. The professor was not.
-
-"The picture is here then," he said, "in the post office. And the gate is there." He pointed down through the floor. "How long does one walk to it?"
-
-They all knew it. They had walked it five times that week. An hour and a half.
-
-Alice wrote it underneath and added it up. She did it twice, and the second time she pressed so hard that the point broke off. Three minutes past six.
-
-*Are you still there? Zita. (5)*
+Alice wrote in her notebook what she had wanted to know. One may leave out as much as the question allows, and before one packs, one can read the error from the singular values that stay at home. The first of them is the longest pull of the error, and the root of all their squares is the measure of the professor. But she did not quite trust the valley. It had been put in order by a gardener, so that five pieces were enough for everything. In the world outside, nobody puts the numbers in order first. Does it work for a real photograph?
 
 ## The mathematical secret
 
-A matrix is a sum of flat pieces, and the heaviest comes first:
+> Let $A$ have $m$ rows, $n$ columns and the singular values $\sigma_1\ge\sigma_2\ge\dots\ge\sigma_r>0$. For $k<r$ the first $k$ pieces give
+>
+> $$A_k=\sigma_1\mathbf u_1\mathbf v_1^{\mathsf T}+\dots+\sigma_k\mathbf u_k\mathbf v_k^{\mathsf T}$$
+>
+> **The theorem of Eckart and Young:** for every matrix $B$ of the same shape with rank at most $k$,
+>
+> $$\lVert A-B\rVert\ \ge\ \lVert A-A_k\rVert=\sigma_{k+1},\qquad \lVert A-B\rVert_F\ \ge\ \lVert A-A_k\rVert_F=\sqrt{\sigma_{k+1}^2+\dots+\sigma_r^2}$$
+>
+> **The cost** of $A_k$: $k(m+n+1)$ numbers instead of $mn$.
+>
+> **If $\sigma_k=\sigma_{k+1}$,** there is more than one best $B$.
 
-$$A=\sigma_1\mathbf u_1\mathbf v_1^{\mathsf T}+\sigma_2\mathbf u_2\mathbf v_2^{\mathsf T}+\dots+\sigma_r\mathbf u_r\mathbf v_r^{\mathsf T},\qquad \sigma_1\ge\sigma_2\ge\dots\ge\sigma_r>0.$$
+Here $B$ is any other map from at most $k$ pieces, and $A-B$ is the table of its misses. The double lines without a letter are the operator norm, the longest pull, and those with the small $F$ are the Frobenius norm. The letter $\mathbf u$ stands for a left strip of length $1$ and $\mathbf v^{\mathsf T}$ for an upper one.
 
-Let $A_k$ be the sum of the first $k$ pieces. The **theorem of Eckart and Young** says that among all matrices $B$ of rank at most $k$ none is nearer to $A$ than $A_k$:
+## Alice's notebook
 
-$$\lVert A-B\rVert\ \ge\ \lVert A-A_k\rVert=\sigma_{k+1},\qquad \lVert A-B\rVert_F\ \ge\ \lVert A-A_k\rVert_F=\sqrt{\sigma_{k+1}^2+\dots+\sigma_r^2}.$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| A piece | A strip at the left, a strip on top, one weight | Say something about the whole table with few numbers |
+| The map $A_k$ | The valley as four blocks | Keep the coarse things, leave the fine ones |
+| Cost | 17 numbers for each piece | See when it does not pay |
+| Error | The grey bars that stayed at home | Know how wrong one is before one looks |
+| Best | One ear is too few for two directions | Stop looking for better strips |
+| Limits | The pond at 7 metres | Ask what the map is for |
 
-On the left stands the worst spoke of 13.4, on the right the long row of the professor.
+## Think about it
 
-**Why, for the worst spoke.** This is Alice's argument. $B$ has only $k$ wheels. The $k+1$ spokes $\mathbf v_1,\dots,\mathbf v_{k+1}$ are one too many for it, so there is a mixture $\mathbf x=c_1\mathbf v_1+\dots+c_{k+1}\mathbf v_{k+1}$ of length 1 with $B\mathbf x=\mathbf 0$. But for $A$ we have
+1. A table has the singular values $10$, $3$, $1$ and $0.5$. You keep two pieces. How large is the error in the operator norm, and how large in the Frobenius norm?
+2. A table has $200$ rows and $300$ columns. What do ten pieces cost? From how many pieces on does it no longer pay?
+3. The machine 5 0 / 0 5 is to be replaced by a single piece. Name a best one and its error. Is it the only one?
 
-$$\lVert A\mathbf x\rVert^2=\sigma_1^2c_1^2+\dots+\sigma_{k+1}^2c_{k+1}^2\ \ge\ \sigma_{k+1}^2(c_1^2+\dots+c_{k+1}^2)=\sigma_{k+1}^2.$$
-
-So $A-B$ makes at least $\sigma_{k+1}$ out of the spoke $\mathbf x$. For the long row one needs one more step, and it is in the handbook.
-
-On Zita's card the weight says by how much a piece changes each dot. The singular values are 8 times as large, because the card is eight dots wide and eight dots high: 160, 80, 32, 16 and 8. The average of the squares is simply $20^2+10^2+4^2+2^2+1^2=521$, and the two heaviest leave $4^2+2^2+1^2=21$ of it. They hold 500 of 521 parts, almost 96 per cent.
-
-For a picture with $m$ rows and $n$ columns, $k$ pieces cost $k(m+n+1)$ numbers instead of $mn$.
-
-## Puzzles
-
-1. A table has the wheels 9, 5, 3, 2 and 1. You may keep two pieces. How wrong is the worst spoke then? And what does the long row say, that is, the sum of the squares of what is left out?
-2. A picture has 200 rows with 300 dots each. How many numbers do ten pieces cost, and how many does the whole picture cost?
-3. Zita's card has 64 dots. How many numbers do all its five pieces cost? What does that say about small cards?
-
-::: answers
-**1.** It is wrong by 3. The long row says 9 + 4 + 1 = 14. **2.** Ten times 501, so 5,010. The whole picture costs 60,000. **3.** Five times 17, so 85. That is more than 64! With a card so small one had better send the dots themselves. Pieces pay off only when a picture is large and has few heavy pieces.
+::: {.answers}
+**Answers.** 1. In the operator norm $1$, the next singular value. In the Frobenius norm $\sqrt{1+0.25}\approx1.118$. 2. A piece costs $200+300+1=501$ numbers, and ten cost $5010$ instead of $60\,000$. With $119$ pieces one is still below $60\,000$, and with $120$ above it. 3. The piece 5 0 / 0 0 has the error $5$. This is best, because the next singular value is $5$. The piece 0 0 / 0 5 is just as good, so it is not the only one.
 :::
 
-## Where the story is not quite true
+## History notes
 
-Zita's card was made for the tale. Its patterns are square to each other from the start, so one can see the pieces with the naked eye. In a real picture the pieces look like woven cloth, and nobody would guess them.
+**A theorem from the study of the mind.** In September 1936 Carl Eckart and Gale Young published a paper of eight pages in the first volume of *Psychometrika*, a journal for measuring in psychology. The title says exactly what this tale is about: "The Approximation of One Matrix by Another of Lower Rank". Their matrix was a table of scores. In the summary they write that the problem always has a solution, and that it is "usually unique". The word "usually" is there for the case that we met with the five equal weights, where one can exchange two pieces and nobody notices.
 
-"Nearest" also means here: the least wrong in the two ways of counting that we used. Whether a picture looks *good* to a person is another question, and the theorem is silent about it.
+*Source: C. Eckart and G. Young, "The Approximation of One Matrix by Another of Lower Rank", Psychometrika 1, 1936, pages 211 to 218, title page and summary.*
 
-## On the landing
+**Found before it was found.** The theorem carries the names of Eckart and Young, and G. W. Stewart calls this incorrect. Erhard Schmidt had proved it in 1907, in a work on integral equations. There a function of two variables stands in the place of the table, a valley with infinitely many fields, so to speak, and Schmidt asked how well one can put it together from a few pieces. Eckart and Young found the result again for tables of numbers. In 1960 Leon Mirsky showed that the same $A_k$ also wins by every other measure that does not change when one turns the arrows, and so by the nuclear norm of the third judge at the fair.
 
-They stood outside in the dark, and nobody wanted to go home. The river made its small noises against the wall.
-
-"If only the office stood nearer to the gate," said Alice.
-
-Oliver had put his head back, because that sometimes helps. From the roof of the post office came the cable of the telegraph, black and as thick as a thumb. He followed it with his eyes, for no reason. It ran along the quay from house to house. At the shop of Edmund & Sons it turned off and went in at the cellar window.
-
-![Figure 5. The cable leaves the post office on the left and goes in at the cellar window on the right.](figs/5-cable.svg)
-
-"Where does it get across the river?" he asked.
-
-"Nowhere," said Thomas. "It goes underneath."
-
-It was quiet for as long as it takes to count to three.
-
-"The keeper dries the dusters on it," said Oliver.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Whose theorem is it? · The wrong names on the right theorem**
-
-That one cannot do better than the heaviest pieces was proved by Erhard Schmidt in 1907. His paper was about integral equations, and there one works with functions instead of tables. In 1936 Carl Eckart and Gale Young found the same theorem again, for tables, and published it in a journal for psychology. Since then it has mostly been called the theorem of Eckart and Young. The mathematician G. W. Stewart, who wrote down the early history of these pieces, says in one short bracket what he thinks of the name: "incorrectly".
-
-*Source: G. W. Stewart, "On the early history of the singular value decomposition", SIAM Review 35, 1993, sections 5 and 7.*
-:::
-
-::: card
-**It really happened · Pictures through a cable under the sea**
-
-Around 1920 a photograph took more than a week to get from London to New York, by ship. Then Harry Bartholomew and Maynard McFarlane built a machine for newspapers. It gave each dot of a picture one of five steps of brightness and punched them as holes into a paper tape. The holes went through the telegraph cable on the bottom of the Atlantic, and on the other side a printer put the picture together again. It took less than three hours. From 1929 there were fifteen steps. The first pictures looked like small pieces of embroidery.
-
-*Source: "The Bartlane Transmission System, 1920", on the pages about the history of the digital camera at digicamhistory.com.*
-:::
-
-::: links
-**Next tale:** 13.7, *A Million Numbers*, where a picture comes out of the ceiling piece by piece, and somebody is standing in it.
-
-**Look back:** 13.3, *One Wheel Turns, One Does Not*, where Oliver took a gate apart into flat pieces. And 13.4, *The Worst Spoke*, for the two ways to count mistakes.
-
-**A postcard from the station C26** (Randomized Numerical Linear Algebra): *"Dear Alice, our tables are so large that nobody reads them through. We throw a handful of dice at them and look at the shadow. The heavy pieces are nearly always in it. Edmund & Sons, Dice Branch."*
-
-**In the Math3 Handbook:** A1, section 13.6, theorem `thm:eckart-young`, lemma `lem:weyl-singular`, pitfall `pit:low-rank-entries`.
-:::
+*Source: G. W. Stewart, "On the Early History of the Singular Value Decomposition", SIAM Review 35, 1993, pages 551 to 566.*
