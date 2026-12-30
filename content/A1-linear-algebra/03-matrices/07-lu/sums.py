@@ -64,9 +64,15 @@ if __name__ == '__main__':
     # the costs in millions
     assert round(WORK / 1e6) == 667 and EACH / 1e6 == 2
     assert round((WORK + EACH) * SLIPS / 1e6, -2) == 66900 and round((WORK + EACH * SLIPS) / 1e6) == 867
-    assert 77 < (WORK + EACH) * SLIPS / (WORK + EACH * SLIPS) < 77.3
+    assert 70 < (WORK + EACH) * SLIPS / (WORK + EACH * SLIPS) < 78
     # the zero in the corner
     assert product(((0, 1), (1, 0)), ((0, 1), (1, 1))) == ((1, 1), (0, 1))
+    # another number in the last column: the card stays. In the first or second column it does not
+    for i in range(3):
+        for j in range(3):
+            other = tuple(tuple(v + (p == i and q == j) for q, v in enumerate(row)) for p, row in enumerate(A))
+            assert ([f for *_, f in eliminate(other)[1]] == [2, 1, 3]) == (j == 2)
+    assert (three(9999), three(9998), three(.9999)) == (10000, 10000, 1)
     # the slip was not changed: minus seven boxes of the first kind
     assert (1 * -7 + 1 * 10, 1 * 10) == (3, 10) and (0 * 7 + 1 * 3, 1 * 7 + 1 * 3) == (3, 10)
     # a pyramid of squares is about a third of the cube

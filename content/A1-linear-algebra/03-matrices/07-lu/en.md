@@ -11,7 +11,7 @@ Oliver had sharpened ten pencils, because there were a hundred slips on the mat 
 | Sugar | 2 | 5 | 3 |
 | Candles | 1 | 5 | 6 |
 
-The first slip said 7 tea, 17 sugar, 20 candles. So there were three equations with three unknown numbers, and Oliver solved them. The second slip said 3, 7 and 8, and he started again at the top. There were ninety-eight more. Is there no way to do the long part of this work only once?
+The first slip said 7 tea, 17 sugar, 20 candles. So there were three equations with three unknown numbers, and Oliver solved them. The second slip said 3, 7 and 8, and he started again at the top. There were ninety-eight more, all for the same table. Is there no way to do the long part of this work only once?
 
 ## Two, one, three
 
@@ -39,7 +39,7 @@ Alice sat beside him and listened, because he was talking in his sleep. "Two," h
 | And found he had finished eleven slips more.
 :::
 
-When he was awake, he said it himself: a hand can do this without a head only because nothing in it ever changes. He was right. The steps are chosen so that zeros appear in the *table*, and the table is the same for all slips. The order stands at the side and is only pulled along.
+When he was awake, he understood it himself: a hand can do this without a head only because it does the same thing each time. The steps are chosen so that zeros appear in the *table*, and the table is the same for all slips. The order stands at the side and is only pulled along.
 
 ## The card and the rest
 
@@ -73,9 +73,9 @@ In $U\mathbf x=\mathbf c$ the *last* row has only one unknown number, so now we 
 
 $$x_3=\tfrac42=2,\qquad x_2=3-1\cdot2=1,\qquad x_1=7-2\cdot1-1\cdot2=3$$
 
-Three boxes for one, one picnic box, two boxes for long evenings. The first walk is just what Oliver's sleeping hand had done with the order at the side of the table. The second one is the end of each elimination. Nothing is new. It is only clear now which part belongs to the table and which part to the slip.
+Three boxes for one, one picnic box, two boxes for long evenings. The first walk is just what Oliver's sleeping hand had done with the order at the side of the table. The second one is the end of each elimination. So the work has two parts. The steps with the table are done once, and the two walks are done for each slip.
 
-![Figure 3. The order goes down the stairs of L and then up the stairs of U.](figs/03-en.svg)
+![Figure 3. Down the stairs of L and up the stairs of U. Each step uses the numbers that were found on the steps before it.](figs/03-en.svg)
 
 | Slip | Order $\mathbf b$ | After the way down, $\mathbf c$ | After the way up, the boxes $\mathbf x$ |
 |---|---|---|---|
@@ -89,16 +89,18 @@ The lady could not be helped. Nobody can send half a box, or take away two and a
 
 With three boxes one does not save much. But engineers have tables with a thousand rows, and the same bridge must bear a hundred different loads. Let us count the steps, where a step is one addition, subtraction, multiplication or division.
 
-In the elimination each of $n$ columns must be cleared. For this almost $n$ rows are changed, and in each row almost $n$ numbers, each with a multiplication and a subtraction. That would make $2\cdot n\cdot n\cdot n$ steps. But the square of numbers that is left gets smaller with each column. Put these squares one on the other, and they do not make a cube but a pyramid, which has a third of its volume. So the cost is not $2n^3$ but about $\frac23n^3$. A triangle has only about $\frac12n^2$ numbers, and each is used once, for a multiplication and a subtraction. Two triangles cost about $2n^2$.
+In the elimination each of the $n$ columns must be cleared. For the first one we work on almost $n$ rows, and in each row on almost $n$ numbers, each with a multiplication and a subtraction. If it went on like this, there would be $2\cdot n\cdot n\cdot n$ steps. But the square of numbers that is left gets smaller with each column. Put these squares one on the other, and they do not make a cube but a pyramid, which has a third of its volume. So the cost is not $2n^3$ but about $\frac23n^3$.
+
+The slip is much cheaper. A triangle has only about $\frac12n^2$ numbers, and each is used once, for a multiplication and a subtraction. Two triangles cost about $2n^2$.
 
 | For $n=1000$ and 100 orders | Table | Slips | Together, in millions of steps |
 |---|---|---|---:|
 | Begin again each time | 100 times 667 million | 100 times 2 million | about 66,900 |
 | Keep $L$ and $U$ | once 667 million | 100 times 2 million | about 870 |
 
-![Figure 4. The cost for 100 orders. The long bar is 77 times as long as the short one.](figs/04-en.svg)
+![Figure 4. The cost for 100 orders. The long bar is more than 70 times as long as the short one.](figs/04-en.svg)
 
-Why do we not find the inverse $A^{-1}$, the machine that runs the table backwards, and multiply each order by it? That works too. But the inverse of a large matrix has $n$ columns, and each of them is the answer to a set of equations of its own. Together with $L$ and $U$ this costs about $2n^3$ steps, even if one leaves out all sums with zeros. That is three times as much as $L$ and $U$ alone. Then each order costs $2n^2$, just as with the two triangles. So one pays more and gets nothing for it.
+Why do we not find the inverse $A^{-1}$, the machine that runs the table backwards, and multiply each order by it? That works too. But the inverse has $n$ columns, and each of them is the answer to a set of equations of its own, as we saw in 3.3. So before the first order comes, one must solve $n$ slips more. Even if one leaves out all sums with zeros, the work grows to about $2n^3$ steps, three times as much as for $L$ and $U$ alone. After that each order costs about $2n^2$, the same as with the two triangles. It is cheaper to keep the triangles.
 
 ## When the corner is zero
 
@@ -106,24 +108,28 @@ Not each table lets us begin. In
 
 $$\begin{pmatrix}0&1\\1&1\end{pmatrix}$$
 
-there is a 0 in the corner. No multiple of 0 takes away the 1 below it. The number in the corner with which we clear a column is called the **pivot**, and a pivot must not be 0. There is no $LU$ for this table at all. The corner of $U$ would have to be 0, and the 1 below would have to be a multiple of 0.
+there is a 0 in the corner. No multiple of 0 takes away the 1 below it. The number in the corner with which we clear a column is called the **pivot**, and a pivot must not be 0. There is no $LU$ for this table at all. The corner of $U$ would have to be 0, and the 1 below would have to be a multiple of 0, but each multiple of 0 is 0.
 
-The repair is easy: write the rows in another order. If sugar stands before tea, the shop is still the same. A matrix $P$ keeps a record of the new order, and we get $PA=LU$. But the numbers on each slip must change places too. Oliver forgot this once with a gentleman who wanted 3 tea and 10 sugar, and he solved the equations for 10 tea and 3 sugar. The answer was 10 boxes of one kind and minus 7 of the other, and Edmund had to write a second polite letter.
+The repair is easy: write the rows in another order. If sugar stands before tea, the shop is still the same. The matrix that does this is the first tool from 3.4, the one that makes two rows change places. We call it $P$:
+
+$$PA=\begin{pmatrix}0&1\\1&0\end{pmatrix}\begin{pmatrix}0&1\\1&1\end{pmatrix}=\begin{pmatrix}1&1\\0&1\end{pmatrix}$$
+
+Now the pivot is 1, and here the triangle is even finished. In a larger table several rows may have to change places. Then $P$ keeps a record of all these changes, and we get $PA=LU$. But the numbers on each slip must change places too. Oliver forgot this once with a gentleman who wanted 3 tea and 10 sugar, and he solved the equations for 10 tea and 3 sugar. The answer was 10 boxes of one kind and minus 7 of the other, and Edmund had to write a second polite letter.
 
 ![Figure 5. The rows change places, in the table and on the slip.](figs/05-en.svg)
 
-A pivot that is almost 0 is worse, because nothing stops us. Oliver's pocket calculator keeps three digits. He tried it with these two equations, whose answer is very nearly $x=1$, $y=1$:
+A pivot that is almost 0 is worse, because nothing stops us. Oliver's pocket calculator keeps only three digits of each number. For 9999 it writes 10,000, for 9998 it also writes 10,000, and for 0.9999 it writes 1. He tried it with these two equations, whose answer is very nearly $x=1$, $y=1$:
 
 $$0.0001x+y=1,\qquad x+y=2$$
 
-| | Pivot 0.0001 | Pivot 1, after the change of rows |
+| | Pivot 0.0001 | Pivot 1, after the rows changed places |
 |---|---|---|
 | Take away | 10,000 times the first row | 0.0001 times the first row |
 | The second row should be | $-9999y=-9998$ | $0.9999y=0.9998$ |
 | The calculator keeps | $-10{,}000y=-10{,}000$ | $1y=1$ |
 | It finds | $y=1$, $x=0$ | $y=1$, $x=1$ |
 
-In the middle column the number 10,000 was so large that the 1 and the 2 of the second row fell off the edge of the calculator, and with them all that this row had to say about $x$. So computer programs usually look down the column first and take the largest number, without its sign, as the pivot. Then no multiple is larger than 1. If the table has an inverse, there is always a number there that is not 0, for otherwise the elimination would end with a row of zeros.
+In the middle column the number 10,000 was so large that the 1 and the 2 of the second row fell off the edge of the calculator, and with them all that this row had to say about $x$. So computer programs usually look down the column first and take the largest number, without its sign, as the pivot. Then no multiple is larger than 1. If the table has an inverse, there is always a number there that is not 0. Without one this column would have no pivot, and at the end some row would be left with nothing but zeros. Such a table has no inverse, as we saw in 3.4.
 
 ![Figure 6. The same question and the same calculator. The true answer is near (1, 1). With the tiny pivot the calculator is wrong by a whole unit.](figs/06-en.svg)
 
@@ -139,11 +145,11 @@ The long part of the work is done once and kept in two triangles. After that eac
 | Go down by L. The step on top
 | Has one unknown. You find it. Stop,
 | And take it with you. Down below
-| It helps with all you do not know.
+| It is a number that you know.
 | Then climb by U. The lowest stair
 | Has one unknown. You find it there,
-| And each step up gives one, not three.
-| And when you reach the top, there's tea.
+| Each step gives one more number. Then
+| You reach the top and rest your pen.
 :::
 
 At six o'clock all slips were done, and Oliver had used two of the ten pencils. On the back of the last slip there was something else, in the writing of Thomas the postman, who had carried all of them up the hill. He asked in how many ways one can walk from the village to the castle, because he would like to have a new one every day. There were no boxes in it and no prices. Can a matrix count ways?
@@ -180,7 +186,7 @@ $\mathbf b$ is the order, $\mathbf x$ the answer, and $\mathbf c$ the result hal
 3. Edmund changes one number in the table of the boxes. Which of the hundred slips must be done again, and what about the card?
 
 ::: {.answers}
-**Answers.** 1. Row 2 loses 2 times row 1. So $L=\begin{pmatrix}1&0\\2&1\end{pmatrix}$ and $U=\begin{pmatrix}2&3\\0&1\end{pmatrix}$. Down: $c_1=3$, $c_2=7-6=1$. Up: $x_2=1$, $x_1=(3-3)/2=0$. 2. The third row of $U$ would be all zeros, so $A$ would have no inverse. The first step up would ask for $0\cdot x_3=c_3$. For most orders there is no answer, and if $c_3=0$ there are infinitely many. 3. All of them, and the card too, because the steps came from the table. $L$ and $U$ can be used again only while the table stays the same.
+**Answers.** 1. Row 2 loses 2 times row 1. So $L=\begin{pmatrix}1&0\\2&1\end{pmatrix}$ and $U=\begin{pmatrix}2&3\\0&1\end{pmatrix}$. Down: $c_1=3$, $c_2=7-6=1$. Up: $x_2=1$, $x_1=\frac{3-3}2=0$. 2. The third row of $U$ would be all zeros, so $A$ would have no inverse. The first step up would ask for $0\cdot x_3=c_3$. For most orders there is no answer, and if $c_3=0$ there are infinitely many. 3. All of them, because each answer comes from the table. $U$ changes in any case. The card changes too if the number stands in the first or the second column. But the steps 2, 1 and 3 were made from these two columns alone. If the number stands in the last column, the card stays the same, and so does each walk down.
 :::
 
 ## History notes
