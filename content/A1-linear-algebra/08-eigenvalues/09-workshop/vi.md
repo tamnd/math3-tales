@@ -9,7 +9,7 @@ Gian bếp của căn nhà gạch đỏ có một ngăn kéo từ lễ Phục si
 
 ### Thí nghiệm 1. Tìm những đường thẳng ở yên
 
-Đây là năm cỗ máy. Mũi tên màu xanh đi vào, mũi tên màu cam đi ra. Hãy xoay mũi tên xanh cho đến khi mũi tên cam nằm trên cùng một đường thẳng với nó. Thế là em đã tìm được một vector riêng, và trị riêng của nó hiện ra dưới hình.
+Đây là năm cỗ máy. Mũi tên màu xanh đi vào, mũi tên màu cam đi ra. Hãy xoay mũi tên xanh cho đến khi mũi tên cam nằm trên cùng một đường thẳng với nó. Thế là em đã tìm được một vector riêng: trị riêng của nó hiện ra dưới hình, và một nét đứt đánh dấu đường thẳng ấy.
 
 Trước khi chạm vào thứ gì, hãy đoán thử: cỗ máy này có mấy đường thẳng như thế?
 

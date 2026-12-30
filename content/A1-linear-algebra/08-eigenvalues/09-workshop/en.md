@@ -9,7 +9,7 @@ In the kitchen of the red brick shed there is a drawer that has not been closed 
 
 ### Experiment 1. Find the lines that stay
 
-Here are five machines. A blue arrow goes in and an orange arrow comes out. Turn the blue arrow until the orange one lies on the same line. Then you have found an eigenvector, and its number appears below the picture.
+Here are five machines. A blue arrow goes in and an orange arrow comes out. Turn the blue arrow until the orange one lies on the same line. Then you have found an eigenvector, its number appears below the picture, and a dashed line marks the place.
 
 Before you touch anything, make a guess: how many such lines does the machine have?
 
