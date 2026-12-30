@@ -2,7 +2,7 @@
 from itertools import pairwise
 
 import kit
-from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
 from sums import HOUSE, PAGE, V, fits, own
 
 LAMP = '#e8b923'
@@ -11,8 +11,8 @@ TEXT = {
         page='page B', other='another page', dog='the dog', far='Seen from far away', near='The same street, much closer', visit='has a yellow letter', visited='visit', any='any district you like',
         cousin='the cousin', walk="on the postman's list", rest='open: everybody who is not on the list', page0='page', house='house √2', street='the street', off='may go out',
         pages='on each page: one representative', slots=['begins earlier: sticks out', 'begins at x: fits', 'begins later: x is missing'], time='time',
-        road=[('A page', 'x in B, B inside V'), ('First countable', 'a list for each point'), ('A walk', 'reaches the closure'),
-              ('Second countable', 'one book for all'), ('Two presents', 'people and lamps')],
+        road=[('Second countable', 'one book for all'), ('First countable', 'a list for each point'), ('Separable', 'representatives'), ('Lindelöf', 'a list of lamps'), ('A walk', 'reaches the closure')],
+        ways=['in every town', 'only with a ruler'],
         titles=['A house x in a district V with a dashed edge. A page B lies inside V. Another page sticks out to a dog',
                 'Two number lines. Above, the districts number 1, 2, 3 and 10 of the house √2. Below, much larger, V with the districts 100 and 173: only 173 fits',
                 'Four districts around x, each inside the one before, and an arrow from visit to visit',
@@ -20,13 +20,13 @@ TEXT = {
                 'The page from 1.41 to 1.415 inside the district from 1.4 to 1.42, and the house √2 on it',
                 'A street with eight lamps above and six pages below. Six lamps keep a number and two are grey',
                 'The slot V from x to x + 1, and three pages: one begins earlier, one at x, and one later',
-                'Five steps: a page, first countable, a walk, second countable, two presents']),
+                'Arrows lead from second countable to first countable, separable and Lindelöf. Dashed arrows lead back from separable and Lindelöf when there is a ruler']),
     'vi': dict(
         page='trang B', other='một trang khác', dog='con chó', far='Nhìn từ xa', near='Vẫn phố ấy, nhìn thật gần', visit='người có thư vàng', visited='lần', any='khu tùy ý bạn chọn',
         cousin='cô em họ', walk='có trong danh sách của bác đưa thư', rest='khu mở: mọi người không có trong danh sách', page0='trang', house='nhà √2', street='con phố', off='được tắt',
-        pages='mỗi trang một người đại diện', slots=['bắt đầu sớm hơn: bị thò ra', 'bắt đầu tại x: vừa', 'bắt đầu muộn hơn: mất x'], time='thời gian',
-        road=[('Một trang', 'có x, nằm gọn trong V'), ('Đếm được thứ nhất', 'mỗi điểm một danh sách'), ('Đi dạo', 'tới được bao đóng'),
-              ('Đếm được thứ hai', 'một cuốn cho tất cả'), ('Hai món quà', 'người và đèn')],
+        pages='mỗi trang một người đại diện', slots=['bắt đầu sớm hơn: thò ra', 'bắt đầu tại x: vừa', 'bắt đầu muộn hơn: mất x'], time='thời gian',
+        road=[('Đếm được thứ hai', 'danh bạ chung'), ('Đếm được thứ nhất', 'mỗi điểm một danh sách'), ('Khả ly', 'danh sách đại diện'), ('Lindelöf', 'danh sách đèn'), ('Đi dạo', 'tới được bao đóng')],
+        ways=['ở mọi nơi', 'chỉ khi có thước đo'],
         titles=['Nhà x trong khu V có viền nét đứt. Trang B nằm gọn trong V. Một trang khác thò ra tới chỗ con chó',
                 'Hai trục số. Phía trên là các khu thứ 1, 2, 3 và 10 của nhà √2. Phía dưới, phóng to, là V cùng khu thứ 100 và 173: chỉ khu 173 vừa',
                 'Bốn khu quanh x, khu sau nằm trong khu trước, và mũi tên nối các lần ghé thăm',
@@ -34,7 +34,7 @@ TEXT = {
                 'Trang từ 1,41 đến 1,415 nằm trong khu từ 1,4 đến 1,42, và nhà √2 ở trên trang ấy',
                 'Một con phố có tám ngọn đèn phía trên và sáu trang phía dưới. Sáu ngọn mang số, hai ngọn màu xám',
                 'Khung giờ V từ x đến x + 1 và ba trang: một trang bắt đầu sớm hơn, một trang tại x, một trang muộn hơn',
-                'Năm bước: một trang, đếm được thứ nhất, đi dạo, đếm được thứ hai, hai món quà']),
+                'Mũi tên đi từ đếm được thứ hai tới đếm được thứ nhất, khả ly và Lindelöf. Mũi tên nét đứt đi ngược từ khả ly và Lindelöf khi có thước đo']),
 }
 
 
@@ -243,9 +243,22 @@ def slots(t, num):
 
 
 def road(t, num):
-    s = Sheet(700, 214)
-    s.road(t['road'])
-    s.add(kit.person('edmund', 60, 206, .62), kit.cat(150, 206, .8))
+    s = Sheet(700, 254)
+    places = ((12, 94, 176), (276, 12, 196), (276, 94, 196), (276, 176, 196), (524, 12, 164))
+    for (x, y, w), (title, line) in zip(places, t['road'], strict=True):
+        s.rect(x, y, w, 62, SAND, INK, r=9)
+        s.text(x + w / 2, y + 27, title, bold=True)
+        s.text(x + w / 2, y + 48, line, size=14)
+    s.arrow(192, 106, 271, 50, INK, 2)
+    s.arrow(192, 118, 271, 118, INK, 2)
+    s.arrow(192, 146, 271, 194, INK, 2)
+    s.arrow(476, 43, 519, 43, INK, 2)
+    s.arrow(271, 132, 192, 132, ORANGE, 2, '6 5')
+    s.arrow(271, 222, 152, 160, ORANGE, 2, '6 5')
+    for y, colour, dash, words in ((112, INK, '', t['ways'][0]), (144, ORANGE, '6 5', t['ways'][1])):
+        s.arrow(500, y, 548, y, colour, 2, dash)
+        s.text(560, y + 5, words, at='start', size=14)
+    s.add(kit.person('edmund', 44, 248, .62), kit.cat(620, 244, .8))
     return s
 
 

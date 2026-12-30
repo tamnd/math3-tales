@@ -5,7 +5,7 @@ form: 2
 
 The new directory of Topolia was delivered to the post office in eleven carts, and that was only the letter A.
 
-Edmund the postmaster had ordered it himself. He had a long moustache, a brass magnifying glass and a passion for order, and he wanted a page for each open district of the town. An open district, in Topolia, is a neighbourhood in which each resident has some room on all sides. Join two districts, and there is a third. The bookbinder had bound day and night, and for each page that he finished, the town had thought of a hundred more.
+Edmund the postmaster had ordered it himself. He had a long moustache, a brass magnifying glass and a passion for order, and he wanted a page for each open district of the town. A district is open, in Topolia, if each resident of it can take a small step to any side and is still inside. Join two open districts, and you often have a third, and the part that two of them share is open as well. The bookbinder had bound day and night, and for each page that he finished, the town had thought of a hundred more.
 
 Alice, Oliver and Professor Abel had only come in to buy a stamp. They found the way to the counter blocked by the letter A.
 
@@ -23,9 +23,9 @@ Alice wrote it on the back of the letter A. The book is good enough if, for each
 
 $$x\in B\subseteq V.$$
 
-The sign $\in$ says "lives in", and $\subseteq$ says "lies inside". A book with this property is called a **basis** of the topology. Each open district is then the union of the pages inside it, so nothing is lost if it has no page of its own.
+The sign $\in$ says "lives in", and $\subseteq$ says "lies inside". All the open districts together are the *topology* of the town, and a book with this property is called a **basis** of the topology. Each open district is then the union of the pages inside it, so nothing is lost if it has no page of its own.
 
-This changes the question. It is no longer how many districts the town has, but how few pages will do. Infinitely many, very likely. But one "infinitely many" is not like another. A list can go on for ever and still be of use, if each page on it has a number. Then a postman who turns the pages one by one comes to each of them some day. A collection that fits on such a list, finite or not, is called **countable**. The fractions fit on one. The real numbers do not: whatever list you write, some real numbers are missing from it.
+This changes the question. It is no longer how many districts the town has, but how few pages will do. Infinitely many, very likely. But one "infinitely many" is not like another. A list can go on for ever and still be of use, if each page on it has a number. Then a postman who turns the pages one by one comes to each of them some day. A collection that fits on such a list, finite or not, is called **countable**. The fractions fit on one: in round $n$, write down all fractions from $-n$ to $n$ whose denominator is at most $n$. Each round is finite, so each fraction has its turn. The real numbers do not fit. Whatever list you write, build a decimal from the digits $1$ and $2$ that differs from the first number in the first place after the point, from the second number in the second place, and so on. It is not on the list.
 
 ## A list for each house
 
@@ -48,7 +48,7 @@ It works for every other $V$ too. The house has some room in $V$ on both sides, 
 
 A list like that can do more than find pages. Suppose that some people have had a yellow letter, and Mrs Finch, at house $x$, has had none. But in each open district around her, however small, lives somebody who has. If $A$ is the set of the people with a yellow letter, Mrs Finch is in the **closure** of $A$, written $\overline A$: no open district around her can keep $A$ out.
 
-Can the postman walk through $A$ and come closer and closer to her? He takes the list of her house. If a district sticks out of an earlier one, he keeps only the part that they have in common. So he has districts $V_1\supseteq V_2\supseteq V_3\supseteq\cdots$, each inside the one before, and in each of them he visits one person with a yellow letter: $a_1$, then $a_2$, then $a_3$.
+Can the postman walk through $A$ and come closer and closer to her? He takes the list of her house. If a district sticks out of an earlier one, he keeps only the part that they share, which is open too. So he has districts $V_1\supseteq V_2\supseteq V_3\supseteq\cdots$, each inside the one before, and in each of them he visits one person with a yellow letter: $a_1$, then $a_2$, then $a_3$.
 
 ![Figure 3. One visit in each district of the list. From visit n on, the postman never leaves the district V with number n again.](figs/03-en.svg)
 
@@ -60,7 +60,7 @@ Oliver said that this was a lot of paper for something that everybody knew.
 
 Professor Abel asked whether there was any post from Upper Topolia. Edmund went pale and brought a box. Each day for years, Mrs Finch's cousin in Upper Topolia had sent the same complaint: *There is an open district around my house in which no postman has ever been seen.* The postman swore that he had been walking towards her all that time.
 
-Upper Topolia has more people than any list can hold, and one strange law: apart from the empty district, a district is open only if the people left outside it fit on a list. So in each open district around the cousin there are still countless others. She is in the closure of the set of all the others.
+Upper Topolia has more people than any list can hold, and one strange law. Only huge districts are open: the people who are left outside must fit on a list. (The empty district is open too, as everywhere.) So in each open district around the cousin there are still countless others. She is in the closure of the set of all the others.
 
 And the postman? He visits $a_1,a_2,a_3$ and so on, and that is a list. So the district "everybody who is not on the postman's list" is open. The cousin lives in it, and he has never set foot there.
 
@@ -76,7 +76,7 @@ But why should each house have its own page? Alice looked again at $\sqrt2$ and 
 
 ![Figure 5. The page from 1.41 to 1.415 has fractions as ends. The house √2 is not in the middle, but it is on the page, and the page is inside V.](figs/05-en.svg)
 
-Between two different real numbers there is always a fraction. So the pages with fractions as ends are enough for each house on the street, and these pages fit on one list. In round 1, take the ends $-1,0,1$: that makes $3$ pages. In round 2, take all fractions from $-2$ to $2$ with denominator $1$ or $2$: that makes $36$. Each round is finite, and each page has its turn some day. A space with a countable basis is called **second countable**. The pages that hold one house are then also a list for that house, so a second countable space is first countable as well.
+Between two different real numbers there is always a fraction. So the pages with fractions as ends are enough for each house on the street, and these pages fit on one list. Take the ends from the rounds of the fractions. Round 1 has the ends $-1,0,1$, and that makes $3$ pages. Round 2 has nine ends, from $-2$ to $2$ in steps of one half, and that makes $36$. Each round is finite, and each page has its turn some day. A space with a countable basis is called **second countable**. The pages that hold one house are then also a list for that house, so a second countable space is first countable as well.
 
 The bookbinder took his hat off again. He had not expected to be a happy man that day, and while he looked for his glue he sang:
 
@@ -96,20 +96,22 @@ The bookbinder took his hat off again. He had not expected to be a happy man tha
 | "Keep in the house, keep out the dog."
 |     Is that the whole of it?
 | Then number me the pages, sir,
-|     And we may start to knit.
+|     And every one will fit.
 :::
 
-## Two presents, and a clock
+## Two presents
 
 Whoever has one book for the whole town also gets two presents.
 
-The first is a list of representatives. Choose one resident from each page. Each open district that is not empty holds a whole page, so it holds a representative. A set that has a member in each such district is called **dense**, and a space with a countable dense set is called **separable**.
+The first is a list of representatives. Choose one resident from each page that is not empty. Each open district that is not empty holds a whole page, so it holds a representative. A set that has a member in each such district is called **dense**, and a space with a countable dense set is called **separable**.
 
-The second is about lamps. Suppose that the town has hung up far too many street lamps. Each lights an open district, and together they light every house. Go through the book, and for each page that lies completely in the light of some lamp, keep one such lamp. Turn off all the others. Is any house dark now? No: a house lay in the light of some lamp, so it was on a page inside that light, and this page has kept a lamp. A countable list of lamps is enough. A space where this works for every open cover is called a **Lindelöf** space. In a compact space, finitely many lamps must do. A list is a more modest wish.
+The second is about lamps. Suppose that the town has hung up far too many street lamps. Each lights an open district, and together they light every house. Go through the book, and for each page that lies completely in the light of some lamp, keep one such lamp. Turn off all the others. Is any house dark now? No: a house lay in the light of some lamp, so it was on a page inside that light, and this page has kept a lamp. A countable list of lamps is enough. A space where this works for every open cover is called a **Lindelöf** space. If finitely many lamps are always enough, the space is called compact. A list is a more modest wish.
 
 ![Figure 6. Below the street, six pages of the book, each with one representative. Above it, the lamps. Each page keeps one lamp that lights all of it, and the grey lamps may go out.](figs/06-en.svg)
 
 "Then it is four names for one thing," said Oliver.
+
+## Five o'clock
 
 The clock on the roof struck five. The post office does not deliver at a moment but in a slot. A slot $[a,b)$ begins with its first moment $a$ and ends just before $b$. Edmund uses such slots, and all unions of them, as the open districts of time. Each moment $x$ has its own list, the slots $[x,x+\frac1n)$. The moments that are fractions are representatives, because there is one in each slot. A list of lamps is enough here too, but the proof is longer than this evening, so we only believe it.
 
@@ -126,11 +128,11 @@ So each moment needs a page that it shares with no other moment, and no list hol
 | The Hermits | yes | no | no | no |
 | Upper Topolia | no | no | no | yes |
 
-No two columns are alike, so these are not four names for one thing. Only the column "One book" pulls the others along: a yes there is a yes in the whole row. In a town with a ruler, where the open districts come from a distance, a yes in any one of the last three columns gives the other two. The slots have two of them without the third, so no ruler in the world fits the slots.
+No two columns are alike, so these are not four names for one thing. Only the column "One book" pulls the others along: a yes there is a yes in the whole row. In a town with a ruler, where the open districts come from a distance, a yes in any one of the last three columns gives the other two. With representatives, for example, the districts of radius $1,\frac12,\frac13,\ldots$ around each of them make a book. The slots have representatives and no book, so no ruler in the world fits the slots.
 
 ## The road so far
 
-![Figure 8. From one page to one book. The last step goes only one way.](figs/08-en.svg)
+![Figure 8. One book for the town gives all the other lists. Only in a town with a ruler do two of the arrows have a way back.](figs/08-en.svg)
 
 By evening Long Street had its directory. It has a first page, a second page and no last one, and the wall for it is as long as Oliver had said. For the slots, the bookbinder sent his regrets, in verse:
 
@@ -145,7 +147,7 @@ By evening Long Street had its directory. It has a first page, a second page and
 | But if you own a book like that,
 |     Two presents come by post:
 | A list of folk who speak for all,
-|     A list of lamps at most.
+|     And lamps, one list at most.
 |
 | The slots have lamps, the slots have folk,
 |     A list at every door,
