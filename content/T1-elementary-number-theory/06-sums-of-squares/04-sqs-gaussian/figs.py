@@ -9,10 +9,10 @@ TEXT = {
     'en': dict(
         street='the street', lane='the lane', turn='times i: a quarter turn', sister='the sister', well='well',
         area='each tile: area 5', on='5 is on a corner', off='3 is on no corner', house='5 + 3i', corner='6 + 3i = 3 (2 + i)', rest='remainder −1', worst='worst place',
-        square='square blocks', long='long blocks', gap='a gap', key=['norm 2', 'a prime that leaves 1', 'a prime that leaves 3'], streetline='street', laneline='lane',
+        square='square blocks', long='long blocks', gap='a gap round it', key=['norm 2', 'a prime that leaves 1', 'a prime that leaves 3'], streetline='street', laneline='lane',
         times='4 addresses × 4 turns = 16', five='one piece of 5', thirteen='one piece of 13',
-        road=[('Street and lane', 'i is a quarter turn'), ('Norm', 'norms multiply'), ('Nearest corner', 'the remainder is small'),
-              ('Euclid', 'one factorization'), ('p at (a + i)(a − i)', 'so p breaks'), ('A piece of p', 'gives two squares')],
+        road=[('Street and lane', 'times i: a turn'), ('Norm', 'norms multiply'), ('Nearest corner', 'the remainder is small'),
+              ('Euclid’s algorithm', 'one factorization'), ('p at (a + i)(a − i)', 'so p breaks'), ('A piece of p', 'gives two squares')],
         titles=['A village of square blocks with a well in the middle. Four houses at 2 + i, −1 + 2i, −2 − i and 1 − 2i are joined by quarter turns',
                 'A tilted grid on squared paper. The house 5 is a corner of the grid, the house 3 is not',
                 'The house 5 + 3i in one tilted tile, with its nearest corner 6 + 3i and the middle of a tile marked as the worst place',
@@ -23,10 +23,10 @@ TEXT = {
     'vi': dict(
         street='đường', lane='ngõ', turn='nhân với i: quay một góc vuông', sister='nhà bà chị', well='giếng',
         area='mỗi viên: diện tích 5', on='5 nằm ở một góc lưới', off='3 không ở góc nào', house='5 + 3i', corner='6 + 3i = 3 (2 + i)', rest='số dư −1', worst='chỗ bất lợi nhất',
-        square='ô vuông', long='ô dài', gap='chỗ hở', key=['chuẩn 2', 'từ số nguyên tố dư 1', 'số nguyên tố dư 3'], streetline='đường', laneline='ngõ',
+        square='ô vuông', long='ô dài', gap='chỗ hở ở quanh', key=['chuẩn 2', 'từ số nguyên tố dư 1', 'số nguyên tố dư 3'], streetline='đường', laneline='ngõ',
         times='4 địa chỉ × 4 lần quay = 16', five='một mảnh của 5', thirteen='một mảnh của 13',
-        road=[('Đường và ngõ', 'i là một góc vuông'), ('Chuẩn', 'nhân được với nhau'), ('Góc gần nhất', 'nên số dư nhỏ'),
-              ('Euclid', 'phân tích duy nhất'), ('p gặp (a + i)(a − i)', 'nên p vỡ ra'), ('Một mảnh của p', 'cho hai bình phương')],
+        road=[('Đường và ngõ', 'nhân i: quay'), ('Chuẩn', 'nhân được với nhau'), ('Góc gần nhất', 'nên số dư nhỏ'),
+              ('Thuật toán Euclid', 'phân tích duy nhất'), ('p gặp (a + i)(a − i)', 'nên p vỡ ra'), ('Một mảnh của p', 'cho hai bình phương')],
         titles=['Ngôi làng gồm các ô vuông với cái giếng ở giữa. Bốn nhà 2 + i, −1 + 2i, −2 − i và 1 − 2i nối với nhau bằng những góc vuông',
                 'Lưới nghiêng trên giấy kẻ ô. Nhà 5 là một góc của lưới, nhà 3 thì không',
                 'Nhà 5 + 3i trong một viên gạch nghiêng, góc gần nhất là 6 + 3i; điểm giữa của viên gạch là chỗ bất lợi nhất',
@@ -77,7 +77,7 @@ def village(t, num):
     s.add(f'<circle cx="{x0}" cy="{y0}" r="10" fill="#fff" stroke="{INK}" stroke-width="2.5"/>')
     s.rect(x0 + 13, y0 + 9, 52, 22, '#fff', r=5, opacity=.92)
     s.text(x0 + 39, y0 + 26, t['well'], size=15)
-    s.text(at(3.5, 0)[0], at(0, 1.45)[1] - 2, t['sister'], at='start', size=15)
+    s.text(at(2, 1)[0] + 26, at(2, 1)[1] + 11, t['sister'], at='start', size=15)
     s.text(x0, 384, t['turn'], ORANGE)
     return s
 
@@ -161,10 +161,12 @@ def blocks(t, num):
                 s.dot(x, y, INK, 6)
         s.dot(x0 + k / 2, (y0 + top) / 2, INK, 5)
         s.text(x0 + k / 2, 338, words, bold=True)
-        s.text(x0 + k / 2, top - 14, '1')
-        s.text(x0 - 14, (y0 + top) / 2 + 5, '1' if high == 1 else '√5', at='end')
-    s.line(440 + k / 2 + 8, 300 - sqrt(5) * k / 2, 560, 300 - sqrt(5) * k / 2, INK, 1.5)
-    s.text(567, 300 - sqrt(5) * k / 2 + 5, t['gap'], at='start', bold=True)
+        s.text(x0 + k / 2, top - 14, '2')
+        s.text(x0 - 14, (y0 + top) / 2 + 5, '2' if high == 1 else '2√5', at='end')
+        m = (y0 + top) / 2
+        s.line(x0 + k / 2 + 8, m, x0 + k + 24, m, INK, 1.5)
+        s.text(x0 + k + 31, m + 5, '1 + i' if high == 1 else '1 + w', at='start', bold=True)
+    s.text(567, 300 - sqrt(5) * k / 2 + 27, t['gap'], at='start', size=15)
     return s
 
 
@@ -177,7 +179,7 @@ def primes(t, num):
         for b in range(-20, 21):
             if a * a + b * b < 400 and gauss_prime((a, b)):
                 colour = ORANGE if 0 in (a, b) else GREEN if a * a + b * b == 2 else BLUE
-                s.dot(x0 + a * k, y0 - b * k, colour, 3.8)
+                s.dot(x0 + a * k, y0 - b * k, colour, 6 if colour == GREEN else 3.8)
     s.text(x0 + 21.2 * k, y0 + 5, t['streetline'], at='start', size=15)
     s.text(x0 + 10, 17, t['laneline'], at='start', size=15)
     for y, colour, words in ((110, GREEN, t['key'][0]), (142, BLUE, t['key'][1]), (300, ORANGE, t['key'][2])):

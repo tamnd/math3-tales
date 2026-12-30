@@ -17,7 +17,7 @@ Alice turned the parcel round until the glue ran the other way. An address with 
 
 In that village the well stands in the middle and has the number $0$. The streets run from west to east, and the lanes run from south to north. From the well you go so many crossings along the street, and then so many up the lane. For lane steps the villagers write an $i$. So $2+i$ means: two crossings along the street and one up the lane. For steps the other way there are minus signs.
 
-Such an address, $a+bi$ with whole numbers $a$ and $b$, is called a **Gaussian integer**. Adding is walking on. Now for the second line on the lid. To multiply by $i$ means a *quarter turn* round the well, to the left. The house $1$ in the street goes to $i$ in the lane, and that is only right, since $1\cdot i=i$. And the house $i$ goes to $-1$.
+Such an address, $a+bi$ with whole numbers $a$ and $b$, is called a **Gaussian integer**. Adding is walking on. Now for the second line on the lid. To multiply by $i$ means a *quarter turn* round the well, to the left. The house $1$ in the street goes to $i$ in the lane, and this agrees with $1\cdot i=i$. The house $i$ goes on to $-1$.
 
 ![Figure 1. The village with the well in the middle. Each multiplication by i takes the postman a quarter turn further, from the sister to her three friends and back to her.](figs/01-en.svg)
 
@@ -32,15 +32,15 @@ Do it twice and you have a half turn. A half turn makes $1$ into $-1$. So
 
 $$i\cdot i=-1$$
 
-Oliver had heard that this was something terrible, a number that does not exist. But it is a turn in a village. With this one rule you can multiply any two addresses, just as you multiply brackets at school, and wherever $i\cdot i$ comes up you write $-1$:
+Oliver had heard of this as something terrible, a number that does not exist. Here it was a turn in a village. With this one rule you can multiply any two addresses, just as you multiply brackets at school, and wherever $i\cdot i$ comes up you write $-1$:
 
 $$(2+i)(3+2i)=6+4i+3i+2\,i\cdot i=4+7i$$
 
-Rennagrun knew that house. The carter with the bent wheel had stopped there: a step of two forward and one to the side, three times, then a quarter turn and twice more. So the step had been a number all along, and the drive had been a multiplication.
+The carter with the bent wheel had stopped at that house: a step of two forward and one to the side, three times, then a quarter turn and twice more. So the step had been a number all along, and the drive had been a multiplication.
 
 ## Every load that is good has an address
 
-For each address there is one plain whole number, the square of its distance from the well. By Pythagoras it is $a^2+b^2$. It is called the **norm** $N(a+bi)$. The norm of $2+i$ is $5$, and the norm of $4+7i$ is $65$. And because the carter's drive was a multiplication, the product rule of tale 6.3 now becomes very short: *the norm of a product is the product of the norms.*
+For each address there is one plain whole number, the square of its distance from the well. By Pythagoras it is $a^2+b^2$. It is called the **norm** $N(a+bi)$. The norm of $2+i$ is $5$, and the norm of $4+7i$ is $65$. The product rule of tale 6.3 now becomes very short: *the norm of a product is the product of the norms.*
 
 A load of tiles is good exactly when it is the norm of an address. So whoever knows how addresses fall apart into factors knows the loads.
 
@@ -50,7 +50,7 @@ $$(2+i)(2-i)=4-2i+2i-i\cdot i=4+1=5$$
 
 ![Figure 2. The multiples of 2 + i are the corners of a tilted grid. Its tiles have area 5. The house 5 lies on a corner, and the house 3 does not.](figs/02-en.svg)
 
-Does each prime break like that? If $3$ is a product of two addresses, the two norms multiply to $N(3)=9$. The cheap way is $1\cdot9$. The norm is $1$ only for the four houses $1$, $i$, $-1$ and $-i$ next to the well. They are called **units**, and to multiply by one of them is only a turn. Everybody can do that, and nothing is broken by it. A true break of $3$ needs norms $3\cdot3$, and $3$ is no sum of two squares. So $3$ stays in one piece.
+Does each prime break like that? If $3$ is a product of two addresses, the two norms multiply to $N(3)=9$. The cheap way is $1\cdot9$. The norm is $1$ only for the four houses $1$, $i$, $-1$ and $-i$ next to the well. They are called **units**, and to multiply by one of them is only a turn. A true break of $3$ needs norms $3\cdot3$, and $3$ is no sum of two squares. So $3$ stays in one piece.
 
 An address that is not $0$, is no unit, and breaks only in the cheap way is a **Gaussian prime**. An address and its three turns count as one prime in four positions.
 
@@ -64,7 +64,7 @@ An address that is not $0$, is no unit, and breaks only in the cheap way is a **
 
 ## The remainder is never far away
 
-It looks as if we had only written the old facts in a new way. A picture has to earn something, and for that we need one more thing. Do the pieces belong to the number? If $5$ also broke into quite different primes, nothing could be concluded from them. In the street a number has only one factorization into primes. The reason was in Chapter 1: one can divide with a remainder that is smaller than the divisor, and from this come Euclid's algorithm and everything else.
+So far these are old facts in new words. To learn more, we must know one thing: does a number always break into the same pieces? If $5$ also broke into quite different primes, nothing could be concluded from them. In the street a number has only one factorization into primes. The reason was in Chapter 1: one can divide with a remainder that is smaller than the divisor, and from this come Euclid's algorithm and everything else.
 
 Can you divide $5+3i$ by $2+i$ with a remainder? The multiples of $2+i$ are the corners of the tilted grid. The house $5+3i$ is on no corner, but it lies in some tile, and a tile has four corners. Take the nearest one. It is $6+3i=3\,(2+i)$, and the way from there to the house is the remainder $-1$:
 
@@ -74,35 +74,45 @@ $$5+3i=3\,(2+i)+(-1)$$
 
 How far can the nearest corner be? The worst place is the middle of a tile. From there it is half a diagonal to each corner. If the side is $s$, then the square of half a diagonal is $\left(\tfrac s2\right)^2+\left(\tfrac s2\right)^2=\tfrac{s^2}2$. So the norm of the remainder is at most half the norm of the divisor. This is all that Euclid needs. Divide, take the remainder as the new divisor, divide again. The norms are whole numbers that get smaller each time, so it stops, and the last divisor is the greatest common one.
 
-The rest is as in Chapter 1. Let a Gaussian prime $\pi$ divide a product $\alpha\beta$ and not divide $\alpha$. Then $\pi$ and $\alpha$ have only units in common, and the steps of Euclid read backwards give $1=\mu\pi+\nu\alpha$ with two addresses $\mu$ and $\nu$. Multiply by $\beta$: $\beta=\mu\pi\beta+\nu\alpha\beta$. In both pieces there is a $\pi$, so $\pi$ divides $\beta$. *A prime that divides a product divides one of the factors.* If a number now had two factorizations, each prime of the one would have to find itself in the other, and one could cancel them pair by pair. So the factorization is unique, up to order and turns.
+The rest is as in Chapter 1. Here it is with numbers. Suppose that the prime $2+i$ divides the product $3B$, where $B$ is some address that we do not know. Divide $3$ by $2+i$:
+
+$$3=(1-i)(2+i)+i$$
+
+The remainder is $i$, a unit. Now multiply everything by $B$ and bring one piece to the other side:
+
+$$i\,B=3B-(1-i)(2+i)B$$
+
+Both pieces on the right are multiples of $2+i$. So $iB$ is one too, and $B$ is only $iB$ in another position. The prime $2+i$ divides $B$.
+
+It goes like this for each Gaussian prime and each address that it does not divide. They have only units in common, so Euclid ends at a unit, perhaps after more steps. *A prime that divides a product divides one of the factors.* If a number has two factorizations, each prime of the one therefore divides a prime of the other, and is the same prime up to a turn. One can cancel them pair by pair. So the factorization is unique, up to order and turns.
 
 ## The village with the long blocks
 
-Is that not so everywhere? Behind the hill there is a village where the lanes are longer. One lane step there is $w$ with $w\cdot w=-5$. An address $a+bw$ has the norm $a^2+5b^2$, norms multiply there too, and yet look at the house $6$:
+Is that not so everywhere? Behind the hill there is a village where the lanes are longer. One lane step there is $w$ with $w\cdot w=-5$. An address $a+bw$ has the norm $a^2+5b^2$, norms multiply there too, by the same calculation, and yet look at the house $6$:
 
 $$6=2\cdot3=(1+w)(1-w)$$
 
-The four factors have the norms $4$, $9$, $6$ and $6$. To break one of them you would need a norm $2$ or $3$, and $a^2+5b^2$ is never $2$ or $3$. So none of them breaks. The units there are only $1$ and $-1$, so $1+w$ is not a turned $2$ or $3$. The house $6$ has two factorizations with nothing in common.
+The four factors have the norms $4$, $9$, $6$ and $6$, and $4\cdot9=6\cdot6$. To break one of them you would need a norm $2$ or $3$, and $a^2+5b^2$ is never $2$ or $3$. So none of them breaks. The units there are only $1$ and $-1$, so $1+w$ is not a turned $2$ or $3$. The house $6$ has two factorizations with nothing in common.
 
-![Figure 4. Circles with radius 1 round the corners. In the village with square blocks they cover everything. With long blocks a gap is left in the middle.](figs/04-en.svg)
+![Figure 4. The corners are the multiples of 2, and each circle has the radius 2. In the village with square blocks the circles cover everything. With long blocks a gap is left, and 1 + w lies in it.](figs/04-en.svg)
 
-The picture shows what is broken. For a division by $1$ the remainder must be nearer than $1$ to a corner. In a square block each place is. In a long block the middle is too far from all four corners, and Euclid stands there and has no way on. So it was the *square* tile, of all things, that gave us the unique factorization.
+What is broken? Try to divide $1+w$ by $2$. The multiples of $2$ are corners again, and $1+w$ lies in the middle between four of them: $0$, $2$, $2w$ and $2+2w$. From each corner the remainder has the norm $1+5=6$. But the divisor $2$ has only the norm $4$. No remainder is smaller than the divisor, and Euclid's algorithm cannot go on. With square blocks this never happens.
 
 ## Thirteen meets a product
 
-Now the reward. Take a prime $p$ that leaves $1$ when it is divided by $4$. From Chapter 3 we know that there is an $a$ for which $p$ divides $a^2+1$. For $13$ it is $a=5$, since $26=2\cdot13$. In tale 6.1 this was the beginning of a long story with guests and chairs. In the village it is a product:
+Now the reward. Take a prime $p$ that leaves $1$ when it is divided by $4$. From Chapter 3 we know that there is an $a$ for which $p$ divides $a^2+1$. For $13$ it is $a=5$, since $26=2\cdot13$. In the village it is a product:
 
 $$26=5^2+1=(5+i)(5-i)$$
 
 Is $13$ a Gaussian prime? Then it would have to divide one of the factors. But the multiples of $13$ have two coordinates that are both multiples of $13$, and in $5+i$ and $5-i$ the lane number is $1$ and $-1$. So $13$ divides the product and neither factor. It is no Gaussian prime, and it breaks into two pieces that are no units. Their norms multiply to $169$, and so each of them has norm $13$. A piece $x+yi$ with norm $13$ is a floor: $x^2+y^2=13$.
 
-There was no thirteen in this except as an example. *Each prime that leaves $1$ is a sum of two squares.* It is the third proof in this chapter, after the chairs and the windmills, and the first one in which the prime itself comes apart in your hands.
+Thirteen was only an example. *Each prime that leaves $1$ is a sum of two squares.* It is the third proof in this chapter, after the chairs and the windmills.
 
 It also gives the full list of the Gaussian primes: $1+i$, the primes that leave $3$, and two addresses $x+yi$ and $x-yi$ for each prime that leaves $1$, all of them with their turns.
 
 ![Figure 5. The 316 Gaussian primes with norm below 400. On the street and the main lane there are only primes that leave 3, in orange.](figs/05-en.svg)
 
-The proof even tells you where to look. The piece that $13$ has in common with $5+i$ is the greatest common divisor of the two, and Euclid finds that quickly. Here he is at work for the prime $1069$, which divides $249^2+1$:
+The proof even tells you where to look. The piece that $13$ has in common with $5+i$ is the greatest common divisor of the two, and Euclid's algorithm finds that quickly. Take the prime $1069$. It divides $249^2+1$. (The power $2^{267}$ leaves $820$, where $267$ is a quarter of $1068$, and $249$ is $1069-820$. The secret below gives this method.)
 
 | Divide | by | Remainder | Its norm |
 |---|---|---|---:|
@@ -138,7 +148,7 @@ The postman took the parcel a fourth time. At $2+i$ nobody opened. He multiplied
 |     As whole as when the hills were new.
 :::
 
-Only Rennagrun was not content. The primes that stay whole, he said, were exactly his bad loads. The village of seven had written again and had sent a cake. No street and no lane would ever put seven people on two square floors. Was there nothing at all that he could do for them?
+Only Rennagrun was not content. The primes that stay whole, he said, were exactly his bad primes. The village of seven had written again and had sent a cake. No street and no lane would ever put seven people on two square floors. Was there nothing at all that he could do for them?
 
 ## The mathematical secret
 
@@ -152,7 +162,7 @@ Only Rennagrun was not content. The primes that stay whole, he said, were exactl
 
 How to read the signs: $a,b\in\mathbb Z$ means that $a$ and $b$ are whole numbers. The Greek letters $\alpha$, $\beta$, $\kappa$ and $\rho$ (alpha, beta, kappa and rho) stand for addresses. A quadratic residue is the remainder of a square, as in Chapter 3.
 
-Why is the list complete? A Gaussian prime $\pi=a+bi$ divides $\pi\,(a-bi)=N(\pi)$, an ordinary whole number, and so it divides one of its prime factors. All Gaussian primes are therefore found in the ordinary primes, and we have seen how those break. The formula for $r_2(n)$ follows as for $65$. If the prime $p\equiv1$ has the exponent $e$ in $n$, there are $e+1$ choices: $0,1,\dots,e$ pieces $a+bi$, and the rest $a-bi$. The primes that leave $3$ and the prime $2$ leave no choice. So $r_2(n)$ is $4$ times the product of all $e+1$, if $n$ is good. The difference $d_1(n)-d_3(n)$ is the same product, since the divisors with a prime that leaves $3$ cancel each other.
+Why is the list complete? A Gaussian prime $a+bi$ divides $(a+bi)(a-bi)=a^2+b^2$, an ordinary whole number, and so it divides one of its prime factors. All Gaussian primes are therefore found in the ordinary primes, and we have seen how those break. The formula for $r_2(n)$ follows as for $65$. If the prime $p\equiv1$ has the exponent $e$ in $n$, there are $e+1$ choices: $0,1,\dots,e$ pieces $a+bi$, and the rest $a-bi$. The primes that leave $3$ and the prime $2$ leave no choice. So $r_2(n)$ is $4$ times the product of all $e+1$, if $n$ is good. The difference $d_1(n)-d_3(n)$ is the same product, since the divisors with a prime that leaves $3$ cancel each other.
 
 ## Alice's notebook
 
@@ -162,7 +172,7 @@ Why is the list complete? A Gaussian prime $\pi=a+bi$ divides $\pi\,(a-bi)=N(\pi
 | $i\cdot i=-1$ | Two quarter turns | Multiply addresses |
 | Norm $a^2+b^2$ | The way to the well, squared | See loads as products |
 | Division with remainder | The nearest corner of a tilted tile | Make factorization unique |
-| Two factorizations of $6$ | The gap in the long block | Know that uniqueness must be earned |
+| Two factorizations of $6$ | The gap in the long block | Know that uniqueness needs a proof |
 | $p$ divides $(a+i)(a-i)$ | Thirteen comes apart | Prove Fermat's theorem and find the squares |
 
 ## Think about it
@@ -177,7 +187,7 @@ Why is the list complete? A Gaussian prime $\pi=a+bi$ divides $\pi\,(a-bi)=N(\pi
 
 ## History notes
 
-**A bad name.** In 1832 Carl Friedrich Gauss wrote about these numbers, and he complained about their names. The subject, he said, had been "surrounded by mysterious obscurity", and he blamed "an ill adapted notation". If $1$, $-1$ and the square root of $-1$ had been called *direct*, *inverse* and *lateral* units, "instead of positive, negative and imaginary (or even impossible), such an obscurity would have been out of the question". Lateral means sideways. So he had seen the lane. The world went on saying "imaginary", and postmen have suffered from it ever since.
+**A bad name.** In 1832 Carl Friedrich Gauss wrote about these numbers, and he complained about their names. The subject, he said, had been "surrounded by mysterious obscurity", and he blamed "an ill adapted notation". If $1$, $-1$ and the square root of $-1$ had been called *direct*, *inverse* and *lateral* units, "instead of positive, negative and imaginary (or even impossible), such an obscurity would have been out of the question". Lateral means sideways. So he had seen the lane. The world went on saying "imaginary".
 
 *Source: MacTutor, "Quotations: Carl Friedrich Gauss".*
 

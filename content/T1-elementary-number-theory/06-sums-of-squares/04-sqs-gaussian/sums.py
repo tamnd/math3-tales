@@ -74,6 +74,7 @@ if __name__ == '__main__':
     assert mul((2, 1), (2, 1)) == (3, 4)
     s = {a * a + 5 * b * b for a in range(-3, 4) for b in range(-3, 4)}
     assert {1, 4, 9, 6} <= s and not {2, 3} & s
+    assert divide((3, 0), (2, 1)) == ((1, -1), (0, 1))
     p, a = 1069, 249
     assert is_prime(p) and root(p) == p - a and pow(2, 267, p) == p - a and a * a + 1 == 58 * p
     assert [(k, r) for _, k, _, r in euclid((p, 0), (a, 1))] == [((4, 0), (73, -4)), ((3, 0), (30, 13)), ((2, -1), (0, 0))]
