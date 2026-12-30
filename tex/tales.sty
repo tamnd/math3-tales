@@ -90,6 +90,8 @@
 \newcommand\taleheads{ink}
 \titleformat{\subsection}[block]{\bfseries\raggedright\large\color{\taleheads}}{}{0pt}{#1}
 \titlespacing*{\subsection}{0pt}{18pt plus 4pt}{6pt}
+% a table that does not fit goes to the next page: its heading goes with it
+\pretocmd{\subsection}{\needspace{10\baselineskip}}{}{}
 \titleformat{\subsubsection}[block]{\bfseries\itshape\raggedright\normalsize}{}{0pt}{#1}
 \titlespacing*{\subsubsection}{0pt}{12pt plus 3pt}{3pt}
 % each tale starts on a new page, and the first one stays under the title of its chapter
