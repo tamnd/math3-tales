@@ -25,14 +25,14 @@ The machine with the numbers 3 and 0, 4 and 5 is the running example. Its singul
 | 13.3 | A matrix is a sum of machines of rank one: measure, multiply, send | A machine is one indivisible thing | The machine as a band of players who play together, in tables that add up |
 | 13.3 | The area is multiplied by the product of the singular values | A big number in the table means a big area | A square of area 1 becomes a slanted figure of area 15, and the farmer's machine makes a line of it |
 | 13.3 | The inverse goes backwards with 1/σ, and what was pulled least must be pulled most | The way back is as gentle as the way in | Shoes come off before socks: the three machines in the opposite order |
-| 13.3 | The decomposition does not say what happens after a hundred steps | One plan answers each question | The loaf goes through twice and is 41.2 long, not 45 |
+| 13.3 | The decomposition does not say what happens after a hundred steps | One plan answers each question | A remark: the longest pull of the machine used twice is 41.2 and not 45 |
 | 13.4 | The operator norm is the largest singular value | Stronger has one meaning | Two machines at the fair, three judges, and a newspaper with room for one number |
 | 13.4 | The Frobenius norm adds all squares, and a turn does not change it | Turning the paper changes the strength | The judge who weighs all numbers |
-| 13.4 | The nuclear norm is the sum of the singular values. Choose the measure by the question | The judges must agree | Three verdicts, and each is right |
+| 13.4 | The nuclear norm is the sum of the singular values. Choose the measure by the question | The judges must agree | Alice adds the pulls. Three verdicts, and each is right |
 | 13.4 | The condition number is the largest value divided by the smallest. It says how much a relative error can grow on the way back | A weak machine is a dangerous one | Eleanor hears one wrong note, and the way back makes it a hundred times as loud |
-| 13.4 | Smaller numbers everywhere do not make it worse, so a small determinant is no warning | A determinant near 0 is a warning | A tin soldier who becomes ten times smaller without harm |
-| 13.4 | The smallest singular value is the distance to the nearest machine that flattens | Ruin is far away | One stroke of a file |
-| 13.5 | What a machine makes 0 cannot come back | There is a way back for everything | A ball of clay goes into the press, and three owners want the disc |
+| 13.4 | Smaller numbers everywhere do not make it worse, so a small determinant is no warning | A determinant near 0 is a warning | A machine that makes everything ten times smaller, and does no harm |
+| 13.4 | The smallest singular value is the distance to the nearest machine that flattens | Ruin is far away | In the guessing machine one number on the plate changes by 0.1, and it flattens everything |
+| 13.5 | What a machine makes 0 cannot come back | There is a way back for everything | One disc of clay lies in the press. A ball, a cylinder and a top could all have made it, and three owners want it |
 | 13.5 | The pseudoinverse turns back what is alive and leaves 0 for the rest | Division by 0 needs a trick | The honest return machine |
 | 13.5 | Among many answers it takes the shortest | All answers are equal | Six apples in two baskets |
 | 13.5 | If there is no answer, it takes the nearest, and then the shortest | No answer means no use | Two scales that contradict each other |
@@ -40,17 +40,18 @@ The machine with the numbers 3 and 0, 4 and 5 is the running example. Its singul
 | 13.5 | A tiny singular value is worse than 0. A threshold makes it 0 | Tiny and zero are nearly the same | A speck of dust becomes a mountain |
 | 13.6 | The pieces have weights, and one can keep the first k | The largest numbers in the table are the important ones | The Tidy Valley, a bag for forty numbers, and Oliver who packs the five rows with the baker |
 | 13.6 | The cost is k times rows plus columns plus 1 | Pieces are always cheaper | Two pieces fit into the bag, and four cost more than the whole map |
-| 13.6 | The error is the next singular value, or the root of the sum of the squares that are left out | One must look at each cell to know the error | A row of weights |
+| 13.6 | The longest pull of the error is the next singular value, and its Frobenius norm is the root of the sum of the squares that are left out | One must look at each cell to know the error | A row of weights |
 | 13.6 | No other table of rank k is nearer | Somebody cleverer could do better | Each table of rank one is deaf in one direction |
 | 13.6 | It fails if the values fall slowly, if two are equal, and if the small thing is the important one | Small means unimportant | The pond at 7 metres that the small map does not show |
 | 13.7 | A photograph is a matrix, and a piece is a column times a row | A picture has nothing to do with machines | Eleanor's photograph from the north hill, and a telegraph clerk who counts numbers |
 | 13.7 | With k pieces one sends k times rows plus columns plus 1 numbers. Above a limit it costs more | More pieces are always good business | The bill of the clerk |
 | 13.7 | It works because rows look like other rows, and the values fall fast | It works for each picture | The town, and beside it a page of noise |
-| 13.7 | What is slanted and small comes last | The best picture is the best for the eye | The cord of the kite |
-| 13.7 | Values outside the range must be cut, and colour is three tables | The sum is a photograph again without more work | A lighthouse with the brightness 291 |
-| 13.7 | JPEG uses fixed waves in small squares. Best is best only for one measure | The best theorem gives the best file | The clerk has another form |
+| 13.7 | What is slanted and small comes last. In a slanted line no row is a mixture of the others | The best picture is the best for the eye | The cord of the kite |
+| 13.7 | Values outside the range must be cut, and colour is three tables | The sum is a photograph again without more work | A lighthouse with the brightness 264 after ten pieces |
+| 13.7 | JPEG uses fixed waves in small squares. Best is best only for one measure | The best theorem gives the best file | Cameras with a drawer of 64 ready patterns, and a shop whose shopping lists nobody knows beforehand |
 | 13.8 | One cross stays square, also on a shirt | The special cross belongs to the shirt | The clerk's Sunday: a shirt, a glass and two people who pull |
-| 13.8 | The smallest number of pieces is the rank | A letter with fewer strokes needs fewer pieces | Letters laid with beans: L, H, X and N |
+| 13.8 | A turn, a pull and a turn back are the pull at a slant | The three machines are only on paper | Two people walk round the kitchen table with the shirt in their hands |
+| 13.8 | For the letters the smallest number of bean pieces is the rank, because no row is a mixture of the others. For some tables beans need more, because they cannot be taken away | A letter with fewer strokes needs fewer pieces | Letters laid with beans: L, H, X and N, and a table with four rows |
 
 ## The joints
 

@@ -1,5 +1,6 @@
 """The numbers of the workshop of A1 13: the turned cross, the pulled shirt, letters made of beans, and the puzzles."""
 from fractions import Fraction as F
+from itertools import product
 from math import atan2, cos, degrees, hypot, pi, sin, sqrt
 
 SHED = ((3, 0), (4, 5))                                     # the running example of the chapter
@@ -79,6 +80,16 @@ if __name__ == '__main__':
     for k, rows in LETTERS.items():
         assert together(PIECES[k]) == rows and rank(rows) == len(PIECES[k]) == len(set(rows))
     assert [rank(LETTERS[k]) for k in 'LHXNEZ'] == [2, 2, 3, 4, 2, 4]
+    # four rows of rank 3 that need four bean pieces, because no piece can lay more than two of the eight beans
+    ring = ('1100', '0011', '1010', '0101')
+    most = max(sum(a[i] * b[j] for i in range(4) for j in range(4)) for a in product((0, 1), repeat=4) for b in product((0, 1), repeat=4)
+               if all(a[i] * b[j] <= int(ring[i][j]) for i in range(4) for j in range(4)))
+    assert rank(ring) == 3 and most == 2 and sum(r.count('1') for r in ring) == 8
+    # the slanted pull is the turn, the pull to the sides and the turn back
+    h, (a, b) = sqrt(.5), (LONG / GLASS, SHORT / GLASS)
+    for p in ((1, 0), (0, 1), (.6, .8)):
+        q = go(((h, -h), (h, h)), go(((a, 0), (0, b)), go(((h, h), (-h, h)), p)))
+        assert hypot(*(x - y for x, y in zip(q, go((((a + b) / 2, (a - b) / 2), ((a - b) / 2, (a + b) / 2)), p), strict=True))) < 1e-12
     # the puzzles
     assert singular(((2, 0), (0, 5))) == (5, 2) and singular(((0, -3), (3, 0))) == (3, 3)
     assert singular(((1, 1), (1, 1))) == (2, 0) and go(((1, 1), (1, 1)), (1, -1)) == (0, 0) and hypot(2, 2) == 2 * hypot(1, 1)

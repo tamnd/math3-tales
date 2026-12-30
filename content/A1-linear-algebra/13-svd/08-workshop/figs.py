@@ -1,19 +1,19 @@
 """The pictures of the workshop of A1 13: the two still plays, the shirt with two crosses, and an H of beans."""
-from math import cos, pi, sin
+from math import acos, cos, degrees, hypot, pi, sin
 
 from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
-from sums import GLASS, LETTERS, LONG, PIECES, SHED, SHORT, go
+from sums import GLASS, LETTERS, LONG, PIECES, SHED, SHORT, dot, go
 
 DOUGH, CRUST = '#f0d9ae', '#8a5a24'
 TEXT = {
     'en': dict(
-        into='goes in', out='comes out', shirt=['the circle', 'pulled to the sides', 'pulled at a slant'], goal='the letter', left='left strip', top='upper strip', first='first piece', second='second piece',
+        into='goes in', out='comes out', turned='turned by 20°', corner=lambda n: f'corner {n[0]}°, arms {n[1]} and {n[2]}', threads=['cross along the threads', 'cross turned by 45°'], shirt=['the circle', 'pulled to the sides', 'pulled at a slant'], goal='the letter', left='left strip', top='upper strip', first='first piece', second='second piece',
         titles=['A disc with a cross that is turned by 20 degrees, and the ellipse with two arms that do not meet at right angles',
                 'A circle with two crosses. Pulled to the sides it is a flat ellipse, and the orange cross stays square. Pulled at a slant the blue cross stays square',
                 'The letter H in a table of five times five places, and beside it a table with a left strip 11111, an upper strip 10001 and beans on both posts',
                 'Two posts of beans, plus a bar of three beans, make the letter H']),
     'vi': dict(
-        into='đi vào', out='đi ra', shirt=['vòng tròn', 'kéo sang hai bên', 'kéo chéo'], goal='chữ cần ghép', left='dải bên trái', top='dải phía trên', first='mảnh thứ nhất', second='mảnh thứ hai',
+        into='đi vào', out='đi ra', turned='xoay 20°', corner=lambda n: f'góc {n[0]}°, hai cánh dài {n[1]} và {n[2]}', threads=['chữ thập dọc theo sợi vải', 'chữ thập xoay 45°'], shirt=['vòng tròn', 'kéo sang hai bên', 'kéo chéo'], goal='chữ cần ghép', left='dải bên trái', top='dải phía trên', first='mảnh thứ nhất', second='mảnh thứ hai',
         titles=['Đĩa tròn có chữ thập xoay 20 độ, và hình elip có hai cánh không vuông góc với nhau',
                 'Vòng tròn với hai chữ thập. Kéo sang hai bên thì thành elip nằm ngang, chữ thập cam vẫn vuông. Kéo chéo thì chữ thập xanh vẫn vuông',
                 'Chữ H trong bảng năm hàng năm cột, bên cạnh là bảng có dải bên trái 11111, dải phía trên 10001 và những hạt đậu ở hai nét đứng',
@@ -22,7 +22,7 @@ TEXT = {
 
 
 def turner(t, num):
-    s, a = Sheet(700, 310), pi / 9
+    s, a = Sheet(700, 346), pi / 9
     arms = ((cos(a), sin(a), ORANGE), (-sin(a), cos(a), BLUE))
     for x, k, f, name in ((130, 76, lambda p: p, t['into']), (490, 19, lambda p: go(SHED, p), t['out'])):
         y = 170
@@ -33,11 +33,14 @@ def turner(t, num):
             s.line(x, y, x - k * p, y + k * q, colour, 1.6, '5 4')
             s.arrow(x, y, x + k * p, y - k * q, colour, 3.5)
     s.arrow(252, 170, 330, 170, INK, 2.5)
+    p, q = (go(SHED, (u, v)) for u, v, _ in arms)
+    s.text(130, 330, t['turned'], size=15)
+    s.text(490, 330, t['corner']([num(round(degrees(acos(dot(p, q) / hypot(*p) / hypot(*q))), 1)), num(round(hypot(*p), 2)), num(round(hypot(*q), 2))]), size=15)
     return s
 
 
 def shirt(t, num):
-    s, r, y = Sheet(700, 270), 62, 160
+    s, r, y = Sheet(700, 306), 62, 160
     a, b = LONG / GLASS, SHORT / GLASS
     mean, half = (a + b) / 2, (a - b) / 2                   # the pull at a slant of 45 degrees has these numbers
     for n, m in enumerate((((1, 0), (0, 1)), ((a, 0), (0, b)), ((mean, half), (half, mean)))):
@@ -51,6 +54,9 @@ def shirt(t, num):
             c, e = ((1, 0), (cos(pi / 4), sin(pi / 4)))[n - 1]
             for sign in (1, -1):
                 s.arrow(x + sign * c * (r * a + 6), y - sign * e * (r * a + 6), x + sign * c * (r * a + 32), y - sign * e * (r * a + 32), GREY, 4)
+    for x, colour, name in ((110, ORANGE, t['threads'][0]), (390, BLUE, t['threads'][1])):
+        s.line(x, 284, x + 34, 284, colour, 4)
+        s.text(x + 44, 289, name, at='start', size=15)
     return s
 
 

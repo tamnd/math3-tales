@@ -2,16 +2,16 @@ Tales.start('cross-turner', (box, lang) => {
   const { el, num, arrow } = Tales, vi = lang === 'vi', T = (e, v) => vi ? v : e, rad = Math.PI / 180;
   // each machine sends (x, y) to (a x + b y, c x + d y)
   const machines = [
-    { m: [3, 0, 4, 5], name: T('Machine 1, with 3 and 0, 4 and 5', 'Cỗ máy 1, có 3 và 0, 4 và 5'), why: T('Both arms now lie on the axes of the ellipse.', 'Lúc này hai cánh nằm đúng trên hai trục của hình elip.') },
-    { m: [1, 1, 0, 1], name: T('Machine 2, with 1 and 1, 0 and 1', 'Cỗ máy 2, có 1 và 1, 0 và 1'), why: T('This machine has another special cross. Each machine has its own.', 'Chữ thập đặc biệt của cỗ máy này nằm chỗ khác. Mỗi cỗ máy có một chữ thập riêng.') },
-    { m: [0, -2, 2, 0], name: T('Machine 3, with 0 and −2, 2 and 0', 'Cỗ máy 3, có 0 và −2, 2 và 0'), why: T('Try another place. Here each place is right. This machine turns and enlarges, its ellipse is a circle, and a circle has no longest direction.', 'Thử xoay sang chỗ khác xem. Chỗ nào cũng vuông cả. Cỗ máy này chỉ xoay và phóng to, elip của nó là hình tròn, mà hình tròn thì không có chiều nào dài nhất.') },
-    { m: [1, 2, 3, 1], name: T('Machine 4, with 1 and 2, 3 and 1', 'Cỗ máy 4, có 1 và 2, 3 và 1'), why: T('This machine has a mirror in it: orange and blue have changed sides. The special cross is there all the same.', 'Trong cỗ máy này có một tấm gương: cam và xanh đổi bên cho nhau. Vậy mà chữ thập đặc biệt vẫn có.') }];
+    { m: [3, 0, 4, 5], name: T('Machine 3 0 / 4 5', 'Máy 3 0 / 4 5'), why: T('Both arms now lie on the axes of the ellipse.', 'Lúc này hai cánh nằm đúng trên hai trục của hình elip.') },
+    { m: [1, 1, 0, 1], name: T('Machine 1 1 / 0 1', 'Máy 1 1 / 0 1'), why: T('This machine has another special cross. Each machine has its own.', 'Chữ thập đặc biệt của cỗ máy này nằm chỗ khác. Mỗi cỗ máy có một chữ thập riêng.') },
+    { m: [0, -2, 2, 0], name: T('Machine 0 −2 / 2 0', 'Máy 0 −2 / 2 0'), why: T('Try another place. Here each place is right. This machine turns and enlarges, its ellipse is a circle, and a circle has no longest direction.', 'Thử xoay sang chỗ khác xem. Chỗ nào cũng vuông cả. Cỗ máy này chỉ xoay và phóng to, elip của nó là hình tròn, mà hình tròn thì không có chiều nào dài nhất.') },
+    { m: [1, 2, 3, 1], name: T('Machine 1 2 / 3 1', 'Máy 1 2 / 3 1'), why: T('This machine has a mirror in it: orange and blue have changed sides. The special cross is there all the same.', 'Trong cỗ máy này có một tấm gương: cam và xanh đổi bên cho nhau. Vậy mà chữ thập đặc biệt vẫn có.') }];
   let g = 0, turn = 0;
   const go = p => { const [a, b, c, d] = machines[g].m; return [a * p[0] + b * p[1], c * p[0] + d * p[1]]; };
   const arms = () => { const t = turn * rad; return [[Math.cos(t), Math.sin(t)], [-Math.sin(t), Math.cos(t)]]; };
   const lengths = () => arms().map(p => Math.hypot(...go(p)));
   const angle = () => { const [u, v] = arms().map(go); return Math.acos((u[0] * v[0] + u[1] * v[1]) / Math.hypot(...u) / Math.hypot(...v)) / rad; };
-  const svg = el('svg', { viewBox: '0 0 440 250', role: 'img', 'aria-label': T('A disc with a cross that can be turned, and the ellipse with the two arms that come out of the machine', 'Cái đĩa có chữ thập xoay được, và hình elip với hai cánh từ cỗ máy đi ra') });
+  const svg = el('svg', { viewBox: '0 0 440 250', role: 'img', 'aria-label': T('A disc with a cross that can be turned, and the ellipse with the two arms that come out of the machine', 'Hình tròn có chữ thập xoay được, và hình elip với hai cánh từ cỗ máy đi ra') });
   const say = el('p', { class: 'say', 'aria-live': 'polite' });
   const slider = el('input', { type: 'range', name: 'turn', min: 0, max: 90, step: 1, value: 0, 'aria-label': T('Turn of the cross in degrees', 'Góc xoay của chữ thập, tính bằng độ'), oninput: () => { turn = +slider.value; draw(); tell(); } });
   function draw() {
@@ -32,7 +32,7 @@ Tales.start('cross-turner', (box, lang) => {
   function test() {
     const a = angle(), off = a - 90, [p, q] = lengths().sort((x, y) => y - x);
     if (Math.abs(off) < 1.5) { say.textContent = T(`Square, as nearly as whole degrees allow. The singular values are about ${num(p, 2)} and ${num(q, 2)}. ${machines[g].why}`, `Vuông rồi, tính đến từng độ một. Hai giá trị kỳ dị vào khoảng ${num(p, 2)} và ${num(q, 2)}. ${machines[g].why}`); return; }
-    say.textContent = off < 0 ? T(`Not yet. ${deg(a)} is too narrow by ${deg(-off)}. Where is it too wide?`, `Chưa. Góc ${deg(a)} còn hẹp mất ${deg(-off)}. Xoay đến đâu thì nó lại rộng quá?`) : T(`Not yet. ${deg(a)} is too wide by ${deg(off)}. Where is it too narrow?`, `Chưa. Góc ${deg(a)} rộng quá ${deg(off)}. Xoay đến đâu thì nó lại hẹp quá?`);
+    say.textContent = off < 0 ? T(`Not yet. ${deg(a)} is too narrow by ${deg(-off)}. Where is it too wide?`, `Chưa. Góc ${deg(a)} còn hẹp mất ${deg(-off)}. Xoay đến đâu thì góc lại rộng quá?`) : T(`Not yet. ${deg(a)} is too wide by ${deg(off)}. Where is it too narrow?`, `Chưa. Góc ${deg(a)} rộng quá ${deg(off)}. Xoay đến đâu thì góc lại hẹp quá?`);
   }
   const move = d => () => { turn = Math.max(0, Math.min(90, turn + d)); slider.value = turn; draw(); tell(); };
   const button = (t, f) => el('button', { type: 'button', onclick: f }, t);
