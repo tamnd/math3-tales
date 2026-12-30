@@ -9,21 +9,21 @@ TEXT = {
     'en': dict(
         box='toolbox', well='well', line='all multiples of u', right='steps to the right', up='steps up', first='one step along u', second='two steps along v',
         same='one of each: u + v', brick='the brick (3, 3)', scale='nothing new, only weight', none='no brick', one='one brick', two='two bricks',
-        spans=['only the point 0', 'a line', 'the plane'], usual='with 1, x, x²', stairs='with 1, 1 + x, 1 + x + x²', sum='sum', curve='the arc', much='how much of each point', start='start', end='end',
+        spans=['only the point 0', 'a line', 'the plane'], usual='with 1, x, x²', stairs='with 1, 1 + x, 1 + x + x²', sum='sum', curve='the arc', much='how much of each point', start='start, t = 0', end='end, t = 1',
         road=[('One brick', 'builds a line'), ('Two bricks', 'can build a plane'), ('In the span?', 'solve a system'),
-              ('In it already', 'adds nothing'), ('The span', 'smallest subspace'), ('Another list', 'the same world')],
+              ('Old place', 'the brick adds nothing'), ('The span', 'smallest subspace'), ('Another list', 'the same world')],
         titles=['A path of one brick (2, 1) and two bricks (1, 2) from the toolbox to the well', 'A leaning grid made of two arrows, with the well at one of its corners',
                 'The arrow (3, 3) goes to the same place as the two old arrows one after the other', 'Three drawings: the point zero, a line, and the whole plane',
                 'Two tables that add coefficients and give 3, minus 2 and 5', 'Six steps from one brick to another list for the same world',
                 'Left: an arc drawn from three points. Right: three curves that say how much each point counts']),
     'vi': dict(
-        box='hòm đồ nghề', well='giếng', line='mọi bội của u', right='số bước sang phải', up='số bước lên trên', first='một bước theo u', second='hai bước theo v',
+        box='hòm đồ nghề', well='giếng', line='mọi bội của u', right='số bước sang phải', up='số bước đi lên', first='một bước theo u', second='hai bước theo v',
         same='mỗi loại một viên: u + v', brick='viên (3; 3)', scale='không có gì mới, chỉ nặng thêm', none='không viên nào', one='một viên', two='hai viên',
-        spans=['chỉ điểm 0', 'một đường thẳng', 'cả mặt phẳng'], usual='với 1, x, x²', stairs='với 1, 1 + x, 1 + x + x²', sum='tổng', curve='đoạn cong', much='mỗi điểm góp bao nhiêu', start='đầu', end='cuối',
+        spans=['chỉ điểm 0', 'một đường thẳng', 'cả mặt phẳng'], usual='với 1, x, x²', stairs='với 1, 1 + x, 1 + x + x²', sum='tổng', curve='đoạn cong', much='mỗi điểm góp bao nhiêu', start='đầu, t = 0', end='cuối, t = 1',
         road=[('Một viên gạch', 'xây một đường thẳng'), ('Hai viên gạch', 'có thể thành mặt phẳng'), ('Có thuộc không?', 'giải một hệ'),
-              ('Đã có sẵn', 'không thêm gì'), ('Không gian sinh bởi', 'không gian con nhỏ nhất'), ('Bộ gạch khác', 'vẫn thế giới ấy')],
+              ('Chỗ cũ', 'viên gạch ấy thừa'), ('Không gian sinh', 'không gian con nhỏ nhất'), ('Bộ gạch khác', 'vẫn thế giới ấy')],
         titles=['Lối đi gồm một viên (2; 1) và hai viên (1; 2) từ hòm đồ nghề đến giếng', 'Tấm lưới nghiêng làm từ hai mũi tên, giếng nằm ở một mắt lưới',
-                'Mũi tên (3; 3) đi đến cùng một chỗ với hai mũi tên cũ nối nhau', 'Ba hình vẽ: điểm không, một đường thẳng, và cả mặt phẳng',
+                'Mũi tên (3; 3) đi đến cùng một chỗ với hai mũi tên cũ nối nhau', 'Ba hình vẽ: điểm 0, một đường thẳng, và cả mặt phẳng',
                 'Hai bảng cộng các hệ số và cùng ra 3, trừ 2 và 5', 'Sáu bước từ một viên gạch đến một bộ gạch khác của cùng thế giới',
                 'Bên trái: đoạn cong vẽ từ ba điểm. Bên phải: ba đường cong cho biết mỗi điểm góp bao nhiêu']),
 }
@@ -51,7 +51,7 @@ def path(t, num):
     x, y = p(*WELL)
     s.ring(x, y, 11, colour=INK, width=3, dash='')
     s.text(x + 20, y - 4, f"{t['well']} {pair(num, WELL)}", at='start', bold=True)
-    s.text(p(.9, 0)[0], p(0, .75)[1], f'u = {pair(num, U)}', size=15, bold=True)
+    s.text(p(.72, 0)[0], p(0, .95)[1], f'u = {pair(num, U)}', size=15, bold=True)
     s.text(p(2.42, 0)[0], p(0, 2.2)[1], f'v = {pair(num, V)}', at='end', size=15, bold=True)
     s.text(p(3.72, 0)[0], p(0, 3.95)[1], 'v', at='start', size=15, bold=True)
     s.rect(x0 := p(0, 0)[0] - 16, p(0, 0)[1] - 9, 32, 18, '#b58b5a', INK, 1.5, 3)
@@ -72,13 +72,18 @@ def grid(t, num):
         s.line(*at(k, -9), *at(k, 9), '#f0c79c' if k else ORANGE, 1.5)
         s.line(*at(-9, k), *at(9, k), '#b5cde8' if k else BLUE, 1.5)
     s.add('</g>')
+    s.arrow(x0 - 60, y0, 672, y0, GREY, 1.5, head=8)
+    s.arrow(x0, y0 + 60, x0, 14, GREY, 1.5, head=8)
+    for k in range(1, 6):
+        s.text(x0 + u * k, y0 + 20, k, size=14)
+        s.text(x0 - 8, y0 - u * k + 5, k, at='end', size=14)
     s.arrow(x0, y0, *at(1, 0), BLUE, 5, head=16)
     s.arrow(*at(1, 0), *at(1, 1), ORANGE, 5, head=16)
     s.arrow(*at(1, 1), *at(1, 2), ORANGE, 5, head=16)
     s.dot(x0, y0, INK, 7)
     s.text(x0 - 12, y0 + 24, pair(num, (0, 0)), at='end', size=15, bold=True)
     s.ring(*at(1, 2), 11, colour=INK, width=3, dash='')
-    for x, y, words, bold in ((at(1, 2)[0] + 18, at(1, 2)[1] - 6, f"{t['well']} {pair(num, WELL)}", True), (at(1, 0)[0] - 8, at(1, 0)[1] + 46, t['first'], False),
+    for x, y, words, bold in ((at(1, 2)[0] + 18, at(1, 2)[1] - 6, f"{t['well']} {pair(num, WELL)}", True), (at(1, 0)[0] - 8, at(1, 0)[1] + 94, t['first'], False),
                               (at(1, 1)[0] + 16, at(1, 1)[1] + 6, t['second'], False)):
         s.rect(x - 4, y - 16, 8.6 * len(words) + 8, 22, '#ffffff', opacity=.92)
         s.text(x, y, words, at='start', size=16, bold=bold)

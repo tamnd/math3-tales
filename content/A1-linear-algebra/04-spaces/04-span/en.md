@@ -15,13 +15,15 @@ But the well is at the place $(4,5)$, and it is not on this line, where the firs
 
 $$1\cdot(2,1)+2\cdot(1,2)=(4,5)$$
 
-Such a sum, some number times the one plus some number times the other, is called a **linear combination** of the two. It uses the two things that one can do in a world, and it uses nothing else. All the linear combinations of $\mathbf u$ and $\mathbf v$ together are called their **span**.
+Such a sum, some number times the one plus some number times the other, is called a **linear combination** of the two. It uses only the two things that one can do in a world, adding and multiplying by a number. All the linear combinations of $\mathbf u$ and $\mathbf v$ together are called their **span**.
 
 ![Figure 1. The first brick alone builds a line. With the second brick William gets to the well.](figs/01-en.svg)
 
-How big is the span of these two? One could try numbers all morning, but it is better to ask for any place $(x,y)$ at once. We want $a$ and $b$ with $a(2,1)+b(1,2)=(x,y)$, and this is a system of two equations, $2a+b=x$ and $a+2b=y$. Twice the first equation minus the second gives $3a=2x-y$, and twice the second minus the first gives $3b=2y-x$. So each place can be reached, with
+How big is the span of these two? One could try numbers all morning, but it is better to ask for any place $(x,y)$ at once. We want $a$ and $b$ with $a(2,1)+b(1,2)=(x,y)$, and this is a system of two equations, $2a+b=x$ and $a+2b=y$. As in the chapter on systems, we take equations from each other until one unknown is left. Twice the first is $4a+2b=2x$, and minus the second it gives $3a=2x-y$. In the same way twice the second minus the first gives $3b=2y-x$. So the only candidates are
 
 $$a=\frac{2x-y}{3},\qquad b=\frac{2y-x}{3}.$$
+
+We put them back. Three times $2a+b$ is $2(2x-y)+(2y-x)=3x$, and three times $a+2b$ is $(2x-y)+2(2y-x)=3y$. Both equations hold, so each place can be reached.
 
 | Place | How many $(2,1)$ | How many $(1,2)$ |
 |---|---:|---:|
@@ -31,7 +33,7 @@ $$a=\frac{2x-y}{3},\qquad b=\frac{2y-x}{3}.$$
 | $(1,0)$ | $\tfrac23$ | $-\tfrac13$ |
 | the toolbox $(0,0)$ | $0$ | $0$ |
 
-The span is the whole meadow, as far as it goes and further. Whether something is in a span is always such a question. It is a system of equations, and one looks if it has a solution.
+The span is the whole meadow, as far as it goes and further. To find out if a vector is in a span, one always writes down such a system and looks if it has a solution.
 
 ![Figure 2. The two bricks lay a leaning grid over the plane. In it, the well stands one step along the first brick and two along the second.](figs/02-en.svg)
 
@@ -61,7 +63,7 @@ A brick that lies in the span of the others can be taken out of each path. Where
 |
 | "They go," said William, "just as far
 |     As mine already do.
-| They're handsome, and they weigh a ton,
+| They're handsome bricks, and red and smart,
 |     And not one step is new."
 :::
 
@@ -69,11 +71,11 @@ One must be fair to $(3,3)$. Had it come first, with $(1,2)$ behind it, then $(2
 
 ## Who must be let in
 
-Now the question of the door can be answered for any number of guests. Let some vectors $\mathbf v_1,\dots,\mathbf v_k$ come into a subspace. Their multiples must come in, by the third gate, and the sums of these multiples by the second. That is the span. Must anybody else come? No, for the span passes the three gates by itself. Zero of each brick is the zero. Two paths added give a path, since $a\mathbf v_1$ and $a'\mathbf v_1$ make $(a+a')\mathbf v_1$, and so on for each brick. And a path that is stretched is a path. So the span is the smallest subspace that has the guests in it. Each other subspace with these guests has the whole span in it.
+Now the question of the door can be answered for any number of guests. Let some vectors $\mathbf v_1,\dots,\mathbf v_k$ come into a subspace. Their multiples must come in, by the third gate, and the sums of these multiples by the second. That is the span. Must anybody else come? No, for the span passes the three gates by itself. Take none of each brick, and you have the zero. Two paths added give a path, since $a\mathbf v_1$ and $a'\mathbf v_1$ make $(a+a')\mathbf v_1$, and so on for each brick. And a path that is stretched is a path. So the span is the smallest subspace that has the guests in it. Each other subspace with these guests has the whole span in it.
 
 ![Figure 4. No brick, one brick, two bricks. The span grows only when a brick points out of the old span.](figs/04-en.svg)
 
-What about an empty cart? William had thought about this on many mornings. The smallest subspace is the king from page forty, so the span of no bricks at all is $\{\mathbf 0\}$. You are at least where your toolbox is.
+What about an empty cart? William had thought about this on many mornings. The smallest subspace is the king from page forty, so the span of no bricks at all is $\{\mathbf 0\}$.
 
 ::: {.verse}
 **The Empty Cart**
@@ -95,9 +97,9 @@ Vectors need not be arrows, and bricks need not be either. The world $\mathcal P
 
 $$3-2x+5x^2=5\,(1+x+x^2)-7\,(1+x)+5\cdot1$$
 
-![Figure 5. The same polynomial from two sets of bricks. In each row the coefficients of 1, x and x² are added.](figs/05-en.svg)
+![Figure 5. The same polynomial from two sets of bricks. In each column the coefficients of 1, x and x² are added.](figs/05-en.svg)
 
-The same way works for each polynomial of degree at most $2$. One world can come from different lists, and one chooses the list that is handy. Two bricks such as $1+x$ and $x+x^2$ are not enough. If $1+x^2$ were $a(1+x)+b(x+x^2)$, then $a=1$ because of the plain number and $b=1$ because of the $x^2$, but then there would be $2x$ in the middle, and nobody ordered that.
+This works for each polynomial of degree at most $2$. Its $x^2$ tells how many of the third brick are needed, then what is missing at $x$ tells how many of the second, and what is missing at the plain number tells how many of the first. No later brick spoils what is done already, because it has no higher power in it. One world can come from different lists, and one chooses the list that is handy. Two bricks such as $1+x$ and $x+x^2$ are not enough. If $1+x^2$ were $a(1+x)+b(x+x^2)$, then $a=1$ because of the plain number and $b=1$ because of the $x^2$, but then there would be $2x$ in the middle, and nobody ordered that.
 
 | World | Bricks that build it |
 |---|---|
@@ -107,15 +109,15 @@ The same way works for each polynomial of degree at most $2$. One world can come
 | $\{\mathbf 0\}$ | none |
 | all polynomials | no finite list is enough |
 
-The last line cost Oliver an afternoon. He wanted to build *all* polynomials, and he wrote down longer and longer lists. But each list has a highest degree in it, say $8$. Adding and stretching never makes a power that was not there, so $x^9$ is still outside. The tower is always one storey too low.
+The last line cost Oliver an afternoon. He wanted to build *all* polynomials, and he wrote down longer and longer lists. But each list has a highest degree in it, say $8$. Adding and stretching never makes a power that was not there, so $x^9$ is still outside.
 
 ## The road so far
 
 ![Figure 6. From one brick to the span of a list.](figs/06-en.svg)
 
-This is what bricks are good for. A world has infinitely many members, and nobody can write them down. But if it is the span of three vectors, then the three vectors are all that has to be written down, and each member is three numbers. The letters on many screens are kept like this. A piece of a curve in a letter is built from three points with the three bricks $(1-t)^2$, $2t(1-t)$ and $t^2$, which are one more list for the polynomials of degree at most $2$. The computer keeps the points and builds the curve again each time.
+This is what bricks are good for. A world with more in it than its zero has infinitely many members, and nobody can write them all down. But if it is the span of three vectors, then the three vectors are all that has to be written down, and each member is three numbers. The letters on many screens are kept like this. Think of a pen that draws one curved piece of a letter, and let $t$ be the time, from $0$ at the start to $1$ at the end. The height of the pen is then a combination of three polynomials in $t$. These are the bricks $(1-t)^2$, $2t(1-t)$ and $t^2$, one more list for the polynomials of degree at most $2$. How many of each brick are used is told by the heights of three points, and how far the pen is to the right is built in the same way. So the computer keeps only three points and draws the curve again each time.
 
-![Figure 7. Three points are enough for a curved piece of a letter. The heights on the right say how much of each point is used on the way.](figs/07-en.svg)
+![Figure 7. Three points are enough for a curved piece of a letter. On the right, each curve is one brick, and its height says how much its point counts at the time t. Point 2 never counts for more than one half, so the arc only bends towards it.](figs/07-en.svg)
 
 At the end of the day William had two bricks in his hands and wrote them down as the columns of a small table. It had looked like a table for his invoice. But Alice had seen such tables before. It was a matrix, and a matrix is a machine: lists of numbers go in, and other lists come out. If its columns are bricks, what can the machine build? And is there anything that it loses on the way?
 
@@ -138,7 +140,7 @@ How to read the signs: the letter $k$ is the number of bricks, and the small num
 | Is it in the span? | The well and two equations | Decide it by solving a system |
 | A superfluous brick | $(3,3)$ lies along the way $\mathbf u+\mathbf v$ | Make a list shorter without losing a place |
 | Smallest subspace | One guest at the door, and all who must come with him | Know that the span is what the guests need, and no more |
-| No finite list | The tower that is one storey too low | See that some worlds are bigger than any cart |
+| No finite list | $x^9$ outside a list that ends at $x^8$ | See that some worlds are bigger than any cart |
 
 ## Think about it
 
