@@ -39,13 +39,13 @@ if __name__ == '__main__':
     assert walk(P, CLOCK, 2) == [[1, 0, 0], [HALF, HALF, 0], [F(1, 4), HALF, F(1, 4)]]
     assert SUGAR == [[32, 0, 0], [16, 16, 0], [8, 16, 8], [8, 12, 12], [10, 10, 12], [11, 10, 11]]
     assert all((32 * v).denominator == 1 for x in walk(P, CLOCK, 5) for v in x) and any((32 * v).denominator > 1 for v in walk(P, CLOCK, 6)[-1])
-    assert [round(float(100 * v), 1) for v in walk(P, CLOCK, 5)[-1]] == [34.4, 31.2, 34.4]
     # each column adds to 1, in each of the four machines, and also after many steps
     for m in (P, HEADS, TAILS, SUNDAY, power(P, 7)):
         assert all(sum(row[j] for row in m) == 1 for j in range(3))
     # the steady state, and the streams between the squares
     assert step(P, THIRD) == THIRD and HALF * F(1, 3) == F(1, 6)
     sun = [F(1, 4), F(1, 4), HALF]
+    assert all(v > 0 for row in power(SUNDAY, 2) for v in row) and .47 < walk(SUNDAY, CLOCK, 6)[-1][2] < .53
     assert step(SUNDAY, sun) == sun and sun[0] / 2 == sun[1] / 2 == sun[2] / 4 == F(1, 8)
     # after two hours three quarters of the chance is the same for each start; the other quarter stays in one lump
     two = power(P, 2)

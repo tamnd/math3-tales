@@ -9,7 +9,7 @@ SQUARES = [BLUE, ORANGE, GREEN]
 TEXT = {
     'en': dict(
         names=['Clock Square', 'Fountain Square', 'Book Square'], short=['Clock', 'Fountain', 'Book'], stay='stays', on='goes on',
-        hour='hour {}', ends='The road ends in', door='the door', from_='from', to='to', sum='sum', y='chance of Clock Square', x='hours',
+        hour='hour {}', first='hour 0', ends='The road ends in', door='the door', from_='from', to='to', sum='sum', y='chance of Clock Square', x='hours',
         coins=['True coin', 'Two tails', 'Two heads'], start='start in',
         road=[('The coin', 'the rule of one hour'), ('Matrix P', 'columns add to 1'), ('Powers of P', 'k hours ahead'),
               ('A power without 0?', 'then the start is forgotten'), ('Steady state', 'out = in'), ('Where to wait', 'at the largest heap')],
@@ -24,10 +24,10 @@ TEXT = {
                 'Six steps: coin, matrix, powers, a power without zeros, steady state, the place to wait']),
     'vi': dict(
         names=['Đồng Hồ', 'Đài Phun Nước', 'Sách'], short=['Đồng Hồ', 'Đài Phun Nước', 'Sách'], stay='ở lại', on='đi tiếp',
-        hour='sau {} giờ', ends='Nhánh kết thúc ở', door='cửa quán', from_='từ', to='đến', sum='tổng', y='khả năng ở Đồng Hồ', x='số giờ',
+        hour='sau {} giờ', first='lúc đầu', ends='Nhánh kết thúc ở', door='cửa quán', from_='từ', to='đến', sum='tổng', y='khả năng ở Đồng Hồ', x='số giờ',
         coins=['Đồng xu thật', 'Hai mặt sấp', 'Hai mặt ngửa'], start='bắt đầu ở',
         road=[('Đồng xu', 'quy tắc của một giờ'), ('Ma trận P', 'mỗi cột có tổng 1'), ('Lũy thừa của P', 'nhìn trước k giờ'),
-              ('Lũy thừa hết số 0?', 'nơi xuất phát bị quên'), ('Trạng thái dừng', 'ra = vào'), ('Chỗ đợi', 'nơi có đống to nhất')],
+              ('Còn số 0 không?', 'hết thì quên nơi xuất phát'), ('Trạng thái dừng', 'ra = vào'), ('Chỗ đợi', 'nơi có đống to nhất')],
         titles=['Ba quảng trường nối thành vòng. Từ mỗi nơi, một nửa khả năng ở lại và một nửa sang nơi kế tiếp',
                 'Một cái cây cứ mỗi đầu nhánh lại mọc hai nhánh, từ một chấm đến 32 đầu nhánh sau năm giờ, rồi chui qua cửa',
                 'Ba đống đường sau 0, 1, 2 và 5 giờ: 32, 0, 0; rồi 16, 16, 0; rồi 8, 16, 8; rồi 11, 10, 11',
@@ -112,7 +112,7 @@ def tree(t, num):
         s.dot(*at(level, i), SQUARES[k], (8, 7, 6, 5.5, 5, 4)[level])
     for level in range(6):
         s.text(40 + level * 98, 366, 2 ** level, bold=True)
-        s.text(40 + level * 98, 386, t['hour'].format(level), size=14)
+        s.text(40 + level * 98, 386, t['hour'].format(level) if level else t['first'], size=14)
     s.rect(572, 34, 24, 312, '#c9a878', INK, 1.5)
     s.text(606, 196, t['door'], at='start', size=14)
     s.text(606, 366, '1024', at='start', bold=True)
@@ -128,7 +128,7 @@ def sugar(t, num):
     s = Sheet(700, 250)
     for panel, hour in enumerate((0, 1, 2, 5)):
         x0 = 20 + panel * 172
-        s.text(x0 + 72, 24, t['hour'].format(hour), bold=True)
+        s.text(x0 + 72, 24, t['hour'].format(hour) if hour else t['first'], bold=True)
         for k in range(3):
             x = x0 + k * 50
             s.ring(x + 21, 190, 24, 9, SQUARES[k], 2, '')
@@ -144,22 +144,22 @@ def sugar(t, num):
 
 
 def matrix(t, num):
-    s, x0, y0, w, h = Sheet(700, 310), 270, 82, 92, 46
-    s.text(x0 + 1.5 * w + 20, y0 - 46, t['from_'], '#555', size=15, italic=True)
+    s, x0, y0, w, h, g = Sheet(700, 310), 240, 82, 92, 46, 40
+    s.text(x0 + 1.5 * w + g, y0 - 46, t['from_'], '#555', size=15, italic=True)
     s.text(x0 - 26, y0 - 18, t['to'], '#555', at='end', size=15, italic=True)
     for k in range(3):
         words = t['short'][k]
-        s.text(x0 + k * (w + 20) + w / 2, y0 - 18, words, bold=True, size=15)
+        s.text(x0 + k * (w + g) + w / 2, y0 - 18, words, bold=True, size=15)
         s.text(x0 - 26, y0 + k * (h + 8) + 29, words, at='end', bold=True, size=15)
         for i in range(3):
             v = P[i][k]
-            s.cell(x0 + k * (w + 20), y0 + i * (h + 8), w, h, '1/2' if v else '0', SQUARES[k] if v else SAND, .28 if v else 1)
-        s.text(x0 + k * (w + 20) + w / 2, y0 + 3 * (h + 8) + 28, f"{t['sum']} 1", size=15)
+            s.cell(x0 + k * (w + g), y0 + i * (h + 8), w, h, '1/2' if v else '0', SQUARES[k] if v else SAND, .28 if v else 1)
+        s.text(x0 + k * (w + g) + w / 2, y0 + 3 * (h + 8) + 28, f"{t['sum']} 1", size=15)
     high = 3 * (h + 8) - 8
-    for side, turn in ((x0 - 14, 8), (x0 + 2 * (w + 20) + w + 14, -8)):
+    for side, turn in ((x0 - 14, 8), (x0 + 2 * (w + g) + w + 14, -8)):
         s.path(f'M{side + turn} {y0 - 6}H{side}V{y0 + high + 6}H{side + turn}', stroke=INK, width=2)
     s.rect(x0 - 5, y0 - 5, w + 10, high + 10, stroke=INK, width=2.5, r=7)
-    s.text(x0 + 3 * (w + 20) + 14, y0 + high / 2 + 6, 'P', size=20, bold=True, italic=True)
+    s.text(x0 + 3 * (w + g) + 14, y0 + high / 2 + 6, 'P', size=20, bold=True, italic=True)
     return s
 
 
