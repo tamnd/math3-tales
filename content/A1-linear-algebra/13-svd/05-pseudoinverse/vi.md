@@ -52,7 +52,7 @@ Chữ "giả" ở đây không có nghĩa là lừa dối. Chữ ấy nhắc r�
 
 ![Hình 2. Một máy giữa nhận ba số, trả hai số, và máy làm đường quay về thật thà.](figs/02-vi.svg)
 
-Bây giờ Oliver trả được món nợ ở hội chợ. Cỗ máy có tấm biển 3 0 / 4 0 đã cho ra $(3;4)$. Dọc theo cánh đi ra, mũi tên ấy dài $5$, chia cho $5$ còn $1$, đặt dọc theo cánh đi vào thì được $(1;0)$. Người khách sau rèm đã cho vào $(1;3)$. Vậy câu trả lời không phải mũi tên của khách. Nhưng đó là phần đã đi lọt qua máy, còn hơn nữa thì không ai biết được. Oliver đền nửa chiếc bánh gừng.
+Bây giờ Oliver trả được món nợ ở hội chợ. Cỗ máy có tấm biển $\begin{pmatrix}3&0\\4&0\end{pmatrix}$ đã cho ra $(3;4)$. Dọc theo cánh đi ra, mũi tên ấy dài $5$, chia cho $5$ còn $1$, đặt dọc theo cánh đi vào thì được $(1;0)$. Người khách sau rèm đã cho vào $(1;3)$. Vậy câu trả lời không phải mũi tên của khách. Nhưng đó là phần đã đi lọt qua máy, còn hơn nữa thì không ai biết được. Oliver đền nửa chiếc bánh gừng.
 
 ![Hình 3. Mọi mũi tên có đầu nằm trên đường nét đứt đều cho ra (3; 4). Câu trả lời thật thà là mũi tên ngắn nhất.](figs/03-vi.svg)
 
@@ -79,7 +79,7 @@ Như thế không có nghĩa là mỗi giỏ đúng ba quả. Có khi cả sáu 
 
 Cũng có khi ngược lại, chẳng có nghiệm nào. Bác bán rau cân một quả lê nhỏ với hai quả lê to, kim cân dừng ở $3$ kilôgam. Rồi bác lấy đúng gấp đôi, hai quả nhỏ với bốn quả to, đặt lên một cái cân khác, thì kim dừng ở $1$. Gọi $x$ là cân nặng của quả nhỏ, $y$ là cân nặng của quả to, tính bằng kilôgam, thì $x+2y=3$ và $2x+4y=1$. Trên đời không có quả lê nào như vậy.
 
-Tấm biển là 1 2 / 2 4, và những gì có thể đi ra từ đó đều nằm trên đường thẳng qua $(1;2)$. Hai cái cân lại nói $(3;1)$, một điểm nằm ngoài đường thẳng. Vậy ta đi đến điểm gần nhất trên đường thẳng, như ở chương 10, và đó là $(1;2)$.
+Tấm biển là $\begin{pmatrix}1&2\\2&4\end{pmatrix}$, và những gì có thể đi ra từ đó đều nằm trên đường thẳng qua $(1;2)$. Hai cái cân lại nói $(3;1)$, một điểm nằm ngoài đường thẳng. Vậy ta đi đến điểm gần nhất trên đường thẳng, như ở chương 10, và đó là $(1;2)$.
 
 | Tin vào | Số chỉ đáng lẽ phải có | Số chỉ của hai cân | Độ lệch |
 |---|---|---|---|
@@ -91,7 +91,7 @@ Tấm biển là 1 2 / 2 4, và những gì có thể đi ra từ đó đều n�
 
 Điểm $(1;2)$ cho $x+2y=1$ và $2x+4y=2$. Hai phương trình này nói cùng một điều, nên lại có cả một đường thẳng nghiệm, và trong số đó giả nghịch đảo lấy nghiệm ngắn nhất, $x=0{,}2$ và $y=0{,}4$. Hai việc này, giả nghịch đảo làm luôn một lượt. Phép xoay $U^{\mathsf T}$ tách số chỉ thành hai phần, một phần dọc theo $(1;2)$ và một phần vuông góc với hướng ấy. Phần vuông góc gặp số $0$ rồi biến mất, và đó chính là bước đi đến điểm gần nhất.
 
-Có thể tính tay để thử lại. Bảng 1 2 / 2 4 là cột $(1;2)$ nhân với hàng $(1;2)$, nên chỉ có một nhạc công. Cánh đi vào và cánh đi ra đều theo hướng $(1;2)$, mà $(1;2)$ dài $\sqrt5$, nên $\sigma=\sqrt5\cdot\sqrt5=5$ và $A=5\,\mathbf u\mathbf u^{\mathsf T}$. Trên đường về, số $5$ thành $1/5$, và $A^+=\frac15\,\mathbf u\mathbf u^{\mathsf T}$, tức là $A$ chia cho $25$. Tính ra $(1\cdot3+2\cdot1)/25=0{,}2$ và $(2\cdot3+4\cdot1)/25=0{,}4$. Có đường tắt này chỉ vì máy có một nhạc công, và cánh đi vào cũng là cánh đi ra. Với các bảng số khác thì phải dùng $V\Sigma^+U^{\mathsf T}$.
+Có thể tính tay để thử lại. Bảng $\begin{pmatrix}1&2\\2&4\end{pmatrix}$ là cột $(1;2)$ nhân với hàng $(1;2)$, nên chỉ có một nhạc công. Cánh đi vào và cánh đi ra đều theo hướng $(1;2)$, mà $(1;2)$ dài $\sqrt5$, nên $\sigma=\sqrt5\cdot\sqrt5=5$ và $A=5\,\mathbf u\mathbf u^{\mathsf T}$. Trên đường về, số $5$ thành $1/5$, và $A^+=\frac15\,\mathbf u\mathbf u^{\mathsf T}$, tức là $A$ chia cho $25$. Tính ra $(1\cdot3+2\cdot1)/25=0{,}2$ và $(2\cdot3+4\cdot1)/25=0{,}4$. Có đường tắt này chỉ vì máy có một nhạc công, và cánh đi vào cũng là cánh đi ra. Với các bảng số khác thì phải dùng $V\Sigma^+U^{\mathsf T}$.
 
 ![Hình 6. Phía những quả lê có cả một đường thẳng các cặp cân nặng cùng cho (1; 2). Điểm gần gốc tọa độ nhất là (0,2; 0,4).](figs/06-vi.svg)
 
@@ -166,7 +166,7 @@ Vì sao chỉ có một ma trận như thế? Cứ thử với hai cái cân. S�
 
 ## Thử nghĩ xem
 
-1. Một cỗ máy có tấm biển 2 0 / 0 0. Có người đưa bạn $(6;4)$ và bảo mũi tên này từ máy ấy đi ra. Giả nghịch đảo trả lời thế nào, và phần nào của $(6;4)$ không thể do máy làm ra?
+1. Một cỗ máy có tấm biển $\begin{pmatrix}2&0\\0&0\end{pmatrix}$. Có người đưa bạn $(6;4)$ và bảo mũi tên này từ máy ấy đi ra. Giả nghịch đảo trả lời thế nào, và phần nào của $(6;4)$ không thể do máy làm ra?
 2. Một quả lê nhỏ và hai quả lê to nặng tất cả là $10$. Tấm biển là 1 2, giả nghịch đảo là một cột gồm $1/5$ và $2/5$. Tính ra được cân nặng nào? Hãy tìm một cặp khác cũng đúng rồi so độ dài.
 3. Một máy giữa có ba lực kéo $8$, $2$ và $0{,}0005$. Thước của bạn chỉ đúng đến một phần nghìn. Trên đường về phải nhân với những số nào?
 

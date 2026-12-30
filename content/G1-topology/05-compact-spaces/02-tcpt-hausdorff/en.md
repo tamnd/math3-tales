@@ -1,272 +1,171 @@
 ---
-title: Two People Cannot Be in the Same Place
+title: Two Readers on One Chair
+form: 2
 ---
 
-::: sofar
-**The story so far.** Oliver and Alice are in the royal library of Topolia, where nobody measures anything. The palace in the north wants one packed suitcase by Thursday evening. A world may go into it only if, out of *any* rugs that cover it, a few are always enough. On the top shelf there is another suitcase, and it keeps opening by itself. Oliver has just asked if two suitcases can be put together into one.
+The whispering was about lamps. In the reading room of Topolia anybody may ask for a lamp of his own, and the light of such a lamp is an **open set**: whoever sits in it has a little light on all sides, and the edge itself is dark already. The gentleman on chair 2 was reading a ghost story and liked it gloomy. The lady on chair 5 was reading a cookery book and liked to see the pudding. Neither wanted to be disturbed by the other's light.
+
+Alice held the end of Oliver's ruler. From chair 2 to chair 5 it was three metres, so each lamp was allowed to reach half of that, one metre and a half. The first lights the places from $0.5$ to $3.5$, the second the places from $3.5$ to $6.5$. The place $3.5$ lies on both edges, and so it lies in neither light. The two lights do not meet at all.
+
+![Figure 1. Two readers, two lamps. Each lamp reaches half of the distance. A dashed edge does not belong to the light.](figs/01-en.svg)
+
+Half of the distance always works. If two readers sat only one millimetre apart, each would get a lamp of half a millimetre. So on a line, in a plane or in a room any two different people can be left in peace by each other. A world in which this is possible for **any two different residents** is called a **Hausdorff** world: there is a lamp for the one and a lamp for the other, and the two lights have no point in common.
+
+It sounds like good manners rather than mathematics. Surely two people who are different can be kept apart?
+
+## What is in the cupboard
+
+Hardly anybody in Topolia has a ruler. A world there comes with a list of open sets, and these are the only lamps in the cupboard. In a room with two chairs, $a$ and $b$, one can read the whole list.
+
+| The room | The lamps in the cupboard | Can $a$ and $b$ be kept apart? |
+|---|---|---|
+| First | nothing, $\{a\}$, $\{b\}$, $\{a,b\}$ | yes: $\{a\}$ and $\{b\}$ do not meet |
+| Second | nothing, $\{a\}$, $\{a,b\}$ | no: each lamp for $b$ also lights $a$ |
+| Third | nothing, $\{a,b\}$ | no: there is one lamp, and it lights everybody |
+
+The chairs are the same in all three rooms, and in the second and the third there is no peace. The two readers there are different people. But the cupboard does not hold enough lamps to give each of them a light that leaves the other in the dark.
+
+![Figure 2. Three rooms with the same two chairs and different lamps. Only in the first can the readers be kept apart.](figs/02-en.svg)
+
+## The brothers Nought
+
+One may think that this is a disease of small rooms. But the long bench of the reading room runs through the hall like an endless line. At the place $0$ it has one single chair, and on this chair sat the brothers Nought. Nought is another word for zero, so the name was their address as well. They were twins. They did not sit side by side. Each of them sat at the place $0$.
+
+You can build this bench yourself. Take a line, lift out the point $0$, and put two points in the empty place, one brother and the other. A lamp for the first brother lights him and a small piece of the bench on both sides of him, but not his twin. A lamp for the second does the same for the second. So each brother has a light of his own in which the other does not sit, and Bernard thought that the matter was settled.
+
+It was not. Give one brother a lamp that reaches $\frac1{10}$ to each side and the other a lamp that reaches $\frac1{100}$. The place $\frac1{200}$ lies in both lights. Take shorter lamps, and a place still nearer lies in both. Whatever two lamps you choose, the shorter one lights a piece of the bench on both sides of $0$, and the longer one lights the same piece too. The brothers found this rather cosy.
+
+![Figure 3. The twins at the place 0. Each lamp lights one twin only, and yet any two of the lights share the bench on both sides.](figs/03-en.svg)
+
+Then there was the bookworm. It ate its way along the bench, was at the place $1$, then at $\frac12$, at $\frac13$, at $\frac14$ and so on. In a world without a ruler, to **arrive** at a point means this: whatever lamp you put over the point, from some step on the worm stays in its light. Such a light is also called a **neighbourhood** of the point. The first brother said that the worm had arrived at him. The second said the same. Both were right, and Bernard had to pay the damage twice.
+
+In a Hausdorff world he would have paid once. There one gives the two brothers lamps whose lights do not meet. If the worm arrived at both, it would have to sit in both lights at the same time in the end, and there is no such place. So **in a Hausdorff world a sequence arrives at one point at most.**
+
+::: {.verse}
+**The Brothers Nought**
+
+| "My place is nought," said brother one.
+|     "And mine is nought," said he.
+| "So if you come to visit him,
+|     You must have come to me."
+|
+| The worm came by a half, a third,
+|     A quarter, then a crumb.
+| "It comes to me!" each brother heard
+|     The other brother hum.
 :::
 
-"Sit down," Bernard had said, so they sat. Bernard himself fetched the ladder.
+## A rug that Bernard brings himself
 
-"You want to know what happens if somebody puts two worlds into one," he said from the top rung. "Somebody did. It has been opening ever since."
+What has all this to do with the suitcase? A world goes into it, as we know, if from each open cover a few rugs are already enough. Such a world is compact. Now cut a part out of a world that is packed. Does the part go in as well?
 
-He came down with the suitcase from the top shelf, put it on the floor and shut it. The locks went *click*, *click*. Oliver counted under his breath. At seven the suitcase went *click* again, and the lid stood open by a hand's breadth.
+Not every part does. The string with both ends is packed, and if you take away the ends, what is left stays out. But a **closed** part always goes in, that is, a part $C$ whose outside is open. The outside is then a rug itself, and this is the whole trick. A customer brings rugs that cover $C$. Bernard, who never brings a rug, brings one today, and it covers everything outside $C$. Now the whole world lies under rugs. The world is compact, so a few of them are enough. Then Bernard takes his own rug back. It never covered a point of $C$, so nobody in $C$ misses it, and the few other rugs cover $C$.
 
-"Badly packed," said Oliver.
+![Figure 4. The closed part C of the string is orange. Bernard's own rug covers what lies outside. When it goes, C is still covered.](figs/04-en.svg)
 
-"I packed it," said Bernard.
+So **a closed part of a compact world is compact.** The large world has to be compact. The endless line is a closed part of itself, since nothing is outside it, and it is not compact at all.
 
-Oliver went red, and because he did not know what to say, he shut the lid and stood on it. This time he got to eleven. Then he rose, slowly and without any effort, like a boy in a lift. Alice climbed up beside him, and together they got to fourteen.
+## The smallest of a few lamps
 
-![Figure 1. Fourteen. The suitcase does not care who stands on it.](figs/1-lid.svg)
+Is it also true the other way round? If a part $K$ goes into the suitcase, is it closed? In a Hausdorff world, yes, and here the lamps come back.
 
-There was a label on the handle, in small stitches. *The road through the two Noughts. Glued by Möbius, tailor.*
+Take the string $K=[0,1]$ and a reader $x$ who sits outside, at the place $1.2$. We have to find some room round $x$ that does not touch $K$. Let $x$ quarrel with each point $y$ of the string separately. For each quarrel there is a pair of lamps whose lights do not meet, and we take half of the distance again.
 
-## The two Noughts
+| The point $y$ of the string | Half of the distance to $1.2$ | The lamp for $y$ lights | The lamp for $x$ lights |
+|---|---|---|---|
+| $0$ | $0.6$ | from $-0.6$ to $0.6$ | from $0.6$ to $1.8$ |
+| $0.75$ | $0.225$ | from $0.525$ to $0.975$ | from $0.975$ to $1.425$ |
+| $1$ | $0.1$ | from $0.9$ to $1.1$ | from $1.1$ to $1.3$ |
 
-The map of that road hung in the map room. It was as long as the wall and no higher than a hand, and to find its place in the catalogue Bernard had marked the page with the letter from the palace. The road ran from left to right, past milestone after milestone. At each milestone there was one village, as it should be. (The milestones of Topolia are in the right order. Nobody has ever promised that they are equally far apart.) Only at milestone 0 there were two.
+There are infinitely many points $y$, so there are infinitely many quarrels. But the lamps for the points $y$ are open sets that cover the string, and the string is compact. A few are enough, and in fact the three in the table cover it. Now look at the last column. The smallest of the three lamps for $x$ lights the places from $1.1$ to $1.3$. It lies inside the other two, so it meets none of the three lamps that cover $K$. This is the room round $x$. Each point outside has such room, so the outside is open and $K$ is closed.
 
-"Möbius had two roads of the same length," said Bernard. "He was to lay one on the other and glue them together, point upon point. He glued them all. Then somebody brought coffee."
+![Figure 5. Three lamps cover the string. The smallest lamp of x meets none of them, and so it does not touch the string.](figs/05-en.svg)
 
-Alice bent close to the map. At milestone 0 the road opened like the eye of a needle and shut again. "He forgot one point."
+If the string is not compact, the reason breaks at the word "smallest". Take the string that has lost its end $0$, and let $x$ sit on the empty place, just outside the string. His quarrel with the point $\frac1{10}$ leaves him a lamp of $\frac1{20}$, the quarrel with $\frac1{100}$ a lamp of $\frac1{200}$. Of a few lamps one is the smallest. Of all these lamps none is the smallest, and no light is left that lies inside them all.
 
-"He said that nobody would notice."
+And if the world is not Hausdorff, there are no pairs of lamps to begin with. In the second room with two chairs the part $\{a\}$ is compact, for it has only one point. It is not closed, because its outside $\{b\}$ is not among the lamps. So the words closed and compact do not mean the same, and each of the two theorems has its own condition.
 
-So there was a village called Upper Nought, and there was a village called Nether Nought, and there was one road that went through both. Each village had a baker. For forty years each baker had written to the library once a year. Bernard kept the letters in two piles, but they all said the same. *Please draw us two gardens, so that his is his and mine is mine.*
+## Rugs that travel backwards
 
-"And you've never answered?" asked Oliver.
+A machine takes the points of one world and gives points of another. It is **continuous** if a small push at the point changes the result only a little. So if the result lies in an open set, the point may be pushed a little, and the result still lies there. In other words, the points that the machine sends into an open set form an open set themselves. Open sets can be carried back. Now put a compact world $X$ into the machine. A customer brings rugs for what comes out. Bernard carries each of them back through the machine and lays them over $X$. A few are enough there, and the same few are enough on the other side. **What a continuous machine makes of a compact world is compact.**
 
-"I've never managed it."
+![Figure 6. Four rugs lie on the left, over what comes out. Below, each piece has the number of its rug, and some rugs come back in two pieces. The rugs 1 and 2 are enough on both sides.](figs/06-en.svg)
 
-"But it's easy! You only have to make them small enough."
+Let the machine give a number for each place of the string, for example the temperature. The numbers that come out form a compact part of the line. Lay over it the rugs from $-1$ to $1$, from $-2$ to $2$ and so on. A few are enough, so none of the numbers lies beyond the largest of these few. The numbers do not run away. Then there is an exact height to which they reach up, because the line has no gaps. Does this height belong to them? If not, it would lie outside, and yet it would have some of the numbers as close as you like. But the part is closed, so a point outside has room round it. Hence the height is one of the numbers, and some place on the string is the warmest of all. Nobody has to measure infinitely many places to be sure of it. A string that has lost its end $0$ has no such luck. There the machine $\frac1x$ gives $10$, $100$, $1000$, and no highest number.
 
-A garden in Topolia is made like a rug. It has no edge of its own, so round a house it always reaches a little way down the road on both sides. Oliver took the villages at milestones 1 and 2 to practise. He let each garden go not quite halfway to the other, and between them there was even a place for a bench. "That works for any two villages," he said. "Go halfway and stop. *Any* two."
+## The ring that would not open
 
-Then he drew a garden for Upper Nought. It ran halfway to milestone −1 on the left and halfway to milestone 1 on the right. He drew one for Nether Nought in the same way, and the two had all of that road in common. He made both of them smaller. He went down to a tenth of the way, and then to a thousandth. He left the upper garden as it was and gave the lower baker a millionth.
+At last Bernard bent a string into a ring. It was a string that has its beginning $0$ but has lost its end $1$. Each point of the ring comes from exactly one point of this string, and the bending is continuous. And yet string and ring are not the same world. On the ring the places $0.99$ and $0$ are neighbours, while on the string they lie at the two ends. On the way back the ring must be torn open.
 
-"That's worse," said Alice. "Now the whole of his garden is in the other one."
+The string with both its ends makes a ring too. So the ring is made from a compact world, and this is why the brass ring went into the suitcase. But now $0$ and $1$ fall on one point, and nobody can say from which of the two it came. So Bernard laid the string with both ends on the table as a letter S, which touches itself nowhere. Each point of the S comes from exactly one point of the string, and the way back only pulls the S straight. One could check by hand that this way is continuous, but there is a theorem that does it for us: **if a compact world goes into a Hausdorff world by a continuous machine, one to one, so that no point is left over, then the way back is continuous too.** The two worlds are then the same for a topologist, or **homeomorphic**.
 
-"Except for the house," said Oliver.
+The reason uses everything of this evening. For the way back, the rugs lie on the string, and they are carried over to the S. We have to show that an open set of the string becomes an open set of the S. What lies outside it then becomes what lies outside, because the machine is one to one and leaves nothing over. So it is enough to show that closed parts of the string become closed parts of the S. Take a closed part of the compact world. It is compact, by the rug that Bernard brings himself. What the machine makes of it is compact, because rugs can be carried back. And a compact part of a Hausdorff world is closed, by the smallest lamp.
 
-"Except for the house."
+| Into the machine | Out of it | Is what goes in compact? | Is what comes out Hausdorff? | Way back continuous? |
+|---|---|---|---|---|
+| string with one end | ring | no | yes | no, the ring is torn |
+| string with both ends | letter S | yes | yes | yes |
+| first room with two chairs | second room | yes | no | no, $\{b\}$ is open in the first room and not in the second |
 
-![Figure 2. The road through the two Noughts. However small the two gardens are, the road in the middle belongs to both.](figs/2-noughts.svg)
+![Figure 7. Above, the string with one end becomes a ring, and the way back tears it. Below, the string with both ends becomes a letter S, and the way back only pulls it straight.](figs/07-en.svg)
 
-"How far is it from the one baker to the other?" asked Alice.
+## The road so far
 
-"In Topolia nobody can tell you that," said Bernard. "But I have never heard of anybody who got tired on the way."
+![Figure 8. From two lamps to a way back that needs no check.](figs/08-en.svg)
 
-He said that the children of the two villages skipped to a song about it.
+In a world that is both compact and Hausdorff, each closed part can be packed and each packed part is closed, and one direction of a machine vouches for the other.
 
-::: verse
-| "Your fence is in my garden!" "Your garden's in my lane!"
-| They made their gardens smaller, and they planted them again.
-| They made them small as saucers, they made them small as peas,
-| and still the smallest gardens shared a row of apple trees.
+::: {.verse}
+**Good Night, Reading Room**
+
+| Now each has a lamp and a circle of light,
+| And no two of the circles meet.
+| The ghost has gone home at the end of the night,
+| And the pudding is ready to eat.
+|
+| When lamps never end, each is less than the last,
+| And the dark comes as close as a hair.
+| But when only a few of the lights have been cast,
+| The smallest still lights up a chair.
 :::
 
-"Then I'm sorry for the postman," said Alice. "He comes down the road, past milestone 1, then a half, then a third, then a quarter. Take any garden of the upper baker. From some milestone on, the postman is always in it."
-
-"So he arrives at Upper Nought," said Oliver.
-
-"And now take any garden of the *lower* baker."
-
-It was the same road. Oliver thought of the postman, who rings one bell, and of two doors that open at the same time.
-
-"In most of the worlds that you will meet," said Professor Abel, "any two people can have gardens with no point in common. Then a postman arrives at one place at most. A world like that is called *Hausdorff*." He looked at the map. "This one is not."
-
-## A king and eight pawns
-
-"But what have the bakers to do with my suitcase?" asked Bernard.
-
-"When is a suitcase shut?" asked the professor.
-
-"When nothing is caught in the lid."
-
-"And when is somebody caught in the lid?"
-
-Bernard had thought about this for forty years, and so he had an answer. "If he stands outside, and each garden of his, even the smallest, still has something in it from the inside."
-
-The professor nodded. He asked for the string with the two brass knobs, which Bernard had packed so carefully that morning, and he laid it across the desk. From his pocket he took a box of chessmen. He put the black king outside the string, close beside the knob marked 0. There was a hundredth of the string between them.
-
-"Is he caught? Find him a garden that does not touch the string."
-
-"Half of that to each side," said Oliver at once.
-
-"You have used a ruler. There is none in the palace. You may use one thing only, and that is the thing that the bakers do not have. Take the king, and take *one* point of the string. Those two can be kept apart. Put a pawn on the point, and each of them gets a garden."
-
-Oliver put a white pawn on the knob. King and pawn got a garden each, and the two gardens did not touch. But the pawn's garden ended soon after the knob, and the string went on. So he needed a pawn for the next piece. Then he saw what was coming.
-
-"I'd have to put a pawn on every point. There are infinitely many of them, and there are eight in the box!"
-
-"And it's bad for the king," said Alice. "He has to keep away from all of them at the same time. Each new pawn can make his garden smaller. In the end he's standing on one leg."
-
-She had picked up the first pawn, and she looked at the place where its garden stopped. It had no edge there. It just did not go any further. She had seen something like that before lunch.
-
-"Oliver," she said, "a garden is a *rug*."
-
-"What?"
-
-"The gardens of the pawns are rugs! Imagine that there's a pawn on every point. Then each point of the string is under a rug, at least under its own. And this string goes into the suitcase. So out of *any* rugs that cover it..."
-
-"...a few are enough," said Oliver. "We can send the others home!"
-
-They tried it. The first pawn had to stand close to the knob, or its garden did not reach over it. But the further a pawn stood from the king, the larger was the garden that it could have. The fifth pawn stood on the knob marked 1, and its garden covered more than half of the string. The string was covered, and there were three pawns left in the box.
-
-"Now the king has five gardens," said Oliver. "One for each pawn. If he takes the first, he may still be in the way of the second." He laid them on each other with his hands. "He takes the *smallest!* It keeps away from all five pawns at once, and the five pawns have the whole string." Then he frowned. "That only works because there are five. If there were infinitely many, there might not be a smallest. One half, one third, one quarter. We had that this morning. In the end nothing is left but his feet."
-
-"So a few on the string," said Alice, "makes a garden for the king."
-
-![Figure 3. The king stands outside the string, here one tenth of its length away. Three pawns are enough. Their gardens cover the string, and the smallest garden of the king touches none of them.](figs/3-king.svg)
-
-Now you can place the pawns. When you have done it, put the king on Upper Nought.
-
-::: {.play #king-pawns}
-![](figs/play-still.svg)
-
-**The king and the pawns.** Put pawns on the string until their gardens cover it. How many do you need if the king is one hundredth away, and how many if he is one thousandth away? On paper, draw a string of 10 cm and put the king 1 cm from its end. The garden of a pawn reaches halfway to the king, and just as far on the other side.
-:::
-
-## The last click
-
-Nobody had looked at the suitcase on the floor for a while. It stood open. Oliver knelt down and looked in. There lay a piece of the road, from milestone −1 to milestone 1, and in the middle of it was Nether Nought. It was a string with two ends, like the one on the desk. Whatever rugs you laid on it, a few would be enough.
-
-"It *is* packed well," he said to Bernard, and he was glad that he could say it.
-
-Then he took the black king and put him where the other baker lived, at Upper Nought. He put a pawn on milestone 1. That was all right. He put one at a half and one at a hundredth, and they were all right too. He took the fourth pawn, and he held it over Nether Nought, and he did not put it down.
-
-"For this one there are no gardens," he said.
-
-It was quiet in the library. Then the suitcase went *click*, although it was open already, as if to agree.
-
-"It's him," said Oliver. "It's the upper baker! He isn't in the suitcase, so he's outside. But every garden of his has a bit of the road in it, and the road *is* in the suitcase. He's caught in the lid. You didn't pack it badly, Bernard. You packed it as well as anybody can. It just isn't Hausdorff."
-
-Bernard sat down on the ladder. "Forty years," he said. "So it can't be shut."
-
-"Yes, it can," said Alice. "Let him in."
-
-They looked at her.
-
-"He's one point. That needs one more rug. And if both bakers are inside, then everybody who is still outside lives beyond milestone 1, or beyond milestone −1 on the other side. They can have gardens that don't touch the lid at all."
-
-So Bernard put Upper Nought into the suitcase, next to Nether Nought. He shut the lid. *Click*, *click*. Oliver counted to seven, and to fourteen, and to a hundred. After that he stopped counting, and they only listened.
-
-Nothing came. In forty years the library had never been so quiet. Bernard carried the suitcase up the ladder and gave it a small pat before he came down.
-
-![Figure 4. Left: Nether Nought is inside, and Upper Nought is caught in the lid. Right: both are inside, and the suitcase shuts.](figs/4-caught.svg)
-
-Then he took a pen and wrote two lines on the label, under the stitches of the tailor.
-
-::: verse
-| Where any two can live apart, each in a separate plot,
-| whatever's packed is closed as well. Where not, then maybe not.
-:::
-
-"*Maybe* not?" asked Oliver.
-
-"With both bakers it shuts," said Bernard. "I am a librarian. I write down what is true."
-
-## The way there and the way back
-
-"May I try something with the ring?" asked Alice.
-
-She took the brass ring and the other string, the one that had lost its ends. Bernard gave her back the knob for 0, but not the one for 1. She laid the string round the ring, and it went round exactly once. Each point of the ring had one point of the string on it, and nothing was torn.
-
-"And now back," said Professor Abel.
-
-She put her finger on the knob, where the string began, and moved it along the ring by a hair, first to the right and then to the left. To the right, the finger stayed near the knob. To the left, it was suddenly at the far end of the string. "The way there is smooth," she said. "But on the way back, it tears."
-
-Bernard smiled. "That string does not go into the suitcase. Take a thing that does, and send it to a place where any two can be kept apart. If the way there is smooth, and each point gets a place of its own and no place is empty, then the way back is smooth too. You need not even look. At the customs on Thursday it will save us half an hour."
-
-In the evening there was a new sentence in Oliver's notebook:
-
-> *A packed thing stays shut, if each stranger outside can be kept apart from each one inside.*
+The string with both ends is packed by now, and so is the brass ring. The lady with the cookery book stood up, looked at the long wall of the reading room, which is a string wide and a string high, and asked what it would cost to take that home. Can one pack a whole wall?
 
 ## The mathematical secret
 
-A space is a **Hausdorff space** if any two different points $x$ and $y$ have open sets $U$ and $V$ with
+> **Hausdorff.** A space $X$ is Hausdorff if for any two different points $x$ and $y$ there are open sets $U$ and $V$ with $x\in U$, $y\in V$ and $U\cap V=\varnothing$. In a Hausdorff space a sequence has at most one limit.
+>
+> **Closed and compact.** A closed subset of a compact space is compact. A compact subset of a Hausdorff space is closed.
+>
+> **Images.** If $X$ is compact and $f:X\to Y$ is continuous, then $f(X)$ is compact. If the values are real numbers and $X$ is not empty, $f$ has a largest and a smallest value.
+>
+> **The way back.** A continuous bijection from a compact space to a Hausdorff space is a homeomorphism.
 
-$$x\in U,\qquad y\in V,\qquad U\cap V=\varnothing .$$
+$U\cap V$ is what the two sets have in common, and $\varnothing$ is the empty set. For a bijection, each point of $Y$ is the image of exactly one point of $X$. The bench of the twins is called the line with two origins.
 
-In a Hausdorff space a sequence has at most one limit, so the postman arrives at one house at most.
+## Alice's notebook
 
-**A compact set in a Hausdorff space is closed.** The proof is the game with the king. Let $K$ be the compact set and let $x$ be a point outside it. For each point $y$ of $K$ take gardens that do not meet: $U_y$ for the king $x$ and $V_y$ for the pawn $y$. The sets $V_y$ cover $K$, so a few of them are enough. The king keeps the points that lie in all of his gardens for these few pawns:
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Hausdorff | Two lamps whose lights do not meet | Be sure that a sequence has one limit at most |
+| Line with two origins | One worm, two bills | Remember that different does not mean kept apart |
+| Closed in compact | The extra rug that goes home again | Pack parts of a packed world |
+| Compact in Hausdorff | The smallest of a few lamps | Find room outside |
+| Continuous image | Rugs carried back | Know that a highest value exists |
+| Way back | The letter S pulled straight | Check one direction instead of two |
 
-$$K\subseteq V_{y_1}\cup\cdots\cup V_{y_n},\qquad U=U_{y_1}\cap\cdots\cap U_{y_n}.$$
+## Think about it
 
-The set $U$ is open, because there are only finitely many of the $U_y$ in it. It contains $x$ and does not meet $K$. So nobody outside is caught in the lid, and that is what *closed* means.
+1. A room has three chairs $a,b,c$ and the lamps nothing, $\{a\}$, $\{b,c\}$, $\{a,b,c\}$. Is it Hausdorff?
+2. In the quarrel over the string $[0,1]$ the reader $x$ now sits at $1.5$. Are the lamps for $y=0$ and $y=1$ enough to cover the string, if each reaches half of the distance? If not, add one.
+3. A continuous machine takes the points of a ring and gives numbers. Can its results be exactly the numbers between $0$ and $1$, without $0$ and $1$?
 
-The road through the Noughts is called the **line with two origins**. The piece from −1 to 1 with only one of them is compact and not closed.
-
-**The way back.** Let $X$ be compact, let $Y$ be a Hausdorff space, and let $f\colon X\to Y$ be continuous and a bijection. Then the inverse of $f$ is continuous too, and $X$ and $Y$ are the same world for a topologist. Take a closed part of $X$. It is compact, its image is compact, and so its image is closed in $Y$. This is all that the way back needs.
-
-| World | Can any two be kept apart? |
-|---|---|
-| The line, the plane, and each world with a ruler | Yes. Go halfway and stop |
-| The road through the two Noughts | No, because of two points |
-| A world with two points or more, in which the only rug covers everything | No, not even one pair |
-| A world with infinitely many points, in which each rug leaves out only finitely many | No. Any two rugs overlap |
-
-## Why you may say "the" limit
-
-In a book on calculus you find sentences such as "*the* limit of $\tfrac1n$ is 0". The little word *the* is a promise that there is only one. On the number line, half of the distance keeps the promise: if two different numbers were both the limit, then the sequence would have to be in two gardens that do not meet. On the road through the two Noughts, the sequence $1,\tfrac12,\tfrac13,\ldots$ has two limits, and there you must say "*a* limit".
-
-## A game for two
-
-Draw a line of 10 cm. The first player puts a coin outside the line, not further than 2 cm from its end. This is the king. The second player puts dots on the line. The garden of a dot reaches exactly halfway to the king, and just as far on the other side. How few dots cover the whole line? Now the first player moves the king closer. This makes it more expensive, but never impossible, as long as the king does not stand on the line.
-
-## Puzzles
-
-1. The king stands one thousandth of the string away from the knob. What is the smallest number of pawns that is enough?
-2. Möbius glues three equal roads on each other, and again he forgets the point 0. Which piece of the road from −1 to 1 must go into the suitcase, so that it shuts?
-3. A world has five points, and any two of them can be kept apart. Why does each point have a garden in which nobody else lives?
-
-::: answers
-**1.** Seven. Measure from the knob, in steps as long as the distance of the king. One pawn covers less than 2 steps, two cover less than 8, three less than 26: with $n$ pawns you come as near as you like to $3^n-1$ steps, and not further. You need more than 1,000, and $3^6-1=728$, $3^7-1=2186$. **2.** The piece with all three Noughts. If one of them stays outside, it is caught in the lid. **3.** The point has one garden for each of the other four, and each of these gardens keeps one of them out. The points that lie in all four gardens are again a garden, because four is a finite number.
+::: {.answers}
+**Answers.** 1. No. Each lamp that lights $b$ also lights $c$. The reader $a$ has peace, but Hausdorff is asked of each pair. 2. No. The lamp for $0$ reaches $0.75$ and lights the places up to $0.75$, the lamp for $1$ reaches $0.25$ and begins at $0.75$. The point $0.75$ itself is dark. A third lamp for $y=0.7$ reaches $0.4$ and lights it. 3. No. The ring is compact, so the results form a compact set, and $(0,1)$ is not compact.
 :::
 
-## Where the story is not quite true
+## History notes
 
-The two bakers do not live in the same place. Upper Nought and Nether Nought are two different points. The title says what the eye would say. Nobody can measure how far they are from each other, and that is not only because Topolia has no ruler. No ruler can exist for this road, because with a ruler you could go halfway and stop.
+**The mathematician who had a hit in the theatre.** Felix Hausdorff was born in 1868 and would have liked to become a composer, but his parents talked him out of it. As a young lecturer in Leipzig he moved mostly among writers and artists. Under the name Paul Mongré he published literary and philosophical works, and in 1904 a farce. It was performed in 1912 with great success. Two years later came his book "Grundzüge der Mengenlehre", in which he built a theory of topological spaces. In January 1942 he and his wife and her sister, who were of Jewish families, were told that they would be interned. They took their own lives on 26 January.
 
-The chessmen used distances, so that you can draw and count. The proof does not need them. And Bernard's "maybe" is meant seriously: there are worlds that are not Hausdorff in which each compact set is closed all the same.
-
-## On the landing
-
-When they left, the lamps were lit. Halfway down the steps, Oliver stood still.
-
-"Bernard, you still haven't told us if two suitcases can be put together."
-
-"I have told you how *not* to do it," said Bernard from the door. "Möbius laid one road upon the other. If you lay them like that, you get only a road." He held up two boxes, long and narrow and exactly alike. In each of them lay a string with two knobs. "Tomorrow we shall lay them *across*."
-
-He wished them a good night. But he himself did not sleep well. He lay awake until two o'clock and waited for the click.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Who was it? · A poet with four laws**
-
-Felix Hausdorff (1868 to 1942) was a mathematician, and under the name of Paul Mongré he was a writer. He published a book of poems in 1900, and a farce of his was a success on the stage in 1912. In 1914 he wrote the book in which a topological space got its laws. One of them says that two points can always be kept apart, so for him each space was Hausdorff. He was a Jew, and in 1935 the Nazi state took his post from him. In January 1942, when they were to be interned, he, his wife Charlotte and her sister Edith took their own lives.
-
-*Source: MacTutor, "Felix Hausdorff"; Math3 Handbook, G1, notes to Chapter 5.*
-:::
-
-::: card
-**Go and see · The door that changed places with a window**
-
-The village of Baarle lies in Belgium and in the Netherlands, in many small pieces, and the border runs through 90 homes. A house belongs to the country in which its front door is. In 1995, surveyors found that the border was not quite where people had thought. A woman of 84 on the Chaamseweg had lived in Belgium, and now her front door was in the Netherlands. She did not want to move to another country. So the front door and the window beside it changed places.
-
-*Source: Visit Baarle, "Front door swap instead of emigrating"; Omroep Brabant, 18 September 2025.*
-:::
-
-::: links
-**Next tale:** 5.3, *Joining the Wonderful Suitcases*. The professor lays two strings across each other, and Alice's finger gets a harder job.
-
-**Look back:** 5.1, *A Thousand Rugs to Cover the World*, for the rule of the suitcase. Chapter 3, where Möbius the tailor glues points together and does not forget any.
-
-**A postcard from the Castle with Hidden Rooms:** *"One of our guests lives next to everybody at once. We have stopped selling fences here. Door chains go well. Edmund & Sons, Castle Branch."*
-
-**In the Math3 Handbook:** G1, section 5.2, definition `def:tcpt-hausdorff`, theorems `thm:tcpt-compact-closed` and `thm:tcpt-homeomorphism`.
-:::
+*Source: J J O'Connor and E F Robertson, "Felix Hausdorff", MacTutor History of Mathematics Archive.*

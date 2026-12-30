@@ -1,304 +1,157 @@
 ---
-title: The Gate That Keeps the Suitcase Shut
+title: The Machines That Bring the Books Home
+form: 2
 ---
 
-::: sofar
-**The story so far.** The palace in the north has asked for Topolia in a suitcase, with everybody in it. Topolia has no end, so it did not fit, until Alice gave it one place more. The place is called Far, and it is a button from the professor's purple coat. Now the brown suitcase is shut. The coach leaves at six o'clock, and before that all the luggage goes through the machines at the border. The machines change it.
+Only one of the four machines could be trusted to bring the books home, and on the first evening nobody would have guessed which. They stood in the cellar of the library, and all four had the same work. On the endless line lives one reader at each number. The reader at $x$ throws a book into the machine, and the machine puts it on the shelf at the place $f(x)$. The shelf is an endless line too.
+
+The first machine squares, the second takes $2$ to the power of $x$, the third puts the book at $\frac{1}{1+x^2}$, and the fourth, a machine of simple tastes, puts every book at the place $5$. All of them are continuous: who lives near to one another, finds the books near to one another.
+
+Now sometimes Bernard wants a piece of the shelf empty again. He writes an order: he names a compact piece, say from $0$ to $9$, and each book on it must go home to its owner. Then Oliver must go out with the books and ring at the doors. For the squaring machine the owners are the people from $-3$ to $3$, for $3\cdot3=9$ and $(-3)\cdot(-3)=9$. That is again a compact piece. It has infinitely many doors, but the street has two ends, and Oliver was back for tea.
+
+![Figure 1. The squaring machine. The piece from 0 to 9 of the shelf belongs to the readers from -3 to 3.](figs/01-en.svg)
+
+For the doubling machine Bernard ordered the piece from $0$ to $1$. The reader at $0$ has a book there, for $2^0=1$. The reader at $-1$ has one at $\frac12$, the reader at $-2$ has one at $\frac14$, the reader at $-10$ has one at $\frac{1}{1024}$, and it never stops. Oliver walked west with his list. On the third day a postcard came from him, from about $-40\,000$, with the news that they were all very friendly.
+
+## Whom one has to visit
+
+A machine for which this cannot happen has a name. **A continuous machine is called proper if for each compact piece of the shelf the owners of its books form a compact piece too.** So Oliver never has to walk without end, whatever is ordered.
+
+Whoever hears the word thinks of a tidy shelf, and there it misleads. The squaring machine throws the books of $3$ and $-3$ onto the same place, and it is proper. The doubling machine never puts two books in one place, and it is not. A machine is proper because the walk to the owners has an end, and not because the shelf looks neat.
+
+| Machine | Ordered piece | Owners of the books | Back for tea? |
+|---|---|---|---|
+| $x^2$ | from $0$ to $9$ | from $-3$ to $3$ | yes |
+| $x^2$ | from $1$ to $4$ | from $-2$ to $-1$ and from $1$ to $2$ | yes |
+| $2^x$ | from $0$ to $1$ | everybody from $0$ to the west | no |
+| $\frac{1}{1+x^2}$ | from $0.1$ to $1$ | from $-3$ to $3$ | yes |
+| always $5$ | only the place $5$ | everybody | no |
+
+The fourth row needs a warning, and it cost Bernard a night. He had tried the third machine with this one order, from $0.1$ to $1$, and had praised it. The next morning he ordered the piece from $0$ to $1$. All books of this machine lie there. This time Oliver did not walk, he hung a notice on the door. At half past nine the endless line stood before the library, with all its people, and each wanted one book. As with the rugs, **one good order proves nothing: the question is asked of every compact piece.**
+
+![Figure 2. The third machine. The order from 0.1 to 1 is answered by the readers from -3 to 3, the order from 0 to 1 by everybody.](figs/02-en.svg)
+
+Nor is it enough to try each single place. For the doubling machine a place has at most one owner, and one house is quickly visited. Only the order from $0$ to $1$ shows what is wrong.
+
+::: {.verse}
+**Oliver's List**
+
+| "Just nought to nine," the message ran.
+|     I walked from three to three,
+| And home I came, a happy man,
+|     And sat me down to tea.
+|
+| "Just nought to one," it says today.
+|     I ring at door on door,
+| The road goes west and west away,
+|     And always there is more.
 :::
 
-"But Topolia hasn't got an edge," said Oliver. "We spent the whole morning on that. How can it have a border?"
+## The knot goes to the knot
 
-"Second door after the baker's," said Bernard. "It's open until half past five."
+What has all this to do with the knot? Give each of the two lines, the one with the readers and the one with the books, its knot $\infty$. Now let a reader move away, farther and farther, to the east or to the west. Where do the books of such a reader go?
 
-It was a long low house with a stamp painted over the door. Inside there was a hall with a stone floor, and in the hall stood three gates, one behind the other. Each of them was as high as a cupboard and had a slot at the front, a slot at the back, a handle on the side and a small window on top with numbers in it. The third gate had a sack over it.
+| Reader | $x^2$ | $2^x$ | $\frac{1}{1+x^2}$ |
+|---:|---:|---:|---:|
+| $-100$ | $10000$ | less than $10^{-30}$ | about $0.0001$ |
+| $-10$ | $100$ | about $0.001$ | about $0.01$ |
+| $0$ | $0$ | $1$ | $1$ |
+| $10$ | $100$ | $1024$ | about $0.01$ |
+| $100$ | $10000$ | more than $10^{30}$ | about $0.0001$ |
 
-A woman in a green coat with brass buttons sat behind a table and sharpened a pencil. She was the customs officer. She did not look up until it was sharp.
+With the squaring machine, whoever goes far away sends the books far away. With the doubling machine that is right only in the east. The readers in the far west put their books close to the place $0$, in the middle of the shelf. The third machine draws the books from both sides to $0$.
 
-"One suitcase, brown," she said. "What's in it?"
+Now let the machine send the knot to the knot as well. If it is still continuous then, we say that it **respects the knot**. Continuous means that each rug of the shelf, carried back through the machine, is a rug of the readers. For the old rugs this is so already, and only the rugs over the knot are new. Such a rug leaves only a compact piece $K$ of the shelf bare. Carried back, it leaves the owners of $K$ bare. It is a rug over the knot of the readers exactly if these owners form a compact piece. So the two questions are one question. **A machine between two such lines is proper if and only if it respects the knot.** What runs away on the one side has to run away on the other.
 
-"Topolia," said Bernard.
+![Figure 3. With the knots tied on, the squaring machine sends the far west and the far east to the same places near the knot. The doubling machine sends the far west to the place 0.](figs/03-en.svg)
 
-She wrote it down. "Anything else?"
+## No place is lost at the edge
 
-The black cat went along the hall. He looked into the first gate, and then he walked round it, and round the second, and round the third, and sat down on the other side. Nobody asked him for a form.
+What is a proper machine good for? The first gift concerns closed sets. All readers together are a closed set, for the whole line is always closed. With the doubling machine their books lie at all places above $0$. The place $0$ itself is empty, though there are books as close to it as you like. So a closed set of readers has a set of books that is not closed. The place at the edge was lost.
 
-## Line seven
+A proper machine loses nothing: **it carries each closed set of readers to a closed set of places.** Try it with the squaring machine and with all readers from $2$ on to the east. Their books begin at the place $4$, so the place $3$ has none of them. We look for a rug over $3$ that touches none of these books. The place $3$ has hand luggage, as in the tale of the ribbon: the open piece between $1$ and $9$ lies in the compact piece from $1$ to $9$. Who has books in this compact piece? Only a compact set of people, for the machine is proper. Our readers among them, here those from $2$ to $3$, are a closed part of it, so they are a compact set as well. The machine makes a compact set of places out of them, here from $4$ to $9$, and in a Hausdorff world that is closed.
 
-The form had nine lines. They got as far as the seventh.
+We take these places out of the open piece. What is left lies between $1$ and $4$, and it is open: it is what the open piece shares with the open set outside the places. That is the rug over $3$. No step needed the numbers. It goes the same way for every proper machine, every closed set of readers and every place without their books, if the shelf is Hausdorff and has hand luggage everywhere.
 
-"*Highest point of the contents*," Oliver read. "And if there isn't one?"
+![Figure 4. The doubling machine loses the place 0. The squaring machine keeps its edge.](figs/04-en.svg)
 
-"There is always one," said the officer. "I have had this form for twenty years, and nobody has ever left line seven empty. We try it with a test piece first. Have you got a test piece?"
+## The lowest place of a valley
 
-Bernard opened the suitcase a hand's breadth and felt about in it. He brought out the sheet of paper that had been in there since Tuesday. It had shared the suitcase with a whole land since lunch, and it was badly crumpled. He put it on the table.
+The second gift is for people who look for the lowest or the cheapest or the shortest thing. Must there be one at all? In the world of the doubling machine the numbers sink from $1$ to $\frac12$ to $\frac14$ and on, all of them stay above $0$, and none is the lowest.
 
-"There's the highest point," said Oliver, and he laid a finger on a corner that stood up. Then he moved the finger to a fold that was perhaps a little higher. "Or there. But I only see that it's *here*. I don't see that there has to be one. On the string without knobs there's always something higher, and never a highest."
+Now let the height of the land at the place $x$ be $x^2-6x+11$ metres. The house stands at the place $0$, at a height of $11$ metres. In both directions the land finally climbs above every height. Far away goes far away, so this machine is proper. Who lives no higher than the house? That is the answer to the order "from $0$ to $11$", so it is a compact piece. Here it goes from $0$ to $6$. On a compact piece a continuous machine has a lowest value, just as the string with both its ends has a warmest place and a coldest one. And outside this piece everybody lives higher than the house. So the lowest place in the piece is the lowest of all. It is the place $3$, at a height of $2$ metres.
 
-"What does the gate do?" Alice asked the officer. "I mean, any gate."
+Nothing in this was special to the formula. **If a proper machine never goes below some fixed number, there is a lowest value of all, and some place has it.** One can know that a lowest place exists before one has seen it, and then it is worth while to go and look for it.
 
-"It gives each place an address. You put the place in here, and it comes out there, at its new address. Places that are close together come out close together. We don't tear anything. This is a proper customs house."
+![Figure 5. All places no higher than the house form the piece from 0 to 6. The lowest place of all must lie in it. The doubling machine has no lowest place.](figs/05-en.svg)
 
-"Then height is a gate too," said Alice. "Each place on the paper goes in, and out comes a number, how high it is. So the whole paper comes out as a piece of string." She stopped. "And if what comes out is packed, then the string has its knobs. And the upper knob is line seven."
+Two proper machines one behind the other are again a proper machine. Ask a compact piece back through the second machine, and you get a compact piece. Ask this one back through the first, and you get a compact piece again. And in the plane it is just as on the line. For the machine $x^2+y^2$ and the order from $0$ to $9$, the owners form a disc of radius $3$ with its edge. The shadow machine forgets the height: it sends the point $(x,y)$ to $x$, and one writes $(x,y)\mapsto x$. There a single place belongs to a whole endless column.
 
-"What comes out *is* packed," said the officer, and now she put down the pencil. "Packed goes in, packed comes out. At every gate, every day, for twenty years. It says so over the door."
+| Machine | Proper? | Reason in one line |
+|---|---|---|
+| $x^2$ and $x^2-6x+11$ | yes | far away is sent far away |
+| $2^x$ | no | the west is drawn to $0$ |
+| $x^2+y^2$ on the plane | yes | the owners form discs with their edges |
+| Shadow $(x,y)\mapsto x$ | no | one place has an endless column |
+| Any continuous machine from a compact world to a Hausdorff world | yes | owners of a closed piece form a closed part of a compact world |
 
-It did say so over the door.
+![Figure 6. In the plane: an order is answered by a disc, or by a column without end.](figs/06-en.svg)
 
-"But *why*?" asked Alice.
+## The road so far
 
-Nobody had ever asked the officer that. She looked at Bernard, and Bernard looked at the professor, and the professor polished his spectacles.
+![Figure 7. From an order to the lowest place.](figs/07-en.svg)
 
-"Say there's somebody on the other side with a pile of rugs," said Alice. "They cover everything that comes out. I stand on this side, and I take one of the rugs, and I ask: who's going to land on that? And I put all of those on *one* rug here. It really is one, because the gate doesn't tear anything. I do that with each rug. Then the paper is covered, on this side. And the paper's packed."
+::: {.verse}
+**The Muddler and the Tidy One**
 
-"So a few are enough here," said Oliver.
-
-"And I tell the one over there to keep the same few."
-
-"That is how it is done," said the officer, who had not known it until now. In line seven she wrote *upper knob*.
-
-![Figure 1. A rug on the far side of the gate, and on the near side all the places that land on it. A few rugs are enough on the near side, so the same few are enough on the far side.](figs/1-rugs.svg)
-
-## The handle
-
-The first gate was called the Flattener. It looked only at how far to the east a place was, and it forgot how far to the north. Each place got one number for an address, and that was all.
-
-The officer pushed the crumpled sheet into the slot. First the gate smoothed it. Then there was a noise like a zip, and out at the back came a piece of string with two knobs, 0 and 1.
-
-"Packed in, packed out," said the officer. She raised her stamp.
-
-"And what does the palace do with a string?" asked Oliver.
-
-"They turn the handle backwards, of course, and get back what was in it."
-
-"Have you ever turned it backwards?"
-
-"*That* is done at the palace," said the officer. "They do write to me about it, I believe." She pulled out a drawer. It was full of letters with a large blue seal, and not one of them had been opened. "I took them for thank-you letters."
-
-Oliver looked at the professor. The professor looked at the ceiling, but he did not look at it as if he minded. So Oliver laid the string in the slot at the back, took hold of the handle, and turned it the other way round.
-
-The sheet came back. It came out at the front, nice and white, one step of it, and Oliver was already reaching out to pick it up. Then a second step came, and a third. It was just as wide as before, but it did not stop. It ran over the table and took the form with it. On the other side it came out as well, towards the north *and* towards the south, and it folded itself up under the window and began to climb the curtain.
-
-"Turn it off!" called the officer.
-
-"I'm not turning any more!" called Oliver.
-
-Bernard stood up to his knees in paper. He took hold of the sheet with both hands and tore it off, for the first time in forty years.
-
-It was quiet. On top of the heap sat the black cat, who had been on the floor a moment before.
-
-"It isn't broken," said Alice slowly. "It didn't know what we'd put in. It only had the string. And then it gave us everything that *would have come out like that*. Whatever lies to the east by something between 0 and 1. However far north."
-
-"So packed went in, and packed came out," said Oliver, "and endless came back."
-
-The officer had fished a letter out of the drawer and opened it. She read a few lines. Then she read them again. "*Would you kindly come and fetch it*," she said in a small voice.
-
-![Figure 2. The Flattener. The sheet goes in and a string comes out. When the handle is turned back, everything comes that would have become this string, and that is a strip without an end.](figs/2-handle.svg)
-
-## The officer's favourite
-
-By the clock over the door it was five.
-
-"Then take this one," said the officer, and she led them to the second gate. It was well oiled. "This is my favourite. We call it the Small-Maker. Nobody has ever had too much luggage here. It can make the *whole* of Topolia fit between 0 and 1."
-
-It looked only at how far a place was from the library. It multiplied this distance by itself, added one, and divided one by the result. Oliver tried it out with a few houses. The library had the address 1. One step away it was a half. Two steps away it was a fifth, and three steps away a tenth.
-
-"A half, a fifth, a tenth," said Alice. "I know those. That's the ball in the tower! A half, four fifths and nine tenths was how high the houses were painted. This is what's missing at the top. The gate says how far each house is below the lamp."
-
-"And how does the palace get it out again?" Oliver asked. This time he asked before anybody laid a hand on the handle.
-
-The officer had read three more letters by now. "They don't take it all out at once," she said. "They have rooms. They take some packed piece of the addresses, turn the handle back, and what comes goes into one room. Then the door has to shut. Here it says: *Buttons are returned to the traveller.*"
-
-"I should think so," said the professor. He held his coat together with one hand.
-
-"So the button is off again, and then each room has to shut by itself." Oliver took the string between his fingers. "The addresses from a tenth to 1." He turned. A round garden came out with a fence, three steps from the middle to the edge. Bernard paced round it and nodded.
-
-"Well then!" said the officer.
-
-"And the addresses from 0 to a tenth." Oliver turned the handle, only by a finger's breadth, and stopped at once. From the slot came a little wind, and somewhere behind it they heard a brook, and cows, and behind them more cows.
-
-"That's everything from three steps on," said Alice. "That's all the rest."
-
-"One room shuts, and another one doesn't," said Oliver. "And from the outside they look the same." He sat down on the heap of paper. "How many rooms have they got?"
-
-"As many as there are packed pieces," said the professor.
-
-"So endlessly many. I can't try them all. And it's ten past five." He had said this kind of sentence so often since Tuesday that he heard it himself. *I can't try them all.* When the string would not shut, it had not been any of the thousand rugs. It had been the end that nobody had. "It's never the houses," he said. "Each house is tidy. If a room doesn't shut, then something runs away in it, farther and farther. It runs up to the lamp. And all that runs away runs to *one* place, and we've got that! We cut it off his coat!" He held out his hand. "Bernard, may I have the button?"
-
-"It is holding Topolia shut," said Bernard.
-
-"Only for a moment."
-
-Bernard put his whole weight on the lid, and Oliver went to the slot of the Small-Maker and dropped in Far.
-
-It clattered. They all looked at the little window on top. The numbers in it turned, smaller and smaller, and then they stood still.
-
-"Nought," Alice read.
-
-"There it is," said Oliver. "Far has got an *address* there. It's got a perfectly ordinary number, next to a hundredth and next to a thousandth. So whoever unpacks a room with nought in it has Far in there and everything that runs to it. Now the button goes back on the coat, and the door won't shut."
-
-![Figure 3. Where does the button go? The Flattener cannot decide. The Small-Maker drops it at an ordinary number. At the third gate a lamp goes on.](figs/3-button.svg)
-
-He fetched the button and went back to the Flattener. That was where it got loud. The window showed 0, because whoever walks straight north stays at 0 for ever. Then it showed 7, for whoever walks to the north beside him. Then it ran up and up, for the road to the east, and then it was at 0 again. There was a smell of warm oil. In the end the officer had to get the button out with sugar tongs.
-
-"It doesn't know where to put it," said Oliver. "It'd have to be in two places."
-
-Everybody looked at the third gate.
-
-## Out of service
-
-"Not that one," said the officer. "It makes things larger. If you live three steps from the library, you come out at nine. And if you turn a quarter of a circle, it turns you half a circle, so that everything lies double. People complained. In twenty years I have not taken off the sack."
-
-"But where does it send the button?"
-
-It was twenty past five. The officer looked at the drawer. Then she stood up, and she took off the sack herself.
-
-Under it the gate was grey with dust. Oliver blew into the slot and dropped in Far. It clattered, and it went on clattering, farther and farther away, as if the gate were a good deal longer inside than outside. The numbers in the window ran up. They ran until one could no longer read them, and then there were no numbers in it at all. Above the window, where nobody had noticed that there was a lamp, a lamp went on.
-
-"What does that mean?" asked the officer.
-
-"That Far went to Far," said Oliver.
-
-"And what do you know now?"
-
-"All the rooms." He was not quite sure whether he did, so he went on slowly, and he turned round to Alice as he spoke. "Take any room in the palace, but a packed one, with ordinary addresses. Far isn't in it. So everything outside the room is a garden of Far, over *there*. Now I do what you did with the rug. I ask who's going to land in that garden. That's a rug here, and the button lies on it. And a rug with Far on it ..."
-
-"... is everything outside some fence," said Alice.
-
-"So whoever lands in the room lives *inside* the fence. All of them. Nobody runs away. And the room lacks no knobs, because it was shut over there, and so it's shut here." He let out his breath. "I don't have to try them all. I have to try one."
-
-They tried one all the same, because the officer wished it. Oliver took the addresses up to nine steps from the middle and turned the handle. A round garden with a fence came back, three steps from the middle to the edge. It lay there and did not grow.
-
-"It gives you two of everything, though," said Alice, who was walking round it. "One house from this side of the library and one from the other side. They had the same address over there. If you'd sent only one, you'd get the other one as well."
-
-"Like socks," said Bernard.
-
-"But we are sending all of them," said Oliver, "so nobody gets anything that isn't theirs."
-
-Alice had wiped the brass plate under the lamp with her sleeve. There was something on it.
-
-::: verse
-| Go in packed and you come out packed,
-| you can trust any gate for that.
-| But turn the handle the other way round
-| and the cows come home, and the hills and the ground,
-| and more than you had, and more after that.
-| So ask it before you are through the door
-| the only thing that you need it for:
-| is Far still far, as it was before?
+| It mixes the books and it muddles the lists,
+| It puts two in one place, on top.
+| But order a piece of the shelf, it insists:
+| Your errand will come to a stop.
+|
+| The other is tidy, each book has its row,
+| It never puts two on one spot.
+| But order from nought up to one, and you go
+| For ever, believe it or not.
 :::
 
-"This is a proper customs house," the officer said again. But this time it sounded like a question.
-
-"It is now," said the professor. "That is the very word for it. A gate that gives back something packed for everything packed is called *proper*. I should have liked it to be a longer word. It has carried so much luggage."
-
-Bernard fastened the button. The brown suitcase went into the third gate and came out at the back. It looked just as before, only it was a little heavier on one side. It was twenty-eight minutes past five. The officer raised the stamp and brought it down on the lid.
-
-![Figure 4. The third gate. Whatever lands in a packed room on the far side lives inside a fence on the near side.](figs/4-proper.svg)
-
-This is the hall with its gates. Pick a gate and a room, turn the handle back, and see what comes. Or save yourself the work and send the button first.
-
-::: {.play #gates}
-![](figs/play-still.svg)
-
-**What comes back?** Choose one of the gates of the road and slide the two ends of the room. The blue part of the ground is what comes back. Then send the button. On paper, draw the curve $y=x^2$ and next to it the curve $y=\tfrac{1}{1+x^2}$. Lay a ruler flat across the picture, and a second one above it. Between the two rulers lies a room. Colour the part of the ground below the curve where the curve is between the rulers. At which curve can you lay the rulers so that the colour never ends? (At the second one, as soon as the lower ruler lies on the ground line.)
-:::
+On the fourth day Oliver came back. He had met the knot out there, he said, and had asked it the way. Bernard switched off three machines and left the first one running. Then he closed the suitcase. In it lay a string with both its ends, a ring, a wall, a disc with its edge and an endless line with a knot, and the lid went down without anybody sitting on it. Only a few rugs were left over, and a piece of string. Can one try it on a kitchen table?
 
 ## The mathematical secret
 
-A gate is a continuous map $f:X\to Y$. What comes back for a room $K$ is the **preimage** $f^{-1}(K)=\{x: f(x)\in K\}$. This is a set, and it exists for each map. No machine has to run backwards for it.
+> **Proper.** A continuous map $f:X\to Y$ is proper if for each compact set $K$ in $Y$ the set $f^{-1}(K)$ is compact.
+>
+> **Knot.** Let $X$ and $Y$ be locally compact Hausdorff spaces, and let $f:X\to Y$ be continuous. Then $f$ is proper if and only if the map $X^*\to Y^*$ that equals $f$ on $X$ and sends $\infty$ to $\infty$ is continuous.
+>
+> **Closed.** A proper map into a locally compact Hausdorff space carries closed sets to closed sets.
+>
+> **Lowest value.** If $X$ is not empty and $a$ is a number, a proper function $f:X\to[a,\infty)$ has a smallest value.
 
-**What is packed comes out packed.** If $X$ is compact, then $f(X)$ is compact. Take open sets $V_i$ that cover $f(X)$. The sets $f^{-1}(V_i)$ are open and cover $X$, so finitely many of them are enough, and the same finitely many $V_i$ cover $f(X)$.
+Here $f^{-1}(K)$ is the set of all $x$ with $f(x)$ in $K$, so it is the set of the owners. The sign $[a,\infty)$ stands for all numbers from $a$ on. And $X^*$ is $X$ with its knot.
 
-**Line seven.** Let $X$ be compact and not empty, and let $f:X\to\mathbb R$ be continuous. Then $f(X)$ is a compact set of real numbers. It is closed and bounded, so it has a largest and a smallest element. A continuous function on a compact space takes a **highest and a lowest value**.
+## Alice's notebook
 
-**What comes back is another matter.** A continuous map is called **proper** if $f^{-1}(K)$ is compact for each compact $K\subseteq Y$.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| $f^{-1}(K)$ | The owners of the books in a piece of the shelf | Ask a machine backwards |
+| Proper | Oliver is always back for tea | Carry packable things back as well |
+| Every compact piece | The queue at half past nine | Never trust one good order |
+| The knot | Far away goes far away | Test a machine by looking at the far ends |
+| Closed map | No place lost at the edge | Know that limits stay in the picture |
+| Lowest value | The valley below the house | Know that a best solution exists |
 
-| Gate | Room $K$ | What comes back | Proper? | Where Far goes |
-|---|---|---|---|---|
-| $x\mapsto x^2$ | $[0,9]$ | $[-3,3]$ | Yes | to Far |
-| $x\mapsto x^3-x$ | $[-6,6]$ | $[-2,2]$ | Yes | to Far |
-| Third gate, $z\mapsto z^2$ | disc of radius 9 | disc of radius 3 | Yes | to Far |
-| Small-Maker, $x\mapsto\frac1{1+x^2}$ | $[0,1]$ | the whole line | **No** | to 0 |
-| $x\mapsto e^x$ | $[0,1]$ | $(-\infty,0]$ | **No** | one end to 0, the other to Far |
-| $x\mapsto\arctan x$ | $[-2,2]$ | the whole line | **No** | one end to $-\tfrac\pi2$, the other to $\tfrac\pi2$ |
-| Flattener, $(x,y)\mapsto x$ | $[0,1]$ | an endless strip | **No** | it cannot decide |
+## Think about it
 
-**Oliver's test.** Let $X$ and $Y$ be Hausdorff spaces and locally compact, and let $X^*$ and $Y^*$ be the spaces with one place more from 5.5. Then $f$ is proper exactly if the map $f^*:X^*\to Y^*$ with $f^*(\infty)=\infty$ is continuous. Oliver has shown one half of it: if $K$ is compact, then $Y^*\setminus K$ is open and contains $\infty$, so its preimage is open and contains $\infty$, and it contains everything outside some compact set $C$. Hence $f^{-1}(K)$ is a closed subset of $C$, and so it is compact.
+1. Which readers answer the order from $0$ to $8$ for the machine $x^3$? Is this machine proper?
+2. The machine $x^3-x$ puts three books at the place $0$. Whose are they? Is that a sign against being proper?
+3. A machine puts the book of $x$ at $x+\frac{1}{x}$, but only readers above $0$ take part. Is there a lowest place on the shelf with a book? Which is it?
 
-This also shows what a proper map is good for. $X^*$ is compact and $Y^*$ is a Hausdorff space, and by 5.2 what is shut in $X^*$ comes out shut in $Y^*$. It follows that **a proper map between such spaces sends closed sets to closed sets**. The arctangent does not do that. It makes the whole line into $(-\tfrac\pi2,\tfrac\pi2)$, and that has lost both its knobs.
-
-## Puzzles
-
-1. The palace opens the room $[4,9]$ of the gate $x\mapsto x^2$. What comes back? Which room of the Small-Maker $x\mapsto\frac1{1+x^2}$ gives the same?
-2. A suitcase goes through two proper gates, one after the other. Is the double gate proper? Try to answer with the button, and then without it.
-3. In a room there is a smaller room, and in that one a smaller one again, and it never stops. Each of them can be packed, none of them is empty, and all are shut. Is there a place that lies in all of them?
-
-::: answers
-**1.** Two pieces, $[-3,-2]$ and $[2,3]$. The Small-Maker gives the same for $[\tfrac1{10},\tfrac15]$. **2.** Yes. Far goes to Far, and then Far goes to Far again. Without the button: a room behind the second gate comes back as a room between the gates, and this comes back as a room before the first one. **3.** Yes. If there were no such place, then each place of the first room would be outside some smaller room. So the outsides of the rooms would be rugs that cover the first room, and a few of them would be enough. But the outsides grow, so the largest of the few would cover everything alone, and the room that belongs to it would be empty.
+::: {.answers}
+**Answers.** 1. The readers from $0$ to $2$. The machine is proper, for far in the east it sends to the far east and far in the west to the far west. 2. Those of $-1$, $0$ and $1$. No, for three people are a compact set, and far away goes far away here too. 3. Yes. Near $0$ the part $\frac1x$ becomes large, and far in the east the part $x$ does. So an order is always answered by a compact piece, and a lowest value exists. It is $2$, for the reader at $1$.
 :::
 
-## Where the story is not quite true
+## History notes
 
-A real machine cannot give back paper that nobody put in. The preimage is not a memory. It is an answer to the question *who would have landed here?*, and the answer depends on which land you ask. Ask only on the sheet, and the sheet comes back.
+**A lowest value that nobody had checked.** Riemann used a method in his thesis of 1851 that looks for a function with the smallest value of a certain quantity. He had learned it in the lectures of Dirichlet and named it after him. Weierstrass showed that nothing guarantees such a smallest value. Many people then began to doubt the methods of Riemann. Weierstrass believed his results all the same and asked his student Schwarz for other proofs. In 1901 Hilbert mended the method.
 
-The button works only in lands with a small tidy world round every house, on both sides of the gate. In other lands, for example in the hat cupboard, the word *proper* still has a meaning, but you have to look at the rooms themselves.
-
-Some books ask for a little more when they say *proper*, and some say *perfect* for something similar. For the lands in this tale they all mean the same.
-
-## On the landing
-
-The coach stood in front of the steps, black and high, with four horses. The coachman had room for one suitcase and one passenger.
-
-"Your toothbrush, Professor," said Alice.
-
-The professor took it out of his pocket. "Somebody had to go and tell them that Topolia doesn't fit," he said. "But it does fit. So there is nothing left for me to say to them." He seemed surprised at it himself. "I believe that I can stay here."
-
-"Besides, you're already in the suitcase," said Oliver. "We all are."
-
-The brown suitcase was put on the empty seat, and Bernard fastened a strap round it. He did this for a long time. The box for the coachman was only a bare board, and it is a long way to the north. Oliver looked at it. Then he ran into the library and came back with the bamboo suitcase.
-
-"It doesn't shut," he said to the coachman. "But it's good for sitting on."
-
-It struck six. The horses pulled, and the coach rolled across the square and up the road, past the clean patch, past the fields, towards the first hills. They watched it as long as there was something to see. After that they watched for a while longer.
-
-"I wonder if we're waving too," said Alice. "In there."
-
-On the steps behind them somebody coughed. It was the postman, with the evening post, and it was one letter with a large blue seal. Bernard opened it carefully.
-
-> *We look forward to the suitcase. One question while it is on its way. If we want to find somebody in it, where do we look? Please send us the directory of Topolia. It may be as thick as you like, but one must be able to count the pages.*
-
-"There are more houses in Topolia than anybody can count," said Oliver.
-
-"I know," said Bernard. "That's a matter for the post office."
-
-But Alice had turned the letter over, as one does with letters from the palace. There was nothing on the back. She turned it round again and held it up to the light from the door. Other people press a ring into the wax. Somebody had pressed a key into this one, a small one, with three teeth and a round hole at the top.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Who was it? · The gymnastics teacher**
-
-Karl Weierstrass left the university without an examination. He had spent four years there on fencing and drinking. After that he became a teacher in small towns. He taught mathematics, but also botany, geography, handwriting and gymnastics. In 1854, when he was 38, he published a paper on Abelian functions. In March of that year the university of Königsberg made him a doctor, and two years later Berlin offered him a professorship. The careful proofs that stand in textbooks today became standard through his lectures there. One of them is the proof of line seven: that there is a highest point.
-
-*Source: MacTutor, "Karl Theodor Wilhelm Weierstrass"; Math3 Handbook, N1, notes to Chapter 6.*
-:::
-
-::: card
-**It really exists · The gate for trains**
-
-In Spain the rails are farther apart than in France. So at the border at Port Bou there is a gate for trains. The train rolls through slowly, at most at 15 kilometres an hour. Rails at the side carry its weight, the wheels are unlocked, two guides push them together, and they are locked again. The passengers stay in their seats. A new train passed through on a test run on 19 May 1969, and from 1 June the *Catalán Talgo* went this way from Barcelona to Geneva. On the way back the same gate pushes the wheels apart again.
-
-*Source: Alberto García Álvarez, "Automatic Track Gauge Changeover for Trains in Spain", 2010.*
-:::
-
-::: links
-**Next tale:** 6.1, *The Endless Directory*. The post office of Topolia, a bookbinder who has had enough, and a list for more houses than anybody can count.
-
-**Look back:** 5.1, *A Thousand Rugs to Cover the World*, where the string lost its knobs. 5.2, *Two People Cannot Be in the Same Place*, for what is caught in the lid. 5.5, *A Small Tidy World round Every House*, where the button comes from. The coach arrives in Chapter 9.
-
-**A postcard from the River That Never Stops:** *"Each of our days has a highest water, because a day has a first and a last moment, and we count both. For all time together we cannot promise you one. Edmund & Sons, River Branch."*
-
-**In the Math3 Handbook:** G1, section 5.6, definition `def:tcpt-proper` and proposition `prop:tcpt-proper-closed`; N5, for the map $z\mapsto z^2$.
-:::
+*Source: J J O'Connor and E F Robertson, "Georg Friedrich Bernhard Riemann" and "Karl Theodor Wilhelm Weierstrass", MacTutor History of Mathematics Archive.*

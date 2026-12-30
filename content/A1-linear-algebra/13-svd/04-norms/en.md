@@ -7,7 +7,7 @@ At the village fair there are prizes for the longest turnip and for the straight
 
 They stood on both sides of a trestle table and did not look at each other. The farmer had brought the machine that had eaten his umbrella. His neighbour had polished the plate of his own until one could shave in it. Between them stood Eleanor. She had once played the piano in large halls, and she could still hear a wrong note through two closed doors. Now she edited the newspaper of Red Roof Village, and on page three she had left a line for the winner, with room for one number.
 
-She compared the two brass plates and began to laugh. On both of them stood a 3, a 4, and two times 0. The farmer's plate said 3 0 / 4 0, and his neighbour's said 0 3 / 4 0. They had quarrelled for a week over the same four numbers.
+She compared the two brass plates and began to laugh. On both of them stood a 3, a 4, and two times 0. The farmer's plate said $\begin{pmatrix}3&0\\4&0\end{pmatrix}$, and his neighbour's said $\begin{pmatrix}0&3\\4&0\end{pmatrix}$. They had quarrelled for a week over the same four numbers.
 
 ## Two machines with the same numbers
 
@@ -21,7 +21,7 @@ It was decided to have three judges, as is the custom with cakes, and they were 
 
 Oliver wanted to see things fly. He took sticks of length $1$, pushed them in at every slant he could think of, and wrote down the longest thing that came out. That was $5$ for the farmer and $4$ for the neighbour. It is the largest singular value. Such a number for the size of a table is called a **norm**, and this one is the **operator norm**. With the farmer's machine no arrow comes out more than $5$ times as long as it went in, and one who builds a shelf behind the machine knows how long it must be.
 
-Professor Abel did not touch the machines. He squared all numbers on the plate, added them, and took the root, just as one finds the length of an arrow. That was $\sqrt{9+16}=5$, and $5$ again for the other plate. This is the **Frobenius norm**. It needs no cross and no dial. But it is not the length of anything that comes out. For the lunch machine 3 0 / 4 5 it gives $\sqrt{50}\approx7.07$, and we know that no arrow of length $1$ gets longer there than $6.71$.
+Professor Abel did not touch the machines. He squared all numbers on the plate, added them, and took the root, just as one finds the length of an arrow. That was $\sqrt{9+16}=5$, and $5$ again for the other plate. This is the **Frobenius norm**. It needs no cross and no dial. But it is not the length of anything that comes out. For the lunch machine $\begin{pmatrix}3&0\\4&5\end{pmatrix}$ it gives $\sqrt{50}\approx7.07$, and we know that no arrow of length $1$ gets longer there than $6.71$.
 
 Alice wanted to know how much was pulled altogether, in all directions, and she added the singular values. That was $5+0$ and $4+3$. This sum is the **nuclear norm**. The farmer's machine and his neighbour's have the same Frobenius norm, but in the first all the strength lies in one direction, and the sum notices this. Take the square of the sum: $(\sigma_1+\sigma_2)^2$ is $\sigma_1^2+\sigma_2^2$, and to this comes $2\sigma_1\sigma_2$. For the farmer that is $25+0$, and for the neighbour $25+24=49$. The extra part is $0$ only if one of the two pulls is $0$. So among machines with the same Frobenius norm the sum is smallest for those with a single player.
 
@@ -59,7 +59,7 @@ Eleanor had three verdicts and one line. "And which of them is right?" she asked
 
 At the fair Oliver had also opened a stall. You put an arrow into his machine, secretly, behind a curtain. He saw only what came out. Then he went the way back, as in the affair of the umbrella, and told you what you had put in. The wrong answer cost him a gingerbread heart.
 
-His machine had the plate 10 0 / 0 0.1. Eleanor put in $(1,0)$, and out came $(10,0)$. But the finest mark on Oliver's ruler was $0.01$, and he slipped by one mark, so he read $(10,0.01)$. A slip of $0.01$ beside a length of $10$ is one part in a thousand. He divided the first number by $10$ and the second by $0.1$, and announced $(1,0.1)$. Now the slip was $0.1$ beside a length of $1$. One part in a thousand had become one part in ten, and Eleanor winced as if somebody had sat down on the keys.
+His machine had the plate $\begin{pmatrix}10&0\\0&0.1\end{pmatrix}$. Eleanor put in $(1,0)$, and out came $(10,0)$. But the finest mark on Oliver's ruler was $0.01$, and he slipped by one mark, so he read $(10,0.01)$. A slip of $0.01$ beside a length of $10$ is one part in a thousand. He divided the first number by $10$ and the second by $0.1$, and announced $(1,0.1)$. Now the slip was $0.1$ beside a length of $1$. One part in a thousand had become one part in ten, and Eleanor winced as if somebody had sat down on the keys.
 
 ![Figure 4. On the way out the slip is hardly visible. On the way back it grows a hundred times against the arrow. The slips are drawn larger than they are, and all else is to scale.](figs/04-en.svg)
 
@@ -95,13 +95,13 @@ Whoever calculates a way back should look at $\kappa$ first. If it is $100$, you
 
 ## Small numbers do no harm
 
-Oliver now distrusted everything small. One machine had the plate 0.1 0 / 0 0.1 and made everything ten times smaller. Its determinant is $0.01$, and it looked as if it might flatten something at any moment. But its two pulls are equal, and so $\kappa=1$. The way back makes the arrow ten times larger and the slip ten times larger too, and the ratio of the two stays the same.
+Oliver now distrusted everything small. One machine had the plate $\begin{pmatrix}0.1&0\\0&0.1\end{pmatrix}$ and made everything ten times smaller. Its determinant is $0.01$, and it looked as if it might flatten something at any moment. But its two pulls are equal, and so $\kappa=1$. The way back makes the arrow ten times larger and the slip ten times larger too, and the ratio of the two stays the same.
 
 The guessing machine, on the other hand, has the determinant $10\cdot0.1=1$, which looks quite safe. The determinant only says what happens to areas, and one large pull can hide a small one there. A table that divides a hundred numbers by ten has a determinant with $99$ zeros after the point before the first $1$ appears, and it is harmless.
 
 ![Figure 6. A small determinant with κ = 1, and a determinant of 1 with κ = 100. The second machine is the dangerous one.](figs/06-en.svg)
 
-There is one more way to see the danger. In the guessing machine it is enough to change the $0.1$ by $0.1$, and the plate says 10 0 / 0 0, which flattens everything. Beside a pull of $10$ this is a change of one part in a hundred, and that is $1/\kappa$.
+There is one more way to see the danger. In the guessing machine it is enough to change the $0.1$ by $0.1$, and the plate says $\begin{pmatrix}10&0\\0&0\end{pmatrix}$, which flattens everything. Beside a pull of $10$ this is a change of one part in a hundred, and that is $1/\kappa$.
 
 ## The road so far
 
@@ -143,7 +143,7 @@ For the last statement, take the neighbour's machine with the pulls $4$ and $3$.
 | Turning | Columns that keep their length 5 | Know that a norm belongs to the machine and not to the paper |
 | Condition number | The tune stays soft, the slip roars | Know how much a relative error can grow |
 | Determinant | An area with a thin side and a long one | Not for this. It gives no warning |
-| Smallest singular value | The change that makes 10 0 / 0 0 of Oliver's plate | Know how far away the nearest flattening machine is |
+| Smallest singular value | The change that makes $\begin{pmatrix}10&0\\0&0\end{pmatrix}$ of Oliver's plate | Know how far away the nearest flattening machine is |
 
 ## Think about it
 

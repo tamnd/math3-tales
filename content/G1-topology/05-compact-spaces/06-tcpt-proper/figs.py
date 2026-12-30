@@ -1,113 +1,247 @@
-"""The pictures of G1 5.6: the rugs of line seven, the handle that is turned back, the button at three gates, the proper gate."""
-from math import pi, sqrt
+"""The seven pictures of G1 5.6: two machines, the knots, the lost place, the valley, the plane and the road."""
+from math import cos, pi, sin
 
-from kit import *
+import kit
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import double, square, third, valley
 
-STONE, WALL, GRASS, ROOM = '#d9d2c3', '#efe7d6', '#dfe6cf', '#a9c4ee'
+GREEN = '#3f8f5b'
+TEXT = {
+    'en': dict(
+        readers='readers', shelf='shelf', machine=('the squaring', 'machine x²'), ordered='the ordered piece', home='their owners', own='the owners of the books', order='order: from', to='to', all='everybody', far='no end',
+        west='far west', east='far east', knot='knot', lost='0 is empty', kept='0 has a book', closed='closed', notclosed='not closed', height='height', house='house', low='lowest: 2 m',
+        piece='no higher than the house', none='no lowest place', disc='order: 0 to 9', place='order: only x = 2', column='the column never ends', full='a disc with its edge',
+        road=[('An order', 'a piece of the shelf'), ('The owners', 'a compact piece?'), ('Every order', 'one proves nothing'),
+              ('The knot', 'far goes far'), ('Closed', 'no place is lost'), ('The valley', 'a lowest place')],
+        titles=['Arrows from the readers -3 to 3 through the squaring machine to the shelf from 0 to 9. The arrows of 1 and -1 meet at 1, those of 2 and -2 at 4, those of 3 and -3 at 9',
+                'The bell curve of the third machine twice. The order from 0.1 to 1 has the owners from -3 to 3, the order from 0 to 1 has all readers as owners',
+                'Rings with knots. The squaring machine sends west and east to the same arc near the knot, the doubling machine sends the west near to 0',
+                'The curve of the doubling machine with an empty place 0 on the shelf, and the curve of the squaring machine with a full place 0',
+                'A valley with a house at height 11, lowest at place 3 and height 2, and beside it the curve of the doubling machine that sinks for ever',
+                'A disc of radius 3 as the owners of the order from 0 to 9, and an endless column as the owners of one place']),
+    'vi': dict(
+        readers='độc giả', shelf='kệ sách', machine=('cỗ máy bình', 'phương x²'), ordered='đoạn phải trả', home='chủ sách', own='chủ của những cuốn sách', order='lệnh trả: từ', to='đến', all='tất cả', far='không dứt',
+        west='tít phía tây', east='tít phía đông', knot='nút thắt', lost='chỗ 0 trống', kept='chỗ 0 có sách', closed='đóng', notclosed='không đóng', height='độ cao', house='nhà', low='thấp nhất: 2 m',
+        piece='ngang hoặc thấp hơn nhà', none='không có chỗ thấp nhất', disc='lệnh trả: từ 0 đến 9', place='lệnh trả: chỉ x = 2', column='cột không bao giờ hết', full='hình tròn có viền',
+        road=[('Một lệnh trả', 'một đoạn kệ'), ('Những người chủ', 'có compact không?'), ('Mọi lệnh trả', 'một lệnh chưa đủ'),
+              ('Nút thắt', 'ở xa thì đi xa'), ('Tập đóng', 'không mất chỗ nào'), ('Thung lũng', 'có chỗ thấp nhất')],
+        titles=['Mũi tên từ các độc giả -3 đến 3 qua cỗ máy bình phương tới đoạn kệ từ 0 đến 9. Mũi tên của 1 và -1 gặp nhau ở 1, của 2 và -2 ở 4, của 3 và -3 ở 9',
+                'Đường cong hình chuông của cỗ máy thứ ba, vẽ hai lần. Trả đoạn từ 0,1 đến 1 thì chủ là -3 đến 3, trả đoạn từ 0 đến 1 thì chủ là tất cả',
+                'Những chiếc vòng có nút thắt. Cỗ máy bình phương gửi tây và đông tới cùng một cung gần nút thắt, cỗ máy lũy thừa gửi phía tây về gần 0',
+                'Đường cong của cỗ máy lũy thừa với chỗ 0 trống trên kệ, và đường cong của cỗ máy bình phương với chỗ 0 có sách',
+                'Thung lũng có ngôi nhà ở độ cao 11, thấp nhất ở chỗ 3 với độ cao 2, bên cạnh là đường cong của cỗ máy lũy thừa tụt mãi',
+                'Hình tròn bán kính 3 là chủ của đoạn từ 0 đến 9, và một cột vô tận là chủ của đúng một chỗ']),
+}
 
-def gate(x, y, c, show='', s=1.0, lamp=None, turn=0):
-    """A gate from the front, as high as a cupboard; (x, y) is the middle of its base. lamp is None, 0 or 1; turn draws the handle turned back."""
-    g = f'<g transform="translate({x} {y}) scale({s})"><rect x="-46" y="-150" width="92" height="150" rx="6" fill="{c}" stroke="{INK}" stroke-width="2.2"/><rect x="-36" y="-92" width="72" height="80" rx="4" fill="#fff" opacity=".22"/>'
-    g += f'<rect x="-30" y="-60" width="60" height="11" rx="4" fill="#2b2a28"/><rect x="-32" y="-138" width="64" height="32" rx="4" fill="#fffdf2" stroke="{INK}" stroke-width="2"/>{text(0, -114.5, show, 23)}'
-    g += line(46, -78, 60, -78, INK, 6)+line(60, -78, 60, -104 if turn else -54, INK, 5)+f'<circle cx="60" cy="{-104 if turn else -54}" r="6" fill="{RED}" stroke="{INK}" stroke-width="1.6"/>'
-    if lamp is not None:
-        if lamp: g += ''.join(f'<circle cx="0" cy="-164" r="{r}" fill="#ffd45e" opacity="{o}"/>' for r, o in ((34, .22), (21, .4)))
-        g += f'<rect x="-7" y="-156" width="14" height="7" fill="{GOLD}" stroke="{INK}" stroke-width="1.4"/><circle cx="0" cy="-164" r="9" fill="{"#fff3a8" if lamp else "#cfcabd"}" stroke="{INK}" stroke-width="1.8"/>'
-    return g+'</g>'
-def button(x, y, r=7):
-    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="#8f7bbd" stroke="{INK}" stroke-width="1.6"/>'+''.join(f'<circle cx="{x+dx*r*.3:.1f}" cy="{y+dy*r*.3:.1f}" r="{r*.15:.1f}" fill="{INK}"/>' for dx in (-1, 1) for dy in (-1, 1))
-def house(x, y, c, s=1.0):
-    return (f'<g transform="translate({x:.1f} {y:.1f}) scale({s})"><rect x="-13" y="-10" width="26" height="20" fill="#fff" stroke="{INK}" stroke-width="1.8"/>'
-            f'<path d="M-17 -9 L0 -25 L17 -9 Z" fill="{c}" stroke="{INK}" stroke-width="1.8" stroke-linejoin="round"/><rect x="-4" y="-2" width="8" height="12" fill="{WOOD}"/></g>')
-def trail(points, c, w, extra=''):
-    return f'<polyline points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in points)}" fill="none" stroke="{c}" stroke-width="{w}" stroke-linejoin="round" stroke-linecap="round" {extra}/>'
-def knob(x, y, r=7): return f'<circle cx="{x}" cy="{y}" r="{r}" fill="{GOLD}" stroke="{INK}" stroke-width="1.8"/>'
 
-# 1. line seven: the edge of the crumpled sheet, and its heights on a string; a rug on the string and all that lands on it
-folds = [(70, 205), (104, 118), (132, 168), (166, 62), (204, 190), (238, 96), (262, 138), (292, 80), (330, 226)]   # height is 240 - y
-X = 640
-rugs = [(238, 170, RED), (190, 118, GOLD), (138, 74, GREEN), (92, 50, BLUE)]                                         # lower end, upper end, as y of the picture
-assert all(a[1] < b[0] for a, b in zip(rugs, rugs[1:], strict=False)) and rugs[0][0] > 226 and rugs[-1][1] < 62      # they overlap and cover the string
-def part(lo, hi):
-    """The pieces of the sheet whose height lies on one rug."""
-    out = []
-    for (x1, y1), (x2, y2) in zip(folds, folds[1:], strict=False):
-        t = sorted((((lo-y1)/(y2-y1)), ((hi-y1)/(y2-y1)))); a, z = max(0, t[0]), min(1, t[1])
-        if a < z: out.append([(x1+a*(x2-x1), y1+a*(y2-y1)), (x1+z*(x2-x1), y1+z*(y2-y1))])
-    return out
-b = [f'<rect y="252" width="760" height="48" fill="{STONE}"/>', line(0, 252, 760, 252, INK, 1.6)]
-for i, (lo, hi, c) in enumerate(rugs):
-    b += [trail(p, c, 15, 'opacity=".38"') for p in part(lo, hi)]
-    b += [f'<rect x="{X-13+(i%2)*4}" y="{hi}" width="22" height="{lo-hi}" rx="9" fill="{c}" opacity=".42"/>']
-b += [trail(folds, INK, 3.2)]
-b += [line(166, 62, 390, 62, INK, 1.3, 'stroke-dasharray="4 5"'), arrow(562, 62, X-24, 62, INK, 1.6, 10), line(330, 226, 390, 226, INK, 1.3, 'stroke-dasharray="4 5"'), arrow(562, 226, X-24, 226, INK, 1.6, 10)]
-b += [gate(462, 262, '#8fa3b5', '', 1.46), line(X, 62, X, 226, INK, 4), knob(X, 62), knob(X, 226)]
-b += [person('alice', 32, 290, 1.0, 1, 20), person('oliver', 716, 290, 1.0, -1, 20)]
-save('1-rugs.svg', 760, 300, b, 'On the left the edge of a crumpled sheet with four colours of rugs on it, each colour in several pieces. A gate in the middle. On the right an upright string with a knob at each end and four rugs of the same colours, each in one piece')
+def minus(v):
+    return str(v).replace('-', '−')
 
-# 2. the handle is turned back: an endless strip of paper
-b = [f'<rect width="760" height="380" fill="{WALL}"/>', f'<rect y="300" width="760" height="80" fill="{STONE}"/>', line(0, 300, 760, 300, INK, 2)]
-b += [f'<rect x="42" y="36" width="112" height="140" fill="#cfe2ee" stroke="{INK}" stroke-width="2.4"/>', line(98, 36, 98, 176, INK, 2), line(42, 100, 154, 100, INK, 2), '<path d="M150 26 C176 80 158 130 182 196 L214 196 C206 130 204 80 208 26 Z" fill="#b9536a" opacity=".85"/>', line(28, 26, 220, 26, WOOD, 6)]
-def paper(p, w=46):
-    """The strip as a band that turns over at each fold."""
-    g = ''
-    for i, ((x1, y1), (x2, y2)) in enumerate(zip(p, p[1:], strict=False)):
-        g += f'<path d="M{x1} {y1} L{x2} {y2} L{x2+w*.32:.0f} {y2+w*.42:.0f} L{x1+w*.32:.0f} {y1+w*.42:.0f} Z" fill="{"#ffffff" if i%2 else "#ece8de"}" stroke="{INK}" stroke-width="1.4" stroke-linejoin="round"/>'
-    return g
-b += [paper([(196, 30), (150, 70), (204, 112), (146, 156), (206, 204), (126, 246), (232, 268)])]
-b += [person('bernard', 262, 350, 1.28, 1, 35), person('officer', 694, 356, 1.28, -1, 12)]
-b += [f'<rect x="616" y="268" width="138" height="12" fill="{WOOD}" stroke="{INK}" stroke-width="1.6"/>']+[line(x, 280, x, 354, WOOD, 8) for x in (626, 744)]
-b += [f'<rect x="{x}" y="{y}" width="38" height="24" fill="#fff" stroke="{INK}" stroke-width="1.4" transform="rotate({r} {x+19} {y+12})"/><circle cx="{x+19}" cy="{y+13}" r="5.5" fill="{BLUE}"/>' for x, y, r in ((618, 245, 0), (622, 226, -7), (714, 246, 4), (618, 208, 6))]
-heap = [(44, 352), (212, 322), (64, 306), (330, 330), (110, 288), (300, 306), (92, 270), (262, 284)]
-b += [paper(heap, 54), paper([(196, 352), (356, 330), (226, 316), (378, 300)], 54), cat(150, 276, .95, INK, 1)]
-b += [f'<path d="M412 278 C388 270 368 330 338 318 L330 344 C372 356 390 312 412 304 Z" fill="#fff" stroke="{INK}" stroke-width="1.5"/>', gate(456, 350, '#8fa3b5', '', 1.25, turn=1)]
-b += [f'<path d="M410 275 L374 262 L374 292 L410 290 Z" fill="#fff" stroke="{INK}" stroke-width="1.5"/>', person('oliver', 570, 370, 1.2, -1, 30), text(456, 207, '0 1', 26)]
-b += [f'<path d="M552 196 A34 34 0 0 0 498 190" fill="none" stroke="{RED}" stroke-width="4"/>', arrow(502, 187, 492, 199, RED, 4, 15)]
-save('2-handle.svg', 760, 380, b, 'A hall. A boy turns the handle of a gate backwards, and an endless white strip of paper runs out of it, lies in a heap and climbs up a curtain. A bearded man stands in the paper, a black cat sits on top, and an officer in a green coat stands at a table with letters')
 
-# 3. the button at three gates; below each of them, what comes back for a room
-b = [f'<rect width="760" height="214" fill="{WALL}"/>', f'<rect y="188" width="760" height="40" fill="{STONE}"/>', line(0, 188, 760, 188, INK, 1.6)]
-xs = (136, 380, 624)
-b += [gate(xs[0], 212, '#8fa3b5', '', .98), gate(xs[1], 212, '#d39a8c', '0', .98), gate(xs[2], 212, '#9db98f', '', .98, 1)]
-b += [text(xs[0]-17, 99, '0', 22), text(xs[0]+2, 101, '7', 22, '#8d8a80'), text(xs[0]+19, 98, '0', 22, '#bdb8aa')]
-b += [f'<path d="M{xs[0]+s*(56+i*9)} {82-i*4} q{s*7} 12 0 24" fill="none" stroke="{RED}" stroke-width="2.6"/>' for s in (-1, 1) for i in (0, 1)]
-b += [button(xs[0], 157, 8), person('officer', 40, 224, .92, 1, 8), person('oliver', 250, 224, .98, 1, 14), button(250+.98*41, 224-.98*89, 6), person('alice', 484, 224, .98, 1, 40), cat(724, 222, .8, INK, -1)]
-b += [f'<path d="M76 {224-.92*92:.0f} L128 154 M76 {230-.92*92:.0f} L128 161" stroke="{INK}" stroke-width="2.4" fill="none"/>']
-for i, x in enumerate(xs):
-    y, r = 330, 88; clip = f'land{i}'
-    b += [f'<clipPath id="{clip}"><rect x="{x-r}" y="{y-r}" width="{2*r}" height="{2*r}" rx="8"/></clipPath><g clip-path="url(#{clip})"><rect x="{x-r}" y="{y-r}" width="{2*r}" height="{2*r}" fill="{GRASS if i != 1 else ROOM}"/>']
-    if i == 0: b += [f'<rect x="{x}" y="{y-r}" width="30" height="{2*r}" fill="{ROOM}"/>', line(x, y-r, x, y+r, BLUE, 2.4), line(x+30, y-r, x+30, y+r, BLUE, 2.4)]
-    if i: b += [f'<circle cx="{x}" cy="{y}" r="46" fill="{GRASS if i == 1 else ROOM}" stroke="{BLUE}" stroke-width="2.4"/>']
-    b += ['</g>', f'<rect x="{x-r}" y="{y-r}" width="{2*r}" height="{2*r}" rx="8" fill="none" stroke="{INK}" stroke-width="2"/>', house(x, y, RED, .62)]
-b += [arrow(xs[0]+15, 330-s*52, xs[0]+15, 330-s*100, BLUE, 4, 14) for s in (-1, 1)]
-b += [arrow(xs[1]+54*cos(radians(a)), 330-54*sin(radians(a)), xs[1]+(116 if a % 90 else 100)*cos(radians(a)), 330-(116 if a % 90 else 100)*sin(radians(a)), BLUE, 4, 14) for a in range(0, 360, 45)]
-save('3-button.svg', 760, 440, b, 'Three gates. At the first the numbers in the window shake and an officer reaches for a button with tongs. The second shows 0. Over the third a lamp shines. Below them three maps: an endless strip, everything outside a circle, and the inside of a circle')
+def machine(t, num):
+    s = Sheet(700, 320)
+    def top(x):
+        return 350 + 62 * x
+    def low(y):
+        return 62 + 58 * y
+    s.rect(14, 98, 672, 116, SAND, INK, 2, r=10)
+    for i, words in enumerate(t['machine']):
+        s.text(26, 126 + 22 * i, words, at='start', bold=True)
+    s.line(20, 60, 680, 60, INK, 3)
+    s.line(20, 260, 680, 260, INK, 3)
+    s.line(top(-3), 60, top(3), 60, ORANGE, 9)
+    s.line(low(0), 260, low(9), 260, ORANGE, 9)
+    for x in range(-3, 4):
+        s.arrow(top(x), 68, low(x * x), 250, BLUE if x > 0 else GREEN if x < 0 else INK, 2)
 
-# 4. the proper gate: a room of radius 9 on the far side, a fence of radius 3 on the near side
-FAR = '#e9b6a0'
-b = []
-for k, (x, r) in enumerate(((168, 66), (592, 84))):
-    b += [f'<rect x="{x-150}" y="16" width="300" height="288" rx="10" fill="{FAR}"/>', f'<circle cx="{x}" cy="166" r="{r}" fill="{ROOM}" stroke="{INK}" stroke-width="2.6"/>']
-    n = 26 if k == 0 else 32
-    b += [line(x+r*cos(2*pi*i/n), 166+r*sin(2*pi*i/n), x+r*cos(2*pi*i/n), 166+r*sin(2*pi*i/n)-9, INK, 2.2) for i in range(n)]
-    b += [f'<circle cx="{x}" cy="42" r="{q}" fill="#ffd45e" opacity="{o}"/>' for q, o in ((24, .35), (15, .5))]+[button(x, 42, 9)]
-    b += [arrow(x+(r+14)*cos(radians(a)), 166-(r+14)*sin(radians(a)), x+(r+(44 if k else 58))*cos(radians(a)), 166-(r+(44 if k else 58))*sin(radians(a)), RED, 3, 12) for a in (0, 45, 135, 180, 225, 270, 315)]
-    u = r/3
-    for (px, py), c in zip(((1.35, .85), (-.35, 2.0), (1.9, -1.1)), (GREEN, BLUE, GOLD), strict=True):
-        if k == 0: b += [house(x+s*px*u, 166-s*py*u, c, .52) for s in (1, -1)]
-        else: b += [house(x+(px*px-py*py)*r/9, 166-2*px*py*r/9, c, .6)]
-    b += [f'<circle cx="{x}" cy="166" r="4" fill="{INK}"/>']
-b += [gate(380, 254, '#9db98f', '', .9, 1), arrow(322, 280, 440, 280, RED, 4, 15), arrow(440, 298, 322, 298, BLUE, 4, 15)]
-b += [text(168+66+15, 158, '3', 20), text(592+84+15, 158, '9', 20), line(168, 166, 168+66, 166, INK, 1.4, 'stroke-dasharray="3 4"'), line(592, 166, 592+84, 166, INK, 1.4, 'stroke-dasharray="3 4"')]
-save('4-proper.svg', 760, 320, b, 'On the left a land with a fence of radius 3 and houses in pairs, on the right a land with a room of radius 9 and one house for each pair. Everything outside is red, with arrows that run to a purple button in a lamp. A gate with a lamp stands between them')
-assert abs(sqrt((1.35**2-.85**2)**2+(2*1.35*.85)**2)-(1.35**2+.85**2)) < 1e-12
+    for x in range(-5, 6):
+        s.line(top(x), 53, top(x), 67, INK, 2)
+        s.text(top(x), 44, minus(x), size=15)
+    for y in range(11):
+        s.line(low(y), 253, low(y), 267, INK, 2)
+        s.text(low(y), 286, str(y), size=15)
+    for x in (top(-3), top(3), low(0), low(9)):
+        s.dot(x, 60 if x in (top(-3), top(3)) else 260, INK, 6)
+    s.text(350, 20, f"{t['readers']}: {t['own']}", bold=True)
+    s.text(350, 312, f"{t['shelf']}: {t['ordered']}", bold=True)
+    return s
 
-# the still picture of the play: the Small-Maker and a room with 0 in it
-U, V, X0, Y0 = 50, 150, 270, 196
-f = lambda x: 1/(1+x*x)
-r = 2.0; top = f(r)
-b = [f'<rect x="10" y="{Y0-V*top:.1f}" width="520" height="{V*top:.1f}" fill="{GOLD}" opacity=".25"/>', line(10, Y0-V*top, 530, Y0-V*top, GOLD, 2), line(10, Y0, 530, Y0, INK, 1.8), line(X0, 22, X0, Y0+6, INK, 1.2)]
-b += [trail([(X0+U*i/20, Y0-V*f(i/20)) for i in range(-104, 105)], RED, 3.4)]+[arrow(X0+s*U*r, Y0, X0+s*262, Y0, BLUE, 7, 18) for s in (-1, 1)]
-b += [line(X0+s*U*r, Y0, X0+s*U*r, Y0-V*top, BLUE, 1.6, 'stroke-dasharray="4 4"') for s in (-1, 1)]+[f'<circle cx="{X0+s*U*r}" cy="{Y0}" r="6" fill="{BLUE}"/>' for s in (-1, 1)]
-b += [text(X0+U*x, Y0+22, str(x).replace('-', '−'), 15) for x in range(-4, 5)]+[text(X0+9, Y0-V-4, '1', 15, INK, 'start')]
-save('play-still.svg', 540, 230, b, 'A curve like a hill over a line. A yellow band at the bottom is the room from 0 to one fifth. The blue part of the line below it goes away without end on both sides')
+
+def bell(t, num):
+    s = Sheet(700, 316)
+    for cx, least in ((180, .1), (525, 0)):
+        base, u, v = 230, 30, 150
+        def at(x, y, cx=cx, base=base, u=u, v=v):
+            return cx + u * x, base - v * y
+        s.rect(cx - 155, base - v, 310, v * (1 - least), ORANGE, opacity=.2)
+        s.line(cx - 155, base, cx + 155, base, INK, 2)
+        s.line(cx, base + 6, cx, base - v - 20, GREY, 1.5)
+        reach = 3 if least else 5.1
+        s.line(at(-reach, 0)[0], base, at(reach, 0)[0], base, ORANGE, 9)
+        s.curve([at(x / 20, third(x / 20)) for x in range(-102, 103)], BLUE, 3)
+        s.line(cx, base - v * least, cx, base - v, ORANGE, 7)
+        s.text(cx + 12, base - v - 10, '1', at='start', size=15)
+        if least:
+            for x in (-3, 3):
+                s.line(at(x, 0)[0], base, at(x, 0)[0], at(x, .1)[1], INK, 2)
+                s.dot(at(x, 0)[0], base, INK, 6)
+        else:
+            s.arrow(cx + 130, base, cx + 166, base, ORANGE, 6, head=15)
+            s.arrow(cx - 130, base, cx - 166, base, ORANGE, 6, head=15)
+        for x in (-3, 0, 3):
+            s.text(at(x, 0)[0], base + 26, minus(x), size=15)
+        s.text(cx - 10, base - v - 10, t['shelf'], at='end', size=15)
+        s.text(cx + 158, base + 26, t['readers'], at='end', size=15)
+        s.text(cx, 28, f"{t['order']} {num(least)} {t['to']} 1", bold=True)
+        s.text(cx, 284, f"{t['home']}: " + (f"−3 {t['to']} 3" if least else t['all']), bold=True)
+        s.text(cx, 306, '' if least else t['far'], size=15)
+    s.line(352, 40, 352, 290, PALE, 1.5)
+    return s
+
+
+def knots(t, num):
+    s = Sheet(700, 330)
+    def place(v, cx, cy, r):
+        x, y = 2 * v / (v * v + 1), (v * v - 1) / (v * v + 1)
+        return cx + r * x, cy - r * y
+    def arc(vs, cx, cy, r, colour, width=10):
+        s.curve([place(v, cx, cy, r) for v in vs], colour, width)
+    far = [2 * 1.06 ** k for k in range(110)]
+    for x0, name, f, west in ((10, 'x²', square, None), (360, '2ˣ', double, True)):
+        a, b, cy, r = x0 + 78, x0 + 252, 160, 60
+        s.text((a + b) / 2, 30, name, bold=True, size=20)
+        for cx, below in ((a, t['readers']), (b, t['shelf'])):
+            s.add(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="{GREY}" stroke-width="3"/>')
+            s.text(cx, 300, below, size=15)
+        arc([-v for v in far], a, cy, r, GREEN)
+        arc(far, a, cy, r, BLUE)
+        if west:
+            arc([f(-v) for v in far if v < 60], b, cy, r, GREEN)
+            arc([f(v) for v in far if v < 60], b, cy, r, BLUE)
+            s.path(f'M{a - 62} {cy - 26}C{a - 70} {cy + 130} {b - 60} {cy + 130} {b - 2} {cy + 76}', 'none', GREEN, 2, 1, 'stroke-dasharray="6 5"')
+            s.arrow(b - 8, cy + 80, b + 4, cy + 71, GREEN, 2)
+            s.text(b + 6, cy + 92, '0', bold=True)
+        else:
+            arc([f(v) for v in far], b, cy, r, BLUE, 14)
+            arc([f(-v) for v in far], b, cy, r, GREEN, 5)
+            s.path(f'M{a - 40} {cy - 58}C{a} {cy - 116} {b - 20} {cy - 116} {b + 12} {cy - 76}', 'none', GREEN, 2, 1, 'stroke-dasharray="6 5"')
+            s.arrow(b + 6, cy - 84, b + 14, cy - 73, GREEN, 2)
+            s.text(b, cy + 82, '0', bold=True)
+        s.arrow(a + 70, cy, b - 70, cy, INK, 2.5)
+        for cx in (a, b):
+            s.dot(cx, cy - r, ORANGE, 10)
+            s.add(f'<circle cx="{cx}" cy="{cy - r}" r="10" fill="none" stroke="{INK}" stroke-width="1.8"/>')
+    s.line(350, 40, 350, 300, PALE, 1.5)
+    for x, colour, word in ((90, GREEN, t['west']), (290, BLUE, t['east']), (490, ORANGE, t['knot'] + ' ∞')):
+        s.rect(x, 314, 24, 10, colour)
+        s.text(x + 32, 324, word, at='start', size=15)
+    return s
+
+
+def edges(t, num):
+    s = Sheet(700, 300)
+    for cx, name, f, reach, full in ((180, '2ˣ', double, (-4.6, 1.75), False), (525, 'x²', square, (-1.85, 1.85), True)):
+        base, u = 230, 48 if full else 34
+        x0 = cx + (0 if full else 70)
+        v = 48
+        def at(x, y, x0=x0, base=base, u=u, v=v):
+            return x0 + u * x, base - v * y
+        s.line(cx - 150, base, cx + 150, base, BLUE, 6)
+        s.arrow(cx + 120, base, cx + 162, base, BLUE, 5, head=14)
+        s.arrow(cx - 120, base, cx - 162, base, BLUE, 5, head=14)
+        s.line(x0, base, x0, 60, ORANGE, 7)
+        s.arrow(x0, 80, x0, 44, ORANGE, 6, head=15)
+        a, b = reach
+        s.curve([at(a + (b - a) * k / 60, f(a + (b - a) * k / 60)) for k in range(61)], INK, 2.5)
+        s.dot(x0, base, ORANGE if full else INK, 9)
+        if not full:
+            s.dot(x0, base, '#fff', 6)
+        s.text(cx, 28, name, bold=True, size=20)
+        s.text(x0, base + 28, t['kept'] if full else t['lost'], bold=True)
+        s.text(x0 - 14, 52, f"{t['shelf']}: " + (t['closed'] if full else t['notclosed']), at='end', size=15, bold=True)
+        s.text(cx - 150, base - 12, t['readers'], at='start', size=15)
+    s.line(352, 40, 352, 280, PALE, 1.5)
+    return s
+
+
+def low(t, num):
+    s = Sheet(700, 330)
+    base, u, v = 280, 42, 17
+    def at(x, y):
+        return 92 + u * x, base - v * y
+    pts = [at(k / 20, valley(k / 20)) for k in range(-11, 132)]
+    s.poly([(pts[0][0], base), *pts, (pts[-1][0], base)], '#cfe0c3', None)
+    s.curve(pts, GREEN, 3.5)
+    s.line(at(-1, 0)[0], base, at(7, 0)[0], base, INK, 2)
+    s.line(at(0, 0)[0], base, at(6, 0)[0], base, ORANGE, 9)
+    s.line(*at(0, 11), *at(6, 11), ORANGE, 2, '6 5')
+    for x in (0, 6):
+        s.dot(at(x, 0)[0], base, INK, 6)
+        s.line(at(x, 0)[0], base, *at(x, 11), GREY, 1.3, '3 5')
+    for x in (0, 3, 6):
+        s.text(at(x, 0)[0], base + 26, str(x), size=15)
+    x, y = at(0, 11)
+    s.poly([(x - 14, y), (x - 14, y - 18), (x, y - 32), (x + 14, y - 18), (x + 14, y)], '#c9566b', INK, 1.8)
+    s.text(x + 22, y - 14, f"{t['house']}: 11 m", at='start', bold=True)
+    x, y = at(3, 2)
+    s.dot(x, y, ORANGE, 7)
+    s.add(kit.person('oliver', x, y - 4, .5, 1, 60))
+    s.text(x, y - 76, t['low'], size=15)
+    s.text(at(3, 0)[0], 324, t['piece'], bold=True)
+    s.line(430, 40, 430, 300, PALE, 1.5)
+    def right(x, y):
+        return 600 + 26 * x, base - 60 * y
+    s.line(448, base, 684, base, INK, 2)
+    s.curve([right(k / 20, double(k / 20)) for k in range(-116, 37)], BLUE, 3.5)
+    for k in (0, -1, -2, -3):
+        x, y = right(k, double(k))
+        s.line(x, base, x, y, GREY, 1.3, '3 5')
+        s.dot(x, y, INK, 4.5)
+    s.arrow(500, base - 26, 452, base - 14, ORANGE, 2.5)
+    s.text(600, base + 26, '0', size=15)
+    s.text(566, 30, '2ˣ', bold=True, size=20)
+    s.text(566, 324, t['none'], bold=True)
+    return s
+
+
+def plane(t, num):
+    s = Sheet(700, 330)
+    for cx in (180, 520):
+        s.rect(cx - 150, 44, 300, 236, SAND, None, opacity=.6)
+        s.line(cx - 150, 162, cx + 150, 162, GREY, 1.3)
+        s.line(cx, 44, cx, 280, GREY, 1.3)
+    cx, u = 180, 30
+    for k in (1, 2):
+        s.ring(cx, 162, u * k, colour=ORANGE, width=1.3, dash='')
+    s.add(f'<circle cx="{cx}" cy="162" r="{3 * u}" fill="{ORANGE}" fill-opacity=".25" stroke="{INK}" stroke-width="3"/>')
+    s.line(cx, 162, cx + 3 * u * cos(-pi / 5), 162 + 3 * u * sin(-pi / 5), INK, 2)
+    s.text(cx + 34, 128, '3', bold=True)
+    s.text(cx, 28, 'x² + y²', bold=True, size=18)
+    s.text(cx, 302, t['disc'], size=15)
+    s.text(cx, 324, t['full'], bold=True)
+    cx = 520
+    x = cx + 2 * u
+    s.line(x, 64, x, 280, ORANGE, 7)
+    s.arrow(x, 70, x, 34, ORANGE, 6, head=15)
+    s.arrow(x, 256, x, 288, ORANGE, 6, head=15)
+    s.dot(x, 162, INK, 7)
+    s.text(x + 14, 184, '2', bold=True)
+    s.text(cx - 40, 28, '(x, y) ↦ x' if t['to'] == 'to' else '(x; y) ↦ x', bold=True, size=18)
+    s.text(cx, 306, t['place'], size=15)
+    s.text(cx, 326, t['column'], bold=True)
+    return s
+
+
+def way(t, num):
+    s = Sheet(700, 210)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    titles = [*t['titles'], ' '.join(a for a, _ in t['road'])]
+    for i, (picture, title) in enumerate(zip((machine, bell, knots, edges, low, plane, way), titles, strict=True), 1):
+        picture(t, num).save(f'{i:02d}', lang, title)
+
+
+both(draw, TEXT)
