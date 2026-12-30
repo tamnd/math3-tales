@@ -50,6 +50,8 @@ if __name__ == '__main__':
     assert (3 - 1) * 1 + (1 - 2) * 2 == 0       # the miss is at a right angle to (1, 2)
     assert near([go(C_BACK, READ)], [SHORTEST]) and near([go(C, SHORTEST)], [NEAREST]) and laws(C, C_BACK)
     assert .2 + 2 * .4 == 1 and round(hypot(*SHORTEST), 2) == .45 and hypot(1, 0) == 1 and hypot(0, .5) == .5
+    # the four laws and the scales: (1, 0) also gives (1, 2), and its shadow on the row space is the shortest answer
+    assert go(C, (1, 0)) == (1, 2) and near([go(mul(C_BACK, C), (1, 0))], [SHORTEST])
     # dust
     assert round(1 / DUST) == 1000000 and round(.01 / DUST) == 10000
     # think about it

@@ -13,7 +13,7 @@ A few of the children were well behaved. If the numbers on the plate read the sa
 
 Alice did not want to feed the machines one arrow after another. On each disc she had drawn a bundle of arrows from the middle to the edge, all of them one hand long, and one hand was her unit. So a disc is all the arrows of length $1$ at once. When it comes out of a machine, you see with one look what the machine does in every direction.
 
-The brass plate can be read before you start. The first column says where the arrow $(1,0)$ goes, and the second column says where the arrow $(0,1)$ goes. All other arrows are mixed from these two, and what comes out is mixed in the same way.
+The brass plate can be read before you start. The first column says where the arrow $(1,0)$ goes, and the second column says where the arrow $(0,1)$ goes. All other arrows are mixed from these two, and what comes out is mixed in the same way, as in the shed of chapter 3: two steps right and one step up go in, so two of the first answer and one of the second come out.
 
 ![Figure 1. One disc and the four machines of the table, all at the same scale. The orange arrow is the first column of the plate, the blue arrow the second.](figs/01-en.svg)
 
@@ -116,7 +116,9 @@ Here $A^{\mathsf T}$ is $A$ with its rows and columns exchanged, and each number
 
 ![Figure 6. The way on paper. The table of squared lengths is symmetric, and its axes are the special cross.](figs/06-en.svg)
 
-A symmetric table has axes at right angles. Here they are $(1,1)$ and $(-1,1)$, the same $45$ degrees as before, and their eigenvalues are $45$ and $5$. These are squared lengths, so we take the roots:
+A symmetric table has axes at right angles, as chapter 12 showed. Here they are $(1,1)$ and $(-1,1)$, the same $45$ degrees as before. You can check it: the table sends $(1,1)$ to $(45,45)$ and $(-1,1)$ to $(-5,5)$, so the eigenvalues are $45$ and $5$.
+
+What do these two numbers have to do with the loaf? Cut the first axis to length $1$, which gives about $(0.707,0.707)$, and put it into the line of the professor. The result is $12.5+20+12.5=45$. So the eigenvalue is the squared length of the arm that comes out. The second axis gives $12.5-20+12.5=5$. The right angle is there too: the machine sends $(1,1)$ to $(3,9)$ and $(-1,1)$ to $(-3,1)$, and their dot product is $-9+9=0$. Only the roots are missing:
 
 $$\sigma_1=\sqrt{45}\approx6.71,\qquad\sigma_2=\sqrt5\approx2.24$$
 

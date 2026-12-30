@@ -55,7 +55,7 @@ Ten pieces fitted into the half hour. The last line is there as a warning. With 
 
 ## Why so few are enough
 
-Why should ten pieces do, where $120$ would be needed for the exact picture? It is because a photograph repeats itself. Look at any row and then at the row below it. They are nearly the same. In the sky they differ by a trifle, and a wall is a wall from top to bottom. If two rows are exactly equal, the second one needs no new piece at all, and if they are nearly equal, a light piece is enough. So the weights fall fast. In this photograph they begin with $24439$, $2076$, $1707$, and the tenth is $605$.
+Why should ten pieces do, where $120$ would be needed for the exact picture? It is because a photograph repeats itself. Look at any row and then at the row below it. They are nearly the same. In the sky they differ by a trifle, and a wall is a wall from top to bottom. If two rows are exactly equal, the second one needs no new piece at all, and if they are nearly equal, a light piece is enough. So the weights fall fast. If each strip is cut to length $1$ as an arrow, the weights are the singular values of the table. In this photograph they begin with $24439$, $2076$, $1707$, and the tenth is $605$.
 
 It does not work for every picture. Eleanor had slipped on the beach that morning and photographed the sand by mistake, and in the sand each grain has a brightness of its own. No row knows anything about the next. The first piece gives the average grey, and after it the weights hardly fall. They are $17652$, $1714$, $1666$, and the tenth is still $1483$.
 

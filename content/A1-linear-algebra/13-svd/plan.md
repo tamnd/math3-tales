@@ -17,20 +17,20 @@ The machine with the numbers 3 and 0, 4 and 5 is the running example. Its singul
 | 13.2 | Each matrix is a turn, a stretch along the axes and a turn | Each machine needs a design of its own | Three simple machines on wheels replace the shed |
 | 13.2 | The first turn puts the special cross on the axes, although a circle does not show it | The first machine is idle, because a turned circle looks the same | Oliver takes it out. The bread is right, and the drawing of the cat is wrong |
 | 13.2 | The order counts, and the formula is read from right to left | Machines can stand in any order | One arrow goes through, with a table of each step |
-| 13.2 | V comes from the cross that goes in, and U from the cross that comes out, divided by its lengths | U and V can be found one without the other | Alice paints the ends of the cross |
+| 13.2 | V comes from the cross that goes in, and U from the cross that comes out, divided by its lengths | U and V can be found one without the other | The three steps that set the machines for any plate |
 | 13.2 | It works for each matrix, also if two numbers go in and three come out | Only square machines can come apart | A flat drawing goes in, and a tilted plate in the room comes out |
-| 13.2 | A turn can have a mirror, and the pieces are not the only ones possible: signs go in pairs, and equal stretches leave a choice | There is one correct answer | Two children find two answers, and both machines work |
+| 13.2 | A turn can have a mirror, and the pieces are not the only ones possible: signs go in pairs, and equal stretches leave a choice | There is one correct answer | A guest wants all letters turned over, and Oliver finds a second way to turn by a right angle |
 | 13.3 | Rank is the number of positive singular values | A machine with four numbers has two good directions | The umbrella that goes in upright and does not come out |
 | 13.3 | The columns of V and U are bases of the four subspaces | What does not come out is still in the machine | Oliver waits with a basket on the side where nothing can come out |
 | 13.3 | A matrix is a sum of machines of rank one: measure, multiply, send | A machine is one indivisible thing | The machine as a band of players who play together, in tables that add up |
-| 13.3 | The area is multiplied by the product of the singular values | A big number in the table means a big area | A row of small squares |
-| 13.3 | The inverse goes backwards with 1/σ, and what was pulled least must be pulled most | The way back is as gentle as the way in | The blueprint read from the last page |
-| 13.3 | The decomposition does not say what happens after a hundred steps | One plan answers each question | A note on the edge of the blueprint: ask chapter 8 |
+| 13.3 | The area is multiplied by the product of the singular values | A big number in the table means a big area | A square of area 1 becomes a slanted figure of area 15, and the farmer's machine makes a line of it |
+| 13.3 | The inverse goes backwards with 1/σ, and what was pulled least must be pulled most | The way back is as gentle as the way in | Shoes come off before socks: the three machines in the opposite order |
+| 13.3 | The decomposition does not say what happens after a hundred steps | One plan answers each question | The loaf goes through twice and is 41.2 long, not 45 |
 | 13.4 | The operator norm is the largest singular value | Stronger has one meaning | Two machines at the fair, three judges, and a newspaper with room for one number |
 | 13.4 | The Frobenius norm adds all squares, and a turn does not change it | Turning the paper changes the strength | The judge who weighs all numbers |
 | 13.4 | The nuclear norm is the sum of the singular values. Choose the measure by the question | The judges must agree | Three verdicts, and each is right |
 | 13.4 | The condition number is the largest value divided by the smallest. It says how much a relative error can grow on the way back | A weak machine is a dangerous one | Eleanor hears one wrong note, and the way back makes it a hundred times as loud |
-| 13.4 | Smaller numbers everywhere do not make it worse, so a small determinant is no warning | A determinant near 0 is a warning | The determinant with a hundred zeros |
+| 13.4 | Smaller numbers everywhere do not make it worse, so a small determinant is no warning | A determinant near 0 is a warning | A tin soldier who becomes ten times smaller without harm |
 | 13.4 | The smallest singular value is the distance to the nearest machine that flattens | Ruin is far away | One stroke of a file |
 | 13.5 | What a machine makes 0 cannot come back | There is a way back for everything | A ball of clay goes into the press, and three owners want the disc |
 | 13.5 | The pseudoinverse turns back what is alive and leaves 0 for the rest | Division by 0 needs a trick | The honest return machine |
@@ -38,17 +38,19 @@ The machine with the numbers 3 and 0, 4 and 5 is the running example. Its singul
 | 13.5 | If there is no answer, it takes the nearest, and then the shortest | No answer means no use | Two scales that contradict each other |
 | 13.5 | There and back is a projection and not the identity. Four laws make the pseudoinverse the only one | There and back changes nothing | The disc goes back and forth and stays a disc |
 | 13.5 | A tiny singular value is worse than 0. A threshold makes it 0 | Tiny and zero are nearly the same | A speck of dust becomes a mountain |
-| 13.6 | The pieces have weights, and one can keep the first k | The largest numbers in the table are the important ones | A thick atlas, a small bag, and Oliver who keeps the pages with the baker |
-| 13.6 | The cost is k times rows plus columns plus 1 | Pieces are always cheaper | The bag is filled |
+| 13.6 | The pieces have weights, and one can keep the first k | The largest numbers in the table are the important ones | The Tidy Valley, a bag for forty numbers, and Oliver who packs the five rows with the baker |
+| 13.6 | The cost is k times rows plus columns plus 1 | Pieces are always cheaper | Two pieces fit into the bag, and four cost more than the whole map |
 | 13.6 | The error is the next singular value, or the root of the sum of the squares that are left out | One must look at each cell to know the error | A row of weights |
 | 13.6 | No other table of rank k is nearer | Somebody cleverer could do better | Each table of rank one is deaf in one direction |
-| 13.6 | It fails if the values fall slowly, if two are equal, and if the small thing is the important one | Small means unimportant | The footbridge that is on no small map |
+| 13.6 | It fails if the values fall slowly, if two are equal, and if the small thing is the important one | Small means unimportant | The pond at 7 metres that the small map does not show |
 | 13.7 | A photograph is a matrix, and a piece is a column times a row | A picture has nothing to do with machines | Eleanor's photograph from the north hill, and a telegraph clerk who counts numbers |
 | 13.7 | With k pieces one sends k times rows plus columns plus 1 numbers. Above a limit it costs more | More pieces are always good business | The bill of the clerk |
 | 13.7 | It works because rows look like other rows, and the values fall fast | It works for each picture | The town, and beside it a page of noise |
 | 13.7 | What is slanted and small comes last | The best picture is the best for the eye | The cord of the kite |
-| 13.7 | Values outside the range must be cut, and colour is three tables | The sum is a photograph again without more work | A roof that is brighter than white |
+| 13.7 | Values outside the range must be cut, and colour is three tables | The sum is a photograph again without more work | A lighthouse with the brightness 291 |
 | 13.7 | JPEG uses fixed waves in small squares. Best is best only for one measure | The best theorem gives the best file | The clerk has another form |
+| 13.8 | One cross stays square, also on a shirt | The special cross belongs to the shirt | The clerk's Sunday: a shirt, a glass and two people who pull |
+| 13.8 | The smallest number of pieces is the rank | A letter with fewer strokes needs fewer pieces | Letters laid with beans: L, H, X and N |
 
 ## The joints
 

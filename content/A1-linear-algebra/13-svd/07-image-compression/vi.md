@@ -52,7 +52,7 @@ Nửa giờ thì vừa cho mười mảnh. Dòng cuối ghi ra để nhắc nhau
 
 ## Vì sao ít mảnh mà đủ
 
-Muốn đúng từng điểm ảnh thì phải có $120$ mảnh, vậy sao chỉ mười mảnh đã xem được? Vì một tấm ảnh hay lặp lại chính mình. Hãy nhìn một hàng bất kỳ rồi nhìn hàng ngay bên dưới. Hai hàng gần như giống hệt nhau. Trên trời chúng chỉ khác nhau chút xíu, còn bức tường thì từ trên xuống dưới vẫn là bức tường. Nếu hai hàng bằng nhau hoàn toàn thì hàng thứ hai không cần thêm mảnh nào, còn nếu chỉ gần bằng nhau thì thêm một mảnh nhẹ là đủ. Vì thế trọng số giảm rất nhanh. Ở tấm ảnh này, ba trọng số đầu là $24439$, $2076$, $1707$, đến mảnh thứ mười chỉ còn $605$.
+Muốn đúng từng điểm ảnh thì phải có $120$ mảnh, vậy sao chỉ mười mảnh đã xem được? Vì một tấm ảnh hay lặp lại chính mình. Hãy nhìn một hàng bất kỳ rồi nhìn hàng ngay bên dưới. Hai hàng gần như giống hệt nhau. Trên trời chúng chỉ khác nhau chút xíu, còn bức tường thì từ trên xuống dưới vẫn là bức tường. Nếu hai hàng bằng nhau hoàn toàn thì hàng thứ hai không cần thêm mảnh nào, còn nếu chỉ gần bằng nhau thì thêm một mảnh nhẹ là đủ. Vì thế trọng số giảm rất nhanh. Nếu rút mỗi dải về độ dài $1$ như một mũi tên thì trọng số chính là giá trị kỳ dị của bảng. Ở tấm ảnh này, ba trọng số đầu là $24439$, $2076$, $1707$, đến mảnh thứ mười chỉ còn $605$.
 
 Không phải ảnh nào cũng được như vậy. Sáng hôm ấy cô Eleanor trượt chân ngoài bãi biển và bấm nhầm một tấm toàn cát, mà trong cát thì mỗi hạt sáng một kiểu. Hàng trên chẳng cho biết gì về hàng dưới. Mảnh thứ nhất cho màu xám trung bình, còn sau đó trọng số gần như không giảm: $17652$, $1714$, $1666$, đến mảnh thứ mười vẫn còn $1483$.
 
@@ -128,7 +128,7 @@ Phân tích giá trị kỳ dị thì giống như ông thợ may, đo riêng ch
 
 Rốt cuộc tờ báo lớn cũng in tấm ảnh, có đủ diều và dây diều. Bên dưới có dòng chữ nhỏ cho biết không hề có đám cháy nào. Cô Eleanor cắt ra, treo trong nhà kho gạch đỏ, giữa mấy cỗ máy. Mèo Euclid ngắm rất lâu, nhất là chỗ mặt biển, nơi có thể đoán là có cá.
 
-Anh điện báo viên cất giữ cả $5624$ con số, và khá tự hào về chúng. Anh chỉ còn muốn biết một điều. Anh không có máy ảnh, không có cỗ máy bằng đồng, cũng không quen giáo sư nào khác. Nhưng anh có một cái bàn bếp, một cái kéo, và chủ nhật được nghỉ. Ở nhà có tự làm thử những chuyện này được không?
+Anh điện báo viên cất giữ cả $5624$ con số, và khá tự hào về chúng. Anh chỉ còn muốn biết một điều. Anh không có máy ảnh, không có cỗ máy bằng đồng, cũng chẳng có ông giáo sư nào trong nhà. Nhưng anh có một cái bàn bếp, một cái kéo, và chủ nhật được nghỉ. Ở nhà có tự làm thử những chuyện này được không?
 
 ## Bí mật toán học
 

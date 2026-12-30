@@ -21,7 +21,7 @@ Cho một cái đĩa tròn vào cỗ máy, ta nhận được hình elip. Nếu 
 Làm trên giấy: cỗ máy có 3 và 0, 4 và 5 đưa mũi tên $(x;\,y)$ đến $(3x;\,4x+5y)$. Lần lượt cho ba chữ thập đi qua: $(1;\,0)$ và $(0;\,1)$, rồi $(0{,}8;\,0{,}6)$ và $(-0{,}6;\,0{,}8)$, sau cùng là $(0{,}6;\,0{,}8)$ và $(-0{,}8;\,0{,}6)$. Với hai mũi tên đi ra, nhân hai số thứ nhất với nhau, nhân hai số thứ hai với nhau rồi cộng lại. Đó là phép thử góc vuông ở Chương 10. Bạn sẽ được $20$, rồi $5{,}6$, rồi $-5{,}6$. Lớn hơn 0 là góc còn hẹp, nhỏ hơn 0 là góc đã quá rộng. Vậy chỗ vuông nằm giữa hai chữ thập sau. Ở đâu nhỉ?
 :::
 
-Anh điện báo viên ghi: *20, hẹp. 5,6, vẫn hẹp. −5,6, rộng quá.* Con số ấy thay đổi từ từ chứ không nhảy cóc, nên ở giữa hai chữ thập sau thế nào cũng có lúc nó bằng 0. Đây không phải chuyện may rủi. Xoay hết một góc vuông thì chữ thập lại nằm đúng chỗ cũ, chỉ có một cánh quay ngược, và con số từ $20$ thành $-20$. Với cỗ máy nào loại này cũng vậy, nó phải đổi dấu, và muốn đổi dấu thì phải đi qua 0.
+Anh điện báo viên ghi: *20, hẹp. 5,6, vẫn hẹp. −5,6, rộng quá.* Con số ấy thay đổi từ từ chứ không nhảy cóc, nên ở giữa hai chữ thập sau thế nào cũng có lúc nó bằng 0. Đây không phải chuyện may rủi. Xoay hết một góc vuông thì chữ thập lại nằm đúng chỗ cũ, chỉ có một cánh quay ngược, và con số từ $20$ thành $-20$. Với mọi cỗ máy bốn con số, cứ xoay một góc vuông là con số này đổi dấu. Nếu ban đầu nó chưa bằng 0 thì muốn đổi dấu nó phải đi qua 0.
 
 ### Thí nghiệm thứ hai: chiếc áo thun
 
@@ -99,7 +99,7 @@ Anh điện báo viên xếp tên mình bằng đậu. Hết mười một mản
 | Ba chuẩn (13.4) | Một mũi tên, mọi con số, mọi nhạc công | Nói cỗ máy mạnh đến đâu, tùy theo câu hỏi |
 | Số điều kiện (13.4) | Nốt sai gầm lên | Biết một sai số nhỏ có thể lớn đến đâu |
 | Giả nghịch đảo (13.5) | Cái đĩa quay về vẫn là cái đĩa | Trở về xa nhất có thể, rồi dừng ở đó |
-| $k$ mảnh đầu tiên (13.6) | Năm mảnh trong cái túi | Giữ bản tóm tắt tốt nhất của một bảng số |
+| $k$ mảnh đầu tiên (13.6) | Hai mảnh trong cái túi nhỏ | Giữ bản tóm tắt tốt nhất của một bảng số |
 | Điều phép đo không thấy (13.6, 13.7) | Cái ao và con diều | Hỏi xem bảng số dùng để làm gì |
 
 ::: {.verse}

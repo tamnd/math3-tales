@@ -82,7 +82,7 @@ This does not mean that there are three apples in each basket. Perhaps there are
 
 It can also be the other way round, and there is no answer at all. The greengrocer weighed one small pear and two large ones, and the scale said $3$. Then he weighed two small ones and four large ones on another scale, exactly twice as much, and that scale said $1$. If $x$ is the weight of a small pear and $y$ of a large one, then $x+2y=3$ and $2x+4y=1$, and no pears in the world weigh that.
 
-The table is 1 2 / 2 4, and all that can come out of it lies on the line through $(1,2)$. The scales said $(3,1)$, which is beside the line. So one goes to the nearest place on the line, as in the chapter on right angles, and that is $(1,2)$.
+The table is 1 2 / 2 4, and all that can come out of it lies on the line through $(1,2)$. The scales said $(3,1)$, which is beside the line. So one goes to the nearest place on the line, as in chapter 10, and that is $(1,2)$.
 
 | What one believes | Then the scales should have said | They said | The miss |
 |---|---|---|---|
@@ -118,7 +118,9 @@ The schoolmaster asked what would happen if he pressed the returned disc a secon
 
 ![Figure 7. There and back once makes a disc of the ball. There and back again changes nothing.](figs/07-en.svg)
 
-Could somebody else build another honest machine? No, if it obeys four laws. There, back and there again must be the same as there. Back, there and back again must be the same as back. And both round trips must throw straight, at a right angle, and not at a slant. Then the round trips can only be the two straight shadows, one on the row space and one on the column space. So the way back is settled for everything on the column space, and what lies beside it has the shadow $0$ and gets the answer $0$. Nothing is left to choose.
+Could somebody else build another honest machine? No, if it obeys four laws. There, back and there again must be the same as there. Back, there and back again must be the same as back. And both round trips must throw straight, at a right angle, and not at a slant.
+
+Try it with the two scales. The reading $(3,1)$ goes back and there again, and it must land on its straight shadow, $(1,2)$. By the second law, the way back from $(3,1)$ is then the same as the way back from $(1,2)$. So the answer for $(1,2)$ is all that we need. The weights $(1,0)$ give $(1,2)$, and so do $(0.2,0.4)$ and many others. The other round trip must throw all of them straight on the row space, the line through $(1,2)$ on the side of the pears, and there they all meet in $(0.2,0.4)$. The answer is settled before anybody builds the machine. For other tables the reason is the same.
 
 ## A speck of dust
 

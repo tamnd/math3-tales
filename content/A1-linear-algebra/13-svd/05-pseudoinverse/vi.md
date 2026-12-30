@@ -79,7 +79,7 @@ Như thế không có nghĩa là mỗi giỏ đúng ba quả. Có khi cả sáu 
 
 Cũng có khi ngược lại, chẳng có đáp số nào. Bác bán rau cân một quả lê nhỏ với hai quả lê to, cái cân chỉ $3$. Rồi bác lấy đúng gấp đôi, hai quả nhỏ với bốn quả to, đặt lên một cái cân khác, thì cân này chỉ $1$. Gọi $x$ là cân nặng của quả nhỏ, $y$ là cân nặng của quả to thì $x+2y=3$ và $2x+4y=1$. Trên đời không có quả lê nào như vậy.
 
-Tấm biển là 1 2 / 2 4, và những gì có thể đi ra từ đó đều nằm trên đường thẳng qua $(1;2)$. Hai cái cân lại nói $(3;1)$, một điểm nằm ngoài đường thẳng. Vậy ta đi đến điểm gần nhất trên đường thẳng, như trong chương về những góc vuông, và đó là $(1;2)$.
+Tấm biển là 1 2 / 2 4, và những gì có thể đi ra từ đó đều nằm trên đường thẳng qua $(1;2)$. Hai cái cân lại nói $(3;1)$, một điểm nằm ngoài đường thẳng. Vậy ta đi đến điểm gần nhất trên đường thẳng, như ở chương 10, và đó là $(1;2)$.
 
 | Tin vào | Đáng lẽ hai cân phải chỉ | Hai cân đã chỉ | Độ lệch |
 |---|---|---|---|
@@ -115,7 +115,9 @@ Thầy giáo hỏi: nếu đem cái đĩa vừa nhận về ép thêm lần nữ
 
 ![Hình 7. Đi rồi về một lần, quả cầu thành cái đĩa. Đi rồi về lần nữa thì không có gì khác.](figs/07-vi.svg)
 
-Có ai làm được một cỗ máy thật thà khác không? Không, nếu nó tuân theo bốn luật. Đi, về rồi lại đi thì phải giống như đi một lần. Về, đi rồi lại về thì phải giống như về một lần. Và cả hai chuyến khứ hồi đều phải chiếu vuông góc, không được chiếu xiên. Khi ấy hai chuyến khứ hồi chỉ có thể là hai phép chiếu vuông góc, một xuống không gian hàng, một xuống không gian cột. Với mọi thứ nằm trong không gian cột, đường về đã được định sẵn. Phần vuông góc với không gian cột thì có hình chiếu bằng $0$ nên câu trả lời cũng là $0$. Chẳng còn chỗ nào để chọn khác đi.
+Có ai làm được một cỗ máy thật thà khác không? Không, nếu nó tuân theo bốn luật. Đi, về rồi lại đi thì phải giống như đi một lần. Về, đi rồi lại về thì phải giống như về một lần. Và cả hai chuyến khứ hồi đều phải chiếu vuông góc, không được chiếu xiên.
+
+Cứ thử với hai cái cân. Số đo $(3;1)$ đi về rồi lại đi thì phải rơi đúng vào hình chiếu vuông góc của nó là $(1;2)$. Theo luật thứ hai, đường về từ $(3;1)$ khi ấy cũng giống như đường về từ $(1;2)$. Vậy chỉ cần biết câu trả lời cho $(1;2)$. Cặp cân nặng $(1;0)$ cho ra $(1;2)$, cặp $(0{,}2;0{,}4)$ cũng thế, và còn nhiều cặp khác nữa. Chuyến khứ hồi kia phải chiếu vuông góc tất cả các cặp ấy xuống không gian hàng, ở đây là đường thẳng qua $(1;2)$ phía những quả lê, và chúng gặp nhau tại $(0{,}2;0{,}4)$. Chưa ai đóng máy mà câu trả lời đã được định sẵn. Với các tấm biển khác, lý do cũng như vậy.
 
 ## Một hạt bụi
 

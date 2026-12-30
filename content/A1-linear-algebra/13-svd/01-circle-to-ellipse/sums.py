@@ -59,6 +59,11 @@ if __name__ == '__main__':
     assert isclose(TABLE[0][3] + TABLE[-1][3], 180)
     assert gram(A) == ((25, 20), (20, 25))
     assert go(gram(A), (1, 1)) == (45, 45) and go(gram(A), (-1, 1)) == (-5, 5)
+    assert go(A, (1, 1)) == (3, 9) and go(A, (-1, 1)) == (-3, 1) and dot((3, 9), (-3, 1)) == 0
+    for x, value in ((sqrt(0.5), 45), (-sqrt(0.5), 5)):
+        y = sqrt(0.5)
+        assert isclose(25 * x * x + 40 * x * y + 25 * y * y, value)
+    assert go(A, (2, 1)) == (6, 13)
     assert isclose(S1, sqrt(45)) and isclose(S2, sqrt(5)) and isclose(S1, 3 * S2)
     assert (round(S1, 2), round(S2, 2)) == (6.71, 2.24)
     longest = max(hypot(*go(A, (cos(i * pi / 1800), sin(i * pi / 1800)))) for i in range(3600))

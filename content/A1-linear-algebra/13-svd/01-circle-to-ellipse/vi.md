@@ -13,7 +13,7 @@ Trong lũ nhỏ có vài đứa rất ngoan. Nếu bảng số trên biển đ�
 
 Alice không muốn đút từng mũi tên một. Trên mỗi hình tròn cô vẽ sẵn một chùm mũi tên từ tâm ra đến mép, mũi nào cũng dài đúng một gang tay, và cô lấy gang tay làm đơn vị. Thế là một miếng bìa chứa cùng lúc mọi mũi tên dài $1$. Nó chui ra khỏi máy, liếc một cái là biết máy đã làm gì theo mọi hướng.
 
-Tấm biển thì đọc được từ trước khi chạy máy. Cột thứ nhất cho biết mũi tên $(1;0)$ đi đến đâu, cột thứ hai cho biết mũi tên $(0;1)$ đi đến đâu. Mọi mũi tên khác đều pha từ hai mũi tên này, và ở khe sau, chúng cũng được pha theo đúng tỉ lệ ấy.
+Tấm biển thì đọc được từ trước khi chạy máy. Cột thứ nhất cho biết mũi tên $(1;0)$ đi đến đâu, cột thứ hai cho biết mũi tên $(0;1)$ đi đến đâu. Mọi mũi tên khác đều pha từ hai mũi tên này, và ở khe sau, chúng cũng được pha theo đúng tỉ lệ ấy, như ở chương 3: cho vào hai bước sang phải với một bước lên trên thì nhận được hai lần kết quả thứ nhất cộng một lần kết quả thứ hai.
 
 ![Hình 1. Một hình tròn và bốn cỗ máy trong bảng, vẽ cùng một tỉ lệ. Mũi tên cam là cột thứ nhất của tấm biển, mũi tên xanh là cột thứ hai.](figs/01-vi.svg)
 
@@ -115,7 +115,9 @@ $$A^{\mathsf T}A=\begin{pmatrix}25&20\\20&25\end{pmatrix}$$
 
 ![Hình 6. Cách làm trên giấy. Bảng bình phương độ dài là ma trận đối xứng, và trục của nó chính là chữ thập đặc biệt.](figs/06-vi.svg)
 
-Đã đối xứng thì có trục vuông góc. Ở đây hai trục là $(1;1)$ và $(-1;1)$, đúng góc $45$ độ lúc nãy, còn hai giá trị riêng là $45$ và $5$. Chúng là bình phương độ dài, nên phải lấy căn:
+Đã đối xứng thì có trục vuông góc, chương 12 đã cho thấy điều đó. Ở đây hai trục là $(1;1)$ và $(-1;1)$, đúng góc $45$ độ lúc nãy. Có thể thử lại ngay: bảng này đưa $(1;1)$ đến $(45;45)$ và đưa $(-1;1)$ đến $(-5;5)$, vậy hai giá trị riêng là $45$ và $5$.
+
+Hai số ấy thì liên quan gì đến ổ bánh? Rút trục thứ nhất về độ dài $1$, được khoảng $(0{,}707;0{,}707)$, rồi thay vào dòng giáo sư vừa viết. Kết quả là $12{,}5+20+12{,}5=45$. Thì ra giá trị riêng chính là bình phương độ dài của cánh đi ra. Trục thứ hai cho $12{,}5-20+12{,}5=5$. Góc vuông cũng có đủ: máy đưa $(1;1)$ đến $(3;9)$, đưa $(-1;1)$ đến $(-3;1)$, và tích vô hướng của chúng là $-9+9=0$. Chỉ còn việc lấy căn:
 
 $$\sigma_1=\sqrt{45}\approx6{,}71,\qquad\sigma_2=\sqrt5\approx2{,}24$$
 
