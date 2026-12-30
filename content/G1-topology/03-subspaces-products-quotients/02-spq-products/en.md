@@ -23,13 +23,13 @@ Two animals and two strings are a lot to keep an eye on. So Alice drew the two s
 
 ## Two strips cross
 
-What should count as open in the square? The least that we can ask for is that the shadows are honest, that is, continuous. Continuous means that the points which land in an open set are an open set themselves. So take a neighbourhood $U$ on the string of the ant. The dots whose ant is in $U$, wherever the ladybird may be, form an upright strip, and we must call this strip open. In the same way, each neighbourhood $V$ of the ladybird makes a level strip.
+What should count as open in the square? When the dot glides without a jump, neither animal may jump, so the least that we can ask for is that both shadows are continuous. That means: the points which land in an open set are an open set themselves. So take a neighbourhood $U$ on the string of the ant. The dots whose ant is in $U$, wherever the ladybird may be, form an upright strip, and we must call this strip open. In the same way, each neighbourhood $V$ of the ladybird makes a level strip.
 
 Now the rules of a topology do the rest. Where two open sets cross, there is an open set. An upright strip and a level strip cross in a rectangle, $U\times V$. The weaver does it just like this, with one thread up and one thread across.
 
 ![Figure 3. The strip over U and the strip beside V cross in the open rectangle U × V. The dashed edges do not belong to it.](figs/03-en.svg)
 
-And a union of open sets is open, so all unions of rectangles have to go on the list. There we may stop, because these unions already obey the rules: two rectangles cross in a rectangle again. This list is the **product topology**. It is the shortest list with honest shadows. Nobody has to learn it by heart, because it is what the two strips force on us.
+And a union of open sets is open, so all unions of rectangles have to go on the list. There we may stop, because these unions already obey the rules. Unions of unions are unions. And two unions cross in the places where a rectangle of the one meets a rectangle of the other, each of which is a rectangle again. This list is the **product topology**. It is the shortest list for which both shadows are continuous. Nobody has to learn it by heart, because it is what the two strips force on us.
 
 It is a common mistake to think that every open set of the square is such a rectangle. The rectangles are only the bricks. Take a round pond without its edge. Oliver wanted to fill it with rectangular bricks, and he laid the largest square that would go in. It covered about 64 hundredths of the pond. He filled the gaps with smaller squares and the new gaps with still smaller ones. No finite number of bricks will ever do it, because there is always a thin gap somewhere along the round edge. But an open set may be a union of as many bricks as you like. Each single point of the pond is a little way from the edge, so there is a brick round it that fits. All these bricks together are the pond.
 
@@ -50,7 +50,7 @@ You can see the same thing in a world so small that it fits on a cone. It has tw
 
 ## Watching one animal with each eye
 
-What is the use of all this? Suppose that both animals walk about, and the dot walks about in the square. Is the dot moving without jumps? You need not look at the dot at all. Look at the ant with one eye and at the ladybird with the other. The dot is in the rectangle $U\times V$ exactly while the ant is in $U$ and the ladybird is in $V$. Those are two open sets of moments, and so is the part that they have in common. So a map into a product is continuous exactly when each of its coordinates is continuous. A film of a thousand animals is no harder: it runs without jumps when each animal does.
+What is the use of all this? Suppose that both animals walk about, and the dot walks about in the square. Is the dot moving without jumps? You need not look at the dot at all. Look at the ant with one eye and at the ladybird with the other. The dot is in the rectangle $U\times V$ exactly while the ant is in $U$ and the ladybird is in $V$. The moments with the ant in $U$ form an open set of the time, and so do the moments with the ladybird in $V$, so the moments which they share form an open set as well. So a map into a product is continuous exactly when each of its coordinates is continuous. With a thousand animals it is the same.
 
 The shadows have a second good habit. The shadow of an open set is open, because the shadow of a brick $U\times V$ is $U$, and the shadow of many bricks is the union of their shadows. Oliver at once supposed that the shadow of a closed set is closed. Professor Abel took a paper napkin and drew the curve $xy=1$ on it. The curve runs along both axes for ever and never touches them. It is a closed set of the plane, for every point beside it has some room without it. And its shadow on the level axis? Over $x=0.01$ the curve is $100$ high, but it is there. Only over $x=0$ is there nothing. So the shadow is the whole line without the point 0, and that is not closed.
 
@@ -83,7 +83,7 @@ Oliver was invited to say how he would like his ice cream. A customer may have a
 |     He put it back again.
 |
 | The sun went down, the queue went home,
-|     The strawberry went flat.
+|     The shopman took his hat.
 | "One wish, or ten, or ten times ten,
 |     But endless? Not like that."
 :::
@@ -98,11 +98,11 @@ Oliver was invited to say how he would like his ice cream. A customer may have a
 
 ![Figure 7. Oliver's wishes for the first tubs, and the lever at 0.3. The tubs 1, 2 and 3 are content. Tub 4 is not, and neither is any tub after it.](figs/07-en.svg)
 
-However little you move the lever from 0, some tub far down the row will refuse. The positions of the lever that satisfy Oliver are the single point 0, and a single point is not an open set of the line. If Oliver's order were an open set, the lever would not be continuous. But every tub follows the lever as smoothly as you please, and we have just learned that this is enough! Something has to give way, and it is the order.
+However little you move the lever from 0, some tub far down the row will refuse. The positions of the lever that satisfy Oliver are the single point 0, and a single point is not an open set of the line. If Oliver's order were an open set, the lever would not be continuous. But every tub follows the lever as smoothly as you please, and we want to keep our rule that this is enough. Something has to give way, and it is the order.
 
-An open set of an endless product is made from strips, as before. Each strip carries a wish for one tub. But the rules let us cross only a finite number of open sets, so a basic neighbourhood has wishes for a finite number of tubs, and it lets all the others do as they like. With wishes for the tubs 1, 2 and 3 only, the lever may stand anywhere less than $\frac13$ from 0. The smallest of three amounts of room is still some room. The smallest of infinitely many can be nothing.
+So the open sets of an endless product are made from strips, as before, and from nothing else. Each strip carries a wish for one tub. But the rules let us cross only a finite number of open sets, so a basic neighbourhood has wishes for a finite number of tubs, and it lets all the others do as they like. With wishes for the tubs 1, 2 and 3 only, the lever may stand anywhere less than $\frac13$ from 0. Of three positive numbers one is the smallest, and it is still positive. Infinitely many, such as $1$, $\frac12$, $\frac13$ and so on, can go down to 0 and leave no room at all. With a finite number of wishes the rule of the two eyes stays true, because a finite number of open sets of moments share an open set.
 
-A list with a wish for every tub can be made too, and it is called the **box topology**. For two factors, or for a thousand, it is the same as the product topology. For endless products it has more open sets, too many for a lever. When a mathematician says "product", the finite wishes are meant.
+A list with a wish for every tub can be made too, and it is called the **box topology**. For two factors, or for a thousand, it is the same as the product topology. For endless products it can have more open sets, here so many that the lever is no longer continuous. When a mathematician says "product", the finite wishes are meant.
 
 ## The road so far
 
@@ -119,9 +119,9 @@ So a neighbourhood of a pair is a place where two strips cross, or a union of su
 | One name from here, one name from there.
 |
 | Two strips will cross and leave a brick,
-| And many bricks will do the trick
-| For any pond, or round or long.
-| (One brick for ponds? That would be wrong.)
+| And many bricks will do the trick:
+| They fill a pond as round as pie,
+| Where one would leave the edges dry.
 |
 | And if the loom is endless wide,
 | With threads and threads on every side,
@@ -172,6 +172,6 @@ The lever in this language is $d(t)=(t,t,t,\dots)$. It is continuous for the pro
 
 ## History notes
 
-**Mistrusted neighbourhoods.** The rule with a finite number of wishes was found by Andrei Tikhonov in Moscow. He had it by 1926, before he graduated in 1927. The topologist Pavel Aleksandrov recalled later with what mistrust he met this definition. The neighbourhoods looked enormous to him, because they differ from the whole space in only a finite number of coordinates. How could such a topology catch anything of what a product is? It was the right one, and with it Tikhonov proved one of the best-known theorems of topology. Oliver, with his wish for each tub, is in good company.
+**Mistrusted neighbourhoods.** The rule with a finite number of wishes was found by Andrei Tikhonov in Moscow. He had it by 1926, before he graduated in 1927. The topologist Pavel Aleksandrov recalled later with what mistrust he met this definition. The neighbourhoods looked enormous to him, because they differ from the whole space in only a finite number of coordinates. How could such a topology catch anything of what a product is? It was the right one, and with it Tikhonov proved one of the best-known theorems of topology: every product of compact spaces is compact. What compact means is told in a later chapter. Oliver, who also wanted smaller neighbourhoods, is in good company.
 
 *Source: MacTutor History of Mathematics, "Andrei Nikolaevich Tikhonov".*

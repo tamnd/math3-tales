@@ -21,18 +21,18 @@ TEXT = {
                 'A row of tubs with the band of temperatures that Oliver allows in each, and a line at 0.3 that leaves the bands at tub 4',
                 'Six steps: pairs, two shadows, bricks, each eye, endless tubs, and the question of the next tale']),
     'vi': dict(
-        flavours=['va ni', 'dâu', 'sô cô la'], cones=['bánh hình nón', 'bánh hình cốc'], ant='kiến', bird='bọ rùa', dot='(0,35; 0,65)', far=['0,35', '0,65'],
+        flavours=['va ni', 'dâu', 'sô cô la'], cones=['ốc quế nhọn', 'ốc quế hình cốc'], ant='kiến', bird='bọ rùa', dot='(0,35; 0,65)', far=['0,35', '0,65'],
         up='kiến ở trong U, bọ rùa ở đâu cũng được', across='bọ rùa ở trong V, kiến ở đâu cũng được', both='U × V', square='X × Y',
         first='đầu tiên, một viên vuông', then='rồi nhỏ dần, nhỏ dần', empty='tập rỗng', corner='một góc', strip='một dải', other='dải kia', union='gộp hai dải', all='cả thế giới', yes='hình chữ nhật', no='không phải hình chữ nhật',
         shadow='cái bóng', gone='thiếu điểm 0', curve='xy = 1', tub='thùng', lever='cần gạt ở 0,3', wish='ước: chưa đến', ok='vừa ý', bad='phản đối', more='cứ thế mãi', zero='0 độ',
         road=[('Từng cặp', '3 × 2 = 6'), ('Hai cái bóng', 'đều liên tục'), ('Viên gạch', 'chỗ hai dải gặp nhau'), ('Mỗi mắt một con', 'xét từng tọa độ'),
               ('Vô số thùng', 'chỉ vài điều ước'), ('Tiếp theo', 'đông liền với tây')],
-        titles=['Một bảng có ba vị kem ở trên, hai kiểu bánh ở bên cạnh, và một phần kem ở mỗi ô trong sáu ô',
+        titles=['Một bảng có ba vị kem ở trên, hai kiểu ốc quế ở bên cạnh, và một phần kem ở mỗi ô trong sáu ô',
                 'Hình vuông có một điểm, hai đường nét đứt từ điểm ấy xuống chỗ của kiến ở dưới và sang chỗ của bọ rùa ở bên cạnh',
                 'Một dải đứng và một dải ngang trong hình vuông, gặp nhau ở một hình chữ nhật màu xanh có cạnh nét đứt',
                 'Một cái ao tròn với một viên gạch vuông lớn, và cũng cái ao ấy với nhiều viên gạch nhỏ hơn trong các khe',
                 'Sáu hình vuông nhỏ, mỗi hình có bốn cặp, tập mở được tô màu xanh',
-                'Hai nhánh của đường cong xy = 1, ở dưới là cái bóng của chúng, một đường thẳng bị thủng ở 0',
+                'Hai nhánh của đường cong xy = 1, ở dưới là cái bóng của chúng, một trục số bị thủng ở 0',
                 'Một dãy thùng, mỗi thùng có khoảng nhiệt độ mà Oliver cho phép, và một đường ở 0,3 ra khỏi các khoảng ấy ở thùng 4',
                 'Sáu bước: từng cặp, hai cái bóng, viên gạch, mỗi mắt một con, vô số thùng, và câu hỏi của truyện sau']),
 }
@@ -143,7 +143,7 @@ def draw(lang, t, num):
     for cx, levels, words in ((180, 1, t['first']), (520, 7, t['then'])):
         s.dot(cx, 160, '#dcebf5', r)
         for x, y, side in bricks(levels):
-            s.rect(cx + r * x, 160 + r * y, r * side, r * side, '#e8c9a0', '#9c6b2c', .5 if side < .1 else 1)
+            s.rect(cx + r * x, 160 + r * y, r * side, r * side, '#e8c9a0', '#9c6b2c', .4 if side < .1 else 1)
         s.ring(cx, 160, r, colour=BLUE, width=2.2, dash='7 5')
         s.text(cx, 330, words, bold=True)
     s.save('04', lang, t['titles'][3])
@@ -187,8 +187,8 @@ def draw(lang, t, num):
     s.save('06', lang, t['titles'][5])
 
     # 7 the endless order
-    s = Sheet(700, 372)
-    y0, unit = 176, 118
+    s = Sheet(700, 446)
+    y0, unit = 210, 155
 
     def py(v):
         return y0 - unit * v
@@ -201,11 +201,11 @@ def draw(lang, t, num):
         good = .3 < 1 / n
         colour = '#3f7a4d' if good else RED
         dashed(s, x - 25, py(1 / n), 50, 2 * unit / n, colour, .16)
-        s.dot(x, py(.3), colour, 5)
-        s.text(x, 324, f"{t['tub']} {n}", size=15 if lang == 'en' else 14, bold=True)
-        s.text(x, 344, '1' if n == 1 else f'1/{n}', size=15)
-        s.text(x, 366, t['ok'] if good else t['bad'], size=14, colour=colour)
-    s.text(636, 324, '· · ·')
+        s.dot(x, py(.3), colour, 3.5)
+        s.text(x, 398, f"{t['tub']} {n}", size=15 if lang == 'en' else 14, bold=True)
+        s.text(x, 418, '< 1' if n == 1 else f'< 1/{n}', size=15)
+        s.text(x, 440, t['ok'] if good else t['bad'], size=14, colour=colour)
+    s.text(636, 398, '· · ·')
     s.line(60, py(.3), 664, py(.3), INK, 1.6, '10 4')
     s.text(664, py(.3) - 10, t['lever'], at='end', bold=True)
     s.save('07', lang, t['titles'][6])
