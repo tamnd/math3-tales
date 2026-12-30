@@ -1,200 +1,176 @@
 ---
 title: The Boat between Two Boats
+form: 2
+quote: "In fog I play the wrong notes too. They are easier to find."
+by: "The first trombone, on the way home"
 ---
 
-::: sofar
-**The story so far.** Tomorrow at dusk the mail has to be at the locks. Since the shallow reach it travels in three boats: the long sailor with the barge on the left, Palsev with the mail boat in the middle, the short sailor with the rowing boat on the right. The big lamp of the mail boat has a crack. In front of them lies a weir, and before the weir there is a beam across the river. The only way leads through a gap of four metres.
+Nobody saw the mail boat that night, but everybody could hear where she was not.
+
+She was not on the left, because on the left there was a boat with forty geese. The geese were on their way to a market and did not agree with it. She was not on the right, because on the right went the boat with one of the brass bands, on its way home. The first trombone blew all the time, so that no one would run into him. Between the two, without a light, went the mail boat. Palsev stood at the helm in her yellow oilskin and steered by ear: never to the left of the geese, never to the right of the trombone.
+
+On the bank stood the landlady with a pot lid and a spoon. "Where is she going?" she called into the fog. "Forty geese," said Oliver, who had counted voices. This was no answer, but we shall see that it was half of one.
+
+![Figure 1. Three boats in the fog. One hears the two outer ones, and the mail boat is somewhere between them.](figs/01-en.svg)
+
+## What the ears know
+
+The boats went one behind the other, so nobody was in danger. For us only one number counts, the distance from the bank of the inn, in metres. The bank is on the left. Sound is honest in fog, and Alice wrote down both outer boats every minute. At minute $n$ the geese were at $20-\frac6n$ and the trombone at $20+\frac4n$.
+
+| Minute | 1 | 2 | 5 | 10 | 40 |
+|---|---|---|---|---|---|
+| Geese | 14 | 17 | 18.8 | 19.4 | 19.85 |
+| Mail boat | ? | ? | ? | ? | ? |
+| Trombone | 24 | 22 | 20.8 | 20.4 | 20.1 |
+| Space between them | 10 | 5 | 2 | 1 | 0.25 |
+
+Both outer boats go to 20. There is the gap in the old bridge, and each boat on the channel has to go through it.
+
+The row of the mail boat is empty. She may do what she likes, as long as she stays between. And yet the space for what she likes gets smaller and smaller. It is $\frac{10}n$ metres at minute $n$.
+
+## Who is on the left stays on the left
+
+First take one neighbour only. The geese are always to the left of the mail boat. Suppose that the mail boat goes to some place at last. Can the place of the geese be further to the right than hers?
+
+Let us try it with numbers. Say the geese go to 21 and the mail boat to 20. The point in the middle is 20.5. From some minute on, the geese are nearer to 21 than half a metre, so they are above 20.5. From some minute on, the mail boat is nearer to 20 than half a metre, so she is below 20.5. From the later of the two minutes on, the geese are on her right. But they were on her left the whole night, and loudly.
+
+![Figure 2. If the geese went to 21 and the mail boat to 20, the geese would be on the wrong side from some minute on.](figs/02-en.svg)
+
+The same works for any two places in the wrong order, with the point in the middle. So **limits keep the order**: if $a_n\le b_n$ for all $n$, and both sequences have a limit, then $\lim a_n\le\lim b_n$.
+
+## The little line under the sign
+
+Why did I write $\le$, "at most", and not $<$? The geese show it. They are to the left of the bridge gap each minute: 14, 17, 18, 18.5, .... Each of these numbers is less than 20, and none is equal to 20. But their limit is 20. A distance that is never zero can go to zero.
+
+![Figure 3. All places of the geese are below 20. The limit is on the line itself.](figs/03-en.svg)
+
+So in the limit the sign $<$ becomes $\le$. Who writes "each term is less than 20, so the limit is less than 20" has lost a goose. "At most 20" is all one gets, and it is true.
+
+## Between geese and trombone
+
+Now take both neighbours, and let the landlady play the bet. She names half a metre. From minute 13 on the geese are above 19.5, because $\frac6n$ is then less than $\frac12$. From minute 9 on the trombone is below 20.5. So from minute 13 on both are inside the band from 19.5 to 20.5. And the mail boat? She is right of something above 19.5 and left of something below 20.5. She has no choice. She is in the band as well.
+
+![Figure 4. From minute 13 on both outer boats are inside the band of half a metre, and all that is between them is inside too.](figs/04-en.svg)
+
+If the landlady names a centimetre, one waits longer, and then the same happens. For each $\varepsilon$ the two outer boats name a minute, and the mail boat keeps their promise without having heard of it. So she goes to 20.
+
+This is the **squeeze theorem**. Its best part is easy to miss. In the tale of the washing line we needed to know beforehand that each part had a limit. Here nobody promised that the mail boat had one. She could have turned round, or danced. That she goes anywhere at all is a gift of her neighbours, and where she goes is a gift too.
+
+::: {.verse}
+**Fog Song**
+
+| The fog came down, the lamp went out,
+| The geese began to scold and shout.
+| The trombone on the other side
+| Played half a march, and sometimes lied.
+|
+| The boat between them kept her way,
+| Not left of goose, not right of bray,
+| And where the goose and trombone met
+| The mail came too, a little wet.
 :::
 
-Under a weir the water runs the wrong way. It falls down, and then at the top it runs back towards the fall and takes along what is floating on it. A bottle can turn there for a week. A boat does not hold out so long.
+When the fog lifted, Palsev showed her log. At minute $n$ the mail boat had been at
 
-"That's why there's the beam," said Palsev. "Twelve big logs on a chain, from bank to bank. Behind it the river divides. One way goes to the lock, and the other one goes to the weir."
+$$b_n=20+\frac{3\sin n}{n}.$$
 
-It was Friday, and it was noon. She was talking only to Oliver.
+The number $\sin n$ is always between $-1$ and 1, but it jumps up and down and has no limit. (That is true, and I do not prove it here.) So the rule for products cannot say what $\sin n\cdot\frac1n$ does. The neighbours can. The term $\frac{3\sin n}n$ is between $-\frac3n$ and $\frac3n$, and both of these go to 0.
 
-"The gap can be moved. In the hut on the bank there's a crank, and with it you can put the gap at any mark you like. Now it's at 8. That was the way for the last ship, and since then the sand has moved. Somebody has to go ahead by land, look where we're going and turn it there. One metre takes two minutes. I can't stop in front of it and wait. If I stop, then I've no way on her, and the weir gets us."
+![Figure 5. The log of the mail boat, with a point for each minute. Her way is crooked, but it has no room left.](figs/05-en.svg)
 
-"And how do I know where you're going?"
+## A free lane
 
-"You've seen it for a week. Sixty ropes before the beam the river goes round a bend, and there you see us for the first time. From there on the ropes are counted. You see my lamp. It's the big one in the middle. You write down my marks, and you see where they go, and there you put the gap."
+Oliver liked the theorem so much that he wanted to use it at once. Next to the inn lay two boats at anchor, one at 14 metres and one at 26. "Between them all must be quiet," he said, "because both neighbours are."
 
-"And if I don't see your lamp?"
+Between them was a rowing boat with two cousins who could not agree. She was at 15, then at 25, then at 15 again. Both neighbours have a limit, but not the **same** one. There are 12 metres between them, and in 12 metres one can quarrel for ever.
 
-Palsev took the pipe out of her mouth. "Then you don't know anything," she said. "What one doesn't see, one can't know. There's a bell on the hut. You ring it, and I put her on the stones at the bank. She'll be broken then, and the mail will be wet. But stones are better than the weir."
+![Figure 6. The outer boats rest at 14 and at 26. A boat between them may jump from 15 to 25 and back without end.](figs/06-en.svg)
 
-He would have liked to have somebody with him. Euclid came along as far as the end of the plank.
+It does not need 12 metres. If a hand's breadth stays free for ever, a boat can still jump inside this hand's breadth. Only when the space goes to 0 is nothing left to choose.
 
-## Three lights
+## How wrong tonight?
 
-The hut was as big as a cupboard. The crank was in it, and the bell hung over the door. When Oliver put his hand on the rope of the bell, he felt that the whole hut was trembling from the weir. One could not have heard anybody call here, not even the long sailor.
+A limit speaks about the end, and the landlady wanted to put the soup on the stove now. It was minute 40. Where is the mail boat?
 
-At four o'clock it began to get dark. At half past four they came round the bend.
+The neighbours answer this as well. She is between 19.85 and 20.1. Nobody knows where exactly, but whoever says "at 20" is wrong by at most 0.15 metres, and that is good enough for soup.
 
-Three lights! He had never been so pleased about three lights. A small one on the left, that was the barge. A small one on the right, that was the rowing boat. In the middle, big and yellow, was the mail boat. Each time they went under a rope, each light lit up its own mark. He wrote as fast as he could.
+![Figure 7. Minute 40. The mail boat is somewhere on the piece between her neighbours, which is 25 centimetres long.](figs/07-en.svg)
 
-| Rope | 1 | 2 | 3 | 4 |
+So two neighbours give more than a limit. They give an **error bound** for each single minute: the space between them. With such neighbours one can calculate a number that nobody has ever seen, and one knows at each step how good the calculation is.
+
+## Neighbours for a formula
+
+In a calculation nobody screams, so one has to look for the geese oneself. Take
+
+$$b_n=\frac{n}{n^2+1}.$$
+
+It is above 0. For the other side we make the denominator smaller, which makes the fraction larger: $\frac n{n^2+1}<\frac n{n^2}=\frac1n$. So $b_n$ is between 0 and $\frac1n$. The left neighbour is at 0 and stays there, the right one goes to 0, and it is done.
+
+| $n$ | 1 | 2 | 3 | 10 |
 |---|---|---|---|---|
-| Left | 8 | 14 | 16 | 17 |
-| Middle | 26 | 15 | 22.5 | 17.5 |
-| Right | 29 | 24.5 | 23 | 22.25 |
+| left neighbour | 0 | 0 | 0 | 0 |
+| $\frac n{n^2+1}$ | 0.5 | 0.4 | 0.3 | about 0.099 |
+| right neighbour $\frac1n$ | 1 | 0.5 | about 0.333 | 0.1 |
 
-The middle one was terrible. It jumped from the one side to the other, and there was no rule in it that he could see. Palsev had once said that in this place the water did what it wanted. He needed more numbers. Ten more, he thought, or better twenty.
+The trick is to throw away what disturbs. The neighbour may be rough. She needs only two things: she must be on the right side, and we must know where she goes.
 
-Then the big light flared up very white, and then it was gone.
+## The road so far
 
-He waited. He thought that a rope hid it, or a bank of fog. The left light went on, and the right light went on. Between them it was black. He counted to thirty. The crack, he thought. It had burst.
+![Figure 8. From two noisy neighbours to a limit that nobody has seen.](figs/08-en.svg)
 
-![Figure 1. What Oliver sees from the hut. The beam lies across the river, and the gap is still at mark 8. Two small lights are coming, and between them it is dark.](figs/1-hut.svg)
+Order survives in the limit, but $<$ becomes $\le$. If both neighbours go to the same place, all that is between them goes there too, even if nobody knew that it would go anywhere. And at each moment the space between them says how wrong we can be.
 
-## The hand on the rope
-
-He had the rope of the bell in his hand. He did not know when he had taken it.
-
-*What one doesn't see, one can't know.* Alice was in that boat, and the professor. The mail was in it, forty-one sacks less what lay on the left and on the right. If he rang, there were the stones. If he did not ring and turned the gap to a wrong place, there was a wall of logs and behind it the weir. He knew four marks: 26, 15, 22.5, 17.5. Nobody could see from them where the fifth would be. *He* could not. He thought about it honestly, and it was so. He would never know where the mail boat was at rope 5, or at rope 10.
-
-The left light went under a rope. 17.6. The right one: 21.8.
-
-He wrote it down, because he was writing already. 18 and 21.5. The two sailors were rowing and pushing down there each for himself, and each of them kept so stubbornly to his side that nobody in the world would have got them to change places. The long one would sooner have drunk up the river than let the mail boat pass him on the left. The short one would sooner have eaten his oar. They had sworn it. *She always stays between us.*
-
-Oliver looked at the two rows. Then he let go of the rope of the bell.
-
-He has two lights, and the third one is out. Can he know where the dark boat goes? Think about it before you read on. What is the most that he can say, and is it enough?
-
-The left light was wrong by 12 divided by the number of the rope, if one said twenty. The right one was wrong by 9 divided by the number of the rope, also if one said twenty. They both went there. One was always below it, and one was always above it, and neither of them ever arrived. But between them it got narrower and narrower, and in this narrow place there was a boat.
-
-*Name how near*, he thought. The mail boat was three metres wide, and the gap was four. So there was half a metre of room on each side. Half a metre! From rope 25 on, the left one was nearer than that to twenty. For the right one rope 19 was enough. So from rope 25 on, both of them were nearer than half a metre, *and so was everything between them*. It could have a lamp or not. It could jump as it liked. It had no more room to jump.
-
-He did not know where she was. He only knew where she was going.
-
-He wound his scarf round the clapper of the bell, so that the wind could not ring it. Then he took the crank in both hands and began to turn.
-
-![Figure 2. The two rows that Oliver sees, and between them the marks that nobody sees. The mail boat was at the four full points. After that she may have been anywhere in the grey, and from rope 25 on the grey is narrower than the green strip.](figs/2-squeeze.svg)
-
-## Twenty
-
-From 8 to 20 it is twelve metres, and that makes twenty-four minutes. After ten minutes he had no more skin on his thumb. After fifteen it came to him that he might have made a mistake in the division, and he did it again in his head while he turned, and it was right. The gap crept along the beam. Eleven. Fourteen. Eighteen. At 20 he put in the bolt.
-
-Then there was nothing more to do, and that was the worst of all.
-
-The left light came first. For in the end the three had to go one behind the other, there was no room for anything else. It grew, and there was the barge under it, and the long sailor stood at the back and pushed. She went under the last rope at 19.8. She slid through.
-
-Then came nothing. Then the nothing had an edge. It was high and black, it hissed, and it was much too fast, and it had no light anywhere, and Oliver shut his eyes.
-
-It did not crash. He heard wood go along wood, for a long time. When he looked again, a black stern was in the gap, and on it sat a cat.
-
-Behind her came the small light at 20.15, and a voice under it was swearing terribly.
-
-![Figure 3. Three ways that the dark boat may have gone. Each of them is different, and nobody will ever know which one it was. All of them end in the gap.](figs/3-ways.svg)
-
-::: {.play #dark-lamp}
-![](figs/play-still.svg)
-
-**You steer the dark boat.** Try to miss the gap. At each rope you say left or right, and the boat jumps as far as the two lights allow. Oliver does not see you. He only sees the two lights, and he sets the gap. There are three pairs of lights, and in one of them you can win. On paper two people move two coins together along a ruler, and a third one may put a button anywhere between them.
-:::
+Palsev came into the kitchen with a goose under her arm that belonged to nobody. The theorem was good, she said, but one had to know the neighbours. She did not trust a stranger in the fog. She only steered by boats whose goal she knew, and she kept a list of them. Then she took a very small, very wet book out of her oilskin. Who is in it?
 
 ## The mathematical secret
 
-Let $a_n\le b_n\le c_n$ from some index on. If $a_n\to L$ and $c_n\to L$, then $b_n\to L$ too. This is the **squeeze theorem**. The proof is one line that Oliver found with his hand on the rope. Somebody names $\varepsilon$. From some index on,
+> **Order.** If $a_n\to a$, $b_n\to b$ and $a_n\le b_n$ for all $n$ from some index on, then $a\le b$. From $a_n<b_n$ one also gets only $a\le b$.
+>
+> **Squeeze theorem.** If
+>
+> $$a_n\le b_n\le c_n\quad\text{for all }n\text{ from some index on},$$
+>
+> and $a_n\to L$ and $c_n\to L$, then $b_n\to L$.
+>
+> **With an error bound.** If $|b_n-L|\le d_n$ from some index on and $d_n\to0$, then $b_n\to L$.
+
+How to read the signs: $a_n\le b_n\le c_n$ is two statements in one, $a_n\le b_n$ and $b_n\le c_n$. The letters are the geese, the mail boat and the trombone. "From some index on" is allowed, because a limit depends only on the tail. The number $d_n$ is a bound for the error of term $n$.
+
+**Proof for the order.** Suppose $a>b$, and let $\varepsilon=\frac{a-b}2$. Then $a-\varepsilon$ and $b+\varepsilon$ are the same number, the point in the middle. For all large $n$ we have $a_n>a-\varepsilon=b+\varepsilon>b_n$. This is against $a_n\le b_n$.
+
+**Proof of the squeeze theorem.** Let $\varepsilon>0$. From some index on $L-\varepsilon<a_n$, from some index on $c_n<L+\varepsilon$, and from some index on the order holds. From the largest of the three on,
 
 $$L-\varepsilon<a_n\le b_n\le c_n<L+\varepsilon,$$
 
-and so $|b_n-L|<\varepsilon$. We need no rule for $b_n$. We need not even know beforehand that $b_n$ has a limit. The theorem brings it along.
+so $|b_n-L|<\varepsilon$. The last statement is the squeeze theorem with the neighbours $L-d_n$ and $L+d_n$.
 
-There is a smaller sentence next to it, and it is easy to mix up the two. If $a_n\le b_n$ from some index on, and if *both* have a limit, then
+## Alice's notebook
 
-$$\lim a_n\le\lim b_n.$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Limits keep the order | The geese stay on the left | Compare limits that one cannot calculate |
+| $<$ becomes $\le$ | The geese below 20 and their limit 20 | Not to promise too much |
+| Squeeze theorem | Geese, mail boat, trombone | Get a limit, and also that there is one |
+| The same limit on both sides | A free lane of 12 metres | Know when the theorem says nothing |
+| Error bound | 25 centimetres at minute 40 | Say how wrong one can be today |
+| Rough neighbours | $\frac n{n^2+1}<\frac1n$ | Throw away what disturbs |
 
-This sentence only compares two limits that are there already.
+## Think about it
 
-> In the limit $<$ becomes $\le$.
+1. Where does $\frac{\cos(n^2)}n$ go? From which $n$ on is it certainly nearer to its limit than 0.01?
+2. All terms of a sequence are less than 5, and it has a limit. Can the limit be 5? Can it be 5.001?
+3. The left neighbour is $3-\frac1n$, the right one is $3.1+\frac1n$. What is certain about a sequence between them?
 
-The left light was smaller than 20 at each rope. Its limit is not smaller than 20. It *is* 20. In the same way each $\frac1n$ is greater than 0, and the limit is 0. A strict sign between the terms does not survive the way to the limit, and only the weak one does.
-
-The squeeze is mostly used like this. One has a row that jumps wildly, and one finds for its error a plain bound which goes to 0. For example, nobody can say quickly how large $\sin n$ is. But it always lies between $-1$ and $1$. So $\frac{\sin n}{n}$ lies between $-\frac1n$ and $\frac1n$, and it goes to 0.
-
-## Puzzles
-
-1. Where does $\dfrac{n+(-1)^n}{n+1}$ go? Find two plain rows, one on the left and one on the right.
-2. On another evening the left light goes to 17 and the right light goes to 22. What does Oliver know about the dark boat between them? Where should he put the gap?
-3. All the terms of a row are less than 5, and the row has a limit. May the limit be 5? May it be 5.001?
-
-::: answers
-**1.** The upper part is at least $n-1$ and at most $n+1$. So the row lies between $\dfrac{n-1}{n+1}$ and 1, and both go to 1. So it goes to 1. **2.** Not much. For late ropes she is between about 17 and 22, and this is all. She may jump to and fro for ever and have no limit. If she has one, it lies from 17 to 22, and both ends are allowed. No gap of four metres is safe, and now he should ring the bell. **3.** 5 is possible, for example with $5-\frac1n$. 5.001 is not possible. Somebody names one thousandth, and then from some index on the terms would have to be greater than 5.
+::: {.answers}
+**Answers.** 1. A cosine is always between $-1$ and 1, so the term is between $-\frac1n$ and $\frac1n$, and it goes to 0. For $n\ge101$ the bound $\frac1n$ is less than 0.01. 2. It can be 5, as for $5-\frac1n$. It cannot be 5.001, because the limit is at most 5. 3. It need not have a limit, since 0.1 stays free. But if it has one, the limit is at least 3 and at most 3.1. This is the order rule, used twice.
 :::
 
-## Where the story is not quite true
+## History notes
 
-The water under a weir does run back towards it, and people have to keep away from it also when it looks harmless. But no two sailors keep exactly to the rule "12 divided by $n$". Oliver had sixty ropes and not infinitely many. For him it was enough that from rope 25 on there was less than half a metre of play. This is what a limit is good for in practice: not the end of the row, but the promise from which place on it is near enough. And the theorem needs the word *between*. Oliver believed two men who had never yet agreed about anything. It was the only thing that they agreed on.
+**A circle between two fences.** Archimedes wanted to know how many times the diameter fits into the circumference of a circle. He drew a polygon inside the circle and one outside, first with 6 sides, then with 12, 24, 48 and at last 96. The circle is longer than the inner fence and shorter than the outer one. So he found that the number is less than $3\frac17$ and greater than $3\frac{10}{71}$. The space between these two numbers is about 0.002. He did not say what the number is. He said between which two neighbours it is, and this is still the honest way to give a number that nobody can write down to the end.
 
-## On the landing
+*Source: Archimedes, "Measurement of a Circle", Proposition 3, as told by T. L. Heath, "Archimedes", 1920, Project Gutenberg.*
 
-Behind the beam there was a quiet piece of water with a pontoon. Oliver came running along the bank. Alice was the first who jumped off, and she held him by the coat for a while and did not say why.
+**A theorem with police.** In French schools the squeeze theorem is called "théorème des gendarmes", the theorem of the policemen. Two policemen walk with a prisoner between them. If both policemen go to the station, the prisoner arrives there as well, whatever he had planned for the day. In Italian the usual name is quieter: "teorema del confronto", the theorem of comparison. The picture with the policemen has one weak point, which our Oliver found. If the two policemen go to two different stations, one learns very little about the prisoner.
 
-"Who told you where I was?" asked Palsev. Her oilskin was black with soot on one side.
-
-"Nobody," said Oliver. "I don't know where you were. I only know where you were going."
-
-"And at rope 30? Where was I then?"
-
-"No idea."
-
-Palsev looked at him. Then she laughed. None of them had ever heard it, and it sounded like a chain that runs off a winch. "Forty years," she said. "For forty years I've said that one can't know what one doesn't see." She wiped a place on the forty-first sack dry and pointed to it, and he was allowed to sit down.
-
-"I was on the left of her," said the long sailor. "At each rope. So I went through farther left than you."
-
-"And I was on the right of her at each rope," said the short one. "Where did you go through?"
-
-"In the gap."
-
-"I did too."
-
-They thought about this. It did not fit together, and it was true all the same. Later they made a song from it, and the short one sang the high part.
-
-::: verse
-| The middle lamp is out tonight,
-| the fog has shut the door.
-| But one lamp left and one lamp right
-| are burning as before.
-| They come together, stroke by stroke,
-| to one mark on the beam.
-| So she comes too, whom no one sees,
-| between them on the stream.
-:::
-
-Alice was not singing. She was kneeling in the cabin. In the gap a wave had come over the side, and it had run down the ladder and over the table, where the pilot's little book lay open under what was left of the lamp.
-
-"What did it say in here?" she asked.
-
-"It has the last four rows," said Palsev. "Behind this pool there are two gates. The one at mark 1 is the lock. The one at mark 0 is the weir. There are lamps in front of them, a different row each night, and the book says where each row goes. That's the last column."
-
-Alice held up the page. The last column was a blue cloud. It was running slowly over the edge and dripping onto the cat.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · A circle between two fences**
-
-More than 2,200 years ago Archimedes wanted to know how long the way round a circle is. He could not measure it directly, because it is curved. So he put one hexagon inside the circle and one outside. The circle is longer than the inner one and shorter than the outer one. Then he doubled the number of sides, again and again, up to 96. In this way he found that the way round is less than $3\frac17$ times the diameter and more than $3\frac{10}{71}$ times. In decimals that is between about 3.1408 and 3.1429. What lies between them is the number that we call π.
-
-*Source: Sir Thomas Heath, "Archimedes", 1920, chapter on the works of Archimedes, "Measurement of a Circle", Project Gutenberg.*
-:::
-
-::: card
-**Where the word comes from · Two policemen**
-
-In English this theorem is the *squeeze theorem* or *squeezing theorem*. The Italian encyclopedia Treccani calls it *teorema del confronto*, the theorem of the comparison. A French dictionary of mathematics calls it *théorème des gendarmes*. Gendarmes are policemen. The entry does not explain the name, but one sees the picture at once. A person is walking between two gendarmes, and both of them are going to the same police station. It does not matter then where the person in the middle wants to go.
-
-*Source: Bibm@th, Dictionnaire de mathématiques, "Théorème des gendarmes"; Treccani, Enciclopedia della Matematica, 2013, "confronto, teorema del".*
-:::
-
-::: links
-**Next tale:** 2.6, *The Pilot's Little Book*. Four rows have lost their last column, and tonight's row climbs when it should fall.
-
-**Look back:** 2.2, *Name How Near*. The half metre that saves the boat is the same question as the poppy seed.
-
-**A postcard from the station D1** (The City of Bridges): *"Dear Oliver, between our two walls there are always tiles missing. We have never found one that was somewhere else. Edmund & Sons, Paving Branch."*
-
-**In the Math3 Handbook:** N1, section 2.5, proposition `prop:limit-preserves-le`, pitfall `pit:seq-strict-not-preserved`, theorem `thm:squeeze`, example `ex:seq-squeeze-examples`.
-:::
+*Source: "Théorème des gendarmes", dictionary of Bibm@th.net; "Confronto, teorema del", Enciclopedia della Matematica, Treccani, 2013.*
