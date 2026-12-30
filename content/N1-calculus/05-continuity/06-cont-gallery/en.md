@@ -5,19 +5,19 @@ quote: "If the pen begins to hum, leave the room. If it begins to sing, leave th
 by: "Booklet of the new pen, page 31"
 ---
 
-The new pen arrived with a booklet of forty pages, thirty-nine of which were warnings. It was a perfect pen. It needed no float, no river and no hand. One wrote a rule on a card, pushed the card into a slot, and the pen drew what the rule said, every single point of it, for all times from $0$ to $1$.
+The new pen arrived with a booklet of forty pages, thirty-nine of which were warnings. It was a perfect pen, and nobody had to hold it. One wrote a rule on a card, pushed the card into a slot, and the pen drew what the rule said, every single point of it, for all times from $0$ to $1$.
 
-"A function is a curve," said Oliver, and he was already rubbing his hands. "So let's have curves." He tried $t^2$ and got a fine one. He tried the price of a boat and got a stair. For an hour the pen did all that a well-behaved pen should do.
+"A function is a curve," said Oliver, and he was already rubbing his hands. "So let's have curves." He tried $t^2$ and got a fine one. He tried the price of a boat and got a stair.
 
-But one nail was still free in the third room of the museum, and Gelsoth had not forgotten his question. Can a curve be broken at every place it has? The card needs no curve, thought Alice. It needs only a rule that gives one height for each time. Must such a rule have a drawing at all? She wrote on a card: *Height $1$ if the time is a fraction of two whole numbers. Height $0$ if it is not.* Then she pushed it in, and the pen began to hum.
+But one nail was still free in the third room of the museum, and Gelsoth had not forgotten his question. Can a curve be broken at every place it has? The card needs no curve, thought Alice. It needs only a rule that gives one height for each time. She wrote on a card: *Height $1$ if the time is a fraction of two whole numbers. Height $0$ if it is not.* Then she pushed it in, and the pen began to hum.
 
 ## Two bottles of ink
 
-It raced up and down so fast that one saw nothing but a blue mist. It emptied one bottle of ink and then a second. When the mist had settled, there lay on the paper two straight lines, one at the bottom and one at the top, as if drawn with a ruler.
+It raced up and down so fast that one saw nothing but a blue mist. It emptied one bottle of ink and then a second. When the mist had settled, there were two straight lines on the paper, one at the bottom and one at the top.
 
-![Figure 1. The new pen, two empty bottles and the sheet. It looks like two lines, and it is one function.](figs/01-en.svg)
+![Figure 1. The new pen, two empty bottles and the sheet. It looks like two lines, and it is one function. Only a few of its points can be shown here.](figs/01-en.svg)
 
-Oliver was disappointed. So much ink, and then two lines! And he was sure that a function may not have two heights at once. That is so, and it has not. At each time there is only one point, either at the top or at the bottom. Through a magnifying glass one could see it: both lines are full of gaps, and wherever one has a gap, the other has a point.
+Oliver was disappointed. So much ink, and then two lines! And a function may not have two heights at once. It has not. At each time there is only one point, either at the top or at the bottom. Both lines are full of gaps, each of them only one point wide, and wherever one line has a gap, the other has a point.
 
 | Time $t$ | Is it a fraction? | Height $D(t)$ |
 |---|---|---:|
@@ -27,9 +27,9 @@ Oliver was disappointed. So much ink, and then two lines! And he was sure that a
 | $\frac{\sqrt2}{1000}$ | no | 0 |
 | $\frac{17}{1000}$ | yes | 1 |
 
-How closely are the two kinds mixed? Take any window, for example the one between $0.3$ and $0.301$. Walk from $0$ in steps of $\frac1{1001}$. These steps are shorter than the window, so one of them must land inside, and it lands on a fraction. Now walk in steps of $\frac{\sqrt2}{2000}$. They are shorter than the window too, and no step lands on a fraction, because otherwise $\sqrt2$ would be a fraction. For a smaller window take smaller steps. So **every window holds times of both kinds**, however small it is.
+How closely are the two kinds mixed? Take any window, for example the one between $0.3$ and $0.301$. Start at $0$ and walk in steps of $\frac1{1001}$. These steps are shorter than the window, so one of them must land inside, and it lands on a fraction. Now start at $0$ again and walk in steps of $\frac{\sqrt2}{2000}$. They are shorter than the window too. After the start no step lands on a fraction, because otherwise $\sqrt2$ would be a fraction, and it is not. (We saw that in Chapter 1, in "The Landing without a Mark".) For a smaller window take smaller steps. So **every window holds times of both kinds**, however small it is.
 
-This is the end of every bet. Let somebody claim that the limit at some place is $L$. We name the closeness $\frac12$. In each window there are points at height $1$ and points at height $0$. If $L$ were less than $\frac12$ away from both, $0$ and $1$ would be less than $1$ apart. So there is no limit at any place, not even from one side. The curve is broken everywhere, and each break is of the third kind.
+With this every bet is lost. Let somebody claim that the limit at some place is $L$. We name the closeness $\frac12$. In each window there are points at height $1$ and points at height $0$. If $L$ were less than $\frac12$ away from both, $0$ and $1$ would be less than $1$ apart. So there is no limit at any place. There is none from one side either, because the right half of a window is a window too, and it also holds both kinds. The curve is broken everywhere, and each break is of the third kind.
 
 Gelsoth hung it on the free nail. He stepped back, and from there it was two straight lines, and the visitors asked why this one was in the museum.
 
@@ -53,17 +53,17 @@ Can one calm such a creature? Alice wrote a second card: *Height $t$ if the time
 
 ![Figure 2. The first rule multiplied by the time. Only at 0 do the two lines meet.](figs/02-en.svg)
 
-At $0$ the value is $0$. All other values near it lie between $0$ and $t$, and these two banks meet at $0$. By the squeeze the limit there is $0$, so the function is continuous at $0$. At every other place there are still two heights in every window, and no limit. One function can therefore be continuous at one single place and at no other. This is hard to believe as long as one thinks of continuity as something that a whole curve has. But the bet was always played at one place at a time.
+At $0$ the value is $0$. All other values lie between the line at height $0$ and the line $t$. These two are the banks, and they meet at $0$. By the squeeze the limit there is $0$, so the function is continuous at $0$. At every other place there are still two heights in every window, and no limit. One function can therefore be continuous at one single place and at no other. That sounds odd, but the bet was always played at one place at a time.
 
 ## The rain of points
 
-Now Oliver wanted to write a card himself. He was tired of two heights and thought of a fairer rule. Every fraction can be written in lowest terms, as $\frac pq$ with no common factor. Let it stand at the height $\frac1q$. All other times stay at $0$.
+Now Oliver wanted to write a card himself. Every fraction can be written in lowest terms, as $\frac pq$ with no common factor. Let it stand at the height $\frac1q$. All other times stay at $0$.
 
-So $\frac12$ stands at $\frac12$, both $\frac13$ and $\frac23$ stand at $\frac13$, and $\frac7{10}$ stands at $\frac1{10}$. The numbers $0=\frac01$ and $1=\frac11$ stand at $1$. The pen hummed, but it did not sing. On the paper hung a rain of points, a few large drops high up, and further down more and more of them, finer and finer.
+So $\frac12$ stands at $\frac12$, both $\frac13$ and $\frac23$ stand at $\frac13$, and $\frac7{10}$ stands at $\frac1{10}$. The numbers $0=\frac01$ and $1=\frac11$ stand at $1$. The pen hummed, but it did not sing. On the paper hung a rain of points, a few large drops high up, and further down more and more, finer and finer.
 
-![Figure 3. The rain of points. Each fraction hangs at one over its denominator. The points down to a denominator of 60 are drawn.](figs/03-en.svg)
+![Figure 3. The rain of points. Each fraction hangs at one over its denominator, here up to the denominator 60. All other times stand at height 0. Their points are not drawn.](figs/03-en.svg)
 
-"Broken everywhere," said Oliver with satisfaction. The fractions are everywhere, and at each of them a drop hangs above the ground. How could there be a quiet place between them?
+"Broken everywhere," said Oliver with satisfaction. How could there be a quiet place between so many drops?
 
 Alice counted the drops, starting from the top.
 
@@ -77,9 +77,9 @@ Alice counted the drops, starting from the top.
 
 There are eleven drops with a height of $\frac15$ or more. There are infinitely many fractions, but above each height there are only finitely many, since there are only finitely many denominators and each has only a few numerators.
 
-Now play the bet at a time that is not a fraction, for example at $a=\frac{\sqrt2}2$, which is about $0.7071$. The value there is $0$. Gelsoth names the closeness $\frac15$. Only the eleven large drops could spoil it, and eleven drops cannot be everywhere. The nearest of them hangs above $\frac23$, about $0.0404$ away. So Alice names $0.04$, and in her window every point is lower than $\frac15$.
+Now play the bet at a time that is not a fraction, for example at $a=\frac{\sqrt2}2$, which is about $0.7071$. The value there is $0$. Gelsoth names the closeness $\frac15$. Only the eleven large drops could spoil it. The nearest of them hangs above $\frac23$, about $0.0404$ away. So Alice names $0.04$, and in her window every point is lower than $\frac15$.
 
-![Figure 4. The bet at half the root of 2. The eleven drops that are too high are all outside the window.](figs/04-en.svg)
+![Figure 4. The bet at half the root of 2. The eleven drops that are too high are all outside the window. Of the points at height 0 only the one at the place itself is drawn.](figs/04-en.svg)
 
 | Closeness | Drops that are too high | The nearest | Alice names |
 |---:|---:|---:|---:|
@@ -89,17 +89,17 @@ Now play the bet at a time that is not a fraction, for example at $a=\frac{\sqrt
 
 It always goes like this. For a closeness $\varepsilon$ take all fractions with $\frac1q\ge\varepsilon$. There are finitely many of them between $0$ and $1$. One of them, other than $a$ itself, is the nearest to $a$, and the window ends before it. **So the limit of the rain is $0$ at every place.** At a time that is not a fraction, the value is $0$ as well. There the function is continuous. At a fraction the value is $\frac1q$, and this is not $0$. There it is broken, and the break is removable.
 
-So Oliver was right about the fractions and wrong about all the rest. The function is continuous at $\frac{\sqrt2}2$ and has breaks as near to it as one likes. He fetched the brush once more, because removable breaks can be mended with a drop of ink. He would need one drop for each fraction. After the first page of his list he put the brush away and declared that the principle was clear.
+So Oliver was right about the fractions and wrong about all the rest. The function is continuous at $\frac{\sqrt2}2$ and has breaks as near to it as one likes. He fetched the brush once more, to mend each fraction with a drop of ink. After the first page of his list he put the brush away and declared that the principle was clear.
 
-May one turn it round and find a function that is continuous at all fractions and broken at all other times? No, there is none. The proof needs more than we have here, so for now this has to be taken on trust.
+Is there also a function that is continuous at all fractions and broken at all other times? No, there is none, but the proof needs more than we have here.
 
 ## What the pen can and cannot tell
 
-When we began to speak of continuity, there was a picture that helps nearly everybody: a curve is continuous if one can draw it without lifting the pen. The rain of points has places of continuity, and no pen can draw even a short piece of it. That is a warning. Two old sheets show the rest.
+Many people picture continuity like this: a curve is continuous if one can draw it without lifting the pen. But the rain of points has places of continuity, and no hand can draw even a short piece of it. Two old sheets show more.
 
 ![Figure 5. On the left a continuous function that no hand can draw to the end. On the right a continuous function that needs two strokes.](figs/05-en.svg)
 
-The first is the sheet of the tired waves. Before noon the water goes up and down faster and faster, but its waves become lower and lower between two banks, and at noon we give it the value $240$. By the squeeze it is continuous at noon. Try to draw it! Before noon come infinitely many waves. The crests and valleys are $\frac{20}3$, $\frac{20}5$, $\frac{20}7$ centimetres from the middle, and so on. Let us add these ways up. $\frac{20}5+\frac{20}7$ is more than two times $\frac{20}8$, and that is $5$. The next four, from $\frac{20}9$ to $\frac{20}{15}$, are more than four times $\frac{20}{16}$, which is $5$ again. The next eight give more than $5$ once more, and it never ends. So the pen would have to travel farther than any number of centimetres in the last hour. The curve is continuous, and nobody gets to its end.
+The first is the sheet of the tired waves. Before noon the water goes up and down faster and faster, but its waves become lower and lower between two banks, and at noon we give it the value $240$. By the squeeze it is continuous at noon. Before noon come infinitely many waves. The crests and valleys are at least $\frac{20}3$, $\frac{20}5$, $\frac{20}7$ centimetres from the middle, and so on. Let us add these ways up. Both $\frac{20}5$ and $\frac{20}7$ are more than $\frac{20}8$, and that is $2.5$. Together they give more than $5$. The next four, from $\frac{20}9$ to $\frac{20}{15}$, are each more than $\frac{20}{16}$, and that is $1.25$. Together they give more than $5$ again. The next eight give more than $5$ once more, and so it goes on. So in the last hour the pen would have to travel farther than any number of centimetres. The curve is continuous, and no hand gets to its end.
 
 The second is $\frac1t$, for all $t$ other than $0$. It needs two strokes, so the pen must be lifted. But continuity is asked only where the function has a value. At each such place $\frac1t$ is continuous, by the rule for quotients. At $0$ there is nothing that could be broken. One lifts the pen because of a gap in the domain.
 
@@ -111,35 +111,35 @@ The second is $\frac1t$, for all $t$ other than $0$. It needs two strokes, so th
 | The tired waves, 240 at noon | every place | not to the end |
 | $1/t$ | every place of its domain | yes, in two strokes |
 
-So the pen that never lifts is a good friend and a bad judge. In case of doubt the bet decides, with $\varepsilon$ and $\delta$, place by place.
+So the pen that never lifts helps us to imagine continuity. In case of doubt the bet decides, with $\varepsilon$ and $\delta$, place by place.
 
-Why does anybody keep such creatures? Whoever builds a bridge drives a load over it that is heavier than any carriage. In the same way one tests a sentence about functions with the rain of points before one trusts it. If the sentence is true only for curves that one can draw, it breaks here, and it is better that it breaks in the museum. And one more warning: a machine that calculates with a fixed number of decimals knows only fractions. Ask Gelsoth's brass machine for the first card, and it will answer $1$ each time. It would take the mad curve for a single line at the top, and it would have no doubts about it.
+Why does anybody keep such creatures? They are there for testing. A sentence about functions that is true only for curves that one can draw breaks at the rain of points. And one more warning: a machine that calculates with a fixed number of decimals knows only fractions. Ask Gelsoth's brass machine for the first card, and it will answer $1$ each time. It takes the mad curve for a single line at the top.
 
 ## The road so far
 
-![Figure 6. How one tests a rule that nobody can draw.](figs/06-en.svg)
+![Figure 6. How one tests a rule that nobody can draw. Read the rule first, then ask the three questions at the place.](figs/06-en.svg)
 
 It was Oliver's card, and so he was allowed to write the verse for the frame.
 
 ::: {.verse}
 **The Rain of Points**
 
-| The halves hang high, the thirds hang under,
-|     The fifths are lower still, and then
-| Come tenths and twentieths, and no wonder
-|     That after them it rains again.
+| The half hangs high, the thirds below,
+|     The fourths and fifths hang lower still,
+| And hundredths hang so very low,
+|     They nearly touch the window sill.
 |
-| Stand where you like, but not upon
-|     A drop, and name a height to fear.
-| The drops above that height are gone
-|     If you look near enough, look near.
+| Now choose a place and name a height.
+|     The drops that reach it are but few.
+| Leave out your own, and draw a tight
+|     Small window. None gets in to you.
 :::
 
-Late in the evening somebody read the last page of the booklet. It was the only one without a warning. *Now let the pen draw something calm*, it said. So Alice asked for the path that goes from the village at $800$ metres up to the pass at $1300$, without a single jump, and nobody watched it, because by now they had learned to distrust their eyes. But she stopped at the door. If it is true that one cannot rely on the drawing, how does one know that such a path ever comes past $1000$ metres?
+Late in the evening somebody read the last page of the booklet. It was the only one without a warning. *Now let the pen draw something calm*, it said. So Alice asked for the path that goes from the village at $800$ metres up to the pass at $1300$, without a single jump, and nobody watched it. But she stopped at the door. If one cannot rely on the drawing, how does one know that such a path ever comes past $1000$ metres?
 
 ## The mathematical secret
 
-> The three functions of the cards, for real $x$:
+> The functions of the first and the third card, for real $x$ (the second card is $x\,D(x)$):
 >
 > $$\begin{gathered}D(x)=\begin{cases}1&x\text{ rational}\\0&x\text{ irrational}\end{cases}\\T(x)=\begin{cases}\frac1q&x=\frac pq\text{ in lowest terms, }q\ge1\\0&x\text{ irrational}\end{cases}\end{gathered}$$
 >
@@ -176,6 +176,6 @@ How to read the signs: rational numbers are the fractions of whole numbers, and 
 
 ## History notes
 
-**The first function without a picture.** In the first half of the 19th century many mathematicians still thought of a function as a formula, or as a curve that a hand could draw. Peter Gustav Lejeune Dirichlet took the word more widely: to each $x$ belongs one value, and no common law is needed. As an example he gave a rule with one value at all rational numbers and another at all irrational numbers. It is discontinuous at every point. It was not there to calculate anything. It showed how much room there is inside the word function, and since then nobody can say "every function" and think only of curves.
+**The first function without a picture.** In the first half of the 19th century many mathematicians still thought of a function as a formula, or as a curve that a hand could draw. Peter Gustav Lejeune Dirichlet took the word more widely: to each $x$ belongs one value, and no common law is needed. As an example he gave a rule with one value at all rational numbers and another at all irrational numbers. It is discontinuous at every point. It was not there to calculate anything. It showed how much room there is inside the word function.
 
 *Source: J. J. O'Connor and E. F. Robertson, "The function concept", MacTutor, University of St Andrews.*

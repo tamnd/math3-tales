@@ -10,22 +10,22 @@ GREEN = '#398d76'
 TEXT = {
     'en': dict(
         card='rule', ink='ink', time='time t', height='height', glass='through the glass', window='window', far='1/5', calm='tired waves', two='1/t', noon='hours before noon', level='height (cm)',
-        road=[('Read the rule', 'one height, one time'), ('Two walkers', 'both kinds of times'), ('Count', 'which are too high?'), ('Window', 'before the nearest one'), ('Verdict', 'place by place')],
+        road=[('Read the rule', 'one height for each time'), ('Two heights stay apart?', 'then there is no limit'), ('Do two banks meet?', 'then use the squeeze'), ('Are few drops too high?', 'then stop before them')],
         titles=['A machine with a pen and a card in its slot, two empty ink bottles, and a sheet with a dotted line at the top and one at the bottom. Alice and Oliver look at it',
                 'Points on a line that rises from 0 and points on the line at height 0. They meet at 0',
                 'Points above the fractions between 0 and 1. One half is at one half, the thirds are at one third, below them are more and more points',
                 'The same points around 0.7071 with a window of 0.04 and a line at one fifth. No point in the window reaches the line',
                 'Left: waves that become lower and faster towards noon. Right: the two branches of one over t',
-                'Five steps: read the rule, two walkers, count, window, verdict']),
+                'One box above, read the rule. Below it three questions: do two heights stay apart in every window, do two banks meet, are few drops too high']),
     'vi': dict(
         card='quy tắc', ink='mực', time='thời điểm t', height='độ cao', glass='nhìn qua kính', window='khoảng', far='1/5', calm='sóng mệt', two='1/t', noon='số giờ trước trưa', level='mực nước (cm)',
-        road=[('Đọc quy tắc', 'mỗi lúc một độ cao'), ('Hai người đi bộ', 'hai loại thời điểm'), ('Đếm', 'giọt nào quá cao?'), ('Khoảng', 'dừng trước giọt gần nhất'), ('Kết luận', 'xét từng chỗ một')],
+        road=[('Đọc quy tắc', 'mỗi lúc một độ cao'), ('Hai độ cao mãi xa nhau?', 'thì không có giới hạn'), ('Có hai bờ gặp nhau?', 'thì dùng quy tắc kẹp'), ('Ít giọt quá cao?', 'thì dừng trước chúng')],
         titles=['Cỗ máy có cây bút và một tấm thẻ trong khe, hai chai mực cạn, và tờ giấy có một hàng chấm ở trên, một hàng chấm ở dưới. Alice và Oliver đang nhìn',
                 'Các điểm trên một đường đi lên từ 0 và các điểm trên đường ở độ cao 0. Chúng gặp nhau tại 0',
                 'Các điểm phía trên những phân số từ 0 đến 1. Một phần hai ở độ cao một phần hai, các phần ba ở một phần ba, phía dưới càng lúc càng nhiều điểm',
                 'Cũng các điểm ấy quanh 0,7071, có khoảng 0,04 và một vạch ở một phần năm. Trong khoảng không điểm nào chạm tới vạch',
                 'Bên trái: những con sóng thấp dần và nhanh dần về phía giữa trưa. Bên phải: hai nhánh của một phần t',
-                'Năm bước: đọc quy tắc, hai người đi bộ, đếm, khoảng, kết luận']),
+                'Một ô ở trên: đọc quy tắc. Bên dưới là ba câu hỏi: hai độ cao có mãi xa nhau trong mọi khoảng, có hai bờ gặp nhau, có ít giọt quá cao']),
 }
 
 
@@ -78,7 +78,7 @@ def machine(t, num):
             s.rect(x - 10, 290, 38, 21, '#fff', INK, 1.8, r=5)
             s.rect(x + 28, 295, 9, 11, '#fff', INK, 1.8)
         else:
-            s.rect(x - 24, 273, 24, 38, '#fff', INK, 1.8, r=5)
+            s.rect(x - 30, 273, 36, 38, '#fff', INK, 1.8, r=5)
             s.rect(x - 17, 263, 10, 11, '#fff', INK, 1.8)
             s.text(x - 12, 298, t['ink'], size=11)
     return s
@@ -138,8 +138,15 @@ def two(t, num):
 
 
 def road(t, num):
+    """One box above, and an arrow from it to each of the three questions."""
     s = Sheet(700, 215)
-    s.road(t['road'], w=208)
+    for i, (title, line) in enumerate(t['road']):
+        x, y, w = (238, 12, 224) if i == 0 else (6 + (i - 1) * 232, 134, 224)
+        s.rect(x, y, w, 68, SAND, INK, r=9)
+        s.text(x + w / 2, y + 29, title, bold=True)
+        s.text(x + w / 2, y + 51, line, size=14)
+        if i:
+            s.arrow(350 + (i - 2) * 50, 84, x + w / 2, 130, INK, 2)
     return s
 
 

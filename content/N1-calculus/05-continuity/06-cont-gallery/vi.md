@@ -5,19 +5,19 @@ quote: "Nếu cây bút bắt đầu rên ư ử, xin rời khỏi phòng. Nếu
 by: "Sách hướng dẫn đi kèm cây bút mới, trang 31"
 ---
 
-Cây bút mới được gửi tới cùng một cuốn sách hướng dẫn bốn mươi trang, trong đó ba mươi chín trang là lời cảnh báo. Đó là một cây bút hoàn hảo. Nó không cần phao, không cần sông, cũng không cần ai cầm. Người ta viết một quy tắc lên tấm thẻ, đút thẻ vào khe, thế là bút vẽ đúng những gì quy tắc nói, không sót điểm nào, cho mọi thời điểm từ $0$ đến $1$.
+Cây bút mới được gửi tới cùng một cuốn sách hướng dẫn bốn mươi trang, trong đó ba mươi chín trang là lời cảnh báo. Đó là một cây bút hoàn hảo, chẳng cần ai cầm. Người ta viết một quy tắc lên tấm thẻ, đút thẻ vào khe, thế là bút vẽ đúng những gì quy tắc nói, không sót điểm nào, cho mọi thời điểm từ $0$ đến $1$.
 
-"Hàm số tức là đường cong," Oliver nói, hai tay cậu đã xoa vào nhau. "Vậy thì cho xin vài đường cong nào." Cậu thử $t^2$ và được một đường rất đẹp. Cậu thử giá thuê thuyền và được một cái cầu thang. Suốt một giờ, cây bút làm đủ mọi việc mà một cây bút ngoan nên làm.
+"Hàm số tức là đường cong," Oliver vừa nói vừa xoa tay. "Vậy thì cho xin vài đường cong nào." Cậu thử $t^2$ và được một đường rất đẹp. Cậu thử giá thuê thuyền và được một cái cầu thang.
 
-Nhưng trong căn phòng thứ ba của bảo tàng vẫn còn trống một chiếc đinh, và ông Gelsoth chưa quên câu hỏi của mình. Có đường cong nào đứt ở mọi chỗ của nó không? Alice, cô bé mặc váy vàng, thì nghĩ về tấm thẻ. Thẻ đâu có đòi đường cong. Thẻ chỉ cần một quy tắc cho biết mỗi thời điểm ứng với một độ cao. Một quy tắc như thế có nhất thiết phải vẽ ra được không? Cô viết: *Độ cao $1$ nếu thời điểm là phân số của hai số nguyên. Độ cao $0$ nếu không phải.* Rồi cô đút thẻ vào khe, và cây bút bắt đầu rên ư ử.
+Nhưng trong căn phòng thứ ba của bảo tàng vẫn còn trống một chiếc đinh, và ông Gelsoth chưa quên câu hỏi của mình. Có đường cong nào chỗ nào cũng đứt không? Alice nhìn tấm thẻ và nghĩ: thẻ đâu có đòi đường cong. Thẻ chỉ cần một quy tắc cho biết mỗi thời điểm ứng với một độ cao. Cô viết: *Độ cao $1$ nếu thời điểm là phân số của hai số nguyên. Độ cao $0$ nếu không phải.* Rồi cô đút thẻ vào khe, và cây bút bắt đầu rên ư ử.
 
 ## Hai chai mực
 
-Bút lao lên lao xuống nhanh đến nỗi chỉ còn thấy một làn sương xanh. Nó uống cạn một chai mực, rồi cạn luôn chai thứ hai. Khi sương tan, trên giấy là hai đường thẳng, một ở dưới, một ở trên, cứ như kẻ bằng thước.
+Bút lao lên lao xuống nhanh đến nỗi chỉ còn thấy một làn sương xanh. Nó uống cạn một chai mực, rồi cạn luôn chai thứ hai. Khi sương tan, trên giấy là hai đường thẳng, một ở dưới, một ở trên.
 
-![Hình 1. Cây bút mới, hai chai mực đã cạn và tờ giấy. Trông như hai đường thẳng, mà chỉ là một hàm số.](figs/01-vi.svg)
+![Hình 1. Cây bút mới, hai chai mực đã cạn và tờ giấy. Trông như hai đường thẳng, mà chỉ là một hàm số. Ở đây chỉ vẽ được một ít điểm của nó.](figs/01-vi.svg)
 
-Oliver thất vọng. Tốn ngần ấy mực mà được có hai đường! Vả lại cậu nhớ chắc rằng hàm số không được có hai độ cao cùng một lúc. Đúng thế, và ở đây cũng không có. Mỗi thời điểm chỉ có một điểm, hoặc ở trên, hoặc ở dưới. Soi kính lúp thì thấy cả hai đường đều đầy lỗ hổng, và chỗ nào đường này hổng thì đường kia có điểm.
+Oliver thất vọng. Tốn ngần ấy mực mà được có hai đường! Vả lại hàm số đâu được có hai độ cao cùng một lúc. Mà đúng là nó không có. Mỗi thời điểm chỉ có một điểm, hoặc ở trên, hoặc ở dưới. Cả hai đường đều đầy lỗ hổng, mỗi lỗ chỉ rộng đúng một điểm, và chỗ nào đường này hổng thì đường kia có điểm.
 
 | Thời điểm $t$ | Có phải phân số không? | Độ cao $D(t)$ |
 |---|---|---:|
@@ -27,9 +27,9 @@ Oliver thất vọng. Tốn ngần ấy mực mà được có hai đường! V�
 | $\frac{\sqrt2}{1000}$ | không | 0 |
 | $\frac{17}{1000}$ | có | 1 |
 
-Hai loại ấy trộn vào nhau kỹ đến mức nào? Bạn hãy lấy một khoảng bất kỳ, chẳng hạn từ $0{,}3$ đến $0{,}301$. Từ $0$, ta đi từng bước dài $\frac1{1001}$. Bước này ngắn hơn khoảng, nên thế nào cũng có một bước rơi vào trong, và chỗ rơi là một phân số. Giờ ta đi từng bước dài $\frac{\sqrt2}{2000}$. Bước này cũng ngắn hơn khoảng, mà không bước nào rơi trúng phân số, vì nếu trúng thì chính $\sqrt2$ đã là phân số. Khoảng nhỏ hơn thì ta bước ngắn hơn. Vậy **khoảng nào cũng chứa thời điểm của cả hai loại**, dù khoảng có nhỏ đến đâu.
+Hai loại ấy trộn vào nhau kỹ đến mức nào? Bạn hãy lấy một khoảng bất kỳ, chẳng hạn từ $0{,}3$ đến $0{,}301$. Ta xuất phát từ $0$ và đi từng bước dài $\frac1{1001}$. Bước này ngắn hơn khoảng, nên thế nào cũng có một bước rơi vào trong, và chỗ rơi là một phân số. Giờ ta lại xuất phát từ $0$ và đi từng bước dài $\frac{\sqrt2}{2000}$. Bước này cũng ngắn hơn khoảng. Rời điểm xuất phát rồi thì không bước nào rơi trúng phân số, vì nếu trúng thì chính $\sqrt2$ cũng là phân số, mà nó thì không phải. (Ta đã thấy điều này ở Chương 1, truyện "Bến đò không có vạch".) Khoảng nhỏ hơn thì ta bước ngắn hơn. Vậy **khoảng nào cũng chứa thời điểm của cả hai loại**, dù khoảng có nhỏ đến đâu.
 
-Đến đây thì ván cược nào cũng thua. Giả sử có người bảo giới hạn tại một chỗ nào đó là $L$. Ta nêu sai số $\frac12$. Trong mọi khoảng đều có điểm ở độ cao $1$ và điểm ở độ cao $0$. Nếu $L$ cách cả hai chưa tới $\frac12$, thì $0$ và $1$ phải cách nhau chưa tới $1$. Thế nên không chỗ nào có giới hạn, kể cả giới hạn một phía. Đường này đứt khắp nơi, và chỗ đứt nào cũng thuộc loại thứ ba.
+Đến đây thì ván cược nào cũng thua. Giả sử có người bảo giới hạn tại một chỗ nào đó là $L$. Ta nêu sai số $\frac12$. Trong mọi khoảng đều có điểm ở độ cao $1$ và điểm ở độ cao $0$. Nếu $L$ cách cả hai chưa tới $\frac12$, thì $0$ và $1$ phải cách nhau chưa tới $1$. Thế nên không chỗ nào có giới hạn. Giới hạn một bên cũng không có nốt, vì nửa bên phải của một khoảng cũng là một khoảng, và trong đó cũng có đủ hai loại. Đường này đứt khắp nơi, và chỗ đứt nào cũng thuộc loại thứ ba.
 
 Ông Gelsoth treo nó lên chiếc đinh còn trống. Ông lùi lại mấy bước. Từ chỗ ấy nhìn lên thì chỉ là hai đường thẳng, và khách tham quan hỏi vì sao thứ này lại nằm trong bảo tàng.
 
@@ -39,7 +39,7 @@ Hai loại ấy trộn vào nhau kỹ đến mức nào? Bạn hãy lấy một 
 | "Lên đi!" rồi lại "Xuống ngay!"
 |     Giữa hai lần xuống lại đầy lần lên.
 | Vẽ đồi, vẽ mái nhà bên,
-|     Vẽ bao nhiêu sóng còn nguyên một dòng.
+|     Vẽ bao nhiêu sóng vẫn liền một dòng.
 |
 | Hôm nay, thưa bác, thưa ông,
 |     Hai chai mực cạn mà trông ra gì?
@@ -53,17 +53,17 @@ Có dỗ được một kẻ như thế không? Alice viết tấm thẻ thứ h
 
 ![Hình 2. Quy tắc thứ nhất nhân với thời điểm. Hai đường chỉ gặp nhau tại 0.](figs/02-vi.svg)
 
-Tại $0$ giá trị là $0$. Các giá trị khác ở gần đó đều nằm giữa $0$ và $t$, mà hai bờ này gặp nhau tại $0$. Theo quy tắc kẹp, giới hạn ở đó bằng $0$, nên hàm số liên tục tại $0$. Ở mọi chỗ khác, khoảng nào cũng vẫn có hai độ cao, và không có giới hạn. Vậy một hàm số có thể liên tục tại đúng một chỗ, ngoài ra không còn chỗ nào nữa. Nghe thật khó tin, nếu ta cứ coi liên tục là chuyện của cả đường cong. Nhưng ván cược xưa nay vẫn chơi tại từng chỗ một.
+Tại $0$ giá trị là $0$. Mọi giá trị khác đều nằm giữa đường ở độ cao $0$ và đường $t$. Hai đường ấy như hai bờ của một con lạch, và hai bờ gặp nhau tại $0$. Theo quy tắc kẹp, giới hạn ở đó bằng $0$, nên hàm số liên tục tại $0$. Ở mọi chỗ khác, khoảng nào cũng vẫn có hai độ cao, và không có giới hạn. Vậy một hàm số có thể liên tục tại đúng một chỗ, ngoài ra không còn chỗ nào nữa. Nghe thì lạ, nhưng ván cược xưa nay vẫn chơi tại từng chỗ một.
 
 ## Mưa điểm
 
-Bây giờ Oliver muốn tự tay viết một tấm thẻ. Cậu đã chán hai độ cao và nghĩ ra một quy tắc công bằng hơn. Phân số nào cũng viết được ở dạng tối giản $\frac pq$, tức là tử và mẫu không còn ước chung nào ngoài $1$. Cứ cho phân số ấy đứng ở độ cao $\frac1q$. Mọi thời điểm khác ở lại độ cao $0$.
+Bây giờ Oliver muốn tự tay viết một tấm thẻ. Phân số nào cũng viết được ở dạng tối giản $\frac pq$, tức là tử và mẫu không còn ước chung nào ngoài $1$. Cứ cho phân số ấy đứng ở độ cao $\frac1q$. Mọi thời điểm khác ở lại độ cao $0$.
 
-Vậy $\frac12$ đứng ở $\frac12$, cả $\frac13$ lẫn $\frac23$ đứng ở $\frac13$, còn $\frac7{10}$ đứng ở $\frac1{10}$. Hai số $0=\frac01$ và $1=\frac11$ đứng ở $1$. Cây bút rên ư ử, nhưng không hát. Trên giấy hiện ra một cơn mưa điểm. Trên cao có mấy giọt to, càng xuống dưới giọt càng nhiều và càng nhỏ.
+Vậy $\frac12$ đứng ở $\frac12$, cả $\frac13$ lẫn $\frac23$ đứng ở $\frac13$, còn $\frac7{10}$ đứng ở $\frac1{10}$. Hai số $0=\frac01$ và $1=\frac11$ đứng ở $1$. Cây bút rên ư ử, nhưng không hát. Trên giấy hiện ra một cơn mưa những dấu chấm, một cơn mưa điểm. Trên cao có mấy giọt to, càng xuống dưới giọt càng nhiều và càng nhỏ.
 
-![Hình 3. Mưa điểm. Mỗi phân số treo ở độ cao một chia cho mẫu số của mình. Hình vẽ các điểm có mẫu số đến 60.](figs/03-vi.svg)
+![Hình 3. Mưa điểm. Mỗi phân số treo ở độ cao một chia cho mẫu số của nó, ở đây vẽ đến mẫu số 60. Mọi thời điểm khác đứng ở độ cao 0, các điểm ấy không vẽ.](figs/03-vi.svg)
 
-"Đứt khắp nơi," Oliver nói, vẻ rất hài lòng. Phân số có ở khắp nơi, và tại mỗi phân số lại treo một giọt cao hơn mặt đất. Ở giữa chúng thì lấy đâu ra chỗ yên tĩnh?
+"Đứt khắp nơi," Oliver nói, vẻ rất hài lòng. Giữa ngần ấy giọt thì lấy đâu ra chỗ yên tĩnh?
 
 Alice đếm các giọt, bắt đầu từ trên cao.
 
@@ -77,9 +77,9 @@ Alice đếm các giọt, bắt đầu từ trên cao.
 
 Có mười một giọt cao từ $\frac15$ trở lên. Phân số thì vô hạn, nhưng từ mỗi độ cao trở lên chỉ có hữu hạn giọt, vì chỉ có hữu hạn mẫu số, và mỗi mẫu số chỉ đi với vài tử số.
 
-Giờ ta chơi ván cược tại một thời điểm không phải phân số, chẳng hạn $a=\frac{\sqrt2}2$, vào khoảng $0{,}7071$. Giá trị ở đó là $0$. Ông Gelsoth nêu sai số $\frac15$. Chỉ mười một giọt lớn kia mới phá được ván này, mà mười một giọt thì không thể có mặt khắp nơi. Giọt gần nhất treo trên $\frac23$, cách chừng $0{,}0404$. Alice bèn nêu $0{,}04$, và trong khoảng của cô mọi điểm đều thấp hơn $\frac15$.
+Giờ ta chơi ván cược tại một thời điểm không phải phân số, chẳng hạn $a=\frac{\sqrt2}2$, vào khoảng $0{,}7071$. Giá trị ở đó là $0$. Ông Gelsoth nêu sai số $\frac15$. Chỉ mười một giọt lớn kia mới phá được ván này. Giọt gần nhất treo trên $\frac23$, cách chừng $0{,}0404$. Alice bèn nêu $0{,}04$, và trong khoảng của cô mọi điểm đều thấp hơn $\frac15$.
 
-![Hình 4. Ván cược tại một nửa căn bậc hai của 2. Mười một giọt quá cao đều nằm ngoài khoảng.](figs/04-vi.svg)
+![Hình 4. Ván cược tại một nửa căn bậc hai của 2. Mười một giọt quá cao đều nằm ngoài khoảng. Trong các điểm ở độ cao 0, hình chỉ vẽ điểm tại chính chỗ đang xét.](figs/04-vi.svg)
 
 | Sai số | Số giọt quá cao | Giọt gần nhất | Alice nêu |
 |---:|---:|---:|---:|
@@ -89,57 +89,57 @@ Giờ ta chơi ván cược tại một thời điểm không phải phân số,
 
 Lần nào cũng làm được như vậy. Với sai số $\varepsilon$, ta lấy mọi phân số có $\frac1q\ge\varepsilon$. Từ $0$ đến $1$ chỉ có hữu hạn phân số như thế. Trong số đó, không kể chính $a$, có một phân số gần $a$ nhất, và ta cho khoảng dừng lại trước nó. **Vậy giới hạn của cơn mưa là $0$ tại mọi chỗ.** Tại một thời điểm không phải phân số, giá trị cũng là $0$. Ở đó hàm số liên tục. Tại một phân số, giá trị là $\frac1q$, khác $0$. Ở đó hàm số bị đứt, và là chỗ đứt bỏ được.
 
-Thế là Oliver đúng ở các phân số và sai ở mọi chỗ còn lại. Hàm số liên tục tại $\frac{\sqrt2}2$, vậy mà gần chỗ ấy bao nhiêu tùy thích vẫn có chỗ đứt. Cậu lại đi lấy cây cọ, vì chỗ đứt bỏ được thì chấm một giọt mực là lành. Mỗi phân số cần một giọt. Xong trang đầu của bản danh sách, cậu cất cọ đi và tuyên bố rằng về nguyên tắc thì thế là xong.
+Thế là Oliver đúng ở các phân số và sai ở mọi chỗ còn lại. Hàm số liên tục tại $\frac{\sqrt2}2$, vậy mà gần chỗ ấy bao nhiêu tùy thích vẫn có chỗ đứt. Cậu lại đi lấy bút lông, định chấm cho mỗi phân số một giọt mực. Xong trang đầu của bản danh sách, cậu cất bút lông đi và tuyên bố rằng về nguyên tắc thì thế là xong.
 
-Có thể làm ngược lại không, tìm một hàm số liên tục tại mọi phân số và đứt tại mọi thời điểm khác? Không, không có hàm số nào như vậy. Phép chứng minh cần nhiều hơn những gì ta có ở đây, nên lúc này bạn đành tạm tin vậy.
+Thế có hàm số nào liên tục tại mọi phân số và đứt tại mọi thời điểm khác không? Không, không có hàm số nào như vậy, nhưng phép chứng minh cần nhiều hơn những gì ta có ở đây.
 
 ## Cây bút nói được gì và không nói được gì
 
-Khi mới nói về tính liên tục, ta có một hình ảnh giúp được gần như mọi người: đường cong liên tục là đường vẽ được mà không nhấc bút. Cơn mưa điểm thì liên tục tại rất nhiều chỗ, mà không cây bút nào vẽ nổi một mẩu ngắn của nó. Đó là lời cảnh báo đầu tiên. Hai tờ giấy cũ cho thấy phần còn lại.
+Nhiều người hình dung thế này: đường cong liên tục là đường vẽ được mà không nhấc bút. Nhưng cơn mưa điểm liên tục tại rất nhiều chỗ, mà không bàn tay nào vẽ nổi dù chỉ một mẩu ngắn của nó. Hai tờ giấy cũ còn cho thấy thêm.
 
 ![Hình 5. Bên trái là một hàm số liên tục mà không bàn tay nào vẽ được đến cuối. Bên phải là một hàm số liên tục cần hai nét bút.](figs/05-vi.svg)
 
-Tờ thứ nhất là tờ giấy có những con sóng mệt. Càng gần giữa trưa, nước lên xuống càng nhanh, nhưng sóng thấp dần giữa hai bờ, và ta cho giá trị đúng trưa là $240$. Theo quy tắc kẹp, hàm số liên tục tại lúc đúng trưa. Bạn thử vẽ mà xem! Trước giữa trưa có vô hạn con sóng. Các đỉnh sóng và đáy sóng cách mực giữa $\frac{20}3$, $\frac{20}5$, $\frac{20}7$ xen-ti-mét, và cứ thế tiếp tục. Ta cộng các quãng ấy lại. $\frac{20}5+\frac{20}7$ lớn hơn hai lần $\frac{20}8$, tức là lớn hơn $5$. Bốn quãng kế tiếp, từ $\frac{20}9$ đến $\frac{20}{15}$, lớn hơn bốn lần $\frac{20}{16}$, lại hơn $5$. Tám quãng sau đó cũng cho hơn $5$, và cứ như vậy mãi. Trong giờ cuối cùng, cây bút phải đi một quãng dài hơn bất kỳ số xen-ti-mét nào bạn kể ra. Đường cong thì liên tục, mà chẳng ai vẽ được đến cuối.
+Tờ thứ nhất là tờ giấy có những con sóng mệt. Càng gần giữa trưa, nước lên xuống càng nhanh, nhưng sóng thấp dần giữa hai bờ, và ta cho giá trị đúng trưa là $240$. Theo quy tắc kẹp, hàm số liên tục tại lúc đúng trưa. Trước giữa trưa có vô hạn con sóng. Các đỉnh sóng và đáy sóng cách mực giữa ít nhất $\frac{20}3$, $\frac{20}5$, $\frac{20}7$ xen-ti-mét, và cứ thế tiếp tục. Ta cộng các quãng ấy lại. Cả $\frac{20}5$ lẫn $\frac{20}7$ đều lớn hơn $\frac{20}8$, tức là hơn $2{,}5$. Cộng lại được hơn $5$. Bốn quãng kế tiếp, từ $\frac{20}9$ đến $\frac{20}{15}$, quãng nào cũng lớn hơn $\frac{20}{16}$, tức là hơn $1{,}25$. Cộng lại cũng được hơn $5$. Tám quãng sau đó lại cho hơn $5$, và cứ như vậy mãi. Vậy trong giờ cuối cùng cây bút phải đi một quãng dài vô tận: bạn nêu bao nhiêu xen-ti-mét, quãng ấy cũng dài hơn. Đường cong thì liên tục, mà chẳng bàn tay nào vẽ được đến cuối.
 
 Tờ thứ hai là $\frac1t$, với mọi $t$ khác $0$. Nó cần hai nét, tức là phải nhấc bút. Nhưng ta chỉ hỏi về tính liên tục ở nơi hàm số có giá trị. Tại mỗi nơi như thế, $\frac1t$ đều liên tục theo quy tắc của thương. Tại $0$ thì chẳng có gì để mà đứt. Ta nhấc bút vì tập xác định có một chỗ trống.
 
 | Quy tắc | Liên tục tại | Có vẽ được không? |
 |---|---|---|
-| Phân số thì 1, còn lại 0 | không chỗ nào | không, trông như hai đường thẳng |
-| Phân số thì $t$, còn lại 0 | chỉ tại 0 | không |
+| Phân số: cao 1. Còn lại: cao 0 | không chỗ nào | không, trông như hai đường thẳng |
+| Phân số: cao $t$. Còn lại: cao 0 | chỉ tại 0 | không |
 | Mưa điểm | mọi thời điểm không phải phân số | không |
 | Sóng mệt, đúng trưa là 240 | mọi chỗ | không vẽ được đến cuối |
 | $1/t$ | mọi chỗ của tập xác định | được, với hai nét |
 
-Vậy cây bút không bao giờ nhấc lên là một người bạn tốt nhưng là một quan tòa kém. Khi còn ngờ, hãy để ván cược phân xử, với $\varepsilon$ và $\delta$, tại từng chỗ một.
+Vậy hình ảnh cây bút không nhấc lên giúp ta dễ hình dung, nhưng đừng nhờ nó phân xử. Khi còn ngờ, hãy hỏi ván cược, với $\varepsilon$ và $\delta$, tại từng chỗ một.
 
-Người ta nuôi những con vật kỳ quặc này để làm gì? Ai xây cầu cũng cho chạy thử qua cầu một xe hàng nặng hơn mọi cỗ xe sau này. Một câu khẳng định về hàm số cũng nên được thử với cơn mưa điểm trước khi ta tin nó. Nếu câu ấy chỉ đúng với những đường vẽ được, thì tới đây nó sập, và sập trong bảo tàng vẫn hơn. Còn một lời cảnh báo nữa: cỗ máy nào tính với một số cố định các chữ số thập phân thì chỉ biết phân số. Bạn cứ hỏi cỗ máy tính bằng đồng của ông Gelsoth về tấm thẻ đầu tiên, lần nào nó cũng trả lời là $1$. Nó sẽ tưởng đường cong điên kia là một đường thẳng nằm trên cao, và chẳng mảy may nghi ngờ.
+Người ta giữ những của lạ này để làm gì? Để thử. Câu khẳng định nào về hàm số mà chỉ đúng với những đường vẽ được thì gặp mưa điểm là sập ngay. Còn một lời cảnh báo nữa: cỗ máy nào tính với một số cố định các chữ số thập phân thì chỉ biết phân số. Bạn cứ hỏi cỗ máy tính bằng đồng của ông Gelsoth về tấm thẻ đầu tiên, lần nào nó cũng trả lời là $1$. Nó tưởng đường cong điên kia là một đường thẳng nằm trên cao.
 
 ## Con đường đã đi
 
-![Hình 6. Cách thử một quy tắc mà không ai vẽ được.](figs/06-vi.svg)
+![Hình 6. Cách thử một quy tắc mà không ai vẽ được. Đọc quy tắc trước, rồi hỏi ba câu tại chỗ đang xét.](figs/06-vi.svg)
 
 Tấm thẻ là của Oliver, nên cậu được viết bài thơ để lồng vào khung.
 
 ::: {.verse}
 **Mưa điểm**
 
-| Phần hai treo trên đỉnh,
-| Phần ba thấp hơn rồi.
-| Phần mười rồi phần trăm
-| Li ti như bụi rơi.
+| Phần hai treo cao tít,
+|     Phần ba thấp hơn rồi.
+| Phần trăm giọt nhỏ nhít,
+|     Li ti như bụi rơi.
 |
-| Đứng chỗ nào cũng được,
-| Vạch thấp cũng chẳng sao.
-| Cứ nhìn gần chút nữa,
-| Quanh bạn hết giọt cao.
+| Đứng đâu thì cũng được,
+|     Đừng đếm giọt trên đầu.
+| Khép khoảng vào vài bước,
+|     Giọt cao còn thấy đâu!
 :::
 
-Khuya hôm ấy có người giở tới trang cuối của cuốn sách hướng dẫn. Đó là trang duy nhất không có lời cảnh báo nào. *Bây giờ hãy cho bút vẽ một thứ gì êm ả*, trang ấy viết. Alice bèn xin con đường đi từ ngôi làng ở độ cao $800$ mét lên đèo $1300$ mét, không có một bước nhảy nào. Chẳng ai đứng xem, vì đến giờ ai cũng đã học được cách không tin vào mắt mình. Nhưng ra tới cửa thì cô dừng lại. Nếu đúng là không thể dựa vào hình vẽ, thì làm sao biết chắc con đường như thế có lúc đi qua độ cao $1000$ mét?
+Khuya hôm ấy có người giở tới trang cuối của cuốn sách hướng dẫn. Đó là trang duy nhất không có lời cảnh báo nào. *Bây giờ hãy cho bút vẽ một thứ gì êm ả*, trang ấy viết. Alice bèn xin con đường đi từ ngôi làng ở độ cao $800$ mét lên đèo $1300$ mét, không có một bước nhảy nào. Chẳng ai đứng xem. Nhưng ra tới cửa thì cô dừng lại. Nếu không thể dựa vào hình vẽ, thì làm sao biết chắc con đường như thế có lúc đi qua độ cao $1000$ mét?
 
 ## Bí mật toán học
 
-> Hàm số của các tấm thẻ, với $x$ là số thực:
+> Hàm số của tấm thẻ thứ nhất và thứ ba, với $x$ là số thực (tấm thứ hai là $x\,D(x)$):
 >
 > $$\begin{gathered}D(x)=\begin{cases}1&x\text{ hữu tỉ}\\0&x\text{ vô tỉ}\end{cases}\\T(x)=\begin{cases}\frac1q&x=\frac pq\text{ tối giản, }q\ge1\\0&x\text{ vô tỉ}\end{cases}\end{gathered}$$
 >
@@ -176,6 +176,6 @@ Cách đọc các ký hiệu: số hữu tỉ là phân số của hai số nguy
 
 ## Ghi chú lịch sử
 
-**Hàm số đầu tiên không có hình.** Nửa đầu thế kỷ 19, nhiều nhà toán học vẫn coi hàm số là một công thức, hoặc một đường cong mà tay người vẽ được. Peter Gustav Lejeune Dirichlet hiểu từ này rộng hơn: mỗi $x$ ứng với một giá trị, và không cần có công thức chung nào. Ông đưa ra ví dụ về một quy tắc nhận một giá trị tại mọi số hữu tỉ và một giá trị khác tại mọi số vô tỉ. Hàm này gián đoạn tại mọi điểm. Nó không dùng để tính toán gì cả. Nó cho thấy hai chữ "hàm số" rộng đến chừng nào, và từ đó ai nói "mọi hàm số" cũng không thể chỉ nghĩ tới những đường cong nữa.
+**Hàm số đầu tiên không có hình.** Nửa đầu thế kỷ 19, nhiều nhà toán học vẫn coi hàm số là một công thức, hoặc một đường cong mà tay người vẽ được. Peter Gustav Lejeune Dirichlet hiểu từ này rộng hơn: mỗi $x$ ứng với một giá trị, và không cần có công thức chung nào. Ông đưa ra ví dụ về một quy tắc nhận một giá trị tại mọi số hữu tỉ và một giá trị khác tại mọi số vô tỉ. Hàm này gián đoạn tại mọi điểm. Nó không dùng để tính toán gì cả. Nó cho thấy hai chữ "hàm số" rộng đến chừng nào.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "The function concept", MacTutor, University of St Andrews.*
