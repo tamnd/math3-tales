@@ -29,7 +29,7 @@ The question of the chapter: how can a suitcase with a finite size hold a world 
 | 5.2 | The continuous image of a compact space is compact. So a continuous function to the numbers has a largest value | A machine can stretch a string for ever | Rugs are carried back through the machine |
 | 5.2 | A continuous bijection from a compact space to a Hausdorff space is a homeomorphism | One must always check the way back | The string that becomes a ring, with one end and with two ends |
 | 5.3 Products | The tube lemma: an open set about a whole column holds a tube, if the column is compact | Room at each height gives room for one ladder | The ladder in the tall aisle |
-| 5.3 | It fails for a column without end | The same | The aisle of width 2/y, the ladder of 10 cm stops at 20 m |
+| 5.3 | It fails for a column without end | The same | The aisle with room 1/y on each side, the ladder of 10 cm stops at 20 m |
 | 5.3 | The product of finitely many compact spaces is compact, and why | Two infinite things give a worse one | The wall of rugs |
 | 5.3 | In the space of n numbers, compact means closed and bounded. Outside it this can fail | Closed and bounded is the definition | A table of pieces of the plane |
 | 5.3 | If a product is compact, so is each factor. The shadow along a compact factor of a closed set is closed | A shadow of a closed set is always closed | The shadow of the hyperbola |
@@ -47,8 +47,8 @@ The question of the chapter: how can a suitcase with a finite size hold a world 
 | 5.6 Proper | A map is proper if each compact set comes from a compact set | A continuous map also pulls compact sets back | The machines that return the books |
 | 5.6 | It is asked of every compact set | One suitcase is enough | The machine 1/(1+x²) passes with [0.1, 1] and fails with [0, 1] |
 | 5.6 | Proper means: what goes to infinity comes out at infinity | Proper means that the machine is one to one | The knot goes to the knot |
-| 5.6 | A proper map to a locally compact Hausdorff space is closed. Compact fibres alone are not enough | A closed set always comes out closed | The arc tangent |
-| 5.6 | Use: a proper function has a lowest or a highest value somewhere, two proper maps in a row are proper | It is only a word | The lowest point of a valley |
+| 5.6 | A proper map to a locally compact Hausdorff space is closed. Compact fibres alone are not enough | A closed set always comes out closed | The machine 2^x, which drops the place 0 |
+| 5.6 | Use: a proper function that never goes below 0 has a lowest value, two proper maps in a row are proper | It is only a word | The lowest point of a valley |
 
 ## The scenes and the endings
 

@@ -77,7 +77,7 @@ Tales.start('last-rug', (box, lang) => {
   const ends = REACH.map(r => el('button', { type: 'button', onclick: () => { q = r; show(); } }, r ? `1/${r}` : (vi ? 'gỡ điểm 0 và 1' : 'no 0 and no 1')));
   function show() {
     const kids = [], left = 1 / (n + 1), hi = Math.min(0.999, 2.2 * Math.max(left, q ? 1 / q : 0));
-    kids.push(el('path', { d: `M50 88 L590 260 H50 Z`, fill: BLUE, opacity: 0.07 }));
+    kids.push(el('path', { d: `M50 88 H${50 + 540 * hi} L590 260 H50 Z`, fill: BLUE, opacity: 0.07 }));
     strip(kids, 76, 1); strip(kids, 246, hi);
     svg.replaceChildren(...kids);
     ends.forEach((b, i) => b.setAttribute('aria-pressed', REACH[i] === q));

@@ -42,8 +42,8 @@ Thử từng chỗ riêng lẻ cũng chưa đủ. Với cỗ máy lũy thừa, m
 | Gọi không đến một, chỉ ngần ấy thôi.
 | Đường tây tôi bước, bước rồi,
 | Nhà này vừa hết, một người lại thưa.
-| Trà pha xin cứ để chờ,
-| Ngày nào về tới, bây giờ biết đâu.
+| Phần trà xin hãy cứ chừa,
+| Ngày về chắc phải đến mùa sang năm.
 :::
 
 ## Nút thắt về với nút thắt
