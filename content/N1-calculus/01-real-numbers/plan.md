@@ -57,8 +57,8 @@ One length is 100 metres. The river is one length wide. The rope starts at the p
 - Friday (1.4): the bell cord, and the cat on the old rope.
 - Week 2 (1.5): one side of the garden is cut from a thin sample rope with the unit 10 metres. The ferry rope stays whole. The goat gets only what is left over at the end.
 - Week 3 (1.6, 1.7): the parcel and the passenger book. Oliver writes to the makers.
-- Week 4 (1.8): the second crate comes, from the other shed. Both ropes are tried, and the first passengers arrive.
-- The morning after (1.9): the bill for the ropes, 144 pennies to each shed.
+- Week 4 (1.8): the rope in the first crate is from the left shed. The second crate comes, from the right shed. Fenoth hangs up no rope before she knows what its places are made of. Both ropes are tried, and the first passengers arrive.
+- The morning after (1.9): the bill for the ropes, 144 pennies to each shed, 288 together. Fenoth lays out 289, and the goat gets the last one.
 - The board has twelve nails. The eleven rules hang there in 1.2, and the twelfth is hung up in 1.3.
 - A tale says each idea of an earlier tale again in one clause. Nobody needs the tale before.
 - In Vietnamese the guest is "bà Fenoth", the ferry "con đò", the marks "vạch", the landing "bến".

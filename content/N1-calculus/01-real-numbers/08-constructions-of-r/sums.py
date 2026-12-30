@@ -51,5 +51,5 @@ if __name__ == '__main__':
     assert above == [(F('0.4'), F('0.7')), (F('0.34'), F('0.67')), (F('0.334'), F('0.667'))]
     assert [a + b for a, b in below] == [F('0.9'), F('0.99'), F('0.999')]
     assert [a + b for a, b in above] == [F('1.1'), F('1.01'), F('1.001')]
-    assert [sum(y) - sum(x) for x, y in zip(below, above)] == [F('0.2'), F('0.02'), F('0.002')]
+    assert [sum(y) - sum(x) for x, y in zip(below, above, strict=True)] == [F('0.2'), F('0.02'), F('0.002')]
     print('ok')
