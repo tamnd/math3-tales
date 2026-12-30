@@ -5,7 +5,7 @@ quote: "Gentlemen are asked not to count during the waltz."
 by: "Rule 4 of the harvest dance"
 ---
 
-Since nobody could buy a field that is wider than the sun, the cousins decided to hold the harvest dance first and to be sad afterwards. The old farmer had always held it on a floor of square tiles in front of the barn. There was one difficulty about this floor. In the first half of the evening it was a square. In the interval, when everybody was thirsty, the same tiles were taken up and laid again as a triangle, with one tile in the first row, two in the second, three in the third and so on. No tile was allowed to be left over, for somebody would have fallen over it.
+Nobody could buy a field that is wider than the sun, but there was still a harvest dance to prepare. The old farmer had always held it on a floor of square tiles in front of the barn. There was one difficulty about this floor. In the first half of the evening it was a square. In the interval, when everybody was thirsty, the same tiles were taken up and laid again as a triangle, with one tile in the first row, two in the second, three in the third and so on. No tile was allowed to be left over, for somebody would have fallen over it.
 
 The old man had had $36$ tiles. They make a square of six by six, and they make a triangle with eight rows, since $1+2+3+4+5+6+7+8=36$.
 
@@ -59,7 +59,7 @@ It was a sensible doubt. We have made a list by multiplying, and a list that is 
 | He'd laid them left, he'd laid them right,
 |     And some were still to go.
 |
-| At twelve twenty-five at last he cried,
+| Twelve twenty-five! At last he cried,
 |     "It fits! The night is won!"
 | "You might," the middle one replied,
 |     "Have thought, and slept, like one."
@@ -75,9 +75,11 @@ First let us put the answers on a ruler. Behind each pair stands a number, $x+y\
 
 Now suppose that the youngest is right and somewhere between two marks a stranger is sitting, for example between $33.97$ and $197.99$. Let us call its number $\beta$. We do not know it. But we know what we can do to it. An answer divided by an answer is again an answer, because to divide by $3+\sqrt8$ is the same as to multiply by its mirror picture $3-\sqrt8$. So we divide the stranger by $3+\sqrt8$, and it moves one step to the left. We do it again. Now it is an answer between $1$ and $5.83$.
 
-And there nobody lives. A number above $1$ belongs to a pair in which both sides are larger than $0$. (Its mirror picture is $1$ divided by it and lies between $0$ and $1$. The sum of the two is $2x$ and their difference is $2y\sqrt8$, and both are positive.) So $y$ would be at least $1$. But then $x$ is at least $3$, and the number is at least $5.83$. There is no room below that.
+And there nobody lives. To see why, look at an answer together with its mirror picture. The pair $(17,\ 6)$ gives $17+6\sqrt8=33.97$ and $17-6\sqrt8=0.03$. The sum of the two is $34$, twice the $17$, and their difference is $33.94$, twice $6\sqrt8$. The product is $1$.
 
-So there was no stranger. **Each answer is a power of the smallest one.** Alice had not looked at a single number between $36$ and $1{,}225$, and yet she knew more than the youngest, who had looked at nearly all of them. He knew that there was no floor as far as he had come. She knew it for the whole ruler, which has no end.
+It is the same with the stranger. His number is above $1$, so its mirror picture, which is $1$ divided by it, lies between $0$ and $1$. The sum is $2x$ and the difference is $2y\sqrt8$. Both are positive, so $x$ and $y$ are positive whole numbers. Then $y$ is at least $1$, and $x^2=8y^2+1$ is at least $9$. So $x$ is at least $3$, and the number $x+y\sqrt8$ is at least $3+\sqrt8=5.83$. Between $1$ and $5.83$ there is no answer.
+
+So there is no stranger. **Each answer is a power of the smallest one.** The youngest knew that there was no floor as far as he had come. Alice knew it for the whole ruler, which has no end, and she had not tried a single number.
 
 The same thought holds for each $d$ that is not a square. The smallest answer with $y>0$ is therefore called the **fundamental solution**. The rest of the hill grows from it.
 
@@ -97,14 +99,14 @@ Where does the proof break? Take the answer $(99,\ 35)$ and divide it by $17+6\s
 
 There is one thing more in the table, and it is good for people who do not like roots. Look at the sides of the squares: $1,\ 6,\ 35,\ 204$. Six times $6$ is $36$, and take away $1$: that is $35$. Six times $35$ is $210$, and take away $6$: that is $204$.
 
-This is not an accident either. Let $\varepsilon$ stand for $3+\sqrt8$. Its square is $17+6\sqrt8$, and that is six times $\varepsilon$ less $1$, for $6\varepsilon=18+6\sqrt8$. So $\varepsilon^2=6\varepsilon-1$. Multiply this by any power of $\varepsilon$, and it says: the next one is six times the last one, less the one before. It is true for the whole numbers, for the $x$ and for the $y$, each by itself.
+This is not an accident either. Let $\varepsilon$, epsilon, stand for the seed $3+\sqrt8$. Its mirror picture $3-\sqrt8$ is $1/\varepsilon$. Add the two, and the roots cancel: $\varepsilon+1/\varepsilon=6$. Now multiply by $\varepsilon$, and you have $\varepsilon^2+1=6\varepsilon$, or $\varepsilon^2=6\varepsilon-1$. Multiply again by $\varepsilon$, and you have $\varepsilon^3=6\varepsilon^2-\varepsilon$, and so on. Each power is six times the last one, less the one before. On both sides the numbers without a root must agree, and so must the numbers in front of $\sqrt8$. So the rule holds for the $x$ and for the $y$, each by itself.
 
 | | before | first | second | third | fourth | fifth |
 |---|---:|---:|---:|---:|---:|---:|
 | $x$ | 1 | 3 | 17 | 99 | 577 | 3,363 |
 | $y$ | 0 | 1 | 6 | 35 | 204 | 1,189 |
 
-The last column was not calculated with roots. It is $6\cdot577-99$ and $6\cdot204-35$. The six is twice the $3$ of the seed. For another $d$ one takes twice the $x$ of its own fundamental solution.
+The last column was not calculated with roots. It is $6\cdot577-99$ and $6\cdot204-35$. The six is twice the $3$ of the seed. For another $d$ nothing changes but this number: the seed $x_1+y_1\sqrt d$ and its mirror picture add up to $2x_1$, so one takes $2x_1$ times the last one.
 
 Now anybody can say what the tile maker may expect from this farm. The sides grow about $5.83$ times from floor to floor, and the numbers of tiles about $34$ times. Below one million there are four floors, with $1$, $36$, $1{,}225$ and $41{,}616$ tiles, and no fifth one will ever be discovered there.
 
@@ -114,7 +116,7 @@ Now anybody can say what the tile maker may expect from this farm. The sides gro
 
 ![Figure 6. From the dance floor to the complete list.](figs/06-en.svg)
 
-At noon the youngest came back with his cart. He had found a floor, he said, and it had $1{,}225$ tiles. Everybody praised him, and in the evening there was dancing on it, before the interval in the square and afterwards in the triangle. The notary had rung for the interval with her alarm clock, twice. On the programme stood a verse:
+At noon the youngest came back with his cart. He had found a floor, he said, and it had $1{,}225$ tiles. In the evening there was dancing on it, before the interval in the square and afterwards in the triangle. The notary had rung for the interval with her alarm clock, twice. On the programme stood a verse:
 
 ::: {.verse}
 **One Seed**
@@ -126,8 +128,8 @@ At noon the youngest came back with his cart. He had found a floor, he said, and
 |
 | Suppose one hid between two more.
 | Divide it down from floor to floor:
-| It lands below the seed, and there
-| Is nobody at all. Just air.
+| It lands below the seed, and that
+| Is where no number ever sat.
 |
 | But if your seed is second best,
 | You get one half and miss the rest.
@@ -175,7 +177,7 @@ How to read the signs: $\varepsilon$, epsilon, is a number that contains a root,
 
 ## History notes
 
-**Squares that are triangles.** Which numbers are square and triangular at the same time is a question that has been asked again and again, because everybody can begin it with a handful of pebbles. In 1730 Leonhard Euler showed that there are endlessly many. The list goes on after our floors with $1{,}413{,}721$ and $48{,}024{,}900$. Each of these numbers can be found by multiplying the seed $3+\sqrt8$ by itself.
+**Squares that are triangles.** Which numbers are square and triangular at the same time is a question that has been asked again and again, because everybody can begin it with a handful of pebbles. In 1730 Leonhard Euler showed that there are endlessly many. The list goes on after our floors with $1{,}413{,}721$ and $48{,}024{,}900$. The powers of the seed $3+\sqrt8$ give the sides, and the number of tiles is the square of the side: $1{,}189^2=1{,}413{,}721$.
 
 *Source: MathWorld, "Square Triangular Number".*
 

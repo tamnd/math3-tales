@@ -5,19 +5,19 @@ quote: "Xin quý ông đừng đếm gạch trong lúc nhảy van."
 by: "Điều 4, nội quy đêm hội mùa"
 ---
 
-Vì không ai mua nổi một thửa ruộng rộng hơn cả mặt trời, ba người cháu quyết định cứ mở hội mùa trước đã, buồn thì để sau. Năm nào ông lão chủ trại cũng mở hội trên một sàn gạch vuông trước cửa nhà kho. Sàn ấy có một chỗ rắc rối. Nửa đầu buổi tối, nó là hình vuông. Đến giờ nghỉ, trong lúc ai cũng khát, người ta gỡ đúng những viên gạch ấy lên rồi xếp lại thành hình tam giác, hàng đầu một viên, hàng thứ hai hai viên, hàng thứ ba ba viên, cứ thế tiếp. Không được thừa viên nào, vì thế nào cũng có người vấp phải nó.
+Không ai mua nổi một thửa ruộng rộng hơn cả mặt trời, nhưng còn hội mùa thì vẫn phải lo. Năm nào ông lão chủ trại cũng mở hội trên một sàn gạch vuông trước cửa nhà kho. Sàn ấy có một chỗ rắc rối. Nửa đầu buổi tối, nó là hình vuông. Đến giờ nghỉ, trong lúc ai cũng khát, người ta gỡ đúng những viên gạch ấy lên rồi xếp lại thành hình tam giác, hàng đầu một viên, hàng thứ hai hai viên, hàng thứ ba ba viên, cứ thế tiếp. Không được thừa viên nào, kẻo thế nào cũng có người vấp.
 
 Ông lão có $36$ viên. Chúng xếp được thành hình vuông sáu nhân sáu, và cũng xếp được thành tam giác tám hàng, vì $1+2+3+4+5+6+7+8=36$.
 
 ![Hình 1. Vẫn 36 viên gạch ấy, trước giờ nghỉ và sau giờ nghỉ.](figs/01-vi.svg)
 
-Nhưng năm nay cả thung lũng kéo đến, và ba mươi sáu viên thì ít quá. Phải đặt bao nhiêu viên để sàn vừa làm được hình vuông, vừa làm được hình tam giác? Có số nào tiếp theo không? Và làm sao biết mình không bỏ sót một số nhỏ hơn?
+Nhưng năm nay cả thung lũng kéo đến, và ba mươi sáu viên thì ít quá. Phải đặt mua bao nhiêu viên để sàn vừa làm được hình vuông, vừa làm được hình tam giác? Có số nào tiếp theo không? Và làm sao biết mình không bỏ sót một số nhỏ hơn?
 
 ## Tám tam giác và một viên gạch
 
 Oliver bảo một viên cũng là một cái sàn, hình vuông một viên và tam giác một viên. Bà công chứng viên chấp thuận, dù trên ấy chỉ một người nhảy được.
 
-Cậu được giao việc xoay các tam giác qua lại để xem chúng ghép vào đâu. Hai tam giác bằng nhau ghép thành một hình chữ nhật, dài hơn rộng một viên. Chuyện ấy không mới. Nhưng rồi cậu đặt bốn hình chữ nhật như thế nối đuôi nhau thành vòng, đầu hình này tựa vào sườn hình kia, và ở chính giữa còn lại một lỗ vừa đúng một viên gạch. Cả khối là một hình vuông.
+Cậu được giao việc xoay các tam giác qua lại để xem chúng ghép vào đâu. Hai tam giác bằng nhau ghép thành một hình chữ nhật, dài hơn rộng một viên. Chuyện ấy không mới. Nhưng rồi cậu xếp bốn hình chữ nhật như thế thành vòng, như cánh chong chóng, đầu hình này tựa vào sườn hình kia, và ở chính giữa còn lại một lỗ vừa đúng một viên gạch. Cả khối là một hình vuông.
 
 ![Hình 2. Tám tam giác ba hàng và một viên gạch màu cam ghép thành hình vuông cạnh 7. Mỗi tam giác có 6 viên, và 8 nhân 6 thêm 1 là 49.](figs/02-vi.svg)
 
@@ -38,7 +38,7 @@ Và đáp số nào cũng dùng được để lát sàn. Vì $x^2=8y^2+1$ là s
 | 3 | $(99;\ 35)$ | 49 | 35 | 1225 |
 | 4 | $(577;\ 204)$ | 288 | 204 | 41 616 |
 
-Dòng thứ hai là cái sàn cũ, và dòng thứ ba là cái sàn tiếp theo. Người anh cả đi đặt $1225$ viên gạch.
+Dòng thứ hai là cái sàn cũ, và dòng thứ ba là cái sàn tiếp theo. Người anh cả đi đặt mua $1225$ viên gạch.
 
 ## Người em út đi tìm
 
@@ -49,10 +49,10 @@ Nghi ngờ như vậy là phải. Ta đã lập một danh sách bằng phép nh
 ::: {.verse}
 **Người em út tìm sàn**
 
-| Đến viên ba mươi bảy,
-| Anh út nằm ra sàn.
-| "Thế nào chẳng có số
-| Xếp được cả hai đàng."
+| Thử đến ba mươi bảy,
+| Anh út nằm sấp xem.
+| "Vuông rồi tam giác nữa,
+| Thế nào chẳng có thêm!"
 |
 | Đến bảy trăm, trời sáng,
 | Con gà gáy đầu hồi.
@@ -62,7 +62,7 @@ Nghi ngờ như vậy là phải. Ta đã lập một danh sách bằng phép nh
 | Hơn nghìn hai thì được,
 | Anh nhảy cẫng reo vang.
 | "Sao không nhân một cái?"
-| Anh hai hỏi nhẹ nhàng.
+| Anh giữa hỏi nhẹ nhàng.
 :::
 
 Alice ở lại dưới gốc lê. Cô tìm cái sàn bị bỏ sót mà không cần đứng dậy.
@@ -75,13 +75,15 @@ Trước hết, hãy đặt các đáp số lên một cây thước. Đứng sa
 
 Bây giờ giả sử người em út đúng, và ở giữa hai vạch nào đó có một người lạ đang ngồi, chẳng hạn giữa $33{,}97$ và $197{,}99$. Gọi số của người ấy là $\beta$. Ta không biết $\beta$ bằng bao nhiêu. Nhưng ta biết làm gì với nó. Đáp số chia cho đáp số lại là một đáp số, vì chia cho $3+\sqrt8$ cũng là nhân với hình trong gương của nó, $3-\sqrt8$. Vậy ta chia người lạ cho $3+\sqrt8$, và người ấy lùi sang trái một bước. Ta chia lần nữa. Giờ thì có một đáp số nằm giữa $1$ và $5{,}83$.
 
-Mà ở đó không có ai. Một số lớn hơn $1$ thì thuộc về một cặp có cả hai cạnh lớn hơn $0$. (Hình trong gương của nó bằng $1$ chia cho nó, nên nằm giữa $0$ và $1$. Tổng của hai số là $2x$, hiệu là $2y\sqrt8$, và cả hai đều dương.) Vậy $y$ ít nhất bằng $1$. Khi ấy $x$ ít nhất bằng $3$, và số đang xét ít nhất là $5{,}83$. Thấp hơn thì không còn chỗ.
+Mà ở đó không có ai. Muốn biết vì sao, hãy nhìn một đáp số cùng với hình trong gương của nó. Cặp $(17;\ 6)$ cho $17+6\sqrt8=33{,}97$ và $17-6\sqrt8=0{,}03$. Tổng của hai số là $34$, tức hai lần $17$, còn hiệu là $33{,}94$, tức hai lần $6\sqrt8$. Tích của chúng là $1$.
 
-Vậy là không có người lạ nào. **Mỗi đáp số đều là một lũy thừa của đáp số nhỏ nhất.** Alice chưa xem một số nào giữa $36$ và $1225$, thế mà cô biết nhiều hơn người em út, người đã xem gần hết các số ấy. Anh biết rằng trong quãng mình đã đi qua không có sàn nào. Cô biết điều đó cho cả cây thước, mà cây thước thì dài vô tận.
+Với người lạ cũng vậy. Số của người ấy lớn hơn $1$, nên hình trong gương, bằng $1$ chia cho số ấy, nằm giữa $0$ và $1$. Tổng là $2x$, hiệu là $2y\sqrt8$. Cả hai đều dương, nên $x$ và $y$ là số nguyên dương. Vậy $y$ ít nhất bằng $1$, và $x^2=8y^2+1$ ít nhất bằng $9$. Do đó $x$ ít nhất bằng $3$, và số $x+y\sqrt8$ ít nhất bằng $3+\sqrt8=5{,}83$. Giữa $1$ và $5{,}83$ không có đáp số nào.
+
+Vậy là không có người lạ nào. **Mỗi đáp số đều là một lũy thừa của đáp số nhỏ nhất.** Người em út chỉ biết rằng trong quãng mình đã thử không có sàn nào. Alice biết điều đó cho cả cây thước dài vô tận, mà cô chẳng phải thử một số nào.
 
 Với mọi $d$ không phải số chính phương, ta cũng lập luận được như thế. Bởi vậy, đáp số nhỏ nhất với $y>0$ được gọi là **nghiệm cơ bản**. Cả ngọn đồi mọc lên từ nó.
 
-Điều này cũng giải quyết câu hỏi mà ngọn tháp để lại. Ở cuối các vòng, ngọn tháp cho thấy mọi đáp số. Các lũy thừa của đáp số nhỏ nhất cũng là mọi đáp số. Vậy hai danh sách là một, với số $61$ cũng như với số $8$.
+Điều này cũng giải quyết câu hỏi mà ngọn tháp để lại. Ở cuối các vòng, ngọn tháp cho thấy mọi đáp số. Các lũy thừa của đáp số nhỏ nhất cũng gồm đủ mọi đáp số. Vậy hai danh sách là một, với số $61$ cũng như với số $8$.
 
 ## Nhầm hạt giống
 
@@ -95,18 +97,18 @@ Chứng minh hỏng ở chỗ nào? Lấy đáp số $(99;\ 35)$ chia cho $17+6\
 
 ## Sáu lần số cuối, trừ số đứng trước
 
-Trong bảng còn một điều nữa, rất tiện cho ai không thích căn. Hãy nhìn cạnh của các hình vuông: $1,\ 6,\ 35,\ 204$. Sáu lần $6$ là $36$, bớt $1$ được $35$. Sáu lần $35$ là $210$, bớt $6$ được $204$.
+Trong bảng còn một điều nữa, rất tiện cho ai không thích căn. Hãy nhìn cạnh của các hình vuông: $1;\ 6;\ 35;\ 204$. Sáu lần $6$ là $36$, bớt $1$ được $35$. Sáu lần $35$ là $210$, bớt $6$ được $204$.
 
-Đây cũng không phải chuyện tình cờ. Viết $\varepsilon$ thay cho $3+\sqrt8$. Bình phương của nó là $17+6\sqrt8$, bằng sáu lần $\varepsilon$ bớt $1$, vì $6\varepsilon=18+6\sqrt8$. Vậy $\varepsilon^2=6\varepsilon-1$. Nhân hai vế với một lũy thừa bất kỳ của $\varepsilon$, ta đọc được: số kế tiếp bằng sáu lần số cuối, trừ số đứng trước nó. Điều này đúng riêng cho các $x$ và cũng đúng riêng cho các $y$.
+Đây cũng không phải chuyện tình cờ. Viết $\varepsilon$, đọc là ép-xi-lon, thay cho hạt giống $3+\sqrt8$. Hình trong gương $3-\sqrt8$ của nó chính là $1/\varepsilon$. Cộng hai số lại thì căn triệt tiêu: $\varepsilon+1/\varepsilon=6$. Nhân hai vế với $\varepsilon$, ta được $\varepsilon^2+1=6\varepsilon$, tức là $\varepsilon^2=6\varepsilon-1$. Nhân thêm một lần $\varepsilon$ nữa, ta được $\varepsilon^3=6\varepsilon^2-\varepsilon$, và cứ thế tiếp. Lũy thừa nào cũng bằng sáu lần lũy thừa ngay trước nó, bớt đi lũy thừa trước đó nữa. Ở hai vế, phần không có căn phải bằng nhau, và số đứng trước $\sqrt8$ cũng phải bằng nhau. Vì thế quy tắc đúng riêng cho các $x$ và cũng đúng riêng cho các $y$.
 
 | | trước đó | thứ nhất | thứ hai | thứ ba | thứ tư | thứ năm |
 |---|---:|---:|---:|---:|---:|---:|
 | $x$ | 1 | 3 | 17 | 99 | 577 | 3363 |
 | $y$ | 0 | 1 | 6 | 35 | 204 | 1189 |
 
-Cột cuối tính ra mà không cần căn. Nó là $6\cdot577-99$ và $6\cdot204-35$. Số sáu là hai lần số $3$ của hạt giống. Với $d$ khác, ta lấy hai lần $x$ trong nghiệm cơ bản của chính nó.
+Cột cuối tính ra mà không cần căn. Nó là $6\cdot577-99$ và $6\cdot204-35$. Số sáu là hai lần số $3$ của hạt giống. Với $d$ khác, chỉ số này thay đổi: hạt giống $x_1+y_1\sqrt d$ và hình trong gương của nó có tổng là $2x_1$, nên ta lấy $2x_1$ lần số cuối.
 
-Bây giờ ai cũng nói được người làm gạch có thể trông đợi gì ở trang trại này. Từ sàn này sang sàn sau, cạnh lớn lên khoảng $5{,}83$ lần, số viên gạch lớn lên khoảng $34$ lần. Dưới một triệu viên có bốn cái sàn, gồm $1$, $36$, $1225$ và $41\,616$ viên, và sẽ không bao giờ có ai phát hiện ra cái thứ năm ở đó.
+Bây giờ ai cũng nói được người làm gạch có thể trông đợi gì ở trang trại này. Từ sàn này sang sàn sau, cạnh lớn lên khoảng $5{,}83$ lần, số viên gạch lớn lên khoảng $34$ lần. Dưới một triệu viên có bốn cái sàn, gồm $1$; $36$; $1225$ và $41\,616$ viên, và sẽ không bao giờ có ai phát hiện ra cái thứ năm ở đó.
 
 ![Hình 5. Các sàn vuông cạnh 1, 6 và 35, vẽ cùng một tỉ lệ. Sàn tiếp theo có cạnh 204.](figs/05-vi.svg)
 
@@ -114,20 +116,24 @@ Bây giờ ai cũng nói được người làm gạch có thể trông đợi g
 
 ![Hình 6. Từ sàn nhảy đến danh sách đầy đủ.](figs/06-vi.svg)
 
-Đến trưa, người em út đẩy xe trở về. Anh bảo đã tìm được một cái sàn, và nó có $1225$ viên. Ai cũng khen anh. Tối hôm ấy người ta nhảy trên cái sàn đó, trước giờ nghỉ thì trong hình vuông, sau giờ nghỉ thì trong hình tam giác. Bà công chứng viên dùng đồng hồ báo thức để báo giờ nghỉ, hai lần. Trong tờ chương trình có in một bài thơ:
+Đến trưa, người em út đẩy xe trở về. Anh bảo đã tìm được một cái sàn, và nó có $1225$ viên. Tối hôm ấy người ta nhảy trên cái sàn đó, trước giờ nghỉ thì trong hình vuông, sau giờ nghỉ thì trong hình tam giác. Bà công chứng viên dùng đồng hồ báo thức để báo giờ nghỉ, hai lần. Trong tờ chương trình có in một bài thơ:
 
 ::: {.verse}
 **Một hạt giống**
 
-| Một hạt đủ kín ngọn đồi,
-| Miễn là hạt nhỏ nhất thôi, hãy tìm.
-| Ba với một, nhân như in,
+| Đồi kia một hạt đủ rồi,
+| Miễn là hạt nhỏ nhất thôi, chớ quên.
+| Ba cùng một, cứ nhân lên,
 | Sàn to cứ thế nối liền sàn to.
+|
 | Giả như một số nằm co
-| Giữa hai số ấy, thì cho chia lùi.
-| Chia về đến dưới hạt rồi,
-| Mà nơi ấy chẳng có người nào đâu.
-| Lấy sáu lần số đứng sau,
+| Giữa hai số ấy, chia cho xuống dần.
+| Xuống qua hạt giống, đến gần,
+| Nhìn quanh chẳng có dấu chân người nào.
+|
+| Chọn nhầm hạt thứ hai vào,
+| Cứ hai sàn mất một, nào thấy đâu.
+| Sáu lần số cuối, rồi sau
 | Trừ đi số trước, cùng nhau ra sàn.
 :::
 
@@ -171,10 +177,10 @@ Cách đọc các ký hiệu: $\varepsilon$, đọc là ép-xi-lon, là một s�
 
 ## Ghi chú lịch sử
 
-**Những hình vuông biết làm tam giác.** Số nào vừa là số chính phương vừa là số tam giác? Câu hỏi này được hỏi đi hỏi lại nhiều lần, vì ai có một nắm sỏi cũng bắt đầu được. Năm 1730, Leonhard Euler chứng tỏ rằng có vô số số như thế. Sau những cái sàn của ta, danh sách đi tiếp với $1\,413\,721$ và $48\,024\,900$. Số nào trong đó cũng tìm được bằng cách nhân hạt giống $3+\sqrt8$ với chính nó.
+**Những hình vuông biết làm tam giác.** Số nào vừa là số chính phương vừa là số tam giác? Câu hỏi này được hỏi đi hỏi lại nhiều lần, vì ai có một nắm sỏi cũng bắt đầu được. Năm 1730, Leonhard Euler chứng tỏ rằng có vô số số như thế. Sau những cái sàn của ta, danh sách đi tiếp với $1\,413\,721$ và $48\,024\,900$. Các lũy thừa của hạt giống $3+\sqrt8$ cho cạnh của hình vuông, còn số viên là bình phương của cạnh: $1189^2=1\,413\,721$.
 
 *Nguồn: MathWorld, "Square Triangular Number".*
 
-**Vẫn cầu thang ấy, một nghìn năm trước nữa.** Nhà thiên văn Ấn Độ Brahmagupta, viết sách vào năm 628, đã lấy phương trình với số $8$ làm một trong các ví dụ. Ông tìm một hình vuông mà lấy tám lần rồi thêm một thì lại thành hình vuông, và ông nêu các cạnh $1$, $6$, $35$, $204$ và $1189$. Đó chính là cạnh của những sàn nhảy trong truyện. Ông đi từ cạnh này sang cạnh sau bằng cách làm lễ cưới cho các cặp, hệt như ta đã làm. Còn việc danh sách không sót ai là một câu hỏi thứ hai, và để trả lời nó ta đã cần đến cây thước và người lạ.
+**Vẫn cầu thang ấy, từ hơn một nghìn năm trước.** Nhà thiên văn Ấn Độ Brahmagupta, viết sách vào năm 628, đã lấy phương trình với số $8$ làm một trong các ví dụ. Ông tìm một hình vuông mà lấy tám lần rồi thêm một thì lại thành hình vuông, và ông nêu các cạnh $1$; $6$; $35$; $204$ và $1189$. Đó chính là cạnh của những sàn nhảy trong truyện. Ông đi từ cạnh này sang cạnh sau bằng cách làm lễ cưới cho các cặp, hệt như ta đã làm. Còn việc danh sách không sót ai là một câu hỏi thứ hai, và để trả lời nó ta đã cần đến cây thước và người lạ.
 
 *Nguồn: MacTutor, "Brahmagupta".*

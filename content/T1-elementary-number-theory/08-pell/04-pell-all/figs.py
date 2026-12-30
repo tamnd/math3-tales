@@ -24,7 +24,7 @@ TEXT = {
                        'Ba hình vuông cạnh 1, 6 và 35 vẽ cùng tỉ lệ.',
                        'Sáu ô: sàn nhảy, x² − 8y² = 1, cây thước, chia xuống, hạt giống nhỏ nhất, sáu lần.'],
                road=[('Sàn nhảy', 'vuông và tam giác'), ('x² − 8y² = 1', 'tám tam giác, một viên'), ('Cây thước', 'mỗi bước là phép nhân'),
-                     ('Chia xuống', 'dưới hạt giống không ai'), ('Hạt nhỏ nhất', 'hạt khác thì bỏ sót'), ('Quy tắc không căn', '6 · số cuối − số trước')]),
+                     ('Chia xuống', 'dưới hạt không có ai'), ('Hạt nhỏ nhất', 'hạt khác thì bỏ sót'), ('Quy tắc không căn', '6 · số cuối − số trước')]),
 }
 
 

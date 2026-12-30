@@ -39,4 +39,6 @@ if __name__ == '__main__':
     assert len(str(2 * x * x - 1)) == 19 and (2 * x * x - 1) ** 2 - 61 * (2 * x * y) ** 2 == 1
     # question 1: seven floors for d = 2 instead; question 3: the seed for 3
     assert powers((2, 1), 0) == [(1, 0)] and wed((2, 1), (2, 1), 3) == (7, 4) and wed((7, 4), (2, 1), 3) == (26, 15) and 4 * 7 - 2 == 26 and 4 * 4 - 1 == 15
+    # an answer and its mirror picture
+    assert [round(17 + 6 * sqrt(8), 2), round(17 - 6 * sqrt(8), 2), round(12 * sqrt(8), 2)] == [33.97, .03, 33.94] and 1189 ** 2 == 1413721
     print('ok')
