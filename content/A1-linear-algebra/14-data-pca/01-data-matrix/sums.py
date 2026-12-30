@@ -41,6 +41,10 @@ def distances(rows):
     return [[dist(a, b) for b in rows] for a in rows]
 
 
+def standardized(rows):
+    return [tuple(z / sqrt(s) for z, s in zip(r, variances(rows), strict=True)) for r in centred(rows)]
+
+
 if __name__ == '__main__':
     assert FIVE == [(5.1, 3.5, 1.4, .2), (4.9, 3.0, 1.4, .2), (6.3, 3.3, 4.7, 1.6), (6.5, 3.0, 5.8, 2.2), (5.9, 3.0, 5.1, 1.8)]
     m, z, v, d = mean(FIVE), centred(FIVE), variances(FIVE), distances(FIVE)
@@ -64,6 +68,19 @@ if __name__ == '__main__':
     assert min(v) == v[1] and round(v[1], 3) == .053
     mm = variances([(a, 10 * b, c, e) for a, b, c, e in FIVE])
     assert round(mm[1], 1) == 5.3 and max(mm) == mm[1]  # ten times as large, a variance a hundred times as large
+    # the unit decides who is alike: the distances from flower 1 in the three versions of Figure 9
+    small = [(a, 10 * b, c, e) for a, b, c, e in FIVE]
+    assert [[round(x, 2) for x in distances(rows)[0][1:]] for rows in (FIVE, small, standardized(FIVE))] == [
+        [.54, 3.79, 5.06, 4.14], [5.0, 4.28, 7.09, 6.47], [2.19, 2.87, 4.18, 3.45]]
+    assert all(dist(a, b) < 1e-9 for a, b in zip(standardized(FIVE), standardized(small), strict=True))
+    assert all(abs(x - 1) < 1e-9 for x in variances(standardized(FIVE)))
+    # flower 5 is nearer to flower 3 of another species than to flower 4 of its own
+    assert d[4][2] < d[4][3]
+    near = distances(standardized(FIVE))[4]
+    assert min(near[:4]) == near[3]  # standardized, its own species is the nearest
+    # one lost decimal point, the divisor 5, and the men of average height
+    assert round((sum(r[2] for r in FIVE) - 5.1 + 51) / 5, 2) == 12.86 > max(r[2] for r in IRIS)
+    assert round(v[2] * 4 / 5, 2) == 3.59 and .24 < 1055 / 4063 < .27
     # think about it: the worn ruler, the plank without flower 4
     worn = centred([(r[2] + .1,) for r in FIVE])
     assert all(abs(a[0] - b[2]) < 1e-9 for a, b in zip(worn, z, strict=True))
