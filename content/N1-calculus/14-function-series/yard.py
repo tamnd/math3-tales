@@ -33,7 +33,8 @@ def hole(s, x, y, colour, r=6):
 
 
 def fork(s, boxes, arrows, w=204, h=66, top=12, down=92):
-    """The road so far as a map that divides. boxes: (column, row, title, line) with columns 0 to 2; rows may be halves. arrows: pairs of numbers of boxes."""
+    """The road so far as a map that divides. boxes: (column, row, title, line) with columns 0 to 2; rows may be halves. arrows: pairs of numbers of boxes.
+    An arrow with a third entry ends at the lower or upper edge of its box."""
     gap = (s.w - 24 - 3 * w) / 2
 
     def corner(i):
@@ -43,9 +44,11 @@ def fork(s, boxes, arrows, w=204, h=66, top=12, down=92):
         s.rect(x, y, w, h, SAND, INK, r=9)
         s.text(x + w / 2, y + 28, title, bold=True, size=15)
         s.text(x + w / 2, y + 50, line, size=14)
-    for i, j in arrows:
+    for i, j, *foot in arrows:
         (x, y), (u, v) = corner(i), corner(j)
-        if abs(x - u) < 1:
+        if foot:
+            s.arrow(x + (w + 3 if u > x else -3), y + h / 2, u + w / 2, v + (h + 4 if v < y else -4), INK, 2)
+        elif abs(x - u) < 1:
             s.arrow(x + w / 2, y + (h + 4 if v > y else -4), u + w / 2, v + (-4 if v > y else h + 4), INK, 2)
         elif u > x:
             s.arrow(x + w + 3, y + h / 2, u - 3, v + h / 2, INK, 2)
