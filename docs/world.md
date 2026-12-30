@@ -107,6 +107,8 @@ Some people belong to one volume and go through all its chapters. A postcard may
 | Gunnakarr | T1 | The goatherd, long and thin, with a scarf that goes round his neck many times |
 | Pirrakarr | T1 | Keeper of the third hill, about sixty, who plaits rope and plants pears. He counts everything and believes what he sees |
 | Quennadom | T1 | Keeper of the fourth hill, across the valley from Pirrakarr. She has the bell |
+| Rennagrun | T1 | The floor layer, about sixty, with leather patches on his knees. He says sorry to people, to tiles and to the cat |
+| Urradom | T1 | The gear cutter, a woman of about fifty with a red knot of hair and a magnifying glass on her forehead. She counts teeth with her thumb while she speaks |
 | Brennisk | D1 | Bridge master of the Archipelago, who knocks on each plank before she trusts it |
 | Dallisk | D1 | The ropemaker, large and calm |
 | Fendrisk | D1 | Officer of the flags. He shouts, because for forty years he has talked to people two miles away |
