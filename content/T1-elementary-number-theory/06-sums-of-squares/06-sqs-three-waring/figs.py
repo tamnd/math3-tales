@@ -1,135 +1,185 @@
-"""The pictures of T1 6.6: three lamps for four floors, floors counted by eights, seven in a coat, cubes of sugar, and the midsummer night."""
-from math import cos, pi, radians, sin
+"""The seven pictures of T1 6.6: ropes and socks, a dial, halves, a map to 100, cubes, a long list."""
+from math import cos, radians, sin
 
-from kit import INK, PAPER, RED, SKIN, WOOD, arrow, cat, person, save, text
+import kit
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
+from sums import least
 
-TILE, TILE2, LEAF, CORN = '#d98a5b', '#7fa8c4', '#a9c48a', '#e8c25a'
-GRASS, DARK = '#9dbb7d', '#5b5f6b'
-BOLD = 'font-weight="700"'
-
-
-def renna(x, y, s=1.0, look=1, arm=-40, up=False):
-    """Rennagrun: about sixty, round shoulders, a blue apron, a flat cap, a grey moustache, patches on his knees. up: he stands."""
-    a = radians(arm)
-    g = f'<g transform="translate({x} {y}) scale({s*look} {s})">'
-    if up: g += '<path d="M-7 -44 V-3 H1 M9 -44 V-3 H17" fill="none" stroke="#5a5148" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>'+''.join(f'<rect x="{u}" y="-32" width="12" height="13" rx="3" fill="{WOOD}" stroke="{INK}" stroke-width="1"/>' for u in (-12, 4))
-    else: g += f'<g transform="translate(0 34)"><path d="M-2 -66 L12 -40 M-9 -66 L2 -40" stroke="#5a5148" stroke-width="13" stroke-linecap="round"/><path d="M12 -39 H-26 L-31 -46" fill="none" stroke="#5a5148" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M-27 -39 L-34 -48" stroke="{INK}" stroke-width="7" stroke-linecap="round"/><rect x="5" y="-49" width="14" height="13" rx="4" fill="{WOOD}" stroke="{INK}" stroke-width="1"/>'
-    g += f'<path d="M-14 -108 C-18 -96 -18 -70 -15 -48 H15 C18 -72 17 -96 11 -108 Z" fill="#c9b27c" stroke="{INK}" stroke-width="1.2" stroke-linejoin="round"/><path d="M0 -96 H13 C17 -76 16 -58 17 -42 H-3 Z" fill="#456a8a" stroke="{INK}" stroke-width="1"/>'
-    ax, ay = 7+42*cos(a), -98-42*sin(a)
-    g += f'<line x1="7" y1="-98" x2="{ax:.1f}" y2="{ay:.1f}" stroke="{PAPER}" stroke-width="12.5" stroke-linecap="round"/><line x1="7" y1="-98" x2="{ax:.1f}" y2="{ay:.1f}" stroke="#c9b27c" stroke-width="9.5" stroke-linecap="round"/><circle cx="{ax:.1f}" cy="{ay:.1f}" r="5.4" fill="{SKIN}"/>'
-    g += f'<circle cx="2" cy="-125" r="16" fill="{SKIN}"/><path d="M-14 -122 C-19 -132 -14 -138 -6 -138 L-8 -126 Z" fill="#b9b4a8"/><path d="M-15 -132 C-16 -148 16 -150 17 -134 L27 -131 L25 -128 L-15 -130 Z" fill="#7d6f8a" stroke="{INK}" stroke-width="1.1" stroke-linejoin="round"/>'
-    g += f'<circle cx="7" cy="-126" r="1.7" fill="{INK}"/><circle cx="13" cy="-126" r="1.7" fill="{INK}"/><path d="M2 -115 C6 -121 14 -121 19 -114 C13 -112 8 -112 2 -115 Z" fill="#b9b4a8" stroke="{INK}" stroke-width=".7"/></g>'
-    return g+('' if up else '</g>')
-
-
-def grid(a, b, u, c, x=0, y=0, w=1.3):
-    """a by b tiles of side u, flat; (x, y) is the upper left corner."""
-    return ''.join(f'<rect x="{x+i*u:.1f}" y="{y+j*u:.1f}" width="{u}" height="{u}" fill="{c}" stroke="{INK}" stroke-width="{w}"/>' for i in range(a) for j in range(b))
-
-
-def lamp(x, y, s=1.0, sign='', glow=True):
-    """A lantern that hangs with its ring at (x, y). sign: sun, moon or star."""
-    g = f'<g transform="translate({x} {y}) scale({s})">'
-    if glow: g += '<circle cx="0" cy="30" r="44" fill="#ffe9a3" opacity=".45"/>'
-    g += f'<circle cx="0" cy="4" r="5" fill="none" stroke="{INK}" stroke-width="2"/><path d="M-13 16 L0 8 L13 16 Z" fill="{WOOD}" stroke="{INK}" stroke-width="1.5"/><path d="M-13 16 H13 L16 46 H-16 Z" fill="#ffdf7a" stroke="{INK}" stroke-width="1.7"/><rect x="-18" y="46" width="36" height="6" rx="2" fill="{WOOD}" stroke="{INK}" stroke-width="1.5"/>'
-    if sign == 'sun': g += f'<circle cx="0" cy="31" r="5" fill="{RED}"/>'+''.join(f'<path d="M{7*cos(k*pi/4):.1f} {31+7*sin(k*pi/4):.1f} L{11*cos(k*pi/4):.1f} {31+11*sin(k*pi/4):.1f}" stroke="{RED}" stroke-width="2"/>' for k in range(8))
-    if sign == 'moon': g += f'<path d="M3 21 A10 10 0 1 0 3 41 A8 10 0 0 1 3 21 Z" fill="{RED}"/>'
-    if sign == 'star': g += '<polygon points="'+' '.join(f'{(10 if k % 2 == 0 else 4)*sin(k*pi/5):.1f},{31-(10 if k % 2 == 0 else 4)*cos(k*pi/5):.1f}' for k in range(10))+f'" fill="{RED}"/>'
-    return g+'</g>'
+GREEN, LILAC = '#398d76', '#9670b5'
+FOUR = {1: SAND, 2: BLUE, 3: GREEN, 4: ORANGE}
+RENNAGRUN = ('edmund', dict(coat='#8a5a3c', hair='#b9b4a8'))
+TEXT = {
+    'en': dict(
+        ropes='three ropes', shed='the fourth rope', one='one square', three='three squares', never='never', tray='28 tiles, if three were enough', big='7 blocks of four',
+        cannot='impossible', key=['one floor', 'two floors', 'three floors', 'four floors'], eights='two cubes with 8 blocks', singles='seven cubes with 1 block', total='2 + 7 = 9 cubes',
+        load='load', cubes='cubes', road=[('Remainder by 8', 'a square: 0, 1, 4'), ('Remainder 7', 'three are not enough'), ('Multiple of 4', 'halve all sides'),
+                                          ('Everything else', 'a hard theorem'), ('Nine cubes', 'because of 23'), ('From some place on', '4 to 7 cubes')],
+        titles=['Three ropes stretched as squares on the green, and a fourth rope between two posts with seven socks, Rennagrun beside it',
+                'Two dials with eight marks. One square stops at 0, 1 or 4. Three squares stop everywhere except at 7',
+                'An even floor in blocks of two by two tiles. Twenty-eight tiles would become seven blocks',
+                'The numbers from 1 to 100 in ten rows, coloured by the number of floors. Fifteen of them are orange',
+                'Two cubes of eight wooden blocks and seven single blocks',
+                'Bars for the least number of cubes for the loads 1 to 249. The bars at 23 and 239 have the height 9',
+                'Six steps: remainder by 8, remainder 7, multiple of 4, everything else; nine cubes, from some place on']),
+    'vi': dict(
+        ropes='ba sợi dây', shed='sợi dây thứ tư', one='một bình phương', three='ba bình phương', never='không bao giờ', tray='28 viên, giả sử ba sàn là đủ', big='7 ô bốn viên',
+        cannot='không thể', key=['một sàn', 'hai sàn', 'ba sàn', 'bốn sàn'], eights='hai khối lập phương, mỗi khối 8 viên', singles='bảy khối lập phương 1 viên', total='2 + 7 = 9 khối lập phương',
+        load='xe', cubes='số khối lập phương', road=[('Chia cho 8', 'bình phương dư 0, 1, 4'), ('Số dư 7', 'ba sàn không đủ'), ('Bội của 4', 'chia đôi mọi cạnh'),
+                                          ('Mọi xe còn lại', 'một định lý khó'), ('Chín lập phương', 'vì số 23'), ('Từ một chỗ nào đó', '4 đến 7 lập phương')],
+        titles=['Ba sợi dây căng thành hình vuông trên bãi cỏ, và sợi thứ tư giữa hai cây cột phơi bảy chiếc tất, bên cạnh là bác Rennagrun',
+                'Hai mặt đồng hồ tám vạch. Một bình phương dừng ở 0, 1 hoặc 4. Ba bình phương dừng ở mọi vạch trừ vạch 7',
+                'Một sàn cạnh chẵn chia thành các ô hai nhân hai viên. Hai mươi tám viên sẽ thành bảy ô',
+                'Các số từ 1 đến 100 xếp thành mười hàng, tô màu theo số sàn. Mười lăm số có màu cam',
+                'Hai khối lập phương gồm tám viên gỗ và bảy viên gỗ lẻ',
+                'Các cột cho số khối lập phương ít nhất của các xe từ 1 đến 249. Cột ở 23 và 239 cao bằng 9',
+                'Sáu bước: chia cho 8, số dư 7, bội của 4, mọi xe còn lại; chín lập phương, từ một chỗ nào đó']),
+}
 
 
-def cord(x0, x1, y, dip, w=2.4, c=INK):
-    return f'<path d="M{x0} {y} Q{(x0+x1)/2} {y+2*dip} {x1} {y}" fill="none" stroke="{c}" stroke-width="{w}"/>'
+def ropes(t, num):
+    s = Sheet(700, 270)
+    for x, w in ((40, 105), (165, 72), (257, 40)):
+        s.rect(x, 200 - w, w, w, GREEN, None, opacity=.1)
+        s.rect(x, 200 - w, w, w, 'none', '#8a5a3c', 3)
+        for cx in (x, x + w):
+            for cy in (200, 200 - w):
+                s.dot(cx, cy, INK, 4)
+    s.text(168, 236, t['ropes'])
+    s.line(360, 60, 360, 200, '#8a5a3c', 6)
+    s.line(610, 60, 610, 200, '#8a5a3c', 6)
+    s.path('M360 72Q485 96 610 72', stroke='#8a5a3c', width=3)
+    for i in range(7):
+        x = 380 + i * 32
+        q = (x - 360) / 250
+        y = 72 + 4 * 12 * q * (1 - q)
+        colour = [BLUE, ORANGE, GREEN, LILAC][i % 4]
+        s.path(f'M{x} {y:.1f}h14v34h10q6 0 6 6t-6 6h-18q-6 0 -6 -6z', colour, INK, 1.5)
+        s.line(x + 7, y - 5, x + 7, y + 7, INK, 3)
+    s.text(485, 236, t['shed'])
+    s.add(kit.person(RENNAGRUN, 655, 206, .95, -1))
+    return s
 
 
-def cube(x, y, n, u):
-    """A cube of n by n by n lumps; (x, y) is the lowest corner."""
-    p, q = u*cos(radians(30)), u*sin(radians(30)); g = ''
-    def quad(o, a, b, c): return f'<polygon points="{" ".join(f"{v[0]:.1f},{v[1]:.1f}" for v in (o, (o[0]+a[0], o[1]+a[1]), (o[0]+a[0]+b[0], o[1]+a[1]+b[1]), (o[0]+b[0], o[1]+b[1])))}" fill="{c}" stroke="{INK}" stroke-width="1.5" stroke-linejoin="round"/>'
-    R, L, U = (p, -q), (-p, -q), (0, -u)
-    for i in range(n):
-        for j in range(n):
-            g += quad((x+i*p, y-i*q-j*u), R, U, '#e6ddca')+quad((x-i*p, y-i*q-j*u), L, U, '#cfc2a8')+quad((x+(i-j)*p, y-n*u-(i+j)*q), R, L, '#fffdf7')
-    return g
+def dials(t, num):
+    s = Sheet(700, 300)
+    for x0, allowed, words in ((190, (0, 1, 4), t['one']), (510, range(7), t['three'])):
+        y0, r = 145, 92
+        s.ring(x0, y0, r, colour=GREY, width=2, dash='')
+        for m in range(8):
+            a = radians(90 - 45 * m)
+            x, y = x0 + r * cos(a), y0 - r * sin(a)
+            on = m in allowed
+            colour = BLUE if on else ORANGE if m == 7 and len(allowed) == 7 else '#fff'
+            s.add(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="19" fill="#fff"/>')
+            s.add(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="19" fill="{colour}" fill-opacity=".35" stroke="{INK if on or colour == ORANGE else GREY}" stroke-width="1.5"/>')
+            s.text(x, y + 6, m, INK if on or colour == ORANGE else GREY, bold=on or colour == ORANGE)
+        s.text(x0, 285, words, bold=True)
+    s.text(415, 50, t['never'], ORANGE, 'end', bold=True)
+    return s
 
 
-def flat(x, y, w, d, c, n, lean=.45):
-    """A square floor that lies on the grass, seen from the front; n tiles on a side."""
-    top = w*(1-lean*.5); a, b = (w-top)/2, d
-    g = f'<path d="M{x} {y} L{x+a:.1f} {y-b} H{x+a+top:.1f} L{x+w} {y} Z" fill="{c}" stroke="{INK}" stroke-width="1.8"/>'
-    for k in range(1, n): g += f'<path d="M{x+w*k/n:.1f} {y} L{x+a+top*k/n:.1f} {y-b} M{x+a*k/n:.1f} {y-b*k/n:.1f} H{x+w-a*k/n:.1f}" stroke="{INK}" stroke-width=".7" opacity=".6"/>'
-    return g
+def halves(t, num):
+    s, k = Sheet(700, 250), 25
+    def even(x, side, bottom):
+        for i in range(side):
+            for j in range(side):
+                s.rect(x + i * k, bottom - (j + 1) * k, k - 2, k - 2, BLUE, BLUE, 1, 2, .22)
+        for i in range(0, side, 2):
+            for j in range(0, side, 2):
+                s.rect(x + i * k - 1, bottom - (j + 2) * k - 1, 2 * k, 2 * k, 'none', INK, 2.5, 3)
+    even(40, 4, 160)
+    even(160, 2, 160)
+    even(230, 2, 160)
+    s.text(300, 142, '?', size=26, bold=True)
+    s.text(170, 200, t['tray'])
+    s.arrow(345, 130, 415, 130, INK, 2.5)
+    for i in range(7):
+        x, y = 450 + i % 4 * 50, 84 + i // 4 * 50
+        s.rect(x, y, 46, 46, ORANGE, INK, 2, 3, .35)
+    s.text(548, 212, t['big'], bold=True)
+    s.text(548, 236, t['cannot'], ORANGE, bold=True)
+    return s
 
 
-if __name__ == '__main__':
-    # ---- 1: three lamps for four floors
-    u, g, b = 24, 12, [f'<rect width="760" height="400" fill="{GRASS}"/><rect width="760" height="206" fill="#dcebf0"/><path d="M0 206 C120 150 240 150 360 196 C470 130 640 124 760 178 V206 Z" fill="#86a868"/>']
-    x = 14
-    for n, sides in ((7, (2, 1, 1, 1)), (15, (3, 2, 1, 1)), (28, (4, 2, 2, 2))):
-        w, x0 = sum(sides)*u+3*g, x
-        mid = []
-        for k, t in enumerate(sides):
-            mid += [x+t*u/2]
-            b += [grid(t, t, u, (TILE, TILE2, CORN, DARK)[k], x, 330-t*u)]
-            x += t*u+g
-        m = x0+w/2; at = [(m+d, y, s) for d, y, s in ((-54, 74, 'sun'), (0, 80, 'moon'), (54, 74, 'star'))]
-        b += [f'<circle cx="{p}" cy="{q+30}" r="42" fill="#ffe9a3" opacity=".5"/>' for p, q, _ in at]+[cord(m-90, m+90, 54, 26)]+[lamp(p, q, 1.0, s, False) for p, q, s in at]
-        coat = {7: '#7a4a72', 15: '#446a55', 28: '#8a4b3a'}[n]
-        b += [person(('clara', dict(coat=coat, hair={7: '#a9a39a', 15: '#5a3a28', 28: '#d9d5cb'}[n])), mid[3]+3, 330-u*sides[3]/2+6, .92, -1, -70)]
-        b += [f'<rect x="{x0+w/2-30:.1f}" y="348" width="60" height="42" rx="5" fill="{PAPER}" stroke="{INK}" stroke-width="1.8"/>', text(x0+w/2, 379, n, 32, INK, 'middle', BOLD)]
-        x += 24
-    save('1-lamps.svg', 760, 400, b, 'The loads 7, 15 and 28 lie as four square floors each; over the first three floors of each load hang three lamps on one cord, with a sun, a moon and a star; the fourth floor is dark, and somebody stands on it alone')
+def map100(t, num):
+    s = Sheet(700, 400)
+    need = least(100, 2)
+    for n in range(1, 101):
+        i, j = (n - 1) % 10, (n - 1) // 10
+        four = need[n] == 4
+        s.rect(40 + i * 44, 16 + j * 37, 41, 34, FOUR[need[n]], INK if need[n] == 1 else None, 1, 4, .85 if four else 1 if need[n] == 1 else .2 if need[n] == 2 else .3)
+        s.text(60 + i * 44, 39 + j * 37, n, size=15, bold=four)
+    for i, words in enumerate(t['key'], 1):
+        y = 90 + i * 42
+        s.rect(510, y - 20, 30, 28, FOUR[i], INK if i == 1 else None, 1, 4, .85 if i == 4 else 1 if i == 1 else .2 if i == 2 else .3)
+        s.text(552, y, words, at='start', bold=i == 4)
+    return s
 
-    # ---- 2: by eights
-    u, x, b = 23, 26, ['<rect width="760" height="272" fill="#efe7d3"/>']
-    for n in range(1, 7):
-        m, r = n*n, n*n % 8
-        b += [grid(1, 1, u, RED if k >= m-r else (CORN if (k//8) % 2 == 0 else TILE2), x+(k % n)*u, 176-n*u+(k//n)*u) for k in range(m)]
-        b += [text(x+n*u/2, 206, m, 27, INK, 'middle', BOLD), text(x+n*u/2, 252, r, 38, RED, 'middle', BOLD)]
-        x += n*u+45
-    save('2-eights.svg', 760, 272, b, 'The squares 1, 4, 9, 16, 25 and 36; groups of eight tiles have two light colours in turn, and the tiles that are left over are red; under them stand the remainders 1, 4, 1, 0, 1 and 4')
 
-    # ---- 3: seven in a coat
-    b = ['<rect width="760" height="392" fill="#efe7d3"/>']
-    for y, k, n in ((22, 1, 7), (152, 2, 28)):
-        u, x = 46, 118 if k == 1 else 118
-        b += [text(58, y+k*46+14, n, 46, INK, 'middle', BOLD)]
-        for t, c in ((2, TILE), (1, TILE2), (1, CORN), (1, RED)):
-            b += [grid(t*k, t*k, u, c, x, y, 1.2)]
-            if k == 2: b += [grid(t, t, 2*u, 'none', x, y, 5)]
-            x += t*k*u+22
-        b += [text(x+8, y+k*46/2+14+(0 if k == 1 else 6), '?', 50, RED, 'middle', BOLD)]
-    b += [person('oliver', 500, 384, 1.0, -1, 40), person('alice', 580, 384, 1.08, -1, 30)]
-    save('3-coat.svg', 760, 392, b, 'Above: seven tiles as a square of two by two and two single tiles, and one red tile is left over. Below: the same picture with big tiles of two by two, that is twenty-eight tiles, and one big red tile is left over')
+def block(s, x, y, k, colour):
+    """One wooden block with its lower front corner on the left at (x, y)."""
+    d = k * .42
+    s.poly([(x, y), (x + k, y), (x + k, y - k), (x, y - k)], colour, INK, 1.3, .45)
+    s.poly([(x, y - k), (x + d, y - k - d), (x + k + d, y - k - d), (x + k, y - k)], colour, INK, 1.3, .25)
+    s.poly([(x + k, y), (x + k + d, y - d), (x + k + d, y - k - d), (x + k, y - k)], colour, INK, 1.3, .65)
 
-    # ---- 4: sugar
-    b = ['<rect width="760" height="380" fill="#8fb3a6"/><rect y="188" width="760" height="4" fill="#3b3a36" opacity=".25"/>']
-    for y, n, k in ((172, 24, 3), (362, 23, 2)):
-        b += [f'<rect x="18" y="{y-88}" width="74" height="50" rx="6" fill="{PAPER}" stroke="{INK}" stroke-width="1.8"/>', text(55, y-51, n, 38, INK, 'middle', BOLD)]
-        b += [cube(168+i*132, y, 2, 34) for i in range(k)]
-    b += [cube(410+(i % 4)*58+(29 if i > 3 else 0), 300+(i//4)*58, 1, 25) for i in range(7)]
-    b += [f'<path d="M654 92 H736 C736 132 722 150 695 150 C668 150 654 132 654 92 Z" fill="#fff" stroke="{INK}" stroke-width="2"/><path d="M736 100 c22 -4 22 32 -6 30" fill="none" stroke="{INK}" stroke-width="5"/><ellipse cx="695" cy="92" rx="41" ry="11" fill="#5a3a28" stroke="{INK}" stroke-width="2"/><ellipse cx="695" cy="156" rx="58" ry="8" fill="#fff" stroke="{INK}" stroke-width="1.8"/>']
-    b += [cube(695, 66, 1, 25), arrow(650, 30, 676, 44, RED, 4, 14), text(612, 38, '−1', 38, RED, 'middle', BOLD)]
-    save('4-sugar.svg', 760, 380, b, 'Above: 24 lumps of sugar are three cubes of two by two by two, and one lump falls into a cup of coffee. Below: 23 lumps are two cubes of two by two by two and seven single lumps')
 
-    # ---- 5: the midsummer night
-    b = ['<rect width="760" height="460" fill="#27325a"/><path d="M0 190 C110 110 230 104 340 168 C450 84 640 74 760 150 V460 H0 Z" fill="#2f4549"/><rect y="236" width="760" height="224" fill="#4b6650"/>']
-    b += [f'<circle cx="{x}" cy="{y}" r="1.8" fill="#fff6d8"/>' for x, y in ((40, 40), (112, 84), (176, 28), (262, 66), (330, 22), (404, 60), (470, 26), (560, 44), (704, 74), (742, 28), (640, 20), (60, 120))]
-    b += ['<ellipse cx="400" cy="330" rx="350" ry="120" fill="#ffe9a3" opacity=".22"/>', flat(120, 408, 330, 136, '#c9a98a', 14), flat(470, 408, 178, 74, '#8fa9b5', 8)]
-    b += [f'<path d="M{x} {y} V{t}" stroke="{WOOD}" stroke-width="8" stroke-linecap="round"/>' for x, y, t in ((86, 300, 96), (404, 262, 82), (700, 300, 96))]
-    b += [cord(86, 404, 98, 26, 2.6, '#e9e0c8'), cord(404, 700, 86, 26, 2.6, '#e9e0c8')]
-    at = ((166, 118, 'sun'), (245, 124, 'moon'), (324, 116, 'star'), (478, 106, 'sun'), (552, 112, 'moon'), (626, 107, 'star'))
-    b += [f'<circle cx="{x}" cy="{y+28}" r="44" fill="#ffe9a3" opacity=".4"/>' for x, y, _ in at]+[lamp(x, y, .95, s, False) for x, y, s in at]
-    P = lambda c, h, x, y, s, l, a, w='clara': person((w, dict(coat=c, hair=h)), x, y, s, l, a)
-    b += [P('#4b5b8c', '#3c2e26', 214, 332, .84, 1, 18), P('#8a4b3a', '#d9d5cb', 268, 332, .84, -1, 18, 'bernard'), person('oliver', 322, 374, .96, 1, 26), P('#c9566b', '#4b3425', 380, 374, .96, -1, 26, 'alice'), P('#3f6b52', '#a5552f', 176, 388, .92, 1, 30, 'bernard'), P('#7a4a72', '#a9a39a', 232, 388, .92, -1, 30)]
-    b += [P('#a2473b', '#5a4632', 530, 384, .9, 1, 10, 'dealer'), P('#55753a', '#5a3a28', 592, 384, .9, -1, 10), renna(690, 428, .94, -1, -56, up=True), person('alice', 60, 440, 1.0, 1, -30), lamp(436, 396, .9, 'star'), cat(484, 450, .9, '#14120f', -1)]
-    save('5-night.svg', 760, 460, b, 'Night on the green; two old square floors, a large one and a small one, lie in the light of six lamps with sun, moon and star, and people dance on them; one more lamp stands in the grass, and the cat sits beside it')
+def cubes23(t, num):
+    s, k = Sheet(700, 230), 38
+    d = k * .42
+    for x0 in (40, 170):
+        for back in (1, 0):
+            for up in (0, 1):
+                for i in (0, 1):
+                    x, y = x0 + i * k + back * d, 160 - up * k - back * d
+                    s.poly([(x, y), (x + k, y), (x + k, y - k), (x, y - k)], '#fff')
+                    s.poly([(x, y - k), (x + d, y - k - d), (x + k + d, y - k - d), (x + k, y - k)], '#fff')
+                    s.poly([(x + k, y), (x + k + d, y - d), (x + k + d, y - k - d), (x + k, y - k)], '#fff')
+                    block(s, x, y, k, BLUE)
+    for i in range(7):
+        block(s, 322 + i * 52, 160, 32, ORANGE)
+    s.text(155, 192, t['eights'])
+    s.text(500, 192, t['singles'])
+    s.text(350, 220, t['total'], bold=True)
+    return s
 
-    # ---- the still picture of the play
-    C, b = {1: CORN, 2: LEAF, 3: TILE2, 4: RED}, ['<rect width="360" height="184" fill="#27325a"/>']
-    best = [0]+[5]*32
-    for m in range(1, 33): best[m] = min(best[m-t*t]+1 for t in range(1, 6) if t*t <= m)
-    for m in range(1, 33):
-        x, y = 33+((m-1) % 8)*42, 28+((m-1)//8)*43
-        b += [f'<circle cx="{x}" cy="{y}" r="18.5" fill="{C[best[m]]}" stroke="{PAPER}" stroke-width="{3.4 if best[m] == 4 else 1}"/>', text(x, y+7, m, 20, '#fff' if best[m] == 4 else INK, 'middle', BOLD)]
-    save('play-still.svg', 360, 184, b, 'The numbers from 1 to 32 as lamps in rows of eight; 7, 15, 23 and 31 stand in one column and are red, and 28 is red too, in another column')
+
+def long_list(t, num):
+    s = Sheet(700, 270)
+    need = least(249, 3)
+    x0, y0, w, h = 50, 215, 2.5, 20
+    for m in range(1, 10):
+        s.line(x0 - 4, y0 - m * h, x0 + 249 * w + 6, y0 - m * h, GREY, .7, '3 5')
+        s.text(x0 - 10, y0 - m * h + 5, m, at='end', size=14)
+    for n in range(1, 250):
+        nine = need[n] == 9
+        s.rect(x0 + (n - 1) * w - (1 if nine else 0), y0 - need[n] * h, w - .5 + (2 if nine else 0), need[n] * h, ORANGE if nine else BLUE, opacity=1 if nine else .5)
+    s.line(x0 - 4, y0, x0 + 249 * w + 6, y0, INK, 1.5)
+    for n in (1, 50, 100, 150, 200):
+        s.text(x0 + (n - .5) * w, y0 + 20, n, size=15)
+    for n in (23, 239):
+        s.text(x0 + (n - .5) * w, y0 - 9 * h - 10, n, ORANGE, bold=True)
+    s.text(x0 + 249 * w, y0 + 42, t['load'], at='end', size=15)
+    s.text(x0 + 82, 25, t['cubes'], at='start', size=15)
+    return s
+
+
+def map_of_steps(t, num):
+    s = Sheet(700, 215)
+    first, last = t['road'][3:4], t['road'][4:]
+    s.road(t['road'][:3])
+    s.road(last, y=132)
+    s.arrow(590, 86, 590, 128, INK, 2)
+    s.rect(492, 132, 196, 68, SAND, INK, r=9)
+    s.text(590, 161, first[0][0], bold=True)
+    s.text(590, 183, first[0][1], size=14)
+    return s
+
+
+def draw(lang, t, num):
+    pictures = (ropes, dials, halves, map100, cubes23, long_list, map_of_steps)
+    for n, (picture, title) in enumerate(zip(pictures, t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)

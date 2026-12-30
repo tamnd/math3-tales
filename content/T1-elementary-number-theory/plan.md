@@ -68,10 +68,10 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 1.2 | Who Can Be Undone | Ai quay lại được | On the table with twelve chairs some steps lead to each chair, and others see only a few of them |
 | 1.3 | The Question with No Answer or with Seven | Câu hỏi không có lời đáp, hoặc có bảy | Oliver looks for the one right day and finds either none or a whole row of them |
 | 1.4 | Two Small Dials, One Large One | Hai mặt số nhỏ, một mặt số lớn | Who knows the place on 3 and the place on 4 knows the place on 12. Four bells of 3, 4, 5 and 7 days give one day out of 420 |
-| 1.5 | No More Guests Than Chairs | Khách không nhiều hơn ghế | On a prime table a question of degree three has at most three answers. On eight chairs four guests come for two |
+| 1.5 | Two Plates for Four Guests | Hai chiếc đĩa cho bốn người khách | On a prime table a question of degree three has at most three answers. On eight chairs four guests come for two |
 | 1.6 | From Seven to Forty-Nine | Từ bảy lên bốn mươi chín | An answer that is right to the sevens is made right to the forty-nines, and then nothing can stop it |
 | 1.7 | Doubling Instead of Walking | Nhân đôi thay vì đi bộ | Oliver wants to multiply a thousand times. Alice squares nine times, multiplies by three five times, and is at tea before him |
-| 1.8 | The Chairs That Form a Club | Những chiếc ghế lập hội | The steps that can be undone stay among themselves., and a smaller club inside it always fits in without a gap |
+| 1.8 | The Chairs That Form a Club | Những chiếc ghế lập hội | The steps that can be undone stay among themselves, and a smaller club inside it always fits in without a gap |
 
 ### Chapter 2: The Dance around the Dial | Điệu nhảy quanh mặt số
 
@@ -79,8 +79,8 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | --- | --- | --- | --- |
 | 2.1 | When Is the Dancer Home? | Khi nào vũ công về đến nhà? | Each dancer multiplies by one number and comes back to 1 sooner or later. Alice counts the steps |
 | 2.2 | The Head Count by Steps | Điểm danh theo số bước | They sort the twelve dancers by the length of their way, and the list is full without a gap |
-| 2.3 | The Dancer Who Visits Everyone | Vũ công ghé thăm tất cả | The one with the number 2 stops at each place. On a prime dial there is always such a dancer |
-| 2.4 | The Dials That Have No Such Dancer | Những mặt số không có vũ công ấy | On eight nobody visits everyone. Oliver tries the silver key there, and it does not turn |
+| 2.3 | The Dancer Who Visits Everyone | Vũ công ghé đủ mọi phiến đá | The one with the number 2 stops at each place. On a prime dial there is always such a dancer |
+| 2.4 | The Dials That Have No Such Dancer | Những mặt số không ai quét hết được | On eight nobody visits everyone. Oliver tries the silver key there, and it does not turn |
 | 2.5 | Multiplying with a List of Hours | Nhân bằng bảng giờ | Alice writes down at which step each place is reached, and now she multiplies by adding |
 | 2.6 | One Bell for the End of the Dance | Một hồi chuông kết thúc điệu nhảy | After how many steps are all the dancers home at the same time? Fewer than Oliver had thought |
 | 2.7 | The Fraction That Walks in a Ring | Phân số đi thành vòng | One seventh is 142857 and again 142857. Nobody knows if the dancer 10 visits everyone on endlessly many dials |
@@ -189,7 +189,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 11.3 | Ask with a Coin | Hỏi bằng cách tung đồng xu | At least every second question unmasks the liar. They ask twenty times |
 | 11.4 | Three Out of Four | Ba trên bốn | A better question, with a look at the last square before the 1. Who gets through is prime, almost surely |
 | 11.5 | A Letter That Anyone Can Check | Lá thư ai cũng kiểm được | "Almost surely" is not enough for the lock. They write down a reason for a prime |
-| 11.6 | The Smaller One | Số nhỏ hơn | Three ways to break a number. One of them needs only seven steps for 2,021,027, because 1008 has only small parts. The door opens |
+| 11.6 | The Smaller One | Phần nhỏ hơn | Three ways to break a number. One of them needs only seven steps for 2,021,027, because 1008 has only small parts. The door opens |
 | 11.7 | Why the Box Stayed Shut | Vì sao chiếc hộp vẫn đóng | With six hundred digits they would stand here for ever. A lock for the whole world is made from this |
 
 ### Chapter 12: Six Locks and Six Evenings | Sáu ổ khóa, sáu buổi tối

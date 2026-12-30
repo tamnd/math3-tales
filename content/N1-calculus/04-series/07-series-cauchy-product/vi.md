@@ -1,269 +1,165 @@
 ---
 title: Chiếc bàn không có mép
+form: 2
+quote: "Oliver đang trả tiền hàng đá đầu tiên. Hàng này không có phiến cuối. Nhớ giữ trà nóng cho cậu ấy với."
+by: "Mẩu giấy dán trên cửa bếp nhà bác Dolsemm"
 ---
 
-::: sofar
-**Chuyện đã qua.** Chín mươi viên đá phẳng bắc qua sông, và từ nửa đêm viên cuối cùng đã chạm bờ bên kia. Bác thợ đá và bác chăn cừu đã bắt tay nhau trên viên đá ấy. Bây giờ là thứ Bảy, và trưa nay xe cỏ tới. Chỉ còn một chuyện chưa xong. Cừu không bao giờ đến cùng một lúc, bác chăn cừu bảo thế, mà cũng không bao giờ ăn hết cùng một lúc. Vậy thì cần bao nhiêu cỏ? "Nhân lên là xong thôi ạ," Oliver đã nói.
+Ông trưởng làng đặt một mặt sàn $2$ mét nhân $2$ mét cho nhà thu phí, và ông lại thích rắc rối. Ông muốn các dải đá hẹp dần: dải đầu rộng $1$ mét, dải sau $\frac12$, rồi $\frac14$, và cứ thế, theo cả hai chiều. Thế là mặt sàn gồm toàn những phiến đá lát, mà không có phiến cuối cùng.
+
+Mỗi mét vuông bà thợ nề Dolsemm tính $1$ đồng, và bác muốn được trả từng phiến một. Bác lấy phấn ghi giá lên mặt bàn bếp, nhưng mới bốn cột thì phấn đã tới mép bàn, mà giá thì chưa hết. "Bắt đầu từ góc trên bên trái nhé," bác bảo Oliver rồi đi đun nước pha trà.
+
+![Hình 1. Mặt sàn. Các dải rộng 1, 1/2, 1/4, ... mét theo cả hai chiều. Phiến đá bao nhiêu mét vuông thì giá bấy nhiêu đồng.](figs/01-vi.svg)
+
+Cả mặt sàn rộng $4$ mét vuông. Nhưng phải trả theo thứ tự nào để phiến đá nào cũng tới lượt và tiền cộng lại đúng $4$ đồng?
+
+## Không kịp về uống trà
+
+Đánh số các dải từ $0$. Dải số $i$ rộng $\frac1{2^i}$ mét. Vậy phiến đá ở hàng $i$, cột $k$ có giá $\frac1{2^i}\cdot\frac1{2^k}$.
+
+| | Cột 0 | Cột 1 | Cột 2 | Cột 3 |
+|---|---:|---:|---:|---:|
+| Hàng 0 | 1 | 1/2 | 1/4 | 1/8 |
+| Hàng 1 | 1/2 | 1/4 | 1/8 | 1/16 |
+| Hàng 2 | 1/4 | 1/8 | 1/16 | 1/32 |
+| Hàng 3 | 1/8 | 1/16 | 1/32 | 1/64 |
+
+Oliver bắt đầu từ hàng $0$, như người ta đọc một trang sách. Cậu trả $1$, $\frac12$, $\frac14$, $\frac18$. Tiền của hàng này càng lúc càng gần $2$ đồng, nhưng hàng này làm gì có phiến cuối. Cậu không bao giờ xuống tới hàng $1$. Trà đã nguội mà phần lớn mặt sàn vẫn chưa trả.
+
+Kế hoạch thứ hai của cậu là nhân dải đầu với dải đầu, dải thứ hai với dải thứ hai, dải thứ ba với dải thứ ba: $1+\frac14+\frac1{16}+\cdots$. Được $\frac43$, đâu phải $4$. Để cậu thấy sai ở đâu, Alice vẽ một mặt sàn nhỏ hơn, cho $(1+2)(3+4)$. Kết quả phải là $3\cdot7=21$.
+
+| | 3 | 4 |
+|---|---:|---:|
+| **1** | 3 | 4 |
+| **2** | 6 | 8 |
+
+Cộng cả bốn ô thì được $3+4+6+8=21$. Làm theo cách của Oliver thì chỉ trả $3+8=11$, tức hai ô trên đường chéo đi từ góc xuống. Muốn nhân hai tổng thì mỗi số của tổng này phải gặp mọi số của tổng kia. Với mặt sàn của ông trưởng làng cũng thế.
+
+## Đi theo đường xiên
+
+Alice đặt xiên cây thước lên bàn. Thước đi qua hàng $0$ cột $2$, hàng $1$ cột $1$, rồi hàng $2$ cột $0$. "Đi lối này thì đường nào cũng có điểm cuối," cô nói.
+
+Trên một đường xiên như thế, lấy số thứ tự của hàng cộng số thứ tự của cột thì luôn được cùng một số, ở đây là $0+2=1+1=2+0=2$. Vậy gọi đó là đường số $2$. Đường này có ba phiến đá, đường số $3$ có bốn, đường số $n$ có $n+1$. Không đường nào vô tận. Và không phiến nào bị quên: phiến ở hàng $20$, cột $30$ tới lượt ở đường số $50$, một lần rồi thôi.
+
+![Hình 2. Các đường xiên. Trên đường số n, số thứ tự của hàng cộng số thứ tự của cột bằng n. Đường nào cũng có điểm cuối.](figs/02-vi.svg)
+
+| Đường | Các phiến đá | Giá cả đường | Đã trả tất cả |
+|---:|---|---:|---:|
+| 0 | 1 | 1 | 1 |
+| 1 | 1/2 + 1/2 | 1 | 2 |
+| 2 | 1/4 + 1/4 + 1/4 | 3/4 | 2,75 |
+| 3 | 4 lần 1/8 | 1/2 | 3,25 |
+| 4 | 5 lần 1/16 | 5/16 | 3,5625 |
+| 5 | 6 lần 1/32 | 3/16 | 3,75 |
+
+Bây giờ viết lại bằng chữ. Gọi một tổng là $a_0+a_1+a_2+\cdots$, tổng kia là $b_0+b_1+b_2+\cdots$. Giá của đường số $n$ là
+
+$$c_n=a_0b_n+a_1b_{n-1}+a_2b_{n-2}+\cdots+a_nb_0.$$
+
+Chuỗi mới $c_0+c_1+c_2+\cdots$ gọi là **tích Cauchy** của hai chuỗi.
+
+::: {.verse}
+**Đi xiên**
+
+| Đi theo hàng số không kia,
+| Trà chiều nguội ngắt, tới khuya chưa rời.
+| Đường xiên có chỗ nghỉ ngơi,
+| Trả xong đường ấy, ta dời sang bên.
+| Phiến nào cũng có đường xiên
+| Đi qua đúng lượt, chẳng quên, chẳng thừa.
 :::
 
-"Tôi có sáu kiện," ông Edmund nói. "Nhưng sáu kiện thì không bán được cho bác."
+## Hai hình vuông và một hình tam giác
 
-Xe cỏ đứng cạnh cần cẩu. Hôm thứ Năm ông Edmund đến với một xe trượt đầy ủng, còn hôm nay ông ngồi trên sáu kiện cỏ khô, kiện nào cũng to bằng cái bếp lò. Ở nhà ông đã cân hai lần.
+Cột cuối của bảng tăng dần, nhưng có tiến về $4$ không? Trả hết các đường từ số $0$ đến số $8$ là đã trả xong một tam giác gồm các phiến đá. Trong tam giác ấy có hình vuông gồm các hàng $0$ đến $4$ và các cột $0$ đến $4$, vì $4+4=8$. Hình vuông này có cạnh $1+\frac12+\frac14+\frac18+\frac1{16}=\frac{31}{16}$ mét, nên giá khoảng $3{,}754$ đồng. Mặt khác, tam giác nằm trong cả mặt sàn, giá $4$ đồng. Vậy tiền của tam giác bị kẹp giữa $3{,}754$ và $4$. (Số đúng là khoảng $3{,}957$.)
 
-"Dọc sông này đâu chỉ có cừu nhà bác," ông nói. "Tôi đi một vòng, rồi tuyết lấp đường đến tận mùa xuân. Vậy cho tôi một con số. Bao nhiêu thì tôi dỡ bấy nhiêu, còn lại tôi chở đi. Đã dỡ là không bốc lên. Đã đi là không quay lại."
+![Hình 3. Tam giác gồm các đường số 0 đến 8 chứa hình vuông 5 hàng 5 cột, và nằm trong cả mặt sàn. Các phiến đá được vẽ to bằng nhau.](figs/03-vi.svg)
 
-"THẾ NHỠ ÍT QUÁ THÌ SAO?" bác chăn cừu hỏi. Sáng nay bác đã đi qua cầu, lần đầu tiên trong đời. Bác đứng cách ông Edmund đúng một bước.
+Lấy thêm đường xiên thì hình vuông trong tam giác cũng lớn theo. Cạnh hình vuông tiến về $2$, giá tiến về $2\cdot2=4$, nên tiền của tam giác cũng tiến về $4$. Với những chiều dài khác cũng làm được như thế. Nếu mọi $a_i$ và $b_k$ đều dương, hai tổng là $A$ và $B$, thì tích Cauchy có tổng $A\cdot B$.
 
-Ông Edmund lau tai. "Thì là ít quá," ông nói, rồi mở sổ ra.
+Còn nếu có dấu trừ? Khi đó hãy nhìn phần còn thiếu bên ngoài tam giác. Sau đường số $8$, phiến nào còn thiếu cũng nằm ở hàng hoặc cột có số thứ tự từ $5$ trở lên, vì $4+4$ mới chỉ là $8$. Trên mặt sàn của ông trưởng làng, tất cả các hàng từ số $5$ trở đi gộp lại rộng $\frac1{16}$ mét, dài $2$ mét, nên giá $\frac18$. Các cột từ số $5$ trở đi cũng giá $\frac18$. Vậy phần thiếu nhiều nhất là $\frac14$. Lấy thêm đường xiên thì hai dải mép này hẹp lại bao nhiêu cũng được.
 
-"Có bao nhiêu con hả bác?" Oliver hỏi. "Bốn mươi, đúng không ạ?"
+Có dấu trừ ở vài phiến thì phần thiếu cũng không thể lớn hơn tổng các độ lớn. Vậy nếu cả hai chuỗi hội tụ tuyệt đối, nghĩa là bỏ hết dấu đi vẫn hội tụ, thì phần thiếu vẫn tiến về $0$, và đáp số vẫn là $A\cdot B$.
 
-"BỐN MƯƠI. NHƯNG TỐI NAY THÌ KHÔNG. CỎ NÀY ĐI QUA CẦU MÀ SANG, CHÚNG NÓ CÓ BIẾT CẦU LÀ GÌ ĐÂU. TỐI NAY CHỈ NHỮNG CON BẠO DẠN MỚI TỚI, NGHĨA LÀ MỘT NỬA. NGÀY MAI TỚI NHỮNG CON ĐÃ THẤY BỌN BẠO DẠN KHÔNG LÀM SAO CẢ. NGÀY KIA TỚI NHỮNG CON ĐÃ HỎI TỐP THỨ HAI. TỐP SAU BAO GIỜ CŨNG BẰNG MỘT NỬA TỐP TRƯỚC."
+## Bạn đã từng làm thế này
 
-"Hai mươi, mười, năm," Oliver nói. "Rồi hai con rưỡi ạ?"
+Bạn đã dùng đường xiên từ ngày học phép nhân. Trong $23\cdot14$, các chữ số làm thành một bảng nhỏ $2$ hàng $2$ cột. Các đường xiên của bảng là hàng trăm, hàng chục và hàng đơn vị: $2\cdot1=2$, rồi $2\cdot4+3\cdot1=11$, rồi $3\cdot4=12$. Vậy được $200+110+12=322$. Chục nhân đơn vị hay đơn vị nhân chục đều ra chục, nên chúng nằm trên cùng một đường.
 
-"CÓ CỪU NON," bác chăn cừu nói.
+Hai con xúc xắc cũng vậy. Ghi số chấm của con này ở bên cạnh, của con kia ở phía trên. Mọi lần gieo có tổng $7$ nằm trên một đường xiên, và đó là đường dài nhất: $6$ ô trong $36$ ô. Vì vậy $7$ là tổng hay gặp nhất.
 
-"Thế mỗi tốp ăn bao nhiêu ạ?" Alice hỏi.
+![Hình 4. Bên trái, 23 nhân 14 với ba đường xiên. Bên phải, 36 kết quả khi gieo hai con xúc xắc. Tổng 7 có đường dài nhất.](figs/04-vi.svg)
 
-"TỐP BẠO DẠN THÌ TỐI ĐẦU ĂN MỘT KIỆN. CON NÀO CÓ CỎ VÀO BỤNG LÀ CHÂN CỨNG LẠI. NÓ TỰ BỚI TUYẾT, MÀ DƯỚI TUYẾT THÌ CÓ CỎ. NÊN TỐI HÔM SAU NÓ CHỈ CẦN MỘT NỬA, TỐI SAU NỮA LẠI MỘT NỬA CỦA CHỖ ẤY. NHƯNG NÓ VẪN TỚI. TÔI CÒN RUNG CHUÔNG THÌ NÓ CÒN TỚI."
+Ví dụ thứ ba là một hóa đơn cũ. Người làm pháo hoa từng đòi $\frac{10^n}{n!}$ ở dòng thứ $n$. Hãy thay $10$ bằng một số $x$ bất kỳ, và gọi tổng là $E(x)$:
 
-"Con nào cũng thế ạ? Tối nào cũng thế ạ?"
+$$E(x)=1+x+\frac{x^2}{1\cdot2}+\frac{x^3}{1\cdot2\cdot3}+\cdots$$
 
-"TỐP NÀO CŨNG VẬY. KHÔNG BAO GIỜ THÔI. CỪU MÀ."
+Alice nhân $E(x)$ với $E(y)$ theo đường xiên. Đường số $1$ là $x+y$. Đường số $2$ là $\frac{x^2}2+xy+\frac{y^2}2$, tức là $\frac{(x+y)^2}2$. Đường số $3$ là $\frac{x^3}6+\frac{x^2y}2+\frac{xy^2}2+\frac{y^3}6$, tức là $\frac{(x+y)^3}6$. Đó chính là các số hạng của chuỗi ứng với $x+y$. Đường nào cũng tiếp tục như thế, đó là nội dung của công thức nhị thức, và ở đây ta tạm tin. Vậy $E(x)\cdot E(y)=E(x+y)$. Chẳng hạn $E(1)=2{,}718\ldots$, và bình phương của số này, $7{,}389\ldots$, là $E(2)$. Một chương sau sẽ dùng $E$ này cho những thứ lớn dần theo thời gian: lớn $x$ năm, rồi thêm $y$ năm, cũng là lớn $x+y$ năm.
 
-![Hình 1. Trưa thứ Bảy. Ông Edmund có sáu kiện cỏ và cần một con số. Bác chăn cừu đứng ngay cạnh mà vẫn nói như thể giữa hai người còn một dòng sông.](figs/1-wagon.svg)
+## Mặt sàn không chịu làm theo
 
-## Một và một phần ba
+Oliver giờ muốn biết khi nào thì hỏng. Cậu lấy các dải rộng $1,\frac1{\sqrt2},\frac1{\sqrt3},\frac1{2},\ldots$ và cho chúng mang dấu cộng, dấu trừ thay phiên:
 
-"Cái này nhanh thôi," Oliver nói. Cậu đã cầm sẵn viên phấn, và cậu viết hai hàng số lên thành xe.
+$$1-\frac1{\sqrt2}+\frac1{\sqrt3}-\frac1{\sqrt4}+\cdots$$
 
-*Tới bao nhiêu:* 1, 1/2, 1/4, 1/8, cứ thế.
+Dải mang dấu trừ vẫn rộng như thường. Dấu chỉ cho biết ai trả tiền: gặp phiến mang dấu trừ thì bác Dolsemm trả cho Oliver. Tổng này có thật. Đó là một cánh cổng ra ra vào vào, nhịp sau ngắn hơn nhịp trước một chút, và dừng ở khoảng $0{,}605$. Nhưng chuỗi không hội tụ tuyệt đối, vì $\frac1{\sqrt n}$ ít nhất bằng $\frac1n$, mà $1+\frac12+\frac13+\cdots$ thì vượt mọi con số.
 
-*Đói bao nhiêu:* 1, 1/2, 1/4, 1/8, cứ thế.
+Bây giờ nhân chuỗi với chính nó theo đường xiên. Các hàng $0,2,4,\ldots$ mang dấu cộng, các hàng $1,3,5,\ldots$ mang dấu trừ, các cột cũng thế. Trừ nhân trừ thành cộng. Vậy phiến đá mang dấu cộng khi hàng và cột cùng chẵn hoặc cùng lẻ, mà khi đó số của đường là số chẵn. Trên các đường số lẻ, phiến nào cũng mang dấu trừ. Thế là trên cùng một đường chẳng có gì bù trừ cho nhau.
 
-"Giờ thì từng tối một," cậu nói. "Tối nay một nhân một. Mai thì một nửa nhân một nửa, là một phần tư. Rồi một phần tư nhân một phần tư. Một, một phần tư, một phần mười sáu, một phần sáu mươi tư. Số sau bằng một phần tư số trước, loại này mình biết từ hôm thứ Hai rồi. Nó không bao giờ vượt quá một và một phần ba." Cậu gạch hai gạch ở dưới. "Một kiện với một phần ba. Ăn mãi mãi!"
+Mà các đường thì không nhỏ. Đường số $n$ có $n+1$ phiến, không cạnh nào ngắn hơn $\frac1{\sqrt{n+1}}$, nên mỗi phiến ít nhất là $\frac1{n+1}$. Cộng cả đường thì ít nhất được $1$.
 
-"Tôi chỉ có kiện nguyên thôi," ông Edmund nói.
+![Hình 5. Độ lớn của các đường số 0 đến 12. Trên mặt sàn của ông trưởng làng, chúng tiến về 0. Trên mặt sàn của Oliver, chúng không bao giờ xuống dưới 1.](figs/05-vi.svg)
 
-"Vậy hai kiện ạ. Thừa thì cho dê."
+Các đường có độ lớn khoảng $1$; $1{,}414$; $1{,}655$; $1{,}816$, dấu cộng trừ thay phiên. Những khoản không tiến về $0$ thì không có tổng. Vậy ở đây hai tổng nhân với nhau như hai con số thì được, còn cộng theo đường xiên thì không. Thế cần những gì mới đủ? Chỉ cần một trong hai chuỗi hội tụ tuyệt đối, chuỗi kia hội tụ là được. Mertens đã chứng minh điều này, còn ở đây ta tạm tin.
 
-Ông Edmund đeo găng, nắm lấy kiện thứ nhất. Giáo sư nhìn hai hàng số, rồi nhìn Alice, và ông không nói gì cả. Những lúc như thế ông im lặng nghe to lắm.
+## Con đường đã đi
 
-Alice không nhìn hai hàng số. Cô nhắm mắt lại và nhìn tối Chủ nhật. Chuông rung, trời gần tối, và chúng từ trên đồi đi xuống. Cô thử đếm chúng.
+![Hình 6. Cách nhân hai tổng vô tận.](figs/06-vi.svg)
 
-"Anh Oliver," cô nói. "Mai ai tới?"
+::: {.verse}
+**Một trong hai**
 
-"Tốp thứ hai. Đông bằng một nửa, đói bằng một nửa."
-
-"Sao lại đói bằng một nửa? Đấy là tối đầu của *chúng nó* mà. Chúng nó đã được ăn gì đâu."
-
-Oliver há miệng ra, và cái miệng ấy há một lúc khá lâu.
-
-"Còn những con bạo dạn?" Alice hỏi. "Mai chúng nó không tới à?"
-
-"LÚC NÀO CHÚNG NÓ CHẲNG TỚI," bác chăn cừu nói.
-
-"Thế trên thành xe của anh, chúng nó *ở đâu*?"
-
-Oliver tìm. Không có. Trên thành xe của cậu, tốp nào cũng tới một lần, ăn một bữa, rồi không ai thấy nữa. "Mai tốp bạo dạn cần nửa kiện," cậu nói chậm rãi. "Tốp thứ hai cũng cần nửa kiện, vì chúng nó chỉ đông bằng một nửa, nhưng đói thì đói thật. Thế là *cả một* kiện. Mai lại cả một kiện nữa!"
-
-"Vậy tối mai là hết hai kiện," Alice nói. "Còn thứ Hai thì chúng nó đứng quanh một sợi dây."
-
-Ông Edmund đặt kiện cỏ trở lại lên xe và tháo găng ra. Ông không nói gì, nhưng ông nhìn mặt trời.
-
-Giờ thì bạn biết nhiều bằng Alice. Tối nay hết một kiện, tối mai hết một kiện. Tối thứ Hai chúng ăn bao nhiêu? Hãy viết ra những tốp nào tới, và với mỗi tốp thì đấy là tối thứ mấy. Rồi làm tiếp thứ Ba. Bạn nghĩ sáu kiện có đủ không? Hãy thử đã rồi hãy đọc tiếp.
-
-## Cái bàn
-
-Chẳng có tờ giấy nào đủ to. Vậy là họ vào lều, Alice dọn bánh mì với nồi niêu khỏi bàn, rồi lấy phấn vẽ luôn lên mặt gỗ.
-
-"Mỗi hàng là một tốp," cô nói. "Trên cùng là tốp bạo dạn, dưới nữa là tốp thứ hai, rồi tốp thứ ba. Còn sang bên phải là tối thứ nhất của chúng nó, tối thứ hai, tối thứ ba. Nên mỗi ô là một tốp vào một tối. Trong ô thì ghi chúng nó ăn bao nhiêu."
-
-| | tối 1 | tối 2 | tối 3 | tối 4 |
-|---|---|---|---|---|
-| **Tốp 1** | 1 | 1/2 | 1/4 | 1/8 |
-| **Tốp 2** | 1/2 | 1/4 | 1/8 | 1/16 |
-| **Tốp 3** | 1/4 | 1/8 | 1/16 | 1/32 |
-| **Tốp 4** | 1/8 | 1/16 | 1/32 | 1/64 |
-
-"Thế chỗ này là gì?" bác Dolsemm hỏi, và đặt ngón tay vào bên cạnh ô cuối cùng.
-
-"Chỗ ấy còn nữa ạ."
-
-"Chỗ ấy bàn của tôi hết rồi."
-
-"Bàn của bác thì hết thật ạ," Alice nói.
-
-Oliver tìm những số của mình. Chúng nằm trên một cái cầu thang đi từ góc bàn xuống, một, một phần tư, một phần mười sáu. "Anh chỉ có mấy ô này," cậu nói. "Mỗi hàng được một ô. Anh bỏ sót *tất cả các ô khác*." Cậu gãi mũi, và cái mũi thành trắng. "Thế thì cộng hết là xong. Anh bắt đầu từ trên. Một, rồi một nửa, rồi một phần tư. Nó đi về hai."
-
-"Thế bao giờ anh xuống hàng thứ hai?"
-
-"Khi nào anh xong hàng..." Cậu nhìn sang bên phải, nơi cái bàn thì hết mà hàng số thì không. "Ừ nhỉ."
-
-"Anh chẳng bao giờ xuống tới đấy," Alice nói. "Tốp thứ hai chết đói, vì anh còn bận với tốp thứ nhất."
-
-Im lặng. Euclid đã ngồi lên tốp thứ tư, và đang liếm lông.
-
-"Cừu cũng đâu có làm thế," lát sau Alice nói. "Chúng nó không tới theo hàng. Chúng nó tới theo *tối*. Tối nay chỉ có ô này." Cô đặt ngón tay vào góc bàn. "Tối mai là tốp bạo dạn lần thứ hai, và tốp thứ hai lần thứ nhất." Đấy là hai ô, chỉ chạm nhau ở một góc. "Thứ Hai là tối thứ ba của tốp bạo dạn, tối thứ hai của tốp thứ hai, và tối thứ nhất của tốp thứ ba." Cô vạch một đường qua ba ô ấy. Đường vạch chạy xiên, từ mép trên của bảng xuống mép trái.
-
-Cô vạch đường tiếp theo, rồi đường nữa. Rồi cô đặt viên phấn xuống.
-
-"Chúng nó *có hết*," cô nói. "Anh xem này! Bên kia bảng không có mép, dưới này cũng không. Nhưng tối nào cũng có hai đầu. Một tối thì em cộng được!"
-
-![Hình 2. Cái bảng trên mặt bàn. Hàng nào cũng không hết, cột nào cũng không hết. Nhưng mỗi tối là một đường xiên có hai đầu. Những vòng tròn là các ô của Oliver.](figs/2-table.svg)
-
-## Bốn
-
-Sau đó thì nhanh, vì trên một đường xiên ô nào cũng như ô nào. Thứ Hai là ba lần một phần tư, thứ Ba là bốn lần một phần tám. Mỗi tối thêm một ô, và ô nào cũng nhỏ đi một nửa. Alice đọc từng tối, Oliver cộng.
-
-| Tối | Số tốp | Ăn | Tổng |
-|---|---|---|---|
-| Thứ Bảy | 1 | 1 | 1 |
-| Chủ nhật | 2 | 1 | 2 |
-| Thứ Hai | 3 | 3/4 | 2,75 |
-| Thứ Ba | 4 | 1/2 | 3,25 |
-| Thứ Tư | 5 | 5/16 | 3,56 |
-| Thứ Năm | 6 | 3/16 | 3,75 |
-| Thứ Sáu | 7 | 7/64 | 3,86 |
-
-"Nó chậm dần," Alice nói. "Nhưng nó đi về đâu? Không giống mấy đôi ủng. Ba phần tư, rồi hai phần ba của chỗ ấy, rồi năm phần tám của chỗ ấy... Mỗi lần lại một phần khác."
-
-Oliver đã nghiêng đầu ngắm cái bảng được một lúc.
-
-"Anh vẫn muốn dùng hàng của anh," cậu nói. "Anh không đi hết được hàng nào. Nhưng anh biết nó *đi về đâu*. Hàng thứ nhất đi về hai. Hàng thứ hai cái gì cũng bằng một nửa, nên nó đi về một. Hàng sau đi về một nửa, rồi một phần tư." Cậu ngừng lại. "Hai, một, một nửa, một phần tư. *Đấy là* chồng đá hôm thứ Hai. Chỉ to gấp đôi thôi. Nó đi về bốn!"
-
-"BA PHẨY TÁM SÁU," bác chăn cừu nói, vừa đọc dòng cuối qua cặp kính. "CÓ LÝ."
-
-"Gộp tất cả các tốp lại là hai," Oliver nói. "Mà gộp tất cả các tối của một tốp lại cũng là hai. Hai nhân hai!" Cậu đập tay xuống bàn, và Euclid rời khỏi tốp thứ tư. "Vậy thì *đúng là* nhân! Anh đã bảo mà! Nhân lên là xong! Chỉ có điều không được nhân từng dòng một. Phải lấy *cả* hàng này nhân với *cả* hàng kia!"
-
-"Và ô nào cũng gặp ô nào," Alice nói. "Nên cái bảng mới to thế."
-
-Bác Dolsemm im lặng đã lâu. Bác đứng tựa vào vách, và tiện tay đẩy thử cái vách. "Hôm qua," bác nói, "có một tờ hóa đơn mà hai cái tổng. Tùy người ta đi đường nào. Bây giờ cô bé đi xiên, còn cậu bé đi theo hàng. Ai bảo đảm với tôi là *tờ này* nó không đổi ý?"
-
-Ai cũng nhìn cái bảng.
-
-"Trong này không có dấu trừ nào ạ," Alice nói. "Phải có cái gì trả lại thì nó mới đổi ý được. Mà cừu thì có bao giờ trả lại cái gì đâu."
-
-"KHÔNG BAO GIỜ," bác chăn cừu nói. Nghe là biết bác nói về chuyện bác rành.
-
-"Vậy thì là bốn," Alice nói, "đi đường nào cũng thế."
-
-"Mà sau này nó không thành năm chứ?" ông Edmund hỏi. Ông đứng ở cửa, tay cầm sổ. "Người ta bảo bốn, rồi hóa ra năm."
-
-"Đến bốn nó còn chẳng tới ấy ạ," Oliver nói.
-
-![Hình 3. Cừu ăn bao nhiêu mỗi tối. Mỗi màu là một tốp, và mỗi tối lại thêm một tốp. Đường gấp khúc cho biết cỏ đã hết bao nhiêu. Nó không bao giờ vượt quá bốn.](figs/3-evenings.svg)
-
-Ông Edmund dỡ bốn kiện cỏ xuống, cân, rồi cân lại. Sau đó ông xếp ủng lên xe, năm mươi đôi. Đến đôi cuối cùng thì ông dừng tay.
-
-"Thiếu một cái đinh," ông nói.
-
-Oliver móc nó trong túi ra. Đấy là cái đinh cậu được thối lại hôm thứ Năm. Ông Edmund đóng nó vào, viết gì đó, rồi gạch gì đó đi. "Thế là không ai nợ ai," ông nói, rồi ông chở hai kiện cỏ còn lại tới đàn cừu tiếp theo.
-
-::: {.play #three-ways}
-![](figs/play-still.svg)
-
-**Ba lối đi qua cái bảng.** Hãy tô các ô theo kiểu Oliver, xuống theo cầu thang, hoặc theo từng hàng, hoặc theo từng tối. Nhìn cái tổng. Lối nào tới được số của cả cái bảng, còn lối nào bỏ quên thứ gì đó? Rồi hãy chọn những hàng số khác. Có một hàng mà cứ tốp thứ hai lại *mang cỏ đến*, và ở đó có chuyện bất ngờ cho Oliver. Chơi trên giấy thì kẻ sáu nhân sáu ô, viết 64 vào góc. Sang phải một ô thì số còn một nửa, xuống dưới một ô cũng còn một nửa. Người này cộng theo các đường xiên, người kia đoán trước mỗi đường xem tổng có vượt quá 256 không.
+| Số hàng, số cột cộng vào,
+| Biết ngay phiến ấy đường nào đi qua.
+| Hai bên đều có tổng, và
+| Một bên bỏ dấu cũng ra tổng liền:
+| Thì đem cộng các đường xiên
+| Là nhân hai tổng, vẹn nguyên từng đồng.
 :::
+
+Oliver trả hết đường này đến đường khác, và sau đường số $5$ chỉ còn thiếu $\frac14$ đồng. Bác Dolsemm tha cho cậu phần việc vô tận còn lại và nhận luôn một phần tư đồng cuối cùng. Trà của cậu nguội ngắt, nhưng bù lại có bánh. Bác gạt chồng sách sang bên lấy chỗ, một quyển trượt ra ngoài mép bàn mà không rơi. Cả nhà nhìn quyển sách. Một chồng sách có thể nhô ra khỏi mép bàn bao xa, nếu quyển nọ chỉ nằm hờ trên quyển kia?
 
 ## Bí mật toán học
 
-Khi nhân hai tổng, phần nào của tổng này cũng gặp phần nào của tổng kia. Với hai tổng vô hạn thì ta được một cái bảng không có mép, và cần một lối đi không bỏ quên ô nào. Các đường xiên là một lối như thế, vì đường nào cũng có hai đầu.
+> Cho $\sum a_n=A$ và $\sum b_n=B$ hội tụ tuyệt đối, và đặt
+>
+> $$c_n=\sum_{k=0}^n a_kb_{n-k}.$$
+>
+> Khi đó $\sum c_n$ hội tụ tuyệt đối, và có tổng bằng $A\cdot B$.
 
-> **Tích của hai chuỗi.** Đánh số hai chuỗi từ không, $a_0+a_1+a_2+\dots=A$ và $b_0+b_1+b_2+\dots=B$. Đường xiên số $n$ có tổng $c_n=a_0b_n+a_1b_{n-1}+\dots+a_nb_0$. Nếu cả hai chuỗi hội tụ tuyệt đối thì $c_0+c_1+c_2+\dots$ cũng hội tụ tuyệt đối, và tổng của nó là $AB$.
+Mọi tổng ở đây bắt đầu từ số $0$. Trong $c_n$, chữ $k$ chạy từ $0$ đến $n$. Đó là số thứ tự của hàng, còn $n-k$ là số thứ tự của cột. Định lý Mertens đòi ít hơn: một chuỗi phải hội tụ tuyệt đối, chuỗi kia phải hội tụ. Khi đó $\sum c_n$ vẫn có tổng $A\cdot B$, nhưng không nhất thiết hội tụ tuyệt đối.
 
-Chuỗi mới này gọi là *tích Cauchy*. Với đàn cừu thì nó nói rằng
+## Sổ tay của Alice
 
-$$\Bigl(1+\frac12+\frac14+\dots\Bigr)\cdot\Bigl(1+\frac12+\frac14+\dots\Bigr)=1+\frac22+\frac34+\frac48+\frac5{16}+\dots=4.$$
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Số nào cũng gặp số nào | Mặt sàn lát đá theo cả hai chiều | Nhân hai tổng |
+| Tích Cauchy | Các đường xiên, đường nào cũng có điểm cuối | Trả tiền mặt sàn vô tận theo một thứ tự làm được |
+| Bị kẹp ở giữa | Hình vuông trong tam giác trong mặt sàn | Thấy vì sao tổng là $A\cdot B$ |
+| $E(x)E(y)=E(x+y)$ | Lớn $x$ năm, rồi thêm $y$ năm | Sự tăng trưởng, và sau này là số $e$ |
+| Khi nào hỏng | Những đường không bao giờ xuống dưới $1$ | Kiểm tra xem có chuỗi nào hội tụ tuyệt đối |
 
-Vì sao đúng? Hãy cắt một hình vuông lớn ở góc bảng. Tổng của nó là một tổng hữu hạn nhân một tổng hữu hạn, nên rất gần $AB$. Những đường xiên đầu tiên phủ kín một hình tam giác trong hình vuông ấy. Những ô mà tam giác bỏ ra nằm tít bên phải hoặc tít bên dưới, và ở đó các độ lớn gộp lại chưa bằng một mẩu vụn. Vậy tam giác cũng tới cùng một số với hình vuông.
+## Thử nghĩ xem
 
-Chữ *tuyệt đối* là chữ của đêm qua. Nếu cả hai chuỗi chỉ vừa đủ hội tụ, nhờ có các dấu, thì có khi các đường xiên không nhỏ dần, và khi ấy tích chẳng có tổng nào cả.
+1. Đường số $6$ trên mặt sàn của ông trưởng làng giá bao nhiêu, và trả xong đường ấy thì đã trả tất cả bao nhiêu?
+2. Một mặt sàn khác có các chiều dài $1,\frac12,\frac14,\ldots$ và các chiều rộng $1,\frac13,\frac19,\ldots$. Mặt sàn ấy rộng bao nhiêu? Các đường số $0$, $1$ và $2$ giá bao nhiêu?
+3. Với số $x$ nằm giữa $0$ và $1$, ta biết $1+x+x^2+\cdots=\frac1{1-x}$. Hãy nhân chuỗi này với chính nó theo đường xiên. Bạn được gì cho $1+2x+3x^2+4x^3+\cdots$, và với $x=\frac13$ thì bằng bao nhiêu?
 
-## Câu đố
-
-1. Tối thứ Bảy tuần sau cừu ăn bao nhiêu, và sau tối ấy tổng là bao nhiêu? Trước hết hãy tìm quy luật trong bảng.
-2. Ở một quả đồi khác, các tốp cũng như vậy, nhưng dưới tuyết nhiều cỏ hơn. Tối sau mỗi tốp chỉ cần một phần ba của tối trước. Ba tối đầu chúng ăn bao nhiêu, và mấy kiện thì đủ mãi mãi?
-3. Oliver muốn tìm một cái bảng mà số một và một phần ba của cậu lại đúng. Trong bảng này cứ tốp thứ hai lại *mang cỏ đến*, nên các tốp là $1,-\frac12,\frac14,-\frac18,\dots$, còn các tối thì như cũ. Hãy cộng theo các đường xiên. Kết quả là bao nhiêu?
-
-::: answers
-**1.** Thứ Bảy tuần sau là tối số tám. Có tám ô, ô nào cũng là $\frac1{128}$, vậy là $\frac8{128}=\frac1{16}$. Tổng khi ấy là $3{,}859+0{,}0625$, khoảng 3,92. **2.** Tối đầu 1, tối thứ hai $\frac13+\frac12=\frac56$, tối thứ ba $\frac19+\frac16+\frac14=\frac{19}{36}$. Gộp tất cả các tốp lại là 2, gộp tất cả các tối của một tốp lại là $\frac32$, vậy ba kiện là đủ. **3.** Trên các đường xiên, các ô triệt tiêu nhau từng đôi một. Còn lại $1,0,\frac14,0,\frac1{16},0,\dots$, tức là hàng số của Oliver có thêm chỗ trống. Nó đi về $\frac43$. Đi lối kia cũng khớp, vì bây giờ gộp các tốp lại được $\frac23$, mà $\frac23\cdot2=\frac43$.
+::: {.answers}
+**Lời giải.** 1. Bảy phiến giá $\frac1{64}$, tức $\frac7{64}$ đồng. Sau đường số $5$ đã trả $3{,}75$, bây giờ là $3{,}75+\frac7{64}$, khoảng $3{,}859$. 2. Chiều dài là $2$, chiều rộng là $\frac32$, nên mặt sàn rộng $3$ mét vuông. Các đường giá $1$, rồi $\frac13+\frac12=\frac56$, rồi $\frac19+\frac16+\frac14=\frac{19}{36}$. 3. Trên đường số $n$ có $n+1$ phiến, mỗi phiến là $x^n$. Vậy tổng là $\frac1{(1-x)^2}$. Với $x=\frac13$ thì được $\frac94$.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Bốn mươi con cừu chỉ chia được năm tốp và thêm một chút, rồi hết cừu. Chẳng ai chia đôi được một con cừu non. Cừu thật cũng không tối nào cũng cần đúng một nửa tối trước, và rồi sẽ có lúc người chăn cừu thôi rung chuông. Vậy thật ra sẽ hết ít hơn bốn kiện một chút. Cái tổng không vì thế mà sai. Chỉ là đến mùa xuân vẫn còn thừa ít cỏ.
+**Phép nhân trên những thanh số.** Năm 1617, John Napier, người Scotland, cho in cuốn Rabdologia. Trong sách ông giải thích một bộ thanh giúp ta làm phép nhân mà chỉ cần cộng. Trên mỗi thanh có ghi các bội của một chữ số. Mỗi ô vuông bị một đường chéo cắt đôi, phía trên ghi hàng chục, phía dưới ghi hàng đơn vị. Đặt các thanh cạnh nhau, bạn cộng theo các đường xiên. Năm 1667, William Leybourne dịch tên sách thành "những thanh biết nói". Đó là một chỗ dịch nhầm. Trong tên sách có một từ Hy Lạp nghĩa là "bộ sưu tập", còn ông lại đọc thành một từ khác, nghĩa là "lời nói".
 
-Các đường xiên cũng không phải là lối đi duy nhất. Nếu các độ lớn có tổng thì lối nào cũng được, miễn là ô nào rồi cũng có lúc tới. Đi theo những hình vuông lớn dần từ góc bảng cũng được. Đi theo hàng thì phải nghĩ thêm, vì hàng thứ nhất không bao giờ xong. Khi ấy cần đến mẹo của Oliver: trước hết hỏi xem mỗi hàng đi về đâu, rồi cộng những chỗ ấy lại.
-
-## Trên bến tàu
-
-Lần này chính bác Dolsemm vào bánh xe. Cần cẩu đặt từng kiện cỏ lên đỉnh cầu, và ở đó mọi người đẩy nó sang, qua viên đá có chữ, xuống tuyết ở bờ bên kia. Giáo sư cũng đẩy. Ông bảo rằng phần lớn là ông đẩy kiện mà Euclid ngồi ở trên.
-
-Khi trời tối, bác chăn cừu rung một cái chuông nhỏ. Tiếng nó khẽ đến nỗi ai cũng muốn cảm ơn nó.
-
-Chúng từ trên đồi đi xuống. Đi đầu là con cừu đực, sau nó là mười chín con bạo dạn. Những con còn lại đứng thành hàng ở trên cao mà nhìn. Alice đếm, vì cô muốn biết, và thế là dại. Đếm cừu thì buồn ngủ. Vậy nên mọi người vừa đếm vừa hát.
-
-::: verse
-| Tối nay tốp bạo tới ăn,
-| còn bao nhiêu đứa băn khoăn đứng nhìn.
-| Ngày mai hai tốp tới xin,
-| ngày kia ba tốp, đã tin, kéo sang.
-| Đêm sau bớt nửa, rõ ràng,
-| đêm nào cũng vậy, cả làng cùng nhai.
-| Dẫu ăn mãi mãi, ăn dài,
-| còn kia bốn kiện, chẳng ai ăn xong.
-:::
-
-Bác Dolsemm không hát. Bác ngồi ở đầu cầu, đầu bên này, trên gối có một tờ giấy. Năm mới nào ông thầy già cũng viết thư hỏi bác xem cầu đã sang bờ chưa. Bác chưa trả lời lần nào. Bây giờ bác viết đúng một câu, rồi đọc lại một lần nữa.
-
-*Thêm một viên, và được rồi.*
-
-Phía trên mép nước một chút, chỗ con đường đi tiếp, có một cái cọc đứng giữa đám cỏ mà đàn cừu vừa bới ra. Alice thấy nó trước. Cô không nói trên cọc có gì. Cô lấy trong túi ra cuốn sổ nhỏ của bác Palsev, và trong cuốn sổ là mẩu giấy Oliver đã gấp đi gấp lại hôm thứ Hai.
-
-"Giờ thì được mở rồi," Oliver nói.
-
-Cô mở nó ra. Mở mãi mới xong. Rồi cô giơ mẩu giấy lên cạnh cái cọc.
-
-*8.192*, cái cọc nói.
-
-*8.192*, mẩu giấy nói. Và ở dưới, chữ nhỏ hơn: *Biết ngay mà!*
-
-Đêm ấy họ ngủ ở nhà bác chăn cừu, và bác thì thầm chúc mọi người ngủ ngon, khẽ đến mức mấy cái đĩa chỉ rung lên một tí. Nhưng trước đó họ còn đi thêm một quãng, vì ở phía trên có ánh đèn. Đó là một ngôi nhà nhỏ sát mép nước, và trong cửa sổ không thấy ai. Họ dừng lại trước cửa và lắng nghe.
-
-Bên trong, một cây bút đang viết. Nó sột soạt, khe khẽ, đều đều, như thể không có thì giờ để chấm câu. Họ đợi nó hết dòng. Họ đợi đến khi lạnh cả chân.
-
-"Nó không nhấc lên," Alice thì thầm.
-
-![Hình 4. Tối thứ Bảy. Trên cọc có cùng một số với mẩu giấy của Oliver. Trong ngôi nhà nhỏ vẫn sáng đèn, và một cây bút đang viết.](figs/4-stake.svg)
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện xảy ra thế nào? · Những thanh gỗ biết nói**
-
-Năm 1617, nhà toán học Scotland John Napier in một cuốn sách về mười thanh nhỏ. Trên các mặt của chúng có bảng cửu chương, và mỗi ô bị một đường xiên cắt đôi, hàng chục ở trên, hàng đơn vị ở dưới. Muốn nhân thì xếp các thanh cạnh nhau rồi cộng dọc theo các ô xiên. Bạn bè ông thích đến nỗi sách chưa in mà các thanh ấy đã sang tận nước khác. Năm mươi năm sau, William Leybourn gọi chúng là "những thanh biết nói". Tên sách của Napier ghép từ hai chữ Hy Lạp nghĩa là cái thanh và sự gom góp, còn Leybourn thì đọc chữ thứ hai thành "lời nói". Mấy cái thanh ấy chưa nói câu nào bao giờ.
-
-*Nguồn: MacTutor, "Napier's rods", Đại học St Andrews.*
-:::
-
-::: card
-**Có người đã nhầm · Trong vòng một tuần**
-
-Khi nhân hai số dài theo kiểu ở trường, chữ số nào cũng gặp chữ số nào. Nhà toán học nổi tiếng Andrey Kolmogorov cho rằng không ai làm được với ít việc hơn hẳn. Người ta đã nhân mấy nghìn năm rồi, nếu có cách thì hẳn đã có người thấy. Mùa thu năm 1960, ông nói vậy trong một buổi xê-mi-na ở Moskva. Một người ngồi nghe, Anatoly Karatsuba, muốn chứng minh điều đó, và trong vòng một tuần ông tìm ra một cách nhanh hơn. Kolmogorov xúc động lắm. Ở buổi sau, chính ông trình bày cách mới, và xê-mi-na chấm dứt ở đó. Về sau ông viết một bài báo về chuyện này rồi ghi tên Karatsuba. Mãi đến khi được đưa bản in, Karatsuba mới biết.
-
-*Nguồn: A. A. Karatsuba, "The Complexity of Computations", Proceedings of the Steklov Institute of Mathematics 211, 1995.*
-:::
-
-::: links
-**Truyện sau:** 5.1, *Lỗ thủng trên tờ giấy*. Thứ Hai họ gõ cửa. Cây bút đã viết bốn mươi năm, và tờ giấy nào của nó cũng có một lỗ thủng.
-
-**Quay lại:** 4.6, *Tờ hóa đơn đổi ý*. Ở đó một tờ hóa đơn có hai cái tổng. Hãy so nó với cái bảng, và tìm dấu trừ.
-
-**Bưu thiếp từ ga N21** (Vận tải tối ưu): *"Alice thân mến, ở đây có một đồi cát, và một cái hố to bằng đúng quả đồi. Hạt nào cũng phải sang. Chúng tôi tìm cách chuyển sao cho cả quả đồi tốn ít nhất. Edmund & Sons, chi nhánh Hố Cát."*
-
-**Trong Math3 Handbook:** N1, mục 4.7, định nghĩa `def:cauchy-product`, định lý `thm:cauchy-product`, ví dụ `ex:ser-cauchy-fails`, nhận xét `rem:ser-mertens`, chỗ dễ sai `pit:ser-product-termwise`.
-:::
+*Nguồn: "Napier's rods", MacTutor, University of St Andrews.*

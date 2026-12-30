@@ -1,215 +1,173 @@
 ---
 title: Hỏi những người đi bộ
+form: 2
+quote: "Đồng nghiệp của tôi trung thực, cẩn thận, chỉ phải cái nhầm. Anh ấy cũng viết y như thế về tôi."
+by: "Viên thanh tra thứ hai, dòng cuối bản báo cáo"
 ---
 
-::: sofar
-**Chuyện đã qua.** Cây bút trong nhà ông Gelsoth viết con sông suốt ngày đêm, nhưng đến giữa trưa thì một sợi dây đồng lấy mất một mẩu của tờ giấy. Thứ Bảy này bà thanh tra sẽ nói năm ngày, và đòi biết mực nước giữa trưa của từng ngày. Alice đã tìm ra cách: hỏi nét mực bên trái cái lỗ, rồi hỏi bên phải. Oliver bảo tờ nào trong chồng cũng làm được. Thế là ông Gelsoth lấy chân đạp mở cái ngăn tủ dưới cùng.
+Hai viên thanh tra đã xem cùng một tờ giấy, qua cùng một chiếc kính lúp, và từ hôm ấy họ không nói với nhau câu nào. Trong tủ của ông Gelsoth, hai bản báo cáo của họ nằm chồng lên nhau, ở giữa phải chèn một miếng bìa.
+
+Tờ giấy ấy ghi lại cái ngày bác thợ xay ở thượng nguồn nghịch cửa cống. Nước lên rồi xuống giữa $230$ và $250$ xen-ti-mét, lúc đầu chậm, sau nhanh hơn, và càng gần trưa càng nhanh. Đúng trưa thì cây bút chịu thua. Sau trưa tờ giấy để trống, nên ở đây giữa trưa chỉ có láng giềng ở một bên.
+
+![Hình 1. Tờ giấy gây cãi nhau. Càng gần trưa sóng càng ngắn, nhưng đợt nào cũng cao như nhau.](figs/01-vi.svg)
+
+Bút thật thì đoạn cuối chỉ còn là một vệt xanh lem nhem. Ta cứ cho cây bút này hoàn hảo, để đợt sóng nào cũng còn đó, dù mảnh đến đâu.
+
+Gọi $s$ là số giờ trước trưa. Đường cong cắt mức $240$ tại $s=1$, $\frac12$, $\frac13$, $\frac14$, v.v. Giữa hai lần cắt, nó lần lượt xuống đến $230$ rồi lên đến $250$.
+
+"Nước tiến đến $240$," viên thanh tra thứ nhất viết. "Nước tiến đến $230$," người thứ hai viết ngay bên dưới. Không ai trách được họ là nói mò. Mà cũng không ai chơi hết được ván cược trên tường nhà ông Gelsoth với mọi sai số trên đời. Làm sao biết ai đúng, hay chẳng ai đúng cả?
+
+## Những người đi về phía giữa trưa
+
+Alice xem lại hai viên thanh tra đã làm gì. Mỗi người đặt kính xuống một lúc, rồi một lúc muộn hơn, rồi muộn hơn nữa. Cứ như có một người đi trên mặt giấy về phía giữa trưa, đến chỗ nào dừng cũng đọc to mực nước.
+
+Cô bé đặt ra luật cho việc ấy. Một **người đi bộ** có các chỗ dừng đánh số $1, 2, 3, \ldots$ và một quy tắc cho biết chúng nằm ở đâu. Phải đứng ở nơi bút đã viết. Không được đứng vào đúng trưa. Và phải tiến đến trưa: khoảng cách từ các chỗ dừng đến trưa có giới hạn $0$. Những gì người ấy đọc lên gọi là báo cáo. Vậy một người đi bộ là một dãy thời điểm $t_1, t_2, t_3, \ldots$, còn báo cáo là dãy mực nước $h(t_1), h(t_2), h(t_3), \ldots$ Nếu báo cáo có giới hạn, chẳng hạn $240$, ta nói người ấy **mang về** số $240$. Báo cáo là cả một danh sách, còn số mang về chỉ là một số.
+
+Trước hết cô cho ba người đi trên tờ giấy hiền lành hôm thứ Hai, ở đó $h(t)=240+4t+t^2$ và $t$ là số giờ sau trưa. Người đi đều dừng tại $\frac1n$. Người chia đôi đi từ phía buổi sáng, mỗi lần bớt đi một nửa quãng còn lại. Người thứ ba không quyết được nên ở phía nào, cứ nhảy từ bên này trưa sang bên kia.
+
+![Hình 2. Ba người đi bộ trên tờ giấy thứ Hai. Các số là số thứ tự chỗ dừng của họ.](figs/02-vi.svg)
+
+| Người đi bộ | Chỗ dừng thứ $n$ | Báo cáo ở chỗ dừng 5 | Báo cáo ở chỗ dừng 20 |
+|---|---|---:|---:|
+| đi đều | $1/n$ | 240,84 | 240,20 |
+| chia đôi | $-1/2^n$ | 239,88 | 240,00 |
+| nhảy qua lại | $(-1)^n/n$ | 239,24 | 240,20 |
+
+Ba bản báo cáo khác nhau, mà cả ba người đều mang về $240$. Không phải tình cờ. Hôm thứ Hai, ván cược lúc nào cũng thắng được: sai số nêu ra là bao nhiêu thì cũng có một khoảng quanh trưa mà trong đó mọi mực nước đều đạt. Người đi bộ tiến đến trưa, nên kể từ một chỗ dừng nào đó anh ta ở hẳn trong khoảng ấy và không ra nữa. Từ đó về sau, đọc lên số nào cũng đạt.
+
+Lấy sai số $1$ xen-ti-mét. Khoảng thời gian rộng $\frac15$ giờ mỗi bên. Chỗ dừng $5$ của người đi đều nằm đúng trên mép khoảng ấy, còn từ chỗ dừng $6$ anh ta ở hẳn bên trong. Vậy từ chỗ dừng $6$ trở đi, mực nước nào anh ta đọc lên cũng chắc chắn cách $240$ chưa đến một xen-ti-mét. Người khác có thể cần nhiều chỗ dừng hơn, nhưng rồi cũng vào được.
+
+![Hình 3. Bên trái, người đi đều lọt vào khoảng thời gian sau chỗ dừng 5, chỗ nằm đúng trên mép. Bên phải là các mực nước anh ta đọc lên theo từng chỗ dừng.](figs/03-vi.svg)
+
+Nếu giới hạn là $240$ thì mọi người đi bộ đều mang về $240$.
+
+## Một trăm lá phiếu và một con mèo
+
+Oliver muốn giải quyết vụ cãi nhau bằng cách bỏ phiếu. Cậu cho một trăm người đi trên tờ giấy ấy. Người đầu tiên dừng tại $\frac12$, $\frac13$, $\frac14$, v.v., y như viên thanh tra thứ nhất. Người kế tiếp bắt đầu từ $\frac13$, người sau nữa từ $\frac14$. Một trăm người đi tới trưa, một trăm người trở về với $240$, $240$, $240$. Oliver ngả mũ chào viên thanh tra thứ nhất.
+
+Trong lúc đó Euclid đã giẫm phải đĩa mực. Con mèo đi ngang mặt bàn, rồi đi ngang cả tờ giấy về phía giữa trưa, chẳng vội gì. Khi nó đi khỏi, đáy sóng nào cũng có một dấu chân xanh, và ngoài các đáy sóng ra thì không có dấu nào. Alice đo lại. Các dấu chân nằm ở $\frac23$, $\frac27$, $\frac2{11}$ giờ trước trưa, v.v. Đó chính là những chỗ dừng mà viên thanh tra thứ hai đã ghi trong báo cáo.
+
+![Hình 4. Dấu tròn: các chỗ dừng của viên thanh tra thứ nhất, đều ở mức 240. Dấu chân: đường đi của con mèo, luôn ở mức 230.](figs/04-vi.svg)
+
+| Người đi bộ | Những chỗ dừng đầu tiên (giờ trước trưa) | Báo cáo |
+|---|---|---|
+| Thanh tra thứ nhất | $\frac12,\ \frac13,\ \frac14,\ \frac15$ | 240, 240, 240, 240 |
+| Con mèo | $\frac23,\ \frac27,\ \frac2{11},\ \frac2{15}$ | 230, 230, 230, 230 |
+| Một người thích đỉnh sóng | $\frac25,\ \frac29,\ \frac2{13},\ \frac2{17}$ | 250, 250, 250, 250 |
+
+::: {.verse}
+**Báo cáo của con mèo**
+
+| Trăm người nối trăm người
+|     Tới trưa rồi quay lại.
+| "Hai trăm và bốn mươi!"
+|     Ai cũng cho là phải.
+|
+| Con mèo không nói gì,
+|     Bốn bàn chân xanh rực.
+| Gặp đáy sóng là ghi
+|     Một vết in, đúng mực.
 :::
 
-Hai đứa nhìn tờ giấy đến lúc đèn cạn dầu, và sáng thứ Ba nhìn lại, nó vẫn chẳng khá hơn. Mặt sau có ai ghi một ngày tháng, bên dưới là hai chữ *Cãi nhau*.
+Con mèo đã xử xong vụ cãi nhau. Nếu tờ giấy có giới hạn lúc trưa thì ai đi bộ cũng phải mang về con số ấy, viên thanh tra hay con mèo cũng vậy. Đằng này một bên mang về $240$, một bên mang về $230$. Vậy không có giới hạn nào cả, không phải $240$, không phải $230$, cũng không phải số nào ở giữa. Mỗi viên thanh tra kể đúng về chuyến đi của mình, và nói sai về giữa trưa.
 
-"Phía trên nhà này có cái hồ," ông Gelsoth nói. "Hồ có cửa cống, cửa cống có tay quay. Mở ra thì sông thêm nước, đóng lại thì sông bớt nước. Hồi ấy trên đó có hai anh em. Người anh có cối xay, muốn nước cao. Người em có hầm rượu, muốn nước thấp."
+Một trăm người của Oliver chẳng thêm được gì, vì họ giẫm lên đúng vết chân của nhau. Điều đáng nhớ là thế này: **hai người đi bộ có báo cáo tiến đến hai số khác nhau là đủ chứng minh rằng không có giới hạn**. Chỉ khác nhau từng dòng trong báo cáo thì chưa đủ. Ba bản báo cáo hôm thứ Hai cũng khác nhau, mà vẫn tiến đến cùng một số. Muốn chứng minh, ta chẳng cần sai số, chẳng cần khoảng thời gian, chỉ cần chọn khéo hai con đường.
 
-"Thế ai giữ tay quay ạ?" Alice hỏi.
+Một người cũng có thể đủ, nếu người ấy không ổn định được. Hôm thứ Sáu nước đứng ở $230$ cho đến trưa, sau trưa ở $238$. Người nhảy qua lại đọc $230$, $238$, $230$, $238$ mãi không thôi, mà đọc như thế thì không tiến đến số nào.
 
-"Cả hai."
+![Hình 5. Tờ giấy thứ Sáu và người nhảy qua lại. Anh ta bước từ bên này sang bên kia, báo cáo cũng nhảy theo.](figs/05-vi.svg)
 
-Ông chỉ vào tờ giấy, chỗ cách cái khe một giờ. "Đây, mười một giờ. Một anh mở cống, mở cũng mất một lúc. Rồi anh kia ra đóng lại. Lên rồi xuống, hết nửa tiếng. Anh thứ nhất bực, liền chạy. Bây giờ còn mười lăm phút. Thế là anh thứ hai cũng bực."
+Nếu bắt mọi người ở lại phía trước trưa thì ai cũng mang về $230$. Đó là giới hạn trái. Cũng vậy, những người đi xa mãi, vượt qua mọi ngày, sẽ kiểm tra giới hạn ở vô cực.
 
-"Lần nào cũng nhanh gấp đôi," Oliver nói.
+## Kẻ phá đám
 
-"Lần nào cũng thế. Lên hai trăm năm mươi, xuống hai trăm ba mươi. Các cháu thấy đấy. Còn đến gần trưa..."
+Vậy là người đi bộ chứng minh được rằng không có giới hạn. Thế còn khi có giới hạn, họ chứng minh được không? Giả sử tất cả những người đi bộ có thể có trên đời đều trở về với $240$. Khi ấy ván cược có thắng với mọi sai số không?
 
-Gần trưa thì chẳng thấy gì nữa. Nét mực xanh đứng mỗi lúc một sít vào nhau, như răng lược thưa rồi như răng lược bí, và sát cái khe chỉ còn một vệt nhòe màu xanh.
+Nghe chưa chắc lắm. Một khoảng thời gian đầy những khoảnh khắc, còn mỗi người đi bộ chỉ chạm vào một hàng thưa thớt. Giáo sư Abel bảo Alice nhìn từ đầu bên kia. Nếu ván cược thua thì sự việc trông ra sao?
 
-"Đến trưa thì mẹ gọi về ăn cơm," ông Gelsoth nói. "Sau trưa thì cũng thế, nhưng ngược lại. Hai anh ăn no rồi, mỗi lần lại chậm gấp đôi."
+Thua nghĩa là thua với một sai số nào đó, chẳng hạn $5$ xen-ti-mét, và với sai số ấy không khoảng thời gian nào dùng được. Lấy khoảng rộng một giờ. Nó không dùng được, tức là đâu đó trong ấy có một lúc sai, khi mực nước cách $240$ từ $5$ xen-ti-mét trở lên. Đặt một bàn chân vào đó: chỗ dừng $1$. Thu lại còn đúng nửa giờ. Khoảng này cũng không dùng được, nên trong ấy cũng có một lúc sai, đó là chỗ dừng $2$. Khoảng rộng đúng một phần ba giờ cho chỗ dừng $3$, và cứ thế tiếp tục.
 
-![Hình 1. Hai anh em bên tay quay. Một người mở cống, người kia đóng lại, và lần đáp trả nào cũng chỉ mất nửa thời gian của lần trước.](figs/1-wheel.svg)
+![Hình 6. Dựng kẻ phá đám trên tờ giấy gây cãi nhau. Khoảng nào cũng có một lúc sai, và hắn đặt chân đúng vào đó.](figs/06-vi.svg)
 
-## Người đưa thư
+Chính những ván thua đã dựng nên một người đi bộ. Chỗ dừng thứ $n$ của hắn cách trưa chưa đến $\frac1n$ giờ, nên hắn tiến đến trưa đúng luật. Còn số nào hắn đọc lên cũng sai ít nhất $5$ xen-ti-mét, nên báo cáo của hắn không tiến đến $240$. Trên tờ giấy gây cãi nhau, hắn có thể dừng tại $\frac23$, $\frac25$, $\frac27$, $\frac29$ và đọc $230$, $250$, $230$, $250$, số nào cũng cách $240$ đúng $10$.
 
-"Nó đi về hai trăm bốn mươi," Oliver nói. "Phải thế thôi. Nó cứ lắc quanh số ấy mà."
+Giờ hãy lật ngược lại. Hễ có một ván thua thì có một kẻ phá đám. Vậy nếu không có kẻ phá đám nào, nếu quả thật mọi người đi bộ đều mang về $240$, thì không ván nào thua, và $240$ là giới hạn. Hai cách nói là một: mọi ván cược đều thắng, và mọi người đi bộ đều mang về cùng một số. Đây là **tiêu chuẩn dãy** của giới hạn.
 
-"Lấy gì làm chắc?" ông Gelsoth hỏi.
+Câu ấy đứng được là nhờ chữ "mọi". Một trăm người cùng mang về một số thì chưa chứng minh gì, một triệu người cũng thế. Muốn dùng người đi bộ để chứng minh có giới hạn, bạn phải nói về một người tùy ý, mà bạn chỉ biết rằng người đó tiến đến trưa và không đứng vào đúng trưa.
 
-Oliver nhìn vệt nhòe. Chỗ ấy đặt thước không được, đặt ngón tay cũng không xong. Cậu đẩy tờ giấy qua lại, đẩy cả cái ngăn kéo qua lại, và trong ngăn có cái gì lăn lộc cộc.
+## Cái máy cũng chỉ là một người đi bộ
 
-Đó là một người đưa thư bằng thiếc, dài bằng ngón tay cái. Nằm bên cạnh là một người lính thiếc đã mất súng.
+Oliver nhờ người ta nhập công thức của tờ giấy vào máy tính, rồi cho máy tiến đến giữa trưa theo cách ai cũng làm, với $0{,}1$; $0{,}01$; $0{,}001$.
 
-"Của hai anh em nhà ấy," ông Gelsoth nói. "Hồi còn bé. Hai thứ này họ cũng cãi nhau rồi."
+| Máy thử | lần 1 | lần 2 | lần 3 | Có vẻ tiến đến |
+|---|---:|---:|---:|---:|
+| 0,1; 0,01; 0,001 | 240,00 | 240,00 | 240,00 | 240 |
+| 0,3; 0,03; 0,003 | 231,34 | 231,34 | 231,34 | 231,34 |
 
-"Vậy thì bác này đi thay mình," Oliver nói, và dựng người đưa thư lên mép dưới tờ giấy, chỗ cách giờ trưa một giờ. "Cháu không nhìn được cả nét mực ở chỗ kia. Nhưng bác ấy có cần nhìn cả nét đâu. Bác ấy đi về phía giờ trưa, dọc đường thỉnh thoảng dừng lại, và mỗi lần bác ấy dừng thì cháu đọc cây bút ở ngay phía trên. Nếu lần nào cháu cũng chia đôi quãng còn lại, thì bác ấy muốn đến gần bao nhiêu cũng được, mà không bao giờ giẫm lên giờ trưa."
+Dòng thứ nhất trông như giới hạn chắc chắn nhất thế gian, đúng đến chữ số cuối. Rồi cậu bắt đầu từ $0{,}3$ và được dòng thứ hai, cũng chắc chắn hệt như thế. Máy tính bò tới một điểm bằng các lũy thừa của mười thì cũng chỉ là một người đi bộ, dù nó in ra bao nhiêu chữ số. Nó có thể khiến bạn đoán rằng có giới hạn. Nếu hai con đường cho hai kết quả, nó cho bạn biết rằng không có giới hạn. Nhưng nó không bao giờ cho bạn biết chắc là có.
 
-Điều ấy cậu nói đúng, và cậu biết thế. Cậu cá luôn cái nồi cháo hôm qua, cái nồi có đáy cháy đen.
+Người đi bộ còn một ích lợi nữa, nên họ sẽ ở lại với ta đến hết cuốn sách. Một quy tắc về giới hạn của dãy số thường trở thành quy tắc về giới hạn của hàm số: ta giao nó cho một người đi bộ tùy ý mang theo.
 
-Người đưa thư dừng ở sáu mươi phút, và Oliver áp thước lên phía trên. Hai trăm bốn mươi. Dừng ở ba mươi phút. Hai trăm bốn mươi. Ở mười lăm phút cũng hai trăm bốn mươi. Rồi bảy phút rưỡi, rồi chưa đến bốn phút, lúc này ông Gelsoth phải đi lấy kính lúp, rồi chưa đến hai phút. Lần nào cũng thế, không lệch một sợi tóc, hai trăm bốn mươi.
+## Con đường đã đi
 
-| Còn mấy phút đến trưa | 60 | 30 | 15 | 7,5 | 3,75 | 1,875 |
-|---|---|---|---|---|---|---|
-| Người đưa thư đọc | 240 | 240 | 240 | 240 | 240 | 240 |
+![Hình 7. Hai mũi tên là hai chiều của tiêu chuẩn dãy. Bên dưới là hai phép thử mà ta làm được thật.](figs/07-vi.svg)
 
-"Sáu lần nhé!" Oliver nói. "Hôm qua Alice chỉ có những số *gần* đúng thôi. Bác này nói thẳng ra luôn. Ông ghi đi ạ!"
+Trong tất cả những người ấy, Alice chỉ làm thơ tặng kẻ phá đám. Cô nghĩ, ai chịu khó đến thế để được nói sai thì cũng đáng có một bài.
 
-Ông Gelsoth đã cầm bút trong tay. Ông nhìn tờ giấy, nhìn Alice, và không chấm mực.
+::: {.verse}
+**Bài ca của kẻ phá đám**
 
-Còn bạn thì sao? Sáu lần đọc, lần nào cũng một số, và người đưa thư cứ thế đi mãi cũng được. Bạn có ghi 240 vào sổ không? Nếu bạn không tin, bạn sẽ làm gì để cả Oliver cũng hết tin?
-
-![Hình 2. Tờ giấy hôm cãi nhau. Mỗi bước người đưa thư chia đôi thời gian còn lại, và dừng ở đâu thì nét mực cũng ở 240.](figs/2-postman.svg)
-
-## Người lính
-
-"Cho cháu mượn chú kia được không ạ?" Alice hỏi.
-
-Cô thổi bụi trên người lính rồi đặt chú lên mép giấy. Cô không đặt ở sáu mươi phút. Cô dịch chú đi một tí, một mắt nhìn nét mực phía trên, và cho chú xuất phát ở năm mươi.
-
-"Số ấy có tròn đâu," Oliver nói.
-
-"Có ai bảo chú ấy phải tròn đâu. Chú ấy đi y như bác của anh, lần nào cũng chia đôi. Chỉ là dậy muộn mười phút thôi."
-
-Cô áp thước lên phía trên. Hai trăm ba mươi.
-
-"Mới có một lần," Oliver nói.
-
-Ở hai mươi lăm phút, hai trăm ba mươi. Ở mười hai phút rưỡi, hai trăm ba mươi. Người lính không có súng, nhưng chú đi thẳng về phía giờ trưa, bước này tiếp bước kia, đúng như người đưa thư, và cũng đến gần như thế. Lần nào chú cũng nói hai trăm ba mươi.
-
-| Còn mấy phút đến trưa | 50 | 25 | 12,5 | 6,25 |
-|---|---|---|---|---|
-| Người lính đọc | 230 | 230 | 230 | 230 |
-
-Cả phòng im lặng, chỉ còn cây bút.
-
-"Một trong hai người nói dối," mãi sau Oliver mới nói.
-
-"Họ bằng thiếc mà," Alice nói. "Ở đấy có gì thì họ đọc nấy."
-
-"Vậy thì nó ở giữa. Hai trăm ba mươi lăm."
-
-"Thế nếu em tìm được người thứ ba?" Cô lục trong hộp kim chỉ lấy ra một cái đê khâu và cho nó xuất phát ở ba mươi sáu phút. Hai trăm năm mươi. Ở mười tám phút, hai trăm năm mươi. Ở chín phút cũng thế.
-
-Oliver ngồi xuống. Cậu cầm người đưa thư lên xoay đủ mọi phía, cứ như câu trả lời viết đâu đó trên người bác. Cậu đang nghĩ đến ván cá hôm qua. Giả sử cậu nói hai trăm bốn mươi, và Alice nói một ngón tay. Vậy cậu phải nói ra một quãng thời gian, năm phút, hay một phút, hay một giây. Mà quãng ấy có ngắn đến đâu thì người lính cũng đi qua trong đó, thấp hơn mười xăng-ti-mét, và cái đê cũng đi qua, cao hơn mười xăng-ti-mét.
-
-"Anh không nói được," cậu nói. "Không có quãng nào cả. Với hai trăm bốn mươi không có, với số khác cũng không. Chẳng số nào ở cách cả hai người chưa đến một ngón tay."
-
-"Thế nét mực đi về đâu?" giáo sư hỏi. Lúc ấy là mười hai giờ trưa, và ông không đứng dậy, vì Euclid đang ngủ trên lòng ông.
-
-"Nó đi về giờ trưa," Oliver nói, "mà không đi về độ cao nào hết."
-
-![Hình 3. Người lính và người đưa thư đi cùng một cách về cùng một giờ trưa. Chỗ nào dừng thì người này đọc 230, người kia đọc 240. Vậy nét mực chẳng đi về độ cao nào. Màu xám là cái đê khâu, ở 250.](figs/3-soldier.svg)
-
-## Một cái lỗ đúng
-
-Ông Gelsoth lật ngược cuốn sổ to. Tìm mãi mới ra ngày hôm ấy. *Nước lúc giữa trưa*, trong cột viết, *Lỗ*.
-
-"Dòng này để nguyên," ông nói, giọng gần như vui. "Mười bốn nghìn tờ, và có một tờ ông ghi đúng."
-
-"Nhưng thế thì vì sao hôm qua lại được?" Oliver hỏi. Cậu đã lấy tờ giấy thứ Hai ra và dựng người đưa thư lên đó. Người đưa thư đọc 237, rồi 238,2, rồi 239,1, rồi 239,5, rồi 239,8. Người lính dừng ở đâu cũng đọc ra số khác, cái đê cũng vậy. Họ đi từ bên trái, rồi Alice cho họ đi cả từ bên phải. Bước dài, bước ngắn, có người mỗi bước chỉ còn một phần ba bước trước. Chẳng ai đọc giống ai. "Nhưng họ đi về cùng *một số*," Oliver nói. "Cháu sai ai đi cũng thế."
-
-"Cháu đã sai hết mọi người đâu," giáo sư nói.
-
-"Chưa ạ. Sai hết thì đến mùa xuân mất." Cậu xoay người đưa thư giữa mấy ngón tay. "Muốn nói không thì cháu chỉ cần hai người cãi nhau. Muốn nói có thì cháu cần tất cả."
-
-"Hoặc cần ván cá," Alice nói. "Nếu gần bao nhiêu em cũng nói được mấy phút, thì người đi bộ nào rồi cũng có lúc bước vào trong mấy phút ấy, và bước vào rồi thì không đọc khác được nữa. Thế là trả lời cho tất cả họ một lượt."
-
-Đó là câu nói đắt nhất trong ngày, vì từ đây chẳng ai còn bảo được là Oliver chưa hiểu. Cậu đứng dậy đi tìm cái nồi.
-
-"Thế hai anh em nhà ấy sau ra sao ạ?" Alice hỏi.
-
-"Ông giữ chìa khóa." Ông Gelsoth kéo sợi dây trên cổ, và ở đầu dây là một chiếc chìa khóa đen, dài bằng bàn tay. "Trên sở viết thư bảo tay quay phải có một người giữ, không phải hai. Giờ cối xay nghỉ rồi, còn hầm rượu thì đựng đầy táo. Chủ nhật họ vẫn ăn cơm với nhau. Xưa nay có phải họ cãi nhau vì nước đâu." Ông nhét chìa khóa vào trong áo. "Đến giờ họ vẫn muốn biết hôm ấy ai đúng."
-
-"Chẳng ai đúng cả," Oliver nói vọng ra từ chậu rửa.
-
-::: {.play #tin-walkers}
-![](figs/play-still.svg)
-
-**Hai người thiếc.** Bạn chọn một tờ giấy, chọn lúc người đi bộ xuất phát và cách đi, rồi sai người ấy về phía giờ trưa. Sau đó bạn quyết định xem nét mực có đi về độ cao nào không. Muốn nói không, bạn cần hai người đi bộ nói khác nhau. Cẩn thận với tờ giấy mà hai người đầu tiên cùng một ý. Chơi trên giấy thì bạn cần một nét vẽ thật bướng và hai cái cúc áo. Một người đẩy cúc áo về phía giữa, người kia đọc nét vẽ ở phía trên.
+| Cho tôi một khoảng thật dài,
+|     Thế nào cũng có chỗ sai tôi dừng.
+| Thu còn một nửa, chớ mừng,
+|     Trong kia tôi vẫn chưa từng hết sân.
+|
+| Bước nào cũng sát trưa dần,
+|     Mà tôi báo số chẳng gần số anh.
+| Ván nào phần thắng cũng dành
+|     Cho anh, tôi hết đất, đành về thôi.
 :::
+
+Ông Gelsoth rút miếng bìa ra và đặt hai bản báo cáo cạnh nhau. Trong gian phòng phía sau của trạm có một cây bút thứ ba, không có phao và chưa bao giờ chạm nước. Nó chỉ viết theo lời hai cây bút khác. Nếu đến trưa hai cây kia dừng yên, cây thứ ba có dừng yên theo không?
 
 ## Bí mật toán học
 
-Người đi bộ là một dãy số. Những chỗ dừng $x_1,x_2,x_3,\dots$ tiến tới $a$, và không chỗ nào là $a$. Những gì người ấy đọc được là dãy $f(x_1),f(x_2),f(x_3),\dots$
+> Cho hàm số $f$ có tập xác định $D$, và cho $a$ là một điểm tụ của $D$, nghĩa là trong mọi khoảng quanh $a$ đều có điểm của $D$ khác $a$.
+>
+> **Tiêu chuẩn dãy.** $\lim\limits_{x\to a}f(x)=L$ khi và chỉ khi, với mọi dãy $(x_n)$ trong $D$ mà $x_n\ne a$ và $x_n\to a$,
+>
+> $$f(x_n)\to L$$
+>
+> **Cách chứng tỏ không có giới hạn.** Nếu hai dãy như thế cho $f(x_n)\to L$ và $f(y_n)\to M$ với $L\ne M$, hoặc nếu với một dãy nào đó $f(x_n)$ phân kỳ, thì $f$ không có giới hạn tại $a$.
+>
+> **Ví dụ.** $f(x)=\sin\dfrac\pi x$ không có giới hạn tại $0$: nó bằng $0$ tại mọi $\dfrac1n$ và bằng $-1$ tại mọi $\dfrac2{4n-1}$.
+>
+> Tiêu chuẩn này cũng đúng cho giới hạn một bên (mọi $x_n$ ở về bên đó) và cho giới hạn tại vô cực ($x_n\to\infty$).
 
-> **Tiêu chuẩn dãy.** $\lim_{x\to a}f(x)=L$ đúng khi và chỉ khi với *mọi* dãy $x_n\to a$ mà $x_n\ne a$, các con số đọc được đều đi về $L$, tức là $f(x_n)\to L$.
+Cách đọc các ký hiệu: $(x_n)$ là một dãy, tức là người đi bộ, còn $x_n$ là chỗ dừng thứ $n$. Mũi tên trong $x_n\to a$ nói rằng dãy có giới hạn $a$. Chữ phân kỳ nói rằng dãy không có giới hạn. Ký hiệu $\sin$ đọc là "sin", thuộc về một làn sóng lên xuống giữa $-1$ và $1$. Một chương sau sẽ nói rõ nó là gì. Ở đây chỉ cần biết nó bằng $0$ tại mọi bội nguyên của số $\pi$, và ở chính giữa hai bội liền nhau nó lần lượt bằng $1$ rồi $-1$. Tờ giấy gây cãi nhau là $240+10\sin\dfrac\pi s$. Chẳng hạn với $s=\frac13$ thì $\frac\pi s$ bằng $3\pi$, một bội nguyên của $\pi$. Ở đó sóng bằng $0$, nên mực nước là $240$.
 
-Một chiều là câu nói của Alice. Nếu $\varepsilon$ nào cũng có $\delta$ của nó, thì người đi bộ nào rồi cũng có lúc ở gần $a$ hơn $\delta$, và từ đó trở đi chỉ đọc những số cách $L$ dưới $\varepsilon$.
+## Sổ tay của Alice
 
-Chiều kia là của Oliver. Giả sử ván cá thua ở một $\varepsilon$ nào đó. Khi ấy chẳng $\delta$ nào cứu được, không phải 1, không phải $\frac12$, không phải $\frac13$. Vậy với mỗi $\frac1n$ đều có một chỗ hỏng $x_n$, gần $a$ hơn $\frac1n$, mà ở đó $f$ cách $L$ ít nhất $\varepsilon$. Hãy sai một người đi đúng qua những chỗ hỏng ấy. Người ấy đi về $a$, mà những gì người ấy đọc không đi về $L$.
-
-Tờ giấy cãi nhau nổi tiếng nhất là $\sin\frac1x$ ở chỗ 0:
-
-| Người đi bộ | dừng ở | đọc được |
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
-| Người đưa thư | $x_n=\dfrac1{n\pi}$: 0,318; 0,159; 0,106; ... | 0, 0, 0, ... |
-| Người lính | $x_n=\dfrac1{2n\pi+\pi/2}$: 0,127; 0,071; 0,049; ... | 1, 1, 1, ... |
+| Người đi bộ | Những bước chân trên giấy tiến đến giữa trưa | Biến câu hỏi về hàm số thành câu hỏi về dãy số |
+| Có giới hạn thì ai cũng mang về số ấy | Ba người đi bộ và một con số | Tính giới hạn theo con đường nào tiện nhất |
+| Hai người mang về hai số khác nhau | Dấu tròn ở mức 240, dấu chân ở mức 230 | Chứng minh rằng không có giới hạn |
+| Kẻ phá đám | Mỗi khoảng thời gian một bước chân sai | Hiểu vì sao "mọi người đều mang về 240" là đủ |
+| Chỉ một con đường | Cái máy ba lần in ra 240 | Không vội tin vào nhiều chữ số |
 
-Hai người đi bộ, hai câu trả lời, vậy không có giới hạn. Đó là cách ngắn nhất để chỉ ra là không có, và không phải nhắc đến $\varepsilon$ một lần nào.
+## Thử nghĩ xem
 
-Cái bẫy là người đưa thư. *Một* dãy có $f(x_n)\to L$ thì chưa chứng minh được gì, dù nó ngoan đến đâu. Nó chỉ cho biết rằng ngoài $L$ ra thì không còn số nào khác để hy vọng.
+1. Trên một tờ giấy nọ, hai người đi bộ cùng mang về $7$. Bạn biết được gì về giới hạn?
+2. Trên tờ giấy gây cãi nhau, có người đi bộ nào mang về được con số $245$ không?
+3. Một đường cong cao $1$ tại mọi thời điểm là phân số và cao $0$ tại mọi thời điểm khác. Cho một người đi tới $0$ với các chỗ dừng $\frac1n$, người kia với các chỗ dừng $\frac{\sqrt2}n$. Họ mang về những số nào? (Ở Chương 1, truyện "Bến đò không có vạch", ta đã thấy $\sqrt2$ không phải là phân số.)
 
-Tiêu chuẩn này còn tặng ta một món quà. Mọi điều Chương 2 biết về giới hạn của dãy số nay cũng đúng cho giới hạn của hàm số, vì ta chỉ cần sai một người đi bộ và để người ấy làm việc. Với giới hạn một phía thì chỉ sai người đi từ phía ấy. Với giới hạn ở vô cực thì người đi bộ cứ đi mãi về bên phải.
-
-## Câu đố
-
-1. Hãy tìm hai người đi bộ chỉ ra rằng $\cos\frac{\pi}{x}$ không có giới hạn tại 0.
-2. Trên một tờ giấy, nét mực ở đâu cũng là 0, nhưng ở các chỗ $1,\frac12,\frac13,\frac14$ và cứ thế, có người nhỏ một giọt mực ở độ cao 1, còn nét mực thì thủng ở đó. Người đi bộ nào không bao giờ thấy giọt mực? Tờ giấy ấy có giới hạn tại 0 không?
-3. Một nghìn người đi bộ cùng đi về $a$, và người nào cũng đọc được những số đi về 7. Bây giờ bạn biết gì, và chưa biết gì?
-
-::: answers
-**1.** Với $x_n=\frac1{2n}$ ta đọc được $\cos(2n\pi)=1$, còn với $x_n=\frac1{2n+1}$ ta đọc được $-1$. **2.** Chẳng hạn người đi với $x_n=\frac{\sqrt2}n$, vì không chỗ dừng nào trúng những chỗ kia. Lần nào người ấy cũng đọc 0. Người đi qua các chỗ $\frac1n$ thì lần nào cũng đọc 1. Vậy không có giới hạn. **3.** Nếu có giới hạn thì nó là 7. Còn có hay không thì bạn chưa biết. Người thứ một nghìn lẻ một có thể đọc ra 8.
+::: {.answers}
+**Lời giải.** 1. Chỉ biết rằng nếu có giới hạn thì nó bằng $7$. Vẫn có thể có người thứ ba mang về số khác. 2. Có. Đợt sóng nào lên từ $240$ đến $250$ cũng đi qua $245$, nên ở mỗi đợt anh ta đặt một chân vào đúng chỗ ấy. Với mỗi mức từ $230$ đến $250$ đều có một người đi bộ sẵn sàng thề là đúng. 3. Người thứ nhất lần nào cũng đọc $1$ và mang về $1$. Số $\frac{\sqrt2}n$ không bao giờ là phân số, vì $n$ lần một phân số vẫn là phân số, mà $\sqrt2$ thì không phải. Nên người thứ hai lần nào cũng đọc $0$ và mang về $0$. Vậy tại $0$ không có giới hạn. Ta sẽ còn gặp lại đường cong này.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Hai anh em có giận đến đâu cũng không thể lần nào cũng quay nhanh gấp đôi. Sau lượt lên xuống thứ mười, họ chỉ còn chưa đầy hai giây cho lượt sau. Một nét mực thật thì đến lúc nào đó phải thôi run, và nhìn qua kính ta sẽ thấy một mẩu bình thường đi về một độ cao bình thường. Tờ giấy cãi nhau thì phóng to bao nhiêu nó vẫn run, và thứ ấy chỉ công thức mới có. Người lính muốn đọc đúng 230 đến chữ số cuối cùng thì phải xuất phát ở 50,45 phút, chứ không phải 50. Ở 50 chú đọc 230,03.
+**Giới hạn cũng là một chuyến đi bộ.** Khi giải thích chữ giới hạn trong cuốn giáo trình năm 1821, Augustin-Louis Cauchy không bắt đầu bằng các dải và các khoảng. Ông nói về những giá trị nối tiếp nhau. Ông viết rằng nếu các giá trị lần lượt gán cho một biến tiến gần mãi đến một giá trị cố định, đến mức cuối cùng chúng khác nó ít bao nhiêu tùy ý, thì giá trị ấy gọi là giới hạn của tất cả những giá trị kia. Nghe rất giống những người đi bộ của Alice. Cũng trong cuốn sách đó ông dùng cả chữ $\varepsilon$. Ngày nay ta biết hai cách nói ấy là một, nhờ kẻ phá đám.
 
-Chuyện sai một người đi qua những chỗ hỏng còn cần thêm một luật nữa. Người đưa thư bằng thiếc dừng ở những chỗ có thể nói trước. Trong lời chứng minh ở trên, người đi bộ phải chọn từng chỗ dừng một, lần nào cũng chọn bừa trong một đám chỗ hỏng. Các nhà toán học gọi quyền được làm thế là tiên đề chọn, hay đúng hơn là một phần nhỏ của nó.
-
-## Trên bến tàu
-
-Cái nồi phải lấy cát mà cọ. Đèn trong căn lều vẫn sáng, ông Gelsoth đã ghi vào sổ, và Oliver thì hát, vì hát thì nồi sạch nhanh hơn. Alice bảo cái nồi còn có giọng hay hơn.
-
-::: verse
-| Đưa thư nửa bước, nửa đường,
-| "Hai trăm bốn chục," bác thường báo tin.
-| Lính ta cũng bước y nguyên,
-| "Hai trăm ba chục," đứng nhìn trời xa.
-| Tôi rằng: "Có kẻ nói ngoa!"
-| Cả hai bằng thiếc, chẳng ra câu nào.
-| Hai người về hai tin trao,
-| thì tin là thế, hỏi sao nữa mà.
-:::
-
-Cậu úp cái nồi xuống cho ráo, rồi cậu thôi hát.
-
-Cây bút sột soạt. Nó sột soạt từ hôm qua đến giờ, và nghe mãi thì không nghe thấy nữa. Nhưng bây giờ có một tiếng khác, mảnh hơn, ở đằng sau bức vách treo áo. Nó không theo nhịp cây bút. Bút im thì nó vẫn chạy, và nghe không giống một con chuột. Nghe giống hai con.
-
-"Ông Gelsoth ơi," Oliver gọi. "Còn ai viết ở đây nữa ạ?"
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Lời của chính họ · Vô số giá trị**
-
-Năm 1821, Augustin-Louis Cauchy cho in bài giảng giải tích của ông ở trường École Polytechnique, Paris. Trong phần mở đầu, ông xem vài biểu thức khi $x$ tiến tới 0. Ông nói giới hạn của $\sin x$ có một giá trị duy nhất, là 0. Giới hạn của $\frac1x$ nhận hai giá trị, $+\infty$ và $-\infty$. Còn giới hạn của $\sin\frac1x$ thì "có vô số giá trị nằm giữa hai cận −1 và +1". Ông để cho một giới hạn có nhiều câu trả lời, như thể mỗi người đi bộ một câu. Ngày nay ta nói là không có giới hạn, nhưng bức tranh đằng sau vẫn thế.
-
-*Nguồn: Cauchy's Cours d'analyse, An Annotated Translation, Bradley và Sandifer, Springer 2009, phần mở đầu.*
-:::
-
-::: card
-**Đang làm việc hôm nay · Cỗ máy trông như đứng yên**
-
-Có những bóng đèn chạy điện xoay chiều cứ sáng lên rồi tối đi nhiều lần trong một giây. Nếu một cỗ máy quay vừa khớp nhịp ấy, lần sáng nào cũng gặp nó ở đúng một tư thế. Khi đó máy trông như đứng yên, hoặc như chuyển động khác đi. Mỗi lần sáng là một chỗ dừng của người đi bộ, và chỗ dừng nào cũng nói giống nhau. Cơ quan an toàn lao động của Anh viết trong sách hướng dẫn chiếu sáng rằng với đèn hiện đại thì chuyện này không phổ biến, nhưng nơi nào có thì có thể nguy hiểm, và phải tìm cách tránh.
-
-*Nguồn: Health and Safety Executive, Lighting at work, HSG38, bản in lần hai năm 1997, đoạn 28.*
-:::
-
-::: links
-**Truyện sau:** 5.3, *Tờ giấy có ba cây bút*. Đằng sau mấy cái áo treo là một căn phòng lạnh.
-
-**Quay lại:** 3.3, *Con hải âu luôn quay lại*. Ở đó ta nhặt vài ngọn đèn trong một hàng. Ở đây ta nhặt vài khoảnh khắc trong một giờ.
-
-**Bưu thiếp từ ga N2** (Giải tích nhiều biến): *"Oliver thân mến, trên đường kẻ của cậu người ta đến giờ trưa từ bên trái hoặc bên phải. Chỗ chúng tôi thì đến từ mọi phía, cả đi vòng nữa. Xin gửi thêm thiếc. Edmund & Sons, chi nhánh Đường Mòn."*
-
-**Trong Math3 Handbook:** N1, mục 5.2, định lý `thm:sequential-criterion`, hệ quả `cor:cont-no-limit-test`, ví dụ `ex:cont-sequential-no-limit`, nhận xét `rem:cont-sequential-variants`, chỗ dễ nhầm `pit:cont-one-sequence`.
-:::
+*Nguồn: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", mục "Limit", MacTutor, Đại học St Andrews.*

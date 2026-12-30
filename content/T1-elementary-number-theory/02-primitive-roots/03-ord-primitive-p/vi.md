@@ -1,216 +1,159 @@
 ---
-title: Vũ công ghé thăm tất cả
+title: Vũ công ghé đủ mọi phiến đá
+form: 2
+quote: "Chỗ nào tôi cũng đã qua, và qua chỗ nào tôi cũng quét."
+by: "Cây chổi, nói với cây phất trần cả đời mới phủi có mỗi chiếc đàn"
 ---
 
-::: sofar
-**Chuyện đã qua.** Bà Lennadom cần vũ công cho ngày hội thứ Bảy, và thứ Năm, khi chuông trên đồi của bà kêu, bà phải lên tháp xướng số. Vòng nhỏ mười hai phiến đá thì đã có người rồi. Đó là cô bé nhỏ nhất trường, mang số 2, nên ai cũng gọi là số Hai. Cô bé ghé mỗi phiến đá đúng một lần. Nhưng ngày hội còn có vòng lớn, bốn mươi phiến đá, và ở đó người ta đếm theo bốn mươi mốt. Hôm nay là thứ Tư, ngày 10, và Alice chắc như đinh đóng cột.
+Cứ thứ bảy, trường dạy nhảy quét sân bằng cách khiêu vũ. Một vũ công cầm chổi, xuất phát từ phiến đá số 1, bước đến phiến nào thì quét phiến ấy. Về đến nhà là xong việc và có súp.
+
+Sáng nay vũ công số 3 nhanh tay giành được chổi trước. Mỗi nhịp anh nhân với 3 như mọi ngày, bỏ đi các vòng mười ba. Anh quét phiến 1, phiến 3, phiến 9. Rồi $9\cdot3=27$, mà 27 trên mặt số này là 1, thế là anh cúi chào, dựa chổi vào cửa bếp. Cả buổi quét sân kéo dài ba nhịp trống. Chín phiến đá vẫn bẩn y như cũ.
+
+Thứ bảy tuần sau đến lượt vũ công số 2. Anh quét 1, 2, 4, 8, 3, 6, 12, 11, 9, 5, 10 và 7, xong hết mới về đến nhà. Mười hai phiến đá không còn một chiếc lá. Còn trên phiến 0 thì mèo Euclid nằm ngủ, và mèo thì không ai quét.
+
+![Hình 1. Bên trái là sân sau khi vũ công số 3 quét, bên phải là sau khi vũ công số 2 quét. Phiến xanh đã sạch, phiến xám còn bẩn.](figs/01-vi.svg)
+
+Số bước cho đến khi một vũ công về nhà là **cấp** của người ấy. Vũ công số 2 cần mười hai bước, và trước lúc về không giẫm lại phiến nào. Mười hai phiến khác nhau tức là tất cả rồi. Còn phiến 0 thì không ai tới được: 13 là số nguyên tố, nên tích của hai số từ 1 đến 12 không bao giờ là bội của 13. Vậy ai có cấp lớn nhất có thể thì quét hết sân. Một số như thế có tên riêng: 2 là một **căn nguyên thủy** modulo 13. Trên mặt số $n$ phiến đá, các phần tử khả nghịch, tức là những số gỡ lại được, có tất cả $\varphi(n)$ số, và
+
+$$g\text{ là căn nguyên thủy modulo }n\text{ khi và chỉ khi }\operatorname{ord}_n(g)=\varphi(n).$$
+
+Hai chữ "nguyên thủy" làm Oliver hiểu nhầm ngay. Cậu tưởng đó là thứ thô sơ nhất, đơn giản nhất, bèn cho gọi vũ công số 1. Nhưng số 1 chỉ quét được một phiến. Phải hiểu "nguyên thủy" là cái có trước, từ đó mọi cái khác sinh ra: các phần tử khả nghịch còn lại đều là lũy thừa của $g$, như cành mọc ra từ gốc. Số 11 trông rắc rối hơn số 3, vậy mà số 11 quét hết sân, còn số 3 thì không.
+
+::: {.verse}
+**Anh số Ba cầm chổi**
+
+| Anh số Ba giành chổi:
+| "Việc này cứ để tôi!"
+| Quét Một, Ba, rồi Chín,
+| Súp vẫn còn bốc hơi.
+|
+| Lá vàng nằm khắp chỗ,
+| Phiến Bốn rồi phiến Hai.
+| Anh dựa chổi, bưng súp:
+| "Còn lại để ngày mai!"
 :::
 
-"Là số Hai," Alice nói lúc ăn sáng. "Bạn ấy ghé hết mọi chỗ mà."
+## Bốn mươi phiến đá, hai lần ngó
 
-"Ghé hết mọi chỗ trên *mười hai* phiến đá," Oliver nói.
+Mặt số nào cũng có một vũ công như thế chăng? Nếu số phiến đá là một số nguyên tố $p$ thì có. Ta đã đếm điều này trong phòng treo áo: có đúng $\varphi(p-1)$ vũ công cần đủ $p-1$ bước, và con số ấy không bao giờ bằng 0. Nhưng phòng treo áo không cho biết đó là ai.
 
-"Một nghìn phiến bạn ấy cũng ghé hết. Tính bạn ấy thế."
+Dạo ấy trường mới mua thêm một cái sân lớn có 41 phiến đá. Phải quét bốn mươi phiến. Muốn thử một vũ công thì phải chạy theo người ấy đến bốn mươi nhịp, mà trời đã sẩm tối.
 
-Vòng lớn nằm tít trên đồng cỏ, nơi gió thổi về. Nó rộng đến nỗi chạy từ bên này sang bên kia mất cả một phút. Và nó không vắng. Mỗi trang trại mới đã gửi đến một đứa trẻ, đứa nào ngồi trên phiến đá của trang trại nhà mình, giữ cho đá ấm. Cả thảy bốn mươi đứa. Người lớn dặn chúng: vũ công đến thì đứng lên, hô "Của tớ!", rồi lại ngồi xuống.
+Alice nghĩ theo lối khác. Trên mặt số nguyên tố, cấp của mỗi vũ công là một ước của $p-1$, ở đây là 40. Vậy cấp chỉ có thể là 1, 2, 4, 5, 8, 10, 20 hoặc 40. Ai không quét hết sân thì có một trong bảy cấp đầu. Mà người ấy đâu chỉ về nhà một lần, người ấy ở nhà vào mọi nhịp là bội của cấp. Thế thì có thể bắt quả tang muộn hơn cũng được.
 
-Giữa vòng có một bác đánh trống. Bác gõ thật chậm, vì đường thì dài, và giữa hai nhịp có thể ăn hết một quả táo.
+Oliver hiểu ngay phải làm gì, hay đúng hơn là hiểu gần hết. Cậu bảo ai về nhà quá sớm thì đến nửa buổi cũng đang ở nhà, nên cứ đợi nhịp 20 rồi ra ngó một lần là đủ.
 
-"Bốn mươi nhịp," bà Lennadom nói, "mất một khắc đồng hồ. Nên tốt nhất là chọn đúng người ngay lần đầu." Bà nhìn trời phía tây. Trời có cái màu mà bà không ưa. "Trong rương kia có bốn mươi cái áo mang số. Mẹ tôi may đấy. Từ trước đến giờ chưa bao giờ cần quá mười hai cái."
+Đến nhịp 20, họ ra ngó. Vũ công số 2 đứng trên phiến 1, thế là lộ. Vũ công số 3 đứng trên phiến 40, chưa về nhà, nên Oliver trao chổi cho anh. Đến tối, sân sạch được tám phiến.
 
-![Hình 1. Vòng lớn trên đồng cỏ. Trên mỗi phiến trong bốn mươi phiến đá có một đứa trẻ, và phía tây trời đang đổi.](figs/1-meadow.svg)
+| Vũ công | Phiến đá ở nhịp 8 | Phiến đá ở nhịp 20 | Ta biết được gì |
+|---:|---:|---:|---|
+| 2 | 10 | **1** | về nhà quá sớm |
+| 3 | **1** | 40 | về nhà quá sớm |
+| 4 | 18 | **1** | về nhà quá sớm |
+| 5 | 18 | **1** | về nhà quá sớm |
+| 6 | 10 | 40 | quét hết sân |
 
-## Hai mươi lần "Của tớ!"
+Vũ công số 3 đi 1, 3, 9, 27, 40, 38, 32, 14, rồi $14\cdot3=42$ là 1. Cấp của anh là 8. Anh ở nhà vào các nhịp 8, 16, 24, 32 và 40, nhưng không ở nhà vào nhịp 20. Ngó lúc nửa buổi thì không bắt được anh. Vậy phải ngó những lúc nào mới đủ?
 
-Số Hai cởi ủng. Cô bé đứng lên đá 1, chỗ một cậu bé thò lò mũi vừa nhích ra nhường, và trống nổi lên.
+Trong bốn mươi nhịp, vũ công số 3 đi được $40:8=5$ vòng. Một phần năm của bốn mươi nhịp là đúng một vòng, nên anh ở nhà vào nhịp $40:5=8$. Vũ công số 4 có cấp 10, đi được $40:10=4$ vòng. Một nửa của bốn mươi nhịp là đúng hai vòng, nên anh ở nhà vào nhịp $40:2=20$.
 
-"Hai!" "Của tớ!" "Bốn!" "Của tớ!" Cô bé chạy sang tám, sang mười sáu, sang ba mươi hai. "Sáu mươi tư," Oliver hô, cậu được phép tính giúp, "bỏ bốn mươi mốt, còn hai mươi ba!" "Của tớ!" một cô bé ở tận phía bên kia hét lên. Mọi chuyện rất trôi chảy. Số Hai chạy sang năm, mười, hai mươi rồi bốn mươi, rồi đến những số lớn đi từ đầu bên kia lại, ba mươi chín, ba mươi bảy, ba mươi ba. Alice đút hai tay vào túi, trông như người vừa thắng một ván cược mà chẳng ai chịu cược.
+Ai về nhà quá sớm thì cũng như vậy. Trong bốn mươi nhịp, người ấy đi được nhiều hơn một vòng, chẳng hạn $r$ vòng, và $r$ là ước của 40. Trong $40=2\cdot2\cdot2\cdot5$ chỉ có hai số nguyên tố là 2 và 5, nên $r$ chia hết cho 2 hoặc cho 5. Nếu $r$ chia hết cho 2 thì một nửa số nhịp cũng là những vòng trọn vẹn, và người ấy ở nhà vào nhịp 20. Nếu $r$ chia hết cho 5 thì một phần năm số nhịp cũng là những vòng trọn vẹn, và người ấy ở nhà vào nhịp 8. Không còn trường hợp thứ ba. Ai vắng nhà ở cả hai nhịp ấy thì chỉ đi có một vòng, tức là có cấp 40.
 
-Rồi số Hai đến hai mươi mốt. "Bốn mươi hai!" cô bé reo, chạy, và đứng trước mặt cậu bé thò lò mũi. Đó là số một.
+![Hình 2. Tám ước của 40. Ai ở nhà vào nhịp 20 thì nằm trong vùng xanh, ai ở nhà vào nhịp 8 thì nằm trong vùng cam. Chỉ có 40 nằm ngoài cả hai.](figs/02-vi.svg)
 
-"Của tớ!" cậu bé nói.
+Với số phần tử khả nghịch nào cũng làm được như vậy: mỗi số nguyên tố là ước của $\varphi(n)$ thì cần một lần ngó. Với 40, ta ngó hai lần thay vì chạy theo bốn mươi nhịp.
 
-Đó là nhịp hai mươi, và cô bé đã về đến nhà. Số Hai cúi chào. Trống còn gõ thêm một nhịp nữa, theo thói quen.
+Mà cũng không cần chờ đến nhịp 20. Nếu sau một số nhịp, vũ công đứng trên phiến $s$, thì sau số nhịp gấp đôi người ấy đứng trên phiến $s\cdot s$. Với vũ công số 6, nhịp 2 là phiến 36, nhịp 4 là phiến 25, nhịp 8 là phiến 10, nhịp 16 là phiến 18. Nhịp 20 là nhịp 16 thêm bốn nhịp nữa: $18\cdot25=450$, tức là $410+40$, phiến 40. Tất cả chỉ có năm phép nhân.
 
-Hai mươi đứa trẻ đã được hét, mặt đỏ gay, đòi chơi nữa. Ngồi xen giữa chúng là hai mươi đứa khác, từ đầu đến giờ chưa được nói gì. Trên đá 3 có một cậu bé tí hon đã đứng dậy từ đầu cho kịp. Cậu bé vẫn còn đứng.
+![Hình 3. Vũ công số 6 trên mặt số 41 phiến đá. Mỗi mũi tên làm số nhịp tăng gấp đôi, còn nhịp 20 thì ghép từ 16 và 4.](figs/03-vi.svg)
 
-![Hình 2. Đường đi của số 2 trên vòng lớn. Sau hai mươi nhịp cô bé về đến nhà, và ghé được hai mươi phiến đá. Những phiến màu trắng đã chờ mà chẳng được gì.](figs/2-half.svg)
+Cách này có một chỗ yếu. Phải biết trong $p-1$ có những số nguyên tố nào. Với bốn mươi thì dễ, nhưng với một số có hàng trăm chữ số thì đó có khi lại là phần khó nhất của cả công việc.
 
-"Nhưng số 2 *giỏi* mà!" Alice nói.
+## Biết một người là biết những người kia
 
-"Giỏi ở dưới kia," Oliver nói. "Giỏi không giống như màu áo. Không mang theo sang mặt số khác được."
+Trở về sân mười ba phiến. Vũ công số 2 quét hết sân. Còn bao nhiêu người làm được như anh, và có phải thử lại từng người không?
 
-"Người tiếp theo," bà Lennadom nói, và mở rương.
+Không phải thử. Vũ công số 2 đến phiến nào cũng được, nên mỗi vũ công khác chỉ là vũ công số 2 đi một số bước cố định trong mỗi nhịp. Ta viết mười hai phiến đá lên đồng hồ đếm bước của anh, theo thứ tự anh ghé qua. Vũ công số 6 nằm ở giờ thứ 5, vì $2^5=32$, tức là 6. Vậy vũ công số 6 chính là vũ công số 2 đi năm bước mỗi nhịp. Anh có gặp đủ các giờ trên đồng hồ không? Quy tắc bước nhảy ở truyện đầu trả lời là có: trong số 5 không có thừa số 2, cũng không có thừa số 3, nên phải đủ mười hai nhịp thì tổng số bước mới chia hết cho $12=2\cdot2\cdot3$. Còn vũ công số 8 nằm ở giờ thứ 3. Đi mỗi nhịp ba bước, anh chỉ gặp các giờ 3, 6, 9, 0, và sau bốn nhịp đã về đến nhà.
 
-## Oliver nằm ngửa
+![Hình 4. Đồng hồ đếm bước của vũ công số 2, giờ ghi bên ngoài, phiến đá ghi bên trong. Nhảy năm giờ một thì gặp đủ các phiến, nhảy ba giờ một thì chỉ gặp bốn phiến.](figs/04-vi.svg)
 
-Số 3 về nhà sau tám nhịp. Cậu bé tí hon trên đá 3 được gọi ngay lập tức, và từ đó thì chẳng có gì bắt cậu ngồi xuống được nữa. Tám đứa trẻ đã được hô, ba mươi hai đứa nhìn cái rương.
+Những kiểu nhảy tốt là 1, 5, 7 và 11, và những người quét hết sân là $2^1=2$, $2^5=6$, $2^7=11$ và $2^{11}=7$. Ở sân lớn, ta bắt đầu từ vũ công số 6 để tìm ra những người khác, chẳng hạn $6^3=216$, ở đó là 11. Tất cả có $\varphi(40)=16$ người quét hết được bốn mươi phiến đá, tức là cứ năm vũ công thì có hai người. Vậy tìm cũng không lâu.
 
-"Còn ba mươi tám cái áo," bà Lennadom nói. "Mỗi cái một khắc đồng hồ." Bà không tính cho hết, nhưng bác đánh trống thì có, và bác ngồi phịch xuống cái trống.
+## Ai là người đầu tiên?
 
-"Thế nào *cũng phải* có một người," Alice nói. Cô không nói to như lúc ăn sáng nữa. "Bốn mươi mốt là số nguyên tố. Vậy mình được phép gắn móc. Hàng bốn mươi bước có bao nhiêu móc thì bằng ngần ấy số, từ một đến bốn mươi, không có ước chung với bốn mươi. Đó là các số lẻ, bỏ những số chia hết cho năm." Cô đếm. "Mười sáu! Trong rương này có mười sáu người ghé được tất cả. Trong số bốn mươi người. Chỉ có điều cháu không biết *ai*."
+Gặp một mặt số mới, bà Lennadom thử số 2, rồi số 3, cứ thế, mỗi người chỉ ngó vài lần. Bà phải thử đến đâu? Cuốn danh mục của trường có đủ các mặt số nguyên tố từ 3 đến 97 phiến đá.
 
-Oliver im lặng đã lâu. Cậu nằm ngửa trên cỏ, tờ danh sách đặt trên bụng: 2, hai mươi nhịp. 3, tám nhịp. Giáo sư ngồi cạnh cậu, bổ táo cho những đứa trẻ chưa được ai gọi.
+| Người quét hết sân đầu tiên | Các mặt số nguyên tố dưới 100 |
+|---:|---|
+| 2 | 3, 5, 11, 13, 19, 29, 37, 53, 59, 61, 67, 83 |
+| 3 | 7, 17, 31, 43, 79, 89 |
+| 5 | 23, 47, 73, 97 |
+| 6 | 41 |
+| 7 | 71 |
 
-"Nghe này," Oliver nói. "Anh muốn biết những người về sớm thì về được ở nhịp nào. Không phải bốn mươi. Nhưng số ấy phải chia hết bốn mươi."
+![Hình 5. 24 mặt số nguyên tố từ 3 đến 97 phiến đá, xếp chồng theo người quét hết sân đầu tiên. Không mặt số nào thuộc về số 4, và sẽ không bao giờ có.](figs/05-vi.svg)
 
-"Một, hai, bốn, năm, tám, mười và hai mươi," Alice nói. "Có bảy cách về sớm."
+Một nửa số mặt số này chỉ thử một lần là được. Vì sao số 4 không bao giờ có mặt? Vũ công số 4 là vũ công số 2 đi hai bước mỗi nhịp, mà với mọi số nguyên tố từ 3 trở lên, $p-1$ là số chẵn. Số bước và số giờ có ước chung là 2, nên ít nhất nửa sân bị bỏ sót.
 
-"Đúng. Thế ai về nhà ở nhịp bốn thì đến nhịp tám đang ở đâu?"
+Tính đến 1000 phiến đá, lần tìm lâu nhất dừng ở vũ công số 21, trên mặt số 409 phiến. Nhưng bảng này không cho thấy quy luật nào. Chưa ai có công thức cho người đầu tiên. Ai cũng tin rằng người ấy luôn đến sớm, kể cả trên những mặt số khổng lồ. Tính đến tháng 12 năm 2026 vẫn chưa có chứng minh nào đã được thẩm định.
 
-"Lại ở nhà. Nhịp mười hai cũng thế, nếu không ai bắt dừng lại."
+## Con đường đã đi
 
-"Vậy thì anh khỏi cần nhìn nhịp bốn," Oliver nói với bầu trời.
+![Hình 6. Từ cái sân bẩn đến danh sách đầy đủ những người quét hết sân.](figs/06-vi.svg)
 
-Trước khi đọc tiếp, bạn lấy bảy số 1, 2, 4, 5, 8, 10 và 20. Vũ công nào không cúi chào thì cứ về nhà hết lần này đến lần khác. Phải nhìn vào những nhịp nào để không ai về sớm mà lọt qua được? Nhìn bảy lần thì chắc chắn đủ. Ít nhất là mấy lần?
+::: {.verse}
+**Hai lần ngó**
 
-"Một, hai, bốn và tám, đến nhịp *tám* thì tất cả đều ở nhà," Oliver nói. "Còn năm, mười và hai mươi, đến nhịp *hai mươi* thì tất cả đều ở nhà. Chẳng còn cách nào khác để về sớm nữa! Vậy mình cứ ngồi đây ăn táo, và chỉ ngẩng lên hai lần. Nhịp tám và nhịp hai mươi. Ai không đứng ở đá 1 trong cả hai lần ấy thì ghé được tất cả."
-
-"Thế ba mươi tám nhịp kia?" bà Lennadom hỏi.
-
-"Không ai cần nhìn."
-
-Trông là biết bà rất muốn tìm ra một chỗ sai. Bà bấm đốt ngón tay, qua hết bảy số, và rốt cuộc cả bảy ngón đều đã về nhà ở nhịp tám hoặc nhịp hai mươi.
-
-Giáo sư nhìn xuống cái thớt. Trên đó có một quả táo bổ đôi, và một quả khác cắt làm năm. "Một nửa đường, và một phần năm đường," ông nói. "Lạ thật. Bốn mươi chẳng có con dao nào khác." Rồi ông ăn hết tang vật.
-
-![Hình 3. Tất cả các ước của bốn mươi. Số nào nằm dưới bốn mươi thì cũng chia hết hai mươi hoặc chia hết tám. Chỉ cần hai nhịp ấy là đủ.](figs/3-divisors.svg)
-
-"Còn nhanh hơn được nữa cơ," Alice nói, và bây giờ cô cũng ngồi xuống, vì việc này thì cô làm được. "Đâu ai phải *chạy* đến đó. Bình phương, rồi bình phương, rồi bình phương nữa, thế là đến nhịp tám." Cô xoa phẳng cát. "Số 4 thì khỏi cần. Số 4 là hai bước của bạn số Hai gộp làm một, nên chỉ ghé được những chỗ bạn ấy đã ghé. Số 5 nhé. Hai mươi lăm. Bình phương lên là sáu trăm hai mươi lăm, bỏ mười lăm lần bốn mươi mốt, còn mười. Đó là nhịp bốn. Mười lần mười, bỏ hai lần bốn mươi mốt, còn mười tám. Đó là nhịp tám. Chưa về nhà!" Cô ngẩng lên, mắt sáng rỡ. "Còn nhịp hai mươi là nhịp tám, thêm tám, thêm bốn. Mười tám lần mười tám là ba trăm hai mươi tư, bỏ bảy lần bốn mươi mốt, còn ba mươi bảy. Nhân mười, ba trăm bảy mươi..."
-
-"Bỏ chín lần bốn mươi mốt," Oliver nói. "Một."
-
-"Về nhà," Alice bực bội nói, và xóa số 5 đi.
-
-Giọt mưa đầu tiên rơi xuống cát, khoét thành một cái lỗ nhỏ.
-
-"Số 6," bà Lennadom nói.
-
-"Ba mươi sáu. Tức là không bớt năm. Rồi hai mươi lăm. Rồi lại mười, đó là nhịp tám. Chưa về." Alice viết nhanh hơn. "Mười lần mười, mười tám. Mười tám lần hai mươi lăm... bốn trăm năm mươi. Bỏ mười lần bốn mươi mốt. Bốn mươi." Cô dừng lại. "Đến nhịp hai mươi thì đang đứng ở bốn mươi. Thiếu đúng một phiến đá!"
-
-Cô nghe thấy câu mình vừa nói. Hôm thứ Hai cô đã nghe câu ấy, bằng một giọng khác.
-
-"Không phải thiếu một phiến đá," Oliver nói. "Mà là mới được một nửa."
-
-![Hình 4. Năm người đầu tiên được thử, trong bốn mươi nhịp. Chấm vàng nghĩa là "về nhà". Chỉ số 6 qua được cả lá cờ ở nhịp tám lẫn lá cờ ở nhịp hai mươi.](figs/4-flags.svg)
-
-::: {.play #two-looks}
-![](figs/play-still.svg)
-
-**Nhìn càng ít càng tốt.** Chọn một vòng và một cái áo. Bạn được nhìn vào nhịp nào cũng được trong các nhịp bên dưới, và mỗi lần nhìn đều bị đếm. Khi nào chắc rồi thì nói vũ công này ghé được tất cả. Lúc ấy cả đường đi sẽ hiện ra. Trên vòng bốn mươi phiến đá, nhìn hai lần là đủ. Còn hai vòng kia thì phải mấy lần? Nếu chơi trên giấy, bạn lấy vòng mười sáu phiến đá, đếm theo mười bảy, và nhìn vào nhịp tám.
+| Chạy theo từng bước làm chi,
+| Bốn mươi nhịp ấy, ai đi cho cùng.
+| Nhịp hai mươi ngó một vòng,
+| Thêm lần nhịp Tám là xong việc rồi.
+| Nhà mà có kẻ đứng chơi
+| Thì xin lại chổi, mời ngồi nghỉ chân.
+| Nhược bằng vắng cả hai lần,
+| Yên tâm người ấy quét sân sạch làu.
 :::
 
-## Cái áo mang số 6
-
-Cái áo mang số 6 dài đến tận đầu gối số Hai. Cô bé cầm nó bằng hai ngón tay.
-
-"Nhưng em là số Hai mà," cô bé nói.
-
-Có tiếng sấm, còn xa. Bà Lennadom, người chưa ai từng thấy cúi xuống, cúi xuống.
-
-"Ở dưới kia cháu là số Hai," bà nói. "Ở dưới kia thì cháu cứ là số Hai mãi. Còn trên này cần một số sáu. Không phải cô bé khác đâu. Chỉ là cái sân khác thôi."
-
-Số Hai nghĩ mất hai nhịp trống. Rồi cô bé mặc áo số 6 ra ngoài áo số 2, để không ai lấy mất cái mình đang có, và đứng lên đá 1.
-
-Trống nổi lên. Cô bé chạy sang sáu, sang ba mươi sáu. Sang mười một. "Của tớ!" "Của tớ!" Toàn những phiến đá mới, hết phiến này đến phiến khác, hai mươi lăm, hai mươi bảy, ba mươi chín, hai mươi chín, mười, và đến nhịp thứ mười thì trời mưa. Đến nhịp mười lăm thì mưa to đến nỗi bác đánh trống phải lấy mũ che mặt trống mà gõ từ dưới lên. Không ai bỏ về. Đến nhịp hai mươi, số Hai tới đá 40, sát bên đá một, và nhìn vào chỉ còn thấy một số 6 ướt sũng.
-
-Cả lũ trẻ kêu lên tiếc rẻ. Hai mươi đứa vẫn còn đang chờ.
-
-"Em chưa xong đâu," số Hai nói. Và cô bé chạy tiếp.
-
-Ba mươi lăm, năm, ba mươi, mười sáu. Alice nhảy lò cò theo bên ngoài vòng, một chiếc giày đã rơi mất từ đời nào. Ba mươi mốt. Hai mươi hai. Đến cô bé trên đá chín, từ sáng đến giờ vũ công nào cũng ghé, vậy mà vẫn hô to như lần đầu. Mười ba! Ba mươi bảy! Mười bảy, hai mươi. Rồi cuối cùng là ba mươi tám, hai mươi ba, mười lăm, tám, và bảy, và một cậu bé trên đá bảy, đã chờ suốt ba mươi chín nhịp, hô to đến nỗi trên quả đồi bên cạnh có một con cừu ngã lăn ra.
-
-"Bốn mươi hai," số Hai vừa thở vừa nói, "bỏ bốn mươi mốt."
-
-Cô bé đã về đến nhà. Cô bé cúi chào. Nước từ tay áo chảy ra ròng ròng. Và bốn mươi đứa trẻ đã hô "Của tớ!", mỗi đứa một lần.
-
-![Hình 5. Đường đi của số 6 trên vòng lớn. Bốn mươi nhịp, bốn mươi phiến đá, và không còn phiến nào trắng.](figs/5-star.svg)
+Sân sạch rồi thì người quét hết sân còn được việc gì? Nhờ có người ấy, phần tử khả nghịch nào cũng thành lũy thừa của một con số duy nhất, và rồi ta sẽ thấy điều này quý hơn cả súp. Oliver muốn mỗi mặt số trong trường phải có một người như thế. Cậu viết tên lên những tấm thẻ nhỏ, một tấm cho mặt số năm phiến, một tấm cho bảy, một tấm cho chín. Đến mặt số tám phiến đá, cậu thử 1, 3, 5 rồi 7, và tấm thẻ vẫn trắng. Mặt số ấy hỏng chăng, hay còn những mặt số khác cũng như vậy?
 
 ## Bí mật toán học
 
-Một số $g$ mà đường đi của nó qua hết mọi đơn vị modulo $n$ gọi là một **căn nguyên thủy** modulo $n$. Cấp của nó lớn hết mức có thể, tức là bằng $\varphi(n)$. Với số nguyên tố $p$ thì đó là $p-1$.
+> **Căn nguyên thủy.** Cho $g$ và $n$ nguyên tố cùng nhau. Khi đó $g$ là căn nguyên thủy modulo $n$ nếu $\operatorname{ord}_n(g)=\varphi(n)$. Trong trường hợp này, mỗi phần tử khả nghịch modulo $n$ là một trong các số $1,g,g^2,\dots,g^{\varphi(n)-1}$.
+>
+> **Trên mặt số nguyên tố.** Mỗi số nguyên tố $p$ có đúng $\varphi(p-1)$ căn nguyên thủy. Nếu $g$ là một trong số đó thì tất cả các căn nguyên thủy là $g^k$ với $1\le k\le p-1$ và $\gcd(k,p-1)=1$.
+>
+> **Phép thử.** $g$ là căn nguyên thủy modulo $n$ khi và chỉ khi
+>
+> $$g^{\varphi(n)/q}\not\equiv1\pmod n\quad\text{với mọi số nguyên tố }q\mid\varphi(n).$$
 
-**Lúc nào cũng có.** Ở truyện 2.2 ta đã đếm được $\varphi(d)$ đơn vị có cấp $d$, với mỗi ước $d$ của $p-1$. Lấy $d=p-1$. Vậy modulo $p$ có đúng $\varphi(p-1)$ căn nguyên thủy, và số này không bao giờ bằng không. Với $p=41$ thì đó là $\varphi(40)=16$. Và hễ đã có *một* căn, gọi là $g$, thì mọi căn khác là các lũy thừa $g^k$, trong đó $k$ và $p-1$ không có ước chung nào khác 1.
+Hai số nguyên tố cùng nhau không có ước chung nào ngoài 1, còn gcd là ước chung lớn nhất. Dấu $\not\equiv$ cho biết hai số nằm trên hai phiến đá khác nhau, và $q\mid\varphi(n)$ nghĩa là $q$ là ước của $\varphi(n)$. Phép thử không nói rằng có căn nguyên thủy. Nó chỉ cho biết một số $g$ đã cho có phải là căn nguyên thủy hay không.
 
-**Thử thế nào.** Gọi $q_1,\dots,q_r$ là các số nguyên tố khác nhau chia hết $p-1$. Khi đó
+## Sổ tay của Alice
 
-$$g \text{ là căn nguyên thủy} \iff g^{(p-1)/q}\not\equiv 1 \pmod p \text{ với mọi } q=q_1,\dots,q_r.$$
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Căn nguyên thủy | Vũ công quét mọi phiến đá trừ phiến 0 | Mọi phần tử khả nghịch là lũy thừa của một số |
+| Số lượng $\varphi(p-1)$ | Chiếc giá cuối trong phòng treo áo | Biết chắc rằng tìm thì sẽ thấy |
+| Phép thử | Hai lần ngó, nhịp 20 và nhịp 8 | Kiểm tra $g$ mà không phải chạy theo |
+| Gấp đôi số nhịp | Từ phiến $s$ sang phiến $s\cdot s$ | Đến nhịp 20 bằng năm phép nhân |
+| Kiểu nhảy tốt | Mỗi nhịp năm giờ trên đồng hồ mười hai giờ | Một căn nguyên thủy cho ta những căn còn lại |
 
-Vì nếu cấp $d$ của $g$ nhỏ hơn $p-1$ thì $(p-1)/d$ là một số nguyên lớn hơn 1, nên có một số nguyên tố $q$ chia hết nó. Khi đó $d$ là ước của $(p-1)/q$, và vũ công ở nhà đúng vào nhịp ấy. Với $40=2\cdot2\cdot2\cdot5$ thì đó là các nhịp $40/2=20$ và $40/5=8$.
+## Thử nghĩ xem
 
-**Phải tìm bao lâu.** Chưa ai có công thức cho căn nguyên thủy nhỏ nhất. Người ta cứ thử 2, 3, 5, 6 và tiếp nữa. Thường thì không lâu. Trong mọi số nguyên tố nhỏ hơn 1000, số bắt chờ lâu nhất là 409, và ở đó căn nhỏ nhất là 21.
+1. Tìm mọi căn nguyên thủy modulo 7. Phải có bao nhiêu số?
+2. Mặt số 29 phiến đá có 28 phần tử khả nghịch. Phải ngó vào những nhịp nào? Vũ công số 2 có quét hết sân không? Cho biết $2^{14}$ là phiến 28.
+3. Số 3 là một căn nguyên thủy modulo 17. Ở đó những kiểu nhảy nào là tốt, và có bao nhiêu người quét hết sân?
 
-Còn một chỗ có thể nặng nhọc. Muốn thử thì phải biết các số nguyên tố nằm trong $p-1$. Nếu $p$ có vài trăm chữ số thì đó có khi lại là phần khó hơn của công việc.
-
-## Thử tại nhà: giai điệu không lặp lại
-
-Chọn mười nốt trên đàn piano hoặc đàn gõ, đánh số từ 1 đến 10. Bắt đầu ở nốt 1, mỗi lần nhân hai, rồi vứt các bộ mười một đi: 1, 2, 4, 8, 5, 10, 9, 7, 3, 6. Nốt nào cũng vang lên một lần. Rồi thử nhân ba. Sau năm nốt là về nhà, và tai nghe ra được. Có bốn số làm vang đủ cả mười nốt.
-
-## Câu đố
-
-1. Trên vòng bốn mươi phiến đá, bà Lennadom còn muốn thử số 7. Bà cần hai lũy thừa nào, và chúng bằng bao nhiêu?
-2. Một vòng có ba mươi phiến đá, đếm theo ba mươi mốt. Phải nhìn vào những nhịp nào?
-3. Số 6 ghé được mọi phiến đá trên vòng lớn. Vậy trong các số từ 1 đến 12, những số nào giỏi trên cả hai vòng, vòng lớn này và vòng nhỏ đếm theo mười ba?
-
-::: answers
-**1.** $7^8\equiv 37$ và $7^{20}\equiv 40$. Cả hai đều khác 1, nên số 7 cũng ghé được tất cả. **2.** $30=2\cdot3\cdot5$, nên là các nhịp 15, 10 và 6. **3.** Trên vòng nhỏ chỉ có số 2, số 6, số 7 và số 11 là giỏi. Trên vòng lớn thì số 6, số 7 và số 11 cũng giỏi, còn số 2 thì không. Vậy có ba số giỏi trên cả hai vòng. Chọn số nào trong ba số ấy thì bà Lennadom cũng bớt được một cái áo.
+::: {.answers}
+**Lời giải.** 1. Phải có $\varphi(6)=2$ số. Vũ công số 3 đi 1, 3, 2, 6, 4, 5 nên là một căn, còn đi năm bước mỗi nhịp thì được $3^5=243$, tức là 5. Vậy đó là 3 và 5. 2. Trong 28 có hai số nguyên tố 2 và 7, nên phải ngó vào nhịp 14 và nhịp 4. Ở nhịp 14 người ấy đứng trên phiến 28, ở nhịp 4 trên phiến 16. Cả hai lần đều vắng nhà, vậy người ấy quét hết sân. 3. Có 16 phần tử khả nghịch, và chỉ có số nguyên tố 2 là ước của 16, nên kiểu nhảy nào có số bước lẻ cũng tốt. Có $\varphi(16)=8$ người quét hết sân.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Vừa chạy bốn mươi nhịp vừa nhân nhẩm và đếm theo bốn mươi mốt dưới mưa thì thế nào cũng nhầm. Mà đã nhầm một lần thì mọi phiến đá sau đó đều sai theo. Và trong rương bốn mươi cái áo có hai cái chẳng ai chọn bao giờ. Số 1 thì ở nhà, còn số 40 chỉ sang hàng xóm rồi về.
+**Chỗ nhiều gai.** Cái tên này do Leonhard Euler đặt, và Carl Friedrich Gauss giữ lại trong cuốn "Disquisitiones Arithmeticae" năm 1801. Ở điều 56, Gauss vừa lịch sự vừa nghiêm khắc: trước Euler chưa ai thử chứng minh rằng những số như thế tồn tại, còn chứng minh của chính Euler thì hở hai chỗ. Ở điều 73, ông kể rằng Euler thấy việc tìm ra chúng khó vô cùng và xếp nó vào những chỗ nhiều gai nhất của lý thuyết số. Rồi Gauss chỉ cách tìm bằng cách thử, với số nguyên tố 73 làm ví dụ. Ông bắt đầu từ số 2, và số 2 về nhà sau chín bước.
 
-## Trên bến tàu
+*Nguồn: C. F. Gauss, "Disquisitiones Arithmeticae", 1801, các điều 56, 57, 73 và 74, bản dịch tiếng Anh trên Wikisource.*
 
-Họ đứng trú dưới cái cây duy nhất, bốn mươi đứa trẻ và tất cả những người khác, mà cái cây thì không che nổi ngần ấy người.
+**Khúc nhạc không có gì lặp lại.** Đàn dương cầm có 88 phím, mà 89 là số nguyên tố. Nhà toán học Scott Rickard bèn thả vũ công số 3 lên đàn: bắt đầu từ phím 1, nhân với 3 hết lần này đến lần khác, số lớn quá thì cứ bớt 89 cho đến khi vừa. Phím nào cũng được gõ đúng một lần. Lấy hai nốt bất kỳ, ta đếm được chúng cách nhau mấy nhịp và mấy phím, và không có hai nốt nào khác cách nhau đúng ngần ấy nhịp và ngần ấy phím. Vì thế trong khúc nhạc không có gì lặp lại. Ý tưởng này bắt nguồn từ John Costas, một kỹ sư ở thập niên 1960 cần một mẫu như vậy cho sonar, tức là máy định vị bằng sóng âm của tàu. Michael Linville là người chơi khúc nhạc lần đầu, và Rickard giới thiệu nó là bản nhạc khó nghe nhất thế giới.
 
-"Có số rồi," bà Lennadom nói. Bà ướt như cá, mà vẫn thẳng như trước. "Tối mai chuông kêu, và tôi sẽ xướng nó."
-
-"Sáu," số Hai thì thầm vào tay áo, để nghe thử xem nó kêu thế nào.
-
-::: verse
-| Bốn mươi nhịp, một vòng to,
-| nhịp tám, nhịp hai mươi, lo mà nhìn.
-| Hai lần chẳng thấy về dinh
-| thì đi khắp chốn một mình mới thôi.
-:::
-
-Không ai đáp. Mọi người đều đang nhìn cái vòng. Ở giữa, chỗ lúc nãy đặt trống, đã có một vũng nước, và nước đã lan đến đá 40. Đâu đó trong ấy có chiếc giày của Alice đang bơi.
-
-"Đến thứ Bảy là khô thôi," Alice nói.
-
-"Đây là quả đồi thứ hai," bà Lennadom nói. "Ở đây mà mưa vào thứ Tư thì là mưa đấy." Bà chỉ xuống sườn đồi. Dưới ấy, sau lưng trường, có một bức tường cao, và phía trên tường thò ra mép một mái nhà. "Trong kia thì khô. Bà tôi từng múa ở đó. Chỉ có điều từ hồi ấy đến giờ chưa ai mở được cổng."
-
-Oliver thò tay vào túi. Trong đó có một vật nhỏ và lạnh, mang từ cửa hàng đến.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Có người đã nhầm · Hai chỗ hổng trong một chứng minh**
-
-Có phải trên mặt số nguyên tố nào cũng có người ghé được tất cả? Năm 1769 Lambert viết là có, và không nói gì đến chuyện phải chứng minh. Leonhard Euler là người duy nhất thử chứng minh. Năm 1801 Carl Friedrich Gauss đọc kỹ và thấy hai chỗ hổng. Euler bảo phương trình $x^n\equiv 1$ có $n$ nghiệm, nhưng ông mới chỉ ra rằng nó có không quá $n$ nghiệm. Và có một công thức đếm ông rút ra từ các ví dụ. Gauss lấp hai chỗ hổng ấy, mà lấp tới hai lần. Còn cái tên thì ông giữ lại. "Theo Euler", ông viết, ông gọi các số ấy là căn nguyên thủy.
-
-*Nguồn: C. F. Gauss, "Disquisitiones Arithmeticae", 1801, các điều 54 đến 57, theo bản dịch tiếng Anh trên Wikisource.*
-:::
-
-::: card
-**Hôm nay vẫn dùng · Bản nhạc piano không có gì lặp lại**
-
-Đàn piano có 88 phím, mà 89 là số nguyên tố. Kỹ sư Scott Rickard lấy các lũy thừa của 3 và đếm theo 89: 1, 3, 9, 27, 81, 65 và cứ thế. Ở đó 3 là một căn nguyên thủy, nên phím nào cũng vang lên đúng một lần, và phím cuối là phím 30. Các bước nhảy cũng không lặp lại: hai nốt liền nhau không bao giờ cách nhau y như một cặp trước đó. Năm 2011 Rickard giới thiệu bản nhạc ở Miami. Nó tên là "The Perfect Ping", và được gọi đùa là bản nhạc xấu nhất thế giới. Năm 1965 John Costas bắt đầu tìm những mẫu như thế, vì ông cần âm thanh tốt cho máy dò bằng sóng âm dưới nước.
-
-*Nguồn: H. Schellinx, "The eerie symmetry of a perfect ping", SoundBlog, ngày 1 tháng 12 năm 2014.*
-:::
-
-::: links
-**Truyện sau:** 2.4, *Những mặt số không có vũ công ấy*, nơi có một chiếc chìa khóa không chịu xoay, dù người ta kiên nhẫn đến đâu.
-
-**Quay lại:** T1 2.2, *Điểm danh theo số bước*, nơi còn thừa bốn cái móc, và có người múa trên củ cải.
-
-**Bưu thiếp từ ga C9** (Mật mã): *"Alice thân mến, số nguyên tố của chúng tôi có hàng trăm chữ số. Nên chúng tôi chọn kỹ: một nửa của số đứng ngay trước cũng phải là số nguyên tố. Thế là chỉ cần nhìn hai lần, như các cháu. Edmund & Sons, chi nhánh Con Dấu."*
-
-**Bưu thiếp từ ga S3** (Phép nhân và phép chia): *"Oliver thân mến, bốn mươi quả trứng xếp được theo hai, bốn, năm, tám, mười và hai mươi. Chúng tôi bán theo chục, vì có mười ngón tay. Edmund & Sons, chi nhánh Chợ Trứng."*
-
-**Trong Math3 Handbook:** T1, mục 2.3, định nghĩa `def:ord-primitive-root`, định lý `thm:ord-primitive-p`, mệnh đề `prop:ord-test`, và ví dụ `ex:ord-test-41`.
-:::
+*Nguồn: S. Rickard, bài nói chuyện TED về toán học đằng sau bản nhạc khó nghe nhất thế giới, 2012.*

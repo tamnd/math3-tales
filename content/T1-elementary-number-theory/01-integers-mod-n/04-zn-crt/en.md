@@ -1,254 +1,172 @@
 ---
 title: Two Small Dials, One Large One
+form: 2
+quote: "He asked me what day it was, and I gave him a two and a three. I believe he had hoped for breakfast."
+by: "Professor Abel, in his travelling coat"
 ---
 
-::: sofar
-**The story so far.** By Saturday eleven runners must know the day on which all the bells of the eleven hills ring together. In the drum of the bell rope Alice and Oliver have found one line: "Do not wait for the day. Ask each bell what is left of it." They do not understand it. They only know that some things never come, however long one waits, and that Oliver has bet the washing-up on Sunday.
+Oliver woke up hungry and did not know for how long he had slept. He had lain down on the morning of day $8$, after a night with a drum, only for an hour or so. Now the light was wrong, his shoes had been moved, and there was a cobweb between them. He went down to the kitchen. In front of the door stood Professor Abel with a suitcase and looked up at the wall.
+
+In this tower the days are counted from the last feast, which was on day $0$. No one writes the count down, because two bells keep it. Under the first bell is a small dial with $3$ places, numbered $0$, $1$, $2$. Under the second is one with $4$ places, from $0$ to $3$. Each night at twelve both hands move on by one place, and after the last place comes $0$ again.
+
+Now the first hand stood on $2$ and the second on $3$. "I have to leave on day twelve," said the professor. "How many days do I still have?" Day twelve was still to come, because the coach had not been there yet. But can two such small dials know the number of a day?
+
+## Four days, three days, one day
+
+Alice came up from the garden and took one dial at a time. If the first hand is on $2$, it is day $2$, $5$, $8$ or $11$. If the second hand is on $3$, it is day $3$, $7$ or $11$. Only day $11$ is in both lists. So there was one more day, and the professor put his suitcase down. Oliver counted on his fingers how many suppers there had been since day $8$.
+
+![Figure 1. The two dials above the kitchen door, and the days that each of them allows. Only day 11 is allowed by both.](figs/01-en.svg)
+
+In the signs of the first tale, they had looked for an $x$ with
+
+$$x\equiv2\pmod3,\qquad x\equiv3\pmod4$$
+
+That there was a day in both lists could have been good luck. Alice drew a table with three rows for the first dial and four columns for the second, and wrote each day into its cell.
+
+| First dial | second on 0 | second on 1 | second on 2 | second on 3 |
+|---|---:|---:|---:|---:|
+| on 0 | 0 | 9 | 6 | 3 |
+| on 1 | 4 | 1 | 10 | 7 |
+| on 2 | 8 | 5 | 2 | 11 |
+
+![Figure 2. The walk of the days through the table. Each day goes one cell down and one cell to the right. A dark arrow leaves the table, and the walk comes in again on the opposite side.](figs/02-en.svg)
+
+Each cell got exactly one day. The reason is short. Suppose that two days stand in the same cell. Then the first hand has made whole rounds between them, so their distance is $3\cdot k$. The second hand has made whole rounds too, so $4$ divides $3\cdot k$. Now $3$ and $4$ have no common divisor except $1$. By the rule of the first return from the first tale, $4$ then divides $k$, and so the distance is a multiple of $12$. But among the days $0$ to $11$ no two are $12$ apart. So twelve days need twelve different cells, and there are exactly twelve.
+
+This is the **Chinese remainder theorem**. If $m$ and $n$ have no common divisor except $1$, two dials with $m$ and $n$ places know as much as one dial with $m\cdot n$ places.
+
+::: {.verse}
+**What Two Can Tell**
+
+| One hand is round when three are gone,
+|     The other needs one more.
+| Ask one alone: it just goes on
+|     And cannot tell the score.
+|
+| But ask them both, and ask them well,
+|     And write down what they show:
+| Of twelve long days the two can tell
+|     The one you want to know.
 :::
 
-On Thursday nobody rings. That is so quiet that it woke Alice.
+## Two helpers
 
-She lay in the hay of the barn between eleven snoring runners and thought about odd and even. At half past five she gave it up. In the kitchen Mistress Domgrun was cutting a sausage into fifteen parts with the help of a ruler.
+Lists are good at $3$ and $4$. With larger dials they get long, and one would like to calculate the day. Alice noticed day $4$, on which the dials show $1$ and $0$, and day $9$, on which they show $0$ and $1$. These two are enough for all the others.
 
-"Can it be that two bells never meet?" asked Alice.
+Take day $4$ twice. The first dial then shows $2\cdot1=2$, and the second $2\cdot0=0$. Take day $9$ three times. That gives $0$ on the first dial and $3$ on the second. Added up, the dials show $2$ and $3$, and this is what was on the wall. And the day is $2\cdot4+3\cdot9=35$. It is a little late, but $35$ is $11$ and two rounds of twelve.
 
-"They must," said Mistress Domgrun. "I've promised eleven hills a cake."
+![Figure 3. The helpers of the dials 3 and 4. Day 4 moves only the first hand from zero, and day 9 moves only the second. Two of the one and three of the other show 2 and 3.](figs/03-en.svg)
 
-Karrdom was in the passage. Alice asked him the same thing. He looked at the ceiling for so long that she looked up too.
+This works because adding goes dial by dial. Whoever goes on by four days and then by nine days has moved each hand by the sum of the places. And helpers can always be found. The first one has to be a multiple of $4$ so that the second hand is on $0$. Among the numbers $4,8,12$ one looks for the one that leaves $1$ at three places. It must exist, because $4$ is a unit modulo $3$: some multiple of it comes to $1$.
 
-"The one who built the drum," he said at last, "also built a clock. It's on the stairs, behind the brooms. It hasn't told anybody the time for thirty years, because nobody understands what it tells."
+## The dials in the corridor
 
-"Is it locked?"
+"Upstairs there is another pair," said Oliver. "They have $4$ and $6$ places." They all went up, and the dials showed $1$ and $2$. Alice was already ruling a table.
 
-"I open it every evening," said Karrdom. "A door that one opens every evening is a door that one leaves open."
+"Don't," said Oliver, with a bun in his mouth. "One of them has stopped."
 
-## The clock without hours
+He was right, and he had not calculated anything. After an odd number of days a hand that began at $0$ stands on an odd place, if its dial has an even number of places. Both dials do. So on each day the two places are both even or both odd. A $1$ beside a $2$ can never happen while both bells are going.
 
-It stood in the corner where Euclid had been sitting, as tall as a wardrobe, and one had to clear away nine brooms. The door did stand open. Behind it there were three dials.
+![Figure 4. Dials with 4 and 6 places. Only twelve of the twenty-four cells are ever visited. The cell of 1 and 2 stays empty, and day 11 is in the cell of 3 and 5.](figs/04-en.svg)
 
-The two at the top were small. The left one had three places, 0, 1 and 2, and the right one had four, 0, 1, 2 and 3. Below them was a large one with twelve places, from 0 to 11. Each had a single hand. At the side there was a crank, and under it, in the same small letters as in the drum, stood *one day*.
+The numbers $4$ and $6$ share the divisor $2$. After $12$ days both hands are back on $0$, since $12$ is a multiple of both, and the walk begins again although half of the cells are empty. The smallest number above $0$ that is a multiple of both is called their **least common multiple**.
 
-"That's not a clock," said Oliver. He had come up the stairs with his hands in two wet cloths, and he looked at the crank as one looks at a dog that has bitten one before. "Clocks count to twelve and mean hours. This one stands on four, and it's six in the morning."
+With other dials the shared divisor may be $3$, as at $6$ and $9$ places. Then the two hands always leave the same remainder at three. The places $1$ and $4$ *agree* on the divisor $3$, because both leave $1$. The places $1$ and $5$ do not, and no day shows them.
 
-"Today is day 4," said Alice.
+If the places do agree, there is exactly one day in each round of the least common multiple. One can count it in the corridor. Two days in the same cell are at least $12$ apart, so twelve days need twelve cells. Exactly half of the $24$ cells have places that agree, and that is twelve. So each of these is used, and none twice. For the places $3$ and $5$ it is day $11$.
 
-On the small dials the hands stood on 1 and on 0.
+## The guest book
 
-Oliver took hold of the crank with two fingers and turned it back, once. It was quite light. All three hands went back by one place. 0, 3, and below 3. He turned it back once more. 2, 2, and below 2.
+The professor wanted to know something else. He had been in this tower once before, and he found his name in the old guest book. In those days there had still been four bells, with $3$, $4$, $5$ and $7$ places, and beside each name stood four small numbers. Beside his stood $2,1,0,6$.
 
-"Tuesday," he said. "On Tuesday the bell rang here. And the left one is on 2." He turned to Friday, which was three places on, and there it was on 2 again. He said nothing for a moment, and his ears went red. This always happens before he has something. "Three places. It's the bell with three days! It rings when this hand is on 2. And the right one is the second hill. That rang yesterday. It rings on 3." Now he was speaking faster. "What's left of *it*. It, that's the *day*! You throw away the threes, and you look at what's left of the day. It's Mistress Domgrun's chairs again. We've been sitting on it since Monday!"
+No two of the numbers $3,4,5,7$ share a divisor except $1$. So the four dials together count $3\cdot4\cdot5\cdot7=420$ days, and each dial has its helper. For the first one Alice took the product of the other three, $4\cdot5\cdot7=140$. That leaves $2$ at three places, so she doubled it, and $280$ leaves $1$. For the second, $3\cdot5\cdot7=105$ leaves $1$ at once. For the third, $3\cdot4\cdot7=84$ leaves $4$ at five places, and four times that, $336$, leaves $1$. For the last, $3\cdot4\cdot5=60$ leaves $4$ at seven places, and twice that, $120$, leaves $1$.
 
-"But then we aren't looking for a day at all," said Alice slowly.
+| Dial | 3 | 4 | 5 | 7 |
+|---|---:|---:|---:|---:|
+| Helper | 280 | 105 | 336 | 120 |
+| Place in the book | 2 | 1 | 0 | 6 |
+| Contribution | 560 | 105 | 0 | 720 |
 
-"No. We're looking for something that leaves 2 here and 3 there. At the same time."
+![Figure 5. The four dials of the guest book. Together they repeat only after 420 days.](figs/05-en.svg)
 
-![Figure 1. The clock behind the brooms. Each turn of the crank is a day. Today, on day 4, the hands stand on 1, on 0 and on 4.](figs/1-clock.svg)
+The sum is $1385=3\cdot420+125$. He had been there on day $125$ of the old count. "Or on day $545$," he said, and that was right too. After $420$ days all four hands are where they were, and the book cannot tell the one from the other. "I remember a plum cake. That does not help, I suppose."
 
-## The watch of the professor
+This is how computers sometimes do sums with very large whole numbers. They keep only the remainders at several small primes, calculate at each prime alone, and put the answer together at the end. If one knows that the answer is smaller than the product of these primes, only one number fits.
 
-And there it was again, what Alice had been thinking about in the hay.
+## The line under his name
 
-"If that ever happens," she said. "Perhaps the left one is always on something else when the right one is on 3."
+Under his name the professor had once begun a line in small letters: *which numbers undo themselves at 15?* After it stood $1$ and $14$, and then a blot. "The coach had come," he said.
 
-"Why should it be?"
+Such a number has $x\cdot x\equiv1$. Alice looked at the two dials with $3$ and $5$ places and saw that multiplying also goes dial by dial. The places of a product depend only on the places of the factors, and that was the corner of the dumplings in the first tale. So a question about $15$ falls into a question about $3$ and one about $5$.
 
-"Because of odd and even."
+At three places $x^2\equiv1$ is true for $1$ and $2$. At five places it is true for $1$ and $4$. Each of the two can be put together with each of the two, and this gives four cells. The professor took his pencil and wrote $4$ and $11$ over the blot.
 
-The professor had been standing on the stairs for some time. He had wanted a broom, for something to do with the fish. Now he pulled out his watch. The children had never seen it from near by, because he always said it was a quarter to, and that was mostly true. On its face it had two little dials. The one had four places and the other had six. When he pressed the knob, both hands jumped on by one.
+![Figure 6. The numbers 0 to 14 in the table of 3 and 5. The eight units are coloured. The four with a ring have the square 1.](figs/06-en.svg)
 
-"A present," he said. "I've pressed it for years. I once wanted to see the left hand on 0 and the right hand on 1. Just so."
+The units can be counted in the same way. What undoes a number at $15$ undoes it on both dials, because the product then shows $1$ and $1$. And if each place has its own number that undoes it, the table joins these two to one number, which does it at $15$. So one has to count the pairs of places that can be undone. There are $2$ good places at three and $4$ at five, so there are $2\cdot4=8$ units. With $\varphi(n)$ for the number of units, $\varphi(mn)=\varphi(m)\varphi(n)$ if $m$ and $n$ have no common divisor except $1$. Without this condition it goes wrong: $\varphi(8)=4$, but $\varphi(2)\varphi(4)=1\cdot2=2$.
 
-"And?"
+## The road so far
 
-"I'm still pressing."
+![Figure 7. From two dials to everything dial by dial.](figs/07-en.svg)
 
-Alice took the watch. 0 and 0. 1 and 1. 2 and 2, 3 and 3. Then the left one was back on 0, and the right one was on 4.
+It was the evening of day $11$. The professor could stay to supper, and Oliver ate for the eighth, the ninth and the tenth as well.
 
-Will the professor ever see it? And will the clock on the stairs show 2 and 3? Take a pencil or the crank before you read on. One of the two is worth turning for.
+::: {.verse}
+**Only for an Hour**
 
-::: {.play #crank-clock}
-![](figs/play-still.svg)
-
-**The clock behind the brooms.** Turn by one day, or by several at once, until each small hand stands on its red mark. Watch what happens to a hand when you turn by as many days as its dial has places. Two of the clocks can never do it. If you think that you have found one, say so. On paper, write the days in a row and under each day what is left of it.
+| He lay down on the eighth, he said,
+|     To rest an hour or so.
+| Three suppers passed him in his bed
+|     And no one let him know.
+|
+| But two small hands went on at night,
+|     One place and then one more,
+| And had the whole of it in sight
+|     Above the kitchen door.
 :::
 
-"Never," said Alice after the twelfth press. The hands were on 0 and 0 again. "Look. When you press, the left one goes from even to odd, and the right one too. Always. Even at the jump, 3 to 0 and 5 to 0. Both dials have an even number of places. So if they start as two evens, they stay the same sort for ever. 0 and 1 aren't the same sort." She gave him the watch back. "I'm sorry."
-
-"Hm," said the professor, and pressed it once more, out of habit.
-
-"So there are things that never meet," said Oliver.
-
-"Yes. But look how they do it! They need something that is in both of them. Four and six both have the two. That's what quarrels." She had already turned round to the clock. "Three and four don't have anything. What should they quarrel about?"
-
-She turned the crank, and Oliver called out the hands, from today on. "1 and 0. 2 and 1. 0 and 2. 1 and 3." Nothing ever came twice. "2 and 0. 0 and 1. 1 and 2. 2 and..." He stopped.
-
-2 and 3. On the large dial the hand was on 11.
-
-"So they do meet," said Alice, and she sat down on the brooms. It was only two bells out of eleven, but she had slept badly.
-
-"Is that luck?" asked Oliver.
-
-She thought about it. "No. How many pairs are there? Three times four, twelve. And there are twelve days before everything is on nought again. Suppose a pair came twice in one round. Between the two times there'd have to be full threes, so that the left hand is back, and full fours for the right one. The first number that's both is twelve. So nothing comes twice. Twelve days, and all of them different, and there are only twelve pairs."
-
-"Then *each* one comes," said Oliver. "It's the coats! One on each hook!"
-
-![Figure 2. Left, the clock: each of the twelve fields gets a day. Right, the watch: it goes over half of the fields again and again, and never comes to the other half.](figs/2-fields.svg)
-
-## Four bells
-
-Oliver did not let go of the crank any more. Something had bothered him since yesterday, and now he knew what. He had pulled the rope a hundred and twelve times, and after the fifth time he could have known everything.
-
-"Day 11," he said. "And when's the next time those two meet?"
-
-"Twelve days later. The large hand must go round once."
-
-"So I turn twelve, or I don't. The two small ones don't notice it. They're *finished*. I never need to touch them again." He wrapped his wet cloths tighter. "Now the third bell. That was yesterday as well, day 3. Five days. It wants 3 left over. What does 11 leave with fives?"
-
-"One."
-
-"Twelve more. 23."
-
-"Three!" said Alice.
-
-"Then three bells are finished." He did not turn at all now, he only counted on his fingers. "From here I go in such steps that none of the three notices. Twelve times five. Sixty. And the fourth bell comes on Saturdays, so it leaves 6 with sevens. 23?"
-
-"Two. That's a Tuesday."
-
-"And sixty more." He was moving his lips. "Eighty-three."
-
-"Eleven sevens are 77," said Alice. "Six."
-
-It had not taken as long as it takes to peel an egg.
-
-They wrote it down, on the back of the sheet with the eleven circles. *83.* Then they both looked at it. It was an odd feeling, as if somebody had come into the room.
-
-"I know that number," said Oliver.
-
-He looked for it in his jacket and in his trousers, and in the end it was in his cap. The ticket was wet, and somebody had once wrapped a piece of cheese in it, but one could still read it well. *Valid up to and including day 83.*
-
-Euclid jumped into the clock case, sat down under the crank and washed himself.
-
-![Figure 3. Each line asks one more bell. The steps get longer, and what was right stays right. Four bells leave one single day.](figs/3-steps.svg)
-
-## Four of eleven
-
-"It didn't say day 83 *of what*," said Alice.
-
-They found Karrdom outside at the wall. Oliver explained it to him with both hands, and Karrdom listened with his head bent, as one listens to a tune. When the number came, his thumb went to the first knot of his belt, and it stayed there.
-
-"Four bells," he said.
-
-"It would be right for only one day in 420," said Alice. "All the pairs, and then with five, and then with seven. Each of these days leaves something different, so one single one fits. And that's the one on our ticket! Did you *know* that?"
-
-"I have forgotten it," said Karrdom, and he looked like somebody whose birthday has been remembered.
-
-"Then it's finished!" said Oliver. "Day 83. A Saturday. We can tell them today."
-
-"Four bells," said Karrdom again. "I look after eleven."
-
-"And what do the others leave?"
-
-He pointed with his chin to the hills. They lay one behind the other in the morning, green, then blue, then almost nothing. "I'm the man with the ropes. Ask *them*."
-
-So they asked the runners first, over breakfast. The runner of the fifth hill said that his bell rings when it rings. The runner of the ninth said that they run and Karrdom counts. The runner of the eleventh thought that his rings rather seldom. "It could be right for them," said Alice. "Or for ten of them, and one says no. One is enough. It only has to be a single day too early." She had her notebook open, and on the left side stood four numbers. She wrote seven question marks under them. "We must hear them. Each one, on its own hill."
-
-"That will take until August," said Oliver.
-
-"Until day 83," said Alice.
+One thing went on troubling Alice while they ate. At school a question with $x^2$ has two answers, or one, or none. At $15$ she had found four of them, $1$, $4$, $11$ and $14$, and each was right. Is there any rule for how many answers a question may have?
 
 ## The mathematical secret
 
-Let $m$ and $n$ have no common factor. Then the pair of the two small hands is as good as the large hand:
+> **Chinese remainder theorem.** Let $\gcd(m,n)=1$. For all $a$ and $b$ the system $x\equiv a\pmod m$, $x\equiv b\pmod n$ has exactly one answer modulo $mn$.
+>
+> **Helpers.** If $e\equiv1\pmod m$, $e\equiv0\pmod n$ and $f\equiv0\pmod m$, $f\equiv1\pmod n$, then $x\equiv ae+bf\pmod{mn}$.
+>
+> **More dials.** The same is true for several moduli if no two of them have a common divisor greater than $1$.
+>
+> **Common divisor.** Let $d=\gcd(m,n)$. The system has an answer exactly when $a\equiv b\pmod d$. The answer is then one class modulo the least common multiple of $m$ and $n$.
+>
+> **Dial by dial.** Let $\gcd(m,n)=1$. The map $x\mapsto(x\bmod m,\ x\bmod n)$ keeps sums, products and units. So $\varphi(mn)=\varphi(m)\varphi(n)$. If $N(k)$ is the number of answers of an equation such as $x^2\equiv1$ modulo $k$, then $N(mn)=N(m)N(n)$.
 
-$$x \bmod mn \;\longmapsto\; (x \bmod m,\; x \bmod n)$$
+How to read the signs: $x\bmod m$ is the remainder of $x$ after division by $m$. The arrow $\mapsto$ is said "goes to", and the pair after it is the cell of the table. A map that takes each member of one set to a different member of another, so that none is left out, is called a *bijection*. Because this one also keeps sums and products, the two sides are the same ring in two forms of writing.
 
-This map is one to one and hits each pair. It is the **Chinese remainder theorem**, and Alice has proved it on the brooms. If two numbers $x$ and $y$ show the same pair, then $m$ and $n$ both divide $x-y$, and so $mn$ divides it. So the $mn$ places give $mn$ different pairs, and there are no more than that.
+## Alice's notebook
 
-But the clock can do more than show. If you add or multiply on the large dial, the small ones add and multiply along, each for itself. So you may take a hard question on 12 apart, ask it on 3 and on 4, and put the answers together again. For example, 5 can be undone on twelve chairs because it can be undone on three and on four. And the number of solutions of an equation is multiplied: two answers here and two there make four.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Chinese remainder theorem | Twelve days in twelve cells | Join two remainders to one number |
+| Helpers | Day 4 and day 9 | Calculate the answer instead of searching |
+| Dials with a common divisor | The 1 beside the 2 in the corridor | See that a clock has stopped |
+| Least common multiple | Day 125 or day 545 | Know after how long everything repeats |
+| Dial by dial | The table of 3 and 5 | Cut a question about 15 into two small ones |
 
-One can also find the day in one go. The number 4 shows the pair $(1,0)$, and 9 shows $(0,1)$. So $(2,3)$ is shown by $2\cdot 4+3\cdot 9=35$, and that sits on place 11.
+## Think about it
 
-If $m$ and $n$ have a common factor $g$, the dials can quarrel. There is a day with $x\equiv a \pmod m$ and $x\equiv b\pmod n$ only if $a$ and $b$ leave the same on a dial with $g$ places. Then it comes back after the least common multiple of $m$ and $n$, and with the watch of the professor this is after 12 and not after 24.
+1. Two dials have $4$ and $5$ places and show $3$ and $2$. Find the day below $20$, first with lists and then with the helpers $5$ and $16$.
+2. A lamp has two dials with $6$ and $10$ places. Can they show $1$ and $4$? Can they show $1$ and $3$, and on which days?
+3. How many $x$ from $0$ to $20$ have $x^2\equiv1\pmod{21}$? Find them.
 
-## Try it at home: the number behind your back
-
-Ask somebody to think of a number below 60 and to keep it secret. They tell you only what is left when they take away threes, then fours, then fives. Multiply the three leftovers by 40, by 45 and by 36, add it all up, and take away sixties. That is the number. With 1, 3 and 2 it is $40+135+72=247$, and four sixties less it is 7.
-
-If they have buttons, let them lay the buttons in rows of three, of four and of five. You stand with your back to the table and hear only what is over. Why just 40, 45 and 36? Look at what each of them leaves with 3, 4 and 5.
-
-## Puzzles
-
-1. Mistress Domgrun has fewer than sixty dumplings. In rows of three 1 is over, in rows of four 2, in rows of five 3. How many are there? You need no crank for it if you see how many are *missing* each time.
-2. Which of these can the watch of the professor show, and after how many presses from 0 and 0 does it come for the first time: 3 and 5, or 1 and 2, or 2 and 0?
-3. On twelve chairs there are four numbers that sit on chair 1 when multiplied by themselves. Find them with the two small dials only. How many are there on fifteen chairs?
-
-::: answers
-**1.** In each kind of row, two are missing for a full one. So $x+2$ can be divided by 3, 4 and 5, and that means by 60. There are 58. **2.** 3 and 5 comes after 11 presses, 2 and 0 after 6. 1 and 2 never comes, because one is odd and the other is even. **3.** On three chairs 1 and 2 do it, on four chairs 1 and 3. That makes four pairs. $(1,1)$ is 1, $(2,1)$ is 5, $(1,3)$ is 7 and $(2,3)$ is 11. On fifteen chairs there are again $2\cdot 2=4$, namely 1, 4, 11 and 14.
+::: {.answers}
+**Answers.** 1. The lists are $3,7,11,15,19$ and $2,7,12,17$, so it is day $7$. With the helpers, $3\cdot5+2\cdot16=47=2\cdot20+7$. 2. The numbers $6$ and $10$ share the divisor $2$, so both places must be even or both odd. $1$ and $4$ never happen. $1$ and $3$ happen on day $13$, and again each $30$ days, because $30$ is the least common multiple. 3. At three places the answers are $1$ and $2$, at seven places they are $1$ and $6$. That makes four: $1$, $8$, $13$ and $20$.
 :::
 
-## Where the story is not quite true
+## History notes
 
-Oliver was lucky with the third bell. He had to try only one step of twelve, and it could have been four. With bells of a few days this is no trouble. But if you did it like this with two numbers of a hundred digits, you would still be turning when the sun has gone out. There is a way that needs only a few minutes, and it uses Euclid, the other one, who was not a cat.
-
-And a crank that has been turned to and fro must be turned back to today in the evening. The tale does not say who did it. It was Karrdom.
-
-## On the landing
-
-At six o'clock nothing rang, and they all came out to hear it. The runners stood in the grass, and swallows flew over the trough. The professor had caught something and let it go again because it was a boot.
-
-"Eighty-three isn't a Sunday," said Alice.
-
-"No," said Oliver.
-
-"And above all, it isn't *this* Sunday."
-
-"I know." He looked at his hands. Fifteen people, three times a day, until Sunday, and the pots do not count as plates. "I've found the day of the bells," he said. "Doesn't that count for something?"
-
-"You may choose who dries," said Alice.
-
-::: verse
-| Three by three there were two left over,
-| four by four there were three in the clover,
-| five by five there were three once more,
-| and one was six by seven's door.
-| Nobody waited. We sat on the stair
-| and asked, and the day was already there.
-:::
-
-He washed up, and she dried. When he carried out the water, a sheet of paper was hanging on the tower door that had not been there before. Mistress Domgrun was just knocking in the last nail, exactly in the middle.
-
-"Tonight there's a small dinner," she said. "For thirty years I've been sharing for a crowd. Once a month I want to have guests who *fit*." She pointed to the sheet. "Whoever can answer yes may come in. I've laid the table already. It's always exactly two, it can't be more. It's in the question."
-
-Oliver read the sheet. Then he looked past her into the room. There were eight chairs around the table, and on it stood two plates.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**In their own words · Twenty-three things**
-
-"Suppose we have an unknown number of objects. When counted in threes, 2 are left over, when counted in fives, 3 are left over, and when counted in sevens, 2 are left over. How many objects are there?" This is Problem 26 in the third chapter of the Sunzi suanjing, the earliest known problem of this kind. The answer is 23. The book also gives a rule for all such questions: multiply the three leftovers by 70, 21 and 15, add, and take away 105 until you are at 105 or below. Of Sun Zi himself nothing is known except his book. MacTutor puts him at about 400 to 460.
+**An unknown number of things.** The oldest question of this kind that we know is Problem 26 in the third chapter of a book by the Chinese author Sun Zi. Some objects are counted in threes, and $2$ are left over. In fives $3$ are left over, and in sevens $2$. How many are there? The answer in the book is $23$, and it gives the rule as well: take $70$, $21$ and $15$ for each one that is left over, add, and take away multiples of $105$. These three numbers are the helpers for $3$, $5$ and $7$. Of Sun Zi himself nothing is known, and historians do not agree in which century he lived.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Sun Zi", MacTutor History of Mathematics Archive.*
-:::
 
-::: card
-**Who was it? · The rogue with the remainders**
-
-Qin Jiushao (1202 to 1261) was good at fencing, archery, riding, music, poetry and building. At a banquet of his father a stone landed among the guests. Qin had been showing a girl how to use a bow as a sling. As an official he made himself rich with illegal dealings in salt, and later he was dismissed for corruption after a hundred days. While he was in mourning for his mother, he wrote the Shushu Jiuzhang, which appeared in 1247. It begins with the remainder problem. The historian George Sarton called him "one of the greatest mathematicians of his race, of his time, and indeed of all times".
+**From the calendar makers.** In 1247 Qin Jiushao gave a method for any number of dials, and also for dials whose numbers share a divisor. He wrote his book in the time of mourning for his mother. Somebody who knew him called him as violent as a tiger or a wolf. All the same he did not say that the method was his own. He had learned it, he wrote, from the experts for the calendar at the Board of Astronomy in Hangzhou, and he added that they used the rule without understanding it. So here too somebody had wanted to count days.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Qin Jiushao", MacTutor History of Mathematics Archive.*
-:::
-
-::: links
-**Next tale:** 1.5, *No More Guests Than Chairs*, where somebody has laid two plates, and four guests come.
-
-**Look back:** 1.2, *Who Can Be Undone*, where each coat got its own hook. Twelve pairs on twelve places are the same trick.
-
-**A postcard from the station F2** (Logic): *"Dear Alice, we keep long lists here, and we have no paper. So we hide a whole list in one large number, and each entry is what is left of it. The archive fits into a matchbox. Edmund & Sons, Matchbox Branch."*
-
-**A postcard from the station A6** (Modules): *"Dear Oliver, whatever comes back after twelve steps is taken apart here and sent in two parcels, a three and a four. Please do not order six and two instead. It is not the same. Edmund & Sons, Parcel Branch."*
-
-**In the Math3 Handbook:** T1, section 1.4, theorem `thm:zn-crt-map`, and the propositions `prop:zn-root-count` and `prop:zn-crt-general`.
-:::

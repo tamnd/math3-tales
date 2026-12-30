@@ -1,222 +1,202 @@
 ---
 title: Tờ giấy có ba cây bút
+form: 2
+quote: "Hai đứa mình làm hết việc, còn trang đẹp nhất thì nó được viết."
+by: "Cây bút thứ nhất, nói với cây bút thứ hai về cây bút thứ ba"
 ---
 
-::: sofar
-**Chuyện đã qua.** Thứ Bảy này bà thanh tra đến, và bà sẽ đòi biết mực nước giữa trưa của năm ngày do bà chọn. Tờ giấy nào cũng bị một sợi dây đồng cắt mất giờ trưa, nhưng Alice và Oliver đã biết phải làm gì. Hai đứa hỏi nét mực ở cả hai bên cái lỗ. Hai bên nói giống nhau thì có một con số, còn hai người thiếc mà cãi nhau thì "lỗ" là câu trả lời thật thà. Tối thứ Ba, Oliver đang cọ nồi thì nghe thấy có ai nữa đang viết, ở đằng sau bức vách treo áo.
+Cây bút thứ ba chưa bao giờ chạm vào sông. Nó đứng ở gian trong của trạm đo nước, giữa hai cây bút khác, không có phao, cũng không có giếng riêng. Mấy sợi dây vắt qua ròng rọc nối nó với hai bên. Hai bên nhúc nhích thì nó nhúc nhích theo.
+
+Phía trên trạm một quãng, Sông Dài tách làm đôi để ôm lấy một hòn đảo. Cây bút thứ nhất ghi mực nước nhánh trái, cây bút thứ hai ghi mực nước nhánh phải. Người dựng cỗ máy này muốn biết cả con sông có bao nhiêu nước. Ông ta không nghĩ ra cách nào hay hơn là cộng hai mực nước lại, thế là cây bút thứ ba ghi tổng của chúng.
+
+![Hình 1. Gian trong của trạm. Cây bút thứ ba không có phao. Nó ghi tổng của hai cây kia.](figs/01-vi.svg)
+
+Cả ba tờ giấy đều vướng sợi dây đồng, và đến trưa ông Gelsoth đã ba lần viết chữ *lỗ*. Bây giờ ông điền xong hai dòng: *giới hạn 140* cho nhánh trái, *giới hạn 96* cho nhánh phải. Ông có phải mở thêm một ván cược mới cho cây bút thứ ba không? Hay từ hai giới hạn đã có, người ta tính ra được giới hạn của nó?
+
+## Mỗi bên một nửa
+
+Gọi $A(t)$ và $B(t)$ là mực nước hai nhánh sau giữa trưa $t$ giờ. Hôm ấy chúng là $140+5t$ và $96+2t$.
+
+"Chắc chắn là $236$," Oliver nói. "Nó chỉ biết cộng thôi mà." Con số ấy đúng. Nhưng muốn thắng ván cược thì còn phải có một khoảng thời gian nữa, và ông Gelsoth đã nêu sai số $1$ xen-ti-mét cho cây bút thứ ba. Vậy thì hai cây kia, mỗi cây cũng phải đúng trong vòng $1$ xen-ti-mét, Oliver nghĩ thế, rồi đi tìm một khoảng thời gian để cả hai làm được.
+
+Alice ghi ra những gì hai cây bút khi ấy được phép làm. Bút trái được đứng ở $140{,}9$, bút phải được đứng ở $96{,}9$. Cộng lại thì thành $237{,}8$, thừa mất $1{,}8$ xen-ti-mét. Cây bút thứ ba cộng luôn cả độ lệch của hai cây kia.
+
+![Hình 2. Độ lệch của hai cây bút cộng dồn vào nhau. Nếu mỗi cây được lệch tới 1 thì tổng có thể lệch gần 2. Nếu mỗi cây chỉ được một nửa thì tổng lệch không quá 1.](figs/02-vi.svg)
+
+Thế thì phải đem một xen-ti-mét ấy ra chia, mỗi bên một nửa. Nhánh trái mỗi giờ dâng $5$ xen-ti-mét, nên nó giữ được nửa phần của mình trong $0{,}1$ giờ, tức là $6$ phút, ở mỗi bên giữa trưa. Nhánh phải mỗi giờ dâng $2$ xen-ti-mét, nó giữ được trong $0{,}25$ giờ, tức là $15$ phút. Alice nên nói khoảng nào? Trong khoảng ngắn hơn thì cả hai cây bút cùng đúng một lúc.
+
+| | Giới hạn | Được lệch | Đúng trong vòng |
+|---|---:|---:|---:|
+| Nhánh trái | 140 | 0,5 cm | 6 phút |
+| Nhánh phải | 96 | 0,5 cm | 15 phút |
+| Tổng | 236 | 1 cm | 6 phút |
+
+![Hình 3. Ba tờ giấy quanh giữa trưa. Trong khoảng 6 phút, mỗi nhánh nằm trong dải hẹp của mình, nên tổng nằm trong dải rộng.](figs/03-vi.svg)
+
+Sai số nào, đường cong nào cũng làm được như thế. Với sai số $\varepsilon$, ta xin mỗi cây bút $\varepsilon/2$, rồi lấy khoảng nhỏ hơn trong hai khoảng. Hai hàm số có giới hạn thì tổng của chúng cũng có giới hạn, và giới hạn ấy bằng tổng hai giới hạn:
+
+$$\lim_{t\to0}\bigl(A(t)+B(t)\bigr)=140+96=236$$
+
+Ông Gelsoth ghi vào sổ. Còn Alice ghi một thứ khác ở mặt sau tấm thẻ.
+
+::: {.verse}
+**Cây bút thứ ba**
+
+| Tôi không phao, chẳng ướt chân,
+|     Sông kia tôi chửa một lần ghé qua.
+| Hai bên láng giềng viết ra
+|     Đúng sai tôi cộng, nề hà chút chi.
+|
+| Muốn tôi lệch dưới một ly
+|     Thì hai bạn chỉ lệch đi nửa thôi.
+| Hai bên cẩn thận giúp tôi
+|     Là trang tôi vẽ xong rồi khỏi chê.
 :::
 
-Đằng sau mấy cái áo có một cánh cửa, và đằng sau cánh cửa lạnh đến nỗi lời Alice nói đọng lại thành khói trước mặt cô.
+## Hai bên nhảy, một bên đứng yên
 
-Lời ấy là "Ơ".
+Oliver thích quy tắc ấy đến nỗi cậu dùng luôn theo chiều ngược lại. Cây bút thứ ba mà yên thì hai cây kia cũng phải yên, cậu suy ra như vậy. Mấy hôm sau, nét mực của nó đi ngang qua giữa trưa ở mức $236$, phẳng lì. Thế là cậu ghi *giới hạn 140* và *giới hạn 96* cho hai nhánh mà chẳng buồn nhìn.
 
-Trong đó có hai cái trống, trống nào cũng có một cây bút, và hai cây bút sột soạt, cây nào viết việc cây nấy. Băng trên cửa sổ dày bằng ngón tay. "Nhánh bắc," ông Gelsoth nói và chỉ một cây, "nhánh nam. Con sông tách ra ở phía trên nhà này, đi vòng quanh hòn đảo, xuống phía dưới lại nhập vào nhau. Mỗi nhánh ông có một cái giếng. Trong này không ai nhóm lò. Bút lạnh thì không nhòe."
+Nhưng đúng mười hai giờ trưa hôm ấy có người mở cái cống giữa hai nhánh. Năm xen-ti-mét nước từ nhánh trái đổ sang nhánh phải. Bút trái tụt từ $140$ xuống $135$, bút phải vọt từ $96$ lên $101$.
 
-"Thế còn cây ngoài phòng kia ạ?" Oliver hỏi.
+![Hình 4. Hôm mở cống. Hai nhánh cùng nhảy lúc trưa, còn tổng của chúng không nhúc nhích.](figs/04-vi.svg)
 
-"Nhìn lên trên ấy."
+Lúc trưa không nhánh nào có giới hạn, vậy mà tổng lại có, vì bước nhảy bên này che mất bước nhảy bên kia. Quy tắc chỉ đi một chiều. Biết hai giới hạn thì biết giới hạn của tổng. Nhưng tổng có giới hạn thì chưa chắc hai phần của nó có giới hạn.
 
-Từ mỗi cây bút có một sợi dây chạy lên trần, vắt qua mấy cái bánh xe, vòng ra vòng vào, rồi chui qua một cái lỗ trên tường. "Cây này lên thì cây bên lò lên," ông Gelsoth nói. "Cây kia lên thì nó cũng lên. Cả hai cùng lên thì nó lên bằng cả hai gộp lại. Nó chẳng có giọt nước nào của riêng nó. Nó chỉ cộng thôi."
+## Cửa cống và hình chữ nhật
 
-"Vậy nó là một phép cộng," Alice nói. "Cộng suốt ngày."
+Nước chảy qua một cửa cống nhiều hay ít là tùy diện tích chỗ hở, tức là chiều rộng nhân chiều sâu. Giả sử gần giữa trưa, chiều rộng tiến đến $3$ mét và chiều sâu tiến đến $2$ mét. Diện tích có tiến đến $6$ mét vuông không?
 
-"Mà sổ thì chỉ tính nó. Trên sở chưa có ai hỏi đến hai cây trong này bao giờ." Nghe như ông hơi thương chúng.
+![Hình 5. Chỗ hở của cửa cống. Nếu cả hai cạnh hơi dài quá thì diện tích thừa ra hai dải và một góc nhỏ.](figs/05-vi.svg)
 
-![Hình 1. Hai căn phòng. Trong phòng lạnh, một cây bút viết nhánh bắc, một cây viết nhánh nam. Dây mang cả hai sang cây bút bên lò, và cây ấy viết tổng.](figs/1-rooms.svg)
+| Rộng | Sâu | Diện tích | Thừa |
+|---:|---:|---:|---:|
+| 3,1 | 2,1 | 6,51 | 0,51 |
+| 3,01 | 2,01 | 6,0501 | 0,0501 |
+| 3,001 | 2,001 | 6,005001 | 0,005001 |
 
-## Ngày bị cháy
+Nhìn hình thì thấy lý do. Phần thừa gồm một dải dài $2$, một dải dài $3$ và một cái góc. Hai dải giữ nguyên chiều dài, chỉ có bề dày tiến đến $0$. Vì thế diện tích của chúng cũng tiến đến $0$, còn cái góc thì mỏng cả hai chiều. Nếu một cạnh bị ngắn thì dải của nó thiếu đi chứ không thừa ra, nhưng vẫn mỏng như thế. Vậy ta cho mỗi mảnh một phần ba sai số, và ván cược thắng: **giới hạn của tích bằng tích các giới hạn**. Khi một thừa số là số cố định, chẳng hạn $7$, thì bảy lần một hàm số tiến đến bảy lần giới hạn của nó.
 
-Rồi ông Gelsoth kể vì sao hôm nay ông dậy từ trước sáu giờ. Ông trải một tờ giấy lên ghế dài, và ở giữa tờ giấy, quanh giờ trưa, có một cái lỗ. Không phải cái khe. Nó to bằng cái đĩa, và mép thì nâu.
+Với thương thì phải dè chừng hơn. Một bể $12$ mét khối được một dòng nước đổ đầy. Nếu dòng nước tiến đến $3$ mét khối mỗi phút thì thời gian tiến đến $\frac{12}3=4$ phút, và dòng nước có sai một chút cũng chẳng hại gì: $2{,}99$ thì mất khoảng $4{,}01$ phút. Nhưng khi dòng nước gần bằng $0$, vẫn chút sai ấy lại thành tai họa. Dòng $0{,}02$ cần $600$ phút, dòng $0{,}01$ cần $1200$ phút. Vì vậy **giới hạn của thương bằng thương các giới hạn, nếu giới hạn của mẫu khác $0$**. Với dòng nước $g$, thời gian lệch so với $4$ phút là
 
-"Tàn lửa đấy," ông nói. "Từ trong lò. Từ mười rưỡi đến hai giờ, mất sạch. Bà ấy mà nói trúng ngày này thì các cháu cứ việc hỏi hàng xóm hai bên. Có còn hàng xóm nào đâu."
+$$\frac{12}g-4=\frac{4\,(3-g)}g$$
 
-Nhưng ông còn hai tờ của phòng lạnh. Tàn lửa không bay đến đó. Alice áp chúng lên lớp băng ở cửa sổ, và trên cả hai tờ nét mực đều tử tế, chỉ có một cái khe. Nhánh bắc đi về một trăm năm mươi, từ cả hai phía. Nhánh nam đi về tám mươi tám.
+và trong một khoảng đủ nhỏ, $g$ luôn lớn hơn $1{,}5$, tức là hơn nửa giới hạn của nó. Khi ấy $\frac4g$ nhỏ hơn $\frac4{1{,}5}=\frac83$. Vậy độ lệch của thời gian nhỏ hơn $\frac83$ lần độ lệch $3-g$ của dòng nước, và cùng tiến đến $0$ với nó. Nếu giới hạn của mẫu là $0$ thì một nửa của nó cũng là $0$, và chẳng có gì giữ cho $\frac4g$ khỏi lớn lên. Còn khi tử cũng thay đổi, ta viết $\frac fg$ thành tích $f\cdot\frac1g$ rồi dùng quy tắc cho tích.
 
-"Hai trăm ba mươi tám," Oliver nói.
+Có mấy quy tắc này rồi, nhiều giới hạn chẳng cần thêm ván cược nào nữa. Khi $t$ tiến đến $2$, cứ cộng và nhân lên thì thấy $t^2+3t$ tiến đến $2^2+3\cdot2=10$. Đa thức nào cũng vậy: giới hạn tại một chỗ là giá trị ngay tại chỗ đó. Tại vô cực các quy tắc vẫn đúng. Trong $\dfrac{3t^2+t}{t^2+5}$, cả tử lẫn mẫu đều lớn lên mãi, nên trước hết ta chia cả hai cho $t^2$. Khi ấy tử là $3+\dfrac1t$, mẫu là $1+\dfrac5{t^2}$. Càng ra xa, $\dfrac1t$ và $\dfrac5{t^2}$ càng tiến đến $0$, nên giới hạn là $\dfrac31=3$.
 
-"Bà ấy sẽ hỏi: ai bảo thế?" ông Gelsoth nói. Ông bắt đầu thích câu này.
+## Không chia cho không là gì?
 
-"Vậy thì mình cá," Alice nói, "như hôm thứ Hai. Có điều em không có nét mực của tổng. Em có hai nét khác." Cô hà hơi vào hai bàn tay. "Anh nói gần bao nhiêu đi."
+Nếu tử và mẫu cùng tiến đến $0$ thì quy tắc im lặng. Oliver nghĩ $0/0$ hẳn phải bằng $1$, vì số nào chia cho chính mình cũng được $1$. Rồi cậu lại nghĩ nó phải bằng $0$, vì không có gì đem chia thì ai cũng chẳng được gì. Alice viết ra ba phân số, cả ba đều là $0/0$ tại $t=0$.
 
-"Một ngón tay," Oliver nói. "Hai xăng-ti-mét, cho cái tổng."
+| Tại | $t/t$ | $t^2/t$ | $t/t^2$ |
+|---|---:|---:|---:|
+| $t=0{,}1$ | 1 | 0,1 | 10 |
+| $t=0{,}01$ | 1 | 0,01 | 100 |
+| Tiến đến | 1 | 0 | không số nào |
 
-"Thế thì em cho nhánh bắc một ngón tay, nhánh nam một ngón tay. Nhánh bắc thì được bốn mươi phút. Nhánh nam dốc hơn nên chỉ được hai mươi tư. Vậy em nói hai mươi tư phút. Trong hai mươi tư phút ấy cả hai đều gần đến một ngón tay, cho nên..."
+Cậu đoán đúng cả hai lần, mỗi lần đúng cho một phân số khác. Vậy $0/0$ chưa phải là câu trả lời. Tử và mẫu đang chạy đua về $0$, muốn biết cuộc đua ra sao thì phải nhìn vào chính phân số ấy. Nhiều khi ta rút gọn được một thừa số chung. Trong $\dfrac{t^3-8}{t-2}$, tử bằng $0$ tại $t=2$, nên nó có thừa số $t-2$, và làm phép chia thì ra thừa số còn lại. Với $t\ne2$, ta có
 
-Cô dừng lại. Cô cũng không rõ vì sao.
+$$\frac{t^3-8}{t-2}=t^2+2t+4$$
 
-Bạn hãy tự xem trước đã, trước khi hai đứa xem. Nhánh bắc cách 150 chưa đến một ngón tay, nhánh nam cách 88 chưa đến một ngón tay. Tổng có thể cách 238 bao xa? Và nếu xa quá, thì Alice phải cho mỗi nhánh bao nhiêu để Oliver hết đường thắng?
+vì $(t-2)(t^2+2t+4)=t^3-8$. Vế phải tiến đến $4+4+4=12$, nên vế trái cũng thế, dù tại $t=2$ nó là $0/0$.
 
-Oliver đã cầm thước lên rồi. Lần này cậu chẳng ham thắng, cậu chỉ thấy rét và muốn cho xong. "Trước trưa hai mươi ba phút," cậu nói. "Nhánh bắc thấp hơn một xăng-ti-mét có lẻ. Nhánh nam thấp gần hai. Gộp lại là hơn ba. Em ra ngoài rồi."
+## Giữa hai bờ
 
-"Nhưng nhánh nào cũng ở trong mà!"
+Gặp sóng thì làm sao? Trên tờ giấy gây cãi nhau, mặt nước lên xuống giữa $230$ và $250$ càng lúc càng nhanh, và lúc trưa không có giới hạn. Một hôm khác, sóng đã mệt. Chúng vẫn dồn dập y như thế, nhưng trước giữa trưa $s$ giờ thì mặt nước không bao giờ cách $240$ quá $10s$ xen-ti-mét.
 
-"Nhánh nào cũng ở trong. Nhưng cả hai cùng trễ, lại trễ về một phía. Nó cộng lại." Cậu đặt bàn tay này trên bàn tay kia, mỗi bàn cách một ngón, và gộp lại là hai ngón. Rồi cậu nhìn hai bàn tay mình một lúc. Cậu bỏ một tay xuống và gập đôi ngón tay lại. "Nửa thôi," cậu nói. "Em có tất cả một ngón tay. Vậy cho mỗi nhánh nửa ngón thôi! Khi ấy hai nhánh cứ việc cùng trễ."
+![Hình 6. Sóng mệt giữa hai bờ thẳng. Hai bờ gặp nhau ở 240, sóng cũng đành phải về đó.](figs/06-vi.svg)
 
-Alice lại áp thước lên hai tờ giấy. Nửa ngón tay, một xăng-ti-mét. Nhánh bắc được hai mươi phút, nhánh nam được mười hai.
+Hãy kẻ hai đường $240-10s$ và $240+10s$. Đó là hai bờ của một con lạch cứ hẹp dần, còn đường cong là chiếc thuyền ở giữa. Khi hai bờ đã nằm trong dải của ván cược thì mọi thứ ở giữa cũng thế. Cả hai bờ tiến đến $240$, nên chiếc thuyền cũng phải đến đó, người lái có loạng choạng đến đâu cũng vậy. Đó là **quy tắc kẹp** (thường gọi là định lý kẹp): một hàm số nằm giữa hai hàm số có cùng giới hạn thì cũng có giới hạn ấy.
 
-"Và em lấy quãng ngắn hơn," cô nói, "vì quãng ấy thì nhánh nào cũng ổn. Mười hai phút."
+Một quy tắc họ hàng nói về thứ tự: nếu một đường không bao giờ nằm trên một đường khác, và cả hai đều có giới hạn, thì giới hạn thứ nhất không vượt quá giới hạn thứ hai.
 
-"Thế nếu anh nói nửa xăng-ti-mét?"
+## Cỗ máy bảo bằng 0
 
-"Thì mỗi nhánh được một phần tư, và em xem lại."
+Một mảnh vườn vuông rộng $1$ mét vuông, cạnh dài $1$ mét. Bây giờ diện tích tăng thêm một chút $x$, và cạnh trở thành $\sqrt{1+x}$. So với phần tăng $x$ của diện tích thì phần tăng của cạnh bằng mấy? Nó bằng
 
-"Thế nếu anh nói một sợi tóc?"
+$$\frac{\sqrt{1+x}-1}x$$
 
-"Thì mỗi nhánh được nửa sợi tóc." Cô cười, và tiếng cười đọng thành một đám mây con. "Anh nói gì cũng được. Lúc nào chúng nó cũng chia nhau. Hai cây kia mà đi về đâu đó thì cây thứ ba *phải* đi về tổng. Em chẳng cần nhìn nó."
+Tại $x=0$ đây là $0/0$. Ông Gelsoth có một cỗ máy tính bằng đồng, căn nào nó cũng làm tròn đến sáu chữ số thập phân. Oliver bấm vào những $x$ mỗi lúc một nhỏ.
 
-Ông Gelsoth ghi vào sổ, dưới ánh nến, tay đeo găng. *Nước lúc giữa trưa, 238.* Rồi ông viết thêm gì đó ngoài lề, và Oliver ghé qua tay ông mà đọc. *Cháy. Nhưng biết.*
+| $x$ | Căn do máy tính | Đáp số của máy | Đáp số theo dạng viết khác |
+|---:|---:|---:|---:|
+| 0,1 | 1,048809 | 0,488 | 0,488088 |
+| 0,001 | 1,000500 | 0,500 | 0,499875 |
+| 0,000003 | 1,000001 | 0,333 | 0,500000 |
+| 0,0000005 | 1,000000 | 0,000 | 0,500000 |
 
-![Hình 2. Nửa ngón tay cho nhánh bắc, nửa ngón tay cho nhánh nam, và một ngón tay cho tổng. Trong vòng mười hai phút hai nhánh ở yên trong dải hẹp của mình, nên tổng không ra khỏi dải rộng được.](figs/2-shares.svg)
+Ở dòng cuối, căn chỉ khác $1$ từ sau chữ số thập phân thứ sáu. Cỗ máy đã làm tròn mất chỗ khác nhau ấy, và nó trả lời là $0$.
 
-## Cái lưỡi gà bị long
+Giáo sư Abel cầm lấy tờ giấy, nhân cả tử lẫn mẫu với $\sqrt{1+x}+1$ rồi trả lại, chẳng nói một lời. Bây giờ tử là $(1+x)-1=x$, và $x$ được rút gọn:
 
-"Còn chiều ngược lại?" giáo sư hỏi. Ông cũng sang theo, quanh người quấn một tấm chăn. Không có Euclid, trông ông cứ như còn thiếu gì đó, nhưng Euclid mới thò một chân qua ngưỡng cửa đã rụt lại và ở luôn bên cái lò.
+$$\frac{\sqrt{1+x}-1}x=\frac1{\sqrt{1+x}+1}$$
 
-"Ngược thế nào ạ?" Oliver hỏi.
+Căn ấy luôn nằm giữa $1$ và $1+x$, số nào trong hai số lớn hơn cũng thế. Cả hai cùng tiến đến $1$, nên theo quy tắc kẹp căn cũng tiến đến $1$, và phân số tiến đến $\frac1{1+1}=\frac12$. Với mọi $x$ khác $0$, hai dạng viết cho cùng một số. Nhưng dạng thứ nhất bắt cỗ máy trừ hai số gần như bằng nhau, còn dạng thứ hai thì không.
 
-"Cháu biết hai cây kia nên cháu biết tổng. Giả sử ông đưa cháu xem một cái tổng đi êm về chỗ của nó. Cháu biết gì về hai cây kia?"
+## Con đường đã đi
 
-"Là chúng cũng êm," Alice nói ngay. "Không thì tổng lấy cái êm ở đâu ra ạ?"
+![Hình 7. Gặp một giới hạn ghép từ nhiều phần thì làm gì.](figs/07-vi.svg)
 
-Ông Gelsoth gãi sau tai. Rồi ông ra kệ, rút xuống ba tờ giấy buộc chung một sợi dây. Ông kể rằng ở chỗ con sông tách đôi có một cái lưỡi gà bằng gỗ nằm trong nước, và nó quyết định nhánh nào được bao nhiêu. Có mùa đông băng giật long nó ra, thế là cả ngày nó treo trên một cái bản lề mà đập qua đập lại.
+Chiếc thuyền cũng có một bài hát. Trong bài không nêu tên người lái, theo yêu cầu của chính anh ta.
 
-Trên tờ của nhánh bắc, nét mực trông như có ai đem cái cưa mới ra cưa thử. Càng gần trưa răng cưa càng sít. Trên tờ của nhánh nam cũng thế. Có sai cả đời thì cũng chẳng có hai người thiếc nào chịu đồng ý với nhau ở đó.
+::: {.verse}
+**Giữa hai bờ**
 
-Còn tờ thứ ba thì phẳng như khăn trải bàn. Hai trăm bốn mươi, suốt cả ngày, không có gì khác.
-
-"Sao lại thế được," Alice nói. Cô áp hai cái cưa chồng lên nhau trên cửa sổ. Và cô thấy. Chỗ cưa này có răng thì cưa kia có kẽ. "Lưỡi gà có làm ra nước đâu," cô nói chậm rãi. "Nó lấy của nhánh này bao nhiêu thì đưa cho nhánh kia bấy nhiêu."
-
-"Nên cây thứ ba chẳng hay biết gì," Oliver nói.
-
-"Ông ghi là *ngày êm*," ông Gelsoth nói. "Trong này thì nghe như hai con chó cắn nhau."
-
-![Hình 3. Hôm lưỡi gà bị long. Càng gần trưa hai nhánh càng nhảy loạn, nhưng nhánh này được bao nhiêu thì nhánh kia mất bấy nhiêu. Tổng là một đường thẳng.](figs/3-tongue.svg)
-
-## Mười hai giờ
-
-Lúc ấy khoảng mười một rưỡi. Ông Gelsoth đã sang bên kia cho thêm than vào lò để dùng giữa ngày, rồi quay lại và đóng cửa để hơi ấm ở nguyên chỗ của nó. Mọi người muốn làm một lần cho ra làm, làm cùng nhau. Họ muốn nhìn hai cây bút đi qua giờ trưa, và muốn biết tổng trước khi nhìn thấy nó.
-
-Thế là họ đứng đó, hai đứa trẻ và hai ông già, hơi thở bay lên đến tận mấy cái bánh xe. Cây bút bắc bò đến sợi dây đồng của nó và trèo qua. Cây bút nam cũng trèo qua sợi của mình. Cả hai xuống bên kia và viết tiếp đúng từ chỗ vừa dừng. Một trăm bốn mươi, từ bên trái và từ bên phải. Chín mươi sáu, từ bên trái và từ bên phải.
-
-"Hai trăm ba mươi sáu," Oliver nói. "Cháu cá cái nồi."
-
-Họ đứng thêm hơn nửa tiếng, vì Alice muốn bên phải cũng có một đoạn dài. Đến mười hai giờ bốn mươi thì cô không còn thấy ngón chân mình đâu nữa. Ông Gelsoth mở cửa sang phòng ấm.
-
-Đúng lúc ấy, cây bút bên lò tụt xuống.
-
-Nó không rơi hẳn. Nó tụt một chút thôi, chưa đến hai xăng-ti-mét trên giấy, kêu như có ai quẹt một que diêm. Rồi nó viết tiếp như không có chuyện gì. Euclid đi ngang phòng ra đón mọi người, vươn vai nửa trước, rồi vươn nửa sau, và muốn biết có cơm trưa không.
-
-Chẳng ai để ý đến Euclid. Mọi người nhìn cái trống.
-
-Bên trái sợi dây, nét mực đi về hai trăm ba mươi sáu, đúng như Oliver nói. Bên phải sợi dây, nó bắt đầu ở hai trăm bốn mươi tư. Nó chạy như thế suốt bốn mươi phút, cao hơn tám xăng-ti-mét, rồi mới đến cái bậc đi xuống.
-
-![Hình 4. Thứ Tư, từ mười một giờ đến một giờ. Hai nhánh đi êm qua giờ trưa. Cây bút bên lò nhảy lên tám lúc giữa trưa và tụt xuống lúc mười hai giờ bốn mươi. Nét chấm là tổng thật.](figs/4-jump.svg)
-
-"Nó nhảy," Oliver nói.
-
-"Bốn mươi năm," ông Gelsoth nói. Ông phải ngồi xuống. "Bốn mươi năm nay nó chưa nhảy lần nào."
-
-"Thế là con sông nhảy ạ?" Alice hỏi.
-
-"Không!" Oliver nói, nhanh đến nỗi nói xong cậu mới kịp nghĩ. "Không, không thể thế được. Mình *đứng* đó mà. Hai nhánh đều đi về chỗ của mình, cả hai nhánh, từ cả hai phía. Nếu giữa trưa con sông nhảy thì phải có một nhánh nhảy. Mà không nhánh nào nhảy thì tổng cũng không nhảy. Cả sáng nay mình làm mỗi chuyện ấy còn gì!"
-
-"Vậy thì cái này không phải là tổng," Alice nói và chỉ cái trống.
-
-Phải một lúc mọi người mới hiểu. Cây bút thứ ba chỉ biết cộng, ngoài ra không biết gì. Suốt bốn mươi phút nó đã cộng thêm một thứ không phải là nước.
-
-"Lúc ấy có ai trong này không?" giáo sư hỏi.
-
-"Không có ai," ông Gelsoth nói. "Chúng ta ở bên kia cả mà."
-
-::: {.play #two-shares}
-![](figs/play-still.svg)
-
-**Chia ngón tay.** Oliver nói tổng phải gần đến bao nhiêu. Bạn chia cho mỗi nhánh một phần, rồi nói từ phút nào trở vào. Nếu hai phần gộp lại to quá, cậu ấy sẽ tìm ra một lúc mà cả hai nhánh cùng trễ. Có một lượt thì hai nhánh chịu thua hẳn, còn tổng lại làm được. Bạn cũng có thể chơi bằng hai cây bút chì. Đặt chúng nối đuôi nhau trên bàn, hai người mỗi người đẩy một cây đi nhiều nhất một ngón tay, còn người thứ ba xem đầu cây thứ hai đi được bao xa.
+| Người lái thuyền chóng mặt
+|     Lượn phải rồi lượn trái.
+| Hai bờ im phăng phắc,
+|     Chỉ hẹp dần, hẹp mãi.
+|
+| Anh tưởng mình được chọn,
+|     Muốn đi đâu thì đâu.
+| Cuối lạch còn một chốn
+|     Nơi hai bờ gặp nhau.
 :::
+
+Ông Gelsoth điền nốt dòng thứ ba. Tối hôm đó ông tháo mấy sợi dây đồng ra lau. Trên tờ giấy của nhánh trái, chỗ dưới sợi dây không hề trống. Một chút mực còn ướt đã thấm vào dưới dây từ cả hai bên, và hai nét mực gặp nhau ở $140$. Số đáng ra phải đứng ở đó và số đang đứng ở đó là một. Một chỗ chẳng có gì trục trặc như thế thì gọi là gì?
 
 ## Bí mật toán học
 
-Giả sử $f(x)\to K$ và $g(x)\to L$ khi $x\to a$. Khi ấy
+> Cho $f(x)\to L$ và $g(x)\to M$ khi $x\to a$, hai hàm số có cùng tập xác định. Các quy tắc sau cũng đúng cho giới hạn một bên và giới hạn tại vô cực.
+>
+> **Tổng:** $f(x)+g(x)\to L+M$. **Nhân với một số:** $c\,f(x)\to c\,L$ với mọi số $c$.
+>
+> **Tích:** $f(x)\,g(x)\to L\,M$. **Thương:** $\dfrac{f(x)}{g(x)}\to\dfrac LM$, nếu $M\ne0$.
+>
+> **Kẹp:** nếu $f(x)\le h(x)\le g(x)$ ở gần $a$ và $L=M$ thì $h(x)\to L$.
+>
+> **Thứ tự:** nếu $f(x)\le g(x)$ ở gần $a$ thì $L\le M$.
+>
+> **Vì sao tổng đúng:** với $\varepsilon>0$, lấy $\delta=\min(\delta_1,\delta_2)$, trong đó $\delta_1$ làm cho $|f(x)-L|<\varepsilon/2$ và $\delta_2$ làm cho $|g(x)-M|<\varepsilon/2$. Khi đó
+>
+> $$\begin{gathered}|f(x)+g(x)-(L+M)|\\\le|f(x)-L|+|g(x)-M|<\tfrac\varepsilon2+\tfrac\varepsilon2=\varepsilon\end{gathered}$$
 
-$$f(x)+g(x)\to K+L,\qquad f(x)\cdot g(x)\to K\cdot L,\qquad \frac{f(x)}{g(x)}\to\frac KL\ \text{ nếu } L\ne0.$$
+Cách đọc các ký hiệu: $f(x)\to L$ khi $x\to a$ là cách viết gọn của $\lim\limits_{x\to a}f(x)=L$. Ký hiệu $\min(\delta_1,\delta_2)$ là số nhỏ hơn trong hai số. Ký hiệu $\le$ đọc là "nhỏ hơn hoặc bằng". "Ở gần $a$" nghĩa là trong một khoảng nào đó quanh $a$, không kể chính $a$. Với thương, ta chọn một khoảng mà trong đó $g(x)$ cách $0$ ít nhất $|M|/2$. Nhìn theo người đi bộ cũng thấy điều ấy: dọc theo mỗi lối đi, đây chính là các quy tắc của dãy số.
 
-Với tổng, lời chứng minh chính là việc Oliver làm với ngón tay của cậu. Tệ nhất thì các sai số cộng lại, nên $|f+g-(K+L)|\le|f-K|+|g-L|$. Hãy cho mỗi bên $\frac{\varepsilon}2$, và lấy số nhỏ hơn trong hai số $\delta$. Với tích và thương thì có đường ngắn hơn. Hãy sai một người thiếc đi. Những gì người ấy đọc được là hai dãy số, mà với dãy số thì ta đã biết các quy tắc này từ hồi có hai con thuyền ở Chương 2. Người đi bộ nào cũng thấy đúng, vậy hàm số cũng đúng.
+## Sổ tay của Alice
 
-Mấy chữ nhỏ ở cuối là quan trọng. Trong một thương, phần dưới không được đi về 0. Nếu cả hai phần cùng đi về 0 thì quy tắc không nói gì, và ta phải tự nhìn:
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Tổng | Hai nửa xen-ti-mét gộp thành một | Tìm giới hạn từ giới hạn của từng phần |
+| Không đi ngược | Cái cống: hai bước nhảy và một đường phẳng | Dè chừng một cái tổng đứng yên |
+| Tích | Hình chữ nhật có hai dải và một góc | Thấy vì sao độ lệch vẫn nhỏ |
+| Thương | Cái bể và dòng nước cạn dần | Biết khi nào phân số nguy hiểm |
+| $0/0$ | Tử và mẫu chạy đua về 0 | Biết rằng từ đây mới phải làm việc |
+| Kẹp | Chiếc thuyền trong con lạch hẹp dần | Xử lý một phần không có giới hạn |
 
-| $x$ | 1,9 | 1,99 | 2,01 | 2,1 |
-|---|---|---|---|---|
-| $\dfrac{x^3-8}{x-2}$ | 11,41 | 11,94 | 12,06 | 12,61 |
+## Thử nghĩ xem
 
-Ở đây $x^3-8=(x-2)(x^2+2x+4)$. Khi $x\ne2$ ta được phép rút gọn, và phần còn lại đi về 12. Phần lớn những cái lỗ kiểu $\frac00$ đều gỡ được như thế.
+1. Cây bút thứ tư cộng ba cây khác, cả ba đều có giới hạn. Ông Gelsoth nêu sai số $0{,}3$ xen-ti-mét cho tổng. Mỗi cây được chia bao nhiêu, và Alice nói khoảng nào?
+2. Lúc trưa, hàm số thứ nhất có giới hạn, hàm số thứ hai thì không. Tổng của chúng có thể có giới hạn không?
+3. Sóng mệt không bao giờ cách $240$ quá $10s$. Nếu người ta chỉ biết sóng nằm giữa $240-10s$ và $241+10s$ thì sao?
 
-Cũng có cách **kẹp**, như với những con thuyền. Nếu $g\le f\le h$ ở gần $a$, mà $g$ và $h$ cùng đi về một số $L$, thì $f$ phải đi theo chúng về đó. Cách này có ích ở những chỗ các quy tắc im lặng. Lấy $x\cdot\sin\frac1x$ ở chỗ 0. Thừa số thứ hai là tờ giấy cãi nhau, nó không có giới hạn, nên không dùng được quy tắc cho tích. Nhưng cả biểu thức nằm giữa $-|x|$ và $|x|$, và nó đi về 0.
-
-Cái bẫy hôm nay nằm ở đây. Các quy tắc đều mở đầu bằng "giả sử cả hai giới hạn tồn tại". Nếu bạn tách một tổng ra hai phần không có giới hạn, bạn không được nói rằng tổng cũng không có. Cái lưỡi gà bị long đã cho ta thấy điều ấy.
-
-## Câu đố
-
-1. Ở cùng một chỗ, $f$ đi về 4 và $g$ đi về 5. Vậy $f+g$, $f\cdot g$ và $\frac fg$ đi về đâu?
-2. Tại 5, $\frac{x^2-25}{x-5}$ đi về đâu? Bạn có được dùng quy tắc cho thương không?
-3. Có ba nhánh nhập vào nhau, và Oliver nói nửa xăng-ti-mét cho tổng của cả ba. Bạn cho mỗi nhánh bao nhiêu?
-
-::: answers
-**1.** Về 9, về 20 và về $\frac45$. **2.** Về 10. Chưa được dùng quy tắc ngay, vì phần dưới đi về 0. Khi $x\ne5$ thì công thức là $x+5$, và thế là dễ. **3.** Chẳng hạn mỗi nhánh một phần sáu xăng-ti-mét. Rồi lấy quãng ngắn nhất trong ba quãng thời gian. Không nhất thiết phải chia đều. Nhánh nào bồn chồn thì cho nó nhiều hơn.
+::: {.answers}
+**Lời giải.** 1. Chẳng hạn mỗi cây $0{,}1$ xen-ti-mét. Alice nói khoảng ngắn nhất trong ba khoảng. Chia cách khác cũng được, miễn là cộng lại không quá $0{,}3$. 2. Không. Nếu tổng có giới hạn thì theo các quy tắc, tổng trừ đi hàm số thứ nhất cũng có giới hạn. Nhưng tổng trừ đi hàm số thứ nhất chính là hàm số thứ hai. 3. Khi đó hai bờ tiến đến $240$ và $241$. Chiếc thuyền còn cả một xen-ti-mét để lượn, và quy tắc chỉ cho biết: nếu có giới hạn thì giới hạn nằm từ $240$ đến $241$.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Độ cao của hai nhánh sông không cộng lại thành độ cao của con sông. Thứ cộng được là lượng nước chảy, bao nhiêu lít trong một giây, và một trạm đo thật phải từ độ cao tính ra con số ấy trước đã. Trong ngôi nhà này, bút của mỗi nhánh viết ra phần mà nhánh ấy góp vào mực nước bên lò, và như thế thì phép cộng đúng.
+**Cỗ máy cộng các con sóng.** Thủy triều ở một bến cảng có thể viết thành tổng của nhiều con sóng đơn giản, có sóng do Mặt Trăng, có sóng do Mặt Trời. Từ cuối thế kỷ 19 đã có những cỗ máy làm phép cộng ấy. Mỗi con sóng có một bánh xe quay riêng, một dải dây duy nhất luồn trên luồn dưới tất cả các ròng rọc, và ở đầu dây có cây bút vẽ ra thủy triều. Một cỗ máy như thế ở Liverpool cộng được bốn mươi con sóng. Trong Thế chiến thứ hai, nó giúp dự báo thủy triều cho cuộc đổ bộ Normandy, ở một địa điểm mà người trông máy không được cho biết. Theo Arthur Doodson, người làm việc ở đó, mực nước tính ra sai không quá 1,5 xen-ti-mét. Bốn mươi bánh xe chia nhau một độ lệch bé như thế thì mỗi bánh chẳng được bao nhiêu.
 
-Dây cũng giãn, mà ở phòng ấm thì giãn nhiều hơn phòng lạnh. Vì vậy cây bút thứ ba thật lúc nào cũng sai một sợi tóc. Quy tắc hôm nay cho biết hai cây kia phải tốt đến đâu, nếu ta muốn cái tổng phải tốt.
-
-## Trên bến tàu
-
-Hai đứa treo ba tờ giấy của ngày hôm ấy cạnh nhau bên cửa sổ, rồi treo chồng lên nhau để thấy cả ba nét một lúc. Hai nét êm. Nét thứ ba có một cái bậc, và lấy tay xoa thế nào cũng không mất. Bên ngoài trời tối dần, và trên sườn núi ngọn đèn trong căn lều sáng lên, nhỏ và vàng. Ông Gelsoth ghi lại. Tay ông không được vững lắm.
-
-::: verse
-| Hai cây bút rét trong phòng,
-| suốt ngày chẳng nói lấy lòng một câu.
-| Cây bên lò sưởi từ lâu
-| nghe hai bạn viết, trước sau cộng đều.
-| Một lên, một xuống bao nhiêu,
-| nó nào có biết, vẽ liều đường ngang.
-| Hôm nay hai bạn nhẹ nhàng,
-| vậy ai lay bút vội vàng nhảy lên?
-:::
-
-"Sổ chỉ tính cây thứ ba," ông Gelsoth nói. "Bà ấy sẽ thấy một bước nhảy. Bà ấy sẽ bảo: ông Gelsoth, sông không biết nhảy. Hoặc là có người vặn tay quay trên hồ, hoặc là ông bịa ra."
-
-"Thế ai vặn được tay quay ạ?" Alice hỏi.
-
-Ông không trả lời. Ông đưa tay lên cổ áo, chỗ có sợi dây. Chìa khóa thì chỉ có một chiếc.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Đến mà xem · Bảy tấn biết làm phép cộng**
-
-Hồi chưa có máy tính điện tử, người ta dùng máy để cộng thủy triều. Mỗi phần của thủy triều, phần do Mặt Trăng, phần do Mặt Trời và cứ thế, có một bánh xe chạy lên chạy xuống. Một dải kim loại dài luồn dưới rồi vắt trên tất cả các bánh xe, và ở đầu dải có một cây bút vẽ ra tổng. William Thomson thiết kế chiếc đầu tiên, và hãng của Alexander Légé đóng nó vào năm 1872 và 1873. Máy có mười phần. Chiếc lớn nhất có 62 phần và nặng bảy tấn. Heinrich Rauschelbach thiết kế nó, và nó đứng ở bảo tàng Deutsches Museum, thành phố München.
-
-*Nguồn: P. L. Woodworth, Tide prediction machines at the Liverpool Tidal Institute, History of Geo- and Space Sciences 11, 2020.*
-:::
-
-::: card
-**Chuyện xảy ra thế nào? · Thủy triều của một bãi biển không tên**
-
-Trong Thế chiến thứ hai, Arthur Doodson tính thủy triều bằng hai cỗ máy như thế ở gần Liverpool. Cho cuộc đổ bộ của quân Đồng minh năm 1944, ông chỉ nhận được vài con số thô của một nơi, và không ai cho ông biết đó là nơi nào. Ông đưa chúng vào máy rồi đọc cái tổng. Bãi biển ấy nằm ở Normandie. Tháng 7 năm 1944, vài tuần sau cuộc đổ bộ, ông kể với một tờ báo ở Liverpool rằng những cỗ máy ấy đã quan trọng đến thế nào.
-
-*Nguồn: P. L. Woodworth, cũng bài ấy, 2020, phần về dự báo thủy triều cho ngày đổ bộ.*
-:::
-
-::: links
-**Truyện sau:** 5.4, *Nhích ở đây, nhích ở kia*. Oliver mượn một đôi ủng và ra vặn tay quay.
-
-**Quay lại:** 2.4, *Hai con thuyền chung một dây*. Ở đó hai con thuyền chia nhau một sai số. Ở đây hai nhánh sông chia nhau.
-
-**Bưu thiếp từ ga C6** (Xử lý tín hiệu): *"Alice thân mến, chỗ chúng tôi thì ngược lại. Chúng tôi nhận một nét mực và phải tìm xem những cây bút nào đã viết ra nó. Tuần trước có chín cây, trong đó hai cây ngủ gật. Edmund & Sons, chi nhánh Tiếng Ồn."*
-
-**Trong Math3 Handbook:** N1, mục 5.3, mệnh đề `prop:cont-limit-algebra` và `prop:cont-squeeze`, ví dụ `ex:cont-limit-algebra`, chỗ dễ nhầm `pit:cont-limit-rules-need-limits`.
-:::
+*Nguồn: P. L. Woodworth, "Tide prediction machines at the Liverpool Tidal Institute", History of Geo- and Space Sciences 11 (2020).*

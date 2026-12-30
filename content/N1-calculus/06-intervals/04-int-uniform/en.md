@@ -1,261 +1,201 @@
 ---
 title: One Rope Length for the Whole Slope
+form: 2
+quote: "We sell one length to each customer. Which length it is to be, the customer has to know."
+by: "The rope shop, in answer to three letters"
 ---
 
-::: sofar
-**The story so far.** A hut lies below the snow at exactly a thousand metres, and its lamp has oil until Saturday. It must be between pole 16 and pole 32 of the path, but both poles are lower than that. If there is a hump between them, is it high enough? On Wednesday they showed with crumbs of bread that the hump has a highest point, and then they did not find it in the fog. A saucer of water told them which way it went up, but not by how much.
+The order form had twelve boxes, and Imsoll had filled in eleven of them. They were about his name and his street. In the twelfth stood "Length", and under it in small print: "One length per order."
+
+Imsoll wanted the rope for height signs. A walker who knows his height can find his place on the map, even when he cannot see his feet. So each sign shall bear the height of the place where it stands, and the signs stand one rope apart: a sign, one rope of path, a sign, one rope of path. The number on the last sign that he has passed must differ from his own height by less than 10 metres, and this *everywhere*.
+
+## Each place has its own rope
+
+It is the path of tale 6.1, from 800 metres at the bridge to 1,300 metres at the chapel. Alice looked at one place first. She called a rope *good* at this place if each point of the path that is less than one rope away differs in height by less than 10 metres. Then she wrote down the longest good rope at four places.
+
+| Place (m from the bridge) | What the path does there | Longest good rope |
+|---:|---|---:|
+| 1300 | The top of the hump, almost level | 133 m |
+| 1600 | Goes down, 7 m on 50 m | 71 m |
+| 2200 | Goes up, and soon more steeply | 45 m |
+| 2800 | Goes up, 16 m on 50 m | 31.25 m |
+
+This is the bet of Chapter 5 with a rope in it. An error is named, here 10 metres, and the answer is a stretch around the place in which the height stays within the error. Because the path has no jump, each place has a good rope. But the ropes are not the same.
+
+![Figure 1. Three places of the path, drawn to the same scale. Each box is 10 metres up and down from the place, and it is as wide as the longest good rope allows.](figs/01-en.svg)
+
+The form wants one rope for all. On this path that is easy. A shorter rope than the longest good one is good too, so the steepest place decides. The path is nowhere steeper than 16 metres on 50, and on such a piece you need 31.25 metres to gain 10. So a rope of 30 metres is good at every place at the same time, and 107 signs are enough. Imsoll wrote a neat "30" in the box, and on the back he ordered 107 boards.
+
+The shop counted in centimetres.
+
+## The fence
+
+The rope that came by post was as long as a ruler. The boards were 30 centimetres wide. Imsoll was surprised, but he did one thing after the other. He set a sign, laid the rope, set a sign, laid the rope, and each board touched the one before it. By noon he had a fence of 32 metres. The first seventeen boards all said "800 m". The last one said "803 m".
+
+![Figure 2. The first boards of the row. Each number is right, and each board touches the next.](figs/02-en.svg)
+
+No sign was wrong, and the rope was good at every place. A shorter rope is never worse for the error. It only costs more signs, and here they were used up when the path had hardly begun.
+
+::: {.verse}
+**The Fence**
+
+| The rope they sent was one foot long.
+|     He laid it, set a sign,
+| And laid it, set a sign, and so
+|     He built a wooden line.
+|
+| "Eight hundred metres," said the first.
+|     The second said the same.
+| The third, the fourth, the fifth agreed,
+|     And nobody to blame.
+|
+| A goat came by and read the row,
+|     As goats have time to do.
+| It knew its height at every step,
+|     And could not wander through.
 :::
 
-The staff was four metres long, and the room was three.
+The next day Imsoll pulled all the boards out again and laid the little rope a hundred times for each sign.
 
-They had made it in the night, out of two bed boards, with a line for each centimetre. Now it did not go round the corner. At last they pushed it out of the window, and Oliver put his head out after it. The fog was gone. The snow lay there, blue and hard, and down on the other side one heard the mill. It seemed to be in a hurry.
+## A wall that asks for less and less
 
-"That's the first thing today that's too long," said the professor. He said it only because of the window.
+Then Professor Abel asked for signs as well, for his wall on the napkin from tale 6.3. It is $100/x$ metres high at $x$ kilometres from its end, the end itself is missing, and there is no jump anywhere. Again the error shall be less than 10 metres.
 
-## How much lower
+| Distance from the end | Height there | Longest good rope |
+|---:|---:|---:|
+| 1 km | 100 m | 91 m |
+| 0.5 km | 200 m | 24 m |
+| 0.3 km | 333 m | 8.7 m |
+| 0.1 km | 1,000 m | 1 m |
+| 0.01 km | 10,000 m | 1 cm |
 
-"It goes like this," said Oliver outside. He lay down in the snow on his stomach. In front of his nose stood the saucer, filled to the brim. "I look along the water. The water is level, so my look is level too. Alice stands further down with the staff. Where my look meets the staff, there's a number, and that's how much lower she stands."
+Again each place has a good rope. (Stand at $a$ kilometres and go $d$ kilometres toward the end, until you are 10 metres higher: $\frac{100}{a-d}=\frac{100}{a}+10$. This gives $d=\frac{a^2}{10+a}$, and so the table was made.) But nearer to the end there is always a place that needs a still shorter one. On the path of the hut you can take the smallest of all ropes. Here there is no smallest. The ropes go down toward 0, and with a rope of length 0 you do not get from sign to sign.
 
-"And how far down shall I go?" asked Alice.
+![Figure 3. The longest good rope at each place. On the path of the hut, which is made of straight pieces, the line has corners, but it never falls below 31.25 metres. On the wall it goes down toward 0 at the missing end.](figs/03-en.svg)
 
-"As far as the rope. We always need the same distance, or we don't know afterwards which place the number belongs to."
+## Who speaks first
 
-The guide had a rope that went exactly from pole to pole, thirty-two metres. Alice took one end and went down with the staff. When the rope was tight, she stood the staff up and shouted.
+So there are two games, and they differ only in the order. In both, Oliver names an error first.
 
-Oliver looked along the water. He saw the other side of the valley.
+In the first game Oliver then names a place, and *after* that Alice cuts her rope. On the wall she wins each time.
 
-"Higher!" he called.
+In the second game Alice has to cut her rope at once, and only *after* that does Oliver name a place. This is the game of the order form. If Alice can win it for each error, the function is called **uniformly continuous**. "Uniform" means that one and the same rope serves everywhere. On the path of the hut Alice wins the second game too. On the wall she loses.
 
-"It doesn't get any higher!" called Alice. "It's four metres!"
+The order matters outside of mathematics as well. "For each door there is a key" is true in every decent town. "There is one key for all doors" would be a matter for the police.
 
-His look went by ten metres above the top of the staff. So they folded the rope in the middle, and Alice came up again as far as sixteen metres. The look went by three metres above her. They folded once more. With eight metres Oliver saw red wood and a line.
+How does Oliver win on the wall, whatever Alice cuts? He sends two walkers. They come nearer and nearer together, but their heights do not:
 
-"Three metres and fifty!" he shouted.
+| $n$ | First walker, $\frac1n$ km | Second walker, $\frac{1}{n+1}$ km | Apart on the ground | Apart in height |
+|---:|---:|---:|---:|---:|
+| 1 | 1,000 m | 500 m | 500 m | 100 m |
+| 10 | 100 m | 90.9 m | 9.1 m | 100 m |
+| 32 | 31.25 m | 30.30 m | 0.95 m | 100 m |
+| 100 | 10 m | 9.90 m | 0.10 m | 100 m |
 
-They were so pleased about it that they danced a little, as well as this can be done with a staff of four metres.
+The heights are $100n$ and $100(n+1)$ metres, so they differ by exactly 100 metres in each row. If Alice cuts a rope of 1 metre, Oliver takes row 32. If she cuts 1 centimetre, he takes row 316. So no rope is good for the whole wall. Two walkers who come together on the ground, but not in height, prove that there is no rope.
 
-![Figure 1. The look along the water is level. With the long rope it goes by above the staff. With the short one it meets a number.](figs/1-staff.svg)
+![Figure 4. Three pairs of walkers on the wall. The steps up are all 100 metres, but the steps to the side become shorter and shorter.](figs/04-en.svg)
 
-Imsoll had not danced. "It's steeper further down," he said. "From pole fifty-two to pole fifty-nine. My knees know that piece."
+## Steep is not the same as bad
 
-"Then we fold once more there," said Oliver.
+It looks as if the steepness were guilty. But look at the height $\sqrt x$, for $x$ from 0 to 1. At 0 it goes up vertically, and no number says how steep it is there. Still, one rope is enough. Two roots are never negative, so their difference is not larger than their sum. If we replace one factor by the sum, the product cannot become smaller:
 
-"And if there's a place that's steeper still?"
+$$(\sqrt x-\sqrt y)^2\le|\sqrt x-\sqrt y|\,(\sqrt x+\sqrt y)=|x-y|$$
 
-"Then once more." Oliver was still smiling, but he smiled more slowly. He looked at the rope. "And then once more," he said.
+If the numbers are less than 0.01 apart, the roots are less than 0.1 apart. For the error 0.1 the rope 0.01 is good everywhere, and for the error $\varepsilon$ the rope $\varepsilon^2$. The slope is steep only for a short way, and on this way it gains little height.
 
-## The rope of the grandfather
+Now take the height $x^2$ for all $x$ from 0 on. It has no wall, and at each place its steepness can be measured. But at 100 and 100.01 two walkers differ in height by 2.0001, and at 1,000 and 1,000.001 again by more than 2. Far out each rope is too long.
 
-"My grandfather measured the Ice Wall," said Imsoll. "He folded too."
+Is the missing end guilty, then? Not always. A slope that climbs evenly for ever, 1 metre on each 10, has no end either. There a rope of 100 metres is good for the error 10, at every place.
 
-They sat down on the staff. The guide drew it in the snow with one finger: a path that goes up to a wall, and the nearer it comes to the wall, the steeper it gets.
+![Figure 5. Equal boxes on each slope. On the left the curve leaves each box through its sides, even at 0. On the right, far out, it leaves through the top and the bottom.](figs/05-en.svg)
 
-"He only had a short staff with him, half a metre. When he was eighty-five centimetres from the wall, he needed a rope of twenty-five centimetres. That went well. When he was half a metre from it, he needed ten centimetres. At thirty centimetres from it, not quite four."
+So the steepness does not decide it. Both ends together are *enough*: without a jump, each path of this kind has its one rope. But they are not *necessary*, as the even slope shows. If an end is missing, you have to look.
 
-"But he found one each time?" asked Alice.
+## Why both ends are enough
 
-"Each time. At each place there's a rope that's right. And right beside it, nearer to the wall, there was a place where it was too long." He rubbed the drawing out with his glove. "He folded for thirty years. In the end one couldn't see the rope any more. He said that it was still too long."
+Take a path with both its ends and without a jump, and suppose that *no* rope is good for the error 10 metres.
 
-![Figure 2. In front of the Ice Wall each place has its own rope, in red. The nearer the place is to the wall, the shorter the rope must be, and no rope is short enough for all of them.](figs/2-wall.svg)
+The rope of 1 metre fails, so there are two walkers less than 1 metre apart, with heights that differ by 10 metres or more. The rope of half a metre fails too, and there is a pair for it, and so on: pair number $n$ stands less than $\frac1n$ of a metre apart, and its heights still differ by 10 metres or more. So there is an endless list of bad pairs.
 
-"One moment, please," said somebody.
+In tale 6.3 endless pebbles on such a path had to crowd at some place $c$. So do the first walkers of infinitely many pairs. Their partners have to come along, because they stand less and less far from them. And $c$ is on the path, because the path has both its ends.
 
-A small sledge had stopped at the planks. A gentleman in a fur coat sat on it, and beside him stood a suitcase that was bigger than he was. On the suitcase it said *Edmund & Sons, Ropes Made to Measure*. Euclid was already lying on the fur coat.
+But at $c$ the path has no jump, so $c$ has a rope of its own. Name an error of 5 metres. There is a stretch around $c$ in which each height differs from the height at $c$ by less than 5 metres. Among the pairs that crowd at $c$ there is one, far down the list, that stands in this stretch with all four boots. Then the first walker is less than 5 metres from the height at $c$, and so is the second. So the two differ from one another by less than 10 metres. But they are a bad pair. That cannot be, and so there is a rope that is good everywhere.
 
-"I could not help hearing it," said Edmund. "The lady and the gentlemen need ropes. At each place another one, and at each place the right one. That's just what we do. Two crowns each." He opened a book. "May I have the places?"
+![Figure 6. A late pair near $c$. Both walkers are inside the band of 5 metres up and down, so their heights cannot differ by 10.](figs/06-en.svg)
 
-"Which places?" asked Oliver.
+The proof works for each error in the same way, with half of the error at $c$. It also shows where Oliver's pairs go when he wins. On the wall they crowd at the end that is missing, and on the endless $x^2$ they walk away and do not crowd at all.
 
-"All of them."
+## What one rope is good for
 
-Oliver thought about it. It was not a bad offer. At each place the path had no step. So if one only went near enough, the staff was long enough. For each place there *was* a rope, about that there was no doubt at all. "How many is that?" he asked.
+Somebody wants to print a table of $x^2$ for $x$ from 0 to 1, and each reader shall take the nearest entry and be wrong by less than 0.01. How many entries? For two different numbers of this piece we have $|x^2-y^2|=(x+y)|x-y|<2|x-y|$. So it is enough if the nearest entry is at most 0.005 away. That is so if the entries go in steps of 0.01, and 101 entries serve all readers.
 
-"We never ask that," said Edmund and licked his pencil.
+With one rope a finite list can replace an endless curve, and you know beforehand how large the error can be. In Chapter 10 we shall cut an area under a curve into thin strips and treat each strip as if its top were level. One rope for all strips allows it.
 
-"And what's the shortest one that you've got in there?" asked Alice.
+## The road so far
 
-"My dear young lady," said Edmund warmly, "we always have a shorter one."
+![Figure 7. From the order form to the pairs that crowd. The last box is what the theorem does not tell.](figs/07-en.svg)
 
-Nobody said a word. The mill hurried along on its side of the mountain.
+On the back of the order form Alice wrote:
 
-"That's it," said Oliver in a small voice. "That's what I'm afraid of. We can't see how steep it is *before* we measure. So we need one length, and it has to be right everywhere. For each place there's one, but there are places without end. What if one needs eight metres, and the next one four, and somewhere there's one that needs a hair, and beside it one that needs half a hair? Then we fold until Saturday."
+::: {.verse}
+**Who Goes First**
 
-Can that happen on this path? It has two ends, and it has no step. At each place some rope is right. Is there then one rope that is right at all places? Look at the Ice Wall once more, and at the crumbs of yesterday, before you read on.
-
-## Always a shorter one
-
-Alice had stood up. She walked to and fro on the staff, one foot in front of the other.
-
-"Let's say that you never stop," she said. "Eight metres are too long somewhere. Good, I put a crumb there. Then you fold. Four metres are too long somewhere too. I put a crumb there. Two metres, a crumb. One metre, a crumb. And so on. You never stop, so I've got crumbs without end."
-
-"And then they crowd," said Oliver, "because the path has two ends."
-
-"They crowd. And at the place where they crowd, there's path. We know that since yesterday." She had arrived at the end of the staff and turned round. "Mr Edmund, have you got a rope for that place?"
-
-"For each place, miss."
-
-"One for a staff of *two* metres?"
-
-"For each place and each staff."
-
-"Then please lay it down there. On both sides of the place. So as far as your rope goes, to the left and to the right, nothing is more than two metres above that place, and nothing is more than two metres below it. Is that right?"
-
-"We guarantee it," said Edmund.
-
-"And how long is it?"
-
-"That depends. Perhaps like my arm. Perhaps like my finger."
-
-"That's all the same to me. It has a length." She jumped down from the staff. "Because now come my crumbs! They crowd just there. And the ropes that belong to them have been folded so often that they're much shorter than your finger. So there's a crumb where the whole folded rope lies inside of your piece, with both ends. The one end is at most two metres higher than the place. The other end is at most two metres lower. How much is there between them?"
-
-"At most four," said Oliver.
-
-"And how long is the staff?"
-
-"Four." He looked at her. "Then the rope is *right* there. But you've put a crumb there because it's *too long*."
-
-"So there's no such crumb," said Alice. "So I can't go on for ever. So you *do* stop folding, some time."
-
-![Figure 3. At the place where the crumbs crowd, nothing within the gold piece is more than two metres higher or lower. A rope that has been folded often enough lies inside of it with both its ends. So the staff of four metres is enough.](figs/3-crowd.svg)
-
-Imsoll looked at the place in the snow where the Ice Wall had been. "And my grandfather?" he asked.
-
-"His crumbs crowded at the wall," said Oliver. "But the wall isn't on the path. No rope was ever right *there*, not even one of Mr Edmund's."
-
-The guide nodded for a long time. "He'd have liked to know that," he said. "Thirty years earlier."
-
-Edmund had shut his book. "One," he said. "For the whole slope. One *single* rope." He looked at the suitcase as if somebody in it had died. "And I suppose that you've already got it."
-
-"We only have to fold it," said Alice kindly.
-
-He took two crowns for the half hour, because they had sat on his advice. Then he drove off, and it was not possible to get Euclid down from the fur coat before the first bend.
-
-## Sixty-four times
-
-"But that tells us only *that* we'll stop," said Oliver. "Not when."
-
-"Then we try it where it's worst," said Imsoll. He went in front, to the piece between pole 52 and pole 59. There they stretched the eight metres. Oliver lay down, looked along the water and held his breath.
-
-"Four metres," he said. "Exactly. The last line on the staff."
-
-"And if there's a worse place somewhere, we fold once more," said Alice, "and it doesn't matter to me at all."
-
-They began at pole 32, for its height was in Oliver's book since Sunday: 993. From there they measured back towards pole 16, always eight metres and then eight metres. Whoever stood higher had the saucer. Whoever stood lower had the staff. The guide wrote down the numbers. One of them took three minutes.
-
-It went up. It went up twenty-four times, a little more or a little less each time. The twenty-fifth time the staff and the saucer had to change places, and it was half a metre down.
-
-Imsoll stopped writing. They stood at pole 26. Yesterday this had happened to him seven times.
-
-"Yesterday we'd have said that this is it," said Oliver. "Today we go on."
-
-They went on, and it went down. It went down again. It went down forty times in all, one after the other, and then the guide knocked the snow off a pole, and there was the brass nail. *952.*
-
-Alice added the numbers that went up, and Oliver added the ones that went down. They did it on their knees, with the book between them.
-
-"Thirty-three up," said Alice. "That makes a thousand and twenty-six."
-
-"Seventy-four down," said Oliver. He took it away, and then he took it away once more. Then he put his mitten beside the nail and said nothing, and all of them could see it. *952.*
-
-It was only a saucer from the kitchen. They had carried it over half a kilometre of snow, and it had come out at the right nail.
-
-"A thousand and twenty-six," said the guide. "Is that over a thousand?"
-
-"By twenty-six metres," said Oliver.
-
-"And nothing's higher. Between this pole and that one."
-
-"No. It's in your book."
-
-It was already getting dark when they came back to pole 26. Imsoll unfolded the flag. He pushed the pole in with both arms and stepped back. This time nobody walked on to look whether it went up again somewhere.
-
-![Figure 4. The sixty-four numbers of the grey book, one bar for each. Twenty-four go up and forty go down. The flag stands where up changes into down.](figs/4-bars.svg)
-
-::: {.play #rope-length}
-![](figs/play-still.svg)
-
-**One rope for all places.** Choose a slope and fold the rope as often as you like. Then Edmund looks for a place where your rope is too long. On which slopes can you win against him? On paper you draw a slope from the left edge to the right edge without lifting the pencil. Cut a strip of paper as wide as the staff is long. Then fold a thread until it never sticks out of the strip above or below, wherever you put it on the line.
+| If you must name the place, and then
+| I cut the rope, I win again,
+| For where a path has got no jump
+| Each place has rope, each dip, each hump.
+| But if I have to cut it first
+| And you may look where it is worst,
+| I'm safe on paths with both their ends.
+| But by the wall I'm lost, my friends:
+| You step up to it, very near,
+| And every rope's too long, I fear.
 :::
+
+On Saturday the fog came, so thick that the signs were needed at once. Somebody shouted from below. It was Professor Abel, who had come to look at the signs and had walked past all of them. But he had the height glass. "I am at one thousand metres!" he called. "Exactly! Bring soup!" Imsoll took the pot, and at the door he stood still. The glass gives a height to each place. Does it also give a place to each height? That is the next story.
 
 ## The mathematical secret
 
-Continuous means: at each place $x$ there is a length $\delta$ that is right for the staff $\varepsilon$. The length may depend on the place. This is the suitcase of Edmund. The rope of Alice can do more:
+> **Uniformly continuous.** A function $f$ is uniformly continuous on a set $D$ if for each $\varepsilon>0$ there is a $\delta>0$ such that $|f(x)-f(y)|<\varepsilon$ for all $x,y\in D$ with $|x-y|<\delta$.
+>
+> **How to show that it is not.** Find an $\varepsilon>0$ and points $x_n,y_n\in D$ with $x_n-y_n\to0$ and $|f(x_n)-f(y_n)|\ge\varepsilon$ for all $n$.
+>
+> **Theorem of Heine and Cantor.** If $f$ is continuous on a closed interval $[a,b]$, then $f$ is uniformly continuous on $[a,b]$.
 
-> A function $f$ is **uniformly continuous** if for each $\varepsilon>0$ there is one $\delta>0$ so that $|f(x)-f(y)|<\varepsilon$ holds for *all* places $x$ and $y$ that are less than $\delta$ apart.
+How to read the signs: $\varepsilon$, read "epsilon", is the error that is named. $\delta$, read "delta", is the rope. $D$ is the set on which the function has its values, here the path. In the first definition $\delta$ comes before $x$ and $y$, so it may depend on $\varepsilon$ and on nothing else. For plain continuity the order is: for each place $x$ and each $\varepsilon$ there is a $\delta$. There $\delta$ may depend on $x$ too.
 
-Only the order of the words is different. "For each place there is a rope" is not the same as "there is a rope for each place". For each person there is a shoe that fits.
+A function that is uniformly continuous is also continuous: a rope that is good everywhere is good at each single place. The other way round is only true with a condition on the path, and the closed interval is such a condition.
 
-> **The Heine-Cantor theorem.** A continuous function on a closed interval $[a,b]$ is uniformly continuous.
+One warning. For $x^2$ from $-R$ to $R$ the rope $\frac{\varepsilon}{2R}$ is good. So $x^2$ is uniformly continuous on each of these pieces, however large $R$ is. It does not follow that it is so on the whole line, which is made of all these pieces. The ropes $\frac{\varepsilon}{2R}$ go to 0.
 
-The proof is the crumbs of Alice. If no $\delta$ is right, then not even $\frac1n$ is. So for each $n$ there are two places $x_n$ and $y_n$, less than $\frac1n$ apart, with $|f(x_n)-f(y_n)|\ge\varepsilon$. Some of the $x_n$ crowd at a place $c$ of $[a,b]$, and the $y_n$ that belong to them crowd there too. But $f$ is continuous at $c$. So $f(x_n)$ and $f(y_n)$ both come as near to $f(c)$ as you like, and they cannot stay $\varepsilon$ apart from each other.
+## Alice's notebook
 
-In front of the Ice Wall the height is $\frac1x$ for $0<x\le1$. At the places $\frac1n$ and $\frac1{n+1}$ the heights are $n$ and $n+1$, always one metre apart, and the two places come together. So no $\delta$ is right for a staff of half a metre. The end at 0 is missing. A slope without a second end can fail too, as $x^2$ does on the whole line: it gets steeper and steeper.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Continuous | First the place, then the rope | Know the function near one place |
+| Uniformly continuous | The order form with one box | One rope for all places at once |
+| Shorter is good too | The fence with "800 m" on it | Take the smallest rope, if there is one |
+| Two walkers | Almost together on the ground, 100 m apart in height | Prove that there is no rope |
+| Steep is not bad | $\sqrt x$ at 0 | Do not judge by the look of the curve |
+| Heine and Cantor | Bad pairs crowd at a place that has a rope | On $[a,b]$, continuous is enough |
 
-What is it good for? Whoever has measured each eight metres knows the whole path. Between two places in the list nothing can happen that is more than a staff away from them. In Chapter 10 areas will be measured in this way.
+## Think about it
 
-## Puzzles
+1. Find one rope for $x^3$ from $-1$ to 1 and the error 0.03. Here $x^3-y^3=(x-y)(x^2+xy+y^2)$ helps.
+2. Professor Abel gives up the last ten metres of his wall. It now goes from 0.01 kilometres to 1 kilometre, with both ends. Is there one rope for the error 10 metres?
+3. Alice's proof says that there is a good rope for each path with both ends and no jump. Can Imsoll read from it which number to write in the box?
 
-1. A slope has the height $x^2$ at the place $x$, from $x=0$ to $x=1$. Show that a rope of length $0.05$ never has more than $0.1$ between the heights of its two ends.
-2. Now the same slope goes on for ever. How much does the rope of length $0.05$ rise if it begins at $x=100$? Is there one rope for the whole slope and the staff $0.1$?
-3. A slope with the height $\sqrt x$ from 0 to 1 starts at the bottom as steep as a wall. Must there be one rope for all places all the same? Try the rope $0.01$. Where does it rise the most?
-
-::: answers
-**1.** $|x^2-y^2|=(x+y)\,|x-y|$, and $x+y$ is at most 2. So the difference is at most $2\cdot0.05=0.1$. **2.** $100.05^2-100^2=10.0025$. That is a hundred times too much. A shorter rope helps only here, because further out it is steeper still. So there is no rope for the whole slope. **3.** Yes, because the function is continuous and both ends belong to it. The rope rises the most at the very bottom, from 0 to $\sqrt{0.01}=0.1$. For a staff $\varepsilon$ the rope $\varepsilon^2$ is right. So steep alone is no harm. Steep without an end is.
+::: {.answers}
+**Answers.** 1. From $-1$ to 1 each of the three parts $x^2$, $xy$, $y^2$ is at most 1. So $|x^3-y^3|\le3|x-y|$, and the rope 0.01 is good everywhere. 2. Yes. The wall has no jump and now has both its ends. The worst place is the new end, and there the longest good rope is a little shorter than 10 millimetres. A rope of 9 millimetres is good everywhere, but it costs more than 100,000 signs. 3. No. The proof only shows that it cannot be true that all ropes fail. To find the number he must know more, for example how steep the path is at most.
 :::
 
-## Where the story is not quite true
+## History notes
 
-A look along a saucer is good to a few centimetres and not to one, and over sixty-four times this adds up. People who do it for a living use a telescope and measure everything twice. The rope lies on the slope and not level, so eight metres of rope are a little less on the map. We have left this out, and also that snow does not lie equally deep everywhere. And that eight metres are right for the whole path was only tried at one place. The theorem says that the folding ends. It does not say after how many times.
+**Said early, printed late.** The theorem has the names of Heine and Cantor. Eduard Heine, a professor in Halle, proved it in print in 1872. But Peter Gustav Lejeune Dirichlet had already proved it in his lectures. One history gives the year 1852 for these lectures. Another gives 1862, and this must be a slip, because Dirichlet died in 1859. His lectures were not printed before 1904, 45 years after his death. Whoever had sat in the lecture room knew the theorem. All the others had to wait for Heine.
 
-## On the landing
+*Source: M. Raman-Sundström, "A pedagogical history of compactness", 2010, arXiv 1006.4131, and J. J. O'Connor and E. F. Robertson, "Eduard Heine" and "Johann Peter Gustav Lejeune Dirichlet", MacTutor.*
 
-In the evening one could see the flag from the ridge, very small. The guide had moved his chair to the window. His tea went cold.
+**One length, fixed before the walk.** People who measure heights for maps walk along a line with a level and a staff with numbers. They look through the level at the staff, and write down how much higher or lower it stands. How far away may the staff be? A rule book of the United States answers before anybody knows the hill: at most 50 metres in the best class of work, 60 or 70 in the next ones, and 90 in the lowest class. If a smaller error is asked for, the distance must be shorter. The error comes first, then the length, and the place comes last, as in the second game.
 
-"There's a thousand in there," said Oliver. "Between the nail and the flag. It goes from under to over."
-
-"And one on this side of the flag," said Alice. "From over to under."
-
-In front of them lay the thin grey book, with sixty-four numbers that said *how much*. None of them said *how high*. That still had to be added up, line by line, and the lamp of the guide smoked. In the other lamp there was oil for two more days. Oliver took a pencil. At the ninth line his head sank down on the page, and Alice pulled the book out from under his cheek and went on.
-
-The professor had found the piece of chalk that the guide used for his skis, and in the morning there was something written on the staff.
-
-::: verse
-| A rope for here, a rope for there,
-| a rope for every stone,
-| and Edmund has a shorter one
-| than all that I have known.
-|
-| But if the slope has both its ends
-| and not a step to climb,
-| then fold one rope, and fold again:
-| it will be right in time.
-:::
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · Fifty years late**
-
-The theorem of the one rope carries the names of Heine and Cantor. Heine printed a proof in 1872. But Dirichlet had shown it to his students in Berlin already in the 1850s. He called it a "fundamental property of continuous functions", and he used it to prove that areas under curves exist. He did not prepare notes for his lectures. A former student, G. Arendt, made a book of the lectures of 1854, and it was printed in 1904. By then Dirichlet had been dead for forty-five years, and Heine's proof was more than thirty years old.
-
-*Source: J. Elstrodt, "The Life and Work of Gustav Lejeune Dirichlet", Clay Mathematics Proceedings 7, 2007; M. Raman-Sundström, "A Pedagogical History of Compactness", arXiv 1006.4131.*
-:::
-
-::: card
-**At work today · Never more than fifty metres**
-
-Heights on maps are still measured in the way of this tale: a level look, a staff in front and a staff behind, write it down, carry on. In place of the saucer there is a telescope that keeps itself level. In the rules of the American survey for the most exact class, the look may be 50 metres long at most, wherever one is. For the simplest class it is 90 metres. The rule also says how different the look to the front and the look to the back may be: 2 metres at each stop in the most exact class. So a small error of the telescope takes itself away again.
-
-*Source: Federal Geodetic Control Subcommittee, "Specifications and Procedures to Incorporate Electronic Digital/Bar-Code Leveling Systems", version 4.1, 27 May 2004, ngs.noaa.gov.*
-:::
-
-::: links
-**Next tale:** 6.5, *The Way Down Is the Way Up*. Sixty-four numbers make a list of heights. Then Oliver turns the page round.
-
-**Look back:** 6.3, *The Highest Point Exists*. The crumbs there were better and better places. Here they are places where the rope is too long, and they crowd just the same.
-
-**A postcard from the station P1** (Probability): *"Dear Alice, we sell umbrellas made to measure, one for each day of rain. Somebody has asked for one that is right for all days. We have thrown him out. Edmund & Sons, Weather Branch."*
-
-**In the Math3 Handbook:** N1, section 6.4, definition `def:uniformly-continuous`, proposition `prop:int-not-uniform`, theorem `thm:heine-cantor`, examples `ex:int-uniform` and `ex:int-not-uniform`, pitfall `pit:int-uniform-pieces`.
-:::
+*Source: Federal Geodetic Control Subcommittee, "Specifications and Procedures to Incorporate Electronic Digital/Bar-Code Leveling Systems", version 4.1.*
