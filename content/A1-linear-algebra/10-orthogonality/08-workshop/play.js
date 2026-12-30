@@ -1,9 +1,9 @@
 Tales.start('turn-mirror', (box, lang) => {
   const { el, num } = Tales, vi = lang === 'vi', INK = '#3b3a36', RED = '#a65d5d', BLUE = '#2f6f9f', GOLD = '#b7791f', U = 36, X = 320, Y = 215;
   const POST = [3, 4], GOALS = [
-    { at: [5, 0], name: vi ? 'lối ra vườn' : 'the garden', short: vi ? 'vườn' : 'garden', tag: [40, 34] },
+    { at: [5, 0], name: vi ? 'lối ra vườn' : 'the garden', short: vi ? 'lối ra vườn' : 'garden', tag: [vi ? 52 : 40, 34] },
     { at: [-5, 0], name: vi ? 'tủ để chổi' : 'the cupboard', short: vi ? 'tủ chổi' : 'cupboard', tag: [-40, 34] },
-    { at: [0, 5], name: vi ? 'hũ mứt mận' : 'the jar of plums', short: vi ? 'hũ mận' : 'plums', tag: [-58, 2] },
+    { at: [0, 5], name: vi ? 'hũ mứt mận' : 'the jar of plums', short: vi ? 'hũ mứt mận' : 'plums', tag: [vi ? -76 : -58, 2] },
     { at: [4, 4], name: vi ? 'cái đèn' : 'the lamp', short: vi ? 'đèn' : 'lamp', tag: [48, 6] }];
   let turn = 80, goal = 0, verdict = false;
   const found = new Set();
@@ -32,7 +32,7 @@ Tales.start('turn-mirror', (box, lang) => {
     const { name } = GOALS[goal], v = [POST[0] - y[0], POST[1] - y[1]];
     if (verdict && goal === 3) { found.add(3); say.textContent = vi ? 'Đúng rồi. Cái đèn cách đinh 5,66, còn tấm biển chỉ dài 5. Gương giữ nguyên mọi độ dài, nên ảnh không rời được đường tròn.' : 'You are right. The lamp is 5.66 from the nail, and the signpost is only 5 long. A mirror keeps every length, so the image cannot leave the circle.'; }
     else if (verdict) say.textContent = vi ? `Có chứ. ${name[0].toUpperCase() + name.slice(1)} cách đinh đúng bằng chiều dài tấm biển, nên có một tấm gương đưa ảnh tới đó. Xoay tiếp đi.` : `There is one. The target ${pair(y, 0)} is as far from the nail as the signpost is long, so one mirror sends the image there. Turn on.`;
-    else if (hit) say.textContent = (vi ? `Tới ${name} rồi! Gương ở ${num(turn, 1)}°. Chỗ cũ trừ chỗ mới là ${pair(v, 0)}, vuông góc với gương.` : `The image has reached ${name}! The mirror is at ${num(turn, 1)}°. Old place minus new place is ${pair(v, 0)}, and this is square to the mirror.`) + (found.has(0) && found.has(1) && goal < 2 ? (vi ? ' Gương của vườn và gương của tủ chổi vuông góc với nhau.' : ' The mirrors of the garden and of the cupboard are square to each other.') : '');
+    else if (hit) say.textContent = (vi ? `Tới ${name} rồi! Gương ở ${num(turn, 1)}°. Điểm cũ trừ điểm mới là ${pair(v, 0)}, vuông góc với gương.` : `The image has reached ${name}! The mirror is at ${num(turn, 1)}°. Old place minus new place is ${pair(v, 0)}, and this is square to the mirror.`) + (found.has(0) && found.has(1) && goal < 2 ? (vi ? ' Gương của lối ra vườn và gương của tủ chổi vuông góc với nhau.' : ' The mirrors of the garden and of the cupboard are square to each other.') : '');
     else say.textContent = vi ? `Đích là ${name}, ${pair(y, 0)}. Gương ở ${num(turn, 1)}°. Ảnh chỉ tới ${pair(q, 1)}, còn cách đích ${num(miss, 1)}.` : `The target is ${name}, ${pair(y, 0)}. The mirror is at ${num(turn, 1)}°. The image points to ${pair(q, 1)} and misses by ${num(miss, 1)}.`;
     buttons.forEach((b, i) => b.setAttribute('aria-pressed', i === goal));
   }

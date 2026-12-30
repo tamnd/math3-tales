@@ -18,7 +18,7 @@ One of the four can never be reached, however long one turns. Guess which one be
 ::: {.play #turn-mirror}
 ![Figure 1. The mirror stands at 80 degrees. The image of the signpost has flown past the plums, and no target is reached yet.](figs/01-en.svg)
 
-**The mirror on the pivot.** Choose a target and turn the mirror until the image reaches it. If you believe that this is impossible, press the button "No mirror can do it". On paper you need a thin sheet with squares. Draw the arrow from $(0,0)$ to $(3,4)$ and the four targets. Fold the sheet so that the crease passes through $(0,0)$, hold it against the window, and see where the tip of the arrow has come to lie.
+**The mirror on the pivot.** Choose a target and turn the mirror until the image reaches it. If you believe that this is impossible, press the button "No mirror can do it". You can also play on paper, without a button. Take a thin sheet with squares and draw the arrow from $(0,0)$ to $(3,4)$ and the four targets. Fold the sheet so that the crease passes through $(0,0)$, hold it against the window, and see where the tip of the arrow has come to lie. If you believe that no crease can do it, write that down before you read on.
 :::
 
 Have you tried it? Then compare.
@@ -32,7 +32,7 @@ Have you tried it? Then compare.
 
 The lamp was the trap. It hangs nearest to the signpost, but it is $\sqrt{32}\approx5.66$ from the nail, and the signpost is $5$ long. A mirror keeps every length, so the image stays on the circle with the radius $5$.
 
-Perhaps you have also seen that the image is in more of a hurry than the mirror. If the mirror turns by $10$ degrees, the image turns by $20$. The image is always as far behind the glass as the arrow is in front of it. When the glass moves away from the arrow by $10$ degrees, the image must be $10$ degrees farther from the glass, and the glass itself has moved by $10$. So half a turn of the mirror takes the image once round the whole circle, and it meets each place on the circle exactly once. This is why there is one mirror for each target of the right length, and not two. The garden and the cupboard are half a circle apart, and so their mirrors are a quarter turn apart. They stand square to each other.
+Perhaps you have also seen that the image is in more of a hurry than the mirror. If the mirror turns by $10$ degrees, the image turns by $20$. The image is always as many degrees behind the glass as the arrow is in front of it. The arrow points up at $53$ degrees. With the glass at $80$ degrees that makes $27$ in front, so there are $27$ behind, and the image stands at $107$. Turn the glass to $90$. Now there are $37$ in front and $37$ behind, and the image stands at $127$. So half a turn of the mirror takes the image once round the whole circle, and it meets each place on the circle exactly once. This is why there is one mirror for each target of the right length, and not two. The garden and the cupboard are half a circle apart, and so their mirrors are a quarter turn apart. They stand square to each other.
 
 ### The raisin and the thread
 
@@ -42,7 +42,7 @@ For this you need a kitchen table with a straight edge, a raisin, a thread, a ru
 2. Turn round once, forget the place, and do it again. Do it three times.
 3. Now lay one side of the postcard along the edge. Push the card along until its other side touches the raisin. Mark the corner.
 
-The three marks of the thread will not agree. They can easily be a centimetre or two apart, although you have done nothing wrong. The card gives the same place each time.
+The three marks of the thread will not agree. They can easily be a centimetre or two apart, although you have done nothing wrong. The card gives the same place each time, if you lay it carefully along the edge.
 
 ![Figure 2. The table from above. The card finds the nearest place with its corner. The longer threads show how much every detour costs.](figs/02-en.svg)
 
@@ -55,13 +55,13 @@ The three marks of the thread will not agree. They can easily be a centimetre or
 | 9 cm | 144 + 81 | 15 cm |
 | 16 cm | 144 + 256 | 20 cm |
 
-The table shows why. Every thread pays the $144$, and then the square of the detour. The square of $1$ is so small beside $144$ that the thread becomes longer by less than half a millimetre, and no finger can feel that. So it does little harm to stop one centimetre too early. But if you want the place itself, ask the right angle, and do not try lengths.
+The table shows why. Every thread costs the $144$, and then the square of the detour on top. The square of $1$ is so small beside $144$ that the thread becomes longer by less than half a millimetre, and no finger can feel that. So it does little harm to stop one centimetre too early. But if you want the place itself, ask the right angle, and do not try lengths.
 
-If you own a round table, put the raisin somewhere on it, but not in the middle. Now there are two places at which the thread meets the edge squarely: on the line through the raisin and the middle of the table, once at the near end and once at the far end. One of them is the nearest place of the whole edge, and the other is the farthest. The corner may be trusted blindly only on a straight road, or on a flat floor, or in any other subspace. There Pythagoras stands behind it.
+If you own a round table, put the raisin somewhere on it, but not in the middle. Now there are two places at which the thread meets the edge squarely: on the line through the raisin and the middle of the table, once at the near end and once at the far end. One of them is the nearest place of the whole edge. The other is the farthest, because a thread through the middle is as long as the way to the middle and a radius together, and no straight thread to the edge can be longer than this detour through the middle. The corner may be trusted blindly only on a straight road, or on a flat floor, or in any other subspace. There Pythagoras stands behind it.
 
 ### Three secrets on one strip
 
-This is a game for two. Oliver has three secrets: how many biscuits are left in the tin, how often he has said something else about it, and how many he has eaten. He did not want to name the numbers. But he was ready to write down one sum. It is made with three patterns, which both players know.
+This is a game for two. Oliver has three secrets: how many biscuits are left in the tin, how many fibs he has told about it, and how many he has eaten. He did not want to name the numbers. But he was ready to write down one sum. It is made with three patterns, which both players know.
 
 | | 1 | 2 | 3 | 4 |
 |---|---:|---:|---:|---:|
@@ -79,9 +79,9 @@ Alice asked with pattern a and got $10-6+4+0=8$, and $8/4=2$. With pattern b she
 
 It is the chord of Eleanor once more. Each two of the patterns have the product $0$, so a question to one of them hears nothing of the others. Each pattern has the product $4$ with itself, and therefore one divides by $4$.
 
-The strip even watches over itself. The four numbers of each pattern add up to $0$, and so the numbers of the strip must do the same. If a blot turns the $-4$ into $-3$, the sum is $1$, and one knows that something is wrong. The answers are then $1.75$, $3.25$ and $4.75$. None of them is off by more than a quarter, because one place counts only for a quarter in each answer.
+The strip even reports a blot. The four numbers of each pattern add up to $0$, and so the numbers of the strip must do the same. If a blot turns the $-4$ into $-3$, the sum is $1$, and one knows that something is wrong. (Two blots can cancel each other. A sum of $0$ is a good sign and no proof.) The answers are then $1.75$, $3.25$ and $4.75$. None of them is off by more than a quarter, because one place counts only for a quarter in each answer.
 
-Now spoil the game. Take $(1,1,1,-1)$ in place of pattern c. It leans on pattern a, with the product $2$. The secrets $2$, $3$ and $5$ now give the strip $(10,4,6,-10)$, and the three questions answer $4.5$, $5.5$ and $7.5$. Everybody has calculated correctly, and every answer is wrong. The secrets are not lost, because the three patterns are still independent. But now one has to solve equations to find them.
+Now spoil the game. Take $(1,1,1,-1)$ in place of pattern c. It leans on pattern a and on pattern b, with the product $2$ each time. The secrets $2$, $3$ and $5$ now give the strip $(10,4,6,-10)$, and the three questions answer $4.5$, $5.5$ and $7.5$. Everybody has calculated correctly, and every answer is wrong. The question to a hears $5$ times the product $2$ as well, and $10/4=2.5$ is just what its answer has too much. The secrets are not lost, because the three patterns are still independent. But now one has to solve equations to find them.
 
 ## Puzzles
 
@@ -92,7 +92,7 @@ Now spoil the game. Take $(1,1,1,-1)$ in place of pattern c. It leans on pattern
 5. Functions on the stretch from $0$ to $1$ have the inner product $\int_0^1f(t)\,g(t)\,dt$. Which constant function is nearest to the function $t$? Which one is nearest to $t^2$?
 6. Let $P$ be the matrix that throws every arrow on the normal of a mirror. Write the matrix $H$ of the mirror with $P$ and $I$. Show with $P^2=P$ alone that two reflections in the same mirror change nothing.
 7. Send the signpost $(3,4)$ first through the mirror of the garden and then send the result through the mirror of the cupboard. Where does it arrive? What do the two mirrors do together to any arrow?
-8. In another field the nettles stand so thick to the north that a step to the north counts as two. There the square of the length of $(x,y)$ is $x^2+4y^2$, and the inner product is $u_1v_1+4u_2v_2$. The tower still stands at $(4,3)$, and the road still runs in the direction $(2,1)$. Which place on the road is the nearest one now?
+8. After a wet summer the nettles stand so thick that a step to the north counts as two. Now the square of the length of $(x,y)$ is $x^2+4y^2$, and the inner product is $u_1v_1+4u_2v_2$. The tower still stands at $(4,3)$, and the road still runs in the direction $(2,1)$. Which place on the road is the nearest one now?
 9. Which $2\times2$ matrices are orthogonal and have a $0$ below the diagonal? What does this tell us about two ways to write $A=QR$?
 
 ::: {.answers}
@@ -104,15 +104,15 @@ Now spoil the game. Take $(1,1,1,-1)$ in place of pattern c. It leans on pattern
 
 4. "The sum is $0$" says that the list is square to $(1,1,1,1)$. So $W^\perp$ is the line of $(1,1,1,1)$. It has dimension $1$, and $W$ has dimension $3$. The average of $(3,1,0,0)$ is $1$. So the part in $W^\perp$ is $(1,1,1,1)$, and the part in $W$ is $(2,0,-1,-1)$.
 
-5. The nearest constant is the shadow on the function $1$. Its product with itself is $\int_0^11\,dt=1$, and $\int_0^1t\,dt=\tfrac12$. So $\tfrac12$ is nearest to $t$, and $\tfrac13$ is nearest to $t^2$. The nearest constant is always the average of the function.
+5. The nearest constant is the shadow on the function $1$. Its product with itself is $\int_0^11\,dt=1$, so one needs only the area under each function. Under $t$ lies a triangle with the sides $1$ and $1$, and its area is $\tfrac12$. For $t^2$ think of a pyramid with a square floor of side $1$ and the height $1$. At the distance $t$ from the tip its slice is a square of side $t$, with the area $t^2$. All slices together are the whole pyramid, and a pyramid is a third of its box. So $\tfrac12$ is nearest to $t$, and $\tfrac13$ is nearest to $t^2$. The nearest constant is always the average of the function.
 
-6. A mirror takes the shadow on the normal away twice, so $H=I-2P$. Then $HH=I-4P+4P^2=I-4P+4P=I$.
+6. A mirror takes off the shadow on the normal twice, so $H=I-2P$. Then $HH=I-4P+4P^2=I-4P+4P=I$.
 
-7. The first mirror gives $(5,0)$. The second one has the normal $(8,4)$. The products are $40$ and $80$, so $(8,4)$ is taken away once, and $(-3,-4)$ remains. This is the signpost turned by half a turn. The normals $(-2,4)$ and $(8,4)$ are square to each other. One mirror turns the part along the first round, the other one the part along the second, and so every arrow $\mathbf x$ becomes $-\mathbf x$.
+7. The first mirror gives $(5,0)$. The second one has the normal $(8,4)$. The products are $40$ and $80$, so $(8,4)$ is taken off once, and $(-3,-4)$ remains. This is the signpost turned by half a turn. The normals $(-2,4)$ and $(8,4)$ are square to each other. One mirror turns the part along the first round, the other one the part along the second, and so every arrow $\mathbf x$ becomes $-\mathbf x$.
 
 8. The condition is the same, only the products are new. $\langle\mathbf a,\mathbf b\rangle=2\cdot4+4\cdot1\cdot3=20$ and $\langle\mathbf a,\mathbf a\rangle=4+4=8$, so $c=2.5$, and the place is $(5,\ 2.5)$. The way from there is $(-1,\ 0.5)$, and by the new rule its length is $\sqrt{1+1}\approx1.41$. From the old pebble it would be $1.65$. The pebble was right for its own rule only.
 
-9. The first column is $(\pm1,0)$, because it has length $1$. The second one is square to it and has length $1$, so it is $(0,\pm1)$. These are four matrices, and they only change signs. If $Q_1R_1=Q_2R_2$ for a matrix with independent columns, then $Q_2^{\mathsf T}Q_1=R_2R_1^{-1}$ is orthogonal and has a $0$ below the diagonal. So shadows and mirrors can differ in nothing but signs.
+9. The first column is $(\pm1,0)$, because it has length $1$. The second one is square to it and has length $1$, so it is $(0,\pm1)$. These are four matrices, and they only change signs. In a larger matrix it goes on like this from column to column: each one is square to all the earlier ones, so only a $\pm1$ on the diagonal is left for it. Now let $Q_1R_1=Q_2R_2$ for a matrix with independent columns. Then $Q_2^{\mathsf T}Q_1=R_2R_1^{-1}$. The left side is orthogonal. The right side is an upper triangle, and here is the reason. To be an upper triangle means that the first $k$ rulers are sent to mixtures of the first $k$ rulers, for every $k$. Two such machines one after the other do the same. So does the way back, because $R_1$ crushes nothing and therefore fills the whole space of these $k$ rulers with their mixtures. So $R_2R_1^{-1}$ is one of the matrices that only change signs, and shadows and mirrors can differ in nothing but signs.
 :::
 
 ## The notebook of the chapter
@@ -120,7 +120,7 @@ Now spoil the game. Take $(1,1,1,-1)$ in place of pattern c. It leans on pattern
 | Idea | Picture to remember | The question that it answers |
 |---|---|---|
 | Inner product | A rule that hears the band to its last beat | How does one measure an angle between things that nobody can draw? |
-| Orthonormal basis | The frog on the iron cross | How far is it along each ruler, without solving equations? |
+| Orthonormal basis | The frog on the iron corner | How far is it along each ruler, without solving equations? |
 | Orthogonal complement | The pencil that is square to the sheet | What is outside a world, and how large is it? |
 | Projection | The white pebble on the road | Which place is the nearest? |
 | Normal equations | The cat on the cloth | Which place is the nearest if the beams lean? |
@@ -131,9 +131,9 @@ Now spoil the game. Take $(1,1,1,-1)$ in place of pattern c. It leans on pattern
 ::: {.verse}
 **The Cat's Advice**
 
-| Two roads may lean like tired men,
+| Two roads may lean, as old friends do,
 |     And each will tread the other's toes.
-| You ask the one, and there and then
+| You ask for one, and you get two:
 |     The other answers what it knows.
 |
 | But set them square, and each is still
@@ -141,10 +141,10 @@ Now spoil the game. Take $(1,1,1,-1)$ in place of pattern c. It leans on pattern
 | You add the answers as you will,
 |     And get the whole thing back, the same.
 |
-| And if the thing you want lies wide
-|     Of every road that you can go,
-| Stop where it stands out square. Beside
-|     That place, the rest are worse. I know.
+| And if the thing you want is far
+|     From every road that you can go,
+| Stop where the corner's square. You are
+|     As near as you will get. I know.
 :::
 
 ## The next door
@@ -155,4 +155,4 @@ Alice did with the note what one does in this house with two numbers. She made a
 
 ![Figure 4. All notes on which the two rulers agree lie on one road. The note of Henry lies beside it.](figs/04-en.svg)
 
-Oliver looked at the drawing for a long time and then pulled up his socks, as he always did when he saw a field with nettles. No answer fits both rulers. Must one of them be a liar? And if the witnesses disagree, which answer is the shadow of the truth?
+Oliver looked at the drawing for a long time and then pulled up his socks, as he always did when he saw a field with nettles. No answer fits both rulers. Must one of them be a liar? And if the note lies beside the road of the truth, where on this road does its shadow fall?

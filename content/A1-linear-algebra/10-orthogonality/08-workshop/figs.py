@@ -8,20 +8,20 @@ GREEN, RED, GLASS = '#398d76', '#a65d5d', '#6fa3b8'
 TEXT = {
     'en': dict(
         pair='({}, {})', garden='garden', cupboard='cupboard', plums='plums', lamp='lamp', post='signpost', image='image', glass='mirror, 80°', nail='nail',
-        raisin='raisin', edge='edge of the table', card='postcard', cm='{} cm', along='{} cm along',
-        times='{} · pattern {}', strip='strip', ask='question', sums='strip · {} = {}', answer='{} : 4 = {}', columns='the four places',
+        raisin='raisin', edge='edge of the table', card='postcard', cm='{} cm', along='{} cm along', small='{} cm along: {} cm',
+        times='{} · pattern {}', strip='strip', ask='question', sums='strip · {} = {}', answer='{} / 4 = {}', columns='the four places',
         first='first ruler (cm)', second='second ruler (cm)', same='both rulers say the same', note='the note (10, 12)',
         titles=['A mirror at 80 degrees, the signpost (3, 4), its image and four targets',
-                'A table from above: a raisin 12 cm from the edge, a postcard at the nearest place and three longer threads',
+                'A table from above: a raisin 12 cm from the edge, a postcard at the nearest place and five longer threads',
                 'Two times pattern a, three times pattern b and five times pattern c make the strip 10, −6, −4, 0',
                 'The road of all notes with two equal numbers, and the note (10, 12) beside it']),
     'vi': dict(
-        pair='({}; {})', garden='vườn', cupboard='tủ chổi', plums='hũ mận', lamp='đèn', post='tấm biển', image='ảnh', glass='gương, 80°', nail='đinh',
-        raisin='hạt nho', edge='cạnh bàn', card='bưu thiếp', cm='{} cm', along='lệch {} cm',
-        times='{} · mẫu {}', strip='dải giấy', ask='câu hỏi', sums='dải giấy · {} = {}', answer='{} : 4 = {}', columns='bốn ô',
+        pair='({}; {})', garden='lối ra vườn', cupboard='tủ chổi', plums='hũ mứt mận', lamp='đèn', post='tấm biển', image='ảnh', glass='gương, 80°', nail='đinh',
+        raisin='nho khô', edge='cạnh bàn', card='bưu thiếp', cm='{} cm', along='lệch {} cm', small='lệch {} cm: {} cm',
+        times='{} · mẫu {}', strip='dải giấy', ask='câu hỏi', sums='dải giấy · {} = {}', answer='{} / 4 = {}', columns='bốn ô',
         first='cây thước thứ nhất (cm)', second='cây thước thứ hai (cm)', same='hai cây thước nói giống nhau', note='mẩu thư (10; 12)',
         titles=['Gương ở 80 độ, tấm biển (3; 4), ảnh của tấm biển và bốn cái đích',
-                'Mặt bàn nhìn từ trên: hạt nho cách cạnh bàn 12 cm, bưu thiếp ở chỗ gần nhất và ba sợi chỉ dài hơn',
+                'Mặt bàn nhìn từ trên: nho khô cách cạnh bàn 12 cm, bưu thiếp ở điểm gần nhất và năm sợi chỉ dài hơn',
                 'Hai lần mẫu a, ba lần mẫu b và năm lần mẫu c cộng lại thành dải giấy 10, −6, −4, 0',
                 'Con đường của mọi mẩu thư có hai số bằng nhau, và mẩu thư (10; 12) bên cạnh']),
 }
@@ -50,20 +50,22 @@ def pivot(t, num):
 
 
 def table(t, num):
-    s = Sheet(700, 400)
-    u, x0, y0 = 22, 275, 330
+    s = Sheet(700, 440)
+    u, x0, y0 = 26, 195, 372
     s.rect(20, 20, 660, y0 - 20, fill=SAND, opacity=.45)
     s.line(20, y0, 680, y0, INK, 4)
     s.text(30, y0 + 28, t['edge'], INK, at='start', size=16)
-    top = y0 - 14.8 * u + 26                      # the card is a little shorter than a real one, to stay on the sheet
-    s.rect(x0 - 10.5 * u, top, 10.5 * u, y0 - top - 2, fill='#fffdf6', stroke=GREY, width=1.8)
-    s.text(x0 - 5.2 * u, y0 - 60, t['card'], GREY, size=17, bold=True)
+    s.rect(20, 20, x0 - 20, y0 - 22, fill='#fffdf6')  # the card goes on beyond the sheet
+    s.line(x0, 20, x0, y0, GREY, 1.8)
+    s.text(108, y0 - 60, t['card'], GREY, size=17, bold=True)
     raisin = (x0, y0 - RAISIN * u)
     for k, length in zip(ALONG, threads(), strict=True):
-        if k in (1, 2):
-            continue
         x, main = x0 + k * u, k == 0
         s.line(*raisin, x, y0, GREEN if main else BLUE, 4 if main else 2.2)
+        if k in (1, 2):
+            s.text(x, y0 + 28, num(k), INK, size=15)
+            s.text(420, 34 + 26 * k, t['small'].format(num(k), num(length, 2)), BLUE, at='start', size=15, bold=True)
+            continue
         f = {0: .5, 5: .8, 9: .64, 16: .5}[k]
         a, b = raisin[0] + f * (x - raisin[0]), raisin[1] + f * (y0 - raisin[1])
         w = 58
@@ -115,7 +117,7 @@ def road(t, num):
     for k in (10, 11, 12):
         s.dot(*p(k, k), INK, 5)
         s.text(p(k, k)[0] + 14, p(k, k)[1] + 20, t['pair'].format(num(k), num(k)), INK, at='start', size=15)
-    s.text(p(12.75, 12.45)[0] + 12, p(12.75, 12.45)[1], t['same'], INK, at='start', size=16)
+    s.text(p(13, 12.4)[0] + 14, p(13, 12.4)[1], t['same'], INK, at='start', size=16)
     s.dot(*p(10, 12), ORANGE, 8)
     s.text(p(10, 12)[0], p(10, 12)[1] - 16, t['note'], ORANGE, size=17, bold=True)
     return s

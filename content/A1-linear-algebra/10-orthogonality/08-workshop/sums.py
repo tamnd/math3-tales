@@ -49,6 +49,7 @@ if __name__ == '__main__':
     a, b = image(POST, START), image(POST, START + 10)
     turn = degrees(atan2(b[1], b[0]) - atan2(a[1], a[0]))
     assert isclose(turn, 20) and [round(c, 1) for c in a] == [-1.5, 4.8]
+    assert (round(degrees(atan2(4, 3))), round(degrees(atan2(a[1], a[0]))), round(degrees(atan2(b[1], b[0])))) == (53, 107, 127)
     # the raisin
     assert [f'{t:.2f}' for t in threads()] == ['12.00', '12.04', '12.17', '13.00', '15.00', '20.00']
     # three secrets on one strip
@@ -59,7 +60,7 @@ if __name__ == '__main__':
     assert [F(dot(p, smudged), 4) for p in PATTERNS] == [F(7, 4), F(13, 4), F(19, 4)] and sum(smudged) == 1
     lean = (*PATTERNS[:2], LEANING)
     other = mix(SECRETS, lean)
-    assert other == (10, 4, 6, -10) and dot(PATTERNS[0], LEANING) == 2
+    assert other == (10, 4, 6, -10) and dot(PATTERNS[0], LEANING) == 2 == dot(PATTERNS[1], LEANING)
     assert [F(dot(p, other), 4) for p in lean] == [F(9, 2), F(11, 2), F(15, 2)]
     # the puzzles
     assert dot((1, 2, 3), (4, 1, -2)) == 0                                                      # 1

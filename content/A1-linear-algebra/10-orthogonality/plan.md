@@ -14,7 +14,7 @@ The chapter answers one question: what does a right angle give us? The answer is
 | 10.1 | Length, distance and angle come from the product, and the inequality of Cauchy and Schwarz lets the angle exist | The formula for the angle always works by luck | The fan of tones: 0, 45, 90 and 180 degrees |
 | 10.1 | What is orthogonal depends on the product | A right angle is a fact about the two things only | Two arrows, first with equal weights, then with weights 2 and 3 |
 | 10.1 | One product takes one part out of a chord. It fails when the parts lean on each other | One must listen to the whole chord at once | Eleanor hears 3 and 5 |
-| 10.2 | Three and four make five only at a right angle | Three and four always make five | A plank of five metres falls into the duck pond |
+| 10.2 | Three and four make five only at a right angle | Three and four always make five | A plank of five metres falls into the duck pond, because the way round turned by 60 degrees and not by 90 |
 | 10.2 | Orthonormal means length 1 and right angles, all in one table of products | A good ruler is only a ruler of the right length | Two rulers of William, each with a certificate |
 | 10.2 | A coordinate is one product. The slanted pair counts a part twice | To find coordinates one must always solve a system | Two shadows on the turned rulers, and two wrong shadows on the slanted pair |
 | 10.2 | Nonzero orthogonal vectors are independent | A list of many vectors can hide a useless one | The question to each ruler gives 0 for all the others |
@@ -30,21 +30,21 @@ The chapter answers one question: what does a right angle give us? The answer is
 | 10.4 | On a plane, the rest must be square to both beams: the normal equations | One adds the shadows on the beams | Oliver counts the common part twice |
 | 10.4 | The matrix P has P times P equal to P, is symmetric, and cannot be undone | A shadow tells what made it | The shadow of a shadow, and two towers with one shadow |
 | 10.4 | The light must come square to the road | Each shadow is a projection of this kind | The evening shadow |
-| 10.5 | Gram-Schmidt: keep the first, take from each next one its shadows on those that are ready | One may take the shadows on the old slanted bars | The three bars of William |
+| 10.5 | Gram-Schmidt: keep the first, take from each next one its shadows on those that are ready | One may take the shadows on the old slanted bars | The bars of William: two roof beams, a flagpole and a fourth bar |
 | 10.5 | At each step the new bars reach the same places as the old ones | Straightening loses something | The two frames for one plane |
 | 10.5 | Nothing left means that the bar was dependent | A mistake was made | The fourth bar vanishes |
 | 10.5 | The order changes the result | The straight frame is unique | The same two bars, the other one first |
 | 10.5 | The receipts form an upper triangle, and A = QR | The old bars are lost | The receipts of the workshop |
-| 10.6 | An orthogonal matrix keeps lengths and angles, because Q transpose times Q is I | A machine with determinant 1 keeps the shape | Three machines and a gingerbread man |
+| 10.6 | An orthogonal matrix keeps lengths and angles, because Q transpose times Q is I | A machine with determinant 1 keeps the shape | Three machines with brass pointers and a gingerbread man |
 | 10.6 | The way back is the transpose | An inverse always costs much work | The brass machine runs backwards |
 | 10.6 | In the plane there are two kinds: turns and flips | A flip is also a turn | The gingerbread man lifts the other hand |
 | 10.6 | Square columns are not enough, they need length 1 | Orthogonal columns make an orthogonal matrix | The second machine makes him larger |
 | 10.6 | Errors do not grow in such a machine | Each step makes an error worse | A crumb of a thousandth after a thousand turns |
 | 10.7 | A mirror changes one direction only: take the part along its normal away twice | A mirror changes left and right | Oliver argues with the mirror in the corridor |
 | 10.7 | H is symmetric, and twice the mirror is no mirror | Only a turn keeps all lengths | Two mirrors after each other |
-| 10.7 | A mirror can send an arrow to any arrow of the same length: the normal is the difference | One must turn the arrow through an angle | The signpost that points at the ceiling |
+| 10.7 | A mirror can send an arrow to any arrow of the same length: the normal is the difference | One must turn the arrow through an angle | The signpost that points up askew |
 | 10.7 | Of the two mirrors take the one that is far away | Both are equally good for a computer | An arrow that is nearly level |
-| 10.7 | Mirrors clear a matrix column by column: a second way to QR, with columns that stay square | Gram-Schmidt is enough for a computer | A staircase of zeros |
+| 10.7 | Mirrors clear a matrix column by column: a second way to QR, with columns that stay square | Gram-Schmidt is enough for a computer | A staircase of zeros, and a table of three ways to straighten 4 to 14 bars |
 
 ## The chain
 
@@ -55,7 +55,7 @@ The chapter answers one question: what does a right angle give us? The answer is
 | 10.3 | The library of the professor. The cat Euclid | Which point of the road is nearest to the tower? |
 | 10.4 | The clock tower, the old road and a roof. The cat Euclid | Can one straighten slanted beams? |
 | 10.5 | The workshop of William. William | What does a machine do that is made of straight columns? |
-| 10.6 | The kitchen of the professor. No guest | What does one do with a signpost that points at the ceiling? |
+| 10.6 | The kitchen of the professor. No guest | What does one do with a signpost that points up askew? |
 | 10.7 | The corridor in the house of the professor. No guest | The workshop |
 | 10.8 | The workshop, and then the first page of Chapter 11 | Which answer is the nearest one, if no answer fits? |
 

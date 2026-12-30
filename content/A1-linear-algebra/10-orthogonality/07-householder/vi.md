@@ -178,7 +178,7 @@ Trong $\mathbf v\mathbf v^{\mathsf T}$, cột đứng trước hàng. Tích này
 
 ## Ghi chú lịch sử
 
-**Nhà triết học giữa các ma trận.** Alston Householder ban đầu học triết. Năm 1937 ông nhận bằng tiến sĩ toán ở Chicago, rồi tám năm liền nghiên cứu toán học của sự sống. Năm 1946 ông về phòng thí nghiệm Oak Ridge ở Tennessee và chuyển sang việc tính toán trên những máy tính mới. Bài báo về những tấm gương ra đời năm 1958. Bài chỉ có bốn trang, từ trang 339 đến trang 342, và dùng đúng cách của Alice: lấy hiệu của hai mũi tên là cả một cột nằm ngang.
+**Nhà triết học giữa các ma trận.** Alston Householder ban đầu học triết. Năm 1937 ông nhận bằng tiến sĩ toán ở Chicago, rồi tám năm liền nghiên cứu toán học của sự sống. Năm 1946 ông về phòng thí nghiệm Oak Ridge ở Tennessee và chuyển sang việc tính toán trên những máy tính mới. Bài báo về những tấm gương ra đời năm 1958. Bài chỉ có bốn trang, từ trang 339 đến trang 342, và dùng đúng cách của Alice: chỉ cần một phép trừ hai mũi tên là mọi số trong cột thành $0$, trừ số đầu tiên.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Alston Scott Householder", MacTutor, Đại học St Andrews; A. S. Householder, "Unitary Triangularization of a Nonsymmetric Matrix", Journal of the ACM 5 (1958), 339 đến 342.*
 

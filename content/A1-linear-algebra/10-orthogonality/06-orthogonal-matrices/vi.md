@@ -13,7 +13,7 @@ Máy có một mặt gỗ sồi kẻ ô, phía trước là hai cây kim đồng
 
 Cái khuôn thiếc sẽ làm trọng tài. Khuôn vừa khi khoảng cách giữa hai điểm bất kỳ trên người bánh vẫn như trước. Phải để hai cây kim thế nào mới được như vậy?
 
-![Hình 1. Mặt gỗ kẻ ô, hai cây kim đồng và người bánh gừng. Rốn cậu ta là một hạt nho khô, nằm đúng điểm giữa.](figs/01-vi.svg)
+![Hình 1. Mặt gỗ kẻ ô, hai cây kim đồng và người bánh gừng. Rốn cậu ta là một quả nho khô, nằm đúng điểm giữa.](figs/01-vi.svg)
 
 ## Không mất một vụn bánh nào
 
@@ -25,7 +25,7 @@ Người bánh chui ra xiêu vẹo, như đang đi ngược gió. Cậu ta vẫn
 
 ![Hình 2. Máy thứ nhất. Bột vẫn nhiều như trước, nhưng người bánh ngả ra ngoài khuôn.](figs/02-vi.svg)
 
-Định thức chỉ đếm bột bánh. Khoảng cách thì định thức không biết, mà trong các khoảng cách, cái đã dài ra, cái đã ngắn lại. Hai điểm $(1;1)$ và $(-1;1)$ trước đó cách hạt nho khô bằng nhau. Bây giờ điểm thứ nhất nằm ở tổng của hai cây kim, là $(2;1)$, điểm thứ hai nằm ở hiệu của chúng, là $(0;1)$. Bình phương hai độ dài ấy là $5$ và $1$. Chênh lệch $4$ là do tích vô hướng của hai cây kim, ở đây bằng $1$. Gọi hai cây kim là $\mathbf u$ và $\mathbf v$ thì bình phương độ dài của tổng là $\|\mathbf u\|^2+\|\mathbf v\|^2+2\langle\mathbf u,\mathbf v\rangle$, còn với hiệu thì số hạng cuối mang dấu trừ. Ngoài ra mọi thứ như nhau, nên hai bình phương chênh nhau đúng bốn lần tích vô hướng. Vậy tổng và hiệu chỉ dài bằng nhau khi hai cây kim vuông góc, mà hai cây kim này thì không.
+Định thức chỉ đếm bột bánh. Khoảng cách thì định thức không biết, mà trong các khoảng cách, cái đã dài ra, cái đã ngắn lại. Hai điểm $(1;1)$ và $(-1;1)$ trước đó cách quả nho khô bằng nhau. Bây giờ điểm thứ nhất nằm ở tổng của hai cây kim, là $(2;1)$, điểm thứ hai nằm ở hiệu của chúng, là $(0;1)$. Bình phương hai độ dài ấy là $5$ và $1$. Chênh lệch $4$ là do tích vô hướng của hai cây kim, ở đây bằng $1$. Gọi hai cây kim là $\mathbf u$ và $\mathbf v$ thì bình phương độ dài của tổng là $\|\mathbf u\|^2+\|\mathbf v\|^2+2\langle\mathbf u,\mathbf v\rangle$, còn với hiệu thì số hạng cuối mang dấu trừ. Ngoài ra mọi thứ như nhau, nên hai bình phương chênh nhau đúng bốn lần tích vô hướng. Vậy tổng và hiệu chỉ dài bằng nhau khi hai cây kim vuông góc, mà hai cây kim này thì không.
 
 ## Vuông góc rồi mà vẫn quá to
 
@@ -33,7 +33,7 @@ Thế là hai cây kim được chuyển tới $(1;1)$ và $(-1;1)$. Tích của
 
 ![Hình 3. Máy thứ hai. Mọi khoảng cách dài ra cùng một số lần, và cậu ta choán diện tích gấp đôi.](figs/03-vi.svg)
 
-Giáo sư khen cỗ máy này rất hợp với những hôm đông khách. Nhưng máy vẫn sai. Kim nào cũng dài $\sqrt2\approx1{,}41$, nên mũi tên nào cũng dài gấp $1{,}41$ lần. Điểm $(1;0)$ sẽ tới đầu kim thứ nhất. Muốn điểm ấy vẫn cách hạt nho khô đúng $1$ thì kim phải dài $1$, và kim thứ hai cũng vậy.
+Giáo sư khen cỗ máy này rất hợp với những hôm đông khách. Nhưng máy vẫn sai. Kim nào cũng dài $\sqrt2\approx1{,}41$, nên mũi tên nào cũng dài gấp $1{,}41$ lần. Điểm $(1;0)$ sẽ tới đầu kim thứ nhất. Muốn điểm ấy vẫn cách quả nho khô đúng $1$ thì kim phải dài $1$, và kim thứ hai cũng vậy.
 
 Vậy có hai điều kiện: dài $1$ và vuông góc. Đó chính là những cây thước hoàn hảo bên bờ ao vịt. Cô bé Alice đặt hai cây kim ở $(\tfrac35;\tfrac45)$ và $(-\tfrac45;\tfrac35)$:
 
@@ -41,7 +41,7 @@ $$Q=\frac15\begin{pmatrix}3&-4\\4&3\end{pmatrix}$$
 
 Người bánh ra, xoay đi khoảng $53$ độ. Cái khuôn úp xuống, kêu tách một tiếng.
 
-| Khoảng cách từ hạt nho khô tới | lúc đầu | máy thứ nhất | máy thứ hai | máy thứ ba |
+| Khoảng cách từ quả nho khô tới | lúc đầu | máy thứ nhất | máy thứ hai | máy thứ ba |
 |---|---:|---:|---:|---:|
 | (1; 0) | 1 | 1 | 1,41 | 1 |
 | mũi, (0; 1) | 1 | 1,41 | 1,41 | 1 |
