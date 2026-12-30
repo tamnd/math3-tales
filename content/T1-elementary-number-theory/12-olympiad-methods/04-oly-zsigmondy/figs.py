@@ -130,9 +130,12 @@ def eleven(t, num):
 
 def shares(t, num):
     s = Sheet(700, 262)
+
+    def big(v):
+        return f'{v:,}' if t['year'] == 'year' else str(v)
     for i, (n, olds) in enumerate(((6, (3, 7)), (10, (3, 31)), (12, (3, 7, 5, 3)))):
         y = 18 + i * 62
-        s.text(20, y + 26, f"{t['year']} {n}:  {num(2**n - 1)}", at='start', size=17, bold=True)
+        s.text(20, y + 26, f"{t['year']} {n}:  {big(2**n - 1)}", at='start', size=17, bold=True)
         s.text(158, y + 26, '=', size=17)
         for k, v in enumerate(olds):
             s.cell(176 + k * 66, y, 58, 40, v, GREY, .28)
