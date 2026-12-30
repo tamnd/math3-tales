@@ -177,7 +177,7 @@ Nhưng bác Dolsemm đã viết sang tờ khác. Nước sông đang lên, mỗi
 3. Tỉ số giữa các khoản của bạn và các khoản $\frac1n$ của đá xây cầu tiến về $\frac1{1000}$. Oliver mừng cho bạn vì phải trả ít đến thế. Cậu nói có đúng không?
 
 ::: {.answers}
-**Lời giải.** 1. Tờ thứ nhất có, vì $\frac1{n^2+5}$ nhỏ hơn $\frac1{n^2}$. Tờ thứ hai không, vì $\frac1{\sqrt n}$ ít nhất bằng $\frac1n$. Ở đây $p$ là một nửa. 2. Có. Bớt đi hữu hạn dòng thì trần vẫn còn. Phần còn lại nhỏ hơn phần còn lại trên hóa đơn của ông hàng xóm, mà phần ấy là $2-(2-\frac1{1000000})$, tức một phần triệu. 3. Không. Số $\frac1{1000}$ lớn hơn $0$, nên hóa đơn của bạn cũng cùng số phận với đá xây cầu, không có tổng. Các tổng riêng của bạn chỉ bằng khoảng một phần nghìn của đá xây cầu, mà một phần nghìn của thứ không có trần thì vẫn không có trần.
+**Lời giải.** 1. Tờ thứ nhất có, vì $\frac1{n^2+5}$ nhỏ hơn $\frac1{n^2}$. Tờ thứ hai không, vì $\frac1{\sqrt n}$ ít nhất bằng $\frac1n$. Ở đây $p$ là một nửa. 2. Có. Bớt đi hữu hạn dòng thì trần vẫn còn. Phần còn lại nhỏ hơn phần còn lại trên hóa đơn của ông hàng xóm, mà phần ấy là $2-(2-\frac1{1\,000\,000})$, tức một phần triệu. 3. Không. Số $\frac1{1000}$ lớn hơn $0$, nên hóa đơn của bạn cũng cùng số phận với đá xây cầu, không có tổng. Các tổng riêng của bạn chỉ bằng khoảng một phần nghìn của đá xây cầu, mà một phần nghìn của thứ không có trần thì vẫn không có trần.
 :::
 
 ## Ghi chú lịch sử

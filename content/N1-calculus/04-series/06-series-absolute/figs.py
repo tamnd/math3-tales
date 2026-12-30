@@ -2,32 +2,32 @@
 from itertools import pairwise
 from math import log, pi
 
-from sheet import BLUE, INK, ORANGE, PALE, Sheet, both
+from sheet import BLUE, INK, ORANGE, PALE, SAND, Sheet, both
 from sums import alice, oliver, ordered, totals
 
 TEXT = {
     'en': dict(
         alice='Alice', oliver='Oliver', used='number of slips used', total='total, coins', charge='charge', refund='refund', out='charges', back='refunds',
         gate='the bill of the gate, slips 1/n', square='the bill with squares, slips 1/n²', each='slips in each purse', coins='coins', goal='the order: 2',
-        road=[('A bill', 'with plus and minus'), ('Drop the signs', 'and add the sizes'), ('Is there a limit?', 'two purses with a brim'),
-              ('Yes: absolute', 'any order, one total'), ('No: conditional', 'the order makes the total'), ('Any number C', 'climb above, fall below')],
+        road=[('A bill', 'with plus and minus'), ('Drop the signs', 'and add the sizes'), ('Do the sizes converge?', 'has each purse a brim?'),
+              ('Any number C', 'climb above, fall below'), ('No: conditional', 'the order makes the sum'), ('Yes: absolute', 'any order, one sum')],
         titles=['Two rows of nine slips. Alice: 1, -1/2, 1/3, -1/4 and so on. Oliver: 1, -1/2, -1/4, 1/3, -1/6, -1/8 and so on',
                 'Two rows of dots. One comes to rest at about 0.693, the other at about 0.347',
-                'Bars for 10, 1000 and 100000 slips. The bars on the left grow, the bars on the right stay as they are',
+                'Bars for 10, 1000 and 100 000 slips. The bars on the left grow, the bars on the right stay as they are',
                 'Two rows of dots which both come to rest at about 0.822',
                 'A line that climbs in small steps to a little above 2, falls by one step and climbs again',
-                'Six boxes with arrows: a bill, drop the signs, is there a limit, absolute, conditional, any number C']),
+                'A bill with plus and minus, then the bill of the sizes, then a question. If the sizes converge, each order gives the same sum. If they do not, the order makes the sum, and any number C can be reached']),
     'vi': dict(
-        alice='Alice', oliver='Oliver', used='số phiếu đã dùng', total='tổng, đồng', charge='phiếu thu', refund='phiếu hoàn', out='túi thu', back='túi hoàn',
+        alice='Alice', oliver='Oliver', used='số phiếu đã dùng', total='tổng riêng, đồng', charge='phiếu thu', refund='phiếu hoàn', out='túi thu', back='túi hoàn',
         gate='hóa đơn cánh cổng, tờ thứ n là 1/n', square='hóa đơn bình phương, tờ thứ n là 1/n²', each='số phiếu trong mỗi túi', coins='đồng', goal='tổng được đặt: 2',
-        road=[('Một hóa đơn', 'có cả cộng và trừ'), ('Bỏ hết dấu', 'rồi cộng các độ lớn'), ('Có giới hạn không?', 'hai túi có mức đầy'),
-              ('Có: tuyệt đối', 'thứ tự nào cũng một tổng'), ('Không: bán hội tụ', 'thứ tự làm nên tổng'), ('Số C bất kỳ', 'leo cho vượt, tụt xuống dưới')],
+        road=[('Một hóa đơn', 'có cả cộng và trừ'), ('Bỏ hết dấu', 'rồi cộng các độ lớn'), ('Tổng ấy hữu hạn không?', 'mỗi túi có mức đầy không?'),
+              ('Số C bất kỳ', 'leo lên rồi tụt xuống'), ('Không: bán hội tụ', 'thứ tự làm nên tổng'), ('Có: hội tụ tuyệt đối', 'thứ tự nào cũng một tổng')],
         titles=['Hai dãy chín tờ phiếu. Alice: 1, -1/2, 1/3, -1/4 và tiếp tục. Oliver: 1, -1/2, -1/4, 1/3, -1/6, -1/8 và tiếp tục',
-                'Hai dãy chấm. Một dãy dừng ở khoảng 0,693, dãy kia ở khoảng 0,347',
-                'Các cột cho 10, 1000 và 100000 phiếu. Cột bên trái lớn dần, cột bên phải giữ nguyên',
-                'Hai dãy chấm cùng dừng ở khoảng 0,822',
+                'Hai dãy chấm. Một dãy lắng về khoảng 0,693, dãy kia về khoảng 0,347',
+                'Các cột cho 10, 1000 và 100 000 phiếu. Cột bên trái lớn dần, cột bên phải giữ nguyên',
+                'Hai dãy chấm cùng lắng về khoảng 0,822',
                 'Một đường leo từng bước nhỏ tới hơn 2 một chút, tụt một bước rồi lại leo',
-                'Sáu ô nối bằng mũi tên: một hóa đơn, bỏ hết dấu, có giới hạn không, tuyệt đối, bán hội tụ, số C bất kỳ']),
+                'Một hóa đơn có cộng và trừ, rồi tổng các độ lớn, rồi một câu hỏi. Nếu tổng ấy hữu hạn thì thứ tự nào cũng cho một tổng. Nếu không thì thứ tự làm nên tổng, và đạt được số C bất kỳ']),
 }
 
 
@@ -52,7 +52,7 @@ def rows(t, num):
 
 def dots(t, num, slips, rests, marks, low, high, names):
     s = Sheet(700, 340)
-    x0, y0, w = 90, 280, 17.5
+    x0, y0, w = 90, 280, 525 / len(slips[0])
     h = 230 / (high - low)
     y = lambda v: y0 - (v - low) * h
     for v in marks:
@@ -68,10 +68,10 @@ def dots(t, num, slips, rests, marks, low, high, names):
         for a, b in pairwise(pts):
             s.line(*a, *b, colour, 1.2)
         for p in pts:
-            s.dot(*p, colour, 4)
+            s.dot(*p, colour, 4 if w > 10 else 2.4)
     for x, v, name, colour in names:
         s.text(x0 + x * w, y(v), name, colour, 'start', 16, True)
-    for n in (1, 5, 10, 15, 20, 25, 30):
+    for n in (1, 5, 10, 15, 20, 25, 30) if w > 10 else (1, 15, 30, 45, 60, 75, 90):
         s.text(x0 + n * w, y0 + 20, n, size=14)
     s.text(x0 + 275, y0 + 46, t['used'], size=15)
     s.text(20, 24, t['total'], at='start', size=15)
@@ -85,8 +85,8 @@ def both_ways(t, num):
 
 def squares(t, num):
     sq = lambda slips: [v * abs(v) for v in slips]
-    return dots(t, num, (sq(alice(30)), sq(oliver(30))), (pi ** 2 / 12,), (.7, .8, .9, 1), .66, 1.02,
-                ((3.6, .895, t['alice'], ORANGE), (4.2, .715, t['oliver'], BLUE)))
+    return dots(t, num, (sq(alice(90)), sq(oliver(90))), (pi ** 2 / 12,), (.7, .8, .9, 1), .66, 1.02,
+                ((9, .895, t['alice'], ORANGE), (12, .715, t['oliver'], BLUE)))
 
 
 def purses(t, num):
@@ -103,7 +103,7 @@ def purses(t, num):
             for dx, v, colour in ((0, up, ORANGE), (38, down, BLUE)):
                 s.rect(x + dx, y0 - v * h, 34, v * h, colour, colour, opacity=.6)
                 s.text(x + dx + 17, y0 - v * h - 6, num(v, 2), colour, size=14, bold=True)
-            s.text(x + 36, y0 + 20, n, size=14)
+            s.text(x + 36, y0 + 20, f'{n:,}'.replace(',', '\u202f') if n > 9999 else n, size=14)
         s.text(x0 + 140, y0 + 42, t['each'], size=14)
         s.text(x0 - 24, 24, name, at='start', size=15, bold=True)
     s.rect(200, 316, 16, 16, ORANGE, ORANGE, opacity=.6)
@@ -142,9 +142,30 @@ def order(t, num):
     return s
 
 
+def tree(s, boxes, links, w=208, h=68, down=118, y=14):
+    """Boxes at (column, row) and arrows between them. A box with several arrows below it is a question, and each arrow is one answer."""
+    at = [(350 + c * 234, y + r * down) for c, r, *_ in boxes]
+    for (x, top), (_, _, title, line, *fill) in zip(at, boxes, strict=True):
+        s.rect(x - w / 2, top, w, h, fill[0] if fill else SAND, INK, r=9, opacity=.18 if fill else 1)
+        s.text(x, top + 29, title, bold=True)
+        s.text(x, top + 51, line, size=14)
+    for a, ends in links:
+        x, top = at[a]
+        for b in ends:
+            bx, below = at[b]
+            if below == top:
+                side = 1 if bx > x else -1
+                s.arrow(x + side * (w / 2 + 3), top + h / 2, bx - side * (w / 2 + 3), top + h / 2, INK, 2)
+                continue
+            s.line(x, top + h + 3, x, top + h + 22, INK, 2)
+            s.line(x, top + h + 22, bx, top + h + 22, INK, 2)
+            s.arrow(bx, top + h + 22, bx, below - 3, INK, 2)
+
+
 def map_(t, num):
     s = Sheet(700, 214)
-    s.road(t['road'])
+    a, b, c, d, e, g = t['road']
+    tree(s, [(-1, 0, *a), (0, 0, *b), (1, 0, *c), (-1, 1, *d), (0, 1, *e, ORANGE), (1, 1, *g, BLUE)], [(0, [1]), (1, [2]), (2, [4, 5]), (4, [3])])
     return s
 
 

@@ -69,6 +69,8 @@ if __name__ == '__main__':
     for k in range(1, 100000):                                                        # two charges and then two refunds, with squares
         sq += 1 / (4 * k - 3) ** 2 + 1 / (4 * k - 1) ** 2 - 1 / (4 * k - 2) ** 2 - 1 / (4 * k) ** 2
     assert show(sq) == '0.822'
+    old, new = [F(1, k * k) for k in (1, 3, 5, 7, 9)], [F(1, 81), F(1), F(1, 25), F(1, 9)]
+    assert set(new) < set(old) and sum(new) < sum(old) < 1.2337
     # the total 2
     row = ordered(2, 200000)
     up = [i for i, (s, _) in enumerate(row, 1) if s < 0]

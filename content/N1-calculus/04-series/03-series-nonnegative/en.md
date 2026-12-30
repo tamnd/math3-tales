@@ -179,7 +179,7 @@ But already Dolsemm was writing a new one. The river was rising, and she needed 
 3. The ratio of your items to those of the stones $\frac1n$ goes to $\frac1{1000}$. Oliver is glad that you pay so little. Is he right?
 
 ::: {.answers}
-**Answers.** 1. The first has one, for $\frac1{n^2+5}$ is less than $\frac1{n^2}$. The second has none, for $\frac1{\sqrt n}$ is at least $\frac1n$. Here $p$ is one half. 2. Yes. If one takes away finitely many lines, there is still a ceiling. The rest is less than the rest of the baker's bill, and that is $2-(2-\frac1{1000000})$, one millionth. 3. No. The number $\frac1{1000}$ is greater than $0$, so your bill behaves like the stones and has no total. Your totals are only about a thousand times smaller at each moment, and a thousandth of something without a ceiling has no ceiling.
+**Answers.** 1. The first has one, for $\frac1{n^2+5}$ is less than $\frac1{n^2}$. The second has none, for $\frac1{\sqrt n}$ is at least $\frac1n$. Here $p$ is one half. 2. Yes. If one takes away finitely many lines, there is still a ceiling. The rest is less than the rest of the baker's bill, and that is $2-(2-\frac1{1\,000\,000})$, one millionth. 3. No. The number $\frac1{1000}$ is greater than $0$, so your bill behaves like the stones and has no total. Your totals are only about a thousand times smaller at each moment, and a thousandth of something without a ceiling has no ceiling.
 :::
 
 ## History notes

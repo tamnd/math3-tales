@@ -42,7 +42,7 @@ In each bracket the refund is one half of the charge, and so one half is left:
 
 $$\frac12-\frac14+\frac16-\frac18+\frac1{10}-\frac1{12}+\cdots=\frac12\Big(1-\frac12+\frac13-\frac14+\cdots\Big)$$
 
-In the last bracket stands the bill of Alice. So the total of Oliver is exactly one half of hers, and this is no accident of the table. (Brackets like these are allowed. They do not move a slip. They only skip some of the totals on the way, and the skipped ones lie nearer and nearer to the others.)
+In the last bracket stands the bill of Alice. So the total of Oliver is exactly one half of hers, and this is no accident of the table. (Brackets like these are allowed. They do not move a slip. They only skip some of the totals on the way. Each skipped total differs from the next one by a single slip, and the slips go to $0$.)
 
 But where is the other half? Count the slips. When both have used $300$ slips, Alice has taken $150$ charges and $150$ refunds, but Oliver only $100$ charges and $200$ refunds. The charges that he left out all come later. But by then he has taken still more refunds in advance. He is always ahead with the refunds, and because there is no last slip, he never has to put this right.
 
@@ -54,17 +54,23 @@ Now Alice did what a careful person does with a mixed bill. She put all charges 
 |---:|---:|---:|
 | 10 | 2.13 | 1.46 |
 | 1000 | 4.44 | 3.74 |
-| 100000 | 6.74 | 6.05 |
+| $100\,000$ | 6.74 | 6.05 |
 
-The refunds are the halves of $1,\frac12,\frac13,\ldots$, and these add up beyond each number, like the steps of the flat stones on the bridge. Each charge is larger than the refund that follows it. So neither purse is ever full. The bill is a race between two sums without a limit, and its total depends on who is allowed to take how many steps.
+The refunds are the halves of $1,\frac12,\frac13,\ldots$, the steps of the flat stones on the bridge. Those pass each number, and so do their halves. Each charge is larger than the refund that follows it, so the purse of charges always holds more. So neither purse is ever full. The total of the bill depends on how fast one takes slips from each of the two.
 
-Compare it with a bill in which slip $n$ is $\frac1{n^2}$ instead of $\frac1n$. Now both purses have a brim: the charges come to about $1.2337$ and the refunds to about $0.4112$. Here the order can do no harm. Look at the purse of charges first. However you mix its slips, the first slips of the new row all stand somewhere in the old row. So no new total can pass the old sum. But the old row is also a mixed new row, so no old total passes the new sum. So the two sums are equal. The same is true for the purse of refunds. In each order of the whole bill, each slip comes at some time, both purses fill up to the brim, and the total is $1.2337-0.4112$, or about $0.8225$.
+Compare it with a bill in which slip $n$ is $\frac1{n^2}$ instead of $\frac1n$. Now each purse has a brim, a level that it fills up to and never passes. For the charges it is at about $1.2337$, for the refunds at about $0.4112$. Here the order can do no harm.
 
-![Figure 3. Left, the purses of the bill of the gate: they grow without a limit. Right, the purses of the bill with squares: each has a brim.](figs/03-en.svg)
+Why? Take the purse of charges first. In the old order its slips are $1,\frac19,\frac1{25},\frac1{49},\frac1{81}$ and so on. Somebody mixes them, and the new row begins with $\frac1{81},1,\frac1{25},\frac19$. All these four slips are among the first five of the old row. So their total is not larger than the total of those five, and that is below $1.2337$. Each other beginning of the new row can be found in a beginning of the old row in the same way. So no new total ever passes the old sum.
 
-To see if both purses have a brim, take all slips without their signs and add them. If this sum of the sizes $\lvert a_1\rvert+\lvert a_2\rvert+\cdots$ has a limit, the series is called **absolutely convergent**. Then it has a sum, and each order gives the same one. If the series has a sum but the sum of the sizes has no limit, it is called **conditionally convergent**. The condition is: do not touch the order.
+Now turn it round. The old row is what you get if you mix the new row back. So no old total passes the new sum. Neither of the two sums is larger than the other, and so they are equal. The same is true for the refunds.
 
-![Figure 4. The bill with squares in the two orders. The rows go different ways and come to the same total, about 0.822.](figs/04-en.svg)
+So in each order of the whole bill, the charges paid go to $1.2337$, the refunds go to $0.4112$, and the total goes to the difference, about $0.8225$.
+
+![Figure 3. Left, the purses of the bill of the gate: they pass each number. Right, the purses of the bill with squares: each has a brim.](figs/03-en.svg)
+
+To see if both purses have a brim, take all slips without their signs and add them. If the series of the sizes $\lvert a_1\rvert+\lvert a_2\rvert+\cdots$ converges, the series is called **absolutely convergent**. Then it has a sum, and each order gives the same one. If a series converges but the series of its sizes does not, it is called **conditionally convergent**. You may still let ten slips change places there: once all ten are used, the totals are the old ones again. But if you mix without end, as Oliver did, the sum can change.
+
+![Figure 4. The bill with squares in the two orders. After 90 slips the two totals are close together. They go to the same sum, about 0.822.](figs/04-en.svg)
 
 ## Oliver orders a total
 
@@ -84,32 +90,32 @@ Why does this go on for ever, and why does it go to $2$? He can always climb aga
 | But take the refunds early here,
 |     And see what that will cost.
 |
-| With ten the order does not count:
-|     You end with one last slip.
-| An endless row gives each amount
-|     To those who steer the ship.
+| With ten the order does not count,
+|     For all are used by night.
+| This endless row gives each amount,
+|     If you arrange it right.
 :::
 
-This matters outside the kitchen too. A crystal of salt is built of charged atoms, plus and minus in turn in all directions, and one adds up how strongly they all hold one atom. That sum is not absolutely convergent. So the books must also say in which order they add, for example in cubes that grow around the atom. But when a sum is absolutely convergent, you can give the slips to a hundred computers, and each may add its part whenever it likes.
+This matters for salt too. A crystal of salt is built of charged atoms, plus and minus in turn in all directions, and one adds up how strongly they all hold one atom. That sum is not absolutely convergent. So the books must also say in which order they add, for example in cubes that grow around the atom. But when a sum is absolutely convergent, you can give the slips to a hundred computers, and each may add its part whenever it likes.
 
 ## The road so far
 
 ![Figure 6. What to ask before you mix the slips of a bill.](figs/06-en.svg)
 
-And who was right at breakfast? Both had added without a mistake, but a gate swings in one order only: out, in, out, in. So the bill of the gate is a row and not a heap, and Oliver paid $0.693$ of a coin.
+And who was right at breakfast? Both had added without a mistake, but a gate swings in one order only: out, in, out, in. That is the order of this bill, and Oliver paid $0.693$ of a coin.
 
 ::: {.verse}
 **Two Purses**
 
-| Put the plus in purse the first,
-|     Put the minus in the next.
-| If then neither purse should burst,
-|     Shuffle, and be not perplexed.
+| Here a purse with all the plus,
+|     There a purse for all the rest.
+| Have they brims? Let none of us
+|     Mix the slips before the test.
 |
-| If they both grow without end,
-|     Then the order makes the sum.
-| Write it down for every friend:
-|     In which order did they come?
+| Both have brims? Then you may mix:
+|     Every order gives one sum.
+| Never full? Then someone picks
+|     What the total shall become.
 :::
 
 Under the plates lay one more paper. The mayor wants a floor for the toll house, and its length is a sum without an end, and its width is one too. To find the area one must multiply them. How does one multiply two bills when neither of them has a last line?
@@ -128,7 +134,7 @@ The bars $\lvert a_n\rvert$ mean the size of a term without its sign, so $\lvert
 |---|---|---|
 | Rearrangement | The same slips in another row | Ask first if the order may change |
 | Absolutely convergent | Two purses with a brim | Then you may add in any order |
-| Conditionally convergent | Two purses that are never full | Then you must keep the order |
+| Conditionally convergent | Two purses that are never full | Then an endless mixing can change the sum |
 | Riemann's rule | Climb until you are above, fall until you are below | Reach any total that somebody orders |
 | Brackets | Scissors, but no slip moves | Allowed when the series has a sum |
 
