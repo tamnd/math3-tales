@@ -5,7 +5,7 @@ form: 2
 
 Bác nông dân cho chiếc ô vào máy, và giờ bác đến đòi lại.
 
-Bác mua mấy cỗ máy cũ chỉ để chặn đống rơm, và lẽ ra chuyện chỉ có thế. Nhưng một cỗ có tấm biển 3 0 / 4 0, nhìn mãi cũng tò mò. Bác đút thử cây chổi, đặt nằm ngang, máy trả ra một cây sào hái lê dài gấp năm. Bác đút cái cào, cũng được như vậy. Đến lúc trời đổ mưa, bác nghĩ: giá có chiếc ô to gấp năm thì che được cả đống rơm. Ô đang ướt nên bác dựng đứng ô mà cho vào, cán chúc xuống dưới. Chẳng có gì chui ra. Bác đợi đến bữa tối, rồi khiêng cỗ máy lên xe bò, chở thẳng đến nhà giáo sư.
+Bác mua mấy cỗ máy cũ chỉ để chặn đống rơm, và lẽ ra chuyện chỉ có thế. Nhưng một cỗ có tấm biển $\begin{pmatrix}3&0\\4&0\end{pmatrix}$, nhìn mãi cũng tò mò. Bác đút thử cây chổi, đặt nằm ngang, máy trả ra một cây sào hái lê dài gấp năm. Bác đút cái cào, cũng được như vậy. Đến lúc trời đổ mưa, bác nghĩ: giá có chiếc ô to gấp năm thì che được cả đống rơm. Ô đang ướt nên bác dựng đứng ô mà cho vào, cán chúc xuống dưới. Chẳng có gì chui ra. Bác đợi đến bữa tối, rồi khiêng cỗ máy lên xe bò, chở thẳng đến nhà giáo sư.
 
 Oliver ghé mắt vào khe trước, rồi vòng ra ghé mắt vào khe sau. Nhìn xuyên qua máy thấy rõ đôi ủng của bác nông dân. Vậy chiếc ô ở đâu?
 
@@ -26,7 +26,7 @@ Lắc máy cũng vô ích. Cô bé Alice tính xem phải chỉnh ba cỗ máy t
 
 Trong hai giá trị kỳ dị có một số bằng $0$, và chiếc ô đã đứng đúng theo hướng ấy. Số lượng giá trị kỳ dị khác $0$ gọi là **hạng** của cỗ máy. Hạng đếm những hướng đôi một vuông góc mà máy còn giữ lại được. Cỗ máy làm hỏng bữa trưa có hạng $2$, cỗ máy này có hạng $1$.
 
-Đếm số $0$ trên biển thì không biết được hạng. Tấm biển 1 1 / 1 1 chẳng có số $0$ nào, thế mà hai giá trị kỳ dị lại là $2$ và $0$: máy đưa $(1;1)$ đến $(2;2)$, còn $(1;-1)$ thì đến $(0;0)$.
+Đếm số $0$ trên biển thì không biết được hạng. Tấm biển $\begin{pmatrix}1&1\\1&1\end{pmatrix}$ chẳng có số $0$ nào, thế mà hai giá trị kỳ dị lại là $2$ và $0$: máy đưa $(1;1)$ đến $(2;2)$, còn $(1;-1)$ thì đến $(0;0)$.
 
 ![Hình 1. Cỗ máy làm gì với mũi tên nằm ngang và với mũi tên đứng.](figs/01-vi.svg)
 
@@ -36,7 +36,7 @@ Oliver chưa chịu. Cậu nghĩ chiếc ô chỉ mắc kẹt, trước sau gì 
 
 Trong cả khu vườn, cậu đã chọn đúng cái chỗ mà không món đồ nào từ máy này đến được. Cho gì vào cũng thế, máy giữa làm mọi thứ nằm ngang, rồi máy cuối xoay những thứ nằm ngang vào cùng một đường thẳng. Phía trước khe có hai gian: một gian cho những gì được kéo, một gian cho những gì bị mất. Phía sau khe cũng có hai gian: một gian đồ vật đến được, một gian không bao giờ có gì đến. Mũi tên dài $0$ thì gian nào cũng có. Trong bảng, "chỉ có 0" nghĩa là gian ấy không có gì khác ngoài mũi tên này, coi như bỏ trống.
 
-| Gian | Tên gọi | Máy của bác nông dân | Máy 3 0 / 4 5 | Máy của cô nặn tượng |
+| Gian | Tên gọi | Máy của bác nông dân | Máy $\begin{pmatrix}3&0\\4&5\end{pmatrix}$ | Máy của cô nặn tượng |
 |---|---|---|---|---|
 | Phía trước, được kéo | Không gian hàng | đường thẳng qua (1; 0) | cả mặt phẳng | cả mặt phẳng |
 | Phía trước, bị mất | Không gian nghiệm | đường thẳng qua (0; 1) | chỉ có 0 | chỉ có 0 |
@@ -61,7 +61,7 @@ Vì thế, người đứng sau máy không cách nào biết được chiếc n
 
 Trời còn mưa nên bác nông dân ở lại uống trà. Bác thổi kèn tuba trong ban nhạc của làng, và bác thấy lạ là ba cỗ máy lại làm việc lần lượt. Trong ban nhạc thì mọi người chơi cùng lúc, người nghe nghe được tổng của tất cả. Alice thử xem có tháo cỗ máy theo kiểu ấy được không. Cô theo riêng cánh thứ nhất đi qua cả ba máy, rồi theo riêng cánh thứ hai. Thế là có hai nhạc công làm việc bên cạnh nhau.
 
-Mỗi nhạc công có một cánh $\mathbf v$, một số $\sigma$ và một cánh $\mathbf u$. Họ dùng tích vô hướng của chương 1 để đo xem mũi tên đi được bao xa dọc theo $\mathbf v$, nhân số đo ấy với $\sigma$, rồi gửi kết quả ra theo $\mathbf u$. Trong máy 3 0 / 4 5, người thứ nhất có $\mathbf v_1=(0{,}707;0{,}707)$, $\sigma_1=6{,}708$ và $\mathbf u_1=(0{,}316;0{,}949)$. Người thứ hai có $\mathbf v_2=(-0{,}707;0{,}707)$, $\sigma_2=2{,}236$ và $\mathbf u_2=(-0{,}949;0{,}316)$. Khi mũi tên $(1;0)$ đi vào, cả hai đo được cùng một độ dài, nhưng số đo của người thứ hai mang dấu trừ, vì hình chiếu của mũi tên rơi vào nửa phía sau của cánh (Hình 4).
+Mỗi nhạc công có một cánh $\mathbf v$, một số $\sigma$ và một cánh $\mathbf u$. Họ dùng tích vô hướng của chương 1 để đo xem mũi tên đi được bao xa dọc theo $\mathbf v$, nhân số đo ấy với $\sigma$, rồi gửi kết quả ra theo $\mathbf u$. Trong máy $\begin{pmatrix}3&0\\4&5\end{pmatrix}$, người thứ nhất có $\mathbf v_1=(0{,}707;0{,}707)$, $\sigma_1=6{,}708$ và $\mathbf u_1=(0{,}316;0{,}949)$. Người thứ hai có $\mathbf v_2=(-0{,}707;0{,}707)$, $\sigma_2=2{,}236$ và $\mathbf u_2=(-0{,}949;0{,}316)$. Khi mũi tên $(1;0)$ đi vào, cả hai đo được cùng một độ dài, nhưng số đo của người thứ hai mang dấu trừ, vì hình chiếu của mũi tên rơi vào nửa phía sau của cánh (Hình 4).
 
 | Nhạc công | Đo được | Nhân với σ của mình | Gửi ra |
 |---|---|---|---|
@@ -85,9 +85,9 @@ Máy của bác nông dân chỉ có một nhạc công, và hễ cái gì đứ
 
 ## Diện tích
 
-Cho một hình vuông cạnh $1$ vào máy 3 0 / 4 5. Phép xoay không làm thay đổi diện tích. Phép kéo thì nhân diện tích với $\sqrt{45}\approx6{,}71$ rồi với $\sqrt5\approx2{,}24$, nhân lại là $\sqrt{225}=15$ lần. Vậy với bảng số vuông, tích các giá trị kỳ dị là hệ số nhân của diện tích, và đó cũng là định thức bỏ dấu đi. Bác nông dân cứ nghĩ số trên biển càng lớn thì đồ vật chui ra càng to. Nhưng tấm biển 1000 1000 / 1000 1000 có giá trị kỳ dị $2000$ và $0$, nên cánh đồng nào vào máy cũng thành một đường thẳng, diện tích bằng $0$.
+Cho một hình vuông cạnh $1$ vào máy $\begin{pmatrix}3&0\\4&5\end{pmatrix}$. Phép xoay không làm thay đổi diện tích. Phép kéo thì nhân diện tích với $\sqrt{45}\approx6{,}71$ rồi với $\sqrt5\approx2{,}24$, nhân lại là $\sqrt{225}=15$ lần. Vậy với bảng số vuông, tích các giá trị kỳ dị là hệ số nhân của diện tích, và đó cũng là định thức bỏ dấu đi. Bác nông dân cứ nghĩ số trên biển càng lớn thì đồ vật chui ra càng to. Nhưng tấm biển $\begin{pmatrix}1000&1000\\1000&1000\end{pmatrix}$ có giá trị kỳ dị $2000$ và $0$, nên cánh đồng nào vào máy cũng thành một đường thẳng, diện tích bằng $0$.
 
-![Hình 6. Qua máy 3 0 / 4 5, hình vuông diện tích 1 thành hình bình hành diện tích 15. Qua máy của bác nông dân, hình vuông chỉ còn là một đoạn thẳng.](figs/06-vi.svg)
+![Hình 6. Qua máy $\begin{pmatrix}3&0\\4&5\end{pmatrix}$, hình vuông diện tích 1 thành hình bình hành diện tích 15. Qua máy của bác nông dân, hình vuông chỉ còn là một đoạn thẳng.](figs/06-vi.svg)
 
 ## Đường quay về
 
@@ -95,7 +95,7 @@ Muốn làm ngược ba việc thì phải bắt đầu từ việc cuối cùng
 
 $$A^{-1}=V\,\Sigma^{-1}\,U^{\mathsf T}$$
 
-Ở máy 3 0 / 4 5, khi quay về, cánh dài được nhân với $1/6{,}71\approx0{,}15$ và cánh ngắn được nhân với $1/2{,}24\approx0{,}45$. Lúc đi cánh nào được kéo ít nhất thì lúc về phải kéo mạnh nhất. Còn với máy của bác nông dân thì phải chia cho $0$, nên không có đường về.
+Ở máy $\begin{pmatrix}3&0\\4&5\end{pmatrix}$, khi quay về, cánh dài được nhân với $1/6{,}71\approx0{,}15$ và cánh ngắn được nhân với $1/2{,}24\approx0{,}45$. Lúc đi cánh nào được kéo ít nhất thì lúc về phải kéo mạnh nhất. Còn với máy của bác nông dân thì phải chia cho $0$, nên không có đường về.
 
 ![Hình 7. Đường quay về. Các máy đứng theo thứ tự ngược lại, và hai độ dài chuyển thành phép chia.](figs/07-vi.svg)
 
@@ -137,7 +137,7 @@ Ra đến cổng, bác nông dân còn ngoái lại. Bác hàng xóm cũng mua m
 
 Không gian nghiệm gồm các $\mathbf x$ có $A\mathbf x=\mathbf 0$. Không gian nghiệm trái gồm các $\mathbf y$ có $A^{\mathsf T}\mathbf y=\mathbf 0$, tức là những mũi tên vuông góc với mọi thứ đi ra. Dấu chấm trong $\mathbf v_1\cdot\mathbf x$ là tích vô hướng, cho biết $\mathbf x$ đi được bao xa dọc theo $\mathbf v_1$.
 
-Chỉ biết các giá trị kỳ dị thì chưa biết điều gì xảy ra khi máy chạy hai lần. Với máy 3 0 / 4 5, tích $AA$ có tấm biển 9 0 / 32 25, và lực kéo mạnh nhất là $41{,}2$ chứ không phải $6{,}71\cdot6{,}71\approx45$. Mũi tên dài nhất lúc đi ra không trùng với cánh mà máy kéo mạnh nhất, nên lần thứ hai mũi tên ấy không được kéo hết sức nữa. Với cỗ máy phải chạy cả trăm lần, hãy dùng các vector riêng của chương 8.
+Chỉ biết các giá trị kỳ dị thì chưa biết điều gì xảy ra khi máy chạy hai lần. Với máy $\begin{pmatrix}3&0\\4&5\end{pmatrix}$, tích $AA$ có tấm biển $\begin{pmatrix}9&0\\32&25\end{pmatrix}$, và lực kéo mạnh nhất là $41{,}2$ chứ không phải $6{,}71\cdot6{,}71\approx45$. Mũi tên dài nhất lúc đi ra không trùng với cánh mà máy kéo mạnh nhất, nên lần thứ hai mũi tên ấy không được kéo hết sức nữa. Với cỗ máy phải chạy cả trăm lần, hãy dùng các vector riêng của chương 8.
 
 ## Sổ tay của Alice
 
@@ -154,7 +154,7 @@ Chỉ biết các giá trị kỳ dị thì chưa biết điều gì xảy ra kh
 ## Thử nghĩ xem
 
 1. Một cỗ máy nhận ba số và trả ra năm số. Các giá trị kỳ dị là $4$, $2$ và $0$. Mỗi gian trong bốn gian của máy cần bao nhiêu mũi tên dài $1$, đôi một vuông góc, để sinh ra?
-2. Cho chiếc ô vào máy 0 3 / 0 0. Cầm ô thế nào thì mất ô, cầm thế nào thì ô được kéo mạnh nhất? Ô đi ra theo hướng nào?
+2. Cho chiếc ô vào máy $\begin{pmatrix}0&3\\0&0\end{pmatrix}$. Cầm ô thế nào thì mất ô, cầm thế nào thì ô được kéo mạnh nhất? Ô đi ra theo hướng nào?
 3. Một cỗ máy vuông có chín con số, với các giá trị kỳ dị $4$, $2$ và $0{,}5$. Máy làm thể tích của một khối lập phương thay đổi thế nào? Trên đường về, lực kéo mạnh nhất là bao nhiêu?
 
 ::: {.answers}

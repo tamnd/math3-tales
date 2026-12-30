@@ -5,7 +5,7 @@ form: 2
 
 The farmer had put an umbrella into the machine, and he wanted it back.
 
-He had bought the old machines to hold down his haystack, and that would have been the end of it. But one of them had a brass plate with 3 0 / 4 0, and he had grown curious. He pushed in a broom, lying flat, and out came a pole for picking pears, five times as long. He pushed in a rake with the same success. Then it began to rain. He thought that an umbrella five times as large would keep the whole haystack dry, and because the umbrella was wet he put it in upright, with the handle down. Nothing came out. He waited until supper, and after that he put the machine on his cart and came to complain.
+He had bought the old machines to hold down his haystack, and that would have been the end of it. But one of them had a brass plate with $\begin{pmatrix}3&0\\4&0\end{pmatrix}$, and he had grown curious. He pushed in a broom, lying flat, and out came a pole for picking pears, five times as long. He pushed in a rake with the same success. Then it began to rain. He thought that an umbrella five times as large would keep the whole haystack dry, and because the umbrella was wet he put it in upright, with the handle down. Nothing came out. He waited until supper, and after that he put the machine on his cart and came to complain.
 
 Oliver looked into the front slot and then into the back slot. You could see the farmer's boots through it. Where was the umbrella?
 
@@ -29,7 +29,7 @@ There is no use in shaking a machine. Alice worked out how the three machines on
 
 One of the two singular values is $0$, and the umbrella had stood exactly in that direction. The number of singular values that are not $0$ is called the **rank** of a machine. It counts the directions at right angles in which something survives. The lunch machine has rank $2$, and this one has rank $1$.
 
-You cannot see the rank by counting the zeros on the plate. The plate 1 1 / 1 1 has no zero at all, and still its singular values are $2$ and $0$: it sends $(1,1)$ to $(2,2)$ and $(1,-1)$ to $(0,0)$.
+You cannot see the rank by counting the zeros on the plate. The plate $\begin{pmatrix}1&1\\1&1\end{pmatrix}$ has no zero at all, and still its singular values are $2$ and $0$: it sends $(1,1)$ to $(2,2)$ and $(1,-1)$ to $(0,0)$.
 
 ![Figure 1. What the umbrella machine does with a flat arrow and with an upright arrow.](figs/01-en.svg)
 
@@ -64,7 +64,7 @@ So nobody who stands behind the machine can say which of them went in. The uprig
 
 The farmer stayed for tea, since it was still raining. He played the tuba in the village band, and he found it odd that three machines should work one after the other. In a band all play at the same time, and what you hear is the sum. Alice tried whether a machine can be cut in that way too. She followed only the first arm through all three machines, and then only the second. So she got two players who work side by side.
 
-Each player does three things. He measures how far the arrow goes along his own arm $\mathbf v$, with the dot product of chapter 1. He multiplies this by his number $\sigma$. And he sends the result out along his arm $\mathbf u$. In the lunch machine 3 0 / 4 5 the first player has $\mathbf v_1=(0.707,0.707)$, $\sigma_1=6.708$ and $\mathbf u_1=(0.316,0.949)$. The second has $\mathbf v_2=(-0.707,0.707)$, $\sigma_2=2.236$ and $\mathbf u_2=(-0.949,0.316)$. When the arrow $(1,0)$ comes in, both measure the same length, but the second one with a minus sign, because the shadow of the arrow falls on the back half of his arm (Figure 4).
+Each player does three things. He measures how far the arrow goes along his own arm $\mathbf v$, with the dot product of chapter 1. He multiplies this by his number $\sigma$. And he sends the result out along his arm $\mathbf u$. In the lunch machine $\begin{pmatrix}3&0\\4&5\end{pmatrix}$ the first player has $\mathbf v_1=(0.707,0.707)$, $\sigma_1=6.708$ and $\mathbf u_1=(0.316,0.949)$. The second has $\mathbf v_2=(-0.707,0.707)$, $\sigma_2=2.236$ and $\mathbf u_2=(-0.949,0.316)$. When the arrow $(1,0)$ comes in, both measure the same length, but the second one with a minus sign, because the shadow of the arrow falls on the back half of his arm (Figure 4).
 
 | Player | Measures | Multiplies by his σ | Sends out |
 |---|---|---|---|
@@ -88,7 +88,7 @@ The farmer's machine has only one player, and he cannot hear upright things. The
 
 ## Areas
 
-A square with side $1$ goes into the lunch machine. Turning does not change its area, and stretching multiplies it by $\sqrt{45}\approx6.71$ and by $\sqrt5\approx2.24$, which makes $\sqrt{225}=15$. So for a square table the product of the singular values is the factor for areas, and this is the size of the determinant, without its sign. The farmer had thought that large numbers on a plate make large things. But the plate 1000 1000 / 1000 1000 has the singular values $2000$ and $0$, and it makes every field into a line with the area $0$.
+A square with side $1$ goes into the lunch machine. Turning does not change its area, and stretching multiplies it by $\sqrt{45}\approx6.71$ and by $\sqrt5\approx2.24$, which makes $\sqrt{225}=15$. So for a square table the product of the singular values is the factor for areas, and this is the size of the determinant, without its sign. The farmer had thought that large numbers on a plate make large things. But the plate $\begin{pmatrix}1000&1000\\1000&1000\end{pmatrix}$ has the singular values $2000$ and $0$, and it makes every field into a line with the area $0$.
 
 ![Figure 6. A square of area 1 becomes a slanted figure of area 15 in the lunch machine. The farmer's machine makes a line of it.](figs/06-en.svg)
 
@@ -140,7 +140,7 @@ At the gate the farmer turned round once more. His neighbour, he said, had also 
 
 The null space holds the $\mathbf x$ with $A\mathbf x=\mathbf 0$. The left null space holds the $\mathbf y$ with $A^{\mathsf T}\mathbf y=\mathbf 0$, which are the arrows at a right angle to everything that comes out. The dot in $\mathbf v_1\cdot\mathbf x$ is the dot product, and it measures how far $\mathbf x$ goes along $\mathbf v_1$.
 
-The singular values alone do not say what happens if a machine works twice. For the lunch machine $AA$ has the plate 9 0 / 32 25, and its longest pull is $41.2$ and not $6.71\cdot6.71\approx45$. The longest arrow that comes out does not lie along the special arm that has to go in again. For a machine that works a hundred times, use the eigenvectors of chapter 8.
+The singular values alone do not say what happens if a machine works twice. For the lunch machine $AA$ has the plate $\begin{pmatrix}9&0\\32&25\end{pmatrix}$, and its longest pull is $41.2$ and not $6.71\cdot6.71\approx45$. The longest arrow that comes out does not lie along the special arm that has to go in again. For a machine that works a hundred times, use the eigenvectors of chapter 8.
 
 ## Alice's notebook
 
@@ -157,7 +157,7 @@ The singular values alone do not say what happens if a machine works twice. For 
 ## Think about it
 
 1. A machine takes three numbers and gives five. Its singular values are $4$, $2$ and $0$. How many arrows of length $1$ at right angles span each of its four rooms?
-2. The machine 0 3 / 0 0 gets an umbrella. How must you hold it so that it is lost, and how so that it is pulled most? In which direction does it come out?
+2. The machine $\begin{pmatrix}0&3\\0&0\end{pmatrix}$ gets an umbrella. How must you hold it so that it is lost, and how so that it is pulled most? In which direction does it come out?
 3. A square machine with nine numbers has the singular values $4$, $2$ and $0.5$. What does it do to the volume of a cube? What is the largest pull on the way back?
 
 ::: {.answers}

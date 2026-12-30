@@ -18,7 +18,7 @@ Cho một hình tròn vào cỗ máy bốn con số, ta nhận được hình el
 
 **Xoay chữ thập.** Hãy xoay chữ thập trên hình tròn cho đến khi góc đi ra rộng đúng 90 độ. Trước khi xoay, thử đoán xem phải xoay ít hay nhiều. Khi nào thấy đã vuông thì bấm nút, rồi đọc độ dài hai cánh. Trong bốn cỗ máy có một cỗ sẽ làm bạn bất ngờ.
 
-Làm trên giấy: bốn cỗ máy là máy 3 0 / 4 5, máy 1 1 / 0 1, máy 0 −2 / 2 0 và máy 1 2 / 3 1. Hình trên vẽ máy thứ nhất, với chữ thập xoay 20 độ. Máy này đưa mũi tên $(x;\,y)$ đến $(3x;\,4x+5y)$. Lần lượt cho ba chữ thập đi qua: $(1;\,0)$ và $(0;\,1)$, rồi $(0{,}8;\,0{,}6)$ và $(-0{,}6;\,0{,}8)$, sau cùng là $(0{,}6;\,0{,}8)$ và $(-0{,}8;\,0{,}6)$. Với hai mũi tên đi ra, nhân hai số thứ nhất với nhau, nhân hai số thứ hai với nhau rồi cộng lại. Đó là phép thử góc vuông ở chương 10. Bạn sẽ được $20$, rồi $5{,}6$, rồi $-5{,}6$. Lớn hơn 0 là góc còn hẹp, nhỏ hơn 0 là góc đã quá rộng, đúng bằng 0 là vuông. Vậy chỗ vuông nằm giữa hai chữ thập sau. Ở đâu nhỉ? Tìm xong, hãy thử ba máy còn lại theo cùng cách ấy.
+Làm trên giấy: bốn cỗ máy là máy $\begin{pmatrix}3&0\\4&5\end{pmatrix}$, máy $\begin{pmatrix}1&1\\0&1\end{pmatrix}$, máy $\begin{pmatrix}0&-2\\2&0\end{pmatrix}$ và máy $\begin{pmatrix}1&2\\3&1\end{pmatrix}$. Hình trên vẽ máy thứ nhất, với chữ thập xoay 20 độ. Máy này đưa mũi tên $(x;\,y)$ đến $(3x;\,4x+5y)$. Lần lượt cho ba chữ thập đi qua: $(1;\,0)$ và $(0;\,1)$, rồi $(0{,}8;\,0{,}6)$ và $(-0{,}6;\,0{,}8)$, sau cùng là $(0{,}6;\,0{,}8)$ và $(-0{,}8;\,0{,}6)$. Với hai mũi tên đi ra, nhân hai số thứ nhất với nhau, nhân hai số thứ hai với nhau rồi cộng lại. Đó là phép thử góc vuông ở chương 10. Bạn sẽ được $20$, rồi $5{,}6$, rồi $-5{,}6$. Lớn hơn 0 là góc còn hẹp, nhỏ hơn 0 là góc đã quá rộng, đúng bằng 0 là vuông. Vậy chỗ vuông nằm giữa hai chữ thập sau. Ở đâu nhỉ? Tìm xong, hãy thử ba máy còn lại theo cùng cách ấy.
 :::
 
 Anh điện báo viên ghi: *20, hẹp. 5,6, vẫn hẹp. −5,6, rộng quá.* Con số ấy thay đổi từ từ chứ không nhảy cóc, nên ở giữa hai chữ thập sau thế nào cũng có lúc bằng 0. Đây không phải chuyện may rủi. Xoay hết một góc vuông thì chữ thập lại nằm đúng chỗ cũ, chỉ có một cánh quay ngược, và con số từ $20$ thành $-20$. Với mọi cỗ máy bốn con số, cứ xoay một góc vuông là con số này đổi dấu. Nếu ban đầu con số chưa bằng 0 thì muốn đổi dấu phải đi qua 0.
@@ -100,16 +100,16 @@ Anh điện báo viên xếp tên mình bằng đậu. Hết mười một mản
 7. Bảo cậu rằng làm thế chẳng đỡ tốn chút nào. Một mảnh tốn $30+40+1=71$ số, hai mươi mảnh tốn $1420$ số, mà cả bảng chỉ có $1200$. Nhiều nhất $16$ mảnh thì còn có lợi.
 8. Chữ Z. Chữ E có hai kiểu hàng, 1 1 1 1 1 và 1 0 0 0 0, nên cần hai mảnh. Chữ Z có bốn kiểu, 1 1 1 1 1, 0 0 0 1 0, 0 0 1 0 0 và 0 1 0 0 0, không kiểu nào pha trộn được từ các kiểu kia, nên cần bốn mảnh. Nét chéo tốn kém, y như sợi dây diều.
 9. Từ $A=U\Sigma V^{\mathsf T}$ suy ra $A^{\mathsf T}=V\Sigma^{\mathsf T}U^{\mathsf T}$. Hai máy xoay đổi chỗ cho nhau, còn máy ở giữa vẫn kéo như cũ.
-10. Không phải lúc nào cũng thế. Lực kéo ấy không bao giờ quá $12$, vì mũi tên dài $1$ qua máy trước dài nhất là $3$, qua máy sau dài nhất là $12$. Nhưng chỉ đạt $12$ khi máy trước đưa mũi tên dài nhất vào đúng hướng mà máy sau kéo mạnh nhất. Nếu máy trước là máy 3 0 / 0 1, máy sau là máy 1 0 / 0 4 thì lực kéo lớn nhất của cả hai máy chỉ là $4$.
+10. Không phải lúc nào cũng thế. Lực kéo ấy không bao giờ quá $12$, vì mũi tên dài $1$ qua máy trước dài nhất là $3$, qua máy sau dài nhất là $12$. Nhưng chỉ đạt $12$ khi máy trước đưa mũi tên dài nhất vào đúng hướng mà máy sau kéo mạnh nhất. Nếu máy trước là máy $\begin{pmatrix}3&0\\0&1\end{pmatrix}$, máy sau là máy $\begin{pmatrix}1&0\\0&4\end{pmatrix}$ thì lực kéo lớn nhất của cả hai máy chỉ là $4$.
 
 **Xoay chữ thập.** Chữ thập đặc biệt phải xoay bấy nhiêu, và khi đi ra hai cánh dài bấy nhiêu:
 
 | Máy | Góc xoay | Hai cánh |
 |---|---|---|
-| 3 0 / 4 5 | $45$ độ | $6{,}71$ và $2{,}24$ |
-| 1 1 / 0 1 | khoảng $58{,}3$ độ | $1{,}62$ và $0{,}62$ |
-| 0 −2 / 2 0 | bao nhiêu cũng được | $2$ và $2$ |
-| 1 2 / 3 1 | khoảng $31{,}7$ độ | $3{,}62$ và $1{,}38$ |
+| $\begin{pmatrix}3&0\\4&5\end{pmatrix}$ | $45$ độ | $6{,}71$ và $2{,}24$ |
+| $\begin{pmatrix}1&1\\0&1\end{pmatrix}$ | khoảng $58{,}3$ độ | $1{,}62$ và $0{,}62$ |
+| $\begin{pmatrix}0&-2\\2&0\end{pmatrix}$ | bao nhiêu cũng được | $2$ và $2$ |
+| $\begin{pmatrix}1&2\\3&1\end{pmatrix}$ | khoảng $31{,}7$ độ | $3{,}62$ và $1{,}38$ |
 
 Chỗ bất ngờ là máy thứ ba. Máy này chỉ xoay và phóng to gấp đôi, nên chữ thập nào cũng vẫn vuông.
 
