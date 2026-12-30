@@ -1,5 +1,5 @@
 ---
-title: Những ngọn đèn dọc luồng nước
+title: Những ngọn đèn dọc luồng thuyền
 form: 2
 quote: "Tôi không có ác cảm gì với thuyền. Tôi chỉ không thích thuyền vào giờ ăn sáng."
 by: "Bà chủ quán, thư gửi hãng bảo hiểm"
@@ -9,15 +9,15 @@ Trên vách bếp của quán trọ có một lỗ thủng hình chiếc thuyề
 
 Quán nằm bên bờ Sông Dài và mang tên Còn Một Bước Nữa. Chỉ khách lạ mới thấy cái tên ấy buồn cười. Người vùng sông này có mười một từ để nói "gần hơn". Có từ dành cho vật gần hơn một cánh đồng, lại có từ dành cho vật gần hơn một cái chóp mũi. Riêng "đã đến" thì họ không có từ nào cả. Ai hỏi thuyền đã đến chưa, họ sẽ nhìn người ấy bằng ánh mắt hiền lành rồi đáp rằng thuyền gần hơn rồi.
 
-Cô bé Alice thích điều đó, vì từ chương trước cô đã mang theo một câu hỏi: đến gần mãi mà không có bước cuối cùng thì nghĩa là gì? Oliver thì không thích bằng. Cậu muốn bữa sáng của mình đến hẳn hoi.
+Cô bé Alice thích điều đó, vì từ chương trước cô bé vẫn còn vướng một câu hỏi: đến gần mãi mà không có bước cuối cùng thì nghĩa là gì? Oliver thì không thích bằng. Cậu chỉ mong bữa sáng đến nơi hẳn hoi.
 
 Người đến lại là hoa tiêu của thuyền thư, tên là Palsev. Bà mặc áo dầu vàng từ đầu đến chân và ngậm một chiếc tẩu không có thuốc. Trên một dòng sông nhiều sương đến thế, bà bảo, bỏ tiền ra mua khói thì phí quá.
 
 ## Mỗi tối một ngọn đèn
 
-Có một luồng nước mới mà bà phải học thuộc. Trước nay ở đó chưa hề có đèn, nên những người thắp đèn trên sông đã định ra một kế hoạch. Tối ngày 1 họ thắp đèn số 1. Tối ngày 2 họ thắp đèn số 2, ngược lên thượng nguồn thêm một quãng, rồi tiếp tục như thế, mỗi tối một ngọn. Đèn nào cũng treo trên một cây cọc giữa dòng, và vị trí của đèn được đo từ bờ có quán trọ. Đèn 1 cách bờ 40 mét, đèn 2 cách bờ 30 mét.
+Có một luồng thuyền mới mà bà phải học thuộc, tức là một lối đủ sâu cho thuyền đi. Trước nay ở đó chưa hề có đèn, nên những người thắp đèn trên sông đã định ra một kế hoạch. Tối ngày 1 họ thắp đèn số 1. Tối ngày 2 họ thắp đèn số 2, ngược lên thượng nguồn thêm một quãng, rồi tiếp tục như thế, mỗi tối một ngọn. Đèn nào cũng treo trên một cây cọc giữa dòng, và vị trí của đèn được đo từ bờ có quán trọ. Đèn 1 cách bờ 40 mét, đèn 2 cách bờ 30 mét.
 
-![Hình 1. Luồng nước nhìn từ trên cao. Cọc đèn nối nhau ngược lên thượng nguồn, mỗi tối thêm một cọc. Con số cạnh mỗi đèn là khoảng cách tới bờ có quán trọ, tính bằng mét.](figs/01-vi.svg)
+![Hình 1. Luồng thuyền nhìn từ trên cao. Cọc đèn nối nhau ngược lên thượng nguồn, mỗi tối thêm một cọc. Con số cạnh mỗi đèn là khoảng cách tới bờ có quán trọ, tính bằng mét.](figs/01-vi.svg)
 
 | Đèn số | 1 | 2 | 3 | 4 | 5 | 6 | ... |
 |---|---|---|---|---|---|---|---|
@@ -25,15 +25,15 @@ Có một luồng nước mới mà bà phải học thuộc. Trước nay ở �
 
 Oliver hỏi đèn cuối cùng là đèn số mấy. Bà Palsev phải bỏ tẩu ra khỏi miệng mới cười được. Làm gì có đèn cuối cùng. Sông còn chảy tiếp, tối nào rồi cũng có tối sau, mà những người thắp đèn thì đã ký hợp đồng.
 
-Cậu bèn hỏi đèn số 7 sẽ ở đâu, và câu này thì có ngay lời đáp. Nhưng giữa sương mù, một hoa tiêu chỉ nhìn thấy ba ngọn đèn, có khi hai, rồi đến ba ngọn khác. "Ta không lái theo một ngọn đèn," bà nói. "Ta muốn biết cả hàng đèn ấy dẫn về đâu."
+Cậu bèn hỏi đèn số 7 sẽ ở đâu, và câu này thì có ngay lời đáp. Nhưng giữa sương mù, một hoa tiêu chỉ nhìn thấy ba ngọn đèn, có khi hai, rồi đến ba ngọn khác. "Bác không lái theo một ngọn đèn," bà nói. "Bác muốn biết cả dãy đèn ấy dẫn về đâu."
 
-Câu hỏi nghe hơi lạ. Đèn treo trên cọc thì có đi đâu. Cái đi được là cả hàng đèn, và muốn hỏi hàng đèn đi về đâu, trước hết phải biết hàng đèn ấy là gì đã.
+Đèn treo trên cọc thì có đi đâu. Bà hỏi về cả dãy: cứ lần theo từng ngọn, hết ngọn này đến ngọn kia, thì ta được dẫn về chỗ nào? Muốn hỏi như thế, trước hết phải biết dãy đèn là gì đã.
 
 ## Mỗi số đổi lấy một số
 
-Đó không phải một danh sách có điểm dừng. Cũng chưa có ai viết xong danh sách ấy. Những người thắp đèn chỉ có trong tay một **quy tắc**: bạn nêu một trong các số 1, 2, 3, ..., quy tắc cho bạn một vị trí. Đèn số 1000 chưa ai thắp, nhưng chỗ treo thì đã định rồi.
+Chưa có ai viết xong danh sách tất cả các vị trí, và sẽ chẳng bao giờ có ai viết xong. Những người thắp đèn chỉ có trong tay một **quy tắc**: bạn nêu một trong các số 1, 2, 3, ..., quy tắc cho bạn một vị trí. Đèn số 1000 chưa ai thắp, nhưng chỗ treo thì đã định rồi.
 
-Các nhà toán học gọi đó là một **dãy số**. Số thứ tự của đèn là **chỉ số**, viết là $n$. Vị trí của đèn thứ $n$ là **số hạng** $a_n$, đọc là "a n". Như vậy $a_1=40$, $a_2=30$ và $a_4=25$. Còn khi muốn nói đến cả hàng đèn cùng một lúc, người ta viết $(a_n)$, có dấu ngoặc bao quanh. Hai ký hiệu ấy khác nhau như một ngọn đèn khác với cả luồng nước: $a_4$ là một con số, còn $(a_n)$ là một quy tắc có câu trả lời cho mọi $n$.
+Các nhà toán học gọi đó là một **dãy số**. Số thứ tự của đèn là **chỉ số**, viết là $n$. Vị trí của đèn thứ $n$ là **số hạng** $a_n$, đọc là "a n". Như vậy $a_1=40$, $a_2=30$ và $a_4=25$. Còn khi muốn nói đến cả dãy đèn cùng một lúc, người ta viết $(a_n)$, có dấu ngoặc bao quanh. Hai ký hiệu ấy khác nhau như một ngọn đèn khác với cả luồng: $a_4$ là một con số, còn $(a_n)$ là một quy tắc có câu trả lời cho mọi $n$.
 
 ![Hình 2. Dãy số là một quy tắc. Đưa vào một trong các số 1, 2, 3, ..., quy tắc trả ra một vị trí tính bằng mét.](figs/02-vi.svg)
 
@@ -45,13 +45,13 @@ $$a_n=20+\frac{20}{n}.$$
 
 Công thức này cho ra bảng ở trên. Từ đây cũng có ngay vị trí của đèn 100, chỉ bằng một phép tính: $20+\frac{20}{100}=20{,}2$.
 
-Người thứ hai ghét phải chia cho những số lớn. Cô chỉ nhìn **ngọn đèn liền trước**. Đèn đầu tiên của cô ở mét thứ 36. Từ đó trở đi, muốn đặt đèn mới, cô lấy một nửa số vừa rồi rồi cộng thêm 10. Một nửa của 36 là 18, thêm 10 là 28. Một nửa của 28 là 14, thêm 10 là 24. Cô được dãy
+Người thứ hai là một chị ghét phải chia cho những số lớn. Chị chỉ nhìn **ngọn đèn liền trước**. Đèn đầu tiên của chị ở mét thứ 36. Từ đó trở đi, muốn đặt đèn mới, chị lấy một nửa số vừa rồi rồi cộng thêm 10. Một nửa của 36 là 18, thêm 10 là 28. Một nửa của 28 là 14, thêm 10 là 24. Chị được dãy
 
 $$36,\quad 28,\quad 24,\quad 22,\quad 21,\quad 20{,}5,\quad\ldots$$
 
-Quy tắc kiểu này gọi là **công thức truy hồi**. Cách này ngắn gọn và không sợ bị lạc, nhưng phải trả giá: ai muốn biết đèn 100 thì trước đó phải tính đủ 99 ngọn đèn.
+Quy tắc kiểu này gọi là **công thức truy hồi**. Cách này ngắn gọn, nhưng cái gì cũng có giá: ai chỉ có trong tay quy tắc này mà muốn biết đèn 100 thì trước đó phải tính đủ 99 ngọn đèn.
 
-Người thứ ba không có công thức, cũng chẳng có phép tính nào để đi từ đèn này sang đèn kia. Ông chỉ có một **lời mô tả**: đèn nào mang số nguyên tố thì đặt ở mét 12, không thì đặt ở mét 28. Dãy của ông bắt đầu là 28, 12, 12, 28, 12, 28, 12, 28, 28, 28. Trông như do một người đang nấc cụt treo lên, vậy mà không ngọn đèn nào bị bỏ ngỏ. Với một dãy số, thế là đủ.
+Người thứ ba không có công thức, cũng chẳng có phép tính nào để đi từ đèn này sang đèn kia. Ông chỉ có một **lời mô tả**: đèn nào mang **số nguyên tố** thì đặt ở mét 12, không thì đặt ở mét 28. Số nguyên tố là những số như 2, 3, 5, 7, chỉ chia hết cho 1 và cho chính nó. Số 1 không được tính. Dãy của ông bắt đầu là 28, 12, 12, 28, 12, 28, 12, 28, 28, 28. Trông như do một người đang nấc cụt treo lên, vậy mà không ngọn nào phải đoán. Với một dãy số, thế là đủ.
 
 ::: {.verse}
 **Bài ca người thắp đèn**
@@ -59,19 +59,19 @@ Người thứ ba không có công thức, cũng chẳng có phép tính nào đ
 | Mỗi đêm thắp một ngọn thôi,
 | Hỏi đèn số mấy, xin mời nói ra.
 | Đèn năm, đèn chín, đèn ba,
-| Cách bờ mấy mét, tôi đà nhớ ghi.
+| Cách bờ mấy mét, trong nhà có ghi.
 |
 | Khách tìm đèn cuối làm chi,
-| Thắp xong đèn ấy, tôi thì ngủ thôi.
+| Thắp xong đèn ấy, tôi thì nghỉ chơi.
 | Nhưng mai trời lại tối rồi,
-| Đèn kia hết cuối, có người đứng sau.
+| Thắp thêm ngọn mới, nó thôi cuối cùng.
 :::
 
 ## Hai nhánh sông, hai đốm sáng
 
 Phía sau quán, sông chia làm hai nhánh. Oliver đứng trên cầu bến nhìn dọc nhánh bắc và thấy hai đốm sáng, một ở mét 12, một ở mét 28. Cậu quay sang nhìn dọc nhánh nam và cũng thấy hai đốm sáng, một ở mét 12, một ở mét 28. Các cọc đứng thẳng hàng đến nỗi mỗi ngọn đèn che khuất mọi ngọn phía sau. Cậu đem bữa sáng thứ nhì của mình ra cược rằng hai nhánh giống hệt nhau.
 
-![Hình 3. Nhìn từ cầu bến, hai nhánh sông có hai đốm sáng như nhau. Hai biểu đồ bên dưới ghi lại từng ngọn đèn, và ở đó hai nhánh khác hẳn nhau.](figs/03-vi.svg)
+![Hình 3. Nhìn từ cầu bến, hai nhánh sông có hai đốm sáng như nhau. Trong hai biểu đồ bên dưới, mỗi ngọn đèn là một điểm, và ở đó hai nhánh khác hẳn nhau.](figs/03-vi.svg)
 
 Cậu thua, và biểu đồ cho biết vì sao. Trên biểu đồ, số thứ tự của đèn nằm ở trục ngang, vị trí của đèn nằm ở trục đứng, nhờ vậy thứ tự được giữ lại. Ở nhánh bắc, đèn nhảy qua nhảy lại mãi:
 
@@ -84,27 +84,27 @@ vì $(-1)^n$ bằng $-1$ khi $n$ lẻ và bằng $1$ khi $n$ chẵn. Ở nhánh 
 | Nhánh bắc | 12 | 28 | 12 | 28 | 12 | 28 |
 | Nhánh nam | 12 | 28 | 28 | 28 | 28 | 28 |
 
-Các vị trí xuất hiện ở hai nhánh thì như nhau: 12 và 28. Hai dãy thì không. Ở nhánh nam, qua ngọn đèn đầu tiên là bà Palsev có thể buộc bánh lái lại rồi đi pha trà. Ở nhánh bắc, gặp đèn nào bà cũng phải bẻ lái, và cả đời bà sẽ không được uống trà nữa. Một tập hợp các vị trí đã quên mất thứ tự, mà hoa tiêu lại cần chính thứ tự ấy.
+Hai nhánh cùng dùng hai vị trí 12 và 28, nhưng đó là hai dãy khác nhau. Ở nhánh nam, qua ngọn đèn đầu tiên là bà Palsev có thể buộc bánh lái lại rồi đi pha trà. Ở nhánh bắc, gặp đèn nào bà cũng phải bẻ lái, và cả đời bà sẽ không được uống trà nữa. Gom các vị trí lại thành một mớ là mất thứ tự, mà hoa tiêu cần đúng cái thứ tự ấy.
 
 ## Ba ngọn đèn trên cây mận
 
-Đèn 1, 2 và 3 của luồng nước mới còn vướng một chuyện nữa: chúng không có ở đó. Người ta nhờ ông đầu bếp đi treo, và ông đã treo cả ba lên cây mận của mình, ở trên cạn, cách mép nước 3 mét, vì ở đó ông dùng đến chúng nhiều hơn.
+Đèn 1, 2 và 3 của luồng mới còn vướng một chuyện nữa: chúng không có ở đó. Người ta nhờ ông đầu bếp đi treo, và ông đã treo cả ba lên cây mận của mình, ở trên cạn, cách mép nước 3 mét, vì ở đó ông dùng đến chúng nhiều hơn.
 
-![Hình 4. Ba ngọn đèn đã dọn lên cây mận. Từ đèn 4 trở đi, hàng đèn vẫn như cũ, cho nên vẫn dẫn về chỗ cũ.](figs/04-vi.svg)
+![Hình 4. Ba ngọn đèn đã dọn lên cây mận. Từ đèn 4 trở đi, dãy đèn vẫn như cũ, cho nên vẫn dẫn về chỗ cũ.](figs/04-vi.svg)
 
 Oliver muốn đợi cho đến khi ba ngọn đèn được dời về. Bà Palsev thì không. Từ đèn 4 trở đi cọc nào cũng đúng chỗ, mà hầu hết con sông nằm phía sau đèn 4. Phần còn lại kể từ một ngọn đèn nào đó gọi là một **đuôi** của dãy, và câu hỏi dãy đi về đâu chỉ liên quan đến các đuôi của nó. Dù có ba ngọn đèn sai chỗ hay ba trăm ngọn, sau ngọn sai cuối cùng vẫn còn một ngọn đèn nữa, rồi đến tất cả những ngọn còn lại, nhiều không kể xiết.
 
-Vì thế cũng đáng ghé qua cây mận một chuyến. Cây mận cho ta biết không một ngọn đèn riêng lẻ nào trả lời được câu hỏi của bà hoa tiêu. Ba ngọn cũng không, mà một triệu ngọn cũng không.
+Vậy không ngọn đèn riêng lẻ nào trả lời được câu hỏi của bà hoa tiêu, mà một triệu ngọn đầu tiên cũng không. Đến chiều, ông đầu bếp đem ba ngọn đèn trả về cọc, rồi đứng nhìn cây mận mà tiếc.
 
 ## Vì sao thuyền chui vào bếp
 
-Thế thì cái gì trả lời được? Oliver nhìn lại bảng đầu tiên và reo lên. Các số cứ giảm dần: 40, 30, 26,7, 25, 24. Đèn nào cũng ở gần bờ có quán trọ hơn đèn liền trước. "Hàng đèn càng lúc càng gần quán," cậu nói, "vậy là luồng nước dẫn về quán!"
+Thế thì cái gì trả lời được? Oliver nhìn lại bảng đầu tiên và reo lên. Các số cứ giảm dần: 40, 30, 26,7, 25, 24. Đèn nào cũng ở gần bờ có quán trọ hơn đèn liền trước. "Đèn càng lúc càng gần quán," cậu nói, "vậy là luồng này dẫn về quán!"
 
-Bà chủ quán đang rót trà bỗng khựng lại. Đó đúng là lời của ông hoa tiêu năm xưa, bà kể. Ông ấy đã nói câu ấy qua vách bếp.
+Bà chủ quán đang rót trà bỗng khựng lại. Đó đúng là lời của ông hoa tiêu năm xưa, bà kể. Hồi ấy có một dãy đèn khác, nay đã dỡ từ lâu, và đèn sau cũng gần quán hơn đèn trước. Ông ấy đã nói câu ấy qua vách bếp.
 
-![Hình 5. Ông hoa tiêu thấy đèn nào cũng gần quán hơn đèn liền trước. Ông nhìn không sai, và ông lái thẳng về quán.](figs/05-vi.svg)
+![Hình 5. Ông hoa tiêu năm xưa và dãy đèn cũ. Đèn nào cũng gần quán hơn đèn liền trước, nên ông lái thẳng về quán.](figs/05-vi.svg)
 
-Câu ấy hỏng ở chỗ nào? Đâu phải vì nói sai. Ta thử kiểm tra xem. Đèn 1 cách quán 40 mét, đèn 2 cách 30, đèn 3 cách 26,7, và những đèn sau cũng thế, vì $\frac{20}{n}$ mỗi lần một nhỏ đi. Rắc rối là câu ấy cũng đúng với rất nhiều chỗ khác. Alice tính khoảng cách từ mỗi ngọn đèn đến ba cái mốc: mốc 20 ở giữa sông, mốc 15, và mốc 0 là bờ có quán trọ.
+Câu ấy không sai, và ta kiểm tra được ngay trên dãy đèn mới. Đèn 1 cách quán 40 mét, đèn 2 cách 30, đèn 3 cách 26,7, và những đèn sau cũng thế, vì $\frac{20}{n}$ mỗi lần một nhỏ đi. Rắc rối là câu ấy cũng đúng với rất nhiều chỗ khác. Alice tính khoảng cách từ mỗi ngọn đèn đến ba cái mốc: mốc 20 ở giữa sông, mốc 15, và mốc 0 là bờ có quán trọ.
 
 | Đèn số | 1 | 2 | 4 | 10 | 100 |
 |---|---|---|---|---|---|
@@ -112,24 +112,24 @@ Câu ấy hỏng ở chỗ nào? Đâu phải vì nói sai. Ta thử kiểm tra 
 | Khoảng cách tới 15 | 25 | 15 | 10 | 7 | 5,2 |
 | Khoảng cách tới 0 | 40 | 30 | 25 | 22 | 20,2 |
 
-Cả ba hàng đều giảm. Đèn mỗi lúc một gần mốc 20, gần mốc 15, gần quán trọ, và gần cả cái chuồng gà sau quán. Nếu chỉ cần "mỗi lúc một gần" là đủ, thì luồng nước phải dẫn đến tất cả những nơi ấy cùng một lúc.
+Cả ba hàng đều giảm. Đèn mỗi lúc một gần mốc 20, gần mốc 15, gần quán trọ, và gần cả cái chuồng gà sau quán. Nếu chỉ cần "mỗi lúc một gần" là đủ, thì luồng này phải dẫn đến tất cả những nơi ấy cùng một lúc.
 
-Có điều ba hàng giảm theo những kiểu khác nhau. Vì $20+\frac{20}{n}$ luôn lớn hơn 20, không ngọn đèn nào cách quán dưới 20 mét, cũng không ngọn nào cách mốc 15 dưới 5 mét. Ở hai mốc ấy, khoảng cách có giảm nhưng rồi bị kẹt lại. Chỉ hàng của mốc 20 có vẻ nhỏ được đến mức nào tùy ý ta muốn.
+Có điều ba hàng giảm theo những kiểu khác nhau. Vì $20+\frac{20}{n}$ luôn lớn hơn 20, không ngọn đèn nào cách quán dưới 20 mét, cũng không ngọn nào cách mốc 15 dưới 5 mét. Ở hai mốc ấy, khoảng cách có giảm nhưng rồi bị kẹt lại. Chỉ hàng của mốc 20 có vẻ nhỏ được đến mức nào tùy ý ta muốn, và truyện sau sẽ cho biết làm sao dám chắc.
 
-![Hình 6. Vị trí của từng ngọn đèn và quãng cách tới ba cái mốc. Đèn mỗi lúc một gần cả ba mốc, nhưng chỉ ở mốc 20 là không còn quãng hở nào giữ nguyên.](figs/06-vi.svg)
+![Hình 6. Vị trí của từng ngọn đèn và quãng cách tới ba cái mốc. Đèn mỗi lúc một gần cả ba mốc, nhưng chỉ ở mốc 20 là không quãng hở nào giữ mãi.](figs/06-vi.svg)
 
 ::: {.verse}
 **Ông hoa tiêu nói đúng**
 
-| Mỗi đèn một sát quán hơn,
-| Hoa tiêu mừng rỡ chạy trơn một lèo.
+| Đèn nào cũng xích gần thêm,
+| Hoa tiêu thấy vậy lái êm một lèo.
 | Canh sôi, vách mỏng, thuyền vèo
 | Vào ngay giữa bếp, mèo leo lên thuyền.
 |
-| Rằng: "Đèn gần lại liên miên!"
-| "Gần thêm cả cái chuồng bên kia nhà.
-| Mỗi ngày mỗi lại gần ta,
-| Hai mươi bước vẫn cách xa như thường."
+| Ông rằng: "Đèn xích liên miên!"
+| Bà rằng: "Xích cả tới bên chuồng gà.
+| Ngày nào cũng xích gần ta,
+| Mà hai mươi bước vẫn xa như thường."
 :::
 
 ## Con đường đã đi
@@ -138,7 +138,7 @@ Có điều ba hàng giảm theo những kiểu khác nhau. Vì $20+\frac{20}{n}
 
 Dãy số là một quy tắc có câu trả lời cho từng số 1, 2, 3, .... Câu trả lời có thể đến từ một công thức, từ số hạng liền trước, hoặc từ một lời mô tả. Thứ tự là một phần của dãy. Những số hạng đầu không quyết định dãy đi về đâu, và nói "mỗi lúc một gần" thì chưa chỉ ra được nơi ấy.
 
-Bà Palsev gõ chiếc tẩu rỗng vào thanh treo rèm. "Gần hơn thì chưa đủ," bà nói. "Ta muốn biết gần đến đâu." Trên tường cạnh bà có một tấm thẻ cũ lồng trong khung, và trên thẻ ghi một lời đánh cược về chính chuyện này. Liệu chữ "gần" có thể rõ ràng đến mức đem ra đánh cược được không?
+Bà Palsev gõ chiếc tẩu rỗng vào thanh treo rèm. "Gần hơn thì chưa đủ," bà nói. "Bác muốn biết gần đến đâu." Trên tường cạnh bà có một tấm thẻ cũ lồng trong khung, và trên thẻ ghi một lời đánh cược về chính chuyện này. Liệu chữ "gần" có thể rõ ràng đến mức đem ra đánh cược được không?
 
 ## Bí mật toán học
 
@@ -150,11 +150,13 @@ Bà Palsev gõ chiếc tẩu rỗng vào thanh treo rèm. "Gần hơn thì chưa
 >
 > **Đuôi** của dãy kể từ $N$ là $a_N,\ a_{N+1},\ a_{N+2},\ \ldots$
 
-Cách đọc ký hiệu: $n\ge1$ nghĩa là "$n$ lớn hơn hoặc bằng 1". Con số nhỏ viết thấp bên dưới là số thứ tự của đèn, không nhân với cái gì cả. Vì vậy $a_{n+1}$ là vị trí của ngọn đèn ngay sau đèn $n$, còn $a_n+1$ là một điểm cách đèn $n$ một mét. Quy tắc của cô thắp đèn thứ hai được viết là
+**Số thực** là mọi số trên trục số, chẳng hạn $3$, $-2$, $26{,}7$ hay $\sqrt2$. Công thức truy hồi xác định đúng một dãy, vì số hạng đầu quyết định số hạng thứ hai, số hạng thứ hai quyết định số hạng thứ ba, và cứ thế mãi.
+
+Cách đọc ký hiệu: $n\ge1$ nghĩa là "$n$ lớn hơn hoặc bằng 1". Con số nhỏ viết thấp bên dưới là số thứ tự của đèn, không nhân với cái gì cả. Vì vậy $a_{n+1}$ là vị trí của ngọn đèn ngay sau đèn $n$, còn $a_n+1$ là một điểm cách đèn $n$ một mét. Quy tắc của chị thắp đèn thứ hai được viết là
 
 $$a_1=36,\qquad a_{n+1}=\tfrac12a_n+10.$$
 
-Nói cách khác, dãy số là một hàm số chỉ nhận vào các số 1, 2, 3, .... Biểu đồ trong Hình 3 là đồ thị của một hàm số như thế. Đồ thị ấy gồm những điểm rời nhau, không có nét nối, vì không có đèn số $2\frac12$.
+Quy tắc đổi một số thành một số, ở trường gọi là **hàm số**. Dãy số là một hàm số chỉ nhận vào các số 1, 2, 3, .... Mỗi biểu đồ trong Hình 3 là đồ thị của một hàm số như thế. Đồ thị ấy gồm những điểm rời nhau, không có nét nối, vì không có đèn số $2\frac12$.
 
 Trong truyện này còn một chữ chưa có nghĩa chính xác: chữ "đi về". Khung ở trên không dùng đến chữ ấy. Truyện sau sẽ cho nó một định nghĩa.
 
@@ -162,21 +164,21 @@ Trong truyện này còn một chữ chưa có nghĩa chính xác: chữ "đi v�
 
 | Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
-| Dãy số | Đưa vào một số, nhận ra một ngọn đèn | Nói về vô số vị trí chỉ bằng một quy tắc |
-| $a_n$ và $(a_n)$ | Một ngọn đèn, và cả luồng nước | Nói rõ ta đang nhắc đến cái nào |
+| Dãy số | Đưa vào một số, nhận về một ngọn đèn | Nói về vô số vị trí chỉ bằng một quy tắc |
+| $a_n$ và $(a_n)$ | Một ngọn đèn, và cả luồng | Nói rõ ta đang nhắc đến cái nào |
 | Công thức truy hồi | Mỗi ngọn đèn đo từ ngọn liền trước | Tả những thứ lớn lên hay lặp lại từng bước |
 | Biểu đồ của dãy | Hai nhánh cùng đốm sáng mà khác biểu đồ | Nhìn thấy thứ tự, điều mà tập hợp vị trí đã đánh mất |
-| Đuôi của dãy | Hàng đèn phía sau cây mận | Bỏ qua một đoạn đầu lộn xộn |
+| Đuôi của dãy | Dãy đèn phía sau cây mận | Bỏ qua một đoạn đầu lộn xộn |
 | "Mỗi lúc một gần" | Chiếc thuyền trong bếp | Nhớ rằng nói thế chưa đủ |
 
 ## Thử nghĩ xem
 
-1. Cô thắp đèn thứ hai bắt đầu từ 20 thay vì 36, vẫn giữ quy tắc cũ. Dãy của cô trông thế nào, và vì sao?
+1. Chị thắp đèn thứ hai bắt đầu từ 20 thay vì 36, vẫn giữ quy tắc cũ. Dãy của chị trông thế nào, và vì sao?
 2. Một dãy bắt đầu bằng 1, 2, 4. Số hạng tiếp theo là bao nhiêu?
 3. Có thể nào đèn sau luôn gần mốc 20 hơn đèn trước, mà dãy vẫn không đi về 20?
 
 ::: {.answers}
-**Lời giải.** 1. Một nửa của 20 là 10, thêm 10 là 20. Vậy đèn nào cũng ở mét 20. Quy tắc này giữ yên đúng một vị trí ấy, và đó là một gợi ý xem những dãy khác của cô đi về đâu. 2. Không ai biết được. Quy tắc có thể là "gấp đôi", khi đó số tiếp theo là 8. Quy tắc cũng có thể là "cộng 1, rồi cộng 2, rồi cộng 3", khi đó số tiếp theo là 7. Ba số hạng không quyết định được một quy tắc, ba trăm số hạng cũng vậy. 3. Có. Hãy đặt đèn ở $25+\frac1n$. Đèn nào cũng gần mốc 20 hơn đèn liền trước, nhưng không đèn nào cách mốc ấy dưới 5 mét.
+**Lời giải.** 1. Một nửa của 20 là 10, thêm 10 là 20. Vậy đèn nào cũng ở mét 20. Quy tắc này giữ yên đúng một vị trí ấy, và đó là một gợi ý xem những dãy khác của chị đi về đâu. 2. Không ai biết được. Quy tắc có thể là "gấp đôi", khi đó số tiếp theo là 8. Quy tắc cũng có thể là "cộng 1, rồi cộng 2, rồi cộng 3", khi đó số tiếp theo là 7. Ba số hạng không quyết định được một quy tắc, ba trăm số hạng cũng vậy. 3. Có. Hãy đặt đèn ở $25+\frac1n$. Đèn nào cũng gần mốc 20 hơn đèn liền trước, nhưng không đèn nào cách mốc ấy dưới 5 mét.
 :::
 
 ## Ghi chú lịch sử

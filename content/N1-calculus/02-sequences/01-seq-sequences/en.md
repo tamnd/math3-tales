@@ -27,11 +27,11 @@ Oliver asked for the number of the last lamp. Palsev took the pipe out of her mo
 
 He then asked where lamp 7 would be, and he could have the answer at once. But a pilot in fog sees three lamps, or two, and then three others. "I don't steer by one lamp," she said. "I want to know where they all go."
 
-That is a strange question. A lamp does not go anywhere, it hangs on a post. What goes is the row, and to ask where a row goes we need to know what a row is.
+A lamp hangs on a post and goes nowhere. Palsev was asking about the whole row: if one follows it from lamp to lamp, to which place does it lead? Before we can ask this, we need to know what a row is.
 
 ## One number for each number
 
-It is not a list with an end. It is not even a list that somebody has finished writing. All that the lamplighters have is a **rule**: name one of the numbers 1, 2, 3, ..., and the rule names one place. Nobody has lit lamp 1,000, and its place is known already.
+Nobody has finished writing the list of all the places, and nobody ever will. What the lamplighters have is a **rule**: name one of the numbers 1, 2, 3, ..., and the rule names one place. Nobody has lit lamp 1,000, and its place is known already.
 
 Mathematicians call this a **sequence**. The number of the lamp is the **index**, written $n$, and the place of lamp $n$ is the **term** $a_n$, which is read "a n". So $a_1=40$, $a_2=30$ and $a_4=25$. For the whole row at once one writes $(a_n)$, with brackets round it. The difference is the same as between one lamp and the whole channel: $a_4$ is a number, and $(a_n)$ is a rule with an answer for each $n$.
 
@@ -49,9 +49,9 @@ The second one hated division by large numbers. She looked only at the **lamp be
 
 $$36,\quad 28,\quad 24,\quad 22,\quad 21,\quad 20.5,\quad\ldots$$
 
-A rule of this kind is called a **recursion**. It is short and it never gets lost, but it has a price: whoever wants lamp 100 must first work through the 99 lamps before it.
+A rule of this kind is called a **recursion**. It is short, but it has a price: whoever has only this rule and wants lamp 100 must first work through the 99 lamps before it.
 
-The third one had neither formula nor step. He had a **description**. If the number of the lamp is prime, it stands at 12, and if not, at 28. His row began 28, 12, 12, 28, 12, 28, 12, 28, 28, 28. It looks like a row hung by a man with hiccups, yet it leaves no doubt about any lamp. For a sequence that is enough.
+The third one had neither formula nor step. He had a **description**. If the number of the lamp is **prime**, like 2, 3, 5 or 7, which nothing divides except 1 and the number itself, the lamp stands at 12. If not, it stands at 28. The number 1 does not count as prime. His row began 28, 12, 12, 28, 12, 28, 12, 28, 28, 28. It looks like the work of a man with hiccups, but it leaves no doubt about any lamp, and a sequence needs nothing more.
 
 ::: {.verse}
 **The Lamplighter's Round**
@@ -71,7 +71,7 @@ The third one had neither formula nor step. He had a **description**. If the num
 
 Behind the inn the river splits into two arms. Oliver stood on the landing stage and looked up the north arm, and he saw two lights, one at 12 metres and one at 28. He looked up the south arm and saw two lights, one at 12 metres and one at 28. The posts stood so well in line that each lamp hid all those behind it. He bet his second breakfast that the two arms were the same.
 
-![Figure 3. From the landing stage the two arms show the same two lights. The charts below give the lamps one by one, and there the arms are different.](figs/03-en.svg)
+![Figure 3. From the landing stage the two arms show the same two lights. The charts below give one point for each lamp, and there the arms are different.](figs/03-en.svg)
 
 He was wrong, and the charts say why. A chart puts the number of the lamp on the flat axis and its place on the upright one, so it keeps the order. In the north arm the lamps jump from side to side for ever:
 
@@ -84,7 +84,7 @@ because $(-1)^n$ is $-1$ for odd $n$ and $1$ for even $n$. In the south arm only
 | North arm | 12 | 28 | 12 | 28 | 12 | 28 |
 | South arm | 12 | 28 | 28 | 28 | 28 | 28 |
 
-The places that occur are the same in both, 12 and 28. The sequences are not. In the south arm Palsev can tie the wheel after the first lamp and make tea. In the north arm she must turn the wheel at every lamp, and she will never drink tea again. A collection of places has forgotten the order, and the order is what a pilot needs.
+Both arms use the same two places, 12 and 28, but they are two different sequences. In the south arm Palsev can tie the wheel after the first lamp and make tea. In the north arm she must turn the wheel at every lamp, and she will never drink tea again. If one only collects the places, the order is lost, and a pilot needs the order.
 
 ## The lamps in the plum tree
 
@@ -94,17 +94,17 @@ Lamps 1, 2 and 3 of the new channel had a further problem: they were not there. 
 
 Oliver wanted to wait until they were moved. Palsev did not. From lamp 4 on each post was right, and most of the river lies behind lamp 4. What follows from some lamp on is called a **tail** of the sequence, and the question where a row goes is a question about its tails alone. If three lamps are wrong, or three hundred, there is still a lamp after the last wrong one, and behind it comes all the rest, which has no end.
 
-This is worth the detour to the plum tree. It says that no single lamp can answer the pilot's question, and that no three lamps can, and no million.
+So no single lamp can answer the pilot's question, and the first million lamps cannot answer it either. In the afternoon the cook carried his three lamps back to their posts, and he looked at the plum tree with regret.
 
 ## How the boat came into the kitchen
 
 So what does answer it? Oliver looked at the first table again, and he had it. The numbers go down: 40, 30, 26.7, 25, 24. Each lamp is nearer to the bank of the inn than the lamp before. "They come nearer and nearer to the inn," he said, "so the channel goes to the inn."
 
-The landlady stopped with the teapot in the air. Those, she said, had been the words of the pilot before the last one. He had said them through the kitchen wall.
+The landlady stopped with the teapot in the air. Those, she said, had been the words of the pilot before the last one. In his time there had been another row of lamps, now long gone, and they too had come nearer to the inn one by one. He had said his words through the kitchen wall.
 
-![Figure 5. The pilot saw that each lamp was nearer to the inn than the one before. He was right, and he steered there.](figs/05-en.svg)
+![Figure 5. The earlier pilot and the old row of lamps. Each lamp was nearer to the inn than the one before, so he steered there.](figs/05-en.svg)
 
-What is wrong with these words? Not that they are false. We can check them. Lamp 1 is 40 metres away from the inn, lamp 2 is 30, lamp 3 is 26.7, and it goes on like this, because $\frac{20}{n}$ gets smaller each time. The trouble is that the same is true for many other places. Alice counted the distance from each lamp to three marks: to 20, in the middle of the river, to 15, and to 0, the bank of the inn.
+The words are true, and we can check them on the new row. Lamp 1 is 40 metres away from the inn, lamp 2 is 30, lamp 3 is 26.7, and it goes on like this, because $\frac{20}{n}$ gets smaller each time. The trouble is that the same is true for many other places. Alice counted the distance from each lamp to three marks: to 20, in the middle of the river, to 15, and to 0, the bank of the inn.
 
 | Lamp | 1 | 2 | 4 | 10 | 100 |
 |---|---|---|---|---|---|
@@ -114,7 +114,7 @@ What is wrong with these words? Not that they are false. We can check them. Lamp
 
 All three rows go down. The lamps come nearer and nearer to 20, to 15, to the inn, and to the henhouse behind the inn as well. If "nearer and nearer" were enough, the channel would go to all these places at once.
 
-But the rows go down in different ways. Since $20+\frac{20}{n}$ is always more than 20, no lamp is ever less than 20 metres from the inn, and no lamp is ever less than 5 metres from the mark 15. There the distances shrink and get stuck. Only the row for 20 looks as if it could become as small as we like.
+But the rows go down in different ways. Since $20+\frac{20}{n}$ is always more than 20, no lamp is ever less than 20 metres from the inn, and no lamp is ever less than 5 metres from the mark 15. There the distances shrink and get stuck. Only the row for 20 looks as if it could become as small as we like, and the next tale shows how to be sure.
 
 ![Figure 6. The place of each lamp, and the way to three marks. The lamps come nearer to all three, and only at 20 is there no gap that stays.](figs/06-en.svg)
 
@@ -122,7 +122,7 @@ But the rows go down in different ways. Since $20+\frac{20}{n}$ is always more t
 **The Pilot Who Was Right**
 
 | Each lamp was nearer to the inn.
-| He saw it, and he steered straight in.
+| He saw it with a pilot's grin.
 | The soup was hot, the wall was thin,
 | And with the porridge he came in.
 |
@@ -142,7 +142,7 @@ Palsev knocked out her empty pipe on the curtain rail. "Nearer isn't enough," sh
 
 ## The mathematical secret
 
-> A **sequence** of real numbers is a rule that gives a real number $a_n$ to each integer $n\ge1$. The number $a_n$ is the **term** with **index** $n$. The whole sequence is written $(a_n)$.
+> A **sequence** of real numbers is a rule that gives a real number $a_n$ to each whole number $n\ge1$. The number $a_n$ is the **term** with **index** $n$. The whole sequence is written $(a_n)$.
 >
 > Two sequences are equal when $a_n=b_n$ for each $n$. It is not enough that the same values occur.
 >
@@ -150,11 +150,13 @@ Palsev knocked out her empty pipe on the curtain rail. "Nearer isn't enough," sh
 >
 > The **tail** from $N$ on is $a_N,\ a_{N+1},\ a_{N+2},\ \ldots$
 
+A **real number** is any number on the number line, for example $3$, $-2$, $26.7$ or $\sqrt2$. The recursion defines one sequence and no other, because the first term fixes the second, the second fixes the third, and so on.
+
 How to read the signs: $n\ge1$ says "$n$ is at least 1". The small number below the line is the number of the lamp, and it is not multiplied by anything. So $a_{n+1}$ is the lamp after lamp $n$, while $a_n+1$ is a place one metre beside lamp $n$. The second lamplighter writes her rule as
 
 $$a_1=36,\qquad a_{n+1}=\tfrac12a_n+10.$$
 
-In other words, a sequence is a function in which only the numbers 1, 2, 3, ... may go in. The chart in Figure 3 is the graph of such a function. It has separate points and no line, because there is no lamp $2\frac12$.
+School has a word for a rule that turns one number into another: a **function**. A sequence is a function in which only the numbers 1, 2, 3, ... may go in, and the charts in Figure 3 are its graphs. They have separate points and no line, because there is no lamp $2\frac12$.
 
 One word of this tale has no exact meaning yet: "goes". The box does not use it. The next tale gives it one.
 

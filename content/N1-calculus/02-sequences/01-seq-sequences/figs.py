@@ -19,7 +19,7 @@ TEXT = {
                t3='Hai nhánh sông có hai đốm sáng như nhau nhưng biểu đồ khác nhau', north='nhánh bắc', south='nhánh nam', lamp='đèn số', view='nhìn từ cầu bến',
                t4='Ba ngọn đèn treo trên cây mận, các đèn khác vẫn ở trên cọc', tree='cây mận', empty='cọc trống', tail='đuôi của dãy từ đèn 4 trở đi',
                t5='Chiếc thuyền thư chui qua vách bếp', kitchen='bếp', river='sông', post='thư',
-               t6='Các ngọn đèn trên biểu đồ cùng ba mốc 20, 15 và 0', stay5='luôn hơn 5', stay20='luôn hơn 20', none='không quãng hở nào còn lại',
+               t6='Các ngọn đèn trên biểu đồ cùng ba mốc 20, 15 và 0', stay5='luôn hơn 5', stay20='luôn hơn 20', none='không quãng hở nào giữ mãi',
                t7='Con đường của truyện 2.1',
                road=[('một ngọn đèn', 'một vị trí tính bằng mét'), ('quy tắc', 'mỗi n một vị trí'), ('dãy số', 'mọi vị trí, theo thứ tự'),
                      ('đuôi của dãy', 'bỏ qua các đèn đầu'), ('mỗi lúc một gần', 'đúng với nhiều nơi'), ('gần đến đâu?', 'truyện tiếp theo')]),
@@ -97,7 +97,6 @@ def draw(lang, t, num):
         for v in (10, 20, 30):
             s.line(*p(0, v), *p(6, v), PALE, 1)
             s.text(x0 + 32, p(0, v)[1] + 5, str(v), GREY, at='end', size=14)
-        s.poly([p(n, row(n)) for n in range(1, 7)], stroke=PALE, width=2, closed=False)
         for n in range(1, 7):
             s.dot(*p(n, row(n)), colour, 7)
             s.text(p(n, 0)[0], 410, str(n), size=14)
@@ -170,7 +169,7 @@ def draw(lang, t, num):
     s.size(x + 26, p(0, 20)[1], x + 26, p(0, 15)[1], t['stay5'], 12)
     s.size(x + 10, p(0, 20)[1], x + 10, p(0, 0)[1] - 1)
     s.text(x + 24, p(0, 7)[1], t['stay20'], at='start', size=15)
-    s.text(x + 8, p(0, 23)[1], t['none'] if lang == 'en' else 'không còn quãng hở', at='start', size=15)
+    s.text(690, p(0, 25)[1], t['none'], at='end', size=15)
     s.save('06', lang, t['t6'])
 
     s = Sheet(700, 214)
