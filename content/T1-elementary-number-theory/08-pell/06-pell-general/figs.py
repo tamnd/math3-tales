@@ -1,99 +1,161 @@
-"""The pictures of T1 8.6: the paper with seven signatures, the nuts in three shares, the table of numbers, and the half of the way."""
-from kit import BLUE, GOLD, GREEN, INK, RED, person, save, text
+"""The seven pictures of T1 8.6. The numbers come from sums.py. Orange is what belongs to one too few or to the second family, blue is what a square can leave or one too many."""
+from math import log, sqrt
 
-BOLD, BARN = 'font-weight="700"', '#a9764a'
+from sheet import BLUE, GREY, INK, ORANGE, PALE, Sheet, both
+from sums import BLUE_ONES, BOARD, ORANGE_ONES, ROUND_29, ROUND_34, SQUARES, STEP, WINDOW
 
-
-def notary(x, y, s=1.0, look=1, arm=20, shade=True):
-    """The notary: small, a dark blue dress, a grey knot of hair and a green umbrella."""
-    g = person(('clara', dict(h=112, coat='#39475c', hair='#b9b4a8')), 0, 0, 1, 1, arm).replace('#b98a55', '#39475c')
-    u = f'<path d="M-14 -66 V-150" stroke="{INK}" stroke-width="3"/><path d="M-62 -142 Q-14 -196 34 -142 Q22 -150 10 -142 Q-2 -150 -14 -142 Q-26 -150 -38 -142 Q-50 -150 -62 -142 Z" fill="{GREEN}" stroke="{INK}" stroke-width="1.6"/>' if shade else ''
-    return f'<g transform="translate({x} {y}) scale({s*look} {s})">{u}{g}</g>'
-
-
-def eldest(x, y, s=1.0, look=1, arm=-62):
-    """The eldest cousin: a hat, a waistcoat and a moustache with wax."""
-    return person(('dealer', dict(coat='#55604a', hair='#3d332b')), x, y, s, look, arm)
-
-
-def middle(x, y, s=1.0, look=1, arm=-40):
-    """The middle cousin: a brick red shirt and dark hair."""
-    return person(('nell', dict(coat='#a4553f', hair='#3a2c26')), x, y, s, look, arm).replace('#f3ecd9', '#a4553f')
-
-
-def youngest(x, y, s=1.0, look=1, arm=-62):
-    """The youngest cousin: tall and thin, a light green jacket and boots that are too large."""
-    g = person(('oliver', dict(h=140, coat='#7f9a4e', hair='#c08a45', legs='#5a5148')), 0, 0, 1, 1, arm).replace('stroke="#fff" stroke-width="3" opacity=".75"', 'stroke="none"')
-    g += ''.join(f'<path d="M{d} -26 h13 l1 14 q12 1 13 12 h-27 Z" fill="#4a3a2c" stroke="{INK}" stroke-width="1.2" stroke-linejoin="round"/>' for d in (-14, 1))
-    return f'<g transform="translate({x} {y}) scale({s*look} {s})">{g}</g>'
-
-
-def box(x, y, w, h, s, size=34, fill='#fff', c=INK, sw=2.6):
-    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="6" fill="{fill}" stroke="{INK}" stroke-width="{sw}"/>'+text(x+w/2, y+h/2+size*.34, s, size, c, 'middle', BOLD)
+TEXT = {
+    'en': dict(sep=', ', many='9 = 4 + 4 + 1', few='49 = 25 + 25 − 1', left='remainders on division by', need='needed', floor='floor', round='first round', again='second round', small='smallest with −1', seed='smallest with +1',
+               window='the window', first='first family', second='second family',
+               titles=['A square of 3 by 3 beside two squares of 2 by 2 and one tile. A square of 7 by 7 beside two squares of 5 by 5, of which one tile is white.',
+                       'Five rows of boxes for 3, 4, 5, 7 and 13. The last box is framed in orange. It is blue for 5 and 13 and empty for 3, 4 and 7.',
+                       'A board with the numbers from 1 to 100. Twenty numbers are orange, 34 has a thick frame, the squares are grey and the forbidden numbers are crossed out.',
+                       'Two rows of misses. For 29: −4, 5, −5, 4, −1 and then the same with the other signs. For 34: −9, 2, −9, 1 and then the same again.',
+                       'A ruler with marks for 1, η, η² = ε, η³ and η⁴ = ε², which are above the line for +1 and below it for −1.',
+                       'A ruler with blue marks at 4.41, 25.73, 149.95 and orange marks at 9.24, 53.87, 313.98. The window reaches from 2.65 to 15.42.',
+                       'Six boxes: one too few, ask for remainders, count the floors, square it, a window one step wide, all families.'],
+               road=[('One too few', 'the miss −1'), ('Ask for remainders', 'they can only say no'), ('Count the floors', 'odd: yes, even: no'),
+                     ('Square the pair', 'from −1 to +1'), ('Any right side', 'a window, one step wide'), ('All families', 'finitely many')]),
+    'vi': dict(sep='; ', many='9 = 4 + 4 + 1', few='49 = 25 + 25 − 1', left='các số dư khi chia cho', need='số cần có', floor='tầng', round='vòng thứ nhất', again='vòng thứ hai', small='nhỏ nhất với −1', seed='nhỏ nhất với +1',
+               window='cửa sổ', first='gia đình thứ nhất', second='gia đình thứ hai',
+               titles=['Hình vuông 3 nhân 3 cạnh hai hình vuông 2 nhân 2 và một ô lẻ. Hình vuông 7 nhân 7 cạnh hai hình vuông 5 nhân 5, trong đó một ô bị trắng.',
+                       'Năm hàng ô cho 3, 4, 5, 7 và 13. Ô cuối có khung cam. Với 5 và 13 ô ấy màu xanh, với 3, 4 và 7 thì trống.',
+                       'Bảng các số từ 1 đến 100. Hai mươi số màu cam, số 34 có khung đậm, số chính phương màu xám, số bị cấm bị gạch chéo.',
+                       'Hai hàng độ lệch. Với 29: −4, 5, −5, 4, −1, rồi lặp lại với dấu ngược. Với 34: −9, 2, −9, 1, rồi lặp lại y hệt.',
+                       'Cây thước có các vạch 1, η, η² = ε, η³ và η⁴ = ε², ở trên đường thẳng nếu là +1, ở dưới nếu là −1.',
+                       'Cây thước có các vạch xanh ở 4,41, 25,73, 149,95 và các vạch cam ở 9,24, 53,87, 313,98. Cửa sổ đi từ 2,65 đến 15,42.',
+                       'Sáu ô: thiếu một, hỏi số dư, đếm số tầng, bình phương, cửa sổ rộng một bước, mọi gia đình.'],
+               road=[('Thiếu một', 'độ lệch −1'), ('Hỏi số dư', 'chỉ biết nói không'), ('Đếm số tầng', 'lẻ: có, chẵn: không'),
+                     ('Bình phương', 'từ −1 sang +1'), ('Vế phải bất kỳ', 'cửa sổ rộng một bước'), ('Mọi gia đình', 'chỉ có hữu hạn')]),
+}
 
 
-def arrow(x1, y1, x2, y2, c=BLUE):
-    n = ((x2-x1)**2+(y2-y1)**2)**.5; u, v = (x2-x1)/n, (y2-y1)/n; p, q = x2-13*u, y2-13*v
-    return f'<path d="M{x1} {y1} L{p:.1f} {q:.1f}" stroke="{c}" stroke-width="3.4"/><path d="M{x2} {y2} L{p-8*v:.1f} {q+8*u:.1f} L{p+8*v:.1f} {q-8*u:.1f} Z" fill="{c}"/>'
+def minus(v):
+    return str(v).replace('-', '−')
 
 
-if __name__ == '__main__':
-    # ---- 1: the paper
-    b = ['<rect width="760" height="430" fill="#6b4a30"/><rect y="372" width="760" height="58" fill="#54391f"/>']+[f'<path d="M{u} 0 V372" stroke="#5a3d26" stroke-width="2"/>' for u in range(30, 760, 54)]
-    b += [f'<rect y="0" width="760" height="22" fill="{BARN}" stroke="{INK}" stroke-width="2"/>', '<circle cx="352" cy="200" r="250" fill="#f2c14e" opacity=".13"/>']
-    b += [f'<rect x="222" y="44" width="262" height="306" rx="4" fill="#fffdf6" stroke="{INK}" stroke-width="2.6"/>']
-    b += [text(464, 92, '883 159 525', 32, INK, 'end', BOLD), text(464, 134, '883 159 524', 32, INK, 'end', BOLD), f'<path d="M244 148 H466" stroke="{INK}" stroke-width="2.6"/>', text(464, 186, 1, 34, RED, 'end', BOLD)]
-    S = ['M0 0 q8 -16 16 0 t16 0 t16 0 q12 -14 16 0 q-6 12 -12 2', 'M0 4 q10 -22 14 -2 q8 -16 20 0 q14 -10 30 -4', 'M0 0 q6 -18 12 0 q6 -18 12 0 q10 -8 38 2', 'M0 2 h10 q6 -24 12 0 q12 -12 18 0 h22',
-         'M0 0 q14 -18 10 2 q14 -14 20 -2 q12 10 30 -6', 'M0 2 q12 -20 22 -2 q10 -10 14 2 q8 -12 24 -4', 'M0 0 a8 8 0 1 1 16 0 a8 8 0 1 1 16 0 a8 8 0 1 1 16 0 h14']
-    for i, d in enumerate(S):
-        x, y = (246, 224+34*i) if i < 4 else (372, 224+34*(i-4))
-        b += [f'<path d="{d}" transform="translate({x} {y}) scale(1.25)" fill="none" stroke="{BLUE}" stroke-width="2.2" stroke-linecap="round"/>']
-    b += [f'<circle cx="{x}" cy="{y}" r="{r}" fill="#b5533c" opacity=".55"/>' for x, y, r in ((384, 246, 5), (420, 266, 4), (446, 248, 3.4), (402, 268, 2.6), (436, 262, 2.4))]
-    b += [eldest(168, 410, 1.2, 1, 34), notary(98, 412, 1.02, 1, -60, False), person('alice', 548, 410, 1.14, -1, 40), person('oliver', 620, 410, 1.14, -1, -62), youngest(702, 410, 1.12, -1)]
-    save('1-paper.svg', 760, 430, b, 'In the barn the eldest cousin shows a tall sheet of paper with the numbers 883 159 525 and 883 159 524, the difference 1 in red, and seven signatures; the notary, Alice, Oliver and the youngest cousin look at it')
+def tiles(s, x, y, n, u, colour, gap=False):
+    for i in range(n):
+        for j in range(n):
+            hole = gap and i == n - 1 and j == 0
+            s.rect(x + i * u, y + j * u, u, u, '#fff' if hole else colour, ORANGE if hole else '#fff', 2.5 if hole else 1.2, opacity=1 if hole else .5)
 
-    # ---- 2: nuts shared among three
-    nut = lambda x, y, c='#b98652', w=1.6: f'<ellipse cx="{x:.1f}" cy="{y:.1f}" rx="9.5" ry="10.5" fill="{c}" stroke="{INK}" stroke-width="{w}"/><path d="M{x-7:.1f} {y-4:.1f} q7 -7 14 0" fill="none" stroke="{INK}" stroke-width="1.4"/>'
-    b = []
-    for a, x0 in ((2, 40), (3, 196), (4, 372), (5, 566)):
-        n = a*a+1; q, r = divmod(n, 3); s = 24
-        b += [nut(x0+s*i+12, 140-s*j, '#b98652') for i in range(a) for j in range(a)]+[nut(x0+s*a+18, 140, GOLD, 3)]
-        w = 160 if q > 3 else 104; u = w/3
-        b += [f'<path d="M{x0+u*k+3:.1f} 262 q{(u-6)/2:.1f} 18 {u-6:.1f} 0" fill="none" stroke="{INK}" stroke-width="2.6"/>' for k in range(3)]
-        cols = 2 if q > 3 else 1
-        b += [nut(x0+u*(k+.5)+(0 if cols == 1 else 21*(m % 2)-10.5), 256-21*(m//cols)) for k in range(3) for m in range(q)]
-        b += [nut(x0+w/2+(24*m-12*(r-1)), 312, '#f4d9a8', 3).replace(f'stroke="{INK}" stroke-width="3"', f'stroke="{RED}" stroke-width="3.4"') for m in range(r)]
-    b += ['<path d="M20 162 H740" stroke="#b9b09a" stroke-width="2" stroke-dasharray="7 6"/>']
-    save('2-nuts.svg', 760, 338, b, 'Squares of 4, 9, 16 and 25 nuts, each with one more nut in gold; below them the same nuts in three equal shares, and in red what is left: two, one, two, two')
 
-    # ---- 3: the table
-    YES, sq = (2, 5, 10, 13, 17, 26, 29, 37, 41), (1, 4, 9, 16, 25, 36)
-    b, u, v = [], 98, 62
-    for n in range(1, 43):
-        x, y = 37+u*((n-1) % 7), 14+v*((n-1)//7); cx, cy = x+u/2, y+v/2
-        shut = 4 if n % 4 == 0 else next((p for p in (3, 7, 11, 19, 23, 31) if n % p == 0), 0)
-        b += [f'<rect x="{x}" y="{y}" width="{u}" height="{v}" fill="{"#e4dfd2" if n in sq else "#fff"}" stroke="{INK}" stroke-width="1.4"/>']
-        if n in YES: b += [f'<circle cx="{cx}" cy="{cy}" r="26" fill="{GOLD}" stroke="{INK}" stroke-width="2.6"/>']
-        if n == 34: b += [f'<path d="M{cx} {cy-29} L{cx+34} {cy} L{cx} {cy+29} L{cx-34} {cy} Z" fill="#fff" stroke="{RED}" stroke-width="4" stroke-dasharray="7 5"/>']
-        b += [text(cx, cy+10, n, 28, '#8d8573' if n in sq else RED if n == 34 else INK, 'middle', BOLD if n in YES or n == 34 else '')]
-        if shut and n not in sq: b += [text(x+u-8, y+20, shut, 19, BLUE, 'end', BOLD)]
-    save('3-table.svg', 760, 400, b, 'The numbers 1 to 42 in rows of seven; 2, 5, 10, 13, 17, 26, 29, 37 and 41 have gold discs; squares are grey; the others have a small 3, 4, 7, 11, 19, 23 or 31 in the corner, except 34, which stands in a red dashed diamond')
+def fields(t, num):
+    s = Sheet(700, 230)
+    tiles(s, 20, 60, 3, 30, BLUE)
+    s.text(130, 112, '=', size=26)
+    tiles(s, 150, 74, 2, 30, INK)
+    tiles(s, 220, 74, 2, 30, INK)
+    s.rect(290, 104, 30, 30, ORANGE, '#fff', 1)
+    s.text(168, 206, t['many'], size=18, bold=True)
+    tiles(s, 376, 50, 7, 15, BLUE)
+    s.text(502, 112, '=', size=26)
+    tiles(s, 524, 65, 5, 15, INK)
+    tiles(s, 609, 65, 5, 15, INK, True)
+    s.text(530, 206, t['few'], size=18, bold=True)
+    return s
 
-    # ---- 4: the half of the way
-    b = []
-    for y in (30, 106): b += [box(30, y, 130, 58, '29 718', 32), box(168, y, 104, 58, '3 805', 32), box(280, y, 64, 58, '−1', 32, '#f8efd9')]
-    b += [f'<path d="M150 80 L188 114 M188 80 L150 114" stroke="{BLUE}" stroke-width="3.6"/>', arrow(352, 97, 386, 97)]
-    b += [text(598, 60, '883 159 524', 29, INK, 'end', BOLD), text(598, 100, '883 159 525', 29, INK, 'end', BOLD), text(406, 100, '+', 30, INK, 'middle', BOLD), f'<path d="M404 116 H596" stroke="{INK}" stroke-width="3"/>']
-    b += [box(400, 130, 200, 58, '1 766 319 049', 26, '#f4d9a8'), box(608, 130, 72, 58, '+1', 32, '#f4d9a8', RED)]
-    b += [text(612, 60, '= 29 718²', 25, BLUE, 'start', BOLD)]
-    b += ['<path d="M30 216 H730" stroke="#b9b09a" stroke-width="2" stroke-dasharray="7 6"/>']
-    b += [box(400, 288, 100, 58, 35, 32, '#f4d9a8'), box(508, 288, 72, 58, '+1', 32, '#f4d9a8', RED), text(478, 254, '17 + 18', 32, INK, 'middle', BOLD), text(560, 254, '17 ≠ a²', 28, RED, 'start', BOLD)]
-    b += [box(30, 288, 130, 58, '?', 32), box(168, 288, 104, 58, '?', 32), box(280, 288, 64, 58, '−1', 32, '#f8efd9'), f'<path d="M356 317 H390" stroke="{RED}" stroke-width="3.4" stroke-dasharray="6 5"/><path d="M363 307 l20 20 m0 -20 l-20 20" stroke="{RED}" stroke-width="4"/>']
-    save('4-half.svg', 760, 364, b, 'Above: the pair 29718 and 3805 with miss minus 1, crossed with itself, gives 883159524 plus 883159525, which is 1766319049 with miss plus 1. Below: 35 is 17 plus 18, and 17 is no square, so nothing leads there')
 
-    # ---- the still picture of the play
-    b = [f'<rect x="20" y="20" width="110" height="80" rx="6" fill="#fff" stroke="{INK}" stroke-width="2.6"/>', text(75, 76, 34, 46, INK, 'middle', BOLD), f'<path d="M150 98 H340" stroke="{INK}" stroke-width="2.4"/>']
-    b += [f'<path d="{S[0]}" transform="translate(160 86) scale(1.7)" fill="none" stroke="{BLUE}" stroke-width="2" stroke-linecap="round"/>', text(302, 84, '?', 44, RED, 'middle', BOLD)]
-    b += [f'<rect x="{20+19*i}" y="{170-h*1.4:.1f}" width="13" height="{h*1.4:.1f}" fill="{GREEN}" stroke="{INK}" stroke-width="1.2"/>' for i, h in enumerate((a*a+1) % 34 for a in range(1, 18)) if h]
-    b += [f'<path d="M12 170 H348" stroke="{INK}" stroke-width="2.4"/><circle cx="{20+19*12+6}" cy="170" r="8" fill="{GOLD}" stroke="{INK}" stroke-width="2.2"/>']
-    save('play-still.svg', 360, 188, b, 'The number 34, a line for a signature with a question mark, and bars for the nuts that are left over, one of them empty')
+def remainders(t, num):
+    s = Sheet(700, 290)
+    s.text(20, 24, t['left'], at='start', size=15)
+    for row, (n, left) in enumerate(SQUARES.items()):
+        y = 40 + row * 48
+        s.text(50, y + 26, f'{n}:', at='end', size=20, bold=True)
+        for r in range(n):
+            x = 66 + r * 46
+            s.rect(x, y, 40, 38, BLUE if r in left else '#fff', INK if r in left else GREY, 1, r=4, opacity=.35 if r in left else 1)
+            s.text(x + 20, y + 26, str(r), INK if r in left else GREY)
+            if r == n - 1:
+                s.rect(x - 3, y - 3, 46, 44, 'none', ORANGE, 4, r=6)
+                if n < 13:
+                    s.text(x + 56, y + 26, t['need'], ORANGE, at='start', size=15)
+    return s
+
+
+def board(t, num):
+    s = Sheet(700, 410)
+    for d, kind in BOARD.items():
+        row, col = divmod(d - 1, 10)
+        x, y = 70 + col * 57, 10 + row * 39
+        fill = {'yes': ORANGE, 'square': PALE, 'forbidden': '#fff', 'other': BLUE}[kind]
+        s.rect(x, y, 52, 34, fill, INK if kind == 'other' else GREY, 4 if kind == 'other' else 1, r=4, opacity=.55 if kind == 'yes' else .3 if kind == 'other' else 1)
+        if kind == 'other':
+            s.rect(x, y, 52, 34, 'none', INK, 4, r=4)
+        if kind == 'forbidden':
+            s.line(x + 5, y + 29, x + 47, y + 5, GREY, 1.2)
+        s.text(x + 26, y + 23, str(d), GREY if kind in ('forbidden', 'square') else INK, bold=kind in ('yes', 'other'))
+    return s
+
+
+def rounds(t, num):
+    s = Sheet(700, 340)
+    for row, (d, (part, stops)) in enumerate(((29, ROUND_29), (34, ROUND_34))):
+        y, k = 84 + row * 164, len(part)
+        s.text(20, y + 6, str(d), at='start', size=22, bold=True)
+        s.line(64, y, 690, y, INK, 1.5)
+        for i in range(2 * k):
+            miss = stops[i % k][2] * (-1 if k % 2 and i >= k else 1)
+            x = 96 + i * 62
+            up = miss > 0
+            cy = y - 28 if up else y + 28
+            s.dot(x, cy, ORANGE if miss == -1 else BLUE if miss == 1 else GREY, 19)
+            s.text(x, cy + 6, minus(miss), '#fff', size=17, bold=True)
+        cut = 96 + (k - .5) * 62
+        s.line(cut, y - 60, cut, y + 60, INK, 2, dash='6 4')
+        s.text(96 + (k - 1) * 31, y + 74, t['round'], size=14)
+        s.text(96 + k * 62 + (k - 1) * 31, y + 74, t['again'], size=14)
+    return s
+
+
+def half(t, num):
+    s = Sheet(700, 210)
+    y = 110
+    s.line(30, y, 680, y, INK, 2.5)
+    for i, name in enumerate(('1', 'η', 'η² = ε', 'η³', 'η⁴ = ε²')):
+        x = 70 + i * 140
+        odd = i % 2
+        s.line(x, y, x, y + 26 if odd else y - 26, ORANGE if odd else BLUE, 4)
+        s.dot(x, y + 26 if odd else y - 26, ORANGE if odd else BLUE, 15, '−1' if odd else '+1')
+        s.text(x, y + 66 if odd else y - 54, name, size=20, bold=True)
+    s.text(210, y + 90, t['small'], size=14)
+    s.text(350, y + 26, t['seed'], size=14)
+    return s
+
+
+def families(t, num):
+    s = Sheet(700, 270)
+    y, u = 140, 118
+    def at(v):
+        return 90 + log(v / WINDOW[0]) / log(STEP) * u * 1.55
+    a, b = at(WINDOW[0]), at(WINDOW[1])
+    s.rect(a, y - 64, b - a, 128, PALE, INK, 2, r=0, opacity=.55)
+    s.text((a + b) / 2, y - 76, t['window'], bold=True)
+    s.text(a, y + 84, num(WINDOW[0], 2), size=14)
+    s.text(b, y + 84, num(WINDOW[1], 2), size=14)
+    s.line(20, y, 685, y, INK, 2)
+    for ones, colour, side in ((BLUE_ONES, BLUE, -1), (ORANGE_ONES, ORANGE, 1)):
+        for p, q in ones:
+            x = at(p + q * sqrt(2))
+            s.dot(x, y, colour, 11)
+            s.text(x, y + side * 26 + (12 if side > 0 else 0), f'({p}{t["sep"]}{q})', bold=True, size=15)
+    s.dot(180, 250, BLUE, 8)
+    s.text(196, 255, t['first'], at='start', size=15)
+    s.dot(420, 250, ORANGE, 8)
+    s.text(436, 255, t['second'], at='start', size=15)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 208)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    for n, (make, title) in enumerate(zip((fields, remainders, board, rounds, half, families, road), t['titles'], strict=True), 1):
+        make(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)

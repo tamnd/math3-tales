@@ -1,95 +1,173 @@
-"""The pictures of T1 6.3: the piper and the trumpet, four squares corner to corner in two ways, and five wagons that drive away."""
-from math import cos, pi, radians, sin
+"""The seven pictures of T1 6.3: a cart with a bent wheel, large tiles, two tables, chips, and circles."""
+from math import isqrt, sqrt
 
-from kit import GOLD, INK, PAPER, RED, SKIN, WOOD, arrow, cat, person, save, text
+from sheet import BLUE, GREY, INK, ORANGE, PALE, Sheet, both
+from sums import cart, factors
 
-SKY, GRASS, GRASS2, TILE, TILE2, SAIL = '#dcebf0', '#9dbb7d', '#86a868', '#d98a5b', '#7fa8c4', '#e9e0c8'
-LEAF, CORN = '#a9c48a', '#e8c25a'
-BOLD = 'font-weight="700"'
-
-
-def renna(x, y, s=1.0, look=1, arm=-40, up=False):
-    """Rennagrun: about sixty, round shoulders, a blue apron, a flat cap, a grey moustache, patches on his knees. up: he stands."""
-    a = radians(arm)
-    g = f'<g transform="translate({x} {y}) scale({s*look} {s})">'
-    if up: g += '<path d="M-7 -44 V-3 H1 M9 -44 V-3 H17" fill="none" stroke="#5a5148" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>'+''.join(f'<rect x="{u}" y="-32" width="12" height="13" rx="3" fill="{WOOD}" stroke="{INK}" stroke-width="1"/>' for u in (-12, 4))
-    else: g += f'<g transform="translate(0 34)"><path d="M-2 -66 L12 -40 M-9 -66 L2 -40" stroke="#5a5148" stroke-width="13" stroke-linecap="round"/><path d="M12 -39 H-26 L-31 -46" fill="none" stroke="#5a5148" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M-27 -39 L-34 -48" stroke="{INK}" stroke-width="7" stroke-linecap="round"/><rect x="5" y="-49" width="14" height="13" rx="4" fill="{WOOD}" stroke="{INK}" stroke-width="1"/>'
-    g += f'<path d="M-14 -108 C-18 -96 -18 -70 -15 -48 H15 C18 -72 17 -96 11 -108 Z" fill="#c9b27c" stroke="{INK}" stroke-width="1.2" stroke-linejoin="round"/><path d="M0 -96 H13 C17 -76 16 -58 17 -42 H-3 Z" fill="#456a8a" stroke="{INK}" stroke-width="1"/>'
-    ax, ay = 7+42*cos(a), -98-42*sin(a)
-    g += f'<line x1="7" y1="-98" x2="{ax:.1f}" y2="{ay:.1f}" stroke="{PAPER}" stroke-width="12.5" stroke-linecap="round"/><line x1="7" y1="-98" x2="{ax:.1f}" y2="{ay:.1f}" stroke="#c9b27c" stroke-width="9.5" stroke-linecap="round"/><circle cx="{ax:.1f}" cy="{ay:.1f}" r="5.4" fill="{SKIN}"/>'
-    g += f'<circle cx="2" cy="-125" r="16" fill="{SKIN}"/><path d="M-14 -122 C-19 -132 -14 -138 -6 -138 L-8 -126 Z" fill="#b9b4a8"/><path d="M-15 -132 C-16 -148 16 -150 17 -134 L27 -131 L25 -128 L-15 -130 Z" fill="#7d6f8a" stroke="{INK}" stroke-width="1.1" stroke-linejoin="round"/>'
-    g += f'<circle cx="7" cy="-126" r="1.7" fill="{INK}"/><circle cx="13" cy="-126" r="1.7" fill="{INK}"/><path d="M2 -115 C6 -121 14 -121 19 -114 C13 -112 8 -112 2 -115 Z" fill="#b9b4a8" stroke="{INK}" stroke-width=".7"/></g>'
-    return g+('' if up else '</g>')
-
-
-def grid(a, b, u, c, x=0, y=0, w=1.3):
-    """a by b tiles of side u, flat; (x, y) is the upper left corner."""
-    return ''.join(f'<rect x="{x+i*u:.1f}" y="{y+j*u:.1f}" width="{u}" height="{u}" fill="{c}" stroke="{INK}" stroke-width="{w}"/>' for i in range(a) for j in range(b))
-
-
-def green(w, h, top):
-    return [f'<rect width="{w}" height="{h}" fill="{SKY}"/><path d="M0 {top} C{w*.16} {top-62} {w*.3} {top-70} {w*.46} {top-14} C{w*.6} {top-86} {w*.82} {top-104} {w} {top-34} V{h} H0 Z" fill="{GRASS2}"/><rect y="{top}" width="{w}" height="{h-top}" fill="{GRASS}"/>']
-
-
-def fence(x0, x1, y, n):
-    d = (x1-x0)/n
-    return f'<path d="M{x0} {y-34} H{x1} M{x0} {y-18} H{x1}" stroke="{WOOD}" stroke-width="4"/>'+''.join(f'<path d="M{x0+i*d:.1f} {y} V{y-44}" stroke="{WOOD}" stroke-width="6"/>' for i in range(n+1))
+GREEN = '#398d76'
+TEXT = {
+    'en': dict(
+        left='to the left', right='to the right', forward='forward', side='left', ends=['(4, 7): 16 + 49', '(8, −1): 64 + 1'],
+        big='one large tile', packs=['14 · 14 = 196', '7 · 7 = 49'], mod='remainders by', no='bad load', yes='good load', count='16 points: x² + y² = 65', plate='80 points without the middle, area 25π ≈ 78.5',
+        road=[('Two good parts', 'turn left or right'), ('Good × good', 'good again'), ('One bad prime', 'must be in both sides'),
+              ('Bad primes', 'only in pairs'), ('Count the points', 'divisors: 1 minus 3'), ('Average', 'the circle gives π')],
+        titles=['Two roads of a cart on squared ground, both from the corner by three long slanted steps, then one to the left to (4, 7) and one to the right to (8, −1)',
+                'Four large tiles and one large tile, each of seven by seven small tiles',
+                'Two tables of remainders. For 7 only the corner cell is orange, for 5 nine cells are orange',
+                'The prime factors of 45, 245, 63 and 1001 as round chips. Equal orange chips are joined in 45, 245 and 63',
+                'Sixteen points with whole coordinates on a circle round the origin',
+                'A circle with radius 5 on squared paper, with a small square round each point in it',
+                'Six steps: two good parts, good times good, one bad prime, bad primes in pairs, count the points, average']),
+    'vi': dict(
+        left='quay sang trái', right='quay sang phải', forward='phía trước', side='bên trái', ends=['(4, 7): 16 + 49', '(8, −1): 64 + 1'],
+        big='một viên gạch lớn', packs=['14 · 14 = 196', '7 · 7 = 49'], mod='số dư khi chia cho', no='xe xấu', yes='xe tốt', count='16 điểm: x² + y² = 65', plate='80 điểm, không kể tâm; diện tích 25π ≈ 78,5',
+        road=[('Hai thừa số tốt', 'quay trái hoặc phải'), ('Tốt × tốt', 'vẫn là tốt'), ('Một số xấu', 'phải ở cả hai cạnh'),
+              ('Các số xấu', 'chỉ đi theo đôi'), ('Đếm số điểm', 'ước dư 1 trừ ước dư 3'), ('Trung bình', 'hình tròn cho số π')],
+        titles=['Hai đường đi của chiếc xe trên nền kẻ ô, cùng xuất phát từ góc với ba bước xiên, rồi một đường quay trái đến (4, 7), một đường quay phải đến (8, −1)',
+                'Bốn viên gạch lớn và một viên gạch lớn, mỗi viên gồm bảy nhân bảy viên nhỏ',
+                'Hai bảng số dư. Với 7 chỉ ô ở góc có màu cam, với 5 có chín ô màu cam',
+                'Các thừa số nguyên tố của 45, 245, 63 và 1001 vẽ thành những quân tròn. Các quân màu cam giống nhau được nối trong 45, 245 và 63',
+                'Mười sáu điểm có tọa độ nguyên trên một đường tròn quanh gốc tọa độ',
+                'Hình tròn bán kính 5 trên giấy kẻ ô, mỗi điểm trong hình có một ô vuông nhỏ',
+                'Sáu bước: hai thừa số tốt, tốt nhân tốt, một số xấu, các số xấu đi theo đôi, đếm số điểm, trung bình']),
+}
 
 
-def wagon(x, y, n, s=1.0, c=TILE, look=1, girl=False):
-    """A wagon with tiles, a board and a horse; (x, y) is the ground under its middle. look: the way it drives."""
-    g = f'<g transform="translate({x} {y}) scale({s*look} {s})">'
-    g += ''.join(f'<rect x="{-46+i*19}" y="{-52-j*8}" width="18" height="8" fill="{c}" stroke="{INK}" stroke-width="1"/>' for i in range(4) for j in range(min(4, 1+(n+2*i) % 5)))
-    g += f'<rect x="-56" y="-44" width="104" height="20" rx="2" fill="{WOOD}" stroke="{INK}" stroke-width="1.5"/><path d="M48 -30 H92" stroke="{WOOD}" stroke-width="4"/>'
-    for u in (-34, 28): g += f'<circle cx="{u}" cy="-15" r="15" fill="none" stroke="{INK}" stroke-width="3.4"/>'+''.join(f'<path d="M{u} -15 l{13*cos(k*pi/3):.1f} {13*sin(k*pi/3):.1f}" stroke="{INK}" stroke-width="1.6"/>' for k in range(6))
-    g += f'<g fill="#7a5a43" stroke="{INK}" stroke-width="1.3" stroke-linejoin="round"><path d="M84 -24 V0 H90 L92 -22 M120 -24 L122 0 H128 L128 -26"/><path d="M80 -44 C92 -52 112 -50 124 -46 L136 -68 L142 -76 L144 -68 L158 -56 L154 -49 L144 -54 L132 -26 C116 -20 96 -20 84 -24 C78 -30 76 -38 80 -44 Z"/></g><path d="M80 -42 q-8 10 -4 22 M134 -66 L124 -46" stroke="{INK}" stroke-width="3.4" fill="none" stroke-linecap="round"/>'
-    if girl: g += f'<path d="M-56 -46 h-8 v18" stroke="#4a5b7d" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M-60 -76 L-68 -44 H-46 L-50 -76 Z" fill="#c9566b" stroke="{INK}"/><circle cx="-56" cy="-86" r="10" fill="{SKIN}"/><path d="M-67 -84 C-70 -102 -44 -102 -45 -84 L-42 -70 L-48 -74 C-46 -92 -58 -92 -62 -92 Z" fill="#4b3425"/><circle cx="-61" cy="-85" r="1.4" fill="{INK}"/>'
-    t = f'<g transform="translate({x-4*s*look:.1f} {y-34*s:.1f})"><rect x="{-17*s:.1f}" y="{-15*s:.1f}" width="{34*s:.1f}" height="{25*s:.1f}" rx="3" fill="{PAPER}" stroke="{INK}" stroke-width="1.3"/>{text(0, 6*s, n, 21*s, INK, "middle", BOLD)}</g>'
-    return g+'</g>'+t
+def roads(t, num):
+    s, k = Sheet(700, 370), 34
+    x0, y0 = 130, 300
+    def at(x, y): return x0 + x * k, y0 - y * k
+    for i in range(0, 10):
+        s.line(*at(i, -1), *at(i, 8), PALE, 1)
+    for j in range(-1, 9):
+        s.line(*at(0, j), *at(9, j), PALE, 1)
+    s.arrow(*at(0, 0), *at(9.6, 0), GREY, 1.5, head=8)
+    s.arrow(*at(0, -1), *at(0, 8.5), GREY, 1.5, head=8)
+    s.text(at(9.7, 0)[0], y0 + 5, t['forward'], at='start')
+    s.text(x0 - 12, at(0, 8.2)[1] + 5, t['side'], at='end')
+    corner = cart((2, 1), 3, 0)
+    for left, colour in ((True, ORANGE), (False, GREEN)):
+        end = cart((2, 1), 3, 2, left)
+        s.line(*at(0, 0), *at(*end), colour, 2, '6 6')
+        last = corner
+        for i in (1, 2):
+            p = cart((2, 1), 3, i, left)
+            s.arrow(*at(*last), *at(*p), colour, 3)
+            last = p
+        s.dot(*at(*end), colour, 7)
+    last = (0, 0)
+    for i in (1, 2, 3):
+        p = cart((2, 1), i, 0)
+        s.arrow(*at(*last), *at(*p), BLUE, 3)
+        last = p
+    s.dot(*at(0, 0), INK, 6)
+    for path in (((0, 0), (2, 0), (2, 1)), ((6, 3), (5, 3), (5, 5))):  # the first step before and after the turn
+        for p, q in zip(path, path[1:], strict=False):
+            s.line(*at(*p), *at(*q), INK, 2, '3 3')
+    for x, y, words in ((1, -.55, '2'), (2.3, .3, '1'), (5.36, 3.2, '−1'), (4.65, 3.9, '2')):
+        s.text(*at(x, y), words, bold=True)
+    s.text(500, at(0, 7)[1] + 5, t['left'], at='start', bold=True)
+    s.text(500, at(0, 7)[1] + 29, t['ends'][0], at='start')
+    s.text(500, at(0, 2)[1] + 5, t['right'], at='start', bold=True)
+    s.text(500, at(0, 2)[1] + 29, t['ends'][1], at='start')
+    return s
 
 
-if __name__ == '__main__':
-    # ---- 1: the quarrel
-    b = [*green(760, 400, 150), fence(0, 760, 188, 12)]
-    b += [wagon(176, 238, 13, 1.0, TILE, 1), wagon(560, 238, 13, 1.0, TILE2, -1)]
-    b += [person(('bernard', dict(coat='#3f6b52', hair='#a5552f')), 262, 378, 1.36, 1, -34)]
-    b += [f'<g transform="translate(276 268)"><path d="M-2 -16 L-26 -64 M6 -18 L-6 -72 M12 -18 L14 -66" stroke="{INK}" stroke-width="5" stroke-linecap="round"/><path d="M-2 -16 L-26 -64 M6 -18 L-6 -72 M12 -18 L14 -66" stroke="{WOOD}" stroke-width="2.6" stroke-linecap="round"/><ellipse cx="8" cy="2" rx="27" ry="20" fill="#b0413e" stroke="{INK}" stroke-width="1.6"/><path d="M-8 -14 L4 20 M10 -18 L20 17 M-16 6 L32 -6" stroke="{GOLD}" stroke-width="2"/><path d="M28 12 L46 44" stroke="{INK}" stroke-width="5" stroke-linecap="round"/></g>']
-    b += [person(('clara', dict(coat='#4b5b8c', hair='#3c2e26')), 498, 378, 1.36, -1, 20)]
-    b += [f'<g transform="translate(436 262) rotate(-8)"><path d="M-46 -17 C-34 -8 -28 -5 -14 -4 H36 V4 H-14 C-28 5 -34 8 -46 17 Z" fill="{GOLD}" stroke="{INK}" stroke-width="1.6"/><rect x="-8" y="-12" width="28" height="24" rx="10" fill="none" stroke="{GOLD}" stroke-width="5"/><path d="M-2 -12 v-7 M6 -12 v-7 M14 -12 v-7" stroke="{INK}" stroke-width="3"/></g>']
-    b += [f'<path d="M296 108 h54 v42 h-34 l-16 16 v-16 h-4 Z" fill="#fff" stroke="{INK}" stroke-width="1.6"/>', text(323, 140, 1, 32, RED, 'middle', BOLD), f'<path d="M466 104 h-62 v46 h40 l18 16 v-16 h4 Z" fill="#fff" stroke="{INK}" stroke-width="1.6"/>', text(435, 138, 16, 32, RED, 'middle', BOLD)]
-    b += [renna(620, 386, 1.0, -1, -50), person('oliver', 98, 392, 1.1, 1, -40), person('alice', 166, 396, 1.1, 1, -60), cat(380, 388, .9)]
-    save('1-band.svg', 760, 400, b, 'A man with a bagpipe and a woman with a trumpet quarrel; over him stands a 1, over her a 16; behind them two wagons with the board 13; the floor layer kneels at the side, Oliver, Alice and the cat listen')
+def large_tiles(t, num):
+    s, k = Sheet(700, 270), 14
+    def large(x, y, colour):
+        for i in range(7):
+            for j in range(7):
+                s.rect(x + i * k + .6, y + j * k + .6, k - 1.2, k - 1.2, colour, colour, .6, 1, .3)
+        s.rect(x, y, 7 * k, 7 * k, 'none', INK, 2.5)
+    for i in range(2):
+        for j in range(2):
+            large(60 + i * 7 * k, 24 + j * 7 * k, BLUE)
+    large(400, 24 + 7 * k, ORANGE)
+    s.text(60 + 7 * k, 250, t['packs'][0], bold=True)
+    s.text(400 + 3.5 * k, 250, t['packs'][1], bold=True)
+    s.text(516, 24 + 10.5 * k, t['big'], at='start')
+    return s
 
-    # ---- 2: corner to corner
-    u, b = 21, []
-    C = {6: TILE, 4: TILE2, 3: LEAF, 2: CORN}
-    for (p, q), (r, s), y in (((6, 2), (4, 3), 44), ((4, 3), (6, 2), 292)):
-        w = p+q
-        x0, x1, x2 = 28, 28+w*u+34, 494
-        b += [f'<rect x="{x0}" y="{y}" width="{w*u}" height="{w*u}" fill="#fff" stroke="{INK}" stroke-width="1.6" stroke-dasharray="6 4"/>', grid(p, p, u, C[p], x0, y), grid(q, q, u, C[q], x0+p*u, y+p*u)]
-        b += [text(x0+(p+q/2)*u, y+p*u/2+9, p*q, 27, RED, 'middle', BOLD), text(x0+p*u/2, y+(p+q/2)*u+9, p*q, 27, RED, 'middle', BOLD)]
-        b += [grid(r, r, u, C[r], x1, y), grid(s, s, u, C[s], x1+(r-s)*u if r == 4 else x1+r*u+12, y+r*u+12 if r == 4 else y)]
-        b += [arrow(408, y+62, 470, y+62, RED, 5, 16)]
-        # the gaps are filled with the tiles of the other two squares; those of the smaller square go last
-        cells = [(p+i, j) for j in range(p) for i in range(q)]+[(i, p+j) for j in range(q) for i in range(p)]
-        colour = [C[s]]*(s*s)+[C[r]]*(r*r) if r == 6 else [C[r]]*(r*r)+[C[s]]*(s*s)
-        b += [grid(p, p, u, C[p], x2, y), grid(q, q, u, C[q], x2+p*u, y+p*u)]+[grid(1, 1, u, c, x2+i*u, y+j*u) for (i, j), c in zip(cells, colour, strict=False)]
-        k = r-s
-        b += [grid(k, k, u, colour[-1], x2+w*u+10, y+(w-k)*u)]
-        b += [text(x0+w*u/2, y-12, f'{p} + {q} = {w}', 24, INK, 'middle', BOLD), text(x2+w*u/2, y-12, f'65 = {w*w} + {k*k}', 24, INK, 'middle', BOLD)]
-    save('2-corners.svg', 760, 456, b, 'Above: the squares of six and two stand corner to corner in a square of eight, two white gaps of twelve tiles are filled from the squares of four and three, and one tile is left. Below: the squares of four and three stand corner to corner in a square of seven, the gaps are twelve tiles again, and a square of four is left')
 
-    # ---- 3: the wagons leave
-    b = ['<rect width="760" height="400" fill="#39466b"/><rect y="90" width="760" height="70" fill="#8a6a7e" opacity=".55"/><rect y="130" width="760" height="40" fill="#d08a63" opacity=".6"/>']
-    b += ['<path d="M0 170 C120 104 230 98 350 158 C460 84 620 70 760 138 V400 H0 Z" fill="#3f5546"/>', '<rect y="250" width="760" height="150" fill="#56704f"/>']
-    b += ['<path d="M800 326 C640 300 540 284 420 254 C330 230 250 226 160 200 C100 184 60 180 -20 176" fill="none" stroke="#a08e72" stroke-width="22" stroke-linecap="round"/>']
-    for n, x, y, s, c in ((28, 74, 184, .32, TILE), (21, 150, 202, .4, TILE2), (15, 246, 226, .5, TILE), (11, 372, 256, .66, TILE2), (7, 548, 304, .92, TILE)):
-        b += [wagon(x, y, n, s, c, -1, girl=n == 7)]
-    b += [fence(0, 330, 372, 5), f'<g transform="translate(196 334)"><ellipse cx="0" cy="2" rx="42" ry="9" fill="#fff" stroke="{INK}" stroke-width="1.4"/><path d="M-32 0 V-24 C-32 -32 32 -32 32 -24 V0 C32 9 -32 9 -32 0 Z" fill="#f3e3c2" stroke="{INK}" stroke-width="1.4"/><path d="M-32 -22 C-28 -10 -22 -10 -18 -18 C-12 -6 -4 -6 0 -16 C6 -4 14 -6 18 -17 C24 -8 30 -12 32 -22 C32 -32 -32 -32 -32 -22 Z" fill="#c9566b"/></g>']
-    b += [person('alice', 634, 394, 1.0, -1, -60), person('oliver', 688, 392, 1.0, -1, -62), renna(738, 390, 1.0, -1, -70, up=True), cat(86, 390, .85)]
-    save('3-wagons.svg', 760, 400, b, 'Dusk; five wagons with the boards 7, 11, 15, 21 and 28 drive away on a road to the hills, a girl sits on the back of the last one; a cake stands on the fence, and Alice, Oliver and the floor layer look after the wagons')
+def two_tables(t, num):
+    s = Sheet(700, 330)
+    for x0, q in ((60, 7), (420, 5)):
+        w = 38
+        y0 = 62
+        s.text(x0 + q * w / 2, 22, f"{t['mod']} {q}", bold=True)
+        for i in range(q):
+            s.text(x0 + i * w + w / 2, y0 - 8, i, size=15)
+            s.text(x0 - 12, y0 + i * w + 24, i, size=15)
+            for j in range(q):
+                c = (i * i + j * j) % q
+                s.rect(x0 + i * w, y0 + j * w, w - 3, w - 3, ORANGE if c == 0 else BLUE, None, r=4, opacity=.6 if c == 0 else .13)
+                s.text(x0 + i * w + w / 2 - 1.5, y0 + j * w + 23, c, size=15, bold=c == 0)
+        s.text(x0 + q * w + 8, y0 - 8, 'x', at='start', italic=True)
+        s.text(x0 - 34, y0 + q * w / 2 + 5, 'y', italic=True)
+    return s
 
-    # ---- the still picture of the play
-    u = 19
-    b = [f'<rect x="20" y="22" width="{8*u}" height="{8*u}" fill="#fff" stroke="{INK}" stroke-width="1.6" stroke-dasharray="6 4"/>', grid(6, 6, u, TILE, 20, 22), grid(2, 2, u, CORN, 20+6*u, 22+6*u), grid(4, 4, u, TILE2, 200, 22), grid(3, 3, u, LEAF, 288, 22), text(268, 150, '13 × 5 = 65', 25, INK, 'middle', BOLD)]
-    save('play-still.svg', 360, 194, b, 'A square of six and a square of two stand corner to corner with two white gaps; beside them a square of four and a square of three')
+
+def chips(t, num):
+    s = Sheet(700, 250)
+    for i, n in enumerate((45, 245, 63, 1001)):
+        x0, y = 15 + i % 2 * 350, 62 + i // 2 * 118
+        f = factors(n)
+        good = all(f.count(q) % 2 == 0 for q in f if q % 4 == 3)
+        s.text(x0, y + 6, f'{n} =', at='start', size=18, bold=True)
+        for j, q in enumerate(f):
+            x = x0 + 92 + j * 52
+            if q % 4 == 3 and j and f[j - 1] == q:
+                s.path(f'M{x - 47} {y - 22}q21 -20 42 0', stroke=INK, width=2.5)
+            s.add(f'<circle cx="{x}" cy="{y}" r="22" fill="{ORANGE if q % 4 == 3 else BLUE}" fill-opacity="{.5 if q % 4 == 3 else .22}" stroke="{INK}" stroke-width="1.5"/>')
+            s.text(x, y + 6, q, bold=True)
+        s.text(x0 + 92 + 3 * 52 - 14, y + 6, t['yes'] if good else t['no'], at='start')
+    return s
+
+
+def circle65(t, num):
+    s, k = Sheet(700, 380), 19
+    x0, y0 = 230, 190
+    for i in range(-9, 10):
+        s.line(x0 + i * k, y0 - 9 * k, x0 + i * k, y0 + 9 * k, PALE, 1)
+        s.line(x0 - 9 * k, y0 + i * k, x0 + 9 * k, y0 + i * k, PALE, 1)
+    s.line(x0 - 9 * k, y0, x0 + 9 * k, y0, GREY, 1.5)
+    s.line(x0, y0 - 9 * k, x0, y0 + 9 * k, GREY, 1.5)
+    s.ring(x0, y0, sqrt(65) * k, colour=INK, width=2, dash='')
+    for x in range(-8, 9):
+        for y in range(-8, 9):
+            if x * x + y * y == 65:
+                s.dot(x0 + x * k, y0 - y * k, ORANGE if abs(x) in (4, 7) else GREEN, 7)
+    s.text(446, 160, t['count'], at='start', bold=True)
+    for y, colour, words in ((194, ORANGE, '16 + 49, 49 + 16'), (224, GREEN, '64 + 1, 1 + 64')):
+        s.dot(455, y - 5, colour, 7)
+        s.text(472, y, words, at='start')
+    return s
+
+
+def plate(t, num):
+    s, k = Sheet(700, 370), 28
+    x0, y0, m = 350, 170, isqrt(25)
+    for x in range(-m, m + 1):
+        for y in range(-m, m + 1):
+            if x * x + y * y <= 25:
+                s.rect(x0 + (x - .5) * k, y0 + (y - .5) * k, k, k, BLUE, '#fff', 1.5, opacity=.25)
+                s.dot(x0 + x * k, y0 + y * k, INK if x or y else GREY, 3)
+    s.ring(x0, y0, 5 * k, colour=ORANGE, width=3, dash='')
+    s.text(x0, 354, t['plate'])
+    return s
+
+
+def map_of_steps(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    pictures = (roads, large_tiles, two_tables, chips, circle65, plate, map_of_steps)
+    for n, (picture, title) in enumerate(zip(pictures, t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)

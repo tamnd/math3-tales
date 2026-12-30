@@ -1,258 +1,169 @@
 ---
 title: Câu đáp nhanh có thể sai
+form: 2
+quote: "Cháu hỏi hai người, cả hai đều bảo không. Chưa lần nào cháu xin phép mà được chắc ăn đến thế."
+by: "Oliver, nói về quả lê cuối mùa"
 ---
 
-::: sofar
-**Chuyện đã qua.** Sợi dây cho quả chuông thứ tư đã qua cổng 219 trong cái hang lớn của bà Quennadom. Ông Pirrakarr và bà Quennadom lại nói chuyện với nhau, và bây giờ họ cãi nhau xem luật ấy đúng vì cái gì. Sợi dây nằm dưới chân cầu thang dẫn lên chỗ chuông. Hết đoạn cầu thang đầu tiên có một cánh cửa đề số 893. Chưa ai gọi trong cái hang ấy bao giờ, vì ông nội bà Quennadom bảo nó to quá, không tách ra được. Tối mai chuông phải kêu. Hôm nay là thứ Sáu, ngày 26.
+Quả lê cuối cùng trong năm còn treo trên cây nhà ông Pirrakarr, và Oliver hỏi xin. "Không được," ông Pirrakarr bảo. "Không được," Alice bảo, vì cô nhìn thấy quả lê trước. Oliver nghĩ một lát. Ở thung lũng này người ta viết "không" là $-1$. Cậu có hai cái $-1$, bèn đem nhân với nhau. Rồi cậu ăn quả lê.
+
+Ông Pirrakarr vốn ra đây để giúp hai bạn trả lời câu hỏi mang từ đồi bên kia về: trên mặt đồng hồ $15$ vạch, $2$ có phải là số chính phương không? Luật chỉ nói về số nguyên tố, mà $15$ là $3\cdot5$. "Thì cứ hỏi số $3$ với số $5$," ông vừa mới bảo, "rồi nhân hai câu trả lời lại." Giờ nhìn cái cuống lê trong tay Oliver, ông không còn tin lắm vào lời khuyên của mình.
+
+Đem nhân hai tiếng "không" rồi gọi đó là "có", liệu có được không?
+
+![Hình 1. Hai tiếng không, và cách Oliver xử lý chúng.](figs/01-vi.svg)
+
+::: {.verse}
+**Quả lê cuối mùa**
+
+| Quả lê chín mọng cuối mùa,
+|   ông rằng: "Không được," cô hùa: "Cũng không."
+| Cậu chàng đứng ngẩn mà trông,
+|   trong đầu trừ cộng lòng vòng hồi lâu.
+| Hai trừ nhân lại với nhau
+|   là ra dấu cộng, trước sau rõ ràng.
+| Quả lê vào bụng gọn gàng,
+|   hai người đứng cạnh vẫn đang lắc đầu.
 :::
 
-Đến tám giờ thì cả sợi dây đã nằm trước cửa. Nó dài hai trăm mười chín sải, và ai cũng khiêng đúng đoạn nặng nhất.
+## Mặt đồng hồ có hai chủ
 
-Sau cánh cửa, các bậu cổng không sơn màu gì, dưới sàn cũng không có dấu chân. Bụi dày như chăn. Ông Pirrakarr giở quyển sổ đáp án của mình từ đầu đến cuối. "Trong này không có 893," ông nói.
+Muốn biết một số đứng ở đâu trên mặt đồng hồ $15$ vạch, chỉ cần biết nó đứng ở đâu trên mặt $3$ vạch và mặt $5$ vạch. Đó là định lý thặng dư Trung Hoa. Với số chính phương cũng vậy. Nếu $a$ dừng cùng chỗ với $x^2$ trên mặt đồng hồ lớn thì trên hai mặt nhỏ cũng thế. Ngược lại, nếu $a$ là số chính phương trên cả hai mặt nhỏ thì có thể ghép hai căn thành một căn cho mặt $15$ vạch. Lấy số $4$. Trên mặt $3$ vạch nó dừng ở $1$, tức là $1\cdot1$, còn trên mặt $5$ vạch nó là $2\cdot2$. Bây giờ tìm một số dừng ở $1$ trên mặt $3$ vạch và dừng ở $2$ trên mặt $5$ vạch. Đó là $7$, và đúng là $7\cdot7=49$ dừng ở $4$ trên mặt $15$ vạch. Vậy $a$ là số chính phương trên mặt $15$ vạch khi và chỉ khi cả hai mặt nhỏ đều nói có.
 
-"Dĩ nhiên là không," bà Quennadom nói. "Nó là của tôi."
+Ta hãy hỏi tất cả các số không có ước chung với $15$. Với những số còn lại, $3$ hoặc $5$ sẽ trả lời $0$, chẳng phải có mà cũng chẳng phải không. Dấu cộng là có, dấu trừ là không, và ta cũng nhân hai dấu lại như Oliver.
 
-Euclid còn chẳng buồn vào. Nó ra chỗ chân cái cầu thang kia, cái không ai dùng, và nằm xuống bậc thấp nhất.
+| $a$ | Mặt $3$ vạch | Mặt $5$ vạch | Nhân lại | Số chính phương trên mặt $15$ vạch? |
+|:---:|:---:|:---:|:---:|:---|
+| 1 | $+$ | $+$ | $+$ | có |
+| 2 | $-$ | $-$ | $+$ | không |
+| 4 | $+$ | $+$ | $+$ | có |
+| 7 | $+$ | $-$ | $-$ | không |
+| 8 | $-$ | $-$ | $+$ | không |
+| 11 | $-$ | $+$ | $-$ | không |
+| 13 | $+$ | $-$ | $-$ | không |
+| 14 | $-$ | $+$ | $-$ | không |
 
-"Trước hết phải biết nó ghép từ những gì đã," Oliver nói. "Thứ Sáu tuần trước là hai hang trong một, và có đường nối."
+Quả lê của Oliver nằm ở hàng $a=2$ và hàng $a=8$. Hai tiếng "không" thành một dấu cộng, mà dấu cộng ấy sai. Nhưng hãy nhìn các dấu trừ. Tích bằng $-1$ nghĩa là có một bên đã nói không, và chỉ cần một bên nói không là đủ. Như vậy cái tích này là một vị quan tòa có tật lạ. Ông ta nói "không" thì chắc chắn là không, còn nói "có" thì chỉ nghĩa là "có lẽ".
 
-"Thế thì có khi hết cả ngày," Alice nói. "Nó to quá. Em muốn biết mình có cần chuyện ấy không."
+![Hình 2. Mặt đồng hồ mười lăm vạch. Với 2 và 8, tích bằng 1, nhưng trên mặt này hai số ấy không phải là số chính phương.](figs/02-vi.svg)
 
-## Không cần tách
+Giáo sư Abel cho biết cái tích ấy có tên. Với một số lẻ $n$, ta hỏi từng thừa số nguyên tố của $n$ về $a$ rồi nhân các câu trả lời lại. Số nguyên tố nào có mặt hai lần trong $n$ thì hỏi hai lần. Kết quả gọi là **ký hiệu Jacobi**, cũng viết là $\left(\frac an\right)$, y như dấu cho số nguyên tố. Khi $n$ nguyên tố thì nó đúng là dấu cũ. Nó cũng không phải là phân số. Nếu $a$ và $n$ có ước chung thì nó bằng $0$, vì số nguyên tố chia hết cả hai trả lời là $0$.
 
-Cô ngồi xuống giữa đám bụi với viên phấn. "Số 219 hôm qua cũng có phải số nguyên tố đâu," cô nói. "Nó là 3 lần 73. Nên lúc nào mình cũng hỏi riêng số 3, rồi riêng số 73. Hai câu hỏi, lật từng câu một. Nhưng sao không hỏi luôn cả 219?"
+"Thế cần gì một ông quan tòa chỉ đáng tin khi nói 'không' ạ?" Alice hỏi.
 
-"Vì luật ấy cho số nguyên tố."
+## Luật chẳng để ý
 
-"Thế luật ấy cần biết gì? Chỉ cần biết có phải cả hai đều dư ba không. Có một số không dư ba là chẳng phải lật gì cả." Cô viết 3 và 7. "Hai số này đều dư ba. Nhân lại thành 21, mà 21 thì dư *một*! Hai cửa sau đều đóng, gộp lại thành một cửa mở. Ba cái thì lại đóng. Vậy số to thì cứ nhìn bên ngoài là biết trong nó có lẻ số dư ba hay không. Em không phải nhìn vào trong!"
+Muốn tìm ký hiệu này theo định nghĩa thì phải tách $n$ ra thừa số nguyên tố. Có những số ba trăm chữ số đến nay chưa ai tách được. Nhưng biết đâu có thể tìm ra ký hiệu mà không cần đến các số nguyên tố?
 
-"Còn nếu chính *cái hang* tách ra được?" Oliver hỏi.
+Ta thử lật ngược $\left(\frac{77}{15}\right)$. Ta có $77=7\cdot11$ và $15=3\cdot5$. Dấu của tích bằng tích các dấu, nên phải lật ngược bốn cặp số nguyên tố: $7$ với $3$, $7$ với $5$, $11$ với $3$, $11$ với $5$. Lật một cặp chỉ làm đổi dấu khi cả hai số chia cho $4$ đều dư $3$. Chuyện đó xảy ra với cặp $7$ và $3$, rồi với cặp $11$ và $3$. Đổi dấu hai lần thì lại như cũ. Vậy $\left(\frac{77}{15}\right)=\left(\frac{15}{77}\right)$.
 
-"Cũng thế thôi. Bên ngoài là bên ngoài."
+Nói chung, giả sử số ở trên có $A$ thừa số nguyên tố chia cho $4$ dư $3$, còn số ở dưới có $B$ thừa số như thế. Dấu đổi $A\cdot B$ lần, và $A\cdot B$ chỉ là số lẻ khi cả $A$ lẫn $B$ đều lẻ.
 
-Oliver làm việc cậu vẫn hay làm, là đem thử với một chuyện đã biết. Cậu hỏi 219 trong hang 383, nhưng để nguyên cả số. Cả hai dư ba, nên cậu lật câu trả lời. Rồi cậu bỏ những hang đầy, lật câu hỏi, lại bỏ, lại lật, cho đến khi chỉ còn số một. Kết quả là có. Mà hôm qua cậu đã đi qua chính cái cổng ấy.
+Không biết các thừa số thì có biết được $A$ lẻ hay chẵn không? Ta nhân dần các thừa số của số ở trên và theo dõi số dư. Thừa số dư $1$ không làm số dư thay đổi. Thừa số dư $3$ thì đổi $1$ thành $3$, đổi $3$ thành $1$, vì $3\cdot3=9$. Vậy nếu số thừa số dư $3$ là số lẻ thì cả tích dư $3$, nếu là số chẵn thì cả tích dư $1$. Số $77$ có hai thừa số như thế nên dư $1$, số $15$ có một nên dư $3$. Cho nên dấu đổi nếu cả hai số ở trên và ở dưới chia cho $4$ đều dư $3$, còn lại thì giữ nguyên. Đó đúng là luật cũ, mà không ai phải biết các thừa số nguyên tố.
 
-"Bây giờ đến một hang tách ra được," Alice nói. "Lấy hang nhỏ thôi, để còn đếm." Cô lấy hang 15. Cô hỏi cổng 7, câu đáp nhanh là không. Cô hỏi cổng 11 và cổng 13. Không, và không. Rồi cô lấy từng số gọi của hang 15 nhân với chính nó. Không có bảy, không có mười một, không có mười ba.
+![Hình 3. Bốn cặp số nguyên tố của 77 và 15, cùng số dư khi chia cho 4. Dấu đổi hai lần, thành ra không đổi.](figs/03-vi.svg)
 
-"Đúng cả ba lần," cô nói, và cô vui đến mức suýt nữa thì có lại giọng.
+Quy tắc cho số $2$ cũng giữ được theo cách ấy. Khi $2$ đứng trên $n$, dấu là cộng nếu $n$ chia cho $8$ dư $1$ hoặc $7$, là trừ nếu dư $3$ hoặc $5$. Ta lại nhân các số dư. Hai thừa số cùng cho dấu trừ thì tích cho dấu cộng, vì $3\cdot3=9$, $3\cdot5=15$ và $5\cdot5=25$ đều dư $1$ hoặc $7$. Một trừ một cộng thì tích cho dấu trừ, chẳng hạn $3\cdot7=21$ dư $5$.
 
-"Trong ấy có phải là một hang không?" giáo sư hỏi. Ông đang ngó qua cánh cửa 893. "Tôi hỏi chỉ vì thấy có gió lùa."
+## Đi xuống cầu thang
 
-"Cách này không cần biết chuyện đó ạ," Alice nói. "Nó hay ở chỗ ấy."
+Ngày đầu tiên, ta muốn biết $219$ có là số chính phương trên mặt đồng hồ $383$ vạch không, và đã phải tách $219$ ra. Bây giờ là một cầu thang dài hơn: $1001$ có là số chính phương trên mặt đồng hồ $9907$ vạch không? Số $9907$ là số nguyên tố. Oliver đã đem chia nó cho mọi số nguyên tố nhỏ hơn $100$, và thế là đủ, vì $100\cdot100$ đã lớn hơn nó. Ta làm đi làm lại ba việc: bỏ thừa số $2$, lật ngược, rút gọn.
 
-## Có
+| Ký hiệu | Việc phải làm | Dấu |
+|:---|:---|:---:|
+| $\left(\frac{1001}{9907}\right)$ | $1001$ dư $1$: lật ngược, và $9907$ dừng ở $898$ | $+$ |
+| $\left(\frac{898}{1001}\right)$ | $898=2\cdot449$, và $1001=8\cdot125+1$ | $+$ |
+| $\left(\frac{449}{1001}\right)$ | $449$ dư $1$: lật ngược, và $1001$ dừng ở $103$ | $+$ |
+| $\left(\frac{103}{449}\right)$ | $449$ dư $1$: lật ngược, và $449$ dừng ở $37$ | $+$ |
+| $\left(\frac{37}{103}\right)$ | $37$ dư $1$: lật ngược, và $103$ dừng ở $29$ | $+$ |
+| $\left(\frac{29}{37}\right)$ | $29$ dư $1$: lật ngược, và $37$ dừng ở $8$ | $+$ |
+| $\left(\frac{8}{29}\right)$ | $8=2\cdot2\cdot2$, và $29=8\cdot3+5$: đổi dấu ba lần | $-$ |
 
-Cô chỉ viết mất bốn dòng.
+Câu trả lời là không, $1001$ không phải là số chính phương trên mặt đồng hồ $9907$ vạch. Suốt dọc đường không ai để ý rằng $1001$ là $7\cdot11\cdot13$. Các số nhỏ đi nhanh như khi ta chia đi chia lại để tìm ước chung. Ngay cả với ba trăm chữ số cũng chỉ mất vài nghìn bước, máy tính làm xong trước khi ta kịp ngồi xuống ghế.
 
-Cổng 219 trong hang 893. Hang này dư một nên không phải lật gì, và có thể hỏi 893 trong hang 219. Còn 17. Số 17 cũng dư một. 219 trong hang 17 thì còn 15. Vẫn không phải lật, và 17 trong hang 15 thì còn 2.
+Thế còn cái tật của ông quan tòa? Dọc đường có những số không nguyên tố, như $1001$ đứng ở dưới trong hàng thứ hai. Chẳng sao cả. Ở đó ta không hề nói số nào là số chính phương. Ta chỉ nói ký hiệu này bằng ký hiệu kế tiếp. Cuối cùng ta được đúng ký hiệu ban đầu, mà ký hiệu ấy có số nguyên tố ở dưới. Ở đó, tiếng "có" cũng tin được.
 
-"Mà gặp số hai thì chỉ cần xem cỡ hang," Alice nói. "Chia tám dư một hay dư bảy là mở. Mười lăm chia tám dư bảy." Cô khoanh một vòng. "*Có!*"
+![Hình 4. Cầu thang từ 9907 xuống 8. Mỗi bậc là một lần lật ngược rồi rút gọn, hoặc một lần bỏ thừa số 2.](figs/04-vi.svg)
 
-![Hình 1. Câu đáp nhanh. Mỗi lần, hang trở thành cổng, và những hang đầy thì bỏ đi. Cuối cùng chỉ còn hỏi cổng 2 trong hang 15.](figs/1-quick.svg)
+## Câu trả lời sai dùng để làm gì
 
-"Tốt," ông Pirrakarr nói. "Thế gọi số nào?"
+Ông Pirrakarr nói ông thích một vị quan tòa mà lúc sai thì bắt được quả tang hơn. Oliver, vốn có ít nhiều kinh nghiệm bị bắt quả tang, chợt nghĩ ra một cách.
 
-Đó lại là câu hỏi khác. Trong hang dư ba thì Oliver có đường tắt. Nhưng hang này dư một.
+Có một cách thứ hai để hỏi số nguyên tố $n$ về $a$. Theo tiêu chuẩn Euler, lũy thừa $a^{\frac{n-1}2}$ dừng ở $1$ hoặc $-1$, và đó chính là dấu cần tìm. Lũy thừa này cũng tính nhanh được, bằng cách bình phương liên tiếp. Nếu $n$ nguyên tố, cầu thang và lũy thừa phải cho cùng một kết quả. Vậy nếu chúng khác nhau thì $n$ không nguyên tố! Ta thử với $15$, khi đó $\frac{n-1}2=7$ và $-1$ là vị trí $14$.
 
-"Vậy tôi đi qua từng số," ông Pirrakarr nói. "Có 446 số. Nửa kia chỉ là bóng trong gương." Ông ngồi lên cái trống, nhắm mắt và bắt đầu nhân. Chỉ nhìn râu mới biết, vì mỗi số nó lại gật một cái. Bốn mươi lăm phút sau, đúng mười hai giờ trưa, ông mở mắt.
+| $a$ | Ký hiệu theo cầu thang | $a^7$ dừng ở | |
+|:---:|:---:|:---:|:---|
+| 2 | $1$ | 8 | bắt được |
+| 4 | $1$ | 4 | bắt được |
+| 7 | $-1$ | 13 | bắt được |
+| 14 | $-1$ | 14 | để lọt |
 
-"Không có," ông nói.
+Lấy số $893$. Ký hiệu của $2$ là $-1$, vì $893=8\cdot111+5$. Nếu $893$ nguyên tố thì $2^{446}$ phải dừng ở $-1$, tức là ở vị trí $892$. Nhưng nó lại dừng ở $747$. Vậy $893$ không nguyên tố, và ta biết điều đó mà chẳng biết một thừa số nào. Hỏi một lần có thể để lọt, như $14$ cho thấy. Nhưng nếu $n$ không nguyên tố thì ít nhất một nửa các số không có ước chung với $n$ sẽ bắt được nó. Điều này ta tạm tin, chứng minh để dành cho một chương sau. Ai hỏi hai mươi số chọn ngẫu nhiên thì trong một triệu lần, trung bình để lọt nhiều nhất một lần.
 
-"Không có là sao ạ?" Alice hỏi.
+![Hình 5. Hai cách hỏi 893 về số 2. Với số nguyên tố, hai cách phải giống nhau.](figs/05-vi.svg)
 
-"Không có số nào gọi được nó. Tôi xem hết rồi. Nó không mở."
+Vậy bao nhiêu tiếng "có" là giả? Nếu $n$ là tích của hai số nguyên tố lẻ khác nhau, giáo sư Abel nói, thì cứ hai tiếng "có" lại có một tiếng giả. Ai biết hai số nguyên tố ấy thì phân biệt được "có" thật với "có" giả. Với những người khác, cho đến năm nay, 2026, chưa ai công bố được cách nào nhanh, và có những loại mật mã dựa vào chính điều đó.
 
-"Nhưng câu trả lời là *có* mà ạ."
+![Hình 6. 828 số không có ước chung với 893 = 19 nhân 47. Ký hiệu không phân biệt được hai ô màu xanh.](figs/06-vi.svg)
 
-"Ông đếm nhầm rồi," bà Quennadom nói.
+## Con đường đã đi
 
-"Tôi không đếm nhầm."
+![Hình 7. Con đường đã đi.](figs/07-vi.svg)
 
-"Cái năm mưa đá ông đếm một cây lê hai lần đấy."
+::: {.verse}
+**Lật ngược rồi rút gọn**
 
-Alice dò lại bốn dòng của mình, rồi dò lần nữa từ dưới lên. Không sai chỗ nào. "Nó *phải* mở chứ," cô nói. "Luật mà. Mình chứng minh hai lần rồi."
-
-"Dù sao tôi vẫn muốn nghe," bà Quennadom nói và đẩy khăn khỏi tai. "Nghe hết. Gọi to lên."
-
-## Bốn trăm bốn mươi sáu
-
-Bốn giờ hai mươi họ mới bắt đầu, vì trước đó còn bữa trưa, rồi còn cây lê.
-
-Oliver gọi một, hang trả lại một. Cậu gọi hai thì được bốn. Hang to thì chậm. Phải đợi đến khi nó im hẳn, và mỗi lần gọi như thế mất một phút. Cứ mười lần thì đổi người, đầu tiên là Oliver, rồi ông Pirrakarr, rồi bà Quennadom. Alice đứng ở cổng 219, một tay đặt lên đá, để nó động là cô biết ngay.
-
-Lúc sáu giờ, chuông thứ nhất và chuông thứ tám kêu đúng giữa một lần gọi, thế là phải gọi lại.
-
-Đến tám giờ thì giọng Oliver cứ hai số lại vọt lên một lần. Chín giờ thì hết lọ xi rô của bà Quennadom. Mười giờ thì ông Pirrakarr không gọi nữa. Ông gầm gừ, và cái hang gầm gừ lại, nhân với chính nó.
-
-"Chắc nó là một trong mấy số cuối," Alice nói. "Đi tìm cái gì chẳng thế."
-
-Bốn trăm bốn mươi tư. Bốn trăm bốn mươi lăm. Lần gọi cuối là của Oliver, và nó chỉ hơn hơi thở một chút. Cái hang trả lại một tiếng như tiếng kéo ngăn tủ. Alice áp tay vào đá.
-
-Cổng vẫn lạnh y như lúc bốn giờ hai mươi.
-
-![Hình 2. Nửa đêm trước cửa 893. Trên tường cứ mười lần gọi là một vạch, còn Euclid vẫn nằm ở cầu thang kia.](figs/2-midnight.svg)
-
-Không ai nói gì. Một lúc sau họ mới nhận ra là không ai nói được nữa.
-
-## Hai lần không
-
-Đã nửa đêm. Bà Quennadom thắp thêm một cái đèn. Alice ngồi dựa tường, nhìn bốn dòng của mình như nhìn con chó vừa cắn mình.
-
-Oliver cầm phấn. Cậu chẳng muốn bắt đầu từ trên, vì trên ấy cái gì cũng to. Thế là cậu bắt đầu từ dưới, từ dòng cuối: cổng 2 trong hang 15, có. Những số của hang 15 nhân với chính nó từ sáng vẫn còn trên sàn.
-
-*1, 4, 9, 1, 10, 6, 4*, rồi cũng ngần ấy theo chiều ngược lại.
-
-Cậu tìm số hai. Cậu tìm lần nữa, lần này lấy ngón tay dò. Rồi cậu kéo tay áo Alice.
-
-"Không có số hai," cậu thì thào.
-
-"Nhưng mười lăm chia tám dư bảy mà," Alice thì thào.
-
-"*Không có số hai.* Cách ấy bảo có, mà nó không mở. Không phải tại cái hang to. Tại *cách ấy*." Cậu viết 3 và 5 dưới số 15. "Thứ Sáu tuần trước đấy. Số gọi phải đúng trong cả hai hang nhỏ. Trong hang ba, cổng hai đóng. Trong hang năm nó cũng đóng." Cậu gạch hai dấu chéo. "Mà cách của em có nói cho mình cả hai đâu. Nó chỉ nói một câu chung cho cả hai hang."
-
-"Không và không," Alice thì thào. Cô nghĩ đến chiếc tất lộn trái, rồi lộn thêm lần nữa. "Nó *nhân* lại. Không nhân với không thì ra có."
-
-"Nó chỉ cho biết hai đứa có cùng ý hay không," Oliver thì thào. "Mà chúng nó cùng ý."
-
-"Nhưng em đã *thử* rồi mà! Bảy, mười một, mười ba!"
-
-Cả hai nhìn xuống sàn. Bảy, không. Mười một, không. Mười ba, không.
-
-"Em chỉ thử toàn những lần không," Oliver thì thào.
-
-Im lặng một lúc. "Không thì đúng," Alice nói chậm rãi. "Nó bảo không, tức là một hang bảo không, một hang bảo có, mà một lần không là đủ. Thế là đóng. Còn nó bảo có thì..." Cô không nói hết câu.
-
-Trước khi đọc tiếp, bạn tự xem hang 15 nhé. Câu đáp nhanh nói có với bốn cổng: 1, 2, 4 và 8. Cổng nào mở thật? Còn mấy cổng kia thì hang 3 và hang 5 nói sao?
-
-![Hình 3. Hang 15. Cổng sáng là cổng mở. Cổng 2 đóng trong hang 3 và đóng cả trong hang 5, cổng 8 cũng vậy, thế mà câu đáp nhanh cho cả hai đều là có.](figs/3-two-noes.svg)
-
-"Vậy cái này cũng có đường nối," Oliver thì thào và chỉ vào cánh cửa. "Nếu nó là số nguyên tố thì có là có. Đằng này bảo có mà lại đóng. Vậy nó *tách ra được*. Mình gọi bảy tiếng đồng hồ, và tìm ra đúng chuyện ấy."
-
-Dĩ nhiên bà Quennadom nghe thấy. "Ông nội bà bảo nó to quá," bà thì thào.
-
-Oliver đem chia. Ba không hết, năm không hết, bảy, mười một, mười ba, mười bảy cũng không. Mười chín thì đi vào đúng bốn mươi bảy lần. Cậu làm chưa đến năm phút. Việc này ăn sáng xong là làm được, và cậu cũng tử tế mà không nói ra.
-
-Trong hang 19 thì 219 là cổng 10, và nó đóng. Trong hang 47 nó là cổng 31, và nó đóng.
-
-## Cầu thang kia
-
-Con mèo vẫn nằm ở bậc thấp nhất. Bây giờ bà Quennadom giơ đèn phía trên nó. Tít trên cao, chỗ hết cái cầu thang kia, có một cánh cửa thứ hai.
-
-"Đường ấy xa," bà thì thào. "Nó vòng quanh cả quả đồi. Ngày xưa bà nội bà đem quần áo lên phơi bằng lối ấy. Trên cửa đề 1537."
-
-Alice làm câu đáp nhanh, vì nó nhanh. 1537 dư một, và trong hang 219 nó còn 4, là hai lần hai. *Có.* Cô nhìn chữ ấy, rồi đặt phấn xuống.
-
-"Chữ này chẳng có nghĩa gì," cô thì thào.
-
-"Có nghĩa là không phải không," Oliver thì thào. "Bây giờ mình tách nó ra."
-
-Lần này số hai mươi chín là số đầu tiên chia hết, được năm mươi ba. Trong hang 29 thì 219 còn 16, mà mười sáu là bốn lần bốn. Hang kia Alice làm. Trong hang 53 nó còn 7, và ở đó thì lật được: 53 trong hang 7 còn 4. Mở. Và mở.
-
-"*Hai* lần có," Alice thì thào. Cô làm lại cả hai lần nữa.
-
-Hang 29 thì phải gọi 4 hoặc 25. Hang 53 thì Oliver tìm ra 22 và 31. Rồi hai anh em ghép lại như hôm tìm dê, bên này lấy một số, bên kia lấy một số. Số nhỏ nhất đúng trong cả hai hang là 402.
-
-Ông Pirrakarr nhắm mắt. Râu ông gật một cái. "Một trăm linh năm hang đầy," ông nói bằng hơi, "còn hai trăm mười chín. Đúng."
-
-![Hình 4. Hai cái hang, và câu đáp nhanh cho cả hai đều là có. Bên trái, cả hai hang nhỏ nói không. Bên phải, cả hai nói có.](figs/4-two-halls.svg)
-
-Thế là họ khiêng sợi dây xuống, đủ hai trăm mười chín sải, rồi khiêng lên cầu thang kia. Cầu thang kia dài hơn. Lúc cuộn dây cuối cùng nằm trước cửa 1537 thì đã quá ba giờ sáng.
-
-Bà Quennadom mở cửa. Mọi người nhìn hòn đá gọi, rồi nhìn nhau.
-
-Oliver bước lên. Cậu há miệng, và trong đó có một ít không khí. Ông Pirrakarr thử, được một tiếng sột soạt không có số nào cả. Bà Quennadom chỉ lắc đầu. Rồi Alice đứng lên hòn đá. Cả đêm cô không gọi lần nào, vì giọng cô không dùng được trong hang. Tiếng cô phát ra nghe như giày giẫm lên sỏi. Cái hang lịch sự lắng nghe, và chẳng có gì động đậy.
-
-Họ có đúng cửa và đúng số, mà không còn ai nói được số ấy.
-
-::: {.play #quick-yes}
-![](figs/play-still.svg)
-
-**Tin được không?** Bạn chọn một cái hang. Bạn thấy một cổng và câu đáp nhanh. Bạn nói xem cổng mở hay vẫn đóng. Rồi hai hang nhỏ cho biết ý của chúng. Nếu chơi trên giấy, bạn lấy hang 15 với các cổng 2, 4 và 7.
+| Lật ngược rồi rút gọn,
+|   bỏ số hai sang bên.
+| Chẳng cần tìm thừa số
+|   mà câu đáp có liền.
+|
+| Đáp "không" là không thật,
+|   hỏi lại cũng bằng thừa.
+| Đáp "có" thì khoan đã:
+|   chưa chắc đâu, xin thưa.
 :::
+
+Oliver đưa cho Alice cái cuống với mấy hạt lê, cậu chỉ còn lại có thế, và cô đem gieo. Khoảng bảy năm nữa, ông Pirrakarr nói, khi ấy có thể bàn lại chuyện quả lê.
+
+Rồi ông nhắc đến một chuyện khác. Mấy hôm nay ta toàn lấy một mặt đồng hồ mà hỏi về nhiều số. Nghe nói bên đồi kia, ở phía sau, có một cái cửa làm ngược lại. Trên cửa chỉ ghi độc một công thức, $n^2+1$, và đủ loại số nguyên tố tìm đến. Nhưng có những số nguyên tố chưa ai thấy đến bao giờ. Những số nào thì đến, và ai đuổi các số kia đi?
 
 ## Bí mật toán học
 
-Cho $n$ lẻ và dương, $n=p_1p_2\cdots p_r$ với các thừa số nguyên tố, có thể lặp lại. **Ký hiệu Jacobi** là tích các ký hiệu Legendre:
+> **Ký hiệu Jacobi:** cho $n=p_1p_2\cdots p_r$ là số nguyên dương lẻ, đã tách ra thừa số nguyên tố. Với số nguyên $a$,
+> $$\left(\frac an\right)=\left(\frac a{p_1}\right)\left(\frac a{p_2}\right)\cdots\left(\frac a{p_r}\right).$$
+> Nó bằng $0$ nếu $a$ và $n$ có ước chung lớn hơn $1$, còn lại thì bằng $1$ hoặc $-1$.
+>
+> **Nó nói gì:** nếu $\left(\frac an\right)=-1$ thì $a$ không phải là số chính phương modulo $n$. Nếu nó bằng $1$ mà $n$ không nguyên tố thì $a$ có thể là số chính phương, cũng có thể không.
+>
+> **Vẫn luật ấy:** với hai số nguyên dương lẻ $m$ và $n$ nguyên tố cùng nhau,
+> $$\begin{gathered}\left(\frac mn\right)\left(\frac nm\right)=(-1)^{\frac{m-1}2\cdot\frac{n-1}2},\\ \left(\frac{-1}n\right)=(-1)^{\frac{n-1}2},\qquad\left(\frac2n\right)=(-1)^{\frac{n^2-1}8}.\end{gathered}$$
 
-$$\left(\frac an\right)=\left(\frac a{p_1}\right)\left(\frac a{p_2}\right)\cdots\left(\frac a{p_r}\right).$$
+Các số nguyên tố $p_1,\dots,p_r$ không cần khác nhau: với $n=9$ thì số $3$ được hỏi hai lần. Mỗi ký hiệu ở vế phải bằng $1$ nếu $a$ là số chính phương trên mặt đồng hồ của số nguyên tố ấy, bằng $-1$ nếu không phải. Đây không phải là phân số. Số mũ $\frac{n^2-1}8$ chẵn nếu $n$ chia cho $8$ dư $1$ hoặc $7$, lẻ nếu dư $3$ hoặc $5$. Với $n=7$ nó bằng $6$, với $n=3$ nó bằng $1$.
 
-Nó bằng 0 nếu $a$ và $n$ có ước chung lớn hơn 1. Khi $n$ là số nguyên tố, nó chính là ký hiệu cũ.
+## Sổ tay của Alice
 
-**Nó vẫn theo những luật cũ.** Với $m$ và $n$ lẻ, dương, không có ước chung nào lớn hơn 1 thì
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Nhân các câu trả lời | Quả lê của Oliver | Làm ra một ký hiệu cho số không nguyên tố |
+| "Không" là chắc chắn | Một bên nói "không" là đủ | Cho phép ta tin $-1$ |
+| "Có" chỉ là "có lẽ" | $2$ và $8$ trên mặt đồng hồ 15 vạch | Nhắc ta cẩn thận với $1$ |
+| Các số dư $3$ khử nhau từng đôi | $77$ và $15$ đổi dấu hai lần | Giữ được luật mà không cần số nguyên tố |
+| Bỏ thừa số $2$, lật ngược, rút gọn | Cầu thang từ $9907$ xuống $8$ | Tìm ký hiệu thật nhanh |
+| Hai cách hỏi | $747$ thay vì $892$ | Cho biết một số không nguyên tố |
 
-$$\left(\frac mn\right)\left(\frac nm\right)=(-1)^{\frac{m-1}2\cdot\frac{n-1}2},\qquad\left(\frac{2}{n}\right)=(-1)^{\frac{n^2-1}8}.$$
+## Thử nghĩ xem
 
-Lý do là điều Alice đã thấy. Viết $m$ và $n$ thành tích các số nguyên tố, thì mỗi cặp số cùng dư 3 theo mô đun 4 cho một dấu trừ. Số cặp như thế bằng số thừa số dư 3 trong $m$ nhân với số thừa số dư 3 trong $n$. Mà một tích các số lẻ chỉ dư 3 theo mô đun 4 khi có lẻ thừa số dư 3. Vậy nhìn bên ngoài là biết số dấu trừ lẻ hay chẵn. Luật cho số 2 cũng đúng như thế, theo mô đun 8.
+1. Tìm $\left(\frac{21}{55}\right)$ bằng cầu thang, không tách số nào ra, chỉ được bỏ thừa số $2$. $21$ có là số chính phương trên mặt đồng hồ $55$ vạch không?
+2. $5$ có là số chính phương trên mặt đồng hồ $21$ vạch không? Ký hiệu nói gì, còn $3$ và $7$ nói gì?
+3. Với $n=9$, ký hiệu bằng $1$ cho mọi $a$ nguyên tố cùng nhau với $9$. Vì sao? Trong các số ấy, số nào là số chính phương trên mặt $9$ vạch?
 
-**Nó nhanh.** Ta lấy các thừa số 2 ra, lật, rồi bỏ những hang đầy. Đó là các bước của thuật toán Euclid. Với số có hàng trăm chữ số cũng chỉ cần vài nghìn bước, và không phải tách số nào cả.
-
-**Nó nói được gì.** Nếu $\left(\frac an\right)=-1$ thì ít nhất một thừa số bằng $-1$, và $a$ không phải là số chính phương theo mô đun $n$. Nếu nó bằng $1$ thì số lần không là chẵn, chỉ thế thôi. Với $n=pq$, hai số nguyên tố khác nhau, một nửa số lần có thật ra là hai lần không. Chẳng hạn $\left(\frac2{15}\right)=(-1)(-1)=1$, mà 2 không phải là số chính phương theo mô đun 15.
-
-## Thử tại nhà: người gác cửa
-
-Bạn cần ba người và bốn lá bài, hai đỏ hai đen. Hai người, mỗi người cầm một lá đỏ và một lá đen, kín đáo chọn một lá và chỉ cho người gác cửa xem. Đỏ là không. Người gác cửa nói "có" nếu hai lá cùng màu, còn khác màu thì nói "không". Bây giờ bạn đoán xem mình có được vào không, và bạn chỉ được vào nếu cả hai lá đều đen. Nghe "không" là bạn biết ngay. Nghe "có" thì bạn biết đúng bằng những gì mọi người biết lúc mười hai giờ trưa.
-
-## Câu đố
-
-1. Hang 21 ghép từ hang 3 và hang 7. Câu đáp nhanh cho cổng 2 là gì, cho cổng 5 là gì? Trong hai câu ấy, câu nào tin được ngay?
-2. 9907 là số nguyên tố. Cổng 1001 có mở trong hang 9907 không? Bạn đừng tách 1001 ra.
-3. Trong hang 9, tức 3 lần 3, câu đáp nhanh là có với mọi cổng không chia hết cho 3. Vì sao? Và trong sáu cổng ấy, cổng nào mở thật?
-
-::: answers
-**1.** Cổng 2 thì không, vì 21 chia tám dư năm, và câu này tin được. Cổng 5 thì có, vì 21 trong hang 5 còn 1. Nhưng cổng 5 đóng trong hang 3 và đóng cả trong hang 7, nên nó vẫn đóng. **2.** Không. 1001 chia bốn dư một, và 9907 còn 898, là 2 lần 449. Số 2 mở, vì 1001 chia tám dư một. Rồi cứ thế: 103 trong 449, 37 trong 103, 29 trong 37 và 8 trong 29. Đó là ba lần số 2, mà 29 chia tám dư năm. Ở đây hang là số nguyên tố, nên nếu là có thì cũng tin được. **3.** Hang 3 được hỏi hai lần, và một câu trả lời nhân với chính nó thì luôn là có. Chỉ 1, 4 và 7 mở.
+::: {.answers}
+**Lời giải.** 1. $21$ chia cho $4$ dư $1$ nên lật ngược mà dấu giữ nguyên: $55$ dừng ở $13$, ta có $\left(\frac{13}{21}\right)$. Lật ngược lần nữa: $21$ dừng ở $8$, ta có $\left(\frac8{13}\right)$. Vì $13$ chia cho $8$ dư $5$ nên dấu đổi ba lần. Ký hiệu bằng $-1$, mà tiếng "không" thì chắc chắn. 2. Ký hiệu bằng $1$. Nhưng trên mặt $3$ vạch, $5$ dừng ở $2$, không phải là số chính phương, còn trên mặt $7$ vạch, các số chính phương là $1$, $2$ và $4$. Cả hai đều nói không, vậy $5$ không phải là số chính phương trên mặt $21$ vạch. 3. Số nguyên tố $3$ được hỏi hai lần và trả lời hai lần như nhau, mà một dấu nhân với chính nó thì bằng $1$. Các số chính phương chỉ có $1$, $4$ và $7$. Như vậy $2$, $5$ và $8$ nhận được tiếng "có" giả.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Chẳng ai phải gọi 446 lần. Người ta tách cái hang ra rồi xem các hang nhỏ, và với 893 thì chỉ mất vài phút. Nhưng với một số có hàng trăm chữ số thì chưa ai biết cách tách nhanh. Khi ấy tiếng có vội vàng kia là tất cả những gì ta có. Chỉ có chuyện bữa trưa là thật hoàn toàn.
+**Nhẹ cả người.** Carl Gustav Jacob Jacobi đưa ra ký hiệu này trong một bài viết mùa thu năm 1837. Trước đó Gauss đã biết rằng có thể tính dấu bằng một chuỗi phép chia. Jacobi nhận xét rằng cách ấy chẳng cần đến số nguyên tố: chỉ cần hai số nguyên tố cùng nhau là vẫn dùng được. Ông còn đặt những ký hiệu tương tự cho lập phương và lũy thừa bậc bốn, và viết rằng dùng các ký hiệu mở rộng như vậy, "quen tay một chút là thấy nhẹ hẳn người". Đấy là nói với người cầm bút. Một chiếc máy tính hỏi về số có ba trăm chữ số cũng được nhẹ đúng phần việc ấy: không phải tách số đó ra.
 
-## Trên bến tàu
-
-Họ ngồi trên cầu thang kia, người bậc trên người bậc dưới, vì bậc hẹp. Vài tiếng nữa là thứ Bảy, rồi thật ra đã là thứ Bảy từ lâu.
-
-Alice mở quyển sổ. Dưới bốn dòng kia cô viết thêm mấy câu, xé tờ giấy ra và lấy ít mứt mộc qua dán lên cửa 893.
-
-::: verse
-| Nó chối là chối thật rồi,
-| đèn đâu thì tắt, mà ngồi làm chi.
-| Nó gật thì chớ vội đi,
-| hỏi từng hang nhỏ nó thì nói sao.
-:::
-
-Bà Quennadom giơ đèn đọc. Rồi bà cầm phấn, viết *19* và *47* lên cửa, thấp hơn con số của ông nội một chút, chữ hơi nhỏ.
-
-Ông Pirrakarr chạm vào tay bà. Môi ông động đậy mà không ra tiếng nào. Ông thử lại.
-
-"Không có," ông thì thào. "Tôi nói từ mười hai giờ trưa rồi."
-
-"Tôi nghe thấy mà," bà Quennadom thì thào.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Hôm nay vẫn dùng · Một tiếng có giấu một bit**
-
-Năm 1982 Shafi Goldwasser và Silvio Micali làm ra một lối viết mật từ đúng chỗ rắc rối này. Ai cũng được biết một số lớn là tích của hai số nguyên tố, nhưng không được biết hai số ấy. Khi đó ai cũng tính được câu đáp nhanh. Nếu là không thì chắc chắn không có căn bậc hai. Nếu là có thì có thể có căn, cũng có thể là hai lần không, và chưa ai biết cách nào nhanh để phân biệt nếu không có hai số nguyên tố kia. Vậy có thể giấu một bit vào đấy: có căn là bit này, hai lần không là bit kia. Ai biết hai số nguyên tố thì đọc được ngay. Hai người muốn chơi bài poker qua điện thoại, không có lá bài nào mà cũng không ai gian được.
-
-*Nguồn: S. Goldwasser và S. Micali, "Probabilistic encryption and how to play mental poker keeping secret all partial information", STOC 1982.*
-:::
-
-::: card
-**Có người đã nhầm · Vâng, vâng**
-
-Chuyện này các nhà triết học khắp nơi vẫn kể cho nhau nghe. Vào những năm 1950, J. L. Austin từ Oxford sang giảng một buổi ở Đại học Columbia, New York. Ông giải thích rằng trong nhiều thứ tiếng, hai chữ "không" thành một chữ "có": "anh ấy không phải không giống chị mình". Nhưng chẳng có thứ tiếng nào, ông nói, mà hai chữ "có" lại thành một chữ "không". Trong đám người nghe có Sidney Morgenbesser, người đã dạy ở đó nửa thế kỷ. Ông phẩy tay và nói: "Vâng, vâng."
-
-*Nguồn: The Independent, "Professor Sidney Morgenbesser", cáo phó, tháng 8 năm 2004.*
-:::
-
-::: links
-**Truyện sau:** 4.7, *Số nguyên tố nào đến cửa này*, nơi ổ khóa cuối cùng muốn biết năm nay là năm nào.
-
-**Quay lại:** T1 3.5, *Hang trong hang*, nơi một số gọi phải đúng trong hai hang cùng một lúc.
-
-**Bưu thiếp từ ga D5** (Lý thuyết mã): *"Alice thân mến, một từ có hai lỗi, mà phép thử của chúng tôi bảo là ổn cả. Giờ chúng tôi thử hai lần. Từ đó có bốn lỗi. Edmund & Sons, chi nhánh Chẵn Lẻ."*
-
-**Trong Math3 Handbook:** T1, mục 4.6, định nghĩa `def:rcp-jacobi`, cảnh báo `pit:rcp-jacobi-not-square`, mệnh đề `prop:rcp-jacobi-rules`, định lý `thm:rcp-jacobi-reciprocity`, thuật toán `alg:rcp-jacobi`, ví dụ `ex:rcp-jacobi-1001`.
-:::
+*Nguồn: E. Bach và B. Sandlund, "On Euclidean Methods for Cubic and Quartic Jacobi Symbols", arXiv 1807.07719, 2018, mục 3, trong đó có trích bài viết năm 1837 của Jacobi.*

@@ -87,7 +87,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
-| 2.1 | The Lamps along the Channel | Những ngọn đèn dọc luồng nước | Lamp 1, lamp 2, lamp 3. The pilot asks not where a lamp is, but where they all go |
+| 2.1 | The Lamps along the Channel | Những ngọn đèn dọc luồng thuyền | Lamp 1, lamp 2, lamp 3. The pilot asks not where a lamp is, but where they all go |
 | 2.2 | Name How Near | Cứ nói gần bao nhiêu | Oliver says "a hair's breadth", and the bet names the day. He says less, and it names a later one |
 | 2.3 | You Cannot Land in Two Harbours | Không thể cập hai bến | Two sailors expect the boat in two places. From some day on it would have to be near to both |
 | 2.4 | Two Boats on One Rope | Hai con thuyền chung một dây | If each boat comes to rest, the rope between them does too |
@@ -105,14 +105,14 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 3.4 | They Come Near to Each Other | Chúng xích lại gần nhau | Nobody knows the goal. It is enough that the late marks are near to each other |
 | 3.5 | The Restless Lock | Âu nước không chịu yên | One lock swings for ever. It still has a highest and a lowest habit |
 
-### Chapter 4: The Bridge of Flat Stones | Cây cầu đá phẳng
+### Chapter 4: The Bridge of Flat Stones | Cây cầu bằng đá phẳng
 
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
 | 4.1 | The Half, and the Half of the Half | Một nửa, rồi một nửa của một nửa | A walker goes half of the rest each day. Oliver adds the walks and gets the whole way. He is right, and proud of it |
 | 4.2 | Small Steps That Go Far | Những bước nhỏ đi rất xa | The stones hang out by less and less, and the bridge still gets as long as they want |
 | 4.3 | The Neighbour's Bill | Hóa đơn của nhà hàng xóm | Each item is smaller than on a bill that has a total. So this one has a total too |
-| 4.4 | Each Item a Part of the Last | Món sau là một phần của món trước | One question for the bill: by what factor does it shrink? Sometimes the bill keeps silent |
+| 4.4 | Each Item a Part of the Last | Khoản sau bằng mấy phần khoản trước | One question for the bill: by what factor does it shrink? Sometimes the bill keeps silent |
 | 4.5 | One Step Forward, a Shorter One Back | Một bước tới, một bước lui ngắn hơn | A swinging gate comes to rest, and the next swing tells how far off it still is |
 | 4.6 | The Bill That Changed Its Mind | Tờ hóa đơn đổi ý | The same items in another order, and another total. The mason has known this for years |
 | 4.7 | A Table without Edges | Chiếc bàn không có mép | Two endless bills are multiplied on a table and added along the slanted lines |

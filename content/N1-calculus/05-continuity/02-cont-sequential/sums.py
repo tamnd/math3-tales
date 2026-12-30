@@ -1,36 +1,47 @@
-"""Every number of N1 5.2 that a reader can check. The sheet of the quarrel, the three walkers and the puzzles."""
-from math import cos, isclose, log2, pi, sin
+"""The numbers of N1 5.2: walkers on the sheet of Monday, on the sheet of the quarrel and on the sheet of Friday."""
+from fractions import Fraction as F
+from math import cos, pi, sin, sqrt
 
 
-def quarrel(m):
-    """The height on the sheet of the quarrel, m minutes from noon."""
-    return 240+10*sin(2*pi*log2(abs(m)/60))
+def monday(t):
+    return 240 + 4 * t + t * t
 
 
-def monday(m):
-    return 240+4*(m/60)+(m/60)**2
+def friday(t):
+    return 230 if t < 0 else 238
 
 
-# Oliver's walker, the soldier and the third one; each one halves the time
-assert all(isclose(quarrel(60/2**k), 240, abs_tol=1e-9) for k in range(12))
-assert [60/2**k for k in range(6)] == [60, 30, 15, 7.5, 3.75, 1.875]
-assert all(abs(quarrel(50.45/2**k)-230) < .001 for k in range(12))
-assert all(abs(quarrel(35.68/2**k)-250) < .001 for k in range(12))
-assert all(round(quarrel(m/2**k)) == h for m, h in ((50, 230), (36, 250)) for k in range(12))
-assert [50/2**k for k in range(4)] == [50, 25, 12.5, 6.25] and [36/2**k for k in range(4)] == [36, 18, 9, 4.5]
-assert all(isclose(quarrel(-m), quarrel(m)) for m in (3, 17, 44))              # the afternoon is the morning in a mirror
-# one whole swing takes half of the time that is left: 30 minutes, then 15, then 7.5
-assert all(isclose(quarrel(m), quarrel(m/2), abs_tol=1e-9) for m in (59, 41, 13)) and [60-30, 30-15, 15-7.5] == [30, 15, 7.5]
-assert 250-230 == 20 and 20 > 2*2                                             # two fingers do not reach over the swing
-# on Monday's sheet every walker comes to 240
-assert [round(monday(-60/2**k), 1) for k in range(5)] == [237, 238.2, 239.1, 239.5, 239.8]
-assert all(abs(monday(s*m/2**12)-240) < .01 for m in (60, 50, 36) for s in (-1, 1))
-# the wire hides 0.6 of a minute on each side
-assert 1.875 > .6 and 60/2**6 > .6 > 60/2**7 and 60/2**6 == .9375
-# the secret
-for n in (1, 5, 40):
-    assert isclose(sin(1/(1/(n*pi))), 0, abs_tol=1e-9) and isclose(sin(1/(1/(2*n*pi+pi/2))), 1)
-assert [round(1/(n*pi), 3) for n in (1, 2, 3)] == [.318, .159, .106]
-assert [round(1/(2*n*pi+pi/2), 3) for n in (1, 2, 3)] == [.127, .071, .049]
-# the puzzles
-assert all(isclose(cos(pi/(1/(2*n))), 1) and isclose(cos(pi/(1/(2*n+1))), -1) for n in (1, 2, 9))
+def quarrel(s):
+    """Height in centimetres, s hours before noon (s > 0). The fraction 1/s is reduced by whole turns first, so the sine is exact enough."""
+    turns = F(1) / F(s) / 2
+    return 240 + 10 * sin(2 * pi * float(turns - turns.numerator // turns.denominator))
+
+
+WALKERS = [lambda n: F(1, n), lambda n: -F(1, 2 ** n), lambda n: F((-1) ** n, n)]  # steady, halving, hopping
+INSPECTOR, PAWS, CREST = (lambda n: F(1, n + 1)), (lambda n: F(2, 4 * n - 1)), (lambda n: F(2, 4 * n + 1))
+SPOILER = lambda n: F(2, 2 * n + 1)  # noqa: E731
+
+if __name__ == '__main__':
+    steady, halving, hopping = WALKERS
+    assert [round(float(monday(w(5))), 2) for w in WALKERS] == [240.84, 239.88, 239.24]
+    assert [round(float(monday(w(20))), 2) for w in WALKERS] == [240.2, 240.0, 240.2]
+    assert all(abs(monday(w(n)) - 240) <= 5 * abs(w(n)) for w in WALKERS for n in range(1, 300))
+    assert steady(5) == F(1, 5) and all(abs(monday(steady(n)) - 240) < 1 for n in range(6, 2000))
+    # The quarrel: three rules, three reports, for the first 500 stops.
+    rows = ((INSPECTOR, 240, [F(1, 2), F(1, 3), F(1, 4)]), (PAWS, 230, [F(2, 3), F(2, 7), F(2, 11)]), (CREST, 250, [F(2, 5), F(2, 9), F(2, 13)]))
+    for w, height, first in rows:
+        assert [w(n) for n in (1, 2, 3)] == first
+        assert all(abs(quarrel(w(n)) - height) < 1e-9 for n in range(1, 500))
+    # The curve crosses 240 only at 1/n: between two of them it stays on one side.
+    for n in range(1, 60):
+        a, b = F(1, n + 1), F(1, n)
+        side = {quarrel(a + (b - a) * F(k, 40)) > 240 for k in range(1, 40)}
+        assert len(side) == 1
+    # The spoiler: stop n is nearer than 1/n, and each report is 10 away from 240.
+    assert [SPOILER(n) for n in (1, 2, 3, 4)] == [F(2, 3), F(2, 5), F(2, 7), F(2, 9)]
+    assert all(0 < SPOILER(n) < F(1, n) and abs(abs(quarrel(SPOILER(n)) - 240) - 10) < 1e-9 for n in range(1, 500))
+    # The machine: two roads with powers of ten.
+    assert all(abs(quarrel(F(1, 10 ** k)) - 240) < 1e-9 for k in range(1, 9))
+    assert all(round(quarrel(F(3, 10 ** k)), 2) == 231.34 for k in range(1, 9))
+    assert [friday(WALKERS[2](n)) for n in range(1, 5)] == [230, 238, 230, 238]
+    assert abs(sin(5 * pi / 2) - 1) < 1e-12 and abs(cos(0) - 1) < 1e-12 and 1.41 < sqrt(2) < 1.42

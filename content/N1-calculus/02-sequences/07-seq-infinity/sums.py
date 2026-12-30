@@ -1,32 +1,48 @@
-"""Every number of N1 2.7 that a reader can check. Lamps up a hill at the height of the root of n, and a fog that rises."""
+"""The numbers of tale 2.7. Heights are in metres above the bank, evenings are counted from the first flight."""
+from fractions import Fraction as F
 from math import isqrt, sqrt
 
-h = [sqrt(n) for n in range(0, 20001)]
-assert [round(x, 2) for x in h[1:5]] == [1, 1.41, 1.73, 2]
-assert [round((h[n+1]-h[n])*100) for n in (1, 2, 3)] == [41, 32, 27]
-squares = [n for n in range(1, 101) if isqrt(n)**2 == n]
-assert squares == [1, 4, 9, 16, 25, 36, 49, 64, 81, 100]
-assert [b-a for a, b in zip(squares, squares[1:], strict=False)] == [3, 5, 7, 9, 11, 13, 15, 17, 19]   # lamps for each metre
-assert all((m+1)**2-m**2 == 2*m+1 for m in range(1, 999))
-assert round((h[101]-h[100])*100) == 5 and round((h[17]-h[16])*100) == 12
+
+def kite(n):
+    return sqrt(n)
 
 
-def lamp(m):
-    """The first lamp above the height m."""
-    return next(n for n in range(1, 20001) if h[n] > m)
+def tea(n):  # the kite of Oliver comes down for tea on odd evenings
+    return n if n % 2 == 0 else 0
 
 
-assert [lamp(m) for m in (5, 6, 9, 11, 20, 100)] == [26, 37, 82, 122, 401, 10001]
-assert all(h[n] > 11 for n in range(122, 20001)) and h[121] == 11
-assert round(h[1000], 1) == 31.6
-crane = [n if n % 2 == 0 else 0 for n in range(1, 9)]
-assert crane == [0, 2, 0, 4, 0, 6, 0, 8]
-other = [8-8/n for n in range(1, 2000)]                                       # the row of the play that does stop
-assert max(other) < 8 and other[7] == 7 and all(b-a > 0 for a, b in zip(other, other[1:], strict=False))
-assert 32768*2 == 65536
-# the secret and the puzzles
-assert all(abs((h[n+1]-h[n])-1/(h[n+1]+h[n])) < 1e-9 for n in range(1, 5000))
-f = [n*n-10*n for n in range(0, 200)]
-assert f[1:11] == [-9, -16, -21, -24, -25, -24, -21, -16, -9, 0] and all(v > 1000 for v in f[38:]) and f[37] == 999 and 38*28 == 1064
-assert round(237*.3048) == 72 and round(2*1.609, 1) == 3.2                    # the card about Caen Hill
-assert 2147483647 == 2**31-1                                                  # the card about Hardy
+def first(high):  # the first evening on which the lamp is above a whole height
+    return high ** 2 + 1
+
+
+def anchor(n):
+    return (-1) ** n * n
+
+
+def pull(n):
+    return F(n * n + 1, n + 5)
+
+
+if __name__ == '__main__':
+    for m in (3, 10, 100, 1000):
+        assert isqrt(first(m) - 1) == m and first(m) > m * m
+    assert [first(m) for m in (3, 10, 100, 1000)] == [10, 101, 10001, 1000001]
+    assert 27.3 < 10001 / 365.25 < 27.5 and 2700 < 1000001 / 365.25 < 2800
+    assert [(k + 1) ** 2 - k ** 2 for k in range(5)] == [1, 3, 5, 7, 9]
+    assert round(kite(101) - kite(100), 2) == 0.05 and round(kite(10001) - kite(10000), 3) == 0.005
+    assert [tea(n) for n in range(1, 9)] == [0, 2, 0, 4, 0, 6, 0, 8]
+    assert [round(1 / kite(n), 3) for n in (1, 4, 100, 10000)] == [1, 0.5, 0.1, 0.01]
+    assert [1 / F((-1) ** n, n) for n in range(1, 6)] == [-1, 2, -3, 4, -5] == [anchor(n) for n in range(1, 6)]
+    # wind, factor
+    assert (first(105), first(30), first(200)) == (11026, 901, 40001)
+    # one neighbour from below
+    assert pull(5) == F(26, 10) and all(pull(n) > F(n, 2) for n in range(5, 2000)) and pull(4) < 2
+    assert [round(float(pull(n)), 1) for n in (10, 100, 1000)] == [6.7, 95.2, 995.0]
+    # two kites, three differences
+    assert [(n + 3) - n for n in (1, 10, 100)] == [3, 3, 3]
+    assert [n * n - n for n in (1, 10, 100)] == [0, 90, 9900] and [n - n * n for n in (1, 10, 100)] == [0, -90, -9900]
+    assert [n + (-1) ** n - n for n in (1, 2, 3)] == [-1, 1, -1]
+    # answers
+    assert all(n * n - 10 * n >= n for n in range(11, 1000))
+    assert [n + 2 * (-1) ** n for n in range(1, 7)] == [-1, 4, 1, 6, 3, 8]
+    print('ok')

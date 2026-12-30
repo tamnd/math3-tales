@@ -1,293 +1,167 @@
 ---
 title: Vị khách số 360
+form: 2
+quote: "Người ta dặn tôi mang theo tất cả các ước của mình, nên tôi để thằng em ở nhà."
+by: "Số 360, trong phòng đợi"
 ---
 
-::: riddle
-| Một mình đến, cộng trao tay.
-| Thêm người khách mới, ta quay dấu liền.
-| Khách nào dẫn tới hai phiên,
-| ta im. Của mất, hỏi riêng ta tìm.
+Số 1 đã ngồi trong phòng đợi lâu hơn bất cứ ai, vì hễ có người bước vào là lại tưởng đó là cái giá treo mũ. Đầu đội ba chiếc mũ, lại bị treo thêm một cái ô ướt, số 1 vẫn ngồi im thin thít, chiếc va li bé tí đặt trên đầu gối. Dọc hai bên tường còn nhiều con số khác, con thì béo, con thì gầy, và con nào cũng có một chiếc va li. Trên cửa treo tấm biển: PHÒNG HỒ SƠ ƯỚC SỐ. XIN NÓI THẦM.
 
-*Chương 5. Phòng hồ sơ ước số*
+Alice và Oliver vốn không định vào phòng hồ sơ nào cả. Hai bạn gặp số 360 trên con đường qua xứ Đồi Chuông, đúng lúc vị khách ấy dừng lại lần thứ tư để xoa tay, và xách giúp va li lên tận cửa. Bây giờ cả hai muốn biết trong đó có gì mà nặng đến thế.
+
+Một bà đi dép nỉ từ hành lang bước ra, không gây một tiếng động. Đó là bà trưởng phòng. Bà thì thầm rằng ở đây chẳng ai phải khai tên, vì mỗi con số đã là tên của chính mình. Sau lưng bà có năm quầy. Mỗi quầy chỉ có một câu hỏi, và khách nào đến cũng được hỏi đúng câu ấy.
+
+"Hỏi xong thì người ta làm gì với câu trả lời ạ?" Alice thì thầm.
+
+"Ghi lại," bà trưởng phòng thì thầm đáp. "Mỗi khách, mỗi quầy, một câu trả lời. Đến chiều là hiểu tính nhau cả."
+
+## Một câu hỏi cho mọi con số
+
+![Hình 1. Năm quầy, mỗi quầy một câu hỏi. Dưới câu hỏi là ký hiệu mà các nhà toán học dùng cho đáp số.](figs/01-vi.svg)
+
+Quầy thứ nhất hỏi: quý khách có bao nhiêu ước? Số 12 chia hết cho 3, không còn dư, nên ta nói 3 là một **ước** của 12. Tất cả các ước của 12 là 1, 2, 3, 4, 6 và 12, nên vị khách 12 trả lời "sáu", người thư ký ghi số 6, rồi khách kế tiếp bước lên. Số 1 trả lời "một", số 5 trả lời "hai", và hàng khách cứ thế dài mãi không hết.
+
+Những câu hỏi kiểu này có tên chung. **Hàm số học** là một quy tắc cho ứng với mỗi số 1, 2, 3, ... một đáp số, và đáp số ấy cũng là một con số. Đáp số của quầy thứ nhất cho số $n$ được viết là $\tau(n)$, bằng chữ tau Hy Lạp. Vậy là $\tau(12)=6$. Quy tắc như thế không cần có công thức. Chỉ cần ai đến cũng có đáp số, và khách cũ quay lại thì đáp số vẫn y như trước.
+
+## Trong va li có gì?
+
+Đến lượt số 360. Oliver xung phong giúp. Cậu chia 360 cho 1, cho 2, cho 3, và chợt thấy mình sẽ phải làm thế cho đến tận 360. Cậu đang ở số 17 thì Alice mở chiếc va li.
+
+Mỗi số là một tích các số nguyên tố, và chỉ có một cách phân tích số ấy ra thừa số nguyên tố. Va li của một số đựng đúng những thừa số đó, mỗi thừa số khắc trên một khối gỗ riêng, số nào xuất hiện mấy lần thì có bấy nhiêu khối. Trong va li của 360 có sáu khối: 2, 2, 2, 3, 3 và 5. Hèn gì mà nặng.
+
+Cô bé thử ý của mình với chiếc va li nhỏ hơn của 12, có các khối 2, 2 và 3. Lấy một ước bất kỳ của 12, chẳng hạn 4. Khi đó $12=4\cdot3$. Gộp các thừa số nguyên tố của 4 với các thừa số nguyên tố của 3 thì phải được đúng những khối của 12, vì 12 chỉ có một cách phân tích. Như vậy một ước không thể mang khối lạ từ ngoài vào. Ước là một chiếc túi nhỏ, xếp bằng những khối lấy trong va li. Ngược lại, túi nào xếp được cũng là một ước, vì những khối để lại làm thành thừa số kia.
+
+![Hình 2. Tất cả những chiếc túi xếp được từ va li của 12. Sang phải một ô là thêm một khối 2, xuống dưới là thêm khối 3. Số to trong mỗi túi là tích của các khối.](figs/02-vi.svg)
+
+Có bao nhiêu túi? Số 2 thì có thể không lấy khối nào, lấy một khối hoặc lấy hai khối, tức là ba cách chọn. Số 3 thì để lại hoặc mang đi, hai cách chọn. Ghép cách này với cách kia, ta có $3\cdot2=6$ túi. Chiếc túi rỗng là ước 1. Số nào cũng chia hết cho 1, và va li nào cũng xếp được một túi rỗng.
+
+Có một chỗ dễ nhầm. Hai khối 2 giống hệt nhau. Ai xét từng khối một, mang đi hay để lại, sẽ đếm ra $2\cdot2\cdot2=8$ túi cho số 12, và như thế là thừa. Túi có một khối 2 bị đếm hai lần, túi có một khối 2 và khối 3 cũng vậy. Chỉ cần biết mỗi loại lấy mấy khối.
+
+Với 360, có bốn cách chọn cho số 2, ba cách cho số 3 và hai cách cho số 5:
+
+$$\tau(360)=4\cdot3\cdot2=24$$
+
+Oliver vẫn đang ở số 17. Cậu đặt bút chì xuống và bảo rằng cậu cũng vừa định nói thế.
+
+## Vị khách đứng sau
+
+Ngay sau 360 là số 361. Oliver thấy mình đã thạo việc. Số lớn hơn ắt phải có nhiều ước hơn. Cậu đem chiếc bánh mì kẹp ra đánh cuộc.
+
+Số 361 mở va li. Bên trong chỉ có hai khối: 19 và 19. Thế là được ba túi: túi rỗng, túi một khối, túi hai khối. Đáp số là 3, và Alice ăn chiếc bánh mì kẹp.
+
+![Hình 3. Số ước của từng số từ 349 đến 371. Hai cột màu cam là của 360 và 361.](figs/03-vi.svg)
+
+| Vị khách | Các khối trong va li | Số cách chọn | Số ước |
+|---:|---|---|---:|
+| 359 | 359 | $2$ | 2 |
+| 360 | 2, 2, 2, 3, 3, 5 | $4\cdot3\cdot2$ | 24 |
+| 361 | 19, 19 | $3$ | 3 |
+| 364 | 2, 2, 7, 13 | $3\cdot2\cdot2$ | 12 |
+
+Dãy cột này chẳng theo thứ tự nào. Trước 360 chưa có số nào đạt tới 24 ước, thế mà ngay sát bên trái, 359 là số nguyên tố và chỉ có 2 ước. Số to hay nhỏ không quyết định được mình có bao nhiêu ước. Cái quyết định là trong va li có những loại khối nào, mỗi loại mấy khối. Số 64 có sáu khối, nhưng toàn là khối 2, nên chỉ xếp được 7 túi. Số 30 có ba khối 2, 3 và 5, mà xếp được 8 túi.
+
+::: {.verse}
+**Trong phòng đợi**
+
+| Ba trăm sáu chục thở than:
+|     "Va li sáu khối, mang ngàn dặm xa."
+| Khách bên cạnh đáp: "Thế à?
+|     Tôi mang hai khối, cũng là khách thôi."
+| "Hai mươi bốn ước của tôi!
+|     Anh đây ba ước, kém rồi, biết chưa?"
+| Khách kia thủng thẳng: "Xin thưa,
+|     Ai chia gạo, muối, sớm trưa gọi ngài,
+| Chia cam, chia quýt, chia khoai,
+|     Còn tôi cứ ngủ, chẳng ai gọi gì."
 :::
 
-::: sofar
-**Chuyện đã qua.** Trên Đồi Chuông có mười hai quả chuông đếm ngày, mỗi quả theo một vòng riêng, và đến ngày 83 thì tất cả cùng kêu. Alice muốn nghe hôm ấy. Trong sổ của cô còn có những tiếng của một quả chuông trầm chẳng thuộc về quả đồi nào: một, một, bốn và một. Hôm thứ Bảy, hai người gác đồi thứ ba và đồi thứ tư đã làm lành. Nhưng trên quả đồi thứ năm mọi cửa chớp đều đóng, và chuông đồi khác muốn được nghe thấy ở đấy thì phải có giấy của phòng hồ sơ. Hôm nay là thứ Hai, ngày 29.
-:::
+Ai cần đến đáp số ấy? Người phải xếp 360 chiếc ghế thành các hàng bằng nhau. Mỗi ước là một độ dài của hàng ghế, nên có 24 cách xếp. Với 361 chiếc ghế thì chỉ có ba cách: một hàng ngang dài, một hàng dọc dài, hoặc một hình vuông 19 nhân 19.
 
-Quả đồi thứ năm yên lặng đến mức nghe được cả tiếng Euclid nghĩ.
+## Tổng các ước và những số lạ
 
-Nó đang nghĩ về cá. Ngoài ra thì chẳng nghe thấy gì. Có một cái cối xay, và nó đang quay. Có một trường học, và đang giờ ra chơi. Nhưng cửa sổ nào cũng đóng kín cửa chớp, sau cửa chớp lại có nỉ dày, còn trên cửa ngôi nhà lớn duy nhất thì đề: *PHÒNG HỒ SƠ ƯỚC SỐ. XIN CHÙI CHÂN VÀ CHÙI GIỌNG.*
+Quầy thứ hai bảo khách cộng các ước lại. Tổng ấy ký hiệu là $\sigma$, chữ sigma Hy Lạp, nên $\sigma(12)=1+2+3+4+6+12=28$. Người thư ký đặt vị khách lên một bên cân, các ước nhỏ hơn lên bên kia. Các ước nhỏ hơn của 12 cộng lại được 16, nặng hơn chính số 12. Nhờ thế, người ta chia được mọi con số thành số nhẹ và số nặng.
 
-Bên trong treo một tấm bảng. *HÔM NAY LÀ NGÀY 5.035.*
+Quầy thứ ba hỏi một chuyện khác: quý khách có bao nhiêu số lạ? Hai số **lạ nhau** khi hai va li không có số nguyên tố nào chung. Sách vở gọi đó là hai số **nguyên tố cùng nhau**. Vị khách 12 bước vào giữa một vòng 12 ngọn đèn, đánh số từ 1 đến 12. Đèn của số nào lạ với 12 thì bật sáng, và người thư ký đếm những ngọn đèn sáng.
 
-"Ngày 29 chứ," Alice nói.
+![Hình 4. Bên trái, các ước của 12 đặt nối đuôi nhau. Bên phải, những ngọn đèn từ 1 đến 12. Đèn của các số lạ với 12 thì sáng.](figs/04-vi.svg)
 
-"Ở chỗ các cháu thì có lẽ thế," một giọng thì thào. "Phòng hồ sơ đếm từ ngày đầu tiên của mình."
+Các đèn 1, 5, 7 và 11 sáng, vậy $\varphi(12)=4$. Ký hiệu này là chữ phi Hy Lạp. Biết số lạ thì đi vòng quanh rất tiện. Hãy đi theo vòng đèn, mỗi bước 5 ngọn: 5, 10, 3, 8, 1, 6, 11, 4, 9, 2, 7, 12. Thế là qua đủ mọi ngọn đèn. Còn mỗi bước 4 ngọn thì chỉ gặp 4, 8, 12, rồi lại 4. Những bước đi qua được hết mọi đèn chính là những số lạ với 12.
 
-Đó là bà trưởng phòng. Bà chừng năm mươi tuổi, đi đôi dép nỉ xám, sau mỗi tai cài một cây bút chì. "Các cháu cần gì?"
+Hai số lạ nhau không nhất thiết là số nguyên tố. 8 và 9 lạ nhau, vì một bên chỉ có khối 2, bên kia chỉ có khối 3. Riêng số 1, với chiếc va li rỗng, lạ với tất cả mọi số. Có lẽ vì thế mà bị tưởng nhầm là giá treo mũ.
 
-"Cháu xin một tờ giấy ạ," Alice thì thào. "Để người ở đây nghe được chuông của những đồi khác. Cả mười hai quả."
+## Hai cái chuông và ba con dấu
 
-"Cái gì ồn ào thì phải có giấy," bà trưởng phòng thì thào. Bà không gắt. Bà nói như người ta nói trời đang mưa. "Tiếng ồn cứ thích lúc nào là qua đồi lúc ấy. Có người thức giấc, mà chẳng thấy ghi ở đâu cả. Giấy cấp cho ai?"
+Quầy thứ tư có hai cái chuông. Chuông nhỏ reo một tiếng cho mỗi *loại* số nguyên tố trong va li, chuông lớn reo một tiếng cho mỗi *khối*. Với 360, chuông nhỏ reo 3 tiếng, chuông lớn reo 6 tiếng. Viết bằng ký hiệu là $\omega(360)=3$ và $\Omega(360)=6$, tức chữ omega thường và chữ omega hoa. Hai chuông reo số tiếng bằng nhau khi và chỉ khi không có khối nào lặp lại. Số như thế gọi là số **không chứa thừa số chính phương** (lớn hơn 1), vì nếu có hai khối $p$ giống nhau thì số chính phương $p^2$ là một ước.
 
-"Cho Alice ạ."
+![Hình 5. Bốn chiếc va li. Khi hai chuông reo bằng nhau, con dấu là cộng hoặc trừ. Khi hai chuông reo khác nhau, con dấu là không gì cả.](figs/05-vi.svg)
 
-Bà trưởng phòng lịch sự đợi, như thể còn phải có gì nữa. "Còn số?"
+Cô thư ký ở quầy thứ năm có ba con dấu: cộng, trừ và không gì cả. Cô ngó vào va li. Nếu có hai khối giống nhau, cô cầm con dấu thứ ba, và đáp số là $0$. Nếu các khối đều khác nhau, cô đếm chúng. Số khối chẵn thì đóng dấu cộng, tức là $1$, số khối lẻ thì đóng dấu trừ, tức là $-1$. Va li rỗng có 0 khối, mà 0 là số chẵn, nên $\mu(1)=1$. Ký hiệu này là chữ mu Hy Lạp.
 
-"Cháu là Alice thôi ạ."
+Oliver nhìn 360 nhận con số $0$ và đoán rằng cô thư ký ngủ gật. Nhưng $0$ cũng là một đáp số. Đáp số ấy cho biết có hai khối giống nhau. Ba con dấu dùng để làm gì thì bà trưởng phòng chưa chịu nói. Bà chỉ thì thầm rằng sẽ có hôm ai đó bớt đi quá tay, và khi ấy họ sẽ mừng vì có chúng.
 
-"Trong nhà này người ta gọi nhau bằng số. Tên chỉ cho biết bố mẹ mình thích gì." Bà chỉ vào cái trống quay bằng gỗ cạnh cửa. Trong đó đầy những tấm thẻ thiếc nhỏ. "Đeo cho đến hết tuần."
+## Một trang sổ của phòng hồ sơ
 
-Alice lấy số 12, vì có mười hai quả đồi. Giáo sư lấy số 1.000, ngồi xuống ghế băng và mở báo ra. Oliver thò tay vào trống đến tận vai mà chẳng lấy gì. "Nếu cả tuần người ta gọi cháu bằng số ấy," cậu nói, "thì cháu phải chọn."
+Alice xin đáp số của mười hai vị khách đầu tiên và xếp chúng cạnh nhau.
 
-## Vị khách được yêu quý nhất nhà
+![Hình 6. Đáp số của năm quầy cho các số từ 1 đến 12. Trong mỗi hàng, xanh càng đậm thì đáp số càng lớn. Ở hàng cuối, xanh là cộng, cam là trừ, xám là 0. Khung xanh lá đánh dấu các số nguyên tố.](figs/06-vi.svg)
 
-Tờ khai có bảy dòng, và trong sảnh có bảy quầy, mỗi quầy một dòng.
+Hãy nhìn các khung xanh lá. Khung nào cũng là chuyện ấy: 2 ước, tổng các ước hơn chính số ấy một đơn vị, số đèn sáng kém chính số ấy một đơn vị, chuông nhỏ reo một tiếng, và một dấu trừ. Số nguyên tố $p$ chỉ có một khối, nên chỉ xếp được hai túi, $1$ và $p$. Mọi số đứng trước đều lạ với $p$, vì chẳng số nào chứa nổi $p$.
 
-*1. Có bao nhiêu số chia hết nó? 2. Cộng chúng lại được bao nhiêu? 3. Phía dưới nó có bao nhiêu số là người lạ với nó? 4. Trong nó có bao nhiêu số nguyên tố khác nhau? 5. Nó có bằng chính tổng của mình không? 6. Cộng, trừ, hay không gì cả? 7. Phần riêng của nó.*
+| Quầy | Người thư ký nhìn vào đâu | 12 | 360 |
+|---|---|---:|---:|
+| 1. $\tau$ | những chiếc túi xếp được | 6 | 24 |
+| 2. $\sigma$ | tổng của cả 6 hay cả 24 túi | 28 | 1170 |
+| 3. $\varphi$ | đèn sáng, trong 12 hay 360 đèn | 4 | 96 |
+| 4. $\omega$ và $\Omega$ | số loại, số khối | 2 và 3 | 3 và 6 |
+| 5. $\mu$ | cộng, trừ hay không gì cả | $0$ | $0$ |
 
-"Điền đủ thì được đóng dấu," bà trưởng phòng thì thào. "Sáu giờ chiều thứ Bảy thì chúng tôi nghỉ hè."
+## Con đường đã đi
 
-"Sáu giờ chiều thứ Bảy thì quả chuông thứ tư kêu ạ," Alice nói.
+![Hình 7. Một vòng qua phòng hồ sơ.](figs/07-vi.svg)
 
-"Ở đây thì không," bà trưởng phòng thì thào.
-
-Thế là họ xếp hàng. Hàng không dài. Phía trước có bảy người đeo thẻ, số 5, số 19, số 53 và cứ thế, còn một cô bé bưng trà thì đi đi lại lại với cái khay. Thẻ của cô bé là số 1. Nhưng cái hàng không nhích lên chút nào. Ở đầu hàng, trước quầy thứ nhất, có một bà nhỏ nhắn ngồi với cái túi du lịch và con số 5.035.
-
-"211 có chia hết bà không?" người thư ký hỏi.
-
-"Tôi e là không," bà khách nói.
-
-"212 có chia hết bà không?"
-
-"Chú ấy bắt đầu từ số một, đúng tám giờ," cô bé bưng trà thì thào. "Chú ấy hỏi hết. Phải chắc chắn mà."
-
-Đúng lúc ấy cửa mở, và ở mọi quầy, những cái đầu cùng ngẩng lên.
-
-Đó là một ông cụ. Cụ không cao, ăn mặc cũng thường thôi, trừ chiếc áo ghi lê có hai mươi tư chiếc khuy xếp thành hai hàng. "Chào cụ 360!" các thư ký reo lên. Họ reo thầm, nhưng những sáu người. Có người mang gối đến cho cụ ngồi. Cả hàng tự động đứng tránh ra, vị khách số 53 còn cúi chào.
-
-"Ngày nào cụ cũng đến," cô bé bưng trà thì thào. "Ở nhà chẳng ai hỏi cụ câu nào."
-
-Người thư ký thứ nhất chẳng cần đếm. "Hai mươi tư," chú nói, và đó là lần đầu tiên trong ngày chú cười. "Một, hai, ba, bốn, năm, sáu, tám, chín, mười, mười hai. Mà đấy mới là những số bé! Cứ trơn như phết bơ lên bánh."
-
-"1.170," cô thư ký quầy thứ hai nói, cô chuyên cộng chúng lại. "Hơn ba lần chính cụ."
-
-"Chín mươi sáu người lạ," cô thư ký thứ ba nói. "Tính đến cụ có 360 số, mà chỉ có chín mươi sáu số là không có gì chung với cụ ngoài số 1. Trên đường đến đây cụ chào 264 người," cô khoe với hai đứa trẻ, cứ như chính cô đã giới thiệu họ với nhau.
-
-"Ba số nguyên tố khác nhau," cô thứ tư nói. "Hai, ba và năm. Toàn những nhà danh giá."
-
-Quầy thứ năm có hai cửa sổ, một cửa đề SỐ CHẴN. Ở đó người thư ký cộng tất cả những số chia hết 360, không kể chính 360. "810," chú nói. "Nhiều quá. Cụ lại nhiều quá rồi, cụ 360 ạ."
-
-"Bà chị tôi cũng bảo thế," ông cụ nói, mặt rạng rỡ.
-
-Ở quầy thứ sáu có người đang ngủ. "Không gì cả," ông ta nói mà không mở mắt. "Không gì cả, như mọi khi."
-
-Còn quầy thứ bảy thì đóng. Tấm mành buông xuống một nửa. Sau kính có một cái khay đựng những đoạn dây ngắn xâu hạt nhiều màu, và trên hạt phủ đầy bụi.
-
-"*Phần riêng* là gì ạ?" Alice hỏi.
-
-"Là điều viết trong sổ," bà trưởng phòng thì thào.
-
-"Thế trong sổ viết gì ạ?"
-
-"Sổ mất rồi. Từ đợt tổng vệ sinh mùa xuân." Bà nhìn cái giá trống sau kính một lát. "Chúng tôi còn quyển sổ ghi tổng. Nhưng đó là quyển khác. Mà không có dòng bảy thì không đóng dấu được."
-
-"Vậy là không ai được cấp giấy ạ?"
-
-"Từ tháng Tư đến giờ," bà trưởng phòng thì thào, "có ai xin đâu."
-
-![Hình 1. Sáng thứ Hai ở phòng hồ sơ. Vị khách số 360 đã đến, và quầy nào cũng muốn hỏi cụ một câu.](figs/1-hall.svg)
-
-## Hơn 360 một đơn vị
-
-Oliver không rời mắt khỏi ông cụ. Cậu đã thấy cái gối. Cậu quay lại chỗ cái trống, lục một hồi, rồi trở ra với một tấm thẻ trên ngực.
-
-"361," cậu nói. "Hơn một! Cụ ấy có hai mươi tư thì anh ít nhất cũng hai mươi tư. Biết đâu anh lại được cái gối."
-
-"Hơn một cái gì ạ?" Alice hỏi.
-
-"Hơn một cái *anh*. Càng to thì càng đựng được nhiều. Va li cũng thế mà."
-
-Người thư ký thứ nhất thì gặp ai cũng mừng, miễn không phải là 5.035. Chú đã hỏi đến 498. "1 có chia hết cháu không?" chú hỏi với qua vai bà khách.
-
-"Có ạ!" Oliver nói.
-
-"Hai?"
-
-"Không ạ. Cháu là số lẻ."
-
-"Ba?"
-
-Oliver đếm trên ngón tay. "Không ạ," cậu nói. "Năm cũng không. Nhưng bảy!" Bảy lần năm mươi là 350, và còn dư mười một. "Không ạ."
-
-Người thư ký hỏi rất ân cần. Thế lại càng khổ. Trước khi đọc tiếp, bạn thử giúp Oliver xem. Sau số 1, số đầu tiên chia hết 361 là số nào? Và có tất cả bao nhiêu số như thế?
-
-Mười một không được, mười ba không được, mười bảy không được. "Mười chín," người thư ký nói, lúc này chỉ còn hỏi cho phải phép.
-
-"Mười chín lần mười là một trăm chín mươi," Oliver lẩm bẩm. "Mười chín lần chín là một trăm bảy mươi mốt. Cộng lại là... *Có!*" Cậu giơ cả hai tay lên. "Mười chín chia hết! Được mười chín lần! Rồi còn số nào nữa?"
-
-Người thư ký hỏi, hỏi mãi. Chẳng còn số nào. Đến tận cuối cùng mới có chính số 361.
-
-"Ba," người thư ký ghi.
-
-"*Ba* thôi ạ?"
-
-"381," quầy thứ hai nói.
-
-"Mười chín người lạ... à không, khoan đã. Ngược lại," cô thư ký thứ ba nói và nhìn cậu đầy thương hại. "Cháu có họ hàng với mười chín số. Còn 342 số kia thì không. Cháu hầu như chẳng quen ai."
-
-"Không gì cả," quầy thứ sáu nói mớ.
-
-Oliver ngồi xuống ghế băng cạnh giáo sư. Chẳng ai mang gối đến.
-
-## Chiếc khuy ở giữa
-
-Chính ông cụ lại đến bên cậu. Cụ ngồi xuống, khuy áo kêu lách cách, rồi cụ cởi áo ghi lê ra.
-
-"Người ta cứ tưởng tôi nhiều khuy vì tôi to," cụ nói. "Tôi nhiều khuy vì chúng đi *từng đôi*. Cháu xem này. Chiếc này là số 2. Nó cài với ai? Với số 180. Số 3 cài với 120, số 4 cài với 90. Bên trái mười hai chiếc bé, bên phải mười hai chiếc lớn, và hai chiếc nào thành đôi thì nhân với nhau được đúng tôi."
-
-Oliver nhìn, dù trong bụng chẳng muốn. Cậu đưa ngón tay dọc theo hai hàng khuy. "Mười tám và hai mươi," cậu nói. "Đến đây là hết. Hai bên gặp nhau ở giữa."
-
-![Hình 2. Áo ghi lê của cụ 360. Mỗi khuy bên trái có một khuy bên phải làm bạn, nhân với nhau thì được 360.](figs/2-waistcoat.svg)
-
-"Còn áo của cháu?"
-
-"Một và 361. Thế là một đôi." Cậu cầm tấm thẻ của mình lên. "Còn 19 thì đi với..." Cậu dừng lại. "Với 19. Nhưng cháu chỉ có một chiếc 19 thôi! Nó cài với *chính nó*."
-
-"Thế thì nó nằm ở giữa, một mình, giữ cả chiếc áo," ông cụ nói. "Tôi không có chiếc nào như thế. Muốn có thì tôi phải là một số nhân với chính nó."
-
-"Vậy ai có số khuy lẻ thì là số chính phương," Oliver nói chậm rãi. "Và ngược lại cũng thế." Cậu nhìn xuống ngực mình. Đó là một chiếc áo rất ít khuy, nhưng may theo kiểu riêng.
-
-"Mấy người ở quầy chỉ hỏi bao nhiêu," ông cụ nói. "Chưa ai hỏi tôi đó là những chiếc nào."
-
-"Cháu hỏi cụ một câu được không ạ?" Alice nói.
-
-Mặt cụ rạng lên đến nỗi tưởng như ngọn đèn cũng sáng thêm.
-
-## Mặt sau tấm thẻ
-
-Nhưng thoạt đầu Alice chẳng hỏi gì. Cả buổi sáng cô đứng giữa các quầy, và có một điều làm cô băn khoăn. Đó là mắt của các thư ký. Lúc nói *hai, ba và năm*, cô thư ký thứ tư đâu có nhìn cụ 360. Cô ấy lật tấm thẻ của cụ. Còn ông thứ sáu, trước khi ngủ thiếp đi, chỉ lấy ngón cái sờ mặt sau tấm thẻ.
-
-"Ở đó có gì ạ?" Alice hỏi.
-
-Ông cụ lật thẻ lại. Có những chữ số khắc vào thiếc, nhỏ xíu, như trên cán thìa bạc: *2 · 2 · 2 · 3 · 3 · 5.*
-
-"Tôi làm bằng từng ấy thứ," cụ nói. "Không chia nhỏ hơn được nữa."
-
-Alice lật tấm thẻ của mình. *2 · 2 · 3.* Trên thẻ của Oliver là *19 · 19.* Cô đặt ba tấm lên ghế, tấm nọ dưới tấm kia, và Euclid đến ngồi cạnh, vì trông giống một trò chơi.
-
-"Quầy thứ tư chỉ đếm xem có những ai," cô nói. "Hai, ba, năm. Mỗi người đến mấy lần thì cô ấy mặc kệ. Thế là ba. Của em là hai với ba, thế là hai. Của anh Oliver chỉ có mười chín, thế là một." Cô chỉ sang quầy thứ sáu ở đằng xa. "Còn ông kia chỉ xem có ai đến *hai lần* không. Ở thẻ cụ 360, số 2 đến hai lần, thẻ em cũng thế, thẻ anh Oliver thì số 19. Nên ông ấy bảo không gì cả, không gì cả, không gì cả."
-
-"Còn nếu không ai đến hai lần?" giáo sư hỏi từ sau tờ báo.
-
-"Thì ông ấy bảo cộng hoặc trừ. Nhưng lúc nào cộng, lúc nào trừ thì cháu chưa biết ạ." Cô đã nghĩ tiếp sang chuyện khác. "Mỗi quầy hỏi một câu khác nhau. Mà câu trả lời lại nằm cùng một chỗ! Ai có dòng này là có hết. Trong con số chẳng còn gì khác nữa."
-
-"Thế hai mươi tư chiếc khuy của tôi ở đâu?" ông cụ hỏi.
-
-Alice nhìn sáu con số nhỏ. Cô nhìn rất lâu. Hai nhân hai nhân hai nhân ba nhân ba nhân năm là 360, không phải 24. Còn cộng lại thì được 18. "Chắc chắn chúng ở trong đó," cô nói. "Nhưng cháu chưa biết lấy ra bằng cách nào."
-
-![Hình 3. Mặt sau của ba tấm thẻ. Mọi điều các quầy muốn biết chắc hẳn đều nằm trong một dòng này.](figs/3-tags.svg)
-
-"1.190 có chia hết bà không?" tiếng người thư ký vọng lại từ quầy thứ nhất.
-
-"Tôi e là không," bà khách nhỏ nhắn với cái túi du lịch đáp.
-
-::: {.play #busy-waistcoat}
-![](figs/play-still.svg)
-
-**Chiếc áo nhiều khuy.** Bác thợ may có ba đơn hàng: một áo 12 khuy, một áo 7 khuy và một áo 11 khuy. Trong các vị khách từ 1 đến 100, ai mặc vừa từng chiếc? Bạn chọn một số rồi cài khuy cho nó. Nếu thấy một đơn hàng chẳng ai mặc vừa thì bạn nói ra. Nếu chơi trên giấy, bạn viết các cặp của một số thành hai cột, số bé bên trái, số lớn bên phải, cho đến khi hai bên gặp nhau.
-:::
+Phòng đợi vắng dần. Hôm ấy 360 đã năm lần mở va li, năm lần xếp mọi thứ trở vào. Oliver, bàn tay vẫn còn đau vì xách hộ, thấy làm thế thì dở quá. Va li của 8 thì nhẹ, của 9 và của 5 cũng nhẹ, mà $8\cdot9\cdot5=360$. Có nhất thiết phải hỏi cả con số không? Hay có thể gửi ba chiếc va li nhẹ tới ba người thư ký cùng một lúc, rồi cuối cùng ghép các đáp số lại?
 
 ## Bí mật toán học
 
-Một **hàm số học** cho mỗi số nguyên dương $n$ một giá trị $f(n)$. Mỗi quầy của phòng hồ sơ là một hàm như thế. Trong sách, sáu hàm đầu là
+> **Định nghĩa.** **Hàm số học** là quy tắc cho ứng với mỗi số nguyên dương $n=1,2,3,\ldots$ một số $f(n)$.
+>
+> Viết $n=p_1^{a_1}p_2^{a_2}\cdots p_r^{a_r}$ với các số nguyên tố $p_1,\ldots,p_r$ khác nhau và $a_i\ge1$.
+>
+> **Số ước:** $\tau(n)=(a_1+1)(a_2+1)\cdots(a_r+1)$.
+>
+> **Tổng các ước:** $\sigma(n)=\displaystyle\sum_{d\mid n}d$. **Hàm Euler:** $\varphi(n)$ là số các số $k$ với $1\le k\le n$ nguyên tố cùng nhau với $n$.
+>
+> **Đếm số nguyên tố:** $\omega(n)=r$ và $\Omega(n)=a_1+\cdots+a_r$.
+>
+> **Hàm Möbius:** $\mu(1)=1$, $\mu(n)=(-1)^r$ nếu mọi $a_i=1$, và $\mu(n)=0$ nếu có một $a_i\ge2$. **Hàm Liouville:** $\lambda(n)=(-1)^{\Omega(n)}$.
+>
+> **Hàm von Mangoldt:** $\Lambda(n)=\log p$ nếu $n=p^a$ với $a\ge1$, và $\Lambda(n)=0$ trong các trường hợp còn lại.
 
-- $\tau(n)$, số các ước của $n$, và $\sigma(n)$, tổng của chúng
-- $\varphi(n)$, số các số nguyên từ 1 đến $n$ chỉ có ước chung là 1 với $n$
-- $\omega(n)$, số các số nguyên tố khác nhau chia hết $n$
-- câu hỏi có phải $\sigma(n)=2n$ hay không, đó là quầy thứ năm: các ước không kể chính $n$ cộng lại bằng $n$
-- $\mu(n)$, **hàm Möbius**. Nó bằng 0 nếu có một số nguyên tố chia $n$ được hai lần. Nếu không thì nó bằng $+1$ hoặc $-1$, và truyện 5.5 sẽ kể khi nào là số nào.
+Cách đọc: $p_1^{a_1}$ cho biết số nguyên tố $p_1$ nằm trong va li $a_1$ lần. Chữ $r$ là số loại. Ký hiệu $d\mid n$ đọc là "$d$ là ước của $n$", và $\sum_{d\mid n}$ nghĩa là "cộng theo mọi ước $d$ của $n$". Số $+1$ trong $a_1+1$ là cách chọn không lấy khối nào. Lũy thừa $(-1)^r$ bằng $1$ khi $r$ chẵn và bằng $-1$ khi $r$ lẻ. Hai hàm $\lambda$ và $\Lambda$ không có trong truyện. Hàm $\lambda$ của Liouville đóng dấu như $\mu$, nhưng không ngại các khối giống nhau, nên $\lambda(12)=-1$. Hàm $\Lambda$ của von Mangoldt chỉ trả lời khi mọi khối cùng một loại. Ở đây $\log$ là lôgarit tự nhiên, sách ở trường viết là $\ln$, và truyện 5.6 sẽ giải thích.
 
-**Các cặp khuy.** Nếu $d$ chia hết $n$ thì $n/d$ cũng chia hết $n$, và $d\cdot\frac nd=n$. Vậy các ước đi thành từng cặp. Một ước chỉ cặp với chính nó khi $d\cdot d=n$. Do đó $\tau(n)$ lẻ đúng khi $n$ là số chính phương.
+## Sổ tay của Alice
 
-| $n$ | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 360 | 361 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| $\tau$ | 1 | 2 | 2 | 3 | 2 | 4 | 2 | 4 | 3 | 4 | 2 | 6 | 24 | 3 |
-| $\sigma$ | 1 | 3 | 4 | 7 | 6 | 12 | 8 | 15 | 13 | 18 | 12 | 28 | 1170 | 381 |
-| $\varphi$ | 1 | 1 | 2 | 2 | 4 | 2 | 6 | 4 | 6 | 4 | 10 | 4 | 96 | 342 |
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Hàm số học | Một quầy với một câu hỏi | Cho mỗi số một đáp số |
+| Ước | Một túi nhỏ xếp từ va li | Đếm mà không phải thử từng số |
+| $\sigma$ | Các túi đặt lên cân | So một số với các ước của mình |
+| Nguyên tố cùng nhau | Hai va li không có khối chung | Đếm xem có bao nhiêu số lạ, tức $\varphi$ |
+| $\omega$ và $\Omega$ | Chuông nhỏ và chuông lớn | Tìm số có khối lặp lại |
+| $\mu$ | Ba con dấu | Sửa những chỗ bị đếm hai lần |
 
-Giá trị nào trong bảng cũng đọc được từ phân tích ra thừa số nguyên tố, ở đây là $360=2^3\cdot 3^2\cdot 5$. Đọc $\tau$ và $\sigma$ thế nào là chuyện của truyện sau.
+## Thử nghĩ xem
 
-## Thử tại nhà: chiếc áo cho ngày sinh nhật
+1. Va li của số 175 đựng 5, 5, 7. Những đáp số nào của 175 giống của 12, và vì sao? Hãy nêu một quầy mà hai số nhận đáp số khác nhau.
+2. Oliver muốn gặp một vị khách có đúng 2 ước, một vị có 3 ước và một vị có 1 ước. Va li của họ trông thế nào?
+3. Phần lớn các số có số ước là số chẵn, vì các ước đi thành cặp: 3 đi với 4 trong $12=3\cdot4$. Những số nào có số ước là số lẻ?
 
-Viết tuổi của bạn vào giữa tờ giấy rồi tìm các cặp khuy, số bé bên trái, số lớn bên phải. Mười hai tuổi thì có sáu chiếc, mười ba tuổi chỉ có hai, còn hai mươi tư tuổi thì có tám. Bây giờ bạn làm cho cả nhà. Ai nhiều khuy nhất, có phải người lớn tuổi nhất không? Khuy ở giữa là của hiếm. Sống đến một trăm tuổi thì cũng chỉ có mười năm như thế. Năm gần đây nhất của bạn là năm nào, và năm tới là bao giờ?
-
-## Câu đố
-
-1. Điền năm dòng đầu của tờ khai cho vị khách số 30. Người thư ký thứ năm sẽ nói gì với cụ ấy?
-2. Oliver có ba chiếc khuy. Trong các số đến 100, ai cũng có ba chiếc?
-3. Người thư ký thứ nhất hỏi bà 5.035 về mọi số cho đến 5.035. Đáng ra chú có thể dừng ở số nào? Bạn nhớ đến chiếc áo ghi lê nhé.
-
-::: answers
-**1.** Dòng 1 là 8, gồm 1, 2, 3, 5, 6, 10, 15 và 30. Dòng 2 là 72, dòng 3 là 8, dòng 4 là 3. Ở dòng 5, các ước không kể 30 cộng lại được 42, tức là nhiều quá. **2.** 4, 9, 25 và 49, bình phương của các số nguyên tố. **3.** Ở số 70. Trong mỗi cặp, số bé nhân với chính nó thì nhiều nhất là 5.035, mà 71 nhân 71 đã là 5.041. Đến 70 chú gặp 1, 5, 19 và 53, còn bạn cài của chúng thì được tặng kèm.
+::: {.answers}
+**Lời giải.** 1. Cả hai đều có một loại xuất hiện hai lần và một loại xuất hiện một lần. Vì thế số ước đều là 6, hai chuông đều reo 2 và 3 tiếng, và con dấu đều cho $0$. Mấy người thư ký này nhìn vào cách các khối lặp lại, không để ý đó là số nguyên tố nào. Tổng các ước thì khác: 248 với 175 và 28 với 12. 2. Hai ước: chỉ một khối, tức là một số nguyên tố. Ba ước: hai khối giống nhau, như 9 hay 361. Một ước: va li rỗng, và chỉ số 1 mới có. 3. Các số chính phương. Một ước chỉ tự bắt cặp với mình khi đem nhân với chính nó, như 6 trong $36=6\cdot6$, và khi ấy có một ước đứng lẻ. Bởi vậy 361 có ba ước.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Một số không tốt hơn số khác chỉ vì có nhiều số chia hết nó. Số 361 khổ sở ở phòng hồ sơ này chỉ vì ở đây người ta hỏi về ước. Cũng chẳng ai phải thử lần lượt mọi số như người thư ký thứ nhất. Nhưng nếu con số lớn thật lớn, dài hàng trăm chữ số, thì dòng chữ ở mặt sau tấm thẻ có thể khó tìm đến mức những máy tính tốt nhất cũng chịu.
+**Thành phố 5040 nóc nhà.** Trong tác phẩm *Luật pháp* của triết gia Platon, các nhân vật bàn chuyện lập một thành phố. Thành phố sẽ có 5040 chủ đất, vì con số ấy chia được theo rất nhiều cách. Số ấy chia hết cho mọi số từ 1 đến 10, nên thời chiến thì tiện chia quân, thời bình thì tiện thu thuế và giao kèo. Tất cả có 60 ước. Trong các số đến 12 chỉ có 11 là trục trặc. Chuyện ấy cũng dễ chữa, người nói bảo: bớt đi hai nhà. Quả thật 5038 bằng $11\cdot458$. Quầy thứ nhất hẳn sẽ mến thành phố này.
 
-## Trên bến tàu
-
-Sáu giờ, họ ngồi trên bậc thềm trước cửa, và cô bé bưng trà mang ra bốn chén. Lúc này, ở đâu đó, quả chuông thứ nhất đang kêu. Alice áp tai vào một cánh cửa chớp và nín thở. Cô nghe thấy nỉ.
-
-Bên bậc thềm là bác Edmund với bốn chiếc va li. "Lịch mùa hè đây!" bác thì thào. Bác đã chùi giọng rồi. "Một trăm ngày, mỗi ngày xé một tờ. Giấy tốt lắm! Mặt sau có in chữ rồi, bác cũng đành chịu. Ai nhìn mặt sau làm gì."
-
-"Cháu cảm ơn bác, cháu không mua ạ," Alice nói.
-
-Bà khách nhỏ nhắn ra sau cùng. Trông bà mệt lắm. "Chú ấy mới đến 3.118," bà nói.
-
-"Thế thì mai bà lại đến ạ," Oliver nói.
-
-"Mai tôi không đến được. Tôi chỉ ở đây hôm nay thôi." Bà xách cái túi du lịch lên. "Mai có một bà khác. Bà ấy hơn tôi một đơn vị, và cũng chưa đến đây bao giờ."
-
-::: verse
-| Khuy này đối với khuy kia,
-| nhân nhau là đủ, đem chia cũng vừa.
-| Số nào vuông vức thì thừa
-| giữa hàng một chiếc vẫn chưa có đôi.
-:::
-
-Ông cụ vừa đi xuống đồi vừa ngâm nga mấy câu ấy. Cô bé bưng trà thu chén. "43.692," cô bé nói một mình, và không ghi vào đâu cả, vì chẳng có quyển sổ nào ghi chuyện ấy.
-
-![Hình 4. Buổi chiều trên bậc thềm. Alice lắng nghe, nhưng sau cửa chớp chỉ có nỉ.](figs/4-steps.svg)
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Lời của chính họ · Vượt mọi số đứng trước**
-
-Năm 1915, ở London có in một bài viết về những số như 360. Tác giả là Srinivasa Ramanujan, người Ấn Độ, lúc ấy làm việc ở Cambridge. Ông viết: "Tôi gọi một số là hợp số cao nếu số các ước của nó vượt số các ước của mọi số đứng trước." Những số đầu tiên là 1, 2, 4, 6, 12, 24, 36, 48, 60, 120, 180, 240 và 360. Dưới 360 không ai có hai mươi tư chiếc khuy, và người tiếp theo có nhiều hơn là 720. Ramanujan tìm ra dòng chữ sau tấm thẻ của những số ấy phải như thế nào: số 2 có mặt ít nhất cũng nhiều lần như số 3, số 3 ít nhất cũng như số 5, và cứ thế.
-
-*Nguồn: S. Ramanujan, "Highly Composite Numbers", Proceedings of the London Mathematical Society, 1915, và bản tóm tắt của chính ông.*
-:::
-
-::: card
-**Chuyện xảy ra thế nào? · Vòng tròn có 400 độ**
-
-Năm 1795, nước Pháp muốn đếm mọi thứ theo số mười. Một đạo luật đòi làm những chiếc đồng hồ có mười giờ một ngày và một trăm phút một giờ. Vòng tròn được chia thành 400 độ để góc vuông có đúng 100 độ. Laplace cho sửa cả chiếc đồng hồ của mình, và viết bộ sách lớn về bầu trời theo đơn vị mới. Ngoài ông ra thì hầu như chẳng mấy ai thích. Số 400 có mười lăm ước, số 360 có hai mươi tư, và với 400 thì một phần ba vòng tròn không còn là số nguyên nữa. Đơn vị góc mới ấy vẫn chưa mất hẳn. Ngày nay người ta gọi nó là grad hay gon.
-
-*Nguồn: J. J. O'Connor và E. F. Robertson, "Decimal time and angles", MacTutor. Eric W. Weisstein, "Gradian", MathWorld.*
-:::
-
-::: links
-**Truyện sau:** 5.2, *Hỏi từng phần rồi nhân lại*, nơi một vị khách mới làm tắc cả hàng, và Oliver tách số bốn quá tay một lần.
-
-**Quay lại:** T1 2.2, *Điểm danh theo số bước*, nơi người ta đã biết đếm người lạ, và T1 4.7, *Số nguyên tố nào đến cửa này*, nơi lần đầu có người nhắc đến tờ giấy.
-
-**Bưu thiếp từ ga D1** (Thành phố của những cây cầu): *"Oliver thân mến, chúng tôi lát 360 viên gạch thành hình chữ nhật. Có mười hai cách, và khách nào cũng đòi xem đủ mười hai. Với 361 viên thì chỉ có hai cách, mà một cách là cái hành lang. Edmund & Sons, chi nhánh Gạch Lát."*
-
-**Trong Math3 Handbook:** T1, mục 5.1, các định nghĩa `def:arf-arithmetic-function` và `def:arf-mobius`, và ví dụ `ex:arf-360`.
-:::
+*Nguồn: Platon, "Laws", quyển 5, 737e đến 738b, và quyển 6, 771c, bản dịch của R. G. Bury, Perseus Digital Library.*

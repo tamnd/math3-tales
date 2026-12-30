@@ -32,6 +32,7 @@ from dataclasses import dataclass, field
 from functools import cache, cached_property
 from pathlib import Path
 
+import width
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -217,6 +218,24 @@ def site_words():
     return [(pattern, {"use": "the check of the site refuses this English word on a Vietnamese page, so write it in Vietnamese"})]
 
 
+@cache
+def maths_commands():
+    """The commands that work in the PDF and in the web edition."""
+    lines = (ROOT / "style/maths.txt").read_text(encoding="utf-8").split("\n")
+    return {name for line in lines if not line.startswith("#") for name in line.split()}
+
+
+def check_maths(path, faults):
+    """One command that LaTeX does not know stops the PDF of the whole book, so it must not get into main."""
+    for n, line in enumerate(path.read_text(encoding="utf-8").split("\n"), 1):
+        for name in re.findall(r"(?<!\\)(?:\\\\)*\\([A-Za-z]+)", line):
+            if name not in maths_commands():
+                faults.add(path, n, f"the maths command '\\{name}' is not in style/maths.txt: use one that is, or test it in the PDF and on the web and add it")
+    for n, points, limit in width.displays(path.read_text(encoding="utf-8")):
+        if points > limit:
+            faults.add(path, n, "this formula is probably too wide for the page of the PDF: split it with aligned or gathered")
+
+
 def heading_id(text):
     """The id that pandoc gives to a heading: its own {#id}, or its text in lower case with hyphens."""
     if own := re.search(r"\{[^}]*#([^\s}]+)[^}]*\}\s*$", text):
@@ -390,6 +409,7 @@ def check_tale(tale, level, first, faults):
         if not meta.get("title"):
             faults.add(path, 1, "the front matter has no title")
         check_text(path, lang, "tales", faults)
+        check_maths(path, faults)
         shapes[lang] = shape(body)
         if len(re.findall(r"^:::+ *\S", body, re.M)) != len(re.findall(r"^:::+$", body, re.M)):
             faults.add(path, 1, "a block ':::' has no end, or an end too many")

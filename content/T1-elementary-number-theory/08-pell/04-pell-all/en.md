@@ -1,220 +1,186 @@
 ---
 title: One Seed for the Whole Hill
+form: 2
+quote: "Gentlemen are asked not to count during the waltz."
+by: "Rule 4 of the harvest dance"
 ---
 
-::: sofar
-**The story so far.** The farm on the eighth hill goes to the one who finds a square field that is one square metre larger than sixty-one equal square fields together. Oliver and Alice have found the two numbers for it. They are right, and the field would be wider than the sun. The eldest cousin wants to sell the hill, and he thinks that there must be a smaller field. Today is Thursday, day 53.
+Nobody could buy a field that is wider than the sun, but there was still a harvest dance to prepare. The old farmer had always held it on a floor of square tiles in front of the barn. There was one difficulty about this floor. In the first half of the evening it was a square. In the interval, when everybody was thirsty, the same tiles were taken up and laid again as a triangle, with one tile in the first row, two in the second, three in the third and so on. No tile was allowed to be left over, for somebody would have fallen over it.
+
+The old man had had $36$ tiles. They make a square of six by six, and they make a triangle with eight rows, since $1+2+3+4+5+6+7+8=36$.
+
+![Figure 1. The same 36 tiles, before the interval and after it.](figs/01-en.svg)
+
+But this year the whole valley was coming, and thirty-six tiles were too few. How many must one order, so that the floor can be a square and a triangle? Is there a next number at all? And how does one know that one has not overlooked a smaller one?
+
+## Eight triangles and a tile
+
+One tile is a floor too, said Oliver, a square of one and a triangle of one. The notary allowed it, although only one person can dance on it.
+
+He had been given the job of laying triangles to and fro, to see what they would fit into. Two equal triangles make a rectangle that is one longer than it is wide. That was nothing new. But then he laid four such rectangles round and round, each with its head against the next one's side, and in the middle there remained a hole for exactly one tile. The whole thing was a square.
+
+![Figure 2. Eight triangles with three rows and one orange tile make a square with the side 7. Each triangle has 6 tiles, and 8 times 6 and 1 is 49.](figs/02-en.svg)
+
+It works for each number of rows. If a triangle has $n$ rows, the square has the side $n+1+n=2n+1$. So eight triangles and one tile are a square. Now let the triangle itself be a square floor, with $m^2$ tiles. Then
+
+$$(2n+1)^2=8\,m^2+1$$
+
+Alice put down the lemonade. A square that is one tile larger than eight equal squares together! It was the will of the old farmer over again, with $8$ in the place of $61$. Write $x$ for $2n+1$ and $y$ for $m$, and it is Pell's equation $x^2-8y^2=1$.
+
+And each answer is good for a floor. For $x^2=8y^2+1$ is an odd number, so $x$ is odd, and $n=(x-1)/2$ is a whole number of rows.
+
+The smallest answer is $(3,\ 1)$, since $9=8+1$, and it belongs to the floor with a single tile. From one answer we get others. We take the number $3+\sqrt8$ that stands behind the pair, and multiply it by itself again and again:
+
+| Power of $3+\sqrt8$ | Pair $(x,\ y)$ | Rows of the triangle | Side of the square | Tiles |
+|---:|---:|---:|---:|---:|
+| 1 | $(3,\ 1)$ | 1 | 1 | 1 |
+| 2 | $(17,\ 6)$ | 8 | 6 | 36 |
+| 3 | $(99,\ 35)$ | 49 | 35 | 1,225 |
+| 4 | $(577,\ 204)$ | 288 | 204 | 41,616 |
+
+There was the old floor in the second line, and in the third line there was the next one. The eldest cousin went to order $1{,}225$ tiles.
+
+## The youngest goes looking
+
+From $36$ to $1{,}225$ is a long way. The youngest cousin did not like it. He said that a number which is a square and a triangle might easily be sitting somewhere in between, in the dark, and nobody would have asked it. It could save them the price of a thousand tiles.
+
+It was a sensible doubt. We have made a list by multiplying, and a list that is made in one way need not have everything in it. So he took a lantern and a cart full of tiles and went behind the barn. He tried $37$, and then $38$.
+
+::: {.verse}
+**The Youngest Looks for a Floor**
+
+| At thirty-seven he began,
+|     At forty he lay flat.
+| "There must be one," he said. "A man
+|     Can feel a thing like that."
+|
+| At seven hundred came the light,
+|     The cock began to crow.
+| He'd laid them left, he'd laid them right,
+|     And some were still to go.
+|
+| Twelve twenty-five! At last he cried,
+|     "It fits! The night is won!"
+| "You might," the middle one replied,
+|     "Have thought, and slept, like one."
 :::
 
-At seven in the morning the yard was full of hazelnuts.
+Alice stayed under the pear tree, and she looked for the missing floor without getting up.
 
-They lay in heaps, in rows and under the wheelbarrow, and in the middle of them knelt the eldest cousin in his good waistcoat. He had been there since five. He did not look like a man who is about to win a farm.
+## Nobody lives below the seed
 
-"What are you doing?" asked Oliver.
+First let us put the answers on a ruler. Behind each pair stands a number, $x+y\sqrt8$. The trivial pair $(1,\ 0)$ stands at $1$, the pair $(3,\ 1)$ at $5.83$, the pair $(17,\ 6)$ at $33.97$, the pair $(99,\ 35)$ at $197.99$. Our ruler is one on which each step multiplies instead of adding, and so all these marks have the same distance.
 
-"I'm opening the barn," said the eldest cousin. "What does one lock? Something that nobody is to find. And what is nobody to find? The *small* field." He put a nut in its place. "He wrote it on the wall inside. I'd bet my hat on it."
+![Figure 3. A ruler on which each step multiplies by 5.83. If a stranger stood between two marks, a division would bring it down between 1 and the seed.](figs/03-en.svg)
 
-The barn had no window and no lock. A thick bar lay across its door, and from the bar two flat boxes hung on chains, a square one on the left and one like a triangle on the right. Each had a board that one could move, and so it could be made larger or smaller. Words were burned into the wood of the bar.
+Now suppose that the youngest is right and somewhere between two marks a stranger is sitting, for example between $33.97$ and $197.99$. Let us call its number $\beta$. We do not know it. But we know what we can do to it. An answer divided by an answer is again an answer, because to divide by $3+\sqrt8$ is the same as to multiply by its mirror picture $3-\sqrt8$. So we divide the stranger by $3+\sqrt8$, and it moves one step to the left. We do it again. Now it is an answer between $1$ and $5.83$.
 
-*As many on the left as on the right. No gap and no second layer.*
+And there nobody lives. To see why, look at an answer together with its mirror picture. The pair $(17,\ 6)$ gives $17+6\sqrt8=33.97$ and $17-6\sqrt8=0.03$. The sum of the two is $34$, twice the $17$, and their difference is $33.94$, twice $6\sqrt8$. The product is $1$.
 
-"Item four," said the notary from under her umbrella. "The barn opens for whoever fills it, full stop."
+It is the same with the stranger. His number is above $1$, so its mirror picture, which is $1$ divided by it, lies between $0$ and $1$. The sum is $2x$ and the difference is $2y\sqrt8$. Both are positive, so $x$ and $y$ are positive whole numbers. Then $y$ is at least $1$, and $x^2=8y^2+1$ is at least $9$. So $x$ is at least $3$, and the number $x+y\sqrt8$ is at least $3+\sqrt8=5.83$. Between $1$ and $5.83$ there is no answer.
 
-## Thirty-six
+So there is no stranger. **Each answer is a power of the smallest one.** The youngest knew that there was no floor as far as he had come. Alice knew it for the whole ruler, which has no end, and she had not tried a single number.
 
-It had begun well. One nut fills a square, if the square is very small. It fills a triangle as well. With one nut in each box the bar had creaked, but it had not moved.
+The same thought holds for each $d$ that is not a square. The smallest answer with $y>0$ is therefore called the **fundamental solution**. The rest of the hill grows from it.
 
-And then the eldest cousin had found the 36. Six rows of six make a square. And if one lays a triangle with one nut in the first row, two in the second, three in the third and so on, then after eight rows there are thirty-six as well.
+It also settles a question that the tower had left us. At the end of its rounds the tower shows all answers. The powers of the smallest one are all answers. So the two lists are the same list, for $61$ as for $8$.
 
-"Both were full," he said. "And the bar went up. By a hand!" He held his hand up to show it. "Then it stopped. Thirty-six are too light. So I need the next number that fits."
+## The wrong seed
 
-![Figure 1. The barn on Thursday morning. On the bar hang a square box and a triangular one.](figs/1-barn.svg)
+At this point the middle cousin asked whether any other answer would do as well. He would rather begin with $(17,\ 6)$, because it was the floor of his childhood.
 
-He had been looking for it for two hours. He laid a triangle with nine rows, counted it, and pushed the nuts into the square. Some were left over. He laid one with ten rows, and some were left over. Now he was at twenty-two rows. That made 253 nuts, and the square took 225 of them. Twenty-eight rolled across the yard.
+Let him try. Multiply $17+6\sqrt8$ by itself and you get $577+204\sqrt8$. That is the floor with $41{,}616$ tiles. The floor with $1{,}225$ has been skipped.
 
-"That's a stupid lock," said the eldest cousin.
+![Figure 4. Above, the powers of the seed (3, 1). Below, the powers of (17, 6): each second answer is missing.](figs/04-en.svg)
 
-The youngest cousin was holding the sack for him. He was chewing.
+Where does the proof break? Take the answer $(99,\ 35)$ and divide it by $17+6\sqrt8$, down as far as it will go. One lands on $(3,\ 1)$, between $1$ and $33.97$. This time somebody lives below the seed. Everything depends on the seed being the smallest answer. Whoever begins with another one gets only a part of the hill, and nothing in his list will tell him so.
 
-![Figure 2. Thirty-six nuts as a triangle with eight rows and as a square with six.](figs/2-nuts.svg)
+## Six times the last, less the one before
 
-"May we try something?" asked Oliver.
+There is one thing more in the table, and it is good for people who do not like roots. Look at the sides of the squares: $1,\ 6,\ 35,\ 204$. Six times $6$ is $36$, and take away $1$: that is $35$. Six times $35$ is $210$, and take away $6$: that is $204$.
 
-"By all means," said the eldest cousin and got up, holding his back. "Twenty-three rows is next."
+This is not an accident either. Let $\varepsilon$, epsilon, stand for the seed $3+\sqrt8$. Its mirror picture $3-\sqrt8$ is $1/\varepsilon$. Add the two, and the roots cancel: $\varepsilon+1/\varepsilon=6$. Now multiply by $\varepsilon$, and you have $\varepsilon^2+1=6\varepsilon$, or $\varepsilon^2=6\varepsilon-1$. Multiply again by $\varepsilon$, and you have $\varepsilon^3=6\varepsilon^2-\varepsilon$, and so on. Each power is six times the last one, less the one before. On both sides the numbers without a root must agree, and so must the numbers in front of $\sqrt8$. So the rule holds for the $x$ and for the $y$, each by itself.
 
-## Eight triangles
+| | before | first | second | third | fourth | fifth |
+|---|---:|---:|---:|---:|---:|---:|
+| $x$ | 1 | 3 | 17 | 99 | 577 | 3,363 |
+| $y$ | 0 | 1 | 6 | 35 | 204 | 1,189 |
 
-Oliver did not lay out a single nut. He walked up and down in front of the door. It bothered him that the old man had made two riddles for one door, the chalk rows and the boxes. Nobody makes two riddles if one will do.
+The last column was not calculated with roots. It is $6\cdot577-99$ and $6\cdot204-35$. The six is twice the $3$ of the seed. For another $d$ nothing changes but this number: the seed $x_1+y_1\sqrt d$ and its mirror picture add up to $2x_1$, so one takes $2x_1$ times the last one.
 
-"Seventeen and twelve," he murmured. "Six and eight. Seventeen is twice eight, and one more. Twelve is twice six. That can't be chance." But he did not know why.
+Now anybody can say what the tile maker may expect from this farm. The sides grow about $5.83$ times from floor to floor, and the numbers of tiles about $34$ times. Below one million there are four floors, with $1$, $36$, $1{,}225$ and $41{,}616$ tiles, and no fifth one will ever be discovered there.
 
-Do you see it? You have a triangle of nuts, and you want to have a square with an odd side. How many triangles do you need?
+![Figure 5. The square floors with the sides 1, 6 and 35, drawn to the same scale. The next one would have the side 204.](figs/05-en.svg)
 
-"The floors!" Oliver stopped so suddenly that he stepped on a nut. "Rennagrun's floors, with the odd side! What did you say then? Eight triangles, and one tile in the middle."
+## The road so far
 
-Alice was already laying it out in the grass, with small triangles of three rows. Two of them, put together, make a rectangle, three nuts by four. Four rectangles go round in a ring, and in the middle there is a hole for one single nut. It was a square with a side of seven.
+![Figure 6. From the dance floor to the complete list.](figs/06-en.svg)
 
-![Figure 3. Eight equal triangles and one nut in the middle make a square. With three rows in each triangle its side is seven.](figs/3-eight.svg)
+At noon the youngest came back with his cart. He had found a floor, he said, and it had $1{,}225$ tiles. In the evening there was dancing on it, before the interval in the square and afterwards in the triangle. The notary had rung for the interval with her alarm clock, twice. On the programme stood a verse:
 
-"So eight times the triangle and one is a square," said Oliver. "Always. With eight rows it's seventeen by seventeen." He spoke very fast now. "But our triangle's a square as well! It's six by six. So eight times six by six, and one. And eight times six by six is the same as *two* times twelve by twelve."
+::: {.verse}
+**One Seed**
 
-$$17\cdot17=8\cdot36+1=2\cdot(12\cdot12)+1$$
-
-"Two equal fields," said the middle cousin, "and one square metre."
-
-They all turned to the door. *Seventeen and twelve*, it said there in chalk. It had been there the whole time.
-
-"It isn't two riddles," said Oliver. "The one is the key to the other. We just take the next row. Ninety-nine and seventy. Take one away and halve it, that's forty-nine rows. Half of seventy is thirty-five." He turned to the youngest cousin. "How many nuts are in that sack?"
-
-::: {.play #nut-boxes}
-![](figs/play-still.svg)
-
-**The two boxes.** Choose how many rows the triangle has. The same nuts go into the square box, and you see what is left over. You know 1 and 36. Which are the next two numbers of nuts that fill both boxes? You may try each one, or you may look at the chalk on the door first. On paper: write the triangular numbers in a row, 1, 3, 6, 10, 15, and draw a ring round each one that is a square.
+| One seed is all the hill will need,
+| Provided it's the smallest seed.
+| Take three and one, and multiply:
+| The floors come marching, broad and high.
+|
+| Suppose one hid between two more.
+| Divide it down from floor to floor:
+| It lands below the seed, and that
+| Is where no number ever sat.
+|
+| But if your seed is second best,
+| You get one half and miss the rest.
+| Six times the last, less that before,
+| And there you have another floor.
 :::
 
-## Is there really nothing between?
-
-Thirty-five times thirty-five is 1,225. And there have to be as many on the other side. They needed two thousand four hundred and fifty nuts.
-
-"That's nonsense," said the eldest cousin. "From one to thirty-six, and then to one thousand two hundred and twenty-five? Something's missing there! You've jumped over a number. You've jumped over ten of them." He went back to his triangles. "And with the field it's just the same. You say it's wider than the sun. I say you jumped over the small one."
-
-"We didn't jump," said Oliver. "The tower..."
-
-"I don't believe in towers."
-
-Alice had sat down on the bottom step in front of the barn. There are three steps there, and on each one she had laid a piece of paper with one row from the door. Three and two on the lowest. Then seventeen and twelve. Then ninety-nine and seventy.
-
-"If you cross with three and two, you go up a step," she said. "Each strip is five point eight three times as long as the one before. But then one can go down as well. One just has to *divide*."
-
-She tried it. To divide, one crosses with three and *minus* two. From ninety-nine and seventy came
-
-$$\begin{aligned}3\cdot99-2\cdot2\cdot70&=297-280=17\\3\cdot70-2\cdot99&=210-198=12\end{aligned}$$
-
-"Seventeen and twelve," said Oliver. "Down again."
-
-"And from there to three and two. And if I go down once more, I get..." She worked it out, and she laughed. "One and nothing. One square metre is one square metre more than nothing at all. That's the ground."
-
-Then she took a nut and put it on the edge between two steps. "Now let's say he's right. There's a pair *between* the steps, and we've missed it. It's a real pair, with one square metre too many. Then I can carry it down as well." She rolled the nut from one edge to the next. "A step down, it's still a real pair. Now it lies between these two. Another step down. And now it lies here."
-
-The nut lay on the ground, in front of the lowest step.
-
-"Between the ground and the first step," said Oliver slowly. "Then it'd be smaller than three and two."
-
-"And there's nothing smaller. With side one it doesn't work, because two and one is three, and three isn't a square. So the nut can't be there. And so it wasn't up there either. *Nowhere.*"
-
-![Figure 4. A pair between two steps could be carried down, one step at a time. Then it would lie below the first step, and there is nothing.](figs/4-stairs.svg)
-
-The eldest cousin had stopped laying nuts.
-
-"So everything comes from the first one," said Alice. "From three and two. It's like a seed. One seed, and the whole hill grows out of it, and nothing grows in between that comes from somewhere else."
-
-"And for sixty-one?" he asked. He asked it quite softly.
-
-"It's the same there. The first one on the tower is the seed. Nothing's smaller, because the flag didn't stand anywhere before. And the next one's what you get if you cross it with itself." She had worked it out in the night, because she could not sleep. She turned the paper round.
-
-$$\begin{aligned}x&=6{,}239{,}765{,}965{,}720{,}528{,}801\\y&=798{,}920{,}165{,}762{,}330{,}040\end{aligned}$$
-
-"Light would need about six hundred and sixty years for one side of that," said the professor. "I should take the smaller one."
-
-## The bar
-
-They all counted. The middle cousin laid the triangle, forty-nine rows, and she clicked her tongue at each row, because she missed her wheel. Alice and Oliver did the square. The youngest cousin carried nuts, and so that he would not lose count he had made up something to say.
-
-::: verse
-| One nut makes a square and a triangle too,
-| and thirty-six nuts are the next that will do.
-| Then nothing, then nothing, however you strive,
-| till one thousand, two hundred and twenty-five.
-:::
-
-At five o'clock the last corner of the square was still empty. One nut was missing.
-
-"We've counted," said Oliver. "We've counted three times. There were enough."
-
-Everybody looked at the youngest cousin.
-
-"It was a small one," he said.
-
-The eldest cousin sighed. He put his hand into the pocket of his good waistcoat and took out a hazelnut. He looked at it for a while, as one looks at a thing that one had wanted to keep. Then he laid it in the corner.
-
-The bar creaked. It rose by a hand, and it did not stop. It went up evenly, left and right, with one thousand two hundred and twenty-five nuts on each side, until it stood above the door like an arm that somebody lifts to greet. And the door, with all its rows of chalk, swung open by itself.
+While they rested, Professor Abel remarked that people had known the answer for sixty-one fields long before anybody drew a tower. They had lived in India, eight hundred and fifty years ago and more, and they had needed fewer steps than Alice. How did they do it?
 
 ## The mathematical secret
 
-Let $(x_1,y_1)$ be the smallest pair with $x^2-dy^2=1$ and $y\ge1$. The handbook calls it the *fundamental solution*. We call it the seed, and we write $\varepsilon=x_1+y_1\sqrt d$ for the length of its strip. If one crosses the seed with itself again and again, one gets the strips $\varepsilon,\varepsilon^2,\varepsilon^3$ and so on.
+> **Theorem.** Let $d>0$ be a whole number that is not a square. Among the solutions of $x^2-d\,y^2=1$ with $x,y>0$, let $(x_1,\ y_1)$ be the smallest, and write $\varepsilon=x_1+y_1\sqrt d$. It is called the **fundamental solution**.
+>
+> **1.** The solutions with $x,y>0$ are exactly the pairs $(x_n,\ y_n)$ with
+>
+> $$x_n+y_n\sqrt d=\varepsilon^n,\qquad n=1,2,3,\ldots$$
+>
+> All solutions, with signs, are the numbers $\pm\varepsilon^n$, where $n$ is any whole number.
+>
+> **2.** With $(x_0,\ y_0)=(1,\ 0)$ the solutions obey
+>
+> $$x_{n+1}=2x_1x_n-x_{n-1},\qquad y_{n+1}=2x_1y_n-y_{n-1}$$
 
-**There are no others.** For suppose that a pair has a strip of length $\alpha$ that lies between two steps:
+How to read the signs: $\varepsilon$, epsilon, is a number that contains a root, and $\varepsilon^n$ is its $n$th power. "Smallest" may mean the smallest $x$, the smallest $y$ or the smallest $x+y\sqrt d$. It is the same pair each time, because $x$ and $y$ grow together. A negative $n$ leads down the ladder past $1$, to the mirror pictures.
 
-$$\varepsilon^n<\alpha<\varepsilon^{n+1}.$$
+## Alice's notebook
 
-We divide by $\varepsilon^n$. That is allowed, because $1/\varepsilon=x_1-y_1\sqrt d$ is made of whole numbers as well. So $\alpha/\varepsilon^n$ belongs to a pair of whole numbers again, and that pair has the miss 1. But its strip is longer than 1 and shorter than $\varepsilon$. So it would be a pair smaller than the smallest one. That cannot be.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Eight triangles and one tile | A square with a hole in the middle | Turn a question about tiles into Pell's equation |
+| The ruler that multiplies | Marks with the same distance | See all answers at once |
+| Divide down to the seed | A stranger who slides to the left | Prove that no answer is missing |
+| The fundamental solution | The smallest seed | Get all answers, and not each second one |
+| $2x_1$ times the last, less the one before | A list that continues by itself | Calculate without roots |
 
-For the nuts we want $\frac{n(n+1)}2=m^2$. Take it eight times and add one:
+## Think about it
 
-$$(2n+1)^2=2\,(2m)^2+1.$$
+1. The youngest has found no floor between $36$ and $1{,}225$. Could he prove in his way that there are only four floors below a million? Could he prove that there are endlessly many floors?
+2. A square that is one tile larger than three equal squares: the smallest answer is $(2,\ 1)$. Find the next two without using a root.
+3. Why does the proof that we divide the stranger down to the seed always come to an end?
 
-So each number of nuts that fills both boxes belongs to a pair for $d=2$, and the other way round. The seed there is 3 and 2.
-
-## Try it at home: the double heap
-
-Lay a triangle out of coins or beans, row after row, and stop after each row. Can you push the same coins into a square? With one row it works, and with eight rows it works again. Then try the ring of eight triangles with two rows each. You need twenty-five beans. What is the side of the square?
-
-## Puzzles
-
-1. For three equal fields the seed is 2 and 1. What are the next three pairs?
-2. Look at the large sides for two fields: 3, 17, 99, 577. Six times 17 minus 3 is 99. Does it go on like this? What comes after 577?
-3. How many nuts does one need for the next opening after 1,225, on each side? And how many rows does the triangle have then?
-
-::: answers
-**1.** 7 and 4, 26 and 15, 97 and 56. **2.** It does. $6\cdot99-17=577$, and $6\cdot577-99=3363$. For the small sides it works in the same way: 2, 12, 70, 408, 2378. The 6 is twice the 3 of the seed. **3.** The next row on the door would be 577 and 408. That gives 288 rows and a square with a side of 204, so 41,616 nuts on each side.
+::: {.answers}
+**Answers.** 1. The first one yes, with much patience, because a million is a finite number of tiles. The second one never, for he cannot walk to the end of all numbers. For that one needs a reason, such as the multiplication that always gives a larger floor. 2. Here $2x_1=4$. The next pair is $(4\cdot2-1,\ 4\cdot1-0)=(7,\ 4)$, and then comes $(4\cdot7-2,\ 4\cdot4-1)=(26,\ 15)$. Test: $676-3\cdot225=1$. 3. Each division makes the number about six times smaller, or in general $\varepsilon$ times. A number above $1$, however large it is, comes below $\varepsilon$ after finitely many such steps.
 :::
 
-## Where the story is not quite true
+## History notes
 
-Hazelnuts are not all of the same size, and they do not lie in neat rows. A real bar would also not notice one missing nut. And a lock that opens for each full pair of boxes that is heavy enough would let in someone with 41,616 nuts as well. But a thief who carries more than eighty thousand nuts to a barn has other plans.
+**Squares that are triangles.** Which numbers are square and triangular at the same time is a question that has been asked again and again, because everybody can begin it with a handful of pebbles. In 1730 Leonhard Euler showed that there are endlessly many. The list goes on after our floors with $1{,}413{,}721$ and $48{,}024{,}900$. The powers of the seed $3+\sqrt8$ give the sides, and the number of tiles is the square of the side: $1{,}189^2=1{,}413{,}721$.
 
-## On the landing
+*Source: MathWorld, "Square Triangular Number".*
 
-It was dark in the barn, and it smelled of hay and oil. Nobody wanted to go in first. Outside the bell of the first hill rang, and then the bell of the third. It was six o'clock.
+**The same stairs, a thousand years earlier.** The Indian astronomer Brahmagupta, who wrote in the year 628, took the equation with $8$ as one of his examples. He asked for a square that, taken eight times and increased by one, is a square again, and he gave the sides $1$, $6$, $35$, $204$ and $1{,}189$. These are the sides of our dance floors. He got one from the other by marrying pairs, exactly as in this tale. That nobody is missing from the list is a second question, and for that one we needed the ruler and the stranger.
 
-"Is there something on the wall?" asked the eldest cousin.
-
-Oliver held up the lamp. There was nothing on the wall. There were only boards, and dust, and the web of a very patient spider.
-
-But in the middle of the barn stood a wheel. It was as tall as the middle cousin, and it was made of the same pale wood as the bar. It had a crank. And at the height of one's eyes it had three small windows, side by side, and a number stood behind each of them.
-
-*8. 1. 3.*
-
-"Those are ours," whispered Alice. "From Monday. Eight and one is three too many."
-
-The middle cousin had gone up to it. She put her hand on the crank, as one puts a hand on the neck of a horse. "It's a wheel," she said. "At last."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · Square and triangle at once**
-
-The numbers 1, 36, 1,225, 41,616 and 1,413,721 are square and triangular at the same time. In 1730 Leonhard Euler showed that this list never ends. The way there is the one that Oliver takes: eight times the number and one more. Then the question turns into an equation of Pell, with two equal fields. The numbers thin out quickly. Each one is about thirty-four times as large as the one before. Below one million there are only four of them.
-
-*Source: E. W. Weisstein, "Square Triangular Number", MathWorld.*
-:::
-
-::: card
-**Nobody knows yet · 990, 991, 992**
-
-For 990 equal fields the seed is small: 881 and 28. For 992 it is even smaller: 63 and 2. For 991, right between them, the large side has thirty digits. It begins with 379,516. One can work out each seed with the tower. But how long the seeds are in general, nobody has proved. Most of them are believed to be about as large as they can be, so that their numbers of digits grow roughly like $\sqrt d$. That guess, writes Hendrik Lenstra, "is wide open".
-
-*Source: H. W. Lenstra, "Solving the Pell equation", in Algorithmic Number Theory, MSRI Publications 44 (2008). The three seeds are worked out in the sums of this tale.*
-:::
-
-::: links
-**Next tale:** 8.5, *The Wheel That Turns by Itself*, where a bad pair gets better, and one must know which number to set.
-
-**Look back:** T1 8.2, *Two Fields Make a Third*, for the strips, and T1 6.6, *The Loads That Need a Fourth*, for the eight triangles.
-
-**A postcard from the station T2** (Algebraic Number Theory): *"Dear Oliver, we have a whole shelf of such seeds. With some numbers one is not enough, and one needs two or three. You may order them by the bag. Edmund & Sons, Unit Branch."*
-
-**In the Math3 Handbook:** T1, section 8.4, theorem `thm:pell-all-solutions` and example `ex:pell-triangular`.
-:::
+*Source: MacTutor, "Brahmagupta".*

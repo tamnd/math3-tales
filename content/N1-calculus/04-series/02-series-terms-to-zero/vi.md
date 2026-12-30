@@ -1,221 +1,179 @@
 ---
 title: Những bước nhỏ đi rất xa
+form: 2
+quote: "Tôi đặt một cây cầu. Tôi có đặt quả núi nào đâu."
+by: "Ông trưởng làng, sau khi đọc hóa đơn của bác Dolsemm"
 ---
 
-::: sofar
-**Chuyện đã qua.** Có một cây cầu hết ngay giữa sông. Còn thiếu năm mét không khí, và bên kia có bốn mươi con cừu chờ cỏ khô thứ Bảy mới tới. Gỗ thì không có, chỉ có những viên đá phẳng dài hai mét. Ông thầy của bác thợ đá đã làm bậc sau bằng một nửa bậc trước, và chồng đá của ông sẽ chẳng bao giờ vượt qua hai mét. Oliver đã thua một ván cá vì nó. Nhưng bác Dolsemm còn một hàng bậc khác, và bác không thích cái chỗ nó đang đi tới.
+Bác Dolsemm bán đá theo phiến, và chưa bao giờ hỏi khách cần bao nhiêu phiến. Bác là một nữ thợ nề, người to khỏe, điềm đạm, lông mày lúc nào cũng dính bụi trắng. Đá của bác dài $2$ mét, dày $5$ xentimét. Không vữa, cũng không đinh. Bác đặt phiến nọ lên phiến kia, để phiến trên nhô ra mặt sông, rồi đi ăn trưa. Phiến đá vẫn nằm yên đó.
+
+Cô bé Alice và cậu Oliver đứng xem trên bờ, chỗ cây cầu xây dở. Phiến trên cùng nhô ra $1$ mét so với phiến thứ hai. Phiến thứ hai nhô ra $\frac12$ mét so với phiến thứ ba, phiến thứ ba $\frac13$, phiến thứ tư $\frac14$. Phiến mới bao giờ cũng được lót xuống dưới cùng. Còn nhấc cả chồng đá lên bằng cách nào thì bác Dolsemm bảo: tiền công ấy đã tính trong giá.
+
+![Hình 1. Năm phiến đá trên bờ. Từ trên xuống, các bậc nhô là 1, 1/2, 1/3, 1/4 và 1/5 mét.](figs/01-vi.svg)
+
+Bậc sau nào cũng ngắn hơn bậc trước. Vậy một chồng đá như thế vươn ra sông được bao xa?
+
+## Oliver cược món tráng miệng
+
+"Chưa tới ba mét là hết cỡ," Oliver nói. Cậu có lý do hẳn hoi. Cậu quen một khách bộ hành mỗi ngày đi một nửa quãng còn lại, và các chặng $\frac12+\frac14+\frac18+\cdots$ cộng lại không bao giờ quá $1$. Mấy bậc đá này cũng ngắn dần, vậy thế nào chẳng có lúc phải dừng.
+
+Cậu đem món tráng miệng ra cược. Alice ngồi cộng các bậc.
+
+| Số phiến đá | Nhô ra (m) |
+|---:|---:|
+| 1 | 1,000 |
+| 2 | 1,500 |
+| 3 | 1,833 |
+| 4 | 2,083 |
+| 11 | 3,020 |
+| 31 | 4,027 |
+| 83 | 5,002 |
+
+Với $4$ phiến, chồng đá đã nhô ra hơn $2$ mét. Tức là cả phiến trên cùng đã ra khỏi bờ, và chỉ còn mấy phiến đá kia đỡ lấy. Với $11$ phiến, Oliver mất món tráng miệng. Cậu cược luôn món của ngày mai cho mốc bốn mét, rồi món của ngày kia cho mốc năm mét.
+
+![Hình 2. Chồng đá nhô ra bao xa, tính đến 90 phiến. Thêm được một mét thì tốn nhiều đá hơn hẳn mét trước.](figs/02-vi.svg)
+
+Nhưng thua ba món tráng miệng chưa phải là một chứng minh. Đường cong cứ thoải dần, biết đâu chưa tới sáu mét đã đứng lại. Bảng số chỉ cho ta sinh nghi. Ta cần một lý do.
+
+## Vì sao đá không rơi?
+
+Trước hết, sao chồng đá lại không đổ? Một vật nằm yên trên mép nếu trọng tâm không vượt ra ngoài mép. Trọng tâm của một phiến đá nằm chính giữa, cách đầu phiến $1$ mét. Nên một phiến được nhô ra $1$ mét, và lúc ấy vừa đủ để không đổ. (Khi làm thật, bác Dolsemm kéo lùi vào bằng bề ngang một ngón tay.)
+
+Mấy vật nặng bằng nhau thì trọng tâm chung nằm ở trung bình các vị trí. Hai đứa trẻ nặng bằng nhau ngồi bập bênh thì điểm tựa ở chính giữa hai đứa. Bây giờ lấy một chồng ba phiến vừa đủ để không đổ trên mép phiến thứ tư. Trọng tâm chung của ba phiến nằm đúng phía trên mép ấy. Phiến thứ tư có trọng tâm riêng, lùi vào $1$ mét. Ta đo mọi vị trí từ mép lùi vào. Trong bốn vật nặng bằng nhau, ba vật ở vị trí $0$, một vật ở vị trí $1$. Trung bình là $\frac{0+0+0+1}4=\frac14$. Trọng tâm chung của cả bốn lùi vào $\frac14$ mét, và phiến thứ tư được nhô ra đúng chừng ấy.
+
+![Hình 3. Ba phiến trên có trọng tâm chung ở ngay trên mép phiến thứ tư. Trọng tâm phiến thứ tư lùi vào 1 mét. Trọng tâm của cả bốn lùi vào 1/4 mét.](figs/03-vi.svg)
+
+Với $n$ phiến cũng vậy: trong $n$ vật nặng có một vật lùi vào $1$ mét, nên bậc nhô là $\frac1n$. Chồng $n$ phiến nhô ra tất cả
+
+$$s_n=1+\frac12+\frac13+\cdots+\frac1n .$$
+
+Chuỗi này gọi là **chuỗi điều hòa**. Câu hỏi bên sông giờ thành câu hỏi về các tổng riêng $s_n$, tức là các tổng ghi lại dọc đường: chúng có mãi mãi nằm dưới một con số nào đó không?
+
+## Đếm theo bó
+
+Đừng nhìn từng bậc. Hãy nhìn từng bó, bó sau có số bậc gấp đôi bó trước. Sau hai bậc đầu là hai bậc nữa, $\frac13+\frac14$. Cả hai ít nhất bằng $\frac14$, nên cộng lại ít nhất $\frac24$, tức là một nửa. Rồi đến bốn bậc, $\frac15+\frac16+\frac17+\frac18$. Bậc nào cũng ít nhất $\frac18$, nên cộng lại ít nhất $\frac48$, lại một nửa. Rồi đến tám bậc, mỗi bậc ít nhất $\frac1{16}$.
+
+![Hình 4. Ba bó bậc nhô. Trong mỗi bó, chỉ cần lấy bậc thấp nhất nhân với số bậc là đã được một nửa.](figs/04-vi.svg)
+
+| Bó | Số bậc | Bậc nhỏ nhất | Vậy ít nhất | Thật ra khoảng |
+|---|---:|---:|---:|---:|
+| 1/2 | 1 | 1/2 | 1/2 | 0,500 |
+| 1/3 đến 1/4 | 2 | 1/4 | 1/2 | 0,583 |
+| 1/5 đến 1/8 | 4 | 1/8 | 1/2 | 0,635 |
+| 1/9 đến 1/16 | 8 | 1/16 | 1/2 | 0,663 |
+| 1/17 đến 1/32 | 16 | 1/32 | 1/2 | 0,678 |
+
+Từ dòng này sang dòng sau, bậc nhỏ nhất ngắn đi một nửa, nhưng số bậc lại gấp đôi. Bảng cứ thế kéo dài, và dòng nào cũng góp thêm nửa mét hoặc hơn. Bây giờ ta đếm đá. Phiến đầu tiên với bó thứ nhất là $2$ phiến. Thêm bó thứ hai là $4$, thêm bó thứ ba là $8$, vì bó nào cũng có số phiến bằng tất cả các phiến trước đó cộng lại. Vậy sau $k$ bó có $2^k$ phiến, và
+
+$$s_{2^k}\ge1+\frac k2 .$$
+
+Bạn cần $10$ mét ư? Lấy $18$ bó, được ít nhất $1+9=10$. Bạn muốn sang bên kia sông, hay bên kia biển? Cứ nói khoảng cách, tôi sẽ nói số bó. Ta nói chuỗi điều hòa **phân kỳ**, và các tổng riêng tiến ra vô cực.
+
+::: {.verse}
+**Luật của người thợ nề**
+
+| Chồng này một phiến rồi hai,
+| Thêm hai, thêm bốn, đếm hoài chưa thôi.
+| Bó sau số phiến gấp đôi,
+| Bậc tuy ngắn nửa, bù rồi vừa xong.
+| Bó nào cũng nửa mét ròng,
+| Có khi còn trội, chẳng hòng kém đi.
+| Đừng xem một bậc làm gì,
+| Gom thành từng bó, sông thì cũng qua.
 :::
 
-Lúc ăn sáng, miếng bánh mì giòn rơi xuống đất lần thứ ba.
+## Xa, mà chậm
 
-"Không phải lỗi của bánh," bác Dolsemm nói. "Đẩy từ từ thôi."
+"Thế thì xây sang tận bờ bên kia đi ạ," Oliver nói. Bác Dolsemm viết hóa đơn. Riêng cho $10$ mét đã là $12\,367$ phiến đá, và chồng đá ấy cao khoảng $618$ mét.
 
-Bánh này bác tự nướng, dài, dẹt, cứng như ngói. Oliver đặt một miếng ở mép bàn rồi lấy một ngón tay đẩy ra. Chừng nào chưa đến nửa miếng chìa ra ngoài thì nó còn nằm yên. Rồi đến nửa miếng, rồi đến Euclid, vì con mèo đã hiểu ra rằng hôm nay bữa sáng từ trên trời rơi xuống.
+Các bó cũng cho biết vì sao chậm đến thế. Lần này ta chia bó khác đi, để các bó bắt đầu bằng $\frac12$, $\frac14$, $\frac18$. Bậc đứng đầu khi ấy là bậc lớn nhất của bó: $\frac12+\frac13$ không quá $\frac22$, còn $\frac14+\frac15+\frac16+\frac17$ không quá $\frac44$. Vậy mỗi bó góp không quá $1$ mét, trong khi số phiến đá gấp đôi. Muốn vượt $100$ mét, bạn cần ít nhất $2^{100}$ phiến, một số có $31$ chữ số. Sông rộng mấy chồng đá cũng với tới, chỉ hiềm thế gian không đủ đá.
 
-"Vậy một viên đá chìa ra được đến giữa thân," Oliver nói. "Một mét. Cái này thầy của bác biết rồi."
+Vì vậy, không bảng số nào, không máy tính nào trả lời được câu hỏi này bằng cách cộng. Sau một tỉ bậc, tổng riêng mới khoảng $21$, trông cứ như đã đứng yên.
 
-"Ai chẳng biết," bác Dolsemm nói. "Giờ đừng nghĩ đến một viên nữa. Nghĩ đến *hai* viên. Viên trên đã đúng chỗ thì để yên đấy. Cháu đẩy cả hai ra khỏi viên thứ ba, coi như chúng dính vào nhau. Bao giờ thì đổ?"
+## Bậc ngắn dần thì được việc gì?
 
-Alice xếp đúng như thế. Miếng trên chìa nửa thân ra khỏi miếng dưới. "Khi chỗ giữa của chúng ra khỏi mép," cô chậm rãi nói. "Chỗ giữa của cả hai gộp lại. Giữa miếng trên thì nằm ngay trên đầu miếng dưới. Giữa miếng dưới thì lùi vào một mét. Vậy là ở chính giữa hai chỗ ấy. Nửa mét."
+Vậy chuyện các bậc tiến về $0$ là vô ích sao? Có ích chứ, nhưng theo chiều ngược lại. Giả sử một chuỗi có tổng $S$. Khi đó các tổng riêng gần $S$ đến mức bạn đòi, và ở lại đó. Hai tổng riêng liền nhau $s_{n-1}$ và $s_n$ cùng ở gần $S$, nên chúng gần nhau. Mà hiệu của chúng chính là số hạng $a_n$. Vậy nếu có tổng thì các số hạng phải tiến về $0$.
 
-"Còn ba viên," Oliver nói, "thì hai viên có chỗ giữa ở ngay mép, một viên kéo lùi lại một mét. Một chọi ba. Một phần ba mét!" Cậu đẩy ba miếng bánh ra đúng một phần ba của nửa miếng, và chúng nằm im như đóng đinh. Rồi cậu đẩy thêm một li. Euclid đã đợi sẵn.
+Ta được một tiêu chuẩn dùng rất nhanh, nhưng chỉ biết nói "không". Người ta gọi đó là điều kiện cần: thiếu thì chắc chắn không có tổng, đủ thì vẫn chưa biết.
 
-![Hình 1. Chồng đá đứng được chừng nào chỗ giữa của tất cả những gì ở trên chưa ra khỏi mép viên ở dưới. Với một viên thì được bậc một mét, với hai viên nửa mét, với ba viên một phần ba mét.](figs/1-middle.svg)
-
-"Một, một nửa, một phần ba, một phần tư, một phần năm," bác Dolsemm nói. "Hơn thế là đổ. Thầy bác cẩn thận quá, đáng được một phần ba thì ông lấy một phần tư. Đến viên thứ chín ông làm cái bậc bốn mi-li-mét. Đáng ra được mười một xăng-ti-mét."
-
-Bác gạt vụn bánh sang một bên rồi đặt lên bàn một tờ giấy. Tờ giấy đã cũ, đã gấp vào mở ra không biết bao nhiêu lần.
-
-## Cái mét không tới
-
-| Ra tới | Tốn thêm | Tất cả |
+| Các số hạng | Có tiến về 0? | Có tổng? |
 |---|---|---|
-| 1 mét | 1 viên | 1 viên |
-| 2 mét | 3 viên | 4 viên |
-| 3 mét | 7 viên | 11 viên |
-| 4 mét | 20 viên | 31 viên |
+| $\frac12,\frac23,\frac34,\ldots,\frac n{n+1},\ldots$ | Không, chúng tiến về 1 | Không, và tiêu chuẩn đã cho biết |
+| $\frac12,\frac14,\frac18,\ldots$ | Có | Có, nhưng tiêu chuẩn không nói |
+| $1,\frac12,\frac13,\ldots$ | Có | Không, và tiêu chuẩn chẳng hay biết |
 
-"Mà có vừa đặt vừa xem được đâu," bác Dolsemm nói. "Dở là dở chỗ ấy. Bậc nhỏ nhất lại nằm dưới cùng. Thành ra phải bắt đầu từ bậc nhỏ nhất, thành ra phải biết có mấy viên trước khi đặt viên đầu tiên. Bác tính đến viên ba mươi. Đến đấy còn nửa xăng-ti-mét nữa thì được bốn mét, và bác nghĩ đến mét thứ năm."
+## Alice hỏi các đoạn
 
-Bác lần lượt chỉ vào từng số ở cột giữa.
+Muốn có tiêu chuẩn biết nói "có", phải nhìn cả một đoạn dài. Một **đoạn** gồm mọi số hạng đứng sau số hạng thứ $n$, cho đến một số hạng nào đó về sau. Cộng cả đoạn lại thì được hiệu của hai tổng riêng. Nếu chuỗi có tổng, các tổng riêng về sau đều ở gần tổng ấy, nên mọi đoạn về sau đều nhỏ, dài bao nhiêu cũng nhỏ. Bây giờ nhìn đống đá. Đoạn từ $\frac1{n+1}$ đến $\frac1{2n}$ có $n$ số hạng, số nào cũng ít nhất $\frac1{2n}$, vậy cả đoạn ít nhất là một nửa, dù bắt đầu muộn đến đâu.
 
-"Một. Ba. Bảy. *Hai mươi.* Mét sau tốn bao nhiêu? Năm chục? Còn mét sau nữa? Bậc thì cứ nhỏ dần. Viên ba mươi còn được hai ngón tay, viên ba trăm chỉ còn bằng vụn bánh. Thế nào rồi cũng đến một mét tốn hết đá trên đời mà vẫn chưa tới. Loại chồng đá ấy bác biết. Có một chồng ngay trước cửa nhà bác ba mươi năm nay." Bác gấp tờ giấy lại. "Mà làm sao bác biết cái mét ấy không phải mét thứ năm?"
+![Hình 5. Các tổng riêng của chuỗi điều hòa trên thước. Lần nào đoạn từ phiến n + 1 đến phiến 2n cũng dài ít nhất một nửa.](figs/05-vi.svg)
 
-Không ai nói gì. Chỉ nghe tiếng cừu.
+Vậy chuỗi điều hòa không có tổng. Mà xét theo đoạn thì còn nói "có" được nữa. Alice lấy các chặng $\frac12,\frac14,\frac18,\ldots$ rồi tung đồng xu cho từng chặng: ngửa thì đi tới, sấp thì đi lui. Đi như thế thì về đâu? Tất cả các chặng sau chặng thứ $n$ cộng lại, dấu nào cũng được, không bao giờ dài quá $\frac1{2^n}$. Bạn đòi đoạn nào cũng dưới $\frac1{100}$ ư? Sau chặng thứ bảy là được, vì $\frac1{2^7}=\frac1{128}$. Đòi dưới $\frac1{1000}$? Sau chặng thứ mười.
 
-"Đúng là các bậc đi về không," Oliver nói. "Với ông thầy chúng cũng đi về không, và thế là hết." Rồi cậu nhăn trán. "Nhưng trên đồi, mấy ngọn đèn ấy, bậc cũng đi về không mà có hết đâu. Vậy là anh đã thua cá cả hai chiều."
+Trả lời được một lần chưa chứng minh được gì. Bạn đòi nhỏ đến đâu, tôi cũng phải chỉ ra được một chỗ mà từ đó về sau đoạn nào cũng nhỏ hơn mức ấy. Ở đây tôi làm được, vì $\frac1{2^n}$ xuống dưới mọi số dương. Khi đó các tổng riêng dồn lại sát nhau. Trục số không có lỗ hổng nào để chúng lọt xuống, nên phải có một số làm nơi chúng tìm về. Đó là **tiêu chuẩn Cauchy**. Đồng xu sấp ngửa ra sao thì chuyến đi của Alice cũng có tổng, dù chẳng ai biết trước tổng ấy là bao nhiêu. Còn chuyện trục số không có lỗ hổng là một tính chất của các số thực, ta mượn từ một chương trước.
 
-"Thế thì nhìn vào đấy không biết được," Alice nói.
+## Đá thì liên quan gì đến ảnh dán?
 
-"Nhìn vào đâu?"
+Oliver sưu tập ảnh những cây cầu. Cuốn album có chỗ cho $50$ ảnh khác nhau, mỗi gói có một ảnh, ảnh nào cũng dễ gặp như nhau. Trung bình phải mua bao nhiêu gói thì đầy album?
 
-"Vào chuyện các bậc đi về không. Một hàng đi về không thì có thể dừng ở hai, mà cũng có thể vượt qua tất cả. Nó chẳng nói gì với mình."
+Gói đầu tiên chắc chắn được việc. Đến cuối, khi chỉ thiếu một ảnh, thì $50$ gói mới có một gói được việc. Trong một nghìn gói có chừng $20$ gói được việc, và từ gói này đến gói kia trung bình cách nhau $50$ gói. Phải chờ lâu chừng ấy. Khi thiếu hai ảnh thì chờ $\frac{50}2$ gói, thiếu ba thì $\frac{50}3$, và tiếp tục như thế. Cộng lại được $50\,(1+\frac12+\cdots+\frac1{50})$, khoảng $225$ gói.
 
-"Vậy cái gì mới nói?" bác Dolsemm hỏi.
+![Hình 6. Trung bình phải chờ bao nhiêu gói khi còn thiếu chừng ấy ảnh. Các cột bằng 50 lần các bậc của chồng đá.](figs/06-vi.svg)
 
-Chẳng ai trả lời được. Thế là họ làm cái việc người ta vẫn làm khi không trả lời được, là đi dọn nhà. Trong kho cỏ đã hết sạch, nhưng còn nguyên một giỏ dây từng buộc các bó cỏ. Bác Dolsemm không bao giờ vứt cái gì.
+Ở đây chuỗi điều hòa làm một việc không dính gì đến cầu. Chuỗi cho biết phải đợi bao lâu để trong nhiều thứ, thứ nào cũng đến ít nhất một lần. Và cho biết bà cô vẫn cho tiền mua ảnh sẽ hết kiên nhẫn vào lúc nào: riêng tấm cuối cùng đã tốn $50$ gói, hơn một phần năm của tất cả.
 
-## Dây
+## Con đường đã đi
 
-Alice cắt dây. Cô chưa biết để làm gì. Cô chỉ muốn nhìn thấy các bậc đúng như chúng vốn thế, chứ không phải nhìn phân số. Cô cắt một đoạn một mét, rồi nửa mét, rồi một phần ba, một phần tư, và xếp nối nhau trên sàn, qua cửa, ra ngoài tuyết. Oliver cắt cùng. Quãng đoạn thứ mười thì cậu bắt đầu làm ẩu, vì gần như chẳng thấy khác nhau nữa.
+![Hình 7. Bậc nhỏ dần cho biết gì về tổng, và không cho biết gì.](figs/07-vi.svg)
 
-"Mười một, mười hai, mười ba," cậu than. "Đoạn nào cũng *như nhau*! Anh cắt mãi mà nó có ngắn đi đâu."
+Chiều tối, Alice viết vào mặt sau tờ hóa đơn:
 
-"Có chứ," Alice nói. "Đoạn mười dài mười xăng-ti-mét. Đến bao giờ thì còn một nửa?"
+::: {.verse}
+**Mặt sau tờ hóa đơn**
 
-"Đoạn hai mươi. Năm xăng-ti-mét."
-
-"Lâu thế cơ à?" Alice nói.
-
-Cô ngồi xuống gót chân, nhìn dọc theo hàng dây.
-
-Bây giờ đến lượt bạn. Các đoạn từ mười một đến hai mươi đều ngắn hơn đoạn mười, và không đoạn nào ngắn hơn đoạn hai mươi. Mười đoạn ấy nối lại thì ít nhất dài bao nhiêu? Rồi bạn đi tiếp từ hai mươi đến bốn mươi. Bạn thấy gì? Bác Dolsemm cũng đang muốn biết.
-
-"Với ông thầy thì bậc còn một nửa, và chỉ có *một* bậc như thế," Alice nói. Cô nói khẽ đến nỗi giáo sư phải đặt cái cốc đang lau xuống. "Còn ở đây em phải chờ mười đoạn nó mới còn một nửa. Nhưng thế thì em có hẳn *mười* đoạn! Chẳng đoạn nào ngắn hơn năm xăng-ti-mét. Vậy là nửa mét. Ít nhất là nửa mét."
-
-"Còn từ hai mươi đến bốn mươi?" Oliver hỏi.
-
-"Hai mươi đoạn, không đoạn nào dưới hai phẩy năm. Nửa mét."
-
-"Từ bốn mươi đến tám mươi thì có *bốn mươi* đoạn..." Oliver đánh rơi cả kéo. "Ngắn đi một nửa nhưng nhiều gấp đôi. Lần nào cũng nửa mét! Lúc nào cũng *nửa mét*!"
-
-Họ kéo dây vào nhà rồi làm lại từ đầu, lần này cẩn thận, vì giờ họ đã biết mình đang buộc cái gì. Đoạn một. Đoạn hai, riêng nó đã là nửa mét. Đoạn ba và bốn: hai đoạn, không đoạn nào dưới một phần tư. Năm đến tám: bốn đoạn, không đoạn nào dưới một phần tám. Chín đến mười sáu, tám đoạn. Alice buộc mỗi bó một nút. Bó sau có số đoạn gấp đôi bó trước, và bó nào cũng dài nửa mét, hoặc hơn.
-
-![Hình 2. Các bậc buộc thành bó. Bó sau có số đoạn gấp đôi bó trước, và đoạn ngắn nhất của nó chỉ bằng một nửa. Vì thế bó nào cũng dài ít nhất nửa mét.](figs/2-bundles.svg)
-
-"Hai bó là một mét," Alice nói. "Bác cứ gọi một mét đi, bác Dolsemm. Mét nào cũng được. Mét thứ năm, hay mét thứ một trăm."
-
-Bác Dolsemm không gọi mét nào. Bác cầm một bó mà giật, giật mạnh, như bác vẫn làm với mọi thứ. Cái nút vẫn chắc.
-
-"Càng ngày càng lâu," Oliver nói, "nhưng lần nào cũng tới. Đúng là ngọn đồi rồi! Đáng ra anh phải nhận ra nó. Có ai đếm đá cho nó đâu."
-
-"*Bác* đếm đá cho nó đấy," bác Dolsemm nói. Nhưng bác đã bỏ mũ ra, và từ hôm qua đến giờ họ mới nhìn thấy tóc bác.
-
-## Hai xăng-ti-mét
-
-Một mét, rồi thêm tám bó nửa mét là năm. Bó thứ tám kết thúc ở viên số hai trăm năm mươi sáu.
-
-"Bác có tám mươi mốt viên," bác Dolsemm nói. "Tính cả ngoài sân lẫn dưới mỏ. Mà đến tháng Ba thì chẳng ai đục thêm được viên nào, đóng băng hết rồi."
-
-"Nhưng hai trăm năm mươi sáu chỉ là con số *chắc chắn* đủ thôi," Alice nói. "Thật ra bó nào cũng dài hơn nửa mét một chút. Chỗ hơn ấy mình cho không hết. Mình chỉ mới biết là đáng ngồi mà cộng."
-
-Thế là họ cộng. Cộng hết cả buổi chiều. Giáo sư đổi phân số ra số thập phân, Alice viết, Oliver cộng, lúc đầu to tiếng, về sau thì thầm. Các con số bò từng tí một. Đến viên năm mươi được bốn mét rưỡi. Đến viên bảy mươi được bốn mét tám mươi ba. Đến viên tám mươi thì Oliver không ngồi trên ghế nữa mà đứng hẳn lên.
-
-"Tám mươi mốt," cậu đọc. "Bốn mét, chín mươi bảy phẩy tám."
-
-Không ai dám thở.
-
-"Thiếu hai xăng-ti-mét," Oliver nói. "Hai và một *tí*. Thêm một viên thì được một, thêm viên nữa thì... Tám mươi ba! Tám mươi ba viên thì hơn hai mi-li-mét. Mình cần hai viên." Cậu nhìn quanh, như thể có ai để quên hai viên dưới gầm ghế. "Hai viên thôi!"
-
-Đá như thế thì có. Cả bốn người đều biết ở đâu. Alice nhìn cái lò, giáo sư nhìn vào cốc, còn Oliver, xưa nay nghĩ gì nói nấy, thì nhìn mũi giày.
-
-Bác Dolsemm đội mũ vào.
-
-Trời đã nhá nhem khi họ ra đến cuối cầu. Bác đứng trước chín viên đá, tì vai mà đẩy, như ba mươi năm nay sáng nào bác cũng đẩy, và chúng vẫn đứng yên. "Năm mới nào ông ấy cũng hỏi cầu đã sang tới bờ chưa," bác nói. "Bác toàn viết là chưa ạ."
-
-Rồi bác gật đầu với Oliver, và cậu trèo vào bánh xe.
-
-Từng viên một xuống, đầu tiên là viên trên cùng có hàng chữ khắc. Bác cho đặt riêng nó sang một bên, trên cái bao tải, rồi phủi tuyết cho nó. *Thêm một viên là được.*
-
-"Viên này lên sau cùng," bác Dolsemm nói.
-
-Vậy là có chín mươi viên.
-
-![Hình 3. Chồng đá mà bác Dolsemm muốn có vào thứ Bảy, vẽ đúng tỉ lệ. Chín mươi viên, cao bốn mét rưỡi, ra xa năm mét lẻ tám. Số màu xanh đếm đá từ trên xuống, và cứ đến mỗi số ấy là tròn thêm một mét. Viên màu đỏ lên sau cùng.](figs/3-ninety.svg)
-
-::: {.play #name-metre}
-![](figs/play-still.svg)
-
-**Gọi một mét.** Bác thợ đá gọi một mét, còn bạn nói cần bao nhiêu viên. Thanh ngang cho thấy các bó, bên dưới là số chắc chắn và số thật. Bạn có tìm được số viên nhỏ nhất mà đủ không? Rồi bạn hãy đổi sang hàng bậc của ông thầy và hỏi nó mét thứ ba. Không có máy tính thì làm ngay trên bàn cũng được. Bạn xếp bốn cuốn sách cùng cỡ chìa ra ngoài mép. Chỉ cần các bậc bằng một nửa, một phần tư, một phần sáu và một phần tám cuốn sách là dưới cuốn trên cùng chẳng còn gì ngoài không khí.
+| Dòng sau chẳng nhỏ về không,
+| Thì đừng ngồi cộng, viển vông chẳng thành.
+| Còn như về thật ngon lành,
+| Mới là nửa chuyện, chưa rành ra sao.
+| Đoạn sau, dài ngắn thế nào,
+| Miễn thu nhỏ hết, tổng vào tay ta.
+| Cứ còn đoạn lớn ló ra,
+| Thì đừng tìm tổng, tìm là phí công.
 :::
+
+Bác Dolsemm gài bút chì lên tai. Bác bảo phần lớn hóa đơn đâu có dễ như chuyện đi nửa đường, chẳng ai đọc ra được tổng chính xác. Rồi bác viết một tờ mới: dòng đầu $1$, dòng thứ hai $\frac14$, dòng thứ ba $\frac19$, cứ như thế không có dòng cuối. Không ai gọi được tên cái tổng, vậy làm sao biết tờ hóa đơn ấy có tổng?
 
 ## Bí mật toán học
 
-Nếu một chuỗi có tổng $s$ thì các tổng riêng $s_n$ đi về $s$, và các tổng $s_{n-1}$ cũng đi về đúng chỗ ấy, chỉ chậm hơn một bước. Vậy
+> **Số hạng.** Nếu $\displaystyle\sum_{k=1}^\infty a_k$ hội tụ thì $a_n=s_n-s_{n-1}\to0$. Vậy nếu các số hạng không tiến về $0$ thì chuỗi phân kỳ. Điều ngược lại không đúng.
+>
+> **Chuỗi điều hòa.** $\displaystyle\sum_{k=1}^\infty\frac1k$ phân kỳ, vì $s_{2^k}\ge1+\dfrac k2$ với mọi $k\ge0$.
+>
+> **Tiêu chuẩn Cauchy.** Một chuỗi số thực hội tụ khi và chỉ khi với mọi $\varepsilon>0$ có một $N$ sao cho $\lvert a_{n+1}+a_{n+2}+\cdots+a_m\rvert<\varepsilon$ với mọi $m>n\ge N$.
 
-$$a_n=s_n-s_{n-1}\ \longrightarrow\ s-s=0.$$
+Ở đây $a_n$ là số hạng thứ $n$, còn $s_n$ là tổng của $n$ số hạng đầu. Mũi tên $\to0$ đọc là "tiến về $0$". Trong tiêu chuẩn Cauchy, $\varepsilon$ là mức nhỏ mà bạn đòi, $N$ là chỗ tôi chỉ ra sau khi bạn đã nói. Đoạn chỉ có một số hạng cho lại đúng khẳng định đầu tiên. Thứ tự các lời ở đây rất quan trọng: chọn $N$ trước, rồi điều kiện phải đúng cho các đoạn dài ngắn bất kỳ. Trong chuỗi điều hòa, đoạn mười số hạng thì nhỏ bao nhiêu cũng được, miễn là bắt đầu đủ muộn. Nhưng đoạn từ $n+1$ đến $2n$ càng về sau càng dài, và lúc nào cũng ít nhất là một nửa.
 
-> Nếu một chuỗi hội tụ thì các số hạng của nó đi về 0. Nếu các số hạng không đi về 0 thì chuỗi phân kỳ.
+## Sổ tay của Alice
 
-Đấy là điều đầu tiên cần nhìn. Với $\frac12+\frac23+\frac34+\dots$ chỉ nhìn thế là xong: các số hạng đi về 1, nên không có tổng. Nhưng điều này *chỉ đúng một chiều*. Khi các số hạng có đi về 0 thì ta vẫn chưa biết gì.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Số hạng tiến về $0$ | Hai tổng riêng liền nhau cùng ở gần một chỗ | Chỉ ra thật nhanh rằng chuỗi không có tổng |
+| Chuỗi điều hòa | Những phiến đá phẳng trên sông | Nhắc rằng bước nhỏ vẫn đi được rất xa |
+| Gom thành bó | Nhỏ đi một nửa, đông gấp đôi | Tìm ra sự tăng trưởng mà bảng số không cho thấy |
+| Tiêu chuẩn Cauchy | Đoạn nào về sau cũng ngắn | Biết là có tổng mà chưa cần biết tổng |
 
-Nhân chứng là hàng bậc của bác Dolsemm. Nó tên là **chuỗi điều hòa**:
+## Thử nghĩ xem
 
-$$1+\frac12+\Big(\frac13+\frac14\Big)+\Big(\frac15+\dots+\frac18\Big)+\dots$$
+1. Bác Dolsemm chỉ dùng các bậc $\frac12,\frac14,\frac16,\frac18,\ldots$, mẫu số toàn số chẵn. Chồng đá này có dừng lại ở đâu không?
+2. Một chuỗi có các số hạng $\frac1{1000},\frac2{1001},\frac3{1002},\ldots$, tức là $\frac n{n+999}$. Mấy số đầu bé tí. Chuỗi có tổng không?
+3. Oliver nói: "Trong chuỗi điều hòa, mọi đoạn mười số hạng đều tiến về $0$, vậy theo tiêu chuẩn Cauchy thì chuỗi có tổng." Sai ở đâu?
 
-Bó kết thúc ở $\frac1{2^k}$ có $2^{k-1}$ số hạng, và không số nào bé hơn $\frac1{2^k}$. Vậy bó ấy ít nhất là $\frac12$. Sau $k$ bó, tổng ít nhất là $1+\frac k2$, và số ấy vượt qua mọi số. Chuỗi điều hòa phân kỳ, các tổng riêng của nó đi ra vô cực.
-
-Nhưng nó đi chậm. Muốn được 10 mét phải có 12.367 viên đá. Tổng sau $n$ viên gần bằng một hàm số mà bạn sẽ gặp ở Chương 16, lôgarit tự nhiên của $n$, và không bao giờ hơn nó quá 1.
-
-Ông thầy thì khác ở chỗ nào? Sau viên thứ $n$ của ông, *tất cả* các bó đến sau gộp lại vẫn nhỏ tùy ý. Còn với bác Dolsemm thì dù bạn nhìn muộn đến đâu, vẫn còn một bó nửa mét sắp tới. Phép thử thật sự là thế: một chuỗi có tổng đúng khi mọi bó đến muộn đều nhỏ, dài bao nhiêu cũng nhỏ. Đó là phép thử của Cauchy, dùng cho các tổng riêng.
-
-## Câu đố
-
-1. Bạn chỉ nhìn các số hạng thôi. Chúng cho biết gì về $\sum\frac{n}{2n+1}$, về $\sum(-1)^n$ và về $\sum\frac1{\sqrt n}$?
-2. Bác Dolsemm muốn ra tới mười mét. Nếu chỉ dùng các bó thì bao nhiêu viên là chắc chắn đủ?
-3. Bạn có gạch thường, dài 25 xăng-ti-mét. Cần mấy viên thì viên trên cùng chìa ra được cả một viên gạch, và mấy viên thì được hai viên gạch?
-
-::: answers
-**1.** Ở chuỗi đầu, các số hạng đi về $\frac12$, ở chuỗi thứ hai chúng nhảy giữa $-1$ và 1. Vậy cả hai đều không có tổng. Ở chuỗi thứ ba các số hạng đi về 0, nên chúng không cho biết gì. (Chuỗi này cũng không có tổng. Số hạng nào của nó cũng ít nhất bằng $\frac1n$, nhưng đấy là chuyện của ngày mai.) **2.** Một mét rồi mười tám bó, vậy là $2^{18}=262{.}144$ viên. Thật ra 12.367 viên là đủ. Các bó là để chứng minh, chứ ước lượng thì kém. **3.** Bây giờ các bậc là một nửa viên gạch, một phần tư, một phần sáu và cứ thế, tức là một nửa của hàng $1+\frac12+\frac13+\dots$ Muốn được một viên gạch thì hàng ấy phải vượt 2, cần 4 viên. Muốn được hai viên gạch thì phải vượt 4, cần 31 viên.
+::: {.answers}
+**Lời giải.** 1. Không. Mỗi bậc bằng một nửa bậc của chồng đá cũ, nên tổng riêng nào cũng bằng một nửa tổng riêng cũ. Một nửa của thứ vượt qua mọi giới hạn thì cũng vượt qua mọi giới hạn. Chỉ là chậm hơn: muốn quá $2$ mét phải dùng $31$ phiến, không phải $4$. 2. Không. Các số hạng tiến về $1$ chứ không về $0$. Mấy số đầu không có tiếng nói gì ở đây. 3. Tiêu chuẩn nói về mọi đoạn nằm sau $N$, dài bao nhiêu cũng tính. Đoạn mười số hạng thì đúng là tiến về $0$, vì không quá $\frac{10}n$. Nhưng đoạn từ $\frac1{n+1}$ đến $\frac1{2n}$ lúc nào cũng ít nhất là một nửa.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Với những bậc như thế, chồng đá chỉ vừa đủ đứng. Chỗ giữa của mọi thứ ở trên nằm *đúng* ngay mép, và một hơi thở, hay một con cừu, là đủ làm nó đổ. Thợ đá thật thì chỗ nào cũng lùi vào một chút. Bảy viên đá mà tính ra chẳng ai cần chính là để dùng vào việc ấy. Khi viên cuối cùng chưa nằm lên bờ bên kia thì không ai được bước lên. Và viên dưới cùng phải đỡ tám mươi chín viên còn lại, điều mà đá thật không coi là chuyện đương nhiên.
+**Một chứng minh cũ từng thất lạc.** Chứng minh bằng cách gom bó là của học giả người Pháp Nicole Oresme, có từ khoảng năm 1350. Sau đó hình như không ai biết đến nữa, mãi sau thời Trung cổ mới xuất hiện lại. Năm 1650, ở Bologna, Pietro Mengoli in một cuốn sách cho thấy chuỗi điều hòa không có tổng. Ông gom từng ba bậc một, không gom thành những bó gấp đôi. Hai nhà giáo người Mỹ đã gom hai mươi chứng minh vào một bài báo, và đặt chứng minh của Oresme lên đầu. Chứng minh ấy chẳng cần gì hơn những thứ Alice có trên bờ sông: bó sau có số bậc gấp đôi bó trước, còn bậc nhỏ nhất thì ngắn đi một nửa.
 
-Điều này cũng chỉ đúng với chồng đá mà trên mỗi viên chỉ có một viên. Tấm thẻ thứ hai kể xem bớt vâng lời đi thì làm được gì.
-
-## Trên bến tàu
-
-Đi trong bánh xe thì phải có bài hát, không thì lại ngồi đếm bước. Oliver hát từ viên thứ ba. Mấy người đứng ở cần cẩu cũng hát theo cho đỡ rét.
-
-::: verse
-| Mét đầu chỉ một viên thôi,
-| mét hai ba viên nữa rồi mét ba:
-| bảy viên mới tới, đường xa,
-| mét tư hai chục mới là đến nơi.
-| Mét năm, năm hai, trời ơi,
-| càng xa càng đắt, nghe rồi thở ra.
-| Cứ gọi một mét thật xa,
-| đặt cho đủ đá thì ta tới liền.
-:::
-
-"Năm mươi hai," bác Dolsemm nói. Bác đứng trước chín mươi viên đá và lấy phấn đếm lại lần nữa. "Bác cũng đoán chừng năm chục." Nghe như bác tiếc ba mươi năm ấy, nhưng chỉ tiếc một tí thôi. "Sáu giờ sáng mai mình đặt viên đầu tiên."
-
-Đúng lúc ấy có tiếng động từ bờ bên kia. Nghe như có ai vừa thổi vào một cái ống thật dài vừa nói, và đúng là như thế.
-
-"DOLSEMM!" cái tù và nói. "TÔI THẤY BÁC ĐANG ĐẾM ĐÁ!"
-
-"Bác chăn cừu đấy," bác Dolsemm nói. "Bác ấy giữ cừu, và giữ cả hòm tiền."
-
-"TRƯỚC KHI ĐẶT VIÊN NÀO," cái tù và nói, "CHO TÔI XEM HÓA ĐƠN ĐÃ!"
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện xảy ra thế nào? · Thất lạc mấy thế kỷ**
-
-Các bó của Alice có từ khoảng năm 1350. Nicole Oresme, một học giả ở Paris, đã buộc các phân số lại đúng như thế: một số, hai số, bốn số, lần nào cũng được ít nhất một nửa. Về sau ông làm giám mục, và dịch Aristotle sang tiếng Pháp cho nhà vua của mình. Nhưng cách chứng minh của ông bị quên mất, và có vẻ mãi đến sau thời Trung Cổ mới có người biết tới. Năm 1650, Pietro Mengoli ở Bologna chứng minh điều ấy bằng cách khác. MacTutor thậm chí gọi ông là người đầu tiên. Vậy là cái hàng không bao giờ hết phải được chứng minh ít nhất hai lần.
-
-*Nguồn: S. J. Kifowit và T. A. Stamps, bài khảo sát các cách chứng minh chuỗi điều hòa phân kỳ, The AMATYC Review, 2006, và các bài "Nicole Oresme", "Pietro Mengoli", MacTutor History of Mathematics.*
-:::
-
-::: card
-**Có người đã nhầm · Chồng đá giỏi nhất thế giới**
-
-Từ giữa thế kỷ mười chín, chồng đá của bác Dolsemm đã có trong sách kỹ thuật. Về sau nó thành một câu đố nổi tiếng, và nhiều người tin rằng không chồng nào ra xa hơn được. Điều ấy chỉ đúng nếu trên mỗi khối chỉ được đặt một khối. Năm 2007, Mike Paterson và Uri Zwick hỏi: bỏ luật ấy đi thì sao? Khi đó có những khối nằm phía sau làm đối trọng. Mới ba khối đã ra xa hơn rồi. Còn khi có nhiều khối thì chồng kiểu cũ thua xa: muốn ra xa gấp đôi, nó cần khoảng bình phương của số khối cũ, còn cách của họ chỉ cần chừng tám lần.
-
-*Nguồn: M. Paterson và U. Zwick, "Overhang", arXiv 0710.2357, 2007.*
-:::
-
-::: links
-**Truyện sau:** 4.3, *Hóa đơn của nhà hàng xóm*. Bác chăn cừu không ký cái gì không có chỗ hết.
-
-**Quay lại:** 2.7, *Ngọn đèn đi mãi*. Ở đó các bậc cũng đi về không, và hàng đèn vượt qua mọi lớp sương.
-
-**Bưu thiếp từ ga N23** (Hàm đặc biệt, tiệm cận và xấp xỉ): *"Alice thân mến, chúng tôi có một chuỗi không có tổng. Chúng tôi cộng mấy số đầu rồi dừng, và kết quả rất tốt. Cộng tiếp thì hỏng dần. Edmund & Sons, chi nhánh Đóng Cửa Sớm."*
-
-**Trong Math3 Handbook:** N1, mục 4.2, các mệnh đề `prop:ser-terms-to-zero`, `prop:harmonic-diverges` và `prop:ser-cauchy`, ví dụ `ex:ser-harmonic-log`, chỗ dễ nhầm `pit:ser-terms-zero-converse`.
-:::
+*Nguồn: S. J. Kifowit và T. A. Stamps, "The Harmonic Series Diverges Again and Again", The AMATYC Review, 2006; J. J. O'Connor và E. F. Robertson, "Pietro Mengoli", MacTutor.*

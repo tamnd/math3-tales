@@ -1,55 +1,74 @@
-"""The sums of T1 5.5: the book of plus, minus and nothing, and what it takes out of the red book."""
-from itertools import product
+"""The numbers of T1 5.5: the stamps, the strings and rings of beads, the lamps of 12, the test of Fermat and the sum of the first hundred stamps."""
+from itertools import accumulate, product
+from math import gcd, isclose
 
 
-def divs(n): return [d for d in range(1, n+1) if n % d == 0]
-
-
-def primes(n):
-    r, p = [], 2
+def primes_in(n):
+    out, p = [], 2
     while n > 1:
-        while n % p == 0: r.append(p); n //= p
+        while n % p == 0:
+            out.append(p)
+            n //= p
         p += 1
-    return r
+    return out
+
+
+def divisors(n):
+    return [d for d in range(1, n + 1) if n % d == 0]
 
 
 def mu(n):
-    r = primes(n)
-    return 0 if len(set(r)) < len(r) else (-1)**len(r)
+    blocks = primes_in(n)
+    return 0 if len(set(blocks)) < len(blocks) else (-1) ** len(blocks)
 
 
-def mix(f, g): return {n: sum(f[d]*g[n//d] for d in divs(n)) for n in f}
+def back(g, n):
+    """From the book of sums back to the book: the stamp of d times page n / d."""
+    return sum(mu(d) * g(n // d) for d in divisors(n))
 
 
-N = range(1, 101)
-ones, plain, sign, red = {n: 1 for n in N}, {n: n for n in N}, {n: mu(n) for n in N}, {n: 2**n for n in N}
-thin = {n: int(n == 1) for n in N}
-own = mix(red, sign)
-# the visitors of day 5,038: four times plus, four times minus, and nobody gets nothing
-day = divs(5038)
-assert day == [1, 2, 11, 22, 229, 458, 2519, 5038] and [mu(d) for d in day] == [1, -1, -1, 1, -1, 1, 1, -1] and primes(5038) == [2, 11, 229]
-# the book under the head
-assert [sign[n] for n in range(1, 13)] == [1, -1, -1, 0, -1, 1, -1, 0, 0, 1, -1, 0] and sign[30] == -1 and primes(30) == [2, 3, 5]
-assert mix(sign, ones) == thin and [sign[d] for d in divs(12)] == [1, -1, -1, 0, 1, 0]
-# page 12
-assert [red[k] for k in (12, 6, 4, 3, 2, 1)] == [4096, 64, 16, 8, 4, 2] and 4096-64-16+4 == 4020 == own[12]
-assert mix(own, ones) == red and [own[n] for n in range(1, 13)] == [2, 2, 6, 12, 30, 54, 126, 240, 504, 990, 2046, 4020]
-# which amounts are left when page 6 and page 4 go and page 2 comes back
-left = {e: sum(s for page, s in ((12, 1), (6, -1), (4, -1), (2, 1)) if page % e == 0) for e in divs(12)}
-assert left == {1: 0, 2: 0, 3: 0, 4: 0, 6: 0, 12: 1}
-# the tray: rows of beads in two colours that are not a shorter row repeated
+def block(s):
+    """The shortest string that gives s when it is written several times."""
+    return next(s[:d] for d in divisors(len(s)) if s[:d] * (len(s) // d) == s)
 
 
-def rows(n): return [w for w in product('bg', repeat=n) if not any(w == w[:d]*(n//d) for d in divs(n)[:-1])]
+def strings(n, a=2):
+    return list(product(range(a), repeat=n))
 
 
-assert len(rows(4)) == 12 == own[4] and 16-4 == 12 and all(len(rows(n)) == own[n] and own[n] % n == 0 for n in range(1, 13))
-assert 4020//12 == 335 and 54//6 == 9 and 12//4 == 3
-# puzzles
-assert 64-8-4+2 == 54 == own[6] and 12-6-4+2 == 4 == mix(plain, sign)[12] and own[7] == 128-2 == 126 == 7*18
-# the card of the running sum: below the root up to 10,000
-s = 0
-for n in range(1, 10001):
-    s += mu(n)
-    assert n == 1 or s*s < n
-print('T1 5.5 ok')
+def rings(n):
+    """One string for each ring: the first of its turns in the order of the alphabet."""
+    return sorted({min(s[k:] + s[:k] for k in range(n)) for s in strings(n) if block(s) == s})
+
+
+HONEST = {n: sum(block(s) == s for s in strings(n)) for n in range(1, 9)}
+KINDS = {d: sum(len(block(s)) == d for s in strings(6)) for d in divisors(6)}
+RINGS = rings(6)
+STAMPS = [mu(n) for n in range(1, 101)]
+SAMPLE = (0, 0, 1, 0, 1, 1)  # the string that is cut out of one ring in six ways
+
+if __name__ == '__main__':
+    assert [HONEST[n] for n in range(1, 9)] == [2, 2, 6, 12, 30, 54, 126, 240] and KINDS == {1: 2, 2: 2, 3: 6, 6: 54}
+    assert 64 - 8 - 4 == 52 and 64 - 8 - 4 + 2 == 54 and [mu(n) for n in range(1, 7)] == [1, -1, -1, 0, -1, 1]
+    threes, pairs = ([s for s in strings(6) if s[:d] * (6 // d) == s] for d in (3, 2))
+    assert len(threes) == 8 and len(pairs) == 4 and sorted(set(threes) & set(pairs)) == [(0,) * 6, (1,) * 6]
+    assert [mu(d) for d in divisors(30)] == [1, -1, -1, -1, 1, 1, 1, -1] and [mu(d) for d in divisors(12)] == [1, -1, -1, 0, 1, 0]
+    assert all(sum(mu(d) for d in divisors(n)) == (n == 1) for n in range(1, 2000))
+    for n in range(2, 500):  # the pairs: with and without the smallest prime
+        p, free = primes_in(n)[0], {d for d in divisors(n) if mu(d)}
+        assert free == {x for d in free if d % p for x in (d, d * p)} and all(mu(d * p) == -mu(d) for d in free if d % p)
+    assert 54 / 6 == 9 == len(RINGS) and len({SAMPLE[k:] + SAMPLE[:k] for k in range(6)}) == 6 and 64 % 6 == 4
+    assert [HONEST[n] // n for n in range(1, 9)] == [2, 1, 2, 3, 6, 9, 18, 30] == [back(lambda k: 2 ** k, n) // n for n in range(1, 9)]
+    assert all(back(lambda k, a=a: a ** k, n) % n == 0 for a in range(1, 6) for n in range(1, 60))
+    assert 2 ** 7 - 2 == 126 == 7 * 18 and all((a ** p - a) % p == 0 for p in (2, 3, 5, 7, 11, 13) for a in range(1, 30)) and (2 ** 4 - 2) % 4 == 2
+    sigma, tau = (lambda n: sum(divisors(n))), (lambda n: len(divisors(n)))
+    phi = lambda n: sum(gcd(k, n) == 1 for k in range(1, n + 1))  # noqa: E731
+    assert [28 - 12 - 7 + 3, 6 - 4 - 3 + 2, 12 - 6 - 4 + 2, 4096 - 64 - 16 + 4] == [12, 1, 4, 4020]
+    assert [back(g, 12) for g in (sigma, tau, int, lambda k: 2 ** k)] == [12, 1, 4, 4020]
+    assert all(back(sigma, n) == n and back(tau, n) == 1 and back(int, n) == phi(n) for n in range(1, 300))
+    assert isclose(12 * (1 - 1 / 2) * (1 - 1 / 3), 4) and 1000 - 500 - 200 + 100 == 400 == phi(1000) and [mu(d) for d in (1, 2, 5, 10)] == [1, -1, -1, 1]
+    assert 341 == 11 * 31 and (2 ** 341 - 2) % 341 == 0
+    assert (STAMPS.count(1), STAMPS.count(-1), STAMPS.count(0)) == (31, 30, 39)
+    assert (min(accumulate(STAMPS)), max(accumulate(STAMPS)), sum(STAMPS)) == (-4, 2, 1)
+    assert back(lambda k: 3 ** k, 4) == 81 - 9 == 72 and 72 // 4 == 18 and sum(mu(d) for d in divisors(60)) == 0
+    assert back(int, 60) == 60 - 30 - 20 - 12 + 10 + 6 + 4 - 2 == 16

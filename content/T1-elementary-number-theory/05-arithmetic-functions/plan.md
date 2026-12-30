@@ -1,70 +1,82 @@
 # Plan: The Office of Divisors
 
-T1, Chapter 5, sections 5.1 to 5.8. This page is for writers. It tells the end. The joints are in [the plan of the volume](../plan.md).
+T1, Chapter 5, sections 5.1 to 5.8 and the workshop. This page is for writers. The place is an office in the Bell Hills where the visitors are numbers. Each number brings a suitcase with its primes in it. The registrar is a woman of about fifty in felt slippers. She whispers, because the divisors must not be disturbed. Nobody in the office has a name, only a counter.
 
-| Line | Answer |
-| --- | --- |
-| Trouble | On the fifth hill all shutters are closed, and no bell from another hill is heard there without a paper. The form for the paper has seven lines. Line 7 asks for the number's own amount, and the book with the own amounts has gone. There is only the book of the sums over all divisors |
-| Clock | On Saturday, day 34, at six in the evening, the office closes for the summer, and at the same minute the fourth bell rings. The chapter starts on Monday, day 29 |
-| Mystery | Who has the lost book, and what did its amounts count? And why do eight visitors come on Monday, two on Friday and sixty on Saturday? |
-| Low point | 5.4. A book can be mixed with another one, but it seems that nobody can take the mixture apart, as nobody can take the sugar out of the tea |
-| Rescue | The sixth counter, which says only plus, minus or nothing, and of which nobody knows what it is for. In 5.5 it takes the mixture apart |
-| Tool | Add over the divisors, and take it back with plus, minus and nothing |
-| Door riddle | It is printed over 5.1. The answer is the sixth counter |
-| Way out | The stamp shows a dance floor of two squares. The paper is valid from the midsummer dance on, and the floor for it is not laid yet |
+The question of the chapter: what can one learn about a number if one asks only what divides it? The answer: almost all questions can be asked prime by prime, a book of sums can be turned back into the book it came from, and averages are calm where single numbers are wild.
 
-## The quest of the volume
+## What the tales share
 
-| Line | Answer |
-| --- | --- |
-| The wish on page one | On day 83 all the bells ring together. But who stands on the fifth hill hears nothing of it as long as the shutters are closed |
-| The locked door | Nothing new |
-| What they carry | The silver key, the ticket, the notebook with the strokes 1, 1, 4 and 1, and from 5.8 on the paper with the stamp. In 5.8 a fifth number comes to the strokes, an 8 |
+- The suitcase of a number holds its primes, equal ones as often as they occur. The suitcase of 360 holds 2, 2, 2, 3, 3, 5. The suitcase of 1 is empty.
+- Two numbers are strangers when their suitcases have no prime in common.
+- The counters: 1 how many divisors, 2 the sum of the divisors, 3 how many strangers from 1 up to the number, 4 how many primes in the suitcase, with two bells, 5 plus, minus or nothing. There are five. The functions λ and Λ stand only in the box of 5.1. The thin books of 5.4 hold 1 on each page, or the number of the page, or 1 on page 1 and 0 after it.
+- A book holds the answers of one counter. The answer for the number n is on page n.
+- The colours of the primes in the pictures: 2 blue, 3 orange, 5 green, others grey. The digit is always on the block.
+- Vietnamese: the registrar is "bà trưởng phòng", counter is "quầy", suitcase is "va li", strangers are "hai số lạ nhau" with the formal word "nguyên tố cùng nhau". A guest is "vị khách". The hoop is "vành", the ring of beads is "vòng". The print is "dấu", the tool is "con dấu", and the third stamp is "không gì cả". The word log is the natural logarithm, with ln at its first use.
 
-## The chain
+## The knowledge list
 
-| Day | Tale | What happens | Then |
+| Section | Idea | Wrong belief | Scene |
 | --- | --- | --- | --- |
-| Monday, day 29 | 5.1 The Visitor with the Number 360 | Everybody in the office has a number and is called by it. Alice takes 12, for the twelve hills. Oliver takes 361, so that he is one more than the most popular visitor of the house, and has three divisors. They follow 360 from counter to counter. Alice sees that all the clerks could read their answer from one line, 2 times 2 times 2 times 3 times 3 times 5. The seventh window is shut | but the first counter tries every number from 1 up, and the queue does not move |
-| Tuesday, day 30 | 5.2 Ask the Parts, Then Multiply | The visitor 5,036 is there for the first time and stops the queue. Oliver cuts the number into 2 and 2,518, asks these two and gets 8 divisors, but there are only 6. Alice cuts it into 4 and 1,259 and sees which parts may be asked alone. The queue is gone by noon | so lines 1 to 4 are filled in, and line 5 has two windows |
-| Wednesday, day 31 | 5.3 The Numbers That Are Their Own Sum | At the window for even numbers hang the pictures of 6, 28, 496 and 8,128. At the window for odd ones hangs an empty frame. Alice bets that odd numbers are always too small, and 945 is too large. Oliver finds the recipe behind the four pictures. Nobody finds an odd one, and they say so | so the clerk of the empty window trusts them and opens the archive |
-| Wednesday evening, day 31 | 5.4 Two Books, One Product | Two books are mixed divisor by divisor, and a third one comes out that was on the shelf already. The book of the sums is the lost book mixed with the book of ones | but nobody can take the ones out again, says Oliver, as nobody takes the sugar out of the tea |
-| Thursday, day 32 | 5.5 Plus, Minus, Nothing | The sixth counter is the book that takes the ones out. The own amount of 12 is 4,020. Alice tries it on a tray of cords with beads, and now she knows what the book counted | but a line can only be copied from a book that is on the shelf. The whole book is needed, a hundred pages |
-| Thursday evening, day 32 | 5.6 How Many Divisors on an Average Day | There is one bottle of ink, and it is enough for 500 lines. Alice guesses 1,200 lines. Oliver counts by rows and sees that the picture is its own mirror. Ten divisions, and it is 482 | so the ink is enough, and they need a quiet day to write |
-| Friday, day 33 | 5.7 What Happens in the Long Run | Only two visitors come, and everybody writes. Oliver works out the mean, 8.7 visitors on a day, and takes it for a promise. Alice reads the numbers on the tags. Each visitor comes in a circle of days, like a bell, and tomorrow there will be sixty | so the book must be ready tonight, and it is |
-| Saturday, day 34 | 5.8 Take Away Too Much, Give Some Back | The stamp comes down only when the day's account agrees. Three clerks have taken 372 cards out of a drawer that holds 360. Oliver and the clerk of the town hall from the City of Bridges give 120 back and take 12 away once more. The stamp comes down, the shutters go up, and the fourth bell is heard | but the floor on the stamp is not laid yet |
+| 5.1 Arithmetic functions | An arithmetic function gives one number for each positive integer. It is a question that one can ask each number | A function must have a formula | A hall with counters, and each counter has one question |
+| 5.1 | A divisor is a small packing from the suitcase, so τ(360) = 4 · 3 · 2 = 24 | One must try each number from 1 to 360 | Alice packs small bags from the suitcase of 12, and then of 360 |
+| 5.1 | The values jump. 360 has 24 divisors and 361 has 3 | A larger number has more divisors | Oliver bets on 361 |
+| 5.1 | Counters 2 and 3: the sum σ and the strangers φ | Coprime means that the numbers are prime | A ring of 12 lamps |
+| 5.1 | ω counts different primes, Ω counts all of them. They are equal exactly for squarefree numbers | The two counts are the same | Counter 4 has two bells |
+| 5.1 | μ is 1, −1 or 0. A prime that occurs twice gives 0. The box also names λ and Λ | A counter that says 0 is broken | The clerk with three stamps |
+| 5.2 Multiplicative functions | If two numbers have no common prime, each divisor of the product is one divisor of the first times one of the second, in one way only | Each cut of a number is allowed | Oliver cuts the queue with scissors, and 12 goes wrong as 2 · 6 |
+| 5.2 | Multiplicative: f(mn) = f(m)f(n) for coprime m and n. It is completely multiplicative if this holds for all m and n | The rule holds for all pairs | τ(4) is 3 and not 4 |
+| 5.2 | Such a function is known from its values at prime powers | One needs a formula for each n | 360 = 8 · 9 · 5 |
+| 5.2 | σ of a prime power: double the row and take it away | A long sum needs long work | 1 + 2 + 4 + 8 is one less than 16 |
+| 5.2 | The sum of a multiplicative function over the divisors is multiplicative | A sum destroys a product rule | The grid of 72, with margins |
+| 5.2 | The values of φ at the divisors of n add up to n | This is an accident of 12 | The rows of the grid |
+| 5.2 | ω adds instead of multiplying | All counters can be cut | A table with yes and no |
+| 5.3 Perfect numbers | Perfect, abundant and deficient: compare the number with the sum of its smaller divisors | Perfect means good | A pair of scales |
+| 5.3 | Four examples 6, 28, 496, 8128 suggest rules that are false | The fifth has five digits | Oliver's list on the wall |
+| 5.3 | Euclid: if 2^k − 1 is prime, then 2^(k−1)(2^k − 1) is perfect | Any 2^k − 1 is good | Two shelves of 28, and 120 is too heavy |
+| 5.3 | Euler: each even perfect number has this form | There may be another recipe | Two divisors already fill the pan |
+| 5.3 | If 2^k − 1 is prime, then k is prime. The other direction fails at 11 | A prime k is enough | A row of 6 ones, and 2047 = 23 · 89 |
+| 5.3 | Nobody knows an odd perfect number, and nobody knows if the even ones end | Odd numbers are too light. 945 is not | A window that has been cleaned for nothing |
+| 5.4 Dirichlet convolution | Mix two books along the pairs of divisors with product n | Multiply page n by page n | A strip of paper with the divisors of 12, folded |
+| 5.4 | τ, σ and id are mixtures of simpler books | Each book was made by its own clerk | The third book is on the shelf already |
+| 5.4 | The order does not matter, and brackets do not matter | One must keep the order | The strip is turned round. Triples with product 12 |
+| 5.4 | The functions 1, id and ε look useless | They can be thrown away | Thin books on the shelf |
+| 5.4 | The book ε changes nothing | It is an empty book | Oliver spends an hour with it and gets a copy |
+| 5.4 | A book has an inverse exactly when page 1 is not 0. Page after page follows | Mixing cannot be undone | Alice finds 1, −1, −1, 0, −1, 1 |
+| 5.4 | A mixture of multiplicative books is multiplicative, so test the prime powers only | One must test each page | The clerks stop at page 9 |
+| 5.5 Möbius inversion | The values of μ at the divisors of n add up to 0, except for n = 1 | Plus and minus never balance exactly | Pair each divisor without the prime 2 with the one with it |
+| 5.5 | Möbius inversion: from the book of sums back to the book | The old book is lost | The cat walks through the ink. Alice counts bead strings |
+| 5.5 | Why the 2 comes back: the strings of one colour were taken away twice | Take away each smaller amount once | Six beads, 64 − 8 − 4 + 2 = 54 |
+| 5.5 | Strings that do not repeat come in groups of n, which are rings | 2^n divided by n | Nine rings of six beads |
+| 5.5 | φ comes back out of n | φ needs its own theory | 12 − 6 − 4 + 2 = 4 |
+| 5.6 Averages | Change the order: ask each divisor how often it is used | Ask each number for its divisors | A box of 500 stamps for the numbers up to 100 |
+| 5.6 | D(x) counts lattice points under a hyperbola | A sum of a wild function has no shape | Stamps on squared paper |
+| 5.6 | The mirror: count half and correct the corner square | Half of the points is half of the work, and nothing is counted twice | Oliver is right about the mirror |
+| 5.6 | The mean is close to the logarithm, because of the harmonic sum | The mean grows as fast as the records | Steps under the curve 1/x |
+| 5.6 | The exact size of the error is an open problem | Everything about a mean is known | A note at the end |
+| 5.7 Limits | A calm mean says nothing about the next day | Tomorrow is like today | Two cups on day 5039 and sixty visitors on day 5040 |
+| 5.7 | The ratio D(x)/(x log x) goes to 1, but slowly. The difference goes to 2γ − 1, which stands only in the box | A limit is reached at some place | A table of days |
+| 5.7 | Euler's constant is the area between steps and curve | The area grows for ever | Triangles that all fit in one square |
+| 5.7 | The O notation: an error that stays below a fixed multiple. For D(x) and the error O(x) the multiple 1 is enough | O means equal | A fence |
+| 5.7 | Average order: the mean of many, and not the typical value | Most numbers are like the mean | More than half of the days are below the mean |
+| 5.7 | φ added up counts the pairs without a common divisor, so 63 pairs up to 10 come from 32 | φ is as wild as τ | An orchard, six by six and ten by ten |
+| 5.7 | The chance that two numbers are coprime goes to 6/π² | Nearly all pairs share something | An orchard seen from the corner |
+| 5.8 Inclusion and exclusion | Take away, give back, take away: each card counts once | Add the three heaps | Oliver takes 372 cards out of a drawer of 360 |
+| 5.8 | Why it is always exact: the subsets pair up | It works for three heaps only | A card in one, two or three hoops |
+| 5.8 | φ(n) is this count, and μ writes the signs | μ is a new trick | The products of the hoops are the squarefree divisors |
+| 5.8 | A square factor gives 0, because its multiples are counted by the prime already | The hoop for 4 is forgotten | A drawer with a hoop that changes nothing |
+| 5.8 | The same rule for each kind of order (Rota), in one line of the box | Divisors only | No scene |
+| 5.8 | All rings, also those that repeat: the mean of what each turn leaves unchanged | 2^n divided by n | Six rings of four beads |
 
-The batons are a queue (5.1), a form (5.2), a trusted word (5.3), a defeat (5.4), a line that must stand in a book (5.5), a bottle of ink (5.6), a tag with a number (5.7) and a stamp (5.8).
+## The scenes and the endings
 
-## Who finds what
-
-| Tale | Who finds the idea | Who is wrong |
-| --- | --- | --- |
-| 5.1 | Alice | Oliver, who thinks that one more than 360 must have more divisors |
-| 5.2 | Alice | Oliver, who cuts between two twos |
-| 5.3 | Oliver | Alice, who thinks that an odd number is always too small |
-| 5.4 | Oliver, who mixes, and Alice, who sees where the lost book must sit | Oliver again, who says that the mixing cannot be undone |
-| 5.5 | Alice | The sixth clerk, who thinks that the counter is good for nothing |
-| 5.6 | Oliver | Alice, who takes her own number for a usual one |
-| 5.7 | Alice | Oliver, who takes a mean for a promise |
-| 5.8 | Oliver, and Alice knows the signs | The three clerks, each of whom is right alone |
-
-## Things that must agree
-
-- Day 29 is a Monday. In this week the first hill rings on Monday, nobody on Tuesday, the second and the sixth on Wednesday, the first and the seventh on Thursday, the third on Friday and the fourth on Saturday. The bells ring at six in the evening. The fifth bell itself rang on Sunday, day 28, and does not ring in this week.
-- The office stands on the fifth hill. The shutters of the whole hill are closed against the sound of other hills. Each evening at six Alice puts her ear to a shutter and hears nothing. On Saturday the shutters go up.
-- The office has its own day book. Monday is office day 5,035, and Saturday is 5,040. A visitor with the number k comes on each k-th office day. So on Monday they are 1, 5, 19, 53, 95, 265, 1,007 and 5,035. On Tuesday 1, 2, 4, 1,259, 2,518 and 5,036. On Wednesday 1, 3, 23, 69, 73, 219, 1,679 and 5,037. On Thursday 1, 2, 11, 22, 229, 458, 2,519 and 5,038. On Friday 1 and 5,039. On Saturday 60 of them. Nobody says the rule before 5.7, but the tags are there to be read.
-- Alice, Oliver and the professor have a number for the week from the drum at the door. They do not count as visitors of the day book. Alice has 12 and Oliver has 361. The professor has 1,000 and reads the newspaper.
-- The visitor 360 is an old man with a waistcoat of 24 buttons. He should come on each 360th day. He comes each day, because at home nobody asks him anything. The day book counts him only on Saturday, because 360 goes into 5,040.
-- The visitor 1 is the tea girl. She comes each day and has counted each cup.
-- The registrar is the head of the office, a woman of about fifty in felt slippers. She whispers. She writes down nothing that is not in a book. Nobody in the house has a name, because everybody is called by the number or by the counter. So the chapter has no new names.
-- The counters: 1 how many divisors, 2 their sum, 3 how many strangers below, 4 how many different primes, 5 is it its own sum (two windows, even and odd), 6 plus, minus or nothing, 7 the own amount (shut).
-- The form of Alice, for 12: 6, 28, 4, 2, no, nothing, and 4,020.
-- For 360 the lines are 24, 1,170, 96, 3, no, nothing. Its own amount is not said, because the book has only a hundred pages.
-- The book of the sums has 100 pages and says 2, 4, 8, 16 and so on, always double. The own amounts begin 2, 2, 6, 12, 30, 54, 126, 240. They count the rows of n beads in two colours that are not a shorter row repeated. If one ties the ends together, n of them become the same ring, and there are 335 rings with 12 beads.
-- The whole book needs 482 lines, one for each divisor of each number up to 100. One bottle of ink is enough for 500.
-- The lost book was sold as waste paper at the spring cleaning. Edmund has made a tear-off calendar with a hundred days from it, and the amounts are on the back. In 5.1 one sees the calendar, in 5.8 somebody turns a sheet round.
-- The cups of tea up to and including Thursday are 43,714, on Friday 43,716 and on Saturday 43,776. Per day this is 8.68 and 8.69.
-- 5.8: 180 and 120 and 72 are 372. Given back are 60, 36 and 24. Taken away once more are 12. There are 96 cards left.
-- The stamp shows a floor of two squares side by side, a large one and a small one. The numbers of tiles are not said. The registrar only says that nobody may add them.
-- The deep bell strikes eight times, on Saturday evening after ten. Alice writes an 8. Nobody explains it.
+| Tale | Way in | Odd event | Last question |
+| --- | --- | --- | --- |
+| 5.1 | Numbers sit in a waiting room | Oliver bets on 361 | Must one ask the whole number? |
+| 5.2 | A queue that ends in the duck pond | Oliver and his scissors | Can a number be its own sum? |
+| 5.3 | A clean window at which nobody has ever stood | A wall list that is right four times and wrong the fifth time | Where do the books come from? |
+| 5.4 | The key to the book room | An hour of work with a book that changes nothing | Where have we seen 1, −1, −1, 0, −1, 1? |
+| 5.5 | The cat has walked through a book | Paws on page 6 | How much purple ink for the whole year? |
+| 5.6 | A box of 500 stamps | Oliver falls asleep at 17, and later he is right | What happens if one never stops? |
+| 5.7 | Tea for tomorrow | Two cups and sixty visitors | Who takes away too much? |
+| 5.8 | A parcel with three hoops | 372 cards out of 360 | The stamp comes down |
+| Workshop | The night shift | Thirty coins | Why can 13 tiles be laid as two squares, and 11 tiles never? |

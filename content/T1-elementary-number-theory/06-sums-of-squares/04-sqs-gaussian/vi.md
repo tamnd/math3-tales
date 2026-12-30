@@ -1,228 +1,196 @@
 ---
 title: Những con số có đường và ngõ
+form: 2
+quote: "Tôi đi khắp vùng đồi này đã ba mươi năm, chưa thấy ai ở trong một phép cộng."
+by: "Bác đưa thư, lúc trả lại gói quà"
 ---
 
-::: sofar
-**Chuyện đã qua.** Một xe gạch thành được hai mặt sàn vuông đúng khi mỗi số trong nó mà bớt từng bốn còn ba đều có bạn. Hôm qua Oliver và Alice tìm ra điều ấy, và mừng quá nên đọc to lên. Năm làng đứng bên hàng rào nghe thấy. Họ đã lấy gạch và đánh xe đi, làng Bảy, làng Mười Một, làng Mười Lăm, làng Hai Mươi Mốt và làng Hai Mươi Tám. Ngày mai một ông chủ lò sẽ nghiền số gạch ấy để rải đường. Hôm nay là thứ Năm, ngày 39.
+Gói quà bị trả về lần thứ ba, và lần này thì đã rỉ nước.
+
+Trong gói là một lọ keo dán gạch, quà sinh nhật bác Rennagrun gửi cho chị gái. Bà chị sống ở một ngôi làng mà chẳng ai có thì giờ nghĩ ra tên đường. Vì thế nhà nào cũng chỉ có số, và số nhà của bà được ghi trên nắp hộp: *2 + i*. Bác đưa thư đã thử cộng, đến chữ cái kia thì chịu. Phía dưới còn một dòng chữ nhỏ, và chính dòng ấy làm bác nổi giận: *Nếu tôi đi vắng, xin nhân với i.*
+
+"Lúc nào chị ấy cũng đi vắng," bác Rennagrun buồn rầu nói. "Chị ấy có ba người bạn nhận quà hộ."
+
+Cô bé Alice xoay gói quà cho keo chảy về phía bên kia. Một địa chỉ có dấu cộng ở giữa, đã thế lại còn phải đem nhân. Muốn giao được một lọ keo thì bác đưa thư phải biết tính với loại số nào?
+
+## Hai bước theo đường, một bước vào ngõ
+
+Ở làng ấy, cái giếng nằm chính giữa và mang số $0$. Đường chạy từ tây sang đông, ngõ chạy từ nam lên bắc. Từ giếng, ta đi theo đường qua mấy ngã tư, rồi rẽ lên ngõ qua mấy ngã tư nữa. Mỗi bước trong ngõ, dân làng viết một chữ $i$. Vậy $2+i$ nghĩa là hai bước theo đường và một bước lên ngõ. Đi ngược lại thì dùng dấu trừ.
+
+Một địa chỉ như thế, $a+bi$ với $a$ và $b$ nguyên, gọi là một **số nguyên Gauss**. Cộng nghĩa là đi tiếp. Còn dòng chữ nhỏ trên nắp hộp thì sao? Nhân với $i$ nghĩa là *quay một góc vuông* quanh giếng, về bên trái. Nhà $1$ ở ngoài đường quay đến nhà $i$ trong ngõ, khớp với $1\cdot i=i$. Nhà $i$ lại quay đến nhà $-1$.
+
+![Hình 1. Ngôi làng với cái giếng ở giữa. Mỗi lần nhân với i, bác đưa thư quay thêm một góc vuông, từ nhà bà chị đến nhà ba người bạn rồi trở về nhà bà.](figs/01-vi.svg)
+
+| Ngôi nhà | Quay thêm một góc vuông |
+|---|---|
+| $2+i$ | $(2+i)\cdot i=-1+2i$ |
+| $-1+2i$ | $(-1+2i)\cdot i=-2-i$ |
+| $-2-i$ | $(-2-i)\cdot i=1-2i$ |
+| $1-2i$ | $(1-2i)\cdot i=2+i$ |
+
+Quay hai lần thì được nửa vòng. Nửa vòng đưa $1$ đến $-1$. Vậy
+
+$$i\cdot i=-1$$
+
+Oliver từng nghe nói đây là một thứ ghê gớm lắm, một con số không hề tồn tại. Ở làng này, nó chỉ là chuyện quay người. Với một quy tắc ấy, ta nhân được hai địa chỉ bất kỳ, giống như nhân hai dấu ngoặc ở trường, và hễ gặp $i\cdot i$ thì viết $-1$:
+
+$$(2+i)(3+2i)=6+4i+3i+2\,i\cdot i=4+7i$$
+
+Bác đánh xe có cái bánh vênh từng dừng ở nhà ấy: ba lần bước tiến hai lệch một, rồi quay một góc vuông và đi thêm hai lần nữa. Vậy mỗi bước đi là một con số, còn chuyến xe là một phép nhân.
+
+## Xe tốt nào cũng có một địa chỉ
+
+Mỗi địa chỉ có một số nguyên bình thường đi kèm: bình phương khoảng cách từ nhà đến giếng. Theo định lý Pythagoras, số ấy là $a^2+b^2$. Người ta gọi đó là **chuẩn** của địa chỉ và viết $N(a+bi)$. Chuẩn của $2+i$ là $5$, chuẩn của $4+7i$ là $65$. Quy tắc nhân của truyện 6.3 giờ thành ra rất ngắn: *chuẩn của tích bằng tích các chuẩn.*
+
+Một xe gạch là xe tốt đúng khi số viên gạch là chuẩn của một địa chỉ nào đó. Vậy ai biết các địa chỉ tách thành thừa số ra sao thì cũng hiểu được các xe gạch.
+
+Và chúng tách ở những chỗ không ai ngờ. "Năm là số nguyên tố," Oliver nói. "Từ xưa đến nay năm vẫn là số nguyên tố." Ngoài đường thì đúng thế. Nhưng khi có thêm ngõ:
+
+$$(2+i)(2-i)=4-2i+2i-i\cdot i=4+1=5$$
+
+![Hình 2. Các bội của 2 + i là các góc của một lưới nghiêng. Mỗi viên gạch của lưới có diện tích 5. Nhà 5 nằm ở một góc lưới, còn nhà 3 thì không.](figs/02-vi.svg)
+
+Số nguyên tố nào cũng vỡ ra như vậy sao? Nếu $3$ là tích của hai địa chỉ thì hai chuẩn nhân với nhau được $N(3)=9$. Có một cách chẳng mất công gì là $1\cdot9$, gọi là cách phân tích *tầm thường*. Chuẩn bằng $1$ chỉ có ở bốn nhà sát giếng: $1$, $i$, $-1$ và $-i$. Chúng gọi là các **đơn vị**, và nhân với một đơn vị chỉ là quay người. Muốn làm vỡ số $3$ thật sự thì hai chuẩn phải là $3\cdot3$, mà $3$ không phải là tổng của hai bình phương. Vậy $3$ vẫn nguyên một khối.
+
+Một địa chỉ khác $0$, không phải đơn vị, và chỉ có cách phân tích tầm thường, gọi là một **số nguyên tố Gauss**. Một địa chỉ và ba địa chỉ có được bằng cách quay nó coi như một số nguyên tố ở bốn vị trí.
+
+| Số | Chuẩn | Trong làng |
+|---|---:|---|
+| $2$ | $4$ | $(1+i)(1-i)$, cùng một số nguyên tố hai lần, chỉ khác một lần quay |
+| $3$ | $9$ | vẫn nguyên |
+| $5$ | $25$ | $(2+i)(2-i)$ |
+| $7$ | $49$ | vẫn nguyên |
+| $13$ | $169$ | $(3+2i)(3-2i)$ |
+
+## Số dư không bao giờ ở xa
+
+Đến đây ta mới chỉ viết lại chuyện cũ bằng chữ mới. Muốn tiến thêm, ta phải biết một điều: một số có nhất định vỡ ra đúng những mảnh ấy không? Nếu $5$ còn vỡ được thành những số nguyên tố khác hẳn, thì từ các mảnh ta chẳng kết luận được gì. Ngoài đường, mỗi số chỉ có một cách phân tích ra thừa số nguyên tố. Lý do nằm ở Chương 1: ta chia được với số dư nhỏ hơn số chia, từ đó có thuật toán Euclid, rồi có mọi thứ còn lại.
+
+Vậy có chia được $5+3i$ cho $2+i$ và lấy số dư không? Các bội của $2+i$ là các góc của lưới nghiêng. Nhà $5+3i$ không nằm ở góc nào, nhưng nằm trong một viên gạch nào đó, mà viên gạch thì có bốn góc. Hãy lấy góc gần nhất. Đó là $6+3i=3\,(2+i)$, và đoạn từ góc ấy đến nhà là số dư $-1$:
+
+$$5+3i=3\,(2+i)+(-1)$$
+
+![Hình 3. Nhà 5 + 3i trong lưới nghiêng. Góc gần nhất là 6 + 3i. Chỗ bất lợi nhất trong một viên gạch là chính giữa.](figs/03-vi.svg)
+
+Góc gần nhất có thể ở xa đến đâu? Chỗ bất lợi nhất là chính giữa viên gạch. Từ đó đến góc nào cũng bằng nửa đường chéo. Nếu cạnh là $s$ thì bình phương của nửa đường chéo là $\left(\tfrac s2\right)^2+\left(\tfrac s2\right)^2=\tfrac{s^2}2$. Vậy chuẩn của số dư nhiều nhất bằng nửa chuẩn của số chia. Thuật toán Euclid chỉ cần có thế. Chia, lấy số dư làm số chia mới, rồi chia tiếp. Các chuẩn là những số nguyên không âm và mỗi lần một nhỏ đi, nên phải có lúc dừng, và số chia cuối cùng là ước chung lớn nhất.
+
+Phần còn lại giống như ở Chương 1. Hãy xem với số cụ thể. Giả sử số nguyên tố $2+i$ là ước của tích $3B$, còn $B$ là một địa chỉ ta chưa biết. Chia $3$ cho $2+i$:
+
+$$3=(1-i)(2+i)+i$$
+
+Số dư là $i$, một đơn vị. Nhân cả hai vế với $B$ rồi chuyển một số hạng sang vế kia:
+
+$$i\,B=3B-(1-i)(2+i)B$$
+
+Cả hai số hạng bên phải đều là bội của $2+i$. Vậy $iB$ cũng thế, mà $B$ chỉ là $iB$ quay đi. Số nguyên tố $2+i$ là ước của $B$.
+
+Với số nguyên tố Gauss nào và địa chỉ nào không chia hết cho nó thì cũng vậy. Hai số ấy chỉ có ước chung là các đơn vị, nên thuật toán Euclid kết thúc ở một đơn vị, có khi phải qua nhiều bước hơn. *Số nguyên tố là ước của một tích thì là ước của một trong các thừa số.* Vậy nếu một số có hai cách phân tích thì mỗi số nguyên tố của cách này là ước của một số nguyên tố trong cách kia, tức là chính số ấy, có thể đã quay đi. Ta giản ước từng đôi một cho đến hết. Vậy chỉ có một cách phân tích, nếu không kể thứ tự và các lần quay.
+
+## Ngôi làng có những ô dài
+
+Chẳng phải ở đâu cũng thế sao? Sau quả đồi có một ngôi làng mà ngõ dài hơn. Ở đó một bước trong ngõ là $w$, với $w\cdot w=-5$. Địa chỉ $a+bw$ có chuẩn $a^2+5b^2$, chuẩn của tích vẫn bằng tích các chuẩn, tính ra y như trước, thế nhưng hãy nhìn nhà số $6$:
+
+$$6=2\cdot3=(1+w)(1-w)$$
+
+Bốn thừa số có chuẩn $4$, $9$, $6$ và $6$, và $4\cdot9=6\cdot6$. Muốn làm vỡ một trong bốn số ấy thì cần một số có chuẩn $2$ hoặc $3$, mà $a^2+5b^2$ không bao giờ bằng $2$ hay $3$. Vậy không số nào vỡ. Ở đó chỉ có hai đơn vị là $1$ và $-1$, nên $1+w$ cũng chẳng phải là $2$ hay $3$ được quay đi. Nhà số $6$ có hai cách phân tích không chung nhau một thừa số nào.
+
+![Hình 4. Các góc là những bội của 2, và mỗi hình tròn có bán kính 2. Ở làng có ô vuông, các hình tròn phủ kín mọi chỗ. Với ô dài thì ở giữa còn hở, và 1 + w nằm đúng chỗ hở ấy.](figs/04-vi.svg)
+
+Hỏng ở đâu? Hãy thử chia $1+w$ cho $2$. Các bội của $2$ lại là các góc, và $1+w$ nằm chính giữa bốn góc $0$, $2$, $2w$ và $2+2w$. Tính từ góc nào thì số dư cũng có chuẩn $1+5=6$, mà số chia $2$ chỉ có chuẩn $4$. Không có số dư nào nhỏ hơn số chia, nên thuật toán Euclid không đi tiếp được. Với ô vuông thì chuyện ấy không bao giờ xảy ra.
+
+## Số mười ba gặp một tích
+
+Bây giờ đến phần thưởng. Lấy một số nguyên tố $p$ chia cho $4$ dư $1$. Từ Chương 3 ta biết có một số $a$ sao cho $p$ là ước của $a^2+1$. Với $13$ thì $a=5$, vì $26=2\cdot13$. Ở làng này, đó là một tích:
+
+$$26=5^2+1=(5+i)(5-i)$$
+
+Số $13$ có phải là số nguyên tố Gauss không? Nếu phải thì $13$ là ước của một trong hai thừa số. Nhưng bội của $13$ có cả hai tọa độ đều là bội của $13$, mà trong $5+i$ và $5-i$ thì số bước trong ngõ là $1$ và $-1$. Vậy $13$ là ước của tích mà không phải là ước của thừa số nào. Số $13$ không phải là số nguyên tố Gauss, và vỡ thành hai mảnh, không mảnh nào là đơn vị. Chuẩn của hai mảnh nhân với nhau được $169$, nên mỗi mảnh có chuẩn $13$. Một mảnh $x+yi$ có chuẩn $13$ chính là hai sàn: $x^2+y^2=13$.
+
+Số mười ba chỉ là một ví dụ. *Mỗi số nguyên tố dư $1$ là tổng của hai bình phương.* Đây là chứng minh thứ ba trong chương, sau những chiếc ghế và những cối xay gió.
+
+Từ đó cũng có danh sách đầy đủ các số nguyên tố Gauss: $1+i$, các số nguyên tố dư $3$, và với mỗi số nguyên tố dư $1$ thì có hai địa chỉ $x+yi$ và $x-yi$, tất cả đều kèm theo các lần quay.
+
+![Hình 5. 316 số nguyên tố Gauss có chuẩn nhỏ hơn 400. Trên con đường và con ngõ đi qua giếng chỉ có những số nguyên tố dư 3, màu cam.](figs/05-vi.svg)
+
+Chứng minh này còn chỉ cho ta chỗ cần tìm. Mảnh chung của $13$ và $5+i$ là ước chung lớn nhất của hai số ấy, và thuật toán Euclid tìm ra rất nhanh. Lấy số nguyên tố $1069$, một ước của $249^2+1$. (Lũy thừa $2^{267}$ có số dư $820$, với $267$ là một phần tư của $1068$, và $249=1069-820$. Cách tính này có ở phần bí mật bên dưới.)
+
+| Chia | cho | Số dư | Chuẩn của số dư |
+|---|---|---|---:|
+| $1069$ | $249+i$ | $73-4i$ | $5345$ |
+| $249+i$ | $73-4i$ | $30+13i$ | $1069$ |
+| $73-4i$ | $30+13i$ | $0$ | $0$ |
+
+Vậy $1069=30^2+13^2$, chỉ sau ba phép chia. Vì mỗi lần chuẩn giảm ít nhất một nửa, một số nguyên tố có một trăm chữ số cũng chỉ cần vài trăm phép chia.
+
+Và cách đếm ở truyện 6.3 cuối cùng cũng có lý do. Vì sao trên đường tròn của $65$ có mười sáu điểm? Một địa chỉ có chuẩn $65$ gồm một mảnh của $5$ và một mảnh của $13$. Mỗi bên có hai cách chọn, rồi có bốn lần quay.
+
+![Hình 6. Từ mỗi số nguyên tố ta chọn một mảnh. Được bốn địa chỉ có chuẩn 65, và mỗi địa chỉ có bốn vị trí.](figs/06-vi.svg)
+
+$2\cdot2\cdot4=16$. Vì cách phân tích là duy nhất nên hai cách chọn khác nhau không bao giờ cho cùng một ngôi nhà.
+
+## Con đường đã đi
+
+![Hình 7. Viên gạch vuông làm cho số dư nhỏ, và từ đó có mọi thứ còn lại.](figs/07-vi.svg)
+
+Bác đưa thư mang gói quà đi lần thứ tư. Ở nhà $2+i$ không ai ra mở cửa. Bác nhân với $i$, hết sức cẩn thận, môi mấp máy, và ở nhà $-1+2i$ có một bà bạn nhận hộ phần keo còn lại. Trên đường về bác ngâm nga mấy câu, và Alice chép lại:
+
+::: {.verse}
+**Bác đưa thư quay**
+
+| Kìa nhà số một bên đường,
+| Quay sang một góc, gặp tường nhà i.
+| Quay thêm góc nữa, tức thì
+| Ta về âm một, đúng y nửa vòng.
+|
+| Số năm trước vẫn một lòng,
+| Rẽ vào ngõ hẹp, hai dòng tách đôi.
+| Số ba cài cửa mà ngồi,
+| Vẫn nguyên như thuở núi đồi mới sinh.
 :::
 
-"Bảy," Oliver nói. "Làng Bảy thì phải ở nhà số bảy. Còn ở đâu được nữa?"
-
-Họ đứng ở quảng trường chợ, cạnh cái giếng, và trước mặt họ là một thành phố do ai đó xây bằng thước kẻ. Từ giếng, các con đường chạy đi thẳng tắp, và các con ngõ cắt ngang, cũng thẳng tắp. Không ở đâu có lấy một khúc quanh. Con mèo ngồi xuống nhìn, vẻ không ưa. Ông Rennagrun cũng đi theo, đội cái mũ đẹp hơn, và ông xin lỗi cái giếng vì đã trót tựa vào nó.
-
-Ý của Oliver không phải là dở. Thành phố này có một tục lệ cũ. Hễ cả một làng đến ở trọ thì họ ngủ trong ngôi nhà mang con số của làng mình. Làng Mười ngủ ở nhà số mười, làng Mười Bảy ngủ ở nhà số mười bảy. Thế là Oliver chạy đi. Cậu tìm được một nhà số 5, đấy là hiệu bánh mì. Cậu tìm được nhà số 8, và ngay sát đấy, quanh góc phố, là nhà số 9. Cậu quay lại, đi dọc phía bên kia, và lại gặp nhà số 8.
-
-"Không có số bảy," cậu nói, thở không ra hơi. "Hết năm là đến tám! Mà đằng kia lại có *thêm* một nhà số năm nữa!"
-
-"Có tám nhà số năm," một giọng nói cất lên.
-
-Đấy là ông đưa thư. Ông vừa dài vừa gầy, ngồi trên một con ngựa vừa lùn vừa béo. "Tám nhà số năm, tám nhà số mười, bốn nhà số chín," ông nói. "Và không có số bảy. Cũng không có số ba. Không có sáu, không có mười một. Tôi đưa thư ở đây hai mươi sáu năm rồi, và tôi nói cho các cháu biết: người đánh số thành phố này là người không phải đi đưa thư."
-
-## Nhà cửa ở đây đánh số thế nào
-
-Ông chỉ cho họ cách đánh số. Bạn đứng ở giếng, giếng là số không. Bạn đếm xem phải đi dọc qua mấy đường, rồi đi ngang qua mấy ngõ. Số thứ nhất nhân với chính nó, số thứ hai nhân với chính nó, cộng cả hai lại, và đấy là con số sơn trên cửa.
-
-"Dọc hai, ngang một," Alice nói. "Bốn với một. Năm."
-
-"Mà dọc một, ngang hai," ông đưa thư nói. "Cũng là năm. Phía bên kia giếng cũng thế, và đằng sau giếng cũng thế. Thành ra tôi có tám nhà số năm, và tôi đưa thư cho nhà nào trông có vẻ đang đợi."
-
-Oliver đứng sững. "Bình phương," cậu nói chậm rãi. "Một hình vuông và một hình vuông nữa. Đấy là những cái sàn của mình! Mỗi ngôi nhà là một xe gạch." Cậu nhìn dọc phố chính, rồi nhìn ngược lại. "Cho nên mới không có số bảy. Không có mười một, không có mười lăm..."
-
-"Thế thì họ ở đâu?" Alice hỏi.
-
-Không ai biết. Đêm qua ông đưa thư có thấy mấy cỗ xe, nhưng lúc ấy ông đang mặc áo ngủ. "Đi đưa thư tôi sẽ hỏi cho," ông nói. "Các cháu đi cùng cũng được. Tôi đi hơi lâu hơn người khác, tại cô ả này."
-
-Ông nói con ngựa.
-
-![Hình 1. Thành phố với cái giếng ở giữa. Dọc hai, ngang một là nhà số 5. Có tám nhà như thế, và không có nhà nào số 7.](figs/1-town.svg)
-
-## Con ngựa đi chéo
-
-Con ngựa chỉ biết đúng một kiểu đi. Nó đi thẳng hai ô phố rồi sang trái một ô, và thế là một bước. Có thể cho nó quay một góc vuông sang trái hoặc sang phải, và từ đấy nó lại đi như thế: thẳng hai, trái một. Ngoài ra nó không biết gì khác. Nó học kiểu ấy từ hồi còn non, và chưa ai có thì giờ dạy nó kiểu nào khác.
-
-"Thế thì nó bỏ sót một nửa số nhà," Oliver nói.
-
-"Cứ năm nhà nó bỏ bốn," ông đưa thư nói. "Mấy nhà ấy tôi đi bộ."
-
-Alice đi bên cạnh con ngựa, cầm sổ và ghi lại những chỗ nó dừng. Đầu tiên là một nhà số năm. Sau hai bước là nhà số hai mươi. Nó quay sang trái, bước một bước, và đấy là nhà hai mươi lăm. Ở mỗi chỗ dừng cô vẽ một cái móng ngựa nhỏ. Khi kín nửa trang, cô đưa quyển sổ ra xa và nheo một mắt.
-
-"Lại là thành phố này," cô nói. "Chỉ to hơn, và như bị ai xô nghiêng đi. Mỗi bước của nó là một ô phố mới! Nếu em đi *hai* bước của nó về phía trước rồi một bước sang trái thì em ở..." Cô đếm. "Ở chỗ ba và bốn. Tức là hai mươi lăm. Năm lần năm. Còn ba bước về phía trước, hai bước sang trái thì là nhà mười ba, nếu chân nó là chân thường. Mà với chân nó thì là..."
-
-"Sáu mươi lăm," ông đưa thư nói, chẳng cần nhìn. "Nhà ông nha sĩ."
-
-"Năm lần mười ba," Oliver nói.
-
-Hai anh em nhìn nhau. Hôm qua việc này tốn của họ nửa buổi sáng, một trận cãi nhau và bốn hình vuông trên cỏ.
-
-"Tốt nhân tốt thì ra tốt," Alice nói. "Đúng là phải thế! Một số là *bước chân*, số kia là *đường đi*. Mình đi con đường của số mười ba bằng chân của số năm."
-
-## Số năm trên phố chính
-
-Nhưng chuyện khiến Alice về sau vẽ kín ba trang móng ngựa lại xảy ra trước cửa hiệu bánh mì, và nó xảy ra vì ông đưa thư muốn mua một cái bánh.
-
-Cửa hàng thứ hai của hiệu bánh nằm trên phố chính, cách giếng đúng năm ô phố. "Nó không đến được đâu," Oliver nói. "Hai với một, hai với một. Lúc nào nó cũng lệch sang bên." Trên một con phố thì đi năm ô là đi năm lần một ô. Không có cách chia nào khác, vì năm không chia được, điều ấy đứa trẻ nào cũng biết.
-
-Ông đưa thư tặc lưỡi. Con ngựa bước một bước, rồi bước nữa. Bây giờ nó ở chỗ dọc bốn, ngang hai. Rồi ông giật dây cương bên phải. Con ngựa quay một góc vuông sang phải và từ đó bước một bước.
-
-Bạn nghĩ một chút rồi hãy đọc tiếp: bây giờ nó ở đâu? Thẳng hai ô bây giờ là *xuống* hai ô, còn sang trái một ô là đi *dọc* thêm một ô.
-
-Nó đứng ngay trước cửa hiệu bánh mì và ăn chậu hoa phong lữ của ông chủ.
-
-![Hình 2. Hai bước, quay phải một góc vuông, rồi thêm một bước. Con ngựa đi chéo đến đúng ô thứ năm trên phố chính.](figs/2-five.svg)
-
-"Nó chia được số năm rồi," Alice nói.
-
-"Năm có chia được đâu," Oliver nói.
-
-"Trên *phố* thì không. Nhưng quanh con phố còn cả một thành phố! Năm là ba bước của nó, hai bước hướng này, một bước hướng kia. Nó đo hết mà không thừa gì." Cô đã lại vẽ. "Con ngựa nào đi ba với hai thì đến được mười ba. Ba bước, quay phải, hai bước. Con đi bốn với một thì đến mười bảy. Lúc nào cũng là con số trên cửa ngôi nhà đầu tiên. Ngựa bước một bước đến nhà mười ba thì nó về lại phố chính ở ô thứ mười ba."
-
-"Thế con ngựa nào đến được số ba?" Oliver hỏi.
-
-Họ thử. Con ngựa đi một với một thì đến hai, rồi đến bốn. Nó nhảy qua số ba. Con đi hai với một cũng nhảy qua. Con ngựa nào cũng cần một ngôi nhà đầu tiên, và muốn đến ô thứ ba thì ngôi nhà ấy phải là nhà số ba.
-
-"Làm gì có," ông đưa thư nói. "Có thì tôi đã biết."
-
-"Vậy thì không ai chia được số ba," Alice nói. "Đi thẳng cũng không, đi chéo cũng không. Số bảy cũng thế." Cô ngẫm nghĩ. "Số năm chỉ *trông như* không chia được thôi. Số ba thì không chia được thật."
-
-## Quay đầu
-
-Nãy giờ giáo sư vẫn chắp tay sau lưng đi phía sau. Bây giờ ông xin phép ông đưa thư, nắm dây cương và cho con ngựa quay một góc vuông sang trái. Rồi ông làm lại lần nữa.
-
-"Ông vừa làm gì?" ông hỏi.
-
-"Ông cho nó quay đầu lại ạ," Oliver nói.
-
-"Ông làm hai lần cùng một việc, mà kết quả lại là điều ngược lại. Đi tới thành đi lui. Một thành trừ một." Ông vỗ vỗ cổ con ngựa. "Ba trăm năm người ta đi tìm một số mà nhân với chính nó thì ra trừ một. Họ tìm trên phố chính, phía trước giếng rồi phía sau giếng. Tìm không ra thì họ bảo là không thể có. Nó đứng ở con ngõ đầu tiên bên trái."
-
-"*Số i* là thế ạ?" Oliver hỏi. Ở trường cậu đã nghe nói đến nó, và từ đấy đến giờ cậu vẫn sợ nó.
-
-"Nó là một phần tư vòng quay," giáo sư nói. "Muốn sợ thì cứ sợ. Nhưng con ngựa có sợ đâu."
-
-::: {.play #slanting-horse}
-![](figs/play-still.svg)
-
-**Con ngựa đi chéo.** Bạn chọn một con ngựa và dắt nó đi khắp thành phố bằng những bước chân và những lần quay góc vuông. Đến ô thứ mấy thì nó về lại phố chính lần đầu tiên? Bạn thử với con số ba trước, con này đi thẳng, rồi thử con đi 2 với 1. Số của những ngôi nhà nó dừng lại có gì chung? Nếu chơi trên giấy, bạn chỉ cần giấy kẻ ô, một cái bút chì và quy tắc "thẳng hai, trái một".
-:::
-
-## Nhà số không
-
-Đi hết vòng mà túi thư chưa rỗng. Dưới đáy còn một tập thư buộc dây.
-
-"Chỗ này gửi cho nhà số ba," ông đưa thư nói, "nhà số sáu, và cả một đống cho nhà số bảy. Trên phong bì thì người ta viết gì chẳng được. Không có nhà ấy thì thư quay về giếng. Quy định thế. *Cái gì không giao được thì đưa về số không.*"
-
-Oliver nhìn Alice.
-
-"Thế *người* mà không giao được thì sao ạ?" cô hỏi.
-
-Khi họ về đến quảng trường chợ thì trời đã chiều tối, và các cửa hàng đang đóng cửa chớp. Sau cái giếng, ở phía không ai đi vào, có năm cỗ xe đứng đó. Các ông chủ quán trọ đều lịch sự. Ông nào cũng hỏi con số, nhìn lên bảng treo chìa khóa, rồi lấy làm tiếc. Thế là làng Bảy, làng Mười Một, làng Mười Lăm, làng Hai Mươi Mốt và làng Hai Mươi Tám đã ngủ ở nhà số không, dưới gầm xe của mình. Gạch của họ xếp thành năm chồng ngay ngắn trước một cái cổng, và trên cổng viết: *Lò nung. Mở cửa thứ Sáu, 8 giờ.*
-
-![Hình 3. Nhà số không. Những ai không có nhà thì ở cả đây.](figs/3-well.svg)
-
-Mở đầu một câu chuyện như thế không dễ. Oliver nhìn xuống giày của mình.
-
-"Chúng em đến vì chuyện hôm qua reo to quá," Alice nói. "Thế là không hay. Điều ấy thì đúng, nhưng reo lên thì không hay."
-
-"Nghe cũng hay mà," cô bé hôm qua ngồi trên cỗ xe cuối cùng nói. Cô chừng chín tuổi, đang ăn một quả táo, ăn cả lõi. "Bọn em nghe hết. Cả chỗ gạch to nữa. Cả đêm em thử với số bảy. Các anh chị nói đúng." Cô nhai. "Chỉ có một chỗ em không hiểu."
-
-"Chỗ nào?"
-
-"Sao lại hai?"
-
-"Vì là hình vuông," Oliver nói. "Nếu em lấy bảy bớt một thì..."
-
-"Không," cô bé nói. "Em hỏi là sao lại phải *hai* cái sàn cơ."
-
-"Một cái cho người nhảy," ông Rennagrun nói, "một cái cho ban nhạc. Xưa nay vẫn..."
-
-Rồi ông không nói tiếp. Đâu đó sau dãy đồi quả chuông thứ hai kêu, và chen vào giữa là quả chuông thứ năm. Tất cả nhìn ông, năm làng, hai đứa trẻ, một ông đưa thư và một con ngựa. Ông mở miệng rồi lại ngậm vào. Nhìn thì biết ông đang đi ngược lại trong đầu, qua cha ông, qua cha của cha ông, tìm xem có ai từng nói lý do hay chưa.
-
-"Xin lỗi," cuối cùng ông nói. "Tôi không biết."
+Chỉ có bác Rennagrun là chưa yên lòng. Những số nguyên tố vẫn nguyên một khối, bác nói, đúng là những số nguyên tố xấu của bác. Làng bảy người lại viết thư, lần này gửi kèm một chiếc bánh. Chẳng có con đường hay con ngõ nào xếp nổi bảy người lên hai sàn vuông. Chẳng lẽ bác không giúp được gì cho họ sao?
 
 ## Bí mật toán học
 
-Một chỗ trong thành phố là một cặp số nguyên $a$ và $b$, và người ta viết nó là $a+bi$. Đó là một *số nguyên Gauss*. Quay một góc vuông sang trái thì $1$ thành $i$, còn $i$ thành $-1$. Vậy $i^2=-1$, và với quy tắc ấy ta nhân được:
+> **Định nghĩa.** **Số nguyên Gauss** là các số $a+bi$ với $a,b\in\mathbb Z$ và $i^2=-1$. **Chuẩn** là $N(a+bi)=(a+bi)(a-bi)=a^2+b^2$, và $N(\alpha\beta)=N(\alpha)N(\beta)$. Các **đơn vị** là $1,i,-1,-i$.
+>
+> **Phép chia có dư.** Với mọi $\alpha$ và $\beta\ne0$ tồn tại $\kappa$ và $\rho$ sao cho $\alpha=\kappa\beta+\rho$ và $N(\rho)\le\tfrac12N(\beta)$. Vì vậy mỗi số nguyên Gauss khác $0$ và không phải đơn vị là tích của những số nguyên tố Gauss, và cách phân tích là duy nhất nếu không kể thứ tự và các đơn vị.
+>
+> **Định lý (các số nguyên tố Gauss).** Không kể các đơn vị, chúng gồm $1+i$, các số nguyên tố $q\equiv3\pmod4$, và với mỗi số nguyên tố $p=a^2+b^2\equiv1\pmod4$ thì có hai số $a+bi$ và $a-bi$.
+>
+> **Cách tính.** Với số nguyên tố $p\equiv1\pmod4$, lấy một số $c$ không phải là thặng dư bậc hai modulo $p$, và gọi $a$ là số dư của $c^{(p-1)/4}$. Khi đó $p$ là ước của $a^2+1$, và một ước chung lớn nhất $x+yi$ của $p$ và $a+i$ cho $p=x^2+y^2$.
 
-$$(2+i)(3+2i)=6+4i+3i+2i^2=4+7i.$$
+Cách đọc các ký hiệu: $a,b\in\mathbb Z$ nghĩa là $a$ và $b$ là các số nguyên. Các chữ Hy Lạp $\alpha$, $\beta$, $\kappa$ và $\rho$ (đọc là an-pha, bê-ta, cáp-pa và rô) là tên của các địa chỉ. Thặng dư bậc hai là số dư của một số chính phương, như ở Chương 3.
 
-Đó là con đường của số 13 đi bằng chân của số 5. Con số trên cửa là *chuẩn*, $N(a+bi)=a^2+b^2$, và **chuẩn thì nhân với nhau**: $5\cdot13=65=4^2+7^2$. Đây lại là đẳng thức của truyện 6.3, nhưng giờ ta thấy được nó là gì: hai đường đi, đường này đi bằng bước của đường kia.
+Vì sao danh sách ấy đầy đủ? Một số nguyên tố Gauss $a+bi$ là ước của $(a+bi)(a-bi)=a^2+b^2$, một số nguyên bình thường, nên nó là ước của một trong các ước nguyên tố của số ấy. Vậy mọi số nguyên tố Gauss đều nằm trong các số nguyên tố quen thuộc, mà ta đã thấy các số ấy vỡ ra sao. Công thức của $r_2(n)$ có được giống như với $65$. Nếu số nguyên tố $p\equiv1$ có số mũ $e$ trong $n$ thì có $e+1$ cách chọn: lấy $0,1,\dots,e$ mảnh $a+bi$, còn lại là $a-bi$. Với các số nguyên tố dư $3$ và số $2$ thì không có gì để chọn. Vậy $r_2(n)$ bằng $4$ lần tích của mọi số $e+1$, nếu $n$ là xe tốt. Hiệu $d_1(n)-d_3(n)$ cũng bằng tích ấy, vì các ước chứa số nguyên tố dư $3$ triệt tiêu lẫn nhau.
 
-Đường đến hiệu bánh mì là $2(2+i)-i(2+i)=(2-i)(2+i)=5$. Vậy trong thành phố này 5 không phải là số nguyên tố, nó có một ước nằm chéo. Nói chung $(a-bi)(a+bi)=a^2+b^2$. Nếu số nguyên tố $q$ chia 4 dư 3 thì không có nhà số $q$, nên nó chỉ có ước là chính nó, là số một, và những lần quay góc vuông của chúng. Các số nguyên tố của thành phố là
+## Sổ tay của Alice
 
-- $1+i$, ở nhà số 2,
-- các số nguyên tố $3,7,11,19,\dots$ chia 4 dư 3, nằm trên phố chính,
-- và hai số cho mỗi số nguyên tố dư 1, chẳng hạn $2+i$ và $2-i$ cho số 5,
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Số nguyên Gauss $a+bi$ | Đi theo đường rồi rẽ lên ngõ | Biến một điểm thành một con số |
+| $i\cdot i=-1$ | Hai lần quay một góc vuông | Nhân các địa chỉ |
+| Chuẩn $a^2+b^2$ | Bình phương quãng đường tới giếng | Nhìn xe gạch như một tích |
+| Phép chia có dư | Góc gần nhất của viên gạch nghiêng | Làm cho cách phân tích là duy nhất |
+| Hai cách phân tích số $6$ | Chỗ hở trong ô dài | Biết rằng tính duy nhất cần được chứng minh |
+| $p$ là ước của $(a+i)(a-i)$ | Số mười ba tách ra | Chứng minh định lý Fermat và tìm hai bình phương |
 
-cùng với tất cả những số ấy sau khi quay các góc vuông. Mọi chỗ trong thành phố đều phân tích được thành những số nguyên tố như thế, và chỉ theo một cách, nếu không kể các lần quay. Được như vậy là vì ở đây cũng có phép chia có dư. Bạn đặt cái lưới của con ngựa lên thành phố. Từ ngôi nhà nào đến nút lưới gần nhất cũng ngắn hơn một bước của con ngựa, nên phần dư nhỏ hơn số chia.
+## Thử nghĩ xem
 
-Và ta tính được bằng nó. Ở truyện 6.1 ta có $5\cdot5+1=26$, chia hết cho 13. Bạn lấy 13 và $5+i$, rồi tìm ước chung lớn nhất như với số nguyên:
+1. Hãy phân tích $3+4i$ thành các số nguyên tố Gauss. Chuẩn của số ấy cho biết phải tìm ở đâu.
+2. Hai số $2+i$ và $1+2i$ cùng có chuẩn $5$. Đó có phải là cùng một số nguyên tố ở hai vị trí không?
+3. Vì sao đường tròn của $25$ có đúng $12$ điểm mà không phải $16$ như của $65$?
 
-$$13=3\,(5+i)+(-2-3i),\qquad 5+i=(-1+i)(-2-3i).$$
-
-Sau hai dòng thì không còn dư nữa. Kết quả là $-2-3i$, và $13=2^2+3^2$. Với số có một trăm chữ số thì cách này vẫn nhanh. Những cối xay gió chỉ nói rằng có hai mặt sàn. Con ngựa này đi đến tận nơi.
-
-## Thử tại nhà: đi chéo
-
-Bạn ra một chỗ lát đá vuông và đi như con ngựa: thẳng hai, trái một. Bạn quay thế nào cũng được, miễn là quay góc vuông. Mỗi viên đá bạn dừng lại, bạn đặt lên đó một hòn sỏi. Một lúc sau sẽ hiện ra một cái lưới những hình vuông nằm nghiêng, và trong mỗi hình có số viên đá đúng bằng con số của con ngựa. Nếu có ai hỏi bạn đang làm gì, thì bạn đang chia cho $2+i$.
-
-## Câu đố
-
-1. Từ 20 đến 30, thành phố có những số nhà nào?
-2. Một con ngựa đi thẳng bốn, trái một. Nó về lại phố chính lần đầu tiên bằng cách nào, và ở đâu?
-3. Bạn đến đâu nếu đi con đường "thẳng hai, trái một" bằng chân của chính con ngựa ấy? Người quen cũ nào đứng ở cửa?
-
-::: answers
-**1.** 20, 25, 26 và 29. **2.** Bằng bốn bước, quay phải một góc vuông rồi một bước. Đó là ô thứ 17. **3.** $(2+i)^2=3+4i$, nhà số 25. Đó là tam giác có các cạnh 3, 4 và 5.
+::: {.answers}
+**Lời giải.** 1. Chuẩn là $25=5\cdot5$, nên có hai mảnh chuẩn $5$. Thử $(2+i)(2+i)=4+4i-1=3+4i$. Đó là một bình phương. 2. Không. Quay $2+i$ ta được $-1+2i$, $-2-i$ và $1-2i$, không có $1+2i$. Nhưng $1+2i$ là mảnh kia được quay đi: $(2-i)\cdot i=1+2i$. 3. Cả hai mảnh đều lấy từ số nguyên tố $5$, và thứ tự không quan trọng. Vậy có ba cách chọn: hai lần $2+i$, mỗi loại một lần, hoặc hai lần $2-i$. Chúng cho $3+4i$, $5$ và $3-4i$, và mỗi số có bốn lần quay.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Không thành phố thật nào có tám cánh cửa cùng một số, và ông đưa thư nào cũng không chịu nổi điều ấy đến hai mươi sáu năm. Cũng không có con ngựa nào đi như thế. Nhưng trong bàn cờ thì có: quân mã đi thẳng hai ô rồi sang bên một ô. Có điều quân mã mỗi bước được chọn sang bên nào cũng được, nên nó đến được mọi ô.
+**Một cái tên dở.** Năm 1832, Carl Friedrich Gauss viết về những con số này và phàn nàn về tên gọi của chúng. Ông cho rằng đề tài này bị "một màn tối bí ẩn" bao quanh, phần lớn là do cách ký hiệu không khéo. Giá như người ta gọi $1$, $-1$ và căn bậc hai của $-1$ là đơn vị *thuận*, *nghịch* và *ngang*, thay vì dương, âm và ảo (thậm chí là không thể có), thì đã chẳng có gì tối tăm như thế. Ngang tức là sang bên cạnh. Vậy là ông đã nhìn thấy con ngõ. Nhưng thiên hạ vẫn cứ gọi là "số ảo".
 
-## Trên bến tàu
+*Nguồn: MacTutor, "Quotations: Carl Friedrich Gauss".*
 
-Đêm ấy tất cả ở lại bên giếng. Ông chủ quán trọ số tám sai mang súp ra, vì ông áy náy.
+**Có đi bộ đến vô tận được không?** Hãy coi bản đồ các số nguyên tố Gauss là những hòn đá trong một cái hồ. Bắt đầu gần giếng và bước từ hòn đá này sang hòn đá khác. Bước chân không được dài hơn một độ dài cố định mà bạn chọn từ đầu. Có thể đi xa bao nhiêu cũng được không? Năm 1962, Basil Gordon đặt câu hỏi ấy. Nếu chỉ đi trên đường thì câu trả lời là không, vì khoảng cách giữa hai số nguyên tố liên tiếp có thể lớn tùy ý. Còn với cái hồ thì năm 2014, khi S. Prasad viết về chuyện này, vẫn chưa ai biết. Người ta chỉ biết rằng bước ngắn thì không đủ: nếu bước dài nhất là $6$ thì sớm muộn cũng gặp một con hào chắn lối.
 
-::: verse
-| Rẽ sang trái, phố hóa ngang,
-| rẽ thêm lần nữa là đàng quay lui.
-| Năm đi bước chéo thì xuôi,
-| ba thì cả phố chỉ cười: không đâu.
-:::
-
-"Số năm có nhà thì lại chia được," Oliver nói. Cậu nằm ngửa. "Số bảy không có nhà thì không chia được. Anh cứ tưởng có nhà thì hơn."
-
-"Số bảy thì sao cũng được," tiếng cô bé làng Bảy vọng ra từ đâu đó trong bóng tối. "Bọn em chỉ muốn *nhảy* thôi."
-
-Ông Rennagrun không ngủ. Ông ngồi trên thành giếng, cái khay nhỏ đặt trên đầu gối. Nghe rõ ông cứ lẩm bẩm mãi một câu, và câu ấy không phải là *xin lỗi*.
-
-"Hai," ông nói. "Sao lại hai?"
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chính lời họ nói · Tới, lui và sang bên**
-
-Carl Friedrich Gauss dùng các số $a+bi$ trong những bài viết về lũy thừa bậc bốn, và ngày nay chúng mang tên ông. Ông cho rằng người ta đã đặt cho chúng một cái tên tồi. "Đề tài này cho đến nay bị bao phủ bởi một màn tối bí hiểm," ông viết, "phần lớn là do cách ký hiệu không hợp." Giá mà người ta gọi $+1$, $-1$ và $\sqrt{-1}$ là đơn vị thuận, đơn vị nghịch và đơn vị bên, chứ không gọi là dương, âm và ảo, hay thậm chí là không thể có, thì "sẽ không bao giờ có chuyện tối tăm như thế".
-
-*Nguồn: MacTutor History of Mathematics, "Lời của Carl Friedrich Gauss"; J. Miller, "Những lần đầu tiên các từ toán học được dùng", chữ G.*
-:::
-
-::: card
-**Chưa ai biết · Bước trên đá qua hồ**
-
-Bạn vẽ các số nguyên tố của thành phố này thành những hòn đá trong một cái hồ, rồi bắt đầu gần cái giếng. Bạn được bước từ hòn này sang hòn khác, nhưng không bước nào được dài hơn mức bạn đã nói từ trước. Bạn có đi xa mãi được không? Basil Gordon hỏi câu ấy năm 1962. Năm 1969, Jordan và Rabung tìm ra những con hào đầu tiên, tức là những vành nước mà bước ngắn thì không qua được. Năm 2004, Tsuchimura cho thấy bước dài 6 cũng chưa đủ. Có độ dài nào đủ hay không thì chưa ai biết.
-
-*Nguồn: S. Prasad, "Đi bộ trên các số nguyên tố trong trường bậc hai ảo", arXiv 1412.2310.*
-:::
-
-::: links
-**Truyện sau:** 6.5, *Bốn hình vuông lúc nào cũng đủ*, nơi một cô bé xếp bảy viên gạch lên thành giếng.
-
-**Quay lại:** T1 6.3, *Hai xe gạch tốt gộp thành một xe tốt*, để xem lại chuyện tốt nhân tốt, và T1 6.1, *Xe gạch không chịu nằm yên*, để xem lại số 5 với $5\cdot5+1=26$.
-
-**Bưu thiếp từ ga A1** (Đại số tuyến tính): *"Alice thân mến, con ngựa của bạn đi trên một cái lưới bị xô nghiêng. Chúng tôi gọi đấy là một cơ sở mới, còn con ngựa của bạn thì gọi đấy là đường phố. Edmund & Sons, chi nhánh Xứ Mũi Tên."*
-
-**Trong Math3 Handbook:** T1, mục 6.4, định nghĩa `def:sqs-gaussian-integer` và `def:sqs-norm`, mệnh đề `prop:sqs-gaussian-division`, thuật toán `alg:sqs-gaussian-gcd` và định lý `thm:sqs-gaussian-primes`.
-:::
+*Nguồn: S. Prasad, "Walks on primes in imaginary quadratic fields", arXiv 1412.2310 (2014).*

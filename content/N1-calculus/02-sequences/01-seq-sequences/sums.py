@@ -1,43 +1,49 @@
-"""Every number of N1 2.1 that a reader can check. A row of lamps is a function: rope n to mark a(n), in metres."""
+"""The numbers of tale 2.1. All places are in metres from the bank of the inn."""
 from fractions import Fraction as F
 
-
-def west(n):
-    """The west arm: 10 at the odd ropes, 30 at the even ones."""
-    return 20 + 10 * (-1) ** n
-
-
-def east(n):
-    """The east arm: the first lamp at 10, all the others at 30."""
-    return 10 if n == 1 else 30
+MIDDLE = 20
+LEFT, RIGHT = 12, 28  # the two lights in the arms of the channel
+PRIMES = (2, 3, 5, 7)
 
 
-def river(n):
-    """The main river: 20 plus or minus 20/n."""
-    return 20 - F(20, n) * (-1) ** n
+def lamp(n):
+    """The first lamplighter: a formula."""
+    return 20 + F(20, n)
 
 
-assert [west(n) for n in range(1, 7)] == [10, 30, 10, 30, 10, 30]
-assert [east(n) for n in range(1, 7)] == [10, 30, 30, 30, 30, 30]
-assert {west(n) for n in range(1, 50)} == {east(n) for n in range(1, 50)} == {10, 30}   # the same places
-assert [round(float(river(n)), 1) for n in range(1, 9)] == [40.0, 10.0, 26.7, 15.0, 24.0, 16.7, 22.9, 17.5]
-assert all(river(n) != 20 for n in range(1, 4000))
-assert all(abs(river(n + 1) - 20) < abs(river(n) - 20) for n in range(1, 4000))
-assert abs(river(100) - 20) == F(1, 5)                                                  # twenty centimetres at rope 100
-
-row = [100]                                                                             # half of the lamp before, and 8 more
-while len(row) < 6:
-    row.append(F(row[-1], 2) + 8)
-assert row == [100, 58, 37, F(53, 2), F(85, 4), F(149, 8)]
-
-assert [n * n for n in range(1, 6)] == [1, 4, 9, 16, 25] and all(26 != n * n for n in range(20))   # puzzle 1
-tail = [F(1, n + 6) for n in range(1, 4)]                                               # puzzle 2: the row 1/n without its first six
-assert tail == [F(1, 7), F(1, 8), F(1, 9)]
+def steps(count):
+    """The second lamplighter: half of the last number, and 10 more."""
+    row = [F(36)]
+    while len(row) < count:
+        row.append(row[-1] / 2 + 10)
+    return row
 
 
-def trap(n):
-    """Puzzle 3: 2, 4, 6, 8 and then not 10."""
-    return 2 * n + (n - 1) * (n - 2) * (n - 3) * (n - 4)
+def prime_lamp(n):
+    """The third lamplighter: 12 for a prime number, 28 for all others."""
+    return LEFT if n > 1 and all(n % d for d in range(2, n)) else RIGHT
 
 
-assert [trap(n) for n in range(1, 6)] == [2, 4, 6, 8, 34]
+def north(n):
+    return 20 + 8 * (-1) ** n
+
+
+def south(n):
+    return LEFT if n == 1 else RIGHT
+
+
+if __name__ == '__main__':
+    assert [round(float(lamp(n)), 1) for n in range(1, 7)] == [40, 30, 26.7, 25, 24, 23.3]
+    assert lamp(10) == 22 and lamp(100) == F(202, 10)
+    assert steps(6) == [36, 28, 24, 22, 21, F(41, 2)]
+    assert [prime_lamp(n) for n in range(1, 11)] == [28, 12, 12, 28, 12, 28, 12, 28, 28, 28]
+    assert [north(n) for n in range(1, 7)] == [12, 28] * 3
+    assert [south(n) for n in range(1, 7)] == [12] + [28] * 5
+    assert {north(n) for n in range(1, 99)} == {south(n) for n in range(1, 99)}
+    for goal in (20, 15, 0):  # each lamp is nearer to all three marks than the lamp before
+        gaps = [lamp(n) - goal for n in range(1, 200)]
+        assert all(b < a for a, b in zip(gaps, gaps[1:], strict=False))
+        assert all(gap > 20 - goal for gap in gaps)
+    # the notes: Heron's step for 720
+    assert F(720, 27) == 26 + F(2, 3) and (F(720, 27) + 27) / 2 == 26 + F(5, 6) and (26 + F(5, 6)) ** 2 == 720 + F(1, 36)
+    print('ok')

@@ -1,166 +1,179 @@
-"""The pictures of T1 2.2. The ways and the rows of hooks are computed as in sums.py."""
-from itertools import pairwise
-from math import cos, pi, radians, sin
+"""The pictures of T1 2.2: the cake with its flags, the towers, three jumps on one ring, the hooks and the coats."""
+import runpy
+from math import cos, gcd, pi, sin
+from pathlib import Path
 
-from kit import BLUE, GOLD, GREEN, INK, PAPER, SKIN, SOFT, WOOD, cat, line, person, save, text
+from kit import person
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
+from sums import COATS, FLAGS
 
-HILL, HILL2, WALL, STONE = '#7f9a76', '#8fa888', '#efe6d2', '#d9d2c3'
-COAT = ['#8a7a55', '#c2410c', '#4d7c5a', '#8f86ad', '#2f6f8f', '#b57f9a', '#7a4a2b', '#6f9bb0', '#94a05f', '#7c3aed', '#b08d57', '#a9736a']
+HERE = runpy.run_path(str(Path(__file__).parent.parent / 'dial.py'))
+Dial, LENNADOM = HERE['Dial'], HERE['LENNADOM']
+HAT = {1: '#7a5195', 2: '#2a6fbb', 3: '#2f8f5b', 4: '#d9730d', 6: '#b5344a', 12: '#4a4a4a', 8: '#2a6fbb'}
 
-
-def lenn(x, y, s=1.0, look=1, arm=60):
-    """Mistress Lennadom: long, straight, a dark red dress, a small grey knot of hair, on the points of her shoes."""
-    a = radians(arm)
-    ax, ay = 6+44*cos(a), -108-44*sin(a)
-    g = f'<g transform="translate({x} {y}) scale({s*look} {s})"><path d="M-5 -26 L-4 0 M5 -26 L6 0" stroke="{PAPER}" stroke-width="5"/><path d="M-5 -26 L-4 -9 M5 -26 L6 -9" stroke="#e8d9c8" stroke-width="4"/><path d="M-7 -10 L-3 1 L0 -10 Z M3 -10 L7 1 L10 -10 Z" fill="{INK}"/>'
-    g += f'<path d="M-6 -116 C-9 -90 -7 -76 -16 -24 L17 -24 C8 -76 9 -92 7 -116 Z" fill="#7b2d3b" stroke="{INK}" stroke-width="1.3"/><rect x="-3" y="-128" width="7" height="14" fill="{SKIN}"/>'
-    g += f'<line x1="4" y1="-110" x2="{ax:.1f}" y2="{ay:.1f}" stroke="#7b2d3b" stroke-width="7" stroke-linecap="round"/><circle cx="{ax:.1f}" cy="{ay:.1f}" r="4" fill="{SKIN}"/><path d="M-4 -110 L-15 -88 L-5 -76" fill="none" stroke="#7b2d3b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>'
-    g += f'<ellipse cx="1" cy="-140" rx="11" ry="13.5" fill="{SKIN}"/><path d="M-10 -136 C-14 -158 10 -160 12 -146 C4 -150 -4 -148 -10 -136 Z" fill="#8d8a86"/><circle cx="-7" cy="-157" r="6.5" fill="#8d8a86"/><circle cx="4" cy="-141" r="1.5" fill="{INK}"/><circle cx="9" cy="-141" r="1.5" fill="{INK}"/><path d="M4 -133 h6" stroke="{INK}" stroke-width="1.4"/></g>'
-    return g
-
-
-def dancer(x, y, k, s=1.0, up=False, c=None):
-    """A dancer from behind, on tiptoe, with a number on the back; (x, y) is the point between the feet."""
-    c = c or COAT[(k-1) % 12]
-    arm = 'M-9 -44 L-22 -62 M9 -44 L22 -62' if up else 'M-10 -44 L-15 -22 M10 -44 L15 -22'
-    g = f'<g transform="translate({x:.1f} {y:.1f}) scale({s})"><path d="M-5 -18 L-4 0 M5 -18 L4 0" stroke="#4a4a55" stroke-width="5" stroke-linecap="round"/><path d="{arm}" stroke="{c}" stroke-width="6" stroke-linecap="round"/>'
-    g += f'<path d="M-11 -48 L11 -48 L14 -16 L-14 -16 Z" fill="{c}" stroke="{INK}" stroke-width="1.2" stroke-linejoin="round"/><circle cx="0" cy="-59" r="10.5" fill="{["#5a4632", "#2f2320", "#a9742a", "#8a5a2b"][k % 4]}" stroke="{INK}" stroke-width=".8"/>'
-    return g+text(0, -24, k, 22, PAPER, 'middle', 'font-weight="700"')+'</g>'
-
-
-def spot(cx, cy, r, i, n=12, ry=None):
-    a = 2*pi*i/n
-    return cx+r*sin(a), cy-(ry or r)*cos(a)
-
-
-def heads(*cs):
-    return '<defs>'+''.join(f'<marker id="h{c[1:]}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="{c}"/></marker>' for c in cs)+'</defs>'
+TEXT = {
+    'en': dict(oliver='"Only one"', eaten='gone', low='lower number', step='step', steps='steps', count='flags', jump='{} step at a time', jumps='{} steps at a time',
+               all='all four stones', half='only two stones', dancer='dancer', full='12 hooks, 12 coats: one for each', empty='board "4 steps" empty: 10 hooks, 12 coats', over='no hook!',
+               eight='the dial with eight stones', three='three coats on one hook', free='two empty hooks',
+               t1='A cake with twelve slices and a flag in each, with the fractions in lowest terms. Three slices are missing',
+               t2='The twelve flags in six towers by the lower number: 1, 1, 2, 2, 2 and 4 flags', t3='The ring 1, 5, 12, 8 three times, with jumps of one, two and three steps',
+               t4='Six boards with twelve hooks and the coats of the twelve dancers, and below the case of an empty board', t5='The boards of the dial with eight stones: three coats on one hook and two empty hooks',
+               t6='The road of the tale in six boxes',
+               road_=[('The flags', 'φ(d) with d below'), ('First count', '1+1+2+2+2+4 = 12'), ('One ring', 'at most d solutions'), ('Jumps', 'φ(d) dancers or none'),
+                      ('Second count', 'twelve coats'), ('No empty hook', 'somebody needs 12')]),
+    'vi': dict(oliver='"Có một thôi"', eaten='đã ăn', low='số ở dưới', step='bước', steps='bước', count='lá cờ', jump='mỗi nhịp {} bước', jumps='mỗi nhịp {} bước',
+               all='đủ bốn phiến', half='chỉ có hai phiến', dancer='vũ công số', full='12 móc, 12 áo: mỗi móc một áo', empty='giá "4 bước" bỏ trống: 10 móc, 12 áo', over='hết móc!',
+               eight='mặt số tám phiến đá', three='ba áo một móc', free='hai móc bỏ không',
+               t1='Chiếc bánh mười hai miếng, miếng nào cũng cắm cờ ghi phân số đã rút gọn. Ba miếng đã mất',
+               t2='Mười hai lá cờ xếp thành sáu chồng theo số ở dưới: 1, 1, 2, 2, 2 và 4 lá', t3='Vòng 1, 5, 12, 8 vẽ ba lần, mỗi nhịp đi một, hai hoặc ba bước',
+               t4='Sáu giá treo có mười hai móc với áo của mười hai vũ công, và phía dưới là trường hợp một giá bỏ trống', t5='Các giá treo của mặt số tám phiến đá: ba áo một móc và hai móc bỏ không',
+               t6='Con đường của câu chuyện trong sáu ô',
+               road_=[('Những lá cờ', 'có φ(d) lá mang số d'), ('Đếm lần một', '1+1+2+2+2+4 = 12'), ('Chỉ một vòng', 'nhiều nhất d nghiệm'), ('Kiểu nhảy', 'có φ(d) người hoặc 0'),
+                      ('Đếm lần hai', 'mười hai chiếc áo'), ('Không móc nào trống', 'có người cần 12 bước')]),
+}
 
 
-def ring(cx, cy, r, n, hit=(), rs=14, size=15, first=1):
-    """A flat dial with the numbers first to n."""
-    g = f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="{SOFT}" stroke-width="1.5"/>'
-    for i in range(first, n+1):
-        x, y = spot(cx, cy, r, i, n)
-        g += f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{rs}" fill="{GOLD if i == 1 and 1 in hit else "#ead7b6" if i in hit else "#fff"}" stroke="{INK if i in hit else SOFT}" stroke-width="1.7"/>'+text(x, y+size*.35, i, size, INK if i in hit else '#9a9484', 'middle', 'font-weight="700"')
-    return g
+def fraction(s, x, y, a, b, colour=INK, size=15):
+    s.text(x, y - 5, a, colour, size=size, bold=True)
+    s.line(x - 10, y, x + 10, y, colour, 1.6)
+    s.text(x, y + 15, b, colour, size=size, bold=True)
 
 
-def go(cx, cy, r, n, i, j, c=BLUE, rs=14, w=2.6):
-    """An arrow from place i to place j."""
-    (x1, y1), (x2, y2) = spot(cx, cy, r, i, n), spot(cx, cy, r, j, n)
-    d = ((x2-x1)**2+(y2-y1)**2)**.5
-    ux, uy = (x2-x1)/d, (y2-y1)/d
-    return f'<path d="M{x1+ux*(rs+1):.1f} {y1+uy*(rs+1):.1f} L{x2-ux*(rs+3):.1f} {y2-uy*(rs+3):.1f}" stroke="{c}" stroke-width="{w}" fill="none" marker-end="url(#h{c[1:]})"/>'
+def first(t, num):
+    s = Sheet(700, 400)
+    cx, cy, r = 215, 205, 112
+    s.add(f'<ellipse cx="{cx}" cy="{cy + 6}" rx="{r + 22}" ry="{r + 22}" fill="#fff" stroke="{GREY}" stroke-width="2"/>')
+    for k in range(1, 13):
+        a, b = 2 * pi * (k - 1) / 12, 2 * pi * k / 12
+        points = [(cx, cy)] + [(cx + r * sin(a + (b - a) * i / 6), cy - r * cos(a + (b - a) * i / 6)) for i in range(7)]
+        gone = k <= 3
+        s.add(f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in points)}" fill="{"#fff" if gone else "#f3d9b1"}" stroke="{GREY if gone else "#a8743a"}" '
+              f'stroke-width="1.8"{" stroke-dasharray=" + chr(34) + "4 4" + chr(34) if gone else ""}/>')
+        m = (a + b) / 2
+        d = gcd(k, 12)
+        x, y = cx + 168 * sin(m), cy - 168 * cos(m)
+        s.add(f'<rect x="{x - 18:.1f}" y="{y - 20:.1f}" width="36" height="42" rx="3" fill="#fff" stroke="{HAT[12 // d]}" stroke-width="2.6"/>')
+        s.line(cx + 90 * sin(m), cy - 90 * cos(m), cx + 143 * sin(m), cy - 143 * cos(m), GREY, 1.5)
+        fraction(s, x, y, k // d, 12 // d, HAT[12 // d])
+    s.rect(cx + 24, cy - 52, 46, 19, '#fff')
+    s.text(cx + 47, cy - 38, t['eaten'], GREY, size=15)
+    s.add(person('oliver', 475, 370, .95), person('abel', 610, 370, .95, look=-1))
+    s.text(475, 205, t['oliver'], bold=True)
+    fraction(s, 582, 152, 3, 12, GREY, 16)
+    s.arrow(604, 152, 634, 152, GREY, 2.5)
+    fraction(s, 656, 152, 1, 4, ORANGE, 16)
+    return s
 
 
-def way(a, n):
-    w = [1]
-    while (x := w[-1]*a % n) not in w: w.append(x)
-    return w+[x]
+def second(t, num):
+    s = Sheet(700, 330)
+    for i, (d, js) in enumerate(FLAGS.items()):
+        x = 145 + 98 * i
+        for k, j in enumerate(js):
+            y = 230 - 52 * k
+            s.add(f'<rect x="{x - 26}" y="{y - 42}" width="52" height="46" rx="4" fill="#fff" stroke="{HAT[d]}" stroke-width="3"/>')
+            fraction(s, x, y - 20, j, d, HAT[d], 16)
+        s.text(x, 268, d, HAT[d], size=20, bold=True)
+        s.text(x, 306, len(js), size=19, bold=True)
+    s.line(20, 244, 680, 244, INK, 2)
+    s.line(20, 282, 680, 282, GREY, 1)
+    s.text(20, 268, t['low'], at='start', size=15)
+    s.text(20, 306, t['count'], at='start', size=15)
+    return s
 
 
-def organ(x, y, s=1.0):
-    g = f'<g transform="translate({x} {y}) scale({s})"><circle cx="-26" cy="-9" r="9" fill="none" stroke="{INK}" stroke-width="3"/><circle cx="26" cy="-9" r="9" fill="none" stroke="{INK}" stroke-width="3"/><rect x="-40" y="-66" width="80" height="50" rx="4" fill="#8f4331" stroke="{INK}" stroke-width="1.6"/>'
-    g += ''.join(f'<rect x="{-33+i*6}" y="{-60-abs(5.5-i)*1.5:.1f}" width="4" height="{34+abs(5.5-i)*1.5:.1f}" rx="1.5" fill="{GOLD}" stroke="{INK}" stroke-width=".7"/>' for i in range(12))
-    return g+f'<path d="M40 -42 h10 v12 h8" fill="none" stroke="{INK}" stroke-width="3.2" stroke-linecap="round"/></g>'
-OLD = ('edmund', dict(coat='#8a7a55', hair='#cfcac0'))
+def third(t, num):
+    s = Sheet(700, 300)
+    ring = [1, 5, 12, 8]
+    for i, k in enumerate((1, 2, 3)):
+        x = 120 + 230 * i
+        d = Dial(s, x, 150, 68, 4, 20)
+        places = [k * m % 4 for m in range(4)]
+        seen = set(places)
+        d.stones({p: (ORANGE if p == 0 else BLUE) for p in seen}, names=ring, sleeper=False, face=18)
+        if k == 2:
+            (x1, y1), (x2, y2) = d.at(0), d.at(2)
+            s.arrow(x1 + 6, y1 + 24, x2 + 6, y2 - 24, BLUE, 3)
+            s.arrow(x2 - 6, y2 - 24, x1 - 6, y1 + 24, BLUE, 3)
+        else:
+            d.way(places + [0], BLUE, 3)
+        s.text(x, 34, t['jump' if k == 1 else 'jumps'].format(k), bold=True)
+        s.text(x, 262, f'{t["dancer"]} {ring[k]}')
+        s.text(x, 284, t['half' if k == 2 else 'all'], size=15)
+    return s
 
 
-KIND = {1: '#3b3a36', 2: '#c2410c', 3: '#4d7c5a', 4: '#1d4ed8', 6: '#8a5fa8', 12: '#c79a2b'}
-ROWS = {1: 1, 2: 1, 3: 2, 4: 2, 6: 2, 12: 4}
+def coat(s, x, y, name, colour, w=30):
+    """A coat that hangs at (x, y) with the number of its dancer."""
+    s.poly([(x - 6, y), (x + 6, y), (x + w / 2, y + 10), (x + w / 2 + 5, y + 34), (x + w / 2 - 4, y + 36), (x + w / 2 - 5, y + 50), (x - w / 2 + 5, y + 50), (x - w / 2 + 4, y + 36),
+            (x - w / 2 - 5, y + 34), (x - w / 2, y + 10)], colour)
+    s.text(x, y + 31, name, '#fff', bold=True, size=15)
 
 
-def slippers(x, y, s=1.0, c='#c98a94'):
-    one = f'<path d="M0 0 C-7 6 -9 22 -5 34 C-2 41 6 41 8 33 C11 21 7 6 0 0 Z" fill="{c}" stroke="{INK}" stroke-width="1.4"/><path d="M-3 13 C0 17 4 17 6 13" fill="none" stroke="{INK}" stroke-width="1"/>'
-    return f'<g transform="translate({x} {y}) scale({s})"><path d="M0 -4 L-7 8 M0 -4 L9 8" stroke="{INK}" stroke-width="1.2"/><g transform="translate(-8 6) rotate(8)">{one}</g><g transform="translate(9 8) rotate(-8)">{one}</g></g>'
+def hook(s, x, y):
+    s.add(f'<path d="M{x} {y - 14}V{y}a5 5 0 0 1 -10 0" fill="none" stroke="{INK}" stroke-width="2.6"/>')
 
 
-def hook(x, y, c=INK):
-    return f'<path d="M{x} {y-7} v7 q0 8 8 8 q7 0 7 -7" fill="none" stroke="{c}" stroke-width="3.4" stroke-linecap="round"/><circle cx="{x}" cy="{y-8}" r="3.6" fill="{c}"/>'
+def boards(s, t, y, plan, hang, left=20, gap=12, unit=42):
+    """One board for each number of steps, with its hooks. hang: {d: coats}."""
+    x = left
+    for d, hooks in plan.items():
+        w = max(unit * hooks, 62)
+        s.rect(x, y - 24, w, 24, SAND, INK, 1.4, 4)
+        s.text(x + w / 2, y - 7, f'{d} {t["step" if d == 1 else "steps"]}', size=14, bold=True)
+        for k in range(hooks):
+            hx = x + w / 2 + unit * (k - (hooks - 1) / 2)
+            hook(s, hx, y + 14)
+            if k < len(hang.get(d, [])):
+                coat(s, hx - 4, y + 18, hang[d][k], HAT[d])
+        x += w + gap
 
 
-def turnip(x, y, k, s=1.0, hit=False):
-    g = f'<g transform="translate({x:.1f} {y:.1f}) scale({s})"><path d="M-3 -13 C-14 -26 -20 -24 -22 -20 C-14 -20 -8 -14 -2 -12 M1 -13 C-3 -30 4 -34 6 -34 C6 -26 5 -18 3 -12 M4 -12 C12 -24 20 -23 22 -18 C14 -19 9 -14 5 -11" fill="{GREEN}" stroke="#35573f" stroke-width="1"/>'
-    return g+f'<ellipse cx="0" cy="0" rx="21" ry="14" fill="{GOLD if hit else "#f4ecdf"}" stroke="{INK}" stroke-width="1.4"/><path d="M-20 -4 C-12 -17 12 -17 20 -4 C8 -9 -8 -9 -20 -4 Z" fill="#9c5f8c"/>'+text(0, 9, k, 15, INK, 'middle', 'font-weight="700"')+'</g>'
+def fourth(t, num):
+    s = Sheet(700, 370)
+    plan = {d: len(a) for d, a in FLAGS.items()}
+    s.text(350, 26, t['full'], bold=True)
+    boards(s, t, 66, plan, COATS)
+    s.line(20, 172, 680, 172, GREY, 1)
+    s.text(20, 202, t['empty'], at='start', bold=True)
+    boards(s, t, 242, plan, {d: a for d, a in COATS.items() if d != 4})
+    for x, a in zip((272, 318), COATS[4], strict=True):
+        coat(s, x, 304, a, HAT[4])
+    s.text(352, 338, t['over'], at='start', bold=True)
+    s.add(person(LENNADOM, 655, 362, .5, look=-1))
+    return s
 
 
-# ---- 1: the cloakroom
-b = ['<rect width="720" height="430" fill="#e9dfc8"/><rect y="372" width="720" height="58" fill="#b99b70"/>', line(0, 372, 720, 372, INK, 1.6)]
-for i, n in enumerate(ROWS.values()):
-    y = 44+i*46
-    b += [f'<rect x="206" y="{y-14}" width="{92+n*54}" height="24" rx="4" fill="{WOOD}" stroke="{INK}" stroke-width="1.3"/>', f'<rect x="214" y="{y-10}" width="44" height="16" rx="3" fill="#d6d2c6" stroke="{INK}" stroke-width="1.2"/><path d="M219 {y-4} q8 5 15 0 t18 2 M222 {y+2} q12 -5 26 0" fill="none" stroke="#8c8779" stroke-width="4" opacity=".75"/>']
-    b += [hook(288+j*54, y+2) for j in range(n)]
-b += [slippers(296+j*54, 292, .86 if j < 3 else .5) for j in range(4)]
-b += [f'<rect x="596" y="40" width="94" height="112" fill="#cfe0e4" stroke="{INK}" stroke-width="2"/><path d="M596 112 C620 96 660 98 690 110 V152 H596 Z" fill="#8fa888"/>', line(643, 40, 643, 152, INK, 2), line(596, 96, 690, 96, INK, 2)]
-b += [lenn(108, 402, 1.42, 1, 24), person('alice', 556, 408, 1.2, -1, 28), person('oliver', 640, 408, 1.2, -1, 4), cat(382, 410, .85, look=1)]
-save('1-hooks.svg', 720, 430, b, 'A cloakroom with six rows of hooks, one, one, two, two, two and four hooks; the plates of the rows are too dirty to read; four pairs of slippers hang in the lowest row, one of them very small; Mistress Lennadom, Alice, Oliver and the cat')
+def fifth(t, num):
+    s = Sheet(700, 270)
+    s.text(350, 28, t['eight'], bold=True)
+    hooks = {1: (120, 1), 2: (320, 1), 4: (540, 2)}
+    for d, (x, many) in hooks.items():
+        s.rect(x - 62, 52, 124, 26, SAND, INK, 1.4, 4)
+        s.text(x, 71, f'{d} {t["step" if d == 1 else "steps"]}', size=15, bold=True)
+        for k in range(many):
+            hook(s, x + 52 * (k - (many - 1) / 2), 92)
+    coat(s, 116, 96, 1, HAT[1])
+    for k, a in enumerate((3, 5, 7)):
+        s.line(315, 94, 270 + 46 * k, 112 + 6 * (k == 1), INK, 1.5)
+        coat(s, 270 + 46 * k, 112 + 6 * (k == 1), a, HAT[2])
+    s.text(320, 200, t['three'], ORANGE, bold=True)
+    s.text(540, 200, t['free'], ORANGE, bold=True)
+    for x, words in zip((130, 350, 570), ('3² = 9 = 8 + 1', '5² = 25 = 3 · 8 + 1', '7² = 49 = 6 · 8 + 1'), strict=True):
+        s.text(x, 246, words, size=15)
+    return s
 
 
-# ---- 2: the chairs at beat four and at beat six
-def chair(x, y, k, late, s=1.0):
-    c = GOLD if late else '#ece5d5'
-    return f'<g transform="translate({x} {y}) scale({s})"><path d="M-15 0 V34 M15 0 V34 M-15 -2 V-42 M15 -2 V-42" stroke="{WOOD}" stroke-width="4.5" stroke-linecap="round"/><rect x="-16" y="-42" width="32" height="28" rx="4" fill="{c}" stroke="{INK}" stroke-width="1.4"/><rect x="-18" y="-3" width="36" height="8" rx="3" fill="{WOOD}" stroke="{INK}" stroke-width="1.2"/>'+text(0, -21, k, 19, INK if late else '#8c8779', 'middle', 'font-weight="700"')+'</g>'
+def sixth(t, num):
+    s = Sheet(700, 214)
+    s.road(t['road_'])
+    return s
 
 
-b = [heads(BLUE, GREEN)]
-for a, d, cx, c in ((5, 4, 175, BLUE), (4, 6, 545, GREEN)):
-    w = way(a, 13)
-    b += [ring(cx, 128, 100, 12, w)]+[go(cx, 128, 100, 12, p, q, c) for p, q in pairwise(w)]
-    b += [text(cx+(0 if a == 5 else 6), 134 if a == 5 else 92, f'× {a}', 24, c, 'middle', 'font-weight="700"')]
-    b += [chair(cx+(j-(d-1)/2)*50, 316, k, pow(k, 2, 13) != 1 and pow(k, 3, 13) != 1) for j, k in enumerate(w[:-1])]
-b.append(line(360, 30, 360, 340, SOFT, 1.5))
-save('2-chairs.svg', 720, 364, b, 'Left the way 1, 5, 12, 8 and four chairs with these numbers, 5 and 8 in gold; right the way 1, 4, 3, 12, 9, 10 and six chairs, 4 and 10 in gold')
-
-# ---- 3: the watch and the rows of hooks
-b = [f'<rect x="164" y="18" width="32" height="30" rx="6" fill="{GOLD}" stroke="{INK}" stroke-width="2"/><circle cx="180" cy="196" r="154" fill="{GOLD}" stroke="{INK}" stroke-width="2"/><circle cx="180" cy="196" r="138" fill="{PAPER}" stroke="{INK}" stroke-width="1.5"/>']
+def draw(lang, t, num):
+    for i, picture in enumerate((first, second, third, fourth, fifth, sixth), 1):
+        picture(t, num).save(f'{i:02d}', lang, t[f't{i}'])
 
 
-def low(k):
-    d = next(d for d in ROWS if k*d % 12 == 0)
-    return k*d//12, d
-
-
-def frac(x, y, j, d, c, size=17):
-    if d == 1: return text(x, y+size*.4, 1, size*1.35, c, 'middle', 'font-weight="700"')
-    return text(x, y-4, j, size, c, 'middle', 'font-weight="700"')+line(x-size*.55, y, x+size*.55, y, c, 1.8)+text(x, y+size*.88, d, size, c, 'middle', 'font-weight="700"')
-
-
-for k in range(1, 13):
-    (x, y), (j, d) = spot(180, 196, 108, k), low(k)
-    b += [f'<circle cx="{x:.1f}" cy="{y:.1f}" r="22" fill="#fff" stroke="{KIND[d]}" stroke-width="3"/>', frac(x, y, j, d, KIND[d])]
-b += [line(180, 196, 180, 250, INK, 5), line(180, 196, 218, 186, INK, 6), f'<circle cx="180" cy="196" r="7" fill="{INK}"/>']
-for i, (d, n) in enumerate(ROWS.items()):
-    y = 36+i*62
-    b += [f'<rect x="390" y="{y-16}" width="{76+n*56}" height="25" rx="4" fill="{WOOD}" stroke="{INK}" stroke-width="1.3"/><rect x="397" y="{y-13}" width="38" height="19" rx="3" fill="{PAPER}" stroke="{INK}" stroke-width="1.2"/>', text(416, y+3, d, 17, INK, 'middle', 'font-weight="700"')]
-    for m, k in enumerate(k for k in range(1, 13) if low(k)[1] == d):
-        x = 472+m*56
-        b += [hook(x-7, y+1), f'<circle cx="{x}" cy="{y+25}" r="16" fill="#fff" stroke="{KIND[d]}" stroke-width="2.6"/>', frac(x, y+25, *low(k), KIND[d], 13)]
-save('3-watch.svg', 720, 400, b, 'A watch whose twelve marks carry the shortest names 1/12, 1/6, 1/4, 1/3, 5/12, 1/2, 7/12, 2/3, 3/4, 5/6, 11/12 and 1; next to it six rows of hooks for the denominators 1, 2, 3, 4, 6, 12 with one, one, two, two, two and four of them')
-
-# ---- 4: the turnip field
-b = [f'<defs><linearGradient id="eve" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8d86ad"/><stop offset=".7" stop-color="#e9b48a"/><stop offset="1" stop-color="#f3d3a0"/></linearGradient></defs><rect width="760" height="190" fill="url(#eve)"/><circle cx="600" cy="132" r="26" fill="#f6e3a8"/><path d="M0 150 C150 92 300 120 420 142 S660 120 760 150 V200 H0 Z" fill="{HILL}"/><rect y="176" width="760" height="264" fill="#8a7450"/>']
-b += [f'<path d="M0 {y} C220 {y-9} 520 {y+9} 760 {y}" fill="none" stroke="#776240" stroke-width="3"/>' for y in range(200, 440, 22)]
-b += [f'<path d="M84 160 V96 L140 60 L196 96 V160 Z" fill="{WALL}" stroke="{INK}" stroke-width="1.4"/><path d="M74 100 L140 56 L206 100" fill="none" stroke="#8f4331" stroke-width="9"/><rect x="128" y="118" width="24" height="42" fill="{WOOD}" stroke="{INK}"/><rect x="94" y="108" width="20" height="18" fill="{GOLD}" stroke="{INK}"/>']
-b += [line(x, 158, x, 194, WOOD, 5) for x in range(12, 760, 62)]+[line(0, 168, 760, 168, WOOD, 4), line(0, 182, 760, 182, WOOD, 4)]
-b += [organ(664, 226, .95), person(OLD, 736, 232, .8, -1, 6), person(('clara', dict(coat='#5d6b4a', hair='#d9d5cc')), 250, 228, .84, 1, -60), lenn(330, 232, .8, 1, -20), person('alice', 494, 228, .8, -1, 12), person('oliver', 550, 228, .8, -1, 34)]
-P = {i: spot(372, 326, 236, i, 12, 76) for i in range(1, 13)}
-b.append('<ellipse cx="372" cy="326" rx="236" ry="76" fill="none" stroke="#d9c79c" stroke-width="2" stroke-dasharray="3 9"/>')
-b += [turnip(*P[i], i, 1.0, i == 7) for i in sorted(P, key=lambda i: P[i][1])]
-b += [dancer(P[7][0], P[7][1]-9, 2, .98, True), cat(690, 420, .8, look=-1)]
-save('4-turnips.svg', 760, 440, b, 'Evening over a field; twelve numbered turnips lie in a circle, and the small dancer with the 2 stands on turnip 7 with her arms up; behind the circle the old woman of the farm, Mistress Lennadom, Alice, Oliver and the organ man')
-
-# ---- 5: the way of the Two in two songs
-w = way(2, 13)
-b = [heads(BLUE, GREEN), line(360, 20, 360, 300, SOFT, 1.5)]
-for cx, part, c in ((180, w[:7], BLUE), (540, w[6:], GREEN)):
-    b += [ring(cx, 144, 114, 12, part[1:], 16, 17)]+[go(cx, 144, 114, 12, p, q, c, 16, 2.8) for p, q in pairwise(part)]+[text(cx, 304, ', '.join(map(str, part)), 19, c, 'middle', 'font-weight="700"')]
-save('5-way.svg', 720, 322, b, 'Two dials; in the first song the way 1, 2, 4, 8, 3, 6, 12, in the second song the way 12, 11, 9, 5, 10, 7, 1')
-
-# ---- the still picture of the play
-b = []
-for i, (d, v) in enumerate({1: [1], 2: [10], 5: [3, 4, 5, 9], 10: [2, 6, 7, 8]}.items()):
-    y = 34+i*52
-    b += [f'<rect x="22" y="{y-14}" width="{70+len(v)*52}" height="24" rx="4" fill="{WOOD}" stroke="{INK}" stroke-width="1.2"/><rect x="28" y="{y-11}" width="34" height="18" rx="3" fill="{PAPER}" stroke="{INK}"/>', text(45, y+4, d, 16, INK, 'middle', 'font-weight="700"')]
-    b += [hook(88+j*52, y+1)+f'<circle cx="{96+j*52}" cy="{y+22}" r="13" fill="{GOLD}" stroke="{INK}" stroke-width="1.4"/>'+text(96+j*52, y+27, k, 15, INK, 'middle', 'font-weight="700"') for j, k in enumerate(v)]
-save('play-still.svg', 360, 232, b, 'Four rows of hooks for the dial that is counted by eleven: 1; 10; 3, 4, 5, 9; and 2, 6, 7, 8')
+if __name__ == '__main__':
+    both(draw, TEXT)

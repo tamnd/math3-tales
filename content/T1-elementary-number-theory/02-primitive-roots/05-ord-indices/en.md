@@ -1,260 +1,176 @@
 ---
 title: Multiplying with a List of Hours
+form: 2
+quote: "The soup was on time. It was the stone that came early."
+by: "The cook, in a note to the school"
 ---
 
-::: sofar
-**The story so far.** The numbers have been called. On Saturday the smallest dancer, who is called the Two, will dance the small round of twelve stones and the great ring of forty. The side gate has stayed shut, and the silver key is back in Oliver's pocket. But the rain has stopped. The man with the organ has a new trouble: his music has got six beats, and the small round has got twelve. It is Friday, day 12.
+The cook wanted to know only one thing about the dance: when to open the window.
+
+In this school one gets soup on stone 1, but the cook makes one exception. Her kitchen window looks out on stone 9 of the yard, and a dancer who stands there gets a bowl too. He stands there only until the next beat. On the first evening the cook put the bowl on the sill at beat 9, which seemed natural for stone 9. The dancer had been there at beat 8.
+
+So Alice copied the plates of the lock in the hall and nailed the list to the wall of the dressing room, beside the mirror. It tells the way of dancer 2 on the thirteen stones. He starts on stone 1 at beat 0, multiplies by 2 at each beat, and throws away full rounds of thirteen.
+
+![Figure 1. The list on the wall. The upper strip goes by the beats and tells the stone, the lower strip goes by the stones and tells the beat.](figs/01-en.svg)
+
+The upper strip is for the dancer: where is he at beat 5? The lower strip is for the cook: when is he on stone 9? She finds beat 8. This beat is called the **index** of the stone, and one writes $\operatorname{ind}_2(9)=8$. The small 2 is the number of the dancer. He must be a primitive root, one who visits all the units, or some stones would have no index.
+
+The index looks like a property of the stone, like its weight. But on the second evening dancer 6 danced in his place. The cook looked at the list, opened the window at beat 8 and held out the soup. Dancer 6 goes 1, 6, 10, 8, 9, so he had passed at beat 4. At beat 8 he was on stone 3 and waved. Each dancer who visits everybody has a list of his own, and that is why his number is written beside the index.
+
+::: {.verse}
+**The Soup for Stone Nine**
+
+| The soup was hot, the sill was wide,
+| The beat was nine, the cook looked out.
+| There stood no dancer there outside,
+| There was a leaf that blew about.
+|
+| "At eight," said Alice, "he was here."
+| "At eight? On nine?" the cook said. "Why?"
+| She stirred the soup, she shed a tear,
+| And gave it to a passing fly.
 :::
 
-The organ had twelve pipes, one for each stone. That had always been so. The pipe of stone 1 sounded like a proper flute. The pipe of stone 4 sounded like a door. The pipe of stone 7 sounded like a hen that has sat down on something cold.
+## What happens to the stones if one adds the beats
 
-"It *is* a hen," said the old woman of stone 7. She had come early, with the hen under her arm, and had sat down on the only dry chair. "My husband's grandfather had it made like that. When it cackles, they know at home that somebody is standing on our stone, and they put the bread in. Last year it didn't cackle at all."
+Take two stones, look up their beats and add them. Then look which stone belongs to the sum.
 
-"And when does it cackle?" asked the organ man. He was still in his socks. Over his arm hung a strip of new white paper, as long as a scarf, and in his hand he had a pair of punching pliers. "That's all I want to know. There goes the paper through the organ, one row for each beat. If there's a hole over pipe 7, pipe 7 sounds. But in *which row* do I punch it?"
+| Two stones | Their beats | Sum of the beats | Stone at this beat |
+|---:|---:|---:|---:|
+| 3 and 4 | 4 and 2 | 6 | 12 |
+| 2 and 5 | 1 and 9 | 10 | 10 |
+| 3 and 3 | 4 and 4 | 8 | 9 |
+| 2 and 6 | 1 and 5 | 6 | 12 |
 
-"I'll make you a list," said Alice.
+In the last column stands the product of the two stones each time.
 
-It took no time at all, for she knew this way by heart. One, two, four, eight, three, six, twelve, eleven, nine, five, ten, seven. She wrote the beats in front of it, from 0 to 11.
+The reason is that the beat says how often one has doubled. Whoever stands on 3 has started on 1 and doubled four times. Whoever stands on 4 has doubled twice. If one multiplies the two stones, all these doublings come together, four and two, so it is six. In signs this is $2^4\cdot2^2=2^{4+2}$. On the list of dancer 6 it works in the same way, with sixes in place of twos.
 
-"Good," said the organ man. "And when does the hen come?"
+Then Oliver wanted to know $7\cdot8$. The beats are 11 and 3, and that makes 14. But the list ends at 11. Oliver threw away thirteen, as he had learned, kept 1, and read off stone 2. But $7\cdot8=56$ is $4\cdot13+4$, so it is stone 4.
 
-Alice ran her finger down the whole list. Seven stood right at the bottom. "At beat eleven."
+The dial has thirteen stones, but the dance comes back to stone 1 after twelve beats, and then the list begins again from the top. So on the list one throws away **twelves**. $14-12=2$, and at beat 2 there is stone 4. The stones are counted modulo 13 and the beats modulo $\varphi(13)=12$.
 
-"And the 9?"
+$$\operatorname{ind}_g(ab)\equiv\operatorname{ind}_g(a)+\operatorname{ind}_g(b)\pmod{\varphi(n)}$$
 
-She ran her finger down again. "At eight."
+Then Oliver took two round trays from the kitchen, a large one and a small one, and put them on one pin. On the rim of each he wrote the twelve stones in the order of the dance: 1, 2, 4, 8, 3 and so on. To multiply by 7, one turns the small tray until its 1 lies at the 7 of the large one. Then beside each stone of the small tray lies its product with 7. Beside 8 lies 4. The trays add the beats, and because they are round, the twelves go away by themselves.
 
-"You've got it the wrong way round," said Oliver. "Your list knows *who* comes at a beat. He asks *when* somebody comes."
+![Figure 2. Two trays on one pin. The 1 of the small tray lies at the 7 of the large one. Beside the small 8 stands the product with 7, which is 4.](figs/02-en.svg)
 
-So Alice wrote a second list, sorted by stones. Behind each stone she put its beat, like the hour behind a train. The organ man punched twelve holes, one in each row and one over each pipe. Then he hung the paper into the organ and turned the handle.
+## Whose handkerchief is it?
 
-It was not a beautiful song. There was a flute in it and a door, and at the very end there was a hen. But the Two ran over the wet stones with a broom in her hand, and wherever she stepped, that pipe sounded.
+On Tuesday there was a handkerchief on stone 5. It had fallen at beat 3, but nobody knew who had danced there.
 
-![Figure 1. Friday morning. The paper has a row for each beat and a column for each pipe.](figs/1-roll.svg)
+Dancer $x$ starts on 1, and at beat 3 he is on $x\cdot x\cdot x$. So one looks for all $x$ with $x^3\equiv5\pmod{13}$. The list makes this simple. Let $y$ be the beat that belongs to the stone $x$. Then $x\cdot x\cdot x$ belongs to the beat $3y$, and stone 5 belongs to beat 9. So three times $y$ must be 9 on a clock with twelve hours.
 
-## What the list can do
+One finds $y=3$ at once. But three times four is a full round of twelve, so four beats later it works again: $y=7$ gives 21, which is 9, and $y=11$ gives 33, which is 9 as well. In the list the stones 8, 11 and 7 belong to these three beats. So the handkerchief had three possible owners, dancers 8, 11 and 7. All three came to fetch it.
 
-Oliver had not moved since then. He held the second list close to his nose.
+![Figure 3. Where the twelve dancers are at beat 3. They come together on four stones, three on each, and the other eight stay empty.](figs/03-en.svg)
 
-| Stone | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Beat | 0 | 1 | 4 | 2 | 9 | 5 | 11 | 3 | 8 | 10 | 7 | 6 |
+On Wednesday there was one on stone 2, lost at beat 3 as well. Stone 2 belongs to beat 1. But three times a number is always a multiple of three, also after twelves are taken away. It is never 1. So nobody can stand on stone 2 at beat 3. The wind had brought it.
 
-"The 2 comes at one," he said. "The 3 comes at four. And the 6 comes at five."
+| Found on | Lost at | For the beat $y$ | So $y$ is | Dancer |
+|---:|---:|---|---|---|
+| stone 5 | beat 3 | $3y\equiv9\pmod{12}$ | 3, 7 or 11 | 8, 11 or 7 |
+| stone 2 | beat 3 | $3y\equiv1\pmod{12}$ | impossible | nobody |
+| stone 7 | beat 5 | $5y\equiv11\pmod{12}$ | 7 | 11 |
 
-"So what?" said Alice. She was sweeping a puddle off stone 10.
+What decides between three, none and one is the greatest common divisor $d$ of the beat and 12. For beat 3 it is 3. For beat 5 it is 1, and there each stone gets exactly one dancer. In general, once there is one solution, the next one comes $12:d$ beats later, and a clock with twelve hours has room for $d$ of them. So on each stone stand either exactly $d$ dancers or nobody.
 
-"Two times three is six. And one *plus* four is five."
+One can test a stone even without the list. At beat 3 only those stones are used whose own beat is a multiple of 3. Four times such a beat is a multiple of twelve, and that is home. So $a^4\equiv1$ says yes. It is true for 5, because $5^4=625=48\cdot13+1$, and false for 2, because $2^4=16$ is 3.
 
-Alice stopped sweeping.
+## Quickly there, slowly back
 
-Before you read on, look for it yourself. Take two stones out of the table and multiply them. Throw away the thirteens if there are too many. Then look at the three beats. What do they do? And what if they come to more than twelve?
+The largest yard, behind the school, has 101 stones, and dancer 2 visits a hundred of them. Where is he at beat 69? One need not dance 69 beats. Squaring a stone doubles its beat, so six squarings lead to the beats 2, 4, 8, 16, 32 and 64. And $69=64+4+1$, so the stones of these three beats are multiplied: $79\cdot16\cdot2=2528$, and that is stone 3.
 
-They tried the 5 and the 8. "Forty," said Alice, "less three thirteens. One." The beats were nine and three. "Twelve. But at twelve there's nobody. It stops at eleven."
+Now ask it the other way round. At which beat is dancer 2 on stone 3? If somebody has written the list, one reads it off. Without the list the squares do not help, and Figure 4 shows why one cannot guess: stones that lie side by side have beats that lie far apart, and no pattern can be seen.
 
-"At twelve she's at home again," said Oliver. "Twelve *is* nought. It's a clock!"
+![Figure 4. The list for 101 stones as points. To the right the stone, upwards the beat. Stone 2 has beat 1, stone 3 has beat 69, stone 4 has beat 2.](figs/04-en.svg)
 
-"Seven times eleven, then!"
+Must one write down all hundred beats? Alice found something shorter. She wrote only the first ten stones on a slip of paper: 1, 2, 4, 8, 16, 32, 64, 27, 54, 7, at the beats 0 to 9. Then she started on stone 3 and went backwards, in leaps of ten beats.
 
-"Eleven and seven is eighteen. Less twelve is six." He looked. "At six there's the 12."
+Ten beats forward multiply by 14, because $2^{10}=1024$ is 14. To go back she needed the number that undoes 14, and she found it as in Chapter 1. It is 65, for $14\cdot65=910=9\cdot101+1$. So each leap back multiplies by 65: from 3 to 94, then to 50, 18, 59, 98 and 7. And 7 is on her slip, at beat 9. She had made six leaps, so the beat was $6\cdot10+9=69$.
 
-"Seventy-seven," said Alice, and she counted on her fingers and on the handle of the broom. "Less five thirteens. Twelve! Oliver, your list can do the times table, and all it does is *add*."
+This works for each stone. Each beat below 100 consists of tens and ones. After at most nine leaps the tens are used up, and what is left is on the slip. That is about twenty looks in place of a hundred. For a million stones it is about two thousand, always twice the square root.
 
-"It isn't my list," said Oliver. "You wrote it." But his ears were red.
+![Figure 5. The hundred beats as a board. The slip is the blue row at the bottom. The leaps of ten go down one column until they hit it.](figs/05-en.svg)
 
-The professor had been sweeping the same stone for some time. "What does the Two do between two beats?" he asked the broom.
+## A secret, called across the yard
 
-"Times two," said Alice. "One beat is one times two. Four beats are four times two, all in one another, and that's the 3. And one more beat ... oh. If I walk first as far as the 3 and then as far as the 2, I've simply walked both ways, one behind the other. Of course they add up. They're *ways*."
+This can be useful. Alice stood at one end of the yard and Oliver at the other, and they wanted to agree on a secret number. In between stood Lennadom, who hears everything.
 
-![Figure 2. Three times four on the ring of the Two. The way to the 3 has four beats, the way to the 4 has two. One after the other, they lead to the 12.](figs/2-ways.svg)
+They took a dial with 23 stones and dancer 5, and they said so aloud. Alice thought of a beat, 6, and kept it to herself. She only called where dancer 5 is at that beat: stone 8. Oliver kept the beat 15 and called stone 19.
 
-## The old woman of stone 7
+Now each stone is also the number of a dancer. Alice had heard 19, so she let dancer 19 dance her 6 beats. Oliver had heard 8, so he let dancer 8 dance his 15 beats. Both arrived at stone 2. The stone 19 is a product of fifteen fives, and Alice takes six such stones, so she multiplies $6\cdot15$ fives. Oliver takes fifteen stones with six fives in each, and that is the same number of fives.
 
-"Very nice," said the old woman of stone 7. "And I'm last."
+$$19^6\equiv8^{15}\equiv5^{6\cdot15}\equiv2\pmod{23}$$
 
-It became quiet in the yard.
+![Figure 6. What was called and what was not. Lennadom hears 23, 5, 8 and 19. The beats 6 and 15 and the stone 2 are never said.](figs/06-en.svg)
 
-"Somebody has to be the last," said Mistress Lennadom carefully.
+Lennadom had heard 8 and 19, and she multiplied them. But this only adds the beats, $6+15$, and it leads to stone 14. She would need one of the two beats itself, and so an index.
 
-"Somebody, yes. In your grandmother's time it was always us. By then the soup's cold." The old woman stroked the hen. "I want to be first for once. She should begin on our stone."
+With 23 stones she wrote the list on her sleeve in two minutes. The secret was the place where the biscuits were, and by evening they were gone. But let the number of stones be a prime with 600 digits. Then calling a stone costs a few thousand multiplications. The leaps back would need a number of steps with about 300 digits, and the better methods that people have found are still far too slow. Is there a quick way back? Nobody has found one for ordinary computers, and up to 2026 nobody has proved that there is none.
 
-"Then I want that too," said the man of stone 10, who was leaning in the gateway with a cheese. "I come right before her."
+## The road so far
 
-"And we?" called somebody from the wall. It was stone 5.
+![Figure 7. The list and what one can do with it.](figs/07-en.svg)
 
-Mistress Lennadom shut her eyes. One could see that she was counting. Last year four farms had been offended, and it had cost the school its cheese and its firewood. When she opened her eyes again, she had grown a little taller.
+::: {.verse}
+**There and Back**
 
-"The small round is danced twelve times," she said. "Each time it begins on another stone. *Each farm is the first one once.*"
-
-There was a silence, and then the first applause that she had ever had from the wall.
-
-Only the organ man did not clap. He looked at the paper over his arm. "But then nothing's right any more," he said. "If she begins on 7, the hen comes in the *first* row. I need a new roll. I need *twelve*."
-
-"I'll do it," said Alice, who loved to begin new things. She took the pliers, sat down on the rim of the well, and went off from the 7. Seven at beat 0. Fourteen, that is one, at beat 1. Two at beat 2, four at beat 3. She wrote down the whole way, turned the list round, sorted it by stones, and punched twelve holes. Then she went off from the 10. The pliers were stiff. With the third roll she had a blister, and with the fourth she punched a hole in the wrong row and had to begin it again from the front.
-
-"Can I help?" asked Oliver.
-
-"You can sweep," said Alice through her teeth. "Eight more to go. It's a hundred and forty-four holes, and I've got fifty-one."
-
-## Oliver pushes
-
-Oliver did not sweep. He picked up the first roll, the one from the early morning, and he picked up the roll for the hen. He only wanted to tidy up. He put them side by side on the wall and smoothed them flat.
-
-He looked from one to the other. Then he took hold of the first one and pushed it a little along the wall. He pushed until almost all of it hung over the edge.
-
-"Alice," he said. "These are the same holes."
-
-"They are *not*. I've just punched them."
-
-"They are, though. Look at the last row of the old one. There's the hen. In your new one she's in the first row. And then here comes one, and there comes one. Two, two. Four, four." He breathed in. "On the old roll the hen comes at eleven. So I only have to push it on by eleven rows and begin *there*. Beginning on 7 is everything times seven. And times seven is *plus eleven*."
-
-![Figure 3. On the left the old roll, on the right the new one for the hen. If one pushes the old one on by eleven rows, the holes are the same.](figs/3-two-rolls.svg)
-
-Alice looked at the two strips of paper. Then she looked at her blister.
-
-"After the hen it's at an end," she said crossly. "Your roll has twelve rows. If you begin with the last one, you've got one single note."
-
-Oliver looked at the end of the roll. He looked at the beginning of it. Then he bent the paper round until they touched each other, and held it like that with two fingers.
-
-The organ man ran for the glue. He ran in his socks, straight through a puddle.
-
-"Eleven on is one *back*," said Alice after a while, when the ring of paper was hanging on the fence to dry. "You needn't have pushed so hard."
-
-"I know," said Oliver, who had not known it.
-
-"And for the cheese?"
-
-The 10 came at beat ten. "Ten on," they said at the same moment. Each farm only had to look for its own beat in Alice's list, and it had its round.
-
-By noon the organ man had written the twelve stones along the edge of the paper ring in red chalk. He turned the ring to the 7 and played. It began with a hen. The old woman of stone 7 did not say anything. She only nodded slowly all the way through the song, up to the 10, and then she wiped her nose with the hen.
-
-![Figure 4. One roll, glued to a ring. Whoever wants to be first pushes it on to his own stone.](figs/4-ring.svg)
-
-::: {.play #push-roll}
-![](figs/play-still.svg)
-
-**Push the roll.** The farms have wishes: one wants to be first, one wants to come at the beat when the soup is ready. Push the paper on by as many rows as you think right, and let it play. There are six wishes, and for all of them the one roll is enough. On paper, take the table with the beats. By how much must one push so that stone 9 comes at beat 3?
+| From beat to stone the way is short:
+| You square a few times, and you're done.
+| From stone to beat you need support:
+| Ten stones in order, first stone One.
+|
+| Then back in leaps of ten you go
+| Until you land on one of those,
+| And count the leaps, and then you know
+| The beat that no one would disclose.
 :::
 
-## Forty-eight chairs
-
-At dinner Oliver put the list beside his soup.
-
-"It knows even more," he said. "The 3 comes at beat four. So the dancer with the 3 always goes four rows at a time. Four, eight, twelve, home. That's why he needs three steps. We didn't have to let him dance at all."
-
-Alice had her spoon in the air, and there it stayed.
-
-"*Why forty-eight?*" she said.
-
-It was her own question. She had asked it last Saturday in the tower of the first hill, early in the morning, on the floor under the bell. All night long Oliver had gone up the stairs there with the 3, and had thrown away ninety-sevens, and each time after forty-eight steps the one was back again. Nobody had known why.
-
-"Ninety-seven is a prime," said Oliver slowly. "So the dial has got ninety-six stones. And somebody visits them all." He pushed his soup away. "If that somebody comes to the 3 at an *even* beat, then the 3 goes round with double steps. And ninety-six in double steps ..."
-
-"But who is it? We'd have to try them all."
-
-"Ten," said the organ man, who had just counted the plates.
-
-"Ten times ten is a hundred," said Alice. "Less ninety-seven." She put the spoon down very slowly. "*Three.* Oliver, the 3 is two steps of the 10!"
-
-But did the 10 visit everyone? For ninety-six one must look at beat forty-eight and at beat thirty-two, they knew that since Wednesday. Forty-eight steps of the 10 are twenty-four steps of the 3, and thirty-two are sixteen. Oliver shut his eyes. He had been up those stairs twenty-five times, and he could still see the chalk.
-
-"Step sixteen," he said, "sixty-one. Step twenty-four, ninety-six. Neither of them is a one." He opened his eyes. "It was all on the stairs. I walked past it all night."
-
-![Figure 5. The dial that is counted by ninety-seven, in the order of the 10. The 3 takes two steps at a time, and it sees every second stone. That makes forty-eight.](figs/5-double.svg)
+On Thursday Lennadom took the list down. The children were expected, forty-eight of them, one for each unit of the dial with 65 stones, and on this dial nobody visits everybody, so there is no such list. All of them would start on stone 1 at the same beat, and the cook had only one bell. At which beat are all of them at home together?
 
 ## The mathematical secret
 
-Let $g$ be a primitive root modulo $n$. Then each unit $a$ is a power of $g$, and the exponent $k$ with
+> **The index.** Let $g$ be a primitive root modulo $n$, and $a$ a unit. The **index** $\operatorname{ind}_g(a)$ is the only $k$ with $0\le k<\varphi(n)$ and $g^k\equiv a\pmod n$. It is also called the **discrete logarithm** of $a$. The following rules hold modulo $\varphi(n)$:
+>
+> $$\begin{gathered}\operatorname{ind}_g(ab)\equiv\operatorname{ind}_g(a)+\operatorname{ind}_g(b)\\\operatorname{ind}_g(a^m)\equiv m\cdot\operatorname{ind}_g(a)\end{gathered}$$
+>
+> **Powers that hit a stone.** Let $d=\gcd(k,\varphi(n))$. Then $x^k\equiv a\pmod n$ has a solution exactly when
+>
+> $$a^{\varphi(n)/d}\equiv1\pmod n,$$
+>
+> and then it has exactly $d$ solutions. Such an $a$ is called a **$k$-th power residue**. There are $\varphi(n)/d$ of them.
 
-$$g^k\equiv a\pmod n,\qquad 0\le k<\varphi(n),$$
+Two different moduli stand in these lines. The stones are counted modulo $n$, the beats modulo $\varphi(n)$. For $k=2$ and an odd prime $n=p$ one has $d=2$, so exactly half of the units are squares. The method with the slip is called **baby steps and giant steps**, and it needs about $2\sqrt{\varphi(n)}$ multiplications.
 
-is called the **index** of $a$ to the base $g$, or also its discrete logarithm. We write $\operatorname{ind}_g(a)$. Alice's second list is the table of $\operatorname{ind}_2$ modulo 13. The rules are those of logarithms, only that one counts by $\varphi(n)$ in the exponent:
+## Alice's notebook
 
-$$\operatorname{ind}_g(ab)\equiv\operatorname{ind}_g(a)+\operatorname{ind}_g(b),\qquad\operatorname{ind}_g(a^m)\equiv m\,\operatorname{ind}_g(a)\pmod{\varphi(n)}.$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Index | The beat for the kitchen window | Turning a stone into an exponent |
+| Product becomes sum | Two trays on one pin | Multiplying, and solving equations |
+| Beats modulo $\varphi(n)$ | Thirteen stones, but twelve beats | Not falling into Oliver's trap |
+| $d$ solutions or none | The three owners of a handkerchief | Deciding if $x^k\equiv a$ can be solved |
+| Small steps, big leaps | A slip with ten stones | Finding a beat without the whole list |
+| Quick there, slow back | The stone called across the yard | Agreeing on a secret in public |
 
-The reason is short: $g^i\cdot g^j=g^{i+j}$, and $g^i\equiv g^j$ holds exactly when $i\equiv j\pmod{\varphi(n)}$.
+## Think about it
 
-**Why forty-eight.** The dancer $a$ takes $\operatorname{ind}_g(a)$ beats at a time. So the order of $a$ is $\varphi(n)$ divided by $\gcd(\operatorname{ind}_g(a),\varphi(n))$. Modulo 97 the 10 is a primitive root, and $10^2\equiv 3$. So the 3 has index 2 and order $96/2=48$.
+1. Find the beats of the stones 10 and 12 on the list of dancer 2. Which stone does the list give for $10\cdot12$?
+2. A handkerchief lies on stone 8, lost at beat 3. Test with $a^4\equiv1$ if a dancer can have lost it.
+3. In the dial with 23 stones Alice takes the beat 3 in place of 6. Oliver calls 19 as before. What does she call, and what is the secret?
 
-**Taking roots.** Which $x$ has $x^5\equiv 7\pmod{13}$? Let $y$ be the index of $x$. Then $5y\equiv 11\pmod{12}$. Times 5 gives $y\equiv 55\equiv 7$, and at beat 7 there is the 11. So $x\equiv 11$, and it is the only one. A power has turned into a linear congruence, as in 1.3.
-
-**How many roots?** For $x^m\equiv a$ let $d=\gcd(m,\varphi(n))$. If $d$ divides the index of $a$, there are exactly $d$ solutions, and otherwise there is none. One can test it without a list:
-
-$$a^{\varphi(n)/d}\equiv 1\pmod n.$$
-
-For an odd prime $p$ and $m=2$ this says which numbers are squares, and that is the subject of Chapter 3.
-
-**Two directions.** From the beat to the stone it is quick, even with large numbers, because one can square again and again. From the stone to the beat nobody knows a way that is quick for every large prime. One need not walk past each stone, though. On a ring with $N$ stones, choose $m$ with $m^2\ge N$ and write down the first $m$ stones of the way. Then start at the stone you are looking for, and go back in leaps of $m$ beats, until you land on a stone that you have written down. These are the baby steps and the giant steps, about $2\sqrt N$ instead of $N$. For large primes even that is far too slow, and secrets are kept in that way, as the second card tells.
-
-## Try it at home: two rings of paper
-
-Cut two rings of paper, a large one and a smaller one that fits inside it. Divide both of them like a clock, and write on both, in the places of the hours, 1, 2, 4, 8, 3, 6, 12, 11, 9, 5, 10, 7. Turn the small ring until its 1 is under the 7 of the large one. Above each number of the small ring there stands now seven times that number, and the thirteens have already been thrown away. You have a machine that multiplies, and it only knows how to turn.
-
-## Puzzles
-
-1. Work out $5\cdot 11\cdot 6$ on the dial that is counted by thirteen, and only add.
-2. The man of stone 10 is first. At which beat does the hen cackle now, and at which beat comes the flute of stone 1?
-3. Three stones have the property that one lands on 5 if one takes them three times as a factor. Which ones are they?
-
-::: answers
-**1.** $9+7+5=21$, less 12 is 9, and at beat 9 there is the 5. **2.** The paper has been pushed on by ten. The hen comes at $11-10=1$. For the flute it is $0-10$, and that is 2 if one counts by twelve. **3.** The index $y$ must have $3y\equiv 9\pmod{12}$. So $y$ is 3, 7 or 11, and the stones are 8, 11 and 7. For the 7: $7\cdot7\cdot7=343=26\cdot13+5$.
+::: {.answers}
+**Answers.** 1. The beats are 10 and 6. The sum is 16, and without twelve it is 4. At beat 4 there is stone 3, and indeed $120=9\cdot13+3$. 2. $8^2=64$ is 12, and $12^2=144$ is 1. So yes, and there are three possible owners: the dancers 2, 5 and 6. 3. She calls $5^3=125$, which is stone 10. The secret is $19^3$, which is stone 5.
 :::
 
-## Where the story is not quite true
+## History notes
 
-A real barrel organ has a wooden barrel with pins in it, and nobody bends that round with two fingers. And no organ man lets a hen decide about the music. At least none has admitted it.
+**A table like the one of the logarithms.** The word "index" stands in the "Disquisitiones Arithmeticae" of Carl Friedrich Gauss, printed in 1801. He takes a primitive root as the base and calls the exponent of a number its index. He says himself what this is good for: such tables help with the numbers modulo a prime in much the same way that logarithms help with ordinary arithmetic, for there, too, a product becomes a sum. His example is the modulus 19 with the base 2.
 
-## On the landing
+*Source: C. F. Gauss, "Disquisitiones Arithmeticae", articles 57 and 58, English translation on Wikisource.*
 
-Alice had put a plaster on her blister. The three rolls that were too many she had rolled up and tied with a ribbon. She would not throw them away.
+**Two people and a listener.** In 1976 Whitfield Diffie and Martin Hellman printed the way in which Alice and Oliver found their stone. Their paper begins with the sentence "We stand today on the brink of a revolution in cryptography". They give an example with a prime that is written with 200 digits 0 and 1: whoever calls a stone needs at most 400 multiplications, and whoever wants to go back with the best method then known needs about $10^{30}$ operations. But they also say that they have no proof that a listener must go this long way. So the safety of what Alice and Oliver called across the yard has been a belief from the first day.
 
-"They're good rolls," said Oliver.
-
-"They're the *same* roll," said Alice. "That's what's so good about them."
-
-::: verse
-| Two times and three times, who cares how you do it?
-| Look for the hours, and add your way through it.
-| And if you would like to be first in the song,
-| don't write it again. Only push it along.
-:::
-
-Somebody coughed. In the gateway stood a child with a skipping rope. Behind the child stood another one, and behind that one the whole street was full.
-
-"We want to dance too," said the child with the rope. "All of us. At the *same time*."
-
-"How many are you?" asked Mistress Lennadom.
-
-"Forty-eight."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Who was it? · The gunner with the tables**
-
-In 1839 a thick Latin book came out in Berlin, the *Canon Arithmeticus* of the mathematician Carl Gustav Jacob Jacobi. In it are Alice's two lists for all the primes and powers of primes below 1000. Jacobi says in the introduction who worked out the tables for the primes: a careful person by the name of Kraemer, once a corporal of the artillery, who now and then had work as a clerk. Jacobi had found a way in which one hardly ever has to multiply, but only to put columns of numbers side by side. Kraemer was taught it and finished the work "very well and in a short time". Seven scholars looked for mistakes afterwards, and the ones they found fill the last pages.
-
-*Source: C. G. J. Jacobi, "Canon Arithmeticus", Berlin 1839, introduction, pages XXXII and XL.*
-:::
-
-::: card
-**At work today · A key that everybody may hear**
-
-Two people want to agree on a secret key, but each word they say can be overheard. In 1976 Whitfield Diffie and Martin Hellman showed a way. Both know a prime and a primitive root. Each of them thinks of a beat, keeps it secret, and calls out only the stone. Then each goes on from the stone of the other, by his own beat. Both arrive at the same stone, and nobody has called it out. Whoever listens would have to find the beat from the stone. For numbers of 200 bits, they wrote, the two need at most 400 multiplications, and a listener with the best way they knew about $10^{30}$ operations. Their paper begins: "We stand today on the brink of a revolution in cryptography."
-
-*Source: W. Diffie, M. E. Hellman, "New Directions in Cryptography", IEEE Transactions on Information Theory 22 (1976), pages 644 to 654.*
-:::
-
-::: links
-**Next tale:** 2.6, *One Bell for the End of the Dance*, where forty-eight children go off at once, and the bell may ring only one time.
-
-**Look back:** T1 1.7, *Doubling Instead of Walking*, where Oliver went up the stairs all night, and Alice asked under the bell: "Why forty-eight?"
-
-**A postcard from the station S18** (Exponentials and Logarithms): *"Dear Oliver, our dough doubles each hour. When somebody asks how big it is, we look at the clock. When somebody asks what time it is, we look at the dough. Edmund & Sons, Bread Branch."*
-
-**A postcard from the station S20** (Sequences and Series): *"Dear Alice, we have a staircase on which each step is twice as high as the last one. The people who count the steps are quicker than those who measure them. Edmund & Sons, Staircase Branch."*
-
-**In the Math3 Handbook:** T1, section 2.5, definitions `def:ord-index` and `def:ord-power-residue`, proposition `prop:ord-index-rules`, theorem `thm:ord-power-residue`, and algorithm `alg:ord-bsgs`.
-:::
+*Source: W. Diffie and M. Hellman, "New Directions in Cryptography", IEEE Transactions on Information Theory 22 (1976), pages 644 to 654.*

@@ -1,222 +1,192 @@
 ---
 title: Những con số bằng chính tổng của mình
+form: 2
+quote: "Từ ngày mở phòng hồ sơ, sáng nào tôi cũng được lau bóng loáng. Giá có ai tựa vào tôi, dù chỉ một lần."
+by: "Một ô cửa ở cuối hành lang"
 ---
 
-::: sofar
-**Chuyện đã qua.** Alice cần một tờ giấy của phòng hồ sơ ước số, để quả đồi thứ năm nghe được chuông của những quả đồi khác. Tờ khai cho con số 12 của cô có bảy dòng, và bốn dòng đã điền xong, vì các phần của một số mà là người lạ thì được hỏi riêng từng phần. Tiếp theo là dòng năm: *Nó có bằng chính tổng của mình không?* Dòng này có hai cửa sổ, một cửa cho số chẵn, một cửa cho số lẻ. Cửa số lẻ xưa nay không có đèn. Thế mà tối thứ Ba này, ở đó có một ngọn đèn đang cháy, và một bà mặc áo ngày lễ hỏi Oliver có rảnh một lát không.
+Cuối hành lang có một ô cửa chưa từng ai dùng đến, và đó là ô cửa sạch nhất của cả phòng hồ sơ. Sáng nào bà trưởng phòng cũng tự tay lau kính bằng một miếng vải mềm. Trên mặt kính gắn tấm biển nhỏ: SỐ HOÀN HẢO LẺ.
+
+Alice hỏi ai hay đến ô cửa này. Chẳng ai cả, bà trưởng phòng thì thầm. Hôm qua cũng chẳng có ai. Nhưng biết đâu đấy, và nếu có khách đến thật mà kính lại đầy bụi thì xấu hổ lắm.
+
+![Hình 1. Ô cửa ở cuối hành lang. Tấm biển cho biết ô ấy dành cho ai.](figs/01-vi.svg)
+
+Hai bạn đến đây vì số 28. Các ước nhỏ hơn của 28 cộng lại thành đúng 28, và Alice muốn biết còn ai làm được như vậy.
+
+## Chiếc cân hai đĩa
+
+Người thư ký ở quầy thứ hai cho hai bạn mượn chiếc cân. Vị khách ngồi vào đĩa bên trái. Đĩa bên phải để dành cho **các ước nhỏ hơn**, tức là mọi ước trừ chính số ấy. Rồi xem bên nào chìm xuống.
+
+![Hình 2. Ba vị khách trên cân. Bên trái là con số, bên phải là các ước nhỏ hơn của số ấy.](figs/02-vi.svg)
+
+| Vị khách | Các ước nhỏ hơn | Cộng lại | Tên gọi |
+|---:|---|---:|---|
+| 10 | 1, 2, 5 | 8 | thiếu hụt |
+| 12 | 1, 2, 3, 4, 6 | 16 | phong phú |
+| 6 | 1, 2, 3 | 6 | **hoàn hảo** |
+| 28 | 1, 2, 4, 7, 14 | 28 | **hoàn hảo** |
+
+Đĩa phải nhẹ hơn thì đó là **số thiếu hụt**. Đĩa phải nặng hơn thì đó là **số phong phú**. Hai đĩa ngang nhau thì đó là **số hoàn hảo**. Quầy thứ hai vốn cộng tất cả các ước, kể cả chính số ấy, nên nói theo tiếng của quầy này thì $n$ hoàn hảo khi $\sigma(n)=2n$.
+
+## Bốn cái tên trên tường
+
+Đến chiều, Oliver đã cân được vô số con số. Chiếc máy tính trong góc cân nốt những số còn lại cho đến mười nghìn, và chỉ có đúng bốn số hoàn hảo: 6, 28, 496 và 8128. Cậu viết chúng lên tường, số này dưới số kia, lùi lại một bước, và nhìn ra một quy luật.
+
+Số thứ nhất có một chữ số, số thứ hai có hai, số thứ ba có ba, số thứ tư có bốn. Còn chữ số tận cùng là 6, 8, 6, 8, đều như hai bàn chân đang bước. Thế thì số hoàn hảo thứ năm phải có năm chữ số và tận cùng là 6. Oliver không đợi khách đến. Cậu đóng luôn một chiếc ghế.
+
+::: {.verse}
+**Chiếc ghế cho vị thứ năm**
+
+| Cậu đóng xong chiếc ghế
+| Dành cho khách thứ năm,
+| Rồi ngồi bên bậc cửa
+| Nghe tiếng bước xa xăm.
+|
+| "Ông đầu có một chữ,
+| Ông thứ nhì có hai,
+| Cứ thế mà đếm tới,
+| Năm chữ, chẳng thể sai!"
+|
+| Tối mịt, khách mới đến,
+| Chùi giày trước bậc thềm.
+| Không năm mà tám chữ,
+| Ghế nào ngồi cho êm?
+|
+| Khách bảo: "Ông em họ
+| Mười chữ, đuôi giống tôi."
+| Oliver nghe vậy
+| Kéo ghế ra mà ngồi.
 :::
 
-"Cháu ạ?" Oliver nói.
+| Thứ tự | Số hoàn hảo | Số chữ số | Chữ số tận cùng |
+|---:|---:|---:|---:|
+| 1 đến 4 | 6, 28, 496, 8128 | 1, 2, 3, 4 | 6, 8, 6, 8 |
+| 5 | 33 550 336 | 8, không phải 5 | 6 |
+| 6 | 8 589 869 056 | 10, không phải 6 | 6, không phải 8 |
 
-"Cháu là số lẻ," bà nói. Bà mở một quyển sổ lớn, và bụi bay ra như bột mì. "361. Cháu cho bà biết những số nào chia hết cháu. Không kể chính cháu."
+Cả bốn số đều khớp, mà chẳng chứng tỏ được gì. Alice muốn biết lý do, nên cô bé mở va li ra xem.
 
-"Một ạ," Oliver nói. "Với mười chín."
+## Trong va li hoàn hảo có gì?
 
-"Hai mươi." Bà viết chậm rãi, và nắn nót nhất là con số không. "Mà cháu cần 361. Thiếu rồi." Bà ngắm dòng chữ hồi lâu. "Dòng đầu tiên sau mười tám năm đấy," bà nói.
+| Số | Các khối 2 | Khối còn lại |
+|---:|---|---|
+| 6 | 2 | $3=4-1$ |
+| 28 | 2, 2 | $7=8-1$ |
+| 496 | 2, 2, 2, 2 | $31=32-1$ |
+| 8128 | sáu khối | $127=128-1$ |
 
-"Nhưng ở đây lúc nào chẳng có số lẻ ạ!" Alice nói. "Bà 5.035 là số lẻ. Số 19 với số 53 cũng thế."
+Vài khối 2, và đúng một số nguyên tố khác. Số nguyên tố ấy lần nào cũng kém một số trong dãy 2, 4, 8, 16, 32, ... đúng một đơn vị. Sao điều đó lại làm cân thăng bằng? Alice xếp các ước nhỏ hơn của 28 thành những thanh gỗ. Trước tiên là những ước không chứa 7: 1, 2 và 4. Sau đó là những ước có chứa 7: 7 và 14.
 
-"Họ sang chỗ đồng nghiệp của bà." Bà hất đầu sang bên trái, nơi cửa chớp đã hạ. "Chú ấy ghi *thiếu* vào tờ khai, chẳng đếm. Chú ấy bảo số lẻ thì bao giờ cũng quá bé, ghi thế cho đỡ tốn mực. Thế là bà ngồi trong bóng tối, rồi có một dạo bà thôi không mang bánh mì theo nữa." Bà thổi bụi trên trang giấy. "Nhưng hôm thứ Hai, bà nghe qua vách có người thò tay vào trống và *chọn* một số lẻ. Cố ý chọn. Nên bà đem áo ra là."
+![Hình 3. Các thanh gỗ của 28. Ba thanh đầu dài tổng cộng 7. Mỗi thanh xám gộp tất cả những gì đã xếp trước đó, và ước tiếp theo dài đúng bằng thanh xám.](figs/03-vi.svg)
 
-Oliver nhìn tấm thẻ của mình. Sau tấm thẻ, cậu ngồi thẳng lên một chút.
+Ba thanh nhỏ dài tổng cộng $1+2+4=7$. Từ câu chuyện trước ta đã biết vì sao: tổng một hàng như thế luôn kém số kế tiếp của hàng một đơn vị, mà số kế tiếp là 8. Đúng lúc ấy ước 7 bước vào, dài bằng tất cả những gì đã xếp. Gộp lại là 14. Rồi ước 14 bước vào, lại dài bằng tất cả những gì đã xếp, gộp lại là 28. Mỗi ước mới làm độ dài tăng gấp đôi, và lần gấp đôi cuối cùng dừng lại ở chính vị khách.
 
-## Tám lần thiếu
+Với 496 cũng vậy: $1+2+4+8+16=31$, rồi 31 bước vào, và cứ thế thành 62, 124, 248, 496. Số nguyên tố kia phải dài đúng bằng các thanh nhỏ gộp lại. Nếu các thanh nhỏ là $1,2,4,\ldots,2^{k-1}$, tức là $k$ thanh, thì tổng cộng dài $2^k-1$. Euclid, người Hy Lạp, đã viết công thức này hơn hai nghìn năm trước: nếu $2^k-1$ là số nguyên tố thì
 
-Thứ Tư, ngày 31, tấm bảng trong sảnh ghi *NGÀY 5.037*, và cả hai cửa sổ đều mở.
+$$2^{k-1}\cdot(2^k-1)\quad\text{là số hoàn hảo.}$$
 
-Cửa bên trái treo bốn bức hình khung vàng: 6, 28, 496 và 8.128. "Đây là những vị bằng chính tổng của mình," chú thư ký số chẵn nói. Chú rất tự hào về họ. "Lấy những số chia hết 6, bỏ chính số 6 ra, thì còn 1, 2 và 3. Cộng lại là 6! Không thiếu, không thừa. Hai nghìn năm nay ai cũng biết bốn vị này." Nhân thể chú làm luôn cho Alice. "Mười hai hả? Một, hai, ba, bốn, sáu là 16. Thừa. *Không.* Mời người tiếp theo."
+## Chỗ dây chuyền bị đứt
 
-Thế là dòng năm đã điền xong. Alice có thể đi được rồi.
+Giữa 7 và 31 có một bước bị bỏ qua. Sau $1+2+4$ là $1+2+4+8=15$, và $8\cdot15=120$. Vậy 120 có hoàn hảo không? Dây chuyền chạy trơn tru: 15, 30, 60, 120. Oliver đặt lên cân, và đĩa bên phải đập đánh rầm xuống bàn.
 
-Nhưng ở cửa bên phải cũng treo một cái khung, vàng y như thế. Khung có kính, và sau kính chẳng có gì ngoài miếng bìa xám.
+![Hình 4. Các ước nhỏ hơn của 120. Riêng các thanh xám đã đủ 120. Các thanh cam có mặt chỉ vì 15 không phải số nguyên tố.](figs/04-vi.svg)
 
-"Khung này dành cho ai ạ?" cô hỏi.
+Các thanh của dây chuyền có đủ cả. Nhưng 15 là $3\cdot5$, nên từ va li còn xếp được thêm những túi khác: 3, 5, 6, 10 và cứ thế đến 40. Chúng góp thêm 120 nữa, và đĩa phải nặng gấp đôi đĩa trái. Một số nguyên tố thì không có túi nào nhỏ hơn, trừ túi 1. Vì thế khối thứ hai phải là số nguyên tố, không thì công thức hỏng.
 
-"Cho một số lẻ bằng chính tổng của mình," bà thư ký nói. "Nếu có."
+Với những $k$ nào thì $2^k-1$ là số nguyên tố? Nếu $k$ là hợp số thì khỏi hy vọng. Với $k=6$, hàng 32, 16, 8, 4, 2, 1 chia được thành từng nhóm hai số. Mỗi nhóm là 3 nhân với một số nào đó, nên cả hàng cũng là 3 nhân với một số. Chia thành nhóm ba thì được 7 nhân với một số. Nói chung, nếu $k$ chia được thành các nhóm bằng nhau thì tổng của một nhóm là ước của cả hàng.
 
-Kỳ lạ là thứ Tư ấy chỉ toàn khách số lẻ. Có cô bé bưng trà với số 1, rồi một số 3, một số 23, một số 69, một số 73, một số 219, một số 1.679, và một ông đội mũ mới, số 5.037. Bà không để ai sang bên trái. Lần đầu tiên sau mười tám năm, trước cửa bên phải có một hàng người, và bà trưởng phòng đi đôi dép nỉ đến xem.
+![Hình 5. Sáu con số chia thành nhóm. Vì 6 bằng 2 · 3 và bằng 3 · 2 nên 63 chia hết cho 3 và cho 7.](figs/05-vi.svg)
 
-Bà thư ký đếm. Số 3 chỉ có số 1. Số 69 được 27. Số 219 được 77. Ông 5.037 bỏ hẳn mũ ra để đếm, và được 2.067, chưa bằng một nửa.
+Có phải cứ $k$ nguyên tố thì $2^k-1$ cũng nguyên tố không? Oliver đã được chiếc ghế dạy cho một bài, nên lần này cậu thử trước đã.
 
-"Thiếu," bà ghi, tất cả tám lần.
+![Hình 6. Các số k từ 2 đến 13, bên dưới là tích của k số 2 bớt đi 1. Có dấu kiểm là số nguyên tố.](figs/06-vi.svg)
 
-"Nhưng cháu nghĩ chú đồng nghiệp của bà nói đúng ạ," Alice nói dè dặt. Cô không muốn nói câu ấy chút nào. "Số lẻ thì không có một nửa. Mà một nửa là phần ngon nhất! Đó là miếng to nhất có thể có. Thiếu miếng ấy thì chẳng bao giờ đủ được."
+Với 2, 3, 5 và 7 thì được, và đó là bốn cái tên trên tường. Với 11 thì không: $2^{11}-1=2047=23\cdot89$. Với 13 lại được, và cho ta vị khách có tám chữ số đi giày lấm bùn. Các số nguyên tố dạng $2^k-1$ gọi là **số nguyên tố Mersenne**. Mỗi số như thế dắt theo một số hoàn hảo.
 
-"Câu ấy bà nghe mười tám năm rồi," bà nói. "Cháu có dám đánh cuộc không?"
+## Không còn số chẵn nào khác
 
-"Cuộc gì ạ?"
+Liệu có một công thức khác cho số hoàn hảo chẵn không? Leonhard Euler đã chứng minh là không. Hãy bắt đầu với một trường hợp. Ta tìm số hoàn hảo có đúng hai khối 2 trong va li. Đó là số $4\cdot m$, với $m$ lẻ.
 
-"Ai thua thì lau kính."
+Vì $m$ lẻ nên 4 và $m$ lạ nhau, mà quầy thứ hai cho phép cắt thành hai số lạ nhau. Các ước 1, 2 và 4 có tổng là 7, nên tổng mọi ước của $4m$ là $7\cdot\sigma(m)$. Nếu số ấy hoàn hảo, tổng này phải bằng hai lần $4m$, tức là $7\cdot\sigma(m)=8\cdot m$. Vế trái chia hết cho 7. Mà 7 và 8 không có thừa số nguyên tố chung, nên 8 chẳng giúp được gì, và chính $m$ phải chia hết cho 7. Viết $m=7c$. Khi đó $\sigma(m)=8c$.
 
-Alice nhìn cái khung trống. Bụi trên đó dày như nỉ. "Vâng ạ," cô nói.
+![Hình 7. Mọi túi của m gộp lại dài 8c. Riêng túi 7c và túi c đã lấp đầy.](figs/07-vi.svg)
 
-![Hình 1. Quầy thứ năm vào thứ Tư. Bên trái treo 6, 28, 496 và 8.128. Bên phải là cái khung trống, nó đợi đã lâu lắm rồi.](figs/1-frames.svg)
+Bây giờ hãy nhìn các túi của $m$. Một túi là chính $m=7c$, một túi khác là $c$. Riêng hai túi ấy đã thành $8c$, tức là hết cả tổng, nên không có túi thứ ba. Nhưng túi 1 thì lúc nào cũng có mặt. Thế nên $c$ phải là 1, và $m$ là 7. Số cần tìm là 28, ngoài ra không còn số nào khác có đúng hai khối 2.
 
-## Bốn bức hình có gì chung
+Với ba khối 2 thì 7 và 8 đổi thành 15 và 16. Số 15 không phải số nguyên tố, nhưng 15 và 16 không có thừa số nguyên tố chung, vì hai số liền nhau thì không bao giờ có. Bởi vậy $m$ phải chia hết cho 15, và cũng như trên, hai túi $15c$ và $c$ lấp đầy đĩa cân. Ta được $c=1$ và $m=15$, ngoài túi 1 và túi 15 không còn túi nào. Nhưng thế thì 15 phải là số nguyên tố, mà 15 đâu phải. Vậy không có số hoàn hảo nào có đúng ba khối 2. Với số khối 2 khác thì $2^k-1$ và $2^k$ đứng vào chỗ của 7 và 8. Lần nào $m$ cũng là $2^k-1$ và chỉ có hai túi, nên phải là số nguyên tố. Công thức của Euclid cho ra tất cả các số hoàn hảo chẵn.
 
-Trong lúc ấy Oliver đứng ở cửa bên trái, mũi gần chạm vào kính. Cậu không để ý đến cái khung trống. Cậu muốn có bức hình thứ năm.
+## Ô cửa sạch bóng
 
-"Cháu lật ra sau xem được không ạ?" cậu hỏi.
+Còn các số lẻ? Người ta dễ nghĩ rằng số lẻ thì quá nhẹ, vì không có ước lớn $n/2$. Suốt một quãng dài đúng là thế. Mọi số lẻ đến 943 đều thiếu hụt. Rồi đến $945=3\cdot3\cdot3\cdot5\cdot7$, các ước nhỏ hơn nặng tới 975. Số lẻ có thể quá nhẹ, cũng có thể quá nặng. Có số lẻ nào vừa khít hay không thì chưa ai biết. Tính đến năm 2026, chưa ai tìm được một số hoàn hảo lẻ, cũng chưa ai chứng minh được là không có. Nếu có thì số ấy phải dài hơn 2200 chữ số. Nghe kể vậy, bà trưởng phòng gật đầu, rồi hà hơi lên mặt kính.
 
-Chú thư ký số chẵn nhăn mặt như thể có người đòi lật ngược bà nội chú. Nhưng chú vẫn lật. Mặt sau có những dòng chữ như trên mọi tấm thẻ.
+Cũng chưa ai biết các số hoàn hảo chẵn có bao giờ hết không. Mỗi số nguyên tố Mersenne cho một số, và đến cuối năm 2026 người ta biết 52 số nguyên tố như thế.
 
-*6 là 2 · 3. 28 là 2 · 2 · 7. 496 là 2 · 2 · 2 · 2 · 31. 8.128 là 2 · 2 · 2 · 2 · 2 · 2 · 127.*
+Các số nguyên tố Mersenne còn có ích theo cách riêng. Muốn thử xem một số có nguyên tố hay không, thì với các số dạng $2^k-1$ người ta thử nhanh hơn nhiều so với những số khác dài ngang như vậy. Vì thế số nguyên tố lớn nhất mà loài người biết là một trong những số ấy, và cuộc đi tìm số tiếp theo khiến máy tính của hàng nghìn tình nguyện viên thức thâu đêm.
 
-"Lúc đầu toàn số hai," Oliver nói, "rồi đến một người lạ. Hai và 3. Bốn và 7. Mười sáu và 31." Cậu bỗng im bặt. "Chúng gần *gấp đôi* nhau! Hai lần hai là bốn, bớt một là ba. Hai lần bốn là tám, bớt một là bảy. Hai lần 16 là 32, bớt một là 31. Lần nào cũng là số gấp đôi tiếp theo, mà thiếu mất một."
+## Con đường đã đi
 
-"Sao lại thiếu một?" giáo sư hỏi từ sau tờ báo.
+![Hình 8. Từ chiếc cân đến ô cửa chưa ai từng dùng.](figs/08-vi.svg)
 
-"Vì..." Oliver không biết. Cậu lấy tờ giấy kẻ ô, vẽ số 28 thành bốn hàng, mỗi hàng bảy ô, rồi tô màu từng người có mặt. Một ô cho số 1, hai ô cho số 2, bốn ô cho số 4. "Đây là hàng thứ nhất," cậu nói. "*Đầy* rồi. Một với hai với bốn là bảy. Thì ra vì thế mà thiếu một! Cộng các số gấp đôi từ đầu thì bao giờ cũng thiếu đúng một mới bằng số tiếp theo." Từ đây thì mọi việc tự chạy. Số 7 lấp đầy hàng thứ hai. Hai hàng đã đầy, mà 14 là hai hàng. "Cứ gấp đôi, gấp đôi, rồi xong. Không thừa gì, không thiếu gì. *Phải* đúng thôi!"
+Chiều xuống, người thư ký quầy thứ hai vừa cất các thanh gỗ vừa ngân nga. Đó là một bài hát lao động, và ông hát thật khẽ cho đúng nội quy:
 
-![Hình 2. Số 6, 28 và 496 vẽ thành hình chữ nhật. Các số gấp đôi lấp đầy hàng thứ nhất. Người lạ lấp đầy hàng thứ hai, và từ đó mỗi ước mới to bằng tất cả các hàng ở trên.](figs/2-rows.svg)
+::: {.verse}
+**Bài ca của chiếc cân**
 
-"Vậy cháu làm cho chú bức thứ năm đi," chú thư ký nói. Giọng chú hơi khàn.
-
-Oliver nhìn danh sách của mình. "Giữa 4 và 16 họ bỏ sót số 8! Tám lần 15. Là 120 ạ."
-
-Chú thư ký đếm. Chú đếm hai lần. "240," chú nói. "Đúng gấp đôi. Thừa nhiều quá, cháu ạ."
-
-"Nhưng hình chữ nhật đầy rồi mà! Một, hai, bốn, tám, mười lăm, ba mươi, sáu mươi..."
-
-"Thế số 3 đâu ạ?" Alice hỏi từ cửa bên kia. "Còn số 5 nữa?"
-
-Oliver rên lên. Số 15 đâu phải một người lạ. Đó là hai người, một số 3 và một số 5 khoác chung một cái áo, và họ kéo theo cả họ hàng. "Phải là *số nguyên tố* mới được," cậu nói. "63 cũng không phải. 127 thì phải, nhưng treo ở kia rồi. 255 không phải..."
-
-Cậu đi được đến 8.191. Đến đó cậu chạy sang quầy thứ nhất. "Có số nào chia hết số này không ạ?" cậu hỏi.
-
-Đã nhiều năm nay chưa ai hỏi người thư ký thứ nhất một câu hay như thế. Chú được thử hết, cho đến tận 90. Mười một rưỡi chú đặt bút xuống, mặt rạng rỡ. "Không có số nào," chú nói.
-
-"Vậy là 4.096 lần 8.191!" Oliver reo. "Tức là..."
-
-"33.550.336," cô thư ký thứ hai nói, cô chỉ đợi có thế.
-
-"Vị này," chú thư ký số chẵn nói và xì mũi, "thì chú phải đóng cái khung rộng hơn."
-
-## Cuộc đánh cuộc
-
-"Không có số hai thì có làm được không?" bà thư ký ở cửa bên phải hỏi.
-
-Oliver thử. Cậu thử với số ba, một với ba với chín là 13, và số ấy chẳng khớp vào đâu. "Có số hai thì hàng thứ nhất tự đầy," mãi cậu mới nói. "Với các số khác thì lúc nào cũng hở một chỗ. Cháu không có cách làm cho bà. Cháu xin lỗi bà."
-
-"Cháu thì có cách làm cho *thiếu* đây ạ," Alice nói. Từ nãy cô vẫn viết. Cô muốn thắng thật, nhưng muốn thắng cho đàng hoàng, nên cô đi tìm số lẻ nào khó hạ nhất. "Nếu chỉ có số 3 thì được 1. Phải lấy những số bé, vì số bé cho miếng to. Mà phải khác nhau! Số 15 đã được 9. Số 45 được 33. Thêm số 7 vào, 105, thì được 87. Rồi bà xem này, gấp ba lên, 315! Nó được 309. Chỉ thiếu có sáu. Cứ mỗi lúc một gần. Nhưng không bao giờ tới."
-
-"Không bao giờ à?" giáo sư hỏi.
-
-Trước khi đọc tiếp, bạn thử tự làm xem. Dòng của 315 là *3 · 3 · 5 · 7*. Bạn sẽ thêm gì vào để được nhiều hơn một chút? Quy tắc hôm qua sẽ giúp bạn: hỏi riêng từng phần, rồi nhân lại.
-
-Alice nhìn số 315. Cô nhìn những số ba đã dùng, và mới chỉ có hai số. *Mình có thể thêm một số nữa*, cô nghĩ, rồi cô nghĩ giá mà đừng thêm. Nhưng chẳng tránh được. Nó nằm sờ sờ ra đó.
-
-"27, 5 và 7," cô nói khẽ. "Là 945 ạ. Số 27 được 40, số 5 được 6, số 7 được 8. Thành 1.920. Rồi cháu bớt chính số ấy đi..." Cô tính lại lần nữa ở mặt sau tờ giấy.
-
-"Thế nào?" bà thư ký hỏi.
-
-"975 ạ," Alice nói. "Thế là *thừa* 30."
-
-Yên lặng đến nỗi nghe được cả tiếng ngọn đèn.
-
-"Mà nó là số lẻ," Alice nói. "Nó không có một nửa. Nhưng nó có một phần ba, một phần năm, một phần bảy, một phần chín, gộp cả lại thì quá đủ." Cô đặt bút chì xuống. "Cháu nhầm rồi ạ. Chú đồng nghiệp của bà cũng nhầm."
-
-Bà mặc áo ngày lễ nắm lấy mép quầy. Rồi bà viết vào quyển sổ lớn, ngay dưới số hai mươi của Oliver. *945. Thừa.* Bà ấn bút mạnh đến nỗi lật sang ba trang sau vẫn còn thấy vết.
-
-"Cháu đi lấy khăn lau ạ," Alice nói.
-
-![Hình 3. Các số lẻ rót đầy cốc của mình đến đâu. Số 315 chỉ thiếu có sáu. Số 945 thì tràn.](figs/3-glasses.svg)
-
-::: {.play #empty-frame}
-![](figs/play-still.svg)
-
-**Ai vừa cái khung này?** Bạn bỏ các số nguyên tố vào túi rồi lại lấy ra. Chúng được nhân với nhau, và thanh màu cho thấy các ước bé hơn cộng lại được bao nhiêu. Hãy tìm ít nhất ba số bằng chính tổng của mình. Hãy tìm một số lẻ bị thừa. Rồi bạn thử tìm người cho cái khung trống. Nếu chơi trên giấy, bạn cần quy tắc của truyện 5.2: hỏi từng phần, nhân lại, rồi bớt đi chính số ấy.
+| Một, hai, rồi bốn đứng hàng,
+|     Bảy vào nằm cạnh, dài ngang cả ba.
+| Gấp đôi, gấp nữa, thế là
+|     Đòn cân đứng lặng, chẳng sa bên nào.
+| Mười lăm hí hửng bước vào,
+|     Ba, năm giấu túi, làm sao mà hay?
+| Túi con đổ xuống tràn tay,
+|     Đĩa cân rơi bịch, bụi bay ngang trời.
+| Cuối nhà, ô cửa sáng ngời,
+|     Bao năm vẫn đợi một người khách xa.
 :::
+
+Rồi ông gấp cuốn sổ của quầy thứ hai lại và mang vào một căn phòng phía sau chiếc cân. Qua khe cửa, Alice thấy những giá sách cao đến tận trần. Cuốn sổ được cắm vào khoảng trống giữa hai cuốn khác, mỏng hơn hẳn, và trông cả ba như người một nhà. Những cuốn sổ ấy từ đâu mà có?
 
 ## Bí mật toán học
 
-Số $n$ gọi là **số hoàn hảo** nếu các ước của nó, không kể $n$, cộng lại bằng $n$, tức là $\sigma(n)=2n$. Nếu tổng ấy bé hơn thì $n$ là **số thiếu**, nếu lớn hơn thì $n$ là **số dư**.
+> **Định nghĩa.** Số nguyên dương $n$ là **số hoàn hảo** nếu $\sigma(n)=2n$, **số phong phú** nếu $\sigma(n)>2n$, và **số thiếu hụt** nếu $\sigma(n)<2n$.
+>
+> **Định lý (Euclid và Euler).** Số chẵn $n$ là số hoàn hảo khi và chỉ khi
+>
+> $$n=2^{k-1}(2^k-1)\quad\text{và }2^k-1\text{ là số nguyên tố.}$$
+>
+> **Số nguyên tố Mersenne.** Nếu $2^k-1$ là số nguyên tố thì $k$ là số nguyên tố. Điều ngược lại sai: $2^{11}-1=23\cdot89$.
+>
+> **Câu hỏi còn mở (2026).** Có số hoàn hảo lẻ không? Có vô hạn số nguyên tố Mersenne không?
 
-**Cách làm của Euclid.** Nếu $q=2^p-1$ là số nguyên tố thì $n=2^{p-1}q$ hoàn hảo. Hai phần là người lạ, nên ta được hỏi riêng từng phần:
+Cách đọc: $\sigma(n)$ là tổng mọi ước của $n$, kể cả chính $n$, nên phần nằm trên đĩa phải là $\sigma(n)-n$. "Khi và chỉ khi" nói hai điều: số nào có dạng này cũng hoàn hảo, và số hoàn hảo chẵn nào cũng có dạng này. Điều ngược lại của một câu là câu ấy với hai vế đổi chỗ cho nhau.
 
-$$\sigma(n)=\sigma(2^{p-1})\,\sigma(q)=(2^p-1)(q+1)=q\cdot 2^p=2n.$$
+## Sổ tay của Alice
 
-**Câu trả lời của Euler.** Ngoài ra không còn số chẵn nào khác. Cho $n=2^{k-1}m$ hoàn hảo, với $k\ge2$ và $m$ lẻ. Khi đó $(2^k-1)\,\sigma(m)=2^km$. Vậy $2^k-1$ chia hết $m$, viết $m=(2^k-1)c$, và ta được $\sigma(m)=2^kc=m+c$. Nhưng $m$ và $c$ đã là hai ước của $m$ rồi. Không còn chỗ cho ước thứ ba. Vậy $m$ là số nguyên tố và $c=1$.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Hoàn hảo, phong phú, thiếu hụt | Ba chiếc cân | Xếp loại các số theo ước |
+| Công thức của Euclid | Thanh mới dài bằng mọi thanh trước đó | Tạo ra số hoàn hảo |
+| Cần một số nguyên tố | Các thanh cam của 120 | Biết khi nào công thức hỏng |
+| $k$ phải là số nguyên tố | Sáu con số chia nhóm đều | Khỏi thử những số vô ích |
+| Định lý Euler | Hai túi lấp đầy đĩa cân | Biết rằng không sót số chẵn nào |
+| Số hoàn hảo lẻ | Ô cửa sạch bóng | Nhớ điều chưa ai biết |
 
-Số nguyên tố dạng $2^p-1$ gọi là **số nguyên tố Mersenne**. Muốn thế thì $p$ cũng phải là số nguyên tố, nhưng như vậy vẫn chưa đủ: $2^{11}-1=2047=23\cdot89$. Vậy ai tìm được một số nguyên tố Mersenne mới thì cũng tìm được một số hoàn hảo mới. Chúng có bao giờ hết không, chưa ai biết. Có số hoàn hảo lẻ nào không, cũng chưa ai biết.
+## Thử nghĩ xem
 
-## Thử tại nhà: hình chữ nhật tự đầy
+1. Các số 2, 4, 8, 16, 32 không bao giờ hoàn hảo. Đĩa bên phải còn thiếu bao nhiêu, và vì sao lần nào cũng thiếu chừng ấy?
+2. Hãy cân 12, 18, 24 và 30. Đó đều là các bội của 6 lớn hơn 6. Vì sao số nào cũng quá nặng?
+3. Với $k=9$, hãy tìm một ước của $2^9-1=511$ mà không phải thử lần lượt từng số.
 
-Lấy giấy kẻ ô, vẽ hình chữ nhật 4 hàng, mỗi hàng 7 ô. Tô lần lượt các ước của 28, là 1, 2, 4, 7 và 14, mỗi số một màu. Vừa khít. Bây giờ vẽ 8 hàng, mỗi hàng 15 ô, tức là 120. Xếp vào đó 1, 2, 4, 8, 15, 30 và 60. Lại đầy! Nhưng 3, 5, 6, 10, 12, 20, 24 và 40 còn đứng ở ngoài và cũng đòi vào. Tất cả bọn họ cộng lại là bao nhiêu?
-
-## Câu đố
-
-1. Thiếu, thừa hay vừa khít: 8, 20 và 70?
-2. Sau 64 lần 127, danh sách của Oliver còn 128 lần 255, 256 lần 511, rồi 512 lần 1.023. Cả ba đều không được đóng khung. Với mỗi số lớn trong đó, bạn tìm một số chia hết nó.
-3. Hai vị khách 220 và 284 bao giờ cũng đi cùng nhau. Không ai bằng chính tổng của mình. Bạn cộng những số chia hết từng người, không kể chính người ấy. Bạn thấy gì?
-
-::: answers
-**1.** 8 được 7, thiếu một. 20 được 22, 70 được 74, cả hai đều thừa. **2.** 3 chia hết 255 và 1.023, còn 7 chia hết 511. **3.** 220 được 284, còn 284 được 220. Người này là tổng của người kia. Những cặp như thế gọi là cặp số bạn bè, và đây là cặp bé nhất.
+::: {.answers}
+**Lời giải.** 1. Luôn thiếu 1. Các ước nhỏ hơn của 32 có tổng $1+2+4+8+16=31$, và một hàng như thế luôn kém số kế tiếp một đơn vị. 2. Nếu $n=6c$ thì $n/2$, $n/3$ và $n/6$ là các ước nhỏ hơn của $n$, mà $\frac12+\frac13+\frac16=1$, nên riêng ba ước này đã đủ $n$. Vì $c$ lớn hơn 1, ước 1 là một ước khác nữa, và đĩa cân chìm xuống. 3. 9 gồm ba nhóm ba, nên tổng của một nhóm, $4+2+1=7$, là ước của 511. Quả thật $511=7\cdot73$.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Trong một buổi sáng Oliver tìm ra điều mà Euclid đã viết vào khoảng năm 300 trước Công nguyên, nhưng cậu có sẵn bốn bức hình để nhìn, và đã có người treo chúng lên cho cậu. Còn việc ngoài ra không có số chẵn nào khác thì phải đợi đến Euler, chừng hai nghìn năm sau. Tìm trong một ngày thì cũng chẳng nói lên được bao nhiêu. Đến 2.000 thì không số lẻ nào vừa. Dùng máy tính, người ta đã đi xa hơn thế rất nhiều, và điều họ biết nằm trên một trong hai tấm thẻ.
+**Mười cái miệng và ba hàm răng.** Vào khoảng năm 100, Nicomachus ở Gerasa viết một cuốn sách về các con số. Với ông, số phong phú giống một con vật có mười cái miệng hoặc chín cái môi và ba hàm răng, còn số thiếu hụt giống con vật một mắt. Các số hoàn hảo đứng ở giữa, nơi ông thấy có đức hạnh và cái đẹp. Ông còn nói, không kèm chứng minh nào, rằng các số hoàn hảo lần lượt tận cùng bằng 6 và 8, và ứng với mỗi số chữ số thì có đúng một số hoàn hảo. Ông biết bốn số. Suốt nhiều thế kỷ, người ta tin lời ông. Khoảng 400 năm trước đó, Euclid đã chứng minh những điều ông viết về số hoàn hảo.
 
-## Trên bến tàu
+*Nguồn: MacTutor History of Mathematics, J. J. O'Connor và E. F. Robertson, "Perfect numbers".*
 
-"Nếu 315 thiếu, còn 945 thừa," Oliver nói lúc giữa trưa, "thì *ở giữa* phải có một số vừa khít chứ!"
+**Số nguyên tố có 41 024 320 chữ số.** Ngày 12 tháng 10 năm 2024, một máy tính của dự án tìm kiếm GIMPS tìm ra số nguyên tố $2^{136279841}-1$. Người đứng sau là Luke Durant. Suốt 28 năm trước đó, các số nguyên tố lớn nhất đều do máy tính cá nhân bình thường tìm ra. Số này thì do bộ xử lý đồ họa tìm ra. Đi kèm với số ấy là một số hoàn hảo dài hơn 82 triệu chữ số.
 
-"Phải có à?" giáo sư hỏi.
-
-Họ muốn biết cho ra. Tám vị khách ở lại, dù họ đã có thể về nhà. Mỗi người được một tờ giấy với một trăm hai mươi lăm số lẻ, và bà thư ký chỉ cho họ cách hỏi từng phần. Đến năm giờ thì họ đã xong mọi số lẻ cho đến 2.000. Hai số bị thừa, là 945 và 1.575. Số 1.155 thiếu đúng sáu, giống hệt số 315. Tất cả các số khác đều lệch xa hơn, trừ vài số bé tí. Không ai vừa khít.
-
-Sáu giờ, quả chuông thứ hai kêu trên đồi của nó, quả thứ sáu cũng thế. Alice đứng áp tai vào cửa chớp, tay cầm khăn lau, và chẳng nghe thấy quả nào.
-
-Rồi cô lau kính. Cô lau cẩn thận, cả các góc. Lau xong thì miếng bìa xám phía sau trông gần như mới.
-
-"Thế nào?" bà thư ký hỏi. "Bà ghi gì vào sổ đây? Bà trưởng phòng muốn cửa sổ nào cũng có câu trả lời."
-
-"Ghi là không có ạ," Oliver nói. Cậu mệt rồi.
-
-"Mình có biết thế đâu," Alice nói. "Mình chỉ biết là đến 2.000 thì không có. Hôm nay em đã nói *không bao giờ* một lần rồi." Cô gấp cái khăn lại. "Bà ghi giúp chúng cháu là chúng cháu đã tìm, và chúng cháu không biết ạ."
-
-Bà nhìn cô một lúc. "Mười tám năm trước có người bảo bà là không có, rồi tắt đèn," bà nói. "Ông ta muốn về ăn tối." Bà cầm bút, và bà không ghi vào sổ. Bà viết lên miếng bìa xám, bằng nét chữ đẹp nhất của mình, rồi lắp kính lại như cũ.
-
-::: verse
-| Khung này chưa có ai vào,
-| tìm hoài chẳng thấy, biết sao bây giờ.
-| Có hay không có, còn ngờ,
-| đèn thì vẫn thắp, khung chờ vẫn treo.
-:::
-
-"Ai nói được câu như thế thì được vào chỗ để sổ," bà nói. "Người ấy sẽ không nhét vào đó điều gì sai." Bà lần trong cổ áo và lấy ra một chiếc chìa khóa buộc dây. "Các cháu đang tìm quyển sổ bị mất phải không? Quyển của quầy thứ bảy. Bà không có. Nhưng bà biết quyển nào từng đứng cạnh nó trên giá."
-
-Sau cái khung trống, ở trên tường, có một lỗ khóa.
-
-![Hình 4. Tối thứ Tư. Kính đã sạch, và sau cái khung là một cánh cửa.](figs/4-door.svg)
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Lời của chính họ · Mười lưỡi và chín môi**
-
-Khoảng năm 100, Nicomachus viết một cuốn sách về các con số, được người ta đọc suốt nhiều thế kỷ. Với ông, số nào có các phần cộng lại nhiều quá thì là một con quái vật, "giống như một con vật sinh ra có quá nhiều bộ phận, có 10 cái lưỡi như lời nhà thơ, và 10 cái miệng, hoặc có 9 cái môi, hoặc 3 hàm răng, hoặc 100 bàn tay". Con quái vật đầu tiên ông lấy làm ví dụ là số 12, số của Alice. Đứng giữa là những số hoàn hảo, và ông nêu tên bốn số: 6, 28, 496 và 8.128.
-
-*Nguồn: Nicomachus, "Introduction to Arithmetic", quyển I, chương 14, trích theo Jeff Miller, "Earliest Known Uses of Some of the Words of Mathematics", các mục "abundant number" và "perfect number".*
-:::
-
-::: card
-**Chưa ai biết · Ta biết gì về cái khung trống**
-
-Chưa ai tìm thấy một số hoàn hảo lẻ, và cũng chưa ai chứng minh được là không có. Nhưng về một người chưa gặp bao giờ, ta vẫn có thể chứng minh được vài điều. Pascal Ochem và Michaël Rao cho máy tính đi hết một cái cây khổng lồ gồm các trường hợp. Kết quả: nếu có thì nó lớn hơn 10 lũy thừa 1.500, tức là dài hơn 1.500 chữ số. Và mặt sau tấm thẻ của nó phải có ít nhất 101 số nguyên tố, số nào lặp lại thì đếm từng lần. Hai ông viết rằng từ đó đến nay họ đã đẩy con số thứ nhất lên 2.200.
-
-*Nguồn: Pascal Ochem, trang "Odd perfect numbers", LIRMM Montpellier, về công trình chung với Michaël Rao.*
-:::
-
-::: links
-**Truyện sau:** 5.4, *Hai quyển sổ, một tích*, nơi người ta trộn hai quyển sổ, và ra một quyển thứ ba vốn đã có sẵn.
-
-**Quay lại:** 5.2, *Hỏi từng phần rồi nhân lại*, nơi ta học cách hỏi riêng từng phần, và T1 3.3, *Hai cánh cổng đặc biệt*, nơi có một tấm thẻ kể về những số gấp đôi thiếu một.
-
-**Bưu thiếp từ ga D12** (Thuật toán): *"Oliver thân mến, máy của chúng tôi thử số lẻ từ lúc ăn sáng. Nó chẳng nói gì, mà không nói gì thì chưa phải là câu trả lời. Chúng tôi tra dầu rồi chạy tiếp. Edmund & Sons, chi nhánh Máy Tính."*
-
-**Trong Math3 Handbook:** T1, mục 5.3, định nghĩa `def:arf-perfect`, định lý `thm:arf-euclid-euler` và mệnh đề `prop:arf-mersenne-prime-exponent`.
-:::
+*Nguồn: Great Internet Mersenne Prime Search, "52nd Known Mersenne Prime Discovered", 21 tháng 10 năm 2024, và "List of Known Mersenne Prime Numbers"; P. Ochem, "Odd perfect numbers", LIRMM, về chặn 2200 chữ số.*

@@ -33,6 +33,8 @@ The formula of a tale can be right while the sentence beside it is wrong. Read e
 - a workshop without a play;
 - an English tale and a Vietnamese tale with different pictures, headings, formulas or tables;
 - a line break inside a paragraph, a dash, or a word from [style/banned.yaml](../style/banned.yaml);
+- a maths command that is not in [style/maths.txt](../style/maths.txt), because one unknown command stops the PDF of the whole book;
+- a displayed formula that is probably too wide for the page, by the estimate in [tools/width.py](../tools/width.py);
 - a picture that is different from the one that its program draws;
 - a number that `sums.py` finds wrong;
 - a folder whose name is not in the handbook.

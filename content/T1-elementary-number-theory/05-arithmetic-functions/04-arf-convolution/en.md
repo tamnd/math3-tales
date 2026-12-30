@@ -1,216 +1,199 @@
 ---
 title: Two Books, One Product
+form: 2
+quote: "I have a page for every number, and one opinion."
+by: "The book of ones, on the top shelf"
 ---
 
-::: sofar
-**The story so far.** Alice needs a paper, so that the bells of the other hills may be heard on the fifth hill. Five lines of her form for the number 12 are filled in. The sixth counter gives plus, minus or nothing, and the seventh is shut: it asks for the number's own amount, and the book with the own amounts has gone. On Wednesday Alice lost a bet about odd numbers and said so. For this the clerk of the empty frame took a key from her neck. Behind the frame there is a door, and she knows who stood next to the lost book.
+The key of the book room was as long as a trout, and the registrar carried it in front of her on a cushion. Alice had asked where the books came from, and for eleven years nobody at the Office of Divisors had asked about anything except the way out.
+
+Behind the scales the door opened. There were shelves up to the ceiling, and a smell of glue. In every book stood the answers of one counter, and the answer for the number $n$ stood on page $n$. The fat book of the second counter was still where they had seen it go in, between two thin neighbours. On page 12 it said 28, because the divisors of 12 add up to 28.
+
+![Figure 1. The book room. On each spine is the sign of the counter. The fat book of the sums stands between two thin ones.](figs/01-en.svg)
+
+The neighbour on the left was the book $\mathrm{id}$, which gives each number back to itself, so that on page 12 there is a 12. The one on the right was the book $1$. It has a 1 on every page, and one can read it through without getting excited. No counter keeps such books, because anybody can fill them without opening a suitcase. On the back of the fat one somebody had written with a pencil: *left with right*.
+
+"What does that mean?" whispered Alice.
+
+"That it was mixed from these two," whispered the registrar. "Many of our books can be mixed from thin ones."
+
+## How to mix two books
+
+Oliver opened both neighbours at page 12 and multiplied, because that was what the scissors had taught him. Twelve times one is 12. The fat book said 28. He tried it with plus and got 13.
+
+Here one does not ask only the number itself, one asks its divisors. The registrar cut a strip of paper, wrote the divisors of 12 on it from the smallest to the largest, and folded it in the middle.
+
+![Figure 2. The strip of 12, folded. The two numbers that lie on each other have the product 12. At the strip of 9 the fold goes through the 3.](figs/02-en.svg)
+
+Now the 1 lay on the 12, the 2 on the 6, and the 3 on the 4. Each time the product is 12. If $d$ divides 12, then $12/d$ is a divisor as well, and the larger the one, the smaller the other. Call the two numbers partners. If the number is a square, there is a divisor in the middle that is its own partner, like the 3 of 9.
+
+The partners tell you which pages to open. Open the first book at a divisor $d$ and the second at its partner $12/d$, and multiply what you find there. Do this for every divisor. There are six divisors, so there are six products: the pair of 2 and 6 is read once with 2 on the left, and once with 6 on the left. Add up the six products. The sum goes on page 12 of the new book.
+
+![Figure 3. Page 12 of the new book. Each column is one divisor d. The products in the bottom row are added.](figs/03-en.svg)
+
+The sum is 28. The left book brings the divisors themselves. The right book says 1 each time, which means no more than "this one may join in". So what comes out is the sum of the divisors, on this page and on each other one.
+
+This way of mixing is called the **Dirichlet convolution**, after a mathematician. Convolution is an old word for folding. One writes it with a star:
+
+$$(f*g)(n)=\sum_{d\mid n}f(d)\cdot g\!\left(\frac nd\right)$$
+
+The big sign is the Greek S for "sum". Below it stands what the sum runs through, here all $d$ that divide $n$. The star is not a times sign. $f\cdot g$ would be Oliver's first try, page 12 times page 12.
+
+## Books that were made of others
+
+There was a table in the room, with a lamp and a pot of glue. Oliver now mixed whatever he could reach. With the book of ones on the right he only had to add up.
+
+| First book | Its answers for 1, 2, 3, 4, 6, 12 | Mixed with $1$, page 12 | The same as |
+|---|---|---:|---|
+| $1$ | 1, 1, 1, 1, 1, 1 | 6 | $\tau$, how many divisors |
+| $\mathrm{id}$ | 1, 2, 3, 4, 6, 12 | 28 | $\sigma$, the sum of the divisors |
+| $\varphi$ | 1, 1, 2, 2, 2, 4 | 12 | $\mathrm{id}$, the number itself |
+
+The first row is counting: a 1 for each divisor. The third row is the one from the tiled rectangle, where the strangers of all divisors of a number made the number again.
+
+## Turned round and put in brackets
+
+Must one be careful which book is on the left? Turn the strip round. Now the 12 lies on the 1. They are still the same partners, and each pair is read there and back anyway, so the six products are the same. So $f*g=g*f$.
+
+With three books there is a second question. One can mix the first two and then add the third, or begin with the last two. Alice tried page 6. There a product of three numbers appears for each way to write $6=a\cdot b\cdot c$, with $a$ for the first book, $b$ for the second and $c$ for the third.
+
+![Figure 4. The nine ways to write 6 as a product of three numbers. On the left they lie in heaps with the same a · b, on the right in heaps with the same b · c.](figs/04-en.svg)
+
+If you begin with the first two books, you make heaps with the same $a\cdot b$. If you begin with the last two, you make heaps with the same $b\cdot c$. But they are the same nine cards both times, and in the end all heaps are thrown together. So the brackets may stand where they like: $(f*g)*h=f*(g*h)$.
+
+What is this good for? Alice mixed the book $\varphi$ with the book $\tau$. On page 12 she had to add $6+4+6+4+4+4$, and she got 28. That is the number in the fat book. Is $\varphi*\tau$ the same as $\sigma$? She could have mixed page after page without ever being sure of the next one. Instead she looked at the two books. The book $\tau$ is itself a mixture, $1*1$. So
+
+$$\varphi*\tau=\varphi*(1*1)=(\varphi*1)*1=\mathrm{id}*1=\sigma.$$
+
+One line, and it holds for all pages, also for those that nobody has ever opened. Whole books can be moved about here like numbers in a product.
+
+## An hour with a thin book
+
+Oliver had found one more thin book. It is called $\varepsilon$, with the Greek e. On page 1 there is a 1, and on all other pages there is a 0. He took it for a book that somebody had not finished. Out of pity he mixed it with the fat one.
+
+::: {.verse}
+**An Hour with a Thin Book**
+
+| He took the fat book from the shelf
+|     And mixed it with the thin.
+| He multiplied till half past four
+|     And put the answers in.
+|
+| Page six said twelve, as twelve it was.
+|     Page seven still said eight.
+| He turned the new book upside down
+|     And shook it. It was late.
+|
+| "An hour of work," he said, "and look,
+|     It's just the book I had!"
+| "Then it was done without a fault,"
+|     She whispered, "and I'm glad."
 :::
 
-Behind the door there was a room that was longer than the whole house.
+![Figure 5. Page 6 of the mixture with ε. The 0s delete everything except the last column, where the partner is 1.](figs/05-en.svg)
 
-At least it looked like that by candlelight. A single shelf ran along the wall into the dark. The books stood on it in pairs, always two close together and then a hand's breadth of nothing, like people on benches who don't want to disturb each other.
+Why does nothing change? The book $\varepsilon$ has something to say only on page 1. The partner of $d$ is 1 only if $d$ is the number itself, and so just the page itself is left over. For the mixing, $\varepsilon$ is what 1 is for multiplication: $f*\varepsilon=f$. It is the sign for "nothing has happened".
 
-"This is the archive," said the clerk of the empty frame. "Nobody comes in here. They all think that everything has been counted already."
+## The way back
 
-Alice held up the candle. The spines had no titles, only a line or two. *How many. What they add up to. Strangers.* "Those are the counters!" she said. "Each counter has a book!"
+A drop of ink in a glass of water does not come out again. If somebody has mixed a book $f$ with the book of ones, so that only sums are left, is $f$ lost?
 
-"Each has *copied* one," said the woman. "Page 12, there you find what is said about the 12. The clerks don't like to hear it."
+Suppose there were a book $g$ that cancels the ones, so that $1*g=\varepsilon$. Then the brackets would do the rest:
 
-Oliver had pulled out a fat one. He leafed through it, first slowly and then faster. "There's only ones in here," he said. "Page 1, one. Page 2, one. Page 100, one! Who writes a thing like that?"
+$$(f*1)*g=f*(1*g)=f*\varepsilon=f$$
 
-"Somebody has to say that everybody is there," said the woman.
+So one needs a single undoing book, and it works for every $f$. Is there such a book? Alice took an empty one and a pencil. When it is mixed with $1$, page $n$ is the sum of all $g(d)$ for the divisors $d$ of $n$. It has to be 1 on page 1, and 0 after that.
 
-A bit further on there was a gap. It was exactly as wide as a cat, and one could see this because Euclid was lying in it.
+Page 1 has only the divisor 1, so $g(1)=1$. On page 2 we need $g(1)+g(2)=0$, so $g(2)=-1$. Page 3 goes the same way. On page 4 we need $g(1)+g(2)+g(4)=0$. The first two already cancel, and so $g(4)=0$.
 
-"That's where it stood," said the woman.
+![Figure 6. How the undoing book is filled in. In row n stand the values at the divisors of n, and together they must make the number on the right. The orange cell is the only one that is new.](figs/06-en.svg)
 
-![Figure 1. The archive behind the empty frame. The books stand in pairs. Next to the red one there is a gap, and at the moment there is somebody in it.](figs/1-archive.svg)
+In each row only one cell is new, the last one. All other divisors are smaller, and so they have had their turn. The new cell must be whatever is still missing. In this way one can fill the whole book, with no choice on any page. So the undoing book exists, and there is only one.
 
-## How one makes a book from two
+What if there is another book $f$ in the place of the ones? Then on each page the unknown $g(n)$ is multiplied by $f(1)$, and one has to divide by $f(1)$. That works if $f(1)$ is 3 or $-5$. It does not work if it is $0$. Then the mixture has a 0 on page 1 whatever one does, and never the 1 that is needed. The small bell of the fourth counter rings $0$ times for the number 1, so there is no undoing book for $\omega$.
 
-"And where did it go?" asked Alice.
+## Prime powers are enough
 
-"In April the registrar had everything cleaned. It was thin and grey, and it was lying on top." The woman smoothed the dust with one finger. "It was sold by weight, with the old newspapers. To a man. I remember that he spoke so nicely quietly."
+The second and the third counter are multiplicative: one may cut the suitcase between strangers and multiply the answers. If two books have this property, their mixture has it too. Look once more at page 12 of the fat book, and cut 12 into 4 and 3. Each divisor of 12 is a divisor of 4 times a divisor of 3, so the six products can be written in a rectangle:
 
-"Then it's gone," said Oliver. "Then we'll never get it."
+| | from 4: 1 | from 4: 2 | from 4: 4 | Sum |
+|---|---:|---:|---:|---:|
+| from 3: 1 | 1 | 2 | 4 | 7 |
+| from 3: 3 | 3 | 6 | 12 | 21 |
 
-"Who wrote it?" asked the professor. He had found a ladder, and he was sitting on the third step.
+The sum of all six is $(1+2+4)\cdot(1+3)=7\cdot4$, page 4 times page 3. So to compare two multiplicative books, one needs to look at the prime powers only.
 
-"Nobody *writes* here," said the woman. "Most of the books were made out of others. In the old days there was no money for counting. So one took two that were there, and mixed them." She said it as others say how a sauce is made. She laid two books on the table and opened both. "You choose a page. Say, 12. What goes into 12?"
+If one of the books is not multiplicative, this fails. The book $\omega$ of the small bell has a 1 on page 2, 3, 4, 5, 7, 8, 9, on each prime power, and so has the book of ones. But on page 6 the bell rings twice. The two books agree on all prime powers, and still they are different.
 
-"One, two, three, four, six, twelve," said Alice. She could have said it in her sleep by now.
+## The road so far
 
-"Take a strip of paper. Write them down in a row." The woman folded the strip in the middle. The 1 came to lie on the 12, the 2 on the 6, the 3 on the 4. "Who lies on whom belongs together, because the two make 12. Now you open the first book at the one and the second at the other. You multiply what you find. And you do that for each pair, there and back. At the end you add it all up. That goes on page 12 of the new book."
+![Figure 7. From a strip of paper to a book that undoes the mixing.](figs/07-en.svg)
 
-"There and back?"
+The registrar pinned the recipe to the inside of the door:
 
-"First page 1 here and page 12 there. Then page 12 here and page 1 there. That isn't the same. They're two different books."
+::: {.verse}
+**To Mix Two Books**
 
-![Figure 2. The strip for 12, folded in the middle. Who comes to lie on whom makes 12, and each pair is read there and back.](figs/2-fold.svg)
-
-"I'll do it!" said Oliver.
-
-## The third book is there already
-
-He took the book of ones, and because there was no other one like it, he took it twice.
-
-"Page 1 and page 12: one times one. One. Page 2 and page 6: one. Page 3 and page 4, one, and then the whole thing back." He counted on his fingers. "Six. On page 12 there's a 6 now. And on page 10?" The strip was 1, 2, 5, 10. "Four. That's silly. I only ever get..." He stopped.
-
-"What do you get?" asked the professor.
-
-"*How many there are*," said Oliver. "Each pair gives a one, and so I count them. Without having wanted to! That's the book of the first counter!" He ran along the shelf. There it stood, close beside the ones, as if they were friends. Page 12, six. Page 10, four. "It was here all the time!"
-
-Now he could not be held. He took the book in which page 1 says 1, page 2 says 2 and page 100 says 100. ("They needed one for that as well," said the woman.) He mixed it with the ones. When you multiply by one, nothing happens. So what was left was the row itself, 1 and 2 and 3 and 4 and 6 and 12, all added up.
-
-"28. That's what they add up to. The second counter!" It stood right next to it.
-
-"And the strangers?" asked Alice. "What happens if you mix the *strangers* with the ones?"
-
-She read them out to him, page 1, page 2, page 3, page 4, page 6 and page 12. *One, one, two, two, two, four.*
-
-Before you read on, add them up. Do you know the book that comes out?
-
-"Twelve," said Oliver. "On page 12 there's a 12." He tried it with the 10, and got 10. He tried it with the 7, and got 7. He looked up. "That's the book where every page just says its own number. That I had *before*! I mixed two books and got one with nothing in it!"
-
-"With everybody in it," said the woman.
-
-"But *why*?" Alice had already picked up the pencil. She drew a round cake with twelve slices, because one gets nowhere with 12 without a cake. She wrote on each slice how far round one is, one twelfth, two twelfths, three twelfths. "Two twelfths is a sixth," she murmured. "Three twelfths is a quarter." She shortened them all. Then she put the ones together that had the same number below. "Look! With a 12 below there are four left. Those are the ones where nothing could be shortened, so they're the strangers of 12. With a 6 below there are two, and that's the strangers of 6. Each slice belongs *somewhere*. So together they have to be twelve."
-
-![Figure 3. The cake with 12 slices. After shortening there are 4 twelfths, 2 sixths, 2 quarters, 2 thirds, 1 half and 1 whole. These are the lines of the book of strangers.](figs/3-cake.svg)
-
-"Is it always like that?" asked Oliver. "Does it always come out as one that's already here?"
-
-"It's an old shelf," said the woman.
-
-::: {.play #mix-books}
-![](figs/play-still.svg)
-
-**The mixing table.** Choose a book on the left and a book on the right, and look at what comes out. Can you make the book *How many*, the book *What they add up to* and the book of the plain numbers? And which book changes nothing, no matter what you mix it with? On paper, take page 12, write 1, 2, 3, 4, 6, 12 on a strip and the same backwards under it. Look up each of them, multiply what is one above the other, and add.
+| Write down the divisors from smallest to great,
+| And fold the strip over, so each finds its mate.
+| The one meets the twelve, and the two meets the six,
+| And three meets with four, and that's all you can mix.
+|
+| Then read in both books what the partners have said,
+| And multiply that, with a pen or your head,
+| And add up the lot, going there and then back,
+| And put the new volume up there on the rack.
+|
+| But if you should want an undoing one too,
+| Look first at page one. If a nought looks at you,
+| Then put down your pencil and go home to tea,
+| For nought times a number is nought, you'll agree.
 :::
 
-## The gap next to the red book
-
-Alice walked along the shelf with the candle. *Ones* and *How many*. *Plain numbers* and *What they add up to*. *Strangers* and once more the *Plain numbers*, a second copy, with a dog-ear. Two by two, always close together.
-
-"They aren't friends," she said. "They're mother and child. The one on the right is always the one on the left, mixed with ones!"
-
-The clerk of the empty frame said nothing. But she took the next candle out of the drawer and lit it.
-
-And then came the gap. Alice lifted Euclid out of it with both hands, and he allowed it, as one allows something in a museum. To the right of the gap stood a big red book, all alone.
-
-"That's the one the registrar meant," said the woman. "The book of the sums. It has a hundred pages."
-
-Page 1 said 2. Page 2 said 4. Page 3 said 8, page 4 said 16. It went on like that, always double. Page 12 said 4,096.
-
-"If it's like that with all of them," said Alice slowly, "then it's like that here too. Then the lost one was mixed with ones, and *this* came out." Her heart was beating in her ears. "The red book is the lost book! It's in there! Whole!"
-
-"Really?" asked Oliver.
-
-"On page 12 they've added up what the lost one says about 1, and about 2, and 3 and 4 and 6 and about 12. And that makes 4,096. My line is one of those!"
-
-They all looked at the number. It was a friendly number, black and well written.
-
-"Which part of it is yours?" asked the professor.
-
-It was then that it became quiet.
-
-"I don't know," said Alice after a while.
-
-Oliver had drawn six boxes and written a question mark in each. He tried to put something in. 4,000 and 96. 1,000 and 3,096. Everything fitted. That was just the bad thing about it. "There are six things we don't know, and one that we do," he said, and he laid the pencil down. "That's like sugar in tea. Somebody has put it in and stirred. You can taste that it's in there. But you don't get it *out* again."
-
-![Figure 4. Late on Wednesday. On page 12 there is the sum of six amounts. Nobody knows a single one of them.](figs/4-tea.svg)
+The lamp was put out. Alice had copied the first six pages of the undoing book on a slip of paper and laid it as a bookmark into the book that Oliver had mixed. On the way to the door she looked at it once more. Where have we seen 1, $-1$, $-1$, 0, $-1$, 1?
 
 ## The mathematical secret
 
-Let $f$ and $g$ be two functions on the positive integers. Their **Dirichlet convolution** is
+> **Definition.** The **Dirichlet convolution** of two arithmetic functions $f$ and $g$ is
+>
+> $$(f*g)(n)=\sum_{d\mid n}f(d)\,g(n/d)=\sum_{de=n}f(d)\,g(e).$$
+>
+> **Rules.** $f*g=g*f$, $(f*g)*h=f*(g*h)$, $f*\varepsilon=f$ and $f*(g+h)=f*g+f*h$.
+>
+> **Theorem.** There is a function $f^{-1}$ with $f*f^{-1}=\varepsilon$ if and only if $f(1)\neq0$. Then there is only one: $f^{-1}(1)=1/f(1)$, and for $n>1$
+>
+> $$f^{-1}(n)=-\frac1{f(1)}\sum_{d\mid n,\ d>1}f(d)\,f^{-1}(n/d).$$
+>
+> **Theorem.** If $f$ and $g$ are multiplicative, then so are $f*g$ and $f^{-1}$.
+>
+> **Examples.** $\tau=1*1$, $\ \sigma=\mathrm{id}*1$, $\ \mathrm{id}=\varphi*1$.
 
-$$(f*g)(n)=\sum_{d\mid n} f(d)\,g\!\left(\frac nd\right).$$
+How to read the signs: $d\mid n$ means "$d$ divides $n$", and the second sum runs through all pairs of positive integers $d$, $e$ with the product $n$. $f^{-1}$, "f inverse", is the undoing book. It is not $1/f$. The last formula is Alice's work with the empty book: everything that is known already goes to the other side, and then one divides by $f(1)$. The rule with $g+h$ says that it does not matter if one adds two books page by page before the mixing or afterwards.
 
-Let $\mathbf 1$ be the book of ones and $\mathrm{id}$ the book of the plain numbers. Then the shelf says
+## Alice's notebook
 
-$$\tau=\mathbf 1*\mathbf 1,\qquad \sigma=\mathrm{id}*\mathbf 1,\qquad \mathrm{id}=\varphi*\mathbf 1.$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Convolution $f*g$ | A folded strip of divisors | Make a new function from two old ones |
+| $\tau$, $\sigma$, $\mathrm{id}$ as mixtures | A fat book between two thin ones | See what they are made of |
+| Order and brackets are free | Nine cards in different heaps | Prove one line for all pages |
+| $\varepsilon$ changes nothing | An hour of work for a copy | Know what "undone" means |
+| Inverse, if $f(1)\neq0$ | One new cell in each row | Get back what was summed up |
+| Mixtures of multiplicative functions | Divisors of 4 and of 3 in a rectangle | Check prime powers only |
 
-The last one means $\sum_{d\mid n}\varphi(d)=n$, and Alice's cake proves it: of the fractions $\frac1n,\dots,\frac nn$, after shortening, exactly $\varphi(d)$ have the number $d$ below.
+## Think about it
 
-**One may calculate with books.** The order does not matter, $f*g=g*f$, because the strip can be read from both ends. With three books it does not matter either which two are mixed first, because $(f*g*h)(n)$ is in both cases the sum of all $f(a)g(b)h(c)$ with $abc=n$. The thin book $\varepsilon$ with $\varepsilon(1)=1$ and otherwise only zeros changes nothing: $f*\varepsilon=f$. And if $f$ and $g$ are multiplicative, $f*g$ is so too.
+1. Mix the book $\mathrm{id}$ with itself. What is on page 12? What is on page $n$?
+2. Which of the books $\varphi$, $\mu$, $\omega$ have an undoing book?
+3. Mix the book $\tau$ with the undoing book $g$ of the ones. Which book do you get? Find it without any page, and then check page 4.
+4. The book $\lambda$ says 1 if there is an even number of blocks in the suitcase, equal ones included, and $-1$ if the number is odd. Mix it with the book of ones and find the pages 1 to 10. What does the new book tell you? Test your idea on the pages $p$, $p^2$, $p^3$ and $p^4$ of a prime $p$.
 
-So it is a kind of multiplication, only with whole books. And then one may ask whether there is a kind of division.
-
-## Try it at home: the folding strip
-
-Cut a strip of paper and write the divisors of 36 on it, at equal distances: 1, 2, 3, 4, 6, 9, 12, 18, 36. Fold it exactly in the middle and hold it up to the light. Each number lies on its partner, and the 6 has the fold on its nose. Now try it with 30. Where is the fold there? With which numbers does it hit somebody on the nose? (Oliver could tell you something about that.)
-
-## Puzzles
-
-1. Mix the book of plain numbers with itself. What does page 12 say? Why do you not have to add for it?
-2. The page of a prime, for example 7, is quick to mix. What do you get there with the strangers and the ones? What with the plain numbers and the ones?
-3. For quiet hours: the red book says 2, 4, 8 and 16 on the first four pages. The lost book was mixed with ones, and that came out. What did the lost book say on its first four pages?
-
-::: answers
-**1.** Each pair gives 12, and there are six of them. So it is 6 times 12, that is 72. **2.** There are only two pairs, 1 with 7 and 7 with 1. The strangers give 1 plus 6, so 7. The plain numbers give 1 plus 7, so 8. **3.** 2, 2, 6 and 12. For page 1 there is only the 1 itself, so the 2 is there unmixed. On page 2 are the amounts of 1 and 2 together, and that is 4, so 2 are left for the 2. On page 3 it is 8 less 2. On page 4 it is 16 less 2 less 2.
+::: {.answers}
+**Answers.** 1. Each product is $d\cdot(12/d)=12$, and there are six of them, so 72. On page $n$ there is $n\cdot\tau(n)$. 2. $\varphi(1)=1$ and $\mu(1)=1$, so these two have one. $\omega(1)=0$, so $\omega$ has none. 3. $\tau*g=(1*1)*g=1*(1*g)=1*\varepsilon=1$, the book of ones. Page 4: $\tau(4)\cdot g(1)+\tau(2)\cdot g(2)+\tau(1)\cdot g(4)=3-2+0=1$. 4. The pages are 1, 0, 0, 1, 0, 0, 0, 0, 1, 0, so it seems to say 1 to squares and 0 to all others. On $p^k$ the sum is $1-1+1-1+\ldots$, which is 1 for an even $k$ and 0 for an odd one. Both books are multiplicative, so this proves it for all pages.
 :::
 
-## Where the story is not quite true
+## History notes
 
-Whoever has solved the third puzzle knows more than Oliver on this evening. The sugar does come out, page by page, if one starts at the front. That is slow, and for page 12 one has to know five others first. But it works, and it works for each book that has something other than 0 on page 1. One can forgive the two of them. It was late, and they were looking at page 12 only.
+**No good English word.** Such mixing also exists for curves and for chances. In 1906 David Hilbert used the German word *Faltung* for it, which means folding. English had trouble with that. In 1932 Aurel Wintner wrote "folding expression". In 1933 Norbert Wiener kept the German word in his book and explained that "there is no good English word". There was one, rare and rather formal, and Wintner used it a year later: convolution. It has stayed.
 
-## On the landing
-
-They sat on the steps in the dark, and the tea girl brought four cups. There was sugar in them already.
-
-"I'd rather have had mine without," said Oliver.
-
-"Too late," said the tea girl.
-
-He stirred anyhow. The others stirred too. It was the only sound on the whole hill, four spoons and four cups. If a bell had rung somewhere now, nobody would have known.
-
-"We've got the whole book, and we can't read a single line of it," said Alice. "I think that's worse than if it were just gone."
-
-The professor did not say that everything would be all right. He moved a little to one side, so that she could lean on the doorpost.
-
-The tea girl sat down on the lowest step. She hummed something. She did not have much of a voice, but it was dark, and there one hears it in a different way.
-
-::: verse
-| Put the sugar in the tea,
-| stir, and there's no more to see.
-| All of it is in there still.
-| Get it out? You can't. Until
-:::
-
-"Until what?" asked Alice.
-
-"The rest I've forgotten," said the tea girl. "My grandmother knew it." She collected the cups. "There's one missing in there too, by the way. Next to the thin one. Didn't you see?"
-
-"Another book has gone?" asked Oliver.
-
-"Not gone," said the tea girl. "It's only that the sixth clerk has it under his head. He says it's just the right height."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · The books in the garden**
-
-On 18 April 1906 the earth shook in San Francisco, and then the city burned. A young teacher named Eric Temple Bell saw that the fire would take the house he lived in. He carried his books into the garden and buried them, above all his dearest one, a book on numbers by Édouard Lucas. But he did not dig deep enough. The heat came through the earth and scorched them. One could still read them, and he kept them all his life. Later he became a well-known researcher in number theory, and one of his subjects was functions like those of the seven counters.
-
-*Source: J. J. O'Connor and E. F. Robertson, "Eric Temple Bell", MacTutor.*
-:::
-
-::: card
-**Where the word comes from · No good English word**
-
-There is a mixing like that of Alice also for curves and for chances. In 1906 David Hilbert called it *Faltung* in German, that is, folding. English books had trouble with it. In 1932 Aurel Wintner tried "folding expression". In 1933 Norbert Wiener left the German word in his book, because "there is no good English word". A year later Wintner took "convolution", an old and rather formal word for folding, and it stayed. So the clerk with her strip of paper is not wrong at all.
-
-*Source: John Aldrich, entry "convolution" in Jeff Miller, "Earliest Known Uses of Some of the Words of Mathematics".*
-:::
-
-::: links
-**Next tale:** 5.5, *Plus, Minus, Nothing*, where somebody loses his pillow.
-
-**Look back:** T1 2.2, *The Head Count by Steps*, where the strangers were counted for the first time, and 5.1, where one sees the seven counters by day.
-
-**A postcard from the station C6** (Signal Processing): *"Dear Oliver, we mix a clap with a church, and what comes out is an echo. Getting the clap out of the church again is our most expensive service. But we do offer it. Edmund & Sons, Echo Branch."*
-
-**In the Math3 Handbook:** T1, section 5.4, definition `def:arf-convolution`, propositions `prop:arf-convolution-rules` and `prop:arf-convolution-multiplicative`, and theorem `thm:arf-convolution-group`.
-:::
+*Source: John Aldrich, "Convolution", in Jeff Miller, "Earliest Known Uses of Some of the Words of Mathematics", MacTutor.*

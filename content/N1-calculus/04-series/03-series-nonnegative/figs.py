@@ -1,105 +1,190 @@
-"""The pictures of N1 4.3: the horn over the river, the two bills side by side, and the first thirty stones."""
-from kit import BLUE, GOLD, INK, PAPER, RED, SOFT, WOOD, arrow, cat, line, person, save, text
+"""The seven pictures of N1 4.3, drawn from the two bills, the room and the ratios in sums.py."""
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import CEILING, RATIOS, SLABS, neighbour, slab
 
-SKY, SNOW, STONE, SLAB, WATER = '#dce6ee', '#f6f8fa', '#b9b6ad', '#8f8a80', '#8fb3cf'
-MASON = ('nell', dict(coat='#7d7466', hair='#5a5048'))
-
-
-def sheep(x, y, s=1.0, look=1):
-    """A sheep; (x, y) is on the ground under it."""
-    g = f'<g transform="translate({x:.1f} {y:.1f}) scale({s*look:.2f} {s:.2f})">'
-    g += ''.join(f'<line x1="{d}" x2="{d}" y1="-14" y2="0" stroke="{INK}" stroke-width="3"/>' for d in (-11, -5, 7, 13))
-    g += ''.join(f'<circle cx="{a}" cy="{b}" r="{r}" fill="{PAPER}" stroke="{INK}" stroke-width="1.2"/>' for a, b, r in ((-12, -20, 8), (-4, -26, 9), (6, -26, 9), (13, -20, 8), (0, -17, 9)))
-    g += f'<rect x="-12" y="-25" width="26" height="12" fill="{PAPER}"/><ellipse cx="22" cy="-27" rx="6" ry="8" fill="{INK}"/><circle cx="23" cy="-29" r="1.4" fill="{PAPER}"/></g>'
-    return g
-
-
-def pile(x, base, steps, u, t, w=.8):
-    """Stones two metres long. The lowest one lies on `base`, and its right end is steps[-1] over the edge x."""
-    out, body = x, []
-    for i, a in enumerate(reversed(steps)):
-        out += a*u
-        body.append(f'<rect x="{out-2*u:.1f}" y="{base-(i+1)*t:.1f}" width="{2*u:.1f}" height="{t}" fill="{SLAB if i % 2 else STONE}" stroke="{INK}" stroke-width="{w}"/>')
-    return body
-
-
-# 1: one, two, three slices over an edge
-W, H, U, T = 640, 214, 54, 17
-
-
-def crane(x, base, s, tip, drop):
-    """The iron crane with its wooden wheel; x is the middle of the wheel. The chain hangs down by `drop` from `tip`."""
-    r = 58*s
-    b = [f'<circle cx="{x}" cy="{base-r-4*s:.1f}" r="{r:.1f}" fill="none" stroke="{WOOD}" stroke-width="{7*s:.1f}"/>', f'<circle cx="{x}" cy="{base-r-4*s:.1f}" r="{r-8*s:.1f}" fill="none" stroke="{WOOD}" stroke-width="{2*s:.1f}"/>']
-    b += [line(x, base-r-4*s, x+dx*s, base-r-4*s+dy*s, WOOD, 3*s) for dx, dy in ((54, 0), (-54, 0), (0, 54), (0, -54), (38, 38), (-38, 38), (38, -38), (-38, -38))]
-    m = x+66*s
-    return b+[line(m, base, m, base-200*s, INK, 7*s), line(m, base-196*s, *tip, INK, 6*s), line(m, base-110*s, m+(tip[0]-m)*.5, base-196*s+(tip[1]-base+196*s)*.5, INK, 3*s), line(*tip, tip[0], tip[1]+drop, INK, 1.6)]
+GREEN = '#398d76'
+TEXT = {
+    'en': dict(
+        side='side, m', cost='coins', lines='lines paid', coins='total, coins', ceiling='a ceiling', line='line', us='Dolsemm', them='the baker', each='coins on this line',
+        none='1/n: no total', half='1/(2n): no total', sq='1/n²: a total', long='2 m', wide='1 m', ratio='ratio', item='line n',
+        road=[('No minus lines', 'a ceiling is enough'), ('Lay two bills', 'compare line by line'), ('Any other way', 'nothing follows'),
+              ('Below a good bill', 'there is a total'), ('The ratio goes to c > 0', 'both have one, or neither'), ('Above a bad bill', 'there is no total')],
+        titles=['Square slabs with sides 1, 1/2, 1/3, 1/4 and 1/5, with their costs 1, 1/4, 1/9, 1/16 and 1/25 below',
+                'Twenty dots that rise more and more slowly towards about 1.6. A dashed line is at the height 2',
+                'Pairs of bars for the lines 1 to 6. The bar of the baker is higher in each pair after the first',
+                'Three rows of dots. The upper one belongs to 1/n and rises, the middle one to 1/(2n), and one for 1/n squared becomes flat',
+                'A rectangle 2 long and 1 high with the slabs in columns of the widths 1, 1/2, 1/4, 1/8, 1/16',
+                'Dots that go to the height 2 and lie between dashed lines at 1 and 3',
+                'Two bills are compared line by line, and four arrows lead to the answers. Below a bill with a total there is a total, above one without a total there is none, with a ratio that goes to a positive number both have one or neither, and any other way nothing follows']),
+    'vi': dict(
+        side='cạnh, m', cost='giá, đồng', lines='số dòng đã trả', coins='tổng riêng, đồng', ceiling='một cái trần', line='dòng', us='bác Dolsemm', them='ông hàng xóm', each='số đồng ở dòng này',
+        none='1/n: không có tổng', half='1/(2n): không có tổng', sq='1/n²: có tổng', long='2 m', wide='1 m', ratio='tỉ số', item='dòng n',
+        road=[('Không có dòng âm', 'có trần là có tổng'), ('Đặt hai tờ cạnh nhau', 'so từng dòng'), ('Các kiểu so khác', 'chưa biết được gì'),
+              ('Dưới tờ có tổng', 'thì cũng có tổng'), ('Tỉ số tiến về c > 0', 'cùng có, hoặc cùng không'), ('Trên tờ không có tổng', 'thì cũng không có')],
+        titles=['Các phiến đá vuông cạnh 1, 1/2, 1/3, 1/4 và 1/5, bên dưới là giá 1, 1/4, 1/9, 1/16 và 1/25',
+                'Hai mươi chấm lên chậm dần tới khoảng 1,6. Đường đứt nét nằm ở mức 2',
+                'Từng cặp cột cho dòng 1 đến dòng 6. Sau cặp đầu, cột của ông hàng xóm lúc nào cũng cao hơn',
+                'Ba dãy chấm. Dãy trên cùng là 1/n và cứ lên, dãy giữa là 1/(2n), còn dãy của 1/n bình phương nằm ngang dần',
+                'Hình chữ nhật dài 2 cao 1, các phiến đá xếp thành cột rộng 1, 1/2, 1/4, 1/8, 1/16',
+                'Các chấm tiến về mức 2 và nằm giữa hai đường đứt nét ở mức 1 và 3',
+                'So hai tờ hóa đơn theo từng dòng, bốn mũi tên dẫn đến bốn câu trả lời. Dưới tờ có tổng thì có tổng, trên tờ không có tổng thì không có, tỉ số tiến về một số dương thì cùng có hoặc cùng không, các kiểu khác thì chưa biết gì']),
+}
 
 
-def shepherd(x, y, s):
-    """The shepherd in a long coat with a wide hat, seen from far away. The horn lies in front, and its bell is on the left."""
-    g = f'<g transform="translate({x:.1f} {y:.1f}) scale({s})"><path d="M-13 0 L-8 -40 Q0 -46 8 -40 L13 0 Z" fill="#6b7d5c" stroke="{INK}" stroke-width="1.4"/><circle cy="-52" r="10" fill="#f0cba8"/><ellipse cy="-59" rx="19" ry="4.5" fill="{WOOD}" stroke="{INK}" stroke-width="1.2"/><path d="M-9 -60 Q0 -76 9 -60 Z" fill="{WOOD}" stroke="{INK}" stroke-width="1.2"/><circle cx="-4" cy="-52" r="1.5" fill="{INK}"/>'
-    return g+f'<path d="M-9 -47 L-92 -40 L-112 -56 L-112 -22 L-92 -34 L-9 -44 Z" fill="{GOLD}" stroke="{INK}" stroke-width="1.4"/><path d="M-3 -38 L-22 -42" stroke="#f0cba8" stroke-width="5" stroke-linecap="round"/></g>'
+def frac(q):
+    return str(q)
 
 
-def bank(E, B, F, top, H, far, near):
-    """The end of the old bridge, the other bank and the water."""
-    b = [f'<path d="M{F:.0f} {H} L{F+7:.0f} {top+80:.0f} L{F:.0f} {top:.0f} H640 V{H} Z" fill="{far}" stroke="{INK}" stroke-width="1.8"/>']
-    return b+[f'<path d="M0 {B} H{E} V{H} H{E-60} Q{E-80} {B+30} {E-130} {B+30} Q26 {B+30} 14 {H} H0 Z" fill="{near}" stroke="{INK}" stroke-width="1.8"/>']
+def shop(t, num):
+    s = Sheet(700, 270)
+    x, base, u = 90, 190, 165
+    s.text(20, base + 28, t['side'], at='start', size=15, bold=True)
+    s.text(20, base + 56, t['cost'], at='start', size=15, bold=True)
+    for n in range(1, 7):
+        w = u / n
+        s.rect(x, base - w, w, w, '#cfc9bb' if n % 2 else SAND, INK, 1.6)
+        s.text(x + w / 2, base + 28, '1' if n == 1 else f'1/{n}', size=15)
+        s.text(x + w / 2, base + 56, frac(slab(n)), ORANGE, size=16, bold=True)
+        x += w + 26
+    s.text(x + 6, base + 28, '...', at='start', size=16)
+    s.text(x + 6, base + 56, '...', at='start', size=16)
+    return s
 
 
-# 1: half past six on Wednesday
-W, H, E, B, F, top = 640, 400, 214, 340, 450, 148
-body = [f'<rect width="{W}" height="{H}" fill="{SKY}"/>', f'<path d="M0 240 Q90 196 190 232 T400 214 T640 170 V{H} H0 Z" fill="{SNOW}"/>', f'<rect y="372" width="{W}" height="{H-372}" fill="{WATER}"/>', *bank(E, B, F, top, H, STONE, STONE)]
-body += crane(62, B, .9, (232, 112), 78)
-body += [f'<path d="M190 206 L232 190 L274 206" fill="none" stroke="{INK}" stroke-width="1.4"/>', f'<rect x="168" y="206" width="128" height="8" fill="{SLAB}" stroke="{INK}" stroke-width="1.2"/>']
-body += [f'<path d="M206 {B-66} Q330 {B-96} {F+16} {top-4}" fill="none" stroke="{INK}" stroke-width="1.2"/>', line(206, B, 206, B-68, WOOD, 4), line(F+16, top, F+16, top-12, WOOD, 4)]
-body += [line(318, 247, 311, 262, INK, 1.2), line(318, 247, 325, 262, INK, 1.2), f'<path d="M304 262 H332 L328 280 H308 Z" fill="{WOOD}" stroke="{INK}" stroke-width="1.2"/>', f'<rect x="311" y="252" width="14" height="11" fill="{PAPER}" stroke="{INK}" stroke-width="1"/>']
-body += [person('oliver', 184, B, .66, 1, 60), person(MASON, 142, B, .74, 1, 50), person('alice', 22, B, .6, 1, 10), cat(108, B, .46)]
-body += [shepherd(598, top, 1), sheep(500, top, .9, -1)]+[sheep(x, top, .72, -1) for x in (548, 566)]
-body += [f'<path d="M476 {y0} Q{x} {(y0+y1)/2} 476 {y1}" fill="none" stroke="{RED}" stroke-width="2.4" stroke-linecap="round"/>' for x, y0, y1 in ((468, 100, 118), (456, 92, 126))]
-save('1-horn.svg', W, H, body, 'On the left a crane holds a flat stone over the end of the bridge. On the right, on the high bank, the shepherd speaks through a horn that lies on the back of a sheep. Between them a basket with a letter hangs on a thin line')
+def ceiling(t, num):
+    s = Sheet(700, 320)
+    x0, y0, w, h = 80, 260, 28, 100
+    for v in (0.5, 1, 1.5):
+        s.line(x0, y0 - v * h, x0 + 590, y0 - v * h, PALE, 1)
+    for v in (0, 0.5, 1, 1.5, 2):
+        s.text(x0 - 10, y0 - v * h + 5, num(v), at='end', size=14)
+    s.line(x0, y0, x0 + 590, y0, INK, 1.5)
+    s.line(x0, y0, x0, 40, INK, 1.5)
+    s.line(x0, y0 - CEILING * h, x0 + 590, y0 - CEILING * h, ORANGE, 2.5, '7 5')
+    s.text(x0 + 580, y0 - CEILING * h - 10, t['ceiling'], ORANGE, 'end', 15, True)
+    for n, v in enumerate(SLABS, 1):
+        s.dot(x0 + n * w, y0 - v * h, BLUE, 5)
+        if n in (1, 5, 10, 15, 20):
+            s.text(x0 + n * w, y0 + 20, n, size=14)
+    s.text(x0 + 295, y0 + 44, t['lines'], size=15)
+    s.text(20, 26, t['coins'], at='start', size=15)
+    return s
 
-# 2: the two bills. The one of the neighbour starts 12 crowns later, so that the first lines end at the same place
-W, H, L, S = 640, 290, 40, 4.9
-X = lambda v: L+v*S
-his, hers = [100/(n*(n+1)) for n in range(1, 6)], [62, 14, 8, 2, 3.3]
-body = []
-for y, row, x0, c in ((62, his, 12, GOLD), (160, hers, 0, BLUE)):
-    v = x0
-    for i, a in enumerate(row):
-        body += [f'<rect x="{X(v):.1f}" y="{y}" width="{a*S:.1f}" height="46" fill="{c}" opacity="{1 if i % 2 == 0 else .7}" stroke="{PAPER}" stroke-width="1.5"/>']
-        if a > 7: body += [text(X(v+a/2), y+29, f'{a:.2f}'.replace('.00', '') if a > 10 else f'{a:.0f}' if a == 8 else f'{a:.2f}', 17 if a > 10 else 15, PAPER)]
-        v += a
-    body += [f'<rect x="{X(v):.1f}" y="{y+2}" width="{(112-v)*S:.1f}" height="42" fill="none" stroke="{RED}" stroke-width="2" stroke-dasharray="6 4"/>']
-body += [text(X(12+100-100/12), 91, '16.67', 17, RED)]
-body += [line(X(62), 40, X(62), 226, INK, 1.8, 'stroke-dasharray="5 4"'), line(X(112), 40, X(112), 226, RED, 3)]
-body += [arrow(X(62)-120, 38, X(12)+2, 38, INK, 1.6), arrow(X(62)+110, 38, X(112)-3, 38, INK, 1.6), line(X(62)-120, 38, X(62)-0, 38, INK, 1.6), line(X(62), 38, X(62)+110, 38, INK, 1.6), f'<rect x="{X(62)-24:.1f}" y="24" width="48" height="26" fill="{PAPER}"/>', text(X(62), 44, '100', 19)]
-body += [arrow(X(56)-26, 246, X(0)+2, 246, INK, 1.6), arrow(X(56)+26, 246, X(112)-3, 246, INK, 1.6), text(X(56), 253, '112', 20, RED), line(X(0), 238, X(0), 254, INK, 1.6), line(X(112), 238, X(112), 254, INK, 1.6)]
-save('2-bills.svg', W, H, body, 'Two long bars of blocks. The upper one has 50, 16.67, 8.33, 5 and 3.33, and 16.67 are left to a hundred. The lower one starts with 62, and then its blocks 14, 8, 2 and 3.30 are smaller than the ones above. Both stay below the same red line at 112')
 
-# 3: thirty stones on Wednesday evening, in true proportions
-W, H, U, T = 640, 400, 62, 3.1
-E, B = 214, 340
-F, top = E+5*U, B-90*T
-dusk = '#56657f'
-body = [f'<rect width="{W}" height="{H}" fill="{dusk}"/>', f'<path d="M0 262 Q120 214 240 250 T470 232 T640 200 V{H} H0 Z" fill="#93a0b4"/>', f'<rect y="372" width="{W}" height="{H-372}" fill="#3f5a78"/>', *bank(E, B, F, top, H, '#7d7c78', '#8b8982')]
-body += [f'<circle cx="{x}" cy="{y}" r="1.6" fill="{PAPER}"/>' for x, y in ((60, 40), (150, 74), (282, 30), (352, 84), (430, 44), (590, 24))]
-out, st = E, pile(E, B, [1/n for n in range(61, 91)], U, T, .5)
-body += crane(48, B, .74, (206, 142), 58)+st
-body += ['<circle cx="206" cy="142" r="20" fill="#f6d77a" opacity=".35"/>', f'<circle cx="206" cy="142" r="6" fill="#f6d77a" stroke="{INK}" stroke-width="1"/>']
-tip = E+sum(1/n for n in range(61, 91))*U
-body += [line(E, B-30*T-6, E, B-30*T-30, PAPER, 1.6), line(tip, B-30*T-6, tip, B-30*T-30, PAPER, 1.6), arrow(tip+44, B-30*T-18, tip+4, B-30*T-18, PAPER, 1.8), text(tip+50, B-30*T-12, '40 cm', 18, PAPER, 'start')]
-body += [arrow(E+2.5*U-22, 358, E+3, 358, PAPER, 1.8), arrow(E+2.5*U+22, 358, F-3, 358, PAPER, 1.8), text(E+2.5*U, 364, '5 m', 18, PAPER)]
-body += [person(MASON, 66, B, .6, 1, 20), cat(22, B, .42), shepherd(604, top, .72)]+[sheep(x, top, .62, -1) for x in (532, 556, 582)]
-save('3-thirty.svg', W, H, body, 'Evening. Thirty flat stones lie on the end of the bridge and lean out by forty centimetres. The other bank is still far away, and high above')
+def two_bills(t, num):
+    s = Sheet(700, 310)
+    x0, y0, w, h = 70, 240, 100, 180
+    s.line(x0 - 20, y0, x0 + 6 * w, y0, INK, 1.5)
+    for n in range(1, 7):
+        a, b = slab(n), neighbour(n)
+        x = x0 + (n - 1) * w
+        s.rect(x, y0 - float(a) * h, 34, float(a) * h, BLUE, INK, 1, opacity=.8)
+        s.rect(x + 40, y0 - float(b) * h, 34, float(b) * h, ORANGE, INK, 1, opacity=.75)
+        s.text(x + 17, y0 - float(a) * h - 8, frac(a), BLUE, size=14, bold=True)
+        s.text(x + 57, y0 - float(b) * h - 8, frac(b), ORANGE, size=14, bold=True)
+        s.text(x + 37, y0 + 20, n, size=15)
+    s.text(x0 + 2.9 * w, y0 + 46, t['line'], size=15)
+    s.rect(380, 24, 18, 18, BLUE, INK, 1, opacity=.8)
+    s.text(406, 39, t['us'], at='start', size=15)
+    s.rect(380, 52, 18, 18, ORANGE, INK, 1, opacity=.75)
+    s.text(406, 67, t['them'], at='start', size=15)
+    s.text(20, 24, t['each'], at='start', size=15)
+    return s
 
-# the play on paper: a bill under a bill
-W, H = 620, 200
-body = [f'<rect x="40" y="18" width="330" height="164" rx="6" fill="{PAPER}" stroke="{INK}" stroke-width="1.6"/>', line(40, 72, 370, 72, SOFT, 2), line(40, 126, 370, 126, SOFT, 2)]
-for i, (a, b) in enumerate((('50', '40'), ('16.67', '16'), ('8.33', '2'), ('5', '4.90'))):
-    x = 84+i*76
-    body += [text(x, 53, a, 21, GOLD), text(x, 107, b, 21, BLUE), line(x+38, 26, x+38, 118, SOFT, 1.5) if i < 3 else '']
-body += [text(84, 162, '62.90', 22, BLUE), text(330, 162, '100', 22, RED), text(212, 162, '&lt;', 22)]
-body += [person('oliver', 452, 188, .92, -1, 24), person('alice', 526, 188, .92, -1, 10), cat(588, 188, .6, INK, -1), line(24, 191, 604, 191, SOFT, 2)]
-save('play-still.svg', W, H, body, 'A sheet of paper with a line of prices. Under each price somebody has written a smaller one, and the total is still under a hundred')
+
+def three(t, num):
+    s = Sheet(700, 330)
+    x0, y0, w, h = 60, 275, 10, 50
+    for v in range(1, 5):
+        s.line(x0, y0 - v * h, x0 + 41 * w, y0 - v * h, PALE, 1)
+        s.text(x0 - 10, y0 - v * h + 5, v, at='end', size=14)
+    s.line(x0, y0, x0 + 41 * w, y0, INK, 1.5)
+    s.line(x0, y0, x0, 40, INK, 1.5)
+    a = b = c = 0
+    for n in range(1, 41):
+        a, b, c = a + 1 / n, b + .5 / n, c + 1 / n ** 2
+        for v, colour in ((a, ORANGE), (b, GREEN), (c, BLUE)):
+            s.dot(x0 + n * w, y0 - v * h, colour, 3.2)
+        if n % 10 == 0:
+            s.text(x0 + n * w, y0 + 20, n, size=14)
+    for v, colour, name in ((a, ORANGE, t['none']), (b + .08, GREEN, t['half']), (c - .12, BLUE, t['sq'])):
+        s.text(x0 + 41 * w + 10, y0 - v * h + 5, name, colour, 'start', 15, True)
+    s.text(x0 + 20 * w, y0 + 43, t['lines'], size=15)
+    s.text(20, 26, t['coins'], at='start', size=15)
+    return s
+
+
+def room(t, num):
+    s = Sheet(700, 372)
+    x0, top, u = 70, 20, 290
+    s.rect(x0, top, 2 * u, u, '#fff', INK, 2.5)
+    x = x0
+    colours = ['#cfc9bb', SAND, '#cfdcea', '#f3dcc6', '#cde2da', '#dddddd']
+    for k in range(6):
+        y = top + u
+        width = u / 2 ** k
+        for j in range(2 ** k, 2 ** (k + 1)):
+            a = u / j
+            y -= a
+            s.rect(x, y, a, a, colours[k], INK, 1.4 if k < 4 else .6)
+            if j < 8:
+                s.text(x + a / 2, y + a / 2 + 6, '1' if j == 1 else f'1/{j}', size=22 if j == 1 else 18 if j < 4 else 14, bold=j < 4)
+        if k:
+            s.line(x, top, x, top + u, GREY, 1, '4 4')
+        x += width
+    s.size(x0, top + u + 18, x0 + 2 * u, top + u + 18, t['long'], gap=18)
+    s.text(x0 - 12, top + u / 2, t['wide'], at='end', size=15)
+    return s
+
+
+def alike(t, num):
+    s = Sheet(700, 300)
+    x0, y0, w, h = 80, 240, 28, 62
+    for v, colour in ((1, ORANGE), (2, GREY), (3, ORANGE)):
+        s.line(x0, y0 - v * h, x0 + 590, y0 - v * h, colour, 2, '' if v == 2 else '7 5')
+    for v in range(4):
+        s.text(x0 - 10, y0 - v * h + 5, v, at='end', size=14)
+    s.line(x0, y0, x0 + 590, y0, INK, 1.5)
+    s.line(x0, y0, x0, 40, INK, 1.5)
+    for n, v in enumerate(RATIOS, 1):
+        s.dot(x0 + n * w, y0 - v * h, BLUE, 5)
+        if n in (1, 5, 10, 15, 20):
+            s.text(x0 + n * w, y0 + 20, n, size=14)
+    s.text(x0 + 295, y0 + 44, t['item'], size=15)
+    s.text(20, 26, t['ratio'], at='start', size=15)
+    return s
+
+
+def tree(s, boxes, links, w=208, h=68, down=118, y=14):
+    """Boxes at (column, row) and arrows between them. A box with several arrows below it is a question, and each arrow is one answer."""
+    at = [(350 + c * 234, y + r * down) for c, r, *_ in boxes]
+    for (x, top), (_, _, title, line, *fill) in zip(at, boxes, strict=True):
+        s.rect(x - w / 2, top, w, h, fill[0] if fill else SAND, INK, r=9, opacity=.18 if fill else 1)
+        s.text(x, top + 29, title, bold=True)
+        s.text(x, top + 51, line, size=14)
+    for a, ends in links:
+        x, top = at[a]
+        for b in ends:
+            bx, below = at[b]
+            if below == top:
+                side = 1 if bx > x else -1
+                s.arrow(x + side * (w / 2 + 3), top + h / 2, bx - side * (w / 2 + 3), top + h / 2, INK, 2)
+                continue
+            s.line(x, top + h + 3, x, top + h + 22, INK, 2)
+            s.line(x, top + h + 22, bx, top + h + 22, INK, 2)
+            s.arrow(bx, top + h + 22, bx, below - 3, INK, 2)
+
+
+def map_(t, num):
+    s = Sheet(700, 214)
+    a, b, c, d, e, g = t['road']
+    tree(s, [(-1, 0, *a), (0, 0, *b), (1, 0, *c), (-1, 1, *d, BLUE), (0, 1, *e), (1, 1, *g, ORANGE)], [(0, [1]), (1, [2, 3, 4, 5])])
+    return s
+
+
+def draw(lang, t, num):
+    for i, make in enumerate((shop, ceiling, two_bills, three, room, alike, map_)):
+        make(t, num).save(f'{i + 1:02d}', lang, t['titles'][i])
+
+
+both(draw, TEXT)

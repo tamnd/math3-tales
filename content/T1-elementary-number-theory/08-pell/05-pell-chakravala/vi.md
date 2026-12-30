@@ -1,244 +1,194 @@
 ---
 title: Bánh xe tự quay
+form: 2
+quote: "Nó kêu cót két là đang nghĩ. Nó im thì xin gọi nó dậy."
+by: "Mẩu giấy buộc ở tay quay, chữ của người cháu thứ hai"
 ---
 
-::: sofar
-**Chuyện đã qua.** Trang trại trên quả đồi thứ tám sẽ thuộc về người nào tìm được một thửa ruộng vuông lớn hơn sáu mươi mốt thửa ruộng vuông bằng nhau gộp lại đúng một mét vuông. Oliver và Alice đã tìm ra hai con số, nhưng thửa ruộng ấy sẽ rộng hơn mặt trời, và không có thửa nào nhỏ hơn. Tối qua kho thóc cũ đã mở cửa. Bên trong có một cái bánh xe với một tay quay và ba ô cửa sổ nhỏ, và trong ba ô là 8, 1 và 3. Hôm nay là thứ Sáu, ngày 54.
+Người Ấn Độ xưa làm việc ấy bằng một cái bánh xe, giáo sư Abel kể. Ông nói thế theo nghĩa bóng, như người ta nói bánh xe thời gian. Nhưng người cháu thứ hai vốn tin mọi thứ biết quay. Anh chạy ra cối xay cũ bên suối, và đến bữa sáng thì mang về một cái bánh xe đã sửa suốt đêm. Trên bánh xe có ba ô cửa sổ nằm thành hàng, và một tay quay chỉ vào một vòng số.
+
+Ô thứ nhất là cạnh của thửa ruộng lớn, ô thứ hai là cạnh của thửa ruộng nhỏ, còn ô thứ ba là độ lệch, tức là $x^2-61y^2$. Anh đã đặt sẵn $8$, $1$ và $3$, vì $64$ bằng $61$ thêm $3$. Kéo tay quay thì cả ba số đều đổi. Anh nói cứ kéo đủ số lần là ô thứ ba hiện lên số $1$.
+
+Oliver không tin lắm. Cặp $(8;\ 1)$ là một cặp sai. Nó lệch mất ba mét vuông. Làm sao một cái bánh xe lại biến được cặp sai thành cặp đúng, mà lúc nào cũng giữ được số nguyên?
+
+![Hình 1. Bánh xe trước lượt quay đầu tiên và sau lượt ấy. Các số trong ô cửa sổ màu xanh, còn số 7 màu cam là chỗ tay quay chỉ vào.](figs/01-vi.svg)
+
+## Tay quay làm gì
+
+Hai cặp cưới nhau thì hai độ lệch nhân với nhau. Vậy muốn thay đổi độ lệch $3$, ta phải tìm cho cặp sai của mình một cặp thứ hai. Có cả một dãy cặp rất rẻ, là các cặp $(m;\ 1)$ với số $m$ tùy ý. Độ lệch của cặp ấy là $m^2-61$. Số $m$ chính là số mà tay quay chỉ vào. Bánh xe làm lễ cưới cho $(8;\ 1)$ với $(m;\ 1)$, và theo quy tắc cưới, cặp con là
+
+$$(8m+61;\ \ 8+m)\quad\text{với độ lệch}\quad 3\,(m^2-61)$$
+
+Đến đây độ lệch chỉ lớn thêm. Nhưng trong ấy có thừa số $3$. Nếu cả hai cạnh của cặp con đều chia hết cho $3$ thì ta chia. Khi đó các bình phương được chia cho $9$, độ lệch cũng được chia cho $9$, và còn lại $\frac{m^2-61}3$. Bánh xe chỉ có một mẹo ấy thôi: cưới, rồi chia cho độ lệch cũ.
+
+Độ lệch mới phải nhỏ, người cháu thứ hai nghĩ. Vậy $m^2$ phải càng gần $61$ càng tốt, tức là $m=8$. Anh kéo.
+
+## Bánh xe kẹt
+
+Trong thân gỗ có tiếng rên. Ô thứ ba hiện lên số $1$. Rồi từ khe bên dưới rơi ra một dải cỏ rộng bằng một phần ba thửa ruộng. Bà công chứng viên nhặt lên và hỏi cái này của ai.
+
+Hai ô kia hiện $41\frac23$ và $5\frac13$. Tính thử thì hai cạnh ấy cho độ lệch $1$ thật. Nhưng di chúc đòi số mét nguyên.
+
+Dưới đây là những gì bánh xe hiện ra với năm số nằm gần căn bậc hai của $61$ nhất, căn ấy vào khoảng $7{,}8$:
+
+| Tay quay $m$ | Ô thứ nhất $\frac{8m+61}3$ | Ô thứ hai $\frac{8+m}3$ | Ô thứ ba $\frac{m^2-61}3$ |
+|---:|---:|---:|---:|
+| 6 | $36\frac13$ | $4\frac23$ | $-8\frac13$ |
+| **7** | **39** | **5** | **−4** |
+| 8 | $41\frac23$ | $5\frac13$ | 1 |
+| 9 | $44\frac13$ | $5\frac23$ | $6\frac23$ |
+| **10** | **47** | **6** | **13** |
+
+Ở số $7$ mọi thứ đều ổn: $39^2=1521$ và $61\cdot25=1525$, vậy độ lệch là $-4$. Ở số $10$ cũng ổn, nhưng độ lệch là $13$. Vậy quy tắc cho tay quay là thế này. Trước hết gạch bỏ mọi chỗ làm bánh xe kẹt. Trong những chỗ còn lại, lấy số có bình phương gần $61$ nhất.
+
+::: {.verse}
+**Bánh xe kẹt**
+
+| Để tay quay số tám,
+| Bánh xe rên một hồi.
+| Ô ba thì sáng loáng,
+| Hai ô kia vỡ rồi.
+|
+| Khe rơi ra mảnh ruộng
+| Một phần ba, cỏ xanh.
+| Bà cầm lên, bà hỏi:
+| "Ai ký nhận cho nhanh?"
+|
+| Thôi quay về số bảy,
+| Dẫu tám gần hơn nhiều.
+| Ba ô đều nguyên vẹn,
+| Lệch bốn, có bao nhiêu!
 :::
 
-Đêm qua bà hai ngủ ngay cạnh cái bánh xe.
+## Hỏi một ô là đủ
 
-"Tôi chỉ muốn xem nó có bị đảo không thôi," bà nói và gỡ cỏ khô ra khỏi tóc. "Nó không đảo. Nhưng nó không chịu quay. Tôi đã tra dầu. Tôi đã nói chuyện với nó. Nó nhích được bằng bề rộng một ngón tay rồi đứng lại."
+Hãy nhìn dọc cột ở giữa. Ở số $7$ và số $10$, cột ấy có số nguyên, và khi đó cả hàng đều là số nguyên. Vậy người quay không cần thử cả ba ô, chỉ thử ô thứ hai, là ô dễ nhất: $8+m$ có chia hết cho $3$ không? Vậy những chỗ tốt trên vòng số là $1;\ 4;\ 7;\ 10$ và cứ thế, mỗi lần thêm ba.
 
-Oliver đưa đèn lại gần. Bên trái là tay quay. Bên phải có một cái kim bằng đồng, và quanh kim là một vòng số từ 1 đến 20. Kim đang chỉ số 8.
+![Hình 2. Các chỗ đặt tay quay. Ở những chỗ màu cam thì bánh xe quay được, và bên dưới là độ lệch mới. Ta lấy số có bình phương gần 61 nhất.](figs/02-vi.svg)
 
-"Cạnh lớn, cạnh nhỏ và phần lệch," Alice nói, ngón tay cô đi qua ba ô cửa sổ. "Tám, một, thừa ba. Nó biết danh sách hôm thứ Hai của mình đấy. Nhưng cái kim để làm gì?"
+Nhưng vì sao hai ô kia phải nghe theo ô giữa? Hãy xem ô thứ ba khi $m=7$. Nó cần $49-61$ chia hết cho $3$. Mà $61$ là $64-3$, nên $49-61=49-64+3=(7+8)(7-8)+3$. Phần đầu chứa số $15$ của ô giữa, là bội của $3$, còn phần sau chính là $3$.
 
-"Trong di chúc không có chữ nào về bánh xe, phẩy," bà công chứng viên nói từ ngoài cửa. "Vậy ai quay cũng được, chấm."
+Với mọi số khác cũng vậy. Ta viết $x$, $y$ và $k$ cho ba số trong ba ô, $d$ cho số thửa ruộng, và giả sử $x+ym$ chia hết cho $k$.
 
-## Số bảy
+Xét ô thứ ba trước. Nó cần $m^2-d$ chia hết cho $k$. Khi $y$ khác $1$, ta nhân với $y^2$ rồi dùng $dy^2=x^2-k$:
 
-Oliver vặn kim về số 1. Bà hai quay, và lần này bánh xe chịu đi. Nó kêu lách cách, nó rũ xuống một ít bụi, và trong ba ô cửa sổ hiện ra những số mới. Đó là 23, 3 và −20.
+$$y^2(m^2-d)=(ym)^2-x^2+k=(ym+x)(ym-x)+k$$
 
-"Thiếu hai mươi," Oliver nói. "Tệ hơn rồi." Bà hai quay ngược lại.
+Ở vế phải, cả hai phần đều chia hết cho $k$, phần đầu là vì có chứa $x+ym$. Vậy $y^2(m^2-d)$ chia hết cho $k$. Bây giờ phải bỏ $y^2$ đi. Được phép bỏ nếu $y$ và $k$ không có ước chung nào ngoài $1$. Giả sử có một số nguyên tố là ước của cả hai. Khi đó nó cũng là ước của $x^2=dy^2+k$, nên là ước của $x$. Nếu $x$ và $y$ không có ước chung thì điều ấy không xảy ra, và $k$ buộc phải là ước của thừa số còn lại, $m^2-d$.
 
-Với số 2, bánh xe đứng im. Với số 3 cũng đứng im. Với số 4 thì nó đi, và thiếu mười lăm. Với số 5 và số 6 nó lại đứng im. "Nó thích một, bốn và bảy," Oliver nói. "Cứ cách ba thì được." Và cậu vặn kim đến số 7.
+Giờ đến ô thứ nhất. Nó được ghép từ hai thứ ta đã biết:
 
-*39. 5. −4.*
+$$xm+dy=m\,(x+ym)-y\,(m^2-d)$$
 
-"Tôi biết bạn đấy!" Alice nói với cái bánh xe.
+Cả hai phần đều chia hết cho $k$, nên vế trái cũng thế.
 
-Đó là dòng thứ hai trong danh sách hôm thứ Hai. Ba mươi chín và năm, thiếu bốn. Hôm thứ Hai họ phải thử hết cạnh này đến cạnh khác mới tới được đó, còn ở đây chỉ mất một vòng quay.
+![Hình 3. Chứng minh đi từ ô thứ hai sang ô thứ ba, rồi từ đó đến ô thứ nhất. Bên dưới là các số của lượt quay đầu tiên, tay quay ở số 7.](figs/03-vi.svg)
 
-![Hình 1. Cái bánh xe trong kho thóc cũ. Tay quay ở bên trái, còn bên phải là cái kim mà ta vặn được.](figs/1-wheel.svg)
+Điều kiện về ước chung là cần thiết. Có người có thể bắt đầu với $(16;\ 2)$. Đó là cặp $(8;\ 1)$ nhân đôi, và độ lệch của nó là $256-244=12$. Để tay quay ở số $10$: $16+2\cdot10=36$, chia hết cho $12$. Ô giữa hiện số $3$. Thế mà bánh xe vẫn kẹt, vì ô thứ nhất là $23\frac12$ và ô thứ ba là $3\frac14$.
 
-"Nó làm thế nào nhỉ?" Oliver hỏi. Cậu cầm đèn chui ra phía sau, và người ta nghe cậu cộc đầu vào cái gì đó. "Trong này có một số bảy," cậu gọi. "Trên một cái đĩa nhỏ. Bảy và một! Đó là một cặp thứ hai!"
+Bản thân bánh xe thì không bao giờ tạo ra cặp như vậy. Lấy hai cạnh cũ nhân chéo với hai cạnh mới: $8\cdot5-1\cdot39=1$. Số nào là ước của cả $39$ lẫn $5$ thì cũng phải là ước của số $1$ này. Lượt nào cũng thế, vì $x\,(x+ym)-y\,(xm+dy)=x^2-dy^2=k$, và chia cho độ lệch xong thì còn lại $1$ hoặc $-1$. Vậy lúc nào cũng quay tiếp được.
 
-"Bảy và một thì thiếu mười hai," Alice nói. "Bốn mươi chín với sáu mươi mốt. Vậy nó làm y như mình. Nó nhân chéo hai cặp." Bút chì đã ở trong tay cô rồi.
+## Một vòng cho số mười ba
 
-$$\begin{aligned}8\cdot7+61\cdot1\cdot1&=117\\8\cdot1+1\cdot7&=15\end{aligned}$$
+Với số sáu mươi mốt, các con số chẳng mấy chốc sẽ dài, nên người cháu thứ hai đặt bánh xe cho mười ba thửa ruộng trước đã. Căn bậc hai của $13$ vào khoảng $3{,}6$, vì thế anh bắt đầu với $(4;\ 1)$, cặp này lệch $16-13=3$. Bây giờ có lúc độ lệch là số âm. Khi ấy ta chia hai cạnh cho độ lệch đã bỏ dấu, tức là cho $3$ chứ không cho $-3$, để hai cạnh vẫn dương. Chỉ ở ô thứ ba thì dấu mới được tính. Ở mỗi lượt, Alice tìm các chỗ tốt của tay quay rồi lấy số có bình phương gần $13$ nhất.
 
-"Một trăm mười bảy và mười lăm," Oliver nói. "Nhưng nó lại ghi ba mươi chín và năm."
+| Lượt | Tay quay | Ô thứ nhất | Ô thứ hai | Ô thứ ba |
+|---:|---:|---:|---:|---:|
+| đầu | | 4 | 1 | 3 |
+| 1 | 2 | 7 | 2 | −3 |
+| 2 | 4 | 18 | 5 | −1 |
+| 3 | 4 | 137 | 38 | −3 |
+| 4 | 2 | 256 | 71 | 3 |
+| 5 | 4 | 649 | 180 | 1 |
 
-"Mà phần lệch phải là ba lần mười hai chứ. Tức là thiếu ba mươi sáu. Hôm thứ Ba mình gặp rồi. Nhân chéo những cặp hỏng thì chỉ hỏng thêm." Cô nhìn tờ giấy, rồi nhìn ba ô cửa sổ, rồi lại nhìn tờ giấy.
+Sau năm lượt, trên bánh xe là cặp $(649;\ 180)$, cặp mà hồi trước ta tìm mãi mới ra. Hai cạnh cứ lớn dần, nhưng ô thứ ba thì vẫn nhỏ. Đó là nhờ tay quay. Các chỗ tốt cách nhau $k$ đơn vị, nên bao giờ cũng có một chỗ không xa căn. Khi ấy $m^2-d$ không lớn, mà nó lại còn được chia cho $k$.
 
-Số một trăm mười bảy đã đi đâu? Cả hai cặp số đều nằm trước mặt bạn đấy.
+Quay thêm một lượt nữa thì ô thứ ba lại hiện số $3$, và các độ lệch lặp lại theo đúng thứ tự cũ. Cách làm quay vòng như thế gọi là phương pháp tuần hoàn. Người Ấn Độ có tên riêng cho nó: **chakravala**.
 
-"Nó *chia* rồi!" Alice nói. "Chia cho ba. Một trăm mười bảy là ba lần ba mươi chín, mười lăm là ba lần năm. Cả thửa ruộng to gấp ba. Thế là nó thu nhỏ lại."
+![Hình 4. Ô thứ ba khi có mười ba thửa ruộng. Sau số 1 lại đến số 3 ban đầu.](figs/04-vi.svg)
 
-"Còn số ba mươi sáu?"
+## Mười ba lượt cho số sáu mươi mốt
 
-"Thu một thửa ruộng nhỏ đi ba lần thì số mét vuông chỉ còn một phần chín. Thửa lớn, thửa nhỏ, và cả chỗ còn thiếu nữa. Ba mươi sáu chia chín là bốn." Cô đặt bút chì xuống. "Phần lệch tăng mười hai lần, rồi lại giảm chín lần. Vì thế nó mới chỉ từ ba lên bốn. Hôm thứ Ba thì mình thấy ba mươi sáu là mình bỏ cuộc luôn."
+Rồi đến số sáu mươi mốt. Ô thứ ba không lần nào vượt quá $5$, dù ở phía dương hay phía âm. Sau sáu lượt, nó là $-1$. Sau mười ba lượt, nó là $1$, còn hai ô kia là $1\,766\,319\,049$ và $226\,153\,980$. Từ đầu đến cuối, người quay chỉ phải chia cho $3$, $4$ và $5$, hoặc cho $1$.
 
-![Hình 2. Hai cặp số được nhân chéo. Sau đó cả hai cạnh chia cho 3, còn phần lệch chia cho 9.](figs/2-shrink.svg)
+![Hình 5. Ô thứ ba khi có sáu mươi mốt thửa ruộng, từ lúc đầu đến lượt thứ mười ba. Qua số −1, các độ lệch trở lại theo thứ tự ngược.](figs/05-vi.svg)
 
-"Còn nếu không chia được thì nó đứng im," bà hai nói. Bà vỗ vỗ lên gỗ. "Phải lắm."
+Đó vẫn là con số khổng lồ mà ngọn tháp đã cho, nhưng ngọn tháp cần hai mươi hai tầng. Alice đặt hai danh sách cạnh nhau. Cặp nào của bánh xe cũng có trên ngọn tháp. Nhưng bánh xe bỏ qua một số cặp, trước hết là $7/1$, rồi $125/16$, rồi $1070/137$. Oliver tìm ra đó là những cặp nào. Trong ngọn tháp của số $61$, hễ một tầng ghi số $1$ thì bánh xe không dừng ở tầng ngay dưới nó. Tầng ghi số $1$ chỉ là một bước ngắn, và bánh xe gộp bước ấy với bước liền trước. Với số mười ba, nơi có bốn số $1$ đứng liền nhau, quy tắc này không đúng.
 
-## Gần quá
+![Hình 6. Hai mươi hai tầng của ngọn tháp cho số 61. Kể cả lúc đầu, bánh xe dừng ở 14 tầng màu xanh và nhảy qua 8 tầng màu trắng. Các số nhỏ màu xám đếm tầng.](figs/06-vi.svg)
 
-Giờ thì Oliver biết phải làm thế nào. Cậu chắc lắm, và cậu có lý do hẳn hoi.
+Còn có thể đỡ công hơn nữa. Nếu ô thứ ba hiện $-1$, hoặc $2$, hoặc $-2$, thì không cần quay tiếp. Ta bình phương cặp số, như đã làm bằng phấn trên cửa nhà kho, và thế là xong.
 
-"Cái kim là một cặp số đến giúp," cậu nói. "Vậy nó phải càng tốt càng hay. Căn bậc hai của sáu mươi mốt là bảy phẩy tám mốt. Vậy người giúp giỏi nhất là số tám. Nó chỉ lệch có ba!" Cậu vặn kim đến số 8. "Bà quay đi ạ."
+| Số thửa ruộng | Số tầng của tháp | Số lượt quay | Số lượt đến khi bình phương được |
+|---:|---:|---:|---:|
+| 13 | 10 | 5 | 2 |
+| 61 | 22 | 13 | 6 |
+| 67 | 10 | 7 | 3 |
+| 103 | 12 | 7 | 3 |
 
-Nó nhích bằng bề rộng một ngón tay rồi đứng lại.
+Vậy là họ đã làm như thế khi chưa có ngọn tháp. Họ không cần một chữ số thập phân nào của căn, và cả bài tính viết vừa một tấm bảng con.
 
-"Nó không muốn," bà hai nói.
+Có một câu hỏi mà người cháu thứ hai không thích nghe. Có phải bao nhiêu thửa thì số $1$ cũng hiện ra không? Anh đã thử hai mươi số, và cả hai mươi lần nó đều hiện, nhưng như thế chưa phải là chứng minh. Người ta đã chứng minh được rằng bánh xe bao giờ cũng tới nơi. Chứng minh ấy dài, ta không trình bày ở đây. Điều ta đã chứng minh là quay bao lâu thì ba ô vẫn là số nguyên.
 
-"Nó bị kẹt thôi ạ," Oliver nói. "Tám là số gần nhất. *Phải* là tám chứ." Và cậu cũng nắm lấy tay quay mà kéo.
+## Con đường đã đi
 
-Có tiếng rắc. Bánh xe nhảy ra khỏi răng, nghiêng sang một bên như con bò sắp nằm xuống, rồi cứ thế mà nghiêng. Một cái răng gỗ lăn qua sàn và dừng ở chân bà công chứng viên.
+![Hình 7. Từ một cặp sai đến con số khổng lồ, bằng những bước nhỏ.](figs/07-vi.svg)
 
-Một lúc lâu không ai nói gì.
+Buổi chiều, người ta dùng bánh xe để đánh bơ, và nó làm tốt, trừ lúc tay quay chỉ số $8$. Bà công chứng viên đọc hai lần những gì hiện trong các ô rồi ghi lại. Bên cạnh, bà chép bài thơ mà người cháu thứ hai vẫn đọc để đếm lượt quay:
 
-"Chủ nhật chắc cháu cũng không được ăn bánh pút-đinh," Oliver nói.
+::: {.verse}
+**Mười ba lượt quay**
 
-"Nhấc lên trước đã," bà hai nói.
-
-Họ nhấc, tất cả mọi người, cả chú út. Giáo sư cầm đèn và không nói ra điều ông đang nghĩ. Bà hai gọt một cái răng mới từ một mẩu gỗ dẻ. Đến tận trưa mới xong. Và vì Oliver chẳng có việc gì ngoài việc giữ cho chặt, cậu tính xem lúc nãy bánh xe phải làm gì. Ba mươi chín và năm, nhân chéo với tám và một.
-
-"Sáu trăm mười bảy," cậu nói, "và bảy mươi chín." Cậu rên lên. "*Thứ Ba* chứ đâu! Vẫn là cặp ấy! Rồi nó phải chia cho bốn, vì đang thiếu bốn. Sáu trăm mười bảy chia bốn."
-
-"Không chia được," bà công chứng viên nói.
-
-"Vâng," Oliver nói. "Nghe là biết ạ."
-
-Alice đã viết các số trên kim thành một hàng và đang gạch từng số một. "Năm lần số trên kim, thêm ba mươi chín," cô lẩm bẩm. "Phải chia hết cho bốn. Số một được, là bốn mươi bốn. Số năm được, là sáu mươi tư. Số chín được, là tám mươi tư." Cô ngẩng lên. "Trước hết phải vừa đã. Rồi mới đến chuyện gần. Anh lại muốn gần trước."
-
-"Vậy năm hoặc chín," Oliver nói. "Năm thì lệch ba mươi sáu. Chín thì lệch hai mươi." Cậu nghĩ lâu hơn mọi khi. "Chín. Nhưng em vặn đi."
-
-Cô vặn đến số 9, và bà hai quay thật chậm. *164. 21. −5.*
-
-![Hình 3. Sau 39 và 5, cứ bốn số mới có một số vừa. Số 8 gần nhất nhưng không vừa. Trong những số vừa thì 9 tốt nhất.](figs/3-fit.svg)
-
-::: {.play #barn-wheel}
-![](figs/play-still.svg)
-
-**Bánh xe trong kho thóc.** Bạn vặn kim rồi quay. Bánh xe chỉ chịu đi khi cạnh nhỏ mới chia được. Bạn có đưa được số 1 vào ô thứ ba mà không làm gãy cái răng nào không? Với 61 thì mười ba vòng là đủ, và với bánh xe này không có đường nào ngắn hơn. Bạn thử 7 và 13 trước. Trên giấy: bạn viết cạnh lớn, cạnh nhỏ và phần lệch, nhân chéo với số trên kim và 1, rồi chia cho phần lệch.
+| Cặp sai xin chớ vứt đi,
+| Cưới cho nó một cặp gì rẻ thôi.
+| Ô hai mà đã nguyên rồi,
+| Thì ô bên cạnh, cả đôi, cũng lành.
+| Căn kia có số vây quanh,
+| Chỗ không kẹt, lệch ít, giành về tay.
+| Cạnh dài thêm mỗi lượt quay,
+| Mười ba lượt, số một ngay ô ba.
 :::
 
-## Cái kim biết gì
-
-Họ quay tiếp. Số sáu, và hiện ra 453 và 58, thừa năm. Số chín, và hiện ra 1523 và 195, thừa bốn. "Bạn cũng là người quen từ hôm thứ Ba," Alice nói.
-
-Nhưng trước mỗi vòng cô lại phải tính xem số nào vừa, mà những số trong ô cửa sổ thì cứ dài ra. Bà hai đứng đợi, tay đặt trên tay quay. Bà không giỏi đợi. Bà nhìn vòng số có cái kim, vì ở đó chỉ còn nó là vẫn nhỏ.
-
-"Bảy với chín," bà nói. "Mười sáu."
-
-"Dạ?" Alice nói, cô đang làm tính chia.
-
-"Mà lúc ấy trong ô là số bốn. Rồi chín với sáu. Mười lăm, và trong ô là số năm. Rồi sáu với chín. Mười lăm, lại số năm." Bà nhíu mày. "Số cũ và số mới cộng lại. Lần nào cũng chia hết. Nó kêu là tôi nghe ra. Bây giờ là số bốn, kim đang ở chín. Vậy là bảy, lại mười sáu. Hay là ba. Nhưng ba thì xa quá."
-
-Alice nhìn bài tính dài của mình. Ở cuối là số 7.
-
-"Thế thì đâu cần đến những số to nữa," Oliver chậm rãi nói. "Chỉ cần cái kim và ô cửa sổ nhỏ bên phải. Che hai ô kia đi cũng được!"
-
-Cậu lấy mũ của mình treo lên hai ô bên trái. Và từ đó mọi thứ cứ như tự chạy. Họ không tính trên giấy nữa. Bà hai quay, và mỗi lần nghe tiếng lách cách bà lại đọc, vì đã quay thì phải có nhịp.
-
-::: verse
-| Vừa răng trước đã, gần sau,
-| cũ đem cộng mới với nhau một lần.
-| Chia cho số lệch chẵn phần
-| thì tay cứ việc xoay vần bánh xe.
-:::
-
-Số bảy, và thiếu ba. Số tám, vì tám với bảy là mười lăm.
-
-*Thiếu một*, ô cửa sổ nhỏ nói.
-
-Oliver nhấc mũ lên. Ở đó là 29.718 và 3.805.
-
-"Lại là bạn," Alice nói. "Cặp sai trên cổ tay áo của bác ấy."
-
-"Bánh xe nó có ngại đâu," bà hai nói. "Cái gì mà chẳng chia hết cho một." Và bà vặn kim đến số 8, vì đó là số gần nhất, rồi quay tiếp. Thiếu ba. Thừa bốn. Thừa năm. Thiếu năm. Thiếu bốn. Thừa ba. Bên ngoài trời bắt đầu tối, hay có lẽ chỉ là không ai để ý đến cái đèn. Kim đang ở số 7. Tám với bảy là mười lăm, và mười lăm chia hết cho ba.
-
-"Đây là vòng thứ mười ba," chú út nói. Chú đếm bằng ngón tay của mình, rồi đếm sang ngón tay của Oliver.
-
-Bánh xe kêu lách cách. Bên trong có cái gì đó gõ vào gỗ, khe khẽ, như tiếng gõ cửa. Ở ô bên phải là số 1.
-
-Không ai muốn nhấc cái mũ ra. Cuối cùng bà công chứng viên nhấc.
-
-*1766319049. 226153980. 1.*
-
-"Hôm thứ Tư là hai mươi hai tầng," Alice nói. "Còn ở đây chỉ mười ba vòng quay."
-
-## Thêm một lần nữa
-
-"Quay tiếp thì sao?" bà hai hỏi. Bà mà được quay cả đêm thì thích lắm.
-
-Số tám, và ô cửa sổ ghi 3. Số bảy, và nó ghi −4. Số chín, và nó ghi −5.
-
-"Lúc đầu cũng thế này mà," Oliver nói. "Ba, âm bốn, âm năm. Nó bắt đầu lại!" Cậu viết các phần lệch thành một vòng tròn, số 1 ở trên cùng, và giữa chúng cậu viết các số trên kim. Rồi cậu xoay tờ giấy qua xoay tờ giấy lại. Bên trái giống hệt bên phải. Và ở tận dưới cùng, đối diện với số 1, là số −1.
-
-![Hình 4. Các phần lệch đi thành vòng tròn. Trong vòng là các số trên kim. Nửa trái là hình soi gương của nửa phải.](figs/4-ring.svg)
-
-"Vậy nó đúng là bánh xe," bà hai nói. "Không phải chỉ bên ngoài. Cả những con số cũng là bánh xe."
-
-Trông bà mãn nguyện lắm.
+Nhưng bà đã dừng lại ở lượt thứ sáu. Lúc ấy ô thứ ba là $-1$, và cặp số là $(29\,718;\ 3805)$. Những cạnh như thế thì người ta còn đi bộ hết được. Chỉ có điều, thửa ruộng lớn khi ấy nhỏ hơn sáu mươi mốt thửa kia một mét vuông, chứ không lớn hơn. Đó là di chúc của ai vậy?
 
 ## Bí mật toán học
 
-Ta có một cặp số với $a^2-db^2=k$, và $k$ chưa phải là 1. Ta nhân chéo nó với cặp giúp $(m,1)$, cặp này lệch $m^2-d$. Các phần lệch nhân với nhau, nên
+> **Định lý (một lượt quay chakravala).** Cho $x^2-d\,y^2=k$ với $k\ne0$, trong đó $x$ và $y$ không có ước chung nào ngoài $1$ (nguyên tố cùng nhau). Lấy số nguyên $m$ sao cho $x+ym$ chia hết cho $k$. Khi đó
+>
+> $$x'=\frac{xm+dy}{|k|},\qquad y'=\frac{x+ym}{|k|},\qquad k'=\frac{m^2-d}{k}$$
+>
+> là các số nguyên, $x'$ và $y'$ không có ước chung nào ngoài $1$, và $x'^2-d\,y'^2=k'$.
+>
+> **Phương pháp.** Bắt đầu với $x$ là số nguyên gần $\sqrt d$ nhất và $y=1$. Ở mỗi lượt, trong các số $m>0$ dùng được, chọn số làm cho $|m^2-d|$ nhỏ nhất. Dừng lại khi $k=1$.
 
-$$(am+db)^2-d\,(a+bm)^2=k\,(m^2-d).$$
+Cách đọc các ký hiệu: $x'$, đọc là "x phẩy", là số mới trong ô của $x$. $|k|$ là $k$ bỏ dấu, chẳng hạn $|{-4}|=4$. Hai cạnh mới không có ước chung là vì $xy'-yx'=\pm1$. Phương pháp này bao giờ cũng đi đến $k=1$. Điều đó đúng, nhưng ở đây ta chưa chứng minh.
 
-Bây giờ ta chọn $m$ sao cho $a+bm$ chia hết cho $k$. **Khi ấy cả $am+db$ và $m^2-d$ cũng chia hết cho $k$**, miễn là $a$ và $b$ không có ước chung. Ta chia hai cạnh cho $|k|$, tức là chia cả dòng cho $k^2$:
+## Sổ tay của Alice
 
-$$\begin{gathered}a'=\frac{am+db}{|k|},\qquad b'=\frac{a+bm}{|k|},\\k'=\frac{m^2-d}{k}\end{gathered}$$
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Cưới cặp sai với $(m;\ 1)$ | Tay quay | Đổi độ lệch mà không phải làm lại từ đầu |
+| Rồi chia cho độ lệch cũ | Cặp con được rút gọn | Giữ độ lệch nhỏ trong khi các cạnh lớn lên |
+| Chỉ hỏi ô thứ hai | Một dây nối từ ô này sang ô kia | Thử một số thay vì ba |
+| $x$ và $y$ không có ước chung | $(16;\ 2)$ làm kẹt bánh xe | Điều kiện mà chứng minh dựa vào |
+| Số $m$ dùng được, có $m^2$ gần $d$ nhất | Chỗ màu cam trên vòng số | Ít lượt quay, chia cho số nhỏ |
 
-Vì thế mà phần lệch cứ nhỏ mãi. Phần lệch mới không phải là $k$ nhân với cái gì đó. Nó là cái gì đó *chia* cho $k$. Và nếu $m$ ở gần $\sqrt d$ thì $m^2-d$ vốn đã nhỏ rồi. Vậy trong tất cả những $m$ vừa, ta lấy số cho $m^2-d$ bé nhất, không kể dấu.
+## Thử nghĩ xem
 
-Quy tắc của bà hai cũng đúng. Số tiếp theo $m'$ vừa đúng khi $m+m'$ chia hết cho $k'$. Vì nếu ta đặt $-m$ vào cặp mới thì được
+1. Với $67$ thửa ruộng, ta bắt đầu từ $(8;\ 1)$ và độ lệch là $-3$. Những chỗ nào của tay quay dùng được, và ta lấy chỗ nào?
+2. Với số $13$, sau hai lượt thì ô thứ ba là $-1$. Làm sao để xong việc mà không quay tiếp?
+3. Có người nói: "Bánh xe đã chạy đúng với hai nghìn số đầu tiên, vậy nó luôn luôn đúng." Bạn sẽ trả lời thế nào? Còn về từng lượt quay thì ta biết chắc điều gì?
 
-$$a'-b'm=\frac{b\,(d-m^2)}{|k|},$$
-
-mà đó là $k'$ nhân $b$, chỉ có thể khác dấu. Vậy $-m$ thì vừa, và mọi số cách nó một bội của $k'$ cũng vừa. Vì thế chỉ cần cái kim và ô cửa sổ nhỏ là đủ.
-
-## Thử tại nhà: bánh xe bằng giấy
-
-Bạn cắt hai dải giấy. Trên một dải bạn viết các số của kim, trên dải kia viết các phần lệch. Bạn bắt đầu với 13 thửa, và với 4, 1, thừa 3. Số cũ trên kim là 4. Số mới nào cộng với 4 thì chia hết cho 3, và lại ở gần căn bậc hai của 13? Phần lệch mới bằng $(m^2-13)$ chia cho phần lệch cũ. Bạn cứ làm thế đến khi được số 1. Đến lúc ấy mới tính hai số dài.
-
-## Câu đố
-
-1. Với 7 thửa, bánh xe bắt đầu ở 3, 1 và thừa 2. Bạn cần mấy vòng quay?
-2. Sau 39 và 5 thì số 1 trên kim cũng vừa. Khi ấy ba ô cửa sổ ghi gì, và vì sao số 9 tốt hơn?
-3. Trong ô thứ ba là số 2, và mãi không có gì tốt hơn. Bạn nhân chéo cặp ấy với chính nó. Được phép chia cho mấy, và khi ấy phần lệch là bao nhiêu? Bạn thử với 5 và 1 khi $d=23$.
-
-::: answers
-**1.** Một vòng. Số 3 thì vừa, vì 3 cộng 3 là 6. Ta được $(9+7)/2=8$ và $(3+3)/2=3$, và $64-63=1$. **2.** Bốn mươi bốn chia bốn là 11. Cạnh lớn là $(39+305)/4=86$, còn phần lệch là $-60/-4=15$. Vậy là thừa 15, còn với số 9 thì chỉ thiếu 5. **3.** Phần lệch là $2\cdot2=4$. Cạnh lớn mới là $a^2+db^2=2a^2-2$, cạnh nhỏ mới là $2ab$. Cả hai đều chẵn nên ta chia cho 2, và phần lệch còn 1. Với 5 và 1 ta được 48 và 10, rồi 24 và 5. Đúng thế, $576=23\cdot25+1$.
+::: {.answers}
+**Lời giải.** 1. $8+m$ phải là bội của $3$, nên $m=1;\ 4;\ 7;\ 10;\ \ldots$ Các giá trị của $m^2-67$ là $-66$; $-51$; $-18$; $33$. Ta lấy $7$ và được $(41;\ 5)$ với độ lệch $-18/(-3)=6$. 2. Ta bình phương $18+5\sqrt{13}$: $18^2+13\cdot25=649$ và $2\cdot18\cdot5=180$. 3. Số hai nghìn lẻ một thì chưa ai hỏi. Điều biết chắc là mỗi lượt quay với số $m$ dùng được luôn cho các số nguyên khớp với nhau, và hai cạnh không có ước chung. Còn việc bánh xe tới nơi thì cần một chứng minh riêng.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Không ai làm được một cái bánh xe bằng gỗ dẻ biết nhân chéo, biết chia và hiện được mười chữ số. Muốn thế phải có nhiều răng hơn hẳn số răng mà một cái kho thóc chứa nổi. Nhưng các phép tính của nó thì đúng, đúng hết. Và có một điều ta mới chỉ kể mà chưa chứng minh: với số thửa nào thì cuối cùng cũng ra số 1. Đúng là thế, nhưng chứng minh thì dài. Cuốn sách giáo khoa không đưa ra chứng minh ấy. Nó chỉ cho máy tính kiểm tra với mọi số đến 2.000.
+**Sáu mươi mốt, hai lần.** Năm 1150, nhà toán học Ấn Độ Bhaskara II trình bày phương pháp tuần hoàn. Một trong các ví dụ của ông là phương trình với số $61$. Ông để tay quay ở số $7$, tìm được cặp $(39;\ 5)$ với độ lệch $-4$, rồi thôi không quay nữa. Với độ lệch $4$ hoặc $-4$, Brahmagupta đã có sẵn một lối tắt. Thế là chỉ sau một lượt quay, ông đi đến cặp số có $1\,766\,319\,049$. Năm trăm năm sau, vào năm 1657, Pierre de Fermat thách đố các nhà toán học châu Âu, và một trong các bài toán của ông là đúng phương trình ấy, đúng số $61$ ấy. Họ không hề biết đến công trình của người Ấn Độ.
 
-## Trên bến tàu
+*Nguồn: MacTutor, "Pell's equation".*
 
-Oliver muốn treo cái đèn lên, và muốn thế thì cậu phải với đến thanh xà phía trên bánh xe. Tay cậu dừng lại ở đó.
+**Một phương pháp không kèm chứng minh.** Bhaskara II nói rằng các ô cùng nguyên một lượt, nhưng ông không nêu lý do. Có lẽ nhờ kinh nghiệm chứ không nhờ chứng minh mà ông biết bánh xe sẽ tới nơi. Gặp $-1$, $2$, $-2$, $4$ hoặc $-4$, ông rời bánh xe và đi lối tắt. Đến thế kỷ 14, Narayana viết lời bình giải cho cuốn sách của ông và quay bánh xe cho số $103$ và số $97$. Với số $103$, ô thứ ba lần lượt là $-3$; $-6$; $9$ và $2$, rồi bình phương là xong.
 
-"Có người khắc cái gì vào đây này."
-
-Trên gỗ có những cái dấu, dấu này cạnh dấu kia, như người ta vạch chiều cao của trẻ con lên khung cửa. Mỗi dấu có mười ba vạch ngắn và một vạch dài. Và phía trên mỗi dấu là một ngôi sao nhỏ sáu cánh.
-
-"Tuyết đấy," chú út nói. "Ông ấy hay vẽ như thế. Trên tờ lịch, hôm nào có tuyết."
-
-Alice đếm. Có tám cái.
-
-"Mùa hè thì ông ấy không có thì giờ," bà hai nói. "Còn đàn bò nữa. Tám mùa đông. Mỗi mùa đông mười ba vòng, và lần nào cũng ra thế kia." Bà hất đầu về phía ba ô cửa sổ. "Ông ấy muốn xem nó có cứ như thế mãi không."
-
-"Vậy là ông cụ biết con số ấy," Oliver nói. "Biết tám năm rồi. Và ông cụ cũng biết nó to thế nào. Ông cụ biết là không có thửa ruộng nào như thế!" Cậu quay sang bà công chứng viên. "Vậy sao ông cụ lại viết nó vào *di chúc* ạ?"
-
-Bà công chứng viên đã bỏ cái răng gỗ vào túi. "Trang hai, phẩy, trưa mai," bà nói. Nhưng lần này giọng bà không giống mọi khi.
-
-Từ xa, quả chuông của ngọn đồi thứ mười kêu. Sáu giờ. Và chuông còn chưa dứt thì có cái gì lọc cọc chạy vào sân, một cái xe, cũng có thể là hai. Cánh cửa bật mở. Ông cả đứng đó, bụi bám lên tận mũ, tay vẫy một tờ giấy có bảy chữ ký.
-
-"Tôi có rồi," ông nói, thở không ra hơi. "Tôi có một thửa ruộng. Và thửa *của tôi* thì có chỗ để đặt."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Từ này ở đâu ra? · Chakravala**
-
-Năm 1150, học giả Ấn Độ Bhaskara dạy một cách làm cho một cặp số hỏng tốt dần lên, từng bước một, đến khi phần lệch là 1. Một trong những ví dụ của ông là số 61. Cách ấy tên là chakravala. Trong tiếng Phạn, *cakra* là cái bánh xe: bánh xe kéo, bàn xoay của thợ gốm, bánh xe trên cỗ xe của mặt trời. *Cakravāla* là một vòng tròn. Đó cũng là tên một dãy núi trong truyện cổ. Dãy núi ấy vây quanh cả trái đất, và nó là ranh giới giữa ánh sáng và bóng tối.
-
-*Nguồn: M. Monier-Williams, từ điển tiếng Phạn (1899), trang 380 và 381, bản số hóa ở Cologne; MacTutor History of Mathematics, bài về phương trình Pell.*
-:::
-
-::: card
-**Có người đã nhầm · Không phải cùng một bánh xe**
-
-Năm 1910, Thomas Heath viết rằng, "kể cũng lạ", phương pháp của người Ấn Độ chính là phương pháp mà Lagrange tìm ra lại năm 1768. A. A. Krishnaswami Ayyangar, dạy toán ở một trường cao đẳng tại Mysore, xem kỹ hơn. Năm 1941 ông chỉ ra rằng hai phương pháp không giống nhau. Đằng sau bánh xe là một ngọn tháp riêng, nó bỏ qua một số tầng của ngọn tháp thường. Ông đặt tên cho nó là liên phân số theo số chính phương gần nhất. Tính trung bình, một vòng của nó chỉ dài bằng khoảng bảy mươi phần trăm.
-
-*Nguồn: A. A. Krishnaswami Ayyangar, bài về liên phân số theo số chính phương gần nhất, tạp chí của Đại học Mysore, số 1 (1941), bản do K. Matthews biên tập; K. Matthews, J. Robertson và J. White, bài về tiêu chuẩn điểm giữa cho phương trình Pell.*
-:::
-
-::: links
-**Truyện sau:** 8.6, *Thiếu một lại là câu hỏi khác*, nơi ông cả đã tìm được một thửa ruộng, và bảy quả đồi đã ký tên cho nó.
-
-**Quay lại:** T1 8.2, *Hai thửa ruộng sinh ra thửa thứ ba*, để xem lại cách nhân chéo và cặp 617 và 79, và T1 8.3, *Ngọn tháp biết trước*, để xem lại hai mươi hai tầng.
-
-**Bưu thiếp từ ga D12** (Thuật toán): *"Oliver thân mến, với mỗi công thức nấu ăn, chúng tôi hỏi ba điều. Nó có đúng không? Nó có dừng không? Nó mất bao lâu? Ông cụ nhà bạn đã kiểm tra điều thứ hai tám lần. Edmund & Sons, chi nhánh Từng Bước."*
-
-**Trong Math3 Handbook:** T1, mục 8.5, mệnh đề `prop:pell-chakravala` và thuật toán `alg:pell-chakravala`.
-:::
+*Nguồn: MacTutor, "Pell's equation".*

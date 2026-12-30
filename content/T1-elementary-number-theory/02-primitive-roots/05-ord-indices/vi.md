@@ -1,260 +1,174 @@
 ---
 title: Nhân bằng bảng giờ
+form: 2
+quote: "Súp ra đúng giờ. Tại phiến đá nó đến sớm đấy chứ."
+by: "Bà bếp, trong giấy nhắn gửi nhà trường"
 ---
 
-::: sofar
-**Chuyện đã qua.** Hai con số đã xướng lên rồi. Thứ Bảy này vũ công nhỏ nhất, tên là số Hai, sẽ múa vòng nhỏ mười hai phiến đá và vòng lớn bốn mươi phiến. Cánh cổng bên vẫn đóng, và chiếc chìa khóa bạc lại nằm trong túi Oliver. Nhưng mưa đã tạnh. Ông quay đàn thì có nỗi lo mới: nhạc của ông có sáu nhịp, mà vòng nhỏ có những mười hai. Hôm nay là thứ Sáu, ngày 12.
+Về chuyện nhảy múa, bà bếp chỉ cần biết một điều: lúc nào thì mở cửa sổ.
+
+Ở trường này, súp phát ở phiến số 1, nhưng bà bếp cho phép một ngoại lệ. Cửa sổ bếp trông ra phiến đá số 9 trong sân, và vũ công nào đứng ở đó cũng được đưa cho một bát súp. Nhưng người ta chỉ đứng ở đó một nhịp rồi lại đi. Tối đầu tiên, bà bếp đặt bát súp lên bệ cửa ở nhịp 9, vì phiến số 9 thì chắc là nhịp 9. Vũ công đã qua đó từ nhịp 8.
+
+Thế là Alice chép lại hai chiếc đĩa của ổ khóa ngoài sảnh, rồi đóng tờ giấy lên tường phòng thay đồ, cạnh tấm gương. Tờ giấy ghi đường đi của vũ công số 2 trên sân mười ba phiến. Ở nhịp 0 anh đứng trên phiến 1, mỗi nhịp anh nhân với 2, và cứ đủ mười ba thì bỏ đi.
+
+![Hình 1. Bảng nhịp trên tường. Dải trên xếp theo nhịp và cho biết phiến đá, dải dưới xếp theo phiến đá và cho biết nhịp.](figs/01-vi.svg)
+
+Dải trên dành cho vũ công: ở nhịp 5 mình đứng đâu? Dải dưới dành cho bà bếp: khi nào anh đến phiến 9? Bà đọc được: nhịp 8. Nhịp ấy gọi là **chỉ số** của phiến đá, viết là $\operatorname{ind}_2(9)=8$. Số 2 nhỏ ở dưới là số trên lưng vũ công. Anh phải là một căn nguyên thủy, tức là người ghé đủ mọi phần tử khả nghịch, nếu không thì sẽ có phiến đá chẳng có chỉ số nào.
+
+Người ta dễ tưởng chỉ số là của riêng phiến đá, giống như cân nặng của nó. Nhưng tối thứ hai, vũ công số 6 nhảy thay. Bà bếp nhìn bảng, đúng nhịp 8 thì mở cửa, chìa bát súp ra. Nhưng vũ công số 6 đi 1, 6, 10, 8, 9, nên đã qua đó từ nhịp 4. Ở nhịp 8, anh đang đứng tận phiến 3 và giơ tay chào bà. Mỗi vũ công ghé đủ sân có một bảng riêng, vì thế bên cạnh chỉ số phải ghi số của người ấy.
+
+::: {.verse}
+**Bát súp cho phiến số Chín**
+
+| Súp thơm đặt ở bên song,
+| Vừa nghe nhịp Chín, bà trông ra ngoài.
+| Ngó quanh, phiến Chín không ai,
+| Một con chim sẻ đậu hoài giữa sân.
+| "Thưa bà, nhịp Tám, dừng chân!"
+| Bà rằng: "Phiến Chín, chín lần mới qua?"
+| Hơi thơm theo gió bay xa,
+| Bà đem mời sẻ, thế là xong xuôi.
 :::
 
-Cây đàn có mười hai cái ống, mỗi phiến đá một ống. Xưa nay vẫn thế. Ống của đá 1 kêu như một cây sáo đàng hoàng. Ống của đá 4 kêu như một cánh cửa. Ống của đá 7 kêu như một con gà mái vừa ngồi phải cái gì lạnh.
+## Cộng nhịp thì những phiến đá ra sao
 
-"Gà mái *thật* đấy," bà cụ của đá 7 nói. Bà đến sớm, tay kẹp con gà, và đã chiếm chiếc ghế khô duy nhất. "Ông nội của ông nhà tôi đặt làm như vậy. Nó cục tác thì ở nhà biết là có người đang đứng trên đá của nhà mình, và cho bánh vào lò. Năm ngoái nó chẳng cục tác tiếng nào."
+Hãy chọn hai phiến đá, tra nhịp của chúng, cộng hai nhịp lại, rồi xem nhịp ấy ứng với phiến nào.
 
-"Thế bao giờ thì nó cục tác?" ông quay đàn hỏi. Chân ông vẫn chỉ đi tất. Trên tay ông vắt một dải giấy trắng mới tinh, dài như cái khăn quàng, tay kia cầm cái kìm bấm lỗ. "Tôi chỉ muốn biết có thế. Giấy chạy qua đàn, mỗi nhịp một hàng. Có lỗ ở chỗ ống 7 thì ống 7 kêu. Nhưng tôi bấm lỗ ấy ở *hàng nào*?"
+| Hai phiến đá | Nhịp của chúng | Tổng hai nhịp | Phiến đá ở nhịp ấy |
+|---:|---:|---:|---:|
+| 3 và 4 | 4 và 2 | 6 | 12 |
+| 2 và 5 | 1 và 9 | 10 | 10 |
+| 3 và 3 | 4 và 4 | 8 | 9 |
+| 2 và 6 | 1 và 5 | 6 | 12 |
 
-"Để cháu lập cho bác một danh sách," Alice nói.
+Dòng nào cũng vậy, cột cuối là tích của hai phiến đá.
 
-Loáng một cái là xong, vì con đường này cô thuộc lòng. Một, hai, bốn, tám, ba, sáu, mười hai, mười một, chín, năm, mười, bảy. Cô viết số nhịp ở đằng trước, từ 0 đến 11.
+Đó là vì nhịp cho biết đã nhân đôi bao nhiêu lần. Ai đứng trên phiến 3 là đã đi từ phiến 1 và nhân đôi bốn lần. Ai đứng trên phiến 4 là đã nhân đôi hai lần. Nhân hai phiến với nhau thì những lần nhân đôi gộp cả lại, bốn lần với hai lần là sáu lần. Viết bằng ký hiệu là $2^4\cdot2^2=2^{4+2}$. Trên bảng của vũ công số 6 cũng thế, chỉ thay thừa số 2 bằng thừa số 6.
 
-"Tốt," ông quay đàn nói. "Thế con gà kêu lúc nào?"
+Sau đó Oliver muốn tính $7\cdot8$. Hai nhịp là 11 và 3, cộng lại được 14. Nhưng bảng chỉ có đến nhịp 11. Oliver bỏ mười ba như đã học, còn 1, và đọc ra phiến 2. Nhưng $7\cdot8=56$ là $4\cdot13+4$, tức là phiến 4.
 
-Alice lần ngón tay từ đầu đến cuối danh sách. Số bảy nằm mãi dưới cùng. "Ở nhịp mười một ạ."
+Mặt số có mười ba phiến đá, nhưng điệu nhảy thì cứ sau mười hai nhịp lại về phiến 1, rồi bảng lặp lại từ đầu. Vì thế, trên bảng nhịp phải bỏ đi **mười hai**. $14-12=2$, và ở nhịp 2 là phiến 4. Phiến đá thì đếm modulo 13, còn nhịp thì đếm modulo $\varphi(13)=12$.
 
-"Còn số 9?"
+$$\operatorname{ind}_g(ab)\equiv\operatorname{ind}_g(a)+\operatorname{ind}_g(b)\pmod{\varphi(n)}$$
 
-Cô lại lần ngón tay từ trên xuống. "Ở nhịp tám."
+Rồi Oliver xuống bếp lấy hai chiếc khay tròn, một to một nhỏ, xâu vào cùng một chiếc ghim. Quanh vành mỗi khay, cậu viết mười hai phiến đá theo thứ tự của điệu nhảy: 1, 2, 4, 8, 3, ... Muốn nhân với 7 thì xoay khay nhỏ cho số 1 của nó nằm cạnh số 7 của khay to. Lúc ấy, cạnh mỗi số trên khay nhỏ là tích của số ấy với 7. Cạnh số 8 là số 4. Hai chiếc khay cộng nhịp hộ ta, và vì khay tròn nên mười hai nhịp thừa tự mất.
 
-"Em làm ngược rồi," Oliver nói. "Danh sách của em biết đến nhịp ấy thì gặp *ai*. Còn bác ấy hỏi người ấy đến *lúc nào*."
+![Hình 2. Hai chiếc khay xâu trên một chiếc ghim. Số 1 của khay nhỏ nằm cạnh số 7 của khay to. Cạnh số 8 của khay nhỏ là tích của 8 với 7, tức là 4.](figs/02-vi.svg)
 
-Thế là Alice viết danh sách thứ hai, xếp theo phiến đá. Sau mỗi phiến đá cô ghi nhịp của nó, như ghi giờ sau tên một chuyến tàu. Ông quay đàn bấm mười hai lỗ, mỗi hàng một lỗ, mỗi ống một lỗ. Rồi ông lắp giấy vào đàn và quay.
+## Khăn tay của ai?
 
-Bài hát không hay lắm. Trong đó có một cây sáo, một cánh cửa, và cuối cùng là một con gà mái. Nhưng số Hai cầm chổi chạy trên những phiến đá còn ướt, và cô bé đặt chân lên đâu thì đúng cái ống ấy kêu.
+Hôm thứ ba, trên phiến 5 có một chiếc khăn tay. Khăn rơi ở nhịp 3, nhưng không ai nhớ lúc ấy người nào đang nhảy.
 
-![Hình 1. Sáng thứ Sáu. Trên giấy, mỗi nhịp là một hàng, mỗi ống là một cột.](figs/1-roll.svg)
+Vũ công số $x$ xuất phát từ phiến 1, nên ở nhịp 3 người ấy đứng ở $x\cdot x\cdot x$. Vậy phải tìm mọi $x$ sao cho $x^3\equiv5\pmod{13}$. Có tấm bảng thì việc này đơn giản. Gọi $y$ là nhịp ứng với phiến $x$. Khi ấy $x\cdot x\cdot x$ ứng với nhịp $3y$, còn phiến 5 ứng với nhịp 9. Vậy ba lần $y$ phải là 9 trên chiếc đồng hồ mười hai giờ.
 
-## Bảng giờ làm được gì
+Thấy ngay $y=3$. Nhưng ba lần bốn là trọn một vòng mười hai, nên bốn nhịp sau lại được nữa: $y=7$ cho 21, tức là 9, và $y=11$ cho 33, cũng là 9. Trên bảng, ba nhịp ấy ứng với các phiến 8, 11 và 7. Vậy chiếc khăn có thể là của ba người: vũ công số 8, số 11 và số 7. Cả ba đều đến nhận.
 
-Từ lúc ấy Oliver vẫn đứng im. Cậu dí sát danh sách thứ hai vào mũi.
+![Hình 3. Chỗ đứng của mười hai vũ công ở nhịp 3. Họ dồn về bốn phiến đá, mỗi phiến ba người, còn tám phiến kia bỏ trống.](figs/03-vi.svg)
 
-| Phiến đá | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Nhịp | 0 | 1 | 4 | 2 | 9 | 5 | 11 | 3 | 8 | 10 | 7 | 6 |
+Hôm thứ tư lại có một chiếc trên phiến 2, cũng rơi ở nhịp 3. Phiến 2 ứng với nhịp 1. Nhưng gấp ba một số thì luôn được một bội của 3, bớt đi mười hai vẫn là bội của 3, không bao giờ thành 1. Vậy ở nhịp 3 không ai đứng được trên phiến 2. Chiếc khăn ấy do gió thổi tới.
 
-"Số 2 đến lúc một," cậu nói. "Số 3 đến lúc bốn. Còn số 6 đến lúc năm."
+| Nhặt ở | Rơi lúc | Với nhịp $y$ | Vậy $y$ là | Vũ công số |
+|---:|---:|---|---|---|
+| phiến 5 | nhịp 3 | $3y\equiv9\pmod{12}$ | 3, 7 hoặc 11 | 8, 11 hoặc 7 |
+| phiến 2 | nhịp 3 | $3y\equiv1\pmod{12}$ | không có | không ai |
+| phiến 7 | nhịp 5 | $5y\equiv11\pmod{12}$ | 7 | 11 |
 
-"Thì sao ạ?" Alice hỏi. Cô đang quét một vũng nước trên đá 10.
+Ba người, không ai hay một người là do ước chung lớn nhất $d$ của số nhịp với 12. Với nhịp 3 thì $d=3$. Với nhịp 5 thì $d=1$, và mỗi phiến đá đón đúng một người. Nói chung, đã có một nghiệm thì nghiệm kế tiếp đến sau $12:d$ nhịp, và trên đồng hồ mười hai giờ có đủ chỗ cho $d$ nghiệm. Vậy trên mỗi phiến đá hoặc có đúng $d$ vũ công, hoặc không có ai.
 
-"Hai lần ba là sáu. Mà một *cộng* bốn là năm."
+Không có bảng vẫn thử được. Ở nhịp 3, chỉ những phiến có nhịp chia hết cho 3 mới có người đứng. Lấy bốn lần một nhịp như thế thì được bội của mười hai, tức là về đến nhà. Vậy $a^4\equiv1$ nghĩa là có người. Với 5 thì đúng, vì $5^4=625=48\cdot13+1$. Với 2 thì sai, vì $2^4=16$ là phiến 3.
 
-Alice ngừng quét.
+## Đi thì nhanh, về thì chậm
 
-Trước khi đọc tiếp, bạn hãy tự tìm. Lấy hai phiến đá trong bảng và nhân chúng với nhau. Nếu to quá thì vứt các bộ mười ba đi. Rồi nhìn ba số nhịp. Chúng làm gì với nhau? Và nếu cộng lại quá mười hai thì sao?
+Cái sân lớn nhất, ở sau trường, có 101 phiến đá, và vũ công số 2 ghé đủ một trăm phiến trong đó. Ở nhịp 69 anh đứng đâu? Không cần nhảy đủ 69 nhịp. Bình phương một phiến đá thì nhịp của nó tăng gấp đôi, nên sáu lần bình phương đưa ta đến các nhịp 2, 4, 8, 16, 32 và 64. Mà $69=64+4+1$, nên ta nhân ba phiến đá ở ba nhịp ấy: $79\cdot16\cdot2=2528$, tức là phiến 3.
 
-Họ thử số 5 và số 8. "Bốn mươi," Alice nói, "bỏ ba lần mười ba. Một." Hai số nhịp là chín và ba. "Mười hai. Nhưng nhịp mười hai làm gì có ai. Đến mười một là hết."
+Bây giờ hỏi ngược lại. Vũ công số 2 đứng trên phiến 3 ở nhịp nào? Có bảng thì chỉ việc tra. Không có bảng thì phép bình phương chẳng giúp được gì, và nhìn Hình 4 là hiểu vì sao không đoán được: những phiến nằm sát nhau lại có nhịp cách xa nhau, chẳng theo quy luật nào nhìn ra được.
 
-"Đến mười hai thì cô bé lại ở nhà," Oliver nói. "Mười hai *là* không. Nó là cái đồng hồ!"
+![Hình 4. Bảng nhịp của 101 phiến đá, vẽ thành các chấm. Từ trái sang phải là phiến đá, từ dưới lên là nhịp. Phiến 2 có nhịp 1, phiến 3 có nhịp 69, phiến 4 có nhịp 2.](figs/04-vi.svg)
 
-"Thế thì bảy lần mười một!"
+Chẳng lẽ phải ghi ra cả trăm nhịp? Alice tìm được cách ngắn hơn. Cô chỉ ghi mười phiến đầu tiên vào một mẩu giấy: 1, 2, 4, 8, 16, 32, 64, 27, 54, 7, ứng với các nhịp từ 0 đến 9. Rồi cô đứng ở phiến 3 và nhảy lùi, mỗi cú mười nhịp.
 
-"Mười một cộng bảy là mười tám. Bỏ mười hai còn sáu." Cậu nhìn bảng. "Ở nhịp sáu là số 12."
+Tiến mười nhịp là nhân với 14, vì $2^{10}=1024$ là phiến 14. Muốn lùi thì phải tìm số gỡ được 14, và cô tìm nó như ở chương 1. Số ấy là 65, vì $14\cdot65=910=9\cdot101+1$. Vậy muốn gỡ một lần nhân với 14 thì nhân với 65: từ 3 đến 94, rồi đến 50, 18, 59, 98 và 7. Số 7 có trên mẩu giấy, ở nhịp 9. Cô đã nhảy sáu cú, nên nhịp cần tìm là $6\cdot10+9=69$.
 
-"Bảy mươi bảy," Alice nói, và cô đếm trên ngón tay, hết ngón tay thì đếm trên cán chổi. "Bỏ năm lần mười ba. Mười hai! Anh Oliver, bảng của anh biết cả bảng nhân, mà nó chỉ toàn *cộng*."
+Phiến nào cũng tìm được bằng cách này. Nhịp nào dưới 100 cũng gồm hàng chục và hàng đơn vị. Nhảy lùi nhiều nhất chín cú là hết hàng chục, phần còn lại đã có trên mẩu giấy. Vậy chỉ cần khoảng hai mươi lần xem thay cho một trăm. Với một triệu phiến đá thì cần khoảng hai nghìn lần, tức là gấp đôi căn bậc hai.
 
-"Có phải bảng của anh đâu," Oliver nói. "Em viết đấy chứ." Nhưng tai cậu đỏ lên.
+![Hình 5. Một trăm nhịp xếp thành bàn cờ. Mẩu giấy là hàng màu xanh dưới cùng. Những cú nhảy mười nhịp đi thẳng xuống theo một cột cho đến khi chạm hàng ấy.](figs/05-vi.svg)
 
-Giáo sư quét mãi một phiến đá từ nãy đến giờ. "Giữa hai nhịp thì số Hai làm gì nhỉ?" ông hỏi cây chổi.
+## Một bí mật gọi to giữa sân
 
-"Nhân hai ạ," Alice nói. "Một nhịp là một lần nhân hai. Bốn nhịp là bốn lần nhân hai, lần nọ nối lần kia, và đó là số 3. Rồi thêm một nhịp nữa... ồ. Nếu cháu đi đến số 3 trước, rồi đi tiếp một quãng bằng quãng đến số 2, thì cháu chỉ đi hai quãng đường nối nhau thôi. Tất nhiên là chúng cộng lại. Chúng là *đường đi* mà."
+Điều ấy cũng có chỗ dùng. Alice đứng ở đầu sân, Oliver đứng ở cuối sân, và hai bạn muốn thống nhất với nhau một con số bí mật. Ở giữa là bà Lennadom, người không bỏ sót một tiếng nào.
 
-![Hình 2. Ba lần bốn trên vòng của số Hai. Đường đến số 3 dài bốn nhịp, đường đến số 4 dài hai nhịp. Nối nhau thì chúng dẫn đến số 12.](figs/2-ways.svg)
+Hai bạn chọn mặt số 23 phiến đá với vũ công số 5, và nói to như thế. Alice nghĩ đến nhịp 6 nhưng giữ kín. Cô chỉ gọi to chỗ đứng của vũ công số 5 ở nhịp ấy: phiến 8. Oliver giữ kín nhịp 15 và gọi to phiến 19.
 
-## Bà cụ của đá 7
+Mỗi phiến đá cũng là số của một vũ công. Alice nghe thấy 19, nên cô cho vũ công số 19 nhảy 6 nhịp của cô. Oliver nghe thấy 8, nên cậu cho vũ công số 8 nhảy 15 nhịp của cậu. Cả hai cùng đến phiến 2. Phiến 19 là tích của mười lăm thừa số 5, và Alice lấy sáu phiến như thế, nên cô nhân cả thảy $6\cdot15$ thừa số 5. Oliver lấy mười lăm phiến, mỗi phiến có sáu thừa số 5, nên số thừa số cũng bằng ngần ấy.
 
-"Hay lắm," bà cụ của đá 7 nói. "Thế là nhà tôi đứng cuối."
+$$19^6\equiv8^{15}\equiv5^{6\cdot15}\equiv2\pmod{23}$$
 
-Cả sân im bặt.
+![Hình 6. Điều gì được gọi to, điều gì được giữ kín. Bà Lennadom nghe thấy 23, 5, 8 và 19. Nhịp 6, nhịp 15 và phiến 2 thì không ai nói ra.](figs/06-vi.svg)
 
-"Phải có người đứng cuối chứ ạ," bà Lennadom nói rất khẽ.
+Bà Lennadom nghe được 8 và 19, bèn nhân hai số ấy với nhau. Nhưng thế thì chỉ là cộng hai nhịp, $6+15$, và ra phiến 14. Bà phải biết chính một trong hai nhịp ấy, tức là phải tìm một chỉ số.
 
-"Phải có người, đúng. Hồi bà nội cô thì lúc nào cũng là nhà tôi. Đến lượt thì súp nguội mất rồi." Bà cụ vuốt con gà. "Tôi muốn một lần được đứng đầu. Cô bé phải bắt đầu ở đá nhà tôi."
+Với 23 phiến đá, bà lập xong bảng trên tay áo trong hai phút. Bí mật ấy hóa ra là chỗ giấu bánh quy, và bánh đã hết sạch trước buổi tối. Nhưng hãy cho số phiến đá là một số nguyên tố có 600 chữ số. Khi ấy, gọi to một phiến đá tốn vài nghìn phép nhân. Còn đường về, nếu nhảy lùi như Alice, sẽ cần một số bước dài khoảng 300 chữ số, và những cách hay hơn mà người ta đã tìm ra vẫn chậm hơn mức dùng được rất nhiều. Có đường về nào nhanh không? Với máy tính thông thường thì chưa ai tìm ra, và cho đến năm 2026 cũng chưa ai chứng minh được là không có.
 
-"Thế thì tôi cũng muốn," ông của đá 10 nói. Ông đang đứng tựa cổng, tay ôm một bánh pho mát. "Tôi ở ngay trước bà ấy."
+## Con đường đã đi
 
-"Còn nhà tôi?" có tiếng gọi từ phía bờ tường. Đó là đá 5.
+![Hình 7. Tấm bảng nhịp và những việc nó làm được.](figs/07-vi.svg)
 
-Bà Lennadom nhắm mắt lại. Trông là biết bà đang đếm. Năm ngoái có bốn trang trại giận, và trường mất cả pho mát lẫn củi đốt. Lúc mở mắt ra, bà như cao thêm một chút.
+::: {.verse}
+**Hỏi xuôi, hỏi ngược**
 
-"Vòng nhỏ sẽ múa mười hai lượt," bà nói. "Mỗi lượt bắt đầu ở một phiến đá khác. *Trang trại nào cũng được đứng đầu một lần.*"
-
-Im lặng một lúc, rồi lần đầu tiên trong đời bà được bờ tường vỗ tay.
-
-Chỉ có ông quay đàn không vỗ. Ông nhìn dải giấy trên tay. "Thế thì sai hết cả rồi," ông nói. "Cô bé mà bắt đầu ở đá 7 thì con gà phải nằm ở hàng *đầu tiên*. Tôi cần một cuộn mới. Tôi cần *mười hai* cuộn."
-
-"Để cháu làm," Alice nói. Cô vốn thích bắt đầu những việc mới. Cô cầm lấy kìm, ngồi xuống thành giếng, và đi từ số 7. Bảy ở nhịp 0. Mười bốn, tức là một, ở nhịp 1. Hai ở nhịp 2, bốn ở nhịp 3. Cô viết hết con đường, đảo ngược danh sách, xếp theo phiến đá, rồi bấm mười hai lỗ. Sau đó cô đi từ số 10. Cái kìm cứng quá. Đến cuộn thứ ba tay cô phồng rộp, đến cuộn thứ tư cô bấm nhầm một hàng và phải làm lại từ đầu.
-
-"Anh giúp được không?" Oliver hỏi.
-
-"Anh đi mà quét," Alice nói qua kẽ răng. "Còn tám cuộn nữa. Tất cả một trăm bốn mươi tư lỗ, em mới được năm mươi mốt."
-
-## Oliver đẩy
-
-Oliver không quét. Cậu nhặt cuộn đầu tiên lên, cuộn làm từ sáng sớm, rồi nhặt cuộn làm cho con gà. Cậu chỉ định dọn cho gọn. Cậu đặt hai cuộn cạnh nhau trên bờ tường và vuốt cho phẳng.
-
-Cậu nhìn cuộn nọ rồi nhìn cuộn kia. Rồi cậu cầm cuộn thứ nhất đẩy đi một chút dọc bờ tường. Cậu đẩy mãi, đến khi gần như cả cuộn thò ra ngoài mép.
-
-"Alice," cậu nói. "Vẫn là những cái lỗ ấy."
-
-"*Không phải* đâu. Em vừa mới bấm xong mà."
-
-"Phải đấy. Em nhìn hàng cuối của cuộn cũ xem. Con gà ở đấy. Ở cuộn mới của em nó nằm hàng đầu. Rồi đây là một, kia cũng là một. Hai, hai. Bốn, bốn." Cậu hít một hơi. "Trên cuộn cũ con gà đến lúc mười một. Vậy anh chỉ cần đẩy đi mười một hàng rồi bắt đầu *từ đó*. Bắt đầu ở đá 7 là nhân tất cả với bảy. Mà nhân bảy là *cộng mười một*."
-
-![Hình 3. Bên trái là cuộn cũ, bên phải là cuộn mới cho con gà. Đẩy cuộn cũ đi mười một hàng thì các lỗ trùng nhau.](figs/3-two-rolls.svg)
-
-Alice nhìn hai dải giấy. Rồi cô nhìn chỗ phồng trên tay.
-
-"Sau con gà là hết giấy," cô nói, giọng cáu. "Cuộn của anh có mười hai hàng. Anh bắt đầu từ hàng cuối thì chỉ được đúng một tiếng."
-
-Oliver nhìn cuối cuộn giấy. Cậu nhìn đầu cuộn giấy. Rồi cậu uốn dải giấy lại cho hai đầu chạm nhau, và giữ như thế bằng hai ngón tay.
-
-Ông quay đàn chạy đi lấy hồ dán. Ông chạy bằng tất, băng thẳng qua một vũng nước.
-
-"Đẩy tới mười một cũng là *lùi* một," một lúc sau Alice nói, khi vòng giấy đã treo trên hàng rào cho khô. "Anh đâu cần đẩy vất vả thế."
-
-"Anh biết mà," Oliver nói, dù cậu chưa hề biết.
-
-"Thế còn ông pho mát?"
-
-Số 10 đến lúc mười. "Đẩy mười," cả hai cùng nói một lúc. Trang trại nào cũng chỉ cần tìm số nhịp của mình trong bảng của Alice, thế là có lượt múa của mình.
-
-Đến trưa ông quay đàn đã viết mười hai phiến đá bằng phấn đỏ dọc mép vòng giấy. Ông xoay vòng đến số 7 và quay đàn. Bài hát mở đầu bằng một con gà mái. Bà cụ của đá 7 không nói gì. Bà chỉ chậm rãi gật đầu suốt bài hát, cho đến tận số 10, rồi lau mũi vào con gà.
-
-![Hình 4. Một cuộn giấy dán thành vòng. Ai muốn đứng đầu thì đẩy nó đến đá của mình.](figs/4-ring.svg)
-
-::: {.play #push-roll}
-![](figs/play-still.svg)
-
-**Đẩy cuộn giấy.** Các trang trại có điều ước: nhà thì muốn đứng đầu, nhà thì muốn đến đúng nhịp súp chín. Hãy đẩy giấy đi số hàng mà bạn cho là đúng, rồi cho đàn chạy. Có sáu điều ước, và chỉ một cuộn giấy là đủ cho cả sáu. Nếu chơi trên giấy, bạn dùng cái bảng số nhịp. Phải đẩy bao nhiêu để đá 9 đến ở nhịp 3?
+| Nhịp cho sẵn, hỏi phiến nào,
+| Bình phương mấy lượt là vào tới nơi.
+| Phiến cho sẵn, hỏi nhịp thôi,
+| Dò trăm phiến đá, rã rời đôi chân.
+| Ghi mười bước nhỏ ở sân,
+| Rồi lùi mười nhịp một lần mà đi.
+| Phiến nào trùng phiến đã ghi,
+| Đếm xem mấy lượt, nhịp thì hiện ra.
 :::
 
-## Bốn mươi tám cái ghế
-
-Đến bữa trưa Oliver đặt bảng giờ cạnh bát súp.
-
-"Nó còn biết nhiều hơn thế," cậu nói. "Số 3 đến lúc bốn. Vậy vũ công số 3 mỗi bước đi bốn hàng. Bốn, tám, mười hai, về nhà. Vì thế anh ấy cần ba bước. Mình chẳng cần cho anh ấy múa cũng biết."
-
-Alice đang đưa thìa lên miệng, và cái thìa dừng ở đó.
-
-"*Sao lại là bốn mươi tám?*" cô nói.
-
-Đó là câu hỏi của chính cô. Cô đã hỏi câu ấy hôm thứ Bảy tuần trước, trong tháp trên quả đồi thứ nhất, lúc sáng sớm, ngồi dưới sàn ngay bên dưới quả chuông. Suốt đêm Oliver đã leo cầu thang ở đó với số 3, vứt các bộ chín mươi bảy đi, và cứ sau bốn mươi tám bậc thì số một lại đến. Không ai biết vì sao.
-
-"Chín mươi bảy là số nguyên tố," Oliver nói chậm rãi. "Vậy mặt số ấy có chín mươi sáu phiến đá. Và có một người ghé được tất cả." Cậu đẩy bát súp ra. "Nếu người ấy đến số 3 ở một nhịp *chẵn*, thì số 3 đi vòng bằng bước đôi. Mà chín mươi sáu đi bằng bước đôi..."
-
-"Nhưng người ấy là ai? Phải thử hết cả lượt mất."
-
-"Mười," ông quay đàn nói. Ông vừa đếm xong chồng đĩa.
-
-"Mười lần mười là một trăm," Alice nói. "Bỏ chín mươi bảy." Cô đặt thìa xuống, thật chậm. "*Ba.* Anh Oliver, số 3 là hai bước của số 10!"
-
-Nhưng số 10 có ghé được tất cả không? Với chín mươi sáu thì phải nhìn vào nhịp bốn mươi tám và nhịp ba mươi hai, chuyện ấy họ biết từ hôm thứ Tư. Bốn mươi tám bước của số 10 là hai mươi tư bước của số 3, còn ba mươi hai bước là mười sáu bước. Oliver nhắm mắt lại. Cậu đã leo cái cầu thang ấy hai mươi lăm lượt, và vẫn còn thấy những vết phấn.
-
-"Bậc mười sáu," cậu nói, "sáu mươi mốt. Bậc hai mươi tư, chín mươi sáu. Chẳng cái nào là một." Cậu mở mắt ra. "Tất cả nằm sẵn trên cầu thang. Anh đi ngang qua nó suốt đêm."
-
-![Hình 5. Mặt số đếm theo chín mươi bảy, xếp theo thứ tự của số 10. Số 3 mỗi lần đi hai bước, nên cứ hai phiến đá thì ghé một. Thành ra bốn mươi tám.](figs/5-double.svg)
+Hôm thứ năm, bà Lennadom gỡ tấm bảng xuống. Bọn trẻ sắp đến, bốn mươi tám em, mỗi em ứng với một phần tử khả nghịch của mặt số 65 phiến đá, mà trên mặt số ấy chẳng ai ghé đủ được, nên không lập được bảng như thế. Các em sẽ cùng xuất phát từ phiến 1, mà bà bếp chỉ có một chiếc chuông. Đến nhịp nào thì tất cả các em cùng ở nhà?
 
 ## Bí mật toán học
 
-Gọi $g$ là một căn nguyên thủy modulo $n$. Khi đó mọi đơn vị $a$ đều là lũy thừa của $g$, và số mũ $k$ với
+> **Chỉ số.** Cho $g$ là một căn nguyên thủy modulo $n$ và $a$ là một phần tử khả nghịch. **Chỉ số** $\operatorname{ind}_g(a)$ là số $k$ duy nhất thỏa mãn $0\le k<\varphi(n)$ và $g^k\equiv a\pmod n$. Nó còn được gọi là **logarit rời rạc** của $a$. Các quy tắc sau đúng modulo $\varphi(n)$:
+>
+> $$\begin{gathered}\operatorname{ind}_g(ab)\equiv\operatorname{ind}_g(a)+\operatorname{ind}_g(b)\\\operatorname{ind}_g(a^m)\equiv m\cdot\operatorname{ind}_g(a)\end{gathered}$$
+>
+> **Khi nào lũy thừa rơi vào một phiến đá.** Cho $d$ là ước chung lớn nhất của $k$ và $\varphi(n)$. Phương trình $x^k\equiv a\pmod n$ có nghiệm khi và chỉ khi
+>
+> $$a^{\varphi(n)/d}\equiv1\pmod n,$$
+>
+> và khi đó nó có đúng $d$ nghiệm. Số $a$ như vậy gọi là **thặng dư bậc $k$**. Có $\varphi(n)/d$ số như vậy.
 
-$$g^k\equiv a\pmod n,\qquad 0\le k<\varphi(n),$$
+Trong mấy dòng này có hai môđun khác nhau. Phiến đá thì đếm modulo $n$, còn nhịp thì đếm modulo $\varphi(n)$. Với $k=2$ và $n=p$ là số nguyên tố lẻ thì $d=2$, nên đúng một nửa số phần tử khả nghịch là thặng dư bậc hai, tức là bình phương của một số nào đó. Cách làm với mẩu giấy tên là **bước nhỏ, bước khổng lồ** (baby-step giant-step), và nó cần khoảng $2\sqrt{\varphi(n)}$ phép nhân.
 
-gọi là **chỉ số** của $a$ theo cơ số $g$, hay còn gọi là lôgarit rời rạc. Ta viết $\operatorname{ind}_g(a)$. Danh sách thứ hai của Alice là bảng $\operatorname{ind}_2$ modulo 13. Các quy tắc giống hệt quy tắc của lôgarit, chỉ khác là ở số mũ ta đếm theo $\varphi(n)$:
+## Sổ tay của Alice
 
-$$\operatorname{ind}_g(ab)\equiv\operatorname{ind}_g(a)+\operatorname{ind}_g(b),\qquad\operatorname{ind}_g(a^m)\equiv m\,\operatorname{ind}_g(a)\pmod{\varphi(n)}.$$
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Chỉ số | Nhịp mở cửa sổ bếp | Đổi một phiến đá thành số mũ |
+| Tích thành tổng | Hai chiếc khay trên một chiếc ghim | Nhân, và giải phương trình |
+| Nhịp đếm modulo $\varphi(n)$ | Mười ba phiến đá, mười hai nhịp | Tránh cái bẫy của Oliver |
+| Có $d$ nghiệm hoặc vô nghiệm | Ba người nhận một chiếc khăn | Biết $x^k\equiv a$ có giải được không |
+| Bước nhỏ, bước khổng lồ | Mẩu giấy ghi mười phiến đá | Tìm nhịp mà không cần cả bảng |
+| Đi nhanh, về chậm | Phiến đá gọi to giữa sân | Hẹn một bí mật trước mặt mọi người |
 
-Lý do rất ngắn: $g^i\cdot g^j=g^{i+j}$, và $g^i\equiv g^j$ đúng khi và chỉ khi $i\equiv j\pmod{\varphi(n)}$.
+## Thử nghĩ xem
 
-**Sao lại là bốn mươi tám.** Vũ công $a$ mỗi lần đi $\operatorname{ind}_g(a)$ nhịp. Vậy cấp của $a$ bằng $\varphi(n)$ chia cho $\gcd(\operatorname{ind}_g(a),\varphi(n))$. Modulo 97 thì số 10 là căn nguyên thủy, và $10^2\equiv 3$. Vậy số 3 có chỉ số 2 và cấp $96/2=48$.
+1. Tra nhịp của phiến 10 và phiến 12 trên bảng của vũ công số 2. Theo bảng, $10\cdot12$ là phiến nào?
+2. Trên phiến 8 có một chiếc khăn rơi ở nhịp 3. Hãy thử bằng $a^4\equiv1$ xem có vũ công nào đánh rơi được nó không.
+3. Trên mặt số 23 phiến đá, Alice lấy nhịp 3 thay cho nhịp 6. Oliver vẫn gọi to 19. Alice gọi số nào, và bí mật là số nào?
 
-**Khai căn.** Số $x$ nào có $x^5\equiv 7\pmod{13}$? Gọi $y$ là chỉ số của $x$. Khi đó $5y\equiv 11\pmod{12}$. Nhân với 5 ta được $y\equiv 55\equiv 7$, và ở nhịp 7 là số 11. Vậy $x\equiv 11$, và chỉ có một số ấy. Một lũy thừa đã biến thành một phương trình đồng dư bậc nhất, như ở 1.3.
-
-**Có mấy căn?** Với $x^m\equiv a$, đặt $d=\gcd(m,\varphi(n))$. Nếu $d$ là ước của chỉ số của $a$ thì có đúng $d$ nghiệm, còn không thì không có nghiệm nào. Không có bảng cũng thử được:
-
-$$a^{\varphi(n)/d}\equiv 1\pmod n.$$
-
-Với số nguyên tố lẻ $p$ và $m=2$, điều này cho biết số nào là số chính phương, và đó là đề tài của Chương 3.
-
-**Hai chiều.** Từ nhịp ra phiến đá thì nhanh, kể cả với số to, vì ta có thể bình phương liên tiếp. Từ phiến đá ra nhịp thì chưa ai biết cách nào nhanh với mọi số nguyên tố lớn. Tuy vậy cũng không phải đi qua từng phiến đá. Trên vòng có $N$ phiến, chọn $m$ sao cho $m^2\ge N$ và ghi lại $m$ phiến đầu tiên của con đường. Rồi bắt đầu từ phiến đá đang tìm, nhảy lùi mỗi lần $m$ nhịp, đến khi rơi vào một phiến đã ghi. Đó là bước tí hon và bước khổng lồ, chừng $2\sqrt N$ bước thay vì $N$. Với những số nguyên tố lớn thì thế vẫn quá chậm, và người ta giữ bí mật chính nhờ vậy, như tấm thẻ thứ hai kể.
-
-## Thử tại nhà: hai vòng giấy
-
-Cắt hai vòng giấy, một vòng to và một vòng nhỏ nằm lọt bên trong. Chia cả hai như mặt đồng hồ, và viết lên cả hai, vào chỗ của các giờ, 1, 2, 4, 8, 3, 6, 12, 11, 9, 5, 10, 7. Xoay vòng nhỏ cho số 1 của nó nằm dưới số 7 của vòng to. Bây giờ bên trên mỗi số của vòng nhỏ là bảy lần số ấy, và các bộ mười ba đã được vứt đi sẵn. Bạn có một cái máy biết nhân, mà nó chỉ biết xoay.
-
-## Câu đố
-
-1. Tính $5\cdot 11\cdot 6$ trên mặt số đếm theo mười ba, và chỉ được cộng.
-2. Ông của đá 10 đứng đầu. Bây giờ con gà cục tác ở nhịp nào, và cây sáo của đá 1 kêu ở nhịp nào?
-3. Có ba phiến đá mà nếu lấy chúng làm thừa số ba lần thì rơi vào số 5. Đó là những phiến nào?
-
-::: answers
-**1.** $9+7+5=21$, bỏ 12 còn 9, và ở nhịp 9 là số 5. **2.** Giấy được đẩy đi mười hàng. Con gà đến lúc $11-10=1$. Với cây sáo thì $0-10$, đếm theo mười hai thì đó là 2. **3.** Chỉ số $y$ phải thỏa mãn $3y\equiv 9\pmod{12}$. Vậy $y$ là 3, 7 hoặc 11, và các phiến đá là 8, 11 và 7. Với số 7: $7\cdot7\cdot7=343=26\cdot13+5$.
+::: {.answers}
+**Lời giải.** 1. Hai nhịp là 10 và 6. Tổng là 16, bỏ mười hai còn 4. Ở nhịp 4 là phiến 3, và đúng là $120=9\cdot13+3$. 2. $8^2=64$ là 12, và $12^2=144$ là 1. Vậy là có, và chiếc khăn có thể là của ba người: vũ công số 2, số 5 và số 6. 3. Cô gọi $5^3=125$, tức là phiến 10. Bí mật là $19^3$, tức là phiến 5.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Đàn thùng thật thì có một cái trống gỗ cắm đinh, và chẳng ai uốn cong nó bằng hai ngón tay được. Cũng chẳng ông quay đàn nào để một con gà mái quyết định chuyện âm nhạc. Ít ra thì chưa ông nào chịu nhận.
+**Một tấm bảng giống bảng logarit.** Từ "chỉ số" (index) có trong cuốn "Disquisitiones Arithmeticae" của Carl Friedrich Gauss, in năm 1801. Ông lấy một căn nguyên thủy làm cơ số và gọi số mũ của một số là chỉ số của nó. Chính ông nói bảng ấy dùng để làm gì: với các số modulo một số nguyên tố, nó giúp ta gần giống như bảng logarit giúp ta trong số học thông thường, vì ở đó tích cũng thành tổng. Ví dụ của ông là môđun 19 với cơ số 2.
 
-## Trên bến tàu
+*Nguồn: C. F. Gauss, "Disquisitiones Arithmeticae", mục 57 và 58, bản dịch tiếng Anh trên Wikisource.*
 
-Alice đã dán băng vào chỗ phồng. Ba cuộn giấy thừa thì cô cuộn lại và buộc bằng một dải ruy băng. Cô không chịu vứt đi.
+**Hai người và một người nghe.** Năm 1976, Whitfield Diffie và Martin Hellman công bố cách mà Alice và Oliver đã dùng để tìm ra phiến đá chung. Bài báo mở đầu bằng câu: hôm nay chúng ta đang đứng trước ngưỡng cửa của một cuộc cách mạng trong ngành mật mã. Hai ông nêu ví dụ với một số nguyên tố viết bằng 200 chữ số 0 và 1: người gọi chỉ cần nhiều nhất 400 phép nhân, còn người muốn đi ngược lại bằng cách tốt nhất lúc ấy thì cần khoảng $10^{30}$ phép tính. Nhưng họ cũng nói rõ là chưa chứng minh được rằng người nghe buộc phải đi con đường dài. Vậy là sự an toàn của những con số gọi to giữa sân đã là một niềm tin ngay từ ngày đầu.
 
-"Mấy cuộn ấy tốt mà," Oliver nói.
-
-"Chúng là *cùng một* cuộn," Alice nói. "Hay là hay ở chỗ ấy."
-
-::: verse
-| Nhân đôi, nhân bảy, nhân ba,
-| tra giờ mà cộng, hóa ra cũng thành.
-| Muốn cho nhà được đầu canh,
-| đừng ngồi chép lại, đẩy nhanh mấy hàng.
-:::
-
-Có tiếng ho. Ở cổng có một đứa trẻ cầm dây nhảy. Sau đứa ấy là một đứa nữa, và sau đứa ấy thì cả con đường chật ních.
-
-"Bọn cháu cũng muốn múa," đứa cầm dây nói. "Tất cả bọn cháu. *Cùng một lúc*."
-
-"Các cháu có bao nhiêu người?" bà Lennadom hỏi.
-
-"Bốn mươi tám ạ."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Người ấy là ai? · Người pháo thủ lập bảng**
-
-Năm 1839 ở Berlin ra đời một cuốn sách dày viết bằng tiếng Latinh, cuốn *Canon Arithmeticus* của nhà toán học Carl Gustav Jacob Jacobi. Trong đó có hai danh sách của Alice, cho mọi số nguyên tố và lũy thừa của số nguyên tố nhỏ hơn 1000. Trong lời mở đầu Jacobi kể ai đã tính các bảng cho số nguyên tố: một người cẩn thận tên là Kraemer, từng là hạ sĩ quan pháo binh, thỉnh thoảng làm thư ký. Jacobi đã tìm ra một cách mà hầu như không phải nhân, chỉ cần đặt các cột số cạnh nhau. Kraemer được dạy cách ấy và làm xong công việc "rất tốt và trong thời gian ngắn". Sau đó bảy học giả đi tìm lỗi, và những lỗi họ tìm được nằm kín các trang cuối.
-
-*Nguồn: C. G. J. Jacobi, "Canon Arithmeticus", Berlin 1839, lời mở đầu, trang XXXII và XL.*
-:::
-
-::: card
-**Hôm nay vẫn dùng · Chiếc chìa khóa ai cũng được nghe**
-
-Hai người muốn thống nhất với nhau một chìa khóa bí mật, nhưng họ nói lời nào cũng có thể bị nghe trộm. Năm 1976 Whitfield Diffie và Martin Hellman chỉ ra một cách. Cả hai biết một số nguyên tố và một căn nguyên thủy. Mỗi người nghĩ ra một số nhịp, giữ kín, và chỉ gọi to phiến đá. Rồi từ phiến đá của người kia, mỗi người đi tiếp số nhịp của mình. Hai người đến cùng một phiến đá, mà không ai gọi tên nó. Kẻ nghe trộm thì phải tìm ra số nhịp từ phiến đá. Hai ông viết: với số dài 200 bit, hai người cần nhiều nhất 400 phép nhân, còn kẻ nghe trộm, theo cách tốt nhất mà hai ông biết, cần chừng $10^{30}$ phép tính. Bài báo mở đầu: "Hôm nay chúng ta đứng bên thềm một cuộc cách mạng trong mật mã học."
-
-*Nguồn: W. Diffie, M. E. Hellman, "New Directions in Cryptography", IEEE Transactions on Information Theory 22 (1976), trang 644 đến 654.*
-:::
-
-::: links
-**Truyện sau:** 2.6, *Một hồi chuông kết thúc điệu nhảy*, nơi bốn mươi tám đứa trẻ cùng xuất phát, và chuông chỉ được kêu một lần.
-
-**Quay lại:** T1 1.7, *Nhân đôi thay vì đi bộ*, nơi Oliver leo cầu thang suốt đêm, và dưới quả chuông Alice hỏi: "Sao lại là bốn mươi tám?"
-
-**Bưu thiếp từ ga S18** (Hàm mũ và lôgarit): *"Oliver thân mến, bột bánh ở đây cứ mỗi giờ nở gấp đôi. Ai hỏi bột to chừng nào thì chúng tôi nhìn đồng hồ. Ai hỏi mấy giờ thì chúng tôi nhìn bột. Edmund & Sons, chi nhánh Bánh Mì."*
-
-**Bưu thiếp từ ga S20** (Dãy số và chuỗi số): *"Alice thân mến, chúng tôi có một cầu thang mà bậc sau cao gấp đôi bậc trước. Người đếm bậc bao giờ cũng nhanh hơn người đo bậc. Edmund & Sons, chi nhánh Cầu Thang."*
-
-**Trong Math3 Handbook:** T1, mục 2.5, các định nghĩa `def:ord-index` và `def:ord-power-residue`, mệnh đề `prop:ord-index-rules`, định lý `thm:ord-power-residue`, và thuật toán `alg:ord-bsgs`.
-:::
+*Nguồn: W. Diffie và M. Hellman, "New Directions in Cryptography", IEEE Transactions on Information Theory 22 (1976), trang 644 đến 654.*

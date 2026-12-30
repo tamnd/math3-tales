@@ -1,266 +1,170 @@
 ---
 title: The Chairs That Form a Club
+form: 2
+quote: "We need one member who does nothing at all. I have already spoken to the cat."
+by: "Oliver, founder of the club"
 ---
 
-::: sofar
-**The story so far.** Eleven letters lie ready, with a red seal, and in each of them stands the great day, day 83. The runners who must carry them over the hills have slept in the hay since Tuesday. Just as long their wet coats have been hanging in the dark passage of the tower, each on the hook that one sentence gave it: chair times five. Now it is Saturday, day 6, and the porridge is eaten. They only need to put on their coats.
+A club needs a rule, a name and somebody who counts the money. Oliver had the name, and there was no money. For the rule he went to Karrdom, who once was the doorkeeper of a club for doorkeepers and still knew it by heart.
+
+*First: when two members are multiplied, a member comes out. Second: one member changes nobody. Third: for each member there is one who undoes him.*
+
+Oliver put up his club at the round table with twenty chairs. The chairs are the numbers $0$ to $19$, and one multiplies and goes round, as at all tables of the tower. Euclid the cat lay on chair $1$ and slept. "Then we have the second rule," said Karrdom, for $1\cdot a=a$.
+
+Oliver wanted five members, since the cake can be cut well into five, with one piece for the cat. How large may a club be? And has this to do with the salt that visits only half of the chairs?
+
+## Who is let in
+
+Chair $0$ asked first. It was turned away under the third rule, since from $0$ no way leads back. Chair $5$ was turned away too, for $5\cdot4=20$, and this is chair $0$. What has become $0$ is lost, because $0$ times any number stays $0$. Who can be undone at twenty is known from the coat stand: these are the units $1,3,7,9,11,13,17,19$.
+
+All eight together are a club. If $a$ and $b$ can be undone, one undoes $a\cdot b$ by undoing first the one and then the other. So products stay inside. The number $1$ is there, and the inverse of a unit is a unit. A set with such a multiplication is called a **group**, if one thing more is true: brackets may be moved, $(ab)c=a(bc)$. With numbers it is always true.
+
+![Figure 1. The table of twenty chairs. The eight units are let into the club, and the member on chair 1 changes nobody.](figs/01-en.svg)
+
+But eight was too many for Oliver. He took $1$, $3$, $7$ and $9$ and calculated.
+
+| times | 1 | 3 | 7 | 9 |
+|---|---:|---:|---:|---:|
+| 1 | 1 | 3 | 7 | 9 |
+| 3 | 3 | 9 | 1 | 7 |
+| 7 | 7 | 1 | 9 | 3 |
+| 9 | 9 | 7 | 3 | 1 |
+
+Nobody comes out who is not in. A club inside a club is called a **subgroup**. In each row of the table each member stands exactly once, because two equal products $ab=ac$ would become $b=c$ as soon as one undoes $a$.
+
+## The fifth member
+
+As the fifth member Oliver invited $11$.
+
+![Figure 2. The table of the club of five. The marked products are guests who have not been invited.](figs/02-en.svg)
+
+At $3\cdot11=33$ there stood $13$ at the door, at $7\cdot11$ it was $17$, and at $9\cdot11$ it was $19$. By the first rule they had to come in, and that made eight again. He sent $11$ away and tried $1,9,11,19$. That was a club, but of four. He tried $1$ and $9$, a club of two. He tried five, six and seven in all ways that came into his mind, and each of these clubs fell apart or grew.
+
+Alice pushed the chairs of the club $1,3,7,9$ into a row. Then she multiplied the row by the uninvited $11$ and put what came out in a second row: $11,13,17,19$.
+
+![Figure 3. The eight units of twenty in rows. Left: the club of four and one more row. Right: the club of two and three more rows.](figs/03-en.svg)
+
+The rows have the same length, because one can undo $11$, so different members stay different. And the two rows have nobody in common. If $11\cdot a$ were a member $b$ of the club, then $11$ would be $b$ times the inverse of $a$, and this is in the club. But $11$ was a stranger.
+
+If somebody $c$ were left over, he would begin a third row in the same way. This row has nobody in common with the second one either. If $c\cdot a$ were $11\cdot b$, then $c$ would be $11$ times $b$ and the inverse of $a$. So $c$ would stand in the second row already.
+
+One goes on until everybody stands in a row. So the large club is cut into rows, each as long as the small club. The rows are called **cosets**. The number of members of a subgroup divides the number of members of the group. This is **Lagrange's theorem** on groups, by the same man who had the last word about Domgrun's plates. Eight has the divisors $1,2,4,8$, and $5$ is not one of them.
+
+::: {.verse}
+**The Fifth Member**
+
+| They were a club of four, all told,
+|     And let eleven through.
+| He brought three others from the cold,
+|     And what was one to do?
+|
+| For five, for six they set the chairs,
+|     For seven, just in case.
+| But eight are cut in equal shares,
+|     And five can have no place.
 :::
 
-The first one who came out of the passage was the runner of the second hill. He came on tiptoe, as always, but nobody could see it, because the coat went down to the ground.
+## Back to the salt
 
-Behind him came a man whose sleeves ended at the elbows.
+Now for the table with ninety-seven chairs. There all numbers from $1$ to $96$ are units. The chairs of the salt are the powers of $3$. They form a club: a power times a power is a power, and $3^0$ is $1$. The third rule holds too. On Oliver's list the salt is at chair $1$ again on evening $48$. So the chair of evening $10$ is undone by the chair of evening $38$, since $3^{10}\cdot3^{38}=3^{48}$, and with the other evenings it is the same. The club has $48$ members, and $48$ divides $96$. The other row begins with chair $5$, which waits.
 
-"That is not mine," said both of them.
+"But why not all ninety-six?" asked Oliver. He looked at his forty sheets, on which he had also tried other starts, and said: "Ten times ten is three."
 
-Everybody had done it right. Each had taken his chair times five and thrown away the twelves, as on Tuesday, and had moved his lips. The thin runner of the ninth hill, chair 4, had gone to hook 8. He had put his hand into the pocket at once, to find out whether it still smelled of sausage. There was some knitting in it. The man from chair 8 stood in front of hook 4, held up a coat for a thin person, and looked sad.
+He was right, for $100=97+3$. Each $3$ may be replaced by two tens, and so $3^{48}\equiv10^{96}\pmod{97}$. By Fermat's little theorem this is $1$. The salt must be home after $48$ evenings, because the $3$ of its step is a square.
 
-Eight of the twelve had the wrong coat. Four had the right one. One was Karrdom, whose coat was as big as a tent, and one was the quiet runner on chair 6. The other two were the runner of the third hill and the runner of the fourth.
+Could it be home sooner, without anybody having seen it? Let $k$ be the first evening after evening $0$ on which it is home. Then it is home every $k$ evenings and on no others. It is home on evening $48$, so $k$ divides $48=2\cdot2\cdot2\cdot2\cdot3$. A smaller divisor lacks the $3$ or one of the twos. In the first case it divides $16$, in the second it divides $24$. So two evenings are enough. On evening $16$ the salt is at chair $61$, as Domgrun found with her weights. On evening $24$ it is $8$ evenings further, at $61\cdot62=3782=38\cdot97+96$, and this is chair $96$. It is not home on either of them, so $k$ is $48$.
 
-"Mine is right," said the runner of the third hill.
+Euler's theorem from the coat stand has here its second reason. The powers of a unit $a$ form a club with $k$ members, where $k$ is the first exponent with $a^k\equiv1$, the **order** of $a$. The number of members divides $\varphi(n)$, so $a^{\varphi(n)}$ is a power of $a^k$ and is $1$.
 
-"Mine too," said the runner of the fourth.
+## Karrdom shuffles
 
-Then they noticed that they had agreed, and both of them looked at the ceiling.
+Karrdom had brought cards to the club evening, $52$ of them. He has only one way to shuffle, and he does it without a fault: he cuts the pack into two halves of $26$ and lets the cards fall in turn, left, right, left, right, with the top card on top again.
 
-![Figure 1. Saturday, eight o'clock. Each of them has gone to the hook that the sentence gave him.](figs/1-wrong.svg)
+Number the places $0$ to $51$ from the top. The card on place $k$ comes to place $2k$. When that is too large, take off $51$. So shuffling is multiplication by $2$ at $51$, and only the first card and the last one stay where they are.
 
-"The coats are all grey," said Mistress Domgrun. "So you try them on, one after the other. And quickly. The one from the eleventh hill has three days on foot."
+![Figure 4. The way of the card on place 1 through Karrdom's shuffles. After eight shuffles it is back, and so is each other card.](figs/04-en.svg)
 
-They tried it. Twelve people in a passage as narrow as a sleeve, and each of them with one arm in a sleeve as well. Somebody trod on Euclid. After ten minutes there were three buttons on the floor, and nine wrong coats.
+The card on place $1$ goes to $2,4,8,16,32$, then to $64-51=13$, to $26$, and to $52-51=1$. After eight shuffles each card has been multiplied by $2^8=256=5\cdot51+1$, and the pack lies as it lay before. There are $32$ units at $51$, and $8$ divides $32$. Karrdom had shuffled eight times, as always, to be thorough. Now he learned why the professor always got the same good cards.
 
-## Two confessions
+## Two clubs of four
 
-"They've been moved," said Alice.
+Oliver looked at his notes of the evening. He had found two clubs of four at the table with twenty chairs, $1,9,11,19$ and $1,3,7,9$. "It does not matter which one I take," he said. "They are the same club under other names." Is that so?
 
-It became quiet. In the quiet one could hear Mistress Domgrun folding a dishcloth, although it was folded.
+![Figure 5. Two clubs of four at twenty chairs. The product 1 is orange. On the left everybody undoes himself. On the right only 1 and 9 do.](figs/05-en.svg)
 
-"On Wednesday," she said. "Two wet coats that hang side by side stay wet. So I gave each of them a new neighbour. One cannot do that anyhow, or there will be heaps. From each hook I took the coat to the hook times seven." She looked at Oliver. "You said it yourself. Five or seven."
+| Members | Who undoes himself | Longest round |
+|---|---|---|
+| 1, 9, 11, 19 | all four | 2 |
+| 1, 3, 7, 9 | 1 and 9 | 4: 1, 3, 9, 7 |
 
-"But why didn't you *tell* anybody?"
+In the first club $9\cdot9=81$, $11\cdot11=121$ and $19\cdot19=361$ are all on chair $1$. Nobody gets further than two steps. In the second the $3$ goes round all the members: $1,3,9,27\equiv7$, and home. Renaming cannot change how long somebody is on the way. So these are two different clubs, and the number of members does not tell everything about a club.
 
-"One does not talk about it. One has dry coats."
+Sometimes renaming does turn one club into another. At the table with twelve chairs the units are $1,5,7,11$. In the club $1,9,11,19$ let $9$ have the new name $5$, let $11$ be called $7$, and $19$ be called $11$. At twenty chairs $9\cdot11=99$ is $19$, and at twelve $5\cdot7=35$ is $11$. All other products agree as well. Two such clubs are called **isomorphic**.
 
-Somebody coughed, and the lamp trembled. It was Karrdom.
+## The road so far
 
-"Thursday," he said. "There was a draught from the door. The ones at the front had had it for two nights, and the ones at the back never. That is not fair. So I turned the row around. Hook 1 to hook 11, hook 2 to hook 10. That's times eleven." He counted the knots in his belt. "I did not want to say it, because it was in the dark, and perhaps I was wrong."
+![Figure 6. From Oliver's club to two clubs of four.](figs/06-en.svg)
 
-Oliver slid down the wall until he sat on the floor.
+At midnight they left the hall, in pairs, each with the one who undoes him, $3$ with $7$ and $13$ with $17$. The numbers $1$, $9$, $11$ and $19$ went alone. In the end Oliver had a club of eight. The cake was cut into eight pieces, and the member on chair $1$ had to be woken for his.
 
-"Five," he said. "Then seven on top of it. And then eleven on top of *that*. That isn't a rule any more. That's soup." He held his head. "We must undo it all, one after the other. First the eleven, then the seven, then the five. Three times the whole passage. Thirty-six coats."
+::: {.verse}
+**The Member on Chair One**
 
-Mistress Domgrun looked at the clock.
-
-"And if you follow just one?" said the professor. He was sitting on the lowest step and buttoning a boot, and it was not clear whom he meant.
-
-Alice thought of the coat of the thin man, the one with the cat hair. Where had it been, all this time? Follow it yourself before you read on. Chair 4, times five, times seven, times eleven.
-
-"Chair 4," she said. "On Tuesday it went to hook 8. Wednesday, eight times seven, 56, take away 48. That's eight. It didn't move at all! Thursday, eight times eleven, 88. Take away 84." She lifted the lamp. "Four. It's on hook 4."
-
-"And that's his chair," said Oliver from below.
-
-"That's chance," said Alice. "Chair 1. Five. Then thirty-five, that's eleven. Then a hundred and twenty-one, and that's..." She went slower. "One. That's one again."
-
-"Chair 2!"
-
-"Ten. Then seventy, that's ten. Then a hundred and ten. Two."
-
-Oliver was on his feet. "Don't ask the coats," he said. "Ask the *numbers!* Times five and then times seven, that's times thirty-five. That's eleven. So after Wednesday it's as if they'd been hung up by eleven right away. And eleven's one back. And then *he* comes, and turns it round once more. One back of one back!" He did it on the wall with his wet finger, to be sure. 385. Thirty-two twelves are 384. "It's times one. It's as if nothing had happened. All three together are *nothing!*"
-
-He went to the end of the passage, where it was darkest, and called out a sentence for everybody. It was the shortest one that had ever been said in there.
-
-"Chair 1 takes hook 1, chair 2 takes hook 2!"
-
-"But you said that on Tuesday," said Mistress Domgrun.
-
-"On Tuesday it was wrong," said Oliver.
-
-![Figure 2. Three nights in the passage, from the top to the bottom. The number on a coat is the number of the chair. After Wednesday the row runs backwards, and after Thursday each coat hangs on the hook of its own chair.](figs/2-nights.svg)
-
-The door opened, the lamp went out, and it did not matter. After one minute they all stood outside in the grass, and each sleeve ended at a hand.
-
-And since the coats now hung as the chairs stood, each one had put on his coat beside the one with whom he had not finished talking. They talked. The door was open for eleven minutes. Mistress Domgrun stood behind it with the clock, but the sun came in, and she wrote nothing down.
-
-## Nobody gets out
-
-"I don't like it," she said. "It was luck. What if I had taken five on Wednesday instead of seven?"
-
-"Five times five is one, and then his eleven," said Alice. "Then they hang by eleven."
-
-"And if he had taken seven?"
-
-"Five times seven times seven. Then it's five again."
-
-Oliver still had chalk. He wrote the four good numbers on the passage door, once along the top and once down the side, and filled in what comes out. Five times seven is eleven. Seven times eleven is 77, and that is five. Eleven times five is 55, and that is seven. Two different ones always gave the third. And each one with itself gave one.
-
-"There's nobody new," he said. "Whatever you do. You can move coats all year, and it's always as if somebody had moved them *once*, and by one of the four."
-
-"They stay among themselves," said Alice. "They're a club."
-
-She stood before the table and thought about why. It could not be luck, if it was so sixteen times. "I know what I'd do if you'd moved them twice," she said slowly. "I'd undo the last one first, and then the other one. So I can get back. So both together are something that can be undone too. And everything that can be undone is one of the four. That's why nobody gets out!"
-
-"And what does the one do in the club?" asked Mistress Domgrun. "It moves nothing."
-
-"That one was I," said the professor.
-
-Everybody turned around.
-
-"Yesterday. I was looking for my other sock. I took all the coats down, and then I hung each one back on the hook from which it came." He pulled at the boot. "I did not think it was worth mentioning."
-
-"But it is!" said Alice. "Without it five and five wouldn't know where to go."
-
-Mistress Domgrun fetched her brush. Above the first hook she wrote: *Coats may be moved. But only by 1, 5, 7 or 11.* Then it did not matter who did it, or how often, or in what order, and whether they said it. One sentence would always be enough for the way home.
-
-"And the three?" asked Karrdom.
-
-"The three forgets who was who," said Alice. "It needs to come in only once, and nobody can make it good again."
-
-The runner of the tenth hill had come back, because he had forgotten his letter. He looked at the door for a while.
-
-"At our place there are ten hooks," he said. "There it's 1, 3, 7 and 9. That's four too. But it isn't the same. We always move by three, and after two evenings nobody is home."
-
-They reckoned it. Three. Nine. Twenty-seven, that is seven. Twenty-one, that is one. "After four evenings," said Oliver. "It goes in a *ring*. With you the three alone brings all the others along! And ours, if you invite the five..." He looked at the table. "Then the five comes, and that's it. Then you need one more."
-
-So one can ask of each table: whom must you invite, so that they all come?
-
-::: {.play #the-club}
-![](figs/play-still.svg)
-
-**The club.** Tap on a chair to invite its number. The 1 is always there. The guests bring along everybody who comes out when members of the club are multiplied. Numbers with a hole are not let in. The coloured square is the table of the club, with one colour for each member. Do each job with as few invitations as you can. One of the jobs cannot be done. On paper, write the numbers on slips, and put a slip into the middle as soon as two others give it.
+| Whoever multiplies a guest
+|     Will change him, that is that.
+| But one there is who lies at rest
+|     And changes none: the cat.
+|
+| And who would know the way back home
+|     If nobody were there?
+| However far the others roam,
+|     They end beside that chair.
 :::
 
-"With twelve chairs two invitations are enough," said Alice. "With ten, one."
-
-![Figure 3. Two clubs with four members. On the left twelve chairs: each member times itself is 1, and the 1 has the light colour. On the right ten chairs, in the order 1, 3, 9, 7: each row is the row above, moved on by one.](figs/3-clubs.svg)
-
-Somebody had been standing behind them on tiptoe, nobody knew how long.
-
-"With us there are twelve," said the runner of the second hill softly. "For the feast we need one who visits all of them, each place once, and only then comes home." He got red. "There must be one. But when we look for it, we step on each other's feet."
-
-"One alone?" said Oliver. "For *twelve?*"
-
-"On Monday we go on looking." It was the longest speech of his life, and he was already at the gate. "You can count," he said. Then he laid a finger on his lips and was gone, and this time the coat fitted.
-
-## The day goes over the hills
-
-They stood at the wall and watched. The eleven went off in all directions, each one with a letter over the heart, and in each letter was the same day. The runners of the third and the fourth hill have the same way for the first two hours. One of them went on the left edge of the road, and the other one on the right. One could see that both of them were talking. Only one could not see to whom.
-
-At noon there were dumplings, because it was chair 6, and Mistress Domgrun had cooked for twelve by mistake. The professor could see no mistake.
-
-At four the train whistled down in the valley. It goes only on Saturdays. It stood beside the wooden step for a while with its door open. Oliver put his hand into his pocket, where the ticket was, and looked at Alice. Alice looked at a cloud. The train whistled again, and then it went.
-
-"Day 83," said Oliver.
-
-"Day 83," said Alice.
-
-At six they sat in the window beside the big bell, which had nothing to do today. The air stood still. From far away came one bell and then a second one, deeper and farther still. The fourth hill and the fifth.
-
-The seven they knew already. For the eleven Alice took the notebook. Seventy-seven are seven elevens. "Eighty-three leaves six," she said. "And today is six." She rubbed out a question mark and wrote it down. Now there were five.
-
-"One could ask the others by letter," said Oliver.
-
-"I don't want to have them by letter. I want to *hear* them. Each one, and on its own hill." She closed the notebook. "And the second one hangs where they step on each other's feet."
-
-Karrdom looked out over the hills, from one to the next. One could see him counting. "I have never met anybody who has heard all of them," he said. "I haven't either. Eleven, yes." His thumb came to the last knot and stopped there.
+Domgrun said that all this was very well on chairs. In her kitchen there are cups, strings and a clock without hands, and nobody there has learned any theorem. Will they do as the chairs do?
 
 ## The mathematical secret
 
-A **group** is a set with one way to combine two of its members, so that four things are true. What comes out belongs to the set again. It does not matter how you put brackets. There is a member that changes nothing. And each member has one that undoes it. The numbers that can be undone form a group under multiplication modulo $n$, the **group of units**. For the passage and for the tenth hill it is
+> **Group.** A set with a product $ab$ of any two of its elements is a group if $(ab)c=a(bc)$, if there is an element $e$ with $ea=ae=a$ for all $a$, and if each $a$ has an inverse $a^{-1}$ with $aa^{-1}=a^{-1}a=e$. It is abelian if always $ab=ba$. The word comes from the mathematician Niels Abel, and not from the professor in this book.
+>
+> **The units.** The units modulo $n$ form an abelian group $(\mathbb Z/n\mathbb Z)^\times$ with $\varphi(n)$ elements.
+>
+> **Lagrange's theorem.** Let $H$ be a subgroup of a finite group $G$. The cosets $gH$ have the same size and split $G$ without overlap. So the size of $H$ divides the size of $G$.
+>
+> **Order.** The order of $a$ is the smallest $k\ge1$ with $a^k=e$. It divides the size of $G$. For the units this gives Euler's theorem $a^{\varphi(n)}\equiv1\pmod n$.
+>
+> **Two dials.** If $\gcd(m,n)=1$, the group $(\mathbb Z/mn\mathbb Z)^\times$ is isomorphic to the group of pairs $(\mathbb Z/m\mathbb Z)^\times\times(\mathbb Z/n\mathbb Z)^\times$.
+>
+> **The product of all.** In a finite abelian group the product of all elements is the product of those with $g^2=e$. At a prime $p$ these are $1$ and $-1$, and this is Wilson's theorem.
 
-$$(\mathbb Z/12\mathbb Z)^\times=\{1,5,7,11\},\qquad (\mathbb Z/10\mathbb Z)^\times=\{1,3,7,9\}$$
+How to read the signs: $\mathbb Z/n\mathbb Z$ stands for the classes modulo $n$, and the small cross above says "the units of it". $gH$ is the row that begins with $g$, all products $gh$ with $h$ in $H$. The cross between two groups means pairs, one from each, multiplied place by place.
 
-The number of its members is called $\varphi(n)$. Here it is 4 both times. Alice has found the reason why nobody gets out: if $a$ and $b$ have the inverses $a'$ and $b'$, then $b'a'$ undoes $ab$. And that each row of the table contains each member exactly once, you know since Tuesday. That is one coat on each hook.
+## Alice's notebook
 
-The two groups have the same size, and yet they are not built in the same way. On ten chairs all members are powers of the one number 3. Such a group is called **cyclic**. On twelve chairs there is no such number, since each member is home after two steps at the latest. The two dials of Thursday show why. On the dial of 3 a member stands on 1 or on $-1$, and on the dial of 4 too. So the club is made of two switches, and whoever flips a switch twice has done nothing.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Group | The three rules of the club | Say once what is true for all tables |
+| Subgroup | The club of four at twenty | Find small worlds in a large one |
+| Coset | The second row of chairs | See why sizes divide |
+| Order of $a$ | Karrdom's eight shuffles | Know when all is as before |
+| Isomorphic | The clubs at twenty and at twelve | Learn from one club about another |
 
-When is there one member that brings all the others along? This is the question of the next chapter. And everything that a club has only because it is a club, whether its members are numbers, turns or ways to mix cards, stands in the volume A3.
+## Think about it
 
-## Try it at home: the club on a postcard
+1. Which clubs are there among the units at nine chairs? What sizes can you exclude before you calculate?
+2. With eight cards, after how many of Karrdom's shuffles is the pack as before?
+3. The units at five chairs are $1,2,3,4$. Is this club isomorphic to $1,9,11,19$ or to $1,3,7,9$ at twenty chairs?
 
-Put a postcard in front of you with the picture up. Write a small A in the top left corner, and an A on the back of the same corner. There are four ways to pick it up and to put it down so that it covers the same place on the table. Leave it. Flip it sideways, like the page of a book. Flip it over the top edge. Or turn it halfway round without flipping it.
-
-Now do any two of them one after the other, and look where the A is. It is always as if you had done only one of the four. Write the table. Then put the numbers 1, 5, 7 and 11 in place of the four ways, and compare it with the door of the passage. If you have a square beer mat, you can also take the four quarter turns alone. Which hill do they belong to?
-
-## Puzzles
-
-1. One night they all walk in their sleep, and the coats are moved by 7, 5, 5, 11, 7, 11 and 5. Before that, each coat hung on the hook of its chair. Which one sentence finds them now?
-2. Make the tables for eight chairs, with 1, 3, 5, 7, and for five chairs, with 1, 2, 3, 4. Which of them is built like the club of the passage, and which one like the club of the tenth hill?
-3. On seven chairs there is a club with exactly three members. Which one? And why is there none with three members on twelve chairs?
-
-::: answers
-**1.** The order does not matter, so put equal ones together. Two sevens drop out, two elevens drop out, and of the three fives one is left. So it is times five, as on Tuesday. **2.** On eight chairs each member times itself is 1, as in the passage. On five chairs the 2 brings all the others along, 2, 4, 3, 1, as on the tenth hill. **3.** It is 1, 2, 4, because $2\cdot 4=8$ is 1 on seven chairs. On twelve chairs a club with 1 and two others would also have to let in the product of the two. This is not 1, since each member is undone only by itself, and it is neither of the two. So there is a fourth.
+::: {.answers}
+**Answers.** 1. The units are $1,2,4,5,7,8$, six of them. Only the sizes $1,2,3,6$ are possible. The clubs are $\{1\}$, $\{1,8\}$, $\{1,4,7\}$ and all six. 2. Now it is multiplication by $2$ at $7$. The powers are $2,4,8\equiv1$, so three shuffles are enough. 3. To $1,3,7,9$. The powers of $2$ are $1,2,4,3$, so one member goes round all four, as $3$ does there. In $1,9,11,19$ no member does that.
 :::
 
-## Where the story is not quite true
+## History notes
 
-Nobody in this tale had to think about the order. Times five and then times seven is the same as the other way round. But suppose that Mistress Domgrun had moved the coats two hooks further on Wednesday. Then the coat of chair 1 would go to hook 5 and on to hook 7. With the two hooks first and the five after that, it would go to hook 3 and on to hook 3 times five, and this is hook 3 again. There are clubs in which one must know who came first. Most of them are like that, and the volume A3 has many.
+**Eighteen hours of rows.** In change ringing, each bell of a tower sounds once in each row, and the next row is a new order of the bells. With eight bells there are $8!=40{,}320$ orders. On 27 July 1963 ringers at the Loughborough Bell Foundry began to ring them all, at eight minutes to seven in the morning. They were done at ten to one that night, after $17$ hours and $58$ minutes. Ringers learn a sequence by its blocks, which are all made alike. In an example with four bells that the authors show, the blocks are the cosets of a small club. Such sequences were rung in the early 17th century, long before there was the word "group".
 
-And in a real club people vote on new members. In this one nobody is asked. If five and seven are in, then eleven is in, whether they like it or not.
+*Source: Burkard Polster and Marty Ross, "Ringing the changes", Plus Magazine.*
 
-## On the landing
+**Euler had the rows.** In 1761 Euler studied the remainders that the powers of a number leave. He gave an example of a club split into rows, as Alice split her chairs, and he proved a special case of the theorem about sizes. He had no name for the thing. Évariste Galois wrote *groupe* in 1830, in a paper that was printed only in 1846. Arthur Cayley defined a group as such in 1854, and with it he printed a table of products like Oliver's.
 
-It got dark, and Oliver had washed up. One more day, and the bet was paid. The professor sat at the horse trough with both of his boots on, and Alice had her feet in the grass.
-
-"On eight chairs it's 1, 3, 5 and 7," said Oliver. "Each of them with itself is one there too. Is that the *same* club, then?"
-
-"Those are other people," said the professor.
-
-"But if they all had grey coats on. And no numbers." Oliver thought it over. "Then I couldn't tell which of the two passages I was in. But I'd notice the one on the tenth hill at once."
-
-"Hm," said the professor, and looked at him with pleasure, and forgot his line.
-
-::: verse
-| Five and seven, hand in hand,
-| knocked, and saw eleven stand.
-| Each one, twice, is home once more.
-| One keeps house, and that makes four.
-| Three came knocking in the rain.
-| It could not go home again.
-:::
-
-It was after ten. No wind was blowing, and nothing had bitten. But the water in the trough began to tremble, first in the middle, and one ring after another ran out to the stone.
-
-Then came the sound. It was a bell, and it was deeper than all the bells of this week. It did not come from over there, or from over there. It came from below, through the stone and the grass, and Alice heard it with her feet. It struck once.
-
-They waited for the second stroke. Euclid stood in the grass with a tail like a bottle brush. The rings in the water became smaller, and then the moon lay in it again as if nothing had happened.
-
-![Figure 4. Saturday, after ten. A bell has struck, and the bell in the tower hangs still.](figs/4-night.svg)
-
-"Which one was that?" whispered Oliver.
-
-Karrdom stood in the door with the lantern. His thumb went along the belt, slowly, over each of the knots, up to the eleventh. Then it went on a little, to a place where there was no knot.
-
-"None," he said. "That was none of mine."
-
-Alice opened the notebook. She did not know under which hill she should write it, and so she took a new page. *Saturday, after ten,* she wrote. And beside it a 1.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · Eighteen hours for one club**
-
-English bell ringers ring the bells of a tower in a row, and then in another row, and so on. From one row to the next, each bell may move by at most one place, and no row may come twice. Eight bells have $1\cdot 2\cdot 3\cdots 8=40{,}320$ orders. On 27 July 1963, at 6.52 in the morning, eight ringers began in the Loughborough Bell Foundry. At 12.50 in the night they had rung each order once, after 17 hours and 58 minutes. An earlier band under James Barham had needed more than 27 hours and 14 ringers. The two authors think that the patterns of the ringers of the early 17th century are probably the first serious group theory in action.
-
-*Source: Burkard Polster and Marty Ross, "Ringing the changes", Plus Magazine, 2009, and Loughborough Bellfoundry Trust, "James Barham, 300 years", 2025.*
-:::
-
-::: card
-**Where the word comes from · The group of four**
-
-In 1884 Felix Klein wrote a book about the icosahedron, and in it he met a group with four members, in which each member is home after two steps. He decided to give it "einen besonderen Namen", a name of its own, and called it "Vierergruppe", the group of four. In 1930 it stood in the textbook *Moderne Algebra* of Bartel van der Waerden, now as "(Kleinsche) Vierergruppe". English books call it the Klein four-group. The club of the passage, 1, 5, 7 and 11, is built exactly like it.
-
-*Source: Jeff Miller, "Earliest Known Uses of Some of the Words of Mathematics (K)", MacTutor.*
-:::
-
-::: links
-**Next tale:** Chapter 2 begins with 2.1, *When Is the Dancer Home?* On the second hill twelve places stand in a ring, and nobody sits on them.
-
-**Look back:** 1.2, *Who Can Be Undone*, where the coats were hung up, and where somebody said that somebody would think about it on Saturday.
-
-**A postcard from the station A3** (Groups): *"Dear Alice, our club has eight members, all the ways to put a square tile back into its hole. If you swap two of them, something else may come out. So we stand in a queue. Edmund & Sons, Square Tile Branch."*
-
-**A postcard from the station G17** (Geometric Group Theory): *"Dear Oliver, here each club is drawn as a town, and each invitation is a street. Some towns never end. From far enough away, quite different ones look alike. Bring a telescope. Edmund & Sons, Street Plan Branch."*
-
-**In the Math3 Handbook:** T1, section 1.8, `sec:zn-units-group`, and for the club itself the volume A3.
-:::
+*Sources: J. J. O'Connor and E. F. Robertson, "The development of group theory", MacTutor History of Mathematics Archive; Jeff Miller, "Earliest Known Uses of Some of the Words of Mathematics (G)".*

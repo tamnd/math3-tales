@@ -1,260 +1,196 @@
 ---
 title: Which Primes Come to This Door
+form: 2
+quote: "I asked for a chair for Eleven. That is not the same as asking for eleven chairs, as I now know."
+by: "Oliver, carrying chairs back to the kitchen"
 ---
 
-::: sofar
-**The story so far.** The rope for the fourth bell lies at the top of the other stairs, before the door of 1537. Behind it is the last hall. They know the right call, and it is 402. But they have shouted all night in the wrong hall, because Alice believed a yes that was two noes. Now nobody has a voice. At six this evening the bell must ring. It is Saturday, day 27.
+In the wall behind Quennadom's house there is a door, and over the door is written $n^2+1$. The bell strikes once a minute. At the first stroke she takes $1$ for $n$, at the second stroke $2$, and so on without end. Each time she calculates the number and opens to all primes that divide it. At the third stroke that is $10$, and so $2$ and $5$ come in. Then she writes their names in a book and shuts the door again.
+
+Oliver had always been fond of the number $11$, and he wanted to see it arrive. He asked for a chair for Eleven. In a fog one does not hear every word, and Quennadom put out eleven chairs. He put a cake on one of them and waited beside it. That was in the morning. Now it was afternoon, she was at the four hundredth stroke, and Eleven had not come.
+
+Was it late, or would it never come? And who was keeping it away?
+
+![Figure 1. The door behind Quennadom's house. The cake is for Eleven.](figs/01-en.svg)
+
+::: {.verse}
+**A Cake for Eleven**
+
+| Eleven chairs stand by the door,
+|   a cake is on one seat.
+| The one it is intended for
+|   has not come in to eat.
+|
+| Thirteen has come, and Five, and Two,
+|   and Seventeen was here.
+| They would have liked a bite or two.
+|   He did not let them near.
+|
+| The sun goes down behind the hill.
+|   He tells them all to wait.
+| The cat sits very full and still.
+|   There's nothing on the plate.
 :::
 
-Euclid slept on things that were warm, and at twenty to twelve in the morning this was Alice.
+## The visitors' book
 
-The others had been awake since eight. Quennadom had put quinces on the stove for a new syrup, and quinces cannot be told to hurry. Oliver had tried to say "four hundred and two" and had only managed the *and*. Pirrakarr had written the number on a slate and held it up to the hall. Nothing had happened. Halls do not read.
+Alice asked to see the book. It begins like this:
 
-Then Euclid turned around on Alice's stomach, once, with all four feet.
+| Stroke $n$ | $n^2+1$ | Who comes in |
+|:---:|:---:|:---|
+| 1 | 2 | 2 |
+| 2 | 5 | 5 |
+| 3 | 10 | 2, 5 |
+| 4 | 17 | 17 |
+| 5 | 26 | 2, 13 |
+| 6 | 37 | 37 |
+| 7 | 50 | 2, 5 |
+| 8 | 65 | 5, 13 |
+| 9 | 82 | 2, 41 |
+| 10 | 101 | 101 |
+| 11 | 122 | 2, 61 |
 
-"*Euclid!*" shouted Alice. "Get *off!*"
+On this page there is no $3$, no $7$, no $11$, no $19$ and no $23$. But $53$ is not there either, and it does come, at stroke $23$, because $23^2+1=530=10\cdot53$. Oliver found this encouraging. The strokes go on for ever. Surely each prime must come some day.
 
-It rang down both stairs and through the yard. Behind the door the hall sent back a cat that was much larger. Alice sat up with straw in her hair, and all of them were looking at her.
+Alice looked at the back of the house, where the dial with eleven marks lay. Whether $11$ divides $n^2+1$ is a question for this dial. The number must stop at $0$ there. And where it stops depends only on the place of $n$. At stroke $12$ the number $n$ stands at mark $1$ again, and everything is as it was at stroke $1$. So eleven strokes show all there is to see. For the places $0$ to $10$ the values $n^2+1$ stop at
 
-"What is it?" she asked, and then she heard it as well.
+$$1,\;2,\;5,\;10,\;6,\;4,\;4,\;6,\;10,\;5,\;2.$$
 
-She had left half of her voice in the cave, on a Wednesday, ten days ago. After that she had whispered and croaked and kept quiet. In the long night she had not called once, because hers was no good for halls. So it was the only one that nobody had used up.
+There is no $0$ among them, and so Eleven will never come. Oliver could have gone home at the eleventh stroke.
 
-She did not even put her shoes on. She stood on the calling stone, took a breath down to her socks, and said it. "*Four hundred and two!*"
+![Figure 2. Where the values stop on two dials. On the dial of 13 they reach the mark 0, in orange. On the dial of 11 it stays empty.](figs/02-en.svg)
 
-Something very heavy moved, and it did not hurry. Gate 219 opened.
+## Nobody at the door
 
-## The back of the loft
+"But I send nobody away," said Quennadom. That is true. The prime $p$ divides $n^2+1$ if $n^2$ stops at the mark just before $0$, and that is $-1$. So $p$ comes if $-1$ is a square on its own dial, and otherwise it does not.
 
-The way up to the bell led around the whole hill, along a path with a washing line. Two hundred and nineteen ells of rope went first through the gate and then up this path, on five shoulders, and each of them again had the heaviest part. At half past five they stood before the bell loft. It was a small house of stone on the very top. Up there one could see three hills behind and all the others in front.
+We have known the rule for $-1$ since the first day. Euler's test says that a number to the power $\frac{p-1}2$ stops at $1$ on the dial of $p$ if it is a square there, and at $-1$ if not. For $-1$ this power is $1$ if the exponent is even. So an odd prime comes if it leaves $1$ when it is divided by $4$, and it stays away if it leaves $3$. The primes $5$, $13$, $17$, $29$, $37$, $41$ and $53$ come, each of them at the latest at stroke $p-1$. And $3$, $7$, $11$, $19$ and $23$ never come.
 
-The door had no handle and no keyhole. It had three brass wheels with the digits from 0 to 9, and above them something was cut into the stone.
+## A second door
 
-![Figure 1. The door of the bell loft. The lock wants the smallest prime that divides the number on the stone, and the year is 1000.](figs/1-lock.svg)
+Beside the first door there was a smaller one, with ivy on it. Quennadom pulled the ivy away. Over it stood $n^2+n+1$.
 
-"The year times itself, and one more," said Quennadom. She could speak again, but only downwards. "Then the smallest prime that goes into it. Grandfather didn't want anybody up here who couldn't do sums. He hung the old rope in the year 961. I still know the number. It was two."
+| $n$ | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| $n^2+n+1$ | 3 | 7 | 13 | 21 | 31 | 43 | 57 | 73 | 91 | 111 |
+| who comes | 3 | 7 | 13 | 3, 7 | 31 | 43 | 3, 19 | 73 | 7, 13 | 3, 37 |
 
-Oliver turned the wheels to 002 before anybody could say a word.
+Here $7$ comes, and it never comes to the first door. But $5$ is missing. What makes the rule hard to see is the $n$ in the middle. If there were only a square and a number, as before, one could ask a dial.
 
-The lock said *clack*, and a bolt fell.
+So let us make a square. Take $n=2$ and draw the seven little squares of $n^2+n+1$: a rectangle of two by three, and one more. Now take this four times. Four rectangles of two by three can be laid round an empty middle, and one of the four single ones fits exactly into the middle. This gives a square of five by five, and three single ones are left. Indeed $4\cdot7=25+3$. For each $n$ it goes in the same way, and the side is then $2n+1$:
 
-"That was wrong," said Quennadom. "Now it sulks. Five minutes."
+$$4\,(n^2+n+1)=(2n+1)^2+3.$$
 
-"961 is odd," said Alice. "Then the square's odd too, and with one more it's even. In all the odd years it's two! But a thousand..." She wrote it on the wall. *1,000,001.*
+![Figure 3. Four times seven little squares: a square of five by five, and three left over.](figs/03-en.svg)
 
-"And if no prime goes in?" asked Oliver.
+An odd prime does not divide $4$. So it divides $n^2+n+1$ if it divides the right side, and for this $(2n+1)^2$ must stop at $-3$. Every place on a dial with an odd number of marks can be written as $2n+1$. On the dial of $7$, for example, the place $4$ is also the place of $11$, and $11=2\cdot5+1$. So $p$ comes if $-3$ is a square on the dial of $p$, or if $p$ is $3$ itself. The number $2$ never comes, because $n^2+n+1$ is always odd.
 
-"Then it stays shut for the whole year. That's how it was in 986. We dusted in 987."
+Now we have one question on infinitely many dials, and for this we have the law. The question about $-3$ has two parts, one for $-1$ and one for $3$, and their signs are multiplied. The Legendre symbol $\left(\frac ap\right)$, which is not a fraction, is $1$ for a square and $-1$ for a number that is none.
 
-It was twenty-five to six.
+| $p$ | $\left(\frac{-1}p\right)$ | $\left(\frac3p\right)$ | $\left(\frac{-3}p\right)$ | $p$ divided by $3$ leaves |
+|:---:|:---:|:---:|:---:|:---:|
+| 5 | $1$ | $-1$ | $-1$ | 2 |
+| 7 | $-1$ | $-1$ | $1$ | 1 |
+| 11 | $-1$ | $1$ | $-1$ | 2 |
+| 13 | $1$ | $1$ | $1$ | 1 |
+| 17 | $1$ | $-1$ | $-1$ | 2 |
+| 19 | $-1$ | $-1$ | $1$ | 1 |
 
-## The list
+The first two columns of signs look disorderly, but the third agrees with the last column. The reason is this. When we swap $3$ and $p$, the sign changes exactly if $p$ leaves $3$ when it is divided by $4$, because $3$ itself leaves $3$. But for those $p$ the sign of $-1$ is a minus as well. The two minus signs cancel, and what is left is
 
-"I don't need to guess," said Oliver, and he pulled a sheet out of his jacket. It was folded eight times. "All the primes up to a thousand. I wrote them down in the tower, for a rainy day. If anything goes into it, then the smallest one is on here, because a thousand times a thousand is nearly all of it. I'll just divide by one after the other. I need a minute for each."
+$$\left(\frac{-3}p\right)=\left(\frac p3\right).$$
 
-"How many are there?"
+On the dial with three marks there is one square, and it is $1$. So $3$ comes to the second door, and so do all primes that leave $1$ when they are divided by $3$. The others never come.
 
-"A hundred and sixty-eight."
+![Figure 4. All primes on one dial with three marks. Those at 1 come to the second door.](figs/04-en.svg)
 
-Pirrakarr closed his eyes. "Twenty-three minutes past eight," he said.
+It is like this for all formulas $n^2-a$. For each $a$ there is one single dial, with four times as many marks as $a$ is large, on which one can read who comes. We take this on trust. For $n^2-2$ we know it already: the dial has eight marks, and the odd guests stand at $1$ and at $7$.
 
-Oliver had already begun. "Three. No. Five, no. Seven..." He wrote quickly, with his tongue between his teeth. "I bet that it's seven or eleven. They go into a thousand and one, and that looks almost the same."
+## What a guest list is good for
 
-Alice did not help him. She was looking at the stone. "What did it want in the early years?" she asked. "There must have been a year two."
+Are there infinitely many primes that leave $1$ when they are divided by $3$? Suppose somebody knows only one of them, the $7$. We go to the second door at stroke $3\cdot7=21$. There the number is $21\cdot21+21+1=463$. This is a multiple of $21$ and one more, so neither $3$ nor $7$ divides it. But some prime comes in, and each guest of this door except $3$ is of the kind we are looking for. So there is a new one. Here it is $463$ itself.
 
-She left out the odd years, and then it was quick. Year 2: four and one is five. Year 4: seventeen, and nothing goes into that but itself. Year 6: thirty-seven. Year 8: sixty-five, so five again, and a thirteen is in it too. Year 10: a hundred and one.
+It is the same with every list. Multiply all its primes, call the product $P$, and go to stroke $3P$. The number $(3P)^2+3P+1$ is a multiple of $3P$ and one more. So whoever comes in is not $3$ and is not on the list, and yet it is of this kind. No list is complete. For $7$ and $13$ one goes to stroke $273$, and there come $19$, $31$ and $127$.
 
-![Figure 2. The lock in the years 2, 4, 6, 8 and 10. A square and one tile more, and below it all the primes that go into it.](figs/2-years.svg)
+The law can also show that a number is not prime. Fermat thought that $2^2+1$, $2^4+1$, $2^8+1$, $2^{16}+1$ and so on, with the exponent doubled each time, are all prime. The next one is $N=2^{32}+1=4\,294\,967\,297$. It leaves $1$ when it is divided by $4$, and $2$ when it is divided by $3$. So if $N$ is prime, the law says that $3$ is no square on its dial. Then by Euler's test $3$ to the power $2^{31}$ stops at $-1$. One gets this power by squaring $31$ times, and it stops at $10\,324\,303$. So $N$ is not prime, and we know it without a single factor.
 
-"Five, seventeen, thirty-seven, thirteen, a hundred and one," read Alice. "Where's the three? Three goes into *every third* number. One ought to meet it sooner or later. And here it doesn't come. No seven either."
+## A door without a dial
 
-"Seven leaves two," said Oliver behind her. "And eleven leaves two as well. That's odd. Thirteen..."
+At the very end of the wall Oliver found a third door, and over it stood $n^3-2$. He looked for the dial.
 
-"No seven and no eleven. They don't come to this door at all, Oliver! But why not?"
+All primes that leave $2$ when they are divided by $3$ come there. Of those that leave $1$, up to $160$, there come $31$, $43$, $109$, $127$ and $157$. But $7$, $13$, $19$, $37$ and eight others do not. He tried a dial with thirty-six marks. There $7$ and $43$ stand at the same mark, and only $43$ comes.
 
-"Is that the front of the house?" asked the professor. He was standing at the corner and holding his hair down with one hand, for there was a wind. "I only ask because the broom is on this side."
+![Figure 5. The primes up to 160 that leave 1 when they are divided by 3. Blue ones come to the third door, the others never do.](figs/05-en.svg)
 
-"There's no front," said Quennadom. "It's got a back door, and that's it."
+Professor Abel said that he could stop. It has been proved that there is no such dial, however many marks one allows. We must take this on trust. There is a rule, but it is of another kind: of the primes in the picture, those come that can be written as $a^2+27b^2$, such as $31=4+27$ and $43=16+27$. Gauss knew it. Why it is so, and what stands in place of the dial, fills thick books, and the law of the two hills is their first page.
 
-Alice slowly turned around to her.
+## The road so far
 
-"Say that again," she said.
+![Figure 6. The road so far.](figs/06-en.svg)
 
-Before you read on, take the seven yourself. If 7 went into the year times itself and one more, how much would the year times itself leave in the hall of 7? Which gate is that?
+::: {.verse}
+**Who Comes In**
 
-## Not in any year
-
-"A prime is a *hall*," said Alice. She spoke so fast that Oliver put down the pencil. "Say it's seven. Say that it goes in, and nothing's left over. But that's *with* the one more. Without the one, there's one missing to be full. So the year times itself comes out at the last gate. At six. At the *back door!*"
-
-"So in the hall of seven the year is a call that opens the back door," said Oliver.
-
-"And at seven the back door..."
-
-"...has *never* been open." It had been his own discovery, on a strip of sausage paper. "Seven's three over four. No call opens it. Not a thousand and not anything else."
-
-"So seven can't come. It doesn't matter what year it is! They can wait outside every year, the three and the seven and the eleven, and it won't ever be their turn. Only the ones with an open back door can come here. *One over four.*"
-
-"And the two," said Pirrakarr.
-
-"And the two, in the odd years."
-
-Oliver looked at his list. He had written it in ink, in his best writing, on two evenings. Then he took the pencil and crossed out everything that was three over four. Three. Seven. Eleven. Nineteen, twenty-three, thirty-one. It went much faster than dividing, and it hurt a little.
-
-![Figure 3. The primes up to 101. The dark ones never come to this door. The light ones may come, and one of them does.](figs/3-queue.svg)
-
-"There are eighty left out of a hundred and sixty-eight," he said. "That's still an hour and twenty minutes."
-
-"There are three of us," said Alice. "And we'll begin with the small ones."
-
-The five did not need a sum, because the number ended in a one. Alice took thirteen, and two were left. Oliver took seventeen, ten left. Pirrakarr took twenty-nine with his eyes closed. "Twenty-three," he said, and he sounded disappointed in it. Thirty-seven left two, and forty-one left eleven. Fifty-three, sixty-one, seventy-three. The professor held the watch, and nobody asked him what it said. Eighty-nine left eighty-six. Ninety-seven left twenty-eight.
-
-"A hundred and one," said Alice. She wrote, and carried, and wrote. "Nine thousand nine hundred. And one. And... nothing. *Nothing left!*"
-
-"But that was the year ten," said Oliver.
-
-She looked at the early years on the wall. "In the hall of a hundred and one a thousand is ten *back*," she said. "It's the same call, only from the other side."
-
-Oliver turned the wheels. One. Nought. One. Quennadom had pushed back her scarf and laid her ear against the door.
-
-"Now it's not sulking," she said.
-
-## Six o'clock
-
-There were eleven years of dust in the loft, and one pigeon, who had not expected anybody. The bell was not large. It was green, and it hung quite still, with a torn end of rope on its arm.
-
-It was eight minutes to six. Pirrakarr took the end of his rope and began on the knot.
-
-"Quicker," said Alice.
-
-"No," said Pirrakarr.
-
-He laid it around once, and around again, and through. He pulled it tight, looked at it, and undid the last bit, because there was a pear leaf in it. He needed five minutes. Then he went down through the hatch and took hold of the rope, because it was his rope. But Quennadom had hold of it already, because it was her bell.
-
-They looked at each other.
-
-"A bit higher," said Quennadom. "You always hold it too low."
-
-He held it a bit higher.
-
-![Figure 4. Six o'clock on day 27. The rope belongs to one of them, and the bell to the other.](figs/4-bell.svg)
-
-Far away, on the second hill, a bell rang, on time as it was every fourth day. Then they pulled. For a moment nothing happened, as long as a rope needs to believe it. Then the fourth bell rang above their heads, once, deep and a little rusty, and it went out over the fog, over the third hill, over the cave, to an old man who had the fourth knot between finger and thumb.
-
-The pigeon flew off. Oliver noticed that he had his mouth open.
-
-"With my list I'd have got to the hundred and one too," he said later, when he had worked it out. "At one minute past six."
-
-::: {.play #three-doors}
-![](figs/play-still.svg)
-
-**Who comes to this door?** Choose one of three doors. Then a prime comes along. Say if there is a year in which it goes in, or if it never does. Then the play tries all the years. On paper, take the door of the loft and the primes 3, 5, 7 and 13. The years from 1 up to the prime are enough.
+| A square and one is on the door.
+|   Who will come in today?
+| Divide the visitor by four:
+|   the threes must stay away.
+|
+| You ask the dial of a prime,
+|   you swap the numbers round,
+| and what would take you endless time
+|   on half a page is found.
+|
+| But put a cube where stood a square:
+|   no dial tells you more.
+| The guests still come from everywhere.
+|   Who keeps them from the door?
 :::
+
+In the evening the fog came up, and Oliver began to carry in the chairs. On the last one somebody was sitting. He had a rope over his shoulder and a pear in his hand, and he said that he had only come to look at the bell rope, which must be worn out after eleven years.
+
+Quennadom looked at him for some time. Seven never came to her door, she said, and Eleven never came either. Both leave three when they are divided by four. Pirrakarr nodded. He had worked it out in the spring.
+
+"Good morning," he said. It was a quarter past eight in the evening, but they had a good many to catch up on.
+
+They agreed about one more thing on the same evening. Nobody should believe in the field and the bell because two old people told him to. So can one do it all again at a kitchen table, with a plate, a thread and a handful of beans?
 
 ## The mathematical secret
 
-A hall with a prime number tells us about all numbers $n$ at once. Let $p$ be an odd prime. If $p$ divides $n^2+1$, then $n^2\equiv-1\pmod p$, so $-1$ is a square modulo $p$. The other way round, if $-1$ is a square modulo $p$, one takes a root as $n$. So a question about all $n$ becomes a question about one symbol.
+> **The first door:** an odd prime $p$ divides $n^2+1$ for some integer $n$ if and only if $p\equiv1\pmod4$.
+>
+> **With a two:** an odd prime $p$ divides $n^2-2$ for some $n$ if and only if $p\equiv1$ or $p\equiv7\pmod8$.
+>
+> **The second door:** an odd prime $p$ divides $n^2+n+1$ for some $n$ if and only if $p=3$ or $p\equiv1\pmod3$. The reason is
+> $$4(n^2+n+1)=(2n+1)^2+3\quad\text{and}\quad\left(\frac{-3}p\right)=\left(\frac p3\right)\text{ for }p>3.$$
+>
+> **Pépin's test:** if $F=2^{2^m}+1$ with $m\ge1$ is prime, then $3^{\frac{F-1}2}\equiv-1\pmod F$.
 
-- $p$ divides $n^2+1$ for some $n$ exactly if $p\equiv1\pmod 4$.
-- $p$ divides $n^2-2$ for some $n$ exactly if $p\equiv1$ or $7\pmod 8$. This is the symbol $\left(\frac2p\right)$.
-- $p$ divides $n^2+n+1$ for some $n$ exactly if $p=3$ or $p\equiv1\pmod 3$.
+The sign $\equiv$ with $\pmod4$ says that both sides stop at the same mark on the dial with four marks. "If and only if" means that these primes come and that no others do. In $2^{2^m}$ the $2^m$ is the exponent, so $m=3$ gives $2^8+1=257$.
 
-**The third one needs the law.** Four times $n^2+n+1$ is $(2n+1)^2+3$. So for $p\neq3$ the question is whether $-3$ is a square modulo $p$. By the law of this chapter, with the back door in it,
+## Alice's notebook
 
-$$\left(\frac{-3}p\right)=\left(\frac{-1}p\right)\left(\frac3p\right)=\left(\frac p3\right).$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Try one round only | Eleven strokes for Eleven | Tells late from never |
+| A divisor is a stop at $0$ | $-1$ is a square, or it is not | Turns dividing into a question about squares |
+| Make a square | Four times seven is five by five and three | Gets rid of the $n$ in the middle |
+| Ask about $-3$ and swap | One dial with three marks | Answers for infinitely many primes at once |
+| Go to stroke $3P$ | A new guest comes | There are infinitely many primes with remainder $1$ after division by $3$ |
+| A power of $3$ | $10\,324\,303$ instead of $-1$ | Shows that $4\,294\,967\,297$ is not prime |
 
-In the hall of 3 only the 1 opens. That is all.
+## Think about it
 
-**The lock.** $1000^2+1=1000001=101\cdot9901$. If a number $N$ is not prime, its smallest prime is at most $\sqrt N$. So the 168 primes below 1000 are enough, and of these only 80 are $1$ modulo $4$.
+1. Does $73$ come to the first door, and to the second one? Find out without calculating a value. Then find a stroke for the second door in the table.
+2. The number $2$ comes to the first door at every second stroke, and to the second door never. Why?
+3. A fourth door has the formula $n^2+n-1$. Multiply by four again. Which primes come, and which dial knows it?
 
-**A warning.** For squares the answer always depends only on what $p$ leaves over, for some fixed number. For cubes this ends. No such rule tells for which primes $p$ the number $n^3-2$ can be divided by $p$.
-
-## Try it at home: the lock with your age
-
-Everybody in the family gets a lock. It is their age times itself, and one more. Who has an odd age gets the 2 and may sit down. The others look for the smallest prime. An aunt of 38 has 1445, and that is 5. A cousin of 16 has 257, and nothing goes into it, so the cousin stays shut until the next birthday. Before you begin, write on a slip of paper: "Nobody will get 3, 7, 11, 19 or 23." Fold it and put it under the sugar bowl. You will be right, even if a great-grandmother comes.
-
-## Puzzles
-
-1. Which number opens the loft in the year 1002, and which one in the year 1003?
-2. The pear cellar of Pirrakarr has a lock as well: the year times itself, *less two*. Try the years 3, 5, 7 and 9. Which primes come? What do they leave when you take away eights?
-3. The jam cupboard takes the year times itself, plus the year, and one more. Suppose that somebody has a list of all primes that ever come to it, and it ends. Multiply them all, call this $n$, and put it into the lock. What happens?
-
-::: answers
-**1.** In 1002 it is 5, because the number is 1,004,005. In 1003 it is 2, as in each odd year. **2.** They are 7, 23, 47 and 79, and each of them leaves 7. In the year 6 it is 34, and there the 17 comes, which leaves 1. Others than 1 and 7 never come, besides the 2. **3.** Each prime on the list goes into $n$, so $n^2+n+1$ leaves 1 with it. But this number is larger than 1, so some prime goes into it, and that one is not on the list. So the list does not end, and there are infinitely many primes that are one over three.
+::: {.answers}
+**Answers.** 1. It leaves $1$ when it is divided by $4$, and also when it is divided by $3$, so it comes to both. At the second door it stands at stroke $8$. At the first door it comes at stroke $27$, since $27^2+1=730$. 2. If $n$ is odd, then $n^2$ is odd and $n^2+1$ is even. But $n^2+n=n(n+1)$ is always even, because one of two neighbours is even, so $n^2+n+1$ is odd. 3. $4(n^2+n-1)=(2n+1)^2-5$, so $5$ must be a square on the dial of $p$, or $p$ is $5$. Since $5$ leaves $1$ when it is divided by $4$, one may swap without a change. The dial with five marks knows it: $5$ comes, and all primes at $1$ and at $4$. The values $1$, $5$, $11$, $19$, $29$, $41$, $55$ fit.
 :::
 
-## Where the story is not quite true
+## History notes
 
-Nobody has to divide by hand, and a computer would have opened the loft before Oliver had unfolded his list. But for a number with hundreds of digits also the computer is glad if half of the list falls away. And no lock sulks for exactly five minutes. It only feels like that.
+**Forty-nine years without a name.** In 1729 Goldbach asked Euler whether he knew Fermat's opinion that all numbers $2^{2^m}+1$ are prime. By 1732 at the latest Euler had found that $641$ divides $2^{32}+1$. For larger ones a power of $3$ is often easier to get than a factor. In 1961 Hurwitz and Selfridge calculated it for $2^{2^{14}}+1$, a number with almost five thousand digits. It did not stop at $-1$, and so the number was not prime, and at least two guests had to be there. The first of them was seen on 3 February 2010, forty-nine years later.
 
-## On the landing
-
-They ate in Quennadom's kitchen. There were pears and there were quinces, and nobody was allowed to say which was better. The jam cupboard had three wheels too. "The year times itself, plus the year, and one," said Quennadom.
-
-"Three," said Oliver at once, for once without a list.
-
-"My cellar at home is a much better lock," said Pirrakarr. "The year times itself, less two. Not everybody comes to *that*. Only those that are one or seven over eight."
-
-"To mine they're one over four," said Quennadom. "There are more of those."
-
-"There are not."
-
-"I can hear it."
-
-Pirrakarr reached for Oliver's list, and they bent over it, the cap and the scarf. She called them out and he made the strokes. After a quarter of an hour they were at a thousand. She had eighty. He had eighty.
-
-It was quiet in the kitchen. Then a great joy went over both of their faces.
-
-"Until two thousand," said Quennadom, and pulled up her chair.
-
-::: verse
-| A square and one more: in the queue at this door
-| stand two, and the primes that are one over four.
-| The others may knock every year, if they please.
-| The back door is shut, and they haven't got keys.
-:::
-
-"Did they hear it over there as well?" asked Alice, and she pointed to the window. Behind it lay the fifth hill, with its shutters closed.
-
-"No," said both of the keepers. "A bell may go to the next hill only with a paper from the office."
-
-"What office?"
-
-"It opens on Monday at eight," said Pirrakarr. "Take a number with you. They won't talk to you without one."
-
-After ten, when they had got to eleven hundred and she was one ahead, a bell struck deep under the floor. Alice held her breath and waited for the second stroke. It did not come. She opened the notebook. Below the one, the one and the four she wrote a 1.
-
-Quennadom had pushed back her scarf. "That's not one of ours," she said.
-
-"One," said Pirrakarr.
-
-It was the only thing that evening on which they both agreed.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Nobody knows yet · Number thirty-three**
-
-Take 2, square it again and again, and add 1: 5, 17, 257, 65537. These are Fermat's numbers. Since 1877 there has been a short test for them by Pépin. One multiplies threes, as many as half of the number, and looks if they end at the back door. In this way Selfridge and Hurwitz showed in 1963 that number 14 is not prime. The first prime that goes into it was found in 2010. In number 20 and number 24 still nobody has found one. And of number 33 nobody knows if it is prime at all. It has more than two and a half billion digits, and nobody has finished the test.
-
-*Source: Wilfrid Keller, "Fermat factoring status", as of December 2025; The Prime Glossary, "Pepin's test".*
-:::
-
-::: card
-**Read on · A proof with playing cards**
-
-Take fifteen cards, numbered from 0 to 14. Deal them into three rows of five, first row by row, then column by column, and at last along the diagonal. Then count how often two cards have changed places. Out of this comes the whole law of this chapter. The idea is from Egor Zolotarev, 1872. The mathematician Matthew Baker has made a card trick of it, in three acts like a magician. It is only a few pages long. He also says how many proofs of the law are on the list of Franz Lemmermeyer: 345. Trees and chords are only two of them.
-
-*Source: Matthew Baker, on Zolotarev's proof of quadratic reciprocity, arXiv 2603.00278, 2026.*
-:::
-
-::: links
-**Next tale:** 5.1, *The Visitor with the Number 360*, where each counter asks something else, and one visitor is popular everywhere.
-
-**Look back:** T1 3.3, *Two Special Gates*, where Oliver found out with sausage paper which back doors never open.
-
-**A postcard from the station T3** (Analytic Number Theory): *"Dear Alice, we keep the score between the ones and the threes over four. The threes are nearly always a little ahead. Nobody is cheating. We have looked. Edmund & Sons, Referee Branch."*
-
-**In the Math3 Handbook:** T1, section 4.7, proposition `prop:rcp-primes-n2-plus-1`, exercise `chk:rcp-applications`.
-:::
+*Source: MacTutor History of Mathematics, "Leonhard Euler", and W. Keller, "Prime factors of Fermat numbers and complete factoring status", prothsearch.com, opened on 31 December 2026.*
