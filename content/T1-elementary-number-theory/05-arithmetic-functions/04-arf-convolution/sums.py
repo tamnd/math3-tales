@@ -1,40 +1,71 @@
-"""The numbers of T1 5.4: the books on the shelf, what comes out when two are mixed, and the red book of the sums."""
+"""The numbers of T1 5.4: the strip of 12, the mixed books, the triples of 6, the undoing book of 1 and the stamps on the squares."""
 from fractions import Fraction
-from math import gcd
+from itertools import product
+from math import gcd, isqrt, log
 
-N = 100
-
-
-def divisors(n): return [d for d in range(1, n+1) if n % d == 0]
-def mix(f, g): return {n: sum(f[d]*g[n//d] for d in divisors(n)) for n in range(1, N+1)}
-def book(f): return {n: f(n) for n in range(1, N+1)}
+LIMIT = 300
 
 
-ones, numbers, thin = book(lambda n: 1), book(lambda n: n), book(lambda n: int(n == 1))
-strangers = book(lambda n: sum(gcd(k, n) == 1 for k in range(1, n+1)))
-many, total, red = book(lambda n: len(divisors(n))), book(lambda n: sum(divisors(n))), book(lambda n: 2**n)
-# the three pairs of neighbours on the shelf, and the thin book that changes nothing
-assert mix(ones, ones) == many and mix(numbers, ones) == total and mix(strangers, ones) == numbers
-assert all(mix(f, thin) == f for f in (ones, numbers, strangers, many, total, red))
-# line 12, as in the tale
-assert divisors(12) == [1, 2, 3, 4, 6, 12] and [12//d for d in divisors(12)] == [12, 6, 4, 3, 2, 1]
-assert many[12] == 6 and total[12] == 28 and [strangers[d] for d in divisors(12)] == [1, 1, 2, 2, 2, 4] and 1+1+2+2+2+4 == 12
-assert [numbers[k] for k in (1, 2, 5, 10)] == divisors(10) and total[10] == 18 and many[10] == 4
-# the twelve slices: shortened fractions, sorted by the number below
-below = [Fraction(k, 12).denominator for k in range(1, 13)]
-assert {d: below.count(d) for d in divisors(12)} == {d: strangers[d] for d in divisors(12)}
-# the order does not matter, and three books may be mixed in any order
-books = (ones, numbers, thin, strangers, many, total, red)
-assert all(mix(f, g) == mix(g, f) for f in books for g in books)
-assert all(mix(mix(f, g), h) == mix(f, mix(g, h)) for f in books for g in books[:4] for h in books[:4])
-# the red book, and the first own amounts (puzzle 3)
-assert [red[n] for n in (1, 2, 3, 4, 12)] == [2, 4, 8, 16, 4096]
-own = {}
-for n in range(1, N+1): own[n] = red[n]-sum(own[d] for d in divisors(n) if d < n)
-assert [own[n] for n in (1, 2, 3, 4)] == [2, 2, 6, 12] and mix(own, ones) == red
-# puzzles 1 and 2
-assert mix(numbers, numbers)[12] == 72 == 6*12 and mix(strangers, ones)[7] == 1+6 == 7 and mix(numbers, ones)[7] == 8
-# the pitfall of the first try, and the rule of 5.2 holds for a mixture
-assert ones[12]*ones[12] == 1
-assert all(mix(numbers, strangers)[a*b] == mix(numbers, strangers)[a]*mix(numbers, strangers)[b] for a in range(1, 10) for b in range(1, 11) if gcd(a, b) == 1)
-print('T1 5.4 ok')
+def primes_in(n):
+    out, p = [], 2
+    while n > 1:
+        while n % p == 0:
+            out.append(p)
+            n //= p
+        p += 1
+    return out
+
+
+def divisors(n):
+    return [d for d in range(1, n + 1) if n % d == 0]
+
+
+def mix(f, g):
+    """The Dirichlet product, made as the machine makes it: each d, each e, and the product goes to page d * e."""
+    h = dict.fromkeys(range(1, LIMIT + 1), 0)
+    for d in h:
+        for e in range(1, LIMIT // d + 1):
+            h[d * e] += f[d] * g[e]
+    return h
+
+
+def undo(f):
+    g = {1: Fraction(1, f[1])}
+    for n in range(2, LIMIT + 1):
+        g[n] = -g[1] * sum(f[d] * g[n // d] for d in divisors(n) if d > 1)
+    return g
+
+
+N = range(1, LIMIT + 1)
+one, ident, eps = {n: 1 for n in N}, {n: n for n in N}, {n: int(n == 1) for n in N}
+tau, sigma = {n: len(divisors(n)) for n in N}, {n: sum(divisors(n)) for n in N}
+phi = {n: sum(gcd(k, n) == 1 for k in range(1, n + 1)) for n in N}
+omega, big = {n: len(set(primes_in(n))) for n in N}, {n: len(primes_in(n)) for n in N}
+mu = {n: 0 if omega[n] < big[n] else (-1) ** big[n] for n in N}
+liouville = {n: (-1) ** big[n] for n in N}
+square = {n: int(isqrt(n) ** 2 == n) for n in N}
+
+STRIP = divisors(12)
+BOOKMARK = [1, -1, -1, 0, -1, 1]
+TRIPLES = [(a, b, c) for a, b, c in product(divisors(6), repeat=3) if a * b * c == 6]
+
+if __name__ == '__main__':
+    assert STRIP == [1, 2, 3, 4, 6, 12] and all(d * (12 // d) == 12 for d in STRIP) and divisors(9) == [1, 3, 9]
+    assert sigma[12] == 28 != 12 * 1 and [phi[d] for d in STRIP] == [1, 1, 2, 2, 2, 4] and sum(phi[d] for d in STRIP) == 12
+    assert mix(one, one) == tau and mix(ident, one) == sigma and mix(phi, one) == ident and mix(sigma, eps) == sigma
+    assert [phi[d] * tau[12 // d] for d in STRIP] == [6, 4, 6, 4, 4, 4] and [tau[12 // d] for d in STRIP] == [6, 4, 3, 2, 2, 1] and mix(phi, tau) == sigma
+    assert mix(phi, one) == mix(one, phi) and mix(mix(phi, sigma), tau) == mix(phi, mix(sigma, tau)) and mix(phi, {n: one[n] + mu[n] for n in N}) == {n: ident[n] + mix(phi, mu)[n] for n in N}
+    assert len(TRIPLES) == 9 and [sum(a * b == d for a, b, c in TRIPLES) for d in (1, 2, 3, 6)] == [1, 2, 2, 4] and [sum(b * c == e for a, b, c in TRIPLES) for e in (6, 3, 2, 1)] == [4, 2, 2, 1]
+    assert sum(a + b == 7 for a in range(1, 7) for b in range(1, 7)) == 6
+    g = undo(one)
+    assert [g[n] for n in range(1, 7)] == BOOKMARK and g == mu and mix(one, g) == eps
+    assert mix(mix(sigma, one), g) == sigma and undo({n: 3 for n in N})[1] == Fraction(1, 3) and omega[1] == 0 and log(1) == 0
+    spots = mix(liouville, one)
+    assert spots == square and [spots[n] for n in range(1, 11)] == [1, 0, 0, 1, 0, 0, 0, 0, 1, 0]
+    assert all(square[m * n] == square[m] * square[n] for m in range(1, 18) for n in range(1, 18) if gcd(m, n) == 1)
+    for f, g in ((phi, tau), (sigma, liouville), (mu, ident)):  # a mixture of multiplicative books is multiplicative, and so is the undoing book
+        for h in (mix(f, g), undo(f)):
+            assert all(h[m * n] == h[m] * h[n] for m in range(1, 18) for n in range(1, 18) if gcd(m, n) == 1)
+    assert all(omega[p ** k] == one[p ** k] for p in (2, 3, 5, 7) for k in (1, 2)) and omega[6] == 2
+    assert mix(ident, ident)[12] == 72 == 12 * tau[12] and all(mix(ident, ident)[n] == n * tau[n] for n in N)
+    assert mix(tau, mu) == one and tau[4] - tau[2] + 0 == 1
