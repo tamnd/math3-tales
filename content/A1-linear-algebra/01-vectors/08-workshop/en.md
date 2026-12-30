@@ -14,9 +14,9 @@ Alice and Oliver had heard a good deal about arrows by now. They had not tried a
 The white sheet has two halves. On the right half is the colour of a card, and on the left half is the colour that your lamps make. The numbers on a card are the red, the green and the blue light, in marks from 0 to 10. A yellow lamp gives one mark of red and one mark of green light for each mark on its dial.
 
 ::: {.play #attic-lamps}
-![Figure 1. The first card. Two dials are open, and the left half is not yet right. Which dial must change?](figs/01-en.svg)
+![Figure 1. The first card. The red and the green dial are at 2, the yellow one is at 0, and the left half is not yet right. Which dial would you turn?](figs/01-en.svg)
 
-**Five cards for five colours.** Turn the dials until both halves are the same, or say that it cannot be done. On paper this is a game for two. One player writes a card with three numbers from 0 to 10. The other player has the lamps $\mathbf r=(1,0,0)$, $\mathbf g=(0,1,0)$ and $\mathbf y=(1,1,0)$, and finds three dials for this card or gives the reason why there are none. Then play it again with a blue lamp in the place of the green one.
+**Five cards for five colours.** Turn the dials until both halves are the same, or say that it cannot be done. On paper there are no dials to turn. Then play it as a game for two. One player writes a card with three numbers from 0 to 10. The other player has the lamps $\mathbf r=(1,0,0)$, $\mathbf g=(0,1,0)$ and $\mathbf y=(1,1,0)$, and finds three dials for this card or gives the reason why there are none. Then play it again with a blue lamp in the place of the green one.
 :::
 
 | Card | Light on the card | Lamps on the table |
@@ -43,7 +43,7 @@ The first number is squares to the right, and the second is squares up. A minus 
 | $\mathbf b$, $\mathbf c$, $\mathbf a$ | $(-1,3)$ | $(1,-1)$ | $(5,1)$ |
 | $\mathbf c$, $\mathbf a$, $\mathbf b$ | $(2,-4)$ | $(6,-2)$ | $(5,1)$ |
 
-There are three more orders, and they end at $(5,1)$ too. It was on this square that the professor had laid the sugar, and he had not waited to see what the ant would do. Four and minus one and two are five in any order, and two and three and minus four are one.
+There are three more orders, and they end at $(5,1)$ too. It was at this point that the professor had laid the sugar, and he had not waited to see what the ant would do. The numbers 4, −1 and 2 make 5 in any order, and 2, 3 and −4 make 1.
 
 Now draw all six ways on one sheet, and something appears that nobody has drawn on purpose. It is a box.
 
@@ -59,7 +59,7 @@ Measure the way as well. The three trips together are about 12.1 squares long, a
 | "Go four to the right, and then go two up,
 |     Then one to the left, and up three,
 | Then two to the right, and then four of them down:
-|     That's five and then one," said he.
+|     It's five and then one, as you see.
 |
 | "And had I begun with the last of the trips,
 |     I'd stand on the very same square.
@@ -69,7 +69,7 @@ Measure the way as well. The three trips together are about 12.1 squares long, a
 
 ### Half a shadow
 
-You need a torch, a pencil and a wall in a dark room. Put the torch on a table about three metres from the wall, so that it shines straight at the wall. Hold the pencil close to the wall, level and along the wall. Its shadow is as long as the pencil itself. Now turn the pencil slowly, and keep it level, until it points straight at the torch. Then the shadow is only a spot.
+You need a torch, a pencil and a wall in a dark room. Put the torch on a table about three metres from the wall, so that it shines straight at the wall. Hold the pencil close to the wall, level and parallel to it. Its shadow is as long as the pencil itself. Now turn the pencil slowly, and keep it level, until it points straight at the torch. Then the shadow is only a spot.
 
 Somewhere on the way the shadow has half of its length. At which angle? Oliver said 45°, because 45 is the half of 90. Say your own number, and then measure. With a pencil of 14 centimetres one gets this:
 
@@ -83,11 +83,15 @@ Somewhere on the way the shadow has half of its length. At which angle? Oliver s
 
 ![Figure 3. The pencil from above, with the light coming from below. At 60° half of the shadow is left.](figs/03-en.svg)
 
-The half comes at 60°. In the first 30° the shadow loses less than 2 centimetres, and in the last 30° it loses 7. The light keeps only the part of the pencil that lies along the wall, and this part is the length of the pencil times the cosine. It is the dot product of the pencil with an arrow of length 1 along the wall.
+The half comes at 60°. A paper triangle shows why. Take one with three equal sides, so that each angle is 60°, and cut it down the middle. In each half, the side beside the angle of 60° is half of the longest side. So the cosine of 60° is exactly $\tfrac12$.
+
+In the first 30° the shadow loses less than 2 centimetres, and in the last 30° it loses 7. The light keeps only the part of the pencil that lies along the wall, and this part is the length of the pencil times the cosine. It is the dot product of the pencil with an arrow of length 1 along the wall.
 
 If your shadow is longer than your pencil, you have not found a mistake in the inequality of Cauchy and Schwarz. The pencil is too near to the torch. The light of a torch spreads out, so it does not fall on the wall at a right angle everywhere, and the shadow grows. That is why the torch stands far away and the pencil is close to the wall.
 
 ## Puzzles
+
+If a puzzle stops you, look into the tale from which it comes. Puzzles 1 and 2 need the tales 1.1 and 1.2, puzzle 3 needs 1.3, puzzles 4 and 7 need 1.4, and puzzles 5 and 8 need 1.5. Puzzle 6 needs 1.4 and 1.6, puzzle 9 needs 1.3 and 1.6, and puzzle 10 needs 1.7. The hardest are 6, 7 and 9.
 
 1. Somebody walks 3 kilometres to the east and then 4 kilometres to the north. Write the whole move as a vector. How far is this person from the start, and how long was the walk?
 2. Two people pull at one ring, each with 50 newtons. At which angle between the ropes is the sum $\mathbf 0$? At which angle is the sum as strong as one person alone?
@@ -121,7 +125,7 @@ If your shadow is longer than your pencil, you have not found a mistake in the i
 
 9. Yes. The third arrow is the sum of the other two, so it is in their span. Or calculate the triple product: $(1,2,0)\times(0,1,1)=(2,-1,1)$, and $(2,-1,1)\cdot(1,3,1)=2-3+1=0$. The box of the three is flat.
 
-10. There are $100\cdot100\cdot3=30{,}000$ numbers, so it is in $\mathbb R^{30000}$. The difference of the two photographs has 0 in all places but three, and there it has 10. So the distance is $\sqrt{10^2+10^2+10^2}\approx17.3$.
+10. There are $100\cdot100\cdot3=30{,}000$ numbers, so it is in $\mathbb R^{30{,}000}$. The difference of the two photographs has 0 in all places but three, and there it has 10. So the distance is $\sqrt{10^2+10^2+10^2}\approx17.3$.
 :::
 
 ## The notebook of the chapter
@@ -132,7 +136,7 @@ If your shadow is longer than your pencil, you have not found a mistake in the i
 | Sum and multiple | Two giants at one statue | What happens when two arrows act at the same time? |
 | Linear combination and span | Three dials and one sheet | Where can we get to with the arrows that we have? |
 | Dependent vectors | The yellow lamp | Which arrow can we do without? |
-| Dot product | The shadow of a rope on a lane | How much do two arrows agree? |
+| Dot product | The shadow of a rope on a lane | How far does one arrow go along another? |
 | Line and plane | An arrow with a clock, a sheet with a pencil | How does one write down a thing that has no end? |
 | Cross product | The screw in the table leg | Which arrow stands upright on two others? |
 | $\mathbb R^n$ | A sheet with a hundred numbers | What is left of all this when nobody can draw it? |
@@ -146,7 +150,7 @@ If your shadow is longer than your pencil, you have not found a mistake in the i
 |     A hen, and one more hen.
 |
 | And now the river carries one,
-|     And one is at the door,
+|     And one has turned the door,
 | One pulls the cart, one is a list
 |     A hundred long, or more.
 |
@@ -155,7 +159,7 @@ If your shadow is longer than your pencil, you have not found a mistake in the i
 | How far they reach, and which of them
 |     May well be left behind.
 |
-| The dot will tell how they agree,
+| The dot tells how the shadow falls,
 |     The cross will stand upright.
 | And still there are eleven hens.
 |     We counted them last night.
@@ -167,7 +171,7 @@ In the evening Alice took three of the arrow $\mathbf u=(2,1)$ and two of the ar
 
 Oliver tried one and one, two and two, and three and three. Professor Abel looked up from his book. "Sometimes," he said. "Sometimes in many ways. And sometimes there is no way at all."
 
-They had met all three cases already. In the crooked net each point has one recipe. The orange on the first card had many, because one lamp was not needed. And violet had none while the cat was asleep.
+They had met all three cases already. In the crooked net each point has one recipe. With two different recipes for the same point, some multiple of $\mathbf u$ would be equal to some multiple of $\mathbf v$, and these two arrows are not parallel. The orange on the first card had many, because one lamp was not needed. And violet had none while the cat was asleep.
 
 ![Figure 4. One recipe, many recipes, or none.](figs/04-en.svg)
 

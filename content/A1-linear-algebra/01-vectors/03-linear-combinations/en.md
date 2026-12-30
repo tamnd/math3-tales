@@ -3,7 +3,7 @@ title: The Cat on the Blue Lamp
 form: 2
 ---
 
-Alice owned forty-one jars of paint, and none of them had the colour of the sky last evening. She had tried to mix it. The result looked like soup. So on the next night, when Professor Abel said that he could make this colour with three lamps and no paint at all, she was the first on the stairs to the attic.
+Alice owned forty-one jars of paint, but not one of them held the colour of last evening's sky. She had tried to mix it. The result looked like soup. So on the next night, when Professor Abel said that he could make this colour with three lamps and no paint at all, she was the first on the stairs to the attic.
 
 The attic was the darkest room in the house. On a table stood a red lamp, a green lamp and a blue lamp, and all three shone on the same white sheet. Each lamp had a dial with the marks 0 to 10. At 0 the lamp was dark. At 10 it gave its full light, and at 5 it gave half of that. "How many colours are there in three lamps?" asked the professor.
 
@@ -17,7 +17,7 @@ Light is easy to write down as a list. The first entry says how much red light r
 
 $$\mathbf r=(1,0,0),\qquad \mathbf g=(0,1,0),\qquad \mathbf b=(0,0,1)$$
 
-To turn a dial is to multiply its lamp by a number. To let all lamps shine on one sheet is to add. Alice turned the red dial to 7, the green dial to 3 and the blue dial to 9, and there was the sky last evening:
+To turn a dial is to multiply its lamp by a number. To let all lamps shine on one sheet is to add. Alice turned the red dial to 7, the green dial to 3 and the blue dial to 9, and there was last evening's sky:
 
 $$7\mathbf r+3\mathbf g+9\mathbf b=(7,\ 3,\ 9)$$
 
@@ -71,9 +71,9 @@ The third entry is always 0. None of the three lamps has any blue, so no recipe 
 
 ![Figure 3. The cat lies on the blue lamp. The yellow lamp takes its place, but the blue entry of each mixture stays 0.](figs/03-en.svg)
 
-It was even worse, for the yellow lamp brought nothing new at all. It is itself a mixture of the other two: $\mathbf y=\mathbf r+\mathbf g$. So the red lamp and the green lamp can do alone whatever the three can do together. For example, $6\mathbf r+0\mathbf g+4\mathbf y$ and $10\mathbf r+4\mathbf g$ are two recipes for the same orange, $(10,4,0)$.
+It was even worse, for the yellow lamp brought nothing new at all. It is itself a mixture of the other two: $\mathbf y=\mathbf r+\mathbf g$. If the dials had no end, the red lamp and the green lamp could do alone whatever the three can do together. With dials that stop at 10, yellow still brings no new colour. It only makes an old one brighter: $10\mathbf r+10\mathbf y=(20,10,0)$, and red alone cannot give 20. For example, $6\mathbf r+0\mathbf g+4\mathbf y$ and $10\mathbf r+4\mathbf g$ are two recipes for the same orange, $(10,4,0)$.
 
-If one vector of a group is a linear combination of the others, the group is **linearly dependent**. One of the vectors can then go home, and we lose no mixture. If no vector is a combination of the others, the group is **linearly independent**, and each vector is needed. Red, green and blue are independent, because each of them has a light that the other two do not have.
+If one vector of a group is a linear combination of the others, the group is **linearly dependent**. The vector that is a mixture of the others can then go home, and no mixture is lost. But it must be the right one. In the group red, green, yellow and blue, yellow may go. If blue went, violet would go with it. If no vector is a combination of the others, the group is **linearly independent**, and each vector is needed. Red, green and blue are independent. Every mixture of red and green has 0 in the third place, so it is never blue, and the other two cases go in the same way.
 
 ![Figure 4. Three vectors in space. Yellow lies in the plane of red and green, and blue points out of it.](figs/04-en.svg)
 
@@ -81,7 +81,7 @@ Figure 4 shows the same thing with arrows. All mixtures of red and green lie in 
 
 ## Two arrows on paper
 
-The attic now smelled of warm cat, so they went on at the kitchen table. Alice drew two arrows on squared paper, $\mathbf u=(2,1)$ and $\mathbf v=(1,3)$. Can we come to any place on the paper if we use only these two directions? Oliver chose a place, $(8,9)$, because it looked difficult.
+The attic now smelled of warm cat, so they went on at the kitchen table. Alice drew two arrows on squared paper, $\mathbf u=(2,1)$ and $\mathbf v=(1,3)$. Can we come to any place on the paper if we walk only along these two, forwards or backwards? Oliver chose a place, $(8,9)$, because it looked difficult.
 
 Alice drew the net of Figure 5 and counted. From the origin it was 3 steps of the first arrow and then 2 steps of the second:
 
@@ -89,11 +89,11 @@ $$3\mathbf u+2\mathbf v=(6,3)+(2,6)=(8,9)$$
 
 ![Figure 5. The two arrows make a leaning net over the paper. Three steps of u and two steps of v lead to (8, 9).](figs/05-en.svg)
 
-It was not luck that this place could be reached. Start at any place on the paper and walk along the direction of $\mathbf v$, forwards or backwards. The line through $\mathbf u$ has a different direction, so somewhere you must cross it. The way from the origin to this crossing is a multiple of $\mathbf u$. The rest of the way is a multiple of $\mathbf v$. This works for all places, and so two arrows are enough for the whole sheet. How one finds the two weights by calculation is a question for the next chapter.
+Two arrows are called **parallel** if they lie on one line or on two parallel lines, no matter whether they point the same way or opposite ways. The arrows $\mathbf u$ and $\mathbf v$ are not parallel, and so it was not luck that this place could be reached. Start at any place on the paper and walk along the direction of $\mathbf v$, forwards or backwards. The line through $\mathbf u$ is not parallel to your way, so somewhere you must cross it. From $(8,9)$ in Figure 5 you go two steps back and cross it at $(6,3)$. The way from the origin to this crossing is a multiple of $\mathbf u$. The rest of the way is a multiple of $\mathbf v$. This works for all places, and so two arrows are enough for the whole sheet. How one finds the two weights by calculation is a question for the next chapter.
 
 Arrows allow more than lamps do. A weight may be negative, and then we walk backwards. A lamp that gives $-2$ marks of red light has not been built.
 
-But the reason had a condition in it: the two directions must be different. Oliver took $(1,2)$ and $(2,4)$. The second is only twice the first, so each mixture $x\,(1,2)+y\,(2,4)$ is equal to $(x+2y)\,(1,2)$. We walk up and down one line, and the rest of the sheet stays empty.
+But the reason had a condition in it: the two arrows must not be parallel. Oliver took $(1,2)$ and $(2,4)$. The second is only twice the first, so $y$ steps of it are $2y$ steps of the first, and each mixture $x\,(1,2)+y\,(2,4)$ is equal to $(x+2y)\,(1,2)$. We walk up and down one line, and the rest of the sheet stays empty.
 
 ![Figure 6. Two arrows on one line reach only that line. The place (4, 3) cannot be reached.](figs/06-en.svg)
 
@@ -106,11 +106,11 @@ The set of all linear combinations of some vectors, with all possible weights, i
 | Only the zero vector | One point, $\mathbf 0$ |
 | One arrow that is not $\mathbf 0$ | The line through $\mathbf 0$ along this arrow |
 | Two arrows on one line through $\mathbf 0$ | The same line, and nothing more |
-| Two arrows in different directions | The whole plane through $\mathbf 0$ and both arrows |
+| Two arrows that are not parallel | The whole plane through $\mathbf 0$ and both arrows |
 | A third arrow in this plane, like yellow | The same plane |
 | A third arrow out of this plane, like blue | The whole space $\mathbb R^3$ |
 
-The zero vector is in every span, because all weights may be 0. A line that does not go through the origin is therefore not a span of anything. The last row is true for the same reason as before. From any place in space we walk along the third arrow until we meet the plane, and in the plane two arrows are enough.
+The zero vector is in every span, because all weights may be 0. A line that does not go through the origin is therefore not a span of anything. The last row is true for the same reason as before. Start at any place in space and walk along the direction of the third arrow, forwards or backwards. It is not parallel to the plane, so somewhere you must meet the plane, and in the plane two arrows are enough.
 
 So the number of vectors alone does not tell us how far we can get. We must ask of each new vector whether the old ones could make it already.
 
@@ -143,13 +143,13 @@ At bedtime Euclid was still asleep on the blue lamp. Alice wrote her poem beside
 | However long, however strong,
 |     It brings you nothing new.
 |
-| So when you count the lamps you own,
-|     Put out, to count them right,
-| A lamp whose colour can be shown
-|     By mixing others' light.
+| So if a lamp can only show
+|     What others showed before,
+| You may just leave it there and go:
+|     It opens no new door.
 :::
 
-From the attic window they could see down into the lane. An apple cart stood there with one wheel in a rut, and the owner, his horse and a man with a dog pulled at it in three directions. Alice could add their three arrows now. But she wanted to know something else. How much of each pull goes along the road, where the cart has to go?
+From the attic window they could see down into the lane. An apple cart stood there with one wheel in a rut. The owner pulled at it, his horse pulled at it, and they did not pull in the same direction. Alice could add their two arrows now. But she wanted to know something else. How much of each pull goes along the road, where the cart has to go?
 
 ## The mathematical secret
 
@@ -163,7 +163,7 @@ From the attic window they could see down into the lane. An apple cart stood the
 >
 > In $\mathbb R^2$, two vectors span the whole plane exactly when neither is a multiple of the other.
 
-The small numbers under the letters only count: $\mathbf v_1$ is the first vector and $c_1$ is its weight. The letter $k$ says how many vectors there are, and the dots stand for those between the second and the last. For the lamps, $k$ is 3.
+The small numbers under the letters only count: $\mathbf v_1$ is the first vector and $c_1$ is its weight. The letter $k$ says how many vectors there are, and the dots stand for those between the second and the last. For the lamps, $k$ is 3. The vector $\mathbf 0$ counts as dependent even when it is alone, because nothing is lost when it goes: with no arrow at all we still stand at $\mathbf 0$.
 
 ## Alice's notebook
 
@@ -173,7 +173,7 @@ The small numbers under the letters only count: $\mathbf v_1$ is the first vecto
 | Weight | The number at the dial | Say how much of each we take |
 | Span | The leaning net over the paper | Know all the places that we can reach |
 | Dependent | Yellow is red and green | Find a vector that we do not need |
-| Independent | Each lamp has a light of its own | Know that no vector is wasted |
+| Independent | Red, green, blue: no two of them make the third | Know that no vector is wasted |
 
 ## Think about it
 

@@ -29,10 +29,10 @@ But the statue did not slide. Boris pulled to the east, as he had always done. M
 | And since the two were just as strong,
 |     The statue did not go.
 |
-| So if you have a friend to help
-|     And something big to shift,
-| First find out which way he will pull,
-|     Then thank him for the gift.
+| So if you have a thing to move
+|     And call a friend along,
+| First ask him which way he will pull.
+|     Then you can both be strong.
 :::
 
 "They are not lazy," said Oliver, "so where has all that strength gone?"
@@ -53,13 +53,13 @@ $$\mathbf a+\mathbf b=(3+1,\ 1+2)=(4,\ 3)$$
 
 She drew $\mathbf a$ first, and then she drew $\mathbf b$ from the tip of $\mathbf a$. An arrow may start anywhere, so this was allowed. The two together end at $(4,3)$. Then she tried it the other way round, with $\mathbf b$ first and $\mathbf a$ after it. She came to the same end, because $3+1$ and $1+3$ are the same number.
 
-![Figure 2. Two ways round, and one end. The sum is the diagonal of the parallelogram.](figs/02-en.svg)
+![Figure 2. Two ways round, and one end. The sum goes straight across.](figs/02-en.svg)
 
-The two ways enclose a parallelogram, and the sum is the diagonal that starts where both arrows start. The boat of yesterday had done just this. The river gave $(1,0)$, the oars gave $(0,2)$, and the boat went along the diagonal $(1,2)$.
+The two ways enclose a figure with four sides, in which opposite sides are parallel. It is called a **parallelogram**. A line from one corner to the opposite corner is a **diagonal**, and the sum is the diagonal from the corner where both arrows start. The boat of yesterday had done just this. The river gave $(1,0)$, the oars gave $(0,2)$, and the boat went along the diagonal $(1,2)$.
 
 ## How much are 1,000 and 1,000?
 
-Professor Abel asked the giants to begin again, this time both to the east. The statue moved at once. Then he asked Magnus to walk slowly round to the north with his rope, while Boris stayed where he was, and Alice wrote down what the two arrows gave.
+Professor Abel asked the giants to begin again, this time both to the east. The statue moved at once. The pigeon opened one eye and shut it again. Then the professor asked Magnus to walk slowly round to the north with his rope, while Boris stayed where he was, and Alice wrote down what the two arrows gave.
 
 | Angle between the ropes | Boris | Magnus | Sum | Length of the sum | Does the statue slide? |
 |---:|---|---|---|---:|---|
@@ -68,6 +68,8 @@ Professor Abel asked the giants to begin again, this time both to the east. The 
 | 90° | $(1000,0)$ | $(0,1000)$ | $(1000,1000)$ | 1,414 | no |
 | 120° | $(1000,0)$ | $(-500,866)$ | $(500,866)$ | 1,000 | no |
 | 180° | $(1000,0)$ | $(-1000,0)$ | $(0,0)$ | 0 | no |
+
+The numbers 500 and 866 can be measured on a drawing where 1 centimetre stands for 100 newtons. At 60° the tip of Magnus's arrow lies 5 centimetres to the right and about 8.66 centimetres up. The arrow is one side of a triangle with three equal sides of 1,000, and its height falls on the middle of the base. So we have 500 to the right and $\sqrt{1000^2-500^2}\approx866$ up.
 
 The length comes from the rule of Pythagoras, as before. At a right angle, for example, it is $\sqrt{1000^2+1000^2}\approx1414$.
 
@@ -83,21 +85,21 @@ $$2\mathbf a=(6,2),\qquad \tfrac12\mathbf a=(1.5,\ 0.5),\qquad -\mathbf a=(-3,-1
 
 ![Figure 4. Multiples of one arrow. All of them lie on the dashed line, and some are drawn a little beside it so that we can see them. The minus sign turns the arrow round.](figs/04-en.svg)
 
-The number in front is a **scalar**, because it changes the scale of the arrow. With $2$ the arrow becomes twice as long. With $\tfrac12$ it becomes half as long. With a negative number it also turns to the opposite direction, and with $-1$ it only turns. With $0$ nothing is left but $\mathbf 0$, the only vector that has the length 0 and no direction.
+The number in front is a **scalar**, because it changes the scale of the arrow. With $2$ the arrow becomes twice as long. With $\tfrac12$ it becomes half as long. With a negative number it also turns to the opposite direction, and with $-1$ it only turns. With $0$ nothing is left but $\mathbf 0$. It is the only vector whose length is 0, and the only one without a direction.
 
 The professor knew the zero vector well. Every Sunday he walked ten kilometres round the village and came back to his own front door. If one adds all the moves of this walk, the sum is $\mathbf 0$. His feet did not agree, for a sum of moves tells us only where the walk ends, and not how long it was.
 
 ## The missing rope
 
-The statue was still not in its place. The drier corner of the square was more to the north, and Alice measured the direction. The sum of the ropes, she said, must be $\mathbf w=(4,3)$, where 1 stands for 400 newtons. Boris had taken off his jacket and was already pulling with $\mathbf a=(3,1)$. What was left for Magnus?
+The statue was still not in its place. The drier corner of the square was more to the north, and Alice measured the direction. The sum of the ropes, she said, must be $\mathbf w=(5,3)$, where 1 stands for 300 newtons. Boris had taken off his jacket and was already pulling with $\mathbf a=(3,1)$. What was left for Magnus?
 
 We look for the arrow that brings us from $\mathbf a$ to $\mathbf w$. It is the **difference** $\mathbf w-\mathbf a$, and we find it entry by entry:
 
-$$\mathbf w-\mathbf a=(4-3,\ 3-1)=(1,\ 2)$$
+$$\mathbf w-\mathbf a=(5-3,\ 3-1)=(2,\ 2)$$
 
 ![Figure 5. The difference is the missing arrow. It starts at the tip of a and ends at the tip of w.](figs/05-en.svg)
 
-This is once more the tip minus the tail. We can check it with a sum: $(3,1)+(1,2)=(4,3)$. So nobody has to guess the second rope if the goal and the first rope are known. The sum $(4,3)$ has the length $\sqrt{4^2+3^2}=5$, which is 2,000 newtons. That was more than the 1,700 on the card. The statue slid to its new place, and the pigeon woke up and complained.
+This is once more the tip minus the tail. We can check it with a sum: $(3,1)+(2,2)=(5,3)$. So nobody has to guess the second rope if the goal and the first rope are known. Is it strong enough? The sum has the length $\sqrt{5^2+3^2}\approx5.83$, which is about 1,749 newtons and more than the 1,700 on the card. For this Boris needs $\sqrt{10}$ times 300, or about 949 newtons, and Magnus $\sqrt8$ times 300, or about 849. Neither of them had to pull harder than before. The statue slid to its new place, and now the pigeon opened both eyes and complained.
 
 ## The rules that nobody has to learn
 
@@ -112,7 +114,7 @@ Oliver was afraid that arrows would bring a new set of rules with them. They bri
 | $(c+d)\mathbf u=c\mathbf u+d\mathbf u$ | Two of an arrow and three of it are five of it |
 | $c(d\mathbf u)=(cd)\mathbf u$ and $1\mathbf u=\mathbf u$ | Twice three times an arrow is six times the arrow |
 
-The reason is the same in every line. An entry is a number, and numbers have obeyed these rules since we first met them. Look at the first entries alone, and each line of the table is a rule for numbers. The same is true for the second entries.
+Take the fourth line with $c=2$ and with the arrows $(3,1)$ and $(1,2)$. The stretched sum is $2\,(4,3)=(8,6)$, and the stretched parts give $(6,2)+(2,4)=(8,6)$ as well. The reason is the same in every line. An entry is a number, and numbers have obeyed these rules since we first met them. Look at the first entries alone, and each line of the table is a rule for numbers. The same is true for the second entries.
 
 Two things are not in the table. We cannot add a list of two numbers and a list of three, such as $(1,2)$ and $(1,2,2)$, because the last number has no partner. And there is no rule here that multiplies one arrow by another. Tale 1.4 will find something to do with two arrows, and its result is not an arrow.
 
@@ -142,18 +144,18 @@ In the evening the giants sat on the empty base and shared a pie. Alice sat betw
 |
 | To double it, just take it twice.
 |     A minus turns it round.
-| Go out and then come home again,
-|     And nothing's what you've found.
+| Go out and back the way you came:
+|     You stand on your old ground.
 |
 | What rope is missing from the sum?
 |     You need not guess, my friend:
 | It starts just where the first one stops
 |     And goes where you must end.
 |
-| Two strong ones may make twice the pull,
-|     Or nothing, or between.
+| Two giants may have twice the pull,
+|     Or nothing. Which is true?
 | The angle of the ropes decides
-|     How much of them is seen.
+|     How much the two can do.
 :::
 
 On the way home she looked at the evening sky and thought about paint. An arrow can be stretched by a number, and stretched arrows can be added. Suppose that somebody has only three arrows, and may stretch and add them as much as they like. Where can they get to? The professor said that he had three lamps in a box, and that they would answer this question in the dark.
@@ -172,7 +174,7 @@ On the way home she looked at the evening sky and thought about paint. An arrow 
 >
 > In $\mathbb R^3$ the third entries follow the same rule. For all vectors of the same size, the rules in the table above are true.
 
-The single bars in $|c|$ mean the size of the number without its sign, so $|-2|=2$. The double bars in $\|\mathbf u\|$ mean the length of the arrow. The line with both says that $-2\mathbf u$ is twice as long as $\mathbf u$, although it points the other way.
+The single bars in $|c|$ mean the size of the number without its sign, so $|-2|=2$. The double bars in $\|\mathbf u\|$ mean the length of the arrow. The line with both says that $-2\mathbf u$ is twice as long as $\mathbf u$, although it points the other way. In general each entry of $c\mathbf u$ is $c$ times as large, so each square is $c^2$ times as large, and the root of $c^2$ is $|c|$.
 
 ## Alice's notebook
 

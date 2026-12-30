@@ -17,7 +17,7 @@ Nhưng bức tượng không trượt. Boris kéo sang phía đông, vì xưa na
 | Boris cầm dây kéo,
 | Mặt đỏ tựa than hồng.
 | Magnus kéo ngược lại,
-| Tượng đứng im như không.
+| Tượng có nhích gì không?
 |
 | Kéo qua bữa ăn sáng,
 | Kéo lấn bữa ăn trưa.
@@ -26,20 +26,20 @@ Nhưng bức tượng không trượt. Boris kéo sang phía đông, vì xưa na
 |
 | "Tôi khỏe bằng anh đấy!"
 | "Thì anh khỏe bằng tôi!"
-| Vì hai bên ngang sức
+| Ngang sức mà ngược hướng
 | Nên tượng đứng yên thôi.
 |
-| Khi có vật nặng quá
-| Phải nhờ bạn kéo cùng,
-| Hỏi bạn kéo về đâu
-| Rồi hãy đem sức dùng.
+| Có bạn sang kéo giúp,
+| Đừng vội nói cảm ơn.
+| Hỏi bạn kéo phía nào,
+| Kẻo hai mà chẳng hơn.
 :::
 
 "Hai chú ấy có lười đâu," Oliver nói, "vậy bao nhiêu sức biến đi đâu hết?"
 
 ## Đông cộng với đông
 
-Lực kéo vừa có độ lớn vừa có hướng. Vậy lực kéo là một vector: một mũi tên, và cũng viết được thành một danh sách những con số. Như hôm ở bờ sông, thành phần thứ nhất cho biết phần về phía đông, thành phần thứ hai cho biết phần về phía bắc. Boris kéo $(1000;0)$. Magnus kéo $(-1000;0)$, vì tây ngược với đông.
+Lực kéo vừa có độ lớn vừa có hướng. Vậy lực kéo là một vector: một mũi tên, và cũng viết được thành một bộ số. Như hôm ở bờ sông, thành phần thứ nhất cho biết kéo sang đông bao nhiêu, thành phần thứ hai cho biết kéo lên bắc bao nhiêu. Boris kéo $(1000;0)$. Magnus kéo $(-1000;0)$, vì tây ngược với đông.
 
 Muốn **cộng** hai vector, ta cộng hai thành phần thứ nhất với nhau, rồi cộng hai thành phần thứ hai với nhau. Làm như vậy vì phần kéo sang đông của sợi dây này chỉ góp được với phần kéo sang đông của sợi dây kia. Kéo sang đông thì không bao giờ biến thành kéo lên bắc. Với hai người khổng lồ, ta có:
 
@@ -53,13 +53,13 @@ $$\mathbf a+\mathbf b=(3+1;\ 1+2)=(4;\ 3)$$
 
 Cô vẽ $\mathbf a$ trước, rồi vẽ $\mathbf b$ bắt đầu từ ngọn của $\mathbf a$. Mũi tên muốn bắt đầu từ đâu cũng được, nên làm thế không sai. Đi hết hai mũi tên thì đến $(4;3)$. Sau đó cô làm ngược lại, vẽ $\mathbf b$ trước rồi mới đến $\mathbf a$. Cô vẫn đến đúng chỗ ấy, vì $3+1$ và $1+3$ là cùng một số.
 
-![Hình 2. Hai lối đi, một nơi đến. Tổng là đường chéo của hình bình hành.](figs/02-vi.svg)
+![Hình 2. Hai lối đi, một nơi đến. Tổng đi thẳng một mạch đến đó.](figs/02-vi.svg)
 
-Hai lối đi ấy vây thành một hình bình hành, và tổng là đường chéo xuất phát từ gốc chung của hai mũi tên. Sách giáo khoa gọi đây là **quy tắc hình bình hành**. Con thuyền hôm qua đã đi đúng như thế. Dòng sông cho $(1;0)$, mái chèo cho $(0;2)$, và thuyền đi theo đường chéo $(1;2)$.
+Hai lối đi ấy vây thành một hình có bốn cạnh, các cạnh đối diện song song với nhau. Đó là **hình bình hành**. Đoạn thẳng nối hai góc đối diện gọi là **đường chéo**, và tổng là đường chéo xuất phát từ gốc chung của hai mũi tên. Sách giáo khoa gọi đây là **quy tắc hình bình hành**. Con thuyền hôm qua đã đi đúng như thế. Dòng sông cho $(1;0)$, mái chèo cho $(0;2)$, và thuyền đi theo đường chéo $(1;2)$.
 
 ## 1000 với 1000 là bao nhiêu?
 
-Giáo sư Abel bảo hai người khổng lồ làm lại từ đầu, lần này cả hai cùng kéo sang phía đông. Bức tượng trượt đi ngay. Sau đó Boris đứng nguyên chỗ cũ, còn Magnus cầm dây đi vòng dần lên phía bắc. Alice ghi lại xem hai mũi tên cộng lại được gì.
+Giáo sư Abel bảo hai người khổng lồ làm lại từ đầu, lần này cả hai cùng kéo sang phía đông. Bức tượng trượt đi ngay. Con bồ câu mở một mắt rồi nhắm lại. Sau đó Boris đứng nguyên chỗ cũ, còn Magnus cầm dây đi vòng dần lên phía bắc. Alice ghi lại xem hai mũi tên cộng lại được gì.
 
 | Góc giữa hai sợi dây | Boris | Magnus | Tổng | Độ dài của tổng | Tượng có trượt không? |
 |---:|---|---|---|---:|---|
@@ -69,13 +69,15 @@ Giáo sư Abel bảo hai người khổng lồ làm lại từ đầu, lần nà
 | 120° | $(1000;0)$ | $(-500;866)$ | $(500;866)$ | 1000 | không |
 | 180° | $(1000;0)$ | $(-1000;0)$ | $(0;0)$ | 0 | không |
 
+Hai số 500 và 866 có thể đo trên một hình vẽ mà mỗi xentimét ứng với 100 niutơn. Ở góc 60°, ngọn mũi tên của Magnus nằm lệch sang phải 5 xentimét và cao khoảng 8,66 xentimét. Mũi tên ấy là một cạnh của tam giác đều có cạnh 1000, mà đường cao của tam giác đều thì rơi đúng giữa đáy. Vậy sang phải là 500, lên cao là $\sqrt{1000^2-500^2}\approx866$.
+
 Độ dài vẫn tính theo định lý Pythagoras. Chẳng hạn khi hai dây vuông góc, độ dài là $\sqrt{1000^2+1000^2}\approx1414$.
 
 ![Hình 3. Vẫn hai lực ấy, đặt ở năm góc khác nhau. Mũi tên dày là tổng.](figs/03-vi.svg)
 
 Vậy con số 2000 của Oliver chỉ đúng trong một trường hợp, là khi hai sợi dây cùng hướng. Trong mọi trường hợp khác, độ dài của tổng nhỏ hơn tổng hai độ dài. Hình 2 cho thấy vì sao. Đi hết $\mathbf a$ rồi đi tiếp $\mathbf b$ là đi một đường gấp khúc. Tổng thì đi thẳng đến cùng nơi ấy, mà đường thẳng bao giờ cũng ngắn hơn đường gấp khúc. Ở góc 120°, ba mũi tên dài bằng nhau, và hai người khổng lồ kéo chỉ bằng đúng một người. Magnus nghĩ về chuyện này khá lâu. Rồi anh xin phép về nhà.
 
-## Vẫn mũi tên ấy, nhưng nhiều hơn
+## Một mũi tên, lấy mấy lần
 
 Nếu cả hai lực kéo đều là mũi tên $\mathbf a=(3;1)$ thì tổng là $(3+3;\ 1+1)=(6;2)$. Ta viết tổng này là $2\mathbf a$. Nói chung, muốn **nhân** một vector với một số, ta nhân từng thành phần với số đó. Mũi tên mới vẫn nằm trên đường thẳng cũ. Có khi mũi tên dài ra, có khi ngắn lại, có khi quay về hướng ngược lại:
 
@@ -83,21 +85,21 @@ $$2\mathbf a=(6;2),\qquad \tfrac12\mathbf a=(1{,}5;\ 0{,}5),\qquad -\mathbf a=(-
 
 ![Hình 4. Các bội của một mũi tên đều nằm trên đường đứt nét. Vài mũi tên được vẽ lệch ra một chút cho dễ nhìn. Dấu trừ quay mũi tên về hướng ngược lại.](figs/04-vi.svg)
 
-Con số đứng trước gọi là **vô hướng**, vì tự con số không có hướng, chỉ kéo giãn hay thu ngắn mũi tên. Nhân với $2$ thì mũi tên dài gấp đôi. Nhân với $\tfrac12$ thì còn một nửa. Nhân với một số âm thì mũi tên còn quay ngược hướng, riêng với $-1$ thì mũi tên chỉ quay chứ không đổi độ dài. Nhân với $0$ thì chỉ còn $\mathbf 0$, vector duy nhất có độ dài bằng 0 và không có hướng xác định.
+Con số đứng trước gọi là **vô hướng**, vì bản thân con số chẳng có hướng, chỉ kéo giãn hay thu ngắn mũi tên. Nhân với $2$ thì mũi tên dài gấp đôi. Nhân với $\tfrac12$ thì còn một nửa. Nhân với một số âm thì mũi tên còn quay ngược hướng, riêng với $-1$ thì mũi tên chỉ quay chứ không đổi độ dài. Nhân với $0$ thì chỉ còn $\mathbf 0$. Đó là vector duy nhất có độ dài bằng 0, và cũng là vector duy nhất không có hướng xác định.
 
 Giáo sư Abel quen vector $\mathbf 0$ từ lâu. Chủ nhật nào ông cũng đi bộ mười kilômét quanh làng rồi về đúng cửa nhà mình. Cộng tất cả các bước dời trong chuyến đi ấy lại thì được $\mathbf 0$. Hai bàn chân ông không đồng ý, vì tổng các bước dời chỉ cho biết chuyến đi kết thúc ở đâu, chứ không cho biết ông đã đi bao xa.
 
 ## Sợi dây còn thiếu
 
-Bức tượng vẫn chưa đến nơi. Góc khô ráo của quảng trường nằm chếch lên phía bắc, và Alice đã đo hướng đến đó. Cô bảo tổng hai lực phải là $\mathbf w=(4;3)$, với 1 ứng với 400 niutơn. Boris đã cởi áo khoác và đang kéo $\mathbf a=(3;1)$. Vậy phần Magnus là bao nhiêu?
+Bức tượng vẫn chưa đến nơi. Góc khô ráo của quảng trường nằm chếch lên phía bắc, và Alice đã đo hướng đến đó. Cô bảo tổng hai lực phải là $\mathbf w=(5;3)$, trong đó 1 ứng với 300 niutơn. Boris đã cởi áo khoác và đang kéo $\mathbf a=(3;1)$. Vậy phần Magnus là bao nhiêu?
 
 Ta cần mũi tên đưa ta từ $\mathbf a$ đến $\mathbf w$. Đó là **hiệu** $\mathbf w-\mathbf a$, và ta tính theo từng thành phần:
 
-$$\mathbf w-\mathbf a=(4-3;\ 3-1)=(1;\ 2)$$
+$$\mathbf w-\mathbf a=(5-3;\ 3-1)=(2;\ 2)$$
 
 ![Hình 5. Hiệu là mũi tên còn thiếu, bắt đầu ở ngọn của a và kết thúc ở ngọn của w.](figs/05-vi.svg)
 
-Đây lại là phép lấy ngọn trừ gốc. Thử lại bằng phép cộng: $(3;1)+(1;2)=(4;3)$. Vậy khi đã biết đích và sợi dây thứ nhất, ta không phải đoán sợi dây thứ hai. Tổng $(4;3)$ có độ dài $\sqrt{4^2+3^2}=5$, tức là 2000 niutơn, lớn hơn con số 1700 trên tấm biển. Bức tượng trượt về chỗ mới, còn con bồ câu tỉnh dậy, phàn nàn ầm ĩ.
+Đây lại là phép lấy ngọn trừ gốc. Thử lại bằng phép cộng: $(3;1)+(2;2)=(5;3)$. Vậy khi đã biết đích và sợi dây thứ nhất, ta không phải đoán sợi dây thứ hai. Kéo thế đã đủ mạnh chưa? Tổng có độ dài $\sqrt{5^2+3^2}\approx5{,}83$, tức là khoảng 1749 niutơn, lớn hơn con số 1700 trên tấm biển. Để được như vậy, Boris cần $\sqrt{10}$ lần 300, tức khoảng 949 niutơn, còn Magnus cần $\sqrt8$ lần 300, tức khoảng 849 niutơn. Không ai phải kéo mạnh hơn lúc trước. Bức tượng trượt về chỗ mới, và lần này con bồ câu mở cả hai mắt, phàn nàn ầm ĩ.
 
 ## Những quy tắc không ai phải học lại
 
@@ -112,9 +114,9 @@ Oliver lo rằng có mũi tên thì lại phải học một loạt quy tắc m�
 | $(c+d)\mathbf u=c\mathbf u+d\mathbf u$ | Hai lần rồi thêm ba lần là năm lần |
 | $c(d\mathbf u)=(cd)\mathbf u$ và $1\mathbf u=\mathbf u$ | Gấp ba rồi gấp đôi là gấp sáu |
 
-Dòng nào cũng đúng vì cùng một lý do. Mỗi thành phần là một con số, mà các con số thì đã theo những quy tắc này từ ngày ta mới học tính. Nếu chỉ nhìn thành phần thứ nhất thì mỗi dòng trong bảng là một quy tắc của phép tính với số. Với thành phần thứ hai cũng vậy.
+Thử hàng thứ tư với $c=2$ và hai mũi tên $(3;1)$, $(1;2)$. Kéo giãn tổng thì được $2\,(4;3)=(8;6)$, còn kéo giãn từng phần rồi cộng thì được $(6;2)+(2;4)=(8;6)$, vẫn thế. Hàng nào cũng đúng vì cùng một lý do. Mỗi thành phần là một con số, mà các con số thì đã theo những quy tắc này từ ngày ta mới học tính. Nếu chỉ nhìn thành phần thứ nhất thì mỗi hàng trong bảng là một quy tắc của phép tính với số. Với thành phần thứ hai cũng vậy.
 
-Có hai điều không nằm trong bảng. Ta không cộng được một danh sách hai số với một danh sách ba số, chẳng hạn $(1;2)$ với $(1;2;2)$, vì số cuối cùng không có số nào để cộng cùng. Bảng cũng không có quy tắc nào nhân mũi tên này với mũi tên kia. Đến truyện 1.4 ta sẽ gặp một phép tính cho hai mũi tên, và kết quả của phép tính ấy không phải là mũi tên.
+Có hai điều không nằm trong bảng. Ta không cộng được một bộ hai số với một bộ ba số, chẳng hạn $(1;2)$ với $(1;2;2)$, vì số cuối lẻ ra, chẳng có bạn mà cộng. Bảng cũng không có quy tắc nào nhân mũi tên này với mũi tên kia. Đến truyện 1.4 ta sẽ gặp một phép tính cho hai mũi tên, và kết quả của phép tính ấy không phải là mũi tên.
 
 Ở đâu có hai thứ cùng tác động lên một vật, ở đó người ta cộng mũi tên:
 
@@ -136,19 +138,19 @@ Buổi tối, hai người khổng lồ ngồi trên cái bệ trống, chia nha
 **Cách cộng hai mũi tên**
 
 | Đông thì cộng với bên đông,
-|     Bắc thì cộng bắc, chớ hòng lẫn nhau.
-| Mũi nào trước, mũi nào sau,
-|     Cuối đường vẫn gặp một đầu mũi tên.
+|     Bắc thì cộng bắc, đừng mong đổi phần.
+| Mũi nào đi trước chẳng cần,
+|     Đi hai lối khác, dừng chân một nhà.
 |
-| Nhân hai, độ lớn gấp lên,
-|     Số âm đứng trước, quay liền về sau.
+| Nhân hai, gấp bội đường xa,
+|     Số âm đứng trước, xoay ra đằng sau.
 | Sợi dây còn thiếu ở đâu?
 |     Đích đem trừ sợi ban đầu là ra.
 |
-| Hai dây cùng một phía xa,
+| Khi chung một hướng, hai nhà
 |     Sức đem gộp lại mới là gấp đôi.
-| Góc càng mở rộng, than ôi,
-|     Tổng càng ngắn lại. Ngược rồi: bằng 0.
+| Góc càng mở rộng, sức vơi,
+|     Ngược nhau thì tượng đứng chơi, khỏi dời.
 :::
 
 Trên đường về, cô ngắm bầu trời chiều và nghĩ đến màu vẽ. Mũi tên nào cũng nhân được với một số, và nhân xong lại cộng được với nhau. Giả sử ta chỉ có ba mũi tên, nhưng muốn nhân, muốn cộng bao nhiêu tùy ý. Ta sẽ đến được những đâu? Giáo sư bảo ông có ba chiếc đèn cất trong hộp, và muốn trả lời câu này thì phải vào chỗ tối.
@@ -167,14 +169,14 @@ Trên đường về, cô ngắm bầu trời chiều và nghĩ đến màu vẽ
 >
 > Trong $\mathbb R^3$, thành phần thứ ba cũng theo đúng cách tính ấy. Với mọi vector có cùng số thành phần, các quy tắc trong bảng ở trên đều đúng.
 
-Hai vạch đơn trong $|c|$ là giá trị tuyệt đối, tức là độ lớn của con số khi bỏ dấu, nên $|-2|=2$. Hai vạch đôi trong $\|\mathbf u\|$ là độ dài của mũi tên. Dòng có cả hai loại vạch nói rằng $-2\mathbf u$ dài gấp đôi $\mathbf u$, dù chỉ về hướng ngược lại.
+Hai vạch đơn trong $|c|$ là giá trị tuyệt đối, tức là độ lớn của con số khi bỏ dấu, nên $|-2|=2$. Hai vạch đôi trong $\|\mathbf u\|$ là độ dài của mũi tên. Công thức có cả hai loại vạch nói rằng $-2\mathbf u$ dài gấp đôi $\mathbf u$, dù chỉ về hướng ngược lại. Nói chung, mỗi thành phần của $c\mathbf u$ gấp $c$ lần, nên mỗi bình phương gấp $c^2$ lần, mà căn của $c^2$ là $|c|$.
 
 ## Sổ tay của Alice
 
 | Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
 | Tổng | Mũi tên này nối tiếp mũi tên kia, hoặc đường chéo của hình bình hành | Gộp hai lực kéo hay hai chuyển động |
-| Độ dài của tổng | Đường thẳng bên cạnh đường gấp khúc | Biết rằng sức mạnh không phải lúc nào cũng cộng lại đủ |
+| Độ dài của tổng | Đường thẳng bên cạnh đường gấp khúc | Nhớ rằng gộp hai sức thường không được trọn cả hai |
 | Tích với một số | Mũi tên dài ngắn khác nhau trên cùng một đường thẳng | Lấy nhiều hơn, ít hơn hay ngược lại |
 | Vector $\mathbf 0$ | Chuyến đi bộ ngày Chủ nhật kết thúc ở cửa nhà | Nói rằng cộng lại không còn gì |
 | Hiệu | Mũi tên từ ngọn của a đến ngọn của w | Tìm phần còn thiếu |
@@ -192,7 +194,7 @@ Hai vạch đơn trong $|c|$ là giá trị tuyệt đối, tức là độ lớ
 
 ## Ghi chú lịch sử
 
-**Con thuyền trong sách của Newton.** Isaac Newton đặt quy tắc hình bình hành ở gần đầu cuốn *Principia*, làm hệ quả thứ nhất của các định luật chuyển động. Theo bản dịch tiếng Anh năm 1729, một vật chịu hai lực cùng lúc sẽ đi hết đường chéo của hình bình hành trong đúng khoảng thời gian đi hết từng cạnh, nếu mỗi lực tác động riêng. Lý do ông đưa ra chính là điều ta đã thấy ở bờ sông. Lực thứ hai đẩy vật chạy dọc theo cạnh bên kia chứ không đẩy vật lại gần cạnh ấy. Vì thế thời gian đến nơi không đổi, chỉ có chỗ đến thay đổi. Cũng vì vậy Oliver mất 50 giây khi có dòng sông, và nếu nước đứng yên thì cậu vẫn mất 50 giây.
+**Con thuyền trong sách của Newton.** Isaac Newton đặt quy tắc hình bình hành ở gần đầu cuốn *Principia*, làm hệ quả thứ nhất của các định luật chuyển động. Trong đó, theo bản dịch tiếng Anh năm 1729, ông nói thế này. Chỉ chịu một lực, vật đi hết một cạnh của hình bình hành trong một khoảng thời gian. Chịu cả hai lực, cũng trong khoảng thời gian ấy, vật đi hết đường chéo. Lý do ông đưa ra chính là điều ta đã thấy ở bờ sông. Lực thứ hai đẩy vật chạy dọc theo cạnh bên kia chứ không đẩy vật lại gần cạnh ấy. Vì thế thời gian đến nơi không đổi, chỉ có chỗ đến thay đổi. Cũng vì vậy Oliver mất 50 giây khi có dòng sông, và nếu nước đứng yên thì cậu vẫn mất 50 giây.
 
 *Nguồn: I. Newton, The Mathematical Principles of Natural Philosophy, bản dịch năm 1729, Axioms or Laws of Motion, Corollary I.*
 

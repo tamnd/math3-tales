@@ -67,7 +67,7 @@ This is a **vector**. The numbers $1$ and $2$ are its **entries**. The letter is
 
 ![Figure 3. One second of the boat, as an arrow and as a list.](figs/03-en.svg)
 
-The arrow and the list say the same thing, but only after people have agreed on two points. The first is the directions and their order. Here they are east and then north, and they are called the **axes**. The second is the unit. Here it is metres in each second. The list may lie in a row, as in the text, or stand in a column, as in Figure 3. After that, each arrow gives one list, and each list gives one arrow. The eye takes the arrow, and a sum takes the list.
+The arrow and the list say the same thing, but only after people have agreed on two points. The first is the directions and their order. Here they are east and then north, and they are called the **axes**. The second is the unit. Here it is metres in each second. The list may lie in a row, as in the text, or stand in a column, as in Figure 3. After that, each arrow gives one list, and each list gives one arrow. We look at the arrow, and we calculate with the list.
 
 Oliver supposed that two numbers were two numbers, whichever of them went in front. He wrote $(2,1)$, and Alice drew it.
 
@@ -79,7 +79,7 @@ Oliver supposed that two numbers were two numbers, whichever of them went in fro
 | $(2,1)$ | 2 m east, 1 m north | 100 s | 200 m east of the oak |
 | $(-1,2)$ | 1 m west, 2 m north | 50 s | 50 m west of the oak |
 
-The second boat is slow across the river and fast along it, and it very nearly goes to sea. In the third one the minus sign means the opposite direction: west instead of east. So two vectors are **equal** only if their first entries are equal and their second entries are equal too.
+The second boat is slow across the river and fast along it, and it very nearly goes to sea. In the third one the minus sign means the opposite direction: west instead of east. For this the river would have to run back, as it does near the sea when the tide comes in. So two vectors are **equal** only if their first entries are equal and their second entries are equal too.
 
 ## An arrow has no address
 
@@ -87,9 +87,9 @@ In the middle of the river the boat did just what it had done at the landing: 1 
 
 ![Figure 5. One vector, drawn at three places. All three arrows are the list (1, 2).](figs/05-en.svg)
 
-A **point** is something else. A point is a place, and a vector is a move from one place to another. To give numbers to places, we must also agree on where to begin. Here we begin at the landing. It is the point $(0,0)$, which is called the **origin**. The oak is then the point $(0,100)$, and nobody can slide it. Points and vectors are both written with two numbers, so one must say which of them is meant.
+A **point** is something else. A point is a place, and a vector is a move from one place to another. To give numbers to places, we must also agree on where to begin. Here we begin at the landing. It is the point $(0,0)$, which is called the **origin**. The oak is then the point $(0,100)$, and nobody can slide it. The unit has changed too: the boat's arrow counted metres in each second, and the numbers of a place are plain metres. Points and vectors are both written with two numbers, so one must say which of them is meant.
 
-How do we find the move from one point to another? In the river there is a red buoy at the point $(20,30)$ and a post at the point $(60,50)$. From $20$ to $60$ there are $40$ metres to the east, and from $30$ to $50$ there are $20$ metres to the north. We take the numbers of the end and subtract the numbers of the start:
+How do we find the move from one point to another? In the river there is a red buoy at the point $(20,30)$ and a post at the point $(60,50)$. From $20$ to $60$ there are $40$ metres to the east, and from $30$ to $50$ there are $20$ metres to the north. We take the numbers of the end, the **tip** of the arrow, and subtract the numbers of the start, its **tail**:
 
 $$(60-20,\ 50-30)=(40,\ 20)$$
 
@@ -105,7 +105,7 @@ $$\|\mathbf v\|=\sqrt{1^2+2^2}=\sqrt5\approx2.24$$
 
 ![Figure 7. The length of the arrow is the long side of a triangle with a right angle.](figs/07-en.svg)
 
-The double bars mean the **length** of the vector. The boat moved at about $2.24$ metres in each second. In $50$ seconds this makes $111.8$ metres, which is the length of the straight path in Figure 1.
+The double bars mean the **length** of the vector, and the sign $\approx$ means "is about". The boat moved at about $2.24$ metres in each second. In $50$ seconds this makes $111.8$ metres, which is the length of the straight path in Figure 1.
 
 A single number such as $2.24$ is called a **scalar**. The warmth of the water is a scalar, for warmth does not point anywhere. The motion of the boat needs a vector.
 
@@ -127,7 +127,7 @@ People who search for something that drifts at sea need two arrows, one for the 
 | A walk in a town | Blocks to the east | Blocks to the north |
 | A push against a cupboard | Strength to the right | Strength to the back |
 
-So where was the boat going? In each second it adds $(1,2)$, and after $t$ seconds it is at the point $(t,2t)$. The landing and the oak have the same first number, $0$. If Oliver wants to come to the oak, the first entry of his boat must be $0$. He must point the boat a little to the west, so that the oars give back each second the metre that the river takes. He will need more than 50 seconds, because the oars then have two things to do.
+So where was the boat going? In each second it adds $(1,2)$. After 10 seconds it is at the point $(10,20)$ and after 50 seconds at $(50,100)$. Whatever number $t$ we choose, after $t$ seconds it is at $(t,2t)$. The landing and the oak have the same first number, $0$. If Oliver wants to come to the oak, the first entry of his boat must be $0$. He must point the boat a little to the west, so that in each second the oars bring back the 1 metre that the river takes away. He will need more than 50 seconds, because the oars then have two things to do.
 
 "If I had known about vectors before," said Oliver, "I should still have two shoes."
 
@@ -143,16 +143,16 @@ In the evening the shoe stood by the fire, and Alice wrote on the first page of 
 **Rules for Boats and Birds**
 
 | Put east in front and north behind,
-| For swapped, they're of another kind.
+| And keep this order well in mind.
 | Put down a minus, and you say:
 | As far, but go the other way.
 | An arrow has no home, no door:
 | Slide it, and it is as before.
 | From here to there? Take here from there,
 | And first from first, to keep it fair.
-| For length, square one and square the other,
-| Then add the first square to its brother,
-| And take the root. And there you are:
+| For length, take both and square each one,
+| And add the squares. When that is done,
+| You take the root. And there you are:
 | You know which way. You know how far.
 :::
 
@@ -188,7 +188,7 @@ The sign $\mathbb R$ stands for the real numbers, which are all the numbers on t
 3. A friend of the professor puts north first and east second, and he writes $(2,1)$ for our boat. Is he wrong?
 
 ::: {.answers}
-**Answers.** 1. No, but he lands nearer to it. The crossing takes 25 seconds, and in this time the river carries him 25 metres to the east. As long as the first entry is not $0$, he misses the tree. 2. They come to two different points, because they started at two different points. The move is the same vector, because both entries are equal. 3. No. He has made another agreement about the axes, and his list is right for it. He must tell us this, or we will draw a boat that lands 200 metres from the oak.
+**Answers.** 1. No, but he lands nearer to it. The crossing takes 25 seconds, and in this time the river carries him 25 metres to the east. As long as the first entry is not $0$, he misses the tree. 2. They come to two different points, because they started at two different points. The move is the same vector, because the two first entries are equal and so are the two second entries. 3. No. He has made another agreement about the axes, and his list is right for it. He must tell us this, or we will draw a boat that lands 200 metres from the oak.
 :::
 
 ## History notes
@@ -197,6 +197,6 @@ The sign $\mathbb R$ stands for the real numbers, which are all the numbers on t
 
 *Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (V)", MacTutor, University of St Andrews.*
 
-**The ducks that did not row.** On 10 January 1992, a container with 28,800 plastic turtles, ducks, beavers and frogs fell into the middle of the Pacific Ocean. In August and September of that year hundreds of them came ashore near Sitka in Alaska, after 2,200 miles, or about 3,500 kilometres. Curtis Ebbesmeyer collected the reports of the people who found them on beaches. A computer model of the ocean currents agreed with these places. The toys had no oars, so they showed only the second of the two motions in this tale, the motion of the water.
+**The ducks that did not row.** On 10 January 1992, a container with 28,800 plastic turtles, ducks, beavers and frogs fell into the middle of the Pacific Ocean. In August and September of that year hundreds of them came ashore near Sitka in Alaska, after 2,200 miles, or about 3,500 kilometres. Curtis Ebbesmeyer collected the reports of the people who found them on beaches. A computer model of the ocean currents agreed with these places. The toys had no oars. They went where the water and the wind took them, and those are two arrows that somebody has to add.
 
 *Source: C. C. Ebbesmeyer, "Beachcombing Science from Bath Toys", Beachcombers' Alert.*

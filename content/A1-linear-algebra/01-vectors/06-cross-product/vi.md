@@ -3,7 +3,7 @@ title: Chiếc đinh vít bí ẩn
 form: 2
 ---
 
-Bốn giờ hai mươi, chú mèo Euclid đang nằm trên bàn trong phòng làm việc của giáo sư thì đứng dậy, vươn vai rồi bỏ đi. Chẳng ai hỏi vì sao. Dưới gầm bàn, giáo sư Abel đang nằm giữ cái chân bàn lung lay. Trên mặt bàn, Oliver quỳ gối, tay cầm tuốc nơ vít. Chân bàn lung lay từ lễ Phục sinh, và một chiếc đinh vít dài xuyên qua mặt bàn, ăn xuống chân.
+Bốn giờ hai mươi, chú mèo Euclid đang nằm trên bàn trong phòng làm việc của giáo sư thì đứng dậy, vươn vai rồi chuyển sang cửa sổ. Chẳng ai hỏi vì sao. Dưới gầm bàn, giáo sư Abel đang nằm giữ cái chân bàn lung lay. Trên mặt bàn, Oliver quỳ gối, tay cầm tuốc nơ vít. Chân bàn lung lay từ lễ Phục sinh, và một chiếc đinh vít dài xuyên qua mặt bàn, bắt xuống chân bàn.
 
 Oliver xoay tuốc nơ vít rất cẩn thận. Đinh vít xoay theo, rồi nhúc nhích, và cậu hài lòng lắm. Sau vòng thứ chín, chiếc đinh vít nằm gọn trong tay cậu. Chân bàn đổ sang một bên, cái bàn đổ theo, rồi đến Oliver, hai lọ mực và ấm trà.
 
@@ -15,26 +15,26 @@ Oliver xoay tuốc nơ vít rất cẩn thận. Đinh vít xoay theo, rồi nhú
 | Mèo nhìn cậu, nhìn bàn,
 | Nghĩ đúng một giây thôi,
 | Vươn vai rồi nhảy xuống,
-| Ra cửa sổ tìm ngồi.
+| Tìm cửa sổ mà ngồi.
 |
-| Vít quay sang bên trái,
-| Cứ thế trồi lên cao.
-| Chén trà theo lọ mực
-| Rơi xuống thảm ào ào.
+| Đinh vít xoay ngược chiều,
+| Cứ thế trồi lên dần.
+| Hai lọ mực lăn xuống,
+| Thảm loang xanh dưới chân.
 |
-| Quay phải thì vít xuống,
-| Quay trái thì vít lên.
+| Xoay thuận thì vít xuống,
+| Xoay ngược thì vít lên.
 | Tay cứ đi vòng mãi,
 | Vít nhớ, chẳng hề quên.
 :::
 
 Từ gầm bàn vọng ra một giọng khô khan: "Ta vẫn đang giữ cái chân bàn đây."
 
-Đinh vít lạ ở chỗ ấy. Bàn tay cứ xoay vòng, lúc nào cũng trong một vòng tròn phẳng. Thế mà đinh vít lại đi lên hoặc đi xuống, trong khi lên và xuống chẳng hề nằm trong vòng tròn ấy. Làm sao một chuyển động xoay trong mặt phẳng lại chỉ được một hướng đi ra ngoài mặt phẳng?
+Đinh vít lạ ở chỗ ấy. Bàn tay cứ xoay vòng, lúc nào cũng trong một vòng tròn phẳng. Thế mà đinh vít lại đi lên hoặc đi xuống, trong khi lên và xuống chẳng hề nằm trong vòng tròn ấy. Làm sao một vòng xoay trong mặt phẳng lại cho biết một hướng nằm ngoài mặt phẳng ấy?
 
 ## Vòng xoay và hướng thứ ba
 
-Các đinh vít thông thường đều được tiện ren theo cùng một kiểu. Hãy nhìn đinh vít từ trên xuống. Xoay theo chiều kim đồng hồ thì vít ăn xuống gỗ. Xoay ngược chiều kim đồng hồ thì vít trồi lên. Oliver đã xoay ngược chiều kim đồng hồ.
+Đinh vít thường đều có ren cùng một kiểu. Hãy nhìn đinh vít từ trên xuống. Xoay theo chiều kim đồng hồ thì vít ăn xuống gỗ. Xoay ngược chiều kim đồng hồ thì vít trồi lên. Oliver đã xoay ngược chiều kim đồng hồ.
 
 Không có đinh vít, ta vẫn mang theo được quy tắc này. Hãy nắm bàn tay phải lại như đang cầm một cây gậy rồi duỗi ngón cái ra. Nếu các ngón tay cuộn theo chiều xoay thì ngón cái chỉ hướng đinh vít đi. Đó là **quy tắc bàn tay phải**. Bàn tay trái thì chỉ ngược. Oliver thử ngay bằng tay trái, vì tay phải còn cầm chiếc đinh vít.
 
@@ -57,9 +57,9 @@ Tấm thảm của ta có đáy 2 và chiều cao 3, nên diện tích bằng 6.
 
 $$\mathbf u\times\mathbf v=(0;0;6),\qquad \mathbf v\times\mathbf u=(0;0;-6)$$
 
-Nếu đi từ $\mathbf v$ sang $\mathbf u$, các ngón tay cuộn theo chiều ngược lại và ngón cái chỉ xuống. Vậy thứ tự rất quan trọng: $\mathbf v\times\mathbf u=-(\mathbf u\times\mathbf v)$. Với các con số, ta đổi chỗ hai thừa số thoải mái. Ở đây đổi chỗ thì được mũi tên ngược lại, và tai họa của cái bàn chính là ở đó.
+Nếu đi từ $\mathbf v$ sang $\mathbf u$, các ngón tay cuộn theo chiều ngược lại và ngón cái chỉ xuống. Vậy thứ tự rất quan trọng: $\mathbf v\times\mathbf u=-(\mathbf u\times\mathbf v)$. Với các con số, ta đổi chỗ hai thừa số thoải mái. Ở đây đổi chỗ thì được mũi tên ngược lại, y như đinh vít bị xoay nhầm chiều.
 
-![Hình 3. Tấm thảm của hai mũi tên. u × v chỉ lên, còn v × u chỉ xuống.](figs/03-vi.svg)
+![Hình 3. Tấm thảm của hai mũi tên. u × v chỉ lên, còn v × u chỉ xuống. Cả hai chỉ vẽ dài bằng một nửa.](figs/03-vi.svg)
 
 ## Cách tính
 
@@ -67,7 +67,7 @@ Với những mũi tên không nằm phẳng trên bàn, ta có một công th�
 
 $$\mathbf u\times\mathbf v=(u_2v_3-u_3v_2;\ \ u_3v_1-u_1v_3;\ \ u_1v_2-u_2v_1)$$
 
-Muốn tính thành phần nào của kết quả, hãy che thành phần ấy ở cả hai mũi tên rồi nhân chéo hai cặp còn lại. Riêng ở thành phần giữa, hai dấu đổi cho nhau. Cô bé Alice thử với $(1;1;2)\times(2;0;0)$:
+Muốn tính thành phần nào của kết quả, hãy che thành phần ấy ở cả hai mũi tên, nhân chéo bốn số còn lại rồi trừ. Riêng thành phần giữa thì trừ theo thứ tự ngược lại, như trong bảng. Cô bé Alice thử với $(1;1;2)\times(2;0;0)$:
 
 | Thành phần | Che đi | Phép tính | Kết quả |
 |---|---|---|---:|
@@ -75,25 +75,29 @@ Muốn tính thành phần nào của kết quả, hãy che thành phần ấy �
 | Thứ hai | 1 và 0 | $2\cdot2-1\cdot0$ | 4 |
 | Thứ ba | 2 và 0 | $1\cdot0-1\cdot2$ | −2 |
 
-Vậy tích là $(0;4;-2)$. Phép tính nào kiểu này cũng thử lại được. Tích vô hướng với $(1;1;2)$ là $4-4=0$, với $(2;0;0)$ cũng bằng 0. Lúc nào cũng vậy. Khai triển $\mathbf u\cdot(\mathbf u\times\mathbf v)$, ta được sáu số hạng. Nhưng chỉ có ba tích khác nhau, chẳng hạn $u_1u_2v_3$, và mỗi tích xuất hiện một lần với dấu cộng, một lần với dấu trừ.
+Vậy tích là $(0;4;-2)$. Phép tính nào kiểu này cũng thử lại được. Tích vô hướng với $(1;1;2)$ là $4-4=0$, với $(2;0;0)$ cũng bằng 0. Lúc nào cũng vậy. Khai triển $\mathbf u\cdot(\mathbf u\times\mathbf v)$, ta được sáu số hạng, mỗi thành phần cho hai số. Thành phần thứ nhất cho $+u_1u_2v_3$, thành phần thứ hai cho $-u_2u_1v_3$, và hai số này triệt tiêu. Bốn số còn lại cũng triệt tiêu từng cặp như thế.
 
-Công thức cũng cho đúng độ dài. Bình phương ba thành phần rồi sắp xếp lại, ta được
+Độ dài thì phải bằng diện tích tấm thảm. Hãy nhìn lại tấm thảm đầu tiên, với $\mathbf u=(2;0;0)$ và $\mathbf v=(1;3;0)$. Bóng của $\mathbf v$ trên $\mathbf u$ dài 1, vì $\mathbf u\cdot\mathbf v=2$, đem chia cho độ dài 2 của $\mathbf u$. Bình phương độ dài của $\mathbf v$ là 10. Chiều cao vuông góc với cái bóng, nên theo định lý Pythagoras, bình phương chiều cao là $10-1=9$. Bình phương của đáy là 4, và $4\cdot9=36=6^2$. Với hai mũi tên bất kỳ, cũng những bước ấy cho ta
 
-$$\|\mathbf u\times\mathbf v\|^2=\|\mathbf u\|^2\|\mathbf v\|^2-(\mathbf u\cdot\mathbf v)^2$$
+$$(\text{diện tích})^2=\|\mathbf u\|^2\left(\|\mathbf v\|^2-\frac{(\mathbf u\cdot\mathbf v)^2}{\|\mathbf u\|^2}\right)=\|\mathbf u\|^2\|\mathbf v\|^2-(\mathbf u\cdot\mathbf v)^2$$
 
-Ta bỏ qua phần sắp xếp. Phần ấy dài nhưng không có mẹo gì. Nếu $\theta$ là góc giữa hai mũi tên thì $\mathbf u\cdot\mathbf v=\|\mathbf u\|\,\|\mathbf v\|\cos\theta$. Vì vậy vế phải bằng $\|\mathbf u\|^2\|\mathbf v\|^2(1-\cos^2\theta)$. Đến đây ta cần **sin**. Trong tam giác vuông, côsin của một góc bằng cạnh kề chia cho cạnh huyền, còn sin bằng cạnh đối chia cho cạnh huyền. Theo định lý Pythagoras thì $\sin^2\theta+\cos^2\theta=1$. Góc lớn hơn 90° thì có sin bằng sin của góc bù, và quy tắc trên vẫn đúng. Vậy vế phải bằng $\|\mathbf u\|^2\|\mathbf v\|^2\sin^2\theta$, và độ dài của tích là $\|\mathbf u\|\,\|\mathbf v\|\sin\theta$. Tấm thảm có đáy $\|\mathbf u\|$ và chiều cao $\|\mathbf v\|\sin\theta$, mà tích của hai số này chính là diện tích tấm thảm.
+Bình phương ba thành phần trong công thức, cộng lại rồi sắp xếp các số hạng, ta được đúng vế phải này. Phần sắp xếp thì xin bỏ qua, vì dài mà không có mẹo gì.
+
+Diện tích còn viết được theo góc $\theta$ giữa hai mũi tên. Trong tam giác vuông, cạnh đối của một góc chia cho cạnh huyền gọi là **sin** của góc ấy. Ở đây đó là chiều cao chia cho $\|\mathbf v\|$. Vậy chiều cao bằng $\|\mathbf v\|\sin\theta$, và diện tích bằng $\|\mathbf u\|\,\|\mathbf v\|\sin\theta$. Khi góc lớn hơn 90°, mũi tên $\mathbf v$ ngả sang phía bên kia, và ta lấy sin của góc bù $180^\circ-\theta$ ở phía ấy.
+
+Công thức có chọn đúng phía của bàn tay phải không? Với hai mũi tên của ta, công thức cho $(0;0;2\cdot3-0\cdot1)=(0;0;6)$, tức là chỉ lên, đúng như mong đợi. Bây giờ hãy xoay và kéo giãn từ từ hai mũi tên ấy thành một cặp bất kỳ khác, sao cho dọc đường chúng không lúc nào cùng phương. Tích cũng thay đổi từ từ, và không lúc nào bằng $\mathbf 0$, vì tấm thảm lúc nào cũng có diện tích. Vậy tích không thể nhảy sang phía bên kia, mà luôn ở cùng phía với ngón cái.
 
 Nếu hai mũi tên cùng phương, tấm thảm không còn bề ngang và tích là $\mathbf 0$. Phải như vậy thôi, vì hai mũi tên cùng phương không cho biết xoay về phía nào, và có rất nhiều hướng vuông góc với cả hai.
 
 ![Hình 4. Diện tích bằng đáy nhân chiều cao. Với hai mũi tên cùng phương, tấm thảm chẳng còn gì.](figs/04-vi.svg)
 
-Còn một cái bẫy nữa, và Oliver là người giẫm phải. Cậu dời dấu ngoặc trong tích của ba mũi tên, như vẫn làm với các con số. Cho $\mathbf f=(1;0;0)$ chỉ ra phía trước và $\mathbf l=(0;1;0)$ chỉ sang trái. Khi đó $\mathbf f\times\mathbf l$ chỉ lên, còn $\mathbf f\times(\mathbf f\times\mathbf l)=(0;-1;0)$ chỉ sang phải. Nhưng $(\mathbf f\times\mathbf f)\times\mathbf l=\mathbf 0$, vì $\mathbf f$ cùng phương với chính nó. Dấu ngoặc phải ở nguyên chỗ của mình.
+Còn một cái bẫy nữa, và Oliver là người sập bẫy. Cậu dời dấu ngoặc trong tích của ba mũi tên, như vẫn làm với các con số. Cho $\mathbf f=(1;0;0)$ chỉ ra phía trước và $\mathbf l=(0;1;0)$ chỉ sang trái. Khi đó $\mathbf f\times\mathbf l$ chỉ lên, còn $\mathbf f\times(\mathbf f\times\mathbf l)=(0;-1;0)$ chỉ sang phải. Nhưng $(\mathbf f\times\mathbf f)\times\mathbf l=\mathbf 0$, vì $\mathbf f$ cùng phương với chính nó. Dấu ngoặc phải ở nguyên chỗ của mình.
 
-## Bút chì cho mọi tờ giấy, và một chiếc hộp
+## Tìm pháp tuyến, và một chiếc hộp
 
-Tích có hướng trước hết giúp ích cho hình học. Lấy hai mũi tên khác phương trong một mặt phẳng, tích có hướng của chúng là một vector pháp tuyến, tức là mũi tên vuông góc với mặt phẳng ấy. Trong mái kính của đài quan sát có hai mũi tên $(-3;2;0)$ và $(-3;0;1)$, và tích của chúng là $(2;3;6)$. Thế là phương trình của mái kính bắt đầu bằng $2x+3y+6z$. Từ nay không ai phải đoán vector pháp tuyến nữa.
+Tích có hướng trước hết giúp ích cho hình học. Lấy hai mũi tên không cùng phương trong một mặt phẳng, tích có hướng của chúng là một vector pháp tuyến, tức là mũi tên vuông góc với mặt phẳng ấy. Trong mái kính của đài thiên văn có hai mũi tên $(-3;2;0)$ và $(-3;0;1)$, và tích của chúng là $(2;3;6)$. Thế là phương trình của mái kính bắt đầu bằng $2x+3y+6z$. Từ nay không ai phải đoán vector pháp tuyến nữa.
 
-Tích có hướng còn đo được một chiếc hộp. Dựng mũi tên thứ ba $\mathbf w=(1;1;2)$ nghiêng nghiêng trên tấm thảm. Ba mũi tên tạo thành một chiếc hộp xiên, như chồng sách bị ai đẩy lệch. Thể tích của hộp bằng diện tích tấm thảm nhân chiều cao, mà chiều cao chỉ là phần của $\mathbf w$ theo hướng $\mathbf u\times\mathbf v$. Tích vô hướng lấy ra đúng phần ấy:
+Tích có hướng còn đo được một chiếc hộp. Dựng mũi tên thứ ba $\mathbf w=(1;1;2)$ nghiêng nghiêng trên tấm thảm. Ba mũi tên tạo thành một chiếc hộp xiên, như chồng sách bị ai đẩy lệch. Thể tích của hộp bằng diện tích tấm thảm nhân chiều cao, mà chiều cao chỉ là phần của $\mathbf w$ theo hướng $\mathbf u\times\mathbf v$. Tích vô hướng nhân diện tích 6 với đúng phần ấy, bằng 2:
 
 $$(\mathbf u\times\mathbf v)\cdot\mathbf w=(0;0;6)\cdot(1;1;2)=12$$
 
@@ -105,7 +109,7 @@ $$(\mathbf u\times\mathbf v)\cdot\mathbf w=(0;0;6)\cdot(1;1;2)=12$$
 
 Oliver định đi lấy giẻ lau thảm. Cậu chạy ra cửa và đẩy hết sức vào chỗ sát bản lề. Cánh cửa mở ra chậm rì như cửa trong một giấc mơ.
 
-Một lực làm cửa quay dễ hơn khi tác dụng ở xa bản lề. Đại lượng đo tác dụng làm quay ấy gọi là **mômen lực**, và đây cũng là một tích có hướng: $\boldsymbol\tau=\mathbf r\times\mathbf F$. Ký hiệu $\boldsymbol\tau$ là chữ Hy Lạp, đọc là tô. Ở đây $\mathbf r$ đi từ bản lề đến bàn tay, còn $\mathbf F$ là lực của bàn tay. Lực đo bằng niutơn, viết tắt là N, và 10 niutơn xấp xỉ trọng lượng của một lít nước.
+Một lực làm cửa quay dễ hơn khi tác dụng ở xa bản lề. Đại lượng đo tác dụng làm quay ấy gọi là **mômen lực**, và đây cũng là một tích có hướng: $\boldsymbol\tau=\mathbf r\times\mathbf F$. Ký hiệu $\boldsymbol\tau$ là chữ Hy Lạp, đọc là tô. Ở đây $\mathbf r$ đi từ bản lề đến bàn tay, còn $\mathbf F$ là lực của bàn tay. Lực đo bằng niutơn, viết tắt là N, và 10 niutơn xấp xỉ trọng lượng của một lít nước. Đơn vị N·m đọc là niutơn mét, tức là niutơn nhân với mét.
 
 | Tay đẩy ở đâu, theo hướng nào | Khoảng cách | Lực | Mômen lực (N·m) |
 |---|---:|---:|---:|
@@ -114,9 +118,9 @@ Một lực làm cửa quay dễ hơn khi tác dụng ở xa bản lề. Đại 
 | Sát bản lề, vuông góc với cánh cửa | 0,1 m | 80 N | 8 |
 | Ở tay nắm, hướng về phía bản lề | 0,8 m | 10 N | 0 |
 
-![Hình 6. Cánh cửa nhìn từ trên xuống. Tấm thảm giữa r và F cho biết mômen lực.](figs/06-vi.svg)
+![Hình 6. Cánh cửa nhìn từ trên xuống. Tấm thảm giữa r và F cho biết mômen lực. Tấm thứ hai bé tí, còn tấm thứ ba rộng bằng tấm thứ nhất.](figs/06-vi.svg)
 
-Mômen lực là diện tích tấm thảm giữa $\mathbf r$ và $\mathbf F$. Sát bản lề thì tấm thảm hẹp, nên Oliver phải dùng lực gấp tám lần. Còn đẩy về phía bản lề thì hai mũi tên cùng phương, chẳng có gì quay cả. Thế bản thân mũi tên $\boldsymbol\tau$ thì sao? Mũi tên ấy nằm dọc theo bản lề, chỉ lên hoặc chỉ xuống, và cho biết cửa quay về bên nào. Lại đúng là chuyện chiếc đinh vít. Chuyển động quay diễn ra trong một mặt phẳng, và chỉ một mũi tên vuông góc với mặt phẳng ấy cũng đủ cho biết đó là mặt phẳng nào, quay theo chiều nào và mạnh đến đâu. Người ta tả chuyển động quay của bánh xe, con quay và các hành tinh theo cách này.
+Mômen lực là diện tích tấm thảm giữa $\mathbf r$ và $\mathbf F$. Sát bản lề thì tấm thảm hẹp, nên Oliver phải dùng lực gấp tám lần, tức là 80 niutơn. Còn đẩy về phía bản lề thì hai mũi tên cùng phương, chẳng có gì quay cả. Thế bản thân mũi tên $\boldsymbol\tau$ thì sao? Mũi tên ấy nằm dọc theo bản lề, chỉ lên hoặc chỉ xuống, hệt như hướng đi của một chiếc đinh vít cắm trong bản lề và xoay cùng cánh cửa. Cánh cửa quay trong một mặt phẳng, và chỉ một mũi tên vuông góc với mặt phẳng ấy cũng đủ cho biết đó là mặt phẳng nào, quay theo chiều nào và mạnh đến đâu. Người ta tả chuyển động quay của bánh xe, con quay và các hành tinh theo cách này.
 
 ## Con đường đã đi
 
@@ -128,19 +132,19 @@ Sáu giờ, cái bàn lại đứng trên bốn chân. Người xoay vít lần 
 **Mũi tên thứ ba**
 
 | Hai mũi tên nằm phẳng,
-| Mũi thứ ba đứng lên.
-| Bàn tay phải cuộn lại,
-| Ngón cái chỉ đúng bên.
+| Mũi thứ ba đứng cao.
+| Tay phải cuộn theo góc,
+| Ngón cái chỉ phía nào.
 |
 | Muốn biết dài chừng mấy,
-| Đo diện tích thảm hoa.
-| Hai mũi mà cùng hướng
+| Đo tấm thảm trải ra.
+| Hai mũi cùng phương nhé,
 | Còn đâu thảm, mèo ta?
 |
 | Đổi chỗ thì đổi dấu,
-| Dời ngoặc cũng sai luôn.
-| Đẩy cửa thì tìm nắm,
-| Đẩy bản lề chỉ buồn.
+| Dời ngoặc là sai ngay.
+| Đẩy cửa sát bản lề,
+| Mỏi tay rồi mới quay.
 :::
 
 Phép nhân này sống trong không gian ba chiều. Trên một mặt giấy phẳng, mũi tên thứ ba không có chỗ đứng. Oliver hỏi ngay điều ngược lại. Nếu có bốn chiều, hay một trăm chiều, thì sao? Giáo sư bảo ngay sáng nay ông vừa bắt tay một sinh vật sống trong một trăm chiều, rồi ông đi tìm một cái ghế khô.
@@ -181,7 +185,7 @@ Dấu nhân chéo × biến hai mũi tên thành một mũi tên, còn dấu ch�
 
 ## Ghi chú lịch sử
 
-**Câu hỏi mỗi buổi sáng.** Khoảng năm 1843, sáng nào các con của William Rowan Hamilton cũng hỏi ông một câu: "Bố ơi, bố nhân được các bộ ba chưa?" Ông đành trả lời rằng ông mới chỉ biết cộng và trừ chúng. Ngày 16 tháng 10 năm 1843, khi đi dạo dọc kênh Hoàng Gia ở Dublin, ông lại tìm ra phép nhân cho các bộ bốn số, và khắc công thức lên đá của một cây cầu. Năm 1881, J. Willard Gibbs làm việc với hai phép nhân vector trong không gian. Phép thứ nhất cho một con số, ông gọi là tích thẳng. Phép thứ hai cho một mũi tên, ông gọi là tích lệch và viết bằng dấu nhân chéo. Đó là phép nhân trong truyện này, và quả đúng là phép nhân các bộ ba.
+**Câu hỏi mỗi buổi sáng.** Khoảng năm 1843, sáng nào các con của William Rowan Hamilton cũng hỏi ông một câu: "Bố ơi, bố nhân được các bộ ba chưa?" Ông đành trả lời rằng ông mới chỉ biết cộng và trừ chúng. Ngày 16 tháng 10 năm 1843, khi đi dạo dọc kênh Hoàng Gia ở Dublin, ông lại tìm ra phép nhân cho các bộ bốn số, và khắc công thức lên đá của một cây cầu. Năm 1881, J. Willard Gibbs làm việc với hai phép nhân vector trong không gian. Phép thứ nhất cho một con số, ông gọi là tích thẳng. Phép thứ hai cho một mũi tên, ông gọi là tích lệch và viết bằng dấu nhân chéo. Đó là phép nhân trong truyện này. Phép này quả là nhân được các bộ ba, nhưng không có phép chia đi kèm, vì nhiều mũi tên khác nhau cho cùng một tích.
 
 *Nguồn: MacTutor History of Mathematics, Đại học St Andrews, "Hamilton"; J. Miller, Earliest Uses of Symbols of Matrices and Vectors.*
 

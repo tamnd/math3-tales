@@ -18,6 +18,7 @@ if __name__ == '__main__':
     assert mix((1, 1), (RED, GREEN)) == YELLOW
     assert mix((6, 0, 4), (RED, GREEN, YELLOW)) == mix((10, 4), (RED, GREEN)) == ORANGE_LIGHT
     assert all(mix(w, (RED, GREEN, YELLOW))[2] == 0 for w in product(range(11), repeat=3))
+    assert mix((10, 0, 10), (RED, GREEN, YELLOW)) == (20, 10, 0)
     assert mix(STEPS, (U, V)) == GOAL and mix((3,), (U,)) == (6, 3) and mix((2,), (V,)) == (2, 6)
     assert U[0] * V[1] != U[1] * V[0] and P[0] * Q[1] == P[1] * Q[0] and P[0] * LOST[1] != P[1] * LOST[0]
     assert mix((2, -1), (U, V)) == (3, -1)

@@ -26,6 +26,7 @@ if __name__ == '__main__':
         assert dot(cross(a, b), cross(a, b)) == dot(a, a) * dot(b, b) - dot(a, b) ** 2
         assert dot(cross(a, b), a) == dot(cross(a, b), b) == 0
         assert cross(b, a) == tuple(-x for x in cross(a, b))
+    assert dot(U, U) == 4 and dot(V, V) == 10 and dot(U, V) == 2 and 4 * (10 - 1) == 36 == 4 * 10 - 2 ** 2
     assert cross(W, U) == (0, 4, -2) and dot((0, 4, -2), W) == 4 - 4 == 0
     assert cross(U, (6, 0, 0)) == (0, 0, 0)
     assert dot(cross(U, V), W) == 12 == 6 * 2 and dot(cross(U, V), (1, 1, -2)) == -12 and dot(cross(U, V), (3, 3, 0)) == 0

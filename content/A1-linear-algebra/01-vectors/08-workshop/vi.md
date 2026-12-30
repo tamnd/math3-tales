@@ -3,9 +3,9 @@ title: Xưởng thực hành của những mũi tên
 form: 2
 ---
 
-Con kiến đến trước nhất. Nó leo ba tầng cầu thang vì một hạt đường, tiền công mà giáo sư Abel đã đặt sẵn trên tờ giấy kẻ ô. Cạnh tờ giấy có một cây bút chì, một cây đèn pin, và phía sau là mấy ngọn đèn.
+Đến sớm nhất là con kiến. Nó leo ba tầng cầu thang vì một hạt đường, tiền công mà giáo sư Abel đã đặt sẵn trên tờ giấy kẻ ô. Cạnh tờ giấy có một cây bút chì, một cây đèn pin, và phía sau là mấy ngọn đèn.
 
-Đến lúc này Alice và Oliver đã nghe khá nhiều chuyện về mũi tên, nhưng chưa phải chuyện nào cũng tự tay thử. "Các cháu không cần tin ta," giáo sư bảo. "Chỉ đừng chống tay lên con kiến." Rồi ông xuống nhà ăn sáng. Ai cũng không định tin ông thì ở đây có ba thí nghiệm và mười câu đố.
+Đến lúc này cô bé Alice và cậu bạn Oliver đã nghe khá nhiều chuyện về mũi tên, nhưng chưa phải chuyện nào cũng tự tay thử. "Các cháu không cần tin ta," giáo sư bảo. "Miễn là đừng tì tay lên con kiến." Rồi ông xuống nhà ăn sáng. Bạn nào cũng chưa chịu tin thì đây: ba thí nghiệm và mười câu đố.
 
 ## Phòng thí nghiệm
 
@@ -14,9 +14,9 @@ Con kiến đến trước nhất. Nó leo ba tầng cầu thang vì một hạt
 Tấm vải trắng chia làm hai nửa. Nửa bên phải là màu ghi trên thẻ, nửa bên trái là màu do các đèn của bạn tạo ra. Ba con số trên thẻ là lượng ánh sáng đỏ, xanh lá và xanh lam, tính bằng vạch từ 0 đến 10. Đèn vàng cứ vặn thêm một vạch thì cho một vạch ánh sáng đỏ và một vạch ánh sáng xanh lá.
 
 ::: {.play #attic-lamps}
-![Hình 1. Tấm thẻ thứ nhất. Hai núm đã mở, mà nửa bên trái vẫn chưa đúng. Phải vặn lại núm nào?](figs/01-vi.svg)
+![Hình 1. Tấm thẻ thứ nhất. Núm đỏ và núm xanh lá ở vạch 2, núm vàng ở vạch 0, và nửa bên trái chưa đúng. Bạn sẽ vặn núm nào?](figs/01-vi.svg)
 
-**Năm tấm thẻ, năm màu.** Hãy vặn các núm cho đến khi hai nửa tấm vải giống nhau, hoặc nói rằng không thể làm được. Chơi trên giấy thì cần hai người. Một người viết lên thẻ ba con số từ 0 đến 10. Người kia có ba đèn $\mathbf r=(1;0;0)$, $\mathbf g=(0;1;0)$ và $\mathbf y=(1;1;0)$, phải tìm ba số vạch cho tấm thẻ ấy, hoặc nói rõ vì sao không có. Sau đó chơi lại, lần này lấy đèn xanh lam thay cho đèn xanh lá.
+**Năm tấm thẻ, năm màu.** Hãy vặn các núm cho đến khi hai nửa tấm vải giống nhau, hoặc nói rằng không thể làm được. Trên giấy thì không có núm nào để vặn. Khi ấy hãy chơi hai người. Một người viết lên thẻ ba con số từ 0 đến 10. Người kia có ba đèn $\mathbf r=(1;0;0)$, $\mathbf g=(0;1;0)$ và $\mathbf y=(1;1;0)$, phải tìm ba số vạch cho tấm thẻ ấy, hoặc nói rõ vì sao không có. Sau đó chơi lại, lần này lấy đèn xanh lam thay cho đèn xanh lá.
 :::
 
 | Thẻ | Ánh sáng ghi trên thẻ | Các đèn trên bàn |
@@ -43,7 +43,7 @@ Số thứ nhất là số ô sang phải, số thứ hai là số ô lên trên
 | $\mathbf b$, $\mathbf c$, $\mathbf a$ | $(-1;3)$ | $(1;-1)$ | $(5;1)$ |
 | $\mathbf c$, $\mathbf a$, $\mathbf b$ | $(2;-4)$ | $(6;-2)$ | $(5;1)$ |
 
-Còn ba thứ tự nữa, và cả ba cũng dẫn đến $(5;1)$. Hạt đường giáo sư để đúng ở chỗ ấy, mà ông chẳng cần chờ xem con kiến đi đường nào. Bốn, trừ một và hai cộng theo thứ tự nào cũng được năm. Hai, ba và trừ bốn cộng theo thứ tự nào cũng được một.
+Còn ba thứ tự nữa, và cả ba cũng dẫn đến $(5;1)$. Hạt đường giáo sư để đúng ở chỗ ấy, mà ông chẳng cần chờ xem con kiến đi đường nào. Ba số 4, −1 và 2 cộng theo thứ tự nào cũng ra 5, còn 2, 3 và −4 thì ra 1.
 
 Bây giờ hãy vẽ cả sáu đường lên cùng một tờ giấy. Một hình hiện ra mà không ai định vẽ. Đó là một cái hộp.
 
@@ -56,20 +56,20 @@ Hãy đo cả quãng đường nữa. Ba chuyến cộng lại dài khoảng 12,
 ::: {.verse}
 **Kiến đòi thêm công**
 
-| Phải bốn, rồi lên hai,
-| Trái một, lên ba nữa,
-| Phải hai, rồi xuống bốn,
-| Gặp hạt đường, vừa bữa.
+| Sang phải bốn, lên hai,
+| Sang trái một, lên ba,
+| Phải thêm hai, xuống bốn,
+| Hạt đường ở đây mà!
 |
 | Đổi chuyến sau lên trước
 | Vẫn đến đúng chỗ này.
-| Chân đi mười hai bước,
-| Công tính năm, buồn thay!
+| Đi mười hai ô vuông,
+| Công năm ô, lạ thay!
 :::
 
 ### Nửa cái bóng
 
-Bạn cần một cây đèn pin, một cây bút chì và một bức tường trong phòng tối. Đặt đèn pin lên bàn, cách tường khoảng ba mét, cho đèn chiếu thẳng vào tường. Cầm bút sát tường, nằm ngang và dọc theo tường. Lúc này bóng dài bằng cây bút. Bây giờ từ từ xoay bút, vẫn giữ cho nằm ngang, đến khi bút chỉ thẳng vào đèn. Khi ấy bóng chỉ còn là một chấm.
+Bạn cần một cây đèn pin, một cây bút chì và một bức tường trong phòng tối. Đặt đèn pin lên bàn, cách tường khoảng ba mét, cho đèn chiếu thẳng vào tường. Cầm bút sát tường, nằm ngang và song song với tường. Lúc này bóng dài bằng cây bút. Bây giờ từ từ xoay bút, vẫn giữ cho nằm ngang, đến khi bút chỉ thẳng vào đèn. Khi ấy bóng chỉ còn là một chấm.
 
 Ở đâu đó giữa chừng, cái bóng còn đúng một nửa. Lúc ấy bút đã xoay bao nhiêu độ? Oliver đoán 45°, vì 45 là một nửa của 90. Bạn hãy nói con số của mình trước rồi mới đo. Với cây bút dài 14 xentimét, ta có:
 
@@ -83,11 +83,15 @@ Bạn cần một cây đèn pin, một cây bút chì và một bức tường 
 
 ![Hình 3. Cây bút nhìn từ trên xuống, ánh sáng chiếu từ phía dưới hình lên. Ở góc 60°, bóng còn một nửa.](figs/03-vi.svg)
 
-Phải đến 60° bóng mới còn một nửa. Trong 30° đầu tiên bóng ngắn đi chưa đến 2 xentimét, còn trong 30° cuối cùng thì ngắn đi 7 xentimét. Trên tường chỉ còn lại phần cây bút nằm dọc theo tường, và phần ấy bằng độ dài cây bút nhân với côsin. Đó là tích vô hướng của cây bút với một mũi tên dài 1 nằm dọc theo tường.
+Phải đến 60° bóng mới còn một nửa. Một hình tam giác bằng giấy cho biết vì sao. Lấy một tam giác có ba cạnh bằng nhau, mỗi góc 60°, rồi cắt đôi từ đỉnh xuống giữa đáy. Trong mỗi nửa, cạnh kề góc 60° bằng nửa cạnh huyền. Vậy côsin của 60° đúng bằng $\tfrac12$.
+
+Trong 30° đầu tiên bóng ngắn đi chưa đến 2 xentimét, còn trong 30° cuối cùng thì ngắn đi 7 xentimét. Trên tường chỉ còn lại phần cây bút nằm dọc theo tường, và phần ấy bằng độ dài cây bút nhân với côsin. Đó là tích vô hướng của cây bút với một mũi tên dài 1 nằm dọc theo tường.
 
 Nếu bóng của bạn dài hơn cây bút, bạn chưa bắt được lỗi nào của bất đẳng thức Cauchy-Schwarz đâu. Chỉ là bút ở gần đèn quá. Ánh sáng đèn pin tỏa rộng dần, không phải chỗ nào cũng vuông góc với tường, nên bóng to ra. Vì vậy đèn phải đặt xa, còn bút phải cầm sát tường.
 
 ## Câu đố
+
+Gặp câu khó, bạn hãy mở lại truyện có liên quan. Câu 1 và 2 cần truyện 1.1 và 1.2, câu 3 cần truyện 1.3, câu 4 và 7 cần truyện 1.4, câu 5 và 8 cần truyện 1.5. Câu 6 cần truyện 1.4 và 1.6, câu 9 cần truyện 1.3 và 1.6, câu 10 cần truyện 1.7. Khó nhất là các câu 6, 7 và 9.
 
 1. Một người đi 3 kilômét về phía đông, rồi 4 kilômét về phía bắc. Hãy viết cả chuyến đi thành một vector. Người ấy cách chỗ xuất phát bao xa, và đã đi bao nhiêu kilômét?
 2. Hai người cùng kéo một cái vòng, mỗi người kéo với lực 50 niutơn. Góc giữa hai sợi dây bằng bao nhiêu thì tổng là $\mathbf 0$? Bằng bao nhiêu thì tổng chỉ mạnh bằng một người kéo?
@@ -121,7 +125,7 @@ Nếu bóng của bạn dài hơn cây bút, bạn chưa bắt được lỗi n�
 
 9. Có. Mũi tên thứ ba là tổng của hai mũi tên kia, nên thuộc không gian sinh của hai mũi tên ấy. Cách thứ hai là tính tích hỗn tạp: $(1;2;0)\times(0;1;1)=(2;-1;1)$, rồi $(2;-1;1)\cdot(1;3;1)=2-3+1=0$. Cái hộp của ba mũi tên này dẹt.
 
-10. Có $100\cdot100\cdot3=30\,000$ con số, nên bức ảnh nằm trong $\mathbb R^{30000}$. Hiệu của hai bức ảnh bằng 0 ở mọi chỗ, trừ ba chỗ bằng 10. Vậy khoảng cách là $\sqrt{10^2+10^2+10^2}\approx17{,}3$.
+10. Có $100\cdot100\cdot3=30\,000$ con số, nên bức ảnh nằm trong $\mathbb R^{30\,000}$. Hiệu của hai bức ảnh bằng 0 ở mọi chỗ, trừ ba chỗ bằng 10. Vậy khoảng cách là $\sqrt{10^2+10^2+10^2}\approx17{,}3$.
 :::
 
 ## Sổ tay của cả chương
@@ -132,7 +136,7 @@ Nếu bóng của bạn dài hơn cây bút, bạn chưa bắt được lỗi n�
 | Tổng và tích với một số | Hai người khổng lồ và một bức tượng | Hai mũi tên cùng tác động thì được gì? |
 | Tổ hợp tuyến tính và không gian sinh | Ba núm vặn và một tấm vải | Với những mũi tên đang có, ta đến được những đâu? |
 | Các vector phụ thuộc tuyến tính | Chiếc đèn vàng | Có thể bỏ bớt mũi tên nào? |
-| Tích vô hướng | Cái bóng của sợi dây trên đường | Hai mũi tên hợp ý nhau đến mức nào? |
+| Tích vô hướng | Cái bóng của sợi dây trên đường | Mũi tên này vươn được bao xa dọc theo mũi tên kia? |
 | Đường thẳng và mặt phẳng | Mũi tên có đồng hồ, tờ giấy có cây bút dựng đứng | Vật dài vô tận thì ghi lại bằng cách nào? |
 | Tích có hướng | Chiếc đinh vít ở chân bàn | Mũi tên nào vuông góc với cả hai mũi tên đã cho? |
 | $\mathbb R^n$ | Tờ giấy có một trăm con số | Khi không ai vẽ được nữa thì còn giữ lại được những gì? |
@@ -147,22 +151,22 @@ Nếu bóng của bạn dài hơn cây bút, bạn chưa bắt được lỗi n�
 |
 | Gốc này nối ngọn kia lên,
 |     Dài thêm, ngắn bớt, vẫn nguyên một đường.
-| Mũi nào thừa, bỏ không thương.
-|     Bóng dài bóng ngắn, đo lường giúp nhau.
+| Bóng dài, bóng ngắn trên tường,
+|     Nhìn vào là biết hai phương lệch nhiều.
 |
-| Hai nằm xuống, một đứng hầu.
-|     Trăm chiều cũng cộng, có đâu cần hình.
-| Riêng đàn gà ở sân đình
-|     Vẫn mười một, chẳng biến hình mũi tên.
+| Trăm con số, một trăm chiều,
+|     Vẽ không ra nổi, vẫn nhiều phép hay.
+| Riêng đàn gà ấy đến nay
+|     Vẫn mười một, vẫn loay hoay ngoài vườn.
 :::
 
 ## Cánh cửa tiếp theo
 
-Buổi tối, Alice lấy ba lần mũi tên $\mathbf u=(2;1)$ cộng với hai lần mũi tên $\mathbf v=(1;3)$, và đến điểm $(8;9)$. Rồi cô bé xóa hết, chỉ chừa lại hai mũi tên ở gốc tọa độ và điểm cuối, và đưa tờ giấy cho Oliver. Khi biết kết quả pha trộn nằm ở đâu, có tìm lại được đã lấy bao nhiêu mỗi mũi tên không?
+Buổi tối, Alice lấy ba lần mũi tên $\mathbf u=(2;1)$ cộng với hai lần mũi tên $\mathbf v=(1;3)$, và đến điểm $(8;9)$. Rồi cô xóa hết, chỉ chừa lại hai mũi tên ở gốc tọa độ và điểm cuối, và đưa tờ giấy cho Oliver. Khi biết kết quả pha trộn nằm ở đâu, có tìm lại được mỗi mũi tên đã lấy mấy lần không?
 
 Oliver thử một và một, hai và hai, rồi ba và ba. Giáo sư Abel ngẩng lên khỏi cuốn sách. "Có khi được," ông nói. "Có khi được bằng nhiều cách. Cũng có khi chẳng có cách nào."
 
-Cả ba trường hợp, Alice và Oliver đều đã gặp. Trong tấm lưới xiên, mỗi điểm chỉ có một công thức. Màu cam trên tấm thẻ thứ nhất có nhiều công thức, vì thừa một ngọn đèn. Còn màu tím thì không có công thức nào khi con mèo đang ngủ.
+Cả ba trường hợp, Alice và Oliver đều đã gặp. Trong tấm lưới xiên, mỗi điểm chỉ có một công thức. Nếu một điểm có hai công thức khác nhau thì một bội nào đó của $\mathbf u$ sẽ bằng một bội nào đó của $\mathbf v$, mà hai mũi tên này không cùng phương. Màu cam trên tấm thẻ thứ nhất có nhiều công thức, vì thừa một ngọn đèn. Còn màu tím thì không có công thức nào khi con mèo đang ngủ.
 
 ![Hình 4. Một công thức, nhiều công thức, hoặc không có công thức nào.](figs/04-vi.svg)
 

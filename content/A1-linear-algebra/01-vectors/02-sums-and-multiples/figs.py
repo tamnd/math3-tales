@@ -1,27 +1,27 @@
 """The six pictures of A1 1.2: the statue with two ropes, the parallelogram, five angles, multiples, the missing rope."""
 import kit
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
-from sums import ANGLES, NEED, A, B, W, both_pull, magnus
+from sums import ANGLES, GOAL, NEED, REST, UNIT, A, B, W, both_pull, magnus
 
 STONE = '#c9c5ba'
 TEXT = {
     'en': dict(
-        c=',', sep=',', west='west', east='east', north='north', card='over 1,700', force='1,000', first='first a, then b', second='first b, then a', yes='slides', no='stays',
+        c=',', sep=',', west='west', east='east', north='north', card=['pull over', '1,700 N'], force='1,000', first='first a, then b', second='first b, then a', yes='slides', no='stays',
         goal='1,700', scale='length of the sum', wanted='the sum: w', given='Boris: a', missing='Magnus: w − a', half='½a', twice='2a', turned='−a', nothing='0',
         road=[('A pull', 'is an arrow'), ('Add entries', 'or go tip to tail'), ('Stretch', 'multiply each entry'), ('Subtract', 'find what is missing'), ('Old rules', 'entries are numbers')],
         titles=['Magnus pulls the statue to the west and Boris pulls it to the east, and a pigeon sleeps on the hat',
                 'The arrows a = (3, 1) and b = (1, 2) in both orders form a parallelogram, and the diagonal is a + b = (4, 3)',
                 'Two pulls of 1,000 at the angles 0, 60, 90, 120 and 180 degrees, with a bar for the length of each sum and a line at 1,700',
-                'The arrow a, twice a, half of a and minus a on one straight line', 'The arrow w - a = (1, 2) goes from the tip of a to the tip of w',
+                'The arrow a, twice a, half of a and minus a on one straight line', 'The arrow w - a = (2, 2) goes from the tip of a to the tip of w',
                 'Five steps: a pull is an arrow, add entries, stretch, subtract, old rules']),
     'vi': dict(
-        c=';', sep='', west='tây', east='đông', north='bắc', card='hơn 1700', force='1000', first='a trước, b sau', second='b trước, a sau', yes='trượt', no='đứng yên',
+        c=';', sep='', west='tây', east='đông', north='bắc', card=['phải kéo', 'hơn 1700 N'], force='1000', first='a trước, b sau', second='b trước, a sau', yes='trượt', no='đứng yên',
         goal='1700', scale='độ dài của tổng', wanted='tổng cần có: w', given='Boris: a', missing='Magnus: w − a', half='½a', twice='2a', turned='−a', nothing='0',
-        road=[('Lực kéo', 'là một mũi tên'), ('Cộng', 'theo từng thành phần'), ('Nhân với số', 'dài ra hay ngắn lại'), ('Trừ', 'tìm phần còn thiếu'), ('Quy tắc cũ', 'vì là những con số')],
+        road=[('Lực kéo', 'là một mũi tên'), ('Cộng', 'theo từng thành phần'), ('Nhân với số', 'dài ra hay ngắn lại'), ('Trừ', 'tìm phần còn thiếu'), ('Quy tắc cũ', 'chỉ là cộng, nhân các số')],
         titles=['Magnus kéo tượng sang phía tây, Boris kéo sang phía đông, một con bồ câu ngủ trên mũ tượng',
                 'Mũi tên a = (3; 1) và b = (1; 2) nối theo hai thứ tự làm thành hình bình hành, đường chéo là a + b = (4; 3)',
                 'Hai lực 1000 đặt ở các góc 0, 60, 90, 120 và 180 độ, mỗi tổng có một thanh chỉ độ dài và một vạch ở 1700',
-                'Mũi tên a, hai lần a, nửa a và trừ a trên cùng một đường thẳng', 'Mũi tên w - a = (1; 2) đi từ ngọn của a đến ngọn của w',
+                'Mũi tên a, hai lần a, nửa a và trừ a trên cùng một đường thẳng', 'Mũi tên w - a = (2; 2) đi từ ngọn của a đến ngọn của w',
                 'Năm bước: lực kéo là mũi tên, cộng, nhân với số, trừ, quy tắc cũ']),
 }
 
@@ -45,8 +45,9 @@ def pigeon(s, x, y):
 def statue(s, t):
     s.rect(300, 248, 100, 62, STONE, INK, 1.5)
     s.rect(290, 306, 120, 16, STONE, INK, 1.5)
-    s.rect(309, 262, 82, 30, '#fff', INK, 1.2)
-    s.text(350, 282, t['card'], size=14)
+    s.rect(306, 256, 88, 42, '#fff', INK, 1.2)
+    for i, line in enumerate(t['card']):
+        s.text(350, 273 + 18 * i, line, size=14)
     s.path('M326 248L332 150H368L374 248Z', STONE, INK, 1.5)
     s.path('M332 156Q306 176 322 206', stroke=STONE, width=12)
     s.path('M368 156Q394 176 378 206', stroke=STONE, width=12)
@@ -101,6 +102,8 @@ def parallelogram(t, num):
 def five(t, num):
     s, k = Sheet(700, 400), .062
     base = 345
+    y = base - NEED * .055
+    s.line(20, y, 680, y, '#c0392b', 2, '8 6')
     for i, angle in enumerate(ANGLES):
         cx = 72 + 139 * i
         x0, y0 = cx - (62 if angle < 100 else 31 if angle < 150 else 0), 190
@@ -126,8 +129,6 @@ def five(t, num):
         s.text(cx, base - 12, f'{length:,.0f}'.replace(',', t['sep']), '#fff' if length > NEED else INK, size=15, bold=True)
         s.text(cx, 368, t['yes'] if length > NEED else t['no'], size=15)
     s.line(20, base, 680, base, INK, 1.5)
-    y = base - NEED * .055
-    s.line(20, y, 680, y, '#c0392b', 2, '8 6')
     s.text(676, y + 18, t['goal'], '#c0392b', at='end', size=15, bold=True)
     s.line(222, 24, 250, 24, BLUE, 4)
     s.text(256, 29, 'Boris', at='start', size=15)
@@ -162,15 +163,21 @@ def multiples(t, num):
 
 def missing(t, num):
     s = Sheet(700, 350)
-    p = s.plane(170, 300, 76, (0, 4), (0, 3), num=num)
-    s.text(p(4, 0)[0] + 24, 305, t['east'], at='start', size=15)
+    p = s.plane(100, 300, 76, (0, 5), (0, 3), num=num)
+    s.text(p(5, 0)[0] + 24, 305, t['east'], at='start', size=15)
     s.text(p(0, 3)[0] - 14, p(0, 3)[1] - 14, t['north'], size=15, at='end')
-    s.arrow(*p(0, 0), *p(*W), INK, 4, head=17)
+    s.arrow(*p(0, 0), *p(*GOAL), INK, 4, head=17)
     s.arrow(*p(0, 0), *p(*A), BLUE, 4, head=16)
-    s.arrow(*p(*A), *p(*W), ORANGE, 5, head=18)
-    s.text(p(*W)[0] + 14, p(*W)[1] + 4, f"{t['wanted']} = {pair(t, W)}", at='start', bold=True)
+    s.arrow(*p(*A), *p(*GOAL), ORANGE, 5, head=18)
+
+    def newtons(v):
+        return f'{UNIT * (v[0] ** 2 + v[1] ** 2) ** .5:,.0f} N'.replace(',', t['sep'])
+    s.text(p(*GOAL)[0] + 14, p(*GOAL)[1] + 4, f"{t['wanted']} = {pair(t, GOAL)}", at='start', bold=True)
+    s.text(p(*GOAL)[0] + 14, p(*GOAL)[1] + 28, newtons(GOAL), at='start', size=16)
     s.text(p(1.55, .3)[0], p(1.55, .3)[1] + 6, f"{t['given']} = {pair(t, A)}", BLUE, at='start', bold=True)
-    s.text(p(3.5, 1.95)[0] + 14, p(3.5, 1.95)[1] + 6, f"{t['missing']} = {pair(t, B)}", ORANGE, at='start', bold=True)
+    s.text(p(3.7, .3)[0], p(3.7, .3)[1] + 6, newtons(A), BLUE, at='start', size=16)
+    s.text(p(4, 1.7)[0] + 14, p(4, 1.7)[1] + 6, f"{t['missing']} = {pair(t, REST)}", ORANGE, at='start', bold=True)
+    s.text(p(4, 1.7)[0] + 14, p(4, 1.7)[1] + 30, newtons(REST), ORANGE, at='start', size=16)
     return s
 
 

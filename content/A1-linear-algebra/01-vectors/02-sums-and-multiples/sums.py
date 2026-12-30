@@ -3,7 +3,8 @@ from math import cos, dist, hypot, isclose, radians, sin
 
 PULL, NEED = 1000, 1700
 ANGLES = (0, 60, 90, 120, 180)
-A, B, W, UNIT = (3, 1), (1, 2), (4, 3), 400
+A, B, W = (3, 1), (1, 2), (4, 3)
+REST, GOAL, UNIT = (2, 2), (5, 3), 300
 
 
 def add(u, v):
@@ -27,7 +28,8 @@ def both_pull(angle):
 
 
 if __name__ == '__main__':
-    assert add(A, B) == add(B, A) == W and hypot(*W) == 5 and 5 * UNIT == 2000 > NEED
+    assert add(A, B) == add(B, A) == W and add(A, REST) == GOAL and minus(GOAL, A) == REST
+    assert [round(UNIT * hypot(*v)) for v in (A, REST, GOAL)] == [949, 849, 1749] and max(949, 849) < PULL and 1749 > NEED
     assert [round(hypot(*both_pull(a))) for a in ANGLES] == [2000, 1732, 1414, 1000, 0]
     assert [hypot(*both_pull(a)) > NEED for a in ANGLES] == [True, True, False, False, False]
     assert [round(x) for x in both_pull(60)] == [1500, 866] and [round(x) for x in both_pull(120)] == [500, 866]

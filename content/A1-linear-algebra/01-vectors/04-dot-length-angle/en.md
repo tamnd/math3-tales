@@ -28,7 +28,7 @@ Professor Abel came out with a rope. He tied it to the cart and walked away from
 |     And pointed the wrong way.
 :::
 
-The owner asked in a low voice whether the old gentleman was ill. He was not. He wanted the children to see something, and he had put on his second-best trousers for it. Oliver had always thought that a strong pull is a big help. Here was a strong pull that was no help. How much of a pull goes along the road?
+The owner asked in a low voice whether the old gentleman was ill. He was not. He wanted the children to see something, and he had put on his second-best trousers for it. Oliver had always thought that a strong pull is a big help. This was the strongest pull he had ever seen, and it was no help at all. How much of a pull goes along the road?
 
 ## The shadow of a rope
 
@@ -42,15 +42,21 @@ The shadow of $\mathbf v$ on the line of $\mathbf u$ is called the **projection*
 
 ## A right angle in numbers
 
-Pythagoras gives the way. Draw $\mathbf u=(u_1,u_2)$ and $\mathbf v=(v_1,v_2)$ from one point. The third side of the triangle goes from the tip of $\mathbf u$ to the tip of $\mathbf v$, so it is $\mathbf v-\mathbf u$. The angle between $\mathbf u$ and $\mathbf v$ is a right angle exactly when the square of the third side is the sum of the other two squares. Now we multiply the square of the third side out:
+Pythagoras gives the way. Draw $\mathbf u=(4,2)$ and $\mathbf v=(1,3)$ from one point. The third side of the triangle goes from the tip of $\mathbf u$ to the tip of $\mathbf v$, so it is $\mathbf v-\mathbf u=(-3,1)$. The squares of the three sides are $4^2+2^2=20$, then $1^2+3^2=10$, and $(-3)^2+1^2=10$. With a right angle at the cart, the third square would be $20+10=30$. It is only 10, so 20 is missing.
+
+Where has the 20 gone? The third square has two parts, and we multiply out each of them:
+
+$$(1-4)^2=1^2+4^2-2\cdot(4\cdot1),\qquad(3-2)^2=3^2+2^2-2\cdot(2\cdot3)$$
+
+The four squares on the right, $1^2$, $4^2$, $3^2$ and $2^2$, make the 30. What is taken away from them is $2\,(4\cdot1+2\cdot3)=2\cdot10=20$. The same happens with any two arrows $\mathbf u=(u_1,u_2)$ and $\mathbf v=(v_1,v_2)$:
 
 $$(v_1-u_1)^2+(v_2-u_2)^2=(u_1^2+u_2^2)+(v_1^2+v_2^2)-2\,(u_1v_1+u_2v_2)$$
 
-The first two brackets on the right are the squares of the other two sides. So the last bracket decides. If it is 0, the rule of Pythagoras holds and the angle is right. If it is not 0, the rule fails and the angle is not right. This bracket is important enough to have a name. It is the **dot product** of the two vectors:
+The first two brackets on the right are the squares of the two sides that meet at the cart. So the last bracket decides. If it is not 0, the rule of Pythagoras fails, and the angle is not right. If it is 0, the third side is just as long as in a right-angled triangle with the same two sides. The two triangles then have the same three sides, so they are the same triangle, and the angle is right. This bracket is important enough to have a name. It is the **dot product** of the two vectors:
 
 $$\mathbf u\cdot\mathbf v=u_1v_1+u_2v_2$$
 
-![Figure 3. Two triangles. The dot product shows how much the rule of Pythagoras is wrong. The number beside each side is the square of its length.](figs/03-en.svg)
+![Figure 3. Two triangles. The number beside each side is the square of its length. On the left nothing is missing in the third square, and on the right 20 is missing, twice the dot product.](figs/03-en.svg)
 
 For the lane and Alice's rope, $\mathbf u\cdot\mathbf v=4\cdot1+2\cdot3=10$. This is not 0, so there is no right angle. For the professor's rope, which had the direction $(-1,2)$, it is $4\cdot(-1)+2\cdot2=0$.
 
@@ -66,15 +72,17 @@ $$\mathbf u\cdot(\mathbf v-t\,\mathbf u)=\mathbf u\cdot\mathbf v-t\,(\mathbf u\c
 
 The shadow is half of $\mathbf u$, that is $\mathbf p=(2,1)$. The rest is $(1,3)-(2,1)=(-1,2)$. This is the direction of the professor's rope, and he had chosen it well. His shadow on the lane was the zero vector.
 
-The sum is shorter if we first divide $\mathbf u$ by its own length $\sqrt{20}$. We get an arrow with the same direction and the length 1, a **unit vector**. The dot product of $\mathbf v$ with this unit vector is the length of the shadow at once: $10/\sqrt{20}\approx2.24$, which is the length of $(2,1)$.
+The sum is shorter if we first divide $\mathbf u$ by its own length $\sqrt{20}$. We get an arrow with the same direction and the length 1, a **unit vector**. The dot product of $\mathbf v$ with this unit vector gives the shadow at once: $10/\sqrt{20}\approx2.24$, which is the length of $(2,1)$. If a shadow falls backwards along the lane, the number comes out with a minus sign, and the length is the number without the sign.
 
 ## What the angle does
 
-Figure 2 has a right triangle in it. The rope is its longest side, and the shadow is the side beside the angle $\theta$ between the rope and the lane. For such a triangle, the **cosine** of the angle is the length of the side beside it divided by the length of the longest side. So the shadow has the length $\|\mathbf v\|\cos\theta$, and the last section now gives
+Figure 2 has a right triangle in it. The rope is its longest side, and the shadow is the side beside the angle between the rope and the lane. This angle is usually called $\theta$, a Greek letter with the name theta. For such a triangle, the **cosine** of the angle is the length of the side beside it divided by the length of the longest side. So the shadow has the length $\|\mathbf v\|\cos\theta$, and the last section now gives
 
 $$\mathbf u\cdot\mathbf v=\|\mathbf u\|\,\|\mathbf v\|\cos\theta$$
 
-If the angle is larger than 90°, the shadow falls backwards. The cosine is then negative, and the formula still holds. For Alice's rope, $\cos\theta=10/(\sqrt{20}\cdot\sqrt{10})\approx0.707$, and the angle is 45°.
+If the angle is larger than 90°, the shadow falls backwards. It is then counted with a minus sign, so the cosine is negative, and the formula still holds.
+
+For Alice's rope, $\cos\theta=10/(\sqrt{20}\cdot\sqrt{10})\approx0.707$. Which angle has this cosine? Cut a square with side 1 along its diagonal. The diagonal has the length $\sqrt2$ and makes an angle of 45° with the side, so the cosine of 45° is $1/\sqrt2\approx0.707$. Alice's rope makes 45° with the lane. For other numbers one looks into a table or presses the key $\cos^{-1}$ on a calculator.
 
 Now one pull of 100 newtons can be compared with itself in five directions:
 
@@ -96,19 +104,23 @@ When light falls at a right angle, a shadow cannot be longer than the thing that
 
 $$|\mathbf u\cdot\mathbf v|\le\|\mathbf u\|\,\|\mathbf v\|$$
 
-This is the **Cauchy-Schwarz inequality**. The two sides are equal only if both arrows lie on one line, or if one of them is $\mathbf 0$.
+The sign $\le$ is read "is at most", and the two bars on the left take away a minus sign, if there is one. This is the **Cauchy-Schwarz inequality**. The two sides are equal only if both arrows lie on one line, or if one of them is $\mathbf 0$.
 
 ![Figure 5. A rope that turns round a point. Its shadow is never longer than the rope.](figs/05-en.svg)
 
-The inequality settles something about the two giants, who pulled a statue with two ropes. We saw that their sum is never longer than their two strengths together, because a straight way is shorter than a way with a corner. Now we can calculate it:
+The inequality settles something about the two giants, who pulled a statue with two ropes. We saw that their sum is never longer than their two strengths together, because a straight way is shorter than a way with a corner. Now we can calculate it, first with the lane arrow and Alice's rope. Their sum is $(4,2)+(1,3)=(5,5)$, and its length is $\sqrt{50}\approx7.07$. The two lengths together are $\sqrt{20}+\sqrt{10}\approx7.63$. The squares show where the difference comes from:
+
+$$50=20+2\cdot10+10,\qquad\bigl(\sqrt{20}+\sqrt{10}\bigr)^2=20+2\cdot\sqrt{20}\cdot\sqrt{10}+10\approx58.3$$
+
+Only the middle parts differ. On the left stands the dot product 10, and on the right the product of the lengths, about 14.1. The first is at most the second, for any two arrows:
 
 $$\|\mathbf u+\mathbf v\|^2=\|\mathbf u\|^2+2\,\mathbf u\cdot\mathbf v+\|\mathbf v\|^2\le\|\mathbf u\|^2+2\,\|\mathbf u\|\,\|\mathbf v\|+\|\mathbf v\|^2=\bigl(\|\mathbf u\|+\|\mathbf v\|\bigr)^2$$
 
-So $\|\mathbf u+\mathbf v\|\le\|\mathbf u\|+\|\mathbf v\|$. This is the **triangle inequality**: one side of a triangle is never longer than the other two together.
+Of two lengths, the one with the larger square is the longer one. So $\|\mathbf u+\mathbf v\|\le\|\mathbf u\|+\|\mathbf v\|$. This is the **triangle inequality**: one side of a triangle is never longer than the other two together.
 
 ## What people do with it
 
-An engineer multiplies a force by a distance with the dot, and calls the result **work**. If a pull $\mathbf F$ moves a cart by $\mathbf d$, the work is $\mathbf F\cdot\mathbf d$. The professor had pulled hard, and his work on the cart was 0.
+While a rope pulls with the force $\mathbf F$, a cart moves by the arrow $\mathbf d$, which tells how far it goes and in which direction. An engineer calls $\mathbf F\cdot\mathbf d$ the **work** of the rope. The professor had pulled hard, and his work was 0.
 
 One can also compare two things that are not pulls at all. Count in each of three letters how often the words "apple" and "rope" appear. Then each letter is a vector:
 
@@ -120,9 +132,9 @@ One can also compare two things that are not pulls at all. Count in each of thre
 
 The second letter is only longer than the first, and it speaks of the same things in the same proportion. The third letter is mostly about ropes. So the cosine says how much two lists point the same way, whatever their lengths are. Search machines use this for texts, with one entry for each word.
 
-And how much of a pull goes along the road? Exactly its shadow. The owner wiped his hands, and all of them went to the front of the cart. The professor took his rope along the lane this time, with the angle 0. So did the owner, Oliver and Alice. The wheel climbed out of the rut, and eleven apples rolled into the field.
+And how much of a pull goes along the road? As much as its shadow is long. The owner wiped his hands, and all of them went to the front of the cart. The professor took his rope along the lane this time, with the angle 0. So did the owner, Oliver and Alice. The wheel climbed out of the rut, and eleven apples rolled into the field.
 
-![Figure 6. The same people and the same strength, but now the shadows are as long as the ropes.](figs/06-en.svg)
+![Figure 6. Now the rope goes along the lane, and its shadow is as long as the rope.](figs/06-en.svg)
 
 ## The road so far
 
@@ -135,22 +147,17 @@ Alice picked up the apples, and between the seventh and the eighth she had the l
 
 | Do east times east, do north times north,
 |     And add. What do you get?
-| No arrow ever has come forth
-|     From such a product yet.
+| A number, not an arrow now,
+|     And not a shadow yet.
 |
-| A number comes. If plus, why, then
-|     The pull will help the cart.
-| If minus, it goes back again
-|     To where it had its start.
-|
-| If it is zero, do not doubt:
-|     The angle there is right.
-| Then you may pull till stars come out
-|     And still be there at night.
+| A plus will help the cart along,
+|     A minus holds it back,
+| And zero means that you may pull
+|     Till all the sky is black.
 |
 | A shadow may be long or short,
 |     But not beyond the rope.
-| So turn the rope, you pulling sort,
+| So turn it till it points ahead,
 |     And give the cart some hope.
 :::
 
@@ -172,7 +179,7 @@ When she stood up, two long white lines were growing across the evening sky. Two
 >
 > **Cauchy-Schwarz:** $|\mathbf u\cdot\mathbf v|\le\|\mathbf u\|\,\|\mathbf v\|$. **Triangle inequality:** $\|\mathbf u+\mathbf v\|\le\|\mathbf u\|+\|\mathbf v\|$.
 
-The point in $\mathbf u\cdot\mathbf v$ is read "dot". The letter $\theta$ is a Greek letter, "theta", and it stands for the angle between the two arrows. It lies between 0° and 180°.
+The point in $\mathbf u\cdot\mathbf v$ is read "dot". The angle $\theta$ between two arrows lies between 0° and 180°.
 
 ## Alice's notebook
 

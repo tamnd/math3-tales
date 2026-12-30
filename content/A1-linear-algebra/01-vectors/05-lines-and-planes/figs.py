@@ -8,7 +8,7 @@ from sums import FLY_A, FLY_B, FOOT, GAP, LAMP, NORMAL, ROOF, START, STEP, A, B,
 SKY, HILL, GLASS, SHADE = '#cfe3f0', '#b9c99a', '#bcdcea', '#555555'
 TEXT = {
     'en': dict(
-        c=',', d='.', east='km to the east', north='km to the north', high='height in km', plane='aeroplane', gap='1 km', only='The heights are stretched.', minutes='minutes',
+        c=',', d='.', east='km to the east', north='km to the north', high='height in km', plane='aeroplane', gap='1 km', only='The axis of the heights is stretched.', minutes='minutes',
         cases=[('They cross', 'one common point'), ('Parallel', 'no common point'), ('The same line', 'all points common'), ('Skew', 'no common point')],
         path='x + 2y = 7', two='two pens', one='one pencil', lamp='lamp', roof='roof', side='seen from the side', dist='distance', points='x, y and z in metres',
         road=[('A line', 'a point and an arrow'), ('Two lines', 'cross, parallel, skew'), ('An equation', 'and its normal'), ('A plane', 'two pens or one pencil'), ('A distance', 'along the normal')],
@@ -17,13 +17,13 @@ TEXT = {
                 'The line x + 2y = 7 with the step (2, -1) and the normal (1, 2) at a right angle', 'A sheet with two pens in it, and a sheet with a pencil that stands upright on it',
                 'The glass roof through three points on the axes, with a lamp above it, and the distance 0.71 metres along the normal', 'Five steps: a line, two lines, an equation, a plane, a distance']),
     'vi': dict(
-        c=';', d=',', east='km về phía đông', north='km về phía bắc', high='độ cao (km)', plane='máy bay', gap='1 km', only='Chiều cao đã được kéo giãn.', minutes='phút',
+        c=';', d=',', east='km về phía đông', north='km về phía bắc', high='độ cao (km)', plane='máy bay', gap='1 km', only='Trục độ cao vẽ giãn ra cho dễ nhìn.', minutes='phút',
         cases=[('Cắt nhau', 'một điểm chung'), ('Song song', 'không có điểm chung'), ('Trùng nhau', 'mọi điểm đều chung'), ('Chéo nhau', 'không có điểm chung')],
-        path='x + 2y = 7', two='hai cây bút', one='một cây bút chì', lamp='đèn', roof='mái kính', side='nhìn từ bên cạnh', dist='khoảng cách', points='x, y và z tính bằng mét',
-        road=[('Đường thẳng', 'một điểm, một mũi tên'), ('Hai đường', 'cắt, song song, chéo'), ('Phương trình', 'và pháp tuyến'), ('Mặt phẳng', 'hai bút hay một bút chì'), ('Khoảng cách', 'theo pháp tuyến')],
-        titles=['Oliver đứng trên gốc cây cụt, đầu đội nồi, tay cầm ô, hai vệt trắng cắt nhau phía trên đài quan sát', 'Bản đồ hai đường bay: cả hai đi qua (24; 10), A sau 2 phút và B sau 3 phút',
+        path='x + 2y = 7', two='hai cây bút mực', one='một cây bút chì', lamp='đèn', roof='mái kính', side='nhìn từ bên cạnh', dist='khoảng cách', points='x, y và z tính bằng mét',
+        road=[('Đường thẳng', 'một điểm, một mũi tên'), ('Hai đường', 'cắt, song song, chéo'), ('Phương trình', 'và pháp tuyến'), ('Mặt phẳng', 'bút mực hoặc bút chì'), ('Khoảng cách', 'theo pháp tuyến')],
+        titles=['Oliver đứng trên gốc cây cụt, đầu đội nồi, tay cầm ô, hai vệt trắng cắt nhau phía trên đài thiên văn', 'Bản đồ hai đường bay: cả hai đi qua (24; 10), A sau 2 phút và B sau 3 phút',
                 'Nhìn từ bên cạnh, A bay ở độ cao 9 kilômét và B ở 10 kilômét phía trên cùng một chỗ của bản đồ', 'Bốn hình nhỏ: hai đường cắt nhau, hai đường song song, một đường có hai tên, con đường dưới cây cầu',
-                'Đường thẳng x + 2y = 7 với bước (2; -1) và vector pháp tuyến (1; 2) vuông góc với nó', 'Một tờ giấy có hai cây bút nằm trong, và một tờ giấy có cây bút chì đứng vuông góc trên đó',
+                'Đường thẳng x + 2y = 7 với bước (2; -1) và vector pháp tuyến (1; 2) vuông góc với nó', 'Một tờ giấy có hai cây bút mực nằm trong, và một tờ giấy có cây bút chì đứng vuông góc trên đó',
                 'Mái kính đi qua ba điểm trên ba trục, ngọn đèn phía trên, và khoảng cách 0,71 mét theo pháp tuyến', 'Năm bước: đường thẳng, hai đường, phương trình, mặt phẳng, khoảng cách']),
 }
 
@@ -211,10 +211,12 @@ def roof(t, num):
         a, b = p(*e)
         s.text(a + (-12 if name != 'y' else 12), b + 6, name, italic=True)
     s.poly([p(*q) for q in ROOF], GLASS, BLUE, 2.5, .72)
+    # the pole goes straight up from the glass, where z = 1/6
+    s.line(*p(1, 1, 1 / 6), *p(*LAMP), '#8a6a45', 5)
     s.line(*p(*LAMP), *p(*FOOT), ORANGE, 4)
     s.dot(*p(*FOOT), INK, 4)
     s.dot(*p(*LAMP), '#e0b400', 9)
-    s.text(p(*LAMP)[0] + 14, p(*LAMP)[1] - 6, pair(t, LAMP), at='start', bold=True)
+    s.text(p(*LAMP)[0] + 16, p(*LAMP)[1] - 10, f"{t['lamp']} {pair(t, LAMP)}", at='start', bold=True)
     for q, dx, dy, side in zip(ROOF, (14, 0, 14), (20, 26, -4), ('start', 'middle', 'start'), strict=True):
         s.dot(*p(*q), BLUE, 5)
         s.text(p(*q)[0] + dx, p(*q)[1] + dy, pair(t, q), BLUE, at=side, bold=True, size=15)

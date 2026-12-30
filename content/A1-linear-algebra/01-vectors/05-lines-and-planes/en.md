@@ -17,8 +17,8 @@ On the top Oliver climbed on a tree stump and waved the umbrella at the sky. "Th
 | A sheep on the hillside stepped quickly aside
 |     And looked at the boy on the stump.
 |
-| The first was at nine and the second at ten,
-|     The second came one minute late.
+| The first flew nine high and the second flew ten,
+|     And came there a minute too late.
 | They drew a great cross on the evening, and then
 |     Flew on to their supper at eight.
 |
@@ -28,7 +28,7 @@ On the top Oliver climbed on a tree stump and waved the umbrella at the sky. "Th
 |     And ask it the minute and hour.
 :::
 
-Two roads that cross on the ground have a crossing. These two had crossed on the sky and had none. How does one write down a road in the sky so exactly that one can see this?
+Where two roads cross on the ground there is a crossing, and one can stand on it. The two trails had crossed in the sky, and there was no such place. How does one write down a road in the sky so exactly that one can see this?
 
 ## A place, an arrow and a clock
 
@@ -52,22 +52,26 @@ The arrow must not be $\mathbf 0$, for then the aeroplane would hang in the air 
 
 ![Figure 2. The map from above. The numbers beside the dots are minutes.](figs/02-en.svg)
 
-On the map, both trails go through the place 24 to the east and 10 to the north. But A is there after 2 minutes and B after 3 minutes. So they do not come at the same time. And they are not at the same height either, for A flies at 9 kilometres and B at 10. Oliver had looked at the map of the sky, and a map has no heights. In the whole flight the two are never nearer to each other than 12 kilometres.
+On the map, both trails go through the place 24 to the east and 10 to the north. But A is there after 2 minutes and B after 3 minutes. So they do not come at the same time. And they are not at the same height either, for A flies at 9 kilometres and B at 10. Oliver had looked at the map of the sky, and a map has no heights. The two are nearest to each other after 2.5 minutes. Then A is at $(30,12.5,9)$ and B at $(21.5,4,10)$, and the arrow between them, $(8.5,8.5,-1)$, is more than 12 kilometres long.
 
-![Figure 3. The same flight from the side. One trail passes above the other.](figs/03-en.svg)
+![Figure 3. The same flight from the side. One trail passes above the other. The numbers beside the dots are minutes: 3 stands above 2.](figs/03-en.svg)
 
-These are two different questions, and one must not mix them. Do the two *lines* have a common point? For this we give each line its own clock, $t$ and $s$, and look for any two times that give the same place. East and north agree only for $t=2$ and $s=3$, and then the heights are 9 and 10. So there is no common point. Do the two *aeroplanes* meet? For this they would need a common point at the same time. That is much more to ask.
+These are two different questions, and one must not mix them. Do the two *lines* have a common point? For this we give each line its own clock, $t$ and $s$, and look for any two times that give the same place. East gives $12t=9+5s$ and north gives $5t=-26+12s$. To lose $s$, we multiply the first by 12 and the second by 5:
+
+$$144t=108+60s,\qquad25t=-130+60s$$
+
+The difference is $119t=238$, so $t=2$, and then $24=9+5s$ gives $s=3$. No other pair of times will do. But at these times the heights are 9 and 10, so there is no common point. Do the two *aeroplanes* meet? For this the lines need a common point, and both pilots must come to it at the same time.
 
 ## How two lines can lie
 
-Two lines in space that have different directions and no common point are called **skew**. A road and a bridge over it are skew. On a flat sheet this cannot happen, because there lines with different directions always cross. There are four cases:
+Two lines in space that are not parallel and have no common point are called **skew**. A road and a bridge over it are skew. On a flat sheet this cannot happen, because there two lines that are not parallel always cross. There are four cases:
 
 | Two lines | Directions | Common points | Example |
 |---|---|---|---|
-| They cross | Different | One | Two streets at a corner |
+| They cross | Not parallel | One | Two streets at a corner |
 | Parallel | Multiples of each other | None | The two rails of a railway |
 | The same line | Multiples of each other | All | One road with two names |
-| Skew, only in space | Different | None | A road and the bridge above it |
+| Skew, only in space | Not parallel | None | A road and the bridge above it |
 
 ![Figure 4. Four ways for two lines. The fourth needs space.](figs/04-en.svg)
 
@@ -75,19 +79,19 @@ The third row needs a warning. The line of A can also be written as $(24,10,9)+t
 
 ## A line that is an equation
 
-On the sheet with the map there was also the straight path to the observatory, $(1,3)+t\,(2,-1)$. Here $x=1+2t$ and $y=3-t$. Alice added the first number and twice the second, and the clock went away:
+On the map there was also a straight path that went past the foot of the hill, $(1,3)+t\,(2,-1)$. Here $x=1+2t$ and $y=3-t$. Alice added the first number and twice the second, and the clock went away:
 
 $$x+2y=(1+2t)+2\,(3-t)=7$$
 
-So every point of the path has $x+2y=7$. The other way round, take any point with $x+2y=7$ and put $t=3-y$. Then $y=3-t$ and $x=7-2y=1+2t$, so the point is on the path. The path and the equation have exactly the same points. The left side is the dot product of $\mathbf n=(1,2)$ with $(x,y)$. The dot product of two arrows is 0 if they make a right angle, and here $\mathbf n\cdot(2,-1)=2-2=0$. So a step along the path does not change $x+2y$, and it stays 7 for ever. The arrow $\mathbf n$ stands at a right angle to the path and is called a **normal** of it.
+So every point of the path has $x+2y=7$. The other way round, take any point with $x+2y=7$. At which time would a walker be there? The rule $y=3-t$, read backwards, gives $t=3-y$. At this time the first number of the path is $1+2t=1+2(3-y)=7-2y$, and this is just the $x$ of our point. So the point is on the path. The path and the equation have exactly the same points. The left side is the dot product of $\mathbf n=(1,2)$ with $(x,y)$. The dot product of two arrows is 0 if they make a right angle, and here $\mathbf n\cdot(2,-1)=2-2=0$. So a step along the path does not change $x+2y$, and it stays 7 for ever. The arrow $\mathbf n$ stands at a right angle to the path and is called a **normal** of it.
 
 ![Figure 5. The path x + 2y = 7 and its normal (1, 2).](figs/05-en.svg)
 
 ## A sheet with a pencil on it
 
-Then the first real rain began, and they went in. Over the stairs of the observatory there was a sloping glass roof, as flat as a sheet of paper. It ended at the wall, but one can think it larger and larger. A flat sheet without an edge is called a **plane**.
+Then the first real rain began, and they went in. Over the stairs of the observatory there was a sloping glass roof, as flat as a sheet of paper. It ended at the wall, but in our thoughts it can go on and on. A flat sheet without an edge is called a **plane**.
 
-One can describe a plane with two pens. Put them on a sheet of paper from one point $\mathbf p$, in different directions $\mathbf u$ and $\mathbf v$. With $\mathbf p+s\,\mathbf u+t\,\mathbf v$ one comes to every point of the sheet. If the pens lie along one line, one comes only to the points of this line.
+One can describe a plane with two pens. Lay them on a sheet of paper so that both start at one point $\mathbf p$ and do not lie along one line. They are two arrows $\mathbf u$ and $\mathbf v$. With $\mathbf p+s\,\mathbf u+t\,\mathbf v$ one comes to every point of the sheet. If the pens lie along one line, one comes only to the points of this line.
 
 But one pencil is enough, if it stands upright on the sheet. All arrows in the sheet make a right angle with it. This is the normal $\mathbf n$ of the plane, and a point $\mathbf x$ is in the plane exactly when the arrow from $\mathbf p$ to $\mathbf x$ is orthogonal to $\mathbf n$:
 
@@ -101,11 +105,11 @@ $$2x+3y+6z=6$$
 
 Each of the three points fits: $2\cdot3=6$, $3\cdot2=6$ and $6\cdot1=6$. The three numbers in front, $(2,3,6)$, are a normal. Two arrows in the roof are $(-3,2,0)$ and $(-3,0,1)$, and their dot products with $(2,3,6)$ are $-6+6=0$ and $-6+6=0$. Each other arrow in the roof is a combination of these two, so its dot product with $(2,3,6)$ is 0 as well.
 
-In space, one such equation is always a plane and never a line, if the three numbers in front are not all 0. Even $x+2y=7$ is a plane in space. The height $z$ is not mentioned, so it may be anything, and a wall stands on the path. To get a line in space, we need two such equations at the same time: two planes that cut each other.
+In space, one such equation is always a plane and never a line, if the three numbers in front are not all 0. For if $\mathbf p$ is one point that fits, the equation says that $\mathbf n\cdot\mathbf x$ is the same as $\mathbf n\cdot\mathbf p$, and this is the upright pencil again. Even $x+2y=7$ is a plane in space. The height $z$ is not mentioned, so it may be anything, and a wall stands on the path. To get a line in space, we need two such equations at the same time: two planes that cut each other.
 
 ## How far is it to the glass?
 
-A lamp hung above the roof at the point $(1,1,1)$. Oliver wanted to know its distance from the glass, because he still had the umbrella in his hand. He put the point into the equation. On the left he got $2+3+6=11$, and the roof has 6. So he said that the lamp was 5 metres away.
+Outside, a lamp burned on a pole above the roof, so that people could find the observatory in the dark. It was at the point $(1,1,1)$. Oliver wanted to know its distance from the glass, because he still had the umbrella in his hand. He put the point into the equation. On the left he got $2+3+6=11$, and the roof has 6. So he said that the lamp was 5 metres away.
 
 Everybody could see that it was less than one metre. The equation of the roof can also be written as $4x+6y+12z=12$, and then the same sum gives 10. So the 5 cannot be the distance. It depends on the length of the normal.
 
@@ -115,9 +119,9 @@ $$\frac{2\cdot(-2)+3\cdot1+6\cdot1}{\sqrt{2^2+3^2+6^2}}=\frac{5}{7}\approx0.71$$
 
 ![Figure 7. The roof in space and from the side. The distance goes along the normal.](figs/07-en.svg)
 
-The lamp was 71 centimetres from the glass, and the 5 was right after all, if one divides it by the 7. With the doubled equation we get $10/14$, which is the same.
+The lamp was 71 centimetres from the glass. And the 5 on top is Oliver's 5. The dot product of $\mathbf n$ with the arrow from $\mathbf p$ to $\mathbf q$ is $\mathbf n\cdot\mathbf q-\mathbf n\cdot\mathbf p$, and for the lamp $\mathbf q$ this is $11-6$. He had only forgotten to divide by 7. With the doubled equation we get $10/14$, which is the same.
 
-Lines and planes work together in every picture that a computer makes of a room. A ray of light is a line, a wall is a plane, and the computer calculates the $t$ at which the ray comes to the wall. And in the control towers of airports, people and computers ask the lines of all aeroplanes the two questions of this tale, where and when.
+Many programs that draw a room on a screen work with lines and planes. A ray of light is a line, a wall is a plane, and the program calculates the $t$ at which the ray comes to the wall. And in the control towers of airports, people and computers ask the lines of all aeroplanes the two questions of this tale, where and when.
 
 ## The road so far
 
@@ -141,12 +145,12 @@ The rain drummed on the glass, and Oliver used the saucepan for a leak. Alice re
 | A plane is a sheet. With two pens on it, crossed,
 |     You reach every place that is there.
 | Or stand up one pencil, and nothing is lost:
-|     One tilt of it tilts the whole square.
+|     The sheet turns with it everywhere.
 |
 | How far is the lamp from the glass? Do not guess,
-|     But go as the pencil would stand.
-| And if your sum tells you five metres, no less,
-|     Divide by the pencil in hand.
+|     But walk as the pencil would lead.
+| The sum with the pencil gives five. It is less:
+|     Divide by its length, as agreed.
 :::
 
 On the way down Alice was still thinking about the pencil. If somebody gives us the two pens on the sheet, there must be a pencil that stands upright on both of them. We can see it. But how do we calculate it? The professor said that he would need a screwdriver for that, and that the table in his study had been waiting for one since Easter.
@@ -187,6 +191,6 @@ The letter $\mathbf x$ stands for any point of the line or of the plane, and $\m
 
 ## History notes
 
-**A thousand feet of air.** The people who watch over the sky do not wait until two aeroplanes are at the same point. The handbook for air traffic controllers in the United States says how much height must lie between two aeroplanes on instrument flights whose ways may cross. Up to 41,000 feet this height is as a rule 1,000 feet, which is about 300 metres. Above this height it is 2,000 feet. So one trail passes over the other, and on the map we see a cross. The two ways are then skew lines: they have different directions and no common point.
+**A thousand feet of air.** The people who watch over the sky do not wait until two aeroplanes are at the same point. The handbook for air traffic controllers in the United States says how much height must lie between two aeroplanes on instrument flights whose ways may cross. Up to 41,000 feet this height is as a rule 1,000 feet, which is about 300 metres. Above this height it is 2,000 feet. So one trail passes over the other, and on the map we see a cross. The two ways are then skew lines: they are not parallel and have no common point.
 
 *Source: Federal Aviation Administration, Order JO 7110.65, Air Traffic Control, chapter 4, section 5.*

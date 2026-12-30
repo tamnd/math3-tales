@@ -16,7 +16,7 @@ TEXT = {
                 'Ropes of one length in different directions from one point, and their shadows on the lane inside the circle', 'All four pull along the lane in front of the cart, and the wheel is out of the rut',
                 'Five steps: a wasted pull, right angle, shadow, cosine, a limit']),
     'vi': dict(
-        c=';', d=',', lane='con đường', way='hướng phải đi', rope='sợi dây', light='ánh sáng', shade='bóng p', rest='phần còn lại', third='cạnh thứ ba', sides='hai cạnh', right='góc vuông', other='không vuông',
+        c=';', d=',', lane='con đường', way='lối xe cần đi', rope='sợi dây', light='ánh sáng', shade='bóng p', rest='phần còn lại', third='cạnh thứ ba', sides='hai cạnh', right='góc vuông', other='không vuông',
         product='tích vô hướng', along='dọc theo đường', back='ngả về sau', ahead='hướng tới trước', long='độ dài sợi dây',
         road=[('Cú kéo vô ích', 'vì vuông góc'), ('Góc vuông', 'tích vô hướng bằng 0'), ('Cái bóng', 'hình chiếu'), ('Côsin', 'góc giữa hai mũi tên'), ('Giới hạn', 'Cauchy-Schwarz')],
         titles=['Giáo sư đứng ngoài ruộng bên cạnh đường, kéo xe táo theo hướng vuông góc với con đường', 'Sợi dây (1; 3) in bóng (2; 1) lên con đường (4; 2), phần còn lại (-1; 2) vuông góc với đường',
@@ -51,22 +51,22 @@ def cart(s, x, y, rut):
 
 
 def wasted(t, num):
-    s = Sheet(700, 440)
-    s.rect(0, 0, 700, 440, FIELD)
-    s.rect(0, 110, 700, 120, SAND)
-    s.line(0, 110, 700, 110, '#c9bda0', 2)
-    s.line(0, 230, 700, 230, '#c9bda0', 2)
-    s.path('M300 196Q392 222 470 200L470 208Q392 232 300 204Z', '#a08a60')
-    cart(s, 330, 200, True)
-    s.line(330, 160, 330, 304, '#6e5330', 5)
-    corner(s, 330, 232, 270, 20)
-    s.add(kit.person('abel', 313, 426, .92, 1, 75))
-    s.add(kit.person('alice', 520, 420, .9, -1, 10), kit.person('oliver', 610, 420, .9, -1))
-    s.arrow(520, 180, 640, 180, BLUE, 5, head=17)
-    s.text(580, 164, t['way'], BLUE, bold=True)
-    s.arrow(280, 300, 280, 400, ORANGE, 5, head=17)
-    s.text(264, 356, t['rope'], ORANGE, at='end', bold=True)
-    s.text(60, 176, t['lane'], size=15)
+    s = Sheet(700, 390)
+    s.rect(0, 0, 700, 390, FIELD)
+    s.rect(0, 232, 700, 132, SAND)
+    s.line(0, 232, 700, 232, '#c9bda0', 2)
+    s.line(0, 364, 700, 364, '#c9bda0', 2)
+    s.path('M300 344Q392 370 470 348L470 356Q392 380 300 352Z', '#a08a60')
+    cart(s, 330, 348, True)
+    s.add(kit.person('abel', 294, 190, .92, 1, -40))
+    s.line(330, 119, 330, 306, '#6e5330', 5)
+    corner(s, 330, 232, 0, 20)
+    s.add(kit.person('alice', 520, 206, .9, -1, 10), kit.person('oliver', 610, 206, .9, -1))
+    s.arrow(520, 316, 640, 316, BLUE, 5, head=17)
+    s.text(580, 300, t['way'], BLUE, bold=True)
+    s.arrow(236, 206, 236, 100, ORANGE, 5, head=17)
+    s.text(220, 158, t['rope'], ORANGE, at='end', bold=True)
+    s.text(70, 306, t['lane'], size=15)
     return s
 
 
@@ -143,20 +143,24 @@ def five(t, num):
 
 
 def turning(t, num):
-    s, x, y, r = Sheet(700, 330), 350, 250, 180
+    s, x, y, r = Sheet(700, 370), 350, 220, 180
     s.rect(60, y - 7, 580, 14, '#e9dcbb')
     s.arc(x, y, r, 0, 180, GREY, 1.5)
     for i, a in enumerate((25, 62, 125)):
         c, d = r * cos(radians(a)), r * sin(radians(a))
-        s.line(x + c, y - d, x + c, y, GREY, 1.5, '5 4')
+        level = y + (56, 28, 28)[i]
+        s.line(x + c, y - d, x + c, level, GREY, 1.5, '5 4')
         s.arrow(x, y, x + c, y - d, ORANGE, 5, head=17)
-        s.line(x, y - 4 + 4 * i, x + c, y - 4 + 4 * i, (INK, '#6d6d6d', INK)[i], 4)
+        s.line(x, level, x + c, level, INK, 8)
+        s.text(x + (r + 20) * cos(radians(a)), y - (r + 20) * sin(radians(a)) + 5, 'ABC'[i], ORANGE, bold=True, size=18)
+        s.text(x - 16 if i == 0 else x + c + (16 if c > 0 else -16), level + 6, 'ABC'[i], bold=True, size=18)
         corner(s, x + c, y, 90 if c > 0 else 0, 10)
     s.dot(x, y, INK, 6)
     for e in (-1, 1):
-        s.line(x + e * r, y - 14, x + e * r, y + 30, INK, 2)
-    s.size(x, y + 24, x + r, y + 24, t['long'], gap=22)
-    s.size(x - r, y + 24, x, y + 24, t['long'], gap=22)
+        s.line(x + e * r, y - 14, x + e * r, y + 96, INK, 2)
+    s.line(x, y, x, y + 96, INK, 2)
+    s.size(x, y + 90, x + r, y + 90, t['long'], gap=22)
+    s.size(x - r, y + 90, x, y + 90, t['long'], gap=22)
     return s
 
 
@@ -174,8 +178,8 @@ def together(t, num):
     s.arrow(320, 282, 640, 282, ORANGE, 5, head=17)
     s.line(320, 292, 640, 292, INK, 6)
     s.text(306, 288, t['rope'], ORANGE, at='end', bold=True)
-    for i in range(5):
-        s.add(f'<circle cx="{60 + 26 * i}" cy="{276 + 6 * (i % 2)}" r="7" fill="{APPLE}"/>')
+    for i in range(11):
+        s.add(f'<circle cx="{24 + 20 * i}" cy="{274 + 9 * (i % 2)}" r="7" fill="{APPLE}"/>')
     s.arrow(330, 40, 470, 40, BLUE, 5, head=17)
     s.text(318, 46, t['way'], BLUE, at='end', bold=True)
     return s

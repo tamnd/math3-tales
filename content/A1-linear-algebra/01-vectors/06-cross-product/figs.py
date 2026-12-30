@@ -9,18 +9,18 @@ WALL, WOOD, SKIN, GREEN, STEEL = '#efe3cc', '#9a7b4f', '#f0c8a0', '#3b7d4f', '#8
 TEXT = {
     'en': dict(
         c=',', d='.', against=['against the clock', 'thumb up'], out=['against the clock', 'the screw comes out'], into=['with the clock', 'the screw goes in'], mat='area 6', base='base 2', height='height 3', high='height 2', none='area 0',
-        volume='volume 6 · 2 = 12', torque='torque', hinge='hinge', knob='handle', door=['at the handle', 'close to the hinge', 'towards the hinge'], up='up', down='down', top='table top',
+        volume='volume 6 · 2 = 12', torque='torque', hinge='hinge', knob='handle', door=['at the handle', 'close to the hinge', 'close to the hinge', 'towards the hinge'], up='up', down='down', top='table top',
         road=[('A screw', 'a turn has a side'), ('A third arrow', 'at right angles'), ('Its length', 'the area of the mat'), ('A box', 'the triple product'), ('A door', 'torque')],
-        titles=['Oliver kneels on the table with a screwdriver, the professor lies under it and holds the leg, and the cat walks away', 'A right hand with the thumb up, a screw that turns against the clock and comes out, a screw that turns with the clock and goes in',
+        titles=['Oliver kneels on the table with a screwdriver, the professor lies under it and holds the leg, and the cat sits in the window', 'A right hand with the thumb up, a screw that turns against the clock and comes out, a screw that turns with the clock and goes in',
                 'On the table top lie u = (2, 0, 0) and v = (1, 3, 0); u x v = (0, 0, 6) stands up and v x u = (0, 0, -6) points down', 'A parallelogram with base 2, height 3 and area 6, and beside it two parallel arrows with area 0',
-                'A crooked box on a mat of area 6 with height 2 and volume 12', 'Three doors from above: a push at the handle, a push close to the hinge, a push towards the hinge, with the torques 8, 1 and 0', 'Five steps: a screw, a third arrow, its length, a box, a door']),
+                'A crooked box on a mat of area 6 with height 2 and volume 12', 'Four doors from above: 10 newtons at the handle, 10 and 80 newtons close to the hinge, 10 newtons towards the hinge, with the torques 8, 1, 8 and 0', 'Five steps: a screw, a third arrow, its length, a box, a door']),
     'vi': dict(
-        c=';', d=',', against=['ngược chiều kim đồng hồ', 'ngón cái chỉ lên'], out=['ngược chiều kim đồng hồ', 'đinh vít trồi lên'], into=['theo chiều kim đồng hồ', 'đinh vít ăn xuống'], mat='diện tích 6', base='đáy 2', height='cao 3', high='cao 2', none='diện tích 0',
-        volume='thể tích 6 · 2 = 12', torque='mômen lực', hinge='bản lề', knob='tay nắm', door=['ở tay nắm', 'sát bản lề', 'hướng về bản lề'], up='lên', down='xuống', top='mặt bàn',
-        road=[('Đinh vít', 'vòng xoay chọn một phía'), ('Mũi tên thứ ba', 'vuông góc với cả hai'), ('Độ dài', 'diện tích tấm thảm'), ('Chiếc hộp', 'tích hỗn tạp'), ('Cánh cửa', 'mômen lực')],
-        titles=['Oliver quỳ trên bàn cầm tuốc nơ vít, giáo sư nằm dưới gầm giữ chân bàn, còn con mèo bỏ đi', 'Bàn tay phải với ngón cái chỉ lên, đinh vít xoay ngược chiều kim đồng hồ thì trồi lên, xoay theo chiều kim đồng hồ thì ăn xuống',
+        c=';', d=',', against=['ngược chiều kim đồng hồ', 'ngón cái chỉ lên'], out=['ngược chiều kim đồng hồ', 'đinh vít trồi lên'], into=['theo chiều kim đồng hồ', 'đinh vít đi xuống'], mat='diện tích 6', base='đáy 2', height='cao 3', high='cao 2', none='diện tích 0',
+        volume='thể tích 6 · 2 = 12', torque='mômen lực', hinge='bản lề', knob='tay nắm', door=['ở tay nắm', 'sát bản lề', 'sát bản lề', 'hướng về bản lề'], up='lên', down='xuống', top='mặt bàn',
+        road=[('Đinh vít', 'xoay chiều nào, đi phía ấy'), ('Mũi tên thứ ba', 'vuông góc với cả hai'), ('Độ dài', 'diện tích tấm thảm'), ('Chiếc hộp', 'tích hỗn tạp'), ('Cánh cửa', 'mômen lực')],
+        titles=['Oliver quỳ trên bàn cầm tuốc nơ vít, giáo sư nằm dưới gầm giữ chân bàn, còn con mèo ngồi ở cửa sổ', 'Bàn tay phải với ngón cái chỉ lên, đinh vít xoay ngược chiều kim đồng hồ thì trồi lên, xoay theo chiều kim đồng hồ thì ăn xuống',
                 'Trên mặt bàn có u = (2; 0; 0) và v = (1; 3; 0); u x v = (0; 0; 6) đứng thẳng lên và v x u = (0; 0; -6) chỉ xuống', 'Hình bình hành có đáy 2, chiều cao 3, diện tích 6, bên cạnh là hai mũi tên cùng phương có diện tích 0',
-                'Chiếc hộp xiên trên tấm thảm diện tích 6, cao 2, thể tích 12', 'Ba cánh cửa nhìn từ trên xuống: đẩy ở tay nắm, đẩy sát bản lề, đẩy về phía bản lề, với mômen lực 8, 1 và 0', 'Năm bước: đinh vít, mũi tên thứ ba, độ dài, chiếc hộp, cánh cửa']),
+                'Chiếc hộp xiên trên tấm thảm diện tích 6, cao 2, thể tích 12', 'Bốn cánh cửa nhìn từ trên xuống: đẩy 10 niutơn ở tay nắm, 10 rồi 80 niutơn sát bản lề, 10 niutơn về phía bản lề, với mômen lực 8, 1, 8 và 0', 'Năm bước: đinh vít, mũi tên thứ ba, độ dài, chiếc hộp, cánh cửa']),
 }
 
 
@@ -55,14 +55,16 @@ def table(t, num):
     s = Sheet(700, 410)
     s.rect(0, 0, 700, 410, WALL)
     s.rect(0, 336, 700, 74, '#c9a26b')
-    s.rect(560, 60, 90, 110, '#dfeef7', INK, 3)
-    s.line(605, 60, 605, 170, INK, 2)
+    s.rect(545, 70, 120, 130, '#dfeef7', INK, 3)
+    s.line(605, 70, 605, 200, INK, 2)
+    s.rect(533, 200, 144, 10, '#b18d5c', INK, 2)
     for x, lean in ((160, 0), (400, 9)):
         s.add(f'<g transform="rotate({lean} {x} 212)"><path d="M{x - 9} 212L{x - 7} 356H{x + 7}L{x + 9} 212Z" fill="{WOOD}" stroke="{INK}" stroke-width="2"/></g>')
     s.rect(112, 196, 350, 18, '#b18d5c', INK, 2, 3)
     s.add(f'<g transform="translate(296 372) rotate(90)">{kit.person("abel", 0, 0, .86, -1, 12)}</g>')
     # the screw is nearly out of the table top
     s.rect(397, 168, 7, 28, STEEL, INK, 1.2)
+    s.poly([(397, 196), (404, 196), (404, 224), (400, 234), (397, 224)], STEEL, INK, 1.2)
     s.poly([(391, 160), (410, 160), (404, 168), (397, 168)], STEEL, INK, 1.2)
     s.line(400, 159, 400, 132, STEEL, 5)
     s.rect(394, 104, 13, 30, '#c0392b', INK, 1.2, 4)
@@ -74,7 +76,7 @@ def table(t, num):
     s.path('M240 196Q230 168 256 164Q284 168 274 196Z', '#4f7fb0', INK, 1.5)
     s.path('M274 184Q290 184 290 170', stroke='#4f7fb0', width=5)
     s.add(kit.person('alice', 62, 366, .95, 1, -20))
-    s.add(kit.cat(590, 384, 1, INK, 1))
+    s.add(kit.cat(612, 200, 1, INK, 1))
     return s
 
 
@@ -189,28 +191,28 @@ def box(t, num):
 
 
 def door(t, num):
-    s = Sheet(700, 230)
+    s = Sheet(700, 310)
     for i, word in enumerate(t['door']):
-        r, f, turns = DOOR[(0, 1, 3)[i]]
-        x, y, k, n = 26 + 232 * i, 126, 185, 6
+        r, f, turns = DOOR[i]
+        x, y, k, n = 26 + 174 * i, 206, 135, 1.7
         s.rect(x - 14, y - 70, 14, 90, '#bcae90', INK, 1.2)
         s.rect(x, y - 5, .8 * k, 10, '#d9b67c', INK, 1.2)
         s.poly([(x + .8 * k - 14, y + 5), (x + .8 * k - 14, y + 12), (x + .8 * k - 28, y + 12)], stroke=INK, width=3, closed=False)
         end = x + r * k
         if turns:
             s.rect(x, y - f * n - 5, r * k, f * n, '#f6d9bd', opacity=.9)
-            s.arrow(end, y - 5, end, y - 5 - f * n, ORANGE, 5, head=15)
-            s.text(end + 14, y - 44, 'F', ORANGE, at='start', bold=True, size=18)
+            s.arrow(end, y - 5, end, y - 5 - f * n, ORANGE, 4, head=15 if f > 20 else 10)
+            s.text(end + 10 if i else end - 4, y - 16 if i else y - 32, f'F = {f} N', ORANGE, at='start' if i else 'end', bold=True)
         else:
-            s.arrow(end + f * n, y, end + 2, y, ORANGE, 5, head=15)
-            s.text(end + 34, y - 14, 'F', ORANGE, bold=True, size=18)
+            s.arrow(end + 4 + f * n, y, end + 4, y, ORANGE, 4, head=10)
+            s.text(end + 6, y - 16, f'F = {f} N', ORANGE, at='end', bold=True)
         s.arrow(x, y + 22, end, y + 22, BLUE, 4, head=9 if r < .2 else 14)
         s.text(max(x + r * k / 2, x + 12), y + 46, 'r', BLUE, bold=True, size=18)
         s.add(f'<circle cx="{x}" cy="{y}" r="5" fill="{INK}"/>')
-        s.text(x + 84, 24, word, bold=True)
-        s.text(x + 84, 210, f"{t['torque']}: {round(r * f * turns)}", bold=True)
-    s.text(12, 88 - 40, t['hinge'], at='start', size=14)
-    s.text(26 + .8 * 185, 172, t['knob'], size=14)
+        s.text(x + 58, 26, word, bold=True, size=15)
+        s.text(x + 58, 290, f"{t['torque']}: {round(r * f * turns)}", bold=True)
+    s.text(12, 126, t['hinge'], at='start', size=14)
+    s.text(26 + .8 * 135 - 10, 252, t['knob'], size=14)
     return s
 
 

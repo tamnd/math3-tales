@@ -5,22 +5,22 @@ form: 2
 
 Oliver had looked for the fourth dimension since supper, and he had already searched behind the sofa. Three numbers say where a thing is in a room: forwards, sideways and up. So a fourth number, he thought, must be a fourth way to go, and somebody had put it where one does not dust. He came out with a button, half a biscuit and the cat.
 
-He had a reason to hurry. Professor Abel had shaken hands that morning with a creature from a hundred dimensions, and it was still in the house. The professor had a sheet with its hundred numbers, and Alice read them aloud by the fire. Number 1 was 138, its height in centimetres. Number 2 was 34, its shoe size. Number 3 was 4, the pieces of cake at tea. Number 4 was 1, the tables overturned this week. Oliver turned slowly to the mirror over the fireplace.
+He had a reason to hurry. Professor Abel had shaken hands that morning with a creature from a hundred dimensions, and it was still in the house. The professor had a sheet with its hundred numbers, and Alice read them aloud by the fire. Number 1 was 138, its height in centimetres. Number 2 was 34, its shoe size. Number 3 was 4, the pieces of cake at tea. Number 4 was 1, the tables overturned this week. Number 5 was 26, the teeth. Oliver turned slowly to the mirror over the fireplace.
 
 ![Figure 1. The search behind the sofa, and the sheet with the hundred numbers.](figs/01-en.svg)
 
 ::: {.verse}
 **Behind the Sofa**
 
-| He looked for the fourth one with lantern and stick,
+| He looked for the fourth one with lantern and broom,
 |     Behind and below and between.
-| He found there a biscuit, a button, a brick,
-|     The dustiest cat he had seen.
+| He found there the dustiest cat in the room,
+|     And half of a biscuit, once clean.
 |
 | He pointed up high and he pointed down low,
-|     To left, and to right, and to me.
+|     To left and to right and ahead.
 | "There's no other way for a finger to go,
-|     So where can the fourth of them be?"
+|     So where is the fourth one?" he said.
 |
 | It is not in the corner, it's not in the hall,
 |     It's not where the spiders have spun.
@@ -40,13 +40,15 @@ Alice took an apple from the bowl and described it with five numbers:
 
 This is the list $(150,7,12,3,80)$. The set of all lists of $n$ real numbers in a fixed order is called $\mathbb R^n$, and $n$ is its **dimension**. The apple as we have described it is one point in $\mathbb R^5$. A sheet of paper is $\mathbb R^2$ and a room is $\mathbb R^3$, because there two or three numbers are enough to say where a point is.
 
-So the dimension only counts how many numbers a list has. In $\mathbb R^3$ of the room the three numbers are three ways to go. But the fourth number of the apple is its sourness, and nobody points at sourness with a finger. Oliver had searched for a place, and it was a place on a list.
+So the dimension only counts how many numbers a list has. In $\mathbb R^3$ of the room the three numbers are three ways to go. But the fourth number of the apple is its sourness, and nobody points at sourness with a finger. Oliver had looked all over the room for the fourth number, and it stood in the fourth column of a table.
 
-A small photograph with 100 rows of 100 dots, in black and white, gives a number for the brightness of each dot. That is one vector in $\mathbb R^{10000}$. The only condition is that all agree on the order of the dots.
+A small photograph with 100 rows of 100 dots, in black and white, gives a number for the brightness of each dot. That is one vector in $\mathbb R^{10{,}000}$. The only condition is that all agree on the order of the dots.
+
+The same list can be called a point or a vector. We say point when it tells where something is, and vector when we add it, multiply it or use it as a move.
 
 ![Figure 2. A picture of the cat with 8 rows of 8 dots is a list of 64 numbers.](figs/02-en.svg)
 
-"Not every vector is an arrow," said Alice. "The arrow is only the first way we learn to see a vector."
+"On the river each list was an arrow," said Alice. "The arrow was our first picture of a vector. The list goes on where the picture stops."
 
 ## The shopping lists
 
@@ -82,19 +84,29 @@ The **angle** comes from the dot product, as in the plane:
 
 $$\cos\theta=\frac{\mathbf x\cdot\mathbf y}{\|\mathbf x\|\,\|\mathbf y\|}$$
 
-Neither list may be $\mathbf 0$, for one cannot divide by 0. And there is one more care to take. A cosine is never larger than 1 and never smaller than −1, and nobody has promised this for a fraction of long lists. But the inequality of Cauchy and Schwarz promises it, $|\mathbf x\cdot\mathbf y|\le\|\mathbf x\|\,\|\mathbf y\|$.
+Neither list may be $\mathbf 0$, for one cannot divide by 0. And there is one more care to take. A cosine is never larger than 1 and never smaller than −1, and nobody has promised this for our fraction when the lists have four numbers or a hundred. But the inequality of Cauchy and Schwarz promises it, $|\mathbf x\cdot\mathbf y|\le\|\mathbf x\|\,\|\mathbf y\|$.
 
-The reason is the rope and its shadow once more. The shadow of $\mathbf x$ on $\mathbf y$ is $t\,\mathbf y$ with $t=\frac{\mathbf x\cdot\mathbf y}{\|\mathbf y\|^2}$, and the rest is $\mathbf x-t\,\mathbf y$. Multiply out the square of the length of this rest, and it comes to $\|\mathbf x\|^2-\frac{(\mathbf x\cdot\mathbf y)^2}{\|\mathbf y\|^2}$. But the square of a length is a sum of squares, so it is never negative. Therefore $(\mathbf x\cdot\mathbf y)^2$ is never larger than $\|\mathbf x\|^2\|\mathbf y\|^2$, and the roots of both sides give the inequality. At no step did it matter how long the lists are, so it holds in each $\mathbb R^n$.
+Let us see it with Monday, $\mathbf x=(4,1,2,3)$, and Wednesday, $\mathbf y=(3,2,2,5)$. The squares of their lengths are 30 and 42, and their dot product is 33. As with the rope and its shadow, we take from $\mathbf x$ its shadow on $\mathbf y$. The shadow is $t\,\mathbf y$ with $t=\frac{33}{42}$, and the rest is $\mathbf x-t\,\mathbf y$. We multiply out the dot product of this rest with itself:
 
-For Monday and Wednesday the dot product is 33, and the squares of the lengths are 30 and 42. The square of the rest is $30-\frac{33^2}{42}\approx4.07$, which is not negative, as promised. The cosine is $33/\sqrt{30\cdot42}\approx0.93$, and the angle is about 22°. A small angle says that the two days have nearly the same mixture, even if one basket is larger. The baskets $(4,0,2,0)$ and $(0,1,0,3)$ have nothing in common. Their dot product is 0, and they are orthogonal.
+$$30-2t\cdot33+t^2\cdot42=30-2\cdot\frac{33^2}{42}+\frac{33^2}{42}=30-\frac{33^2}{42}\approx4.07$$
 
-A sum of two lists lies in one plane with them, however long they are. So one can still draw two arrows and their angle on paper:
+This is the square of a length. A sum of squares is never negative, so $\frac{33^2}{42}$ cannot be larger than 30, and $33^2$ cannot be larger than $30\cdot42$. Indeed, $1089$ is less than $1260$.
+
+With letters it is the same line. For $\mathbf y\neq\mathbf 0$ we take $t=\frac{\mathbf x\cdot\mathbf y}{\|\mathbf y\|^2}$, and
+
+$$0\le\|\mathbf x\|^2-2t\,(\mathbf x\cdot\mathbf y)+t^2\|\mathbf y\|^2=\|\mathbf x\|^2-\frac{(\mathbf x\cdot\mathbf y)^2}{\|\mathbf y\|^2}$$
+
+So $(\mathbf x\cdot\mathbf y)^2$ is never larger than $\|\mathbf x\|^2\|\mathbf y\|^2$, and the roots of both sides give the inequality. If $\mathbf y=\mathbf 0$, both sides are 0. At no step did it matter how many numbers a list has, so the inequality holds in each $\mathbb R^n$.
+
+Now Monday and Wednesday have an angle. Its cosine is $33/\sqrt{30\cdot42}\approx0.93$, and the angle is about 22°. A small angle says that the two days have nearly the same mixture, even if one basket is larger. The baskets $(4,0,2,0)$ and $(0,1,0,3)$ have nothing in common. Their dot product is 0, and they are orthogonal.
+
+If neither of two lists is a multiple of the other, their mixtures make a plane, as the two lamps did, and their sum is one of the mixtures. In this plane one measures as on paper. So one can still draw two arrows and their angle, however many numbers they have:
 
 ![Figure 4. Monday and Wednesday, drawn in the plane that contains both.](figs/04-en.svg)
 
-But one must not trust the picture for everything. In a square the diagonal makes an angle of 45° with a side. In $\mathbb R^4$ the diagonal $(1,1,1,1)$ has the length 2. Its dot product with the edge $(1,0,0,0)$ is 1, so the cosine is $\tfrac12$ and the angle is 60°. In $\mathbb R^{100}$ the diagonal has the length 10, the cosine is $\tfrac1{10}$, and the angle is about 84°. Each single edge is only a small part of the long diagonal there.
+But one must not trust the picture for everything. In a square the diagonal makes an angle of 45° with a side. In $\mathbb R^4$ the diagonal $(1,1,1,1)$ has the length 2. Its dot product with the edge $(1,0,0,0)$ is 1, so the cosine is $\tfrac12$ and the angle is 60°. In $\mathbb R^{100}$ the diagonal has the length 10, the cosine is $\tfrac1{10}$, and the angle is about 84°. The square of the diagonal is 100 there, and each of the hundred edges gives only 1 of it. So a single edge has little to do with the diagonal, and the angle between them is nearly a right one.
 
-![Figure 5. The diagonal and one edge in 2, 3, 4 and 100 dimensions.](figs/05-en.svg)
+![Figure 5. The diagonal and one edge in 2, 3, 4 and 100 dimensions. The number at the tip is the length of the diagonal if the edge is 1, and the last diagonal is cut short.](figs/05-en.svg)
 
 ## What is near?
 
@@ -112,7 +124,7 @@ In grams, the lemon is nearer to the apple than the other apple is. Oliver bit i
 
 A distance between lists depends on the units. Before one compares, one must decide how much each entry should count. Then the distance is useful. In this way a computer finds pictures, songs and texts that are like one another: each is a long list, and the computer looks for lists with a small distance or a small angle.
 
-## The equation that is a wall, and the one that stays at home
+## All baskets that cost 10
 
 Which baskets cost exactly 10? We look for the lists $\mathbf x$ in $\mathbb R^4$ with
 
@@ -120,7 +132,9 @@ $$0.50\,x_1+2\,x_2+4.50\,x_3+1.25\,x_4=10$$
 
 Tuesday's basket is one of them, and five loaves are another. In $\mathbb R^2$ one such equation gives a line, and in $\mathbb R^3$ a plane. In $\mathbb R^n$ the set is called a **hyperplane**. The price list is its normal, for if two baskets cost the same, their difference costs 0, and so it is orthogonal to the prices. The hyperplane also contains lists with negative numbers. They fit the equation, but nobody can carry them home in a basket.
 
-One thing does not come along. The cross product takes two arrows of $\mathbb R^3$ that are not parallel, and gives one that is at right angles to both. Up to its length and its sign there is only one there. In $\mathbb R^4$ the arrows $(0,0,1,0)$ and $(0,0,0,1)$ are both at right angles to $(1,0,0,0)$ and to $(0,1,0,0)$, and so are all their mixtures. The two arrows no longer choose one direction.
+## What stays at home
+
+One thing does not come along. The cross product takes two arrows of $\mathbb R^3$ that are not parallel, and gives one that is at right angles to both. In $\mathbb R^3$ all the arrows at right angles to both lie on one line. The area of the mat and the right hand then choose one of them. In $\mathbb R^4$ the arrows $(0,0,1,0)$ and $(0,0,0,1)$ are both at right angles to $(1,0,0,0)$ and to $(0,1,0,0)$, and so are all their mixtures. They fill a whole plane, and nothing says which of them the product should be.
 
 ## The road so far
 
@@ -139,7 +153,7 @@ The cat had gone back behind the sofa. Alice wrote on the back of the sheet with
 | You square all the numbers, you add, and you find
 |     The length, with a root at the end.
 | The dot and the angle have not stayed behind,
-|     And Cauchy and Schwarz still attend.
+|     However far wagons extend.
 |
 | The cross product only, which knew what to do
 |     When three was the number of ways,
@@ -195,6 +209,6 @@ The letter $n$ stands for any whole number from 1 up. The three dots mean "and s
 
 *Source: National Institute of Standards and Technology, Fiftieth Anniversary of First Digital Image Marked, 2007.*
 
-**A list for somebody far away.** On 16 November 1974 the radio telescope at Arecibo sent a message towards a crowd of stars about 25,000 light-years away. It was one list with 1,679 entries, and each entry was 0 or 1. Whoever receives it has only the order. But $1{,}679=23\cdot73$, and both are prime numbers. So there are not many ways to lay the list out as a rectangle, and in rows of 23 it is a picture with a small human being in it. A picture had become a vector, and a vector can become a picture again.
+**A list for somebody far away.** On 16 November 1974 the radio telescope at Arecibo sent a message towards a crowd of stars about 25,000 light-years away. It was one list with 1,679 entries, and each entry was 0 or 1. Whoever receives it has only the order. But $1{,}679=23\cdot73$, and both are prime numbers. So there are not many ways to lay the list out as a rectangle, and in rows of 23 it is a picture with a small human being in it. In this way a picture was sent as a list, and whoever finds the 23 can put it together again.
 
 *Source: Cornell Chronicle, 12 November 1999, on the Arecibo message.*

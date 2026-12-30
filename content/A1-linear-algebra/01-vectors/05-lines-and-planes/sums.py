@@ -32,6 +32,8 @@ if __name__ == '__main__':
     assert [at(B, FLY_B, t) for t in range(5)] == [(9, -26, 10), (14, -14, 10), (19, -2, 10), (24, 10, 10), (29, 22, 10)]
     near = min((size(minus(at(A, FLY_A, k / 1000), at(B, FLY_B, k / 1000))), k / 1000) for k in range(-9000, 9001))
     assert near[1] == 2.5 and 12 < near[0] < 12.1
+    assert at(A, FLY_A, 2.5) == (30, 12.5, 9) and at(B, FLY_B, 2.5) == (21.5, 4, 10) and round(size((8.5, 8.5, -1)), 2) == 12.06
+    assert (144 - 25, 108 + 130) == (119, 238) and 119 * 2 == 238
     # 12t = 9 + 5s and 5t = -26 + 12s have one solution, because 12 * 12 - 5 * 5 is not 0
     t, s = 2, 3
     assert 12 * t == 9 + 5 * s and 5 * t == -26 + 12 * s and 12 * 12 - 5 * 5 != 0

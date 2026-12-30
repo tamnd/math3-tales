@@ -22,15 +22,15 @@ TEXT = {
         oak='cây sồi', reeds='bụi lau', landing='bến', planned='đường định đi', real='đường đã đi', river='sông', east='đông', north='bắc', up='lên cao', s='s', c=';',
         first='thành phần thứ nhất: đông', second='thành phần thứ hai: bắc', legs=['sang đông 1 m', 'lên bắc 2 m'], buoy='phao', post='cọc', a4=['con thuyền', 'đổi chỗ hai số', 'sông chảy ngược'],
         start=['ở bến', 'ở giữa sông', 'gần bờ bên kia'], ends=['60 − 20 = 40', '50 − 30 = 20'], square='diện tích', long='độ dài √5', boat='thuyền (1; 2; 0)', gull='hải âu (1; 2; 2)',
-        len3='độ dài 3', len5='√5', m='m', road=[('Hai chuyển động', 'cùng một lúc'), ('Thống nhất', 'trục, thứ tự, đơn vị'), ('Viết danh sách', '(1; 2)'), ('Trượt và trừ', 'ngọn trừ gốc'), ('Đo độ dài', 'Pythagoras: √5')],
+        len3='độ dài 3', len5='√5', m='m', road=[('Hai chuyển động', 'cùng một lúc'), ('Thống nhất', 'trục, thứ tự, đơn vị'), ('Viết bộ số', '(1; 2)'), ('Trượt và trừ', 'ngọn trừ gốc'), ('Đo độ dài', 'Pythagoras: √5')],
         titles=['Dòng sông nhìn từ trên cao: đường đứt nét đi thẳng từ bến đến cây sồi, và đường thật đi đến bụi lau cách 50 mét về phía đông',
                 'Vị trí con thuyền sau 10, 20, 30, 40 và 50 giây nằm trên một đường thẳng',
-                'Một mũi tên sang đông 1 và lên bắc 2, bên cạnh là danh sách có hai thành phần 1 và 2',
+                'Một mũi tên sang đông 1 và lên bắc 2, bên cạnh là bộ số có hai thành phần 1 và 2',
                 'Ba mũi tên từ cùng một điểm: (1; 2), (2; 1) và (-1; 2)',
                 'Mũi tên (1; 2) vẽ ở ba chỗ trên dòng sông', 'Mũi tên từ chiếc phao ở (20; 30) đến cây cọc ở (60; 50) sang đông 40 và lên bắc 20',
                 'Tam giác có ba cạnh 1, 2 và căn 5, trên mỗi cạnh có một hình vuông với diện tích 1, 4 và 5',
                 'Con thuyền đi trên mặt nước, con hải âu bay cao thêm 2 mét phía trên, nên mũi tên của hải âu dài 3',
-                'Năm bước: hai chuyển động, thống nhất, viết danh sách, trượt và trừ, đo độ dài']),
+                'Năm bước: hai chuyển động, thống nhất, viết bộ số, trượt và trừ, đo độ dài']),
 }
 
 
@@ -235,6 +235,8 @@ def gull(t, num):
     s.text(at(.5, 0, 0)[0], oy + 21, 1, size=16, bold=True)
     s.text(at(1, 1, 0)[0] + 12, at(1, 1, 0)[1] + 14, 2, size=16, bold=True)
     s.line(*foot, *top, INK, 2.5, '7 6')
+    k, d = .13, (at(0, 0, 0)[0] - foot[0], at(0, 0, 0)[1] - foot[1])
+    s.poly([(foot[0] + k * d[0], foot[1] + k * d[1]), (foot[0] + k * d[0], foot[1] + k * d[1] - 20), (foot[0], foot[1] - 20)], stroke=INK, width=1.5, closed=False)
     s.text(foot[0] + 12, (foot[1] + top[1]) / 2 + 5, 2, at='start', size=16, bold=True)
     s.arrow(*at(0, 0, 0), *foot, BLUE, 4, head=15)
     s.arrow(*at(0, 0, 0), *top, ORANGE, 5, head=17)

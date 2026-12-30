@@ -65,7 +65,7 @@ Tales.start('attic-lamps', (box, lang) => {
   function draw() {
     const t = (x, s) => el('text', { x, y: 158, 'font-size': 16, 'text-anchor': 'middle', fill: '#fffdf7' }, s);
     svg.replaceChildren(el('rect', { width: W, height: H, fill: NIGHT }), el('rect', { x: 50, y: 18, width: 160, height: 122, fill: code(mix()) }), el('rect', { x: 210, y: 18, width: 160, height: 122, fill: code(card.goal) }),
-      el('rect', { x: 50, y: 18, width: 320, height: 122, fill: 'none', stroke: '#8b93a5', 'stroke-width': 2 }), t(130, vi ? 'Của bạn' : 'Yours'), t(290, vi ? 'Trên thẻ' : 'The card'),
+      el('rect', { x: 50, y: 18, width: 320, height: 122, fill: 'none', stroke: '#8b93a5', 'stroke-width': 2 }), t(130, vi ? 'Đèn của bạn' : 'Yours'), t(290, vi ? 'Màu trên thẻ' : 'The card'),
       el('rect', { x: 20, y: 236, width: 380, height: 5, fill: '#7a5a3a' }), ...bench.map((l, i) => lamp(70 + 90 * i, l, card.out !== l && at(l) > 0)));
     if (cat) svg.append(lamp(350, 'b', false), el('path', { d: 'M318 206C310 180 332 174 350 178C374 174 390 186 382 206ZM316 194a11 11 0 1 1 0.1 0ZM308 176L307 163L317 172ZM318 171L326 163L325 176Z', fill: '#0f1013', stroke: '#cdd3de', 'stroke-width': 1.2 }));
   }
