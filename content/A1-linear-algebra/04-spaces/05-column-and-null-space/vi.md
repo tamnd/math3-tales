@@ -3,7 +3,7 @@ title: Hai căn phòng bí mật của ma trận
 form: 2
 ---
 
-Cỗ máy trong nhà kho của ông Edmund có ba khe ở mặt trước và hai cửa ra ở mặt sau, và Oliver muốn biết con số thứ ba đã đi đâu mất.
+Cỗ máy trong nhà kho của ông Edmund có ba khe ở mặt trước và hai cửa ra ở mặt sau, và cậu bé Oliver muốn biết con số thứ ba đã đi đâu mất.
 
 Cậu bỏ vào $3$, $2$ và $0$, máy trả ra $3$ và $2$. Cậu cúi nhìn gầm máy. Cậu xin phép rồi nhìn cả vào túi áo ông Edmund. Sau đó cậu bỏ vào $2$, $1$ và $1$, và máy lại trả ra $3$ và $2$. Lần này không chỉ mất một con số nữa. Hai thứ khác nhau đã đi vào, mà ai đứng ở mặt sau thì không tài nào biết là thứ nào.
 
@@ -11,19 +11,19 @@ Cậu bỏ vào $3$, $2$ và $0$, máy trả ra $3$ và $2$. Cậu cúi nhìn g�
 
 $$A=\begin{pmatrix}1&0&1\\0&1&1\end{pmatrix},\qquad A\begin{pmatrix}x\\y\\z\end{pmatrix}=\begin{pmatrix}x+z\\y+z\end{pmatrix}$$
 
-Vậy là không ai lấy trộm con số thứ ba. Nó được cộng vào hai số kia, và ở trong đó thì khó nhận ra. Còn lại hai câu hỏi mà Alice mang về từ chỗ bác thợ xây. Cỗ máy này xây được những gì? Và nó đánh mất những gì?
+Vậy là không ai lấy trộm con số thứ ba. Nó được cộng vào hai số kia, và ở trong đó thì khó nhận ra. Nhưng cô bé Alice vẫn còn hai câu hỏi từ hôm gặp bác thợ xây. Cỗ máy này xây được những gì? Và máy đánh mất những gì?
 
 ![Hình 1. Đầu vào khác nhau, đầu ra như nhau.](figs/01-vi.svg)
 
 ## Máy xây được gì
 
-Hãy bỏ $1$ vào khe thứ nhất và để trống hai khe kia. Máy trả ra $(1;0)$, đúng bằng cột thứ nhất của $A$. Cũng vậy, khe thứ hai cho cột thứ hai $(0;1)$, khe thứ ba cho cột $(1;1)$. Để đỡ tốn giấy, ta viết các cột nằm ngang. Nếu dùng cả ba khe thì các kết quả được cộng lại:
+Hãy bỏ $1$ vào khe thứ nhất và để trống hai khe kia. Máy trả ra $(1;0)$, đúng bằng cột thứ nhất của $A$. Cũng vậy, khe thứ hai cho cột thứ hai $(0;1)$, khe thứ ba cho cột $(1;1)$. Để đỡ tốn giấy, ta viết các cột nằm ngang. Nếu dùng cả ba khe thì các kết quả được cộng lại. Ta viết chữ đậm $\mathbf x$ cho cả đầu vào $(x;y;z)$, và thế là
 
 $$A\mathbf x=x\,(1;0)+y\,(0;1)+z\,(1;1)$$
 
-Thế thì các cột chính là gạch, còn mỗi khe cho biết đặt bao nhiêu viên loại ấy. Tất cả những gì cỗ máy có thể xây là không gian sinh bởi các cột. Tập hợp này gọi là **không gian cột** của $A$, viết là $C(A)$. Đó là một không gian con, vì không gian sinh nào cũng vậy. Với cỗ máy trong nhà kho, đó là cả mặt phẳng, vì muốn có $(p;q)$ thì chỉ việc bỏ vào $(p;q;0)$.
+Thế thì các cột chính là gạch, còn mỗi khe cho biết đặt bao nhiêu viên loại ấy. Tất cả những gì cỗ máy có thể xây là không gian sinh bởi các cột. Tập hợp này là căn phòng thứ nhất của máy, gọi là **không gian cột** của $A$, viết là $C(A)$. Đó là một không gian con, vì không gian sinh nào cũng vậy. Với cỗ máy trong nhà kho, đó là cả mặt phẳng, vì muốn có $(p;q)$ thì chỉ việc bỏ vào $(p;q;0)$.
 
-Bên cạnh là một cỗ máy cũ hơn. Ông nội của ông Edmund mua nó vì nửa sau được giảm giá.
+Bên cạnh là một cỗ máy cũ hơn. Ông nội của ông Edmund mua máy này vì nửa sau được giảm giá. Giảm là phải, vì nửa sau chỉ lặp lại nửa trước.
 
 $$B=\begin{pmatrix}1&2\\2&4\end{pmatrix}$$
 
@@ -35,7 +35,7 @@ Cột thứ hai gấp đôi cột thứ nhất. Hai viên gạch nằm dọc the
 | $(3;5)$ | $(3;5;0)$ | không làm được |
 | $(0;0)$ | $(0;0;0)$ | $(0;0)$ |
 
-Vị khách đặt $(3;5)$ ở máy cũ nói rằng mình chờ được. Ông mang theo ghế xếp, ngồi chờ rất lịch sự. Nhưng phương trình $B\mathbf x=(3;5)$ không phải là chưa ai tìm ra nghiệm. Nó vô nghiệm, vì $5$ không gấp đôi $3$. Phương trình $A\mathbf x=\mathbf b$ có nghiệm nếu $\mathbf b$ nằm trong $C(A)$, còn không thì vô nghiệm. Căn phòng thứ nhất dùng vào việc ấy. Nó cho biết có nên mang ghế theo hay không.
+Vị khách đặt $(3;5)$ ở máy cũ nói rằng mình chờ được. Ông mang theo ghế xếp, ngồi chờ rất lịch sự. Nhưng phương trình $B\mathbf x=(3;5)$ không phải là chưa ai tìm ra nghiệm. Phương trình ấy vô nghiệm, vì $5$ không gấp đôi $3$. Phương trình $A\mathbf x=\mathbf b$ có nghiệm nếu $\mathbf b$ nằm trong $C(A)$, còn không thì vô nghiệm. Không gian cột, căn phòng thứ nhất, dùng vào việc ấy. Nhìn vào đó, chưa cần ngồi xuống đã biết chờ có ích gì không.
 
 ![Hình 2. Bên trái: ba cột của máy A đi được khắp mặt phẳng. Bên phải: máy cũ B chỉ xây được một đường thẳng, và đơn hàng (3; 5) nằm ngoài đường ấy.](figs/02-vi.svg)
 
@@ -43,11 +43,11 @@ Vị khách đặt $(3;5)$ ở máy cũ nói rằng mình chờ được. Ông m
 
 Trong lúc đó Oliver bỏ vào $-1$, $-1$ và $1$, và máy trả ra $0$ với $0$. Cậu bảo rằng cậu có làm gì đâu, và cỗ máy cũng xác nhận như thế.
 
-Những đầu vào nào biến mất kiểu ấy? Cần có $x+z=0$ và $y+z=0$, nghĩa là $x=-z$ và $y=-z$. Đó là các vector $t(-1;-1;1)$, với $t$ là số bất kỳ. Tất cả những đầu vào cho ra vector không hợp thành **không gian nghiệm** của $A$, viết là $N(A)$. Chữ N lấy từ tên tiếng Anh *null space*, trong đó *null* là một từ cổ có nghĩa là "không có gì".
+Còn đầu vào nào bỏ vào cũng mất tăm như thế? Cần có $x+z=0$ và $y+z=0$, nghĩa là $x=-z$ và $y=-z$. Đó là các vector $t(-1;-1;1)$, với $t$ là số bất kỳ. Tất cả những đầu vào cho ra $\mathbf 0$ hợp thành căn phòng thứ hai, gọi là **không gian nghiệm** của $A$, viết là $N(A)$, theo tên tiếng Anh *null space*. Gọi thế vì đó là mọi nghiệm của phương trình $A\mathbf x=\mathbf 0$. Vế phải phải là $\mathbf 0$, chứ nghiệm của các đơn hàng khác thì không ở phòng này.
 
-Đây cũng là một vương quốc, và ba cổng đều qua được nhanh chóng. Bỏ vào vector không thì ra vector không. Nếu $A\mathbf u=\mathbf 0$ và $A\mathbf v=\mathbf 0$ thì $A(\mathbf u+\mathbf v)=A\mathbf u+A\mathbf v=\mathbf 0$. Và $A(c\mathbf u)=c\,A\mathbf u=\mathbf 0$.
+Đây cũng là một vương quốc, và ba cổng đều qua được nhanh chóng. Bỏ vào $\mathbf 0$ thì ra $\mathbf 0$. Về tổng thì nhìn lại tấm biển đồng. Khi bỏ vào tổng của $(x;y;z)$ và $(x';y';z')$, cửa ra thứ nhất cho $(x+x')+(z+z')$, cũng chính là $(x+z)+(x'+z')$, và cửa ra thứ hai cũng vậy. Thế nên $A(\mathbf u+\mathbf v)=A\mathbf u+A\mathbf v$, và hai phần cùng cho ra $\mathbf 0$ thì tổng cũng cho ra $\mathbf 0$. Tương tự, $A(c\mathbf u)=c\,A\mathbf u$, mà $c$ lần $\mathbf 0$ vẫn là $\mathbf 0$.
 
-Trông nó giống như căn phòng chứa đồ bỏ đi. Nhưng hãy nhìn lại hai đầu vào ban sáng. Hiệu của chúng là $(3;2;0)-(2;1;1)=(1;1;-1)$, một vector của không gian nghiệm. Đó không phải là chuyện tình cờ. $A\mathbf u=A\mathbf v$ cũng có nghĩa là $A(\mathbf u-\mathbf v)=\mathbf 0$. Vậy cỗ máy lẫn hai đầu vào với nhau khi hiệu của chúng nằm trong $N(A)$, và chỉ khi ấy.
+Thoạt trông thì đây là phòng chứa đồ bỏ đi. Nhưng hãy nhìn lại hai đầu vào ban sáng. Hiệu của chúng là $(3;2;0)-(2;1;1)=(1;1;-1)$, một vector của không gian nghiệm. Đó không phải là chuyện tình cờ. Vì $A(\mathbf u-\mathbf v)=A\mathbf u-A\mathbf v$, hai đầu ra giống nhau khi và chỉ khi hiệu này bằng $\mathbf 0$. Vậy cỗ máy lẫn hai đầu vào với nhau khi hiệu của chúng nằm trong $N(A)$, và chỉ khi ấy.
 
 | $t$ | $(3;2;0)+t(-1;-1;1)$ | Máy trả ra |
 |---:|---|---|
@@ -56,16 +56,16 @@ Trông nó giống như căn phòng chứa đồ bỏ đi. Nhưng hãy nhìn l�
 | $1$ | $(2;1;1)$ | $(3;2)$ |
 | $2$ | $(1;0;2)$ | $(3;2)$ |
 
-Thế là được nhiều hơn điều Oliver hỏi. Nếu biết *một* đầu vào cho đơn hàng và biết không gian nghiệm thì ta biết *mọi* đầu vào cho đơn hàng ấy. Chỉ việc lấy đầu vào đang có, cộng lần lượt với từng vector của không gian nghiệm. Làm vậy không sinh ra đầu vào sai, vì phần cộng thêm cho ra vector không. Làm vậy cũng không sót, vì đầu vào nào khác cũng chỉ hơn kém đầu vào của ta một phần như thế.
+Oliver hỏi một mà được trả lời mười. Nếu biết *một* đầu vào cho đơn hàng và biết không gian nghiệm thì ta biết *mọi* đầu vào cho đơn hàng ấy. Chỉ việc lấy đầu vào đang có, cộng lần lượt với từng vector của không gian nghiệm. Không cái nào sai, vì phần cộng thêm chỉ cho ra $\mathbf 0$. Cũng chẳng sót cái nào, vì đầu vào nào khác cũng chỉ hơn kém đầu vào của ta một phần như thế.
 
 ![Hình 3. Bốn đầu vào trong bảng và một đầu ra. Từ đầu vào này sang đầu vào kế tiếp là một bước (−1; −1; 1).](figs/03-vi.svg)
 
 ::: {.verse}
-**Phòng đồ thất lạc**
+**Kệ đồ thất lạc**
 
-| Sáng gửi ba, hai, không,
+| Gửi vào ba, hai, không,
 | Máy trả ba với hai.
-| Chiều gửi hai, một, một,
+| Gửi thêm hai, một, một,
 | Vẫn ba, hai, chẳng sai.
 |
 | Máy như một người quen
@@ -74,15 +74,15 @@ Thế là được nhiều hơn điều Oliver hỏi. Nếu biết *một* đầ
 | Hỏi tên, đành bảo không.
 :::
 
-Với cỗ máy cũ thì vẽ được chuyện này trên mặt giấy phẳng. Máy cho ra vector không khi $x+2y=0$, tức là trên đường thẳng gồm mọi $t(2;-1)$. Còn đơn hàng $(3;6)$ thì làm được bằng $(3;0)$, bằng $(1;1)$, bằng $(-1;2)$, và bằng mọi điểm của đường thẳng $x+2y=3$. Đường thứ hai này chính là đường thứ nhất bị vector $(1;1)$ đẩy sang bên. Nó không đi qua gốc nên không phải là không gian con, mà là một không gian con đã dời chỗ.
+Với cỗ máy cũ thì vẽ được chuyện này trên mặt giấy phẳng. Máy cho ra $\mathbf 0$ khi $x+2y=0$, tức là trên đường thẳng gồm mọi $t(2;-1)$. Còn đơn hàng $(3;6)$ thì làm được bằng $(3;0)$, bằng $(1;1)$, bằng $(-1;2)$, và bằng mọi điểm của đường thẳng $x+2y=3$. Đường thứ hai này chính là đường thứ nhất bị vector $(1;1)$ đẩy sang bên. Đường đã đẩy đi không qua gốc nên không phải là không gian con, mà là một không gian con đã dời chỗ.
 
 ![Hình 4. Các đầu vào của máy cũ B. Trên đường thẳng qua 0, điểm nào cũng cho (0; 0). Trên đường đã dời chỗ, điểm nào cũng cho (3; 6).](figs/04-vi.svg)
 
-Còn cỗ máy không đánh mất gì thì sao? Không gian nghiệm nào cũng có vector không, vì bỏ vào vector không thì ra vector không. Nếu trong đó chỉ có mỗi vector không thì máy chẳng lẫn đầu vào nào với đầu vào nào, và mỗi đơn hàng làm được chỉ có đúng một cách làm.
+Còn cỗ máy không đánh mất gì thì sao? Không gian nghiệm nào cũng có $\mathbf 0$, vì bỏ $\mathbf 0$ vào thì ra $\mathbf 0$. Nếu trong đó chỉ có mỗi $\mathbf 0$ thì máy chẳng lẫn đầu vào nào với đầu vào nào, và mỗi đơn hàng làm được chỉ có đúng một cách làm.
 
 ## Hai căn phòng ở hai ngôi nhà
 
-Có lẽ bạn nghĩ hai căn phòng ấy nằm cạnh nhau. Thật ra chúng còn không ở cùng một thế giới. $N(A)$ gồm các đầu vào, ở đây mỗi đầu vào có ba số. $C(A)$ gồm các đầu ra, mỗi đầu ra có hai số. Và nhìn phòng này thì chưa thể biết ngay phòng kia ra sao. Cháu của ông Edmund đóng một cỗ máy cao, hai khe vào, ba cửa ra. Máy cho ra $x$, $x+y$ và $y$. Nó không đánh mất gì, vì nếu ở cửa ra $x$ và $y$ đều bằng không thì ở khe vào cũng đã bằng không. Nhưng nó không xây được mọi thứ, vì số ở giữa lúc nào cũng là tổng hai số kia. Ai đặt $(1;0;1)$ thì nên mang theo ghế.
+Có lẽ bạn nghĩ hai căn phòng ấy nằm cạnh nhau. Nhưng $N(A)$ gồm các đầu vào, ở đây mỗi đầu vào có ba số, còn $C(A)$ gồm các đầu ra, mỗi đầu ra có hai số. Với cỗ máy này, hai phòng ở hai thế giới khác nhau. Chỉ máy vuông như $B$, có bao nhiêu khe vào thì bấy nhiêu cửa ra, mới có hai phòng trong cùng một thế giới, mà ngay ở đó hai phòng cũng chưa chắc trùng nhau. Cháu của ông Edmund đóng một cỗ máy cao, hai khe vào, ba cửa ra. Máy cho ra $x$, $x+y$ và $y$. Máy này không đánh mất gì, vì nếu ở cửa ra $x$ và $y$ đều bằng $0$ thì ở khe vào cũng đã bằng $0$. Nhưng máy không xây được mọi thứ, vì số ở giữa lúc nào cũng là tổng hai số kia. Đơn hàng $(1;0;1)$ thì chờ mãi cũng không có, vì $0$ không bằng $1+1$.
 
 | Cỗ máy | Xây được | Đánh mất |
 |---|---|---|
@@ -91,23 +91,23 @@ Có lẽ bạn nghĩ hai căn phòng ấy nằm cạnh nhau. Thật ra chúng c�
 | gạch của bác William, $\begin{pmatrix}2&1\\1&2\end{pmatrix}$ | cả mặt phẳng | chỉ $(0;0)$ |
 | máy cao, $\begin{pmatrix}1&0\\1&1\\0&1\end{pmatrix}$ | một mặt phẳng trong không gian | chỉ $(0;0)$ |
 
-![Hình 5. Máy cao chỉ xây được những điểm của mặt phẳng này. Đơn hàng (1; 0; 1) lơ lửng phía trên, còn điểm của mặt phẳng ở ngay bên dưới là (1; 0; −1).](figs/05-vi.svg)
+![Hình 5. Máy cao chỉ xây được những điểm của mặt phẳng này. Đơn hàng (1; 0; 1) lơ lửng cách mặt phẳng hai bước về phía trên, còn điểm của mặt phẳng ở ngay bên dưới là (1; 0; −1).](figs/05-vi.svg)
 
 ## Con mèo ngồi trên con gà chỉ gió
 
-Máy ảnh cũng là một cỗ máy như thế. Đặt một chiếc nhìn thẳng từ trên cao xuống sân. Một điểm cách gốc $x$ bước về phía đông, $y$ bước về phía bắc và $z$ bước lên cao thì trong ảnh nằm ở $(x;y)$. Không gian nghiệm của máy này là đường thẳng gồm mọi $(0;0;z)$. Trong tấm ảnh ông Edmund chụp từ mái nhà, con mèo ngồi ngay trên lưng con gà sắt chỉ hướng gió. Thật ra lúc ấy nó ngồi dưới chân cột, thấp hơn chín bước, mà tấm ảnh thì chẳng hề nói dối. Hai điểm chênh nhau $(0;0;9)$ cho cùng một hình.
+Máy ảnh cũng là một cỗ máy như thế, miễn là đặt thật xa, để vật ở gần không to hơn vật ở xa. Đặt một chiếc nhìn thẳng từ trên cao xuống sân. Một điểm cách gốc $x$ bước về phía đông, $y$ bước về phía bắc và $z$ bước lên cao thì trong ảnh nằm ở $(x;y)$. Không gian nghiệm của máy này là đường thẳng gồm mọi $(0;0;z)$. Trong tấm ảnh ông Edmund chụp từ trên cao, con mèo và con gà chỉ gió ở cùng một chỗ, nên Oliver tin là mèo cưỡi gà. Thật ra lúc ấy con mèo ngồi dưới chân cột, thấp hơn chín bước. Hai điểm chênh nhau $(0;0;9)$ cho cùng một hình.
 
-Ống kính tốt hơn cũng không giúp được gì. Trong ảnh, độ cao không bị mờ. Nó không có ở đó. Muốn tìm lại, phải nhờ một máy ảnh thứ hai có không gian nghiệm khác. Chiếc đặt ở phía trước sân cho $(x;z)$ và chỉ đánh mất các vector $(0;y;0)$. Thứ gì *cả hai* máy cùng đánh mất thì phải nằm trong cả hai không gian nghiệm, mà ở đó chỉ còn $(0;0;0)$. Dùng cả hai thì không mất gì nữa. Vì vậy bệnh viện chụp người bệnh từ nhiều phía. Và cũng vì vậy, trước khi tin một tấm ảnh, ta nên biết không gian nghiệm của nó.
+Ống kính tốt hơn cũng không giúp được gì, vì độ cao có vào ảnh bao giờ đâu. Muốn tìm lại, phải nhờ một máy ảnh thứ hai có không gian nghiệm khác. Chiếc đặt ở phía trước sân cho $(x;z)$ và chỉ đánh mất các vector $(0;y;0)$. Thứ gì *cả hai* máy cùng đánh mất thì phải nằm trong cả hai không gian nghiệm, mà ở đó chỉ còn $(0;0;0)$. Dùng cả hai thì không mất gì nữa, và tìm ra chỗ con mèo ngồi. Bệnh viện thì gặp bài khó hơn, vì phải biết bên trong cả một cơ thể chứ không phải chỗ ngồi của một con mèo. Thế nên người ta chụp từ rất nhiều phía. Nhưng ý thì vẫn vậy: tấm này đánh mất gì, đã có tấm khác tìm lại.
 
-![Hình 6. Cùng một cái sân, nhìn từ trên xuống và nhìn từ phía trước. Máy này đánh mất gì thì máy kia thấy.](figs/06-vi.svg)
+![Hình 6. Cùng một cái sân, nhìn từ trên xuống và nhìn từ phía trước. Máy này đánh mất gì thì máy kia thấy. (Ở cả hai hình, mèo và gà đều được vẽ nghiêng, kẻo chẳng ai nhận ra.)](figs/06-vi.svg)
 
 ## Con đường đã đi
 
 ![Hình 7. Từ một con số thất lạc đến hai căn phòng.](figs/07-vi.svg)
 
-Vậy con số thứ ba chẳng đi đâu cả. Nó đã vào trong cả hai số kia, và thứ bị mất chỉ là chuyện nó chiếm bao nhiêu trong đó. Oliver viết một tấm nhãn dán lên kệ đồ thất lạc: *một đường thẳng, hướng $(-1;-1;1)$, ai nói được $t$ bằng mấy thì đến nhận.*
+Vậy con số thứ ba chẳng đi đâu cả. Con số ấy đã vào trong cả hai số kia, và thứ bị mất chỉ là chuyện trong đó có bao nhiêu phần của nó. Oliver viết một tấm nhãn dán lên kệ đồ thất lạc: *một đường thẳng, hướng $(-1;-1;1)$, ai nói được $t$ bằng mấy thì đến nhận.*
 
-Alice vẫn nghĩ về hai chiếc máy ảnh. Đây là lần đầu tiên họ đặt hai không gian con cạnh nhau, và hai không gian ấy chỉ chung nhau mỗi vector không. Nếu hai vương quốc muốn nhập làm một thì sao?
+Alice vẫn nghĩ về hai chiếc máy ảnh. Đây là lần đầu tiên họ đặt hai không gian con cạnh nhau, và hai không gian ấy chỉ chung nhau mỗi vector-không. Nếu hai vương quốc muốn nhập làm một thì sao?
 
 ## Bí mật toán học
 
@@ -125,9 +125,9 @@ Cách đọc ký hiệu: $\in$ nghĩa là "thuộc". Số $n$ đếm số khe v�
 |---|---|---|
 | Không gian cột | Mọi thứ có thể ra ở mặt sau | Biết đơn hàng nào làm được |
 | $A\mathbf x$ trộn các cột | Mỗi khe là một loại gạch | Nhìn ma trận mà thấy đầu ra |
-| Không gian nghiệm | Bỏ vào ba số, chỉ ra toàn số không | Biết cỗ máy lẫn những gì với nhau |
+| Không gian nghiệm | Bỏ vào ba số, chỉ ra toàn số $0$ | Biết cỗ máy lẫn những gì với nhau |
 | Mọi nghiệm | Một đầu vào, rồi từng bước $(-1;-1;1)$ | Biết một đáp số thì tìm ra tất cả |
-| Chỉ mất vector không | Hai viên gạch của bác William | Chắc chắn chỉ có một đáp số |
+| Chỉ mất vector $\mathbf 0$ | Hai viên gạch của bác William | Chắc chắn chỉ có một đáp số |
 | Hai máy ảnh | Con mèo, cái cột và con gà chỉ gió | Tìm lại phần đã mất bằng cách nhìn từ phía khác |
 
 ## Thử nghĩ xem

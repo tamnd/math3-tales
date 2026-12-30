@@ -7,21 +7,21 @@ TEXT = {
     'en': dict(
         front='three slots', back='two outlets', rule=['first plus third', 'second plus third'], a='machine A', b='old machine B', all='everything can be made', only='only this line can be made',
         ins='inputs', outs='output', every='and all others on this line', lost='gives (0, 0)', gives='gives (3, 6)', slot1='first slot', slot2='second slot', plane='all outputs of the tall machine', order='the order', axes=['first', 'middle', 'last'],
-        above='from above', before='from the front', loses=['the height is lost', 'the depth is lost'], east='east', north='north', up='up',
+        high='2 steps', above='from above', before='from the front', loses=['the height is lost', 'the depth is lost'], east='east', north='north', up='up',
         road=[('One machine', 'inputs and outputs'), ('Column space', 'what it can build'), ('Null space', 'what gives zero'),
-              ('Same output?', 'difference is lost'), ('All solutions', 'one plus null space'), ('Two cameras', 'share only zero')],
+              ('Same output?', 'difference is in N(A)'), ('All solutions', 'one of them plus N(A)'), ('Two cameras', 'only 0 lost by both')],
         titles=['A machine with three slots in which two different triples give 3 and 2', 'Left: three arrows and the whole plane. Right: a single line with the point (3, 6) on it and (3, 5) beside it',
                 'Four triples of numbers in a column, with arrows to the one pair (3, 2)', 'Two parallel lines in the plane, one of them through zero',
                 'A leaning plane in space with two arrows in it, and a point above it', 'Left: a photograph from above, cat and cock in one place. Right: a photograph from the front, the cock high above the cat',
                 'Six steps from a machine to two cameras']),
     'vi': dict(
-        front='ba khe vào', back='hai cửa ra', rule=['số đầu cộng số thứ ba', 'số hai cộng số thứ ba'], a='máy A', b='máy cũ B', all='đơn hàng nào cũng làm được', only='chỉ làm được đường này',
+        front='ba khe vào', back='hai cửa ra', rule=['số thứ nhất cộng số thứ ba', 'số thứ hai cộng số thứ ba'], a='máy A', b='máy cũ B', all='đơn hàng nào cũng làm được', only='chỉ làm được đường này',
         ins='đầu vào', outs='đầu ra', every='và mọi điểm khác trên đường này', lost='cho ra (0; 0)', gives='cho ra (3; 6)', slot1='khe thứ nhất', slot2='khe thứ hai', plane='mọi đầu ra của máy cao', order='đơn hàng', axes=['số đầu', 'số giữa', 'số cuối'],
-        above='nhìn từ trên xuống', before='nhìn từ phía trước', loses=['mất độ cao', 'mất độ sâu'], east='đông', north='bắc', up='lên cao',
-        road=[('Một cỗ máy', 'đầu vào và đầu ra'), ('Không gian cột', 'máy xây được gì'), ('Không gian nghiệm', 'thứ cho ra số không'),
-              ('Ra giống nhau?', 'hiệu đã bị mất'), ('Mọi nghiệm', 'một cộng cả phòng'), ('Hai máy ảnh', 'chung mỗi số không')],
+        high='2 bước', above='nhìn từ trên xuống', before='nhìn từ phía trước', loses=['mất độ cao', 'mất độ sâu'], east='đông', north='bắc', up='lên cao',
+        road=[('Một cỗ máy', 'đầu vào và đầu ra'), ('Không gian cột', 'máy xây được gì'), ('Không gian nghiệm', 'thứ gì cho ra vector 0'),
+              ('Ra giống nhau?', 'hiệu nằm trong N(A)'), ('Mọi nghiệm', 'một nghiệm cộng N(A)'), ('Hai máy ảnh', 'chỉ mất chung vector 0')],
         titles=['Cỗ máy có ba khe, hai bộ ba số khác nhau cùng cho ra 3 và 2', 'Bên trái: ba mũi tên và cả mặt phẳng. Bên phải: một đường thẳng đi qua điểm (3; 6), còn (3; 5) nằm ngoài',
-                'Bốn bộ ba số xếp thành cột, mũi tên từ mỗi bộ đi tới cặp số (3; 2)', 'Hai đường thẳng song song trong mặt phẳng, một đường đi qua điểm không',
+                'Bốn bộ ba số xếp thành cột, mũi tên từ mỗi bộ đi tới cặp số (3; 2)', 'Hai đường thẳng song song trong mặt phẳng, một đường đi qua điểm 0',
                 'Một mặt phẳng nghiêng trong không gian với hai mũi tên, và một điểm ở phía trên', 'Bên trái: ảnh chụp từ trên, mèo và gà ở cùng một chỗ. Bên phải: ảnh chụp từ phía trước, gà ở cao hơn mèo nhiều',
                 'Sáu bước từ một cỗ máy đến hai máy ảnh']),
 }
@@ -34,7 +34,7 @@ def row(num, v):
 def shed(t, num):
     s = Sheet(700, 320)
     s.rect(262, 60, 210, 190, '#cfd8dc', INK, 2.5, 8)
-    s.rect(292, 122, 150, 66, '#e2b23b', INK, 1.5, 4)
+    s.rect(275, 122, 184, 66, '#e2b23b', INK, 1.5, 4)
     s.text(367, 150, t['rule'][0], size=14)
     s.text(367, 174, t['rule'][1], size=14)
     s.text(367, 96, 'A', size=24, bold=True)
@@ -111,8 +111,8 @@ def shifted(t, num):
         s.arrow(*p(v[0] + .1, v[1] + .1), *p(v[0] + .88, v[1] + .88), ORANGE, 3)
     s.text(p(3.4, 0)[0], p(0, 2.3)[1], 'x + 2y = 3', BLUE, at='start', bold=True, size=17)
     s.text(p(3.4, 0)[0], p(0, 2.3)[1] + 24, t['gives'], at='start', size=16)
-    s.text(p(-4.2, 0)[0], p(0, -1.2)[1], 'x + 2y = 0', at='start', bold=True, size=17)
-    s.text(p(-4.2, 0)[0], p(0, -1.2)[1] + 24, t['lost'], at='start', size=16)
+    s.text(p(.2, 0)[0], p(0, -1.62)[1], 'x + 2y = 0', at='start', bold=True, size=17)
+    s.text(p(.2, 0)[0], p(0, -1.62)[1] + 23, t['lost'], at='start', size=16)
     return s
 
 
@@ -124,7 +124,7 @@ def tall(t, num):
         """first to the front and left, middle to the right, last up"""
         return x0 - .5 * u * v[0] + u * v[1], y0 + .42 * u * v[0] - u * v[2]
 
-    far = [mul(T, v) for v in ((-1.1, -1.35), (2.4, -1.35), (2.4, 1.6), (-1.1, 1.6))]
+    far = [mul(T, v) for v in ((-.5, -1.5), (2.4, -1.5), (2.4, 1.6), (-.5, 1.6))]
     s.poly([at(v) for v in far], BLUE, BLUE, 1.5, opacity=.22)
     for v, words, dx, dy in (((2, 0, 0), t['axes'][0], -8, 18), ((0, 3.2, 0), t['axes'][1], 6, 24), ((0, 0, 2.05), t['axes'][2], 0, -8)):
         s.arrow(x0, y0, *at(v), GREY, 1.5, head=8)
@@ -133,9 +133,11 @@ def tall(t, num):
         s.arrow(x0, y0, *at(col), INK, 4)
         s.text(at(col)[0] + dx, at(col)[1] + dy, words, bold=True, size=16)
     want, below = (1, 0, 1), mul(T, (1, -1))
-    s.line(*at(want), *at(below), ORANGE, 2, '5 5')
+    s.add(f'<ellipse cx="{at(below)[0]:.1f}" cy="{at(below)[1]:.1f}" rx="16" ry="7" fill="{INK}" opacity=".3"/>')
+    s.line(*at(want), *at(below), ORANGE, 2.5, '5 5')
     s.dot(*at(below), INK, 4)
-    s.text(at(below)[0] + 10, at(below)[1] + 5, row(num, below), at='start', size=15)
+    s.text(at(want)[0] - 10, at(want)[1] + 36, t['high'], ORANGE, at='end', bold=True, size=15)
+    s.text(at(below)[0] + 22, at(below)[1] + 5, row(num, below), at='start', size=15)
     s.dot(*at(want), ORANGE, 9)
     s.text(at(want)[0] - 18, at(want)[1] - 4, f"{t['order']} {row(num, want)}", at='end', bold=True, size=16)
     s.dot(x0, y0, INK, 5)
@@ -155,8 +157,8 @@ def cameras(t, num):
         s.text(x + 150, 28, t[('above', 'before')[k]], bold=True)
         s.text(x + 150, 346, t['loses'][k], size=16)
     s.rect(32, 46, 296, 256, '#dfe8d2', r=2)
-    cock(s, 176, 190, 1.7)
-    s.add(kit.cat(176, 170, 1.2))
+    s.add(kit.cat(180, 212, 2.1))
+    cock(s, 180, 180, 1.5)
     s.rect(372, 262, 296, 40, '#dfe8d2', r=2)
     s.line(520, 270, 520, 98, INK, 5)
     cock(s, 516, 96, 1.5)

@@ -17,11 +17,11 @@ So nobody had stolen the third number. It had been added to the two others, and 
 
 ## What it can build
 
-Put $1$ into the first slot and nothing into the others. Out comes $(1,0)$, and this is the first column of $A$. The second slot gives the second column $(0,1)$ in the same way, and the third slot gives $(1,1)$. We write columns lying down, to save paper. If all the slots are used, the results are added:
+Put $1$ into the first slot and nothing into the others. Out comes $(1,0)$, and this is the first column of $A$. The second slot gives the second column $(0,1)$ in the same way, and the third slot gives $(1,1)$. We write columns lying down, to save paper. If all the slots are used, the results are added. We write $\mathbf x$ in bold for the whole input $(x,y,z)$, and then
 
 $$A\mathbf x=x\,(1,0)+y\,(0,1)+z\,(1,1)$$
 
-The columns are the bricks, then, and the slots say how many of each are laid. All that the machine can ever build is the span of its columns. This set is called the **column space** of $A$ and written $C(A)$. It is a subspace, because each span is one. For the machine in the shed it is the whole plane, for the pair $(p,q)$ comes out when $(p,q,0)$ goes in.
+The columns are the bricks, then, and the slots say how many of each are laid. All that the machine can ever build is the span of its columns. This set is the first of its two rooms. It is called the **column space** of $A$ and written $C(A)$. It is a subspace, because each span is one. For the machine in the shed it is the whole plane, for the pair $(p,q)$ comes out when $(p,q,0)$ goes in.
 
 Next to it stands an older machine, which Edmund's grandfather bought because the second half was cheaper.
 
@@ -35,7 +35,7 @@ Its second column is twice its first. Two bricks along one road build this road 
 | $(3,5)$ | $(3,5,0)$ | cannot be made |
 | $(0,0)$ | $(0,0,0)$ | $(0,0)$ |
 
-The gentleman who had ordered a $(3,5)$ from the old machine offered to wait. He brought a folding chair and was very polite about it. But the equation $B\mathbf x=(3,5)$ is not one whose solution has not been found yet. It has no solution, since $5$ is not twice $3$. An equation $A\mathbf x=\mathbf b$ can be solved if $\mathbf b$ lies in $C(A)$, and otherwise it cannot. That is what the first room is for. It tells you whether to bring a chair.
+The gentleman who had ordered a $(3,5)$ from the old machine offered to wait. He brought a folding chair and was very polite about it. But the equation $B\mathbf x=(3,5)$ is not one whose solution has not been found yet. It has no solution, since $5$ is not twice $3$. An equation $A\mathbf x=\mathbf b$ can be solved if $\mathbf b$ lies in $C(A)$, and otherwise it cannot. So the first room tells you before you sit down whether waiting is of any use.
 
 ![Figure 2. Left: the three columns of the machine A reach the whole plane. Right: the old machine B builds only a line, and the order (3, 5) lies beside it.](figs/02-en.svg)
 
@@ -43,11 +43,11 @@ The gentleman who had ordered a $(3,5)$ from the old machine offered to wait. He
 
 Oliver meanwhile had put in $-1$, $-1$ and $1$, and the machine had given $0$ and $0$. He said that he had not done anything, and that the machine agreed with him.
 
-Which inputs disappear like this? We need $x+z=0$ and $y+z=0$, so $x=-z$ and $y=-z$. These are the vectors $t(-1,-1,1)$, for each number $t$. All inputs that give zero are called the **null space** of $A$, written $N(A)$. The word *null* is an old word for nothing.
+Which inputs disappear like this? We need $x+z=0$ and $y+z=0$, so $x=-z$ and $y=-z$. These are the vectors $t(-1,-1,1)$, for each number $t$. The set of all inputs that give zero is the second room. It is called the **null space** of $A$ and written $N(A)$.
 
-This is a kingdom too, and the three gates are quickly passed. Zero in gives zero out. If $A\mathbf u=\mathbf 0$ and $A\mathbf v=\mathbf 0$, then $A(\mathbf u+\mathbf v)=A\mathbf u+A\mathbf v=\mathbf 0$. And $A(c\mathbf u)=c\,A\mathbf u=\mathbf 0$.
+This is a kingdom too, and the three gates are quickly passed. Zero in gives zero out. For sums, look at the brass plate. If $(x,y,z)$ and $(x',y',z')$ go in as a sum, the first outlet gives $(x+x')+(z+z')$, which is the same as $(x+z)+(x'+z')$, and the second outlet does likewise. So $A(\mathbf u+\mathbf v)=A\mathbf u+A\mathbf v$, and if both parts give zero, their sum gives zero. In the same way $A(c\mathbf u)=c\,A\mathbf u$, and $c$ times zero is zero.
 
-It looks like a room for things that do not matter. But look at the two inputs of this morning. Their difference is $(3,2,0)-(2,1,1)=(1,1,-1)$, and that is a member of the null space. This was no accident. $A\mathbf u=A\mathbf v$ means the same as $A(\mathbf u-\mathbf v)=\mathbf 0$. So the machine confuses two inputs if their difference is in $N(A)$, and it confuses no others.
+It looks like a room for things that do not matter. But look at the two inputs of this morning. Their difference is $(3,2,0)-(2,1,1)=(1,1,-1)$, and that is a member of the null space. This was no accident. Since $A(\mathbf u-\mathbf v)=A\mathbf u-A\mathbf v$, the outputs are the same if this is zero, and only then. So the machine confuses two inputs if their difference is in $N(A)$, and it confuses no others.
 
 | $t$ | $(3,2,0)+t(-1,-1,1)$ | What comes out |
 |---:|---|---|
@@ -63,15 +63,15 @@ This is more than Oliver had asked for. If you know *one* input for an order, an
 ::: {.verse}
 **Lost Property**
 
-| I fed it a three and a two and a nought,
-|     And a three and a two came out.
-| I fed it a two and a one and a one,
-|     And I asked, with a shade of doubt,
+| I fed it three and two and nought,
+|     And three and two came out.
+| I fed it two and one and one.
+|     It hummed and turned about,
 |
-| "But those were these, and these are not,
-|     So why do they look the same?"
-| It hummed like one who knows your face
-|     And has mislaid your name.
+| And gave me three and two again,
+|     As if they were the same.
+| It knew my face, as people do
+|     Who have mislaid my name.
 :::
 
 The old machine shows it on flat paper. It gives zero if $x+2y=0$, which is the line of all $t(2,-1)$. The order $(3,6)$ is made by $(3,0)$, by $(1,1)$, by $(-1,2)$, and by each point of the line $x+2y=3$. This second line is the first one, pushed aside by the vector $(1,1)$. It does not go through zero, so it is no subspace. It is a shifted copy of one.
@@ -82,7 +82,7 @@ And a machine that loses nothing? Zero is in each null space, since zero in give
 
 ## Two rooms in two different houses
 
-One might think that the two rooms lie side by side. They do not even lie in the same world. $N(A)$ is a set of inputs, which here have three numbers, and $C(A)$ is a set of outputs, which have two. And neither tells you the other at first sight. Edmund's nephew built a tall machine with two slots and three outlets. It gives $x$, $x+y$ and $y$. It loses nothing, because if $x$ and $y$ are zero at the outlets, they were zero in the slots. But it cannot build everything, for its middle number is always the sum of the two others. An order for $(1,0,1)$ needs a chair.
+One might think that the two rooms lie side by side. But $N(A)$ is a set of inputs, which here have three numbers, and $C(A)$ is a set of outputs, which have two. For this machine they lie in two different worlds. Only a square machine such as $B$, with as many slots as outlets, has both rooms in one world, and even there they need not be the same line. Edmund's nephew built a tall machine with two slots and three outlets. It gives $x$, $x+y$ and $y$. It loses nothing, because if $x$ and $y$ are zero at the outlets, they were zero in the slots. But it cannot build everything, for its middle number is always the sum of the two others. It will never make $(1,0,1)$, because $0$ is not $1+1$.
 
 | Machine | What it can build | What it loses |
 |---|---|---|
@@ -91,15 +91,15 @@ One might think that the two rooms lie side by side. They do not even lie in the
 | the bricks of William, $\begin{pmatrix}2&1\\1&2\end{pmatrix}$ | the whole plane | only $(0,0)$ |
 | the tall one, $\begin{pmatrix}1&0\\1&1\\0&1\end{pmatrix}$ | a plane in space | only $(0,0)$ |
 
-![Figure 5. The tall machine builds only the points of this plane. The order (1, 0, 1) floats above it, and the point of the plane below it is (1, 0, −1).](figs/05-en.svg)
+![Figure 5. The tall machine builds only the points of this plane. The order (1, 0, 1) floats two steps above it, and the point of the plane straight below is (1, 0, −1).](figs/05-en.svg)
 
 ## The cat on the weathercock
 
-A camera is such a machine. One that looks straight down on the yard takes a point $x$ steps to the east, $y$ steps to the north and $z$ steps up, and it gives $(x,y)$. Its null space is the line of all $(0,0,z)$. In Edmund's photograph from the roof the cat is sitting on the weathercock. In truth the cat was sitting at the foot of the pole, nine steps lower, and the photograph is an honest one. Two points that differ by $(0,0,9)$ make the same picture.
+A camera is such a machine too, at least one that stands so far away that near things do not look bigger than distant ones. If it looks straight down on the yard, it takes a point $x$ steps to the east, $y$ steps to the north and $z$ steps up, and it gives $(x,y)$. Its null space is the line of all $(0,0,z)$. In Edmund's photograph from above, the cat and the weathercock are in one place, and Oliver concluded that the cat was sitting on the bird. In truth the cat was sitting at the foot of the pole, nine steps lower. Two points that differ by $(0,0,9)$ make the same picture.
 
-A better lens does not help here. The height is not blurred in the picture, it is not in the picture. What helps is a second camera with another null space. One that stands in front of the yard gives $(x,z)$ and loses only the vectors $(0,y,0)$. What *both* cameras lose must lie in both null spaces, and there only $(0,0,0)$ is left. Together they lose nothing. This is the reason why a hospital makes pictures of a patient from many directions, and why one should know a null space before one trusts a picture.
+A better lens does not help here, because the height never got into the picture. What helps is a second camera with another null space. One that stands in front of the yard gives $(x,z)$ and loses only the vectors $(0,y,0)$. What *both* cameras lose must lie in both null spaces, and there only $(0,0,0)$ is left. Together they lose nothing, and the place of the cat can be found. A hospital has a harder task, since it wants to know a whole body and not the place of one cat. So it takes pictures from many directions, but the idea is the same, for one picture finds what another has lost.
 
-![Figure 6. The same yard from above and from the front. What one camera loses, the other one sees.](figs/06-en.svg)
+![Figure 6. The same yard from above and from the front. What one camera loses, the other one sees. (The animals are drawn from the side in both, or nobody would know them.)](figs/06-en.svg)
 
 ## The road so far
 
@@ -125,7 +125,7 @@ How to read the signs: $\in$ means "is a member of". The number $n$ counts the s
 |---|---|---|
 | Column space | Everything that can come out at the back | Know which orders can be made |
 | $A\mathbf x$ mixes the columns | Each slot is one brick | See the outputs in the matrix itself |
-| Null space | Three numbers in, and only noughts come out | Know what the machine cannot tell apart |
+| Null space | Three numbers in, and only zeros come out | Know what the machine cannot tell apart |
 | All solutions | One input, and steps of $(-1,-1,1)$ from there | Find all answers when one is known |
 | Only zero is lost | William's two bricks | Be sure that there is one answer only |
 | Two cameras | The cat, the pole and the weathercock | Repair a loss with a second look from elsewhere |
