@@ -1,101 +1,174 @@
-"""The pictures of T1 4.2: the drum of eleven, its rim, and all the rope of five knots."""
-from math import cos, pi, radians, sin
+"""The six pictures of T1 4.2: the path in the fog, the table in even and odd, the ways home, the steps of two, the slate."""
+from math import cos, hypot, radians, sin
 
-from kit import BLUE, INK, PAPER, RED, SKIN, WOOD, cat, line, person, save, text
+import kit
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
+from sums import SEVEN, SUMS, TWO
 
-HILL, HILL2, WALL, STONE = '#7f9a76', '#8fa888', '#efe6d2', '#d9d2c3'
-ROPE, DARK = '#c9a66b', '#8a6a3a'
-
-
-def pirra(x, y, s=1.0, look=1, arm=10):
-    """Pirrakarr: small and square, a brown waistcoat, a plaited grey beard, a knitted cap."""
-    a = radians(arm)
-    ax, ay = 14+34*cos(a), -66-34*sin(a)
-    g = f'<g transform="translate({x} {y}) scale({s*look} {s})"><path d="M-9 -26 V-3 H-2 M9 -26 V-3 H16" fill="none" stroke="#3b3a36" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>'
-    g += f'<path d="M-22 -76 H20 L24 -20 H-24 Z" fill="#6f8f8a" stroke="{INK}" stroke-width="1.3" stroke-linejoin="round"/><path d="M-20 -76 H18 L21 -30 H-23 Z" fill="#7a5638" stroke="{INK}" stroke-width="1"/>'
-    g += f'<line x1="14" y1="-66" x2="{ax:.1f}" y2="{ay:.1f}" stroke="{PAPER}" stroke-width="13" stroke-linecap="round"/><line x1="14" y1="-66" x2="{ax:.1f}" y2="{ay:.1f}" stroke="#6f8f8a" stroke-width="10" stroke-linecap="round"/><circle cx="{ax:.1f}" cy="{ay:.1f}" r="5.6" fill="{SKIN}"/>'
-    g += f'<ellipse cx="1" cy="-93" rx="16" ry="17" fill="{SKIN}"/><path d="M-15 -90 C-14 -72 -4 -66 3 -66 C12 -67 18 -76 17 -88 C10 -82 -4 -82 -15 -90 Z" fill="#b9b4a8" stroke="{INK}" stroke-width=".7"/>'
-    g += ''.join(f'<ellipse cx="{4+(1.6 if i % 2 else -1.6)}" cy="{-63+i*7}" rx="6" ry="4.6" transform="rotate({24 if i % 2 else -24} 4 {-63+i*7})" fill="#c8c3b8" stroke="{INK}" stroke-width=".8"/>' for i in range(4))
-    g += f'<circle cx="4" cy="-34" r="3.4" fill="{RED}"/><path d="M-17 -96 C-17 -120 17 -122 18 -98 C8 -102 -6 -102 -17 -96 Z" fill="#8f4331" stroke="{INK}" stroke-width="1"/><circle cx="6" cy="-92" r="1.8" fill="{INK}"/><circle cx="13" cy="-92" r="1.8" fill="{INK}"/><path d="M2 -98 h7 M11 -98 h6" stroke="#8d897f" stroke-width="2.4"/></g>'
-    return g
-
-
-def coil(x, y, s=1.0, n=4):
-    """A coil of rope that lies flat, seen from the side."""
-    g = f'<g transform="translate({x} {y}) scale({s})">'
-    for i in range(n): g += f'<ellipse cx="{2 if i % 2 else -1}" cy="{-7-i*10}" rx="{40-i}" ry="12" fill="{ROPE}" stroke="{DARK}" stroke-width="1.6"/>'+''.join(f'<path d="M{-32+k*11} {-2-i*10} l6 -8" stroke="{DARK}" stroke-width="1.3"/>' for k in range(7))
-    t = -7-(n-1)*10
-    return g+f'<ellipse cx="0" cy="{t-1}" rx="20" ry="5.4" fill="#5a4632"/></g>'
-
-
-def strand(d, w=11):
-    """A thick rope along a path."""
-    return f'<path d="{d}" fill="none" stroke="{DARK}" stroke-width="{w}" stroke-linecap="round"/><path d="{d}" fill="none" stroke="{ROPE}" stroke-width="{w-3}" stroke-linecap="round"/><path d="{d}" fill="none" stroke="{DARK}" stroke-width="{w-3}" stroke-dasharray="1.6 7"/>'
-
-
-def spot(cx, cy, r, i, n=12, ry=None):
-    a = 2*pi*i/n
-    return cx+r*sin(a), cy-(ry or r)*cos(a)
-
-
-BEAN, BAD = '#5c7f4a', '#c8553d'
+SHE = ('nell', dict(coat='#a9772a', hair='#c9c5bd'))
+STONE, MARSH = '#efece4', '#c9b98f'
+EVEN, ODD = '#cfe0f2', '#f6d3b0'
+TEXT = {
+    'en': dict(
+        marsh='marsh', far='far half', near='near half', bell='bell', kitchen='kitchen', gate='gate',
+        head=['walk', 'strokes', 'way home', 'muddy', 'sum'], all='all', even='even', odd='odd',
+        walks='walk', home='way home', clean='clean', muddy='muddy', stop='stops at', silent='no stroke', two='steps of 2',
+        x='walk', y='strokes', line='height 7k/11',
+        road=[('Five walks', 'steps of 7, half the way'), ('Mud', 'counts the far half'), ('Ways home', '1 to 5, shuffled'),
+              ('Bell', 'counts full rounds'), ('Even or odd', 'mud + bell is even'), ('Dots', 'below a line')],
+        titles=['A round path of eleven stones in the fog. A bell hangs over stone 0, and stones 6 to 10 lie in a marsh. Oliver walks. Alice with a brush and Quennadom stand by the house',
+                'A table with the five walks. The cells are blue for even and orange for odd numbers. The first and the last cell of each row have the same colour',
+                'Five arrows from the walks 1 to 5 to the ways home 4, 3, 1, 5, 2. The arrows of the walks 1, 3 and 4 are orange',
+                'A path of eleven stones with five walks to the stones 2, 4, 6, 8 and 10. The last three are in the marsh, and no walk reaches stone 0 again',
+                'Dots below a slanted line: none above 1, one above 2 and 3, two above 4, three above 5',
+                'Six steps: five walks, mud, ways home, bell, even or odd, dots']),
+    'vi': dict(
+        marsh='đầm lầy', far='nửa xa', near='nửa gần', bell='chuông', kitchen='bếp', gate='cổng',
+        head=['chuyến', 'tiếng chuông', 'đường về', 'lấm bùn', 'tổng'], all='tất cả', even='chẵn', odd='lẻ',
+        walks='chuyến', home='đường về', clean='sạch', muddy='lấm bùn', stop='dừng ở', silent='chuông không kêu', two='bước dài 2',
+        x='chuyến', y='tiếng chuông', line='độ cao 7k/11',
+        road=[('Năm chuyến đi', 'bước dài 7, đi một nửa'), ('Bùn', 'đếm nửa xa'), ('Đường về', 'từ 1 đến 5, xáo thứ tự'),
+              ('Chuông', 'đếm số vòng'), ('Chẵn hay lẻ', 'bùn + chuông là số chẵn'), ('Những chấm', 'dưới một đường xiên')],
+        titles=['Con đường tròn mười một phiến đá trong sương. Chuông treo trên phiến 0, các phiến 6 đến 10 nằm trong đầm lầy. Oliver đang đi. Alice cầm bàn chải và bà Quennadom đứng cạnh nhà',
+                'Bảng năm chuyến đi. Ô xanh là số chẵn, ô cam là số lẻ. Ô đầu và ô cuối của mỗi hàng cùng màu',
+                'Năm mũi tên nối các chuyến từ 1 đến 5 với các đường về 4, 3, 1, 5, 2. Mũi tên của chuyến 1, 3 và 4 màu cam',
+                'Con đường mười một phiến đá với năm chuyến đi tới các phiến 2, 4, 6, 8 và 10. Ba phiến cuối ở trong đầm lầy, không chuyến nào trở lại phiến 0',
+                'Các chấm nằm dưới một đường xiên: trên 1 không có, trên 2 và 3 có một, trên 4 có hai, trên 5 có ba',
+                'Sáu bước: năm chuyến đi, bùn, đường về, chuông, chẵn hay lẻ, những chấm']),
+}
 
 
-def rim(cx, cy, p, a, R=112, mark=True):
-    """The rim of the drum of p with the beans of the multiples of a."""
-    pt = lambda i, r: f'{spot(cx, cy, r, i, p)[0]:.1f} {spot(cx, cy, r, i, p)[1]:.1f}'
-    half = lambda i, j, c: f'<path d="M{pt(i, R)} A{R} {R} 0 0 1 {pt(j, R)} L{pt(j, R-32)} A{R-32} {R-32} 0 0 0 {pt(i, R-32)} Z" fill="{c}" stroke="{INK}" stroke-width="2"/>'
-    g = f'<circle cx="{cx}" cy="{cy}" r="{R-32}" fill="{WOOD}" stroke="{INK}" stroke-width="2"/>'+half(.5, p/2, '#fffdf7')+half(p/2, p-.5, '#57544d')
-    used = [k*a % p for k in range(1, (p+1)//2)]
-    for i in range(p):
-        (x, y), (u, v) = spot(cx, cy, R-16, i, p), spot(cx, cy, R+21, i, p)
-        if i in used and mark: g += f'<circle cx="{x:.1f}" cy="{y:.1f}" r="11" fill="{BAD if 2*i > p else BEAN}" stroke="{PAPER}" stroke-width="2.4"/>'
-        g += text(round(u, 1), round(v+7, 1), i, 21, RED if i in used and 2*i > p else INK, 'middle', 'font-weight="700"')
-    return g
+def at(x, y, r, k, n):
+    a = radians(360 * k / n)
+    return x + r * sin(a), y - r * cos(a)
 
 
-# ---- 1: the room with the drum
-b = [f'<rect width="720" height="420" fill="{WALL}"/><rect y="346" width="720" height="74" fill="#cdb38a"/>', line(0, 346, 720, 346, INK, 1.5), line(0, 384, 720, 384, '#b99c70', 1.4)]
-b += [f'<rect x="34" y="98" width="196" height="9" fill="{WOOD}" stroke="{INK}" stroke-width="1"/>', coil(80, 98, .8, 4), coil(158, 98, .8, 2)]
-# trestle and drum
-b += ['<path d="M352 386 L390 214 L428 386 M364 340 H416" fill="none" stroke="#6b4a2a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>']
-cx, cy, p = 390, 206, 11
-R = 112
-q = lambda i, r: f'{spot(cx, cy, r, i, p)[0]:.1f} {spot(cx, cy, r, i, p)[1]:.1f}'
-b += [f'<circle cx="{cx}" cy="{cy}" r="{R}" fill="{WOOD}" stroke="{INK}" stroke-width="2.4"/>']
-b += [f'<path d="M{q(i, R)} A{R} {R} 0 0 1 {q(j, R)} L{q(j, R-20)} A{R-20} {R-20} 0 0 0 {q(i, R-20)} Z" fill="{c}" stroke="{INK}" stroke-width="1.6"/>' for i, j, c in ((.5, 5.5, '#fffdf7'), (5.5, 10.5, '#57544d'))]
-b += [f'<path d="M{q(i, 20)} L{q(i, R-22)}" stroke="#7a5530" stroke-width="7"/>' for i in range(0, 11, 2)]+[f'<circle cx="{cx}" cy="{cy}" r="17" fill="#6b4a2a" stroke="{INK}" stroke-width="2"/>']
-# the nail and the tongue
-b += [f'<path d="M{cx} {cy-R} v-16" stroke="{INK}" stroke-width="5" stroke-linecap="round"/><path d="M{cx+4} {cy-R-20} L{cx+92} {cy-R-38}" stroke="{WOOD}" stroke-width="10" stroke-linecap="round"/><circle cx="{cx+92}" cy="{cy-R-38}" r="6" fill="{INK}"/><path d="M{cx+92} {cy-R-38} V0" stroke="#6b4a2a" stroke-width="7"/>', f'<path d="M{cx-26} {cy-R-32} l-12 -12 M{cx-8} {cy-R-40} l-4 -17 M{cx-36} {cy-R-14} l-17 -4" stroke="{RED}" stroke-width="3.4" stroke-linecap="round"/>']
-# the rope with red knots goes to the hand of the keeper
-b += [strand(f'M{cx+R-4} {cy+34} C{cx+R+4} 300 520 330 566 296', 11)]
-b += [f'<circle cx="{x}" cy="{y}" r="8.5" fill="{RED}" stroke="{INK}" stroke-width="1.4"/>' for x, y in ((505, 288), (545, 309))]
-b += [pirra(610, 394, 1.4, -1, -4), strand('M566 296 C574 340 640 360 690 402', 11)]
-b += [person('oliver', 74, 398, 1.18, 1, 34), person('alice', 160, 402, 1.18, 1, 16), cat(270, 402, .95, INK, 1)]
-save('1-drum.svg', 720, 420, b, 'A big wooden drum on a trestle, half of its rim white and half dark; a nail at the top lifts a wooden tongue; Pirrakarr holds the rope with red knots; Oliver, Alice and the cat look on')
+def path(s, x, y, r, t, marked=(), wide=34):
+    """The path of eleven stones with its marsh on the far half."""
+    s.path('M' + 'L'.join(f'{a:.1f} {b:.1f}' for a, b in [at(x, y, r + wide, 5.5 + i / 8, 11) for i in range(41)] + [at(x, y, r - wide, 10.5 - i / 8, 11) for i in range(41)]) + 'Z',
+           MARSH, opacity=.55)
+    s.ring(x, y, r, colour=GREY, dash='')
+    for k in range(11):
+        p = at(x, y, r, k, 11)
+        fill = '#fff' if k not in marked else ORANGE if k > 5 else BLUE
+        s.add(f'<circle cx="{p[0]:.1f}" cy="{p[1]:.1f}" r="17" fill="{fill}" stroke="{INK}" stroke-width="1.5"/>')
+        s.text(p[0], p[1] + 5.5, k, '#fff' if k in marked else INK, bold=True)
 
-# ---- 2: the rim twice
-b = [f'<rect width="640" height="330" fill="{PAPER}"/>', rim(160, 156, 11, 7), rim(480, 156, 11, 2), text(160, 169, 7, 38, PAPER, 'middle', 'font-weight="700"'), text(480, 169, 2, 38, PAPER, 'middle', 'font-weight="700"')]
-save('2-rim.svg', 640, 330, b, 'Two rims with the places 0 to 10, the right half white and the left half dark; on the first beans at 7, 3, 10, 6 and 2, on the second beans at 2, 4, 6, 8 and 10')
 
-# ---- 3: all the rope
-b = [f'<rect width="720" height="352" fill="{PAPER}"/>']
-U, X, H = 14, 70, 50
-for k in range(1, 6):
-    y, n, r = 24+(k-1)*H, 7*k//11, 7*k % 11
-    b += [text(X-16, y+24, 7*k, 23, INK, 'end', 'font-weight="700"')]
-    b += [f'<rect x="{X+i*11*U}" y="{y}" width="{11*U}" height="32" fill="{ROPE}" stroke="{INK}" stroke-width="1.8"/>'+text(X+i*11*U+11*U/2, y+24, 11, 21, INK) for i in range(n)]
-    bad = 2*r > 11
-    b += [f'<rect x="{X+n*11*U}" y="{y}" width="{r*U}" height="32" fill="{BAD if bad else BEAN}" stroke="{INK}" stroke-width="1.8"/>'+text(X+n*11*U+r*U/2, y+24, r, 21, '#fff', 'middle', 'font-weight="700"')]
-    if bad: b += [f'<rect x="{X+(n*11+r)*U}" y="{y}" width="{(11-r)*U}" height="32" fill="none" stroke="{RED}" stroke-width="2.4" stroke-dasharray="6 4"/>']
-    s = 11-r if bad else r
-    b += [text(676, y+25, s, 27, RED if bad else BEAN, 'middle', 'font-weight="700"')]
-b += [line(20, 276, 700, 276, INK, 2), text(X-16, 312, 105, 23, INK, 'end', 'font-weight="700"'), text(X+18, 312, '= 7 · 11 + 28', 23, INK, 'start'), text(676, 312, 15, 27, INK, 'middle', 'font-weight="700"')]
-save('3-rope.svg', 720, 336, b, 'Five lengths of rope, 7, 14, 21, 28 and 35, cut into full turns of 11 and ends 7, 3, 10, 6, 2; the ends 7, 10 and 6 are red, and measured from the other side they are 4, 1 and 5; the sum is 105, which is 7 times 11 and 28, and the new ends give 15')
+def bell(s, x, y):
+    s.path(f'M{x - 26} {y + 48}V{y - 22}H{x + 26}V{y + 48}', stroke='#8a6a45', width=5)
+    s.path(f'M{x - 13} {y + 8}C{x - 11} {y - 16} {x + 11} {y - 16} {x + 13} {y + 8}L{x + 17} {y + 14}H{x - 17}Z', '#d9a941', INK, 1.5)
+    s.dot(x, y + 18, INK, 4)
 
-# ---- the still picture of the play
-b = [f'<rect width="640" height="300" fill="{PAPER}"/>', rim(180, 150, 13, 5, 106), text(180, 163, 13, 36, PAPER, 'middle', 'font-weight="700"')]
-for k in range(1, 7): b += [text(404, 36+(k-1)*36, 5*k, 23, INK, 'end'), text(470, 36+(k-1)*36, 5*k//13, 24, BLUE, 'middle', 'font-weight="700"')]
-b += [line(362, 228, 496, 228, INK, 2), text(470, 262, 5, 28, BLUE, 'middle', 'font-weight="700"')]
-b += [f'<circle cx="576" cy="{y}" r="34" fill="{c}" stroke="{INK}" stroke-width="2.4"/><circle cx="576" cy="{y}" r="26" fill="none" stroke="{INK}" stroke-width="1.2"/>' for y, c in ((92, RED), (196, '#c9ccd0'))]
-save('play-still.svg', 640, 300, b, 'The rim of a drum of 13 with beans at 5, 10, 2, 7, 12 and 4; beside it the lengths 5 to 30 with the clicks 0, 0, 1, 1, 1, 2, together 5; and a lid that is red on one side and tin on the other')
+
+def fog(t, num):
+    s = Sheet(700, 400)
+    s.rect(0, 0, 700, 400, '#eef2f0')
+    x, y, r = 235, 218, 128
+    path(s, x, y, r, t)
+    bell(s, x, y - r - 40)
+    s.text(x + 44, y - r - 38, t['bell'], at='start', size=15)
+    s.text(x - r - 40, y - r + 4, t['marsh'], size=16, italic=True)
+    s.text(x - 44, y + 36, t['far'], size=15)
+    s.text(x + 50, y + 36, t['near'], size=15)
+    s.line(x, y - 62, x, y + 104, GREY, 1.5, '5 5')
+    for cx, cy, rx in ((90, 372, 130), (300, 384, 150), (420, 60, 70), (60, 40, 80)):
+        s.add(f'<ellipse cx="{cx}" cy="{cy}" rx="{rx}" ry="22" fill="#fff" opacity=".85"/>')
+    s.add(kit.person('oliver', 402, 256, .8, -1))
+    s.rect(500, 176, 170, 144, '#e8d9bd', INK, 2)
+    s.poly([(484, 178), (585, 104), (686, 178)], '#a8593a', INK, 2)
+    s.rect(598, 206, 56, 50, '#fdf3cf', INK, 2)
+    s.text(626, 282, t['kitchen'], size=15)
+    s.rect(516, 218, 60, 102, '#7a5a3c', INK, 2)
+    s.add(kit.person('alice', 546, 330, .84, -1, 10))
+    s.rect(498, 268, 18, 8, '#b98a55', INK, 1)
+    s.add('<clipPath id="w"><rect x="599" y="207" width="54" height="48"/></clipPath><g clip-path="url(#w)">' + kit.person(SHE, 624, 330, .82, -1) + '</g>')
+    s.rect(598, 206, 56, 50, 'none', INK, 2)
+    return s
+
+
+def parity(t, num):
+    s, xs = Sheet(700, 382), (20, 172, 304, 436, 580)
+    w = 100
+
+    def cell(x, y, v, bold=False):
+        s.rect(x, y, w, 36, EVEN if v % 2 == 0 else ODD, GREY if not bold else INK, 1.5, 6)
+        s.text(x + w / 2, y + 24, f"{v}  {t['even'] if v % 2 == 0 else t['odd']}", size=15, bold=bold)
+    for x, words in zip(xs, t['head']):
+        s.text(x + w / 2, 28, words, size=16, bold=True)
+    rows = [*SUMS, tuple(sum(c) for c in zip(*SUMS))]
+    for i, row in enumerate(rows):
+        y = 44 + i * 46 + (14 if i == 5 else 0)
+        for j, (x, v) in enumerate(zip(xs, row)):
+            cell(x, y, v, j in (0, 4) or i == 5)
+        for x, sign in ((288, '+'), (420, '+'), (558, '=')):
+            s.text(x, y + 25, sign, size=18, bold=True)
+    s.line(20, 281, 680, 281, INK, 2)
+    s.text(70, 358, '1 + 2 + 3 + 4 + 5', size=15)
+    s.path('M222 342V348H486V342', stroke=INK, width=1.5)
+    s.text(354, 366, '7 + 3 = 10', size=15)
+    return s
+
+
+def shuffle(t, num):
+    s = Sheet(700, 236)
+    for k in range(1, 6):
+        x = 150 + k * 90
+        for y, dy in ((56, -1), (180, 1)):
+            s.add(f'<circle cx="{x}" cy="{y}" r="19" fill="{SAND}" stroke="{INK}" stroke-width="1.5"/>')
+            s.text(x, y + 6, k, size=17, bold=True)
+    for k, _, _, _, d, m in SEVEN:
+        x1, x2 = 150 + k * 90, 150 + d * 90
+        u = hypot(x2 - x1, 124)
+        c, d = 22 * (x2 - x1) / u, 22 * 124 / u
+        s.arrow(x1 + c, 56 + d, x2 - c, 180 - d, ORANGE if m else BLUE, 3.5 if m else 2.5)
+    s.text(196, 62, t['walks'], at='end', bold=True)
+    s.text(196, 186, t['home'], at='end', bold=True)
+    for x, c, words in ((250, ORANGE, t['muddy']), (430, BLUE, t['clean'])):
+        s.line(x, 219, x + 34, 219, c, 3.5)
+        s.text(x + 44, 224, words, at='start', size=15)
+    return s
+
+
+def two(t, num):
+    s = Sheet(700, 330)
+    x, y, r = 250, 178, 112
+    path(s, x, y, r, t, [w[3] for w in TWO], 28)
+    bell(s, x, y - r - 34)
+    s.text(x + 40, y - r - 32, t['silent'], at='start', size=15)
+    for i, w in enumerate(TWO):
+        rad = 78 - 12 * i
+        s.curve([at(x, y, rad, j / 6, 11) for j in range(6 * w[3] - 1)], ORANGE if w[5] else BLUE, 2.5)
+        s.arrow(*at(x, y, rad, w[3] - .5, 11), *at(x, y, rad, w[3], 11), ORANGE if w[5] else BLUE, 2.5, head=9)
+    s.text(x - r - 34, y - r + 10, t['marsh'], size=16, italic=True)
+    s.text(560, 100, t['two'], size=17, bold=True)
+    for i, w in enumerate(TWO):
+        yy = 132 + 30 * i
+        s.line(470, yy - 5, 496, yy - 5, ORANGE if w[5] else BLUE, 4)
+        s.text(506, yy, f"{t['stop']} {w[3]}: {t['muddy'] if w[5] else t['clean']}", at='start')
+    return s
+
+
+def slate(t, num):
+    s = Sheet(700, 330)
+    p = s.plane(170, 276, 74, (0, 6), (0, 3), names=(t['x'], t['y']), num=num)
+    s.line(*p(0, 0), *p(5.4, 5.4 * 7 / 11), INK, 2.5)
+    s.text(p(5.4, 0)[0] + 10, p(0, 5.4 * 7 / 11)[1] + 6, t['line'], at='start', size=15)
+    for k, _, strokes, *_ in SEVEN:
+        for j in range(1, strokes + 1):
+            s.dot(*p(k, j), BLUE, 9)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 214)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    for k, make in enumerate((fog, parity, shuffle, two, slate, road)):
+        make(t, num).save(f'{k + 1:02d}', lang, t['titles'][k])
+
+
+both(draw, TEXT)

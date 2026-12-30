@@ -1,218 +1,166 @@
 ---
 title: Người gác đếm những nửa sai phía
+form: 2
+quote: "Quả chuông ấy từ bé đến giờ chưa nhìn thấy ai, nên nó nghĩ tốt về tất cả chúng ta."
+by: "Bà Quennadom, nói về quả chuông trong sương"
 ---
 
-::: sofar
-**Chuyện đã qua.** Quả chuông thứ tư trên Đồi Chuông đã đứt dây, mà thứ Bảy này nó phải kêu. Ông Pirrakarr ở đồi thứ ba có sợi dây mới, nhưng dây phải sang bên bà Quennadom, và hai người mười một năm nay không nói chuyện. Hồi ấy ông hỏi cổng 7 trong hang mười một của mình thì nghe là không. Bà hỏi cổng 11 trong hang bảy của bà thì nghe là có. Oliver đã tìm ra khi nào hai hang nói giống nhau, khi nào thì không. Hai mươi lần đều êm đẹp. Ông Pirrakarr đòi một lý do, không thì sợi dây ở lại đây. Hôm nay là thứ Hai, ngày 22.
+Trên đồi của bà Quennadom, sương dày đến nỗi khách tới chơi chỉ biết tin là mình vẫn còn đôi giày dưới chân. Vì thế mới có quả chuông. Mặt đồng hồ của bà là một con đường tròn lát mười một phiến đá, đánh số từ $0$ đến $10$, và ngay trên phiến $0$ có thả một sợi dây. Ai đi vòng tới phiến ấy hoặc đi qua nó đều chạm vào dây, và chuông kêu một tiếng. Nhờ vậy bà Quennadom cứ ngồi trong bếp giữa đống mộc qua mà biết người ta đã đi mấy vòng, dù không biết đó là ai, cũng không biết người ấy sẽ dừng ở đâu.
+
+Còn một chuyện bất tiện nữa. Nửa xa của con đường, từ phiến $6$ đến phiến $10$, nằm trong đầm lầy. Ai dừng ở các phiến $1$ đến $5$ thì về với đôi giày sạch, còn ai dừng ở $6$ đến $10$ thì không.
+
+Alice và Oliver băng qua thung lũng, mang theo câu hỏi hôm qua: trên mặt đồng hồ có thứ gì đếm được, mà đếm xong là biết một số có phải số chính phương ở đó không, chẳng cần đi tìm căn của nó? Bà Quennadom bảo xưa nay bà vẫn làm thế chứ có bao giờ làm khác. Muốn hỏi về số $7$, bà cho người ra đi năm chuyến, mỗi bước dài bảy phiến đá, rồi ngồi đếm tiếng chuông. Alice được phát một cái bàn chải và đứng ở cửa. Cô bé lại đếm một thứ khác.
+
+![Hình 1. Con đường mười một phiến đá. Chuông treo trên phiến 0, nửa xa nằm trong đầm lầy.](figs/01-vi.svg)
+
+Một quả chuông với một cái bàn chải thì biết gì về số chính phương?
+
+## Năm chuyến đi trong sương
+
+Oliver đi. Chuyến thứ nhất một bước dài bảy phiến, chuyến thứ hai hai bước, cứ thế cho đến năm bước, chuyến nào cũng bắt đầu lại từ $0$. Năm là một nửa của mười phiến đá không có dây chuông, và lát nữa ta sẽ thấy vì sao một nửa là đủ. Chẳng hạn, chuyến thứ ba dài $21$ phiến. Nó đi qua dây chuông một lần, hết mười một phiến, còn lại mười. Vậy nó dừng ở $10$, giữa đầm lầy.
+
+| Chuyến | Chiều dài | Số tiếng chuông | Dừng ở | Giày |
+|:---:|:---:|:---:|:---:|:---|
+| 1 | 7 | 0 | 7 | lấm bùn |
+| 2 | 14 | 1 | 3 | sạch |
+| 3 | 21 | 1 | 10 | lấm bùn |
+| 4 | 28 | 2 | 6 | lấm bùn |
+| 5 | 35 | 3 | 2 | sạch |
+
+Trong bếp, chuông đã kêu bảy tiếng. Ngoài cửa, có ba lần giày lấm bùn. "Bảy," bà Quennadom nói. "Ba ạ," Alice nói. Hai người nhìn nhau như nhìn một người không biết đếm.
+
+::: {.verse}
+**Đi trong sương**
+
+| Sương dày che khuất bàn chân,
+| Đi thêm bảy bước, lại gần cổng ra.
+| Cổng kêu một tiếng boong xa:
+| Là người đi đã vòng qua một vòng.
+| Giày ai dính đất, xin trông:
+| Là chân đã đứng ở trong vũng lầy.
+| Chuông, giày, hai số chẳng tày,
+| Mà sao cùng lẻ, chuyện này lạ chưa!
 :::
 
-"Bảy," Oliver nói, mắt còn chưa mở.
+## Bùn biết điều gì
 
-"Chào anh," Alice nói.
+Ta bắt đầu từ bùn, vì ở đó có người quen cũ. Một phiến đá trong đầm lầy có thể gọi bằng hai cách. Phiến $7$ đứng sau dây chuông bảy phiến, hay là đứng trước dây chuông bốn phiến, nên có thể viết nó là $-4$. Viết như thế thì năm chuyến đi dừng ở
 
-"Cái trống ấy. Nó kêu tách bảy tiếng. Anh đợi tiếng thứ tám mà không thấy."
+$$-4,\quad3,\quad-1,\quad-5,\quad2.$$
 
-"Thì nó xong rồi," ông Pirrakarr nói. Ông đang múc cháo yến mạch ra đĩa, mỗi đĩa mười một thìa. "Tôi hỏi về số bảy. Tối nào tôi cũng hỏi. Vẫn là không."
+Bỏ dấu đi thì còn các số $4,3,1,5,2$. Ta gọi đó là những **đường về**, vì đó là đoạn ngắn nhất để trở lại chỗ dây chuông. Mỗi số từ $1$ đến $5$ xuất hiện đúng một lần, và đó không phải là may mắn. Giả sử hai chuyến $k$ và $l$ có đường về dài bằng nhau. Khi ấy hiệu hoặc tổng chiều dài của chúng phải là một số vòng trọn vẹn, tức là $11$ là ước của $7\cdot(k-l)$ hoặc của $7\cdot(k+l)$. Nhưng $11$ là số nguyên tố và không phải ước của $7$, còn $k-l$ và $k+l$ thì nhỏ hơn $11$ và khác $0$. Cũng vì vậy mà chỉ cần đi một nửa: năm chuyến đã dùng hết cả năm đường về.
 
-Hóa ra nhiều năm nay ông không vào hang nữa. Vào đấy thì khản cổ, mà gọi hay đến mấy cũng chẳng có ai nghe. Ông đã có cái trống.
+Bây giờ nhân cả năm chuyến với nhau. Một bên là $7\cdot14\cdot21\cdot28\cdot35$, tức là $7^5$ nhân với $1\cdot2\cdot3\cdot4\cdot5$. Bên kia cũng là năm số từ $1$ đến $5$ nhưng xếp theo thứ tự khác, kèm một dấu trừ cho mỗi chuyến lấm bùn. Hai bên cùng có tích $1\cdot2\cdot3\cdot4\cdot5$ nên có thể giản ước. Còn lại là: $7^5$ dừng cùng chỗ với $(-1)^3$.
 
-Nó đứng ở gian bên cạnh bếp, chỗ nhà người ta kê trường kỷ. Nó làm bằng gỗ sồi, cao đến cằm Alice. Quanh vành đo được đúng mười một gang. Một gang là khoảng cách từ ngón cái đến ngón út khi xòe hết cỡ, và đây là gang tay của ông Pirrakarr. Bên vành trống có một cái đinh thò ra, cứ trống quay trọn một vòng thì cái đinh lại nâng một lưỡi gỗ nhỏ lên. Rồi lưỡi gỗ rơi xuống.
+Và đó chính là câu trả lời, vì theo phép thử của Euler ở chương trước, $a^{\frac{p-1}2}$ dừng ở $1$ nếu $a$ là số chính phương trên mặt $p$ vạch, và dừng ở $-1$ nếu không phải. Số chuyến lấm bùn chẵn thì là số chính phương, lẻ thì không. Đó là bổ đề Gauss. Có ba lần giày bẩn, nên $7$ không phải số chính phương trên mặt mười một vạch. Bùn nói đúng.
 
-*Tách.*
+## Chuông biết điều gì
 
-"Đây là hang mười một," ông Pirrakarr nói. "Một vòng là mười một, mà mười một là không có gì. Còn đây là số bảy." Ông giơ lên một sợi thừng cũ có buộc năm nút len đỏ. Từ đầu dây đến nút thứ nhất là bảy gang, rồi cứ thêm bảy gang nữa lại một nút. "Móc vào số không. Cuốn đến nút thứ nhất. Nó ở đâu?"
+Còn chuông thì sao? Chuông kêu bảy tiếng, và Oliver nghĩ chắc có một người đếm nhầm. Thế là cậu đi lại, với những bước dài khác.
 
-"Ở số bảy ạ," Alice nói.
+| Mỗi bước dài | Tiếng chuông | Chuyến lấm bùn | Có là số chính phương trên mặt 11 vạch? |
+|:---:|:---:|:---:|:---|
+| 3 | 2 | 2 | có, $5\cdot5=3+2\cdot11$ |
+| 5 | 4 | 2 | có, $4\cdot4=5+11$ |
+| 7 | 7 | 3 | không |
+| 9 | 10 | 2 | có, $3\cdot3$ |
 
-"Tôi đặt một hạt đậu. Tháo ra. Móc vào số không. Cuốn đến nút thứ hai."
+Hai số đếm được hầu như chẳng bao giờ bằng nhau, mà cũng chẳng sao. Chúng cùng chẵn hoặc cùng lẻ, và ta chỉ cần có thế. Nhưng một quả chuông chưa nhìn thấy chiếc giày nào thì cớ gì lại hợp ý với bùn như vậy?
 
-"Sao lần nào ông cũng tháo ra ạ?" Oliver hỏi.
+Đến đây Alice làm một việc không ai ngờ. Cô quên hẳn các số lớn bao nhiêu, và chỉ hỏi từng số là chẵn hay lẻ. Hãy xem chuyến thứ ba. Nó dài $21=11\cdot1+10$, tức là một vòng và mười phiến đá.
 
-"Vì bắt đầu thì phải bắt đầu từ đầu," ông Pirrakarr nói.
+- Chiều dài $21=7\cdot3$ chẵn hay lẻ giống như số thứ tự của chuyến, ở đây là $3$, vì bước dài $7$ là số lẻ.
+- Phần các vòng, $11\cdot1$, chẵn hay lẻ giống như số tiếng chuông, ở đây là $1$, vì mặt đồng hồ có số vạch lẻ.
+- Nếu giày sạch thì chỗ dừng cũng chính là đường về. Nếu giày lấm bùn thì đường về bằng $11$ trừ đi chỗ dừng, ở đây là $11-10=1$. Lấy $11$ trừ đi một số thì số chẵn thành lẻ, số lẻ thành chẵn. Vậy mỗi chuyến lấm bùn làm đổi chẵn lẻ một lần.
 
-![Hình 1. Gian hang mười một đứng ngay cạnh bếp. Cứ quay trọn một vòng thì cái đinh lại nâng lưỡi gỗ lên.](figs/1-drum.svg)
+Gộp lại, với mỗi chuyến, số thứ tự chẵn hay lẻ giống như tổng **tiếng chuông + đường về + 1 nếu giày lấm bùn**.
 
-## Năm hạt đậu
+![Hình 2. Năm chuyến đi nhìn theo chẵn lẻ. Ở mỗi hàng, tổng bên phải chẵn hay lẻ giống như số thứ tự bên trái.](figs/02-vi.svg)
 
-Nút thứ hai ở gang mười bốn. Trống quay hết một vòng, kêu tách, rồi dừng ở số ba. Tiếp đến là mười. Rồi sáu. Nút thứ năm dừng ở số hai, và từ đầu đến đó trống đã kêu ba tiếng.
+Giờ thì cộng các hàng lại. Bên trái là các số thứ tự, $1+2+3+4+5$. Bên phải là tất cả tiếng chuông, tất cả chuyến lấm bùn và tất cả đường về, mà các đường về cũng lại là $1$, $2$, $3$, $4$ và $5$, chỉ khác thứ tự. Hai tổng $15$ bằng nhau, xếp thứ tự nào cũng thế. Vậy phần còn lại không được phép lẻ: *số tiếng chuông cộng với số chuyến lấm bùn là một số chẵn*. Bảy với ba là mười.
 
-Một nửa vành trống sơn trắng. Đó là nửa từ một đến năm, nửa gặp trước. Nửa kia, từ sáu đến mười, sơn đen. "Mấy hạt này là sai phía," ông Pirrakarr nói. "Bảy, mười và sáu. Ba hạt đậu nằm ở nửa sai. Ba là số lẻ. Vậy là không."
+Trong lý lẽ này, $7$ và $11$ chẳng có gì đặc biệt. Ta chỉ cần số vạch là số nguyên tố, để mỗi đường về xuất hiện đúng một lần, và bước dài là số lẻ. Giáo sư Abel bảo đây là **bổ đề Eisenstein**: với bước dài lẻ, số tiếng chuông chẵn thì là số chính phương, lẻ thì không.
 
-"Giống băng giấy của mình!" Oliver nói. "Băng giấy gói xúc xích ấy. Cái nào vượt quá nếp gấp thì mình gấp lại, mà mỗi lần gấp là một bước lùi. Số chẵn thì về đến nhà, số lẻ thì sang nhà bên cạnh." Hôm ở trong hang, họ đã rất tự hào về nó.
+![Hình 3. Các đường về là những số từ 1 đến 5 xếp theo thứ tự khác. Mũi tên màu cam là của các chuyến lấm bùn.](figs/03-vi.svg)
 
-"Bà nội tôi thì làm bằng cái rây," ông Pirrakarr nói.
+## Người đi bằng bước chẵn
 
-"Mà đấy là lý do thật sự," Alice nói. "Đâu phải danh sách. *Ba hạt sai, cho nên là không.*" Cô đi vòng quanh cái trống. Giọng cô còn nhỏ, nhưng bước chân thì đã to hơn. "Vậy là mình có lý do cho tiếng không của ông. Bà Quennadom cũng có lý do cho tiếng có của bà. Bà cần một cái trống bảy gang và cuốn những đoạn mười một lên đó. Nhưng thế thì là hai cái trống *khác nhau*, nút khác, đậu cũng khác. Trống của bà làm sao biết trống của ông đã làm gì?"
+Oliver mê quả chuông quá, liền muốn thử câu hỏi ngắn nhất. Số $2$ có là số chính phương trên mặt này không? Cậu đi $2$, $4$, $6$, $8$ rồi $10$ phiến. Chuông im phăng phắc, mà không tiếng nào thì cũng là một số chẵn. Vậy $2$ là số chính phương, và cậu đi tìm căn của nó. Cậu tìm khá lâu. Các số chính phương ở đây là $1$, $3$, $4$, $5$ và $9$.
 
-Cô ngồi xuống sàn. "Trong trống của ông chỉ toàn mười một," cô nói. "Đếm xong mấy hạt sai rồi thì chẳng còn thấy số bảy đâu nữa."
+![Hình 4. Bước dài hai phiến. Không chuyến nào tới được dây chuông, nhưng ba chuyến dừng trong đầm lầy.](figs/04-vi.svg)
 
-Câu ấy đúng, và nghe chẳng vui chút nào. Cháo nguội, đóng một lớp váng.
+Alice chỉ vào giày của cậu. Đã có ba lần lấm bùn, mà ba là số lẻ, nên $2$ không phải số chính phương. Bước dài thế nào thì bùn cũng nói đúng, còn chuông chỉ đúng với bước lẻ. Lý lẽ của ta hỏng ngay ở gạch đầu dòng thứ nhất. Bước đã chẵn thì chiều dài chuyến nào cũng chẵn, bất kể số thứ tự chẵn hay lẻ, và hai tổng $15$ không còn gặp nhau nữa.
 
-"Thế thì cái gì đã kêu tách bảy tiếng?" Oliver hỏi.
+## Những chấm nằm dưới một đường thẳng
 
-"Cả năm nút cộng lại," ông Pirrakarr nói. "Nút đầu không tiếng nào. Rồi một, một, hai, ba. Cái ấy tôi không đếm. Đó chỉ là tiếng của cái trống."
+Bùn làm được nhiều hơn thì cần gì đến chuông? Vì số tiếng chuông có thể viết ra mà không phải đi bước nào. Chuyến thứ $k$ dài $7k$, và cứ mỗi lần đủ mười một phiến thì chuông kêu một tiếng. Ta chia rồi bỏ phần dư. Có một dấu dành riêng cho việc này, hai cái ngoặc có chân: $\lfloor x\rfloor$ là số nguyên lớn nhất không vượt quá $x$. Vậy $\bigl\lfloor\frac{28}{11}\bigr\rfloor=2$, và số tiếng chuông của cả năm chuyến là
 
-Oliver nhìn mấy hạt đậu rồi nhìn cái trống. Bảy tiếng tách. Ba hạt ở nửa sai. "Đều là số lẻ," cậu nói.
+$$\Bigl\lfloor\tfrac7{11}\Bigr\rfloor+\Bigl\lfloor\tfrac{14}{11}\Bigr\rfloor+\Bigl\lfloor\tfrac{21}{11}\Bigr\rfloor+\Bigl\lfloor\tfrac{28}{11}\Bigr\rfloor+\Bigl\lfloor\tfrac{35}{11}\Bigr\rfloor=0+1+1+2+3=7.$$
 
-## Cái trống cũng biết
+Nhờ vậy ta đi được cả trên những mặt đồng hồ chưa ai xây. Số $3$ có là số chính phương trên mặt $101$ vạch không? Phải đi $50$ chuyến. Cho đến chuyến $33$, chiều dài nhiều nhất là $99$, chuông không kêu. Từ chuyến $34$, dài $102$, đến chuyến $50$, dài $150$, mỗi chuyến kêu một tiếng. Tất cả có $17$ chuyến như thế. Mười bảy là số lẻ, vậy ở đó $3$ không phải số chính phương. Hôm qua chiếc đồng hồ mười hai giờ cũng nói thế, nhưng khi ấy ta phải tin vào luật trước đã. Hôm nay thì ta biết vì sao.
 
-Muốn thử tiếp thì phải có sợi thừng khác. Mà thừng thì ở đây không thiếu. Họ thắt nút cách nhau năm gang, và bắt đầu từ đầu, năm lần. Không, không, một, một, hai. Đậu nằm ở năm, mười, bốn, chín và ba.
+Tiếng chuông còn vẽ ra được nữa. Bà Quennadom có một tấm bảng đá dành cho những tối trời ẩm ướt. Cứ mỗi tiếng chuông, bà chấm một chấm phía trên số thứ tự của chuyến đi. Không chấm nào nằm cao hơn đường xiên trên bảng, đường mà ở chỗ $k$ có độ cao đúng bằng $\frac{7k}{11}$ vòng.
 
-"Bốn tiếng," Oliver nói. "Và hai hạt ở nửa sai. *Đều chẵn!*"
+![Hình 5. Mỗi tiếng chuông là một chấm. Phía trên chuyến k, các chấm nằm ở mọi số nguyên dương dưới đường xiên.](figs/05-vi.svg)
 
-"Ở hang mười một của tôi, số năm là có," ông Pirrakarr nói.
+## Con đường đã đi
 
-Số ba cũng chẵn, hai tiếng tách và hai hạt. Số chín thì mười tiếng tách và hai hạt. Oliver không đứng yên được nữa. "Giống nhau! Không phải cùng một *con số*, nhưng đậu lẻ thì nó lẻ, đậu chẵn thì nó chẵn. Mình chẳng cần nhìn xem nút nằm ở đâu. Một mình cái trống làm hết. Mình có thể ngồi trong bếp, hay nằm trên giường! Hôm qua cháu *nằm trên giường* đấy thôi!"
+![Hình 6. Con đường đã đi.](figs/06-vi.svg)
 
-"Với mọi số à?" giáo sư hỏi. Ông đang ăn lớp váng cháo, vì ông thích thế. "Kẻo số hai lại tủi thân. Trong hang nó có hẳn một cửa riêng."
+::: {.verse}
+**Chẵn và lẻ**
 
-"Mọi số ạ," Oliver nói và thắt nút cách nhau hai gang.
-
-Trước khi đọc tiếp, bạn làm cùng cậu đi. Các nút nằm ở gang 2, 4, 6, 8 và 10. Trống kêu tách mấy tiếng? Và mấy hạt đậu nằm ở nửa sai?
-
-Sợi thừng này ngắn. Ông Pirrakarr cuốn đủ năm lần, trong phòng nghe được cả tiếng ruồi bay. Trống không quay trọn được vòng nào. Lưỡi gỗ nằm yên tại chỗ. Trên nửa đen có ba hạt đậu, ở sáu, tám và mười.
-
-"Không," một lúc sau Oliver nói. "Và ba."
-
-![Hình 2. Vành trống. Bên trái là các bội của bảy, bên phải là các bội của hai. Đậu nằm trên nửa đen là đậu sai phía.](figs/2-rim.svg)
-
-"Không là số chẵn," cậu nói. "Ba là số lẻ." Cậu nhìn lưỡi gỗ như thể nó còn kịp nghĩ lại.
-
-"Bốn lần êm đẹp," ông Pirrakarr nói. Giọng ông không có ý gì ác. "Rồi đến lần thứ năm."
-
-## Cái nắp hũ mứt
-
-Đã một lúc lâu Alice không nhìn cái trống. Cô nằm trên sàn cạnh mấy sợi thừng và đo. Cô không đo xem nút rơi vào đâu. Cô đo xem đã cuốn lên bao nhiêu.
-
-"Bảy, mười bốn, hai mốt, hai tám, ba lăm," cô nói. "Cộng hết lại là bao nhiêu ạ?"
-
-"Một trăm linh năm," ông Pirrakarr đáp ngay.
-
-"Mà trong đó có gì? Có những vòng trọn, chính là mấy tiếng tách. Bảy tiếng, mỗi tiếng mười một gang. Rồi có những mẩu đuôi còn thừa. Thế là hết. Làm gì còn thừng nào khác."
-
-"Bảy mươi bảy với hai mươi tám," ông Pirrakarr nói. "Đúng."
-
-"Cháu không cần biết là bao nhiêu. Cháu chỉ cần biết nó chẵn hay lẻ." Cô vừa nhặt được cái nắp hũ mứt cũ dưới gầm ghế. Một mặt nó màu đỏ, mặt kia là thiếc trắng. "Mọi người nhìn nhé. Đỏ là chẵn, trắng là lẻ. Thêm một số chẵn thì không có gì xảy ra. Thêm một số lẻ thì cháu lật nó lại." Cô đặt nắp xuống, mặt trắng ở trên. "Cháu bắt đầu từ mấy mẩu đuôi. Chúng ở bảy, ba, mười, sáu và hai. Nhưng nếu mấy hạt sai thì cháu đo từ *phía bên kia*? Từ số không lùi lại?"
-
-"Thế thì bảy thành bốn," Oliver nói từ trên ghế. Cậu còn hơi buồn. "Mười thành một. Sáu thành năm."
-
-"Bốn, ba, một, năm, hai." Cô xếp đậu ra. "Một, hai, ba, bốn, năm! Mỗi số đúng một lần. Y như trên băng giấy. Vậy *lúc nào* cũng là mười lăm, thắt nút kiểu gì cũng thế. Sợi thừng chỉ xáo chúng lên thôi."
-
-![Hình 3. Toàn bộ thừng của năm nút: những vòng trọn và những mẩu đuôi. Đo mấy mẩu đỏ từ phía bên kia thì các mẩu đuôi là một, hai, ba, bốn, năm.](figs/3-rope.svg)
-
-"Mười lăm," Oliver nói. "Lẻ. Mặt trắng ở trên."
-
-"Nhưng em đã ăn gian. Em đo sai ba mẩu, bốn thay cho bảy. Sửa lại cho đúng thì nó thay đổi thế nào?"
-
-"Thêm ba. Rồi một thành mười, thêm chín. Năm thành sáu, thêm một." Cậu tụt khỏi ghế. "Toàn số lẻ!"
-
-"*Phải* thế chứ. Hai phần cộng lại là mười một, mà mười một lẻ, nên một phần lẻ thì phần kia chẵn. Đổi phần này lấy phần kia là lật." Cô lật cái nắp, một lần, hai lần, ba lần. "Mỗi hạt sai một lần lật. Bây giờ mấy mẩu đuôi đúng rồi. Rồi đến những vòng trọn. Mười một, số lẻ. Một tiếng tách, lật. Một tiếng tách, lật." Cô lật bảy lần, Oliver đếm to theo. Rồi cô úp tay lên trên.
-
-"Bây giờ là toàn bộ sợi thừng," cô nói. "Một trăm linh năm. Mà số ấy là gì? Là *bảy lần* mười lăm. Lấy mười lăm bảy lần thì cũng ra số lẻ, mười lăm lẻ thế nào thì nó lẻ thế ấy. Vậy mặt nào phải ở trên?"
-
-"Mặt lúc đầu," ông Pirrakarr nói. "Trắng."
-
-Cô nhấc tay ra. Mặt trắng.
-
-"Thế là em đã lật một số *chẵn* lần," Alice nói. "Mỗi hạt sai một lần, mỗi tiếng tách một lần. Đậu lẻ thì tiếng tách phải lẻ. Đậu chẵn thì tiếng tách cũng chẵn. Không thì nó nằm ngược mặt, mà nó không thể ngược được."
-
-"Thế còn số hai?" Oliver hỏi.
-
-"Với số hai thì toàn bộ thừng là *hai lần* mười lăm. Ba mươi. Số chẵn! Cái nắp đâu còn như lúc đầu nữa." Cô tung nó lên rồi bắt lấy. "Trống còn chưa kịp quay thì số hai đã làm hỏng rồi. Chỉ các số lẻ mới để yên cho nó. Ba, năm, bảy, chín. Mà hang của ông thì toàn số lẻ, hang của bà cũng vậy."
-
-Trong phòng im lặng. Ông Pirrakarr cúi xuống. Ông nhặt cái nắp lên, nhìn mặt này, nhìn mặt kia, thổi bụi đi. *Mứt mận*, có người đã viết lên đó bằng phấn xanh. Không phải chữ của ông.
-
-"Cái này là lý do," ông nói.
-
-::: {.play #clicking-drum}
-![](figs/play-still.svg)
-
-**Điều cái trống biết.** Bạn chọn một cái trống và một số. Bạn chỉ nghe được tiếng tách. Số hạt đậu ở nửa sai là lẻ hay chẵn? Bạn nói đi, rồi vành trống sẽ mở ra. Nhớ thử cả một số chẵn. Nếu chơi trên giấy, bạn lấy trống mười ba và số năm. Viết 5, 10, 15, 20, 25, 30, đếm xem trong mỗi số có mấy lần mười ba trọn vẹn, rồi cộng lại.
+| Bùn đếm ba, chuông bảy,
+| chẳng bên nào sai đâu.
+| Chỉ hỏi chẵn hay lẻ
+| thì hai bên như nhau.
+|
+| Chẵn: số chính phương đấy,
+| lẻ: không phải, xin thôi.
+| Còn bao nhiêu thì mặc,
+| sương mù đã tan rồi.
 :::
+
+Bà Quennadom treo tấm bảng lên đinh. Rồi bà nói trống không rằng trên đồi bên kia, có người chắc cũng có một tấm bảng. Người ấy đi trên mặt bảy vạch bằng những bước dài mười một, và các chấm của người ấy cũng nằm dưới một đường xiên của riêng mình.
+
+Oliver lật nghiêng tấm bảng của bà. Rồi cậu lật lại và nhìn ra cửa sổ, về phía thửa ruộng chung nằm đâu đó dưới sương mù. Nếu cả hai ngọn đồi cùng đem tiếng chuông của mình trồng xuống một thửa ruộng thì chuyện gì sẽ xảy ra?
 
 ## Bí mật toán học
 
-Cho $p$ là một số nguyên tố lẻ, $h=\frac{p-1}{2}$, và $a$ là một số không chia hết cho $p$. Mỗi tích $a,2a,\dots,ha$ gồm vài vòng trọn và một mẩu đuôi:
+> **Phần nguyên:** $\lfloor x\rfloor$ là số nguyên lớn nhất không vượt quá $x$.
+>
+> **Bổ đề Gauss:** cho $p$ là số nguyên tố lẻ, $h=\frac{p-1}2$, và $p$ không phải ước của $a$. Nếu trong các số $a,2a,\ldots,ha$ có $\mu$ số chia cho $p$ được số dư lớn hơn $\frac p2$ thì $\left(\frac ap\right)=(-1)^\mu$.
+>
+> **Bổ đề Eisenstein:** nếu thêm điều kiện $a$ lẻ thì
+> $$\left(\frac ap\right)=(-1)^T\qquad\text{với}\qquad T=\sum_{k=1}^{h}\Bigl\lfloor\frac{ka}p\Bigr\rfloor.$$
+>
+> **Vì sao:** $ka=p\lfloor\frac{ka}p\rfloor+r_k$, và các đường về, $r_k$ hoặc $p-r_k$, là những số từ $1$ đến $h$ theo một thứ tự nào đó. Vậy $T+\mu$ chẵn.
 
-$$ka=p\left\lfloor\frac{ka}{p}\right\rfloor+r_k .$$
+Ký hiệu $\left(\frac ap\right)$ không phải phân số. Nó bằng $1$ nếu $a$ là số chính phương trên mặt $p$ vạch (thặng dư bậc hai modulo $p$), bằng $-1$ nếu không phải. Chữ Hy Lạp $\mu$ (đọc là "muy") đếm số chuyến lấm bùn, còn $T$ đếm số tiếng chuông. Dấu $\sum$ bảo ta cộng tiếng chuông của mọi chuyến, từ $k=1$ đến $k=h$.
 
-Dấu $\lfloor\ \rfloor$ nghĩa là chỉ lấy số vòng trọn, gọi là phần nguyên. Bổ đề Gauss ở 3.3 đếm những mẩu đuôi $r_k$ lớn hơn $\frac p2$. Giả sử có $\mu$ mẩu như thế. Khi đó $\left(\frac ap\right)=(-1)^\mu$. **Bổ đề Eisenstein** thì đếm tiếng tách. Với $a$ **lẻ**, ta có
+## Sổ tay của Alice
 
-$$\left(\frac ap\right)=(-1)^T,\qquad T=\sum_{k=1}^{h}\left\lfloor\frac{ka}{p}\right\rfloor .$$
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Số chuyến lấm bùn $\mu$ | Đôi giày từ nửa xa trở về | Chẵn: số chính phương. Lẻ: không phải |
+| Đường về | Các số từ 1 đến $h$ bị xáo thứ tự | Hiểu vì sao chỉ cần đi một nửa số chuyến |
+| Số tiếng chuông $T$ | Quả chuông chẳng nhìn thấy ai | Cho cùng câu trả lời mà chỉ cần phép chia |
+| Chỉ hỏi chẵn hay lẻ | Hai người đếm được 7 và 3, và cùng đúng | So sánh hai số đếm không bằng nhau |
+| Bước dài phải lẻ | Chuông im mà giày bẩn | Biết khi nào được hỏi chuông |
+| Chấm dưới đường xiên | Tấm bảng đá của bà Quennadom | Biến một tổng thành một bức tranh |
 
-*Vì sao?* Ta chỉ để ý chẵn và lẻ. Toàn bộ sợi thừng là $a(1+2+\dots+h)$. Vì $a$ lẻ nên số này chẵn hay lẻ y như $1+2+\dots+h$. Mặt khác, nó bằng $pT$ cộng với tổng các mẩu đuôi. Nếu thay mỗi mẩu $r_k>\frac p2$ bằng $p-r_k$ thì các mẩu đuôi là các số $1,\dots,h$ xếp theo thứ tự khác. Mỗi lần thay thì chẵn thành lẻ hoặc lẻ thành chẵn, vì $r_k+(p-r_k)=p$ là số lẻ. Vậy tổng các mẩu đuôi là $1+2+\dots+h$ với $\mu$ lần đổi, rồi $pT$ gây thêm $T$ lần đổi nữa. Rốt cuộc không có gì thay đổi. Do đó $\mu+T$ chẵn, và $(-1)^\mu=(-1)^T$.
+## Thử nghĩ xem
 
-Với $p=11$ và $a=7$ thì $\mu=3$ và $T=0+1+1+2+3=7$. Hai con số khác nhau, chỉ có chẵn lẻ là khớp. Với $a=2$ thì $T=0$, và bổ đề không nói gì cả.
+1. Có người đi những bước dài $9$ trên mặt $13$ vạch. Có mấy chuyến, bao nhiêu tiếng chuông, bao nhiêu chuyến dừng ở nửa xa? Vì sao chưa đi bạn đã biết $9$ có là số chính phương hay không?
+2. Trên mặt mười một vạch, bước dài $18$ dừng ở đúng những phiến đá của bước dài $7$, vì $18=7+11$. Bây giờ bùn nói gì, chuông nói gì? Bên nào sai, và vì sao?
+3. Trên một con đường có $9$ phiến đá, có người đi những bước dài $3$. Bốn chuyến đi dừng ở đâu, và phần nào trong lý lẽ của ta sụp đổ?
 
-**Được lợi gì?** Số $\mu$ phụ thuộc vào chỗ nằm của các mẩu đuôi. Số $T$ thì chỉ đếm xem $p$ lọt được mấy lần vào các bội của $a$. Mà cái đó thì có thể bày ra trên một thửa ruộng, như truyện sau sẽ kể.
-
-## Thử tại nhà: hộp thiếc và sợi dây
-
-Bạn lấy một cái hộp thiếc tròn và một sợi dây, đo đúng một vòng quanh hộp. Đó là một vòng. Rồi cắt một đoạn dây khác và cuốn nó lên. Trước khi bạn cuốn, một người khác đoán xem sẽ được mấy vòng trọn. Người ấy chỉ cần chiều dài sợi dây và một phép chia, còn phần thừa thì vứt đi. Đó chính là dấu $\lfloor\ \rfloor$. Nếu có hũ mứt thì cứ mỗi vòng bạn lật nắp một lần. Cuối cùng bạn biết số vòng là lẻ hay chẵn, kể cả khi bạn quên đếm.
-
-## Câu đố
-
-1. Trống mười một nói gì về số 17 của bà? Nút ở 17, 34, 51, 68 và 85. Bạn đếm tiếng tách.
-2. Trên một cái trống 13 gang, Oliver cuốn sợi thừng của số 5. Có mấy tiếng tách, mấy hạt đậu ở nửa sai, và cổng có mở không?
-3. Ông Pirrakarr nói rằng với số 1 thì trống không bao giờ kêu. Ở hang nào cũng thế à? Khi ấy bổ đề nói gì?
-
-::: answers
-**1.** 1, 3, 4, 6 và 7 tiếng, cộng lại là 21. Số lẻ, vậy là không, đúng như trong sổ. **2.** 0, 0, 1, 1, 1 và 2 tiếng, cộng lại là 5. Ở nửa sai có ba hạt đậu, ở 10, 7 và 12. Cả hai số đều lẻ, và cổng đóng. **3.** Đúng thế. Không nút nào nằm xa quá nửa vòng. $T=0$ là số chẵn, và cổng 1 ở đâu cũng mở.
+::: {.answers}
+**Lời giải.** 1. Có sáu chuyến. Số tiếng chuông là $0+1+2+2+3+4=12$. Các chuyến dừng ở $9,5,1,10,6,2$, vậy có hai chuyến ở nửa xa. Hai số đều chẵn, và phải như thế, vì $9=3\cdot3$ là số chính phương trên mặt nào cũng được, miễn là $3$ không phải ước của số vạch. 2. Bùn vẫn nói ba, vì bùn chỉ hỏi chuyến đi dừng ở đâu. Còn chuông thì ở chuyến thứ $k$ kêu thêm $k$ tiếng, cả thảy thêm $15$ tiếng, thành $22$. Chuông sai: bước dài $18$ là số chẵn. 3. Chúng dừng ở $3$, $6$, $0$ và $3$. Các đường về là $3$, $3$, $0$ và $3$, không phải các số từ $1$ đến $4$ xếp lại. Số $9$ không phải số nguyên tố, và nó có thừa số chung $3$ với bước đi.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Cái trống gỗ sồi trong phòng khách không phải là chứng minh. Nhưng cái nắp thì phải. Thứ gì lật một số chẵn lần thì lại nằm như cũ, trong bếp nào cũng thế, mứt nào cũng thế.
+**Hai ngày sau một lá thư.** Năm 1807, Carl Friedrich Gauss biết được rằng ông LeBlanc, người đã ba năm viết thư cho mình về các con số, là một phụ nữ tên Sophie Germain. Ngày 30 tháng 4, ông gửi cho bà một lá thư trả lời. Trong thư có bổ đề về nửa xa, không kèm chứng minh. Viết ra rồi thì chính ông lại không yên. Mười hai ngày sau, ông kể với bạn là Olbers rằng lá thư ấy đã đưa ông trở lại với bài toán, và "chỉ hai ngày sau" ông tìm được "một chứng minh mới, rất gọn và ngắn" của luật tương hỗ. Chứng minh ấy dựa trên bổ đề về những đôi giày lấm bùn, và được in năm 1808. Giảng một điều cho người thật lòng muốn biết thường cũng có ích cho người giảng.
 
-## Trên bến tàu
-
-Sáu giờ chiều không có quả chuông nào kêu. Đơn giản là hôm nay không phải ngày của quả nào cả. Alice gạch một nét ngắn vào sổ, để không ai nghĩ cô quên.
-
-Ông Pirrakarr đã lau cái nắp và đặt nó lên giá, giữa hai cuộn thừng. Oliver cuốn mấy sợi thừng cũ, và để giữ nhịp thì cậu hát.
-
-::: verse
-| Nút nào nằm ở phía xa,
-| tiếng tách nào nữa cũng là lật xoay.
-| Số lẻ, đếm chẳng nhầm tay,
-| lật xong cái nắp nằm ngay như đầu.
-:::
-
-"Vậy hang mười một chỉ phải hỏi: trong các bội của bảy có mấy lần mười một," Alice nói. "Còn bà ấy thì hỏi: trong các bội của mười một có mấy lần bảy. Vẫn hai con số ấy! Giá mà bày được chúng cạnh nhau..."
-
-Cô xếp đậu ra, mỗi nút một hàng. Một hàng trống, một hạt, một hạt, hai hạt, ba hạt. Trông như cái cầu thang ai đó xây dở.
-
-Ông Pirrakarr cầm đèn đứng sau lưng cô rất lâu.
-
-"Những hàng như thế tôi biết," cuối cùng ông nói. "Tôi có một vườn cây dưới thung lũng. Bên tôi con mương, cây trồng đúng như vậy." Ông đặt đèn xuống. "Thiếu một cây. Bà ấy lấy đấy."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Người ấy là ai? · Cậu bé với cánh cửa và chiếc chìa khóa**
-
-Gotthold Eisenstein sinh ở Berlin năm 1823. Cả năm anh chị em của ông đều chết vì viêm màng não, và ông cũng hay ốm. Mẹ dạy ông học chữ bằng đồ vật: chữ O là cánh cửa, chữ K là chiếc chìa khóa. Sau này ông kể rằng hồi sáu tuổi ông hiểu một chứng minh còn dễ hơn hiểu vì sao phải cắt thịt bằng dao chứ không bằng nĩa. Năm 1844, năm đầu đại học, ông có 23 bài viết và hai bài toán đăng trong cùng một tạp chí. Cũng năm ấy ông đến thăm Gauss. Ông mất vì bệnh lao ở tuổi 29. Alexander von Humboldt, khi đó đã 83 tuổi, đi bộ sau quan tài của ông.
-
-*Nguồn: MacTutor History of Mathematics, "Ferdinand Gotthold Max Eisenstein".*
-:::
-
-::: card
-**Từ này ở đâu ra? · Cái sàn nhà dưới một con số**
-
-Dấu $\lfloor x\rfloor$ có nghĩa là: từ $x$ bạn đi xuống số nguyên gần nhất, còn nếu đang đứng đúng trên một số nguyên thì cứ đứng yên. Nó còn trẻ hơn nhiều người bà. Suốt một thời gian dài người ta viết $[x]$. Cách viết ấy có từ Carl Friedrich Gauss: ông dùng dấu ngoặc vuông năm 1808, trong một chứng minh mới của chính cái luật ở chương này. Adrien-Marie Legendre thì viết $E(x)$, bây giờ không ai viết thế nữa. Năm 1962 Kenneth Iverson bỏ hai cái móc phía trên của dấu ngoặc đi, và ông gọi nó là *floor*, tức là cái sàn nhà. Cũng có dấu với hai cái móc ở phía trên. Nó đi lên, và tên nó là trần nhà.
-
-*Nguồn: Jeff Miller, "Earliest Uses of Function Symbols", MacTutor.*
-:::
-
-::: links
-**Truyện sau:** 4.3, *Hai phép đếm lấp đầy một thửa ruộng*, nơi hai người cùng mất một cái cây mà chẳng ai lấy.
-
-**Quay lại:** T1 3.3, *Hai cánh cổng đặc biệt*, nơi một băng giấy gói xúc xích được gấp đôi lại.
-
-**Bưu thiếp từ ga D12** (Thuật toán): *"Oliver thân mến, ở đây có cái máy muốn biết một số lẻ hay chẵn thì chỉ nhìn cái đèn cuối cùng. Chẳng mất chút thời gian nào, và cái máy tự hào lắm. Edmund & Sons, chi nhánh Đèn Cuối."*
-
-**Bưu thiếp từ ga A3** (Nhóm): *"Alice thân mến, chúng tôi cũng lật nắp. Ở đây có cả một ngôi nhà toàn nắp, và trong nhà ấy việc gì làm hai lần thì cũng như chưa làm. Edmund & Sons, chi nhánh Lật Mặt."*
-
-**Trong Math3 Handbook:** T1, mục 4.2, định lý `thm:rcp-eisenstein` và ví dụ `ex:rcp-eisenstein-13`. Bổ đề Gauss là `thm:qres-gauss-lemma` ở mục 3.3.
-:::
+*Nguồn: R. Laubenbacher và D. Pengelley, "Voici ce que j'ai trouvé: Sophie Germain's grand plan to prove Fermat's Last Theorem", arXiv 0801.1809.*
