@@ -10,25 +10,25 @@ TEXT = {
     'en': dict(
         before='hours before noon', after='hours after noon', height='height (cm)', noon='noon', empty='empty', names=['steady', 'halving', 'hopping'], window='window 0.2', stop='stop number', report='report (cm)',
         band='closeness 1', win='window', step='stop', insp='first inspector', cat='the cat',
-        road=[('Limit exists', 'all bets are won'), ('So', 'all walkers agree'), ('And back', 'no spoiler, no lost bet'), ('Two disagree', 'no limit'), ('One road only', 'proves nothing')],
+        road=[('The limit is L', 'every bet is won'), ('Every walker brings home L', 'there is no spoiler'), ('Two walkers, two numbers', 'so there is no limit'), ('One walker, one number', 'proves nothing yet')],
         titles=['A wave between 230 and 250 that becomes faster and faster towards noon. After noon the sheet is empty',
                 'Three small copies of the curve of Monday, each with the numbered stops of one walker',
                 'Left: the steady walker enters the window of 0.2 hours. Right: his reports fall into the band of 1 cm around 240',
                 'The wave with round marks where it crosses 240 and paw marks in its valleys at 230',
                 'The sheet of Friday with stops that change from the left line to the right line and back',
                 'Four windows, each shorter than the one before, and in each window one bad stop: 2/3, 2/5, 2/7 and 2/9',
-                'Five steps: the limit exists, all walkers agree, and back again, two disagree, one road only']),
+                'Two boxes with an arrow in each direction: the limit is L, and every walker brings home L. Below: two numbers mean no limit, and one walker proves nothing']),
     'vi': dict(
         before='số giờ trước trưa', after='số giờ sau trưa', height='mực nước (cm)', noon='trưa', empty='giấy trống', names=['đi đều', 'chia đôi', 'nhảy qua lại'], window='khoảng 0,2', stop='số thứ tự chỗ dừng', report='báo cáo (cm)',
         band='sai số 1', win='khoảng', step='chỗ dừng', insp='thanh tra thứ nhất', cat='con mèo',
-        road=[('Có giới hạn', 'ván nào cũng thắng'), ('Suy ra', 'mọi người đi nói như nhau'), ('Ngược lại', 'không kẻ phá, không thua'), ('Hai người nói khác', 'không có giới hạn'), ('Chỉ một đường', 'chưa chứng minh gì')],
+        road=[('Giới hạn là L', 'ván nào cũng thắng'), ('Mọi người đều mang về L', 'không có kẻ phá đám'), ('Hai người, hai số', 'vậy không có giới hạn'), ('Một người, một số', 'chưa chứng minh gì')],
         titles=['Một làn sóng giữa 230 và 250, càng gần trưa càng nhanh. Sau trưa tờ giấy để trống',
                 'Ba bản nhỏ của đường cong thứ Hai, mỗi bản có các chỗ dừng đánh số của một người đi bộ',
                 'Bên trái: người đi đều bước vào khoảng 0,2 giờ. Bên phải: các báo cáo của anh ta rơi vào dải rộng 1 cm quanh 240',
                 'Làn sóng với các dấu tròn ở chỗ cắt mức 240 và dấu chân mèo ở các đáy sóng 230',
                 'Tờ giấy thứ Sáu, các chỗ dừng chuyển từ đường bên trái sang đường bên phải rồi trở lại',
-                'Bốn khoảng thời gian, khoảng sau ngắn hơn khoảng trước, mỗi khoảng có một chỗ dừng xấu: 2/3, 2/5, 2/7 và 2/9',
-                'Năm bước: có giới hạn, mọi người đi bộ nói như nhau, ngược lại, hai người nói khác nhau, chỉ một con đường']),
+                'Bốn khoảng thời gian, khoảng sau ngắn hơn khoảng trước, mỗi khoảng có một chỗ dừng sai: 2/3, 2/5, 2/7 và 2/9',
+                'Hai ô nối nhau bằng hai mũi tên ngược chiều: giới hạn là L, và mọi người đi bộ đều mang về L. Bên dưới: hai số khác nhau thì không có giới hạn, một người thì chưa chứng minh gì']),
 }
 
 
@@ -103,8 +103,8 @@ def caught(t, num):
     for n in range(12, 0, -1):
         x, y = p(WALKERS[0](n), monday(WALKERS[0](n)))
         s.dot(x, y, ORANGE, 5)
-        if n < 6:
-            s.text(x + 4, y + 21, str(n), size=14)
+        if n in (1, 2, 3, 5):
+            s.text(x + 5, y + 21, str(n), size=14)
     q = graph(s, 410, 260, 270, 200, (0, 13), (238, 246), (1, 5, 6, 12), (239, 240, 241, 245), num, (t['stop'], t['report']))
     s.rect(410, q(0, 241)[1], 270, q(0, 239)[1] - q(0, 241)[1], ORANGE, opacity=.16)
     s.text(676, q(0, 239)[1] - 6, t['band'], at='end', size=14)
@@ -133,7 +133,7 @@ def hopper(t, num):
     for a, b in ((-1.1, 0), (0, 1.1)):
         s.line(*p(a, friday((a + b) / 2)), *p(b, friday((a + b) / 2)), BLUE, 3)
     stops = [WALKERS[2](n) for n in range(1, 6)]
-    for a, b in zip(stops, stops[1:], strict=False):
+    for a, b in zip(stops[:3], stops[1:4], strict=True):
         (x1, y1), (x2, y2) = p(a, friday(a)), p(b, friday(b))
         s.line(x1, y1, x2, y2, GREY, 1.3, '4 5')
     for n, a in enumerate(stops, 1):
@@ -164,8 +164,13 @@ def spoiler(t, num):
 
 
 def road(t, num):
-    s = Sheet(700, 215)
-    s.road(t['road'], w=208)
+    s = Sheet(700, 200)
+    for (title, line), x, y in zip(t['road'], (12, 418, 12, 418), (14, 14, 118, 118), strict=True):
+        s.rect(x, y, 270, 68, '#f5f0e8' if y < 100 else '#fff', INK, r=9)
+        s.text(x + 135, y + 29, title, bold=True)
+        s.text(x + 135, y + 51, line, size=14)
+    s.arrow(290, 36, 410, 36, INK, 2)
+    s.arrow(410, 60, 290, 60, INK, 2)
     return s
 
 
