@@ -3,13 +3,24 @@ h1,h2,h3{line-height:1.2;text-align:left}
 figure{margin:1.2em 0;text-align:center}
 img{max-width:100%}
 figcaption{font-size:.85em;margin-top:.4em}
-blockquote{margin:1em 0;padding-left:.8em;border-left:3px solid #1d4ed8}
+blockquote{margin:1em 0;padding:.5em 1em;border:1px solid #1d4ed8;border-radius:.5em}
 pre{margin:1em 0;font-size:.85em;white-space:pre-wrap}
-table{border-collapse:collapse;margin:1em 0}
-th,td{border-bottom:1px solid #999;padding:.3em .5em;text-align:left}
-.riddle,.verse{margin:1em 1.4em;font-style:italic}
+table{border-collapse:collapse;margin:1.2em 0;font-size:.92em;line-height:1.35}
+th,td{border-bottom:1px solid #ccc;padding:.45em .6em;text-align:left;vertical-align:top}
+thead th{border-bottom:2px solid #1d4ed8;vertical-align:bottom}
+ol>li{margin:.4em 0}
+ol>li::marker{color:#1d4ed8;font-weight:bold}
+.part{margin-top:2em}
+.part h3{color:#1d4ed8}
+.part.secret{margin-top:2.4em;border-top:1px solid #1d4ed8;padding-top:.6em}
+.part.notebook td:first-child{font-weight:bold}
+.source{margin:.2em 0 1.5em;font-size:.82em}
+.source p{margin:0}
+.riddle,.verse{margin:1.2em 1.4em;font-style:italic}
+.verse p{font-style:normal}
+.verse p strong{color:#1d4ed8}
 .sofar{margin:0 0 1.4em;padding-left:.8em;border-left:2px solid #999;font-size:.9em}
 .play{margin:1.2em 0;padding:.8em;border:2px solid #333;border-radius:.6em}
 .card{margin:1.2em 0;padding:.6em .9em;border:1px solid #999;border-top:4px solid #c2410c}
-.answers{font-size:.9em;border-top:1px dashed #999;border-bottom:1px dashed #999}
+.answers{margin-top:1.4em;border-top:1px solid #ccc;font-size:.9em}
 .links{margin-top:1.4em;padding:.5em .9em;border:1px solid #999;font-size:.9em}

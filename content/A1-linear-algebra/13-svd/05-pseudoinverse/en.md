@@ -55,7 +55,7 @@ $$A^+=V\,\Sigma^+\,U^{\mathsf T}$$
 
 ![Figure 2. A middle machine that takes three numbers and gives two, and its honest way back.](figs/02-en.svg)
 
-Now Oliver could pay his debt from the fair. The machine with the plate 3 0 / 4 0 had sent out $(3,4)$. That is $5$ along the arm that comes out, divided by $5$ it is $1$, and this goes along the arm that went in: $(1,0)$. The guest behind the curtain had put in $(1,3)$. So the answer was not what he had put in. But it was the part of it that had gone through the machine, and more cannot be known. Oliver paid half a gingerbread heart.
+Now Oliver could pay his debt from the fair. The machine with the plate $\begin{pmatrix}3&0\\4&0\end{pmatrix}$ had sent out $(3,4)$. That is $5$ along the arm that comes out, divided by $5$ it is $1$, and this goes along the arm that went in: $(1,0)$. The guest behind the curtain had put in $(1,3)$. So the answer was not what he had put in. But it was the part of it that had gone through the machine, and more cannot be known. Oliver paid half a gingerbread heart.
 
 ![Figure 3. All arrows that end on the dashed line come out as (3, 4). The honest answer is the shortest of them.](figs/03-en.svg)
 
@@ -82,7 +82,7 @@ This does not mean that there are three apples in each basket. Perhaps there are
 
 It can also be the other way round, and there is no answer at all. The greengrocer weighed one small pear and two large ones, and the scale said $3$ kilograms. Then he weighed two small ones and four large ones on another scale, exactly twice as much, and that scale said $1$. If $x$ is the weight of a small pear in kilograms and $y$ of a large one, then $x+2y=3$ and $2x+4y=1$, and no pears in the world weigh that.
 
-The table is 1 2 / 2 4, and all that can come out of it lies on the line through $(1,2)$. The scales said $(3,1)$, which is beside the line. So one goes to the nearest place on the line, as in chapter 10, and that is $(1,2)$.
+The table is $\begin{pmatrix}1&2\\2&4\end{pmatrix}$, and all that can come out of it lies on the line through $(1,2)$. The scales said $(3,1)$, which is beside the line. So one goes to the nearest place on the line, as in chapter 10, and that is $(1,2)$.
 
 | What one believes | Then the scales should have said | They said | The miss |
 |---|---|---|---|
@@ -94,7 +94,7 @@ The table is 1 2 / 2 4, and all that can come out of it lies on the line through
 
 The point $(1,2)$ says $x+2y=1$ and $2x+4y=2$. That is the same equation twice, so it again has a whole line of solutions, and among them the pseudoinverse takes the shortest, $x=0.2$ and $y=0.4$. It does both steps at once. The turn back $U^{\mathsf T}$ sorts what was read into two parts, the part along $(1,2)$ and the part beside it. The part beside it meets a $0$ and disappears, and this is the step to the nearest point.
 
-One can check this by hand. The table 1 2 / 2 4 is the column $(1,2)$ times the row $(1,2)$, so it has one player only. Both arms have the direction $(1,2)$, and its length is $\sqrt5$, so $\sigma=\sqrt5\cdot\sqrt5=5$ and $A=5\,\mathbf u\mathbf u^{\mathsf T}$. On the way back the $5$ becomes $1/5$, and $A^+=\frac15\,\mathbf u\mathbf u^{\mathsf T}$, which is $A$ divided by $25$. That gives $(1\cdot3+2\cdot1)/25=0.2$ and $(2\cdot3+4\cdot1)/25=0.4$. Such a short way exists only because there is one player and the arm that goes in is also the arm that comes out. For other tables you need $V\Sigma^+U^{\mathsf T}$.
+One can check this by hand. The table $\begin{pmatrix}1&2\\2&4\end{pmatrix}$ is the column $(1,2)$ times the row $(1,2)$, so it has one player only. Both arms have the direction $(1,2)$, and its length is $\sqrt5$, so $\sigma=\sqrt5\cdot\sqrt5=5$ and $A=5\,\mathbf u\mathbf u^{\mathsf T}$. On the way back the $5$ becomes $1/5$, and $A^+=\frac15\,\mathbf u\mathbf u^{\mathsf T}$, which is $A$ divided by $25$. That gives $(1\cdot3+2\cdot1)/25=0.2$ and $(2\cdot3+4\cdot1)/25=0.4$. Such a short way exists only because there is one player and the arm that goes in is also the arm that comes out. For other tables you need $V\Sigma^+U^{\mathsf T}$.
 
 ![Figure 6. On the side of the pears there is a line of weights that all give (1, 2). The nearest of them to the origin is (0.2, 0.4).](figs/06-en.svg)
 
@@ -169,7 +169,7 @@ Why is there only one such matrix? Try it with the two scales. The reading $(3,1
 
 ## Think about it
 
-1. A machine has the plate 2 0 / 0 0. Somebody shows you $(6,4)$ and says that it has come out of it. What does the pseudoinverse answer, and which part of $(6,4)$ can the machine not have made?
+1. A machine has the plate $\begin{pmatrix}2&0\\0&0\end{pmatrix}$. Somebody shows you $(6,4)$ and says that it has come out of it. What does the pseudoinverse answer, and which part of $(6,4)$ can the machine not have made?
 2. One small pear and two large ones weigh $10$ together. The plate is 1 2, and its pseudoinverse is the column with $1/5$ and $2/5$. Which weights does it name? Name another pair that is also right, and compare the lengths.
 3. A middle machine pulls by $8$, by $2$ and by $0.0005$. Your ruler is right to one part in a thousand. Which numbers stand on the way back?
 

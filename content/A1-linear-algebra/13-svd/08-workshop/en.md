@@ -18,7 +18,7 @@ A machine with four numbers makes an ellipse of a disc. If one draws a cross at 
 
 **The turner.** Turn the cross on the disc until the corner that comes out has 90 degrees. First guess whether you must turn it a little or a lot. When you think that it is square, press the button. Then read the two lengths. One of the four machines has a surprise in it.
 
-On paper: the four machines are 3 0 / 4 5, then 1 1 / 0 1, then 0 −2 / 2 0, and 1 2 / 3 1. The picture shows the first of them with the cross turned by 20 degrees. It sends the arrow $(x,\,y)$ to $(3x,\,4x+5y)$. Send three crosses through it, first $(1,\,0)$ and $(0,\,1)$, then $(0.8,\,0.6)$ and $(-0.6,\,0.8)$, last $(0.6,\,0.8)$ and $(-0.8,\,0.6)$. From the two arrows that come out, multiply the first numbers, multiply the second numbers, and add. This is the test for right angles from Chapter 10. You get $20$, then $5.6$, then $-5.6$. Above 0 the corner is too narrow, below 0 it is too wide, and at 0 it is square. So the right place is between the last two crosses. Where? Then try the other three machines in the same way.
+On paper: the four machines are $\begin{pmatrix}3&0\\4&5\end{pmatrix}$, then $\begin{pmatrix}1&1\\0&1\end{pmatrix}$, then $\begin{pmatrix}0&-2\\2&0\end{pmatrix}$, and $\begin{pmatrix}1&2\\3&1\end{pmatrix}$. The picture shows the first of them with the cross turned by 20 degrees. It sends the arrow $(x,\,y)$ to $(3x,\,4x+5y)$. Send three crosses through it, first $(1,\,0)$ and $(0,\,1)$, then $(0.8,\,0.6)$ and $(-0.6,\,0.8)$, last $(0.6,\,0.8)$ and $(-0.8,\,0.6)$. From the two arrows that come out, multiply the first numbers, multiply the second numbers, and add. This is the test for right angles from Chapter 10. You get $20$, then $5.6$, then $-5.6$. Above 0 the corner is too narrow, below 0 it is too wide, and at 0 it is square. So the right place is between the last two crosses. Where? Then try the other three machines in the same way.
 :::
 
 The clerk noted: *20, too narrow. 5.6, still too narrow. −5.6, too wide.* Somewhere between the last two the number must have been 0, for it does not jump. And this is not luck. After a quarter turn the same cross lies there again, only with one arm the other way round, and the number is $-20$ where it was $20$. On every machine with four numbers the quarter turn changes the sign in this way, so the number passes 0, if it is not 0 from the beginning.
@@ -100,16 +100,16 @@ The clerk wrote his own name in beans. It needed eleven pieces, and he found tha
 7. That he saves nothing. One piece costs $30+40+1=71$ numbers, twenty cost $1420$, and the whole table has only $1200$. Up to $16$ pieces it pays.
 8. The Z. The E has two kinds of rows, 1 1 1 1 1 and 1 0 0 0 0, and needs two pieces. The Z has four, 1 1 1 1 1, 0 0 0 1 0, 0 0 1 0 0 and 0 1 0 0 0, and none of them is a mixture of the others. So it needs four. Its slanted stroke is dear, like the cord of the kite.
 9. From $A=U\Sigma V^{\mathsf T}$ comes $A^{\mathsf T}=V\Sigma^{\mathsf T}U^{\mathsf T}$. The two turning machines have changed places, and the one in the middle pulls as before.
-10. Not always. It is never more than $12$, because an arrow of length $1$ is at most $3$ long after the first machine and at most $12$ after the second. But $12$ is reached only if the first machine sends its longest arrow exactly where the second pulls most. If the first is 3 0 / 0 1 and the second 1 0 / 0 4, the longest pull of both together is only $4$.
+10. Not always. It is never more than $12$, because an arrow of length $1$ is at most $3$ long after the first machine and at most $12$ after the second. But $12$ is reached only if the first machine sends its longest arrow exactly where the second pulls most. If the first is $\begin{pmatrix}3&0\\0&1\end{pmatrix}$ and the second $\begin{pmatrix}1&0\\0&4\end{pmatrix}$, the longest pull of both together is only $4$.
 
 **The turner.** So far must the special cross be turned, and so long are its arms when they come out:
 
 | Machine | Turn | Arms |
 |---|---|---|
-| 3 0 / 4 5 | $45$ degrees | $6.71$ and $2.24$ |
-| 1 1 / 0 1 | about $58.3$ degrees | $1.62$ and $0.62$ |
-| 0 −2 / 2 0 | any | $2$ and $2$ |
-| 1 2 / 3 1 | about $31.7$ degrees | $3.62$ and $1.38$ |
+| $\begin{pmatrix}3&0\\4&5\end{pmatrix}$ | $45$ degrees | $6.71$ and $2.24$ |
+| $\begin{pmatrix}1&1\\0&1\end{pmatrix}$ | about $58.3$ degrees | $1.62$ and $0.62$ |
+| $\begin{pmatrix}0&-2\\2&0\end{pmatrix}$ | any | $2$ and $2$ |
+| $\begin{pmatrix}1&2\\3&1\end{pmatrix}$ | about $31.7$ degrees | $3.62$ and $1.38$ |
 
 The surprise is the third machine. It only turns and doubles, so every cross stays square.
 

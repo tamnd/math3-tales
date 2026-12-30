@@ -19,10 +19,10 @@ Tấm biển thì đọc được từ trước khi chạy máy. Cột thứ nh�
 
 | Biển của máy | Hình tròn biến thành gì |
 |---|---|
-| 3 0 / 0 1 | Rộng gấp ba, chiều cao giữ nguyên |
-| 1 2 / 0 1 | Dài ra và ngả sang phải |
-| 2 0 / 0 2 | Hình tròn to gấp đôi mỗi chiều |
-| 2 0 / 0 0 | Một đoạn thẳng, không còn bề rộng |
+| $\begin{pmatrix}3&0\\0&1\end{pmatrix}$ | Rộng gấp ba, chiều cao giữ nguyên |
+| $\begin{pmatrix}1&2\\0&1\end{pmatrix}$ | Dài ra và ngả sang phải |
+| $\begin{pmatrix}2&0\\0&2\end{pmatrix}$ | Hình tròn to gấp đôi mỗi chiều |
+| $\begin{pmatrix}2&0\\0&0\end{pmatrix}$ | Một đoạn thẳng, không còn bề rộng |
 
 Đến trưa, hình elip nằm la liệt trên sàn, trên bậu cửa sổ, có cái chui cả vào ủng của Alice. **Elip** là hình tròn bị kéo hoặc nén dọc theo một đường, rồi kéo hoặc nén dọc theo đường vuông góc với đường thứ nhất. Có cái béo, có cái gầy. Nhưng không cái nào giống quả trứng, một đầu to một đầu nhỏ, cũng chẳng cái nào giống quả lê. Trên biển khắc số gì mặc lòng, cả mười hai cỗ máy chỉ biết làm ra đúng một kiểu hình ấy.
 
@@ -69,7 +69,7 @@ Alice bèn đi tìm một cặp tốt hơn. Trên một miếng bìa mới, cô 
 
 ![Hình 3. Ba chữ thập trong bảng. Chỉ chữ thập ở giữa vào vuông góc mà ra vẫn vuông góc.](figs/03-vi.svg)
 
-Xoay $45$ độ thì chữ thập chui ra vẫn là chữ thập. Đây không phải chuyện may rủi của bốn con số. Hãy so hàng đầu với hàng cuối của bảng. Xoay chữ thập $90$ độ thì ta lại được chính chữ thập cũ, chỉ có một cánh quay đầu về phía ngược lại. Vì thế góc $36{,}9$ độ, quá hẹp, trở thành góc kề bù là $180-36{,}9=143{,}1$ độ, quá rộng. Ở giữa, góc ấy thay đổi dần, không nhảy cóc. Mà đã đi từ quá hẹp sang quá rộng không nhảy cóc thì thế nào cũng phải đi qua góc vuông. Bốn con số chỉ quyết định chỗ gặp góc vuông nằm ở đâu. Với máy 1 2 / 0 1, chỗ ấy là $67{,}5$ độ.
+Xoay $45$ độ thì chữ thập chui ra vẫn là chữ thập. Đây không phải chuyện may rủi của bốn con số. Hãy so hàng đầu với hàng cuối của bảng. Xoay chữ thập $90$ độ thì ta lại được chính chữ thập cũ, chỉ có một cánh quay đầu về phía ngược lại. Vì thế góc $36{,}9$ độ, quá hẹp, trở thành góc kề bù là $180-36{,}9=143{,}1$ độ, quá rộng. Ở giữa, góc ấy thay đổi dần, không nhảy cóc. Mà đã đi từ quá hẹp sang quá rộng không nhảy cóc thì thế nào cũng phải đi qua góc vuông. Bốn con số chỉ quyết định chỗ gặp góc vuông nằm ở đâu. Với máy $\begin{pmatrix}1&2\\0&1\end{pmatrix}$, chỗ ấy là $67{,}5$ độ.
 
 Đây chính là cặp mũi tên Alice cần. Mọi mũi tên khác trên miếng bìa đều pha từ hai cánh của chữ thập. Máy kéo cánh thứ nhất dài thành $6{,}71$, kéo cánh thứ hai dài thành $2{,}24$, mà hai cánh vẫn vuông góc. Như vậy cả hình tròn được kéo dọc theo một đường, rồi kéo dọc theo đường vuông góc với đường ấy. Hình tạo ra là elip, không thể là quả trứng.
 
@@ -127,7 +127,7 @@ Máy nào cũng thế cả. Bảng chỉ nhân trục thứ hai với một con 
 
 ## Miếng bánh không ai phết bơ được
 
-Cỗ máy cuối cùng, sát cửa ra vào, có biển 2 0 / 0 0. Oliver gọt mẩu bánh còn lại cho tròn rồi đút vào. Thứ chui ra dài $4$ gang và không có chút bề rộng nào. Đứng đối diện thì trông thấy, đứng ở đầu mút thì không, còn chuyện phết bơ thì đành thôi.
+Cỗ máy cuối cùng, sát cửa ra vào, có biển $\begin{pmatrix}2&0\\0&0\end{pmatrix}$. Oliver gọt mẩu bánh còn lại cho tròn rồi đút vào. Thứ chui ra dài $4$ gang và không có chút bề rộng nào. Đứng đối diện thì trông thấy, đứng ở đầu mút thì không, còn chuyện phết bơ thì đành thôi.
 
 Máy này có hai giá trị kỳ dị là $2$ và $0$. Số $0$ có nghĩa là một cánh của chữ thập bị ép đến mất hẳn, và elip xẹp thành một đoạn thẳng. Với cỗ máy lớn hơn có chín con số, ta cho vào một quả cầu và nhận được một **elipxoit**, tức là quả cầu được kéo dọc theo ba đường vuông góc với nhau. Khi ấy có ba giá trị kỳ dị, và mỗi số $0$ trong đó lấy đi một chiều.
 
@@ -189,12 +189,12 @@ Ký hiệu $\lVert\mathbf x\rVert$ là độ dài của mũi tên $\mathbf x$. N
 
 ## Thử nghĩ xem
 
-1. Máy 0 2 / 1 0 đổi chỗ hai hướng và kéo giãn một hướng. Máy làm gì hình tròn, và có những giá trị kỳ dị nào?
+1. Máy $\begin{pmatrix}0&2\\1&0\end{pmatrix}$ đổi chỗ hai hướng và kéo giãn một hướng. Máy làm gì hình tròn, và có những giá trị kỳ dị nào?
 2. Có một cỗ máy mà mọi mũi tên dài $1$ đi vào đều đi ra dài $3$. Ta biết gì về các giá trị kỳ dị của máy ấy? Chữ thập nào vẫn là chữ thập?
-3. Máy 1 1 / 1 1 biến hình tròn thành một đoạn thẳng. Đoạn ấy dài bao nhiêu và nằm theo hướng nào?
+3. Máy $\begin{pmatrix}1&1\\1&1\end{pmatrix}$ biến hình tròn thành một đoạn thẳng. Đoạn ấy dài bao nhiêu và nằm theo hướng nào?
 
 ::: {.answers}
-**Lời giải.** 1. Mũi tên $(1;0)$ đi đến $(0;1)$, mũi tên $(0;1)$ đi đến $(2;0)$. Hình tròn thành elip có chiều ngang gấp đôi chiều cao, và các giá trị kỳ dị là $2$ và $1$. 2. Cả hai đều bằng $3$. Hình tròn thành hình tròn lớn hơn, nên chữ thập nào cũng vẫn là chữ thập. Hình tròn không có hướng nào dài nhất. 3. Cả hai cột đều là $(1;1)$, nên mọi thứ đi ra đều nằm trên đường chéo này. Ma trận $A^{\mathsf T}A$ là 2 2 / 2 2, có trị riêng $4$ và $0$, nên các giá trị kỳ dị là $2$ và $0$. Đoạn thẳng vươn về mỗi phía $2$ đơn vị, tức là dài $4$.
+**Lời giải.** 1. Mũi tên $(1;0)$ đi đến $(0;1)$, mũi tên $(0;1)$ đi đến $(2;0)$. Hình tròn thành elip có chiều ngang gấp đôi chiều cao, và các giá trị kỳ dị là $2$ và $1$. 2. Cả hai đều bằng $3$. Hình tròn thành hình tròn lớn hơn, nên chữ thập nào cũng vẫn là chữ thập. Hình tròn không có hướng nào dài nhất. 3. Cả hai cột đều là $(1;1)$, nên mọi thứ đi ra đều nằm trên đường chéo này. Ma trận $A^{\mathsf T}A$ là $\begin{pmatrix}2&2\\2&2\end{pmatrix}$, có trị riêng $4$ và $0$, nên các giá trị kỳ dị là $2$ và $0$. Đoạn thẳng vươn về mỗi phía $2$ đơn vị, tức là dài $4$.
 :::
 
 ## Ghi chú lịch sử
