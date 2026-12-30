@@ -23,7 +23,7 @@ TEXT = {
         titles=['Một đường trơn từ 0 đến 9 kilômét trong ba mươi phút, có một chỗ dốc đúng bằng đường đứt nét nối hai góc',
                 'Cái thước được đẩy lên khỏi đường nối hai góc cho đến khi chạm đường cong lần cuối',
                 'Cái bình tròn có chín vạch, ở giữa vạch sát nhau, và đường cong của mực nước theo số cốc',
-                'Đường cong thể tích của cái hộp, nằm ngang ở gần 4 xăng-ti-mét và dốc ở gần 2',
+                'Đường cong thể tích của cái hộp, nằm ngang ở gần 4 xentimét và dốc ở gần 2',
                 'Đường cong căn bậc hai của x và ba bản chép làm tại 1: một đường ngang, một đường nghiêng và một đường cong']),
 }
 

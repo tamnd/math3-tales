@@ -153,7 +153,7 @@ An interval is a piece of the line without a hole, and its inner points are thos
 
 ## History notes
 
-**The arrow that never moves.** Zeno of Elea argued in the fifth century before our era that a flying arrow is at rest: at any instant it fills a place exactly as long as itself, and so it isn't moving. Aristotle tells this in his "Physics" and calls it false, because time isn't made of instants. The tale gives a second answer. If the speed of the arrow were $0$ at each instant, Zeno would be right, and it would never arrive. But filling a place at an instant isn't the same as having the speed $0$ then. The speed is the limit of ways divided by times, and for the arrow this limit isn't $0$.
+**The arrow that never moves.** Zeno of Elea argued in the fifth century before our era that a flying arrow is at rest: at any instant it fills a place exactly as long as itself, and so it isn't moving. Aristotle tells this in his "Physics" and calls it false, because time isn't made of instants. The tale gives a second answer. If the speed of the arrow were $0$ at each instant, Zeno would be right, and it would never arrive. But filling a place at an instant isn't the same as having the speed $0$ then. The speed is the limit of distances divided by times, and for the arrow this limit isn't $0$.
 
 *Source: Aristotle, "Physics", Book VI, Chapter 9.*
 

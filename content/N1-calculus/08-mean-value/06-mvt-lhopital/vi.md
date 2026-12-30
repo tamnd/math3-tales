@@ -1,7 +1,7 @@
 ---
 title: Không đấu với không
 form: 2
-quote: "Trận đấu kết thúc với tỉ số không đều. Đội nào cũng bảo đội mình đá hay hơn."
+quote: "Trận đấu kết thúc với tỉ số 0 đều. Đội nào cũng bảo đội mình đá hay hơn."
 by: "Trang thể thao của một tờ báo rất nhỏ"
 ---
 
@@ -62,7 +62,7 @@ $$\frac{f(t)}{g(t)}=\frac{f(t)-f(0)}{g(t)-g(0)}=\frac{f'(c)}{g'(c)}\quad\text{v�
 
 ![Hình 3. Ba giá trị của t, vẽ dài bằng nhau. Thời điểm c nằm giữa lúc xuất phát và t, không đi đâu khác được.](figs/03-vi.svg)
 
-Oliver thử đánh cược. Cậu nói thương phải gần $\frac12$ đến mức nào, còn Alice nói từ lúc nào trở đi thì được. "Sai không quá một phần trăm," cậu ra điều kiện. Cô chỉ nhìn hai vận tốc. Thương của chúng là $\frac1{2\sqrt{1+t}}$, và với mọi thời điểm dưới $0{,}04$ thương này cách $\frac12$ không quá một phần trăm. Nếu $t$ dưới $0{,}04$ thì $c$ cũng thế, nên thương của hai quãng đường cũng cách $\frac12$ không quá một phần trăm. Cậu ra số nào cô cũng đáp được theo cách ấy, và chữ "giới hạn" nghĩa là như vậy.
+Oliver thử đánh cược. Cậu nói thương phải gần $\frac12$ đến mức nào, còn Alice nói từ lúc nào trở đi thì được. "Lệch không quá $0{,}01$," cậu ra điều kiện. Cô chỉ nhìn hai vận tốc. Thương của chúng là $\frac1{2\sqrt{1+t}}$, và với mọi thời điểm dưới $0{,}04$ thương này cách $\frac12$ không quá $0{,}01$. Nếu $t$ dưới $0{,}04$ thì $c$ cũng thế, nên thương của hai quãng đường cũng cách $\frac12$ không quá $0{,}01$. Cậu ra số nào cô cũng đáp được theo cách ấy, và chữ "giới hạn" nghĩa là như vậy.
 
 Có hai điều phải đúng, thiếu thì lý do gãy. Tử và mẫu phải cùng dần đến $0$, vì nếu không thì quãng đường từ lúc xuất phát không phải là $f(t)$ và $g(t)$. Và ở gần chỗ ấy hệ số góc của mẫu không được bằng $0$, vì ta chia cho số đó. Còn chỗ ấy ở đâu cũng được. Tại $x=1$ cả $x^5-1$ và $x^3-1$ đều bằng $0$, hệ số góc của chúng là $5x^4$ và $3x^2$, vậy
 
@@ -94,7 +94,7 @@ Một quy tắc dùng rồi thì khỏi phải nghĩ nữa, đó chính là th�
 
 Dòng thứ ba là một cái bẫy tinh vi hơn. Trên tử là quãng đường rung của truyện trước, và hệ số góc của nó không có giới hạn tại $0$. Còn chính thương thì bằng $x\sin\frac1x$, độ lớn nhiều nhất là $|x|$, nên dần đến $0$. Vậy khi thương của hai hệ số góc không có giới hạn thì quy tắc im lặng. Quy tắc không bảo rằng giới hạn không có. Con đường này chỉ đi được một chiều.
 
-Quy tắc còn những dạng khác. Quy tắc cũng đúng khi $x$ tăng ra vô cực, và đúng cả khi tử và mẫu cùng lớn vượt mọi số thay vì dần đến $0$. Dạng sau chứng minh phải cẩn thận hơn, ta tạm tin. Nhờ dạng ấy mà thấy được đoạn cuối cuộc đua. Khi đã đi xa, quãng đường của Oliver chia cho của Alice đi theo $\frac1{2\sqrt{1+t}}$, và số này dần đến $0$. Sau $99$ giây thương là $\frac1{11}$.
+Quy tắc còn những dạng khác. Quy tắc cũng đúng khi $x$ tăng ra vô cực, và đúng cả khi tử và mẫu cùng lớn vượt mọi số thay vì dần đến $0$. Dạng sau chứng minh phải cẩn thận hơn, ta tạm tin. Nhờ dạng ấy mà thấy được đoạn cuối cuộc đua. Thương của hai vận tốc là $\frac1{2\sqrt{1+t}}$, và càng về sau càng dần đến $0$. Vậy quãng đường của Oliver chia cho của Alice cũng dần đến $0$. Sau $99$ giây thương là $\frac1{11}$.
 
 ## Con đường đã đi
 
@@ -112,8 +112,8 @@ Vậy là Alice nhanh gấp đôi, ngay cả ở cột mốc. Oliver ngắm tấ
 |
 | Nhưng rời cột một tí
 | Cô đi hai, tôi một.
-| Hai số không bằng nhau,
-| Cuộc đua thì... không tốt.
+| Số không nào cũng thế,
+| Mà tôi về sau chót.
 :::
 
 Treo khung thì phải có dây, còn đoạn dây thừa cậu đem căng ngang sân, vì trong cuộc đua cái quần dài của cậu bị ướt. Cậu kéo hết sức. Vậy mà ở giữa dây vẫn thấp hơn hai đầu. Mọi đường cong võng xuống như thế có gì chung, và điều ấy dùng được vào việc gì?

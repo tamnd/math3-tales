@@ -87,7 +87,7 @@ Tại $c$ hai bên cùng xuất phát. Sang bên phải, đường cong không c
 
 ## Hai cái bánh và một con dốc
 
-Làm lụng chán rồi thì có bánh. Có hai cái bánh vuông dày như nhau, một cái cạnh $20$ phân, một cái cạnh $40$ phân. Oliver đề nghị đổi cho công bằng: lấy hai cái đó, trả hai cái cạnh $30$ phân. Ba mươi là trung bình mà, cậu bảo, thì có khác gì đâu. Alice tính lại. Cái nhỏ và cái to cộng lại được $400+1600=2000$ xăng-ti-mét vuông. Hai cái cỡ vừa được $900+900=1800$. Cô giữ bánh của mình.
+Làm lụng chán rồi thì có bánh. Có hai cái bánh vuông dày như nhau, một cái cạnh $20$ phân, một cái cạnh $40$ phân. Oliver đề nghị đổi cho công bằng: lấy hai cái đó, trả hai cái cạnh $30$ phân. Ba mươi là trung bình mà, cậu bảo, thì có khác gì đâu. Alice tính lại. Cái nhỏ và cái to cộng lại được $400+1600=2000$ xentimét vuông. Hai cái cỡ vừa được $900+900=1800$. Cô giữ bánh của mình.
 
 Đường cong $x^2$ là lồi, và tất cả bí mật nằm ở đó. Ở chính giữa $20$ và $40$, dây cung ở mức trung bình của các bình phương, là $1000$. Đường cong ở mức bình phương của trung bình, là $900$. Nó võng xuống dưới, như sợi dây phơi. Và số bánh không nhất thiết là hai. **Với hàm lồi, giá trị tại trung bình không vượt quá trung bình của các giá trị, dù lấy bao nhiêu chỗ.** Đó là **bất đẳng thức Jensen**.
 

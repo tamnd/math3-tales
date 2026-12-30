@@ -19,7 +19,7 @@ Alice shook her head. A sledge can't go from the mill to the bridge without comi
 
 "Is the speed continuous?" asked the judge. "Who has promised you that?"
 
-Alice looked it up. Where a way has a speed, the way itself is continuous. That was all she found. About the speed there was not a word. So her reason didn't hold, or not yet, and the judge went to look for another one.
+Alice looked it up. Where a distance has a speed, the distance itself is continuous. That was all she found. About the speed there was not a word. So her reason didn't hold, or not yet, and the judge went to look for another one.
 
 ## The sledge that does nothing but twelve
 
@@ -36,7 +36,7 @@ Perhaps he didn't get quicker evenly at all. That doesn't matter, because the ju
 
 The gap changes without jumps, and so it has a lowest value somewhere in these six minutes. (This is the extreme value theorem of Chapter 6. We take it on trust here too.) The lowest value isn't at the start, and it isn't at the end. So it is somewhere in between, at an inner instant. And at a lowest place inside the slope is $0$. That was Fermat's rule, from the first tale of this chapter. At this instant the gap is neither growing nor shrinking, so both sledges have the same speed. The other one drives at twelve. So Oliver does too.
 
-In letters: $f(t)$ is the way, $f'(t)$ the speed, and $k$ a number between $f'(a)$ and $f'(b)$. The gap is
+In letters: $f(t)$ is the distance, $f'(t)$ the speed, and $k$ a number between $f'(a)$ and $f'(b)$. The gap is
 
 $$g(t)=f(t)-k\,t,\qquad g'(t)=f'(t)-k.$$
 
@@ -56,13 +56,13 @@ At one end $g'$ is negative and at the other end positive. So $g$ has its lowest
 | As fast as twelve was he.
 :::
 
-And the leap of the pony? Suppose that the speed really went from five to eighteen in one instant. Then the way has a corner there, with the slope of five on the left and that of eighteen on the right, and a corner has no slope at all. The theorem asks for a speed at each instant. "At that instant, then, you had no speed," said the judge. "Not five, not eighteen, and not nought. Would you like to say that in court?" Oliver thought about it and withdrew the leap.
+And the leap of the pony? Suppose that the speed really went from five to eighteen in one instant. Then the graph of the distance has a corner there, with the slope of five on the left and that of eighteen on the right, and a corner has no slope at all. The theorem asks for a speed at each instant. "At that instant, then, you had no speed," said the judge. "Not five, not eighteen, and not nought. Would you like to say that in court?" Oliver thought about it and withdrew the leap.
 
-![Figure 3. A speed that jumps would need a way with a corner. At the corner the way has no speed.](figs/03-en.svg)
+![Figure 3. A speed that jumps would need a distance with a corner. At the corner there is no speed.](figs/03-en.svg)
 
 ## The needle that doesn't come to rest
 
-Was it worth the trouble? Surely a real speed changes little by little. Alice wanted to see one that doesn't, and it exists. Take the way $k(x)=x^2\sin\frac1x$, with $k(0)=0$. The sine goes up and down between $-1$ and $1$, and the nearer $x$ comes to $0$, the quicker it does so. The factor $x^2$ presses these waves flat, for $k$ stays between $-x^2$ and $x^2$. So there is a slope even at $0$: the chord from $0$ to $x$ has the slope $\frac{k(x)}x=x\sin\frac1x$, which is at most $|x|$ in size, and it goes to $0$. So $k'(0)=0$.
+Was it worth the trouble? Surely a real speed changes little by little. Alice wanted to see one that doesn't, and it exists. Take the distance $k(x)=x^2\sin\frac1x$, with $k(0)=0$. The sine goes up and down between $-1$ and $1$, and the nearer $x$ comes to $0$, the quicker it does so. The factor $x^2$ presses these waves flat, for $k$ stays between $-x^2$ and $x^2$. So there is a slope even at $0$: the chord from $0$ to $x$ has the slope $\frac{k(x)}x=x\sin\frac1x$, which is at most $|x|$ in size, and it goes to $0$. So $k'(0)=0$.
 
 Everywhere else the rules of Chapter 7 give $k'(x)=2x\sin\frac1x-\cos\frac1x$. (That the slope of the sine is the cosine, and that of the cosine is minus the sine, we take on trust until Chapter 16.) Look at some places near $0$.
 
@@ -72,7 +72,7 @@ Everywhere else the rules of Chapter 7 give $k'(x)=2x\sin\frac1x-\cos\frac1x$. (
 
 At the first four places the sine is $0$ and the cosine is $1$ or $-1$. Between any place and $0$ there are more such places. So near $0$ the slope swings from $-1$ to $1$ and back, again and again, and it has no limit there. It is a derivative at each place, and it isn't continuous. Alice's short reason would fail here. The judge's reason still works: it asks only that there is a speed, and not that the speed behaves. So this slope, too, takes each value between $-1$ and $1$, and it does so in each piece next to $0$, however short.
 
-![Figure 4. On the left the way, pressed between two parabolas. On the right its slope. It keeps swinging between about −1 and 1.](figs/04-en.svg)
+![Figure 4. On the left the distance, pressed between two parabolas. On the right its slope. It keeps swinging between about −1 and 1.](figs/04-en.svg)
 
 ## Two pieces of rail
 
@@ -92,7 +92,7 @@ Coming from the right only, one gets the slope to the right, and in the same way
 
 ## No lamp is a speed
 
-Now the lamp again. Write $0$ for "off" and $1$ for "on": $0$ for each instant before noon, and $1$ from noon on. Is there any way at all that has this for its speed? By Darboux's theorem its speed would have to be $\frac12$ at some instant, and it never is. So there is none.
+Now the lamp again. Write $0$ for "off" and $1$ for "on": $0$ for each instant before noon, and $1$ from noon on. Is there any distance at all that has this for its speed? By Darboux's theorem its speed would have to be $\frac12$ at some instant, and it never is. So there is none.
 
 With the rails one sees even more. Suppose there is a speed at each instant, and that it goes to a limit when we come to an instant from the right. Then this limit is the speed at that instant itself. The same holds from the left. So a derivative has no jumps. If it isn't continuous somewhere, then on one side at least it has no limit there, like the needle at $0$.
 

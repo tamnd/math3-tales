@@ -12,15 +12,15 @@ RUST, SNOW, LAKE = '#a8492e', '#eef3f5', '#bcd7e4'
 TEXT = {
     'en': dict(
         mill='the mill', bridge='the bridge', board=['exactly 12 km/h:', '1 crown'], minutes='6 minutes', speed='speed (km/h)', ahead='metres ahead of the even sledge',
-        minute='minutes', knock=['The speed', 'The way'], jump='jumps from 5 to 18', corner='a corner, no slope', time='time', way=['The way', 'The slope'],
+        minute='minutes', knock=['The speed', 'The distance'], jump='jumps from 5 to 18', corner='a corner, no slope', time='time', way=['The distance', 'The slope'],
         between='between x² and −x²', first='x² and 2x − 1', second='x² and 2x', third='x² and x', joints=['slope 2', 'a step', 'a corner'],
         down='slope −1', up='slope 3', level='level, slope 0',
         steps=[('Like a lamp?', 'from 5 to 18, without 12'), ('The even sledge', 'at 12 all the time'), ('The lowest gap', 'inside: the same speed'),
                ('The needle', 'a slope without a limit'), ('Two rails', 'the limit is the slope'), ('No jumps', 'a lamp is no speed')],
         titles=['A sledge on the lake road between a mill and a bridge, with a board that asks one crown for exactly twelve kilometres an hour',
                 'Oliver\'s speed climbs from 5 to 18 and passes 12 at the minute at which the gap to the even sledge is lowest',
-                'On the left a speed that jumps from 5 to 18, on the right the way that belongs to it, with a corner',
-                'The way x squared times the sine of 1 over x between two parabolas, and its slope, which swings between about minus 1 and 1',
+                'On the left a speed that jumps from 5 to 18, on the right the distance that belongs to it, with a corner',
+                'The distance x squared times the sine of 1 over x between two parabolas, and its slope, which swings between about minus 1 and 1',
                 'Three joints at the place 1: a smooth one, one with a step and one with a corner',
                 'A path that goes down at the start and up at the end, with a level place between, where a marble lies',
                 'The steps of the tale in six boxes']),

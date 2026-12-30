@@ -84,7 +84,7 @@ def suspects(t, num):
     p = Plane(300, 180, 92, 40)
     axes(s, p, (-2, 2), (), -2.6, 2.7, -4, 4.1, num)
     s.line(*p(-2.45, -2.45), *p(2.45, 2.45), ORANGE, 3)
-    plot(s, p, first, -2.25, 2.25, BLUE)
+    plot(s, p, first, -2.2, 2.2, BLUE)
     s.path('M' + 'L'.join('{:.1f} {:.1f}'.format(*p(x, x - .75 * x * (x * x - 4))) for x in [k / 40 for k in range(-93, 94)]) + '" stroke-dasharray="9 6', stroke=INK, width=2.8)
     for x in (-2, 0, 2):
         s.dot(*p(x, x), INK, 8)

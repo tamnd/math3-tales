@@ -9,11 +9,11 @@ The race had been over for a week, and they were still quarrelling about its beg
 
 How many times quicker is one of them, if both have gone nought metres?
 
-![Figure 1. The photograph. The two noses are at the post, and both ways are nought.](figs/01-en.svg)
+![Figure 1. The photograph. The two noses are at the post, and both distances are nought.](figs/01-en.svg)
 
 ## A quotient that says nothing
 
-Oliver divided his way by Alice's, $0$ by $0$. That's $1$, he said, because everything divided by itself is $1$. Then he had second thoughts, for nought divided by anything is nought, and he liked that less. Alice reminded him what dividing means. Six by two is three, because three times two is six. So nought by nought is the number that gives nought when you multiply it by nought. One does that. Five does it too, and so does each number there is.
+Oliver divided his distance by Alice's, $0$ by $0$. That's $1$, he said, because everything divided by itself is $1$. Then he had second thoughts, for nought divided by anything is nought, and he liked that less. Alice reminded him what dividing means. Six by two is three, because three times two is six. So nought by nought is the number that gives nought when you multiply it by nought. One does that. Five does it too, and so does each number there is.
 
 So $\frac00$ isn't a number. It's a question without enough in it. And one can see that the answer depends on how the two noughts came about. Let $x$ go to $0$ and look at four quotients in which the top and the bottom both go to $0$.
 
@@ -39,33 +39,33 @@ So $\frac00$ isn't a number. It's a question without enough in it. And one can s
 
 ## A little later
 
-Then don't look at the photograph, said Alice. Look a little later. She drove at four metres a second all the time, so after $t$ seconds she had gone $g(t)=4t$ metres. Oliver's pony lost its breath from the first step on. His way was $f(t)=4\big(\sqrt{1+t}-1\big)$ metres.
+Then don't look at the photograph, said Alice. Look a little later. She drove at four metres a second all the time, so after $t$ seconds she had gone $g(t)=4t$ metres. Oliver's pony lost its breath from the first step on. His distance was $f(t)=4\big(\sqrt{1+t}-1\big)$ metres.
 
 | Seconds after the post | 1 | 0.1 | 0.01 |
 |---|---:|---:|---:|
-| Alice's way (m) | 4 | 0.4 | 0.04 |
-| Oliver's way (m) | 1.657 | 0.1952 | 0.01995 |
-| Oliver's way divided by hers | 0.4142 | 0.4881 | 0.4988 |
+| Alice's distance (m) | 4 | 0.4 | 0.04 |
+| Oliver's distance (m) | 1.657 | 0.1952 | 0.01995 |
+| Oliver's distance divided by hers | 0.4142 | 0.4881 | 0.4988 |
 
-At the instant $0$ the quotient has no value. But near this instant it is on its way to a number, and that looks like $\frac12$. Where does the half come from? It is on the speedometers. Oliver's speed is $f'(t)=\frac2{\sqrt{1+t}}$, so he passed the post at two metres a second. Alice passed it at four. Two divided by four is one half. The ways are both nought, but the speeds aren't, and close to the start a way is nearly the speed times the time. The time is the same for both and cancels out.
+At the instant $0$ the quotient has no value. But near this instant it is on its way to a number, and that looks like $\frac12$. Where does the half come from? It is on the speedometers. Oliver's speed is $f'(t)=\frac2{\sqrt{1+t}}$, so he passed the post at two metres a second. Alice passed it at four. Two divided by four is one half. The distances are both nought, but the speeds aren't, and close to the start a distance is nearly the speed times the time. The time is the same for both and cancels out.
 
 So this is the rule: **if the top and the bottom both go to $0$, look at the quotient of the slopes. If that has a limit, the quotient itself has the same one.** It is called **L'Hôpital's rule**.
 
-![Figure 2. The two ways just after the post. Near 0 Oliver's curve lies close to a line that climbs half as fast as Alice's.](figs/02-en.svg)
+![Figure 2. The two distances just after the post. Near 0 Oliver's curve lies close to a line that climbs half as fast as Alice's.](figs/02-en.svg)
 
-## Why the ways must follow the speeds
+## Why the distances must follow the speeds
 
-"Nearly" isn't a reason. But the chapter has one ready. The mean value theorem had a form for two functions, Cauchy's form: between two instants there is always one at which the speeds have the same quotient as the ways. The first instant is now the start, and there both ways are $0$. So the ways gone since the start are simply $f(t)$ and $g(t)$, and
+"Nearly" isn't a reason. But the chapter has one ready. The mean value theorem had a form for two functions, Cauchy's form: between two instants there is always one at which the speeds have the same quotient as the distances. The first instant is now the start, and there both distances are $0$. So the distances gone since the start are simply $f(t)$ and $g(t)$, and
 
 $$\frac{f(t)}{g(t)}=\frac{f(t)-f(0)}{g(t)-g(0)}=\frac{f'(c)}{g'(c)}\quad\text{for some }c\text{ between }0\text{ and }t.$$
 
-This is exact, with no "nearly" in it. After one second the ways have the quotient $0.4142$, and the speeds had this quotient at the instant $c=0.4571$. After a tenth of a second it was at $c=0.0494$, after a hundredth at about $c=0.005$. The instant $c$ is shut in between $0$ and $t$. When $t$ goes to $0$, it has to go along, and there the quotient of the speeds is close to $\frac12$.
+This is exact, with no "nearly" in it. After one second the distances have the quotient $0.4142$, and the speeds had this quotient at the instant $c=0.4571$. After a tenth of a second it was at $c=0.0494$, after a hundredth at about $c=0.005$. The instant $c$ is shut in between $0$ and $t$. When $t$ goes to $0$, it has to go along, and there the quotient of the speeds is close to $\frac12$.
 
 ![Figure 3. Three times t, each drawn as long as the others. The instant c lies between the start and t, and has nowhere else to go.](figs/03-en.svg)
 
-Oliver tried a bet. He names how near the quotient must be to $\frac12$, and Alice names from where on. "Within one hundredth," he said. She looked at the speeds only. Their quotient is $\frac1{2\sqrt{1+t}}$, and for all times under $0.04$ it is within one hundredth of $\frac12$. If $t$ is under $0.04$, then $c$ is too, so the ways are within one hundredth as well. She can answer each of his numbers in this way, and that is what "limit" means.
+Oliver tried a bet. He names how near the quotient must be to $\frac12$, and Alice names from where on. "Within one hundredth," he said. She looked at the speeds only. Their quotient is $\frac1{2\sqrt{1+t}}$, and for all times under $0.04$ it is within one hundredth of $\frac12$. If $t$ is under $0.04$, then $c$ is too, so the distances are within one hundredth as well. She can answer each of his numbers in this way, and that is what "limit" means.
 
-Two things must be right, or the reason breaks. Top and bottom must both go to $0$, for otherwise the ways since the start aren't $f(t)$ and $g(t)$. And near the place the slope of the bottom mustn't be $0$, because one divides by it. The place itself can be anywhere. At $x=1$ both $x^5-1$ and $x^3-1$ are $0$, their slopes are $5x^4$ and $3x^2$, and so
+Two things must be right, or the reason breaks. Top and bottom must both go to $0$, for otherwise the distances since the start aren't $f(t)$ and $g(t)$. And near the place the slope of the bottom mustn't be $0$, because one divides by it. The place itself can be anywhere. At $x=1$ both $x^5-1$ and $x^3-1$ are $0$, their slopes are $5x^4$ and $3x^2$, and so
 
 $$\lim_{x\to1}\frac{x^5-1}{x^3-1}=\lim_{x\to1}\frac{5x^4}{3x^2}=\frac53.$$
 
@@ -93,9 +93,9 @@ A rule with which one never has to think again was just what Oliver had always w
 
 ![Figure 5. The quotient of Oliver's breakfast goes through 1. The quotient of the slopes goes through 2 and has nothing to say here.](figs/05-en.svg)
 
-The third row is a finer trap. On top stands the trembling way of the last tale, and its slope has no limit at $0$. The quotient itself is $x\sin\frac1x$, which is at most $|x|$ in size and goes to $0$. So if the quotient of the slopes has no limit, the rule is silent. It doesn't say that there is no limit. It leads in one direction only.
+The third row is a finer trap. On top stands the trembling distance of the last tale, and its slope has no limit at $0$. The quotient itself is $x\sin\frac1x$, which is at most $|x|$ in size and goes to $0$. So if the quotient of the slopes has no limit, the rule is silent. It doesn't say that there is no limit. It leads in one direction only.
 
-There are other forms of the rule. It also holds when $x$ grows without end, and when top and bottom both grow beyond every number instead of going to $0$. The second takes more care to prove, and we take it on trust. With it one can see the end of the race. Far out, Oliver's way divided by Alice's follows $\frac1{2\sqrt{1+t}}$, and that goes to $0$. After $99$ seconds it was $\frac1{11}$.
+There are other forms of the rule. It also holds when $x$ grows without end, and when top and bottom both grow beyond every number instead of going to $0$. The second takes more care to prove, and we take it on trust. With it one can see the end of the race. The quotient of the speeds is $\frac1{2\sqrt{1+t}}$, and far out it goes to $0$. So Oliver's distance divided by Alice's goes to $0$ too. After $99$ seconds it was $\frac1{11}$.
 
 ## The road so far
 

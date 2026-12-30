@@ -12,12 +12,12 @@ RUST, SNOW, SKY = '#a8492e', '#eef3f5', '#dbe8ee'
 TEXT = {
     'en': dict(
         post='the post', zero='0 metres, 0 seconds', hers='Alice: 4t', his='Oliver', half='half as steep', seconds='seconds after the post', metres='metres',
-        ways='ways', speeds='speeds', quotient='quotient', start='start', after=['after 1 second', 'after 0.1 second', 'after 0.01 second'],
+        ways='distances', speeds='speeds', quotient='quotient', start='start', after=['after 1 second', 'after 0.1 second', 'after 0.01 second'],
         rope='2 m', arcs=['20 cm', '40 cm'], rises=['1 cm', '4 cm'], real='(x² + 1)/(x + 1)', slopes='2x/1, the slopes', right='true limit 1', wrong='not the limit',
         steps=[('0/0', 'says nothing'), ('A little later', 'the quotient goes to ½'), ('The speeds', '2 against 4'),
                ('The instant c', 'shut in, goes along'), ('Twice', 'then read backwards'), ('Check first', 'is it 0/0? is there a limit?')],
         titles=['A framed photograph: two ponies with their noses at the same post, each with a sledge behind it',
-                'The ways 4t and 4 times the root of 1 plus t minus 1 near the start, and the line 2t close to the second one',
+                'The distances 4t and 4 times the root of 1 plus t minus 1 near the start, and the line 2t close to the second one',
                 'Three bars from the start to t, with the instant c at about half of each',
                 'A swing at the angles 0.1 and 0.2 radians, its seat one and four centimetres above its lowest place',
                 'The curve of the quotient goes through the height 1 at the place 1, the quotient of the slopes through the height 2',
@@ -129,7 +129,7 @@ def swing(t, num):
         s.line(x0, y0, x, y, INK if k else GREY, 2.5, None if k else '6 5')
         s.dot(x, y, RUST if k else GREY, 8)
     s.text(x0 - 14, 210, t['rope'], at='end')
-    # the lower end once more, the heights drawn larger than the ways
+    # the lower end once more, the heights drawn larger than the distances
     s.rect(370, 128, 316, 280, '#fff', INK, 1.5, 6)
     assert abs(rise(.2) - .04) < 2e-4
     q = Plane(430, 340, 420, 2600)

@@ -40,7 +40,7 @@ Kết quả như sau. Đoán xong rồi hãy đọc.
 
 Bạn cần một cái chai hay lọ hoa có bụng tròn, một cái cốc nhỏ và một cây bút dạ. Đổ từng cốc nước vào, sau mỗi cốc lại vạch lên thành bình xem nước đến đâu. Đoán trước đã: các vạch có cách đều nhau không?
 
-Cái bình trên bàn xử án là một quả cầu thủy tinh, lòng trong mười hai xăng-ti-mét, có cổ ngắn. Mỗi cốc chứa $100$ mililít.
+Cái bình trên bàn xử án là một quả cầu thủy tinh, lòng trong mười hai xentimét, có cổ ngắn. Mỗi cốc chứa $100$ mililít.
 
 | Số cốc | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -55,17 +55,17 @@ Cái bình trên bàn xử án là một quả cầu thủy tinh, lòng trong m�
 
 ### 3. Hộp bỏng ngô
 
-Lấy một tờ giấy A4 bình thường, $21$ nhân $29{,}7$ xăng-ti-mét. Ở mỗi góc cắt bỏ một hình vuông cạnh $x$, gấp bốn thành lên rồi dán băng dính. Bỏng ngô cho vào hộp, còn câu hỏi thì giống như với tấm sắt tây ở truyện đầu tiên: $x$ bằng bao nhiêu thì hộp đựng được nhiều nhất?
+Lấy một tờ giấy A4 bình thường, $21$ nhân $29{,}7$ xentimét. Ở mỗi góc cắt bỏ một hình vuông cạnh $x$, gấp bốn thành lên rồi dán băng dính. Bỏng ngô cho vào hộp, còn câu hỏi thì giống như với tấm sắt tây ở truyện đầu tiên: $x$ bằng bao nhiêu thì hộp đựng được nhiều nhất?
 
 | $x$ (cm) | 2 | 3 | 3,5 | 4 | 4,5 | 5 | 6 |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Thể tích (cm³) | 874 | 1066 | 1112 | 1128 | 1118 | 1084 | 956 |
 
-Thể tích là $V(x)=x(21-2x)(29{,}7-2x)$, độ dốc của nó là $V'(x)=12x^2-202{,}8x+623{,}7$. Từ $0$ đến $10{,}5$ độ dốc này có một nghiệm, khoảng $4{,}04$. Ở đó hộp đựng được $1128$ xăng-ti-mét khối, hơn một lít bỏng ngô.
+Thể tích là $V(x)=x(21-2x)(29{,}7-2x)$, độ dốc của nó là $V'(x)=12x^2-202{,}8x+623{,}7$. Từ $0$ đến $10{,}5$ độ dốc này có một nghiệm, khoảng $4{,}04$. Ở đó hộp đựng được $1128$ xentimét khối, hơn một lít bỏng ngô.
 
-Giờ nhìn sang các số bên cạnh. Oliver cắt vụng, ra $4{,}5$ thay vì $4$. Cậu mất $10$ xăng-ti-mét khối, chưa đến một phần trăm. Cũng nửa xăng-ti-mét ấy, từ $2$ lên $2{,}5$ thì được thêm $114$. Gần đỉnh đường cong nằm ngang, nên sai một chút ở đó hầu như không mất gì. Điều này đáng nhớ khi vào bếp hay vào xưởng: **đã đến gần chỗ tốt nhất thì không cần đo chính xác từng li.**
+Giờ nhìn sang các số bên cạnh. Oliver cắt vụng, ra $4{,}5$ thay vì $4$. Cậu mất $10$ xentimét khối, chưa đến một phần trăm. Cũng nửa xentimét ấy, từ $2$ lên $2{,}5$ thì được thêm $114$. Gần đỉnh đường cong nằm ngang, nên sai một chút ở đó hầu như không mất gì. Điều này đáng nhớ khi vào bếp hay vào xưởng: **đã đến gần chỗ tốt nhất thì không cần đo chính xác từng li.**
 
-![Hình 3. Thể tích của hộp giấy. Ở đỉnh, nửa xăng-ti-mét hầu như không đáng kể. Trên sườn dốc thì đáng kể lắm.](figs/04-vi.svg)
+![Hình 3. Thể tích của hộp giấy. Ở đỉnh, nửa xentimét hầu như không đáng kể. Trên sườn dốc thì đáng kể lắm.](figs/04-vi.svg)
 
 ## Câu đố
 

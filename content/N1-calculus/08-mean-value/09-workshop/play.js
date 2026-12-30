@@ -18,7 +18,7 @@ Tales.start('better-ride', (box, lang) => {
     const { at, speed } = ride(), kids = [], pts = [], hits = [], fast = [], whole = [];
     for (let y = 0; y <= 9; y += 3) kids.push(line(X(0), Y(y), X(30), Y(y), '#e4dfd0', 1.2), text(X(0) - 12, Y(y) + 5, String(y), INK, 'end'));
     for (let t = 0; t <= 30; t += 10) kids.push(line(X(t), Y(0), X(t), Y(9), '#e4dfd0', 1.2), text(X(t), Y(0) + 46, String(t)));
-    kids.push(line(X(0), Y(0), X(30), Y(0), INK, 1.8), text(X(30) + 14, Y(0) + 46, vi ? 'phút' : 'min', INK, 'start'), text(X(0), 22, 'km'), line(X(0), Y(0), X(30), Y(9), GREY, 2.5, '9 7'));
+    kids.push(line(X(0), Y(0), X(30), Y(0), INK, 1.8), text(X(25), Y(0) + 46, vi ? 'phút' : 'min'), text(X(0), 22, 'km'), line(X(0), Y(0), X(30), Y(9), GREY, 2.5, '9 7'));
     for (let k = 0; k < 3; k++) {
       let before = null;
       for (let i = 0; i <= 500; i++) {
