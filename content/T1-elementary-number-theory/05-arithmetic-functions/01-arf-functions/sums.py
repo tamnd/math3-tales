@@ -60,7 +60,9 @@ if __name__ == '__main__':
     assert [tau(360), sigma(360), phi(360), small_omega(360), big_omega(360), mu(360), liouville(360), mangoldt(360)] == [24, 1170, 96, 3, 6, 0, 1, 0]
     assert [small_omega(12), big_omega(12), mu(12), liouville(12), mangoldt(12)] == [2, 3, 0, -1, 0]
     assert divisors(361) == [1, 19, 361] and tau(400) == 15 and tau(5040) == 60 and [d for d in range(1, 13) if 5040 % d] == [11] and 5038 % 11 == 0
-    assert primes_in(358) == [2, 179] and primes_in(359) == [359] and primes_in(364) == [2, 2, 7, 13]
+    assert primes_in(359) == [359] and primes_in(364) == [2, 2, 7, 13] and tau(64) == 7 and tau(30) == 8 and sigma(12) - 12 == 16
+    assert [5 * k % 12 or 12 for k in range(1, 13)] == [5, 10, 3, 8, 1, 6, 11, 4, 9, 2, 7, 12] and {4 * k % 12 or 12 for k in range(1, 13)} == {4, 8, 12}
+    assert all((len({s * k % 12 for k in range(12)}) == 12) == (gcd(s, 12) == 1) for s in range(1, 13))
     assert [tau(n) for n in (358, 359, 361, 364)] == [4, 2, 3, 12]
     assert all(tau(n) < 24 for n in range(1, 360))  # the record of 360
     assert [n for n in RANGE if BARS[n] == 2] == [349, 353, 359, 367] and max(BARS.values()) == 24

@@ -10,20 +10,20 @@ PRIME = {2: BLUE, 3: ORANGE, 5: GREEN}
 REGISTRAR = ('clara', dict(coat='#5b6b7a', hair='#6b5a4a'))
 TEXT = {
     'en': dict(
-        ask=['How many', 'divisors?'], add=['What is', 'their sum?'], strange=['How many', 'strangers?'], prim=['How many', 'primes?'], sign=['Plus, minus', 'or nothing?'], one=['One kind', 'of prime?'],
+        ask=['How many', 'divisors?'], add=['What is', 'their sum?'], strange=['How many', 'strangers?'], prim=['How many', 'primes?'], sign=['Plus, minus', 'or nothing?'],
         case='suitcase of 360', twos='how many 2s', threes='with a 3?', no='without', yes='with', empty='empty bag',
         divs='number of divisors', number='number', summed='laid end to end: 28', ring='the ring of 12: 4 lamps are lit',
         kinds='kinds', blocks='blocks', stamp='stamp', plus='plus', minus='minus', nothing='nothing', of='suitcase of', key=['large answer', 'small answer'],
         road=[('The suitcase', 'the primes of n'), ('The small bags', 'the divisors of n'), ('The counters', 'one question each'), ('No order in the rows', '24, then 3'), ('Plus, minus, nothing', 'equal blocks give 0'), ('One look inside', 'gives each answer')],
-        titles=['Number 360 with its suitcase in front of the six counters', 'The six bags that can be packed from the suitcase of 12', 'The number of divisors of each number from 349 to 371',
+        titles=['Number 360 with its suitcase in front of the five counters', 'The six bags that can be packed from the suitcase of 12', 'The number of divisors of each number from 349 to 371',
                 'The divisors of 12 end to end, and a ring of 12 lamps', 'The suitcases of 6, 30, 12 and 360 with the counts and the stamp', 'The answers of five counters for the numbers 1 to 12', 'The steps of the tale']),
     'vi': dict(
-        ask=['Có bao', 'nhiêu ước?'], add=['Tổng các', 'ước?'], strange=['Bao nhiêu', 'số lạ?'], prim=['Bao nhiêu số', 'nguyên tố?'], sign=['Cộng, trừ, hay', 'không gì cả?'], one=['Chỉ một loại', 'nguyên tố?'],
+        ask=['Có bao', 'nhiêu ước?'], add=['Tổng các', 'ước?'], strange=['Bao nhiêu', 'số lạ?'], prim=['Bao nhiêu số', 'nguyên tố?'], sign=['Cộng, trừ, hay', 'không gì cả?'],
         case='va li của 360', twos='lấy mấy số 2', threes='có lấy số 3?', no='không lấy', yes='lấy', empty='túi rỗng',
         divs='số ước', number='số', summed='đặt nối đuôi nhau: 28', ring='vòng 12 ngọn đèn: 4 đèn sáng',
-        kinds='số loại', blocks='số khối', stamp='con dấu', plus='cộng', minus='trừ', nothing='không gì', of='va li của', key=['đáp số lớn', 'đáp số nhỏ'],
-        road=[('Chiếc va li', 'các số nguyên tố của n'), ('Những chiếc túi', 'các ước của n'), ('Các quầy', 'mỗi quầy một câu hỏi'), ('Nhảy lên nhảy xuống', '24, rồi 3'), ('Cộng, trừ, không gì', 'hai khối giống nhau: 0'), ('Mở va li ra', 'là trả lời được hết')],
-        titles=['Số 360 xách va li đứng trước sáu quầy', 'Sáu chiếc túi xếp được từ va li của 12', 'Số ước của từng số từ 349 đến 371',
+        kinds='số loại', blocks='số khối', stamp='con dấu', plus='cộng', minus='trừ', nothing='không gì cả', of='va li của', key=['đáp số lớn', 'đáp số nhỏ'],
+        road=[('Chiếc va li', 'các số nguyên tố của n'), ('Những chiếc túi', 'các ước của n'), ('Các quầy', 'mỗi quầy một câu hỏi'), ('Nhảy lên nhảy xuống', '24, rồi 3'), ('Cộng, trừ, không gì cả', 'hai khối giống nhau: 0'), ('Mở va li ra', 'là trả lời được hết')],
+        titles=['Số 360 xách va li đứng trước năm quầy', 'Sáu chiếc túi xếp được từ va li của 12', 'Số ước của từng số từ 349 đến 371',
                 'Các ước của 12 đặt nối đuôi nhau, và một vòng 12 ngọn đèn', 'Va li của 6, 30, 12 và 360, kèm số đếm và con dấu', 'Đáp số của năm quầy cho các số từ 1 đến 12', 'Các chặng của câu chuyện']),
 }
 
@@ -46,14 +46,14 @@ def suitcase(s, x, y, primes, a=26, gap=4):
 def hall(t, num):
     s = Sheet(700, 300)
     s.rect(0, 232, 700, 68, '#e4ddcc')
-    for i, (key, sign) in enumerate(zip(('ask', 'add', 'strange', 'prim', 'sign', 'one'), ('τ', 'σ', 'φ', 'ω, Ω', 'μ', 'Λ'), strict=True)):
-        x = 8 + i * 115
-        s.rect(x, 24, 109, 104, '#f8efe0', '#7a4a2b', 2, r=6)
-        s.dot(x + 54, 24, '#7a4a2b', 13, i + 1)
+    for i, (key, sign) in enumerate(zip(('ask', 'add', 'strange', 'prim', 'sign'), ('τ', 'σ', 'φ', 'ω, Ω', 'μ'), strict=True)):
+        x = 10 + i * 137
+        s.rect(x, 24, 131, 104, '#f8efe0', '#7a4a2b', 2, r=6)
+        s.dot(x + 65, 24, '#7a4a2b', 13, i + 1)
         for k, line in enumerate(t[key]):
-            s.text(x + 54, 60 + 20 * k, line, size=15)
-        s.text(x + 54, 114, sign, BLUE, size=22, bold=True)
-        s.rect(x - 1, 128, 111, 9, '#a9764a')
+            s.text(x + 65, 60 + 20 * k, line)
+        s.text(x + 65, 114, sign, BLUE, size=22, bold=True)
+        s.rect(x - 1, 128, 133, 9, '#a9764a')
     s.add(kit.person('oliver', 70, 282, .95, 1, 20), kit.person('alice', 180, 282, .95, 1), kit.person(REGISTRAR, 640, 282, 1.0, -1, 70), kit.cat(560, 288, .7))
     w = suitcase(s, 290, 236, primes_in(360))
     s.text(290 + w / 2, 208, t['case'], bold=True)
@@ -137,7 +137,7 @@ def bells(t, num):
             s.rect(x - 26, y + 2, 52, 34, GREEN if same else ORANGE, r=6, opacity=.28)
             s.text(x, y + 25, v, bold=True)
         m = mu(n)
-        s.ring(628, y + 19, 42, 18, [GREY, BLUE, ORANGE][m], 2.5, '')
+        s.ring(628, y + 19, 50, 18, [GREY, BLUE, ORANGE][m], 2.5, '')
         s.text(628, y + 25, [t['nothing'], t['plus'], t['minus']][m], size=15, bold=True)
     return s
 
