@@ -2,7 +2,7 @@
 from math import log10
 
 import kit
-from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
 from sums import RUNGS, SPEED, USED, power_steps, trials
 
 GUARD = ('officer', dict(coat='#7a3b2e', hair='#8d8a86'))

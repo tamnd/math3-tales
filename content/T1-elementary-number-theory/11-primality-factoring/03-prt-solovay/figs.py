@@ -2,7 +2,7 @@
 from math import cos, pi, sin
 
 import kit
-from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sheet import BLUE, GREY, INK, ORANGE, PALE, Sheet, both
 from sums import FOOLED15, SQUARES13, half, symbol, units
 
 GUARD = ('officer', dict(coat='#7a3b2e', hair='#8d8a86'))
@@ -118,7 +118,7 @@ def partners(t, num):
     s.rect(330, 30, 356, 232, ORANGE, INK, r=9, opacity=.14)
     s.text(114, 58, t['fooled'], bold=True)
     s.text(508, 58, t['honest'], bold=True)
-    for a, y in zip(FOOLED15, (112, 202)):
+    for a, y in zip(FOOLED15, (112, 202), strict=True):
         b = 2 * a % 15
         s.dot(114, y, BLUE, 24)
         s.text(114, y + 7, a, '#fff', size=20, bold=True)

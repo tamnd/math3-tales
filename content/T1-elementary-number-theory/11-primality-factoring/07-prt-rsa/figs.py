@@ -2,13 +2,13 @@
 from math import cos, pi, sin
 
 import kit
-from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
 from sums import RING33
 
 TEXT = {
     'en': dict(
         number='a number with 617 digits', slip='power 65537', letter='letter', letter7='the letter: step 1 and step 21', locked='locked: step 3', table='10 steps are a full round',
-        all='everybody', only='only with 61 and 53', open='opened', big='3233, power 17', secret='power 2753', common='gcd = 61', boxes='box',
+        all='everybody', only='only with 61 and 53', open='opened', big='3233, power 17', back='power 2753', common='gcd = 61', boxes='box',
         speed=[('Is it prime?', 'the guard asks', 'quick'), ('Multiply two primes', 'one line of work', 'quick'), ('Find the two again', 'nobody knows a quick way', 'slow')],
         road=[('The price', 'a power is cheap'), ('The window', 'quick questions'), ('The letter', 'a proof one can check'),
               ('The door', 'three ways to a part'), ('The box', 'large primes by chance'), ('RSA', 'all may lock, one opens')],
@@ -20,7 +20,7 @@ TEXT = {
                 'Six steps: the price, the window, the letter, the door, the box, RSA']),
     'vi': dict(
         number='một số dài 617 chữ số', slip='lũy thừa 65537', letter='thư', letter7='lá thư: bước 1 và bước 21', locked='đã khóa: bước 3', table='10 bước là hết một vòng',
-        all='ai cũng làm được', only='phải có 61 và 53', open='đã mở', big='3233, số mũ 17', secret='số mũ 2753', common='gcd = 61', boxes='hộp',
+        all='ai cũng làm được', only='phải có 61 và 53', open='đã mở', big='3233, số mũ 17', back='số mũ 2753', common='gcd = 61', boxes='hộp',
         speed=[('Có nguyên tố không?', 'bác gác cửa hỏi', 'nhanh'), ('Nhân hai số nguyên tố', 'viết một dòng', 'nhanh'), ('Tìm lại hai số ấy', 'chưa ai biết cách nhanh', 'chậm')],
         road=[('Bảng giá', 'lũy thừa thì rẻ'), ('Ô cửa sổ', 'câu hỏi nhanh'), ('Lá thư', 'chứng minh kiểm được'),
               ('Cánh cửa', 'ba lối tới một ước'), ('Chiếc hộp', 'số nguyên tố lớn, bốc thăm'), ('RSA', 'ai cũng khóa, một người mở')],
@@ -66,7 +66,7 @@ def round10(t, num):
         d = ((x2 - x1)**2 + (y2 - y1)**2)**.5
         p, q = (x2 - x1) / d * 23, (y2 - y1) / d * 23
         s.arrow(x1 + p, y1 + q, x2 - p, y2 - q, GREY, 2, head=9)
-    for (x, y), k in zip(pts, RING33):
+    for (x, y), k in zip(pts, RING33, strict=True):
         colour = {7: ORANGE, 13: BLUE}.get(k, '#fff')
         s.dot(x, y, colour, 21)
         s.ring(x, y, 21, 21, INK, 1.5, dash='')
@@ -86,7 +86,7 @@ def way(t, num):
     s.arrow(156, 126, 284, 126, INK, 3)
     s.arrow(416, 126, 544, 126, INK, 3, dash='7 5')
     s.text(220, 72, t['big'], size=16, bold=True)
-    s.text(480, 72, t['secret'], size=16, bold=True)
+    s.text(480, 72, t['back'], size=16, bold=True)
     s.text(220, 228, t['all'], size=16)
     s.text(480, 228, t['only'], size=16)
     s.arrow(220, 208, 220, 140, GREY, 1.5, head=8)

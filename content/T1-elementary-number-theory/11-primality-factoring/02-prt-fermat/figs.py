@@ -152,7 +152,7 @@ def bow(t, num):
     for i in range(46):
         x = 140 + (i * 83) % 440
         star(s, x, 242 + (i * 37) % 20, 7)
-    for i, (x, y) in enumerate(((160, 126), (262, 112), (286, 170), (400, 120), (420, 180), (560, 134), (452, 96), (346, 84), (232, 76))):
+    for x, y in ((160, 126), (262, 112), (286, 170), (400, 120), (420, 180), (560, 134), (452, 96), (346, 84), (232, 76)):
         star(s, x, y, 8)
     s.add(kit.person(GUARD, 60, 232, 1.05), kit.person('oliver', 610, 232, 1.0, look=-1), kit.person('alice', 664, 232, 1.0, look=-1))
     s.text(350, 40, t['badges'], size=18, bold=True)
@@ -161,7 +161,7 @@ def bow(t, num):
 
 def dials(t, num):
     s = Sheet(700, 320)
-    for cx, (p, laps) in zip((120, 350, 580), DIALS.items()):
+    for cx, (p, laps) in zip((120, 350, 580), DIALS.items(), strict=True):
         s.ring(cx, 126, 78, colour=PALE, width=3, dash='')
         for i in range(p):
             x, y = seat(cx, 126, 78, i, p)

@@ -2,7 +2,7 @@
 from math import gcd
 
 import kit
-from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
 from sums import LIARS561, ROOTS15, ROW561
 
 TEXT = {
@@ -92,7 +92,7 @@ def parts(t, num):
 def three(t, num):
     s = Sheet(700, 250)
     s.text(20, 26, t['fooled'], at='start', size=15)
-    for i, (words, k) in enumerate(zip(t['q'], (320, 80, len(LIARS561)))):
+    for i, (words, k) in enumerate(zip(t['q'], (320, 80, len(LIARS561)), strict=True)):
         y = 48 + 66 * i
         s.text(20, y + 17, words, at='start', bold=True)
         s.bar(20, y + 26, k * 1.85, 20, ORANGE if i == 2 else BLUE, .8)

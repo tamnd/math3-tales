@@ -63,7 +63,7 @@ def dials(t, num):
         s.text(cx, 28, t['table'].format(n), bold=True)
         s.text(cx, 52, t['times'].format(a), size=15)
         seen = [1] + line
-        for u, v in zip(seen, seen[1:]):
+        for u, v in zip(seen, seen[1:], strict=False):
             x1, y1 = seat(cx, cy, r, u, n)
             x2, y2 = seat(cx, cy, r, v, n)
             d = ((x2 - x1)**2 + (y2 - y1)**2)**.5
