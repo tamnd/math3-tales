@@ -58,6 +58,8 @@ if __name__ == '__main__':
     far, near = hypot(2, 2.001), hypot(-1.0005 + 1, -1.0005 + 1.001)
     assert round(hypot(1, 1), 3) == 1.414 and round(hypot(1.0005, 1), 2) == 1.41 and round(far, 3) == 2.829 and round(near, 4) == .0007
     assert round(far / hypot(1, 1), 4) == 2.0005 and round(near / hypot(1.0005, 1), 4) == .0005
+    # Oliver's morning: the second page changes one part in 2829, and the place moves by its whole length
+    assert round(hypot(*FIRST) / 0.001) == 2829 and dist(cross(FIRST), cross(SECOND)) == hypot(1, 1) and round(TOP / LOW, -3) == 4000
     # the determinant and a factor 1000
     big = stretches([(1000, 1000), (1000, 1000 * SLANT)])
     assert SLANT - 1 == m and 1000 * 1000 * SLANT - 1000 * 1000 == 1000 and isclose(big[0] / big[1], KAPPA)
@@ -68,7 +70,8 @@ if __name__ == '__main__':
     # one look from the side
     assert TRUE[0] + TRUE[1] == 2 and TRUE[1] - TRUE[0] == 1 and TRUE[0] + SLANT * TRUE[1] == F(20015, 10000)
     p, q = three(FIRST[1]), three(SECOND[1])
-    assert [round(float(c), 4) for c in p + q] == [0.4999, 1.4999, 0.5001, 1.5001]
+    assert [round(float(c), 5) for c in p + q] == [0.49988, 1.49987, 0.50012, 1.50013]
+    assert round(dist((.49988, 1.49987), (.50012, 1.50013)) * 1000, 2) == 0.35
     assert round(dist(p, q) * 1000, 2) == 0.35
     side = stretches([(1, 1), (1, SLANT), (-1, 1)])
     assert round(side[0] / side[1], 1) == 1.4

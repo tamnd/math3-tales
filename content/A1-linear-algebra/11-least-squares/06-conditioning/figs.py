@@ -8,7 +8,7 @@ from sums import TRUE
 GREEN = '#4c8a57'
 TEXT = {
     'en': dict(
-        north='north, y', east='east, x', km='km', house='to the house, 10 km', home='observatory', first='page 1: (1, 1)', second='page 2: (0, 2)', lines='the two lines of the letter',
+        north='north, y', east='east, x', km='km', house='to the house, 10 km', home='observatory', first='page 1: (1, 1)', second='page 2: (0, 2)', lines='the two lines of the letter', one_line='(they look like one)',
         same='two looks from one house', side='one look from the side', one='the first line', before='the second line', push='the second line, pushed', run='The crossing runs away.', stay='The crossing hardly moves.',
         big='stretched the most, σ max', small='stretched the least, σ min', figures='sixteen figures', lost='can be lost', safe='safe', qr='QR', normal='normal equations', worst='κ =',
         mill='the mill', tower='church tower', third='the third line', box='the box', holes=('hole 1', 'hole 2'),
@@ -21,16 +21,16 @@ TEXT = {
                 'The map with a third line from the mill to the church tower. It crosses the double line at (0.5, 1.5), halfway between the two holes',
                 'Six steps from nearly parallel lines to a look from the side']),
     'vi': dict(
-        north='bắc, y', east='đông, x', km='km', house='tới nhà, 10 km', home='đài quan sát', first='trang 1: (1; 1)', second='trang 2: (0; 2)', lines='hai đường ngắm trong thư',
+        north='bắc, y', east='đông, x', km='km', house='tới nhà, 10 km', home='đài thiên văn', first='trang 1: (1; 1)', second='trang 2: (0; 2)', lines='hai đường ngắm trong thư', one_line='(trông như một)',
         same='hai lần ngắm từ một nhà', side='ngắm từ phía bên hông', one='đường thứ nhất', before='đường thứ hai', push='đường thứ hai, đã xê dịch', run='Giao điểm chạy mất.', stay='Giao điểm hầu như đứng yên.',
         big='phương giãn nhiều nhất, σ max', small='phương giãn ít nhất, σ min', figures='mười sáu chữ số', lost='có thể mất', safe='còn tin được', qr='QR', normal='phương trình chuẩn', worst='κ =',
         mill='cối xay', tower='tháp nhà thờ', third='đường thứ ba', box='cái hộp', holes=('hố 1', 'hố 2'),
-        road=[('Gần như song song', 'hai lần ngắm, một nhà'), ('Phần dư nhỏ', 'chưa chứng tỏ gì nhiều'), ('κ', 'giãn nhất : giãn ít nhất'),
-              ('Chữ số bị mất', 'mỗi số không của κ một số'), ('AᵀA bình phương κ', 'QR thì không'), ('Ngắm từ bên hông', 'hoặc đổi đơn vị')],
-        titles=['Bản đồ có đài quan sát, một đường xiên gồm hai đường trông như một, Oliver đứng trong hố ở (1; 1) và dấu chéo ở (0; 2)',
+        road=[('Gần như song song', 'hai lần ngắm, một nhà'), ('Phần dư nhỏ', 'chưa chứng tỏ gì nhiều'), ('κ', 'giãn nhiều nhất : giãn ít nhất'),
+              ('Chữ số bị mất', 'κ thêm một số 0, mất một'), ('AᵀA bình phương κ', 'QR thì không'), ('Ngắm từ bên hông', 'hoặc đổi đơn vị')],
+        titles=['Bản đồ có đài thiên văn, một đường xiên gồm hai đường trông như một, Oliver đứng trong hố ở (1; 1) và dấu chéo ở (0; 2)',
                 'Hai đường gần song song có giao điểm chạy xa khi một đường xê dịch, bên cạnh hai đường vuông góc có giao điểm chỉ dời đúng bằng khoảng xê dịch',
                 'Ba miếng bột tròn biến thành hình tròn, hình bầu dục và sợi mì, với số điều kiện 1, 3 và 20',
-                'Các hàng mười sáu ô. Với kappa 1000, QR có thể mất 3 và phương trình chuẩn mất 6. Với kappa 100.000.000 thì mất 8 và 16',
+                'Các hàng mười sáu ô. Với kappa 1000, QR có thể mất 3 và phương trình chuẩn mất 6. Với kappa 100 000 000 thì mất 8 và 16',
                 'Bản đồ có thêm đường thứ ba từ cối xay tới tháp nhà thờ. Đường này cắt đường đôi ở (0,5; 1,5), chính giữa hai cái hố',
                 'Sáu bước từ hai đường gần song song tới một lần ngắm từ bên hông']),
 }
@@ -61,6 +61,12 @@ def land(t, west=-2, height=450):
     return s, p
 
 
+def lines(s, p, t):
+    x, y = p(1.62, .62)
+    s.text(x, y, t['lines'], BLUE, 'start', size=14)
+    s.text(x, y + 18, t['one_line'], BLUE, 'start', size=14)
+
+
 def hole(s, x, y):
     s.ring(x, y, 17, 6, INK, 2, '')
     s.path(f'M{x - 17} {y}A17 6 0 0 0 {x + 17} {y}A17 6 0 0 0 {x - 17} {y}Z', fill='#5b4030')
@@ -70,7 +76,7 @@ def letter(t, num):
     s, p = land(t)
     s.arrow(*p(-1.1, 3.1), *p(-1.4, 3.4), BLUE, 3)
     s.text(p(-1.26, 3.4)[0], p(0, 3.4)[1] + 5, t['house'], BLUE, 'start', size=14)
-    s.text(*p(1.95, .28), t['lines'], BLUE, 'start', size=14)
+    lines(s, p, t)
     x, y = p(1, 1)
     hole(s, x, y)
     s.add(kit.person('oliver', x, y + 3, .42, 1))
@@ -129,7 +135,7 @@ def dough(t, num):
 def figures(t, num):
     s, x0, w = Sheet(700, 270), 262, 26
     s.text(x0 + 8 * w, 22, t['figures'], bold=True)
-    rows = (('1,000' if t is TEXT['en'] else '1.000', t['qr'], 3), ('', t['normal'], 6), ('100,000,000' if t is TEXT['en'] else '100.000.000', t['qr'], 8), ('', t['normal'], 16))
+    rows = (('1,000' if t is TEXT['en'] else '1000', t['qr'], 3), ('', t['normal'], 6), ('100,000,000' if t is TEXT['en'] else '100 000 000', t['qr'], 8), ('', t['normal'], 16))
     for i, (kappa, way, lost) in enumerate(rows):
         y = 38 + i * 44 + (14 if i > 1 else 0)
         if kappa:
@@ -164,7 +170,7 @@ def side(t, num):
     x, y = p(float(TRUE[0]), float(TRUE[1]))
     s.rect(x - 10, y - 8, 20, 16, ORANGE, INK, 2, r=2)
     s.text(x + 22, y + 5, t['box'] + (' (0.5, 1.5)' if t is TEXT['en'] else ' (0,5; 1,5)'), ORANGE, 'start', bold=True)
-    s.text(*p(1.95, .28), t['lines'], BLUE, 'start', size=14)
+    lines(s, p, t)
     return s
 
 

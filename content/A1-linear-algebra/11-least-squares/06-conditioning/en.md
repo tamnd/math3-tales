@@ -11,7 +11,7 @@ $$\begin{aligned}x+y&=2\\x+1.001\,y&=2.001\end{aligned}$$
 
 Alice took the first equation from the second. That left $0.001\,y=0.001$, so $y=1$ and $x=1$. Oliver was out of the door with the spade before she had put down her pencil.
 
-He stood in the hole up to his belt when the others brought him the second page. In the kitchen, it said, he had been at the left half of the window and not at the right, and so the last number ought to be $2.002$. Oliver did the sum again on the handle of the spade. $0.001\,y=0.002$, so $y=2$ and $x=0$. One number had grown by a thousandth, and the cake had moved by $1.4$ kilometres.
+He stood in the hole up to his belt when the others brought him the second page. In the kitchen, it said, he had been at the left half of the window and not at the right, and so the last number ought to be $2.002$. Oliver did the sum again on the handle of the spade. $0.001\,y=0.002$, so $y=2$ and $x=0$. One number had grown by $0.001$, and the cake had moved by $1.4$ kilometres.
 
 ![Figure 1. The map with the two answers. The two lines lie so close together that they look like one.](figs/01-en.svg)
 
@@ -25,11 +25,11 @@ Mostly this is so. But look at where the lines come from. The balcony and the ki
 
 ![Figure 2. The same push, twice. On the left the crossing runs away, on the right it hardly moves.](figs/02-en.svg)
 
-The second equation says nearly the same as the first. The friend had looked twice, but he had not learned much the second time. As a table the problem is $A\mathbf x=\mathbf b$, where $\mathbf x$ is the place and $\mathbf b$ holds the two numbers on the right:
+The second equation says nearly the same as the first. The friend had looked twice, and the second look had told him hardly anything new. As a table the problem is $A\mathbf x=\mathbf b$, where $\mathbf x$ is the place and $\mathbf b$ holds the two numbers on the right:
 
 $$A=\begin{bmatrix}1&1\\1&1.001\end{bmatrix},\qquad \mathbf b=\begin{bmatrix}2\\2.001\end{bmatrix}$$
 
-The rows of $A$ are almost parallel, and so are its columns. A problem of this kind, in which a small error in the data can become a large error in the answer, is called **ill-conditioned**. The word blames the problem and not the person who solves it.
+The rows of $A$ are almost parallel, and so are its columns. A problem of this kind, in which a small error in the data can become a large error in the answer, is called **ill-conditioned**. The word is said of the problem, however carefully it may be solved.
 
 At school one tests an answer by putting it into the equations. Alice did so with five places along the lines, and with the numbers of the first page.
 
@@ -38,25 +38,29 @@ At school one tests an answer by putting it into the equations. Alice did so wit
 | Residual of $x+y=2$ | 0 | 0 | 0 | 0 | 0 |
 | Residual of $x+1.001y=2.001$ | 0.002 | 0.001 | 0 | −0.001 | −0.002 |
 
-The first place is almost six kilometres from the last, and none of them misses by more than two thousandths. A small residual proves that a place fits the letter. It does not prove that the cake is near.
+The first place is almost six kilometres from the last, and none of them misses by more than two thousandths. So a small residual proves that a place fits the letter, and in a problem of this kind the cake can still be kilometres away.
 
 ## The dough and the noodle
 
-There was dough left over from the party, and Professor Abel sent for it. How bad is a problem, he asked, and can one say it with a single number?
+In the kitchen they had been baking for the party since the early morning, and there was dough left over. Professor Abel sent for it. How bad is a problem, he asked, and can one say it with a single number?
 
-He pressed out a round piece. It stood for all places that are at most one kilometre from the observatory. For each place one can work out the two numbers that the letter would have had for it, and mark them as a point on a second map. This is what $A$ does. It takes a place and gives a letter. The round piece of places becomes a long and thin piece of letters, and Professor Abel made it with the rolling pin: a noodle, four kilometres long and one metre wide.
+To read the letter means to go from the letter to the place. The matrix $A$ goes the other way. If the cake were at $(0,1)$, one kilometre north of the door, the letter would have to say $0+1=1$ and $0+1.001\cdot1=1.001$. So $A$ takes the place $(0,1)$ and gives the letter $(1,1.001)$, and it takes $(1,0)$ and gives $(1,1)$. The two places are far apart, and their letters are almost the same.
+
+He pressed out a round piece. It stood for all places that are at most one kilometre from the observatory. Work out the letter for each of them, and mark its two numbers as a point on a second map. Then the round piece becomes long and thin, and Professor Abel showed it with the rolling pin: a noodle, four kilometres long and one metre wide.
 
 So $A$ pulls one direction to $2.0005$ times its length, and it presses another to $0.0005$ times its length. One can test this with two places. The place $(1,1)$ is $1.414$ long as an arrow, and its letter $(2,2.001)$ is $2.829$ long, about $2.0005$ times as much. The place $(-1.0005,1)$ is almost equally long, but its letter is $(-0.0005,0.0005)$, only $0.0007$ long. That no other direction is pulled more or pressed more is shown in Chapter 13. The largest stretch is called $\sigma_{\max}$ and the smallest $\sigma_{\min}$, with a Greek s. Their ratio is the **condition number** of $A$, written with a Greek k:
 
-$$\kappa(A)=\frac{\sigma_{\max}}{\sigma_{\min}}\approx4002$$
+$$\kappa(A)=\frac{\sigma_{\max}}{\sigma_{\min}}\approx4{,}002$$
 
 ![Figure 3. What a matrix makes of a round piece of dough. The noodle of the letter would be thinner than any line in this picture.](figs/03-en.svg)
 
-Why this ratio? Whoever reads the letter has a point of the noodle in his hand and must go back to the round dough. On the way back the width of one metre is pulled out to two kilometres, and an error in the letter is pulled out with it, up to $1/\sigma_{\min}$ times, which is about $2000$. The letter itself, on the other hand, is at most $\sigma_{\max}$ times as long as the place it tells. Now measure each error as a part of the whole: the error of the letter as a part of the letter, and the error of the place as a part of the place. Then the small stretch and the large one meet in one fraction, and we have
+Why this ratio? Look at Oliver's morning once more. The letter is the arrow $(2,2.001)$ with the length $2.829$, and the second page changed it by $0.001$. That is one part in $2{,}829$ of the letter. The place is the arrow $(1,1)$ with the length $1.414$, and it moved by $1.414$, which is its whole length. So, as a part of the whole, the error became $2{,}829$ times larger.
+
+How large can this number become? Whoever reads the letter goes back from the noodle to the round dough. On the way back the width of one metre is pulled out to two kilometres, and an error in the letter is pulled out with it, at most $1/\sigma_{\min}$ times, which is about $2{,}000$. The letter itself is at most $\sigma_{\max}$ times as long as its place, which is about twice. Two times $2{,}000$ is about $4{,}000$, and more exactly it is the ratio $\sigma_{\max}/\sigma_{\min}=\kappa(A)$. This is the most by which an error can grow, as a part of the whole. In signs:
 
 $$\frac{\lVert\Delta\mathbf x\rVert}{\lVert\mathbf x\rVert}\le\kappa(A)\,\frac{\lVert\Delta\mathbf b\rVert}{\lVert\mathbf b\rVert}$$
 
-The bars mean a length, and $\Delta$, a Greek D, means "the change of". The sign $\le$ is important, for $\kappa$ is the worst case, and the worst case need not come. Here are three changes of the letter, each by a metre:
+The bars mean a length, and $\Delta$, a Greek D, means "the change of". The sign $\le$ is important, for $\kappa$ is the worst case, and the worst case need not come. Here are three changes of the letter. In each of them a number changes by $0.001$ or not at all:
 
 | Change of the two numbers | The place becomes | It moves by | Times larger, as a part of the whole |
 |---|---:|---:|---:|
@@ -66,9 +70,9 @@ The bars mean a length, and $\Delta$, a Greek D, means "the change of". The sign
 
 If both lines are pushed the same way, the crossing goes along with them. It runs away only if they are pushed against each other, across the noodle.
 
-The best condition number is $1$. Then all directions are stretched alike, and round dough stays round. If the columns are dependent, the noodle has no width at all and nobody can go back. That was the cat who never left the basket. The determinant is a poor warning, by the way. Here it is $0.001$. Multiply both equations by a thousand, and it is $1000$, but the lines still cross where they crossed before. In a ratio such a factor cancels.
+The best condition number is $1$. Then all directions are stretched alike, and round dough stays round. If the columns are dependent, the noodle has no width at all and nobody can go back. That was the cat who never left the basket. One might think of the determinant from Chapter 7 as a warning, because here it is only $0.001$. But multiply both equations by a thousand, and the determinant is $1{,}000$, while the lines still cross where they crossed before and the danger is the same. In the ratio $\kappa$ such a factor cancels.
 
-As a rule of thumb, count the zeros. A condition number of $1000$ can cost three figures, one of $4002$ between three and four. The letter had four figures to begin with. After that there is nothing left, and Oliver was standing in it with his spade.
+As a rule of thumb, count the zeros. A condition number of $1{,}000$ can cost three figures, and one of $4{,}002$ between three and four. The letter had only four figures to begin with. So hardly one figure of the place could be trusted, and that is why Oliver's hole was empty.
 
 ## The question or the method?
 
@@ -76,11 +80,11 @@ Tables with many rows have a largest and a smallest stretch too, and so least sq
 
 $$\kappa(A^{\mathsf T}A)=\kappa(A)^2$$
 
-A condition number of $1000$ becomes a million, and six figures are in danger where it was three. For this reason Henry's machine put out its tongue at $A^{\mathsf T}A$. The way of $A=QR$ works with the columns themselves and does not make this square.
+A condition number of $1{,}000$ becomes a million, and six figures are in danger where it was three. For this reason Henry's machine put out its tongue at $A^{\mathsf T}A$. The way of $A=QR$ works with the columns themselves and does not make this square. A computer keeps about sixteen figures. If the condition number is a hundred million, $QR$ can lose eight of them, and the normal equations can lose them all.
 
 ![Figure 4. A computer keeps about sixteen figures. The orange ones can be lost.](figs/04-en.svg)
 
-Oliver asked at once for the letter to be solved by $QR$. But there was nothing wrong with the way they had solved it. If the friend does not know at which half of the window he stood, the most careful sum in the world gives only a careful wrong place. Two things must be kept apart:
+Oliver asked at once for the letter to be solved by $QR$. But there was nothing wrong with the way they had solved it. If the friend does not know at which half of the window he stood, the most careful sum in the world cannot repair that. Two things must be kept apart:
 
 | | The question | The method |
 |---|---|---|
@@ -93,18 +97,18 @@ Oliver asked at once for the letter to be solved by $QR$. But there was nothing 
 
 By noon there was a second hole, at the place $(0,2)$, as empty as the first. How does one cure such a problem?
 
-Sometimes the cure is cheap. If $x$ is written in kilometres and $y$ in millimetres, one column is a million times longer than the other, and $\kappa$ is at least a million, however well the lines cross. Then it is enough to choose better units. But in the letter both were kilometres already. More decimal places in the sum do not help either, and more looks from the same kitchen help very little. One must look from somewhere else.
+Sometimes the cure is cheap. If $x$ is written in kilometres and $y$ in millimetres, one column is a million times longer than the other. The columns are what $A$ makes of the arrows $(1,0)$ and $(0,1)$, which both have the length $1$. So one direction is stretched a million times as much as another, and $\kappa$ is at least a million, however well the lines cross. Then it is enough to choose better units. But in the letter both were kilometres already. More decimal places in the sum do not help either, and more looks from the same kitchen help very little. One must look from somewhere else.
 
 Alice went to the mill, because it lies to the side. The miller's wife remembered the day well. She had been hanging out her washing, and from there the pole had stood exactly in front of the church tower. The mill and the tower were on the map, and the line through them was $-x+y=1$. It crosses the other two at nearly a right angle.
 
-![Figure 5. The third line comes from the side. All three meet between Oliver's two holes.](figs/05-en.svg)
+![Figure 5. The third line comes from the side. It crosses the other two halfway between Oliver's two holes.](figs/05-en.svg)
 
 Now there were three equations for two unknowns, and no place that obeys them all. Nobody was afraid of that any more. They took the least squares solution, and to be safe they took it twice, for both pages of the letter.
 
 | Last number of the letter | From two lines | From all three lines |
 |---|---:|---:|
-| 2.001 | $(1,\ 1)$ | $(0.4999,\ 1.4999)$ |
-| 2.002 | $(0,\ 2)$ | $(0.5001,\ 1.5001)$ |
+| 2.001 | $(1,\ 1)$ | $(0.49988,\ 1.49987)$ |
+| 2.002 | $(0,\ 2)$ | $(0.50012,\ 1.50013)$ |
 
 The new table has the condition number $1.4$. The other half of the window, which had moved the cake by $1.4$ kilometres, now moved it by $35$ centimetres, and that is less than the width of a hole. For the place $(0.5,\ 1.5)$ the last number of the letter should have been $2.0015$. With three decimal places the friend could not have written it, on whichever page.
 
@@ -138,7 +142,7 @@ A captain does the same when he takes his bearings from two lighthouses in diffe
 
 | When two lines run almost the same,
 | A hair's breadth spoils the place they name.
-| Divide the greatest stretch by least
+| Divide the great stretch by the least
 | To see how much a slip's increased.
 | The square of that is what you pay
 | When $A$ transposed comes in the way.
@@ -170,7 +174,7 @@ The fraction $\lVert A\mathbf x\rVert/\lVert\mathbf x\rVert$ says how many times
 | Ill-conditioned | Two looks from one house | Know when a small error is dangerous |
 | Small residual | Five places, six kilometres long, that all fit | Not take a good fit for the truth |
 | $\sigma_{\max}$ and $\sigma_{\min}$ | The length and the width of the noodle | See what a matrix does to directions |
-| $\kappa(A)$ | Long stretch divided by short stretch | Know how many figures can be lost |
+| $\kappa(A)$ | The largest stretch divided by the smallest | Know how many figures can be lost |
 | $\kappa(A^{\mathsf T}A)=\kappa(A)^2$ | Dough that is rolled twice | Choose $QR$ and not $A^{\mathsf T}A$ |
 | Conditioning and stability | The letter, and the machine with its tongue | Find out whether to measure or to calculate better |
 | The cure | The washing line beside the mill | Look from another side |
