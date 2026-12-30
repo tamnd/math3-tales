@@ -87,7 +87,7 @@ The valley and the snow get in each coat exactly what the table allows. The mead
 
 ## Can endless coats make an edge?
 
-Each coat is without an edge, and so is each pile of finitely many coats. But the full picture needs endless coats, and with endless many things one should be careful. How do we know that they do not climb on each other and make an edge in the end?
+Each coat is without an edge, and so is each pile of finitely many coats. But the full picture needs infinitely many coats, and with infinitely many things one should be careful. How do we know that they do not climb on each other and make an edge in the end?
 
 It is the thinness that decides. All coats together have the thickness
 

@@ -82,7 +82,7 @@ Bốn câu đầu làm nhanh thôi. Câu 5 và câu 8 trông dễ mà nên nhìn
 **Lời giải.**
 
 1. Chỗ $2$ cách hai phần $1$ và $2$, nên sắc độ là $\frac1{1+2}=\frac13$. Màu xám chính giữa nằm ở chỗ hai khoảng cách bằng nhau, tức là $2{,}5$.
-2. Sau $10$ lượt, hai số hơn kém nhau $\frac1{1024}$, còn sau $9$ lượt vẫn là $\frac1{512}$. Đến lúc ấy đã vẽ $1+2+4+\dots+512=1023$ đường viền.
+2. Sau $10$ lượt, hai số hơn kém nhau $\frac1{1024}$, còn sau $9$ lượt vẫn là $\frac1{512}$. Mười lượt vẽ tất cả $1+2+4+\dots+512=1023$ đường viền.
 3. Chỗ $2{,}5$ nằm trên đường viền có $1+2r=2{,}5$, nên sắc độ là $\frac34$. Chỗ $0{,}5$ nằm trong mọi tờ, kể cả tờ mang số $0$, nên sắc độ là $0$. Chỗ $3{,}5$ không nằm trong tờ nào, vì đường viền cuối cùng ở $3$, nên sắc độ là $1$.
 4. Các lớp dày $\frac13$, $\frac29$ và $\frac4{27}$, cộng lại là $\frac{19}{27}$. Vậy còn thiếu $\frac8{27}$, và đó là $\left(\frac23\right)^3$.
 5. Không. Trong khoảng nào quanh $0$, dù nhỏ đến đâu, cũng có chỗ đen và chỗ trắng, mà không sắc độ nào gần được cả hai. Định lý Tietze đòi một tập đóng, còn phần đã tô thì không đóng, vì phần ấy đến gần $0$ bao nhiêu cũng được mà không chứa $0$.

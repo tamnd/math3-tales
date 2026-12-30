@@ -82,7 +82,7 @@ The first four are quick. Puzzles 5 and 8 look easy and want a second look.
 **Answers.**
 
 1. The distances of the place $2$ are $1$ and $2$, so the shade is $\frac1{1+2}=\frac13$. The middle grey is where both distances are equal, at $2.5$.
-2. After $10$ rounds the difference is $\frac1{1024}$, and after $9$ rounds it was still $\frac1{512}$. By then $1+2+4+\dots+512=1023$ outlines have been drawn.
+2. After $10$ rounds the difference is $\frac1{1024}$, and after $9$ rounds it was still $\frac1{512}$. The ten rounds have drawn $1+2+4+\dots+512=1023$ outlines.
 3. The place $2.5$ lies on the outline with $1+2r=2.5$, so its shade is $\frac34$. The place $0.5$ lies on all sheets, even on the one with the number $0$, so its shade is $0$. The place $3.5$ lies on none, since the last outline is at $3$, so its shade is $1$.
 4. The coats are $\frac13$, $\frac29$ and $\frac4{27}$ thick, together $\frac{19}{27}$. So $\frac8{27}$ is missing, and that is $\left(\frac23\right)^3$.
 5. No. In each room round $0$, however small, there are black places and white ones, and no shade is near to both. Tietze's theorem asks for a closed set, and the painted part is not closed, because it comes arbitrarily near to $0$ and does not contain it.
