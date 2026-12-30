@@ -1,72 +1,157 @@
-"""The pictures of N1 9.3: the water that climbs as fast as it is high, two bands over the digits, and forty loaves."""
-from math import exp, log
+"""The six pictures of tale 9.3. The numbers come from sums.py."""
+import os
+import sys
+from math import e, log10, sin, sqrt
 
-from kit import BLUE, INK, RED, SOFT, WOOD, cat, line, person, save, text
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), *['..'] * 4, 'figs'))
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import HIGH, LOW, SUM, band, promise, root
 
-PAPER, BAND = '#fffdf6', '#f3dcae'
+TEXT = {
+    'en': dict(zeros='zeros of the mistake after the point', steps='steps', alice='Alice, one line for each step', oliver='Oliver, one part for each step', goal='enough for ten digits',
+               title1='The number of zeros of the mistake after 1 to 14 steps, for the two ways', safe='Ten digits are safe', open='no digit is safe', truth='e is somewhere here', small='smallest', large='largest', space='0.000000000055',
+               title2='Two pairs of ends on a line. The first pair has ten equal digits after the point, the second has none', root='root curve', nail='nail', title3='The root of 1 plus x from minus 1 to 3 with the copies T1 and T2',
+               wave='wave', copy='copy', bandw='band', title4='The copy of the wave from minus 3 to 3 with its band, and the wave inside', side='1.0488 m', lock='LOCK TWO', title5='A square brass plate with the number e in ten digits after the point',
+               road=[('A number', ('is the height of a', 'curve at some place')), ('A near nail', ('where all numbers', 'are known')), ('The promise', ('a cap says how many', 'pieces are needed')),
+                     ('Digits', ('add the rounding,', 'compare both ends')), ('Side', ('the sign says: too', 'small or too large')), ('Stretch', ('one promise for all', 'places: a band'))],
+               title6='A number becomes a height, a near nail gives a copy, and the promise has three uses'),
+    'vi': dict(zeros='số chữ số 0 của phần sai sau dấu phẩy', steps='số bước', alice='Alice, mỗi bước một dòng', oliver='Oliver, mỗi bước một phần', goal='đủ cho mười chữ số',
+               title1='Số chữ số 0 của phần sai sau 1 đến 14 bước, theo hai cách', safe='Mười chữ số chắc chắn', open='không chữ số nào chắc chắn', truth='e nằm đâu đó ở đây', small='nhỏ nhất', large='lớn nhất', space='0,000000000055',
+               title2='Hai cặp đầu mút. Cặp trên giống nhau mười chữ số sau dấu phẩy, cặp dưới không giống chữ số nào', root='đường căn', nail='đinh', title3='Căn bậc hai của 1 cộng x từ âm 1 đến 3 cùng hai bản chép T1 và T2',
+               wave='con sóng', copy='bản chép', bandw='dải', title4='Bản chép của con sóng từ âm 3 đến 3 với dải bao quanh, con sóng nằm bên trong', side='1,0488 m', lock='ÂU THỨ HAI', title5='Tấm biển đồng hình vuông khắc số e với mười chữ số sau dấu phẩy',
+               road=[('Một con số', ('là độ cao của một', 'đường cong ở một chỗ')), ('Cây đinh gần', ('nơi đã biết', 'mọi con số')), ('Lời hứa', ('cái trần cho biết cần', 'bao nhiêu mảnh')),
+                     ('Chữ số', ('cộng phần làm tròn,', 'so hai đầu')), ('Phía sai', ('dấu cho biết bản chép', 'thừa hay thiếu')), ('Cả quãng', ('một lời hứa cho mọi', 'chỗ: một cái dải'))],
+               title6='Con số thành một độ cao, cây đinh gần cho bản chép, và lời hứa có ba cách dùng'),
+}
 
 
-def curve(pts, c=BLUE, w=2.4, extra=''):
-    return f'<path d="M{" L".join(f"{x:.1f} {y:.1f}" for x, y in pts)}" fill="none" stroke="{c}" stroke-width="{w}" stroke-linecap="round" stroke-linejoin="round" {extra}/>'
+def graph(p, f, a, b, low, high, steps=400):
+    """The points of the graph of f from a to b that lie between low and high."""
+    xs = [a + (b - a) * i / steps for i in range(steps + 1)]
+    return [p(x, f(x)) for x in xs if low <= f(x) <= high]
 
 
-def baker(x, y, s=1.0, look=1, arm=None):       # a big man with white eyebrows and a white cap
-    b = person(('magnus', dict(coat='#dfe5e8', hair='#ffffff', legs='#6b6a63')), x, y, s, look, arm)
-    return b+f'<g transform="translate({x} {y}) scale({s*look} {s})"><path d="M-17 -156 C-30 -176 -14 -186 -4 -180 C4 -190 22 -184 18 -172 C22 -164 16 -158 15 -154 Z" fill="#fff" stroke="{INK}" stroke-width="1.6"/><path d="M0 -151 l7 -2 M9 -153 l7 2" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/></g>'
+def boxes(s, items, joins, w=196, h=88):
+    """Boxes with a title and two lines at the places of items, and an arrow for each pair in joins."""
+    for x, y, title, lines in items:
+        s.rect(x, y, w, h, SAND, INK, r=9)
+        s.text(x + w / 2, y + 27, title, bold=True)
+        for i, line in enumerate(lines):
+            s.text(x + w / 2, y + 49 + 20 * i, line, size=14)
+    for i, j in joins:
+        (x, y), (u, v) = items[i][:2], items[j][:2]
+        if y == v:
+            s.arrow(x + w + 4, y + h / 2, u - 4, v + h / 2, INK, 2)
+        else:
+            s.arrow(x + w / 2, y + h + 4, u + w / 2, v - 4, INK, 2)
 
 
-def loaf(x, y, s=1.0):
-    return f'<g transform="translate({x} {y}) scale({s})"><path d="M-22 0 C-28 -20 -10 -24 0 -24 C10 -24 28 -20 22 0 Z" fill="#c98a45" stroke="{INK}" stroke-width="1.6"/><path d="M-10 -19 l5 9 M0 -20 l5 9 M10 -19 l4 8" stroke="#f0d3a4" stroke-width="2.4" stroke-linecap="round"/></g>'
+def digits(units):
+    """2718281828437 is 2.718281828437."""
+    return f'{units // 10**12}.{units % 10**12:012d}'
 
 
-def candle(x, y, h, s=1.0, burning=True):
-    f = f'<path d="M0 {-h-22} C9 {-h-10} 7 {-h-3} 0 {-h-3} C-7 {-h-3} -9 {-h-10} 0 {-h-22} Z" fill="#f0a63a" stroke="{INK}" stroke-width="1.2"/>' if burning else ''
-    return f'<g transform="translate({x} {y}) scale({s})"><path d="M-26 -5 H26 L18 3 H-18 Z" fill="#8fb0c4" stroke="{INK}" stroke-width="1.6"/><rect x="-8" y="{-h}" width="16" height="{h-4}" fill="#fbf3dc" stroke="{INK}" stroke-width="1.5"/>{f}</g>'
+def draw(lang, t, num):
+    point = lambda words: words.replace('.', ',') if lang == 'vi' else words
+
+    # 1. zeros after the point
+    s = Sheet(700, 350)
+    x0, y0, a, b = 60, 295, 42, 21
+    p = lambda x, y: (x0 + a * x, y0 - b * y)
+    for k in range(0, 13, 2):
+        s.line(*p(0, k), *p(14, k), PALE, 1)
+        s.text(x0 - 10, p(0, k)[1] + 5, num(k), GREY, at='end', size=14)
+    for k in range(2, 15, 2):
+        s.text(p(k, 0)[0], y0 + 20, num(k), GREY, size=14)
+    s.arrow(x0, y0, p(14, 0)[0] + 24, y0, GREY, 1.5, head=8)
+    s.arrow(x0, y0, x0, p(0, 12.6)[1], GREY, 1.5, head=8)
+    s.text(x0 - 40, 18, t['zeros'], at='start', size=15)
+    s.text(p(7, 0)[0], y0 + 44, t['steps'], size=15)
+    s.line(*p(0, 10), *p(14, 10), ORANGE, 1.5, '6 5')
+    s.text(p(.4, 10)[0], p(0, 10)[1] - 8, t['goal'], at='start', size=15)
+    zeros = lambda v: max(0, int(-log10(v)))
+    mine = [(n, zeros(promise(n))) for n in range(1, 15)]
+    his = [(n, zeros(e / 2 / n)) for n in range(1, 15)]
+    for x, y in his:
+        s.dot(*p(x, y), INK, 5)
+    for x, y in mine:
+        s.dot(*p(x, y), BLUE, 6)
+    s.text(p(9.3, 6)[0] + 8, p(0, 6)[1] + 26, t['alice'], at='start')
+    s.text(p(13.4, 1)[0], p(0, 1)[1] - 4, t['oliver'], at='end')
+    s.save('01', lang, t['title1'])
+
+    # 2. both ends
+    s = Sheet(700, 330)
+    s.text(350, 26, t['safe'], bold=True)
+    low, high = point(digits(LOW)), point(digits(HIGH))
+    for x, words, name in ((175, low, t['small']), (525, high, t['large'])):
+        s.rect(x - 135, 42, 270, 38, SAND, r=6)
+        # ten digits after the point are 12 signs. Each sign has a place of its own.
+        for i, c in enumerate(words):
+            s.text(x - 111 + 17 * i, 68, c, ORANGE if i > 11 else INK, size=20, bold=i < 12)
+        s.text(x, 150, name, size=15)
+    s.line(175, 118, 525, 118, BLUE, 5)
+    for x in (175, 525):
+        s.line(x, 104, x, 132, INK, 2)
+    place = 175 + 350 * (e * 10**12 - LOW) / (HIGH - LOW)
+    s.dot(place, 118, ORANGE, 6)
+    s.text(place + 6, 143, t['truth'], size=15)
+    s.line(30, 182, 670, 182, PALE, 2)
+    s.text(350, 216, t['open'], bold=True)
+    for x, v in ((175, 1.9999), (525, 2.0001)):
+        s.rect(x - 70, 230, 140, 38, SAND, r=6)
+        s.text(x, 256, num(v, 4), ORANGE, size=20)
+        s.line(x, 284, x, 312, INK, 2)
+    s.line(175, 298, 525, 298, BLUE, 5)
+    s.save('02', lang, t['title2'])
+
+    # 3. the root
+    s = Sheet(700, 330)
+    p = s.plane(200, 270, 125, xs=(-1, 3), ys=(0, 2), unit_y=100, num=num, names=('x', ''))
+    s.curve(graph(p, lambda x: sqrt(1 + x), -1, 3, -1, 3, 1200), '#c4c4c4', 9)
+    s.curve(graph(p, lambda x: root(1, x), -1, 2.6, -.2, 2.3), INK, 2)
+    s.curve(graph(p, lambda x: root(2, x), -1, 3, -.2, 2.3), BLUE, 2.5)
+    s.dot(*p(0, 1), ORANGE, 6)
+    s.text(p(0, 1)[0] - 12, p(0, 1)[1] - 14, t['nail'], at='end', size=15)
+    s.text(p(3, 2)[0] + 10, p(3, 2)[1] + 5, t['root'], at='start')
+    s.text(p(3, 1.375)[0] + 10, p(3, 1.375)[1] + 5, 'T₂', at='start', bold=True)
+    s.text(p(2.6, 2.3)[0] + 10, p(2.6, 2.3)[1] + 6, 'T₁', at='start', bold=True)
+    s.line(*p(.1, 0), *p(.1, 1.05), ORANGE, 2, '4 4')
+    s.text(p(.1, 0)[0] + 4, p(0, 0)[1] - 10, num(.1), at='start', size=15)
+    s.save('03', lang, t['title3'])
+
+    # 4. the band
+    s = Sheet(700, 370)
+    p = s.plane(340, 185, 98, xs=(-3, 3), ys=(-2, 2), unit_y=66, num=num, names=('x', ''))
+    xs = [i / 50 for i in range(-127, 128)]
+    top = [p(x, band(x)[0] + band(x)[1]) for x in xs]
+    low = [p(x, band(x)[0] - band(x)[1]) for x in xs]
+    s.poly(top + low[::-1], BLUE, opacity=.2)
+    s.curve([p(x, band(x)[0]) for x in xs], BLUE, 2.5)
+    s.curve([p(i / 50, sin(i / 50)) for i in range(-145, 146)], INK, 2.2)
+    s.dot(*p(0, 0), ORANGE, 6)
+    s.text(p(1.57, 1)[0], p(0, 1.2)[1], t['wave'])
+    s.text(p(2.54, band(2.54)[0])[0] + 8, p(2.54, -.62)[1], t['copy'], at='start')
+    s.text(p(2.54, 0)[0] - 4, p(0, .85)[1], t['bandw'], at='start')
+    s.save('04', lang, t['title4'])
+
+    # 5. the plate
+    s = Sheet(700, 270)
+    s.rect(245, 20, 210, 210, '#ead9ad', '#a58a3f', 3, 6)
+    for x in (260, 440):
+        for y in (35, 215):
+            s.dot(x, y, '#a58a3f', 4)
+    s.text(350, 90, t['lock'], size=18, bold=True)
+    s.text(350, 145, point(str(SUM)[0] + '.' + str(SUM)[1:11]), size=27, bold=True)
+    s.size(245, 246, 455, 246, '')
+    s.text(470, 251, t['side'], at='start')
+    s.save('05', lang, t['title5'])
+
+    # 6. the road
+    s = Sheet(700, 260)
+    r = t['road']
+    boxes(s, [(12 + 240 * (i % 3), 12 + 146 * (i // 3), *r[i]) for i in range(6)], [(0, 1), (1, 2), (2, 3), (2, 4), (2, 5)])
+    s.save('06', lang, t['title6'])
 
 
-if __name__ == '__main__':
-    # 1: as fast as it is high
-    W, H = 640, 340
-    X, Y = (lambda x: 96+430*x), (lambda y: 296-92*y)
-    b = [line(X(-.1), Y(0), X(1.12), Y(0), SOFT, 1.8), curve([(X(x/100), Y(exp(x/100))) for x in range(0, 107)], BLUE, 5)]
-    for x, s in ((0, '1'), (log(2), '2'), (1, '?')):
-        h, d = exp(x), .135 if x else .16
-        b += [line(X(x), Y(0), X(x), Y(h), BLUE, 7, 'opacity="0.45"'), text(X(x)-16, Y(h/2)+8, s, 26, BLUE, 'end')]
-        b += [line(X(x-(d if x else 0)), Y(h-(d*h if x else 0)), X(x+d), Y(h+d*h), RED, 3.6), f'<circle cx="{X(x)}" cy="{Y(h):.1f}" r="6.5" fill="{INK}" stroke="#fff" stroke-width="1.5"/>']
-    b += [text(X(.16)+12, Y(1.16)+22, '1', 26, RED, 'start'), text(X(log(2)+.135)+12, Y(2.27)+22, '2', 26, RED, 'start'), text(X(1.05)+20, Y(2.72)+30, '?', 26, RED, 'start')]
-    b += [text(X(0), Y(0)+30, '0', 20), text(X(1), Y(0)+30, '1', 20)]
-    save('1-water.svg', W, H, b, 'A blue curve rises over one hour. At the start it is 1 high, and a red ruler on it has the slope 1. Later it is 2 high, and the ruler there has the slope 2. At the end of the hour both numbers are a question mark')
-
-    # 2: where can the number be? fields for the tenth digit
-    W, H = 640, 330
-    X, w = (lambda e: 20+25*(e-74)), 25
-    b = [text(20, 34, '2.71828182..', 20, INK, 'start')]
-    for e in range(74, 98):
-        b += [f'<rect x="{X(e)}" y="50" width="{w}" height="46" fill="{"#dbe7f0" if e == 84 else "#fff"}" stroke="{INK}" stroke-width="1"/>']
-        b += [text(X(e)+w/2, 116, str(e), 15, INK)] if e % 2 == 0 else []
-    b += [f'<rect x="{X(75)}" y="60" width="{X(97.35)-X(75)}" height="26" fill="{BAND}" stroke="#8a6510" stroke-width="1.6" opacity="0.85"/>', line(X(86), 54, X(86), 92, RED, 4)]
-    Z = lambda t: 32+576*t
-    b += [line(X(84), 120, Z(0), 206, SOFT, 1.8), line(X(85), 120, Z(1), 206, SOFT, 1.8), f'<rect x="{Z(0)}" y="206" width="576" height="62" fill="#dbe7f0" stroke="{INK}" stroke-width="1.4"/>']
-    b += [f'<rect x="{Z(.457):.1f}" y="218" width="{576*.367:.1f}" height="38" fill="{BAND}" stroke="#8a6510" stroke-width="1.6"/>', line(Z(.468), 211, Z(.468), 263, RED, 4)]
-    b += [text(Z(0), 296, '84000', 18, INK), text(Z(1)-4, 296, '85000', 18, INK), text(Z(.457)-6, 296, '84457', 18, '#8a6510'), text(Z(.824)+6, 296, '84824', 18, '#8a6510')]
-    save('2-fields.svg', W, H, b, 'A row of fields for the ninth and tenth digit, from 74 to 97. A wide yellow band covers all of them but one. Below, the field 84 is enlarged, and a narrow band lies completely inside it, from 84457 to 84824')
-
-    # 3: forty loaves
-    W, H = 640, 360
-    b = [f'<rect width="{W}" height="{H}" fill="#4d4652"/>', '<path d="M430 150 L430 262 L640 350 H60 L150 232 Z" fill="#e58a45" opacity="0.55"/>']
-    b += [f'<path d="M424 346 V84 Q530 20 640 84 V346 Z" fill="#a8674a" stroke="{INK}" stroke-width="2"/>']+[line(430, y, 636, y, '#8d533b', 1.6) for y in (110, 296, 322)]
-    b += [f'<path d="M460 262 V168 Q532 112 606 168 V262 Z" fill="#ffc766" stroke="{INK}" stroke-width="3"/>', '<path d="M476 262 q8 -44 22 -18 q8 -50 24 -8 q14 -52 28 0 q12 -36 24 -4 q10 -18 16 30 Z" fill="#e2572b"/>']
-    b += [loaf(x, 262, .72) for x in (494, 532, 572)]
-    b += [f'<rect x="84" y="250" width="216" height="11" fill="{WOOD}" stroke="{INK}" stroke-width="1.6"/>']+[line(x, 261, x, 344, INK, 5) for x in (100, 284)]
-    b += [f'<path d="M140 249 L156 178 H238 L254 249 Z" fill="{PAPER}" stroke="{INK}" stroke-width="1.6"/>']+[line(166-1.6*k, 190+9*k, 228+1.6*k, 190+9*k, INK, 1.8, 'stroke-dasharray="5 4"') for k in range(5)]+[line(156, 236, 240, 236, RED, 2.6)]
-    b += [person('oliver', 56, 344, 1.12, 1, 22), person('alice', 322, 344, 1.08, -1, 26), baker(410, 344, .98, -1, 34), loaf(362, 204, .9), cat(200, 344, .8, INK, 1), candle(112, 247, 9, .8, False)]
-    b += [line(10, 346, 630, 346, INK, 2)]
-    save('3-oven.svg', W, H, b, 'A dark bakery. The door of the oven is open, and red light falls on a table where Oliver and Alice add up a long column. The baker stands beside the oven and looks at one single loaf for a long time. The candle is burnt down')
-
-    # the play on paper
-    W, H = 620, 220
-    b = [f'<rect x="172" y="172" width="284" height="10" fill="{WOOD}" stroke="{INK}" stroke-width="1.6"/>']+[line(x, 182, x, 206, INK, 5) for x in (190, 438)]
-    b += [f'<rect x="214" y="18" width="150" height="152" fill="{PAPER}" stroke="{INK}" stroke-width="1.8"/>']
-    b += [text(230, 44+21*k, s, 17, INK, 'start', 'font-family="monospace"') for k, s in enumerate(('1.0000', '1.0000', '0.5000', '0.1667', '0.0417', '0.0083'))]+[line(228, 157, 300, 157, RED, 2.6), text(338, 150, '?', 30, RED)]
-    b += [candle(408, 170, 52, 1.1), person('oliver', 118, 206, 1.1, 1, 24), person('alice', 514, 206, 1.1, -1, 30), cat(578, 206, .8, INK, -1), line(14, 207, 606, 207, SOFT, 2)]
-    save('play-still.svg', W, H, b, 'Oliver and Alice at a table with a burning candle. On the sheet stand six numbers with four digits each, one below the other, and a question mark')
+both(draw, TEXT)

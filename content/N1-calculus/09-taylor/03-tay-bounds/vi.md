@@ -1,253 +1,190 @@
 ---
 title: Mười chữ số dưới ánh đèn
+form: 2
+quote: "Tôi mới khắc nhầm số bảy đúng một lần. Nó vẫn còn đấy, và người ta kéo nhau đến xem."
+by: "Bác thợ khắc, nói về một tấm bia"
 ---
 
-::: sofar
-**Chuyện đã qua.** Người sao chép Quilsev đã ký rằng con đường sai nhiều nhất một xăng-ti-mét, và bây giờ có hẳn một tờ danh sách ghi mỗi cái cọc phải dài bao nhiêu. Trưa thứ Bảy chị bưu tá từ trên núi xuống. Nhưng tuần trước lạnh quá, ông thợ bánh đã đem sáu mươi cái cọc ra đốt lò, mà túi tiền của hai đứa thì rỗng không.
+Đơn hàng viết bằng tay trái, vì tay phải người viết còn đang giữ cánh cửa âu. *Cần con số của âu thứ hai để khắc biển đồng. Mười chữ số sau dấu phẩy. Biển vuông, 1,1 mét vuông, tôi chỉ có ngần ấy đồng. Nửa đêm thợ khắc bắt tay vào việc, mà đã khắc thì không tẩy được. Kolumm.*
+
+Tờ giấy nhét qua khe cửa lúc chín giờ tối. Con số của âu thứ hai là $e$, khoảng $2{,}718$. Ở Chương 3 ta đã gặp nó trong nước của cái âu ấy: khi $n$ tăng, $(1+\frac1n)^n$ dừng dần ở đó. Người sao chép còn dầu thắp thêm một giờ, một cây bút chì, cùng Alice và Oliver vừa lỡ chuyến tàu điện cuối.
+
+Chưa ai từng thấy con số này cho tới hết. Làm sao lấy được mười chữ số của nó, và chắc chắn đến cả chữ số thứ mười?
+
+## Tám trăm năm hay mười ba dòng
+
+Oliver biết cách làm ở Chương 3 và bắt tay vào luôn. Cậu lấy $n=13$, nhân một hồi thì được $2{,}62$. Với $n=100$, sai số khoảng $0{,}014$, với $n=1000$ khoảng $0{,}0014$. Muốn thêm một chữ số thì số bước phải gấp mười. Để chắc mười chữ số sau dấu phẩy, cậu cần chừng $27$ tỉ bước, mà mỗi giây một bước thì mất hơn $800$ năm. Bác thợ khắc không đợi lâu đến thế.
+
+Alice thì tìm một đường cong có độ cao đúng bằng $e$ ở một chỗ nào đó. Chiếc loa kèn trong truyện đầu là $e^x$, và ở miệng loa, tại $x=1$, nó bằng $e$. Chiếc loa lại có một cây đinh mà ở đó chẳng phải tính gì: tại $x=0$, độ cao và mọi đạo hàm đều bằng $1$. Vậy bản chép $T_n$ của chiếc loa, đọc ở miệng loa, chỉ là một tổng các phân số:
+
+$$e\approx1+1+\frac1{2!}+\frac1{3!}+\frac1{4!}+\cdots+\frac1{n!}.$$
+
+Nhưng dừng ở đâu? Ai cứ tính cho tới khi các chữ số trông có vẻ đứng yên thì chỉ biết trông vào may rủi. Lời hứa trong truyện trước cho biết điều đó từ khi chưa tính. Phần sai là mảnh kế tiếp, $\frac1{(n+1)!}$, nhân với một giá trị mà chiếc loa có trên quãng từ cây đinh ra miệng. Trên quãng ấy chiếc loa nằm giữa $1$ và $e$, mà Chương 3 đã chỉ ra $e$ nhỏ hơn $3$. Vậy
+
+$$\frac1{(n+1)!}<e-T_n(1)<\frac3{(n+1)!}.$$
+
+| Mảnh cuối cùng | Phần sai nhỏ hơn |
+|---|---:|
+| $\frac1{5!}$ | 0,0042 |
+| $\frac1{8!}$ | 0,0000083 |
+| $\frac1{10!}$ | 0,000000075 |
+| $\frac1{12!}$ | 0,00000000048 |
+| $\frac1{13!}$ | 0,000000000034 |
+
+Ở hàng cuối, mười chữ số đầu sau dấu phẩy đều là $0$. Thế là Alice chọn dừng ở mảnh có $13!$, trong khi cô chưa làm phép chia nào. Tất cả là mười bốn số.
+
+![Hình 1. Phần sai có bao nhiêu chữ số 0 sau dấu phẩy. Với cách của Alice, thêm một dòng là phần sai nhỏ hẳn đi. Với cách của Oliver, muốn thêm một chữ số 0 phải làm gấp mười lần số bước.](figs/01-vi.svg)
+
+## Cột số
+
+Việc tính lại ngắn. Không ai phải chia cho $13!$ cả, vì mỗi mảnh chính là mảnh đứng trước đem chia cho số kế tiếp. Alice giữ mười hai chữ số sau dấu phẩy.
+
+| Mảnh | Cách làm | Giá trị |
+|---|---|---:|
+| $1$ và $1$ | có sẵn | 2,000000000000 |
+| $1/2!$ | chia cho 2 | 0,500000000000 |
+| $1/3!$ | chia cho 3 | 0,166666666667 |
+| $1/4!$ | chia cho 4 | 0,041666666667 |
+| $1/5!$ | chia cho 5 | 0,008333333333 |
+| $1/6!$ | chia cho 6 | 0,001388888889 |
+| $1/7!$ | chia cho 7 | 0,000198412698 |
+| $1/8!$ | chia cho 8 | 0,000024801587 |
+| $1/9!$ | chia cho 9 | 0,000002755732 |
+| $1/10!$ | chia cho 10 | 0,000000275573 |
+| $1/11!$ | chia cho 11 | 0,000000025052 |
+| $1/12!$ | chia cho 12 | 0,000000002088 |
+| $1/13!$ | chia cho 13 | 0,000000000161 |
+| Tổng | | 2,718281828447 |
+
+::: {.verse}
+**Cột số**
+
+| Chia hai rồi lại chia ba,
+| Chia tư, chia nữa, mảnh ra vụn dần.
+| Mười ba, nhỏ quá, thôi cần,
+| Gạch ngang, ghi rõ sai ngần ấy thôi.
+|
+| Phần dư nhỏ, chẳng nhờ trời,
+| Nhỏ vì phải nhỏ, có lời ký đây.
 :::
 
-Đến tối thứ Ba thì cả thị trấn đã góp hết những gì có thể góp. Mười một cán chổi, một thanh treo rèm và một cái cào gãy hết răng đứng dựa vào tường tiệm bánh, trông như một ban hát đứng lộn chỗ.
+Oliver định cầm giấy chạy đi ngay. Cậu bảo phần sai nhỏ hơn $0{,}000000000034$, vậy mười chữ số đầu là đúng.
 
-"Mười ba," Oliver nói. "Gần sáu mươi. Thiếu nhiều nhất bốn mươi bảy."
+Giáo sư Abel đến đón hai bạn, và nãy giờ ông vẫn đứng sau lưng họ xem. Ông thấy có hai chỗ chưa ổn. Chỗ thứ nhất là cây bút chì. Công thức hứa về các mảnh đúng, còn Alice thì cộng các mảnh đã làm tròn. Từ $\frac1{3!}$ trở xuống có mười một dòng, mỗi dòng sai chưa tới một đơn vị ở chữ số thứ mười hai. (Trong đó đã kể cả phần sai nhỏ mà dòng ấy nhận từ dòng trên.) Cộng lại thì chưa tới mười một đơn vị, xét kỹ hơn thì chưa tới mười, tức là $0{,}00000000001$. Phần này cũng phải ghi vào lời hứa.
 
-Không ai cười. Ông thợ bánh nhào mãi một khối bột đã cả tiếng đồng hồ.
+## Khi nào một chữ số là chắc chắn?
 
-Chín giờ, xe trượt chở thư lên đến nơi, và trong bao có một lá thư. Ngoài phong bì đề *Gửi cậu bé đã làm ra cái nắp*.
+Chỗ thứ hai đáng ngại hơn. Giáo sư viết ra $1{,}9999$ và $2{,}0001$. Hai số rất gần nhau mà không có chữ số nào giống nhau. Nếu ta chỉ biết một số nằm giữa hai số này thì đến chữ số đầu là $1$ hay $2$ ta cũng không biết. Vậy sai số nhỏ chưa đủ để một chữ số là chắc chắn.
 
-*Nghe nói các cháu cần cọc. Tôi có sáu mươi cái, mỗi cái ba mét rưỡi, và tôi không lấy tiền. Nhưng có lần, bên cái ống thuỷ tinh, có người bảo tôi rằng con số của tôi là 2,718 và cứ thế, và từ hôm ấy tôi ngủ không ngon. "Và cứ thế" không phải là con số. Hãy viết cho tôi mười chữ số sau dấu phẩy, viết bằng mực. Thứ Năm cọc sẽ lên. Kolumm, người coi âu. Xe thư xuống lúc sáu giờ sáng.*
+Thế thì khi nào mới chắc? Ta viết ra cả hai đầu, tức số nhỏ nhất và số lớn nhất mà con số thật có thể bằng. Rồi ta đọc từ trái sang, đến khi nào hai bên hết giống nhau thì thôi. Alice làm đúng như vậy. Ở đầu dưới chỉ phải trừ phần làm tròn, vì tổng của cô vốn thiếu chứ không thừa. Ở đầu trên phải cộng cả phần làm tròn lẫn các mảnh còn thiếu.
 
-"Vậy là bác ấy vẫn để bằng bút chì," Alice nói.
+$$\begin{gathered}2{,}718281828447-0{,}000000000010=2{,}718281828437\\2{,}718281828447+0{,}000000000045=2{,}718281828492\end{gathered}$$
 
-Mọi người nhìn giáo sư. Ông đã lấy cuốn bảng số ra, và đang cất nó vào. "Năm chữ số," ông nói. "Muốn nhiều hơn thì phải mua bản to."
+![Hình 2. Phía trên: hai đầu giống nhau tới chữ số thứ mười sau dấu phẩy, nên các chữ số ấy là chắc chắn. Phía dưới: hai đầu cũng gần nhau, mà không chữ số nào chắc chắn.](figs/02-vi.svg)
 
-Trên gác, người sao chép đang ngủ, trán gối lên khăn trải bàn, và không ai nỡ gọi bà dậy. Nhưng cạnh bà có một mẩu nến cắm trên cái đĩa, và bà còn kịp viết cho nó một cái nhãn. *Năm giờ. Sai nhiều nhất mười phút.*
+Cả hai đều bắt đầu bằng $2{,}7182818284$. Số $e$ nằm giữa hai số ấy nên cũng bắt đầu như vậy. Mười chữ số đều chắc, còn chữ số thứ mười một thì chưa biết. Giả sử hai đầu không giống nhau đủ dài, cô sẽ tính thêm một dòng, giữ thêm vài chữ số, để hai đầu lại gần nhau cho tới khi đủ.
 
-"Ánh đèn đây," có tiếng nói sau mấy cái cán chổi. "Nửa giờ một cu-ron." Ông Edmund mỗi tay cầm một ngọn đèn, cả hai đều chưa thắp. "Hoặc là mười chữ số làm sẵn. Tôi có mang theo. Xin bảo đảm."
+::: {.verse}
+**Gửi bác thợ khắc**
 
-"Bảo đảm đúng ạ?" Alice hỏi.
-
-"Bảo đảm mười," ông Edmund nói.
-
-Oliver dốc ngược túi tiền. Rơi ra một mẩu vụn bánh. Thế là họ bưng cái đĩa xuống chiếc bàn cạnh lò cho ấm, và mười giờ thì giáo sư châm nến.
-
-## Ba mươi nghìn triệu hồi chuông
-
-"Cái này anh biết làm," Oliver nói. "Anh còn có cả bài thơ nữa. *Chia đôi mà trả, thêm vài tấc hơn.* Cứ rung chuông. Hồi chuông bốn thì ống trả bốn phần tư, hồi chuông một nghìn thì trả một nghìn phần nghìn, mỗi lần gần hơn một chút. Rồi có cái hàng thêm một phần nữa, đấy là cái nắp. Con số nằm ở giữa." Cậu đã xắn tay áo. "Chỉ còn phải chọn hồi chuông nào. Ở mỗi hồi chuông thì hai hàng cách nhau bao nhiêu?"
-
-"Chưa đến ba chia cho số hồi chuông," Alice nói. Câu ấy ghi trong cuốn sổ phấn, trên trang còn một vệt nước của âu thuyền.
-
-"Vậy một nghìn thì là ba phần nghìn. Được hai chữ số tin được. Muốn ba chữ số thì lấy mười nghìn. Muốn bốn..." Cây bút chì chậm dần. Cứ thêm một chữ số thì phải treo thêm một số không vào quả chuông. "Mười chữ số thì... ba mươi nghìn triệu."
-
-"Mà âu thuyền mỗi giờ rung một lần," giáo sư nói.
-
-Thế là ba triệu năm, và thêm bốn trăm nghìn năm nữa.
-
-"Bác ấy cần lúc sáu giờ," Alice nói.
-
-Oliver kéo tay áo xuống. Một chữ số mà việc nhiều gấp mười!
-
-## Góc giấy toàn số một
-
-Trong túi Alice có góc bản đồ khô, và hễ nghĩ là cô lại lật nó qua lật lại. Độ cao, độ dốc, độ cong. "Mình đứng nhầm chỗ rồi," cô nói. "Lúc nào mình cũng nhìn cuối giờ, mà ở đấy thì mình chẳng biết gì. Nhưng ở *đầu* giờ thì mình biết hết. Trong ống có một mét. Chấm hết. Chẳng có chữ số nào phía sau. Mà cuối giờ thì chỉ là bước sang bên một bước." Cô giơ góc giấy lên. "Mình sao chép nó được không?"
-
-"Sao chép cái gì? Phải có đường cong chứ."
-
-"Nước," Alice nói. "Giả sử ngân hàng không đợi chuông nữa. Giả sử lúc nào nó cũng trả, trong ống đang có bao nhiêu thì trả lãi trên bấy nhiêu. Một trăm phần trăm cho một giờ. Đang có một mét thì nước lên một mét một giờ. Đang có hai mét thì nước lên hai mét một giờ."
-
-"Nó cao bao nhiêu thì nó lên nhanh bấy nhiêu," Oliver nói.
-
-Cậu nhắc lại lần nữa, rồi cầm lấy bút chì. "Vậy lúc đầu độ cao là một. Mà độ dốc *chính là* độ cao. Cũng là một. Còn độ cong là độ dốc của độ dốc, mà độ dốc là độ cao, thế thì lại y như cũ. Một!" Cậu viết mỗi lúc một nhanh. "Tầng dưới cũng một, tầng dưới nữa cũng một. Một suốt xuống dưới! Alice, góc giấy dễ nhất trên đời! Trên đấy toàn là số một!"
-
-![Hình 1. Dòng nước lúc nào cũng cao bao nhiêu thì lên nhanh bấy nhiêu. Ở mỗi chỗ, cây thước nhỏ dốc đúng bằng chiều cao của cái cọc xanh. Lúc đầu thì cái gì cũng là một.](figs/1-water.svg)
-
-Lần này cậu không quên những con số rơi ra trên đường đi lên. Số hai, số sáu, số hai mươi tư. Bước sang bên là một giờ, mà một nhân một nhân một vẫn là một, nên các số hạng chỉ còn lại thế này:
-
-$$1+1+\frac12+\frac16+\frac1{24}+\dots$$
-
-Oliver nhìn dòng ấy, và hai tai cậu đỏ lên. "Mấy số này anh quen," cậu nói. "Ký tên một đồng. Nửa giờ đầu một đồng. Rồi một nửa của món trước, rồi một phần ba của món trước, rồi một phần tư. Đôi ủng dây vàng đây mà!"
-
-*Âu thuyền thì dính gì đến ủng của bác?* bác Dolsemm đã hỏi thế, trên một chồng đá đóng băng, và chẳng ai biết. Ít nhất thì hai đứa đã tưởng thế. Bây giờ cả hai cùng quay sang nhìn giáo sư.
-
-"Ông *biết* rồi!" Alice nói.
-
-"Từ hôm thuê ủng," giáo sư Abel nói. Trông ông nhẹ cả người. "Mùa đông năm nay dài quá."
-
-## Ba là đủ
-
-"Bắt đầu thôi!" Oliver nói. "Nến đang cháy kìa."
-
-"Đến đâu thì dừng hả anh?" Alice hỏi.
-
-Cậu vừa há miệng lại ngậm vào. Mới hôm qua chắc cậu đã nói: đến khi hết nến. "Phải có con dấu," cậu nói. "Phải có lời hứa. Số hạng tiếp theo, nhưng lấy con số lớn nhất có thể có ở tầng ấy. Mà tầng nào cũng là độ cao. Vậy nó là độ cao ở đâu đó trong một giờ này, và lớn nhất là lúc cuối. Mà lúc cuối thì nó là..." Cậu kịp dừng, tay che miệng. Lúc cuối nó chính là con số đang phải tìm. Muốn nói nó sai bao nhiêu thì lại phải biết...
-
-"Biết *đại khái* thôi," Alice nói. "Mình chỉ cần biết nó đại khái. Nó nhỏ hơn ba. Cái nắp ấy chính anh làm ra còn gì!"
-
-Vậy muốn biết nó thật rõ thì chỉ cần biết nó đại khái là đủ.
-
-Thế thì lấy ba, chia cho con số sẽ rơi ra tiếp theo. Hai đứa lập một tờ danh sách, và nó rất ngắn. Dừng sau số hạng $\frac1{5!}$ thì có thể thiếu hơn bốn phần nghìn một chút. Sau số hạng thứ mười thì chưa đến một phần mười triệu. Còn sau số hạng thứ mười ba thì là ba chia cho 87 nghìn triệu, tức là số ba đứng sau dấu phẩy và mười số không.
-
-"Mười ba số hạng," Oliver nói, "chứ không phải ba mươi nghìn triệu."
-
-Mà việc lại dễ. Số hạng nào cũng là số hạng trước chia cho số tiếp theo. Oliver chia, Alice viết, lúc nào cũng mười chữ số sau dấu phẩy, còn Euclid thì nằm lên tờ nào đã xong. Đến mười hai rưỡi thì hai đứa cộng xong tất cả.
-
-$$2{,}7182818286$$
-
-"Mực," Oliver nói.
-
-Alice đã cầm sẵn bút. Mười ba số hạng đều đúng, và phần còn thiếu ở sau thì quá nhỏ, không đụng được tới chữ số thứ mười. Bạn có ký không? Trước khi trả lời, bạn nhìn số hạng một phần sáu xem. Trong cột của cô nó là $0{,}1666666667$.
-
-## Số bảy
-
-"Số bảy này," Alice nói.
-
-"Nó làm sao?"
-
-"Làm gì có số bảy. Toàn số sáu, sáu mãi mãi. Em cho chữ số cuối lớn lên một, vì mình chỉ lấy mười chữ số." Cô đặt ngón tay lên số hạng sau, rồi số hạng sau nữa. "Đây em cũng cho lớn lên. Đây thì em cho nhỏ đi. Lần nào em cũng viết, cứ như là chẳng có gì."
-
-"Thì cũng *gần* như chẳng có gì."
-
-"Gần là bao nhiêu?" ông thợ bánh hỏi. Luật thì phải hỏi thế thôi.
-
-Oliver đếm. Hai số một và số một nửa thì sạch. Sau đó là mười một số hạng, số nào cũng bị cắt đuôi, và số nào cũng nhận thêm một chút cái sai của số trước. Gộp cả lại, mỗi số hạng sai nhiều nhất một đơn vị ở chữ số cuối. "Mười một," cậu nói. "Ở chữ số cuối, lên hoặc xuống. Vậy thì số sáu đứng cuối có thể là... số nào cũng được."
-
-"Có khi nó đúng đấy," Alice nói. "Thế mới tức. Mình không biết. Phần mình bỏ đi thì có lời hứa rồi, còn phần chính tay mình làm sai thì chưa có."
-
-Im lặng. Mẩu nến chỉ còn cao bằng bề ngang một ngón tay cái.
-
-"Vậy phải đẩy số mười một ra xa hơn nữa," cuối cùng Oliver nói. "Ra đấy thì nó muốn sai sao thì sai. Mình lấy mười ba chữ số, ba chữ số cuối là để vứt đi." Cậu kéo tờ giấy mới về phía mình. "Làm lại từ đầu. Một."
-
-Lúc người ta làm tính chia thì chẳng nghe thấy gì mấy. Thỉnh thoảng trong lò có một ổ bánh nứt vỏ. Ba giờ kém mười, Alice viết số hạng cuối cùng, chín số không rồi mới có một chút, và kẻ một nét thẳng dưới chân cột.
-
-Rồi ngọn nến kêu *phụt*, sớm mười phút, đúng như đã hứa.
-
-![Hình 2. Hai kết quả, phóng to rất nhiều lần. Sau lần đầu, con số có thể nằm bất cứ đâu trong dải băng rộng, và trong dải ấy có hơn hai mươi cách viết chữ số cuối. Sau lần thứ hai, dải băng hẹp đến nỗi nằm gọn trong một ô.](figs/2-fields.svg)
-
-## Bốn mươi ổ bánh
-
-Tối như trong ủng. Mười bốn con số nằm trên bàn, số nọ dưới số kia, mà không ai nhìn thấy.
-
-"Nửa cu-ron," tiếng ông Edmund nói. "Chỗ quen biết."
-
-"Hay là mở cửa lò?" Oliver thì thầm. Trong ấy có ánh sáng, bao nhiêu cũng có. Một sợi chỉ đỏ viền quanh cánh cửa.
-
-"Còn bánh ở trong thì cửa ấy phải đóng," ông thợ bánh nói trong bóng tối. "Mở ra là bánh xẹp, và cả thị trấn nhịn đói. Bốn giờ bác mới lấy bánh ra."
-
-"Lấy ra mất bao lâu ạ?"
-
-"Bốn mươi ổ. Bốn phút. Sai nhiều nhất mười lăm giây."
-
-Thế là họ ngồi trước lò hơn một tiếng, lưng tựa vào bức tường ấm, và tập không cần giấy. Ai cộng, ai nhớ. Bốn giờ, ông thợ bánh cầm cái xẻng dài lên, và nhìn hai bàn tay mình một lần. Rồi ông mở cửa.
-
-Ánh lửa trải lên mặt bàn như một tấm khăn đỏ.
-
-"Sáu với bảy là mười ba," Oliver nói. "Thêm một. Thêm hai..."
-
-Ông thợ bánh lấy ổ đầu tiên ra. Ông ngắm nó từ trên xuống, rồi từ dưới lên. Ông gõ vào nó, nghe, rồi gõ lại lần nữa. Chưa ai từng thấy ông làm thế. Mọi khi bánh bay ra vèo vèo.
-
-"Nhớ năm," Oliver nói.
-
-Đến ổ thứ hai mươi thì xong nửa số cột. Đến ổ thứ ba mươi thì ông thợ bánh bắt đầu lấy cái chổi con phủi từng ổ một. Ổ thứ bốn mươi ông bế trên tay như bế trẻ con, và khi Alice kêu lên "Hai! Phẩy! *Xong!*" thì ông lấy khuỷu tay đẩy cửa lò lại, rồi phải ngồi xuống.
-
-Hôm sau ổ ấy đeo một cái nhãn. *Gần cháy. Nhiều nhất nửa phút nữa.*
-
-![Hình 3. Bốn giờ sáng. Cửa lò được mở trong lúc lấy bốn mươi ổ bánh ra, và hôm nay thì lấy rất lâu.](figs/3-oven.svg)
-
-| Số hạng | Mười ba chữ số | Số hạng | Mười ba chữ số |
-|---|---|---|---|
-| 0 | 1,0000000000000 | 7 | 0,0001984126984 |
-| 1 | 1,0000000000000 | 8 | 0,0000248015873 |
-| 2 | 0,5000000000000 | 9 | 0,0000027557319 |
-| 3 | 0,1666666666667 | 10 | 0,0000002755732 |
-| 4 | 0,0416666666667 | 11 | 0,0000000250521 |
-| 5 | 0,0083333333333 | 12 | 0,0000000020877 |
-| 6 | 0,0013888888889 | 13 | 0,0000000001606 |
-
-Cộng lại được $2{,}7182818284468$. Bây giờ hai đứa tính theo kiểu của người sao chép. Phần làm tròn của chính mình: mười một đơn vị ở chữ số cuối, lên hoặc xuống. Phần còn thiếu: thêm 345 đơn vị, mà chỉ có lên, vì sau số hạng nào cũng vẫn còn nữa. Vậy con số nằm giữa hai số này:
-
-$$2{,}7182818284457\quad\text{và}\quad 2{,}7182818284824$$
-
-"Hai số bắt đầu giống hệt nhau," Alice nói. "Mười chữ số liền. *Thế* mới là biết chắc."
-
-Oliver nhìn tờ giấy cũ. "Số sáu ấy hoá ra là số bốn," cậu nói khẽ. "Suýt nữa anh gửi cho bác ấy số sáu. Lại còn bằng mực."
-
-::: {.play #enough-candle}
-![](figs/play-still.svg)
-
-**Nến của bạn có đủ không?** Bạn chọn lấy bao nhiêu số hạng và viết bao nhiêu chữ số, rồi tính. Mỗi số hạng, mỗi chữ số đều tốn một chút nến. Tính xong, bạn thấy con số nằm giữa hai đầu nào, và những chữ số nào được viết bằng mực. Nếu còn ít quá thì hãy hỏi xem lỗi tại cái sai nào trong hai cái sai. Chơi trên giấy thì bạn làm câu đố thứ ba ở dưới.
+| Đầu này nói: số một,
+|     Đầu kia bảo: số hai.
+| Cách nhau một sợi tóc,
+|     Bác thợ biết nghe ai?
+|
+| Ép hai đầu sát lại
+|     Cho tới khi nói chung
+| Đủ các chữ cần khắc,
+|     Rồi tắt đèn, là xong.
 :::
+
+## Cạnh của tấm biển
+
+Đèn vẫn còn sáng, mà tấm biển thì còn phải cắt. Hình vuông rộng $1{,}1$ mét vuông có cạnh $\sqrt{1{,}1}$ mét. Bác thợ đồng cầm kéo cắt chuẩn tới một phần mười milimét.
+
+Lần này đường cong là $\sqrt{1+x}$, đọc tại $x=0{,}1$. Vì sao lại chọn đường này? Vì cây đinh. Ta tìm một chỗ gần đấy mà mọi con số đều đã biết. Căn bậc hai của $1$ là $1$, và từ $1$ đến $1{,}1$ chỉ có một quãng ngắn. Ở cây đinh, độ cao là $1$, độ dốc là $\frac12$, độ uốn là $-\frac14$, nên
+
+$$T_2(x)=1+\frac x2-\frac{x^2}8,\qquad T_2(0{,}1)=1+0{,}05-0{,}00125=1{,}04875.$$
+
+Đạo hàm cấp ba bằng $\frac38$ ở cây đinh, sang phải thì nhỏ dần nhưng vẫn dương. Vậy $\frac38$ là một cái trần, và lời hứa là $\frac38\cdot\frac{0{,}1^3}{6}=0{,}0000625$. Đó là một phần mười sáu milimét, nhờ một phép cộng viết vừa trên móng tay.
+
+Dấu của đạo hàm còn cho biết thêm một điều. Phần sai cùng dấu với mảnh kế tiếp, mà ở đây mảnh ấy dương. Vậy bản chép thiếu, và cạnh tấm biển nằm giữa $1{,}04875$ và $1{,}0488125$ mét. Với vạch dốc $1+\frac x2$ thì ngược lại. Đường căn có độ uốn âm ở mọi chỗ, nên vạch dốc không bao giờ thiếu:
+
+$$\sqrt{1+x}\le1+\frac x2\qquad\text{với mọi }x>-1.$$
+
+![Hình 3. Đường căn màu xám và hai bản chép. Tại 0,1 mắt thường không phân biệt được chúng. Về phía âm 1, đường căn rơi dốc đứng, không bản chép nào theo nổi.](figs/03-vi.svg)
+
+Tại $x=1$, vẫn bản chép ấy cho $1{,}375$ làm căn bậc hai của $2$, mà lời hứa ở đó chỉ là $0{,}0625$. Muốn tính căn bậc hai của $2$ thì tìm một cây đinh gần hơn sẽ lợi hơn là tính thêm mảnh. Bạn có thể tự làm ở câu hỏi 2.
+
+## Một lời hứa cho cả một quãng
+
+Cho tới giờ, mỗi lời hứa chỉ dành cho một chỗ. Nhưng trong lời hứa, quãng $s$ là một chữ, nên ta có thể đọc nó như một đường cong. Với con sóng của nhà tắm, truyện trước đã tìm ra
+
+$$\left|\sin x-\Bigl(x-\frac{x^3}6\Bigr)\right|\le\frac{|x|^5}{120}\qquad\text{tại mọi }x.$$
+
+Vẽ bản chép, rồi chừa phía trên và phía dưới nó một khoảng hở bằng ngần ấy, ta được một **dải**, và con sóng chạy bên trong dải. Ai cần con sóng từ $-1$ đến $1$ thì dùng một bản chép này cho cả quãng, và không chỗ nào sai quá $\frac1{120}$, chưa tới một phần trăm. Bảng số và máy tính bỏ túi cũng làm theo lối ấy: một quãng, một bản chép, một lời hứa cho mọi số trong quãng.
+
+![Hình 4. Dải bao quanh bản chép của con sóng. Gần cây đinh, dải mỏng hơn cả nét vẽ. Ra xa, nó loe ra như miệng kèn.](figs/04-vi.svg)
+
+Càng ra xa dải càng rộng. Tại $x=10$, lời hứa bảo rằng sin bằng $-157$, sai nhiều nhất $833$. Điều đó đúng. Nhưng ai cũng biết từ trước là sin không vượt quá $1$.
+
+| Chỗ | Bản chép | Lời hứa | Giá trị thật |
+|---|---:|---:|---:|
+| $x=0{,}5$ | 0,4792 | 0,0003 | 0,4794 |
+| $x=1$ | 0,8333 | 0,0083 | 0,8415 |
+| $x=2$ | 0,6667 | 0,2667 | 0,9093 |
+| $x=10$ | −156,7 | 833 | −0,5440 |
+
+Mười giờ kém mười, Oliver cầm giấy chạy ra âu thuyền. Cạnh tấm biển là $1{,}0488$ mét, trên đó khắc $2{,}7182818284$. Rồi ngọn đèn tự tắt, đúng như đã hẹn.
+
+![Hình 5. Tấm biển của âu thứ hai.](figs/05-vi.svg)
+
+## Con đường đã đi
+
+![Hình 6. Đường đi của truyện này. Lời hứa được dùng theo ba cách.](figs/06-vi.svg)
+
+Sáng hôm sau, trên bàn người sao chép có một tảng pho mát kèm lời cảm ơn từ âu thuyền. Tảng pho mát tròn, và nó lăn. Mặt bàn thì bằng phẳng, ít ra là mắt nhìn thấy thế. Vậy muốn đặt một vật cho nó nằm yên, chỗ đặt nằm ngang đã đủ chưa?
 
 ## Bí mật toán học
 
-> **Các chữ số của e.** Đặt $s_n=1+1+\frac1{2!}+\dots+\frac1{n!}$. Khi đó với mọi $n\ge1$
-> $$\frac1{(n+1)!}<e-s_n<\frac3{(n+1)!}.$$
+> **Các chữ số của $e$:** với mọi $n\ge1$, $\dfrac1{(n+1)!}<e-\sum_{k=0}^{n}\dfrac1{k!}<\dfrac3{(n+1)!}$.
+>
+> **Cách tính một giá trị kèm lời hứa:** chọn $f$ và một cây đinh $a$ gần $x$, ở đó đã biết các đạo hàm. Tìm một trần $M$ của $|f^{(n+1)}|$ giữa $a$ và $x$. Chọn $n$ sao cho $\frac{M}{(n+1)!}|x-a|^{n+1}$ đủ nhỏ. Cộng thêm sai số làm tròn của phép tính.
+>
+> **Chữ số chắc chắn:** nếu số thật nằm giữa $A$ và $B$ thì các chữ số đầu là chắc chắn cho tới chỗ $A$ và $B$ hết giống nhau.
+>
+> **Dấu:** với $x>a$, phần dư có dấu của $f^{(n+1)}$ nếu đạo hàm này chỉ có một dấu giữa $a$ và $x$. Với $x<a$, lấy dấu ấy nhân với $(-1)^{n+1}$.
+>
+> **Dải:** $x-\frac{x^3}6-\frac{|x|^5}{120}\le\sin x\le x-\frac{x^3}6+\frac{|x|^5}{120}$ với mọi số thực $x$.
 
-Đây là lời hứa của truyện 9.2, dùng cho đường cong $e^x$ tại chỗ 0, với $x=1$. Đạo hàm nào của $e^x$ cũng lại là $e^x$. Vậy phần dư là $\frac{e^\xi}{(n+1)!}$, với một $\xi$ ở giữa 0 và 1, và ở đấy $e^\xi$ lớn hơn 1 mà nhỏ hơn 3.
+Dòng đầu tiên còn cho biết $e$ không bao giờ bằng một tổng nào trong số đó, vì phần sai luôn lớn hơn $0$. Các đạo hàm của $e^x$ thì ở đây ta vẫn tạm tin, chờ đến Chương 16.
 
-Với tiếng chuông, khoảng cách nhỏ hơn $\frac3n$, và mỗi chữ số mới tốn công gấp mười. Với các số hạng, khoảng cách mỗi lần được chia cho một số lớn hơn, và về sau thì một số hạng mới còn đáng giá hơn một chữ số mới.
+## Sổ tay của Alice
 
-Mà lúc nào cũng có hai cái sai. Một là phần mình bỏ đi, phần ấy đã có định lý Taylor. Hai là phần mình làm tròn, phần ấy thì phải tự đếm. Chữ số nào có mặt ở cả hai đầu của dải băng, tính từ đầu trở đi, thì mới chắc.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Một con số là độ cao của một đường cong | $e$ ở miệng loa kèn | Biến con số thành một bản chép gồm các mảnh đã biết |
+| Lời hứa có trước khi tính | Mười ba dòng, không hơn | Biết lúc nào thì dừng |
+| Hai đầu | $1{,}9999$ và $2{,}0001$ | Quyết định chữ số nào là chắc chắn |
+| Cây đinh gần | Căn của $1{,}1$ tính từ căn của $1$ | Ít mảnh mà được nhiều chữ số |
+| Dải | Miệng kèn quanh con sóng | Một lời hứa cho cả một quãng |
 
-## Câu đố
+## Thử nghĩ xem
 
-1. Phải lấy đến số hạng nào để thiếu chưa đến một phần triệu triệu, tức là $10^{-12}$?
-2. Bản sao của $\sqrt{1+x}$ tại chỗ 0 bắt đầu bằng $1+\frac x2-\frac{x^2}8$, và với $x\ge0$ thì tầng thứ ba nhiều nhất là $\frac38$. Vậy $\sqrt{1{,}1}$ bằng bao nhiêu, và sai nhiều nhất bao nhiêu?
-3. Bạn lấy các số hạng đến $\frac1{5!}$, mỗi số viết bốn chữ số sau dấu phẩy. Mấy chữ số sau dấu phẩy là chắc?
+1. Nếu Kolumm chỉ cần sai số dưới $0{,}001$ thì Alice được dừng ở mảnh nào?
+2. Căn bậc hai của $1{,}96$ là $1{,}4$, và $2=1{,}96\cdot(1+x)$ với $x\approx0{,}0204$. Từ đó tính căn bậc hai của $2$ thế nào, và vì sao cách này tốt hơn cây đinh $1$?
+3. Có người tìm được một số là $0{,}49998$, sai nhiều nhất $0{,}00005$. Những chữ số nào sau dấu phẩy là chắc chắn?
 
-::: answers
-**1.** Với $n=14$ lời hứa là $\frac3{15!}$, khoảng $2{,}3\cdot10^{-12}$, còn nhiều quá. Với $n=15$ thì là $\frac3{16!}$, khoảng $1{,}4\cdot10^{-13}$. Vậy lấy đến số hạng 15. **2.** $1+0{,}05-0{,}00125=1{,}04875$. Lời hứa là $\frac38\cdot\frac{0{,}1^3}{3!}=0{,}0000625$. Giá trị thật là 1,048808..., vậy thật ra thiếu 0,00006. **3.** Tổng là 2,7167. Có ba số hạng bị làm tròn, nên sai nhiều nhất 3 đơn vị cuối, và thiếu nhiều nhất 42 đơn vị. Con số nằm giữa 2,7164 và 2,7212. Chỉ có số 7 là chắc.
+::: {.answers}
+**Lời giải.** 1. Ở mảnh $\frac1{6!}$, vì $\frac3{7!}=\frac3{5040}\approx0{,}0006$. Dừng ở $\frac1{5!}$ thì lời hứa mới là $0{,}0042$. 2. $\sqrt2=1{,}4\cdot\sqrt{1+x}$, và $T_2(x)$ cho $1{,}414213$. Lời hứa là $1{,}4\cdot\frac{x^3}{16}$, chưa tới một phần triệu. Quãng đi ngắn hơn khoảng năm mươi lần so với khi đóng đinh ở $1$, mà quãng này lại được lũy thừa ba. 3. Không chữ số nào. Con số nằm giữa $0{,}49993$ và $0{,}50003$, và hai đầu đã khác nhau ngay ở chữ số đầu tiên sau dấu phẩy.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Nước được trả lãi từng lúc một thì sau một giờ sẽ đứng đúng ở con số của tiếng chuông. Điều ấy đúng, nhưng đến Chương 16 mới có chứng minh. Còn cách rung chuông thì không đến nỗi tuyệt vọng như Oliver nghĩ. Ta lấy hồi chuông $2^{35}$ rồi chỉ việc bình phương 35 lần. Nhưng lần nào cái sai do làm tròn cũng tăng gấp đôi, nên phải viết hơn hai mươi chữ số.
+**Mười tám chữ số, không một lời giải thích.** Năm 1748, Leonhard Euler đưa ra $e$ với $18$ chữ số thập phân trong một cuốn sách. Ông không nói lấy chúng từ đâu. Có lẽ ông đã tự tính, và chỉ cần khoảng $20$ mảnh của tổng có giai thừa là đủ. Con số của ông là $2{,}718281828459045235$.
 
-## Trên bến tàu
+*Nguồn: J. J. O'Connor và E. F. Robertson, "The number e", MacTutor.*
 
-Năm rưỡi, người sao chép xuống cầu thang, trên trán còn in hoa văn của khăn trải bàn. Bà đọc tờ giấy hai lần, mặt trước rồi mặt sau. Rồi bà rút cây bút trên tai xuống và đưa cho Alice.
+**Hai mảnh bị bỏ quên.** William Shanks buổi sáng tính các chữ số mới, buổi chiều ngồi kiểm lại phần đã làm buổi sáng. Năm 1873 ông đưa ra $707$ chữ số thập phân của $\pi$. Năm 1944, D. F. Ferguson tính bằng một công thức khác và thấy kết quả lệch từ chữ số thứ $528$ trở đi. Ông tìm ra rằng Shanks đã bỏ sót hai số hạng của một tổng. Vậy chỉ có $527$ chữ số đầu là đúng.
 
-*2,7182818284. Phần còn lại chưa đến một đơn vị ở chữ số cuối. Ký tên: Alice, Oliver.*
-
-"Bây giờ *và cứ thế* của bác ấy cũng có con số rồi," Alice nói. "Bác ấy đi ngủ được rồi."
-
-Oliver gấp thêm một mẩu giấy nữa nhét vào phong bì. "Phòng khi nhoè mực," cậu nói. "Bác ấy chỉ cần học thuộc."
-
-::: verse
-| Hai phẩy bảy, một tám hai tám,
-| một tám hai tám, cuối là bốn.
-| Phía sau còn nữa, nhưng bé lắm,
-| lớn nhất bằng này, hết chỗ trốn.
-:::
-
-Chuông xe trượt đã reo trước cửa. Người đánh xe bỏ lá thư vào túi, đi ra, rồi lại thò đầu vào. "Sáu mươi cái cọc là nặng lắm đấy," người ấy nói. "Thứ Năm tôi cần một chỗ để xe đứng yên. Tôi để xe ở đâu được?"
-
-"Chỗ nào phẳng ạ," Oliver lẩm bẩm. Má cậu áp xuống bàn, giữa hai cột số, và cậu thấy rất mãn nguyện. "Chỉ cần phẳng là được."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Có người đã nhầm · Đúng đến chữ số 137**
-
-William Shanks sống ở Houghton-le-Spring, miền bắc nước Anh, và lúc rảnh thì ông ngồi tính. Năm 1854 ông là người đầu tiên đưa ra số $e$ với rất nhiều chữ số. James Glaisher kiểm lại. 137 chữ số đầu đều đúng, rồi đến một chỗ sai. Shanks sửa, và thế là có 205 chữ số. Với số $\pi$ thì không may bằng. Năm 1873 ông công bố 707 chữ số, mà chỉ 527 chữ số là đúng. Một cuộc điều tra dân số cho biết năm 1861 trong nhà ông có những ai. Đó là một trường nội trú có mười một học trò. Người nấu bếp tên là Ann Oliver, và người giúp việc tên là Alice Oliver.
-
-*Nguồn: J. J. O'Connor và E. F. Robertson, "William Shanks" và "The number e", MacTutor.*
-:::
-
-::: card
-**Chuyện xảy ra thế nào? · Mười tám tập không ai in**
-
-Năm 1792 ở Pháp, Gaspard de Prony nhận một việc lớn. Ông phải làm những bảng số mới cho lô-ga-rít và cho các góc, có từ mười bốn đến hai mươi chín chữ số sau dấu phẩy. Trong số người giúp ông có Legendre và Carnot. Phần việc dài nhất thì ông chia nhỏ ra, đến khi chỉ còn phép cộng và phép trừ, rồi giao cho bảy mươi đến tám mươi người phụ. Năm 1801 thì xong, mỗi bản mười tám tập khổ lớn. Nhưng lúc ấy in ra lại đắt quá. Đến nay chúng chưa bao giờ được in trọn vẹn. Một bài báo thời nay về những người phụ ấy có tên là "Việc cho thợ làm tóc".
-
-*Nguồn: J. J. O'Connor và E. F. Robertson, "Gaspard de Prony", MacTutor.*
-:::
-
-::: links
-**Truyện sau:** 9.4, *Chỗ trũng và ngọn đồi*. Cọc sắp lên đến nơi. Chỉ còn phải tìm chỗ để xe.
-
-**Quay lại:** 3.2, *Con số trong âu thứ hai*, nơi ông Kolumm cầm bút chì. Và 4.4, *Món sau là một phần của món trước*, nơi bác Dolsemm hỏi âu thuyền thì dính gì đến ủng của bác.
-
-**Bưu thiếp từ ga F1** (Vương quốc Vì Sao): *"Oliver thân mến, ở đây được nói 'và cứ thế', nhưng chỉ ai nói được bước tiếp theo thì mới được nói. Chúng tôi có cho thuê bước tiếp theo. Edmund & Sons, Ban Lý Lẽ."*
-
-**Trong Math3 Handbook:** N1, mục 9.3, ví dụ `ex:tay-e-digits`, `ex:tay-sqrt` và `ex:tay-sin-band`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "William Shanks", MacTutor.*

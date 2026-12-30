@@ -1,256 +1,192 @@
 ---
 title: Ten Digits by Lamplight
+form: 2
+quote: "I have cut a wrong seven only once. It is still there, and people come to look at it."
+by: "An engraver, about a tombstone"
 ---
 
-::: sofar
-**The story so far.** The copyist Quilsev has signed the way with one centimetre, and now there is a list that says how long each pole must be. On Saturday at noon the post comes down from the mountain. But in the cold week the baker burned the sixty poles for her way, and the purse of the children is empty.
+The order had been written with the left hand, because the right hand was holding a lock gate. *Need the number of lock two for a brass plate. Ten digits after the point. Square plate, 1.1 square metres, that is all the brass I have. The engraver begins at midnight and cannot rub out. Kolumm.*
+
+It was nine in the evening when the paper came under the door. The number of lock two is $e$, about $2.718$. Chapter 3 found it in the water of the lock, as the place where $(1+\frac1n)^n$ settles down when $n$ grows. The copyist had oil in the lamp for one more hour, one pencil, and Alice and Oliver, who had missed the last tram.
+
+How can one get ten digits of a number that nobody has ever seen to its end, and be sure of the tenth?
+
+## Eight hundred years or thirteen lines
+
+Oliver knew the way from Chapter 3 and began at once. He took $n=13$, multiplied for a while and had $2.62$. With $n=100$ the mistake is about $0.014$, with $n=1000$ about $0.0014$. Each new digit costs ten times as many steps. For ten safe digits after the point he would need about $27$ thousand million of them, and with one step in a second that takes more than $800$ years. The engraver would not wait so long.
+
+Alice looked for a curve that has $e$ as its height at some place. The horn of the first tale is $e^x$, and at its mouth, at $x=1$, it is $e$. And the horn has a nail where nothing has to be calculated: at $x=0$ its height and all its derivatives are $1$. So the copy $T_n$ of the horn, read at the mouth, is a sum of plain fractions:
+
+$$e\approx1+1+\frac1{2!}+\frac1{3!}+\frac1{4!}+\cdots+\frac1{n!}.$$
+
+But where should she stop? A person who calculates until the digits look quiet can only hope. The promise of the last tale tells it before the work begins. The mistake is the next piece, $\frac1{(n+1)!}$, times a value that the horn has on the way from the nail to the mouth. On the way the horn is between $1$ and $e$, and Chapter 3 showed that $e$ is less than $3$. So
+
+$$\frac1{(n+1)!}<e-T_n(1)<\frac3{(n+1)!}.$$
+
+| The last piece | The mistake is less than |
+|---|---:|
+| $\frac1{5!}$ | 0.0042 |
+| $\frac1{8!}$ | 0.0000083 |
+| $\frac1{10!}$ | 0.000000075 |
+| $\frac1{12!}$ | 0.00000000048 |
+| $\frac1{13!}$ | 0.000000000034 |
+
+In the last row the first ten places after the point are zeros. So Alice decided on the piece with $13!$, before she had divided one single time. That is fourteen numbers in all.
+
+![Figure 1. How many zeros the mistake has after the point. Alice's mistake shrinks with each line. Oliver's needs ten times as many steps for one more zero.](figs/01-en.svg)
+
+## The column
+
+The work was short. Nobody has to divide by $13!$, because each piece is the piece before it, divided by the next number. Alice kept twelve places.
+
+| Piece | Made by | Value |
+|---|---|---:|
+| $1$ and $1$ | nothing | 2.000000000000 |
+| $1/2!$ | dividing by 2 | 0.500000000000 |
+| $1/3!$ | dividing by 3 | 0.166666666667 |
+| $1/4!$ | dividing by 4 | 0.041666666667 |
+| $1/5!$ | dividing by 5 | 0.008333333333 |
+| $1/6!$ | dividing by 6 | 0.001388888889 |
+| $1/7!$ | dividing by 7 | 0.000198412698 |
+| $1/8!$ | dividing by 8 | 0.000024801587 |
+| $1/9!$ | dividing by 9 | 0.000002755732 |
+| $1/10!$ | dividing by 10 | 0.000000275573 |
+| $1/11!$ | dividing by 11 | 0.000000025052 |
+| $1/12!$ | dividing by 12 | 0.000000002088 |
+| $1/13!$ | dividing by 13 | 0.000000000161 |
+| Sum | | 2.718281828447 |
+
+::: {.verse}
+**The Column**
+
+| Divide by two, divide by three,
+|     Divide by four and five.
+| By nine there is not much to see,
+|     By twelve it's scarce alive.
+|
+| By thirteen it is less than dust.
+|     We stop, and draw the line.
+| The rest is small because it must,
+|     We know it, and we sign.
 :::
 
-By Tuesday evening the town had given everything it had. Eleven broomsticks, a curtain rod and a rake without teeth leaned against the wall of the bakery, and they looked like a choir that has lost its places.
+Oliver wanted to run with the paper. The mistake is less than $0.000000000034$, he said, so the first ten digits are right.
 
-"Thirteen," said Oliver. "Nearly sixty. At most forty-seven missing."
+Professor Abel had come to fetch the two and had been reading over their shoulders for some time. He raised two objections. The first was the pencil. The formula promises something about the true pieces, but Alice had added rounded ones. Each of the eleven lines from $\frac1{3!}$ on is wrong by less than one unit in the twelfth place. (The small mistake that a line takes over from the line before is counted in this.) Together that makes less than eleven units, and with a sharper look less than ten: $0.00000000001$. This belongs to the promise too.
 
-Nobody laughed. The baker had been kneading the same dough for an hour.
+## When is a digit safe?
 
-At nine the mail sledge came up, and there was a letter in it. The address was *To the boy who built the lid*.
+The second objection was worse. The professor wrote down $1.9999$ and $2.0001$. The two are very near each other, and not one digit is the same. If all one knows is that a number lies between them, one does not even know whether it begins with a $1$ or a $2$. So a small mistake alone does not make a digit safe.
 
-*They say that you need poles. I have sixty, each three and a half metres long, and I want no money for them. But once, beside a glass pipe, somebody told me that my number is 2.718 and so on, and since then I sleep badly. "And so on" is not a number. Write me ten digits behind the point, in ink. Then the poles come up on Thursday. Kolumm, Keeper. The mail goes down at six in the morning.*
+What does make it safe? One writes down both ends, the smallest and the largest number that the true one can be. Then one reads from the left, as long as both say the same. Alice did it. Downwards only the rounding counts, because the sum is too small and not too large. Upwards the rounding and the missing pieces count.
 
-"He still has it in pencil," said Alice.
+$$\begin{gathered}2.718281828447-0.000000000010=2.718281828437\\2.718281828447+0.000000000045=2.718281828492\end{gathered}$$
 
-They all looked at the professor. He had taken out his book of tables, and he was already putting it away again. "Five digits," he said. "For more one had to buy the large edition."
+![Figure 2. Above: both ends begin with the same ten digits after the point, so these are safe. Below: the ends are near each other too, but no digit is safe.](figs/02-en.svg)
 
-Upstairs the copyist was asleep with her forehead on the tablecloth, and nobody wanted to wake her. But beside her stood the end of a candle in a saucer, and she had even written a label for it. *Five hours. At most ten minutes wrong.*
+Both begin with $2.7182818284$. The number $e$ lies between them, so it begins like that as well. Each of the ten digits is certain, and only the eleventh is open. If the two ends had not agreed, she would have taken another line and more places, and moved the ends together until they did.
 
-"Lamplight," said a voice behind the broomsticks. "One crown for the half hour." Mr Edmund had a lamp in each hand, and neither was lit. "Or ten digits, ready to use. I have some here. Guaranteed."
+::: {.verse}
+**For the Engraver**
 
-"Guaranteed right?" asked Alice.
-
-"Guaranteed ten," said Edmund.
-
-Oliver turned the purse round. A crumb fell out. So they carried the saucer down to the table beside the oven, where it was warm, and at ten the professor lit the candle.
-
-## Thirty thousand million bells
-
-"I know how this goes," said Oliver. "I even have a verse for it. *Pay it in halves, there's more.* We ring the bells. At bell four the pipe pays four quarters, at bell a thousand it pays a thousandths, and each time it's a bit nearer. And there's the row with one part more, that's the lid. The number's between them." He had pushed up his sleeves. "We only have to choose the bell. How far apart are the two at a bell?"
-
-"Less than three, divided by the bell," said Alice. It stood in the chalk book, with a drop of lock water on it.
-
-"So at a thousand it's three thousandths. That's two digits that one can trust. For three digits we take ten thousand. For four..." His pencil became slower. For each further digit one had to hang another nought on the bell. "For ten it's... thirty thousand million."
-
-"And the lock rings once an hour," said the professor.
-
-That made three million years, and four hundred thousand more.
-
-"He wants it by six," said Alice.
-
-Oliver pulled his sleeves down again. Ten times the work for one digit!
-
-## A corner with nothing but ones
-
-Alice had the dry corner of the chart in her pocket, and she always turned it over when she was thinking. Height, slope, bend. "We're standing at the wrong place," she said. "We always look at the end of the hour, and there we don't know anything. But at the *beginning* of the hour we know everything. There's one metre in the pipe. Full stop. No digits. And the end is only one step to the side." She held up the corner. "Couldn't we copy it?"
-
-"Copy what? One needs a curve."
-
-"The water," said Alice. "If the bank didn't wait for any bell. If it paid all the time, on everything that's just in there. A hundred per cent for the hour. When there's one metre in, it climbs with one metre an hour. When there are two in, it climbs with two."
-
-"It climbs as fast as it's high," said Oliver.
-
-He said it again, and then he took the pencil. "So at the beginning the height is one. And the slope *is* the height. That's one as well. And the bend is the slope of the slope, but the slope is the height, so that's the same thing all over again. One!" He wrote faster and faster. "And the next floor's one, and the next. It's one all the way down! Alice, that's the easiest corner in the world! It has nothing on it but ones!"
-
-![Figure 1. The water that always climbs as fast as it is high. At each place the little ruler is as steep as the blue pole is tall. At the start everything is one.](figs/1-water.svg)
-
-This time he did not forget what falls out on the way up. The two, and the six, and the twenty-four. The step to the side was one hour, and one times one times one is one, so nothing was left of the lines but this:
-
-$$1+1+\frac12+\frac16+\frac1{24}+\dots$$
-
-Oliver looked at it, and his ears became red. "I know those," he said. "One for signing. One for the first half hour. Then a half of the last one, and then a third of the last one, and then a quarter. Those are the yellow boots!"
-
-*What has a lock to do with my boots?* the shepherd had asked, on a pile of icy stones, and nobody had known it. At least they had thought so. Now both of them turned round to the professor.
-
-"You *knew* it," said Alice.
-
-"Since the boots," said Professor Abel. He looked very relieved. "It has been a long winter."
-
-## Three is enough
-
-"Start!" said Oliver. "The candle's burning."
-
-"How far?" asked Alice.
-
-He had already opened his mouth, and he shut it again. A day earlier he would have said: until the candle is out. "We need the stamp," he said. "The promise. The next line, with the largest number that can be on that floor. And each floor is the height. So it's the height somewhere in this hour, and the largest is at the end. And at the end it's..." He stopped just in time, with his hand in front of his mouth. At the end it was the number that they were looking for. In order to say how wrong it was, one had to...
-
-"Badly," said Alice. "We only need to know it *badly*. It's less than three. You built the lid yourself!"
-
-So to know it exactly, it was enough to know it badly.
-
-Three, then, divided by what falls out next. They made a list, and it was a short one. If one stopped after the line with $\frac1{5!}$, a little more than four thousandths could be missing. After the tenth it was less than a ten-millionth. And after the thirteenth it was three divided by 87 thousand million, a three with ten noughts between it and the point.
-
-"Thirteen lines," said Oliver, "and not thirty thousand million."
-
-It was easy work, too. Each line was the last one, divided by the next number. Oliver divided and Alice wrote, always with ten digits behind the point, and Euclid lay on whatever was finished. By half past twelve they had added it all up.
-
-$$2.7182818286$$
-
-"Ink," said Oliver.
-
-Alice had the pen in her hand already. The thirteen lines were right, and what was missing behind them was much too small to touch the tenth digit. Would you sign it? Before you answer, look at the line with the sixth. In her column it says $0.1666666667$.
-
-## The seven
-
-"The seven," said Alice.
-
-"What about it?"
-
-"It isn't there. It's sixes for ever. I've made the last one bigger, because ten digits were enough." She put her finger on the next line, and on the one after it. "And here I've made it smaller. And here bigger. And I've written it down each time as if it was nothing."
-
-"It *is* nearly nothing."
-
-"How nearly?" asked the baker. It was only the law.
-
-Oliver counted. The two ones and the half were clean. Then came eleven lines, and each of them had been cut off, and each one had also got a little bit of the wrongness of the line before it. Together that was at most one in the last digit for each line. "Eleven," he said. "In the last digit, up or down. So the six at the end could be... anything."
-
-"Perhaps it's right," said Alice. "That's the silly thing. We don't know. We've got a promise for what we left out, and we haven't got one for what we did ourselves."
-
-It was quiet. Of the candle there was as much left as a thumb is wide.
-
-"Then the eleven must go further back," said Oliver at last. "It can sit there and be as wrong as it likes. We take thirteen digits, and the last three are for the dustbin." He pulled the next sheet towards him. "From the beginning. One."
-
-One hears little when somebody divides. Now and then a loaf cracked in the oven. At ten to three Alice wrote the last line, nine noughts and a bit, and drew a neat stroke under the column.
-
-Then the candle went *puff*, and it was ten minutes too early, as promised.
-
-![Figure 2. The two results, very much enlarged. After the first try the number may stand anywhere in the wide band, and in that band there are more than twenty different endings. After the second try the band is so narrow that it lies inside one field.](figs/2-fields.svg)
-
-## Forty loaves
-
-It was as dark as in a boot. Fourteen numbers stood on the table, one below the other, and nobody could see them.
-
-"Half a crown," said the voice of Edmund. "Because it's you."
-
-"And if we open the oven?" whispered Oliver. There was light in there, any amount of it. A red thread of it lay round the door.
-
-"When there's bread in it, that door stays shut," said the baker in the dark. "Otherwise they fall together, and the whole town goes hungry. At four I take them out."
-
-"How long does that take?"
-
-"Forty loaves. Four minutes. At most a quarter of a minute wrong."
-
-So they sat before the oven for an hour, with their backs to the warm wall, and practised without paper. Who would add, and who would carry. At four the baker took the long shovel, and he looked once at his hands. Then he opened the door.
-
-The light fell on the table like a red cloth.
-
-"Six and seven is thirteen," said Oliver. "And one. And two..."
-
-The baker took out the first loaf. He looked at it from above. He looked at it from below. He knocked on it and listened, and he knocked again. Nobody had ever seen him do that. Usually they flew.
-
-"Carry five," said Oliver.
-
-At the twentieth loaf they had half the columns. At the thirtieth the baker began to brush off each single loaf with a little broom. The fortieth he held in his arms like a child, and when Alice cried "Two! Point! *Done!*", he shut the door with his elbow and had to sit down.
-
-The next day a label hung on it. *Nearly burnt. At most half a minute.*
-
-![Figure 3. Four in the morning. The door may stay open as long as it takes to get forty loaves out, and today that takes long.](figs/3-oven.svg)
-
-| Line | Thirteen digits | Line | Thirteen digits |
-|---|---|---|---|
-| 0 | 1.0000000000000 | 7 | 0.0001984126984 |
-| 1 | 1.0000000000000 | 8 | 0.0000248015873 |
-| 2 | 0.5000000000000 | 9 | 0.0000027557319 |
-| 3 | 0.1666666666667 | 10 | 0.0000002755732 |
-| 4 | 0.0416666666667 | 11 | 0.0000000250521 |
-| 5 | 0.0083333333333 | 12 | 0.0000000020877 |
-| 6 | 0.0013888888889 | 13 | 0.0000000001606 |
-
-Together that was $2.7182818284468$. Now they reckoned like the copyist. For their own rounding, eleven in the last place, up or down. For what was missing, 345 more, and only upwards, because behind each line something always comes. So the number lay between two others:
-
-$$2.7182818284457\quad\text{and}\quad 2.7182818284824$$
-
-"They both begin the same," said Alice. "For ten digits. *That's* how one sees it."
-
-Oliver was looking at the old sheet. "The six was a four," he said quietly. "I'd have sent him a six. In ink."
-
-::: {.play #enough-candle}
-![](figs/play-still.svg)
-
-**Is your candle long enough?** Choose how many lines you take and how many digits you carry, and then calculate. Each line and each digit costs a little candle. Afterwards you see the two ends between which the number lies, and the digits that you may write in ink. If too few are safe, ask which of the two mistakes was to blame. On paper, do the third puzzle below.
+| One end says One, the other Two.
+|     They stand a hair apart.
+| What shall the man with chisel do?
+|     He does not dare to start.
+|
+| So push the ends until they say
+|     The same from left to right
+| As far as you will cut today,
+|     And then put out the light.
 :::
+
+## The side of the plate
+
+The lamp was still burning, and the plate had to be cut. A square of $1.1$ square metres has the side $\sqrt{1.1}$ metres. The coppersmith, who has the shears, works to a tenth of a millimetre.
+
+This time the curve is $\sqrt{1+x}$, at the place $x=0.1$. And why this one? Because of the nail. One looks for a place near by where all the numbers are known. The root of $1$ is $1$, and the way to $1.1$ is short. At the nail the height is $1$, the slope $\frac12$ and the bend $-\frac14$, so
+
+$$T_2(x)=1+\frac x2-\frac{x^2}8,\qquad T_2(0.1)=1+0.05-0.00125=1.04875.$$
+
+The third derivative is $\frac38$ at the nail and becomes smaller to the right, but it stays positive. So $\frac38$ is a cap, and the promise is $\frac38\cdot\frac{0.1^3}{6}=0.0000625$. That is a sixteenth of a millimetre, from a sum that fits on a thumbnail.
+
+The sign of the derivative tells one thing more. The mistake has the sign of the next piece, and this is positive here. So the copy is too small, and the side lies between $1.04875$ and $1.0488125$ metres. With the ramp $1+\frac x2$ it is the other way round. The bend of the root curve is negative at every place, so the ramp is never too small:
+
+$$\sqrt{1+x}\le1+\frac x2\qquad\text{for each }x>-1.$$
+
+![Figure 3. The root curve in grey, with two copies. At 0.1 they are too near to be told apart. Towards minus 1 the curve falls steeply, and no copy follows.](figs/03-en.svg)
+
+At $x=1$ the same copy gives $1.375$ for the root of $2$, and there the promise is only $0.0625$. If one wants the root of $2$, it is better to look for a nearer nail than for more pieces. In question 2 you can do it.
+
+## One promise for a whole stretch
+
+So far each promise was for one place. But the way $s$ stands in it as a letter, so it can be read as a curve. For the wave of the swimming bath the last tale found that
+
+$$\left|\sin x-\Bigl(x-\frac{x^3}6\Bigr)\right|\le\frac{|x|^5}{120}\qquad\text{at each place }x.$$
+
+If one draws the copy and, above and below it, this much air, the result is a **band**, and the wave runs inside it. Whoever needs the wave from $-1$ to $1$ can use the copy on the whole stretch, and it is never wrong by more than $\frac1{120}$, less than one hundredth. This is how a table or a calculator is made: one stretch, one copy, one promise for all numbers in it.
+
+![Figure 4. The band around the copy of the wave. Near the nail it is thinner than the line. Farther out it opens like a trumpet.](figs/04-en.svg)
+
+Farther out the band gets wide. At $x=10$ the promise says that the sine is $-157$ with a mistake of at most $833$. That is true. But everybody knew already that a sine is not greater than $1$.
+
+| Place | Copy | Promise | True value |
+|---|---:|---:|---:|
+| $x=0.5$ | 0.4792 | 0.0003 | 0.4794 |
+| $x=1$ | 0.8333 | 0.0083 | 0.8415 |
+| $x=2$ | 0.6667 | 0.2667 | 0.9093 |
+| $x=10$ | −156.7 | 833 | −0.5440 |
+
+At ten minutes to ten Oliver ran to the locks with the paper. The side of the plate was $1.0488$ metres, and on it stood $2.7182818284$. Then the lamp went out by itself, as it had promised.
+
+![Figure 5. The plate of lock two.](figs/05-en.svg)
+
+## The road so far
+
+![Figure 6. The way of this tale. The promise is used in three ways.](figs/06-en.svg)
+
+The next morning there was cheese on the copyist's table, with thanks from the locks. It was round, and it rolled. The table was level, as far as anybody could see. But is it enough for a place to be level, if a thing is to stay on it?
 
 ## The mathematical secret
 
-> **The digits of e.** Let $s_n=1+1+\frac1{2!}+\dots+\frac1{n!}$. Then for each $n\ge1$
-> $$\frac1{(n+1)!}<e-s_n<\frac3{(n+1)!}.$$
+> **The digits of $e$:** for each $n\ge1$, $\dfrac1{(n+1)!}<e-\sum_{k=0}^{n}\dfrac1{k!}<\dfrac3{(n+1)!}$.
+>
+> **How to work out a value with a promise:** choose $f$ and a nail $a$ near $x$ where the derivatives are known. Find a cap $M$ for $|f^{(n+1)}|$ between $a$ and $x$. Choose $n$ so that $\frac{M}{(n+1)!}|x-a|^{n+1}$ is small enough. Add the rounding of the calculation.
+>
+> **Safe digits:** if the true number lies between $A$ and $B$, then the digits at the beginning are certain as far as $A$ and $B$ have the same.
+>
+> **Sign:** for $x>a$, the remainder has the sign of $f^{(n+1)}$, if this has only one sign between $a$ and $x$. For $x<a$ it has that sign times $(-1)^{n+1}$.
+>
+> **Band:** $x-\frac{x^3}6-\frac{|x|^5}{120}\le\sin x\le x-\frac{x^3}6+\frac{|x|^5}{120}$ for all real $x$.
 
-This is the promise of 9.2 for the curve $e^x$ at the place 0, with $x=1$. Each derivative of $e^x$ is $e^x$ again. So the remainder is $\frac{e^\xi}{(n+1)!}$ with a $\xi$ between 0 and 1, and there $e^\xi$ is more than 1 and less than 3.
+The first line says also that $e$ is never equal to one of its sums, because the mistake is always greater than $0$. The derivatives of $e^x$ are again taken on trust until Chapter 16.
 
-With the bells the gap is less than $\frac3n$, and each new digit costs ten times as much. With the lines the gap is divided by a larger number each time, and at the end one new line is worth more than one new digit.
+## Alice's notebook
 
-And there are always two mistakes. One is the rest that one leaves out, and for it there is Taylor's theorem. The other one is one's own rounding, and for it one has to count. Digits are safe only when both ends of the band begin with them.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| A number as the height of a curve | $e$ at the mouth of the horn | Turn a number into a copy with known pieces |
+| The promise before the work | Thirteen lines and no more | Know when to stop |
+| Both ends | $1.9999$ and $2.0001$ | Decide which digits are safe |
+| A near nail | The root of $1.1$ from the root of $1$ | Few pieces for many digits |
+| The band | A trumpet around the wave | One promise for a whole stretch |
 
-## Puzzles
+## Think about it
 
-1. Up to which line must one go so that less than a million-millionth, that is $10^{-12}$, is missing?
-2. The copy of $\sqrt{1+x}$ at the place 0 begins with $1+\frac x2-\frac{x^2}8$, and for $x\ge0$ the third floor is at most $\frac38$. What is $\sqrt{1.1}$, and how wrong can it be?
-3. Take the lines up to $\frac1{5!}$ with four digits behind the point. How many digits behind the point are safe?
+1. For which piece could Alice stop if the lock keeper wanted a mistake below $0.001$?
+2. The root of $1.96$ is $1.4$, and $2=1.96\cdot(1+x)$ with $x\approx0.0204$. How does this give the root of $2$, and why is it better than the nail $1$?
+3. Somebody finds that a number is $0.49998$, with a mistake of at most $0.00005$. Which digits after the point are safe?
 
-::: answers
-**1.** For $n=14$ the promise is $\frac3{15!}$, about $2.3\cdot10^{-12}$, and that is too much. For $n=15$ it is $\frac3{16!}$, about $1.4\cdot10^{-13}$. So up to line 15. **2.** $1+0.05-0.00125=1.04875$. The promise is $\frac38\cdot\frac{0.1^3}{3!}=0.0000625$. The true value is 1.048808..., so 0.00006 is really missing. **3.** The sum is 2.7167. Three lines are rounded, so at most 3 in the last place, and at most 42 are missing. The number lies between 2.7164 and 2.7212. Only the 7 is safe.
+::: {.answers}
+**Answers.** 1. For $\frac1{6!}$, because $\frac3{7!}=\frac3{5040}\approx0.0006$. With $\frac1{5!}$ the promise is only $0.0042$. 2. $\sqrt2=1.4\cdot\sqrt{1+x}$, and $T_2(x)$ gives $1.414213$. The promise is $1.4\cdot\frac{x^3}{16}$, less than one millionth. The way is about fifty times shorter than from the nail $1$, and it enters with the third power. 3. None. The number lies between $0.49993$ and $0.50003$, and the two ends already differ in the first digit.
 :::
 
-## Where the story is not quite true
+## History notes
 
-That the water which is paid all the time stands at just the number of the bells after one hour is true, but nobody in the bakery has proved it. That comes in Chapter 16. And the way with the bells is not quite as hopeless as Oliver thinks. One can take a bell like $2^{35}$ and only square 35 times. But then one's own rounding doubles each time, and one has to carry more than twenty digits.
+**Eighteen digits and no word how.** In 1748 Leonhard Euler gave $e$ to $18$ decimal places in a book. He did not say where he had them from. It is likely that he worked them out himself, and about $20$ pieces of the sum with the factorials are enough for it. His number was $2.718281828459045235$.
 
-## On the landing
+*Source: J. J. O'Connor and E. F. Robertson, "The number e", MacTutor.*
 
-At half past five the copyist came down the stairs with the print of the tablecloth on her forehead. She read the sheet twice, the front and the back. Then she took the pen from behind her ear, but she did not write. She gave it to Alice.
+**Two pieces left out.** William Shanks calculated new digits all morning, and in the afternoon he checked the work of the morning. In 1873 he gave $707$ places of $\pi$. In 1944 D. F. Ferguson worked with another formula, and his value differed from the place $528$ on. He found that Shanks had left out two pieces of a sum. So only the first $527$ places were right.
 
-*2.7182818284. What still comes is less than one in the last place. Signed: Alice, Oliver.*
-
-"Now his *and so on* has a number," said Alice. "He can go to sleep."
-
-Oliver folded a second slip into the letter. "In case the ink runs," he said. "He only has to know it by heart and count the letters."
-
-::: verse
-| *By evening, a thousand or thirteen?*
-| *I answered by dividing down.*
-|
-| Count letters, word after word, and you've seen
-| the number that's going to town.
-| The rest isn't nothing. It's tiny and lean,
-| and we've written its size further down.
-:::
-
-The bells of the sledge were ringing in front of the door already. The driver put the letter in his bag, and then he put his head in once more. "Sixty poles, that's a heavy load," he said. "On Thursday I'll need a place where the sledge can stand. Where shall I put it?"
-
-"Somewhere level," murmured Oliver. He had his cheek on the table, between two columns, and he was very content. "It only has to be level."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Somebody was wrong · Right up to place 137**
-
-William Shanks lived in Houghton-le-Spring in the north of England, and in his leisure hours he calculated. In 1854 he was the first to give $e$ to a large number of places. James Glaisher checked it. The first 137 places were right, and then came an error. Shanks corrected it, and then he had 205 places. With $\pi$ it went worse. He gave 707 places in 1873, and only 527 of them are right. A census shows who lived in his house in 1861. It was a boarding school with eleven pupils. The cook was called Ann Oliver, and the housemaid was called Alice Oliver.
-
-*Source: J. J. O'Connor and E. F. Robertson, "William Shanks" and "The number e", MacTutor.*
-:::
-
-::: card
-**How it happened · Eighteen volumes that nobody printed**
-
-In 1792 Gaspard de Prony began a large task in France. He was to make new tables of logarithms and of angles, with fourteen to twenty-nine digits behind the point. Legendre and Carnot were among those who helped him. The long part of the work he cut up until only additions and subtractions were left, and he gave it to seventy to eighty helpers. By 1801 it was done, eighteen large volumes for one copy. Then printing them was too expensive. They have never been published in full. A modern paper about the helpers has the title "Work for the hairdressers".
-
-*Source: J. J. O'Connor and E. F. Robertson, "Gaspard de Prony", MacTutor.*
-:::
-
-::: links
-**Next tale:** 9.4, *The Hollow and the Hill*. The poles are coming. One only has to put the sledge somewhere.
-
-**Look back:** 3.2, *The Number in Lock Two*, where Kolumm took the pencil. And 4.4, *Each a Part of the Last*, where Dolsemm asked what a lock has to do with her boots.
-
-**A postcard from the station F1** (The Kingdom of Why): *"Dear Oliver, here 'and so on' is allowed, but only for people who can say the next step. We rent out next steps. Edmund & Sons, Branch for Reasons."*
-
-**In the Math3 Handbook:** N1, section 9.3, examples `ex:tay-e-digits`, `ex:tay-sqrt` and `ex:tay-sin-band`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "William Shanks", MacTutor.*
