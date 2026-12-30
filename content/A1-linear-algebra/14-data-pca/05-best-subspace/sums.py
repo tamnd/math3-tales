@@ -5,7 +5,8 @@ from pathlib import Path
 
 FOUR = runpy.run_path(str(Path(__file__).parent.with_name('04-pca-svd') / 'sums.py'))
 THREE = runpy.run_path(str(Path(__file__).parent.with_name('03-principal-components') / 'sums.py'))
-LEAVES, FIVE, IRIS, mean, centred, cov, scores, directions, svd, rebuilt, dot = (FOUR[k] for k in ('LEAVES', 'FIVE', 'IRIS', 'mean', 'centred', 'cov', 'scores', 'directions', 'svd', 'rebuilt', 'dot'))
+LEAVES, FIVE, IRIS = (FOUR[k] for k in ('LEAVES', 'FIVE', 'IRIS'))
+mean, centred, cov, scores, directions, svd, rebuilt, dot = (FOUR[k] for k in 'mean centred cov scores directions svd rebuilt dot'.split())
 W1, W2, unit = (THREE[k] for k in ('W1', 'W2', 'unit'))
 
 
@@ -74,14 +75,16 @@ if __name__ == '__main__':
     a, b = slope(LEAVES)
     assert (round(a, 9), round(b, 9)) == (.8, 1.8)
     vertical = lambda m, c: sum((y - m * x - c) ** 2 for x, y in LEAVES)
-    assert near([vertical(1, 1), vertical(.8, 1.8)], (8, 7.2)) and near([vertical(1, 1) / 2, vertical(.8, 1.8) / 1.64], (4, 7.2 / 1.64)) and round(7.2 / 1.64, 2) == 4.39
+    assert near([vertical(1, 1), vertical(.8, 1.8)], (8, 7.2))
+    assert near([vertical(1, 1) / 2, vertical(.8, 1.8) / 1.64], (4, 7.2 / 1.64)) and round(7.2 / 1.64, 2) == 4.39
     back = cov(LEAVES)[1][1] / cov(LEAVES)[0][1]
     assert back == 1.25
     # the roll of paper
     assert round(dist(roll(A), roll(B)), 9) == 1 and round(along_roll(A, B), 1) == 16.5
     # a ball: points spread evenly over it have the same share in each direction, so a plane keeps two thirds
     n = 200
-    ball = [(sqrt(1 - c * c) * cos(2 * pi * j / 40), sqrt(1 - c * c) * sin(2 * pi * j / 40), c) for i in range(n) for j in range(40) for c in [-1 + (2 * i + 1) / n]]
+    heights = [-1 + (2 * i + 1) / n for i in range(n)]
+    ball = [(sqrt(1 - c * c) * cos(2 * pi * j / 40), sqrt(1 - c * c) * sin(2 * pi * j / 40), c) for c in heights for j in range(40)]
     v = [sum(p[k] ** 2 for p in ball) / len(ball) for k in range(3)]
     assert all(abs(x - 1 / 3) < 1e-4 for x in v)
     # the questions

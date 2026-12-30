@@ -2,7 +2,7 @@
 
 from kit import person
 from sheet import BLUE, GREY, INK, ORANGE, SAND, Plane, Sheet, both
-from sums import FIVE, LEAVES, W1, A, B, centred, kept, losses, mean, roll, slope, unit
+from sums import FIVE, LEAVES, A, B, centred, kept, losses, mean, roll, slope, unit
 
 LEAF = '#4f8a4c'
 TEXT = {

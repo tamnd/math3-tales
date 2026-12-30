@@ -71,7 +71,7 @@ Nhưng nếu cắt bánh thành một nghìn miếng bằng nhau thì 95 phần 
 7. Hai đặc điểm đã chuẩn hóa có hệ số tương quan $0{,}8$, nên ma trận của chúng là $\begin{bmatrix}1&0{,}8\\0{,}8&1\end{bmatrix}$. Hãy chứng tỏ rằng $(1;1)$ và $(-1;1)$ là vector riêng, rồi tìm hai trị riêng. Nếu hệ số tương quan là một số $r$ khác thì sao?
 8. Lấy lại năm chiếc lá. Giữa chúng có mười khoảng cách. Hãy bình phương cả mười rồi cộng lại. Sau đó làm y như thế với năm tọa độ trên đường thẳng tốt nhất. Tổng sau bằng bao nhiêu phần của tổng trước, và con số ấy ta đã gặp ở đâu?
 
-![Hình 4. Đài hoa của 150 bông diên vĩ. Trong từng loài, đám mây đi lên. Gộp cả ba đám lại thì không.](figs/04-vi.svg)
+![Hình 4. Đài hoa của 150 bông diên vĩ. Trong từng loài, đám mây đi lên. Gộp cả ba đám lại thì không. Bốn đường thẳng là bốn xu hướng.](figs/04-vi.svg)
 
 ::: {.answers}
 **Lời giải.** 1. Ma trận dữ liệu có 200 hàng và 6 cột. Ma trận hiệp phương sai có 6 hàng và 6 cột, dù có bao nhiêu bông hoa cũng vậy. Ma trận này đối xứng nên có nhiều nhất 21 số khác nhau: 6 phương sai và 15 hiệp phương sai.
@@ -150,7 +150,7 @@ Khi trang giấy đã kín, Alice nhận ra có những hàng phải dựa vào 
 
 ![Hình 5. Một con đường đi suốt mùa hè. Bước nào cũng dùng đến những bước trước.](figs/05-vi.svg)
 
-Mũi tên của Chương 1 đi vào cỗ máy của Chương 3. Chương 8 hỏi mũi tên nào không bị cỗ máy đẩy ra khỏi đường thẳng của mình. Sang Chương 12, hễ cỗ máy đối xứng là những mũi tên ấy đứng vuông góc với nhau. Chương 13 tìm thấy trong mỗi ma trận $A$ hai cỗ máy đối xứng, là $A^{\mathsf T}A$ và $AA^{\mathsf T}$, và từ đó dựng nên ba cỗ máy. Đến Chương 14, vẫn ba cỗ máy ấy vẽ bản đồ cho một khu vườn. Cái bóng của tháp đồng hồ cũng đi trên con đường này. Bóng là đáp án tốt nhất khi các nhân chứng cãi nhau, và bóng cũng là chỗ của một bông hoa trên bãi cỏ.
+Mũi tên của Chương 1 đi vào cỗ máy của Chương 3. Có bộ chìa khóa của Chương 5 thì viết được cả hai bằng những con số khác. Chương 8 hỏi mũi tên nào không bị cỗ máy đẩy ra khỏi đường thẳng của mình. Sang Chương 12, hễ cỗ máy đối xứng là những mũi tên ấy đứng vuông góc với nhau. Chương 13 tìm thấy trong mỗi ma trận $A$ hai cỗ máy đối xứng, là $A^{\mathsf T}A$ và $AA^{\mathsf T}$, và từ đó dựng nên ba cỗ máy. Đến Chương 14, vẫn ba cỗ máy ấy vẽ bản đồ cho một khu vườn. Cái bóng của tháp đồng hồ cũng đi trên con đường này. Bóng là đáp án tốt nhất khi các nhân chứng cãi nhau, và bóng cũng là chỗ của một bông hoa trên bãi cỏ.
 
 Năm chương còn lại đứng bên đường, mỗi chương trả lời một câu mà ai đi đường này cũng phải hỏi. Có nghiệm không? Những thứ nào dùng được mọi điều ở đây? Cái gì bị mất? Có quay về được không? Đi một trăm bước thì đến đâu? Đó là các chương 2, 4, 6, 7 và 9.
 

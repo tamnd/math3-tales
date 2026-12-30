@@ -38,7 +38,8 @@ if __name__ == '__main__':
     s, r = cov(FIVE), corr(FIVE)
     assert [[round(x, 2) for x in row] for row in s] == [[.51, -.04, 1.45, .64], [-.04, .05, -.21, -.1], [1.45, -.21, 4.49, 1.99], [.64, -.1, 1.99, .88]]
     assert [round(a[0] * a[2], 2) for a in centred(FIVE)] == [1.46, 1.92, .57, 1.61, .23] and round(s[0][2], 3) == 1.446
-    assert [[round(x, 2) for x in row] for row in r] == [[1, -.23, .96, .96], [-.23, 1, -.43, -.44], [.96, -.43, 1, 1], [.96, -.44, 1, 1]] and round(r[2][3], 3) == .999
+    assert [[round(x, 2) for x in row] for row in r] == [[1, -.23, .96, .96], [-.23, 1, -.43, -.44], [.96, -.43, 1, 1], [.96, -.44, 1, 1]]
+    assert round(r[2][3], 3) == .999
     # two mixtures of width and length
     plus, minus = [a + b for a, b in z], [a - b for a, b in z]
     assert plus == [-6, -2, 0, 4, 4] and minus == [0, 0, 0, -2, 2]

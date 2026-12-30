@@ -1,5 +1,4 @@
 """The nine pictures of A1 14.3, drawn from the numbers of the tale."""
-from math import cos, radians, sin
 
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Plane, Sheet, both
 from sums import FIVE, LEAVES, PEAS, RING, SLIP, W1, W2, along, centred, cov, directions, mean, scores, unit

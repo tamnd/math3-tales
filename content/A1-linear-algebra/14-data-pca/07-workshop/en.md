@@ -71,7 +71,7 @@ But if the cake is cut into a thousand equal pieces, 95 per cent of it is 950 pi
 7. Two features have been standardized, and their correlation is $0.8$. So their matrix is $\begin{bmatrix}1&0.8\\0.8&1\end{bmatrix}$. Show that $(1,1)$ and $(-1,1)$ are eigenvectors, and find the two eigenvalues. What do you get for another correlation $r$?
 8. Take the five leaves once more. Between them there are ten distances. Square them all and add the squares. Then do the same with the five scores on the best line. Which share of the squares is left, and where have you met this number before?
 
-![Figure 4. The sepals of the 150 irises. In each species the cloud rises, and the three clouds together do not.](figs/04-en.svg)
+![Figure 4. The sepals of the 150 irises. In each species the cloud rises, and the three clouds together do not. The four lines show the trends.](figs/04-en.svg)
 
 ::: {.answers}
 **Answers.** 1. It has 200 rows and 6 columns. The covariance matrix has 6 rows and 6 columns, whatever the number of flowers is. It is symmetric, so it has at most 21 different numbers: 6 variances and 15 covariances.
@@ -155,7 +155,7 @@ When the page was full, Alice saw that some rows leaned on others, and she drew 
 
 ![Figure 5. One road through the summer. Each step uses what came before it.](figs/05-en.svg)
 
-The arrow of Chapter 1 goes into the machine of Chapter 3. Chapter 8 asks which arrows the machine leaves on their line. In Chapter 12 those arrows stand at right angles, as soon as the machine is symmetric. Chapter 13 finds two symmetric machines in every matrix $A$, namely $A^{\mathsf T}A$ and $AA^{\mathsf T}$, and gets the three machines from them. In Chapter 14 the same three machines draw the map of a garden. The shadow of the clock tower goes along the same road. It is the best answer to the witnesses, and it is the place of a flower on the lawn.
+The arrow of Chapter 1 goes into the machine of Chapter 3. The keys of Chapter 5 let one write both of them down in other numbers. Chapter 8 asks which arrows the machine leaves on their line. In Chapter 12 those arrows stand at right angles, as soon as the machine is symmetric. Chapter 13 finds two symmetric machines in every matrix $A$, namely $A^{\mathsf T}A$ and $AA^{\mathsf T}$, and gets the three machines from them. In Chapter 14 the same three machines draw the map of a garden. The shadow of the clock tower goes along the same road. It is the best answer to the witnesses, and it is the place of a flower on the lawn.
 
 The other five chapters stand beside the road, and each has the answer to something that one has to ask on the way. Is there a solution? For which things does all this hold? What gets lost? Can one go back? What happens after a hundred steps? These are Chapters 2, 4, 6, 7 and 9.
 

@@ -7,7 +7,8 @@ HERE = Path(__file__).parent
 SIX = runpy.run_path(str(HERE.with_name('06-iris') / 'sums.py'))
 THREE = runpy.run_path(str(HERE.with_name('03-principal-components') / 'sums.py'))
 IRIS, KINDS = SIX['IRIS'], SIX['KINDS']
-LEAVES, SLIP, W1, along, centred, cov, directions, mean, scores, unit = (THREE[k] for k in ('LEAVES', 'SLIP', 'W1', 'along', 'centred', 'cov', 'directions', 'mean', 'scores', 'unit'))
+LEAVES, SLIP, W1 = (THREE[k] for k in ('LEAVES', 'SLIP', 'W1'))
+along, centred, cov, directions, mean, scores, unit = (THREE[k] for k in 'along centred cov directions mean scores unit'.split())
 
 # the drawer: length, and width at the widest place, in centimetres
 TEA, SOUP, KNIFE = [(13, 3), (14, 3), (15, 3)], [(19, 4), (20, 4), (21, 4)], [(22, 2), (23, 2), (24, 2)]
@@ -51,12 +52,15 @@ if __name__ == '__main__':
     assert round(first[3] - first[2], 1) == 3.9 and round(first[6] - first[5], 1) == 1.1 and round(first[4] - first[3], 1) == 1
     fork = on_line(FORK, LONG, DRAWER), on_line(FORK, WIDE, DRAWER)
     assert r(fork, 1) == [1, -.4]
+    in_mm = cov([(x, 10 * y) for x, y in DRAWER])
+    assert in_mm == [[16.5, -11.25], [-11.25, 75]] and abs(directions(in_mm)[0][1][1]) > .98
     # the cake
     assert ENOUGH == 59 and r([100 * eaten(k) for k in (1, 14, 28, 59)], 1) == [5, 51.2, 76.2, 95.2] and eaten(58) < .95 and .95 ** 1000 < 1e-22
     # puzzles 1 to 3: a table with 200 flowers, every row copied twice, a matrix that is no covariance matrix
     assert 6 * 7 // 2 == 21
     twice = cov(LEAVES * 2)
-    assert mean(LEAVES * 2) == mean(LEAVES) and r([x / y for a, b in zip(twice, cov(LEAVES), strict=True) for x, y in zip(a, b, strict=True)], 9) == [round(8 / 9, 9)] * 4
+    ratios = [x / y for a, b in zip(twice, cov(LEAVES), strict=True) for x, y in zip(a, b, strict=True)]
+    assert mean(LEAVES * 2) == mean(LEAVES) and r(ratios, 9) == [round(8 / 9, 9)] * 4
     assert along([[4, 3], [3, 2]], (2, -3)) == -2 and 3 / sqrt(4 * 2) > 1
     # puzzle 4: a straight line, and a cross
     line, cross = [(1, 2), (2, 4), (3, 6), (4, 8), (5, 10)], [(1, 0), (-1, 0), (0, 1), (0, -1)]
