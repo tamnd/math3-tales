@@ -27,6 +27,8 @@ if __name__ == '__main__':
     assert all(MISSING[n] == WALK[n] for n in range(20))
     assert all(s == ROAD * (1 - F(1, 2**(n + 1))) for n, s in enumerate(SOFAR))
     assert [first_day(F(x)) for x in (100, 10, F(1, 100), F(1, 1000))] == [4, 7, 17, 20]
+    assert PILLS[7] == F(3984375, 10000)
+    assert 1 / F(9, 10) > F(11, 10) and all(F(11, 10)**n >= 1 + F(n, 10) and F(9, 10)**n * (1 + F(n, 10)) <= 1 for n in range(200))
     assert MISSING[3] == 64 and MISSING[6] == 8 and 0.0078 < MISSING[16] < 0.0079 and 0.00097 < MISSING[19] < 0.00098
     # one road = 1
     assert [sum(F(1, 2**k) for k in range(1, n + 1)) for n in (1, 2, 3, 4)] == [F(1, 2), F(3, 4), F(7, 8), F(15, 16)]

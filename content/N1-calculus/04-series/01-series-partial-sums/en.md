@@ -5,9 +5,9 @@ quote: "We have never in our lives been so nearly there."
 by: "The left boot of Lummane, on the ninth evening"
 ---
 
-Lummane had never arrived anywhere, and was the most contented walker on the whole Long River. They were thin and patient, in a grey coat and boots that had been mended many times, and they had one rule. Each day they walked half of the way that was still left. In the evening they stopped exactly there, hung a kettle over the fire, and found that it was a very good place.
+Lummane had never yet arrived at the place they were walking to, and was the most contented walker on the whole Long River. They were thin and patient, in a grey coat and boots that had been mended many times, and they had one rule. Each day they walked half of the way that was still left. In the evening they stopped exactly there, hung a kettle over the fire, and found that it was a very good place.
 
-From the door of the inn to the Bridge of Flat Stones it is $1024$ metres. On the first day Lummane walked $512$ of them, on the second day $256$, on the third day $128$. Alice and Oliver went along and carried the kettle. The marches became shorter and the teas became longer. On the tenth evening the kettle hung one metre in front of the bridge, and Lummane went to bed there, because tomorrow would be another half metre.
+From the door of the inn to the Bridge of Flat Stones it is $1024$ metres. On the first day Lummane walked $512$ of them, on the second day $256$, on the third day $128$. Two children went along and carried the kettle: Alice, who liked to know why, and Oliver, who liked to know first. Each day there was a little less walking and a little more tea. On the tenth evening the kettle hung one metre in front of the bridge, and Lummane went to bed there, because tomorrow would be another half metre.
 
 ![Figure 1. The road from the inn to the bridge. Each tent is an evening, and after the fifth evening there is no room to draw them.](figs/01-en.svg)
 
@@ -31,7 +31,7 @@ He had not finished. He had begun on the lid of the kettle, and the lid was full
 | 4 | 64 | 960 | 64 |
 | 10 | 1 | 1023 | 1 |
 
-The second column has no last line, so nobody can ever add it all. But look at the last column. What is still left is always as long as the walk that has just been made. It must be so: Lummane walks one half of the rest, so the other half stays. And this half shrinks below any length that you can name.
+This table has no last line, so nobody can ever add it all. But look at the last column. What is still left is always as long as the walk that has just been made. It must be so: Lummane walks one half of the rest, so the other half stays. And this half shrinks below any length that you can name.
 
 Now let the whole way be $1$. Then the walks are $\frac12,\frac14,\frac18$ and so on, and what is left after $n$ days is $\frac1{2^n}$, where $2^n$ means $n$ twos multiplied together. Write $s_n$ for the way of the first $n$ days.
 
@@ -60,29 +60,31 @@ So the word "sum" has got a new meaning. The line
 
 $$\frac12+\frac14+\frac18+\cdots=1$$
 
-does not say that Lummane will stand on the bridge one evening. It says that the totals go to $1$ and to no other number. This is why the crumb does no harm. Each total lacks a crumb, and the sum is not one of the totals. It is the place that they go to.
+does not say that Lummane will stand on the bridge one evening. It says that the totals go to $1$ and to no other number. This is why the crumb does no harm. Each total lacks a crumb, but the sum is the place that the totals go to, and no crumb is missing there.
 
-## Two lines and a pair of scissors
+## Two lines full of twins
 
 Lummane's sister had a similar rule, with thirds. She used to walk $1$, then $\frac13$, then $\frac19$, then $\frac1{27}$. How far does that go? Here nobody has told us how long the whole way is.
 
-There is a trick. Write down the total. Write one third of it below. Taking a third pushes each number one place to the right, so nearly everything in the lower line has a twin in the upper one.
+There is a trick. Write down a total, for example of the first four walks. Write one third of it below. Taking a third pushes each number one place to the right, so nearly everything in the lower line has a twin in the upper one.
 
 ![Figure 4. A total and one third of it. The twins cancel. Only the first box of the upper line and the last box of the lower line are left.](figs/04-en.svg)
 
 If you subtract, the twins go away. Two thirds of the total are $1-\frac1{81}$. With more terms the last box becomes $\frac1{243}$, $\frac1{729}$ and so on. It goes to $0$. So two thirds of the sum are $1$, and the sum is $\frac32$.
 
-Nothing here needs a third. A series in which each term is the one before times a fixed number $r$ is called a **geometric series**, and with the same scissors we get
+Nothing here needs a third. A series in which each term is the one before times a fixed number $r$ is called a **geometric series**, and the same twins give
 
 $$1+r+r^2+\cdots+r^n=\frac{1-r^{n+1}}{1-r},\qquad 1+r+r^2+\cdots=\frac1{1-r}.$$
 
-The first formula holds for each $r$ except $1$. The second one needs that the last box $r^{n+1}$ goes to $0$, and this happens exactly when $r$ lies between $-1$ and $1$. Oliver tried it with $r=2$. The second formula told him that $1+2+4+8+\cdots$ is $-1$, and for some minutes he planned to pay his debts in this way. But with $r=2$ the last box doubles each time, and the totals $1,3,7,15$ run away. There is no sum, and so the formula has nothing to talk about.
+The first formula holds for each $r$ except $1$. The second one needs that the last box $r^{n+1}$ goes to $0$. When does it? Take $r=0.9$ and stand the box on its head. $\frac1{0.9}$ is more than $1.1$. A number above $1$ that is multiplied by $1.1$ grows by at least $0.1$, so after $n$ times it is at least $1+\frac n{10}$, and that passes every bound. So the box itself, $0.9^n$, falls below every bound. It is the same for each $r$ between $0$ and $1$, only slower if $r$ is close to $1$. A minus sign only makes the box change sides. But $1$ stays $1$, $-1$ hops to and fro, and everything beyond them grows.
 
-Doctors need the first case. Somebody takes a pill of $200$ milligrams each morning, and by the next morning half of what was in the blood has gone. After the pill of the first day there are $200$ milligrams, then $300$, then $350$, then $375$. Will it rise for ever? No: the pills of all the days give $200\,(1+\frac12+\frac14+\cdots)=400$. The level goes to $400$ and never passes it.
+So the second formula holds exactly when $r$ lies between $-1$ and $1$. Oliver tried it with $r=2$, and it told him that $1+2+4+8+\cdots$ is $-1$. But with $r=2$ the last box doubles each time, and the totals $1,3,7,15$ run away. There is no sum, and the second formula must not be used.
+
+A doctor uses $r=\frac12$. Somebody takes a pill of $200$ milligrams each morning, and by the next morning half of what was in the blood has gone. After the pill of the first day there are $200$ milligrams, then $300$, then $350$, then $375$. Will it rise for ever? No: the pills of all the days give $200\,(1+\frac12+\frac14+\cdots)=400$. The level goes to $400$ and never passes it. On the eighth morning it is $398.4$.
 
 ![Figure 5. The medicine in the blood after the pill of each morning. The pale part is what is left of the days before. The dashed line is the sum of the series, 400 milligrams.](figs/05-en.svg)
 
-And you have met such a series at school, behind a decimal point. The number $0.3636\ldots$ is $\frac{36}{100}+\frac{36}{10000}+\cdots$, each term a hundredth of the last, so it is $\frac{36}{100}\cdot\frac{1}{1-\frac1{100}}=\frac{36}{99}=\frac4{11}$. In the same way $0.999\ldots$ is $\frac9{10}\cdot\frac{1}{1-\frac1{10}}=1$. It is not nearly $1$. It is a second name for $1$, because it means the place where $0.9$, $0.99$, $0.999$ go, and this is the bridge itself.
+And you have met such a series at school, behind a decimal point. The number $0.999\ldots$ is $0.9+0.09+0.009+\cdots$. It begins with $0.9$, and each term is a tenth of the last, so $r=\frac1{10}$ and the sum is $0.9\cdot\frac1{1-0.1}=1$. The dots mean the place where $0.9$, $0.99$, $0.999$ go, and this is the bridge itself. So $0.999\ldots$ is a second name for $1$. In the same way $0.3636\ldots$ begins with $0.36$ and has $r=\frac1{100}$. It is $\frac{0.36}{0.99}=\frac{36}{99}=\frac4{11}$.
 
 ## The winter rule
 
@@ -102,17 +104,17 @@ At the inn Euclid wanted to go in. When he was in, he wanted to go out. Alice ke
 
 $$1-1+1-1+1-1+\cdots$$
 
-The totals are $1,0,1,0,1,0$. Oliver put brackets round each pair, $(1-1)+(1-1)+\cdots$, and found that the room has $0$ cats in the end. Then he put them one place later, $1-(1-1)-(1-1)-\cdots$, and found $1$. He was willing to agree on half a cat. But the bet cannot be won for any number: ask for nearer than a quarter, and $1$ and $0$ cannot both be so near to the same place. This series has no sum, and the brackets have only skipped every second total.
+The totals are $1,0,1,0,1,0$. Oliver put brackets round each pair, $(1-1)+(1-1)+\cdots$, and found that the room has $0$ cats in the end. Then he put them one place later, $1-(1-1)-(1-1)-\cdots$, and found $1$. He was willing to agree on half a cat. But the bet cannot be won for any number: ask for nearer than a quarter, and $1$ and $0$ cannot both be so near to the same place. This series has no sum. The brackets have only skipped every second total: the first way keeps $0,0,0$ of the list, and the second way keeps $1,1,1$.
 
 ![Figure 7. The number of cats in the room. The totals jump for ever, so there is no number that they go to.](figs/07-en.svg)
 
-So before you calculate with an endless sum, ask if it has one. If it has, you may do some of the things that you do with other sums, and the reason is the same each time: do it with the totals first.
+So before you calculate with an endless sum, ask if it has one. If it has, you may do some of the things that you do with other sums. The reason is the same each time: do it with the totals first. If you double each term, each total doubles, and so the place where they go doubles too.
 
 | What you do | What happens |
 |---|---|
 | You leave out the first three walks | There is still a sum. It is smaller by $\frac78$, so it is $\frac18$ |
 | You double each term | The sum doubles |
-| You add two series term by term | Their sums add |
+| You add two series that have sums, term by term | The sums add |
 | You put brackets in a series that has a sum | The sum stays, because you only skip some totals |
 
 The first line says something that will be useful all the time. The first terms help to decide how large the sum is, but only the endless rest decides if there is one. And what still comes after the first $n$ terms, the **remainder**, goes to $0$ in each series that has a sum.
@@ -143,11 +145,13 @@ On the lid of the kettle there was still a little room, and Alice wrote round th
 | The bill goes on and has no end,
 | So do not add it all, my friend.
 | Write down the total up to here,
-| Add one more line. Do they draw near
-| To one fixed number? Very well:
-| That number is the sum to tell.
-| But if they hop or climb away,
-| There is no sum, do what you may.
+| And then the next. Do they draw near
+| One number, nearer than you ask?
+| That number ends the adder's task:
+| It is the sum. But if they fly
+| Past every mark, however high,
+| Or hop about from place to place,
+| There is no sum in such a case.
 :::
 
 In front of them lay the bridge. It was not finished. Its flat stones hung out over the water, and each one hung out a little less than the one above it. Their steps became smaller and smaller, like Lummane's walks. Does such a bridge have to stop somewhere over the river too?
@@ -162,7 +166,7 @@ In front of them lay the bridge. It was not finished. Its flat stones hung out o
 >
 > **Rules.** If $\sum a_k=A$ and $\sum b_k=B$, then $\sum(a_k+b_k)=A+B$ and $\sum c\,a_k=cA$. If one changes finitely many terms, the series still converges or still diverges. For a convergent series the remainder $S-s_n$ goes to $0$.
 
-How to read the signs: $\sum$ means "add up", the line below it says where the counting starts, and $\infty$ above it says that it has no last number. The $\varepsilon$ is what you ask for in the bet, and $N$ is the day that I name. The bars in $\lvert s_n-S\rvert$ make a distance out of a difference. For $\lvert r\rvert\ge1$ the terms $r^k$ do not go to $0$, so the totals never come to rest.
+How to read the signs: $\sum$ means "add up", the line below it says where the counting starts, and $\infty$ above it says that it has no last number. The $\varepsilon$ is what you ask for in the bet, and $N$ is the day that I name. The bars in $\lvert s_n-S\rvert$ make a distance out of a difference. The arrow in $b_k\to0$ is read "goes to" or "tends to": the numbers $b_k$ come as near to $0$ as you ask, and stay there, as in the bet. For $\lvert r\rvert\ge1$ each term $r^k$ has a size of at least $1$, so each total is at least $1$ away from the one before it. Such totals cannot all stay near one number.
 
 ## Alice's notebook
 
@@ -176,12 +180,12 @@ How to read the signs: $\sum$ means "add up", the line below it says where the c
 
 ## Think about it
 
-1. A lazier walker walks three quarters of the rest each day, not one half. What is the sum of these walks, if the whole way is $1$? Who is nearer to the bridge after three days?
+1. Another walker walks three quarters of the rest each day, not one half. What is the sum of these walks, if the whole way is $1$? Who is nearer to the bridge after three days?
 2. Lummane has a bad day at the beginning and walks only $10$ metres. After that the old rule holds again. Does the sum still exist? Does it change?
 3. Someone says: "Endlessly many numbers that are all greater than $0$ must add up to something endless." What do you show them?
 
 ::: {.answers}
-**Answers.** 1. The sum is $1$ again, for $\frac34+\frac3{16}+\frac3{64}+\cdots=\frac34\cdot\frac1{1-\frac14}=1$. Three quarters are more than one half, so this walker is not lazier at all: after three days only $\frac1{64}$ is left, and for Lummane it is $\frac18$. 2. It still exists, and it is still the whole way of $1024$ metres. The single terms are different, but each day still halves what is left. 3. The square in Figure 2. All the pieces are greater than $0$, and they lie side by side in a square of area $1$, so no total can ever pass $1$.
+**Answers.** 1. The sum is $1$ again, for $\frac34+\frac3{16}+\frac3{64}+\cdots=\frac34\cdot\frac1{1-\frac14}=1$. This walker is nearer: after three days only $\frac1{64}$ is left, and for Lummane it is $\frac18$. 2. It still exists, and it is still the whole way of $1024$ metres. The single terms are different, but each day still halves what is left. 3. The square in Figure 2. All the pieces are greater than $0$, and they lie side by side in a square of area $1$, so no total can ever pass $1$.
 :::
 
 ## History notes

@@ -8,7 +8,7 @@ TEXT = {
         whole='the total', third='one third of it', minus='−', blood='mg in the blood', morning='morning', limit='400', winter=['day 1', 'day 2', 'day 3', 'day 4'],
         cats='cats in the room', count='comings and goings', together='together',
         road=[('Endless list', 'the terms of a series'), ('Add with an end', 'the partial sums'), ('Where do they go?', 'the bet about nearness'),
-              ('To one number', 'it is the sum'), ('Up, or to and fro', 'there is no sum'), ('Tools', 'scissors and telescope')],
+              ('To one number', 'it is the sum'), ('Up, or to and fro', 'there is no sum'), ('Twins or telescope', 'two ways to find the sum')],
         titles=['A road of 1024 metres from an inn to a bridge, with tents at 512, 768, 896, 960 and 992 metres',
                 'A square that is cut into one half, a quarter, an eighth and so on. The rest in the corner is as large as the last piece',
                 'Ten dots that rise towards the line at 1024 metres. From the fourth dot on they lie in a grey band below the line',
@@ -16,13 +16,13 @@ TEXT = {
                 'Bars at 200, 300, 350, 375 and so on below a dashed line at 400',
                 'Four rows with a plus box and a minus box. Each minus box has the same fraction as the next plus box',
                 'Dots that jump between 1 and 0',
-                'Six boxes with arrows: endless list, add with an end, where do they go, to one number, no sum, tools']),
+                'A chain of three boxes: endless list, add with an end, where do they go. Then a fork: to one number, which is the sum, or up or to and fro, and there is no sum']),
     'vi': dict(
-        inn='quán trọ', bridge='cầu', day='ngày', metres='mét', left='phần còn lại', band='gần hơn 100 m', walked='đã đi',
-        whole='tổng', third='một phần ba tổng', minus='−', blood='mg trong máu', morning='buổi sáng thứ', limit='400', winter=['ngày 1', 'ngày 2', 'ngày 3', 'ngày 4'],
+        inn='quán trọ', bridge='cầu', day='ngày', metres='mét', left='phần còn lại', band='cách chưa tới 100 m', walked='đã đi',
+        whole='tổng riêng', third='một phần ba', minus='−', blood='mg trong máu', morning='buổi sáng thứ', limit='400', winter=['ngày 1', 'ngày 2', 'ngày 3', 'ngày 4'],
         cats='số mèo trong phòng', count='lượt ra vào', together='cộng lại',
-        road=[('Danh sách vô tận', 'các số hạng của chuỗi'), ('Cộng từng đoạn', 'các tổng riêng'), ('Chúng về đâu?', 'ván cược "gần bao nhiêu"'),
-              ('Về một số', 'đó là tổng của chuỗi'), ('Leo mãi, hay nhảy mãi', 'không có tổng'), ('Dụng cụ', 'cái kéo, kính viễn vọng')],
+        road=[('Danh sách vô tận', 'các số hạng của chuỗi'), ('Cộng dần từng số', 'các tổng riêng'), ('Chúng về đâu?', 'ván cược "gần bao nhiêu"'),
+              ('Về một số', 'đó là tổng của chuỗi'), ('Leo mãi, hay nhảy mãi', 'không có tổng'), ('Cặp, hay kính viễn vọng', 'hai cách tìm ra tổng')],
         titles=['Con đường 1024 mét từ quán trọ đến cầu, có lều ở mét thứ 512, 768, 896, 960 và 992',
                 'Hình vuông bị cắt thành một nửa, một phần tư, một phần tám và cứ thế. Phần còn lại ở góc to bằng mảnh cuối',
                 'Mười chấm leo dần tới vạch 1024 mét. Từ chấm thứ tư, các chấm nằm trong dải xám dưới vạch',
@@ -30,7 +30,7 @@ TEXT = {
                 'Các cột cao 200, 300, 350, 375 và tiếp tục, dưới đường đứt nét ở mức 400',
                 'Bốn hàng, mỗi hàng một ô cộng và một ô trừ. Ô trừ của hàng trên có cùng phân số với ô cộng của hàng dưới',
                 'Các chấm nhảy qua lại giữa 1 và 0',
-                'Sáu ô nối bằng mũi tên: danh sách vô tận, cộng từng đoạn, về đâu, về một số, không có tổng, dụng cụ']),
+                'Ba ô nối nhau: danh sách vô tận, cộng dần từng số, chúng về đâu. Rồi rẽ hai ngả: về một số thì đó là tổng, leo mãi hay nhảy mãi thì không có tổng']),
 }
 
 
@@ -137,7 +137,7 @@ def pills(t, num):
         old = v - 200
         s.rect(x, y0 - old * h, 44, old * h, BLUE, opacity=.35)
         s.rect(x, y0 - v * h, 44, 200 * h, BLUE, INK, 1, opacity=.8)
-        s.text(x + 22, y0 - v * h - 6 if n < 3 else y0 - v * h + 20, num(v, 0) if n < 4 else '', INK if n < 3 else '#fff', size=14, bold=True)
+        s.text(x + 22, y0 - v * h - 6 if n < 3 else y0 - v * h + 20, num(v, 0) if n < 4 else num(v, 1) if n == 7 else '', INK if n < 3 else '#fff', size=14, bold=True)
         s.text(x + 22, y0 + 20, n + 1, size=14)
     s.line(x0, y0 - 400 * h, x0 + 8 * w, y0 - 400 * h, ORANGE, 2.5, '7 5')
     s.text(x0 - 10, y0 - 400 * h + 5, t['limit'], at='end', size=15, bold=True)
@@ -182,9 +182,31 @@ def cat(t, num):
     return s
 
 
+def tree(s, boxes, links, w=208, h=68, down=118, y=14):
+    """Boxes at (column, row) and arrows between them. A box with several arrows below it is a question, and each arrow is one answer."""
+    at = [(350 + c * 234, y + r * down) for c, r, *_ in boxes]
+    for (x, top), (_, _, title, line, *fill) in zip(at, boxes, strict=True):
+        s.rect(x - w / 2, top, w, h, fill[0] if fill else SAND, INK, r=9, opacity=.18 if fill else 1)
+        s.text(x, top + 29, title, bold=True)
+        s.text(x, top + 51, line, size=14)
+    for a, ends in links:
+        x, top = at[a]
+        for b in ends:
+            bx, below = at[b]
+            if below == top:
+                side = 1 if bx > x else -1
+                s.arrow(x + side * (w / 2 + 3), top + h / 2, bx - side * (w / 2 + 3), top + h / 2, INK, 2)
+                continue
+            s.line(x, top + h + 3, x, top + h + 22, INK, 2)
+            s.line(x, top + h + 22, bx, top + h + 22, INK, 2)
+            s.arrow(bx, top + h + 22, bx, below - 3, INK, 2)
+
+
 def map_(t, num):
     s = Sheet(700, 214)
-    s.road(t['road'])
+    a, b, c, yes, no, tools = t['road']
+    tree(s, [(-1, 0, *a), (0, 0, *b), (1, 0, *c), (0, 1, *yes, BLUE), (1, 1, *no, ORANGE), (-1, 1, *tools)],
+         [(0, [1]), (1, [2]), (2, [3, 4]), (3, [5])])
     return s
 
 
