@@ -150,16 +150,16 @@ Oliver lau sạch tám mươi ba đường phấn. Giáo sư cho cậu viết đ
 ::: {.verse}
 **Viết trên sàn xưởng**
 
-| Trừ dần trên một đường xiên,
-|     Núm xoay từng nấc, ngồi yên đợi chờ.
-| Ô vuông lành lặn phất phơ,
-|     Xẹp đi một cái, hết cơ trốn rồi.
-| Vết cho ta tổng, vậy thôi,
-|     Tích thì định thức nói lời giúp ta.
-| Đường cong cắt, chạm, hay xa,
-|     Là hai, là một, hay là chẳng ai.
-| Khử hàng trước sẽ ra sai,
-|     Số nhà bên cạnh bắt hoài làm chi.
+| Lam-đa trừ dọc đường xiên,
+|     Núm xoay từng nấc, chớ nên hững hờ.
+| Ô vuông bẹp dí bất ngờ,
+|     Mũi tên hết chỗ trốn nhờ, ra đây!
+| Cộng vào, vết sẵn trong tay,
+|     Nhân vào, định thức nói ngay một lời.
+| Đường cong cắt, chạm, hay rời:
+|     Thì hai, thì một, hoặc rồi là không.
+| Khử hàng xin chớ nóng lòng,
+|     Khử rồi, số chẳng còn trong máy này.
 :::
 
 Cuộc tìm kiếm bắt đầu từ những mũi tên và kết thúc ở hai con số trên núm xoay. Alice để đài ở số $3$ rồi bỏ $(1;1)$ vào. Im lặng. Cô bỏ $(2;2)$, rồi $(-5;-5)$, và vẫn im lặng. Xem ra có khá nhiều mũi tên cùng ở một số. Ở đó có bao nhiêu mũi tên tất cả, và có phải lúc nào chúng cũng ở dọc một con đường không?

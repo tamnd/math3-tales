@@ -72,7 +72,7 @@ Oliver went round the whole circle to look for more. He put in arrow after arrow
 
 ![Figure 3. Twelve arrows of the same length, before and after. The circle becomes a long ellipse, and only the arrows on the two dashed lines keep their line.](figs/03-en.svg)
 
-In every other direction the arrow turned a little. This machine has two straight lines and no more.
+In every other direction the arrow turned a little, because it had some part along the pull and some part across. So this machine has two such lines and no more.
 
 ## What the number says
 
@@ -103,7 +103,7 @@ By now Oliver was sure that every machine hides two good streets, and that one o
 | Sideways push of a pile of paper | The bottom edge | 1 |
 | Quarter turn | None | None among the ordinary numbers |
 
-In the mirror a pole that stands up hangs down, so its $\lambda$ is $-1$. At noon the shadow of that pole is one point, so its $\lambda$ is $0$. That machine can never be undone, because nobody can tell from one point how high the pole was. In general, $0$ is an eigenvalue exactly when a square matrix has no inverse.
+In the mirror a pole that stands up hangs down, so its $\lambda$ is $-1$. At noon the shadow of that pole is one point, so its $\lambda$ is $0$. That machine can never be undone, because nobody can tell from one point how high the pole was. In general, a square matrix has the eigenvalue $0$ exactly when it has no inverse: some arrow has landed on zero, where the zero arrow lands too, and nobody can send both back.
 
 A pile of paper that is pushed sideways keeps only its bottom edge, since every other line leans over. And a quarter turn has no favourites. It turns everybody, so nobody stays on their line. Oliver turned the paper for some time, in case the arrow was hiding, but it was not.
 

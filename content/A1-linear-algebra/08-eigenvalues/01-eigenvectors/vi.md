@@ -72,7 +72,7 @@ Oliver đi hết một vòng tròn để tìm thêm. Cậu lần lượt bỏ v�
 
 ![Hình 3. Mười hai mũi tên dài bằng nhau, trước và sau khi qua máy. Đường tròn thành một elip dài, và chỉ những mũi tên trên hai đường nét đứt là còn ở nguyên đường của mình.](figs/03-vi.svg)
 
-Ở mọi hướng khác, mũi tên đều lệch đi một chút. Cỗ máy này có đúng hai đường thẳng như thế, không hơn.
+Ở mọi hướng khác, mũi tên đều lệch đi một chút, vì nó có cả phần dọc lẫn phần ngang. Vậy cỗ máy này có đúng hai đường thẳng như thế.
 
 ## Con số cho biết điều gì
 
@@ -103,7 +103,7 @@ Có một mũi tên phải mời ra ngoài, đó là mũi tên dài bằng khôn
 | Xô nghiêng một chồng giấy | Cạnh đáy | 1 |
 | Quay một phần tư vòng | Không có | Không có số thực nào |
 
-Trong gương đặt trên sàn, cây cột đứng thẳng sẽ chúc xuống, nên nó có $\lambda=-1$. Giữa trưa, bóng của cây cột chỉ còn một điểm, nên nó có $\lambda=0$. Cỗ máy ấy không thể làm ngược lại được, vì nhìn một điểm thì không ai biết cây cột từng cao bao nhiêu. Nói chung, $0$ là trị riêng của một ma trận vuông đúng khi ma trận ấy không có nghịch đảo.
+Trong gương đặt trên sàn, cây cột đứng thẳng sẽ chúc xuống, nên nó có $\lambda=-1$. Giữa trưa, bóng của cây cột chỉ còn một điểm, nên nó có $\lambda=0$. Cỗ máy ấy không thể làm ngược lại được, vì nhìn một điểm thì không ai biết cây cột từng cao bao nhiêu. Nói chung, một ma trận vuông có trị riêng $0$ đúng khi nó không có nghịch đảo: đã có một mũi tên rơi vào điểm không, là chỗ của vector không, thì không cách nào trả cả hai về chỗ cũ.
 
 Chồng giấy bị xô nghiêng chỉ giữ được cạnh đáy, còn mọi đường khác đều ngả đi. Phép quay một phần tư vòng thì không thiên vị ai. Nó quay tất cả, nên chẳng ai còn ở trên đường của mình. Oliver xoay tờ giấy mãi, phòng khi mũi tên đang trốn ở đâu đó, nhưng không có mũi tên nào trốn cả.
 
@@ -135,16 +135,14 @@ Hội đồng thị trấn quyết định giữ lại tấm bản đồ cao su,
 ::: {.verse}
 **Mấy dòng chữ nhỏ trên bản đồ cao su**
 
-| Kéo căng một tấm bản đồ,
-|     Mũi tên lớp lớp xô bồ đổi phương.
-| Có đôi cô vẫn một đường,
-|     Dài ra, ngắn lại, chẳng vương ngả nào.
-| Số âm quay gót trở vào,
-|     Số không thì mất, tìm sao thấy người.
-| Một cô đã vững, vui cười,
-|     Cả đường, dài ngắn, mấy mươi chẳng rời.
-| Gặp khi máy chỉ quay thôi,
-|     Trăm con phố cũ chẳng nơi nào còn.
+| Bản đồ bị kéo một chiều,
+|     Mũi tên phần lớn ngả xiêu khỏi đường.
+| Vài tên vẫn thẳng như thường,
+|     Dài ra, ngắn lại, vẫn đường ấy thôi.
+| Số âm thì ngược đầu rồi,
+|     Số không, cả phố về ngồi điểm không.
+| Máy quay, tìm mãi chẳng xong,
+|     Đường nào cũng lệch, đừng mong đường nào.
 :::
 
 Alice vẫn chưa bằng lòng. Họ tìm được hai con đường tốt chỉ vì Oliver vội ra ga cho đỡ ngượng. Một cỗ máy lạ thì làm gì có nhà ga. Chẳng lẽ phải thử từng hướng một, hết cả vòng tròn, hay có cách nào bắt những mũi tên ấy tự ra mặt?
