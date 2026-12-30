@@ -1,228 +1,174 @@
 ---
-title: A Tower without a Last Floor
+title: The Tower Without a Lowest Floor
+form: 2
+quote: "I rang first, and I do not intend to be the one who stops."
+by: "The bell on the left"
 ---
 
-::: sofar
-**The story so far.** The chimes play again, with 30 and 13 teeth instead of 67 and 29, and until Friday that is right enough. On Tuesday evening a grandmother with a baby on her arm asked when the two brass figures, Day and Night, will stand together on the noon line again. Oliver told her that this was easy. One only needed the right two numbers. Now it is Wednesday, day 45.
+The customer was a tiler, and he had brought half a tile. The other half was at home, for he had cut a square tile from corner to corner. He makes floors in which the whole tiles and the halves stand side by side, and he wanted a machine with two wheels: when the large wheel has rolled along the cut edge once, the small one has rolled along a straight edge once. "I only need the two numbers of teeth," he said. "I can wait."
+
+He has a comfortable chair now. Urradom measured the long edge with the short one, as she always does. It went in once, and a bit was left over. The bit went into the short edge twice, and a smaller bit was left over. The smaller bit went into the first one twice. The next one went in twice. And the next one twice.
+
+She wrote $1$ on the roof of a new tower, and under it $2$, and $2$, and $2$. The strip of paper left the house. Oliver supposed that somebody had cut the tile badly. Alice was not so sure. Will the tower come to an end, a little later than usual, or will it never do so? And if it never does, is it still a number at all?
+
+## The bit that comes back
+
+No measuring can decide this. After nine floors or so the bits are thinner than a hair, and nobody can say of a hair whether it goes into the next one exactly. One has to think instead.
+
+If the short edge is $1$ long, then the square on the cut edge is $1+1=2$, by Pythagoras. So the cut edge is $\sqrt2$ long, and this is the number that Urradom has to measure. Its whole part is $1$, and the bit is $\sqrt2-1$. Now $1$ must be divided by the bit. Here a small piece of luck helps: $(\sqrt2-1)(\sqrt2+1)=2-1=1$. So
+
+$$\frac{1}{\sqrt2-1}=\sqrt2+1.$$
+
+The whole part of $\sqrt2+1$ is $2$. And what is left over? $\sqrt2+1-2$, which is $\sqrt2-1$. It is the same bit that we had before.
+
+The same bit gives the same question, and the same question gives the same answer. So the next floor is a $2$ again, with the same bit under it, and so on for ever:
+
+$$\sqrt2=[1;2,2,2,2,\dots]$$
+
+One can also see it. Take a rectangle with the short side $1$ and the long side $\sqrt2+1$, and cut off two squares. The piece that remains has the same shape as the whole rectangle, only smaller. Two squares can be cut from it as well, and there again a small rectangle of the same shape remains.
+
+![Figure 1. The long edge is measured with the short one. After the first step, each bit goes twice into the one before.](figs/01-en.svg)
+
+![Figure 2. Cut off two squares, and the old shape remains. So the cutting has no end.](figs/02-en.svg)
+
+A tower ends exactly when its number is a fraction of whole numbers. This tower does not end, so $\sqrt2$ is no such fraction. It is **irrational**. There are no two wheels in the world for this customer, and it was some time before anybody told him.
+
+## Two bells
+
+But one can cut the tower off somewhere. The upper floors give the convergents $\frac11,\frac32,\frac75,\frac{17}{12},\frac{41}{29}$, and those are wheels that one can cut. Urradom has two bells over the bench for testing. The one on the left is called Too Little, and rings when the large wheel has too few teeth. The one on the right is called Too Much. Each rings as loudly as the error is large.
+
+One can find out without decimals which bell has to ring. The number $\frac pq$ is smaller than $\sqrt2$ exactly when $p^2$ is smaller than $2q^2$.
+
+| Wheels | $p^2$ | $2q^2$ | Distance from $\sqrt2$ | Which bell? |
+|---|---:|---:|---:|---|
+| $\frac11$ | $1$ | $2$ | $0.41421$ | Too Little |
+| $\frac32$ | $9$ | $8$ | $0.08579$ | Too Much |
+| $\frac75$ | $49$ | $50$ | $0.01421$ | Too Little |
+| $\frac{17}{12}$ | $289$ | $288$ | $0.00245$ | Too Much |
+| $\frac{41}{29}$ | $1681$ | $1682$ | $0.00042$ | Too Little |
+
+The bells ring strictly in turn, and each time more softly. (The two columns of squares miss each other by $1$ each time. That is worth a thought, and you will find one at the end of the tale.)
+
+![Figure 3. The convergents of the root of 2 lie in turn below the line and above it. (Small distances are drawn larger than they are.)](figs/03-en.svg)
+
+Why in turn? To cut the tower off means to throw away the bit on the lowest floor that is left. So the number on this floor is too small. One floor higher we divide $1$ by it, and $1$ divided by too small a number is too large. One more floor up, it is too small again. Each floor on the way to the roof turns the error round. If we stop at the roof itself, the result is too small. If we stop at floor $1$, it is turned round once and is too large, and at floor $2$ it is turned round twice. Nothing in this depends on $\sqrt2$. The bells ring in turn for each number whose tower does not end.
+
+::: {.verse}
+**Two Bells**
+
+| "Too little!" said one on the left with a boom.
+|     "Too much!" said the one on the right.
+| They rang at each other across the whole room,
+|     And softer and softer all night.
+|
+| And somewhere between them, as thin as a hair
+|     And thinner at each of their calls,
+| There waits for the wheels that will never be there
+|     A number with bells for its walls.
 :::
 
-From below they looked like two chess pieces. From the ladder they were as large as children. Day had a sun for a head, and her brass was yellow. Night had a blue cloak, and one could see that somebody had dusted him every week for ninety years.
+## How far away is it still?
 
-Between them, exactly on the noon line, hung a small silver bell.
+If one convergent is too small and the next is too large, then the number itself stands between them. And we know how far two neighbours are apart. When one multiplies them crosswise, the products differ by $1$, so the distance is $1$ divided by both denominators. For $\frac{41}{29}$ and the next one, $\frac{99}{70}$, this is $\frac{1}{29\cdot70}=\frac1{2030}$. So $\frac{41}{29}$ misses $\sqrt2$ by less than $\frac1{2030}$, and we know it without knowing one digit of $\sqrt2$.
 
-"I've never heard that one," said Urradom, who held the ladder. "It only rings if both of them touch it, she from below and he from above. In the same moment."
+This also answers the question whether the endless tower is a number. The rule for the denominators is: floor times the last, plus the one before. As each floor is at least $1$, a new denominator is at least the sum of the two before it. So the denominators grow at least as fast as $1,1,2,3,5,8,13$, and the gap between the two bells becomes smaller than any size that one can name. In such a gap there is room for only one number. This number is what we mean by $[1;2,2,2,\dots]$.
 
-"When did they last do it?" asked Alice.
+![Figure 4. Three looks through a stronger and stronger glass. The gap between two neighbours closes on one point.](figs/04-en.svg)
 
-"On the first day. My grandmother put both of them on the line and let them go."
+The tiler took $17$ and $12$ in the end. For an edge of one metre, the cut edge is then wrong by $2.5$ millimetres. With $41$ and $29$ it would be $0.4$ millimetres, and with $99$ and $70$ about as much as a hair. He asked the price of each and said that his floors were for people with shoes on.
 
-Since then Day had been walking on the small ring, once round from noon to noon. Night walked just as fast, but his ring was longer, and so he needed almost thirty-four hours. Whenever he came to the line, she was somewhere else.
+## Oliver writes a tower of his own
 
-"Every two rims have a pair of numbers," said Urradom. "So many times round for her, so many times round for him, and there they stand. I've cut wheels for thirty years, and I've never met two rims without a pair. It's on my sign, too."
+Until now there was a number first, and then came the tower. Oliver wanted to do it the other way round. He took a strip and wrote down whatever came to his mind, and what came to his mind was $0,1,2,3,4,5$ and so on. Which number is $[0;1,2,3,4,5,\dots]$? Perhaps none. He had not asked anybody.
 
-## Strips as long as the street
+The rule makes the convergents: $\frac01,\frac11,\frac23,\frac7{10},\frac{30}{43},\frac{157}{225}$. The bells rang at once, Too Little for $\frac01$, Too Much for $\frac11$, then for $\frac23$ and $\frac7{10}$, and they came nearer to each other as before. The last two are $0.6977$ and $0.6978$, and they are only $\frac1{9675}$ apart. Between them stands Oliver's number, $0.69777\dots$, which nobody had ever ordered.
 
-The apprentice already knew how to do that. He laid a strip of brass around each of the two rings. This time they were strips of four metres and more, and they had to go out of the door with them and lay them down on the street.
+It works with each endless list, if only the numbers under the roof are whole and at least $1$. The reason is the one that we have just had: the denominators grow, and so the gap closes. That there really is a point where the gap closes, and no hole in the line, is something that one takes on trust here. The condition is necessary. If one allows the floor $-1$ under the roof $1$, the tower $1+\frac1{-1}$ is $0$, and the floor above it would have to divide by zero.
 
-The short one went into the long one once. The rest went into the short one twice. That rest went into the one before it twice. The next one twice. And again twice.
+And what if somebody measures Oliver's number? He gets back Oliver's list. What hangs under a roof is $1$ divided by something larger than $1$, so it lies between $0$ and $1$. Thus the roof must be the whole part, and on each lower floor it is the same. So each irrational number has exactly one endless tower, and each endless tower belongs to exactly one irrational number.
 
-"Two, two, two," said the apprentice. "It's getting boring."
+## The slowest tower of all
 
-"It'll come soon," said Urradom.
+Alice asked which tower is the simplest. It is the one with nothing but $1$ on its floors, $[1;1,1,1,\dots]$. Call its number $\varphi$ (say "fie"). Under the roof there hangs the same tower once more, so $\varphi=1+\frac1\varphi$. Multiply by $\varphi$, and you get $\varphi^2=\varphi+1$. The positive solution is $\varphi=\frac{1+\sqrt5}2$, about $1.618$. This is the **golden number**. A rectangle with these sides has room for one square, and the piece that remains has the old shape.
 
-After the seventh rest they had a piece of brass on the pavement that was as wide as a pea. The apprentice put on Urradom's magnifying glass and counted. He got two. Urradom got three. Oliver blew on it, and then it was gone.
+![Figure 5. In the golden rectangle one square is cut off each time, and the old shape remains.](figs/05-en.svg)
 
-"We must measure more exactly," said Urradom.
+One might think that the simplest tower is also the fastest. The three towers had a race. The table shows the denominators, floor by floor, for the golden number, for $\sqrt2$, and for $\pi=[3;7,15,1,292,\dots]$.
 
-Oliver was still on his knees. He thought of Monday. On Monday it had stopped, and he himself had said why: whole teeth, and each rest shorter than the one before, so there is no room to do it for ever. But why should it stop *here*? Who had said that there were teeth in these rings?
+| Tower | Floor $0$ | Floor $1$ | Floor $2$ | Floor $3$ | Floor $4$ |
+|---|---:|---:|---:|---:|---:|
+| Golden number | $1$ | $1$ | $2$ | $3$ | $5$ |
+| $\sqrt2$ | $1$ | $2$ | $5$ | $12$ | $29$ |
+| $\pi$ | $1$ | $7$ | $106$ | $113$ | $33\,102$ |
 
-"May I go up again?" he asked.
+The larger the floors, the faster the denominators grow, and the faster the gap closes. After four floors $\pi$ is known to nine decimals. The golden number has got as far as $\frac85$ and is still wrong by $0.018$. With $1$ on each floor each denominator is just the sum of the two before it, and these are the numbers of Fibonacci. No endless tower can grow more slowly.
 
-## The corner of the napkin
+## The road so far
 
-Up there he did not look at the figures. He looked at what was between the rings. There was a square brass plate. The small ring lay inside it and just touched its four sides. The large ring lay around it and just touched its four corners.
+![Figure 6. From half a tile to a tower for each number.](figs/06-en.svg)
 
-"So the small ring is as wide as the plate," he said when he was down again. "And the large one is as wide as the plate from corner to corner. If one ring is twice as wide as another, it's twice as long, too. So I don't need the rings at all. I only need a square. The side, and the line from corner to corner."
+The tower of a number that is no fraction does not end, and that does no harm. If you cut it off, you make an error, and you know its side and nearly its size.
 
-![Figure 1. The small ring is as wide as the side of the square plate. The large ring is as wide as the line from corner to corner.](figs/1-rings.svg)
+::: {.verse}
+**The Slowest Tower**
 
-Edmund had packed four paper napkins with the lunch, and they were square. Oliver took one. He had to lay the side on the long line, that was the first step of the strips. With a napkin that is easy, for one can fold it. He folded so that the upper edge came to lie exactly on the line from corner to corner.
-
-It fitted once. And what was left of the line stuck out below, and with it a little corner of the napkin, on which nothing lay.
-
-Do it too, before you read on. Take a square piece of paper, and fold one side on the line from corner to corner. Then look at the corner that is still uncovered. What shape does it have? And where have you seen that shape before?
-
-![Figure 2. The upper side is folded on the long line. The red corner is not covered. It is half a square.](figs/2-fold.svg)
-
-"That's half a square," said Oliver.
-
-"A small one," said Alice.
-
-"But a square. This short side here is the rest, that's what is left of the long line. And the long side of the little corner is a piece of the edge of the napkin." He laid his finger on it. "Now I have to lay the rest on the edge. It goes on it once here, where the paper is folded over. And then there's still the long side of the little corner. And on that..."
-
-He stopped.
-
-"On that you have to lay the short side," said Alice.
-
-"The side of a square on the line from corner to corner," said Oliver. "But I've just done that. That's where I *started*."
-
-Nobody spoke. He folded the little corner in the same way, and in it there was a smaller one. He folded that one as well. After that the paper was too thick.
-
-"Once it fits and once more, that's two," he said quietly. "And then it's the same picture again, only smaller. So two again. And then the same picture again. It isn't getting boring because we measure badly. It's always two. It has no last floor!"
-
-$$1+\dfrac{1}{2+\dfrac{1}{2+\dfrac{1}{2+\cdots}}}$$
-
-## Not yet, already gone
-
-"That doesn't matter to me," said Urradom. "Let it have as many floors as it likes. Which pair?"
-
-"None," said Oliver.
-
-It took a while until this word had arrived everywhere. If there were a pair, he said, then the two rings would have whole teeth, and the strips would have to come down to one tooth some time. With these two they never do.
-
-"Then we'll go down as far as we can," said Urradom. "What did you do yesterday, girl? Floor times the last one."
-
-Alice wrote it down without a word: twice the last one, plus the one before.
-
-$$\frac11,\ \frac32,\ \frac75,\ \frac{17}{12},\ \frac{41}{29},\ \frac{99}{70}$$
-
-"Seven and five," said Urradom. "In five rounds of Night, Day goes round seven times."
-
-"Seven times and a bit," said Oliver. "When he comes to the line, she's already gone. Twenty-eight centimetres."
-
-"Seventeen and twelve?"
-
-"Then she isn't there yet. She's still twelve centimetres away."
-
-"Forty-one!"
-
-"Already gone. Five centimetres."
-
-"Ninety-nine," said Urradom. For these she had both the plates.
-
-"Not there yet. It's two centimetres." Oliver had put the numbers on both sides of a line. "She's always too late, too early, too late, too early. And each time it's nearer than it has ever been. But the bell doesn't ring for two centimetres."
-
-![Figure 3. Night is on the noon line. Where is Day? After 3, 7, 17, 41 and 99 days she is once in front of it and once behind it, and always nearer.](figs/3-misses.svg)
-
-::: {.play #silver-bell}
-![](figs/play-still.svg)
-
-**The silver bell.** Let Night walk round after round, and see where Day is when he comes to the noon line. With two of the three clocks the bell rings some day. On paper: write 1 and 1, then 3 and 2, and go on with twice the last one plus the one before. Square the upper number, and compare it with twice the square of the lower one.
+| One, and under it a one,
+| And a one when that is done:
+| Smallest steps that one can take,
+| Slowest tower one can make.
+|
+| Twos and sevens hurry past.
+| Towers with large floors are fast.
+| Going down by one and one
+| Is the slowest way to run.
 :::
 
-## Behind the clock
-
-There was a small door behind the clock, for the person with the oil can. Urradom had opened it a thousand times, and always at noon, when the sun shone on the front. But now it was five o'clock, and the light came in from the side. It ran flat over the inside of the door, and there were scratches in the brass.
-
-"That's her hand," said Urradom.
-
-They were numbers, one under the other. The first was 3. Under it stood 7, and 17, and 41, and 99, and beside each of them was a little line, once on the left and once on the right. She had known it. She had sat behind the clock with a lamp and waited, and she had scratched in each day on which it had been nearer than ever before. After the eleventh number there were some words.
-
-"*19,601,*" read Urradom. "*I can see no gap any more. A sheet of paper would just fit in. It did not ring. I shall not tell them.*"
-
-![Figure 4. The inside of the small door. The little lines say on which side of the noon line Day stood.](figs/4-door.svg)
-
-"That's more than fifty-three years," said the professor after a while.
-
-"She was eighty then," said Urradom. She put her thumb on the last number, as if she had to count its teeth.
+Late in the evening the bells were still ringing, but one had to put one's ear to them. Oliver had cut a wheel with thirty teeth in the meantime. It was not in any tower, and he was rather proud of it. He would like to know whether a wheel that is not in the tower cannot do better all the same.
 
 ## The mathematical secret
 
-The line from corner to corner of a square with side 1 is $\sqrt2$ long. Oliver's napkin shows that its tower never ends:
+> **Theorem 1.** Let $x$ be irrational with the convergents $\frac{p_n}{q_n}$, and let $x_{n+1}$ be the number that stands at floor $n+1$ before its whole part is taken off. Then for $n\ge0$
+>
+> $$x-\frac{p_n}{q_n}=\frac{(-1)^n}{q_n(x_{n+1}q_n+q_{n-1})}$$
+>
+> and therefore
+>
+> $$\frac1{q_n(q_n+q_{n+1})}<\left|x-\frac{p_n}{q_n}\right|<\frac1{q_nq_{n+1}}\le\frac1{q_n^2}.$$
+>
+> **Theorem 2.** The convergents with even $n$ increase and are smaller than $x$, those with odd $n$ decrease and are greater than $x$. The denominators satisfy $q_n\ge F_{n+1}$, where $F_1=F_2=1$ and $F_{k+2}=F_{k+1}+F_k$.
+>
+> **Theorem 3.** Let $a_0,a_1,a_2,\dots$ be whole numbers with $a_n\ge1$ for $n\ge1$. Then there is exactly one irrational number $x=[a_0;a_1,a_2,\dots]$, and its partial quotients are these $a_n$.
+>
+> **Examples.** $\sqrt2=[1;2,2,2,\dots]$ and $\dfrac{1+\sqrt5}2=[1;1,1,1,\dots]$.
 
-$$\sqrt2=[1;2,2,2,\dots]$$
+The factor $(-1)^n$ is the bell: it is $1$ for even $n$, when the convergent is too small, and $-1$ for odd $n$. The formula in Theorem 1 comes from the number in the hole. One writes the whole tower as the upper floors with $x_{n+1}$ hung under them, $x=\frac{x_{n+1}p_n+p_{n-1}}{x_{n+1}q_n+q_{n-1}}$, and subtracts $\frac{p_n}{q_n}$. The left side of the second line says that the error is not much smaller than the bound either.
 
-One can also see it by calculation. Because $(\sqrt2-1)(\sqrt2+1)=1$, the rest $\sqrt2-1$ is the same as one over $\sqrt2+1$. And so
+## Alice's notebook
 
-$$\sqrt2+1=2+\frac1{\sqrt2+1}$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Irrational number | The same bit comes back, so the measuring never ends | To know that no two wheels fit exactly |
+| Error in turn | Too Little on the left, Too Much on the right | To catch a number between two fractions |
+| Size of the error | A gap of $1$ divided by both denominators | To know how good a wheel is without digits of the number |
+| An endless list is a number | Oliver's list, and the bells close in on it | To make irrational numbers as one likes |
+| Golden number | One square cut off, and the old shape remains | The slowest tower, for comparison |
 
-On the right, under the line, stands the same number as on the left. So one can put it in again and again, and each time a floor 2 appears.
+## Think about it
 
-A number that is not a fraction of two whole numbers is called **irrational**. In 7.1 a tower had a last floor exactly when the number was a fraction. So **the irrational numbers are the ones whose tower has no end.** Each of them has exactly one tower, and each tower without an end, with whole floors that are at least 1 after the first one, belongs to exactly one irrational number.
+1. Which towers belong to $\sqrt2-1$ and to $\frac1{\sqrt2}$?
+2. Oliver's friend writes the list $3,3,3,3,\dots$ on each floor. Which equation does the number satisfy, and what is the number?
+3. In the table $p^2$ and $2q^2$ always differ by $1$. After the wheels $\frac pq$ come the wheels $\frac{p+2q}{p+q}$. Try it, and then find out what becomes of $p^2-2q^2$ in this step.
 
-What use is a tower if one never comes to the bottom? One stops where one likes, and one always knows how good it is. The convergents lie in turn below and above the true number $x$, and it always stands between two neighbours. These are only $\frac1{q_nq_{n+1}}$ apart, as you saw in 7.2. So
-
-$$\left|x-\frac{p_n}{q_n}\right|<\frac1{q_n\,q_{n+1}}$$
-
-The numbers $q_n$ grow, and what is left between two neighbours shrinks to nothing. No other number has room there.
-
-## Try it at home: squares from a sheet of A4
-
-A sheet of A4 is 297 millimetres long and 210 wide. Cut off the largest square that you can. From the strip that is left, again cut off the largest squares that you can, and so on. You get one large square, then two, then two, then two, always two. The rest always has the same shape as the strip before it. At the end two squares of three millimetres are left, and then it stops, although it should not. The people who made the rule for the paper meant $\sqrt2$, but they wrote down whole millimetres, and so your sheet is the pair 99 and 70.
-
-## Puzzles
-
-1. Which two days come after 99 on the door? And on which side of the line is Day on each of them?
-2. The tower $[2;4,4,4,\dots]$ has nothing but fours after the first floor. Find the first four fractions and square them. Which number is it?
-3. A sheet of paper has a strange shape. If you cut off a square, the rest has the same shape as the whole sheet, only smaller. What is the tower of its long side by its short side? And can both sides be a whole number of centimetres?
-
-::: answers
-**1.** Twice 99 and 41 is 239, twice 239 and 99 is 577. On day 239 she is already gone, and on day 577 she is not there yet. **2.** $\frac21,\frac94,\frac{38}{17},\frac{161}{72}$. The squares are 4, a bit more than 5, a bit less than 5, and $\frac{25921}{5184}$, and 5 would be $\frac{25920}{5184}$. The number is $\sqrt5$. **3.** The square fits once, and then everything starts again. So the tower is $[1;1,1,1,\dots]$. The sides cannot both be whole numbers, because then the cutting would have to stop.
+::: {.answers}
+**Answers.** 1. $\sqrt2-1=[0;2,2,2,\dots]$, because only the roof changes. And $\frac1{\sqrt2}=[0;1,2,2,2,\dots]$, because $1$ divided by a number greater than $1$ puts a roof $0$ on its tower. 2. $x=3+\frac1x$, so $x^2=3x+1$ and $x=\frac{3+\sqrt{13}}2$, about $3.303$. 3. From $\frac75$ one gets $\frac{17}{12}$, and so on. $(p+2q)^2-2(p+q)^2=p^2+4pq+4q^2-2p^2-4pq-2q^2=-(p^2-2q^2)$. So only the sign changes. It begins with $1-2=-1$, and therefore it is $1$ or $-1$ for ever.
 :::
 
-## Where the story is not quite true
+## History notes
 
-A real figure of brass is not a point, and a real bell would already ring for a sheet of paper. On a real clock Day and Night would have met after a few years, or what one calls meeting. The two numbers can never do it. And no pair of scissors and no fold can show that something goes on for ever. What shows it is the thought that the little corner has exactly the same shape as the whole.
+**Cataldi and the root of 18.** Pietro Antonio Cataldi, a mathematician of Bologna, published a small book in 1613 about the shortest way to find the square root of a number. In it he writes the root of $18$ as $4$ and a fraction that goes on under the line, with an $8$ on each floor and a $2$ above each line. (Our towers allow only $1$ above the line, so his is a relative of ours.) He worked out the fractions that one gets by stopping, and he noticed that they are in turn greater and smaller than the root. He had heard both bells.
 
-## On the landing
+*Source: J. J. O'Connor and E. F. Robertson, "Pietro Antonio Cataldi", MacTutor History of Mathematics Archive.*
 
-At six the eighth bell rang from the other hill. The grandmother had come early. She stood in front of the clock with the baby and looked up at Oliver, and Oliver looked at his shoes.
+**A tower that was not believed.** Around 1655 William Brouncker, who later became the first president of the Royal Society, found an endless tower for $\frac4\pi$. It has $1$ on the roof and $2$ on each floor below, and above the lines stand the odd squares $1,9,25,49$ and so on. John Wallis put it into his book *Arithmetica Infinitorum*. Christiaan Huygens had strong doubts about it. He gave them up when Brouncker used his tower to work out the first ten decimal places of $\pi$ correctly. A tower without a lowest floor had turned out to be as solid as a number.
 
-"I said it was easy," he said. "It isn't. They'll never do it again. There aren't two numbers for that."
-
-She said nothing for a long time. Night came along on his ring, and Day was somewhere on the other side.
-
-"But they do come nearer?" she asked.
-
-"Yes. Each time nearer than ever before."
-
-"And when is the next time?"
-
-Oliver calculated it on his cuff, twice the last one and the one before. "On day 47,321," he said. "That's in thirty-nine years and a half."
-
-The grandmother moved the baby to the other arm. "Then *she* will look for me," she said. "Write it down for her. With the hour."
-
-When they came back to the workshop, the sign lay on the bench. Urradom had her thinnest brush in her hand. Between the second and the third word there was hardly any room, but she was used to small spaces. WHEELS FOR ALMOST EVERYTHING, it said now.
-
-"If there isn't a pair for everything," said the apprentice, "what about the year?"
-
-::: verse
-| She walks the short way, he the long,
-| and neither of them stands.
-| The bell is waiting for its song,
-| the clock has turned its hands.
-| Not yet, too soon, not yet, too soon:
-| each time a smaller space.
-| They'll never share the stroke of noon,
-| and still they keep their pace.
-:::
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · Too large, too small, too large**
-
-In 1613 Pietro Cataldi of Bologna published a book on "a very short way of finding the square root of numbers". He took 18 as an example. Its root is 4 and a bit, and he put a new row under the last one, again and again. So he got $\frac{17}4$, which is too large, then $\frac{140}{33}$, which is too small, then $\frac{577}{136}$, which is too large again but already right to five places. He went on to the fifteenth fraction. He saw that they are larger and smaller than the root in turn. His rows are not always ones above the line, as in this tale, but it is the same idea.
-
-*Source: MacTutor History of Mathematics, "Pietro Cataldi".*
-:::
-
-::: card
-**In their own words · At seventeen he stopped**
-
-Plato tells of a lesson of Theodorus of Cyrene. Theodorus took squares of three square units, of five, and so on, and he proved that their sides cannot be measured with the unit of length. He took "all the separate cases up to the root of seventeen square units, at which point, for some reason, he stopped". Plato does not say what the reason was, and nobody knows how Theodorus proved it. In 1915 H. G. Zeuthen proposed that he took the shorter length away from the longer one, over and over, and showed that this never ends.
-
-*Source: MacTutor History of Mathematics, "Theodorus of Cyrene".*
-:::
-
-::: links
-**Next tale:** 7.4, *The Best Wheel in the Box*, where a spot of sunlight has the last word.
-
-**Look back:** T1 7.1, *What Is Left Over Is Divided Again*, for the reason why it must stop with whole teeth, and T1 7.2, *The Tower Read from the Top*, for the rule that made the days on the door.
-
-**A postcard from the station N10** (Dynamical Systems): *"Dear Oliver, here somebody always walks round a ring and never comes back to the same place. We have given up waiting and count how near they come. It is a good profession. Edmund & Sons, Almost There Branch."*
-
-**In the Math3 Handbook:** T1, section 7.3, theorem `thm:cfr-error` and proposition `prop:cfr-alternating`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "William Brouncker", MacTutor History of Mathematics Archive.*
