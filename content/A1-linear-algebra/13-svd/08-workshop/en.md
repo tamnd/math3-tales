@@ -1,0 +1,123 @@
+---
+title: The Clerk's Sunday
+form: 2
+---
+
+One can. One can even try it in slippers.
+
+On Sunday morning the telegraph clerk cleared his kitchen table. He laid out scissors, a glass, a pen, a bag of dried beans, and an old shirt to which nobody was attached any longer. Then he wrote a form for each experiment, with number and time, for that is how he was used to doing things.
+
+## The laboratory
+
+### First experiment: which cross stays square?
+
+A machine makes an ellipse of a disc. If one draws a cross at right angles on the disc, it mostly comes out askew. But one cross stays at right angles, and its two arms are then the half length and the half width of the ellipse. This is the special cross, and the lengths of the arms are the singular values. You must find it.
+
+::: {.play #cross-turner}
+![](figs/01-en.svg)
+
+**The turner.** Turn the cross on the disc until the corner that comes out has 90 degrees. First guess whether you must turn it a little or a lot. When you think that it is square, press the button. Then read the two lengths. One of the four machines has a surprise in it.
+
+On paper: the machine with 3 and 0, 4 and 5 sends the arrow $(x;\,y)$ to $(3x;\,4x+5y)$. Send three crosses through it, first $(1;\,0)$ and $(0;\,1)$, then $(0.8;\,0.6)$ and $(-0.6;\,0.8)$, last $(0.6;\,0.8)$ and $(-0.8;\,0.6)$. From the two arrows that come out, multiply the first numbers, multiply the second numbers, and add. This is the test for right angles from Chapter 10. You get $20$, then $5.6$, then $-5.6$. Above 0 the corner is too narrow, below 0 it is too wide. So the right place is between the last two crosses. Where?
+:::
+
+The clerk noted: *20, too narrow. 5.6, still too narrow. −5.6, too wide.* Somewhere between the last two the number must have been 0, for it does not jump. And this is not luck. After a quarter turn the same cross lies there again, only with one arm the other way round, and the number is $-20$ where it was $20$. On every machine of this kind it goes from one sign to the other, and so it passes 0.
+
+### Second experiment: the shirt
+
+For this one needs only the kitchen, the old shirt, and a second person who is willing to pull.
+
+1. Lay the shirt flat, put a glass in the middle and draw a circle round it.
+2. Draw a cross through the centre along the threads. Draw a second cross in another colour, turned by half a right angle.
+3. Let one person pull at the left and one at the right. Look at both crosses.
+4. Let go, and then pull at a slant, along one arm of the second cross. Look again.
+
+![Figure 1. The circle on the shirt with its two crosses, then the shirt pulled to the sides, then pulled at a slant. Each pull leaves another cross at right angles.](figs/02-en.svg)
+
+If you pull to the sides, the cross along the threads stays square, and the slanted one closes like scissors. If you pull at a slant, it is the other way round. The special cross does not belong to the shirt. It belongs to the pull.
+
+Now keep the shirt pulled and measure the ellipse. The clerk's glass was $6$ centimetres wide, his ellipse $9$ long and $5$ wide. So his singular values were $9/6=1.5$ and $5/6$, about $0.83$. The second one is smaller than 1, although nobody had pressed the shirt together. Cloth that is pulled one way becomes narrower the other way.
+
+Then let both people walk round the table by a few steps, without letting go. The ellipse turns with them, and its length and width stay as they were. This was the last machine, the one that only turns. The pulling was the middle one. And the first machine was your own hand, when you chose how the cross should lie on the shirt.
+
+If you pull too hard, or draw the circle too near the edge, you get a lemon with corners in place of an ellipse. Then the shirt is no longer a machine with four numbers. Such a machine pulls every place alike, and a shirt does this only in the middle and only for a while.
+
+### Third experiment: letters of beans
+
+One piece of a table is a strip at the left and a strip on top. If the strips have only the numbers 0 and 1, one can lay it with beans. A bean goes to each place where the row has a 1 at the left and the column has a 1 on top. All other places stay empty. How many pieces does a letter need?
+
+::: {.play #letter-beans}
+![](figs/03-en.svg)
+
+**The bean letters.** Press the numbers in the two strips, and lay the beans. Lay as few pieces as you can, until the letter is there and no place has two beans. Guess first which of the four letters L, H, X and N is the dearest.
+
+On paper: draw a table with five rows and five columns, and cut strips with five places for the left and for the top. Write 0 or 1 in each place. Lay the beans of one piece, change the strips, and lay the next.
+:::
+
+| Letter | Rows that are different from one another | Pieces needed |
+|---|---|---|
+| L | 10000, 11111 | 2 |
+| H | 10001, 11111 | 2 |
+| X | 10001, 01010, 00100 | 3 |
+| N | 10001, 11001, 10101, 10011 | 4 |
+
+![Figure 2. The H from two pieces. The first lays both posts, the second the bar between them.](figs/04-en.svg)
+
+In a single piece every row is either the upper strip or empty. So one piece can bring only one new kind of row into the table. The X has three kinds of rows, and none of them can be put together from the other two. It cannot be done with two pieces. This smallest number of pieces is the rank, and just as many singular values are not 0.
+
+These bean pieces are not the pieces of the singular value decomposition. That one chooses its strips at right angles to one another and puts the heaviest piece first, and for this it needs crooked numbers with which one cannot lay beans. Only the count is the same.
+
+The clerk wrote his own name in beans. It needed eleven pieces, and he found that dear.
+
+## Puzzles
+
+1. A machine has the rows $(2;\,0)$ and $(0;\,5)$. A disc of radius $1$ goes in. How long and how wide is the ellipse, and what are the singular values?
+2. The machine with the rows $(0;\,-3)$ and $(3;\,0)$ leaves no arrow in its direction. Does it have singular values?
+3. What does the machine with the rows $(1;\,1)$ and $(1;\,1)$ make of the disc? Which arrows does it make 0?
+4. A machine has the singular values $6$ and $2$. How long can an arrow of length $1$ become? What is the size of the area that comes from a square of area $1$? How much larger can a relative error be after the way back?
+5. The press multiplies the first number by $4$ and makes the second one 0. Somebody brings $(8;\,3)$ and wants to know what went in. Which answer does the pseudoinverse give, and how far off is it?
+6. A table has the singular values $8$, $3$ and $1$. You keep one piece. What is the longest pull of the error, and what is its Frobenius norm? And if you keep two?
+7. Oliver wants to send a table with $30$ rows and $40$ columns in twenty pieces, to save numbers. What do you say to him?
+8. Write E and Z in a table of five times five places, the E with three flat lines and one upright, the Z with two flat lines and one slanted. Which of the two needs more pieces?
+9. If one writes the rows of a table as columns, one gets the transposed table. Why does it have the same singular values? Think of the three machines.
+10. Two machines stand one behind the other. The longest pull of the first is $3$, and that of the second is $4$. Is the longest pull of both together $12$?
+
+::: {.answers}
+**Answers.** 1. It is $10$ high and $4$ wide. The singular values are $5$ and $2$, the largest first. They are half the length and half the width. 2. Yes, $3$ and $3$. The machine turns by a right angle and pulls everything to three times its length, and so the ellipse is a circle. 3. A line without width from $(-\sqrt2;\,-\sqrt2)$ to $(\sqrt2;\,\sqrt2)$, which is $4$ long. The singular values are $2$ and $0$. All arrows along $(1;\,-1)$ become 0. 4. At most $6$. The area is $6\cdot2=12$. A relative error can become three times as large, because the condition number is $6/2=3$. 5. It answers $(2;\,0)$. From this the press makes $(8;\,0)$, and that is $3$ away from $(8;\,3)$. Nothing comes nearer, and among all starts that come as near, $(2;\,0)$ is the shortest. 6. With one piece the longest pull of the error is $3$, and its Frobenius norm is $\sqrt{3^2+1^2}\approx3.16$. With two pieces both are $1$. 7. That he saves nothing. One piece costs $30+40+1=71$ numbers, twenty cost $1420$, and the whole table has only $1200$. Up to $16$ pieces it pays. 8. The Z. The E has two kinds of rows, 11111 and 10000, and needs two pieces. The Z has four, 11111, 00010, 00100 and 01000, and needs four. Its slanted stroke is dear, like the cord of the kite. 9. From $A=U\Sigma V^{\mathsf T}$ comes $A^{\mathsf T}=V\Sigma^{\mathsf T}U^{\mathsf T}$. The two turning machines have changed places, and the one in the middle pulls as before. 10. Not always. It is never more than $12$, because an arrow of length $1$ is at most $3$ long after the first machine and at most $12$ after the second. But $12$ is reached only if the first machine sends its longest arrow exactly where the second pulls most. If the first has the rows $(3;\,0)$ and $(0;\,1)$ and the second $(1;\,0)$ and $(0;\,4)$, the longest pull of both together is only $4$.
+
+**The plays.** The special cross of machine 1 is turned by $45$ degrees, and its arms come out $6.71$ and $2.24$ long. For machine 2, with 1 and 1, 0 and 1, it is about $58.3$ degrees, with the lengths $1.62$ and $0.62$. For machine 4, with 1 and 2, 3 and 1, it is about $31.7$ degrees, with $3.62$ and $1.38$. Machine 3, with 0 and −2, 2 and 0, is the surprise. It only turns and doubles, so every cross stays square, and both arms are $2$ long. The letters: L is 11111 at the left with 10000 on top, and then 00001 with 01111. X is 10001 with 10001, 01010 with 01010, and 00100 with 00100. N is 11111 with 10001, and then 01000, 00100 and 00010, each with the same strip on top.
+:::
+
+## The notebook of the chapter
+
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| A machine makes an ellipse of a disc (13.1) | The long flat bread | See the machine with one look |
+| One cross stays square (13.1) | Too narrow, right, too wide | Find the axes and the singular values |
+| $A=U\Sigma V^{\mathsf T}$ (13.2) | Turn, pull, turn | Build any machine from simple parts |
+| Rank and the four spaces (13.3) | The umbrella that did not come out | Know what gets lost and what can never be reached |
+| Three norms (13.4) | One arrow, all numbers, all players | Say how strong a machine is, for the question that was asked |
+| Condition number (13.4) | The wrong note that roars | Know how far a small error can grow |
+| Pseudoinverse (13.5) | The disc that went back and stayed a disc | Go back as far as possible, and stop there |
+| The first $k$ pieces (13.6) | Five pieces in a bag | Keep the best short version of a table |
+| What the measure does not see (13.6, 13.7) | The pond and the kite | Ask what the table is for |
+
+::: {.verse}
+**What the Three Machines Say**
+
+| One machine to turn you round,
+|     One to pull you long,
+| One to set you on the ground
+|     Where you will belong.
+|
+| What was pulled by nought is gone,
+|     Nobody can mend it.
+| What is heavy, pass it on.
+|     What is light, don't send it.
+:::
+
+## The next door
+
+In the evening the clerk swept the beans together and found in his pocket a page that was not his. It must have lain between Eleanor's forms. It came from the notebook of a lady named Margaret, who has a garden behind a narrow bridge and measures each iris that opens in it. She writes down four numbers for each flower.
+
+With one number a flower is a dot on a ruler. With two it is a dot on a sheet of paper, and with three it hangs somewhere in the room. The clerk looked for a place for the fourth number. He looked under the table as well. Can three machines draw a map of a garden with four dimensions?
