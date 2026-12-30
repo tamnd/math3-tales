@@ -31,7 +31,7 @@ A box is a piece of the line with both its ends. It is written $[a,b]$ and consi
 
 Now look down the table. The left ends never go to the left. The right ends never go to the right. And no left end ever gets past a right end, not even past the right end of a quite different box. Take the left end of box $3$ and the right end of box $5$. Box $5$ lies inside box $3$, so its left end is not before $1.25$, and its right end is still farther on. Of two boxes one is always inside the other, and so this works for any two.
 
-![Figure 2. The left ends walk to the right and the right ends walk to the left, and they never meet a crossing. The first place that no left end passes is s.](figs/02-en.svg)
+![Figure 2. The left ends walk to the right and the right ends walk to the left, and no end passes an end of the other kind. The first place that no left end passes is s.](figs/02-en.svg)
 
 So the left ends are a crowd that walks to the right, and each right end is a place that none of them passes. At this point Alice looked at the wall. There, on the twelfth nail, hangs the rule about such crowds, the completeness axiom: if there is a place that nobody passes, then there is a first one. Let $s$ be the first place that no left end passes. Where does it lie?
 
