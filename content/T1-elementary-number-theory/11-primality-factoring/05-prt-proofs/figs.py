@@ -7,9 +7,9 @@ from sums import TREE, WALK7, WALK9, walk
 
 TEXT = {
     'en': dict(
-        almost='Almost?', table='table with {} places', times='times {}', inside='multiples of 3', outside='the other places', stay='times any number', enter='only inwards',
+        almost='Almost?', table='table with {} places', times='times {}', inside='multiples of 3', outside='the other places', stay='no number leads out', enter='only inwards',
         half='half', third='third', steps='steps', rounds={2: 'returns every 144 steps', 3: 'returns every 48 steps', 5: 'returns after 576 steps'},
-        before='n − 1 = {}', take='step {}',
+        take='times {}', big='10,007',
         road=[('Almost?', 'the factory asks'), ('Walk', 'visit all places'), ('The trap', 'a divisor locks it in'),
               ('Three looks', 'end, half, third'), ('The letter', 'one step, a few primes'), ('Its own letter', 'one below a power of 2')],
         titles=['An open parcel with straw and the number 577 with its badge. On the lid stands the word Almost',
@@ -19,11 +19,11 @@ TEXT = {
                 'A family tree: 10007 above 2 and 5003, 5003 above 2, 41 and 61, 41 above 2 and 5, 61 above 2, 3 and 5',
                 'Six steps: Almost, walk, the trap, three looks, the letter, its own letter']),
     'vi': dict(
-        almost='Gần chắc?', table='bàn {} chỗ', times='nhân {}', inside='bội của 3', outside='các chỗ khác', stay='nhân số nào cũng vậy', enter='chỉ mở vào trong',
+        almost='Gần chắc?', table='bàn {} chỗ', times='nhân {}', inside='bội của 3', outside='các chỗ khác', stay='nhân số nào cũng không ra', enter='chỉ mở vào trong',
         half='nửa đường', third='một phần ba', steps='bước', rounds={2: 'cứ 144 bước lại về 1', 3: 'cứ 48 bước lại về 1', 5: 'sau 576 bước mới về 1'},
-        before='n − 1 = {}', take='bước {}',
+        take='nhân {}', big='10 007',
         road=[('Gần chắc?', 'xưởng khóa hỏi'), ('Chuyến đi', 'ghé đủ mọi chỗ'), ('Cái bẫy', 'ước nhốt chuyến đi lại'),
-              ('Ba lần nhìn', 'cuối, nửa, một phần ba'), ('Lá thư', 'một bước, vài thừa số'), ('Lá thư riêng', 'kém lũy thừa của 2 một')],
+              ('Ba lần nhìn', 'cuối, nửa, một phần ba'), ('Lá thư', 'một bước, vài thừa số'), ('Lá thư riêng', 'lũy thừa của 2 bớt 1')],
         titles=['Bưu kiện mở nắp, trong có rơm và số 577 còn huy hiệu. Trên nắp ghi hai chữ Gần chắc',
                 'Hai mặt bàn. Bàn 7 chỗ có chuyến đi 1, 3, 2, 6, 4, 5, 1. Bàn 9 chỗ có chuyến đi 1, 2, 4, 8, 7, 5, 1, bỏ sót 3 và 6',
                 'Hai căn phòng. Bên trái là 1, 2, 4, 5, 7, 8, bên phải là 0, 3, 6. Có mũi tên từ trái sang phải, không có mũi tên quay về',
@@ -95,6 +95,9 @@ def room(t, num):
         s.text(x, y + 7, k, size=21, bold=True)
     s.arrow(506, 162, 580, 162, ORANGE, 2.4)
     s.arrow(580, 182, 506, 182, ORANGE, 2.4)
+    s.text(543, 151, t['times'].format(2), size=14)
+    s.arrow(488, 148, 522, 112, ORANGE, 2.4)
+    s.text(496, 126, t['times'].format(3), at='end', size=14)
     s.text(543, 224, t['stay'], size=15)
     s.rect(338, 112, 78, 62, '#fff')
     s.arrow(330, 143, 424, 143, INK, 3.4)
@@ -133,7 +136,7 @@ def family(t, num):
         big = n in TREE and n > 5
         w = 74 if big else 40
         s.rect(x - w / 2, y - 20, w, 40, BLUE if big else SAND, INK, 1.5, 6, .3 if big else 1)
-        s.text(x, y + 7, num(n) if n > 9999 else n, size=19, bold=True)
+        s.text(x, y + 7, t['big'] if n > 9999 else n, size=19, bold=True)
         if n in TREE:
             s.text(x + w / 2 + 6, y - 4 if big else y + 6, t['take'].format(TREE[n][0]), at='start', size=14)
         spots[key or n] = (x, y)

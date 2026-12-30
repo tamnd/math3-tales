@@ -36,19 +36,27 @@ It is a room with a door that opens only inwards. A walk that enters it never co
 
 Now we turn that round. Let $n$ be any number, and suppose that somebody shows us a walk at the table with $n$ places that visits every place except $0$ and ends on $1$. Could $n$ have a divisor $d$, apart from $1$ and $n$? Then $d$ would be one of the places. The walk would have to visit it. From there on it would be locked in with the multiples of $d$, and it could not end on $1$. But it did end on $1$. So there is no such $d$, and $n$ is prime.
 
-There is no "almost" in this. A full walk is a **proof** that $n$ is prime.
+Here nothing is "almost". A full walk is a **proof** that $n$ is prime.
 
 ## Three calculations instead of 576 steps
 
 For $577$ the full walk has $576$ steps. Nobody in the factory would count them, and for a number with $300$ digits it would not be possible at all. But the whole list is not needed. We only need to know that the walk does not come back to $1$ too early.
 
-Say it stands on $1$ for the first time after $k$ steps. From $1$ the same round begins again, so it stands on $1$ after $k$, $2k$, $3k$ steps, and never in between. If it also stands on $1$ after $576$ steps, a whole number of rounds fits into $576$.
+We try it first with $13$. There a full walk has $12$ steps.
 
-Suppose it is more than one round. We have $576=2\cdot2\cdot2\cdot2\cdot2\cdot2\cdot3\cdot3$, so the number of rounds can be divided by $2$ or by $3$. If it can be divided by $2$, the walk stands on $1$ at the half, after $288$ steps. If it can be divided by $3$, it stands on $1$ at the third, after $192$ steps. So it is enough to look at these two moments!
+| Step | Round | Steps in one round | Rounds in $12$ steps |
+|---|---|---:|---:|
+| times 3 | 3, 9, 1 | 3 | 4 |
+| times 5 | 5, 12, 8, 1 | 4 | 3 |
+| times 2 | 2, 4, 8, 3, 6, 12, 11, 9, 5, 10, 7, 1 | 12 | 1 |
+
+From $1$ the same round begins again. With "times $3$" there are $4$ rounds in the $12$ steps. Half of them are $2$ rounds, so the walk stands on $1$ at the half of the way, after $6$ steps. With "times $5$" there are $3$ rounds, so it stands on $1$ at the third of the way, after $4$ steps. And in general? The number of rounds is a divisor of $12=2\cdot2\cdot3$. If it is more than $1$, it can be divided by $2$ or by $3$. So a walk that comes back too early stands on $1$ at the half or at the third.
+
+With $577$ it is the same. If the walk stands on $1$ after $576$ steps, the number of rounds is a divisor of $576=2\cdot2\cdot2\cdot2\cdot2\cdot2\cdot3\cdot3$. So again it is enough to look at two moments: the half, after $288$ steps, and the third, after $192$ steps!
 
 ![Figure 4. Three walks on the table with 577 places, with a dot for each return to 1. A walk that returns too early stands on 1 at the half or at the third of the way.](figs/04-en.svg)
 
-Oliver was allowed to choose the step, and he chose $2$. At the half stood a $1$. He put down the pencil and announced that $577$ was composite after all, and that he took back his honour. But a walk that is too short says nothing against the number. On the table with $7$ places the step "times $2$" was too short as well, and $7$ is prime all the same. One has to look for another step. With $3$ it did not work either. With $5$ it worked.
+Oliver was allowed to choose the step, and he chose $2$. At the half stood a $1$. He put down the pencil and announced that $577$ was composite after all, and that he took back his honour. But a walk that is too short says nothing against the number. On the table with $7$ places "times $2$" was too short as well, and $7$ is prime. One has to look for another step. With $3$ there was a $1$ at the half and at the third. With $5$ it worked.
 
 | Question to the step "times 5" | Calculation modulo $577$ | Good? |
 |---|---|---|
@@ -56,51 +64,51 @@ Oliver was allowed to choose the step, and he chose $2$. At the half stood a $1$
 | Is it not on $1$ at the half? | $5^{288}\equiv576$ | yes |
 | Is it not on $1$ at the third? | $5^{192}\equiv363$ | yes |
 
-So the walk makes its first return after $576$ steps. It never stands twice on the same place before that, because each step can be undone, and by undoing you would find an earlier return. It never stands on $0$, for from there nobody comes back. That makes $576$ different places, and there are no more. It has visited them all.
+So the walk makes its first return after $576$ steps. Before that it never stands twice on the same place. For here a step can be undone: $576$ steps change nothing, so $575$ further steps lead back to the place before. If the walk stood on one place after $10$ steps and again after $30$ steps, we could undo ten steps of both, and it would stand on $1$ after $20$ steps. But it does not. It never stands on $0$ either, for from there nobody comes back. That makes $576$ different places, and there are no more. It has visited them all.
 
-Now the letter can be written, and it fits on a postcard: "$577$. Take $5$. $576$ is made of $2$ and $3$ only." Whoever receives it calculates three powers, which is a small item on the price list of the guard. He does not need to trust anybody. Such a paper is called a **certificate** of primality. In daily life a certificate is worth as much as the stamp of the office on it. This one has no stamp, and it needs none.
+Now the letter can be written, and it fits on a postcard: "$577$. Take $5$. $576$ is made of $2$ and $3$ only." Whoever receives it calculates three powers, which is a small item on the price list of the guard. He does not need to trust anybody. In mathematics such a letter is called a **certificate** of primality. It needs no stamp of an office, because everybody can check it.
 
 ::: {.verse}
 **The Postcard**
 
-| No seal of wax, no signature,
+| No seal of wax, no famous name,
 |     No uncle at the court.
-| It does not say that we are sure.
-|     It says: "The walk. Not short."
+| It tells you how to check the claim,
+|     And it is rather short.
 |
 | So take your pencil, take your cup,
-|     And walk it if you please.
-| The one who wrote it may give up
-|     His honour, and his keys.
+|     And check it at your ease.
+| You need not look the writer up
+|     Or trust his guarantees.
 :::
 
 ## Letters in the envelope
 
-The factory was pleased, but thorough. It asked who had said that $2$ and $3$ are prime. With $2$ and $3$ that is a joke. With larger numbers it is a good question. For if somebody calls a part "prime" that is not, we look at the wrong moments. So each part needs its own letter, and the parts in that letter need letters again.
+The factory was pleased, but thorough. It asked who had said that $2$ and $3$ are prime. For $2$ and $3$ anybody can see it, but with larger numbers it is a good question. For if somebody calls a part "prime" that is not, we look at the wrong moments. So each part needs its own letter, and the parts in that letter need letters again.
 
-![Figure 5. The family of the letter for 10007. Under each prime stand the primes from which the number before it is made.](figs/05-en.svg)
+![Figure 5. The family of the letter for 10,007. Under each prime $q$ stand the primes that make up $q-1$. Beside $q$ stands a step with a full walk.](figs/05-en.svg)
 
-Does that ever stop? Yes, and soon. For a prime $n$ from $5$ on, $n-1$ is even, so each prime in it is at most half as large as $n$. After a few generations everybody arrives at $2$. So each prime has a letter that is short, compared with the number itself. That each prime has at least one step with a full walk is taken on trust here.
+Does that ever stop? Yes, and soon. For a prime $n$ from $5$ on, $n-1$ is even, so each prime in it is at most half as large as $n$. After a few generations everybody arrives at $2$. One thing we take on trust: each prime has at least one step with a full walk. So each prime has a letter, and even with all the letters inside it is short, compared with the size of the number.
 
-There is a catch, and it is not in the reading but in the writing. The writer must know the parts of $n-1$. For a prime with $300$ digits that somebody has found by chance, it may be that nobody knows them. There are other kinds of letters for such cases, with other walks. The factory has a simple way out. It reads the family from the bottom upwards and builds its primes itself:
+Such a letter is easy to read, but it can be hard to write. The writer must know the parts of $n-1$. For a prime with $300$ digits that somebody has found by chance, it may be that nobody knows them. The factory has a way out. It reads the family from the bottom upwards and builds its primes itself:
 
 $$2\cdot41\cdot61+1=5003\qquad 2\cdot5003+1=10{,}007$$
 
-It multiplies primes that have their letters already, adds $1$ and lets the guard ask. Mostly the result is composite, and then one takes other parts. If it passes, the parts of $n-1$ are known from the day it was born.
+It multiplies primes that have their letters already, adds $1$ and lets the guard ask. Mostly the result is composite, and then one takes other parts. If it passes, the parts of $n-1$ are known already, and the letter can be written.
 
 ## Numbers with a letter of their own
 
-For some numbers $n+1$ is easier than $n-1$. The numbers $2^p-1$ are of this kind, for example $2^7-1=127$. For them there is a very short rule. Begin with $4$. Square, take $2$ away, and calculate modulo $127$. Do this $p-2$ times, so here five times.
+Some numbers need no family at all. Take $2^p-1$ with an odd prime $p$, for example $2^7-1=127$. Here the parts of $n+1$ are known, for $n+1$ is a power of $2$, and there is a short rule. Begin with $4$. Square, take $2$ away, and calculate modulo $127$. Do this $p-2$ times, so here five times.
 
 | Step | 0 | 1 | 2 | 3 | 4 | 5 |
 |---|---:|---:|---:|---:|---:|---:|
 | Number modulo $127$ | 4 | 14 | 67 | 42 | 111 | **0** |
 
-If there is a $0$ at the end, the number is prime, and if there is none, it is composite. This is the **Lucas-Lehmer test**. Behind it is a walk as well, but on a larger table, and we take it on trust. $2047=2^{11}-1$ had heard of it, and came to the window once more. After nine steps it stood on $1736$. It said that this was nearly $0$.
+If there is a $0$ at the end, the number $2^p-1$ is prime, and if there is none, it is composite. This is the **Lucas-Lehmer test**, and we take it on trust. $2047=2^{11}-1$ had heard of it, and came to the window once more. After nine steps it stood on $1736$. It said that this was nearly $0$.
 
-With this rule people hunt for the largest known primes. Up to today, at the end of 2026, the largest one we have read of is $2^{136279841}-1$, found in October 2024. It has $41{,}024{,}320$ digits, and its letter is one line.
+With this rule people hunt for very large primes. In October 2024 they found $2^{136279841}-1$, a number with $41{,}024{,}320$ digits. At the end of 2026 we had read of no larger one.
 
-And since 2002 one knows a test that can do without a coin and without a letter, for each number, and whose work grows only moderately with the number of digits. In practice it is much slower than the guard with his coin. So he kept the coin.
+Since 2002 there is also a test for all numbers that needs neither a coin nor a letter. It is called AKS, after Manindra Agrawal, Neeraj Kayal and Nitin Saxena. In practice it is much slower than the guard with his coin, so he kept the coin.
 
 ## The road so far
 
@@ -114,10 +122,10 @@ And since 2002 one knows a test that can do without a coin and without a letter,
 | If each of them has seen it there,
 |     Then there is no more doubt.
 |
-| For if a part of n were one
-|     Of all these chairs, the cup
-| Would reach it, and its walk were done:
-|     It never would get up.
+| But if n had a part, the cup
+|     Would reach it on its way,
+| And then the journey would be up,
+|     For there it has to stay.
 :::
 
 The next morning a card came from the factory. It said "Prime", without a question mark, and below it: "Please send a second one. A lock needs two." In the evening Alice sat in front of the door with the postcard in her hand. For a prime there was now a letter that everybody could check. For the door one would need a much shorter one, with a single number on it, the smaller of the two parts. Everybody could check it with one division. Only who was going to write it?
@@ -141,7 +149,7 @@ Why does the first rule hold? The order divides $n-1$. If it were smaller, it wo
 | Full walk | The cup that visits each place except $0$ | Prove that a number is prime |
 | Multiples of a divisor | The room with a door that opens only inwards | Understand why a composite number has no full walk |
 | Half and third | Look at the clock at two moments only | Replace $576$ steps by three powers |
-| Certificate | A postcard without a stamp | Convince somebody who does not know you |
+| Certificate | A letter without a stamp | Convince somebody who does not know you |
 | Lucas-Lehmer test | Square, take $2$ away, hope for $0$ | Check numbers like $2^p-1$ |
 
 ## Think about it

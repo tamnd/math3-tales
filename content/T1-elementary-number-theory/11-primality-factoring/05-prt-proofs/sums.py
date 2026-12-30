@@ -45,6 +45,10 @@ assert WALK9 == [2, 4, 8, 7, 5, 1] and walk(4, 9) == [4, 7, 1]
 assert walk(2, 9)[:6].count(3) == 0 and all(len(walk(a, 9)) < 8 for a in range(9) if gcd(a, 9) == 1)
 assert all(m * a % 9 % 3 == 0 for m in (0, 3, 6) for a in range(9))
 
+assert walk(3, 13) == [3, 9, 1] and walk(5, 13) == [5, 12, 8, 1] and walk(2, 13) == [2, 4, 8, 3, 6, 12, 11, 9, 5, 10, 7, 1]
+assert pow(3, 6, 13) == 1 and pow(5, 4, 13) == 1 and all(d % 2 == 0 or d % 3 == 0 for n in (12, 576) for d in range(2, n + 1) if n % d == 0)
+assert pow(5, 575, 577) * 5 % 577 == 1
+
 N = 577
 assert primes_of(576) == [2] * 6 + [3] * 2 and 576 // 2 == 288 and 576 // 3 == 192
 assert [pow(5, e, N) for e in (576, 288, 192)] == [1, 576, 363] and len(set(walk(5, N))) == 576
