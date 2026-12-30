@@ -119,7 +119,7 @@ An hour and then twelve minutes are the same as twelve minutes and then an hour,
 
 $$e^{sA}\,e^{tA}=e^{(s+t)A}.$$
 
-Now let $s$ be $-t$. The two times cancel, and $e^{0A}=I$ is left. So $e^{tA}$ always has an inverse, and it is $e^{-tA}$: turn the handle back by the same time. With it one can ask the tea about the past. If Clara's vessels of $80$ and $20$ degrees had already stood there for a minute, they must have begun with $90.5$ and $9.5$.
+Now let $s$ be $-t$. The two times cancel, and $e^{0A}=I$ is left. So $e^{tA}$ always has an inverse, a matrix that undoes its work (Chapter 3), and it is $e^{-tA}$: turn the handle back by the same time. With it one can ask the tea about the past. If Clara's vessels of $80$ and $20$ degrees had already stood there for a minute, they must have begun with $90.5$ and $9.5$.
 
 But two different matrices need care. The clock had a picture of its harbour, painted on rubber, with two cranks to pull it. Crank $A$ pushes each point sideways, the higher the faster, $x'=y$. Crank $B$ pushes it up, the farther to the right the faster, $y'=x$. The lighthouse stood at $(1,1)$, and one turn of a crank is the time $1$.
 

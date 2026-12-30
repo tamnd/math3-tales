@@ -77,7 +77,7 @@ Bác Hobb cầm đồng hồ, ông hàng sách vặn ốc.
 | Nhắn rằng sáng sớm sẽ về uống trà.
 :::
 
-Với ma trận hai hàng, thậm chí chẳng cần tính trị riêng. Tổng hai trị riêng là **vết** của ma trận, tức tổng các số trên đường chéo chính, còn tích của chúng là định thức (cả hai đều ở Chương 8). Hai số âm thì tổng âm, tích dương, và trong các số thực, chỉ hai số âm mới được cả hai điều ấy. Một cặp $a\pm bi$ có tổng $2a$ và tích $a^2+b^2$, tích này dương. Vậy hệ như thế ổn định khi và chỉ khi vết âm và định thức dương. Cánh cửa có vết $-c$ và định thức $1$. Chỉ một giọt dầu cũng đủ làm cửa ổn định.
+Với ma trận hai hàng, thậm chí chẳng cần tính trị riêng. Tổng hai trị riêng là **vết** của ma trận, tức tổng các số trên đường chéo chính, còn tích của chúng là định thức, tức $ad-bc$ với ma trận $\begin{pmatrix}a&b\\c&d\end{pmatrix}$ (Chương 7 và Chương 8). Hai số âm thì tổng âm, tích dương, và trong các số thực, chỉ hai số âm mới được cả hai điều ấy. Một cặp $a\pm bi$ có tổng $2a$ và tích $a^2+b^2$, tích này dương. Vậy hệ như thế ổn định khi và chỉ khi vết âm và định thức dương. Cánh cửa có vết $-c$ và định thức $1$. Chỉ một giọt dầu cũng đủ làm cửa ổn định.
 
 ## Mỗi giờ bác Hobb mới đi qua một lần
 

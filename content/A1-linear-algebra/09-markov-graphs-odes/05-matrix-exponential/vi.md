@@ -118,7 +118,7 @@ Một giờ rồi mười hai phút cũng bằng mười hai phút rồi một g
 
 $$e^{sA}\,e^{tA}=e^{(s+t)A}.$$
 
-Bây giờ cho $s$ bằng $-t$. Hai khoảng thời gian triệt tiêu, còn lại $e^{0A}=I$. Vậy $e^{tA}$ lúc nào cũng có ma trận nghịch đảo, đó là $e^{-tA}$: vặn tay quay ngược lại đúng chừng ấy thời gian. Nhờ thế có thể hỏi trà về chuyện đã qua. Nếu hai bình $80$ và $20$ độ của bà Clara đã đứng đó được một phút thì lúc đầu chúng phải là $90{,}5$ và $9{,}5$ độ.
+Bây giờ cho $s$ bằng $-t$. Hai khoảng thời gian triệt tiêu, còn lại $e^{0A}=I$. Vậy $e^{tA}$ lúc nào cũng có ma trận nghịch đảo, tức ma trận gỡ lại việc nó đã làm (Chương 3), đó là $e^{-tA}$: vặn tay quay ngược lại đúng chừng ấy thời gian. Nhờ thế có thể hỏi trà về chuyện đã qua. Nếu hai bình $80$ và $20$ độ của bà Clara đã đứng đó được một phút thì lúc đầu chúng phải là $90{,}5$ và $9{,}5$ độ.
 
 Nhưng khi có hai ma trận khác nhau thì phải cẩn thận. Đồng hồ có bức tranh bến cảng của nó, vẽ trên một tấm cao su, với hai tay quay nhỏ để kéo. Tay quay $A$ đẩy mỗi điểm sang ngang, càng ở cao càng nhanh, $x'=y$. Tay quay $B$ đẩy điểm lên trên, càng ở bên phải càng nhanh, $y'=x$. Ngọn hải đăng ở $(1;\ 1)$, và vặn một vòng ứng với thời gian $1$.
 

@@ -78,7 +78,7 @@ The bookseller turned the screw, and Mr Hobb held his watch.
 |     And is hoping to be here for tea.
 :::
 
-For a matrix with two rows one need not even calculate the eigenvalues. Their sum is the **trace**, the sum of the numbers on the main diagonal, and their product is the determinant (both in Chapter 8). Of all pairs of real numbers, only two negative ones have a negative sum and a positive product. A pair $a\pm bi$ has the sum $2a$ and the product $a^2+b^2$, which is positive. So such a system is stable exactly when the trace is negative and the determinant is positive. The door has the trace $-c$ and the determinant $1$. The smallest drop of oil makes it stable.
+For a matrix with two rows one need not even calculate the eigenvalues. Their sum is the **trace**, the sum of the numbers on the main diagonal, and their product is the determinant, $ad-bc$ for $\begin{pmatrix}a&b\\c&d\end{pmatrix}$ (Chapters 7 and 8). Of all pairs of real numbers, only two negative ones have a negative sum and a positive product. A pair $a\pm bi$ has the sum $2a$ and the product $a^2+b^2$, which is positive. So such a system is stable exactly when the trace is negative and the determinant is positive. The door has the trace $-c$ and the determinant $1$. The smallest drop of oil makes it stable.
 
 ## The watchman comes only once an hour
 
