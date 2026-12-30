@@ -8,26 +8,26 @@ from sums import double, square, third, valley
 GREEN = '#3f8f5b'
 TEXT = {
     'en': dict(
-        readers='readers', shelf='shelf', machine='the squaring machine', ordered='the ordered piece', home='their owners', own='the owners of the books', order='order: from', to='to', all='everybody', far='no end',
+        readers='readers', shelf='shelf', machine=('the squaring', 'machine x²'), ordered='the ordered piece', home='their owners', own='the owners of the books', order='order: from', to='to', all='everybody', far='no end',
         west='far west', east='far east', knot='knot', lost='0 is empty', kept='0 has a book', closed='closed', notclosed='not closed', height='height', house='house', low='lowest: 2 m',
         piece='no higher than the house', none='no lowest place', disc='order: 0 to 9', place='order: only x = 2', column='the column never ends', full='a disc with its edge',
         road=[('An order', 'a piece of the shelf'), ('The owners', 'a compact piece?'), ('Every order', 'one proves nothing'),
               ('The knot', 'far goes far'), ('Closed', 'no place is lost'), ('The valley', 'a lowest place')],
-        titles=['Arrows from the readers -3 to 3 through a machine to the shelf from 0 to 9',
+        titles=['Arrows from the readers -3 to 3 through the squaring machine to the shelf from 0 to 9. The arrows of 1 and -1 meet at 1, those of 2 and -2 at 4, those of 3 and -3 at 9',
                 'The bell curve of the third machine twice. The order from 0.1 to 1 has the owners from -3 to 3, the order from 0 to 1 has all readers as owners',
-                'Rings with knots. The squaring machine sends west and east near to the knot, the doubling machine sends the west near to 0',
+                'Rings with knots. The squaring machine sends west and east to the same arc near the knot, the doubling machine sends the west near to 0',
                 'The curve of the doubling machine with an empty place 0 on the shelf, and the curve of the squaring machine with a full place 0',
                 'A valley with a house at height 11, lowest at place 3 and height 2, and beside it the curve of the doubling machine that sinks for ever',
                 'A disc of radius 3 as the owners of the order from 0 to 9, and an endless column as the owners of one place']),
     'vi': dict(
-        readers='độc giả', shelf='kệ sách', machine='cỗ máy bình phương', ordered='đoạn được gọi', home='chủ của sách', own='chủ của những cuốn sách', order='gọi: từ', to='đến', all='tất cả', far='không dứt',
+        readers='độc giả', shelf='kệ sách', machine=('cỗ máy bình', 'phương x²'), ordered='đoạn phải trả', home='chủ sách', own='chủ của những cuốn sách', order='lệnh trả: từ', to='đến', all='tất cả', far='không dứt',
         west='tít phía tây', east='tít phía đông', knot='nút thắt', lost='chỗ 0 trống', kept='chỗ 0 có sách', closed='đóng', notclosed='không đóng', height='độ cao', house='nhà', low='thấp nhất: 2 m',
-        piece='không cao hơn nhà', none='không có chỗ thấp nhất', disc='gọi: từ 0 đến 9', place='gọi: chỉ x = 2', column='cột không bao giờ hết', full='hình tròn có viền',
-        road=[('Một lần gọi', 'một đoạn kệ'), ('Những người chủ', 'có compact không?'), ('Mọi lần gọi', 'một lần chưa đủ'),
+        piece='ngang hoặc thấp hơn nhà', none='không có chỗ thấp nhất', disc='lệnh trả: từ 0 đến 9', place='lệnh trả: chỉ x = 2', column='cột không bao giờ hết', full='hình tròn có viền',
+        road=[('Một lệnh trả', 'một đoạn kệ'), ('Những người chủ', 'có compact không?'), ('Mọi lệnh trả', 'một lệnh chưa đủ'),
               ('Nút thắt', 'ở xa thì đi xa'), ('Tập đóng', 'không mất chỗ nào'), ('Thung lũng', 'có chỗ thấp nhất')],
-        titles=['Mũi tên từ các độc giả -3 đến 3 qua cỗ máy tới đoạn kệ từ 0 đến 9',
-                'Đường cong hình chuông của cỗ máy thứ ba, vẽ hai lần. Gọi từ 0,1 đến 1 thì chủ là -3 đến 3, gọi từ 0 đến 1 thì chủ là tất cả',
-                'Những chiếc vòng có nút thắt. Cỗ máy bình phương gửi cả tây lẫn đông về gần nút thắt, cỗ máy lũy thừa gửi phía tây về gần 0',
+        titles=['Mũi tên từ các độc giả -3 đến 3 qua cỗ máy bình phương tới đoạn kệ từ 0 đến 9. Mũi tên của 1 và -1 gặp nhau ở 1, của 2 và -2 ở 4, của 3 và -3 ở 9',
+                'Đường cong hình chuông của cỗ máy thứ ba, vẽ hai lần. Trả đoạn từ 0,1 đến 1 thì chủ là -3 đến 3, trả đoạn từ 0 đến 1 thì chủ là tất cả',
+                'Những chiếc vòng có nút thắt. Cỗ máy bình phương gửi tây và đông tới cùng một cung gần nút thắt, cỗ máy lũy thừa gửi phía tây về gần 0',
                 'Đường cong của cỗ máy lũy thừa với chỗ 0 trống trên kệ, và đường cong của cỗ máy bình phương với chỗ 0 có sách',
                 'Thung lũng có ngôi nhà ở độ cao 11, thấp nhất ở chỗ 3 với độ cao 2, bên cạnh là đường cong của cỗ máy lũy thừa tụt mãi',
                 'Hình tròn bán kính 3 là chủ của đoạn từ 0 đến 9, và một cột vô tận là chủ của đúng một chỗ']),
@@ -44,14 +44,16 @@ def machine(t, num):
         return 350 + 62 * x
     def low(y):
         return 62 + 58 * y
+    s.rect(14, 98, 672, 116, SAND, INK, 2, r=10)
+    for i, words in enumerate(t['machine']):
+        s.text(26, 126 + 22 * i, words, at='start', bold=True)
     s.line(20, 60, 680, 60, INK, 3)
     s.line(20, 260, 680, 260, INK, 3)
     s.line(top(-3), 60, top(3), 60, ORANGE, 9)
     s.line(low(0), 260, low(9), 260, ORANGE, 9)
     for x in range(-3, 4):
         s.arrow(top(x), 68, low(x * x), 250, BLUE if x > 0 else GREEN if x < 0 else INK, 2)
-    s.rect(222, 132, 256, 44, SAND, INK, 2, r=10)
-    s.text(350, 159, t['machine'] + ' x²', bold=True)
+
     for x in range(-5, 6):
         s.line(top(x), 53, top(x), 67, INK, 2)
         s.text(top(x), 44, minus(x), size=15)
@@ -88,6 +90,8 @@ def bell(t, num):
             s.arrow(cx - 130, base, cx - 166, base, ORANGE, 6, head=15)
         for x in (-3, 0, 3):
             s.text(at(x, 0)[0], base + 26, minus(x), size=15)
+        s.text(cx - 10, base - v - 10, t['shelf'], at='end', size=15)
+        s.text(cx + 158, base + 26, t['readers'], at='end', size=15)
         s.text(cx, 28, f"{t['order']} {num(least)} {t['to']} 1", bold=True)
         s.text(cx, 284, f"{t['home']}: " + (f"−3 {t['to']} 3" if least else t['all']), bold=True)
         s.text(cx, 306, '' if least else t['far'], size=15)
@@ -100,8 +104,8 @@ def knots(t, num):
     def place(v, cx, cy, r):
         x, y = 2 * v / (v * v + 1), (v * v - 1) / (v * v + 1)
         return cx + r * x, cy - r * y
-    def arc(vs, cx, cy, r, colour):
-        s.curve([place(v, cx, cy, r) for v in vs], colour, 10)
+    def arc(vs, cx, cy, r, colour, width=10):
+        s.curve([place(v, cx, cy, r) for v in vs], colour, width)
     far = [2 * 1.06 ** k for k in range(110)]
     for x0, name, f, west in ((10, 'x²', square, None), (360, '2ˣ', double, True)):
         a, b, cy, r = x0 + 78, x0 + 252, 160, 60
@@ -113,13 +117,13 @@ def knots(t, num):
         arc(far, a, cy, r, BLUE)
         if west:
             arc([f(-v) for v in far if v < 60], b, cy, r, GREEN)
-            arc([2 * v for v in far], b, cy, r, BLUE)
+            arc([f(v) for v in far if v < 60], b, cy, r, BLUE)
             s.path(f'M{a - 62} {cy - 26}C{a - 70} {cy + 130} {b - 60} {cy + 130} {b - 2} {cy + 76}', 'none', GREEN, 2, 1, 'stroke-dasharray="6 5"')
             s.arrow(b - 8, cy + 80, b + 4, cy + 71, GREEN, 2)
             s.text(b + 6, cy + 92, '0', bold=True)
         else:
-            arc(far, b, cy, r, BLUE)
-            arc([v + 2 for v in far], b, cy, r, GREEN)
+            arc([f(v) for v in far], b, cy, r, BLUE, 14)
+            arc([f(-v) for v in far], b, cy, r, GREEN, 5)
             s.path(f'M{a - 40} {cy - 58}C{a} {cy - 116} {b - 20} {cy - 116} {b + 12} {cy - 76}', 'none', GREEN, 2, 1, 'stroke-dasharray="6 5"')
             s.arrow(b + 6, cy - 84, b + 14, cy - 73, GREEN, 2)
             s.text(b, cy + 82, '0', bold=True)
@@ -154,7 +158,7 @@ def edges(t, num):
             s.dot(x0, base, '#fff', 6)
         s.text(cx, 28, name, bold=True, size=20)
         s.text(x0, base + 28, t['kept'] if full else t['lost'], bold=True)
-        s.text(cx, 290, f"{t['shelf']}: " + (t['closed'] if full else t['notclosed']), size=15)
+        s.text(x0 - 14, 52, f"{t['shelf']}: " + (t['closed'] if full else t['notclosed']), at='end', size=15, bold=True)
         s.text(cx - 150, base - 12, t['readers'], at='start', size=15)
     s.line(352, 40, 352, 280, PALE, 1.5)
     return s

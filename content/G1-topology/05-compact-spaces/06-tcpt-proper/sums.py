@@ -43,6 +43,8 @@ if __name__ == '__main__':
     assert owners(double, 0, 1) == [(GRID[0], 0)] and owners(third, 0, 1) == [(GRID[0], GRID[-1])]  # to the end of the grid: without end
     assert owners(third, F(1, 10), 1) == [(-3, 3)] and owners(lambda x: 5, 5, 5) == [(GRID[0], GRID[-1])]
     assert [F(2) ** k for k in (0, -1, -2, -10)] == [1, F(1, 2), F(1, 4), F(1, 1024)]
+    # the closed set of the readers from 2 on: the owners of 1 to 9, and those of our readers among them
+    assert owners(square, 1, 9) == [(-3, -1), (1, 3)] and [square(x) for x in (2, 3)] == [4, 9]
     # the far readers
     assert F(2) ** -100 < F(1, 10 ** 30) and 2 ** 100 > 10 ** 30 and square(-100) == 10000 and 2 ** 10 == 1024
     assert abs(third(10) - .01) < .0002 and abs(third(100) - .0001) < 1e-7 and abs(double(-10) - .001) < .0001
