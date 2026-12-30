@@ -13,7 +13,7 @@ Oliver kéo để tìm nấc $20$ trước. Cậu kéo cho tới lúc trời sá
 
 ## Năm nấc trong ô cửa
 
-Sáng ra, Alice bưng lên một tách trà. Cô bé hỏi cậu đã thấy những số nào, và cậu đọc vanh vách.
+Sáng ra, Alice bưng lên một tách trà. Cô hỏi cậu đã thấy những số nào, và cậu đọc vanh vách.
 
 | Số lần kéo | 0 | 1 | 2 | 3 | 4 | 5 |
 |---|---:|---:|---:|---:|---:|---:|

@@ -50,7 +50,7 @@ The question of the chapter: how much can one calculate if one knows only the re
 | 1.8 | A smaller group fits into the large one without a gap, so its size is a divisor | A group of 5 can sit in a group of 8 | Copies of the small club |
 | 1.8 | The order of an element divides $\varphi(n)$. This is Euler again | It is a new law | The salt with 48 chairs out of 96 |
 | 1.8 | The product of all members is the product of those that undo themselves. This is Wilson again | Each product must be calculated | Hand in hand at the door |
-| 1.8 | Two groups with four members can be built differently | Equal size means equal build | 1, 5, 7, 11 at 12 against 1, 2, 3, 4 at 5 |
+| 1.8 | Two groups with four members can be built differently | Equal size means equal build | 1, 9, 11, 19 against 1, 3, 7, 9, both at 20 |
 
 ## The scenes and the endings
 
