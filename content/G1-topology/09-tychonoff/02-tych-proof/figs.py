@@ -134,7 +134,7 @@ def halves(t):
     s.text(at(PLACE), 30, t['place'], bold=True)
     s.line(at(PLACE), 40, at(PLACE), 300, ORANGE, 2, '2 6')
     left, right = (0, 1)
-    for i, (ask, yes, (a, b)) in enumerate(halving(PLACE, 5)):
+    for i, (_, yes, (a, b)) in enumerate(halving(PLACE, 5)):
         y = 96 + 44 * i
         s.rect(at(left), y - 13, w * float(right - left), 26, '#fff', GREY, 1.5)
         s.rect(at(a), y - 13, w * float(b - a), 26, ORANGE, ORANGE, 1.5, opacity=.35)
