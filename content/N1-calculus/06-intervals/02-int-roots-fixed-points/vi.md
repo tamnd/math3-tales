@@ -1,233 +1,203 @@
 ---
 title: Cùng một chỗ, cùng một giờ
+form: 2
+quote: "Tôi đã xin lỗi Thứ Ba rồi. Thứ Ba bảo lỗi tại tôi."
+by: "Oliver, trán sưng một cục"
 ---
 
-::: sofar
-**Chuyện đã qua.** Ở đâu đó dưới tuyết, bên một con đường dài 2.048 mét, có một căn lều ở độ cao đúng một nghìn mét. Dầu trong đèn chỉ đủ đến thứ Bảy. Hôm Chủ nhật, Oliver tìm ra đúng độ cao ấy sau chín lần đo, cậu đào, và ở đó chỉ có một cái ghế băng. Con đường này ở độ cao một nghìn mét tại nhiều hơn một chỗ. Bây giờ họ đang ở trên sống núi, trong nhà ông dẫn đường. Tuần nào ông cũng ghé căn lều, vậy mà ông không biết nó nằm ở đâu.
+Quả trứng được luộc từ tối thứ hai, luộc đúng sáu phút, và từ đó đến giờ không ai được động vào. Trứng đứng trong chiếc cốc nhỏ trên bàn của căn lều, vì đó là một ván cược.
+
+Hôm thứ hai, bác Imsoll, người dẫn đường, đi từ cây cầu lên nhà nguyện, khởi hành lúc tám giờ sáng, bốn giờ chiều thì tới. Hôm thứ ba, bác rời nhà nguyện lúc tám giờ và theo đúng con đường ấy xuống cầu. Trên đường có chỗ nào mà cả hai ngày bác đều đi qua vào cùng một giờ không? Cô bé Alice bảo có. Oliver bảo không, và nếu cậu đúng thì quả trứng là của cậu.
+
+Cậu có lý do hẳn hoi. Bác Imsoll xuống dốc nhanh hơn lên dốc nhiều. Hôm thứ hai bác ngồi nghỉ một tiếng, hôm thứ ba bác không nghỉ phút nào. Nếu chuyện ấy xảy ra thì chỉ là tình cờ, mà không ai đem trứng ra cược vào sự tình cờ.
+
+Nhưng bác Imsoll xưa nay xong việc này mới sang việc khác, và xong việc nào cũng ghi lại, nên có một cuốn sổ.
+
+| Giờ | Thứ hai, đi lên: cách cây cầu (m) | Thứ ba, đi xuống: cách cây cầu (m) |
+|---:|---:|---:|
+| 8 | 0 | 3200 |
+| 9 | 700 | 2600 |
+| 10 | 1300 | 1900 |
+| 11 | 1600 | 1000 |
+| 12 | 1600 | 300 |
+
+Oliver lấy ngón tay dò từng dòng. Nếu có chỗ được đi qua vào cùng một giờ thì phải có dòng ghi hai số giống nhau, mà không có dòng nào như thế. Cậu kéo chiếc cốc trứng về phía mình một chút.
+
+## Hai ngày đi trong một buổi sáng
+
+Alice kéo cốc trứng trở lại. Cuốn sổ cho biết lúc mười giờ và lúc mười một giờ bác ở đâu. Cuốn sổ không cho biết giữa hai giờ ấy bác ở đâu.
+
+Thế là thứ tư, hai bạn diễn lại cả hai ngày cùng một lúc. Oliver đóng vai Thứ Hai: tám giờ, cậu đứng ở cây cầu, tay cầm cột số bên trái. Alice đóng vai Thứ Ba: tám giờ, cô đứng ở nhà nguyện, tay cầm cột số bên phải. Bác Imsoll đã đi nhanh chậm thế nào, hai người đi y như thế, Oliver còn định bụng từ mười một giờ đến mười hai giờ cũng ngồi nghỉ cho đủ. Đường thì hẹp, một bên là vách đá, bên kia là khoảng không.
+
+Mười giờ rưỡi, Oliver đang cúi xem tờ giấy, để biết lúc này Thứ Hai phải đi nhanh chừng nào. Alice cũng đang cúi xem tờ của cô. Hai cái đầu cộc vào nhau, cách cây cầu 1450 mét.
+
+![Hình 1. Cả hai ngày trên một hình. Một đường đi lên từ cây cầu, một đường đi xuống từ nhà nguyện. Nơi hai đường cắt nhau là cùng một chỗ, cùng một giờ.](figs/01-vi.svg)
+
+Hai người ngồi bệt xuống ôm trán, và Oliver hiểu ra rằng chuyện này chẳng tình cờ chút nào. Buổi sáng, Alice ở phía trước cậu trên con đường. Đến chiều, cô sẽ ở phía sau cậu. Không ai trong hai người nhảy cóc được. Thế thì phải có một lúc cô không ở trước mà cũng không ở sau, và trên một con đường hẹp, lúc ấy khá đau. Ai nghỉ, ai chạy cũng vẫn vậy.
+
+::: {.verse}
+**Thứ Hai gặp Thứ Ba**
+
+| Thứ Hai leo lên dốc,
+| Theo đúng giờ đã ghi.
+| Thứ Ba từ trên xuống,
+| Vừa đọc vừa bước đi.
+|
+| Người tính trưa ngồi nghỉ,
+| Người chạy nhanh như bay.
+| Chẳng ai hẹn ai cả,
+| Mà cộc đầu nhau đây.
+|
+| "Xin lỗi, tình cờ quá!"
+| Thứ Hai ôm trán kêu.
+| "Tình cờ gì ở đấy,
+| Đường chỉ có bấy nhiêu."
 :::
 
-Qua một đêm, sống núi cao thêm năm mươi hai mét.
+## Gộp hai câu hỏi làm một
 
-Ít ra thì cái kính bảo thế. Nó vẫn treo ở cây đinh tối hôm qua. Tối hôm qua nó chỉ 1.300, còn bây giờ, trước bữa sáng, nó chỉ 1.352.
+Thử xem cú cộc ấy gồm những gì.
 
-"Hay là ngôi nhà nhích lên," Oliver nói. Cậu gõ vào tường.
+Gọi $u(t)$ là chỗ của bác Imsoll lúc $t$ giờ hôm thứ hai, tính bằng mét từ cây cầu, và $d(t)$ là chỗ của bác vào giờ ấy hôm thứ ba. Ta muốn biết có giờ nào mà $u(t)=d(t)$ không. Truyện 6.1 nói: một hàm số không nhảy bậc, lúc đầu nhỏ hơn một số, lúc cuối lớn hơn số ấy, thì trên đường đi phải có lúc bằng số ấy. Nhưng đó là *một* hàm số và một số *đứng yên*. Ở đây lại có hai hàm số cùng chuyển động. Thế thì ta gộp hai hàm số thành một, bằng cách lấy hiệu:
 
-"Không khí tụt xuống thì có," giáo sư nói. Ông đang nhìn ra cửa sổ, mà ngoài ấy chẳng nhìn thấy gì. Tuyết bay ngang từ trái sang phải. "Trời xấu là khi không khí nhẹ. Cái kính thấy trên đầu mình nhẹ đi, thế là nó tưởng nó vừa leo núi. Nó có nhìn thấy núi bao giờ đâu. Nó chỉ biết mỗi không khí."
+$$g(t)=u(t)-d(t)$$
 
-"Thế ngày mai ạ?"
+Hiệu này cho biết Thứ Hai đi trước Thứ Ba bao nhiêu mét. Lúc tám giờ, $g(8)=0-3200=-3200$. Lúc bốn giờ chiều, Thứ Hai đã ở nhà nguyện còn Thứ Ba đã ở cầu từ mười hai giờ rưỡi, nên $g(16)=3200-0=3200$. Cả hai chuyến đi đều không nhảy bậc, mà ở Chương 5 ta đã biết hiệu của hai hàm số không nhảy bậc cũng không nhảy bậc. Vậy là $g$ đi từ dưới 0 lên trên 0, và dọc đường có lúc bằng 0. Mà $g(t)=0$ thì chính là $u(t)=d(t)$.
 
-"Ngày mai nó sẽ tưởng ra chuyện khác."
+![Hình 2. Vẫn hai ngày ấy, nay chỉ còn một đường. Hiệu bắt đầu ở dưới 0 và kết thúc ở trên 0, nên phải đi qua 0.](figs/02-vi.svg)
 
-Oliver gỡ nó khỏi cây đinh và cất vào hộp. Đời cái kính đến đấy là hết. Chín lần đo hôm Chủ nhật, một cái ghế băng, bốn đồng.
+Ta còn tìm được cả giờ. Lúc mười giờ, hiệu là $1300-1900=-600$. Lúc mười một giờ, hiệu là $1600-1000=600$. Nếu trong một giờ ấy bác Imsoll bước đều chân, hiệu tăng đều từ $-600$ đến $600$, và bằng 0 đúng ở giữa, lúc mười giờ rưỡi.
 
-"Hôm nay không ai ra ngoài," ông Imsoll nói. Đấy là câu đầu tiên của ông trong ngày thứ Hai. Ông cắt ổ bánh mì thành sáu lát dày bằng nhau, nhìn chúng một lượt rồi mới nói tiếp. "Mai thì có thể."
+*Muốn biết hai thứ có lúc nào bằng nhau không, hãy lấy hiệu của chúng rồi hỏi xem hiệu ấy có đổi dấu không.* Cả truyện chỉ có mỗi mẹo ấy.
 
-## Cuốn sổ xám
+Alice thắng quả trứng. Cô cắt trứng làm đôi.
 
-Vậy là họ có một cái bàn, một cái lò sưởi, cả một ngày trời và một cuốn sổ. Sổ mỏng, màu xám, trong đó toàn là giờ. Hóa ra ông dẫn đường cũng có đếm cọc, nhưng mười sáu cọc ông mới ghi một lần.
+## Sợi dây ném trả về chỗ cũ
 
-| Cọc | Thứ Hai, đi lên | Thứ Ba, đi xuống |
+Trước lều có hai cây cọc cách nhau mười mét, giữa hai cọc là một sợi dây phơi quần áo, dài vừa đúng từ cọc này đến cọc kia, đang nằm dưới đất. Bác Imsoll nhấc dây lên, vì phải quét chỗ đất bên dưới. Quét xong, bác ném dây trở lại. Dây lại nằm giữa hai cọc, vẫn theo đường thẳng cũ, nhưng không y như trước: một đầu bị gập lại, đầu kia thì không chạm tới cọc.
+
+Oliver tin chắc rằng không mẩu dây nào còn nằm ở chỗ cũ. Alice hỏi mỗi mẩu đã xê dịch bao nhiêu. Gọi $x$ là khoảng cách cũ từ một mẩu dây đến cọc trái, và $f(x)$ là khoảng cách mới.
+
+| Mẩu dây, chỗ cũ $x$ | 0 | 1 | 2 | 3 | 5 | 10 |
+|---|---:|---:|---:|---:|---:|---:|
+| Chỗ mới $f(x)$ | 4 | 3 | 2 | 1 | 3 | 8 |
+| Đã xê dịch $f(x)-x$ | 4 | 2 | 0 | −2 | −2 | −2 |
+
+![Hình 3. Sợi dây trước và sau khi ném. Chỗ gập là mẩu dây trước kia ở mét thứ 3. Mẩu ở mét thứ 2 lại rơi đúng mét thứ 2.](figs/03-vi.svg)
+
+Mẩu dây ở mét thứ 2 đã rơi xuống đúng chỗ cũ. Điểm $p$ có $f(p)=p$ gọi là **điểm bất động** của $f$. Hãy nhìn dòng cuối của bảng. Đó là một hiệu, và hiệu ấy đổi dấu.
+
+Bây giờ đến lý do, đúng cho mọi cú ném. Nhìn đầu trái của dây. Trước kia đầu ấy nằm sát cọc trái, mà cả sợi dây vẫn ở giữa hai cọc, nên đầu ấy chỉ có thể dịch sang phải hoặc nằm yên: $f(0)-0$ không âm. Đầu phải thì chỉ có thể dịch sang trái hoặc nằm yên: $f(10)-10$ không dương. Dây lại liền một sợi, những mẩu trước kia ở cạnh nhau thì nay vẫn ở cạnh nhau, tức là $f$ không nhảy bậc. Thế thì hiệu $f(x)-x$ cũng không nhảy bậc, ở đầu này không âm, ở đầu kia không dương, và ở đâu đó phải bằng 0. Bác Imsoll có gập dây chín lần cũng thế: vẫn có một mẩu chẳng đi đâu cả.
+
+Có một hình vẽ cho chuyện này. Đặt chỗ cũ theo chiều ngang, chỗ mới theo chiều đứng. Những mẩu dây không xê dịch nằm trên đường chéo, nơi hai con số bằng nhau. Đường cong của sợi dây bắt đầu ở cạnh trái của hình vuông, trên đường chéo hoặc cao hơn. Đường cong kết thúc ở cạnh phải, trên đường chéo hoặc thấp hơn. Vì vậy kiểu gì cũng phải gặp đường chéo.
+
+![Hình 4. Cú ném vẽ thành một đường trong hình vuông. Trên đường chéo, chỗ cũ và chỗ mới bằng nhau.](figs/04-vi.svg)
+
+Giải nhiều phương trình thực ra là đi tìm một điểm bất động. Máy tính bỏ túi có nút cos, tức là nút tính cosin. Ở đây ta chỉ cần biết hai điều về nút ấy, khi máy để ở chế độ radian: với các số từ 0 đến 1, máy cho ra những số nằm giữa 0,54 và 1, và các giá trị ấy không nhảy bậc. Nghĩa là hàm cosin nhấc cả đoạn từ 0 đến 1 lên rồi ném trả vào giữa hai cây cọc cũ, nên phải có một số $x$ với $\cos x=x$. Số ấy vào khoảng 0,739. Bấm nút cos hết lần này đến lần khác, màn hình sẽ dừng ở đó.
+
+Nhưng định lý chỉ hứa rằng điểm ấy có thật, không hứa rằng bấm nút sẽ tới nơi. Trên sợi dây, 2,5 đi đến 1,5, còn 1,5 lại đi đến 2,5, thế là ta cứ qua qua lại lại, chẳng bao giờ tới được 2.
+
+## Bốn sợi dây chơi gian
+
+Lý lẽ trên dùng đến ba điều kiện: dây liền một sợi, dây nằm giữa hai cọc, và dây có đủ hai đầu. Sợi thứ nhất phạm điều kiện đầu, sợi thứ hai phạm điều kiện giữa, hai sợi còn lại phạm điều kiện cuối.
+
+| Người ta đã làm gì với dây | Chỗ mới của $x$ | Vì sao không mẩu nào ở chỗ cũ |
 |---|---|---|
-| 0 | 8:00 | 12:30 |
-| 16 | 9:40 | 11:25 |
-| 32 | 12:10 | 10:20 |
-| 48 | 14:00 | 9:10 |
-| 64 | 16:00 | 8:00 |
+| Cắt ở mét thứ 5 rồi đổi chỗ hai nửa | $x+5$ nếu $x<5$, còn lại là $x-5$ | Mẩu nào cũng dịch đi 5 mét. Hiệu nhảy từ 5 xuống $-5$ và bỏ sót số 0 |
+| Đẩy sang phải 2 mét, thò ra ngoài cọc | $x+2$ | Đầu phải dịch sang phải, nên hiệu không đổi dấu |
+| Dây cao su co lại còn một nửa, về phía cọc trái. Riêng điểm ở số 0 thì bị mất | $x/2$ với $x$ lớn hơn 0 | Mẩu nào cũng dịch sang trái. Chỉ có điểm ở số 0 là sẽ nằm yên, mà điểm ấy mất rồi |
+| Dây dài vô tận, bị kéo đi 2 mét | $x+2$ | Không có đầu nào để cọc chặn lại |
 
-"Tuần nào cũng thế ạ?" Alice hỏi.
+![Hình 5. Bốn đường không gặp đường chéo: một chỗ nhảy bậc, một đường ra khỏi hình vuông, một đầu mút bị mất, và một đường không có đầu.](figs/05-vi.svg)
 
-"Không lệch một phút," ông Imsoll nói. "Thứ Hai tôi mang bánh mì đi lên. Thứ Ba tôi mang thư đi xuống, rồi về nhà bằng lối bên kia, qua cối xay, ngồi nhờ xe ông chủ cối. Hôm nào tôi cũng ghé vào lều. Thứ Hai bà ấy nhận bánh, tôi được ăn xúp. Thứ Ba bà ấy đưa thư."
+## Cuộc thi hò hét
 
-"Thế ông ở đấy lúc mấy giờ ạ? Cái này ông không ghi."
+Oliver hết trứng, nhưng chưa hết ham cược. Lần này cậu đem nửa chiếc bánh pudding ra cược rằng phương trình sau vô nghiệm:
 
-"Tôi ghi theo cọc." Ông nghĩ một lát. "Bà ấy có một cái đồng hồ. Đồng hồ hỏng. Bà ấy bảo là thứ Ba lúc tôi ghé vào, nó chỉ đúng cái giờ hôm thứ Hai tôi đang cầm thìa ăn xúp. Bà ấy bảo tuần nào cũng thế. Tôi nói với bà ấy là không thể có chuyện ấy được. Từ đó chúng tôi không nhắc đến nữa."
+$$x^3-10x^2-5=0$$
 
-"Sao lại không thể ạ?" Alice hỏi.
+Gọi vế trái là $p(x)$. Cậu thử rồi: $p(0)=-5$, $p(5)=-130$, $p(10)=-5$. Lần nào cũng dưới 0. Muốn thắng, Alice chỉ cần một chỗ ở trên 0.
 
-"Vì chẳng ai ở cùng một chỗ vào cùng một giờ trong hai ngày khác nhau," ông Imsoll nói. "Nhất là khi ngày trước đi lên, ngày sau đi xuống. Tám giờ sáng thứ Hai tôi ở dưới cùng. Tám giờ sáng thứ Ba tôi ở trên cùng."
+Cô không thử số. Cô cho các số hạng thi hò hét với nhau. Một bên là $x^3$. Bên kia là $10x^2$ và 5. Khi $x$ ít nhất là 1 thì 5 không quá $5x^2$, nên hai anh bên kia hợp sức cũng không át nổi $15x^2$. Trong khi đó $x^3$ là $x$ lần $x^2$. Vì thế, hễ $x$ lớn hơn 15 là $x^3$ hét to hơn tất cả những số hạng còn lại gộp vào, và một mình $x^3$ quyết định dấu. Tại 16, bên này hét 4096, bên kia góp nhiều nhất được $15\cdot 256=3840$.
 
-"Đúng đấy," Oliver nói. "Em xem sổ mà xem! Ở cọc mười sáu là 9:40 với 11:25. Ở cọc ba mươi hai là 12:10 với 10:20. Chẳng chỗ nào khớp. Nếu có khớp thì cũng là tình cờ thôi."
+![Hình 6. $x^3$ đấu với mức to nhất mà các số hạng kia góp được, $15x^2$. Tại 15 hai bên to bằng nhau. Từ đó trở đi $x^3$ luôn to hơn.](figs/06-vi.svg)
 
-"Em không biết," Alice nói.
+Tại $x=-16$, hét to nhất vẫn là $x^3$, nhưng lần này là $-4096$, vì ba số âm nhân với nhau ra số âm. Thế là rất xa về bên phải thì $p$ ở trên 0, rất xa về bên trái thì $p$ ở dưới 0, mà đa thức thì không nhảy bậc. Ở đâu đó $p$ phải bằng 0, và số ấy là một **nghiệm**. Oliver bèn thử số 11, thấy $p(11)=116$, và tối ấy nhịn bánh.
 
-"Anh cá với em việc rửa bát," Oliver nói. "Đến hết thứ Bảy."
+Số mũ cao nhất gọi là **bậc** của đa thức. Nếu bậc *lẻ*, như 3, 5 hay 17, thì ở xa cả hai phía số hạng ấy đều thắng, và dấu ở hai phía khác nhau. Vậy đa thức bậc lẻ có ít nhất một nghiệm. Nếu bậc *chẵn*, người thắng mang cùng một dấu ở cả hai phía, và ta không được hứa gì cả: $x^2+1$ luôn lớn hơn 0.
 
-Alice nhìn cái chậu rửa. Ông dẫn đường có sáu cái đĩa, và bữa nào ông cũng dùng đủ sáu cái.
+## Vòng dạo ngày chủ nhật
 
-"Được," cô nói.
+Chủ nhật nào Oliver cũng hát, nên chủ nhật hai bạn đi dạo cách nhau nửa vòng. Vòng dạo dài 4 kilômét, bắt đầu và kết thúc ở căn lều. Alice xuất phát ở lều, độ cao 1000 mét, còn Oliver xuất phát trước cô 2 kilômét, ở độ cao 1080 mét. Hai người đi nhanh như nhau. Có lúc nào hai người đứng ở cùng một độ cao không? Lấy độ cao của Oliver trừ độ cao của Alice. Lúc đầu, hiệu là 80. Sau nửa vòng, người này đứng đúng chỗ người kia xuất phát, nên hiệu là $-80$. Dọc đường có lúc hiệu bằng 0.
 
-![Hình 1. Vẫn cái kính ấy trên cây đinh ấy, tối Chủ nhật và sáng thứ Hai. Ngôi nhà không nhúc nhích. Chỉ có thời tiết thay đổi.](figs/1-glass.svg)
+![Hình 7. Các độ cao của vòng dạo. Đi được 308 mét, Alice đứng cao bằng Oliver, người đang ở trước cô 2 kilômét.](figs/07-vi.svg)
 
-## Hai ngày trên một cầu thang
+Xích đạo cũng là một vòng như thế. Nếu nhiệt độ dọc xích đạo không nhảy bậc, thì ngay lúc này trên đó có hai nơi đối diện nhau qua tâm Trái Đất mà ấm bằng nhau.
 
-Sau đó cô im lặng rất lâu. Cô kẻ mấy đường ở mặt sau dải giấy rồi lại gạch đi. Euclid từ phòng ngủ đi xuống cầu thang, còn giáo sư thì đi lên tìm kính. Cầu thang dốc, lại hẹp đến nỗi phải nghiêng vai mới đi được. Đến giữa cầu thang thì họ gặp nhau. Có một tiếng kêu, rồi một vật gì mềm mềm rơi xuống bốn bậc và lấy làm phật ý.
+## Con đường đã đi
 
-Alice ngẩng đầu lên.
+![Hình 8. Một mẹo, dùng bốn lần.](figs/08-vi.svg)
 
-Có giờ nào mà thứ Hai và thứ Ba ông dẫn đường ở cùng một chỗ không? Có bắt buộc phải thế không, hay ông có thể sắp xếp hai ngày sao cho tránh được? Ông muốn chạy, muốn nghỉ lúc nào cũng được. Bạn hãy thử bằng hai ngón tay trên mép trang giấy, một ngón từ dưới lên, một ngón từ trên xuống, rồi hẵng đọc tiếp.
+Buổi tối, Alice viết vào cuốn sổ, ngay dưới hai cột số:
 
-"Ông Imsoll ơi," Alice nói, "ông làm thứ Hai giúp cháu được không ạ?"
+::: {.verse}
+**Chỉ nhìn một thứ**
 
-Ông dẫn đường đặt tách xuống. Xưa nay chưa ai nhờ ông việc ấy.
-
-"Ông cầm giỏ bánh mì và đứng ở chân cầu thang ạ. Anh Oliver, anh là thứ Ba. Anh cũng là ông Imsoll, nhưng là ông Imsoll mang thư. Anh lên trên đỉnh đi."
-
-"Nhưng ông ấy là một người mà," Oliver nói.
-
-"Trong sổ thì là hai. Mỗi cột một người." Cô cầm sẵn chiếc đồng hồ của giáo sư. "Hôm nào cũng đang là tám giờ. Em đặt hai ngày chồng lên nhau. Ông Imsoll đi lên như hôm thứ Hai, anh đi xuống như hôm thứ Ba, cả hai cùng nhìn một cái đồng hồ. Không ai được rời cầu thang. Còn lại thì muốn làm gì cũng được. Anh Oliver, bây giờ anh có thể thắng đấy. Anh chỉ cần đi xuống mà không lúc nào ở đúng chỗ của ông ấy."
-
-"Tưởng gì," Oliver nói.
-
-Lần đầu cậu chạy. Cậu gặp cái giỏ ở bậc thứ ba từ dưới lên. Lần sau cậu đứng chờ trên đỉnh cho đến khi nghe tiếng chân ông dẫn đường ngay dưới mình, và cậu đứng đó, lưng dính vào cánh cửa, và cái giỏ lại ở đó. Lần thứ ba cậu ngồi bệt xuống giữa cầu thang, gục đầu vào hai đầu gối. Ông Imsoll chậm rãi đi lên, một bậc, rồi một bậc, rồi một bậc, và dừng lại trước mũi cậu.
-
-"Chỗ này hết lối rồi ạ," Oliver nói.
-
-"Hết thật," ông Imsoll nói. Ông nhìn cái giỏ, nhìn cậu bé cầm thư, rồi nhìn cái bậc mà cả hai đang đứng. Tai ông đỏ lên, từ từ, như mọi thứ khác ở ông. "Vậy là bà ấy đúng," ông nói. "Đồng hồ không hỏng. Mười một năm nay tôi cứ bảo với bà ấy là nó hỏng."
-
-"Lúc tám giờ ông ấy ở dưới anh," Alice bảo Oliver. "Lúc cuối ông ấy ở trên anh. Mà không ai rời cầu thang, không ai nhảy. Vậy phải có lúc ông ấy không còn ở dưới anh nữa mà cũng chưa ở trên anh. Nó là cái ghế băng đấy, anh Oliver. Y như cái ghế băng! Chỉ khác là lần này thứ đi từ dưới lên trên không phải là độ cao. Nó là *ông ấy đi trước anh bao xa*."
-
-"Buổi sáng thì trừ cả con đường," Oliver nói, "lúc cuối thì cộng. Mà ở giữa không bỏ sót gì." Cậu vẫn ngồi trên bậc. "Vậy là có cả số không."
-
-![Hình 2. Thứ Hai mang bánh mì đi lên, thứ Ba mang thư đi xuống. Cầu thang chỉ vừa một người.](figs/2-stairs.svg)
-
-"Tính ra bát đĩa thì là bao nhiêu?" giáo sư hỏi từ trên gác. Ông đã tìm thấy kính. Nãy giờ ông ngồi lên nó.
-
-"Sáu cái đĩa," Oliver nói. "Ngày ba bữa. Đến hết thứ Bảy."
-
-## Giữa cọc mười sáu và cọc ba mươi hai
-
-"Nhưng mới biết là *có* gặp thôi," Oliver nói bên chậu rửa. "Đã biết ở đâu đâu."
-
-"Cuốn sổ biết đấy," Alice nói. Cô kéo cái đèn lại gần. "Lúc 10:20 thứ Ba đến cọc ba mươi hai. Lúc ấy thứ Hai ở đâu?"
-
-Oliver cầm cái đĩa nhìn vào cột kia. "Ông ấy qua cọc mười sáu từ 9:40. Đến 12:10 mới tới cọc ba mươi hai. Vậy ông ấy ở giữa hai cọc. Ông ấy vẫn ở dưới thứ Ba."
-
-"Còn lúc 11:25?"
-
-"Thứ Ba đã xuống đến cọc mười sáu. Thứ Hai qua đấy từ lâu rồi. Vậy là ở trên." Cậu đặt cái đĩa xuống mà quên lau. "Lúc 10:20 ở dưới, lúc 11:25 ở trên. Vậy họ gặp nhau giữa 10:20 và 11:25, ở khoảng giữa cọc mười sáu và cọc ba mươi hai. Mà một người chỉ đi lên, một người chỉ đi xuống, nên không gặp hai lần được."
-
-"Và bà ấy bảo chỗ ấy là cửa nhà bà ấy," Alice nói.
-
-![Hình 3. Giờ đi sang phải, đường đi lên trên. Thứ Hai bắt đầu ở dưới cùng, thứ Ba bắt đầu ở trên cùng. Ai vẽ cả hai đường mà không nhấc bút thì phải cho chúng cắt nhau, và cuốn sổ nói rằng chỗ cắt nằm trong ô màu vàng.](figs/3-days.svg)
-
-Ông Imsoll nghe hết, hai tay đặt trên bàn. Rồi ông đứng dậy, lấy cây bút chì giắt sau đồng hồ, và ghi thêm một dòng vào sổ, giữa mười sáu và ba mươi hai. Đấy là hình một ngôi nhà nhỏ.
-
-Hai nghìn không trăm bốn mươi tám mét giờ chỉ còn năm trăm mười hai.
-
-## Năm cái hố
-
-Đến thứ Ba thì gió lặng. Từ sống núi nhìn xuống chỉ thấy một màu trắng, nhưng ở phía bên kia vẫn nghe tiếng cối xay, đều như đồng hồ. Họ vác bốn cái xẻng đi xuống. Họ bắt đầu từ cọc ba mươi hai. Mỗi hố mất một tiếng, mỗi hố rộng một mét. Đến lúc trời tối họ đào được năm hố, và dưới hố nào cũng là đường.
-
-"Còn năm trăm linh bảy," Alice nói.
-
-Họ đang đứng cạnh cọc mười sáu. Ông dẫn đường lấy tay áo phủi tuyết trên cọc. Trên gỗ có một cái đinh đồng mang một con số, từ hồi người ta làm con đường. *952.*
-
-"Ở đây chín trăm năm mươi hai," Oliver nói, "còn hôm Chủ nhật ở cọc ba mươi hai là chín trăm chín mươi ba. Dưới, rồi lại dưới." Mặt cậu dài ra. "Vậy thì nó chẳng ở trong đoạn này."
-
-Cậu lắng nghe chính câu mình vừa nói.
-
-"Không," cậu nói. "Khoan đã. Hôm nọ anh bỏ nửa dưới đi cũng vì thế." Cậu đặt bàn tay đeo găng lên cái đinh đồng. "Dưới với trên thì nói là *có*. Nhưng dưới với dưới đâu có nói là *không*. Nó *chẳng nói gì cả*. Con đường có thể ở dưới suốt. Hoặc nó lên quá một nghìn rồi lại xuống, và thế là có hai chỗ. Cứ nhìn hai đầu thì không biết được."
-
-Giáo sư hỉ mũi. Tiếng hỉ mũi ngắn và vui.
-
-"Đầu gối Alice đã xuống dốc," Oliver nói tiếp. "Vậy trong này có một cái gò. Mà căn lều cũng ở trong này, vì cái đồng hồ. Nhưng gò có đủ cao không? Nếu chỗ cao nhất của nó chỉ chín trăm chín mươi tám, thì giữa hai cọc này chẳng có một nghìn nào hết, và có ai đó đã nhầm. Hoặc cái đồng hồ, hoặc mảnh giấy trên gói đồ."
-
-Mọi người cùng nhìn ngược lên con đường. Trắng rồi chuyển sang xám, và một đám mây vừa ngồi xuống đó.
-
-"Chỗ cao nhất," ông Imsoll chậm rãi nói. "Xưa nay tôi vẫn muốn cắm một lá cờ lên một chỗ như thế."
-
-::: {.play #two-days}
-![](figs/play-still.svg)
-
-**Hai ngày trên một con đường.** Bạn lập kế hoạch cho thứ Hai và kế hoạch cho thứ Ba. Rồi cho đồng hồ chạy. Bạn có tìm được hai kế hoạch để ông dẫn đường không bao giờ ở cùng một chỗ vào cùng một giờ không? Có thể đấy, nhưng phải phạm một điều luật. Luật nào? Trên giấy, hãy vẽ một hình vuông. Một người đi từ góc dưới bên trái sang cạnh phải, người kia đi từ góc trên bên trái xuống cạnh dưới, và không ai được nhấc bút.
+| Muốn xem hai số bằng nhau,
+| Đem trừ một lượt, nhìn đầu nhìn đuôi.
+| Đầu âm, đuôi đã dương rồi,
+| Đã không nhảy bậc, có nơi bằng không.
+| Giờ nào thì chịu, đừng mong,
+| Chỉ hay chắc chắn là trong một ngày
+| Hai bên chạm mặt nhau đây,
+| Và hai vầng trán hôm nay còn sưng.
 :::
+
+Thứ năm, người đưa thư leo lên lều, mang theo một lá cờ. Cờ của hội leo núi gửi, có ghim một mẩu giấy: "Cắm ở điểm cao nhất của sống núi." Oliver cầm búa, hỏi đó là điểm nào. Bác Imsoll hỏi lại: có điểm nào như thế không đã? Đó là câu chuyện tiếp theo.
 
 ## Bí mật toán học
 
-Gọi $u(t)$ là chỗ của ông dẫn đường lúc $t$ giờ hôm thứ Hai, và $d(t)$ là chỗ của ông lúc ấy hôm thứ Ba. Câu hỏi là có giờ nào mà $u(t)=d(t)$ không. Mẹo của Alice là nhìn một hàm thay vì hai:
+> **Nghiệm của đa thức.** Đa thức bậc lẻ với hệ số thực có ít nhất một nghiệm thực.
+>
+> **Điểm bất động.** Điểm $p$ có $f(p)=p$ gọi là điểm bất động của $f$. Nếu $f$ liên tục trên đoạn $[a,b]$ và mọi giá trị của $f$ đều thuộc $[a,b]$ thì $f$ có điểm bất động.
+>
+> **Nửa vòng.** Nếu $f$ liên tục trên $[0,1]$ và $f(0)=f(1)$ thì có $x$ thuộc $[0,\frac12]$ sao cho $f(x+\frac12)=f(x)$.
+>
+> **Một mẹo cho cả ba.** Muốn chứng minh $u$ và $d$ có lúc bằng nhau, hãy chứng minh $g=u-d$ liên tục và đổi dấu.
 
-$$g(t)=u(t)-d(t).$$
+Cách đọc các ký hiệu: $[a,b]$ là đoạn từ $a$ đến $b$, kể cả hai đầu. Hệ số của đa thức là những con số đứng trước các lũy thừa. Số thực là một điểm trên trục số, và nghiệm thực là nghiệm nằm trên trục số.
 
-Buổi sáng $g$ âm, vì thứ Hai ở dưới thứ Ba. Lúc cuối $g$ dương. Và $g$ liên tục, vì không ai nhảy. Vậy theo định lý hôm Chủ nhật, có lúc $g(t)=0$. Chỗ mà một hàm bằng không gọi là **nghiệm** của hàm ấy.
+Chứng minh cho bậc lẻ chính là cuộc thi hò hét. Chia cho hệ số của lũy thừa cao nhất để đa thức bắt đầu bằng $x^n$, rồi cộng độ lớn của các hệ số còn lại. Gọi tổng là $S$; trong ví dụ của ta, $S=10+5=15$. Khi $|x|$, tức độ lớn của $x$, lớn hơn $S$ và không nhỏ hơn 1, các số hạng còn lại gộp vào nhiều nhất là $S\,|x|^{n-1}$, và số này nhỏ hơn $|x|^n$. Thế nên dấu của đa thức là dấu của $x^n$.
 
-> Hai hàm liên tục có gặp nhau không? Hãy lấy hiệu. Nếu hiệu âm ở đầu này và dương ở đầu kia thì chúng gặp nhau ít nhất một lần.
+Ở câu thứ ba, có thể thay $\frac12$ bằng $\frac13$, $\frac14$ và tiếp nữa. Với $\frac13$, ta lấy hiệu $g(x)=f(x+\frac13)-f(x)$. Ba số $g(0)$, $g(\frac13)$ và $g(\frac23)$ cộng lại bằng $f(1)-f(0)=0$, nên không thể cùng dương, cũng không thể cùng âm. Vậy hoặc có một số bằng 0, hoặc có một số dương và một số âm, và khi ấy $g$ bằng 0 ở giữa hai chỗ đó. Với những độ dài không phải là 1 chia cho một số nguyên dương, khẳng định này có thể sai. Cuộc chạy trong phần ghi chú lịch sử là một ví dụ.
 
-Cũng với mẹo ấy ta tìm ra một chuyện nhìn khác hẳn. Lấy một hàm liên tục $f$ đưa mỗi số của $[0,1]$ đến một số của $[0,1]$. Khi đó có một số mà $f$ không dời đi đâu:
+## Sổ tay của Alice
 
-> **Điểm bất động.** Nếu $f$ liên tục trên $[a,b]$ và mọi giá trị của nó lại nằm trong $[a,b]$, thì có một $p$ trong $[a,b]$ sao cho $f(p)=p$.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Nhìn vào hiệu | Thứ Hai ở sau Thứ Ba, rồi ở trước | Đổi câu hỏi "có bằng nhau không" thành "có bằng 0 không" |
+| Điểm bất động | Mẩu dây ở mét thứ 2 | Giải những phương trình như $\cos x=x$ |
+| Vì sao có điểm ấy | Hai đầu dây không vượt được cọc | Đúng cho mọi cú ném, không chỉ một cú |
+| Ba điều kiện | Nhát cắt, cú đẩy, đầu mút bị mất | Biết khi nào không có lời hứa |
+| Bậc lẻ | Kẻ hét to nhất hô "dương" ở bên phải, "âm" ở bên trái | Có nghiệm dù không có công thức |
+| Nửa vòng | Hai người đi dạo đổi chỗ cho nhau | Hai nơi đối diện có cùng độ cao |
 
-Lấy $g(x)=f(x)-x$. Ở $a$, giá trị $f(a)$ không thể kém $a$, nên $g(a)$ lớn hơn hoặc bằng 0. Ở $b$, giá trị $f(b)$ không thể vượt $b$, nên $g(b)$ nhỏ hơn hoặc bằng 0. Ở giữa có một nghiệm của $g$, và tại đó $f(p)=p$.
+## Thử nghĩ xem
 
-![Hình 4. Dải giấy của Alice nằm trên tuyết bên cạnh con đường. Tỷ lệ của nó nhỏ hơn, nhưng nó không thò ra khỏi đầu nào. Có một vạch trên dải giấy nằm đúng cạnh chỗ mà nó chỉ.](figs/4-strip.svg)
+1. Hôm thứ ba bác Imsoll khởi hành lúc mười giờ chứ không phải tám giờ. Có còn chỗ nào bác đi qua vào cùng một giờ không? Còn nếu năm giờ chiều bác mới đi?
+2. Cho $f(x)=1-x^3$ trên đoạn từ 0 đến 1. Vì sao $f$ có điểm bất động? Hãy tìm một đoạn dài một phần tư chứa điểm ấy.
+3. Hàm số $f(x)=2x$ trên đoạn từ 0 đến 1 có điểm bất động là 0. Định lý của ta có nói thế không?
 
-Nhìn trên tuyết là thấy. Alice thả dải giấy, trên đó vẽ cả con đường thu nhỏ, xuống một chỗ nào đó dọc con đường. Khi đó có một vạch trên giấy nằm đúng cạnh chỗ mà nó chỉ. Cô có vò dải giấy cũng được. Chỉ không được xé.
-
-Còn đây là những người thất bại. Ai nhảy thì tránh được: nếu mọi người ở nửa bên trái đi tới $1$ và mọi người ở nửa bên phải đi tới $0$, thì không ai ở nguyên chỗ cũ. Và ai đi ra khỏi đoạn thì cũng tránh được: với $f(x)=x+1$ số nào cũng bị dời, và trên $[0,1]$ thì các giá trị rơi ra ngoài.
-
-Điều cuối cùng. Nếu $g$ cùng dấu ở cả hai đầu thì không có nghĩa là không có nghiệm. Nó chỉ có nghĩa là hai đầu chưa cho bạn biết gì.
-
-## Câu đố
-
-1. Lúc tám giờ, trà nóng 80 độ còn nồi xúp trên bếp 10 độ. Lúc chín giờ, trà còn 30 độ và xúp 60 độ. Có lúc nào trà và xúp ấm bằng nhau không? Bạn nhìn vào hàm nào?
-2. Lấy một số từ 0 đến 1. Bình phương nó, cộng 1, rồi chia cho 3. Vì sao có một số làm xong vẫn y nguyên? Hãy tìm chữ số đầu tiên sau dấu phẩy của nó.
-3. Trong một hàng ghế dài vô tận, ai cũng dời sang phải một ghế. Không ai còn ngồi ghế cũ. Vì sao điều ấy không mâu thuẫn với định lý?
-
-::: answers
-**1.** Có. Lấy trà trừ xúp. Hiệu bắt đầu bằng 70 và kết thúc bằng $-30$, mà độ ấm thì không nhảy. Vậy có lúc hiệu bằng 0. **2.** Với các số từ 0 đến 1, kết quả nằm giữa $\frac13$ và $\frac23$, vậy là không ra ngoài, nên có điểm bất động. Từ $0{,}3$ ra $0{,}363$, lớn hơn. Từ $0{,}4$ ra $0{,}387$, nhỏ hơn. Vậy số ấy bắt đầu bằng $0{,}3$. Nói chính xác, nó là $\frac{3-\sqrt5}{2}$, khoảng $0{,}382$. **3.** Hàng ghế ấy không có ghế cuối. Định lý nói về một đoạn có hai đầu mà không ai đi ra ngoài. Hễ có một ghế cuối thì người ngồi ghế ấy không biết đi đâu.
+::: {.answers}
+**Lời giải.** 1. Lúc mười giờ, Thứ Hai ở mét 1300 còn Thứ Ba ở mét 3200, vậy Thứ Ba ở phía trước. Lúc bốn giờ chiều, Thứ Hai đã đến nhà nguyện còn Thứ Ba đã đi khỏi đó, vậy Thứ Hai ở phía trước. Hiệu đổi dấu, nên có chỗ ấy. Nếu năm giờ chiều bác mới đi thì chỗ duy nhất như thế là chính nhà nguyện: Thứ Hai đã đến đó mà Thứ Ba còn chưa rời đi. Trên đường xuống thì không có chỗ nào. 2. Các giá trị nằm giữa 0 và 1, hàm số lại không nhảy bậc. Với $g(x)=1-x^3-x$, ta có $g(0)=1$, $g(\frac12)=\frac38$ và $g(\frac34)=-\frac{11}{64}$, nên điểm bất động nằm giữa $\frac12$ và $\frac34$. 3. Không. Giá trị $f(1)=2$ nằm ngoài đoạn, nên định lý không nói gì. Vậy mà điểm bất động vẫn có. Định lý im lặng không có nghĩa là định lý bảo "không".
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Người dẫn đường thật không đi đúng đến từng phút, và hai ngày thứ Ba thật thì chẳng giống nhau. Nếu thứ Ba ông khởi hành muộn hơn cả giờ ông tới nơi hôm thứ Hai, thì không có giờ nào mà hôm nào ông cũng ở trên đường, và mẹo này chẳng có gì để so. Còn chuyện món xúp: hôm thứ Hai ông *đứng yên* trong lều cả tiếng. Vì vậy chỗ gặp thì chắc chắn, còn giờ gặp chỉ là giờ của thứ Ba. Thời tiết có thể làm khí áp kế lệch đi chừng ấy thật, nhưng tụt nhiều như thế nghĩa là có bão lớn.
-
-## Trên bến tàu
-
-Khi họ lên lại tới sàn gỗ trên sống núi thì trời đã tối. Ông Imsoll thắp đèn. Rồi ông làm một việc mà chưa thứ Ba nào ông làm. Ông ngồi vào bàn viết thư. Bức thư có một câu, và ông viết mất nửa tiếng. Ông đặt nó vào giỏ bánh mì.
-
-"Gửi cho bà ấy," ông nói. "Về cái đồng hồ."
-
-Oliver rửa bát. Việc ấy lâu lắm, và lần nào cũng đến cái đĩa thứ sáu thì cậu nản lòng. Alice lau khô, dù cô không phải làm, và hai anh em đặt thành bài hát.
-
-::: verse
-| Người lên mang bánh thơm lừng,
-| người đi xuống núi, lưng chừng bì thư.
-| Người thì chạy, kẻ lừ đừ,
-| vẫn là có bậc đợi chờ cả hai.
-|
-| Hoặc là nghe tiếng chào ai,
-| hoặc là bụng bác chạm vai cháu rồi.
-:::
-
-Khi mọi người đã đi ngủ, dưới nhà vẫn còn một ngọn đèn. Ông dẫn đường mở cái rương dưới cửa sổ. Ông lấy ra một cây sào gỗ tần bì và một lá cờ đỏ gấp làm tám. Nó bị gấp lâu đến nỗi khi ông giơ lên, nó vẫn là một hình vuông.
-
-"Ba lần," ông nói với con mèo. "Mà cả ba lần đấy đều không phải là chỗ cao nhất."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Hôm nay vẫn dùng · Thừa một inch**
-
-Kính đo độ cao của máy bay cũng là một khí áp kế, và nó cũng không biết gì về thời tiết. Trước khi hạ cánh, phi hành đoàn phải chỉnh nó theo áp suất của ngày hôm ấy. Một bản báo cáo năm 1997 kể về một phi hành đoàn ở chặng cuối của một chuyến đi dài. Họ chỉnh 30,22, trong khi số đúng là 29,22. Vì vậy cái kính bảo là họ đang bay đúng, còn họ thì bay thấp quá khoảng 1.000 foot. Họ nhận ra khi ra khỏi mây và thấy một sống núi ở rất gần. Báo cáo gọi đấy là một trong nhiều trường hợp điển hình. Nó nói nhiều nhất về những ngày áp suất rất thấp, mà những ngày ấy hay rơi vào mùa đông.
-
-*Nguồn: "The Low-Down on Altimeter Settings", ASRS Directline 9, tháng 3 năm 1997, asrs.arc.nasa.gov.*
-:::
-
-::: card
-**Có người đã nhầm · Người chạy nhanh hơn**
-
-Năm 2013 Molly Huddle chạy 12 ki-lô-mét hết 37 phút 49 giây, nhanh hơn mọi người trước đó. Có người chưa hài lòng. Mary Keitany từng chạy nửa marathon, 21,1 ki-lô-mét, hết 65 phút 50 giây, tính ra mỗi ki-lô-mét còn nhanh hơn. Vậy trong đó phải có 12 ki-lô-mét nào nhanh hơn của Huddle chứ! Ba nhà toán học trả lời: không. Nếu chạy 9,1 ki-lô-mét đầu và 9,1 ki-lô-mét cuối mỗi đoạn hết 27 phút, còn đoạn ngắn ở giữa hết 11 phút 50 giây, thì *mọi* đoạn 12 ki-lô-mét đều mất 38 phút 50 giây. Chỉ khi cả cuộc chạy dài gấp hai, gấp ba hay gấp một số nguyên lần đoạn ấy thì mới chắc chắn có một đoạn chạy đúng tốc độ trung bình.
+**Cuộc chạy không có mười hai kilômét nào nhanh.** Tháng 11 năm 2013, Molly Huddle chạy 12 kilômét hết 37 phút 49 giây. Một vận động viên khác, Mary Keitany, từng chạy nửa marathon, khoảng 21,1 kilômét, hết 65 phút 50 giây, tính trên mỗi kilômét còn nhanh hơn. Vậy trong cuộc chạy của Keitany có chắc tìm được 12 kilômét liền nhau nhanh hơn Huddle không? Ba nhà toán học trả lời: không chắc, và họ nghĩ ra một ví dụ. Giả sử cô chạy 9,1 kilômét đầu và 9,1 kilômét cuối mỗi quãng hết 27 phút, còn 2,9 kilômét ở giữa hết 11 phút 50 giây. Khi ấy quãng 12 kilômét nào cũng mất 38 phút 50 giây. Chỉ khi cả đường chạy dài gấp một số nguyên lần quãng ấy thì ta mới chắc có một quãng được chạy đúng bằng tốc độ trung bình. Đây là vòng dạo chủ nhật của dân chạy bộ: nửa đường chạy thì lúc nào cũng được.
 
 *Nguồn: K. Burns, O. Davidovich, D. Davis, "Average pace and horizontal chords", arXiv 1507.00871.*
-:::
 
-::: links
-**Truyện sau:** 6.3, *Điểm cao nhất có thật*. Ông dẫn đường có một lá cờ, và ông không bước một bước nào khi chưa có ai chỉ cho ông thấy rằng có chỗ để cắm nó.
+**Người nghi ngờ định lý của chính mình.** L. E. J. Brouwer nổi tiếng nhất nhờ định lý điểm bất động mang tên ông. Sợi dây của ta nói về đoạn thẳng, còn định lý ấy nói về hình tròn, quả cầu và cả những không gian nhiều chiều hơn. Phần lớn công việc này ông làm trong những năm 1909 đến 1913. Nhưng ông cũng lập ra một học thuyết, gọi là chủ nghĩa trực giác, theo đó một đối tượng toán học phải được dựng nên trong ý nghĩ, và phần công việc kia không hợp với học thuyết này. B. L. van der Waerden, học trò của ông ở Amsterdam, kể rằng Brouwer không bao giờ giảng về phần ấy và dường như không còn tin vào các kết quả của mình. Có lẽ với ông, nói rằng có một mẩu dây chẳng đi đâu cả mà không chỉ ra mẩu nào thì vẫn còn quá ít.
 
-**Quay lại:** 6.1, *Con đường không bỏ sót độ cao nào*. Ở đó phải trúng một độ cao. Ở đây phải trúng số không.
-
-**Bưu thiếp từ ga G5** (Tô pô đại số): *"Alice thân mến, trưa nào chúng tôi cũng khuấy nồi xúp, và lần nào cũng có một giọt trở về đúng chỗ cũ. Chúng tôi chứng minh được là có. Chúng tôi chưa bao giờ tìm ra đấy là giọt nào, và đến lúc ấy thì xúp nguội. Edmund & Sons, chi nhánh Xúp."*
-
-**Trong Math3 Handbook:** N1, mục 6.2, mệnh đề `prop:odd-degree-root`, định nghĩa `def:int-fixed-point`, các mệnh đề `prop:fixed-point-interval` và `prop:int-half-chord`, ví dụ `ex:int-fixed-points`, chỗ dễ nhầm `pit:int-into-itself`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Luitzen Egbertus Jan Brouwer", MacTutor History of Mathematics, Đại học St Andrews.*

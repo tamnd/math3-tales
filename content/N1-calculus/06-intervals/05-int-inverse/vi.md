@@ -1,267 +1,169 @@
 ---
 title: Đường xuống cũng là đường lên
+form: 2
+quote: "Độ cao thì đúng, súp cũng đúng. Riêng chỗ ngồi thì có tới ba ý kiến."
+by: "Giáo sư Abel, tay cầm thìa"
 ---
 
-::: sofar
-**Chuyện đã qua.** Có một căn lều nằm bên đường ở độ cao đúng một nghìn mét, và trên nóc nó là ba mét tuyết. Ngọn đèn duy nhất trong lều cũng là cái bếp, và dầu của nó đủ đến thứ Bảy. Hôm thứ Năm họ đo con đường từ cọc 32 đến cọc 16 bằng một cái đĩa, một cây thước và một sợi dây tám mét. Bây giờ lá cờ đứng trên đỉnh gò, ở độ cao 1.026 mét. Trong quyển sổ xám có sáu mươi tư con số nói đường lên hay xuống bao nhiêu, và Alice đã ngồi vào bàn để cộng.
+Đơn gọi món rất rõ ràng: súp cho một người, ở độ cao một nghìn mét. Chính tai bác Imsoll nghe tiếng gọi từ trong sương. Bác bưng nồi, mở cửa lều, nhìn tấm biển đồng ghi 1000 m: thế là đã đến nơi. Giáo sư Abel thì không có ở đó.
+
+Lúc ấy bác mới nhớ ra con đường ở độ cao một nghìn mét tới ba lần. Bác đi xuống trong sương, đến chỗ một nghìn mét gần nhất, cách lều 570 mét, và cất tiếng gọi. Ở đó có một cây kế gai. Bác đi tiếp đến chỗ cuối cùng. Giáo sư đang ngồi trên một tảng đá, cao kế đặt trên đầu gối, chỉ đúng 1000 không sai một mét. Theo đường đi thì chỗ này cách lều hơn một kilômét, nhưng đường lắm khúc quanh, còn tiếng gọi thì đi thẳng.
+
+"Đúng chỗ tôi đã nói còn gì," ông bảo rồi nhúng thìa vào nồi. Súp đã nguội từ chỗ cây kế gai.
+
+::: {.verse}
+**Súp cho một người**
+
+| "Tôi đang ở một nghìn đây!"
+| Súp còn nghi ngút, bưng ngay ra ngoài.
+| Nghìn thứ nhất: chẳng thấy ai,
+| Nghìn sau: chỉ một bông gai đón mời.
+| Nghìn thứ ba: đúng có người,
+| Cầm thìa húp thử rồi cười: "Nguội tanh."
 :::
 
-Hai giờ rưỡi đêm, Alice viết độ cao cuối cùng vào quyển sổ xám. Rồi cô đi tìm số một nghìn. Nó nằm ở dòng thứ năm.
+## Đọc từ phải sang trái
 
-Cô gọi tất cả mọi người dậy.
+Vẫn gọi $h(x)$ là độ cao của con đường ở cách cây cầu $x$ mét. Ta có thể viết thành một bảng, bên trái là chỗ, bên phải là độ cao. Ai biết chỗ thì đọc từ trái sang phải và được đúng một độ cao. Giáo sư lại đòi điều ngược lại: ông cho độ cao và muốn có chỗ. Thế là phải đọc từ phải sang trái, mà ứng với 1000 có tới ba chỗ:
 
-"Một nghìn!" cô nói. "Không phải chín trăm chín mươi chín, cũng không phải một nghìn lẻ một. Sổ ghi một nghìn, và bên cạnh có ghi chỗ. Cọc ba mươi mốt."
+$$h(1056{,}25)=1000,\qquad h(1550)=1000,\qquad h(2120)=1000$$
 
-Hôm ấy là thứ Sáu. Cô chưa nói hết câu thì ông Imsoll đã đi xong ủng. Ông khoác luôn can dầu lên lưng. Ông không hỏi ai xem đã đến lúc làm việc ấy chưa.
+Hỏi một câu mà có ba câu trả lời thì không gọi được súp. Một bảng chỉ đọc ngược được khi ở cột bên phải không có số nào xuất hiện hai lần. Khi đó mỗi độ cao có mặt trong bảng ứng với đúng một chỗ, và hàm số mới này gọi là **hàm ngược** của $h$. Người ta viết $h^{-1}$, đọc là "hàm ngược của h" hoặc "h mũ trừ một".
 
-## Xúp để sau quả đồi
+Hai bên bèn thỏa thuận. Từ nay giáo sư chỉ được gọi từ phần đường phía trên chỗ trũng, tức là từ $x=1800$ trở đi. Ở đó đường cao 974 mét, và từ đó chỉ có lên, đến 1300 mét ở nhà nguyện. Trên phần này không độ cao nào gặp lại lần thứ hai. Vậy phần này có hàm ngược:
 
-Cọc 31 là cọc đầu tiên ở phía dưới điểm giữa con đường. Họ đến đấy trước cả mặt trời. Họ đào một tiếng đồng hồ, và cái hố rất ra hố, vách thẳng băng. Dưới đáy hố có đường. Bên trái đường không có lều, bên phải đường không có lều, và cũng chẳng có cái ghế băng nào.
+| Độ cao gọi lên | 980 m | 1000 m | 1100 m | 1200 m | 1300 m |
+|---|---:|---:|---:|---:|---:|
+| Chỗ (gần đúng) | 1925 m | 2120 m | 2543 m | 2859 m | 3200 m |
 
-"Nhưng sổ ghi thế mà," Alice nói. Cô chìa quyển sổ xuống hố, như thể cái hố cần phải đọc nó. "Chín trăm chín mươi ba. Chín trăm chín mươi tư phẩy bảy lăm. Còn đây, *một nghìn*. Em cộng hai lần rồi."
+Ai lấy căn bậc hai cũng bỏ bớt một phần như thế. Hàm số $x^2$ nhận giá trị 4 hai lần, tại 2 và tại $-2$. Nếu chỉ giữ lại những $x$ từ 0 trở lên thì còn một câu trả lời, và ta gọi đó là $\sqrt4$.
 
-"Thì đúng mà," Oliver nói. Cậu ngồi trên miệng hố, thõng hai chân xuống. "Mình *đang* ở một nghìn đấy thôi."
+![Hình 1. Trên cả con đường, độ cao 1000 dẫn đến ba chỗ. Phía trên chỗ trũng, tức là bên phải vạch xám, mỗi độ cao chỉ dẫn đến một chỗ.](figs/01-vi.svg)
 
-"Thế bà ấy đâu?"
+## Có phải lúc nào cũng đi lên không?
 
-Ông Imsoll chống tay lên cán xẻng. Ông nhìn ngược lên dốc, chỗ lá cờ, rồi nhìn xuống dốc, về phía nhà đo nước. Cái gò nằm chắn giữa ông và ngôi nhà ấy. "Xúp thì chẳng ai để sau quả đồi," ông nói.
+Một hàm số gọi là **đồng biến** (hay tăng ngặt) nếu cứ bước sang phải thì giá trị lớn lên: từ $x<y$ suy ra $h(x)<h(y)$. Khi đó không giá trị nào gặp lại lần thứ hai, và có hàm ngược. Nếu cứ bước sang phải thì giá trị nhỏ đi, hàm số gọi là **nghịch biến**, và cũng tốt như thế.
 
-"Dạ?"
+Nhưng có bắt buộc phải vậy không? Một con đường khôn khéo có thể vừa lên vừa xuống mà không lặp lại độ cao nào không? Giả sử có con đường như thế, liền một mạch và không nhảy bậc. Khi đó ở đâu đó đường lên rồi xuống, hoặc xuống rồi lên. Xét trường hợp đầu. Có một chỗ ở giữa cao hơn một chỗ bên trái và một chỗ bên phải. Chọn một độ cao thấp hơn chỗ ở giữa một chút, nhưng vẫn cao hơn hai chỗ kia. Theo định lý ở truyện 6.1, lúc đi lên đường phải qua độ cao ấy. Cũng theo định lý đó, lúc đi xuống đường lại qua lần nữa. Thế là hai lần. Trường hợp sau cũng vậy, chỉ lộn ngược lại.
 
-"Nếu tôi có lều và có xúp thì tôi muốn người ta nhìn thấy. Từ dưới kia nhìn lên."
+Vậy một con đường liền một mạch, không nhảy bậc, chỉ tránh được lặp lại khi lúc nào cũng lên, hoặc lúc nào cũng xuống. Đường có nhảy bậc thì khác. Đi lên từ 0 đến 1, nhảy lên gần 4, rồi đi xuống 3: bạn đã vừa lên vừa xuống mà không độ cao nào gặp hai lần.
 
-Oliver ngẩng đầu. "*Ngọn đèn*," cậu nói. "Tối nào người ta cũng thấy nó. Bác trông thước nước thấy, từ cửa sổ nhà bác. Ở dưới kia!" Cậu nhảy bật dậy, và một mảng của cái vách đẹp đẽ rơi xuống hố. "Đèn ở đây thì bác ấy không thể thấy được. Cái gò che mất rồi. Bà ấy phải ở phía *bên kia*, chỗ đường đi lên!"
+![Hình 2. Bên trái: cái gò không nhảy bậc thì có độ cao gặp hai lần. Bên phải: được nhảy bậc thì có thể vừa lên vừa xuống mà không lặp lại gì.](figs/02-vi.svg)
 
-"Thế cái ghế băng của bác Edmund?" một lúc sau Alice hỏi.
+## Một tờ giấy gói bơ
 
-"Cũng ở sau gò."
+Alice vẽ đường cong $x^2$, với $x$ từ 0 đến 1,5, lên tờ giấy gói bơ, vì giấy ấy nhìn xuyên qua được. Hàm ngược đổi chỗ hai số của mỗi điểm: từ $(1{,}2;\,1{,}44)$ thành $(1{,}44;\,1{,}2)$. Cô bé gập tờ giấy theo đường xiên đi qua các điểm $(1;1)$ và $(2;2)$, tức là đường thẳng $y=x$, rồi miết. Nét bút chì in sang phía bên kia, và ở đó hiện ra đường cong $\sqrt x$. Đồ thị của hàm ngược là **ảnh trong gương** của đồ thị ban đầu, tức là đối xứng với nó qua đường thẳng $y=x$, và không ai phải tính gì cả.
 
-Họ nghĩ đến hôm Chủ nhật, và nghĩ đến bốn đồng.
+![Hình 3. Đường cong $x^2$ và ảnh trong gương của nó, đường cong $\sqrt x$. Đường nét đứt là nếp gấp.](figs/03-vi.svg)
 
-"Đáng lẽ mình biết được chuyện này từ trước cái hố đầu tiên," Oliver nói.
+Trên tờ giấy còn thấy một điều nữa. Nếu tại một điểm đường này dốc thì tại điểm đối xứng đường kia thoải, và ngược lại. Với bác Imsoll, điều này rất đáng để ý. Ở khúc dốc nhất, một mét độ cao chỉ ứng với chừng 3 mét đường. Ngay phía trên chỗ trũng, nơi đường gần như bằng phẳng, một mét độ cao ứng với 50 mét đường. Giả sử cao kế sai nửa mét. Ở khúc dốc, bác Imsoll sẽ tìm thấy giáo sư trong vòng 2 mét. Ở gần chỗ trũng, bác phải bưng nồi súp đi tìm suốt một quãng 25 mét. Nơi nào mặt đất bằng phẳng, biết độ cao chẳng giúp bạn biết mình ở đâu.
 
-"Thường thì đáng lẽ là biết được," giáo sư nói.
+Oliver nhìn ký hiệu $h^{-1}$ và tưởng là "1 chia cho $h$". Cậu tính $\frac{1}{h(1000)}=\frac1{990}$ rồi đi tìm giáo sư ở cách cây cầu một milimét. Số $-1$ nhỏ ấy là một ký hiệu dễ gây nhầm, nhưng đã có từ lâu. $h^{-1}(1000)$ là chỗ có độ cao 1000. Với $f(x)=x^3$ thì $f^{-1}(8)$ là 2, còn $\frac1{f(8)}$ là $\frac1{512}$.
 
-![Hình 1. Từ cửa sổ nhà đo nước, người ta thấy ngọn đèn nếu nó ở sườn gò phía bên này. Ngọn đèn ở sau gò thì bị che khuất. Lá cờ đứng trên đỉnh.](figs/1-behind.svg)
+## Cao kế phải đọc kỹ đến đâu?
 
-## Danh sách có hai cái lưỡi
+Con đường không nhảy bậc. Thế chiều ngược lại có nhảy bậc không? Hai lần gọi báo hai độ cao gần như nhau thì hai chỗ có gần như nhau không?
 
-Bây giờ đến lượt Alice ngồi bệt xuống tuyết, sổ để trên đầu gối, cằm tì lên hai nắm tay.
+Ta chơi lại cuộc cá cược một lần nữa, lần này chỗ và độ cao đổi vai cho nhau. Bác Imsoll muốn tìm sai chưa đến 50 mét đường. Vậy giáo sư phải đọc cao kế kỹ đến đâu? Giả sử chỗ đúng là 2120, ở độ cao 1000. Hãy đi 50 mét về mỗi phía:
 
-"Em không tin nó nữa," cô nói. "Em hỏi nó một nghìn ở đâu, thế mà nó đưa cho em chỗ sai."
+| Chỗ | 2070 | 2120 | 2170 |
+|---|---:|---:|---:|
+| Độ cao | 993 m | 1000 m | 1009,2 m |
 
-"Em có hỏi nó câu ấy đâu," Oliver nói. "Em chẳng hỏi gì cả. Em rê ngón tay xuống cho đến khi thấy thích thì thôi."
+Nếu độ cao gọi lên nằm giữa 993 và 1009,2 thì chỗ ấy nằm giữa 2070 và 2170. Vì sao? Nếu giáo sư ở 2070 hoặc xa hơn về bên trái thì độ cao chỉ đến 993 là cùng, vì đường lúc nào cũng đi lên. Phía bên phải cũng thế. Vậy giáo sư đọc sai chưa đến 7 mét thì bác Imsoll vẫn tìm thấy ông trong vòng 50 mét. Với sai số khác, ta lấy hai chỗ kề bên khác, và lúc nào độ cao ở đó cũng một bên thấp hơn, một bên cao hơn. Vậy cuộc cá cược nào cũng đáp được, và $h^{-1}$ liên tục.
 
-Đúng là thế, và vì đúng nên cũng chẳng dễ chịu hơn chút nào.
+![Hình 4. Cuộc cá cược ở chiều ngược lại. Quãng cho phép trên mặt đất cho hai độ cao, và mọi độ cao nằm giữa hai độ cao ấy đều dẫn về quãng này.](figs/04-vi.svg)
 
-Cậu ngồi xuống cạnh cô. "Em xem này, bên trái là chỗ, bên phải là độ cao ở chỗ ấy. Danh sách như thế là tốt. Em nói một chỗ, em nhận được *một* độ cao. Lần nào cũng thế. Nhưng mình có biết chỗ đâu. Mình biết độ cao. Mình muốn nói 'một nghìn' để nó bảo cho mình là ở đâu. Vậy phải đọc nó từ phải sang trái."
+## Nơi từng có cây cầu
 
-"Thế thì khác gì. Vẫn những dòng ấy thôi."
+Hãy đọc lại lý lẽ vừa rồi và tìm xem ta dùng việc *con đường* không nhảy bậc ở chỗ nào. Không chỗ nào cả. Ta chỉ dùng hai điều: đường lúc nào cũng đi lên, và lùi hay tiến 50 mét thì vẫn *còn* đường.
 
-"Thì em thử đi. Một nghìn không trăm linh bảy."
+Nếu thiếu mất một khúc thì sao? Sau lều có một con đường thứ hai. Trong kilômét đầu tiên, đường lên đều đặn từ 900 mét đến 1000 mét. Tiếp theo từng có một cây cầu treo bắc ngang hẻm núi, phẳng lì, dài một kilômét. Sau cầu, đường đi tiếp từ 1000 mét lên 1100. Mùa xuân vừa rồi, nước lũ cuốn cây cầu đi, kéo theo cả cây cọc đầu cầu, nên điểm ở kilômét 1 cũng không còn. Phần còn lại lúc nào cũng đi lên và không nhảy bậc. Mỗi độ cao từ 900 đến 1100 gặp đúng một lần. Nhìn vào danh sách độ cao thì không thấy thiếu gì cả.
 
-Alice đặt ngón tay vào cột bên phải và dò. "Cọc ba mươi," cô nói. "Tức là cách đầu đường chín trăm sáu mươi mét." Ngón tay đi tiếp, vượt qua lá cờ rồi xuống phía bên kia. Đến đấy nó dừng lại. "Và cọc hai mươi hai. Bảy trăm linh tư."
+Thế nhưng ai gọi "999,9 mét" thì đang ở kilômét 0,999, phía bên này hẻm núi. Ai gọi "1000 mét" thì đang ở kilômét 2, phía bên kia. Mười xentimét độ cao làm chỗ đứng cách nhau một kilômét, và ở giữa không có lối nào cho một người bưng nồi súp.
 
-"Hai chỗ."
+![Hình 5. Bên trái: con đường mất cầu có một khoảng trống trên mặt đất. Bên phải: hàm ngược nhảy bậc ở độ cao 1000.](figs/05-vi.svg)
 
-"Một nghìn không trăm hai mươi thì sao?"
+Như vậy chiều đi hỏng thì chiều về cũng hỏng, nhưng hỏng theo kiểu khác:
 
-"Lại hai chỗ thôi. Trên đường lên đỉnh em đi ngang qua mọi độ cao, rồi trên đường xuống em lại đi ngang qua chúng lần nữa. Đọc từ trái sang phải thì nó là một danh sách. Đọc từ phải sang trái thì nó có hai cái lưỡi."
+| Con đường | Chiều ngược lại |
+|---|---|
+| Nhảy qua một số độ cao | Có khoảng trống: những độ cao ấy không ứng với chỗ nào |
+| Có khoảng trống trên mặt đất | Nhảy qua khoảng trống |
+| Có một quãng bằng phẳng | Không tồn tại: một độ cao ứng với nhiều chỗ |
 
-Có một cách để danh sách chỉ còn một cái lưỡi, và chẳng cần gì ngoài lá cờ. Bạn sẽ làm gì với trang giấy? Vừa nghĩ vừa xem lại Hình 1 nhé.
+Nếu con đường liền một mạch, không nhảy bậc và lúc nào cũng đi lên thì cả ba kiểu hỏng đều bị loại, và hàm ngược cũng có đủ ba tính chất ấy.
 
-Alice nhìn lên chỗ mảnh vải đỏ, rồi nhìn quyển sổ. Bất thình lình cô cầm trang giấy và gập nó lại, miết thật sắc, đúng theo dòng ghi 1.026.
+## Căn bậc n, và các dụng cụ đo
 
-"Đấy," cô nói. "Phía *này* là trước lá cờ, phía *kia* là sau lá cờ. Trước lá cờ thì đường chỉ có đi lên. Mà đã chỉ đi lên thì không thể đi ngang qua một độ cao hai lần. Vậy ở phía này mỗi độ cao có một lần thôi."
+Với $x$ từ 0 trở lên, $x^3$ liên tục và đồng biến. Hàm số này bắt đầu từ 0 và vượt qua mọi số bạn nêu ra. Vậy theo truyện 6.1, mỗi giá trị $y\ge0$ đều đạt được, và chỉ một lần. Chỗ đạt được ấy là **căn bậc ba** $\sqrt[3]y$. Vậy căn bậc ba của 10 có thật, dù không phân số nào trúng được (khoảng 2,154), và nếu số 10 xê dịch một chút thì căn cũng chỉ xê dịch một chút. Với mọi $x^n$ cũng thế, vậy là được tất cả các căn cùng một lúc. Nếu $n$ lẻ thì giữ lại cả những $x$ âm cũng được, và $\sqrt[3]{-8}=-2$.
 
-"Còn ngọn đèn bảo cho mình biết là phía nào," Oliver nói.
+Cách này dùng được cả khi hàm ngược chưa có ký hiệu. $f(x)=x^3+x$ lúc nào cũng đi lên, vì cả hai số hạng đều đi lên. Vậy phương trình $x^3+x=y$ có đúng một nghiệm với mỗi $y$. Với $y=2$ thì nghiệm là 1, với $y=10$ thì là 2, với $y=5$ thì khoảng 1,516. Hàm ngược vẫn có đó, dù chưa ai đặt tên.
 
-Cô lật nửa trang có cái một nghìn sai ra đằng sau, rồi lấy ngón cái chặn lên cho chắc.
+Còn chiếc cao kế? Cao kế đâu có đo độ cao. Cao kế đo xem không khí đè mạnh đến đâu. Càng lên cao, không khí đè càng nhẹ, lúc nào cũng nhẹ đi và không nhảy bậc, nhờ thế người thợ mới ghi được độ cao lên mặt số. Người thợ cần đúng những gì ta đã cần: chỉ lên hoặc chỉ xuống, không có quãng nào đứng yên. (Áp suất còn thay đổi theo thời tiết. Vì thế phải chỉnh lại cao kế ở một chỗ đã biết độ cao, chẳng hạn bên một tấm biển đồng.)
 
-![Hình 2. Ở độ cao 1.007 mét, trang giấy đưa ra hai câu trả lời. Gập nó lại ở lá cờ thì mỗi nửa chỉ đưa ra một câu.](figs/2-fold.svg)
+## Con đường đã đi
 
-## Hỏi ngược lại
+![Hình 6. Khi nào một bảng đọc ngược được. Ô cuối cùng là trường hợp hẻm núi.](figs/06-vi.svg)
 
-Họ trèo qua gò. Đến lá cờ, ông Imsoll đứng lại một lát ngắm nó, rồi mới đi theo.
+Alice viết lên mặt sau tờ giấy gói bơ:
 
-"Bây giờ từ từ thôi," Oliver nói. "Trước lá cờ. Một nghìn."
+::: {.verse}
+**Đường về**
 
-"Không có," Alice nói.
-
-"Không có là thế nào?"
-
-"Ở sáu trăm bảy mươi hai ghi chín trăm chín mươi chín. Rồi tám mét nữa thì ghi một nghìn lẻ một. Ở giữa chẳng có một nghìn nào cả."
-
-Cả hai nhìn vào khoảng giữa hai dòng, nơi không ghi gì. Rồi cả hai cùng nhe răng cười.
-
-"Con đường không bỏ sót độ cao nào," Alice nói.
-
-"Còn danh sách thì chỉ biết những chỗ mình đã dựng thước. Chính giữa chín trăm chín mươi chín và một nghìn lẻ một là một nghìn. Vậy nó cũng ở chính giữa hai chỗ. Bốn mét." Oliver gập sợi dây tám mét thêm một lần cuối cùng. "Sáu trăm bảy mươi sáu. Qua cọc hai mươi mốt bốn mét."
-
-"Thế nhỡ cái đĩa sai thì sao?" ông Imsoll hỏi. Ông có quyền hỏi câu ấy. Ông đã tin vào bàn chân mình suốt bốn mươi năm.
-
-"Nó có sai, một chút," giáo sư nói. "Cứ cho là nó sai mười xăng-ti-mét đi."
-
-Alice tính bằng đôi găng tay. "Ở đây đi tám mét thì lên hai mét. Vậy mười xăng-ti-mét lên là bốn mươi xăng-ti-mét đường. Thế thì lều ở xa hơn hoặc gần hơn bốn mươi xăng-ti-mét. Mà hố rộng một mét." Cô ngẩng lên. "Sai một chút ở độ cao thì sai một chút ở chỗ. Lúc nào cũng thế ạ?"
-
-"Chỉ khi nào đường thật sự đi lên," Oliver nói. "Nếu ở đây có một đoạn bằng phẳng, dài bốn mươi mét, chỗ nào cũng đúng một nghìn, thì quyển sổ chẳng bảo được gì cho mình. Lúc ấy mình phải đào bốn mươi cái hố."
-
-"Ở đây không có đoạn nào bằng phẳng," ông Imsoll nói. "Có thì tôi đã ngồi nghỉ rồi."
-
-![Hình 3. Bên trái, ta hỏi con đường xem một chỗ cao bao nhiêu. Bên phải vẫn là con đường ấy nằm nghiêng, và ta hỏi nó xem một độ cao ở đâu. Trong cả hai hình nó đều không có chỗ hẫng.](figs/3-mirror.svg)
-
-## Con mèo ngồi xuống
-
-Họ đào ở sáu trăm bảy mươi sáu mét, và ở đó có đường.
-
-Bác trông thước nước đã bảo là lều ở bên đường. Thế là họ đào sang bên trái, cách nửa bước, và ở đó có tuyết. Họ đào cách một bước. Mặt trời xuống sau sống núi, tuyết xanh lại và cứng lại, và xẻng chạm vào kêu lanh canh. Không ai nói gì. Bốn rưỡi chiều thì không nhìn thấy đáy hố nữa.
-
-"Đúng mà," Oliver nói. Cậu nói rất khẽ. "Đúng chỗ này mà. Hôm Chủ nhật anh cũng đúng."
-
-Ông Imsoll đặt can dầu xuống. Buổi sáng ông đã vác nó xuống đây, và bây giờ ông bắt đầu nghĩ xem sẽ vác nó lên lại thế nào.
-
-"Euclid đâu rồi nhỉ?" Alice hỏi.
-
-Euclid ghét tuyết. Cả tuần nay nó ngồi trên ủng, trên xẻng, trên va li và trên người, chứ không bao giờ ngồi lên tuyết. Bây giờ nó đang ngồi trên tuyết, cách họ năm bước về bên trái, chỗ chưa có ai bước tới. Nó thu cả bốn chân vào bụng. Trông nó y như lúc ở nhà, bên bếp lò.
-
-Alice đứng im phăng phắc. "Tắt đèn đi ạ," cô nói.
-
-"Trời *tối* rồi mà," Oliver nói.
-
-"Thì vì thế."
-
-Giáo sư vặn bấc xuống. Lúc đầu chẳng có gì hết. Rồi có bầu trời, rồi có đường viền của cái gò. Và rồi họ thấy chỗ tuyết dưới con mèo không xanh. Nó vàng. Chỉ là một thứ ánh sáng yếu ớt, như thể có ai để quên một cây nến cháy dưới đáy cốc sữa. Nhưng nó sáng từ dưới lên.
-
-Ở đấy họ không đào. Họ bới bằng tay. Bới sâu chừng một cánh tay thì có cái gì từ trong tuyết chui lên đón họ, nâu nâu, tròn tròn và bốc khói. Đấy là một cái thìa gỗ.
-
-"Đến muộn thế," một giọng nói ở dưới cái thìa cất lên. "Thứ Sáu rồi còn gì."
-
-![Hình 4. Ngọn đèn vẫn cháy suốt. Chỉ có lớp tuyết phía trên làm cho nó tối đi.](figs/4-glow.svg)
-
-## Trong gói đồ có gì
-
-Lều có một căn phòng, và căn phòng ấm. Trên bàn là ngọn đèn, trên ngọn đèn là cái nồi. Bà Isselm người nhỏ, đeo một cái tạp dề to. Cứ mỗi người chui qua lỗ xuống là bà bày thêm một cái bát. Người thứ năm có bốn chân, và bà chẳng thấy phiền gì.
-
-"Sao đèn nhà bà lại tắt ạ?" Oliver hỏi, khi cậu đã nói được trở lại.
-
-"Đèn nhà tôi?" bà Isselm nói. "Đèn *các người* tắt thì có. Tối thứ Tư tuần trước. Tôi đang nhìn ra cửa sổ thì bỗng dưng cả thung lũng biến mất." Bà múc đầy bát cho cậu. "Tôi lại tưởng các người tiết kiệm dầu."
-
-Ông Imsoll đặt can dầu xuống cạnh bếp. Rồi ông lấy bánh mì trong giỏ ra, và dưới bánh mì là bức thư có một câu. Bà đứng đọc. Bà đọc lâu hơn mức cần thiết cho một câu. Rồi bà giắt nó ra sau đồng hồ và đưa cho ông cái bát to nhất.
-
-"Trong thư viết gì thế?" Oliver thì thầm.
-
-"Viết là cái đồng hồ chạy đúng," Alice thì thầm. "Anh biết rồi còn gì."
-
-"Có thế mà đọc lâu vậy."
-
-"Thế làm sao mà tìm được tôi?" bà Isselm hỏi.
-
-Oliver đặt thìa xuống. "Nhà bà ở đúng một nghìn mét ạ," cậu nói. "Lúc đầu bọn cháu tưởng thế là đủ. Nhưng có tới ba chỗ cao một nghìn mét. Thế là bọn cháu hỏi cái đồng hồ của bà, và nó bảo bà ở giữa hai cái cọc. Rồi bọn cháu phải biết là có một chỗ cao nhất, phải có một sợi dây, và cuối cùng thì đọc ngược cái danh sách."
-
-"Một nghìn mét," bà Isselm nói. "Cái đó thì hỏi tôi, tôi bảo cho."
-
-Rồi bà nhìn thấy gói đồ, và bà mừng đến nỗi quên cả nồi xúp. Bà cắt sợi dây buộc, cất vào ngăn kéo. Bà mở lớp giấy ra. Bên trong là một tấm ván gỗ sồi sơn trắng, với những chữ màu đen mà ai đó đã viết rất nắn nót. Bà giơ nó lên cạnh ngọn đèn.
-
-*LỀU. 1.000 MÉT.*
-
-"Tôi đặt làm từ mùa xuân," bà nói. "Để người ta còn tìm được tôi."
-
-Một lúc lâu chỉ nghe tiếng đồng hồ. Rồi giáo sư bắt đầu ho, và ông phải ra đứng quay mặt vào tường.
-
-Trên cái giá cạnh cửa có một quyển sổ khách. Alice mở ra, vì lần nào cô cũng mở. Dòng cuối cùng đã sáu tuần tuổi. *Sắp đến.* Bên dưới không có tên, và chưa bao giờ có tên. Cô cầm bút chì viết vào dòng tiếp theo: *Bọn cháu đến rồi. Ở đúng 1.000 mét, phía bên này gò.*
-
-::: {.play #backwards-path}
-![](figs/play-still.svg)
-
-**Đọc ngược con đường.** Bạn chọn một con đường và cắt lấy một đoạn, càng dài càng tốt. Hình lật bên phải phải cho mỗi độ cao đúng một câu trả lời, và không được có cú nhảy nào. Đoạn của bạn dài bao nhiêu? Trên giấy thì bạn vẽ một con đường lên tờ giấy mỏng. Lật mặt sau tờ giấy, áp nó lên cửa kính, rồi xoay cho đến khi độ cao nằm dọc theo cạnh dưới. Sau đó dựng đứng một cây thước và rê nó từ trái sang phải. Thước không bao giờ được chạm vào đường vẽ hai lần.
+| Đứng đâu, cao kế đọc ra,
+| Đọc xong, muốn biết đâu là chỗ tôi?
+| Khúc nào chỉ dốc lên thôi
+| Thì ghi mỗi độ một nơi, chẳng nhầm.
+| Gập tờ giấy lại, âm thầm
+| Khúc nghiêng thành thoải, khúc nằm dựng lên.
+| Cầu trôi thì chớ đi thêm,
+| Kẻo rơi nồi súp, bắt đền ai đây?
 :::
+
+Chiều tối, sương lắng xuống thung lũng, và lại nghe thấy tiếng sông. Giờ ta đã biết khá nhiều về một hàm số liên tục trên một đoạn: không bỏ sót giá trị nào, có chỗ cao nhất, một sợi dây dùng được cho mọi chỗ, và có khi đọc ngược được. Nhưng tất cả đều chỉ nói về *chỗ nào*. Dưới kia, dòng sông đang chảy. "Ngay lúc này nước chảy nhanh bao nhiêu?" Oliver hỏi. "Ngay lúc này" không kéo dài chút nào, mà trong khoảng thời gian bằng không thì nước chẳng đi được mét nào. Nhưng trước hết còn phòng thí nghiệm của chương. Xong rồi ta mới xuống sông.
 
 ## Bí mật toán học
 
-Hàm $f$ **tăng nghiêm ngặt** nếu hễ $x<y$ thì $f(x)<f(y)$. Với con đường, điều đó nghĩa là nó chỉ có đi lên. Khi ấy không độ cao nào đến hai lần, và ta hỏi ngược được. Câu trả lời là một hàm mới, gọi là **hàm ngược** $f^{-1}$. Với mỗi độ cao $h$, nó cho đúng cái chỗ $x$ có $f(x)=h$. Ở phía trước lá cờ, $f(676)=1000$, vậy $f^{-1}(1000)=676$.
+> **Hàm ngược.** Nếu $f$ không nhận giá trị nào hai lần trên tập xác định $D$ thì $f^{-1}(v)=x$ nghĩa là $f(x)=v$. Tập xác định của $f^{-1}$ là tập mọi giá trị của $f$.
+>
+> **Không giá trị nào hai lần.** Cho $f$ liên tục trên một khoảng. Khi đó $f$ không nhận giá trị nào hai lần khi và chỉ khi $f$ đồng biến hoặc nghịch biến.
+>
+> **Hàm ngược liên tục.** Nếu $f$ liên tục và đồng biến trên một khoảng $I$ thì các giá trị của $f$ lập thành một khoảng $J$, và $f^{-1}$ liên tục, đồng biến trên $J$. Với "nghịch biến" cũng đúng như thế.
+>
+> **Căn bậc $n$.** Với mỗi $n\ge1$ và mỗi $y\ge0$ có đúng một $x\ge0$ sao cho $x^n=y$, và $\sqrt[n]y$ liên tục theo $y$.
 
-> **Hàm ngược liên tục.** Cho $f$ liên tục và tăng nghiêm ngặt trên một khoảng. Khi đó các độ cao $f(x)$ cũng lấp đầy một khoảng, và trên khoảng ấy $f^{-1}$ liên tục và tăng nghiêm ngặt. Thay "tăng" bằng "giảm" thì vẫn đúng.
+Cách đọc các ký hiệu: số $-1$ trong $f^{-1}$ không phải là số mũ. $f^{-1}(v)$ là một chỗ, còn $\frac1{f(v)}$ là 1 chia cho một số. $\sqrt[n]y$ đọc là "căn bậc $n$ của $y$". Chữ "khoảng" trong khung trên dùng theo nghĩa rộng: có thể kể cả đầu mút, có thể không, cũng có thể kéo dài mãi. Hàm số không nhận giá trị nào hai lần còn gọi là **đơn ánh**.
 
-Các độ cao lấp đầy một khoảng, đó là định lý hôm Chủ nhật. Còn vì sao hàm ngược không nhảy? Bạn lấy một chỗ $c$, đi sang trái $\varepsilon$ và sang phải $\varepsilon$. Bên trái, con đường thật sự thấp hơn ở $c$. Bên phải, nó thật sự cao hơn. Giữa hai độ cao ấy, cả trên lẫn dưới $f(c)$ đều còn chỗ trống. Gọi $\delta$ là khoảng trống nhỏ hơn trong hai khoảng. Ai đo sai độ cao chưa đến $\delta$ thì vẫn còn ở giữa hai chỗ kia, tức là sai về chỗ chưa đến $\varepsilon$.
+Chứng minh của ý thứ ba, cho một chỗ $c$ nằm bên trong $I$: đặt $v=f(c)$, và lấy $\varepsilon>0$ đủ nhỏ để $c-\varepsilon$ và $c+\varepsilon$ đều thuộc $I$. Khi đó $f(c-\varepsilon)<v<f(c+\varepsilon)$. Chọn $\delta$ là khoảng cách nhỏ hơn trong hai khoảng cách từ $v$ đến hai giá trị ấy. Giá trị nào cách $v$ chưa đến $\delta$ thì chỗ của nó nằm giữa $c-\varepsilon$ và $c+\varepsilon$. Nếu $c$ là một đầu mút thì chỉ cần xét một phía.
 
-Nếu đường vừa lên *vừa* xuống thì một độ cao có hai chỗ. Nếu có đoạn bằng phẳng thì một độ cao có vô số chỗ. Còn nếu đường không liền một mảnh thì hàm ngược có thể nhảy. Hãy nghĩ đến một con đường dừng lại ở bờ vực, cao 900 mét, rồi đi tiếp ở bờ bên kia, cũng từ 900 mét. Thấp hơn một sợi tóc thì ta ở bờ này. Cao hơn một sợi tóc thì ta đã ở bờ kia.
+## Sổ tay của Alice
 
-Còn một điều bất ngờ nữa. Nếu con đường không có chỗ hẫng và không bao giờ đi ngang qua một độ cao hai lần, thì nó chỉ đi lên, hoặc chỉ đi xuống. Vì ai đã quay đầu thì thế nào cũng gặp lại một độ cao cũ.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Hàm ngược | Bảng đọc từ phải sang trái | Từ độ cao tìm về chỗ |
+| Không giá trị nào hai lần | Ba chỗ cho một nồi súp | Xem có đường về hay không |
+| Cắt bớt tập xác định | Chỉ được gọi từ phía trên chỗ trũng | Tạo ra hàm ngược, như với $\sqrt x$ |
+| Ảnh trong gương | Giấy gói bơ, gập theo $y=x$ | Vẽ hàm ngược, thấy dốc và thoải đổi vai |
+| Hàm ngược liên tục | Hai chỗ kề bên, một thấp hơn, một cao hơn | Sai ít về độ cao thì sai ít về chỗ |
+| Khoảng trống và nhảy bậc | Con sông cuốn mất cây cầu | Hỏi trước xem đường có liền một mạch không |
 
-Nhiều hàm số ra đời theo cách này. Con đường $x^n$ đi lên từ 0 và lên mãi không hết, nên mỗi số $h\ge0$ có đúng một căn bậc $n$, và các căn không nhảy. Đến Chương 16, lôgarit cũng được làm ra như thế.
+## Thử nghĩ xem
 
-Một lời dặn về ký hiệu. Số $-1$ bé xíu trong $f^{-1}$ không phải là số mũ. Với $f(x)=x^3$ thì $f^{-1}(8)=2$, vì $2^3=8$. Nhưng $\frac1{f(8)}$ lại là $\frac1{512}$. Cái thứ nhất hỏi *ở đâu*. Cái thứ hai chỉ là một phân số.
+1. Có người che hết mặt đồng hồ, chỉ để lộ kim giờ. Bạn có đọc được giờ không? Còn nếu chỉ lộ kim phút?
+2. Nếu chỉ giữ lại những $x$ không vượt quá 0 thì hàm ngược của $x^2$ là hàm số nào?
+3. Một hàm số trên đoạn từ 0 đến 1 đồng biến nhưng nhảy bậc tại $\frac12$. Hàm số ấy có hàm ngược không? Hàm ngược ấy có gì lạ?
 
-## Câu đố
-
-1. Cọc 20 ở độ cao 990 mét, cọc 21 ở độ cao 999 mét. Chúng cách nhau 32 mét, và ở giữa đường lên đều. Qua cọc 20 bao nhiêu mét thì đường cao 996 mét?
-2. Cho $f(x)=x^3+x$. Vì sao mỗi độ cao có đúng một chỗ? Hãy tìm $f^{-1}(10)$, rồi tính cả $\frac1{f(10)}$.
-3. Một con đường có một cái vực. Nó có độ cao $x$ với $0\le x<1$ và độ cao $x-1$ với $2\le x\le3$. Từ 1 đến 2 thì không có đường. Độ cao $0{,}99$ ở chỗ nào? Độ cao $1$ ở chỗ nào? Điều kiện nào của định lý bị thiếu?
-
-::: answers
-**1.** 996 cao hơn cọc 20 là 6 mét, trong tổng số 9 mét. Vậy phải đi $\frac69$ quãng đường, tức là $21\frac13$ mét. **2.** Khi $x$ lớn lên thì $x^3$ và $x$ đều lớn lên, nên tổng chỉ có tăng. Và nó đạt đến mọi độ cao, vì nó không có chỗ hẫng, lên không cùng và xuống cũng không cùng. $2^3+2=10$, vậy $f^{-1}(10)=2$. Nhưng $f(10)=1010$, nên $\frac1{f(10)}=\frac1{1010}$. **3.** Độ cao $0{,}99$ ở chỗ $0{,}99$, còn độ cao $1$ ở chỗ $2$. Hàm ngược nhảy qua vực. Con đường không phải là một khoảng, vì nó gồm hai mảnh.
+::: {.answers}
+**Lời giải.** 1. Với kim giờ thì được, nếu biết đang là buổi sáng hay buổi chiều. Trong mười hai giờ, kim quay đúng một vòng và chỉ đi tới, nên mỗi vị trí gặp một lần. Kim phút thì trong mười hai giờ trở lại cùng một vị trí mười hai lần. Kim phút cho biết phút và im lặng về giờ. 2. Đó là $-\sqrt x$. Bây giờ giá trị 4 ứng với $-2$, và đồ thị là nửa kia của ảnh trong gương. 3. Có, vì không giá trị nào gặp hai lần. Nhưng những số bị nhảy qua không ứng với chỗ nào, nên tập xác định của hàm ngược có một khoảng trống. Ở những nơi có giá trị, hàm ngược liên tục, vì trong lý lẽ của ta không hề dùng đến việc con đường không nhảy bậc.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Tuyết lở thật không để lại căn lều nguyên vẹn như cũ. Ai bị vùi thì cần được cứu trong vài phút chứ không phải đến thứ Sáu, và ngọn đèn cháy trong phòng kín thì ăn hết không khí. Vậy xin đừng bắt chước. Ba mét tuyết hầu như không để lọt chút ánh sáng nào. Chúng tôi cho ngọn đèn một chút sáng, và cho con mèo một cái mũi rất thính với hơi ấm. Ngoài ra, giữa hai chỗ trong danh sách, con đường của Oliver lên thật đều. Con đường thật thì chỉ gần như thế.
+**Ký hiệu có số 1 bé xíu.** Năm 1813, trong một bài báo in ở Luân Đôn, John Herschel viết $\cos^{-1}$ để chỉ hàm ngược của cosin, kèm một chú thích dài cả trang để giải thích vì sao. Ý tưởng ấy hay: nếu làm một việc hai lần thì ghi số 2 nhỏ, vậy gỡ việc ấy ra thì đáng được ghi số $-1$ nhỏ. Một người Đức tên là Burmann đã nghĩ ra trước ông. Ở lục địa châu Âu, người ta chuộng tên $\arccos$ hơn. Ngày nay hai cách viết vẫn sống cạnh nhau, và trên nhiều máy tính bỏ túi, phím bấm ghi $\cos^{-1}$. Vì thế năm nào cũng có học sinh tưởng đó là "1 chia cho cosin", như Oliver với con đường.
 
-## Trên bến tàu
+*Nguồn: "Earliest Uses of Symbols for Trigonometric and Hyperbolic Functions", MacTutor, dẫn theo F. Cajori, "A History of Mathematical Notations", tập 2.*
 
-Sáng thứ Bảy họ đóng tấm biển lên cọc 21, có mũi tên, đủ cao cho ba mét tuyết. Rồi họ leo lên sống núi lần cuối để lấy đồ đạc. Oliver rửa sáu cái đĩa, và thế là hết hạn cá cược.
+**Độ cao trong hơi nước.** Trên núi, nước sôi sớm hơn ở bờ biển, vì không khí đè lên mặt nước nhẹ hơn. "Hints to Travellers", cuốn sách của Hội Địa lý Hoàng gia Anh dành cho những người đi xa, năm 1921 có tả một loại nhiệt kế dùng vào việc này. Nhiệt kế đặt trong hơi của nước đang sôi, và vì hầu như chỉ dùng để tìm độ cao nên thường được gọi là hypsometer, theo một từ Hy Lạp nghĩa là độ cao. Người đi đường đọc nhiệt độ, tra bảng để biết áp suất, rồi từ áp suất tìm ra độ cao. Thế là đọc ngược hai cái bảng, vì trên núi độ cao quyết định áp suất, rồi áp suất quyết định nhiệt độ sôi. Cuốn sách khuyên dùng nhiệt kế chia vạch đến từng một phần năm mươi độ. Phải kỹ như thế, vì một độ ứng với chừng 300 mét độ cao.
 
-Trong đêm gió đã thổi bạt lớp tuyết bên cạnh sàn gỗ. Ở đó có một cái cọc mốc. Chắc họ đã đi ngang qua nó mười hai lần. Alice cúi xuống, rồi cô viết xuống dưới những con số khác: *2.048.* Không ai hỏi gì. Ông Imsoll chỉ nói là nó đứng đấy đã sáu tuần.
-
-Giáo sư vừa buộc túi vừa ngân nga. Alice chép luôn cả bài ấy.
-
-::: verse
-| Trang này hỏi chỗ, đáp cao,
-| lật ngang hỏi lại: cao nào, ở đâu?
-| Đỉnh gò nhớ gập trang sau,
-| kẻo khi hỏi một, hai câu trả lời.
-|
-| Một câu có xúp, có người,
-| câu kia chỉ có tuyết rơi trắng đồi.
-:::
-
-"Cái gì thế nhỉ?" bỗng nhiên Alice hỏi.
-
-Họ lắng nghe.
-
-"Anh có nghe thấy gì đâu," Oliver nói.
-
-"Thì em nói cái đó đấy."
-
-Ông Imsoll đã ra đến mép sàn gỗ, phía bên kia, nơi sống núi đổ xuống dòng sông. Cả tuần nay dưới ấy có cái gì cứ vội vã suốt ngày đêm, đến nỗi họ không còn nghe thấy nó nữa. Bây giờ thì im. Tít dưới kia là cối xay, bé bằng bao diêm, và bên cạnh nó là cái bánh xe lớn. Nó không quay. Một cánh của nó chỉ thẳng lên trời.
-
-Lúc ấy là gần chín giờ rưỡi.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Từ này ở đâu ra? · Số trừ một bé xíu**
-
-Năm 1813, John Herschel in một bài trong tập san của Hội Hoàng gia ở London. Ông cần một ký hiệu ngắn cho "cung có côsin bằng $e$", và ông viết $\cos^{-1}e$. Ông thấy ngay mối nguy và thêm một lời chú: không được hiểu ký hiệu $\cos.^{-1}e$ là $1/\cos.\,e$. Về sau ông nghe nói có một người Đức tên là Bürmann đã giải thích ý tưởng ấy từ trước. Ký hiệu còn lại đến ngày nay, và nó nằm trên phím máy tính bỏ túi. Điều nhầm lẫn mà lời chú muốn ngăn cũng còn lại đến ngày nay.
-
-*Nguồn: J. F. W. Herschel, Philosophical Transactions of the Royal Society 103, 1813, trang 10; F. Cajori, "A History of Mathematical Notations", tập II, mục 533, 1929.*
-:::
-
-::: card
-**Đọc thêm · Cái ấm biết độ cao**
-
-*Hints to Travellers* là cuốn sách do Hội Địa lý Hoàng gia Anh làm cho những người đi đến nơi bản đồ còn để trắng. Tập hai dạy cách đo độ sâu của tuyết bằng gậy chống, và cách phòng chứng lóa mắt vì tuyết. Nó cũng tả một cái nhiệt kế để hơ trong hơi nước sôi. Càng lên cao, không khí ép càng nhẹ, và nước sôi khi còn chưa nóng bằng ở dưới thấp. Thế là người ta đọc ngược quy tắc ấy, từ độ nóng ra độ cao. Dụng cụ này có tên riêng là hypsometer. Sách đã cũ, phần thuốc men trong đó cũng cũ, nên xin đừng làm theo mọi lời khuyên. Bạn có thể đọc miễn phí.
-
-*Nguồn: E. A. Reeves (chủ biên), "Hints to Travellers", tập II, bản in lần thứ mười, Royal Geographical Society; Project Gutenberg, sách số 67668.*
-:::
-
-::: links
-**Truyện sau:** 7.1, *Nút bấc và chiếc đồng hồ bấm giờ*. Bánh xe đã gãy, còn ông chủ cối thì có những con số nói rằng chuyện ấy không thể xảy ra.
-
-**Quay lại:** 6.1, *Con đường không bỏ sót độ cao nào*. Ở đó họ tìm ra rằng có một chỗ. Bây giờ họ còn biết là chỗ nào, và biết rằng trước lá cờ chỉ có một chỗ ấy thôi.
-
-**Bưu thiếp từ ga S12** (Hình học và các phép biến hình): *"Alice thân mến, chúng tôi bán gương. Hôm qua có một ông khách soi tờ tính tiền của chúng tôi vào gương mà đọc, và bây giờ ông ấy đòi chúng tôi trả tiền cho ông ấy. Thế có được không? Edmund & Sons, chi nhánh Gương."*
-
-**Trong Math3 Handbook:** N1, mục 6.5, định nghĩa `def:strictly-monotone`, mệnh đề `prop:int-injective-monotone`, định lý `thm:continuous-inverse`, ví dụ `ex:int-roots-inverse`, chỗ dễ nhầm `pit:int-inverse-notation`.
-:::
+*Nguồn: E. A. Reeves (chủ biên), "Hints to Travellers, Scientific and General", tập 2, Royal Geographical Society, bản in lần thứ 10, năm 1921.*
