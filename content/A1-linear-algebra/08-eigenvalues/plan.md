@@ -70,7 +70,7 @@ The main machine of the chapter is $A$ with the rows (2, 1) and (1, 2). It sends
 
 ## The workshop
 
-Three experiments: the rubber sheet as a play, stockings with a pen from the kitchen drawer, and three plants with the numbers 1.2, 1 and 0.8. Then ten puzzles, one table, one poem and the door to Chapter 9: what happens in a city where the same machine runs every hour?
+Three experiments: the rubber sheet as a play, stockings with a pen from the kitchen drawer, and three pots of beans with the numbers 1.2, 1 and 0.8. Then ten puzzles, one table, one poem and the door to Chapter 9: what happens in a city where the same machine runs every hour?
 
 ## Corrections of the draft
 
