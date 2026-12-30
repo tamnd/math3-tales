@@ -27,7 +27,8 @@ assert pow(E, -1, 3120) == D and 2**16 + 1 == 65537
 assert 1009 * 1013 == 1022117 == 1011**2 - 2**2 and isqrt(1022117) == 1010
 assert 61 * 67 == 4087 and gcd(3233, 4087) == 61 and 3233 // 61 == 53 and 4087 // 61 == 67
 assert len(str(2**2048 - 1)) == 617 and round(1024 * log(2)) == 710 and round(1024 * log(2) / 2) == 355
-assert (1 / 2)**3 * 2 == 1 / 4
+assert 3120 == 183 * 17 + 9 and 17 == 9 + 8 and 9 == 8 + 1 and 2 * 3120 - 367 * 17 == 1 and 3120 - 367 == D
+assert 1009 * 2003 == 2021027 and 5040 % 1008 == 0 and all(pow(pow(m, 3, 55), k, 55) == m for m in range(55) for k in (7, 27))
 # questions
 assert pow(3, 3, 33) == 27 and pow(27, 7, 33) == 3 and gcd(3, 33) == 3
 assert 2773 == 47 * 59 and 46 * 58 == 2668 and 17 * 157 == 2669 == 2668 + 1

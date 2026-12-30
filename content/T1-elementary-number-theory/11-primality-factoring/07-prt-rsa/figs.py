@@ -1,35 +1,38 @@
-"""The six pictures of T1 11.7: the box, the round of ten, the way on, two boxes with a common prime, three speeds and the road."""
+"""The six pictures of T1 11.7: the box with a number round its lid, the round of ten, the way on, two boxes with a common prime, three speeds and the road."""
 from math import cos, pi, sin
 
 import kit
 from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
 from sums import RING33
 
+# the part of the number that one sees from the front; the rows go on round the corners
+DIGITS = str(3**400)[7:115]
+
 TEXT = {
     'en': dict(
         number='a number with 617 digits', slip='power 65537', letter='letter', letter7='the letter: step 1 and step 21', locked='locked: step 3', table='10 steps are a full round',
         all='everybody', only='only with 61 and 53', open='opened', big='3233, power 17', back='power 2753', common='gcd = 61', boxes='box',
         speed=[('Is it prime?', 'the guard asks', 'quick'), ('Multiply two primes', 'one line of work', 'quick'), ('Find the two again', 'nobody knows a quick way', 'slow')],
-        road=[('The price', 'a power is cheap'), ('The window', 'quick questions'), ('The letter', 'a proof one can check'),
+        road=[('The price', 'a power is cheap'), ('The window', 'quick questions'), ('The certificate', 'a proof one can check'),
               ('The door', 'three ways to a part'), ('The box', 'large primes by chance'), ('RSA', 'all may lock, one opens')],
-        titles=['An iron box with a long number on its lid, a slit and a slip with the power 65537. Alice and Oliver stand beside it with a letter',
+        titles=['An iron box. Three rows of small digits run round the edge of its lid. It has a slit, and on its front a slip with the power 65537. Alice and Oliver stand beside it with a letter',
                 'Ten places in a circle: 7, 16, 13, 25, 10, 4, 28, 31, 19, 1. The 7 is orange, the 13 is blue',
                 'An arrow from 65 to 2790 for everybody, and an arrow from 2790 on to 65 for the owner only',
                 'Two boxes with the numbers 3233 and 4087. In the overlap stands 61, outside stand 53 and 67',
                 'Three rows: asking for a prime is quick, multiplying is quick, finding the two primes again is slow',
-                'Six steps: the price, the window, the letter, the door, the box, RSA']),
+                'Six steps: the price, the window, the certificate, the door, the box, RSA']),
     'vi': dict(
         number='một số dài 617 chữ số', slip='lũy thừa 65537', letter='thư', letter7='lá thư: bước 1 và bước 21', locked='đã khóa: bước 3', table='10 bước là hết một vòng',
         all='ai cũng làm được', only='phải có 61 và 53', open='đã mở', big='3233, số mũ 17', back='số mũ 2753', common='gcd = 61', boxes='hộp',
         speed=[('Có nguyên tố không?', 'bác gác cửa hỏi', 'nhanh'), ('Nhân hai số nguyên tố', 'viết một dòng', 'nhanh'), ('Tìm lại hai số ấy', 'chưa ai biết cách nhanh', 'chậm')],
-        road=[('Bảng giá', 'lũy thừa thì rẻ'), ('Ô cửa sổ', 'câu hỏi nhanh'), ('Lá thư', 'chứng minh kiểm được'),
-              ('Cánh cửa', 'ba lối tới một ước'), ('Chiếc hộp', 'số nguyên tố lớn, bốc thăm'), ('RSA', 'ai cũng khóa, một người mở')],
-        titles=['Chiếc hộp sắt có con số dài trên nắp, một khe bỏ thư và tờ giấy ghi lũy thừa 65537. Alice và Oliver đứng cạnh, tay cầm thư',
+        road=[('Bảng giá', 'lũy thừa thì rẻ'), ('Ô cửa sổ', 'câu hỏi nhanh'), ('Chứng chỉ', 'chứng minh kiểm được'),
+              ('Cánh cửa', 'ba lối tới một ước'), ('Chiếc hộp', 'số nguyên tố lớn, bốc thăm'), ('RSA', 'chỉ một người mở được')],
+        titles=['Chiếc hộp sắt. Ba hàng chữ số nhỏ chạy quanh mép nắp. Hộp có khe bỏ thư, và mặt trước dán tờ giấy ghi lũy thừa 65537. Alice và Oliver đứng cạnh, tay cầm thư',
                 'Mười chỗ trên vòng tròn: 7, 16, 13, 25, 10, 4, 28, 31, 19, 1. Số 7 màu cam, số 13 màu xanh',
                 'Mũi tên từ 65 đến 2790 cho mọi người, và mũi tên từ 2790 đi tiếp về 65 chỉ cho chủ nhân',
                 'Hai chiếc hộp mang số 3233 và 4087. Phần chồng lên nhau ghi 61, phần riêng ghi 53 và 67',
                 'Ba dòng: hỏi số nguyên tố thì nhanh, nhân thì nhanh, tìm lại hai số nguyên tố thì chậm',
-                'Sáu bước: bảng giá, ô cửa sổ, lá thư, cánh cửa, chiếc hộp, RSA']),
+                'Sáu bước: bảng giá, ô cửa sổ, chứng chỉ, cánh cửa, chiếc hộp, RSA']),
 }
 
 
@@ -40,18 +43,22 @@ def box(t, num):
     s.rect(506, 276, 18, 30, '#8a5a33', INK, 1.5)
     s.rect(220, 130, 260, 132, '#8d949c', INK, 2, 6)
     s.rect(208, 84, 284, 48, '#a9b0b8', INK, 2, 6)
-    s.rect(300, 92, 100, 9, INK, INK, 1, 3)
-    s.text(350, 122, t['number'], size=16, bold=True)
+    s.path('M 208 86 L 236 58 L 464 58 L 492 86 Z', '#c3c9cf', INK, 2)
+    s.rect(300, 68, 100, 8, INK, INK, 1, 3)
+    for i in range(3):
+        s.text(350, 99 + 14 * i, DIGITS[36 * i:36 * i + 36], size=12.5, bold=True)
+    s.text(506, 74, t['number'], at='start', size=15)
+    s.path('M 560 84 Q 548 106 499 108', 'none', GREY, 1.5)
     for x in (236, 464):
         for y in (146, 246):
             s.dot(x, y, '#5d646c', 4)
     s.rect(270, 166, 160, 56, '#f4ecd8', INK, 1.2, 3)
     s.text(350, 200, t['slip'], size=17)
-    s.rect(312, 26, 76, 46, '#fff', INK, 1.5, 3)
-    s.line(312, 26, 350, 52, INK, 1.2)
-    s.line(388, 26, 350, 52, INK, 1.2)
-    s.text(404, 54, t['letter'], at='start', size=15)
-    s.arrow(350, 74, 350, 91, INK, 2, head=8)
+    s.rect(312, 4, 76, 40, '#fff', INK, 1.5, 3)
+    s.line(312, 4, 350, 28, INK, 1.2)
+    s.line(388, 4, 350, 28, INK, 1.2)
+    s.text(404, 30, t['letter'], at='start', size=15)
+    s.arrow(350, 46, 350, 67, INK, 2, head=8)
     s.add(kit.person('alice', 92, 306, 1.35))
     s.add(kit.person('oliver', 610, 306, 1.35, look=-1))
     return s
