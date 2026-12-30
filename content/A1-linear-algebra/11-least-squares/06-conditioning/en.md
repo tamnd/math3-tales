@@ -1,6 +1,8 @@
 ---
 title: The Small Number That Made a Big Mistake
 form: 2
+quote: "P.S. One number was too small by a thousandth. Kindly move your hole a good kilometre to the north-west."
+by: "Henry's careful friend, on page two"
 ---
 
 The letter from beyond the mountains said where to dig. Thirty years ago, when the observatory was opened, Henry and a friend had buried a birthday cake in a tin box, and had promised each other to eat it on this day. A pole had marked the place. The pole had fallen down long since, and Henry had forgotten where it stood. But his friend had moved away that same summer, to a house ten kilometres off, and from there he had looked back at the pole. He was a careful man, so he had looked twice, once from the balcony and once from the kitchen window. Each look gives a straight line on the map. Where the two lines cross, there is cake.

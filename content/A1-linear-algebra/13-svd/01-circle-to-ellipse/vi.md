@@ -1,6 +1,8 @@
 ---
 title: Bữa trưa dài ngoẵng
 form: 2
+quote: "Không nhận làm hình quả trứng và quả lê. Ai cần trứng xin hỏi gà mái, ai cần lê xin hỏi cây lê."
+by: "Giấy dán cạnh khe sau của mấy cỗ máy"
 ---
 
 Cô bé Alice đã cắt sáu mươi mốt hình tròn bằng bìa cứng, giờ chỉ còn thiếu thứ gì đó để làm hỏng chúng.

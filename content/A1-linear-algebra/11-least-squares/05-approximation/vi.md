@@ -1,6 +1,8 @@
 ---
 title: Mái vòm giá ba xu
 form: 2
+quote: "Tôi khuyên quý khách đừng dùng góc vuông. Ai dùng góc vuông thì chẳng bao giờ phải mua lại một con số."
+by: "Người nhận điện, tính tiền theo từng con số"
 ---
 
 Đánh điện cho bác thợ đồ chơi thì mỗi con số mất một xu, mà một mái nhà thì có biết bao nhiêu là con số. Bác Henry nghiệm ra điều ấy vào đúng tuần đài thiên văn tròn ba mươi tuổi. Bác muốn có một mô hình bằng gỗ nho nhỏ để bày trong tiệc mừng, nhưng người thợ duy nhất bác tin tay nghề lại ở tận cuối đường dây thép. Mô hình phải giống ở hai chỗ. Đài thiên văn có mái vòm tròn, mở ra được cho kính thiên văn. Quanh đài lại có một bức tường răng lược, cứ nhô lên, đi ngang, thụt xuống, lại đi ngang, vì lý do gì thì chẳng ai còn nhớ.

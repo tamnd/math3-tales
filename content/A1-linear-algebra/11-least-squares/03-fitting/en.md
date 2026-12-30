@@ -1,6 +1,8 @@
 ---
 title: The Straight Line through the Mistakes
 form: 2
+quote: "According to the ruler I am due on the moon in 526 million years, and nobody has asked whether I am free."
+by: "The apple tree, two leaves"
 ---
 
 Henry had planted the tree himself, which made it hard to be angry with it. The observatory sits so deep in the hill that the grass looks in at its window, and the big telescope looks out just over the sill, $12$ centimetres above the ground. This spring it looked at Saturn, and Saturn stood so low over the southern hills that the telescope lay almost flat. Between the two there now stood a very young apple tree, two leaves on a thin stem, and every Sunday it stood a little higher.

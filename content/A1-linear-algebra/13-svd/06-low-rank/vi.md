@@ -1,6 +1,8 @@
 ---
 title: Cái túi đựng bốn mươi con số
 form: 2
+quote: "Bản đồ đúng gần hết mọi chỗ, và người tôi cũng khô gần hết mọi chỗ."
+by: "Giáo sư Abel, mặc quần đi mượn"
 ---
 
 Thung lũng Ngăn Nắp do một ông thợ vườn xếp đặt, và ông này không chịu nổi con số nào chỉ xuất hiện có một lần.

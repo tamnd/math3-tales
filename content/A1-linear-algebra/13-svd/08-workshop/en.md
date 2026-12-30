@@ -1,6 +1,8 @@
 ---
 title: The Clerk's Sunday
 form: 2
+quote: "I was a perfectly good shirt until somebody wanted to know my singular values."
+by: "The old shirt"
 ---
 
 One can. One can even try it in slippers.

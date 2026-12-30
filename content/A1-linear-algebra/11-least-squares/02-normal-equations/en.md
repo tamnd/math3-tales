@@ -1,6 +1,8 @@
 ---
 title: How to Weigh a Cat Who Does Not Wish It
 form: 2
+quote: "Please state the weight of the cat without the basket, the weight of the basket without the cat, and the reason for the scratches."
+by: "Form of the lift maker, first page"
 ---
 
 The basket lift on the north hill carried parcels, soup and small animals up to the observatory, and its maker was a strict man. He wanted a letter with two numbers: the weight of every passenger, and the weight of every basket that a passenger might sit in. So on Tuesday morning Henry pushed the star maps aside, put his kitchen scales on the table, and asked the cat Euclid to be so kind.

@@ -1,6 +1,8 @@
 ---
 title: Room for One Number
 form: 2
+quote: "The prize goes to both machines, since each of them is stronger than the other."
+by: "Newspaper of Red Roof Village, page three"
 ---
 
 At the village fair there are prizes for the longest turnip and for the straightest furrow, and this year two farmers wanted one for the strongest machine.

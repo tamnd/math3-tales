@@ -1,6 +1,8 @@
 ---
 title: A Roof for Three Pence
 form: 2
+quote: "I advise against right angles. The customers who use them never have to buy the same number twice."
+by: "The telegraph clerk, who is paid by the number"
 ---
 
 A telegram to the toymaker costs a penny for each number, and a roof has a great many of them. Henry found this out in the week in which the observatory became thirty years old. He wanted a small wooden model of it for the party, and the only toymaker who could be trusted with it lives where the telegraph wire ends. Two things must be right about the model. The observatory has a round roof, which opens for the telescope. And it has a wall with battlements, which goes up, along, down and along again, for a reason that nobody remembers.

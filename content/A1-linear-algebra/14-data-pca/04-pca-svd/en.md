@@ -1,6 +1,8 @@
 ---
 title: Alice Meets the Three Machines Again
 form: 2
+quote: "Visitors are asked to leave their average at the door. It will be given back to them on the way out."
+by: "Notice on the first machine"
 ---
 
 The three machines were an hour late, because at the footbridge each of them had stopped to let the other two go first. In the end Oliver pushed all three across in one go, which they thought rude. Now they stood in a row between the irises, and each of them wore a small empty card on its front, as people do at a meeting where nobody knows anybody.

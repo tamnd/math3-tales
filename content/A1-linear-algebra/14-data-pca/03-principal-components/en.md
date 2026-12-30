@@ -1,6 +1,8 @@
 ---
 title: The Direction That Tells the Most
 form: 2
+quote: "There are thirty-one of us, and we have received one cup of water. Would the young man please count from somewhere else?"
+by: "The irises of the longest bed, in a letter to Margaret"
 ---
 
 Seen from the gate, Margaret's longest flower bed had exactly one flower in it. Oliver had been sent to count the irises, because each of them needed a cupful of water. He looked over the gate, counted to one, and came back with a cup.

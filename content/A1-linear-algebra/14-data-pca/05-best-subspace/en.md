@@ -1,6 +1,8 @@
 ---
 title: The Best Map of a World with Many Dimensions
 form: 2
+quote: "On your map it is one centimetre. I have walked it, and I missed lunch."
+by: "An ant, on a roll of paper"
 ---
 
 Oliver sat on the world for a quarter of an hour, and it was still round when he got up. The world was made of blue rubber and belonged to Professor Abel. One could let the air out and carry it in a pocket. Oliver had been asked to bring a map of it, and a map, as everybody knows, is flat.

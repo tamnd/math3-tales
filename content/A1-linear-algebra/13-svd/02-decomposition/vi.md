@@ -1,6 +1,8 @@
 ---
 title: Ba cỗ máy thay cho một nghìn
 form: 2
+quote: "Xin gửi cho một cỗ máy việc gì cũng làm được. Nếu khó quá thì ba cỗ gần như chẳng biết làm gì cũng xong."
+by: "Ông thợ may, đơn đặt hàng số 417"
 ---
 
 Cỗ máy thứ mười ba không nhét vừa nhà kho.

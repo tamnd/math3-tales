@@ -1,6 +1,8 @@
 ---
 title: Chiếc máy thè lưỡi
 form: 2
+quote: "Khi máy thè lưỡi, xin quý khách xem lại câu hỏi. Máy thì đã xem rồi."
+by: "Sách hướng dẫn dùng máy đồng, mục Bệnh thường gặp"
 ---
 
 Chiếc máy đã thè lưỡi với bác Henry vài lần, nhưng vì một cái cây thì đây là lần đầu. Máy bằng đồng, có một tay quay, một cái núm và bốn ô cửa nhỏ. Bốn ô cửa hiện bốn chữ số đầu của một số, còn cái núm cho biết số ấy dài bao nhiêu chữ số. Từ chữ số thứ năm trở đi thì máy làm tròn hết. Gặp phép tính không sao làm nổi, máy đẩy ra một dải giấy trắng rồi đứng im chờ.

@@ -1,6 +1,8 @@
 ---
 title: The Mould in Two Halves
 form: 2
+quote: "Lost: the upper half of a matrix. The finder may keep it, for we have a mirror."
+by: "Lost-property book of the pottery"
 ---
 
 Oliver was allowed to make a jug, and he made it exactly as Frederick does, except for one thing. Frederick owns a mould for each kind of jug. It is a hollow block of plaster in two halves. You press clay into both, close them, and when you open them again, there stands a jug.

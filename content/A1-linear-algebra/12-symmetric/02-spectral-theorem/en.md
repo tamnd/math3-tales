@@ -1,6 +1,8 @@
 ---
 title: The Concert of the Right Angles
 form: 2
+quote: "I should be glad to follow the spoon, but I am already following two rhythms at once."
+by: "The brown teapot, to the conductor"
 ---
 
 For the whole of Wednesday morning Oliver conducted two teapots with a wooden spoon, and they took no notice of him. Frederick had let them go on their rail in the pottery, the brown one pulled one step to the right, the blue one on its mark. Since then they had been running to and fro. The brown teapot made large swings and then small ones. When it was almost still, the blue one was at its wildest, and then it was the other way round.

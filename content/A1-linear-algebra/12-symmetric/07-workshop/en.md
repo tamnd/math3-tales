@@ -1,6 +1,8 @@
 ---
 title: Two Keys, Three Eggs and a Marble
 form: 2
+quote: "There are three places in an egg box where I can lie still, and only one where I dare to sleep."
+by: "The marble"
 ---
 
 The clay of a whole chapter is hard to wash off. Frederick will stand at the basin for some time, and that is time enough for three experiments. The first needs two keys and some string, the second a pencil, and the third an egg box and a marble. Before each one, say aloud what you expect.

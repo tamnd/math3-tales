@@ -1,6 +1,8 @@
 ---
 title: Con số nhỏ gây ra sai lầm lớn
 form: 2
+quote: "Tái bút: có một con số tôi viết hụt mất một phần nghìn. Phiền ông dời cái hố sang phía tây bắc hơn một cây số."
+by: "Người bạn cẩn thận của bác Henry, trang hai"
 ---
 
 Lá thư từ bên kia núi chỉ rõ phải đào ở đâu. Ba mươi năm trước, ngày khánh thành đài thiên văn, bác Henry cùng một người bạn đã chôn một cái bánh sinh nhật đựng trong hộp thiếc, hẹn nhau đúng hôm nay sẽ đào lên ăn. Chỗ chôn có cắm một cây sào. Cây sào đổ từ lâu, còn bác Henry thì quên mất chỗ. May mà ngay mùa hè năm ấy người bạn dọn sang một ngôi nhà cách đó mười cây số, và từ đấy ông đã ngắm lại cây sào. Ông là người cẩn thận nên ngắm hai lần, một lần từ ban công, một lần từ cửa sổ bếp. Mỗi lần ngắm cho một đường thẳng trên bản đồ. Hai đường cắt nhau ở đâu thì ở đó có bánh.

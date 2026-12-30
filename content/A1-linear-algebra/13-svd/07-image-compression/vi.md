@@ -1,6 +1,8 @@
 ---
 title: Cậu bé và đám khói
 form: 2
+quote: "Hạt nào của tôi cũng chẳng giống hạt bên cạnh, nên chưa ai đủ tiền đánh điện gửi tôi đi."
+by: "Bãi cát, trả lời phòng điện báo"
 ---
 
 Anh điện báo viên chưa từ chối bức ảnh nào bao giờ, vì đến tận chiều hôm ấy vẫn chưa có ai nhờ anh gửi ảnh.

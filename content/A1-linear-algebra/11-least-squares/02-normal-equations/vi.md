@@ -1,6 +1,8 @@
 ---
 title: Cách cân một con mèo không muốn bị cân
 form: 2
+quote: "Xin ghi rõ: mèo nặng bao nhiêu khi không có giỏ, giỏ nặng bao nhiêu khi không có mèo, và vì sao người cân bị cào."
+by: "Tờ khai của ông làm giỏ cáp, trang một"
 ---
 
 Trên ngọn đồi phía bắc có một chiếc giỏ chạy bằng dây cáp, chuyên chở thư từ, xúp nóng và thú nhỏ lên đài thiên văn. Người làm ra nó là một ông rất nghiêm. Khách nào muốn đi, ông đòi một lá thư ghi hai con số: khách nặng bao nhiêu, và chiếc giỏ khách ngồi nặng bao nhiêu. Vì thế sáng thứ ba, bác Henry gạt mấy tấm bản đồ sao sang một bên, đặt cái cân nhà bếp lên bàn, rồi kính cẩn mời mèo Euclid.

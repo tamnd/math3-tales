@@ -1,6 +1,8 @@
 ---
 title: Những đặc điểm thường đi cùng nhau
 form: 2
+quote: "Người ta hứa hễ tôi bẹp ra thì tôi sẽ dài ra. Phần bẹp thì tôi làm xong rồi."
+by: "Chiếc lá số 1, dưới cuốn từ điển"
 ---
 
 Hai vị khách cùng đến trễ bữa trà một hôm thì đó là chuyện tình cờ. Nhưng nếu suốt mùa hè, hễ người này trễ là người kia cũng trễ, thì thế nào cũng có người phải hỏi: hai vị vừa ở đâu ra thế? Cô bé Alice bắt đầu nghĩ như thế về những bông diên vĩ. Trong sổ của bà Margaret, bông nào cánh dài thì đài cũng dài, bông nào cánh ngắn thì đài cũng ngắn, cứ như hai chiều dài ấy đã hẹn nhau từ trước.

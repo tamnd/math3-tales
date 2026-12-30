@@ -1,6 +1,8 @@
 ---
 title: Quả trứng thích nằm theo hướng nào?
 form: 2
+quote: "Tôi nằm ngay ngắn đấy chứ. Tờ giấy của quý vị mới là thứ nằm xiên."
+by: "Quả trứng đá, trả lời qua bưu điện"
 ---
 
 Quả trứng được gửi đến bằng đường bưu điện, chỉ thiếu mỗi quả trứng. Thùng gỗ to như cái tủ, bên trong đầy rơm, và dưới đáy lớp rơm có một tấm thiếp. Một bảo tàng ở xa có quả trứng bằng đá, quý đến mức không dám cho đi đường. Thế là họ chỉ gửi phương trình của nó, kèm lời đặt làm một chiếc hộp:

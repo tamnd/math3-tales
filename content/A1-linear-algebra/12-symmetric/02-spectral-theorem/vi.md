@@ -1,6 +1,8 @@
 ---
 title: Bản hòa tấu của những phương vuông góc
 form: 2
+quote: "Tôi cũng muốn theo nhịp cái thìa lắm, nhưng tôi đang phải theo hai nhịp cùng một lúc rồi."
+by: "Ấm trà nâu, thưa với nhạc trưởng"
 ---
 
 Suốt sáng thứ tư, Oliver cầm chiếc thìa gỗ chỉ huy hai ấm trà, còn hai ấm trà thì chẳng thèm để ý đến cậu. Ông Frederick đã thả cho chúng chạy trên đường ray trong xưởng gốm: ấm nâu được kéo sang phải một bước, ấm xanh đứng đúng vạch. Từ lúc ấy chúng chạy tới chạy lui không nghỉ. Ấm nâu lắc thật rộng, rồi hẹp dần. Lúc nó gần như đứng im thì ấm xanh lại chạy hăng nhất, và lát sau thì ngược lại.

@@ -1,6 +1,8 @@
 ---
 title: The Machine That Put Out Its Tongue
 form: 2
+quote: "If the machine puts out its tongue, please look at your question. The machine has looked at it already."
+by: "Rules for the brass machine, under Illnesses"
 ---
 
 The machine had put out its tongue at Henry before, but never because of a tree. It is made of brass and has a crank, a dial and four small windows. In the windows stand the first four figures of a number, and the dial says how many places the number has. Whatever comes after the fourth figure is rounded away. And when a sum cannot be done at all, the machine pushes out a strip of blank paper and waits.
