@@ -40,19 +40,19 @@ A flea can jump, everybody knows that. But it was a formal tea, and to a formal 
 
 ## One piece in the small
 
-Oliver had expected that the whole would speak for its parts. If the comb is in one piece, each small bit of it should be in one piece as well. Let us test this at the door of the flea. We draw a room round her with the radius $\frac14$ of Oliver's ruler. The board lies $\frac12$ below her, so it is outside. What is left in the room is a bit of her own tooth, and bits of the teeth $\frac15$, $\frac16$, $\frac17$ and so on without end, with air between them.
+Oliver had expected that the whole would speak for its parts. If the comb is in one piece, each small bit of it should be in one piece as well. Let us test this at the door of the flea. Oliver's ruler has the length $1$, like a tooth, and we draw a room round her with the radius $\frac14$. The board lies $\frac12$ below her, so it is outside. What is left in the room is a bit of her own tooth, and bits of the teeth $\frac15$, $\frac16$, $\frac17$ and so on without end, with air between them.
 
-Perhaps a smaller room is better? Take any room round the flea inside this one. Some tooth $\frac1n$ comes into it, because the teeth come as near to her as you like. Between this tooth and the next one, $\frac1{n+1}$, there is air, and there we cut from top to bottom. The left part has the flea, the right part has the bit of the tooth $\frac1n$. Both are open, since the cut meets no tooth. So the room falls apart, and each smaller one does it too.
+Perhaps a smaller room is better? Take any room round the flea inside this one. Some tooth $\frac1n$ comes into it, because the teeth come as near to her as you like. Between this tooth and the next one, $\frac1{n+1}$, there is air, and there we cut from top to bottom. To the left of the cut is the flea, to the right of it the bit of the tooth $\frac1n$. Both parts are open, since the cut meets no tooth. So the room falls apart, and each smaller one does it too.
 
 ![Figure 2. The room round the flea with the radius 1/4, enlarged. The dashed cut goes between two teeth, and no tooth is on it.](figs/02-en.svg)
 
-A space is **locally connected at a place** if each room round this place, however small, contains a connected open room round it. It is **locally connected** if this holds at each place. The word "locally" asks: how does it look when I am very small and never go far?
+Now the exact word. Take a place, and any room round it, however small. If you always find inside it an open set that contains the place and is in one piece, the space is **locally connected at this place**. It is **locally connected** if this holds at each place. The word "locally" asks: how does it look when I am very small and never go far?
 
 On a disc a flea is well off. Round each place, as small as you like, there is a smaller disc, and a disc is in one piece. On the comb it fails at the last tooth, above the ground. At its foot, on the board, all is well. There the bits of the teeth in a small room all stand on the same bit of board, and the board holds them together.
 
 ## Four sorts of country
 
-Then is "locally connected" just the stricter word of the two? No. Two islands are not in one piece, and yet each place on them has a disc or half a disc round it, all in one piece. So neither of the two words gives the other, and all four cases exist.
+One could think that a locally connected space is a connected space that has to pass one more test. It is not so. Two islands are not in one piece, and yet each place on them has a disc or half a disc round it, all in one piece. So neither property gives the other, and all four cases exist.
 
 | | In one piece on the whole | Not in one piece |
 |---|---|---|
@@ -63,7 +63,7 @@ Then is "locally connected" just the stricter word of the two? No. Two islands a
 
 In the dust each piece is a single grain, and round each grain there are others, as near as you like. A room there has always more than one grain, so it is never in one piece.
 
-There is another way to see the property, and it is the one that mathematicians use most. Take any open part of the space and count its islands, that is, its components. In a locally connected space **each component of an open part is open itself**. For take a place in such a component. It has a connected room inside the open part. The component is the largest connected set there with this place in it, so it contains the whole room. Each place of it has a room in it, and that is what open means. It works the other way round too: if the components of open parts are always open, then the component of a place inside a small room is the connected open room that we want.
+There is another way to see the property, and it helps when one wants to study an open part piece by piece. Take any open part of the space and count its islands, that is, its components. In a locally connected space **each component of an open part is open itself**. For take a place in such a component. It has a connected room inside the open part. The component is the largest connected set there with this place in it, so it contains the whole room. Each place of it has a room in it, and that is what open means. It works the other way round too. Suppose that the components of open parts are always open, and take a small open room round a place. The component of the place in this room is in one piece, and it is open. So it is just what we look for.
 
 On the comb we can watch it fail. The room of the flea is an open part, and her piece of it is only a bit of her own tooth. That bit is not open, since each room round her contains bits of other teeth.
 
@@ -73,7 +73,7 @@ On the comb we can watch it fail. The room of the flea is an open part, and her 
 
 On the road that shakes, from the last tale, nobody can walk up to the wall, though road and wall are in one piece. Must one be afraid of this in each country? The King was, and he wanted to know which places he can reach from his door on foot.
 
-Let us suppose that his country is **locally path-connected**: each room round a place contains an open one in which one can walk from each place to each other. All places which the King can reach get a red flag, all others a blue one. Now look at a red flag. Round it is a room in which one can walk everywhere. The King comes to the flag and goes on in the room, so all its flags are red. Look at a blue flag. Round it is such a room as well. If only one red flag were in there, the King would go to it, and from there to the blue one. So all its flags are blue.
+Let us suppose that his country is **locally path-connected**: each room round a place contains an open one in which one can walk from each place to each other. All places which the King can reach get a red flag, all others a blue one. Now look at a red flag. Round it is a room in which one can walk everywhere. The King comes to the flag and goes on in the room, so all its flags are red. Look at a blue flag. Round it is such a room as well. If even one red flag were in there, the King would go to it, and from there to the blue one. So all its flags are blue.
 
 ![Figure 5. A room in which one can walk everywhere has only one colour. If the King gets into the room, he gets to each place in it.](figs/05-en.svg)
 
@@ -81,11 +81,11 @@ That is the flag test. If the country is in one piece, only one colour is possib
 
 What is missing on the road that shakes is the second condition. Round a place on the wall each small room contains infinitely many separate bits of the road. And on the comb? There one can walk from each place to each other, but it is not locally path-connected. So the condition is enough for the walks, and it is not necessary.
 
-What is it for? Each open part of the plane fulfils the condition: round each place there is a disc, and in a disc one walks straight. So for open parts of the plane "in one piece" and "can be walked" say the same. A surveyor who knows only how steep the land is finds its height in this way. She starts at one place, walks to the others, and adds up what she climbs and what she goes down. That gives a height to each place only if a walk leads there, and in an open part in one piece it always does.
+What is it for? Each open part of the plane fulfils the condition: round each place there is a disc, and in a disc one walks straight. A long walk is then a chain of discs in which each overlaps the next, and one changes from disc to disc where they overlap. So for open parts of the plane "in one piece" and "can be walked" say the same. A surveyor who knows only how steep the land is finds its height in this way. She starts at one place, walks to the others, and adds up what she climbs and what she goes down. That gives a height to each place only if a walk leads there, and in an open part in one piece it always does.
 
-![Figure 6. The water of a lake without its shore, in one piece, with an island in it. The way is a chain of discs. In each disc one goes straight, from the first place to the last.](figs/06-en.svg)
+![Figure 6. The water of a lake without its shore, in one piece, with an island in it. The way is a chain of discs, and in each disc one goes straight.](figs/06-en.svg)
 
-It holds in each finite space too. Take two rooms $A$ and $B$ with a threshold $T$ between them, and the open sets $\varnothing$, $\{A\}$, $\{B\}$, $\{A,B\}$ and $\{A,B,T\}$. In a finite space each place has a smallest room, the common part of all its open sets.
+It holds in each finite space too, and that is welcome in a computer, which can only store finite spaces. Take two rooms $A$ and $B$ with a threshold $T$ between them, and the open sets $\varnothing$, $\{A\}$, $\{B\}$, $\{A,B\}$ and $\{A,B,T\}$. In a finite space each place has a smallest room, the common part of all open sets that contain it. There are only finitely many of them, and the common part of finitely many open sets is open.
 
 | Place | Smallest open set round it |
 |---|---|
@@ -114,9 +114,9 @@ From $T$ one gets to each place $y$ of its smallest room as from the cupboard in
 | No line of red and blue is drawn
 |     Across such lawns as these.
 |
-| The land is one, and so allows
-|     One colour, never two.
-| There's red beside the royal cows,
+| The land is one from shore to shore,
+|     One colour has to do.
+| There's red before the palace door,
 |     So who has seen a blue?
 :::
 
@@ -139,8 +139,8 @@ The sign $V\subseteq U$ says that each place of $V$ is in $U$. In the example th
 | Idea | Picture to remember | What it is for |
 |---|---|---|
 | Locally connected | The flea and her small room | Ask about the small, not about the whole |
-| Neither gives the other | Two islands, and the comb | Test both words separately |
-| Components of open parts are open | Each island has room round each place | The usual way to use the property |
+| Neither gives the other | Two islands, and the comb | Test each of the two separately |
+| Components of open parts are open | Each island has room round each place | Study an open part piece by piece |
 | Connected and locally path-connected gives path-connected | The King's flags | Go from "no cut" back to "there is a way" |
 | Finite spaces | The threshold between two rooms | Smallest rooms can always be walked |
 
@@ -156,6 +156,6 @@ The sign $V\subseteq U$ says that each place of $V$ is in $U$. In the example th
 
 ## History notes
 
-**What a moving point can cover.** The word for the flea's trouble comes from a paper of Hans Hahn. He had been severely wounded as a soldier in the First World War, taught in Bonn afterwards, and returned to Vienna in 1921, where Kurt Gödel became one of his students. Hahn asked which figures a point can pass over completely in one continuous motion, in a finite time. For this he introduced local connectedness. A full square is possible, corners and all. The comb is not, although it is in one piece and nothing is missing at its edge: the moving point would have to visit infinitely many teeth near the flea, and each time go down and up again. So the condition in the small decides about a walk through the whole.
+**What a moving point can cover.** Hans Hahn asked which figures a point can pass over completely in one continuous motion, in a finite time. In the paper with his answer he introduced local connectedness, the word for the flea's trouble. A full square is possible, corners and all. The comb is not, although it is in one piece and nothing is missing at its edge: the moving point would have to visit infinitely many teeth near the flea, and go down to the board between any two visits. Somewhere in the finite time these visits crowd together, and at that moment it would have to be half way up and on the board at once. Hahn was severely wounded as a soldier in the First World War, taught in Bonn afterwards, and returned in 1921 to Vienna, where Kurt Gödel became one of his students.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Hans Hahn", MacTutor History of Mathematics Archive.*

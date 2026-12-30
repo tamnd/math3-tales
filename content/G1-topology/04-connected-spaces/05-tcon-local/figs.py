@@ -13,18 +13,18 @@ KING = ('bernard', dict(coat=RED, hair='#e9e6de'))
 TEXT = {
     'en': dict(flea='the flea', near='the neighbour', air='through the air', foot='on foot', board='board', ruler='ruler: 1/4', cut='cut', own='her own tooth', big='the room, enlarged',
                yes='locally connected', no='not locally connected', one='in one piece', many='not in one piece', disc='disc', islands='two islands', comb='comb', dust='dust',
-               part='an open part', component='component', x='x', her='her component', others='other teeth', walked='way of the King', red='all red', blue='all blue', start='start', goal='goal', isle='island', a='A', b='B', t='T', clock='clock', half='1/2',
+               part='one open part: both blue pieces', component='component', x='x', her='her component', others='other teeth', walked='way of the King', red='all red', blue='all blue', start='start', goal='goal', isle='island', a='A', b='B', t='T', clock='clock', half='1/2',
                titles=['A comb with teeth at 1, 1/2, 1/3 and so on and at 0, with the way through the air and the way on foot', 'The room round the flea with bits of infinitely many teeth and a cut between two of them', 'Four spaces in a table: a disc, two islands, a comb and dust',
                        'An open part with two components, and the component of the flea in her room', 'A room with only red flags and a room with only blue flags', 'A chain of discs from the start to the goal round an island in a lake',
                        'Two rooms with a threshold between them, and a clock that shows when the King is where', 'The steps of the tale'],
                road=[('Tea', 'near and far'), ('Small room', 'cut between teeth'), ('Four cases', 'whole and small'), ('Open parts', 'open components'), ('Flags', 'the King walks'), ('Threshold', 'finite spaces')]),
-    'vi': dict(flea='bọ chét', near='hàng xóm', air='bay thẳng', foot='đi bộ', board='tấm ván', ruler='thước: 1/4', cut='đường cắt', own='răng của cô', big='khoảng nhỏ, phóng to',
+    'vi': dict(flea='bọ chét', near='hàng xóm', air='bay thẳng', foot='đi bộ', board='tấm ván', ruler='thước: 1/4', cut='đường cắt', own='răng của cô', big='vùng nhỏ, phóng to',
                yes='liên thông địa phương', no='không liên thông địa phương', one='liền một mảnh', many='không liền một mảnh', disc='hình tròn', islands='hai hòn đảo', comb='chiếc lược', dust='đám bụi',
-               part='một phần mở', component='thành phần', x='x', her='thành phần của cô', others='các răng khác', walked='đường nhà vua đi', red='đỏ cả', blue='xanh cả', start='chỗ đầu', goal='chỗ cuối', isle='đảo', a='A', b='B', t='T', clock='đồng hồ', half='1/2',
-               titles=['Chiếc lược có răng ở 1, 1/2, 1/3 và cứ thế mãi, thêm răng ở 0, cùng đường bay thẳng và đường đi bộ', 'Khoảng nhỏ quanh cô bọ chét có mẩu của vô số răng và một đường cắt giữa hai răng', 'Bốn không gian trong một bảng: hình tròn, hai hòn đảo, chiếc lược và đám bụi',
-                       'Một phần mở có hai thành phần liên thông, và thành phần của cô bọ chét trong khoảng nhỏ của cô', 'Một khoảng chỉ có cờ đỏ và một khoảng chỉ có cờ xanh', 'Chuỗi hình tròn từ chỗ đầu đến chỗ cuối, đi vòng qua đảo trong hồ',
+               part='một phần mở: cả hai mảnh xanh', component='thành phần', x='x', her='thành phần của cô', others='các răng khác', walked='đường nhà vua đi', red='đỏ cả', blue='xanh cả', start='chỗ đầu', goal='chỗ cuối', isle='đảo', a='A', b='B', t='T', clock='đồng hồ', half='1/2',
+               titles=['Chiếc lược có răng ở 1, 1/2, 1/3 và cứ thế mãi, thêm răng ở 0, cùng đường bay thẳng và đường đi bộ', 'Vùng nhỏ quanh cô bọ chét có mẩu của vô số răng và một đường cắt giữa hai răng', 'Bốn không gian trong một bảng: hình tròn, hai hòn đảo, chiếc lược và đám bụi',
+                       'Một phần mở có hai thành phần liên thông, và thành phần của cô bọ chét trong vùng nhỏ của cô', 'Một vùng chỉ có cờ đỏ và một vùng chỉ có cờ xanh', 'Chuỗi hình tròn từ chỗ đầu đến chỗ cuối, đi vòng qua đảo trong hồ',
                        'Hai căn phòng, giữa là ngưỡng cửa, và đồng hồ cho biết lúc nào nhà vua ở đâu', 'Các bước của câu chuyện'],
-               road=[('Tiệc trà', 'gần mà xa'), ('Khoảng nhỏ', 'cắt giữa hai răng'), ('Bốn kiểu xứ', 'cả xứ và chỗ nhỏ'), ('Phần mở', 'thành phần cũng mở'), ('Cắm cờ', 'nhà vua đi bộ'), ('Ngưỡng cửa', 'không gian hữu hạn')]),
+               road=[('Tiệc trà', 'gần mà xa'), ('Vùng nhỏ', 'cắt giữa hai răng'), ('Bốn kiểu xứ', 'cả xứ và chỗ nhỏ'), ('Phần mở', 'thành phần cũng mở'), ('Cắm cờ', 'nhà vua đi bộ'), ('Ngưỡng cửa', 'không gian hữu hạn')]),
 }
 
 
@@ -63,9 +63,9 @@ def tea(t, num):
     x = x0 + w * float(jump(4))
     assert walk(4) == 1 + jump(4) and FLEA[1] * 2 == 1
     s.line(x0 + 8, mid, x - 8, mid, INK, 2.5, '5 4')
-    s.arrow(x + 14, mid + 6, x + 14, foot - 14, INK, 2.5, head=9)
-    s.arrow(x + 10, foot - 12, x0 + 18, foot - 12, INK, 2.5, head=9)
-    s.arrow(x0 - 14, foot - 10, x0 - 14, mid + 20, INK, 2.5, head=9)
+    s.arrow(x + 7, mid + 8, x + 7, foot - 10, INK, 2.5, head=9)
+    s.arrow(x + 7, foot - 9, x0 + 3, foot - 9, INK, 2.5, head=9)
+    s.arrow(x0 - 8, foot - 6, x0 - 8, mid + 20, INK, 2.5, head=9)
     flea(s, x0 - 6, mid)
     flea(s, x + 8, mid - 4)
     s.text(x0 - 24, mid + 5, t['flea'], at='end', bold=True)
@@ -113,7 +113,7 @@ def four(t, num):
     s.text(560, 26, t['many'], bold=True)
     for y, name in ((125, t['yes']), (295, t['no'])):
         words = name.split()
-        cutat = 2 if len(words) > 3 else 1
+        cutat = 1 if words[0] == 'không' else 2 if len(words) > 2 else 1
         lines = [' '.join(words[:cutat]), ' '.join(words[cutat:])]
         for i, line in enumerate(lines):
             s.text(190, y + 20 * i, line, at='end', bold=True)

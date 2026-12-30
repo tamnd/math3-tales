@@ -17,9 +17,9 @@ TEXT = {
                        'A fence with a board, many pales and one nail', 'The steps of the tale'],
                road_=[('The goat', 'a walk by the clock'), ('Path', 'no jumps'), ('Flags', 'path gives connected'), ('Shaking road', 'one piece'), ('Last moment s', 'nobody arrives'), ('Two counts', 'cuts and walks')]),
     'vi': dict(west='nhà phía tây', east='nhà phía đông', market='chợ', post='bưu điện', clock='đồng hồ', c='C, cái tủ', h='H, cái sảnh', wall='bức tường', height='độ cao', x='x, khoảng cách đến tường',
-               hill='đỉnh dốc thứ 1', valley='đáy trũng thứ 1', room='một khoảng', road='con đường', s='s', time='thời gian', band='chênh với h chưa đến 1', hh='h', board='tấm ván', q='q', missing=['chỗ này', 'mất thanh rào'], big='phóng to', half='1/2',
+               hill='đỉnh dốc thứ nhất', valley='đáy trũng thứ nhất', room='một vùng', road='con đường', s='s', time='thời gian', band='chênh với h chưa đến 1', hh='h', board='tấm ván', q='q', missing=['chỗ này', 'mất thanh rào'], big='phóng to', half='1/2',
                titles=['Hòn đảo hình lưỡi liềm và đường đi của con dê từ cửa nhà phía tây đến cửa nhà phía đông', 'Trục thời gian có cờ, và mũi tên từ ba thời điểm đến ba chỗ', 'Chuyến đi từ trong tủ ra sảnh theo thời gian từ 0 đến 1',
-                       'Đường cong sin(1/x) và bức tường từ độ cao -1 đến độ cao 1', 'Khoảng nhỏ quanh một chỗ trên tường, bên trong có nhiều mẩu của con đường', 'Độ cao theo thời gian, lên xuống càng lúc càng nhanh khi gần lúc s',
+                       'Đường cong sin(1/x) và bức tường từ độ cao -1 đến độ cao 1', 'Vùng nhỏ quanh một chỗ trên tường, bên trong có nhiều mẩu của con đường', 'Độ cao theo thời gian, lên xuống càng lúc càng nhanh khi gần lúc s',
                        'Hàng rào có tấm ván, nhiều thanh rào và một cái đinh', 'Các bước của câu chuyện'],
                road_=[('Con dê', 'đi theo đồng hồ'), ('Đường đi', 'không có cú nhảy'), ('Cắm cờ', 'có đường thì liền'), ('Đường rung', 'liền một mảnh'), ('Lúc cuối s', 'không ai đến nơi'), ('Hai cách đếm', 'cắt và đi')]),
 }
@@ -63,7 +63,7 @@ def island(t, num):
     s.rect(6, 6, 688, 318, SEA, 'none', 0, 8)
     sickle(s)
     shop, office = (262, 205), (411, 243)
-    s.curve(smooth([middle(pi * .95), middle(pi * .85), middle(pi * .72, 8), shop, (335, 215), office]), BLUE, 4)
+    s.curve(smooth([middle(pi * .95), middle(pi * .85), middle(pi * .72, 8), shop, (335, 215), office]), INK, 4)
     s.curve(smooth([office, (380, 272), (310, 262), shop, (275, 178), (340, 178), (430, 200), middle(pi * .2, 6), middle(pi * .1), middle(pi * .035)]), ORANGE, 4)
     west, east = middle(pi * .95), middle(pi * .035)
     for (x, y), name, at in ((west, t['west'], 'start'), (east, t['east'], 'end')):
@@ -108,7 +108,7 @@ def jump(t, num):
     x0, w = 190, 440
     rows = {'H': 70, 'C': 150}
     s.arrow(x0 - 20, 205, x0 + w + 35, 205, GREY, 1.5, head=8)
-    s.text(x0 + w + 35, 228, t['clock'], at='end', size=15)
+    s.text(x0 + w / 2, 228, t['clock'], size=15)
     s.line(x0, 40, x0, 205, GREY, 1.2)
     for key, name in (('H', t['h']), ('C', t['c'])):
         s.text(24, rows[key] + 6, name, at='start', bold=True)
@@ -119,7 +119,8 @@ def jump(t, num):
     s.add(f'<circle cx="{x0}" cy="{rows["H"]}" r="7" fill="#fff" stroke="{BLUE}" stroke-width="2.5"/>')
     s.dot(x0, rows['C'], ORANGE, 8)
     s.text(x0, 228, num(0), size=16)
-    s.text(x0 + w, 195, num(1), size=16)
+    s.line(x0 + w, 200, x0 + w, 210, GREY, 1.4)
+    s.text(x0 + w, 228, num(1), size=16)
     return s
 
 

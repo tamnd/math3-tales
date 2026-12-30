@@ -11,16 +11,16 @@ SEA = '#dfeaf3'
 PLACES = {'A': (165, 105, 88, 50), 'B': (360, 75, 58, 38), 'C': (300, 200, 56, 36), 'D': (505, 190, 88, 50), 'E': (625, 80, 42, 34)}
 
 TEXT = {
-    'en': dict(hill='hilltop', low='low meadow', x='x', comp='component of x', share='one common place', one='together they are connected', left='left third', right='right third', cut='cut out',
+    'en': dict(hill='hilltop', low='low meadow', x='x', comp='component of x', share='one common place', one='together connected, so one component', left='left third', right='right third', cut='cut out',
                round_='round', word='LR', middle='middle', p='p', q='q', missing=['the missing', 'pale'], zoom='enlarge 3 times', start='the whole ribbon', where='place',
                titles=['Five islands in the sea with seven hilltops', 'Connected sets that grow round a place, and two connected sets with a common place', 'Five islands with five numbered bridges', 'A ribbon after no round and after one to five rounds of cutting',
                        'The place one quarter in four rounds, each enlarged to the full length', 'A fence with pales that come nearer and nearer to two nails', 'The steps of the tale'],
                road=[('Begin at x', 'add what holds'), ('Component', 'the largest one'), ('Bridges', 'one less, or none'), ('Ribbon', 'cut the middles'), ('Dust', 'pieces of one grain'), ('Two nails', 'not parted, not one')]),
-    'vi': dict(hill='đỉnh đồi', low='bãi cỏ thấp', x='x', comp='thành phần của x', share='một chỗ chung', one='gộp lại vẫn liên thông', left='một phần ba trái', right='một phần ba phải', cut='cắt bỏ',
+    'vi': dict(hill='đỉnh đồi', low='bãi cỏ thấp', x='x', comp='thành phần của x', share='một chỗ chung', one='gộp lại liên thông: một thành phần', left='một phần ba trái', right='một phần ba phải', cut='cắt bỏ',
                round_='lượt', word='TP', middle='giữa', p='p', q='q', missing=['thanh rào', 'bị mất'], zoom='phóng to 3 lần', start='cả dải ruy băng', where='chỗ',
                titles=['Năm hòn đảo trên biển với bảy đỉnh đồi', 'Các tập liên thông lớn dần quanh một chỗ, và hai tập liên thông có một chỗ chung', 'Năm hòn đảo với năm cây cầu đánh số', 'Dải ruy băng khi chưa cắt và sau một đến năm lượt cắt',
                        'Chỗ một phần tư qua bốn lượt, mỗi lượt được phóng to bằng cả dải', 'Hàng rào có các thanh tiến sát dần đến hai cái đinh', 'Các bước của câu chuyện'],
-               road=[('Bắt đầu từ x', 'chỗ nào liền thì gộp'), ('Thành phần', 'tập lớn nhất'), ('Những cây cầu', 'bớt một hoặc không'), ('Dải ruy băng', 'cắt khúc giữa'), ('Đám bụi', 'mỗi mảnh một hạt'), ('Hai cái đinh', 'không tách, không liền')]),
+               road=[('Bắt đầu từ x', 'chỗ nào liền thì gộp'), ('Thành phần', 'tập lớn nhất'), ('Những cây cầu', 'bớt một hoặc giữ nguyên'), ('Dải ruy băng', 'cắt khúc giữa'), ('Đám bụi', 'mỗi mảnh một hạt'), ('Hai cái đinh', 'không tách, vẫn hai mảnh')]),
 }
 
 
@@ -76,18 +76,14 @@ def bridges(t, num):
     sea(s, 280)
     ends = [((252, 100), (303, 78)), ((345, 108), (322, 168)), ((205, 146), (252, 180)), ((568, 158), (606, 106)), ((354, 200), (420, 194))]
     for n, (p, q) in enumerate(ends[:len(BRIDGES)], 1):
-        if n != 3:
-            s.line(*p, *q, INK, 9)
-            s.line(*p, *q, ORANGE, 5)
+        s.line(*p, *q, INK, 9)
+        s.line(*p, *q, '#c9c9c9' if n == 3 else ORANGE, 5)
     for name, (cx, cy, *_) in PLACES.items():
         island(s, name)
         s.text(cx, cy + 6, name, bold=True, size=18)
     for n, (p, q) in enumerate(ends, 1):
-        if n == 3:
-            s.line(*p, *q, INK, 5, '1 9')
-        else:
-            s.dot(*p, INK, 4)
-            s.dot(*q, INK, 4)
+        s.dot(*p, INK, 4)
+        s.dot(*q, INK, 4)
         x, y = (p[0] + q[0]) / 2, (p[1] + q[1]) / 2
         dx, dy = {1: (2, -18), 2: (22, 6), 3: (-12, 20), 4: (-18, -6), 5: (0, 26)}[n]
         s.add(f'<circle cx="{x + dx}" cy="{y + dy}" r="12" fill="#fff" stroke="{INK}" stroke-width="1.5"/>')
@@ -147,9 +143,9 @@ def fence(t, num):
     s.line(x0, top + 14, x0, foot - 14, GREY, 1.5, '2 7')
     for k, line in enumerate(t['missing']):
         s.text(12, 168 + 18 * k, line, at='start', size=14)
-    for n, name in ((1, '1'), (2, '1/2'), (3, '1/3'), (4, '1/4')):
-        s.text(x0 + w / n, 325, name, size=16)
-    s.text(x0, 325, '0', size=16)
+    for n, name in ((1, '1'), (2, '1/2'), (3, '1/3'), (4, '1/4'), (5, '1/5')):
+        s.text(x0 + w / n, 325, name, size=14)
+    s.text(x0, 325, '0', size=14)
     return s
 
 

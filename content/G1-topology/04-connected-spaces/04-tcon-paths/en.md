@@ -19,9 +19,9 @@ On the sickle there is no need to argue, because there is the goat. It leaves th
 | $\frac34$ | in the market again, for the feather |
 | $1$ | at the east door |
 
-![Figure 1. The way of the goat. It stops, goes back and crosses its own way, but it never leaves the island and it never jumps. Blue is the way to the post office, orange is the way after it.](figs/01-en.svg)
+![Figure 1. The way of the goat. It stops, goes back and crosses its own way, but it never leaves the island and it never jumps. Black is the way to the post office, orange is the way after it.](figs/01-en.svg)
 
-Such a timetable is a **path**: a continuous map that gives each moment of the clock from $0$ to $1$ a place in the space. Continuous means that a small enough piece of time round a moment keeps the goat in any room you like round its place at that moment. So a path is not the line on the map. It is the walk, with all its stops and detours, and two walks along the same line may be two paths. A space is **path-connected** if for any two of its places there is a path from the one to the other.
+Such a timetable is a **path**: a continuous map that gives each moment of the clock from $0$ to $1$ a place in the space. Continuous means that a small enough piece of time round a moment keeps the goat in any room you like round its place at that moment. So a path is more than the line on the map. It is the whole walk, with all its stops and detours, and two walks along the same line may be two paths. A space is **path-connected** if for any two of its places there is a path from the one to the other.
 
 The two old people have the goat, and the goat can be sent to any other door of the island too. The island is path-connected, and the lady can put on her shoes.
 
@@ -35,8 +35,8 @@ The two old people have the goat, and the goat can be sent to any other door of 
 |
 | He may turn back, he may go round,
 |     Or cross his way, or stop,
-| As long as he stays on the ground:
-|     This goat may never hop.
+| His feet are always on the ground:
+|     A path may never hop.
 :::
 
 ## Whoever can be visited cannot be cut off
@@ -59,36 +59,36 @@ Now to Oliver's question, whether it goes the other way round too. The King had 
 
 $$y=\sin\frac1x,\qquad 0<x\le1.$$
 
-The sine is a wheel. A wheel of radius $1$ turns, and a point on its rim starts at the height of the axle. When the point has travelled the length $u$ along the circle, its height above the axle is $\sin u$. It goes up to $1$, down to $-1$, and after a whole turn, which is $2\pi\approx6.28$, it begins again. Here $u$ is $\frac1x$. When $x$ becomes small, $\frac1x$ becomes large without end, and the wheel turns and turns.
+The second part says that $x$ goes from $1$ down towards $0$ and never gets there. The sine is the height of a point on a wheel. A wheel of radius $1$ turns, and a point on its rim starts at the height of the axle. When the point has travelled the length $u$ along the circle, its height above the axle is $\sin u$. It goes up to $1$, down to $-1$, and after a whole turn, which is $2\pi\approx6.28$, it begins again. On our road $u$ is $\frac1x$. At the distance $x=1$ the point has travelled $1$. At $x=0.1$ it has travelled $10$, which is more than one turn and a half, and at $x=0.01$ it has travelled $100$, which is almost $16$ turns. The nearer to the wall, the more turns, without end.
 
 | | 1st | 2nd | 3rd |
 |---|---|---|---|
 | top of a hill, height $1$, at $x=$ | $0.637$ | $0.127$ | $0.071$ |
 | bottom of a valley, height $-1$, at $x=$ | $0.212$ | $0.091$ | $0.058$ |
 
-Up to the distance $0.01$ there are $16$ hills, up to $0.001$ there are $159$, and infinitely many are still to come. The wall itself stands at $x=0$ and reaches from the height $-1$ to the height $1$. Road and wall together are our space.
+Between $x=1$ and $x=0.01$ there are $16$ hills, between $x=1$ and $x=0.001$ there are $159$, and infinitely many are still to come. The wall itself stands at $x=0$ and reaches from the height $-1$ to the height $1$. Road and wall together are our space.
 
 ![Figure 4. The road that shakes and the harbour wall. In the narrow strip next to the wall no pen can draw it any more.](figs/04-en.svg)
 
 Is it in one piece? The road alone is, since one can walk along it, hills and all. Now take a place on the wall, at the height $\frac12$ for example, and any small room round it. The road passes the height $\frac12$ again and again, as near to the wall as you like, so it comes into the room. In the map room we saw that a place gets the flag of a connected set if each of its rooms contains somebody of the set. So each place of the wall has the flag of the road. Road and wall are connected.
 
-![Figure 5. A place on the wall and a small room round it, enlarged. The road runs through the room infinitely often.](figs/05-en.svg)
+![Figure 5. A place on the wall and a small room round it, so much enlarged that the slopes of the hills look like upright lines. The road runs through the room infinitely often.](figs/05-en.svg)
 
 ## Nobody arrives
 
-The King wanted to walk from the road to the wall himself. Suppose that he can. Then he can also walk back, from the wall to a place on the road, and it is easier to think about that. Look at the clock at the last moment when he is still on the wall, and call it $s$. There is a last one, because a walk that is on the wall at moments as near to $s$ as you like is on it at $s$. At $s$ he is at some height $h$. After $s$ he is on the road, at first very near to the wall.
+The King wanted to walk from the road to the wall himself. Suppose that he can. Then he can also walk back, from the wall to a place on the road, and it is easier to think about that. Look at the clock when his time on the wall ends for good, and call this moment $s$. Is he on the wall at $s$ itself? Yes. He was on it at moments as near to $s$ as you like, so his distance from the wall was $0$ again and again, and a distance that changes continuously is then $0$ at $s$ too. At $s$ he is at some height $h$. After $s$ he is on the road, at first very near to the wall.
 
-A path has no jumps. So there is a little time after $s$ in which his height stays less than $1$ away from $h$. But what does he do in this little time? His distance from the wall was $0$ at $s$, and at the end of it it is some number $d$, perhaps tiny, but more than $0$. The distance changes continuously, so like the water in the kettle it takes all values between $0$ and $d$. Among these are tops of hills and bottoms of valleys, infinitely many of them. So in this little time he was at the height $1$ and also at the height $-1$. These two are $2$ apart, and no height $h$ is less than $1$ away from both. There is no such walk.
+A path has no jumps. So there is a little time after $s$ in which his height stays less than $1$ away from $h$. But what does he do in this little time? His distance from the wall was $0$ at $s$, and at the end of it it is some number $d$, perhaps tiny, but more than $0$. The distance changes continuously, so like the water in the kettle it takes all values between $0$ and $d$. Among these are tops of hills and bottoms of valleys, infinitely many of them. So in this little time he was at the height $1$ and also at the height $-1$. But no height $h$ is less than $1$ away from both. If $h$ is $0$ or more, it is at least $1$ away from $-1$, and if $h$ is below $0$, it is more than $1$ away from $1$. There is no such walk.
 
-![Figure 6. The height of the King just after the moment s. A path would have to stay in the grey band for a while. The road goes out of each such band at once.](figs/06-en.svg)
+![Figure 6. The height of the King over the time, just after the moment s. A path would have to stay in the grey band for a while. The road goes out of each such band at once.](figs/06-en.svg)
 
-So the converse is false. **Path-connected gives connected, but connected does not give path-connected.** The road and the wall cannot be divided, and nobody gets from the one to the other. The bends are not to blame alone. If the engineer had let the hills become lower towards the wall, with the height $x\cdot\sin\frac1x$, there would still be infinitely many, but near the wall they would all be flat, and one could walk up to the wall at the height $0$.
+So the converse is false. **Path-connected gives connected, but connected does not give path-connected.** The road and the wall cannot be divided, and nobody gets from the one to the other. The number of the hills is not to blame alone. If the engineer had let the hills become lower towards the wall, with the height $x\cdot\sin\frac1x$, there would still be infinitely many, but near the wall they would all be low, and one could walk up to the wall at the height $0$. How does one pass infinitely many hills in a finite time? Go by the clock: when it still has the time $t$ to run, stand at the distance $t$. The hills become shorter and shorter, so each takes less time than the one before. The heights go to $0$, and there is no jump at the end.
 
 ## Two kinds of pieces
 
 If one asks for walks and not for cuts, one gets other pieces. All places that one can reach from $x$ by a path make up the **path component** of $x$. If you can go from $x$ to $y$ and from $y$ to $z$, you do one walk after the other, each at double speed, and are at $z$ by the clock's $1$. So the path components do not overlap, and they too divide the space.
 
-One more example is the fence with the missing pale from the islands, with a board nailed along the ground. The pales stand on the board, and at the end where the pale is missing only its upper nail $q$ is left. It is in one piece for the same reason as the wall, since the heads of the pales come into each room round $q$. But nobody walks to $q$. A walk that begins at $q$ stays for a while in a small room round it, and in this room are only $q$ and pieces of pales with air between them. The connected set that the walk covers there must be $q$ alone. So at no moment does the walk get away from $q$.
+The fence from the islands is another example, if one nails a board along the ground. The pales stand on the board, and of the missing pale only the upper nail $q$ is left. The heads of the pales come into each room round $q$, so all is in one piece. But a walk that begins at $q$ stays for a while in a small room round it, high above the board. The places that it covers in this while make a connected set, and in the last tale we saw that such a set cannot contain $q$ and a bit of a pale, since there is air round each pale. So it is $q$ alone, and the walk never gets away.
 
 ![Figure 7. The fence with a board. The nail q belongs to the same piece as the pales, and no path leads to it.](figs/07-en.svg)
 
@@ -121,7 +121,7 @@ What is it for? In order to show that something is in one piece, look for paths.
 |     "Comes near. That's not the same."
 :::
 
-On the sickle the old lady put on her shoes, met the goat half way, and gave it the day off. The engineer was sent to mend the harbour fence, and he put the missing pale back in its place. Now it looks like a comb with its teeth upwards, and one can walk from each place of it to each other. High up on that pale somebody was already living, and very small she was, and she was writing invitations for tea to all who live near her. Who lives near you, if you are a flea on a comb?
+On the sickle the old lady put on her shoes, met the goat half way, and gave it the day off. The engineer was sent to mend the harbour fence, and he put the missing pale back in its place. Now it looks like a comb with its teeth upwards, and one can walk from each place of it to each other. Half way up that pale somebody was already living, and very small she was, and she was writing invitations for tea to all who live near her. Who lives near you, if you are a flea on a comb?
 
 ## The mathematical secret
 
@@ -133,7 +133,7 @@ On the sickle the old lady put on her shoes, met the goat half way, and gave it 
 >
 > **Path components** are the classes of the relation "there is a path from $x$ to $y$". They are a partition of $X$. Each lies in one component, and they do not have to be closed.
 
-The letter $\gamma$ is read "gamma", and $\gamma(t)$ is the place at the time $t$. The set in the middle is the road with its wall. In English it is called the topologist's sine curve.
+The letter $\gamma$ is read "gamma", and $\gamma(t)$ is the place at the time $t$. The set in the middle is the road with its wall: the sign $\cup$ puts two sets together, and $\{0\}\times[-1,1]$ contains all pairs with the first number $0$ and the second from $-1$ to $1$. In English it is called the topologist's sine curve.
 
 ## Alice's notebook
 
@@ -157,6 +157,6 @@ The letter $\gamma$ is read "gamma", and $\gamma(t)$ is the place at the time $t
 
 ## History notes
 
-**A curve without any walk.** On our road one can at least walk about between the hills. In Warsaw somebody went further. Bronisław Knaster served as a stretcher-bearer in the war of 1920, came home with malaria, and in 1921 published a paper on connected sets together with Kazimierz Kuratowski. The two asked whether there is a connected thing of which not even the smallest part contains a proper piece of a path. Knaster built one, for his doctoral thesis of 1922, by hard and purely geometric methods. It is in one piece, and in it nobody can walk from any place to any other. So the distance between "cannot be cut" and "can be walked" is as large as it can be.
+**A curve without any walk.** On our road one can at least walk about between the hills. In Warsaw somebody went further. Bronisław Knaster served as a stretcher-bearer in the war of 1920, came home with malaria, and in 1921 published a paper on connected sets together with Kazimierz Kuratowski. The two asked whether there is a connected thing of which not even the smallest part contains a proper piece of a path. Knaster built one, for his doctoral thesis of 1922, by hard and purely geometric methods. It is in one piece, and in it nobody can walk from any place to any other. So a thing that cannot be cut may allow no walk at all, not even a short one.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Bronisław Knaster", MacTutor History of Mathematics Archive.*
