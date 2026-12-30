@@ -1,30 +1,30 @@
 """Pictures of tale 2.4: the dolls in one room, the box with eight compartments, a wire, squares, and a circle that is made straight."""
 from math import cos, pi, sin
 
-from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
 from sums import BOX, ROOMS, SHOWN, height, stamps
 
 TEXT = {
     'en': dict(stamps='COK', yes='yes', no='no', kitchen='all in the kitchen', landing='all on the landing', attic='all in the attic', start='start', end='arrival', empty='still empty', none='no stamp', rooms='a kitchen, b landing, c attic',
                rect='an open rectangle', interval='an open interval', wire='the closed wire', hole='0 is missing', low='on the line y = 0', x='x', y='y', from_='start', to='arrival', noroom='nothing below 0', fold='x goes to x · x',
                circle='the circle', strip='the strip', seam='the seam', straight='straighten', arc='an open arc', parts='two open pieces',
-               road=[('C: where from?', 'inverse images of open sets'), ('O: where to?', 'images of open sets'), ('K: where to?', 'images of closed sets'), ('All eight ways', 'two stamps do not give the third'), ('A bijection', 'then O and K are the same'), ('With C as well', 'it is a homeomorphism')],
+               road=[('C: where from?', 'inverse images'), ('O: where to?', 'images of open sets'), ('K: where to?', 'images of closed sets'), ('Is it a bijection?', 'one partner each'), ('All eight ways', 'two do not give the third'), ('O and K agree', 'both, or none'), ('With C as well', 'a homeomorphism')],
                titles=['The doll\'s house three times. The dolls of all rooms go to the kitchen, to the landing, and to the attic, with the stamps CO, C, and CK.',
                        'Eight compartments with the stamps and the maps abc, aab, ccc, bbb, an empty one, aba, cbc and bac.',
                        'An open rectangle is pressed to an open interval. The two branches of the wire are pressed to the line without the point 0.',
                        'The interval from minus 1 to 1 on one line, and its image from 0 to 1 on a second line, with 0 and without 1.',
                        'An open arc around the seam of the circle goes to a piece at the beginning and a piece at the end of the strip.',
-                       'Six boxes: C, O, K, all eight ways, a bijection, with C as well.']),
+                       'A chart. After the three questions C, O and K one asks: is it a bijection? If not, all eight ways occur. If so, O and K agree, and with C as well it is a homeomorphism.']),
     'vi': dict(stamps='LMĐ', yes='có', no='không', kitchen='tất cả vào bếp', landing='tất cả ra chiếu nghỉ', attic='tất cả lên gác mái', start='nơi đi', end='nơi đến', empty='còn trống', none='không có dấu', rooms='a bếp, b chiếu nghỉ, c gác mái',
                rect='một hình chữ nhật mở', interval='một khoảng mở', wire='sợi dây là tập đóng', hole='thiếu số 0', low='trên đường y = 0', x='x', y='y', from_='nơi đi', to='nơi đến', noroom='dưới 0 không có gì', fold='x đi đến x · x',
                circle='đường tròn', strip='dải đồng', seam='mối nối', straight='duỗi thẳng', arc='một cung mở', parts='hai mảnh mở',
-               road=[('L: từ đâu đến?', 'ảnh ngược của tập mở'), ('M: đi đến đâu?', 'ảnh của tập mở'), ('Đ: đi đến đâu?', 'ảnh của tập đóng'), ('Đủ tám cách', 'biết hai dấu chưa biết dấu ba'), ('Với song ánh', 'thì M và Đ là một'), ('Thêm dấu L', 'là phép đồng phôi')],
+               road=[('L: từ đâu đến?', 'ảnh ngược của tập mở'), ('M: đi đến đâu?', 'ảnh của tập mở'), ('Đ: đi đến đâu?', 'ảnh của tập đóng'), ('Có là song ánh?', 'mỗi điểm một bạn'), ('Đủ tám cách', 'hai dấu chưa rõ dấu ba'), ('M và Đ như nhau', 'cùng được, cùng trượt'), ('Thêm dấu L', 'là phép đồng phôi')],
                titles=['Nhà búp bê vẽ ba lần. Búp bê của mọi phòng vào bếp, ra chiếu nghỉ, hoặc lên gác mái, với các dấu LM, L và LĐ.',
                        'Tám ngăn với các con dấu và các ánh xạ abc, aab, ccc, bbb, một ngăn trống, aba, cbc và bac.',
                        'Một hình chữ nhật mở bị ép thành khoảng mở. Hai nhánh của sợi dây bị ép thành đường thẳng thiếu điểm 0.',
                        'Khoảng từ âm 1 đến 1 trên một đường, và ảnh từ 0 đến 1 trên đường thứ hai, có 0 và không có 1.',
                        'Một cung mở quanh mối nối của đường tròn đi đến một mảnh ở đầu và một mảnh ở cuối dải đồng.',
-                       'Sáu ô: L, M, Đ, đủ tám cách, với song ánh, thêm dấu L.']),
+                       'Sơ đồ. Sau ba câu hỏi L, M và Đ, ta hỏi có phải song ánh không. Nếu không thì đủ tám cách đều có. Nếu có thì M và Đ như nhau, và thêm dấu L thì là phép đồng phôi.']),
 }
 
 
@@ -108,11 +108,11 @@ def wire(t, num):
             for sign in (1, -1):
                 s.curve([p(sign * x / 20, sign * float(height(1)) * 20 / x) for x in range(5, 80)], BLUE, 3.5)
                 s.line(*p(sign * .13, 0), *p(sign * 3.9, 0), ORANGE, 7)
-                for x in (.5, 1, 2):
-                    s.arrow(*p(sign * x, sign * (1 / x - .15)), *p(sign * x, sign * .16), GREY, 1.6, head=6) if x < 2 else None
+                for x in (.32, .5, .75, 1.05, 1.5):
+                    s.arrow(*p(sign * x, sign * (1 / x - .12)), *p(sign * x, sign * .16), GREY, 1.8, head=6)
                 s.text(p(sign, 0)[0] + 2 * sign, p(0, 0)[1] + (24 if sign > 0 else -14), num(sign), size=14)
-            s.dot(*p(0, 0), '#fff', 5)
-            s.ring(*p(0, 0), 5, 5, INK, 2, '')
+            s.dot(*p(0, 0), '#fff', 8)
+            s.ring(*p(0, 0), 8, 8, INK, 2.5, '')
     s.text(172, 362, t['interval'], ORANGE, size=15)
     s.text(528, 362, t['hole'], ORANGE, size=15)
     return s
@@ -173,9 +173,30 @@ def straight(t, num):
     return s
 
 
+def chart(s, boxes, links, w=196, h=62):
+    """Boxes with a title and a short line at (x, y), and arrows between them. An arrow leaves on the side that looks at the other box."""
+    for x, y, fill, (title, line) in boxes:
+        s.rect(x, y, w, h, fill, INK, r=9)
+        s.text(x + w / 2, y + 26, title, bold=True)
+        s.text(x + w / 2, y + 47, line, size=14)
+    for i, j, words in links:
+        (x1, y1), (x2, y2) = boxes[i][:2], boxes[j][:2]
+        if y1 == y2:
+            right = x2 > x1
+            a, b = (x1 + w + 4, x2 - 4) if right else (x1 - 4, x2 + w + 4)
+            s.arrow(a, y1 + h / 2, b, y2 + h / 2, INK, 2)
+            s.text((a + b) / 2, y1 + h / 2 - 9, words, size=14, bold=True)
+        else:
+            a, b = (y1 + h + 4, y2 - 4) if y2 > y1 else (y1 - 4, y2 + h + 4)
+            s.arrow(x1 + w / 2, a, x2 + w / 2, b, INK, 2)
+            s.text((x1 + x2 + w) / 2 + 12, (a + b) / 2 + 5, words, at='start', size=14, bold=True)
+
+
 def road(t, num):
-    s = Sheet(700, 212)
-    s.road(t['road'], w=214)
+    s = Sheet(700, 312)
+    at = [(12, 14), (257, 14), (502, 14), (257, 126), (12, 126), (502, 126), (502, 238)]
+    chart(s, [(x, y, PALE if i in (4, 6) else SAND, words) for i, ((x, y), words) in enumerate(zip(at, t['road'], strict=True))],
+          [(0, 3, ''), (1, 3, ''), (2, 3, ''), (3, 4, t['no']), (3, 5, t['yes']), (5, 6, '')], w=186)
     return s
 
 

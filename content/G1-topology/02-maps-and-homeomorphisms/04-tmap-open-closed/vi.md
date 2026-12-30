@@ -3,7 +3,7 @@ title: Ba con dấu và tám ngăn hộp
 form: 2
 ---
 
-Bà Weyla có ba con dấu cao su và một chiếc hộp tám ngăn, và Oliver đem bữa tối của mình ra đánh cược vào chiếc hộp. Cậu cược rằng đến tối thì cả tám ngăn đều có thứ nằm trong. Cược như thế là gan lắm, vì tối nay có bánh mận. Giáo sư Abel cược ngược lại, vì ông cũng thích bánh mận.
+Bà Weyla có ba con dấu cao su và một chiếc hộp tám ngăn, và Oliver đem bữa tối của mình ra cược rằng đến tối sẽ không ngăn nào trống. Cược như thế là gan lắm, vì tối nay có bánh mận. Giáo sư Abel cược ngược lại, vì ông cũng thích bánh mận.
 
 Ba con dấu khắc ba chữ L, M và Đ, dùng để đóng lên các ánh xạ. Một ánh xạ có thể được cả ba dấu, được vài dấu, hoặc chẳng được dấu nào. Mỗi con dấu trả lời có hoặc không, vậy có $2\cdot2\cdot2=8$ cách được đóng dấu, và chiếc hộp có mỗi cách một ngăn.
 
@@ -21,21 +21,21 @@ Con dấu thứ ba làm như thế với các tập đóng. Nếu ảnh của m�
 | M, ánh xạ mở | một tập mở $U$ ở nơi đi | ảnh $f(U)$ | mở |
 | Đ, ánh xạ đóng | một tập đóng $F$ ở nơi đi | ảnh $f(F)$ | đóng |
 
-"Mở" và "đóng" đã là hai chữ vụng khi nói về tập, nay nói về ánh xạ cũng vụng nốt. Ánh xạ không mở thì chưa chắc đã đóng. Cũng có ánh xạ vừa mở vừa đóng, và thứ này cũng chưa hề quyết định làm một cánh cửa.
+"Mở" và "đóng" đã là hai chữ vụng khi nói về tập, nay nói về ánh xạ cũng vụng nốt. Ánh xạ không mở thì chưa chắc đã đóng, và cũng có ánh xạ vừa mở vừa đóng.
 
 ## Búp bê đổi chỗ ngủ
 
-Để bắt đầu, Alice đem ngôi nhà búp bê của truyện 2.1 ra. Nhà có bếp $a$, chiếu nghỉ $b$ và gác mái $c$, với các tập mở là $\varnothing$, $\{a\}$, $\{a,b\}$ và cả ngôi nhà. Các tập đóng là phần còn lại của từng tập ấy: cả ngôi nhà, $\{b,c\}$, $\{c\}$ và $\varnothing$. Mỗi phòng có một con búp bê, và một ánh xạ bảo mỗi con tối nay ngủ ở đâu. Ta viết ánh xạ thành một từ ba chữ cái: $aab$ nghĩa là búp bê của $a$ và của $b$ ngủ trong bếp, còn búp bê của $c$ ngủ ở chiếu nghỉ.
+Để bắt đầu, Alice đem ngôi nhà búp bê của truyện 2.1 ra. Nhà có bếp $a$, chiếu nghỉ $b$ và gác mái $c$, với các tập mở là $\varnothing$, $\{a\}$, $\{a,b\}$ và cả ngôi nhà. Các tập đóng là phần còn lại của từng tập ấy: cả ngôi nhà, $\{b,c\}$, $\{c\}$ và $\varnothing$. Mỗi phòng có một con búp bê, và một ánh xạ bảo mỗi con tối nay ngủ ở đâu. Ta viết ánh xạ thành một chuỗi ba chữ: $aab$ nghĩa là búp bê của $a$ và của $b$ ngủ trong bếp, còn búp bê của $c$ ngủ ở chiếu nghỉ.
 
-Trước hết, cho tất cả ngủ chung một phòng. Cả ba từ như thế đều là ánh xạ hằng, nên cả ba đều được dấu L. Nhưng hãy nhìn các ảnh. Nếu tất cả ngủ trong bếp thì từ ấy là $aaa$, và mọi ảnh khác rỗng đều là $\{a\}$. Tập này mở mà không đóng, vậy được L và M. Nếu tất cả ngủ trên gác mái thì mọi ảnh khác rỗng là $\{c\}$, đóng mà không mở: L và Đ. Còn nếu tất cả ngủ ở chiếu nghỉ thì ảnh là $\{b\}$, không mở cũng không đóng. Ánh xạ $bbb$ được một dấu L, thế là hết.
+Trước hết, cho tất cả ngủ chung một phòng. Đó là ba ánh xạ hằng, nên cả ba đều được dấu L. Nhưng hãy nhìn các ảnh. Nếu tất cả ngủ trong bếp thì chuỗi ấy là $aaa$. Tập rỗng có ảnh rỗng. Các tập $\{a\}$, $\{a,b\}$ và cả ngôi nhà đều có búp bê ở trong, mà con nào cũng vào bếp, nên cả ba lần ảnh đều là $\{a\}$. Tập này mở mà không đóng, và với các tập đóng ta cũng lại được $\{a\}$, vậy ánh xạ được L và M. Nếu tất cả ngủ trên gác mái thì mọi ảnh khác rỗng là $\{c\}$, đóng mà không mở: L và Đ. Còn nếu tất cả ngủ ở chiếu nghỉ thì ảnh là $\{b\}$, không mở cũng không đóng. Ánh xạ $bbb$ được một dấu L, thế là hết.
 
 ![Hình 1. Tất cả ngủ chung một phòng. Cả ba ánh xạ đều liên tục, còn hai con dấu kia thì tùy căn phòng.](figs/01-vi.svg)
 
 Trà chưa nguội mà ba ngăn đã có chủ. Ngôi nhà có $27$ ánh xạ như vậy, vì mỗi con trong ba con búp bê được chọn một trong ba chỗ ngủ. Hai bạn thử hết. Ánh xạ đồng nhất $abc$, ai ngủ nhà nấy, được cả ba dấu. Ánh xạ $aba$, trong đó búp bê gác mái xuống bếp ngủ, chỉ được dấu M: ảnh của $\{a\}$, $\{a,b\}$ và cả ngôi nhà là $\{a\}$, $\{a,b\}$ và $\{a,b\}$. Nhưng lúc này những ai ngủ trong bếp? Búp bê của $a$ và của $c$, mà $\{a,c\}$ thì không mở. Ở ánh xạ $cbc$ thì ngược lại, búp bê bếp lên gác mái ngủ, và ánh xạ này chỉ được dấu Đ. Mười lăm ánh xạ không được dấu nào. Con mèo Euclid giẫm qua hộp mực, nên được một dấu M vào tai trái.
 
-![Hình 2. Chiếc hộp. Mỗi ngăn vẽ một ánh xạ của nhà búp bê. Ngăn thứ năm còn trống.](figs/02-vi.svg)
+![Hình 2. Chiếc hộp. Mỗi ngăn vẽ một trong các ánh xạ thuộc ngăn ấy. Ngăn đầu hàng dưới còn trống.](figs/02-vi.svg)
 
-Cả 27 ánh xạ đã đóng dấu xong, bảy ngăn đã có đồ, còn một ngăn thì chưa. Đó là ngăn dành cho những ánh xạ vừa mở vừa đóng mà *không* liên tục. Giáo sư ân cần hỏi bánh hôm nay làm bằng loại mận nào.
+Cả 27 ánh xạ đã đóng dấu xong, bảy ngăn đã có đồ, còn một ngăn thì chưa. Đó là ngăn dành cho những ánh xạ vừa mở vừa đóng mà *không* liên tục. Ngôi nhà không lấp nổi ngăn này. Ảnh của cả ngôi nhà phải vừa mở vừa đóng, mà trong danh sách chỉ có tập rỗng và chính ngôi nhà là như vậy. Thế thì phòng nào cũng có một con búp bê. Khi ấy tập mở $\{a\}$ đi đến một tập mở có một phòng, tập $\{a,b\}$ đi đến một tập mở có hai phòng, và rốt cuộc ai ngủ nhà nấy. Nhưng đó là $abc$, một ánh xạ liên tục. Giáo sư ân cần hỏi bánh hôm nay làm bằng loại mận nào.
 
 ## Vì sao ảnh khó bảo hơn
 
@@ -45,13 +45,13 @@ Có một điều mà ảnh vẫn giữ. Gộp nhiều tập lại rồi mới c
 
 ## Sợi dây chẳng bao giờ tới nơi
 
-Alice vẽ lên tường hai đường thẳng cắt nhau và ghi số trên cả hai. Bà Weyla lấy một sợi dây thép, uốn sao cho tại mỗi vị trí $x$ dây có độ cao $y=\frac1x$. Nói cách khác, $x\cdot y=1$. Với các vị trí ở bên trái $0$, dây chạy phía dưới đường ngang theo đúng cách ấy. Bây giờ cho mọi điểm trên tường đi thẳng lên hoặc thẳng xuống đường ngang. Ánh xạ này gọi là một **phép chiếu**. Phép chiếu quên độ cao đi, $p(x;y)=x$, và liên tục.
+Alice vẽ lên tường hai đường thẳng cắt nhau và ghi số trên cả hai. Bà Weyla lấy một sợi dây thép, uốn sao cho tại mỗi vị trí $x$ dây có độ cao $y=\frac1x$. Nói cách khác, $x\cdot y=1$. Với các vị trí ở bên trái $0$, dây chạy phía dưới đường ngang theo đúng cách ấy. Bây giờ cho mọi điểm trên tường đi thẳng lên hoặc thẳng xuống đường ngang. Ánh xạ này gọi là một **phép chiếu**. Phép chiếu $p(x;y)=x$ bỏ độ cao đi, chỉ giữ lại vị trí. Ánh xạ này liên tục.
 
 Phép chiếu có mở không? Một hình chữ nhật mở nho nhỏ trên tường đi đến một khoảng mở trên đường ngang, mà mọi tập mở trên tường đều do những hình chữ nhật như vậy gộp thành. Vậy phép chiếu được dấu M.
 
 ![Hình 3. Bên trái, một hình chữ nhật mở đi đến một khoảng mở. Bên phải, sợi dây là tập đóng mà đi đến cả đường thẳng thiếu số 0.](figs/03-vi.svg)
 
-Còn đóng thì sao? Sợi dây là một tập đóng. Ai không đứng trên dây thì quanh mình cũng có một chút chỗ không có dây. Ảnh của sợi dây gồm mọi vị trí mà phía trên hoặc phía dưới có dây.
+Còn đóng thì sao? Sợi dây là một tập đóng. Ai không đứng trên dây thì quanh mình cũng có một khoảng nhỏ không có dây. Ảnh của sợi dây gồm mọi vị trí mà phía trên hoặc phía dưới có dây.
 
 | Vị trí $x$ | 1 | 1/2 | 1/10 | 1/100 | 0 |
 |---|---:|---:|---:|---:|---|
@@ -73,25 +73,25 @@ Gần $0$ bao nhiêu tùy ý vẫn có dây. Đúng tại $0$ thì không. Ảnh
 | Chỗ tôi leo cao nhất.
 :::
 
-## Bình phương và khung nhỏ
+## Gập đôi đường thẳng
 
-Ánh xạ $f(x)=x^2$ từ đường thẳng đến đường thẳng gập đôi đường thẳng lại tại $0$. Ánh xạ này liên tục. Khoảng mở từ $-1$ đến $1$ đi đến mọi số từ $0$ đến $1$, *có* $0$ và không có $1$. Dưới $0$ thì hết chỗ, vì không có bình phương nào là số âm, nên ảnh không mở. Không được dấu M.
+Ánh xạ $f(x)=x^2$ gập đôi đường thẳng tại $0$. Ánh xạ này liên tục. Khoảng mở từ $-1$ đến $1$ đi đến mọi số từ $0$ đến $1$, *có* $0$ và không có $1$. Sát dưới $0$ ảnh không có điểm nào, vì không có bình phương nào là số âm, nên ảnh không mở. Không được dấu M.
 
 ![Hình 4. Khoảng từ −1 đến 1 không có đầu mút. Ảnh của khoảng ấy lại có một đầu mút là 0, chỗ đường thẳng bị gập.](figs/04-vi.svg)
 
-Nhưng ánh xạ này đóng, và công sức hôm qua giờ được đền. Trên nửa bên phải, kể từ $0$, phép bình phương là một phép đồng phôi từ nửa ấy đến chính nửa ấy, với đường về là căn bậc hai. Phép đồng phôi đưa tập đóng đến tập đóng. Nửa bên trái cũng vậy. Thế thì cứ cắt một tập đóng tại $0$, cho cả hai phần đi, rồi gộp hai ảnh lại: hai tập đóng, gộp lại vẫn đóng. Ánh xạ này được L và Đ.
+Nhưng ánh xạ này đóng, và hôm qua ta không mất công vô ích. Trên nửa bên phải, kể từ $0$, phép bình phương là một phép đồng phôi từ nửa ấy đến chính nửa ấy, với đường về là căn bậc hai. Phép đồng phôi đưa tập đóng đến tập đóng. Tập đã đóng trong nửa đường thẳng thì cũng đóng trong cả đường thẳng, vì phần còn lại chỉ có thêm các vị trí ở bên trái $0$ và vẫn mở. Nửa bên trái cũng vậy. Thế thì cứ cắt một tập đóng tại $0$, cho cả hai phần đi, rồi gộp hai ảnh lại: hai tập đóng, gộp lại vẫn đóng. Ánh xạ này được L và Đ.
 
-Alice tìm được một ánh xạ còn đơn giản hơn mà cũng được đúng hai dấu ấy. Cô lấy đoạn $[0;1]$ của đường thẳng, có cả hai đầu mút, rồi chỉ đặt trả đoạn ấy về chỗ cũ trên đường thẳng. Xét trong chính mình thì cả đoạn là mở, xét trong đường thẳng thì không. Nếu lấy $(0;1)$, thiếu cả hai đầu mút, thì được L và M, không được Đ.
+Alice tìm được một ánh xạ còn đơn giản hơn mà cũng được đúng hai dấu ấy. Cô lấy đoạn $[0;1]$ của đường thẳng, có cả hai đầu mút, rồi cho mỗi điểm của đoạn đi đến chính điểm ấy trên đường thẳng. Ở truyện 2.2, một tập là mở trong một phần nếu có một tập mở của toàn thể cắt phần ấy đúng ở đó. Vậy coi riêng đoạn ấy là một không gian thì cả đoạn mở, còn trong đường thẳng thì không. Nếu lấy $(0;1)$, thiếu cả hai đầu mút, thì được L và M, không được Đ.
 
 ## Ngăn thứ tám
 
 Đã bảy giờ kém mười lăm. Bánh mận đã dọn lên bàn. Oliver buồn bã nhìn dải đồng mà hôm qua bà Weyla uốn thành đường tròn, giờ lại nằm thẳng đuột. Rồi cậu nhìn lại lần nữa.
 
-Ánh xạ $w$ đã uốn dải $[0;1)$ thành đường tròn, và đó là một song ánh: mỗi điểm có đúng một bạn. Ứng viên của Oliver là đường về $w^{-1}$, ánh xạ duỗi thẳng đường tròn ra. Ta đã biết ánh xạ này *không* liên tục, vì bị rách ở mối nối. Vậy một tập mở của đường tròn được đưa đến đâu? Đến những điểm của dải đồng mà $w$ đưa vào tập ấy. Đó chính là ảnh ngược qua $w$, mà $w$ thì liên tục. Vậy tập đến được là mở. Với các tập đóng cũng thế.
+Ánh xạ $w$ đã uốn dải $[0;1)$ thành đường tròn, và đó là một song ánh: mỗi điểm có đúng một bạn. Ứng viên của Oliver là đường về $w^{-1}$, ánh xạ duỗi thẳng đường tròn ra. Ta đã biết ánh xạ này *không* liên tục, vì bị rách ở mối nối. Vậy một tập mở của đường tròn được đưa đến đâu? Cậu lấy một cung quanh mối nối, từ $\frac78$ qua mối nối đến $\frac18$, không kể hai đầu, rồi duỗi ra. Một mảnh nằm ở cuối dải, giữa $\frac78$ và $1$. Mảnh kia nằm ở đầu dải, từ $0$ đến $\frac18$, có cả $0$. Cả hai đều mở trong dải đồng. Đây không phải chuyện tình cờ. Cung ấy đi đến đúng những điểm của dải mà $w$ uốn vào cung. Vậy ảnh của cung qua $w^{-1}$ chính là ảnh ngược của cung qua $w$. Mà $w$ liên tục, nên ảnh ngược của mỗi tập mở là mở, của mỗi tập đóng là đóng.
 
 ![Hình 5. Một cung mở quanh mối nối rời thành hai mảnh, và cả hai đều mở trong dải đồng. Mảnh đầu có số 0, và trước 0 thì không có dải.](figs/05-vi.svg)
 
-Mở, đóng, và không liên tục: ngăn thứ tám đã có chủ, và Oliver ăn hai miếng bánh. Đây là lần đầu tiên trong đời cậu thắng cược, nên gặp ai cậu cũng giảng lý do: với một song ánh thì bao giờ cũng có hai cách nhìn một sự việc. Ảnh qua lượt đi chính là ảnh ngược qua lượt về. Vì vậy, nếu $f$ là một song ánh liên tục thì đòi dấu M, đòi dấu Đ hay đòi lượt về liên tục cũng là một. Hóa ra câu hỏi của Alice là một câu hỏi hay: ở phép đồng phôi, các tập mở phải khớp theo cả hai hướng. Phép thử gồm hai con dấu, L và M.
+Mở, đóng, và không liên tục: ngăn thứ tám đã có chủ, và Oliver ăn hai miếng bánh. Đây là lần đầu tiên trong đời cậu thắng cược, nên gặp ai cậu cũng giảng lý do: với một song ánh thì bao giờ cũng có hai cách nhìn một sự việc. Ảnh qua lượt đi chính là ảnh ngược qua lượt về. Vì vậy, nếu $f$ là một song ánh liên tục thì đòi dấu M, đòi dấu Đ hay đòi lượt về liên tục cũng là một. Hóa ra câu hỏi của Alice là một câu hỏi hay: ở phép đồng phôi, các tập mở phải khớp theo cả hai hướng. Phép thử là một song ánh có hai con dấu, L và M. Chớ quên hai chữ song ánh: phép chiếu cũng có đủ hai dấu ấy mà không phải là phép đồng phôi.
 
 | Ánh xạ | L | M | Đ |
 |---|:-:|:-:|:-:|
@@ -108,18 +108,18 @@ Mở, đóng, và không liên tục: ngăn thứ tám đã có chủ, và Olive
 ::: {.verse}
 **Chiếc hộp**
 
-| Một con hỏi khách đâu ra,
-|     Hai con hỏi khách vào nhà nằm đâu.
+| Dấu đầu hỏi khách từ đâu,
+|     Hai con dấu nữa hỏi câu: về đâu?
 | Biết hai dấu, chớ gật đầu:
-|     Dấu ba chưa chắc nhìn nhau mà tường.
+|     Dấu ba có được không, đâu dễ lường.
 |
 | Chỉ khi mỗi khách một giường,
-|     Giường nào cũng khách, hai đường thành đôi:
-| Dấu M vừa đóng xong xuôi,
-|     Dấu Đ lập tức lên ngồi kế bên.
+|     Giường nào cũng khách, chẳng nhường cho ai:
+| Dấu M đã đóng, chẳng sai,
+|     Dấu Đ lập tức sánh vai kề bên.
 :::
 
-Mọi người còn đang ngồi ăn thì một lá thư được đẩy qua khe cửa. Thư ẩm và có mùi biển. Người viết đọc báo thấy nói nhà này nhận thử ánh xạ, nên xin giúp đỡ. Trên đảo của ông, ông viết, ánh xạ thì chẳng thiếu. Nhưng muốn đóng dấu phải có tập mở, mà thứ ấy ông không có. Có ánh xạ rồi mà chưa ai viết ra bản danh sách, thì phải làm sao?
+Mọi người còn đang ngồi ăn thì một lá thư được đẩy qua khe cửa. Thư ẩm và có mùi biển. Người viết đọc báo thấy nói ở nhà này, ai đưa ánh xạ nào đến cũng được thử giúp, nên có lời nhờ. Trên đảo của ông, ông viết, ánh xạ thì chẳng thiếu. Nhưng muốn đóng dấu phải có tập mở, mà thứ ấy ông không có. Có ánh xạ rồi mà chưa ai viết ra bản danh sách, thì phải làm sao?
 
 ## Bí mật toán học
 
@@ -141,7 +141,7 @@ Cách đọc các ký hiệu: $f(U)$ là tập mọi điểm $f(x)$ với $x$ th
 
 | Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
-| Ánh xạ mở | Tô ở nơi đi, nhìn ở nơi đến | Mang chút chỗ trống sang bên kia |
+| Ánh xạ mở | Tô ở nơi đi, nhìn ở nơi đến | Mang khoảng trống quanh mỗi điểm sang bên kia |
 | Ánh xạ đóng | Cũng vậy, với các tập đóng | Xem có đánh rơi mép nào không |
 | Ảnh khó bảo hơn | Cả ba con búp bê ngủ trong bếp | Hiểu vì sao M và Đ là hai con dấu |
 | Mở mà không đóng | Sợi dây không bao giờ tới 0 | Cẩn thận với phép chiếu |
@@ -160,6 +160,6 @@ Cách đọc các ký hiệu: $f(U)$ là tập mọi điểm $f(x)$ với $x$ th
 
 ## Ghi chú lịch sử
 
-**"Xin lưu ý."** Trong cuốn sách năm 1914, Felix Hausdorff giải thích ánh xạ liên tục bằng tập mở và bằng tập đóng. Ngay sau đó ông dặn người đọc: điều kiện này *không* nói rằng một tập đóng ở nơi đi phải có ảnh đóng ở nơi đến, mà nói ngược lại. Vậy là từ hơn một trăm năm trước, người ta đã lẫn con dấu L với con dấu Đ, hoặc Hausdorff lo rằng người ta sẽ lẫn. Lời dặn của ông là bản tóm tắt gọn nhất cho truyện này: trước hết hãy hỏi mình đang nhìn theo hướng nào.
+**"Xin lưu ý."** Trong cuốn sách năm 1914, Felix Hausdorff giải thích ánh xạ liên tục bằng tập mở và bằng tập đóng. Ngay sau đó ông dặn người đọc: điều kiện này *không* nói rằng một tập đóng ở nơi đi phải có ảnh đóng ở nơi đến, mà nói ngược lại. Nói bằng lời của truyện này: con dấu L không phải là con dấu Đ. Trước hết hãy hỏi mình đang nhìn theo hướng nào.
 
 *Nguồn: F. Hausdorff, Grundzüge der Mengenlehre, Veit, Leipzig 1914, tr. 361.*

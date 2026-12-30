@@ -9,15 +9,15 @@ They took the morning boat. Oliver was sick on the way, but by the time they lan
 
 ## Oliver's fourteen fences
 
-The houses are called $p$, $q$, $r$ and $s$. With four points one can form $16$ sets, and Oliver simply declared all of them open. Then every map from the island to anywhere is continuous, for whatever inverse image one asks for, it is on the list. An open set is marked on the island by a fence. The empty set needs no fence, and round the whole island there is the sea, so $14$ fences remained. By noon they stood, and nobody could visit anybody any more. The keeper's sister, who lived in $s$, handed her soup out over the fence.
+The houses are called $p$, $q$, $r$ and $s$, and for our list the island has only these four points. Whoever is on it is in one of the houses, and if he goes on, he is in the next. What lies between them does not count. With four points one can form $16$ sets, and Oliver simply declared all of them open. Then every map from the island to anywhere is continuous, for whatever inverse image one asks for, it is on the list. An open set is marked on the island by a fence. The empty set needs no fence, and round the whole island there is the sea, so $14$ fences remained. By noon they stood, and nobody could visit anybody any more. The keeper's sister, who lived in $s$, handed her soup out over the fence.
 
-It is a fair answer, then, but a dear one, and it would have been the same for any island whatever. It says nothing about *this* one. Weyla asked what there was here that a list ought to respect. The keeper pointed up at his two lamps.
+The answer was right, but dear, and any other island would have got the same. Weyla asked what there was here that a list ought to respect. The keeper pointed up at his two lamps.
 
 ## What the lamps demand
 
-The red light is seen from $p$ and $q$, the blue one from $q$ and $r$. From $s$ one sees neither. So each lamp is a map from the houses to a small space with two points, *seen* and *unseen*. Only the first of them is open by itself. For whoever sees a light goes on seeing it if he moves a very little. But whoever does not see it may stand exactly at the edge, and the smallest step may bring it into view.
+The red light is seen from $p$ and $q$, the blue one from $q$ and $r$. From $s$ one sees neither. So each lamp is a map from the houses to a small space with two points, *seen* and *unseen*. Which sets are open in this small space? The keeper knew it from his evenings in the meadow. Whoever sees a light there still sees it one very small step further on. But whoever does not see it may stand exactly at the edge, and the smallest step may bring it into view. So of the two points only *seen* shall be open by itself, and *unseen* not.
 
-![Figure 1. The island. A light that is seen is still seen a very small step further on, so its region is drawn with a dashed edge.](figs/01-en.svg)
+![Figure 1. The island with its meadow. A light that is seen is still seen a very small step further on, so its region is drawn with a dashed edge. On our list only the four houses count.](figs/01-en.svg)
 
 If the red lamp is to be a continuous map, then the inverse image of *seen* must be open. This is $\{p,q\}$. In the same way the blue lamp demands $\{q,r\}$. The lamps ask for no more. But a list of open sets has rules of its own: with two sets it contains their common part and their union, and the empty set and the whole are always on it. The common part is $\{q\}$, and the union $\{p,q,r\}$.
 
@@ -28,11 +28,11 @@ If the red lamp is to be a continuous map, then the inverse image of *seen* must
 | $\{p,q,r\}$ | the two together |
 | $\varnothing$ and the whole island | on every list |
 
-Now it is finished: whichever two of these six sets one takes, their common part and their union are among the six again. Every list for which both lamps are continuous must contain these six. There are $25$ such lists, and Oliver's is the longest of them. The shortest is this one. It is called the **initial topology** of the two maps, and one says that it is the *coarsest*. Coarse means few open sets, and *fine* means many. The two sets which the lamps demanded are a subbasis, for the rest is made out of them.
+Now it is finished: whichever two of these six sets one takes, their common part and their union are among the six again. Every list for which both lamps are continuous must contain these six. Ten sets are left, and one may add some of them or none, which makes $2^{10}=1024$ attempts. A computer has tried them all, and $25$ of them obey the rules. Oliver's list is the longest of the $25$, and the shortest is this one. It is called the **initial topology** of the two maps, and one says that it is the *coarsest*. Coarse means few open sets, and *fine* means many. The two sets which the lamps demanded are a subbasis, for the rest is made out of them.
 
 ![Figure 2. Left the six open sets of the short list. Right all sixteen of the long one. A painted square is a house that belongs to the set.](figs/02-en.svg)
 
-Ten fences were taken down again. Four were left, and the sister in $s$ had none of her own. That is as it should be. By the lamps one can tell $p$, $q$ and $r$ from one another, but whatever open set contains $s$ is the whole island. A house that sees nothing has no right to be a point apart.
+Ten fences were taken down again. Four were left, and the sister in $s$ had none of her own. That is as it should be. By the lamps one can tell $p$, $q$ and $r$ from one another, but whatever open set contains $s$ is the whole island. From $s$ one sees nothing, and so the list has nothing to say about it.
 
 ::: {.verse}
 **The Keeper's Song**
@@ -50,7 +50,7 @@ Ten fences were taken down again. Four were left, and the sister in $s$ had none
 
 ## The visitor with two postcards
 
-Why go to such trouble for a *short* list? In the afternoon a visitor walked from $p$ over $q$ to $r$. He started at noon and arrived at three. A walk is a map $g$ from the time to the island. Was it continuous? One would have to test all six sets of the list. But the visitor said that he had sent two postcards on the way, one about the red light and one about the blue.
+Why go to such trouble for a *short* list? In the afternoon, when the fences were down, a visitor walked from $p$ over $q$ to $r$. He started at noon and arrived at three. A walk is a map $g$ from the time to the island. Was it continuous? One would have to test all six sets of the list. But the visitor said that he had sent two postcards on the way, one about the red light and one about the blue.
 
 - "Red seen from noon until just before two."
 - "Blue seen from just after one until three."
@@ -59,17 +59,17 @@ Both times are open pieces of the time from noon to three. At the ends nothing i
 
 ![Figure 3. Two walks. The calm visitor has two postcards with open times. The hasty one has seen both lights at one o'clock and at two o'clock sharp.](figs/03-en.svg)
 
-The second visitor was in a hurry. She was still in $q$ at two o'clock sharp and left it at the same moment. On her postcard stood "Red seen from noon until two, *and* at two". This piece is not open, for after two she no longer saw it. Hers was a torn walk, and one postcard is enough to show it.
+The second visitor was in a hurry. She was still in $q$ at two o'clock sharp and left it at the same moment. On her red postcard stood "Seen from noon until two, *and* at two". This piece is not open, for right after two she no longer saw it. With the blue light it was the same at one o'clock. Hers was a torn walk, and one of the two postcards would have been enough to show it.
 
-So this is the rule, and it holds for every initial topology: *a map into the space is continuous exactly when each of its postcards is continuous*. The reason fits on a postcard too. What $g$ brings into $f^{-1}(V)$ is the same as what $f\circ g$ brings into $V$.
+So this is the rule, and it holds for every initial topology: *a map into the space is continuous exactly when each of its postcards is continuous*. The reason fits on a postcard too. Let $f$ be one of the lamps, so that $f\circ g$ is the postcard about it, and let $V$ be the set $\{\textit{seen}\}$. Then $f^{-1}(V)$ is the set of houses from which one sees the lamp. The walk $g$ is in one of these houses exactly when the postcard says *seen*.
 
-And Oliver's list? In it $\{p\}$ is open too. The calm visitor was in $p$ from noon until one, and at one as well. This is not open, and even this walk would have been torn. A list with more sets makes it easier to leave the space continuously, and harder to enter it. The short list lets in every guest whom the lamps let in.
+And Oliver's list? In it $\{p\}$ is open too. The calm visitor was in $p$ from noon until one, and at one as well. This is not open, and even this walk would have been torn. On the other hand, one could put up any third lamp one likes, even one that is seen from $s$ alone, and with Oliver's list it would be continuous. The more sets a list has, the easier it is for maps out of the space, and the harder for maps into it. So the fences really did keep the visitors away.
 
 ## A board from a road
 
-The keeper had a second wish. In the evenings he played a game on a board with three fields: $L$ for the coast road left of the bridge, $M$ for the bridge, $R$ for the road right of it. Think of the road as the line of all numbers. The bridge is so narrow that it is only the place $0$. The road is thus rolled up into three points. Which sets of fields shall be open?
+The keeper had a second wish. In the evenings he and his sister played a game of their own, in which one moves a counter along the coast road and tries to get over the bridge first. The board has three fields: $L$ for the road left of the bridge, $M$ for the bridge, $R$ for the road right of it. Think of the road as the line of all numbers. The bridge is so narrow that it is only the place $0$. The road is thus rolled up into three points. Which sets of fields shall be open?
 
-This time the given map does not go out of the new space but *into* it, from the road to the board. Call it $k$. And now everything is reversed. Oliver, who had learned his lesson, proposed the shortest list, with $\varnothing$ and the whole board. With it $k$ is certainly continuous, and again this is an answer that says nothing. Here one must ask for the *longest* list that $k$ can bear. That is easily found. For each set of fields one looks at the road and asks whether the places that lead there form an open set.
+This time the given map does not go out of the new space but *into* it, from the road to the board. Call it $k$. Oliver, who had learned his lesson, proposed the shortest list, with $\varnothing$ and the whole board. With it $k$ is certainly continuous, and again this is an answer that says nothing. Here one must ask for the *longest* list that $k$ can bear. That is easily found. For each set of fields one looks at the road and asks whether the places that lead there form an open set.
 
 | Set of fields | Places on the road | Open? |
 |---|---|:-:|
@@ -84,27 +84,29 @@ With $\varnothing$ and the whole board there are five open sets. That these obey
 
 ![Figure 4. The road is rolled up into three fields. The bridge has no open set of its own, for its place on the road has no room.](figs/04-en.svg)
 
-The field $M$ is a strange one. Whichever open set contains it contains everything. It lies next to $L$ and next to $R$, although nobody has drawn a line there. The road has told the board who is whose neighbour.
+The field $M$ is a strange one. Whichever open set contains it contains everything. So it lies next to $L$ and next to $R$, just as the bridge does on the road.
 
-This list too has a test, for maps that go *out* of the board. The keeper wanted to hang a bell over some fields: whoever stands there hears it. For *heard* the same holds as for *seen*. If the bell is heard on $L$ only, then on the road it is heard at all $x<0$, which is an open set, and all is well. If it is heard on $M$ only, then on the road it is heard at $0$ and at no place beside it. This map is torn on the road, and so it is on the board. *A map out of the space is continuous exactly when it is continuous on each road that leads in.*
+This list too has a test, for maps that go *out* of the board. In the game a bell was to ring as long as the counter stood on certain fields, and the keeper had not yet decided on which. For *heard* the same holds as for *seen*. If the bell is heard on $L$ only, then on the road it is heard at all $x<0$, which is an open set, and all is well. If it is heard on $M$ only, then on the road it is heard at $0$ and at no place beside it. This map is torn on the road, and so it is on the board. *A map out of the space is continuous exactly when it is continuous on each road that leads in.*
 
 ## Two architects in one person
 
 ::: {.verse}
 **Few and Many**
 
-| When roads lead out, keep the list small:
-| Put down what they demand, that's all.
-| When roads lead in, then write and write,
-| Till one more line would spoil it quite.
+| Where roads lead out, the list is small:
+| Write down what they demand, that's all.
+| Where roads lead in, the list grows long,
+| Until one more would make it wrong.
 |
-| A list of all, a list of none,
-| Is quickly made and quickly done.
-| But if it knows no road, no light,
-| It tells you nothing, day or night.
+| To write down all, or next to none,
+| Is quickly thought and quickly done.
+| But lists that ask no road, no light
+| Fit any isle, and none quite right.
 :::
 
-Weyla drew both plans side by side on one sheet, for an architect may begin with the windows or with the roads. Alice noticed that she had seen both building plans before. In tale 2.2 a part $A$ of a space got a list by cutting, $U\cap A$. This is an initial topology: the only map given is the one that puts the part back in its place, and what it demands is just these sets. The wall of tale 2.4, with its open rectangles, is of the same kind. There two maps are given, the projection to the horizontal and the one to the vertical line, and each demands strips. The common part of an upright strip and a level strip is a rectangle. And whoever glues the ends of a strip together to make a ring has a map *into* the new thing, and takes the final topology.
+Weyla drew both plans side by side on one sheet, for an architect may begin with the windows or with the roads. Alice noticed that she had seen both building plans before. In tale 2.2 a part $A$ of a space got a list by cutting, $U\cap A$. This is an initial topology: the only map given is the one that sends each point of the part to the same point of the space, and what it demands is just these sets. The wall of tale 2.4 is of the same kind, with two projections as its lamps.
+
+The other plan is for gluing. Take a paper strip from $0$ to $1$, with both ends, and glue the ends together to make a ring. The strip is the road and leads into the ring, and the places $0$ and $1$ become one point, the seam. Is the piece of the ring from the seam to $\frac14$ open, with the seam and without $\frac14$? Ask the strip. There this piece consists of the places from $0$ up to $\frac14$ and of the place $1$ as well, which stands there all alone and has no room on its left. So the piece is not open. But if one adds what lies between $\frac78$ and $1$, all is well. The final topology says what we found at the seam in tale 2.3: whoever sits there needs room on both sides.
 
 | | Initial topology | Final topology |
 |---|---|---|
@@ -112,7 +114,7 @@ Weyla drew both plans side by side on one sheet, for an architect may begin with
 | Too easy an answer | all sets are open | only $\varnothing$ and the whole |
 | One takes | the coarsest list that will do | the finest list that will do |
 | One tests with it | maps into the space | maps out of the space |
-| Example | parts, the wall from two lines | gluing and rolling up |
+| Example | a part of a space, the wall | the ring from a strip, the board |
 
 ![Figure 5. On the left the lamps lead out, and a visitor arrives. On the right the roads lead in, and a map leaves.](figs/05-en.svg)
 
@@ -161,7 +163,7 @@ How to read the signs: the small $i$ counts the given maps, and there may be inf
 
 ## History notes
 
-**Enormous open sets.** How should one choose the open sets of a product of infinitely many spaces? By 1926 Andrey Tikhonov, who was still a student, had found the answer, and it is the initial topology of all the projections. His teacher Pavel Aleksandrov later recalled with what mistrust he had met this proposal. The open sets seemed to him far too large: each of them restricts only finitely many of the infinitely many coordinates. Could such a list catch anything of the product at all? It turned out to be just the right one. The lamps demand no more, and with the short list one can test maps into the product on their coordinates.
+**Enormous open sets.** How should one choose the open sets of a product of infinitely many spaces? A point of such a product is a list with one coordinate from each space, just as a point of the wall is a list of two numbers, and a projection keeps one coordinate and forgets the others. By 1926 Andrey Tikhonov, who was still a student, had found the answer, and it is the initial topology of all the projections. His teacher Pavel Aleksandrov later recalled with what mistrust he had met this proposal. The open sets seemed to him far too large: each of them restricts only finitely many of the infinitely many coordinates. Could such a list catch anything of the product at all? It turned out to be just the right one. The lamps demand no more, and with the short list one can test maps into the product on their coordinates.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Andrei Nikolaevich Tikhonov", MacTutor.*
 

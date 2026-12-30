@@ -3,7 +3,7 @@ title: Three Stamps and Eight Compartments
 form: 2
 ---
 
-Weyla had three rubber stamps and a box with eight compartments, and Oliver bet his supper on the box. He bet that by evening something would lie in every one of the eight. It was a bold bet, for there was plum tart that night. The professor bet against him, since he too was fond of plum tart.
+Weyla had three rubber stamps and a box with eight compartments, and Oliver bet his supper that by evening no compartment would be empty. That was bold, for there was plum tart that night. The professor bet against him, since he too was fond of plum tart.
 
 The stamps bore the letters C, O and K, and they were meant for maps. A map may get all three, or some, or none at all. Each stamp says yes or no, so there are $2\cdot2\cdot2=8$ ways to be stamped, and for each way the box had a compartment.
 
@@ -13,7 +13,7 @@ The first stamp we know. **C** stands for *continuous*: every open set at the pl
 
 The second stamp answers the question that Alice had taken to bed. It looks the other way. One paints an open set at the *start*, and looks at its **image**, that is, at all the points where the painted points arrive. If the image of every open set is open, the map is an **open map** and gets an **O**.
 
-The third stamp does the same with closed sets. If the image of every closed set is closed, the map is a **closed map** and gets a **K**, because the box had come from a place where they write "closed" that way. (Closed means that the rest is open, as ever.)
+The third stamp does the same with closed sets. If the image of every closed set is closed, the map is a **closed map** and gets a **K**. (The C was taken, and at the beginning of "closed" one hears a K. Closed means that the rest is open, as ever.)
 
 | Stamp | One chooses | One looks at | It has to be |
 |---|---|---|---|
@@ -21,21 +21,21 @@ The third stamp does the same with closed sets. If the image of every closed set
 | O, open map | an open set $U$ at the start | the image $f(U)$ | open |
 | K, closed map | a closed set $F$ at the start | the image $f(F)$ | closed |
 
-"Open" and "closed" are ill-chosen words for maps, as they already were for sets. A map that is not open need not be closed. A map can be both, and this one has not made up its mind to be a door either.
+"Open" and "closed" are ill-chosen words for maps, as they already were for sets. A map that is not open need not be closed, and a map can be both.
 
 ## The dolls move about
 
-For a beginning Alice fetched the doll's house of tale 2.1. It has a kitchen $a$, a landing $b$ and an attic $c$, and its open sets are $\varnothing$, $\{a\}$, $\{a,b\}$ and the whole house. The closed sets are what remains in each case: the whole house, $\{b,c\}$, $\{c\}$ and $\varnothing$. In each room there lives a doll, and a map tells each doll where to sleep tonight. We write it as a word of three letters: $aab$ means that the dolls of $a$ and $b$ sleep in the kitchen and the doll of $c$ on the landing.
+For a beginning Alice fetched the doll's house of tale 2.1. It has a kitchen $a$, a landing $b$ and an attic $c$, and its open sets are $\varnothing$, $\{a\}$, $\{a,b\}$ and the whole house. The closed sets are what remains in each case: the whole house, $\{b,c\}$, $\{c\}$ and $\varnothing$. In each room there lives a doll, and a map tells each doll where to sleep tonight. We write it as a row of three letters: $aab$ means that the dolls of $a$ and $b$ sleep in the kitchen and the doll of $c$ on the landing.
 
-First everybody may sleep in one room. All three words are constant maps, and so all three get a C. But look at the images. If all sleep in the kitchen, the word is $aaa$, and each image that is not empty is $\{a\}$. This is open and not closed, so the stamps are C and O. If all sleep in the attic, each image is $\{c\}$, closed and not open: C and K. And if all sleep on the landing, the image is $\{b\}$, which is neither. The map $bbb$ gets a C and nothing else.
+First everybody may sleep in one room. These are three constant maps, and so all three get a C. But look at the images. If all sleep in the kitchen, the row is $aaa$. The empty set has an empty image. The sets $\{a\}$, $\{a,b\}$ and the whole house have dolls in them, and all these dolls go to the kitchen, so the image is $\{a\}$ three times. This is open and not closed, and with closed sets one gets the same $\{a\}$, so the stamps are C and O. If all sleep in the attic, each image is $\{c\}$, closed and not open: C and K. And if all sleep on the landing, the image is $\{b\}$, which is neither. The map $bbb$ gets a C and nothing else.
 
 ![Figure 1. Everybody in one room. All three maps are continuous, but the room decides about the other two stamps.](figs/01-en.svg)
 
 Three compartments had been filled before the tea was cold. The house has $27$ such maps, for each of three dolls has three beds to choose from. The children tested them all. The identity $abc$, where everyone stays at home, got all three stamps. The map $aba$, where the doll of the attic goes down to the kitchen, got only an O: the images of $\{a\}$, $\{a,b\}$ and the house are $\{a\}$, $\{a,b\}$ and $\{a,b\}$. But who sleeps in the kitchen now? The dolls of $a$ and $c$, and $\{a,c\}$ is not open. In the map $cbc$ the doll of the kitchen goes up instead, and this one got only a K. Fifteen maps got nothing at all. The cat Euclid, who had walked across the ink pad, got an O on the left ear.
 
-![Figure 2. The box. In each compartment one map of the doll's house is drawn. The fifth is empty.](figs/02-en.svg)
+![Figure 2. The box. In each compartment one of its maps is drawn. The first compartment of the lower row is still empty.](figs/02-en.svg)
 
-All 27 maps had been stamped, seven compartments were full, and one was not. It belonged to the maps that are open and closed, but *not* continuous. The professor asked in a friendly voice what kind of plums they were.
+All 27 maps had been stamped, seven compartments were full, and one was not. It belonged to the maps that are open and closed, but *not* continuous. The house cannot fill it. The image of the whole house would have to be open and closed at once, and in our list only the empty set and the house itself are both. So every room gets a doll. The open set $\{a\}$ then goes to an open set with one room, and $\{a,b\}$ to one with two rooms, and everybody stays at home. But that is $abc$, and it is continuous. The professor asked in a friendly voice what kind of plums they were.
 
 ## Why the images are less obedient
 
@@ -73,25 +73,25 @@ As near to $0$ as one likes, there is wire. At $0$ itself there is none. The ima
 |     Where I climb out of sight.
 :::
 
-## Squares and a frame
+## A line folded in two
 
 The map $f(x)=x^2$ from the line to the line folds the line in two at $0$. It is continuous. The open interval from $-1$ to $1$ goes to all the numbers from $0$ up to $1$, *with* $0$ and without $1$. Below $0$ there is no room, for no square is negative, and so the image is not open. No O.
 
 ![Figure 4. The interval from −1 to 1 has no end points. Its image has one, the place 0, where the line was folded.](figs/04-en.svg)
 
-But it is closed, and here yesterday's work pays. On the right half, from $0$ on, squaring is a homeomorphism from this half to itself, and the root is the way back. Homeomorphisms carry closed sets to closed sets. The same holds for the left half. So cut a closed set at $0$, send both parts, and put the two images together: two closed sets, and together they are closed. The stamps are C and K.
+But it is closed, and here yesterday's work pays. On the right half, from $0$ on, squaring is a homeomorphism from this half to itself, and the root is the way back. Homeomorphisms carry closed sets to closed sets. What is closed in the half line is closed in the whole line too, for its rest only gains the places left of $0$ and stays open. The same holds for the left half. So cut a closed set at $0$, send both parts, and put the two images together: two closed sets, and together they are closed. The stamps are C and K.
 
-Alice found an even simpler map with these two. She took the piece $[0,1]$ of the line, with both end points, and just put it back in its place on the line. The whole piece is open in itself, but not in the line. If one takes $(0,1)$ without its ends instead, one gets a C and an O, and no K.
+Alice found an even simpler map with these two. She took the piece $[0,1]$ of the line, with both end points, and let each of its points go to the same point of the line. In tale 2.2 a set was open in a part if an open set of the whole cuts it out of the part. So the whole piece is open in itself, but not in the line. If one takes $(0,1)$ without its ends instead, one gets a C and an O, and no K.
 
 ## The eighth compartment
 
 It was a quarter to seven. The plum tart was already on the table. Oliver looked sadly at the brass, which Weyla had bent to a circle yesterday and which now lay straight again. Then he looked at it once more.
 
-The map $w$ had bent the strip $[0,1)$ to a circle, and it was a bijection: each point has one partner. Oliver's candidate was the way back $w^{-1}$, which straightens the circle. That it is *not* continuous we know, for at the seam it tears. And where does it send an open set of the circle? To those points of the strip which $w$ carries into that set. This is the inverse image under $w$, and $w$ is continuous. So it is open. With closed sets it is the same.
+The map $w$ had bent the strip $[0,1)$ to a circle, and it was a bijection: each point has one partner. Oliver's candidate was the way back $w^{-1}$, which straightens the circle. That it is *not* continuous we know, for at the seam it tears. And where does it send an open set of the circle? He took an arc around the seam, from $\frac78$ over the seam to $\frac18$, without its ends, and straightened it. One piece of it landed at the end of the strip, between $\frac78$ and $1$. The other landed at the beginning, from $0$ to $\frac18$, with $0$. Both are open in the strip. This is no accident. The arc lands exactly on those points of the strip that $w$ bends into the arc. So its image under $w^{-1}$ is its inverse image under $w$. Now $w$ is continuous, and therefore the inverse image of each open set is open, and that of each closed set is closed.
 
 ![Figure 5. An open arc around the seam falls into two pieces, and both are open in the strip. The first one contains 0, and before 0 there is no strip.](figs/05-en.svg)
 
-Open, closed and not continuous: the eighth compartment was full, and Oliver ate two pieces of tart. It was the first bet of his life that he had won, and he told everybody the reason, which is that for a bijection there are always two views of one thing. An image under the way there is an inverse image under the way back. Therefore, if $f$ is a continuous bijection, it is all one whether we ask for an O, or for a K, or for a continuous way back. So Alice's question had been a good one: for a homeomorphism the open sets must fit in both directions. The test has two stamps, C and O.
+Open, closed and not continuous: the eighth compartment was full, and Oliver ate two pieces of tart. It was the first bet of his life that he had won, and he told everybody the reason, which is that for a bijection there are always two views of one thing. An image under the way there is an inverse image under the way back. Therefore, if $f$ is a continuous bijection, it is all one whether we ask for an O, or for a K, or for a continuous way back. So Alice's question had been a good one: for a homeomorphism the open sets must fit in both directions. The test is a bijection with two stamps, C and O. The bijection must not be forgotten: the projection has both stamps, and it is no homeomorphism.
 
 | Map | C | O | K |
 |---|:-:|:-:|:-:|
@@ -108,13 +108,13 @@ Open, closed and not continuous: the eighth compartment was full, and Oliver ate
 ::: {.verse}
 **The Box**
 
-| Ask one from where the guests have come,
-| Ask two of them to where they go.
-| The answer may be none, or some,
-| And each of them is yes or no.
+| One stamp asks where the guests came from,
+| Two stamps ask where the guests will go.
+| A map may please them all, or some,
+| Or none: each stamp says yes or no.
 |
-| Though you know two, you do not know
-| What word the third of them will say,
+| When two have spoken, even so
+| The third may still go either way,
 | Unless each guest, both to and fro,
 | Has his own bed: then O means K.
 :::
@@ -160,6 +160,6 @@ How to read the signs: $f(U)$ is the set of all points $f(x)$ with $x$ in $U$. I
 
 ## History notes
 
-**"Note well."** In his book of 1914 Felix Hausdorff explains continuous maps by open sets and by closed sets. Straight after it he warns the reader. The condition does *not* say, he writes, that a closed set at the start must have a closed image at the arrival, but the other way round. So more than a hundred years ago people already confused the stamp C with the stamp K, or Hausdorff feared that they would. His warning is the best short summary of this tale: ask first in which direction you are looking.
+**"Note well."** In his book of 1914 Felix Hausdorff explains continuous maps by open sets and by closed sets. Straight after it he warns the reader. The condition does *not* say, he writes, that a closed set at the start must have a closed image at the arrival, but the other way round. In the words of this tale: the stamp C is not the stamp K. Ask first in which direction you are looking.
 
 *Source: F. Hausdorff, Grundzüge der Mengenlehre, Veit, Leipzig 1914, p. 361.*

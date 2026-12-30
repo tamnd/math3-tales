@@ -8,23 +8,23 @@ TEXT = {
     'en': dict(red='red lighthouse', blue='blue lighthouse', short='the short list: 6 sets', long='the long list: 16 sets', calm='the calm visitor', hasty='the hasty visitor', house='house', rseen='red seen', bseen='blue seen',
                open='open', notopen='not open', noon='12', clock='o\'clock', road_='the coast road', board='the board', bridge='bridge', left='all x < 0', right='all x > 0', roll='roll up', initial='initial topology', final='final topology',
                new='the new space', guest='a visitor g', bell='a bell h', lampr='red lamp', lampb='blue lamp', way1='a road', way2='another road', world='another space', card='the postcard', test='test here', out='maps out are given', into='maps in are given',
-               road=[('Points and maps', 'but no list yet'), ('Maps lead out', 'take inverse images'), ('Add the rest', 'the coarsest list: initial'), ('Maps lead in', 'open if open on each road'), ('Add all you can', 'the finest list: final'), ('Test elsewhere', 'on postcards and on roads')],
+               fields='LMR', road=[('Points and maps', 'but no list yet'), ('Maps lead out', 'take inverse images'), ('Maps lead in', 'open if open on each road'), ('Initial topology', 'the coarsest list that will do'), ('Final topology', 'the finest list that will do'), ('Test maps', 'on postcards, on roads')],
                titles=['An island with the houses p, q, r and s. The red light covers p and q, the blue light covers q and r.',
                        'Six rows of four squares for the short list, and sixteen for the long list.',
                        'The time from 12 to 3 for two visitors: the house, the time with the red light and the time with the blue light.',
                        'A line with a bridge at 0 is rolled up to three fields L, M and R.',
                        'Two plans. On the left two maps lead out of the new space and a visitor comes in. On the right two roads lead in and a bell is reached from the new space.',
-                       'Six boxes: points and maps, maps lead out, add the rest, maps lead in, add all you can, test elsewhere.']),
+                       'A chart with two branches. If the maps lead out, take inverse images and get the initial topology. If they lead in, take the sets that are open on each road and get the final topology. Both help to test other maps.']),
     'vi': dict(red='hải đăng đỏ', blue='hải đăng xanh', short='danh sách ngắn: 6 tập', long='danh sách dài: 16 tập', calm='người khách thong thả', hasty='người khách vội', house='nhà', rseen='thấy đèn đỏ', bseen='thấy đèn xanh',
-               open='mở', notopen='không mở', noon='12', clock='giờ', road_='đường ven biển', board='bàn cờ', bridge='cầu', left='mọi x < 0', right='mọi x > 0', roll='cuộn lại', initial='tô pô khởi đầu', final='tô pô cuối',
-               new='không gian mới', guest='người khách g', bell='chuông h', lampr='đèn đỏ', lampb='đèn xanh', way1='một con đường', way2='đường khác', world='không gian khác', card='bưu thiếp', test='thử ở đây', out='cho các ánh xạ đi ra', into='cho các ánh xạ đi vào',
-               road=[('Có điểm và ánh xạ', 'chưa có danh sách'), ('Ánh xạ đi ra', 'lấy các ảnh ngược'), ('Thêm cho đủ', 'danh sách thô nhất: khởi đầu'), ('Ánh xạ đi vào', 'mở nếu mở trên mọi đường'), ('Thêm hết mức', 'danh sách mịn nhất: cuối'), ('Thử ở nơi khác', 'trên bưu thiếp, trên đường')],
+               open='mở', notopen='không mở', noon='12', clock='giờ', road_='đường ven biển', board='bàn cờ', bridge='cầu', left='mọi x < 0', right='mọi x > 0', roll='gom lại', initial='tô pô khởi đầu', final='tô pô cuối',
+               new='không gian mới', guest='người khách g', bell='chuông h', lampr='đèn đỏ', lampb='đèn xanh', way1='một con đường', way2='đường khác', world='không gian khác', card='bưu thiếp', test='thử ở đây', out='biết trước các ánh xạ đi ra', into='biết trước các ánh xạ đi vào',
+               fields='TCP', road=[('Có điểm và ánh xạ', 'chưa có danh sách'), ('Ánh xạ đi ra', 'lấy các ảnh ngược'), ('Ánh xạ đi vào', 'mở nếu mở trên mọi đường'), ('Tô pô khởi đầu', 'danh sách thô nhất'), ('Tô pô cuối', 'danh sách mịn nhất'), ('Thử ánh xạ', 'trên bưu thiếp, trên đường')],
                titles=['Hòn đảo với các nhà p, q, r và s. Đèn đỏ chiếu đến p và q, đèn xanh chiếu đến q và r.',
                        'Sáu hàng bốn ô cho danh sách ngắn, và mười sáu hàng cho danh sách dài.',
                        'Thời gian từ 12 giờ đến 3 giờ của hai người khách: ở nhà nào, lúc nào thấy đèn đỏ, lúc nào thấy đèn xanh.',
-                       'Một đường thẳng có cây cầu tại 0 được cuộn thành ba ô L, M và R.',
+                       'Một đường thẳng có cây cầu tại 0 được gom thành ba ô T, C và P.',
                        'Hai bản vẽ. Bên trái hai ánh xạ đi ra khỏi không gian mới và một người khách đi vào. Bên phải hai con đường đi vào và chiếc chuông nằm ở phía ra.',
-                       'Sáu ô: có điểm và ánh xạ, ánh xạ đi ra, thêm cho đủ, ánh xạ đi vào, thêm hết mức, thử ở nơi khác.']),
+                       'Sơ đồ hai nhánh. Nếu các ánh xạ đi ra thì lấy các ảnh ngược và được tô pô khởi đầu. Nếu các ánh xạ đi vào thì lấy các tập mở trên mọi con đường và được tô pô cuối. Cả hai giúp thử những ánh xạ khác.']),
 }
 
 
@@ -122,7 +122,7 @@ def board(t, num):
         s.arrow(700 - x1, y + 10, 700 - x2, 176, ORANGE, 1.8, head=8)
     s.arrow(c, y + 20, c, 176, INK, 2, head=8)
     s.text(20, 218, t['board'], at='start', bold=True)
-    for k, (name, colour) in enumerate((('L', BLUE), ('M', INK), ('R', ORANGE))):
+    for k, (name, colour) in enumerate(zip(t['fields'], (BLUE, INK, ORANGE), strict=True)):
         s.rect(214 + 92 * k, 184, 88, 56, SAND, colour, 3, r=5)
         s.text(258 + 92 * k, 219, name, bold=True, size=20)
     return s
@@ -149,7 +149,7 @@ def plans(t, num):
     s.arrow(200, 208, 246, 252, ORANGE, 2.5)
     s.path('M112 100Q36 150 56 246', stroke=GREY, width=2, extra=' stroke-dasharray="6 5"')
     s.poly([(50, 243), (63, 243), (58, 254)], fill=GREY)
-    s.text(88, 148, t['card'], at='start', size=14)
+    s.text(68, 154, t['card'], at='start', size=14)
     node(440, 96, t['way1'])
     node(610, 96, t['way2'])
     node(525, 186, t['new'], ORANGE)
@@ -163,9 +163,30 @@ def plans(t, num):
     return s
 
 
+def chart(s, boxes, links, w=196, h=62):
+    """Boxes with a title and a short line at (x, y), and arrows between them. An arrow leaves on the side that looks at the other box."""
+    for x, y, fill, (title, line) in boxes:
+        s.rect(x, y, w, h, fill, INK, r=9)
+        s.text(x + w / 2, y + 26, title, bold=True)
+        s.text(x + w / 2, y + 47, line, size=14)
+    for i, j, words in links:
+        (x1, y1), (x2, y2) = boxes[i][:2], boxes[j][:2]
+        if y1 == y2:
+            right = x2 > x1
+            a, b = (x1 + w + 4, x2 - 4) if right else (x1 - 4, x2 + w + 4)
+            s.arrow(a, y1 + h / 2, b, y2 + h / 2, INK, 2)
+            s.text((a + b) / 2, y1 + h / 2 - 9, words, size=14, bold=True)
+        else:
+            a, b = (y1 + h + 4, y2 - 4) if y2 > y1 else (y1 - 4, y2 + h + 4)
+            s.arrow(x1 + w / 2, a, x2 + w / 2, b, INK, 2)
+            s.text((x1 + x2 + w) / 2 + 12, (a + b) / 2 + 5, words, at='start', size=14, bold=True)
+
+
 def road(t, num):
-    s = Sheet(700, 212)
-    s.road(t['road'], w=214)
+    s = Sheet(700, 312)
+    at = [(252, 14), (12, 126), (492, 126), (12, 238), (492, 238), (252, 238)]
+    chart(s, [(x, y, PALE if i in (3, 4) else SAND, words) for i, ((x, y), words) in enumerate(zip(at, t['road'], strict=True))],
+          [(0, 1, ''), (0, 2, ''), (1, 3, ''), (2, 4, ''), (3, 5, ''), (4, 5, '')])
     return s
 
 
