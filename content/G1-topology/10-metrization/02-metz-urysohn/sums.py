@@ -5,7 +5,7 @@ from itertools import product
 NAMES = ('river', 'square', 'hill', 'market', 'bridge', 'gate')
 BAKERY = (F(2, 10), F(1), F(4, 10), F(5, 10), F(1), F(36, 100))
 MILL = (F(1), F(4, 10), F(0), F(5, 10), F(0), F(1))
-UPPER = (F(6, 10), F(3, 10), F(0))   # the two benches at the river on the first three paintings
+UPPER = (F(6, 10), F(3, 10), F(0))   # the two benches in the park on the first three paintings
 LOWER = (F(6, 10), F(3, 10), F(0))
 
 RUGS = ((0, 5), (1, 4), (2, 3), (3.2, 3.8))   # four rugs of a street

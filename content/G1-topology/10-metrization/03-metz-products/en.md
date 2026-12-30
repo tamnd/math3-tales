@@ -21,13 +21,13 @@ If the rooms are called $X_1,X_2,X_3,\dots$, then all possible states together m
 
 ![Figure 1. Two midnights in the first five rooms. The ring shows the first night, the dot the second.](figs/01-en.svg)
 
-Oliver was for adding. The candlestick had moved by $3$ metres, the slipper by $0.4$ cat lengths, the teapot not at all, the globe in the map room by $0.8$ and the broom in the attic by $2.5$ broom lengths. This makes $6.7$. Then he saw the sixth room, and the seventh. If something moves by one step in each room, the bill is $1+1+1+\cdots$, and nobody can pay it. A distance has to be a number.
+Oliver was for adding. The candlestick had moved by $3$ metres, the slipper by $0.4$ cat lengths, the teapot not at all, the globe in the map room by $0.8$ paces and the broom in the attic by $2.5$ broom lengths. This makes $6.7$. Then he saw the sixth room, and the seventh. If something moves by one step in each room, the bill is $1+1+1+\cdots$, and nobody can pay it. A distance has to be a number.
 
 From the ruler made of paintings he had learned a trick: each room gets half the weight of the room before. Alone this does not help. If the thing in room $n$ is moved by $4^n$ steps, room $1$ still adds $\frac12\cdot4=2$, room $2$ adds $\frac14\cdot16=4$, room $3$ adds $\frac18\cdot64=8$, and the bill grows faster than ever.
 
 ## The ruler that is one step long
 
-For such customers Nagata kept a short ruler. Up to $1$ it says what every ruler says. Whatever is farther, it calls $1$ and asks no more questions. In signs, one takes $\min(d,1)$, the smaller of the two numbers $d$ and $1$. It turns $0.4$ into $0.4$ and $3$ into $1$, and $400$ also into $1$.
+For such customers Nagata kept a short ruler. Up to $1$ it says what every ruler says. Whatever is farther, it calls $1$. In signs, one takes $\min(d,1)$, the smaller of the two numbers $d$ and $1$. It turns $0.4$ into $0.4$ and $3$ into $1$, and $400$ also into $1$.
 
 One should think that such a ruler damages a room. After all, it cannot tell $3$ metres from $400$. But open sets do not ask for large distances. A set is open if around each of its places a ball stays inside, and any small ball will do. Balls with a radius of at most $1$ are exactly the same for the long ruler and for the short one. So the short ruler has the same open sets as the long one, and it still fits its room.
 
@@ -55,7 +55,7 @@ These five rooms make $0.68125$. All rooms after the fifth can add no more than 
 
 ## The hand that nobody missed
 
-On page two Bernard wrote about the clock in the hall, and it was this page for which he later apologised. The clock had infinitely many dials with one hand on each. Its hand number $40$ had been standing still for forty years. Professor Abel had found this out on the only afternoon on which somebody counted. No train had been missed, and no soup had been cold.
+On page two Bernard wrote about the clock in the hall, and it was this page for which he later apologised. The clock had infinitely many dials with one hand on each, and for the time each hand counted half as much as the one before. Its hand number $40$ had been standing still for forty years. Professor Abel had found this out on the only afternoon on which somebody counted. No train had been missed, and no soup had been cold.
 
 ::: {.verse}
 **The Fortieth Hand**
@@ -63,12 +63,12 @@ On page two Bernard wrote about the clock in the hall, and it was this page for 
 | The fortieth hand of the palace clock
 |     Stood still for forty years.
 | It never went tick, it never went tock,
-|     And nobody burst into tears.
+|     And the news reached nobody's ears.
 |
 | "The first hand is worth," said the watchman, "a half,
-|     The second a quarter, no less.
+|     The next one a quarter in weight.
 | The fortieth weighs like the sound of a laugh,
-|     And the clock is right, more or less."
+|     And no one has ever been late."
 :::
 
 ![Figure 4. The clock in the hall. Each hand has half the weight of the one before. Hand number 40 may point where it likes.](figs/04-en.svg)
@@ -77,17 +77,17 @@ Hand number $40$ has the weight $\frac1{2^{40}}$, and this is less than $0.000\,
 
 In daily life "near" would mean that nothing at all has changed much. In a palace it means less: the first few rooms have hardly changed. In the farthest attic somebody may have turned everything upside down.
 
-Is this only a fault of Nagata's ruler? No, the palace itself thinks so. It had its open sets before any ruler came. We know them from the chapter on products: an open set around a state may make demands in *finitely many* rooms, and all other rooms stay free. (To be exact, these are the open sets of the basis, and the others are put together from them.) So there are two tests again, and the ruler passes both.
+Is this only a fault of Nagata's ruler? No, the palace itself means the same by "near". It had its open sets before any ruler came. One makes demands in *finitely many* rooms, for example "the slipper moves by less than $0.1$, and the globe by less than $1$". All states that meet these demands make an open set, and what happens in the other rooms does not matter. All other open sets are put together from such sets. So whoever stands in an open set can name demands in finitely many rooms, and all states that meet them are in the open set too. There are two tests again, and the ruler passes both.
 
-*A demand in some rooms is kept by a ball.* Let us demand that the slipper in room $2$ moves by less than $0.1$. This room has the weight $\frac14$, so take the ball with radius $\frac14\cdot0.1=0.025$. If the slipper moves by $0.1$ or more, this room alone costs $0.025$, and the state is not in the ball. If there are demands in five rooms, one takes the smallest of the five radii. With infinitely many demands there might be no smallest one, but the palace does not make infinitely many.
+*First test: make demands in some rooms. Is there a ball in which all states meet them?* Let us demand that the slipper in room $2$ moves by less than $0.1$. This room has the weight $\frac14$, so take the ball with radius $\frac14\cdot0.1=0.025$. If the slipper moves by $0.1$ or more, this room alone costs $0.025$, and the state is not in the ball. If there are demands in five rooms, one takes the smallest of the five radii. With infinitely many demands there might be no smallest one, but the palace does not make infinitely many.
 
-*A ball is kept by demands in some rooms.* Take the radius $\frac14$. The rooms from the fourth on together weigh $\frac18$. So one demands less than $\frac18$ in each of the first three rooms, and lets the others do what they like. Then the bill stays below $\frac18+\frac18=\frac14$.
+*Second test: take a ball. Are demands in some rooms enough to stay in it?* Take the radius $\frac14$. The rooms from the fourth on together weigh $\frac18$. So one demands less than $\frac18$ in each of the first three rooms, and lets the others do what they like. Then the bill stays below $\frac18+\frac18=\frac14$. (Around another state of the ball one uses the part of the radius that is left, as with the paintings.)
 
 So the ruler fits. If each of the rooms $1,2,3,\dots$ has a ruler, the palace has one too.
 
 ## A lamp walks down the corridor
 
-Oliver thought that the weights were a trick of bookkeeping. If one wants to avoid an infinite bill, he said, one can also forget the weights and take the largest of all cut distances (or, if there is no largest, the smallest number that none of them passes). This is never more than $1$ either. Alice asked for a palace in which she could try it, the smallest one that is still infinite: in each room there is one lamp, and it is on or off.
+Oliver thought that the weights were a trick of bookkeeping. If one wants to avoid an infinite bill, he said, one can also forget the weights and take the largest of all cut distances. (If there is no largest one, as with $\frac12,\frac23,\frac34$ and so on, he takes the number to which they climb.) This is never more than $1$ either. Alice asked for a palace in which she could try it, the smallest one that is still infinite: in each room there is one lamp, and it is on or off.
 
 One night all lamps are off. On the nights after that, exactly one lamp burns, on night $1$ the lamp in room $1$, on night $2$ the lamp in room $2$, and so on. The light walks down the corridor. How far is it from the dark palace?
 
@@ -101,7 +101,7 @@ One night all lamps are off. On the nights after that, exactly one lamp burns, o
 
 ![Figure 5. The light walks away. For the ruler with weights the palace gets darker and darker, for the other one it stays at 1.](figs/05-en.svg)
 
-The palace is on the side of the weights. Whatever rooms somebody names, as long as he names finitely many, one night the light has passed them all, and from then on they are dark for ever. So the nights come nearer and nearer to the dark palace. Oliver's ruler does not notice. For it each other state is at the distance $1$ from the dark one, so the ball with radius $1$ around the dark palace has nobody else in it, and this one state would be an open set. In the palace it is not one, because an open set may speak only about finitely many rooms. The ruler without weights belongs to a city with another list.
+The palace is on the side of the weights. Whatever rooms somebody names, as long as he names finitely many, one night the light has passed them all, and from then on they are dark for ever. So the nights come nearer and nearer to the dark palace. Oliver's ruler does not notice. For it each other state is at the distance $1$ from the dark one, so the ball with radius $1$ around the dark palace has nobody else in it, and this one state would be an open set. In the palace it is not one. Each open set around the dark palace contains all states that are dark in some finitely many rooms, and so it contains nights with a burning lamp. The ruler without weights belongs to a city with another list.
 
 ## One room for each point
 
@@ -109,9 +109,9 @@ Now Oliver had what he wanted for the box. He wrote *Cut at 1, then halve* on a 
 
 Alice pointed at the shop window, where his school ruler lay. Along its edge there are points, all the points from $0$ to $1$, and not only those with a mark. She wished for a palace with one room for each of these points, and in each room one lamp.
 
-Oliver looked for weights. Room $\frac12$ could have the weight $\frac12$. But a kilogram, as we saw with the paintings, can be shared by a numbered list of things and by no more, and the points of an edge do not fit on any numbered list. This was Cantor's discovery, and Oliver knew it from earlier. Some rooms would have the weight $0$, and in these the lamps could burn without being seen. So the recipe fails. But perhaps there is a completely different ruler, one that nobody has thought of?
+Oliver looked for weights. Room $\frac12$ could have the weight $\frac12$. But a kilogram, as we saw with the paintings, can be shared by a numbered list of things and by no more, and the points of an edge do not fit on any numbered list, no more than the houses of Arrow Street. Some rooms would have the weight $0$, and in these the lamps could burn without being seen. So the recipe fails. But perhaps there is a completely different ruler, one that nobody has thought of?
 
-Suppose there is one, and that it fits. Then take the balls around the dark palace with the radii $1,\frac12,\frac13$ and so on, and put one clerk at each of them. Each ball is an open set. So clerk number $k$ has a slip of paper with finitely many rooms on it, and if these rooms are dark, he lets the state into his ball. Whatever the ruler looks like, he does not ask about any other room.
+Suppose there is one, and that it fits. Then take the balls around the dark palace with the radii $1,\frac12,\frac13$ and so on, and put one clerk at each of them. Each ball is an open set around the dark palace. So there are finitely many rooms with this property: every state that is dark in all of them lies in the ball. Clerk number $k$ has these rooms for his ball on a slip of paper. If they are dark, he lets the state in, and whatever the ruler looks like, he does not ask about any other room.
 
 Now copy all the slips one after the other, first that of clerk $1$, then that of clerk $2$. This gives a numbered list of rooms. The points of the edge are too many for it, so there is a room that stands on no slip. In this room Alice lit the lamp.
 
@@ -119,7 +119,7 @@ Now copy all the slips one after the other, first that of clerk $1$, then that o
 
 Clerk $1$ had no objection. Clerk $2$ had none, and no clerk after him either. So this state lies in each of the balls. Its distance from the dark palace is less than $1$, less than $\frac12$, less than each $\frac1k$, and so it is $0$. But one lamp burns, and two different states must not have the distance $0$. There is no ruler for this palace, neither with weights nor without. The card came out of the box again.
 
-All this happened in a palace that is in good order otherwise. If each room is compact, so that finitely many sets of each open cover are enough for it, then so is the whole palace, whatever the number of rooms. This is Tychonoff's theorem. To be compact and to have a ruler are two properties:
+In another way this palace is in good order: it is **compact**. This says that whenever a family of open sets leaves no point out, one can keep finitely many of these sets that still leave no point out. By Tychonoff's theorem a palace with compact rooms is compact, whatever the number of rooms. So to be compact and to have a ruler are two properties:
 
 | Palace | Compact? | Has it a ruler? |
 |---|---|---|
@@ -162,7 +162,7 @@ The king got his number and was content with it. But the farthest rooms were now
 >
 > **Too many rooms:** if $I$ is uncountable and each $X_i$ is a Hausdorff space with at least two points, then $\prod_{i\in I}X_i$ is not first countable at any point, so it is not metrizable. For example, $\{0,1\}^{[0,1]}$ is compact and Hausdorff, and not metrizable.
 
-"Countable" says that the factors can be numbered, and "uncountable" that no list $1,2,3,\dots$ has them all. The letter $i$ is the name of a room and $I$ the set of all these names. "First countable" says that each point has a numbered list of neighbourhoods so that each open set around the point contains one of them.
+"Countable" says that the factors can be numbered, and "uncountable" that no list $1,2,3,\dots$ has them all. The letter $i$ is the name of a room and $I$ the set of all these names. The sign $\{0,1\}^{[0,1]}$ stands for Alice's palace: for each point of $[0,1]$ one lamp with the two states $0$ and $1$. A neighbourhood of a point is a set that contains an open set around the point. "First countable" says that each point has a numbered list of neighbourhoods so that each open set around the point contains one of them.
 
 ## Alice's notebook
 
@@ -187,6 +187,6 @@ The king got his number and was content with it. But the farthest rooms were now
 
 ## History notes
 
-**An idea that a teacher did not trust.** By 1926 Andrei Tikhonov, whose name is also written Tychonoff, had found the topology of a product. He was a student in Moscow then. An open set makes demands in finitely many rooms and leaves all the others free. Pavel Aleksandrov remembered later that he had met this definition with mistrust. How could neighbourhoods so enormous, which differ from the whole space in only finitely many coordinates, say anything essential about the product? It was the right choice. With it Tikhonov could show that a product of any set of compact spaces is compact. The lamp that walks down the corridor shows the same thing in small: the free rooms are not carelessness, they are what makes the far light go out.
+**An idea that a teacher did not trust.** By 1926 Andrei Tikhonov, whose name is also written Tychonoff, had found the topology of a product. He was a student in Moscow then. An open set makes demands in finitely many rooms and leaves all the others free. Pavel Aleksandrov remembered later that he had met this definition with mistrust. How could neighbourhoods so enormous, which differ from the whole space in only finitely many coordinates, say anything essential about the product? It was the right choice. With it Tikhonov could show that a product of any set of compact spaces is compact. The lamp that walks down the corridor shows the same thing in small. The far light goes out because the far rooms are free.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Andrei Nikolaevich Tikhonov", MacTutor.*

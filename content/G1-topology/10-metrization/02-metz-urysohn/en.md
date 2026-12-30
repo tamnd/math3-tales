@@ -7,7 +7,7 @@ The oldest drawer in Nagata's shop opened only if one pulled the drawer below it
 
 In the drawer lay a drawing with the title *Ruler after Urysohn*. Below it stood a list of parts. No wood was on it, no brass and no marks. The ruler was to be made of paintings, one for each of the numbers $1,2,3,\dots$, and of a nail for each painting.
 
-Oliver had bet his school ruler that he could fill the empty box with the label *The ruler for any world*, and he had hoped for something that fits into a box. The city for which the ruler was meant had never been measured. It had only its open sets, those sets in which each resident has some room on all sides. How can one find out from pictures how far it is from the bakery to the mill?
+Oliver had bet his school ruler that he could fill the empty box with the label *The ruler for any world*, and he had hoped for something that fits into a box. The city for which the ruler was meant had never been measured. It had only its open sets, those sets in which each resident has some room around him. How can one find out from pictures how far it is from the bakery to the mill?
 
 ## A distance made of shades
 
@@ -36,7 +36,7 @@ The six parts add up to $0.64125$. Then Oliver asked for painting number seven, 
 
 ## The porter
 
-The paintings were delivered in the afternoon. One porter brought them, all of them, under one arm. For the drawing meant the word "weight" in earnest: the first painting weighed half a kilogram, the second a quarter, and all together, without end, one kilogram. After the tenth the whole rest was lighter than a gram.
+The paintings were delivered in the afternoon. One porter brought them, all of them, under one arm. On the drawing a weight is only a factor in a sum, but the frame maker had taken the word in earnest: the first painting weighed half a kilogram, the second a quarter, and all together, without end, one kilogram. After the tenth the whole rest was lighter than a gram.
 
 ::: {.verse}
 **The Porter**
@@ -57,17 +57,17 @@ The paintings were delivered in the afternoon. One porter brought them, all of t
 |     So sign, and sign, and wait."
 :::
 
-![Figure 2. All the paintings on one pair of scales. Each fills half of what is missing, so they never weigh more than one kilogram.](figs/02-en.svg)
+![Figure 2. All the paintings laid end to end as one bar. Each fills half of what is missing, so they never weigh more than one kilogram.](figs/02-en.svg)
 
-While Nagata signed, Oliver tried the ruler on two benches at the river, the upper one and the lower one. On the first three paintings they had the same shades, $0.6$ and $0.3$ and $0$. As far as these paintings knew, the distance between two different benches was $0$, and that is forbidden. The three other promises of a distance cost nothing here, because each single difference of shades keeps them, and so does the sum. But two different places have a distance greater than $0$ only if at least one painting gives them two shades.
+While Nagata signed, Oliver tried the ruler on two benches in the park, the upper one and the lower one. On the first three paintings they had the same shades, $0.6$ and $0.3$ and $0$. As far as these paintings knew, the distance between two different benches was $0$, and that is forbidden. The three other promises of a distance cost nothing here, because each single difference of shades keeps them, and so does the sum. But two different places have a distance greater than $0$ only if at least one painting gives them two shades.
 
-So the question is not how to add. It is which paintings one needs. And there must not be too many of them, for there is a law of weights: if all together weigh one kilogram, then at most two weigh half a kilogram or more, at most four a quarter or more, at most eight an eighth or more, and so on. In this way each painting that weighs anything at all gets a number. A heap that is too large to be numbered cannot hang on this wall.
+Which paintings does one need, then? There must not be too many of them. If all together weigh one kilogram, then at most two weigh half a kilogram or more, at most four a quarter or more, at most eight an eighth or more, and so on. Number the first few, then the next few, then the next. Each painting that weighs anything at all gets its number in this way. A heap that is too large to be numbered cannot hang on this wall.
 
 ## Which paintings one needs
 
-Victor paints them. He is the painter of Topolia, and he can do one thing that is worth more than talent. Give him two closed sets that do not meet, in a city where such sets can always be kept apart by open sets, that is, in a *normal* city. Then he makes a painting that is black on the first, white on the second and has no jump. This is the lemma of Urysohn from Chapter 7. What he needs is somebody who tells him where to be black.
+Victor, the painter of Topolia, paints them. Give him two closed sets that do not meet, in a city where such sets can always be kept apart by open sets, that is, in a *normal* city. Then he makes a painting that is black on the first, white on the second and has no jump. This is the lemma of Urysohn from Chapter 7. What he needs is somebody who tells him where to be black.
 
-For this the city must have a list. Think of each open set as a rug. In a good city there are rugs $B_1,B_2,B_3,\dots$, numbered like the days, so that each open set can be laid out with rugs from the list. Such a list is a **countable basis**.
+For this the city must have a list. Think of each open set as a rug. In a good city there are rugs $B_1,B_2,B_3,\dots$, numbered like the days, so that each open set can be laid out with rugs from the list. The rugs may lie over each other, but none may stick out. On a street the pieces between two fractions are enough: the rugs from $0$ to $1.4$, from $0$ to $1.41$, from $0$ to $1.414$ and so on fill the piece from $0$ to $\sqrt2$. Such a list is a **countable basis**.
 
 Take two rugs of the list, a small one $B$ and a large one $B'$. Call them a **good pair** if the small one lies in the large one even together with its edge. The rug with its edge is the closure $\overline B$, so this says $\overline B\subseteq B'$. For each good pair Victor makes one painting, black on $\overline B$ and white outside $B'$.
 
@@ -89,7 +89,7 @@ A ruler has its own open sets: those in which each place has a ball around it. A
 
 *First test: has each open set of the city a ball around each of its places?* Take $x$ in the open set $U$. Some painting is black at $x$ and white outside $U$, let us say number $5$. Then each place outside $U$ has the difference $1$ on this one painting, and is at least $\frac1{32}$ away from $x$. So the ball with radius $\frac1{32}$ around $x$ does not leave $U$. One painting was enough.
 
-*Second test: is each ball of the ruler open in the city?* Take the ball with radius $\frac14$ around $x$. The paintings from the fourth on weigh together only $\frac18$, so they can never make a greater distance than that, whatever they show. The first three have no jump. So there are three open sets around $x$, and in each of them one of the three paintings changes by less than $\frac18$. In the part that the three sets share, the first three paintings together give less than $\frac12\cdot\frac18+\frac14\cdot\frac18+\frac18\cdot\frac18$, and this is less than $\frac18$ again. So all of this shared part is nearer to $x$ than $\frac18+\frac18=\frac14$. For a smaller radius one needs more paintings, but always finitely many, and finitely many open sets share an open set. Around another place $y$ of the ball one does the same with the part of the radius that is left over.
+*Second test: is each ball of the ruler open in the city?* Take the ball with radius $\frac14$ around $x$. The paintings from the fourth on weigh together only $\frac18$, so they can never make a greater distance than that, whatever they show. The first three have no jump. So there are three open sets around $x$, and in each of them one of the three paintings changes by less than $\frac18$. In the part that the three sets share, the first three paintings together give less than $\frac12\cdot\frac18+\frac14\cdot\frac18+\frac18\cdot\frac18$, and this is less than $\frac18$ again. So all of this shared part is nearer to $x$ than $\frac18+\frac18=\frac14$. For a smaller radius one needs more paintings, but always finitely many, and finitely many open sets share an open set. Another place $y$ of the ball has some distance $s$ from $x$, less than $\frac14$. Around $y$ one does the same with $\frac14-s$ in place of $\frac14$, and by the promise about detours nobody there leaves the ball around $x$.
 
 ![Figure 5. The two tests. On the left one painting keeps all strangers outside the ball. On the right three open sets share a part in which the first three paintings hardly change.](figs/05-en.svg)
 
@@ -97,7 +97,7 @@ So the weights do two things. They keep the sum finite, and they make sure that 
 
 ## Where the plan stops
 
-This is the **theorem of Urysohn**: a regular city with a countable basis has a ruler that fits. (The painter wants a normal city, and a regular one with a countable basis is always normal. We take this from Chapter 6.) Each of the two conditions has work to do.
+This is the **theorem of Urysohn** as one states it today: a regular city with a countable basis has a ruler that fits. (The painter wants a normal city, and a regular one with a countable basis is always normal. We take this from Chapter 6.) Without one of the two conditions the plan fails.
 
 | City | What is missing | What goes wrong |
 |---|---|---|
@@ -105,7 +105,7 @@ This is the **theorem of Urysohn**: a regular city with a countable basis has a 
 | Arrow Street, where all windows look to the right and the open sets are made of pieces $[a,b)$ | It has no countable basis | Paintings enough, but too many to be numbered, and no ruler at all fits |
 | A city with too many residents to be numbered, each living alone in an open set | It has no countable basis | The plan stops, and still a ruler fits: the one that says $1$ for each two places |
 
-The last line made Oliver happy and Nagata thoughtful. A ruler always brings regularity with it, but it does not have to bring a countable basis. So the theorem never promises a ruler where there is none, but it does not find all of them. It finds exactly those cities with a ruler that also have a numbered list of places coming near to every place.
+The last line made Oliver happy and Nagata thoughtful. A ruler always brings regularity with it, but it does not have to bring a countable basis. So the theorem never promises a ruler where there is none, but it does not find all of them. It finds exactly those cities with a ruler that also have a numbered list of places which come into every open set, as the fractions do on a street. From such places and the balls with the radii $1,\frac12,\frac13,\dots$ around them one gets a list of rugs. And from a list of rugs one gets such places, if one takes one place on each rug.
 
 ## The road so far
 
@@ -118,8 +118,8 @@ On the wall of the shop, between painting $3$ and painting $4$, hung the directi
 
 | Look at two places, shade by shade,
 |     And halve from frame to frame.
-| Of differences the way is made,
-|     And nought remains for "same".
+| Add up the differences you weighed,
+|     And nought will mean "the same".
 |
 | One painting keeps the strangers out,
 |     The first few let friends in.
@@ -141,7 +141,7 @@ At that moment a note from Bernard the librarian came under the door. He looked 
 >
 > **Embedding:** $x\mapsto(f_1(x),f_2(x),\dots)$ makes $X$ a subspace of $[0,1]^{\mathbb N}$. For a regular space, a countable basis is the same as metrizable with a countable dense set.
 
-The sign $\sum$ says that one adds for $n=1,2,3$ and so on, and $2^{-n}$ is $\frac1{2^n}$, the weight of painting $n$. The words "$f=1$ on $\overline B$" say that $f$ has the value $1$ at each point of $\overline B$. A homeomorphism onto a part of another space is called an embedding.
+The sign $\sum$ says that one adds for $n=1,2,3$ and so on, and $2^{-n}$ is $\frac1{2^n}$, the weight of painting $n$. The words "$f=1$ on $\overline B$" say that $f$ has the value $1$ at each point of $\overline B$. The space $[0,1]^{\mathbb N}$ has as its points all lists $(t_1,t_2,t_3,\dots)$ of numbers from $0$ to $1$. A subspace is a part of a space, and its open sets are what the open sets of the whole leave in this part.
 
 ## Alice's notebook
 
@@ -166,6 +166,10 @@ The sign $\sum$ says that one adds for $n=1,2,3$ and so on, and $2^{-n}$ is $\fr
 
 ## History notes
 
-**The morning of 17 August.** Pavel Urysohn was born in 1898. In the summer of 1924 he travelled with his friend Pavel Aleksandrov through Europe. A letter of Felix Hausdorff from 11 August already discusses Urysohn's theorem on metrics. Then the two friends had a holiday in a fishing village in Brittany, and went on working there. On the morning of 17 August Urysohn began to write a new paper. Later that day he drowned while he was swimming in the Atlantic. He was 26 years old. Aleksandrov spent a part of the next two years with Brouwer in Holland and prepared Urysohn's paper for publication. So the ruler made of paintings reached the world without its maker.
+**The morning of 17 August.** Pavel Urysohn was born in 1898. In the summer of 1924 he travelled with his friend Pavel Aleksandrov through Europe. A letter of Felix Hausdorff from 11 August already discusses Urysohn's theorem on metrics. Then the two friends had a holiday in a fishing village in Brittany, and went on working there. On the morning of 17 August Urysohn began to write a new paper. Later that day he drowned while he was swimming in the Atlantic. He was 26 years old. Aleksandrov spent a part of the next two years with Brouwer in Holland and prepared Urysohn's paper for publication.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Pavel Samuilovich Urysohn" and "Pavel Sergeevich Aleksandrov", MacTutor.*
+
+**Normal or regular?** The paper with the theorem was printed in 1925. It says that a Hausdorff space with a countable basis is metrizable exactly when it is normal. A year later Andrei Tychonoff showed that one may put "regular" in the place of "normal". So the theorem in the form of this tale belongs to both.
+
+*Source: D. Rolfsen, "Alternative metrization proofs", Canadian Journal of Mathematics 18 (1966), 750 to 757.*

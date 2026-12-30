@@ -27,7 +27,7 @@ TEXT = {
         things=['cây nến', 'chiếc dép', 'ấm trà', 'quả địa cầu', 'cái chổi'],
         first='đêm trước', second='đêm sau', long='thước dài d', short='thước ngắn min(d, 1)', d='khoảng cách thật', says='thước nói',
         most='mức cao nhất được tính', did='mức đã tính', room='phòng', total='cộng lại 0,68125, còn mọi phòng sau nhiều nhất 0,03125',
-        hand='kim', weight='trọng số', night='đêm', dark='tối om', with_='có trọng số', big='độ lệch lớn nhất',
+        hand='kim', weight='trọng số', night='đêm', dark='tối om', with_='theo trọng số', big='độ lệch lớn nhất',
         clerk='người gác', edge='mép thước học trò: mỗi điểm một căn phòng', lit='đèn sáng ở đây, không mẩu giấy nào ghi',
         road=[('Một nửa đêm', 'một điểm của tích'), ('Cắt ở 1', 'tập mở vẫn như cũ'), ('Trọng số giảm nửa', '1/2, 1/4, 1/8, …'),
               ('Một hóa đơn', 'không bao giờ quá 1'), ('Yêu cầu', 'ở hữu hạn phòng'), ('Quá nhiều phòng', 'không có thước nào')],

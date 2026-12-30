@@ -8,7 +8,7 @@ GREEN = '#2f7d6b'
 DASH = 'stroke-dasharray="6 5"'
 TEXT = {
     'en': dict(
-        names=['1, river', '2, square', '3, hill', '4, market', '5, bridge', '6, gate'],
+        mill='M', dark='black', names=['1, river', '2, square', '3, hill', '4, market', '5, bridge', '6, gate'],
         one='1 kilogram', number='number',
         small='small rug B', big='large rug B′', black='black: 1', white='white: 0', axis='shade', houses='house',
         little='small rug', large='large rug',
@@ -22,19 +22,19 @@ TEXT = {
                 'On the left a small ball around x in an open set U. On the right three open sets around x with a shared part',
                 'Six steps: list of rugs, good pairs, paintings, weights, one sum, two tests']),
     'vi': dict(
-        names=['1, sông', '2, quảng trường', '3, ngọn đồi', '4, chợ', '5, cây cầu', '6, cổng thành'],
+        mill='C', dark='đen', names=['1, sông', '2, quảng trường', '3, ngọn đồi', '4, chợ', '5, cây cầu', '6, cổng thành'],
         one='1 ki-lô-gam', number='bức số',
         small='thảm nhỏ B', big='thảm lớn B′', black='đen: 1', white='trắng: 0', axis='sắc độ', houses='nhà',
         little='thảm nhỏ', large='thảm lớn',
-        tests=['Lần 1: một bức tranh', 'Lần 2: ba bức đầu'], out='trắng ở ngoài U', ball='quả cầu bán kính 1/32', shared='phần chung',
+        tests=['Phép thử 1: một bức tranh', 'Phép thử 2: ba bức đầu'], out='trắng ở ngoài U', ball='quả cầu bán kính 1/32', shared='phần chung',
         road=[('Danh sách thảm', 'cơ sở đếm được'), ('Cặp tốt', 'tính cả mép'), ('Mỗi cặp một tranh', 'trong đen, ngoài trắng'),
-              ('Trọng số', '1/2, 1/4, 1/8, …'), ('Một tổng', 'thành khoảng cách'), ('Hai lần thử', 'thước vừa')],
-        titles=['Sáu bức tranh đóng khung màu xám đậm nhạt, có điểm B và M. Bên dưới ghi 0,4; 0,15; 0,05; 0; 0,03125 và 0,01',
+              ('Trọng số', '1/2, 1/4, 1/8, …'), ('Một tổng', 'thành khoảng cách'), ('Hai phép thử', 'thước vừa')],
+        titles=['Sáu bức tranh đóng khung màu xám đậm nhạt, có điểm B và C. Bên dưới ghi 0,4; 0,15; 0,05; 0; 0,03125 và 0,01',
                 'Một thanh dài một ki-lô-gam được lấp bằng một nửa, một phần tư, một phần tám và cứ thế',
                 'Hai tấm thảm trên trục số, bên trên là đường cong đi từ 0 tại 1 lên 1 tại 2, rồi xuống từ 3 đến 4',
                 'Một bảng bốn hàng bốn cột, các số từ 1 đến 25 chạy theo đường chéo. Năm ô màu cam có đinh',
                 'Bên trái: quả cầu nhỏ quanh x trong tập mở U. Bên phải: ba tập mở chứa x và phần chung của chúng',
-                'Sáu bước: danh sách thảm, cặp tốt, tranh, trọng số, một tổng, hai lần thử']),
+                'Sáu bước: danh sách thảm, cặp tốt, tranh, trọng số, một tổng, hai phép thử']),
 }
 B, M = (48, 78), (138, 42)       # the bakery and the mill in a frame of 186 by 120
 
@@ -66,7 +66,7 @@ def gallery(t, num):
             for j in range(20):
                 s.rect(x + 6 * i, y + 6 * j, 7, 7, grey(f(6 * i + 3, 6 * j + 3)))
         s.rect(x - 4, y - 4, 194, 128, 'none', '#8a6a3c', 6, 3)
-        for q, name in ((B, 'B'), (M, 'M')):
+        for q, name in ((B, 'B'), (M, t['mill'])):
             s.add(f'<circle cx="{x + q[0]}" cy="{y + q[1]}" r="12" fill="{ORANGE if name == "B" else BLUE}" stroke="#fff" stroke-width="2"/>')
             s.text(x + q[0], y + q[1] + 5.5, name, '#fff', bold=True)
         s.text(x + 93, y + 148, f'1/{2 ** (k + 1)} · {num(float(abs(BAKERY[k] - MILL[k])))} = {num(float(p), 5) if k == 4 else num(float(p))}', size=16)
@@ -137,12 +137,13 @@ def tests(t, num):
     s.rect(20, 46, 300, 218, '#fff', GREY, 1.5, 6)
     s.add(f'<ellipse cx="166" cy="146" rx="118" ry="78" fill="{GREY}" fill-opacity=".22" stroke="{INK}" stroke-width="2.5" {DASH}/>')
     s.add('<ellipse cx="166" cy="146" rx="72" ry="50" fill="#333" fill-opacity=".55"/>')
-    s.add(f'<circle cx="166" cy="146" r="30" fill="{ORANGE}" fill-opacity=".9" stroke="#fff" stroke-width="2.5" {DASH}/>')
-    s.dot(166, 146, INK, 5)
-    s.text(178, 141, 'x', size=16, italic=True)
+    s.add(f'<circle cx="166" cy="146" r="24" fill="{ORANGE}" fill-opacity=".25" stroke="{ORANGE}" stroke-width="3" {DASH}/>')
+    s.dot(166, 146, '#fff', 5)
+    s.text(178, 143, 'x', '#fff', size=16, italic=True)
+    s.text(118, 144, t['dark'], '#fff', size=14, bold=True)
     s.text(254, 116, 'U', size=18, bold=True)
     s.text(170, 252, t['out'], size=15)
-    s.poly([(136, 150), (40, 200), (40, 292), (62, 292)], 'none', ORANGE, 1.5, closed=False)
+    s.poly([(142, 152), (40, 200), (40, 292), (62, 292)], 'none', ORANGE, 1.5, closed=False)
     s.text(68, 298, t['ball'], at='start', size=15)
     s.rect(376, 46, 300, 218, '#fff', GREY, 1.5, 6)
     for k, (x, y, rx, ry, turn, colour) in enumerate(((506, 142, 100, 48, 0, BLUE), (534, 158, 98, 46, 58, ORANGE), (546, 142, 100, 48, -40, GREEN))):
