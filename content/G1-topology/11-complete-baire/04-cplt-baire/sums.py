@@ -50,12 +50,12 @@ GAME = game()
 
 
 def hunt(turns=4):
-    """The same game among fractions on the road from 0 to 1, with the flags in the order of the list, from 1/2 on.
+    """The same game among fractions on the road from 0 to 1, with the flags in the order of the list.
 
-    A flag outside the interval changes nothing. A flag in the middle sends Baire to the left.
+    Baire begins with the interval from 1/8 to 7/8. A flag outside the interval changes nothing. A flag in the middle sends him to the left.
     """
-    rows, c, r = [], F(1, 2), F(1, 2)
-    for q in LIST[2:]:
+    rows, c, r = [], F(1, 2), F(3, 8)
+    for q in LIST:
         if abs(q - c) <= r and len(rows) < turns:
             old = (c, r)
             (c, _), r = move((c, 0), r, 0, q, -1)
@@ -95,7 +95,7 @@ if __name__ == '__main__':
         assert (F(1170, 17), F(930, 17))[across] != thread
 
     # among fractions: the intervals miss the flags of the list one by one, up to the last flag that was needed
-    assert [str(row[0]) for row in HUNT] == ['1/2', '1/3', '1/5', '1/6']
+    assert [str(row[0]) for row in HUNT] == ['1/2', '1/3', '1/4', '3/11']
     for q, _, _, c, r in HUNT:
         assert all(abs(p - c) > r for p in LIST[:LIST.index(q) + 1])
     assert [str(q) for q in LIST[:7]] == ['0', '1', '1/2', '1/3', '2/3', '1/4', '3/4']

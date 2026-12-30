@@ -5,6 +5,7 @@ import kit
 from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
 from sums import GAME, HUNT, START
 
+LINES = (.02, .09, .13, .24, .31, .33, .45, .52, .6, .63, .74, .83, .86, .97)  # some residents of the castle
 BAIRE = ('dealer', dict(coat='#4b6b62', hair='#4a3a2c'))
 
 TEXT = {
@@ -12,30 +13,30 @@ TEXT = {
         dot='a dot', thread='a thread', blot='a blot', free='free', none='nothing free', far='r/2', old='radius r', new='radius r/4', cloth='thread', cm='cm',
         flag='flag', nobody='and so on: no house at the end', length='length 0', whole='full length', thin='a list of thin sets', thick='not a list of thin sets',
         sets=['the fractions', 'the residents', 'those who were sent away', 'the whole road'],
-        room='compact', inside='in all rooms', numbers=['1', '1/2', '1/3', '1/4', '1/5'],
+        room='compact', inside='a point in all rooms', numbers=['1', '1/2', '1/3', '1/4', '1/5'],
         boxes=[('Thin', 'a free disc everywhere'), ('Meagre', 'a list of thin sets'), ('The game', 'away and smaller'),
                ('Complete', 'the walk arrives'), ('Baire space', 'somebody in each region'), ('Compact rooms', 'no ruler needed')],
         titles=['Three discs, one with a dot, one with a thread and one inside a blot. The first two have a smaller free disc in them',
                 'A disc of radius r with a thread through its centre, and beside the thread a disc of radius r/4 whose centre is r/2 away',
                 'Four discs with radius 40, 10, 2.5 and 0.625 centimetres, each with a thread through the centre and the next disc beside it',
-                'Four strips. The flags 1/2, 1/3, 1/5 and 1/6 stand in the intervals, and the next interval lies beside the flag',
+                'Four strips. The flags 1/2, 1/3, 1/4 and 3/11 stand in the intervals, and the next interval lies beside the flag',
                 'A table of four sets: the fractions, the residents, those who were sent away, and the whole road',
-                'Three rooms of irregular shape, one in the other, each beside the next thread. A small region lies in all of them',
+                'Three rooms of irregular shape, one in the other, each beside the next thread. A point lies in all of them',
                 'A line with the posts 1, 1/2, 1/3 and so on, each in a small dashed interval, and the point 0',
                 'Six steps: thin, meagre, the game, complete, Baire space, compact rooms']),
     'vi': dict(
         dot='một dấu chấm', thread='một sợi chỉ', blot='một vết mực', free='trống', none='hết chỗ trống', far='r/2', old='bán kính r', new='bán kính r/4', cloth='sợi chỉ', cm='cm',
         flag='cờ', nobody='và cứ thế: cuối đường không có nhà', length='độ dài 0', whole='trọn độ dài', thin='một danh sách tập mảnh', thick='không gộp được như thế',
         sets=['các phân số', 'cư dân lâu đài', 'những ai bị mời về', 'cả con đường'],
-        room='compact', inside='nằm trong mọi phòng', numbers=['1', '1/2', '1/3', '1/4', '1/5'],
+        room='compact', inside='điểm nằm trong mọi phòng', numbers=['1', '1/2', '1/3', '1/4', '1/5'],
         boxes=[('Mảnh', 'đâu cũng còn chỗ trống'), ('Phạm trù thứ nhất', 'danh sách tập mảnh'), ('Trò chơi', 'ra xa và nhỏ đi'),
                ('Đầy đủ', 'chuyến đi tới nơi'), ('Không gian Baire', 'vùng nào cũng có người'), ('Phòng compact', 'không cần thước')],
         titles=['Ba hình tròn: một hình có dấu chấm, một hình có sợi chỉ, một hình nằm trong vết mực. Hai hình đầu chứa một hình tròn trống',
                 'Hình tròn bán kính r có sợi chỉ đi qua tâm, và bên cạnh sợi chỉ là hình tròn bán kính r/4 có tâm cách đó r/2',
                 'Bốn hình tròn bán kính 40; 10; 2,5 và 0,625 xăng-ti-mét, hình nào cũng có sợi chỉ qua tâm và hình tròn tiếp theo bên cạnh',
-                'Bốn băng. Các lá cờ 1/2, 1/3, 1/5 và 1/6 cắm trong các khoảng, khoảng tiếp theo nằm bên cạnh lá cờ',
+                'Bốn băng. Các lá cờ 1/2, 1/3, 1/4 và 3/11 cắm trong các khoảng, khoảng tiếp theo nằm bên cạnh lá cờ',
                 'Bảng gồm bốn tập: các phân số, cư dân lâu đài, những ai bị mời về, cả con đường',
-                'Ba căn phòng hình thù bất kỳ lồng vào nhau, phòng nào cũng tránh sợi chỉ kế tiếp. Một vùng nhỏ nằm trong tất cả',
+                'Ba căn phòng hình thù bất kỳ lồng vào nhau, phòng nào cũng tránh sợi chỉ kế tiếp. Một điểm nằm trong tất cả',
                 'Đường thẳng với các cột 1, 1/2, 1/3 và cứ thế, mỗi cột nằm trong một khoảng nhỏ nét đứt, và điểm 0',
                 'Sáu bước: mảnh, phạm trù thứ nhất, trò chơi, đầy đủ, không gian Baire, phòng compact']),
 }
@@ -97,7 +98,7 @@ def turns(t, num):
         scale = size / float(r)
         u, v = x + float(new[0] - centre[0]) * scale, y - float(new[1] - centre[1]) * scale
         disc(s, u, v, float(small) * scale, ORANGE, .35)
-        s.text(x - 66 if across else x - 12, y - (74 if across else 80), str(n), bold=True, at='middle' if across else 'end')
+        s.text(x - 66, y - 74, str(n), bold=True)
         s.text(x, 216, f'r = {num(float(r), 3 if r < 1 else 1 if r < 10 else 0)} {t["cm"]}', size=15)
         if k < 3:
             s.arrow(x + 76, 212, x + 104, 212, GREY, 1.8)
@@ -113,6 +114,8 @@ def flags(t, num):
         s.line(x0, y, x0 + wide, y, BLUE, 3)
         for e in (x0, x0 + wide):
             s.line(e, y - 9, e, y + 9, BLUE, 3)
+        s.text(x0, y + 26, num(float(c - r), 3), size=14, at='start')
+        s.text(x0 + wide, y + 26, num(float(c + r), 3), size=14, at='end')
         s.rect(X(d - small), y - 9, X(d + small) - X(d - small), 18, ORANGE, ORANGE, 2, opacity=.35)
         s.line(X(q), y, X(q), y - 44, INK, 2.5)
         s.poly([(X(q), y - 44), (X(q) + 24, y - 36), (X(q), y - 27)], INK)
@@ -139,13 +142,13 @@ def small(t, num):
             for m in range(31):
                 s.dot(a + (b - a) * m / 30, v, INK, 1.8)
         elif k == 1:
-            for m in range(43):
-                s.line(a + (b - a) * m / 42, v - 11, a + (b - a) * m / 42, v + 11, ORANGE, .9)
+            for m in LINES:
+                s.line(a + (b - a) * m, v - 11, a + (b - a) * m, v + 11, INK, .9)
         else:
             s.rect(a, v - 11, b - a, 22, ORANGE if k == 2 else BLUE, opacity=.75)
             if k == 2:
-                for m in range(1, 42):
-                    s.line(a + (b - a) * m / 42, v - 12, a + (b - a) * m / 42, v + 12, '#fff', .9)
+                for m in LINES:
+                    s.line(a + (b - a) * m, v - 12, a + (b - a) * m, v + 12, '#fff', .9)
     return s
 
 
@@ -166,7 +169,8 @@ def lids(t, num):
     room(318, 212, 96, 62, 1.3, BLUE, .16)
     s.curve([(196, 316), (262, 250), (330, 216), (382, 208), (474, 236)], INK, 2.5)
     room(314, 186, 30, 17, .2, ORANGE, .5)
-    s.line(326, 182, 500, 120, GREY, 1.2)
+    s.dot(316, 187, INK, 4.5)
+    s.line(322, 184, 500, 120, GREY, 1.2)
     s.text(506, 122, t['inside'], at='start', size=15)
     s.text(150, 120, t['room'], bold=True)
     return s
@@ -176,10 +180,10 @@ def posts(t, num):
     s, x0, wide = Sheet(700, 190), 50, 590
     y = 120
     s.line(x0 - 14, y, x0 + wide + 34, y, GREY, 1.5)
-    for n in range(1, 60):
+    for n in range(1, 31):
         x = x0 + wide / n
         half = wide / (n * (n + 1)) * (.42 if n > 1 else .1)
-        if n < 11:
+        if n < 7:
             s.rect(x - half, y - 20, 2 * half, 40, BLUE, opacity=.16)
             for e in (x - half, x + half):
                 s.line(e, y - 20, e, y + 20, BLUE, 1.6, '4 3')
