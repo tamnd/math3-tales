@@ -168,7 +168,7 @@ $$f^{-1}\Bigl(\bigcup_i V_i\Bigr)=\bigcup_i f^{-1}(V_i),\qquad f^{-1}\Bigl(\bigc
 ## Thử nghĩ xem
 
 1. Alice tô ba mảng phố khác, mảng nào cũng chừa hai đầu mút: từ $0$ đến $1$, từ $3$ đến $5$, và từ $4$ đến $6$. Mảng nào bắt được người đưa thư thứ hai?
-2. Một cửa hàng chỉ có hai gian, $0$ và $1$, với các tập mở là $\varnothing$, $\{1\}$ và $\{0,1\}$. Có bốn ánh xạ từ cửa hàng đến chính cửa hàng ấy. Những ánh xạ nào liên tục?
+2. Một cửa hàng chỉ có hai gian, $0$ và $1$, với các tập mở là $\varnothing$, $\{1\}$ và $\{0;1\}$. Có bốn ánh xạ từ cửa hàng đến chính cửa hàng ấy. Những ánh xạ nào liên tục?
 3. Hãy thử người đưa thư thứ hai bằng một tập đóng: quãng phố từ cổng đến nhà số 2, lấy cả hai đầu. Bạn thấy gì?
 
 ::: {.answers}
