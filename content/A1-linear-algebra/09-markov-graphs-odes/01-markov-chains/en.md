@@ -1,6 +1,8 @@
 ---
 title: The Traveller Who Asked a Coin
 form: 2
+quote: "He says that I owe him tails. I do not remember borrowing any."
+by: "Oliver's penny, after four heads"
 ---
 
 There are three squares in the city, and each of them believes that it is the middle. Clock Square has the tower. Fountain Square has a marble fountain. Book Square has a row of bookstalls and is proud of having read everything. The city never sleeps, so somebody is always walking from one of them to another, and the lamps burn all night in case he should lose his way.

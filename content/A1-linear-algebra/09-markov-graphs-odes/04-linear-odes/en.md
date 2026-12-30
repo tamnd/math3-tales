@@ -1,6 +1,8 @@
 ---
 title: The Two Vessels That Could Not Keep a Secret
 form: 2
+quote: "Every minute he comes a little nearer, and every minute he is in less of a hurry."
+by: "The cold vessel, about the hot one"
 ---
 
 Clara, who makes lamps, owns two copper vessels, and they cannot keep a secret from each other. She has put a thick copper rod between them. If one of them is hot, the other knows it within the minute.

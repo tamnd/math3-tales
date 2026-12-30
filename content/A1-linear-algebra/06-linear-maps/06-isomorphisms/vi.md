@@ -1,6 +1,8 @@
 ---
 title: Phòng giữ áo của những đường cong
 form: 2
+quote: "Trời mưa, xin quý khách đứng dưới đường cong của mình. Ai đứng dưới tấm vé thì tự chịu ướt."
+by: "Thông báo ở quầy gửi áo"
 ---
 
 Phòng giữ áo phía sau gian sảnh nhận mọi thứ treo được lên móc, và tối hôm có buổi hòa nhạc thì người ta đem gửi toàn đường cong. Sau quầy, căn phòng cứ kéo dài mãi không hết, và đường cong $a+bx+cx^2$ nào cũng có sẵn một cái móc riêng, trên móc treo thêm một chiếc dự phòng cho hôm trở trời. Ông Edmund treo đồ khách gửi, rồi đưa cho mỗi người một tấm vé có ba con số. Giáo sư Abel gửi $2+3x+5x^2$ và nhận vé $(2,3,5)$. Bà khách đứng sau giáo sư gửi $1+4x^2$ và nhận vé $(1,0,4)$.

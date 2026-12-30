@@ -1,6 +1,8 @@
 ---
 title: Bác gác đêm phải đợi những gì
 form: 2
+quote: "Chín giờ nó là chó con, nửa đêm nó là sói. Tôi nghĩ nên mời bà dậy trước khi nó thành sư tử."
+by: "Bác Hobb, thưa với bà thị trưởng"
 ---
 
 Đội kèn của lính cứu hỏa có mười một người thì chín người đánh trống. Tối mùng một tháng sáu, họ diễu một lượt qua phố Đèn Lồng, qua hiệu sách, vòng quanh đài phun nước. Khi chiếc trống cuối cùng khuất sau góc phố thì trong phố chẳng còn thứ gì đứng yên như cũ.

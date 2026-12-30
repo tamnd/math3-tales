@@ -1,6 +1,8 @@
 ---
 title: The Night of the Sixty Beans
 form: 2
+quote: "The other fifty-nine are a law of nature. I am Arthur."
+by: "The red bean"
 ---
 
 Arthur lives over the café in Clock Square, in a kitchen with one lamp, one table and four saucers that do not belong together. Every evening he asks his coin whether there will be soup. For nine evenings running the coin had said no, and so there was a bag of white beans on the shelf, soaked, dried again and a little offended.

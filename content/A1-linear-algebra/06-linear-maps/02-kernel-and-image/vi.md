@@ -1,6 +1,8 @@
 ---
 title: Những thứ biến mất khi qua cổng
 form: 2
+quote: "Nhặt được: một chấm đen. Người đến nhận khai đó là cái ô, sáng nay còn cao lắm."
+by: "Sổ của rơi ở tiệm ông Edmund"
 ---
 
 Oliver muốn đòi lại ô của mình. Cậu đã dựng cái ô đứng thẳng trước cánh cổng chuyên ép bẹp đồ vật rồi đẩy qua, và phía bên kia chỉ thấy một dấu chấm đen trên nền đá trắng.

@@ -1,6 +1,8 @@
 ---
 title: The Angle between Two Tunes
 form: 2
+quote: "According to the young man, we are not here. We shall therefore play a little louder."
+by: "The bandmaster, under the window"
 ---
 
 Oliver had owned a protractor for three weeks, and there was hardly a corner left in the village that he had not measured. He had done the church roof, a slice of cheese, and the nose of Professor Abel, who kept still for it. On Sunday he carried the thing up to the second floor of the small theatre on the west square, where a window stood open and somebody was playing the piano.

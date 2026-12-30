@@ -1,6 +1,8 @@
 ---
 title: Khi cả thế giới co lại
 form: 2
+quote: "Cậu ấy chưa ăn sáng, thế là vặn cho thị trấn to gấp đôi. Giờ thì cả thị trấn chưa ai ăn sáng."
+by: "Bác thợ bánh bằng gỗ, cạnh cái khuôn to tướng"
 ---
 
 Thị trấn nằm trên một tấm ván dài bằng cái giường, còn nhà thờ thì cao bằng cái ấm trà. Giáo sư dựng thị trấn vào một mùa đông ông tìm mãi không ra cặp kính, nên phố xá hơi xiêu vẹo, còn tiệm bánh thì có đến hai cửa trước. Sau một trong hai cửa ấy là bác thợ bánh, đẽo bằng gỗ và dài bằng ngón tay. Thứ gì ở đây cũng được đo vừa khít. Quanh quảng trường quấn một dải ruy băng, mái tiệm bánh mới sơn, và trong lò có một cái khuôn đựng đúng một thìa bột.

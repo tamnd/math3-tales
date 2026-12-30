@@ -1,6 +1,8 @@
 ---
 title: Những cây cầu biết càu nhàu
 form: 2
+quote: "Đảo chúng tôi là đất liền. Xin cho biết trước thứ Sáu, ba hòn đảo kia liệu có ấm lên được không."
+by: "Thư của Hội đồng, cả bốn đảo cùng ký"
 ---
 
 Giữa sông có bốn hòn đảo, và đảo nào cũng tự nhận mình là đất liền. Đó là đảo Cò, đảo Ngỗng, đảo Sậy và đảo Hành. Năm cây cầu nối các đảo với nhau. Lễ khánh thành cây cầu nào cũng có một bài diễn văn chúc mừng mấy hòn đảo xa xôi từ nay được nối vào đất liền.

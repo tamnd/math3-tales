@@ -1,6 +1,8 @@
 ---
 title: The Cloakroom of the Curves
 form: 2
+quote: "In the rain you may stand under your curve. Standing under your ticket is at your own risk."
+by: "Notice at the cloakroom counter"
 ---
 
 The cloakroom behind the hall takes anything that can be hung on a hook, and on the night of the concert it took curves. Behind the counter the room has no end, and every curve $a+bx+cx^2$ has a hook of its own there, with a spare one on it for bad weather. Edmund hung up what the guests had brought, and each guest received a ticket with three numbers. Professor Abel had come in $2+3x+5x^2$ and got the ticket $(2,3,5)$. The lady behind him had come in $1+4x^2$ and got $(1,0,4)$.

@@ -1,6 +1,8 @@
 ---
 title: The Clerk Who Multiplied by One
 form: 2
+quote: "People ask whether I check my results. I do, twice, and it makes no difference."
+by: "The clerk at the second window, who multiplies by one"
 ---
 
 The clerk at the second window had the best place in the whole factory, because it was his duty to multiply everything by one. He had done it without a mistake for thirty years. The clerk at the first window multiplied by three. He was thin, and he had no time for a newspaper.

@@ -1,6 +1,8 @@
 ---
 title: Cái bóng của ngọn tháp
 form: 2
+quote: "Tôi không được rời đồng hồ, súp không được rời con đường. Ở giữa là đám tầm ma và một cậu bé."
+by: "Ông trông tháp đồng hồ"
 ---
 
 Người trông tháp đồng hồ không được rời cái đồng hồ nửa bước, thành ra súp phải tự tìm đến với ông. Súp đi trên con đường cũ, trong cái liễn xanh quấn khăn, nhờ xe của bác hàng bánh. Con đường thẳng tắp nhưng không chạy qua tháp. Đến một quãng nào đó xe phải dừng, rồi phải có người bưng liễn súp băng qua cánh đồng.

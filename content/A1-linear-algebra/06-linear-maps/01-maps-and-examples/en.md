@@ -1,6 +1,8 @@
 ---
 title: The Gate That Kept Two Rules
 form: 2
+quote: "I was put on a tray and pushed through a gate, and I came out one step to the right. I had not planned to go anywhere."
+by: "Nothing, on the tray"
 ---
 
 Edmund had owned his shop for thirty years before he moved the largest cupboard and found a door behind it. This hurt his feelings, because he was a locksmith as well as a trader, and he had believed that he knew all his doors by name.

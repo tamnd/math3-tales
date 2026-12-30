@@ -1,6 +1,8 @@
 ---
 title: When the Whole World Shrinks
 form: 2
+quote: "He had no breakfast, so he doubled the town. Now the whole town has no breakfast."
+by: "The wooden baker, beside a very large tin"
 ---
 
 The town stood on a board as long as a bed, and its church was as high as a teapot. The professor had built it in a winter when he could not find his spectacles, so the streets were a little crooked, and the bakery had two front doors. Behind one of them stood the baker, who was carved from wood and as long as a finger. Everything in it had been made to measure. There was a ribbon round the square, paint on the roof of the bakery, and in the oven a tin with one spoonful of dough.

@@ -1,6 +1,8 @@
 ---
 title: The Arrow That Would Not Turn
 form: 2
+quote: "According to the map this is the bakery. The ducks see it differently."
+by: "Oliver, in the pond"
 ---
 
 The town council had asked for a map that would never tear, so the printer printed one on rubber. Then he hung it up to dry by its top right corner, went away for the winter, and forgot it. All winter the map hung there and thought about nothing, and its own weight pulled it longer and longer from corner to corner. In spring they laid it on a table in Professor Abel's factory, the red brick shed at the end of the lane. It was three times as long from corner to corner as it had been, and the rubber was too old to go back.

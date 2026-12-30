@@ -1,6 +1,8 @@
 ---
 title: Đêm của sáu mươi hạt đậu
 form: 2
+quote: "Năm mươi chín hạt kia là quy luật tự nhiên. Còn tôi là Arthur."
+by: "Hạt đậu tô đỏ"
 ---
 
 Ông Arthur ở ngay trên quán trà bên quảng trường Đồng Hồ, trong một gian bếp có một ngọn đèn, một cái bàn và bốn chiếc đĩa nhỏ chẳng chiếc nào cùng bộ với chiếc nào. Tối nào ông cũng hỏi đồng xu xem có nấu canh không. Đã chín tối liền đồng xu bảo không, nên trên giá vẫn còn nguyên một túi đậu trắng, ngâm rồi lại phơi, trông có vẻ hơi dỗi.

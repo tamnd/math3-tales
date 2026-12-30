@@ -1,6 +1,8 @@
 ---
 title: The Cat Who Came Out Sideways
 form: 2
+quote: "First he looks at me, then at the wall, then he shows me his back. I am only milk, but I do notice."
+by: "The saucer behind the round gate"
 ---
 
 Euclid the cat went through the round gate with his face to the milk, and came out with his face to the wall. He looked at the wall for some time, as if he had wanted it. Then he walked round the gate and went through it again, and now he had his back to the milk. After the fourth time he saw the milk in front of him, and he drank it like somebody who has made no mistakes.

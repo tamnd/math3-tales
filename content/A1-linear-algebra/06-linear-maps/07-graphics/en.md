@@ -1,6 +1,8 @@
 ---
 title: The Village inside the Screen
 form: 2
+quote: "The whole village moved house this morning. East is still where I left it."
+by: "The weathercock on the bell tower"
 ---
 
 The bell tower of Red Roof Village fell over shortly after four, and nobody in the village noticed.

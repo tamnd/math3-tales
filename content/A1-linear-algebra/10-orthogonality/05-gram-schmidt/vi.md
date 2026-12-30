@@ -1,6 +1,8 @@
 ---
 title: Chỉnh lại những con đường xiên
 form: 2
+quote: "Thanh thứ tư: đã bớt hai cái bóng, còn lại số 0. Mời chủ gỗ đến nhận lúc nào cũng được."
+by: "Biên lai của xưởng bác William"
 ---
 
 Ba thanh gỗ tần bì dựng ở góc xưởng của bác William, thanh nọ ngả vào thanh kia như ba ông khách ra về sau cùng của một đám cưới.

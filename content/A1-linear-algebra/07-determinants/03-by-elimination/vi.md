@@ -1,6 +1,8 @@
 ---
 title: Đẩy cho đơn giản rồi mới đo
 form: 2
+quote: "Chúng tôi không hề ăn vụng. Xin hỏi cậu bé vừa dọn dẹp mấy con số."
+by: "Đơn kêu oan của lũ chuột kho thóc"
 ---
 
 Kho thóc ấy do một ông không ưa góc vuông vẽ kiểu, và người thợ xây đã không dám hỏi vì sao. Chẳng bức tường nào đứng thẳng. Muốn mở cửa phải đẩy ngược lên dốc. Có quả bóng vừa đặt xuống nền đã tự lăn đi, và từ hôm đó chưa ai thấy lại. Ông chủ kho chỉ cần biết một điều. Đến mùa gặt, kho chứa được mấy xe thóc?

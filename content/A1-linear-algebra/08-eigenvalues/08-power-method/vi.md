@@ -1,6 +1,8 @@
 ---
 title: Cái thùng phải ăn lại phiếu của chính mình
 form: 2
+quote: "Tôi vừa trả lời xong, họ nhét luôn câu trả lời vào lại rồi hỏi tôi nghĩ sao."
+by: "Cái thùng niêm phong, đơn khiếu nại gửi nhà ga"
 ---
 
 Cái thùng gỗ đóng đinh bảy chỗ, quấn dây thép, lại còn niêm phong bằng sáp đỏ, và người niêm phong rõ ràng rất coi trọng việc của mình. Bên trái thùng có một khe ghi chữ VÀO, bên phải có một khe ghi chữ RA. Nhét vào một tờ phiếu viết hai con số thì bên trong có cái gì đó ụt ịt lăn một vòng, rồi một tờ phiếu khác thò ra, cũng viết hai con số.

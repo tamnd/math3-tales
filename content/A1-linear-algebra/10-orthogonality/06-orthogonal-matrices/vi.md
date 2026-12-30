@@ -1,6 +1,8 @@
 ---
 title: Cỗ máy giữ nguyên khoảng cách
 form: 2
+quote: "Tôi cân vẫn nặng y như lúc sáng, thế mà cái khuôn làm như không quen."
+by: "Người bánh gừng, sau lần chạy máy thứ nhất"
 ---
 
 Cái khuôn thiếc trong bếp giáo sư Abel già hơn cả giáo sư, và ngần ấy năm khuôn chưa một lần nhìn nhầm người bánh gừng. Bánh nướng xong, người ta úp khuôn lên. Vừa khít thì là người bánh gừng. Không vừa thì chỉ còn là một miếng bánh quy méo.

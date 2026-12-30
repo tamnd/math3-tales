@@ -1,6 +1,8 @@
 ---
 title: The Machine That Kept Every Distance
 form: 2
+quote: "I weigh exactly what I weighed this morning, and yet the tin pretends not to know me."
+by: "The gingerbread man, after the first machine"
 ---
 
 The tin cutter in Professor Abel's kitchen is older than the professor, and in all these years it has not once been wrong about a gingerbread man. After the baking one lays it over him. If it fits, he is a gingerbread man. If it does not fit, he is a biscuit.

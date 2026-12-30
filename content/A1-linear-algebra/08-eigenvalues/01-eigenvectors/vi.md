@@ -1,6 +1,8 @@
 ---
 title: Mũi tên không chịu đổi phương
 form: 2
+quote: "Theo bản đồ thì đây là tiệm bánh. Lũ vịt thì không nghĩ thế."
+by: "Oliver, giữa ao"
 ---
 
 Hội đồng thị trấn đặt in một tấm bản đồ không bao giờ rách, nên ông thợ in đem in lên cao su. In xong, ông treo góc trên bên phải vào một cái đinh cho khô, rồi đi vắng cả mùa đông và quên khuấy. Suốt mùa đông tấm bản đồ treo lủng lẳng, chẳng nghĩ ngợi gì, cứ nặng trĩu mà tự kéo mình dài mãi theo đường chéo. Mùa xuân, người ta trải tấm cao su lên bàn trong xưởng của giáo sư Abel, căn nhà gạch đỏ ở cuối ngõ. Đường chéo từ góc nọ đến góc kia đã dài gấp ba, còn cao su thì già quá rồi, không co lại được nữa.

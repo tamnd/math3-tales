@@ -1,6 +1,8 @@
 ---
 title: Thế giới nằm ngoài một thế giới
 form: 2
+quote: "Hướng nào tôi cũng đã đi thử. Xin báo cáo: thế giới toàn là giấy."
+by: "Con kiến trên bàn đọc sách"
 ---
 
 Đối với một tờ giấy, trên đời này ngoài tờ giấy ra chẳng còn gì khác. Con kiến sống trên đó đi được sang phải, sang trái, lên đầu trang, xuống cuối trang, và đi chéo kiểu nào cũng được. Nếu tờ giấy rộng vô tận, con kiến có đi cả năm thì dưới chân vẫn là giấy.

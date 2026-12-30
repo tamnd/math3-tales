@@ -1,6 +1,8 @@
 ---
 title: Mảnh đất biến thành hình bình hành
 form: 2
+quote: "Hai cạnh tôi đo đúng cả. Còn cỏ đi đâu mất thì không phải việc của tôi."
+by: "Một trong mười một cây thước của bác đo đất"
 ---
 
 Bác đo đất có mười một cây thước, và bác từng giận nhau với cả mười một cây. Bác sống ngoài thị trấn, trong căn nhà nhỏ có lúa mì vây ba mặt. Bản đồ treo kín tường, có tấm cũ đến mức vài con sông trên đó nay đã chảy lối khác. Bác chẳng giấu nghề, cũng chẳng khoe chữ. Bác chỉ có một nghề: người ta hỏi ruộng nhà mình rộng bao nhiêu, bác đo rồi trả lời.

@@ -1,6 +1,8 @@
 ---
 title: What the Night Watchman Must Wait For
 form: 2
+quote: "At nine it was a puppy and at midnight a wolf. I thought that you might like to be woken before the lion."
+by: "Mr Hobb, to the mayor"
 ---
 
 The band of the fire brigade had eleven players, and nine of them played the drum. On the first evening of June they marched once through Lamp Street, past the bookshop and round the fountain. When the last drum had gone round the corner, nothing in the street stood as it had stood before.

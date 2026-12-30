@@ -1,6 +1,8 @@
 ---
 title: Hai lần biến đổi một mảnh đất
 form: 2
+quote: "Lúc ngủ thì tôi nằm trên ghế, lúc dậy thì tôi nằm dưới bãi cỏ. Chắc có người vừa làm tính cộng."
+by: "Mèo Euclid"
 ---
 
 Bê một tấm cỏ thì phải để mặt xanh lên trên. Oliver học được điều ấy ở cầu thang, nên lúc bước vào sảnh của những cánh cổng, cậu có một tấm cỏ vuông mỗi chiều một mét trên khay và khá nhiều đất trên tóc. Bác đo đất muốn có một bãi cỏ sau nhà. Bác chỉ mua một tấm, vì một tấm thì rẻ, phần còn lại để hai cánh cổng ở cuối sảnh lo.

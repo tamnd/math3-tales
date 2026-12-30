@@ -1,6 +1,8 @@
 ---
 title: One Gate, Two Descriptions
 form: 2
+quote: "Every number in this plan is correct. Please lie down before you read it."
+by: "The second draughtsman, from the hammock"
 ---
 
 Professor Abel, the old mathematician who came to the shop on most evenings, read both plans, held them against the light, and asked in which corner of the workshop the draughtsmen had been sitting.

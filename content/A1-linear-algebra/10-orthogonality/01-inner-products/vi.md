@@ -1,6 +1,8 @@
 ---
 title: Đo góc giữa hai bản nhạc
 form: 2
+quote: "Theo cách tính của cậu bé kia thì chúng tôi không có mặt. Vậy xin phép thổi to hơn một chút."
+by: "Ông trưởng ban kèn đồng, dưới cửa sổ"
 ---
 
 Oliver mới có chiếc thước đo góc được ba tuần, mà cả làng đã chẳng còn mấy góc cho cậu đo. Cậu đo mái nhà thờ, đo một miếng pho mát, đo cả mũi giáo sư Abel, và giáo sư đã ngồi rất yên cho cậu đo. Chủ nhật ấy, cậu mang thước leo lên tầng hai nhà hát nhỏ ở quảng trường phía tây, nơi có một ô cửa sổ mở toang và ai đó đang chơi dương cầm.

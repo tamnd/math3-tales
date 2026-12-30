@@ -1,6 +1,8 @@
 ---
 title: Quyển sổ cái của những cánh cổng
 form: 2
+quote: "Người ta bảo tôi xuống cuối hàng mà đứng. Tôi đi từ hôm thứ Hai."
+by: "Một ông khách, vẫn đang đi dọc hàng người"
 ---
 
 Ông Edmund có một quyển sổ cái nặng đến nỗi có lần người ta mượn về để chặn chân lều. Thứ gì vào cửa hàng thì ghi bên trái, thứ gì ra thì ghi bên phải, và cuối mỗi trang hai bên phải bằng nhau. Hôm nào không bằng thì hôm ấy ông Edmund bỏ cơm.

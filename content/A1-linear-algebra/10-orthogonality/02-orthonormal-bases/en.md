@@ -1,6 +1,8 @@
 ---
 title: The Perfect Rulers
 form: 2
+quote: "We ordered a plank. They have delivered a builder."
+by: "The ducks, all eleven"
 ---
 
 William the builder was standing in the duck pond, up to his knees, with a plank in his arms, and eleven ducks were looking at him as if he had come about the rent. The plank was new. It was exactly five metres long. One end should have been on the post at the edge of the pond and the other end on the doorstep of the duck house, which stands out in the water on four legs.

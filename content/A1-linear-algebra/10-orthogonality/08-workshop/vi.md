@@ -1,6 +1,8 @@
 ---
 title: Căn phòng cuối hành lang
 form: 2
+quote: "Chuyện bánh quy tớ có khai gì đâu. Tớ chỉ đưa cho cậu ấy bốn con số thôi mà."
+by: "Oliver, lúc vẫn còn yên tâm"
 ---
 
 Sau cánh cửa là một căn phòng thoảng mùi dầu máy và mùi táo. Trên bàn có tấm gương chỉ to bằng lát bánh mì, gắn trên một cái trục, lấy một ngón tay cũng xoay được. Khách vừa bước vào, giáo sư Abel bao giờ cũng đưa ngay cho một thứ gì để xoay, vì như thế khách sẽ để yên mấy cái đồng hồ.

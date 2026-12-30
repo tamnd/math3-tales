@@ -1,6 +1,8 @@
 ---
 title: Những chiếc thước hoàn hảo
 form: 2
+quote: "Chúng tôi đặt một tấm ván. Người ta lại giao đến một bác thợ xây."
+by: "Lũ vịt, đủ mười một con"
 ---
 
 Bác thợ xây William đang đứng giữa ao vịt, nước ngập đến đầu gối, hai tay ôm một tấm ván, còn mười một con vịt thì nhìn bác như nhìn người đến đòi tiền thuê nhà. Tấm ván còn mới nguyên, dài đúng năm mét. Đáng lẽ một đầu ván phải gác lên cây cọc bên bờ ao, đầu kia gác lên bậc cửa nhà vịt. Nhà vịt đứng ngoài kia, trên bốn cái chân ngâm dưới nước.

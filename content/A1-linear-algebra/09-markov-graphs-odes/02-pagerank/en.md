@@ -1,6 +1,8 @@
 ---
 title: Who Is the Most Famous Person in the City?
 form: 2
+quote: "We voted for honesty, for character and for a warm bun. The bun was excellent."
+by: "A cousin of the Baker"
 ---
 
 The newspaper asked its readers who was the most famous person in the city, and by nine o'clock in the evening three people had already won. The Baker had won because everybody eats bread. The Captain of the ferry had won because everybody wants to reach the other bank. The Astronomer had won some years before, he said, but nobody had noticed.

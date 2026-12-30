@@ -1,6 +1,8 @@
 ---
 title: The Shadow of the Tower
 form: 2
+quote: "I may not leave the clock, and the soup may not leave the road. Between us there are nettles and a boy."
+by: "The keeper of the clock tower"
 ---
 
 The keeper of the clock tower may not leave his clock, and so his soup has to go to him. It travels along the old road on the baker's cart, in a blue pot with a cloth round it. The road is straight and does not pass the tower. At some place of the road the cart stops, and from there somebody must carry the pot across the field.

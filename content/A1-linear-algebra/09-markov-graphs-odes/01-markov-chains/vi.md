@@ -1,6 +1,8 @@
 ---
 title: Người du hành chọn đường bằng đồng xu
 form: 2
+quote: "Cậu ấy bảo tôi còn nợ một lần sấp. Tôi chẳng nhớ đã vay ai bao giờ."
+by: "Đồng xu của Oliver, sau bốn lần ngửa"
 ---
 
 Thành phố có ba quảng trường, và quảng trường nào cũng tin mình mới là trung tâm. Quảng trường Đồng Hồ có ngọn tháp. Quảng trường Đài Phun Nước có đài phun bằng đá cẩm thạch. Quảng trường Sách có một dãy sạp sách cũ và lấy làm hãnh diện vì đã đọc hết mọi thứ. Thành phố này không bao giờ ngủ. Lúc nào cũng có người đi từ quảng trường này sang quảng trường kia, nên đèn đường thắp suốt đêm, phòng khi người ấy lạc lối.

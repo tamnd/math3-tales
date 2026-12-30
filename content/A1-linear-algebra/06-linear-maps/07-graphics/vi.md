@@ -1,6 +1,8 @@
 ---
 title: Ngôi làng trong màn hình
 form: 2
+quote: "Sáng nay cả làng dọn nhà đi chỗ khác. Hướng đông thì vẫn y nguyên."
+by: "Con gà chỉ gió trên nóc tháp chuông"
 ---
 
 Hơn bốn giờ chiều, tháp chuông Làng Mái Đỏ đổ kềnh ra, mà trong làng không một ai hay biết.
