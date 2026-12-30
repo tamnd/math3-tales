@@ -29,9 +29,9 @@ TEXT = {
                t7='The road of this tale', road=[('Two lists', 'one day in both'), ('Table of 12 cells', 'each cell once'), ('Helpers', 'the day by adding'), ('Common divisor', 'some cells stay empty'),
                                                  ('Four dials', '420 days'), ('Products too', 'units, squares')]),
     'vi': dict(t1='Hai mặt số trên cửa bếp', d3='3 vạch', d4='4 vạch', both='có ở cả hai: ngày 11', t2='Các ngày đi qua bảng', second='vị trí trên mặt số {} vạch', first='mặt số',
-               t3='Hai ngày giúp việc', day='ngày', plus='cộng', eq='35 = 11 + 2 · 12', t4='Hai mặt số 4 vạch và 6 vạch', never='không ngày nào ghé', visited='ghé một lần trong 12 ngày',
+               t3='Hai ngày trợ giúp', day='ngày', plus='cộng', eq='35 = 11 + 2 · 12', t4='Hai mặt số 4 vạch và 6 vạch', never='không ngày nào ghé', visited='có một ngày ghé',
                t5='Cuốn sổ ghi tên khách', again='cả bốn gộp lại: 420 ngày', t6='Mọi thứ đi riêng từng mặt số', unit='khả nghịch', root='bình phương bằng 1',
-               t7='Con đường của truyện này', road=[('Hai danh sách', 'một ngày có ở cả hai'), ('Bảng 12 ô', 'mỗi ô đúng một ngày'), ('Ngày giúp việc', 'cộng lại ra ngày'), ('Có ước chung', 'có ô bỏ trống'),
+               t7='Con đường của truyện này', road=[('Hai danh sách', 'một ngày có ở cả hai'), ('Bảng 12 ô', 'mỗi ô đúng một ngày'), ('Ngày trợ giúp', 'cộng lại ra ngày cần tìm'), ('Có ước chung', 'có ô bỏ trống'),
                                                     ('Bốn mặt số', '420 ngày'), ('Cả phép nhân', 'khả nghịch, bình phương')]),
 }
 
@@ -74,20 +74,21 @@ def draw(lang, t, num):
         x, y = x0 + w * (d % 4) + w / 2, y0 + h * (d % 3) + h / 2
         s.text(x, y + 6, d, bold=True, size=19)
         if d < 11:
-            s.arrow(x + 18, y + 13, x + w / 2 + 8, y + h / 2 + 6, BLUE, 2, head=8)
+            out = d % 4 == 3 or d % 3 == 2
+            s.arrow(x + 18, y + 13, x + w / 2 + (14 if out else 8), y + h / 2 + (11 if out else 6), INK if out else BLUE, 2.8 if out else 2, head=8)
     s.save('02', lang, t['t2'])
 
     s = Sheet(700, 232)
-    for x, mul, d in ((44, 2, 4), (290, 3, 9)):
+    for x, mul, d in ((40, 2, 4), (276, 3, 9)):
         s.text(x - 14, 98, f'{mul} ×', bold=True, size=20)
-        dial(s, x + 54, 92, 44, 3, d % 3, BLUE)
-        dial(s, x + 150, 92, 44, 4, d % 4, ORANGE)
-        s.text(x + 102, 30, f'{t["day"]} {d}', bold=True)
-    s.text(252, 98, '+', bold=True, size=22)
-    s.text(500, 98, '=', bold=True, size=22)
-    dial(s, 558, 92, 44, 3, 2, BLUE)
-    dial(s, 650, 92, 44, 4, 3, ORANGE)
-    s.text(604, 30, f'{t["day"]} 11', bold=True)
+        dial(s, x + 50, 92, 40, 3, d % 3, BLUE)
+        dial(s, x + 136, 92, 40, 4, d % 4, ORANGE)
+        s.text(x + 93, 30, f'{t["day"]} {d}', bold=True)
+    s.text(234, 98, '+', bold=True, size=22)
+    s.text(470, 98, '=', bold=True, size=22)
+    dial(s, 530, 92, 40, 3, 2, BLUE)
+    dial(s, 616, 92, 40, 4, 3, ORANGE)
+    s.text(573, 30, f'{t["day"]} 11', bold=True)
     s.text(350, 180, '2 · 4 + 3 · 9 = 35', bold=True, size=18)
     s.text(350, 210, t['eq'], size=16)
     s.save('03', lang, t['t3'])

@@ -41,6 +41,8 @@ if __name__ == '__main__':
     assert prod(BELLS) == 420 and HELP == [280, 105, 336, 120] and sum(HELP) == 841
     assert 2 * 280 + 105 + 6 * 120 == 1385 == 3 * 420 + 125 and [125 % n for n in BELLS] == [2, 1, 0, 6]
     assert 4 * 5 * 7 == 140 and 140 % 3 == 2 and 280 % 3 == 1
+    assert 105 % 4 == 1 and (84 % 5, 4 * 84, 336 % 5) == (4, 336, 1) and (60 % 7, 2 * 60, 120 % 7) == (4, 120, 1)
+    assert 1 % 3 == 4 % 3 and 1 % 3 != 5 % 3
     assert ROOTS15 == [1, 4, 11, 14] and len(UNITS15) == 8 == phi(3) * phi(5)
     assert [(x % 3, x % 5) for x in ROOTS15] == [(1, 1), (1, 4), (2, 1), (2, 4)]
     assert all(phi(m * n) == phi(m) * phi(n) for m in range(1, 25) for n in range(1, 25) if gcd(m, n) == 1)
