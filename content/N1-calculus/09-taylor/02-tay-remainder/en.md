@@ -1,227 +1,174 @@
 ---
 title: How Wrong Can It Be?
+form: 2
+quote: "I am never lost by more than two streets. That is why nobody has to come and look for me."
+by: "A postman who carries letters at night"
 ---
 
-::: sofar
-**The story so far.** On Saturday at noon the post comes down from the mountain. The snow lies flat over the way, and somebody must put poles for her, each as long as the ground is deep. Of the old chart there is only one corner left. From its numbers the copyist Quilsev has drawn the way three times, and at the gate the three copies agree. Far out each of them says something else.
+Over the copyist's desk hung a sentence in a frame. *To know how wrong I am, I would first have to know what is right.* It had been written in beautiful letters, and somebody had drawn a red line through it. The somebody was the copyist.
+
+On this day the swimming bath had ordered a wave. It was to be sawn out of planks and hung over the entrance, one metre high above the middle line, and it was to run three metres to the right of its nail. The mice had eaten the drawing. The manager wrote that the wave had to fit a frame that was already on the wall, and that the frame would forgive one centimetre. Would the copyist please state in writing how wrong her copy would be?
+
+Oliver found this unfair. If she knew the mistake, she could take it away, and then there would be none. How can anybody say how wrong a copy is without knowing the right curve?
+
+## The driver who would not say where he went
+
+One can say it with two words, and these are "at most". Chapter 8 had a driver like that. He does not know which way he took, but he never drove faster than $60$ kilometres an hour, and he drove for half an hour. So he is at most $30$ kilometres away. Nobody has to know where he is. A limit for the speed gives a limit for the distance.
+
+::: {.verse}
+**The Driver**
+
+| "The road was dark. I cannot say
+|     Which way I went," he said,
+| "But sixty was, for all the way,
+|     The most. The signs were red."
+|
+| He drove for half an hour. So
+|     At thirty, then, we drew
+| A ring. Just where, we do not know,
+|     But "not outside" is true.
 :::
 
-Over the table of the copyist hung a frame. One would have expected a picture in it, or a certificate. In it stood, in beautiful letters, *I'd have to know the right one first*, and through the letters went a thick red line.
+![Figure 1. The way of the driver. He can be anywhere between the two lines, and after half an hour at most 30 kilometres from the start.](figs/01-en.svg)
 
-"What's that?" asked Oliver on Monday at eight.
+For the wave one needs such a limit too. The curve is $\sin x$, and one unit is one metre. Its slope is $\cos x$, its bend is $-\sin x$, and so on in a circle of four. (These rules are proved in Chapter 16. Here we take them on trust.) A sine or a cosine is never greater than $1$ and never less than $-1$. So the copyist knew something about the wave without having seen it: *each of its derivatives stays between $-1$ and $1$, at each place.* Such a limit we call a **cap**.
 
-"The sentence that nobody says in this room," said Quilsev. "Whoever says it owes everybody a bun. My master hung it up."
+## Down the stairs
 
-She had not slept. On the table lay a sheet with the way on it, and it was a fine sheet, with a hill and the beginning of a hollow. Below it, on the right, was printed what was printed below every sheet in Nearly:
+Her first copy came from the numbers $0,1,0,-1,0$ at the nail:
 
-*This copy is wrong by at most* ........ *Signed:* ........
+$$T_4(x)=x-\frac{x^3}{6}.$$
 
-There was nothing in the gaps.
+She did not look at the wave now, and not at the copy. She looked at the difference $d$, the wave minus the copy. This is the mistake, and it has two good properties. At the nail its height, its slope, its bend, its third and its fourth number are all $0$, because there the copy has the same numbers as the wave. And its fifth derivative is that of the wave alone, because a polynomial of degree $3$ has no fifth derivative left. So the fifth derivative of $d$ has the cap $1$.
 
-"I may not give it away like this," she said. "It's the law. And it's a good law. If somebody saws a pole by my sheet, he wants to know how far he can trust it. In summer I take the sheet under my arm, and a ruler, and I walk along beside the way and look. In winter one walks on the tablecloth."
+Now she went down, one step at a time. Let $s$ be the way from the nail.
 
-"But then you can't do it at all!" said Oliver. "To say how wrong it is, you'd have to know the right one f..."
+- The fourth derivative of $d$ starts at $0$, and its slope is at most $1$. Like the driver, after the way $s$ it is at most $s$.
+- The third derivative starts at $0$, and its slope is at most $s$. Now $\frac{s^2}2$ also starts at $0$, and its slope is exactly $s$. If two start at the same height and one never climbs faster than the other, then it never gets above the other. So the third derivative is at most $\frac{s^2}2$.
+- In the same way the bend of $d$ is at most $\frac{s^3}6$, because this has the slope $\frac{s^2}2$.
+- The slope of $d$ is at most $\frac{s^4}{24}$.
+- And $d$ itself is at most $\frac{s^5}{120}$.
 
-He put his hand over his mouth. It was too late.
+Downwards it is the same with a minus sign, and to the left of the nail everything is mirrored. At the end of the sign, at $s=3$, the steps have these heights:
 
-"Five buns," said the cat's side of the table, where Professor Abel was sitting.
+| Step | Fourth derivative | Third | Bend | Slope | The mistake $d$ |
+|---|---:|---:|---:|---:|---:|
+| At most | $s$ | $\frac{s^2}{2}$ | $\frac{s^3}{6}$ | $\frac{s^4}{24}$ | $\frac{s^5}{120}$ |
+| At $s=1$ | 1 | 0.5 | 0.167 | 0.042 | 0.008 |
+| At $s=3$ | 3 | 4.5 | 4.5 | 3.4 | 2.0 |
 
-## The next line
+![Figure 2. The stairs. Each curve is the slope of the next one, and each starts at 0. The last one is the limit for the mistake.](figs/02-en.svg)
 
-While the buns were being fetched, Oliver was ashamed, and that always made him quick.
+One metre from the nail the copy is wrong by at most $8$ millimetres. Nobody had to know the wave for that. Three metres from the nail it can be wrong by two metres, and with such a wave one could frighten the bathers. She needed more numbers. Nothing on the stairs depends on the $4$. If the copy uses $n$ derivatives and $M$ is a cap for the next one on the whole way, then the same steps lead to
 
-"It's quite easy," he said, when he had come back. "The second copy is wrong because the third line is missing. So the mistake *is* the third line. You only have to work out one line more than you draw, and you write that one down below."
+$$|f(x)-T_n(x)|\le M\cdot\frac{s^{n+1}}{(n+1)!},\qquad s=|x-a|.$$
 
-It was so simple that nobody could think of anything against it. Even the copyist had stopped chewing.
+This we call the promise of the copy. For the wave $M=1$ always works.
 
-"Try it with something where we know the right one," said the professor. "One is allowed to *know* it. One may only not say so."
+| The copy ends with | Its height at 3 metres | Promise: wrong by at most | True mistake |
+|---|---:|---:|---:|
+| $x^3$ | −1.5000 | 2.0250 | 1.6411 |
+| $x^5$ | 0.5250 | 0.4339 | 0.3839 |
+| $x^7$ | 0.0911 | 0.0542 | 0.0500 |
+| $x^9$ | 0.1453 | 0.0044 | 0.0042 |
+| $x^{11}$ | 0.1409 | 0.0003 | 0.0002 |
 
-So Oliver took his slip from yesterday, $x\cdot x\cdot x$ from the place one, with its four lines $1$, $3u$, $3u^2$, $u^3$. "I draw only the first. The level one. One step to the side it says one, and the right one is eight. So it's seven wrong." He looked at the next line. "Three."
+The copyist could see only the first three columns. The last one was measured much later, when somebody found the old wave in a cellar. She took the row with $x^9$, wrote *wrong by at most 5 millimetres* into the corner of the sheet, and signed.
 
-"Seven isn't three," said Alice.
+![Figure 3. The wave in grey and four of its copies. At three metres the copy with the ninth power is on the wave as far as the eye can see.](figs/03-en.svg)
 
-"I can see that." He drew two lines. One and three was four. "Four wrong. And the next line says... three." He put down the pencil. "It says three again. It's too little both times. It isn't the mistake. It's only the *beginning* of the mistake."
+## Oliver's shorter way
 
-He ate his own bun, and he did not enjoy it.
+Oliver had looked at the table and found that the stairs were not needed. After $x^9$ the next piece would be $\frac{x^{11}}{11!}$, and at $x=3$ this is $0.0044$. So the mistake is at most the first piece that is left out! He offered to sign the horn of the last tale by this rule. Its copy $T_2=1+x+\frac12x^2$ has at the mouth, at $x=1$, the height $2.5$. The next piece is $\frac16x^3$, and with ten centimetres for one unit that is $1.7$ centimetres.
 
-But Alice was looking at the seven. "One step to the side," she said, "and it has gone up by seven. So on the average it climbed with seven. And the slope is three at the beginning. At the end it's twelve. Then *somewhere* on the way..."
+But the radius of the horn is $27.2$ centimetres there, and that of the copy $25$. The mistake is $2.2$ centimetres.
 
-"Eighteen!" cried Oliver. "My eighteen! I drove slower and I drove faster, and so I drove eighteen in between! Somewhere it climbs with exactly seven!"
+Where did the rule go wrong? The next piece takes the third number at the nail, and there it is $1$. On the way to the mouth it does not stay $1$. The horn is its own third derivative, so it grows from $1$ to $2.72$. With the smallest value the stairs give $\frac16$, with the largest $\frac{2.72}6=0.45$, and the true mistake must lie between the two. It does: it is $0.218=\frac{1.31}6$. And $1.31$ is a value that the third number takes on the way, at $x\approx0.27$.
 
-"So the mistake is the next line after all," said Alice. "Slope times step. Only one doesn't read the slope here. One reads it somewhere in between."
+![Figure 4. The third derivative of the horn on the way from the nail to the mouth. At one place it is 1.31, and with this value the next piece gives the mistake exactly.](figs/04-en.svg)
 
-They tried it with the four. The next line was half the bend times $u\cdot u$. For four the bend had to be eight. At the place one it was six, and at the place two it was twelve.
+It is always like this. The mistake is as large as the next piece, but with the derivative from some place $c$ on the way, and not from the nail:
 
-"Six, somewhere eight, twelve," said Oliver slowly. "So the next line is right. It just isn't read off at the right place."
+$$f(x)-T_n(x)=\frac{f^{(n+1)}(c)}{(n+1)!}(x-a)^{n+1}.$$
 
-"And where's the place?" asked the copyist. She had taken the pen from behind her ear.
+This is the **Lagrange form of the remainder**. The reason is what we just saw. If the derivative has a smallest and a largest value on the way, the mistake lies between the two stairs. So it belongs to some value between the smallest and the largest, and a derivative does not jump over a value (Chapter 8). For $n=0$ it is the mean value theorem: one moment at which the speed is the average speed. That it also holds without a smallest and a largest value, we take on trust.
 
-They looked at each other.
+Where is $c$? The theorem does not say. For the horn we could work it out only because we knew the mistake already. So one uses the cap: wherever $c$ is, the derivative there is at most $M$. For the wave Oliver's rule was right by luck, because the next number at the nail was as large as the cap.
 
-"Somewhere," said Alice.
+## Two helpers and a bad day
 
-![Figure 1. The level copy is wrong by seven at the place 2. At a red point in between, the curve climbs with exactly seven. Nobody has to know where the point lies.](figs/1-between.svg)
+Two things make a promise small. The first is the power of $s$. With $T_2$, a tenth of the way to the mouth, $s^3$ is a thousand times smaller. The second is the factorial below the line, and it helps even far away. For $s=3$ the numbers $\frac{3^k}{k!}$ are
 
-## The stamp
+$$3,\quad4.5,\quad4.5,\quad3.4,\quad2.0,\quad1.0,\quad0.4,\quad0.16,\quad0.05,\quad\ldots$$
 
-"Somewhere," said Quilsev, "is a word like nearly." She laid the pen down again.
+Each is the one before it times $3$ and divided by $k$. As long as $k$ is smaller than $3$, they grow. From $k=6$ on each is at most half of the one before. For $s=100$ this begins at $k=200$, and by then the numbers are enormous. But it does begin.
 
-It was quiet. Downstairs somebody knocked flour out of a sack. Alice had taken the dry corner of the chart, because it helps to have something in one's hand. She turned it over. On the back was a stamp, round and red and a little crooked.
+![Figure 5. The numbers 3^k/k!. First they grow, then the factorial wins.](figs/05-en.svg)
 
-*NO FLOOR OVER 1.*
+So with the cap $1$ the promise for the wave sinks to $0$ at each place, if one takes more and more numbers. The endless sum gives the wave itself:
 
-"What does this mean?"
+$$\sin x=x-\frac{x^3}{3!}+\frac{x^5}{5!}-\frac{x^7}{7!}+\cdots$$
 
-"Oh, that," said the copyist. "It's on nearly all the old charts. I've always taken it for a building rule. We don't build high here, because of the snow."
+The horn on the way from $0$ to $x$ has one cap for all its derivatives too, namely its largest height there. So $e^x=1+x+\frac{x^2}{2!}+\frac{x^3}{3!}+\cdots$ for each $x$. Such an endless sum is called a **Taylor series**.
 
-Alice held the corner close to her eyes, first the front, then the back. Height, slope, bend, the bend of the bend, and so on. *Floors.* "I don't think that it's about houses," she said.
+But everything hangs on the cap, and it may grow with $n$. The slide $\frac1{1-x}$ had a bad day. Its numbers grow like the factorials themselves, and at $x=\frac12$ the promise is $2$ for each $n$, however many numbers one takes. The true mistake there is halved each time. A promise is never wrong, but it can be so large that it is of no use.
 
-And that was the moment when Oliver jumped up, so that his chair fell over.
+## The road so far
 
-"I don't *want* to know where the place is!" he cried. "I don't care! Let it be where it likes! On the whole way there's no slope over one, and no bend over one, and nothing anywhere over one! So wherever it is, what I read there is *one at most*!"
+![Figure 6. The way of this tale. One idea, the stairs, leads to two results.](figs/06-en.svg)
 
-What does that say about the first copy, the straight line? It has the height and the slope right. What it does not know begins with the bend, and the bend is at most one. After one rope, how far can the way be from the line at most? Try to find a number before you read on.
+::: {.verse}
+**The Signature**
 
-## Up the stairs
-
-"Slowly," said the copyist. "I'm going to put my name to it."
-
-So Alice took the stairs. There really were stairs beside her, nine steps from the attic down to the bakery, and that was a help. "I take the way minus the copy," she said. "What's left over. That's the mistake, and I want to know how large it can get. At the gate it's nought. Its slope at the gate is nought as well, because the copy has the right slope. And its bend, that's the bend of the way. A straight line doesn't have one."
-
-"At most one," said Oliver.
-
-"Now I go up. If the bend's at most one, then the slope gets larger by at most one on each rope. It starts with nought. So after $x$ ropes the slope is at most $x$." She went up a step. "And if something starts at nought, and its speed is at most $x$..."
-
-"That's the cork," said Oliver. "Only with the biggest speed that's allowed. Half of $x\cdot x$!"
-
-"So after one rope the line is at most half a metre wrong. *Whatever* the way does." She was standing two steps higher than before, and she looked quite surprised to be there. "And if the first three floors are right, it goes up one more. Then a three falls out. A sixth of $x\cdot x\cdot x$. And then there's a twenty-fourth. It's always the next line, only with the largest number in it that the stamp allows."
-
-"And the noughts count too," said Oliver. He had the sheet before him now. "At the gate the bend is nought, and a straight line has no bend. So the line is right about the bend for nothing! It only doesn't know anything about floor *three*. And the second copy is right on floor four for nothing. It doesn't know anything about floor *five*."
-
-"So $x\cdot x\cdot x\cdot x\cdot x$ by a hundred and twenty," said Alice. "At one rope that's less than a centimetre."
-
-The copyist did not say anything. She took a ruler, and she drew two thin lines, one above the copy and one below it. At the gate they lay on the copy. Then they opened, slowly at first, and then like a mouth.
-
-"In there," she said. "The way's in there. I don't know where. But I know that it can't get out."
-
-![Figure 2. The copy with two lines, and the band around it. The true way runs somewhere inside. Behind 57 metres the band is wider than five centimetres on each side.](figs/2-band.svg)
-
-## Thirty metres a line
-
-"A pole may be five centimetres wrong," said Quilsev. "More than that, and the rope on top begins to sag, and the post reads out loud what she thinks of us."
-
-After that one only had to reckon, and Oliver reckoned. For each copy he looked for the place where the promise was just five centimetres.
-
-| Lines in the copy | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
-|---|---|---|---|---|---|---|---|
-| Good until metre | 26 | 57 | 88 | 118 | 149 | 180 | 210 |
-
-"Look at that," he said. "Each line buys thirty metres. Every time! It's like a road that one can buy by the piece." He ran his finger along the row. The sheet ended at a hundred and eighty-eight metres. "Six aren't enough. Seven are. And with seven the very last pole is..." It took two sheets of paper. "Ninety-two hundredths of a centimetre."
-
-"One," said the copyist. "I round up. Always up." She dipped the pen, and everybody was silent, because it was a long time since she had last done it in winter. She wrote it with a steady hand.
-
-*This copy is wrong by at most* one centimetre. *Signed:* Quilsev.
-
-A man in a grey coat was standing in the door, and he had taken off his hat. "Edmund & Sons," he said softly. "We also lend out mistakes. A mistake of *nought*, madam, with a frame. By the half hour. You only have to give it back before somebody measures."
-
-"Out," said Quilsev.
-
-"And the rest?" asked Alice. "The post has two hundred and forty metres. The sheet stops in the middle of the hollow."
-
-"The rest is the pond. I've had that for thirty years." The copyist pulled out a drawer and laid a second sheet beside the first. It was yellow at the edges. There was hardly anything on it, only a cross with a few noughts, and one level line from left to right. Alice read what stood below it, and then she read it again.
-
-*This copy is wrong by at most* nought. *Signed:* Quilsev.
-
-"Nought?" she said. In Nearly even the cat had a number.
-
-"I was young," said the copyist, "and it's level there." And she pushed the drawer shut.
-
-::: {.play #sign-the-copy}
-![](figs/play-still.svg)
-
-**What do you dare to sign?** You see a copy and the stamp for the first floor about which it knows nothing. You choose how wide the band is, and you sign. If you promise too little, a curve turns up that has the same corner and the same stamp, and it walks out of your band. If you promise too much, your sheet is true, but nobody can saw a pole by it. On paper, take the level copy 2 and the stamp "slope not over 1". How far can the curve be from it after three steps?
+| A copyist who signs "It's right"
+|     Has told you not a thing.
+| "At most an inch" can sleep at night
+|     Whatever day may bring.
+|
+| And if the inch should be a mile,
+|     The promise still is true.
+| It hangs there with an honest smile
+|     And is no use to you.
 :::
+
+The wave went into its frame and left four millimetres of air at the end. The manager sent a season ticket. Oliver asked for the old sentence, and the copyist let him have it, with the red line and the frame.
+
+That evening an order was pushed under the door. It asked for no curve at all. It asked for a number, with ten correct digits after the point, by midnight. Can a copy promise digits?
 
 ## The mathematical secret
 
-> **Taylor's theorem with the remainder of Lagrange.** Let $f$ have $n+1$ derivatives between $a$ and $x$, and let the first $n$ be continuous up to the ends. Then there is a place $\xi$ between $a$ and $x$ with
-> $$f(x)=T_n(x)+\frac{f^{(n+1)}(\xi)}{(n+1)!}(x-a)^{n+1}.$$
+> **Theorem of Taylor, Lagrange form:** let $f$ have $n+1$ derivatives on an open interval that contains $a$ and $x$, with $x\ne a$. Then there is a number $c$ strictly between $a$ and $x$ with $f(x)=T_n(x)+\dfrac{f^{(n+1)}(c)}{(n+1)!}(x-a)^{n+1}$.
+>
+> **Cauchy form:** there is also a $c$ strictly between $a$ and $x$ with $f(x)-T_n(x)=\dfrac{f^{(n+1)}(c)}{n!}(x-c)^n(x-a)$. In general it is another $c$.
+>
+> **The promise:** if $|f^{(n+1)}(t)|\le M$ for all $t$ between $a$ and $x$, then $|f(x)-T_n(x)|\le\dfrac{M}{(n+1)!}|x-a|^{n+1}$.
+>
+> **Series:** if one $M$ is a cap for all derivatives between $a$ and $x$, then $T_n(x)\to f(x)$ as $n$ grows.
 
-So the remainder looks like the next line, but its number is read at $\xi$ and not at $a$. For $n=0$ this is the mean value theorem, the case of Oliver's eighteen. The letter $\xi$ is a Greek x, and it is only a name for "somewhere". The theorem does not say where, and nearly always one cannot find out. One does not need to:
+The word "strictly" says that $c$ is neither $a$ nor $x$. That $c$ never has to be one of the ends, we have not shown. The Cauchy form is not proved here either. It gives a better promise in some cases, for instance for the slide.
 
-> **The promise.** If $|f^{(n+1)}|\le M$ everywhere between $a$ and $x$, then
-> $$|f(x)-T_n(x)|\le M\,\frac{|x-a|^{n+1}}{(n+1)!}.$$
+## Alice's notebook
 
-The number $M$ is the stamp. Without it nobody can sign. For the sine all derivatives are $\pm\sin$ or $\pm\cos$, so $M=1$ always works, on each floor.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| The promise | "At most 5 millimetres" in the corner of the sheet | Say how wrong a copy can be without knowing the truth |
+| The stairs | A driver with a speed limit, five times over | See where the power and the factorial come from |
+| The Lagrange form | The third number of the horn, somewhere on the way | Know the mistake as a piece with an unknown place |
+| $\frac{s^k}{k!}\to0$ | The bars that grow and then fall | Reach far places with many numbers |
+| A growing cap | The slide with its promise of 2 | Notice when a promise is of no use |
 
-How good is the promise? The way on the first sheet is $\sin x$. At the last pole $x=4.7$, and with seven lines the promise says $4.7^{15}/15!$, that is 0.92 centimetres. The true mistake is 0.85. In summer the copyist will be pleased.
+## Think about it
 
-## Puzzles
+1. A curve has the height $0$ and the slope $0$ at the nail, and its bend is never more than $2$ and never less than $-2$. How far from $0$ can it be after the way $3$?
+2. What does the Lagrange form say if $f$ is itself a polynomial of degree at most $n$?
+3. For $x>0$ all copies $T_n$ of the horn are too small. Why? And at $x=-1$, why is $T_1$ too small and $T_2$ too large?
 
-1. The copy of $e^x$ at $0$ with the lines $1+x+\frac{x^2}2$ is used up to $x=1$. There no derivative is larger than 3. What can one sign?
-2. How many lines of the sine does one need in order to get $\sin 1$ to within a millionth?
-3. A curve starts at $0$ with the height 0, the slope 0 and the bend 0. Its third floor is at most 6 everywhere. How high can it be at $x=2$ at most? And which curve is that high?
-
-::: answers
-**1.** The next floor is the third, so at most $3\cdot\frac{1}{3!}=\frac12$. The true mistake is about 0.22. **2.** With the lines up to $x^7$ the first unknown floor is the ninth, and $\frac1{9!}$ is nearly three millionths. That is too much. With one line more it is $\frac1{11!}$, and that is less than a millionth. So five lines. **3.** At most $6\cdot\frac{2^3}{3!}=8$. The curve is $x^3$, whose third floor is always 6.
+::: {.answers}
+**Answers.** 1. The slope is at most $2s$, so the height is at most $s^2$, and after the way $3$ this is $9$. 2. The derivative $n+1$ is $0$ everywhere, so the mistake is $0$ and $T_n=f$. 3. The mistake is $\frac{e^c}{(n+1)!}x^{n+1}$, and $e^c$ is positive. For $x>0$ the power is positive too, so the horn is higher than the copy. For $x=-1$ the sign is that of $(-1)^{n+1}$. For $n=1$ it is plus, and the copy is too small. For $n=2$ it is minus, and the copy is too large.
 :::
 
-## Where the story is not quite true
+## History notes
 
-The stamp is a present. In real life nobody prints on a hillside how steeply it may rise at most. One has to get such a number from somewhere, from a formula, from physics or from experience, and often that is the harder half of the work. And a real way is wrong by a stone or a root, quite apart from all the floors.
+**Dangerous without a limit.** In 1797 Joseph-Louis Lagrange published a book on the theory of functions in Paris. In it he asks that one should be able to estimate the error that comes from the pieces that are left out. He writes that almost all methods of approximation of his time are still very imperfect in this respect, and that it is often dangerous to use them without such an estimate. His form of the remainder is the one that stands in the box above.
 
-## On the landing
-
-They sat on the stairs, each on a different step, and on Alice's knee lay the list. It had forty-seven numbers, one for each pole, down to the centimetre. Pole sixteen, on top of the hill, one metre. Pole forty-seven, in the hollow, three metres.
-
-::: verse
-| I can't say where I went astray.
-| I can't say when, or why.
-| But ask me, and I'll gladly say
-| how far at most I'm off today,
-| and that will be no lie.
-|
-| So if you meet a man who's *right*
-| and *right* and right once more,
-| ask him how wrong he is tonight.
-| And if he says "Not me!", good night.
-| I'd look behind his door.
-:::
-
-"I'd like to have that said of me," said Oliver. "Wrong by at most one centimetre."
-
-"You owe five buns," said Alice. "At most."
-
-The baker came up the stairs with the tray, and she gave him the list. He read it from top to bottom with his white eyebrows. "Good," he said. "Then you'll need poles." He read it again. And then his face changed, and he sat down on the step beside them, and the whole staircase creaked.
-
-"They were in the shed behind the oven," he said. "Sixty of them. Good dry wood." He looked at his hands. "It was such a cold week."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**In their own words · What Lagrange found missing**
-
-In 1797 Joseph-Louis Lagrange printed his lectures on the calculus. He was the first professor of analysis at the new École polytechnique in Paris. In them he put the remainder of a series between two limits, and he said why one needs it. The methods with series, he wrote, are good only if "one can estimate the error that results from the terms which one neglects". And then came a sentence that cannot have pleased everybody: in this respect "almost all the methods of approximation" that were used for problems of geometry and mechanics were "still very imperfect". So people had calculated for a hundred years, and hardly anybody had signed.
-
-*Source: J.-L. Lagrange, Théorie des fonctions analytiques, Paris 1797, our translation, and J. J. O'Connor and E. F. Robertson, "Joseph-Louis Lagrange", MacTutor.*
-:::
-
-::: card
-**At work today · The box in the corner of the chart**
-
-A nautical chart shows how deep the sea is, and the sea does not look as if anybody had measured it. So charts of the American coast survey carry a small box. It says how good each piece of the chart is, from A1, A2 and B down to C and D, and what each mark means. It is needed. In 2016 the office wrote that too often the numbers are more than 150 years old, and that some in Alaska may come from Captain Cook, who was there in 1778. A captain who looks into the box first knows how much water he should leave below the ship.
-
-*Source: NOAA Office of Coast Survey, "How accurate are nautical charts?", 8 April 2016.*
-:::
-
-::: links
-**Next tale:** 9.3, *Ten Digits by Lamplight*. Somebody has sixty poles, and wants no money for them.
-
-**Look back:** 8.3, *The Fine without a Witness*. There Oliver drove eighteen at some instant, and nobody has ever found out when.
-
-**A postcard from the station P1** (The Kingdom of Chance): *"Dear Alice, you write 'at most'. We only write 'hardly ever more'. That is a good deal cheaper, and so far hardly anybody has complained. Edmund & Sons, Branch for Luck."*
-
-**In the Math3 Handbook:** N1, section 9.2, theorems `thm:taylor-lagrange` and `thm:taylor-cauchy`, corollary `cor:tay-bound`, example `ex:tay-exp-remainder`.
-:::
+*Source: J.-L. Lagrange, "Théorie des fonctions analytiques", Paris 1797, in the Internet Archive.*
