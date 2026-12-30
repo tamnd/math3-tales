@@ -131,7 +131,7 @@ The rule of the two distances works for other things than paint. If one weather 
 | And every edge at sea.
 :::
 
-The customer kept the map. In the evening Professor Abel wiped the ruler clean, and he did not give it back to Oliver. He put it into a drawer, turned the key and put the key into his waistcoat. "And tomorrow we paint the same sea without it," he said. Victor looked at the map. The distances had made the paint, and the paint had made the outlines. But if nobody can measure, there are no distances. Can one begin at the other end, with the outlines?
+The customer kept the map. In the evening Professor Abel wiped the ruler clean, and he did not give it back to Oliver. He put it into a drawer, turned the key and put the key into his waistcoat. "And tomorrow we paint without it," he said. Victor looked at the map. The distances had made the paint, and the paint had made the outlines. But if nobody can measure, there are no distances. Can one begin at the other end, with the outlines?
 
 ## The mathematical secret
 

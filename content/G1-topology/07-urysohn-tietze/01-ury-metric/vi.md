@@ -127,7 +127,7 @@ Quy tắc hai khoảng cách không chỉ dùng cho màu. Giả sử một trạ
 | Biển khơi cũng mượt, khách vào khó chê.
 :::
 
-Lần này khách giữ tấm bản đồ lại. Tối đến, giáo sư Abel lau sạch chiếc thước, nhưng không trả cho Oliver. Ông cất thước vào ngăn kéo, vặn khóa, rồi bỏ chìa vào túi áo gi lê. "Ngày mai ta tô lại đúng vùng biển này, không có thước," ông nói. Bác Victor nhìn tấm bản đồ. Khoảng cách đã làm ra màu, rồi màu làm ra đường viền. Nhưng nếu không ai đo được thì lấy đâu ra khoảng cách. Có thể nào bắt đầu từ đầu bên kia, từ những đường viền không?
+Lần này khách giữ tấm bản đồ lại. Tối đến, giáo sư Abel lau sạch chiếc thước, nhưng không trả cho Oliver. Ông cất thước vào ngăn kéo, vặn khóa, rồi bỏ chìa vào túi áo gi lê. "Ngày mai ta tô mà không có thước," ông nói. Bác Victor nhìn tấm bản đồ. Khoảng cách đã làm ra màu, rồi màu làm ra đường viền. Nhưng nếu không ai đo được thì lấy đâu ra khoảng cách. Có thể nào bắt đầu từ đầu bên kia, từ những đường viền không?
 
 ## Bí mật toán học
 
