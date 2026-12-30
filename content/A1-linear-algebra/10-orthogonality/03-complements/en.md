@@ -1,223 +1,170 @@
 ---
 title: The World outside a World
+form: 2
 ---
 
-::: sofar
-**The story so far.** The piano has a new place on the stage, and it is square to nothing except itself. The sheet in the lid wants more. The second line reads: *The mast square to the floor.* "That is the easy one," said William, and he took out his plumb line. Then his chalk rolled down the stage and fell over the edge.
+As far as a sheet of paper can tell, there is nothing in the world except the sheet of paper. An ant who lives on it can go right and left, up the page and down the page, and in every mixture of these. If the sheet had no end, she could walk for a year and would never arrive at a place that is not paper.
+
+The sheet in question was pinned to the reading desk in Professor Abel's library. This desk is as steep as a roof, and it has a wooden lip along the bottom, because otherwise the books would arrive on the carpet before the reader did. The professor had gone fishing and had left his pencil behind. Oliver had promised to stand it on the sheet so that it was exactly square to the paper, and he had bet his supper on it. Alice wanted to know what else there is outside a sheet, and whether one could make a list of it.
+
+Oliver stood the pencil straight up, like a lamp post. Then he laid the iron square of William against it, along the bottom edge of the sheet. It fitted without a gap.
+
+"Ninety degrees," he said. "Supper is safe."
+
+The cat Euclid had been asleep on the encyclopaedia. He got up, walked round the desk, and looked at the pencil from the side. Then he put out one paw, and the pencil rolled down the page, over the lip and under the bookcase.
+
+![Figure 1. The same pencil from the front and from the side. The first test finds a right angle, and the second one does not.](figs/01-en.svg)
+
+## One test is not enough
+
+Seen from the side there was no doubt. The desk sloped, and the pencil stood up straight, so it leaned away from the paper by a good deal. It had been square to one line of the sheet and not to the others.
+
+Alice wrote it down in numbers. The bottom edge runs in the direction $\mathbf a=(2,-1,0)$. She drew a second line on the sheet, across the first, in the direction $\mathbf b=(0,1,-1)$. A thing is at a right angle to a line when the sum of the products is $0$, so she needed only two sums for each pencil. For a pencil $(x,y,z)$ they are $2x-y$ and $y-z$. To make both of them $0$ she chose $x=1$, and then $y$ had to be $2$ and $z$ had to be $2$ as well.
+
+| Pencil | With a | With b | Square to the sheet? |
+|---|---:|---:|---|
+| straight up, (0, 0, 1) | 0 | −1 | no |
+| (1, 2, 2) | 0 | 0 | yes |
+
+But why does the last line say "yes"? There are endless directions on a sheet of paper, and she had tried two. Must one not try the others?
+
+Every direction on the sheet is a mixture of $\mathbf a$ and $\mathbf b$, or a linear combination, as it is called in Chapter 1. Take $\mathbf a+2\mathbf b=(2,1,-2)$. The product is linear, so the pencil's answer to the mixture is the same mixture of its answers: $0+2\cdot0=0$. The numbers agree: $1\cdot2+2\cdot1+2\cdot(-2)=0$. No mixture of noughts is anything but nought. So two tests do the work of endlessly many. The two lines must cross, though. If both had run along the bottom edge, their mixtures would never leave this edge, and the pencil could have leaned as it liked.
+
+![Figure 2. The pencil (1, 2, 2) is square to two lines that cross, and so to every line on the sheet.](figs/02-en.svg)
+
+::: {.verse}
+**The Pencil on the Desk**
+
+| The pencil passed the test they set
+|     Along the paper's edge.
+| "It's square," said Oliver. "I'll bet
+|     The soup, the pie, the veg."
+|
+| The cat walked round. The cat sat down.
+|     The cat put out a paw,
+| And showed them, with a little frown,
+|     The slope that no one saw.
+|
+| One line is not a test at all,
+|     For many tilts will do.
+| A pencil's square to one and all
+|     When square to crossing two.
 :::
 
-William fetched the chalk from the first row, laid it on the brass nail and let it go. It rolled away again, by the same road.
+## The room of the right angles
 
-"The floor slopes," he said.
+All the arrows in space that are square to every arrow of the sheet have a name together. If $W$ is the sheet, they are its **orthogonal complement**, written $W^\perp$ and read as "W perp". Here it is the line on which the pencil stands: $(1,2,2)$, everything twice as long or half as long, the same thing backwards, and the arrow of length $0$.
 
-"All stages do," said Eleanor. She was sitting on her stool and sewing a button on the black dress for Saturday. "It goes up towards the back. How else should the last row see my feet?"
+This room is a world of its own, a subspace. If two arrows are square to the sheet, so is their sum, and so is every multiple. The reason is again that noughts can only make noughts.
 
-Then the big door opened, and the mast came in. It lay on a cart, and Edmund walked beside it with his hand on it, as if it were a horse. It was four metres of good spruce with an iron foot, and it came from a ship that had sunk.
+Oliver thought that "complement" must mean all the rest, all of space without the paper. That is a different thing and much larger. A fly was sitting just then on a thread of cobweb in the middle of the air, neither on the sheet nor on the line of the pencil, and almost every place in space is like that.
 
-"Why did it sink?" asked Oliver.
+![Figure 3. The sheet, the line of the pencil, and a fly that is on neither.](figs/03-en.svg)
 
-"Not because of the mast," said Edmund.
+## Where the fly is
 
-They put the iron foot into the iron shoe that had been waiting in the boards for fifty years. In the shoe the mast could lean in all directions, and three ropes had to hold it.
+And yet the two rooms are enough for the fly. Measured from the foot of the pencil, it was at $\mathbf x=(3,3,0)$. Alice asked the pencil direction $\mathbf n=(1,2,2)$ the question of the last tale, with the division, because $\mathbf n$ is not of length $1$:
 
-## Straight
+$$\frac{\langle\mathbf n,\mathbf x\rangle}{\langle\mathbf n,\mathbf n\rangle}=\frac{3+6+0}{1+4+4}=\frac99=1$$
 
-Alice did it with the plumb line. She did it very carefully. A plumb line is a string with a weight, and it hangs straight down, always, on each hill and in each house. She stood on a chair with the string in her hand, and she called "a little to me" and "a little to you", until the mast and the string had the same line from top to bottom. Then the ropes were tied.
+So the way to the fly contains exactly one pencil arrow. Take that off, and $(3,3,0)-(1,2,2)=(2,1,-2)$ is left. This rest is an old friend, the mixture $\mathbf a+2\mathbf b$ of the two lines, so it lies on the sheet:
 
-"Straight," said Alice.
+$$(3,3,0)=(2,1,-2)+(1,2,2)$$
 
-"It leans," said Oliver, who had sat down in the middle of the hall to see it better.
+Was that luck? No. The rest is always square to the pencil, for the whole pencil part has been taken off it. Here $2+2-4=0$. And whatever is square to the pencil lies on the sheet. For if $x+2y+2z=0$, then $y=-\tfrac x2-z$, and one can write down the mixture at once:
 
-"It does *not* lean. Look at the string!"
+$$(x,y,z)=\tfrac x2\,\mathbf a-z\,\mathbf b$$
 
-William said nothing. He took his iron square, the one with the two arms, and set it on the boards at the foot of the mast. At the back the mast came towards him, and the square did not fit in at all. At the front there was a gap, and Euclid at once put a paw into it.
+To reach the fly, one walks on the paper for a while and then climbs along the pencil. Every place in space can be reached so. First ask how much pencil there is in it, and the rest belongs to the paper. In a larger space one can begin with the world $W$ itself. One asks each of its directions in turn, provided that they are square to each other, and what is left at the end is square to all of $W$. So it lies in $W^\perp$ by the very meaning of this name. Tale 10.5 shows how to find such directions.
 
-![Figure 1. The mast hangs with the plumb line, and the square does not fit. The floor slopes, and the string knows nothing about it.](figs/1-plumb.svg)
+Can two people reach the fly by two different ways of this kind? Then the two walks on the paper would differ by some arrow, and the two climbs would differ by the same arrow turned round. That arrow would lie in both rooms. But an arrow in both rooms is square to itself, so its length is $0$. There is only one way. This is also why the rooms share nothing but the point where the pencil stands.
 
-"It is straight," said the professor. "The question is only, for whom?"
+Now they could count. The sheet has dimension $2$, the line of the pencil has dimension $1$, and $2+1=3$, the dimension of space. This is no accident. Take the two directions $\mathbf a$ and $\mathbf b$ of the sheet and the one direction $\mathbf n$ of the pencil. Their mixtures reach every place, and each place in one way only, so the three together are a basis of space. And all bases of a space have equally many members (Chapter 5). In a space with $10$ dimensions, a world $W$ of dimension $7$ has a complement of dimension $3$. Nobody can see either of them, but we know how large they are. And what is square to $W^\perp$? Everything in $W$ is, so $W$ lies inside the room we ask for. But this room has dimension $10-3=7$, no more than $W$ has. So $W$ fills it, and the room is $W$ again.
 
-"For the world," said Alice.
+| The world W | Its complement | Dimensions |
+|---|---|---|
+| The sheet of paper | The line of the pencil | 2 + 1 = 3 |
+| The line of the pencil | The sheet of paper | 1 + 2 = 3 |
+| Only the point 0 | All of space | 0 + 3 = 3 |
+| Seven dimensions out of ten | Three dimensions | 7 + 3 = 10 |
 
-"My piano doesn't know where down is," said Eleanor and bit off the thread. "It stands on the floor."
+## The two walls
 
-Alice put the plumb line back into William's pocket herself.
+"The back wall and the side wall," said Oliver from under the bookcase, where he was looking for the pencil. "They are at a right angle too, so they are complements."
 
-## Thirty-six boards
+Every builder would agree with the first half. But $2+2$ is $4$, and the library had only $3$ dimensions. Alice followed the corner between the walls with her finger, from the floor to the ceiling. This edge lies in both walls. An arrow along it belongs to the first wall and to the second, and it is certainly not square to itself. So the walls are not complements. The complement of the back wall is only the one direction that comes straight out of it into the room.
 
-So the mast must be square to the floor. But a floor is not a line. It goes to the right and to the back, and in all the directions between them, and there is no end of those.
+![Figure 4. Two walls share an edge, so they are not complements. The complement of the back wall is a single line.](figs/04-en.svg)
 
-"I thought of that," said Edmund. He went out to the cart, and he came back with a box. On it was written *The Complete Floor Tester*. In it were thirty-six flat boards, one for each ten degrees. You laid them round the foot of the mast like the rays of the sun, and you tried the iron square on each of them. "And whoever wants it exactly," he said, "takes the large box. That has three hundred and sixty."
+## What the matrix does not hear
 
-How many boards does one need? One? All thirty-six? Say a number before you go on. It is worth the trouble, because you will lie awake otherwise.
+Alice now put her two tests into a matrix, one test in each row, and added their sum as a third row:
 
-William laid down one. It pointed to the right. They pulled at the ropes until the square stood in the corner between the mast and the board without a gap.
+$$A=\begin{pmatrix}2&-1&0\\0&1&-1\\2&0&-1\end{pmatrix}$$
 
-"Now it's square," said Oliver, and he leaned on the mast.
+To multiply $A$ by $\mathbf x$ is to ask $\mathbf x$ these three questions. For the fly the answers are $(3,3,6)$. For the pencil arrow they are $(0,0,0)$, for that was how she had chosen it. And for the part on the sheet alone, $(2,1,-2)$, they are $(3,3,6)$ once more.
 
-The mast went over with him. It swung slowly to the front, like a door, and the iron square stayed where it was and fitted the whole time.
+![Figure 5. The matrix gives the same answer for the fly and for the part of the fly on the sheet.](figs/05-en.svg)
 
-"Square to *that* one," said Alice.
+In the house with four rooms (Chapter 5), all mixtures of the rows were called the **row space**, and everything that is sent to $\mathbf 0$ was the **null space**. Read the equation $A\mathbf x=\mathbf 0$ row by row. It says that $\mathbf x$ is square to the first row, square to the second and square to the third. So it is square to every mixture of rows. The null space is the orthogonal complement of the row space, for every matrix, because this is what the equation says. The matrix forgets just the part of $\mathbf x$ that is square to all its questions.
 
-![Figure 2. One board is not enough. Each of these masts is square to it, and there are as many as a door has places.](figs/2-door.svg)
+The other two rooms are on the side of the answers. One is the **column space**, the mixtures of the columns, and these are the answers $A\mathbf x$ that can occur. Here too there is a right angle. The third question was the sum of the first two, so every list of answers must have $b_1+b_2=b_3$. That is one right angle: $\mathbf b$ must be square to $(1,1,-1)$. The multiples of $(1,1,-1)$ are the fourth room. They are the lists that are square to every column. The columns of $A$ are the rows of the transpose $A^{\mathsf T}$, so this room is the null space of $A^{\mathsf T}$, written $N(A^{\mathsf T})$.
 
-William held Oliver by the collar and the mast by the rope. "Another board," he said.
+Nothing more is asked of $\mathbf b$, for the lists with this right angle make a sheet of $3-1=2$ dimensions. The columns $(2,0,2)$ and $(-1,1,0)$ lie in this sheet and point in different directions, so their mixtures fill it. One small sum now tells us whether $A\mathbf x=\mathbf b$ has a solution at all. For $(3,3,6)$ the sum is $3+3-6=0$, and a solution exists. For $(3,3,7)$ it is $-1$, and one may stop looking.
 
-"I give you the next one for nothing," said Edmund, and he laid it down beside the first, in the same direction.
+![Figure 6. The four rooms stand in two pairs, and each pair is square and fills its whole space.](figs/06-en.svg)
 
-They all looked at it for a while. It was a good board. It said just what the first one had said.
+## The road so far
 
-So Oliver took a third one out of the box and laid it to the back. It did not lie at a right angle to the first, and he did not care. Now they had to pull until the square fitted on both. That took longer. When it fitted here, there was a gap there, and it was a quarter of an hour before both corners were closed. William tied the ropes.
+![Figure 7. From two tests to the four rooms of a matrix.](figs/07-en.svg)
 
-"Lean on it," he said.
+So there was a list after all, and it was short. What is outside a sheet of paper is made of one new direction, the direction of the pencil, and of mixtures of it with the sheet. Oliver found the pencil at last, together with two others and a biscuit. He stood it on the desk in the direction $(1,2,2)$, tried the iron square along the edge and then across it, and both times it fitted. He had to hold the pencil, because a thing that is square to a steep desk does not stay there by itself. The bet was settled fairly. Oliver had lost with the first pencil and won with the second, so he ate half of his supper, and Euclid, who had found the mistake, got the half with the fish.
 
-Oliver leaned on it, carefully. Where should it go? If it went to the front, it left the one board, and if it went to the side, it left the other.
-
-"Finished," said Oliver. "Two."
-
-"Two boards," said Edmund. "For a whole floor. I bet you the box that you find a direction where it doesn't fit."
-
-He laid boards for half an hour. He laid them slantwise, and he laid them forwards. He laid one with his eyes shut, and he let Euclid choose one. The iron square fitted each time. After the eleventh board he began to pack them up again.
-
-## Why it was enough
-
-"You bet," said Alice, "and you didn't know why."
-
-"I knew it nearly," said Oliver. "Look at that one there."
-
-A small brown beetle was walking over the boards. It had seen a crumb. It went from the foot of the mast a bit to the right, and then a bit to the back, and there was the crumb.
-
-"He goes *some* of this board and *some* of that board," said Oliver. "So does everybody who goes anywhere on this floor. Some to the right, some to the back, and you are there. And the mast hears nothing from the one, and it hears nothing from the other. So what does it hear from the beetle?"
-
-"Some of nought and some of nought," said Alice.
-
-She did not say anything else, but she took out her pencil, because she wanted to see it in numbers. William had measured with the width of his hand. If you go eight hands to the right, the floor is one hand higher. If you go four hands to the back, it is one hand higher too. So the boards were the arrows $(8,0,1)$ and $(0,4,1)$, and the mast had to give nought with both. She tried a mast that goes up eight hands.
-
-$$\begin{aligned}8x+0y+1\cdot8&=0\\0x+4y+1\cdot8&=0\end{aligned}$$
-
-"It goes one to the left and two to the front," she said, "each time it goes eight up. $(-1,-2,8)$. There is no other one." And the crumb lay at $(8,4,2)$. She multiplied it by the mast, beat by beat, as if it were a tune: $-8-8+16$. Nought.
-
-Oliver wrote it into his notebook too, but in his own way.
-
-::: verse
-| Ask one of the boards, and you swing like a door.
-| Ask two, and you have to stand still,
-| and then you are square to the whole of the floor,
-| with each crack, and each crumb, and each spill.
-:::
-
-## What the beetle doesn't know
-
-The beetle had eaten the crumb and was coming back. When it came to the mast, it felt the iron shoe with one leg, and then with another, and walked round it.
-
-"For him there isn't any mast," said Alice. "There is a round thing that is in the way."
-
-She lay down flat on the boards, with her chin on her hands, to see it as the beetle saw it. It could run about as long as it liked, to the right and to the back and to all sides, and it would never come one hair nearer to the top. All the roads it had were made of two boards, and the way up was not in them.
-
-"Outside his world there is another one," said the professor. "It is a small world. It has only one road, forwards and backwards. But he will not find it with his feet."
-
-"And from there?" said Oliver. "If I lived in the *mast*. What would be outside?"
-
-They thought about that. All that is square to the mast. And that was the floor again, the whole of it, not more and not less.
-
-Just then Euclid, who had been sitting at the foot of the mast, saw the ham roll that William had left on the ladder. He jumped. He went seven hands to the right, two to the back and ten up, and it was a good jump.
-
-"He's outside both," said Oliver. "He isn't on the floor, and he isn't on the mast."
-
-"He is a bit of each," said Alice, and she had already drawn it. "He went to the crumb, and then he went up, the way the mast goes."
-
-$$(7,2,10)=(8,4,2)+(-1,-2,8)$$
-
-![Figure 3. The jump of Euclid is one part in the floor and one part along the mast. Each jump in the hall can be taken apart like this, in one way only.](figs/3-jump.svg)
-
-Try the ropes yourself. You have the mast in your hands, and there is a third board for Edmund.
-
-::: {.play #two-boards}
-![](figs/play-still.svg)
-
-**Two boards.** Pull the mast until it is square to board A and board B. Then turn the board of Edmund and look for a direction where it does not fit. After that, lay B beside A and try again. On paper: lay a book on another one so that it slopes, stand a pencil on it, and use the corner of a card as an iron square. Test two directions, and then a third.
-:::
+The fly had meanwhile gone to the window. One could see the old road from there, and the clock tower, which does not stand beside the road but some way off in the field. The part of the fly on the sheet had been the place straight below it, seen from the paper. Is that also the nearest place? And which point of the road is nearest to the tower, if one does not want to try every stone?
 
 ## The mathematical secret
 
-The floor is a world $W$ in the space of the hall: a plane through the foot of the mast. All arrows that are at a right angle to *each* arrow of $W$ make a world too. It is called the **orthogonal complement** of $W$, and one says "W perp":
+> Let $W$ be a subspace of $\mathbb R^n$. Its **orthogonal complement** is
+>
+> $$W^\perp=\{\mathbf x\in\mathbb R^n:\ \langle\mathbf x,\mathbf w\rangle=0\ \text{for every}\ \mathbf w\in W\}$$
+>
+> **Test:** if $\mathbf w_1,\dots,\mathbf w_k$ span $W$, it is enough to test $\langle\mathbf x,\mathbf w_i\rangle=0$ for each $i$.
+>
+> **One way only:** each $\mathbf x\in\mathbb R^n$ is $\mathbf w+\mathbf z$ with $\mathbf w\in W$ and $\mathbf z\in W^\perp$, in exactly one way.
+>
+> **Dimensions:** $\dim W+\dim W^\perp=n$, and $(W^\perp)^\perp=W$.
+>
+> **Four rooms:** for a matrix $A$ with $m$ rows and $n$ columns, $N(A)=C(A^{\mathsf T})^\perp$ in $\mathbb R^n$, and $N(A^{\mathsf T})=C(A)^\perp$ in $\mathbb R^m$. So $A\mathbf x=\mathbf b$ has a solution exactly when $\mathbf b$ is square to every $\mathbf y$ with $A^{\mathsf T}\mathbf y=\mathbf 0$.
 
-$$W^{\perp}=\{\mathbf v:\langle\mathbf v,\mathbf w\rangle=0\ \ (\mathbf w\in W)\}$$
+The sign $\in$ means "is in", and the curly brackets are read as "all $\mathbf x$ with this property". To "span" $W$ means that the mixtures of these vectors fill $W$. $C(A)$ is the room of all mixtures of the columns, $C(A^{\mathsf T})$ is the same for the rows, $N(A)$ and $N(A^{\mathsf T})$ are the null spaces of the two matrices, and $\dim$ is the dimension.
 
-There are endlessly many arrows $\mathbf w$ in the floor, but it is enough to ask those that build it. If $\mathbf v$ gives nought with $\mathbf w_1$ and with $\mathbf w_2$, then it also gives nought with $a\mathbf w_1+b\mathbf w_2$, because that is $a\cdot0+b\cdot0$. This is why the box of Edmund is too large.
+## Alice's notebook
 
-Three things are true in each space with finitely many dimensions, and you have seen all of them on the stage:
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Orthogonal complement | The line of the pencil on the sheet | Say what is square to a whole world |
+| Test on a spanning set | An iron square on two crossing lines | Replace endless tests by a few |
+| One splitting | Walk on the paper, then climb the pencil | Take every vector apart |
+| Dimensions | 2 + 1 = 3 | Know the size of what one cannot see |
+| Row space and null space | A matrix that does not hear the pencil part | See what a matrix forgets |
+| Column space and its complement | The answers with $b_1+b_2=b_3$ | Know if a solution exists |
 
-| On the stage | In general |
-|---|---|
-| Each jump is a floor part plus a mast part, in one way only | $V=W\oplus W^{\perp}$ |
-| Two directions in the floor, one outside, three in the hall | $\dim W+\dim W^{\perp}=\dim V$ |
-| Outside the mast there is the floor again | $(W^{\perp})^{\perp}=W$ |
+## Think about it
 
-And now you can go back into the House with Four Rooms and see something that nobody told you there. Put the two boards into the rows of a matrix. The arrows that the matrix sends to nought are those that give nought with each row. So the room of the forgotten arrows stands at a right angle to the room of the rows, and together they fill the house:
+1. In the plane, $W$ is the line of $(1,1)$. What is $W^\perp$? Split $(4,1)$ into its two parts.
+2. A space has $5$ dimensions. Can two planes in it be orthogonal, so that each arrow of the first is square to each arrow of the second? Can they be complements?
+3. The rows of a matrix are $(1,0,-1)$ and $(1,1,1)$. Which arrows does it send to $\mathbf 0$?
 
-$$N(A)=C(A^{\mathsf T})^{\perp}$$
-
-## Try it at home: is your door honest?
-
-You need a carpenter's square, or a large sheet of paper folded twice, so that it has a good corner. Open a door halfway. Is the edge with the hinges square to the floor? Do not use a plumb line. Lay the corner on the floor and against the edge, first in one direction and then in another. If it fits both times, then the door will not scrape, wherever you push it. In an old house, try it with the front door.
-
-## Puzzles
-
-1. Another stage has the boards $(2,0,1)$ and $(0,3,1)$. A mast goes up six. How far does it go to the side and to the front, and how long is the arrow?
-2. The floor and the back wall of a room stand square to each other. Is the wall the orthogonal complement of the floor?
-3. Euclid jumps from the foot of the mast to $(6,-8,16)$. Which part of the jump is in the floor, and which is along the mast?
-4. Somebody has a space of ten dimensions, and in it a world of seven. How many dimensions has the world outside?
-
-::: answers
-**1.** $2x+6=0$ and $3y+6=0$, so the mast is $(-3,-2,6)$. It is $\sqrt{9+4+36}=7$ long. **2.** No. The line where they meet lies in both, and it is not square to itself. Outside the floor there is room for one road only, and a wall has two. **3.** Multiply by the mast: $-6+16+128=138$, and that is twice $69$, which is the mast times itself. So the jump has two mast arrows, $(-2,-4,16)$, and $(8,-4,0)$ is left for the floor. **4.** Three.
+::: {.answers}
+**Answers.** 1. The line of $(1,-1)$. The question to $(1,1)$ gives $5/2$, so the part on $W$ is $(2.5,\ 2.5)$ and the rest is $(1.5,\ -1.5)$. 2. They can be orthogonal, for example the plane of the first two directions and the plane of the next two. They cannot be complements, because $2+2$ is only $4$, and the fifth direction is missing. 3. All that are square to both rows. From $x_1=x_3$ and $x_1+x_2+x_3=0$ we get the multiples of $(1,-2,1)$.
 :::
 
-## Where the story is not quite true
+## History notes
 
-On this stage a piano would not wait for Friday, it would roll into the first row on Tuesday. A real stage slopes far less. I took a steep one so that the numbers are small. The boards of a real floor are not all in one plane either, and an iron square cannot feel the difference of a hair. And all these arrows start at the foot of the mast. If you begin somewhere else, you must first move your nought to that place.
+**A letter to a boy of ten.** In about 1391 the poet Geoffrey Chaucer wrote a book about the astrolabe, an instrument for measuring the sky, for his son Lewis, who was ten years old and knew only a little Latin. In it the boy is told to hang a weight on a line, higher than his head, so that it hangs "evene perpendiculer" between the pole of the sky and his eye. This is the first use of the word in English that is known. A weight on a line finds what is square to level ground. For a steep desk one needs two tests on the desk itself.
 
-## On the landing
+*Source: G. Chaucer, "A Treatise on the Astrolabe", edited by W. W. Skeat, Project Gutenberg; J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", letter P, MacTutor.*
 
-In the evening the mast stood there, a little askew to the world and quite right for the floor. Eleanor had finished the button. She had hummed all afternoon while she sewed. Arthur stood behind her chair and looked at her, and then he looked at his four pencil numbers, and he went out for some air.
+**Two rooms and two rooms.** Gilbert Strang, who taught linear algebra at MIT for many years, tells the story of a matrix as the story of four subspaces, two in $\mathbb R^n$ and two in $\mathbb R^m$. He divides it into three parts. The first counts the dimensions. The second says which rooms are at right angles, and the third chooses the best bases for them. Alice and Oliver have now seen the first two parts. The third waits in Chapter 13.
 
-"Third line," said Oliver. "*The board is in the loft.*"
-
-"What board?" asked Alice.
-
-"The big one. It hangs on the mast and sends the sound down into the hall," said William. "My grandmother planed it for a whole winter. The loft is over our heads, and the door is there, behind the curtain."
-
-He pulled the curtain aside. There was the door. He opened it, and behind it was a high, dark shaft with some daylight at the top.
-
-The stairs were there too. They lay at the bottom, all of them, in one heap.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · The mountain that pulled the string**
-
-A plumb line does not hang straight down everywhere. In 1774 the astronomer Nevil Maskelyne went to Schiehallion, a mountain in Scotland with a very regular shape. On its south side, and then on its north side, he hung up a plumb line and measured with it where the stars stood. On each side the mountain pulled the weight a little towards itself. When all was corrected and compared, he had found a pull of 11.7 seconds of an arc, less than a hundredth of a degree. From it he worked out how heavy the whole earth is for its size: about four and a half times as heavy as water.
-
-*Source: MacTutor History of Mathematics, "Nevil Maskelyne".*
-:::
-
-::: card
-**In their own words · A plumb line for a boy of ten**
-
-Around 1391 Geoffrey Chaucer wrote a small book for a boy called Lewis, about the astrolabe, an instrument for the stars. Lewis was at the "tendre age of ten yeer", and his Latin was still small, so Chaucer wrote in English. At one place he needs a plumb line. The boy must hang a weight on a line that is higher than his head, and the line, says Chaucer, "mot hange evene perpendiculer" between the pole and his eye. This little book is the earliest place in English where the word is known.
-
-*Source: G. Chaucer, A Treatise on the Astrolabe, edited by W. W. Skeat (Project Gutenberg 45027), Prologue and part II, 23; for the date, J. Miller, "Earliest Known Uses", letter P.*
-:::
-
-::: links
-**Next tale:** 10.4, *The Shadow of the Tower*. The board is in the loft, and the stairs are not. There is a hole in the roof, a window in the clock tower, and a ladder that is too short for nearly everything.
-
-**Look back:** 5.6, *The House with Four Rooms*, which has had right angles in it all the time, and 4.6, *When Two Worlds Join*.
-
-**A postcard from the station A2** (The Invisible Dimensions): *"Dear Oliver, we took the world outside a world, and then the world outside that. We thought that we should be home again. Not quite. Here there is no last dimension. Please send more rope. Edmund & Sons, Endless Branch."*
-
-**A postcard from the station G3** (The Potter's Hills): *"Dear Alice, on a pot each spot has a mast of its own, and no two neighbours agree. We sell them singly. Edmund & Sons, Pot Branch."*
-
-**In the Math3 Handbook:** A1, section 10.3, definition `def:orthogonal-complement`, propositions `prop:orth-complement-subspace` and `prop:fundamental-orthogonality`, theorem `thm:complement`, and the pitfall `pit:orth-perpendicular-planes`, which is puzzle 2.
-:::
+*Source: G. Strang, "The Four Fundamental Subspaces: 4 Lines", Massachusetts Institute of Technology.*
