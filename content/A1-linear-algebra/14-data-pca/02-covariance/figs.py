@@ -1,17 +1,17 @@
 """The nine pictures of A1 14.2, drawn from the numbers of the tale."""
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
-from sums import AGAINST, FIVE, LEAVES, NONE, WATER, centred, corr, cov
+from sums import AGAINST, FIVE, INVENTED, LEAVES, NONE, WATER, centred, corr, cov
 
 LEAF = '#4f8a4c'
 TEXT = {
     'en': dict(
-        leaf='Leaf', width='width', length='length', scale='1 cm', x='leaf width (cm)', y='leaf length (cm)', av='averages: 4 and 5', plus='same side of both averages: +', minus='different sides: −',
+        leaf='Leaf', width='width', length='length', scale='1 cm', x='leaf width (cm)', y='leaf length (cm)', av='averages: 4 and 5', plus='same side of both averages: +', minus='different sides: −', invented='an invented leaf', named=['Leaf 4: longer', 'Leaf 5: broader'],
         four=['Rise together', 'One rises, one falls', 'No trend', 'A bend'], cov='covariance', f=['Sepal length', 'Sepal width', 'Petal length', 'Petal width'],
         short=['width', 'length'], turned='centred table on its side', table='centred table', products='sums of products', s='divided by 4: S',
-        neg='negative', pos='positive', big='width + length', small='width − length', var='variance', smallest='Leaf 1', largest='Leaf 5', broad='broad', narrow='narrow',
+        neg='negative', pos='positive', big='width + length', small='width − length', var='variance', smallest='Leaf 1', largest='Leaf 5',
         cm='width in cm', mm='width in mm', r='correlation', water='cups of water in a week', one='one feature', two='another feature', pp='product positive', pm='product negative', pz='product 0', grow='growth (cm)', weeks=['1 week', '2 weeks', '3 weeks', '4 weeks', '5 weeks'],
         road=[('Centre', 'minus the average'), ('Multiply', 'same side: plus'), ('Covariance', 'sum over n − 1'), ('Matrix S', 'all the pairs'), ('Correlation', 'if the units differ')],
-        titles=['Five pumpkin leaves drawn at the same scale, with their widths and lengths', 'Five points and the lines of the averages. Each point makes a rectangle with the averages: all rectangles are positive',
+        titles=['Five pumpkin leaves drawn at the same scale, with their widths and lengths', 'Five points and the lines of the averages. Each point makes a rectangle with the averages. The rectangles of the leaves are positive, and an invented leaf has a negative one',
                 'Four clouds: one rises, one falls, one has no trend, and one is bent. Their covariances are 4, minus 5, 0 and 0',
                 'The centred table on its side times the centred table gives 20, 16, 16, 20, and division by 4 gives 5, 4, 4, 5',
                 'The covariance matrix of the five irises with orange cells for positive numbers and blue cells for negative numbers',
@@ -19,19 +19,19 @@ TEXT = {
                 'The same five leaves with the width in centimetres and in millimetres. The covariance is 4 and 40, the correlation is 0.8 both times',
                 'The correlation matrix of the five irises, with ones on the diagonal', 'Five steps: centre, multiply, covariance, matrix S, correlation']),
     'vi': dict(
-        leaf='Lá', width='rộng', length='dài', scale='1 cm', x='chiều rộng lá (cm)', y='chiều dài lá (cm)', av='trung bình: 4 và 5', plus='cùng phía so với hai trung bình: +', minus='khác phía: −',
-        four=['Cùng tăng', 'Một tăng, một giảm', 'Không có xu hướng', 'Đường cong'], cov='hiệp phương sai', f=['Đài: dài', 'Đài: rộng', 'Cánh: dài', 'Cánh: rộng'],
-        short=['rộng', 'dài'], turned='bảng định tâm đặt nằm', table='bảng định tâm', products='tổng các tích', s='chia cho 4: S',
-        neg='số âm', pos='số dương', big='rộng + dài', small='rộng − dài', var='phương sai', smallest='Lá 1', largest='Lá 5', broad='bè ngang', narrow='thon dài',
+        leaf='Lá', width='rộng', length='dài', scale='1 cm', x='chiều rộng lá (cm)', y='chiều dài lá (cm)', av='trung bình: 4 và 5', plus='cùng phía so với hai trung bình: +', minus='khác phía: −', invented='lá tưởng tượng', named=['Lá 4: thon dài', 'Lá 5: bè ngang'],
+        four=['Cùng tăng', 'Một tăng, một giảm', 'Không có xu hướng', 'Đường cong'], cov='hiệp phương sai', f=['Chiều dài lá đài', 'Chiều rộng lá đài', 'Chiều dài cánh', 'Chiều rộng cánh'],
+        short=['rộng', 'dài'], turned='bảng đã định tâm, đặt nằm', table='bảng đã định tâm', products='tổng các tích', s='chia cho 4: S',
+        neg='số âm', pos='số dương', big='rộng + dài', small='rộng − dài', var='phương sai', smallest='Lá 1', largest='Lá 5',
         cm='chiều rộng tính bằng cm', mm='chiều rộng tính bằng mm', r='hệ số tương quan', water='số cốc nước mỗi tuần', one='đặc điểm này', two='đặc điểm kia', pp='tích dương', pm='tích âm', pz='tích bằng 0', grow='cao thêm (cm)', weeks=['1 tuần', '2 tuần', '3 tuần', '4 tuần', '5 tuần'],
-        road=[('Định tâm', 'trừ trung bình'), ('Nhân từng cặp', 'cùng phía: dương'), ('Hiệp phương sai', 'tổng chia n − 1'), ('Ma trận S', 'đủ mọi cặp'), ('Hệ số tương quan', 'khi khác đơn vị')],
-        titles=['Năm chiếc lá bí vẽ theo cùng một tỉ lệ, kèm chiều rộng và chiều dài', 'Năm điểm và hai đường trung bình. Mỗi điểm tạo với hai đường ấy một hình chữ nhật, hình nào cũng mang dấu dương',
+        road=[('Định tâm', 'trừ trung bình'), ('Nhân từng cặp', 'cùng phía: dương'), ('Hiệp phương sai', 'tổng chia cho n − 1'), ('Ma trận S', 'đủ mọi cặp'), ('Hệ số tương quan', 'khi khác đơn vị')],
+        titles=['Năm chiếc lá bí vẽ theo cùng một tỉ lệ, kèm chiều rộng và chiều dài', 'Năm điểm và hai đường trung bình. Mỗi điểm tạo với hai đường ấy một hình chữ nhật. Hình của các lá thật mang dấu dương, hình của chiếc lá tưởng tượng mang dấu âm',
                 'Bốn đám mây: một đám đi lên, một đám đi xuống, một đám không có xu hướng, một đám uốn cong. Hiệp phương sai lần lượt là 4, âm 5, 0 và 0',
                 'Bảng định tâm đặt nằm nhân với bảng định tâm được 20, 16, 16, 20, chia cho 4 được 5, 4, 4, 5',
                 'Ma trận hiệp phương sai của năm bông diên vĩ, ô màu cam là số dương, ô màu xanh là số âm',
                 'Hai thanh: phương sai của rộng cộng dài là 18, phương sai của rộng trừ dài là 2',
                 'Năm chiếc lá ấy khi chiều rộng tính bằng xen-ti-mét và bằng mi-li-mét. Hiệp phương sai là 4 và 40, hệ số tương quan đều là 0,8',
-                'Ma trận tương quan của năm bông diên vĩ, trên đường chéo toàn số 1', 'Năm bước: định tâm, nhân, hiệp phương sai, ma trận S, hệ số tương quan']),
+                'Ma trận tương quan của năm bông diên vĩ, trên đường chéo chính toàn số 1', 'Năm bước: định tâm, nhân, hiệp phương sai, ma trận S, hệ số tương quan']),
 }
 BESIDE = [(14, 18), (14, 18), (14, 20), (12, -10), (14, -8)]
 
@@ -70,8 +70,12 @@ def rectangles(t, num):
     for (a, b) in reversed(LEAVES):
         x, y = p(a, b)
         s.rect(min(x, cx), min(y, cy), abs(x - cx), abs(y - cy), ORANGE, ORANGE, 1.2, opacity=.16)
+    bx, by = p(*INVENTED)
+    s.rect(bx, by, cx - bx, cy - by, BLUE, BLUE, 1.2, opacity=.2)
     s.line(cx, p(0, 0)[1], cx, p(0, 9)[1], INK, 1.5, '6 5')
     s.line(p(0, 0)[0], cy, p(8, 0)[0], cy, INK, 1.5, '6 5')
+    s.ring(bx, by, 6, 6, BLUE, 2.5, '')
+    s.text(p(3, 6)[0], p(3, 6)[1] + 6, num(-4), BLUE, size=17)
     for i, (a, b) in enumerate(LEAVES):
         x, y = p(a, b)
         s.dot(x, y, r=6)
@@ -83,6 +87,10 @@ def rectangles(t, num):
     s.rect(545, 140, 16, 16, ORANGE, r=3, opacity=.4)
     for i, line in enumerate(split(t['plus'], 17)):
         s.text(568, 153 + 19 * i, line, at='start', size=14)
+    s.rect(545, 210, 16, 16, BLUE, r=3, opacity=.4)
+    s.text(568, 223, t['minus'], at='start', size=14)
+    s.ring(553, 256, 6, 6, BLUE, 2.5, '')
+    s.text(568, 261, t['invented'], at='start', size=14)
     s.text(p(8, 5)[0] + 6, cy + 5, '5', at='start', size=14)
     s.text(cx, p(0, 9)[1] - 8, '4', size=14)
     return s
@@ -140,7 +148,8 @@ def product(t, num):
     s.text(343, y + 84, '=', size=20)
     s.matrix(368, y + 40, [['20', '16'], ['16', '20']], 50, h, lambda i, j: (ORANGE, .3))
     s.text(420, y + 156, t['products'], size=14)
-    s.arrow(486, y + 77, 540, y + 77, INK, 2)
+    s.arrow(484, y + 77, 548, y + 77, INK, 2)
+    s.text(516, y + 63, '÷ 4' if num(.5) == '0.5' else ': 4', size=16, bold=True)
     s.matrix(560, y + 40, [['5', '4'], ['4', '5']], 50, h, lambda i, j: (ORANGE, .3))
     s.text(613, y + 156, t['s'], size=14)
     for j in range(2):
@@ -165,7 +174,7 @@ def heat(t, num, m, most, digits):
 
 def mixtures(t, num):
     s = Sheet(700, 300)
-    for k, (name, v, a, b, wa, wb) in enumerate(((t['big'], 18, (1, 2), (7, 6), t['smallest'], t['largest']), (t['small'], 2, (5, 8), (7, 6), t['narrow'], t['broad']))):
+    for k, (name, v, a, b, wa, wb) in enumerate(((t['big'], 18, (1, 2), (7, 6), t['smallest'], t['largest']), (t['small'], 2, (5, 8), (7, 6), *t['named']))):
         y = 26 + 140 * k
         s.text(20, y + 26, name, at='start', bold=True, size=17)
         s.bar(20, y + 40, v * 17, 22, ORANGE, .75)
@@ -192,7 +201,7 @@ def rulers(t, num):
         s.text(middle, y0 + 40, t['x'].split(' (')[0], size=14)
         s.text(middle, y0 + 72, f"{t['cov']}: {num(c)}")
         s.text(middle, y0 + 98, f"{t['r']}: {num(.8)}", bold=True)
-    s.text(48, 52, t['length'], size=14, at='start')
+    s.text(48, 52, t['y'].split(' (')[0], size=14, at='start')
     return s
 
 

@@ -39,7 +39,7 @@ Tính tương tự, tọa độ thứ hai là $0{,}28$. Thế là Oliver bước
 
 ## Bên phải là gì, phía trên là gì?
 
-Bản đồ đất nước thì phía trên là hướng bắc. Còn trên tấm bản đồ này, phía trên là gì? Câu trả lời nằm ở các hệ số. Ở hướng thứ nhất, chiều dài cánh, chiều rộng cánh và chiều dài đài đều có hệ số dương, trong đó chiều dài cánh nặng nhất. Vậy nhìn chung, càng sang phải, hoa càng lớn, cánh càng dài và rộng. Ở hướng thứ hai, hai số đo của đài có hệ số lớn, còn cánh hầu như không góp gì. Vậy nhìn chung, càng lên trên, đài hoa càng dài và rộng.
+Bản đồ đất nước thì phía trên là hướng bắc. Còn trên tấm bản đồ này, phía trên là gì? Câu trả lời nằm ở các hệ số. Ở hướng thứ nhất, chiều dài cánh, chiều rộng cánh và chiều dài lá đài đều có hệ số dương, trong đó chiều dài cánh nặng nhất. Vậy nhìn chung, càng sang phải, hoa càng lớn, cánh càng dài và rộng. Ở hướng thứ hai, hai số đo của đài có hệ số lớn, còn cánh hầu như không góp gì. Vậy nhìn chung, càng lên trên, lá đài càng dài và rộng.
 
 ![Hình 3. Sáu bông hoa, vẽ tại chỗ của mình theo đúng số đo của mình.](figs/03-vi.svg)
 
@@ -96,17 +96,17 @@ Bản đồ đã bỏ đi hai hướng, và hai bông hoa khác nhau đúng ở 
 
 ## Ba tấm bản đồ của một khu vườn
 
-Oliver vẫn còn giữ chiếc thước mi-li-mét. Truyện 14.1 đã kể chiếc thước ấy làm gì với phương sai và khoảng cách. Với bản đồ cũng vậy. Mấy cỗ máy tìm chỗ nào có những con số chênh lệch nhiều nhất. Nếu chỉ riêng chiều rộng đài được ghi bằng mi-li-mét thì chỗ ấy chính là cột chiều rộng đài.
+Oliver vẫn còn giữ chiếc thước mi-li-mét. Truyện 14.1 đã kể chiếc thước ấy làm gì với phương sai và khoảng cách. Với bản đồ cũng vậy. Mấy cỗ máy tìm chỗ nào có những con số chênh lệch nhiều nhất. Nếu chỉ riêng chiều rộng lá đài được ghi bằng mi-li-mét thì chỗ ấy chính là cột chiều rộng lá đài.
 
 ![Hình 6. Cũng khu vườn ấy với ba cách chọn đơn vị, mỗi bản đồ vẽ theo tỉ lệ riêng. Bên dưới là phần giải thích được của hai hướng.](figs/06-vi.svg)
 
 | Cách chọn đơn vị | Phần của hai hướng đầu | Hướng thứ nhất chủ yếu là |
 |---|---|---|
 | Tất cả bằng xen-ti-mét | 92,5 và 5,3 phần trăm | chiều dài cánh |
-| Đã chuẩn hóa | 73,0 và 22,9 phần trăm | hai số đo của cánh và chiều dài đài, góp gần đều nhau |
-| Chiều rộng đài bằng mi-li-mét | 84,6 và 14,8 phần trăm | chiều rộng đài, với hệ số 0,98 |
+| Đã chuẩn hóa | 73,0 và 22,9 phần trăm | hai số đo của cánh và chiều dài lá đài, góp gần đều nhau |
+| Chiều rộng lá đài bằng mi-li-mét | 84,6 và 14,8 phần trăm | chiều rộng lá đài, với hệ số 0,98 |
 
-Tấm thứ ba giữ được hơn 99 phần trăm, vậy mà lại kém nhất. Trục dài của tấm này gần như chỉ cho biết đài hoa rộng bao nhiêu, và dọc theo trục ấy cả ba loài nằm chồng lên nhau. Phần trăm cao chỉ cho biết bản đồ trung thành với bảng số, còn chính bảng số ấy thì đã lệch.
+Tấm thứ ba giữ được hơn 99 phần trăm, vậy mà lại kém nhất. Trục dài của tấm này gần như chỉ cho biết lá đài rộng bao nhiêu, và dọc theo trục ấy cả ba loài nằm chồng lên nhau. Phần trăm cao chỉ cho biết bản đồ trung thành với bảng số, còn chính bảng số ấy thì đã lệch.
 
 Hai tấm đầu đều dùng được. Ở tấm thứ nhất, một xen-ti-mét là một xen-ti-mét, đo ở đâu cũng thế. Ở tấm thứ hai, đặc điểm nào cũng có tiếng nói ngang nhau. Cả hai tấm đều có hòn đảo của setosa. Vì các bông hoa này đều đo bằng xen-ti-mét, Alice giữ tấm thứ nhất và ghi cách chọn đơn vị ở bên dưới, như người ta ghi tỉ lệ dưới một tấm bản đồ.
 

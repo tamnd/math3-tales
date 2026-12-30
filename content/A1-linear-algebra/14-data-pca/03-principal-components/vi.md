@@ -101,7 +101,7 @@ Alice làm y như vậy với năm bông diên vĩ. Ma trận $S$ của chúng c
 
 ![Hình 7. Năm bông diên vĩ trên phương chính thứ nhất, và công thức pha ra tọa độ của chúng.](figs/07-vi.svg)
 
-Các hệ số giống như một công thức nấu ăn, đọc lên là hiểu. Chiều dài cánh hoa góp phần nhiều nhất, còn chiều rộng đài hoa hầu như không góp gì. Nhìn chung, bông nào có tọa độ lớn thì cánh dài, cánh rộng và đài dài. Bông 1 và bông 2 nằm tít bên trái, ba bông kia nằm bên phải, vậy là chỉ cần một đường thẳng cũng thấy được hai nhóm hoa trong vườn bà Margaret.
+Các hệ số giống như một công thức nấu ăn, đọc lên là hiểu. Chiều dài cánh hoa góp phần nhiều nhất, còn chiều rộng lá đài hầu như không góp gì. Nhìn chung, bông nào có tọa độ lớn thì cánh dài, cánh rộng và đài dài. Bông 1 và bông 2 nằm tít bên trái, ba bông kia nằm bên phải, vậy là chỉ cần một đường thẳng cũng thấy được hai nhóm hoa trong vườn bà Margaret.
 
 Một người khác, hay một máy tính khác, có thể tìm ra đúng công thức ấy nhưng mọi dấu đều ngược lại. Khi đó bông 1 và bông 2 sang bên phải. Như thế không sai, vì mũi tên và mũi tên ngược với nó cùng nằm trên một đường thẳng.
 

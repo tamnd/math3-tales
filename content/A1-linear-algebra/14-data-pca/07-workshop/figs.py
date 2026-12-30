@@ -21,7 +21,7 @@ TEXT = {
         road=[('Mũi tên', 'ch. 1: cộng và kéo giãn'), ('Cỗ máy', 'ch. 3: biến đổi mũi tên'), ('Chìa khóa', 'ch. 5: đổi cách ghi số'), ('Đường đứng yên', 'ch. 8: vector riêng'), ('Góc vuông', 'ch. 10: cái bóng'), ('Đáp án gần nhất', 'ch. 11: sai số nhỏ nhất'), ('Đối xứng', 'ch. 12: trục vuông góc'), ('Ba cỗ máy', 'ch. 13: mọi ma trận'), ('Tấm bản đồ', 'ch. 14: khu vườn trên giấy')],
         days=['ngày đầu tiên', 'buổi tối cuối cùng'], oak='cây sồi', reeds='bụi lau', landing='bến thuyền', north='bắc', oars='mái chèo', river='dòng sông', way='thuyền',
         titles=['Năm điểm xanh với một đường thẳng ở góc 20 độ, năm cái bóng màu cam trên đường ấy, và bên dưới là thang góc có chín chấm', 'Chín món đồ trong ngăn kéo chia thành ba nhóm, hai mũi tên vuông góc, và hai trục số ghi các tọa độ',
-                'Một đường cong lên nhanh, đạt 95 phần trăm ở số 59, và một đường thẳng phải tới 950', 'Đài hoa của 150 bông diên vĩ với ba loại dấu, mỗi loài có một đường đi lên, còn đường của cả ba loài thì gần như nằm ngang',
+                'Một đường cong lên nhanh, đạt 95 phần trăm ở số 59, và một đường thẳng phải tới 950', 'Lá đài của 150 bông diên vĩ với ba loại dấu, mỗi loài có một đường đi lên, còn đường của cả ba loài thì gần như nằm ngang',
                 'Chín bước: mũi tên, cỗ máy, chìa khóa, đường đứng yên, góc vuông, đáp án gần nhất, đối xứng, ba cỗ máy, tấm bản đồ', 'Hai bản đồ dòng sông. Mũi thuyền hướng thẳng về bắc thì thuyền vào bụi lau, mũi thuyền chếch về phía tây thì thuyền tới cây sồi']),
 }
 

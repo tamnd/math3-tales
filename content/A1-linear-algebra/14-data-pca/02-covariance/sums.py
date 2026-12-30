@@ -6,6 +6,7 @@ from pathlib import Path
 ONE = runpy.run_path(str(Path(__file__).parent.with_name('01-data-matrix') / 'sums.py'))
 IRIS, FIVE, mean, centred = ONE['IRIS'], ONE['FIVE'], ONE['mean'], ONE['centred']
 LEAVES = [(1, 2), (3, 4), (4, 5), (5, 8), (7, 6)]  # width and length in centimetres of a leaf from each pumpkin seedling
+INVENTED = (2, 7)  # a leaf that did not grow in the greenhouse
 WATER = [(1, 2), (2, 5), (3, 6), (4, 5), (5, 2)]  # cups of water in a week, and growth in centimetres
 AGAINST = [(1, 7), (3, 8), (4, 5), (5, 3), (7, 2)]  # an invented cloud that goes down
 NONE = [(1, 6), (3, 2), (4, 7), (5, 5), (7, 5)]  # an invented cloud with covariance 0
@@ -30,6 +31,8 @@ if __name__ == '__main__':
     z = centred(LEAVES)
     assert mean(LEAVES) == (4, 5) and z == [(-3, -3), (-1, -1), (0, 0), (1, 3), (3, 1)]
     assert [a * b for a, b in z] == [9, 1, 0, 3, 3] and cov(LEAVES) == [[5, 4], [4, 5]]
+    # an invented leaf, narrower and longer than the average
+    assert (INVENTED[0] - 4) * (INVENTED[1] - 5) == -4
     # water and growth: a relation, and the covariance is 0
     assert centred(WATER) == [(-2, -2), (-1, 1), (0, 2), (1, 1), (2, -2)]
     assert [a * b for a, b in centred(WATER)] == [4, -1, 0, 1, -4] and cov(WATER)[0][1] == 0
