@@ -163,7 +163,7 @@ def areas(t, num):
         corners = [times(m, q) for q in ((0, 0), (1, 0), (1, 1), (0, 1))]
         s.poly([p(*q) for q in corners], BLUE, INK, 2 if m is M else 4, .3)
         square = [p(*q) for q in ((0, 0), (1, 0), (1, 1), (0, 1), (0, 0))]
-        for a, b in zip(square, square[1:]):
+        for a, b in zip(square, square[1:], strict=False):
             s.line(*a, *b, ORANGE, 2.5, '5 4')
         s.dot(*p(0, 0), INK, 4)
         s.text(p(1.5, 0)[0], 284, f"{t['area']} = {num(m[0][0] * m[1][1] - m[0][1] * m[1][0])}", bold=True)
