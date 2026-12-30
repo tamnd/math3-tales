@@ -12,12 +12,12 @@ def place(cx, cy, r, k, n):
 
 
 TEXT = {
-    'en': dict(t1='Who gets cake?', c7='7 chairs: two guests', c8='8 chairs: four guests', cake='cake', t2='Taking out roots', start='degree {}', root='root {}',
+    'en': dict(t1='Who gets cake?', c7='7 chairs: two guests', c8='8 chairs: four guests', cake='cake', t2='Taking out roots', start='degree {}', root='root x = {}', out='takes out x − {}',
                t3='Each number and its square at seven chairs', t4='Five values and one mistake', heard='heard', right='belongs here', t5='Pairs with the product 1 at thirteen chairs', self='alone',
                t6='The road of this tale', road=[('Two plates', 'four guests at 8'), ('Zero divisors', '2 · 4 is a round'), ('Taking out roots', 'one degree each'), ('At most d roots', 'at a prime'),
                                                  ('A crackling tube', 'one rule fits'), ('Wilson', '1 and 12 are left')]),
-    'vi': dict(t1='Ai được ăn bánh?', c7='7 ghế: hai người khách', c8='8 ghế: bốn người khách', cake='bánh', t2='Tách nghiệm', start='bậc {}', root='nghiệm {}',
-               t3='Mỗi số và bình phương của nó ở bàn bảy ghế', t4='Năm giá trị và một chỗ sai', heard='nghe được', right='chỗ đúng', t5='Các cặp có tích bằng 1 ở bàn mười ba ghế', self='một mình',
+    'vi': dict(t1='Ai được ăn bánh?', c7='7 ghế: hai người khách', c8='8 ghế: bốn người khách', cake='bánh', t2='Tách nghiệm', start='bậc {}', root='nghiệm x = {}', out='tách ra x − {}',
+               t3='Mỗi số và bình phương của số ấy ở bàn bảy ghế', t4='Năm giá trị và một chỗ sai', heard='nghe được', right='chỗ đúng', t5='Các cặp có tích bằng 1 ở bàn mười ba ghế', self='tự ghép với mình',
                t6='Con đường của truyện này', road=[('Hai chiếc đĩa', 'bốn khách ở bàn 8'), ('Ước của 0', '2 · 4 trọn một vòng'), ('Tách nghiệm', 'mỗi nghiệm một bậc'), ('Nhiều nhất d nghiệm', 'với số nguyên tố'),
                                                     ('Ống nói rè rè', 'chỉ một quy tắc hợp'), ('Định lý Wilson', 'còn lại 1 và 12')]),
 }
@@ -50,7 +50,8 @@ def draw(lang, t, num):
         s.text(x + 61, y + 68, t['start'].format(d), size=15)
         if i < 3:
             s.arrow(x + 126, y + 24, x + 172, y + 66, ORANGE, 3)
-            s.text(x + 158, y + 22, t['root'].format((1, 2, 4)[i]), at='start', size=15, bold=True)
+            s.text(x + 144, y + 8, t['root'].format((1, 2, 4)[i]), at='start', size=15, bold=True)
+            s.text(x + 144, y + 27, t['out'].format((1, 2, 4)[i]), at='start', size=14)
     s.save('02', lang, t['t2'])
 
     s = Sheet(700, 230)
@@ -79,6 +80,8 @@ def draw(lang, t, num):
             s.dot(*p(x, y), ORANGE, 9)
             s.ring(*p(x, z), 11, 11, INK, 2.4, dash='4 4')
             s.arrow(p(x, y)[0], p(x, y)[1] + 14, p(x, z)[0], p(x, z)[1] - 15, INK, 2)
+    s.rect(p(2, 6)[0] + 13, p(2, 6)[1] - 12, 100, 24, '#fff', '#fff', 0)
+    s.rect(p(2, 1)[0] + 15, p(2, 1)[1] - 12, 122, 24, '#fff', '#fff', 0)
     s.text(p(2, 6)[0] + 16, p(2, 6)[1] + 5, f'{t["heard"]}: 6', at='start', bold=True)
     s.text(p(2, 1)[0] + 18, p(2, 1)[1] + 6, f'{t["right"]}: 1', at='start', bold=True)
     s.text(600, 120, '3x + 2', italic=True, size=20)
