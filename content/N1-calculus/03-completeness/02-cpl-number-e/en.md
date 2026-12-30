@@ -1,229 +1,185 @@
 ---
 title: The Number in Lock Two
+form: 2
+quote: "I asked for it every second, and I got a grain of rice more. The ink alone was dearer."
+by: "Kolumm, on form 31,536,000"
 ---
 
-::: sofar
-**The story so far.** Eleven locks go up to the winter harbour, and a gate opens only when the water behind it is at rest. In lock one it will come to rest, but nobody can say at which mark, and so the form of the keeper has only thin ticks in pencil. The last ship starts on Saturday at eight. In lock two she needs the mark 2.75, and the water is still a few centimetres lower. Oliver has just shaken hands on something.
+One metre of water in lock two belongs to Kolumm, and the Harbour Office pays him interest on it. In a dry spring the office had needed that water badly, so the contract says one hundred percent for one year. The clerk who wrote it was in a good mood. He added that the keeper could have the interest in as many parts as he liked.
+
+With one part it is soon told. On the last evening of the year one hundred percent of a metre is let in, and the water stands at two metres.
+
+With two parts Kolumm gets fifty percent in the middle of the year and fifty percent at the end. In the middle the metre becomes $1.5$ metres. But at the end he gets half of what is in the lock *then*, and half of $1.5$ is $0.75$. So the water stands at $2.25$ metres. The extra quarter is interest on interest.
+
+Now he had two forms in his hand and a new idea. What if he asked for four parts? For twelve? For one each day?
+
+## How much each part brings
+
+With $n$ parts each part is $\frac1n$ of what is in the lock. So each time the height is multiplied by $1+\frac1n$, and this happens $n$ times. At the end of the year the height in metres is
+
+$$e_n=\Bigl(1+\frac1n\Bigr)^n.$$
+
+| Parts | At each part the height is multiplied by | Height after one year (m) |
+|---:|---:|---:|
+| 1 | 2 | 2.0000 |
+| 2 | 1.5 | 2.2500 |
+| 4 | 1.25 | 2.4414 |
+| 12 | 1.0833 | 2.6130 |
+| 365 | 1.0027 | 2.7146 |
+
+![Figure 1. One year in lock two, with 1, 2, 4 and 12 parts. More steps, and each step is smaller.](figs/01-en.svg)
+
+The heights $e_1,e_2,e_3$ and so on are a sequence, as the chalk marks of lock one were. The first number in it says how high the water stands if there is one part, and the hundredth says it for a hundred parts. Each number is a whole year, and for the next one the year starts again.
+
+Oliver looked at the last column and saw a flood coming. Each new part brings interest on interest, and there is no largest number of parts. He carried his breakfast up to the top of the wall.
+
+The clerk, when he heard of it, wrote back quite calmly. With many parts the height is multiplied by $1.0027$, then by $1.0001$, in the end by hardly more than $1$. And $1$ times $1$ times $1$ is $1$, however often one does it. In his opinion Kolumm would get nothing at all.
+
+The clerk had looked only at the number by which one multiplies. It goes down to $1$. Oliver had looked only at how often one does it, and that goes up without end. Each was right about his half. But which half wins?
+
+![Figure 2. Two pulls. With more parts the multiplier gets nearer to 1, and one multiplies more often.](figs/02-en.svg)
+
+## More parts always bring more
+
+In lock one it was enough to know two things, that the marks rise and that something is above them. Then they come to rest. So Alice asked here for the same two things.
+
+First, does each further part bring more? The table says so for five rows, and a table has never seen the sixth. We need a reason, and for it a small rule about interest.
+
+*Interest on interest never brings less than plain interest.* Suppose that you get the part $x$ of what you have, $m$ times. Plain interest would bring $x$ each time, $mx$ in all. With interest on interest you get $x$ of something that has grown, so you have at least as much:
+
+$$(1+x)^m\ge1+mx.$$
+
+The rule holds for a loss as well. If you lose one ninth of what you have, three times, then the second ninth is taken from something that is already smaller, and it takes less away. So you have more left than $1-\frac39$. In numbers it is $0.702$ against $0.667$. It is called Bernoulli's inequality. It is good for every $x$ from $-1$ upwards, and $-1$ is the end because nobody can lose more than all that he has.
+
+![Figure 3. A ninth is taken away three times. From what is left it takes less than from the whole.](figs/03-en.svg)
+
+Now two parts against three. In numbers this is $2.25$ against about $2.37$. But we want a reason that will also do for a hundred parts. With two parts one multiplies by $\frac32$. With three parts one multiplies once more, but only by $\frac43$. That is one ninth less than $\frac32$, because $\frac32\cdot\frac89=\frac43$. So
+
+$$e_3=\Bigl(\frac43\Bigr)^3=\Bigl(\frac32\Bigr)^3\Bigl(1-\frac19\Bigr)^3>\Bigl(\frac32\Bigr)^3\cdot\frac23=\Bigl(\frac32\Bigr)^2=e_2.$$
+
+Read it slowly. The third part gives one more factor $\frac32$, but all three factors are a ninth smaller. By the small rule the three losses together leave more than $\frac23$. If they left exactly $\frac23$, nothing would be won or lost, because $\frac32\cdot\frac23=1$. They leave more, so three parts bring more than two.
+
+From $n$ parts to $n+1$ it is the same calculation. First compare the two multipliers:
+
+$$\frac{1+\frac1{n+1}}{1+\frac1n}=\frac{n\,(n+2)}{(n+1)^2}=1-\frac1{(n+1)^2}.$$
+
+So each of the $n+1$ factors loses the part $\frac1{(n+1)^2}$. By the small rule, more than $1-\frac{n+1}{(n+1)^2}$ is left, which is $\frac n{n+1}$. The additional factor is $1+\frac1n$, which is $\frac{n+1}n$. The product of these two is exactly $1$, and we have more. So $e_{n+1}>e_n$, always.
+
+::: {.verse}
+**More Forms, Please**
+
+| He asked for a part every day of the year,
+|     And a hand was the height that he won.
+| He asked every second. The ink cost him dear,
+|     And he won but a crumb, and was done.
+|
+| The parts come more often, but each one is small,
+|     And they pull at each other all day.
+| It climbs, and it climbs, and it climbs on the wall,
+|     And the three is a long way away.
 :::
 
-Lock two was a present from a savings bank, and one could see that.
+## A keeper who takes one part too many
 
-Over the door of the wheel house stood in gold letters: *Thrift Lifts*. Inside there was a counter with a brass grating, and behind the grating stood no clerk but a glass pipe, as thick as an arm and three metres high. On Monday at nine in the morning the captain, the keeper, two children, a professor and a cat stood in front of it as if they wanted to open an account.
+Second, is there something above the heights? Here a mistake of Kolumm's helped. Among his forms there was a year with one part too many: twelve parts were agreed, and he had signed for thirteen. Each of them was a twelfth, so the thirteenth was water that nobody owed him. Such a dishonest year ends higher than an honest one. Let us write
 
-"What exactly have you bet?" asked Alice.
+$$f_n=\Bigl(1+\frac1n\Bigr)^{n+1}.$$
 
-"That the water gets to two seventy-five by Saturday," said Oliver. "If I win, I may blow the ship's horn in each lock. That's eleven times."
+With $n=1$ this gives $4$, then $3.375$, then about $3.16$. The honest heights rise, and the dishonest ones *fall*. The reason is the small rule again, this time with a gain. For two parts the formula says $f_2=\left(\frac32\right)^3$. Since $\frac32=\frac43\cdot\frac98$,
 
-"And if you lose?"
+$$f_2=\Bigl(\frac43\Bigr)^3\Bigl(1+\frac18\Bigr)^3>\Bigl(\frac43\Bigr)^3\cdot\frac43=f_3,$$
 
-"Then I unload ice."
+because three gains of an eighth bring at least $\frac38$, and that is more than $\frac13$. For each $n$ it goes the same way, with $n+1$ gains of $\frac1{n(n+2)}$. Together they bring at least $\frac{n+1}{n(n+2)}$. That is more than $\frac1{n+1}$, because $(n+1)^2$ is one more than $n(n+2)$.
 
-The *Early Bird* was full of ice. Somebody in the winter harbour had ordered it in July. "Each crate that comes out lifts her by a millimetre," said the captain. "If the water stays at two seventy-one, that is forty crates. I don't want to press anybody."
+Now there are two columns, and an honest height is always lower than the dishonest height beside it. The fifth dishonest height is $f_5\approx2.986$, and all later ones are lower. So from $n=5$ on each honest height is below $2.986$. The first four honest heights are lower than the fifth, because the honest ones rise. So no honest height ever reaches three metres. The sequence $e_n$ increases and is bounded above, and by the monotone convergence theorem it has a limit. Oliver could have had his breakfast downstairs.
 
-"It won't stay there," said Oliver.
+| Parts | Honest, $e_n$ | One too many, $f_n$ | Gap |
+|---:|---:|---:|---:|
+| 1 | 2.0000 | 4.0000 | 2.0000 |
+| 10 | 2.5937 | 2.8531 | 0.2594 |
+| 100 | 2.7048 | 2.7319 | 0.0270 |
+| 1000 | 2.7169 | 2.7196 | 0.0027 |
 
-## Thrift lifts
+![Figure 4. The honest heights come up from below, the dishonest ones come down from above, and there is one number between them.](figs/04-en.svg)
 
-At nine the bell rang, and the pipe began to work.
+How large is the gap? At the end of the honest year $e_n$ metres are in the lock. The one part too many is $\frac1n$ of that. And $e_n$ is less than $3$, so
 
-"It's like this," said Kolumm. "Each hour the pipe starts again with one metre of water. That is the loan. For the loan there's interest, a hundred per cent for the hour. At bell one the pipe pays it all at once, one metre more. So the mark was two." He tapped on the glass. "At bell two it pays in two parts, fifty per cent each. The first part makes one metre into one and a half. And the second part..."
+$$f_n-e_n=\frac{e_n}n<\frac3n.$$
 
-"Is half of one and a *half*," said Alice. "Because there's more in there by then."
+You name how near, and from some $n$ on the two are that near. So they close in on one and the same number. It is called $e$, and each row of the table holds it between its two columns:
 
-"Two and a quarter. At bell three it pays in three parts, a third each time. At bell four in four. When the pipe is done, I let up the water in the lock to the same mark. That's all."
+$$e\approx2.71828.$$
 
-![Figure 1. What the glass pipe does in the first four hours. Each part is counted from what is already there, and so the same hundred per cent gives a little more each time.](figs/1-pipe.svg)
+Now the quarrel can be settled. The clerk's $1$ was wrong, and so was Oliver's flood. The water goes to a height that neither of them would have guessed.
 
-It was bell 46. The pipe paid in forty-six parts, each of them one forty-sixth of what stood in it, and the little brass valve went *tick, tick, tick* until it was done. Kolumm wrote.
+## What a grain of rice costs
 
-| Bell | 1 | 2 | 3 | 4 | 12 | 45 | 46, now |
-|---|---|---|---|---|---|---|---|
-| Mark in metres | 2 | 2.25 | 2.370 | 2.441 | 2.613 | 2.6887 | 2.6893 |
+Kolumm had wanted to be thorough. From one part a month to one part a day the water rises by about ten centimetres. So he filled in a form for each second of the year, and that is $31\,536\,000$ forms. It brought him less than four millimetres more.
 
-"Six tenths of a millimetre in one hour," said Alice.
+![Figure 5. The last stretch below e, drawn large. A great many forms and hardly any water. The columns are cut off below, so compare only their upper ends.](figs/05-en.svg)
 
-"And there are still a hundred and nineteen hours," said Oliver. "That's seven centimetres, and I need six." He was already looking for the string of the horn. Then he stopped, because he had heard himself. "If it stays at six tenths. It won't, will it?"
+The gap in the table shows why. It is about $2.7$ divided by $n$. So as a rule one more correct decimal costs about ten times as many parts. As a way to *calculate* $e$ this is a poor one. There are much quicker ways. The sum $1+1+\frac1{1\cdot2}+\frac1{1\cdot2\cdot3}+\cdots$ gives ten correct decimals after fourteen numbers, although nothing in lock two shows us why. But the forms show us what the number *is*.
 
-"At bell six it was three centimetres," said Alice, and she turned the chalk book towards him. "And at bell twelve it was not even one."
+It is good for more than water. Take the yeast in a dough. It does not wait for the end of a month to grow. While there is enough food, it grows at each moment, and the more yeast there is, the more is added. That is interest with more and more parts, and the result is the number to which the table goes. If the rate is one hundred percent for a day, then one gram becomes $e$ grams in that day, and three grams become $3e$. The amount at the start does not change the factor $e$. Nor does the length of time: a year with one hundred percent does the same.
 
-Nobody said anything. The captain looked politely out of the window.
+## The road so far
 
-"But it *always* goes up," said Oliver. "Why does it, by the way?"
+![Figure 6. From a careless contract to a number.](figs/06-en.svg)
 
-Alice thought about it. She had put four of the bank's little brass weights on the counter. "At bell three it pays a third, a third and a third. You can say that it pays a fourth part too, and that one is nothing. So it's four parts, and they're badly shared." She put the numbers under each other. "A big one and an empty one: one and a third times one. That's one and a third. Now the big one gives half of its share away. One and a sixth, and one and a sixth." She multiplied. "One point three six. That's *more*. As long as somebody has more than somebody else, you can share it better and get more out of it. And when all of them have the same, it's four quarters. That's bell four."
+::: {.verse}
+**A Number between Two Walls**
 
-![Figure 2. Three thirds and an empty part, or four quarters. It is the same hundred per cent. Two factors with the same sum give the most when they are equal.](figs/2-shares.svg)
+| One column climbs, the other falls.
+| They are a pair of moving walls.
+| Add further parts. The gap grows thin,
+| With just one number left within.
+| No wall will touch it, low or high,
+| However many parts you try.
+| It isn't two, it isn't three.
+| It has one letter, and it's e.
+:::
 
-"So thrift lifts," said Kolumm.
+Kolumm wrote $e$ on the form for lock two, and the clerk asked how one spells that.
 
-"Sharing lifts," said Alice.
-
-## One part more
-
-At half past nine Oliver had his idea, and it was a very simple one.
-
-"One part more," he said. "That's all. At bell 46 it paid 46 parts. If it paid the same part once more, a forty-seventh one, just as big as the others, then it would be over. It's only one! Is that forbidden?"
-
-Kolumm looked in the rules of the bank. It was not forbidden. Nobody had been so shameless as to ask. "In the pipe you may," he said. "If the pipe gets to two seventy-five, I'll open the valve for the lock too."
-
-He turned the handle by hand. *Tick*, said the brass. The water in the pipe went up nearly six centimetres in one go. Oliver had his face so close to the glass that it became misty.
-
-2.7478.
-
-"Two millimetres!" he shouted. "Two *millimetres* are missing!" He walked once round the counter. "It doesn't matter. In half an hour it's ten. At ten the lock has more than now. So we do it again then, with one part more, and that's enough."
-
-Before the bell rings, you may bet as well. At bell 46, one part more brings the pipe to 2.7478. At bell 47 there is more water, but the parts are a little smaller. Is there more in the pipe with one part more, or less?
-
-At ten the pipe paid 47 parts, and Kolumm turned the handle once.
-
-2.7471.
-
-"That's *less*," said Oliver. He said it as if the pipe had done it on purpose.
-
-Then he took the chalk book, a pencil, and the back of the form, and for a long time one heard only the stove. For each hour he wrote down what the lock had had, and beside it what it would have had with one part more. Alice read it over his shoulder.
-
-| Bell | 1 | 2 | 3 | 4 | 12 | 42 | 46 | 47 |
-|---|---|---|---|---|---|---|---|---|
-| The lock | 2 | 2.25 | 2.370 | 2.441 | 2.613 | 2.6866 | 2.6893 | 2.6899 |
-| One part more | 4 | 3.375 | 3.160 | 3.052 | 2.831 | 2.7506 | 2.7478 | 2.7471 |
-
-"At bell 42 it would have been enough," said Oliver in a hollow voice. "That was this morning at five."
-
-"This morning at five you were asleep," said Alice.
-
-He did not answer. He had put one finger on the upper row and one on the lower one, and he moved them slowly to the right. The upper one climbed. The lower one came down. They came nearer to each other, and he moved them on, over the edge of the paper, and then he took them away and sat down on the coal box.
-
-"I've lost," he said.
-
-"But it's only Monday," said the captain.
-
-"Yes. But look. With one part more there's always *more* in it than without. That's clear. So on Saturday the lock will be under the lower number for Saturday. And the lower number goes down. On Saturday it's smaller than today's. And today's is 2.7471." He drew a breath. "So on Saturday the water's under 2.7471. And on Sunday too, and in a thousand years. It goes up each hour, and it's never, *never* going to get to two seventy-five. I looked for a trick so that I could win, and I've gone and built the lid."
-
-![Figure 3. The lock climbs, and the row with one part more comes down to meet it. The line at the top is the stone sill. The lower row can never get over a point of the upper row.](figs/3-late.svg)
-
-"It has come down *so far*," said Kolumm.
-
-"That doesn't count!" said Oliver and Alice at the same time.
-
-It was the captain who found the reason, and he did not notice it. He was looking at the pipe while Kolumm let the water out for the next hour. "When one unloads," he said, "each crate looks smaller than the last one. I have always thought that."
-
-"Say that again," said Oliver. "No, don't. *Backwards!* We do it backwards. At bell 47 there are 48 parts with the one that I've begged for. When you take them out again, each time a forty-eighth of what's in there goes out, and after 48 times there's one metre left." He counted on his fingers. "And at the next bell it's 49 times a forty-ninth. That's Alice's sharing again! Forty-eight that take, and one that doesn't. Share it better, and there's *more* left over. So you don't have to start so high up to be left with a metre. It comes down each time. It has to."
-
-It was quiet for a moment. "I've proved that I've lost," said Oliver. "Properly. From both sides."
-
-"I have known professors who never got so far," said the professor.
-
-## A number with an end that has no end
-
-"I still need a number," said Kolumm.
-
-He had one already, only nobody had seen it, because they were all looking at Oliver.
-
-"But we've *got* one!" said Alice. "Or nearly. The water stops above everything in the upper row and under everything in the lower one. In lock one we had only the row from below. Here we've got it between two fingers! Do we have to wait for the bells?"
-
-"One can calculate it," said the professor, and he brought out his book of tables with a happiness that he did not try to hide. For bell 1,000 the upper row gave 2.7169, and the lower one gave 2.7196.
-
-"So it begins with 2.71," said Alice, "and the fork has a centimetre of room on each side. It's enough, Mr Kolumm! You can write it down!"
-
-Kolumm took the pen. This time he took the pen.
-
-"I know this number," said the professor. He had laid his hand flat on the glass, as one greets a horse. "It turns up everywhere. In banks, in warm rooms, in the forest, in the curve of a hanging chain. I'd never have thought that it lived here. It has a name, a single letter. It's called $e$. Two point seven one eight two eight, and so on."
-
-"And so on is not a number," said Kolumm.
-
-"This one is," said the professor.
-
-Kolumm thought about it. Then he wrote 2.718 in ink, and behind it, in pencil and very small, *and so on*.
+So far the water has made it easy. In lock one and in lock two everything kept one direction. But over lock six there is a gull. It lands on the wall, flies up, lands somewhere else, to the left, to the right, and it will do so for ever. It has no direction and no plan. Is there anything one can say for certain about such a bird?
 
 ## The mathematical secret
 
-Oliver has two sequences:
+> **The number $e$.** The sequence $e_n=\left(1+\frac1n\right)^n$ increases, the sequence $f_n=\left(1+\frac1n\right)^{n+1}$ decreases, and $e_n<f_n$. Both converge to the same number
+> $$e=\lim_{n\to\infty}\Bigl(1+\frac1n\Bigr)^n\approx2.71828.$$
+>
+> **For each $n$** one has $e_n<e<f_n$, and the gap is $f_n-e_n=\frac{e_n}n<\frac3n$.
+>
+> **Bernoulli's inequality.** For $x\ge-1$ and each natural number $m$, $(1+x)^m\ge1+mx$.
 
-$$e_n=\left(1+\frac1n\right)^n,\qquad f_n=\left(1+\frac1n\right)^{n+1}.$$
+The line under $\lim$ says that $n$ grows without end. That $f_n$ has a limit too follows from the same theorem: it falls and stays above $2$. The two limits are equal, because the gap goes to $0$.
 
-The first one is the lock, and the second one has one part more. The first one only rises, the second one only falls, and $e_n<f_n$. So each $e_m$ is under each $f_n$. By the theorem of 3.1 both converge. The gap between them is $f_n-e_n=\frac{e_n}n$, and it goes to 0. So both go to the same number:
+## Alice's notebook
 
-> **Euler's number** is $e=\lim\limits_{n\to\infty}\left(1+\frac1n\right)^n=2.71828\dots$, and for each $n$ we have $e_n<e<f_n$.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| $\left(1+\frac1n\right)^n$ | A year with $n$ forms | Interest on interest, and all that grows by a part of itself |
+| Two pulls | The clerk and Oliver | A warning: "$1$ to a very high power" is not always $1$ |
+| Bernoulli's inequality | A ninth of what is left is less than a ninth of the whole | Compare powers without a calculator |
+| Two columns | The honest year and the dishonest one | A limit held from both sides, with a known error |
+| Gap $\frac{e_n}n$ | A form for each second, and a grain of rice | It says how good a value is before one knows $e$ |
 
-The sharing of Alice is the inequality between two means. If $k$ positive numbers have a fixed sum, their product is largest when all of them are equal. For the lock, take $n$ factors $1+\frac1n$ and one factor 1. Their sum is $n+2$. Shared fairly, that is $n+1$ factors $1+\frac1{n+1}$, so $e_n<e_{n+1}$. For the other row read $\frac1{f_n}=\left(1-\frac1{n+1}\right)^{n+1}$ and do the same.
+## Think about it
 
-Each factor goes to 1, and the number of factors goes to infinity. One could think that the result is 1, because $1\cdot1\cdot1\cdots=1$, or that it is infinite. Both are wrong. When a factor goes to 1 and its exponent grows at the same time, no rule from Chapter 2 decides. One has to look.
+1. The clerk said that $1.0027$ is nearly $1$ and that $1$ to any power is $1$. What did he do wrong?
+2. Lock two is left alone for two years, with $n$ parts in each year. To what height does the water go when $n$ grows?
+3. Alice wants to be sure of $e$ to within one hundredth. How many parts are enough, if she knows only that the gap is less than $\frac3n$? She may take the middle of $e_n$ and $f_n$.
 
-::: {.play #one-more}
-![](figs/play-still.svg)
-
-**The pipe of the savings bank.** Choose the number of parts and let the pipe pay. The blue column is the lock, and the small piece on top is one part more. Try to reach the sill at 2.75 with equal parts only. Then do it with one part more: for which bells do you win? Each try leaves two marks on the right, and between them there is less and less room for the number. On a pocket calculator, type $1.001$ and raise it to the power 1,000.
+::: {.answers}
+**Answers.** 1. He let the multiplier go to its end first and only then counted how often one multiplies. But both change with the same $n$. If the multiplier stands still at $1.0027$ and the number of times grows, the height goes over everything. If both move together, something between the two happens, and here it is $e$. 2. After the first year there are $e_n$ metres. In the second year each metre becomes $e_n$ metres again. So the height is $e_n\cdot e_n$, and it goes to $e^2\approx7.39$. 3. The number $e$ lies between the two values, so the middle is wrong by at most half of the gap, which is less than $\frac{3}{2n}$. With $n=150$ this is one hundredth.
 :::
 
-## Puzzles
+## History notes
 
-1. Calculate $e_2$, $e_3$, $f_2$ and $f_3$ as fractions, and put them in order.
-2. Another bank pays only fifty per cent for the hour, in $n$ equal parts. Where does $\left(1+\frac1{2n}\right)^n$ go to? A hint: square it.
-3. The gap $f_n-e_n$ is less than $\frac3n$. At which bell do you know $e$ to within a tenth of a millimetre, if you take the marks in metres?
+**Between two and three.** In 1683 Jacob Bernoulli looked at compound interest, that is interest on interest, and asked what happens when it is added at every moment. He tried to find the limit of $\left(1+\frac1n\right)^n$ and showed that it must lie between $2$ and $3$. According to MacTutor this can be taken as the first approximation of $e$, and as the first time that a number was defined by a limit. He did not see that it had to do with logarithms, which had been in use for a long time.
 
-::: answers
-**1.** $e_2=\frac94$, $e_3=\frac{64}{27}$, $f_3=\frac{256}{81}$, $f_2=\frac{27}8$. In this order they get larger: 2.25, 2.370, 3.160, 3.375. **2.** The square is $\left(1+\frac1{2n}\right)^{2n}$, and this is $e_{2n}$. It goes to $e$, and so the row goes to $\sqrt e$, which is about 1.6487. Fifty per cent twice is as good as a hundred per cent once, if it is paid finely enough. **3.** We need $\frac3n\le0.0001$, so $n=30{,}000$ is enough. That is more than three years of bells. This row is a slow way to the number, and in Chapter 16 there is a fast one.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "The number e", MacTutor.*
 
-## Where the story is not quite true
+**A clerk's work.** In 1854 William Shanks calculated $e$ to a great many decimal places. Glaisher checked them, found that the first $137$ were right, and then came upon an error. Shanks corrected it and gave $e$ to $205$ places. With the quick sum one needs about $120$ numbers for $200$ places. With the forms of lock two, a year would need more parts than there are drops in all the seas.
 
-No savings bank pays a hundred per cent for one hour, and one that did it would soon have no gold letters. A valve that can pay a forty-eighth of what is in a pipe has not been built. And the marks in this tale are read to a tenth of a millimetre, on water, next to a steam ship. Kolumm says that one has to look for a long time.
-
-The last step also needs the completeness of 1.3. The two rows close in on *one* place, and with fractions alone there would be a hole at this place, because $e$ is not a fraction. That is not proved here.
-
-## On the landing
-
-The rest of the calculation was short. The professor looked up bell 164, which rings on Saturday at seven. There the lock would stand at 2.7100. Then the captain would need four centimetres less, one hour before he started.
-
-"Forty crates," said Oliver.
-
-"I don't want to press anybody," said the captain, and he gave him the gloves.
-
-A crate had to go out of the hold, over a plank, and onto the wall beside lock six, where the shade was. Oliver took them on a barrow, one by one, and the way back was no shorter. Somewhere after the tenth he began to talk in time with his steps, and after the twentieth it rhymed.
-
-::: verse
-| Pay it at once, and you have two.
-| Pay it in halves, there's more.
-| Cut it as fine as ever you do,
-| it never gets up to four.
-| A thousand parts, or a part for each star:
-| two, seven, one, eight, and that's where you are.
-:::
-
-It was getting dark when he had number forty on the barrow. Kolumm had walked along beside him with the book, and because he needed both hands for writing, he had given him something to hold. It was a small brass spanner. It was the only one that fitted the forks.
-
-Oliver put the last crate down. He laid the spanner on the edge of the wall, just for a moment, so that he could blow on his fingers.
-
-When he turned round, a gull was standing there. She looked at him with one eye and then with the other one. Then she took the spanner, as one takes a pen that has been lying about, and flew off along the wall.
-
-![Figure 4. The last crate. The spanner lay on the wall only for a moment.](figs/4-gull.svg)
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · Between two and three**
-
-This number was not found by people who were looking for it. In 1683 Jacob Bernoulli looked at compound interest. He asked what happens when the interest is paid in more and more parts, and he tried to find the limit of $\left(1+\frac1n\right)^n$. He could show that it lies between 2 and 3. In 1690 Leibniz wrote about it to Huygens and called it $b$. The $e$ appears in a letter that Leonhard Euler wrote to Goldbach in 1731. In 1748 Euler printed 18 decimal places of it, and he did not say how he had got them.
-
-*Source: "The number e", MacTutor History of Mathematics.*
-:::
-
-::: card
-**At work today · Water with interest**
-
-A lock needs water each time that a ship goes through. The Panama Canal has been open since 1914, and later it got new locks for larger ships. Beside the new ones there are 18 basins which save water. According to the canal, they use 60 per cent of the water of each passage again, and in this way the new locks save 7 per cent more water than the old ones. So a part of the water comes back and does the same work once more. Kolumm would like to have one of these basins, and the savings bank too.
-
-*Source: Panama Canal Authority, "Green Route", pancanal.com.*
-:::
-
-::: links
-**Next tale:** 3.3, *The Gull That Always Comes Back*. She has a brass spanner and a wall that is 64 metres long.
-
-**Look back:** 3.1, *The Water That Never Runs Over*, for the lid. And 2.6, *The Pilot's Little Book*, where a debt also grew by a small part each day.
-
-**A postcard from the station S18** (Exponentials and Logarithms): *"Dear Oliver, we had soup today that was twice as hot as the room, and in the evening it was as warm as the room. Your number was in the pot. Please tell it to eat with us properly. Edmund & Sons, Soup Branch."*
-
-**In the Math3 Handbook:** N1, section 3.2, proposition `prop:e-limit-exists` and definition `def:euler-number`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "The number e", MacTutor.*

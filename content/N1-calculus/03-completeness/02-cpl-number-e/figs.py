@@ -1,96 +1,139 @@
-"""The pictures of N1 3.2: the glass pipe of the savings bank, the fair sharing, the two rows, and the ice with the gull."""
-from kit import BLUE, GOLD, INK, PAPER, RED, SOFT, WOOD, cat, line, person, save, text
+"""The pictures of N1 3.2: a year in steps, two pulls, a loss three times, two columns, the last stretch, the road."""
+import os
+import sys
+from math import e
 
-SNOW, STONE, WATER, BRASS, ICE = '#eef1f4', '#b9b4a8', '#8fb7c9', '#d3a637', '#cfe6ef'
-SHADES = ['#8fb7c9', '#e9c46a', '#b7d3b0', '#e3b39d', '#cfc3e6']
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
+from sums import LOSS, SECONDS, high, low, year
 
-
-def pipe(x, base, unit, n, w=54, extra=False):
-    """The glass pipe at bell n: one metre of loan, and n parts, each counted from what is there."""
-    c, h = [f'<rect x="{x}" y="{base-unit:.1f}" width="{w}" height="{unit:.1f}" fill="{SHADES[0]}" stroke="{INK}" stroke-width="1"/>'], 1.0
-    for k in range(n+(1 if extra else 0)):
-        a = h/n
-        c.append(f'<rect x="{x}" y="{base-(h+a)*unit:.1f}" width="{w}" height="{a*unit:.1f}" fill="{SHADES[1+k % 4] if k < n else RED}" stroke="{INK}" stroke-width="1"/>')
-        h += a
-    return c, h
-
-
-# 1: the first four bells
-W, H = 640, 372
-base, unit = 330, 112
-body = [f'<rect width="{W}" height="{H}" fill="#efe3cb"/>', f'<rect x="0" y="{base+6}" width="{W}" height="{H-base-6}" fill="{WOOD}"/>', f'<rect x="0" y="{base}" width="{W}" height="9" fill="#6d4c2f"/>']
-body += [line(150, base-m*unit, 636, base-m*unit, SOFT, 1, 'stroke-dasharray="3 5"')+text(142, base-m*unit+6, str(m), 17, INK, 'end') for m in (1, 2)]
-for i, n in enumerate((1, 2, 3, 4)):
-    x = 178+118*i
-    c, h = pipe(x, base, unit, n)
-    body += [f'<rect x="{x-5}" y="22" width="64" height="{base-22}" rx="8" fill="#fff" opacity=".55" stroke="{INK}" stroke-width="2"/>']+c
-    body += [f'<rect x="{x-9}" y="{base-10}" width="72" height="12" fill="{BRASS}" stroke="{INK}" stroke-width="1.4"/>', f'<rect x="{x-9}" y="16" width="72" height="10" fill="{BRASS}" stroke="{INK}" stroke-width="1.4"/>']
-    body += [text(x+27, base-h*unit-9, ('2', '2.25', '2.370', '2.441')[i], 16), f'<circle cx="{x+27}" cy="{base+24}" r="13" fill="{PAPER}" stroke="{INK}"/>', text(x+27, base+30, str(n), 16)]
-body += [person(('edmund', dict(h=140, coat='#5b6b52', hair='#8c8881')), 74, base, 1.3, 1, 30), cat(28, base, .6)]
-save('1-pipe.svg', W, H, body, 'Four glass pipes with one metre of water each, filled up with one, two, three and four parts, and the parts get larger towards the top')
-
-# 2: three parts and an empty one, and four equal parts
-W, H = 640, 236
-body = [f'<rect width="{W}" height="{H}" fill="{SNOW}"/>']
+TEXT = {
+    'en': dict(titles=['The height during a year with 1, 2, 4 and 12 parts', 'The multiplier falls to 1 and the number of times grows', 'A ninth is taken away three times, from the whole and from what is left',
+                       'Two columns of heights with e between them', 'The heights for 12, 365 and 31536000 parts below e', 'The steps of the tale'],
+               parts=['1 part', '2 parts', '4 parts', '12 parts'], start='start', end='end of year', m='m',
+               mult='multiplier 1 + 1/n', times='how often one multiplies', n='parts',
+               whole='a ninth of the whole each time', left='a ninth of what is left each time', begin='start', after='after 3 times',
+               honest='the honest year', more='one part too many', parts_axis='parts n',
+               forms=['12 parts: each month', '365 parts: each day', '31 536 000 parts: each second'], line='e', below='{} below e',
+               road=[('A contract', '100 % in n parts'), ('Two pulls', '1 + 1/n, and n times'), ('More brings more', 'by the small rule'),
+                     ('A lid', 'one part too many'), ('The gap closes', 'less than 3/n'), ('The number e', 'about 2.71828')]),
+    'vi': dict(titles=['Chiều cao trong một năm, chia 1, 2, 4 và 12 kỳ', 'Hệ số nhân tiến đến 1, số lần nhân tăng', 'Ba lần mất một phần chín, của số ban đầu và của phần còn lại',
+                       'Hai cột chiều cao, số e nằm giữa', 'Chiều cao ứng với 12, 365 và 31536000 kỳ, dưới số e', 'Các bước của câu chuyện'],
+               parts=['1 kỳ', '2 kỳ', '4 kỳ', '12 kỳ'], start='đầu năm', end='cuối năm', m='m',
+               mult='hệ số nhân 1 + 1/n', times='số lần nhân', n='số kỳ',
+               whole='mỗi lần mất 1/9 của số ban đầu', left='mỗi lần mất 1/9 của phần còn lại', begin='lúc đầu', after='sau 3 lần',
+               honest='năm nhận đúng', more='năm nhận lố một kỳ', parts_axis='số kỳ n',
+               forms=['12 kỳ: mỗi tháng', '365 kỳ: mỗi ngày', '31 536 000 kỳ: mỗi giây'], line='e', below='thấp hơn e {}',
+               road=[('Hợp đồng', '100 % chia n kỳ'), ('Hai lực kéo', '1 + 1/n, và n lần'), ('Thêm kỳ, thêm nước', 'nhờ quy tắc nhỏ'),
+                     ('Có trần', 'nhận lố một kỳ'), ('Khoảng cách khép', 'nhỏ hơn 3/n'), ('Con số e', 'khoảng 2,71828')]),
+}
 
 
-def weights(x, parts, labels):
-    c = [line(x-8, 170, x+252, 170, WOOD, 7)]
-    for i, (p, s) in enumerate(zip(parts, labels, strict=True)):
-        h, cx = p*230, x+28+i*64
-        if p: c += [f'<path d="M{cx-22} 166 L{cx-18} {166-h:.1f} H{cx+18} L{cx+22} 166 Z" fill="{BRASS}" stroke="{INK}" stroke-width="2"/>', f'<circle cx="{cx}" cy="{166-h-7:.1f}" r="7" fill="{BRASS}" stroke="{INK}" stroke-width="2"/>']
-        else: c += [f'<rect x="{cx-21}" y="128" width="42" height="38" fill="none" stroke="{INK}" stroke-width="1.6" stroke-dasharray="4 4"/>']
-        c += [text(cx, 196, s, 17)]
-    return c
+def steps(s, lang, t, num):
+    for i, n in enumerate((1, 2, 4, 12)):
+        x0, w = 40 + 168 * i, 118
+        y = lambda h: 250 - 72 * h
+        s.line(x0, 250, x0 + w + 8, 250, GREY)
+        s.line(x0, 250, x0, 40, GREY)
+        for h in (1, 2):
+            s.text(x0 - 6, y(h) + 5, h, GREY, at='end', size=14)
+        heights = [float(h) for h in year(n)]
+        points = [(x0, y(0))]
+        for k, h in enumerate(heights[:-1]):
+            points += [(x0 + w * k / n, y(h)), (x0 + w * (k + 1) / n, y(h))]
+        s.poly([*points, (x0 + w, y(0))], fill=BLUE, opacity=.25)
+        s.curve([*points[1:], (x0 + w, y(heights[-1]))])
+        s.dot(x0 + w, y(heights[-1]), ORANGE, 6)
+        s.text(x0 + w, y(heights[-1]) - 12, num(heights[-1], 0 if n == 1 else 2) + ' m', bold=True, size=15)
+        s.text(x0 + w / 2, 24, t['parts'][i], bold=True)
+        s.text(x0, 270, t['start'], GREY, at='start', size=14)
+        s.text(x0 + w + 12, 288, t['end'], GREY, at='end', size=14)
 
 
-body += weights(40, (1/3, 1/3, 1/3, 0), ('1/3', '1/3', '1/3', '0'))+weights(348, (1/4,)*4, ('1/4',)*4)
-body += [f'<path d="M196 72 C212 40 236 44 246 104" fill="none" stroke="{RED}" stroke-width="3.4"/>', f'<path d="M236 96 L247 109 L253 92" fill="none" stroke="{RED}" stroke-width="3.4"/>']
-body += [f'<path d="M300 130 h32 m-11 -9 l11 9 l-11 9" fill="none" stroke="{INK}" stroke-width="3.4"/>', text(160, 224, '4/3 · 4/3 · 4/3 · 1 = 2.370', 16), text(468, 224, '5/4 · 5/4 · 5/4 · 5/4 = 2.441', 16)]
-save('2-shares.svg', W, H, body, 'Three brass weights and one empty place on the left, and four equal weights on the right')
-
-# 3: the two rows and the sill
-W, H = 640, 360
-
-
-def px(n):
-    return 66+n*11.4
-
-
-def py(m):
-    return 318-(m-2)*205 if m < 3.4 else 318-1.4*205
+def pulls(s, lang, t, num):
+    s.text(100, 28, t['n'], bold=True, at='end')
+    s.text(130, 28, t['mult'], bold=True, at='start')
+    s.text(400, 28, t['times'], bold=True, at='start')
+    for i, n in enumerate((1, 2, 4, 12, 24)):
+        y = 44 + 38 * i
+        s.text(100, y + 19, n, at='end')
+        s.bar(130, y, 90 * (1 + 1 / n), 26, BLUE, .75)
+        s.text(138 + 90 * (1 + 1 / n), y + 19, num(1 + 1 / n, 0 if n == 1 else 3 if n > 4 else None), at='start', size=15)
+        for k in range(n):
+            s.rect(400 + 11.5 * k, y + 2, 8, 22, ORANGE)
+    s.line(220, 38, 220, 236, INK, 1.5, '5 5')
+    s.text(220, 254, '1', bold=True)
 
 
-body = [f'<rect width="{W}" height="{H}" fill="{SNOW}"/>', line(56, py(2.75), W-10, py(2.75), '#8d8778', 4), line(56, 22, 56, 318, INK, 2), line(56, 318, W-10, 318, INK, 2)]
-body += [text(48, py(m)+5, s, 16, INK, 'end') for m, s in ((2, '2'), (2.75, '2.75'), (3, '3'))]+[line(50, py(m), 60, py(m), INK, 2) for m in (2, 2.75, 3)]
-body += [text(px(n), 338, str(n), 14) for n in (1, 10, 20, 30, 42, 47)]
-body += [f'<path d="M{px(47):.1f} {py((1+1/47)**48):.1f} H{W-10} V{py((1+1/47)**47):.1f} H{px(47):.1f} Z" fill="{GOLD}" opacity=".35"/>']
-for n in range(1, 48):
-    e, f = (1+1/n)**n, (1+1/n)**(n+1)
-    body += [f'<circle cx="{px(n):.1f}" cy="{py(e):.1f}" r="4" fill="{BLUE}"/>']
-    if f < 3.4: body += [f'<circle cx="{px(n):.1f}" cy="{py(f):.1f}" r="4" fill="{PAPER}" stroke="{RED}" stroke-width="2.2"/>']
-body += [line(px(42), py(2.75)-46, px(42), py(2.75)-10, INK, 2), f'<path d="M{px(42)-6:.1f} {py(2.75)-18:.1f} l6 9 l6 -9" fill="none" stroke="{INK}" stroke-width="2"/>', text(px(42), py(2.75)-53, '42', 17)]
-save('3-late.svg', W, H, body, 'Filled dots that climb from 2 and hollow dots that come down from above, with a stone sill at 2.75 that the hollow dots pass at bell 42')
-
-# 4: the ice and the gull
-W, H = 640, 300
-body = [f'<rect width="{W}" height="{H}" fill="#cbd6df"/>', f'<rect x="0" y="206" width="{W}" height="94" fill="{STONE}"/>']+[line(0, 228+24*i, W, 228+24*i, '#9d978a', 1.2) for i in range(3)]
-
-
-def crate(x, y, s=1.0):
-    return f'<g transform="translate({x} {y}) scale({s})"><rect x="0" y="-38" width="46" height="38" fill="{ICE}" stroke="{INK}" stroke-width="1.6"/><path d="M0 -38 h46 M0 -26 h46 M0 -12 h46" stroke="{WOOD}" stroke-width="5"/><path d="M8 -20 l8 -4 M28 -6 l8 -3" stroke="#fff" stroke-width="2"/></g>'
+def loss(s, lang, t, num):
+    y = lambda h: 250 - 205 * h
+    for j, (name, col) in enumerate((('whole', GREY), ('left', BLUE))):
+        x0 = 50 + 335 * j
+        s.text(x0 + 125, 24, t[name], bold=True, size=15)
+        s.line(x0 - 8, 250, x0 + 262, 250, GREY)
+        for k in range(4):
+            h = 1 - k / 9 if j == 0 else float(LOSS[k])
+            before = None if k == 0 else (1 - (k - 1) / 9 if j == 0 else float(LOSS[k - 1]))
+            s.rect(x0 + 66 * k, y(h), 50, 250 - y(h), col, opacity=.4)
+            if before is not None:
+                s.rect(x0 + 66 * k, y(before), 50, y(h) - y(before), ORANGE, opacity=.75)
+            s.text(x0 + 66 * k + 25, y(h) + 22, num(h, 0 if k == 0 else 3), size=15)
+        s.text(x0 + 25, 270, t['begin'], GREY, size=14)
+        s.text(x0 + 223, 270, t['after'], GREY, size=14)
 
 
-body += [crate(6+48*i, 206-38*r) for r, k in enumerate((5, 4, 2)) for i in range(k)]
-body += [person('oliver', 356, 206, 1.4, 1, 56), person(('edmund', dict(h=140, coat='#5b6b52', hair='#8c8881')), 290, 206, 1.22, -1, 34)]
-body += [f'<g transform="translate(500 206)"><path d="M-8 0 V-20 M6 0 V-20" stroke="{RED}" stroke-width="3.4"/><path d="M-46 -34 C-30 -62 14 -66 26 -50 C30 -72 56 -72 58 -54 C58 -34 34 -18 0 -18 C-18 -18 -34 -24 -46 -34 Z" fill="#fff" stroke="{INK}" stroke-width="2"/><path d="M-50 -34 C-34 -56 -4 -58 12 -46 C0 -32 -26 -28 -50 -34 Z" fill="#9aa5ad" stroke="{INK}" stroke-width="1.6"/><path d="M57 -58 L76 -52 L56 -48 Z" fill="{GOLD}" stroke="{INK}" stroke-width="1.4"/><circle cx="46" cy="-58" r="2.6" fill="{INK}"/></g>']
-body += [f'<g transform="translate(571 154) rotate(-58)"><path d="M-26 0 H20" stroke="{INK}" stroke-width="9"/><path d="M-26 0 H20" stroke="{BRASS}" stroke-width="5.5"/><path d="M34 -10 A12 12 0 1 0 34 10" fill="none" stroke="{INK}" stroke-width="9"/><path d="M34 -10 A12 12 0 1 0 34 10" fill="none" stroke="{BRASS}" stroke-width="5.5"/></g>']
-save('4-gull.svg', W, H, body, 'Crates of ice on a wall, a boy who blows on his fingers, a thin man with a book, and a gull with a small brass spanner in her beak')
+def label(s, x, y, letter, words):
+    """The letter with a small n below, and what it means."""
+    s.text(x, y, letter, at='start', italic=True)
+    s.text(x + 9, y + 5, 'n', at='start', size=11, italic=True)
+    s.text(x + 26, y, words, at='start')
 
-# the play on paper
-W, H = 620, 220
-c, h = pipe(70, 206, 62, 5, 62, True)
-body = [f'<rect x="64" y="10" width="74" height="198" rx="8" fill="#fff" stroke="{INK}" stroke-width="2"/>']+c+[line(40, 206-2.75*62, 580, 206-2.75*62, INK, 4)]
-y1, y2 = 206-62*1.2**5, 206-62*1.2**6
-body += [line(300, 16, 300, 206, INK, 3), f'<rect x="300" y="{y2:.1f}" width="250" height="{y1-y2:.1f}" fill="{GOLD}" opacity=".45"/>', line(290, y1, 550, y1, BLUE, 4), line(290, y2, 550, y2, RED, 4), text(425, (y1+y2)/2+8, '?', 24)]
-save('play-still.svg', W, H, body, 'A glass pipe with five parts and one more, a sill, and a scale with two marks that hold a question mark between them')
+
+def columns(s, lang, t, num):
+    x, y = (lambda n: 60 + 25 * n), (lambda h: 280 - 118 * (h - 1.85))
+    s.arrow(60, 280, 600, 280, GREY, 1.5, head=8)
+    s.line(60, 280, 60, 16, GREY)
+    s.text(606, 285, t['parts_axis'], at='start', size=15)
+    for h in (2, 3, 4):
+        s.text(50, y(h) + 5, f'{h} m', GREY, at='end', size=14)
+    s.line(60, y(e), 580, y(e), INK, 1.5, '6 5')
+    s.text(588, y(e) + 6, 'e', at='start', bold=True)
+    for n in range(1, 21):
+        s.line(x(n), y(low(n)), x(n), y(high(n)), '#cccccc', 1.5)
+        s.dot(x(n), y(high(n)), ORANGE, 5)
+        s.dot(x(n), y(low(n)), BLUE, 5)
+    for n in (1, 5, 10, 15, 20):
+        s.text(x(n), 300, n, GREY, size=14)
+    s.dot(330, 50, ORANGE, 6)
+    label(s, 344, 55, 'f', t['more'])
+    s.dot(330, 76, BLUE, 6)
+    label(s, 344, 81, 'e', t['honest'])
+
+
+def grain(s, lang, t, num):
+    unit = 1750
+    y = lambda h: 44 + (e - h) * unit
+    s.line(40, 44, 660, 44, ORANGE, 2.5)
+    s.text(666, 50, 'e', at='start', bold=True)
+    for i, n in enumerate((12, 365, SECONDS)):
+        x = 60 + 205 * i
+        top = y(low(n))
+        s.rect(x, top, 180, 250 - top, BLUE, opacity=.3)
+        s.line(x, top, x + 180, top, BLUE, 3)
+        s.text(x + 90, 276, t['forms'][i], size=14)
+        d = (e - low(n)) * 1000
+        gap = num(d, 0 if n == 12 else 1) + ' mm' if n < SECONDS else '< ' + num(.001, 3) + ' mm'
+        s.text(x + 90, 230 if i else 208, t['below'].format(gap), size=15)
+        for k in (0, 1):                                                # the sign that the column goes on below
+            s.line(x + 6, 254 - 5 * k, x + 20, 246 - 5 * k, INK, 1.5)
+    s.line(40, 250, 660, 250, GREY)
+
+
+def draw(lang, t, num):
+    for i, (picture, h) in enumerate(((steps, 300), (pulls, 268), (loss, 285), (columns, 315), (grain, 295), (lambda s, *_: s.road(t['road']), 215))):
+        s = Sheet(700, h)
+        picture(s, lang, t, num)
+        s.save(f'{i + 1:02d}', lang, t['titles'][i])
+
+
+both(draw, TEXT)
