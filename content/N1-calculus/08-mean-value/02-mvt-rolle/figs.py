@@ -11,11 +11,11 @@ RUST, CAKE, PAN = '#a8492e', '#d9a55b', '#4a4a55'
 TEXT = {
     'en': dict(
         still='speed 0', second='time in seconds', high='height in metres',
-        cases=['once higher', 'never higher, once lower', 'neither'], table='table', floor='floor',
-        ball=['The ball', 'corner', 'seconds'], clock=['The station clock', 'jump', 'hours'],
+        cases=['once higher', 'once lower', 'neither'], table='table', floor='floor',
+        ball=['The ball', 'corner', 'seconds'], clock=['The station clock', 'jump', 'hours', 'number shown'],
         once=['x⁵ + x − 1', 'never level, one zero'], three=['x³ − 3x', 'three zeros, two level places'],
         steps=[('The pancake', 'speed 0 at the top'), ('The cat', 'one metre, and one metre again'), ('Highest or lowest', 'one of them is inside'),
-               ('Rolle’s theorem', 'slope 0 somewhere inside'), ('The contract', 'no jump, a slope inside'), ('Counting', 'never level: at most one zero')],
+               ('Rolle’s theorem', 'slope 0 somewhere inside'), ('Three conditions', 'equal ends, no jump, slopes'), ('Counting', 'never level: at most one zero')],
         titles=['The curve of the pancake’s height with the pancake at seven instants and an arrow for its speed at each of them',
                 'Three small curves that begin and end at one metre: one goes up, one goes down, one stays level',
                 'The height of the cat over four seconds with two level tangents, near 1.03 and near 3.37 seconds',
@@ -24,11 +24,11 @@ TEXT = {
                 'The steps of the tale in six boxes']),
     'vi': dict(
         still='vận tốc 0', second='thời gian (giây)', high='độ cao (mét)',
-        cases=['có lúc cao hơn', 'không cao hơn, có lúc thấp hơn', 'không cao, không thấp hơn'], table='mặt bàn', floor='sàn',
-        ball=['Quả bóng', 'góc nhọn', 'giây'], clock=['Đồng hồ nhà ga', 'chỗ nhảy', 'giờ'],
+        cases=['có lúc cao hơn', 'chỉ có lúc thấp hơn', 'không cao, không thấp hơn'], table='mặt bàn', floor='sàn',
+        ball=['Quả bóng', 'góc nhọn', 'giây'], clock=['Đồng hồ nhà ga', 'chỗ nhảy', 'giờ', 'số hiện ra'],
         once=['x⁵ + x − 1', 'không nằm ngang, một nghiệm'], three=['x³ − 3x', 'ba nghiệm, hai chỗ nằm ngang'],
         steps=[('Cái bánh rán', 'trên cao nhất vận tốc 0'), ('Con mèo', 'một mét, rồi lại một mét'), ('Cao nhất, thấp nhất', 'có một chỗ nằm ở giữa'),
-               ('Định lý Rolle', 'ở giữa có hệ số góc 0'), ('Bản hợp đồng', 'không nhảy, có hệ số góc'), ('Đếm nghiệm', 'có nhiều nhất một nghiệm')],
+               ('Định lý Rolle', 'ở giữa có độ dốc 0'), ('Ba điều kiện', 'đầu bằng nhau, liền, có dốc'), ('Đếm nghiệm', 'có nhiều nhất một nghiệm')],
         titles=['Đường cong độ cao của cái bánh, có vẽ cái bánh tại bảy thời điểm và mũi tên vận tốc tại mỗi thời điểm',
                 'Ba đường cong nhỏ bắt đầu và kết thúc ở một mét: một đường đi lên, một đường đi xuống, một đường nằm ngang',
                 'Độ cao của mèo trong bốn giây với hai tiếp tuyến nằm ngang, gần giây 1,03 và giây 3,37',
@@ -68,7 +68,7 @@ def cake(t, num):
         v = pancake_speed(x)
         if v:
             s.arrow(a, b - 9 if v > 0 else b + 9, a, b - 9 - 13 * v if v > 0 else b + 9 - 13 * v, ORANGE, 3)
-            s.text(a + (-9 if x == .4 else 9), b - 12 - 6.5 * v if v > 0 else b + 18 - 6.5 * v, num(v), at='end' if x == .4 else 'start', size=15)
+            s.text(a + (-9 if x == .4 else 24 if x == .8 else 16 if x == .6 else 9), b - 12 - 6.5 * v if v > 0 else b + 18 - 6.5 * v, num(v), at='end' if x == .4 else 'start', size=15)
     s.text(p(.5, 0)[0], p(0, 1.25)[1] - 16, t['still'], RUST, bold=True, size=17)
     s.path(f'M{p(0, 0)[0] - 30} 309 Q{p(0, 0)[0]} 322 {p(0, 0)[0] + 30} 309', stroke=PAN, width=4)
     s.path(f'M{p(1, 0)[0] - 30} 309 Q{p(1, 0)[0]} 322 {p(1, 0)[0] + 30} 309', stroke=PAN, width=4)
@@ -129,7 +129,7 @@ def breakers(t, num):
     s.text(p(HIT, 0)[0], 178, t['ball'][1], RUST, bold=True)
     s.arrow(p(HIT, 0)[0], 186, p(HIT, 0)[0], 246, RUST, 1.5, head=8)
     q = Plane(424, 260, 9.2, 7.4)
-    axes(s, 424, 260, 676, 54, (0, 6, 12, 18, 24), (0, 12, 24), q, (t['clock'][2], ''), num)
+    axes(s, 424, 260, 676, 54, (0, 6, 12, 18, 24), (0, 12, 24), q, (t['clock'][2], t['clock'][3]), num)
     s.line(*q(0, 0), *q(23.7, 23.7), BLUE, 3.5)
     s.line(*q(24, 23), *q(24, 1), RUST, 1.5, '5 5')
     s.add(f'<circle cx="{q(24, 24)[0]:.1f}" cy="{q(24, 24)[1]:.1f}" r="5.5" fill="#fff" stroke="{BLUE}" stroke-width="2.5"/>')
@@ -149,6 +149,9 @@ def zeros(t, num):
         for n in (-2, -1, 1, 2):
             s.line(p(n, 0)[0], 162, p(n, 0)[0], 167, GREY, 1.5)
             s.text(p(n, 0)[0], 183, num(n), GREY, size=14)
+        for n in (-2, 2):
+            s.line(x0 - 5, p(0, n)[1], x0, p(0, n)[1], GREY, 1.5)
+            s.text(x0 - 9, p(0, n)[1] + 5, num(n), GREY, at='end', size=14)
         s.curve([p(k / 100, fun(k / 100)) for k in range(-220, 221) if -3.25 <= fun(k / 100) <= 3.25], BLUE, 3.5)
         s.text(x0, 26, t[key][0], bold=True, size=17)
         s.text(x0, 314, t[key][1], size=16)

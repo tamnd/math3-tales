@@ -11,7 +11,7 @@ Can something be on its way the whole time and stand still all the same?
 
 ## The instant at the top
 
-A pancake in the air obeys nobody but the earth. It leaves the pan at five metres a second, and every second the earth takes ten metres a second off that. We measure the height $h$ from the pan. After $t$ seconds it is $h(t)=5t-5t^2$ metres. The speed is the derivative, $h'(t)=5-10t$. It counts upward, so a pancake that is coming down has a speed below $0$.
+Once a pancake is in the air, only the earth pulls at it. (The air brakes it so little that we leave that out.) It leaves the pan at $5$ metres a second. The earth makes it slower, by $1$ metre a second in each tenth of a second. We measure the height $h$ from the pan. After $t$ seconds it is $h(t)=5t-5t^2$ metres. The speed is the derivative, $h'(t)=5-10t$. It counts upward, so a pancake that is coming down has a speed below $0$.
 
 | Time in seconds | 0 | 0.2 | 0.4 | 0.5 | 0.6 | 0.8 | 1 |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -30,10 +30,10 @@ At $0.5$ the speed is $0$. So Alice is right. But Oliver isn't quite wrong eithe
 | I climbed the air above your head
 | And then came back to you."
 |
-| And yet, dear cake, there was a place
-| Where up turned into down.
-| For just that instant you had pace
-| Of nought, half white, half brown.
+| And yet, dear cake, when you were high
+| And up turned into down,
+| Your speed was nought as that went by,
+| Not long enough to brown.
 :::
 
 ## Nobody saw the cat
@@ -56,27 +56,27 @@ Nothing in this knew that it was about a cat. For the function $f$ on the time f
 
 ## What it doesn't say
 
-Later Alice found the marks of the claws in the curtain and measured them, and so we know what the trip was like. The height was $f(t)=1+\frac15t(t-2.6)(t-4)$ metres.
+Alice wanted to see the theorem at work. A second look at the cat was not to be had, so she made up a trip that would fit, with a formula for the height: $f(t)=1+\frac15t(t-2.6)(t-4)$ metres. At $t=0$ and at $t=4$ one factor is $0$, and so the height is $1$ at both ends.
 
 | Seconds | 0 | 1 | 2 | 3 | 4 |
 |---|---:|---:|---:|---:|---:|
 | Height of the cat in metres | 1 | 1.96 | 1.48 | 0.76 | 1 |
 
-He climbed, slid down past the edge of the table, and climbed up again. The slope is $\frac15(3t^2-13.2t+10.4)$, and it is $0$ twice, after about $1.03$ and after about $3.37$ seconds. The theorem had promised at least one instant. It doesn't say how many there are, and it doesn't say where. It is like a neighbour who tells you that somebody in this street has your umbrella.
+On this trip he climbs, slides down past the edge of the table, and climbs up again. Multiplied out, the height is $1+\frac15(t^3-6.6t^2+10.4t)$. So the slope is $\frac15(3t^2-13.2t+10.4)$, and it is $0$ twice, after about $1.03$ and after about $3.37$ seconds. The theorem had promised at least one instant. It doesn't say how many there are, and it doesn't say where.
 
-![Figure 3. The trip through the curtain. Two instants have the slope 0, one at the top and one at the lowest place.](figs/03-en.svg)
+![Figure 3. A trip that Alice made up. Two instants have the slope 0, one at the top and one at the lowest place.](figs/03-en.svg)
 
 It doesn't work backwards either. A cart that stops at a red light and then goes on has the speed $0$ for a while, and yet it never comes back to where it was. A level place is no proof that anybody has returned.
 
 ## The ball and the clock
 
-Rolle's theorem is a contract, and each of its conditions is in it for a reason. Oliver found somebody to break each one.
+Rolle's theorem has three conditions, and it needs each of them. Oliver looked for things that break one.
 
-He threw a rubber ball at the floor, at four metres a second, and caught it at the height at which it had left his hand. Down it only got faster, to six metres a second. Up it got slower, from six to four. The speed is never $0$ in between. At the floor itself it turns from $-6$ to $6$ at a stroke, and there it has no speed at all: the height has a sharp corner. The condition "a slope at each inner place" is broken, and at a single place at that.
+He threw a rubber ball at the floor, at four metres a second, and caught it at the height at which it had left his hand. On the way down it only got faster, from $4$ to $6$ metres a second. We count speed upward, so these are the numbers $-4$ to $-6$. On the way up it got slower, from $6$ to $4$. The speed is never $0$ in between. At the floor itself it turns from $-6$ to $6$ at a stroke, and there it has no speed at all: the height has a sharp corner. So the condition "a slope at each inner place" is broken. One place without a slope is enough.
 
 The clock in the station shows the hours since midnight, and its number climbs evenly, one in each hour. At midnight it falls from nearly $24$ to $0$. So it shows the same number at the beginning and at the end of the day, and in between it is never level. What it has instead is a jump.
 
-![Figure 4. The ball comes back to its height and is never level. The clock comes back to its number and is never level.](figs/04-en.svg)
+![Figure 4. The ball comes back to its height and is never level. The clock comes back to its number and is never level. The empty circle at 24 is a number that the clock never shows, the filled dot below it is the one that it does show.](figs/04-en.svg)
 
 | | Same height at both ends | No jump | A slope at each inner place | An inner place with slope 0 |
 |---|---|---|---|---|
@@ -96,7 +96,7 @@ But is this the only number? Must he look among the negative ones too, and beyon
 
 ![Figure 5. On the left the curve that is never level, and so it meets the height 0 once. On the right a curve that meets it three times and has a level place between each two of its meetings.](figs/05-en.svg)
 
-The same thing holds for each curve that has a slope everywhere: between two places where it is $0$ there's a place where its slope is $0$. A curve with three zeros has at least two level places. A computer that searches for the solutions of an equation wants to know this beforehand, for otherwise it can never be sure that it has them all.
+The same thing holds for each curve that has a slope everywhere: between two places where it is $0$ there's a place where its slope is $0$. A curve with three zeros has at least two level places. A computer that searches for the solutions of an equation can use this: once it knows how many solutions there are at most, it knows when it may stop.
 
 ## The road so far
 
@@ -109,8 +109,8 @@ At a quarter to four the first pancake came back too. It let go of the ceiling, 
 
 | Begin and end at equal height,
 | And on the way don't leap,
-| And turn no corner sharp and tight,
-| However high or deep.
+| And turn no corner sharp and tight
+| Wherever you may creep.
 |
 | Then somewhere in between, he'll swear,
 | It's level as a floor.
@@ -133,7 +133,7 @@ Continuous means without a jump, and differentiable means with a slope. The squa
 | Idea | Picture to remember | What it is for |
 |---|---|---|
 | Speed $0$ at an instant | The pancake at the top | To know that turning round isn't staying |
-| Rolle's theorem | The cat comes out of the curtain at the height of the table | Get a level place from two equal ends |
+| Rolle's theorem | The cat comes back to the height of the table | Get a level place from two equal ends |
 | Highest or lowest place, then Fermat | One of them isn't at the ends | Understand why it always works |
 | The conditions | The ball's corner, the clock's fall | Know when nothing is promised |
 | No level place, so at most one zero | Oliver stops looking | Count solutions without finding them |
@@ -150,6 +150,6 @@ Continuous means without a jump, and differentiable means with a slope. The squa
 
 ## History notes
 
-**A theorem by somebody who distrusted it.** Michel Rolle published his theorem in 1691, in a work that proved his method of cascades for solving equations. He made a second equation out of the first, and a third out of the second, and the solutions of each equation are kept apart by those of the next one. Today we call the second equation the derivative. He called the new calculus of the infinitely small a collection of ingenious fallacies, and he believed that it could lead to errors. The theorem has changed sides since then. Most textbooks of the calculus prove the mean value theorem with it, and it still counts solutions as it did for him.
+**A theorem by somebody who distrusted the calculus.** Michel Rolle published his theorem in 1691, in a work that proved his method of cascades for solving equations. He made a second equation out of the first, and a third out of the second, and the solutions of each equation are kept apart by those of the next one. Today we call the second equation the derivative. He called the new calculus of the infinitely small a collection of ingenious fallacies, and he believed that it could lead to errors. The theorem has changed sides since then. Most textbooks of the calculus prove the mean value theorem with it, and it still counts solutions as it did for him.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Michel Rolle", MacTutor History of Mathematics Archive.*
