@@ -120,8 +120,8 @@ def long_step(t, num):
     s.path(f'M{x - 2} {y - 2}V{y + 40}H{x + 2 * (w + 4) - 2}V{y + 82}', stroke=INK, width=3)
     s.arrow(x + w * 1.5 + 4, 188, x + w * 1.5 + 4, 156, INK, 2, head=9)
     s.text(x + w * 1.5 + 4, 208, t['free'], bold=True)
-    s.rect(400, 194, 20, 20, PIVOT[0], opacity=PIVOT[1], r=3)
-    s.text(428, 210, t['pivot'], at='start', size=15)
+    s.rect(440, 194, 20, 20, PIVOT[0], opacity=PIVOT[1], r=3)
+    s.text(468, 210, t['pivot'], at='start', size=15)
     return s
 
 

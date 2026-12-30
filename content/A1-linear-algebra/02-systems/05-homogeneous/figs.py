@@ -10,7 +10,7 @@ TEXT = {
         weight='weight: +1', balloon='balloon: −1', tips='tips and sinks', sinks='level, sinks', still='stays still', free='free', pivot='pivot',
         left='left hook', right='right hook', back='middle, back', start='start = end', tip='for tipping', sink='for sinking', alice='Alice', oliver='Oliver', minus='minus', gone='no hat',
         x='price of an apple cake', y='price of a pear cake', zero='box for 0 coins', ten='box for 10 coins', shift='(5, 5)', slide='(1, −1)',
-        gas='methane', air='pairs of oxygen', smoke='carbon dioxide', water='water', count=['C', 'H', 'O'],
+        gas='methane', air='pairs of oxygen', smoke='carbon dioxide', water='waters', count=['C', 'H', 'O'],
         road=[('Ax = 0', 'x = 0 is a solution'), ('r < n', 'there are others'), ('n − r of them', 'special solutions'),
               ('Sums, multiples', 'give all of them'), ('One solution p', 'of Ax = b'), ('x = p + h', 'all solutions')],
         titles=['A long beam under a balloon with three hooks, between the professor and Oliver, above the lettuces',

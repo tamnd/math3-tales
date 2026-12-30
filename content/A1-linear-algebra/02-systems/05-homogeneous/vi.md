@@ -3,7 +3,7 @@ title: Bí mật của số 0
 form: 2
 ---
 
-Cái cân trong vườn giáo sư Abel không đứng trên thứ gì cả. Đó chỉ là một chiếc đòn dài và nhẹ, có ba cái móc, hai móc ở hai đầu và một móc ở giữa, lơ lửng phía trên luống xà lách, cao ngang vai Oliver. Một quả bóng bay lớn buộc ở móc giữa nâng vừa đúng sức nặng của chiếc đòn, nên chiếc đòn cứ lơ lửng, không lên mà cũng không xuống.
+Cái cân trong vườn giáo sư Abel không đứng trên thứ gì cả. Đó chỉ là một chiếc đòn dài và nhẹ, có ba cái móc, hai móc ở hai đầu và một móc ở giữa, lơ lửng phía trên luống xà lách, cao ngang đỉnh đầu Oliver. Một quả bóng bay lớn buộc ở móc giữa nâng vừa đúng sức nặng của chiếc đòn, nên chiếc đòn cứ lơ lửng, không lên mà cũng không xuống.
 
 Trên cỏ có một hộp quả cân bằng sắt, quả nào cũng như quả nào, và một hộp bóng bay nhỏ. Mỗi quả bóng kéo lên mạnh đúng bằng một quả cân kéo xuống. Quả cân thì treo dưới móc. Bóng thì buộc dây vào móc, còn quả bóng nổi phía trên đòn. Giáo sư chỉ hỏi một câu. Treo gì lên các móc để chiếc đòn vẫn đứng yên?
 
@@ -141,7 +141,7 @@ Có bốn ẩn và ba phương trình, nên ngoài nghiệm tầm thường ph�
 | Cách nào cũng được, chẳng cần khéo tay.
 | Lấy thêm cách khác về đây,
 | Đem trừ cách trước, mũ bay mất rồi.
-| Còn quân nặng nhẹ mấy đôi,
+| Còn cân với bóng mấy đôi,
 | Treo lên đòn trống, đòn ngồi lặng im.
 | Bộ này khỏi phải đi tìm,
 | Cộng vào cách cũ, cứ thêm mặc lòng.

@@ -3,7 +3,7 @@ title: The Secret of Nought
 form: 2
 ---
 
-The scales in Professor Abel's garden were not standing on anything. They were a long light beam with three hooks, one at each end and one in the middle, and they hung in the air above the lettuces, as high as Oliver's shoulders. A large balloon, tied to the middle hook, carried the weight of the beam exactly.
+The scales in Professor Abel's garden were not standing on anything. They were a long light beam with three hooks, one at each end and one in the middle, and they hung in the air above the lettuces, as high as the top of Oliver's head. A large balloon, tied to the middle hook, carried the weight of the beam exactly.
 
 On the grass there was a box of little iron weights, all alike, and a box of little balloons. Each balloon pulled up just as strongly as one weight pulled down. A weight hangs below its hook. A balloon is tied to the hook with a string and floats above the beam. The professor asked for one thing only. What can you hang on the hooks, so that the beam stays quite still?
 
@@ -188,7 +188,7 @@ The bold $\mathbf 0$ is a column in which each number is $0$. The letter $\mathb
 
 ## History notes
 
-**Nine coins against eleven.** In the Chinese book *Nine Chapters on the Mathematical Art* there is a problem with two piles of coins. Nine gold coins weigh the same as eleven silver ones. This sentence alone is a homogeneous equation, $9g-11s=0$, and it only tells us that $g$ and $s$ are $11t$ and $9t$ for some number $t$. But then one coin is exchanged from each pile, and the pile with most of the gold is now lighter by $13$ units. Now the right side is not nought any more, and a single answer remains: a gold coin weighs $35.75$ units and a silver coin $29.25$.
+**Nine coins against eleven.** In the Chinese book *Nine Chapters on the Mathematical Art* there is a problem with two piles of coins. Nine gold coins weigh the same as eleven silver ones. If $g$ and $s$ are the weights of one gold and one silver coin, this sentence alone is a homogeneous equation, $9g-11s=0$, and it only tells us that $g=11t$ and $s=9t$ for some number $t$. But then one coin is exchanged from each pile, and the pile with most of the gold is now lighter by $13$ units. Now the right side is not nought any more, and a single answer remains: a gold coin weighs $35.75$ units and a silver coin $29.25$.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Nine Chapters on the Mathematical Art", MacTutor.*
 
