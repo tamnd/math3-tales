@@ -44,7 +44,7 @@ The main machine of the chapter is $A$ with the rows (2, 1) and (1, 2). It sends
 | 8.5 | $1\le$ geometric $\le$ algebraic, with the reason | | At least one guest, and never more guests than chairs |
 | 8.5 | A machine is diagonalizable exactly when all chairs are taken | Repeated means defective | Three crates more in a table |
 | 8.5 | Two directions can close like scissors until one is left | A missing direction is hidden somewhere | The machine with 2 and 2 + ε |
-| 8.5 | The missing direction leaves a factor $k$ in the powers. The Jordan form is named | Without a diagonal form one can say nothing | A door that closes fast and does not swing |
+| 8.5 | The missing direction leaves a factor $k$ in the powers. The Jordan form is named | Without a diagonal form one can say nothing | A present in every pass, with the numbers 4, 4 and 4 |
 | 8.6 | A quarter turn has no real eigenvector | Every machine keeps some line | The cat goes through the round gate |
 | 8.6 | Twice a quarter turn is the number −1, so the number of the gate is a number with square −1 | $i$ is a trick | Half of a turn back |
 | 8.6 | $\pm i$ are eigenvalues, with the eigenvector $(1,-i)$ | A complex arrow is nonsense | Two real arrows that travel together |
@@ -77,4 +77,5 @@ Three experiments: the rubber sheet as a play, stockings with a pen from the kit
 | Place | Draft | Correct |
 | --- | --- | --- |
 | 8.1 | One diagonal arrow gets longer and the other gets shorter | With the numbers 3 and 1 the second arrow keeps its length |
+| 8.3 | Each body has three axes of symmetry | Segner showed that each body has at least three axes about which it can turn quietly, its principal axes. They need not be axes of symmetry |
 | 8.8 | The method works "under suitable conditions" | The tale names them: one eigenvalue strictly largest in size, and a start with a part along its eigenvector |

@@ -5,7 +5,7 @@ from sums import WARM, passes, rooms
 
 TEXT = {
     'en': dict(sep=',', cut='cut', tie='tie', three='times 3', one='times 1', goes='goes in', out='comes out', first='first part', second='second part',
-               ties='ties up', stretch='stretches', cuts='cuts', off='falls away', stay='remains',
+               ties='ties up', stretch='stretches', cuts='cuts', off='tie and cut: nothing', stay='remains',
                hours='hours', degrees='degrees', front='front office', back='back office', mean='average',
                road=[('Eigenvalues', 'from the equation'), ('Eigenvectors', 'n independent ones?'), ('P and D', 'same order'),
                      ('A = PDP⁻¹', 'cut, stretch, tie'), ('Powers', 'only D is raised')],
@@ -13,9 +13,9 @@ TEXT = {
                        'Three desks that are read from the right', 'Three rounds in a row, in which the inner knots fall away',
                        'Two temperatures that approach their average', 'The road from the eigenvalues to the powers']),
     'vi': dict(sep=';', cut='cắt', tie='buộc', three='nhân 3', one='nhân 1', goes='đi vào', out='đi ra', first='phần thứ nhất', second='phần thứ hai',
-               ties='buộc lại', stretch='kéo giãn', cuts='cắt ra', off='bỏ đi', stay='giữ lại',
+               ties='buộc lại', stretch='kéo giãn', cuts='cắt ra', off='buộc rồi cắt: bỏ', stay='giữ lại',
                hours='giờ', degrees='độ', front='phòng ngoài', back='phòng trong', mean='trung bình',
-               road=[('Trị riêng', 'từ phương trình'), ('Vector riêng', 'đủ n cái độc lập?'), ('P và D', 'cùng thứ tự'),
+               road=[('Trị riêng', 'từ phương trình'), ('Vector riêng', 'n vector độc lập?'), ('P và D', 'cùng thứ tự'),
                      ('A = PDP⁻¹', 'cắt, kéo, buộc'), ('Lũy thừa', 'chỉ lũy thừa D')],
                titles=['Quầy hàng có cô gái cắt gói, hai nhân viên và người buộc gói', 'Mũi tên (3; 1) tách làm hai phần, trước và sau khi qua máy',
                        'Ba chiếc bàn đọc từ phải sang trái', 'Ba vòng liền nhau, các nút ở giữa được bỏ đi',
@@ -24,37 +24,37 @@ TEXT = {
 
 
 def counter(t, num):
-    s = Sheet(700, 330)
-    s.add(person(('nell', dict(h=118, coat='#8f4a5a', hair='#5a3a22')), 80, 215, 1, 1, 10))
-    s.add(person(('dealer', dict(coat='#6a6f7a', hair='#444', h=140)), 270, 212, 1, 1, 20))
-    s.add(person(('bernard', dict(coat='#5b7a5f', h=128)), 440, 212, 1, 1))
-    s.add(person(('clara', dict(coat='#4d6480', hair='#7a5a3a')), 610, 215, 1, -1, 10))
-    # the knife of the girl and the two halves of a parcel, the knot of the woman
-    s.poly([(133, 122), (164, 116), (166, 121), (136, 129)], '#dfe3e6', INK, 1.2)
-    for x in (128, 154):
-        s.rect(x, 158, 22, 24, '#d9b98a', INK, 1.4, r=2)
-    s.rect(530, 156, 50, 26, '#d9b98a', INK, 1.4, r=2)
-    s.line(555, 156, 555, 182, ORANGE, 2.5)
-    s.line(530, 169, 580, 169, ORANGE, 2.5)
-    # the newspaper of the second clerk
-    s.rect(446, 118, 42, 34, '#fbfaf5', INK, 1.2, r=2)
-    s.line(467, 118, 467, 152, GREY, 1)
-    for k in range(4):
-        for x in (450, 471):
-            s.line(x, 125 + 7 * k, x + 12, 125 + 7 * k, GREY, 1)
-    s.rect(20, 190, 660, 90, '#c9a36b', INK, r=4)
-    s.rect(12, 182, 676, 12, '#a97f47', INK, r=3)
-    for x, words, colour in ((80, t['cut'], SAND), (270, t['three'], SAND), (440, t['one'], SAND), (610, t['tie'], SAND)):
-        s.rect(x - 48, 214, 96, 36, colour, INK, r=5)
-        s.text(x, 238, words, bold=True)
-    pair = lambda a, b: f'({num(a)}{t["sep"]} {num(b)})'  # noqa: E731
+    s = Sheet(700, 470)
     (a, b), (c, d) = passes(0)[0], passes(1)[0]
-    s.text(80, 312, pair(*passes(0)[1]))
-    s.text(270, 312, f'{a} → {c}')
-    s.text(440, 312, f'{b} → {d}')
-    s.text(610, 312, pair(*passes(1)[1]))
-    s.arrow(135, 307, 215, 307, INK, 2)
-    s.arrow(485, 307, 560, 307, INK, 2)
+    pair = lambda p: f'({num(p[0])}{t["sep"]} {num(p[1])})'  # noqa: E731
+    s.add(person(('nell', dict(h=118, coat='#8f4a5a', hair='#5a3a22')), 100, 285, 1, 1, 10))
+    s.add(person(('dealer', dict(coat='#6a6f7a', hair='#444', h=140)), 350, 182, 1, 1, 20))
+    s.add(person(('bernard', dict(coat='#5b7a5f', h=128)), 350, 396, 1, 1))
+    s.add(person(('clara', dict(coat='#4d6480', hair='#7a5a3a')), 600, 285, 1, -1, 10))
+    # the knife of the girl and the two halves of a parcel, the knot of the woman
+    s.poly([(153, 192), (184, 186), (186, 191), (156, 199)], '#dfe3e6', INK, 1.2)
+    for x in (134, 160):
+        s.rect(x, 228, 22, 24, '#d9b98a', INK, 1.4, r=2)
+    s.rect(518, 226, 50, 26, '#d9b98a', INK, 1.4, r=2)
+    s.line(543, 226, 543, 252, ORANGE, 2.5)
+    s.line(518, 239, 568, 239, ORANGE, 2.5)
+    # the newspaper of the second clerk
+    s.rect(356, 302, 42, 34, '#fbfaf5', INK, 1.2, r=2)
+    s.line(377, 302, 377, 336, GREY, 1)
+    for k in range(4):
+        for x in (360, 381):
+            s.line(x, 309 + 7 * k, x + 12, 309 + 7 * k, GREY, 1)
+    for x, y, words in ((100, 252, t['cut']), (350, 152, t['three']), (350, 366, t['one']), (600, 252, t['tie'])):
+        s.rect(x - 78, y + 8, 156, 56, '#c9a36b', INK, r=4)
+        s.rect(x - 86, y, 172, 12, '#a97f47', INK, r=3)
+        s.rect(x - 48, y + 20, 96, 34, SAND, INK, r=5)
+        s.text(x, y + 43, words, bold=True)
+    s.text(100, 340, pair(passes(0)[1]), bold=True)
+    s.text(600, 340, pair(passes(1)[1]), bold=True)
+    for x1, y1, x2, y2, value, colour, dy in ((196, 236, 256, 200, a, ORANGE, -14), (196, 330, 256, 366, b, BLUE, 26),
+                                             (444, 200, 504, 236, c, ORANGE, -14), (444, 366, 504, 330, d, BLUE, 26)):
+        s.arrow(x1, y1, x2, y2, colour, 3)
+        s.text((x1 + x2) / 2, (y1 + y2) / 2 + dy, num(value), bold=True, size=18)
     return s
 
 

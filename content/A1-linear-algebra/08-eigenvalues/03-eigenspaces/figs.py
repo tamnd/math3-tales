@@ -8,7 +8,7 @@ from sums import DOUGH, go
 TEXT = {
     'en': dict(doors=['y = x', 'y = −x', 'nobody'], mat='the zero vector', before='before', after='after', candle='5 times', cinnamon='2 times on the floor',
                one='one family: 2 and 2', two='two families: 2 and 5', goes='goes in', out='comes out', floor='seen from above', side='seen from the side',
-               plane='x + y + z = 0', p1='eigenvalue 1', line='line of (1, 1, 1)', p4='eigenvalue 4',
+               plane='x + y + z = 0', p1='eigenvalue 1', one10='along (1, −1, 0)', one01='along (1, 0, −1)', line='line of (1, 1, 1)', p4='eigenvalue 4',
                plate='plate: 1 + 2', brick='brick: 1 + 1 + 1', upright='upright', inside='every line in the plate',
                road=[('A number λ', 'from the equation'), ('Solve', '(A − λI)v = 0'), ('More than zero?', 'if not, λ was wrong'),
                      ('Eigenspace', 'all solutions, with zero'), ('Dimension', 'count the directions')],
@@ -17,10 +17,10 @@ TEXT = {
                        'A round plate and a brick with their quiet axes', 'The road from an eigenvalue to its dimension']),
     'vi': dict(doors=['y = x', 'y = −x', 'không có ai'], mat='vector 0', before='trước', after='sau', candle='gấp 5', cinnamon='trên sàn: gấp 2',
                one='cùng nhà: 2 và 2', two='khác nhà: 2 và 5', goes='đi vào', out='đi ra', floor='nhìn từ trên xuống', side='nhìn từ bên cạnh',
-               plane='x + y + z = 0', p1='trị riêng 1', line='đường thẳng chứa (1; 1; 1)', p4='trị riêng 4',
+               plane='x + y + z = 0', p1='trị riêng 1', one10='hướng (1; −1; 0)', one01='hướng (1; 0; −1)', line='đường thẳng chứa (1; 1; 1)', p4='trị riêng 4',
                plate='cái đĩa: 1 + 2', brick='viên gạch: 1 + 1 + 1', upright='vuông góc', inside='mọi đường trong mặt đĩa',
-               road=[('Một số λ', 'lấy từ phương trình'), ('Giải hệ', '(A − λI)v = 0'), ('Có gì ngoài 0?', 'nếu không, λ bị nhầm'),
-                     ('Không gian riêng', 'mọi nghiệm, kể cả 0'), ('Số chiều', 'đếm số hướng')],
+               road=[('Một số λ', 'lấy từ phương trình'), ('Giải hệ', '(A − λI)v = 0'), ('Khác vector 0?', 'nếu không, λ bị nhầm'),
+                     ('Không gian riêng', 'cả vector 0 nữa'), ('Số chiều', 'đếm số hướng')],
                titles=['Ba cánh cửa mang số 3, 1, 2 và Oliver cầm tấm bìa kẹp giấy', 'Khối bột vuông thành cái tháp rộng gấp đôi, cao gấp năm',
                        'Một tổng trong cùng một nhà và một tổng của hai nhà', 'Một mặt phẳng qua gốc tọa độ và đường thẳng vuông góc với nó',
                        'Cái đĩa tròn và viên gạch cùng các trục quay êm', 'Con đường từ một trị riêng đến số chiều']),
@@ -122,8 +122,11 @@ def purse(t, num):
     ring = [at(*(r * (cos(k * pi / 36) * a + sin(k * pi / 36) * b) for a, b in zip(e1, e2, strict=True))) for k in range(72)]
     s.line(*at(-1.7, -1.7, -1.7), *at(0, 0, 0), ORANGE, 2.5, '7 5')
     s.poly(ring, fill=BLUE, stroke=BLUE, width=1.5, opacity=.2)
-    for v in ((1, -1, 0), (1, 0, -1)):
-        s.arrow(*at(0, 0, 0), *at(*(1.35 * c for c in v)), BLUE, 3.5)
+    for v, name, x, y, how in (((1, -1, 0), t['one10'], 150, 352, 'end'), ((1, 0, -1), t['one01'], 470, 352, 'start')):
+        tip = at(*(1.35 * c for c in v))
+        s.arrow(*at(0, 0, 0), *tip, BLUE, 3.5)
+        s.text(x, y, name, at=how)
+        s.line(x + (6 if how == 'end' else -6), y - 6, tip[0] + (-4 if how == 'end' else 7), tip[1] + 3, GREY, 1)
     s.arrow(*at(0, 0, 0), *at(1.75, 1.75, 1.75), ORANGE, 3.5)
     s.dot(*at(0, 0, 0), INK, 4.5)
     x, y = at(1.75, 1.75, 1.75)

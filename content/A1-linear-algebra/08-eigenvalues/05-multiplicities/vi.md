@@ -7,13 +7,13 @@ Chuyến tàu trưa chở đến hai thùng hàng cùng một nhãn, nặng bằ
 
 $$(\lambda-2)^2=0$$
 
-Ông trưởng ga ngó thùng này rồi ngó thùng kia, và phán rằng nhãn nào cũng là nhãn, ai đến trước thì lấy thùng bên trái. Oliver tán thành: hai cỗ máy có cùng phương trình thì phải là hai cỗ máy như nhau. Đinh lại đóng rất chắc, chẳng ai muốn nhổ. Làm sao Alice biết được họ nói đúng hay sai?
+Ông trưởng ga ngó thùng này rồi ngó thùng kia, và phán rằng nhãn nào cũng là nhãn, ai đến trước thì lấy thùng bên trái. Oliver tán thành: hai cỗ máy có cùng phương trình thì phải là hai cỗ máy như nhau. Đinh lại đóng rất chắc, chẳng ai muốn nhổ. Làm sao cô bé Alice biết được họ nói đúng hay sai?
 
 ![Hình 1. Hai thùng hàng trên sân ga. Phương trình trên hai nhãn giống hệt nhau.](figs/01-vi.svg)
 
 ## Một cái khe và hai mũi tên
 
-Thùng nào cũng có một cái khe để bỏ thư, hay trong trường hợp này là bỏ mũi tên. Oliver bỏ $(1;0)$ vào cả hai, và cả hai đều trả ra $(2;0)$. Cậu thấy thế là đủ. Alice bỏ tiếp $(0;1)$. Thùng bên trái trả ra $(0;2)$. Thùng bên phải trả ra $(1;2)$, một mũi tên ngả sang bên như người nghiêng mình ngó qua góc tường. Muốn biết một cỗ máy hai hàng thì hai mũi tên ấy là đủ, vì hai câu trả lời chính là hai cột của nó:
+Thùng nào cũng có một cái khe để bỏ thư, hay ở đây là khe bỏ mũi tên. Oliver bỏ $(1;0)$ vào cả hai, và cả hai đều trả ra $(2;0)$. Cậu thấy thế là đủ. Alice bỏ tiếp $(0;1)$. Thùng bên trái trả ra $(0;2)$. Thùng bên phải trả ra $(1;2)$, một mũi tên ngả sang bên như người nghiêng mình ngó qua góc tường. Muốn biết một cỗ máy hai hàng thì hai mũi tên ấy là đủ, vì hai câu trả lời chính là hai cột của ma trận:
 
 $$B=\begin{pmatrix}2&0\\0&2\end{pmatrix},\qquad T=\begin{pmatrix}2&1\\0&2\end{pmatrix}$$
 
@@ -26,13 +26,13 @@ $$B=\begin{pmatrix}2&0\\0&2\end{pmatrix},\qquad T=\begin{pmatrix}2&1\\0&2\end{pm
 | Đưa (0; 1) đến đâu | (0; 2) | (1; 2) |
 | Mũi tên nào giữ nguyên đường thẳng của mình | mọi mũi tên | chỉ những mũi tên dọc theo (1; 0) |
 
-Vậy cái nhãn không nói hết mọi chuyện. Nó cho biết cỗ máy có những con số nào. Nó không cho biết có bao nhiêu mũi tên đi cùng mỗi con số.
+Vậy cái nhãn không nói hết mọi chuyện. Cái nhãn cho biết cỗ máy có những con số nào, nhưng không nói có bao nhiêu mũi tên đi cùng mỗi con số.
 
-![Hình 2. Mười sáu mũi tên đi vào, màu xanh, và đi ra, màu cam. Máy của bác thợ bánh không làm mũi tên nào lệch hướng. Máy của ông thợ may làm lệch tất cả, trừ hai mũi tên nằm ngang.](figs/02-vi.svg)
+![Hình 2. Tám mũi tên đi vào, màu xanh, và đi ra, màu cam. Nét mảnh nối đầu mỗi mũi tên với chỗ mới của nó. Máy của bác thợ bánh không làm mũi tên nào lệch hướng. Máy của ông thợ may làm lệch tất cả, trừ hai mũi tên nằm ngang.](figs/02-vi.svg)
 
 ## Ghế và khách
 
-Nhưng chỉ có một hướng đi cùng số $2$, sao trên nhãn nó lại xuất hiện hai lần? Hãy hình dung phương trình là người dọn bàn. Thừa số $(\lambda-2)$ xuất hiện hai lần, nên ở bàn Số Hai người ta kê hai cái ghế. Số ghế gọi là **bội đại số** của trị riêng. Rồi khách đến. Khách là các vector riêng, nhưng những bội của cùng một mũi tên chỉ tính là một người, vì họ khoác tay nhau đi trên cùng một đường thẳng. Vậy ta đếm số hướng độc lập với nhau. Con số ấy, cũng là số chiều của không gian riêng, gọi là **bội hình học**.
+Nhưng chỉ có một hướng đi cùng số $2$, sao trên nhãn số ấy lại xuất hiện hai lần? Hãy hình dung phương trình là người dọn bàn. Thừa số $(\lambda-2)$ xuất hiện hai lần, nên ở bàn Số Hai người ta kê hai cái ghế. Số ghế gọi là **bội đại số** của trị riêng. Rồi khách đến. Khách là các vector riêng, nhưng những bội của cùng một mũi tên chỉ tính là một người, vì họ khoác tay nhau đi trên cùng một đường thẳng. Vậy ta đếm số hướng độc lập với nhau. Con số ấy, cũng là số chiều của không gian riêng, gọi là **bội hình học**.
 
 Máy của bác thợ bánh có hai ghế và hai khách. Máy của ông thợ may có hai ghế mà chỉ có một khách.
 
@@ -42,13 +42,13 @@ Máy của bác thợ bánh có hai ghế và hai khách. Máy của ông thợ 
 **Bữa tối ở bàn Số Hai**
 
 | Nhãn ghi hai người ăn,
-| Ta bày hai bộ đĩa,
+| Ta bày hai chiếc đĩa,
 | Hai ghế, hai cái khăn,
-| Một nồi canh, hai thìa.
+| Hai thìa và hai nĩa.
 |
-| Tám giờ, Một-Không đến,
-| Chào, ngồi, xin lát bánh.
-| Ta chờ tàn cây nến,
+| Tám giờ, chào Một-Không!
+| Nàng xin một lát bánh.
+| Ta ngồi chờ, ngồi trông,
 | Nồi canh đã nguội lạnh.
 |
 | "Còn ai nữa đâu nào?"
@@ -59,13 +59,21 @@ Máy của bác thợ bánh có hai ghế và hai khách. Máy của ông thợ 
 
 Bữa tối này có hai quy tắc. Quy tắc thứ nhất: bàn nào cũng có ít nhất một khách. Sở dĩ có cái bàn ấy là vì $\det(A-\lambda I)=0$, mà cỗ máy có định thức bằng $0$ thì thế nào cũng đưa một mũi tên khác vector $\mathbf 0$ về vector $\mathbf 0$. Mũi tên đó chính là khách.
 
-Quy tắc thứ hai: khách không bao giờ nhiều hơn ghế. Giả sử có hai vị khách độc lập với nhau đến bàn Số Hai. Ta mô tả mọi mũi tên bằng những bước theo hai vị ấy, và nếu không gian còn chiều nào nữa thì thêm những bước theo vài hướng khác. Nhìn như vậy, trên hai hướng đầu cỗ máy chỉ biết nhân đôi, nên đường chéo chính của nó bắt đầu bằng $2$ và $2$, bên dưới toàn số $0$. Thế thì thừa số $(\lambda-2)$ có mặt trong phương trình ít nhất hai lần, vì thay cách mô tả không làm thay đổi định thức (xem mục 7.6), nên cũng không làm thay đổi phương trình. Nói gọn lại, khách nào đến cũng mang theo ghế của mình:
+Quy tắc thứ hai: khách không bao giờ nhiều hơn ghế. Hãy xem lý do với một cỗ máy ba hàng có hai vị khách độc lập ngồi ở bàn Số Hai:
+
+1. Ta đo mọi mũi tên bằng những bước theo vị khách thứ nhất, theo vị khách thứ hai, và theo một hướng thứ ba nào đó nằm ngoài mặt phẳng của hai vị. Đo như vậy, cỗ máy có một ma trận mới, gọi là $N$. Mỗi cột của $N$ cho biết một bước thuộc mỗi loại biến thành gì.
+2. Một bước theo vị khách thứ nhất được nhân đôi, nên cột đầu là $(2;0;0)$. Một bước theo vị khách thứ hai cũng được nhân đôi, nên cột sau là $(0;2;0)$. Cột thứ ba thì ta không biết gì, cứ gọi là $(a;b;c)$.
+3. Dưới đường chéo chính của $N$ toàn số $0$, nên phương trình đọc được ngay từ đường chéo chính (xem mục 8.2):
+
+$$N=\begin{pmatrix}2&0&a\\0&2&b\\0&0&c\end{pmatrix},\qquad(\lambda-2)^2(\lambda-c)=0$$
+
+Dù $a$, $b$, $c$ là gì, thừa số $(\lambda-2)$ vẫn có mặt hai lần. Mà phương trình của cỗ máy cũng chính là phương trình của $N$, vì đổi cách đo không làm thay đổi định thức (xem mục 7.6). Vậy khách nào đến cũng mang theo ghế của mình. Nhiều hàng hơn, nhiều khách hơn thì cũng lý luận như thế:
 
 $$1\le\text{bội hình học}\le\text{bội đại số}$$
 
 ## Khi ghế nào cũng có người
 
-Giờ ta nói được khi nào một cỗ máy **chéo hóa được**, nghĩa là có đủ vector riêng để tách mọi mũi tên ra thành từng phần. Cỗ máy $n$ hàng cần $n$ vector riêng độc lập tuyến tính. Nếu phương trình của nó chỉ có nghiệm thực thì cái nhãn kê ra tất cả $n$ ghế. Khách ở những bàn khác nhau thì luôn độc lập với nhau. Vậy cỗ máy chéo hóa được khi và chỉ khi ghế nào cũng có người ngồi. Còn một ghế trống thì nó **không chéo hóa được**. Tiếng Anh gọi cỗ máy như thế là "defective", nghĩa là thiếu, nhưng nó chỉ thiếu khách chứ không hỏng hóc gì.
+Giờ ta nói được khi nào một cỗ máy **chéo hóa được**, nghĩa là có đủ vector riêng để tách mọi mũi tên ra thành từng phần. Khi ấy, những ông nhân viên chỉ biết làm phép nhân cũng làm thay được cỗ máy (xem mục 8.4). Cỗ máy $n$ hàng cần $n$ vector riêng độc lập tuyến tính. Nếu phương trình của nó chỉ có nghiệm thực thì cái nhãn kê ra tất cả $n$ ghế. Khách ở những bàn khác nhau thì luôn độc lập với nhau. Vậy cỗ máy chéo hóa được khi và chỉ khi ghế nào cũng có người ngồi. Còn dù chỉ một ghế trống thì cỗ máy **không chéo hóa được**. Tiếng Anh gọi cỗ máy như thế là "defective", nghĩa là thiếu. Máy thiếu khách nhưng vẫn chạy tốt.
 
 | Cỗ máy | Bàn số | Ghế | Khách | Chéo hóa được? |
 |---|---:|---:|---:|---|
@@ -94,11 +102,15 @@ Bây giờ có hai số khác nhau là $2$ và $2+\varepsilon$, và có hai khá
 
 ![Hình 4. Vector riêng thứ hai khi ε = 1, khi ε = 0,5, khi ε = 0,1, và cuối cùng khi ε = 0.](figs/04-vi.svg)
 
-Ai phải tính với số đo thì nên nhớ chuyện này. Một sai số tí hon cũng làm lưỡi kéo hé ra, thành thử trên giấy cỗ máy trông có vẻ hiền lành. Nhưng dùng hai mũi tên gần như trùng nhau để tách một mũi tên khác thì khổ lắm. Các phần tách ra lớn khủng khiếp, và gần như triệt tiêu nhau.
+Ai làm việc với số đo thật thì nên nhớ. Chỉ cần một sai số tí hon ở một con số trong máy của ông thợ may là lưỡi kéo hé ra, thế là có hai khách và cỗ máy chéo hóa được. Nhưng thử tách $(0;1)$ khi $\varepsilon=0{,}001$ mà xem:
+
+$$\begin{pmatrix}0\\1\end{pmatrix}=1000\begin{pmatrix}1\\0{,}001\end{pmatrix}-1000\begin{pmatrix}1\\0\end{pmatrix}$$
+
+Hai phần dài đến $1000$ gần như triệt tiêu nhau, chỉ để lại một mũi tên dài $1$. Phần dài mà sai một chút thì mũi tên ngắn sai rất nhiều.
 
 ## Dấu vết của chiếc ghế trống
 
-Liệu ta vẫn biết được sau một trăm lần qua máy thì ra gì chăng? Với máy của bác thợ bánh thì dễ, vì $B^k$ nhân mọi thứ với $2^k$. Alice cho $(0;1)$ qua máy của ông thợ may mấy lần liền và ghi lại.
+Sau một trăm lần qua máy thì ra gì, ta có còn đoán trước được không? Với máy của bác thợ bánh thì dễ, vì $B^k$ nhân mọi thứ với $2^k$. Alice cho $(0;1)$ qua máy của ông thợ may mấy lần liền và ghi lại.
 
 | Số lần qua máy $k$ | Số thứ nhất | Số thứ hai | Số thứ nhất chia số thứ hai |
 |---:|---:|---:|---:|
@@ -109,31 +121,21 @@ Liệu ta vẫn biết được sau một trăm lần qua máy thì ra gì chăn
 | 4 | 32 | 16 | 2 |
 | 5 | 80 | 32 | 2,5 |
 
-Số thứ hai cứ gấp đôi, đúng như mong đợi. Số thứ nhất cũng gấp đôi, nhưng mỗi lần lại được số thứ hai cho thêm quà. Sau $k$ lần nó đã nhận $k$ món. Món nhận sớm thì nhỏ nhưng được gấp đôi nhiều lần. Món nhận muộn thì lớn nhưng ít được gấp đôi. Vì vậy cuối cùng món nào cũng bằng nhau, bằng $2^{k-1}$. Chẳng hạn sau 3 lần, số thứ nhất đã nhận $1$, $2$ và $4$, đến lúc này đều thành $4$, cộng lại là $12$. Nói chung:
+Số thứ hai cứ gấp đôi, đúng như mong đợi. Số thứ nhất cũng gấp đôi, nhưng mỗi lần lại được số thứ hai cho thêm quà. Sau $k$ lần thì đã nhận $k$ món. Món nhận sớm thì nhỏ nhưng được gấp đôi nhiều lần. Món nhận muộn thì lớn nhưng ít được gấp đôi. Vì vậy cuối cùng món nào cũng bằng nhau, bằng $2^{k-1}$. Chẳng hạn sau 3 lần, số thứ nhất đã nhận $1$, $2$ và $4$, đến lúc này đều thành $4$, cộng lại là $12$. Nói chung:
 
 $$T^k=\begin{pmatrix}2^k&k\,2^{k-1}\\0&2^k\end{pmatrix}$$
 
-Vậy là có thêm một thừa số mới, thừa số $k$. Thấy nó là biết có ghế trống. Mũi tên ngả dần về phía vị khách duy nhất, nhưng ngả chậm, vì mỗi lần qua máy thương số ở cột cuối chỉ tăng $0{,}5$.
+Vậy là có thêm một thừa số mới, thừa số $k$. Thấy chữ $k$ ấy là biết có ghế trống. Mũi tên ngả dần về phía vị khách duy nhất, nhưng ngả chậm, vì mỗi lần qua máy thương số ở cột cuối chỉ tăng $0{,}5$.
 
-![Hình 5. Hướng của mũi tên (0; 1) sau 0 đến 8 lần qua máy của ông thợ may. Nó tiến gần đường thẳng của (1; 0), mỗi bước lại ngắn hơn bước trước.](figs/05-vi.svg)
+![Hình 5. Hướng của mũi tên (0; 1) sau 0 đến 8 lần qua máy của ông thợ may. Hướng ấy ngả dần về đường thẳng của (1; 0), mỗi lần một ít hơn.](figs/05-vi.svg)
 
-$T$ cũng chẳng phải trường hợp kỳ quặc cá biệt. Nhìn theo $(1;-1)$ và $(1;0)$ thì cỗ máy $H$ ban nãy chính là $T$. Nói chung, cỗ máy nào có toàn trị riêng thực cũng mô tả lại được sao cho các trị riêng nằm trên đường chéo chính, ngoài ra toàn số $0$, chỉ trừ vài số $1$ nằm sát phía trên đường chéo chính, cứ mỗi ghế trống một số. Đó gọi là **dạng Jordan**. Chứng minh thì để dành cho một cuốn sách sau, còn tên thì cứ biết từ bây giờ.
+Cỗ máy $H$ ban nãy cũng thế, vì $H$ chính là $T$ cải trang. Ta đo bằng những bước theo vị khách $(1;-1)$ và theo $(1;0)$. Vị khách được nhân đôi, còn $(1;0)$ đi đến $(3;-1)$, tức là một lần $(1;-1)$ cộng hai lần $(1;0)$. Vậy hai cột mới là $(2;0)$ và $(1;2)$, đúng hai cột của $T$.
 
-## Cánh cửa đóng êm
-
-Phía trên nhiều cánh cửa có gắn một cỗ máy thiếu khách như thế. Bộ đóng cửa tự động gồm một lò xo và một cái hãm. Lò xo kéo cửa về phía khung, cái hãm thì chống lại tốc độ. Ta ghi vị trí và tốc độ của cánh cửa thành một cặp số. Với một mức hãm nhất định và với đơn vị đo chọn cho tiện, cỗ máy cho biết cặp số ấy thay đổi nhanh chậm ra sao là
-
-$$\begin{pmatrix}0&1\\-1&-2\end{pmatrix},\qquad(\lambda+1)^2=0$$
-
-Ở số $-1$ có hai ghế và một khách là $(1;-1)$. Mở cửa ra một khoảng bằng $1$ rồi buông tay, sau thời gian $t$ cửa còn mở $(1+t)e^{-t}$. Phần $e^{-t}$, cứ mỗi giây lại nhỏ đi cùng một số lần, là do số $-1$, còn chữ $t$ đứng cạnh là món quà của chiếc ghế trống. Chương 9 sẽ kể cách tìm ra những công thức như vậy.
-
-![Hình 6. Ba cánh cửa cùng được mở ra một khoảng bằng 1 rồi buông tay. Hãm yếu thì cửa đu qua đu lại, hãm mạnh thì cửa bò rất lâu, ở giữa là mức hãm có chiếc ghế trống.](figs/06-vi.svg)
-
-Hãm yếu hơn thì cửa đu qua khung rồi đu về. Hãm mạnh hơn thì cửa bò mãi mới tới. Trị riêng kép nằm đúng ở ranh giới, nơi cánh cửa đóng nhanh hết mức mà không đu. Kỹ sư nhắm vào ranh giới ấy khi làm cửa, làm cân, làm bộ giảm xóc cho ô tô.
+Cỗ máy nào chỉ có trị riêng thực cũng làm được tương tự. Chọn hướng cho khéo thì các trị riêng nằm trên đường chéo chính, ngay phía trên đường chéo ấy có vài số $1$, cứ mỗi ghế trống một số. Mọi chỗ khác đều là số $0$. Đó gọi là **dạng Jordan**. Chứng minh thì để dành cho một cuốn sách sau. Thừa số đứng cạnh lũy thừa như thế còn xuất hiện trong công thức của cánh cửa đóng nhanh hết mức mà không đu qua đu lại. Những công thức ấy là chuyện của chương 9.
 
 ## Con đường đã đi
 
-![Hình 7. Cách biết một bàn đã đủ khách hay chưa.](figs/07-vi.svg)
+![Hình 6. Cách biết một bàn đã đủ khách hay chưa.](figs/06-vi.svg)
 
 Bác thợ bánh nhận thùng bên trái, ông thợ may nhận thùng bên phải, và ai cũng hài lòng. Ông trưởng ga chép mấy câu vào mặt sau tờ vận đơn:
 
@@ -146,11 +148,11 @@ Bác thợ bánh nhận thùng bên trái, ông thợ may nhận thùng bên ph�
 |     Giải ra mấy hướng, đếm thì biết ngay.
 | Ít ra một khách tới đây,
 |     Nhiều thì vừa đủ ghế này, không hơn.
-| Đủ người, chéo hóa gọn trơn,
-|     Thiếu người, có chữ $k$ vờn quanh ta.
+| Đủ người, phép tính giản đơn,
+|     Thiếu người, thừa chữ $k$ vờn trên khăn.
 :::
 
-Vậy là hai cỗ máy có thể cùng phương trình mà vẫn khác nhau, và cái phân biệt chúng là số khách. Trong lúc mọi người khuân thùng, con mèo Euclid chui qua một cái cổng tròn phía sau nhà ga. Nhãn trên cổng ghi $\lambda^2+1=0$. Không số thực nào thỏa mãn phương trình đó. Lẽ nào có cái bàn không một ai ngồi?
+Vậy là hai cỗ máy có thể cùng phương trình mà vẫn khác nhau, và cái phân biệt chúng là số khách. Trong lúc mọi người khuân thùng, con mèo Euclid chui qua một cái cổng tròn phía sau nhà ga. Nhãn trên cổng ghi $\lambda^2+1=0$. Không số thực nào thỏa mãn phương trình đó. Nhãn không ghi con số nào thì biết dọn bàn ở đâu?
 
 ## Bí mật toán học
 
@@ -158,7 +160,7 @@ Vậy là hai cỗ máy có thể cùng phương trình mà vẫn khác nhau, v�
 >
 > **Bội đại số:** số lần $\lambda$ là nghiệm của $p_A(\lambda)=\det(\lambda I-A)$.
 >
-> **Bội hình học:** $\dim E_\lambda$, tức là số vector riêng độc lập tuyến tính ứng với trị riêng này. Nó bằng $n$ trừ đi hạng của $A-\lambda I$.
+> **Bội hình học:** $\dim E_\lambda$, tức là số vector riêng độc lập tuyến tính ứng với trị riêng này, bằng $n$ trừ đi hạng của $A-\lambda I$.
 >
 > **Luôn luôn:** $1\le$ bội hình học $\le$ bội đại số.
 >
@@ -185,7 +187,7 @@ Bội đại số đọc ra từ đa thức, bội hình học có được nh�
 3. Một ma trận hai hàng chéo hóa được, và nhãn của nó là $(\lambda-2)^2=0$. Trong thùng là cỗ máy nào?
 
 ::: {.answers}
-**Lời giải.** 1. Là $1$ hoặc $2$. Số hàng của ma trận không ảnh hưởng gì. 2. Ma trận đầu thì với mọi $b$, vì $1$ và $4$ khác nhau. Ma trận sau thì chỉ khi $b=0$, còn không thì có hai ghế mà chỉ một khách. 3. Chỉ có thể là máy của bác thợ bánh. Bàn Số Hai có hai khách độc lập, nên mũi tên nào cũng ghép từ những phần được nhân đôi, vì thế mũi tên nào cũng được nhân đôi.
+**Lời giải.** 1. Là $1$ hoặc $2$. Số hàng của ma trận không ảnh hưởng gì. 2. Ma trận đầu thì với mọi $b$, vì $1$ và $4$ khác nhau. Ma trận sau thì chỉ khi $b=0$, còn khi $b\ne0$ thì có hai ghế mà chỉ một khách. 3. Chỉ có thể là máy của bác thợ bánh. Bàn Số Hai có hai khách độc lập, nên mũi tên nào cũng ghép từ những phần được nhân đôi, vì thế mũi tên nào cũng được nhân đôi.
 :::
 
 ## Ghi chú lịch sử

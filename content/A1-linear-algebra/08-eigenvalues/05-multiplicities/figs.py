@@ -1,27 +1,25 @@
-"""Pictures of A1 8.5: two crates, two crowns of arrows, chairs and guests, scissors, slow arrows and three doors."""
+"""Pictures of A1 8.5: two crates, two crowns of arrows, chairs and guests, scissors and slow arrows."""
 from math import cos, hypot, pi, sin
 
 from kit import person
 from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
-from sums import SLANT, TWICE, door, go, path
+from sums import SLANT, TWICE, go, path
 
 TEXT = {
-    'en': dict(sep=',', whose=["the baker's machine", "the tailor's machine"], table='table 2', chairs='chairs: 2', guests=['guests: 2', 'guests: 1'],
-               goes='goes in', out='comes out', all='ε = 0', passes='passes', time='time', angle='position', frame='the frame',
-               doors=['weak brake', 'double number', 'strong brake'],
+    'en': dict(sep=',', whose=["the baker's machine", "the tailor's machine"], table='table Two', chairs='chairs: 2', guests=['guests: 2', 'guests: 1'],
+               goes='goes in', out='comes out', all='ε = 0', passes='passes',
                road=[('The equation', 'factor (λ − 2)²'), ('Chairs', 'how often a root occurs'), ('Solve', '(A − λI)v = 0'),
                      ('Guests', 'the free directions'), ('All chairs taken?', 'then diagonalizable')],
                titles=['Two crates with the same label and a station master', 'The arrows of a circle before and after two machines',
                        'A table with two guests and a table with one guest and an empty chair', 'Two eigenvectors that close like scissors',
-                       'An arrow that leans over more slowly in each pass', 'Three doors that close in three ways', 'The road from the equation to the guests']),
-    'vi': dict(sep=';', whose=['máy của bác thợ bánh', 'máy của ông thợ may'], table='bàn số 2', chairs='ghế: 2', guests=['khách: 2', 'khách: 1'],
-               goes='đi vào', out='đi ra', all='ε = 0', passes='lần', time='thời gian', angle='vị trí', frame='khung cửa',
-               doors=['hãm yếu', 'trị riêng kép', 'hãm mạnh'],
+                       'An arrow that leans over more slowly in each pass', 'The road from the equation to the guests']),
+    'vi': dict(sep=';', whose=['máy của bác thợ bánh', 'máy của ông thợ may'], table='bàn Số Hai', chairs='ghế: 2', guests=['khách: 2', 'khách: 1'],
+               goes='đi vào', out='đi ra', all='ε = 0', passes='lần',
                road=[('Phương trình', 'có thừa số (λ − 2)²'), ('Ghế', 'nghiệm lặp mấy lần'), ('Giải hệ', '(A − λI)v = 0'),
                      ('Khách', 'số hướng tự do'), ('Đủ khách?', 'thì chéo hóa được')],
                titles=['Hai thùng hàng cùng nhãn và ông trưởng ga', 'Các mũi tên của một đường tròn trước và sau khi qua hai cỗ máy',
                        'Một bàn có hai khách, một bàn có một khách và một ghế trống', 'Hai vector riêng khép lại như lưỡi kéo',
-                       'Mũi tên mỗi lần qua máy lại ngả chậm hơn', 'Ba cánh cửa đóng theo ba kiểu', 'Con đường từ phương trình đến số khách']),
+                       'Mũi tên mỗi lần qua máy lại ngả chậm hơn', 'Con đường từ phương trình đến số khách']),
 }
 
 
@@ -45,13 +43,15 @@ def crates(t, num):
 def crowns(t, num):
     s, u = Sheet(700, 380), 62
     for x0, m, words in ((175, TWICE, t['whose'][0]), (525, SLANT, t['whose'][1])):
-        for k in range(16):
-            v = cos(k * pi / 8), sin(k * pi / 8)
+        for k in range(8):
+            v = cos(k * pi / 4), sin(k * pi / 4)
             w = go(m, v)
-            s.arrow(x0, 175, x0 + u * w[0], 175 - u * w[1], ORANGE, 2.2, head=9)
-        for k in range(16):
-            v = cos(k * pi / 8), sin(k * pi / 8)
-            s.arrow(x0, 175, x0 + u * v[0], 175 - u * v[1], BLUE, 2.2, head=8)
+            if m is SLANT:
+                s.line(x0 + u * v[0], 175 - u * v[1], x0 + u * w[0], 175 - u * w[1], GREY, 1.2)
+            s.arrow(x0, 175, x0 + u * w[0], 175 - u * w[1], ORANGE, 2.5, head=10)
+        for k in range(8):
+            v = cos(k * pi / 4), sin(k * pi / 4)
+            s.arrow(x0, 175, x0 + u * v[0], 175 - u * v[1], BLUE, 3, head=10)
         s.text(x0, 330, words, bold=True)
     s.arrow(215, 358, 255, 358, BLUE, 3)
     s.text(264, 363, t['goes'], at='start')
@@ -80,7 +80,7 @@ def dinner(t, num):
         s.line(x - 30, 267, x + 30, 267, '#8a6a3b', 6)
         for side in (-1, 1):
             s.ring(x + side * 45, 183, 18, 4, INK, 1.5, dash='')
-        s.rect(x - 38, 60, 76, 30, SAND, INK, r=5)
+        s.rect(x - 50, 60, 100, 30, SAND, INK, r=5)
         s.text(x, 80, t['table'], size=15)
         s.text(x, 40, words, bold=True)
         s.text(x - 60, 300, t['chairs'])
@@ -116,22 +116,6 @@ def slow(t, num):
     return s
 
 
-def doors(t, num):
-    s = Sheet(700, 340)
-    q = s.plane(70, 230, 46, xs=(0, 11), ys=(0, 1), unit_y=170, names=(t['time'], t['angle']), numbers=False, grid=False)
-    s.line(*q(0, 0), *q(0, -.45), GREY, 1.5)
-    for c, colour in ((.4, BLUE), (5, GREY), (2, ORANGE)):
-        s.curve([q(k / 10, door(c, k / 10, 1e-2)) for k in range(109)], colour, 3 if c == 2 else 2.2)
-    s.text(58, q(0, 1)[1] + 5, '1', GREY, at='end')
-    s.text(58, q(0, 0)[1] + 5, '0', GREY, at='end')
-    x, y = q(5.8, .3)
-    s.text(x, y - 14, t['doors'][2], GREY, at='start', bold=True)
-    s.text(*q(4.35, -.42), t['doors'][0], BLUE, at='start', bold=True)
-    s.text(q(1.0, 1)[0], q(1, 1)[1], t['doors'][1], ORANGE, at='start', bold=True)
-    s.line(q(1.75, .97)[0], q(1, .97)[1], *q(1.32, .66), GREY, 1)
-    return s
-
-
 def road(t, num):
     s = Sheet(700, 215)
     s.road(t['road'])
@@ -139,7 +123,7 @@ def road(t, num):
 
 
 def draw(lang, t, num):
-    pictures = crates, crowns, dinner, scissors, slow, doors, road
+    pictures = crates, crowns, dinner, scissors, slow, road
     for n, (picture, title) in enumerate(zip(pictures, t['titles'], strict=True), 1):
         picture(t, num).save(f'{n:02d}', lang, title)
 

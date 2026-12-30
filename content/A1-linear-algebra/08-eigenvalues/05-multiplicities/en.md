@@ -3,7 +3,7 @@ title: Two Crates with One Label
 form: 2
 ---
 
-Two crates came with the noon train, and they had the same label, the same weight and the same number of nails. One was for the baker, who had ordered a machine that makes everything twice as large. The other was for the tailor, who had ordered something with a slant in it, for sleeves. In that country the label of a machine does not say what the machine is for. It gives the characteristic equation, whose solutions are the eigenvalues, and both labels said
+Two crates came with the noon train, and they had the same label, the same weight and the same number of nails. One was for the baker, who had ordered a machine that makes everything twice as large. The other was for the tailor, who had ordered something with a slant in it, for sleeves. In that country the label of a machine does not say what the machine is for. It gives the characteristic equation, whose solutions, also called roots, are the eigenvalues. Both labels said
 
 $$(\lambda-2)^2=0$$
 
@@ -26,9 +26,9 @@ $$B=\begin{pmatrix}2&0\\0&2\end{pmatrix},\qquad T=\begin{pmatrix}2&1\\0&2\end{pm
 | Where it sends (0, 1) | (0, 2) | (1, 2) |
 | Arrows that keep their line | all | only those along (1, 0) |
 
-So the label does not tell everything. It tells which numbers a machine has. It does not tell how many arrows live with each number.
+So the label does not tell everything. It tells which numbers a machine has, but not how many arrows live with each of them.
 
-![Figure 2. Sixteen arrows go in, blue, and come out, orange. The baker's machine turns none of them. The tailor's machine turns all except the two that lie flat.](figs/02-en.svg)
+![Figure 2. Eight arrows go in, blue, and come out, orange. A thin line joins each tip to its new place. The baker's machine turns none of the arrows. The tailor's machine turns all except the two that lie flat.](figs/02-en.svg)
 
 ## Chairs and guests
 
@@ -54,13 +54,21 @@ For the baker's machine there are two chairs and two guests. For the tailor's th
 
 There are two rules at this dinner. The first is that at least one guest comes to every table. A table stands there only because $\det(A-\lambda I)=0$, and a machine with determinant zero sends some arrow to zero, although it is not zero itself. That arrow is the guest.
 
-The second rule is that there are never more guests than chairs. Suppose that two independent guests come to table Two. Describe every arrow by steps along these two, and by steps in some other directions if there are more dimensions. Seen in this way the machine only doubles along the first two directions, so it has $2$ and $2$ on its diagonal and zeros below them. The factor $(\lambda-2)$ is then in the equation at least twice, because a new description does not change a determinant (see tale 7.6), and so it does not change the equation either. In short, each guest brings a chair:
+The second rule is that there are never more guests than chairs. Here is the reason for a machine with three rows and two independent guests at table Two:
+
+1. Measure every arrow by steps along the first guest, along the second guest and along any third direction that is not in the plane of these two. This gives the machine a new matrix $N$. Its columns say what becomes of one step of each kind.
+2. One step along the first guest is doubled, so the first column is $(2,0,0)$. One step along the second is doubled too, so the second column is $(0,2,0)$. We know nothing about the third column and call it $(a,b,c)$.
+3. Below the diagonal of $N$ there are only zeros, so the equation can be read off from the diagonal (see tale 8.2):
+
+$$N=\begin{pmatrix}2&0&a\\0&2&b\\0&0&c\end{pmatrix},\qquad(\lambda-2)^2(\lambda-c)=0$$
+
+The factor $(\lambda-2)$ is there twice, whatever $a$, $b$ and $c$ may be. And the machine itself has the same equation as $N$, because a new way of measuring does not change a determinant (see tale 7.6). Each guest has brought a chair, and with more rows and more guests it goes in the same way:
 
 $$1\le\text{geometric multiplicity}\le\text{algebraic multiplicity}$$
 
 ## When every chair is taken
 
-Now we can say when a machine can be **diagonalized**, that is, when enough of its eigenvectors exist to take every arrow apart. A machine with $n$ rows needs $n$ independent ones. If its equation has only real solutions, then the label puts out $n$ chairs in all. Guests from different tables are always independent. So the machine is diagonalizable exactly when every chair is taken. If one stays empty, the machine is called **defective**. This only means that something is missing, and does not mean that it is broken.
+Now we can say when a machine can be **diagonalized**, that is, when enough of its eigenvectors exist to take every arrow apart. Then clerks who only multiply can do its work (see tale 8.4). A machine with $n$ rows needs $n$ independent ones. If its equation has only real solutions, then the label puts out $n$ chairs in all. Guests from different tables are always independent. So the machine is diagonalizable exactly when every chair is taken. If one stays empty, the machine is called **defective**. The word says that something is missing. The machine itself runs as well as any other.
 
 | Machine | Table | Chairs | Guests | Diagonalizable? |
 |---|---:|---:|---:|---|
@@ -89,7 +97,11 @@ Now there are two different numbers, $2$ and $2+\varepsilon$, and two guests, $(
 
 ![Figure 4. The second eigenvector for ε = 1, 0.5 and 0.1, and at last for ε = 0.](figs/04-en.svg)
 
-This matters to everybody who calculates with measured numbers. A tiny error can part the scissors again, so on paper the machine looks harmless. But with two arrows that are almost the same one, it is bad to take anything apart. The pieces become enormous and nearly cancel each other.
+This matters to everybody who calculates with measured numbers. A tiny error in one number of the tailor's machine is enough to open the scissors, and then two guests come and the machine can be diagonalized. But try to take $(0,1)$ apart when $\varepsilon=0.001$:
+
+$$\begin{pmatrix}0\\1\end{pmatrix}=1000\begin{pmatrix}1\\0.001\end{pmatrix}-1000\begin{pmatrix}1\\0\end{pmatrix}$$
+
+Two parts of length $1000$ nearly cancel each other, and an arrow of length $1$ is left. A small mistake in one of the long parts is a large mistake in the short arrow.
 
 ## What the empty chair leaves behind
 
@@ -112,23 +124,13 @@ A new factor $k$ has come in. This is the sign by which you know an empty chair.
 
 ![Figure 5. The direction of the arrow (0, 1) after 0 to 8 passes through the tailor's machine. It comes closer to the line of (1, 0), in smaller and smaller steps.](figs/05-en.svg)
 
-Nor is $T$ an odd exception. Seen along $(1,-1)$ and $(1,0)$, the machine $H$ from before is nothing but $T$. In general, every machine whose chairs are all real can be described so that its eigenvalues stand on the diagonal, with zeros everywhere else except for some ones just above the diagonal, one for each empty chair. This is called the **Jordan form**. The proof belongs to a later book, but you may know the name now.
+The machine $H$ behaves in the same way, because it is $T$ in disguise. Take steps along its guest $(1,-1)$ and along $(1,0)$. The guest is doubled, and $(1,0)$ goes to $(3,-1)$, which is once $(1,-1)$ and twice $(1,0)$. So the new columns are $(2,0)$ and $(1,2)$, the columns of $T$.
 
-## A door that closes well
-
-A machine with an empty chair hangs above many doors. A door closer is a spring with a brake. The spring pulls the door towards the frame, and the brake works against the speed. Write down the position of the door and its speed as a pair. For one particular brake, and with convenient units, the machine that tells how fast this pair changes is
-
-$$\begin{pmatrix}0&1\\-1&-2\end{pmatrix},\qquad(\lambda+1)^2=0$$
-
-It has two chairs at the number $-1$ and one guest, $(1,-1)$. If the door is opened by $1$ and let go, it stands at $(1+t)e^{-t}$ after the time $t$. The part $e^{-t}$, which shrinks by the same factor in every second, comes from the number $-1$, and the $t$ beside it is the present of the empty chair. How to find such formulas is told in Chapter 9.
-
-![Figure 6. Three doors that were opened to 1 and let go. The weak brake lets the door swing through, the strong one makes it creep, and between them is the brake with the empty chair.](figs/06-en.svg)
-
-With a weaker brake the door swings through the frame and back. With a stronger one it creeps. The double number stands just at the border, where the door closes as fast as it can without swinging. Engineers aim at this border for doors, for scales and for the springs of cars.
+Something like this can be done with every machine that has only real eigenvalues. In good directions its matrix has the eigenvalues on the diagonal and some ones just above them, one for each empty chair. Everything else is zero. This is called the **Jordan form**. The proof belongs to a later book. The factor beside the power also turns up in the formula for a door that closes as fast as it can without swinging, and such formulas are the business of Chapter 9.
 
 ## The road so far
 
-![Figure 7. How to find out whether a table is full.](figs/07-en.svg)
+![Figure 6. How to find out whether a table is full.](figs/06-en.svg)
 
 The baker got the left crate and the tailor the right one, and each was content. The station master copied a rhyme on the back of the freight bill:
 
@@ -145,13 +147,13 @@ The baker got the left crate and the tailor the right one, and each was content.
 | Subtract the number, solve the sum,
 |     And count the different faces.
 |
-| If every chair is filled, then send
-|     For clerks. They will be able.
-| If not, you'll find a $k$, my friend,
+| If every chair is filled, my friend,
+|     Your clerks are fit and able.
+| If not, a $k$ is, in the end,
 |     Left over on the table.
 :::
 
-So two machines can have the same equation and be different, and what tells them apart is the number of guests. While they were loading the crates, Euclid the cat walked through a round gate behind the station. The label on this gate said $\lambda^2+1=0$. No real number solves that. Is there a table at which nobody sits at all?
+So two machines can have the same equation and be different, and what tells them apart is the number of guests. While they were loading the crates, Euclid the cat walked through a round gate behind the station. The label on this gate said $\lambda^2+1=0$. No real number solves that. Where should one lay the table, if the label does not name a number?
 
 ## The mathematical secret
 

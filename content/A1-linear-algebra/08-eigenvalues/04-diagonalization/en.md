@@ -11,7 +11,7 @@ $$A=\begin{pmatrix}2&1\\1&2\end{pmatrix},\qquad A\begin{pmatrix}x\\y\end{pmatrix
 
 It uses four numbers, and it mixes everything with everything. Each number that comes out depends on both numbers that went in. And now, said a notice on the counter, *orders will be carried out by the clerks as usual*.
 
-![Figure 1. The counter. A parcel is opened on the left, the two clerks do their work, and the parcel is tied up again on the right.](figs/01-en.svg)
+![Figure 1. The counter. On the left an arrow is cut into two parts. Each clerk works on one part, both at the same time, and on the right the parts are tied together.](figs/01-en.svg)
 
 Oliver thought that this was impudent. How can two clerks who do not speak to each other, and who know only "times three" and "times one", do the work of a machine that mixes everything?
 
@@ -31,7 +31,7 @@ The green machine gives $2\cdot3+1=7$ and $3+2\cdot1=5$. It is the same arrow.
 
 ![Figure 2. The arrow (3, 1) is two steps along the first friend and one step along the second. The machine multiplies the first part by 3 and leaves the second.](figs/02-en.svg)
 
-It has to be the same. A matrix does to a sum what it does to the parts (see tale 3.1), so we may cut the arrow first and stretch afterwards. And on its own line, each part meets a machine that is only a number. The mixing was never inside the machine. It came from describing the arrow by steps to the east and to the north, when it would rather be described by steps along $\mathbf v_1$ and $\mathbf v_2$.
+It has to be the same, because a matrix does to a sum what it does to the parts (see tale 3.1). So we may cut the arrow first and stretch afterwards, and on its own line each part meets only a number. The machine mixes the steps to the east with the steps to the north. Describe the arrow by steps along $\mathbf v_1$ and $\mathbf v_2$, and this machine mixes nothing.
 
 ::: {.verse}
 **The Second Window**
@@ -54,7 +54,11 @@ It has to be the same. A matrix does to a sum what it does to the parts (see tal
 
 ## Three desks in a row
 
-What the girl does at the first desk, and what is done at the last one, can be written as matrices too. Put the two friends into the columns of a matrix $P$. Then $P$ ties a parcel: it turns "two of the first, one of the second" into the arrow $(3,1)$. Its inverse $P^{-1}$ cuts a parcel open. Between them stand the clerks, and since they never speak to each other, their matrix $D$ has zeros everywhere except on the diagonal:
+What the girl does at the first desk, and what is done at the last one, can be written as matrices too. Put the two friends into the columns of a matrix $P$. Then $P$ ties a parcel: it turns "two of the first, one of the second" into the arrow $(3,1)$. Its inverse $P^{-1}$ cuts a parcel open. For an arrow $(x,y)$ the girl finds $a=\tfrac12(x+y)$ and $b=\tfrac12(x-y)$, and these are the two rows of $P^{-1}$:
+
+$$P^{-1}=\begin{pmatrix}\tfrac12&\tfrac12\\\tfrac12&-\tfrac12\end{pmatrix},\qquad P^{-1}\begin{pmatrix}3\\1\end{pmatrix}=\begin{pmatrix}2\\1\end{pmatrix}$$
+
+Between them stand the clerks, and since they never speak to each other, their matrix $D$ has zeros everywhere except on the diagonal:
 
 $$P=\begin{pmatrix}1&1\\1&-1\end{pmatrix},\qquad D=\begin{pmatrix}3&0\\0&1\end{pmatrix},\qquad A=PDP^{-1}$$
 
@@ -64,9 +68,9 @@ We read this from the right, because the arrow stands on the right in $A\mathbf 
 
 A matrix that can be written in this way is called **diagonalizable**, and to write it so is to **diagonalize** it. The idea is short: look at the machine from the directions of its own eigenvectors, and it does nothing but stretch.
 
-Why is the formula right? Compare $AP$ with $PD$, column by column. The columns of $AP$ are what the machine makes of the columns of $P$ (see tale 3.2), and these are $\mathbf v_1$ and $\mathbf v_2$. In $PD$ these columns are multiplied by $3$ and by $1$. For eigenvectors that is the same thing, so $AP=PD$. Multiply both sides by $P^{-1}$ on the right, and there is $A=PDP^{-1}$.
+Why is the formula right? Compare $AP$ with $PD$, column by column. The columns of $AP$ are what the machine makes of the columns of $P$ (see tale 3.2), so $(1,1)$ becomes $(3,3)$ and $(1,-1)$ stays. In $PD$ the columns of $P$ are multiplied by $3$ and by $1$, and this gives $(3,3)$ and $(1,-1)$ again. For eigenvectors the two always agree, so $AP=PD$. Multiply both sides by $P^{-1}$ on the right, and there is $A=PDP^{-1}$.
 
-On Tuesday the clerks changed seats for the sake of the view, and nobody told the girl with the knife. The $2$ was now multiplied by $1$ and the $1$ by $3$, so $(3,1)$ came out as $(5,-1)$, and the customers complained. The clerks may sit as they like, but each column of $P$ must stand in the same place as its number in $D$. The length of a column is free, as long as it is not $0$. If we used $(5,5)$ in the place of $(1,1)$, the girl would count fewer pieces, and the result would not change.
+On Tuesday the clerks changed seats for the sake of the view, and nobody told the girl with the knife. The $2$ was now multiplied by $1$ and the $1$ by $3$, so $(3,1)$ came out as $(5,-1)$, and the customers complained. The clerks may sit as they like, but each column of $P$ must stand in the same place as its number in $D$. The length of a column is free, as long as the column is not zero. If we used $(5,5)$ in the place of $(1,1)$, the girl would count fewer pieces, and the result would not change.
 
 ## Ten machines for the price of one
 
@@ -86,7 +90,7 @@ Between two rounds the parcel is tied up, carried to the first desk, and cut ope
 | 3 | 54 | 1 | (55, 53) |
 | 10 | 118,098 | 1 | (118,099, 118,097) |
 
-For ten rounds the first clerk needs only $2\cdot3^{10}=118{,}098$. In general $A^k=PD^kP^{-1}$, and to raise $D$ to a power you raise each number on its diagonal. The table also shows where the arrow is going. The second part stays as small as it was while the first one grows, so the arrow comes closer and closer to the line of $\mathbf v_1$.
+For ten rounds the first clerk needs only $2\cdot3^{10}=118{,}098$. In general $A^k=PD^kP^{-1}$, and to raise $D$ to a power you raise each number on its diagonal. The table also shows where the arrow is going. The second part stays as small as it was while the first one grows, so the direction of the arrow comes closer and closer to that of $\mathbf v_1$. The tip itself does not come nearer to the line. It is always one $\mathbf v_2$ beside it.
 
 ## When there are not enough friends
 
@@ -102,7 +106,7 @@ Oliver now wanted to replace every machine in the shed by clerks. It would be qu
 
 If a machine has $n$ different eigenvalues, all is well, because eigenvectors with different eigenvalues are always independent. Two of them cannot share a line, since no line is stretched by two different numbers at once, and for more of them the same reason works step by step. But this is not necessary. The machine that doubles everything has only one eigenvalue, and yet it needs no cutting at all.
 
-The last two columns are there because people mix them up. To be undone, a machine must not have the eigenvalue $0$. To be done by clerks, it must have enough eigenvectors. The table shows that one has nothing to do with the other. A clerk who multiplies by zero is still a clerk.
+The last two columns are there because people mix them up. To be undone, a machine must not have the eigenvalue $0$. To be done by clerks, it must have enough eigenvectors. The shadow at noon has clerks and cannot be undone. The sideways push can be undone and has no clerks. So neither property decides the other.
 
 ## Two rooms and a door
 
@@ -110,7 +114,7 @@ On Thursday the stove in the front office went out, and the clerks found some wo
 
 $$M=\begin{pmatrix}0.8&0.2\\0.2&0.8\end{pmatrix}$$
 
-The two temperatures pull at each other, and it seems hard to follow them. But the eigenvectors are the old friends. If both rooms are equally warm, as in $(1,1)$, nothing changes, so $\lambda=1$. If one room is as much above zero as the other is below, as in $(1,-1)$, the numbers shrink to $0.8-0.2=0.6$ of what they were. So one clerk looks after the average, $18$ degrees, and leaves it alone. The other looks after the distance from the average, $8$ degrees, and multiplies it by $0.6$ every hour:
+The two temperatures pull at each other, and it seems hard to follow them. But the eigenvectors are the old friends. If both rooms are equally warm, as in $(1,1)$, nothing changes, so $\lambda=1$. If one number is as much above zero as the other is below, as in $(1,-1)$, both shrink to $0.8-0.2=0.6$ of what they were. So one clerk looks after the average, $18$ degrees, and leaves it alone. The other looks after the distance from the average, $8$ degrees, and multiplies it by $0.6$ every hour:
 
 $$\begin{pmatrix}26\\10\end{pmatrix}=18\begin{pmatrix}1\\1\end{pmatrix}+8\begin{pmatrix}1\\-1\end{pmatrix},\qquad\text{after }k\text{ hours: }\ 18\pm8\cdot0.6^k$$
 
@@ -139,7 +143,7 @@ On Friday the green machine came back, and the thin clerk was allowed to sit dow
 | The first desk pulls its shutter down.
 :::
 
-So the clerks can do the work of the machine, because it is not a mixture when you see it along its own arrows. Only the sideways push still troubled Alice. The push and the machine that doubles everything have one eigenvalue each. One of them has arrows in plenty, and the other has too few. If the number does not tell them apart, what does?
+So the clerks can do the work of the green machine. Only the sideways push still troubled Alice. The push and the machine that doubles everything have one eigenvalue each. One of them has arrows in plenty, and the other has too few. If the number does not tell them apart, what does?
 
 ## The mathematical secret
 
@@ -177,6 +181,6 @@ Read $PDP^{-1}$ from right to left: cut into parts, stretch each part, tie toget
 
 ## History notes
 
-**Before there were matrices.** In 1826 Augustin Louis Cauchy worked on expressions with squares, such as $2x^2+2xy+2y^2$. He looked for new directions in which the mixed term $xy$ would vanish, and so he found eigenvalues and could diagonalize what he called a "tableau", a table of numbers. He also proved that a real table with the same numbers on both sides of its diagonal can always be treated in this way. According to the historians of MacTutor, neither he nor Jacques Sturm saw how general these ideas were. Arthur Cayley's memoir on the theory of matrices followed in 1858. So the clerks were at work for more than thirty years before anybody had properly described the machine.
+**Before there were matrices.** In 1826 Augustin Louis Cauchy worked on expressions with squares, such as $2x^2+2xy+2y^2$, which is our green machine in disguise: the matrix with the numbers $2,1,1,2$. He looked for new directions in which the mixed term $xy$ would vanish, and so he found eigenvalues and could diagonalize what he called a "tableau", a table of numbers. He also proved that a real table with the same numbers on both sides of its diagonal can always be treated in this way. According to the historians of MacTutor, he did not see how general these ideas were. Arthur Cayley's memoir on the theory of matrices followed in 1858. So the clerks were at work for more than thirty years before anybody had properly described the machine.
 
 *Source: MacTutor, "Matrices and determinants".*
