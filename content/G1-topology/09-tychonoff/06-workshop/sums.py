@@ -1,6 +1,6 @@
 """The numbers of the last evening in the palace: rugs for the sleeper, a strip of paper in thirds, cups with a dead end, and the puzzles."""
 from fractions import Fraction as Q
-from itertools import product
+from itertools import combinations, product
 
 DOORS = 8
 
@@ -46,6 +46,7 @@ if __name__ == '__main__':
     # experiment 1: only the last door that is read counts
     for read, many in (({1, 2, 3, 4}, 5), ({4}, 5), ({1, 2, 3}, 4), ({8}, 9), ({1, 3, 7}, 8), (set(), 1), ({2, 6}, 7)):
         assert len(rugs_needed(read)) + 1 == many and rugs_needed(read) == list(range(1, max(read, default=0) + 1))
+    assert all((len(rugs_needed(d)) + 1 == 9) == (8 in d) for d in combinations(range(1, 9), 3))  # any three doors with door 8 are the dearest
     # experiment 2: the strip of 27 centimetres
     assert piece([0]) == (0, 9) and piece([1]) == (18, 27) and piece([0, 1]) == (6, 9) and piece([0, 1, 1]) == (8, 9) and piece([0, 1, 0]) == (6, 7)
     assert piece([1, 0]) == (18, 21) and piece([1, 0, 1]) == (20, 21) and piece([1, 1, 0]) == (24, 25)

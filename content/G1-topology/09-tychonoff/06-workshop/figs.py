@@ -21,7 +21,7 @@ TEXT = {
         cup='chén', lady='bà cụ',
         neighbours='và vô hạn người khác', shop='BÁN THƯỚC',
         titles=['Tám cánh cửa, cửa 1 đến 4 mở và đèn tắt. Bên dưới, thảm 1 đến 4 được tô màu, thảm 5 đến 8 chỉ có viền, dưới cùng là thảm của người ngủ',
-                'Bốn dải giấy xếp từ trên xuống. Mỗi lần giữ lại một phần ba, từ 27 xuống 9, 3 rồi 1 xăng ti mét',
+                'Bốn dải giấy xếp từ trên xuống. Mỗi lần giữ lại một phần ba, từ 27 xuống 9, 3 rồi 1 xăng-ti-mét',
                 'Một cái cây mọc từ trái sang phải qua bảy chiếc chén. Phần lớn các nhánh dừng ở dấu chéo, hai nhánh đi tiếp',
                 'Bà cụ đi đôi dép mới, bên cạnh là một hàng người đi đôi dép giống hệt, phía sau còn nhiều người nữa',
                 'Một ô kính bày thước thẳng, thước tròn, thước hình quả trứng và một chiếc thước không có vạch trong hộp kính, Oliver đứng phía trước']),
@@ -127,15 +127,15 @@ def slippers(t):
     s, floor = Sheet(700, 262), 196
     crowd = [('clara', '#7d6b91', '#dcdcdc'), ('dealer', '#4d7c5a', '#5a4632'), ('nell', '#a5542f', '#26211f'), ('officer', '#26365e', '#8d8a86'), ('magnus', '#6b5b8c', '#d9b25a')]
     for k, (who, coat, hair) in enumerate(crowd):
-        x = 76 + 108 * k + (18 if k else 0)
+        x = 62 + 88 * k + (14 if k else 0)
         s.add(kit.person((who, dict(coat=coat, hair=hair)), x, floor, 1, 1 if k % 2 == 0 else -1), slipper(x - 8, floor + 3), slipper(x + 13, floor + 3))
-    for k, z in enumerate((.72, .56, .44, .34)):
-        x = 588 + 32 * k - 4 * k * k / 3
-        s.rect(x - 13 * z, floor - 104 * z, 26 * z, 100 * z, GREY, r=10 * z)
-        s.dot(x, floor - 118 * z, GREY, 15 * z)
-        s.add(slipper(x, floor + 2, .6 * z + .2))
+    for k, (who, z) in enumerate((('clara', .82), ('dealer', .68), ('nell', .56), ('officer', .46))):
+        x = 506 + 47 * k - 4 * k * k
+        s.add('<g opacity=".5">', kit.person((who, dict(coat=GREY, hair='#6b6b6b')), x, floor, z, -1), '</g>', slipper(x - 8 * z, floor + 3, .8 * z), slipper(x + 13 * z, floor + 3, .8 * z))
+    for k in range(3):
+        s.dot(652 + 12 * k, floor - 26, INK, 3)
     s.line(20, floor + 5, 680, floor + 5, INK, 1.5)
-    s.text(76, 238, t['lady'], bold=True)
+    s.text(62, 238, t['lady'], bold=True)
     s.text(420, 238, t['neighbours'], bold=True)
     return s
 

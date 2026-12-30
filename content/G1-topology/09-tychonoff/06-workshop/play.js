@@ -26,7 +26,7 @@ Tales.start('address-book', (box, lang) => {
   function tell() {
     const doors = [...read].sort((a, b) => a - b), m = last();
     let s;
-    if (all) s = vi ? 'Bản của Oliver: hỏi mọi cửa cùng một lúc, kể cả những cửa không vẽ ở đây. Trên thảm chỉ có mỗi người ngủ. Không cất được tấm nào, nên cần vô hạn tấm.' : 'Oliver\'s plan: the rug asks at all doors at once, also at those that are not drawn. Nobody but the sleeper is on it. No other rug can go, so infinitely many are needed.';
+    if (all) s = vi ? 'Bản thiết kế của Oliver: hỏi mọi cửa cùng một lúc, kể cả những cửa không vẽ ở đây. Trên thảm chỉ có mỗi người ngủ. Không cất được tấm nào, nên cần vô hạn tấm.' : 'Oliver\'s plan: the rug asks at all doors at once, also at those that are not drawn. Nobody but the sleeper is on it. No other rug can go, so infinitely many are needed.';
     else if (!m) s = vi ? 'Bác đưa thư không đọc dòng nào. Ai cũng đứng được trên thảm của người ngủ, nên một tấm là đủ.' : 'The postman reads nothing. Everybody may stand on the sleeper\'s rug, so one rug is enough.';
     else {
       let k = 1; while (read.has(k)) k++;
@@ -49,6 +49,6 @@ Tales.start('address-book', (box, lang) => {
   box.append(svg, say, el('div', { class: 'row' }, vi ? 'Đọc cửa:' : 'Read door:', ...doors),
     el('div', { class: 'row' },
       button(vi ? 'Không đọc gì' : 'Read nothing', vi ? 'Bác đưa thư không đọc dòng nào' : 'The postman reads no line', () => { all = false; read = new Set(); show(); }),
-      button(vi ? 'Bản của Oliver' : 'Oliver\'s plan', vi ? 'Hỏi tất cả các cửa cùng một lúc' : 'Ask at all doors at once', () => { all = true; show(); })));
+      button(vi ? 'Bản thiết kế của Oliver' : 'Oliver\'s plan', vi ? 'Hỏi tất cả các cửa cùng một lúc' : 'Ask at all doors at once', () => { all = true; show(); })));
   show();
 });

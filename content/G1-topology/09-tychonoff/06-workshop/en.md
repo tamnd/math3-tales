@@ -19,15 +19,15 @@ Put the cups in a row. They are doors 1 to 8, and you have to imagine the rest o
 
 Rug 1 is for all whose first lamp burns behind door 1, rug 2 for those whose first lamp burns behind door 2, and so on, as in the first tale. The sleeper gets a rug of his own. The postman decides at which doors it asks, and there every lamp has to be dark. Which of the other rugs does one still need?
 
-Guess before you try. The postman wants to read exactly three doors. Which three keep the heap of rugs small, and which three make it large?
+Guess before you try. The postman wants to read exactly three doors. Which three keep the heap of rugs small, and which three make it large? (The picture gives something away, so guess first.)
 
 ::: {.play #address-book}
 ![Figure 1. The postman reads doors 1 to 4. The sleeper's rug takes in all who are dark there, and rugs 1 to 4 are still needed.](figs/01-en.svg)
 
-On paper: turn over the cups that the postman reads. Rug $n$ can go back to the cupboard if everybody on it has a place on the sleeper's rug too. This is so if the postman reads no door from $n$ on. If he reads doors 1 to 4, five rugs are needed. If he reads only door 4, it is five as well. Doors 1, 2 and 3 cost four rugs, doors 1, 3 and 7 cost eight, and door 8 alone costs nine. If he reads nothing, one rug is enough. On Oliver's plan the sleeper's rug asks at every door at once, no rug can go, and there are infinitely many.
+On paper: turn a cup over if the postman reads its door. A cup that is turned over means that the lamp there must be dark. Now take rug $4$, say. The guests on it have dark lamps behind doors 1, 2 and 3 and a burning lamp behind door 4, and we know nothing about the rest. If the postman reads door 4 or a later one, some of them do not get on the sleeper's rug, and rug $4$ has to stay. If he reads only doors before 4, they all get on it, and rug $4$ can go back to the cupboard. If he reads doors 1 to 4, five rugs are needed, rugs 1 to 4 and the one of the sleeper. If he reads only door 4, it is five as well. Doors 1, 2 and 3 cost four rugs, doors 1, 3 and 7 cost eight, and door 8 alone costs nine. If he reads nothing, one rug is enough. On Oliver's plan the sleeper's rug asks at every door at once, no rug can go, and there are infinitely many.
 :::
 
-It does not matter how many doors the postman reads. Only the last one matters: if it has the number $n$, then $n+1$ rugs are needed. The three cheapest doors are 1, 2 and 3. And it is always a finite number, because among finitely many doors there is a last one. On Oliver's plan there is no last door, and that is the whole difference between the two palaces.
+It does not matter how many doors the postman reads. Only the last one matters: if it has the number $n$, then $n+1$ rugs are needed. The three cheapest doors are 1, 2 and 3. Among our eight cups, any three with door 8 among them cost the most, namely nine rugs. In the endless corridor there is no dearest three, because one can always read a door further out. But the number is finite each time, since among finitely many doors there is a last one. On Oliver's plan there is no last door, and so the heap never gets smaller.
 
 ### Second experiment: a palace on a strip of paper
 
@@ -56,7 +56,7 @@ Empty the cups and put them in a row again. Fill them from the left, one after t
 2. No three cups side by side are empty.
 3. Cups 5 and 6 are empty.
 
-What is done stays done, and nobody may change an earlier cup. If you come past cup 8, you have won. If a cup may neither be empty nor full, you have lost. Try it first without the tree below.
+What is done stays done, and nobody may change an earlier cup. If you come past cup 8, you have won. If a cup may neither be empty nor full, you have lost. Try it first, and keep a hand over the tree below until then.
 
 Alice began with *empty, empty, full, empty, empty*. No rule was broken. But now cup 6 has to be empty by rule 3 and may not be empty by rule 2, and Alice had lost. The fault was in the second cup, and one sees it at the sixth.
 
@@ -66,9 +66,9 @@ Alice began with *empty, empty, full, empty, empty*. No rule was broken. But now
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Right rows of this length | 2 | 3 | 4 | 5 | 4 | 2 | 2 |
 
-Behind cup 7 it is easy, and one can go on for ever, for example with *empty, full, empty, full*. But suppose that the list of rules goes on without end. How does one choose at a fork without knowing all that comes? Ask this at each fork: *does this side have right rows of every length?* If both sides stopped at some length, then the branch before the fork would stop as well. So if there are right rows of every length at the beginning, then at least one side of each fork has them too. Go there. If both have them, take the empty cup. In this way one never gets stuck, and in the end there is a row without an end.
+Behind cup 7 it is easy, and one can go on for ever, for example with *empty, full, empty, full*. But suppose that the list of rules goes on without end. How does one choose at a fork without knowing all that comes? Ask this at each fork: *does this side have right rows of every length?* If both sides stopped at some length, then the branch before the fork would stop as well. So if there are right rows of every length at the beginning, then at least one side of each fork has them too. Go there. If both have them, take the empty cup. In this way one never gets stuck, and the row goes on without an end. In the picture, the orange branches are the ones that such a chooser may take.
 
-This is called **König's lemma**. It is the compactness of the palace of lamps, seen from below: if every finite length has a right row, then there is a right row for the whole corridor. And it costs nothing on Bernard's bill, because "take the empty cup" is a rule. It has one catch. Nobody tells you which side has right rows of every length. To know that, one would have to look infinitely far.
+This is called **König's lemma**. It is the compactness of the palace of lamps, seen from below: if every finite length has a right row, then there is a right row for the whole corridor. And it costs nothing on Bernard's bill, because "take the empty cup" is a rule. There are two catches. Nobody tells you which side has right rows of every length, for to know that one would have to look infinitely far. And at each fork there may be only finitely many ways. With infinitely many ways at the first fork, the first could stop after one step, the second after two, the third after three. Then there are rows of every length, and still each way stops.
 
 ## Puzzles
 
@@ -78,7 +78,7 @@ This is called **König's lemma**. It is the compactness of the palace of lamps,
 4. Behind each of infinitely many doors there is a parcel, and you want one thing out of each. For which parcels have you a rule? (a) Two gloves, a left one and a right one. (b) Two teaspoons that nobody can tell apart. (c) Three books of different thickness.
 5. A voice says yes to *does the lamp behind door 1 burn?* and no to *do the lamps behind doors 1 and 2 both burn?* What does it say to *is door 2 dark?*
 6. A careful guest walks through the palace of strings. At the time $t$ the guest is at the mark $\frac tn$ behind door $n$, so in the far rooms hardly anything moves. Is this a walk without a jump on the postman's plan? And on Oliver's plan? Try the district *behind door $n$ below $\frac1{n^2}$.*
-7. Infinitely many guests are to sit at two very long tables, and some pairs of guests do not speak to each other. For each finite group one can find an order in which no such pair sits at the same table. Can it be done for all guests at once? Can one ask in addition that only finitely many guests sit at the first table?
+7. Infinitely many guests are to sit at two very long tables, and some pairs of guests do not speak to each other. For each finite group one can find a seating in which no such pair shares a table. Can it be done for all guests at once? Can one ask in addition that only finitely many guests sit at the first table?
 8. Is there a new end of the milestones that is divisible by $2$, by $3$, by $4$, and by every other whole number from $1$ on? Is there a milestone $1,2,3,\dots$ like that?
 
 ::: {.answers}
@@ -87,7 +87,7 @@ This is called **König's lemma**. It is the compactness of the palace of lamps,
 1. (a), (b) and (d). In (a) there are finitely many compact rooms. In (b) there are finitely many doors, so the two plans are the same. In (d) one room is empty, so the whole palace is empty and needs no rug. In (c) the rooms are not compact, and then the palace is not compact either.
 2. Seven, because door 6 is the last one that is read. An example is $1000\dots$, for the postman does not look behind door 1.
 3. It has $2^3=8$ residents. Behind finitely many doors both plans allow the same, and each resident is an open set alone. So every set of residents is open, and there are $2^8=256$ of them on both plans.
-4. For (a), *the left one*, and for (c), *the thinnest*. For (b) nobody has a rule, and here one needs the axiom of choice.
+4. For (a), *the left one*, and for (c), *the thinnest*. For (b) nobody has a rule, and here one needs an axiom. The axiom of choice will do, and for pairs already the weaker ultrafilter lemma is enough.
 5. Yes. If it said no, it would say yes to *door 2 burns*, and then by rule 2 to *both burn*. But to that it has said no.
 6. On the postman's plan it is a walk without a jump, because there is none in any single room. On Oliver's plan it is torn. At the time $\frac1n$ the guest is at $\frac1n\cdot\frac1n=\frac1{n^2}$ behind door $n$, and this is not below $\frac1{n^2}$. So however short the time is, some door says no.
 7. Yes. The tables are two colours, and this is the theorem of de Bruijn and Erdős. The additional wish cannot always be met. If infinitely many pairs do not speak, and nobody is in two of these pairs, then one guest of each pair has to sit at the first table. The rule *only finitely many at the first table* does not look at finitely many guests, so the theorem does not speak about it.
@@ -100,21 +100,21 @@ The soup needed another quarter of an hour, and Alice wrote the chapter on the b
 
 | Tale | The question | What one writes down | What becomes of it | Take care |
 |---|---|---|---|---|
-| The address | Who is a neighbour? | Districts $\prod_iU_i$ that ask at finitely many doors | Compact rooms make a compact palace | If a district asks at all doors, it fails |
-| The voice | How does one find somebody whom nobody can see? | The answers for each door, $p_i(\mathcal U)\to x_i$ | Together $\mathcal U\to x$ | The voice need not stand at $x$ |
-| The socks | Is somebody at home if no room is empty? | A choice $x$ with $x_i\in X_i$ | It is an axiom, and Tychonoff's theorem gives it back | For Hausdorff rooms the ultrafilter lemma is enough |
-| The floor | Can one go from all finite parts to the whole? | Closed sets $C_F$, one for each finite part | They have a common point | Each rule asks at finitely many doors, and the rooms are compact |
-| The road | Where does a road without ends end? | $e(x)=(u(x))_u$, one shade for each painting | $\beta X$ is the closure of $e(X)$ | Shades stay between $0$ and $1$, and one needs enough paintings |
+| The address | Who is a neighbour? | Districts that ask at finitely many doors, $\prod_iU_i$ | Compact rooms make a compact palace | If a district asks at all doors, it fails |
+| The voice | How does one find somebody whom nobody can see? | The answers for each door, $p_i(\mathcal U)\to x_i$ | Together they are an address that the voice settles at, $\mathcal U\to x$ | The voice need not stand at $x$ |
+| The socks | Is somebody at home if no room is empty? | One thing out of each room, $x_i\in X_i$ | It is an axiom, and Tychonoff's theorem gives it back | For Hausdorff rooms the ultrafilter lemma is enough |
+| The floor | Can one go from all finite parts to the whole? | For each finite part, the closed set of all that are right there, $C_F$ | They have a common point | Each rule asks at finitely many doors, and the rooms are compact |
+| The road | Where does a road without ends end? | One shade for each painting, $e(x)=(u(x))_u$ | The thread and all that it comes near to, $\beta X=\overline{e(X)}$ | Shades stay between $0$ and $1$, and one needs enough paintings |
 
-Below the table she wrote what the five have in common. Give each question a door. Look at finitely many doors at a time. Then let compactness put the answers together.
+Below the table she wrote what the five have in common. Whoever looks for something infinite makes a door for each question about it. Suppose that for any finite number of doors there is an answer that fits. Then, if the rooms are compact, there is one that fits at all doors at once, and nobody has to walk the corridor for it.
 
 ::: {.verse}
 **The Kitchen**
 
-| One need not walk from door to door
-|     To find out who is in.
-| One asks at three, one asks at four,
-|     And lets the soup begin.
+| The corridor is far too long
+|     To knock at every door.
+| One knocks at three, and comes along
+|     To supper after four.
 |
 | If every room goes in the case
 |     And every few agree,
@@ -132,7 +132,7 @@ The old lady put on hers. In that case, she said, she could have stopped writing
 
 In the morning Bernard carried the palace down into the valley. The suitcase was no heavier than before. The old lady sat on the sledge with her slippers on, on the way to the sea, and waved until one could not see her any more.
 
-At the foot of the mountain lies a village, and in its only street Oliver stopped as if he had been nailed to the ground. In a shop window lay rulers. In all his time in Topolia nobody had been able to sell him one. There were short ones and long ones, round ones, one for the curve of an egg, and one in a glass case with no marks on it at all.
+At the foot of the mountain lies a village, and in its only street Oliver stopped so suddenly that Alice walked into him. In a shop window lay rulers. In all his time in Topolia nobody had been able to sell him one. There were short ones and long ones, round ones, one for the curve of an egg, and one in a glass case with no marks on it at all.
 
 ![Figure 5. The shop window at the foot of the mountain.](figs/05-en.svg)
 
