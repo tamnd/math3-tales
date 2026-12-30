@@ -9,7 +9,7 @@ The wheel stood in the window. It was a disc of brass, as smooth as a plate, and
 
 ## Turns can be put together
 
-Alice thought no more about the brass and only about the turns. A turn of 30 degrees and then one of 60 are together one turn, that of 90 degrees. There is a turn that does nothing, the one of 0 degrees. And each turn can be undone, by turning just as far the other way. A collection of things that you can put together in this manner is called a **group**, with one more condition: in a row of three, it does not matter which two you put together first.
+Alice thought no more about the brass and only about the turns. A turn of 30 degrees and then one of 60 are together one turn, that of 90 degrees. There is a turn that does nothing, the one of 0 degrees. And each turn can be undone, by turning just as far the other way. A collection of things that you can put together in this manner is called a **group**, with one more condition: in a row of three, it does not matter which two you put together first. With 10, 20 and 30 degrees you may do 30 and then 30, or 10 and then 50.
 
 Now look at the chalk dot. Each turn brings it to one place on the rim, and each place on the rim belongs to one turn. So the turns are a circle. They have neighbours, and they have open sets, the neighbourhoods in which each member has some room on all sides. The turns of 29 and 31 degrees are close to the turn of 30, and the turn of 359 degrees is close to the one that does nothing.
 
@@ -33,26 +33,25 @@ Put two numbers $x$ and $y$ together, that is, add them. If $x$ goes a little to
 | the line of numbers | $x+y$ | $-x$ | yes |
 | the numbers without 0 | $xy$ | $1/x$ | yes |
 | steps in the plane | the two steps in a row | the same step backwards | yes |
-| the invertible matrices | $AB$ | $A^{-1}$ | yes |
 | the line with pieces $[a,b)$ | $x+y$ | $-x$ | no, undoing fails |
 
-For this small price a topological group gives a great deal. Choose one member $g$ and put it before all the others: each $x$ goes to $gx$. This map is continuous, and so is the way back, which puts $g^{-1}$ before all others. So it is a homeomorphism of the whole group, and it brings the member that does nothing to the place of $g$. Whatever you can see near one point, you can see near each other point. The wheel has no first place. The road with the two inns can never be a topological group, whatever you do with it. The blue inn cannot be kept apart from the orange one, but milestone 1 can be kept apart from every other point. So there are two kinds of points on that road, and a group has only one.
+For this small price a topological group gives a great deal. Choose one member $g$ and let it follow all the others: each $x$ goes to $gx$. (Mathematicians write the last move first, so $gx$ is first $x$ and then $g$.) This map is continuous, and so is the way back, which lets $g^{-1}$ follow. So it is a homeomorphism of the whole group, and it brings the member that does nothing to the place of $g$. Whatever you can see near one point, you can see near each other point. The wheel has no first place. The road with the two inns can never be a topological group, whatever you do with it. The blue inn cannot be kept apart from the orange one, but milestone 1 can be kept apart from every other point. So there are two kinds of points on that road, and a group has only one.
 
 ## The tape round the wheel
 
 Oliver had a tape in his pocket with the numbers on it, a present from an uncle who measured things. It was long. For this tale we take it as endless on both sides. He laid it round the wheel, and the rim was just as long as the piece from 0 to 1. So 1 came to lie on 0, and then 2 did, and 3, and on the other side $-1$.
 
-Put a finger on 0.3. Under it, one on top of the other, lie 1.3 and 2.3 and $-0.7$ and all other numbers that are a whole number of steps away. The whole numbers are a group, and they move the tape: the number $n$ pushes each $t$ to $t+n$. All the places to which a point is brought in this way are called its **orbit**. For the orbit of a planet you may think of a path. Here it is a row of separate dots, and nobody travels from one to the next.
+Put a finger on 0.3. Under it, one on top of the other, lie 1.3 and 2.3 and $-0.7$ and all other numbers that are a whole number of steps away. The whole numbers are a group, written $\mathbb Z$, and they move the tape: the number $n$ pushes each $t$ to $t+n$. All the places to which a point is brought in this way are called its **orbit**. For the orbit of a planet you may think of a path. Here it is a row of separate dots, and nobody travels from one to the next.
 
 Now let each orbit be one point. That is a quotient, as with the glue. The new world is called the **orbit space**, and here it is written $\mathbb R/\mathbb Z$:
 
 $$\mathbb R/\mathbb Z\;\cong\;S^1$$
 
-The same circle was made some days ago from the string $[0,1]$ and a drop of glue. That circle had a seam, and half a pond on the seam was not open. On the tape there is no edge at all, and half a pond cannot happen. Colour any open piece $U$ of the tape. Which numbers lie on the same places of the rim? The piece $U$, and all its copies, pushed by 1, by 2, by $-1$ and so on. Each copy is open, for a push is a homeomorphism. All of them together are an open set, so the image of $U$ is open in the new world. With orbits it is always so, and for the same reason: the map to the orbit space is an open map.
+The same circle was made some days ago from the string $[0,1]$ and a drop of glue. That circle had a seam, and half a pond at the seam was open on the string but not on the circle. On the tape that cannot happen. Half a pond such as $[0,0.1)$ is not open on the tape either, since the tape goes on to the left of 0. Colour any open piece $U$ of the tape. Which numbers lie on the same places of the rim? The piece $U$, and all its copies, pushed by 1, by 2, by $-1$ and so on. Each copy is open, for a push is a homeomorphism. All of them together are an open set, so the image of $U$ is open in the new world. With orbits it is always so, and for the same reason: the map to the orbit space is an open map.
 
-![Figure 3. The orbit of 0.3 is one place on the rim. A blue piece of the tape and all its copies are one open arc.](figs/03-en.svg)
+![Figure 3. The orbit of 0.3 is one place on the rim. A blue piece of the tape and all its copies are one open arc. The numbers run round the rim against the clock, starting at the right.](figs/03-en.svg)
 
-The floor of the shop was laid with square tiles, all alike. The whole steps in two directions form a group as well. The cat walked across, and at each step Alice looked only at the place within the tile. When the cat left a tile on the right, it came in on the left of a tile that looked just the same. If all equal places are one point, the floor becomes a single tile whose opposite sides are glued: $\mathbb R^2/\mathbb Z^2$ is the torus.
+The floor of the shop was laid with square tiles, all alike. The whole steps in two directions form a group as well, written $\mathbb Z^2$. The cat walked across, and at each step Alice looked only at the place within the tile. When the cat left a tile on the right, it came in on the left of a tile that looked just the same. If all equal places are one point, the floor becomes a single tile whose opposite sides are glued: $\mathbb R^2/\mathbb Z^2$ is the torus.
 
 ![Figure 4. The orbit of a spot on an endless floor has one point in each tile. One tile with arrows is the whole orbit space.](figs/04-en.svg)
 
@@ -84,26 +83,26 @@ The clockmaker let each of the children repair one clock. Oliver chose a clock w
 |     And all without a chime.
 :::
 
-The hand reaches equally far on both sides of the pin. Without the tip you cannot tell the direction $z$ from the opposite direction $-z$. The group behind this is as small as can be. It has two members, "do nothing" and "half a turn", and we write them $1$ and $-1$. Each orbit has two points.
+The hand reaches equally far on both sides of the pin. Without the tip you cannot tell the direction $z$ from the opposite direction $-z$. The group behind this has only two members, "do nothing" and "half a turn", and we write them $1$ and $-1$. Each orbit has two points.
 
 | Hours that look alike | 12 and 6 | 1 and 7 | 2 and 8 | 3 and 9 | 4 and 10 | 5 and 11 |
 |---|---:|---:|---:|---:|---:|---:|
 | Angle of the hand | 0°, 180° | 30°, 210° | 60°, 240° | 90°, 270° | 120°, 300° | 150°, 330° |
 | Twice the angle | 0° | 60° | 120° | 180° | 240° | 300° |
 
-Half of the points are gone. Do we now have half a circle, with two ends? Look at the last line of the table. From 12 to 6 the hand passes through all the positions that we can tell apart. At 6 it has arrived where it started. Twice the angle goes once round, from 0° up to 360°, and no two orbits get the same number. So $S^1/\{\pm1\}$ is a whole circle again, and Oliver's clock goes round it twice as fast.
+Half of the points are gone. Do we now have half a circle, with two ends? Look at the last line of the table. The two ends of a hand are 180° apart, and twice that is a whole round, so twice the angle is the same for both. From 12 to 6 the hand passes through all the positions that we can tell apart. At 6 it has arrived where it started. Twice the angle goes once round, from 0° up to 360°, and no two orbits get the same number. So $S^1/\{\pm1\}$ is a whole circle again, and Oliver's clock goes round it twice as fast.
 
 ![Figure 5. Left, the clock without a tip at 2 and at 8. Right, the circle of all positions that can be told apart: six hours, once round.](figs/05-en.svg)
 
 ## The pot falls over
 
-Will a group always leave us a good world? While they were packing up, Möbius's pot of glue fell over on the tape. This was a thorough sort of glue. It joined any two numbers that differ by a fraction, and not only by a whole number. The fractions form a group too, written $\mathbb Q$. What does $\mathbb R/\mathbb Q$ look like?
+Will a group always leave us a good world? While they were packing up, Möbius's pot of glue fell over on the tape. This was a thorough sort of glue. It joined any two numbers that differ by a fraction, and not only by a whole number. The fractions form a group too, the **rational numbers** $\mathbb Q$. What does $\mathbb R/\mathbb Q$ look like?
 
 Take any small piece of the tape, for example the one from 0.50 to 0.51, and any number, for example $\sqrt2=1.41421\dots$ Push the number by the fraction $-0.91$, and it lands at $0.50421\dots$, inside the piece. Fractions lie so close that this works for each number and each piece. So each open piece, however short, has a member of each orbit in it. An open set of the new world is either empty or everything. There are endlessly many points, and nobody can be told from anybody else by a neighbourhood.
 
 ![Figure 6. Fractions lie everywhere, so each number can be pushed into the blue piece by a fraction. In the new world the piece is everything.](figs/06-en.svg)
 
-It is the old trouble with the hem. The fractions are not closed in the line: 1.4 and 1.41 and 1.414 are fractions, and they go to $\sqrt2$, which is not one. The whole numbers are closed. For a closed subgroup any two points of the new world can be kept apart by neighbourhoods. We state that here without the proof.
+It is the old trouble with the hem. The fractions are not closed in the line: 1.4 and 1.41 and 1.414 are fractions, and they go to $\sqrt2$, which is not one. The whole numbers are closed. When the numbers that push are a closed set of the line, any two points of the new world can be kept apart by neighbourhoods. We state that here without the proof.
 
 | World | What moves it | Orbit of a point | Orbit space |
 |---|---|---|---|
@@ -116,7 +115,7 @@ It is the old trouble with the hem. The fractions are not closed in the line: 1.
 
 ![Figure 7. From a turn of the wheel to the last question of the tailor.](figs/07-en.svg)
 
-So the turn does nothing to the wheel and moves each of its points. The wheel is what stays the same, and the turns are a world of their own. The clockmaker wiped the chalk off the rim, and the wheel hummed as it ran down:
+So the turn does nothing to the shape of the wheel, and it moves each point of the rim. And all the turns together are a circle again. The clockmaker wiped the chalk off the rim, and the wheel hummed as it ran down:
 
 ::: {.verse}
 **The Song of the Wheel**
@@ -124,10 +123,10 @@ So the turn does nothing to the wheel and moves each of its points. The wheel is
 | Turn me thirty, turn me more,
 | I am what I was before.
 | Every turn can be undone,
-| Two in order make just one.
+| Two together make but one.
 |
-| Lay a tape around my rim,
-| Long as evening, thin and trim:
+| Wind a tape around my side,
+| Endless long and one thumb wide:
 | Nought and one and two and three
 | Share a single place on me.
 |
@@ -153,7 +152,7 @@ On the way home Möbius counted the things in his bag. He would travel on tomorr
 
 How to read the signs: $gh$ is "both together", $e$ is the member that does nothing, and $g^{-1}$ undoes $g$. If the group is written with $+$, these are $g+h$, $0$ and $-g$. That $G$ acts on $X$ means that each $g$ moves the points of $X$ by a homeomorphism, $x$ to $g\cdot x$, that $e$ leaves all points where they are, and that $gh$ moves them as $h$ and then $g$ do. The big sign $\bigcup$ is the union of all copies $g\cdot U$.
 
-The tape is wound by $e(t)=(\cos2\pi t,\sin2\pi t)$. Two numbers land on the same place exactly when their difference is a whole number. The map is continuous, and it sends open pieces to open arcs, so it is a quotient map. The clock uses complex numbers of length 1. There $z\mapsto z^2$ doubles the angle, and it sends only $z$ and $-z$ to the same place.
+The tape is wound by $w(t)=(\cos2\pi t,\sin2\pi t)$. Two numbers land on the same place exactly when their difference is a whole number. The map is continuous, and it sends open pieces to open arcs, so it is a quotient map. For the clock we use the map that doubles the angle, $(\cos a,\sin a)\mapsto(\cos2a,\sin2a)$. It sends only a direction $z$ and its opposite $-z$ to the same place. If you know complex numbers, you can write it as $z\mapsto z^2$.
 
 A hand without a tip is a straight line through the centre. The space of all lines through the centre of a plane is called $\mathbb RP^1$, and we have found that it is a circle. The lines through the centre of our space make $\mathbb RP^2=S^2/\{\pm1\}$. That is the projective plane, which we know as a sheet with arrows.
 
@@ -181,6 +180,6 @@ A hand without a tip is a straight line through the centre. The space of all lin
 
 ## History notes
 
-**One notion, two names.** The words "topological group" were coined by David van Dantzig. They appear in a paper of 1930 in the journal Fundamenta Mathematicae. In a footnote he says that the notion is essentially the same as that of a "limesgruppe", a limit group, which Otto Schreier had introduced in 1925. Schreier worked in Hamburg. In his first year there he had a post but no salary, and he lived on the support of his parents. He died in 1929 at the age of 28. Of the two names, we use the later one. Under either name it is a group in which small errors stay small.
+**One notion, two names.** The words "topological group" were coined by David van Dantzig. They appear in a paper of 1930 in the journal Fundamenta Mathematicae. In a footnote he says that the notion is essentially the same as that of a "limesgruppe", a limit group, which Otto Schreier had introduced in 1925. Schreier worked in Hamburg. In his first year there he had a post but no salary, and he lived on the support of his parents. He died in 1929 at the age of 28. Of the two names, we use the later one.
 
 *Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", letter T, and "Otto Schreier", MacTutor History of Mathematics.*

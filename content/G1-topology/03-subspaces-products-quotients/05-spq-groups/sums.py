@@ -35,6 +35,7 @@ def bases(points, small):
 
 if __name__ == '__main__':
     assert TURN + NEXT == 90 and (90 + 270) % 360 == 0
+    assert (10 + 20, 30) == (30, 30) and (10, 20 + 30) == (10, 50)
     sums = [TURN + a / 10 + NEXT + b / 10 for a in range(-10, 11) for b in range(-10, 11)]
     assert min(sums) == 88 and max(sums) == 92 and 2 * ERROR == 2
     # half-open pieces [a, b): the sum of [x, x + d) and [y, y + d) lies in [x + y, x + y + 2d)

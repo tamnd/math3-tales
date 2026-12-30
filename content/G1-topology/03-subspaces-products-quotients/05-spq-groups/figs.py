@@ -23,12 +23,12 @@ TEXT = {
                 'A tape on which one third and the root of 2 are pushed into a short piece near 0.5, and the piece under a lens',
                 'Six steps: turns, small errors, orbits, rim and torus, spilled glue, and the question of the next page']),
     'vi': dict(
-        wheel='bánh xe đồng', all='đường tròn của mọi cái xoay', near='sát bên 30°', none='0°: không làm gì',
-        room='còn chỗ ở bên phải', wrong='bên phải số 0 không còn gì', piece='[0; 1) mở', turned='(−1; 0] không mở', undo='gỡ lại: x đến −x',
+        wheel='bánh xe đồng', all='đường tròn của mọi cái xoay', near='sát bên 30°', none='0°: để yên',
+        room='còn chỗ ở bên phải', wrong='bên phải số 0 không còn gì', piece='[0; 1) mở', turned='(−1; 0] không mở', undo='gỡ lại: x thành −x',
         tape='cuộn thước', marks=['−0,7', '0,3', '1,3', '2,3'], rim='vành bánh xe', one='cả bốn nằm ở đây', zero='0, 1, 2, 3',
         floor='sàn nhà vô tận', tile='một viên gạch', torus='mặt xuyến', step='một bước', clock='2 giờ hay 8 giờ?', hours='mọi vị trí, sáu giờ là một vòng', lunch='Cơm trưa?',
         close='mảnh xanh nhìn qua kính lúp', pushes=['1/3 + 0,17', '√2 − 0,91'], land=['0,5033...', '0,5042...'], ends=['0,50', '0,51'], plain=['0', '0,5', '1', '1,5'],
-        road=[('Những cái xoay', 'gộp và gỡ lại'), ('Sai một chút', 'thì chỉ lệch một chút'), ('Quỹ đạo', 'dưới một ngón tay'), ('Vành và xuyến', 'từ thước và sàn'),
+        road=[('Những cái xoay', 'gộp và gỡ lại'), ('Sai một chút', 'thì chỉ lệch một chút'), ('Quỹ đạo', 'dưới một ngón tay'), ('Vành và mặt xuyến', 'từ thước và sàn'),
               ('Lọ hồ đổ', 'chẳng còn mảnh nào'), ('Tiếp theo', 'cắt dọc chính giữa')],
         titles=['Bánh xe có chấm phấn đi từ đỉnh thêm 30 độ rồi thêm 60 độ, và đường tròn của mọi cái xoay với cung xanh quanh 30 độ',
                 'Mảnh từ 0 đến 1 còn chỗ ở bên phải số 0, và bên dưới là mảnh ấy lật ngược, bên phải số 0 không còn gì',
@@ -204,7 +204,7 @@ def draw(lang, t, num):
     for i in range(5):
         for j in range(4):
             if i < 4 and j < 3:
-                s.rect(left + i * q + 18, top + j * q + 18, q, q, SAND if (i + j) % 2 else '#fff', INK, 1.4, r=0)
+                s.rect(left + i * q + 18, top + j * q + 18, q, q, SAND, INK, 1.4, r=0)
     for i in range(5):
         s.line(left + 18 + i * q, top, left + 18 + i * q, top + 3 * q + 36, INK, 1.4)
     for j in range(4):
