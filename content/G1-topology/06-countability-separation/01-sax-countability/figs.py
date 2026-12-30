@@ -1,6 +1,8 @@
 """The eight pictures of G1 6.1: pages of a directory, the list of one house, the postman's walk, and the slots."""
+from itertools import pairwise
+
 import kit
-from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
 from sums import HOUSE, PAGE, V, fits, own
 
 LAMP = '#e8b923'
@@ -122,7 +124,7 @@ def walk(t, num):
     s.text(x + 178, y + 154, t['any'], size=14, at='start')
     s.line(x + 52, y + 94, x + 172, y + 148, GREY, 1.2)
     stops = [(x - 236, y + 38), (x + 142, y + 76), (x - 88, y + 30), (x + 34, y + 16)]
-    for a, b in zip(stops, stops[1:]):
+    for a, b in pairwise(stops):
         dx, dy = b[0] - a[0], b[1] - a[1]
         d = (dx * dx + dy * dy) ** .5
         s.arrow(a[0] + dx / d * 16, a[1] + dy / d * 16, b[0] - dx / d * 16, b[1] - dy / d * 16, GREY, 1.6, head=8)
@@ -148,7 +150,7 @@ def complaint(t, num):
             inside = ((a - 350) / 302) ** 4 + ((b - 158) / 112) ** 4 < .93
             if inside and all((a - p) ** 2 + (b - q) ** 2 > 21 ** 2 for p, q in stops) and not (house[0] - 52 < a < house[0] + 52 and house[1] - 34 < b < house[1] + 34):
                 s.dot(a, b, BLUE, 3)
-    for a, b in zip(stops, stops[1:]):
+    for a, b in pairwise(stops):
         dx, dy = b[0] - a[0], b[1] - a[1]
         d = (dx * dx + dy * dy) ** .5
         s.arrow(a[0] + dx / d * 17, a[1] + dy / d * 17, b[0] - dx / d * 17, b[1] - dy / d * 17, GREY, 1.6, head=8)
