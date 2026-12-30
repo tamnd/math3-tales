@@ -1,30 +1,73 @@
-"""The sums of T1 5.7: the visitors of the office, their mean, and the day of sixty."""
-from math import log
+"""The numbers of T1 5.7: the visitors of day 5040, the ratio and the difference of mean and logarithm, Euler's constant, the fence, the orchard."""
+from math import e, factorial, gcd, isqrt, log, pi, sqrt
+
+GAMMA = 0.5772156649015329
+DAYS = range(5035, 5043)
 
 
-def divs(n): return [d for d in range(1, n+1) if n % d == 0]
+def sieve(limit):
+    """Visitor k comes on each k-th day; the list says how many come on each day."""
+    visitors = [0] * (limit + 1)
+    for k in range(1, limit + 1):
+        for day in range(k, limit + 1, k):
+            visitors[day] += 1
+    return visitors
 
 
-cups, total = [0], [0]
-for n in range(1, 5050):
-    cups.append(sum(1+(d*d < n) for d in range(1, int(n**.5)+1) if n % d == 0)); total.append(total[-1]+cups[-1])
-# the diary of the tea girl and the means of Oliver
-assert (total[10], total[100], total[1000], total[5038], total[5039], total[5040]) == (27, 482, 7069, 43714, 43716, 43776)
-assert [round(total[n]/n, 2) for n in (10, 100, 1000, 5038, 5039, 5040)] == [2.7, 4.82, 7.07, 8.68, 8.68, 8.69] and round(43716/5039, 1) == 8.7
-# the week, and who stood there on which day
-assert [cups[n] for n in range(5034, 5041)] == [8, 8, 6, 8, 8, 2, 60] and divs(5039) == [1, 5039]
-assert divs(5037)[:3] == [1, 3, 23] and [n for n in range(5030, 5041) if n % 4 == 0] == [5032, 5036, 5040]
-assert [n for n in range(5030, 5041) if n % 5 == 0] == [5030, 5035, 5040]
-assert all(5040 % d == 0 for d in range(1, 11)) and [d for d in range(1, 15) if 5040 % d] == [11, 13]
-assert 5040 % 360 == 0 and 14*360 == 5040 and 5035 % 360 and 5036 % 360
-assert 5040 == 2**4*3**2*5*7 and 5*3*2*2 == 60 == len(divs(5040)) and max(cups[1:5040]) == 48 and cups[2520] == 48
-assert 5040-4680 == 360 == 5040-13*360 and 2*5039 == 10078
-# the long run
-for n, v in ((10, .397), (100, .215), (1000, .161), (5040, .161)): assert abs(total[n]/n-log(n)-v) < .0006
-assert abs(2*0.57721566-1-0.1544) < .0001 and 8.52 < log(5040) < 8.53
-# the sheet of the kitchen: a month of 30 days
-assert total[30] == 111 and 111/30 == 3.7 and [n for n in range(1, 31) if cups[n] == 8] == [24, 30] and sum(1 for n in range(1, 31) if cups[n] in (3, 4)) == 12
-# puzzles
-assert divs(5041) == [1, 71, 5041] and total[5041] == 43779 and 0.0101 < total[5040]/5040-total[5039]/5039 < 0.0103
-assert min(n for n in range(1, 5041) if all(n % d == 0 for d in range(1, 11))) == 2520
-print('T1 5.7 ok')
+def folded(x):
+    s = isqrt(x)
+    return 2 * sum(x // d for d in range(1, s + 1)) - s * s
+
+
+def harmonic(x):
+    return sum(1 / n for n in range(1, x + 1))
+
+
+def phis(limit):
+    out = list(range(limit + 1))
+    for p in range(2, limit + 1):
+        if out[p] == p:
+            for n in range(p, limit + 1, p):
+                out[n] -= out[n] // p
+    return out
+
+
+def fence(limit):
+    """The error of the smooth formula x log x + (2 gamma - 1) x at each whole number x."""
+    out, run = [0.0], 0
+    for x in range(1, limit + 1):
+        run += VISITORS[x]
+        out.append(run - x * log(x) - (2 * GAMMA - 1) * x)
+    return out
+
+
+VISITORS = sieve(100000)
+UP_TO = VISITORS[1:5041]
+RATIOS = {x: folded(x) / x for x in (10, 100, 1000, 10000, 1000000, 10 ** 9)}
+
+if __name__ == '__main__':
+    assert [VISITORS[d] for d in DAYS] == [8, 6, 8, 8, 2, 60, 3, 4] and 71 * 71 == 5041 and 5040 == factorial(7) and max(UP_TO) == 60
+    assert round(sum(UP_TO[:5038]) / 5038, 1) == 8.7 == round(sum(UP_TO) / 5040, 1) and round(log(5040), 1) == 8.5 and folded(5040) == sum(UP_TO)
+    assert sum(v > 25 for v in UP_TO) == 142
+    assert sum(v < sum(UP_TO) / 5040 for v in UP_TO) == 3518 and round(3518 / 50.4) == 70
+    assert [round(m / log(x), 3) for x, m in RATIOS.items()] == [1.173, 1.047, 1.023, 1.017, 1.011, 1.007]
+    assert [round(m - log(x), 4) for x, m in RATIOS.items()] == [.3974, .2148, .1612, .1565, .1545, .1544] and round(2 * GAMMA - 1, 4) == .1544
+    assert [round(m, 2) for m in RATIOS.values()] == [2.7, 4.82, 7.07, 9.37, 13.97, 20.88]
+    assert len(str(int(e ** 100))) == 44 and 5000000 < e ** ((2 * GAMMA - 1) * 100) < 5100000
+    assert all(abs(folded(x) / x / log(x) - 1) <= 1 / log(x) for x in range(2, 3000))
+    gaps = [harmonic(x) - log(x) for x in (1, 10, 100, 1000)]
+    assert [round(g, 3) for g in gaps] == [1, .626, .582, .578] and round(GAMMA, 3) == .577 and round(1 - GAMMA, 3) == .423
+    assert all(GAMMA < harmonic(x) - log(x) < GAMMA + 1 / x for x in range(1, 2000)) and round(GAMMA - (1 - GAMMA), 3) == .154
+    assert round(harmonic(100) - RATIOS[100], 3) == .367 and round(harmonic(1000) - RATIOS[1000], 3) == .416
+    assert max(abs(f) / sqrt(x) for x, f in enumerate(fence(100000)) if x) < 1
+    phi = phis(10000)
+    assert [2 * sum(phi[1:n + 1]) - 1 for n in (10, 100, 1000, 10000)] == [63, 6087, 608383, 60794971] and round(6 / pi ** 2, 4) == .6079
+    assert sum(gcd(a, b) == 1 for a in range(1, 101) for b in range(1, 101)) == 6087 and round(3 / pi ** 2, 3) == .304
+    product, rows = 1, []
+    for p in (2, 3, 5, 7, 11, 13):
+        product *= 1 - 1 / p ** 2
+        rows.append(round(product, 4))
+    assert rows == [.75, .6667, .64, .6269, .6218, .6181] and round(1 / GAMMA, 2) == 1.73
+    assert [VISITORS[n] for n in (24, 120, 720)] == [8, 16, 30] and all(VISITORS[factorial(k)] >= k for k in range(1, 9))
+    left = [(a, b) for a in range(1, 7) for b in range(1, 7) if (a % 2 or b % 2) and (a % 3 or b % 3)]
+    assert len(left) == 24 == 36 - 9 - 4 + 1 and all(5040 % k == 0 for k in range(1, 11))

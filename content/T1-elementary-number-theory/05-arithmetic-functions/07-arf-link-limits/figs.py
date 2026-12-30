@@ -1,149 +1,153 @@
-"""Pictures of T1 5.7: the quiet Friday and the visitors of the last days."""
-from math import cos, radians, sin
+"""The six pictures of T1 5.7: eight days of tea, how often which number of visitors came, Euler's constant in one square, the fence, the orchard, the road."""
+from math import gcd, sqrt
 
-from kit import BLUE, GOLD, GREEN, INK, PAPER, RED, SKIN, SOFT, WOOD, cat, line, person, save, text
+import kit
+from sheet import BLUE, GREY, INK, ORANGE, PALE, Sheet, both
+from sums import DAYS, UP_TO, VISITORS, fence
 
-HILL, HILL2, WALL, STONE = '#7f9a76', '#8fa888', '#efe6d2', '#d9d2c3'
-
-
-def folk(x, y, h, coat, hair, s=1.0, look=1, arm=-60, style='', legs='#3b3a36'):
-    """A person of the office from the side of the reader; style: bun, bald, cap, plait, short; bust cuts the legs off."""
-    a, sh = radians(arm), -h+36
-    ax, ay, hy = 7+40*cos(a), sh+8-40*sin(a), -h+17
-    g = f'<g transform="translate({x} {y}) scale({s*look} {s})">'
-    if 'bust' not in style: g += f'<path d="M-6 -24 V-3 H1 M7 -24 V-3 H14" fill="none" stroke="{legs}" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>'
-    if 'skirt' in style: g += f'<path d="M-10 {sh+2} H10 L20 -12 H-19 Z" fill="{coat}" stroke="{coat}" stroke-width="5" stroke-linejoin="round"/>'
-    else: g += f'<path d="M-11 {sh} H11 L15 -20 H-15 Z" fill="{coat}" stroke="{coat}" stroke-width="6" stroke-linejoin="round"/>'
-    g += f'<path d="M-2 {sh-2} L4 {sh+12} L10 {sh-2} Z" fill="{PAPER}"/>'
-    g += f'<line x1="7" y1="{sh+8}" x2="{ax:.1f}" y2="{ay:.1f}" stroke="{PAPER}" stroke-width="11" stroke-linecap="round"/><line x1="7" y1="{sh+8}" x2="{ax:.1f}" y2="{ay:.1f}" stroke="{coat}" stroke-width="8" stroke-linecap="round"/><circle cx="{ax:.1f}" cy="{ay:.1f}" r="4.6" fill="{SKIN}"/>'
-    if 'bun' in style: g += f'<circle cx="-13" cy="{hy-13}" r="8" fill="{hair}"/>'
-    if 'plait' in style: g += f'<path d="M-12 {hy} q-9 16 -5 32" fill="none" stroke="{hair}" stroke-width="7" stroke-linecap="round"/>'
-    g += f'<circle cx="0" cy="{hy}" r="15.5" fill="{SKIN}"/>'
-    if 'bald' in style: g += f'<path d="M-15.5 {hy+6} C-22 {hy} -20 {hy-10} -13 {hy-10} C-12 {hy-3} -11 {hy+2} -15.5 {hy+6} Z" fill="{hair}"/>'
-    else: g += f'<path d="M-16 {hy+5} C-20 {hy-19} 12 {hy-25} 15.5 {hy-5} C6 {hy-6} -5 {hy-8} -16 {hy+5} Z" fill="{hair}"/>'
-    if 'pencil' in style: g += f'<path d="M-14 {hy-9} L10 {hy-3}" stroke="{GOLD}" stroke-width="3.4" stroke-linecap="round"/><path d="M10 {hy-3} l4 1" stroke="{INK}" stroke-width="2.4" stroke-linecap="round"/>'
-    if 'beard' in style: g += f'<path d="M7 {hy+4} C2 {hy+3} -2 {hy+7} -4 {hy+12} C2 {hy+12} 6 {hy+9} 8 {hy+7} C11 {hy+9} 16 {hy+12} 19 {hy+11} C17 {hy+6} 13 {hy+3} 7 {hy+4} Z" fill="{hair}"/>'
-    eye = f'<path d="M1 {hy-1} h5 M9 {hy-1} h5" stroke="{INK}" stroke-width="1.6" stroke-linecap="round"/>' if 'sleep' in style else f'<circle cx="4" cy="{hy-1}" r="1.7" fill="{INK}"/><circle cx="11" cy="{hy-1}" r="1.7" fill="{INK}"/>'
-    if 'glass' in style: eye += f'<g fill="none" stroke="{INK}" stroke-width="1.2"><circle cx="3.4" cy="{hy-1}" r="4"/><circle cx="11.6" cy="{hy-1}" r="4"/></g>'
-    return g+eye+f'<path d="M4 {hy+7} q4 3 7 0" fill="none" stroke="{INK}" stroke-width="1.4" stroke-linecap="round"/></g>'
+GREEN = '#2f8462'
+PURPLE = '#7b3fa0'
+TEXT = {
+    'en': dict(
+        day='day', mean='average so far: 8.7', guests='visitors on one day', days='days', left='3518 days: fewer than the average', error='error', x='day x', plus='+√x', minus='−√x',
+        steps='steps and curve', square='all in one square', gamma='together 0.577…', col='column a', row='row b', seen='can be seen', hidden='hidden',
+        road=[('Nine cups', 'two visitors, then sixty'), ('Average order', 'a sentence about many'), ('The limit', 'any tolerance, some day'), ("Euler's constant", 'fins in one square'), ('The fence', 'an error like √x'), ('The orchard', '6/π², about 61 per cent')],
+        titles=['Bars for the visitors on the days 5035 to 5042, with the average', 'Bars that show on how many of the first 5040 days there were 1, 2, 3 and more visitors', 'The pieces between the steps and the curve, and the same pieces in one square',
+                'The error of the formula up to day 1000 between two curves', 'An orchard of ten by ten trees seen from the corner', 'The steps of the tale']),
+    'vi': dict(
+        day='ngày', mean='trung bình đến lúc ấy: 8,7', guests='số khách trong một ngày', days='số ngày', left='3518 ngày: dưới trung bình', error='sai số', x='ngày x', plus='+√x', minus='−√x',
+        steps='bậc thang và đường cong', square='tất cả trong một hình vuông', gamma='cộng lại 0,577…', col='cột a', row='hàng b', seen='nhìn thấy', hidden='bị che',
+        road=[('Chín cái chén', 'hai khách, rồi sáu mươi'), ('Cấp trung bình', 'câu nói về nhiều ngày'), ('Giới hạn', 'mức nào cũng có ngày đáp'), ('Hằng số Euler', 'vây cá trong hình vuông'), ('Hàng rào', 'sai số cỡ √x'), ('Vườn cây', '6/π², khoảng 61 phần trăm')],
+        titles=['Các cột ghi số khách từ ngày 5035 đến ngày 5042, cùng số trung bình', 'Các cột cho biết trong 5040 ngày đầu có bao nhiêu ngày với 1, 2, 3 và nhiều khách hơn', 'Các mẩu giữa bậc thang và đường cong, rồi vẫn các mẩu ấy trong một hình vuông',
+                'Sai số của công thức đến ngày 1000 nằm giữa hai đường cong', 'Vườn cây mười nhân mười nhìn từ góc vườn', 'Các chặng của câu chuyện']),
+}
 
 
-def old360(x, y, s=1.0, look=1, arm=20):
-    """The visitor 360: small and round, white whiskers, a red waistcoat with two rows of buttons."""
-    g = folk(x, y, 118, '#6d5a43', '#efece4', s, look, arm, 'bald beard')
-    b = f'<path d="M-9 -84 L10 -84 L16 -22 L-9 -22 Z" fill="#a33a35" stroke="{INK}" stroke-width="1.2"/>'
-    b += ''.join(f'<circle cx="{x0+i*k:.1f}" cy="{-79+i*4.8:.1f}" r="1.9" fill="{GOLD}"/>' for x0, k in ((-3, -.1), (7, .4)) for i in range(12))
-    return g+f'<g transform="translate({x} {y}) scale({s*look} {s})">{b}</g>'
+def cup(s, x, y, full):
+    s.path(f'M{x - 11} {y}h22c0 12 -5 16 -11 16s-11 -4 -11 -16z', PURPLE if full else '#fff', INK, 1.4)
+    s.path(f'M{x + 10} {y + 3}q8 0 5 6t-8 3', stroke=INK, width=1.4)
 
 
-def registrar(x, y, s=1.0, look=1, arm=-60):
-    """The registrar: a grey dress, a grey bun, pencils behind the ears and slippers of felt."""
-    return folk(x, y, 134, '#5d6b78', '#a9a39a', s, look, arm, 'skirt bun pencil', '#9a958a')
+def tea(t, num):
+    s = Sheet(700, 346)
+    y0, h, w = 300, 4.3, 68
+    s.line(60, y0, 660, y0, INK, 1.5)
+    for i, d in enumerate(DAYS):
+        x = 100 + w * i
+        colour = ORANGE if d in (5039, 5040) else '#cbb8dc'
+        s.rect(x - 20, y0 - VISITORS[d] * h, 40, VISITORS[d] * h, colour, INK, 1)
+        s.text(x, y0 - max(VISITORS[d], 8.7) * h - 8, VISITORS[d], bold=True)
+        s.text(x, y0 + 20, d, GREY, size=14)
+    s.text(360, y0 + 42, t['day'], size=15, bold=True)
+    y = y0 - 8.7 * h
+    s.line(60, y, 660, y, INK, 2, '7 5')
+    s.text(64, y - 34, t['mean'], at='start', size=15, bold=True)
+    for i in range(9):
+        cup(s, 84 + 32 * i, 60, i < 2)
+    return s
 
 
-def tag(x, y, n, s=1.0, size=20):
-    """A tin tag with a number and a hole."""
-    n = str(n); w = (len(n)*11+18)*size/20
-    g = f'<rect x="{x-w*s/2:.1f}" y="{y-15*s:.1f}" width="{w*s:.1f}" height="{30*s:.1f}" rx="{6*s:.1f}" fill="#e3e0d8" stroke="{INK}" stroke-width="{1.6*s:.1f}"/>'
-    return g+text(x, y+size*.35*s, n, size*s, INK, 'middle', 'font-weight="700"')
+def often(t, num):
+    s = Sheet(700, 316)
+    x0, y0, w, h = 70, 252, 22, .145
+    for k in range(0, 1401, 200):
+        s.line(x0, y0 - k * h, x0 + 27 * w, y0 - k * h, '#e6e1d5', 1)
+        s.text(x0 - 8, y0 - k * h + 5, k, GREY, 'end', 14)
+    for v in range(1, 27):
+        n = UP_TO.count(v) if v < 26 else sum(u > 25 for u in UP_TO)
+        if n:
+            s.rect(x0 + (v - .85) * w, y0 - n * h, .7 * w + 4, n * h, BLUE if v < 8.7 else ORANGE)
+        s.text(x0 + (v - .5) * w + (5 if v == 26 else 0), y0 + 18, v if v < 26 else '26+', GREY, size=14)
+    x = x0 + 8.2 * w
+    s.line(x, y0, x, 20, INK, 2, '7 5')
+    s.text(x + 10, 34, num(8.7), at='start', bold=True)
+    s.text(x + 60, 34, t['left'], '#1f4f8f', 'start', 15, True)
+    s.text(x0 + 13 * w, y0 + 44, t['guests'], size=15, bold=True)
+    s.text(16, 24, t['days'], size=15, bold=True, at='start')
+    return s
 
 
-def shutter(x, y, w=80, h=110):
-    """A closed pair of shutters; (x, y) is the middle of the sill."""
-    g = f'<rect x="{x-w/2-5}" y="{y-h-5}" width="{w+10}" height="{h+8}" fill="{STONE}" stroke="{INK}" stroke-width="1.2"/>'
-    for a in (x-w/2, x+1): g += f'<rect x="{a}" y="{y-h}" width="{w/2-1}" height="{h}" fill="#55705f" stroke="{INK}" stroke-width="1.4"/>'+''.join(line(a+5, y-h+10+i*10, a+w/2-6, y-h+10+i*10, '#3f5548', 2.2) for i in range(int((h-10)//10)))
-    return g
+def fin(s, x, y0, w, h, n, colour):
+    """The piece between the step of height 1/n and the curve, from n to n + 1, with its left end at x."""
+    points = [(x + w * i / 16, y0 - h / (n + i / 16)) for i in range(17)]
+    s.poly([(x, y0 - h / n), (x + w, y0 - h / n), *reversed(points)], colour, INK, .9, opacity=.75)
 
 
-def table(x, y, w, h=34):
-    """A table from the side; (x, y) is the middle of its top."""
-    return f'<path d="M{x-w/2+14} {y+6} V{y+h} M{x+w/2-14} {y+6} V{y+h}" stroke="#8a6a45" stroke-width="7"/><rect x="{x-w/2}" y="{y}" width="{w}" height="9" rx="2" fill="{WOOD}" stroke="{INK}" stroke-width="1.2"/>'
+def fins(t, num):
+    s = Sheet(700, 290)
+    colours = (BLUE, ORANGE, GREEN, PURPLE, '#6b6b6b', BLUE, ORANGE, GREEN, PURPLE, '#6b6b6b')
+    x0, y0, w, h = 24, 236, 52, 196
+    s.line(x0, y0, x0 + 7.3 * w, y0, INK, 1.5)
+    for n in range(1, 7):
+        x = x0 + n * w
+        s.rect(x, y0 - h / n, w, h / n, PALE, GREY, .8)
+        fin(s, x, y0, w, h, n, colours[n - 1])
+        s.text(x, y0 + 19, n, GREY, size=14)
+    s.curve([(x0 + k / 20 * w, y0 - h * 20 / k) for k in range(19, 147)], INK, 2.6)
+    s.text(x0 + 4 * w, y0 + 46, t['steps'], bold=True, size=15)
+    s.rect(474, y0 - h, h, h, '#fff', INK, 2)
+    for n in range(1, 11):
+        fin(s, 474, y0, h, h, n, colours[n - 1])
+    s.arrow(400, 120, 452, 120, GREY, 3)
+    s.text(474 + h / 2, y0 + 24, t['square'], bold=True, size=15)
+    s.text(474 + h / 2, y0 + 46, t['gamma'], size=15)
+    return s
 
 
-def book(x, y, w, h, c, s=''):
-    """A closed book that stands, with a sign on its back."""
-    return f'<rect x="{x}" y="{y-h}" width="{w}" height="{h}" rx="2" fill="{c}" stroke="{INK}" stroke-width="1.3"/>'+line(x+3, y-h+8, x+w-3, y-h+8, GOLD, 2)+line(x+3, y-8, x+w-3, y-8, GOLD, 2)+(text(x+w/2, y-h/2+6, s, 17, PAPER, 'middle', 'font-weight="700"') if s else '')
+def rails(t, num):
+    s = Sheet(700, 310)
+    x0, y0, w, h = 60, 150, .6, 3.6
+    for v in (-30, -20, -10, 0, 10, 20, 30):
+        s.line(x0, y0 - v * h, x0 + 600, y0 - v * h, '#e6e1d5' if v else GREY, 1)
+        s.text(x0 - 8, y0 - v * h + 5, str(v).replace('-', '−'), GREY, 'end', 14)
+    s.curve([(round(x0 + x * w, 1), round(y0 - f * h, 1)) for x, f in enumerate(ERROR) if x], BLUE, 1)
+    for sign in (1, -1):
+        s.curve([(x0 + x * w, y0 - sign * sqrt(x) * h) for x in (*range(0, 20), *range(20, 1001, 20))], ORANGE, 3)
+    for x in range(0, 1001, 200):
+        s.text(x0 + x * w, y0 + 32 * h + 20, x or 1, GREY, size=14)
+    s.text(x0 + 300, 304, t['x'], size=15, bold=True)
+    s.text(x0 + 240, y0 - 23.6 * h, t['plus'], '#a85a00', size=16, bold=True)
+    s.text(x0 + 240, y0 + 26.6 * h, t['minus'], '#a85a00', size=16, bold=True)
+    s.text(16, 22, t['error'], size=15, bold=True, at='start')
+    return s
 
 
-def tau(n): return sum(1 for d in range(1, n+1) if n % d == 0)
+def tree(s, x, y, seen):
+    s.line(x, y, x, y + 9, '#7a4a2b' if seen else '#bdbdbd', 3)
+    s.dot(x, y - 3, GREEN if seen else '#cfcfcf', 9 if seen else 6.5)
 
 
-def cup(x, y, s=1.0, c=PAPER):
-    return f'<g transform="translate({x} {y}) scale({s})"><path d="M-11 -14 H11 Q11 0 4 0 H-4 Q-11 0 -11 -14 Z" fill="{c}" stroke="{INK}" stroke-width="1.5"/><path d="M11 -12 q8 1 5 6 q-2 4 -7 2" fill="none" stroke="{INK}" stroke-width="1.8"/><path d="M-14 1.5 H14" stroke="{INK}" stroke-width="2.4" stroke-linecap="round"/></g>'
+def orchard(t, num):
+    s = Sheet(700, 388)
+    x0, y0, a = 150, 340, 32
+    s.line(x0, y0, x0 + 10.2 * a, y0 - 6.8 * a, ORANGE, 2.5)
+    s.line(x0, y0, x0 + 10.4 * a, y0, GREY, 1.2)
+    s.line(x0, y0, x0, y0 - 10.4 * a, GREY, 1.2)
+    for a1 in range(1, 11):
+        s.text(x0 + a1 * a, y0 + 20, a1, GREY, size=14)
+        s.text(x0 - 12, y0 - a1 * a + 5, a1, GREY, 'end', 14)
+        for b in range(1, 11):
+            tree(s, x0 + a1 * a, y0 - b * a, gcd(a1, b) == 1)
+    s.add(kit.person('alice', x0 - 62, y0 + 34, .62, 1, 40))
+    s.text(x0 + 5.5 * a, y0 + 38, t['col'], bold=True, size=15)
+    s.text(x0 - 36, y0 - 5.5 * a, t['row'], bold=True, size=15, at='end')
+    tree(s, 540, 130, True)
+    s.text(560, 133, f"{t['seen']}: 63", at='start', size=15)
+    tree(s, 540, 172, False)
+    s.text(560, 175, f"{t['hidden']}: 37", at='start', size=15)
+    return s
 
 
-def quiet():
-    b = [f'<rect width="760" height="420" fill="{WALL}"/><rect y="350" width="760" height="70" fill="{STONE}"/>']
-    b.append(f'<rect x="24" y="24" width="172" height="58" rx="6" fill="{PAPER}" stroke="{WOOD}" stroke-width="6"/>'+text(110, 64, 5039, 32, INK, 'middle', 'font-weight="700"'))
-    b.append(shutter(640, 150, 100, 118)+shutter(500, 150, 100, 118))
-    who = [('#7b5a46', '#3b2f28', 'bust short', 1), ('#4d6b66', '#a8492e', 'bust bun', 1), ('#7a4a72', '#d9b25a', 'bust bun glass', 1), ('#55753a', '#26211f', 'bust bun', -1), ('#4a5a7a', '#8a5a2b', 'bust glass', -1), ('#7a6a5a', '#8d8a86', 'bust bald', -1)]
-    for i, (c, h, st, lk) in enumerate(who): b.append(folk(150+i*62, 316, 122, c, h, 1.16, lk, -34, st))
-    b.append(f'<rect x="104" y="276" width="400" height="86" fill="#c9a877" stroke="{INK}" stroke-width="1.4"/>'+table(304, 270, 424, 92))
-    for i in range(6): b.append(f'<path d="M{126+i*66} 268 l8 -13 h34 l-6 13 Z" fill="{PAPER}" stroke="{INK}" stroke-width="1.3"/>')
-    b.append(f'<path d="M296 266 V244 Q296 238 303 237 V227 H319 V237 Q326 238 326 244 V266 Z" fill="#27344f" stroke="{INK}" stroke-width="1.8"/>')
-    b.append(old360(58, 404, 1.2, 1, 10))
-    b.append(folk(580, 402, 168, '#6b6f57', '#4a3a2c', 1.12, -1, 22, 'short')+tag(586, 300, 5039, .72)+cup(530, 280, 1.2))
-    b.append(folk(690, 404, 78, '#5d8a8a', '#8a5a2b', 1.5, -1, 20, 'skirt plait')+cup(630, 340, 1.2)+tag(690, 372, 1, .7))
-    save('1-quiet.svg', 760, 420, b, 'Under a board with 5039 six clerks sit at one long table and write. An old man with many buttons sits by. A tall man with the tag 5039 and the tea girl with the tag 1 each hold a cup.')
+def road(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road'])
+    return s
 
 
-def circles():
-    x0, u, y0, v = 92, 58, 74, 30
-    b = [f'<rect width="760" height="420" fill="{WALL}"/><rect x="{x0+10*u-27}" y="16" width="54" height="{44+10*v}" rx="9" fill="#ffe9ae" stroke="{GOLD}" stroke-width="3"/>']
-    cols = (BLUE, RED, GREEN, '#8a5a2b', '#7a4a72', '#c8992b', '#4d6b66', '#a8492e', '#4a5a7a', '#55753a')
-    for j, n in enumerate(range(5030, 5041)): b.append(text(x0+j*u, 46, n, 19, INK, 'middle', 'font-weight="700"'))
-    for d in range(1, 11):
-        y = y0+(d-1)*v+8; c = cols[d-1]; on = [j for j in range(11) if (5030+j) % d == 0]
-        b.append(text(40, y+6, d, 20, c, 'middle', 'font-weight="700"')+line(x0-26, y, x0+10*u+14, y, SOFT, 1))
-        for p, q in zip([on[0]-d, *on[:-1]], on, strict=True):
-            a = max(p, -.45); b.append(f'<path d="M{x0+a*u:.0f} {y if a == p else y-9} Q{x0+(a+q)/2*u:.0f} {y-(20 if a == p else 14)} {x0+q*u} {y}" fill="none" stroke="{c}" stroke-width="1.8"/>')
-        b.append(''.join(f'<circle cx="{x0+j*u}" cy="{y}" r="8" fill="{c}" stroke="{INK}" stroke-width="1.2"/>' for j in on))
-    b.append(text(x0+10*u, 406, 60, 30, INK, 'middle', 'font-weight="700"'))
-    save('2-circles.svg', 760, 420, b, 'A row for each visitor from 1 to 10 and a column for each day from 5030 to 5040. Each visitor has a dot on each of the days that belong to him. The last column is full.')
+def draw(lang, t, num):
+    for n, (picture, title) in enumerate(zip((tea, often, fins, rails, orchard, road), t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
 
 
-def bars(b, x0, y0, w, k, ns, guess=False):
-    """A bar for each day; k pixels for one visitor."""
-    for i, n in enumerate(ns):
-        t = tau(n); x = x0+i*w
-        if guess and i == len(ns)-1: b.append(f'<rect x="{x+1}" y="{y0-t*k}" width="{w-3}" height="{t*k}" fill="#fff3cf" stroke="{RED}" stroke-width="2.2" stroke-dasharray="6 5"/>')
-        else: b.append(f'<rect x="{x+1}" y="{y0-t*k}" width="{w-3}" height="{t*k}" fill="{"#9db9d9" if t > 2 else RED}" stroke="{INK}" stroke-width="1"/>')
-    b.append(line(x0-6, y0, x0+len(ns)*w+6, y0, INK, 2))
-
-
-def longline():
-    ns = list(range(5011, 5041)); x0, y0, w, k = 62, 376, 22, 5.2; b = [f'<rect width="760" height="420" fill="{WALL}"/>']
-    for h in (10, 20, 30, 40, 50, 60): b.append(line(x0-6, y0-h*k, x0+30*w+6, y0-h*k, '#d5cbb6', 1)+text(x0-12, y0-h*k+5, h, 15, INK, 'end'))
-    bars(b, x0, y0, w, k, ns, True)
-    b.append(line(x0-6, y0-8.68*k, x0+30*w+6, y0-8.68*k, GOLD, 5)+text(x0+30*w+8, y0-8.68*k+6, '8.7', 18, '#8a6412', 'start', 'font-weight="700"'))
-    b.append(text(x0+29.5*w, y0-60*k-10, 60, 24, RED, 'middle', 'font-weight="700"'))
-    for n in (5011, 5016, 5022, 5030, 5040): b.append(text(x0+(n-5011+.5)*w, y0+24, n, 15, INK, 'middle'))
-    save('3-line.svg', 760, 420, b, 'Bars for the visitors on the days 5011 to 5040. Most are lower than ten, a few reach 20 or 32, the primes have only 2. A golden line at 8.7 runs through. The last bar is dashed and reaches 60.')
-
-
-def gap():
-    b = ['<rect width="760" height="420" fill="#d8ccb2"/><rect y="352" width="760" height="68" fill="#bfb49c"/>']
-    b.append(f'<rect x="26" y="40" width="250" height="150" fill="#fff6dd" stroke="{WOOD}" stroke-width="8"/><path d="M30 176 H272" stroke="#6d5a43" stroke-width="10"/>')
-    b.append(''.join(f'<rect x="{x}" y="{171-h}" width="{w}" height="{h}" rx="2" fill="{c}" stroke="{INK}" stroke-width="1.4"/>' for x, w, h, c in ((40, 24, 84, '#4d6b66'), (64, 20, 78, '#55753a'), (84, 22, 82, '#8a8d92'), (106, 24, 80, '#7a4a72'), (130, 22, 86, '#4a5a7a'), (212, 34, 96, '#a33a35'))))
-    b.append(book(153, 171, 58, 94, GOLD)+'<circle cx="182" cy="124" r="62" fill="#ffd76a" opacity=".22"/>')
-    b.append(f'<circle cx="372" cy="88" r="42" fill="{PAPER}" stroke="{WOOD}" stroke-width="6"/><path d="M372 88 L340 69.5 M372 88 L358 66" stroke="{INK}" stroke-width="4" stroke-linecap="round"/><circle cx="372" cy="88" r="3.4" fill="{INK}"/>')
-    b.append(registrar(94, 404, 1.36, 1, 40)+person('alice', 208, 404, 1.3, -1, 44)+person('oliver', 308, 404, 1.36, -1, 24))
-    b.append(folk(412, 402, 128, '#7a6a5a', '#8d8a86', 1.22, -1, 30, 'bald')+cat(478, 402, .9))
-    b.append(f'<rect x="522" y="20" width="224" height="332" fill="#c9a877" stroke="{INK}" stroke-width="2"/>')
-    for r in range(10): b.append(f'<path d="M526 {52+r*33} H742" stroke="{WOOD}" stroke-width="5"/>'+''.join(cup(546+c*36, 47+r*33, .92) for c in range(6)))
-    save('4-gap.svg', 760, 420, b, 'On the shelf behind glass the new golden book stands in its gap. The registrar, Alice, Oliver and the sixth clerk look at it. The clock shows ten minutes to eleven. In a cupboard on the right stand sixty cups.')
-
-
-def still():
-    b = [f'<rect width="360" height="250" fill="{WALL}"/>']; ns = list(range(5025, 5041))
-    bars(b, 26, 218, 17.5, 3.1, ns, True)
-    b.append(line(20, 218-8.68*3.1, 312, 218-8.68*3.1, GOLD, 4)+text(352, 218-8.68*3.1+5, '8.7', 16, '#8a6412', 'end', 'font-weight="700"')+text(26+13.6*17.5, 106, '?', 44, RED, 'middle', 'font-weight="700"'))
-    b.append(text(26+15.5*17.5, 239, 5040, 15, INK, 'middle', 'font-weight="700"'))
-    save('play-still.svg', 360, 250, b, 'Bars for fifteen days, a golden line at 8.7, and a dashed bar with a question mark for day 5040.')
-
-
-quiet()
-circles()
-longline()
-gap()
-still()
+ERROR = fence(1000)
+both(draw, TEXT)
