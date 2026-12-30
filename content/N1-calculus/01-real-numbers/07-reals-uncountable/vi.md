@@ -70,7 +70,7 @@ Cô bắt đầu lại từ cả khúc dây. Dòng $1$ mới đưa cô sang mộ
 | "Còn ai?" thầy lại hỏi qua.
 | "Tôi," nghe tiếng nói từ xa vọng vào.
 | Thầy ghi, rồi hỏi: "Còn nào?"
-| Góc kia lại một bàn tay đưa lên.
+| Phía sau lại một tay chào đưa lên.
 | Thầy ngồi phịch xuống, bỏ quên
 | Bút chì trong chén, sổ bên cạnh mình.
 | Sổ dày, vô tận, đẹp xinh,
@@ -166,7 +166,7 @@ Chữ "phần lớn" ở đây có nghĩa chính xác: bỏ khỏi các số th�
 |---|---|---|
 | Đếm được | Cuốn sổ mà ai cũng có một dòng | So sánh các tập vô hạn |
 | Chia ba | Cái hộp né từng người khách | Tìm một người không có tên |
-| Có danh sách rồi mới có $y$ | Tiếng nói từ góc phòng | Hiểu vì sao ghi thêm cũng không xong |
+| Có danh sách rồi mới có $y$ | Bàn tay đưa lên ở phía sau | Hiểu vì sao ghi thêm cũng không xong |
 | Đường chéo | Ngón tay đi từ góc trên bên trái xuống góc dưới bên phải | Cũng chứng minh ấy cho các hàng chữ số |
 | Không đếm được | Những chỗ không có cách tính | Biết rằng tên gọi hết trước khi số hết |
 
