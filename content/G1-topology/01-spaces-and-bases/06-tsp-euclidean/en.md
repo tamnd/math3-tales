@@ -5,7 +5,7 @@ form: 2
 
 The ruler had been in Oliver's pocket the whole week. It was of wood, thirty centimetres long, with a dent at $17$. He laid it on the counter of the empty office, as one lays down something that one has not stolen but would rather have mentioned earlier.
 
-Alice thought of the shop with its forty kinds of string, of rubber maps, stamps, thank-you cards and round tiles. Had all this been needed only because nobody had asked Oliver to empty his pockets? He himself feared something else. He would now have to measure all of Topolia, and with each new ruler there would be a new country. What does a ruler know about districts, and what do districts know about a ruler?
+Alice thought of the shop with its forty kinds of string, of rubber maps, stamps, thank-you cards and round tiles. Had all this been needed only because nobody had asked Oliver to empty his pockets? He himself feared something else. He would now have to measure all of Topolia, and with each new ruler there would be a new country. Does another ruler make other districts? And can one tell from the districts which ruler has made them?
 
 ## A cat on a string
 
@@ -22,9 +22,9 @@ In general, a string of length $r-d$ is left at distance $d$. The nearer he sits
 ::: {.verse}
 **Euclid on Strings**
 
-| A dog will run until the string
+| A dog will run until the cord
 |     Goes tight, and then he barks.
-| I never pull at anything.
+| I never pull. I'd soon be bored.
 |     I stroll, and leave no marks.
 |
 | So where I walk there is no last,
@@ -35,7 +35,7 @@ In general, a string of length $r-d$ is left at distance $d$. The nearer he sits
 
 ## The balls are tiles
 
-Now we make districts with the ruler. **A set is open if round each of its points there is an open ball that lies in the set.** In other words, the box of tiles contains all lawns, with all pegs and all strings. Is it a good box?
+Now we make districts with the ruler. **A set is open if each of its points has an open ball round it that lies in the set.** In other words, the box of tiles contains all lawns, with all pegs and all strings. Is it a good box?
 
 Each point lies on some lawn, for one may put the peg there. And if a point lies on two lawns, one of the strings leaves it room $2$, for instance, and the other room $\frac12$. A string of length $\frac12$ stays in both. One takes the shorter one. So the second demand holds, and all three laws come out. This is also the reason why the third law speaks of two districts and not of infinitely many. Among finitely many strings there is a shortest one. Among strings of the lengths $1,\frac12,\frac13$ and so on there is none, and no length above zero is left for all of them.
 
@@ -47,11 +47,13 @@ The other words of the week can be measured now too. A point is disturbed by a s
 
 What did we use of the ruler? Only that the way over Euclid's seat is not shorter than the straight way. That seems to go without saying. Oliver took the timetable of the Topolian railway from the wall. From A to B the train needs one hour, from B to C half an hour. From A to C there is also a direct train. It takes ten hours, but one does not have to change.
 
-Take the timetable as a ruler. The ball round A with $2$ hours consists of A and B. B is $1$ hour away, so $1$ hour should be left. But the ball round B with $1$ hour contains C, and C is not in the first ball at all. The room that was left is no room.
+Take the timetable as a ruler. The ball round A with $2$ hours consists of A and B. B is $1$ hour away, so $1$ hour should be left. But the ball round B with $1$ hour contains C, and C is not in the first ball at all.
 
-![Figure 2. Two hours round A reach A and B. One hour is left at B, but it reaches C, and C is ten hours from A. The way over B is shorter than the direct one.](figs/02-en.svg)
+With three stations this does no harm yet, for a quarter of an hour round B reaches nothing but B. But let there be more halts behind B, at a third of an hour, at a quarter, at a fifth and so on, and from A to each of them only a direct train of ten hours. Now every string round B, however short, reaches some halt, and none of the halts is in the ball round A. So B has no room in this ball, and the ball is not open.
 
-So one asks three things of a ruler. Distance zero has a point only from itself. There and back are equally far. And **a detour is never shorter than the direct way.** The last one is the **triangle inequality**, and a ruler that obeys all three is called a **metric**. Each metric makes districts by its balls, on whatever set it is given.
+![Figure 2. Two hours round A reach only A and B. Each string round B, however short, reaches a halt that is ten hours from A. So the ball round A is not open.](figs/02-en.svg)
+
+So one asks three things of a ruler. Two different points never have the distance $0$, and each point has it from itself. There and back are equally far. And **a detour is never shorter than the direct way.** The last one is the **triangle inequality**, and a ruler that obeys all three is called a **metric**. Each metric makes districts by its balls, on whatever set it is given.
 
 ## A crow, a taxi and a crane
 
@@ -65,15 +67,17 @@ There are many such rulers. From the peg to a point that lies $3$ to the right a
 
 Euclid inspected the square lawn that he had got from an ordinary string, and sat down in a corner, not in the tip itself of course. This was the point that Oliver had been afraid of. Three rulers, three shapes of tiles. Are there three countries?
 
-We know since the builder's cart how to see this. In each tile of one box one needs, round each point, a tile of the other one. Because of the left-over room it is enough to look at the peg itself. The crane never needs more than the crow, the crow never more than the taxi, and the taxi never more than twice the crane, for two ways together are at most twice the longer one. Here this reads $4\leq5\leq7\leq8$. So the taxi's lawn with string $r$ lies in the crow's, this one in the crane's, and the crane's lawn in the taxi's with string $2r$. Whoever has one box can cut all tiles of the others from it. **Three rulers, and one list of districts.**
+We know since the builder's cart how to see this. In each tile of one box one needs, round each point, a tile of the other one. Wherever Euclid sits on a lawn, a smaller lawn of the same ruler with its peg at his seat lies inside. So it is enough to compare lawns that have the same peg.
+
+The crane never needs more than the crow, the crow never more than the taxi, and the taxi never more than twice the crane, for two ways together are at most twice the longer one. Here this reads $4\leq5\leq7\leq8$. Now give all of them a string of length $r$. A point that is nearer than $r$ for the taxi is nearer than $r$ for the crow, and what is so for the crow is so for the crane. So the taxi's lawn lies in the crow's, and the crow's in the crane's. And a point that is nearer than $r$ for the crane is nearer than $2r$ for the taxi. So the taxi's lawn with string $2r$ holds them all, and in each lawn of one ruler there lies one of each other ruler. **Three rulers, and one list of districts.**
 
 ![Figure 3. Left: three ways to the point (3, 4). Right: the lawns with the same string lie in each other, and the largest one lies in the taxi's lawn with a string twice as long.](figs/03-en.svg)
 
-This is of use each day. To check whether something arrives, one may take the ruler with which one can calculate best. A walk in $\mathbb R^n$ converges to $x$ exactly when its distance from $x$ becomes smaller than each length above zero, and stays so. With the crane's ruler one sees at once that this happens exactly when each of its $n$ numbers arrives. The crane's lawn is what an upright strip and a level strip of the same width share, so we are back at the wall in the office.
+This is of use each day. To check whether something arrives, one may take the ruler with which one can calculate best. A walk in $\mathbb R^n$ converges to $x$ exactly when its distance from $x$ becomes smaller than each length above zero, and stays so. With the crane's ruler one sees at once that this happens exactly when each of its $n$ numbers arrives, for the crane looks only at the largest of the $n$ differences. On the wall in the office it was the same: first right and left, then up and down.
 
 ## Two odd rulers
 
-One must not believe that all rulers agree. At the station hangs one that knows only two answers, $0$ for "here" and $1$ for "elsewhere". It is a metric, as one can check. With a string of length $\frac12$, Euclid reaches nothing but the peg. So each single point is a district, and this ruler gives the discrete topology. It is another list than the crow's. Even the circle is not where one expects it. The ball with string $1$ is only the peg, and since each set is closed here, its closure is only the peg too. The points at distance $1$, that is all others, do not belong to it. That one gets the closure of a ball by adding the circle is true for the crow. It is not true for each ruler.
+One must not believe that all rulers agree. At the station hangs one that knows only two answers, $0$ for "here" and $1$ for "elsewhere". It is a metric. A detour that leaves home and goes on costs at least $1$, and the direct way never costs more. With a string of length $\frac12$, Euclid reaches nothing but the peg. So each single point is a district, and this ruler gives the discrete topology. It is another list than the crow's.
 
 Then there is Oliver's own ruler. It ends at $30$. What is farther away he calls $30$, for his ruler cannot say more. So the office is $30$ away, the station too, and also the moon. This is a metric as well, and Oliver was a little ashamed of it. But look at the lawns. For strings up to $30$ they are the crow's lawns, and a district needs only short strings. **So Oliver's ruler gives the usual topology, although nothing in the world is farther than $30$ from anything.**
 
@@ -93,9 +97,9 @@ So we see what gets lost. If the districts are the same for both rulers, no ques
 **Oliver's Ruler**
 
 | My ruler stops at thirty flat,
-|     What lies beyond is thirty:
+|     And there I put my thumb.
 | The moon, the town, the neighbour's cat,
-|     My other sock, though dirty.
+|     To thirty they all come.
 |
 | It shrank the world. And yet, I found,
 |     No district was offended.
@@ -105,19 +109,21 @@ So we see what gets lost. If the districts are the same for both rulers, no ques
 
 ## Towns without a ruler
 
-And could one have measured the other towns of this week, if only the ruler had come out earlier? Let a town have finitely many houses and any metric. Among the finitely many distances there is a smallest one. A string that is not longer reaches no second house. So each house is a district, and the town is discrete. The trumpeter's town, the lane behind the garden and the town of the twelve houses are not discrete, so no ruler whatever makes their lists.
+And could one have measured the other towns of this week, if only the ruler had come out earlier? A space whose list comes from some metric is called **metrizable**. The road is, and the discrete towns are. Even the queue with the lady is. Put number $n$ on the road at $\frac1n$ and the lady at $0$. Then each number has a string that reaches nobody else, and each string round the lady reaches everybody from some number on.
 
-The street without end fails for another reason. If two points have distance $d$, two strings of length $\frac d2$ give two lawns that share nothing. A walk cannot stay on both. With a ruler, therefore, a walk has at most one limit, and Oliver's walk along the street had all of them.
+For a town with finitely many houses we know the answer since the first day. A string as long as the smallest distance reaches no second house, so with a ruler the town is discrete. The trumpeter's town, the lane behind the garden and the town of the twelve houses are not, so no ruler whatever makes their lists.
 
-![Figure 5. Left: a string as long as the smallest distance reaches no second house. Right: two points at distance $d$ have two lawns that share nothing.](figs/05-en.svg)
+The street without end has none either. If two points have distance $d$, two strings of length $\frac d2$ give two lawns that share nothing. A walk cannot stay on both. With a ruler, therefore, a walk has at most one limit, and Oliver's walk along the street had all of them.
 
-A space whose list does come from some metric is called **metrizable**. The road is, and the discrete towns are. The others were worth a week without a ruler, because no ruler would have shown them to us.
+![Figure 5. Left: with a string as long as the smallest distance no lawn holds a second house. Right: two points at distance $d$ have two lawns that share nothing.](figs/05-en.svg)
+
+Whoever starts with a ruler never gets to see these towns. For that a week without one was not too long.
 
 ## The road so far
 
 ![Figure 6. From the pocket to the towns that no ruler has made.](figs/06-en.svg)
 
-So a ruler knows all the districts, but the districts keep only a little of the ruler, and three rulers can leave the same trace. Oliver thought about it and looked for a use for the thing. When they went home, Euclid's string was tied to a wooden ruler that stood upright in the meadow, in the ground up to the dent at $17$. It made a good peg. Alice carried the rest of the things under her arm, string, scissors, a balloon and some coins. Can one try all this at the kitchen table?
+So a ruler makes districts, but the districts do not tell which ruler it was. It may have been the crow, the taxi, the crane or the piece of wood in Oliver's pocket. Oliver looked for another use for the thing. When they went home, Euclid's string was tied to a wooden ruler that stood upright in the meadow, in the ground up to the dent at $17$. It made a good peg. Alice carried the rest of the things under her arm, string, scissors, a balloon and some coins. Can one try all this at the kitchen table?
 
 ## The mathematical secret
 
@@ -139,7 +145,7 @@ The sign $|x_1-y_1|$ is the difference without its minus sign, $\max$ means the 
 |---|---|---|
 | Open ball | A cat that never pulls the string tight | A tile made by a ruler |
 | Room that is left | String $5$, seat at $3$, string $2$ | To see that balls are open |
-| Triangle inequality | A direct train that takes ten hours | The rule on which all of it rests |
+| Triangle inequality | A direct train that takes ten hours | To be sure that each ball is open |
 | Three rulers | Crow, taxi, crane: $5$, $7$, $4$ | To calculate with the best one |
 | Cut ruler | The moon is $30$ away | To see that the list forgets size |
 | Metrizable | A town and the question for its ruler | To know which towns are new |

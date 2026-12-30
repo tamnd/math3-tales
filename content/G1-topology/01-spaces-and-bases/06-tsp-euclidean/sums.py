@@ -63,6 +63,14 @@ if __name__ == '__main__':
     # the timetable: the direct train is longer than the way over B, and the room that is left is no room
     assert not is_ruler(hours, 'ABC')
     assert ball(hours, 'ABC', 'A', 2) == {'A', 'B'} and ball(hours, 'ABC', 'B', 2 - 1) == {'B', 'C'}
+    # more halts behind B, at 1/2, 1/3, 1/4 ... of an hour: each string round B reaches one of them, and none is in the ball round A
+    halt = lambda p, q: 0 if p == q else 1 if {p, q} == {'A', 'B'} else 10 if 'A' in (p, q) else 1 / (q if p == 'B' else p) if 'B' in (p, q) else 1
+    for n in range(2, 60):
+        stops = ['A', 'B', *range(2, n + 2)]
+        assert ball(halt, stops, 'A', 2) == {'A', 'B'} and ball(halt, stops, 'B', 1 / n) - {'A', 'B'} == {n + 1}
+    # the queue with the lady: number n at 1/n, the lady at 0
+    line = [(1 / n, 0) for n in range(1, 60)]
+    assert all(ball(crow, [*line, (0, 0)], p, 1 / n - 1 / (n + 1)) == {p} for n, p in enumerate(line, 1))
     # the lazy ruler: string 1/2 holds only the peg. The short ruler: the same lawns up to 30, then everything
     assert ball(lazy, small, home, .5) == {home}
     big = [(5 * i, 5 * j) for i in range(-20, 21) for j in range(-20, 21)]

@@ -7,28 +7,28 @@ GREEN, WOOD = '#398d76', '#8a5a2b'
 TEXT = {
     'en': dict(
         peg='peg', string='string {}', left='left over: {}', edge='the circle does not belong to the lawn',
-        ab='1 hour', bc='half an hour', ac='direct train: 10 hours', reach='2 hours round A', one='1 hour round B',
-        names=['crow', 'taxi', 'crane'], ways=['crow: 5', 'taxi: 3 + 4 = 7', 'crane: 4, both ways at once'], same='string r', twice='taxi, string 2r',
+        ab='1 hour', ac='10 hours to each halt, only direct trains', reach='2 hours round A', one='1 hour round B', more='1/2, 1/3, 1/4 of an hour and so on',
+        names=['crow, r', 'taxi, r', 'crane, r'], ways=['crow: 5', 'taxi: 4 + 3 = 7', 'crane: 4, both ways at once'], twice='taxi, 2r',
         things=['office', 'station', 'moon'], ruler="Oliver's ruler", here='here', small='string {}: as with the crow',
-        town='finitely many houses', two='two points at distance d', share='no walk stays on both',
+        town='finitely many houses', single='no lawn holds a second house', two='two points at distance d', share='no walk stays on both',
         road=[('Open ball', 'the string is never tight'), ('Room left', 'r minus d'), ('Triangle', 'no detour is shorter'),
               ('Three rulers', 'one list'), ('Odd rulers', '0 or 1, and at most 30'), ('No ruler', 'towns that are new')],
         titles=['A large dashed disc round a peg with the string 5. The cat sits at distance 3. A small dashed disc with the string 2 round the cat lies in the large one',
-                'Three stations A, B and C. A dashed frame holds A and B, another one holds B and C. A long arc from A to C is the direct train',
+                'Three stations A, B and C. A dashed frame holds A and B, another one holds B and C. Between B and C there are more halts, nearer and nearer to B. A long arc from A to C is the direct train',
                 'Left: the straight way, the way along the streets and the way of the crane to the point (3, 4). Right: a square on its tip in a disc in a square with level sides in a larger square on its tip',
                 'Oliver in the middle of a meadow with two small dashed discs. Lines go to an office, a station and the moon, and each is marked 30',
                 'Left: four houses, each in a dashed disc that holds no other house. Right: two points with two dashed discs that share nothing',
                 'Six steps: open ball, room left, triangle, three rulers, odd rulers, no ruler']),
     'vi': dict(
         peg='cọc', string='dây dài {}', left='còn lại: {}', edge='đường tròn không thuộc bãi cỏ',
-        ab='1 giờ', bc='nửa giờ', ac='tàu thẳng: 10 giờ', reach='2 giờ quanh A', one='1 giờ quanh B',
-        names=['con quạ', 'taxi', 'cần cẩu'], ways=['con quạ: 5', 'taxi: 3 + 4 = 7', 'cần cẩu: 4, ngang dọc cùng lúc'], same='dây r', twice='taxi, dây 2r',
+        ab='1 giờ', ac='đến ga xép nào cũng 10 giờ, chỉ có tàu thẳng', reach='2 giờ quanh A', one='1 giờ quanh B', more='1/2, 1/3, 1/4 giờ, cứ thế',
+        names=['con quạ, r', 'taxi, r', 'cần cẩu, r'], ways=['con quạ: 5', 'taxi: 4 + 3 = 7', 'cần cẩu: 4, ngang dọc cùng lúc'], twice='taxi, 2r',
         things=['phòng tiếp nhận', 'nhà ga', 'mặt trăng'], ruler='thước của Oliver', here='ở đây', small='dây dài {}: giống con quạ',
-        town='hữu hạn ngôi nhà', two='hai điểm cách nhau d', share='không chuyến đi nào ở mãi trong cả hai',
-        road=[('Hình cầu mở', 'dây không bao giờ căng'), ('Khoảng còn lại', 'r trừ d'), ('Tam giác', 'đường vòng không ngắn hơn'),
+        town='hữu hạn ngôi nhà', single='không bãi nào chứa nhà thứ hai', two='hai điểm cách nhau d', share='không chuyến đi nào ở mãi trong cả hai',
+        road=[('Hình cầu mở', 'dây không bao giờ căng'), ('Khoảng còn lại', 'r trừ d'), ('Tam giác', 'vòng không ngắn hơn'),
               ('Ba chiếc thước', 'một danh sách'), ('Thước kỳ quặc', '0 hay 1, và không quá 30'), ('Không có thước', 'những thị trấn mới')],
         titles=['Một hình tròn lớn nét đứt quanh cọc với dây dài 5. Con mèo ngồi cách cọc 3. Một hình tròn nhỏ nét đứt với dây dài 2 quanh con mèo nằm trong hình lớn',
-                'Ba ga A, B và C. Một khung nét đứt chứa A và B, một khung khác chứa B và C. Cung dài từ A đến C là chuyến tàu thẳng',
+                'Ba ga A, B và C. Một khung nét đứt chứa A và B, một khung khác chứa B và C. Giữa B và C có thêm các ga xép, càng lúc càng gần B. Cung dài từ A đến C là chuyến tàu thẳng',
                 'Bên trái: đường bay thẳng, đường theo phố và đường của cần cẩu đến điểm (3, 4). Bên phải: hình vuông đứng trên đỉnh nằm trong hình tròn, nằm trong hình vuông cạnh ngang, nằm trong hình vuông lớn đứng trên đỉnh',
                 'Oliver đứng giữa bãi cỏ với hai hình tròn nhỏ nét đứt. Các đường kẻ dẫn đến phòng tiếp nhận, nhà ga và mặt trăng, đường nào cũng ghi số 30',
                 'Bên trái: bốn ngôi nhà, mỗi nhà trong một hình tròn nét đứt không có nhà nào khác. Bên phải: hai điểm với hai hình tròn nét đứt không có gì chung',
@@ -78,7 +78,9 @@ def trains(t, num):
         s.dot(x, y, INK, 17)
         s.text(x, y + 6, name, bold=True, colour='#ffffff')
     s.text(250, y - 10, t['ab'], size=15)
-    s.text(520, y - 10, t['bc'], size=15)
+    for n in range(3, 11):
+        s.dot(390 + 420 / n, y, '#a5560c', 6 if n < 6 else 4.5)
+    s.text(640, y + 29, t['more'], size=14, at='end')
     s.text(365, 44, t['ac'], bold=True)
     s.text(90, y + 80, t['reach'], at='start', bold=True, colour=BLUE)
     s.text(650, y + 80, t['one'], at='end', bold=True, colour='#a5560c')
@@ -92,10 +94,10 @@ def three(t, num):
         s.line(x0 + k * i, y0, x0 + k * i, y0 - 4 * k - 20, '#d9d9d9', 1.2)
         s.line(x0, y0 - k * i, x0 + 4 * k + 10, y0 - k * i, '#d9d9d9', 1.2)
     px, py = x0 + SPOT[0] * k, y0 - SPOT[1] * k
-    s.line(x0, y0, px, y0, BLUE, 4)
-    s.line(px, y0, px, py, BLUE, 4)
+    s.line(x0, y0, x0, py, BLUE, 4)
+    s.line(x0, py, px, py, BLUE, 4)
     s.line(x0, y0, x0 + 3 * k, y0 - 3 * k, GREEN, 3.4)
-    s.line(px - 5, y0 - 3 * k - 4, px - 5, py + 4, GREEN, 3.4)
+    s.line(px, y0 - 3 * k, px, py, GREEN, 3.4)
     s.line(x0, y0, px, py, ORANGE, 3.4)
     s.dot(x0, y0, INK, 6)
     s.dot(px, py, INK, 6)
@@ -109,7 +111,8 @@ def three(t, num):
     patch(s, cx, cy, r, ORANGE, .26)
     shape(s, [(cx - r, cy), (cx, cy - r), (cx + r, cy), (cx, cy + r)], BLUE, .26)
     s.dot(cx, cy, INK, 5)
-    s.text(cx, cy + 32, t['names'][1], size=15, bold=True, colour=BLUE)
+    s.line(cx - 34, cy + 34, cx - 118, cy + 112, GREY, 1.3)
+    s.text(cx - 126, cy + 128, t['names'][1], size=15, bold=True, colour=BLUE)
     s.line(cx - 58, cy - 50, cx - 122, cy - 108, GREY, 1.3)
     s.text(cx - 126, cy - 114, t['names'][0], size=15, bold=True, colour='#a5560c')
     s.line(cx + 74, cy - 72, cx + 112, cy - 108, GREY, 1.3)
@@ -150,7 +153,7 @@ def moon(t, num):
 
 
 def alone(t, num):
-    s = Sheet(700, 300)
+    s = Sheet(700, 318)
     s.text(170, 30, t['town'], bold=True)
     s.text(530, 30, t['two'], bold=True)
     houses = [(104, 128), (152, 166), (238, 134), (194, 212)]
@@ -160,7 +163,7 @@ def alone(t, num):
     for x, y in houses:
         s.rect(x - 11, y - 8, 22, 18, '#fbf3e4', INK, 1.4)
         s.poly([(x - 15, y - 7), (x, y - 20), (x + 15, y - 7)], '#b5523b', INK, 1.4)
-    s.line(372, 24, 372, 290, GREY, 1.2, '3 5')
+    s.line(372, 24, 372, 306, GREY, 1.2, '3 5')
     a, b, y = 460, 604, 150
     patch(s, a, y, (b - a) / 2, BLUE)
     patch(s, b, y, (b - a) / 2, ORANGE)
@@ -169,7 +172,8 @@ def alone(t, num):
     s.dot(b, y, ORANGE, 6)
     s.text((a + b) / 2 - 36, y - 10, 'd/2', italic=True, size=15)
     s.text((a + b) / 2 + 36, y - 10, 'd/2', italic=True, size=15)
-    s.text((a + b) / 2, 256, t['share'], size=15)
+    s.text((a + b) / 2, 302, t['share'], size=15)
+    s.text(170, 302, t['single'], size=15)
     return s
 
 

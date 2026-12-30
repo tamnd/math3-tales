@@ -3,9 +3,9 @@ title: Chiếc thước trong túi Oliver
 form: 2
 ---
 
-Chiếc thước đã nằm trong túi Oliver suốt cả tuần. Thước bằng gỗ, dài ba mươi xăng-ti-mét, có một vết mẻ ở số $17$. Cậu đặt thước lên mặt quầy vắng người, với vẻ của một người không hề lấy trộm, chỉ là đáng ra nên nói sớm hơn.
+Chiếc thước đã nằm trong túi Oliver suốt cả tuần. Thước bằng gỗ, dài ba mươi xăng-ti-mét, có một vết mẻ ở số $17$. Cậu đặt thước lên mặt quầy vắng người, vẻ mặt như muốn thưa: cháu có lấy trộm đâu, cháu chỉ quên nói sớm thôi.
 
-Alice nghĩ đến cửa hàng có bốn mươi loại dây, đến tấm bản đồ cao su, những con dấu, những tấm thiệp cảm ơn và những viên gạch tròn. Chẳng lẽ phải cần đến ngần ấy thứ chỉ vì không ai bảo Oliver dốc túi ra? Còn cậu thì lo chuyện khác. Bây giờ chắc cậu phải đo cả xứ Topolia, mà mỗi chiếc thước mới lại cho một xứ sở mới. Chiếc thước biết gì về các khu phố, và các khu phố biết gì về chiếc thước?
+Alice nghĩ đến cửa hàng có bốn mươi loại dây, đến tấm bản đồ cao su, những con dấu, những tấm thiệp cảm ơn và những viên gạch tròn. Chẳng lẽ phải cần đến ngần ấy thứ chỉ vì không ai bảo Oliver dốc túi ra? Còn cậu thì lo chuyện khác. Bây giờ chắc cậu phải đo cả xứ Topolia, mà mỗi chiếc thước mới lại cho một xứ sở mới. Thước khác thì có ra khu phố khác không? Và nhìn các khu phố có biết được là do chiếc thước nào làm ra không?
 
 ## Con mèo và sợi dây
 
@@ -17,7 +17,7 @@ Quanh mỗi điểm của bãi cỏ có còn khoảng nào không? Cho Euclid ng
 
 ![Hình 1. Bãi cỏ với dây dài 5. Euclid ngồi cách cọc 3, và bãi cỏ quanh chú mèo với dây dài 2 vẫn nằm bên trong. Mép vẽ nét đứt vì mép không thuộc bãi cỏ.](figs/01-vi.svg)
 
-Nói chung, ở khoảng cách $d$ thì còn lại sợi dây dài $r-d$. Ngồi càng sát mép thì dây còn lại càng ngắn, nhưng không bao giờ bằng không. Đó chính là khoảng quanh mình mà ta nhắc đến từ ngày đầu, chỉ có điều khi ấy ta chưa nói được là rộng bao nhiêu.
+Nói chung, ở khoảng cách $d$ thì còn lại sợi dây dài $r-d$. Ngồi càng sát mép thì dây còn lại càng ngắn, nhưng độ dài không bao giờ bằng $0$. Đó chính là khoảng quanh mình mà ta nhắc đến từ ngày đầu, chỉ có điều khi ấy ta chưa nói được là rộng bao nhiêu.
 
 ::: {.verse}
 **Euclid nói về sợi dây**
@@ -27,28 +27,30 @@ Nói chung, ở khoảng cách $d$ thì còn lại sợi dây dài $r-d$. Ngồi
 | Mèo ta thong thả dừng chân,
 | Dây còn lỏng đấy, chẳng cần căng ra.
 | Cho nên bãi cỏ của ta
-| Làm gì có mép, vậy mà vẫn vui.
+| Làm gì có mép cho mà giẫm lên.
 :::
 
 ## Hình cầu là gạch
 
 Giờ ta làm các khu phố bằng thước. **Một tập là mở nếu quanh mỗi điểm của tập có một hình cầu mở nằm trọn trong tập.** Nói cách khác, thùng gạch gồm mọi bãi cỏ, với mọi cọc và mọi sợi dây. Thùng này có dùng được không?
 
-Điểm nào cũng nằm trong một bãi cỏ, vì ta có thể cắm cọc ngay tại đó. Còn nếu một điểm nằm trong cả hai bãi thì sợi dây này để lại cho điểm ấy một khoảng, chẳng hạn là $2$, sợi dây kia để lại một khoảng, chẳng hạn là $\frac12$. Sợi dây dài $\frac12$ thì ở trong cả hai bãi. Cứ lấy sợi ngắn hơn. Vậy yêu cầu thứ hai được đáp ứng, và cả ba luật đều có. Đó cũng là lý do luật thứ ba chỉ nói về hai khu phố chứ không nói về vô hạn khu phố. Trong hữu hạn sợi dây thì có một sợi ngắn nhất. Trong các sợi dài $1,\frac12,\frac13$, cứ thế mãi, thì không có sợi nào ngắn nhất, và không còn độ dài nào lớn hơn không dùng được cho tất cả.
+Điểm nào cũng nằm trong một bãi cỏ, vì ta có thể cắm cọc ngay tại đó. Còn nếu một điểm nằm trong cả hai bãi thì sợi dây này để lại cho điểm ấy một khoảng, chẳng hạn là $2$, sợi dây kia để lại một khoảng, chẳng hạn là $\frac12$. Sợi dây dài $\frac12$ thì ở trong cả hai bãi. Cứ lấy sợi ngắn hơn. Vậy yêu cầu thứ hai được đáp ứng, và cả ba luật đều có. Đó cũng là lý do luật thứ ba chỉ nói về hai khu phố chứ không nói về vô hạn khu phố. Trong hữu hạn sợi dây thì có một sợi ngắn nhất. Còn trong các sợi dài $1,\frac12,\frac13,\dots$ thì không có sợi nào ngắn nhất, và mọi độ dài lớn hơn $0$ đều quá dài đối với một sợi nào đó.
 
 Tô pô nhận được theo cách này trên con đường, trên bức tường và trong căn phòng là **tô pô thông thường**. Cách này dùng được cả ở nơi mắt ta không nhìn thấy. Một điểm của $\mathbb R^n$ là một danh sách $n$ số, chẳng hạn nhiệt độ của $n$ căn phòng. Ta lấy $n$ hiệu, bình phương, cộng lại rồi lấy căn. Đó là khoảng cách, và các bãi cỏ theo đó mà có. Mọi điều ta nói về con đường và bức tường trong tuần này là nói về tô pô ấy.
 
-Những từ khác của tuần này giờ cũng đo được. Một điểm bị một tập làm ồn, tức là thuộc bao đóng của tập ấy, nếu sợi dây nào buộc tại điểm đó cũng với tới tập, dù ngắn đến đâu. Hãy lấy các điểm trên đường tròn, cách cọc đúng $5$. Euclid không bao giờ đứng ở đó. Nhưng sợi dây nào buộc trên đường tròn cũng với được vào bãi cỏ. Vậy bao đóng của bãi cỏ là bãi cỏ cùng với đường tròn, và đường tròn chính là biên.
+Những từ khác của tuần này giờ cũng đo được. Một điểm bị ồn vì một tập, tức là thuộc bao đóng của tập ấy, nếu sợi dây nào buộc tại điểm đó cũng với tới tập, dù ngắn đến đâu. Hãy lấy các điểm trên đường tròn, cách cọc đúng $5$. Euclid không bao giờ đứng ở đó. Nhưng sợi dây nào buộc trên đường tròn cũng với được vào bãi cỏ. Vậy bao đóng của bãi cỏ là bãi cỏ cùng với đường tròn, và đường tròn chính là biên.
 
 ## Bảng giờ tàu không phải là thước
 
 Ta đã dùng đến điều gì của chiếc thước? Chỉ một điều: đi vòng qua chỗ Euclid ngồi thì không ngắn hơn đi thẳng. Nghe như chuyện đương nhiên. Oliver bèn gỡ bảng giờ tàu của xứ Topolia trên tường xuống. Từ A đến B tàu chạy một giờ, từ B đến C nửa giờ. Từ A đến C còn có chuyến tàu thẳng. Chuyến này chạy mười giờ, được cái không phải đổi tàu.
 
-Hãy lấy bảng giờ tàu làm thước. Hình cầu quanh A với $2$ giờ gồm A và B. B cách A $1$ giờ, vậy đáng ra còn lại $1$ giờ. Nhưng hình cầu quanh B với $1$ giờ lại chứa C, mà C thì không hề có trong hình cầu thứ nhất. Khoảng còn lại hóa ra không phải là khoảng nào cả.
+Hãy lấy bảng giờ tàu làm thước. Hình cầu quanh A với $2$ giờ gồm A và B. B cách A $1$ giờ, vậy đáng ra còn lại $1$ giờ. Nhưng hình cầu quanh B với $1$ giờ lại chứa C, mà C thì không hề có trong hình cầu thứ nhất.
 
-![Hình 2. Hai giờ quanh A thì đến được A và B. Ở B còn lại một giờ, nhưng một giờ ấy đến được C, mà C cách A mười giờ. Đường vòng qua B lại ngắn hơn đường thẳng.](figs/02-vi.svg)
+Chỉ có ba ga thì chưa hại gì, vì mười lăm phút quanh B chẳng đến được đâu ngoài B. Nhưng thử cho sau B có thêm nhiều ga xép, cách B một phần ba giờ, một phần tư giờ, một phần năm giờ và cứ thế, còn từ A đến mỗi ga ấy chỉ có tàu thẳng chạy mười giờ. Bây giờ sợi dây nào quanh B, dù ngắn đến đâu, cũng với tới một ga xép, mà không ga xép nào ở trong hình cầu quanh A. Vậy B không còn khoảng nào trong hình cầu này, và hình cầu này không mở.
 
-Vì vậy, ta đòi hỏi ba điều ở một chiếc thước. Một điểm chỉ cách chính mình một khoảng bằng không. Đi và về xa như nhau. Và **đường vòng không bao giờ ngắn hơn đường thẳng.** Điều cuối là **bất đẳng thức tam giác**, và chiếc thước có đủ ba điều này gọi là một **metric**. Đặt metric lên tập hợp nào thì các hình cầu cũng làm ra khu phố cho tập hợp ấy.
+![Hình 2. Hai giờ quanh A chỉ đến được A và B. Sợi dây nào quanh B, dù ngắn đến đâu, cũng với tới một ga xép cách A mười giờ. Vậy hình cầu quanh A không mở.](figs/02-vi.svg)
+
+Vì vậy, ta đòi hỏi ba điều ở một chiếc thước. Khoảng cách bằng $0$ khi hai điểm là một, và chỉ khi ấy. Đi và về xa như nhau. Và **đường vòng không bao giờ ngắn hơn đường thẳng.** Điều cuối là **bất đẳng thức tam giác**, và chiếc thước có đủ ba điều này gọi là một **metric**. Đặt metric lên tập hợp nào thì các hình cầu cũng làm ra khu phố cho tập hợp ấy.
 
 ## Con quạ, chiếc taxi và cần cẩu
 
@@ -62,15 +64,17 @@ Có nhiều chiếc thước như thế. Từ cọc đến một điểm ở bê
 
 Euclid đi xem xét bãi cỏ vuông mà một sợi dây bình thường lại cho mình, rồi ngồi xuống một góc, dĩ nhiên không phải ở đúng đỉnh. Đây chính là chỗ Oliver đã lo. Ba chiếc thước, ba kiểu gạch. Có phải ba xứ sở không?
 
-Từ hôm gặp chiếc xe chở gạch, ta đã biết cách xem xét. Trong mỗi viên của thùng này, quanh mỗi điểm, phải có một viên của thùng kia. Nhờ có khoảng dây còn lại, chỉ cần xét ngay tại cọc là đủ. Cần cẩu không bao giờ cần nhiều hơn con quạ, con quạ không nhiều hơn taxi, còn taxi không quá hai lần cần cẩu, vì hai quãng cộng lại nhiều nhất cũng bằng hai lần quãng dài hơn. Ở đây là $4\leq5\leq7\leq8$. Vậy với cùng sợi dây $r$, bãi của taxi nằm trong bãi của con quạ, bãi này nằm trong bãi của cần cẩu, còn bãi của cần cẩu nằm trong bãi của taxi với dây $2r$. Ai có một thùng gạch thì lát được mọi viên của các thùng kia. **Ba chiếc thước mà chỉ một danh sách khu phố.**
+Từ hôm gặp chiếc xe chở gạch, ta đã biết cách xem xét. Trong mỗi viên của thùng này, quanh mỗi điểm, phải có một viên của thùng kia. Euclid ngồi ở đâu trên bãi cỏ thì cắm cọc ngay tại đó, ta cũng được một bãi nhỏ hơn của cùng chiếc thước, nằm lọt bên trong. Vậy chỉ cần so các bãi có chung một cái cọc.
+
+Số của cần cẩu không bao giờ lớn hơn số của con quạ, số của con quạ không lớn hơn số của taxi, còn số của taxi không quá hai lần số của cần cẩu, vì hai quãng cộng lại nhiều nhất cũng bằng hai lần quãng dài hơn. Ở đây là $4\leq5\leq7\leq8$. Bây giờ cho cả ba cùng một sợi dây dài $r$. Điểm nào đối với taxi gần hơn $r$ thì đối với con quạ cũng gần hơn $r$, và đối với con quạ đã thế thì đối với cần cẩu cũng thế. Vậy bãi của taxi nằm trong bãi của con quạ, bãi của con quạ nằm trong bãi của cần cẩu. Còn điểm nào đối với cần cẩu gần hơn $r$ thì đối với taxi gần hơn $2r$. Vậy bãi của taxi với dây $2r$ chứa hết các bãi kia, và trong mỗi bãi của một chiếc thước đều có một bãi của từng chiếc thước khác. **Ba chiếc thước mà chỉ một danh sách khu phố.**
 
 ![Hình 3. Bên trái: ba cách đến điểm (3, 4). Bên phải: các bãi cỏ với cùng sợi dây nằm lồng vào nhau, và bãi lớn nhất nằm trong bãi của taxi với dây dài gấp đôi.](figs/03-vi.svg)
 
-Điều này dùng đến hằng ngày. Muốn biết một thứ có đến nơi không, ta được chọn chiếc thước nào dễ tính nhất. Một chuyến đi trong $\mathbb R^n$ hội tụ về $x$ khi và chỉ khi khoảng cách từ chuyến đi đến $x$ trở nên nhỏ hơn mọi độ dài lớn hơn không, và cứ nhỏ như thế mãi. Dùng thước của cần cẩu thì thấy ngay rằng điều đó xảy ra khi và chỉ khi mỗi số trong $n$ số đều đến nơi. Bãi cỏ của cần cẩu là phần chung của một dải đứng và một dải ngang rộng bằng nhau, thế là ta lại đứng trước bức tường ở phòng tiếp nhận.
+Điều này dùng đến hằng ngày. Muốn biết một thứ có đến nơi không, ta được chọn chiếc thước nào dễ tính nhất. Một chuyến đi trong $\mathbb R^n$ hội tụ về $x$ khi và chỉ khi khoảng cách từ chuyến đi đến $x$ trở nên nhỏ hơn mọi độ dài lớn hơn $0$, và cứ nhỏ như thế mãi. Dùng thước của cần cẩu thì thấy ngay rằng điều đó xảy ra khi và chỉ khi mỗi số trong $n$ số đều đến nơi, vì cần cẩu chỉ nhìn hiệu lớn nhất trong $n$ hiệu. Trên bức tường ở phòng tiếp nhận cũng đã như thế: xem riêng trái và phải, rồi xem riêng trên và dưới.
 
 ## Hai chiếc thước kỳ quặc
 
-Đừng tưởng rằng thước nào cũng cho kết quả như nhau. Ở nhà ga có treo một chiếc thước chỉ biết hai câu trả lời, $0$ là "ở đây" và $1$ là "ở chỗ khác". Đó là một metric, ai cũng có thể kiểm tra. Với sợi dây dài $\frac12$, Euclid chẳng đến được đâu ngoài cái cọc. Vậy mỗi điểm là một khu phố riêng, và chiếc thước này cho tô pô rời rạc. Danh sách này khác danh sách của con quạ. Đến cả đường tròn cũng không ở chỗ ta chờ đợi. Hình cầu với dây dài $1$ chỉ gồm cái cọc, và vì ở đây tập nào cũng đóng nên bao đóng của hình cầu ấy cũng chỉ là cái cọc. Các điểm ở khoảng cách $1$, tức là mọi điểm khác, không thuộc bao đóng. Cứ thêm đường tròn vào là được bao đóng của hình cầu: điều này đúng với con quạ, nhưng không đúng với mọi chiếc thước.
+Đừng tưởng rằng thước nào cũng cho kết quả như nhau. Ở nhà ga có treo một chiếc thước chỉ biết hai câu trả lời, $0$ là "ở đây" và $1$ là "ở chỗ khác". Đó là một metric. Đường vòng nào đã rời nhà mà đi thì tốn ít nhất là $1$, còn đường thẳng không bao giờ tốn hơn thế. Với sợi dây dài $\frac12$, Euclid chẳng đến được đâu ngoài cái cọc. Vậy mỗi điểm là một khu phố riêng, và chiếc thước này cho tô pô rời rạc. Danh sách này khác danh sách của con quạ.
 
 Rồi đến chiếc thước của chính Oliver. Thước hết ở số $30$. Cái gì xa hơn thì cậu cũng gọi là $30$, vì thước không nói được hơn. Vậy phòng tiếp nhận cách đây $30$, nhà ga cũng thế, và cả mặt trăng cũng thế. Đây cũng là một metric, dù Oliver hơi ngượng. Nhưng hãy nhìn các bãi cỏ. Với dây dài không quá $30$, chúng chính là các bãi cỏ của con quạ, mà khu phố thì chỉ cần dây ngắn. **Vậy thước của Oliver cho tô pô thông thường, dù theo thước ấy chẳng có gì trên đời cách nhau quá $30$.**
 
@@ -78,40 +82,42 @@ Rồi đến chiếc thước của chính Oliver. Thước hết ở số $30$.
 
 Qua đó ta thấy cái gì bị mất. Nếu hai chiếc thước cho cùng những khu phố thì không câu hỏi nào về khu phố biết được một bãi cỏ rộng hay hẹp. "Tập này bị chặn", nghĩa là nằm vừa trong một bãi cỏ với sợi dây nào đó, là câu nói về chiếc thước. "Tập này mở" là câu nói về danh sách.
 
-| Câu hỏi | Phải có thước | Có danh sách là đủ |
+| Câu hỏi | Có cần thước không | Danh sách có đủ không |
 |---|:---:|:---:|
-| Nhà ga cách đây bao xa? | đúng | |
-| Tập này có vừa trong một bãi cỏ không? | đúng | |
-| Tập này mở hay đóng? | | đúng |
-| Phần trong, bao đóng và biên là gì? | | đúng |
-| Chuyến đi này có đến nơi không? | | đúng |
+| Nhà ga cách đây bao xa? | cần | |
+| Tập này có vừa trong một bãi cỏ không? | cần | |
+| Tập này mở hay đóng? | | đủ |
+| Phần trong, bao đóng và biên là gì? | | đủ |
+| Chuyến đi này có đến nơi không? | | đủ |
 
 ::: {.verse}
 **Cái thước ngắn**
 
 | Thước tôi chỉ có ba mươi,
-| Thứ gì xa nữa, cứ cười: ba mươi.
+| Quá ra thì thước tôi lười: ba mươi.
 | Mặt trăng, con phố, con người,
 | Cả mèo hàng xóm lẫn trời bao la.
-| Thế gian bé lại đấy mà
+| Thế gian bé lại, vậy mà
 | Khu nào cũng vẫn như là hôm qua.
 :::
 
 ## Những thị trấn không có thước
 
-Vậy nếu chiếc thước ra khỏi túi sớm hơn, liệu có đo được những thị trấn khác của tuần này không? Giả sử một thị trấn có hữu hạn nhà và có một metric nào đó. Trong hữu hạn khoảng cách thì có một khoảng nhỏ nhất. Sợi dây dài không quá khoảng ấy chẳng với được đến nhà thứ hai nào. Vậy mỗi nhà là một khu phố riêng, và thị trấn là rời rạc. Thị trấn của ông thổi kèn, con ngõ sau vườn và thị trấn mười hai nhà đều không rời rạc, nên không chiếc thước nào trên đời làm ra được danh sách của những nơi ấy.
+Vậy nếu chiếc thước ra khỏi túi sớm hơn, liệu có đo được những thị trấn khác của tuần này không? Không gian có danh sách đến từ một metric nào đó gọi là **khả metric**, hay metric hóa được. Con đường là như thế, các thị trấn rời rạc cũng vậy. Đến cả hàng người có bà khách cũng khả metric. Hãy đặt người số $n$ lên con đường ở $\frac1n$ và bà khách ở $0$. Khi đó mỗi người mang số đều có một sợi dây không với tới ai khác, còn sợi dây nào quanh bà khách cũng với tới mọi người kể từ một số nào đó.
 
-Con phố không có điểm cuối thì vướng ở chỗ khác. Nếu hai điểm cách nhau $d$ thì hai sợi dây dài $\frac d2$ cho hai bãi cỏ không có gì chung. Một chuyến đi không thể ở mãi trong cả hai. Vậy khi có thước, một chuyến đi có nhiều nhất một giới hạn, mà chuyến đi của Oliver trên phố ấy thì đến mọi nhà.
+Với một thị trấn hữu hạn nhà thì ta biết câu trả lời từ ngày đầu. Sợi dây dài bằng khoảng cách nhỏ nhất không với được đến nhà thứ hai nào, vậy hễ có thước thì thị trấn là rời rạc. Thị trấn của ông thổi kèn, con ngõ sau vườn và thị trấn mười hai nhà đều không rời rạc, nên không chiếc thước nào trên đời làm ra được danh sách của những nơi ấy.
 
-![Hình 5. Bên trái: sợi dây dài bằng khoảng cách nhỏ nhất không với được đến nhà thứ hai nào. Bên phải: hai điểm cách nhau $d$ có hai bãi cỏ không có gì chung.](figs/05-vi.svg)
+Con phố không có điểm cuối cũng không có thước. Nếu hai điểm cách nhau $d$ thì hai sợi dây dài $\frac d2$ cho hai bãi cỏ không có gì chung. Một chuyến đi không thể ở mãi trong cả hai. Vậy khi có thước, một chuyến đi có nhiều nhất một giới hạn, mà chuyến đi của Oliver trên phố ấy thì đến mọi nhà.
 
-Không gian có danh sách đến từ một metric nào đó gọi là **khả metric**. Con đường là như thế, các thị trấn rời rạc cũng vậy. Những nơi còn lại đáng để ta sống một tuần không thước, vì chẳng chiếc thước nào chỉ cho ta thấy chúng.
+![Hình 5. Bên trái: với sợi dây dài bằng khoảng cách nhỏ nhất, không bãi cỏ nào chứa nhà thứ hai. Bên phải: hai điểm cách nhau $d$ có hai bãi cỏ không có gì chung.](figs/05-vi.svg)
+
+Ai bắt đầu bằng chiếc thước thì chẳng bao giờ gặp được những thị trấn này. Vì chúng, một tuần không thước cũng bõ công.
 
 ## Con đường đã đi
 
 ![Hình 6. Từ trong túi áo đến những thị trấn mà không chiếc thước nào làm ra.](figs/06-vi.svg)
 
-Vậy là chiếc thước biết hết các khu phố, còn các khu phố chỉ giữ lại rất ít của chiếc thước, và ba chiếc thước có thể để lại cùng một dấu vết. Oliver ngẫm nghĩ, rồi tìm cho chiếc thước một việc. Lúc cả nhóm ra về, dây của Euclid được buộc vào một chiếc thước gỗ dựng đứng giữa bãi cỏ, cắm xuống đất đến tận vết mẻ ở số $17$. Dùng làm cọc thì tốt lắm. Những thứ còn lại Alice kẹp dưới tay: dây, kéo, một quả bóng bay và mấy đồng xu. Có thể thử tất cả những chuyện này ngay trên bàn bếp không?
+Vậy là chiếc thước làm ra các khu phố, nhưng nhìn các khu phố thì không biết được đó là chiếc thước nào. Có thể là con quạ, là taxi, là cần cẩu, hay là mảnh gỗ trong túi Oliver. Cậu bèn tìm cho chiếc thước một việc khác. Lúc cả nhóm ra về, dây của Euclid được buộc vào một chiếc thước gỗ dựng đứng giữa bãi cỏ, cắm xuống đất đến tận vết mẻ ở số $17$. Dùng làm cọc thì tốt lắm. Alice ôm hết những thứ còn lại: dây, kéo, một quả bóng bay và mấy đồng xu. Có thể thử tất cả những chuyện này ngay trên bàn bếp không?
 
 ## Bí mật toán học
 
@@ -133,7 +139,7 @@ Ký hiệu $|x_1-y_1|$ là hiệu đã bỏ dấu trừ, $\max$ là số lớn n
 |---|---|---|
 | Hình cầu mở | Con mèo không bao giờ kéo căng dây | Viên gạch làm bằng thước |
 | Khoảng còn lại | Dây dài $5$, ngồi ở $3$, còn dây $2$ | Thấy rằng hình cầu mở là tập mở |
-| Bất đẳng thức tam giác | Chuyến tàu thẳng chạy mười giờ | Quy tắc mà tất cả dựa vào |
+| Bất đẳng thức tam giác | Chuyến tàu thẳng chạy mười giờ | Nhờ đó hình cầu nào cũng mở |
 | Ba chiếc thước | Quạ, taxi, cần cẩu: $5$, $7$, $4$ | Tính bằng chiếc nào dễ nhất |
 | Thước cụt | Mặt trăng cách đây $30$ | Thấy rằng danh sách quên mất kích thước |
 | Khả metric | Một thị trấn và câu hỏi về chiếc thước | Biết thị trấn nào là mới |
@@ -141,11 +147,11 @@ Ký hiệu $|x_1-y_1|$ là hiệu đã bỏ dấu trừ, $\max$ là số lớn n
 ## Thử nghĩ xem
 
 1. Trên bức tường, lấy mọi điểm $(x,y)$ có $x>0$. Sợi dây buộc tại $(1,5)$ dài nhất là bao nhiêu để Euclid vẫn ở trong tập? Buộc tại một điểm $(x,y)$ của tập thì sao? Tập này có mở không?
-2. Có người chỉ có những sợi dây dài $1,\frac12,\frac13,\frac14$, cứ thế mãi. Các hình cầu với những sợi dây ấy và mọi cọc có phải là thùng gạch tốt cho tô pô thông thường không?
+2. Có người chỉ có những sợi dây dài $1,\frac12,\frac13,\frac14,\dots$ Các hình cầu với những sợi dây ấy và mọi cọc có phải là thùng gạch tốt cho tô pô thông thường không?
 3. Dùng thước của Oliver, chiếc thước hết ở số $30$. Hình cầu quanh cọc với dây dài $30$ là gì, còn với dây dài $31$ là gì?
 
 ::: {.answers}
-**Lời giải.** 1. Nhiều nhất là $1$, vì đường thẳng $x=0$ cách đó $1$. Tại $(x,y)$ thì sợi dây dài $x$ dùng được, mà $x$ lớn hơn không. Vậy quanh mỗi điểm có một hình cầu nằm trong tập, nên tập này mở. 2. Phải. Trong mỗi hình cầu quanh $y$ với dây $r$ có một hình cầu dùng dây trong số ấy, vì có một số $\frac1n$ nhỏ hơn $r$. Vậy quanh mỗi điểm của mỗi khu phố có một hình cầu lấy từ thùng này. 3. Với $30$ thì đó là hình cầu của con quạ với dây $30$. Với $31$ thì là tất cả, vì không khoảng cách nào lớn hơn $30$.
+**Lời giải.** 1. Nhiều nhất là $1$, vì đường thẳng $x=0$ cách đó $1$. Tại $(x,y)$ thì sợi dây dài $x$ dùng được, mà $x$ lớn hơn $0$. Vậy quanh mỗi điểm có một hình cầu nằm trong tập, nên tập này mở. 2. Phải. Trong mỗi hình cầu quanh $y$ với dây $r$ có một hình cầu dùng dây trong số ấy, vì có một số $\frac1n$ nhỏ hơn $r$. Vậy quanh mỗi điểm của mỗi khu phố có một hình cầu lấy từ thùng này. 3. Với $30$ thì đó là hình cầu của con quạ với dây $30$. Với $31$ thì là tất cả, vì không khoảng cách nào lớn hơn $30$.
 :::
 
 ## Ghi chú lịch sử
