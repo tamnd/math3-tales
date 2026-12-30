@@ -63,9 +63,15 @@ if __name__ == '__main__':
     assert term(9) == 10097890 == 11 * 917990 and all(term(p - 2) % p == 0 for p in range(5, 400) if primes(p) == [p])
     assert (HALF, THIRD, SIXTH) == (4, 5, 6) and 4 + 5 + 6 == 15 == 2 * 7 + 1 and [pow(a, 5, 7) for a in (2, 3, 6)] == [4, 5, 6]
     assert [pow(a, -1, 13) for a in (2, 3, 6)] == [7, 9, 11] and 7 + 9 + 11 == 2 * 13 + 1 and term(11) % 13 == 0
+    assert term(8) == 1686432 == 11 * 153312 and [n for n in range(1, 11) if term(n) % 11 == 0][0] == 8 and term(1) % 5 == 0
     # 2006: a square less one
     assert SQUARES == [(0, 4), (1, 11), (2, 37), (3, 137), (4, 529), (5, 2081)] and [x for x in range(2000) if isqrt(sides(x))**2 == sides(x)] == [0, 4]
     assert 23**2 == 529 and 22 * 24 == 528 == 16 * 33 and 24 == 8 * 3 and [m * m - 8 for m in (1, 3, 5)] == [-7, 1, 17]
+    for x in range(3, 30):  # the four lines: y² - 1 = 2^x (1 + 2^(x+1)) says 1 + m = 2^(x-2) (m² - 8), and 1 - m for the other neighbour
+        for m in range(1, 40, 2):
+            for sign in (-1, 1):
+                y = 2**(x - 1) * m + sign
+                assert y * y - 1 - 2**x * (1 + 2**(x + 1)) == 2**x * (2**(x - 2) * (m * m - 8) - 1 + sign * m)
     # the map
     assert len(MAP) == 12 and all(w in WAYS for v in MAP.values() for w in v)
     assert sum(len(v) == 2 for v in MAP.values()) == 6 and sum('return' in v for v in MAP.values()) == 6

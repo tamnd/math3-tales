@@ -8,7 +8,7 @@ from sums import HALF, MAP, SIXTH, START, THIRD, WAYS
 TEXT = {
     'en': dict(
         never='6 is never reached', tail='tail: 2 steps', loop=['the loop:', '100 steps'], step='step', same=['step 103 =', 'step 3'], sum='4 + 5 + 6 = 15 = 2 · 7 + 1', whole='one whole cake', dial='on the dial of 7', two='one two', three='three twos',
-        left='1 + m', right='m² − 8', ways=['return', 'depth', 'stair', 'new face', 'wheel', 'factors'],
+        left='1 + m', right='m² − 8', ways=['return', 'depth', 'twin', 'new face', 'wheel', 'factors'],
         road=[('The first question', 'where is the unknown?'), ('When is it back?', '2, 4, 1: never 6'), ('A tail and a loop', '3 + 103 = 106'), ('A half on a dial', '4 + 5 + 6 stops at 1'), ('A square less one', '22 · 24 = 16 · 33'), ('All twelve', 'six with one, six with two')],
         titles=['An old woman with a scarf, twelve ropes with locks, a boy who holds a toothed wheel to a bag, and a cat in front of it',
                 'A dial with the places 0 to 6. Arrows go from 2 to 4, from 4 to 1 and from 1 to 2. The place 6 is empty',
@@ -20,8 +20,8 @@ TEXT = {
                 'Six steps from the first question to all twelve ropes']),
     'vi': dict(
         never='không bao giờ đến 6', tail='đuôi: 2 bước', loop=['cái vòng:', '100 bước'], step='bước', same=['bước 103 =', 'bước 3'], sum='4 + 5 + 6 = 15 = 2 · 7 + 1', whole='tròn một cái bánh', dial='trên mặt số 7', two='một thừa số 2', three='ba thừa số 2',
-        left='1 + m', right='m² − 8', ways=['quay về', 'độ sâu', 'cầu thang', 'mặt mới', 'bánh xe', 'thừa số'],
-        road=[('Câu hỏi đầu tiên', 'số chưa biết ở đâu?'), ('Khi nào quay về?', '2, 4, 1: không có 6'), ('Cái đuôi và cái vòng', '3 + 103 = 106'), ('Một nửa trên mặt số', '4 + 5 + 6 dừng ở 1'), ('Bình phương bớt một', '22 · 24 = 16 · 33'), ('Đủ cả mười hai', 'sáu câu một, sáu câu hai')],
+        left='1 + m', right='m² − 8', ways=['quay về', 'độ sâu', 'song sinh', 'mặt mới', 'bánh xe', 'thừa số'],
+        road=[('Câu hỏi đầu tiên', 'số chưa biết ở đâu?'), ('Khi nào quay về?', '2, 4, 1: không có 6'), ('Cái đuôi và cái vòng', '3 + 103 = 106'), ('Một nửa trên mặt số', '4 + 5 + 6 dừng ở 1'), ('Bình phương bớt một', '22 · 24 = 16 · 33'), ('Đủ cả mười hai', 'sáu câu cần hai chìa')],
         titles=['Bà cụ trùm khăn, mười hai sợi dây có khóa, cậu bé áp bánh xe răng vào cái túi, trước túi là con mèo',
                 'Mặt số có các chỗ từ 0 đến 6. Mũi tên đi từ 2 sang 4, từ 4 sang 1, từ 1 sang 2. Chỗ số 6 bỏ trống',
                 'Con đường có hai bước lẻ, 978 và 484, rồi đi vào một vòng lớn ở số 352',

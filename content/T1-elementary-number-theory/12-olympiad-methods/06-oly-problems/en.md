@@ -11,7 +11,7 @@ Quennadom kept the bell of the fourth hill. She was an old woman with a scarf ro
 
 Not one of the slips named a tool. What can one hear in a riddle that does not say how it wants to be solved?
 
-![Figure 1. Under the roof of the tower. The wheel of seven has found out how many paws the cat has.](figs/01-en.svg)
+![Figure 1. Under the roof of the tower. The wheel of seven has found out how many paws the cat has, and the cat is out of the bag.](figs/01-en.svg)
 
 ## The first rope
 
@@ -39,9 +39,9 @@ Oliver kissed the wheel. He took the second slip, on which stood the number 1978
 |     And read the number four.
 |
 | It was correct. The cat sat down
-|     And stretched upon the floor.
-| Who looks before he turns a wheel
-|     Can see that there are four.
+|     And looked at him a while.
+| Who turns a wheel to count four paws
+|     Has walked an extra mile.
 :::
 
 Why had the wheel fitted the first rope? Quennadom had heard it in two places. The unknown number $n$ stood up in the exponent, and the riddle asked for a multiple. A power is a walk round a dial, so the first thing to ask is when the walk comes back. The 7 itself was written on the slip. This was the **sign** of the riddle: the place where the unknown stands, together with what is asked about it. A sign does not give the solution. It gives the first question.
@@ -58,7 +58,7 @@ The unknowns stand in the exponent again, and the last three digits are a place 
 | 2 | 1 | 20 | 2, 22 | 24 |
 | 3 | ? | ? | ? | ? |
 
-The walk has the form of a lasso. It has a tail, on which one steps only once, and a loop, on which one goes round for ever. The guess for three digits is a tail of 2 and a loop of 100. But two lines of a table are no reason. The reason appears if we subtract the two powers and take out what they share, with $k=n-m$:
+The walk has the form of a lasso. It has a tail, on which one steps only once, and a loop, on which one goes round for ever. The guess for three digits is a tail of 2 and a loop of 100. But two lines of a table prove nothing. The reason appears if we subtract the two powers and take out what they share, with $k=n-m$:
 
 $$1978^n-1978^m=1978^m\cdot(1978^k-1)$$
 
@@ -66,7 +66,7 @@ The three last digits are the same if this is a multiple of 1,000, which is $8\c
 
 The second factor is odd, for it is one less than an even number. All three twos must come from $1978^m$. Since $1978=2\cdot989$ has a single two, $m$ is at least 3. That is the tail.
 
-The first factor has no five, so all three fives must come from $1978^k-1$. On the wheel of 5 the powers of 1978 stop at 3, 4, 2, 1. The first five comes when $k$ is a multiple of 4, and for $k=4$ there is only one. What comes after that we know from Karrdom and his rope: each five in the exponent adds one five to the depth, and nothing else does. We need two more, so $k$ is a multiple of $4\cdot5\cdot5=100$. That is the loop.
+The first factor has no five, so all three fives must come from $1978^k-1$. On the wheel of 5 the powers of 1978 stop at 3, 4, 2, 1. The first five comes when $k$ is a multiple of 4, and for $k=4$ there is only one. From here on we take $1978^4$ as the base. It is one more than a multiple of 5, just as Karrdom's rule asks. So each five in the exponent adds one five to the depth, and nothing else does. We need two more, so $k$ is a multiple of $4\cdot5\cdot5=100$. That is the loop.
 
 ![Figure 3. The lasso of 1978 on the dial of 1,000. The steps 1 and 2 are the tail. Step 103 lands where step 3 was, at 352.](figs/03-en.svg)
 
@@ -83,7 +83,7 @@ Here one cannot hear at once where it leads. In such a case one writes down the 
 | The number | 10 | 48 | 250 | 1,392 | 8,050 |
 | Its primes | 2, 5 | 2, 3 | 2, 5 | 2, 3, 29 | 2, 5, 7, 23 |
 
-2, 3, 5 and 7 are there, and 11 is missing. Oliver wanted to write 11 down as an answer. Alice was not sure whether it was missing or only late. The 7 had come at $n=5$, two less than 7. The 5 stands at $n=3$, two less than 5. So for 11 she tried $n=9$, and there it was: $10{,}097{,}890=11\cdot917{,}990$.
+2, 3, 5 and 7 are there, and 11 is missing. Oliver wanted to write 11 down as an answer. Alice was not sure whether it was missing or only late. The 7 had come at $n=5$, two less than 7. The 5 stands at $n=1$, but also at $n=3$, two less than 5. So for 11 she tried $n=9$, and there it was: $10{,}097{,}890=11\cdot917{,}990$. It had even come one number earlier, for $n=8$ gives $1{,}686{,}432=11\cdot153{,}312$. So $n=9$ is not the first time, but a time on which one can rely.
 
 What happens at $n=p-2$? Let $p$ be a prime greater than 3. By Fermat's little theorem, $2^{p-1}$ stops at 1 on the dial of $p$, and so do $3^{p-1}$ and $6^{p-1}$. At $p-2$ we are one step earlier. So $2^{p-2}$ stands at the place that gives 1 if it is doubled. On the dial of 7 this is 4, for $2\cdot4=8$. It does the work of a half. In the same way $3^{p-2}$ does the work of a third, on the dial of 7 it is 5, and $6^{p-2}$ does the work of a sixth, there it is 6.
 
@@ -116,11 +116,25 @@ For $x=4$ this is $22\cdot24=16\cdot33$. How are the four twos of the 16 shared 
 
 ![Figure 5. The neighbours of 23 taken apart. The 22 has one two, and the 24 has the other three.](figs/05-en.svg)
 
-It is the same for each $x\ge3$. The number $y$ is odd, one neighbour has one two, and the other has $x-1$ of them. So this neighbour is $2^{x-1}m$ with an odd $m$, and $y$ is one more or one less. Let us take $y=2^{x-1}m-1$, put it into the equation and divide by $2^x$. What remains is
+Let us do $x=4$ once more, line by line, as if we did not know the 23.
+
+1. The neighbour with three twos is $8m$ with an odd $m$. Let $y$ be one less, so $y=8m-1$.
+2. Then $y^2-1=(8m-1)^2-1=64m^2-16m$, and this must be $16\cdot33$.
+3. Divide by 16. This leaves $4m^2-m=33$.
+4. Since $33=1+4\cdot8$, we can write $1+m=4\cdot(m^2-8)$. For $m=3$ both sides are 4, and $y=8\cdot3-1=23$.
+
+It is the same for each $x\ge3$. The number $y$ is odd, one neighbour has one two, and the other has $x-1$ of them.
+
+1. The neighbour with many twos is $2^{x-1}m$ with an odd $m$. Let $y$ be one less, so $y=2^{x-1}m-1$.
+2. Then $y^2-1=2^{2x-2}m^2-2^xm$, and this must be $2^x\cdot(1+2^{x+1})$.
+3. Divide by $2^x$. This leaves $2^{x-2}m^2-m=1+2^{x+1}$.
+4. Since $2^{x+1}=2^{x-2}\cdot8$, we can put the two terms with $2^{x-2}$ together:
 
 $$1+m=2^{x-2}\cdot(m^2-8)$$
 
-On the left stands a number that grows slowly with $m$. On the right stands almost its square. For $m=1$ the right side is negative. For $m=3$ we have $4=2^{x-2}\cdot1$, so $x=4$ and $y=8\cdot3-1=23$. For $m=5$ the bracket is already 17 against 6 on the left, and from there on it only gets further ahead. In the other case, $y=2^{x-1}m+1$, the left side becomes $1-m$. For $m=1$ it is 0 and the right side is not, and for larger $m$ it is negative while the right side is positive. So $x=0$ and $x=4$ are all.
+On the left stands a number that grows slowly with $m$. On the right stands almost its square. For $m=1$ the right side is negative. For $m=3$ we have $4=2^{x-2}\cdot1$, so $x=4$ and $y=8\cdot3-1=23$. For $m=5$ the bracket is already 17 against 6 on the left, and from there on it only gets further ahead.
+
+In the other case $y$ is one more than its neighbour, $y=2^{x-1}m+1$. The same four lines give $1-m$ on the left. For $m=1$ it is 0 and the right side is not, and for larger $m$ it is negative while the right side is positive. So nothing new comes from there. The cases $x=0$, $1$ and $2$ were tried in the table. So $x=0$ and $x=4$ are all.
 
 ![Figure 6. The two sides without the power of 2. Only at m = 3 is the bracket positive and not yet too large.](figs/06-en.svg)
 
@@ -137,9 +151,9 @@ By now all of them were listening. They sorted the other slips by their signs be
 | "Show that it is never so" | Which wheel has a gap? |
 | A square next to a product or a power | Can it be split into two factors? |
 
-Two slips were old acquaintances, the one from Karrdom's wall and the one from Madam Lennadom's door. The others were new, but some of them had a familiar voice. Three needed a stair of twins, and one of these stairs ran down over the Fibonacci numbers 8, 5, 3, 2, 1, in which each is the sum of the two after it. By our own count, six of the twelve open with one tool and six need two.
+Two slips were old acquaintances, the one from Karrdom's wall and the one from Madam Lennadom's door. The others were new, but some of them had a familiar voice. Three needed a stair of twins, and one of these stairs ran down over the Fibonacci numbers 8, 5, 3, 2, 1, in which each is the sum of the two after it. By our own count, six of the twelve open with one tool and six need two. How they opened six of the locks is not told here, those of 1981, 1986, 1999, 2000, 2003 and 2007. The one of 1986 waits in the workshop.
 
-![Figure 7. Our map of the twelve riddles, named after their years. Another solution of the same riddle can have other marks.](figs/07-en.svg)
+![Figure 7. Our map of the twelve riddles, named after their years. The columns are the six questions of the table, and the number in a box says how many tools the riddle needs. The wheel is marked only where a gap decides. In 1964 it only showed when the walk comes back. Another solution can have other marks.](figs/07-en.svg)
 
 The table has a limit. A sign can lead the wrong way, and many riddles have none of these six. Then the small cases are still there. They cost only paper, and they show what one would have to prove.
 
@@ -187,12 +201,12 @@ These are the twelve riddles in short. All letters are positive integers, and $p
 | Year, problem | The riddle | The answer |
 |---|---|---|
 | 1964, 1 | $7\mid2^n-1$, and $7\mid2^n+1$? | $3\mid n$, and never |
-| 1978, 1 | $1978^m$ and $1978^n$ end alike in three digits | $m+n=106$ |
+| 1978, 1 | $1978^m$ and $1978^n$, $m<n$, end alike in three digits: least $m+n$? | 106 |
 | 1981, 3 | $(n^2-mn-m^2)^2=1$, $m,n\le1981$: largest $m^3+n^3$? | $987^3+1597^3$ |
 | 1986, 1 | $d$ is not 2, 5, 13: among 2, 5, 13, $d$, is some $ab-1$ no square? | yes, always |
 | 1988, 6 | $\frac{a^2+b^2}{ab+1}$ is whole | then it is a square |
 | 1990, 3 | $n^2\mid2^n+1$, $n>1$ | $n=3$ |
-| 1999, 4 | $n^{p-1}\mid(p-1)^n+1$, $n\le2p$ | $(1,p)$, $(2,2)$, $(3,3)$ |
+| 1999, 4 | $n^{p-1}\mid(p-1)^n+1$, $n\le2p$: which $(n,p)$? | $(1,p)$, $(2,2)$, $(3,3)$ |
 | 2000, 5 | $n\mid2^n+1$ with exactly 2,000 different primes in $n$? | yes |
 | 2003, 6 | For each $p$ a $q$ that divides no $n^p-p$? | yes |
 | 2005, 4 | coprime to all $2^n+3^n+6^n-1$ | 1 |
