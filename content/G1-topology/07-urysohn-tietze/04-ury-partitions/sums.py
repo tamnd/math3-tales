@@ -9,6 +9,8 @@ SHOW = [F(1), F(2), F(5, 2), F(3), F(7, 2)]
 SEAM = [F(9, 2), F(5), F(11, 2), F(6), F(13, 2), F(7), F(15, 2)]
 FAIR = [F(41, 10), F(43, 10), F(57, 10), F(59, 10), F(61, 10), F(63, 10), F(77, 10), F(79, 10)]
 
+PAINTER2 = [(.2, 5.8), (1.2, 4), (1.5, 3.6)]  # his large, middle and small region after both rounds
+
 
 def near(x):
     """The painters whose region contains x."""
@@ -57,6 +59,8 @@ if __name__ == '__main__':
     assert [green(x) for x in SEAM] == [0, F(1, 5), F(2, 5), F(1, 2), F(3, 5), F(4, 5), 1]
     # a share that is 0 at the edge of the region only: share t, paint 1/t, product 1 for each t > 0
     assert all(F(1, k) * k == 1 for k in range(1, 100))
+    # both rounds: middle regions [0, 2), (1.2, 4), (3.2, 6), then painter 1 stops at 1.8, so painter 2 must keep 1.8 to 3.2
+    assert .2 < 1.2 < 1.5 < 1.8 < 3.2 < 3.6 < 4 < 5.8
     # only painter 1 reaches the places from 0 to 0.2. If he stops at 2, only painter 2 reaches the places from 2 to 2.2
     assert CENTRES[1] - REACH == F(1, 5) and CENTRES[2] - REACH == F(11, 5)
     # question 1 and question 3

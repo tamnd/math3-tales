@@ -3,7 +3,7 @@ title: Six Painters and One Wall
 form: 2
 ---
 
-At noon on Saturday the ballroom of the hotel held six painters, five of whom Victor had borrowed, and one ladder. The wall was thirty-six metres long, with thirteen flat pillars numbered from $0$ to $12$. A river was to run along all of it. Painters 1, 2 and 3 had started at the left end, 4, 5 and 6 at the right end, and by four o'clock the two halves met at pillar $6$. The left half of the river was blue. The right half was green. Nobody had done anything wrong, for the order said only "water".
+At noon on Saturday the ballroom of the hotel held six painters, five of whom Victor had borrowed, and six ladders on wheels. The wall was thirty-six metres long, with thirteen flat pillars numbered from $0$ to $12$. A river was to run along all of it. Painters 1, 2 and 3 had started at the left end, 4, 5 and 6 at the right end, and by four o'clock the two halves met at pillar $6$. The left half of the river was blue. The right half was green. Nobody had done anything wrong, for the order said only "water".
 
 Then the shouting began. Whose colour goes over whose, and up to where?
 
@@ -11,13 +11,13 @@ How can six people paint one wall, so that nobody sees where one stops and the n
 
 ## Where each one can reach
 
-Professor Abel first wanted to know who can work where. Each painter had a stool in front of his own pillar, painter 1 at pillar $1$, painter 2 at pillar $3$, and so on up to painter 6 at pillar $11$. From the stool he reached a little less than $2.8$ to each side, counted in pillars. So painter 3, at pillar $5$, reaches all places from $2.2$ to $7.8$, without the two ends. This is his **region**, and since the ends are missing it is **open**: around each place in it there is some room that also belongs to it. (The regions of painters 1 and 6 end with the wall itself. Behind that there is no wall, so nothing is missing there.) We call the regions $U_1,U_2,\dots,U_6$. Together they cover the wall.
+Professor Abel first wanted to know who can work where. Each ladder was tied with a rope to the foot of its own pillar, so that nobody could roll away with the wrong colour. Painter 1 stood at pillar $1$, painter 2 at pillar $3$, and so on up to painter 6 at pillar $11$. The rope let each of them work a little less than $2.8$ to each side, counted in pillars. So painter 3, at pillar $5$, reaches all places from $2.2$ to $7.8$, without the two ends. This is his **region**, and since the ends are missing it is **open**: around each place in it there is some room that also belongs to it. (The regions of painters 1 and 6 end with the wall itself. Behind that there is no wall, so nothing is missing there.) We call the regions $U_1,U_2,\dots,U_6$. Together they cover the wall.
 
 ![Figure 1. The wall with its pillars, the six regions, and the seam of the river at pillar 6. A place with an empty ring does not belong to the region.](figs/01-en.svg)
 
 The regions overlap. At each place of the wall there are one, two or three painters who can reach it, and that was why they were shouting. Each of them wanted one line on the wall, with himself on one side of it. But wherever such a line runs, blue meets green there.
 
-Oliver wanted to be fair. At each place all painters who reach it should mix their paint in equal parts. Two painters take a half each, three take a third each. That is hard to object to, and Alice walked along the wall with him and wrote down how much green there would be.
+Oliver wanted to be fair. At each place all painters who reach it should mix their paint in equal parts. Two painters take a half each, three take a third each. Alice wrote down how much green there would be.
 
 | Place | 4.1 | 4.3 | 5.7 | 5.9 | 6.1 | 6.3 | 7.7 | 7.9 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -30,7 +30,7 @@ At $4.2$ painter 4 comes in, and he comes in with a full third. So the river lea
 
 ## Come in with nothing
 
-It was the piano player who helped, without meaning to. He was practising for the evening, and he let one song die away while the next one grew. Alice listened. The new song did not begin loud. It began with nothing.
+It was the piano player who helped, without meaning to. He was practising for the evening, and he let one song die away while the next one grew. Alice listened. She could not say when the new song had begun. It must have begun with nothing.
 
 So each painter $i$ gets a **share** $\varphi_i(x)$ at each place $x$, a number from $0$ to $1$ that says how much of the paint there is his. The shares may change from place to place, but without an edge, and they obey two rules. At each place the six shares add up to $1$:
 
@@ -44,7 +44,7 @@ Give each painter a brush with a strength $\psi_i(x)$. It is $1$ near his pillar
 
 $$\varphi_i(x)=\frac{\psi_i(x)}{\psi_1(x)+\dots+\psi_6(x)}.$$
 
-At pillar $3$ this gives $\frac15$, $\frac35$ and $\frac15$, and these add up to $1$. They must, because a sum that is divided by itself is $1$.
+At pillar $3$ this gives $\frac15$, $\frac35$ and $\frac15$, and these add up to $1$. They must, because a sum that is divided by itself is $1$. And the shares have no edge. The brushes have none, so their sum has none either. Where such a sum is not $0$, a small change of the brush and of the sum makes only a small change of the quotient.
 
 | Place | Brushes 1, 2, 3 | Sum | Share 1 | Share 2 | Share 3 |
 |---:|---|---:|---:|---:|---:|
@@ -56,12 +56,12 @@ At pillar $3$ this gives $\frac15$, $\frac35$ and $\frac15$, and these add up to
 
 ![Figure 3. Above, the six brushes. Below, the six shares on top of each other. At each place they fill the height 1.](figs/03-en.svg)
 
-The division is allowed only if the sum is nowhere $0$. That is why the brushes have to be strong enough that at each place at least one of them is at work.
+So the sum must be nowhere $0$. At each place at least one brush has to be at work.
 
 ::: {.verse}
-**One Ladder**
+**Wet with Paint**
 
-| Six painters quarrelled, wet with paint,
+| Six painters stood and shouted loud
 | Who was to stop, and where.
 | "The wall," said one, "is mine to here."
 | "No," said another, "there."
@@ -94,7 +94,7 @@ Because a painter knows his picture only inside his region, and near its edge an
 
 ![Figure 5. On the left the share is 0 only at the edge, and share times picture leaps. On the right the share stops earlier, and the leap is gone.](figs/05-en.svg)
 
-So one looks at the places where a share is not $0$, together with all places to which they come arbitrarily near. This closed set is the **support** of the share. It has to lie inside the region, with its edge. For painter 3 the support goes from $2.5$ to $7.5$, both ends with it, and the region from $2.2$ to $7.8$. Between the two there is some room in which he does nothing, and there no accident can happen.
+So one looks at the places where a share is not $0$, together with all places to which they come arbitrarily near. This closed set is the **support** of the share. It has to lie inside the region, with its edge. For painter 3 the support goes from $2.5$ to $7.5$, both ends with it, and the region from $2.2$ to $7.8$. Between the two there is some room in which he does nothing, and nothing can happen there.
 
 ## The same thing without a ruler
 
@@ -104,21 +104,21 @@ The world must be **normal**: single points are closed, and two closed sets with
 
 One can't let all painters draw back at once, each to the places that only he can reach. Painter 1 would keep the wall from $0$ to $0.2$, and right after it there would be a hole. They must do it one after the other. Painter 1 looks at the places that no other region contains. They go from $0$ to $0.2$, a closed set inside $U_1$. Between this set and $U_1$ there is room for an outline, and he draws it, say at $2$. That is his smaller region, and the wall is still covered. Now painter 2 does the same, with the smaller region of painter 1 already in place. The places from $2$ to $2.2$ are reached by nobody but him, so he must keep these, and the rest is up to him. After six turns each one has a smaller region, its edge lies inside the old one, and no hole has opened at any moment.
 
-![Figure 6. Drawing back in turns. Orange is what only one painter reaches at his turn. He must keep it.](figs/06-en.svg)
+![Figure 6. Drawing back in turns. Orange is what only one painter reaches at his turn. He must keep it. Below, painter 2 after both rounds, with his three regions and his brush.](figs/06-en.svg)
 
-They do this twice. The smallest pieces are where the brush has the strength $1$, and outside the middle ones it is $0$. Six brushes, one division, and the shares are ready.
+They do all this twice. Now each painter has three regions, one inside the other: the large old one, a middle one and a small one. In the small region, with its edge, his brush has the strength $1$. Outside the middle one it is $0$. The small regions cover the wall, so at each place some brush is at work, and the division gives the shares.
 
-With only two painters this is an old friend. Let painter 1 reach everything except a black island $A$, and painter 2 everything except a white island $B$. On $A$ painter 1 has the share $0$. On $B$ he is alone and has the share $1$. So his share is a painting from black to white without an edge. Partitions of unity contain Urysohn's lemma, just as they are made from it.
+With only two painters this is an old friend. Let painter 1 reach everything except a black island $A$, and painter 2 everything except a white island $B$. On $A$ painter 1 has the share $0$. On $B$ painter 2 can't work, so painter 1 is alone there and has the share $1$. So his share is a painting from black to white without an edge. The shares give Urysohn's lemma back.
 
 ## A globe from two maps
 
-Professor Abel had brought a globe. No flat map can show all of it without a tear, he said, but two maps do it: one for everything except the south pole, one for everything except the north pole. Each map has a region that is open, and the two cover the globe. Whatever can be drawn on each map by itself, a temperature for example, can now be mixed with two shares into one picture on the whole globe. That is what partitions of unity are for in all of geometry. One works on small flat pieces, where it is easy, and the shares put the pieces together.
+Professor Abel had brought a globe. No flat map can show all of it without a tear, he said, but two maps do it: one for everything except the south pole, one for everything except the north pole. Each map has a region that is open, and the two cover the globe. Now somebody wants a rule that says how long each small step on the globe is. Each map has such a rule, read off from the squared paper on which it is drawn. But a flat map shows some lengths wrongly, and where the two maps overlap, their rules do not agree. Mixed with two shares they become one rule for the whole globe, without a seam. Geometers use partitions of unity for work of this kind.
 
 ![Figure 7. Two maps, two shares. The darker a map is drawn, the larger its share. At each place of the globe the shares add up to 1.](figs/07-en.svg)
 
-Many programs that join photographs into one wide picture do the same. In the overlap of two photographs they do not cut. They let one fade while the other grows, with weights that add up to $1$.
+Many programs that join photographs into one wide picture do the same. In the overlap they let one photograph fade while the other grows, with weights that add up to $1$.
 
-And if a wall needs infinitely many painters? Then a sum of infinitely many shares has to make sense, and one asks for more: around each place there must be some room in which only finitely many of them work. Which worlds allow this is a question for Chapter 10.
+And if a wall needs infinitely many painters? Then a sum of infinitely many shares has to make sense, and one asks for more: around each place there must be some room in which only finitely many of them work. A wall without an end, with a painter at every second pillar, is of this kind, for no place has more than three painters. Which other worlds allow it is a question for another day.
 
 ## The road so far
 
@@ -156,7 +156,7 @@ How to read the signs. $\varphi$ is the Greek letter phi, and $\psi$ in the stor
 |---|---|---|
 | Shares that add up to $1$ | Six painters, one river | Many local pictures become one |
 | Make brushes, then divide by the sum | $1$, $\frac13$, $\frac13$ become $\frac35$, $\frac15$, $\frac15$ | It is easy to get a sum of exactly $1$ |
-| The support lies in the region | Painter 5 stops before the edge | No accident at the edge |
+| The support lies in the region | Painter 5 stops before the edge | No leap at the edge |
 | Smaller regions, one after the other | What only one painter can reach | No hole opens |
 | Two painters | A black and a white island | Urysohn's lemma comes back |
 
@@ -176,6 +176,6 @@ How to read the signs. $\varphi$ is the Greek letter phi, and $\psi$ in the stor
 
 ## History notes
 
-**Fifteen years alone.** Isaac Schoenberg was born in Romania and became a mathematician in America. In the Second World War he worked for the Ballistic Research Laboratory of the army, from 1943 to 1945, and there he began with splines. These are smooth curves that are put together from simple pieces. His two basic papers appeared in 1946, and for about fifteen years he had the subject to himself. Then computers came, and splines were used everywhere to draw curves and to fit them to data. The simplest building pieces of splines are brushes in a row, like those of the six painters: each one grows and fades again, and at each place they add up to $1$.
+**Fifteen years alone.** Isaac Schoenberg was born in Romania and became a mathematician in America. In the Second World War he worked for the Ballistic Research Laboratory of the army, from 1943 to 1945, and there he began with splines. These are smooth curves that are put together from simple pieces. His two basic papers appeared in 1946, and for about fifteen years he had the subject almost to himself. Then computers came, and splines were used everywhere to draw curves and to fit them to data. The simplest building pieces of splines are brushes in a row, like those of the six painters: each one grows and fades again, and at each place they add up to $1$.
 
 *Source: J J O'Connor and E F Robertson, Isaac Jacob Schoenberg, MacTutor History of Mathematics Archive, University of St Andrews, mathshistory.st-andrews.ac.uk.*

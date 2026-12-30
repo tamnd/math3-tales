@@ -2,27 +2,27 @@ from math import cos, radians, sin
 
 from kit import cat
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
-from sums import CENTRES, OUT, REACH, WALL, brush, fair_green, green, shares
+from sums import CENTRES, OUT, PAINTER2, REACH, WALL, brush, fair_green, green, shares
 
 GREEN = '#2f8f5b'  # always with a label beside it, or as a mixture with blue
 TEXT = {
     'en': dict(painter='painter', pillar='pillar', region='regions', river='river', seam='the seam', place='place on the wall', part='green part', equal='equal shares', brush='strength', stack='share', fade='from blue to green over 3 pillar widths',
                only0='share is 0 only at the edge', stops='share stops before the edge', edge='edge of the region', inside='inside', outside='outside', sh='share', pic='picture', prod='share × picture', supp='end of the support',
-               before='before', turn1='after turn 1', turn2='after turn 2', keep='only one painter', smaller='smaller region',
-               north='map 1', south='map 2', nomap1='without the south pole', nomap2='without the north pole', np='N', sp='S', sum_='share 1 + share 2 = 1', equator='equator: 1/2 and 1/2',
+               before='before', turn1='after turn 1', turn2='after turn 2', keep='only one painter', both_='after both rounds: painter 2', sizes=['large', 'middle', 'small'],
+               north='map 1', south='map 2', nomap1='without the south pole', nomap2='without the north pole', np='N', sp='S', sum_='together 1 everywhere', equator='equator: 1/2 and 1/2',
                road_=[('Six regions', 'open, they cover'), ('Equal shares', 'four new leaps'), ('Come in with nothing', 'share grows from 0'), ('Divide by the sum', 'the shares give 1'), ('Stop before', 'support in region'), ('Many pictures', 'become one')],
                titles=['A wall with thirteen pillars, six overlapping regions and a river that is blue on the left and green on the right', 'Steps of the green part at 4.2, 5.8, 6.2 and 7.8', 'Six brushes, and below them six shares that fill the height 1', 'The green part grows from 0 to 1 between the places 4.5 and 7.5, and the river below it',
                        'Two times a share, a picture and their product near the edge of a region', 'Three stages of the wall with regions that become smaller one after the other', 'Two globes with the two shares and a globe with their sum', 'Six steps of the tale']),
     'vi': dict(painter='họa sĩ', pillar='cột', region='vùng', river='sông', seam='chỗ giáp', place='chỗ trên tường', part='phần màu lục', equal='chia đều', brush='độ mạnh', stack='phần', fade='từ lam sang lục, dài ba khoảng cột',
                only0='phần chỉ về 0 ở đúng mép', stops='phần dừng trước mép', edge='mép của vùng', inside='trong vùng', outside='ngoài vùng', sh='phần', pic='tranh', prod='phần × tranh', supp='mép của giá',
-               before='lúc đầu', turn1='sau lượt 1', turn2='sau lượt 2', keep='chỉ một họa sĩ', smaller='vùng nhỏ',
-               north='bản đồ 1', south='bản đồ 2', nomap1='trừ cực Nam', nomap2='trừ cực Bắc', np='B', sp='N', sum_='phần 1 + phần 2 = 1', equator='xích đạo: 1/2 và 1/2',
+               before='lúc đầu', turn1='sau lượt 1', turn2='sau lượt 2', keep='chỉ một họa sĩ', both_='sau cả hai lần thu: họa sĩ 2', sizes=['vùng lớn', 'vùng vừa', 'vùng nhỏ'],
+               north='bản đồ 1', south='bản đồ 2', nomap1='trừ cực Nam', nomap2='trừ cực Bắc', np='B', sp='N', sum_='chỗ nào cũng bằng 1', equator='xích đạo: 1/2 và 1/2',
                road_=[('Sáu vùng', 'mở, phủ kín tường'), ('Chia đều', 'thêm bốn chỗ nhảy'), ('Bước vào tay không', 'phần lớn dần từ 0'), ('Chia cho tổng', 'cộng lại bằng 1'), ('Dừng trước mép', 'giá nằm trong vùng'), ('Nhiều bức tranh', 'thành một bức')],
                titles=['Bức tường có mười ba cột, sáu vùng chồng lên nhau và dòng sông bên trái xanh lam, bên phải xanh lục', 'Phần màu lục nhảy bậc ở 4,2; 5,8; 6,2 và 7,8', 'Sáu cây cọ, bên dưới là sáu phần lấp đầy chiều cao 1', 'Phần màu lục tăng từ 0 đến 1 giữa chỗ 4,5 và chỗ 7,5, bên dưới là dòng sông',
                        'Hai lần vẽ phần, tranh và tích của chúng ở gần mép vùng', 'Ba giai đoạn của bức tường, các vùng nhỏ lại lần lượt', 'Hai quả cầu với hai phần và một quả cầu với tổng', 'Sáu bước của truyện']),
 }
 X0, UNIT = 62, 49
-FILLS = [('#2a6fbb', .85), ('#2a6fbb', .5), ('#2a6fbb', .22), ('#d9730d', .22), ('#d9730d', .5), ('#d9730d', .85)]
+FILLS = [('#2a6fbb', .85), ('#2a6fbb', .5), ('#2a6fbb', .22), (GREEN, .22), (GREEN, .5), (GREEN, .85)]
 
 
 def at(x):
@@ -102,7 +102,7 @@ def fair(t, num):
 def brushes(t, num):
     s = Sheet(700, 440)
     graph(s, 40, 130, num, '', (0, 1))
-    s.text(at(0), 18, t['brush'], at='start', size=14)
+    s.text(at(0), 13, t['brush'], at='start', size=14)
     grid = [k / 20 for k in range(WALL * 20 + 1)]
     for i in range(6):
         fill, dark = FILLS[i]
@@ -168,7 +168,7 @@ def stop(t, num):
 
 
 def back(t, num):
-    s = Sheet(700, 400)
+    s = Sheet(700, 580)
     stages = [('before', [3.8, 5.8, 7.8], [.2, 2.2], (0, .2)), ('turn1', [2, 5.8, 7.8], [.2, 2.2], (2, 2.2)), ('turn2', [2, 4, 7.8], [1.2, 2.2], (4, 4.2))]
     u, x0 = 74, 40
     for n, (name, ends, starts, only) in enumerate(stages):
@@ -188,9 +188,22 @@ def back(t, num):
         a, b = only
         s.line(x0 + a * u, base, x0 + b * u, base, ORANGE, 9)
     s.text(x0 + 2.1 * u + 14, 40 + 116 + 88, t['keep'], size=14, at='start')
+    s.text(x0, 392, t['both_'], at='start', bold=True, size=15)
+    for k, (a, b) in enumerate(PAINTER2):
+        row = 412 + 24 * k
+        s.line(x0 + a * u, row, x0 + b * u, row, BLUE, 4 + 2 * k)
+        for x in (a, b):
+            s.add(f'<circle cx="{x0 + x * u:.1f}" cy="{row}" r="5" fill="#fff" stroke="{BLUE}" stroke-width="2.5"/>')
+        s.text(x0 + 6 * u, row + 5, t['sizes'][k], at='start', size=14)
+    (_, _), (a, b), (c, d) = PAINTER2
+    for x in (a, b, c, d):
+        s.line(x0 + x * u, 436 if x in (a, b) else 460, x0 + x * u, 538, GREY, 1.2, '3 4')
+    s.curve([(x0, 538), (x0 + a * u, 538), (x0 + c * u, 488), (x0 + d * u, 488), (x0 + b * u, 538), (x0 + 8 * u, 538)], ORANGE, 3)
+    s.text(x0 + 2.55 * u, 480, '1', size=14, bold=True)
+    s.text(x0 + 6 * u, 526, t['brush'], at='start', size=14)
     for k in range(9):
-        s.line(x0 + k * u, 356, x0 + k * u, 361, GREY, 1.5)
-        s.text(x0 + k * u, 378, num(k), size=14)
+        s.line(x0 + k * u, 540, x0 + k * u, 545, GREY, 1.5)
+        s.text(x0 + k * u, 562, num(k), size=14)
     return s
 
 
@@ -204,7 +217,7 @@ def globe(t, num):
         for k in range(36):
             a, b = radians(-90 + 5 * k), radians(-85 + 5 * k)
             v = share(-87.5 + 5 * k)
-            part = [(v, BLUE)] if n == 0 else [(1 - v, ORANGE)] if n == 1 else [(v, BLUE), (1 - v, ORANGE)]
+            part = [(v, BLUE)] if n == 0 else [(1 - v, ORANGE)] if n == 1 else [(1, '#8a9099')]
             for level, colour in part:
                 if level > 0:
                     s.poly([(cx - r * cos(a), 140 - r * sin(a)), (cx + r * cos(a), 140 - r * sin(a)), (cx + r * cos(b), 140 - r * sin(b)), (cx - r * cos(b), 140 - r * sin(b))], colour, opacity=.85 * level)
