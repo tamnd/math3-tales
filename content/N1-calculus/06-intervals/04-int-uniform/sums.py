@@ -51,7 +51,8 @@ if __name__ == '__main__':
     assert all((sqrt(x) - sqrt(y))**2 <= abs(x - y) + 1e-12 for x in grid[::4] for y in grid)
     assert sqrt(.01) == .1 and round(sqrt(.26) - .5, 4) == .0099 and isqrt(10**4) == 100
     # the endless square
-    assert all((n + F(1, n))**2 - n**2 == 2 + F(1, n * n) for n in range(1, 50)) and (10 + F(1, 10))**2 - 100 == F('2.01') and (1000 + F(1, 1000))**2 - 1000**2 > 2
+    assert all((n + F(1, n))**2 - n**2 == 2 + F(1, n * n) for n in range(1, 50)) and (10 + F(1, 10))**2 - 100 == F('2.01')
+    assert (1000 + F(1, 1000))**2 - 1000**2 > 2
     # x squared on [0, 1]: the table with the step 0.005
     assert all(abs(x * x - y * y) <= 2 * abs(x - y) + 1e-12 for x in grid[::4] for y in grid) and 1 / .005 + 1 == 201
     # the questions: x cubed on [-1, 1], the wall from 0.01 km on

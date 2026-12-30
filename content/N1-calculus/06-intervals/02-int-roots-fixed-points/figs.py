@@ -2,7 +2,7 @@
 from fractions import Fraction as F
 
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
-from sums import SAME, apart, between, climb, DOWN, UP, rope
+from sums import DOWN, SAME, UP, apart, between, climb, rope
 
 TEXT = {
     'en': dict(

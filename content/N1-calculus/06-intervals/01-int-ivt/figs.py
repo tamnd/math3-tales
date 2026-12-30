@@ -72,7 +72,7 @@ def two_heights(t, num):
 def strips(t, num):
     s, x0, k = Sheet(700, 344), 66, 570 / 3200
     s.text(x0 + 285, 22, t['kept'], bold=True)
-    for i, (a, b, m, v) in enumerate(READINGS[:6]):
+    for i, (a, b, m, _) in enumerate(READINGS[:6]):
         y = 44 + i * 38
         s.rect(x0 + float(a) * k, y, float(b - a) * k, 20, BLUE, opacity=.3, r=2)
         s.line(x0 + float(a) * k, y, x0 + float(a) * k, y + 20, BLUE, 4)
