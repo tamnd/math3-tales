@@ -8,16 +8,16 @@ from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
 from sums import cat, needle, rim
 
 TEXT = {
-    'en': dict(titles=['The way of the red mark, with a corner at ten', 'The height of the cat, with a leap at ten', 'The crack in the plate, with lines from the middle', 'The needle between two boards and between two curves', 'Two rooms, one inside the other', 'The steps of the tale'],
-               way='way of the mark (m)', time='time (s)', left='slope 0', right='slope 2', corner='corner', height='height (m)', bench='on the bench', top='on the cupboard', middle='middle', slopes='slope',
-               boards='between two boards', curves='between two curves', hinge='hinge', cont='no jump at the point', diff='with a derivative', out='with a jump', cork='the cork at 10', damp='needle between curves', wheel='the wheel at 10', crack='the crack at 0', shake='needle between boards', cats='the cat', letters='the postage', road=[
-                   ('Two answers', '0 before and 2 after'), ('A leap', 'the averages run away'), ('The theorem', 'quotient times h'), ('Not backwards', 'corner, upright, trembling'),
+    'en': dict(titles=['The distance of the red mark, with a corner at ten', 'The height of the cat, with a leap at ten', 'The crack in the plate, with lines from the middle', 'A line between two laths and between two curves', 'Two rooms, one inside the other', 'The steps of the tale'],
+               way='distance of the mark (m)', time='time (s)', left='slope 0', right='slope 2', corner='corner', height='height (m)', bench='on the bench', top='on the cupboard', middle='middle', slopes='slope',
+               boards='between two laths', curves='between two curves', hinge='nail', cont='no jump at the point', diff='with a derivative', out='with a jump', cork='the cork at 10', damp='weevil between curves', wheel='the wheel at 10', crack='the crack at 0', shake='weevil between laths', cats='the cat', letters='the postage', road=[
+                   ('Two answers', '0 before and 2 after'), ('A leap', 'the averages have no limit'), ('The theorem', 'quotient times h'), ('Not backwards', 'corner, upright, trembling'),
                    ('Damping', 'held between two curves'), ('The place itself', 'back to the quotient')]),
-    'vi': dict(titles=['Quãng đường của vạch đỏ, gãy ở giây thứ mười', 'Độ cao của con mèo, nhảy ở giây thứ mười', 'Vết nứt trên đĩa và các đường kẻ từ tâm', 'Cây kim giữa hai tấm ván và giữa hai đường cong', 'Hai căn phòng, phòng này nằm trong phòng kia', 'Các bước của câu chuyện'],
-               way='quãng đường của vạch đỏ (m)', time='thời gian (s)', left='độ dốc 0', right='độ dốc 2', corner='chỗ gãy', height='độ cao (m)', bench='trên ghế dài', top='trên nóc tủ', middle='tâm đĩa', slopes='độ dốc',
-               boards='giữa hai tấm ván', curves='giữa hai đường cong', hinge='bản lề', cont='không nhảy tại điểm ấy', diff='có đạo hàm', out='có bước nhảy', cork='nút bấc ở 10', damp='kim giữa hai đường cong', wheel='bánh xe ở 10', crack='vết nứt ở 0', shake='kim giữa hai tấm ván', cats='con mèo', letters='tiền tem', road=[
-                   ('Hai câu trả lời', 'trước là 0, sau là 2'), ('Bước nhảy', 'số trung bình chạy mất'), ('Định lý', 'tỉ sai phân nhân h'), ('Không đọc ngược', 'gãy, dựng đứng, rung'),
-                   ('Rung tắt dần', 'kẹp giữa hai đường cong'), ('Đúng chỗ ấy', 'quay về tỉ sai phân')]),
+    'vi': dict(titles=['Quãng đường của vạch đỏ, điểm gãy tại 10', 'Độ cao của con mèo, nhảy tại 10', 'Vết nứt trên đĩa và các đường kẻ từ tâm', 'Vệt chân giữa hai thanh gỗ và giữa hai đường cong', 'Hai căn phòng, phòng này nằm trong phòng kia', 'Các bước của câu chuyện'],
+               way='quãng đường của vạch đỏ (m)', time='thời gian (s)', left='độ dốc 0', right='độ dốc 2', corner='điểm gãy', height='độ cao (m)', bench='trên ghế dài', top='trên nóc tủ', middle='tâm đĩa', slopes='độ dốc',
+               boards='giữa hai thanh gỗ', curves='giữa hai đường cong', hinge='đinh', cont='không nhảy tại điểm ấy', diff='có đạo hàm', out='có bước nhảy', cork='nút bấc tại 10', damp='mọt giữa hai đường cong', wheel='bánh xe tại 10', crack='vết nứt tại 0', shake='mọt giữa hai thanh gỗ', cats='con mèo', letters='tiền tem', road=[
+                   ('Hai câu trả lời', 'trước là 0, sau là 2'), ('Bước nhảy', 'không có giới hạn'), ('Định lý', 'tỉ sai phân nhân h'), ('Không đọc ngược', 'gãy, dựng đứng, rung'),
+                   ('Rung tắt dần', 'kẹp giữa hai đường cong'), ('Đúng điểm ấy', 'quay về tỉ sai phân')]),
 }
 
 
@@ -48,20 +48,20 @@ def leap(s, lang, t, num):
     s.arrow(80, 240, 640, 240, GREY, 1.5, head=8)
     s.text(94, 30, t['height'], at='start')
     s.text(560, 284, t['time'])
-    for sec in (10, 10.25, 10.5, 11):
+    for sec in (10, 10.1, 11):
         s.line(x(sec), 240, x(sec), 246, GREY, 1.5)
-        s.text(x(sec), 262, num(sec), GREY, size=14)
+        s.text(x(sec) + (10 if sec == 10.1 else -6 if sec == 10 else 0), 262, num(sec), GREY, size=14)
     low, high = p(0, float(cat(10)))[1], p(0, float(cat(11)))[1]
     s.line(80, low, 320, low, BLUE, 4)
     s.line(320, high, 620, high, BLUE, 4)
-    for sec in (11, 10.5, 10.25):
+    for sec in (11, 10.1):
         s.line(320, low, x(sec), high, INK, 1.8, '7 5')
         s.dot(x(sec), high, INK, 5)
     s.dot(320, low, ORANGE, 7)
     s.ring(320, high, 6, colour=BLUE, width=2.5, dash='')
-    s.add(kit.cat(262, low, 1.1), kit.cat(478, high, 1.1, look=-1))
+    s.add(kit.cat(262, low, 1.1), kit.cat(530, high, 1.1, look=-1))
     s.text(96, low - 12, t['bench'], at='start')
-    s.text(334, high - 13, t['top'], at='start')
+    s.text(356, high - 13, t['top'], at='start')
 
 
 def crack(s, lang, t, num):
@@ -80,7 +80,7 @@ def crack(s, lang, t, num):
     s.text(cx + 14, cy + 24, t['middle'], at='start')
     s.text(460, 74, 'h', bold=True)
     s.text(597, 74, t['slopes'], bold=True)
-    for i, (h, q) in enumerate((('1', '1'), ('1/8', '4'), ('1/1000', '100'), ('1/1000000', '10 000'))):
+    for i, (h, q) in enumerate((('1', '1'), ('1/8', '4'), ('1/1000', '100'), ('1/1000000', '10000'))):
         y = 92 + 44 * i
         s.cell(400, y, 120, 36, h, SAND, 1)
         s.arrow(526, y + 18, 546, y + 18, GREY, 2, head=8)
@@ -88,20 +88,26 @@ def crack(s, lang, t, num):
 
 
 def between(s, lang, t, num):
+    """The laths have their true slopes 1 and -1: one unit is u in both directions."""
+    u, y0 = 145, 165
     for k, power in enumerate((1, 2)):
-        x0, y0, u, v = 40 + 345 * k, 150, 280, 105
-        pts = [i / 200 for i in range(201)]
+        x0 = 175 + 350 * k
+        at = lambda x, v: (x0 + u * x, y0 - u * v)
+        s.line(x0 - u, y0, x0 + u, y0, GREY, 1, '4 4')
+        for x, words in ((1, '1'), (.5, '1/2'), (.25, '1/4')):
+            s.line(*at(x, 0), x0 + u * x, 318, GREY, 1, '3 4')
+            s.text(x0 + u * x, 334, words, GREY, size=14)
         for side in (1, -1):
-            s.curve([(x0 + u * x, y0 - v * side * x ** power) for x in pts], '#7a5a3c', 5)
-        s.line(x0, y0, x0 + u, y0, GREY, 1, '4 4')
-        knots = [2.0 ** -i for i in range(9)]
-        s.curve([(x0 + u * x, y0 - v * float(needle(x, power))) for x in knots] + [(x0, y0)], BLUE, 2.5) if power == 1 else s.curve([(x0 + u * x / 400, y0 - v * float(needle(x / 400, 2))) for x in range(400, -1, -1)], BLUE, 2.5)
-        for i in range(4):
-            x = 2.0 ** -i
-            s.dot(x0 + u * x, y0 - v * float(needle(x, power)), INK, 4.5)
+            s.curve([at(x / 100, side * abs(x / 100) ** power * (1 if x > 0 or power == 2 else -1)) for x in range(-100, 101)], '#7a5a3c', 6)
+        track = [2.0 ** -i for i in range(9)] if power == 1 else [x / 400 for x in range(400, 0, -1)]
+        for side in (1, -1):
+            s.curve([at(side * x, side * float(needle(x, power))) for x in track] + [(x0, y0)], BLUE, 2.5)
+            for i in range(4):
+                x = 2.0 ** -i
+                s.dot(*at(side * x, side * float(needle(x, power))), INK, 4.5)
         s.dot(x0, y0, ORANGE, 7)
-        s.text(x0 - 6, y0 + 34, t['hinge'], at='start', size=15)
-        s.text(x0 + 140, 296, t[('boards', 'curves')[k]], bold=True)
+        s.text(x0, y0 - (46 if power == 1 else 24), t['hinge'], size=15)
+        s.text(x0, 364, t[('boards', 'curves')[k]], bold=True)
 
 
 def rooms(s, lang, t, num):
@@ -124,7 +130,7 @@ def road(s, lang, t, num):
 
 
 def draw(lang, t, num):
-    for i, (picture, h) in enumerate(((wheel, 295), (leap, 295), (crack, 330), (between, 310), (rooms, 280), (road, 215))):
+    for i, (picture, h) in enumerate(((wheel, 295), (leap, 295), (crack, 330), (between, 380), (rooms, 280), (road, 215))):
         s = Sheet(700, h)
         picture(s, lang, t, num)
         s.save(f'{i + 1:02d}', lang, t['titles'][i])
