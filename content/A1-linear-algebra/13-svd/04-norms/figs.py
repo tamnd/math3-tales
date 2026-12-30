@@ -19,10 +19,10 @@ TEXT = {
                 'A square that becomes a small square with the area 0.01, and a square that becomes a long thin strip of area 1',
                 'Five boxes: operator norm, Frobenius norm, nuclear norm, condition number, smallest singular value']),
     'vi': dict(
-        comma='; ', farmer='Máy của bác nông dân', other='Máy của ông hàng xóm', inn='đi vào', out='đi ra', oliver='Oliver, lực kéo lớn nhất', abel='Giáo sư Abel, mọi bình phương', alice='Alice, tổng các lực kéo',
+        comma='; ', farmer='Máy của bác nông dân', other='Máy của bác hàng xóm', inn='đi vào', out='đi ra', oliver='Oliver, lực kéo lớn nhất', abel='Giáo sư Abel, căn của tổng bình phương', alice='Alice, tổng các lực kéo',
         before='Trước khi xoay', after='Sau khi xoay', long='dài 5', sq='tổng các bình phương', stall=['Đi vào', 'Đi ra', 'Oliver đọc', 'Oliver trả lời'],
         slip='độ lệch', part=['1 phần 1000', '1 phần 10'], back='chia cho 10 và 0,1', det='định thức', side='cạnh', short='đi ra', small='vô hại', bad='đáng ngại',
-        road=[('Chuẩn toán tử', 'dài nhất bao nhiêu?'), ('Chuẩn Frobenius', 'bảng số lớn cỡ nào?'), ('Chuẩn hạt nhân', 'tổng cộng bao nhiêu?'), ('κ, tỉ số', 'sai số lớn lên mấy lần?'), ('σ nhỏ nhất', 'còn cách chỗ hỏng bao xa?')],
+        road=[('Chuẩn toán tử', 'dài nhất bao nhiêu?'), ('Chuẩn Frobenius', 'bảng số lớn cỡ nào?'), ('Chuẩn hạt nhân', 'kéo cả thảy bao nhiêu?'), ('κ, tỉ số', 'sai số lớn lên mấy lần?'), ('σ nhỏ nhất', 'còn cách chỗ hỏng bao xa?')],
         titles=['Hình tròn thành cái que với nửa độ dài 5 ở một máy, thành elip có hai cánh 4 và 3 ở máy kia',
                 'Với 5 và 0, cả ba cách đo đều cho 5. Với 4 và 3, ta có tam giác vuông với cạnh góc vuông dài 4, cạnh huyền 5 và đường vòng 7',
                 'Hai cột (3; 4) và (0; 5) xoay thành (5; 0) và (4; 3), cả hai vẫn dài 5',

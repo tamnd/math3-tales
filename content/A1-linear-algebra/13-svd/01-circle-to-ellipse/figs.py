@@ -24,7 +24,7 @@ TEXT = {
                 'Two roads lead to the singular values: turning a cross, or the symmetric table and its eigenvalues']),
     'vi': dict(
         disc='Hình tròn', before='Đi vào', after='Đi ra', half1='nửa chiều dài', half2='nửa chiều rộng', turned='xoay', right='góc vuông', narrow='quá hẹp',
-        wide='quá rộng', eigen='vector riêng: giữ đường thẳng', long='nửa trục dài', short='nửa trục ngắn', names=('rộng gấp ba', 'ngả sang phải', 'to gấp đôi', 'xẹp: (0; 1) thành 0'), all3='ba giá trị kỳ dị', two='2 và 0',
+        wide='quá rộng', eigen='vector riêng: ở nguyên trên đường cũ', long='nửa trục dài', short='nửa trục ngắn', names=('rộng gấp ba', 'ngả sang phải', 'to gấp đôi', 'xẹp: (0; 1) thành 0'), all3='ba giá trị kỳ dị', two='2 và 0',
         machine='Cỗ máy', table='Bình phương độ dài', eig='Trị riêng', sing='Giá trị kỳ dị', roots='lấy căn', lines='giá trị kỳ dị', ball='quả cầu', ell='elipxoit',
         first='cánh thứ nhất', second='cánh thứ hai', cols='cột nhân cột', sym='đối xứng',
         shed='Trong nhà kho', paper='Trên giấy', r=[('Chữ thập trên bìa', 'hai cánh vuông góc'), ('Xoay dần', 'mỗi lần một chút'), ('Vẫn là chữ thập', 'hẹp, vuông, rồi rộng')],

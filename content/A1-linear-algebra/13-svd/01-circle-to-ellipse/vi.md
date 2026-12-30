@@ -7,7 +7,7 @@ Cô bé Alice đã cắt sáu mươi mốt hình tròn bằng bìa cứng, giờ
 
 Về khoản này thì không đâu bằng nhà kho gạch đỏ sau vườn giáo sư Abel. Trong kho có mười hai cỗ máy. Máy nào cũng có một khe phía trước, một khe phía sau và một tấm biển đồng khắc bốn con số. Việc của chúng cũng giống nhau: cho một mũi tên vào khe trước, một mũi tên khác sẽ chui ra ở khe sau. Giáo sư tự tay đóng chúng hồi còn trẻ, đến giờ ông vẫn gọi chúng là "lũ nhỏ", tuy đứa lớn nhất nặng ngang một con bò.
 
-Trong lũ nhỏ có vài đứa rất ngoan. Nếu bảng số trên biển đọc theo hàng hay theo cột đều như nhau thì cỗ máy ấy gọi là **đối xứng**, và máy đối xứng thì có trục. Đó là những phương vuông góc với nhau mà mũi tên nào nằm trên đó thì ra khỏi máy vẫn nằm trên đó: có thể dài ra, ngắn lại hay quay ngược đầu, nhưng không lệch sang bên. Nhưng phần lớn các tấm biển trong kho không đối xứng, và phần lớn các cỗ máy làm lệch gần hết những gì chui vào. Vậy chúng có trục không?
+Trong lũ nhỏ có vài đứa rất ngoan. Nếu bảng số trên biển đọc theo hàng hay theo cột đều như nhau thì cỗ máy ấy gọi là **đối xứng**, và máy đối xứng thì có trục. Đó là những phương vuông góc với nhau. Mũi tên nằm đúng một phương như thế thì qua máy có thể dài ra, ngắn lại hay quay ngược đầu, nhưng không lệch sang bên. Nhưng phần lớn các tấm biển trong kho không đối xứng, và phần lớn các cỗ máy làm lệch gần hết những gì chui vào. Vậy chúng có trục không?
 
 ## Cho cả hình tròn vào
 
@@ -42,16 +42,16 @@ Cậu biết đọc biển. Mũi tên $(1;0)$ đi đến $(3;4)$, dài $\sqrt{3^
 **Ổ bánh tròn**
 
 | Bánh tròn, tớ khía hai đường,
-| Đường ngang, đường dọc, tỏ tường cả hai.
+| Đường ngang, đường dọc, đo lường cả hai.
 | Chui ra, mỗi vạch đều dài
-| Đúng năm gang một, chẳng sai chút nào.
+| Vừa năm gang đúng, chẳng sai chút nào.
 | Ngờ đâu giữa lúc tự hào,
 | Bánh vươn quá vạch, đổ nhào sữa tươi.
 | Hai đường tớ thuộc mười mươi,
-| Còn bao hướng khác, ai người nhắc cho?
+| Còn bao hướng khác, nhờ người nhắc cho.
 :::
 
-Biết hai mũi tên là đủ để biết cỗ máy, nhưng chưa thấy được mũi tên nào ra dài nhất, mũi tên nào ra ngắn nhất. Hai vết khía lúc vào thì vuông góc, lúc ra bị ép lại còn $36{,}9$ độ. Muốn biết ổ bánh dài rộng bao nhiêu, một cặp xiêu vẹo như thế chẳng giúp được gì.
+Biết hai mũi tên là đủ để biết cỗ máy, nhưng chưa thấy được mũi tên nào ra dài nhất, mũi tên nào ra ngắn nhất. Hai vết khía lúc vào thì vuông góc, lúc ra bị ép lại còn $36{,}9$ độ. Muốn biết ổ bánh dài rộng bao nhiêu thì đừng trông vào một cặp xiêu vẹo như thế.
 
 ## Chữ thập vẫn là chữ thập
 
@@ -69,7 +69,7 @@ Alice bèn đi tìm một cặp tốt hơn. Trên một miếng bìa mới, cô 
 
 ![Hình 3. Ba chữ thập trong bảng. Chỉ chữ thập ở giữa vào vuông góc mà ra vẫn vuông góc.](figs/03-vi.svg)
 
-Xoay $45$ độ thì chữ thập chui ra vẫn là chữ thập. Đây không phải chuyện may rủi của bốn con số. Hãy so dòng đầu với dòng cuối của bảng. Xoay chữ thập $90$ độ thì ta lại được chính chữ thập cũ, chỉ có một cánh quay đầu về phía ngược lại. Vì thế góc $36{,}9$ độ, quá hẹp, trở thành góc kề bù là $180-36{,}9=143{,}1$ độ, quá rộng. Ở giữa, góc ấy thay đổi dần, không nhảy cóc. Mà đã đi từ quá hẹp sang quá rộng không nhảy cóc thì thế nào cũng phải đi qua góc vuông. Bốn con số chỉ quyết định chỗ gặp góc vuông nằm ở đâu. Với máy 1 2 / 0 1, chỗ ấy là $67{,}5$ độ.
+Xoay $45$ độ thì chữ thập chui ra vẫn là chữ thập. Đây không phải chuyện may rủi của bốn con số. Hãy so hàng đầu với hàng cuối của bảng. Xoay chữ thập $90$ độ thì ta lại được chính chữ thập cũ, chỉ có một cánh quay đầu về phía ngược lại. Vì thế góc $36{,}9$ độ, quá hẹp, trở thành góc kề bù là $180-36{,}9=143{,}1$ độ, quá rộng. Ở giữa, góc ấy thay đổi dần, không nhảy cóc. Mà đã đi từ quá hẹp sang quá rộng không nhảy cóc thì thế nào cũng phải đi qua góc vuông. Bốn con số chỉ quyết định chỗ gặp góc vuông nằm ở đâu. Với máy 1 2 / 0 1, chỗ ấy là $67{,}5$ độ.
 
 Đây chính là cặp mũi tên Alice cần. Mọi mũi tên khác trên miếng bìa đều pha từ hai cánh của chữ thập. Máy kéo cánh thứ nhất dài thành $6{,}71$, kéo cánh thứ hai dài thành $2{,}24$, mà hai cánh vẫn vuông góc. Như vậy cả hình tròn được kéo dọc theo một đường, rồi kéo dọc theo đường vuông góc với đường ấy. Hình tạo ra là elip, không thể là quả trứng.
 
@@ -83,7 +83,7 @@ Vậy là cỗ máy không đối xứng vẫn có trục. Có điều máy cầ
 
 ## Những mũi tên nổi tiếng khác
 
-Oliver vẫn còn một hi vọng. Hồi chương 8, hai bạn đã gặp các vector riêng, tức là những mũi tên đi vào trên đường thẳng nào thì đi ra trên đúng đường thẳng ấy. Số nhân làm mũi tên dài ra hay ngắn lại gọi là trị riêng. Biết đâu đó chính là hai trục của ổ bánh?
+Oliver vẫn còn một hi vọng. Hồi chương 8, hai bạn đã gặp các vector riêng, tức là những mũi tên đi vào trên đường thẳng nào thì đi ra trên đúng đường thẳng ấy. Hệ số làm mũi tên dài ra hay ngắn lại gọi là trị riêng. Biết đâu đó chính là hai trục của ổ bánh?
 
 Cỗ máy này có hai đường thẳng như thế. Mũi tên $(0;1)$ dài ra gấp $5$. Mũi tên $(1;-2)$ thành $(3;-6)$, dài ra gấp $3$. Nhưng nửa chiều dài ổ bánh là $6{,}71$, lớn hơn cả $5$. Hơn nữa hai vector riêng này cũng không vuông góc với nhau.
 
@@ -107,7 +107,7 @@ Xoay chữ thập cho mười hai cỗ máy thì vui, cho một nghìn cỗ máy
 
 $$(3x)^2+(4x+5y)^2=25x^2+40xy+25y^2$$
 
-Ở xưởng gốm trong chương 12, hai bạn đã học cách nhìn ra một cái bát trong một dòng như thế: trên đầu mỗi mũi tên $(x;y)$, con số tính được cho biết thành bát ở đó cao bao nhiêu. Mỗi cái bát ứng với một ma trận đối xứng. Hai số đứng trước $x^2$ và $y^2$ nằm trên đường chéo chính. Trong bảng, $x$ gặp $y$ hai lần, một lần là $x$ nhân $y$, một lần là $y$ nhân $x$, nên số $40$ chia đôi cho hai góc còn lại:
+Ở xưởng gốm trong chương 12, hai bạn đã học cách nhìn ra một cái bát trong một dòng như thế: đứng ở điểm $(x;y)$, con số tính được là độ cao của thành bát ngay tại đó. Mỗi cái bát ứng với một ma trận đối xứng. Hai số đứng trước $x^2$ và $y^2$ nằm trên đường chéo chính. Trong bảng, $x$ gặp $y$ hai lần, một lần là $x$ nhân $y$, một lần là $y$ nhân $x$, nên số $40$ chia đôi cho hai góc còn lại:
 
 $$A^{\mathsf T}A=\begin{pmatrix}25&20\\20&25\end{pmatrix}$$
 
@@ -139,17 +139,17 @@ Ra khỏi nhà kho, những điều này vẫn dùng được. Bản đồ thế
 
 ![Hình 8. Hai cách tìm giá trị kỳ dị: dùng chữ thập trong nhà kho, hoặc viết một dòng trên giấy.](figs/08-vi.svg)
 
-Ổ bánh được cắt thành từng lát. Đây là lần đầu tiên hai bạn phải dùng thang để ăn trưa. Trên túi giấy đựng bánh, Alice ghi lại những gì buổi chiều đã dạy cô:
+Hai bạn cắt bánh ra từng lát, và lần đầu tiên trong đời phải bắc thang để ăn trưa. Trên túi giấy đựng bánh, Alice ghi lại những gì buổi chiều đã dạy cô:
 
 ::: {.verse}
 **Máy làm được gì**
 
 | Cho hình tròn qua máy,
-| Không ra trứng, ra lê.
+| Chẳng trứng, cũng chẳng lê.
 | Chỉ ra elip thôi,
-| Kéo dài theo hai bề.
+| Kéo giãn theo hai bề.
 |
-| Có một cây chữ thập
+| Có một hình chữ thập
 | Vào, ra vẫn góc vuông.
 | Đo hai cánh là biết
 | Sức kéo của mỗi phương.
@@ -160,7 +160,7 @@ Ra khỏi nhà kho, những điều này vẫn dùng được. Bản đồ thế
 | Bơ đành phết trong mơ.
 :::
 
-Rồi cô xếp bốn thứ cạnh nhau: chữ thập đi vào, chữ thập đi ra, và hai độ dài. Dường như về cỗ máy, chẳng còn gì khác để biết. Nếu ai đó chỉ có bốn thứ này trong tay, liệu họ có đóng lại được cả cỗ máy không?
+Rồi cô xếp bốn thứ cạnh nhau: chữ thập đi vào, chữ thập đi ra, và hai độ dài. Về cỗ máy, dường như chẳng còn gì phải biết thêm. Nếu ai đó chỉ có bốn thứ này trong tay, liệu họ có đóng lại được cả cỗ máy không?
 
 ## Bí mật toán học
 

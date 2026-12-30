@@ -92,7 +92,7 @@ The table is 1 2 / 2 4, and all that can come out of it lies on the line through
 
 ![Figure 5. What the scales said lies beside the line of possible answers. The shortest way to the line meets it at a right angle.](figs/05-en.svg)
 
-But $x+2y=1$ again has a whole line of solutions, and among them the pseudoinverse takes the shortest, $x=0.2$ and $y=0.4$. It does both steps at once. The turn back $U^{\mathsf T}$ sorts what was read into two parts, the part along $(1,2)$ and the part beside it. The part beside it meets a $0$ and disappears, and this is the step to the nearest point.
+The point $(1,2)$ says $x+2y=1$ and $2x+4y=2$. That is the same equation twice, so it again has a whole line of solutions, and among them the pseudoinverse takes the shortest, $x=0.2$ and $y=0.4$. It does both steps at once. The turn back $U^{\mathsf T}$ sorts what was read into two parts, the part along $(1,2)$ and the part beside it. The part beside it meets a $0$ and disappears, and this is the step to the nearest point.
 
 One can check this by hand. The table 1 2 / 2 4 is the column $(1,2)$ times the row $(1,2)$, so it has one player only. Both arms have the direction $(1,2)$, and its length is $\sqrt5$, so $\sigma=\sqrt5\cdot\sqrt5=5$ and $A=5\,\mathbf u\mathbf u^{\mathsf T}$. On the way back the $5$ becomes $1/5$, and $A^+=\frac15\,\mathbf u\mathbf u^{\mathsf T}$, which is $A$ divided by $25$. That gives $(1\cdot3+2\cdot1)/25=0.2$ and $(2\cdot3+4\cdot1)/25=0.4$. Such a short way exists only because there is one player and the arm that goes in is also the arm that comes out. For other tables you need $V\Sigma^+U^{\mathsf T}$.
 

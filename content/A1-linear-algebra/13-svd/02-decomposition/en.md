@@ -59,7 +59,7 @@ A turned circle looks the same as a whole, but each of its points is in another 
 
 ## The order in which they stand
 
-One arrow through all three shows the whole work. Here are the two arrows that Oliver had scratched into the loaf, and the slanted arrow $(1,1)$.
+To see the whole work, follow an arrow through all three. Here are the two that Oliver had scratched into the loaf, and the slanted arrow $(1,1)$.
 
 | Goes in | After the first turn | After the stretch | After the last turn |
 |---|---|---|---|
@@ -67,7 +67,7 @@ One arrow through all three shows the whole work. Here are the two arrows that O
 | (0, 1) | (0.71, 0.71) | (4.74, 1.58) | (0, 5) |
 | (1, 1) | (1.41, 0) | (9.49, 0) | (3, 9) |
 
-The last column is right, for the plate says that $(1,0)$ goes to $(3,4)$ and $(0,1)$ goes to $(0,5)$. The third line shows why the first turn pays. The slanted arrow becomes flat, and the stretching machine has only one number to multiply.
+The last column is right, for the plate says that $(1,0)$ goes to $(3,4)$ and $(0,1)$ goes to $(0,5)$. The third row shows why the first turn pays. The slanted arrow becomes flat, and the stretching machine has only one number to multiply.
 
 ![Figure 4. The arrow (1, 0) on its way through the three machines.](figs/04-en.svg)
 
@@ -85,7 +85,7 @@ The dials for any machine are found in three steps. The symmetric table $A^{\mat
 
 ## Orders from everywhere
 
-Now the orders could come. The tailor got his leaning machine, although it seems neither to turn nor to stretch:
+Now the orders could come. The tailor got the machine that leans to the right. It stands in the second row of the table, and by the look of its plate it neither turns nor stretches:
 
 | Plate | First turn, to the right | Stretch | Last turn, to the left |
 |---|---:|---:|---:|

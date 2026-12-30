@@ -19,7 +19,7 @@ It was decided to have three judges, as is the custom with cakes, and they were 
 
 ## Three judges
 
-Oliver wanted to see things fly. He took sticks of length $1$, pushed them in at every slant he could think of, and wrote down the longest thing that came out. That was $5$ for the farmer and $4$ for the neighbour. It is the largest singular value. Such a number for the size of a table is called a **norm**, and this one is the **operator norm**. No arrow comes out more than $5$ times as long as it went in, and one who builds a shelf behind the machine knows how long it must be.
+Oliver wanted to see things fly. He took sticks of length $1$, pushed them in at every slant he could think of, and wrote down the longest thing that came out. That was $5$ for the farmer and $4$ for the neighbour. It is the largest singular value. Such a number for the size of a table is called a **norm**, and this one is the **operator norm**. With the farmer's machine no arrow comes out more than $5$ times as long as it went in, and one who builds a shelf behind the machine knows how long it must be.
 
 Professor Abel did not touch the machines. He squared all numbers on the plate, added them, and took the root, just as one finds the length of an arrow. That was $\sqrt{9+16}=5$, and $5$ again for the other plate. This is the **Frobenius norm**. It needs no cross and no dial. But it is not the length of anything that comes out. For the lunch machine 3 0 / 4 5 it gives $\sqrt{50}\approx7.07$, and we know that no arrow of length $1$ gets longer there than $6.71$.
 
@@ -131,7 +131,7 @@ But the curtain was drawn, somebody had put in an arrow, and out came $(3,4)$. I
 
 The double lines are the sign for a length or a size, and the small letter behind them says which judge has measured. The hat marks what comes from a slip: $\hat{\mathbf b}$ is what was read, and $\hat{\mathbf x}$ is what one calculates from it. The letter $p$ is the smaller of the numbers of rows and columns.
 
-For the last statement, take the neighbour's machine with the pulls $4$ and $3$. A change of $3$ makes the smaller pull $0$, and then it flattens. A smaller change cannot do it. The machine pulls every arrow of length $1$ to at least $3$, and a change with an operator norm less than $3$ moves the end of each such arrow by less than $3$, so none of them comes to $0$.
+For the last statement, take the neighbour's machine with the pulls $4$ and $3$. A change of $3$ makes the smaller pull $0$, and then it flattens. A smaller change cannot do it. To change a plate means to add another table to it. If this added table has an operator norm less than $3$, it moves the end of each arrow of length $1$ by less than $3$. But the machine pulls every such arrow to at least $3$, so none of them comes to $0$.
 
 ## Alice's notebook
 

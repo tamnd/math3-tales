@@ -127,7 +127,7 @@ def rooms(t, num):
     s.line(x - 84, y + 112, x + 108, y - 144, ORANGE, 5)
     s.line(x + 100, y + 75, x - 120, y - 90, BLUE, 5, '9 8')
     square(s, (3, 4), (-4, 3), x, y, 14)
-    s.text(x + 42, y - 32, t['rooms'][2], at='start', bold=True)
+    s.text(x + 34, y - 32, t['rooms'][2], at='start', bold=True, size=15)
     s.text(x + 46, y - 11, point(t, num, (3, 4)), at='start')
     s.text(x - 94, y + 18, t['rooms'][3], at='middle', bold=True)
     s.text(x - 94, y + 39, point(t, num, (-4, 3)), at='middle')
@@ -194,7 +194,7 @@ def players(t, num):
     s.arrow(x + OUT1[0] * u, y - OUT1[1] * u, x + 3 * u, y - 4 * u, BLUE, 4)
     ray(s, OUT2, x, y, u, BLUE, 2, '6 5')
     ray(s, (3, 4), x, y, u, INK, 4)
-    s.text(x + 1.5 * u - 8, y - 4.5 * u - 8, point(t, num, (1.5, 4.5)), bold=True)
+    s.text(x + 1.5 * u - 8, y - 4.5 * u - 13, point(t, num, (1.5, 4.5)), bold=True)
     s.text(x + 1.5 * u + 8, y + .5 * u + 12, point(t, num, (1.5, -.5)), at='start', bold=True)
     s.text(x + 3 * u + 8, y - 4 * u + 4, point(t, num, (3, 4)), at='start', bold=True)
     return s

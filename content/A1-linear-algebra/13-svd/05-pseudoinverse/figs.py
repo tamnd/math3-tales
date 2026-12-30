@@ -22,9 +22,9 @@ TEXT = {
                 'The curve 1/σ climbs near 0. At 0 stands a point with the value 0, and below the threshold the curve is cut off',
                 'Five boxes: look at the σ, set a threshold, divide, build A⁺, the answer']),
     'vi': dict(
-        comma='; ', things=['quả cầu', 'khối trụ', 'con quay'], owners=['thầy giáo', 'bác thợ mộc', 'cô bé'], disc='cùng một cái đĩa', wide='vào 3 số, ra 2 số',
+        comma='; ', things=['quả cầu', 'khối trụ', 'con quay'], owners=['thầy giáo', 'bác thợ mộc', 'em gái'], disc='cùng một cái đĩa', wide='vào 3 số, ra 2 số',
         back='vào 2 số, ra 3 số', inn='có thể đã đi vào', out='đi ra', honest='ngắn nhất', baskets=('giỏ thứ nhất', 'giỏ thứ hai'), sum6='tổng bằng 6', lost='hướng bị mất', scales=('cân thứ nhất', 'cân thứ hai'),
-        can='có thể đi ra', said='hai cân đã chỉ', near='gần nhất', pears=('quả nhỏ', 'quả to'), gives='đều cho ra', once=['quả cầu', 'cái đĩa', 'cái đĩa'], trip='đi rồi về', nothing='độ cao 0',
+        can='kết quả có thể có', said='số chỉ của hai cân', near='gần nhất', pears=('quả nhỏ', 'quả to'), gives='đều cho ra', once=['quả cầu', 'cái đĩa', 'cái đĩa'], trip='đi rồi về', nothing='độ cao 0',
         pull='lực kéo σ', factor='hệ số nhân trên đường về', limit='ngưỡng', below='lực kéo nằm bên trái đường này coi như 0',
         road=[('Xem các σ', 'lực kéo nào bằng 0?'), ('Đặt ngưỡng', 'không vượt thì coi như 0'), ('Chia', '1/σ, còn lại là 0'), ('Lắp A⁺', 'V Σ⁺ Uᵀ'), ('Câu trả lời', 'gần nhất, rồi ngắn nhất')],
         titles=['Quả cầu, khối trụ và con quay chân nhọn lần lượt nằm dưới máy ép, và ba lần ra cùng một cái đĩa dẹt',
@@ -154,7 +154,8 @@ def scales(t, num):
     s.dot(*p(*NEAREST), ORANGE, 8)
     s.text(p(*READ)[0] + 14, p(*READ)[1] + 5, f"{point(t, num, READ)}  {t['said']}", at='start', bold=True)
     s.text(p(3, 6)[0] + 14, p(3, 6)[1] + 26, point(t, num, (3, 6)), at='start')
-    s.text(*p(1.32, 2.12), f"{point(t, num, (1, 2))}  {t['near']}", at='start', bold=True, size=14)
+    s.text(*p(1.42, 2.42), point(t, num, (1, 2)), at='start', bold=True)
+    s.text(*p(1.42, 2.1), t['near'], at='start', size=15)
     s.text(*p(.55, .58), point(t, num, (.5, 1)), at='start')
     s.text(*p(2.5, 1.5), num(hypot(2, 1), 2), size=15, bold=True)
     s.text(p(3, 3.6)[0] + 10, p(3, 3.6)[1], '5', size=15, at='start')

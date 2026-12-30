@@ -5,13 +5,13 @@ form: 2
 
 Hội chợ làng năm nào cũng có giải cho củ cải dài nhất và luống cày thẳng nhất. Năm nay có hai bác nông dân đòi thêm một giải nữa, cho cỗ máy mạnh nhất.
 
-Hai bác đứng hai bên một chiếc bàn gỗ, không ai nhìn ai. Bác nông dân mang đến cỗ máy đã nuốt chiếc ô. Ông hàng xóm thì đánh bóng tấm biển trên máy mình đến mức soi vào cạo râu được. Đứng giữa là cô Eleanor. Ngày trước cô chơi dương cầm ở những phòng hòa nhạc lớn, đến giờ có ai đánh sai một nốt cách hai lần cửa đóng cô vẫn nghe ra. Nay cô làm chủ bút tờ báo của làng Mái Đỏ. Trên trang ba, cô đã chừa một dòng cho cỗ máy thắng giải, đủ chỗ cho một con số.
+Hai bác đứng hai bên một chiếc bàn gỗ, không ai nhìn ai. Bác nông dân mang đến cỗ máy đã nuốt chiếc ô. Bác hàng xóm thì đánh bóng tấm biển trên máy mình đến mức soi vào cạo râu được. Đứng giữa là cô Eleanor. Ngày trước cô chơi dương cầm ở những phòng hòa nhạc lớn, đến giờ có ai đánh sai một nốt cách hai lần cửa đóng cô vẫn nghe ra. Nay cô làm chủ bút tờ báo của làng Mái Đỏ. Trên trang ba, cô đã chừa một dòng cho cỗ máy thắng giải, đủ chỗ cho một con số.
 
-Cô nhìn tấm biển bên này, nhìn tấm biển bên kia, rồi bật cười. Cả hai đều có một số 3, một số 4 và hai số 0. Máy của bác nông dân ghi 3 0 / 4 0, máy của ông hàng xóm ghi 0 3 / 4 0. Hai bác giận nhau cả tuần chỉ vì bốn con số giống hệt nhau.
+Cô nhìn tấm biển bên này, nhìn tấm biển bên kia, rồi bật cười. Cả hai đều có một số 3, một số 4 và hai số 0. Máy của bác nông dân ghi 3 0 / 4 0, máy của bác hàng xóm ghi 0 3 / 4 0. Hai bác giận nhau cả tuần chỉ vì bốn con số giống hệt nhau.
 
 ## Hai cỗ máy, bốn con số giống nhau
 
-Cô bé Alice cho một cái đĩa bìa tròn đi qua từng máy. Các cột trên tấm biển cho biết mũi tên $(1;0)$ và mũi tên $(0;1)$ đi đến đâu. Với máy của bác nông dân, đó là $(3;4)$ và $(0;0)$, nên cái đĩa thành một cái que, và các giá trị kỳ dị là $5$ và $0$. Với máy của ông hàng xóm, đó là $(0;4)$ và $(3;0)$. Hai mũi tên này vuông góc sẵn rồi, nên chúng chính là hai cánh của chữ thập đi ra, và các giá trị kỳ dị là $4$ và $3$.
+Cô bé Alice cho một hình tròn bằng bìa đi qua từng máy. Các cột trên tấm biển cho biết mũi tên $(1;0)$ và mũi tên $(0;1)$ đi đến đâu. Với máy của bác nông dân, đó là $(3;4)$ và $(0;0)$, nên hình tròn thành một cái que, và các giá trị kỳ dị là $5$ và $0$. Với máy của bác hàng xóm, đó là $(0;4)$ và $(3;0)$. Hai mũi tên này vuông góc sẵn rồi, nên chúng chính là hai cánh của chữ thập đi ra, và các giá trị kỳ dị là $4$ và $3$.
 
 ![Hình 1. Bốn con số giống nhau, đặt ở những chỗ khác nhau. Một máy cho ra cái que, máy kia cho ra hình elip.](figs/01-vi.svg)
 
@@ -19,17 +19,17 @@ Thi bánh thì phải có ba giám khảo, nên thi máy cũng vậy. Ba giám k
 
 ## Ba giám khảo
 
-Oliver thích xem đồ vật bay. Cậu lấy những cái que dài $1$, đút vào máy theo mọi độ nghiêng nghĩ ra được, rồi ghi lại cái dài nhất chui ra. Máy của bác nông dân được $5$, máy của ông hàng xóm được $4$. Đó là giá trị kỳ dị lớn nhất. Con số cho biết một ma trận lớn cỡ nào gọi là **chuẩn**, và chuẩn của Oliver là **chuẩn toán tử**, còn gọi là chuẩn phổ. Không mũi tên nào đi ra dài quá $5$ lần lúc đi vào. Ai đóng cái kệ ở phía sau máy thì biết phải đóng dài bao nhiêu.
+Oliver thích xem đồ vật bay. Cậu lấy những cái que dài $1$, đút vào máy theo mọi độ nghiêng nghĩ ra được, rồi ghi lại cái dài nhất chui ra. Máy của bác nông dân được $5$, máy của bác hàng xóm được $4$. Đó là giá trị kỳ dị lớn nhất. Con số cho biết một ma trận lớn cỡ nào gọi là **chuẩn**, và chuẩn của Oliver là **chuẩn toán tử**, còn gọi là chuẩn phổ. Ở máy của bác nông dân, không mũi tên nào dài ra quá gấp $5$. Ai đóng cái kệ ở phía sau máy thì biết phải đóng dài bao nhiêu.
 
 Giáo sư Abel không động đến máy. Ông bình phương mọi số trên tấm biển, cộng lại rồi khai căn, giống như khi tính độ dài một mũi tên. Được $\sqrt{9+16}=5$, và tấm biển kia cũng $5$. Đây là **chuẩn Frobenius**. Tính thế này chẳng cần chữ thập, cũng chẳng cần mặt số. Nhưng con số ấy không phải độ dài của thứ gì đi ra cả. Với máy 3 0 / 4 5, chuẩn này là $\sqrt{50}\approx7{,}07$, trong khi ta đã biết không mũi tên nào dài $1$ mà ra khỏi máy ấy lại dài hơn $6{,}71$.
 
-Alice muốn biết tính cả mọi hướng thì máy kéo được tất cả bao nhiêu, nên cô cộng các giá trị kỳ dị. Được $5+0$ và $4+3$. Tổng này là **chuẩn hạt nhân**. Hai máy có cùng chuẩn Frobenius, nhưng máy thứ nhất dồn hết sức vào một hướng, và phép cộng nhận ra điều đó. Thử bình phương tổng ấy: $(\sigma_1+\sigma_2)^2$ bằng $\sigma_1^2+\sigma_2^2$ cộng thêm $2\sigma_1\sigma_2$. Với bác nông dân là $25+0$, với ông hàng xóm là $25+24=49$. Phần cộng thêm chỉ bằng $0$ khi một trong hai lực kéo bằng $0$. Vì vậy, trong những máy có cùng chuẩn Frobenius, tổng nhỏ nhất thuộc về những máy chỉ có một nhạc công.
+Alice muốn biết gộp mọi hướng lại thì máy kéo được bao nhiêu, nên cô cộng các giá trị kỳ dị. Được $5+0$ và $4+3$. Tổng này là **chuẩn hạt nhân**. Hai máy có cùng chuẩn Frobenius, nhưng máy thứ nhất dồn hết sức vào một hướng, cộng lại là thấy ngay. Thử bình phương tổng ấy: $(\sigma_1+\sigma_2)^2$ bằng $\sigma_1^2+\sigma_2^2$ cộng thêm $2\sigma_1\sigma_2$. Với bác nông dân là $25+0$, với bác hàng xóm là $25+24=49$. Phần cộng thêm chỉ bằng $0$ khi một trong hai lực kéo bằng $0$. Vì vậy, trong những máy có cùng chuẩn Frobenius, tổng nhỏ nhất thuộc về những máy chỉ có một nhạc công.
 
-| Giám khảo | Đo cái gì | Bác nông dân (5 và 0) | Ông hàng xóm (4 và 3) | Giải thuộc về |
+| Giám khảo | Đo cái gì | Bác nông dân (5 và 0) | Bác hàng xóm (4 và 3) | Giải thuộc về |
 |---|---|---|---|---|
 | Oliver | lực kéo lớn nhất | 5 | 4 | bác nông dân |
 | Giáo sư Abel | bình phương mọi số trên biển, cộng lại, khai căn | 5 | 5 | cả hai |
-| Alice | tổng các giá trị kỳ dị | 5 | 7 | ông hàng xóm |
+| Alice | tổng các giá trị kỳ dị | 5 | 7 | bác hàng xóm |
 
 ![Hình 2. Đặt hai giá trị kỳ dị vuông góc với nhau. Oliver lấy cạnh góc vuông dài hơn, giáo sư lấy cạnh huyền, còn Alice đi dọc theo cả hai cạnh góc vuông.](figs/02-vi.svg)
 
@@ -42,15 +42,15 @@ Nhưng giáo sư chỉ nhìn tấm biển, sao con số của ông lại dính d
 ::: {.verse}
 **Chấm giải**
 
-| Người xem sức kéo mà thôi,
-| Người cân tấm biển, xong rồi ngồi ghi.
-| Người kia cộng hết tức thì,
-| Ba con số ấy, lấy gì mà so?
-| Hỏi ra mới rõ nguyên do:
-| Ba câu hỏi khác, đừng lo ai lầm.
+| Người chờ que phóng ra xa,
+| Người bình phương hết, rồi là lấy căn.
+| Người kia cộng lại băn khoăn:
+| Ba con số ấy, biết rằng ai hơn?
+| Hỏi ra mới rõ nguồn cơn:
+| Ba câu hỏi khác, chẳng hơn kém gì.
 :::
 
-Cô Eleanor có ba kết quả mà chỉ có một dòng báo. "Thế ai đúng?", cô hỏi. Giáo sư bảo còn tùy máy dùng làm gì. Muốn kéo một cái xe, và được đặt xe vào khe theo ý mình, thì chọn máy của bác nông dân rồi đặt xe nằm ngang: ở hướng ấy máy kéo gấp $5$ lần, còn đặt đứng thì máy nhân với $0$. Muốn hướng nào cũng không mất thì chọn máy kia. Còn muốn so hai bảng số với nhau, từng con số một, thì cách của ông tiện nhất. Hai bác nhẩm lại: mỗi người thắng một lần, còn một lần cả hai cùng thắng. Thế là chẳng ai hơn ai, và họ lại nói chuyện với nhau.
+Cô Eleanor có ba kết quả mà chỉ có một dòng báo. "Thế ai đúng?", cô hỏi. Giáo sư bảo còn tùy máy dùng làm gì. Muốn kéo một cái xe, và được đặt xe vào khe theo ý mình, thì chọn máy của bác nông dân rồi đặt xe nằm ngang: ở hướng ấy máy kéo mạnh gấp $5$, còn đặt đứng thì máy nhân với $0$. Muốn hướng nào cũng không mất thì chọn máy kia. Còn muốn so hai bảng số với nhau, từng con số một, thì cách của ông tiện nhất. Hai bác nhẩm lại: mỗi người thắng một lần, còn một lần cả hai cùng thắng. Thế là chẳng ai hơn ai, và họ lại nói chuyện với nhau.
 
 ## Quầy đoán mũi tên của Oliver
 
@@ -77,11 +77,11 @@ Con số ấy là **số điều kiện**: giá trị kỳ dị lớn nhất chi
 Ai định tính đường về thì nên nhìn $\kappa$ trước. Nếu $\kappa$ là $100$ thì kết quả đo mất đi chừng hai chữ số đáng tin, nếu là $100\,000$ thì mất chừng năm. Tính với nhiều chữ số hơn cũng không cứu được, chỉ có cách đo chính xác hơn.
 
 ::: {.verse}
-**Nốt lệch**
+**Nốt lệch, lời cô Eleanor**
 
 | Tôi đánh lệch một nốt,
 | Khẽ thôi, chẳng ai hay.
-| Đi ngược qua chiếc hộp,
+| Đi ngược qua cỗ máy,
 | Nốt lệch vang cả ngày.
 |
 | Bản nhạc về vẫn nhỏ,
@@ -128,7 +128,7 @@ Nhưng rèm đã kéo, đã có người cho một mũi tên vào, và $(3;4)$ v
 
 Hai vạch đứng là ký hiệu của độ dài hay độ lớn, chữ nhỏ ghi phía sau cho biết giám khảo nào đã đo. Dấu mũ chỉ những gì có dính sai số: $\hat{\mathbf b}$ là số đo có lệch, còn $\hat{\mathbf x}$ là kết quả tính từ số ấy. Chữ $p$ là số nhỏ hơn trong hai số: số hàng và số cột.
 
-Để hiểu điều cuối cùng, hãy lấy máy của ông hàng xóm với hai lực kéo $4$ và $3$. Thay đổi $3$ thì lực kéo nhỏ thành $0$, và máy ép bẹp mọi thứ. Thay đổi ít hơn thì không được. Máy này kéo mọi mũi tên dài $1$ thành ít nhất là $3$, còn một thay đổi có chuẩn toán tử nhỏ hơn $3$ chỉ xê dịch đầu mút của mỗi mũi tên ấy một đoạn ngắn hơn $3$, nên không mũi tên nào về đến $0$.
+Để hiểu điều cuối cùng, hãy lấy máy của bác hàng xóm với hai lực kéo $4$ và $3$. Thay đổi $3$ thì lực kéo nhỏ thành $0$, và máy ép bẹp mọi thứ. Thay đổi ít hơn thì không được. Thay đổi tấm biển tức là cộng thêm vào đó một bảng số khác. Nếu bảng cộng thêm có chuẩn toán tử nhỏ hơn $3$ thì đầu mút của mỗi mũi tên dài $1$ chỉ xê dịch một đoạn ngắn hơn $3$. Mà máy kéo mọi mũi tên ấy thành ít nhất là $3$, nên không mũi tên nào về đến $0$.
 
 ## Sổ tay của Alice
 
@@ -146,7 +146,7 @@ Hai vạch đứng là ký hiệu của độ dài hay độ lớn, chữ nhỏ 
 
 1. Một cỗ máy có chín con số, với các giá trị kỳ dị $6$, $3$ và $2$. Ba giám khảo ghi những số nào, và $\kappa$ bằng bao nhiêu?
 2. Thước của Oliver có sai số tương đối $0{,}002$, máy của cậu có $\kappa=50$. Sai số tương đối của câu trả lời lớn nhất là bao nhiêu? Nếu mọi số trên biển đều nhỏ đi mười lần thì sao?
-3. Có một cỗ máy chỉ biết xoay. Chuẩn của Oliver và $\kappa$ của nó bằng bao nhiêu, và vì sao nó là cỗ máy tốt nhất cho quầy đoán?
+3. Có một cỗ máy chỉ biết xoay. Với máy ấy, chuẩn của Oliver và $\kappa$ bằng bao nhiêu, và vì sao đó là cỗ máy tốt nhất cho quầy đoán?
 
 ::: {.answers}
 **Lời giải.** 1. Oliver ghi $6$, giáo sư ghi $\sqrt{36+9+4}=7$, Alice ghi $11$. $\kappa=6/2=3$. 2. Nhiều nhất là $50\cdot0{,}002=0{,}1$, tức là một phần mười. Các số nhỏ đi thì cũng vậy, vì cả hai giá trị kỳ dị cùng bị chia cho mười và tỉ số vẫn là $50$. 3. Mọi giá trị kỳ dị đều bằng $1$, nên chuẩn bằng $1$ và $\kappa=1$. Trên đường về, sai số tương đối không lớn lên chút nào.
