@@ -1,36 +1,52 @@
-"""Every number of N1 1.6 that a reader can check. The first box goes from one length to two, and that is 100 metres."""
+"""The numbers of N1 1.6: boxes in boxes, open boxes, and decimals as boxes."""
 from fractions import Fraction as F
-from math import ceil, sqrt
+from math import isqrt
+
+ROOT = 2 ** .5
 
 
-def boxes(x, n, a=F(1), b=F(2)):
-    """The first n boxes of the husband for the square root of x."""
-    out = [(a, b)]
-    while len(out) < n:
+def boxes(k):
+    """The first k boxes of the parcel, by halving around the square root of 2."""
+    a, b, rows = F(1), F(2), []
+    for _ in range(k):
+        rows.append((a, b))
         m = (a + b) / 2
-        a, b = (m, b) if m * m < x else (a, m)
-        out.append((a, b))
+        a, b = (m, b) if m * m < 2 else (a, m)
+    return rows
+
+
+def lost(x):
+    """The number of the first box (0, 1/n) that does not hold x."""
+    n = 1
+    while 0 < x < F(1, n):
+        n += 1
+    return n
+
+
+def cut(k):
+    """The square root of 2, cut off after k decimals."""
+    return F(isqrt(2 * 10 ** (2 * k)), 10 ** k)
+
+
+def digits(p, q, k):
+    out, r = [], p % q
+    for _ in range(k):
+        r *= 10
+        out.append(r // q)
+        r %= q
     return out
 
 
-eight = boxes(2, 8)
-assert eight[:4] == [(1, 2), (1, F(3, 2)), (F(5, 4), F(3, 2)), (F(11, 8), F(3, 2))]
-assert eight[4:] == [(F(11, 8), F(23, 16)), (F(45, 32), F(23, 16)), (F(45, 32), F(91, 64)), (F(181, 128), F(91, 64))]
-assert all(a * a < 2 <= b * b for a, b in eight) and [16 / 2 ** k for k in range(8)][5:] == [.5, .25, .125]  # centimetres
-assert 9.7 < 10000 / 2 ** 10 < 9.8 and 100000 / 2 ** 17 < 1 < 100000 / 2 ** 16   # the 10th and the 17th halving
-assert 100 / 2 ** 40 < 1e-10 < 100 / 2 ** 39                                     # an atom is about 1e-10 metres
-many = boxes(2, 60)
-assert max(a for a, b in many) < min(b for a, b in many)                         # no left board gets past a right one
-assert all(p[0] <= q[0] and q[1] <= p[1] and q[1] - q[0] == (p[1] - p[0]) / 2 for p, q in zip(many, many[1:], strict=False))
-for x in (F(1, 1000), F(1, 10 ** 6), F(3, 7), F(9, 10)):                         # the boxes of Oliver, (0, 1/n)
-    n = ceil(1 / x)
-    assert not x < F(1, n) and (n == 1 or x < F(1, n - 1))
-for k in range(1, 30):                                                           # nines
-    assert 1 - F(1, 10 ** k) == F(10 ** k - 1, 10 ** k) <= 1
-assert 29.7 / 2 ** 5 < 1 and 2.2 < 297 / 2 ** 7 < 2.4                            # the strip of paper
-assert 2 ** 10 == 1024 > 1000 > 2 ** 9 == 512                                    # puzzle 1
-assert boxes(3, 4) == [(1, 2), (F(3, 2), 2), (F(3, 2), F(7, 4)), (F(13, 8), F(7, 4))]                # puzzle 3
-assert F(7, 4) ** 2 == F(49, 16) > 3 and F(13, 8) ** 2 == F(169, 64) < 3
-clay = 1 + F(24, 60) + F(51, 3600) + F(10, 216000)                               # the first card
-assert round(float(clay), 8) == 1.41421296 and 0 < sqrt(2) - clay < 1e-6
-assert 675 // 2 == 337
+if __name__ == '__main__':
+    row = boxes(12)
+    assert [(float(a), float(b)) for a, b in row[:5]] == [(1, 2), (1, 1.5), (1.25, 1.5), (1.375, 1.5), (1.375, 1.4375)]
+    assert all(a < d for a, _ in row for _, d in row)
+    assert row[4][1] - row[4][0] == F(1, 16) and row[10][1] - row[10][0] == F(1, 1024) < F(1, 1000) < row[9][1] - row[9][0]
+    assert lost(F(1, 10)) == 10 and lost(F(1, 100)) == 100 and lost(F(3, 1000)) == 334 and lost(F(0)) == 1
+    assert [cut(k) for k in range(5)] == [1, F('1.4'), F('1.41'), F('1.414'), F('1.4142')]
+    for k in range(9):
+        assert cut(k) ** 2 < 2 < (cut(k) + F(1, 10 ** k)) ** 2
+        assert cut(k) <= cut(k + 1) and cut(k + 1) + F(1, 10 ** (k + 1)) <= cut(k) + F(1, 10 ** k)
+        assert 1 - F(10 ** k - 1, 10 ** k) == F(1, 10 ** k)
+    assert digits(1, 7, 12) == [1, 4, 2, 8, 5, 7] * 2 and digits(2, 3, 4) == [6] * 4
+    print('ok')

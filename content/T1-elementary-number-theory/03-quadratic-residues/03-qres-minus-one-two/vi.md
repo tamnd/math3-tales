@@ -1,216 +1,175 @@
 ---
 title: Hai cánh cổng đặc biệt
+form: 2
+quote: "Cổng nào dẫn ra cỏ thì là cổng tốt. Những cổng còn lại chỉ là gỗ đóng khéo."
+by: "Con dê già nhất, trả lời bất cứ ai hỏi"
 ---
 
-::: sofar
-**Chuyện đã qua.** Sau cái hang trên Đồi Chuông là những gian hang chỉ mở cổng cho các con số. Mười một con dê vẫn còn ở trong, mà thứ Bảy thì nước tràn vào. Anh chăn dê Gunnakarr chỉ còn thì thào được, còn Oliver thì đã hét mất giọng trước một cánh cổng không bao giờ mở. Nhưng cậu tìm ra một phép thử. Nếu mặt số là số nguyên tố, cứ đi nửa vòng theo số của cổng. Đến lúc ấy mà ở nhà thì cổng mở được. Mà ở nhà bên thì không bao giờ. Hôm nay là thứ Tư, ngày 17. Họ cần một tấm bản đồ.
+Từ tháng Tư, đàn dê đã đứng trong gian 7, trước cổng 6. Chúng không xô đẩy, cũng không kêu ca. Cổng 6 là cổng cuối cùng của gian ấy, mà sau cổng cuối của mỗi gian trong hang này đều có một lối đi ra đồng cỏ. Đứng sát tấm ván là ngửi thấy mùi cỏ.
+
+Sang tháng Năm, bác Gunnakarr chăn dê mới đến xem có làm được gì không. Ta nhớ lại luật của hang: trong gian $p$, người ta gọi một số, tiếng vọng là số dư của bình phương số ấy modulo $p$, và cánh cổng mang số của tiếng vọng sẽ mở. Cổng 6 chưa từng mở cho ai. Ở gian 13, cổng cuối mở cho số $5$, và đàn dê ở đó ra vào thoải mái. Bác đã ghi một danh sách về cổng cuối, và về cả cổng 2, vì đàn dê thích số 2.
+
+| Gian | 3 | 5 | 7 | 11 | 13 | 17 | 19 | 23 | 29 | 31 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Cổng cuối | đóng | mở | đóng | đóng | mở | mở | đóng | đóng | mở | đóng |
+| Cổng 2 | đóng | đóng | mở | đóng | đóng | mở | đóng | mở | đóng | mở |
+
+Hai hàng này có trật tự nào không? Nếu có thì ai đó nên báo cho đàn dê.
+
+![Hình 1. Đàn dê đợi trong gian 7. Sau cổng cuối là cỏ.](figs/01-vi.svg)
+
+::: {.verse}
+**Đàn dê trước cổng sáu**
+
+| Dê đông đợi cổng một tuần,
+|     Rồi thêm tháng nữa, mùa xuân lỡ làng.
+| Cỏ ngoài thơm phức, gió sang,
+|     Chỉ còn tấm ván chắn ngang thôi mà!
+|
+| Đợi thì giỏi thật đàn ta,
+|     Bốn chân đứng vững, râu già vẫn oai.
+| Nhưng mà cổng ấy đợi ai?
+|     Hỏi dê, dê cứ nhai hoài chẳng thưa.
 :::
 
-Chín giờ sáng thì bản đồ đến, và nó đến cùng với một người quấn ở bên ngoài.
+## Cổng cuối cùng
 
-Đó là ông Karrdom ở đồi thứ nhất, với cái thắt lưng mười một nút. Ông đã đi bộ nửa đêm. "Ta nghe nói có người hỏi về sợi thừng," ông bảo. Ông trải một tấm da dê ra đất rồi đặt mỗi đầu một chiếc ủng. "Ông nội ta vẽ đấy. Ông đã đi qua mọi gian hang, hồi người ta tìm đường cho sợi thừng của quả chuông thứ tư."
+Cổng cuối của gian $p$ mang số $p-1$, mà trên mặt đồng hồ đó chính là $-1$. Vậy câu hỏi là: $-1$ có phải là số dư của một bình phương không? Câu chuyện trước đã cho ta một phép thử: nâng số ấy lên lũy thừa $\frac{p-1}{2}$, tức là đi nửa vòng, rồi xem kết quả là $1$ hay là $-1$. Với phần lớn các cổng, làm vậy cũng tốn công. Với $-1$ thì chẳng tốn chút nào. Nhân nhiều số $-1$ với nhau, có chẵn thừa số thì được $1$, có lẻ thừa số thì được $-1$.
 
-Tấm bản đồ trông đúng như được vẽ dưới ánh sáng của độc một ngọn nến. Gian hang là những vòng tròn, trong mỗi vòng có một con số. Từ phần lớn các vòng có hai nét đi ra, một nét đậm và một nét mảnh. Ở vài vòng thì con dê ngắn quá, hết cả da.
+Thế là chỉ cần hỏi nửa vòng có chẵn không. Ở gian 13, nửa vòng là $6$, và cổng cuối mở. Ở gian 7, nửa vòng là $3$, và cổng cuối đóng. Nói chung, $\frac{p-1}{2}$ chẵn khi $4$ là ước của $p-1$. **Cổng cuối mở khi và chỉ khi cỡ của gian chia cho $4$ dư $1$.** Số nguyên tố lẻ nào không thuộc loại này thì chia cho $4$ dư $3$. Hãy nhìn lại danh sách: các gian có cổng cuối mở là $5$, $13$, $17$ và $29$, ngoài ra không còn gian nào.
 
-"Mỗi gian hang có hai cửa dẫn đi tiếp," ông Karrdom nói. "Còn lại toàn là tủ. Nét đậm là cửa sau. Đó luôn là cổng *cuối cùng*. Nét mảnh là cửa bên. Đó luôn là cổng 2."
+![Hình 2. Mười gian, xếp theo số dư khi chia cho 4. Hình tròn tô kín là gian có cổng cuối mở.](figs/02-vi.svg)
 
-Họ đang ở gian 17, phía sau dãy hang dài. Vậy cửa sau là cổng 16. Con dê già nhất, Gunnakarr thì thào, bao giờ cũng tìm đến chỗ có muối ở gian 41. Đó là vòng tròn cuối cùng trên bản đồ.
+Đàn dê có đợi ở gian 7 đến lúc quả đồi mòn hết thì cổng ấy vẫn đóng.
 
-![Hình 1. Bản đồ của ông nội ông Karrdom. Nét đậm là cửa sau, nét mảnh là cửa bên.](figs/1-map.svg)
+Với những gian mở được, ta còn chỉ ra được cả một người gọi. Trong gian 13, hãy nhân tất cả mười hai số với nhau. Mỗi số có một bạn để cùng nhân ra $1$: mười hai bội của $2$ đều khác nhau modulo $13$, nên có một bội chia cho $13$ dư $1$, đó là $2\cdot7=14$. Với số nào cũng thế. Số nào tự làm bạn với chính mình thì gọi được cổng 1, mà cổng 1 chỉ có hai người gọi là $1$ và $12$. Các số còn lại đứng thành từng đôi. Vậy cả tích là $1\cdot12\equiv-1$. Bây giờ viết nửa trên bằng dấu trừ: viết $12$ thành $-1$, $11$ thành $-2$, cứ thế đến $7$ thành $-6$. Sáu dấu trừ triệt tiêu từng đôi một, và ta được
 
-"Kia rồi!" Alice nói. "Cửa bên, gian 43, thế là tới 41. Có hai gian. Đường kia thì phải bốn."
+$$-1\equiv(1\cdot2\cdot3\cdot4\cdot5\cdot6)^2\pmod{13}.$$
 
-"Có nên *thử* trước..." Oliver thì thào. Sau một đêm ngậm mật ong, cậu có một giọng nói nhỏ xíu màu nâu, như chuột trong hộp các-tông.
+Người gọi đây rồi: $1\cdot2\cdot3\cdot4\cdot5\cdot6=720$, và số này chia cho $13$ dư $5$. Nếu nửa vòng là lẻ, như ở gian 7, thì thừa ra một dấu trừ, và mẹo này chịu thua. Mà thua là phải, vì ở đó làm gì có người gọi.
 
-"Có trên bản đồ mà," Alice đáp.
+![Hình 3. Mười hai số của gian 13 trong hai hàng. Mỗi số ở hàng dưới bằng số ngay phía trên nó đổi dấu.](figs/03-vi.svg)
 
-Với cửa bên của gian 17, cô chẳng cần nghĩ lâu. Mấy lần mười bảy cộng thêm hai: mười chín, ba mươi sáu. "*Sáu!*" cô gọi. Bây giờ cô có giọng tốt nhất đoàn, và cô thấy thích. Cổng 2 mở ra. Ông Karrdom giữ cái nêm.
+## Những số nguyên tố không bao giờ hết
 
-Ông không đi cùng được. Tối nay chuông của ông phải đổ, mà về đến đồi mất bốn giờ. "Một điều nữa về bản đồ," ông nói ở chỗ cổng. "Ông nội ta là người thật thà. Ở đâu có cửa thì ông vẽ cửa."
+Quy tắc về cổng cuối còn dùng được ở một nơi rất xa đàn dê. Các số nguyên tố chia cho $4$ dư $1$ có lúc nào hết không? Hãy lấy những số bạn đã biết, chẳng hạn $5$ và $13$, rồi lập số $N=(2\cdot5\cdot13)^2+1=16901$. Gọi $q$ là một ước nguyên tố bất kỳ của $N$. Trong gian $q$, bình phương của $130$ là $-1$, nên cổng cuối mở, và do đó $q$ chia cho $4$ dư $1$. Nhưng $q$ không phải là $5$, cũng không phải là $13$, vì $N$ chia cho hai số ấy đều dư $1$. Vậy $q$ là một số mới. (Vì sao trong tích có số $2$? Nhờ nó mà $N$ lẻ. Khi ấy $q$ cũng lẻ, và quy tắc về cổng cuối dùng được cho gian $q$.) Với một danh sách dài hơn, ta vẫn làm như vậy được, nên loại số nguyên tố này không có số cuối cùng.
 
-Họ cảm ơn ông. Mãi về sau Oliver mới nghĩ lại câu ấy.
+## Cổng 2 và một nếp gấp
 
-## Gian hang 43
+Với cổng 2, Oliver tưởng sẽ gặp lại đúng quy tắc cũ. Cậu lấy số dư khi chia cho $4$ rồi nhìn vào danh sách. Gian 3 và gian 7 đều dư $3$. Thế mà ở gian 3 cổng 2 đóng, còn ở gian 7 cổng 2 mở. Vậy với cổng 2, số dư khi chia cho $4$ chưa đủ để quyết định.
 
-Đó là một gian hang rộng và khô ráo. Bốn mươi hai cánh cổng đứng thành vòng. Còn ở giữa, quanh một tảng muối, có bốn con dê đang đứng, và chúng ngẩng đầu lên.
+Phép thử cần đến $2^{(p-1)/2}$. Trong gian 13 đó là $2^6$, và có một cách tìm ra số này mà không cần tính lũy thừa. Lấy nửa dưới của các số, từ $1$ đến $6$, rồi nhân đôi từng số:
 
-"Bốn con!" Gunnakarr thì thào. Anh đếm theo tai. Con già nhất không có ở đây. Alice mừng đến nỗi vỗ nhầm đầu của một con. Mọi việc suôn sẻ quá! Cô đứng trước cổng 2 và lấy bút chì ra.
+$$2,\;4,\;6,\;8,\;10,\;12.$$
 
-Mấy lần bốn mươi ba cộng thêm hai. Bốn mươi lăm. Tám mươi tám. Một trăm ba mươi mốt. Chẳng phải viết nhiều, vì gọi hai mươi hai cũng như gọi hai mươi mốt. Cô viết mười số, đến 432, và trong đó không có lấy một số chính phương.
+Ba số đã rơi vào nửa trên. Bây giờ ta gấp đôi băng giấy ở chính giữa, tức là giữa $6$ và $7$, để mỗi số $x$ ở nửa trên nằm đè lên $13-x$. Số $8$ đè lên $5$, số $10$ đè lên $3$, số $12$ đè lên $1$. Gấp xong, ta có $2$, $4$, $6$, $5$, $3$, $1$. Đó lại là các số từ $1$ đến $6$, mỗi số đúng một lần. Mỗi số phải đổi chỗ tính là một lần gấp, và ở đây có ba lần.
 
-"Chắc em tính sai," cô nói.
+![Hình 4. Các số từ 1 đến 6 sau khi nhân đôi trong gian 13. Ba số nằm bên kia nếp gấp, và khi gấp lại chúng vào đúng ba chỗ còn trống 5, 3 và 1.](figs/04-vi.svg)
 
-Cô làm lại lần nữa. Rồi cô sang cửa sau. Ở đó phải là mấy lần bốn mươi ba bớt đi một. Cũng chẳng có gì.
+Mỗi lần gấp là một dấu trừ, vì $13-x\equiv-x$. Vậy ta nhân sáu số ấy theo hai cách. Tính theo cách nhân đôi, tích là $2^6\cdot(1\cdot2\cdot3\cdot4\cdot5\cdot6)$. Tính theo các số đã gấp, tích vẫn là $1\cdot2\cdot3\cdot4\cdot5\cdot6$, kèm thêm ba dấu trừ. Ta bỏ được tích này ở cả hai vế, vì tích không chia hết cho $13$:
 
-"Hôm qua trên giấy của em cũng không có," Alice nói, "thế mà rồi nó là số chín." Cô cất bút chì đi. "Có trên bản đồ mà. Thế thì phải mở chứ. *Bảy!*"
+$$2^6\equiv(-1)^3=-1\pmod{13}.$$
 
-Cổng 2 đứng im. Cô gọi tám, rồi chín, rồi mười. Cô gọi to hơn. Cô chạy sang cửa sau gọi y như thế, rồi lại chạy về, vì biết đâu lần đầu mình gọi khẽ quá. Mấy con dê quay đầu bên này, quay đầu bên kia, như đang xem quần vợt. Đến mười bảy thì trong cổ cô có cái gì kêu tách một tiếng.
+Trong gian 13, cổng 2 đóng. Sang gian khác, ta chẳng cần nhân gì nữa. Ta chỉ đếm số lần gấp.
 
-"*Mười tám,*" cô nói, và nó chẳng to hơn giọng Gunnakarr.
+Đây là **bổ đề Gauss**. Bổ đề đúng cho mọi cổng $a$ không chia hết cho $p$, trong gian của một số nguyên tố lẻ $p$. Nhân $a$ với các số ở nửa dưới, rồi đếm xem có bao nhiêu số dư rơi vào nửa trên. Nếu số đếm là chẵn thì cổng $a$ mở, nếu lẻ thì cổng ấy đóng. Vì sao khi gấp lại, mỗi số của nửa dưới luôn xuất hiện đúng một lần? Nếu hai số $k$ và $m$ rơi vào cùng một chỗ thì $ka\equiv ma$ hoặc $ka\equiv-ma$. Chia cho $a$: khi ấy $k$ và $m$ bằng nhau, hoặc đối xứng nhau. Nhưng hai số ở nửa dưới không bao giờ đối xứng nhau.
 
-![Hình 2. Gian hang 43. Alice gọi ở cửa bên, rồi ở cửa sau, và cả hai đều đóng im.](figs/2-hall.svg)
+## Đếm theo số tám
 
-Cô ngồi xuống cạnh tảng muối. "Có trên bản đồ mà," cô thì thào.
+Với cổng 2, đếm rất nhanh. Các số được nhân đôi chính là mọi số chẵn từ $2$ đến $p-1$, và có tất cả $\frac{p-1}{2}$ số. Bao nhiêu số ở lại nửa dưới? Số chẵn $2k$ nằm dưới điểm giữa $\frac p2$ khi và chỉ khi $4k$ nhỏ hơn $p$. Vì thế ta đếm các bội của $4$ nhỏ hơn $p$. Ở gian 13 có ba bội là $4$, $8$ và $12$, nên có ba số ở lại, gồm $2$, $4$ và $6$. Còn $6-3=3$ số kia phải gấp.
 
-"Ở đâu có cửa," giáo sư nói, "thì ông ấy vẽ cửa."
+Bây giờ cho gian lớn thêm $8$. Khi ấy có thêm $4$ số chẵn. Cũng có thêm $2$ bội của $4$, nên thêm $2$ số ở lại nửa dưới, còn $2$ số kia phải gấp. Số lần gấp tăng thêm $2$. Đang chẵn thì vẫn chẵn, đang lẻ thì vẫn lẻ! Các gian 3, 11 và 19 có $1$, $3$ và $5$ lần gấp, và ở cả ba gian cổng 2 đều đóng.
 
-Không ai nói câu *Mình có phép thử rồi còn gì*. Câu ấy đã ở trên đầu lưỡi Oliver. Rồi cậu nhớ đến hôm qua và cổng số 2, và cậu nuốt nó xuống. Nó hơi rát.
+![Hình 5. Các số chẵn trong gian 3, 11 và 19. Những số tô kín nằm quá điểm giữa và phải gấp. Mỗi lần lại thêm hai số.](figs/05-vi.svg)
 
-## Sang rồi về
+Thế là chỉ có số dư khi chia cho $8$ là đáng kể, và bốn gian nhỏ quyết định thay cho tất cả các gian khác.
 
-Cậu ngồi xuống phía bên kia tảng muối, với cái bút chì và một dải giấy dài ngày trước từng gói xúc xích.
+| Số dư khi chia cho 8 | Một gian | Những số phải gấp | Cổng 2 |
+|---|---|---|---|
+| 1 | 17 | 10, 12, 14, 16 | mở |
+| 3 | 3 | 2 | đóng |
+| 5 | 5 | 4 | đóng |
+| 7 | 7 | 4, 6 | mở |
 
-"Cửa sau," cậu thì thào. "Đó là cổng cuối cùng. Tức là *lùi một* so với nhà. Đi theo nó một nhịp thì anh sang nhà bên. Nhịp sau thì sao? Lùi một nhân với lùi một. Thế là về nhà." Cậu đưa ngón tay. "Nhà bên, nhà mình, nhà bên, nhà mình. Nó chỉ có sang rồi về! Anh chẳng phải tính gì cả. Chỉ cần biết nửa vòng là số chẵn hay số lẻ."
+**Cổng 2 mở khi và chỉ khi cỡ của gian chia cho $8$ dư $1$ hoặc dư $7$.** Trên mặt đồng hồ tám vạch, đó là hai vạch nằm sát vạch $0$.
 
-Trước khi đọc tiếp, cậu làm giúp Oliver nhé. Ở gian 43, nửa vòng có hai mươi mốt nhịp. Ở gian 17 là tám nhịp, và ở gian 29 là mười bốn. Cửa sau của gian nào mở được?
+![Hình 6. Mỗi câu hỏi có một mặt đồng hồ. Với cổng cuối, ta xem số dư khi chia cho 4, với cổng 2 thì xem số dư khi chia cho 8. Vạch 0 và các vạch chẵn khác không dùng đến, vì p lẻ.](figs/06-vi.svg)
 
-"Hai mươi mốt," Oliver thì thào. "Nhà bên. Cái cửa sau ấy *chưa bao giờ* mở cả."
+Còn cổng $p-2$, tức là $-2$? Ký hiệu Legendre của $-2$ là tích của hai ký hiệu ta vừa biết. Hai ký hiệu ấy giống nhau nếu $p$ chia cho $8$ dư $1$ (cả hai cùng mở) hoặc dư $3$ (cả hai cùng đóng), và khi đó tích bằng $1$. Vậy cổng $-2$ mở trong những gian này.
 
-Cứ thế cậu đi hết tấm bản đồ, vòng này qua vòng khác. Mất có một phút. Nếu cỡ của gian hang là mấy lần bốn cộng một thì cửa sau mở được. Nếu là mấy lần bốn cộng ba thì nó đóng mãi.
+Tất cả những điều trên đều cần số nguyên tố, vì phép thử nửa vòng chỉ đúng với số nguyên tố. Số $21$ chia cho $4$ dư $1$, nhưng trong gian 21 không ai mở được cổng cuối. Số $15$ chia cho $8$ dư $7$, nhưng trong gian 15 không ai mở được cổng 2.
 
-Alice đã ngẩng đầu lên. "Còn số hai?" cô thì thào.
+## Tìm ra một ước mà không cần đi tìm
 
-"Số hai khó hơn. Nó không sang rồi về. Nó đi lang thang."
+Số $2^{11}-1=2047$ có phải là số nguyên tố không? Ta có thể đem chia cho $3$, cho $5$, cho $7$ và lần lượt như thế. Hoặc ta nhìn sang gian 23. Vì $23=2\cdot8+7$ nên ở đó cổng 2 mở. Theo phép thử, $2$ trở về $1$ sau nửa vòng, mà nửa vòng là $11$. Vậy $2^{11}\equiv1\pmod{23}$, tức là $23$ là ước của $2^{11}-1$. Đúng thế, $2047=23\cdot89$. Cũng theo cách ấy, $47$ là ước của $2^{23}-1$, một số có bảy chữ số, và ta biết điều đó khi còn chưa nhìn thấy số ấy.
 
-Hai anh em cúi trên dải giấy, và vì cả hai chỉ thì thào được, nghe cứ như có ai đang quét nhà. Oliver lấy một gian nhỏ, gian 13, vì cậu thuộc nó nhất. Cậu viết các số từ 1 đến 12 lên dải giấy rồi gấp đôi lại, sao cho 12 nằm lên 1, 11 nằm lên 2, và 7 nằm lên 6.
+![Hình 7. Các lũy thừa của 2 trong gian 23. Sau 11 bước, chúng trở về 1, nên 23 là ước của 2047.](figs/07-vi.svg)
 
-"Nửa vòng là sáu nhịp. Tức là sáu số hai. Nhưng anh chẳng có gì để nhân chúng vào." Cậu nghĩ một lúc. "Thế thì anh phát cho mỗi số trong sáu số đầu một số hai. Một, hai, ba, bốn, năm, sáu. Gấp đôi lên là hai, bốn, sáu, tám, mười, mười hai."
+Cô bé Alice kể cho đàn dê nghe chuyện của gian 7. Chúng nghĩ thêm một ngày. Rồi chúng kéo nhau sang gian 13, có người gọi $5$ cho chúng, và từ đó không ai thấy chúng đứng đợi nữa.
 
-"Ba số cuối quá nếp gấp rồi," Alice thì thào.
+## Con đường đã đi
 
-"Thì anh gấp chúng về. Số 8 rơi lên số 5, số 10 lên số 3, số 12 lên số 1." Cậu dừng lại. Cậu đọc những gì đang nằm ở nửa trước. Hai, bốn, sáu, rồi năm, ba, một. "Vẫn là *sáu số ấy!* Một, hai, ba, bốn, năm, sáu, chỉ bị xóc lên thôi. Mỗi số đúng một lần!"
+![Hình 8. Các bước của câu chuyện.](figs/08-vi.svg)
 
-![Hình 3. Dải giấy của gian 13. Sáu số đầu được gấp đôi lên. Ba số trong đó nằm quá nếp gấp, và khi gấp chúng về thì lại có đủ sáu số cũ.](figs/3-strip.svg)
+::: {.verse}
+**Chia bốn và chia tám**
 
-"Tất nhiên là mỗi số một lần," Alice thì thào. "Nếu hai số rơi vào cùng một ô thì ban đầu chúng phải bằng nhau, hoặc số này là bóng gương của số kia. Mà trong nửa đầu thì không có bóng gương nào."
-
-"Vậy là sáu số hai *chẳng làm thay đổi gì*. Chỉ có ba số bị gấp ngược lại." Cậu giơ ba ngón tay. "Mà gấp ngược lại tức là *lùi một*. Lại là cái cửa sau! Nhà bên, nhà mình, nhà bên. Ba lần. Vậy hết nửa vòng thì số 2 ở nhà bên. Ở gian 13, cửa bên đóng mãi."
-
-Hai anh em nhìn nhau. Đúng thế thật. Cổng 2 là một trong sáu cổng ở gian hang tròn mà chẳng ai mở nổi.
-
-"Anh khỏi phải đi luôn," Oliver thì thào. "Anh chỉ đếm xem có mấy số quá nếp gấp. Số chẵn thì cửa mở được."
-
-Giờ thì mọi việc nhanh hẳn, và hai anh em cùng làm. Ở gian 17 có bốn số quá nếp gấp, là 10, 12, 14 và 16. Bốn là số chẵn, và sáng nay cổng 2 đã mở. Ở gian 43 có mười một số. Alice đếm lại hai lần. Rồi cô tựa trán vào tảng muối một lát.
-
-## Bốn màu
-
-Đến gian thứ sáu, Oliver nhận ra mình không đếm nữa. Gian hang lớn thêm tám thì có thêm hai số quá nếp gấp, mà hai thì chẳng thay đổi gì. Vậy chỉ còn phần dư sau khi vứt hết các số tám là đáng kể. Có bốn kiểu dư, và cậu có bốn cái bút chì màu.
-
-Dư một, như 17 và 41: cả hai cửa. Dư ba, như 43: không cửa nào. Dư năm, như 13 và 29: chỉ cửa sau. Dư bảy, như 23 và 31: chỉ cửa bên.
-
-"Cả tấm bản đồ chỉ có thế," cậu thì thào. "Chẳng cần bước vào gian hang. Chỉ cần biết nó *to* bao nhiêu."
-
-![Hình 4. Vẫn tấm bản đồ ấy, tô bốn màu. Bây giờ thì thấy đường đi, và đó không phải là đường ngắn.](figs/4-colours.svg)
-
-Họ lùa bốn con dê trở lại gian 17. Từ đó chúng tự lóc cóc đi ra, qua hết các cánh cổng đã chèn nêm, vì đã đến giờ vắt sữa. Còn bảy con.
-
-Lần này Alice đứng trước cửa sau. Bốn nhân bốn là mười sáu. "*Bốn,*" cô nói, và nó chỉ bằng nửa tiếng gọi, nhưng gian hang nhỏ và tốt bụng. Ở gian 29 cô lại cần cửa sau, và cô gọi mười hai. Ở gian 23 là cửa bên với số năm. Ở gian 31 là cửa bên với số tám. Trước mỗi cánh cổng, Oliver nhìn bản đồ rồi gật đầu, và lúc ấy cô mới hít hơi. Bây giờ cô phải để dành từng tiếng gọi, như mấy que diêm cuối cùng.
-
-Khi cánh cổng của gian 31 mở ra, cô đưa tay lên cổ. Cô không nói là nó đau thế nào.
-
-::: {.play #two-doors}
-![](figs/play-still.svg)
-
-**Chỉ cần biết cỡ.** Có mười gian hang, và bạn chỉ biết mỗi gian một con số. Cửa nào mở được: cả hai, chỉ cửa sau, chỉ cửa bên, hay không cửa nào? Bạn trả lời xong thì dải giấy cho thấy có mấy số nằm quá nếp gấp. Nếu chơi trên giấy, bạn lấy gian mười chín. Gấp đôi các số từ 1 đến 9 rồi đếm xem có mấy số lớn hơn chín rưỡi.
+| Chia bốn thừa ra một,
+| Cổng cuối mở ra ngay.
+| Chia bốn thừa ra ba,
+| Đừng đợi thêm một ngày.
+|
+| Muốn hỏi về số hai,
+| Bước chẵn đến cuối gian,
+| Gấp nửa xa trở lại,
+| Đếm chẵn: mở, khỏi bàn.
+|
+| Chia tám thừa một, bảy,
+| Cổng hai mở đón dê.
+| Còn thừa ba, thừa năm
+| Thì dắt dê đi về.
 :::
+
+Bác Gunnakarr tạm hài lòng. Ở gian nào bác cũng nói được cổng cuối có mở không và cổng 2 có mở không. Nhưng ở gian 23, cổng 2 mở, mà bác đứng đó và không biết cổng mở cho ai. Làm sao đi từ một tiếng vọng trở về người gọi?
 
 ## Bí mật toán học
 
-Cho $p$ là số nguyên tố lẻ và $h=\frac{p-1}{2}$. Cửa sau là số $p-1\equiv -1$, còn cửa bên là số 2.
+> **Số −1.** Với mọi số nguyên tố lẻ $p$, $\left(\frac{-1}{p}\right)=(-1)^{(p-1)/2}$. Vậy $-1$ là thặng dư bậc hai modulo $p$ khi và chỉ khi $p\equiv1\pmod4$. Khi ấy $\left(\frac{p-1}{2}\right)!$ là một nghiệm của $x^2\equiv-1\pmod p$.
+>
+> **Bổ đề Gauss.** Cho $p$ là một số nguyên tố lẻ và $a$ là một số không chia hết cho $p$. Gọi $\mu$ là số các tích trong dãy $a,2a,\dots,\frac{p-1}{2}a$ có số dư modulo $p$ lớn hơn $\frac p2$. Khi ấy $\left(\frac ap\right)=(-1)^\mu$.
+>
+> **Số 2.** $2$ là thặng dư bậc hai modulo $p$ khi và chỉ khi $p\equiv1$ hoặc $p\equiv7\pmod8$. Số $-2$ là thặng dư bậc hai khi và chỉ khi $p\equiv1$ hoặc $p\equiv3\pmod8$.
+>
+> **Số nguyên tố.** Có vô số số nguyên tố $p\equiv1\pmod4$.
 
-**Cửa sau.** Theo tiêu chuẩn Euler, $\left(\frac{-1}{p}\right)=(-1)^h$. Vậy $-1$ là thặng dư bậc hai khi và chỉ khi $h$ chẵn, tức là khi
+Ký hiệu Legendre $\left(\frac ap\right)$ bằng $1$ nếu cổng $a$ mở và bằng $-1$ nếu cổng ấy đóng. Ký hiệu này không phải là phân số. Dấu $!$ đọc là "giai thừa", chỉ tích của mọi số nguyên từ $1$ đến số đứng trước nó. Chữ $\mu$ đọc là "muy", ở đây là số lần gấp.
 
-$$p\equiv 1\pmod 4.$$
+## Sổ tay của Alice
 
-**Bổ đề Gauss.** Lấy các tích $a,2a,\dots,ha$ theo mô-đun $p$, và gọi $\mu$ là số các số dư lớn hơn $\frac p2$. Khi đó
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Cổng cuối | Cỏ ở những gian chia cho 4 dư 1 | Biết $x^2\equiv-1$ có nghiệm hay không |
+| Tích của nửa dưới | 1 · 2 · 3 · 4 · 5 · 6 chia cho 13 dư 5 | Chỉ ra một người gọi được cổng cuối |
+| Số nguyên tố mới từ số cũ | 130 nhân 130 rồi thêm một | Thấy các số nguyên tố 4k + 1 không bao giờ hết |
+| Bổ đề Gauss | Gấp băng giấy rồi đếm | Tính ký hiệu Legendre bằng cách đếm |
+| Cổng 2 | Hai vạch sát vạch 0 trên mặt đồng hồ tám vạch | Biết $x^2\equiv2$ có nghiệm hay không |
 
-$$\left(\frac{a}{p}\right)=(-1)^{\mu}.$$
+## Thử nghĩ xem
 
-*Vì sao?* Thay mỗi số dư $r$ lớn hơn $\frac p2$ bằng $p-r$. Ta được $h$ số nằm từ 1 đến $h$, và không có hai số nào bằng nhau. Nếu $ja\equiv\pm ka$ thì $j\equiv\pm k$, mà trong khoảng từ 1 đến $h$ thì chỉ có thể là $j=k$. Vậy đó chính là các số $1,\dots,h$ xếp theo thứ tự khác, và nhân tất cả lại ta có $a^h\cdot h!\equiv(-1)^\mu\, h!$. Thừa số $h!$ giản ước được, phần còn lại là việc của tiêu chuẩn Euler.
+1. Trong gian 61, cổng cuối có mở không? Cổng 2 có mở không? Còn gian 71 thì sao?
+2. Dùng bổ đề Gauss, hãy tính ký hiệu Legendre của $3$ trong gian 7.
+3. Trong gian $p$, cổng 2 và cổng cuối đều mở. Khi ấy $p$ chia cho $8$ dư bao nhiêu? Hãy tìm một gian như thế trong danh sách.
 
-**Cửa bên.** Với $a=2$, các tích là $2,4,\dots,p-1$. Vậy $\mu$ đếm các số chẵn nằm giữa $\frac p2$ và $p$. Khi $p$ tăng thêm 8 thì có thêm đúng hai số như thế. Vì vậy chỉ phần dư theo mô-đun 8 là đáng kể, và
-
-$$\left(\frac{2}{p}\right)=1\quad\text{khi và chỉ khi}\quad p\equiv 1\text{ hoặc }7\pmod 8.$$
-
-| Số dư của $p$ khi chia cho 8 | 1 | 3 | 5 | 7 |
-| --- | --- | --- | --- | --- |
-| Gian hang | 17, 41 | 11, 19, 43 | 13, 29, 37 | 23, 31 |
-| Cửa sau $-1$ | mở được | không bao giờ | mở được | không bao giờ |
-| Cửa bên 2 | mở được | không bao giờ | không bao giờ | mở được |
-
-**Cửa sau thì không bao giờ hết.** Lấy vài số nguyên tố chia cho 4 dư 1, chẳng hạn 5 và 13. Nhân chúng với nhau, gấp đôi, bình phương rồi cộng 1: $(2\cdot 5\cdot 13)^2+1=16901$. Với mỗi số nguyên tố $q$ chia hết số này, $-1$ là một số chính phương theo mô-đun $q$, nên $q$ cũng chia cho 4 dư 1. Mà nó không phải là 5 cũng không phải là 13, vì hai số ấy để lại dư 1. Vậy không danh sách nào gồm những số nguyên tố như thế là đầy đủ.
-
-## Thử tại nhà: dải giấy và mấy đồng xu
-
-Cắt một dải giấy dài, viết lên đó các số từ 1 đến 16 rồi gấp đôi lại. Mở ra, và đặt một đồng xu lên mỗi số chẵn. Có mấy đồng xu nằm phía sau nếp gấp? Có bốn, nên ở gian 17 cửa bên mở được. Giờ bạn làm với các số từ 1 đến 10 cho gian 11, và từ 1 đến 22 cho gian 23. Chỉ cần giấy với đồng xu mà nói được một điều về số chính phương, và chẳng phải bình phương số nào.
-
-## Câu đố
-
-1. Ở các gian 73, 79 và 83, cửa nào mở được?
-2. Ở gian 43, cửa sau và cửa bên đóng mãi mãi. Thế mà cổng 41 ở đó lại mở được. Vì sao? Bạn có tìm được tiếng gọi không?
-3. Ở gian 23, cửa bên mở được. Vậy sau nửa vòng, tức là mười một nhịp, số 2 ở nhà. Điều đó nói gì về số $2^{11}-1=2047$?
-
-::: answers
-**1.** 73 dư 1, cả hai cửa mở được. 79 dư 7, chỉ cửa bên. 83 dư 3, không cửa nào. **2.** Cổng 41 là lùi hai so với 43. Đó là lùi một nhân với hai, tức là không bao giờ nhân với không bao giờ, và thế thì mở được. Tiếng gọi là 16, vì 256 là năm lần bốn mươi ba cộng 41. Gọi 27 cũng được. **3.** Rằng 23 chia hết nó. Và đúng thế, 2047 là 23 nhân 89. Một trong hai tấm thẻ kể người ta đã nhầm chuyện này bao lâu.
+::: {.answers}
+**Lời giải.** 1. $61=15\cdot4+1$ nên cổng cuối mở, và $61=7\cdot8+5$ nên cổng 2 đóng. $71=17\cdot4+3=8\cdot8+7$ nên ở đó cổng cuối đóng và cổng 2 mở. 2. Các tích $3$, $6$, $9$ chia cho $7$ dư $3$, $6$, $2$. Chỉ có $6$ lớn hơn $3{,}5$. Vậy có một lần gấp, và ký hiệu là $-1$. 3. Dư $1$, vì $p$ chia cho $4$ dư $1$, còn chia cho $8$ thì dư $1$ hoặc $7$. Gian 17 là một gian như thế.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Các gian 43 và 41 rộng đúng bằng cỡ người kể cần, và cửa cũng nằm đúng chỗ người kể cần. Trong hang thật thì chẳng ai đánh số cổng. Còn giọng nói thì không trở lại nhờ mật ong. Nó trở lại nhờ mình im lặng. Đó là phần chữa bệnh mà chẳng ai thích.
+**Số 2047.** Những số dạng $2^n-1$ đã làm nhiều người cẩn thận nhầm lẫn. Năm 1536, Hudalricus Regius chỉ ra rằng $2^{11}-1=2047$ không phải là số nguyên tố mà bằng $23\cdot89$. Năm 1603, Pietro Cataldi có kết quả đúng cho các số mũ $17$ và $19$, rồi viết rằng $23$, $29$, $31$ và $37$ cũng cho số nguyên tố. Năm 1640, Fermat chỉ ra ông sai ở $23$ và $37$. Năm 1738, Euler chỉ ra ông sai ở $29$. Với số mũ $23$, chỉ cần nhìn sang gian 47, nơi cổng 2 mở.
 
-## Trên bến tàu
+*Nguồn: The PrimePages, "Mersenne Primes: History, Theorems and Lists".*
 
-Gian 41 tối đen và cao vút, và ở đâu đó có tiếng nước chảy thong thả. Họ không nhìn thấy con dê già nhất. Nhưng trong ấy có ai đang nhai.
+**Cuộc đua của hai loại số nguyên tố.** Trong một lá thư năm 1853, Pafnuty Chebyshev viết rằng các số nguyên tố dạng $4n+3$ nhiều hơn các số nguyên tố dạng $4n+1$. Cả hai loại đều không bao giờ hết, nhưng nếu đếm lần lượt từ nhỏ đến lớn thì loại thứ nhất dẫn trước rất lâu. Loại có cỏ sau cổng cuối vượt lên lần đầu tiên ở số $26\,861$. Số nguyên tố tiếp theo là $26\,863$, thuộc loại kia, và thế là mất luôn vị trí dẫn đầu.
 
-Sáu giờ, họ nghe qua vách đá hai tiếng chuông rất nhỏ. Một là chuông của đồi thứ nhất. Ông Karrdom đã về kịp. Tiếng kia thì mới, và Alice ghi nó là quả chuông thứ năm. Rồi cô gập sổ lại và giơ một ngón tay dưới ánh đèn.
-
-"Một phút à?" giáo sư hỏi.
-
-Cô lắc đầu và chỉ vào cổ mình.
-
-"Một *tiếng gọi*," Oliver thì thào.
-
-Cô gật. Cô nhìn tấm bản đồ bốn màu. Rồi cô lấy cái bút chì xám của cậu, cái dành cho dư ba, và viết một dòng nhỏ xíu cạnh số 43. *Nhìn trước đã.*
-
-Oliver đọc. Cậu có thể nói khối điều về hôm qua và cổng số 2. Cậu lấy viên kẹo ho trong má ra, nhìn nó, rồi chìa cho cô.
-
-"Thôi ạ," Alice thì thào. Nhưng cô cười một chút, và thế là đau.
-
-::: verse
-| Tám, tám, vứt hết đi rồi,
-| dư một: hai cửa cùng mời khách qua.
-| Dư năm: cửa hậu mở ra,
-| dư bảy: cửa cạnh, dư ba: ngồi chờ.
-:::
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chính lời họ nói · Cuộc đua của hai đội**
-
-Chia các số nguyên tố lẻ thành hai đội. Đội Một gồm những số chia cho 4 dư 1, đội Ba gồm những số dư 3. Đội nào đông hơn? Ngày 23 tháng 3 năm 1853, Pafnuty Chebyshev viết trong một bức thư rằng có một sự khác biệt đáng chú ý khi các số nguyên tố chia ra hai dạng 4n + 3 và 4n + 1: dạng thứ nhất chứa nhiều số hơn hẳn dạng thứ hai. Cả hai đội chạy mãi không hết, nhưng đội Ba gần như lúc nào cũng dẫn trước. Đội Một vượt lên lần đầu tiên ở số nguyên tố 26 861. Nó chỉ dẫn được đến số nguyên tố kế tiếp là 26 863, và thế là hòa.
-
-*Nguồn: Andrew Granville và Greg Martin, "Prime Number Races", arXiv, 2004.*
-:::
-
-::: card
-**Có người đã nhầm · Hai nghìn không trăm bốn mươi bảy**
-
-Lấy 2 nhân với chính nó mấy lần rồi bớt một: với 2, 3, 5 và 7 thừa số ta được 3, 7, 31 và 127, đều là số nguyên tố. Nhiều người thời trước tưởng rằng cứ số thừa số là số nguyên tố thì được mãi như thế. Năm 1536, Hudalricus Regius chỉ ra rằng 11 thừa số cho 2047, mà đó là 23 nhân 89. Năm 1603, Pietro Cataldi nói rằng 23, 29, 31 và 37 thừa số cho số nguyên tố. Năm 1640, Fermat thấy ông nhầm ở 23 và 37, rồi năm 1738, Euler thấy ông nhầm cả ở 29. Chỉ có 31 là đúng.
-
-*Nguồn: Chris K. Caldwell, "Mersenne Primes: History, Theorems and Lists", PrimePages.*
-:::
-
-::: links
-**Truyện sau:** 3.4, *Đường về từ tiếng vọng*, ở đó chỉ còn một tiếng gọi, và một cánh cổng không bao giờ mở lại có ích.
-
-**Quay lại:** T1 2.4, *Những mặt số không có vũ công ấy*, ở đó Oliver cũng thử bảy lượt liền một việc không thể thành.
-
-**Bưu thiếp từ ga T3** (Số học giải tích): *"Oliver thân mến, tối nào văn phòng chúng tôi cũng đếm hai đội. Đội số ba dẫn trước, như mọi khi. Chúng tôi không nói cho đội kia biết. Edmund & Sons, chi nhánh Điều Tra."*
-
-**Bưu thiếp từ ga F12** (Lịch sử toán học): *"Alice thân mến, chúng tôi có một căn phòng cho mọi thứ có trên bản đồ mà ngoài đời không phải thế. Đó là phòng lớn nhất. Dùng xong thì cháu mang tấm của cháu đến nhé. Edmund & Sons, chi nhánh Kho Lưu Trữ Cũ."*
-
-**Trong Math3 Handbook:** T1, mục 3.3, các mệnh đề và định lý `prop:qres-primes-4k1`, `thm:qres-gauss-lemma` và `thm:qres-supplements`.
-:::
+*Nguồn: Andrew Granville và Greg Martin, "Prime Number Races", arXiv math/0408319.*

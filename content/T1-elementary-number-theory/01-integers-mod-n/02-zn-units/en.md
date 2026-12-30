@@ -1,220 +1,162 @@
 ---
 title: Who Can Be Undone
+form: 2
+quote: "It is my coat. I know it by the button that is not there."
+by: "a gentleman, to a heap of four coats"
 ---
 
-::: sofar
-**The story so far.** In the Bell Hills eleven bells count the days in circles, and by Saturday Karrdom must tell the hills on which day all of them ring together. In the tower on the first hill Oliver and Alice have learned to throw away the full rounds and to keep what is left. Since last night there are twelve chairs around the table, and some of them seem to have a hole. Three times four is nought.
+Karrdom looks after the ropes of all the bells, and he is as broad as two coats. When he comes in from the rope loft it gets dark in the entrance hall of the tower. That evening twelve wet guests were standing there, with tickets from $0$ to $11$, and in the middle stood a round coat stand with twelve hooks, also from $0$ to $11$.
+
+Two people who arrive one after the other should not fight with their sleeves at the same place. So Karrdom had a rule for coats. *Multiply your ticket by 5 and hang your coat on that hook. After hook 11 comes hook 0 again.* Guest $1$ went to hook $5$ and guest $2$ to hook $10$. Guest $3$ came to $15$, which is hook $3$. Everybody had room, and at the end there was one coat on each hook.
+
+Then a lady pointed at hook $8$ and asked who was dripping on her shoes. Karrdom put his hand on his belt, which has eleven knots in it, and thought slowly. The rule leads from the guest to the hook. Is there also a rule that leads from the hook back to the guest?
+
+## The way back from hook eight
+
+"Divide by five," said Oliver. But eight fifths is not a hook. Alice tried it with the few steps she had. Hook $5$ belongs to guest $1$, and if she multiplied $5$ by $5$ again, she got $25=2\cdot12+1$. That is place $1$. The second multiplication had undone the first one. She did the same with hook $8$: $5\cdot8=40=3\cdot12+4$. The coat belonged to guest $4$.
+
+It is no accident of the number $8$. Whoever multiplies by $5$ twice has multiplied by $25$, and $25\equiv1\pmod{12}$. So each guest comes back to his own ticket. Two numbers $a$ and $b$ with $ab\equiv1\pmod n$ are called **inverse** to each other. A number that has an inverse is called a **unit** modulo $n$. A unit is a multiplication that can be undone, and to undo it one multiplies once more.
+
+The way back does not have to be the same number. At seven places, $3\cdot5=15\equiv1$, so there $5$ undoes $3$. A second way back cannot exist. Suppose that $b$ and $c$ both undo $a$, and look at the product $b\cdot a\cdot c$. If one begins with $b\cdot a$, which is $1$, then $c$ is left. If one begins with $a\cdot c$, which is $1$ too, then $b$ is left. It is one and the same product, and so $b\equiv c$.
+
+## Three heaps
+
+Oliver found $5$ a tiring number. He proposed $4$ for the next evening, because it is smaller and one has less to walk.
+
+![Figure 1. The coat stand under two rules. The hooks are in the circles, and the tickets of the coats stand outside.](figs/01-en.svg)
+
+| Ticket | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Hook, times 5 | 0 | 5 | 10 | 3 | 8 | 1 | 6 | 11 | 4 | 9 | 2 | 7 |
+| Hook, times 4 | 0 | 4 | 8 | 0 | 4 | 8 | 0 | 4 | 8 | 0 | 4 | 8 |
+
+There were three heaps with four coats each, and nine empty hooks. Karrdom said "hm", and that took him some time. On hook $8$ hung the coats of the guests $2$, $5$, $8$ and $11$. No rule could tell from the number $8$ which of the four was meant. The multiplication by $4$ had thrown this away. One gentleman found his own by a missing button. The other three went on looking.
+
+::: {.verse}
+**The Lost Coat**
+
+| I hung my coat by number four,
+|     The number seemed so fine,
+| And when I came to ask once more
+|     Four hung there, just like mine.
+|
+| For four had put them on a pile,
+|     Four dripping coats, one hook.
+| By five it takes a little while,
+|     But I know where to look.
 :::
 
-Tuesday was washing day, and it rained.
+## The step that reaches hook one
 
-It rained on eleven sheets, which Mistress Domgrun had hung up at exactly the same distance from each other, and on the professor, who said that fish like it. In the afternoon she took the sheets in again, wetter than before. At six Alice was allowed to stand beside the rope.
+Why does $5$ work and $4$ not? Karrdom took a rope and tied it from hook to hook, always the same number of hooks further, until he was back at $0$.
 
-"Day 2," said Karrdom, and pulled.
+![Figure 2. A rope from hook to hook at twelve hooks. With steps of 5 it touches all twelve. With steps of 4 or 3 it closes early and misses hook 1.](figs/02-en.svg)
 
-Up in the mountains it had been a thin sound, like a spoon on a glass in some other house. Here it went into her through her shoes. The whole tower hummed. When it was over she noticed that she had been holding her breath, and that Euclid was gone.
+An inverse of $a$ is a number of steps, each $a$ hooks long, that ends on hook $1$. So the whole question is whether the rope touches hook $1$. The steps of $4$ go from a multiple of four to a multiple of four, and a round of $12$ is a multiple of four as well. They never leave the hooks $0,4,8$. In the same way, if $a$ and $n$ share a divisor $d$ greater than $1$, all steps stay on the multiples of $d$, and hook $1$ is not one of them.
 
-"So that's you," said Alice to the bell.
+The number $5$ shares no divisor with $12$ except $1$. If two guests $j$ and $k$ met on one hook, $12$ would divide $5\cdot(j-k)$. By the rule of the first return, from the round table of the last tale, $12$ would then divide $j-k$, and the two would be one guest. Therefore all twelve hooks are used, and hook $1$ is among them. This argument asks only that $a$ and $n$ have no common divisor except $1$. Then $a$ is a unit, and otherwise it is not.
 
-And then they came, from all sides, up through the wet grass, each one with a lantern. Eleven runners, one from each hill. The one from the second hill walked on tiptoe, even in the mud. The ones from the third and the fourth hill arrived at the same moment, one from the left and one from the right, and each of them stopped so that he would not have to go in with the other. They would be standing there still if Karrdom had not come up behind them. He is as broad as a door, and he moved both of them through it.
+Small numbers are no better than large ones. At twelve hooks $2$, $3$ and $4$ are lost, and $11$ is a unit: it is one hook back, and $11\cdot11=121\equiv1$.
 
-![Figure 1. Tuesday, six o'clock. The bell of the first hill rings, and the runners come up from all sides.](figs/1-runners.svg)
+## A one or a nought
 
-## One sentence for everybody
+Alice looked for the units in the multiplication table of the twelve hooks. She marked each $1$ and each $0$.
 
-At the table it was easy. Mistress Domgrun had put the runner of the third hill on chair 3 and the runner of the fourth hill on chair 9, straight across, with the big soup pot in the middle. The coats were the trouble.
+![Figure 3. Products at twelve hooks. The rows of 1, 5, 7 and 11 have one 1 and no 0. All other rows have a 0 and no 1.](figs/03-en.svg)
 
-They hung in the passage, and the passage of the tower is as narrow as a sleeve. On the wall there are twelve hooks in a row, with brass numbers from 0 to 11.
+In each row she found the one or the other, but never both. A number that makes $0$ with another number, neither of them being $0$, was called a zero divisor at the round table of the last tale. So each hook except $0$ is a unit or a zero divisor, and it is never both. If $ab\equiv0$ and $a$ can be undone, undo it, and $b\equiv0$ is left. If $a$ is not a unit, it shares a divisor $d>1$ with $n$. Then $n/d$ steps of $a$ make whole rounds, as three steps of $4$ do here.
 
-"Chair 1 takes hook 1, chair 2 takes hook 2," said Oliver. "Where's the trouble?"
+The number of units modulo $n$ is written $\varphi(n)$ and said "phi of $n$". Oliver expected that at a large coat stand nearly all steps are good. He counted.
 
-"Then neighbours at the table are neighbours at the wall," said Mistress Domgrun. "I know that. Two people sit side by side for a whole evening, and when they put on their coats they notice that they haven't finished talking. So they stand in my passage, with the door open, and I heat the hill. For thirty years I have been heating the hill! Neighbours must hang apart."
+| Hooks $n$ | 7 | 8 | 10 | 12 | 20 | 29 | 30 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Units $\varphi(n)$ | 6 | 4 | 4 | 4 | 8 | 28 | 8 |
 
-"Then we'll make a list."
+At $29$, a prime number, all steps except $0$ are good. One hook more, and only eight are left, because $30$ is divisible by $2$, $3$ and $5$ and loses the multiples of all three.
 
-"In the dark?" said Karrdom. "The lamp in here goes out each time somebody opens the door. A runner can keep the whole way over the hills in his head, and one sentence besides. Not twelve."
+## Four coats change places
 
-So it had to be one sentence, the same for everybody, and everybody knew nothing but the number of his chair. It is not easy to say anything useful in one sentence to twelve people. The runners dripped.
+Units stay among themselves. Whoever multiplies by one unit and then by another can go back: he undoes the last one first, as one takes off the coat before the jacket. So a product of units is a unit. Karrdom hung only the coats $1,5,7,11$ on their own hooks and then moved each of them by the rule times $5$.
 
-"Times four," said Alice.
+![Figure 4. The four units at twelve hooks, and where the rule times 5 sends them. The same four hooks are used.](figs/04-en.svg)
 
-They all looked at her.
+The coats went to $5,1,11,7$. These are the same four hooks in a new order. So the product of the four numbers is the same before and after:
 
-"Take your chair times four, and throw away the twelves. That's your hook. Then neighbours are always four hooks apart." She was quite pleased with it. It was short, it was fair, and one could do it in the dark.
+$$(5\cdot1)\cdot(5\cdot5)\cdot(5\cdot7)\cdot(5\cdot11)\equiv1\cdot5\cdot7\cdot11\pmod{12}$$
 
-Mistress Domgrun measured four hooks with her fingers and nodded.
+On the left there are four extra fives. The product $1\cdot5\cdot7\cdot11$ is a unit, so one can undo it on both sides, and what remains is $5^4\equiv1$. With another modulus and another unit $a$ the same thing happens to $\varphi(n)$ coats. This is **Euler's theorem**: $a^{\varphi(n)}\equiv1\pmod n$ for each unit $a$. If the number of hooks is a prime $p$, then all $p-1$ hooks except $0$ are units, and it says $a^{p-1}\equiv1\pmod p$. This case has a name of its own, **Fermat's little theorem**.
 
-Karrdom had chair 0, and four times nought is nought. He hung up his coat on hook 0, and it was as big as a tent. Chair 1 went to hook 4. Chair 2 went to hook 8. It looked very good. Then came the runner of the third hill, multiplied, moved his lips, and stood in front of hook 0.
+Karrdom had a use for it at once. In the rope loft a clockwork turns a wheel with thirty notches, and he has to write the notch in his book. The wheel stood at notch $1$ when he took up his work, and each evening it goes on to seven times the notch of the day before. This was $2026$ evenings ago. For most of that time there has been a beam before the numbers, and the book is empty. Now $\varphi(30)=8$, so eight evenings change nothing. Since $2026=8\cdot253+2$, only two evenings count, and $7^2=49\equiv19$. Oliver crept under the beam with a candle. It was notch $19$.
 
-"There's one here already," he said.
+The theorem names a number of steps after which one is certainly home. One may be there earlier. At the wheel, four evenings are enough, since $7^4\equiv19\cdot19=361\equiv1\pmod{30}$. And without a unit there is no promise. At twelve hooks the powers of $2$ are $2,4,8,4,8$ and so on, and $1$ never comes.
 
-"Then put it on top," said Alice.
+How does one find the number that undoes another? So far only by trying: multiply by $1$, $2$, $3$ and so on until a $1$ comes. At twenty hooks this is soon done. Alice did it on the wall, so that Karrdom need not. Her plan joins $3$ with $7$, because $3\cdot7=21$, and $13$ with $17$, because $13\cdot17=221=11\cdot20+1$. For a stand with ninety-seven hooks one would like a quicker way. There is one, and the seventh tale has it.
 
-Chair 4 went to hook 4, and there was one there already too. Chair 5, chair 6, chair 7. It got quieter in the passage. Chair 8 could no longer find its hook, only a hill of wool. And then the runner of the fourth hill stood there with his wet coat. Nine times four is thirty-six. He threw away the twelves, all three of them, and looked at the hook on which he should hang it, and at the coat which he should hang it on.
+![Figure 5. At twenty hooks there are eight units. A line joins each number with its inverse. The numbers with a ring undo themselves.](figs/05-en.svg)
 
-"I am not going to hang on *that*," he said to the wall.
+## The road so far
 
-"As if somebody had asked him," said the runner of the third hill to the other wall.
+![Figure 6. From the coat stand to Euler's theorem.](figs/06-en.svg)
 
-It was the first thing that they had said in each other's hearing for eleven years. He hung it up after all, with two fingers. The hook held four coats for about as long as one needs to say it. Then it came out of the wall.
+::: {.verse}
+**The Way Back**
 
-"Nine hooks are *empty!*" cried Mistress Domgrun, in the voice in which other people cry "Fire".
-
-![Figure 2. The two sentences. Above, times 4: three hooks have four coats each. Below, times 5: each hook has one coat. The number on a coat is the number of the chair.](figs/2-wall.svg)
-
-Four was a bad number, then. Which ones are good? Before you read on, try it with 3, with 8 and with 5, and look where the first trouble starts.
-
-::: {.play #coat-rules}
-![](figs/play-still.svg)
-
-**The cloakroom.** Choose the number of the sentence, and see where the coats go. In the first job each hook must get one coat, and neighbours at the table must not be neighbours at the wall. In the other jobs the coats hang already, and you must find a second sentence that sends each of them back to its chair. For one of the jobs there is no such sentence. On paper you need twelve cards with the numbers 0 to 11 and a row of twelve squares.
+| Some steps will call at every hook,
+|     And so they come to one.
+| There you can read, as in a book,
+|     How all of it's undone.
+|
+| And some step over what you seek
+|     And come back round to nought.
+| You may go on for half a week
+|     And not find what you sought.
 :::
 
-## The hole is in the times
-
-Oliver had not laughed. He was sitting on the floor under the coats with the hook in his hand, and he looked at it as if something were written on it.
-
-"It's the hole," he said. "The one from last night. Three times four is nought. So chair 3 must land where chair 0 lands. And after that it all begins again from the front, chair 4 lands on chair 1, and chair 5 on chair 2." He held up the hook. "I thought there was a hole in the chairs. But it's in the *times!* Look at six. Two times six is nought, so chair 2 already sits on top of Karrdom. Eight, three times eight is 24. Each one that had a hole makes a heap."
-
-"2, 3, 4, 6, 8, 9 and 10," said Alice, who had written them down last night. "So there's only 1, 5, 7 and 11 left." She thought it over. "One is no good. Then neighbours hang together. And 11 is one back, that's only the same from the other end."
-
-"Five, then," said Oliver. "Or seven."
-
-"And how do you know that five won't make a heap?" It was the professor, in his socks. He had come in to ask for a towel. "It has only not made one *yet*."
-
-Oliver turned the hook around in his hand. "If two coats hang on one hook, then I look how far apart their chairs are. That many chairs, times five, must be full rounds. Must be twelves. But there's nothing of a twelve in a five, no two and no three. So the chairs would have to bring the whole twelve by themselves. And nobody sits twelve chairs away from somebody else."
-
-"Except from himself," said the professor, and took the towel.
-
-They took down the hill of wool and began again. Chair 1 on hook 5. Chair 2 on hook 10. Chair 3, fifteen, on hook 3, and the runner of the third hill hung up his coat all alone and smoothed it. Chair 4 on 8, chair 5 on 1. Nobody had to ask anything. Chair 9 is forty-five, and that is hook 9, so between the two who do not speak hung five other coats, and that is just enough.
-
-Mistress Domgrun walked along the wall and touched each coat with one finger. "Twelve hooks," she said. "Twelve coats." She wiped her eyes, because of the steam.
-
-There is no dish for Tuesdays, since nobody has ever been there on one. She made thirty-six pancakes, three for each. Exactly twelve plates stood on the table, and nobody was missing, and for the length of one pancake she was a happy woman. Then the professor came in, quite dry again, and asked whether there was a plate for him too.
-
-## Something purrs
-
-It was during the second pancake. In the passage something moved. Karrdom, who had gone to look for his pipe, put his head back in at the door.
-
-"One of the coats is purring," he said. "Hook 8."
-
-All the coats were grey, and all of them were wet, and it was dark out there. "Whose is on hook 8?" asked Mistress Domgrun. Nobody knew. Each of them knew only the way from the chair to the hook.
-
-"Chair 1 is hook 5," Alice began. "Chair 2 is hook 10. Chair 3..."
-
-"You're going through all of them," said Oliver. "One should go backwards. Divide it by five."
-
-"Eight by five?"
-
-"No, that's not a chair." He drew circles with his fork in the syrup. Last night, before he had fallen into the hole, he had tried something else. Two times five is ten. Five times five is twenty-five. And that is one!
-
-He put down the fork.
-
-"Times five, and then times five once more," he said. "That's times twenty-five. That's times *one*. That's as if nothing had happened! The way back is the same as the way there. Eight times five is forty. Take away thirty-six. Chair 4!"
-
-A thin runner with a beard got up from chair 4 and turned pale. There had been a sausage in his coat. He went out, and when he came back he had Euclid on his arm, and no sausage.
-
-"And with my sentence?" asked Alice. She had been silent for a while. "Suppose it purrs on hook 0. Then it's Karrdom, or 3, or 6, or 9. Then we have one cat and four owners, and no sentence in the world can say which one it is. Times four doesn't only make heaps. It *forgets* who was who."
-
-"And how do you know that every good number has a way back?" asked the professor. "Five was lucky. It is its own."
-
-It was Alice who found that one, and she needed only to look out into the passage. "Each hook has its coat," she said. "So there is one on hook 1 as well. Somebody's chair, times the number, gives one. And *that* chair is the way back."
-
-They looked it up. On hook 1 hung the coat of chair 5.
-
-![Figure 3. Each arrow goes from a chair to its hook. Times 4 runs into three places, and nobody comes back. Times 5 goes there and back.](figs/3-back.svg)
-
-At ten the guests went over to the barn, where there was hay for them until Saturday. The lamp in the passage blew out at once, and twelve people stood in the dark with one sentence. It was enough. No neighbour stood beside a neighbour. They had to finish what they were saying outside in the rain, and so it was short. The door was open for four minutes. Mistress Domgrun stood behind it with the clock in her hand, and then she wrote the number on the wall.
+Oliver did not want his rule to have been good for nothing. Suppose, he said, that somebody asks for the coats on hook $8$. Then there are four answers. And whoever asks for a coat on hook $6$ can be told at once that there is none. Which questions can a step answer that cannot be undone, and how many answers does it give?
 
 ## The mathematical secret
 
-A number $a$ is called **invertible modulo** $n$, or a **unit**, if there is a number $b$ with
+> **Units.** A whole number $a$ is a unit modulo $n$ if there is a $b$ with $ab\equiv1\pmod n$. Then $b$ is the inverse of $a$. It is written $a^{-1}$, and modulo $n$ there is only one.
+>
+> **Which numbers are units.** $a$ is a unit modulo $n$ exactly when $\gcd(a,n)=1$.
+>
+> **Unit or zero divisor.** For $n\ge2$, each class except $0$ is a unit or a zero divisor, and never both.
+>
+> **Counting.** $\varphi(n)$ is the number of units among the $n$ classes. Products and inverses of units are units. A set with exactly one number from each class of units is called a reduced residue system.
+>
+> **Euler's theorem.** If $\gcd(a,n)=1$, then $a^{\varphi(n)}\equiv1\pmod n$.
+>
+> **Fermat's little theorem.** If $p$ is a prime and does not divide $a$, then $a^{p-1}\equiv1\pmod p$.
 
-$$ab\equiv 1 \pmod n$$
+How to read the signs: $a^{-1}$ is said "the inverse of $a$". Here it is a whole number, or its class, and never a fraction. The sign $\gcd(a,n)$ is the greatest common divisor. The Greek letter $\varphi$ is said "phi", and $\varphi(p)=p-1$ for a prime $p$, so that Fermat's theorem is a case of Euler's.
 
-Then $b$ is the **inverse** of $a$. It brings each $x$ back, because $b(ax)=(ba)x\equiv x$. That is the whole trick with the cat.
+## Alice's notebook
 
-On which tables is there one? If $a$ and $n$ have a common factor $d>1$, then $a\cdot\frac nd$ is a multiple of $n$, and so the chair $\frac nd$ falls onto the chair 0. That is the hole, and what has fallen onto 0 no number brings back. But if $\gcd(a,n)=1$, then no two coats meet, and Alice needs only to look at hook 1. So $a$ is a unit modulo $n$ exactly if $\gcd(a,n)=1$. One need not even go through the hooks. The algorithm of Euclid finds whole numbers $x$ and $y$ with $ax+ny=1$, and then $x$ is the way back. For 5 and 12 it is $5\cdot 5-2\cdot 12=1$.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Unit | One coat on each hook | Know which multiplication can be undone |
+| Inverse | The second step times 5 | Go back without a division |
+| Greatest common divisor 1 | The rope that touches hook 1 | Test for a unit |
+| Zero divisor | Three heaps of coats | See that something was lost |
+| $\varphi(n)$ | Eight good hooks of thirty | Count the units |
+| Euler's theorem | Four coats on the same four hooks | Shorten a very large power |
 
-The numbers 1, 5, 7, 11 are a **reduced residue system** modulo 12: one from each chair that can be undone. Multiply all four by 5, and you get 5, 1, 11, 7. The same four, in another order. Two sentences that can be undone, said one after the other, make a third one that can be undone. Somebody will think about that on Saturday.
+## Think about it
 
-Do not believe that a number is always its own way back. It is so on twelve chairs, for all the four. On seven chairs $3\cdot 3$ is 2, and it needs a 5: $3\cdot 5=15\equiv 1$.
+1. Which number undoes the multiplication by $7$ at ten hooks? And by $4$ at nine hooks? What about $6$ at nine hooks?
+2. At twenty hooks, which hook is $3^{402}$?
+3. Each letter of a message gets a number from $0$ to $25$, and one multiplies all numbers by $9$ modulo $26$. How does the friend read the message? Why should one not multiply by $13$?
 
-## Try it at home: a star without lifting the pen
-
-Draw a clock with its twelve numbers and no hands. Put the pen on 12 and go on by five hours each time, with a straight line: 12, 5, 10, 3, and so on. You come to each hour once, and then you are back at 12. It is a star with twelve points, drawn in one stroke. Now take a new clock and go on by four hours. After three lines you are home, and nine hours have not seen you.
-
-Try the other steps as well. Which of them draw a star? And why does the step 7 draw the same one as the step 5?
-
-## Puzzles
-
-1. In another tower there are ten chairs and ten hooks, and the sentence is "times 3". Something purrs on hook 7. Whose coat is it? Which number leads back?
-2. Which numbers can be undone on fifteen chairs? And which one undoes the 2?
-3. Mistress Domgrun has a new sentence: "Times five, and three hooks further." Is there still one coat on each hook? And how does one find back?
-
-::: answers
-**1.** $3\cdot 7=21$, and that is 1 on ten chairs. So the way back is times 7. $7\cdot 7=49$, and so it is chair 9. Check: $9\cdot 3=27$, hook 7. **2.** 1, 2, 4, 7, 8, 11, 13, 14. These are the numbers without a factor 3 or 5. The 8 undoes the 2, because $2\cdot 8=16$. **3.** Yes. All the coats move three hooks further, and none of them meets another one there. On the way back you must begin with what was done last: first three hooks back, and then times 5.
+::: {.answers}
+**Answers.** 1. $7\cdot3=21\equiv1\pmod{10}$, so it is $3$. $4\cdot7=28\equiv1\pmod9$, so it is $7$. The numbers $6$ and $9$ share the divisor $3$, so nothing undoes $6$ there. 2. $\varphi(20)=8$ and $402=8\cdot50+2$, so it is $3^2=9$. 3. $9\cdot3=27\equiv1\pmod{26}$, so the friend multiplies by $3$. But $13$ and $26$ share the divisor $13$. Then each even number goes to $0$ and each odd one to $13$, and nobody can read a message with two letters.
 :::
 
-## Where the story is not quite true
+## History notes
 
-A hook that breaks with four wet coats has been badly put in. And a guest who can take five times eleven in the dark, and throw away the twelves, is perhaps not to be found on every hill. In a real cloakroom you get a small piece of paper with a number, and that works too, as long as you do not wash it with your trousers.
+**A name that came late.** For the number $\varphi(n)$ the letter alone is not a comfortable name. In 1846 E. Prouhet called it *indicateur* in a French journal. In 1879 J. J. Sylvester wrote: "The so-called (phi) function of any number I shall here and hereafter designate as its (tau) function and call its Totient." So he wanted to change the letter as well as the name. The letter tau did not win, and this book writes phi. But the totient has stayed as an English word. The totient of $12$ is $4$: it is the number of steps with which Karrdom can hang up coats and still find them.
 
-## On the landing
+*Source: Jeff Miller and contributors, "Earliest Known Uses of Some of the Words of Mathematics (T)", MacTutor History of Mathematics Archive.*
 
-The rain had stopped. The professor sat at the horse trough again, with a dry pair of socks on his hands to keep them warm. Alice had her chin on the stone rim.
+**Twelve notes in a ring.** In Western music an octave is divided into twelve half-steps of the same size. After twelve of them the names of the notes begin again, as the hooks do. A perfect fifth is seven half-steps. If one goes up by fifths, again and again, one comes to all twelve notes before the first one returns, and musicians draw this as the circle of fifths. A perfect fourth is five half-steps, and going up by fourths gives the same circle in the other direction. The steps $7$ and $5$ are units at twelve. A step of four half-steps would give only three notes, one for each of Oliver's heaps.
 
-"I liked four so much," she said. "They were so beautifully far apart."
-
-"Hm," said the professor. Something bit, and it was a sock.
-
-::: verse
-| By four they hung in heaps of four,
-| and none knew whose was whose any more.
-| By five each found a hook of its own,
-| and five once more brought everyone home.
-:::
-
-Up at the tower a lantern was moving. Karrdom was looking at the ropes for tomorrow, and there were two of them.
-
-"Two?" said Oliver. "The second bell *and* the third one? On the same evening?"
-
-"Day 3," said Karrdom.
-
-"On the third day there are two of them already!" One could see that Oliver was counting, and one could see what. "Alice! And tomorrow is only Wednesday!"
-
-Alice did not answer. She had her ear to the wall. Behind it something turned, very slowly, and squeaked, always at the same place.
-
-"That's the drum," said Karrdom. "It has a sore spot, and I should put some grease on it. I'd only have to know how often I must pull until it comes to the window."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**At work today · The last digit of a book**
-
-The book number with ten digits, the ISBN, ends with a digit that has only one task: it watches the others. One takes the ten digits times 10, 9, 8 and so on down to 1 and adds up, and the sum must be a multiple of 11. For the book 0-13-139139-9 it is 143, and that is 13 times 11. Because 11 is a prime number, one wrong digit always shows, and so do two digits that have changed places. With 12 instead of 11 some mistakes would slip through. The digit in the last place can come out as 10, and then an X is printed there.
-
-*Source: "Secrets of the ISBN, An Error Detection Method", course page EE4253, University of New Brunswick.*
-:::
-
-::: card
-**Go and see · Twelve keys in a circle**
-
-In Western music an octave is divided into twelve equal steps, the half-steps, and a perfect fifth is seven of them. Go to a piano and climb from C by fifths: G, D, A, E and so on, and take the notes back into one octave. You meet each of the twelve notes once before you come to a C again. Musicians draw the keys in this order around a circle and call it the circle of fifths. In the other direction the step is a perfect fourth, five half-steps. So the good numbers of the passage, 5 and 7, are both on the piano.
-
-*Source: C. Schmidt-Jones, "Music Theory Online", sections 4.1, 4.5 and 4.7, at EarMaster.*
-:::
-
-::: links
-**Next tale:** 1.3, *The Question with No Answer or with Seven*, where Karrdom wants to know how often he must pull, and there is too much of an answer or none at all.
-
-**Look back:** A1 3.3, *The Machine That Ran Backwards*, where a machine had a way back only if it was not a press.
-
-**A postcard from the station D2** (Combinatorics): *"Dear Alice, our guests take any coat in the dark. In about 368 evenings out of a thousand, nobody gets the right one. With five hundred guests it is the same 368. We sell labels. Edmund & Sons, Cloakroom Branch."*
-
-**A postcard from the station A7** (Commutative Algebra): *"Dear Oliver, here a number without a way back can apply for one. The office simply writes it under a line. Only for those with a hole there are difficulties. Edmund & Sons, Fraction Branch."*
-
-**In the Math3 Handbook:** T1, section 1.2, definitions `def:zn-unit` and `def:zn-reduced-system`, and propositions `prop:zn-unit-iff-coprime`, `prop:zn-units-closed` and `prop:zn-reduced-scale`.
-:::
+*Source: "Music Theory Online", EarMaster, chapters 4.1, 4.5 and 4.7.*

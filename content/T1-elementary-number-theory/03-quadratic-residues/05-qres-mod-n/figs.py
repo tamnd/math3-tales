@@ -1,117 +1,161 @@
-"""The pictures of T1 3.5: the white goat, the seam, the table and the four goats."""
-from math import cos, pi, radians, sin
+"""The pictures of T1 3.5: four goats at gate 15, the table of 77 numbers, one shut side, the lift, the powers of 2, the square and the four callers."""
+import runpy
+from math import gcd
+from pathlib import Path
 
-from kit import GOLD, INK, PAPER, SKIN, WOOD, cat, person, save, text
+from kit import person
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import callers
 
-HILL, HILL2, ROCK, ROCK2, DARK, FLOOR = '#7f9a76', '#8fa888', '#9a9084', '#857b70', '#3a3532', '#b8ac98'
+CAVE = runpy.run_path(str(Path(__file__).resolve().parent.parent/'cave.py'))
+gunn, goat, gate, chip = (CAVE[k] for k in ('gunn', 'goat', 'gate', 'chip'))
 
-
-def gunn(x, y, s=1.0, look=1, arm=-50, sit=False):
-    """Gunnakarr: long and thin, a brown smock, and a scarf of goat wool that goes around his neck many times."""
-    a = radians(arm)
-    ax, ay = 5+44*cos(a), -112-44*sin(a)
-    g = f'<g transform="translate({x} {y}) scale({s*look} {s})">'
-    if sit:
-        g += f'<path d="M-16 -34 H20 M-10 -34 L-15 0 M14 -34 L19 0" stroke="{WOOD}" stroke-width="5" stroke-linecap="round"/><g transform="translate(0 22)"><path d="M-2 -62 L28 -60 L30 -26 L38 -24" fill="none" stroke="#4f5a44" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>'
-    else:
-        g += '<g><path d="M-5 -62 L-5 -3 L2 -3 M6 -62 L7 -3 L14 -3" fill="none" stroke="#4f5a44" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>'
-    g += f'<path d="M-9 -122 L9 -122 L12 -56 L-12 -56 Z" fill="#8a6b45" stroke="#8a6b45" stroke-width="5" stroke-linejoin="round"/><path d="M-13 -78 H13" stroke="{INK}" stroke-width="3"/>'
-    g += f'<line x1="5" y1="-112" x2="{ax:.1f}" y2="{ay:.1f}" stroke="{PAPER}" stroke-width="10" stroke-linecap="round"/><line x1="5" y1="-112" x2="{ax:.1f}" y2="{ay:.1f}" stroke="#8a6b45" stroke-width="7.5" stroke-linecap="round"/><circle cx="{ax:.1f}" cy="{ay:.1f}" r="4.4" fill="{SKIN}"/>'
-    g += f'<ellipse cx="1" cy="-154" rx="12" ry="15" fill="{SKIN}"/><path d="M-12 -152 C-17 -176 12 -180 14 -160 C6 -163 -4 -163 -12 -152 Z" fill="#b5722e"/><path d="M-6 -170 l-3 -9 l8 6 l2 -9 l5 8" fill="#b5722e"/>'
-    g += ''.join(f'<rect x="{-17-i*1.4:.1f}" y="{-144+i*7}" width="{34+i*2.8:.1f}" height="8" rx="4" fill="{["#f1ead9", "#e2d6bd"][i % 2]}" stroke="#a89a7c" stroke-width="1"/>' for i in range(5))
-    g += '<path d="M-15 -112 L-20 -80 L-10 -79 L-7 -110 Z" fill="#e2d6bd" stroke="#a89a7c" stroke-width="1"/>'
-    return g+f'<circle cx="5" cy="-156" r="1.6" fill="{INK}"/><circle cx="11" cy="-156" r="1.6" fill="{INK}"/><path d="M5 -148 q3 -2 5 0" fill="none" stroke="{INK}" stroke-width="1.4"/></g></g>'
-
-
-def goat(x, y, s=1.0, look=1, c='#f4efe3', old=False):
-    """A goat from the side, looking to the right; (x, y) is between its hooves."""
-    g = f'<g transform="translate({x} {y}) scale({s*look} {s})"><path d="M-20 -22 V0 M-13 -22 V0 M12 -22 V0 M19 -22 V0" stroke="{INK}" stroke-width="5.4"/><path d="M-20 -22 V-3 M-13 -22 V-3 M12 -22 V-3 M19 -22 V-3" stroke="{c}" stroke-width="3.4"/>'
-    g += f'<path d="M-24 -40 C-14 -46 8 -45 18 -42 L25 -58 L38 -52 L41 -46 L32 -43 C28 -32 26 -22 20 -19 C4 -15 -12 -16 -23 -20 C-29 -26 -28 -36 -24 -40 Z" fill="{c}" stroke="{INK}" stroke-width="1.5" stroke-linejoin="round"/>'
-    g += f'<path d="M26 -57 C24 -68 18 -72 12 -72 M30 -56 C29 -67 24 -74 19 -77" fill="none" stroke="#8c7a5c" stroke-width="3.4" stroke-linecap="round"/><path d="M24 -54 l-9 3 l7 4 Z" fill="{c}" stroke="{INK}" stroke-width="1.2"/><path d="M-26 -38 l-7 -7 l8 2 Z" fill="{c}" stroke="{INK}" stroke-width="1.2"/><circle cx="32" cy="-51" r="1.7" fill="{INK}"/>'
-    return g+(f'<path d="M35 -45 L36 {-26 if old else -35} L31 -43 Z" fill="{"#d8d2c2" if old else c}" stroke="{INK}" stroke-width="1"/></g>')
-
-
-def spot(cx, cy, r, i, n=12):
-    a = 2*pi*i/n
-    return cx+r*sin(a), cy-r*cos(a)
+TEXT = {
+    'en': {
+        'titles': ['Four goats in front of gate 15 and two bowls of salt', 'The numbers from 0 to 76 by their remainders by 7 and by 11', 'The two sides of gate 5 in the hall of 77',
+                   'The five candidates above the caller 2', 'The callers of gate 1 in five halls', 'The square with the side 2x + 3', 'The four callers of gate 15 and their differences', 'The steps of the tale'],
+        'hall': 'the hall of 77', 'by': 'by', 'and': 'and', 'side': 'hall of', 'shut': 'shut', 'open': 'open', 'down': 'hall of 5', 'up': 'hall of 25', 'sq': 'square',
+        'gone': '9 small squares, take away 5', 'left': 'What is left is 4(x² + 3x + 1).', 'pair': 'a pair: the sum is 77', 'diff': 'difference', 'share': 'shares',
+        'road': [('Two sides', 'right in both halls at once'), ('One shut side', 'nobody comes'), ('Lifting', 'one of five is right'),
+                 ('The prime 2', 'four callers from 8 on'), ('A whole square', 'every equation of degree two'), ('Four callers', 'they give the factors')],
+    },
+    'vi': {
+        'titles': ['Bốn con dê trước cổng 15 và hai bát muối', 'Các số từ 0 đến 76 xếp theo số dư khi chia cho 7 và cho 11', 'Hai bên của cổng 5 trong gian 77',
+                   'Năm ứng viên phía trên người gọi 2', 'Những người gọi được cổng 1 trong năm gian', 'Hình vuông cạnh 2x + 3', 'Bốn người gọi được cổng 15 và các hiệu', 'Các bước của câu chuyện'],
+        'hall': 'gian 77', 'by': 'chia cho', 'and': 'và', 'side': 'gian', 'shut': 'đóng', 'open': 'mở', 'down': 'gian 5', 'up': 'gian 25', 'sq': 'bình phương',
+        'gone': '9 ô vuông nhỏ, bớt đi 5', 'left': 'Phần còn lại là 4(x² + 3x + 1).', 'pair': 'một đôi: tổng là 77', 'diff': 'hiệu', 'share': 'ước chung',
+        'road': [('Hai bên', 'đúng ở cả hai gian'), ('Một bên đóng', 'không ai đến'), ('Nâng nghiệm', 'năm ứng viên, một đúng'),
+                 ('Số nguyên tố 2', 'từ gian 8 có bốn người'), ('Đưa về bình phương', 'mọi phương trình bậc hai'), ('Bốn người gọi', 'để lộ các thừa số')],
+    },
+}
 
 
-def stone_gate(x, y, k, is_open=False, s=1.0, size=30):
-    """A gate of grey stone with its number; (x, y) is the middle of its sill."""
-    g = f'<g transform="translate({x} {y}) scale({s})"><path d="M-30 0 V-62 C-30 -96 30 -96 30 -62 V0 Z" fill="{DARK if is_open else "#c9c2b4"}" stroke="{INK}" stroke-width="2"/>'
-    if is_open: g += f'<path d="M-30 0 V-62 C-30 -80 -22 -87 -13 -87 L-17 5 Z" fill="#c9c2b4" stroke="{INK}" stroke-width="1.6"/><path d="M-18 6 l13 0 l-13 -8 Z" fill="{WOOD}" stroke="{INK}" stroke-width="1"/>'
-    g += f'<circle cx="0" cy="-104" r="17" fill="{GOLD if is_open else PAPER}" stroke="{INK}" stroke-width="1.8"/></g>'
-    return g+text(x, y-104*s+size*.34*s, k, size*.8*s, INK, 'middle', 'font-weight="700"')
+def morning(t):
+    s = Sheet(700, 270)
+    s.line(14, 246, 686, 246, INK, 2)
+    s.text(76, 40, t['hall'], bold=True)
+    gate(s, 40, 124, 15, True, 78, 118)
+    for x, k, n, c in ((206, .92, 13, '#cbb497'), (306, .92, 64, '#f4efe3'), (420, .92, 20, '#8f8172'), (510, .92, 57, '#e0c9a6')):
+        s.add(goat(x, 246, k, -1, c))
+        s.add(f'<circle cx="{x-20*k:.0f}" cy="{246-24*k:.0f}" r="13" fill="#f3d27a" stroke="{INK}" stroke-width="1.4"/>')
+        s.text(x-20*k, 251-24*k, n, size=14, bold=True)
+    for x in (156, 256):
+        s.path(f'M{x-15} 230 H{x+15} Q{x+12} 246 {x} 246 Q{x-12} 246 {x-15} 230 Z', '#6d8fa8', INK, 1.4)
+        s.path(f'M{x-12} 230 Q{x} 218 {x+12} 230 Z', '#fff', INK, 1.2)
+    s.add(gunn(580, 246, 1, -1, 40), person('oliver', 646, 246, 1.05, -1, -10))
+    return s
 
 
-def label(x, y, s, size=20, c=INK):
-    return text(x, y, s, size, c, 'middle', 'font-weight="700"')
-
-
-if __name__ == '__main__':
-    REDS, BLUES = '#c2410c', '#1d4ed8'
-
-    def sill(x, y, s, c): return f'<rect x="{x-38*s}" y="{y-3}" width="{76*s}" height="{11*s}" rx="2" fill="{c}" stroke="{INK}" stroke-width="1.6"/>'
-
-    def note(x, y, *rows):
-        g = f'<g transform="translate({x} {y})"><rect x="0" y="0" width="112" height="{22+34*len(rows)}" fill="{PAPER}" stroke="{INK}" stroke-width="2"/></g>'
-        return g+''.join(label(x+56, y+36+34*i, r, 27) for i, r in enumerate(rows))
-
-    wall = [f'<rect width="760" height="400" fill="{ROCK2}"/><path d="M0 0 H760 V40 C600 72 500 30 360 50 S120 30 0 56 Z" fill="{DARK}"/><path d="M0 318 H760 V400 H0 Z" fill="#9c9084"/>', '<path d="M0 66 C200 78 420 58 760 72" fill="none" stroke="#d9c08a" stroke-width="7"/>']
-    # ---- 1: the white goat
-    b = [*wall]
-    b += [stone_gate(x, 320, k, k == 15, 1.75) for x, k in ((110, 14), (380, 15), (650, 16))]+[sill(110, 320, 1.75, REDS), sill(380, 320, 1.75, '#a8a294'), sill(650, 320, 1.75, '#a8a294')]
-    b += [goat(400, 340, 1.5, 1, '#ffffff')]
-    b += [person('oliver', 516, 390, 1.15, -1, 30), f'<path d="M438 326 h34 l-34 -15 Z" fill="{WOOD}" stroke="{INK}" stroke-width="1.6"/>', person('alice', 232, 392, 1.12, 1, 30), note(172, 96, '13 , 64'), gunn(646, 392, 1.06, -1, 20), person('abel', 58, 392, 1.06, 1, -20), cat(712, 392, .8, '#1f1c1a', -1)]
-    save('1-white-goat.svg', 760, 400, b, 'Gate 15 stands open between gates 14 and 16, and a white goat looks out of it; Oliver holds the wedge, and Alice has a paper on which stand only 13 and 64; gate 14 has a red sill')
-
-    # ---- 2: the seam
-    b = []
-    for k in range(77):
-        x, y = spot(380, 212, 172, k, 77)
-        c = GOLD if k == 0 else REDS if k % 7 == 0 else BLUES if k % 11 == 0 else '#d9d3c5'
-        b.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{9 if k and c != "#d9d3c5" else 6}" fill="{c}" stroke="{INK}" stroke-width="1"/>')
-        if k and (k % 7 == 0 or k % 11 == 0):
-            u, v = spot(380, 212, 196, k, 77)
-            b.append(label(round(u, 1), round(v+6, 1), k, 17, REDS if k % 7 == 0 else BLUES))
-    b += [f'<path d="M354 52 V26 C354 2 406 2 406 26 V52 Z" fill="{GOLD}" stroke="{INK}" stroke-width="2.4"/>', label(380, 42, 77, 27)]
-    for cx, n, c in ((312, 7, REDS), (450, 11, BLUES)):
-        b.append(f'<circle cx="{cx}" cy="216" r="50" fill="none" stroke="{c}" stroke-width="2.4"/>')
-        for i in range(n):
-            x, y = spot(cx, 216, 50, i, n)
-            b.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="7" fill="{c if i == 0 else "#fff"}" stroke="{c}" stroke-width="2"/>')
-        b.append(label(cx, 228, n, 34, c))
-    save('2-seam.svg', 760, 426, b, 'A ring of 76 gates with the arch 77 at the top; each seventh gate is red and each eleventh is blue; inside are a small red ring of 7 and a small blue ring of 11')
-
-    # ---- 3: the table for gate 15
-    b = [label(98, 196, 7, 46, REDS), label(98, 226, '15 = 1', 21), label(416, 40, 11, 46, BLUES), label(500, 38, '15 = 4', 21)]
-    for j, c in enumerate((2, 9)):
-        b.append(f'<circle cx="{326+j*180}" cy="88" r="27" fill="#fff" stroke="{BLUES}" stroke-width="3"/>'+label(326+j*180, 98, c, 30, BLUES))
-    for i, r in enumerate((1, 6)):
-        y = 172+i*104
-        b.append(f'<circle cx="190" cy="{y}" r="27" fill="#fff" stroke="{REDS}" stroke-width="3"/>'+label(190, y+10, r, 30, REDS))
-        for j, c in enumerate((2, 9)):
-            x = next(n for n in range(77) if n % 7 == r and n % 11 == c)
-            new = x in (20, 57)
-            b.append(f'<rect x="{240+j*180}" y="{y-46}" width="172" height="96" fill="{"#f6e3a8" if new else "#fffdf6"}" stroke="{INK}" stroke-width="2"/>'+label(326+j*180, y+18, x, 48))
-    b += [goat(676, 312, 1.3, -1, '#ffffff'), label(700, 236, 20, 34, '#8a6a10')]
-    save('3-table.svg', 760, 344, b, 'A table with the rows 1 and 6 for the hall of 7 and the columns 2 and 9 for the hall of 11; in the cells are 57, 64, 13 and 20; the 20 belongs to the white goat')
-
-    # ---- 4: four goats
-    b = [*wall]
-    b += [stone_gate(x, 320, k, k == 37, 1.75) for x, k in ((60, 35), (230, 36), (420, 37), (640, 38))]+[sill(60, 320, 1.75, REDS), sill(230, 320, 1.75, '#a8a294'), sill(420, 320, 1.75, '#a8a294'), sill(640, 320, 1.75, '#a8a294')]
-    b += [goat(434, 334, 1.15, 1, '#b8a98c'), goat(500, 352, 1.25, 1, '#a9a49a'), goat(590, 372, 1.35, 1, '#8d6f4c'), goat(690, 392, 1.4, 1, '#b7b1a6')]
-    b += [f'<circle cx="{434+dx}" cy="{306+dy}" r="{r}" fill="#6d5a3c"/>' for dx, dy, r in ((-10, -2, 4), (2, 4, 3.4), (-18, 4, 3), (10, -4, 3))]
-    b += [label(486+i*31, 160, 6, 32, '#ffe9a8') for i in range(4)]
-    b += [person('oliver', 300, 392, 1.15, 1, 40), label(330, 128, 24, 60, '#ffe9a8'), person('alice', 214, 392, 1.1, 1, 10), person('abel', 126, 392, 1.06, 1, -20), gunn(46, 392, 1.04, 1, -24)]
-    save('4-four-goats.svg', 760, 400, b, 'Oliver calls 24; gate 37 is open and four goats come out one behind the other, spotted, grey, brown and grey; above them stands a 6 four times')
-
-    # ---- the still picture of the play
-    b = []
+def table(t):
+    s = Sheet(700, 292)
+    w, h, x0, y0 = 49, 29, 140, 58
+    s.text(x0+w*5.5, 22, f"{t['by']} 11", bold=True)
+    s.text(12, y0+h*3.5+5, f"{t['by']} 7", at='start', bold=True)
+    for c in range(11):
+        s.text(x0+w*(c+.5), 48, c, BLUE if c in (2, 9) else GREY, bold=c in (2, 9))
     for r in range(7):
-        for c in range(11):
-            x = next(n for n in range(77) if n % 7 == r and n % 11 == c)
-            hit = x in (13, 20, 57, 64)
-            b += [f'<rect x="{26+c*30}" y="{26+r*27}" width="30" height="27" fill="{GOLD if hit else "#f7dccd" if r in (1, 6) else "#dde6fb" if c in (2, 9) else "#fffdf6"}" stroke="{INK}" stroke-width="{2 if hit else .8}"/>', label(41+c*30, 46+r*27, x, 16)]
-    b += [label(13, 46+r*27, r, 16, REDS) for r in range(7)]+[label(41+c*30, 19, c, 16, BLUES) for c in range(11)]
-    save('play-still.svg', 360, 222, b, 'All the numbers from 0 to 76 in a table with 7 rows and 11 columns; 13, 20, 57 and 64 are the corners of a rectangle')
+        s.text(x0-20, y0+h*(r+.5)+5, r, BLUE if r in (1, 6) else GREY, bold=r in (1, 6))
+    for n in range(77):
+        r, c = n % 7, n % 11
+        both_ = (r in (1, 6))+(c in (2, 9))
+        s.rect(x0+w*c, y0+h*r, w, h, ('#fff', '#d5e2f1', BLUE)[both_], GREY, 1)
+        s.text(x0+w*(c+.5), y0+h*(r+.5)+5.5, n, '#fff' if both_ == 2 else INK, bold=both_ == 2, size=15)
+    return s
+
+
+def sides(t):
+    s = Sheet(700, 190)
+    for x, n, ok in ((70, 7, False), (270, 11, True), (520, 77, False)):
+        s.text(x+30, 24, f"{t['side']} {n}", bold=True)
+        gate(s, x, 62, 5, ok, 60, 80)
+        s.text(x+30, 176, t['open' if ok else 'shut'])
+    s.text(200, 108, t['and'], size=20)
+    s.arrow(372, 102, 474, 102, INK, 2.5)
+    return s
+
+
+def lift(t):
+    s = Sheet(700, 270)
+    s.text(20, 66, t['up'], at='start', bold=True)
+    s.text(20, 100, t['sq'], at='start', size=14)
+    s.text(20, 226, t['down'], at='start', bold=True)
+    xs = [190+i*110 for i in range(5)]
+    for i, x in enumerate(xs):
+        v, hot = 2+5*i, i == 1
+        s.line(xs[2], 201, x, 116, BLUE if hot else GREY, 3 if hot else 1.5, '' if hot else '5 4')
+        chip(s, x, 60, v, hot, 20)
+        s.text(x, 104, v*v % 25, BLUE if hot else INK, bold=hot)
+    for i, x in enumerate(xs):
+        chip(s, x, 221, i, i == 2, 20)
+        s.text(x, 262, i*i % 5, BLUE if i == 2 else INK, bold=i == 2)
+    s.text(20, 262, t['sq'], at='start', size=14)
+    return s
+
+
+def powers(t):
+    s = Sheet(700, 226)
+    for i, n in enumerate((2, 4, 8, 16, 32)):
+        y, w = 14+i*42, 560/n
+        s.text(20, y+21, f"{t['side']} {n}", at='start', bold=True)
+        for k in range(n):
+            hot = k in callers(1, n)
+            s.rect(116+k*w, y, w, 30, BLUE if hot else PALE if k % 2 else '#fff', GREY, 1)
+            if hot:
+                s.text(116+(k+.5)*w, y+20.5, k, '#fff', bold=True, size=14)
+    return s
+
+
+def square(t):
+    s = Sheet(700, 268)
+    x0, y0, a, b = 60, 44, 126, 72
+    for x, y, w, h, words, fill in ((x0, y0, a, a, '4x²', '#d5e2f1'), (x0+a, y0, b, a, '6x', SAND), (x0, y0+a, a, b, '6x', SAND)):
+        s.rect(x, y, w, h, fill, INK, 1.8)
+        s.text(x+w/2, y+h/2+7, words, bold=True, size=20)
+    for i in range(9):
+        x, y = x0+a+(i % 3)*24, y0+a+(i//3)*24
+        s.rect(x, y, 24, 24, '#fff' if i > 4 else ORANGE, INK, 1.2)
+        if i < 5:
+            s.line(x+5, y+5, x+19, y+19, '#fff', 2.5)
+            s.line(x+19, y+5, x+5, y+19, '#fff', 2.5)
+    for v, w in ((x0+a/2, '2x'), (x0+a+b/2, '3')):
+        s.text(v, y0-14, w)
+    s.text(x0-24, y0+a/2+5, '2x')
+    s.text(x0-24, y0+a+b/2+5, '3')
+    s.text(300, 96, '(2x + 3)² = 4x² + 12x + 9', at='start', bold=True)
+    s.arrow(296, 202, 264, 202, INK, 2)
+    s.text(304, 207, t['gone'], at='start')
+    s.text(300, 140, t['left'], at='start')
+    return s
+
+
+def four(t):
+    s = Sheet(700, 300)
+    at = {57: (200, 52), 64: (500, 52), 13: (200, 246), 20: (500, 246)}
+    for a, b in ((57, 20), (13, 64)):
+        s.line(*at[a], *at[b], GREY, 2, '7 6')
+    s.rect(256, 132, 188, 34, '#fff')
+    s.text(350, 154, t['pair'], GREY)
+    for a, b in ((57, 64), (13, 20), (13, 57), (20, 64)):
+        s.line(*at[a], *at[b], ORANGE, 3)
+        d, g = abs(a-b), gcd(a-b, 77)
+        words = f"{t['diff']} {d}", f"{t['share']} {g}"
+        if d == 7:
+            s.text(350, at[a][1]+(-14 if a == 57 else 26), ', '.join(words))
+        else:
+            x, side = at[a][0]+(-16 if a == 13 else 16), 'end' if a == 13 else 'start'
+            s.text(x, 144, words[0], at=side)
+            s.text(x, 166, words[1], at=side)
+    for n, (x, y) in at.items():
+        chip(s, x, y, n, True, 24, 19)
+    return s
+
+
+def draw(lang, t, num):
+    for i, f in enumerate((morning, table, sides, lift, powers, square, four)):
+        f(t).save(f'{i+1:02d}', lang, t['titles'][i])
+    s = Sheet(700, 214)
+    s.road(t['road'])
+    s.save('08', lang, t['titles'][7])
+
+
+both(draw, TEXT)

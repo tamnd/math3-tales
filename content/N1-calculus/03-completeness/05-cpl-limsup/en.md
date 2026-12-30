@@ -1,241 +1,200 @@
 ---
 title: The Restless Lock
+form: 2
+quote: "The cheese was dry at bell 3, at bell 5, at bell 7 and at bell 9. We cannot see what he complains about."
+by: "The Harbour Office, which looks in at odd hours"
 ---
 
-::: sofar
-**The story so far.** Ten locks have a fork, and in each of them the water is at rest. On Saturday at eight the *Early Bird* started, and she has climbed from lock to lock all day, while the river froze behind her. Now it is three in the afternoon. She lies in lock ten, and only lock eleven is between her and the winter harbour. The water in it goes up and down by two metres, at each bell, and there is no fork left. Kolumm lives above it. Whenever somebody asks him about it, he talks of soup.
+Kolumm's cheese was wet again. His house stands over lock eleven, so the lock is also his cellar. Cheese keeps best in the cool air just above the water. But it must not get wet, and in lock eleven the water never stands still.
+
+Somebody once painted a line on the wall, and from this line Kolumm measures, up with plus and down with minus. At odd bells the water stands below the line, at even bells above it. At bell $n$ it is $1+\frac1n$ metres away from the line.
+
+| Bell $n$ | Mark $a_n$ (m) |
+|---:|---:|
+| 1 | −2.000 |
+| 2 | 1.500 |
+| 3 | −1.333 |
+| 4 | 1.250 |
+| 5 | −1.200 |
+| 6 | 1.167 |
+
+No fork fits here, for one mark is always more than two metres away from the next. So this water has no limit. That is true, and it is no help at all to a man with a cheese. He needs two numbers. He wants to know how low he may put a shelf so that it stays dry. And he has a bucket on a cord with which he takes up water for his tea. How short may the cord be, if the bucket has to reach the water even when it is low?
+
+![Figure 1. The cellar over lock eleven, with the marks of the first six bells. The shelf wants to be low, the cord wants to be short.](figs/01-en.svg)
+
+## The highest that is still to come
+
+One could put the shelf at $1.5$ metres, at the highest of all marks. No water ever gets above that. But bell 2 is over, and such a mark never comes again. If Kolumm puts the shelf up only after bell 2, then $1.25$ is enough. After bell 4 it is $1.167$. The longer he waits, the lower the shelf may be.
+
+So let us ask at each bell $n$ for the highest mark that is *still to come*, bell $n$ included. We call it $S_n$. And for the bucket we ask for the lowest mark that is still to come. That is $I_n$.
+
+In lock eleven there is always a highest mark among those still to come. In another list there may be none, for example if the heights still to come are $0.9$, $0.99$, $0.999$ and so on. Then $S_n$ is the lowest height that none of them gets above, here $1$. This is the supremum from Chapter 1. If there is a highest mark, that mark is the supremum. In the same way $I_n$ is the infimum.
+
+| Bell $n$ | Mark | Highest from now on, $S_n$ | Lowest from now on, $I_n$ |
+|---:|---:|---:|---:|
+| 1 | −2.000 | 1.500 | −2.000 |
+| 2 | 1.500 | 1.500 | −1.333 |
+| 3 | −1.333 | 1.250 | −1.333 |
+| 4 | 1.250 | 1.250 | −1.200 |
+| 5 | −1.200 | 1.167 | −1.200 |
+| 6 | 1.167 | 1.167 | −1.143 |
+
+Look down the third column. The marks jump, but this column never rises. That is no luck. From one bell to the next, one mark drops out of what is still to come, and no new one is added. If one takes something out of a collection, its highest number can stay or fall, it can't grow. For the same reason the last column never falls.
+
+And now lock one is of use to us, where the water kept one direction. $S_n$ decreases, perhaps at every second bell without end. But it can't fall below every height, because the low marks hold it up: $S_n$ is never lower than $I_1$, the lowest height of all. So it has a limit. It is called the **limit superior** of the sequence, for short $\limsup$. Here $S_n$ is $1$ and a little more, and the little goes to $0$, so
+
+$$\limsup_{n\to\infty}a_n=1,\qquad\liminf_{n\to\infty}a_n=-1.$$
+
+The second one is the **limit inferior**, the limit of $I_n$. We have asked nothing of the water except that it stays between two fixed heights. *Each bounded sequence has these two numbers*, even the most restless.
+
+
+![Figure 2. The marks jump between two stairs. The upper stair only falls, the lower one only rises.](figs/02-en.svg)
+
+## The splash
+
+At bell 6 Oliver jumped into the lock from the cellar stairs. He wanted to see what lies at the bottom. The water shot up to three metres, and because Kolumm makes his mark where the wall is wet, there is now a mark at $3$ in the list.
+
+What did this change? The highest mark of all time is now $3$ and no longer $1.5$. For the bells 1 to 6 the highest mark still to come is $3$ as well. But from bell 7 on $S_n$ is the same as before, and so is its limit. The $\limsup$ did not notice Oliver.
+
+It would not have noticed a thousand jumps either, for a thousand is still a finite number. The supremum of all marks is a *record*. One single evening can set it. The limit superior is a *habit*. It says up to where the water comes again and again, and whatever happened only a finite number of times is forgotten.
+
+Not only cheese needs this difference. Think of a river that comes up to about two metres each spring, and that once came up to five. Who puts a bench on the bank asks for the habit. Who builds a house there should ask for the record.
+
+![Figure 3. With the splash of bell 6. The stair of the highest marks is changed up to bell 6, and after that it is the old one.](figs/03-en.svg)
+
+::: {.verse}
+**The Record and the Habit**
+
+| The record is Oliver's. Once, and no more,
+| He jumped, and it splashed to the top of the door.
+| The habit is lower. It comes and it goes,
+| And each time it comes, it will moisten your toes.
+|
+| Don't hang up your cheese where that splash reached the wall.
+| You'd fetch it with ladders, or never at all.
+| And right at the habit? Again it gets wet.
+| One finger above is the best you can get.
 :::
 
-In the floor of Kolumm's kitchen there was a round patch, as big as the funnel of a ship.
+## Exactly one metre
 
-It was made of newer boards than the rest, and there was a rug on it, and on the rug stood a chair, and on the chair sat Kolumm. He did not look as if he was going to get up.
+Kolumm heard "one metre" and fetched his hammer. He nailed the shelf at a height of exactly $1$. At bell 8 the cheese was wet, at bell 10 again, and at bell 12. At bell 1000 the water would still get over the shelf by a millimetre.
 
-"The ice is in lock seven already," said Oliver. He had run up the stairs. "The captain says he doesn't want to press anybody. But he said it twice."
+A habit is no wall. Let us count how often the water gets above a shelf. If it only touches the shelf from below, the cheese stays dry, and we do not count it.
 
-"There is soup," said Kolumm.
+| Height of the shelf (m) | The water gets above it |
+|---:|---|
+| 1.3 | once, at bell 2 |
+| 1.2 | twice |
+| 1.1 | 4 times |
+| 1.05 | 9 times |
+| 1 | again and again |
+| 0.9 | again and again |
 
-"What's under the rug?" asked Alice.
+The table shows how one recognises the limit superior from the marks themselves. Take any width $\varepsilon>0$, a hand or a hair.
 
-Kolumm looked into his cup for a while. Then he stood up and moved the chair, and then the rug, and with the rug Euclid, who did not wake up.
+- Above $L+\varepsilon$ the water gets only a finite number of times. So from some bell on it stays below.
+- Above $L-\varepsilon$ it gets again and again, without end.
 
-"My first winter," he said. "The envelope was late. I thought, I can do it without them. On the Saturday at two in the afternoon I let a coal barge into lock eleven. She was as flat as a plate, but she had a tall funnel. At three the bell rang and the water went up." He showed it with his hand. "It came through here. It stood beside the table. It was smoking."
+Only one number $L$ does both, and it is the limit superior. For a higher number the second line is false, and for a lower number the first line is false. The two lines say nothing about the height $L$ itself. In lock eleven the water always gets a little above it. In another lock it might always stay a little below.
 
-Under the kitchen the water gurgled. Nobody laughed, except Oliver, a little.
+![Figure 4. Two shelves, a little above and a little below the habit. Orange marks are wet cheese. On the left they come to an end, on the right they don't. The bottom of the picture is at 0.85 metres.](figs/04-en.svg)
 
-## Four and two
+So the shelf went to $1.1$ metres. At this height the last wet bell was bell 8. At bell 10 the water came up to exactly $1.1$ and only touched the wood from below, and since then it stays lower. A shelf at $1.01$ would do as well, for one who waits until bell 100.
 
-Behind the soup plates stood thirty thin books, one for each winter. Kolumm took out the one from last year and opened it at line eleven.
+The cord was measured in the same way from below. The bucket now hangs at $-1.1$ metres. At bell 9 the water was still a centimetre too low for it. From bell 10 on the bucket has reached the water at every bell, and Kolumm had his tea.
 
-"The others get one number," he said. "This one gets two. *Four and two.* Each year, in the same hand. And a parcel comes with it, with a fork that is as tall as a door. I set it where it says, I take the pot off the stove, and I stand on the stairs until the ship is through. Afterwards I send the fork back." He lowered his voice. "It is wrong."
+## The gull once more
 
-"What is?"
+In the tale of the gull we looked for places to which a subsequence goes. Lock eleven has two of them. The even bells go to $1$, the odd bells go to $-1$.
 
-"The four. The two as well. I have *measured* it." He took down another book, and then another one. "The water does the same each winter. The highest mark is four and a half. The lowest is one. I've known for thirty years that the Office makes a mistake, in the same line each time, and I have not told anybody."
+Can a subsequence go to a higher place than $1$, say to $1.2$? Then its marks would have to be above $1.1$ from some point on. But only four marks of the whole list are above $1.1$. So no subsequence goes higher than $L$.
 
-So that was the matter with the soup.
+And does one always go to $L$ itself? Here we need both lines of the last section. By the first line all marks from some bell on are below $L+\varepsilon$. By the second line there are again and again marks above $L-\varepsilon$, also after that bell. These marks lie between the two heights, so they are less than $\varepsilon$ away from $L$. Now choose a mark less than $\frac12$ away from $L$, then a later one less than $\frac13$ away, then a later one less than $\frac14$, and so on. There is always one left to choose, and the chosen marks go to $L$.
 
-"But the ships got through," said Alice.
+So *the limit superior is the highest place to which a subsequence goes, and the limit inferior is the lowest*. If the gull has many places on her wall, these are the outermost ones.
 
-"Thirty times," said Kolumm. "That was luck. I'm a careful man, and I've had thirty years of luck in my own kitchen. This year I must find the numbers myself. So I must put down the right ones. And with the right ones she can't go in."
+![Figure 5. Where the subsequences of a restless list go. The highest of these places is the limit superior, the lowest is the limit inferior.](figs/05-en.svg)
 
-![Figure 1. The Early Bird would have to go through under the kitchen. The floor is at 8.3 metres, and her funnel is 4.2 metres high.](figs/1-kitchen.svg)
+## When the two are one
 
-It was easy to add up, and Oliver did it on the table. The funnel of the *Early Bird* stood 4.2 metres above the water. The kitchen floor lay at 8.3. With four and a half metres of water under her the funnel ended at 8.7. That was as high as the seat of the chair.
+Between the stairs $S_n$ and $I_n$ lies the room in which the water still moves. In lock eleven it never gets narrower than two metres. In lock eight, where the forks fitted, the two stairs run together at one height, about $0.693$. Every later mark is between them and has no choice but to go there too.
 
-"I could saw it off," said the captain, who had come up with his cap in his hand. "I would rather not. And I need a metre and eighty-six under me. With one metre I sit on the stones."
+| List | $\liminf$ | $\limsup$ | Does it converge? |
+|---|---:|---:|---|
+| Lock one, by the rule book | 1.645 | 1.645 | yes |
+| Lock eight, in and out | 0.693 | 0.693 | yes |
+| The gull with a rule | −0.5 | 0.5 | no |
+| Lock eleven | −1 | 1 | no |
+| Lock nine, the crumbs | $\infty$ | $\infty$ | no, it goes beyond every height |
 
-"Then we take the middle," said Oliver. "It goes up and down round three. Three is *fine*."
+![Figure 6. Lock eight and lock eleven, each with its two stairs. On the left the room between them closes, on the right it stays open. The left picture has a larger scale than the right one.](figs/06-en.svg)
 
-"At what time is it at three?" asked the professor.
+A bounded sequence converges if and only if the two numbers are equal, and then that number is the limit. This turns a question into two easier ones. One need not know beforehand whether there is a limit. The two numbers are always there, one works them out, and then one compares.
 
-Oliver looked it up in the book. Then he said nothing for a moment. "Never," he said.
+The last row belongs to a water without an upper bound. There one writes $\infty$, and it means only that no shelf is high enough.
 
-## A hand on the book
+::: {.verse}
+**Two Lines**
 
-The next bell was at four. At four the water would go down, and then it would be level with lock ten and the gate could open. The bell after that was at five, and it would go up again. By six there would be ice in lock ten.
-
-Alice had the book of this winter on her knees. Kolumm had entered the marks in one long line, bell after bell.
-
-| Bell | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 171 | 172, now |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Mark in metres | 1 | 4.5 | 1.667 | 4.25 | 1.8 | 4.167 | 1.857 | 4.125 | 1.994 | 4.006 |
-
-"Four and a half is right," she said slowly. "It's in the book. And when was that?"
-
-"At bell two."
-
-"And after that?"
-
-"After that, never again," said Kolumm. "But it *was* there. The highest is the highest."
-
-Alice thought of the baker on his barge, and of seven thousand nine hundred landings that were over. She laid her hand flat on the page, over the first two bells. "And now?" she asked. "What's the highest that you can still see?"
-
-"Four and a quarter," said Oliver. She pushed her hand on, over bell four. "Four and a sixth." She pushed it on. "Four and an eighth. Alice! It's going down."
-
-"The water goes up and down," said Kolumm.
-
-"The water does, yes. But not the highest of what's *left*! If you cover more, there's less to choose from. So it can only fall. It can't ever go up again!" Oliver had become quite red. "That's a lock that doesn't jump about at all. It's in there, inside this one. It's the other way up, it only falls. Now the second question. Is there something that it never gets past?"
-
-Alice already had her whole arm on the book. "Each second bell is above four," she said. "By a half, by a quarter, by a sixth. It's always one part in as many as the number of the bell, that's how the band is punched. So there's always something a bit above four left over. However far I push."
-
-"Then it stops at four," said Oliver.
-
-"Then it stops at four," said Alice.
-
-It was quiet in the kitchen. Kolumm looked at the arm on his book, and at the two numbers of the Office.
-
-Now it is your turn. Leave the hand on the book and look at the *lowest* mark that is still to be seen. What does it do when the hand moves on, and where does it stop?
-
-| The hand covers all before bell | 1 | 3 | 5 | 7 | 101 | 173 |
-|---|---|---|---|---|---|---|
-| Highest of the rest | 4.5 | 4.25 | 4.167 | 4.125 | 4.010 | 4.006 |
-| Lowest of the rest | 1 | 1.667 | 1.8 | 1.857 | 1.990 | 1.994 |
-
-"That one only rises," said Oliver. "Like lock one. And it never gets past two."
-
-![Figure 2. The water jumps at each bell. But the highest mark of the rest goes down like a stair, and the lowest one goes up like a stair.](figs/2-stairs.svg)
-
-## A finger above, a finger below
-
-"Four and two," said Kolumm. He sat down on the chair again. "But I have *seen* four and a half."
-
-"You're both right," said Alice. "Yours is the highest that it ever was. Theirs is the highest that it keeps coming back to. It's like a person. Somebody has shouted once, thirty years ago. So is that how loud they are?"
-
-Kolumm thought about this. It seemed to be about somebody he knew.
-
-"How do I know that it won't do it again?" he asked.
-
-"Name how near," said Oliver.
-
-Kolumm held up a finger.
-
-"Put a prong a finger *above* four. The water hits it at bell two, at bell four and so on, until Wednesday. At bell a hundred it just touches it. After that the bit over four is less than a finger, and it never touches the prong again. Now put it a finger *below* four. Then the water hits it at each second bell, today, and next year, and for ever. That's what makes it four and not something else. A finger more, and some day there's peace. A finger less, and there's never any peace."
-
-"And with a thinner finger?"
-
-"Then it takes longer. But some day there's peace."
-
-The clock over the stove said ten to four. Down in lock ten the captain rang his bell once, very softly, so as not to press anybody.
-
-"I have no fork," said Kolumm. "The parcel did not come. Four and two is a fork as tall as a door. All that I have..."
-
-He stopped, because Alice had pulled two pieces of brass out of Oliver's belt and put them on the table. They were the two halves from lock five. Since Friday he had been drumming on everything with them, and nobody had known what else they were good for.
-
-"One prong goes above," she said, "and one below. Who says that they have to hang together?"
-
-Kolumm got the rules from the shelf. He read for three minutes, and it was the longest silence of that week. "*The fork shall enclose the knob,*" he read. "*The water shall not leave the fork.*" He turned the page over. There was nothing on the back. "It does not say how big it is."
-
-![Figure 3. The two halves of the broken fork. One sits a finger above four metres, the other one a finger below two metres, and the water jumps between them.](figs/3-halves.svg)
-
-Alice bolted the upper half, a finger above four. Oliver bolted the lower one, a finger below two. Then the bell rang for four o'clock. The water went down, two whole metres, and the knob stopped four millimetres above the brass. For the first time in this winter something clicked in lock eleven. The catch had come free.
-
-## Under the kitchen
-
-The *Early Bird* came in very slowly. She was a big ship, and there was just enough water under her. Behind her the gate closed, and behind the gate they could hear the ice arrive in lock ten. It sounded like somebody putting away plates.
-
-Now she lay under the kitchen, and it was an hour until the next bell.
-
-Kolumm put the chair away and rolled up the rug. In other years he had stood on the stairs. This time he carried the pot from the stove, put it down in the middle of the patch, and sat down on the floor in front of it. "Four," he said to the pot.
-
-At five the bell rang. The water gurgled, and then it roared. Through the cracks in the floor they saw the lamp of the captain come up, and the captain, who took off his cap, and then the black rim of the funnel, and it grew, and it was as big as the patch.
-
-It stopped. Between the funnel and the boards there was as much room as a hand is wide.
-
-Nobody said anything. A bit of smoke came through the cracks. In the pot a bubble rose, and then a second one.
-
-"The soup," said Kolumm, "is getting warm."
-
-::: {.play #two-habits}
-![](figs/play-still.svg)
-
-**Cover the beginning.** Push the hand over the first bells and look at the two lines: the highest and the lowest of all marks that are left. One of them only falls and the other one only rises. Where do they come to rest? Try lock eleven, then a lock that is asleep nearly always, and then one that comes to rest. In which one do the two lines meet? On paper, write the marks in a row and use a real hand.
+| One line comes down and one goes up.
+|     The water runs between.
+| It knocks at both, it fills my cup,
+|     Outside it's never seen.
+|
+| And if they close up, hair by hair,
+|     There's one place it can go.
+| And if they leave a metre there,
+|     It wanders, high and low.
 :::
+
+## The road so far
+
+![Figure 7. From a wet cheese to two numbers that every bounded list has.](figs/07-en.svg)
+
+By the evening Kolumm had filled in a new form for the office. Each of the eleven locks had two boxes on it, "lowest habit" and "highest habit". For the quiet locks the same number stood in both. For lock nine he had drawn two signs of infinity. The word "somewhere" did not occur.
+
+Then he put the forks, the marks and the bell on the kitchen table and said that he was going to bed. From here on somebody else might ring. If *you* had the bell in your hand, would you find the right one at once?
 
 ## The mathematical secret
 
-Take a bounded sequence $(a_n)$ and cover all terms before the $n$-th one. The rest has a least upper bound $S_n=\sup\{a_k:k\ge n\}$ and a greatest lower bound $I_n=\inf\{a_k:k\ge n\}$. If you cover more, $S_n$ can only fall and $I_n$ can only rise. Both are bounded, and so by 3.1 both come to rest. Their limits are the **limit superior** and the **limit inferior**:
+> **Limit superior and limit inferior.** Let $(a_n)$ be bounded, $S_n=\sup\{a_k:k\ge n\}$ and $I_n=\inf\{a_k:k\ge n\}$. The sequence $S_n$ decreases, $I_n$ increases, and
+> $$\limsup_{n\to\infty}a_n=\lim_{n\to\infty}S_n,\qquad\liminf_{n\to\infty}a_n=\lim_{n\to\infty}I_n.$$
+>
+> **With $\varepsilon$.** $L=\limsup a_n$ if and only if for each $\varepsilon>0$ one has $a_n<L+\varepsilon$ from some $N$ on, and $a_n>L-\varepsilon$ for infinitely many $n$.
+>
+> **Subsequences.** $\limsup a_n$ is the largest limit of a convergent subsequence, $\liminf a_n$ is the smallest.
+>
+> **Convergence.** A bounded sequence converges if and only if $\liminf a_n=\limsup a_n$.
 
-$$\limsup a_n=\lim_{n\to\infty}S_n,\qquad \liminf a_n=\lim_{n\to\infty}I_n.$$
+The braces $\{a_k:k\ge n\}$ hold all marks from bell $n$ on, that is $a_n$, $a_{n+1}$, $a_{n+2}$ and so on. The sign $\sup$ stands for their supremum and $\inf$ for their infimum. If a sequence is not bounded above, one writes $\limsup a_n=\infty$, and if it is not bounded below, $\liminf a_n=-\infty$.
 
-Each bounded sequence has them, also one that never comes to rest. In lock eleven, $a_n=3+(-1)^n\left(1+\frac1n\right)$, they are 4 and 2.
+## Alice's notebook
 
-> **The test with the finger.** A number $L$ is the limit superior exactly if for each $\varepsilon>0$ only finitely many terms are above $L+\varepsilon$, and infinitely many terms are above $L-\varepsilon$.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| $S_n$, the highest still to come | The longer you wait, the lower the shelf | Make a falling sequence out of a jumping one |
+| Limit superior | The habit of the water | A number for things that have no limit |
+| Supremum | The record, Oliver's splash | One single evening can change it |
+| Above $L+\varepsilon$ seldom, above $L-\varepsilon$ again and again | A shelf a hair above, a shelf a hair below | Recognise the number from the marks |
+| Two equal numbers | Two stairs that meet | Prove that there is a limit |
 
-For the limit inferior everything is the other way up. There is also a subsequence that goes to $L$, and no subsequence goes to anything larger. So 4 is the highest place that the gull of 3.3 comes back to, and 2 is the lowest one.
+## Think about it
 
-> **When the two meet.** A bounded sequence converges if and only if its limit superior and its limit inferior are equal, and then this is the limit.
+1. A list is made by $a_n=(-1)^n+\frac1n$. What are its limit superior and its limit inferior? Does it ever get as low as $-1$?
+2. For $a_n=1+\frac{(-1)^n}n$, what is the record, the largest number of all? What is the limit superior? Does the list converge?
+3. In a bounded list the limit superior is $3$. Can the numbers get above $3.01$ again and again? Above $2.99$? Must they?
 
-If they are equal, the terms are caught between $I_n$ and $S_n$, and those two close in on one place.
-
-## Puzzles
-
-1. A lock has the marks 1, 2, 3, 1, 2, 3, 1, 2, 3 and so on. What are its limit superior and its limit inferior? Is there another place that the water comes back to?
-2. A lock stands at 3 at the bells 1, 2, 4, 8, 16 and so on, and at $1+\frac1n$ at all the others. So it is high more and more rarely. What is its limit superior?
-3. Two locks run into one basin, and the basin gets the sum of the two marks. Lock A has 1, 0, 1, 0 and so on, and lock B has 0, 1, 0, 1 and so on. Compare the limit superior of the basin with those of the two locks.
-
-::: answers
-**1.** 3 and 1. And the water also comes back to 2 for ever. The two numbers tell you the highest and the lowest place, and nothing about those between them. **2.** It is 3. However far you push the hand, there is still a power of two behind it. Rare does not matter, only "never again" matters. **3.** The basin always stands at 1, so its limit superior is 1. The two locks have 1 each, and together that is 2. The two locks are high at different times. The sum can be less than you think, but it is never more.
+::: {.answers}
+**Answers.** 1. The even bells give $1+\frac1n$ and go to $1$, the odd bells give $-1+\frac1n$ and go to $-1$. These are the two numbers. The list never reaches $-1$, it always stays a little above it. 2. The record is $\frac32$, at $n=2$. The limit superior is $1$, and so is the limit inferior. The list converges to $1$. 3. Above $3.01$ only a finite number of times, by the first line with $\varepsilon=0.01$. Above $2.99$ they can, and they must, by the second line.
 :::
 
-## Where the story is not quite true
+## History notes
 
-No band of copper goes on for ever, and no lock lifts a ship by two metres in three minutes without breaking all the soup plates above it.
+**A height for the sea.** The people who look after the tide gauges on the British coast must also say how high the water comes. They use the "highest astronomical tide". This is the highest level that one can predict for average weather, whatever the moon and the sun do. They add that it is not the highest level of all, because a storm surge can push the water higher. This is not a limit superior, for it is the largest of many predicted heights and so a kind of record. But here too one has to say which highest water one means.
 
-And Alice could be so certain only because she knew how the band is punched. From the book alone nobody can read what comes after the last page. That was so with the gull, and it is still so. The thirty winters of Kolumm were no proof, but they were not only luck either.
+*Source: National Tidal and Sea Level Facility, "Definitions of tidal levels and other parameters".*
 
-## On the landing
+**Two ways to write it, and one to say it.** The two numbers were given Latin names, limes superior and limes inferior. In print one finds $\limsup$ and $\liminf$, but also $\overline{\lim}$ and $\underline{\lim}$, a bar above for the highest place and a bar below for the lowest. The encyclopedia MathWorld even says how to pronounce the short form in English: "lim-soup". That is a good name for something that slops up and down in Kolumm's cellar.
 
-The winter harbour was a small round lake with a stone wall round it. The captain steered in, and the bow crunched. The whole harbour was full of ice.
-
-He looked at it for a long time. Then he looked at the crates in his hold, which had been ordered in July.
-
-"I am early," he said politely.
-
-Kolumm filled in line eleven. In the column *Comes to rest at* he wrote, in ink: *Does not. 4 and 2.* He had copied these two numbers thirty times, and he looked at them as one looks at a neighbour whom one has greeted for years and whose name one has just heard. Then the gull landed on the wall of the harbour. It was not even his wall. He wrote it down all the same.
-
-Above the harbour the river was so narrow that no ship could go on. The children took their bags. The path went up along the bank, and when it was nearly dark, Alice stopped with the lantern. Beside the path stood a stake. It had a number and nothing else: 16,384. She wrote it in her notebook under the two others. Oliver looked at the three numbers one below the other, and he opened his mouth, and then he shut it again and went on thinking.
-
-"There has to be a bridge here," said the professor. He had the map upside down, but he was right.
-
-There was a bridge. It was wide and grey, with a wall on each side and with lamps, and they were so glad of it that nobody looked at the end. Then Euclid sat down and did not go on. In front of his paws the bridge ended, in the middle of the river, and below it was black water. From the other side something looked at them. It had a great many eyes.
-
-::: verse
-| It never sleeps. It goes up and down
-| at every bell again.
-| So cover the start with the sleeve of your gown
-| and see what is left you then.
-| The top of the rest can only fall,
-| the foot of the rest can climb,
-| and each will be still on the restless wall,
-| if only you give it time.
-:::
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**At work today · The highest tide**
-
-The sea goes up and down like lock eleven, and people build beside it. So a tide station has a highest and a lowest mark, HAT and LAT, the highest and the lowest astronomical tide. In the words of the British tide service they are the levels "that can be expected to occur under average meteorological conditions and under any combination of astronomical conditions". The service calculates the tides of 19 years in advance and takes the highest and the lowest value. These are not the highest and lowest levels that can ever happen. In a storm the sea can go higher.
-
-*Source: National Tidal and Sea Level Facility, "Definitions of tidal levels and other parameters", ntslf.org.*
-:::
-
-::: card
-**Read on · Eight locks for Neptune**
-
-Samuel Smiles wrote a *Life of Thomas Telford*, the son of a shepherd who became a builder of roads, bridges and canals. In Scotland Telford had to bring ships from the sea up the side of a hill. He built eight large locks close together and called them Neptune's Staircase. The poet Robert Southey came to see them while the canal was still being built. Six of the locks were full and overflowing, and he saw people walk over the gates. It looked to him more like a scene in a pantomime than like real life. The book is old and free to read.
-
-*Source: Samuel Smiles, "The Life of Thomas Telford, Civil Engineer", Project Gutenberg, number 939.*
-:::
-
-::: links
-**Next tale:** 4.1, *The Half, and the Half of the Half*. The bridge has a mason, and Oliver has an idea about the stakes.
-
-**Look back:** 3.1, *The Water That Never Runs Over*, for the two questions. And 3.3, *The Gull That Always Comes Back*, for the many landings that were over.
-
-**A postcard from the station S19** (Trigonometry): *"Dear Alice, our big wheel goes up and down all day as well, and nobody here minds. The highest cabin is always the highest cabin, only it is never the same one. Soup is served at the top. Edmund & Sons, Wheel Branch."*
-
-**In the Math3 Handbook:** N1, section 3.5, definitions `def:limsup` and `def:liminf`, and propositions `prop:limsup-characterization`, `prop:cpl-limsup-subsequence` and `prop:cpl-converges-iff-equal`.
-:::
+*Sources: "Upper and lower limits", Encyclopedia of Mathematics. E. W. Weisstein and T. Rowland, "Supremum Limit", MathWorld.*

@@ -1,49 +1,59 @@
-"""Every number of T1 1.1 that a reader can check. A chair is what is left of a number when all the full rounds are taken away."""
-from datetime import date, timedelta
+"""The numbers of T1 1.1: chairs, classes, products of classes, full tables and zero divisors."""
 from math import gcd
 
-NAMES = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday']
+GUESTS = (6, 13, 47, 83, 84, 100)
 
 
-def chair(n, table=7):
-    return n % table
+def chair(a, n=7):
+    return a % n
 
 
-# the ticket: day 1 is a Monday
-assert NAMES[chair(1)] == 'Monday' and 83 == 11*7 + 6 and NAMES[chair(83)] == 'Saturday'
-walk = 1                                          # Oliver starts on the chair of day 1 and takes 83 steps
-for _ in range(83): walk = chair(walk + 1)
-assert walk == 0 and chair(1 + 82) == 6           # one step too many
-assert [d for d in range(1, 84) if chair(d) == 6] == [6, 13, 20, 27, 34, 41, 48, 55, 62, 69, 76, 83]
+def times_table(n):
+    return [[a * b % n for b in range(1, n)] for a in range(1, n)]
 
-# Edmund's wagon: the visit number 26, one every 83 days, the first one on day 83
-assert 83*26 == 2158 == 308*7 + 2 and NAMES[chair(2158)] == 'Tuesday' and 2158 > 2000
-assert chair(26) == 5 and 26 == 3*7 + 5 and 6*5 == 30 == 4*7 + 2 and chair(30) == 2
-assert chair(-1*26) == chair(-5) == 2 and chair(83) == chair(-1)
-# the rectangle: the full sevens, and the corner of 6 times 5 that is left
-assert 77*21 + 77*5 + 6*21 + 6*5 == 83*26 and all(chair(p) == 0 for p in (77*21, 77*5, 6*21))
-# the rule in general, and the warning about powers
-assert all(chair(a*b) == chair(chair(a)*chair(b)) and chair(a + b) == chair(chair(a) + chair(b)) for a in range(-30, 60) for b in range(-30, 60))
-assert chair(2**10) == 2 and chair(2**3) == 1 and chair(10) == 3
 
-# seven chairs have no pair that makes nothing, twelve chairs have some
-assert not [(a, b) for a in range(1, 7) for b in range(1, 7) if chair(a*b) == 0]
-zero = [a for a in range(1, 12) if any(chair(a*b, 12) == 0 for b in range(1, 12))]
-assert chair(3*4, 12) == 0 and zero == [2, 3, 4, 6, 8, 9, 10] == [a for a in range(1, 12) if gcd(a, 12) > 1]
-assert chair(3*4, 12) == chair(3*8, 12) == 0      # so one may not divide by 3 there
-assert sorted(chair(x) for x in range(-3, 4)) == list(range(7))
+def image(a, n):
+    """Where the guests 0, 1, ..., n - 1 sit after a multiplication by a."""
+    return [a * k % n for k in range(n)]
 
-# at home: these dates have the same day of the week in every year
-for year in range(1900, 2101):
-    days = [date(year, m, m) for m in (4, 6, 8, 10, 12)]
-    assert len({d.weekday() for d in days}) == 1 and all((b - a) == timedelta(63) for a, b in zip(days, days[1:], strict=False))
-assert 365 == 52*7 + 1
 
-# the puzzles
-assert chair(365) == 1 and chair(366) == 2
-assert 2027*4649*13 % 10 == 9 == (7*9*3) % 10
-assert chair(100) == 2 and chair(100*100) == 4 and chair(10**6) == 1 and 10**6 == 142857*7 + 1
-assert chair(-1) == 6 and chair(83 - 100) == 4 and NAMES[4] == 'Thursday'
+def digits(a):
+    return sum(map(int, str(a)))
 
-# the cards: Carroll's own example, and the two lines of Gauss
-assert date(1783, 9, 18).strftime('%A') == 'Thursday' and (-16 - 9) % 5 == 0 and (-7 - 15) % 11 == 0
+
+if __name__ == '__main__':
+    assert [divmod(g, 7) for g in GUESTS] == [(0, 6), (1, 6), (6, 5), (11, 6), (12, 0), (14, 2)]
+    assert 83 - 6 == 77 == 11 * 7
+    assert {chair(k) for k in (-8, -1, 6, 13, 20, 83)} == {6}
+    # the rectangle of 83 rows of 47: two parts are whole dishes of seven, and the corner is 30
+    assert 83 * 47 == 3901 == 77 * 47 + 6 * 42 + 6 * 5 and 77 * 47 % 7 == 0 and 6 * 42 % 7 == 0
+    assert 3901 == 557 * 7 + 2 and 30 == 4 * 7 + 2 and (-1) * (-2) == 2
+    assert (83 + 47) % 7 == 130 % 7 == 11 % 7 == (-3) % 7 == 4
+    for n in range(2, 30):  # sums and products of classes do not depend on the members
+        for a in range(n):
+            for b in range(n):
+                for i, j in ((3, 5), (-2, 7)):
+                    assert (a + i * n + b + j * n) % n == (a + b) % n and (a + i * n) * (b + j * n) % n == a * b % n
+    assert 2**8 == 256 == 36 * 7 + 4 and 2**1 % 7 == 2 and 8 % 7 == 1
+    # the bill and the nine chairs
+    assert digits(83) == digits(47) == 11 and 11 % 9 == 2 and digits(3901) == 13 and 13 % 9 == 4 == 2 * 2 and 3910 % 9 == 4
+    assert all(k % 9 == digits(k) % 9 for k in range(5000))
+    assert image(3, 7) == [0, 3, 6, 2, 5, 1, 4] and image(2, 6) == [0, 2, 4, 0, 2, 4]
+    assert sorted(k % 7 for k in range(-3, 4)) == list(range(7))
+    for n in range(2, 40):
+        for a in range(1, n):
+            d = gcd(a, n)
+            assert (len(set(image(a, n))) == n) == (d == 1)
+            assert any(a * b % n == 0 for b in range(1, n)) == (d > 1)
+            for b in range(n):
+                for c in range(n):
+                    assert (a * b % n == a * c % n) == ((b - c) % (n // d) == 0)
+    for n in range(2, 60):  # the first return to chair 0 in strides of a: n = m * q, and q is the greatest common divisor
+        for a in range(1, n):
+            m = next(k for k in range(1, n + 1) if a * k % n == 0)
+            assert m * gcd(a, n) == n and all((a * k % n == 0) == (k % m == 0) for k in range(3 * n))
+    assert 83 == 8 * 10 + 3 and 10 % 9 == 1
+    assert 3 * 4 % 12 == 3 * 8 % 12 == 0 and 8 * 3 == 24
+    assert sum(row.count(0) for row in times_table(12)) == 17 and sum(row.count(0) for row in times_table(7)) == 0
+    assert 1000 == 142 * 7 + 6
+    print('ok')

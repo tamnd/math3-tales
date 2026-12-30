@@ -1,144 +1,74 @@
 # Plan: The River That Never Stops
 
-N1, 17 chapters, 115 tales. This page is for writers. It tells the end. Several writers can work at the same time, because this page fixes the joints between the chapters.
+N1 has 17 chapters and 115 sections. This page is for writers. It says what each chapter is about, so that several writers can work at the same time. The chapters share the world, the people and the voice of the author's drafts. They share no plot. How to write a chapter is in [chapter.md](../../docs/chapter.md).
 
-## The wish
+The question of the volume: how can one catch a thing that is changing all the time, and how near is near enough?
 
-They want to find the person who wrote the letter, and answer it. The letter says only: "How fast does it flow at one instant? I shall be at the source." From the station N1 to the source are 131,072 metres along the river.
+The land is the Long River. The people here live with something that never stands still. They have no word for "arrived", but they have many for "nearer".
 
-The answer comes in Chapter 7, long before the source. Then the wish changes. At the end of Chapter 9 a second letter comes: "And how much has gone by?" At the end of Chapter 13 a third one comes: "And what comes next?" The third question is the serious one. All other rivers are frozen, and much snow lies in the mountains. It will melt at the end of April, and Red Roof Village lies at the mouth of the river.
+## The chapters
 
-## The winter and the spring
+| Chapter | Title | Vietnamese title | Place and main objects | Guest | What the reader can explain afterwards |
+| --- | --- | --- | --- | --- | --- |
+| 1 | The Rope across the River | Sợi dây căng ngang sông | A ferry on a rope with a mark for each fraction | Fenoth, the ferrywoman | Why fractions leave holes, what one rule closes all of them, and why the points of a line cannot be listed |
+| 2 | The Walker's Bet | Lời đánh cược của người đi bộ | Lamps in the fog along the channel, a bet on the wall of an inn | Palsev, pilot of the mail boat | What "it comes as near as you like" means exactly, and how to calculate with it |
+| 3 | The Locks That Only Rise | Những âu nước chỉ biết dâng | A stair of locks where the water rises and never runs over | Kolumm, keeper of the locks | How one can know that something comes to rest without knowing where |
+| 4 | The Bridge of Flat Stones | Cây cầu bằng đá phẳng | A bridge of stones that hang over each other, a bill without end | Dolsemm, the mason | When an endless sum has a total, when it has none, and why the order can matter |
+| 5 | The Pen That Never Lifts | Cây bút không nhấc khỏi giấy | A house with a water gauge and a pen on a drum | Gelsoth, keeper of the gauge | What a value "should be" at a hole, what continuous means, and which ways there are to be broken |
+| 6 | The Hut at a Thousand Metres | Căn lều ở độ cao nghìn mét | A mountain path, a hut, a flag for the highest point | Imsoll, the guide | Why a line without a jump leaves out no value, and why a closed way has a highest point |
+| 7 | The Question in the Letter | Câu hỏi trong bức thư | A mill, a cork on the water, a stopwatch | The miller | What speed at one instant is, and how the rules of the derivative come from it |
+| 8 | The Fine without a Witness | Khoản phạt không có nhân chứng | A sledge road with two posts, a small court | The judge, who wants a reason for each sentence | How the slope at single points decides about the whole curve |
+| 9 | The Copyist | Người sao chép đường cong | A desk where a whole curve is drawn from one of its points | The copyist | How a polynomial copies a curve, how wrong the copy can be, and when it fools us |
+| 10 | The Meadow with One Crooked Side | Cánh đồng có một cạnh cong | A meadow for sale by the square metre, boards and fence posts | The surveyor | What the area under a curve is, and why measuring from inside and from outside gives one number |
+| 11 | The Day the Two Books Met | Ngày hai cuốn sổ gặp nhau | An archive with two books, "how fast" and "how much" | The clerk of the archive | Why slopes and areas are the same question asked from two sides |
+| 12 | The Well Digger's Toolbox | Hộp đồ nghề của người đào giếng | A toolbox with drawers, a well without a bottom | The well digger | Which tool opens which integral and why, and how an endless thing can have a finite price |
+| 13 | A Number before Noon | Con số trước giờ Ngọ | A sluice that needs a number, an adding machine that rounds | The keeper of the sluice | How to get a number when no formula gives one, and how to know its error |
+| 14 | The Valley in Plaster | Thung lũng bằng thạch cao | A yard where models of the valley are cast layer by layer | The model maker | What a limit of curves keeps and what it loses, and which promise saves it |
+| 15 | The Light of One Lamp | Ánh sáng của một ngọn đèn | A dark hall and a lamp that lights a ring | The lamp keeper | How far an endless polynomial can be trusted, and what one may do with it there |
+| 16 | The Wall with Four Taps | Bức tường có bốn vòi nước | A wall with taps for growth and for swinging | The plumber | Where $e^x$, the logarithm, sine, cosine and $\pi$ come from, if one starts with endless sums only |
+| 17 | The River of Tomorrow | Dòng sông của ngày mai | A basin full of corks, snow in the mountains | Lummane, a walker who goes half of the rest each day | How a rule of change tells the future, and when it tells only one |
 
-One chapter is one week. Week 1 begins on the Monday after the holidays, and week 17 ends in the first days of May. Each week the travellers cover half of the way that is left.
+The people are described in [the world](../../docs/world.md). A tale says again in a few words who its guest is. A tale needs only one guest.
 
-| Week | Chapter | Name of the adventure | Where |
-| --- | --- | --- | --- |
-| 1 | 1 The real numbers | The Rope across the River | The ferry at the station |
-| 2 | 2 Sequences and limits | The Walker's Bet | An inn, and the lamps along the channel |
-| 3 | 3 Completeness at work | The Locks That Only Rise | A stair of eleven locks |
-| 4 | 4 Series of numbers | The Bridge of Flat Stones | A quarry, and a bridge that hangs in the air |
-| 5 | 5 Limits of functions and continuity | The Pen That Never Lifts | The house with the water gauge |
-| 6 | 6 Continuous functions on intervals | The Hut at a Thousand Metres | The slope above the river |
-| 7 | 7 The derivative | The Question in the Letter | The mill with the broken wheel |
-| 8 | 8 The mean value theorem | The Fine without a Witness | The sledge road, up to the gate of the last town |
-| 9 | 9 Taylor's theorem | The Copyist | The town with the name Nearly |
-| 10 | 10 The Riemann integral | The Meadow with One Crooked Side | A meadow in the town |
-| 11 | 11 The fundamental theorem of calculus | The Day the Two Books Met | The archive of the gauge |
-| 12 | 12 Techniques and improper integrals | The Well Digger's Toolbox | The street of the wells |
-| 13 | 13 Numerical methods | A Number before Noon | The sluice |
-| 14 | 14 Sequences and series of functions | The Valley in Plaster | A yard before the spring house |
-| 15 | 15 Power series | The Light of One Lamp | The dark hall of the spring house |
-| 16 | 16 The elementary functions | The Wall with Four Taps | The inner wall |
-| 17 | 17 A first look at differential equations | The River of Tomorrow | The spring |
+There is no draft of the author for N1 in the repository yet. The level is that of A1 and G1, and the handbook decides what is true.
 
-## The secret of the volume
+## The doors between the chapters
 
-On the evening of each last tale a stake stands beside the path. It has a number and nothing else. The number is half of the number on the stake before.
+The workshop of a chapter opens the next chapter with this question.
 
-| Chapter | The number on the stake | Chapter | The number on the stake |
-| --- | --- | --- | --- |
-| 1 | 65,536 | 10 | 128 |
-| 2 | 32,768 | 11 | 64 |
-| 3 | 16,384 | 12 | 32 |
-| 4 | 8,192 | 13 | 16 |
-| 5 | 4,096 | 14 | 8 |
-| 6 | 2,048 | 15 | 4 |
-| 7 | 1,024 | 16 | 2 |
-| 8 | 512 | 17 | 1 |
-| 9 | 256 | | |
-
-The number is the way to the source in metres. The writer of the letter plants the stakes. This is Lummane, a walker, who goes half of the rest each week and is always nearly there. Lummane began six weeks before the children. So in week 17, when the children have one metre left, Lummane has a sixty-fourth of a metre, which is a finger's breadth. Lummane has asked how fast it flows, because the river arrives all the time and Lummane does not.
-
-Oliver guesses the meaning of the numbers in 4.1, and is right. In 9.1 Alice asks when they will arrive, and nobody answers. From Chapter 9 to Chapter 17 they walk 511 metres in nine weeks, and these are the richest weeks. The nearer they come, the more there is to see. In 17.7 Oliver bends down, fills a cup and gives it to Lummane. A walk by halves never ends, and its end is a real place all the same.
-
-A writer may also use the books of the inns. Lummane has signed each of them six weeks earlier, always with the same words: "Nearly there."
-
-## The joints
-
-A writer may invent everything between the two ends of a chapter. The ends are fixed. The last scene of a chapter happens as this table says, and the next chapter starts from there. The stake of the table above belongs to each last scene.
-
-| Chapter | It begins with | The trouble and the clock | It ends with |
-| --- | --- | --- | --- |
-| 1 | Monday. The train clicks over the last gap in the rails, and the ferry waits. It hangs on a rope with a mark for each fraction, and it can stop only at a mark | The landing on the other side is as far away as the diagonal of a square, and there the rope has no mark. The ferry drifts past it each time. The steamer for the upper river leaves on Saturday | Saturday. The rope now has a mark for each cut, and the ferry lands. In the night the steamer brings them half of the way. The inn there has a book, and the last guest has written: "Nearly there" |
-| 2 | Monday, in the inn. The guest has left a bet on the wall: "Name how near, and I name the day from which I am always nearer." The landlady has lost it nine times | Fog. The pilot of the mail boat steers by lamps, and each lamp stands nearer to the channel than the one before. The mail must be at the locks by Saturday | Saturday. Oliver has lost the bet too, and now he understands it. The boat lies before the lowest lock, and the water in it rises a little more slowly each hour |
-| 3 | Sunday. Eleven locks. In each one the water rises and never runs over. The keeper wants to know where it stops, and has no number for it | The last ship of the winter has to go up. By Saturday all the locks must be at rest, and nobody may open a gate before that | Saturday. They know that the water comes to rest without knowing the number. Above the last lock the river is too narrow for a ship. The bridge that they need ends in the middle |
-| 4 | Monday. A mason builds a bridge without a pillar. Each flat stone hangs over the one below it, by a half of its length, a quarter, a sixth | The hay wagon of the valley comes on Saturday, and the sheep on the other bank have eaten the last hay | Saturday. The bridge reaches the other bank, because the sum of the small steps has no limit. The mason's bill is a different one, and its total depends on the order. On the other bank stands a small house, and a pen in it writes day and night |
-| 5 | Monday. The keeper of the gauge has a pen that follows the water and never lifts. On Wednesday's sheet there is a jump | The inspector comes on Saturday. A jump in the book means that the river has jumped, or that the keeper has lied | Saturday. The river did not jump. Euclid sat on the drum. The keeper asks them to take a parcel to a hut on the slope, "at exactly a thousand metres". The hut has shown no light for two evenings |
-| 6 | Sunday. The path begins at 800 metres and ends at 1,300. No sign says where 1,000 is | The oil in the hut lasts until Saturday. Snow covers the slope, and only the height is known | Friday. They have found the hut, because a path without a jump cannot leave out a height. On Saturday they see from the ridge that the wheel of the mill stands still. It has broken |
-| 7 | Monday. The miller shows the figures: over the whole day the water was slow enough. The wheel broke at 9.14 | A new wheel comes on Saturday. If they cannot say how fast the water was at one instant, it will break as well | Saturday. They have the answer to the letter. The wheel turns. Oliver takes the miller's sledge to post the answer, and drives fast |
-| 8 | Monday. A letter for Oliver. He passed the first post at 10.00 and the second at 10.30, and between them lie nine kilometres. Fifteen an hour is allowed. Nobody saw him | The case is heard on Saturday | Saturday. He pays. At some instant he drove exactly eighteen, and no witness is needed. The court sits in the gate of a town with the name Nearly |
-| 9 | Sunday. In Nearly lives a copyist who can draw a whole curve from what is known at one of its points | The old chart of the spring is wet and falls apart. By Saturday the copyist must have it again, and one corner is all that can be read | Saturday. The chart is ready, with a band that says how wrong it can be. One curve has fooled the copyist: it is flat at its point in every way, and it is not a flat line. The second letter comes: "And how much has gone by?" |
-| 10 | Monday. A meadow has three straight sides, and the river is the fourth one. It is for sale by the square metre | Two buyers have measured it, one from inside and one from outside. The seeds must be in the ground on Saturday | Saturday. The two measures have met. The buyer pays with a note from the archive, and on it stand two columns, "how fast" and "how much" |
-| 11 | Monday. The archive keeps two books on the river, and two clerks who do not speak to each other. One writes the speed, the other one writes what has gone by | A pipe has burst, and half of the second book cannot be read. The year is closed on Saturday | Saturday. Each book can be made from the other one. The two clerks have lunch. A well digger has heard of it and has a list of thirty questions |
-| 12 | Monday. Each question on the list looks like the others and wants another tool. For some there is none | The wells must be dug while the ground water is low, so before Saturday. One of the wells is to be endless and still cheap | Saturday. The endless well has a finite price. A warm wind comes from the south, a month too early, and the bell of the sluice rings |
-| 13 | Sunday. The sluice must stand at one height, and the height solves an equation that no formula opens | The first water comes on Saturday at noon. A number is needed, and also how wrong it is | Saturday. The number was good to a millimetre, and they knew this before the water came. The third letter comes: "And what comes next?" The gauge keeper is worried. More snow lies in the mountains than in any winter in the book |
-| 14 | Monday. The model makers of Nearly build the valley in plaster, each model finer than the one before | On Saturday water runs through the last model, to see where the flood will go. In one row all the models have smooth steps, and the finished one has a cliff | Saturday. They know which models can be trusted: those that are near everywhere at the same time. The water in the model goes to Red Roof Village. The rule for the snow is in the spring house, and the hall there is dark |
-| 15 | Monday. The hall of the spring house has one lamp. It shows the curve on the wall around the lamp and not one step more | The oil lasts for six evenings | Saturday. They have read the wall from lamp to lamp. At its end is an iron wall with four taps and two inscriptions |
-| 16 | Monday. The taps are called grow, ask back, up and down, and left and right. Nobody has turned them for years | The first two taps must run together, or the pressure bursts the pipe. The snow has begun to melt. By Saturday the wall must be open | Saturday. The silver key has turned. Behind the wall is a small basin, and water comes out of the ground without a sound. On its edge the rule of the snow is cut into the stone: how fast it changes is told by how much there is |
-| 17 | Sunday. At the basin sits Lummane, a finger's breadth from the water, and has been nearly there for a long time | The flood will be at the village on Saturday night. The warning must leave on Wednesday to be in time, and it must name the hour and the height | Saturday. The water comes at the hour that they had named, and the sandbags are a hand higher than the river. Oliver has given Lummane the cup. From the source three roads go on: into the mountains (N2), into a quiet valley (N3) and to a town with a gong (P1). A letter from A2 is in the post too. Far away a bell rings, and Alice counts the days until it rings again |
-
-## The silver key
-
-It opens the iron wall in 16.2. One inscription makes the tap "grow" from an endless sum and then reads it backwards to get "ask back". The other inscription makes "ask back" from an area and then reads that backwards. The two ways give the same two taps. On the Long River, two descriptions are the same if they give the same value at each point. The key turns when both are set and the pressure is equal everywhere.
-
-In 1.8 two rope makers have made the line in two ways, and the two ropes are the same line. The travellers do not use the key there. Edmund sells both ropes at the same price, and he is right.
-
-## People
-
-Only the people of [the world](../../docs/world.md) go from chapter to chapter, and with them two persons of this volume. A chapter may have at most three new people of its own, and its plan names them. The name of a new person begins with a letter of this table and is made from the roots of the land, or the person has only a trade. Search for each name before you use it.
-
-| Chapter | Letters | Chapter | Letters |
-| --- | --- | --- | --- |
-| 1 | F | 10 | U |
-| 2 | P | 11 | none |
-| 3 | K | 12 | V |
-| 4 | D | 13 | Z |
-| 5 | G | 14 | Y |
-| 6 | I | 15 | X |
-| 7 | R | 16 | none |
-| 8 | J | 17 | none |
-| 9 | Q | | |
-
-**Lummane** is the walker: thin, patient, a grey coat, boots that have been mended many times. The name means "near". Nobody sees Lummane before 17.1. A search of the web on 2026-12-29 found no person or figure with this name.
-
-**The gauge keeper** has the pen that never lifts (5), stands at the sluice in 13 and sends the warning in 17. The keeper has a dry humour and trusts the river more than any person. The keeper wishes for one day off.
-
-The Edmund of this land rents out boots by the half hour.
-
-## Objects
-
-| Object | It appears in | What the later chapters must know |
+| From | To | The question |
 | --- | --- | --- |
-| The unsigned letter | 1.1 | Oliver carries it. The answer is posted in 7.6 |
-| The stakes | 1.8 | Nobody pulls one out. Alice writes the numbers down |
-| The five-litre jug from F1 | 1.2 | It is a flower vase on the steamer. In 10.1 it measures seeds |
-| The bet on the wall | 2.2 | "Name how near." It is a bet and not yet the exact promise with ε and δ, which has its first tale in N3 |
-| The number 2.718 | 3.2 | It is the water in lock 2. It comes back in 4.4, 9.3 and 16.1 |
-| The mason's bill | 4.6 | Plus and minus items, and the order decides the total |
-| The cork | 7.1 | It floats, and its speed is what the letter asks for. In 17.1 a whole field of corks shows the directions |
-| The two books | 11.1 | "How fast" and "how much". They stand side by side from 11.3 on |
-| The third plaster model | 14.3 | It has a cliff. Oliver keeps a piece of it |
-| The cup | 15.1 | It is of tin and hangs in the spring house. Oliver fills it in 17.7 |
+| 1 | 2 | What does it mean to come nearer and nearer without a last step? |
+| 2 | 3 | Can one know that something arrives, if one does not know where? |
+| 3 | 4 | What do endlessly many small steps add up to? |
+| 4 | 5 | If a pen has no ink for one instant, can one still say what it would have written? |
+| 5 | 6 | A path goes from 800 metres to 1,300 without a jump. Must it pass 1,000? |
+| 6 | 7 | How fast is the river at one instant, in which it goes nowhere? |
+| 7 | 8 | Nobody saw the sledge between the two posts. Can one still know how fast it was? |
+| 8 | 9 | How much of a curve is hidden in one of its points? |
+| 9 | 10 | How large is a meadow, if one of its sides is crooked? |
+| 10 | 11 | Is there a way to know how much has gone by without adding up all the strips? |
+| 11 | 12 | What if no page of the book shows the function that one needs? |
+| 12 | 13 | And if there is no formula at all, and the number is needed before noon? |
+| 13 | 14 | Each model is smooth. Can the last one have a cliff? |
+| 14 | 15 | How far does an endless polynomial shine? |
+| 15 | 16 | Can one build all the old functions from such lamps? |
+| 16 | 17 | If one knows only how a thing changes, does one know what it will be tomorrow? |
+| 17 | | The river goes on. The last page looks back at all the chapters |
 
-## The ladder of the volume
+## What the chapters share
 
-The question is always the same: how near is near enough?
-
-| Station | What the reader sees | What it is |
-| --- | --- | --- |
-| S6 | A toll that is counted in tenths and hundredths | Decimals |
-| S20 | Steps that get smaller, and a top that is nearer than you think | A first look at limits |
-| N1 2 | Name how near, and I name the day | The limit of a sequence |
-| N1 14 | One day for all places at the same time | Uniform convergence |
-| N3 | A promise that somebody must keep, with a ruler of your choice | Limits in a metric space |
-| G1 | The same promise without a ruler | A topological space |
-
-A second ladder asks what the rule of change says about the whole. It goes from the ramp in S14 through N1 11 and N1 17 to N4.
+- **The bet.** A limit is a bet between two people. One names how near, and the other one names the day from which it is always so near. The first one may ask for less and less, as long as they like. $\varepsilon$, $N$ and $\delta$ come with this bet and never as a rule to learn by heart. A chapter that needs the bet says it again in one or two sentences.
+- **Pictures that move in the head.** A band of height $2\varepsilon$ around a line, a strong glass that makes a curve straight, boards from inside and from outside. The same thing has the same picture in the whole volume.
+- **Numbers, and then the reason.** A table of values shows where something goes. It does not prove it. Each tale has the reason too.
+- **Where it breaks.** Most rules of this volume need a condition: bounded, closed, continuous, absolutely convergent, uniformly. Each tale shows what goes wrong without it.
+- **The calculator lies a little.** If a number is rounded, the tale says "about". A tale that uses a computer says what the computer cannot show.
+- **Notation.** The handbook decides. In Vietnamese the text of a number has a decimal comma, and an interval with decimals has a semicolon.
+- **Speed is not slope and not steepness.** A tale says which one it talks about and in which unit.
 
 ## The tales
 
-The English and the Vietnamese titles are a proposal. The writer of a chapter may change them. The scene is one line, and the plan of the chapter says the rest.
+The titles and the scenes are proposals. The writer of a chapter may change them, and the plan of the chapter says the rest. A tale stands alone: if it uses an object of another tale, it says in one sentence what the object is.
 
 ### Chapter 1: The Rope across the River | Sợi dây căng ngang sông
 
@@ -150,14 +80,14 @@ The English and the Vietnamese titles are a proposal. The writer of a chapter ma
 | 1.4 | Small Steps, Wide River | Bước nhỏ, sông rộng | The river is as wide as you like, and the step as short as you like. Euclid gets across |
 | 1.5 | The Side of the Square Garden | Cạnh của khu vườn vuông | The garden at the landing has an area of two. Now its side has a mark |
 | 1.6 | The Boxes That Close In | Những chiếc hộp khép dần | A box in a box in a box, each half as long. Alice has caught one single point |
-| 1.7 | The Passenger Who Is on No List | Người khách không có trong danh sách nào | The ferryman wants a list of all the places on the rope. Alice remembers the drummer |
+| 1.7 | The Passenger Who Is on No List | Người khách không có trong danh sách nào | The ferryman wants a list of all the places on the rope. Whatever list anybody brings, Alice finds a place that is not on it |
 | 1.8 | Two Rope Makers, One Rope | Hai thợ bện, một sợi dây | One makes the rope by cuts, the other one by approach. They lay the two side by side |
 
 ### Chapter 2: The Walker's Bet | Lời đánh cược của người đi bộ
 
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
-| 2.1 | The Lamps along the Channel | Những ngọn đèn dọc luồng nước | Lamp 1, lamp 2, lamp 3. The pilot asks not where a lamp is, but where they all go |
+| 2.1 | The Lamps along the Channel | Những ngọn đèn dọc luồng thuyền | Lamp 1, lamp 2, lamp 3. The pilot asks not where a lamp is, but where they all go |
 | 2.2 | Name How Near | Cứ nói gần bao nhiêu | Oliver says "a hair's breadth", and the bet names the day. He says less, and it names a later one |
 | 2.3 | You Cannot Land in Two Harbours | Không thể cập hai bến | Two sailors expect the boat in two places. From some day on it would have to be near to both |
 | 2.4 | Two Boats on One Rope | Hai con thuyền chung một dây | If each boat comes to rest, the rope between them does too |
@@ -179,7 +109,7 @@ The English and the Vietnamese titles are a proposal. The writer of a chapter ma
 
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
-| 4.1 | The Half, and the Half of the Half | Một nửa, rồi một nửa của một nửa | Oliver adds the stakes and gets the whole way. He is right, and proud of it |
+| 4.1 | The Half, and the Half of the Half | Một nửa, rồi một nửa của một nửa | A walker goes half of the rest each day. Oliver adds the walks and gets the whole way. He is right, and proud of it |
 | 4.2 | Small Steps That Go Far | Những bước nhỏ đi rất xa | The stones hang out by less and less, and the bridge still gets as long as they want |
 | 4.3 | The Neighbour's Bill | Hóa đơn của nhà hàng xóm | Each item is smaller than on a bill that has a total. So this one has a total too |
 | 4.4 | Each Item a Part of the Last | Món sau là một phần của món trước | One question for the bill: by what factor does it shrink? Sometimes the bill keeps silent |
@@ -217,7 +147,7 @@ The English and the Vietnamese titles are a proposal. The writer of a chapter ma
 | 7.3 | The Corner on the Wheel | Chỗ gãy trên bánh xe | A smooth line has no break, but a line without a break can have a corner |
 | 7.4 | The Wheels That Drive Wheels | Bánh xe kéo bánh xe | If the first wheel turns the second and the second the third, the speeds multiply |
 | 7.5 | The Miller Reads It Backwards | Người thợ xay đọc ngược | How much time for one more sack? The slope is turned over, and at one place this is not possible |
-| 7.6 | How Fast the Fast Gets Faster | Nhanh lên nhanh đến mức nào | The speed has a speed too. The answer to the letter is posted |
+| 7.6 | How Fast the Fast Gets Faster | Nhanh lên nhanh đến mức nào | The speed has a speed too. |
 
 ### Chapter 8: The Fine without a Witness | Khoản phạt không có nhân chứng
 
@@ -309,10 +239,10 @@ The English and the Vietnamese titles are a proposal. The writer of a chapter ma
 | 15.1 | How Far Does It Shine? | Đèn soi được bao xa? | Inside the ring they can read all of it, outside nothing, and on the ring itself each lamp has its own habit |
 | 15.2 | One Step Back from the Edge | Lùi một bước khỏi mép sáng | A little inside the ring, one number of wicks is enough for all places at once |
 | 15.3 | Wick by Wick | Từng sợi bấc một | They take the slope of each wick alone, and the sum of the slopes is the slope of the sum |
-| 15.4 | The Curve and Its Lamp | Đường cong và ngọn đèn của nó | Which curves are drawn by their own lamp? The curve that fooled the copyist is not |
+| 15.4 | The Curve and Its Lamp | Đường cong và ngọn đèn của nó | Which curves are drawn by their own lamp? A curve that is flat at its point in every way is not |
 | 15.5 | A Power That Is Not Whole | Số mũ không nguyên | A bracket to the power of one half, and the row does not end |
 | 15.6 | At the Edge of the Light | Ngay trên mép sáng | If the lamp still burns on the ring, the light there agrees with the light inside |
-| 15.7 | Two Lamps, One Light | Hai ngọn đèn, một ánh sáng | The endless table of the mason comes back, and the numbers of the rabbits hide in a fraction |
+| 15.7 | Two Lamps, One Light | Hai ngọn đèn, một ánh sáng | Two endless sums are multiplied on a table without edges, and the numbers of the rabbits hide in a fraction |
 
 ### Chapter 16: The Wall with Four Taps | Bức tường có bốn vòi nước
 
@@ -326,23 +256,65 @@ The English and the Vietnamese titles are a proposal. The writer of a chapter ma
 | 16.6 | The First Time It Is Empty | Lần đầu cạn nước | Nobody has drawn a circle. The first zero of one tap is half of pi |
 | 16.7 | One, Minus a Third, Plus a Fifth | Một, trừ một phần ba, cộng một phần năm | A slow little sum, and at its end stands a quarter of pi |
 | 16.8 | The Chain between Two Hooks | Sợi xích giữa hai cái móc | A hanging chain is made from two growing taps |
-| 16.9 | The Two Numbers without a Fraction | Hai con số không có phân số | Oliver looks for e and pi among the marks of the old ferry rope, until they show that he may stop |
+| 16.9 | The Two Numbers without a Fraction | Hai con số không có phân số | Oliver looks for e and pi among the fractions, until they show that he may stop |
 
 ### Chapter 17: The River of Tomorrow | Dòng sông của ngày mai
 
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
-| 17.1 | The Basin Full of Corks | Bồn nước đầy nút bấc | At each place a cork shows a direction. Lummane looks up |
+| 17.1 | The Basin Full of Corks | Bồn nước đầy nút bấc | At each place a cork shows a direction. Lummane reads the whole basin and says where a new cork will go |
 | 17.2 | The Snow That Melts by Its Size | Tuyết tan theo độ lớn của nó | The change is told by the amount, and the same curve holds for snow, for tea and for an old piece of wood |
 | 17.3 | Sort the Two Sides | Xếp riêng hai bên | All of the snow to the left, all of the time to the right, and one curve goes up without a limit before the day is over |
 | 17.4 | Rain on the Snow | Mưa trên tuyết | Something is added from outside. They multiply by the right factor, and it is a slope again |
-| 17.5 | The Buoy That Bobs | Chiếc phao nhấp nhô | It is pulled back to the middle and always goes too far, and two taps of the wall come back |
+| 17.5 | The Buoy That Bobs | Chiếc phao nhấp nhô | It is pulled back to the middle and always goes too far, and its curve is made of a sine and a cosine |
 | 17.6 | When Was the Bucket Empty? | Cái xô cạn từ lúc nào? | From an empty bucket nobody can tell. They need a rule under which today has one tomorrow |
-| 17.7 | One Step, and Look Again | Đi một bước, rồi nhìn lại | Hour by hour they step down the valley with a pencil. The warning leaves in time, and Oliver fills a cup |
+| 17.7 | One Step, and Look Again | Đi một bước, rồi nhìn lại | Hour by hour they step down the valley with a pencil. The warning leaves in time |
 
-## What a writer must not do
+## Vietnamese words
 
-- ε and δ come with a scene, as a bet between two people, and never as a rule to learn by heart.
-- The flood is a real danger, and it does no harm in the end. Nobody dies, and nobody is a fool because of it.
-- Lummane is not a joke. In 17.1 the children laugh first, and then they do not.
-- The number of a stake stands in the last scene of a chapter and in no other place.
+One thing has one name in the whole volume. The words for sets, numbers and people are those of A1.
+
+| Idea | Write |
+| --- | --- |
+| rational, irrational, real number | số hữu tỉ, số vô tỉ, số thực |
+| upper bound, least upper bound, greatest lower bound | cận trên, cận trên đúng (supremum), cận dưới đúng (infimum) |
+| bounded, unbounded | bị chặn, không bị chặn |
+| nested intervals | dãy đoạn lồng nhau |
+| countable, uncountable | đếm được, không đếm được |
+| sequence, subsequence, term | dãy, dãy con, số hạng |
+| to converge, to diverge, limit | hội tụ, phân kỳ, giới hạn |
+| monotone, increasing, decreasing | đơn điệu, tăng, giảm |
+| Cauchy sequence, limit superior, limit inferior | dãy Cauchy, giới hạn trên, giới hạn dưới |
+| series, partial sum, remainder | chuỗi, tổng riêng, phần dư |
+| comparison, ratio test, root test | tiêu chuẩn so sánh, tiêu chuẩn tỉ số, tiêu chuẩn căn |
+| alternating series, absolute convergence, conditional convergence | chuỗi đan dấu, hội tụ tuyệt đối, bán hội tụ |
+| function, graph, domain | hàm số, đồ thị, tập xác định |
+| continuous, discontinuity, uniformly continuous | liên tục, điểm gián đoạn, liên tục đều |
+| intermediate value theorem, extreme value theorem | định lý giá trị trung gian, định lý giá trị lớn nhất và nhỏ nhất |
+| derivative, differentiable, tangent | đạo hàm, khả vi, tiếp tuyến |
+| slope | hệ số góc, hay độ dốc |
+| chain rule | quy tắc đạo hàm của hàm hợp |
+| local maximum, local minimum, critical point | cực đại địa phương, cực tiểu địa phương, điểm dừng |
+| mean value theorem | định lý giá trị trung bình |
+| convex, concave, point of inflection | lồi, lõm, điểm uốn |
+| Taylor polynomial, remainder of Taylor | đa thức Taylor, phần dư Taylor |
+| partition, lower sum, upper sum, Riemann sum | phân hoạch, tổng dưới, tổng trên, tổng Riemann |
+| integral, integrable, improper integral | tích phân, khả tích, tích phân suy rộng |
+| antiderivative | nguyên hàm |
+| integration by parts, substitution | tích phân từng phần, đổi biến |
+| rounding error, floating point number | sai số làm tròn, số dấu phẩy động |
+| fixed point, iteration | điểm bất động, phép lặp |
+| pointwise convergence, uniform convergence | hội tụ điểm, hội tụ đều |
+| power series, radius of convergence | chuỗi lũy thừa, bán kính hội tụ |
+| exponential function, natural logarithm | hàm mũ, logarit tự nhiên |
+| sine, cosine, tangent, arctangent | sin, cosin, tang, arctang |
+| differential equation, direction field, initial value | phương trình vi phân, trường hướng, giá trị ban đầu |
+
+"Lồi" and "lõm" have been taught in two opposite ways in Vietnamese schools. Each tale that uses them says once that a convex curve lies below its chords, with a picture. "Phần dư" is the rest of a sum and "số dư" is the remainder of a division. "Tang" is the function and never mourning, so it stands beside a formula or another function. "Đều" also means "all" and "even", so write "liên tục đều" and "hội tụ đều" in full.
+
+## Facts that a writer must not change
+
+- The harmonic sum has no limit, and it grows slowly: it needs 12,367 terms to pass 10.
+- The bridge of flat stones hangs out by half of the harmonic sum, measured in stones: after 4 stones it is more than one stone.
+- The Riemann rearrangement, the function without a derivative and the function that is flat at its point are real theorems. A tale does not make them smaller, and it shows them with numbers or pictures that a program has checked.
+- The water, the snow and the speeds of the story must be possible.

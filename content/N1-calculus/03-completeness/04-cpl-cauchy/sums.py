@@ -1,47 +1,56 @@
-"""The numbers of N1 3.4: the lock with the coin, the lock that sleeps, and the forks."""
+"""The numbers of N1 3.4: a lock that gives and takes, a lock with small steps, forks, and lock one again."""
 from fractions import Fraction as F
-from math import log
+from itertools import accumulate
+from math import log, pi
+
+SWING = list(accumulate(F((-1) ** (n + 1), n) for n in range(1, 401)))     # SWING[n - 1] is the mark after bell n
+CREEP = list(accumulate(F(1, n) for n in range(1, 401)))
+SQUARES = list(accumulate(F(1, n * n) for n in range(1, 401)))
 
 
-def toss(n):
-    """The coin of the tale: 1 for heads, -1 for tails."""
-    told = {1: 1, 2: -1, 3: -1, 4: 1, 5: -1, 6: -1, 117: 1, 118: -1, 119: 1, 142: -1, 143: 1}
-    return told.get(n, 1 if (n**3 + 7*n*n + 6*n) % 17 % 2 else -1)
+def swing(n):
+    return SWING[n - 1]
 
 
-marks, s = [None], 0.0
-for n in range(1, 20001):
-    s += toss(n)/n**2
-    marks.append(s)
-assert [toss(n) for n in (1, 2, 3, 4, 5, 6, 117, 118)] == [1, -1, -1, 1, -1, -1, 1, -1]
-assert [f'{marks[n]:.3f}' for n in (1, 2, 3, 4, 5, 6, 117, 118)] == ['1.000', '0.750', '0.639', '0.701', '0.661', '0.634', '0.650', '0.650']
+def creep(n):
+    return CREEP[n - 1] if n <= 400 else sum(1 / k for k in range(1, n + 1))
 
 
-def spread(n):
-    return max(marks[n:]) - min(marks[n:])
-
-
-assert spread(15) < .02 < spread(14)                       # the fork leaves one centimetre above and one below
-for n in range(2, 400):                                    # the sum of Oliver
-    assert F(1, n*n) < F(1, n-1) - F(1, n)
-for n in (142, 1000, 10000):
-    rest = sum(1/k**2 for k in range(n+1, 400001))
-    assert rest < 1/n
-assert 1/142 < .0071 and 1/1000 == .001 and 1/10000 == .0001
-assert .0082 < 1/11**2 < .0083                             # the fork of Saturday night: eight millimetres
-
-# the lock that sleeps
-sleep = [F(4) - F(2, 2**k) for k in range(8)]
-assert [f'{float(x):.3f}' for x in sleep] == ['2.000', '3.000', '3.500', '3.750', '3.875', '3.938', '3.969', '3.984']
-assert sleep[7] - sleep[6] == F(1, 64) == 4 - sleep[7]     # one and a half centimetres, and as much is still to come
-assert .01 < 1/64 < .02 and 128 - 64 == 64 and 118 - 64 == 54 and 104 - 64 == 40
-start, hour = 12, lambda n: ((12 + n - 1) // 24, (12 + n - 1) % 24)    # the day after Saturday, and the hour
-assert hour(118) == (5, 9) and hour(128) == (5, 19) and hour(142) == (6, 9) and hour(64) == (3, 3)
-
-# the hill: twice as late is half a metre further
-h = [0.0]
-for n in range(1, 4001): h.append(h[-1] + 1/n)
-assert all(h[2*n] - h[n] >= .5 for n in range(1, 2001))
-assert all(sum(F(3)*F(1, 2)**k for k in range(n, n+60)) < F(3)*F(1, 2)**n/(1-F(1, 2)) for n in range(5))
-assert sum(F(1, 2**k) for k in range(1, 60)) < 1
-assert abs(sum((-1)**(k+1)/k for k in range(1, 200001)) - log(2)) < 1e-5
+if __name__ == '__main__':
+    assert [f'{float(swing(n)):.3f}' for n in (1, 2, 3, 4, 5, 6, 10, 11)] == ['1.000', '0.500', '0.833', '0.583', '0.783', '0.617', '0.646', '0.737']
+    assert f'{float(swing(10)):.4f}' == '0.6456' and f'{float(swing(11)):.4f}' == '0.7365'
+    # from bell N on all marks lie between the marks N and N + 1, whose distance is 1/(N + 1)
+    for n in range(1, 200):
+        a, b = sorted((swing(n), swing(n + 1)))
+        assert b - a == F(1, n + 1) and all(a <= v <= b for v in SWING[n - 1:])
+    assert F(1, 11) < F(1, 10) and 0.090 < 1 / 11 < 0.091 and F(1, 101) < F(1, 100)
+    assert abs(float(swing(400)) - log(2)) < 0.002 and f'{log(2):.3f}' == '0.693'
+    late = float(sum(F((-1) ** (n + 1), n) for n in range(1, 1001)))
+    assert f'{late:.4f}' == '0.6926' and f'{late + 1 / 1001:.4f}' == '0.6936' and late < log(2) < late + 1 / 1001
+    # lock nine: from bell n to bell 2n at least half a metre
+    for n in range(1, 200):
+        assert creep(2 * n) - creep(n) >= F(1, 2) and all(F(1, k) >= F(1, 2 * n) for k in range(n + 1, 2 * n + 1))
+    assert [f'{float(creep(2 * n) - creep(n)):.3f}' for n in (1, 10, 20, 100)] == ['0.500', '0.669', '0.681', '0.691']
+    assert f'{creep(2000) - creep(1000):.3f}' == '0.693'
+    assert creep(12366) < 10 < creep(12367) and 12367 // 24 == 515
+    # lock one: from bell n on less than 1/n more
+    for n in (1, 2, 10, 50):
+        assert all(0 < SQUARES[m - 1] - SQUARES[n - 1] < F(1, n) - F(1, m) for m in range(n + 1, 401))
+    assert f'{float(SQUARES[9]):.4f}' == '1.5498' and 1.549 < SQUARES[9] < pi ** 2 / 6 < SQUARES[9] + F(1, 10) < 1.650
+    assert f'{pi ** 2 / 6:.4f}' == '1.6449'
+    # the cloth: fractions, near to each other
+    x, cloth = F(2), [F(2)]
+    for _ in range(4):
+        x = (x + 2 / x) / 2
+        cloth.append(x)
+    assert cloth[:4] == [2, F(3, 2), F(17, 12), F(577, 408)] and all(v * v != 2 for v in cloth) and cloth[2] - cloth[3] < F(1, 400)
+    assert all(cloth[k] > cloth[k + 1] and cloth[k] ** 2 > 2 for k in range(4))
+    assert F(1, 16) + F(1, 32) + F(1, 64) + F(1, 128) + F(1, 128) == F(1, 8)
+    assert all((1 - r) * sum(r ** j for j in range(k + 1)) == 1 - r ** (k + 1) for r in (F(1, 2), F(1, 3)) for k in range(9))
+    # the questions: 1/n, and steps of 1/3, 1/9, ...
+    assert all(abs(F(1, m) - F(1, n)) < F(1, 100) for n in range(100, 140) for m in range(100, 400))
+    thirds = [1 + v for v in (F(0), *accumulate(F((-1) ** n, 3 ** n) for n in range(1, 40)))]
+    limit = F(3, 4)
+    assert abs(thirds[4] - limit) < F(1, 162) and F(1, 3 ** 5) / (1 - F(1, 3)) == F(1, 162)
+    assert thirds[4] == F(61, 81) and abs(thirds[-1] - limit) < F(1, 10 ** 15)
+    print('ok')
