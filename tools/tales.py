@@ -368,6 +368,17 @@ def check_form2(tale, lang, body, faults):
         fault("Wikipedia is not the source of a note, open a real source")
 
 
+def check_quote(path, meta, faults):
+    """The quotation under the title: one or two short sentences of somebody in the tales, and who says them."""
+    quote, by = str(meta.get("quote") or ""), str(meta.get("by") or "")
+    if bool(quote) != bool(by):
+        faults.add(path, 1, "the front matter needs both 'quote' and 'by', or none of them")
+    if len(quote) > 170 or len(by) > 70:
+        faults.add(path, 1, f"the quotation is too long: {len(quote)} letters of 170, and {len(by)} of 70 for the name")
+    if quote and re.search(r'["\u201c\u201d|\n]|^[#>*-]', quote + by):
+        faults.add(path, 1, "the quotation has no quotation marks and no signs of Markdown: the books add the marks")
+
+
 def check_tale(tale, level, first, faults):
     shapes, form, seen = {}, tale.form, set()
     for lang in LANGS:
@@ -387,6 +398,9 @@ def check_tale(tale, level, first, faults):
         if meta.get("form", 1) != form:
             faults.add(path, 1, "the two languages do not have the same form")
         if form == 2:
+            check_quote(path, meta, faults)
+            if bool(meta.get("quote")) != bool(tale.text("en")[0].get("quote")):
+                faults.add(path, 1, "only one of the two languages has a quotation")
             check_form2(tale, lang, body, faults)
         elif level != "elementary":
             need |= {"sofar": 1, "answers": 1}
@@ -567,9 +581,11 @@ def answer_list(m):
 
 def dress(tale, lang):
     """The text of a tale, with a block around each fixed part, each source and each answer, so that the style files can show them."""
-    body = tale.text(lang)[1]
+    meta, body = tale.text(lang)
     if tale.form == 1:
         return body
+    if quote := meta.get("quote"):
+        body = f"::: {{.motto}}\n{quote}\n\n{meta.get('by', '')}\n:::\n\n{body.lstrip()}"
     kind = "workshop" if tale.workshop else "tale"
     names = dict(zip(PARTS[kind][lang], PART_CLASSES[kind], strict=True))
     out, opened = [], False
@@ -710,7 +726,10 @@ def build_epub(volume, lang, version):
     text = assemble(volume, lang, lambda t, name: (t.path / "figs" / name).relative_to(ROOT))
     style = BUILD / "epub" / f"{volume.code}.css"
     style.parent.mkdir(parents=True, exist_ok=True)
-    style.write_text((ROOT / "web/epub.css").read_text(encoding="utf-8").replace("#1d4ed8", volume.meta["colour"]), encoding="utf-8")
+    # the volume has a colour, and a reading system for books often knows no color-mix(), so the pale colour is computed here
+    colour = volume.meta["colour"]
+    pale = "#" + "".join(f"{round(255 - (255 - int(colour[i : i + 2], 16)) * 0.06):02x}" for i in (1, 3, 5))
+    style.write_text((ROOT / "web/epub.css").read_text(encoding="utf-8").replace("#1d4ed8", colour).replace("TINT", pale), encoding="utf-8")
     tool("pandoc", "--from", "markdown", "--to", "epub3", "--math-method=mathml", "--css", style, "--toc", "--toc-depth=2",
          "--split-level=2", "--epub-cover-image", cover(volume, lang, "png"), *metadata(volume, lang, version),
          "--metadata", f"identifier=https://github.com/tamnd/math3-tales/{volume.code}/{lang}", "--output", target, stdin=whole_numbers(text))

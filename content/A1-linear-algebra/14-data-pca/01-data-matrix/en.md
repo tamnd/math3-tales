@@ -1,6 +1,8 @@
 ---
 title: The Notebook of a Thousand Flowers
 form: 2
+quote: "The average flower was charming, and it was a great pity that she did not exist."
+by: "Alice, on the first page of the notebook"
 ---
 
 To reach Margaret's garden you had to cross a wooden bridge, which was so narrow that two polite people could never get past each other, since each of them would stop to let the other go first. On the far side, small paths wandered among the flower beds as if they had forgotten where they meant to go. In spring the whole garden was full of irises, and if you stood still for long enough you could hear them open, with a sound like the turning of a page.

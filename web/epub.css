@@ -12,13 +12,26 @@ ol>li{margin:.4em 0}
 ol>li::marker{color:#1d4ed8;font-weight:bold}
 .part{margin-top:2em}
 .part h3{color:#1d4ed8}
-.part.secret{margin-top:2.4em;border-top:1px solid #1d4ed8;padding-top:.6em}
+.part.secret{margin-top:2.4em;border:1px solid #1d4ed8;border-radius:.5em}
+.part.secret h3{margin:0;padding:.45em .8em;background:#1d4ed8;color:#fff;border-radius:.3em .3em 0 0;page-break-after:avoid;break-after:avoid}
+.part.secret blockquote{margin:0 0 .8em;padding:.5em .9em;background:TINT;color:#222;border:0;border-bottom:1px solid #1d4ed8;border-radius:0}
+.part.secret>p,.part.secret>ul,.part.secret>ol{margin-left:.9em;margin-right:.9em}
+.part.secret blockquote:last-child{margin:0;border-bottom:0;border-radius:0 0 .4em .4em}
+.part.history{margin-top:2.4em;padding:0 .9em .4em;background:#fbf7ec;color:#222;border:1px solid #dcc9a3;border-radius:.5em}
+.part.history h3{margin:0 -.9em .9em;padding:.45em .8em;background:#7a4e24;color:#fff;border-radius:.4em .4em 0 0;page-break-after:avoid;break-after:avoid}
+.part.history p>strong:first-child{color:#7a4e24}
+.part.history .source{color:#5c5648}
 .part.notebook td:first-child{font-weight:bold}
 .source{margin:.2em 0 1.5em;font-size:.82em}
 .source p{margin:0}
-.riddle,.verse{margin:1.2em 1.4em;font-style:italic}
-.verse p{font-style:normal}
-.verse p strong{color:#1d4ed8}
+.riddle{margin:1.2em 1.4em;font-style:italic}
+.verse{margin:1.8em 1em;padding:1em .8em;background:#fbf7ec;color:#222;border:3px double #1d4ed8;border-radius:.9em;text-align:center;page-break-inside:avoid;break-inside:avoid}
+.verse p{margin:0 0 .9em;padding-bottom:.6em}
+.verse p strong{color:#1d4ed8;font-size:1.08em}
+.verse .line-block{display:inline-block;max-width:100%;text-align:left;font-style:italic}
+.motto{margin:0 0 2em 18%;font-style:italic}
+.motto p{margin:0}
+.motto p+p{margin-top:.3em;font-size:.82em;font-style:normal;color:#1d4ed8}
 .sofar{margin:0 0 1.4em;padding-left:.8em;border-left:2px solid #999;font-size:.9em}
 .play{margin:1.2em 0;padding:.8em;border:2px solid #333;border-radius:.6em}
 .card{margin:1.2em 0;padding:.6em .9em;border:1px solid #999;border-top:4px solid #c2410c}

@@ -1,6 +1,8 @@
 ---
 title: Con thuyền đi về đâu?
 form: 2
+quote: "Tớ đi đúng hướng đấy chứ. Con sông mới là kẻ đi sai."
+by: "Oliver, ướt đến đầu gối"
 ---
 
 Về đến Làng Mái Đỏ thì Sông Dài đã đi xa lắm rồi, nên sông thấy chẳng việc gì phải vội ở quãng cuối cùng. Nước lững lờ qua ngọn hải đăng trắng, qua bến thuyền cũ bằng gỗ, rồi hòa vào biển.

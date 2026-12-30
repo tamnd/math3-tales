@@ -1,5 +1,5 @@
 -- The blocks of a tale (::: riddle, ::: card and so on) become LaTeX environments of tales.sty.
-local known = { riddle = 1, sofar = 1, verse = 1, play = 1, answers = 1, links = 1, card = 1, part = 1, source = 1 }
+local known = { riddle = 1, sofar = 1, verse = 1, play = 1, answers = 1, links = 1, card = 1, part = 1, source = 1, motto = 1 }
 
 local function tex(text) return pandoc.RawBlock('latex', text) end
 
@@ -11,39 +11,88 @@ local function kind(block)
   end
 end
 
--- A paragraph that is only one bold text is the title of a verse.
+-- A paragraph that is only one bold text is the title of a verse. It stands on the card above the lines.
 local function verse(content)
-  local first = content[1]
+  local out, first = pandoc.List({ pandoc.RawInline('latex', '\\begin{taleverse}{') }), content[1]
   if first and first.t == 'Para' and #first.content == 1 and first.content[1].t == 'Strong' then
-    local title = pandoc.List({ pandoc.RawInline('latex', '\\taleversetitle{') })
-    title:extend(first.content[1].content)
-    title:insert(pandoc.RawInline('latex', '}'))
-    content[1] = pandoc.Plain(title)
+    out:extend(first.content[1].content)
+    content = pandoc.List({ table.unpack(content, 2) })
   end
-  return content
+  out:insert(pandoc.RawInline('latex', '}'))
+  return pandoc.List({ pandoc.Plain(out) }) .. content
 end
 
--- The fixed parts at the end of a tale: the secret stands on a tint, and the history notes have space between them.
+-- A longtable cannot stand in a box. In a box the table becomes a tabular, which is never cut by the end of a page.
+local function short(text)
+  local from, to = text:find('\\begin{longtable}', 1, true), select(2, text:find('\\end{longtable}', 1, true))
+  if not from then return text end
+  local head, rows = text:sub(from, to):match('^\\begin{longtable}%[%]({.-})\n(.*)\\end{longtable}$')
+  rows = rows:gsub('\\endhead\n', ''):gsub('\\endfirsthead\n.-\\endlastfoot\n', ''):gsub('\\talebottom\n\\endlastfoot\n', '')
+  rows = (rows .. '\\talebottom\n'):gsub('\\tale(%a+)\n', { mid = '\\talemidbox\n', hair = '\\talehairbox\n', bottom = '\\talebottombox\n' })
+  return '\\begin{center}\\small\\begin{tabular}' .. head .. '\n' .. rows .. '\\end{tabular}\\end{center}'
+end
+
+local function boxed(blocks)
+  return blocks:map(function(block)
+    if block.t == 'RawBlock' then return tex(short(block.text)) end
+    return block
+  end)
+end
+
+-- The first words of a history note are bold. They get the colour of the box.
+local function lead(block)
+  if block.t == 'Para' and block.content[1] and block.content[1].t == 'Strong' then
+    local words = pandoc.List({ pandoc.RawInline('latex', '\\talelead{') })
+    words:extend(block.content[1].content)
+    words:insert(pandoc.RawInline('latex', '}'))
+    block.content:remove(1)
+    words:extend(block.content)
+    block.content = words
+  end
+  return block
+end
+
+-- The heading of a box stands in its band, so it is an argument of the box.
+local function open(name, head)
+  local out = pandoc.List({ pandoc.RawInline('latex', '\\begin{' .. name .. '}{') })
+  out:extend(head.content)
+  out:insert(pandoc.RawInline('latex', '}'))
+  return pandoc.Plain(out)
+end
+
+-- The fixed parts at the end of a tale: the secret and the history notes are boxes.
 local function part(div)
-  local out = pandoc.List({})
+  local out, first = pandoc.List({}), div.content[1]
+  local rest = boxed(pandoc.List({ table.unpack(div.content, 2) }))
   if div.classes:includes('secret') then
-    out:insert(tex('\\taleend'))
-    for _, block in ipairs(div.content) do
-      if block.t == 'BlockQuote' then
-        out:insert(tex('\\begin{talesecret}'))
-        out:extend(block.content)
-        out:insert(tex('\\end{talesecret}'))
+    out:insert(open('talesecret', first))
+    for i, block in ipairs(rest) do
+      if i == 1 and block.t == 'BlockQuote' then
+        out:extend(boxed(block.content))
+        if #rest > 1 then out:insert(tex('\\tcblower')) end
       else
         out:insert(block)
       end
     end
+    out:insert(tex('\\end{talesecret}'))
   elseif div.classes:includes('history') then
-    out:insert(div.content[1])
-    out:insert(tex('\\begin{talehistory}'))
-    for i = 2, #div.content do out:insert(div.content[i]) end
+    out:insert(open('talehistory', first))
+    out:extend(rest:map(lead))
     out:insert(tex('\\end{talehistory}'))
   else
     out:extend(div.content)
+  end
+  return out
+end
+
+-- The quotation under the title: the first paragraph is what somebody says, and the last one is the name.
+local function motto(content)
+  local out = pandoc.List({ content[1] })
+  if content[2] then
+    local by = pandoc.List({ pandoc.RawInline('latex', '\\talemottoby{') })
+    by:extend(content[2].content)
+    by:insert(pandoc.RawInline('latex', '}'))
+    out:insert(pandoc.Plain(by))
   end
   return out
 end
@@ -88,8 +137,8 @@ function Blocks(blocks)
       if class == 'card' and kind(blocks[i - 1]) ~= 'card' then
         out:insert(pandoc.RawBlock('latex', '\\par\\nopagebreak'))
       end
-      out:insert(pandoc.RawBlock('latex', '\\begin{tale' .. class .. '}'))
-      out:extend(class == 'part' and part(block) or class == 'verse' and verse(block.content) or block.content)
+      if class ~= 'verse' then out:insert(tex('\\begin{tale' .. class .. '}')) end
+      out:extend(class == 'part' and part(block) or class == 'verse' and verse(block.content) or class == 'motto' and motto(block.content) or block.content)
       out:insert(pandoc.RawBlock('latex', '\\end{tale' .. class .. '}'))
     else
       -- a page can end between a heading and a table, so the heading asks for room for itself and the first rows

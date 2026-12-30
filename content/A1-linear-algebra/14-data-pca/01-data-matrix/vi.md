@@ -1,6 +1,8 @@
 ---
 title: Cuốn sổ của một nghìn bông hoa
 form: 2
+quote: "Bông hoa trung bình duyên dáng lắm, chỉ tiếc là nàng không có thật."
+by: "Alice, trang đầu cuốn sổ"
 ---
 
 Muốn sang vườn của bà Margaret, phải đi qua một cây cầu gỗ hẹp đến nỗi hai người lịch sự gặp nhau trên cầu thì không ai qua được, vì người nào cũng đứng lại nhường người kia. Bên kia cầu, những lối đi nhỏ cứ quanh co giữa các luống hoa, như thể chúng đã quên mất mình định đi đâu. Mùa xuân, hoa diên vĩ nở kín cả vườn. Ai chịu đứng yên thật lâu sẽ nghe thấy tiếng chúng mở cánh, khẽ như tiếng lật một trang sách.

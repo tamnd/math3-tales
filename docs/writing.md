@@ -50,6 +50,23 @@ A question in "Think about it" asks why, or changes one thing in the story and a
 
 For a theorem, the tale gives the true reason and not only a check with numbers. If the full proof is too long, the tale says which step it leaves out.
 
+## The quotation under the title
+
+Each tale and each workshop starts with one or two short sentences of somebody in it, printed under the title. They are in the front matter of both files:
+
+```yaml
+title: The Notebook of a Thousand Flowers
+form: 2
+quote: "The average flower was charming, and it was a great pity that she did not exist."
+by: "Alice, on the first page of the notebook"
+```
+
+- It is funny or strange, and it touches the idea of the tale without giving away the end. The joke is on the idea, and never on somebody who does not understand it.
+- The speaker is a person, an animal or a thing of the tales. Do not put words into the mouth of a real person. If you want a true quotation, it needs a source that you have opened, and then it belongs in the history notes.
+- It is not a sentence of the text. The line `by` says who speaks, and it can carry a second small joke: "Oliver, wet to the knees".
+- The quotation has at most 170 letters and `by` has at most 70. Do not write quotation marks, because the books add them.
+- The Vietnamese one is written new when a joke does not work in translation.
+
 ## Show and describe
 
 - **Little speech.** A tale has at most six short pieces of speech. Keep them for the question that starts the story and for a sentence that the reader must remember. The narrator tells the rest.
@@ -110,6 +127,8 @@ A tale is Markdown for pandoc. One paragraph is one line. The title has no numbe
 ---
 title: The Notebook of a Thousand Flowers
 form: 2
+quote: "What somebody in the tale says, funny or strange."
+by: "Who says it"
 ---
 
 The story starts here.
