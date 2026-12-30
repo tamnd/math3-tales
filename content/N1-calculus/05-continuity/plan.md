@@ -16,7 +16,7 @@ N1, Chapter 5, sections 5.1 to 5.6 and the workshop. This page is for writers. T
 | 5.2 | A walker is a sequence of times that comes to noon and never steps on it | One walker is enough | The first inspector has sent a hundred walkers with one rule |
 | 5.2 | If the bet can always be won, each walker reports the limit | A walker with strange steps can get lost | Three walkers on the sheet of Monday |
 | 5.2 | If each walker reports the limit, the bet can always be won. If not, the lost bets build a walker | Walkers can only test, they can never prove | A spoiler with one step for each window |
-| 5.2 | Two walkers who disagree show that there is no limit | One of them must have walked badly | The cat walks over the sheet with wet paws |
+| 5.2 | Two walkers whose reports go to different numbers show that there is no limit | One of them must have walked badly | The cat walks over the sheet with wet paws |
 | 5.2 | A computer that goes to the point with powers of ten is one walker | Many digits are a proof | 0.1, 0.01, 0.001 all give 240 |
 | 5.3 | The limit of a sum: share the closeness and take the smaller window | If each pen is within 1, the sum is within 1 | Two arms of the river and a third pen |
 | 5.3 | The other direction fails: the sum can rest when the parts do not | A calm sum has calm parts | The lock between the arms opens |
@@ -24,7 +24,7 @@ N1, Chapter 5, sections 5.1 to 5.6 and the workshop. This page is for writers. T
 | 5.3 | $0/0$ is a question, and each answer is possible | It is 1, or 0, or forbidden | Three fractions |
 | 5.3 | Squeeze: between two curves that meet there is only one place to go | A trembling pen has no limit | The narrow channel |
 | 5.3 | Another form of the same formula can save a computer | A smaller step gives a better answer | The machine says 0 |
-| 5.4 | Continuous at a place: the limit is there, the value is there, and they are the same number | A curve without a hole is continuous | The duck and the pond |
+| 5.4 | Continuous at a place that has near neighbours: the limit is there, the value is there, and they are the same number | A curve without a hole is continuous | The duck and the pond |
 | 5.4 | The hand window depends on the place | One careful hand serves all places | 16 notches, 100 notches and a closed gate |
 | 5.4 | A chain of continuous things is continuous: the window of the second is the closeness of the first | Small errors add up along the chain | Wheel, pond, mill |
 | 5.4 | What is above a line stays above it for a while | A margin needs a measured size first | The duck has one centimetre |
@@ -57,11 +57,13 @@ N1, Chapter 5, sections 5.1 to 5.6 and the workshop. This page is for writers. T
 | Heights | Centimetres of water. The doorstep is at 300 |
 | Monday (5.1, 5.2) | $240+4t+t^2$, limit 240, window $\varepsilon/5$ for $\varepsilon\le5$ |
 | The blot | 318 |
-| Friday (5.1, 5.2) | 230 before noon, 238 after noon |
+| $\sqrt2$ is not a fraction (5.2, 5.6, workshop) | Shown in Chapter 1, "The Landing without a Mark". Each of the three tales says so once |
+| The tired waves (5.3, 5.6) | Crests and valleys are at least $20/3,20/5,20/7,\ldots$ cm from the middle, not exactly |
+| Friday (5.1, 5.2, 5.4, 5.5) | 230 before noon, 238 after noon. In 5.4 and 5.5 noon itself counts as 238 |
 | The flood (5.1) | $200+90/(t+1)$, $t$ in days |
 | The stone (5.1) | $5t^2$ metres, mean speed $5(t+1)$, limit 10 at $t=1$ |
 | The sheet of the quarrel (5.2, 5.5) | $240+10\sin(\pi/t)$: 240 at $1/n$, 250 at $2/5,2/9$, 230 at $2/3,2/7,2/11$ |
-| Two arms (5.3) | $140+5t$ and $96+2t$, sum $236+7t$. With the lock: 5 up and 5 down |
+| Two arms (5.3) | $140+5t$ and $96+2t$, sum $236+7t$. With the lock: 5 up and 5 down. At the end ink has crept under the wire from both sides and met at 140 |
 | The wheel (5.4) | $x$ notches give $10\sqrt x$ cm: 16 gives 40, 100 gives 100. The mill turns $y^2/80$ times a minute |
 | Boats (5.5) | 2 coins for each hour that has begun |
 | The basin (5.3, 5.5) | 12 cubic metres, $12/g$ minutes for a stream $g$ |
