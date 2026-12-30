@@ -1,4 +1,4 @@
-"""The nine pictures of T1 5.3: the clean window, three scales, the chain of 28, the bags of 120, six ones, the row of exponents, the full pan, two chairs, the road."""
+"""The eight pictures of T1 5.3: the clean window, three scales, the chain of 28, the bags of 120, six ones, the row of exponents, the full pan, the road."""
 import kit
 from sheet import BLUE, GREY, INK, ORANGE, PALE, Sheet, both
 from sums import EXTRA, ONES, divisors, prime, rest
@@ -12,20 +12,18 @@ TEXT = {
         ones='63 = 32 + 16 + 8 + 4 + 2 + 1', twos='in twos: 3 · (16 + 4 + 1) = 3 · 21', threes='in threes: 7 · (8 + 1) = 7 · 9',
         k='k', kprime='k is a prime', knot='k is not a prime', good='prime', parts='= 23 · 89',
         all='all bags of m together: 8c', big='7c, the largest bag', small='c', full='No room for a third bag',
-        seat='smaller divisors add up to',
         road=[('A pair of scales', 'n and its smaller divisors'), ('Four on a list', 'a rule that is not one'), ('The chain doubles', '1, 2, 4, then 7, 14'), ('A prime is needed', '120 is too heavy'), ('No other even ones', 'two bags fill the pan'), ('Odd ones', 'nobody knows')],
         titles=['The window for odd perfect numbers, with the registrar, Alice, Oliver and the cat', 'Three pairs of scales with 10, 28 and 12', 'The divisors of 28 as a chain of bars that doubles', 'The smaller divisors of 120',
-                'A row of six powers of two in groups of two and in groups of three', 'The numbers k from 2 to 13 and the numbers two to the k minus one', 'The bags of m fill the length 8c', 'The numbers 220 and 284 on two chairs', 'The steps of the tale']),
+                'A row of six powers of two in groups of two and in groups of three', 'The numbers k from 2 to 13 and the numbers two to the k minus one', 'The bags of m fill the length 8c', 'The steps of the tale']),
     'vi': dict(
         sign='SỐ HOÀN HẢO LẺ', verdict=['thiếu hụt', 'hoàn hảo', 'phong phú'], smaller='các ước nhỏ hơn',
         first='1 + 2 + 4 = 7', then=['7 + 7 = 14', '14 + 14 = 28'], own='vị khách', chain='các túi của dây chuyền', extra='các túi do 15 = 3 · 5',
         ones='63 = 32 + 16 + 8 + 4 + 2 + 1', twos='nhóm hai: 3 · (16 + 4 + 1) = 3 · 21', threes='nhóm ba: 7 · (8 + 1) = 7 · 9',
         k='k', kprime='k là số nguyên tố', knot='k là hợp số', good='nguyên tố', parts='= 23 · 89',
         all='mọi túi của m gộp lại: 8c', big='7c, túi lớn nhất', small='c', full='Không còn chỗ cho túi thứ ba',
-        seat='các ước nhỏ hơn có tổng',
-        road=[('Chiếc cân hai đĩa', 'n và các ước nhỏ hơn'), ('Bốn số trên tường', 'quy luật hóa ra sai'), ('Dây chuyền nhân đôi', '1, 2, 4, rồi 7, 14'), ('Phải là số nguyên tố', '120 thì quá nặng'), ('Hết số chẵn khác', 'hai túi là đầy đĩa'), ('Số lẻ', 'chưa ai biết')],
+        road=[('Chiếc cân hai đĩa', 'n và các ước nhỏ hơn'), ('Bốn số trên tường', 'quy luật hóa ra sai'), ('Dây chuyền nhân đôi', '1, 2, 4, rồi 7, 14'), ('Phải là số nguyên tố', '120 thì quá nặng'), ('Không sót số chẵn nào', 'hai túi là đầy đĩa'), ('Số lẻ', 'chưa ai biết')],
         titles=['Ô cửa cho số hoàn hảo lẻ, với bà trưởng phòng, Alice, Oliver và con mèo', 'Ba chiếc cân với 10, 28 và 12', 'Các ước của 28 là một dây chuyền nhân đôi', 'Các ước nhỏ hơn của 120',
-                'Một hàng sáu lũy thừa của 2 chia nhóm hai và nhóm ba', 'Các số k từ 2 đến 13 và các số 2 mũ k trừ 1', 'Các túi của m lấp đầy độ dài 8c', 'Hai số 220 và 284 trên hai chiếc ghế', 'Các chặng của câu chuyện']),
+                'Một hàng sáu lũy thừa của 2 chia nhóm hai và nhóm ba', 'Các số k từ 2 đến 13 và các số 2 mũ k trừ 1', 'Các túi của m lấp đầy độ dài 8c', 'Các chặng của câu chuyện']),
 }
 
 
@@ -92,8 +90,8 @@ def heavy(t, num):
     for v in (1, 2, 4, 8, 15, 30, 60, *EXTRA):
         extra = v in EXTRA
         s.rect(x, 124, u * v, 40, ORANGE if extra else PALE, INK, 1.1, opacity=.55 if extra else 1)
-        if v > 9:
-            s.text(x + u * v / 2, 150, v, bold=extra)
+        if v > 4:
+            s.text(x + u * v / 2, 150, v, size=14 if v < 10 else 16, bold=extra)
         x += u * v
     s.line(x0 + u * 120, 30, x0 + u * 120, 176, INK, 1.6, '6 5')
     s.text(x0 + u * 60, 196, f"{t['chain']}: 120", size=15, bold=True)
@@ -118,6 +116,11 @@ def ones(t, num):
     return s
 
 
+def mark(s, x, y, ok):
+    """A tick or a cross, drawn as lines, because not every font has these signs."""
+    s.path(f'M{x - 6} {y}l4 6l8 -12' if ok else f'M{x - 5} {y - 5}l10 10M{x + 5} {y - 5}l-10 10', stroke=INK, width=2.2)
+
+
 def exponents(t, num):
     s = Sheet(700, 196)
     s.text(8, 32, t['k'], at='start', bold=True, size=18)
@@ -128,12 +131,14 @@ def exponents(t, num):
         ok = prime(2 ** k - 1)
         s.rect(x, 48, 49, 58, GREEN if ok else ORANGE if prime(k) else '#bdbdbd', INK if prime(k) else None, 1.5, r=5, opacity=.4)
         s.text(x + 24, 74, 2 ** k - 1, bold=True)
-        s.text(x + 24, 96, '✓' if ok else '✗', size=16)
+        mark(s, x + 24, 91, ok)
     s.text(66 + 52.5 * 9 + 25, 126, t['parts'], ORANGE, size=15, bold=True)
     s.rect(60, 156, 22, 18, GREEN, INK, 1.2, opacity=.4)
-    s.text(90, 171, t['kprime'] + ' ✓', at='start', size=15)
+    s.text(90, 171, t['kprime'], at='start', size=15)
+    mark(s, 220, 166, True)
     s.rect(280, 156, 22, 18, ORANGE, INK, 1.2, opacity=.4)
-    s.text(310, 171, t['kprime'] + ' ✗', at='start', size=15)
+    s.text(310, 171, t['kprime'], at='start', size=15)
+    mark(s, 440, 166, False)
     s.rect(500, 156, 22, 18, '#bdbdbd', opacity=.6)
     s.text(530, 171, t['knot'], at='start', size=15)
     return s
@@ -152,24 +157,6 @@ def full(t, num):
     return s
 
 
-def chairs(t, num):
-    s = Sheet(700, 250)
-    for x, n, c in ((130, 220, BLUE), (570, 284, ORANGE)):
-        s.rect(x - 50, 150, 100, 12, '#a9764a', '#7a4a2b', 1.5)
-        for dx in (-36, 30):
-            s.rect(x + dx, 162, 7, 44, '#a9764a')
-        back = x - 50 if n == 220 else x + 42
-        s.rect(back, 78, 8, 74, '#a9764a', '#7a4a2b', 1.2)
-        s.text(x + (6 if n == 220 else -6), 142, n, c, size=42, bold=True)
-    s.path('M190 96C290 34 410 34 506 92', stroke=BLUE, width=2.5)
-    s.arrow(490, 81, 508, 94, BLUE)
-    s.path('M508 176C410 226 290 226 194 180', stroke=ORANGE, width=2.5)
-    s.arrow(212, 190, 192, 178, ORANGE)
-    s.text(350, 82, t['seat'] + ' 284', size=15)
-    s.text(350, 196, t['seat'] + ' 220', size=15)
-    return s
-
-
 def road(t, num):
     s = Sheet(700, 215)
     s.road(t['road'])
@@ -177,7 +164,7 @@ def road(t, num):
 
 
 def draw(lang, t, num):
-    for n, (picture, title) in enumerate(zip((window, scales, chain, heavy, ones, exponents, full, chairs, road), t['titles'], strict=True), 1):
+    for n, (picture, title) in enumerate(zip((window, scales, chain, heavy, ones, exponents, full, road), t['titles'], strict=True), 1):
         picture(t, num).save(f'{n:02d}', lang, title)
 
 

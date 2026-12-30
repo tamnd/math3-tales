@@ -1,4 +1,4 @@
-"""The numbers of T1 5.3: the first perfect numbers, the chain that doubles, the rows of ones, 120, 945 and the pair 220 and 284."""
+"""The numbers of T1 5.3: the first perfect numbers, the chain that doubles, the rows of ones, 120 and 945."""
 
 LIMIT = 10000
 
@@ -36,9 +36,8 @@ if __name__ == '__main__':
     assert all(rest(4 * m) != 4 * m for m in range(1, 2001, 2) if m != 7)  # with two blocks 2 there is only 28
     assert 945 == 27 * 5 * 7 and rest(945) == 975 and [n for n in range(1, 946, 2) if rest(n) > n] == [945]
     assert min(n for n in range(1, 100) if rest(n) > n) == 12 and sum(rest(n) > n for n in range(1, 201)) == 46
-    assert rest(220) == 284 and rest(284) == 220 and divisors(284) == [1, 2, 4, 71, 142, 284] and sum(divisors(220)) == 504 == 220 + 284
-    assert all(220 <= n for n in range(1, 2000) if rest(rest(n) or 1) == n and rest(n) != n and rest(n))
     assert 3 + 2 + 1 == 6 and 7 * 73 == 511 == 2 ** 9 - 1
+    assert all(rest(8 * m) != 8 * m for m in range(1, 2001, 2))  # with three blocks 2 there is none
     # the general claims up to LIMIT
     for n in range(2, LIMIT, 2):
         k = next(k for k in range(1, 20) if n % 2 ** k) - 1

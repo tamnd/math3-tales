@@ -21,7 +21,7 @@ TEXT = {
         by4='số dư khi chia cho 4', by3=['số dư khi', 'chia cho 3'], whole='đáp số của 360',
         single='hàng ban đầu', double='nhân đôi', left='Phần còn lại: 16 bớt đi 1', rows='tổng hàng', total='Cả hình chữ nhật: 15 · 13 = 195', area='Cả hình chữ nhật: 8 · 9 = 72', values='Mỗi viên gạch có diện tích φ(d).',
         side='với d =', sideval='dài φ(d)',
-        road=[('Hai va li nhẹ', 'cắt một số làm đôi'), ('Không chung thừa số', 'mỗi túi đúng một lần'), ('Nhân lại', 'f(mn) = f(m) f(n)'), ('Lũy thừa của số nguyên tố', '360 = 8 · 9 · 5'), ('Hàng và cột', 'tổng cũng nhân được'), ('Có quầy chỉ cộng', 'ω, Ω')],
+        road=[('Hai va li nhẹ', 'cắt một số làm đôi'), ('Không chung thừa số', 'mỗi túi đúng một lần'), ('Nhân lại', 'f(mn) = f(m) f(n)'), ('Mỗi phần một loại', '360 = 8 · 9 · 5'), ('Hàng và cột', 'tổng cũng nhân được'), ('Có quầy chỉ cộng', 'ω, Ω')],
         titles=['Hàng số đợi từ phòng hồ sơ đến ao vịt, và Oliver với chiếc kéo', 'Các túi của 12 từ hai phần 4 và 3, và từ hai phần 2 và 6', 'Các đèn từ 1 đến 12 trong bảng số dư', 'Va li của 360 cắt thành 8, 9 và 5',
                 'Hàng 1, 2, 4, 8 và chính hàng ấy nhân đôi', 'Hình chữ nhật cạnh 15 và 13 ghép từ các ước của 72', 'Hình chữ nhật cạnh 8 và 9 ghép từ các giá trị của phi', 'Các chặng của câu chuyện']),
 }
