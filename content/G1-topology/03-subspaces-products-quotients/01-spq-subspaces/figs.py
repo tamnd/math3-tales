@@ -22,14 +22,14 @@ TEXT = {
                 'Six steps: cut, open in what, open piece, beads, embedding, and the question of the next tale']),
     'vi': dict(
         country='cả nước X', garden='khu vườn A', u='U', left='U ∩ A', out='mép này không thuộc về tập', into='mép này thuộc về tập',
-        fence='hàng rào', none='không nhà nào', line='trên đường thẳng số', string='trên sợi dây', gone='không xanh', end='hết dây', half='½', minus='−½',
+        fence='hàng rào', none='không nhà nào', line='trên trục số', string='trên sợi dây', gone='không xanh', end='hết dây', half='½', minus='−½',
         open='MỞ', closed='KHÔNG MỞ', new='MỞ TRONG', old='hai con dấu cũ', now='con dấu mới', name='sợi dây [0; 1]', bead='hạt cườm', alone='ở riêng', crowd='lúc nào cũng có đám đông',
         cuts='sợi dây [0; 1)', brass='chiếc vòng', q='¼', far='0,95', near='hàng xóm', road=[
             ('Cắt', 'giữ lại U ∩ A'), ('Mở trong gì?', 'gọi tên thế giới'), ('Mảnh mở', 'hai danh sách trùng nhau'),
             ('Hạt cườm', 'ở riêng hay giữa đám đông'), ('Phép nhúng', 'bản sao đúng'), ('Tiếp theo', 'hai thế giới, một tấm vải')],
         titles=['Tấm bản đồ có khu vườn và một vùng màu xanh, bên cạnh là khu vườn sau khi cắt với góc xanh còn lại',
                 'Bốn ngôi nhà với sáu tập mở, và phần còn lại của các tập ấy trong hàng rào quanh nhà 2, 3 và 4',
-                'Phần màu xanh từ 0 đến một phần hai trên đường thẳng số và trên sợi dây bắt đầu ở 0',
+                'Phần màu xanh từ 0 đến một phần hai trên trục số và trên sợi dây bắt đầu ở 0',
                 'Hai con dấu cũ có chữ MỞ và KHÔNG MỞ, và con dấu mới dài hơn có chữ MỞ TRONG cùng một chỗ trống',
                 'Sợi dây với một hạt cườm riêng ở 2, và các hạt ở 1, 1/2, 1/3, cứ thế tiếp tục, với một hạt ở 0',
                 'Sợi dây mất điểm cuối, và sợi dây ấy đặt quanh chiếc vòng, nơi điểm cuối đến sát điểm đầu',
@@ -103,25 +103,26 @@ def draw(lang, t, num):
 
     # 2 the hamlet, six open sets and what is left
     s = Sheet(700, 326)
-    where = {1: (30, 42), 2: (30, 100), 3: (100, 42), 4: (100, 100)}
+    where = {1: (26, 42), 2: (26, 92), 3: (76, 42), 4: (76, 92)}
 
     def rings(x0, y0, members, inside):
         for n, (x, y) in where.items():
             if inside and n not in FENCE:
                 continue
             on = n in members
-            s.rect(x0 + x - 19, y0 + y - 19, 38, 34, BLUE if on else '#fff', BLUE if on else GREY, 1.5, 6, .28 if on else 1)
+            s.rect(x0 + x - 18, y0 + y - 18, 36, 34, BLUE if on else '#fff', BLUE if on else GREY, 1.5, 6, .28 if on else 1)
             s.text(x0 + x, y0 + y + 4, n, bold=on)
         if inside:
-            s.poly([(x0 + x, y0 + y) for x, y in ((74, 16), (128, 16), (128, 126), (4, 126), (4, 74), (74, 74))], stroke=WOOD, width=3)
+            s.poly([(x0 + x, y0 + y) for x, y in ((51, 16), (101, 16), (101, 117), (1, 117), (1, 67), (51, 67))], stroke=WOOD, width=3)
 
-    for k, u in enumerate(HAMLET[1:]):
-        x0 = 14 + k * 138
-        rings(x0, 14, u, False)
-        s.arrow(x0 + 65, 146, x0 + 65, 172, INK, 2, head=9)
+    for k, u in enumerate(HAMLET):
+        x0 = 13 + k * 115
+        s.rect(x0 - 6, 14, 113, 118, '#f6f1e4', None, 0, 8)
+        rings(x0, 6, u, False)
+        s.arrow(x0 + 51, 140, x0 + 51, 168, INK, 2, head=9)
         rings(x0, 164, u & FENCE, True)
         left = ', '.join(map(str, sorted(u & FENCE))) or t['none']
-        s.text(x0 + 65, 310, left, bold=True, size=15)
+        s.text(x0 + 51, 310, left, bold=True, size=15 if lang == 'en' else 14)
     s.save('02', lang, t['titles'][1])
 
     # 3 the same set on the line and on the string
@@ -178,7 +179,7 @@ def draw(lang, t, num):
     s = Sheet(700, 316)
 
     def at5(x):
-        return 90 + 250 * x
+        return 90 + 230 * x
     s.line(at5(0), 80, at5(1), 80, INK, 4)
     for x in (0, 1):
         s.dot(at5(x), 80, INK, 6)
@@ -197,7 +198,7 @@ def draw(lang, t, num):
     s.rect(at6(1 / 3) - 32, 206, 64, 40, BLUE, None, opacity=.2)
     s.path(f'M{at6(1/3)-32} 206h64v40h-64z', stroke=BLUE, width=2, extra='stroke-dasharray="7 5"')
     for n in range(1, 61):
-        s.dot(at6(1 / n), 226, ORANGE, 7 if n < 5 else 5 if n < 9 else 3.2)
+        s.dot(at6(1 / n), 226, ORANGE, max(.7, min(7, .36 * 520 / (n * n + n))))
     for x, words in ((0, '0'), (1 / 3, '⅓'), (.5, '½'), (1, '1'), (.25, '¼')):
         s.text(at6(x), 274, words)
     s.text(at6(1 / 3), 192, t['alone'], bold=True)

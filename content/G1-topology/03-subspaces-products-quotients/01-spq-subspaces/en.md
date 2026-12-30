@@ -19,9 +19,9 @@ Before he cut, Möbius had coloured one neighbourhood blue. It covered a corner 
 
 That is the whole rule. Call the country $X$ and the garden $A$. Take each open set $U$ of the country, and keep only the part of it that lies in the garden. This part is written $U\cap A$, the points that are in $U$ and also in $A$. All the parts together are the open sets of the garden. The garden with this list is called a **subspace** of $X$, and the list is its **subspace topology**.
 
-Look at a gardener who stands exactly on the hedge, inside the blue corner. In the country he has a street behind him. In the garden there is nothing behind him, not even a hole. So he has room on all sides, because his world has fewer sides than ours.
+Look at a gardener who stands exactly on the hedge, inside the blue corner. In the country he has a street behind him. In the garden there is nothing behind him, not even a hole. So he has all the room that there is, for the street behind the hedge does not belong to his world.
 
-Is this list always a proper one? A topology has rules: the empty set and the whole space are on the list, any number of open sets together make an open set, and two open sets cross in an open set. We can test it on a hamlet with four houses, 1, 2, 3 and 4, where the list has only six neighbourhoods. A fence goes round the houses 2, 3 and 4.
+Is this list always a proper one? A topology has rules: the empty set and the whole space are on the list, any number of open sets together make an open set, and two open sets cross in an open set. We can test it on a hamlet with four houses, 1, 2, 3 and 4. There nobody has to look for room. The list is simply given, and it has six open sets. A fence goes round the houses 2, 3 and 4.
 
 | Open set of the hamlet | What remains inside the fence |
 |---|---|
@@ -34,13 +34,13 @@ Is this list always a proper one? A topology has rules: the empty set and the wh
 
 ![Figure 2. The hamlet, and what is left inside the fence. House 2 alone was not a neighbourhood of the hamlet. Inside the fence it is one.](figs/02-en.svg)
 
-Four different sets are left, and they obey the rules. It has to be so in every world, because it does not matter to the scissors when they are used. You can join two neighbourhoods and then cut, or cut both and then join the pieces, and you hold the same thing in your hand. It is the same when two neighbourhoods cross. So the garden needs no laws of its own. It inherits them.
+Four different sets are left, and they obey the rules. It has to be so in every world, because it does not matter to the scissors when they are used. You can join two neighbourhoods and then cut, or cut both and then join the pieces, and you hold the same thing in your hand. It is the same when two neighbourhoods cross. So the garden needs no laws of its own.
 
 House 2 has gained something, though. In the hamlet it was never alone, for each neighbourhood of house 2 held house 1 too. Inside the fence, house 1 is gone, and house 2 is a neighbourhood all by itself.
 
 ## The same set, twice at the registry
 
-Professor Abel took a piece of string, wrote 0 at one end and 1 at the other, and set an ant on the 0. Then he coloured the string blue from 0 up to $\frac12$. The point 0 was blue and the point $\frac12$ was not. Is the blue part an open set?
+Professor Abel took a piece of string, wrote 0 at one end and 1 at the other, and set an ant on the 0. The numbers are only names for the places, for nobody measures here. Then he coloured the string blue from 0 up to $\frac12$. The point 0 was blue and the point $\frac12$ was not. Is the blue part an open set?
 
 On the endless number line it is not. The point 0 is in it, and just to the left of 0 are numbers that are not in it, so the point 0 has no room on that side. But the ant does not live on the line. The ant lives on the string, and at 0 the string stops. Everything that is near 0 in the ant's world is blue. If you want it with scissors, here it is:
 
@@ -75,7 +75,7 @@ The clerk looked from one to the other for a long time. Then he went into the ba
 
 ![Figure 4. The two old stamps and the new one. Nobody gets a stamp now before the line is filled in.](figs/04-en.svg)
 
-So "open" is not a colour that a set has. It is a fact about a set and a world together. With the new stamp, the clerk soon had a tidy page:
+So "open" is not a colour that a set has. You must know the set, and also the world that it lies in. With the new stamp, the clerk soon had a tidy page:
 
 | Set | Open in the line? | Open in the string $[0,1]$? |
 |---|---|---|
@@ -90,25 +90,25 @@ Closed sets go through the scissors in the same way. A **closed set** is the par
 
 ## A bead and a crowd
 
-Now the professor laid a single bead at the number 2, and declared that the world was the string and the bead: $[0,1]$ together with $2$. The neighbourhood $(1.5,\ 2.5)$ of the line catches the bead and nothing else. So the bead is an open set, all alone. The string is one too, for $(-0.5,\ 1.5)$ catches all of it and nothing of the bead. In this world the string is open, and what it leaves over, the bead, is open. Each of the two is therefore both open and closed. On the whole line, only the empty set and the line itself can say that, and why this is so is a matter for the next chapter.
+Now the professor laid a single bead at the number 2, and declared that the world was the string and the bead: $[0,1]$ together with $2$. The neighbourhood $(1.5,\ 2.5)$ of the line catches the bead and nothing else. So the bead is an open set, all alone. The string is one too, for $(-0.5,\ 1.5)$ catches all of it and nothing of the bead. In this world the string is open, and what it leaves over, the bead, is open. Each of the two is therefore both open and closed. On the whole line, only the empty set and the line itself are both, and the reason has to wait for the next chapter.
 
 Does a world of separate beads always fall apart like this? Oliver was sure of it. The professor threaded beads at $1,\ \frac12,\ \frac13,\ \frac14$ and so on without end, and one last bead at $0$.
 
 ![Figure 5. Above, a bead that stands alone. Below, each bead except 0 has a neighbourhood for itself, and each neighbourhood of 0 holds a crowd.](figs/05-en.svg)
 
-The bead $\frac13$ has a gap on both sides, so it is a neighbourhood by itself. But take any neighbourhood of $0$, however short. It reaches some small distance to the right, and all the beads from some number on are already there. The bead 0 is one single point with nothing touching it, and it still can never be alone.
+The bead $\frac13$ has a gap on both sides, so it is a neighbourhood by itself. But take any neighbourhood of $0$, however short. It reaches some small distance to the right, and all the beads from some number on are already there. No bead touches the bead 0. But the others come nearer to it than any distance that you can name, and so it can never be alone.
 
 ## A string round a ring
 
-"One more," said Möbius, "because it has cost me a customer." He laid the string in a wavy line on the tablecloth. The string has its own open sets. But the wavy line is also a piece of the tablecloth, and it gets open sets with the scissors. The two lists agree. A map that puts a space one to one and continuously into a larger one, so that these two lists agree, is an **embedding**. The larger world then holds a true copy of the smaller.
+"One more," said Möbius, "because it has cost me a customer." He laid the string in a wavy line on the tablecloth. The string has its own open sets. But the wavy line is also a piece of the tablecloth, and it gets open sets with the scissors. The two lists agree. Remember that a map is **continuous** if the points that land in an open set always form an open set. A map that puts a space one to one and continuously into a larger one, so that these two lists agree, is an **embedding**. The larger world then holds a true copy of the smaller.
 
-Then he cut off the last point of a string, the 1, and laid what was left, $[0,1)$, once round a brass ring. Every place on the ring got exactly one point of the string. No point of the string was torn from its neighbours, so the map is continuous. It looks like a perfect fit.
+Then he cut off the last point of a string, the 1, and laid what was left, $[0,1)$, once round a brass ring. Every place on the ring got exactly one point of the string. No point of the string was torn from its neighbours: whatever lands in an open set of the cloth is open on the string, so the map is continuous. It looks like a perfect fit.
 
-The ant did not think so. On the string, the part $[0,\frac14)$ is a neighbourhood of 0. On the ring, every open set of the tablecloth that catches the point 0 also catches some late points of the string, 0.95 perhaps, or only 0.999 and what follows. They have come round from the other end. No open set leaves only $[0,\frac14)$.
+The ant did not think so. On the string, the part $[0,\frac14)$ is a neighbourhood of 0. On the ring, every open set of the tablecloth that catches the point 0 also catches a whole last piece of the string, all from 0.95 on perhaps, or only from 0.999 on. Those points have come round from the other end. No open set leaves only $[0,\frac14)$.
 
 ![Figure 6. One to one, continuous, and still not an embedding. On the string, 0 and 0.95 are far apart. On the ring they are neighbours.](figs/06-en.svg)
 
-So the ring is not a copy of that string. The points are the same and the neighbourhoods are different, and the neighbourhoods are what a customer notices.
+So the ring is not a copy of that string. The points are all there, but the neighbours are different. And a customer does not count the points of his coat. He notices where it pinches.
 
 ## The road so far
 
@@ -122,12 +122,12 @@ Who makes the list for the garden? Nobody has to. You take the list of the count
 | Cut out a garden from a town:
 | You need not write a new law down.
 | What open sets have left inside
-| Is open there, both long and wide.
+| Is open there on every side.
 |
 | What closed sets leave is closed there too,
 | And joins and crossings all come through.
-| But one thing, child, you must not skip:
-| Say in which world you made the snip.
+| But when you ask, your cap in hand,
+| If it is open, name the land.
 :::
 
 To cut a small world out of a large one takes a pair of scissors. Oliver wanted to know if it also works the other way, and one can make a large world out of two small ones. Möbius pulled a loose thread from his sleeve and then another, and held one across the other. "How does a weaver do it?" he asked. And as nobody thinks well about weaving on a hot day, he proposed that they should think about it over an ice cream.
@@ -146,7 +146,7 @@ To cut a small world out of a large one takes a pair of scissors. Oliver wanted 
 >
 > **Embedding:** a map $f:Z\to X$ that is a homeomorphism from $Z$ onto the subspace $f(Z)$ of $X$.
 
-How to read the signs: $A\subseteq X$ says that each point of $A$ is a point of $X$, and $U\in\mathcal T$ says that $U$ is on the list of open sets. The curly brackets collect all the sets that the line describes. $\overline B$ is the closure of $B$ in $X$. A homeomorphism is a one-to-one map onto, continuous in both directions, so it carries one list of open sets exactly to the other. A map is continuous when the points that land in an open set always form an open set.
+How to read the signs: $A\subseteq X$ says that each point of $A$ is a point of $X$, and $U\in\mathcal T$ says that $U$ is on the list of open sets. The curly brackets collect all the sets that the line describes. $\overline B$ is the closure of $B$ in $X$. A homeomorphism is a one-to-one map onto, continuous in both directions, so it carries one list of open sets exactly to the other. The sign $\iota\circ g$ is read from the right: first $g$, then $\iota$.
 
 The line about maps says that a walk in the garden is without jumps exactly when it is a walk without jumps in the country. The reason is short. The points of $Z$ that $g$ sends into $U\cap A$ are the same points that $g$ sends into $U$, since $g$ never leaves $A$. It follows that $\mathcal T_A$ is the shortest list for which the inclusion is continuous.
 
@@ -173,6 +173,6 @@ The line about maps says that a walk in the garden is without jumps exactly when
 
 ## History notes
 
-**The real Möbius.** Our tailor is invented, and his name is borrowed. August Ferdinand Möbius was born in 1790 and was a professor in Leipzig. By profession he was an astronomer, and in 1848 he became the director of the observatory there. In 1840 he posed a small problem. A king with five sons leaves a will: the kingdom must be divided into five regions, and each region must share a border with all the other four. It cannot be done. No region has a size in this problem. Only the borders count, and so the question belongs to Topolia, like the cut along our hedge.
+**The real Möbius.** Our tailor is invented, and his name is borrowed. August Ferdinand Möbius was born in 1790 and was a professor in Leipzig. By profession he was an astronomer, and in 1848 he became the director of the observatory there. In 1840 he posed a small problem. A king with five sons leaves a will: the kingdom must be divided into five regions, and each region must share a border with all the other four. It cannot be done if each region is to be in one piece. No region has a size in this problem. Only the borders count, and so the question belongs to Topolia, like the cut along our hedge.
 
 *Source: MacTutor History of Mathematics, "August Ferdinand Möbius".*
