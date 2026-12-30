@@ -39,9 +39,9 @@ The door from Chapter 11 is this question: why does the matrix of the best answe
 | 12.5 | Two staircases solve the system | You need the inverse | Down one side, up the other |
 | 12.5 | It costs half as much as LU, and the order of the unknowns decides how many zeros stay | Symmetry only looks nice | Two orders of one table |
 | 12.5 | The same half gives random numbers that agree with each other | A half is good only for equations | A round cloud becomes a slanted one |
-| 12.6 | The Rayleigh quotient measures how far an arrow is stretched along its own line | The longest result wins | A rubber sheet with 24 arrows |
-| 12.6 | It depends on the direction only | A longer arrow gets a larger number | The arrow that brings a longer coat |
-| 12.6 | It is a weighted average of the eigenvalues, so its limits are the largest and the smallest one | You must test each direction | A plank between two numbers |
+| 12.6 | The Rayleigh quotient measures how far an arrow is stretched along its own line | The longest result wins | A sheet of clay with 24 arrows |
+| 12.6 | It depends on the direction only | A longer arrow gets a larger number | The arrow in a tall pointed hat |
+| 12.6 | It is a weighted average of the eigenvalues, so its limits are the largest and the smallest one | You must test each direction | A bar in two colours |
 | 12.6 | The second direction is the best one at a right angle to the first | The second best is beside the best | A place for the second winner |
 | 12.6 | A guess of a direction with a small error gives a number with a much smaller error, and each guess is a bound | A poor guess gives a poor number | Ten degrees beside the top |
 | 12.6 | The Jacobi method turns two axes at a time until the matrix is diagonal | You need the characteristic polynomial | Two turns for a 3 × 3 matrix |
@@ -52,10 +52,11 @@ The door from Chapter 11 is this question: why does the matrix of the best answe
 | --- | --- | --- |
 | 12.1 Arrows That Need No Imaginary Numbers | A potter who has not spoken since a Tuesday | What do the teapots do when nobody holds them? |
 | 12.2 The Concert of the Right Angles | Oliver conducts two teapots with a spoon | Can a table of numbers have a shape? |
-| 12.3 Which Way Does the Egg Like to Lie? | A parcel without its egg | What does a label with a minus sign do to a plate of soup? |
+| 12.3 Which Way Does the Egg Like to Lie? | A parcel without its egg | What does a minus sign do to a plate of soup? |
 | 12.4 The Bowl That Brings the Marble Home | The only critic whom Frederick trusts is a marble | How do you find the root of a matrix? |
 | 12.5 The Mould in Two Halves | A jug whose halves are exactly the same | Which direction does a machine like best? |
-| 12.6 The Search for the Strongest Direction | Twenty-four arrows that all want to win | What are the axes of a machine that is not symmetric? |
+| 12.6 The Search for the Strongest Direction | Twenty-four arrows that all want to win | What can you find out about axes with two keys and a piece of string? |
+| Workshop: Two Keys, Three Eggs and a Marble | Clay does not like to let go of a potter | What are the axes of a machine that is not symmetric? |
 
 ## What the draft had to have
 
@@ -64,3 +65,10 @@ The door from Chapter 11 is this question: why does the matrix of the best answe
 - 12.4: the test with determinants, the test with pivots, and the two plates that show that the signs of the entries prove nothing.
 - 12.5: what happens when the matrix is not positive definite.
 - 12.6: the quotient is a stretch along the line of the arrow, and not the length of the result. The square of the error and the Jacobi method were missing.
+
+## The workshop
+
+- Experiment 1 needs only a kitchen: two keys on one string. The two steady ways to swing are the eigenvectors, and one key alone is their sum.
+- Experiment 2 is the play `egg-post`, the repaired play `hidden-dish` of the old tale 12.3.
+- Experiment 3 is an egg box with a bowl, a hilltop and a saddle, and the play `marble-test`, the repaired play `forty-bowls` of the old tale 12.4.
+- Nine puzzles, one or two for each tale. Puzzle 9 and the last picture prepare Chapter 13.

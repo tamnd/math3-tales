@@ -64,7 +64,7 @@ Take an empty egg box of cardboard, the kind with cones between the cups, and a 
 | Place | What the push does | Eigenvalues | Name |
 |---|---|---|---|
 | Bottom of a cup | It comes back from every side | both positive | bowl |
-| Tip of a cone | It rolls off on every side | both negative | roof |
+| Tip of a cone | It rolls off on every side | both negative | hilltop |
 | Between two cups | Towards the cones it goes up, towards the cups it goes down | one of each | saddle |
 
 ![Figure 3. An egg box from above. There is one saddle between each two neighbouring cups.](figs/04-en.svg)

@@ -64,7 +64,7 @@ Lấy một viên bi và một hộp trứng rỗng bằng giấy bồi, loại 
 | Chỗ đặt | Đẩy thì sao | Hai giá trị riêng | Tên gọi |
 |---|---|---|---|
 | Đáy hốc | Đẩy về phía nào viên bi cũng quay lại | đều dương | bát |
-| Đỉnh chóp | Đẩy về phía nào viên bi cũng lăn mất | đều âm | mái nhà |
+| Đỉnh chóp | Đẩy về phía nào viên bi cũng lăn mất | đều âm | đỉnh đồi |
 | Giữa hai hốc | Về phía chóp thì dốc lên, về phía hốc thì dốc xuống | một dương, một âm | yên ngựa |
 
 ![Hình 3. Hộp trứng nhìn từ trên xuống. Giữa hai hốc cạnh nhau có một chỗ hình yên ngựa.](figs/04-vi.svg)
