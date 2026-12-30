@@ -13,29 +13,29 @@ TEXT = {
         gate='the gate', print='print', metres='metres', nobody='first place not passed?', step='one step a', beyond='beyond s',
         half='half of what is left', equal='equal helpings of 1/10', more='and so on', whole='one pancake',
         time='time t', place='place', walker='t', still=['stands at 1', 'stands at 2', 'stands at 3'], ahead='ahead',
-        says='Oliver: 0.15', below='from n = 7 on', left='⌊x⌋', tar='tar', going='going, from the start', back='coming back, from the gate',
+        says='Oliver: 0.3', below='from n = 4 on', left='⌊x⌋', tar='tar', going='going, from the start', back='coming back, from the gate',
         steps=[('The cat', '25 cm each time'), ('One step more', 'no place is out of reach'), ('Equal steps', 'halving is not enough'),
                ('The bet', '1/n below each number'), ('Whole part', 'the neighbour on the left'), ('The tar', 'a fraction in each gap')],
         titles=['A cat on a rope with prints 25 centimetres apart and the gate between print 565 and print 566',
                 'A place s, the place one step before it, a print between the two and the next print beyond s',
                 'Two rows of arcs from 0. The halved ones stay before 1 and the equal ones pass it',
                 'The line of a walker who is at t at the time t, and three level lines at 1, 2 and 3 that it crosses',
-                'The points 1/n that sink towards 0, with a line at 0.15',
+                'The points 1/n that sink towards 0, with a line at 0.3',
                 'A number line from -4 to 4 with 2.7 and -2.7 and their neighbours on the left',
                 'A patch of tar from 71.10 to 71.40 metres with one print in it going and one print in it coming back',
                 'The steps of the tale in six boxes']),
     'vi': dict(
-        gate='cánh cổng', print='dấu', metres='mét', nobody='chỗ đầu tiên không ai qua?', step='một bước a', beyond='đã quá s',
-        half='nửa chỗ còn lại', equal='những miếng đều 1/10', more='và tiếp nữa', whole='một chiếc bánh',
+        gate='cánh cổng', print='dấu', metres='mét', nobody='điểm đầu tiên không ai qua?', step='một bước a', beyond='đã quá s',
+        half='nửa phần còn lại', equal='những miếng đều 1/10', more='cứ thế mãi', whole='một chiếc bánh',
         time='thời gian t', place='vị trí', walker='t', still=['đứng ở 1', 'đứng ở 2', 'đứng ở 3'], ahead='dẫn trước',
-        says='Oliver: 0,15', below='từ n = 7 trở đi', left='⌊x⌋', tar='hắc ín', going='lúc đi, từ chỗ xuất phát', back='lúc về, từ cánh cổng',
-        steps=[('Chú mèo', 'mỗi bước 25 cm'), ('Thêm một bước', 'chỗ nào cũng tới'), ('Bước đều', 'giảm một nửa thì không đủ'),
+        says='Oliver: 0,3', below='từ n = 4 trở đi', left='⌊x⌋', tar='hắc ín', going='lúc đi, từ chỗ xuất phát', back='lúc về, từ cánh cổng',
+        steps=[('Chú mèo', 'mỗi bước 25 cm'), ('Thêm một bước', 'điểm nào cũng tới'), ('Bước đều', 'giảm một nửa thì không đủ'),
                ('Đánh cuộc', 'mỗi số đều có 1/n bé hơn'), ('Phần nguyên', 'số nguyên ở bên trái'), ('Hắc ín', 'khe nào cũng có phân số')],
         titles=['Chú mèo trên dây, các dấu chân cách nhau 25 xentimét, cánh cổng nằm giữa dấu 565 và dấu 566',
-                'Chỗ s, chỗ trước đó một bước, một dấu chân nằm giữa hai chỗ và dấu tiếp theo đã quá s',
+                'Điểm s, điểm trước đó một bước, một dấu chân nằm giữa hai điểm và dấu tiếp theo đã quá s',
                 'Hai hàng cung đi từ 0, hàng giảm dần một nửa ở trước 1, hàng đều nhau vượt qua 1',
                 'Đường của người ở vị trí t vào thời điểm t, cắt ba đường nằm ngang ở 1, 2 và 3',
-                'Các điểm 1/n chìm dần về 0, cùng một vạch kẻ ở 0,15',
+                'Các điểm 1/n chìm dần về 0, cùng một vạch kẻ ở 0,3',
                 'Trục số từ -4 đến 4 với 2,7 và -2,7 cùng các số nguyên ở bên trái chúng',
                 'Vệt hắc ín từ mét 71,10 đến mét 71,40, có một dấu chân lúc đi và một dấu chân lúc về',
                 'Sáu ô ghi lại các bước của câu chuyện']),
@@ -153,24 +153,24 @@ def walkers(t, num):
 def sinking(t, num):
     s = Sheet(700, 300)
     x0, y0, u, v = 80, 250, 28, 205
-    s.rect(x0, y0 - .15 * v, 590, .15 * v, ORANGE, opacity=.16)
+    s.rect(x0, y0 - .3 * v, 590, .3 * v, ORANGE, opacity=.16)
     s.arrow(x0, y0, 680, y0, INK, 2)
     s.line(x0, y0, x0, 28, INK, 2)
-    s.line(x0, y0 - .15 * v, 670, y0 - .15 * v, ORANGE, 2.5)
-    s.text(668, y0 - .15 * v - 12, t['says'], '#a8492e', at='end', bold=True)
+    s.line(x0, y0 - .3 * v, 670, y0 - .3 * v, ORANGE, 2.5)
+    s.text(668, y0 - .3 * v - 12, t['says'], '#a8492e', at='end', bold=True)
     for n in range(1, 21):
-        good = 1 / n < .15
-        s.dot(x0 + n * u, y0 - v / n, BLUE if good else GREY, 6)
-        if n in (1, 5, 10, 15, 20) or n == 7:
-            s.text(x0 + n * u, y0 + 24, n, '#1f4f7a' if n == 7 else INK, size=16, bold=n == 7)
+        good = 1 / n < .3
+        s.dot(x0 + n * u, y0 - v / n, BLUE if good else GREY, 5)
+        if n in (1, 4, 10, 15, 20):
+            s.text(x0 + n * u, y0 + 24, n, '#1f4f7a' if n == 4 else INK, size=16, bold=n == 4)
     for q, w in ((1, '1'), (.5, '1/2')):
         s.line(x0 - 5, y0 - q * v, x0 + 5, y0 - q * v, INK, 2)
         s.text(x0 - 12, y0 - q * v + 5, w, at='end')
     s.text(x0 - 12, y0 + 6, '0', at='end')
-    s.text(x0 + 2 * u + 12, y0 - v / 2 - 4, '1/n', at='start', bold=True, size=18)
+    s.text(x0 + u + 14, y0 - v + 8, '1/n', at='start', bold=True, size=18)
     s.text(690, y0 + 24, 'n', bold=True)
-    s.arrow(x0 + 7 * u, y0 - 92, x0 + 7 * u, y0 - 42, BLUE, 2)
-    s.text(x0 + 7 * u, y0 - 102, t['below'], '#1f4f7a', bold=True)
+    s.arrow(x0 + 4 * u, y0 - 104, x0 + 4 * u, y0 - 66, BLUE, 2)
+    s.text(x0 + 4 * u - 6, y0 - 114, t['below'], '#1f4f7a', at='start', bold=True)
     return s
 
 

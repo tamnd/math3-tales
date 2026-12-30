@@ -26,7 +26,7 @@ With $565$ steps of $25$ centimetres he is at $141.25$ metres, and with $566$ he
 
 ![Figure 1. The cat on the rope. Between the 565th print and the 566th lies the gate.](figs/01-en.svg)
 
-Oliver was not satisfied. Four rows are only four rows. And how did Alice find her numbers? She divided the way by the step. For $25$ centimetres that gives about $565.7$, and then she took the next whole number. But this uses the very thing that is in doubt. The result of a division is some place on the number line. Who says that there is a whole number beyond it? Perhaps far out on the line there are places that none of the numbers $1,2,3$ and so on ever gets to.
+Oliver was not satisfied. Four rows prove nothing about a fifth. And how did Alice find her numbers? She divided the way by the step. For $25$ centimetres that gives about $565.7$, and then she took the next whole number. But this uses the very thing that is in doubt. The result of a division is some place on the number line. Who says that there is a whole number beyond it? Perhaps far out on the line there are places that none of the numbers $1,2,3$ and so on ever gets to.
 
 So here is the claim, and it has a name. If $a$ is any length above $0$ and $b$ is any other, then for some whole number $n$ we have $na>b$. This is the **Archimedean property**. In the words of the ferry house: equal steps, however short, pass each place in the end.
 
@@ -44,7 +44,7 @@ The number $100$ did nothing in this. Call the first place that nobody passes $s
 
 $$(n+1)a=na+a>(s-a)+a=s.$$
 
-So $s$ is passed. That cannot be, so the supposition was wrong, and the cat gets past each place. The proof has one step in it, and it is the cat who takes it.
+So $s$ is passed. That cannot be, so the supposition was wrong, and the cat gets past each place.
 
 Oliver looked out. Euclid had, in fact, got up.
 
@@ -58,11 +58,13 @@ He was right. After the first helping he has eaten $1/2$ of the pancake, after t
 
 In the proof, too, this is the weak spot. From $s-a$ the next step had to carry the cat beyond $s$, and for that it had to be a whole step $a$. If the next step may be shorter, it can fall short of $s$. The first step may be as short as you like, but the steps must not go on shrinking.
 
-And was the twelfth rule necessary? One might think that something so plain must follow from the ordinary rules of adding, multiplying and comparing. Professor Abel knew a land where it does not. Its numbers are walkers. The number $3$ is a man who stands for ever at the mark $3$. The number $t$ is a woman who walks, and at the time $t$ she is at the mark $t$. Of two walkers, the larger one is the one who is ahead in the end, that is, from some moment on and for good.
+And was the twelfth rule necessary? One might think that something so plain must follow from the ordinary rules of adding, multiplying and comparing. Professor Abel knew a land where it does not. Its numbers are walkers, and some of them only stand. The number $3$ is a man who stands for ever at the mark $3$. The number $t$ is a woman who walks, and at the time $t$ she is at the mark $t$. Of two walkers, the larger one is the one who is ahead in the end, that is, from some moment on and for good.
 
 ![Figure 4. The land of the walkers. The one who walks gets ahead of 1, of 2 and of 3, and so of each one who stands still.](figs/04-en.svg)
 
-You can add walkers, multiply and divide them, and if you allow only those whose place can be worked out from $t$ with these operations, like $t^2+1$ or $\frac1t$, then the first eleven rules all hold. But look at $t$. She gets ahead of $1$ and of $2$ and of $1000$. So in this land the steps $1,2,3$ and so on never pass $t$.
+Let $t$ race against the man at $1000$. For a long time he is ahead. But at each time after $1000$ she is ahead, and she never comes back. So $t>1000$, and with a later moment she beats the man at a million too. Now take the walker $\frac1t$. It starts far out and comes in. At the time $1000$ it is at the mark $\frac1{1000}$, and at each later time it is nearer to $0$ than that, but never at $0$. So $\frac1t$ is smaller than $\frac1{1000}$ and still larger than $0$. At the time $0$ it has no place at all, but this does no harm, because only the end of the race counts.
+
+You can add walkers, subtract, multiply and divide them. Allow only those whose place can be worked out from $t$ with these operations, like $t^2+1$ or $\frac1t$. Must one of two such walkers be ahead for good? Yes. Their difference is one polynomial over another, and a polynomial has only so many zeros. After the last zero of the top and of the bottom the difference never changes its sign again. So this land has an order, and all the first eleven rules hold. But $t$ gets ahead of $1$, of $2$, of $3$ and of each other whole number. In this land the steps $1,2,3$ and so on never pass $t$.
 
 ## No number is too small
 
@@ -74,11 +76,11 @@ On our rope it is different, and a bet shows what that is good for. Oliver names
 | 0.01 | 101 | 1/101 is about 0.0099 |
 | 0.003 | 334 | 1/334 is about 0.00299 |
 
-She can always do it. That $\frac1n$ is smaller than $\varepsilon$ says the same as that $n$ steps of length $\varepsilon$ pass $1$. So on the rope there is no number above $0$ that is smaller than all the fractions $1,\frac12,\frac13$ and so on. Among the walkers there is one, namely $\frac1t$. Whoever speaks of infinitely small numbers speaks of another land.
+She can always do it. Call Oliver's number $\varepsilon$. This is a Greek e, read "epsilon", and it is the usual name for a number above $0$ that somebody else may choose as small as he likes. Now $n$ steps of length $\varepsilon$ pass $1$ if $n$ is large enough. Divide $n\varepsilon>1$ by $n$, and it says $\frac1n<\varepsilon$. So on the rope there is no number above $0$ that is smaller than all the fractions $1,\frac12,\frac13$ and so on. Among the walkers there is one, namely $\frac1t$. Our rope has no infinitely small numbers.
 
-![Figure 5. The points 1/n for n from 1 to 20. Oliver's line is at 0.15, and from n = 7 on all points are below it.](figs/05-en.svg)
+![Figure 5. The points 1/n for n from 1 to 20. Oliver's line is at 0.3, and from n = 4 on all points are below it.](figs/05-en.svg)
 
-There is a second thing in it. Since the whole numbers pass each place, each $x$ on the line lies between two neighbours among them. The one on the left, or $x$ itself if it is a whole number, is the **whole part** of $x$, written $\lfloor x\rfloor$. So $\lfloor2.7\rfloor=2$. Behind the start one has to take care: $\lfloor-2.7\rfloor=-3$, because $-2$ is already to the right of $-2.7$.
+There is a second thing in it. The whole numbers $1,2,3$ and so on pass each place ahead, and $-1,-2,-3$ and so on, walking the other way, pass each place behind. So each $x$ on the line lies between two neighbours among them. The one on the left, or $x$ itself if it is a whole number, is the **whole part** of $x$, written $\lfloor x\rfloor$. So $\lfloor2.7\rfloor=2$. Behind the start one has to take care: $\lfloor-2.7\rfloor=-3$, because $-2$ is already to the right of $-2.7$.
 
 ![Figure 6. The whole part is the neighbour on the left, on both sides of 0.](figs/06-en.svg)
 
@@ -99,7 +101,7 @@ On the way home he set out from the gate, which gave him other places for his pa
 | A patch of black tar and a cat on a line:
 | The weather was fair and his footing was fine.
 | The tar was as long as the sole of a shoe,
-| His step was a little bit less of the two.
+| His step, sad to say, was the shorter of two.
 |
 | He could not step over, he could not go round,
 | For under the rope there was nothing like ground.
@@ -116,23 +118,23 @@ On the way home he set out from the gate, which gave him other places for his pa
 
 Now forget the cat for a moment and look at his prints. In lengths of the river, one step is $\frac1{400}$, and so on the way there each print is at a fraction. The print in the tar is at $\frac{285}{400}$. The same works for any patch from $x$ to $y$, however short. By the bet there is an $n$ with $\frac1n$ smaller than the length $y-x$. Walk from $0$ with steps of $\frac1n$, and you will step into the patch. So **between any two places on the rope there is a fraction**. One says that the fractions are **dense**. Cut the patch in two, or in a hundred, and you find one in each piece, so there is no end to them.
 
-On the way back he started from the gate, and the gate is not a fraction. Let $g$ be its place. A print at $g-\frac{281}{400}$ cannot be a fraction either, for then you could add $\frac{281}{400}$ and $g$ would be one. So in each patch there is also a place that is not a fraction. On this rope the two kinds are never apart.
+On the way back he started from the gate, and the gate is not a fraction. Let $g$ be its place. The print in the tar is at $g-\frac{281}{400}$, and this cannot be a fraction, for then you could add $\frac{281}{400}$ and $g$ would be one. For a shorter patch, take shorter steps. Choose $n$ so that $\frac1n$ is shorter than the patch, and walk with steps of $\frac1n$ again, but now from the gate, back or forward as the patch lies. One print must fall into the patch. It is at $g-\frac mn$ or at $g+\frac mn$, and it is no fraction, for the same reason as before. So in each patch there is also a place that is not a fraction. On this rope the two kinds are never apart.
 
-That fractions are everywhere is what each measuring tool lives on. A ruler with marks at each tenth of a millimetre has no mark for most lengths, and still it is never wrong by more than a tenth.
+A ruler makes use of the first half of this. It has marks at each tenth of a millimetre, and so it has no mark for most lengths, and still it is never wrong by more than a tenth. Whoever wants a smaller error takes finer marks, and there are fractions as fine as he likes.
 
 ## The road so far
 
 ![Figure 8. From one step to two kinds of numbers in each patch.](figs/08-en.svg)
 
-In the evening the cord hung where it should, and nobody needed to ask who had walked across the table. Alice thought that a cat who has been right about a theorem should have a poem that does not mention his feet:
+In the evening the cord hung where it should, and nobody needed to ask who had walked across the table. Alice thought that a cat who has been right about a theorem should have a second poem, without tar:
 
 ::: {.verse}
 **One More**
 
 | There was a wall, so people said,
 | That lay for ever just ahead.
-| No walker yet had got as far
-| As where, they told you, such walls are.
+| Nobody knew just where it stood,
+| But no one passed it. No one could.
 |
 | But one came near it, very near,
 | Less than a step. And now, look here:
@@ -145,7 +147,7 @@ In the evening the cord hung where it should, and nobody needed to ask who had w
 | Make number ten like number two.
 :::
 
-Oliver had been watching the gate. With the twelfth rule there is a mark there now, or at least there is one at the first place that no fraction with a square below $2$ has passed. But what is the square of the place itself? Fenoth said that she did not know, but that there was somebody behind the ferry house who had taken an interest in square things, and that he had horns.
+Oliver had been watching the gate. On the old rope it still has no mark. On the new rope in the crate, which was made after the twelfth rule, there is a mark at the first place that no fraction with a square below $2$ has passed. But what is the square of that place itself? Fenoth said that she did not know, but that there was somebody behind the ferry house who had taken an interest in square things, and that he had horns.
 
 ## The mathematical secret
 

@@ -43,7 +43,9 @@ if __name__ == '__main__':
     # the bet
     assert [first_below(F(e)) for e in ('0.3', '0.01', '0.003')] == [4, 101, 334]
     assert F(1, 333) > F(3, 1000) > F(1, 334)
-    assert first_below(F('0.15')) == 7
+    assert first_below(F('0.3')) == 4
+    # the walkers: t against 1000, and 1/t against 1/1000, at times after 1000
+    assert all(u > 1000 and 0 < F(1, u) < F(1, 1000) for u in range(1001, 1200))
     # whole part
     assert floor(2.7) == 2 and floor(-2.7) == -3 and floor(5) == 5 and floor(141.42 / .25) == 565
     # the tar, there and back
