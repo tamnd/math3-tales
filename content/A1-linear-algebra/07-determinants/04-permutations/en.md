@@ -1,6 +1,8 @@
 ---
 title: The Party Where the Numbers Changed Places
 form: 2
+quote: "How often they changed chairs I cannot say. It was an odd number, for I am lying on my face."
+by: "The coin on the dinner table"
 ---
 
 The invitation said that dinner was at seven, and that nobody would be allowed to stay in his chair. There were three guests and three chairs, with numbers on both. Alice was number 1, Oliver was number 2 and the surveyor was number 3. Professor Abel had cooked six courses, and before each course the guests had to sit down in an order that had not been used yet. He wanted to know where the six products in his table came from, and he thought that this was the way to find out.

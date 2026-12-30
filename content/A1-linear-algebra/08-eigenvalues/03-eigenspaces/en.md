@@ -1,6 +1,8 @@
 ---
 title: A Family of Arrows
 form: 2
+quote: "I have the right to live behind every door in this corridor, and nobody has ever sent me a letter."
+by: "The zero vector, from the doormat"
 ---
 
 On the day of the census Oliver was given a clipboard and told to count the inhabitants of Number Three. It seemed an easy job. The town council wanted to know everything about everybody that year, and that included the arrows that lived in Professor Abel's factory.

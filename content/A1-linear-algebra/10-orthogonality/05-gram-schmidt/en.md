@@ -1,6 +1,8 @@
 ---
 title: Straightening the Slanted Roads
 form: 2
+quote: "Bar four: two shadows taken off, nothing left over. The owner may collect it at any time."
+by: "Receipt from William's workshop"
 ---
 
 Three bars of ash wood stood in a corner of William's workshop, and each of them leaned on the other two, like the last three guests of a wedding.

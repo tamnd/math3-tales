@@ -1,6 +1,8 @@
 ---
 title: Con mèo ra cổng thì quay ngang
 form: 2
+quote: "Mèo ta nhìn tôi, rồi nhìn tường, rồi quay lưng lại. Tôi chỉ là đĩa sữa, nhưng tôi cũng biết tủi chứ."
+by: "Đĩa sữa ở phía bắc cổng tròn"
 ---
 
 Con mèo Euclid chui vào cổng tròn, mặt hướng về đĩa sữa, và chui ra, mặt hướng vào tường. Nó ngắm bức tường một lúc, làm như đấy đúng là thứ nó muốn ngắm. Rồi nó vòng ra trước cổng, chui lần nữa, và bây giờ nó quay lưng về đĩa sữa. Đến lần thứ tư thì sữa lại ở ngay trước mũi, và nó uống với vẻ của một kẻ chưa bao giờ tính sai.

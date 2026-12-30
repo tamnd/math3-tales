@@ -1,6 +1,8 @@
 ---
 title: Vector riêng trong ngăn kéo bếp
 form: 2
+quote: "Lượt nào tôi cũng thua, mà đậu của tôi vẫn còn nguyên."
+by: "Chậu thứ hai, hai mươi lăm hạt"
 ---
 
 Gian bếp của căn nhà gạch đỏ có một ngăn kéo từ lễ Phục sinh đến giờ chưa ai đóng lại được. Trong đó có một chiếc tất cũ, một cây bút dạ, một túi đậu khô, ít dây buộc và một cái thìa không biết của ai. Giáo sư Abel bảo đấy là phòng thí nghiệm đầy đủ nhất thị trấn. Ngăn kéo ấy có ba thí nghiệm, sau đó là mười câu đố. Thí nghiệm đầu tiên chỉ cần một cây bút chì, khỏi cần rửa tay.

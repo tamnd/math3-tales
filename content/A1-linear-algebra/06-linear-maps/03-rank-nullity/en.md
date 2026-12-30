@@ -1,6 +1,8 @@
 ---
 title: The Account Book of the Gates
 form: 2
+quote: "I was told to join at the back. I set out on Monday."
+by: "A customer, still walking along the queue"
 ---
 
 Edmund had an account book so heavy that it had once been used to hold down a tent. What went into the shop stood on the left, what came out stood on the right, and at the foot of each page the two sides had to agree. When they did not, Edmund could not eat.

@@ -1,6 +1,8 @@
 ---
 title: The Gate Workshop
 form: 2
+quote: "Flour and sugar, 200 grams together. How much of each is a private matter."
+by: "Label on the bag on the scales"
 ---
 
 On the last evening Edmund let everybody stay in the hall after closing time. The gates stood open and hummed. On the long table lay a pair of kitchen scales, a pack of cards, and a brass gate that was not finished yet. There were four empty holes in it for four numbers.

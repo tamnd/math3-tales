@@ -1,6 +1,8 @@
 ---
 title: The Book That Was Too Thick
 form: 2
+quote: "This catalogue lists every arrow there is. If yours is missing, please come back on Saturday."
+by: "Edmund, in the foreword to volume three"
 ---
 
 By Thursday the catalogue needed a chair of its own. On Friday it got the chair of the customers as well.

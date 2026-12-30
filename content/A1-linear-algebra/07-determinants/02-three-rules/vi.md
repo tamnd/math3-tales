@@ -1,6 +1,8 @@
 ---
 title: Ba điều luật của người đo đất
 form: 2
+quote: "Tôi chẳng chê gì mét vuông. Có điều chưa thấy mét vuông nào cho sữa."
+by: "Ông chủ cối xay, người đo ruộng bằng bò"
 ---
 
 Cứ thứ Hai đầu tháng, bác đo đất phân xử chuyện tranh chấp ruộng đất, và người đang tức nhau thì chẳng bao giờ đến muộn. Mới chín giờ, sân nhà bác đã đầy những láng giềng không thèm chào nhau. Bác đo đất đứng lên một cái thùng gỗ. Cô bé Alice giữ danh sách. Cậu Oliver giữ cái chuông, và được dặn là chỉ rung một lần thôi.

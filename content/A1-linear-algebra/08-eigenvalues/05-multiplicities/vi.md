@@ -1,6 +1,8 @@
 ---
 title: Hai thùng hàng một nhãn
 form: 2
+quote: "Nhãn ghi hai nên người ta mới kê tôi ra đây. Còn kê cho ai ngồi thì nhãn không ghi."
+by: "Cái ghế thứ hai ở bàn Số Hai"
 ---
 
 Chuyến tàu trưa chở đến hai thùng hàng cùng một nhãn, nặng bằng nhau, đóng số đinh cũng bằng nhau. Một thùng gửi cho bác thợ bánh, bác đặt cỗ máy làm mọi thứ to gấp đôi. Thùng kia gửi cho ông thợ may, ông đặt cỗ máy vừa làm to ra vừa kéo xiên đi, để cắt tay áo. Ở xứ ấy, nhãn dán trên thùng không nói cỗ máy dùng làm gì. Nó ghi phương trình đặc trưng, phương trình có nghiệm là các trị riêng. Cả hai nhãn đều ghi

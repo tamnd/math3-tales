@@ -1,6 +1,8 @@
 ---
 title: The Workshop of the Washed Gates
 form: 2
+quote: "The gates are clean now. I regret to say that what they do has come off with the dirt."
+by: "The surveyor, with the strong soap"
 ---
 
 The surveyor had meant it well. In the evening, when the children were asleep, he had washed all the gates in the hall, and he had used the strong soap. Now they shone, and there was not one number left on them. The professor's key still lay on the table, and beside it lay his pack of cards, his four straws and his coin.

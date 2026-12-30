@@ -1,6 +1,8 @@
 ---
 title: Chia lâu đài thành những mảnh nhỏ
 form: 2
+quote: "Thưa ông, mười giờ ông đặt bốn mươi hai bao lông vũ, đến trưa chỉ còn ba mươi. Tòa tháp có được khỏe không ạ?"
+by: "Người bán lông vũ, trong thư hồi âm"
 ---
 
 Lâu đài đã qua chín đời chủ, và đời nào cũng thấy còn thiếu một căn phòng. Vì thế phòng nọ chồng lên phòng kia, có cầu thang dẫn thẳng vào tủ áo, và có một cái tháp nghiêng hẳn ra mặt hồ vì người xây tháp thích ngắm nước. Ông chủ thứ mười không cần thêm phòng. Ông chỉ ghét tiếng vang, và ông quyết định nhồi lông vũ cho đầy tháp.

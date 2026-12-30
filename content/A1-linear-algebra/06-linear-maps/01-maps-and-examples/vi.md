@@ -1,6 +1,8 @@
 ---
 title: Cánh cổng giữ đúng hai điều
 form: 2
+quote: "Người ta đặt tôi lên khay rồi đẩy qua cổng, thế là tôi lệch sang phải một bước. Tôi có định đi đâu đâu."
+by: "Cái Không, trên khay"
 ---
 
 Ông Edmund trông cửa hàng đã ba mươi năm mới có dịp xê dịch chiếc tủ to nhất, và sau lưng tủ có một cánh cửa. Ông tự ái lắm. Ông vừa buôn bán vừa làm thợ khóa, xưa nay vẫn tin rằng trong nhà mình không có cánh cửa nào ông không quen mặt.

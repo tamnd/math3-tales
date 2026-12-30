@@ -1,6 +1,8 @@
 ---
 title: Một gia đình những mũi tên
 form: 2
+quote: "Sau cửa nào trên hành lang này tôi cũng có chỗ. Vậy mà chưa ai gửi cho tôi lấy một lá thư."
+by: "Vector-không, từ tấm thảm chùi chân"
 ---
 
 Hôm điều tra dân số, Oliver được phát một tấm bìa kẹp giấy và được giao đếm người trong nhà số $3$. Nghe thì dễ lắm. Năm ấy hội đồng thị trấn muốn biết mọi điều về mọi người, kể cả những mũi tên sống trong xưởng của giáo sư Abel.

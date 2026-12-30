@@ -1,6 +1,8 @@
 ---
 title: Phương trình bắt mũi tên
 form: 2
+quote: "Đài không hỏng. Nghe thấy tiếng gì thì xin cứ vặn tiếp."
+by: "Mẩu giấy dán trên chiếc đài của giáo sư"
 ---
 
 Mới mười giờ rưỡi sáng, Oliver đã vạch tám mươi ba đường phấn trên sàn xưởng, mà chẳng đường nào chịu nhận là quen cậu. Cậu đang tìm một vector riêng, tức là một mũi tên đi qua máy thì dài ra hay ngắn lại nhưng không rời đường thẳng của mình. Số lần độ dài của nó thay đổi gọi là trị riêng, ký hiệu $\lambda$. Cỗ máy hôm ấy sơn màu xanh lá, có một tấm biển đồng, trên biển ghi:

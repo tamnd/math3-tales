@@ -1,6 +1,8 @@
 ---
 title: The Bridges That Grumbled
 form: 2
+quote: "Each of us is the mainland. Kindly let us know by Friday whether the other three islands will ever be warm."
+by: "The Council, in a letter signed by all four islands"
 ---
 
 The city has a river, and in the river there are four islands, and on each of them the people will tell you that theirs is the mainland. They are called Heron, Goose, Reed and Onion. Five bridges join them. Every bridge has been opened with a speech about joining the outer islands to the shore.

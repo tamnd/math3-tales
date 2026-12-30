@@ -1,6 +1,8 @@
 ---
 title: Ông nhân viên chỉ nhân với một
 form: 2
+quote: "Có người hỏi tôi có thử lại không. Có chứ, thử hai lần, mà lần nào cũng y như cũ."
+by: "Ông nhân viên ở ô cửa thứ hai, chuyên nhân với một"
 ---
 
 Ông nhân viên ngồi ở ô cửa thứ hai có chỗ làm sướng nhất xưởng, vì việc của ông là nhân mọi thứ với một. Ba mươi năm nay ông chưa tính sai lần nào. Ông ngồi ở ô cửa thứ nhất thì nhân với ba. Ông này gầy, và không có thì giờ đọc báo.

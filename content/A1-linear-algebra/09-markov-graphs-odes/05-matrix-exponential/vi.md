@@ -1,6 +1,8 @@
 ---
 title: Chiếc đồng hồ cái gì cũng đúng, trừ giờ
 form: 2
+quote: "Hỏi tôi tuần trăng, con nước hay thứ mấy trong tuần đều được. Không hiểu sao ai cũng chỉ thích hỏi giờ."
+by: "Chiếc đồng hồ, kim vẫn chỉ số ba"
 ---
 
 Giáo sư Abel có một chiếc đồng hồ cái gì cũng biết, chỉ không biết mấy giờ. Nó biết hôm nay thứ mấy, trăng đã bao nhiêu tuổi, và khi nào nước lên ở một bến cảng mà cả nhà chưa ai từng đến. Đồng hồ chỉ có một kim, phải lên dây thì kim mới chạy. Nhiều năm rồi không ai lên dây, nên cái kim cứ đứng ở số ba. Mỗi khi muốn biết giờ, giáo sư kính cẩn nhìn chiếc đồng hồ một cái, rồi rút đồng hồ quả quýt ra xem.

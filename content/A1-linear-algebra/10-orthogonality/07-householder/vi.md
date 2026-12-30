@@ -1,6 +1,8 @@
 ---
 title: Tấm gương của ông Householder
 form: 2
+quote: "Lối ra vườn. Tạm thời xin mời đi qua gác mái."
+by: "Tấm biển lệch ngoài hành lang"
 ---
 
 Oliver đã đứng cãi nhau với tấm gương lớn ngoài hành lang được mười phút, và cậu đang thua.

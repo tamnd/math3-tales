@@ -1,6 +1,8 @@
 ---
 title: The World outside a World
 form: 2
+quote: "I have tried every direction there is. I can report that everything is paper."
+by: "The ant on the reading desk"
 ---
 
 As far as a sheet of paper can tell, there is nothing in the world except the sheet of paper. An ant who lives on it can go right and left, up the page and down the page, and in every mixture of these. If the sheet had no end, she could walk for a year and would never arrive at a place that is not paper.

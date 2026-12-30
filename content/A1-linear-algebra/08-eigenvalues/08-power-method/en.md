@@ -1,6 +1,8 @@
 ---
 title: The Crate That Was Fed Its Own Slips
 form: 2
+quote: "I gave them an answer. They pushed it back in and asked what I made of it."
+by: "The sealed crate, in a complaint to the railway"
 ---
 
 The crate had been nailed shut in seven places, tied with wire, and sealed with red wax by a man who took sealing seriously. On the left side it had a slot marked IN, and on the right side a slot marked OUT. If you pushed in a slip of paper with two numbers on it, something inside turned over with a grunt, and another slip with two numbers came out.

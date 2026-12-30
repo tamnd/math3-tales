@@ -1,6 +1,8 @@
 ---
 title: A Field That Changed Twice
 form: 2
+quote: "I fell asleep on a chair and woke up under a lawn. Somebody had been adding."
+by: "Euclid the cat"
 ---
 
 Turf must be carried with the green side up. Oliver had learned this on the stairs, and he came into the hall of the gates with a square of turf on a tray, one metre wide and one metre long, and with a good deal of earth in his hair. The surveyor wanted a lawn behind his house. He had bought one square, because one square was cheap, and the two gates at the end of the hall were to do the rest.

@@ -1,6 +1,8 @@
 ---
 title: Rửa cổng xong, tìm lại con số
 form: 2
+quote: "Cổng sạch bong rồi. Chỉ phiền một nỗi, cổng nào làm gì thì cũng trôi theo xà phòng mất."
+by: "Bác đo đất, sau buổi tổng vệ sinh"
 ---
 
 Bác đo đất chỉ có ý tốt. Buổi tối, khi bọn trẻ đã ngủ, bác đem rửa hết các cánh cổng trong sảnh, và bác dùng loại xà phòng mạnh. Bây giờ cổng nào cũng bóng loáng, nhưng chẳng cổng nào còn con số. Chìa khóa của giáo sư vẫn nằm trên bàn, cạnh cỗ bài, bốn cái ống hút và đồng xu.

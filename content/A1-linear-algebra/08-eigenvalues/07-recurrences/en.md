@@ -1,6 +1,8 @@
 ---
 title: Edmund Counts His Rabbits
 form: 2
+quote: "The formula is excellent. It has thought of everybody except me, and I am hungry."
+by: "The fox, at the hole under the hedge"
 ---
 
 On the first page of Edmund's notebook there was one pair of rabbits. On the second page there was still one pair, and he had drawn a cabbage beside it, because there was so much room. On the third page there were two pairs, and after the sixth page there were no more cabbages.

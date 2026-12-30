@@ -1,6 +1,8 @@
 ---
 title: The Mirror of Mr Householder
 form: 2
+quote: "To the garden. For the time being, through the attic."
+by: "The signpost in the corridor"
 ---
 
 Oliver had been standing before the tall mirror in the corridor for ten minutes, and he was losing an argument with it.

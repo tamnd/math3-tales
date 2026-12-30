@@ -1,6 +1,8 @@
 ---
 title: The Secret Method of Mr Cramer
 form: 2
+quote: "My secret was safe for years. Then somebody finished the sandwich."
+by: "The slip of paper, with butter on it"
 ---
 
 The slip of paper had once been wrapped round a sandwich, and one could read it where there had been no butter. Two red stones and one grey stone in a row are seven hands long, it said. One red stone and three grey ones are eleven hands long. A hand is as wide as the hand of the surveyor, who had no other measure since his tape lay under the lawn. All red stones are equally long, and so are all grey ones, but nobody had ever thought of measuring a single stone.

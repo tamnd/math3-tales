@@ -1,6 +1,8 @@
 ---
 title: Two Crates with One Label
 form: 2
+quote: "I am here because the label said two. Whom I am here for, it did not say."
+by: "The second chair at table Two"
 ---
 
 Two crates came with the noon train, and they had the same label, the same weight and the same number of nails. One was for the baker, who had ordered a machine that makes everything twice as large. The other was for the tailor, who had ordered something with a slant in it, for sleeves. In that country the label of a machine does not say what the machine is for. It gives the characteristic equation, whose solutions, also called roots, are the eigenvalues. Both labels said

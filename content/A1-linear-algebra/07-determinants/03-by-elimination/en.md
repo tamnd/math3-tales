@@ -1,6 +1,8 @@
 ---
 title: Measuring by Making Simple
 form: 2
+quote: "We have eaten nothing. Kindly ask the young gentleman who has been tidying up the numbers."
+by: "The mice of the grain store, in writing"
 ---
 
 The grain store had been designed by a man who disliked right angles, and the builder had not dared to ask him why. No wall stood upright. The door had to be opened uphill. A ball that was laid on the floor went off by itself, and nobody had seen it since. The owner wanted to know only one thing. When the harvest came, how many carts of grain would go in?

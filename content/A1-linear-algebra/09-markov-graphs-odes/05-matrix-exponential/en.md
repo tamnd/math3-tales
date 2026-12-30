@@ -1,6 +1,8 @@
 ---
 title: The Clock That Was Right About Everything but the Time
 form: 2
+quote: "Ask me about the moon, the tide or the day of the week. I do not see why everybody is so fond of the time."
+by: "The clock, pointing to three"
 ---
 
 Professor Abel owned a clock that was right about everything but the time. It knew the day of the week, the age of the moon, and the hour of high tide in a harbour that nobody in the house had ever seen. It had only one hand, and this moved only when somebody wound it up. Nobody had done so for years, and it pointed to three o'clock. When the professor wished to know the time, he looked at the clock with respect and then asked his watch.

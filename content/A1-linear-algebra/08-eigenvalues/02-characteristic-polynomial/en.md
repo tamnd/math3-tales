@@ -1,6 +1,8 @@
 ---
 title: The Equation That Catches Arrows
 form: 2
+quote: "The radio is in perfect order. If you can hear anything, keep turning."
+by: "Note on the professor's radio"
 ---
 
 By half past ten Oliver had drawn eighty-three chalk lines on the floor of the factory, and he had shaken hands with none of them. He was looking for an eigenvector, which is an arrow that a machine makes longer or shorter without turning it off its line. The factor by which its length changes is called the eigenvalue and is written $\lambda$. The machine was a green one with a brass plate, and on the plate stood

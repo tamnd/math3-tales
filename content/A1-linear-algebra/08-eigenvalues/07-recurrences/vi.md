@@ -1,6 +1,8 @@
 ---
 title: Bác Edmund đếm thỏ
 form: 2
+quote: "Công thức này hay lắm. Tính đủ mọi con, chỉ quên mất tôi, mà tôi thì đang đói."
+by: "Con cáo, bên cái lỗ dưới bờ rào"
 ---
 
 Trang đầu cuốn sổ của bác Edmund ghi một đôi thỏ. Trang thứ hai vẫn ghi một đôi, và bác vẽ thêm một cây bắp cải bên cạnh cho đỡ trống. Trang thứ ba ghi hai đôi, còn từ sau trang thứ sáu thì không thấy cây bắp cải nào nữa.

@@ -1,6 +1,8 @@
 ---
 title: Hai chiếc bình không giữ được bí mật
 form: 2
+quote: "Phút nào bình kia cũng xích lại gần tôi thêm một chút, mà phút nào cũng bớt vội đi một chút."
+by: "Bình nguội, nói về bình nóng"
 ---
 
 Bà Clara làm đèn, và bà có hai chiếc bình đồng không giấu nhau được chuyện gì. Bà nối chúng bằng một thanh đồng to. Bình này mà nóng thì chưa đầy một phút sau bình kia đã biết.

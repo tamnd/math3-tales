@@ -1,6 +1,8 @@
 ---
 title: The Castle in Small Pieces
 form: 2
+quote: "Dear Sir, at ten you ordered forty-two sacks of feathers for your tower, and at noon thirty. Is the tower unwell?"
+by: "The feather merchant, by return of post"
 ---
 
 Nine owners had lived in the castle, and each of them had felt that it lacked one room. So there were rooms on top of rooms, a staircase that ended in a cupboard, and a tower that leaned over the lake because its builder had liked the view. The tenth owner wanted no more rooms. He could not bear echoes, and he had decided to fill the tower with feathers.

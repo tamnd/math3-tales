@@ -1,6 +1,8 @@
 ---
 title: Ai là người nổi tiếng nhất thành phố?
 form: 2
+quote: "Chúng tôi bầu vì tài, vì đức, và vì một cái bánh nóng. Riêng cái bánh thì khỏi chê."
+by: "Một người anh em họ của bác thợ bánh"
 ---
 
 Tòa báo hỏi độc giả: ai là người nổi tiếng nhất thành phố? Đến chín giờ tối thì đã có ba người thắng cuộc. Bác thợ bánh thắng vì ai cũng ăn bánh mì. Thuyền trưởng chuyến phà thắng vì ai cũng cần sang sông. Nhà thiên văn thì bảo mình đã thắng từ mấy năm trước, chỉ có điều không ai để ý.

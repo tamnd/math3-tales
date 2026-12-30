@@ -1,6 +1,8 @@
 ---
 title: Phương pháp bí mật của ông Cramer
 form: 2
+quote: "Bí mật của tôi giữ được bao nhiêu năm, cho tới hôm có người ăn hết cái bánh mì."
+by: "Mảnh giấy gói, còn dính bơ"
 ---
 
 Mảnh giấy ấy từng dùng để gói bánh mì, và chỗ nào không dính bơ thì còn đọc được. Giấy ghi rằng hai viên đá đỏ và một viên đá xám xếp thành hàng dài bảy gang. Một viên đỏ và ba viên xám dài mười một gang. Gang ở đây là gang tay của bác đo đất, vì thước dây còn nằm dưới bãi cỏ nên bác chẳng có gì khác để đo. Các viên đỏ dài bằng nhau, các viên xám cũng dài bằng nhau, nhưng chưa ai nghĩ đến chuyện đo riêng một viên.

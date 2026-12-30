@@ -1,6 +1,8 @@
 ---
 title: Một cánh cổng, hai lời tả
 form: 2
+quote: "Bản vẽ này không sai một con số nào. Chỉ xin quý khách nằm xuống rồi hãy đọc."
+by: "Người thợ thứ hai, từ trên võng"
 ---
 
 Giáo sư Abel, nhà toán học già tối nào cũng ghé tiệm, đọc hai bản vẽ, giơ lên soi trước đèn, rồi hỏi lúc vẽ thì hai người thợ ngồi ở góc nào của xưởng.

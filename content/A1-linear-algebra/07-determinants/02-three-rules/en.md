@@ -1,6 +1,8 @@
 ---
 title: The Surveyor's Three Laws
 form: 2
+quote: "I have nothing against the square metre. It has just never given any milk."
+by: "The miller, who measures land in cows"
 ---
 
 On the first Monday of each month the surveyor settled quarrels about land, and nobody with a quarrel was ever late for it. By nine o'clock the yard was full of neighbours who did not greet each other. The surveyor stood on a box, Alice kept the list, and Oliver held the bell, which he was allowed to ring once.

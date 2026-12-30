@@ -1,6 +1,8 @@
 ---
 title: Bữa tiệc đổi chỗ của những con số
 form: 2
+quote: "Họ đổi ghế bao nhiêu lần thì tôi chịu. Chỉ biết là số lẻ, vì tôi đang nằm úp mặt xuống bàn."
+by: "Đồng xu giữa bàn ăn"
 ---
 
 Thiệp mời ghi rằng bảy giờ ăn tối, và không ai được ngồi yên một chỗ. Có ba vị khách và ba cái ghế, khách và ghế đều mang số. Cô bé Alice số 1, cậu Oliver số 2, bác đo đất số 3. Giáo sư Abel nấu sáu món, và trước mỗi món khách phải ngồi lại theo một thứ tự chưa dùng lần nào. Ông muốn biết sáu tích trong cái bảng của mình từ đâu mà ra, và ông tin rằng cứ ăn như thế thì sẽ rõ.

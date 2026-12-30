@@ -1,6 +1,8 @@
 ---
 title: The Field That Became a Parallelogram
 form: 2
+quote: "I measured both sides correctly. Where the grass went is not my department."
+by: "One of the surveyor's eleven rulers"
 ---
 
 The surveyor owned eleven rulers and had quarrelled with all of them. He lived outside the town, in a small house with wheat on three sides, and the maps on his walls were so old that some of the rivers on them had since moved. He had no secrets and no great learning. He had a trade: people asked him how big their fields were, and he told them.

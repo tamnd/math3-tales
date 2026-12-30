@@ -1,6 +1,8 @@
 ---
 title: The Room at the End of the Corridor
 form: 2
+quote: "I have not said a word about the biscuits. I only gave her four numbers."
+by: "Oliver, still quite calm"
 ---
 
 Behind the door there was a room that smelled of machine oil and apples. On the table stood a mirror no larger than a slice of bread, on a pivot, so that one finger could turn it. Professor Abel gives every visitor something to turn as soon as he comes in, because then he leaves the clocks alone.

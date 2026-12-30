@@ -1,6 +1,8 @@
 ---
 title: Cuốn sổ quá dày
 form: 2
+quote: "Sách này ghi đủ mọi mũi tên. Quý khách nào chưa thấy mũi tên của mình, thứ Bảy xin mời quay lại."
+by: "Ông Edmund, lời nói đầu tập ba"
 ---
 
 Đến thứ Năm, cuốn danh mục phải có ghế riêng. Sang thứ Sáu, cuốn ấy chiếm luôn chiếc ghế dành cho khách.

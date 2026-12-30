@@ -1,6 +1,8 @@
 ---
 title: Xưởng làm cổng
 form: 2
+quote: "Bột với đường, cộng lại 200 gam. Mỗi thứ bao nhiêu là chuyện riêng trong nhà."
+by: "Nhãn dán trên cái túi đang cân"
 ---
 
 Tối cuối cùng, ông Edmund đóng cửa hàng rồi mà vẫn cho mọi người ở lại trong sảnh. Các cánh cổng để ngỏ, kêu ro ro. Trên chiếc bàn dài có một cái cân nhà bếp, một cỗ bài, và một cánh cổng bằng đồng còn làm dở. Trên cổng có bốn lỗ trống, chờ người ta lắp vào bốn con số.

@@ -1,6 +1,8 @@
 ---
 title: Eigenvectors in the Kitchen Drawer
 form: 2
+quote: "I have lost every round, and I still have all my beans."
+by: "The second pot, with twenty-five beans"
 ---
 
 In the kitchen of the red brick shed there is a drawer that has not been closed since Easter. It holds an old stocking, a felt pen, a bag of dried beans, some string, and a spoon that belongs to nobody. Professor Abel says that it is the best equipped laboratory in town. Three experiments wait in it, and ten puzzles after them. For the first experiment a pencil is enough, and you need not even wash your hands.

@@ -1,6 +1,8 @@
 ---
 title: Things That Vanish at the Gate
 form: 2
+quote: "Found: one black dot. The owner says that it is an umbrella, and that it was much taller this morning."
+by: "Lost-property book of Edmund's shop"
 ---
 
 Oliver wanted his umbrella back. He had stood it upright in front of the gate that makes things flat, he had pushed it through, and on the other side there was a black dot on the white floor.
