@@ -10,19 +10,19 @@ NAMES = ('setosa', 'versicolor', 'virginica')
 SEPAL, PETAL = '#8a86c4', '#c58a2b'
 TEXT = {
     'en': dict(
-        before='before', after='after', names='the names', metre='1 m', first='first score', second='second score', label='label', string='string', wrong='on the wrong side', sheet='the map, seen from its edge', apart='on the map: 0.20', real='in the garden: 1.17', wide='petal width', sepal='sepal', petal='petal',
+        before='before', after='after', names='the names', metre='1 m', first='first score', second='second score', label='label', string='string', wrong='on the wrong side', sheet='the map, seen from its edge', apart='on the map: 0.20 cm', real='over all four measurements: 1.17 cm', wide='petal width', sepal='sepal', petal='petal',
         maps=['all in centimetres', 'standardized', 'sepal width in mm'], shares='shares',
         road=[('Take off names', 'keep them for the end'), ('Centre', 'and choose the units'), ('Directions', 'and the share of each'), ('Draw', 'same scale on both axes'), ('Read weights', 'what is right, what is up'), ('Ask the garden', 'names and near labels')],
         titles=['A label with the number 71 and the name versicolor, then the same label without its lower half, and an envelope with the names', 'A map of 150 dots. Fifty stand alone on the left and a hundred make one large cloud on the right',
                 'Six flowers drawn at their places. To the right the petals are longer and wider, and upwards the sepals are longer and wider', 'The same map with three kinds of marks and an upright string at 1.15. Eight marks have a ring',
                 'Labels 115 and 135 on two sides of the map, near each other on it, and beside them their sepals and petals', 'Three maps of the same garden in three choices of units', 'Six steps: take off the names, centre, find directions, draw, read the weights, ask the garden']),
     'vi': dict(
-        before='trước', after='sau', names='những cái tên', metre='1 m', first='tọa độ thứ nhất', second='tọa độ thứ hai', label='nhãn', string='sợi dây', wrong='đứng nhầm bên', sheet='tấm bản đồ, nhìn từ mép', apart='trên bản đồ: 0,20', real='ngoài vườn: 1,17', wide='chiều rộng cánh', sepal='đài', petal='cánh',
-        maps=['tất cả bằng xen-ti-mét', 'đã chuẩn hóa', 'Đài: rộng bằng mm'], shares='các phần',
-        road=[('Cất tên đi', 'để dành đến cuối'), ('Định tâm', 'và chọn đơn vị'), ('Tìm hướng', 'và phần của mỗi hướng'), ('Vẽ', 'hai trục cùng một tỉ lệ'), ('Đọc hệ số', 'phải là gì, trên là gì'), ('Hỏi lại khu vườn', 'tên và các nhãn gần nhau')],
+        before='trước', after='sau', names='những cái tên', metre='1 m', first='tọa độ thứ nhất', second='tọa độ thứ hai', label='nhãn', string='sợi dây', wrong='đứng nhầm bên', sheet='tấm bản đồ, nhìn từ mép', apart='trên bản đồ: 0,20 cm', real='theo cả bốn số đo: 1,17 cm', wide='chiều rộng cánh', sepal='lá đài', petal='cánh',
+        maps=['tất cả bằng xen-ti-mét', 'đã chuẩn hóa', 'chiều rộng lá đài bằng mm'], shares='các phần',
+        road=[('Cất tên đi', 'để dành đến cuối'), ('Định tâm', 'và chọn đơn vị'), ('Tìm phương', 'và phần của mỗi phương'), ('Vẽ', 'hai trục cùng một tỉ lệ'), ('Đọc hệ số', 'nghĩa của từng trục'), ('Hỏi lại khu vườn', 'tên của các nhãn gần')],
         titles=['Một chiếc nhãn ghi số 71 và tên versicolor, rồi cũng chiếc nhãn ấy khi đã cắt nửa dưới, và một phong bì đựng tên', 'Bản đồ có 150 chấm. Năm mươi chấm đứng riêng bên trái, một trăm chấm hợp thành một đám mây lớn bên phải',
-                'Sáu bông hoa vẽ tại chỗ của chúng. Càng sang phải cánh càng dài và rộng, càng lên trên đài càng dài và rộng', 'Cũng bản đồ ấy với ba loại dấu và một sợi dây dọc ở vị trí 1,15. Tám dấu được khoanh tròn',
-                'Nhãn 115 và nhãn 135 ở hai phía của tấm bản đồ, trên bản đồ thì gần nhau, bên cạnh là đài và cánh của chúng', 'Ba bản đồ của cùng một khu vườn với ba cách chọn đơn vị', 'Sáu bước: cất tên, định tâm, tìm hướng, vẽ, đọc hệ số, hỏi lại khu vườn']),
+                'Sáu bông hoa vẽ tại chỗ của chúng. Càng sang phải cánh càng dài và rộng, càng lên trên lá đài càng dài và rộng', 'Cũng bản đồ ấy với ba loại dấu và một sợi dây dọc ở vị trí 1,15. Tám dấu được khoanh tròn',
+                'Nhãn 115 và nhãn 135 ở hai phía của tấm bản đồ, trên bản đồ thì gần nhau, bên cạnh là lá đài và cánh của chúng', 'Ba bản đồ của cùng một khu vườn với ba cách chọn đơn vị', 'Sáu bước: cất tên, định tâm, tìm phương, vẽ, đọc hệ số, hỏi lại khu vườn']),
 }
 
 

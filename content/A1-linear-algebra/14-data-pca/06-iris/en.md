@@ -3,13 +3,13 @@ title: The Secret of the Iris Garden
 form: 2
 ---
 
-Margaret took the scissors and cut all the names off. There were a hundred and fifty irises along the path that summer, and beside each of them stood a wooden label with a number and, below the number, the name of the species. She cut every label between the two. The numbers stayed on their sticks. The names went into an envelope, and she sat down on it, so that nobody should be tempted.
+Margaret took the scissors and cut all the names off. There were a hundred and fifty irises along the path that summer, and beside each of them stood a wooden label with a number and, below the number, the name of the species. She cut every label between the two. The numbers stayed on their sticks. The names went into an envelope, and she sat down on it, so that nobody should be tempted. The other flowers of her notebook had faded in earlier springs, and nobody can stand a label beside a faded flower. So the garden of this tale has a hundred and fifty.
 
-"Three families," she said. "Now show me."
+"Three species," she said. "Now show me."
 
 ![Figure 1. One label before and after the scissors. The names wait in the envelope.](figs/01-en.svg)
 
-Oliver thought it cruel. But anyone who knows the names sees the families everywhere, even where the measurements do not show them. If we want to find out what the numbers can do, they must work alone. So there were a hundred and fifty numbers, four measurements for each, and no names. Would the flowers still find their families?
+Oliver thought it cruel. But anyone who knows the names sees the species everywhere, even where the measurements do not show them. If we want to find out what the numbers can do, they must work alone. That left a hundred and fifty numbers, four measurements for each, and no names. Would each flower still find its own kind?
 
 ## A map on the grass
 
@@ -33,7 +33,7 @@ Take label 57. Its flower differs from the average by $(0.46,\ 0.24,\ 0.94,\ 0.4
 
 $$0.46\cdot0.36-0.24\cdot0.08+0.94\cdot0.86+0.40\cdot0.36\approx1.10.$$
 
-In the same way the second score is $0.28$. So Oliver walked $1.10$ metres to the right and $0.28$ metres up the lawn, and pushed the stick into the grass. Then he came back for the next one. It took until lunch.
+In the same way the second score is $0.28$. (With the rounded weights of the table you get $0.29$. Alice calculated with more digits.) So Oliver walked $1.10$ metres to the right and $0.28$ metres up the lawn, and pushed the stick into the grass. Then he came back for the next one. It took until lunch.
 
 ![Figure 2. The map with 150 labels and no names. Labels 102 and 143 have the same four measurements, so they share one place.](figs/02-en.svg)
 
@@ -49,7 +49,7 @@ The machines did not know what a petal is. They found the weights, and it was Al
 
 From the top of the ladder one could see it at once. On the left was a group of labels all by themselves, and between them and the rest there was a strip of empty grass, $1.3$ metres wide. Oliver lay down in it at full length and touched nobody. He counted the labels on the island. There were fifty.
 
-On the right was one long cloud of a hundred. Three families had gone into the envelope, so Oliver expected three islands. Two of them had to be hiding in that cloud. He took a string and two sticks and looked for the place where the cloud comes apart. He tried it by the pear tree and he tried it by the pump. Everywhere there were labels on both sides, close together, and nowhere was there a gap wider than $30$ centimetres.
+On the right was one long cloud of a hundred. Three species had gone into the envelope, so Oliver expected three islands. Two of them had to be hiding in that cloud. He took a string and two sticks and looked for the place where the cloud comes apart. He tried it by the pear tree and he tried it by the pump. Everywhere there were labels on both sides, close together, and nowhere was there a gap wider than $30$ centimetres.
 
 "Perhaps there are only two," he said at supper time.
 
@@ -83,17 +83,22 @@ Now that he could see the colours, Oliver soon had the best place for his string
 
 Eight labels stand on the wrong side. One could wind the string round each of them in turn until none was left, but such a string would only fit these flowers, and the next one that opened would make a fool of it.
 
-Why did the map not draw the border itself? Because nobody had asked it to. The principal directions are those in which all the flowers together differ most. They do not know that there are species. The setosas are so different from the others that the largest differences in the whole garden run between them and the rest, and so the gap could be seen. Between versicolor and virginica the difference is smaller, and many flowers of the same family differ just as much. No flat border divides these two families, not even in four dimensions, so the map has no empty strip to show. And where to put the string could be decided only with the names. To learn a border from flowers whose names are known is a different task, and it has its own methods.
+Why did the map not draw the border itself? Because nobody had asked it to. The principal directions are those in which all the flowers together differ most. They do not know that there are species. The setosas are so different from the others that the largest differences in the whole garden run between them and the rest, and so the gap could be seen. Between versicolor and virginica the difference is smaller, and many flowers of the same species differ just as much. No flat border divides these two species, not even in four dimensions, so the map has no empty strip to show. And where to put the string could be decided only with the names. To learn a border from flowers whose names are known is a different task, and it has its own methods.
 
 ## Near on the map
 
-The two labels in the poem are real. On the lawn, 71 and 139 are $10$ centimetres apart, and the string just passes between them. In the garden they are truly alike: their distance over all four measurements is $0.22$. One is a versicolor and the other a virginica, and the map gives no hint of it.
+The two labels in the poem are real. On the lawn, 71 and 139 stand $10$ centimetres apart, and the string just passes between them. A metre of lawn is one centimetre of the notebook, so on the map these two flowers are $0.10$ centimetres apart. How far apart are they over all four measurements? For labels 115 and 135, which stand $20$ centimetres apart on the lawn, Alice worked out the same two distances.
 
-With labels 115 and 135 it is another matter. They are only $20$ centimetres apart on the lawn. In the garden, their distance is $1.17$.
+| Labels | On the map | Over all four measurements |
+|---|---:|---:|
+| 71 and 139 | 0.10 cm | 0.22 cm |
+| 115 and 135 | 0.20 cm | 1.17 cm |
+
+Flowers 71 and 139 are truly alike, although one is a versicolor and the other a virginica. The map gives no hint of that. Flowers 115 and 135 only look alike on the map.
 
 ![Figure 5. Labels 115 and 135 are near each other on the map, but they lie on different sides of the sheet. Their petals show it.](figs/05-en.svg)
 
-The map has left out two directions, and just there the two flowers differ. One has petals that are $2.4$ centimetres wide, and the petals of the other are $1.4$. This can happen on every map that leaves directions out, and it goes only one way. A shadow can bring two things together, but it can never push them apart. Labels that are far from each other on the lawn belong to flowers that are at least as far apart in the garden. Labels that are near may be alike or not, and one has to look in the notebook.
+The map has left out two directions, and just there the two flowers differ. One has petals that are $2.4$ centimetres wide, and the petals of the other are $1.4$. This can happen on every map that leaves directions out, and it goes only one way. A shadow can bring two things together, but it can never push them apart. If two places on the map are $2$ centimetres apart, the two flowers are at least $2$ centimetres apart over all four measurements. If two places are near each other, the flowers may be alike or not, and one has to look in the notebook.
 
 It does not happen often here. A typical flower is only $0.32$ centimetres away from its place on the sheet. If you ask each label for its nearest neighbour on the lawn, the neighbour has the same name in 144 cases out of 150.
 
@@ -109,7 +114,7 @@ Oliver still had his millimetre ruler. Tale 14.1 has told what it did to the var
 | Standardized | 73.0 and 22.9 per cent | petals and sepal length, in nearly equal parts |
 | Sepal width in millimetres | 84.6 and 14.8 per cent | sepal width, with the weight 0.98 |
 
-The third map keeps more than 99 per cent, and yet it is the worst of the three. Its long axis says almost nothing but how wide the sepals are, and along it all three species lie on top of each other. The large share only tells us that the map is true to the table, and the table was lopsided.
+The third map keeps more than 99 per cent, and yet it tells us the least. Its long axis holds 84.6 per cent and says almost nothing but how wide the sepals are, and along this axis all three species lie on top of each other. Only the short axis still leaves the setosas a narrow strip of their own. The large share tells us that the map is true to the table, but the table was lopsided.
 
 The first two maps are both good. In the first a centimetre is a centimetre, wherever it is measured. In the second each feature has the same voice. The setosas have their island on both. For these flowers, which are all measured in centimetres, Alice kept the first and wrote the choice under it, as one writes the scale under a map.
 
@@ -131,14 +136,12 @@ Then he read out the rhyme that Alice had written on the empty envelope:
 | Read the weights, and they will say
 | What it means to go that way.
 | Far apart is far indeed.
-| Near may be of other seed.
-| Write how much the sheet has lost.
-| Every map must bear its cost.
+| Near? Then take the book and read.
 | Names come last, so open wide:
 | See who's standing side by side.
 :::
 
-Did the flowers find their families? One family did, down to the last flower. The other two came to live next door to each other, with no fence between them. That is the answer to the question which Margaret asked in the spring, and she copied it into her notebook, together with the eight numbers from the wrong side of the string.
+Did each flower find its own kind? The setosas did, down to the last one. The other two species came to live next door to each other, with no fence between them. Margaret copied this into her notebook, together with the eight numbers from the wrong side of the string. In the spring she had asked what her flowers have in common and where they differ, and for these hundred and fifty she had an answer. The thousand rows of the notebook can go the same road.
 
 They pulled the sticks out of the lawn, and a hundred and fifty small holes stayed behind in the grass. It was the last week of the holidays. The garden had fitted on a lawn. Will a whole summer fit on a page?
 
@@ -178,7 +181,7 @@ The rule for the distances is Pythagoras once more. The difference of two object
 ## Think about it
 
 1. A flower is exactly like the average, but its petals are one centimetre longer. Where on the lawn does its stick go?
-2. Two sticks stand $2$ metres apart on the lawn. What can you say about the distance of the two flowers in the garden? And what if the sticks are in the same hole?
+2. Two sticks stand $2$ metres apart on the lawn. What can you say about the distance of the two flowers over all four measurements? And what if the sticks are in the same hole?
 3. Oliver says: "The first direction keeps 92.5 per cent of the spread, so with it alone we can name 92.5 per cent of the flowers." What is wrong?
 
 ::: {.answers}

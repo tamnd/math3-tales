@@ -77,6 +77,9 @@ if __name__ == '__main__':
     assert min(sum(wrong([p[0] for p in EVEN[0]], p[0])) for p in EVEN[0]) == 10
     assert max(p[0] for p in EVEN[0][:50]) < min(p[0] for p in EVEN[0][50:])
     assert max(p[0] for p in MILLI[0][:50]) > min(p[0] for p in MILLI[0][50:])
+    # the third map still has a narrow strip for setosa, but it lies across the short axis
+    slant = [p[0] * .2756 + p[1] * .9613 for p in MILLI[0]]
+    assert min(slant[50:]) - max(slant[:50]) > 1.8
     # the late flower, number 151, among the versicolor
     late = (5.8, 2.9, 4.4, 1.3)
     assert late not in IRIS and r([dot([a - b for a, b in zip(late, mean(IRIS), strict=True)], w) for w in W[:2]]) == [.58, -.26]
