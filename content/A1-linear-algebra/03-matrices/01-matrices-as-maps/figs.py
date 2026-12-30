@@ -142,8 +142,8 @@ def nets(t, num):
             return x0 + a * u, y0 - b * u
         n = 2
         for i in range(-n, n + 1):
-            s.line(*p(i, -n), *p(i, n), BLUE, 2.5 if i == 0 else 1.1)
-            s.line(*p(-n, i), *p(n, i), ORANGE, 2.5 if i == 0 else 1.1)
+            s.line(*p(i, -n), *p(i, n), ORANGE, 2.5 if i == 0 else 1.1)
+            s.line(*p(-n, i), *p(n, i), BLUE, 2.5 if i == 0 else 1.1)
         s.poly([p(0, 0), p(1, 0), p(1, 1), p(0, 1)], INK, INK, 2, .16)
         s.dot(*p(0, 0), INK, 5)
         s.text(x0, 330, word, bold=True)

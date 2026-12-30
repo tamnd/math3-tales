@@ -3,39 +3,39 @@ from kit import cat
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
 from sums import BAD, BOXES, GOOD, GOODS, LOSE, ONE, STRETCH, TURN, product, times
 
-HOUSE = ((0, 0), (2, 0), (2, 1), (1, 2), (0, 1))
+HOUSE = ((0, 0), (1.5, 0), (1.5, 2), (.75, 3), (0, 2))  # twice as high as it is wide
 TEXT = {
     'en': dict(
         card='the card', stretch='S stretches', turn='R turns', sign='the sign', now=['start', 'after S', 'after R'], shop='TEA  SUGAR  FLOUR',
-        front='S first, then R', back='R first, then S', row='row 1 of A', col='column 2 of B', entry='row 1, column 2',
+        front='S first, then R', back='R first, then S', doors=['front door', 'back door'], row='row 1 of A', col='column 2 of B', entry='row 1, column 2',
         flow=['boxes', 'goods', 'weight, price'], count=['2 numbers', '3 numbers', '2 numbers'], out='out', enter='in',
         half='half turn', full='full turn', before='the house', once='after N', twice='after N again',
         road=[('Two machines', 'on one belt'), ('Two arrows', 'columns of AB'), ('Order', 'read from the right'),
               ('Row times column', 'one entry'), ('Sizes', 'the middle must fit'), ('Rules', 'brackets, I, no cancel')],
         titles=['A square card with a lying candle goes from right to left through a stretching machine and a turning machine and becomes a tall sign',
                 'The two short arrows at the start, after the stretch and after the turn, drawn from right to left',
-                'A shop door with a tall narrow candle on the pillar, and a low wide candle that is as fat as a cheese',
+                'The front door with a tall narrow candle on the pillar, and the back door with a low wide candle that is as fat as a cheese',
                 'Row 1 of A and column 2 of B are coloured, and they give the entry 20 of the product',
                 'Boxes go into B, goods go from B to A, and weight and price come out of A',
                 'Three machines A, B and C. Above, A and B share a box. Below, B and C share a box',
-                'The card with the candle after one, two, three and four quarter turns',
-                'A house, then a line on the ground, then a single point',
+                'From right to left: the card with the candle after one, two, three and four quarter turns',
+                'From right to left: a house 3 squares high, then a line of 3 squares on the ground, then a single point',
                 'Six steps: two machines, two arrows, order, row times column, sizes, rules']),
     'vi': dict(
         card='tấm bìa', stretch='S kéo giãn', turn='R quay', sign='tấm biển', now=['ban đầu', 'sau S', 'sau R'], shop='TRÀ  ĐƯỜNG  BỘT',
-        front='S trước, R sau', back='R trước, S sau', row='hàng 1 của A', col='cột 2 của B', entry='hàng 1, cột 2',
+        front='S trước, R sau', back='R trước, S sau', doors=['cửa trước', 'cửa sau'], row='hàng 1 của A', col='cột 2 của B', entry='hàng 1, cột 2',
         flow=['số giỏ', 'trà, đường, bột', 'khối lượng, giá'], count=['2 số', '3 số', '2 số'], out='ra', enter='vào',
         half='nửa vòng', full='trọn vòng', before='ngôi nhà', once='sau N', twice='sau N lần nữa',
         road=[('Hai cỗ máy', 'một băng chuyền'), ('Hai mũi tên', 'các cột của AB'), ('Thứ tự', 'đọc từ bên phải'),
               ('Hàng nhân cột', 'một phần tử'), ('Kích thước', 'số ở giữa phải khớp'), ('Quy tắc', 'ngoặc, I, giản ước')],
         titles=['Tấm bìa vuông có cây nến nằm đi từ phải sang trái qua máy kéo giãn và máy quay rồi thành tấm biển cao',
                 'Hai mũi tên ngắn lúc ban đầu, sau khi kéo giãn và sau khi quay, vẽ từ phải sang trái',
-                'Cửa hàng có cây nến cao và hẹp trên cột, và một cây nến thấp và rộng, béo như miếng phô mai',
+                'Cửa trước có cây nến cao và hẹp trên cột, cửa sau có cây nến thấp và rộng, béo như miếng phô mai',
                 'Hàng 1 của A và cột 2 của B được tô màu, cho ra phần tử 20 của tích',
                 'Số giỏ đi vào B, số trà, đường, bột đi từ B sang A, khối lượng và giá đi ra từ A',
                 'Ba cỗ máy A, B và C. Phía trên A và B chung một hộp. Phía dưới B và C chung một hộp',
-                'Tấm bìa có cây nến sau một, hai, ba và bốn lần quay một phần tư vòng',
-                'Một ngôi nhà, rồi một vạch trên mặt đất, rồi một điểm',
+                'Từ phải sang trái: tấm bìa có cây nến sau một, hai, ba và bốn lần quay một phần tư vòng',
+                'Từ phải sang trái: một ngôi nhà cao 3 ô, rồi một vạch dài 3 ô trên mặt đất, rồi một điểm',
                 'Sáu bước: hai cỗ máy, hai mũi tên, thứ tự, hàng nhân cột, kích thước, quy tắc']),
 }
 
@@ -121,20 +121,20 @@ def ride(t, num):
 
 
 def shop(t, num):
-    s = Sheet(700, 330)
-    s.rect(120, 60, 270, 230, SAND, INK, 2)
-    s.rect(120, 30, 270, 34, BLUE, INK, 2, opacity=.35)
-    s.text(255, 53, t['shop'], size=16, bold=True)
-    s.rect(270, 120, 90, 170, '#fff', INK, 2)
-    s.dot(346, 210, INK, 4)
-    s.rect(188, 90, 62, 200, '#fff', INK, 2)
-    candle(s, 192, 206, 54, GOOD)
-    s.text(219, 316, t['front'], size=15, bold=True)
-    s.rect(500, 90, 62, 200, '#fff', INK, 2)
-    candle(s, 420, 206, 110, BAD)
-    s.text(531, 316, t['back'], size=15, bold=True)
-    s.line(60, 290, 660, 290, INK, 2)
-    s.add(cat(318, 290, .5))
+    s = Sheet(700, 350)
+    s.rect(50, 60, 270, 230, SAND, INK, 2)
+    s.rect(50, 30, 270, 34, BLUE, INK, 2, opacity=.35)
+    s.text(185, 53, t['shop'], size=16, bold=True)
+    s.rect(390, 60, 270, 230, SAND, INK, 2)
+    for x, door, card, y, word in ((104, 200, GOOD, 206, t['front']), (464, 570, BAD, 179, t['back'])):
+        s.rect(door, 120, 80, 170, '#fff', INK, 2)
+        s.dot(door + 68, 210, INK, 4)
+        s.rect(x, 90, 62, 200, '#fff', INK, 2)
+        candle(s, x + 31 - 27 * (1 if card is GOOD else 2), y, 54, card)
+        s.text(185 if card is GOOD else 525, 336, word, size=15, bold=True)
+        s.text(185 if card is GOOD else 525, 314, t['doors'][card is BAD], size=15)
+    s.line(30, 290, 680, 290, INK, 2)
+    s.add(cat(240, 290, .5))
     return s
 
 
@@ -194,13 +194,13 @@ def powers(t, num):
     s = Sheet(700, 190)
     m = ONE
     for n, word in enumerate(('I', 'R', 'R²', 'R³', 'R⁴ = I')):
-        x = 36 + n * 136
+        x = 580 - n * 136  # from right to left, as the belt runs
         candle(s, x, 124, 84, m)
         s.text(x + 42, 152, word, bold=True, size=18)
         if n == 2 or n == 4:
             s.text(x + 42, 176, t['half'] if n == 2 else t['full'], size=15)
         if n < 4:
-            s.arrow(x + 92, 82, x + 128, 82, INK, 2.5)
+            s.arrow(x - 8, 82, x - 44, 82, INK, 2.5)
         m = product(TURN, m)
     return s
 
@@ -209,7 +209,7 @@ def vanish(t, num):
     s = Sheet(700, 210)
     m = ONE
     for n, word in enumerate((t['before'], t['once'], t['twice'])):
-        p = net(s, 60 + n * 230, 150, 40, (0, 3), (0, 3))
+        p = net(s, 520 - n * 230, 150, 40, (0, 3), (0, 3))  # from right to left
         points = [times(m, q) for q in HOUSE]
         if n == 0:
             s.poly([p(*q) for q in points], BLUE, BLUE, 2, .3)
@@ -218,8 +218,8 @@ def vanish(t, num):
         s.dot(*p(0, 0), BLUE if n == 2 else INK, 6)
         s.text(p(1.5, 0)[0], 190, word, bold=True)
         if n < 2:
-            s.arrow(p(3, 0)[0] + 25, 90, p(3, 0)[0] + 85, 90, INK, 2.5)
-            s.text(p(3, 0)[0] + 55, 76, 'N', bold=True, size=18)
+            s.arrow(p(0, 0)[0] - 25, 90, p(0, 0)[0] - 85, 90, INK, 2.5)
+            s.text(p(0, 0)[0] - 55, 76, 'N', bold=True, size=18)
         m = product(LOSE, m)
     return s
 

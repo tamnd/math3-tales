@@ -26,19 +26,19 @@ The professor turned the dials of the second machine until the windows showed ne
 
 ![Figure 2. The two short arrows go in, and the places where they land are written in the windows, one in each column.](figs/02-en.svg)
 
-Now Alice saw what the windows were saying. Read down the left column, 2 and 1, and you have the place where the first arrow landed. Read down the right column, $-1$ and 1, and you have the place where the second one landed. The four numbers do not talk about four things. They talk about two arrows.
+Now Alice saw what the windows were saying. Read down the left column, 2 and 1, and you have the place where the first arrow landed. Read down the right column, $-1$ and 1, and you have the place where the second one landed. So the four numbers are two landing places.
 
 A rectangle of numbers like this is called a **matrix**. We write it with a large letter and two brackets:
 
 $$A=\begin{pmatrix}2&-1\\1&1\end{pmatrix}$$
 
-It has two rows and two columns. Each number in it is an **entry**, and its address gives the row first and the column second. So $a_{12}$ is the entry in row 1 and column 2, which is $-1$, and $a_{21}$ is the entry in row 2 and column 1, which is $1$. It is worth being strict about this. A postman who mixes up the street and the house has a long day.
+It has two rows and two columns. Each number in it is an **entry**, and its address gives the row first and the column second. So $a_{12}$ is the entry in row 1 and column 2, which is $-1$, and $a_{21}$ is the entry in row 2 and column 1, which is $1$.
 
 ## Oliver writes to every point
 
 Two arrows were settled. But what about the arrow $(3,1)$, and all the others?
 
-Oliver was sure that each point needs an order of its own, and he sat down on an empty crate to write them. He began in a corner of the house and went along the bottom, a tenth of a square at a time. When the bell rang for tea he had written to thirty-one points, his pencil was as short as a bean, and between any two of his points there were still as many without an order as there had been in the morning.
+Oliver was sure that each point needs an order of its own, and he sat down on an empty crate to write them. He began in a corner of the house and went along the bottom and up one wall, a tenth of a square at a time. When the bell rang for tea he had written to thirty-one points, his pencil was as short as a bean, and between any two of his points there were still more points without an order than he could ever write to.
 
 ::: {.verse}
 **Oliver's List**
@@ -54,32 +54,34 @@ Oliver was sure that each point needs an order of its own, and he sat down on an
 | And the recipe's kept when the paper goes through.
 :::
 
-This is what Alice had seen. The arrow $(3,1)$ is not a stranger. It is three times the first short arrow and one time the second. If the machine keeps this recipe, then the arrow must land at three times the first column and one time the second:
+This is what Alice had seen. The arrow $(3,1)$ is three times the first short arrow and one time the second. She guessed that the machine keeps this recipe. Then the arrow must land at three times the first column and one time the second:
 
 $$A\begin{pmatrix}3\\1\end{pmatrix}=3\begin{pmatrix}2\\1\end{pmatrix}+1\begin{pmatrix}-1\\1\end{pmatrix}=\begin{pmatrix}5\\4\end{pmatrix}$$
 
-She put it in. It came out at $(5,4)$.
+She put it in to see whether she was right. It came out at $(5,4)$.
 
 ![Figure 3. The recipe is the same before and after the machine: three of the first arrow and one of the second.](figs/03-en.svg)
 
-So this is what a **matrix times a vector** means. (A vector is an arrow, or the list of its numbers.) The numbers of the vector say how much to take of each column. There is a shorter way to do the same sum, and most people use it: go along a row, multiply each entry by its partner in the vector, and add. The first row gives $2\cdot3+(-1)\cdot1=5$, and the second row gives $1\cdot3+1\cdot1=4$. The rows are quick for the hand. The columns tell you what is going on.
+So this is what a **matrix times a vector** means. (A vector is an arrow, or the list of its numbers.) The numbers of the vector say how much to take of each column. There is a shorter way to do the same sum, and most people use it: go along a row, multiply each entry by its partner in the vector, and add. The first row gives $2\cdot3+(-1)\cdot1=5$, and the second row gives $1\cdot3+1\cdot1=4$. The rows are quicker for the hand, and the columns show what happens to the arrows.
 
 ## The two promises
 
-But why does the machine keep the recipe? The professor opened the lid. There was no gear wheel that knew anything about houses. There was only the recipe: take so much of column one, take so much of column two, and add. Two promises follow from this.
+But why does the machine keep the recipe? The professor opened the lid. There was no gear wheel that knew anything about houses. There was only the recipe: take so much of column one, take so much of column two, and add.
+
+Two promises follow from this. The first one is about joining arrows. To join two arrows, put the second one at the tip of the first. The steps to the right add up, and so do the steps up: $(1,1)$ and $(2,0)$ joined are $(3,1)$. In the table, a letter in bold type such as $\mathbf x$ stands for a whole arrow.
 
 | Promise | In symbols | Why it holds |
 |---|---|---|
 | Join two arrows before the machine or after it, and the result is the same | $A(\mathbf x+\mathbf y)=A\mathbf x+A\mathbf y$ | The two recipes add up |
 | Make an arrow four times as long before the machine or after it, and the result is the same | $A(4\mathbf x)=4(A\mathbf x)$ | Four times as much of each column is four times the result |
 
-You can check the first promise with an old friend. The arrow $(3,1)$ is $(1,1)$ and $(2,0)$ joined. The machine sends $(1,1)$ to $(1,2)$ and $(2,0)$ to $(4,2)$, and joined these are $(5,4)$, the place where $(3,1)$ landed.
+You can check the first promise with the two arrows that we have just joined. The machine sends $(1,1)$ to $(1,2)$ and $(2,0)$ to $(4,2)$, and joined these are $(5,4)$, the place where $(3,1)$ landed.
 
-The second promise holds for each number, and not only for 4. A map with both promises is called **linear**. It also works the other way round. If some other machine, however strange inside, keeps both promises, then its results are fixed by what it does with the two short arrows. So it can be described by one matrix, and by only one.
+The second promise holds for each number, and not only for 4. A map with both promises is called **linear**. It also works the other way round. If some other machine, however strange inside, keeps both promises, then its results are fixed by what it does with the two short arrows, for each arrow is so much of the one and so much of the other. So it can be described by one matrix, and by only one.
 
-The promises can be seen on a sheet of squared paper. A straight line stays straight, because a walk of equal steps in one direction becomes a walk of equal steps in another direction. Lines that stood at equal distances still do. The squares can become leaning windows, but they all lean in the same way.
+The promises can be seen on a sheet of squared paper. A straight line stays straight, because a walk of equal steps in one direction becomes a walk of equal steps in another direction. (Only if these steps become 0 is nothing left of the line but a point. We shall soon meet a machine that can do this.) Lines that stood at equal distances still do. The squares can become leaning windows, but they all lean in the same way.
 
-![Figure 4. The net before and after the machine A. The origin stays, and each square becomes the same leaning window.](figs/04-en.svg)
+![Figure 4. The net before and after the machine A. The origin stays, and each square becomes the same leaning window. Blue lines run along the first arrow, orange lines along the second.](figs/04-en.svg)
 
 ## What the dials can do
 
@@ -94,7 +96,9 @@ The rest of the afternoon went on the dials. Oliver turned them, Alice wrote dow
 
 ![Figure 5. The same house after four machines. The dot is the origin.](figs/05-en.svg)
 
-The table also shows how to build a machine to order. Do not think about the house. Ask where the two short arrows should land, and write these places down as columns. Take a turn by an angle $\theta$. The first arrow has the length 1, so it lands on the circle with radius 1 around the origin. That point lies $\cos\theta$ to the right and $\sin\theta$ up, and this is all that the words cosine and sine mean here. The second arrow is a quarter turn ahead. A quarter turn sends each point $(x,y)$ to $(-y,x)$, as the machine in the third row of the table shows, so the second arrow lands at $(-\sin\theta,\cos\theta)$. The machine that turns is
+The table also shows how to build a machine to order. Do not think about the house. Ask where the two short arrows should land, and write these places down as columns. Take a turn by 30 degrees. The first arrow has the length 1, so its tip stays on the circle with radius 1 around the origin. If you draw it, you can measure where the tip lands: 0.87 to the right and 0.5 up. This is the first column. The second arrow is always a quarter turn ahead of the first. A quarter turn sends $(2,1)$ to $(-1,2)$, and each point $(x,y)$ to $(-y,x)$, as the machine in the third row of the table shows. So the second arrow lands at $(-0.5,\,0.87)$, and this is the second column.
+
+The number 0.87 is called the cosine of 30 degrees, and 0.5 is called the sine. They say how far to the right and how far up the tip lies. For an angle that is not yet chosen one writes the Greek letter $\theta$, theta, and the machine that turns by it is
 
 $$R_\theta=\begin{pmatrix}\cos\theta&-\sin\theta\\\sin\theta&\cos\theta\end{pmatrix}$$
 
@@ -104,11 +108,11 @@ $$R_\theta=\begin{pmatrix}\cos\theta&-\sin\theta\\\sin\theta&\cos\theta\end{pmat
 
 Then Oliver wanted something quite modest. The house should not lean or turn. It should move one square to the right. He tried the dials until his thumb was sore. The house grew, fell over and stood on its head, but its left corner stayed where it was, as if somebody had nailed it down.
 
-![Figure 7. What Oliver wanted, and why no machine of this kind can do it.](figs/07-en.svg)
+![Figure 7. What Oliver wanted, and what he got. For the blue house the windows showed 1.5 and 0 above, 1 and 1 below.](figs/07-en.svg)
 
 The nail is in the recipe. The origin is the point $(0,0)$, and its order says: nothing of column one, and nothing of column two. Whatever the columns are, nothing of both is $(0,0)$. So a matrix never moves the origin, and a plain slide to the right cannot be the work of a matrix. The same is true for everything that bends. A machine that makes a round wall out of a straight one breaks the promises, and no numbers in the windows will do it.
 
-(People who draw with computers still slide their houses with matrices. They give each point a third number that is always 1. Then the third column is always taken once, and it can hold the slide.)
+(People who draw with computers still slide their houses with matrices. They give each point a third number that is always 1. Then the third column is always taken once, and it can hold the slide. With the rows 1, 0, 1 and 0, 1, 0 and 0, 0, 1 the point $(1,2,1)$ goes to $(2,2,1)$, one square to the right.)
 
 ## Edmund brings his scales
 
@@ -148,7 +152,7 @@ That was the answer to Alice's question. Four numbers can send every point to it
 | How much of each goes on the plate.
 | What starts out even, even stays,
 | Though squares may lean in curious ways.
-| But none of each is nowhere new:
+| With none of either, none comes through:
 | The corner stays, as corners do.
 :::
 
@@ -193,6 +197,6 @@ A letter in bold type, such as $\mathbf x$, is a vector, and $x_1$ is its first 
 
 *Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", letter M, MacTutor, University of St Andrews.*
 
-**A fish goes through the machine.** In 1917, the zoologist D'Arcy Thompson drew a small ocean fish, *Argyropelecus olfersi*, on a net of squares. Then he drew the same outline again on a net whose axes met at an angle of 70 degrees. He wrote that the result was "a very good figure of an allied fish", called *Sternoptyx diaphana*, and he named the change a simple shear. The same leaning net is in Oliver's row of houses.
+**A fish goes through the machine.** In 1917, the zoologist D'Arcy Thompson drew a small ocean fish, *Argyropelecus olfersi*, on a net of squares. Then he drew the same outline again on a net whose axes met at an angle of 70 degrees. He wrote that the result was "a very good figure of an allied fish", called *Sternoptyx diaphana*, and he named the change a simple shear. It is the same kind of change as the shear in Oliver's row of houses.
 
 *Source: D'Arcy W. Thompson, On Growth and Form, Cambridge University Press, 1917, pages 748 and 749.*

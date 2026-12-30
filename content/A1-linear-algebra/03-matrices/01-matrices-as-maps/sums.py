@@ -44,6 +44,8 @@ if __name__ == '__main__':
     assert times(TURN, (2, 1)) == (-1, 2)
     assert times(PRESS, (1, 2)) == times(PRESS, (1, 0)) == (1, 0)
     c, s = turn(30)[0][0], turn(30)[1][0]
+    assert round(turn(30)[0][1], 2) == -.5 and round(turn(30)[1][1], 2) == .87
+    assert 2 * 10 + 1 * 10 + 1 == 31  # the bottom and one wall of the house, a tenth of a square at a time
     assert round(c, 2) == .87 and isclose(s, .5)
     assert all(isclose(a, b, abs_tol=1e-12) for r, t in zip(turn(90), TURN, strict=True) for a, b in zip(r, t, strict=True))
     assert times(SCALES, ORDER) == (9, 13)

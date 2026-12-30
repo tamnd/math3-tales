@@ -58,6 +58,7 @@ if __name__ == '__main__':
     assert STEPS * 4 * CORNERS == 2_000_000
     assert (STEPS - 1) * 8 + 4 * CORNERS == 400_032
     assert 1000 ** 3 == 10 ** 9 and 2 * 1000 ** 2 == 2_000_000
+    assert times(LOSE, (2, 3)) == (3, 0)
     # answers
     lean = ((1, 1), (0, 1))
     assert product(lean, lean) == ((1, 2), (0, 1)) and product(product(lean, lean), lean) == ((1, 3), (0, 1))

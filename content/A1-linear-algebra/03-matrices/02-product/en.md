@@ -34,15 +34,15 @@ The rule works for each pair $A$ and $B$. The first arrow lands at the first col
 
 ## Oliver takes the short way
 
-Oliver thought that this was a lot of riding for four numbers. He laid the two tables on top of each other and multiplied each number by the number under it: $0\cdot2$, then $-1\cdot0$, then $1\cdot0$, then $0\cdot1$. He set the dials to the results, sent the second card through, and waited at the tray.
+Oliver thought that this was a lot of riding for four numbers. He laid the two tables on top of each other and multiplied each number by the number under it: $0\cdot2$, then $-1\cdot0$, then $1\cdot0$, then $0\cdot1$. He set the dials to the results, sent an old card through, and waited at the tray.
 
 What came out was a very small dot.
 
 All four of his results were zero, and a machine with four zeros sends each point to the origin. You *can* multiply two tables entry by entry, and there are places where people do it. But it tells you nothing about two machines in a row, because an entry of $R$ does not wait for the entry of $S$ in the same window. It waits for whatever the first machine puts down in its slot.
 
-The second attempt went wrong in a more interesting way. Oliver carried the two real machines to the back door and put them on the ground side by side. He is used to books, so he began at the left. The card went through the turning machine first and through the stretching machine second. It was the same card and the same two machines.
+The second attempt went wrong in a more interesting way. Oliver carried the two real machines to the back door and put them on the ground side by side. He is used to books, so he began at the left. The card for the back door went through the turning machine first and through the stretching machine second. It had the same picture as the first card, and the machines were the same two.
 
-![Figure 3. The shop with its two signs. Both cards went through the same two machines.](figs/03-en.svg)
+![Figure 3. The two doors of the shop. Both cards went through the same two machines, but not in the same order.](figs/03-en.svg)
 
 ::: {.verse}
 **The Candle and the Cheese**
@@ -85,7 +85,7 @@ Where does the 20 come from? It is the weight of one baking box. A tin of tea we
 
 ![Figure 4. One entry of the product. Go along a row of the first matrix and down a column of the second one.](figs/04-en.svg)
 
-That is the rule for each entry: the entry of $AB$ in row $i$ and column $j$ is **row $i$ of $A$ times column $j$ of $B$**. Nobody invented it to annoy schoolchildren. The weight of a box is a sum over everything that is in the box, and the row and the column are the two lists for this sum.
+That is the rule for each entry: the entry of $AB$ in row $i$ and column $j$ is **row $i$ of $A$ times column $j$ of $B$**. The weight of a box is a sum over everything that is in the box, and the row and the column are the two lists for this sum.
 
 The same story shows when a product exists. The goods come out of $B$ and go into $A$, so both tables must speak of the same three goods. In numbers, the columns of $A$ and the rows of $B$ must be equally many. An $m\times n$ matrix times an $n\times p$ matrix is an $m\times p$ matrix, and the $n$ in the middle disappears. The scales times the scales is nonsense: weights and prices do not go into a slot that waits for tea, sugar and flour.
 
@@ -99,29 +99,31 @@ $$(AB)C=A(BC)$$
 
 ![Figure 6. Two ways to put three machines into boxes. The sheet goes through the same three machines in the same order.](figs/06-en.svg)
 
-So a product of three needs no brackets. The result does not care, but the work does. To multiply two tables with 1000 rows and 1000 columns, you need 1000 multiplications for each of a million entries, which makes a thousand million. If only one arrow wants to ride, let it ride. $B\mathbf x$ costs a million multiplications, $A$ times the result costs another million, and so $A(B\mathbf x)$ costs two million.
+So a product of three needs no brackets. The result is the same, but the work is not. To multiply two tables with 1000 rows and 1000 columns, you need 1000 multiplications for each of a million entries, which makes a thousand million. But if only one arrow $\mathbf x$ is to go through, there is no need to multiply the tables. $B\mathbf x$ costs a million multiplications, $A$ times the result costs another million, and so $A(B\mathbf x)$ costs two million.
 
-With many arrows it is the other way round. A dragon in an animated film may have 100,000 corners, and each corner is turned, stretched and tilted, let us say by five matrices. One by one, that is 2,000,000 multiplications. Multiply the five matrices first, for 32 multiplications, and each corner rides through one machine only. The whole dragon then costs 400,032. This has to happen again for each picture of the film, so it is worth the trouble.
+With many arrows it is the other way round. Think of a flat dragon in a cartoon. It may have 100,000 corners, and each corner is turned, stretched and tilted, let us say by five machines. A corner has two numbers, and a machine with four windows uses each window once, so this costs 4 multiplications. For the whole dragon that makes $5\cdot4\cdot100{,}000=2{,}000{,}000$.
+
+Now multiply the five matrices first. That takes four products, and each of them has four entries with 2 multiplications each, so the cost is $4\cdot8=32$. After that each corner goes through one machine only, and the whole dragon costs $32+400{,}000=400{,}032$. This has to happen again for each picture of the film, so it is worth the trouble.
 
 One machine can also stand on the belt many times. Then we write powers: $R^2=RR$ is a half turn, and $R^4$ is a full turn, after which everything is as it was before. The matrix that does nothing is called the **identity matrix** $I$. It has 1 on the **main diagonal**, which runs from the upper left to the lower right, and 0 in all other places, because each short arrow must land where it started. It plays the part of the number 1: $AI=A$ and $IA=A$.
 
-![Figure 7. The powers of the quarter turn. After four of them the card is back.](figs/07-en.svg)
+![Figure 7. The powers of the quarter turn, from right to left like the belt. After four of them the card is back.](figs/07-en.svg)
 
-There is one more habit from ordinary numbers that we must leave outside the shed. If a product of numbers is 0, one of them is 0. Now look at this machine. It takes the height of each point, lays it down to the right, and throws the rest away:
+There is one more habit from ordinary numbers that we must leave outside the shed. If a product of numbers is 0, one of them is 0. Now look at this machine. A point that is 3 squares high lands 3 squares to the right, on the ground. How far to the right it was before is lost:
 
 $$N=\begin{pmatrix}0&1\\0&0\end{pmatrix}\qquad N^2=\begin{pmatrix}0&0\\0&0\end{pmatrix}$$
 
-The first run leaves the house as a line on the ground. The line has no height, so the second run leaves nothing. But $N$ is not zero. For the same reason we cannot cancel: from $AB=AC$ it does not follow that $B=C$, because $A$ may have thrown away just the thing in which $B$ and $C$ differ. The machine $N$ throws the upper row of everything away:
+The first run leaves the house as a line on the ground. The line has no height, so the second run leaves nothing. But $N$ is not zero. For the same reason we cannot cancel: from $AB=AC$ it does not follow that $B=C$, because $A$ may have thrown away just the thing in which $B$ and $C$ differ. The machine $N$ moves the lower row of a table up, and the old upper row is thrown away:
 
 $$N\begin{pmatrix}1&2\\3&4\end{pmatrix}=N\begin{pmatrix}5&6\\3&4\end{pmatrix}=\begin{pmatrix}3&4\\0&0\end{pmatrix}$$
 
-![Figure 8. A house that goes through N twice. It becomes a line, and then a point.](figs/08-en.svg)
+![Figure 8. A house that goes through N twice, from right to left. It becomes a line as long as the house was high, and then a point.](figs/08-en.svg)
 
 ## The road so far
 
 ![Figure 9. From two machines on a belt to the rules of the product.](figs/09-en.svg)
 
-One machine can do the work of two, and which of them comes first does matter. The pillar has its slender candle. The fat one hangs at the back door to this day, and Edmund has started to sell cheese.
+One machine can do the work of two, and which of them comes first does matter. The pillar has its slender candle. The fat one hung at the back door for a day, and Edmund has sold cheese ever since.
 
 ::: {.verse}
 **Three on a Belt**
@@ -171,7 +173,7 @@ The sign $(AB)_{ij}$ means the entry of $AB$ in row $i$ and column $j$. To add t
 3. Somebody orders 3 breakfast boxes and 2 baking boxes. Find the weight and the price in two ways: first the goods and then the scales, and with $AB$ at once.
 
 ::: {.answers}
-**Answers.** 1. The upper right entry counts the shears: $L^2=\begin{pmatrix}1&2\\0&1\end{pmatrix}$, $L^3=\begin{pmatrix}1&3\\0&1\end{pmatrix}$, and $L^{10}$ has a 10 there. Each shear pushes the arrow $(0,1)$ one more square to the right. 2. $AB=\begin{pmatrix}4&6\\10&12\end{pmatrix}$ and $BA=\begin{pmatrix}2&4\\10&14\end{pmatrix}$. They are different. 3. The goods are $B(3,2)=(8,7,9)$, that is 8 tins, 7 bags and 9 sacks. The scales give $A(8,7,9)=(67,71)$. With $AB$ at once: $9\cdot3+20\cdot2=67$ kilograms and $13\cdot3+16\cdot2=71$ coins.
+**Answers.** 1. The upper right entry counts the shears: $L^2=\begin{pmatrix}1&2\\0&1\end{pmatrix}$, $L^3=\begin{pmatrix}1&3\\0&1\end{pmatrix}$, and $L^{10}$ has a 10 there. Each shear pushes the arrow $(0,1)$ one more square to the right. 2. $AB=\begin{pmatrix}4&6\\10&12\end{pmatrix}$ and $BA=\begin{pmatrix}2&4\\10&14\end{pmatrix}$. They are different. 3. The goods are $B(3,2)=(8,7,9)$ (we write the columns lying down here, to save space), that is 8 tins, 7 bags and 9 sacks. The scales give $A(8,7,9)=(67,71)$. With $AB$ at once: $9\cdot3+20\cdot2=67$ kilograms and $13\cdot3+16\cdot2=71$ coins.
 :::
 
 ## History notes
