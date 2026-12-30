@@ -47,7 +47,7 @@ Lại là cái sàn nhảy, chỉ khác là có sừng. Oliver nghĩ hai ý mu�
 
 ![Hình 2. Bò đực trắng và đen xếp thành hình vuông, bò đực đốm và nâu xếp thành hình tam giác. Đàn thật có nhiều hàng hơn.](figs/02-vi.svg)
 
-Hình vuông trước. Trong đàn nhỏ nhất, bò đực trắng và đen có $17\,826\,996$ con, tức là $4\cdot4\,456\,749$. Số bốn đã là số chính phương. Thừa số kia là $3\cdot11\cdot29\cdot4657$, bốn số nguyên tố khác nhau, mỗi số chỉ có mặt một lần. Mà trong một số chính phương, số nguyên tố nào cũng phải có mặt một số chẵn lần. Vậy $l$ phải mang theo cả bốn số ấy, rồi muốn thêm bình phương nào của riêng mình thì thêm: $l=4\,456\,749\,t^2$. Thử với số nhỏ thì $12\,l$ cũng vậy. Nó là $4\cdot3\,l$, và chỉ thành số chính phương khi $l$ bằng ba lần một số chính phương.
+Hình vuông trước. Trong đàn nhỏ nhất, bò đực trắng và đen có $17\,826\,996$ con, tức là $4\cdot4\,456\,749$. Số bốn đã là số chính phương. Thừa số kia là $3\cdot11\cdot29\cdot4657$, bốn số nguyên tố khác nhau, mỗi số chỉ có mặt một lần. Mà trong một số chính phương, số nguyên tố nào cũng phải có mặt một số chẵn lần. Vậy $l$ phải mang theo cả bốn số ấy, rồi muốn thêm bình phương nào của riêng mình thì thêm: $l=4\,456\,749\,t^2$.
 
 Giờ đến hình tam giác. Từ sàn nhảy ta đã biết tám tam giác bằng nhau thêm một viên gạch thì thành hình vuông. Vậy bò đực đốm và nâu xếp được thành tam giác nếu tám lần số con cộng $1$ là số chính phương. Số con là $11\,507\,447\,l$. Ta thay $l$ bằng điều vừa tìm được, gọi cạnh của hình vuông ấy là $h$, và hai ý muốn nhập lại làm một:
 

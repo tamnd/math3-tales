@@ -18,7 +18,7 @@ A small help: only the second window needs a test. The wheel turns if $x+ym$ is 
 ::: {.play #three-windows}
 ![](figs/01-en.svg)
 
-**Can you bring a 1 into the third window, and in how many turns?** Before you begin, say how many turns you expect for thirteen fields. The person who built the wheel needed five.
+**Can you bring a 1 into the third window, and in how many turns?** Before you begin, say how many turns you expect for thirteen fields.
 
 On paper it goes like this. Write the start for thirteen fields in a row: $4$, $1$, $3$. Choose a number $m$ for which $4+1\cdot m$ is a multiple of $3$. The next row is $(4m+13)/3$, $(4+m)/3$ and $(m^2-13)/3$. Go on with the new row in the same way: $xm+13y$, then $x+ym$, both divided by the old miss without its sign, and $m^2-13$ divided by the old miss with its sign. Stop when the third number is $1$.
 :::
@@ -34,7 +34,7 @@ Read on after you have tried it. These are two ways for thirteen fields. On the 
 | 4 | 2 | 256, 71, 3 | 5 | 256, 71, 3 |
 | 5 | 4 | 649, 180, 1 | 4 | 649, 180, 1 |
 
-The careless way arrives too, and just as early. A second-best place only makes a detour round one window. No way with the handle between $1$ and $20$ needs fewer than five turns; the computer has tried them all. But if you often put the handle far from the root, the third number becomes large, and then the good places lie so far apart that there may be none left on the handle. So the rule "near to the root" is there to keep you from getting lost.
+The careless way arrives too, and just as early. A second-best place only takes you round by another pair. No way with the handle between $1$ and $20$ needs fewer than five turns; the computer has tried them all. But if you often put the handle far from the root, the third number becomes large, and then the good places lie so far apart that there may be none left on the handle. So the rule "near to the root" is there to keep you from getting lost.
 
 For sixty-one fields the handle goes $7$, $9$, $6$, $9$, $7$, $8$, $8$, $7$, $9$, $6$, $9$, $7$, $8$. That is thirteen turns, and at the end the giant stands in the windows. Here too there is no quicker way.
 

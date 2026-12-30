@@ -47,7 +47,7 @@ It was the dance floor again, only with horns. Oliver thought that this would ma
 
 ![Figure 2. White and black bulls in a square, dappled and brown ones in a triangle. The real herds have more rows.](figs/02-en.svg)
 
-First the square. In the smallest herd the white and the black bulls are $17{,}826{,}996$, and that is $4\cdot4{,}456{,}749$. The four is a square already. The other factor is $3\cdot11\cdot29\cdot4{,}657$, four different primes, each of them only once. In a square each prime must stand an even number of times. So $l$ has to bring all four of them along, and may then add a square of its own: $l=4{,}456{,}749\,t^2$. In small it is the same with $12\,l$. It is $4\cdot3\,l$, and it becomes a square only if $l$ is three times a square.
+First the square. In the smallest herd the white and the black bulls are $17{,}826{,}996$, and that is $4\cdot4{,}456{,}749$. The four is a square already. The other factor is $3\cdot11\cdot29\cdot4{,}657$, four different primes, each of them only once. In a square each prime must stand an even number of times. So $l$ has to bring all four of them along, and may then add a square of its own: $l=4{,}456{,}749\,t^2$.
 
 Now the triangle. We know from the dance floor that eight equal triangles and one tile make a square. So the dappled and the brown bulls form a triangle if eight times their number and $1$ is a square. Their number is $11{,}507{,}447\,l$. We put in what we have just learned about $l$, call the side of that square $h$, and the two wishes have become one:
 

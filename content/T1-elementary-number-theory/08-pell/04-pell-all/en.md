@@ -91,7 +91,7 @@ Let him try. Multiply $17+6\sqrt8$ by itself and you get $577+204\sqrt8$. That i
 
 ![Figure 4. Above, the powers of the seed (3, 1). Below, the powers of (17, 6): each second answer is missing.](figs/04-en.svg)
 
-Where does the proof break? Take the answer $(99,\ 35)$ and divide it by $17+6\sqrt8$, down as far as it will go. One lands on $(3,\ 1)$, between $1$ and $33.97$. This time somebody lives below the seed. All depends on it that the seed is the smallest answer. Whoever begins with another one gets only a part of the hill, and nothing in his list will tell him so.
+Where does the proof break? Take the answer $(99,\ 35)$ and divide it by $17+6\sqrt8$, down as far as it will go. One lands on $(3,\ 1)$, between $1$ and $33.97$. This time somebody lives below the seed. Everything depends on the seed being the smallest answer. Whoever begins with another one gets only a part of the hill, and nothing in his list will tell him so.
 
 ## Six times the last, less the one before
 

@@ -18,7 +18,7 @@ Mách nhỏ: chỉ cần thử ô thứ hai. Nếu $x+ym$ là bội của độ 
 ::: {.play #three-windows}
 ![](figs/01-vi.svg)
 
-**Bạn có đưa được số 1 vào ô thứ ba không, và mất mấy lượt?** Trước khi bắt đầu, hãy nói xem với mười ba thửa ruộng bạn đoán là mấy lượt. Người làm ra bánh xe cần năm lượt.
+**Bạn có đưa được số 1 vào ô thứ ba không, và mất mấy lượt?** Trước khi bắt đầu, hãy nói xem với mười ba thửa ruộng bạn đoán là mấy lượt.
 
 Không có máy thì làm trên giấy. Viết thành một hàng các số ban đầu của mười ba thửa ruộng: $4$, $1$, $3$. Chọn một số $m$ sao cho $4+1\cdot m$ là bội của $3$. Hàng tiếp theo là $(4m+13)/3$, $(4+m)/3$ và $(m^2-13)/3$. Từ hàng mới lại làm như thế: tính $xm+13y$ và $x+ym$, cả hai chia cho độ lệch cũ bỏ dấu, rồi $m^2-13$ chia cho độ lệch cũ có giữ dấu. Khi số thứ ba là $1$ thì dừng.
 :::

@@ -63,7 +63,7 @@ Trong các số nguyên tố chia $4$ dư $1$ thì không số nào làm ta th�
 **Thiếu một**
 
 | "Thêm một, bớt một, khác gì?"
-| Anh Cả vừa nói vừa đi đẩy xe.
+| Anh cả vừa nói vừa đi đẩy xe.
 | Bà rằng: "Đọc lại mà nghe,
 | Ba thửa thì chịu, chẳng hề có đâu."
 | "Ba mươi bốn, thử đã lâu?"

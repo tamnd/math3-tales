@@ -77,7 +77,7 @@ Bây giờ giả sử người em út đúng, và ở giữa hai vạch nào đ�
 
 Mà ở đó không có ai. Một số lớn hơn $1$ thì thuộc về một cặp có cả hai cạnh lớn hơn $0$. (Hình trong gương của nó bằng $1$ chia cho nó, nên nằm giữa $0$ và $1$. Tổng của hai số là $2x$, hiệu là $2y\sqrt8$, và cả hai đều dương.) Vậy $y$ ít nhất bằng $1$. Khi ấy $x$ ít nhất bằng $3$, và số đang xét ít nhất là $5{,}83$. Thấp hơn thì không còn chỗ.
 
-Vậy là không có người lạ nào. **Mỗi đáp số đều là một lũy thừa của đáp số nhỏ nhất.** Alice chưa xem một số nào giữa $36$ và $1225$, thế mà cô biết nhiều hơn người em út, người đã xem gần hết các số ấy. Anh biết rằng trong quãng mình đã đi qua không có sàn nào. Cô biết điều đó cho cả cây thước, mà cây thước thì không có đầu cuối.
+Vậy là không có người lạ nào. **Mỗi đáp số đều là một lũy thừa của đáp số nhỏ nhất.** Alice chưa xem một số nào giữa $36$ và $1225$, thế mà cô biết nhiều hơn người em út, người đã xem gần hết các số ấy. Anh biết rằng trong quãng mình đã đi qua không có sàn nào. Cô biết điều đó cho cả cây thước, mà cây thước thì dài vô tận.
 
 Với mọi $d$ không phải số chính phương, ta cũng lập luận được như thế. Bởi vậy, đáp số nhỏ nhất với $y>0$ được gọi là **nghiệm cơ bản**. Cả ngọn đồi mọc lên từ nó.
 
