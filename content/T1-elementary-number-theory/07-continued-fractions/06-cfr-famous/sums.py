@@ -82,6 +82,15 @@ if __name__ == '__main__':
     c = convergents(E[:9])
     print([(p, q, round(p / q - e, 6)) for p, q in c])
     assert c[:6] == [(2, 1), (3, 1), (8, 3), (11, 4), (19, 7), (87, 32)]
+    assert floors(Fraction(19, 7)) == [2, 1, 2, 2] and convergents(E[:5])[-1] == (19, 7) and convergents(E[:8])[-1] == (193, 71) and E[5] == 4 and E[8] == 6
+    assert abs(193 / 71 - e) < .00003
+    for n in (1, 2, 5, 100):  # interest on interest: each kind is less than half of the one before
+        kinds = [1.0]
+        for k in range(n):
+            kinds.append(kinds[-1] * (n - k) / ((k + 1) * n))
+        assert abs(sum(kinds) - (1 + 1 / n)**n) < 1e-9 and kinds[1] == 1
+        assert all(b < a / 2 or a == 0 for a, b in zip(kinds[1:], kinds[2:], strict=False))
+    assert Fraction('3.14155') < Fraction(pi) < Fraction('3.14165')
     for card in CARDS:
         print(card, floors(Fraction(card)))
     for low, high in (('3.14159', '3.14160'), ('3.14159265', '3.14159266'), ('3.1415926535', '3.1415926536')):

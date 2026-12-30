@@ -8,7 +8,7 @@ from sums import CARDS, LAW, PI, SHARES, E, floors
 GREEN = '#398d76'
 TEXT = {
     'en': dict(
-        coins='coins after one year', times='payments in a year', guest='the guest', floor='floor', bet='bet', ends='ends: 355/113', repeats='repeats for ever', goes='goes on: the number pi',
+        coins='coins after one year', times='payments in a year', guest='the number pi', floor='floor', bet='bet', ends='ends: 355/113', repeats='repeats for ever', goes='goes on: the number pi',
         next='the next floor is', rest='the rest t', pi='pi, a thousand floors', law='the law of chance', more='> 4',
         road=[('The coin', 'a law without repetition'), ('Two cards', 'which floors are certain'), ('The biscuits', 'not 4 but 14'), ('One beginning', 'and three ways'), ('A thousand floors', 'the shares of chance'), ('The map', 'ends, repeats, neither')],
         titles=['Five bars: 2, 2.25, 2.441, 2.613 and 2.715 coins, and above them a line at 2.718',
@@ -20,7 +20,7 @@ TEXT = {
                 'Bars for the shares of 1, 2, 3, 4 and larger floors of pi, with a dot for the law near the top of each bar',
                 'Six steps: the coin, two cards, the biscuits, one beginning, a thousand floors, the map']),
     'vi': dict(
-        coins='số đồng sau một năm', times='số lần trả lãi trong năm', guest='vị khách', floor='tầng', bet='cược', ends='dừng: 355/113', repeats='lặp lại mãi', goes='đi tiếp: số pi',
+        coins='số tiền sau một năm (đồng)', times='số lần trả lãi trong năm', guest='số pi thật', floor='tầng', bet='cược', ends='dừng: 355/113', repeats='lặp lại mãi', goes='đi tiếp: số pi',
         next='tầng kế tiếp là', rest='phần dư t', pi='số pi, một nghìn tầng', law='luật may rủi', more='> 4',
         road=[('Đồng tiền', 'quy luật không lặp lại'), ('Hai tấm danh thiếp', 'tầng nào chắc chắn'), ('Đĩa bánh quy', 'không phải 4 mà 14'), ('Một đoạn đầu', 'và ba ngả đường'), ('Một nghìn tầng', 'tỉ lệ của may rủi'), ('Tấm bản đồ', 'dừng, lặp, hay không')],
         titles=['Năm thanh: 2; 2,25; 2,441; 2,613 và 2,715 đồng, phía trên là đường kẻ ở mức 2,718',
@@ -81,8 +81,11 @@ def biscuits(t, num):
         s.cell(74 + 58 * i, 70, 50, 54, a, BLUE, .2, bold=True)
         s.text(99 + 58 * i, 148, 5 + i, GREY, size=15)
     x = 74 + 58 * 7 + 20
-    s.cell(x, 20, 54, 54, 4, GREY, .12, GREY)
-    s.line(x + 8, 66, x + 46, 28, ORANGE, 3)
+    s.cell(x, 20, 54, 54, '', GREY, .12)
+    s.line(x + 4, 70, x + 50, 24, ORANGE, 2)
+    s.line(x + 4, 24, x + 50, 70, ORANGE, 2)
+    s.dot(x + 27, 47, '#f3f3f3', 15)
+    s.text(x + 27, 54, 4, INK, size=22, bold=True)
     s.text(x + 66, 54, t['bet'], GREY, 'start', size=15)
     s.cell(x, 92, 54, 54, PI[12], ORANGE, .5, bold=True)
     s.text(x + 27, 170, 12, GREY, size=15)
