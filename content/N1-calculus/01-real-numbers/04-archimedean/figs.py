@@ -217,7 +217,7 @@ def tar(t, num):
             s.arrow(at(b) + 24, y - 16, at(prints[2]) - 24, y - 16, BLUE, 2)
     s.text(at(71.25), 128, t['tar'], bold=True)
     for m in (71.1, 71.4):
-        s.line(at(m), 102, at(m), 222, GREY, 1.5, '4 4')
+        s.line(at(m), 102, at(m), 176, GREY, 1.5, '4 4')
         s.text(at(m), 270, num(m, 2), size=16, bold=True)
     s.text(690, 292, t['metres'], GREY, at='end', size=15)
     return s
