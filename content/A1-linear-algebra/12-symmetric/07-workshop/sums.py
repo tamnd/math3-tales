@@ -63,6 +63,10 @@ if __name__ == '__main__':
     # bowls: the marble finds the fourth one on one line only
     assert [min(kind(b)) for b in BOWLS] == [1, -1, 0, -1] and kind(BOWLS[3]).count(-1) == 1 and kind(BOWLS[3])[10] == -1 and kind(BOWLS[3])[9] == 0
     assert [a * c - b * b for a, b, c in BOWLS] == [8, -3, 0, -4] and round(slope(BOWLS[3], 150), 1) == -.2
+    # the paper test on the second bowl gives exactly 0 at 105 and at 165 degrees
+    assert [i * 15 for i, v in enumerate(kind(BOWLS[1])) if v == 0] == [105, 165] and (round(cos(radians(15)), 2), round(sin(radians(15)), 2)) == (.97, .26)
+    # no other result of the four bowls is as small as 0.05
+    assert min(abs(slope(b, 15 * i)) for b in BOWLS for i in range(12) if abs(slope(b, 15 * i)) > 1e-9) > .05
     # puzzle 1: 6 and 2
     assert times([[4, 2], [2, 4]], (1, 1)) == (6, 6) and times([[4, 2], [2, 4]], (1, -1)) == (2, -2)
     # puzzle 2: a matrix with these two arrows, and it is not symmetric

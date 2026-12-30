@@ -129,11 +129,11 @@ def guesses(t, num):
         for x in (x0, x0 + 196):
             s.line(x, y0 - 78, x, y0, INK, 5)
         for j, v in enumerate(g):
-            x, far = x0 + 38 + 52 * j, 40 * v / max(g)
-            s.rect(x - 13, y0 - 26, 26, 18, '#fff', GREY, 1.3, 3)  # the place of rest
-            s.rect(x - 13 + far, y0 - 26, 26, 18, '#a5744f', INK, 1.2, 3, opacity=.75)
-            for side in (-7, 7):
-                s.dot(x + far + side, y0 - 5, INK, 4)
+            x, far = x0 + 34 + 52 * j, 28 * v / max(g)
+            s.rect(x - 9, y0 - 24, 18, 16, '#fff', GREY, 1.3, 3)  # the place of rest
+            s.rect(x - 9 + far, y0 - 24, 18, 16, '#a5744f', INK, 1.2, 3)
+            for side in (-5, 5):
+                s.dot(x + far + side, y0 - 4, INK, 3.5)
             s.line(x, y0 - 62, x, y0 - 30, PALE, 1.5)
             s.arrow(x, y0 - 50, x + far, y0 - 50, colour, 4, head=10)
         s.text(x0 + 98, 184, t['score'] if i < 2 else f"{t['score']}, {t['exact']}", '#555', size=15)

@@ -42,6 +42,7 @@ The door from Chapter 11 is this question: why does the matrix of the best answe
 | 12.6 | The Rayleigh quotient measures how far an arrow is stretched along its own line | The longest result wins | A sheet of clay with 24 arrows |
 | 12.6 | It depends on the direction only | A longer arrow gets a larger number | The arrow in a tall pointed hat |
 | 12.6 | It is a weighted average of the eigenvalues, so its limits are the largest and the smallest one | You must test each direction | A bar in two colours |
+| 12.6 | If the image of an arrow starts in the next round, the score climbs to the largest eigenvalue | With a million rows you must try each direction | Four rounds from 3 to 3.97 |
 | 12.6 | The second direction is the best one at a right angle to the first | The second best is beside the best | A place for the second winner |
 | 12.6 | A guess of a direction with a small error gives a number with a much smaller error, and each guess is a bound | A poor guess gives a poor number | Ten degrees beside the top |
 | 12.6 | The Jacobi method turns two axes at a time until the matrix is diagonal | You need the characteristic polynomial | Two turns for a 3 × 3 matrix |
@@ -53,10 +54,10 @@ The door from Chapter 11 is this question: why does the matrix of the best answe
 | 12.1 Arrows That Need No Imaginary Numbers | A potter who has not spoken since a Tuesday | What do the teapots do when nobody holds them? |
 | 12.2 The Concert of the Right Angles | Oliver conducts two teapots with a spoon | Can a table of numbers have a shape? |
 | 12.3 Which Way Does the Egg Like to Lie? | A parcel without its egg | What does a minus sign do to a plate of soup? |
-| 12.4 The Bowl That Brings the Marble Home | The only critic whom Frederick trusts is a marble | How do you find the root of a matrix? |
+| 12.4 The Bowl That Brings the Marble Home | The only critic whom Frederick trusts is a marble | How do you find something like a root for a matrix? |
 | 12.5 The Mould in Two Halves | A jug whose halves are exactly the same | Which direction does a machine like best? |
 | 12.6 The Search for the Strongest Direction | Twenty-four arrows that all want to win | What can you find out about axes with two keys and a piece of string? |
-| Workshop: Two Keys, Three Eggs and a Marble | Clay does not like to let go of a potter | What are the axes of a machine that is not symmetric? |
+| Workshop: Two Keys, Three Eggs and a Marble | The clay of a whole chapter is hard to wash off | What are the axes of a machine that is not symmetric? |
 
 ## What the draft had to have
 

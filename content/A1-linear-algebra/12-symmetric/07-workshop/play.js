@@ -141,7 +141,7 @@ Tales.start('marble-test', (box, lang) => {
   function judge(good) {
     const [a, b, c] = BOWLS[n], t = a * c - b * b, truth = t > 0;
     moving++; done = true; if (good === truth) right++;
-    const sums = vi ? ` Hai định thức con chính là ${num(a, 0)} và ${num(t, 0)}.` : ` The two corner determinants are ${num(a, 0)} and ${num(t, 0)}.`;
+    const sums = vi ? ` Hai định thức con chính góc trái là ${num(a, 0)} và ${num(t, 0)}.` : ` The two corner determinants are ${num(a, 0)} and ${num(t, 0)}.`;
     if (truth) {
       note = (good ? (vi ? 'Đúng, đây là một chiếc bát tốt.' : 'Right, this is a good bowl.') : vi ? 'Tiếc quá, chiếc bát này tốt mà. Đi theo đường nào cũng là lên dốc.' : 'What a pity, this bowl was good. It goes up on every line.') + sums;
       at = 0; draw(); return;

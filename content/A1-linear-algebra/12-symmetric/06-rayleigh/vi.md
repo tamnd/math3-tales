@@ -111,7 +111,7 @@ Khi ba xe dao động, trị riêng nhỏ nhất ứng với kiểu dao động 
 | $(2;3;2)$: xe giữa đi xa hơn | $10/17\approx0{,}588$ |
 | dao động thật $(1;\sqrt2;1)$ | $2-\sqrt2\approx0{,}586$ |
 
-![Hình 5. Ba phỏng đoán về dao động chậm nhất. Mỗi mũi tên cho biết xe đi sang phải bao xa. Chẳng điểm số nào thấp hơn điểm số của dao động thật.](figs/05-vi.svg)
+![Hình 5. Ba phỏng đoán về dao động chậm nhất. Ô trắng là chỗ xe đứng yên lúc đầu, mũi tên cho biết xe đi sang phải bao xa. Chẳng điểm số nào thấp hơn điểm số của dao động thật.](figs/05-vi.svg)
 
 Phỏng đoán thứ hai thì trẻ con cũng nghĩ ra được, vậy mà chỉ sai chưa tới một phần hai trăm. Ta còn luôn biết sai về phía nào. Chẳng điểm số nào thấp hơn trị riêng nhỏ nhất, nên trong hai phỏng đoán, số nhỏ hơn là số tốt hơn. Người ta cũng ước lượng như thế để biết một cây cầu sẽ đung đưa chậm đến đâu, từ khi cầu còn chưa xây.
 

@@ -3,7 +3,7 @@ title: Two Keys, Three Eggs and a Marble
 form: 2
 ---
 
-Clay does not like to let go of a potter. So Frederick needs a long time to wash his hands, and that is time enough for three experiments. The first needs two keys and some string, the second a pencil, and the third an egg box and a marble. Before each one, say aloud what you expect. If nobody heard it, it does not count.
+The clay of a whole chapter is hard to wash off. Frederick will stand at the basin for some time, and that is time enough for three experiments. The first needs two keys and some string, the second a pencil, and the third an egg box and a marble. Before each one, say aloud what you expect.
 
 ## The laboratory
 
@@ -19,7 +19,7 @@ Stretch a string between the backs of two chairs, but not quite tight. Hang two 
 
 ![Figure 1. Left: the string with the two keys, seen from the front. Right: the three ways to begin, seen from above. The arrows show how far each key is pulled aside.](figs/01-en.svg)
 
-The third row is the strange one. But look at the other two first. The string carries a push from one key to the other, and it carries it both ways alike. So the matrix of the two keys is symmetric. Because the keys are alike too, the two numbers on the diagonal are equal: $\begin{pmatrix}a&b\\b&a\end{pmatrix}$. Such a matrix has the axes $(1,1)$ and $(1,-1)$, whatever $a$ and $b$ are. A swing that begins on an axis stays on it.
+The third row is the strange one. But look at the other two first. The string carries a push from one key to the other, and it carries it both ways alike. So the matrix of the two keys is symmetric. Because the keys are alike too, the two numbers on the diagonal are equal: $\begin{pmatrix}a&b\\b&a\end{pmatrix}$. It sends $(1,1)$ to $(a+b,\,a+b)$ and $(1,-1)$ to $(a-b,\,b-a)$. So its axes are $(1,1)$ and $(1,-1)$, whatever $a$ and $b$ are. A swing that begins on an axis stays on it.
 
 The first key alone lies on no axis. But it is a sum of two arrows that do:
 
@@ -76,10 +76,19 @@ In an egg box you can see the shape. On a bowl of clay it is often too slight fo
 ::: {.play #marble-test}
 ![](figs/05-en.svg)
 
-**The marble decides.** Does the marble come back to the middle from every line? Turn the dashed line and let the marble go. If you think that it comes back from all of them, keep the bowl. If there is a line from which it does not come back, the bowl goes into the tub and is clay again. There are four bowls. *On paper:* draw a circle and twelve lines through its middle, with $15$ degrees between them. On each line take the point at distance $1$ from the middle, and put its coordinates into $x^2+4xy+y^2$. Colour the line blue if the result is positive and orange if it is negative.
+**The marble decides.** Does the marble come back to the middle from every line? A groove along the dashed line keeps the marble on it. Turn the line and let the marble go. If you think that it comes back from all of them, keep the bowl. If there is a line from which it does not come back, the bowl goes into the tub and is clay again. There are four bowls. *On paper:* draw a circle with a radius of $10$ centimetres and twelve lines through its middle, with $15$ degrees between them. Where a line meets the circle, measure $x$ and $y$ with a ruler and divide them by $10$. At $15$ degrees you get about $(0.97,0.26)$. Put the two numbers into the height of the bowl. If the result is positive, the marble comes back, and you colour the line blue. If it is negative, the marble runs away, and the line becomes orange. If it is $0$, the marble stays where it is, and the line stays white. A ruler is never exact, so take a result below $0.05$ in size as $0$.
 :::
 
-If you kept the fourth bowl, do not be sad. All four numbers of its matrix are positive, and on ten of the twelve lines the marble comes home. On one it stays where it is, and on one it runs away, slowly. Whoever tests only a few lines can always miss the bad one. The sums miss nothing: $4\cdot8-6^2=-4$ is negative, so there is a way down.
+These are the matrices of the four bowls, with their heights:
+
+| Bowl | Matrix | Height at $(x,y)$ |
+|---|---|---|
+| 1 | $\begin{pmatrix}3&1\\1&3\end{pmatrix}$ | $3x^2+2xy+3y^2$ |
+| 2 | $\begin{pmatrix}1&2\\2&1\end{pmatrix}$ | $x^2+4xy+y^2$ |
+| 3 | $\begin{pmatrix}1&1\\1&1\end{pmatrix}$ | $x^2+2xy+y^2$ |
+| 4 | $\begin{pmatrix}4&6\\6&8\end{pmatrix}$ | $4x^2+12xy+8y^2$ |
+
+If you kept the fourth bowl, do not be sad. All four numbers of its matrix are positive, and on ten of the twelve lines the marble comes home. At $135$ degrees it stays where it is, and only at $150$ degrees it runs away, slowly. Whoever tests a few lines can miss the bad one. The determinant finds it without any test: $4\cdot8-6^2=-4$ is negative, so there is a way down.
 
 ## Puzzles
 
@@ -89,8 +98,8 @@ If you kept the fourth bowl, do not be sad. All four numbers of its matrix are p
 4. An egg has the equation $2x^2+2xy+2y^2=3$. Which way does it lie, and how long and how wide must its box be?
 5. The museum has answered three letters. The value is $4$ at $(1,0)$, again $4$ at $(0,1)$, and $6$ at $(1,1)$. Find the whole expression. Which way does this egg lie?
 6. For $A=\begin{pmatrix}3&1\\1&3\end{pmatrix}$, use the axes to find where $A^5$ sends the arrow $(2,0)$, without multiplying a matrix by itself.
-7. Cut $\begin{pmatrix}4&2\\2&5\end{pmatrix}$ into two halves $LL^{\mathsf T}$. How small may you make the $5$ before the cut fails?
-8. A symmetric matrix with two rows has the eigenvalues $8$ and $3$. An arrow has the score $7.9$. What share of it, measured in squares, belongs to the winner, and by about how many degrees does it miss the winner?
+7. Cut $\begin{pmatrix}4&2\\2&5\end{pmatrix}$ into two halves $LL^{\mathsf T}$. Which numbers may stand in the place of the $5$, if the matrix is to be a bowl?
+8. A symmetric matrix with two rows has the eigenvalues $8$ and $3$. An arrow of length $1$ has the shadows $u$ on the winner and $v$ on the loser, so that $u^2+v^2=1$. Its score is $7.9$. How large is $u^2$, and by about how many degrees does the arrow miss the winner?
 9. Take $M=\begin{pmatrix}1&4\\0&1\end{pmatrix}$, which is not symmetric. Is $M^{\mathsf T}M$ symmetric? Is it a bowl?
 
 ::: {.answers}
@@ -101,9 +110,9 @@ If you kept the fourth bowl, do not be sad. All four numbers of its matrix are p
 3. A bowl, because $3\cdot3-1^2=8$ and $3$ are positive. A trough, because it is $(x+y)^2$, which is $0$ along $(1,-1)$. A saddle, because $1\cdot2-3^2=-7$. At $(1,-1)$ it has the value $-3$.
 4. The matrix $\begin{pmatrix}2&1\\1&2\end{pmatrix}$ has $3$ on $(1,1)$ and $1$ on $(1,-1)$. The half axes are $\sqrt{3/3}=1$ and $\sqrt{3/1}\approx1.73$. The box is about $3.46$ long, in the direction $(1,-1)$, and $2$ wide.
 5. At $(1,0)$ only the number in front of $x^2$ is left, and at $(0,1)$ only the one in front of $y^2$. At $(1,1)$ all three are added, so the one in front of $xy$ is $6-4-4=-2$. The expression is $4x^2-2xy+4y^2$. The eigenvalue is $3$ on $(1,1)$ and $5$ on $(1,-1)$, so the egg is long in the direction $(1,1)$.
-6. $(2,0)=(1,1)+(1,-1)$. Five times $4$ gives $4^5=1024$ on the first axis, and five times $2$ gives $2^5=32$ on the second. The result is $1024\,(1,1)+32\,(1,-1)=(1056,992)$.
-7. $L=\begin{pmatrix}2&0\\1&2\end{pmatrix}$. If $s$ stands in the place of the $5$, the last number of $L$ is $\sqrt{s-1}$. For $s=1$ it is $0$, and the bowl has become a trough. So $s$ must stay above $1$.
-8. Let $s$ be the share. Then $8s+3(1-s)=7.9$, so $s=0.98$. The shadow on the winner is $\sqrt{0.98}\approx0.99$ of the length, and this is an angle of about $8$ degrees.
+6. $(2,0)=(1,1)+(1,-1)$. On the first axis each step multiplies by $4$, and five steps make $4^5=1024$. On the second axis each step multiplies by $2$, and five steps make $2^5=32$. The result is $1024\,(1,1)+32\,(1,-1)=(1056,992)$.
+7. $L=\begin{pmatrix}2&0\\1&2\end{pmatrix}$. If $s$ stands in the place of the $5$, the last number of $L$ is $\sqrt{s-1}$. For $s=1$ it is $0$, and the bowl has become a trough. So $s$ may be any number above $1$, but not $1$ itself.
+8. The score is $8u^2+3v^2$ with $v^2=1-u^2$. So $8u^2+3(1-u^2)=7.9$, and $u^2=0.98$. The shadow on the winner is $u=\sqrt{0.98}\approx0.99$, and this is an angle of about $8$ degrees.
 9. Yes: $M^{\mathsf T}M=\begin{pmatrix}1&4\\4&17\end{pmatrix}$. It is a bowl, because $1$ and $1\cdot17-4^2=1$ are positive. Keep this matrix. The next chapter needs it.
 :::
 
@@ -123,31 +132,31 @@ If you kept the fourth bowl, do not be sad. All four numbers of its matrix are p
 
 | He drew a table, line by line,
 | And folded it along its spine.
-| Each number met itself, and so
+| Each number met its twin, and so
 | The rest is what you've come to know:
 |
-| Its axes cross as corners do,
-| At a right angle, two by two.
-| An arrow there, when all is done,
-| Still lies along the selfsame one.
+| Its axes meet as walls should do,
+| With corners that are square and true.
+| An arrow there may shrink or grow,
+| But off its line it will not go.
 |
 | If every eigenvalue's more
 | Than nought, no marble leaves the floor.
 | But let one minus slip inside,
 | And soup will find the way to slide.
 |
-| A bowl will split in halves that show
-| Each other's shape, above, below.
-| And if you want the strongest way,
-| A rough guess has a lot to say.
+| A bowl will split in halves that pass
+| For one half and its looking glass.
+| And if you seek the strongest way,
+| Point with your thumb, and mind the clay.
 :::
 
 ## The next door
 
-Frederick came back with clean hands. Under his arm he had the machine with the numbers $1$, $4$, $0$ and $1$, the one with which the contest had gone wrong. It is not symmetric. It has only one line on which arrows keep their direction, and one line makes no right angle. After all that Alice had learned in this chapter, such a machine has no perpendicular axes, and that would be the end of the story.
+Frederick came back with clean hands. Under his arm he had the machine with the numbers $1$, $4$, $0$ and $1$, the one with which the contest had gone wrong. It is not symmetric. It has only one line on which arrows keep their direction, and no second one that could cross it at a right angle. After all that Alice had learned in this chapter, such a machine has no perpendicular axes, and that would be the end of the story.
 
 Out of curiosity she laid a round sheet of clay into it. The sheet came out as a long, thin oval. She turned it round on the table and measured it. It was an oval like any other, with a longest line and a shortest one, and the two crossed at a right angle.
 
-![Figure 4. The machine is not symmetric, and yet a circle comes out as an ellipse with two perpendicular axes.](figs/06-en.svg)
+![Figure 4. The machine is not symmetric, and yet a circle comes out as an ellipse with two perpendicular axes. The short one is so short that the glass below shows it four times as large.](figs/06-en.svg)
 
-So there were axes after all, but whose? No arrow on them had kept its direction. They must have been two other arrows of the circle before. Frederick wrote an address on a slip of paper: the concert hall, ask for Eleanor. What are the axes of a machine that is not symmetric?
+So there were axes after all, but whose? No arrow on them had kept its direction. They must have been two other arrows of the circle before. Frederick wrote an address on a slip of paper: the concert hall, ask for Eleanor, the pianist. What are the axes of a machine that is not symmetric?

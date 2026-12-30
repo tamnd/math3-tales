@@ -15,7 +15,7 @@ Oliver đẩy thử ấm nâu sang phải một bước. Ấm xanh cũng nhúc n
 
 Muốn trả lời thì phải có số. Trong truyện này, **cú đẩy** là độ dời, cho biết mỗi xe được đưa đi mấy bước. Alice đẩy hai xe đến chỗ mới, giữ yên ở đó, và để ý xem mỗi tay phải dùng bao nhiêu lực. Hai lực ấy là **lời đáp** cho cú đẩy. Lò xo dài hơn hay ngắn hơn bình thường một bước thì kéo hoặc ép với một lực bằng $1$. Sang phải mang dấu cộng, sang trái mang dấu trừ.
 
-Đầu tiên cô chỉ dời ấm nâu sang phải một bước. Lò xo bên trái bị kéo dài, lò xo ở giữa bị nén ngắn. Cả hai đều muốn đưa ấm nâu về chỗ cũ, nên tay này phải giữ bằng một lực $2$. Lò xo ở giữa còn ép sang ấm xanh. Muốn ấm xanh đứng yên trên vạch, tay kia phải ép nó về bên trái, tức là một lực $-1$.
+Đầu tiên cô chỉ dời ấm nâu sang phải một bước. Lò xo bên trái bị kéo giãn, lò xo ở giữa bị nén ngắn. Cả hai đều muốn đưa ấm nâu về chỗ cũ, nên tay này phải giữ bằng một lực $2$. Lò xo ở giữa còn ép sang ấm xanh. Muốn ấm xanh đứng yên trên vạch, tay kia phải ép nó về bên trái, tức là một lực $-1$.
 
 Rồi cô chỉ dời ấm xanh, và gặp lại đúng những số ấy, có điều đổi chỗ: $-1$ ở ấm nâu và $2$ ở ấm xanh. Hai lần thử ấy cho hai cột của một ma trận:
 

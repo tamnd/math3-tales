@@ -111,7 +111,7 @@ When the carts swing, the smallest eigenvalue belongs to the slowest swing. What
 | $(2,3,2)$: the middle one goes further | $10/17\approx0.588$ |
 | the exact swing $(1,\sqrt2,1)$ | $2-\sqrt2\approx0.586$ |
 
-![Figure 5. Three guesses for the slowest swing. Each arrow shows how far the cart goes to the right. No score is below that of the exact swing.](figs/05-en.svg)
+![Figure 5. Three guesses for the slowest swing. The white boxes are the places of rest, and each arrow shows how far its cart goes to the right. No score is below that of the exact swing.](figs/05-en.svg)
 
 A child could make the second guess, and it is off by less than one part in two hundred. And you always know on which side the error is. No score can be below the smallest eigenvalue, so the smaller of two guesses is the better one. In the same way you can estimate how slowly a bridge will swing before it is built.
 

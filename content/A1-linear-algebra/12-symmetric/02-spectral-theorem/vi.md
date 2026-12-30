@@ -90,7 +90,7 @@ Nhân thẳng với ma trận cũng ra như vậy: $2\cdot3-1=5$ và $-3+2\cdot1
 
 Mũi tên nào cũng làm được như thế, vậy là ta biết ma trận làm gì rồi. Nó làm ba việc nối tiếp nhau, và mỗi việc có một ma trận riêng.
 
-Lấy hai vector riêng với độ dài bằng $1$, viết thành các cột của ma trận $Q$. Đặt hai trị riêng lên đường chéo chính của ma trận $\Lambda$, các chỗ khác đều là số không:
+Lấy hai vector riêng với độ dài bằng $1$, viết thành các cột của ma trận $Q$. Đặt hai trị riêng lên đường chéo chính của ma trận $\Lambda$, các chỗ khác đều là số $0$:
 
 $$Q=\frac1{\sqrt2}\begin{pmatrix}1&1\\1&-1\end{pmatrix},\qquad \Lambda=\begin{pmatrix}1&0\\0&3\end{pmatrix}$$
 
