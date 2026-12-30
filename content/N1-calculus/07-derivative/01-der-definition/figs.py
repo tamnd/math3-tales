@@ -9,18 +9,18 @@ from sums import STEPS, average, cube, way
 
 MILLER = ('nell', dict(h=142, coat='#7d6247', hair='#cfc8b8'))
 TEXT = {
-    'en': dict(titles=['The channel with the marks of the seconds', 'Averages before and behind the wheel', 'Lines through two points and the tangent', 'The way and its derivative', 'Two tangents of the third power', 'The steps of the tale'],
-               gate='gate', wheel='place of the wheel', sec='s', before='before the wheel', after='behind the wheel', speed='speed at the instant 10',
-               times=['1 second', '1 tenth', '1 hundredth'], secant=['from 4 to 10: slope 1.4', 'from 7 to 10: slope 1.7'], tangent='tangent: slope 2', way='way (m)', deriv='speed (m/s)', time='time (s)',
+    'en': dict(titles=['The channel with the marks of the seconds', 'Averages before and after the wheel', 'Lines through two points and the tangent', 'The distance and its derivative', 'Two tangents of the third power', 'The steps of the tale'],
+               gate='gate', wheel='place of the wheel', sec='s', before='before the wheel', after='after the wheel', speed='level line: 2 m/s, the speed at t = 10',
+               times=['1 second', '1 tenth', '1 hundredth'], secant=['from 4 to 10: slope 1.4', 'from 7 to 10: slope 1.7'], tangent='tangent: slope 2', way='distance (m)', deriv='speed (m/s)', time='time (s)',
                slope='slope 2', height='height 2', again='meets again at −2', touch='touches at 1', cross='crosses at 0', level='tangent at 0', road=[
-                   ('Marks', 'way after each second'), ('An average', 'way divided by time'), ('Shorter and shorter', 'before and after'), ('Not at the instant', '0/0 gives no answer'),
+                   ('Marks', 'place at each second'), ('An average', 'distance over time'), ('Shorter and shorter', 'before and after'), ('Not at the instant', '0/0 gives no answer'),
                    ('Closing in', 'the limit for h to 0'), ('The derivative', 'slope of the tangent')]),
-    'vi': dict(titles=['Cái máng với dấu phấn của từng giây', 'Các số trung bình trước và sau bánh xe', 'Các đường thẳng qua hai điểm và tiếp tuyến', 'Quãng đường và đạo hàm', 'Hai tiếp tuyến của lũy thừa bậc ba', 'Các bước của câu chuyện'],
-               gate='cửa nước', wheel='chỗ đặt bánh xe', sec='s', before='trước bánh xe', after='sau bánh xe', speed='tốc độ tại khoảnh khắc 10',
+    'vi': dict(titles=['Cái máng với dấu phấn của từng giây', 'Tốc độ trung bình trước và sau bánh xe', 'Các đường thẳng qua hai điểm và tiếp tuyến', 'Quãng đường và đạo hàm', 'Hai tiếp tuyến của lũy thừa bậc ba', 'Các bước của câu chuyện'],
+               gate='cửa nước', wheel='chỗ đặt bánh xe', sec='s', before='trước bánh xe', after='sau bánh xe', speed='đường ngang: 2 m/s, tốc độ tại t = 10',
                times=['1 giây', '1 phần mười', '1 phần trăm'], secant=['từ 4 đến 10: độ dốc 1,4', 'từ 7 đến 10: độ dốc 1,7'], tangent='tiếp tuyến: độ dốc 2', way='quãng đường (m)', deriv='tốc độ (m/s)', time='thời gian (s)',
-               slope='độ dốc 2', height='độ cao 2', again='gặp lại ở −2', touch='chạm ở 1', cross='cắt qua ở 0', level='tiếp tuyến tại 0', road=[
-                   ('Dấu phấn', 'chỗ đến sau mỗi giây'), ('Số trung bình', 'đường chia thời gian'), ('Ngắn dần', 'phía trước và phía sau'), ('Không đúng lúc ấy', '0/0 không trả lời'),
-                   ('Khép dần', 'giới hạn khi h về 0'), ('Đạo hàm', 'độ dốc tiếp tuyến')]),
+               slope='độ dốc 2', height='độ cao 2', again='gặp lại tại −2', touch='chạm tại 1', cross='cắt qua tại 0', level='tiếp tuyến tại 0', road=[
+                   ('Dấu phấn', 'chỗ đến sau mỗi giây'), ('Tốc độ trung bình', 'đường chia thời gian'), ('Ngắn dần', 'phía trước và phía sau'), ('Không đúng lúc ấy', '0/0 không trả lời'),
+                   ('Tiến dần tới 2', 'giới hạn khi h về 0'), ('Đạo hàm', 'độ dốc tiếp tuyến')]),
 }
 
 
@@ -47,8 +47,8 @@ def channel(s, lang, t, num):
 
 def averages(s, lang, t, num):
     s.line(60, 160, 660, 160, ORANGE, 3)
-    s.text(350, 24, t['speed'] + ': 2', bold=True)
-    s.line(350, 34, 350, 154, ORANGE, 1.5, '4 4')
+    s.text(350, 24, t['speed'], bold=True)
+    s.text(48, 166, '2', bold=True)
     for side, xs, colour in ((-1, (110, 210, 300), BLUE), (1, (590, 490, 400), INK)):
         for k, (h, px) in enumerate(zip(STEPS, xs, strict=True)):
             v = float(average(way, 10, side * h))
@@ -108,8 +108,10 @@ def third(s, lang, t, num):
     s.line(*p(-2.25, -8.75), *p(3, 7), ORANGE, 2.5)
     for a in (1, -2):
         s.dot(*p(a, cube(a)), ORANGE)
-    s.text(p(1, 1)[0] + 12, p(1, 1)[1] + 42, t['touch'], at='start')
-    s.text(p(-2, -8)[0] + 24, p(-2, -8)[1] + 10, t['again'], at='start')
+    s.text(p(1, 1)[0] + 16, p(1, 1)[1] + 12, t['touch'], at='start')
+    s.text(p(-2, -8)[0] - 6, p(-2, -8)[1] + 30, t['again'], at='start')
+    for i in (-2, -1, 1, 2):
+        s.text(p(i, 0)[0] + (8 if i == 1 else 0), 200 + (18 if i > 0 else -10), str(i).replace('-', '−'), GREY, size=14)
     q = s.plane(540, 200, 110, (-1, 1), (-1, 1), unit_y=130, grid=False, numbers=False)
     s.line(410, 200, 670, 200, ORANGE, 3)
     s.curve([q(i / 50, cube(i / 50)) for i in range(-54, 55)])

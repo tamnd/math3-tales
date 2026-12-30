@@ -7,35 +7,35 @@ by: "The stopwatch, as a witness"
 
 The letter had two pages. On the first, the wheelwright asked after the miller, after her mule, and after a cake that he had been given last winter. On the second he asked one question. The old mill wheel had gone to pieces, he was making a new one, and a wheel is made for one speed. *How fast is the water at the instant when it reaches the wheel? Not on average, please. I have begun to saw.*
 
-The miller, a broad woman with flour in her eyebrows, read this aloud to her three guests. Then she gave Alice the pen. Alice wrote "Dear Sir, the speed is", and there she stopped, and the ink dried. In one instant a drop of water is in one place. It does not go anywhere. How can it be fast there?
+The miller, a broad woman with flour in her eyebrows, read this aloud to her three guests, Alice, Oliver and Professor Abel. Then she gave Alice the pen. Alice wrote "Dear Sir, the speed is", and there she stopped, and the ink dried. In one instant a drop of water is in one place. It does not go anywhere. How can it be fast there?
 
 ## Ten metres, one metre, a hand's breadth
 
-One can measure, at least. The water comes down a straight channel of planks, ten metres long from the gate to the place of the wheel. The wheel is gone now, so nothing is in the way, and behind its place the channel goes on. The miller pulled up the gate, a cork rode on the first water, and Oliver ran beside it with a piece of chalk. Alice held a stopwatch and called out each full second, and at each call he marked the place of the cork.
+One can measure, at least. The water comes down a straight channel of planks, ten metres long from the gate to the place of the wheel. The wheel is gone now, so nothing is in the way, and after its place the channel goes on. The miller pulled up the gate, a cork rode on the first water, and Oliver ran beside it with a piece of chalk. Alice held a stopwatch and called out each full second, and at each call he marked the place of the cork. Here are some of the marks.
 
 | Seconds | 0 | 1 | 2 | 3 | 5 | 9 | 10 | 11 | 12 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | Metres | 0 | 0.1 | 0.4 | 0.9 | 2.5 | 8.1 | 10 | 12.1 | 14.4 |
 
-![Figure 1. The channel and the marks of the first ten seconds. The cork needs exactly ten seconds to the place of the wheel.](figs/01-en.svg)
+![Figure 1. The channel and the marks of the first ten seconds. The cork needs exactly ten seconds to the place of the wheel. The marks of the seconds 1 and 2 have no names, because they are so close together.](figs/01-en.svg)
 
-All the marks obey one rule: after $t$ seconds the cork is $\frac{t^2}{10}$ metres from the gate. We take it that the rule also holds between the marks. Call the way $f(t)$, so $f(t)=\frac{t^2}{10}$, and $f(10)=10$ is the place of the wheel.
+All the marks obey one rule: after $t$ seconds the cork is $\frac{t^2}{10}$ metres from the gate. We take it that the rule also holds between the marks. Call the distance $f(t)$, so $f(t)=\frac{t^2}{10}$, and $f(10)=10$ is the place of the wheel.
 
-An **average speed** is a way divided by the time for it. For the whole channel it is ten metres in ten seconds, $1$ metre a second. But in the first seconds the cork had crept, and at the end Oliver had to run. So this number is too small for the end, and the wheel stands at the end. It is better to take only the last second, or the last tenth of a second, or a hundredth. Nobody's thumb is so quick, but the rule is.
+An **average speed** is a distance divided by the time for it. For the whole channel it is ten metres in ten seconds, $1$ metre a second. But in the first seconds the cork had crept, and at the end Oliver had to run. So this number is too small for the end, and the wheel stands at the end. It is better to take only the last second, or the last tenth of a second, or a hundredth. No thumb is that quick, but the rule $f(t)=\frac{t^2}{10}$ gives us the numbers.
 
-| Time for it | Way before the wheel | Average | Way behind the wheel | Average |
+| Time for it | Distance before the wheel | Average | Distance after the wheel | Average |
 |---|---:|---:|---:|---:|
 | 1 second | 1.9 m | 1.9 | 2.1 m | 2.1 |
 | 1 tenth | 0.199 m | 1.99 | 0.201 m | 2.01 |
 | 1 hundredth | 0.01999 m | 1.999 | 0.02001 m | 2.001 |
 
-![Figure 2. The averages before the wheel come up to 2, and the averages behind it come down to 2. The heights are not to scale.](figs/02-en.svg)
+![Figure 2. The level line stands for 2 metres a second. The averages before the wheel come up to it, and the averages after the wheel come down to it. The heights are not to scale.](figs/02-en.svg)
 
 Now one can see it coming. From both sides the averages close in on one number, and that number is $2$. We call it the speed of the cork *at the instant* $10$.
 
 ## The shortest time of all
 
-Oliver had an idea that would save the rest of the table. If a short time is good and a shorter time is better, then the best time is none at all. He pressed the two buttons of the watch together. Way: nothing. Time: nothing. He divided the one by the other, and then he reported that the cork had stood still.
+Oliver had an idea that would save the rest of the table. If a short time is good and a shorter time is better, then the best time is none at all. He pressed the two buttons of the watch together. Distance: nothing. Time: nothing. He divided the one by the other, and then he reported that the cork had stood still.
 
 ::: {.verse}
 **The Quickest Thumb**
@@ -47,7 +47,7 @@ Oliver had an idea that would save the rest of the table. If a short time is goo
 |
 | He pressed them both in one great press,
 | And nothing lay between.
-| No way, no time. And who can guess
+| No road, no time. And who can guess
 | What speed the watch has seen?
 :::
 
@@ -57,15 +57,15 @@ So we must stay away from the instant, but we may come as near as we like. Let $
 
 $$\frac{f(10+h)-f(10)}h=\frac{\frac{(10+h)^2}{10}-10}h=\frac{2h+\frac{h^2}{10}}h=2+\frac h{10}.$$
 
-In the last step we divided by $h$, and for that $h$ must not be $0$. Now the whole table is in one short term. For no $h$ do we get $2$, and yet we lose no bet about it. The miller says how near it has to be, for example within one thousandth. Alice answers with a time: each $h$ that is less than one hundredth in size, on either side. Such an answer exists for each distance that the miller can name. In Chapter 5 that was the meaning of a **limit**.
+In the last step we divided by $h$, and for that $h$ must not be $0$. Now the whole table is in one short term. No $h$ gives exactly $2$, for the piece $\frac h{10}$ is always there. But it can be made as small as anybody likes. The miller tries it out. "Within one thousandth of two!" she says. Alice answers: take less than one hundredth of a second, before or after, and $\frac h{10}$ is less than one thousandth. "Within one millionth!" Then take less than a hundred thousandth of a second. Whatever nearness the miller names, Alice has a time for it. In Chapter 5 that was the meaning of a **limit**, and here the limit is $2$.
 
-Such an average, the change of the way divided by the change of the time, is called a **difference quotient**. The number on which the difference quotients close in for $h\to0$ is the **derivative** of $f$ at $10$. We write $f'(10)=2$ and say "f prime of ten".
+Such an average, the change of the distance divided by the change of the time, is called a **difference quotient**. We write $h\to0$ when $h$ comes as near to $0$ as we like without being $0$. The limit of the difference quotients for $h\to0$ is the **derivative** of $f$ at $10$. We write $f'(10)=2$ and say "f prime of ten".
 
-Before the instant and after it, both sides must agree on the same number. Suppose somebody holds a board into the channel just behind the place of the wheel, and at the instant $10$ the cork hits it and stays there. Then the averages before are still $1.9$, $1.99$ and $1.999$, but after it they are all $0$. There is no number for both sides, and so the derivative at $10$ does not exist. If it exists, $f$ is called **differentiable** at this place.
+Before the instant and after it, both sides must agree on the same number. Suppose somebody holds a board into the channel just after the place of the wheel, and at the instant $10$ the cork hits it and stays there. Then the averages before are still $1.9$, $1.99$ and $1.999$, but after it they are all $0$. There is no number for both sides, and so the derivative at $10$ does not exist. If it exists, $f$ is called **differentiable** at this place.
 
 ## A slope and a second curve
 
-Draw the way of the cork upwards and the time to the right. A difference quotient is then the slope of the straight line through two points of the curve: so much up, divided by so much to the right. When the second point slides towards the first, the line turns, and it settles on a last position. This last line goes through the point and has the slope $f'(10)$. It is the **tangent line**.
+Draw the distance of the cork upwards and the time to the right. A difference quotient is then the slope of the straight line through two points of the curve: so much up, divided by so much to the right. When the second point slides towards the first, the line turns, and its slope comes as near as we like to $f'(10)$. The line through the point with exactly the slope $f'(10)$ is the **tangent line**.
 
 ![Figure 3. Lines through the point of the instant 10 and a second point. The nearer the second point, the nearer the line comes to the tangent, which has the slope 2.](figs/03-en.svg)
 
@@ -77,9 +77,9 @@ $$f'(a)=\frac a5.$$
 
 At $5$ seconds the cork has the speed $1$ metre a second, and at $12$ seconds $2.4$. So each instant now has its own number, and the derivative is a function itself. We can draw it below the first curve. Where the upper curve is steep, the lower one is high.
 
-![Figure 4. Above, the way of the cork. Below, its derivative. The slope of the upper curve at a time is the height of the lower one at the same time.](figs/04-en.svg)
+![Figure 4. Above, the distance of the cork. Below, its derivative. The slope of the upper curve at a time is the height of the lower one at the same time.](figs/04-en.svg)
 
-The cork is not the only thing that changes. For six functions the division can be done in the same way, and what is left is easy to read when $h$ goes to $0$.
+The cork is not the only thing that changes. For other quantities one likes to write $x$ instead of $t$. Take $x^2$ at a place $a$. The change is $(a+h)^2-a^2=2ah+h^2$, divided by $h$ it is $2a+h$, and for $h\to0$ only $2a$ is left. Here is the same for five more functions.
 
 | Function | Difference quotient at $a$ | Derivative at $a$ |
 |---|---|---|
@@ -90,7 +90,7 @@ The cork is not the only thing that changes. For six functions the division can 
 | $\frac1x$, with $a\ne0$ | $-\frac1{a(a+h)}$ | $-\frac1{a^2}$ |
 | $\sqrt x$, with $a>0$ | $\frac1{\sqrt{a+h}+\sqrt a}$ | $\frac1{2\sqrt a}$ |
 
-What stands still has the speed $0$. What goes evenly has the same speed everywhere. For $\frac1x$ the minus sign says that it gets smaller. In the last row there was a trick: one multiplies the top and the bottom of the quotient by the sum of the two roots, and then the top is just $h$.
+For $\frac1x$ the minus sign says that the value gets smaller. In the last row there was a trick: one multiplies the top and the bottom of the quotient by the sum of the two roots, and then the top is just $h$.
 
 ## Once is not a rule
 
@@ -98,9 +98,9 @@ At school one draws a tangent to a circle, and it touches the circle once. Olive
 
 ![Figure 5. The third power. On the left its tangent at 1 meets the curve again. On the right its tangent at 0 crosses the curve.](figs/05-en.svg)
 
-A tangent is known by its slope at one place. What it does elsewhere is not its business.
+So a tangent is known only by its point and its slope there. Farther away it may meet the curve as often as it likes.
 
-Everybody who reads a speed uses this. A bicycle computer measures how long the wheel takes for one turn, and divides. That is an average over about two metres. The shorter the piece, the better the number on the little screen agrees with the derivative, and the rider hardly ever asks which of the two she is looking at.
+The number on a bicycle computer has the same story. The computer measures how long the wheel takes for one turn, and divides. That is an average over about two metres. The shorter the piece, the better the number on the little screen agrees with the speed at the instant.
 
 ## The road so far
 
@@ -109,15 +109,15 @@ Everybody who reads a speed uses this. A bicycle computer measures how long the 
 ::: {.verse}
 **What the Wheelwright Asked**
 
-| An instant holds no inch of way,
-| It holds no bit of time.
-| So hear what its two neighbours say.
-| One number likes to climb,
+| An instant holds no inch of ground
+| And not one bit of time.
+| So ask the instants just around.
+| Before it, numbers climb,
 |
-| The other number likes to fall,
-| And both come near to two.
-| They never stand on it at all,
-| But nothing else will do.
+| And after it the numbers fall.
+| Come closer yet! They do
+| Leave room between them, after all,
+| For just one number: two.
 :::
 
 Alice finished the sentence: "Dear Sir, the speed is $2$ metres a second." The miller counted the words and sent the mule to the post.
@@ -145,7 +145,7 @@ The limit asks about all small $h$, positive and negative, but never about $h=0$
 | Difference quotient | The cork between two calls | The average speed, the slope between two points |
 | $\frac00$ | Both buttons in one press | A warning: the instant alone gives no answer |
 | Derivative | Two rows of numbers that close in on 2 | The speed at one instant |
-| Tangent | The way of the cork if it kept its speed | A straight line for a crooked one |
+| Tangent | The path in the drawing if the cork kept its speed | A straight line for a crooked one |
 | $f'$ as a function | The second curve below the first | All the speeds at once |
 
 ## Think about it
