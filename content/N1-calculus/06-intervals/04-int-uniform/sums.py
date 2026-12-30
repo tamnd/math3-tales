@@ -1,47 +1,62 @@
-"""Every number of N1 6.4 that a reader can check."""
+"""Every number of N1 6.4 that a reader can check: the ropes on the path of 6.1, the wall 100/x, and four slopes."""
 import runpy
 from fractions import Fraction as F
-from math import sqrt
+from math import isqrt, sqrt
 from pathlib import Path
 
-path = runpy.run_path(str(Path(__file__).parent.parent/'01-int-ivt'/'sums.py'))
-H, GAP, LONG, height = path['H'], path['GAP'], path['LONG'], path['height']
-STAFF, ROPE = 4, 8
-# the differences from pole 32 down to pole 16, eight metres at a time, in the order in which they are measured
-LOG = [height(x-ROPE)-height(x) for x in range(32*GAP, 16*GAP, -ROPE)]
+path = runpy.run_path(str(Path(__file__).parent.parent / '01-int-ivt' / 'sums.py'))
+H, height, places = path['H'], path['height'], path['places']
+ROPE, SIGN = 30, F(3, 10)                                                        # metres: the rope that was meant, and the rope and the board that came
 
 
-def worst(rope):
-    """The largest difference in height between the two ends of a rope, anywhere on the whole path."""
-    return max(abs(height(x+rope)-height(x)) for x in range(0, LONG-rope+1))
+def good(a, e=10):
+    """The longest rope at the place a of the path: nearer than this, each height differs from the height at a by less than e."""
+    return min(abs(p - a) for h in (height(a) - e, height(a) + e) for p in places(h))
 
 
-def wall(a, e=F(1, 2)):
-    """The longest rope that is right at the place a in front of the Ice Wall, where the height is 1/x and the staff has the length e."""
-    d = e*a*a/(1+e*a)
-    assert 1/(a-d)-1/a == e and 1/a-1/(a+d) < e
-    return d
+def wall(x):
+    """The height in metres at x kilometres from the missing end."""
+    return 100 / x
+
+
+def near(a, e=10):
+    """The longest rope on the wall, in kilometres. The side toward the missing end decides, because the wall is steeper there."""
+    return e * a * a / (100 + e * a)
 
 
 if __name__ == '__main__':
-    assert 32*GAP//2 == 512 == 16*GAP and len(LOG) == 512//ROPE == 64 and 64*3 == 3*60+12
-    # the trial at the door: from pole 64 down to pole 63
-    assert [height(LONG)-height(LONG-r) for r in (32, 16, 8)] == [14, 7, F(7, 2)] and 14-STAFF == 10 and 7-STAFF == 3
-    # the steepest piece is between pole 52 and pole 59, and there the rope of eight metres is just right
-    assert [i for i in range(64) if H[i+1]-H[i] == 16] == list(range(52, 59)) and (worst(32), worst(16), worst(ROPE)) == (16, 8, STAFF)
-    # the day: 24 times up, then 40 times down
-    ups, downs = [d for d in LOG if d > 0], [d for d in LOG if d < 0]
-    assert LOG == ups+downs and (len(ups), len(downs)) == (24, 40) and (sum(ups), sum(downs)) == (33, -74)
-    assert 993+33 == 1026 == H[26] and 1026-74 == 952 == H[16] and 32*GAP-24*ROPE == 26*GAP
-    assert abs(LOG[24]) == F(1, 2)
-    # the Ice Wall
-    assert [round(float(wall(F(a, 100)))*100, 1) for a in (85, 50, 30)] == [25.4, 10.0, 3.9]
-    for k in range(1, 50):
-        assert 1/F(1, k+1)-1/F(1, k) == 1 and F(1, k)-F(1, k+1) == F(1, k*(k+1))
-    # with an end at ten centimetres one rope is right for all places
-    d = F(1, 200)/(1+F(1, 20))
-    assert all(1/F(a, 1000)-1/(F(a, 1000)+d) < F(1, 2) for a in range(100, 990))
-    # the puzzles
-    assert all(abs(F(x, 100)**2-F(x+5, 100)**2) <= F(1, 10) for x in range(0, 96))
-    assert abs(100.05**2-100**2-10.0025) < 1e-9
-    assert abs(sqrt(.01)-.1) < 1e-12 and all(sqrt(k/1000+.01)-sqrt(k/1000) <= .1+1e-12 for k in range(0, 991))
+    # the path: 16 metres on 50 is the steepest, so 10 metres need 31.25
+    assert [round(float(good(a)), 2) for a in (1300, 1600, 2200, 2800)] == [133.33, 71.43, 45.45, 31.25]
+    assert max(abs(b - a) for a, b in zip(H, H[1:], strict=False)) == 16 and F(10, 16) * 50 == F('31.25')
+    assert min(good(a) for a in range(0, 3201, 10)) == F('31.25') and ROPE < 31.25
+    assert all(abs(height(x + ROPE) - height(x)) <= F(96, 10) for x in range(0, 3171, 5))
+    signs = len(range(0, 3201, ROPE))
+    assert signs == 107
+    # the fence
+    assert [SIGN * k for k in (0, 106)] == [0, F('31.8')] and signs * SIGN == F('32.1') and height(F('31.8')) == F('803.18')
+    assert sum(height(SIGN * k) < F('800.5') for k in range(signs)) == 17 and SIGN * 100 == ROPE
+    # the wall
+    for a, metres in ((F(1), 90.9), (F(1, 2), 23.8), (F(3, 10), 8.74), (F(1, 10), .99), (F(1, 100), .01)):
+        d = near(a)
+        assert wall(a - d) - wall(a) == 10 and wall(a) - wall(a + d) < 10 and abs(float(d) * 1000 - metres) < .05
+    assert [round(float(wall(a))) for a in (F(1), F(1, 2), F(3, 10), F(1, 10), F(1, 100))] == [100, 200, 333, 1000, 10000]
+    assert [round(1000 * float(F(1, n) - F(1, n + 1)), 2) for n in (1, 10, 32, 100)] == [500, 9.09, .95, .1]
+    # two walkers at 1/n and 1/(n+1) kilometres
+    for n in (1, 10, 32, 100):
+        a, b = F(1, n), F(1, n + 1)
+        assert wall(b) - wall(a) == 100
+    assert F(1000, 32 * 33) < 1 < F(1000, 31 * 32) and F(1000, 316 * 317) < F(1, 100) < F(1000, 315 * 316)
+    # the root: one rope e * e
+    grid = [k / 400 for k in range(401)]
+    assert all((sqrt(x) - sqrt(y))**2 <= abs(x - y) + 1e-12 for x in grid[::4] for y in grid)
+    assert sqrt(.01) == .1 and round(sqrt(.26) - .5, 4) == .0099 and isqrt(10**4) == 100
+    # the endless square
+    assert all((n + F(1, n))**2 - n**2 == 2 + F(1, n * n) for n in range(1, 50)) and F('100.01')**2 - 100**2 == F('2.0001')
+    assert F('1000.001')**2 - 1000**2 > 2 and F(100, 10) == 10                    # the even slope: 100 metres of path, 10 metres up
+    # x squared on [0, 1]: the table with the step 0.01, so that the nearest entry is at most 0.005 away
+    assert all(abs(x * x - y * y) <= 2 * abs(x - y) + 1e-12 for x in grid[::4] for y in grid) and F(1) / F(1, 100) + 1 == 101
+    assert all(abs(F(k, 5000)**2 - F(round(F(k, 50)), 100)**2) < F(1, 100) for k in range(5001))
+    # the questions: x cubed on [-1, 1], the wall from 0.01 km on
+    assert all(abs(x**3 - y**3) <= 3 * abs(x - y) + 1e-12 for x in [k / 50 for k in range(-50, 51)] for y in [k / 50 for k in range(-50, 51)])
+    assert near(F(1, 100)) * 1000 == F(10, 1001) and F(10, 1001) > F(9, 1000) and F(990) / F(9, 1000) > 100_000
+    print('ok')
