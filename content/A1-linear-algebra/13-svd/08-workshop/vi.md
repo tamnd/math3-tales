@@ -60,16 +60,16 @@ Làm trên giấy: kẻ một bảng năm hàng năm cột, cắt những dải 
 
 | Chữ | Các kiểu hàng | Số mảnh cần |
 |---|---|---|
-| L | 1 0 0 0 0 và 1 1 1 1 1 | 2 |
-| H | 1 0 0 0 1 và 1 1 1 1 1 | 2 |
-| X | 1 0 0 0 1 và 0 1 0 1 0 và 0 0 1 0 0 | 3 |
-| N | 1 0 0 0 1 và 1 1 0 0 1 và 1 0 1 0 1 và 1 0 0 1 1 | 4 |
+| L | 1 0 0 0 0 và 1 1 1 1 1 | 2 |
+| H | 1 0 0 0 1 và 1 1 1 1 1 | 2 |
+| X | 1 0 0 0 1 và 0 1 0 1 0 và 0 0 1 0 0 | 3 |
+| N | 1 0 0 0 1 và 1 1 0 0 1 và 1 0 1 0 1 và 1 0 0 1 1 | 4 |
 
 ![Hình 2. Chữ H ghép từ hai mảnh. Mảnh đầu là hai nét đứng, mảnh sau là nét ngang ở giữa.](figs/04-vi.svg)
 
 Trong một mảnh, mỗi hàng hoặc giống hệt dải phía trên, hoặc để trống. Với hai mảnh, hàng nào cũng pha trộn từ hai dải phía trên ấy mà ra. Nhưng chữ X có ba kiểu hàng, không kiểu nào pha trộn được từ hai kiểu kia. Hai dải thì không sinh ra được ba hàng như thế (chương 4), nên hai mảnh không đủ. Với bốn chữ này, số mảnh đậu ít nhất chính là hạng, và cũng có đúng ngần ấy giá trị kỳ dị khác 0.
 
-Không phải bảng nào cũng vậy, vì đậu chỉ thêm vào được chứ không trừ đi được. Hãy xếp bảng có bốn hàng 1 1 0 0, rồi 0 0 1 1, rồi 1 0 1 0, rồi 0 1 0 1. Hàng cuối bằng hàng một cộng hàng hai trừ hàng ba, nên hạng là $3$. Thế nhưng mỗi mảnh chỉ đặt được nhiều nhất hai trong tám hạt đậu, hơn nữa là có hạt rơi vào ô phải để trống. Vì vậy bảng này cần bốn mảnh.
+Không phải bảng nào cũng vậy, vì đậu chỉ thêm vào được chứ không trừ đi được. Hãy xếp bảng có bốn hàng 1 1 0 0, rồi 0 0 1 1, rồi 1 0 1 0, rồi 0 1 0 1. Hàng cuối bằng hàng một cộng hàng hai trừ hàng ba, nên hạng là $3$. Thế nhưng mỗi mảnh chỉ đặt được nhiều nhất hai trong tám hạt đậu, hơn nữa là có hạt rơi vào ô phải để trống. Vì vậy bảng này cần bốn mảnh.
 
 Phân tích giá trị kỳ dị thì bao giờ cũng chỉ cần số mảnh bằng hạng. Phân tích ấy chọn những dải vuông góc với nhau và xếp mảnh nặng nhất lên đầu. Muốn vậy, trên dải phải có số thập phân, có cả số âm, nên không xếp bằng đậu được.
 
@@ -98,7 +98,7 @@ Anh điện báo viên xếp tên mình bằng đậu. Hết mười một mản
 5. Câu trả lời là $(2;\,0)$. Từ đó máy ép làm ra $(8;\,0)$, cách $(8;\,3)$ một đoạn $3$. Không có gì đến gần hơn được, và trong mọi mũi tên cũng cho kết quả gần như thế thì $(2;\,0)$ ngắn nhất.
 6. Giữ một mảnh thì lực kéo lớn nhất của sai số là $3$, chuẩn Frobenius của sai số là $\sqrt{3^2+1^2}\approx3{,}16$. Giữ hai mảnh thì cả hai đều bằng $1$.
 7. Bảo cậu rằng làm thế chẳng đỡ tốn chút nào. Một mảnh tốn $30+40+1=71$ số, hai mươi mảnh tốn $1420$ số, mà cả bảng chỉ có $1200$. Nhiều nhất $16$ mảnh thì còn có lợi.
-8. Chữ Z. Chữ E có hai kiểu hàng, 1 1 1 1 1 và 1 0 0 0 0, nên cần hai mảnh. Chữ Z có bốn kiểu, 1 1 1 1 1, 0 0 0 1 0, 0 0 1 0 0 và 0 1 0 0 0, không kiểu nào pha trộn được từ các kiểu kia, nên cần bốn mảnh. Nét chéo tốn kém, y như sợi dây diều.
+8. Chữ Z. Chữ E có hai kiểu hàng, 1 1 1 1 1 và 1 0 0 0 0, nên cần hai mảnh. Chữ Z có bốn kiểu, 1 1 1 1 1, 0 0 0 1 0, 0 0 1 0 0 và 0 1 0 0 0, không kiểu nào pha trộn được từ các kiểu kia, nên cần bốn mảnh. Nét chéo tốn kém, y như sợi dây diều.
 9. Từ $A=U\Sigma V^{\mathsf T}$ suy ra $A^{\mathsf T}=V\Sigma^{\mathsf T}U^{\mathsf T}$. Hai máy xoay đổi chỗ cho nhau, còn máy ở giữa vẫn kéo như cũ.
 10. Không phải lúc nào cũng thế. Lực kéo ấy không bao giờ quá $12$, vì mũi tên dài $1$ qua máy trước dài nhất là $3$, qua máy sau dài nhất là $12$. Nhưng chỉ đạt $12$ khi máy trước đưa mũi tên dài nhất vào đúng hướng mà máy sau kéo mạnh nhất. Nếu máy trước là máy 3 0 / 0 1, máy sau là máy 1 0 / 0 4 thì lực kéo lớn nhất của cả hai máy chỉ là $4$.
 
@@ -115,10 +115,10 @@ Chỗ bất ngờ là máy thứ ba. Máy này chỉ xoay và phóng to gấp đ
 
 **Chữ bằng hạt đậu.** Dải bên trái viết trước, dải phía trên viết sau.
 
-- L: 1 1 1 1 1 với 1 0 0 0 0, rồi 0 0 0 0 1 với 0 1 1 1 1.
+- L: 1 1 1 1 1 với 1 0 0 0 0, rồi 0 0 0 0 1 với 0 1 1 1 1.
 - H: như trong Hình 2.
-- X: 1 0 0 0 1 với 1 0 0 0 1, rồi 0 1 0 1 0 với 0 1 0 1 0, rồi 0 0 1 0 0 với 0 0 1 0 0.
-- N: 1 1 1 1 1 với 1 0 0 0 1. Rồi 0 1 0 0 0, rồi 0 0 1 0 0, rồi 0 0 0 1 0, mỗi dải đi với một dải y hệt ở phía trên.
+- X: 1 0 0 0 1 với 1 0 0 0 1, rồi 0 1 0 1 0 với 0 1 0 1 0, rồi 0 0 1 0 0 với 0 0 1 0 0.
+- N: 1 1 1 1 1 với 1 0 0 0 1. Rồi 0 1 0 0 0, rồi 0 0 1 0 0, rồi 0 0 0 1 0, mỗi dải đi với một dải y hệt ở phía trên.
 :::
 
 ## Sổ tay của cả chương

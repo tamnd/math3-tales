@@ -60,16 +60,16 @@ Five digits stand here for the five places of a row, with 1 for a bean and 0 for
 
 | Letter | Kinds of rows in it | Pieces needed |
 |---|---|---|
-| L | 1 0 0 0 0 and 1 1 1 1 1 | 2 |
-| H | 1 0 0 0 1 and 1 1 1 1 1 | 2 |
-| X | 1 0 0 0 1 and 0 1 0 1 0 and 0 0 1 0 0 | 3 |
-| N | 1 0 0 0 1 and 1 1 0 0 1 and 1 0 1 0 1 and 1 0 0 1 1 | 4 |
+| L | 1 0 0 0 0 and 1 1 1 1 1 | 2 |
+| H | 1 0 0 0 1 and 1 1 1 1 1 | 2 |
+| X | 1 0 0 0 1 and 0 1 0 1 0 and 0 0 1 0 0 | 3 |
+| N | 1 0 0 0 1 and 1 1 0 0 1 and 1 0 1 0 1 and 1 0 0 1 1 | 4 |
 
 ![Figure 2. The H from two pieces. The first lays both posts, the second the bar between them.](figs/04-en.svg)
 
 In a single piece every row is either the upper strip or empty. With two pieces every row is mixed from the same two upper strips. But the X has three kinds of rows, and none of them is a mixture of the other two. Three such rows do not come from two strips (Chapter 4), so two pieces are not enough. For these four letters the smallest number of bean pieces is the rank, and just as many singular values are not 0.
 
-It is not so for every table, because beans can only be added and never taken away. Lay a table with the rows 1 1 0 0, then 0 0 1 1, then 1 0 1 0, then 0 1 0 1. Its last row is the first plus the second minus the third, and its rank is $3$. But no piece can lay more than two of its eight beans without a bean in a wrong place, and so it needs four.
+It is not so for every table, because beans can only be added and never taken away. Lay a table with the rows 1 1 0 0, then 0 0 1 1, then 1 0 1 0, then 0 1 0 1. Its last row is the first plus the second minus the third, and its rank is $3$. But no piece can lay more than two of its eight beans without a bean in a wrong place, and so it needs four.
 
 The singular value decomposition always manages with as many pieces as the rank. It chooses strips at right angles to one another and puts the heaviest piece first. For this it needs numbers with decimals, and some of them are below 0, so one cannot lay them with beans.
 
@@ -98,7 +98,7 @@ The clerk wrote his own name in beans. It needed eleven pieces, and he found tha
 5. It answers $(2,\,0)$. From this the press makes $(8,\,0)$, and that is $3$ away from $(8,\,3)$. Nothing comes nearer, and among all starts that come as near, $(2,\,0)$ is the shortest.
 6. With one piece the longest pull of the error is $3$, and its Frobenius norm is $\sqrt{3^2+1^2}\approx3.16$. With two pieces both are $1$.
 7. That he saves nothing. One piece costs $30+40+1=71$ numbers, twenty cost $1420$, and the whole table has only $1200$. Up to $16$ pieces it pays.
-8. The Z. The E has two kinds of rows, 1 1 1 1 1 and 1 0 0 0 0, and needs two pieces. The Z has four, 1 1 1 1 1, 0 0 0 1 0, 0 0 1 0 0 and 0 1 0 0 0, and none of them is a mixture of the others. So it needs four. Its slanted stroke is dear, like the cord of the kite.
+8. The Z. The E has two kinds of rows, 1 1 1 1 1 and 1 0 0 0 0, and needs two pieces. The Z has four, 1 1 1 1 1, 0 0 0 1 0, 0 0 1 0 0 and 0 1 0 0 0, and none of them is a mixture of the others. So it needs four. Its slanted stroke is dear, like the cord of the kite.
 9. From $A=U\Sigma V^{\mathsf T}$ comes $A^{\mathsf T}=V\Sigma^{\mathsf T}U^{\mathsf T}$. The two turning machines have changed places, and the one in the middle pulls as before.
 10. Not always. It is never more than $12$, because an arrow of length $1$ is at most $3$ long after the first machine and at most $12$ after the second. But $12$ is reached only if the first machine sends its longest arrow exactly where the second pulls most. If the first is 3 0 / 0 1 and the second 1 0 / 0 4, the longest pull of both together is only $4$.
 
@@ -115,10 +115,10 @@ The surprise is the third machine. It only turns and doubles, so every cross sta
 
 **The bean letters.** The left strip is named first, then the upper strip.
 
-- L: 1 1 1 1 1 with 1 0 0 0 0, then 0 0 0 0 1 with 0 1 1 1 1.
+- L: 1 1 1 1 1 with 1 0 0 0 0, then 0 0 0 0 1 with 0 1 1 1 1.
 - H: as in Figure 2.
-- X: 1 0 0 0 1 with 1 0 0 0 1, then 0 1 0 1 0 with 0 1 0 1 0, then 0 0 1 0 0 with 0 0 1 0 0.
-- N: 1 1 1 1 1 with 1 0 0 0 1. Then 0 1 0 0 0, then 0 0 1 0 0, then 0 0 0 1 0, each with the same strip on top.
+- X: 1 0 0 0 1 with 1 0 0 0 1, then 0 1 0 1 0 with 0 1 0 1 0, then 0 0 1 0 0 with 0 0 1 0 0.
+- N: 1 1 1 1 1 with 1 0 0 0 1. Then 0 1 0 0 0, then 0 0 1 0 0, then 0 0 0 1 0, each with the same strip on top.
 :::
 
 ## The notebook of the chapter
