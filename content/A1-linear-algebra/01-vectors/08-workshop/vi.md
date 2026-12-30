@@ -154,7 +154,7 @@ Buổi tối, Alice lấy ba lần mũi tên $\mathbf u=(2;1)$ cộng với hai 
 
 Oliver thử một và một, hai và hai, rồi ba và ba. Giáo sư Abel ngẩng lên khỏi cuốn sách. "Có khi được," ông nói. "Có khi được bằng nhiều cách. Cũng có khi chẳng có cách nào."
 
-Cả ba trường hợp, hai anh em đều đã gặp. Trong tấm lưới xiên, mỗi điểm chỉ có một công thức. Màu cam trên tấm thẻ thứ nhất có nhiều công thức, vì thừa một ngọn đèn. Còn màu tím thì không có công thức nào khi con mèo đang ngủ.
+Cả ba trường hợp, Alice và Oliver đều đã gặp. Trong tấm lưới xiên, mỗi điểm chỉ có một công thức. Màu cam trên tấm thẻ thứ nhất có nhiều công thức, vì thừa một ngọn đèn. Còn màu tím thì không có công thức nào khi con mèo đang ngủ.
 
 ![Hình 4. Một công thức, nhiều công thức, hoặc không có công thức nào.](figs/04-vi.svg)
 
