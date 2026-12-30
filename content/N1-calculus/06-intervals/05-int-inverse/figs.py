@@ -7,25 +7,25 @@ TEXT = {
         m='metres from the bridge', y='height (m)', hollow='hollow', hump='no jump', jump='with a jump', twice='twice', once='nothing twice', place='place', height='height', fold='fold: y = x', x='x', up='x²', root='√x',
         shout='shouts', ground='50 m to each side', path='the path', way='the way back', km='place (km)', kmy='place (km)', gap='gap', leap='jump', hm='height (m)', comma=',',
         road=[('Table', 'place, then height'), ('Backwards', 'height, then place'), ('No value twice', 'else no clear answer'),
-              ('No jump', 'then up all the time'), ('In one piece', 'the way back has no jump'), ('The gorge', 'here it jumps')]),
+              ('One piece, no jump', 'only up or only down'), ('The way back', 'then has no jump'), ('If a piece is missing', 'the way back can jump')]),
     'vi': dict(
         m='khoảng cách từ cây cầu (m)', y='độ cao (m)', hollow='chỗ trũng', hump='không nhảy bậc', jump='có nhảy bậc', twice='hai lần', once='không lặp lại', place='chỗ', height='độ cao', fold='nếp gấp: y = x', x='x', up='x²', root='√x',
         shout='độ cao gọi lên', ground='50 m về mỗi phía', path='con đường', way='chiều ngược lại', km='chỗ (km)', kmy='chỗ (km)', gap='khoảng trống', leap='nhảy bậc', hm='độ cao (m)', comma='',
-        road=[('Cái bảng', 'chỗ trước, độ cao sau'), ('Đọc ngược', 'độ cao trước, chỗ sau'), ('Không lặp lại', 'mới có trả lời'),
-              ('Không nhảy bậc', 'thì chỉ lên mãi'), ('Liền một mạch', 'đường về liên tục'), ('Hẻm núi', 'ở đây nhảy bậc')]),
+        road=[('Cái bảng', 'chỗ trước, độ cao sau'), ('Đọc ngược', 'độ cao trước, chỗ sau'), ('Không lặp lại', 'mới có câu trả lời'),
+              ('Liền, không nhảy', 'chỉ lên hoặc chỉ xuống'), ('Đường về', 'cũng không nhảy bậc'), ('Nếu thiếu một khúc', 'đường về có thể nhảy')]),
 }
 TEXT['en']['titles'] = ['The path with a level line at 1,000 metres. From it three arrows go down to 1,056, 1,550 and 2,120. A grey line stands at the hollow at 1,800 metres',
                         'Left: a hump that is cut twice by a level line. Right: a rising piece, a jump, and a falling piece that lies above',
                         'The curve of x squared and the curve of the square root, mirror images in the dashed line y = x. The points (1.2, 1.44) and (1.44, 1.2) are joined',
                         'The path between 2,020 and 2,220 metres. A stretch from 2,070 to 2,170 on the ground leads to the heights 993 and 1,009.2',
                         'Left: the second path, with a gap between 1 and 2 kilometres. Right: its inverse, with a jump at 1,000 metres',
-                        'Six boxes from the table to the gorge']
+                        'Six boxes from the table to the missing piece']
 TEXT['vi']['titles'] = ['Con đường và đường nằm ngang ở 1000 mét. Từ đó ba mũi tên đi xuống 1056, 1550 và 2120. Vạch xám đứng ở chỗ trũng, 1800 mét',
                         'Bên trái: một cái gò bị đường nằm ngang cắt hai lần. Bên phải: một khúc đi lên, một bước nhảy, và một khúc đi xuống nằm cao hơn',
                         'Đường cong x bình phương và đường cong căn bậc hai, đối xứng qua đường nét đứt y = x. Hai điểm (1,2; 1,44) và (1,44; 1,2) được nối với nhau',
                         'Con đường từ 2020 đến 2220 mét. Quãng từ 2070 đến 2170 trên mặt đất dẫn đến hai độ cao 993 và 1009,2',
                         'Bên trái: con đường thứ hai, có khoảng trống giữa kilômét 1 và 2. Bên phải: hàm ngược, nhảy bậc ở 1000 mét',
-                        'Sáu ô từ cái bảng đến hẻm núi']
+                        'Sáu ô từ cái bảng đến khúc đường bị thiếu']
 
 
 def big(t, n):
