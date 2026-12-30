@@ -1,276 +1,185 @@
 ---
 title: The Boxes That Close In
+form: 2
+quote: "Handle with care. Contains a box. Contents of the box: see box."
+by: "Label on a parcel at the first landing"
 ---
 
-::: sofar
-**The story so far.** The mark on the new rope has a name, √2, and on Saturday the rope will be ready. The rope maker finds a place with threads and a knife. Behind a second door in her shed works her husband, who saws and does not agree. On Thursday evening he sent the children a wooden box with a 1 on the left end and a 2 on the right end. In the box was a box.
+The parcel was addressed to Professor Abel, it was one metre long, and Fenoth would not let it on the ferry. She had to fill in the form for parcels. "Contents?" said the form. Fenoth is the ferrywoman at the first landing, and what she carries across the river she wants to see first.
+
+They opened it on the table. In the box was another box. It was half as long. In that there was a box again, and it was half as long as the second. Along the edge of each one somebody had printed a piece of a tape measure, and so one could see how they lay: the first went from mark $1$ to mark $2$, the second from $1$ to $1.5$. On a card it said that the professor would find his present in *all* the boxes, and that there was no last one.
+
+"Then it is empty," said Oliver. Fenoth held her pencil over the form. An empty parcel travels free of charge, and a full one costs a penny. Is there anything in it?
+
+## Ends that walk
+
+Alice wrote down the first few boxes.
+
+| Box | Left end | Right end | Length |
+|---:|---:|---:|---:|
+| 1 | 1 | 2 | 1 |
+| 2 | 1 | 1.5 | 1/2 |
+| 3 | 1.25 | 1.5 | 1/4 |
+| 4 | 1.375 | 1.5 | 1/8 |
+| 5 | 1.375 | 1.4375 | 1/16 |
+
+![Figure 1. The first boxes of the parcel, each inside the one before. The end boards belong to the box.](figs/01-en.svg)
+
+Oliver explained why it had to be empty. Each box has less room than the one before. In the end there is no room left, and where there is no room there can be no present. This sounds sensible, and it would be a proof if there were an end. But there is no last box that one could open and find empty. Each single box has some room in it. The question is about all of them together: is there a place that lies in the first, in the second, in the third, and in each one that follows?
+
+A box is a piece of the line with both its ends. It is written $[a,b]$ and consists of all $x$ with $a\le x\le b$. One calls it a **closed interval**. If each box lies inside the one before, the boxes are **nested**. The number of the box is written small, below the letter: box $n$ is $[a_n,b_n]$.
+
+Now look down the table. The left ends never go to the left. The right ends never go to the right. And no left end ever gets past a right end, not even past the right end of a quite different box. Take the left end of box $3$ and the right end of box $5$. Box $5$ lies inside box $3$, so its left end is not before $1.25$, and its right end is still farther on. Of two boxes one is always inside the other, and so this works for any two.
+
+![Figure 2. The left ends walk to the right and the right ends walk to the left, and no end passes an end of the other kind. The first place that no left end passes is s.](figs/02-en.svg)
+
+So the left ends are a crowd that walks to the right, and each right end is a place that none of them passes. At this point Alice looked at the wall. There, on the twelfth nail, hangs the rule about such crowds, the completeness axiom: if there is a place that nobody passes, then there is a first one. Let $s$ be the first place that no left end passes. Where does it lie?
+
+- It is not before any left end, for no left end has passed it.
+- It is not beyond any right end, for each right end is itself a place that nobody passes, and $s$ is the first of these.
+
+So $s$ lies between the two ends of each box, and that means that it lies in all of them. This is the **nested interval property**: closed boxes, one inside the other without an end, always have a place in common.
+
+"One place," Fenoth wrote on the form. Then she stopped. Was it one?
+
+## How much is in it
+
+Suppose that there were two presents in the parcel, at two different places, with a distance $d$ between them. Both lie in all the boxes. Then each box must be at least as long as $d$. But the boxes are halved each time. The eleventh is already shorter than a thousandth of a metre, and whatever number above $0$ you name, some box is shorter than that. So there is a box that is too short for the two of them.
+
+![Figure 3. Two places at the distance d cannot both lie in a box that is shorter than d.](figs/03-en.svg)
+
+So the parcel contains exactly one place. The professor recognised it, for the marks on the tape were those of an old acquaintance. If you square the left ends, you always stay below $2$, and if you square the right ends, you are above $2$. The place in all the boxes is $\sqrt2$. A colleague had sent him a point for his birthday, and had packed it well.
+
+What if the lengths do not go down to $0$? Take boxes from $-\frac1n$ to $1+\frac1n$. They get shorter and shorter, too, but never as short as $1$. In all of them lies the whole piece from $0$ to $1$, with both its ends. The property still holds, only the present is larger.
+
+![Figure 4. Boxes whose length stays above 1. What lies in all of them is a whole piece of the line.](figs/04-en.svg)
+
+## Oliver's parcel
+
+Oliver wanted to send a parcel, too, and he was going to do without the end boards, to save wood. His first box went from $0$ to $1$, his second from $0$ to $\frac12$, his third from $0$ to $\frac13$, and so on. All of them began at $0$, but there was no board at $0$ and none at the other end, so the ends themselves did not belong to the box. This is an **open interval**, and it is written with round brackets, $(0,\frac1n)$.
+
+Then he put in a present. It was a very small pea, and he put it at the place $0.1$. In the first nine boxes it lay well. Box $10$ goes from $0$ to $0.1$, without the ends, and there the pea was outside. He put it at $0.01$, and box $100$ lost it. However near to $0$ he put it, some box was too short, because $\frac1n$ gets below each number above $0$. And at $0$ itself it had never been inside at all.
+
+::: {.verse}
+**Oliver's Parcel**
+
+| He built it of boxes without any ends,
+| To save on the wood and to please all his friends.
+| He put in a pea, and the pea was inside.
+| Some boxes went by, and the pea was outside.
+|
+| He pushed it up nearer, as near as could be.
+| It lasted a while, and then out came the pea.
+| He tried it at nought, but it would not stay there,
+| For nought was the end, and the end was just air.
+|
+| He shook it. It rattled no more than a hat.
+| The cat listened, too, and was sure about that.
+| He tied it with string, and he wrote on the lid:
+| "It's empty. I know what I put in. I did."
 :::
 
-The sixth box was the last one that you could open with a fingernail.
+![Figure 5. Oliver's boxes have no ends. The pea at 0.1 is lost at box 10, and a pea that lies nearer to 0 is lost later.](figs/05-en.svg)
 
-For the seventh Fenoth lent them a hatpin. The eighth was no longer than a crumb, and it could not be opened at all. But it rattled. Nobody heard this except Euclid, who turned one ear to it and kept it there.
+There are other ways to send nothing at all. If the boxes have a left end and run on to the right for ever, one writes $[n,\infty)$. The sign $\infty$ is no number and no place. It only says that there is no right end. The boxes $[1,\infty)$, $[2,\infty)$, $[3,\infty)$ are nested, and each contains an endless amount. But each place is passed by some whole number, and so nothing lies in all of them.
 
-Now they stood in a row on the kitchen table, from as long as a hand down to almost nothing. Each was exactly half as long as the one before. On both ends of each box a number was burnt in, and for the last ones they had to borrow the professor's glasses.
+And if the line has only fractions, then even the parcel of the professor is empty. Its boxes close in on $\sqrt2$, and there is no fraction there.
 
-"One and two," read Alice. "One and three halves. Five quarters and three halves. Eleven eighths and three halves." She had stopped drawing and only wrote. "He always leaves one end as it is and moves the other one in. To the middle."
+| Boxes | What is missing | What lies in all of them |
+|---|---|---|
+| $[a_n,b_n]$, halved each time | nothing | exactly one place |
+| $[-\frac1n,1+\frac1n]$ | the lengths do not go to $0$ | the piece $[0,1]$ |
+| $(0,\frac1n)$ | the ends | nothing |
+| $[n,\infty)$ | the right end | nothing |
+| the first ones, on a line of fractions | the twelfth rule | nothing |
 
-"And where's the landing?" asked Oliver.
+## An address with digits
 
-She squared, and it took her half an hour. Then she put down the pencil. "Between," she said. "Every time. The number on the left is always too small and the number on the right never is. It's in all eight of them."
+You have used such parcels since you were small, for each decimal number is one. Take $\sqrt2=1.4142\ldots$ again, and cut each box not in halves but in ten equal parts. The $1$ before the point says: in the box $[1,2]$. The first digit after the point is $4$ and says which of its ten parts to open: $[1.4,1.5]$. This is the fifth part, for the first one has the number $0$. The next digit says $[1.41,1.42]$. Each box is a tenth as long as the one before.
 
-On the inside of the first four lids there was a line each. You could only read it if you had been inside:
+![Figure 6. The digits of a number say which of ten small boxes to open next.](figs/06-en.svg)
 
-::: verse
-| You open one, and there is one more lid.
-| You open that, and wonder where I hid.
-| Each box has room to spare on either side.
-| I am the one who never is outside.
+So whoever writes an endless row of digits, whatever they are, has packed a parcel with exactly one place in it. Each row of digits is a number.
+
+It also works the other way. Take any place in the box $[1,2]$. The ten parts fill the box without a gap, so the place lies in one of them. That one is filled by ten smaller parts, and so on, and the place has a next digit at each step. If it lies on the border of two parts, let us agree on the right one, which begins there. So $1.25$ is found in $[1.2,1.3]$, then in $[1.25,1.26]$, and from then on always in the first part. Its row is $1.25000\ldots$ and does not stop either. Each place on the line has an address.
+
+This settles a quarrel that comes up in most classrooms. What place is $0.999\ldots$, with nothing but nines? "A hair before $1$," said Oliver. Let us open it. The boxes are $[0.9,1]$, then $[0.99,1]$, then $[0.999,1]$. The place $1$ lies in all of them, as the right end. Their lengths go to $0$, so there is only one place in the parcel. Therefore
+
+$$0.999\ldots=1.$$
+
+![Figure 7. The parcel of 0.999..., each row drawn ten times larger than the one above. The place 1 is the right end of each box, and nothing else lies in all of them.](figs/07-en.svg)
+
+The number $1$ simply has two addresses. If Oliver wants a hair between them, he has to say how thick it is, and some box is thinner.
+
+Digits can also tell a fraction from other numbers. If you divide $1$ by $7$, then after each step a remainder below $7$ is left. There are only seven of these, so one of them must come back, and from there on all repeats: $\frac17=0.142857\,142857\ldots$ It is like this for each fraction. With $\frac14$ the remainder $0$ comes after two steps, and it comes back for ever: $\frac14=0.25000\ldots$, and what repeats is the $0$. So the row $0.101001000100001\ldots$, in which one more $0$ is put in each time, is no fraction, because it never repeats.
+
+There are computers that calculate in this manner on purpose. They do not keep one rounded number, but two ends, and take care at each step that the true value stays between them. Where a bridge depends on the answer, it is good to have a box in which it certainly lies.
+
+## The road so far
+
+![Figure 8. From a parcel to an address for each place.](figs/08-en.svg)
+
+"Contents: one point," wrote Fenoth. "Length: none. Weight: none." She charged a penny all the same, for the wrapping. The professor read the card once more on the bench by the water. On the back there were some lines:
+
+::: {.verse}
+**An Address**
+
+| "Between the one and two," he wrote,
+| "Is where my letters go."
+| The postman read the little note
+| And said, "That's good to know."
+|
+| "The fifth small box of ten," he wrote,
+| "And then the second one."
+| The postman sat down in his boat
+| And saw it was not done.
+|
+| For every digit that he read
+| Another came behind.
+| "I know the house by now," he said.
+| "The door is hard to find."
 :::
 
-![Figure 1. Eight boxes, and each is half as long as the one before. The dashed line goes through all of them.](figs/1-boxes.svg)
-
-## Nothing that cuts
-
-On Friday morning they stood in front of the shed, and Oliver emptied his pockets. A penknife came out, half a pair of scissors, and a tin opener that he could not explain. He laid it all in the snow. Alice had only her questions with her, and nobody had said anything about those.
-
-"Say good morning to him from me," said the rope maker without looking up. *Tschak.* "He won't hear it. He's sawing."
-
-Behind the second door it smelled of fresh wood, and it was very tidy. The husband was as long as she was short. He had a pencil behind each ear. And he talked in such a way that after each sentence one thought that it was the last one.
-
-"There," he said.
-
-There lay a rope. It was as thick as an arm too, it came in through one hatch and went out through another, and not a thread was on it and not a cut. Only two boards sat on it, like collars on a dog, and between them was a small wooden lid.
-
-![Figure 2. The workshop behind the second door. The rope comes in on one side and goes out on the other, and the landing is somewhere under the lid.](figs/2-workshop.svg)
-
-"Is the landing under the lid?" asked Oliver.
-
-"Yes."
-
-"Where exactly?"
-
-The husband thought about it. "I don't know," he said. A long time went by. "I know where it isn't."
-
-He showed them how he did it. He had begun with two end boards, one at one length and one at two. That was the first box. "The big ones are only boards," he said. "The rest is air. Wood is dear." Then he had gone to the middle and had asked the middle one single question: *times yourself, is that less than two?* If it said yes, then the left board came to the middle. If it said no, the right one did. And that was the second box.
-
-"And then again," said Oliver.
-
-"And then again."
-
-At the tenth time the box was as long as a hand is wide. Ten centimetres, from a hundred metres. At the seventeenth it was less than a millimetre. "Then I need the other glasses," said the husband.
-
-"And when do you stop?"
-
-"When the customer says that it's near enough." He sawed twice. "They always say it. Always too early." He looked at the rope as you look at a road on which you have never been to the end. "I'd go on."
-
-## Without boards
-
-Alice walked once round the rope. "How do you know that there's something in it?" she asked.
-
-"In this box?"
-
-"In *all* of them. At the same time. You've made ten. But you say that you'd go on, and then it's a box in a box in a box, and it never stops."
-
-He put down the saw for that. "If each is in the one before," he said, "and each has both its boards, then there's something that is in all of them." One could hear that he had said it often, and always to the same person. "I've never had an empty one."
-
-"But nobody has ever looked into *all* of them."
-
-"No," said the husband. "That takes too long."
-
-Oliver had been looking at the wood in the meantime. There was a big stack of end boards, planed and polished, and each of them was more work than anything else on the box. "What do you need them for?" he asked. "They're only the end. What matters is what's *between* them! I'd leave them out, and then I'd be twice as fast."
-
-The pencil behind the left ear moved a little. "Then do," said the husband.
-
-"I bet I'll catch something. If I don't, I'll sweep the shed."
-
-He took chalk. At the start of the rope, where the white post is on the other bank, he drew a line. "My box starts right *behind* that. The line isn't in it, I've got no board, I've only got the inside. The first box goes to one length, and the end isn't in it either. The second goes to a half. The third to a third, the fourth to a quarter. Each is in the one before, and they get as short as you like." He clapped the chalk off his hands. "Finished. And now something's sitting in there."
-
-"Who?" asked Alice.
-
-Yes, who? Now you are a customer too. Give the husband and Oliver a place, and see how long it stays in.
-
-::: {.play #every-box}
-![](figs/play-still.svg)
-
-**Who is in every box?** There are four orders. In the first one you do the work of the husband, and choose the left or the right half each time. In the other three the boxes are finished, and you name a place. The play tells you which box throws it out. If you think that nobody is in all of them, say so. On paper: one of you names a number above 0, and the other one has to name one of the boxes of Oliver that does not reach so far. Who can go on longer?
-:::
-
-"Something quite small," said Oliver. "A thousandth."
-
-"The thousandth box ends exactly there, and the end isn't in it. It's out."
-
-"A millionth!"
-
-"Out. A bit later." She was sorry for him, but not enough to stop. "Whatever you say, it's some distance from the line. Then a cat comes with steps that are shorter than that. After one step it's still in front of your place, and there's a box which ends just there."
-
-"Then the line itself. The line's in front of all of them."
-
-"The line isn't *in*. You said that yourself. You've got no board."
-
-Oliver looked at his chalk line, and at the inside of his boxes. There was room in every one. In every one there were more places than anybody can name. And in all of them together there was nobody.
-
-"Each one is full," he said, "and all of them are empty. That's mean." Then he laughed, because it was a good one, and because one has to know when a thing is lost. "With a board the line would be in. In every box! Then I'd have caught something. The board isn't the end of the box. The board's the *place*."
-
-"The broom," said the husband, "is behind the door."
-
-![Figure 3. Above are Oliver's boxes. Each place is thrown out some time. Below are the same boxes with their boards, and the board on the left stays in all of them.](figs/3-boards.svg)
-
-## Red on the left, blue on the right
-
-Oliver swept, and Alice stood in the way.
-
-"I've never had an empty one isn't a reason," she said. "Edmund never had a customer who missed a mark. Until us."
-
-The husband said nothing. That was not unfriendly. It was only his turn, and he let it go by.
-
-She put her hand into her coat pocket. There were threads in it from Wednesday, a red handful and a blue one, and threads do not cut. She tied a red one to the left board, where it stood now, and one to the place where it had stood before, and one to the place before that. To the right boards she tied blue ones. Red, red, red, a gap, blue, blue. She knew this picture. She had made it herself, only from the other side.
-
-"The left boards only go to the right," she said. "And the right ones only go to the left. And no left one ever gets past a right one. Not even if they're from different boxes. The one of box three and the other one of box nine, say. In box nine they are both at home, and there left is left and right is right."
-
-"Hm," said the husband. The saw was still lying down.
-
-"Then I've got two questions. Is there a red thread? Yes, the first one. Is there some place behind all the red ones? Yes, every blue one! So there's a first such place. It's behind each left board, or it stands right on it. And it isn't behind any right board, because each right board would have been good enough, and we take the *first*." She drew breath. "So it's in between. In all of the boxes. Always. Nobody needs to look."
-
-Nobody spoke. It was so quiet that one could hear that it was quiet on the other side as well.
-
-"That's *her* knife," said the husband.
-
-"Only in my head," said Alice. "I brought nothing that cuts."
-
-He took one pencil from behind his ear, looked at it, and put it behind the other one, where there was one already. "You needn't tell her that," he said.
-
-*Tschak*, said the wall.
-
-"And there's only one," said Oliver, on the broom. "If there were two, they'd be some way apart. Then a box comes along that's shorter than that, and they don't both fit in. One in all of them, and only one!"
-
-![Figure 4. Left boards are red and right boards are blue. The first place that is not in front of a red one is in every box.](figs/4-threads.svg)
-
-## The complaint
-
-On the wall hung only one sheet of paper. The husband did not like to talk about it, but he did not take it down.
-
-*I ordered nought point nine nine nine, and then nines for ever,* it said. *What came was a one. Please send me the piece that is missing. I am waiting.* It was eleven years old.
-
-"I looked for it," said the husband. "The piece."
-
-"How did you make it?" asked Alice.
-
-He had made it as always, only that he had taken the tenth part each time and not the half. The first digit was a nine, so the first box went from 0.9 to 1. The second one went from 0.99 to 1. And then from 0.999.
-
-"Then the 1 is in each of them," said Oliver. "It's the right board. It's *always* the right board." He leaned on the broom. "And there's only one place that is in all of them. So it's the 1. Whoever comes and says, I'm nought point nine nine nine for ever, and I'm a bit less than one, he's a bit away from it, and some box throws him out."
-
-"And the piece?"
-
-"There's no piece! He's got two names for one place. Like Fenoth. She's called Fenoth, and on her cap it says FERRYMAN, and there's only one person under it."
-
-The husband thought about this for so long that Oliver finished the floor. Then he took a sheet and wrote, and he let Alice read it: *We have looked in all the boxes. Nothing has been kept back.* He blew on the ink. He looked like somebody who will sleep well tonight.
-
-Oliver wrote his sentence of the day too, and he had to hold the notebook against the wall: *Leave the ends on.*
+Alice liked it that each place on the line has an address, and that each address leads to a place. One could then collect the addresses in a book, she thought: on line one the first place, on line two the second, and so on. The book would never be finished, but it would have a line for each place. Or would it?
 
 ## The mathematical secret
 
-A closed interval $[a,b]$ is the set of all $x$ with $a\le x\le b$. Both ends belong to it. For the open interval $(a,b)$ one takes only the $x$ with $a<x<b$, and that is a box without boards. In both cases the length is $b-a$.
+> **Intervals.** $[a,b]$ is the set of all $x$ with $a\le x\le b$, a **closed interval**. $(a,b)$ is the set of all $x$ with $a<x<b$, an **open interval**. $[a,\infty)$ is the set of all $x\ge a$.
+>
+> **Nested interval property.** Let $[a_1,b_1]\supseteq[a_2,b_2]\supseteq[a_3,b_3]\supseteq\dots$ be closed intervals. Then there is a point that lies in all of them. All such points together are the interval $[s,t]$ with $s=\sup a_n$ and $t=\inf b_n$.
+>
+> **One point.** If for each $\varepsilon>0$ some interval is shorter than $\varepsilon$, then there is exactly one such point.
+>
+> **Decimals.** Let $D_k$ be $d_0.d_1d_2\ldots d_k$, the number cut off after $k$ digits. The intervals $[D_k,\ D_k+\frac1{10^k}]$ are nested, and their lengths go to $0$. The endless decimal $d_0.d_1d_2d_3\ldots$ is the one point in all of them.
 
-**Nested intervals.** Let $[a_1,b_1]$, $[a_2,b_2]$ and so on be closed intervals, and let each be inside the one before. Then there is a number $s$ that is in all of them. If the lengths get smaller than every $\varepsilon>0$, there is only one.
+How to read the signs: $\supseteq$ means "contains". $\sup$ is the least upper bound, the first place that nobody passes, and $\inf$ is the greatest lower bound, the same thing seen from the other side.
 
-*Why?* Each $a_n$ is at most as big as each $b_m$, because in the later one of the two boxes both ends stand on the right side of each other. So the $a_n$ have an upper bound, and completeness gives $s=\sup a_n$. Each $b_m$ is an upper bound too, and $s$ is the least one. Hence
+Why $[s,t]$? A point $x$ lies in all the boxes when no left end is beyond it and no right end is before it. The first says $x\ge s$, the second says $x\le t$.
 
-$$a_n\le s\le b_n$$
+The property needs intervals that are closed and bounded, that is, boxes with a board at both ends. It also needs the completeness axiom, and it is nearly as strong as the axiom. Suppose that an ordered field has this property, and that equal steps pass each place in it. Take a set with an upper bound, and a box from a member of the set to that bound. Halve it. Keep the right half if a member of the set lies in it, and the left half if not. The lengths go to $0$, and the one place in all the boxes is the least upper bound. So the completeness axiom holds there too.
 
-for each $n$. If $s$ and $t$ were two such numbers, each box would have at least the length $|s-t|$.
+## Alice's notebook
 
-| Boxes | In all of them | |
+| Idea | Picture to remember | What it is for |
 |---|---|---|
-| $[1,2]$, $[1,\frac32]$, $[\frac54,\frac32]$ and so on | $\sqrt2$ | the box of the husband |
-| $[0,\frac1n]$ | $0$ | the left board |
-| $(0,\frac1n)$ | nothing | no board on the left |
-| $[n,\infty)$ | nothing | no board on the right |
-| $[1-10^{-k},1]$ | $1$ | so $0.999\ldots=1$ |
+| Nested intervals | A parcel of parcels | Catch a number that one cannot name |
+| $s=\sup a_n$ | The first place that no left end passes | Show that the parcel is not empty |
+| Lengths to $0$ | A box too short for two | Show that there is only one |
+| Open intervals | The pea that fell out | See why the ends are needed |
+| $0.999\ldots=1$ | One place, two addresses | Know what the dots mean |
 
-In the same way each endless decimal is a chain of boxes: 1.4 means $[1.4,1.5]$, then 1.41 means $[1.41,1.42]$. The theorem says that each list of digits hits a place. On the rope of Edmund, where there are only fractions, that would be wrong. There the first line of the table closes in on nothing.
+## Think about it
 
-## Try it at home: a strip of paper with a secret
+1. What lies in all the boxes $[2-\frac1n,\ 2+\frac1n]$? And what if the end boards are removed?
+2. Give the first three decimal boxes of $\frac23$, and say how long the third one is.
+3. Somebody claims that nested intervals with at least one end missing are always empty in the end. Find a parcel of open boxes that has something in it.
 
-Cut a strip from the long side of a sheet of paper. It is 29.7 centimetres long. Let somebody make a small dot on it, wherever they like.
-
-Fold the strip in the middle and open it again. Tear away the half in which the dot is *not*. Do this again with the piece that is left, and count. After five times it is shorter than a centimetre, and after seven times it is about two millimetres. Then your fingers give up. The dot does not.
-
-![Figure 5. The strip is halved again and again, and the dot always stays on it.](figs/5-strip.svg)
-
-What do you do if the dot is exactly on the fold? Then it is on both halves, because each half has its edge. Keep whichever you want. You need not tear any dot in two if the boards belong to the box.
-
-## Puzzles
-
-1. Somebody thinks of a number from 1 to 1000 and answers only yes or no. How many questions are you sure to need at most, if you ask well?
-2. Oliver makes new boxes. Box $n$ goes from $-\frac1n$ to $\frac1n$, without boards. Is there somebody in all of them?
-3. The husband works for the side of three fields and begins with 1 and 2. What stands on the ends of his fourth box?
-
-::: answers
-**1.** Ten. With each question you halve what is left, and $2^{10}=1024$ is more than 1000. With nine you cannot be sure, because $2^9=512$. **2.** Yes, the 0. It is not on the end here but in the middle, and it does not need a board. Boards help you to be sure. Without them you may still be lucky. **3.** $\frac74^2=\frac{49}{16}$ is more than 3 and $\frac32^2=\frac94$ is less. So box two is $[\frac32,2]$, box three is $[\frac32,\frac74]$, and because $\frac{13}8^2=\frac{169}{64}$ is less than 3, box four is $[\frac{13}8,\frac74]$.
+::: {.answers}
+**Answers.** 1. Only the place $2$, because the lengths $\frac2n$ go to $0$. Without the ends it is the same, because $2$ is never an end. 2. $\frac23=0.666\ldots$, so the boxes are $[0.6,0.7]$, $[0.66,0.67]$ and $[0.666,0.667]$. The third is $0.001$ long. 3. The boxes $(-\frac1n,\frac1n)$ are open, and $0$ lies in all of them. Without ends the parcel *can* be empty, but it need not be.
 :::
 
-## Where the story is not quite true
+## History notes
 
-A box that is shorter than an atom cannot be made of wood, and at the fortieth halving of a hundred metres that is what it would be. The husband would go on all the same. In mathematics he may.
+**A small book for wine-gaugers.** In 1585 Simon Stevin published a booklet of twenty-nine pages, La Thiende, which means "the tenth". It explained decimal fractions, and it was written for "stargazers, surveyors, carpet-makers, wine-gaugers, mint-masters and all kind of merchants". Stevin did not invent decimals. The Arabs and the Chinese had used them long before, but he brought them into use in Europe. Only finite decimals were allowed in his system, and some people refused to use it because it could not even write $\frac13$ exactly. An endless row of digits needs a promise that there is something at the end of it. This promise is what the boxes in the tale are about.
 
-The knife of the wife came to help Alice. Can one also go the other way, and get the first place out of nothing but boxes? The husband thinks so. For that one also needs the cat of Tale 1.4, so that the boxes really get short. The two will have to talk about it. Tomorrow.
-
-## On the landing
-
-"When will your rope be ready?" asked Oliver at the door.
-
-"Tomorrow morning."
-
-"But that's *hers*."
-
-"Mine too," said the husband. It was quite a long time before he went on. "I always make one as well."
-
-"And who orders it?"
-
-He did not answer this, and picked up the saw.
-
-It was already getting dark when they came to the ferry house. Fenoth had moved the cups to one side. On the table lay a book as big as a tea tray, with a brass lock, and beside it was a full bottle of ink.
-
-"The harbour book," she said. "I clean forgot it. *Only what stands in the book may hang on the rope.*" She tapped on the cover, where it was printed in gold. "The old rope is in it, each mark with a number. Edmund delivered the list with it. Now the new one's got places that aren't fractions. They all have to go in, before the steamer comes."
-
-"All of them?" asked Alice.
-
-"Each on its own line. How many are there?"
-
-"For ever many," said Oliver cheerfully, and he pulled the ink over. "That's nothing! We've been to a hotel that had for ever many guests, and they all got a room. One only has to start somewhere."
-
-He dipped the pen in and wrote a *1.* on the first line.
-
-Alice looked at the book. Then she looked at the eighth box, which was still standing beside the sugar, and in which something rattled that nobody had seen.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · A square on a lump of clay**
-
-In the collection of Yale University is a clay tablet with the number YBC 7289. It is from the time between 1900 and 1600 BC. On it is a square with its two diagonals. The side has the number 30. On the diagonal are the numbers 1, 24, 51, 10, and they are digits in base sixty: 1 and 24/60 and 51/3600 and 10/216000. That is 1.41421296, and it is too small by less than one millionth. How they found it is not written there.
-
-*Source: MacTutor, "Pythagoras's theorem in Babylonian mathematics".*
-:::
-
-::: card
-**At work today · Which change broke it?**
-
-A program worked in spring, and today it does not. In between there are hundreds of changes. Which one was it? The tool git has a command for this, `git bisect`. You give it one version that was good and one that is bad. It takes one from the middle, and you say good or bad. In the example of the manual the first answer reads: "Bisecting: 675 revisions left to test after this (roughly 10 steps)". After one more test it is 337 and nine steps.
-
-*Source: the manual of Git, "git-bisect", git-scm.com.*
-:::
-
-::: links
-**Next tale:** 1.7, *The Passenger Who Is on No List*. Oliver has the ink, and the steamer comes tomorrow at dusk.
-
-**Look back:** 1.3, *The First Mark Not Too Small*. There are the red and the blue threads, and the knife that nobody brought along today.
-
-**A postcard from the station S11** (Expressions and Equations): *"Dear Alice, our boxes are closed too, and there is one letter on the lid. With us there is always something in it. We put it in ourselves. Edmund & Sons, Closed Box Branch."*
-
-**A postcard from the station F1** (Proofs): *"Dear Oliver, we have heard about your boxes without boards. EACH has something in it, and still there is nothing that is in EACH. We sell this pair of glasses at the entrance. Edmund & Sons, Kingdom of Why Branch."*
-
-**In the Math3 Handbook:** N1, section 1.6, definition `def:reals-interval` and proposition `prop:reals-nested-intervals`. The halving is in section 1.5, algorithm `alg:reals-bisection-sqrt`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "Simon Stevin" and "The real numbers: Pythagoras to Stevin", MacTutor History of Mathematics Archive.*

@@ -1,304 +1,191 @@
 ---
 title: The Passenger Who Is on No List
+form: 2
+quote: "Everybody is on the list. Those who are not on it may complain to the person at the end of it."
+by: "Notice of the ferry office"
 ---
 
-::: sofar
-**The story so far.** The steamer comes on Saturday at dusk, and until then the ferry must land at a place that is no fraction. The new rope will be ready in the morning. But in the ferry house lies the harbour book, and on its cover it says in gold: *Only what stands in the book may hang on the rope.* Now each place on the new rope must have its own line. It is Friday evening. Oliver has a pen, and he has written a *1.*
+The book that the ferry office had sent to the first landing had a first page but no last one. In the letter it said that the office wanted order. On the ferry rope between mark $0$ and mark $1$ there are many places. At each of them, so it had been decided, there was from now on exactly one passenger, and each passenger was to be entered in the book, one on each line. Fenoth, the ferrywoman, was allowed as many lines as she needed. She only had to take care that nobody was missing.
+
+"Endless lines," said Oliver, "for endless passengers. That will come out even." He sharpened two pencils. Will it come out even?
+
+## The fractions behave well
+
+They began with the passengers at the fractions, and there the first trouble was waiting. Who comes first? The one at $0$, that is clear. And who is next? Is it the one at $\frac1{100}$? But $\frac1{200}$ comes before him, and $\frac1{400}$ before that one. Between $0$ and any fraction there is always another. So there is no next one, and whoever goes along the rope from left to right does not even get to line $2$.
+
+But nobody had said that the book must follow the rope. Alice went by the denominators. First come $0$ and $1$, then the halves, the thirds, the quarters. A passenger who is already in the book, as $\frac24$ is under the name $\frac12$, is not entered again.
+
+| Line | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+|---|---|---|---|---|---|---|---|---|
+| Place | 0 | 1 | 1/2 | 1/3 | 2/3 | 1/4 | 3/4 | 1/5 |
+
+![Figure 1. The fractions in the order of their denominators. They stand all over the rope, and still each of them gets a line.](figs/01-en.svg)
+
+For each denominator there are only finitely many fractions, so each one has its turn at some time. The passenger at $\frac37$ is on line $16$. A set whose members can be listed like this, line by line, with a line for each, is called **countable**. There may be endlessly many members. What counts is that you can say to each of them, "You have a line, and it has a number."
+
+An endless book is also very obliging. If somebody was forgotten, all others move on by one line, and he gets line $1$. If a second endless book arrives, one takes a line from the first and a line from the second in turn, and has one book again. Oliver liked this so much that he made it his whole plan. "We write," he said. "If one is missing, we put him in. In the end they are all there."
+
+## The inspector
+
+In doubtful cases the ferry office sends an inspector. None was to be had at such short notice, so Alice took the post herself, for she did not trust the plan. But how does one show that a book without a last page is not complete? She could not look through it. So she turned the matter round. "Suppose that you are finished," she said. "There is your book, and each line is filled. You read it to me, line by line. I look for somebody who is not in it."
+
+For that she needed no list of her own, but a box: a piece of the rope with both ends belonging to it. It starts as the whole piece from $0$ to $1$. She cuts it into three equal parts, the thirds, each with its ends. Oliver reads out a place. Then she keeps a third in which this place does not lie, and throws the other two away.
+
+"Line one," read Oliver, "nought point two." This lies in the left third, from $0$ to $\frac13$. Alice kept the middle one, from $\frac13$ to $\frac23$. Whatever she finds later in this box, it will not be the passenger of line $1$.
+
+Then she cut the middle one into thirds again. Line $2$ was $0.5$, exactly in the middle. The left third misses it, so she kept that.
+
+| Line | Place that Oliver reads | Third that Alice keeps | The new box |
+|---:|---:|---|---|
+| 1 | 0.2 | middle | from 1/3 to 2/3 |
+| 2 | 0.5 | left | from 1/3 to 4/9 |
+| 3 | 0.35 | middle | from 10/27 to 11/27 |
+| 4 | 0.39 | left | from 30/81 to 31/81, about 0.370 to 0.383 |
+
+![Figure 2. Four lines of the book and the thirds that Alice keeps. Each row is the coloured piece of the row above, drawn larger.](figs/02-en.svg)
+
+Can it happen that all three thirds hold the place? No. The left third and the right third do not touch, so no place is in both. A place lies in one of the thirds, or, where two of them meet, in two, or in none, if it is outside the box anyway. One third is always free. If more than one is free, Alice takes the leftmost, so that there is no quarrel.
+
+So the reading goes on, line by line, and with each line the box gets shorter. We know such boxes from the parcel of Professor Abel. Each lies inside the one before, and each has both its ends. There the completeness axiom, the twelfth rule of the rope, had made sure of something: there is a place $y$ that lies in *all* the boxes.
+
+Who is at $y$? Is it the passenger of line $1$? No, for he is outside box $1$, and $y$ is inside. Of line $2$? He is outside box $2$. Of line $1000$? He is outside box $1000$. For each line there is a box that has got rid of its passenger, and $y$ is in that box, too. So $y$ is a place between $0$ and $1$, there is a passenger there, and he is on no line at all.
+
+![Figure 3. Each line of the book loses its passenger at one box. The place y stays in all of them.](figs/03-en.svg)
+
+## And one more
+
+"Then put him in," said Oliver. He moved all the others on by one line and entered the passenger $y$ on line $1$. Now the book was complete.
+
+"Read it to me," said Alice.
+
+She started again with the whole piece. The new line $1$ sent her into another third than before, the boxes became quite different ones, and at the end there was a place in all of them, and it was not on the list. He put that one in, too. She asked him to read.
+
+::: {.verse}
+**The Man in Line One**
+
+| "I've written them all," said the clerk to the crowd,
+| "Now who's not in here?" And a voice said aloud,
+| "It's me." So he wrote him in, first in the row,
+| And moved all the others one down, and said, "So!
+|
+| Now who's not in here?" And a voice said, "It's me."
+| The clerk put him in, and he shouted with glee,
+| "Now who's not in here?" There was somebody there.
+| The clerk put his pen down and sank in a chair.
+|
+| The office wrote, "Dear Sir, by Friday at four
+| We want the whole list." And he sent them one more.
+| It's perfect, it's endless, it's bound and it's planned,
+| And one man is standing there, hat in his hand.
 :::
 
-"The gull," said Oliver, and he wrote it down.
+Oliver works well, and he has patience. But look at the order of the moves. First comes the whole book, whichever it is, with all its lines. Then Alice names one passenger who is not in it. This one can be entered, but then it is another book, and that book has missed somebody else. No book has them all.
 
-It was the first thing on the rope that he remembered. On Monday the gull had been sitting twenty metres from the pier, so on the first line stood 0.2. On the second stood 0.5, because there the ferry had stopped for the first time. On the third stood 0.35. There he had lost his left glove. On the fourth stood 0.39. There he had found it again.
+So the places between $0$ and $1$ cannot be put in a list. They are **uncountable**. This is another kind of "endless" than that of the fractions. Those have room in the book.
 
-"You could also begin at the beginning," said Alice.
+## Why it does not work for fractions
 
-"There isn't one. After nought comes nothing. I mean, there isn't a next one." He dipped the pen in. "But it doesn't matter in which order they stand, as long as each of them gets its turn. That's how they did it at the hotel. Only the first length for now, from the pier to the white post. The rest we do after supper."
+Now Alice became suspicious of herself. Did she not prove too much? She could have the list of the fractions read to her, too, and would find somebody who is not on it. But the list of the fractions is complete.
 
-Fenoth was laying the table. There were four of them, and she took five cups from the shelf. She did that each evening. On Monday Oliver had thought that she had counted wrong. Now he asked.
+![Figure 4. The first four boxes that avoid the list of all fractions. The boxes close in on a place at which there is no fraction.](figs/04-en.svg)
 
-"One does that here," said Fenoth. She put the fifth cup where nobody was sitting. "I've got it from the one before me, and he'd got it from the one before him."
+Both are right. The place that she finds is then no fraction. The boxes exist on a line of fractions as well, only there is nothing in all of them. That a passenger really stands at the end is the work of the twelfth rule, and nobody else can do it.
 
-::: verse
-| Write down the early and the late,
-| the rich man and the poor.
-| And when you've written all, then wait.
-| There's someone at the door.
+It also matters that she cuts into three. With two halves she would have been stuck at once if Oliver had read out $0.5$, for this place lies in both halves. Leaving out the ends does not help either. Boxes without ends can close in on nothing, as Oliver's pea has shown.
+
+## The same with digits
+
+Fenoth had been listening while she cleaned the lamp. She does not care for thirds. But she had the first page of a book that somebody from the third landing had once filled, and she ran her finger over it from the upper left to the lower right.
+
+| Line | Place | Digit on the diagonal | New digit |
+|---:|---|---:|---:|
+| 1 | 0.**2**7182 | 2 | 5 |
+| 2 | 0.3**5**355 | 5 | 4 |
+| 3 | 0.14**1**59 | 1 | 5 |
+| 4 | 0.500**0**0 | 0 | 5 |
+| 5 | 0.5773**5** | 5 | 4 |
+
+![Figure 5. The digits on the diagonal, and a row of digits that differs from each line in one place.](figs/05-en.svg)
+
+One takes the first digit of line $1$, the second of line $2$, the third of line $3$, and changes each: a $5$ becomes a $4$, and anything else becomes a $5$. This gives $0.54554\ldots$ It is not on line $1$, for its first digit is different. It is not on line $2$, for its second is different. This is called the **diagonal argument**. One has to be careful at one point only: some places have two addresses, as $1=0.999\ldots$ does. When does this happen? A place gets a second address only if at some step it lies on the border of two boxes, so that one may choose. Whoever takes the box on the right has the place at its left end, and from then on the digits are all $0$. Whoever takes the box on the left has it at the right end, and then they are all $9$. The new row has only fours and fives, and so it has only one address.
+
+## Who are the others?
+
+The fractions fit in a book. If the places without a fraction fitted in a second book, one could merge the two, line by line in turn, and would have all of them in one. This cannot be. So most of the passengers stand where there is no fraction. $\sqrt2-1$ is one of them, and it has endless company.
+
+Perhaps they are all roots? No, for the roots of the fractions fit in a book as well. To name such a root one needs three whole numbers: for $\sqrt[n]{p/q}$ these are $n$, $p$ and $q$. Take first those whose sum is $3$, then those whose sum is $4$, and so on. For each sum there are only finitely many, so each root has its turn at some time.
+
+There is a still thicker book. A place can also be given by a recipe for its digits, and a recipe that a machine can follow is a computer program. A program is a text of finitely many letters. All such texts can be listed: first the ones with one letter, then those with two, and so on, and within each length by the alphabet. So the programs fit in a book, and with them all places whose digits some program can print. The rest do not. For most of the places there is no program, no formula and no recipe that gives the digits. A computer can calculate as many digits of $\pi$ as you like, but $\pi$ is one of the exceptions.
+
+![Figure 6. What has room in a book: fractions, roots, places whose digits a program can print. All the places together do not.](figs/06-en.svg)
+
+## The road so far
+
+![Figure 7. From a list of the fractions to a passenger who is on no list.](figs/07-en.svg)
+
+Fenoth sent the book back to the office, empty, with a polite letter. She wrote that no book was long enough, not even one without a last page. She added a few lines, as people do who have a stamp and room on the paper:
+
+::: {.verse}
+**Letter to the Office**
+
+| Your book has come. It is no use.
+| I ask you kindly to excuse
+| That I return it, white and clean,
+| The nicest book I've ever seen.
+|
+| You'd like to have a line for all.
+| The rope is short, the book not small,
+| But read me any book right through:
+| I'll find you one it never knew.
+|
+| His name is long. It has no end.
+| He's not the sort of man you'd send
+| A bill to. Kindly close the case.
+| He's paid his fare. He has a place.
 :::
 
-"And who comes?" asked Alice.
-
-"Nobody, so far," said Fenoth, and she cut the bread.
-
-![Figure 1. Friday evening in the ferry house. Four people, one book, and five cups.](figs/1-book.svg)
-
-## The book writes on
-
-It was a good book. It had come from Edmund, and it had no last page. If you had written enough lines for it to understand what you were getting at, it wrote on by itself, and one heard a scratching, like a mouse in a wall.
-
-After the glove came the fractions, all of them. They had stood in a queue at the hotel once, one half, one third, two thirds, one quarter, three quarters, and no one had been left out. Then Oliver thought of the squares. "The landing is no fraction, and it needs a line," he said. "So all the roots go in as well. One fraction, one root, one fraction, one root. Then nobody has to wait."
-
-The book scratched. Alice turned pages, ten, a hundred, a thousand, and there was no gap.
-
-"Three sevenths," she said.
-
-"Page one."
-
-"The root of a half."
-
-"Page one, near the top."
-
-"The side of a flour box. A small one, for half a litre."
-
-Oliver looked, and it was not there. That did not worry him for one moment. He wrote a new rule, *one fraction, one root, one side of a box*, and the book wiped its pages and began again. "You see? If something's missing, I put it in. What's missing now?"
-
-"I don't know," said Alice.
-
-"There you are."
-
-"What comes one after the other fits into a book," said Fenoth. "I've had eleven people out since New Year and eleven back, and twenty years of them on the shelf. Nothing ever didn't fit." She said it as one says that water is wet. She had the pen for the signature ready beside her plate.
-
-Oliver blew on the ink. "It's *complete*," he said. "Alice, say that it's complete."
-
-Alice was looking at the fifth cup.
-
-## The trick of the drummer
-
-"Do you remember the drummer?" she said.
-
-He did. In autumn, at the hotel, a drummer had had a list of all the drum patterns in the world. Alice had changed the first beat of the first pattern, and the second beat of the second, and so on, and she had played what came out. It was not on the list. It was different from each one in at least one beat.
-
-"That was drums," said Oliver.
-
-"These are digits." She pulled a sheet over. "I take the first digit of your first number and make it one smaller. The second digit of the second, one smaller. If it's a nought, I make it a nine. Then I've got a number that's different from each of yours. In at least one digit."
-
-She wrote. The gull was 0.2, so the first digit was a 1. The half was 0.50, so the second one was a 9. From 0.350 came a 9 too, and from 0.3900 another one.
-
-"Nought point one nine nine nine," read Oliver. "And if it goes on like that? Nines, for ever?" He began to grin. "I know that one. It hung on the wall this morning! *Nought point one, and then nines for ever* is nought point two, only with its other name. That's my gull, Alice. She's on *line one*."
-
-Alice looked at her sheet. He was right. With drums there had been no such thing as a second name.
-
-"One can mend it," she said slowly. "No noughts and no nines. But then I always have to think about names. I'd like to have one that has nothing to do with writing. I want the *place*."
-
-Beside the sugar stood the eighth box. Euclid had put one paw on it. It rattled.
-
-"Between two boards," said Alice.
-
-She took the tape measure from the wall and laid it across the table, from the bread to the lamp, and it was the first length of the rope. One matchbox stood at nought and one at one. "I'm looking for a place that isn't in your book. I'll go through the lines. For each line I make the box smaller, so that your place is *outside*. Read."
-
-"Nought point two."
-
-"Then I take the right half. The gull isn't in there."
-
-"And if I'd written the half on line one?" said Oliver. He did not want to be nasty, he wanted to know. "Then it sits on the board in the middle. And the boards belong to the box. *Leave the ends on.* It's in the left half and in the right half, and you can't get rid of it."
-
-It was his own sentence, and it was a good one. Alice sat there with two matchboxes and did not know where to put them.
-
-How can she cut the box so that one piece is always free of the place, wherever it sits? Think about it before you open the play, because there it is cut already. The play has the book of Oliver, and after that you may write a book yourself.
-
-::: {.play #missing-passenger}
-![](figs/play-still.svg)
-
-**Who is not in the book?** In the first part you are Alice. For each line of the book you keep one piece of the box, and the place on that line must not be in it. Do this for ten lines. In the second part you are Oliver. You write any numbers from 0 to 1 that you like, and the play answers each line with a box. Try to hit it. On paper you need two people and a long strip. One says a place, the other tears the strip so that the place is not on the piece that is left. Who gives up first?
-:::
-
-"In three," said Alice.
-
-She said it to the bread knife. Then she took the matchboxes and put them down again, and she needed two more.
-
-"I cut it in *three*. If your place is in the middle of a piece, it's in one of them. If it's on a board, it's in two. But it can't be in all three, because the first one and the last one don't touch each other. So there's always one that's free!"
-
-![Figure 2. In two halves the place can sit on the board in the middle, and then it is in both. In three pieces there is always a free one.](figs/2-board.svg)
-
-"Nought point two," said Oliver.
-
-"It's in the first third. I take the one beside it. From one third to two thirds."
-
-"Nought point five."
-
-"That's in the middle. I take the left one. From one third to four ninths. Next."
-
-"My glove. Nought point three five."
-
-"First piece. I take the second." She was already moving the matchboxes. They stood less than four centimetres from each other now. "From ten twenty-sevenths to eleven."
-
-"The other place with the glove. Nought point three nine."
-
-"In the middle. I take the first." She held a matchbox up, because there was no room for it any more. "And so on. For each line of your book I've got a box, and *that* line isn't in it."
-
-![Figure 3. Four lines of the book. Each time the box is cut in three, and a piece without the place is kept. Each row shows the kept piece of the row above, only larger.](figs/3-thirds.svg)
-
-The book had stopped scratching. Only the stove ticked.
-
-"Each box is in the one before," said Oliver. He spoke slowly, because he saw where it went and did not want to go there. "And each has both its boards."
-
-"Yes."
-
-"Then there's something that is in all of them. That's what he said. That's what you *proved*, with the threads."
-
-"Yes. And it's not the gull, because the gull isn't in box one. It's not the half, because that isn't in box two." She put her finger on the book, somewhere in the middle. "Name a line. It's not on that one either. If it were on line one thousand, it would be outside box one thousand, and it's in *all* of them."
-
-## Nobody ever could
-
-Oliver was not beaten yet. "Then I write it down!" he said. "Whatever it is. I put it on line one, and all the others move down by one, as at the hotel. Then it's in the book."
-
-"Then it's another book," said Alice. "And I start again at line one."
-
-He moved them all down. She cut. There was somebody who was not on the list. He put this one in as well, and the next one, and then a whole queue at once, on each second line. In the end she did not even have to cut. She only looked at him, and he saw it himself.
-
-"There are for ever many lines," he said.
-
-"And it isn't enough."
-
-"But it was enough for all the *fractions*!"
-
-"The fractions stand in a queue," said Alice. "These don't."
-
-Professor Abel had taken off his glasses. "What fits into such a book, one after the other, we call *countable*," he said. "And what does not fit into any, uncountable. I used to cut the boxes on the blackboard, and in the evening I wiped them off." He looked at the tape measure and the four matchboxes. "I never thought about who had to keep the book."
-
-It was after eleven. Fenoth did not say anything for a long time. She was a fair woman, and she had followed each cut. "So it's not that there's too little time," she said at last.
-
-"No," said Alice.
-
-"And not too little ink."
-
-"No. Not in a hundred years and not with a hundred books. Nobody ever could." She said it, and only then did she hear what she had said. *Only what stands in the book may hang on the rope.* In the morning the best rope on the river would lie on the pier, with a mark that had cost them the whole week. At dusk the steamer would come to the other side, and nobody would get on.
-
-She had wanted to be right so much. Now she was right.
-
-Oliver laid his head on the book. When he raised it again, there was a 0.39 on his forehead, the wrong way round.
-
-## The last line
-
-The professor washed the cups, and nobody stopped him. Alice turned the pages back, past the squares and the glove, to where the old ink began. It was brown there. She only wanted to know how the others had done it, the ones before Fenoth and before the one before Fenoth. In those days they had also written down the passengers in it, and cows, and once an organ.
-
-They had written small and neat, thirty-nine lines to a page. Euclid was lying across the bottom, and when she pushed him up a bit, there was a fortieth. Nobody stood on it. There were only three words.
-
-She turned the page. Thirty-nine names, and the three words. A hundred years later, in another hand, thirty-nine cows, and the three words.
-
-"Fenoth," said Alice. "What does it say at the bottom of each page?"
-
-"*And one more,*" said Fenoth, without looking. "That means that you should turn over."
-
-Nobody said anything.
-
-"Does it?" said Alice.
-
-Fenoth put down the bread knife. She came round the table and read the bottom of one page, and of the next. The last page before the empty ones had it too, and there was nothing to turn over to. Then she looked at the fifth cup.
-
-"They *knew* it," said Oliver.
-
-"They can't have known this," said Alice. "Not with the thirds. But they knew that the list isn't the ferry. You write down everybody who comes, and that's right, you have to do that. And then there's somebody at the door." She was speaking faster now. "They didn't write *who*. They couldn't. They wrote that there's a line."
-
-"And whoever comes is allowed on," said Oliver. "Because that's who *stands* there."
-
-"Whoever isn't on the page is meant by the last line."
-
-![Figure 4. Two old pages of the harbour book. On each, the last line is for somebody else.](figs/4-page.svg)
-
-Fenoth sat down in front of the book, and she took the pen with which she had wanted to sign four hours ago. She did not hurry. On the page with the gull and the glove she went down with her finger to the bottom, where the book had also written a number, in its zeal. She crossed it out. Then she wrote the three words, and under them her name.
-
-"May it hang now?" asked Oliver.
-
-"What stands in the book may hang," said Fenoth. "And that one stands in the book." She closed the lid, and the brass lock clicked. "I've read that line each evening for twenty years. *Turn over.*" She shook her head. Then she did something that she had never done before. She poured tea into the fifth cup.
-
-Oliver found his notebook under the bread and wrote the sentence of the day: *Leave a line free.*
+That evening Oliver sat by the crate and looked at the new rope for a long time. For most of its places there is no recipe, so nobody will ever write down for one of them which place it is. "How did the rope makers put them in?" he asked. It is a fair question. Somebody must have made all these places, out of something. Out of what? He wrote to the makers the same evening.
 
 ## The mathematical secret
 
-A set is **countable** if you can write its elements on a list, one on line 1, one on line 2 and so on, so that each has its line. The list may go on for ever.
+> **Countable.** A set is **countable** if it is finite or if its members can be listed as $x_1,x_2,x_3,\ldots$ so that each member is on the list. Otherwise it is **uncountable**.
+>
+> **Theorem.** Let $x_1,x_2,x_3,\ldots$ be any list of real numbers. Then there is a real number $y$ in $[0,1]$ that is not on the list. So $[0,1]$ is uncountable, and so is the set $\mathbb R$ of all real numbers.
+>
+> **Proof.** Let $I_0=[0,1]$. If $I_{n-1}$ is found, cut it into three closed thirds. The point $x_n$ lies in at most two of them. Let $I_n$ be the leftmost third without $x_n$. The intervals are closed and nested, so there is a $y$ that lies in all of them. For each $n$, $y$ is in $I_n$ and $x_n$ is not. So $y\ne x_n$ for each $n$.
+>
+> **Consequence.** The rational numbers are countable. So the irrational numbers are uncountable.
 
-**The real numbers are uncountable.** For each list $x_1,x_2,x_3,\dots$ of real numbers there is a number from 0 to 1 that is not on it.
+How to read the signs: $x_n$ is the number on line $n$. $I_n$ is the box after line $n$. $y\ne x_n$ means that the two are different.
 
-*Why?* Begin with $I_0=[0,1]$. Cut the box into three closed thirds. The place $x_1$ can be in at most two of them, because the first and the last do not touch. Keep a third without $x_1$ and call it $I_1$. Cut this one in three, keep a third without $x_2$, and go on. The boxes are nested and closed, and so by the last tale there is a number $y$ with
+Why does the whole of $\mathbb R$ follow from a small piece? If there were a list of all real numbers, one could cross out all those outside $[0,1]$ and would have a list of $[0,1]$. A part of a countable set is always countable.
 
-$$y\in I_n\quad\text{and}\quad x_n\notin I_n\quad\text{for each }n.$$
+The box $I_n$ has the length $\frac1{3^n}$, which falls below each number above $0$. So for each list the method gives exactly one place $y$. Another rule of choice, for example always the rightmost free third, gives perhaps another one.
 
-So $y$ is different from each $x_n$. The proof does not ask who has made the list or how. It works for every list, and so there is no complete one.
+"Most" has an exact meaning here: what is left over when one takes away a countable set from the real numbers is still uncountable. It does not mean that one could give a percentage. And between any two places there are fractions, however rare they are in this sense.
 
-| What should go into the book | Does it fit? | How |
+## Alice's notebook
+
+| Idea | Picture to remember | What it is for |
 |---|---|---|
-| the whole numbers | yes | they stand in a queue already |
-| all fractions | yes | sorted by the lower number |
-| their square roots | yes | $\sqrt q$ goes on the line of $q$ |
-| two lists at once | yes | in turn, one from here and one from there |
-| all the places from 0 to 1 | no | somebody is always missing |
+| Countable | A book in which each one has a line | Compare endless sets |
+| Thirds | A box that gets out of the way of each passenger | Find somebody who is not listed |
+| First the list, then $y$ | The voice from the crowd | Understand why adding does not help |
+| Diagonal | A finger from the upper left to the lower right | The same proof for rows of digits |
+| Uncountable | Places without a recipe | Know that most numbers have no program |
 
-Something odd follows from it. The fractions fit, and all the places together do not. So it is the others that are too many for the book. Between any two places on the rope there is a fraction, and still the fractions are the few.
+## Think about it
 
-## Try it at home: the number that nobody wrote
+1. Line $5$ of Oliver's book is $0.38$. Which third does Alice keep?
+2. Oliver says: "All decimals that stop, like $0.5$ or $0.375$, cannot be listed either." Is he right?
+3. Oliver reads the diagonal rule as "add $1$ to each digit, and $9$ becomes $0$". Find a list for which the new row has an address that belongs to a place on the list.
 
-Let somebody write down ten numbers in secret, one below the other. Each has ten digits behind the point, whichever they like. You will name a number that is not among them, and you will look at only one digit in each line.
-
-You look at the first digit of the first number, the second digit of the second and so on, down the slope. For each digit you write a 5. Only if the digit is a 5 itself do you write a 6. Now read your number aloud and let them search. It differs from each line in at least one place. And because there is no 0 and no 9 in it, it has no second name behind which one of the ten could hide.
-
-![Figure 5. Six numbers with six digits. You look only at the slope, and the number below is on none of the six lines.](figs/5-slope.svg)
-
-With ten lines this is a small trick. But it also works if the lines never stop.
-
-## Puzzles
-
-1. Alice has kept the box from $\frac{30}{81}$ to $\frac{31}{81}$. On line five stands 0.38. Which piece is the first from the left that she may keep?
-2. Oliver has a new book. On line $n$ stands the number $\frac1n$. Which box does Alice get after line 1 and after line 2, if she always keeps the first free piece from the left? And is the number in all her boxes a fraction?
-3. Edmund offers a second book, and he says that it holds all the places from 0 to 1 that are *not* fractions. How does Oliver find out, without opening it, that this cannot be true?
-
-::: answers
-**1.** The three pieces go from 90 to 91, from 91 to 92 and from 92 to 93, always divided by 243. Because $0.38\cdot243=92.34$, the place is in the last one. She keeps the first, from $\frac{90}{243}$ to $\frac{91}{243}$. **2.** The 1 is in the last third, so she keeps $[0,\frac13]$. The $\frac12$ is not in it at all, so she keeps $[0,\frac19]$. She always keeps the first piece, and the number in all of them is 0. That is a fraction, and it is not in the book. **3.** He has a book with all the fractions. He takes one line from the one book and one from the other, in turn, and gets one book with all the places. There is no such book.
+::: {.answers}
+**Answers.** 1. The box goes from $\frac{30}{81}\approx0.3704$ to $\frac{31}{81}\approx0.3827$, and its thirds meet at about $0.3745$ and $0.3786$. So $0.38$ lies in the right third. The left and the middle one are free, and she keeps the left one. 2. No. There are finitely many with one digit after the point, finitely many with two, and so on. So one can list them by the number of their digits. 3. For example line $1$ is $0.4999\ldots$ and all the other lines have a $9$ on the diagonal, such as $0.9999\ldots$ The new row is $0.5000\ldots$, and this is the place of line $1$.
 :::
 
-## Where the story is not quite true
+## History notes
 
-No book writes on by itself, and nobody can cut a box for ever. Alice need not. She can say for each line which box belongs to it, and that is enough.
+**What the title did not say.** In 1873 Georg Cantor showed that the fractions can be listed. By December of the same year he had proved that the real numbers cannot. The proof appeared in 1874, in a paper with a title about the "algebraic numbers". These are the roots of equations with whole numbers in them, such as $x^2=2$. They, too, can be listed, as Cantor showed. So almost all numbers are not even roots of such equations. The diagonal argument is a second proof, which he found many years later. In 1936 Alan Turing wrote about the numbers whose digits a machine can print. He, too, worked with a list and its diagonal, this time a list of machines.
 
-The line *And one more* helps the ferry, but it does not help the list. If you take it as line forty, Alice finds somebody again. It is not a name on the list. It is a promise that the list does not decide who gets on.
-
-If one tries the same thing on the old rope of Edmund, with all the fractions in the book, one also gets boxes in boxes. But there is no mark in all of them. So the thirds alone are not enough. One needs a rope without holes.
-
-## On the landing
-
-On Saturday it was still dark when somebody knocked.
-
-Oliver was at the door first. He had slept on the bench, with his boots on. Outside stood the boy with the sledge, and behind him lay a rope as heavy as four cows. It had taken six dogs and two aunts to get it here.
-
-"The new rope," said the boy. "From her. With the mark. It's paid for."
-
-"Come in, there's tea," said Oliver. "There's a cup too many."
-
-"I can't. I've got to get the other one off."
-
-Oliver looked past him. Behind the sledge stood a second sledge. On it lay a rope, exactly as thick, exactly as long, and wound the other way round.
-
-"From him," said the boy. He took a piece of paper out of his cap and read it aloud, and it did not take long. "*Hang mine.*" He turned it over. "And on the back she's written: *Don't you dare.*"
-
-Fenoth had come to the door in her coat. She looked at the two ropes, and then up at the ring on the pier. It was one ring.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**In their own words · Finished only today**
-
-On 7 December 1873 Georg Cantor wrote to Richard Dedekind. The letter had a proof in it that no list holds all the real numbers. He was careful about it: "only today do I believe myself to have finished with the thing". The paper came out in 1874 with a title about something else, "On a property of the totality of all real algebraic numbers". Those are the ones that do fit on a list. One historian thinks that Cantor chose the title on purpose, so that Leopold Kronecker, an editor of the journal, would not object.
-
-*Source: A. Kanamori, "Set Theory from Cantor to Cohen".*
-:::
-
-::: card
-**Who was it? · The man with the few ones**
-
-Joseph Liouville (1809 to 1882) looked for a number that solves no equation with whole numbers in it, however long the equation is. In 1844 he had the first ones. In 1851 he showed one that you can write down: 0.110001000000000000000001 and so on. There is a 1 at the places 1, 2, 6, 24, 120, and noughts everywhere else. It was hard work for a single number. Then came Cantor. The solutions of all such equations fit on a list, and so almost every number is of the kind that Liouville had looked for.
-
-*Source: MacTutor, "Joseph Liouville"; MathWorld, "Liouville's Constant".*
-:::
-
-::: links
-**Next tale:** 1.8, *Two Rope Makers, One Rope*. Two ropes lie in the snow, and there is one ring.
-
-**Look back:** 1.6, *The Boxes That Close In*. There Alice proved that somebody is in all the boxes. She did not know yet what she would need it for.
-
-**A postcard from the station S4** (Big Numbers): *"Dear Oliver, we also have a book. After each number we write the next one. It is not finished, but up to now nobody is missing. Edmund & Sons, Lighthouse Branch."*
-
-**A postcard from the station F1** (Proofs): *"Dear Alice, the drummer sends his regards. He has given up the list and plays the triangle now. With that there is only one sound. Edmund & Sons, Kingdom of Why Branch."*
-
-**In the Math3 Handbook:** N1, section 1.7, theorem `thm:reals-uncountable` and example `ex:reals-uncountable-run`. The second way, with the digits, is in the exercise `exr:reals-diagonal`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "Georg Cantor" and "The real numbers: Attempts to understand", MacTutor History of Mathematics Archive.*

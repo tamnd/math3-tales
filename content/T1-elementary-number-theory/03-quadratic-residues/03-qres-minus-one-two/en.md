@@ -1,216 +1,175 @@
 ---
 title: Two Special Gates
+form: 2
+quote: "A gate that leads to grass is a good gate. All the rest is carpentry."
+by: "The oldest goat, to anyone who asks"
 ---
 
-::: sofar
-**The story so far.** Behind the cave in the Bell Hills lie halls that open only for numbers. Eleven goats are still in there, and on Saturday the water comes. Gunnakarr the goatherd can only whisper, and Oliver has shouted his voice away in front of a gate that never opens. But he has found a test. If a dial has a prime, walk half of the round with the number of the gate. If it is at home, the gate opens. If it is next door, it never does. Now it is Wednesday, day 17. They need a map.
+Since April the goats had been standing in the hall of 7 in front of gate 6. They did not push and they did not complain. Gate 6 is the last gate of that hall, and behind the last gate of each hall in this cave there is a passage to the meadow. One can smell the grass through the boards.
+
+It was May when Gunnakarr came to ask what could be done about it. We remember the rule: in the hall $p$ one calls a number, the echo is the remainder of its square modulo $p$, and the gate with the number of the echo opens. Gate 6 had never opened for anybody. In the hall of 13 the last gate opens for $5$, and there the goats go in and out. He had made a list, with the last gate and also with gate 2, because the goats like the number 2.
+
+| Hall | 3 | 5 | 7 | 11 | 13 | 17 | 19 | 23 | 29 | 31 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Last gate | shut | open | shut | shut | open | open | shut | shut | open | shut |
+| Gate 2 | shut | shut | open | shut | shut | open | shut | open | shut | open |
+
+Is there an order in these two rows? If there is one, somebody should tell the goats.
+
+![Figure 1. The goats wait in the hall of 7. Behind the last gate there is grass.](figs/01-en.svg)
+
+::: {.verse}
+**The Goats at Gate Six**
+
+| They stood by gate six in the hall number seven
+| From April until it was May.
+| "There's grass," said the eldest, "as green as in heaven,
+| One board and a half from the hay."
+|
+| A goat can stand still on four feet for a year
+| And chew on the end of a coat.
+| If ever a gate will swing open from here
+| Is more than you learn from a goat.
 :::
 
-The map came at nine o'clock, and it had a man around it.
+## The last gate
 
-It was Karrdom from the first hill, with his belt of eleven knots. He had walked half the night. "I heard that somebody was asking about the rope," he said. He unrolled a goatskin on the ground and put a boot on each end. "My grandfather drew this. He went through all the halls when they were looking for a way for the rope of the fourth bell."
+The last gate of the hall $p$ has the number $p-1$, and that is $-1$ on the dial. So the question is whether $-1$ is the remainder of a square. The last tale gave us a test for this: raise the number to the power $\frac{p-1}{2}$, half of the round, and see if it stops at $1$ or at $-1$. For most gates this is some work. For $-1$ it is none. If you multiply $-1$ by itself again and again, you get $1$ for an even number of factors and $-1$ for an odd number.
 
-It was a map as one draws it when one has only one candle. The halls were circles, and in each circle there was a number. Two lines went out from most of them, a thick one and a thin one. At some the goat had been too short.
+So we only ask whether half of the round is even. In the hall of 13 it is $6$, and the last gate opens. In the hall of 7 it is $3$, and the last gate stays shut. In general $\frac{p-1}{2}$ is even when $4$ divides $p-1$. **The last gate opens exactly in the halls that leave $1$ when they are divided by $4$.** An odd prime that is not of this kind leaves $3$. Look at the list again: $5$, $13$, $17$ and $29$ are the halls with an open last gate, and no others.
 
-"In each hall there are two doors that lead on," said Karrdom. "All the others are cupboards. The thick line is the back door. That's always the *last* gate. The thin one is the side door. That is always gate 2."
+![Figure 2. Ten halls, sorted by the remainder after division by 4. A full circle is a hall whose last gate opens.](figs/02-en.svg)
 
-They were in the hall of 17, behind the long gallery. So the back door was gate 16. The oldest goat, whispered Gunnakarr, always went to the salt in the hall of 41. That was the last circle on the map.
+The goats could have waited in the hall of 7 until the hill was worn away.
 
-![Figure 1. The map of Karrdom's grandfather. The thick lines are back doors, and the thin lines are side doors.](figs/1-map.svg)
+For the open halls one can even name a caller. In the hall of 13 multiply all twelve numbers. Each number has a partner with which it makes $1$: the twelve multiples of $2$ are all different modulo $13$, so one of them leaves $1$, and it is $2\cdot7=14$. The same goes for every other number. A number that is its own partner is a caller of gate 1, and gate 1 has only the callers $1$ and $12$. All the others stand in pairs. So the whole product is $1\cdot12\equiv-1$. Now write the upper half with a minus: $12$ is $-1$, $11$ is $-2$, and so on down to $7$, which is $-6$. The six minus signs cancel in pairs, and we have
 
-"There!" said Alice. "Side door, 43, and then we're at 41. That's two halls. The other way it's four."
+$$-1\equiv(1\cdot2\cdot3\cdot4\cdot5\cdot6)^2\pmod{13}.$$
 
-"Shouldn't one first..." whispered Oliver. After a night with honey he had a small, brown voice, like a mouse in a cardboard box.
+There is the caller: $1\cdot2\cdot3\cdot4\cdot5\cdot6=720$, and this leaves $5$. If half of the round is odd, as in the hall of 7, one minus sign is left over, and the trick finds no caller. It cannot find one, because there is none.
 
-"It's on the map," said Alice.
+![Figure 3. The twelve numbers of the hall of 13 in two rows. Each number of the lower row is minus the one above it.](figs/03-en.svg)
 
-For the side door of the 17 she did not need long. Two more than some seventeens: nineteen, thirty-six. "*Six!*" she called. She had the best voice of all of them now, and she liked it. Gate 2 opened. Karrdom held the wedge.
+## Primes that never run out
 
-He could not come along. This evening his bell had to ring, and it was four hours to his hill. "One thing about the map," he said at the gate. "My grandfather was an honest man. Where there was a door, he drew a door."
+The rule for the last gate has a use far away from goats. Do the primes that leave $1$ modulo $4$ ever come to an end? Take the ones that you know, for example $5$ and $13$, and make the number $N=(2\cdot5\cdot13)^2+1=16901$. Let $q$ be any prime that divides $N$. In the hall of $q$ the square of $130$ is $-1$, so the last gate opens, and so $q$ leaves $1$ modulo $4$. But $q$ is not $5$ and not $13$, because $N$ leaves $1$ when it is divided by $5$ or by $13$. So $q$ is a new one. (Why is there a $2$ in the product? It makes $N$ odd. So $q$ is odd too, and the rule for the last gate holds for the hall of $q$.) With a longer list it works in the same way, and so there is no last prime of this kind.
 
-They thanked him. It was only much later that Oliver thought about this sentence.
+## Gate 2, and a fold
 
-## The hall of 43
+For gate 2 Oliver expected the same rule once more. He asked for the remainder by $4$ and looked at the list. The halls 3 and 7 both leave $3$. In the hall of 3 gate 2 is shut, and in the hall of 7 it opens. So for gate 2 the remainder by $4$ cannot decide.
 
-It was a large hall and a dry one. Forty-two gates stood in a circle. And in the middle, around a lump of salt, stood four goats, and they looked up.
+The test asks for $2^{(p-1)/2}$. In the hall of 13 that is $2^6$, and there is a way to find it without working it out. Take the lower half of the numbers, $1$ to $6$, and double each of them:
 
-"Four!" whispered Gunnakarr. He counted them by the ears. The oldest one was not there. Alice was so pleased that she patted the wrong end of one of them. It went so well! She put herself in front of gate 2 and took out her pencil.
+$$2,\;4,\;6,\;8,\;10,\;12.$$
 
-Two more than some forty-threes. Forty-five. Eighty-eight. A hundred and thirty-one. One can stop soon, because twenty-two calls the same as twenty-one. She wrote down ten numbers up to 432, and there was not one square among them.
+Three of them have landed in the upper half. Now fold the paper in the middle, between $6$ and $7$, so that each number $x$ of the upper half lies on $13-x$. The number $8$ lies on $5$, $10$ on $3$ and $12$ on $1$. After the fold we have $2$, $4$, $6$, $5$, $3$, $1$. These are the numbers from $1$ to $6$ again, each of them once. Each number that changes its place is one fold, and here there are three.
 
-"I've made a mistake," she said.
+![Figure 4. The doubles of 1 to 6 in the hall of 13. Three of them are above the fold, and folding brings them to the empty places 5, 3 and 1.](figs/04-en.svg)
 
-She did it once more. Then she went to the back door. There it must be one less than some forty-threes. There was nothing either.
+A fold is a minus sign, for $13-x\equiv-x$. So let us multiply the six doubles in two ways. As doubles, they make $2^6\cdot(1\cdot2\cdot3\cdot4\cdot5\cdot6)$. As folded numbers, they make the same product $1\cdot2\cdot3\cdot4\cdot5\cdot6$ with three minus signs. That product can be cancelled on both sides, because $13$ does not divide it:
 
-"Yesterday it wasn't on my paper either," said Alice, "and then it was the ninth." She put her pencil away. "It's on the map. So it must open. *Seven!*"
+$$2^6\equiv(-1)^3=-1\pmod{13}.$$
 
-Gate 2 stood still. She called eight, and nine, and ten. She called louder. She ran over to the back door and called the same there, and then she ran back, because it was possible that she had been too quiet the first time. The goats turned their heads to and fro as if they were watching tennis. At seventeen something in her neck gave a small crack.
+Gate 2 stays shut in the hall of 13. To find this for another hall, we need no multiplication at all. We only count the folds.
 
-"*Eighteen*," she said, and it was not louder than Gunnakarr.
+This is **Gauss's lemma**, and it works for each gate $a$ in the hall of an odd prime $p$ that does not divide $a$. Take $a$ times the numbers of the lower half, and count how many remainders land in the upper half. If the count is even, gate $a$ opens, and if it is odd, the gate stays shut. Why does the fold always give each number of the lower half once? If two numbers $k$ and $m$ landed on the same place, then $ka\equiv ma$ or $ka\equiv-ma$. Divide by $a$: then $k$ and $m$ are equal, or they are mirror images. But two numbers of the lower half are never mirror images.
 
-![Figure 2. The hall of 43. Alice calls at the side door and at the back door, and both stay shut.](figs/2-hall.svg)
+## Counting by eights
 
-She sat down beside the salt. "It's on the map," she whispered.
+For gate 2 one counts fast. The doubles are all the even numbers from $2$ to $p-1$, and there are $\frac{p-1}{2}$ of them. How many land in the lower half? The double $2k$ is below the middle $\frac p2$ exactly when $4k$ is smaller than $p$. So we count the multiples of $4$ below $p$. In the hall of 13 these are $4$, $8$ and $12$, that is three, and three doubles stay, $2$, $4$ and $6$. The other $6-3=3$ are folded.
 
-"Where there was a door," said the professor, "he drew a door."
+Now let the hall grow by $8$. Then there are $4$ more even numbers. There are also $2$ more multiples of $4$, so $2$ more doubles stay in the lower half, and the other $2$ are folded. The number of folds grows by $2$. Whether it is even or odd does not change! The halls 3, 11 and 19 have $1$, $3$ and $5$ folds, and in all of them gate 2 is shut.
 
-Nobody said, *We've got a test for that*. Oliver had it on his tongue. Then he thought of yesterday and gate 2, and he swallowed it. It scratched.
+![Figure 5. The even numbers in the halls 3, 11 and 19. The full ones lie above the middle and are folded. Each time there are two more.](figs/05-en.svg)
 
-## To and fro
+So only the remainder by $8$ counts, and four small halls decide for all the others.
 
-He sat down on the other side of the salt with a pencil and a long strip of paper, on which there had once been a sausage.
+| Remainder by 8 | A hall | Folds | Gate 2 |
+|---|---|---|---|
+| 1 | 17 | 10, 12, 14, 16 | open |
+| 3 | 3 | 2 | shut |
+| 5 | 5 | 4 | shut |
+| 7 | 7 | 4, 6 | open |
 
-"Back door," he whispered. "That's the last gate. So it's one *back* from home. If I walk with that one, then I'm next door. And next beat? One back times one back. That's home." He moved his finger. "Next door, home, next door, home. It only goes to and fro! I needn't do any sum at all. I must only know if half the round is an even number."
+**Gate 2 opens exactly in the halls that leave $1$ or $7$ when they are divided by $8$.** On a dial with eight places these are the two neighbours of $0$.
 
-Before you read on, do it for him. In the hall of 43 half of the round is twenty-one beats. In the hall of 17 it is eight, and in the hall of 29 it is fourteen. Where does the back door open?
+![Figure 6. One dial for each question. For the last gate the remainder by 4 counts, for gate 2 the remainder by 8. The place 0 and the other even places are not used, because p is odd.](figs/06-en.svg)
 
-"Twenty-one," whispered Oliver. "Next door. That back door has *never* been open."
+And what about gate $p-2$, which is $-2$? Its sign is the product of the two signs that we know. They agree if $p$ leaves $1$ (both open) or $3$ (both shut) by $8$, and then the product is $1$. So $-2$ opens in these halls.
 
-He went through the whole map like that, circle after circle. It took him a minute. If the size of a hall is one more than some fours, the back door opens. If it is three more, it stays shut.
+All of this needs a prime, because the test with half of the round holds only for primes. The number $21$ leaves $1$ by $4$, but in the hall of 21 nobody opens the last gate. And $15$ leaves $7$ by $8$, but in the hall of 15 nobody opens gate 2.
 
-Alice had lifted her head. "And the two?" she whispered.
+## A factor without a search
 
-"The two is harder. It doesn't go to and fro. It wanders about."
+Is $2^{11}-1=2047$ a prime? One can divide it by $3$, by $5$, by $7$ and so on. Or one looks at the hall of 23. There $23=2\cdot8+7$, and so gate 2 opens. By the test, $2$ is back at $1$ after half of the round, and half of the round is $11$. So $2^{11}\equiv1\pmod{23}$, and $23$ divides $2^{11}-1$. Indeed $2047=23\cdot89$. In the same way $47$ divides $2^{23}-1$, a number with seven digits, and we know it without having seen the number.
 
-They sat there, bent over the strip, and because both of them could only whisper, it sounded as if somebody was sweeping. Oliver took a small hall, the one with the thirteen, because he knew it best. He wrote the numbers from 1 to 12 on the strip and folded it in the middle, so that the 12 lay on the 1, the 11 on the 2, and the 7 on the 6.
+![Figure 7. The powers of 2 in the hall of 23. After 11 steps they are back at 1, and so 23 divides 2047.](figs/07-en.svg)
 
-"Half a round is six beats. That's six twos. But I haven't anything to put them on." He thought about it. "So I give one to each of the first six. One, two, three, four, five, six. Doubled, that's two, four, six, eight, ten, twelve."
+Alice told the goats about the hall of 7. They thought it over for one more day. Then they walked to the hall of 13, and $5$ was called for them, and nobody has seen them wait since.
 
-"The last three are past the fold," whispered Alice.
+## The road so far
 
-"Then I fold them back. The 8 comes to lie on the 5, the 10 on the 3, and the 12 on the 1." He stopped. He read what lay on the front half. Two, four, six, and then five, three, one. "Those are *the same six!* One, two, three, four, five, six, only shaken. Each comes once!"
+![Figure 8. The steps of the tale.](figs/08-en.svg)
 
-![Figure 3. The strip for the hall of 13. The first six numbers are doubled. Three of them come to lie past the fold, and when they are folded back, the same six numbers are there again.](figs/3-strip.svg)
+::: {.verse}
+**By Four and by Eight**
 
-"Of course each comes once," whispered Alice. "If two of them landed on the same square, they'd have been the same before, or one would be the mirror of the other. And in the first half there are no mirrors."
-
-"So the six twos have changed *nothing*. Except that three of them have been folded over." He held up three fingers. "And to fold over is one *back*. It's the back door again! Next door, home, next door. Three times. So the 2 is next door at half time. In the hall of 13 the side door stays shut."
-
-They looked at each other. It was right. Gate 2 had been one of the six in the round hall that nobody could open.
-
-"I don't have to walk at all," whispered Oliver. "I count how many are past the fold. If it's an even number, the door opens."
-
-Now it went quickly, and they did it together. In the hall of 17 there were four past the fold, 10, 12, 14 and 16. That was even, and gate 2 had opened this morning. In the hall of 43 there were eleven. Alice counted them twice. Then she put her forehead on the lump of salt for a moment.
-
-## Four colours
-
-After the sixth hall Oliver noticed that he was not counting any more. If a hall is eight larger, two more numbers lie past the fold, and two do not change anything. So only the rest counts that remains when you throw away eights. There are four of them, and he had four coloured pencils.
-
-One over, like 17 and 41: both doors. Three over, like 43: none. Five over, like 13 and 29: only the back door. Seven over, like 23 and 31: only the side door.
-
-"That's the whole map," he whispered. "One doesn't have to go into a hall. One only has to know how *big* it is."
-
-![Figure 4. The same map in four colours. Now one can see the way, and it is not the short one.](figs/4-colours.svg)
-
-They drove the four goats back into the hall of 17. From there they trotted out by themselves, past all the wedges, because it was time for milk. Seven were left.
-
-This time Alice stood in front of the back door. Four times four is sixteen. "*Four*," she said, and it was only half a call, but the hall was small and kind. In the 29 she needed the back door again, and she called twelve. In the 23 it was the side door and a five. In the 31 it was the side door and an eight. At each gate Oliver looked first at the map and nodded, and only then did she take a breath. She had to save them now, like the last matches.
-
-When the gate of the 31 opened, she held her hand on her neck. She did not say what it felt like.
-
-::: {.play #two-doors}
-![](figs/play-still.svg)
-
-**Only the size.** Ten halls, and you know nothing about them but a number. Which doors open: both, only the back door, only the side door, or none? After your answer the strip shows how many numbers lie past the fold. On paper, take the hall of nineteen. Double the numbers from 1 to 9 and count those that are more than nine and a half.
+| One more than a four, and the last gate swings wide,
+| Three more, and it never will do.
+| The half of the round is the thing to decide:
+| If it's even, the goats can go through.
+|
+| For two, make your steps from the wall to the wall
+| And fold back the half that is far.
+| Then count what you folded, and that will be all:
+| If it's even, the gate is ajar.
+|
+| Leaves one, or leaves seven: it opens all right.
+| Leaves three, or leaves five: it will not.
+| Take eight for the two, and take four for a bite
+| Of grass on the green meadow plot.
 :::
+
+Gunnakarr is content for the moment. He can say in any hall if the last gate opens and if gate 2 opens. But in the hall of 23 gate 2 opens, and he stands there and does not know for whom. How does one get from an echo back to its caller?
 
 ## The mathematical secret
 
-Let $p$ be an odd prime and $h=\frac{p-1}{2}$. The back door is the number $p-1\equiv -1$, and the side door is 2.
+> **The number −1.** For an odd prime $p$, $\left(\frac{-1}{p}\right)=(-1)^{(p-1)/2}$. So $-1$ is a quadratic residue modulo $p$ exactly when $p\equiv1\pmod4$. Then $\left(\frac{p-1}{2}\right)!$ is a root of $x^2\equiv-1\pmod p$.
+>
+> **Gauss's lemma.** Let $p$ be an odd prime that does not divide $a$. Let $\mu$ be the number of the products $a,2a,\dots,\frac{p-1}{2}a$ whose remainder modulo $p$ is larger than $\frac p2$. Then $\left(\frac ap\right)=(-1)^\mu$.
+>
+> **The number 2.** $2$ is a quadratic residue modulo $p$ exactly when $p\equiv1$ or $p\equiv7\pmod8$. The number $-2$ is one exactly when $p\equiv1$ or $p\equiv3\pmod8$.
+>
+> **Primes.** There are infinitely many primes $p\equiv1\pmod4$.
 
-**The back door.** By Euler's criterion $\left(\frac{-1}{p}\right)=(-1)^h$. So $-1$ is a quadratic residue exactly if $h$ is even, that is, if
+The Legendre symbol $\left(\frac ap\right)$ is $1$ if gate $a$ opens and $-1$ if it stays shut. It is not a fraction. The sign $!$ means the product of all whole numbers from $1$ up to that number, and $\mu$ is the Greek letter mu, here the number of folds.
 
-$$p\equiv 1\pmod 4.$$
+## Alice's notebook
 
-**Gauss's lemma.** Take the products $a,2a,\dots,ha$ modulo $p$, and let $\mu$ be the number of remainders that are larger than $\frac p2$. Then
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| The last gate | Grass in the halls that leave 1 by 4 | To know if $x^2\equiv-1$ has a solution |
+| The half product | 1 · 2 · 3 · 4 · 5 · 6 leaves 5 in the hall of 13 | To name a caller of the last gate |
+| New primes from old | 130 times 130 and one more | To see that the primes 4k + 1 have no end |
+| Gauss's lemma | Fold the strip and count | To find a sign by counting |
+| Gate 2 | The neighbours of 0 on the dial of 8 | To know if $x^2\equiv2$ has a solution |
 
-$$\left(\frac{a}{p}\right)=(-1)^{\mu}.$$
+## Think about it
 
-*Why?* Replace each remainder $r$ that is larger than $\frac p2$ by $p-r$. Then you have $h$ numbers between 1 and $h$, and no two are equal. If $ja\equiv\pm ka$, then $j\equiv\pm k$, and between 1 and $h$ that is possible only for $j=k$. So they are the numbers $1,\dots,h$ in another order, and the product of all of them gives $a^h\cdot h!\equiv(-1)^\mu\, h!$. The factor $h!$ can be cancelled, and Euler's criterion does the rest.
+1. Does the last gate open in the hall of 61? Does gate 2 open there? And in the hall of 71?
+2. Find the sign of $3$ in the hall of 7 with Gauss's lemma.
+3. Gate 2 and the last gate both open in the hall $p$. What does $p$ leave after division by $8$? Find such a hall in the list.
 
-**The side door.** For $a=2$ the products are $2,4,\dots,p-1$. So $\mu$ counts the even numbers between $\frac p2$ and $p$. If $p$ grows by 8, there are two more of them. Therefore only the remainder modulo 8 is important, and
-
-$$\left(\frac{2}{p}\right)=1\quad\text{exactly if}\quad p\equiv 1\text{ or }7\pmod 8.$$
-
-| Remainder of $p$ modulo 8 | 1 | 3 | 5 | 7 |
-| --- | --- | --- | --- | --- |
-| Halls | 17, 41 | 11, 19, 43 | 13, 29, 37 | 23, 31 |
-| Back door $-1$ | opens | never | opens | never |
-| Side door 2 | opens | never | never | opens |
-
-**There is no end to the back doors.** Take some primes that are one more than some fours, for instance 5 and 13. Multiply them, double it, square it and add 1: $(2\cdot 5\cdot 13)^2+1=16901$. In each prime $q$ that divides this number, $-1$ is a square, so $q$ is again one more than some fours. And it is neither 5 nor 13, because they leave 1. So no list of such primes is complete.
-
-## Try it at home: a strip and some coins
-
-Cut a long strip of paper, write the numbers from 1 to 16 on it, and fold it in the middle. Unfold it again, and put a coin on each even number. How many coins lie behind the fold? There are four, so in the hall of 17 the side door opens. Now do it with 1 to 10 for the hall of 11, and with 1 to 22 for the hall of 23. You need only a strip and coins to say something about squares, and you never have to square anything.
-
-## Puzzles
-
-1. Which doors open in the halls of 73, 79 and 83?
-2. In the hall of 43 the back door and the side door stay shut for ever. And yet gate 41 opens there. Why? Can you find the call?
-3. In the hall of 23 the side door opens. So after half of the round, eleven beats, the 2 is at home. What does this say about the number $2^{11}-1=2047$?
-
-::: answers
-**1.** 73 leaves 1, and both doors open. 79 leaves 7, only the side door. 83 leaves 3, none. **2.** Gate 41 is two back from 43. That is one back times two, never times never, and that opens. The call is 16, because 256 is five forty-threes and 41. The call 27 does it too. **3.** That 23 divides it. And 2047 is indeed 23 times 89. One of the cards tells how long people were wrong about this.
+::: {.answers}
+**Answers.** 1. $61=15\cdot4+1$, so the last gate opens, and $61=7\cdot8+5$, so gate 2 stays shut. $71=17\cdot4+3=8\cdot8+7$, so there the last gate stays shut and gate 2 opens. 2. The products $3$, $6$, $9$ leave $3$, $6$, $2$. Only $6$ is above $3.5$. There is one fold, so the sign is $-1$. 3. It leaves $1$, because it leaves $1$ by $4$ and $1$ or $7$ by $8$. The hall of 17 is one.
 :::
 
-## Where the story is not quite true
+## History notes
 
-The halls of 43 and 41 are as large as I needed them, and the doors are where I needed them. In a real cave nobody numbers the gates. And a voice does not come back because you eat honey. It comes back because you are quiet. That is the part of the cure that nobody likes.
+**The number 2047.** Numbers like $2^n-1$ have led careful people into mistakes. In 1536 Hudalricus Regius showed that $2^{11}-1=2047$ is not a prime, but $23\cdot89$. In 1603 Pietro Cataldi had correct results for the exponents $17$ and $19$, and then he wrote that $23$, $29$, $31$ and $37$ also give primes. Fermat showed in 1640 that he was wrong about $23$ and $37$, and Euler showed in 1738 that he was wrong about $29$. For the exponent $23$ the hall of 47 is enough, and gate 2 opens there.
 
-## On the landing
+*Source: The PrimePages, "Mersenne Primes: History, Theorems and Lists".*
 
-The hall of 41 was black and high, and from somewhere came the sound of water that has time. They could not see the oldest goat. But somebody in there was chewing.
+**A race between two kinds of primes.** In a letter of 1853 Pafnuty Chebyshev wrote that among the primes there are more of the form $4n+3$ than of the form $4n+1$. Both kinds have no end, but if one counts them in order of size, the first kind is ahead for a long time. The kind with grass behind the last gate takes the lead for the first time at $26\,861$. The next prime is $26\,863$, it belongs to the other kind, and the lead is gone at once.
 
-At six o'clock they heard two bells through the rock, very small. One was the bell of the first hill. Karrdom had got home in time. The other one was new, and Alice wrote it down as the fifth. Then she closed her notebook and held up a finger in the light of the lamp.
-
-"One minute?" asked the professor.
-
-She shook her head and pointed at her neck.
-
-"One *call*," whispered Oliver.
-
-She nodded. She looked at the map with the four colours. Then she took his grey pencil, the one for three over, and wrote a very small sentence beside the 43. *Look first.*
-
-Oliver read it. He could have said a lot about yesterday and gate 2. He took the lozenge out of his cheek, looked at it, and offered it to her.
-
-"No," whispered Alice. But she laughed a little, and it hurt.
-
-::: verse
-| Throw eights from the size of the hall at the start.
-| One over, and both of the doors come apart.
-| At five it's the back door, at seven the side,
-| and three is a hall where the visitors bide.
-:::
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**In their own words · A race of two teams**
-
-Divide the odd primes into two teams. Team One has those that are one more than some fours, and Team Three those that are three more. Who has more? On 23 March 1853 Pafnuty Chebyshev wrote in a letter: "There is a notable difference in the splitting of the prime numbers between the two forms 4n + 3, 4n + 1: The first form contains a lot more than the second." Both teams run on without an end, but Team Three is nearly always ahead. Team One leads for the first time at the prime 26,861. The lead lasts until the next prime, 26,863, and that makes it a draw.
-
-*Source: Andrew Granville and Greg Martin, "Prime Number Races", arXiv, 2004.*
-:::
-
-::: card
-**Somebody was wrong · Two thousand and forty-seven**
-
-Double, subtract one: from 2, 3, 5 and 7 beats you get 3, 7, 31 and 127, and these are primes. Many early writers thought that it goes on like that for each prime number of beats. In 1536 Hudalricus Regius showed that 11 beats give 2047, and that is 23 times 89. In 1603 Pietro Cataldi said that 23, 29, 31 and 37 beats give primes. Fermat found in 1640 that he was wrong about 23 and 37, and Euler found in 1738 that he was wrong about 29 too. Only the 31 was right.
-
-*Source: Chris K. Caldwell, "Mersenne Primes: History, Theorems and Lists", PrimePages.*
-:::
-
-::: links
-**Next tale:** 3.4, *The Way Back from the Echo*, where there is one call left, and a gate that never opens is good for something.
-
-**Look back:** T1 2.4, *The Dials That Have No Such Dancer*, where it was Oliver who tried seven times what could not work.
-
-**A postcard from the station T3** (Analytic Number Theory): *"Dear Oliver, in our office two teams are counted each evening. The one with the three is ahead, as always. We don't tell the other one. Edmund & Sons, Census Branch."*
-
-**A postcard from the station F12** (History of Mathematics): *"Dear Alice, we've got a room for everything that was on a map and wasn't so. It's our largest. Bring yours when you're done. Edmund & Sons, Old Archive Branch."*
-
-**In the Math3 Handbook:** T1, section 3.3, propositions and theorems `prop:qres-primes-4k1`, `thm:qres-gauss-lemma` and `thm:qres-supplements`.
-:::
+*Source: Andrew Granville and Greg Martin, "Prime Number Races", arXiv math/0408319.*

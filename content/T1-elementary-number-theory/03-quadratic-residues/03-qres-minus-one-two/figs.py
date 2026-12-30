@@ -1,102 +1,163 @@
-"""The pictures of T1 3.3: the map, the hall of 43, the strip of thirteen and the map in four colours."""
+"""The pictures of T1 3.3: the waiting goats, the halls by 4, the half product, the fold, the growing halls, two dials and the round of 2 in the hall of 23."""
+import runpy
+from pathlib import Path
 
-from kit import BLUE, GOLD, INK, PAPER, RED, SOFT, WOOD, line, person, save, text
+from sheet import BLUE, GREY, INK, PALE, SAND, Sheet, both
+from sums import ROUND23, opens, upper
 
-HILL, HILL2, ROCK, ROCK2, DARK, FLOOR = '#7f9a76', '#8fa888', '#9a9084', '#857b70', '#3a3532', '#b8ac98'
+CAVE = runpy.run_path(str(Path(__file__).resolve().parent.parent/'cave.py'))
+gunn, goat, gate, spot, chip = (CAVE[k] for k in ('gunn', 'goat', 'gate', 'spot', 'chip'))
+
+TEXT = {
+    'en': {
+        'titles': ['Goats in front of the last gate of the hall of 7', 'Halls by the remainder after division by 4', 'The numbers 1 to 6 and 12 to 7 in two rows',
+                   'The doubles of 1 to 6 are folded', 'Even numbers in the halls 3, 11 and 19', 'A dial with 4 places and a dial with 8 places',
+                   'The powers of 2 in the hall of 23', 'The steps of the tale'],
+        'hall': 'the hall of 7', 'grass': 'the meadow', 'left': 'leaves', 'four': 'by 4', 'lastopen': 'last gate open', 'lastshut': 'last gate shut', 'minus': 'minus',
+        'prod': '1 · 2 · 3 · 4 · 5 · 6 = 720 ≡ 5', 'square': '5 · 5 = 25 ≡ −1', 'fold': 'fold', 'land': 'the doubles', 'low': 'lower half', 'up': 'upper half',
+        'h': 'hall', 'folds': 'folds', 'last': 'last gate', 'two': 'gate 2', 'by4': 'p modulo 4', 'by8': 'p modulo 8', 'open': 'open', 'shut': 'shut', 'step': 'step',
+        'back': 'back at 1', 'fact': '2047 = 23 · 89', 'times': 'each arrow: times 2', 'one': 'fold', 'many': 'folds',
+        'road': [('The last gate', 'is half of the round even?'), ('By four', 'open for 1, shut for 3'), ('New primes', '4k + 1 has no end'),
+                 ('The fold', 'each fold is a minus'), ('By eight', 'gate 2: open for 1 and 7'), ('A factor', '23 divides 2047')],
+    },
+    'vi': {
+        'titles': ['Đàn dê trước cổng cuối của gian 7', 'Các gian xếp theo số dư khi chia cho 4', 'Các số từ 1 đến 6 và từ 12 về 7 trong hai hàng',
+                   'Gấp các số sau khi nhân đôi', 'Các số chẵn trong gian 3, 11 và 19', 'Mặt đồng hồ 4 vạch và mặt đồng hồ 8 vạch',
+                   'Các lũy thừa của 2 trong gian 23', 'Các bước của câu chuyện'],
+        'hall': 'gian 7', 'grass': 'đồng cỏ', 'left': 'chia 4 dư', 'four': '', 'lastopen': 'cổng cuối mở', 'lastshut': 'cổng cuối đóng', 'minus': 'đổi dấu',
+        'prod': '1 · 2 · 3 · 4 · 5 · 6 = 720 ≡ 5', 'square': '5 · 5 = 25 ≡ −1', 'fold': 'nếp gấp', 'land': 'các số nhân đôi', 'low': 'nửa dưới', 'up': 'nửa trên',
+        'h': 'gian', 'folds': 'gấp', 'last': 'cổng cuối', 'two': 'cổng 2', 'by4': 'p modulo 4', 'by8': 'p modulo 8', 'open': 'mở', 'shut': 'đóng', 'step': 'bước',
+        'back': 'trở về 1', 'fact': '2047 = 23 · 89', 'times': 'mỗi mũi tên: nhân 2', 'one': 'lần gấp', 'many': 'lần gấp',
+        'road': [('Cổng cuối', 'nửa vòng có chẵn không?'), ('Chia cho bốn', 'dư 1 thì mở, dư 3 thì đóng'), ('Số nguyên tố mới', '4k + 1 không bao giờ hết'),
+                 ('Nếp gấp', 'mỗi lần gấp một dấu trừ'), ('Chia cho tám', 'cổng 2 mở khi dư 1, 7'), ('Một ước', '23 là ước của 2047')],
+    },
+}
 
 
-def goat(x, y, s=1.0, look=1, c='#f4efe3', old=False):
-    """A goat from the side, looking to the right; (x, y) is between its hooves."""
-    g = f'<g transform="translate({x} {y}) scale({s*look} {s})"><path d="M-20 -22 V0 M-13 -22 V0 M12 -22 V0 M19 -22 V0" stroke="{INK}" stroke-width="5.4"/><path d="M-20 -22 V-3 M-13 -22 V-3 M12 -22 V-3 M19 -22 V-3" stroke="{c}" stroke-width="3.4"/>'
-    g += f'<path d="M-24 -40 C-14 -46 8 -45 18 -42 L25 -58 L38 -52 L41 -46 L32 -43 C28 -32 26 -22 20 -19 C4 -15 -12 -16 -23 -20 C-29 -26 -28 -36 -24 -40 Z" fill="{c}" stroke="{INK}" stroke-width="1.5" stroke-linejoin="round"/>'
-    g += f'<path d="M26 -57 C24 -68 18 -72 12 -72 M30 -56 C29 -67 24 -74 19 -77" fill="none" stroke="#8c7a5c" stroke-width="3.4" stroke-linecap="round"/><path d="M24 -54 l-9 3 l7 4 Z" fill="{c}" stroke="{INK}" stroke-width="1.2"/><path d="M-26 -38 l-7 -7 l8 2 Z" fill="{c}" stroke="{INK}" stroke-width="1.2"/><circle cx="32" cy="-51" r="1.7" fill="{INK}"/>'
-    return g+(f'<path d="M35 -45 L36 {-26 if old else -35} L31 -43 Z" fill="{"#d8d2c2" if old else c}" stroke="{INK}" stroke-width="1"/></g>')
+def waiting(t):
+    s = Sheet(700, 290)
+    s.rect(560, 60, 126, 206, '#dcebd3')
+    for i in range(16):
+        x = 566+i*7.6
+        s.path(f'M{x:.1f} 266 q2 -18 {4 if i % 2 else -3} -30', stroke='#4d7c5a', width=2.4)
+    s.text(622, 90, t['grass'], bold=True)
+    s.line(14, 266, 686, 266, INK, 2)
+    gate(s, 470, 140, 6, False, 86, 124)
+    s.text(110, 44, t['hall'], bold=True)
+    s.add(goat(420, 266, 1.1, 1), goat(330, 266, .95, 1, '#cbb497'), goat(246, 266, 1.0, 1, '#8f8172', True), goat(166, 266, .8, 1))
+    s.add(gunn(80, 266, 1, 1, 10))
+    return s
 
 
-def heads(*cs):
-    return '<defs>'+''.join(f'<marker id="h{c[1:]}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="{c}"/></marker>' for c in cs)+'</defs>'
+def byfour(t):
+    s = Sheet(700, 190)
+    for j, r in enumerate((1, 3)):
+        y = 52+j*82
+        s.text(20, y+6, f"{t['left']} {r} {t['four']}".strip(), at='start', bold=True)
+        group = [p for p in (3, 5, 7, 11, 13, 17, 19, 23, 29, 31) if p % 4 == r]
+        for i, p in enumerate(group):
+            chip(s, 178+i*62, y, p, opens(-1, p), 21, 18)
+        s.text(178+len(group)*62-14, y+6, t['lastopen' if r == 1 else 'lastshut'], at='start')
+    return s
 
 
-def stone_gate(x, y, k, is_open=False, s=1.0, size=30):
-    """A gate of grey stone with its number; (x, y) is the middle of its sill."""
-    g = f'<g transform="translate({x} {y}) scale({s})"><path d="M-30 0 V-62 C-30 -96 30 -96 30 -62 V0 Z" fill="{DARK if is_open else "#c9c2b4"}" stroke="{INK}" stroke-width="2"/>'
-    if is_open: g += f'<path d="M-30 0 V-62 C-30 -80 -22 -87 -13 -87 L-17 5 Z" fill="#c9c2b4" stroke="{INK}" stroke-width="1.6"/><path d="M-18 6 l13 0 l-13 -8 Z" fill="{WOOD}" stroke="{INK}" stroke-width="1"/>'
-    g += f'<circle cx="0" cy="-104" r="17" fill="{GOLD if is_open else PAPER}" stroke="{INK}" stroke-width="1.8"/></g>'
-    return g+text(x, y-104*s+size*.34*s, k, size*.8*s, INK, 'middle', 'font-weight="700"')
-
-
-def bell_sound(x, y, s=1.0, c='#c79a2b'):
-    return f'<path d="M{x-14*s} {y-16*s} q{-10*s} {16*s} 0 {32*s} M{x+14*s} {y-16*s} q{10*s} {16*s} 0 {32*s} M{x-24*s} {y-24*s} q{-16*s} {24*s} 0 {48*s} M{x+24*s} {y-24*s} q{16*s} {24*s} 0 {48*s}" fill="none" stroke="{c}" stroke-width="{2.4*s}" stroke-linecap="round"/>'
-
-
-def label(x, y, s, size=20, c=INK):
-    return text(x, y, s, size, c, 'middle', 'font-weight="700"')
-
-
-if __name__ == '__main__':
-    # ---- the halls: place, back door to, side door to
-    place = {17: (92, 200), 29: (214, 96), 43: (330, 300), 23: (366, 82), 37: (300, 190), 31: (520, 118), 19: (470, 346), 11: (470, 36), 13: (640, 60), 41: (654, 256)}
-    back = {17: 29, 29: 23, 43: 19, 23: 11, 31: 13}
-    side = {17: 43, 29: 37, 43: 41, 23: 31, 31: 41}
-    size = {p: 21+p*.38 for p in place}
-
-    def link(p, q, c, w):
-        (x, y), (u, v) = place[p], place[q]
-        d = ((u-x)**2+(v-y)**2)**.5
-        a, e = size[p]+1, size[q]+1
-        return f'<path d="M{x+(u-x)*a/d:.1f} {y+(v-y)*a/d:.1f} L{u-(u-x)*e/d:.1f} {v-(v-y)*e/d:.1f}" stroke="{c}" stroke-width="{w}" stroke-linecap="round"/>'
-
-    skin = f'<path d="M26 60 C40 16 90 34 130 20 S260 8 330 14 S560 2 640 16 S742 30 734 90 S748 250 736 320 S690 396 600 386 S400 398 300 386 S110 400 60 380 S14 300 24 220 S14 110 26 60 Z" fill="#ead7b6" stroke="{WOOD}" stroke-width="3"/>'
-    # ---- 1: the map
-    b = [skin]
-    b += [link(p, q, INK, 8) for p, q in back.items()]+[link(p, q, INK, 2.4) for p, q in side.items()]
-    b += [f'<circle cx="{x}" cy="{y}" r="{size[p]:.1f}" fill="{PAPER}" stroke="{INK}" stroke-width="2.4"/>'+label(x, y+9, p, 27) for p, (x, y) in place.items()]
-    b += [goat(706, 246, .8, -1, old=True), line(60, 330, 104, 330, INK, 8), text(114, 337, 'p - 1', 20, INK, 'start'), line(60, 358, 104, 358, INK, 2.4), text(114, 365, '2', 20, INK, 'start')]
-    save('1-map.svg', 760, 400, b, 'A map on a goatskin with ten circles, numbered 17, 29, 43, 23, 37, 31, 19, 11, 13 and 41; thick lines are back doors and thin lines are side doors; the short way goes from 17 over 43 to 41, and at 41 stands the oldest goat')
-
-    # ---- 2: the hall of 43
-    b = [f'<rect width="760" height="400" fill="{ROCK2}"/><path d="M0 0 H760 V50 C620 80 500 40 380 60 S140 40 0 66 Z" fill="{DARK}"/><path d="M0 306 H760 V400 H0 Z" fill="#a4988a"/>']
-    b += [stone_gate(x, 308, k, False, 1.5) for x, k in ((74, 1), (196, 2), (564, 41), (686, 42))]
-    b += [f'<path d="M318 366 l14 -34 l26 -12 l28 8 l22 38 Z" fill="#fff" stroke="{INK}" stroke-width="2"/>']
-    b += [goat(300, 340, 1.0, -1, '#c9bda6'), goat(424, 336, 1.0, 1, '#efe6d3'), goat(324, 392, 1.2, 1), goat(432, 392, 1.15, -1, '#d9cdb6')]
-    b += [person('alice', 146, 390, 1.1, 1, 40), person('alice', 612, 390, 1.1, 1, 40), bell_sound(214, 216, .8, RED), bell_sound(690, 216, .8, RED)]
-    b += [label(262+i*24, 118-(i % 2)*14, k, 26-abs(i), BLUE) for i, k in enumerate(range(7, 19)) if i < 11]
-    save('2-hall.svg', 760, 400, b, 'A round stone hall with a lump of salt and four goats in the middle; Alice stands once before gate 2 and once before gate 42, and both gates are shut; above them are the numbers she has called')
-
-    # ---- 3: the strip of thirteen
-    def cell(x, y, k, fill='#fffdf6', c=INK): return f'<rect x="{x}" y="{y}" width="48" height="44" fill="{fill}" stroke="{INK}" stroke-width="1.8"/>'+label(x+24, y+31, k, 25, c)
-    b = [heads(BLUE, RED)]
-    b += [cell(80+50*(k-1), 40, k) for k in range(1, 7)]
-    b += [line(380, 28, 380, 218, SOFT, 3)]
+def rows(t):
+    s = Sheet(700, 230)
     for k in range(1, 7):
-        b += [f'<path d="M{104+50*(k-1)} 86 L{104+50*(2*k-1)} 158" stroke="{BLUE}" stroke-width="2.2" marker-end="url(#h{BLUE[1:]})"/>']
-    b += [cell(80+50*(k-1), 164, k, ('#cfe3c4' if k < 7 else '#f2cdb8') if k % 2 == 0 else '#efeae0', INK if k % 2 == 0 else '#b3ab9c') for k in range(1, 13)]
-    b += [f'<path d="M{104+50*(k-1)} 210 C{104+50*(k-1)} {250+(k-7)*9} {104+50*(12-k)} {262-(k-7)*4} {104+50*(12-k)} 304" fill="none" stroke="{RED}" stroke-width="2.4" marker-end="url(#h{RED[1:]})"/>' for k in (8, 10, 12)]
-    b += [cell(80+50*(k-1), 310, k, '#cfe3c4' if k % 2 == 0 else '#f2cdb8') for k in range(1, 7)]
-    b += [label(48, 70, 'k', 24), label(44, 194, '2k', 24, BLUE), label(560, 342, '3', 40, RED)]
-    save('3-strip.svg', 760, 376, b, 'Above are the numbers 1 to 6; arrows lead to 2, 4, 6, 8, 10 and 12 on a strip of 12; 8, 10 and 12 lie past the fold and are folded back to 5, 3 and 1; below, each of 1 to 6 is there once')
+        x = 110+(k-1)*74
+        s.cell(x, 26, 54, 42, k, BLUE, 1, '#fff', True)
+        s.arrow(x+27, 72, x+27, 104, INK, 1.8)
+        s.cell(x, 108, 54, 42, 13-k, SAND, 1, INK, True)
+        s.text(x+27, 172, f'≡ −{k}', GREY, size=15)
+    s.text(96, 94, t['minus'], at='end', size=15)
+    s.text(230, 212, t['prod'], bold=True)
+    s.text(520, 212, t['square'], bold=True)
+    return s
 
-    # ---- 4: the map in four colours
-    tint = {1: '#c79a2b', 3: '#9b9488', 5: '#7fb08a', 7: '#8fb0e6'}
-    b = [skin]
-    way = {(17, 29), (29, 23), (23, 31), (31, 41)}
-    for net, good, w in ((back, (1, 5), 8), (side, (1, 7), 2.4)):
-        for p, q in net.items():
-            can = p % 8 in good
-            b.append(link(p, q, RED if (p, q) in way else INK if can else '#c4b08e', max(w, 5) if (p, q) in way else w))
-            if not can:
-                (x, y), (u, v) = place[p], place[q]
-                d = ((u-x)**2+(v-y)**2)**.5
-                m, n = x+(u-x)*(size[p]+16)/d, y+(v-y)*(size[p]+16)/d
-                b.append(f'<path d="M{m-9:.1f} {n-9:.1f} l18 18 M{m+9:.1f} {n-9:.1f} l-18 18" stroke="{INK}" stroke-width="3.4" stroke-linecap="round"/>')
-    b += [f'<circle cx="{x}" cy="{y}" r="{size[p]:.1f}" fill="{tint[p % 8]}" stroke="{INK}" stroke-width="2.4"/>'+label(x, y+9, p, 27) for p, (x, y) in place.items()]
-    b += [f'<circle cx="{58+i*52}" cy="354" r="17" fill="{c}" stroke="{INK}" stroke-width="1.8"/>'+label(58+i*52, 361, k, 20) for i, (k, c) in enumerate(tint.items())]
-    b += [goat(706, 246, .8, -1, old=True)]
-    save('4-colours.svg', 760, 400, b, 'The same map in four colours for the remainders 1, 3, 5 and 7 modulo 8; doors that never open have a cross; the red way goes from 17 over 29, 23 and 31 to 41')
 
-    # ---- the still picture of the play
-    b = [f'<circle cx="180" cy="62" r="42" fill="#ead7b6" stroke="{INK}" stroke-width="2.4"/>', label(180, 75, 19, 38), line(178.8, 118, 178.8, 196, RED, 2.4)]
-    for k in range(1, 19):
-        x = 19+(k-1)*18.8
-        b += [f'<rect x="{x-8.6:.1f}" y="136" width="17.2" height="34" fill="{"#fffdf6" if k % 2 else "#cfe3c4" if k < 10 else "#f2cdb8"}" stroke="{INK}" stroke-width="1"/>', label(round(x, 1), 159, k, 14)]
-    save('play-still.svg', 360, 210, b, 'A hall with the number 19, and below it a strip from 1 to 18; five even numbers lie past the fold')
+def fold(t):
+    s = Sheet(700, 290)
+    x0, w, y = 38, 48, 176
+    for k in range(1, 13):
+        x = x0+(k-1)*w+(24 if k > 6 else 0)
+        double = k % 2 == 0
+        s.cell(x, y, 44, 40, k, (BLUE if k > 6 else PALE) if double else '#fff', 1, '#fff' if double and k > 6 else INK, double)
+        s.rect(x, y, 44, 40, 'none', INK, 1.2, 4)
+    mid = x0+6*w+10
+    s.line(mid, 60, mid, 236, INK, 1.8, '6 5')
+    s.text(mid, 48, t['fold'], bold=True)
+    for k in upper(13):
+        a, b = x0+(k-1)*w+46, x0+(12-k)*w+22
+        s.path(f'M{a} {y-4} C{a} {y-30-(k-6)*17} {b} {y-30-(k-6)*17} {b} {y-10}', stroke=BLUE, width=2)
+        s.poly([(b, y-2), (b-5, y-12), (b+5, y-12)], BLUE)
+    s.text(x0+3*w, 262, t['low'])
+    s.text(x0+9*w+24, 262, t['up'])
+    s.rect(500, 26, 20, 18, PALE, INK, 1.2)
+    s.rect(524, 26, 20, 18, BLUE, INK, 1.2)
+    s.text(552, 41, t['land'], at='start', size=15)
+    return s
+
+
+def grow(t):
+    s = Sheet(700, 230)
+    for j, p in enumerate((3, 11, 19)):
+        y = 44+j*62
+        s.text(20, y+6, f"{t['h']} {p}", at='start', bold=True)
+        for k in range(1, p):
+            x = 104+(k-1)*28
+            if k % 2:
+                s.text(x, y+5, k, GREY, size=14)
+            else:
+                chip(s, x, y, k, k in upper(p), 13, 14)
+        m = 104+(p/2-1)*28
+        s.line(m, y-24, m, y+24, INK, 1.8, '5 4')
+        n = len(upper(p))
+        s.text(104+(p-1)*28-4, y+6, f"{n} {t['one'] if n == 1 else t['many']}", at='start', bold=True)
+    return s
+
+
+def dials(t):
+    s = Sheet(700, 290)
+    for cx, n, good, head, name in ((190, 4, (1,), 'last', 'by4'), (500, 8, (1, 7), 'two', 'by8')):
+        s.text(cx, 30, t[head], bold=True)
+        s.ring(cx, 160, 86, colour=GREY, dash=None)
+        for k in range(n):
+            x, y = spot(cx, 160, 86, k, n)
+            if k % 2:
+                chip(s, x, y, k, k in good, 19, 17)
+            else:
+                s.add(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="13" fill="{SAND}"/>')
+                s.text(x, y+5, k, GREY, size=14)
+        s.text(cx, 165, t[name], size=15)
+    chip(s, 318, 130, '', True, 9)
+    s.text(334, 135, t['open'], at='start', size=15)
+    chip(s, 318, 162, '', False, 9)
+    s.text(334, 167, t['shut'], at='start', size=15)
+    return s
+
+
+def round23(t):
+    s = Sheet(700, 170)
+    for k, v in enumerate(ROUND23):
+        x = 12+k*57.5
+        ends = k in (0, 11)
+        s.cell(x, 50, 40, 38, v, BLUE if ends else SAND, 1, '#fff' if ends else INK, ends)
+        if k < 11:
+            s.arrow(x+42, 69, x+55.5, 69, INK, 1.6, 6)
+        s.text(x+20, 110, k, GREY, size=14)
+    s.text(12, 30, t['times'], at='start', size=15)
+    s.text(688, 30, t['back'], at='end', bold=True)
+    s.text(12, 142, t['step'], GREY, at='start', size=14)
+    s.text(688, 146, t['fact'], at='end', bold=True)
+    return s
+
+
+def draw(lang, t, num):
+    for i, f in enumerate((waiting, byfour, rows, fold, grow, dials, round23)):
+        f(t).save(f'{i+1:02d}', lang, t['titles'][i])
+    s = Sheet(700, 214)
+    s.road(t['road'])
+    s.save('08', lang, t['titles'][7])
+
+
+both(draw, TEXT)

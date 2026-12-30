@@ -27,8 +27,8 @@ local function short(text)
   local from, to = text:find('\\begin{longtable}', 1, true), select(2, text:find('\\end{longtable}', 1, true))
   if not from then return text end
   local head, rows = text:sub(from, to):match('^\\begin{longtable}%[%]({.-})\n(.*)\\end{longtable}$')
-  rows = rows:gsub('\\endhead\n', ''):gsub('\\endfirsthead\n.-\\endlastfoot\n', ''):gsub('\\talebottom\n\\endlastfoot\n', '')
-  rows = (rows .. '\\talebottom\n'):gsub('\\tale(%a+)\n', { mid = '\\talemidbox\n', hair = '\\talehairbox\n', bottom = '\\talebottombox\n' })
+  rows = rows:gsub('\\endhead\n', ''):gsub('\\endfirsthead\n.-\\endlastfoot\n', '')
+  rows = rows:gsub('\\tale(%a+)\n', { mid = '\\talemidbox\n', hair = '\\talehairbox\n', bottom = '\\talebottombox\n' })
   return '\\begin{center}\\small\\begin{tabular}' .. head .. '\n' .. rows .. '\\end{tabular}\\end{center}'
 end
 
@@ -250,8 +250,9 @@ function Table(tbl)
   local from = select(2, text:find('\\endlastfoot\n', 1, true)) or select(2, text:find('\\endhead\n', 1, true))
   local to = text:find('\\end{longtable}', 1, true)
   local rows = text:sub(from + 1, to - 1):gsub('\\\\\n', '\\\\\n\\talehair\n')
-  rows = rows:gsub('\\talehair\n$', '')
-  return tex(text:sub(1, from) .. rows .. text:sub(to))
+  -- the last rule belongs to the last row: as a foot of the longtable it can go to the next page with a second head
+  rows = rows:gsub('\\talehair\n$', '') .. '\\talebottom\n'
+  return tex((text:sub(1, from):gsub('\\talebottom\n\\endlastfoot\n', '')) .. rows .. text:sub(to))
 end
 
 return { { Div = notebook }, { Header = Header, Table = Table, CodeBlock = CodeBlock, Code = Code, Blocks = Blocks } }

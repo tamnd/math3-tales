@@ -1,241 +1,209 @@
 ---
 title: The Side of the Square Garden
+form: 2
+quote: "I have nothing against mathematics. I only ask that something is left over."
+by: "The goat behind the ferry house"
 ---
 
-::: sofar
-**The story so far.** The rope maker has cut a mark at the first place that is not too early. The rope with this mark is ready on Saturday, and since last night a string lies over the river to pull it across. On Thursday morning a boy with a sledge brings the order form. The mark needs a name, and the box for the name is as big as a stamp. Behind the ferry house is a square garden with a sign on its gate.
+Behind the ferry house lived a goat with a contract. Fenoth, the ferrywoman, had made it in a weak hour, and it was short: whatever turf is left over belongs to the goat.
+
+Now there were two square beds of turf, each with a side of $10$ metres, and Fenoth wanted one square garden instead. All the turf was to go into it. She would cut it into strips and pieces, as fine as necessary, and lay it out again inside a square fence. For the fence she had a sample from the rope makers. It had come in the crate with the new ferry rope: a thin rope of the same kind, a small copy of the large one, mark for mark. On the large rope the $1$ is at $100$ metres, and on the thin one it is at $10$. One piece of it was to be the first side of the fence, and the other three sides would be measured by this piece. She only needed to know at which mark to cut.
+
+Oliver said that this was easy. The goat, who had heard such things before, lay down in the shade and waited. His share would be counted when the garden was finished.
+
+## What the goat gets
+
+Take $10$ metres as the unit of length. Then each bed has the area $1$, and the garden has to have the area $2$. If its side is $s$, its area is $s\cdot s=s^2$. So the fence needs a side with $s^2=2$.
+
+Oliver began with $1.4$, because the square of it is $1.96$, which is nearly right. They marked out the garden with four pegs, and a piece of four square metres would be left over. The goat was pleased. Then Oliver improved his number and moved the pegs.
+
+| Side of the fence | Area of the garden | Left over for the goat |
+|---:|---:|---|
+| 1.4 | 1.96 | 4 square metres |
+| 1.41 | 1.9881 | 1.19 square metres |
+| 1.414 | 1.999396 | about 6 square decimetres, a dinner plate |
+| 1.4142 | 1.99996164 | about 38 square centimetres, a biscuit |
+
+![Figure 1. Two beds and one garden. Each better fence leaves less for the goat, and each of these fences leaves something.](figs/01-en.svg)
+
+"One more decimal," said Oliver, "and he starves." But he could have written decimals until winter. A number like $1.4142$ is a fraction, and no fraction has the square $2$. With such numbers there is always something for the goat, however little.
+
+You could be clever and cut each bed along its diagonal. The four triangles fit together to a square, and nothing is left. That gives a garden, but Fenoth had asked for a mark. And with three beds the trick does not work.
+
+But the thin rope had one more mark to offer, and everybody knew it from the large rope. It was the mark at which the bolt had caught. The rope makers had set it because of the twelfth rule of the ferry house, the completeness axiom. Take all the numbers above $0$ whose square is less than $2$. The place $s$ is the first one that none of them has passed: their least upper bound. Is this the side of the garden? It sounds likely. But the rule only says that there is such a place. It does not say a word about $s^2$.
+
+If $s^2=2$ for a number $s$ above $0$, then $s$ is called the **square root** of $2$, and it is written $\sqrt2$. For now this is a name without an owner.
+
+From here on we use one thing several times: a longer fence makes a larger garden. If $c$ is above $0$ and $d$ is larger than $c$, then $d^2$ is larger than $c^2$.
+
+There are three possibilities for $s^2$: it is less than $2$, or more, or equal. The goat hoped for the first.
+
+## If the fence is too short
+
+Take any fence that is too short, and call its side $c$. So $c^2$ is less than $2$, and some turf is left over. Alice said that in this case one can make the fence a little wider and still have some left over. Let us see this with $c=1.4$, where $0.04$ is left.
+
+If you widen the fence by a small length $h$, the garden grows by two strips and a small corner. Each strip has the area $c\cdot h$, and the corner has $h\cdot h$.
+
+![Figure 2. A garden that grows by h on two sides. It gets two strips and one small corner.](figs/02-en.svg)
+
+$$(c+h)^2-c^2=2ch+h^2=(2c+h)\,h$$
+
+How large may $h$ be, so that the turf is enough? The side $c$ is less than $2$, because a side of $2$ or more has a square of $4$ or more. And $h$ will be less than $1$. So $2c+h$ is less than $5$, and the garden grows by less than $5h$. Take a fifth of what is left over for $h$. Here that is $0.04:5=0.008$. The new fence has the side $1.408$, and
+
+$$1.408^2=1.982464<2.$$
+
+It works, and it always works in the same way: a fifth of the rest, five times taken, is the rest, and the garden grows by less than that.
+
+But look at what we have done. The number $1.408$ has a square below $2$, and it lies beyond $1.4$. So $1.4$ has been passed by one of these numbers. In the same way each $c$ with $c^2<2$ gets passed. But our mark $s$ is passed by none of them. So $s$ is not such a $c$, and $s^2$ is not less than $2$.
+
+The goat lifted his head.
+
+## If the fence is too long
+
+Now take a fence that is too long. Its side $c$ has $c^2$ more than $2$, so turf is missing, and some earth stays bare. We need only look at sides up to $2$, for our $s$ is not beyond $2$. Take $c=1.5$. The area is $2.25$, and $0.25$ is missing. This time make the fence shorter by $h$. The garden loses two strips of the area $c\cdot h$, which overlap in the corner, and so it loses less than $2ch$. Since $c$ is at most $2$, this is at most $4h$.
+
+![Figure 3. A garden that shrinks by h on two sides. The two strips overlap in the corner, so less than 2ch is lost.](figs/03-en.svg)
+
+Take a quarter of what is missing for $h$. Here that is $0.25:4=0.0625$. The new fence has the side $1.4375$, and its square is about $2.066$, still more than $2$. A number beyond $1.4375$ has a still larger square. So no number with a square below $2$ passes $1.4375$. But then $1.5$ is not the *first* place that they do not pass. There is an earlier one.
+
+In the same way there is an earlier place for each $c$ with $c^2>2$. But our $s$ is the first. So $s^2$ is not more than $2$.
+
+Not less and not more: then only one possibility is left.
+
+$$s^2=2$$
+
+Each half of the least upper bound has done its work. "Nobody passes it" rules out a fence that is too short. "It is the first one" rules out a fence that is too long.
+
+They cut the thin rope at this mark and set the fence. They laid the turf, and there was not a blade too much and not a gap to be seen.
+
+Oliver walked round the garden twice. The mark on the thin rope is the mark on the large one, he said, only ten times smaller. So the place where the bolt had caught has the square $2$, and that is the place of the gate. It was no longer a maybe.
+
+The goat's share came to nothing. How he bore it is told by a witness.
+
+::: {.verse}
+**What Was Left for the Goat**
+
+| On Monday there was grass to spare,
+| A salad for him, over there.
+| On Tuesday someone moved a post:
+| A slice, not thicker than his toast.
+| On Wednesday they were more exact.
+| One blade remained, and that was cracked.
+| On Thursday Alice did a sum,
+| And after that there was no crumb.
+|
+| He looked at her. He looked at me.
+| He thought it over. Meanwhile we
+| Had left the proof upon a chair.
+| On Friday it was no more there.
 :::
 
-The sign on the gate was made of iron, so it could not be a mistake. For a mistake nobody lights a forge.
+![Figure 4. The curve of the squares. The numbers whose square is below 2 end at one place, and there the curve is at the height 2.](figs/04-en.svg)
 
-It was as long as an arm and bolted to the wood. On the left it had a small hook that went down and up again, like a tick under good homework. But then it did not stop. From the top of the tick a straight line went to the right, over a piece of empty gate, and there it ended.
+## Three beds, and a box of tea
 
-"Somebody got it right," said Oliver, "and then was so pleased that the pen ran away."
+Fortunately the proof can be written down again, and the second time one sees that it did not need the $2$. Three beds need a side whose square is $3$. Take the numbers whose square is below $3$, go to the first place that none of them passes, and show with strips that the square there can be neither too small nor too large. It works for any number $x$ above $0$.
 
-"It has a roof," said Alice. "What's a roof for if there's nobody under it?"
+It works for boxes, too. Fenoth had a tea chest in the shape of a cube, and she wanted a cube that holds twice as much. A side twice as long would hold eight times as much. She needs a side with $s\cdot s\cdot s=s^3=2$. If a cube with the side $c$ grows by $h$, it gets three slabs, three rods and one small dice, together $3c^2h+3ch^2+h^3$. For $c$ up to $2$ and $h$ below $1$ this is less than $12h+6h+h=19h$. So take a nineteenth of the rest instead of a fifth, and the first half of the proof goes through as before. For a cube that is too large, a twelfth of what is missing does it.
 
-Under the roof was a lump of ice. She breathed on it, and rubbed with her mitten, and breathed again. It took a while. The boy with the sledge ate an apple and watched, because he was paid by the errand and not by the hour. Then something black came out of the ice, and it was a 2.
+![Figure 5. A cube that grows by h gets three slabs, three rods and one dice.](figs/05-en.svg)
 
-The professor was looking very hard at a tree.
+So there is a **cube root** of $2$, about $1.26$, and for each whole number $n$ from $1$ on there is an **$n$-th root**. The piano needs the twelfth one. From one key to the next, a tuner lets the frequency grow by the same factor each time, and after twelve keys it must have doubled. The factor is the number whose twelfth power is $2$, about $1.0595$.
 
-"You know what it is," said Oliver.
+Could there be two different roots of the same number? Two gardens with different sides have different areas, for the longer fence has the larger garden. So there is just one above $0$. The number $-\sqrt2$ has the square $2$ as well, but nobody sells a fence of that length, and the sign $\sqrt2$ always means the one above $0$.
 
-"I am a guest here," said the professor. "I am looking at a tree."
+And is a root always smaller than its number? Oliver thought so, because $\sqrt9=3$ and $\sqrt4=2$. Test it with a quarter of a bed.
 
-![Figure 1. The gate on Thursday morning. The hedge is square, the sign is iron, and the professor looks at a tree.](figs/1-gate.svg)
+| The number | 4 | 2 | 1 | 1/4 | 0.01 |
+|---|---:|---:|---:|---:|---:|
+| Its square root | 2 | about 1.414 | 1 | 1/2 | 0.1 |
 
-Fenoth had a book in which the First Surveyors had written down the whole station, and she brought it out under her coat. It was a dull book. *Woodshed, square. Holds 1 field. Side 1.* The surveyors must have had a big woodshed. *Meadow, square. Holds 4 fields. Side 2.* And in the same clean hand, between the two: *Garden, square. Holds 2 fields. Side*, and then came the tick with the roof, with a small 2 under it.
+A square with the area $\frac14$ has the side $\frac12$, and that is more. For a number between $0$ and $1$ the root is larger than the number.
 
-"They didn't measure it," said Oliver slowly. "They couldn't. So they wrote down what it *does*. It's the side that makes two."
+![Figure 6. From each number an arrow leads to its square root. All arrows point towards 1.](figs/06-en.svg)
 
-"A field is a hundred metres each way," said Fenoth, "if that's any use."
+## Where is it?
 
-"One length each way!" said Alice. "Then the side is a number that you multiply by itself, and you get two. It's the diagonal of Monday. It's *our mark*." She was already looking for the pencil. "And it fits into a stamp!"
+Fenoth still held the scissors. She had cut at the mark because the mark was there. But a friend at the third landing wanted a garden of the same kind, and one cannot send a mark by post. "How many metres is it?" she asked. The proof was silent. It says that the number exists, and it does not give a single digit.
 
-## Is it the same one?
+For digits there is a plain method, called **halving**. The side is between $1$ and $2$, because $1^2<2$ and $2^2>2$. Try the middle, $1.5$. Its square is more than $2$, so the side is between $1$ and $1.5$. Try the middle again.
 
-"She'll want to know if it's the same," said the boy with the sledge.
+| Step | Too short | Too long | Distance |
+|---:|---:|---:|---:|
+| 0 | 1 | 2 | 1 |
+| 1 | 1 | 1.5 | 1/2 |
+| 2 | 1.25 | 1.5 | 1/4 |
+| 3 | 1.375 | 1.5 | 1/8 |
+| 7 | about 1.4141 | about 1.4219 | 1/128 |
 
-"If what's the same?"
+![Figure 7. Halving. In each row the side of the garden lies in the thick piece, and the next piece is half as long.](figs/07-en.svg)
 
-"The place that she cut, and the thing on the gate. She says that somebody once wrote *herring* on a label because it was nearly herring." He bit into the apple. "She was in court for that."
+After ten steps the two ends are less than a centimetre apart in the real garden, and after twenty steps less than a hundredth of a millimetre. No goat can live on that. The proof and the halving are good for different things. The proof tells you that there is something to look for, and the halving finds as many digits as you have patience.
 
-Alice opened her mouth to say *of course*, and then she did not say it. Of course was not a reason, and in the Kingdom of Why they had paid toll for it.
+## The road so far
 
-What did she know about the place? She had tied a red thread to each mark whose square is less than two. The knife had gone behind all the red ones, and not one hair further. That was all. Nobody had ever multiplied *the place itself* by itself. How could one? It had no digits. Its square could be exactly two. It could also be a tiny bit less, or a tiny bit more, and she did not know how she would ever notice.
+![Figure 8. From leftover turf to a root for each number.](figs/08-en.svg)
 
-"I've only looked at its neighbours," she said. "I've never looked at *it*."
+The letter to the third landing said "14.142 metres, and a goat, if you have one". Before it was closed, Alice added a few lines for the friend, who was said to like things settled:
 
-"Then we look," said Oliver.
+::: {.verse}
+**Neither, Nor**
 
-"How?"
-
-He did not know that either. But in front of him lay two fields of new snow with a hedge round them and not one footprint inside, apart from those of Euclid. There are people who can see something like that and stay outside. Oliver was not one of them.
-
-## Boots
-
-He began in the corner by the gate and stamped a square.
-
-He took a hundred and forty metres for the side, because that was seven fifths, and he had always liked seven fifths. Fenoth's tape was twenty metres long, so it took some time, and after an hour one could see it. It was a trampled square, grey and flat, and round it on two sides the snow was still white. There was one white strip along the far hedge and one along the hedge on the right, and where they met there was a small white corner.
-
-"Too small," he called. "There's garden left over!"
-
-"Four hundred square metres," called Alice, who had calculated it. "You could go one metre further each way!"
-
-He went one metre further each way. That was two long walks and one step in the corner. Now it was a hundred and forty-one, and a white strip was left all the same, as wide as two boots.
-
-"Forty centimetres more!" called Alice.
-
-He went forty centimetres further. The strip was still there. It was as thin as a finger now, and a boot did not fit in any more. All that was still white, if one put it together, was six square metres, just as much as the floor of the ferry house.
-
-He stood in the far corner, steaming, and looked along that thin white line. One could go on. One needed a thinner boot, that was all. And if somebody came with a side and said, *here, that's it*, and a bit of white was left?
-
-![Figure 2. The garden, seen from above. When the trampled square grows, two strips and a corner are added.](figs/2-boots.svg)
-
-"What if you start too big?" called Alice.
-
-He climbed into the hedge to try it. It was not nice in there.
-
-Now you have the hedge and the snow, and you have customers who come with a side and say that it is the one. How do you show them that it is not?
-
-::: {.play #hedge-move}
-![](figs/play-still.svg)
-
-**Nothing left over, nothing missing.** Five customers say how long the side of the garden is. If snow is left over, move the edge out by so little that you still stay in the garden. If the side is too long, pull it in by so little that the garden is still covered. In both cases the customer has lost. One of the five cannot be beaten. On paper: one of you names a side, for example 1.41 or 1.42, and the other one has to find a longer side whose square is still below 2, or a shorter one whose square is still not below 2. Use a calculator, and change over after each round.
+| Too small, and someone gets ahead.
+| Too big, and you will find
+| An earlier place will do instead,
+| With all of them behind.
+|
+| So neither small nor big remains,
+| And what is left is true.
+| It took two beds, a goat, two brains
+| To find the root of two.
 :::
 
-"I've got it," said Oliver. He was sitting in the hedge. It was the wrong place for a discovery, but one does not choose.
-
-"If some white is left," he said, "then there's room. Not much. But I can push out both edges by a little bit, and it costs me two thin strips and a tiny corner. If I make them thin enough, they fit into the white that's left. There's always a cat with steps that are short enough, we had that yesterday. So then there's a longer side that's *still too small*."
-
-"A red one," said Alice.
-
-"A red one *behind the knife*! And she's cut it off! But she cuts nobody off, that's what she's paid for. So the place can't leave any white. Nothing can be left over."
-
-A twig fell into his collar. He did not notice it.
-
-"And if it's too big, if it sticks into the hedge? Then I pull both edges in by a little bit, and it still covers the garden. So there's a shorter side that's *also not too small*. All the red ones are in front of that one too. Then she could have cut there. *It could have been shorter!* So it can't stick out. Nothing can be too much." He counted it off on his fingers, which were blue. "It can't be less, and it can't be more. What's left?"
-
-"Two," said Alice. "Exactly two. And we haven't looked at a single digit of it."
-
-It was quiet in the garden. A little snow came down from the tree at which the professor was looking.
-
-"I should like to say something now," said the professor, "but there is nothing missing."
-
-![Figure 3. Both ways are shut. If snow is left over, a longer side fits in. If the side sticks out, a shorter one is enough.](figs/3-both.svg)
-
-## The label
-
-He wrote it down himself, with a stiff hand, in the box as big as a stamp:
-
-$$\sqrt2$$
-
-It fitted in with room to spare. The boy read it, turned the form over, and there was another line on the back: *What is it good for?* "She always asks that," he said. "For the customer, if he's forgotten."
-
-So they had to think of something for the back as well. They did it at the kitchen table, and Oliver's boots dried beside the stove, and this is what the rope maker got to read:
-
-::: verse
-| I'm one of four sides, and all four are the same.
-| Two fields lie between us. That's all of my name.
-| A hair off my end, and some white snow remains.
-| A hair more on me, and the hedge complains.
-:::
-
-"Snow's no good for June," said Fenoth, but she let it pass.
-
-The boy put the form into his cap. Then he took out a second one, and this one had been folded and unfolded many times. "She's got another one that nobody can name," he said. "It's been on the wall since autumn. A baker. He's got a box for flour, one length each way, and also one length high. And he wants one of the same shape that holds *twice* as much."
-
-"Two lengths each way," said Oliver, and then, before anybody could say anything: "No! That's eight boxes."
-
-"Side times side times side," said Alice, "must be two." She tried it. With five quarters you get a little less than two, and with one point two six a little more. "So red is, if it's too little three times over. Is there a thread? One. Is there some place behind them all? Two, for example, that's far too much. She can cut."
-
-"And if some flour is missing," said Oliver, "you make it wider by a hair. That's three thin plates then, and three thin bars, and one crumb in the corner. That still fits in. It's the same thing!" He took the pencil and drew the tick with the roof. Then he thought for a moment and put a tiny 3 into the hook, so that one would know how often.
-
-"How many of these can she cut?" asked the boy.
-
-They looked at each other. Side of three fields. Side of five fields. Edge of a box for seven. Four times over, ten times over.
-
-"All of them," said Oliver.
-
-![Figure 4. The box of the baker. To make a cube a little bigger, you add three plates, three bars and one crumb.](figs/4-cube.svg)
-
-He wrote into his notebook: *If it can't be less and it can't be more, you needn't look.*
+Alice kept looking at the picture of the halving. Each piece lies inside the one before, and each is half as long. We knew beforehand that $\sqrt2$ is in all of them. But suppose that somebody gives you such pieces, one inside the other without an end, and does not tell you what they are closing in on. Is there always something in all of them?
 
 ## The mathematical secret
 
-Let $x>0$ and let $n\ge1$ be a whole number. Then there is exactly one positive real number $y$ with $y^n=x$. It is called the **$n$-th root** of $x$ and is written $\sqrt[n]{x}$. For $n=2$ one leaves the small number out.
+> **Theorem.** Let $x>0$ be a real number and $n\ge1$ a whole number. Then there is exactly one real number $y>0$ with $y^n=x$. It is called the **$n$-th root** of $x$ and is written $\sqrt[n]{x}$, and for $n=2$ simply $\sqrt x$.
+>
+> **Where it is.** $y=\sup A$, where $A$ is the set of all $t>0$ with $t^n<x$.
+>
+> **Why.** If $y^n<x$, then $(y+h)^n<x$ for some small $h>0$, so $y$ is not an upper bound of $A$. If $y^n>x$, then for some small $h>0$ the number $y-h$ is also an upper bound of $A$, so $y$ is not the least one. Therefore $y^n=x$.
+>
+> **Halving.** If $a^n<x\le b^n$ with $0\le a<b$, let $m=\frac{a+b}2$. Keep $[m,b]$ if $m^n<x$, and $[a,m]$ if not. After $k$ steps the root is known up to $\frac{b-a}{2^k}$.
 
-The proof takes $A$, the set of all $t>0$ with $t^n<x$. It is not empty and it has an upper bound, so completeness gives a supremum $y$. For $n=2$ and $x=2$ Oliver's two strips and the corner are
+How to read the signs: $y^n$ is $y\cdot y\cdots y$ with $n$ factors. $[a,b]$ is the piece of the line from $a$ to $b$ with both ends. The sign $\sup$ means the least upper bound.
 
-$$(y+h)^2=y^2+2yh+h^2$$
+The strips, slabs and rods are all in one inequality. For $0\le a<b$ we have
 
-**Not less.** Suppose $y^2<2$. For $0<h<1$ the extra piece $2yh+h^2$ is smaller than $(2y+1)h$. If you take $h$ so small that $(2y+1)h$ is less than $2-y^2$, then $(y+h)^2<2$. So $y+h$ is in $A$, and $y$ is no upper bound.
+$$b^n-a^n\le n\,b^{n-1}(b-a).$$
 
-**Not more.** Suppose $y^2>2$. If you take $h$ below $y$ and so small that $2yh$ is not more than $y^2-2$, then $(y-h)^2>y^2-2yh\ge2$. So $y-h$ is an upper bound too, and $y$ is not the least one.
+It says that a power grows by at most $n\,b^{n-1}$ times as much as its side. For $n=2$ it is $b^2-a^2=(b+a)(b-a)\le2b(b-a)$, the two strips. For $n=3$ the bracket is $b^2+ba+a^2$, which has three terms, and none is larger than $b^2$. In general the bracket has the $n$ terms $b^{n-1}$, $b^{n-2}a$ and so on down to $a^{n-1}$, and none of them is larger than $b^{n-1}$. To use the axiom one must also know that $A$ is not empty and has an upper bound. It contains $\frac{x}{1+x}$, and it does not pass $1+x$.
 
-What is left is $y^2=2$. For $n=3$ and higher there are more pieces, but each of them contains the factor $h$, and so each of them can be made as thin as you need. There are not two such numbers, because a longer side always makes a bigger square.
+So $\sqrt2$ is a real number, and it is not a fraction. The real numbers have more in them than the fractions.
 
-| Wanted | Too small | Not too small | Name |
-|---|---|---|---|
-| $y^2=2$ | $1.41^2=1.9881$ | $1.42^2=2.0164$ | $\sqrt2$ |
-| $y^2=3$ | $1.73^2=2.9929$ | $1.74^2=3.0276$ | $\sqrt3$ |
-| $y^3=2$ | $1.25^3=1.953125$ | $1.26^3=2.000376$ | $\sqrt[3]{2}$ |
-| $y^2=9/4$ | $1.49^2=2.2201$ | $1.5^2=2.25$ | $3/2$ |
+## Alice's notebook
 
-The last line is there so that nobody thinks that a root must be something strange. Sometimes the knife meets a mark.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| $\sqrt2=\sup A$ | The first fence that is not too short | Prove that the root exists |
+| Too small is impossible | Wider by a fifth of the rest, and still turf left | Use "nobody passes it" |
+| Too large is impossible | Shorter by a quarter of what is missing | Use "it is the first one" |
+| Roots below $1$ | A quarter of a bed has half a side | Not to trust "smaller" |
+| Halving | Pieces in pieces | Get digits |
 
-## Try it at home: a garden of paper
+## Think about it
 
-Cut two equal squares out of coloured paper and one bigger square out of white paper that has just as much area as both of them together. You can do that without a number. Cut each coloured square along a diagonal, and lay the four triangles together with the right angles in the middle. That is your garden.
+1. A garden has the side $1.2$, and the area should be $1.5$. How much is left over? Widen the fence by a fifth of the rest and check that it is still too short.
+2. Do two steps of the halving for $\sqrt3$, starting with $1$ and $2$.
+3. For which numbers $x\ge0$ is $\sqrt x$ equal to $x$?
 
-![Figure 5. Two fields become one garden. Each side of the garden is the diagonal of a field.](figs/5-fold.svg)
-
-Now measure the side of a coloured square and the side of the garden, and divide the second by the first. With a side of 10 centimetres you will read about 14.1. Then try to find a better number: too small, too big, too small. The paper garden is done all this time, and it waits for you.
-
-## Puzzles
-
-1. Oliver says 1.414 for the side of the garden. How much is left over, as a part of a field? Find a longer side that is still too small.
-2. In the book of the surveyors stands: *Pond, square. Holds 1/4 field.* How long is the side? Why is the side of the pond *longer* than 1/4?
-3. The baker wants a third box that holds eight times as much as the first one. And a fourth one that holds four times as much. Which of the two can he order from Edmund?
-
-::: answers
-**1.** $1.414^2=1.999396$, so $0.000604$ of a field is left over, and that is about six square metres. $1.4142$ is longer, and its square is $1.99996164$. **2.** The side is $1/2$, because $1/2\cdot1/2=1/4$. If you multiply a number between 0 and 1 by itself, it gets smaller, so the root of it must be bigger. **3.** The third one. Its edge is $2$, because $2\cdot2\cdot2=8$. The edge of the fourth one is $\sqrt[3]4$, about $1.587$, and that is no fraction, so only the rope maker can do it.
+::: {.answers}
+**Answers.** 1. $1.2^2=1.44$, so $0.06$ is left. A fifth of it is $0.012$, and $1.212^2=1.468944$, which is less than $1.5$. 2. $1.5^2=2.25<3$, so keep $1.5$ and $2$. Then $1.75^2=3.0625>3$, so keep $1.5$ and $1.75$. 3. For $0$ and $1$ only. If $x>0$ and $\sqrt x=x$, then $x=x^2$, and dividing by $x$ gives $x=1$.
 :::
 
-## Where the story is not quite true
+## History notes
 
-A real hedge is not a line, and in real snow you cannot see whether a strip as thin as a hair is left. For Oliver this was no problem. He did not look at the strip. He asked what would follow if there were one.
+**No number is absurd.** The root of eight used to have a bad name. In 1585 Simon Stevin complained in his book L'Arithmétique that authors call such numbers "absurd, irrational, irregular, inexplicable or surds". He set four theses against this. The third says "That any given root is a number", and the fourth begins "That there are no absurd" and goes through the whole list again. In his time people treated different kinds of numbers separately, and he wanted one kind for all of them: a number. He did not prove that the root is there. That needs a rule for the end of a set, and nobody wrote one down for another two hundred years. But he was sure that the fence could be cut.
 
-The sign on the gate is older in the tale than in the world. The builders of the pyramids and Euclid (the one without a tail) did without it. You can read on the card when it was first printed.
-
-And one must not forget the negative numbers. The square of $-\sqrt2$ is two as well. But nobody orders a rope with a length like that, and the sign $\sqrt{\phantom2}$ always means the one that is not negative.
-
-## On the landing
-
-The boy had his cap on already and stood in the door. "Then there's something from *him*," he said.
-
-"From whom?"
-
-"From the husband. He heard you. He hears everything through that door, only he doesn't come out. I'm to say this." He shut his eyes, so that he would get it right. "One doesn't need a knife. One doesn't need threads either, and one needn't ask what comes first. He gets there too, and he touches nothing. And you should come tomorrow, and bring nothing that cuts."
-
-"And my wife is wrong?" asked Oliver.
-
-"He never says that. He only saws louder."
-
-Then he put something on the table, between the cups. It was a box of pale wood, as long as a hand, very well made, and without a lock. On the left end was burnt a 1, and on the right end a 2. If one shook it, it rattled.
-
-Alice put down the tea towel and opened it.
-
-In the box was a box.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Where the word comes from · The hook of the year 1525**
-
-The sign √ was first used for square roots by Christoff Rudolff, in the first algebra book in German. It was written in 1525 and printed in Strasbourg, and people call it *Coss*. That means "the thing", because the thing was an old name for the unknown. In the book one can see him take 5 + √8 away from 12 + √128, and 7 + √72 is left. If a sign was meant for more than one number, he put a dot behind it. Where he had a dot, we have the roof.
-
-*Source: MacTutor, "Christoff Rudolff".*
-:::
-
-::: card
-**In their own words · The altar that had to be doubled**
-
-An old story tells how the people of Delos asked an oracle how to get rid of a plague. They had to build an altar twice as big, of the same shape, and their craftsmen "fell into great perplexity". So they went to Plato. The god did not want an altar, he said, but wished "to shame the Greeks for their neglect of mathematics and their contempt of geometry". The edge of that altar is the cube root of two. It is the box of the baker.
-
-*Source: Theon of Smyrna after Eratosthenes, in the translation of T. L. Heath; MacTutor, "Doubling the cube".*
-:::
-
-::: links
-**Next tale:** 1.6, *The Boxes That Close In*. In the box was a box. Guess what was in that one.
-
-**Look back:** 1.3, *The First Mark Not Too Small*. There Alice found the place. Here it gets its square.
-
-**A postcard from the station S7** (The Tile Yard): *"Dear Oliver, we have tiles for one field, for four and for nine. For two fields we send you scissors. Edmund & Sons, Tile Yard Branch."*
-
-**A postcard from the station F1** (Proofs): *"Dear Alice, we heard that you did not say OF COURSE. The gate has asked us to send its regards. Edmund & Sons, Kingdom of Why Branch."*
-
-**In the Math3 Handbook:** N1, section 1.5, theorem `thm:reals-nth-root`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "The real numbers: Pythagoras to Stevin", MacTutor History of Mathematics Archive.*
