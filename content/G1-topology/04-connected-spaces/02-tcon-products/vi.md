@@ -3,7 +3,7 @@ title: Cây đàn ống có vô số thanh kéo
 form: 2
 ---
 
-Người làm cây đàn ống trong nhà nguyện được trả công theo số thanh kéo, mà trong giao kèo lại quên ghi làm đến bao nhiêu thì thôi. Thế là dãy thanh kéo chạy dọc bức tường, chui ra ngoài qua một cái lỗ đục riêng cho nó, băng qua khu vườn, đến tận chân trời vẫn chưa hết. Thanh nào cũng kéo lên hay đẩy xuống được đến độ cao tùy ý. Nhà vua ngồi trên ghế đàn, chơi bằng hai tay và một khuỷu tay. Cô bé Alice thấy hay, còn lũ bồ câu thì không.
+Người làm cây đàn ống trong nhà nguyện được trả công theo số thanh kéo, mà trong giao kèo lại quên ghi làm đến bao nhiêu thì thôi. Thế là dãy thanh kéo chạy dọc bức tường, chui ra ngoài qua một cái lỗ đục riêng, băng qua khu vườn, đến tận chân trời vẫn chưa hết. Thanh nào cũng kéo lên hay đẩy xuống được đến độ cao tùy ý. Nhà vua ngồi trên ghế đàn, chơi bằng hai tay và một khuỷu tay. Cô bé Alice thấy hay, còn lũ bồ câu thì không.
 
 Đến giờ ngài đã hiểu là không cắt đôi được một vương quốc. Nhưng đàn có phải vương quốc đâu. Ngài muốn xếp mỗi cách đặt các thanh vào một trong hai mục, Nhạc hoặc Tiếng ồn, sao cho mục nào cũng có, và lỡ tay một chút thì Nhạc không bao giờ hóa thành Tiếng ồn hay ngược lại. Ngài công nhận rằng với hai thanh thì e là khó. Nhưng ở đây có vô số thanh, chỗ rộng mênh mông như thế, chẳng lẽ không cắt được ở đâu cả?
 

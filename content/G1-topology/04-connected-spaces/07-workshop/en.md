@@ -95,7 +95,7 @@ Oliver had thought of a ring for the second wish, eight islands and eight bridge
 **Answers.**
 
 1. Yes. For a separation one needs two parts with somebody in them, and one point is not enough for two.
-2. Yes. Each circle is connected, and the common point carries the flag across. It must be this point: without it two circles are left, each with one point missing. Without any other point the rest still hangs together.
+2. Yes. Each circle is connected, and the common point carries the flag across. It must be this point: without it two circles are left, each with one point missing. If any other point is missing, the rest still hangs together.
 3. Yes. On the line, which is connected, the two points $0$ and $1$ are a subset in two pieces.
 4. One. The image of a connected space is connected, and in such a space only single points are connected.
 5. In $2\cdot3\cdot1=6$. For each choice of one piece for each rod the settings are a product of connected spaces, so they are connected. Settings with different choices can be parted by looking at one rod.

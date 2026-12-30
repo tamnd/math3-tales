@@ -5,7 +5,7 @@ form: 2
 
 Một con hải âu đã ăn mất bản danh sách các hòn đảo. Con chim đậu trên lan can thuyền rồng, vẻ mặt no nê đến mức ai cũng tin là danh sách không thiếu đảo nào. Nhà vua làm chủ mọi thứ nhô lên khỏi mặt biển ở vùng này, mà bây giờ ngài không còn biết có bao nhiêu thứ như thế. Cậu bé Oliver được cử trèo lên cột buồm để đếm. Cậu gọi xuống rằng có bảy. Cô bé Alice thì chèo xuồng đi một vòng, đếm được năm, và cả năm cô đều đã đặt tay vào.
 
-Oliver đếm các đỉnh đồi. Có hai hòn đảo mang hai quả đồi, ở giữa là bãi cỏ thấp mà đứng trên cột buồm, qua màn sương, thì không nhìn ra. Nhà vua muốn biết ai đúng, còn con hải âu chẳng giúp được gì. Khi nào thì hai quả đồi ở trên cùng một đảo?
+Oliver đếm các đỉnh đồi. Có hai hòn đảo mà mỗi đảo có hai quả đồi, ở giữa là bãi cỏ thấp mà đứng trên cột buồm, qua màn sương, thì không nhìn ra. Nhà vua muốn biết ai đúng, còn con hải âu chẳng giúp được gì. Khi nào thì hai quả đồi ở trên cùng một đảo?
 
 ## Bắt đầu từ đâu cũng được
 

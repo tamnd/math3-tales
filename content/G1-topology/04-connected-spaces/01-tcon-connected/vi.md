@@ -62,7 +62,7 @@ Hai phần có hình thù ra sao cũng không thay đổi được gì. Chia ki�
 
 Chia đúng như ý nhà vua thì gọi là một **phép phân ly** của không gian: hai phần mở, không phần nào rỗng, không có chỗ chung và không bỏ sót chỗ nào. Không gian không có phép phân ly nào thì gọi là **liên thông**. Vương quốc Topolia liên thông. Các nhà địa lý bị sai đi tìm một thứ không hề có. Nhà vua nghe vậy thì mừng cho họ quá, liền truyền mang bánh ngọt lên.
 
-Hãy xem lý do vừa rồi cần đến những gì. Cần có đường nối hai nhà. Nếu chỉ tính phần đất của hai hòn đảo cách nhau một vùng nước thì không có con đường nào như thế, và ở đó cả bốn điều đều được trọn vẹn ngay. Con đường lại không được thủng. Thiếu một chỗ thôi là chặng đầu có thể hết đúng ở lỗ thủng, nơi không có ai ở mà kêu. Đến con đường có đủ chỗ cho mọi phân số cũng chưa được. Có thể cắt nó ở $\sqrt2$, số này không phải là phân số, và cả bốn điều đều trọn vẹn.
+Hãy xem lý do vừa rồi cần đến những gì. Cần có đường nối hai nhà. Nếu chỉ tính phần đất của hai hòn đảo cách nhau một vùng nước thì không có con đường nào như thế, và ở đó cả bốn điều đều được trọn vẹn ngay. Con đường lại không được thủng. Thiếu một chỗ thôi là chặng đầu có thể hết đúng ở lỗ thủng, nơi không có ai ở mà kêu. Đến con đường có đủ chỗ cho mọi phân số cũng chưa được. Có thể cắt con đường ấy ở $\sqrt2$, số này không phải là phân số, và cả bốn điều đều trọn vẹn.
 
 ## Một xứ sở ghi trên giấy
 
@@ -131,7 +131,7 @@ Nhà vua ăn cái bánh tiếp theo, ăn riêng một cái thôi, để tỏ ra 
 
 ## Bí mật toán học
 
-> **Liên thông.** Một phép phân ly của không gian tô pô $X$ là một cặp tập mở $U,V$ sao cho $U\neq\varnothing$, $V\neq\varnothing$, $U\cap V=\varnothing$ và $U\cup V=X$. Không gian là liên thông nếu không có phép phân ly nào. Một tập con là liên thông nếu nó liên thông với tô pô không gian con.
+> **Liên thông.** Một phép phân ly của không gian tô pô $X$ là một cặp tập mở $U,V$ sao cho $U\neq\varnothing$, $V\neq\varnothing$, $U\cap V=\varnothing$ và $U\cup V=X$. Không gian là liên thông nếu không có phép phân ly nào. Một tập con là liên thông nếu chính tập ấy liên thông với tô pô không gian con.
 >
 > **Ba phép thử như nhau.** $X$ liên thông $\iff$ chỉ có $\varnothing$ và $X$ vừa mở vừa đóng $\iff$ mọi ánh xạ liên tục $X\to\{0,1\}$ đều là hằng, trong đó $\{0,1\}$ mang tô pô rời rạc.
 >

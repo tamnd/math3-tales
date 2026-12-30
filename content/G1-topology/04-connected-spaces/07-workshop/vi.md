@@ -13,7 +13,7 @@ Mười một giờ đêm, nhà vua khoác áo ngủ xuống bếp, vì ngài c�
 
 Bạn chỉ cần những thứ có trong bếp: một mẩu nến ngắn, một quả trứng đặt trong cốc đựng trứng, một ấm trà và một cái thước. Mẩu nến đứng trên bàn, cách tường $90$ cm, ngọn lửa cao $3$ cm so với mặt bàn. Quả trứng cùng với cốc cao $9$ cm. Đặt trứng vào giữa nến và tường. Bóng của trứng trên tường cao hơn chính quả trứng.
 
-Nếu trứng cách ngọn lửa $10$ cm thì bóng cao $57$ cm. Nếu cách $60$ cm thì bóng cao $12$ cm. Ấm trà cao $21$ cm. Có chỗ nào đặt trứng để bóng cao đúng bằng ấm trà không? Khi trứng dịch chuyển, chiều cao của bóng thay đổi liên tục, mà $21$ nằm giữa $12$ và $57$. Vậy chỗ ấy có thật, theo định lý giá trị trung gian, cái định lý về ấm nước. Nhưng nó ở đâu?
+Nếu trứng cách ngọn lửa $10$ cm thì bóng cao $57$ cm. Nếu cách $60$ cm thì bóng cao $12$ cm. Ấm trà cao $21$ cm. Có chỗ nào đặt trứng để bóng cao đúng bằng ấm trà không? Khi trứng dịch chuyển, chiều cao của bóng thay đổi liên tục, mà $21$ nằm giữa $12$ và $57$. Vậy chỗ ấy có thật, theo định lý giá trị trung gian, cái định lý về ấm nước. Nhưng chỗ ấy ở đâu?
 
 Ta thử chỗ chính giữa. Nếu ở đó bóng cao quá thì phải đưa trứng ra xa ngọn lửa, còn nếu thấp quá thì đưa lại gần. Đằng nào thì một nửa mặt bàn cũng xong, khỏi phải tìm. Sau đó lại thử chỗ chính giữa của nửa còn lại.
 
@@ -36,7 +36,7 @@ Trong trò chơi dưới đây, chiếc bình của nhà vua đứng cạnh tư�
 ::: {.play #egg-shadow}
 ![Hình 2. Ngọn nến, quả trứng và chiếc bình. Trứng càng gần ngọn lửa thì bóng càng cao.](figs/02-vi.svg)
 
-Trên giấy: ánh sáng đi thẳng. Từ ngọn lửa đến đỉnh quả trứng, tia sáng lên cao thêm $9-3=6$ cm trên quãng $d$, vậy đến tường nó lên cao thêm $6\cdot90:d$ cm. Bóng cao $3+540:d$ cm. Chiếc bình cao $33$ cm. Hãy chia đôi đoạn từ $10$ đến $60$ cho đến khi nó ngắn hơn một xentimét, rồi tính ra chỗ chính xác.
+Trên giấy: ánh sáng đi thẳng. Từ ngọn lửa đến đỉnh quả trứng, tia sáng lên cao thêm $9-3=6$ cm trên quãng $d$, vậy đến tường thì tia sáng lên cao thêm $6\cdot90:d$ cm. Bóng cao $3+540:d$ cm. Chiếc bình cao $33$ cm. Hãy chia đôi đoạn từ $10$ đến $60$ cho đến khi đoạn còn lại ngắn hơn một xentimét, rồi tính ra chỗ chính xác.
 :::
 
 ### Thí nghiệm thứ hai: hai ngón tay
@@ -69,7 +69,7 @@ Bạn cần tám đồng xu, một ít que diêm và một tờ giấy. Đồng 
 
 *Điều ước thứ nhất: nối tất cả thành một mảnh, với ít cầu nhất.* Ba cây đã có cũng tính vào. Hãy đoán con số trước khi bắt đầu, rồi thử làm với ít hơn một cây.
 
-*Điều ước thứ hai: bão có cuốn mất một cây cầu bất kỳ thì đất vẫn liền một mảnh.* Ở đây ta gọi một cây cầu là **cầu yếu** nếu mất nó thì có một mảnh bị tách làm hai. Vậy không được có cây cầu yếu nào. Cần bao nhiêu cầu?
+*Điều ước thứ hai: bão có cuốn mất một cây cầu bất kỳ thì đất vẫn liền một mảnh.* Ở đây ta gọi một cây cầu là **cầu yếu** nếu mất cầu ấy thì có một mảnh bị tách làm hai. Vậy không được có cây cầu yếu nào. Cần bao nhiêu cầu?
 
 ::: {.play #bridge-builder}
 ![Hình 5. Tám hòn đảo. Ba cây cầu đã xây, chín chỗ còn lại vẽ bằng nét chấm. Cầu yếu màu cam, các cầu khác màu xanh. Lúc này cả ba cây đều yếu.](figs/05-vi.svg)
@@ -84,9 +84,9 @@ Với điều ước thứ hai, Oliver nghĩ đến một cái vòng, tám đả
 1. Không gian chỉ có một điểm có liên thông không?
 2. Hai đường tròn chạm nhau tại đúng một điểm. Hình ấy có liền một mảnh không? Cái kẹp gắp đường phải gắp điểm nào thì hình rời ra làm hai?
 3. Một không gian liên thông có thể có một tập con không liên thông không?
-4. Một ánh xạ liên tục đi từ đường tròn đến một không gian mà trong đó tập nào cũng mở. Nó có thể nhận bao nhiêu giá trị khác nhau?
+4. Một ánh xạ liên tục đi từ đường tròn đến một không gian mà trong đó tập nào cũng mở. Ánh xạ ấy có thể nhận bao nhiêu giá trị khác nhau?
 5. Một cây đàn organ chỉ có ba cần gạt. Tập vị trí của cần thứ nhất gồm $2$ mảnh rời nhau, của cần thứ hai gồm $3$ mảnh, còn của cần thứ ba thì liền một mảnh. Tập các cách chỉnh của cây đàn gồm mấy mảnh?
-6. Một xứ có ba chỗ, và các tập mở là $\varnothing$, $\{1\}$, $\{1;2\}$ và $\{1;2;3\}$. Xứ này có liên thông không? Có đi được từ $3$ đến $1$ không?
+6. Một xứ có ba chỗ, và các tập mở là $\varnothing$, $\{1\}$, $\{1,2\}$ và $\{1,2,3\}$. Xứ này có liên thông không? Có đi được từ $3$ đến $1$ không?
 7. Trong một không gian, mỗi thành phần liên thông chỉ là một điểm. Oliver bảo rằng vậy thì mỗi điểm là một tập mở. Cậu nói có đúng không?
 8. Tập $A$ liên thông. Bao đóng của $A$ có chắc chắn liên thông không? Còn phần trong của $A$ thì sao? (Hãy nghĩ đến hai hình tròn chạm nhau.)
 9. Giá trị của $x^5+x-1$ là khoảng $-0{,}0127$ tại $x=0{,}75$ và khoảng $0{,}0136$ tại $x=0{,}76$. Vì sao phương trình $x^5+x-1=0$ có một nghiệm nằm giữa hai số ấy? Phải chia đôi mấy lần thì biết được nghiệm với sai số không quá $0{,}001$?
@@ -95,7 +95,7 @@ Với điều ước thứ hai, Oliver nghĩ đến một cái vòng, tám đả
 **Lời giải.**
 
 1. Có. Phép phân ly cần hai phần, phần nào cũng phải có người, mà một điểm thì không đủ cho cả hai.
-2. Có. Mỗi đường tròn đều liên thông, và điểm chung truyền màu cờ từ bên này sang bên kia. Phải gắp đúng điểm chung ấy: thiếu nó thì còn lại hai đường tròn, mỗi đường mất một điểm. Gắp điểm nào khác thì phần còn lại vẫn dính với nhau.
+2. Có. Mỗi đường tròn đều liên thông, và điểm chung truyền màu cờ từ bên này sang bên kia. Phải gắp đúng điểm chung ấy: thiếu điểm ấy thì còn lại hai đường tròn, mỗi đường mất một điểm. Gắp điểm nào khác thì phần còn lại vẫn dính với nhau.
 3. Có. Đường thẳng liên thông, mà tập con gồm hai điểm $0$ và $1$ thì có hai mảnh.
 4. Một. Ảnh của một không gian liên thông thì liên thông, mà trong không gian như thế, ngoài tập rỗng chỉ có các tập một điểm là liên thông.
 5. Có $2\cdot3\cdot1=6$ mảnh. Cứ chọn cho mỗi cần một mảnh thì các cách chỉnh tương ứng là tích của những không gian liên thông, nên liên thông. Hai cách chọn khác nhau thì tách được ra, chỉ cần nhìn vào một cần gạt.

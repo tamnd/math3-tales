@@ -121,7 +121,7 @@ Cô bọ chét nghe lời Oliver, dọn xuống chân thanh rào. Ở đó ai �
 >
 > **Định lý 2.** Nếu $X$ liên thông đường địa phương thì các thành phần liên thông và các thành phần liên thông đường của $X$ trùng nhau. Nói riêng, nếu $X$ còn liên thông nữa thì $X$ liên thông đường.
 >
-> **Ví dụ.** Chiếc lược $\left([0,1]\times\{0\}\right)\cup\left(\{0;1;\tfrac12;\tfrac13;\ldots\}\times[0,1]\right)$ liên thông đường, nhưng không liên thông địa phương tại $(0;\tfrac12)$.
+> **Ví dụ.** Chiếc lược $\left([0,1]\times\{0\}\right)\cup\left(\{0,1,\tfrac12,\tfrac13,\ldots\}\times[0,1]\right)$ liên thông đường, nhưng không liên thông địa phương tại $(0;\tfrac12)$.
 
 Ký hiệu $V\subseteq U$ nói rằng mỗi chỗ của $V$ đều ở trong $U$. Trong ví dụ, tập thứ nhất là tấm ván, tập thứ hai là các răng lược, mỗi răng đứng trên số của mình.
 
