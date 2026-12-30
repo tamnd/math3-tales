@@ -70,7 +70,7 @@ The average grows, and it grows above every bound, because $\log x$ does. So it 
 
 The third column goes towards 1. Does it ever get there? That is not what one asks. One plays a game. You name a tolerance, as small as you like, say one hundredth. I must name a day from which the column stays closer to 1 than your tolerance, and not only on some days but on all later ones. If I can answer every tolerance, then 1 is called the **limit**.
 
-I can answer. We know that the average and $\log x$ differ by less than 1. If one divides by $\log x$, the difference is less than $1/\log x$, and since $\log x$ grows above every bound, this gets smaller than any tolerance. In signs:
+I can answer. We know that the average and $\log x$ differ by at most 1. If one divides by $\log x$, the difference is at most $1/\log x$, and since $\log x$ grows above every bound, this gets smaller than any tolerance. In signs:
 
 $$\lim_{x\to\infty}\frac{D(x)}{x\,\log x}=1$$
 

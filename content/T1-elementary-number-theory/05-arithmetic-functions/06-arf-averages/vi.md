@@ -116,7 +116,7 @@ Còn phải so các bậc thang với đường cong. Bậc đầu tiên có di�
 
 ![Hình 8. Bên trái: từ bậc thứ hai trở đi, các bậc nằm gọn dưới đường cong. Bên phải: dời đi một ô, các bậc che kín đường cong.](figs/08-vi.svg)
 
-Tổng hơn $\log x$ nhiều nhất là 1, còn số trung bình thật thì kém tổng chưa đến 1. Vậy số ước trung bình của các số từ 1 đến $x$ chênh với $\log x$ chưa đến 1, với mọi $x$. Với một triệu, lôgarit là 13,82, số trung bình là 13,97. Cũng vì thế mà chiếc máy tính cầm bút chì làm nhanh đến vậy: với một triệu số, tính ra mỗi số chỉ tốn chừng 14 dấu.
+Tổng hơn $\log x$ nhiều nhất là 1, còn số trung bình thật thì kém tổng chưa đến 1. Vậy số ước trung bình của các số từ 1 đến $x$ chênh với $\log x$ nhiều nhất là 1, với mọi $x$. Với một triệu, lôgarit là 13,82, số trung bình là 13,97. Cũng vì thế mà chiếc máy tính cầm bút chì làm nhanh đến vậy: với một triệu số, tính ra mỗi số chỉ tốn chừng 14 dấu.
 
 Nhờ tờ giấy gập đôi, ta tìm được $D(x)$ chính xác hơn nhiều, vì chỉ còn ít chồng bị hụt số dư. Chính xác được đến đâu thì đến nay chưa ai biết. Chuyện ấy kể tiếp ở cuối bài.
 
@@ -180,6 +180,6 @@ Cách đọc: $\sum_{n\le x}$ là cộng qua mọi số nguyên từ 1 đến $x
 
 *Nguồn: MacTutor History of Mathematics, J. J. O'Connor và E. F. Robertson, "Johann Peter Gustav Lejeune Dirichlet"; MathWorld, E. W. Weisstein, "Dirichlet Divisor Problem".*
 
-**Cuộc đua đi xuống.** Suốt một trăm bảy mươi năm, người ta tìm cách làm cho sai số nhỏ hơn $\sqrt x=x^{1/2}$. Voronoi xuống được số mũ $1/3$ năm 1903, Huxley xuống được $131/416$ năm 2003, tức khoảng 0,3149, và từ đó đến nay chỉ có chữ số thập phân thứ tư nhúc nhích. Năm 1916, Hardy và Landau chứng tỏ rằng không thể xuống dưới $1/4$. Số mũ tốt nhất là bao nhiêu thì đến năm 2026 chưa ai biết. Vậy là những con dấu trên giấy kẻ ô, trẻ con cũng đếm được, lại dẫn tới một câu hỏi còn bỏ ngỏ.
+**Cuộc đua đi xuống.** Suốt một trăm bảy mươi năm, người ta tìm cách làm cho sai số nhỏ hơn $\sqrt x=x^{1/2}$. Voronoi xuống được số mũ $1/3$ năm 1903, Huxley xuống được $131/416$ năm 2003, tức khoảng 0,3149, và từ đó đến nay chưa ai xuống thấp hơn được bao nhiêu. Năm 1916, Hardy và Landau chứng tỏ rằng không thể xuống dưới $1/4$. Số mũ tốt nhất là bao nhiêu thì đến năm 2026 chưa ai biết. Vậy là những con dấu trên giấy kẻ ô, trẻ con cũng đếm được, lại dẫn tới một câu hỏi còn bỏ ngỏ.
 
 *Nguồn: MathWorld, E. W. Weisstein, "Dirichlet Divisor Problem".*

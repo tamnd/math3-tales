@@ -122,7 +122,7 @@ It remains to compare the steps with the curve. The first step has the area 1. A
 
 ![Figure 8. Left: from the second step on, the steps fit under the curve. Right: moved by one, they cover it.](figs/08-en.svg)
 
-The sum is above $\log x$ by at most 1, and the true average is below the sum by less than 1. So the average number of divisors of the numbers up to $x$ differs from $\log x$ by less than 1, for each $x$. For a million the logarithm is 13.82, and the average is 13.97. That is also why the computer with its pencil is so quick: for a million numbers it makes only about 14 marks for each.
+The sum is above $\log x$ by at most 1, and the true average is below the sum by less than 1. So the average number of divisors of the numbers up to $x$ differs from $\log x$ by at most 1, for each $x$. For a million the logarithm is 13.82, and the average is 13.97. That is also why the computer with its pencil is so quick: for a million numbers it makes only about 14 marks for each.
 
 With the folded sheet one can find $D(x)$ much more exactly, since only few stacks are left at which a remainder is lost. How exact it can get is not known to this day. More about it is at the end.
 
@@ -186,6 +186,6 @@ How to read the signs: $\sum_{n\le x}$ adds over all whole numbers from 1 to $x$
 
 *Source: MacTutor History of Mathematics, J. J. O'Connor and E. F. Robertson, "Johann Peter Gustav Lejeune Dirichlet"; MathWorld, E. W. Weisstein, "Dirichlet Divisor Problem".*
 
-**A race that goes downwards.** For a hundred and seventy years people have been trying to make the error smaller than $\sqrt x=x^{1/2}$. Voronoi reached the exponent $1/3$ in 1903, Huxley came to $131/416$ in 2003, which is about 0.3149, and since then only the fourth decimal has moved. Hardy and Landau showed in 1916 that it cannot be brought below $1/4$. What the best exponent is, nobody knew in 2026. So the stamps on squared paper, which a child can count, end in an open question.
+**A race that goes downwards.** For a hundred and seventy years people have been trying to make the error smaller than $\sqrt x=x^{1/2}$. Voronoi reached the exponent $1/3$ in 1903, Huxley came to $131/416$ in 2003, which is about 0.3149, and since then nobody has come down much further. Hardy and Landau showed in 1916 that it cannot be brought below $1/4$. What the best exponent is, nobody knew in 2026. So the stamps on squared paper, which a child can count, end in an open question.
 
 *Source: MathWorld, E. W. Weisstein, "Dirichlet Divisor Problem".*

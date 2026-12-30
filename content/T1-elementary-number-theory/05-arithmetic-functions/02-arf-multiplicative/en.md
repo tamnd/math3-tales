@@ -62,7 +62,7 @@ A counter where the cut between strangers works is called **multiplicative**. If
 
 $$f(m\cdot n)=f(m)\cdot f(n)\quad\text{for strangers }m\text{ and }n.$$
 
-Why must the number 1 get the answer 1? Because 1 is a stranger to everybody, one may always cut $n=1\cdot n$, and then $f(n)=f(1)\cdot f(n)$. If only one $f(n)$ is different from 0, the factor $f(1)$ has to be 1.
+Why must the number 1 get the answer 1? Because 1 is a stranger to everybody, one may always cut $n=1\cdot n$, and then $f(n)=f(1)\cdot f(n)$. As soon as one $f(n)$ is different from 0, the factor $f(1)$ has to be 1.
 
 The numbers must be strangers, and the smallest case shows what happens if they are not. The number 4 has three divisors, and $\tau(2)\cdot\tau(2)=4$. A few counters are so easy-going that every cut is allowed, also between equal blocks. They are called **completely multiplicative**. The first little window, which says 1 to everybody, is one of them, and so is the second, which gives each number back to itself. The clerk who counts all the blocks and stamps plus or minus, $\lambda$, is one too: when two suitcases are tipped together, no block gets lost, and an odd count and an odd count make an even one, just as minus times minus makes plus.
 
@@ -128,7 +128,7 @@ So the queue moved. The registrar's clerks now kept a list of the prime powers o
 | 5 | 1, 5 | 2 | 6 | 4 |
 | 7 | 1, 7 | 2 | 8 | 6 |
 
-Any other visitor is a row of multiplications from this list. When 360 came again, one of them had 72 in the book already, with the sum 195, and 5 with the sum 6. He wrote 1170 without opening anything. A computer that needs the answers for all numbers up to a million does it like this: it takes each number apart into a smaller one that it has met before and one prime.
+Any other visitor is a row of multiplications from this list. When 360 came again, one of the clerks had 72 in the book already, with the sum 195, and 5 with the sum 6. He wrote 1170 without opening anything. A computer that needs the answers for all numbers up to a million does it like this: it takes each number apart into a smaller one that it has met before and one prime.
 
 But there is one visitor against whom scissors do not help. The number 8633 stood at the counter for a long time, and no one could see where to cut. It is $89\cdot97$. Whoever knows this has the answers in a moment, and whoever does not know it has to search. With two primes of several hundred digits, the search would last longer than the office. Secret messages are protected in this way.
 

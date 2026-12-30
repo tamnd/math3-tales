@@ -64,7 +64,7 @@ Số trung bình cứ tăng, và tăng vượt mọi mức, vì $\log x$ cũng v
 
 Cột thứ ba tiến về 1. Có lúc nào đến nơi không? Người ta không hỏi như thế. Người ta chơi một trò chơi. Bạn nêu một mức chênh cho phép, nhỏ bao nhiêu tùy bạn, một phần trăm chẳng hạn. Tôi phải chỉ ra một ngày mà kể từ đó cột này chênh với 1 ít hơn mức ấy, không phải chỉ vài ngày mà là mọi ngày về sau. Nếu bạn nêu mức nào tôi cũng đáp được thì 1 gọi là **giới hạn**.
 
-Tôi đáp được. Ta đã biết số trung bình và $\log x$ chênh nhau chưa đến 1. Chia cho $\log x$ thì chỗ chênh nhỏ hơn $1/\log x$, mà $\log x$ tăng vượt mọi mức, nên chỗ chênh ấy rồi sẽ nhỏ hơn bất cứ mức nào bạn nêu. Viết bằng ký hiệu:
+Tôi đáp được. Ta đã biết số trung bình và $\log x$ chênh nhau nhiều nhất là 1. Chia cho $\log x$ thì chỗ chênh không quá $1/\log x$, mà $\log x$ tăng vượt mọi mức, nên chỗ chênh ấy rồi sẽ nhỏ hơn bất cứ mức nào bạn nêu. Viết bằng ký hiệu:
 
 $$\lim_{x\to\infty}\frac{D(x)}{x\,\log x}=1$$
 

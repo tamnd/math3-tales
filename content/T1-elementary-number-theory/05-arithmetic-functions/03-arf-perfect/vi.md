@@ -102,7 +102,7 @@ Vậy với những $k$ nào thì $2^k-1$ là số nguyên tố? Nếu $k$ là h
 
 Oliver đã được chiếc ghế dạy cho một bài, nên cậu không nói rằng số nguyên tố $k$ nào cũng tốt. May cho cậu.
 
-![Hình 6. Các số k từ 2 đến 13, bên dưới là tích của k số 2 bớt đi 1. Dấu ✓ là số nguyên tố.](figs/06-vi.svg)
+![Hình 6. Các số k từ 2 đến 13, bên dưới là tích của k số 2 bớt đi 1. Có dấu kiểm là số nguyên tố.](figs/06-vi.svg)
 
 Với 2, 3, 5 và 7 thì được, và đó là bốn cái tên trên tường. Với 11 thì không: $2^{11}-1=2047=23\cdot89$. Với 13 lại được, và cho ta vị khách có tám chữ số đi giày lấm bùn. Các số nguyên tố dạng $2^k-1$ gọi là **số nguyên tố Mersenne**. Mỗi số như thế dắt theo một số hoàn hảo.
 
