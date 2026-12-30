@@ -1,128 +1,203 @@
-"""The pictures of T1 4.1: a house full of rope, the two books in one table, and a question that is turned around."""
+"""The six pictures of T1 4.1: the two hills, the two dials, the coloured table, the staircase and the clock with 12 hours."""
 from math import cos, radians, sin
 
-from kit import GOLD, INK, PAPER, RED, SKIN, SOFT, WOOD, cat, line, person, save, text
+import kit
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import CLOCK, ODD, TABLE, squares
 
-HILL, HILL2, WALL, STONE = '#7f9a76', '#8fa888', '#efe6d2', '#d9d2c3'
-ROPE, DARK = '#c9a66b', '#8a6a3a'
-YES, NO = '#fffdf7', '#3b3a36'
-
-
-def pirra(x, y, s=1.0, look=1, arm=10):
-    """Pirrakarr: small and square, a brown waistcoat, a plaited grey beard, a knitted cap."""
-    a = radians(arm)
-    ax, ay = 14+34*cos(a), -66-34*sin(a)
-    g = f'<g transform="translate({x} {y}) scale({s*look} {s})"><path d="M-9 -26 V-3 H-2 M9 -26 V-3 H16" fill="none" stroke="#3b3a36" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>'
-    g += f'<path d="M-22 -76 H20 L24 -20 H-24 Z" fill="#6f8f8a" stroke="{INK}" stroke-width="1.3" stroke-linejoin="round"/><path d="M-20 -76 H18 L21 -30 H-23 Z" fill="#7a5638" stroke="{INK}" stroke-width="1"/>'
-    g += f'<line x1="14" y1="-66" x2="{ax:.1f}" y2="{ay:.1f}" stroke="{PAPER}" stroke-width="13" stroke-linecap="round"/><line x1="14" y1="-66" x2="{ax:.1f}" y2="{ay:.1f}" stroke="#6f8f8a" stroke-width="10" stroke-linecap="round"/><circle cx="{ax:.1f}" cy="{ay:.1f}" r="5.6" fill="{SKIN}"/>'
-    g += f'<ellipse cx="1" cy="-93" rx="16" ry="17" fill="{SKIN}"/><path d="M-15 -90 C-14 -72 -4 -66 3 -66 C12 -67 18 -76 17 -88 C10 -82 -4 -82 -15 -90 Z" fill="#b9b4a8" stroke="{INK}" stroke-width=".7"/>'
-    g += ''.join(f'<ellipse cx="{4+(1.6 if i % 2 else -1.6)}" cy="{-63+i*7}" rx="6" ry="4.6" transform="rotate({24 if i % 2 else -24} 4 {-63+i*7})" fill="#c8c3b8" stroke="{INK}" stroke-width=".8"/>' for i in range(4))
-    g += f'<circle cx="4" cy="-34" r="3.4" fill="{RED}"/><path d="M-17 -96 C-17 -120 17 -122 18 -98 C8 -102 -6 -102 -17 -96 Z" fill="#8f4331" stroke="{INK}" stroke-width="1"/><circle cx="6" cy="-92" r="1.8" fill="{INK}"/><circle cx="13" cy="-92" r="1.8" fill="{INK}"/><path d="M2 -98 h7 M11 -98 h6" stroke="#8d897f" stroke-width="2.4"/></g>'
-    return g
-
-
-def quenna(x, y, s=1.0, look=1, arm=20, ear=False):
-    """Quennadom: broad, a green dress, a yellow headscarf; ear: the scarf pushed back from the ear."""
-    a = radians(arm)
-    ax, ay = 11+38*cos(a), -84-38*sin(a)
-    g = f'<g transform="translate({x} {y}) scale({s*look} {s})"><path d="M-7 -14 V-3 H-1 M8 -14 V-3 H14" fill="none" stroke="#5a3a28" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>'
-    g += f'<path d="M-13 -94 H13 C16 -70 24 -40 27 -12 H-27 C-24 -40 -18 -70 -13 -94 Z" fill="#5c7f4a" stroke="{INK}" stroke-width="1.3" stroke-linejoin="round"/><path d="M0 -76 H14 L22 -18 H-4 Z" fill="#efe3c8" stroke="{INK}" stroke-width=".8"/>'
-    g += f'<line x1="11" y1="-84" x2="{ax:.1f}" y2="{ay:.1f}" stroke="{PAPER}" stroke-width="12" stroke-linecap="round"/><line x1="11" y1="-84" x2="{ax:.1f}" y2="{ay:.1f}" stroke="#5c7f4a" stroke-width="9" stroke-linecap="round"/><circle cx="{ax:.1f}" cy="{ay:.1f}" r="5" fill="{SKIN}"/>'
-    g += f'<ellipse cx="1" cy="-111" rx="15" ry="16.5" fill="{SKIN}"/><path d="M-13 -100 C-22 -118 -10 -134 4 -131 C14 -129 17 -122 16 -116 C6 -122 -2 -120 -6 -112 C-6 -104 -2 -98 2 -95 C-4 -93 -10 -95 -13 -100 Z" fill="{GOLD}" stroke="{INK}" stroke-width="1.1"/>'
-    g += (f'<path d="M-15 -128 C-28 -122 -30 -104 -20 -94" fill="none" stroke="{GOLD}" stroke-width="7" stroke-linecap="round"/><path d="M-4 -115 q-7 -2 -6 5 q1 7 6 5" fill="#e6b68c" stroke="{INK}" stroke-width="1.1"/>' if ear else f'<path d="M0 -95 l-5 12 M2 -95 l5 11" stroke="{GOLD}" stroke-width="5" stroke-linecap="round"/>')
-    g += f'<circle cx="6" cy="-112" r="1.7" fill="{INK}"/><circle cx="12" cy="-112" r="1.7" fill="{INK}"/><path d="M5 -103 q4 2.5 7 0" fill="none" stroke="{INK}" stroke-width="1.4" stroke-linecap="round"/></g>'
-    return g
-
-
-def coil(x, y, s=1.0, n=4):
-    """A coil of rope that lies flat, seen from the side."""
-    g = f'<g transform="translate({x} {y}) scale({s})">'
-    for i in range(n): g += f'<ellipse cx="{2 if i % 2 else -1}" cy="{-7-i*10}" rx="{40-i}" ry="12" fill="{ROPE}" stroke="{DARK}" stroke-width="1.6"/>'+''.join(f'<path d="M{-32+k*11} {-2-i*10} l6 -8" stroke="{DARK}" stroke-width="1.3"/>' for k in range(7))
-    t = -7-(n-1)*10
-    return g+f'<ellipse cx="0" cy="{t-1}" rx="20" ry="5.4" fill="#5a4632"/></g>'
-
-
-def strand(d, w=11):
-    """A thick rope along a path."""
-    return f'<path d="{d}" fill="none" stroke="{DARK}" stroke-width="{w}" stroke-linecap="round"/><path d="{d}" fill="none" stroke="{ROPE}" stroke-width="{w-3}" stroke-linecap="round"/><path d="{d}" fill="none" stroke="{DARK}" stroke-width="{w-3}" stroke-dasharray="1.6 7"/>'
+HE, SHE = ('bernard', dict(coat='#5d7a3a')), ('nell', dict(coat='#a9772a', hair='#c9c5bd'))
+GRASS, STONE = '#d5e2c4', '#efece4'
+TEXT = {
+    'en': dict(
+        no='No!', yes='Yes!', pears='pears', quinces='quinces', fog='fog', west='Quennadom’s hill', east='Pirrakarr’s hill',
+        dials=['his dial, 7 marks', 'her dial, 11 marks'], stop=['11 stops at 4: a square', '7 stops at 7: no square'], key='a square',
+        row='p', column='q', blue='p is a square for q', sand='p is no square for q', ring='the mirror image has the other colour',
+        top='Is 219 a square for 383?', factor='219 = 3 · 73', ask=['3 for 383?', '73 for 383?'], turned=['383 for 3?', '383 for 73?'],
+        walk=['stops at 2', 'stops at 18 = 2 · 3 · 3'], last=['2 for 3? No.', '2 for 73? Yes.'], back=['turned: yes', 'not turned: yes'], end='yes · yes = yes',
+        is_='3 is a square', isnt='3 is no square', left=['1 by 3, 1 by 4', '2 by 3, 1 by 4', '1 by 3, 3 by 4', '2 by 3, 3 by 4'],
+        road=[('Two questions', '7 for 11, and 11 for 7'), ('A table', 'its own mirror image'), ('The exception', 'both leave 3 by four'),
+              ('The law', 'turn the question over'), ('A staircase', 'factor, turn, walk round'), ('A clock', 'one top, all primes')],
+        titles=['Two hills with fog between them. On the left a woman beside a bell calls No, on the right a man beside a pear tree calls Yes',
+                'A dial with 7 marks where 1, 2 and 4 are blue, with a walk of 11 steps to 4, and a dial with 11 marks where 1, 3, 4, 5 and 9 are blue, with a walk of 7 steps to 7',
+                'A square table of 14 primes from 3 to 47 in blue and sand. Rings stand where two primes meet that both leave 3 on division by four',
+                'A staircase of questions from 219 for 383 through 3 and 73 down to the question for 2. Both branches end with yes',
+                'A clock with the primes from 5 to 97 at the hours 1, 5, 7 and 11. Those at 1 and 11 are blue',
+                'Six steps: two questions, table, exception, law, staircase, clock']),
+    'vi': dict(
+        no='Không!', yes='Có!', pears='lê', quinces='mộc qua', fog='sương mù', west='đồi của bà Quennadom', east='đồi của ông Pirrakarr',
+        dials=['mặt của ông, 7 vạch', 'mặt của bà, 11 vạch'], stop=['11 dừng ở 4: số chính phương', '7 dừng ở 7: không phải'], key='số chính phương',
+        row='p', column='q', blue='p là số chính phương trên mặt q vạch', sand='p không phải', ring='ô đối diện qua đường chéo có màu khác',
+        top='219 trên mặt 383 vạch?', factor='219 = 3 · 73', ask=['3 trên mặt 383?', '73 trên mặt 383?'], turned=['383 trên mặt 3?', '383 trên mặt 73?'],
+        walk=['dừng ở 2', 'dừng ở 18 = 2 · 3 · 3'], last=['2 trên mặt 3? Không.', '2 trên mặt 73? Có.'], back=['đổi ngược: có', 'giữ nguyên: có'], end='có · có = có',
+        is_='3 là số chính phương', isnt='3 không phải', left=['chia 3 dư 1, chia 4 dư 1', 'chia 3 dư 2, chia 4 dư 1', 'chia 3 dư 1, chia 4 dư 3', 'chia 3 dư 2, chia 4 dư 3'],
+        road=[('Hai câu hỏi', '7 với 11, và 11 với 7'), ('Một cái bảng', 'tự soi gương'), ('Ngoại lệ', 'cả hai chia 4 dư 3'),
+              ('Luật tương hỗ', 'lật ngược câu hỏi'), ('Cầu thang', 'tách, lật, đi vòng'), ('Đồng hồ 12 giờ', 'một số, mọi mặt')],
+        titles=['Hai ngọn đồi, ở giữa là sương mù. Bên trái một bà đứng cạnh quả chuông gọi Không, bên phải một ông đứng cạnh cây lê gọi Có',
+                'Mặt 7 vạch có 1, 2, 4 màu xanh và một đường đi 11 bước đến 4. Mặt 11 vạch có 1, 3, 4, 5, 9 màu xanh và một đường đi 7 bước đến 7',
+                'Bảng vuông của 14 số nguyên tố từ 3 đến 47 với hai màu xanh và cát. Vòng tròn nằm ở chỗ hai số cùng chia bốn dư 3 gặp nhau',
+                'Cầu thang câu hỏi từ 219 trên mặt 383 vạch, qua 3 và 73, xuống đến câu hỏi về số 2. Cả hai nhánh đều kết thúc bằng có',
+                'Đồng hồ với các số nguyên tố từ 5 đến 97 ở các giờ 1, 5, 7 và 11. Các số ở giờ 1 và 11 màu xanh',
+                'Sáu bước: hai câu hỏi, bảng, ngoại lệ, luật, cầu thang, đồng hồ']),
+}
 
 
-def pebble(x, y, yes, r=11):
-    return f'<circle cx="{x}" cy="{y}" r="{r}" fill="{YES if yes else NO}" stroke="{INK}" stroke-width="2"/>'
+def at(x, y, r, k, n):
+    """The place of mark k on a dial with n marks: 0 at the top, and round with the clock."""
+    a = radians(360 * k / n)
+    return x + r * sin(a), y - r * cos(a)
 
 
-def fog(x, y, w, h, o=.8):
-    return f'<g fill="#eef0ee" opacity="{o}">'+''.join(f'<ellipse cx="{x+w*((i*37) % 100)/100:.0f}" cy="{y+h*((i*61) % 100)/100:.0f}" rx="{w*.16+i % 3*14:.0f}" ry="{h*.24+i % 4*4:.0f}"/>' for i in range(12))+'</g>'
+def dial(s, x, y, r, n, blue=(), size=16):
+    s.add(f'<circle cx="{x}" cy="{y}" r="{r + 24}" fill="{STONE}" stroke="{INK}" stroke-width="2"/>')
+    s.ring(x, y, r, colour=GREY, dash='')
+    for k in range(n):
+        p = at(x, y, r, k, n)
+        s.add(f'<circle cx="{p[0]:.1f}" cy="{p[1]:.1f}" r="15" fill="{BLUE if k in blue else "#fff"}" stroke="{INK}" stroke-width="1.5"/>')
+        s.text(p[0], p[1] + 5.5, k, '#fff' if k in blue else INK, size=size, bold=True)
 
 
-def opens(a, p): return a % p in {x*x % p for x in range(1, p)}
+def walk(s, x, y, r, n, steps, colour=ORANGE):
+    """A walk inside the dial that goes a little nearer to the centre with each step."""
+    pts = [at(x, y, r - 24 - .32 * i, i / 6, n) for i in range(6 * steps + 1)]
+    s.curve(pts[:-2], colour, 3)
+    s.arrow(*pts[-3], *at(x, y, r - 15, steps, n), colour, 3, head=12)
 
 
-def heads(*cs):
-    return '<defs>'+''.join(f'<marker id="h{c[1:]}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="{c}"/></marker>' for c in cs)+'</defs>'
+def tree(s, x, y, fruit, r=22):
+    s.rect(x - 3, y - 26, 6, 28, '#8a6a45')
+    s.dot(x, y - 40, '#8fb573', r)
+    for dx, dy in ((-9, -46), (8, -50), (0, -34), (12, -36)):
+        s.dot(x + dx, y + dy, fruit, 4)
 
 
-P, Q = [3, 5, 11, 13, 73], [7, 17, 19, 23, 383]
+def hills(t, num):
+    s = Sheet(700, 300)
+    s.rect(0, 0, 700, 300, '#eef4f8')
+    s.path('M0 150C110 90 220 120 290 300H0Z', GRASS)
+    s.path('M700 130C590 80 470 120 410 300H700Z', GRASS)
+    for x, y, rx in ((350, 262, 118), (318, 226, 74), (392, 214, 66), (352, 184, 52)):
+        s.add(f'<ellipse cx="{x}" cy="{y}" rx="{rx}" ry="24" fill="#fff" opacity=".9"/>')
+    s.text(350, 266, t['fog'], size=16, italic=True)
+    for x, y in ((40, 168), (92, 152)):
+        tree(s, x, y, '#e2b52c')
+    for x, y in ((660, 162), (606, 148)):
+        tree(s, x, y, '#a9c23f')
+    s.text(66, 196, t['quinces'], size=15)
+    s.text(634, 192, t['pears'], size=15)
+    s.path('M136 168V96H186V168', stroke='#8a6a45', width=5)
+    s.path('M148 128C150 106 172 106 174 128L178 134H144Z', '#d9a941', INK, 1.5)
+    s.dot(161, 138, INK, 4)
+    s.add(kit.person(SHE, 222, 190, .72, 1, 35), kit.person(HE, 478, 190, .72, -1, 35))
+    for x, y, tip, words in ((292, 72, 252, t['no']), (408, 72, 448, t['yes'])):
+        s.rect(x - 42, y - 26, 84, 38, '#fff', INK, 1.5, 10)
+        s.poly([(x + (tip > x) * 30 - 15 - 8, y + 11), (x + (tip > x) * 30 - 15 + 8, y + 11), (tip, y + 32)], '#fff', INK, 1.5)
+        s.line(x + (tip > x) * 30 - 15 - 6, y + 11, x + (tip > x) * 30 - 15 + 6, y + 11, '#fff', 3)
+        s.text(x, y, words, size=18, bold=True)
+    s.text(110, 276, t['west'], size=16, bold=True)
+    s.text(590, 276, t['east'], size=16, bold=True)
+    return s
 
 
-# ---- 1: the kitchen full of rope
-def coat(x, y, c, s=1.0):
-    return f'<g transform="translate({x} {y}) scale({s})"><circle cx="0" cy="0" r="3" fill="{INK}"/><path d="M0 2 C-12 8 -15 16 -17 62 H17 C15 16 12 8 0 2 Z" fill="{c}" stroke="{INK}" stroke-width="1.3"/><path d="M0 6 V62 M-13 14 L-19 48 M13 14 L19 48" stroke="{INK}" stroke-width="1"/></g>'
+def dials(t, num):
+    s = Sheet(700, 386)
+    for x, n, steps, k in ((180, 7, 11, 0), (520, 11, 7, 1)):
+        dial(s, x, 180, 110, n, squares(n))
+        walk(s, x, 180, 110, n, steps)
+        s.text(x, 28, t['dials'][k], size=17, bold=True)
+        s.text(x, 186, f'{steps}', size=22, bold=True)
+        s.text(x, 342, t['stop'][k], size=16)
+    s.dot(300, 368, BLUE, 9)
+    s.text(315, 373, t['key'], at='start', size=15)
+    return s
 
 
-b = [f'<rect width="720" height="420" fill="{WALL}"/><rect y="344" width="720" height="76" fill="#cdb38a"/>', line(0, 344, 720, 344, INK, 1.5)]
-b += [line(0, 372, 720, 372, '#b99c70', 1.4), line(0, 400, 720, 400, '#b99c70', 1.4)]
-# shelves with coils
-b += [f'<rect x="24" y="{y}" width="230" height="9" fill="{WOOD}" stroke="{INK}" stroke-width="1"/>' for y in (104, 184)]
-b += [coil(x, 104, .8, 3) for x in (66, 139, 212)]+[coil(x, 184, .8, 4) for x in (66, 139, 212)]
-# the window with the fog
-b += [f'<rect x="300" y="44" width="130" height="112" fill="#cfdde0" stroke="{INK}" stroke-width="5"/><path d="M302 110 C340 84 380 92 428 74 V154 H302 Z" fill="{HILL2}"/>', '<g fill="#f3f4f2"><ellipse cx="330" cy="142" rx="27" ry="11"/><ellipse cx="372" cy="136" rx="34" ry="12"/><ellipse cx="406" cy="144" rx="20" ry="9"/></g>', line(365, 44, 365, 156, INK, 3)]
-# three coats, far apart
-b += [coat(478, 62, '#4d6b7a'), coat(562, 62, '#7a5638'), coat(646, 62, '#6b7a4d')]
-# the stairs with the rope on them
-b += [f'<path d="M560 344 V306 H600 V268 H640 V230 H680 V192 H720 V344 Z" fill="#b08a5b" stroke="{INK}" stroke-width="1.6"/>']
-b += [strand('M720 178 H672 V216 H632 V254 H592 V292 H550 V350 C520 366 470 366 420 350', 12)]
-# the chair with the keeper
-b += [f'<path d="M352 392 V318 H408 V392 M352 318 V236" fill="none" stroke="{WOOD}" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>', pirra(386, 390, 1.35, 1, -24), strand('M436 322 C440 338 430 346 420 350', 12)]
-b += [coil(494, 408, 1.0, 3), person('oliver', 108, 398, 1.15, 1, 20), person('alice', 178, 402, 1.15, 1, 8), person('abel', 268, 396, 1.12, 1, -50), cat(560, 408, .9, INK, -1)]
-save('1-house.svg', 720, 420, b, 'A kitchen full of rope: coils on the shelves, rope down the stairs; the keeper with a plaited beard sits on a chair and plaits; three coats hang far apart; Oliver, Alice, the professor and the cat; in the window fog in a valley')
-
-# ---- 2: the two books
-b = [f'<rect width="640" height="430" fill="{PAPER}"/>']
-X, Y, W, H = 110, 84, 98, 64
-for j, q in enumerate(Q): b += [text(X+j*W+W/2, Y-16, q, 26, '#5c7f4a', 'middle', 'font-weight="700"')]
-for i, p in enumerate(P):
-    b += [text(X-20, Y+i*H+H/2+9, p, 26, '#7a5638', 'end', 'font-weight="700"')]
-    for j, q in enumerate(Q):
-        a, c = opens(q, p), opens(p, q)
-        red = q != 383 and a != c
-        b += [f'<rect x="{X+j*W}" y="{Y+i*H}" width="{W}" height="{H}" fill="{"#f6d9cc" if red else "#f4efe0" if q != 383 else "#fffdf7"}" stroke="{SOFT}" stroke-width="1.4"/>', pebble(X+j*W+30, Y+i*H+H/2, a, 13)]
-        b += [pebble(X+j*W+68, Y+i*H+H/2, c, 13) if q != 383 else f'<circle cx="{X+j*W+68}" cy="{Y+i*H+H/2}" r="13" fill="none" stroke="#a39c8a" stroke-width="2" stroke-dasharray="4 4"/>']
-b += [f'<rect x="{X+j*W+3}" y="{Y+i*H+3}" width="{W-6}" height="{H-6}" rx="7" fill="none" stroke="{RED}" stroke-width="3.4"/>' for i, p in enumerate(P) for j, q in enumerate(Q) if q != 383 and opens(p, q) != opens(q, p)]
-b += [line(X+4*W, Y-44, X+4*W, Y+5*H+8, INK, 2.2)]
-save('2-table.svg', 640, 430, b, 'A table with the rows 3, 5, 11, 13, 73 and the columns 7, 17, 19, 23, 383, with two pebbles in each field, white for yes and black for no; the six fields in the rows 3 and 11 and the columns 7, 19, 23 have a red frame; in the last column the second pebble is missing')
+def table(t, num):
+    s, x0, y0, c = Sheet(700, 610), 128, 62, 33
+    for j, q in enumerate(ODD):
+        s.text(x0 + j * c + c / 2, y0 - 10, q, size=15, bold=q % 4 == 3)
+        s.text(x0 - 12, y0 + j * c + c / 2 + 5, q, at='end', size=15, bold=q % 4 == 3)
+    for i, p in enumerate(ODD):
+        for j, q in enumerate(ODD):
+            x, y = x0 + j * c, y0 + i * c
+            if i == j:
+                s.rect(x + 1, y + 1, c - 2, c - 2, '#fff', PALE, 1, 3)
+                continue
+            yes = TABLE[p, q] == 1
+            s.rect(x + 1, y + 1, c - 2, c - 2, BLUE if yes else '#e6d3a8', r=3, opacity=.85 if yes else 1)
+            if TABLE[q, p] != TABLE[p, q]:
+                s.ring(x + c / 2, y + c / 2, 8, colour='#fff' if yes else INK, width=3, dash='')
+    s.line(x0, y0, x0 + 14 * c, y0 + 14 * c, GREY, 1.5, '4 5')
+    s.text(x0 - 34, y0 - 10, 'p', size=17, italic=True)
+    s.text(x0 + 14 * c + 16, y0 - 10, 'q', size=17, italic=True)
+    y = y0 + 14 * c + 24
+    s.rect(128, y - 14, 18, 18, BLUE, r=3, opacity=.85)
+    s.text(154, y, t['blue'], at='start', size=15)
+    s.rect(452, y - 14, 18, 18, '#e6d3a8', r=3)
+    s.text(478, y, t['sand'], at='start', size=15)
+    s.ring(137, y + 28, 8, colour=INK, width=3, dash='')
+    s.text(154, y + 33, t['ring'], at='start', size=15)
+    return s
 
 
-# ---- 3: turning the question around
-def ask(x, y, a, p, c, yes=None, w=150):
-    """A gate with the number a in a hall counted by p."""
-    g = f'<rect x="{x}" y="{y}" width="{w}" height="62" rx="12" fill="#fff" stroke="{c}" stroke-width="2.4"/>'+text(x+38, y+41, a, 27, INK, 'middle', 'font-weight="700"')+f'<path d="M{x+72} {y+16} v30 M{x+66} {y+22} v18" stroke="{c}" stroke-width="2.6"/>'+text(x+w-36, y+41, p, 27, c, 'middle', 'font-weight="700"')
-    return g+(pebble(x+w+26, y+31, yes, 14) if yes is not None else '')
+def stairs(t, num):
+    s = Sheet(700, 470)
+
+    def box(x, y, words, w=210, fill=SAND, bold=False):
+        s.rect(x - w / 2, y, w, 38, fill, INK, 1.5, 8)
+        s.text(x, y + 25, words, size=16, bold=bold)
+    box(350, 12, t['top'], 250, bold=True)
+    s.text(350, 76, t['factor'], size=16)
+    for k, x in enumerate((180, 520)):
+        s.arrow(350 + (x - 350) * .3, 54, x, 88, INK, 2)
+        box(x, 92, t['ask'][k])
+        s.arrow(x, 134, x, 180, ORANGE if k == 0 else INK, 3)
+        if k == 0:
+            s.line(x - 9, 148, x + 9, 166, ORANGE, 4)
+            s.line(x - 9, 166, x + 9, 148, ORANGE, 4)
+        box(x, 184, t['turned'][k])
+        s.arrow(x, 226, x, 272, INK, 2)
+        s.text(x + 14, 254, t['walk'][k], at='start', size=15)
+        box(x, 276, t['last'][k])
+        s.arrow(x, 318, x, 346, INK, 2)
+        box(x, 350, t['back'][k], fill='#d6e4f3', bold=True)
+        s.arrow(x, 392, 350 + (x - 350) * .42, 420, INK, 2)
+    box(350, 420, t['end'], 210, '#d6e4f3', True)
+    return s
 
 
-G, B = '#5c7f4a', '#7a5638'
-b = [heads(INK, RED), f'<rect width="720" height="286" fill="{PAPER}"/>', text(66, 172, 219, 40, INK, 'middle', 'font-weight="700"')]
-b += [f'<path d="M100 146 C124 130 128 104 140 98" fill="none" stroke="{INK}" stroke-width="2.4" marker-end="url(#h{INK[1:]})"/>', f'<path d="M100 172 C124 190 128 220 140 226" fill="none" stroke="{INK}" stroke-width="2.4" marker-end="url(#h{INK[1:]})"/>']
-for y, a, rest, red in ((66, 3, 2, True), (196, 73, 18, False)):
-    b += [ask(146, y, a, 383, G, opens(a, 383)), ask(400, y, rest, a, B, opens(rest, a)), f'<path d="M352 {y+31} H392" fill="none" stroke="{RED if red else INK}" stroke-width="3" marker-end="url(#h{(RED if red else INK)[1:]})"/>']
-    b += [text(475, y-12, f'383 − {(383-rest)//a}·{a} = {rest}', 21, '#6b655a')]
-    b += [f'<path d="M612 {y+20} H660 M612 {y+42} H660" stroke="{RED if red else INK}" stroke-width="4"/>'+(f'<path d="M650 {y+8} L622 {y+54}" stroke="{RED}" stroke-width="4"/>' if red else '')]
-save('3-turn.svg', 720, 286, b, 'The number 219 is split into 3 and 73; gate 3 in the hall of 383 becomes gate 2 in the hall of 3 with the opposite answer, gate 73 in the hall of 383 becomes gate 18 in the hall of 73 with the same answer; both answers on the left are yes')
+def clock(t, num):
+    s, x, y, r = Sheet(700, 506), 350, 262, 92
+    s.add(f'<circle cx="{x}" cy="{y}" r="{r + 26}" fill="{STONE}" stroke="{INK}" stroke-width="2"/>')
+    for h in range(1, 13):
+        p, on = at(x, y, r, h, 12), h in (1, 5, 7, 11)
+        if on:
+            s.dot(*p, BLUE if h in (1, 11) else '#e6d3a8', 17)
+        s.text(p[0], p[1] + 6, h, '#fff' if h in (1, 11) else INK if on else GREY, size=17, bold=on)
+    for k, h in enumerate((1, 5, 7, 11)):
+        ps = [p for p in CLOCK if p % 12 == h]
+        right, low = h < 6, h in (5, 7)
+        cx, cy = (560 if right else 140), (415 if low else 92)
+        p = at(x, y, r + 30, h, 12)
+        s.line(*p, cx + (-78 if right else 78), cy + (26 if low else 60), GREY, 1.5)
+        for i, q in enumerate(ps):
+            row, col = divmod(i, 4)
+            fill, ink = (BLUE, '#fff') if CLOCK[q] == 1 else ('#e6d3a8', INK)
+            s.rect(cx - 82 + col * 42, cy + row * 36, 38, 30, fill, r=6)
+            s.text(cx - 63 + col * 42, cy + 21 + row * 36, q, ink, size=16, bold=True)
+        s.text(cx, cy - 34, t['is_'] if h in (1, 11) else t['isnt'], size=16, bold=True)
+        s.text(cx, cy - 13, t['left'][k], size=14)
+    return s
 
-# ---- the still picture of the play
-b = [f'<rect width="640" height="300" fill="{PAPER}"/><path d="M0 230 C60 120 200 90 290 230 V300 H0 Z" fill="{HILL}"/><path d="M350 230 C440 90 590 110 640 220 V300 H350 Z" fill="{HILL2}"/><rect y="228" width="640" height="72" fill="#e9ebe8"/>', fog(210, 196, 220, 60, .95)]
-b += [pirra(110, 262, 1.1, 1, 24), quenna(530, 262, 1.1, -1, 20)]
-for x, a, p, c, yes in ((214, 7, 11, B, False), (426, 11, 7, G, None)):
-    b += [f'<path d="M{x-58} 208 V104 a58 58 0 0 1 116 0 V208 Z" fill="#d9d2c3" stroke="{INK}" stroke-width="2.4"/><path d="M{x-34} 208 V122 a34 34 0 0 1 68 0 V208 Z" fill="#6f675a" stroke="{INK}" stroke-width="2"/>', text(x, 172, a, 36, PAPER, 'middle', 'font-weight="700"'), text(x, 80, p, 28, c, 'middle', 'font-weight="700"')]
-    b += [pebble(x, 236, yes, 14) if yes is not None else f'<circle cx="{x}" cy="236" r="16" fill="{PAPER}" stroke="{INK}" stroke-width="2"/>'+text(x, 243, '?', 21, RED, 'middle', 'font-weight="700"')]
-save('play-still.svg', 640, 300, b, 'Two hills with fog between them; on the left Pirrakarr beside gate 7 in the hall of 11 with a black pebble, on the right Quennadom beside gate 11 in the hall of 7 with a question mark')
+
+def road(t, num):
+    s = Sheet(700, 214)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    for k, make in enumerate((hills, dials, table, stairs, clock, road)):
+        make(t, num).save(f'{k + 1:02d}', lang, t['titles'][k])
+
+
+both(draw, TEXT)
