@@ -6,7 +6,7 @@ from sums import COLUMN, LADDER, STRIPS, WINDOWS, room
 GREEN = '#3f8f5b'
 TEXT = {
     'en': dict(
-        column='a column', nxt='the next one', rugs='rugs', floor='floor', high='height', aisle='without a ceiling', roof='with a ceiling at 8 m', wide='The width is drawn larger than the height.', ladder='ladder of 10 cm', m='m',
+        column='a column', nxt='the next one', rugs='3 rugs', floor='floor', high='height', aisle='without a ceiling', roof='with a ceiling at 8 m', wide='The width is drawn larger than the height.', ladder='ladder of 10 cm', m='m',
         narrow='the narrowest', strip='strip', every='A few rugs for each strip', nrugs='rugs', yes='compact', no='not compact',
         disc='disc with its edge', nodisc='disc without its edge', shelves='three shelves', curve='xy = 1', why1='its edge is missing', why2='it never ends',
         noroof='Without a ceiling', withroof='With a ceiling', hole='0 is missing', shut='closed', shadow='shadow',
@@ -20,7 +20,7 @@ TEXT = {
                 'The curve xy = 1 and its shadow on the axis. Without a ceiling the shadow lacks the point 0, with a ceiling the shadow is closed',
                 'Six steps from a column to the test closed and bounded']),
     'vi': dict(
-        column='một cột', nxt='cột kế bên', rugs='thảm', floor='sàn', high='độ cao', aisle='không có trần', roof='có trần ở 8 m', wide='Bề ngang được vẽ phóng to hơn bề cao.', ladder='thang 10 cm', m='m',
+        column='một cột', nxt='cột kế bên', rugs='3 tấm thảm', floor='sàn', high='độ cao', aisle='không có trần', roof='có trần ở 8 m', wide='Bề ngang được vẽ phóng to hơn bề cao.', ladder='thang 10 cm', m='m',
         narrow='hẹp nhất', strip='dải', every='Mỗi dải chỉ cần vài tấm thảm', nrugs='tấm', yes='compact', no='không compact',
         disc='hình tròn có viền', nodisc='hình tròn không viền', shelves='ba chiếc kệ', curve='xy = 1', why1='thiếu viền', why2='chạy mãi ra xa',
         noroof='Không có trần', withroof='Có trần', hole='thiếu điểm 0', shut='tập đóng', shadow='bóng',
@@ -54,9 +54,8 @@ def column(t, num):
     s.line(cx + 84, y0, cx + 84, y0 + w, GREY, 2, '2 5')
     s.text(cx, 294, t['column'], bold=True)
     s.text(cx + 88, 294, t['nxt'], at='start', size=15)
-    s.text(44, 294, '0', size=15)
     s.arrow(340, 150, cx + 58, 150, GREY, 2)
-    s.text(350, 155, f"3 {t['rugs']}", at='start', bold=True)
+    s.text(350, 155, t['rugs'], at='start', bold=True)
     s.add(kit.person('bernard', 540, 290, 1.4, -1, 30))
     s.line(460, 292, 640, 292, GREY, 2)
     return s
@@ -168,7 +167,7 @@ def parts(t, num):
 
 
 def shadows(t, num):
-    s = Sheet(700, 330)
+    s = Sheet(700, 292)
     for x0, head, top in ((40, t['noroof'], None), (390, t['withroof'], 3)):
         cx, base, u = x0 + 60, 250, 56
         s.text(x0 - 16, 28, head, at='start', bold=True)

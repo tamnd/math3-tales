@@ -122,7 +122,7 @@ Thế bóng của một tập đóng có đóng không? Hãy lấy đường con
 
 Trong lối đi có trần thì không thể xảy ra chuyện đó. Nếu các độ cao hợp thành một thế giới compact thì **bóng của mỗi tập đóng trên sàn là tập đóng.** Lý do chính là bổ đề ống. Lấy một điểm $x$ của sàn nằm ngoài cái bóng. Thế thì cả cột trên $x$ nằm ngoài tập đóng, mà phía ngoài ấy là tập mở. Vậy cả một dải quanh cột nằm ở ngoài, và chân của dải cho $x$ khoảng trống cần có.
 
-![Hình 6. Không có trần, bóng của một đường cong đóng bị thủng một điểm. Có trần, đường cong dừng lại, và bóng là tập đóng.](figs/06-vi.svg)
+![Hình 6. Không có trần, bóng của một đường cong đóng bị thủng một điểm. Có trần, đường cong dừng lại, và bóng là tập đóng. Hình chỉ vẽ nửa bên phải của đường cong.](figs/06-vi.svg)
 
 ## Con đường đã đi
 

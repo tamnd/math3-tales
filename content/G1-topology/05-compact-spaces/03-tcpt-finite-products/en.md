@@ -124,7 +124,7 @@ Is the shadow of a closed set closed as well? Take the curve $xy=1$, which is cl
 
 In an aisle with a ceiling that cannot happen. If the heights form a compact world, **the shadow of each closed set on the floor is closed.** The reason is the tube lemma. Take a floor point $x$ outside the shadow. The whole column over $x$ is then outside the closed set, and this outside is open. So a whole strip round the column is outside, and the foot of the strip gives $x$ its room.
 
-![Figure 6. Without a ceiling the shadow of a closed curve has a hole. With a ceiling the curve ends, and its shadow is closed.](figs/06-en.svg)
+![Figure 6. Without a ceiling the shadow of a closed curve has a hole. With a ceiling the curve ends, and its shadow is closed. Only the right half of the curve is drawn.](figs/06-en.svg)
 
 ## The road so far
 
