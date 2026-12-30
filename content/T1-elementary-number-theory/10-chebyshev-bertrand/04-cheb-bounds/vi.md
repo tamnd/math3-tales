@@ -25,7 +25,7 @@ Bà Tullakarr cần dầu cho một triệu mốc đầu tiên. Trong lúc bà �
 | Mà sao chẳng có một hàng cảm ơn?
 :::
 
-Một cận là một lời hứa về một phía: con số không vượt quá mức này, hoặc không xuống dưới mức kia. Hứa thật rộng thì chẳng mất gì. Vậy câu hỏi là có thể kéo hai dòng ấy lại gần sự thật đến đâu mà không phải đi đếm nhà. Chuyện trước đã cho ta một dụng cụ, đó là số ở giữa $\binom{2n}n$. Ta biết số ấy nhỏ hơn $4^n$ và ít nhất bằng $4^n/(2n)$, và biết trong đó có những số nguyên tố nào. So độ lớn với các số nguyên tố thì được cả hai dòng của tờ đơn.
+Một cận là một lời hứa về một phía: con số không vượt quá mức này, hoặc không xuống dưới mức kia. Hứa thật rộng thì chẳng mất gì. Vậy câu hỏi là có thể kéo hai dòng ấy lại gần sự thật đến đâu mà không phải đi đếm nhà. Truyện trước đã cho ta một dụng cụ, đó là số ở giữa $\binom{2n}n$. Ta biết số ấy nhỏ hơn $4^n$ và ít nhất bằng $4^n/(2n)$, và biết trong đó có những số nguyên tố nào. So độ lớn với các số nguyên tố thì được cả hai dòng của tờ đơn.
 
 ## Cái nắp trên nửa sau
 
@@ -45,7 +45,7 @@ Nhân tất cả các tích này với nhau thì các số mũ cộng lại: $50
 
 $$\prod_{p\le n}p<4^n.$$
 
-Dấu ở bên trái là tích theo mọi số nguyên tố đến $n$. Chỗ phải cẩn thận nằm ở phần sau cái khung cuối chuyện.
+Dấu ở bên trái là tích theo mọi số nguyên tố đến $n$. Chỗ phải cẩn thận nằm ở phần sau cái khung cuối truyện.
 
 | Mốc $n$ | Tích của mọi nhà đến $n$ | Cái nắp $4^n$ |
 |---:|---:|---:|
@@ -53,7 +53,7 @@ Dấu ở bên trái là tích theo mọi số nguyên tố đến $n$. Chỗ ph
 | 20 | 9 699 690 | $1{,}1\cdot10^{12}$ |
 | 30 | 6 469 693 230 | $1{,}2\cdot10^{18}$ |
 
-Cái nắp để hơi cao. Nhưng hai cột lớn lên theo cùng một kiểu: cứ thêm mười mốc thì lại thêm vài chữ số. Ở chuyện thứ nhất, ta đặt tại mỗi nhà một quả cân nặng $\log p$. Tổng các quả cân là logarit của tích, nên giờ ta biết tổng ấy luôn dưới $n\log4\approx1{,}39\,n$.
+Cái nắp để hơi cao. Nhưng hai cột lớn lên theo cùng một kiểu: cứ thêm mười mốc thì lại thêm vài chữ số. Ở truyện thứ nhất, ta đặt tại mỗi nhà một quả cân nặng $\log p$. Tổng các quả cân là logarit của tích, nên giờ ta biết tổng ấy luôn dưới $n\log4\approx1{,}39\,n$.
 
 ![Hình 3. Cầu thang xanh là tổng các quả cân của mọi nhà đến mốc n. Cầu thang luôn nằm dưới đường thẳng màu cam, là đường của cái nắp.](figs/03-vi.svg)
 
@@ -73,7 +73,7 @@ Hằng số $2\log4$ xấp xỉ 2,77. Với một triệu mốc, ta được nhi
 
 Giờ đến dòng "không ít hơn". Ở đây phải chỉ ra rằng có nhiều nhà, và một cái nắp thì không giúp được. Nhưng vẫn con số cũ giúp được.
 
-Hãy tưởng tượng $\binom{2n}n$ là một kiện hàng nặng vừa chở đến con đường. Các số nguyên tố phải cùng nhau vác, và mỗi số nguyên tố $p$ nhận phần lũy thừa $p^k$ của mình, đúng cái lũy thừa có trong con số. Từ chuyện trước ta biết nội quy của những người khuân vác: lũy thừa ấy không quá $2n$. Ngay cả số 2, nếu được vác $2^{50}$ thì đã là người khổng lồ, cũng không được vác nhiều hơn ai.
+Hãy tưởng tượng $\binom{2n}n$ là một kiện hàng nặng vừa chở đến con đường. Các số nguyên tố phải cùng nhau vác, và mỗi số nguyên tố $p$ nhận phần lũy thừa $p^k$ của mình, đúng cái lũy thừa có trong con số. Từ truyện trước ta biết nội quy của những người khuân vác: lũy thừa ấy không quá $2n$. Ngay cả số 2, nếu được vác $2^{50}$ thì đã là người khổng lồ, cũng không được vác nhiều hơn ai.
 
 ![Hình 4. Kiện hàng khi n = 30. Mười hai người khuân vác, mỗi người vác một lũy thừa của số nguyên tố mình, và không ai vác quá 60.](figs/04-vi.svg)
 
@@ -101,7 +101,7 @@ Bây giờ điền được tờ đơn rồi, và hai dòng có cùng một dán
 
 Bà Tullakarr gửi dòng cuối cho nhà buôn, bỏ trống cột ở giữa, vì chưa ai đếm giúp bà. Ông viết thư trả lời rằng ba mươi năm nay đây là tờ đơn đầu tiên cho ông biết thêm được điều gì.
 
-Hai hàng rào nói được nhiều hơn hai con số. Ở chuyện thứ nhất, nhìn bảng, Alice thấy có chừng $x/\log x$ nhà. Nhưng bảng nào rồi cũng hết, còn hàng rào thì không, nên $x/\log x$ là thước đo đúng cho cả con đường. Chẳng hạn, tỉ lệ mốc có nhà dần về 0. Đem hàng rào trên chia cho $x$ thì được $1/\sqrt x+2\log4/\log x$, và cả hai phần đều nhỏ tùy ý khi $x$ đủ lớn. Đồng thời hàng rào dưới lại lớn lên không có giới hạn. Vậy nhà không bao giờ hết, thế mà vẫn lạc lõng giữa những mốc trống.
+Hai hàng rào nói được nhiều hơn hai con số. Ở truyện thứ nhất, nhìn bảng, Alice thấy có chừng $x/\log x$ nhà. Nhưng bảng nào rồi cũng hết, còn hàng rào thì không, nên $x/\log x$ là thước đo đúng cho cả con đường. Chẳng hạn, tỉ lệ mốc có nhà dần về 0. Đem hàng rào trên chia cho $x$ thì được $1/\sqrt x+2\log4/\log x$, và cả hai phần đều nhỏ tùy ý khi $x$ đủ lớn. Đồng thời hàng rào dưới lại lớn lên không có giới hạn. Vậy nhà không bao giờ hết, thế mà vẫn lạc lõng giữa những mốc trống.
 
 ![Hình 6. Tỉ lệ mốc có nhà, từ một trăm mốc đến một triệu triệu mốc, nằm giữa hai hàng rào. Tỉ lệ ấy giảm dần về 0, nhưng chậm.](figs/06-vi.svg)
 
@@ -149,7 +149,7 @@ Nhà buôn hài lòng. Nhưng dầu chưa phải là thứ duy nhất bà Tullak
 >
 > Từ đó suy ra $\pi(n)/n\to0$. Không suy ra được rằng $\pi(n)\big/\dfrac n{\log n}$ có giới hạn.
 
-Cách đọc các ký hiệu: $\pi(n)$ là số các số nguyên tố không vượt quá $n$, còn $\theta(n)$ là tổng logarit của chúng, như ở chuyện 10.1. Hai vế là một cận dưới và một cận trên. Hằng số trong khung rộng rãi hơn trong chuyện, đổi lại không có phần cộng trừ. Ở phía trên, $\sqrt n$ nhỏ hơn $0{,}74\cdot\frac n{\log n}$ với mọi $n\ge2$, và $2\log4+0{,}74$ nhỏ hơn 4. Ở phía dưới, một nửa số hạng chính đã đủ bù cho $-1$ khi $n$ từ 8 trở lên, còn các trường hợp nhỏ hơn thì thử bằng tay. Với $n$ lẻ, ta lấy số chẵn đứng ngay trước.
+Cách đọc các ký hiệu: $\pi(n)$ là số các số nguyên tố không vượt quá $n$, còn $\theta(n)$ là tổng logarit của chúng, như ở truyện 10.1. Hai vế là một cận dưới và một cận trên. Hằng số trong khung rộng rãi hơn trong truyện, đổi lại không có phần cộng trừ. Ở phía trên, $\sqrt n$ nhỏ hơn $0{,}74\cdot\frac n{\log n}$ với mọi $n\ge2$, và $2\log4+0{,}74$ nhỏ hơn 4. Ở phía dưới, một nửa số hạng chính đã đủ bù cho $-1$ khi $n$ từ 8 trở lên, còn các trường hợp nhỏ hơn thì thử bằng tay. Với $n$ lẻ, ta lấy số chẵn đứng ngay trước.
 
 Còn chỗ phải cẩn thận của tích thì như sau. Ta đi từ $n$ nhỏ lên $n$ lớn, tức là quy nạp. Với $n=1$ và $n=2$ thì đó là $1<4$ và $2<16$. Số chẵn $n>2$ không là số nguyên tố, nên tích vẫn như ở $n-1$. Với số lẻ $n=2m+1$, xét số $\binom{2m+1}m$. Trong hàng của mình, số ấy xuất hiện hai lần, mà tổng cả hàng là $2\cdot4^m$, nên số ấy không quá $4^m$. Mọi số nguyên tố từ $m+2$ đến $2m+1$ đều có trong đó, vẫn với lý do cũ: chúng có trên tử mà không có dưới mẫu. Các số nguyên tố đến $m+1$ có tích nhỏ hơn $4^{m+1}$, vì chỗ ấy ta đã đi qua rồi. Gộp lại, tích nhỏ hơn $4^m\cdot4^{m+1}=4^n$.
 

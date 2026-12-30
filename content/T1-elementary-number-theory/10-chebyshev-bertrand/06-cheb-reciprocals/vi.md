@@ -39,7 +39,7 @@ Phần góp cứ nhỏ dần, và người ta dễ nghĩ rằng thế là xong c
 
 Có thể nói cả tốc độ dâng lên. Nếu mốc 1 cũng góp trọn một chén của mình thì tổng đến mốc $x$ lớn hơn $\log x$.
 
-Ở cái bát thứ hai, chỉ các mốc chính phương 4, 9, 16, ... góp dầu: $\frac14+\frac19+\frac1{16}+\dots$ Ở đây ta so $\frac1{m^2}$ với một số lớn hơn nó một chút:
+Ở cái bát thứ hai, chỉ các mốc chính phương 4, 9, 16, ... góp dầu: $\frac14+\frac19+\frac1{16}+\dots$ Ở đây ta so $\frac1{m^2}$ với một số lớn hơn một chút:
 
 $$\frac1{m^2}<\frac1{m(m-1)}=\frac1{m-1}-\frac1m.$$
 
@@ -85,7 +85,7 @@ Câu trả lời đây rồi. $\log x$ lớn bao nhiêu cũng được, nên log
 | 100 | 1,803 | 1,527 | 0,276 |
 | 1 000 000 | 2,887 | 2,626 | 0,262 |
 
-Logarit vốn đã chậm, Alice biết điều đó từ con đường: đi xa gấp mười thì nó mới tăng 2,3. Logarit của logarit thì chậm đến nỗi người ta tưởng là đứng yên. Ở mốc có một trăm số 0, nó mới bằng 5,44. Nhưng bảng cho thấy hàm số chậm chạp ấy không chỉ là một cận dưới. Dầu trong bát thật sự đi theo đường của nó, với một chênh lệch ổn định dần ở gần 0,2615. (Điều cuối này do Franz Mertens chứng minh năm 1874. Ở đây ta tin lời ông.)
+Logarit vốn đã chậm, Alice biết điều đó từ con đường: đi xa gấp mười thì logarit mới tăng 2,3. Logarit của logarit thì chậm đến nỗi người ta tưởng là đứng yên. Ở mốc có một trăm số 0, hàm số này mới bằng 5,44. Nhưng bảng cho thấy hàm số chậm chạp ấy không chỉ là một cận dưới. Dầu trong bát thật sự đi theo đường của hàm số ấy, với một chênh lệch ổn định dần ở gần 0,2615. (Điều cuối này do Franz Mertens chứng minh năm 1874. Ở đây ta tin lời ông.)
 
 ![Hình 4. Dầu trong bát ở các mốc 10, 100, 1000, ... Các điểm nằm trên đường cong log log x cộng 0,2615, cao hơn hẳn cận của chứng minh.](figs/04-vi.svg)
 
@@ -147,9 +147,9 @@ Trong lúc cậu đọc, Alice nhìn ra hai bên đường. Nhà đầu tiên, n
 >
 > Vậy $\displaystyle\sum_p\frac1p$ phân kỳ, còn $\displaystyle\sum_{m\ge2}\frac1{m^2}$ hội tụ và nhỏ hơn 1.
 
-Cách đọc các ký hiệu: một tổng vô hạn hội tụ nếu nó ổn định dần tại một số, và phân kỳ nếu không như thế. Ở đây phân kỳ nghĩa là vượt qua mọi mức. Thừa số $(1-\frac1p)^{-1}$ chính là $\frac p{p-1}$. Không thể viết tích Euler này cho mọi số nguyên tố một lúc, vì hai vế đều vô hạn. Vì vậy ở cả hai vế ta dừng lại tại $x$.
+Cách đọc các ký hiệu: một tổng vô hạn hội tụ nếu ổn định dần tại một số, và phân kỳ nếu không như thế. Ở đây phân kỳ nghĩa là vượt qua mọi mức. Thừa số $(1-\frac1p)^{-1}$ chính là $\frac p{p-1}$. Không thể viết tích Euler này cho mọi số nguyên tố một lúc, vì hai vế đều vô hạn. Vì vậy ở cả hai vế ta dừng lại tại $x$.
 
-Vì sao $\sum\frac1m$ lớn hơn $\log x$? Số $\log x$ là diện tích dưới đường cong $\frac1t$ từ $1$ đến $x$. Từ $m$ đến $m+1$, đường cong không bao giờ cao hơn $\frac1m$, nên một cột cao $\frac1m$, rộng 1 che kín nó ở khúc này. Các cột ứng với mọi $m\le x$ che kín cả diện tích. Cũng vì lý do ấy mà $\log(1+t)<t$: từ 1 đến $1+t$, đường cong thấp hơn 1, trừ ở điểm đầu tiên.
+Vì sao $\sum\frac1m$ lớn hơn $\log x$? Số $\log x$ là diện tích dưới đường cong $\frac1t$ từ $1$ đến $x$. Từ $m$ đến $m+1$, đường cong không bao giờ cao hơn $\frac1m$, nên một cột cao $\frac1m$, rộng 1 che kín phần diện tích ở khúc này. Các cột ứng với mọi $m\le x$ che kín cả diện tích. Cũng vì lý do ấy mà $\log(1+t)<t$: từ 1 đến $1+t$, đường cong thấp hơn 1, trừ ở điểm đầu tiên.
 
 ## Sổ tay của Alice
 

@@ -25,7 +25,7 @@ Dừng sớm có khi nào lại lợi không? Biết đâu chỗ ấy đi tiếp
 
 Bây giờ hãy rót ít dầu đi. Cho đèn cháy đủ một nửa quãng đã đi thôi, hoặc một phần tư, hoặc một phần mười. Phần lẻ của một bước thì bỏ. Ở nhà 113, một phần mười là dầu cho mười một bước. Đèn tắt ở mốc 124, đúng chỗ Oliver từng đóng tấm biển, mà ngọn đèn kế tiếp thì ở tận mốc 127.
 
-*Với mỗi mức dầu, hãy tìm ngôi nhà cuối cùng mà từ đó đèn tắt trước khi đến được nhà sau. Rồi xuất phát từ nhà ngay sau nó, đi qua mốc 1000 với số lần rót dầu ít nhất.*
+*Với mỗi mức dầu, hãy tìm ngôi nhà cuối cùng mà từ đó đèn tắt trước khi đến được nhà sau. Rồi xuất phát từ nhà ngay sau đó, đi qua mốc 1000 với số lần rót dầu ít nhất.*
 
 ::: {.play #last-light}
 ![Hình 2. Nhà 113 khi dầu chỉ đủ cho một phần mười quãng đã đi. Đèn sáng đến mốc 124, còn nhà 127 đứng trong bóng tối.](figs/02-vi.svg)
@@ -44,7 +44,7 @@ Bạn đoán trước đã, rồi hãy xem bảng:
 
 Dầu chỉ còn một phần mười mà số lần rót mới hơn gấp đôi một chút. Những chỗ tối đều nằm gần đầu đường, nơi một phần mười quãng đã đi chỉ là vài bước chân.
 
-Một chương trình đã dò tiếp đến mốc 1 000 000 và không gặp thêm chỗ nào như thế. Đó là đi dò chứ chưa phải chứng minh. Từ truyện 10.8 ta biết rằng với mức dầu nào trong bảng thì cũng có một chỗ tối cuối cùng, vì thương của hai nhà liền nhau dần tới 1. Định lý ấy không cho biết chỗ đó ở đâu. Chỉ khi rót đủ cho cả quãng thì ta mới có một chứng minh trọn vẹn rằng không chỗ nào tối, chính là chứng minh bằng bức tường và những viên gạch.
+Một chương trình đã dò tiếp đến mốc 1 000 000 và không gặp thêm chỗ nào như thế. Đó là đi dò chứ chưa phải chứng minh. Từ truyện 10.8 ta biết rằng với mức dầu nào trong bảng thì đến một lúc nào đó cũng hết những chỗ tối, vì thương của hai nhà liền nhau dần tới 1. Định lý ấy không cho biết lúc đó là ở mốc nào. Chỉ khi rót đủ cho cả quãng thì ta mới có một chứng minh trọn vẹn rằng không chỗ nào tối, chính là chứng minh bằng bức tường và những viên gạch.
 
 ### Thí nghiệm thứ hai: ba cái bát
 

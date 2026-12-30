@@ -17,7 +17,7 @@ Bà Tullakarr có một lon sơn vàng và muốn tô lại các số 0. Oliver 
 
 Alice thử với một cái cổng nhỏ vừa trang vở. $1\cdot2\cdots10$ là $3\,628\,800$. Trong mười thừa số chỉ một số tận cùng bằng 0, thế mà tích lại có hai số 0 ở cuối. Số 0 thứ hai là do 2 và 5. Lúc đến, hai số này chẳng mang theo số 0 nào, nhưng gặp nhau thì thành 10.
 
-Vậy mỗi số 0 ở cuối là một thừa số 2 gặp một thừa số 5. Phải hỏi trong $100!$ có bao nhiêu thừa số 2, bao nhiêu thừa số 5, và một con số trả lời được câu hỏi ấy dù chưa ai tính nó ra. Mỗi số nguyên dương phân tích ra thừa số nguyên tố theo một cách duy nhất, không kể thứ tự. Vì thế có thể nói số nguyên tố $p$ có mặt bao nhiêu lần trong số $n$. Con số ấy gọi là **số mũ** của $p$ trong $n$, viết là $v_p(n)$. Chẳng hạn $40=2\cdot2\cdot2\cdot5$, nên $v_2(40)=3$, $v_5(40)=1$ và $v_7(40)=0$.
+Vậy mỗi số 0 ở cuối là một thừa số 2 gặp một thừa số 5. Phải hỏi trong $100!$ có bao nhiêu thừa số 2, bao nhiêu thừa số 5, và một con số trả lời được câu hỏi ấy dù chưa ai tính con số ấy ra. Mỗi số nguyên dương phân tích ra thừa số nguyên tố theo một cách duy nhất, không kể thứ tự. Vì thế có thể nói số nguyên tố $p$ có mặt bao nhiêu lần trong số $n$. Con số ấy gọi là **số mũ** của $p$ trong $n$, viết là $v_p(n)$. Chẳng hạn $40=2\cdot2\cdot2\cdot5$, nên $v_2(40)=3$, $v_5(40)=1$ và $v_7(40)=0$.
 
 Khi nhân hai số, các thừa số nguyên tố của hai bên dồn vào một chỗ, không rơi mất thừa số nào:
 
@@ -182,7 +182,7 @@ Vì sao lần nhớ nào cũng làm hụt $p-1$, kể cả khi chính số nhớ
 
 ## Ghi chú lịch sử
 
-**Một tổng và các chữ số.** Năm 1808, Adrien-Marie Legendre cho biết chính xác lũy thừa của một số nguyên tố trong $n!$, bằng cả hai dạng: tổng các phần nguyên và tổng các chữ số. Năm 1852, Ernst Kummer đi thêm một bước: ông thấy số mũ trong một hệ số nhị thức là số lần nhớ. Vậy cái việc mà học trò nào cũng làm ngoài lề giấy, viết một số 1 nho nhỏ để nhớ, lại có ý nghĩa trong số học. Nó đếm xem một số nguyên tố có mặt bao nhiêu lần trong số cách chọn, đúng như ở Hình 5.
+**Một tổng và các chữ số.** Năm 1808, Adrien-Marie Legendre cho biết chính xác lũy thừa của một số nguyên tố trong $n!$, bằng cả hai dạng: tổng các phần nguyên và tổng các chữ số. Năm 1852, Ernst Kummer đi thêm một bước: ông thấy số mũ trong một hệ số nhị thức là số lần nhớ. Vậy cái việc mà học trò nào cũng làm ngoài lề giấy, viết một số 1 nho nhỏ để nhớ, lại có ý nghĩa trong số học: số lần nhớ cho biết một số nguyên tố có mặt bao nhiêu lần trong số cách chọn, đúng như ở Hình 5.
 
 *Nguồn: A. Granville, "Arithmetic Properties of Binomial Coefficients I", phần mở đầu.*
 

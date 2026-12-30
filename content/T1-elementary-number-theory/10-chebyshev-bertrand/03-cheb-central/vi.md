@@ -7,7 +7,7 @@ by: "Một thừa số 7"
 
 Có dạo trên xe của bà Tullakarr có hai mươi ngọn đèn mà chỉ còn dầu cho mười ngọn. Vốn làm gì cũng muốn cho đến nơi đến chốn, bà định thử hết mọi cách: mỗi tối thắp một bộ mười ngọn khác nhau trong hai mươi ngọn ấy. Bà kể cho Alice nghe như kể một kế hoạch cũ không thành. Có $184\,756$ cách, tức là hệ số nhị thức $\binom{20}{10}$, nên phải mất 506 năm, mà mới sau tuần đầu hai đầu gối của bà đã phản đối.
 
-Chính con số này làm Alice ngạc nhiên ở cuối chuyện trước. Phân tích ra thừa số nguyên tố thì được
+Chính con số này làm Alice ngạc nhiên ở cuối truyện trước. Phân tích ra thừa số nguyên tố thì được
 
 $$184\,756=2^2\cdot11\cdot13\cdot17\cdot19,$$
 
@@ -15,7 +15,7 @@ và giữa mốc 10 với mốc 20 có đúng các nhà 11, 13, 17 và 19. Cả 
 
 ## Con số ấy lớn chừng nào?
 
-Trước khi giao việc cho một con số, nên biết nó to nhỏ ra sao. Alice viết ra cả hàng có con số ấy: số cách thắp 0 ngọn trong 20 ngọn, 1 ngọn, 2 ngọn, và tiếp tục đến 20 ngọn.
+Trước khi giao việc cho một con số, nên biết số ấy to nhỏ ra sao. Alice viết ra cả hàng có con số ấy: số cách thắp 0 ngọn trong 20 ngọn, 1 ngọn, 2 ngọn, và tiếp tục đến 20 ngọn.
 
 ![Hình 1. 21 số của hàng 20. Các số lớn dần cho đến giữa hàng, rồi nhỏ lại y như lúc đầu.](figs/01-vi.svg)
 
@@ -69,11 +69,11 @@ Có một nhà mà Alice mong nhất, đó là nhà 7. Số 7 là số nguyên t
 
 Trên gác hai, mỗi phòng dưới nhà một: $2-1-1=0$. Mọi số nguyên tố $p$ mà $p$ và $2p$ còn vừa trong $2n$, nhưng $3p$ thì không, đều chịu chung số phận. Đó là các số nguyên tố giữa $\frac23n$ và $n$. Hình dung con đường đến mốc $2n$ thì đây là đoạn từ một phần ba đường đến giữa đường. Với $n\ge3$, không số nguyên tố nào ở đoạn này có trong $\binom{2n}n$. (Với $n=2$ thì hơi trục trặc, vì số 4 trên gác mang tới hai thừa số 2, và $\binom42=6$ còn giữ lại một.)
 
-Vậy có những nhà chắc chắn ở trong con số, và có những nhà chắc chắn không ở trong đó. Điều thứ hai nghe như chuyện vặt. Nhưng cách đây một chuyện nữa, cả một chứng minh sẽ đứng trên điều ấy.
+Vậy có những nhà chắc chắn ở trong con số, và có những nhà chắc chắn không ở trong đó. Điều thứ hai nghe như chuyện vặt. Nhưng cách đây một truyện nữa, cả một chứng minh sẽ đứng trên điều ấy.
 
 ## Mỗi hàng để lại 0 hoặc 1
 
-Thế còn các số nguyên tố nhỏ? Chúng đến cùng các lũy thừa. Ở chuyện cái cổng, ta đếm các thừa số 2 của một giai thừa theo hàng: các bội của 2, rồi các bội của 4, của 8, và tiếp tục như thế. Bây giờ ta đếm như vậy cả trên gác lẫn dưới nhà.
+Thế còn các số nguyên tố nhỏ? Chúng đến cùng các lũy thừa. Ở truyện về cái cổng, ta đếm các thừa số 2 của một giai thừa theo hàng: các bội của 2, rồi các bội của 4, của 8, và tiếp tục như thế. Bây giờ ta đếm như vậy cả trên gác lẫn dưới nhà.
 
 | Số nguyên tố | Trên gác, đến 20 | Dưới nhà, hai lần đến 10 | Còn lại |
 |---:|---|---|---:|
@@ -153,7 +153,7 @@ Giáo sư ngắm chiếc xe một lúc. Số ở giữa không thể nhỏ hơn 
 >
 > **4.** Nếu $n\ge3$ và $\frac23n<p\le n$ thì $p$ không là ước của $N$.
 
-Cách đọc các ký hiệu: $v_p(N)$ là số mũ của số nguyên tố $p$ trong $N$, còn $\lfloor x\rfloor$ là phần nguyên của $x$. Tổng trên là công thức Legendre ở chuyện 10.2, viết một lần cho gác trên và hai lần cho hai phòng bên dưới. Số $N$ gọi là hệ số nhị thức ở giữa hàng $2n$.
+Cách đọc các ký hiệu: $v_p(N)$ là số mũ của số nguyên tố $p$ trong $N$, còn $\lfloor x\rfloor$ là phần nguyên của $x$. Tổng trên là công thức Legendre ở truyện 10.2, viết một lần cho gác trên và hai lần cho hai phòng bên dưới. Số $N$ gọi là hệ số nhị thức ở giữa hàng $2n$.
 
 Ở dòng thứ tư, vì sao chỉ có một hàng? Nếu $p>\frac23n$ và $n\ge3$ thì $p$ lớn hơn 2, nên $p\ge3$. Do đó $p^2\ge3p>2n$, và hàng của $p^2$ trống trơn. Điều kiện $n\ge3$ được dùng chính ở đây. Với $n=2$ và $p=2$ thì bình phương là 4, vẫn còn vừa trong $2n=4$.
 
@@ -171,7 +171,7 @@ Cách đọc các ký hiệu: $v_p(N)$ là số mũ của số nguyên tố $p$ 
 
 1. Theo dòng thứ tư trong khung, những số nguyên tố nào chắc chắn không là ước của $\binom{100}{50}$?
 2. Lũy thừa của 3 trong $\binom{100}{50}$ lớn nhất có thể là bao nhiêu?
-3. Vì sao với số nguyên tố 13 trong Hình 4, phải nhìn vào hàng của nó thì mới biết chắc?
+3. Vì sao với số nguyên tố 13 trong Hình 4, phải nhìn vào hàng của 13 thì mới biết chắc?
 
 ::: {.answers}
 **Lời giải.** 1. Các số nguyên tố giữa $33{,}3$ và 50, tức là 37, 41, 43 và 47. 2. Các lũy thừa đến 100 là 3, 9, 27 và 81, nên nhiều nhất là $3^4=81$. Con số này đúng là có lũy thừa ấy. 3. Số 13 lớn hơn $\sqrt{60}$ nên có mặt nhiều nhất một lần, nhưng lại nhỏ hơn $\frac23\cdot30=20$, nên cả dòng thứ ba lẫn dòng thứ tư đều không dùng được. Hàng của 13 cho $4-2\cdot2=0$, vậy 13 vắng mặt. Với 11 thì hàng cho $5-4=1$.

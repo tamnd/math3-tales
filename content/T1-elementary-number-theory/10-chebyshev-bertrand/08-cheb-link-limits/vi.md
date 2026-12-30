@@ -49,7 +49,7 @@ Hay là hai hàng rào gộp lại thì thành một chữ "khoảng"? Đến đ
 
 ![Hình 2. Người mộng du. Thương S(x)/x ở giữa hai hàng rào và không bao giờ dừng lại. Mỗi lần x gấp đôi được vẽ dài bằng nhau.](figs/02-vi.svg)
 
-Vậy chỉ có hàng rào thì chưa có giới hạn. Chebyshev có hai hàng rào sát nhau hơn của ta nhiều, và ông biết rằng nếu thương của số nhà ổn định ở đâu đó thì chỉ có thể là ở 1. Nhưng suốt hơn bốn mươi năm, không ai loại trừ được khả năng nó lắc từ bên này sang bên kia như $S(x)/x$.
+Vậy chỉ có hàng rào thì chưa có giới hạn. Chebyshev có hai hàng rào sát nhau hơn của ta nhiều, và ông biết rằng nếu thương của số nhà ổn định ở đâu đó thì chỉ có thể là ở 1. Nhưng suốt hơn bốn mươi năm, không ai loại trừ được khả năng thương ấy lắc từ bên này sang bên kia như $S(x)/x$.
 
 ## Người mộng du dừng chân
 

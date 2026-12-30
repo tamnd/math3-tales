@@ -46,7 +46,7 @@ Oliver muốn nối chuỗi cho dài thêm, và đúng là nối được. Nhà 
 
 ## Ngôi nhà không có ở đó
 
-Làm sao chứng minh rằng có một thứ, khi không biết nó ở đâu? Người ta giả sử là không có, rồi đi tìm xem có gì đổ vỡ.
+Làm sao chứng minh rằng có một thứ, khi không biết thứ ấy ở đâu? Người ta giả sử là không có, rồi đi tìm xem có gì đổ vỡ.
 
 Giả sử bạn đứng ở một mốc $n$ lớn, và từ $n+1$ đến $2n$ không có nhà nào. Có gì khác đi? Bạn sẽ đứng trong bóng tối, nhưng riêng điều đó chưa phải là mâu thuẫn. Có một thứ khác bị hỏng, ở cách xa con đường. Số ở giữa, $\binom{2n}n$, vẫn còn đấy. Số ấy ít nhất bằng $4^n/(2n)$, và là tích của các số nguyên tố. Hãy hình dung một bức tường xây bằng gạch. Tường cao bao nhiêu thì đã biết. Giờ ta xem ai có thể đã chở gạch đến.
 
@@ -57,7 +57,7 @@ Giả sử bạn đứng ở một mốc $n$ lớn, và từ $n+1$ đến $2n$ k
 - Các nhà từ $\sqrt{2n}$ đến $\frac23n$ mỗi nhà đến nhiều nhất một lần. Vậy cả nhóm góp nhiều nhất là tích của mọi số nguyên tố đến $\frac23n$, và tích này có nắp đậy: nhỏ hơn $4^{2n/3}$.
 - Các nhà đến $\sqrt{2n}$ có thể mang theo cả một lũy thừa, nhưng mỗi nhà vác không quá $2n$. Mà số nhà ấy ít hơn $\sqrt{2n}$, vì mốc 1 để trống. Cả nhóm góp ít hơn $(2n)^{\sqrt{2n}}$.
 
-Thế là hết. Lúc tìm ra từng dòng trong danh sách này, ở hai chuyện vừa rồi, ta thấy chỉ như chuyện vặt. Giờ cộng lại, chúng thành một tờ hóa đơn.
+Thế là hết. Lúc tìm ra từng dòng trong danh sách này, ở hai truyện vừa rồi, ta thấy chỉ như chuyện vặt. Giờ cộng lại, chúng thành một tờ hóa đơn.
 
 ## Bác thợ xây đếm gạch
 
@@ -160,12 +160,12 @@ Vế trái là $0{,}231$. Tại $y=32$ vế phải là $0{,}223$, nên bất đ�
 3. Vì sao biết chắc có một số nguyên tố có đúng 50 chữ số, dù định lý không nêu tên số nào?
 
 ::: {.answers}
-**Lời giải.** 1. Phải so độ dài của quãng trống với số của mốc nơi nó bắt đầu. Các quãng trống dài ra, nhưng những mốc mở đầu chúng còn lớn nhanh hơn nhiều. 2. Khi ấy các số nguyên tố này cũng có thể góp gạch, và cái nắp phải đậy lên mọi số nguyên tố đến $n$. Nắp sẽ là $4^n$ chứ không phải $4^{2n/3}$. Như thế đã nhiều hơn cả bức tường, và không còn mâu thuẫn nào. 3. Theo định lý, giữa $10^{49}$ và $2\cdot10^{49}$ có một số nguyên tố, mà mọi số ở khoảng đó đều có 50 chữ số. Định lý nói rằng ở đó có một nhà, chứ không nói nhà ấy ở mốc nào.
+**Lời giải.** 1. Phải so độ dài của quãng trống với số của mốc mở đầu quãng ấy. Các quãng trống dài ra, nhưng những mốc mở đầu chúng còn lớn nhanh hơn nhiều. 2. Khi ấy các số nguyên tố này cũng có thể góp gạch, và cái nắp phải đậy lên mọi số nguyên tố đến $n$. Nắp sẽ là $4^n$ chứ không phải $4^{2n/3}$. Như thế đã nhiều hơn cả bức tường, và không còn mâu thuẫn nào. 3. Theo định lý, giữa $10^{49}$ và $2\cdot10^{49}$ có một số nguyên tố, mà mọi số ở khoảng đó đều có 50 chữ số. Định lý nói rằng ở đó có một nhà, chứ không nói nhà ấy ở mốc nào.
 :::
 
 ## Ghi chú lịch sử
 
-**Ba triệu, rồi một chứng minh.** Năm 1845 Joseph Bertrand phát biểu rằng với mọi $n$ lớn hơn 3 có một số nguyên tố giữa $n$ và $2n-2$. Ông đã thử với mọi số dưới ba triệu, nhưng không có chứng minh. Năm 1850 Pafnuty Chebyshev đưa ra chứng minh đầy đủ đầu tiên. Bertrand xem xét ba triệu trường hợp, còn Chebyshev không cần xem trường hợp nào. Cái chuỗi và bức tường trong chuyện này cũng khác nhau như vậy. Chuỗi dài đến đâu cũng dừng ở ngôi nhà cuối cùng.
+**Ba triệu, rồi một chứng minh.** Năm 1845 Joseph Bertrand phát biểu rằng với mọi $n$ lớn hơn 3 có một số nguyên tố giữa $n$ và $2n-2$. Ông đã thử với mọi số dưới ba triệu, nhưng không có chứng minh. Năm 1850 Pafnuty Chebyshev đưa ra chứng minh đầy đủ đầu tiên. Bertrand xem xét ba triệu trường hợp, còn Chebyshev không cần xem trường hợp nào. Cái chuỗi và bức tường trong truyện này cũng khác nhau như vậy. Chuỗi dài đến đâu cũng dừng ở ngôi nhà cuối cùng.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Joseph Bertrand", MacTutor, và C. Caldwell, "Bertrand's postulate", The PrimePages.*
 

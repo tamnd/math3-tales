@@ -44,7 +44,7 @@ Guess first, and then look here:
 
 With a tenth of the oil one needs little more than twice as many fillings. The dark places all lie near the beginning of the road, where a tenth of the way is only a few steps.
 
-A program looked for more such places up to stone 1,000,000 and found none. That is a search and no proof. From tale 10.8 we know that for each of these amounts there is a last dark place somewhere, because the quotient of neighbouring houses goes to 1. That theorem does not tell us where it is. Only for the whole amount do we have a full proof that no place is dark, and this is the one with the wall and the bricks.
+A program looked for more such places up to stone 1,000,000 and found none. That is a search and no proof. From tale 10.8 we know that for each of these amounts the dark places come to an end somewhere, because the quotient of neighbouring houses goes to 1. That theorem does not tell us where it is. Only for the whole amount do we have a full proof that no place is dark, and this is the one with the wall and the bricks.
 
 ### Second experiment: three bowls
 

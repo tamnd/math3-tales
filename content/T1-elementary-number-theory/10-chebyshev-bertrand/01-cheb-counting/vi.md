@@ -7,7 +7,7 @@ by: "Người ở ngôi nhà bên mốc 113"
 
 Từ một số nguyên tố đến số nguyên tố kế tiếp thì xa bao nhiêu? Cô bé Alice hỏi như vậy. Giáo sư Abel có thói quen không trả lời câu nào mà một con đường trả lời thay được, nên ông với lấy cái mũ.
 
-Sau ngọn đồi cuối cùng của xứ Đồi Chuông có một con đường thẳng tắp, từ ngày có nó tới nay chưa rẽ đi đâu bao giờ. Cứ một bước chân lại có một mốc đá, trên mốc khắc số, bắt đầu từ $1$. Bên một số mốc có nhà, trước mỗi nhà có một ngọn đèn. Người thắp đèn là bà Tullakarr, nhỏ nhắn, chừng bảy mươi tuổi, đi đâu cũng vác cái thang trên vai. Bà nói với đèn lễ phép hơn nói với người, vì đèn không ngắt lời ai.
+Sau ngọn đồi cuối cùng của xứ Đồi Chuông có một con đường thẳng tắp, từ ngày làm xong tới nay chưa rẽ đi đâu bao giờ. Cứ một bước chân lại có một mốc đá, trên mốc khắc số, bắt đầu từ $1$. Bên một số mốc có nhà, trước mỗi nhà có một ngọn đèn. Người thắp đèn là bà Tullakarr, nhỏ nhắn, chừng bảy mươi tuổi, đi đâu cũng vác cái thang trên vai. Bà nói với đèn lễ phép hơn nói với người, vì đèn không ngắt lời ai.
 
 "Ai cho phép cất nhà ở mốc nào ạ?" Oliver hỏi.
 
@@ -82,7 +82,7 @@ $$\pi(x)\approx\frac{x}{\log x}.$$
 
 Với 100 mốc, công thức cho 22 nhà, thực ra có 25. Với 1000 mốc là 145, thực ra có 168. Với một triệu mốc là 72 382, thiếu 8 phần trăm. Đoán như thế đã khá, nhưng nhà buôn dầu thì chưa bằng lòng. Vả lại một cái bảng khớp số chưa phải là một lý do. Chương này sẽ đi tìm lý do, và đến cuối chương ta sẽ biết dấu $\approx$ ở đây được phép mang nghĩa gì.
 
-Công thức không nói gì về một mốc riêng lẻ. Nó cũng không hứa rằng trăm sau bao giờ cũng ít nhà hơn trăm trước. Trong mười trăm đầu tiên có 25, 21, 16, 16, 17, 14, 16, 14, 15 và 14 nhà. Trăm thứ năm nhiều hơn trăm thứ tư, mà chẳng ai làm gì sai cả.
+Công thức không nói gì về một mốc riêng lẻ, cũng không hứa rằng trăm sau bao giờ cũng ít nhà hơn trăm trước. Trong mười trăm đầu tiên có 25, 21, 16, 16, 17, 14, 16, 14, 15 và 14 nhà. Trăm thứ năm nhiều hơn trăm thứ tư, mà chẳng ai làm gì sai cả.
 
 ![Hình 5. Số nhà trong từng trăm, từ trăm thứ nhất đến trăm thứ mười. Các cột thấp dần, nhưng không phải lần nào cũng thấp hơn. Vạch đứt là con số mà logarit dự đoán.](figs/05-vi.svg)
 
@@ -98,7 +98,7 @@ Tổng thứ hai treo cân cả ở một số mốc trồng bắp cải. Mốc 
 
 $$\psi(10)=\log(2^3\cdot3^2\cdot5\cdot7)=\log2520\approx7{,}83.$$
 
-Mà 2520 là số nhỏ nhất chia hết cho tất cả các số 1, 2, 3, ..., 10. Phải có ba thừa số 2 vì có số 8, phải có hai thừa số 3 vì có số 9. Vậy $\psi(x)$ là logarit của bội chung nhỏ nhất của mọi mốc đến $x$. Người xứ Đồi Chuông gặp số nào cũng hỏi nó chia hết cho gì, nên con số này đối với họ là chỗ quen.
+Mà 2520 là số nhỏ nhất chia hết cho tất cả các số 1, 2, 3, ..., 10. Phải có ba thừa số 2 vì có số 8, phải có hai thừa số 3 vì có số 9. Vậy $\psi(x)$ là logarit của bội chung nhỏ nhất của mọi mốc đến $x$. Người xứ Đồi Chuông gặp số nào cũng hỏi số ấy chia hết cho gì, nên con số này đối với họ là chỗ quen.
 
 ![Hình 6. Hai tổng quả cân đến mốc 100. Cả hai cầu thang đều bám sát đường xám, là đường mà mỗi mốc tính đúng là 1.](figs/06-vi.svg)
 
@@ -156,7 +156,7 @@ Oliver gỡ tấm biển xuống rồi viết lên mặt sau:
 
 Cách đọc các ký hiệu: chữ $p$ dưới dấu tổng luôn chỉ một số nguyên tố, và $p\le x$ nghĩa là "mọi số nguyên tố không vượt quá $x$". Dưới dấu tổng thứ hai là mọi lũy thừa của số nguyên tố không vượt quá $x$, với $k$ là $1,2,3,\dots$ Dấu $\lfloor x\rfloor$ là phần nguyên của $x$, tức bỏ hết phần sau dấu phẩy. Còn $n!$ là tích các số từ 1 đến $n$.
 
-Vì sao $n!+d$ chia hết cho $d$ khi $d$ là một trong các số $2,\dots,n$? Vì cả hai số hạng đều chia hết cho $d$. Mà $n!+d$ lớn hơn $d$, nên nó là hợp số. Dòng cuối trong khung chưa phải định lý. Nó chỉ ghi lại điều ta đã thấy, và dấu $\approx$ còn đợi một nghĩa chính xác.
+Vì sao $n!+d$ chia hết cho $d$ khi $d$ là một trong các số $2,\dots,n$? Vì cả hai số hạng đều chia hết cho $d$. Mà $n!+d$ lớn hơn $d$, nên là hợp số. Dòng cuối trong khung chưa phải định lý. Dòng ấy chỉ ghi lại điều ta đã thấy, và dấu $\approx$ còn đợi một nghĩa chính xác.
 
 ## Sổ tay của Alice
 
