@@ -32,7 +32,7 @@ Hãy xếp chồng sách từ trên xuống. Mẹo nằm ở đó, vì xếp t�
 
 ![Hình 1. Bốn quyển sách dài 24 cm. Chúng nhô ra 12, 6, 4 và 3 cm, và dưới quyển trên cùng không còn mặt bàn.](figs/01-vi.svg)
 
-Quyển trên cùng nhô ra $25$ xen-ti-mét mà chỉ dài $24$. Vậy là được, cả quyển nằm hẳn ngoài mép bàn. (Nhớ kéo mỗi quyển lùi lại $2$ mi-li-mét, không thì chỉ một làn gió là đổ. Khi ấy còn $24{,}2$ xen-ti-mét, vẫn đủ.)
+Quyển trên cùng nhô ra $25$ xăng-ti-mét mà chỉ dài $24$. Vậy là được, cả quyển nằm hẳn ngoài mép bàn. (Nhớ kéo mỗi quyển lùi lại $2$ mi-li-mét, không thì chỉ một làn gió là đổ. Khi ấy còn $24{,}2$ xăng-ti-mét, vẫn đủ.)
 
 Vì sao lại là $\frac12,\frac14,\frac16,\frac18$? Phần chồng sách bên trên phải có điểm giữa nằm đúng trên mép quyển kế dưới. Giả sử ba quyển đã có điểm giữa ở đó, và bạn đặt quyển thứ tư xuống dưới. Điểm giữa của riêng quyển này nằm lùi vào trong nửa chiều dài. Bốn quyển chia nhau cái nửa ấy, nên điểm giữa chung lùi vào $\frac18$, và bạn được đẩy cả chồng ra đúng chừng ấy. Các bước này bằng một nửa của $1,\frac12,\frac13,\frac14,\ldots$, mà tổng của những số ấy vượt mọi con số. Có đủ sách thì muốn nhô ra bao xa cũng được. Chỉ có điều chậm lắm: ra hai chiều dài phải có $31$ quyển, ra ba chiều dài phải có $227$ quyển. Một bộ bài $52$ lá ra được $2{,}27$ chiều dài, nếu không ai ho.
 
@@ -75,7 +75,7 @@ Lời giải nằm dưới phần câu đố, và trong đó có một điều b
 
 1. Trên tường ghim bốn tờ hóa đơn. Dòng thứ $n$ của chúng ghi lần lượt: $\frac1{n+10}$, rồi $\frac1{n(n+1)}$, rồi $\frac n{3^n}$, rồi $\frac n{n+1}$. Tờ nào có tổng? Mỗi tờ chỉ cần nêu một lý do.
 2. Máy tính hiện $0{,}272727\ldots$. Người ta đã bấm phân số nào? Hãy viết số này thành một chuỗi hình học.
-3. Một con kiến bò trên sợi dây cao su dài $1$ mét. Mỗi giây kiến bò được $1$ xen-ti-mét. Sau mỗi giây, có người kéo cả sợi dây dài thêm $1$ mét, và kiến bị mang theo. Kiến có bao giờ tới đầu kia không?
+3. Một con kiến bò trên sợi dây cao su dài $1$ mét. Mỗi giây kiến bò được $1$ xăng-ti-mét. Sau mỗi giây, có người kéo cả sợi dây dài thêm $1$ mét, và kiến bị mang theo. Kiến có bao giờ tới đầu kia không?
 4. Ở một quầy hội chợ, người ta tung đồng xu cho đến khi ra mặt ngửa. Nếu mặt ngửa ra ở lần thứ $n$ thì được $n$ đồng. Trung bình được $\frac12+\frac24+\frac38+\frac4{16}+\cdots$. Đó là bao nhiêu? (Dùng các đường xiên: $1+2x+3x^2+\cdots=\frac1{(1-x)^2}$.)
 5. Chuỗi $1-\frac13+\frac15-\frac17+\cdots$ có tổng $\frac\pi4$. Theo mức chặn của cánh cổng, bao nhiêu số hạng là đủ để sai số không quá $\frac1{1000}$?
 6. Hóa đơn $1-1+\frac12-\frac12+\frac13-\frac13+\cdots$ có tổng $0$. Có người cứ lấy hai phiếu thu rồi một phiếu hoàn: $1+\frac12-1+\frac13+\frac14-\frac12+\cdots$. Tổng có còn là $0$ không?

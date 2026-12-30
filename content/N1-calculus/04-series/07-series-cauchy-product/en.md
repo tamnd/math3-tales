@@ -1,7 +1,7 @@
 ---
 title: A Table without Edges
 form: 2
-quote: "Oliver has paid for the first row. The first row has no end. Please keep his tea warm."
+quote: "Oliver is paying for the first row. The first row has no end. Please keep his tea warm."
 by: "A note on the kitchen door of Dolsemm"
 ---
 

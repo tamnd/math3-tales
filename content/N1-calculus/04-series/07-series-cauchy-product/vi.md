@@ -1,7 +1,7 @@
 ---
 title: Chiếc bàn không có mép
 form: 2
-quote: "Oliver đang trả tiền hàng gạch đầu tiên. Hàng này không có viên cuối. Làm ơn giữ trà nóng cho cậu ấy."
+quote: "Oliver đang trả tiền hàng đá đầu tiên. Hàng này không có phiến cuối. Làm ơn giữ trà nóng cho cậu ấy."
 by: "Mẩu giấy dán trên cửa bếp nhà bác Dolsemm"
 ---
 
