@@ -1,211 +1,161 @@
 ---
 title: Vương quốc nằm trong vương quốc
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Tối thứ Bảy, một trăm ngọn đèn điện sẽ chiếu tranh trên quảng trường, và cô Eleanor sẽ chơi piano theo. Cô Clara cộng các bức tranh trên giấy rồi mới vặn đèn, vì con số thì không dừng ở mười, còn đèn thì có. Thế nên một danh sách một trăm con số là một vector. Tối thứ Hai cô mang về một bó thư. Hội nào trong làng cũng đòi một loại tranh của riêng mình.
+Trang bốn mươi trong tập bản đồ của giáo sư Abel vẽ một vương quốc có đúng một người dân. Người ấy vừa làm vua, vừa nấu bếp, vừa đứng xếp hàng ở cửa khẩu.
+
+Trang này Oliver thích nhất. Vương quốc tí hon nằm gọn trong lòng một vương quốc lớn. Nó có cờ riêng, tem thư riêng, còn quốc huy là một chữ số $0$ tròn trĩnh trên nền trống. Thật ra cậu lật đến trang bốn mươi trong lúc tìm chuyện khác. Ba người đang bàn về cặp đèn của bác thợ làm bánh, một đỏ một lục, hai núm vặn buộc chung vào một cái que.
+
+Nếu bỏ các chốt chặn đi thì cặp đèn sống trong thế giới $\mathbb R^2$. Điểm $(x;y)$ nghĩa là đèn đỏ sáng mức $x$, đèn lục sáng mức $y$. Cái que chỉ cho phép những điểm có $x=y$, và những điểm ấy nằm trên một đường thẳng. Đường thẳng này có đáng được một trang riêng trong tập bản đồ không?
+
+![Hình 1. Một vương quốc nằm trong một vương quốc. Ai sống trong U thì cũng sống trong V.](figs/01-vi.svg)
+
+## Qua biên giới thì mang theo được gì
+
+Một phần $U$ của thế giới $V$ được gọi là **không gian con** của $V$ nếu tự nó cũng là một thế giới, *với đúng phép cộng và phép nhân* của $V$. Mấy chữ cuối không thừa đâu. Những chiếc kính lúp ở truyện đầu là các số dương, mà số dương là một phần của các số thực. Nhưng ở đó $2$ với $3$ thành $6$, còn ở đây thành $5$. Ngăn kéo kính lúp là một thế giới, nhưng không phải là không gian con của $\mathbb R$.
+
+Với mỗi phần của mỗi thế giới lại phải kiểm tra đủ mười điều luật sao? Oliver nhẩm tính số việc rồi đứng dậy mặc áo khoác. Nhưng giáo sư bảo cậu đọc kỹ xem các điều luật nói gì. Điều 2 nói $\mathbf u+\mathbf v=\mathbf v+\mathbf u$ với *mọi* vector của $V$. Vector của $U$ cũng nằm trong số ấy, và chẳng ai hóa thành người khác chỉ vì có một đường biên vẽ quanh mình. Vậy điều 2 khỏi phải kiểm tra lại. Điều nào chỉ so sánh hai kết quả với nhau thì cũng thế. Đường biên chỉ gây hại được một kiểu: bỏ sót ở ngoài một người mà ta cần.
+
+| Điều | Nội dung | Trong phần $U$ |
+|---:|---|---|
+| 1 | Tổng có mặt | phải kiểm tra |
+| 2, 3, 7, 8, 9, 10 | Hai cách tính cho cùng kết quả | có sẵn từ $V$ |
+| 4 | Vector $\mathbf 0$ có mặt | phải kiểm tra |
+| 5 | Vector đối có mặt | suy ra từ điều 6 |
+| 6 | Các bội có mặt | phải kiểm tra |
+
+Điều 5 được miễn, vì vector đối của $\mathbf v$ là $(-1)\mathbf v$ như ta đã chứng minh ở truyện đầu, và đó là một bội của $\mathbf v$. Thế là biên giới chỉ cần ba cổng. *Vector-không đã ở trong chưa? Tổng nào cũng ở trong chứ? Bội nào cũng ở trong chứ?*
+
+![Hình 2. Ba cổng. Phần nào qua được cả ba thì là không gian con.](figs/02-vi.svg)
+
+Cặp đèn của bác thợ bánh vào trước. Vector $\mathbf 0=(0;0)$ có hai số bằng nhau. Tổng của $(r;r)$ và $(s;s)$ là $(r+s;r+s)$, còn $a$ lần $(r;r)$ là $(ar;ar)$. Lần nào hai số cũng bằng nhau. Đường thẳng ấy là một không gian con, và cái que được một trang riêng.
+
+## Oliver giữ con dấu
+
+Mọi người đồng ý để Oliver gác cổng, vì con dấu là do cậu tìm thấy. Hồ sơ đầu tiên là của hai con phố: trục $x$ và trục $y$ gộp lại. Vector-không đã ở trong, ngay chỗ ngã tư. Các bội cũng đều ở trong, vì một mũi tên nằm dọc theo phố thì kéo giãn bao nhiêu vẫn nằm dọc theo phố. Đến phần tổng, Oliver thử vài ví dụ. $(2;0)+(1;0)=(3;0)$, tốt. Cậu thử năm mươi cặp, cặp nào cũng lấy từ một con phố, và cặp nào cũng tốt. Cậu đóng dấu cái cộp. Khi ấy cô bé Alice mới bảo: "Bây giờ lấy mỗi phố một người xem nào."
+
+$$(1;0)+(0;1)=(1;1)$$
+
+Ở $(1;1)$ chẳng có phố nào, chỉ có đồng cỏ.
+
+::: {.verse}
+**Người gác cổng**
+
+| Cậu ngồi đóng dấu tự hào,
+| Cộng năm mươi cặp, cặp nào cũng xong.
+| Bỗng đâu hai vị thong dong,
+| Người từ phố dọc, người trong phố ngang.
+| Cộng vào, ra giữa cỏ hoang.
+| Cậu buông con dấu, khóc vang một hồi.
 :::
 
-Có mười một bức thư, và chín bức được gạch chân bằng mực đỏ.
+Ướt một chiếc khăn tay, nhưng học được một điều. Muốn từ chối một hồ sơ, chỉ cần một ví dụ hỏng. Còn ví dụ tốt thì dù có một triệu cái cũng chưa đủ để nhận, vì cặp tiếp theo vẫn có thể hỏng. Muốn nhận, ta phải lập luận bằng chữ, như với $(r;r)$ và $(s;s)$, bởi một chữ thay được cho mọi con số cùng một lúc.
 
-Tám giờ sáng thứ Ba, những người viết thư đã đứng trước xưởng của cô Clara. Hàng người vòng một vòng quanh cái máy bơm nước. Cô Clara đã kéo mành xuống, và đang ngồi dưới gầm bàn với một tách trà, vì từ ngoài đường không ai nhìn thấy gầm bàn.
+Từ đó Oliver gác cổng rất nghiêm. Đây là sổ của cậu trong ngày.
 
-"Cô không từ chối họ được," cô nói. "Cô sống ở đây mà."
+| Hồ sơ trong mặt phẳng | Cổng 1: vector $\mathbf 0$ | Cổng 2: tổng | Cổng 3: bội |
+|---|:---:|:---:|:---:|
+| Hai con phố | qua | trượt: $(1;0)+(0;1)$ | qua |
+| Góc phần tư $x\geq0$, $y\geq0$ | qua | qua | trượt: $(-1)\cdot(1;1)$ |
+| Hình tròn bán kính $2$, kể cả vành | qua | trượt: $(2;0)+(2;0)$ | trượt: $5\cdot(1;0)$ |
+| Đường thẳng $x+y=1$ | trượt | trượt: $(1;0)+(0;1)$ | trượt: $0\cdot(1;0)$ |
+| Tập hợp rỗng, không một ai | trượt | qua | qua |
 
-"Thế thì cô cứ đồng ý ạ," Oliver nói. Cậu đã chui vào ngồi cạnh cô.
+![Hình 3. Bốn hồ sơ đầu, mỗi hồ sơ một lý do bị trả lại. Mũi tên đen thì ở trong, còn cái gì màu cam là ở ngoài.](figs/03-vi.svg)
 
-"Đồng ý hết ư? Nghe này. Một bức tranh của Hội Soi Gương hiện lên trên quảng trường. Rồi cô chồng bức thứ hai lên, lấy bức thứ nhất đi, làm nó mờ bớt, rồi sáng thêm, theo tiếng đàn cô Eleanor. Nếu lúc đầu là tranh soi gương, lúc cuối cũng là tranh soi gương, mà ở giữa lại thành *con nhím*, thì cả hội sẽ kéo đến đây."
+Bảng này cho thấy không bỏ được cổng nào. Hai con phố chỉ bị cổng thứ hai chặn, góc phần tư chỉ bị cổng thứ ba chặn. Hồ sơ cuối cùng là một mảnh đất trống, tức là tập hợp rỗng. Ở cổng hai và cổng ba không tìm ra ai phạm luật, đơn giản vì chẳng có ai. Chỉ cổng thứ nhất nhận ra rằng vương quốc này không có vua. Còn nếu trong $U$ đã có người ở thì cổng thứ nhất rất dễ qua, vì $0\mathbf v=\mathbf 0$ cũng là một bội.
 
-Vậy là một bức tranh đúng loại thì chưa đủ. Cô Clara làm gì với nó thì kết quả cũng phải đúng loại. Cuốn sách của bà Linnet cũng đang ở dưới gầm bàn. "Mười điều luật," cô nói. "Mười một hội. Thế là một trăm mười việc phải kiểm tra, mà hôm nay cô chưa treo được ngọn đèn nào."
+## Hai câu lạc bộ và một cái bánh
 
-Alice đang nằm sấp, đọc nhờ chút ánh sáng lọt dưới mành. "Điều thứ hai thì cô khỏi phải kiểm tra," cô bé nói chậm rãi. "Với tranh *nào* thì thứ tự cũng không quan trọng. Thế thì với tranh của họ cũng vậy. Họ đều sống trong thế giới lớn, mà ở đó thì chuyện ấy xong rồi." Cô lần ngón tay xuống trang giấy và gạch từng điều luật một vào không khí. Trong mười điều chẳng còn lại mấy. "Cô chỉ phải xem có ai *rơi ra ngoài* không. Khi cộng. Và khi nhân."
+Trong thế giới các đa thức $\mathcal P_2$, Alice và Oliver mỗi người mở một câu lạc bộ. Hãy coi hệ số đứng trước $1$ là số bánh ngọt. Trong câu lạc bộ của Alice không ai có bánh, nên hội viên là các đa thức $bx+cx^2$. Trong câu lạc bộ của Oliver mỗi người có đúng một cái, nên hội viên là $1+bx+cx^2$.
 
-"Với lại xem có bức tranh tối không," lát sau cô nói thêm. "Lễ hội bắt đầu trong bóng tối và kết thúc trong bóng tối. Bức tranh tối mà không ở trong hội thì họ còn chẳng bắt đầu được."
+Câu lạc bộ của Alice qua cả ba cổng, vì không bánh cộng không bánh vẫn là không bánh. Câu lạc bộ của Oliver họp buổi đầu ngay hôm ấy. Hai hội viên $1+x$ và $1+2x$ được giới thiệu với nhau, rồi đem cộng, ra $2+3x$. Đó là một người có hai cái bánh, mà câu lạc bộ chỉ nhận người có đúng một cái. Lấy hai hội viên nào cũng thế, vì một cái với một cái là hai. Ở câu lạc bộ này, chẳng tổng nào được vào.
 
-Cô Clara đặt tách trà xuống. "Ba câu hỏi," cô nói. "Trước trưa cô làm xong." Cô kéo mành lên nhanh đến nỗi người đứng đầu hàng giật nảy mình.
+![Hình 4. Ở câu lạc bộ không bánh, tổng nào cũng là hội viên. Ở câu lạc bộ một bánh, tổng nào cũng có hai cái.](figs/04-vi.svg)
 
-## Ba câu hỏi
+Với các phương trình, chuyện cũng y như thế, và vì vậy hai câu lạc bộ này mới đáng nhớ. Hãy xét những điểm trong không gian có $x+y+z=0$. Cộng hai điểm như thế, vế trái thành $0+0=0$. Nhân một điểm với $a$, vế trái thành $a\cdot0=0$. Vậy mặt phẳng ấy là một không gian con. Những điểm có $x+y+z=1$ cũng tạo thành một mặt phẳng, song song với mặt phẳng kia. Nhưng với tổng của hai điểm thì vế trái là $1+1=2$, và tổng nằm ở một tầng khác.
 
-Hội Soi Gương vào trước tiên. Hội có mười bốn người, và mỗi bên đứng bảy người. Họ muốn những bức tranh có nửa trái là hình phản chiếu của nửa phải.
+![Hình 5. Các điểm có x + y + z bằng 0, 1 và 2 là ba tầng song song, nhìn từ bên cạnh và hơi chếch từ trên xuống. Hai mũi tên lên tầng 1 có tổng lên đến tầng 2.](figs/05-vi.svg)
 
-"Bức tranh tối có soi gương không ạ?" Alice hỏi. Trái tối, phải tối. Có. Cô Clara cộng hai bức của họ, và tổng vẫn trái phải như nhau, vì hai bên cùng được cộng như nhau. Cô nhân một bức với một nửa, rồi với trừ một. Bên phải làm gì thì bên trái làm nấy.
+Nếu có nhiều phương trình mà vế phải nào cũng bằng $0$ thì lập luận trên dùng được cho từng phương trình. Vì vậy tập nghiệm của một hệ có toàn số $0$ ở vế phải luôn là không gian con. Chỉ cần một vế phải khác $0$ thì hỏng ngay, vì $\mathbf 0$ không phải là nghiệm của phương trình ấy.
 
-"Chấp thuận," cô Clara nói, và mười bốn người cùng cúi chào một lúc.
+## Mọi vương quốc của mặt phẳng
 
-![Hình 1. Tám giờ sáng thứ Ba. Hàng người trước xưởng cô Clara, và ánh sáng lọt dưới tấm mành.](figs/1-queue.svg)
+Mặt phẳng có bao nhiêu không gian con? Oliver chờ đợi một chương thật dày. Lấy một không gian con $U$ của $\mathbb R^2$. Trong $U$ chắc chắn có $\mathbf 0$. Có thể chẳng còn ai khác, và khi ấy ta có trang bốn mươi: $\mathbf 0+\mathbf 0=\mathbf 0$, $a\mathbf 0=\mathbf 0$, cả ba cổng qua gọn trong một buổi sáng.
 
-Thứ hai là Hội Vui Vẻ. Hội viên không muốn thấy con số nào dưới không, dù chỉ ở trên giấy. Bức tranh tối thì không sao, và hai bức vui vẻ cộng lại thành một bức còn vui vẻ hơn. Cô Clara đã giơ con dấu lên.
+::: {.verse}
+**Trang bốn mươi**
 
-"Nhân với trừ một," Alice nói.
-
-Mọi người cùng nhìn tờ giấy. Khi cô Clara lấy một bức tranh đi, cô cộng thêm bức đối của nó, mà bức đối của một thứ vui vẻ thì với hội ấy là tận thế. Ông chủ tịch hỏi có thể đừng lấy tranh đi được không. "Thế thì chúng ở trên đó mãi, bức nọ chồng lên bức kia," cô Clara nói. "Đến mười giờ là bác có một bầu trời trắng xóa." Ông lắc đầu đi về.
-
-Thứ ba là hội ném ky. Họ chơi trên hai đường ném, và hai đường ấy cắt nhau. Người ở đường này đòi tranh sọc ngang, người ở đường kia đòi tranh sọc dọc. Họ cãi nhau suốt đêm, rồi viết vào thư: *Sọc ngang hoặc sọc dọc, miễn là sọc.*
-
-"Được đấy," Oliver nói. "Để cháu làm hội này." Cậu làm nhanh lắm. Bức tranh tối có những sọc số không theo cả hai chiều. Ba lần một bức tranh sọc là một bức tranh sọc, trừ một lần cũng thế. "Chấp thuận!" cậu hô.
-
-"Anh đã cộng đâu," Alice nói.
-
-"Anh cộng rồi. Ngang với ngang là ngang."
-
-Cô lấy mỗi loại một bức, chồng lên nhau. Ra một tấm khăn trải bàn.
-
-![Hình 2. Ba hội và ba phép tính. Tranh soi gương vẫn là tranh soi gương. Lấy đi thì xuống dưới số không. Còn sọc ngang với sọc dọc thì ra khăn trải bàn.](figs/2-clubs.svg)
-
-Mỗi đường ném thì có thể có một loại tranh riêng, cô Clara bảo, nhưng "hoặc" thì không phải là một loại. Hội ném ky quay về quảng trường cãi nhau tiếp.
-
-## Sắc lệnh
-
-Mười một giờ, ông trưởng làng đi qua mặt hàng người, vì ông không xếp hàng bao giờ. Ông tự tay mở tờ giấy ra. *Ngọn đèn phía trên ghế của tôi,* trong đó viết, *ở nấc mười. Luôn luôn.*
-
-"Một ngọn thôi," ông nói. "Chín mươi chín ngọn kia muốn làm gì thì làm. Tôi thấy thế là khiêm tốn."
-
-Nghe thì khiêm tốn thật. Ông không đòi sọc, cũng không đòi gương. Bức tranh nào trên đời cũng có thể làm cho hợp, chỉ cần vặn một ngọn đèn ấy lên mười.
-
-Sắc lệnh ấy sai ở chỗ nào? Bạn cầm lấy ba câu hỏi và một ngọn đèn. Chỉ cần một thoáng thôi, và một câu trong ba câu là đủ. Hãy quyết định đi đã, rồi đọc tiếp.
-
-::: {.play #clubs}
-![](figs/play-still.svg)
-
-**Một làng chỉ có hai ngọn đèn.** Mỗi điểm trên bản đồ là một bức tranh: sang phải bao nhiêu là ngọn thứ nhất, lên cao bao nhiêu là ngọn thứ hai. Các điểm xanh thuộc về hội. Hãy dời $\mathbf{u}$ và $\mathbf{v}$, cộng chúng, kéo giãn một cái, rồi nói xem hội ấy có phải là một thế giới riêng không. Trên giấy thì vẽ hai đường của một bản đồ, tô màu vài điểm, rồi đưa cho một người đi tìm một tổng hay một bội nằm bên ngoài.
+| Nước nọ có một người
+| Là vua, là lính gác.
+| Đếm dân suốt cả đời
+| Chẳng đếm ra ai khác.
+|
+| Nhân đôi cả nước lên,
+| Cộng đi rồi cộng lại,
+| Sổ vẫn ghi một tên,
+| Ngai vẫn kê một cái.
 :::
 
-"Bác cho cháu xem bức tranh tối được không ạ?" Alice hỏi.
+Nếu còn một người nữa trong $U$, gọi là $\mathbf v$, thì mọi bội của $\mathbf v$ cũng ở đó, và chúng lấp đầy cả đường thẳng đi qua $\mathbf 0$ và $\mathbf v$. Nếu lại thêm $\mathbf w$ nằm ngoài đường thẳng ấy thì mọi tổng $a\mathbf v+b\mathbf w$ cũng ở đó. Cứ đi dọc theo mũi tên thứ nhất bao xa tùy ý, rồi đi dọc theo mũi tên thứ hai, ta đến được bất cứ điểm nào của mặt phẳng. (Truyện sau sẽ tính ra phải đi bao xa theo mỗi mũi tên.) Vậy $U$ là cả mặt phẳng. Không gian con của mặt phẳng là điểm $\mathbf 0$, hoặc một đường thẳng đi qua $\mathbf 0$, hoặc cả mặt phẳng. Đường cong thì không, nửa đường thẳng cũng không.
 
-"Bức tranh tối nào?"
+![Hình 6. Ba loại không gian con của mặt phẳng: điểm 0, một đường thẳng đi qua điểm 0, và cả mặt phẳng.](figs/06-vi.svg)
 
-"Bức mà mọi ngọn đều tắt ấy ạ. Lúc mọi người đi về."
+Ở những thế giới khác, vương quốc con khó nhìn thấy hơn, nhưng vẫn là ba cái cổng ấy.
 
-Ông trưởng làng nghĩ đến quảng trường lúc nửa đêm. Ông thấy một chiếc ghế trống, và trên nó một ngọn đèn sáng ở nấc mười. "Bức ấy thì không cần," ông nói.
+| Thế giới | Một không gian con | Vì sao qua được cổng |
+|---|---|---|
+| $\mathbb R^3$ | đường thẳng hoặc mặt phẳng đi qua $\mathbf 0$ | các phương trình có vế phải bằng $0$, mà $0+0=0$ |
+| Mọi bài hát $\mathcal F(\mathbb R)$ | những bài cứ sau một phút lại lặp lại | tổng hai bài như thế cũng lặp lại |
+| Các bảng $\mathbb R^{4\times4}$ | những bảng có mọi hàng, mọi cột và hai đường chéo cùng một tổng | tổng của các hàng, cột cũng cộng theo |
+| $\mathcal P_2$ | các đa thức không có bánh | không bánh cộng không bánh vẫn là không bánh |
 
-"Mọi ngọn khác đều tắt mà," Alice nói.
+Tìm ra một vương quốc như vậy thì được lợi gì? Nó là một thế giới, nên điều gì đã chứng minh cho mọi thế giới đều đúng ở đó. Và trong lúc cộng với nhân, ta không phải canh chừng biên giới nữa, vì làm gì cũng không ra khỏi nó.
 
-"Còn nếu tôi chồng hai bức của bác lên nhau," cô Clara nói, "thì thành hai mươi." Ông trưởng làng bảo hai mươi thì cũng là sáng hết cỡ. "Ở ngọn đèn thì thế. Trên giấy thì không. Rồi tôi lấy một bức đi, và tôi phải biết mình bớt từ số nào."
+## Con đường đã đi
 
-Tình hình của tờ sắc lệnh xem ra không ổn. Ông trưởng làng chầm chậm cuộn nó lại. Ông không phải người xấu. Ông chỉ biết rằng người ta hay quên ai là người trả tiền mua loa.
+![Hình 7. Từ mười điều luật đến ba cái cổng, rồi đến danh sách đầy đủ của mặt phẳng.](figs/07-vi.svg)
 
-Người không đành lòng nhìn cảnh ấy lại là Oliver. Từ lúc có tấm khăn trải bàn, cậu cứ ngồi ở bậc cửa viết vào sổ. "Bác cần nó *để làm gì* ạ?" cậu hỏi. "Số mười ấy?"
-
-"Để người ta thấy đó là đèn của tôi."
-
-"Thế thì bác đừng nói sáng bao nhiêu. Bác nói sáng hơn đèn của ai." Cậu giơ cuốn sổ lên. "Ai ngồi cạnh bác ạ?"
-
-"Ông thư ký," ông trưởng làng nói.
-
-"*Đèn của trưởng làng luôn sáng gấp đôi đèn của thư ký.*"
-
-Im đến mức nghe được tiếng máy bơm nhỏ giọt. Cô Clara tính. Nếu tất cả đều tối thì hai lần không là không, và bức tranh tối ở trong hội. Nếu cộng hai bức như thế, ông trưởng làng được hai lần cái này với hai lần cái kia, tức là hai lần của tổng. Nhân với trừ một, nhân với một nửa, lần nào cũng là gấp đôi.
-
-"Nhờ số không đấy," Alice nói. Cô đang nhìn qua vai cô Clara. "Sắc lệnh thứ nhất bảo đèn của bác *là mười*. Cái này thì bảo đèn của bác bớt hai lần đèn ông thư ký *là không*. Bên phải mà là số không thì cộng bao nhiêu cũng được, nó vẫn là số không."
-
-"Chấp thuận," cô Clara nói, và đóng dấu.
-
-"Luôn gấp đôi," ông trưởng làng nói. Ông nói lại lần nữa. Rồi ông đi tìm ông thư ký, dặn ông ấy giữ gìn cái đèn cho cẩn thận.
-
-![Hình 3. Cũng những hội ấy ở một làng chỉ có hai ngọn đèn, vẽ trên bản đồ. Từ trái sang phải: Hội Soi Gương, sắc lệnh thứ nhất, Hội Vui Vẻ, hội ném ky, và sắc lệnh thứ hai. Dấu đỏ là chỗ có người rơi ra ngoài.](figs/3-map.svg)
-
-Đến trưa thì hết người xếp hàng. Còn lại một bức thư chẳng ai đến bênh vực. Nó là của bác Henry ở đài thiên văn, và rất ngắn. *Xin cho tối. Tất cả, và suốt đêm.*
-
-Họ nhìn nhau. Một hội chỉ có một bức tranh! "Tối cộng tối là tối," Alice nói. "Mười lần tối là tối." Nó qua cả ba câu hỏi chẳng vất vả gì, và cô Clara đành phải chấp thuận. Cô ghi thêm bên dưới là trong bao lâu.
+Bác thợ bánh nhận được giấy chứng nhận cho cặp đèn, có đóng dấu hẳn hoi. Oliver vẫn còn mực, và cậu bắt đầu nghĩ ngược lại. Từ đầu đến giờ, đường biên đều được vẽ trước, rồi người gác mới xem ai ở bên trong. Giả sử chưa có đường biên nào, mà chỉ có một mũi tên $(2;1)$ xách va li đến gõ cửa. Cho mũi tên ấy vào thì phải cho những ai vào theo?
 
 ## Bí mật toán học
 
-Một **không gian con** của không gian vector $V$ là một phần $W$ của nó mà tự nó cũng là một không gian vector, với cùng phép cộng và cùng phép nhân ấy. Bạn không phải kiểm tra mười điều luật. Ba câu hỏi là đủ:
+> **Định nghĩa.** Một tập hợp con $U$ của không gian vector $V$ là **không gian con** nếu $U$ là không gian vector với phép cộng và phép nhân với số của $V$.
+>
+> **Định lý.** Một tập hợp con $U$ của không gian vector thực $V$ là không gian con khi và chỉ khi
+>
+> 1. $\mathbf 0\in U$,
+> 2. $\mathbf u+\mathbf v\in U$ với mọi $\mathbf u,\mathbf v\in U$,
+> 3. $a\mathbf u\in U$ với mọi $a\in\mathbb R$ và $\mathbf u\in U$.
+>
+> **Định lý.** Tập nghiệm $\mathbf x\in\mathbb R^n$ của hệ $A\mathbf x=\mathbf b$ là không gian con của $\mathbb R^n$ khi và chỉ khi $\mathbf b=\mathbf 0$.
 
-1. $\mathbf{0}$ có ở trong $W$ không?
-2. Nếu $\mathbf{u}$ và $\mathbf{v}$ ở trong $W$ thì $\mathbf{u}+\mathbf{v}$ có luôn ở trong $W$ không?
-3. Nếu $\mathbf{u}$ ở trong $W$ và $c$ là một số thì $c\,\mathbf{u}$ có luôn ở trong $W$ không?
+Cách đọc: **tập hợp con** là một phần, có thể rỗng mà cũng có thể là tất cả. "Khi và chỉ khi" nói hai điều: ba điều kiện ấy là đủ, và không được thiếu điều kiện nào. Khi điều kiện 2 và 3 đúng, ta nói $U$ **đóng** với phép cộng và phép nhân với số, như ở truyện đầu. $A\mathbf x=\mathbf b$ là cách viết gọn một hệ phương trình, các vế phải gom vào $\mathbf b$.
 
-Các điều luật còn lại được thế giới lớn cho không. Phần tử đối cũng thế, vì nó là $(-1)\,\mathbf{u}$.
+## Sổ tay của Alice
 
-| Hội | Quy tắc | Tối | Tổng | Bội |
-|---|---|---|---|---|
-| Hội Soi Gương | trái = phải | có | có | có |
-| Hội Vui Vẻ | không có gì dưới 0 | có | có | **không** |
-| Hội ném ky | ngang hoặc dọc | có | **không** | có |
-| Sắc lệnh thứ nhất | $x=10$ | **không** | **không** | **không** |
-| Sắc lệnh thứ hai | $x-2y=0$ | có | có | có |
-| Bác Henry | mọi số là 0 | có | có | có |
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Không gian con | Vương quốc nằm trong vương quốc | Làm việc ở thế giới nhỏ với luật cũ |
+| Ba cái cổng | Con dấu sau vector $\mathbf 0$, tổng và bội | Kiểm tra ba lần thay vì mười |
+| Luật có sẵn từ $V$ | Vẽ đường biên không làm ai thành người khác | Hiểu vì sao ba cổng là đủ |
+| Một ví dụ hỏng | $(1;1)$ đứng giữa đồng cỏ | Từ chối một tập hợp chỉ bằng một dòng |
+| Vế phải bằng $0$ | Câu lạc bộ không bánh | Nhìn là biết tập nghiệm có là không gian con hay không |
+| $\{\mathbf 0\}$ | Ông vua ở trang bốn mươi | Không gian con nhỏ nhất của mọi thế giới |
 
-Bạn thấy đấy, câu hỏi nào cũng cần, vì câu nào cũng đã bắt được một người. Lý do cho sắc lệnh thứ hai nằm gọn trong một dòng:
+## Thử nghĩ xem
 
-$$(x+x')-2(y+y')=(x-2y)+(x'-2y')=0+0=0$$
+1. Parabol gồm mọi điểm $(x;x^2)$ có phải là không gian con của mặt phẳng không?
+2. Phần nào của $\mathbb R^3$ dưới đây là không gian con: các điểm có $x=2y$, các điểm có $x\cdot y=0$, các điểm có $x=2y$ và $z=0$?
+3. Trong một bảng $4\times4$, mọi hàng, mọi cột và hai đường chéo đều có tổng $34$. Có người cộng hai bảng như thế. Kết quả có cùng loại không? Vì sao các bảng có tổng $34$ không phải là không gian con, trong khi các bảng có "mọi tổng bằng nhau" thì phải?
 
-Dòng ấy cũng dùng được cho mọi quy tắc cộng vài bội của các con số rồi đặt số không ở bên phải, và cho bao nhiêu quy tắc như thế cùng một lúc cũng được. Trên bản đồ hai ngọn đèn, các vương quốc nằm trong vương quốc là những đường thẳng đi qua điểm không. Trong không gian ba con số thì còn có thêm các mặt phẳng đi qua điểm ấy. Vương quốc nhỏ nhất chỉ có số không, còn lớn nhất là cả thế giới.
-
-## Thử tại nhà: hai nếp gấp bên cửa sổ
-
-Lấy hai tờ giấy mỏng. Gấp đôi mỗi tờ, cắt một hình ở chỗ nếp gấp, rồi mở ra. Bây giờ mỗi tờ là một bức tranh soi gương. Đặt tờ nọ lên tờ kia, nếp gấp trùng nếp gấp, và giơ cả hai lên trước cửa sổ.
-
-![Hình 4. Hai tờ giấy gấp có lỗ. Nếp gấp trùng nếp gấp thì lại ra một bức tranh soi gương. Nếu một tờ bị lệch thì không.](figs/4-folds.svg)
-
-Ở chỗ ánh sáng lọt qua cả hai tờ có một bức tranh mới, và nó trái phải như nhau, dù bạn cắt hình gì đi nữa. Bây giờ đẩy một tờ sang bên chừng một ngón tay. Mỗi tờ vẫn là một bức tranh soi gương, nhưng chúng không còn chung một chiếc gương nữa, và chẳng có gì giữ hai tờ lại với nhau. Một hội cần một quy tắc chung cho tất cả mọi người.
-
-## Câu đố
-
-1. Alice lập một hội cho các đa thức $ax+bx^2$. Oliver lập một hội cho các đa thức $1+ax+bx^2$. Hội nào là một vương quốc?
-2. Một bức tranh ba ngọn đèn có các số $(x,y,z)$, và quy tắc là $x+y+z=0$. Hãy kể hai thành viên không phải bức tranh tối, rồi cộng chúng lại. Hội này có phải là một vương quốc không?
-3. Hội đan len muốn những bức tranh mà con số nào cũng là số nguyên. Họ qua được hai câu hỏi đầu. Họ có qua được câu thứ ba không?
-
-::: answers
-**1.** Hội của Alice. Hội của Oliver thiếu số không, và tổng của hai thành viên thì bắt đầu bằng 2. **2.** Chẳng hạn $(1,-1,0)$ và $(0,1,-1)$, tổng là $(1,0,-1)$. Nó là một vương quốc, vì quy tắc cộng các con số lại và bên phải là số không. Trong không gian, đó là một mặt phẳng đi qua điểm không. **3.** Không. Một nửa của bức tranh có số 5 sẽ có số $2\tfrac12$. Nhiều người thử tổng xong là dừng, và đây là lý do không nên làm thế.
+::: {.answers}
+**Lời giải.** 1. Không. $(1;1)$ nằm trên parabol, còn $2\cdot(1;1)=(2;2)$ thì không, vì $2^2=4$. 2. Phần thứ nhất và phần thứ ba, vì đó là tập nghiệm của các phương trình có vế phải bằng $0$: $x-2y=0$ và $z=0$. Phần thứ hai bị từ chối: $(1;0;0)+(0;1;0)=(1;1;0)$. 3. Mỗi hàng, cột và đường chéo của kết quả có tổng $34+34=68$. Vậy các tổng trong bảng vẫn bằng nhau, nhưng không còn là $34$. Con số $34$ ở đây đóng vai cái bánh duy nhất.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Chỉ hai câu hỏi cũng đủ. Nếu một hội có ít nhất một thành viên $\mathbf{u}$ thì $0\,\mathbf{u}$ là bức tranh tối, và câu hỏi thứ ba đã hỏi đến nó rồi. Nhưng "có số không ở trong đó không?" là cách nhanh nhất để mời ai đó ra ngoài, nên ai cũng hỏi câu ấy trước. Trên những ngọn đèn thật, đèn của ông trưởng làng không phải lúc nào cũng sáng gấp đôi, vì nó dừng ở mười khi ông thư ký ở nấc bảy. Quy tắc đúng ở trên giấy, nơi các bức tranh sống. Còn hội ném ky thì không nhất thiết phải ra về. Vương quốc nhỏ nhất chứa cả hai loại sọc có khá nhiều khăn trải bàn trong đó. Thứ Sáu nó sẽ đến.
+**Ô vuông trong bức tranh khắc.** Ở một góc bức tranh khắc *Melencolia I*, Albrecht Dürer đặt một bảng bốn hàng bốn cột, chứa các số từ $1$ đến $16$. Mỗi hàng, mỗi cột và cả hai đường chéo đều có tổng $34$. Hai số ở giữa hàng cuối, $15$ và $14$, ghép lại thành năm khắc tranh, 1514. Hẳn Dürer chẳng nghĩ gì đến vương quốc. Nhưng nếu bỏ quy định rằng các số phải là từ $1$ đến $16$ thì các bảng có mọi tổng bằng nhau họp thành một không gian con, và ô vuông của ông sống trong đó.
 
-## Trên bến tàu
-
-Oliver đang cọ một cái nồi. "Mình quên cộng," cậu nói với cái nồi.
-
-"Anh cứu ông trưởng làng còn gì," Alice nói.
-
-"Không có anh thì ông ấy cũng ổn. Ông ấy có ghế mà." Nhưng cậu cọ chậm lại một chút.
-
-::: verse
-| Hỏi xem bóng tối có nhà,
-| cộng đôi xem thử có ra khỏi vườn.
-| Kéo dài, lật ngược đủ đường,
-| vẫn còn trong ấy, một phương trời riêng.
-:::
-
-Cô Clara ngồi ở bậc thấp nhất, giày để bên cạnh. Trước mặt cô là bảy bức thư đã đóng dấu. Trông cô chẳng giống người vừa thắng.
-
-"Bây giờ cô biết cô được làm những bức tranh nào," cô nói. "Nhưng cô không biết *làm* chúng thế nào. Một trăm tay vặn! Mà cô có hai tay." Cô giơ hai tay lên. Chúng đen nhẻm, và ngón cái dán một miếng băng. "Rồi trên cổng quảng trường còn phải có một dây đèn. Cái ấy thậm chí không phải tranh. Nó là một đường cong, và cô Eleanor muốn nó chuyển động."
-
-"Một đường cong thì cần mấy tay vặn ạ?" Alice hỏi.
-
-Không ai trả lời. Trên lối mòn sau lưng họ có người vừa đi vừa huýt sáo, mỗi tay cầm một viên gạch.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Có thật đấy · Ba mươi tư, cộng chiều nào cũng thế**
-
-Năm 1514, Albrecht Dürer khắc một bức tranh tên là *Melencolia I*. Trên bức tường sau lưng thiên thần có treo một hình vuông với mười sáu con số. Mỗi hàng, mỗi cột và cả hai đường chéo đều có tổng là 34. Ở giữa hàng dưới cùng là 15 và 14, tức là năm làm tranh. Nếu cộng hai hình vuông như thế, số nào với số nấy, bạn lại được một hình vuông cùng loại. Vậy những hình vuông này là một vương quốc, miễn là bạn chỉ đòi các tổng *bằng nhau*. Nếu đòi tổng phải là 34 thì bạn mắc lỗi của ông trưởng làng.
-
-*Nguồn: MathWorld, bài về hình vuông kỳ ảo của Dürer; MacTutor, "Albrecht Dürer".*
-:::
-
-::: card
-**Chuyện xảy ra thế nào? · Một nước trong một nước trong một nước**
-
-Trong thị trấn Baarle của Hà Lan có 22 mảnh đất của Bỉ, và bên trong những mảnh ấy lại có 7 mảnh của Hà Lan. Chuyện bắt đầu năm 1198. Lãnh chúa Breda trao đất của mình cho Hendrik xứ Brabant, ông này lập tức cho mượn lại, nhưng giữ cho mình những mảnh có người ở và có đóng thuế. Một trong 22 mảnh chỉ là một cánh đồng, và đến năm 1995 người ta mới định xong rằng nó thuộc về Bỉ. Với nhà toán học thì đây không phải là vương quốc trong vương quốc. Cứ đi đủ xa theo một hướng là bạn ra khỏi nó.
-
-*Nguồn: "The Baarle Enclaves", grenspalen.nl.*
-:::
-
-::: links
-**Truyện sau:** 4.4, *Những viên gạch xây nên thế giới*, nơi ba tay vặn là đủ cho mọi đường cong trên cổng, cho đến khi có người muốn thêm một khúc uốn.
-
-**Quay lại:** 4.1, *Những điều luật của một thế giới*. Ở đó phải kiểm tra mười điều luật. Ở đây bảy điều đã có người trả tiền rồi.
-
-**Bưu thiếp từ ga F2** (Nền tảng): *"Oliver thân mến, ở tòa của chúng tôi từng có người mất cả nhà vì chữ HOẶC. Của cháu chỉ là mấy con ky thôi. Hãy đọc những chữ nhỏ trước. Edmund & Sons, chi nhánh Lời Nói Chính Xác."*
-
-**Bưu thiếp từ ga A3** (Đại số): *"Alice thân mến, ở chỗ chúng tôi cũng có nhóm nhỏ trong nhóm lớn, và chúng tôi cũng hỏi ba câu ở cửa. Số không ở đây mang tên khác, nhưng nó phải có mặt. Edmund & Sons, chi nhánh Trường Khiêu Vũ."*
-
-**Trong Math3 Handbook:** A1, mục 4.3, định nghĩa `def:subspace`, định lý `thm:subspace-test`, cùng các ví dụ `ex:subspaces` và `ex:not-subspaces`.
-:::
+*Nguồn: "Albrecht Dürer", MacTutor History of Mathematics Archive, và mục về hình vuông của Dürer trong Wolfram MathWorld.*
