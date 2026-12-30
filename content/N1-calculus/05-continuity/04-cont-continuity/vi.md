@@ -1,250 +1,175 @@
 ---
 title: Nhích ở đây, nhích ở kia
+form: 2
+quote: "Người ta hứa với tôi là nước sẽ giữ ở mức bốn mươi. Chẳng ai nói cho tôi biết bốn mươi thì đứng yên tới cỡ nào."
+by: "Chị vịt, theo chỗ mọi người hiểu được"
 ---
 
-::: sofar
-**Chuyện đã qua.** Bên cái lò có một cây bút viết con sông, và bốn mươi năm nay nét mực của nó chưa nhảy lần nào. Trưa thứ Tư nó nhảy lên tám xăng-ti-mét. Lúc ấy mọi người đều ở trong phòng lạnh, và ở đó hai nhánh sông vẫn đi êm như mọi ngày. Nhưng thứ Bảy này bà thanh tra đến, và bà chỉ xem sổ. Bà sẽ bảo là có người vặn tay quay trên hồ. Tay quay ấy chỉ có một chiếc chìa khóa, và nó treo trên cổ ông Gelsoth.
+Chị vịt làm tổ ở mức bốn mươi mốt xen-ti-mét mà chẳng hỏi ý kiến ai. Cái tổ nằm giữa đám lau sậy ở cái ao cạnh trạm đo nước, còn nước ao đứng ở mức bốn mươi. Vậy là chị còn được đúng một xen-ti-mét.
+
+Ao lấy nước sông qua một cửa cống, và cửa cống đóng mở bằng một bánh xe sắt có chia nấc. Ông Gelsoth có sẵn một bảng cho nó. Khi bánh xe ở nấc $x$, nước ao dừng ở mức $10\sqrt x$ xen-ti-mét.
+
+| Bánh xe, tính bằng nấc | 0 | 1 | 4 | 16 | 25 | 100 |
+|---|---:|---:|---:|---:|---:|---:|
+| Nước ao, tính bằng cm | 0 | 10 | 20 | 40 | 50 | 100 |
+
+![Hình 1. Cái ao cạnh trạm đo nước. Bánh xe ở nấc 16, nước ở mức 40, tổ vịt ở mức 41.](figs/01-vi.svg)
+
+Thế thì bánh xe phải ở yên nấc $16$ cho tới khi trứng nở. Nhưng nước sông cứ đẩy vào cánh cống, sắt thì buổi trưa nóng lên, và trên đời chẳng bàn tay nào đặt được bánh xe vào đúng $16$. Với một chị vịt, đúng đến đâu thì gọi là đủ đúng?
+
+## Bàn tay và mặt nước
+
+Ý đầu tiên của Oliver là không cho mặt nước nhúc nhích một li nào. Cậu quay bánh xe tới chỗ cậu cho là $16$ rồi đo. Ông Gelsoth tinh mắt hơn, đọc trên bánh xe thấy $16{,}1$, còn nước thì ở khoảng $40{,}12$. Oliver làm lại. Lần nào bánh xe cũng lệch đi một chút, và nước cũng thế. Cậu đang đòi một thứ mà không cái ao nào cho được.
+
+Cậu có thể đòi ít hơn. Bàn tay chỉ sai một chút thì mặt nước có chỉ sai một chút không? Chuyện này đem đánh cược được, giống những ván cược quanh sợi dây đồng. Ông Gelsoth ra một sai số cho mặt nước. Alice đáp bằng một khoảng cho bàn tay.
+
+Nể chị vịt, ông ra $1$ xen-ti-mét. Nước được phép ở từ $39$ đến $41$. Bánh xe cho mức $39$ khi ở nấc $\frac{39^2}{100}=15{,}21$ và cho mức $41$ khi ở nấc $\frac{41^2}{100}=16{,}81$. Vậy bàn tay lệch không quá $0{,}79$ nấc là được. Rồi ông ra một mi-li-mét. Bây giờ nước phải ở giữa $39{,}9$ và $40{,}1$, bánh xe phải ở giữa $15{,}9201$ và $16{,}0801$, và Alice đáp $0{,}079$. Sai số nhỏ đi thì cô có khoảng nhỏ hơn, và chẳng bao giờ cô hết khoảng để đáp.
+
+![Hình 2. Mực nước ao ứng với từng vị trí của bánh xe. Dải rộng 1 xen-ti-mét về mỗi phía của 40 được một khoảng quanh 16 lo liệu.](figs/02-vi.svg)
+
+Đó chính là điều chị vịt cần. Hàm số $f$ **liên tục** tại $a$ nếu với mỗi sai số $\varepsilon$ quanh giá trị $f(a)$, ta tìm được một khoảng $\delta$ quanh $a$ mà trong đó mọi giá trị đều gần $f(a)$ đến mức ấy. Ở đây nhích một chút thì ở kia cũng chỉ nhích một chút, và cái chút ở kia được nói ra trước.
+
+## Ba điều phải đúng
+
+Vẫn là ván cược cũ, chỉ đổi hai chỗ. Con số ở giữa không còn là một số phải đi tìm. Nó là giá trị ngay tại chỗ đang xét. Và chính chỗ ấy thì được phép nhìn vào. Vậy liên tục đòi ba điều: có giá trị, có giới hạn, và hai số ấy là một.
+
+$$\lim_{x\to a}f(x)=f(a)$$
+
+Điều nào cũng có thể thiếu. Trên tờ giấy thứ Hai, sợi dây che mất giữa trưa, nên có giới hạn $240$ mà không có giá trị. Nếu coi vết mực cũ là giá trị thì có cả hai, $240$ và $318$, nhưng chúng không bằng nhau. Hôm thứ Sáu, khi cửa đập mở đúng trưa, nước vọt một phát từ $230$ lên $238$, và không có giới hạn nào.
+
+![Hình 3. Ba tờ giấy thiếu một thứ gì đó lúc giữa trưa, và một tờ không thiếu gì.](figs/03-vi.svg)
+
+Tờ thứ tư không thiếu gì. Đó là tờ giấy mà ông Gelsoth đã tháo sợi dây ra. Giá trị đứng đúng vào chỗ mà tất cả các giá trị quanh nó bảo phải đứng, và ở một chỗ như vậy đường cong liên tục.
+
+::: {.verse}
+**Điều kiện của chị vịt**
+
+| Tôi đâu bắt nước nằm yên,
+| Đã là sông phải lúc lên lúc chìm.
+| Nhích chừng một đốt chân chim
+| Thì tôi vẫn ngủ lim dim như thường.
+|
+| Cho sai mấy, nói tỏ tường,
+| Rồi ra giữ bánh, chớ nhường tay ai.
+| Chút này chút nọ chẳng nài,
+| Chỉ lo cả chậu từ ngoài ập sang.
 :::
 
-"Nó có làm được thế không ạ?" sáng thứ Năm Alice hỏi. "Cái tay quay ấy. Nó có làm cho nước nhảy được không?"
+## Vẫn bàn tay ấy, ở chỗ khác
 
-Ông Gelsoth ăn hết một thìa cháo rồi mới trả lời, rồi lại ăn thêm thìa nữa.
+Với chị vịt, bảng số là đủ. Nhưng Alice muốn có một quy tắc cho mọi sai số cùng một lúc. Cái khó là dấu căn. Cô làm với nó điều giáo sư Abel đã làm trên tờ giấy tính mảnh vườn, tức là nhân với tổng của hai căn:
 
-"Ông không biết," ông nói. "Mùa xuân ông vặn, mùa thu ông vặn. Lúc ở trên đó thì ông không thấy cây bút. Lúc ở dưới này thì ông không vặn. Ông chỉ có một mình."
+$$\sqrt x-\sqrt a=\frac{x-a}{\sqrt x+\sqrt a}$$
 
-"Chúng cháu có hai," Oliver nói.
+Phần dưới ít nhất cũng bằng $\sqrt a$. Mực nước bằng mười lần căn, nên nó sai nhiều nhất là $\frac{10}{\sqrt a}$ lần chỗ sai của bàn tay. Ở nấc $16$, con số ấy là $2{,}5$ xen-ti-mét cho mỗi nấc. Khoảng $\delta=\dfrac{\varepsilon\sqrt a}{10}$ lần nào cũng thắng, ở mọi chỗ $a$ lớn hơn $0$. Với $1$ xen-ti-mét ở nấc $16$, quy tắc bảo $0{,}4$ nấc, khắt khe hơn con số $0{,}79$ tìm được lúc trước. Chẳng sao cả. Ván cược cần một khoảng đủ nhỏ, không ai bắt phải tìm khoảng lớn nhất.
 
-Thế là ông Gelsoth nắm sợi dây kéo qua đầu. Nó mắc vào tai ông một cái. Chiếc chìa khóa màu đen, dài bằng bàn tay, và không có nó trông ông nhẹ hơn, mà cũng hơi trống trải. "Một trăm nấc," ông nói. "Bây giờ nó đang ở đấy. Lúc các cháu về thì nó cũng phải ở đấy."
+| Bánh xe ở nấc | Nước ở mức | Quy tắc bảo | Khoảng lớn nhất |
+|---:|---:|---:|---:|
+| 100 | 100 cm | 1 | 1,99 |
+| 16 | 40 cm | 0,4 | 0,79 |
+| 1 | 10 cm | 0,1 | 0,19 |
+| 0 | 0 cm | (không trả lời) | 0,01 |
 
-## Ủng tính theo nửa giờ
+Hãy nhìn cột thứ ba. Dòng nào sai số cũng là $1$ xen-ti-mét, mà mỗi dòng một khoảng khác nhau. Ở trên cao, một bàn tay cẩu thả cũng xong việc. Gần đáy, vẫn bàn tay ấy lại thô quá.
 
-Đường lên hồ ngắn thôi, nhưng tuyết trên đường sâu hơn cổ giày của Oliver. May sao có người gõ cửa. Xứ này cũng có một ông Edmund, và ở xứ này ông đeo quanh cổ năm đôi ủng buộc dây vào nhau. *Edmund & Sons*, trên khay của ông viết thế, *ủng tính theo nửa giờ*.
+Dòng cuối cùng là do Oliver tìm ra, mà không phải trên giấy. Mùa thu người ta đóng cống, ao cạn, và cậu trèo xuống cào lá. Cống đã đóng, cậu nghĩ, thì đây là chỗ duy nhất chẳng ai phải cẩn thận. Cậu dựng cái cào vào bánh xe. Bánh xe nhích một phần tư nấc, còn cậu cứ thế cào tiếp. Một phần tư nấc cho $10\sqrt{0{,}25}=5$ xen-ti-mét nước, vừa đủ đầy hai chiếc giày.
 
-"Hai cu-ron mỗi nửa giờ," ông nói. "Nửa giờ nào đã bắt đầu thì tính là nửa giờ."
+![Hình 4. Cùng một dải rộng 1 xen-ti-mét về mỗi phía, ở bốn chỗ. Càng gần lúc cống đóng, khoảng càng hẹp.](figs/04-vi.svg)
 
-"Thế nếu cháu trễ một phút ạ?" Oliver hỏi.
+Tại $0$, quy tắc của Alice phải chia cho không nên nó im lặng. Nhưng nước vẫn thấp hơn $\varepsilon$ nếu $10\sqrt x<\varepsilon$, nghĩa là nếu $x<\left(\frac\varepsilon{10}\right)^2$. Với một xen-ti-mét thì đó là một phần trăm nấc. Vậy tại $0$ cái ao cũng liên tục, chỉ có điều ở đó phải cẩn thận hơn nhiều. Khoảng tùy theo sai số, và nó còn có thể tùy theo chỗ đang xét.
 
-"Thì nó đã bắt đầu rồi," ông Edmund nói và ghi giờ. Lúc ấy là mười một giờ kém mười lăm.
+Ở số $0$ ta còn thấy một điều nữa: chỉ những vị trí có thật mới được tính. Bánh xe không xuống dưới $0$ được, nên khoảng chỉ trải về một phía. Những chỗ mà hàm số có giá trị gọi là **tập xác định** của nó, và mọi chuyện về tính liên tục chỉ nói trong tập ấy. Bác thợ xay có một bánh xe cũ kêu lách cách, chỉ dừng được ở những nấc nguyên. Cái ao của bác có liên tục tại $16$ không? Alice đáp bằng khoảng nửa nấc. Trong đó có đúng một vị trí, chính là $16$, và ở đó mực nước đúng không sai một sợi tóc. Ván nào cô cũng thắng. Một chỗ không có láng giềng nào ở gần thì chẳng có ai để nói khác nó.
 
-Đôi ủng ấy đóng cho ai đó có bàn chân to hơn hẳn. Oliver leo dốc trong đôi ủng, trông như hai người đang bất đồng với nhau. Alice mở cửa sổ để còn gọi nhau, rồi ngồi xuống cái ghế đẩu trước cái trống. Giáo sư đứng ở cửa, chỗ giữa ấm và lạnh, và chữ nào bị gió cuốn mất thì ông nói lại giúp.
+![Hình 5. Bánh xe kêu lách cách. Trong khoảng nửa nấc quanh 16 không có điểm nào khác.](figs/05-vi.svg)
 
-## Ba nấc
+## Được nhiều cùng một lúc
 
-Tay quay có một mặt số và một cái kim. Từ nấc này sang nấc kia, vành bánh xe đi được hai mươi lăm xăng-ti-mét, và cũng có thể dừng ở giữa hai nấc. Trên cây cột bên cạnh có ai đóng đinh một cái bảng.
+Chẳng lẽ hàm số nào trên đời cũng phải đem ra đánh cược? Các quy tắc về giới hạn làm đỡ gần hết việc. Nếu $f$ và $g$ liên tục tại $a$ thì giới hạn của chúng ở đó bằng giá trị của chúng. Giới hạn của tổng bằng tổng các giới hạn, nên nó cũng bằng giá trị của tổng. Tích cũng vậy, thương cũng vậy nếu giá trị ở dưới khác $0$. Hàm số $x$ thì liên tục, vì khoảng có thể lấy bằng đúng sai số. Một số cố định thì không nhúc nhích bao giờ. Từ hai thứ ấy ta dựng được mọi đa thức, vì thế **đa thức nào cũng liên tục ở mọi chỗ**. Độ lớn $|x|$ cũng liên tục, vì độ lớn của hai số không bao giờ cách nhau xa hơn chính hai số ấy.
 
-| Cửa cống mở, nấc | 0 | 25 | 100 | 225 | 400 |
-|---|---|---|---|---|---|
-| Hồ thêm vào, cm | 0 | 50 | 100 | 150 | 200 |
+Còn thiếu một cách ghép, và cách ấy nằm ngay sau đám lau sậy. Nước ao làm quay một cối xay nhỏ. Khi nước cao $y$ xen-ti-mét, cối quay $\dfrac{y^2}{80}$ vòng mỗi phút, nên ở mức $40$ xen-ti-mét nó quay $20$ vòng. Bánh xe làm nước ao thay đổi, nước ao làm cối xay thay đổi. Bác thợ xay muốn giữ $20$ vòng ấy, lệch dưới $1$ vòng thôi. Bàn tay ở bánh xe phải cẩn thận tới đâu?
 
-"Nó là căn!" Oliver gọi xuống. "Căn của số nấc, nhân mười!"
+Alice bắt đầu từ cuối dây chuyền.
 
-"Bút đang ở hai trăm bốn mươi!" Alice gọi lên. Một trăm bốn mươi là của sông, một trăm là của hồ. "Bây giờ mình cá! Em nói gần bao nhiêu, còn anh nói mấy nấc! Anh vặn lên hay vặn xuống cũng được, miễn là em không thấy bút đi quá một ngón tay!"
+- Cối xay giữ được từ $19$ đến $21$ vòng nếu nước ao cách mức $40$ không quá $0{,}9$ xen-ti-mét.
+- Nước ao cách mức $40$ không quá $0{,}9$ xen-ti-mét nếu bàn tay cách nấc $16$ không quá $0{,}7$ nấc.
 
-"Tám!" Oliver gọi, vì tám nấc vừa đúng một vòng. Cậu vặn. Nặng lắm, vì trục bánh xe đóng băng, và mỗi nấc cậu mất mười lăm giây.
+Khoảng của cỗ máy thứ hai là $0{,}9$. Cô đưa con số ấy cho cỗ máy thứ nhất làm sai số, và cỗ máy thứ nhất đáp bằng khoảng của nó. Một dây chuyền chỉ cần có vậy: **nếu $g$ liên tục tại $a$ và $f$ liên tục tại $g(a)$ thì hàm số ghép $f(g(x))$ liên tục tại $a$**.
 
-"Ra ngoài rồi!" Alice gọi. Cây bút đã lên gần hai ngón tay.
+![Hình 6. Dây chuyền, đọc từ phải sang trái. Sai số của cối xay cho ra một khoảng của nước ao, và khoảng này lại là sai số giao cho bánh xe.](figs/06-vi.svg)
 
-Cậu vặn về rồi thử ba nấc. Lên ba nấc, bút cao hơn một xăng-ti-mét rưỡi. Xuống ba nấc, bút thấp hơn một xăng-ti-mét rưỡi. Mà cậu vặn từ từ thì bút cũng đi từ từ, và ở khoảng giữa nó chẳng chạy đi đâu khác cả.
+Cỗ máy thứ hai có liên tục hay không là chuyện quan trọng. Giả sử có một ngọn đèn cứ sáng mỗi khi nước không ở đúng mức $40$, và tắt khi nước ở mức $40$. Ta viết $1$ cho đèn sáng, $0$ cho đèn tắt. Ở mọi mức gần $40$ đèn cho $1$, nên giới hạn của nó tại đó là $1$. Bây giờ cho nước ao đứng ở $40$, không nhúc nhích gì cả. Giới hạn của nước ao là $40$, thế mà ngọn đèn lúc nào cũng cho $0$. Ngọn đèn không liên tục tại $40$, vì vậy không được đem giới hạn đi xuyên qua nó.
 
-"Ba thì được!" Alice gọi. "Nửa ngón tay!"
+## Một xen-ti-mét dùng được vào việc gì
 
-"Một!"
+Chị vịt chẳng quan tâm đến cối xay. Chị chỉ muốn biết một điều: nước có ở dưới mức $41$ không? Ở nấc $16$, nước ở mức $40$, tức là còn dư $1$ xen-ti-mét. Lấy chỗ dư ấy làm sai số, ván cược cho ta cả một khoảng mà trong đó nước luôn thấp hơn cái tổ.
 
-"Một phần tư!"
+Dư bao nhiêu cũng làm được như thế. Nếu nước ở mức $40{,}9$, hay $40{,}999$, thì vẫn còn dư một chút, và vẫn có một khoảng, chỉ là nhỏ hơn. **Nếu một hàm số liên tục nằm dưới một vạch tại một chỗ thì nó nằm dưới vạch ấy trong cả một khoảng quanh chỗ đó.** Nằm trên vạch thì cũng thế. Vậy nếu giá trị tại một chỗ lớn hơn $0$ thì ở mọi chỗ đủ gần, giá trị cũng lớn hơn $0$.
 
-"Nửa nấc!" Trên kia im một lúc. Rồi đôi ủng bước ra mép dốc. "Em thôi được rồi, Alice! Ở đây mỗi nấc chưa bao giờ được một xăng-ti-mét! Em nói một sợi tóc thì anh vặn một sợi tóc! Ở đây chẳng có bước nhảy nào hết!"
+![Hình 7. Chỗ dư của chị vịt. Vì ở một vị trí của bánh xe nước thấp hơn 41, nên trong cả một khoảng nước đều thấp hơn 41.](figs/07-vi.svg)
 
-Alice ghi lại. *Ở 100 nấc. Một ngón tay, ba nấc.*
+Hễ có người đo đạc là có tính liên tục đứng đằng sau. Không cây thước nào cho một số đúng tuyệt đối, không máy tính nào chứa hết $\sqrt2$. Khi ta thay nó bằng $1{,}41$ trong một công thức mà vẫn được một đáp số dùng được, ta đã tin rằng công thức ấy liên tục ở đó. Lấy thêm chữ số thì đáp số tốt lên bao nhiêu tùy ý. Nếu không có tính liên tục, một chữ số cuối cùng cũng đủ làm thay đổi hết thảy, và đo đạc chẳng còn nghĩa lý gì.
 
-"Còn ở những chỗ khác?" giáo sư hỏi.
+## Con đường đã đi
 
-"Tháng Tám mà hạn thì ông mở đến 576," ông Gelsoth nói. "Khi ấy hồ cho hai trăm bốn mươi."
+![Hình 8. Làm sao thấy được một hàm số liên tục tại một chỗ.](figs/08-vi.svg)
 
-Việc này không cần đến ủng. Trong lúc Oliver đóng cửa cống, đóng hẳn về số không, mất hai mươi lăm phút, thì Alice làm tháng Tám bằng bút chì. Với một ngón tay, hồ phải cho từ 238 đến 242 xăng-ti-mét. Tức là từ 566,44 đến 585,64 nấc. Ở đó thì vặn đến chín nấc cũng được.
+Bác thợ xay vừa làm vừa hát. Bài hát của bác đi giật lùi, y như cách tính của Alice.
 
-"Chỗ kia chín, chỗ này ba," cô nói. "Vậy em lấy số nhỏ hơn, như hôm qua với hai nhánh sông. Số nhỏ thì chỗ nào cũng ổn." Và cô viết, chữ thật nắn nót, để bà thanh tra đọc được. *Cho mọi chỗ. Một ngón tay, ba nấc.*
+::: {.verse}
+**Bài ca của bác thợ xay**
 
-![Hình 1. Oliver bên tay quay, Alice bên cây bút. Cậu nói cậu vặn bao nhiêu, cô nói cây bút đi bao xa.](figs/1-pond.svg)
-
-## Cửa cống đóng
-
-"Đóng rồi!" Oliver gọi. Bút nằm ở một trăm bốn mươi. Đó là con sông khi không ai giúp.
-
-"Ba nấc!" Alice gọi.
-
-Cậu vặn ba nấc, và cây bút chạy vọt lên giấy như bị con gì cắn.
-
-"Ra ngoài!" Alice gọi. "Ra xa lắm! Mười bảy xăng-ti-mét! Vặn về đi! Một nấc thôi!"
-
-Cậu vặn một nấc thôi. Bút lên mười.
-
-Một lúc không ai gọi gì nữa. Mười thì hơn tám. Ở dưới này, chỗ cửa cống vừa rời khỏi ngưỡng, một nấc duy nhất đã làm được nhiều hơn cái chuyện xảy ra hôm thứ Tư.
-
-"Vậy ra *đúng là* tay quay," ông Gelsoth nói khẽ, và tay ông đưa lên cổ áo, nơi bây giờ chẳng có gì.
-
-Đến đây bạn có thời gian mà nghĩ, vì Oliver còn phải vặn về đã. Một nấc làm nước lên mười xăng-ti-mét. Đó có phải là bước nhảy không? Oliver phải làm gì để ngay ở đây bút cũng đi chưa đến một ngón tay? Và nếu sau đó Alice nói nửa ngón tay, hay một sợi tóc, thì cậu có luôn trả lời được không?
-
-Trên hồ yên lặng một lúc. Rồi dưới nhà nghe thấy cậu cười.
-
-Cậu thôi không đếm nấc nữa. Cậu rút cái thước trong túi ra, áp lên vành bánh xe. Một nấc là hai mươi lăm xăng-ti-mét vành. Cậu nhích vành đi một xăng-ti-mét, còn chưa đến thế, rồi gọi: "Bây giờ thì sao?"
-
-Alice nghiêng người nhìn tờ giấy. Cô phải nghiêng qua cả Euclid nữa. "Chưa đến một ngón tay!"
-
-"Nói nửa ngón đi!"
-
-"Nửa ngón tay!"
-
-"Chưa đến một phần tư xăng-ti-mét! Trên vành! Bây giờ?"
-
-"Được rồi!"
-
-"Em nói gì cũng được, Alice! Nó có nhảy đâu, nó chỉ dốc thôi! Ở dưới này anh phải cẩn thận hơn, thế thôi!" Rồi đôi ủng lại ra mép dốc. "Nhưng số ba của em sai rồi! Em không được viết *cho mọi chỗ*! Một ngón tay thì ở trên kia là ba nấc, còn dưới này là một xăng-ti-mét vành! Anh phải biết gần bao nhiêu, *và* phải biết mình đang đứng ở đâu!"
-
-Alice nhìn mấy chữ nắn nót của mình. Hôm qua có hai nhánh sông, và trong hai số thì chọn được số nhỏ hơn. Nhưng trên tay quay không phải có hai chỗ, cũng không phải một trăm chỗ. Giữa hai chỗ nào cũng còn một chỗ nữa.
-
-Cô gạch mấy chữ *cho mọi chỗ*, và viết xuống dưới: *cho chỗ này*.
-
-Giữa những chuyện ấy thì đến trưa lúc nào không biết. Cây bút đã trèo qua sợi dây, xuống bên kia, viết tiếp ở một trăm bốn mươi, và chẳng ai để ý, vì có gì xảy ra đâu.
-
-![Hình 2. Cùng một ngón tay ở hai chỗ. Bên trái, cửa cống mở 100 nấc, và thêm hay bớt ba nấc cũng chưa quá. Bên phải, cửa cống đóng, và một nấc đã quá gấp năm lần. Nhưng một phần hai mươi lăm của nấc thì được.](figs/2-places.svg)
-
-## Đi ngược qua ngôi nhà
-
-"Tay quay không làm ra bước nhảy nào," Alice nói khi Oliver đã về bên cửa sổ, mặt đỏ gay. "Ở chỗ nào cũng không. Nhưng bà ấy sẽ bảo: tám xăng-ti-mét là tám xăng-ti-mét. Chẳng qua ông ấy vặn nhanh."
-
-"Vặn nhanh thế nào được," Oliver nói, và cậu nói thật lòng. "Đang ở một trăm mà muốn thêm tám xăng-ti-mét thì phải gần mười bảy nấc. Hơn hai vòng! Anh mất bốn phút, xong rồi phải có cái ghế."
-
-Hai đứa lấy tờ giấy thứ Tư ra. Sợi dây che hơn một phút, Alice biết thế từ hôm thứ Hai. Ai vặn bốn phút thì sẽ viết ra một đoạn dốc, và phần lớn đoạn ấy nằm bên cạnh sợi dây, chỗ cả thiên hạ nhìn thấy. Ở đó chẳng có gì. Còn lúc mười hai giờ bốn mươi thì không có sợi dây nào hết, và nét mực đi thẳng xuống.
-
-"Nhưng ông *giảng* cho bà ấy thế nào đây?" ông Gelsoth nói. "Bà ấy có xem tay quay đâu. Bà ấy xem giấy."
-
-Thế là Alice bắt đầu từ tờ giấy. Cô vẽ một cây bút, bên cạnh vẽ nước, bên cạnh nữa vẽ bánh xe, và sau cùng vẽ một bàn tay.
-
-"Bà ấy nói gần bao nhiêu," Alice nói. "Trên giấy, ví dụ bốn mi-li-mét. Cháu liền hỏi nước. Nước phải gần đến đâu để bút gần được như thế? Hai xăng-ti-mét. Rồi cháu hỏi bánh xe. Bánh xe phải gần đến đâu để nước gần được như thế? Ở chỗ một trăm thì ba nấc. Rồi cháu hỏi bàn tay. Ba nấc là bốn mươi lăm giây. Vậy trong chưa đầy bốn mươi lăm giây thì bút không thể đi quá bốn mi-li-mét. Bà ấy nói *bao nhiêu cũng được*, cháu cứ hỏi ngược về như thế, từ cái này sang cái kia, và cái nào cũng trả lời được cháu."
-
-"Thế nếu có một cái không trả lời được?" giáo sư hỏi.
-
-"Thì cháu mắc lại ở đó," Alice nói. "Khi ấy chính nó là đứa nhảy."
-
-Ông Gelsoth nhìn bốn bức vẽ nhỏ rất lâu. Rồi ông hỏi ông giữ tờ giấy ấy được không.
-
-![Hình 3. Câu hỏi đi ngược qua ngôi nhà, từ cây bút về đến bàn tay. Bốn mi-li-mét trên giấy, hai xăng-ti-mét nước, ba nấc, bốn mươi lăm giây.](figs/3-chain.svg)
-
-Mười hai giờ mười lăm, Oliver ngồi trên bậc cửa mà kéo chiếc ủng trái. Nó không chịu ra. Đến lúc nó ra thì ông Edmund đã đứng trước mặt cậu, tay cầm đồng hồ, và lúc ấy là mười hai giờ mười sáu.
-
-"Tám cu-ron," ông Edmund nói.
-
-"Sáu chứ ạ!" Oliver nói. "Một tiếng rưỡi! Là ba lần nửa giờ!"
-
-"Và một phút. Nửa giờ thứ tư bắt đầu rồi."
-
-"Thế nếu chỉ một giây ạ?"
-
-"Tám."
-
-"Nửa giây?"
-
-"Cậu muốn đến gần bao nhiêu cũng được, cậu ạ," ông Edmund ân cần nói. "Quá một cái là tám."
-
-Oliver đếm tiền ra. Trong đầu, cậu nói một cu-ron, rồi đi tìm sau mười hai giờ mười lăm một quãng thời gian mà trong đó tiền ủng lệch chưa đến một cu-ron. Không có, quãng ngắn nhất cũng không. "Đấy," cậu bảo Alice, "đấy mới là bước nhảy."
-
-::: {.play #wheel-and-finger}
-![](figs/play-still.svg)
-
-**Được vặn bao xa?** Alice nói nước phải ở gần đến đâu, còn bạn nói Oliver được vặn tay quay nhiều nhất bao nhiêu, lên hay xuống. Rồi hai dải được đặt chéo lên nhau. Nếu nét vẽ ra khỏi cửa sổ ở mép trên hay mép dưới thì bạn thua lượt ấy. Lượt cuối không hỏi về tay quay mà hỏi về tiền ủng. Chơi trên giấy thì bạn cần một nét vẽ và bốn dải giấy. Một người đặt hai dải nằm ngang, một ở trên, một ở dưới. Người kia dựng hai dải đứng, và ở khoảng giữa hai dải ấy nét vẽ không được chạm hai dải ngang.
+| Cối quay tròn không vấp
+| Khi mặt ao không lay.
+| Mặt ao không cao thấp
+| Khi bánh xe vững tay.
+|
+| Hỏi cối chịu được gì,
+| Hỏi ao cần chi nữa,
+| Rồi lên bờ mà đi
+| Giữ bánh xe đầu cửa.
 :::
+
+Đến tháng Sáu, ao có bảy chú vịt con, chú nào cũng khô ráo những khi chú muốn. Oliver mua giày mới. Ông Gelsoth treo tờ giấy không thiếu gì lên tường, cạnh ba tờ còn thiếu, rồi đứng nhìn cả hàng thật lâu. Đã có ba điều phải đúng thì có bao nhiêu cách để sai?
 
 ## Bí mật toán học
 
-> **Liên tục tại một chỗ.** $f$ liên tục tại $a$ nếu với mỗi $\varepsilon>0$ có một $\delta>0$ sao cho $|f(x)-f(a)|<\varepsilon$ với mọi $x$ của tập xác định mà $|x-a|<\delta$.
+> **Liên tục tại một điểm.** Cho hàm số $f$ có tập xác định $D$, và $a$ thuộc $D$. Hàm số $f$ liên tục tại $a$ nếu với mọi $\varepsilon>0$ tồn tại $\delta>0$ sao cho
+>
+> $$|f(x)-f(a)|<\varepsilon\quad\text{với mọi }x\text{ thuộc }D\text{ mà }|x-a|<\delta$$
+>
+> Nếu trong mọi khoảng quanh $a$ đều có điểm khác của $D$ thì điều này tương đương với $\lim\limits_{x\to a}f(x)=f(a)$. Nếu $a$ đứng một mình trong một khoảng nào đó thì $f$ luôn liên tục tại $a$. Hàm số **liên tục** là hàm số liên tục tại mọi điểm của tập xác định.
+>
+> **Theo dãy số:** $f$ liên tục tại $a$ khi và chỉ khi $f(x_n)\to f(a)$ với mọi dãy $x_n\to a$ trong $D$.
+>
+> **Ghép lại:** tổng, tích, tích với một số và hàm hợp của các hàm số liên tục là hàm số liên tục. Thương cũng vậy tại những điểm mà mẫu khác $0$. Đa thức, $|x|$ và $\sqrt x$ liên tục trên tập xác định của chúng.
+>
+> **Chỗ dư:** nếu $f$ liên tục tại $a$ và $f(a)>0$ thì có một khoảng quanh $a$ mà trong đó $f(x)>\frac{f(a)}2>0$.
 
-Đây là ván cá hôm thứ Hai, chỉ khác một điều. Hôm thứ Hai không ai được nhìn đúng giờ trưa. Bây giờ chính chỗ $a$ cũng tham gia, và con số viết ở đó phải là số đúng. Nói gọn lại, $\lim_{x\to a}f(x)=f(a)$.
+Cách đọc các ký hiệu: $f(x)$ là giá trị của $f$ tại $x$, còn $f(g(x))$ nghĩa là $g$ làm trước rồi $f$ làm tiếp trên kết quả ấy, nên gọi là hàm hợp. Ở dòng cuối, chỗ dư $f(a)$ được chia đôi, và một nửa được lấy làm sai số. Ở đây người đi bộ được phép đứng lên $a$, vì giá trị tại $a$ không còn bị che nữa. Nếu $x_n\to a$ thì có thể đưa giới hạn vào trong: $\sqrt{16+\frac1n}$ tiến về $\sqrt{16}=4$.
 
-Với tay quay thì $f(x)=10\sqrt x$, và một ngón tay là $\varepsilon=2$. Những câu trả lời tốt nhất là:
+## Sổ tay của Alice
 
-| Chỗ $a$ | 0 | 1 | 100 | 576 |
-|---|---|---|---|---|
-| $\delta$ lớn nhất | 0,04 | 0,36 | 3,96 | 9,56 |
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Liên tục tại một chỗ | Bàn tay trên bánh xe, mặt nước hầu như không động | Tin được một giá trị chỉ gần đúng |
+| Ba điều kiện | Bốn tờ giấy treo thành hàng | Tìm xem còn thiếu cái gì |
+| Khoảng và chỗ | Cái cào bên cửa cống đóng | Nhớ rằng khoảng có thể thay đổi theo chỗ |
+| Chỗ đứng một mình | Bánh xe kêu lách cách | Hỏi tập xác định trước đã |
+| Dây chuyền | Cối xay, ao, bánh xe, đọc từ cuối | Nối các thứ liên tục lại với nhau |
+| Chỗ dư | Một xen-ti-mét của chị vịt | Từ một điểm tốt có cả một khoảng tốt |
 
-Với $a>0$, lý do là một mẹo cũ với căn:
+## Thử nghĩ xem
 
-$$\left|\sqrt x-\sqrt a\right|=\frac{|x-a|}{\sqrt x+\sqrt a}\le\frac{|x-a|}{\sqrt a}.$$
+1. Bánh xe ở nấc $4$, và nước được phép sai $1$ xen-ti-mét. Quy tắc của Alice bảo khoảng nào, và khoảng lớn nhất là bao nhiêu?
+2. Trên tờ giấy thứ Hai, ta được viết một số tùy ý vào giữa trưa. Với số nào thì đường cong liên tục ở đó?
+3. Hai hàm số đều không liên tục tại $0$. Tổng của chúng có thể liên tục tại $0$ không?
 
-Ở 0 thì mẹo ấy không giúp được. Nhưng ở đó, cứ $x<\varepsilon^2$ là $\sqrt x<\varepsilon$, và thế là đủ.
-
-Từ vài hàm số êm ta có được nhiều hàm số êm. Theo các quy tắc hôm qua, tổng và tích của các hàm liên tục là liên tục, thương cũng vậy ở những chỗ phần dưới khác 0. Vì thế đa thức nào cũng liên tục ở mọi chỗ. Còn đường đi ngược qua ngôi nhà của Alice là quy tắc cho hàm hợp. Nếu $g$ liên tục tại $a$, và $f$ liên tục tại $g(a)$, thì $f(g(x))$ liên tục tại $a$.
-
-Người đi bộ thích hàm liên tục. Nếu $x_n\to a$ thì $f(x_n)\to f(a)$. Ta được phép kéo giới hạn chui qua hàm số.
-
-Cái bẫy là một cái chuông cửa. Cho $f(y)=1$ nếu có người bấm nút, tức là với mọi $y\ne0$, còn $f(0)=0$. Giới hạn của $f$ tại 0 là 1. Bây giờ cho $g(x)=0$ với mọi $x$. Khi ấy $g(x)\to0$, nhưng $f(g(x))$ lúc nào cũng là 0 và không đi về 1. Ta chỉ kéo được giới hạn qua một hàm số liên tục tại chỗ ấy.
-
-## Câu đố
-
-1. Cho $f(x)=3x+1$. Alice nói $0{,}6$ ở chỗ 2. Câu trả lời lớn nhất là bao nhiêu? Nó có tùy vào chỗ không?
-2. Nét vẽ của $|x|$ có một góc nhọn ở 0. Ở đó nó có liên tục không?
-3. Bà thanh tra nói một mi-li-mét trên giấy. Cửa cống mở 100 nấc. Ba nấc còn được không? Một nấc thì sao?
-
-::: answers
-**1.** $\delta=0{,}2$, và ở chỗ nào cũng thế, vì đường thẳng này chỗ nào cũng dốc như nhau. **2.** Có. $\big||x|-0\big|=|x-0|$, nên với mỗi $\varepsilon$ bạn trả lời $\delta=\varepsilon$ là được. Góc nhọn không phải bước nhảy. **3.** Một mi-li-mét trên giấy là nửa xăng-ti-mét nước. Ba nấc thì quá nhiều. Một nấc khi vặn lên vừa khít ở trong, còn khi vặn xuống thì ra ngoài một tí xíu. Nửa nấc thì chắc chắn.
+::: {.answers}
+**Lời giải.** 1. Quy tắc bảo $\frac{1\cdot\sqrt4}{10}=0{,}2$. Nước ở giữa $19$ và $21$ nếu bánh xe ở giữa $3{,}61$ và $4{,}41$, nên khoảng lớn nhất là $0{,}39$. 2. Chỉ với $240$, tức là giới hạn. Mọi số khác đều là vết mực. 3. Có. Hãy nghĩ đến hai nhánh sông hôm mở cống: một nhánh nhảy xuống $5$, nhánh kia nhảy lên $5$. Nếu lúc giữa trưa mỗi nhánh lấy giá trị sau bước nhảy thì tổng lúc nào cũng là $236$.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Hồ nước không trả lời ngay. Mở cửa cống thì một con sóng chạy dọc lòng sông, và cây bút phải một lúc sau mới biết, lại biết một cách êm hơn. Trong truyện, nước đến ngay lập tức, không thì Oliver phải ở trên hồ đến Chủ nhật.
+**Một chứng minh dừng giữa chừng.** Vào những năm 1890, René Baire đứng đầu phần thi viết của một kỳ thi lớn ở Paris. Đến phần vấn đáp, ông được yêu cầu chứng minh hàm số mũ, một hàm số ai cũng biết, là liên tục. Ông trình bày cách chứng minh đã học ở trường, và đến giữa chừng thì nhận ra đó chỉ là một mẹo, vì nó hầu như không dùng đến định nghĩa của hàm số ấy. Các giám khảo rất nghiêm khắc với ông, và ông thất vọng vô cùng. Sau đó ông mở lại bài vở, bắt đầu nghiên cứu tính liên tục cho mọi loại hàm số. Luận án của ông về các hàm số gián đoạn ra đời năm 1899. Câu hỏi thi hôm ấy chỉ nói về một hàm số, còn ván cược trong truyện này thì chơi được với tất cả.
 
-Và Alice không sai nhiều như cô tưởng. Với tay quay này *có* một con số dùng được cho mọi chỗ, đó là 0,04 nấc. Nó đủ tốt ở ngưỡng cửa cống thì ở những chỗ khác lại càng tốt. Nhưng phải tìm mới ra nó, và nó không phải là ba. Có những hàm số khác không hề có con số nào như thế, và Chương 6 sẽ hỏi làm sao nhận ra chúng.
-
-## Trên bến tàu
-
-Buổi tối, Oliver ngâm chân trong một chậu nước ấm. Cậu bảo cậu còn thấy rõ từng nấc trong tay. Ông Gelsoth lại đeo chìa khóa trên cổ, cửa cống lại đứng ở một trăm, và Alice hát cho cậu nghe bài cô nghĩ ra lúc ngồi bên cửa sổ.
-
-::: verse
-| Nhích đây một tí, bút hay,
-| nhích kia một tí, bút này cũng leo.
-| Ngón tay hay sợi tóc treo,
-| em cho gần mấy, anh theo mà xoay.
-| Trên kia xoay cả vòng tay,
-| dưới đây anh giữ, chỉ xoay từng phần.
-| Tay quay còn báo xa gần,
-| ủng thì một phút, nhảy ngần ấy tiền.
-:::
-
-"Không phải con sông," ông Gelsoth nói, "cũng không phải tay quay." Ông chấm bút và nhìn ra cửa sổ, vì lúc ấy sáu giờ, và sáu giờ thì bao giờ ông cũng ghi ngọn đèn.
-
-Ông cầm bút trên trang giấy, và một giọt mực rơi xuống.
-
-"Ai ở trên đó ạ?" Alice hỏi.
-
-"Một người cứ sáu giờ thì thắp đèn," ông Gelsoth nói.
-
-Mọi người cùng nhìn. Sườn núi kia, sáng hơn trời một chút, và chỗ kia hẳn là căn lều. Nó tối như mọi thứ ở quanh nó.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Từ này ở đâu ra? · Liên tục**
-
-Năm 1748, Leonhard Euler gọi một đường cong là liên tục nếu một công thức duy nhất tả được nó từ đầu đến cuối. Đường nào cần những công thức khác nhau cho từng đoạn thì ông coi là không liên tục, dù ta vẽ được nó mà không nhấc bút. Năm 1821, Augustin-Louis Cauchy hỏi một điều khác. Nếu $x$ đổi một chút, thì phần thay đổi của $f(x)$ có trở nên nhỏ tùy ý không? Cách này gần với cách hiểu ngày nay. Nhưng những nghĩa cũ còn sống lâu. Năm 1893, cuốn từ điển tiếng Anh lớn của Oxford vẫn viết rằng độ dốc của một hàm liên tục không bao giờ thành vô hạn. Theo cuốn ấy thì ở số không, tay quay của Oliver trượt.
-
-*Nguồn: Jeff Miller, Earliest Known Uses of Some of the Words of Mathematics, chữ C, mục do John Aldrich viết.*
-:::
-
-::: card
-**Hôm nay vẫn dùng · Số không của cả một nước**
-
-Khi bản đồ đảo Anh ghi một ngọn đồi cao 300 mét, thì trước đó phải có người nói là đếm từ đâu. Chỗ ấy ở Newlyn, một cảng cá thuộc vùng Cornwall. Trong một ngôi nhà nhỏ trên cầu cảng, một cái phao lên xuống trong giếng và một cây bút viết lên cái trống. Từ năm 1915 đến 1921 người ta lấy độ cao trung bình của mặt biển ở đó. Nó nằm thấp hơn một cái chốt đồng trong chính ngôi nhà ấy 4,751 mét. Từ bấy đến nay biển đã đổi. Số không của bản đồ thì vẫn ở chỗ cũ.
-
-*Nguồn: Ordnance Survey, "Ordnance Datum Newlyn, 100 years old", ngày 30 tháng 4 năm 2021.*
-:::
-
-::: links
-**Truyện sau:** 5.5, *Bảo tàng những bước nhảy*. Ông Gelsoth có một ngăn kéo cho tất cả những gì từng đứt gãy.
-
-**Quay lại:** 1.5, *Cạnh của khu vườn vuông*. Ở đó phải làm ra cái căn trước đã. Ở đây nó quay một bánh xe.
-
-**Bưu thiếp từ ga G1** (Tôpô): *"Oliver thân mến, ở đây chúng tôi đã bỏ cái thước. Chúng tôi chỉ nói những chỗ nào là hàng xóm, thế mà tay quay của cậu vẫn không nhảy. Dù vậy xin cậu gửi trả đôi ủng. Edmund & Sons, chi nhánh Hàng Xóm."*
-
-**Trong Math3 Handbook:** N1, mục 5.4, định nghĩa `def:continuous-at` và `def:continuous-on`, định lý `thm:continuity-algebra` và `thm:composition-continuous`, mệnh đề `prop:polynomials-continuous` và `prop:cont-sign`, ví dụ `ex:cont-sqrt`, chỗ dễ nhầm `pit:cont-limit-of-composition`, nhận xét `rem:cont-domain-matters`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "René-Louis Baire", MacTutor, University of St Andrews.*

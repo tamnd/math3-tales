@@ -1,256 +1,175 @@
 ---
 title: A Little Here, a Little There
+form: 2
+quote: "I was told that the water would be kept at forty. Nobody told me how still forty is."
+by: "The duck, as far as anyone could understand her"
 ---
 
-::: sofar
-**The story so far.** A pen by the stove writes the river, and its line has not jumped for forty years. On Wednesday at noon it jumped up by eight centimetres. Everybody was in the cold room at that moment, and there the two arms of the river went on as calmly as ever. But the inspector, who comes on Saturday, looks only into the book. She will say that somebody turned the wheel up at the pond. For this wheel there is a single key, and it hangs round Gelsoth's neck.
+The duck had built her nest at forty-one centimetres, and she had not asked anybody. It sat in the reeds of the pond beside the gauge house, and the water of the pond stood at forty. That left her one centimetre.
+
+The pond is fed from the river through a gate, and the gate is moved by an iron wheel with notches. Gelsoth has a table for it. When the wheel stands at $x$ notches, the water in the pond comes to rest at $10\sqrt x$ centimetres.
+
+| Wheel, in notches | 0 | 1 | 4 | 16 | 25 | 100 |
+|---|---:|---:|---:|---:|---:|---:|
+| Pond, in cm | 0 | 10 | 20 | 40 | 50 | 100 |
+
+![Figure 1. The pond beside the gauge house. The wheel stands at 16, the water at 40 and the nest at 41.](figs/01-en.svg)
+
+So the wheel had to stay at $16$ until the eggs were hatched. But the river pushes at the gate, the iron grows warm at midday, and no hand in the world can put a wheel at exactly $16$. How exact is exact enough for a duck?
+
+## The hand and the water
+
+Oliver's first plan was to allow no movement of the water at all. He turned the wheel to what he took for $16$ and measured. Gelsoth, who has better eyes, read $16.1$ on the wheel, and the water stood at about $40.12$. Oliver tried again. Whatever he did, the wheel was a little off, and so was the water. He asked for something that no pond can give.
+
+What he could ask for was less. If the hand is only a little wrong, is the water only a little wrong? This can be played as a bet, just like the bets of the brass wire. Gelsoth names a closeness for the water. Alice names a window for the hand.
+
+He named $1$ centimetre, for the sake of the duck. The water may stand between $39$ and $41$. The wheel gives $39$ at $\frac{39^2}{100}=15.21$ notches and $41$ at $\frac{41^2}{100}=16.81$. So a hand that stays within $0.79$ of a notch is good enough. Then he named a millimetre. Now the water must stay between $39.9$ and $40.1$, the wheel between $15.9201$ and $16.0801$, and Alice named $0.079$. She had a smaller window for each smaller closeness, and never came to an end of windows.
+
+![Figure 2. The height of the pond for each position of the wheel. A band of 1 centimetre around 40 is served by a window around 16.](figs/02-en.svg)
+
+This is the property that the duck needs. A function $f$ is **continuous** at a place $a$ if for each closeness $\varepsilon$ around the value $f(a)$ there is a window $\delta$ around $a$ in which all values are that close. A little here gives only a little there, and "a little there" is named first.
+
+## Three things that must be right
+
+It is the old bet with two small changes. The number in the middle is no longer some number that one has to find. It is the value at the place itself. And the place itself may be looked at. So continuity asks for three things: there is a value, there is a limit, and they are the same number.
+
+$$\lim_{x\to a}f(x)=f(a)$$
+
+Each of the three can be missing. On the sheet of Monday the wire hid noon, so there was a limit of $240$ and no value. When we let the old blot count as a value, there were both, $240$ and $318$, but not the same. On Friday, when the gate of the weir opened at noon, the water went from $230$ to $238$ at one stroke, and there was no limit.
+
+![Figure 3. Three sheets on which something is missing at noon, and one on which nothing is.](figs/03-en.svg)
+
+On the fourth sheet nothing is missing. That is the sheet from which Gelsoth had taken the wire. The value stands where all its neighbours say that it should stand, and at such a place the curve is continuous.
+
+::: {.verse}
+**The Duck's Conditions**
+
+| I do not ask for water still as glass,
+| I know a river has its ups and downs.
+| A little more, a little less may pass,
+| But not the sort of more in which one drowns.
+|
+| Say first how high the water is to stray,
+| Then hold the wheel as firmly as you must.
+| One finger I can bear on any day.
+| It is the sudden bucket I distrust.
 :::
 
-"Can it do that?" asked Alice on Thursday morning. "The wheel, I mean. Can it make a jump?"
+## The same hand in other places
 
-Gelsoth ate a whole spoonful of porridge before he answered, and then another one.
+Tables convince a duck, but Alice wanted a rule for all closenesses at once. The trouble is the root. She did with it what Professor Abel had done on the paper with the garden, and multiplied by the sum of the two roots:
 
-"I don't know," he said. "I turn it in spring, and I turn it in autumn. When I'm up there, I don't see the pen. When I'm down here, I don't turn the wheel. I'm only one person."
+$$\sqrt x-\sqrt a=\frac{x-a}{\sqrt x+\sqrt a}$$
 
-"We're two," said Oliver.
+The lower part is at least $\sqrt a$. So the water, which is ten times the root, is wrong by at most $\frac{10}{\sqrt a}$ times the mistake of the hand. At $16$ notches this is $2.5$ centimetres for each notch. The window $\delta=\dfrac{\varepsilon\sqrt a}{10}$ always wins, at each place $a$ above $0$. For $1$ centimetre at $16$ it says $0.4$ of a notch, which is stricter than the $0.79$ we found before. That does no harm. A bet needs a window that is small enough, and nobody asks for the largest.
 
-So Gelsoth took hold of the string and pulled it over his head. It got caught on his ear. The key was black and as long as a hand, and without it he looked lighter, and a little undressed. "A hundred notches," he said. "That's where it stands. When you go away again, that's where it stands."
+| Wheel at | Water at | The rule names | The largest window |
+|---:|---:|---:|---:|
+| 100 | 100 cm | 1 | 1.99 |
+| 16 | 40 cm | 0.4 | 0.79 |
+| 1 | 10 cm | 0.1 | 0.19 |
+| 0 | 0 cm | (no answer) | 0.01 |
 
-## Boots by the half hour
+Look at the third column. The closeness is $1$ centimetre in every line, and the window is different in every line. High up a careless hand will do. Near the bottom the same hand is much too rough.
 
-The path to the pond was short, but the snow on it was deeper than Oliver's shoes were high. Luckily somebody knocked at the door. In this land too there was an Edmund, and in this land he wore five pairs of boots round his neck, tied together at the laces. *Edmund & Sons*, it said on his tray, *Boots by the Half Hour*.
+The last line was found by Oliver, and not on paper. In autumn the gate is closed and the pond is empty, and he had climbed in to rake up the leaves. A closed gate, he thought, is the one place where nobody has to be careful. He leaned the rake against the wheel. The wheel moved by a quarter of a notch, and he raked on. A quarter of a notch gives $10\sqrt{0.25}=5$ centimetres of water, and that is just enough to fill two shoes.
 
-"Two crowns for each half hour," he said. "A half hour that has begun is a half hour."
+![Figure 4. The same band of 1 centimetre at four places. The window becomes narrower and narrower towards the closed gate.](figs/04-en.svg)
 
-"And if I'm a minute late?" asked Oliver.
+At $0$ the rule of Alice divides by nothing and is silent. But the water stays below $\varepsilon$ if $10\sqrt x<\varepsilon$, that is, if $x<\left(\frac\varepsilon{10}\right)^2$. For one centimetre this is a hundredth of a notch. So the pond is continuous at $0$ too, and it is only much harder to be careful there. The window may depend on the closeness, and it may also depend on the place.
 
-"Then it has begun," said Edmund, and wrote down the time. It was a quarter to eleven.
+At $0$ we also see that only positions which exist are counted. The wheel cannot go below $0$, so the window reaches to one side only. The places where a function has values are its **domain**, and all talk about continuity is about the function on its domain. The miller has an old wheel that clicks and can stand only at whole notches. Is his pond continuous at $16$? Alice names a window of half a notch. In it there is one single position, $16$ itself, and there the water is right to the last hair. She wins every bet. A place without near neighbours has nobody who could disagree with it.
 
-The boots were made for somebody with much more foot. Oliver went up the hill in them like two people who do not agree. Alice opened the window, so that they could shout, and sat down on the stool in front of the drum. The professor stood in the door between the warm and the cold, and if the wind took a word away, he passed it on.
+![Figure 5. The wheel that clicks. In a window of half a notch around 16 there is no other point.](figs/05-en.svg)
 
-## Three notches
+## Many at one blow
 
-The wheel had a dial and a pointer. From one notch to the next, the rim went on by twenty-five centimetres, and one could stop between two notches as well. On a post next to it somebody had nailed a table.
+Must one play a bet for every function in the world? The rules for limits do most of the work. If $f$ and $g$ are continuous at $a$, their limits there are their values. The limit of the sum is the sum of the limits, and so it is the value of the sum. The same goes for products, and for quotients if the lower value is not $0$. The function $x$ is continuous, because the window can be as large as the closeness. A fixed number never moves. From these two we can build every polynomial, so **every polynomial is continuous at every place**. The size $|x|$ is continuous as well, since two numbers are never closer to each other than their sizes are.
 
-| Notches open | 0 | 25 | 100 | 225 | 400 |
-|---|---|---|---|---|---|
-| The pond adds, in cm | 0 | 50 | 100 | 150 | 200 |
+One way of building is still missing, and it stood behind the reeds. The water of the pond drives a small mill. At a height of $y$ centimetres the mill turns $\dfrac{y^2}{80}$ times a minute, so at $40$ centimetres it turns $20$ times. The wheel moves the pond, and the pond moves the mill. The miller wanted his $20$ turns kept to within $1$. How careful must the hand at the wheel be?
 
-"It's the root!" shouted Oliver. "The root of the notches, times ten!"
+Alice began at the end of the chain.
 
-"The pen is at two hundred and forty!" shouted Alice. A hundred and forty came from the river, and a hundred from the pond. "Now we bet! I name how near, and you say how many notches! You may turn it as you like, up or down, and I must not notice it by more than a finger!"
+- The mill stays between $19$ and $21$ turns if the pond stays within $0.9$ centimetres of $40$.
+- The pond stays within $0.9$ centimetres of $40$ if the hand stays within $0.7$ of a notch of $16$.
 
-"Eight!" shouted Oliver, because eight notches were just one turn. He turned. It went hard, for the axle was frozen, and each notch took him a quarter of a minute.
+The window of the second machine is $0.9$. She gave this number to the first machine as its closeness, and the first machine answered with its own window. Nothing else is needed for a chain: **if $g$ is continuous at $a$ and $f$ is continuous at $g(a)$, then the chain $f(g(x))$ is continuous at $a$**.
 
-"Out!" shouted Alice. The pen had gone up by nearly two fingers.
+![Figure 6. The chain, read from right to left. The closeness of the mill gives a window for the pond, and this window is the closeness for the wheel.](figs/06-en.svg)
 
-He turned back and tried it with three. Three up, and the pen was one and a half centimetres higher. Three down, and it was one and a half centimetres lower. And while he turned slowly, the pen went slowly, and there was nothing in between where it had been anywhere else.
+It matters that the second machine is continuous. Suppose that a lamp burns whenever the water is not at exactly $40$, and is dark at $40$. Write $1$ for burning and $0$ for dark. At all heights near $40$ the lamp gives $1$, so its limit there is $1$. Now let the pond stand at $40$ and not stir at all. The limit of the pond is $40$, and yet the lamp gives $0$ all the time. The lamp is not continuous at $40$, and so one may not carry a limit through it.
 
-"Three is good!" shouted Alice. "Half a finger!"
+## What one centimetre is good for
 
-"One!"
+The duck did not care about the mill. She wanted to know one thing: does the water stay below $41$? At $16$ notches it is at $40$, so there is a margin of $1$ centimetre. Take the margin as the closeness, and the bet gives a whole window in which the water stays below her nest.
 
-"A quarter!"
+This works with every margin. If the pond stood at $40.9$, or at $40.999$, there would still be some margin, and so there would still be a window, only a smaller one. **If a continuous function is below a line at one place, it is below the line in a whole window around that place.** The same is true above a line. So if the value is greater than $0$ at one place, it is greater than $0$ at all places near by.
 
-"Half a notch!" There was a pause up there. Then the boots came to the edge of the hill. "You can stop, Alice! One notch here is always less than one centimetre! So if you name a hair, I turn it by a hair! There isn't any jump here!"
+![Figure 7. The margin of the duck. Because the water is below 41 at one position of the wheel, it is below 41 in a whole window.](figs/07-en.svg)
 
-Alice wrote it down. *At 100 notches. A finger, three notches.*
+Continuity is at work wherever somebody measures. No ruler gives an exact number, and no calculator holds the whole of $\sqrt2$. If we put $1.41$ in its place in a formula and get a useful answer, we have trusted that the formula is continuous there. Then the answer can be made as good as we like by using more digits. Without continuity a last digit could change everything, and there would be no sense in measuring at all.
 
-"And at the other places?" asked the professor.
+## The road so far
 
-"In a dry August I open it to 576," said Gelsoth. "Then the pond gives two hundred and forty."
+![Figure 8. How to see that a function is continuous at a place.](figs/08-en.svg)
 
-That did not need any boots. While Oliver shut the gate, all the way down to nought, which took him twenty-five minutes, Alice did August with a pencil. For a finger the pond had to add between 238 and 242 centimetres. That was from 566.44 to 585.64 notches. So there one could even turn nine.
+The miller sings while he works. His song goes backwards, as Alice's calculation did.
 
-"Nine there and three here," she said. "Then I take the smaller one, as we did yesterday with the two arms. The smaller one is good for both." And she wrote, in very neat letters, so that the inspector could read it. *For each place. A finger, three notches.*
+::: {.verse}
+**The Miller's Chain**
 
-![Figure 1. Oliver at the wheel, and Alice at the pen. He says how far he turns, and she says how far the pen has gone.](figs/1-pond.svg)
-
-## The gate is shut
-
-"It's shut!" shouted Oliver. The pen lay at a hundred and forty. That was the river without any help.
-
-"Three notches!" shouted Alice.
-
-He turned three notches, and the pen ran up the paper as if something had bitten it.
-
-"Out!" shouted Alice. "Far out! Seventeen centimetres! Turn back! Only one!"
-
-He turned only one. The pen went up by ten.
-
-For a moment nobody shouted anything. Ten was more than eight. A single notch, down here where the gate was just coming off its sill, did more than the thing that had happened on Wednesday.
-
-"So it *is* the wheel," said Gelsoth quietly, and his hand went to his collar, where there was nothing.
-
-Here you have time to think, because Oliver has to turn back first. One notch makes ten centimetres. Is that a jump? What would Oliver have to do so that the pen moves by less than a finger, even here? And if Alice then names half a finger, or a hair, will he always have an answer?
-
-Up at the pond nothing happened for a while. Then they heard him laugh.
-
-He had stopped counting notches. He had taken the ruler out of his pocket and had laid it on the rim of the wheel. One notch was twenty-five centimetres of rim. He moved the rim by one centimetre, not even that, and called, "Now?"
-
-Alice leaned over to the paper. She had to lean over Euclid as well. "Less than a finger!"
-
-"Say half a finger!"
-
-"Half a finger!"
-
-"Not quite a quarter of a centimetre! On the rim! Now?"
-
-"Good!"
-
-"Say what you like, Alice! It isn't a jump, it's only steep! I have to be more careful down here, that's all!" Then the boots came to the edge again. "But your three is wrong! You can't write *for each place*! A finger is three notches up there and one centimetre of rim down here! I have to know how near, *and* I have to know where I'm standing!"
-
-Alice looked at her neat letters. With the arms yesterday, there had been two of them, and of two numbers one can take the smaller one. But on the wheel there were not two places, and not a hundred. Between any two there was another one.
-
-She crossed out *for each place*, and she wrote under it, *for this one*.
-
-Somewhere in the middle of all this it had become noon. The pen had climbed over the wire and down again, and it had gone on at a hundred and forty, and nobody had noticed it, because nothing had happened.
-
-![Figure 2. The same finger at two places. On the left the gate stands at 100, and three notches up or down are not too many. On the right it is shut, and one notch is already five times too much. But a twenty-fifth of a notch is good.](figs/2-places.svg)
-
-## Backwards through the house
-
-"The wheel makes no jump," said Alice when Oliver was back at the window, red in the face. "At no place. But she'll say, eight centimetres is eight centimetres. He only turned it fast."
-
-"He can't," said Oliver, and he said it with feeling. "From a hundred, for eight centimetres, that's nearly seventeen notches. More than two turns! I need four minutes for that, and then I need a chair."
-
-They fetched Wednesday's sheet. The wire hides a little more than one minute, Alice knew that since Monday. Somebody who turns for four minutes writes a slope, and most of it would stand next to the wire, where all the world can see it. There was nothing there. And at twenty to one there was no wire at all, and the line went straight down.
-
-"But how do I *explain* it to her?" said Gelsoth. "She doesn't look at wheels. She looks at paper."
-
-So Alice began with the paper. She drew a pen, and next to it the water, and next to that the wheel, and last of all a hand.
-
-"She says how near," said Alice. "On the paper, say four millimetres. Then I ask the water. How near must the water be, so that the pen is that near? Two centimetres. Then I ask the wheel. How near must the wheel be, so that the water is that near? At a hundred, three notches. And then I ask the hand. Three notches are three quarters of a minute. So in less than three quarters of a minute the pen can't go further than four millimetres. *Whatever* she names, I ask my way back like that, from one to the next, and each of them has an answer for me."
-
-"And if just one of them had no answer?" asked the professor.
-
-"Then I'd be stuck there," said Alice. "Then that one would be the jumper."
-
-Gelsoth looked at the four little pictures for a long time. Then he asked if he could keep the sheet.
-
-![Figure 3. The question goes backwards through the house, from the pen to the hand. Four millimetres of paper, two centimetres of water, three notches, three quarters of a minute.](figs/3-chain.svg)
-
-At a quarter past twelve Oliver was sitting on the step and pulling at the left boot. It did not want to come off. When it did, Edmund was standing in front of him with his watch in his hand, and it was sixteen minutes past.
-
-"Eight crowns," said Edmund.
-
-"Six!" said Oliver. "An hour and a half! That's three half hours!"
-
-"And one minute. The fourth one has begun."
-
-"And if it had been a second?"
-
-"Eight."
-
-"Half a second?"
-
-"You may come as near as you like, young sir," said Edmund kindly. "After it, it's eight."
-
-Oliver counted out the coins. He named a crown, in his head, and he looked for a piece of time after a quarter past twelve in which the bill would stay within a crown. There was none, not the smallest one. "That," he said to Alice, "is a jump."
-
-::: {.play #wheel-and-finger}
-![](figs/play-still.svg)
-
-**How far may I turn?** Alice names how near the water has to stay, and you say how far Oliver may turn the wheel at most, up or down. Then the two strips are laid across each other. If the line leaves the window at the top or at the bottom, you have lost this round. In the last round it is not about the wheel but about the bill for the boots. On paper you need a drawn line and four strips of paper. One player lays two of them across, above and below. The other one stands two upright, and between them the line must not touch the first two.
+| My stone goes round the way it must
+|     As long as nothing stirs the pond.
+| The pond keeps quiet, if I trust
+|     The hand that holds the wheel beyond.
+|
+| So ask the stone what it can bear,
+|     And ask the pond what that will need,
+| Then climb the bank, and stand up there,
+|     And hold the wheel, and mind the reed.
 :::
+
+In June there were seven ducklings, all dry when they chose to be. Oliver bought new shoes. Gelsoth hung up the sheet without a fault, next to the three with something missing, and looked along the row for a long time. If three things must be right, in how many ways can it go wrong?
 
 ## The mathematical secret
 
-> **Continuity at a place.** $f$ is continuous at $a$ if for each $\varepsilon>0$ there is a $\delta>0$, so that $|f(x)-f(a)|<\varepsilon$ for all $x$ of the domain with $|x-a|<\delta$.
+> **Continuity at a place.** Let $f$ be a function with domain $D$, and let $a$ be in $D$. Then $f$ is continuous at $a$ if for each $\varepsilon>0$ there is a $\delta>0$ such that
+>
+> $$|f(x)-f(a)|<\varepsilon\quad\text{for all }x\text{ in }D\text{ with }|x-a|<\delta$$
+>
+> If $D$ has other points in every window around $a$, this says the same as $\lim\limits_{x\to a}f(x)=f(a)$. If $a$ stands alone in some window, $f$ is always continuous at $a$. A function is **continuous** if it is continuous at each place of its domain.
+>
+> **With walkers:** $f$ is continuous at $a$ if and only if $f(x_n)\to f(a)$ for each sequence $x_n\to a$ in $D$.
+>
+> **Building:** sums, products, multiples and chains of continuous functions are continuous. So are quotients where the lower value is not $0$. Polynomials, $|x|$ and $\sqrt x$ are continuous on their domains.
+>
+> **Margin:** if $f$ is continuous at $a$ and $f(a)>0$, there is a window around $a$ in which $f(x)>\frac{f(a)}2>0$.
 
-It is the bet of Monday with one difference. On Monday nobody was allowed to look at noon itself. Now the place $a$ is in the game, and the number that is written there must be the right one. In short, $\lim_{x\to a}f(x)=f(a)$.
+How to read the signs: $f(x)$ is the value of $f$ at $x$, and $f(g(x))$ means that $g$ works first and $f$ works on its result. In the last line the margin $f(a)$ is cut in half, and the half is taken as the closeness. The walkers may stand on $a$ here, because the value at $a$ is no longer hidden. If $x_n\to a$, one may take the limit inside: $\sqrt{16+\frac1n}$ goes to $\sqrt{16}=4$.
 
-For the wheel, $f(x)=10\sqrt x$, and a finger is $\varepsilon=2$. The best answers are:
+## Alice's notebook
 
-| Place $a$ | 0 | 1 | 100 | 576 |
-|---|---|---|---|---|
-| Largest $\delta$ | 0.04 | 0.36 | 3.96 | 9.56 |
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Continuous at a place | A hand on a wheel, water that hardly stirs | Trust a value that is only nearly exact |
+| Three demands | The row of four sheets | Find out what is missing |
+| Window and place | The rake at the closed gate | Remember that the window can change from place to place |
+| Lonely place | The wheel that clicks | Ask for the domain first |
+| Chain | Mill, pond, wheel, read from the end | Put continuous things one behind the other |
+| Margin | The duck's centimetre | Turn one good point into a whole good window |
 
-For $a>0$ the reason is an old trick with roots:
+## Think about it
 
-$$\left|\sqrt x-\sqrt a\right|=\frac{|x-a|}{\sqrt x+\sqrt a}\le\frac{|x-a|}{\sqrt a}.$$
+1. The wheel stands at $4$ notches, and the water may be wrong by $1$ centimetre. Which window does Alice's rule name, and what is the largest window?
+2. On the sheet of Monday we may write any one number at noon. For which number is the curve continuous there?
+3. Each of two functions is not continuous at $0$. Can their sum be continuous at $0$?
 
-At 0 the trick does not help. But there $\sqrt x<\varepsilon$ as soon as $x<\varepsilon^2$, and this is good enough.
-
-From a few calm functions one gets many. With the rules of yesterday, sums and products of continuous functions are continuous, and quotients too, where the lower part is not 0. So each polynomial is continuous everywhere. And Alice's way back through the house is the rule for chains. If $g$ is continuous at $a$, and $f$ is continuous at $g(a)$, then $f(g(x))$ is continuous at $a$.
-
-Walkers like continuous functions. If $x_n\to a$, then $f(x_n)\to f(a)$. One may pull the limit through the function.
-
-The trap is a doorbell. Let $f(y)=1$ if somebody presses the button, so for each $y\ne0$, and $f(0)=0$. The limit of $f$ at 0 is 1. Now let $g(x)=0$ for all $x$. Then $g(x)\to0$, but $f(g(x))$ is always 0 and does not go to 1. One may pull the limit only through a function that is continuous at that place.
-
-## Puzzles
-
-1. Let $f(x)=3x+1$. Alice names $0.6$ at the place 2. What is the largest answer? Does it depend on the place?
-2. The line of $|x|$ has a corner at 0. Is it continuous there?
-3. The inspector names one millimetre on the paper. The gate stands at 100. Are three notches still good? Is one?
-
-::: answers
-**1.** $\delta=0.2$, and it is the same at each place, because this line is equally steep everywhere. **2.** Yes. $\big||x|-0\big|=|x-0|$, so you can answer each $\varepsilon$ with $\delta=\varepsilon$. A corner is not a jump. **3.** One millimetre of paper is half a centimetre of water. Three notches are too many. One notch is just inside on the way up, and on the way down it is outside by a tiny bit. Half a notch is safe.
+::: {.answers}
+**Answers.** 1. The rule names $\frac{1\cdot\sqrt4}{10}=0.2$. The water is between $19$ and $21$ if the wheel is between $3.61$ and $4.41$, so the largest window is $0.39$. 2. Only for $240$, the limit. Every other number is a blot. 3. Yes. Think of the two arms of the river on the day of the lock: one jumps down by $5$, the other jumps up by $5$. If each value at noon is the one after the jump, the sum stands at $236$ all the time.
 :::
 
-## Where the story is not quite true
+## History notes
 
-A pond does not answer at once. If one opens a gate, a wave runs down the bed, and the pen would know of it a little later and more softly. In the story the water comes at once, because otherwise Oliver would have been at the pond until Sunday.
+**A proof that stopped in the middle.** In the 1890s René Baire was the best student in the written part of a great examination in Paris. In the oral part he was asked to prove that the exponential function, a well-known one, is continuous. He gave a proof that he had learned at school, and in the middle of it he saw that it was only an artifice, because it hardly used how the function is defined. The examiners were hard on him, and he was very disappointed. Then he went back to his notes and began to study continuity for functions of every kind. His thesis on discontinuous functions followed in 1899. The question had been about one function, and the bet of this tale can be played with all of them.
 
-And Alice was not as wrong as she thought. For this wheel there *is* a number that is good for all places, namely 0.04 of a notch. If it is good enough down at the sill, it is more than good enough everywhere else. But it had to be found first, and three was not it. There are other functions for which no such number exists, and Chapter 6 asks how one can tell.
-
-## On the landing
-
-In the evening Oliver put his feet into a tub of warm water. He said that he could still feel every notch. Gelsoth had the key round his neck again, and the gate stood at a hundred, and Alice sang him the thing that she had made up at the window.
-
-::: verse
-| A little here, a little there,
-| the wheel goes round, the pen will know.
-| Name me a finger or a hair,
-| I'll tell you just how far to go.
-|
-| But tell me also where you stand.
-| Up there I turn it with a shout.
-| Down here I hold it in my hand
-| and hardly dare to let it out.
-|
-| The boots cost six, the boots cost eight,
-| and nothing lies between the two.
-| A wheel gives warning. Boots won't wait.
-| One minute, and they've jumped on you.
-:::
-
-"Not the river," said Gelsoth, "and not the wheel." He dipped the pen and looked at the window, because it was six, and because at six he always wrote down the light.
-
-He held the pen over the paper, and a drop fell from it.
-
-"Who lives up there?" asked Alice.
-
-"Somebody who lights the lamp at six," said Gelsoth.
-
-They all looked. There was the slope, a bit lighter than the sky, and there was the place where the hut had to be. It was as dark as everything round it.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Where the word comes from · Continuous**
-
-In 1748 Leonhard Euler called a curve continuous if one single formula describes it from one end to the other. If it needs different formulas for its parts, it was discontinuous for him, even if one can draw it without lifting the pen. In 1821 Augustin-Louis Cauchy asked something else. If $x$ changes by a little, does the change of $f(x)$ become as small as you like? This is close to what we mean today. But the old meanings lived on for a long time. In 1893 the great English dictionary from Oxford still wrote that the slope of a continuous function never becomes infinite. Oliver's wheel would have failed at nought.
-
-*Source: Jeff Miller, Earliest Known Uses of Some of the Words of Mathematics, letter C, entry by John Aldrich.*
-:::
-
-::: card
-**At work today · The nought of a whole country**
-
-When a map of Great Britain says that a hill is 300 metres high, somebody must have said where one begins to count. This place is in Newlyn, a fishing port in Cornwall. In a small house on the pier a float went up and down in a well, and a pen wrote on a drum. From 1915 to 1921 people took the mean height of the sea there. It is 4.751 metres below a brass bolt in the same house. The sea has changed since then. The nought of the maps has stayed where it was.
-
-*Source: Ordnance Survey, "Ordnance Datum Newlyn, 100 years old", 30 April 2021.*
-:::
-
-::: links
-**Next tale:** 5.5, *A Museum of Jumps*. Gelsoth has a drawer for everything that ever broke.
-
-**Look back:** 1.5, *The Side of the Square Garden*. There a root had to be made first. Here it turns a wheel.
-
-**A postcard from the station G1** (Topology): *"Dear Oliver, here we have given up the ruler. We only say which places are neighbours, and your wheel still does not jump. Please send the boots back all the same. Edmund & Sons, Branch for Neighbours."*
-
-**In the Math3 Handbook:** N1, section 5.4, definitions `def:continuous-at` and `def:continuous-on`, theorems `thm:continuity-algebra` and `thm:composition-continuous`, propositions `prop:polynomials-continuous` and `prop:cont-sign`, example `ex:cont-sqrt`, pitfall `pit:cont-limit-of-composition`, remark `rem:cont-domain-matters`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "René-Louis Baire", MacTutor, University of St Andrews.*
