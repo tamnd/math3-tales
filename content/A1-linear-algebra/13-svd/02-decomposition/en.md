@@ -1,275 +1,194 @@
 ---
-title: Three Clothes Horses
+title: Three Machines for a Thousand
+form: 2
 ---
 
-::: sofar
-**The story so far.** The last gate is shut, but it works. It makes an egg out of a round plate, and there are two spokes that go in square and come out square. Before it there are three pairs of holes in the floor. In the step is cut a riddle about three who stand in a row by the wall: the first one turns you, the last one turns you, and the one in the middle hauls.
-:::
+The thirteenth machine did not fit into the shed.
 
-"That was a duster," said the keeper.
+It stood in the wet grass with its brass plate turned to the wall, and behind it on the garden path stood the fourteenth, and a cart with the fifteenth was on its way. People had heard of Professor Abel's machines and had begun to order their own. The baker wanted one that made his buns longer. The tailor wanted one that leaned everything to the right. The list of orders had a thousand lines, with four numbers in each, and until now every new plate had meant a new machine out of new iron.
 
-It was Tuesday, and the washing had to come down, because the ceiling had begun to drip on it. The keeper stood behind one of the three brass racks and held up something in which one could have wrapped a horse.
+Alice climbed over the fourteenth to get to the door. On the bench lay the paper bag from yesterday's lunch, with four things on it: the cross that goes in, the cross that comes out, and two lengths. She thought about the shed, the garden and the cart. If these four things were all there is to know about a machine, then nobody needed a thousand machines. One needed something that could be set to any cross and to any two lengths.
 
-"I hung it up at the front, and it was a duster," said the keeper. "I take it off at the back, and it's this. It's always so with this one. I hang up small things here, because then I needn't buy large ones."
+## Two that turn and one that stretches
 
-"And the other two?" asked Alice.
+It took them the whole morning, and they used up most of the thirteenth. In the end three small machines stood on wheels in the middle of the shed. Each of them had only one simple job.
 
-"They behave. The things only come off crooked. You hang them up straight, and in the evening they're askew. I've always blamed the draught."
-
-Alice had her arms full of wet cloth. She let it drop.
-
-"One hauls," she said. "And two turn! They stand by the wall, and there are three of them, and you've been hanging your washing on the riddle for forty years!"
-
-The keeper looked at the racks for quite a while.
-
-"Nobody told me," said the keeper.
-
-![Figure 1. A duster goes in at the front, and at the back somebody takes a bath sheet off.](figs/1-washing.svg)
-
-## Plink, plink, plink
-
-Without the washing one could see what they were. Each rack had a frame of brass, as high as Alice, and one could walk through it like a door without a house. What one pushed in at the front came out at the back. Two of them had one large wheel at the side, with the degrees round the rim. The third one had two wheels. One was for left and right and the other was for up and down, and round each of them ran numbers, from nought to nine.
-
-And under each frame were two feet, and in each foot was a pin.
-
-Oliver rolled the first rack over the first pair of holes. *Plink.* The second one went in behind it. *Plink.* The third one stood before the door. *Plink.* It sounded as if somebody had set three glasses on a table.
-
-"Nothing has happened," said Oliver.
-
-"They have to do what the gate does," said Alice. "All three together. Then it lets us through at last."
-
-"Then that's easy," said Oliver, and he rubbed his hands. "We know all of it from yesterday. The long half of the egg is six point seven and the short one is two point two, so this goes on the wheels in the middle. Then the egg lies along the floor, left and right. But it should lie along the rising line. So the last one turns it to the left, by forty-five degrees."
-
-He set the two wheels, and he set the last one. Then he sat down.
-
-"And the first one?" asked Alice.
-
-"It doesn't matter! What comes in is a round plate. You can turn a round plate as long as you like, and it's still a round plate. The first one is only there because of the rhyme."
-
-It sounded reasonable. Even the professor nodded, and then he stopped and looked for his pencil.
-
-## The cat is wrong
-
-Frederick had sent a whole box of round plates, each with a cat on it, and on the lid he had written his sentence for Tuesday. *Bring them back round.* Alice pushed the first plate under the door for comparison. Out came the egg that they knew. She laid it on the chalk, just as it had come.
-
-The second plate went through the three racks. It was hauled in the middle one, so that the frame groaned, and it was turned in the last one, and it slid against the door. It was an egg, six point seven by two point two, and it lay along the rising line. One could not have put a hair between the two.
-
-The gate did nothing at all.
-
-"Why not?" cried Oliver. "It's the same egg!"
-
-Euclid had sat down between the two plates. He looked at the left cat. She was long and thin and leaned to the right, as if there were a storm. He looked at the right cat. She was as broad as a sofa and as low as a slipper, and she was falling over backwards.
-
-"It's the same egg," said Alice. "But it isn't the same cat."
-
-![Figure 2. On the left is what the gate makes, and on the right is what Oliver's three machines make. The rim is the same.](figs/2-two-cats.svg)
-
-"The gate doesn't only say where the rim goes," said the professor. "It says where *each point* goes."
-
-"So one of my wheels is wrong," said Oliver. "But the rim is right. And if I touch one of them, the rim won't be right any more."
-
-Is that so? There are four wheels. Which of them could you turn without spoiling the egg, and how far must it go? Think of the two spokes from yesterday, (1, 3) and (−3, 1), and then set the wheels yourself.
-
-::: {.play #three-racks}
-![](figs/play-still.svg)
-
-**Turn, haul, turn.** Set the four wheels until your cat lies on the dashed one. The rim alone is not enough. There are four gates, and for some of them there is more than one right answer. On paper: draw the two spokes (1, 3) and (−3, 1). Turn them to the right until the long way of the middle machine can take hold of the first one. Make this one 6.7 times as long and the other one 2.2 times, and turn both to the left by 45 degrees. You should arrive at (15, 15) and (−5, 5).
-:::
-
-"The one in the middle is stupid," said Alice. "It can only haul to the right and up. If something lies askew, it can't help it, it hauls all the same. So you have to lay the thing in front of it properly."
-
-"What thing?"
-
-"The spoke! The one that has to get longest. The gate makes it longest if it's (1, 3), and that points up there, nearly to the door. Your middle one takes the spoke that points to the *right*. So the first rack must turn (1, 3) until it points to the right."
-
-"Seventy-one point six degrees," said Oliver, who had the number in his notebook. "To the right. And the other spoke comes along, because they are square, and then it points straight up, just where the second wheel hauls." He looked at the first rack with new respect. "It isn't there for the rhyme. It's there for the cat."
-
-![Figure 3. The cross goes through the three machines. The first one lays it straight, the second one hauls, and the third one lays it along the lines of the door.](figs/3-three-steps.svg)
-
-He turned the wheel to seventy-one point six. The third plate went through. The racks turned it, hauled it and turned it, and it lay down on the chalk with a long, thin cat in a storm.
-
-"I would have found that," said Oliver.
-
-"I know," said Alice. "But the cat would have been cross for longer."
-
-## What are the others for?
-
-The keeper had been sitting on the step all this time with a basket full of pegs.
-
-"That's this gate," said the keeper. "It's a strange one anyway. You won't tell me that my racks can do the others too. I have a hundred and eleven others, and each of them can do something of its own."
-
-"Give us one," said Alice.
-
-"The leaning gate. It turns nothing and it hauls nothing. It only pushes everything to the side, as the wind does. You won't get that out of turning and hauling."
-
-That was a good point, and Oliver scratched his head. The leaning gate sends one step to the right to (1, 0) and one step up to (1, 1). But it made an egg out of a plate, like every gate, and every egg has a long way and a short way. They walked over with a plate, they looked for the square cross, and they measured. In the end the wheels stood like this: 58.3 degrees to the right, then 1.618 and 0.618, then 31.7 degrees to the left. The plate went through the racks. It came out pushed to the side, and nothing else.
-
-"One point six one eight," said Alice. "I know that one! That's Edmund's rabbits. What is it doing *here*?"
-
-"It gets about," said the professor.
-
-Now it had become a game. The keeper called out gates, and the children set the wheels.
-
-| Gate | First rack | Middle rack | Last rack |
+| Place | What it does | What you set on it | Letter |
 |---|---|---|---|
-| The stretching gate | 0° | 2 and 1 | 0° |
-| The leaning gate | 58.3° to the right | 1.618 and 0.618 | 31.7° to the left |
-| The gate that turns by a quarter | 0° | 1 and 1 | 90° to the left |
-| The flat gate | 0° | 1 and 0 | 0° |
+| First | It turns everything and pulls nothing | One angle | $V^{\mathsf T}$ |
+| Second | It stretches along the floor and upwards, and never slantwise | Two lengths | $\Sigma$ |
+| Last | It turns everything and pulls nothing | One angle | $U$ |
 
-"For the quarter turn you could also set twenty and seventy," said Oliver. "If the middle one hauls evenly, then it doesn't matter who does how much of the turning."
+A machine that turns leaves each length and each right angle as it was. The letter $\Sigma$ is a capital sigma, because the lengths on its two dials are the singular values.
 
-"And the mirror gate?" asked the keeper, like somebody who plays the last card. "It lays everything down with its face to the floor."
+![Figure 1. The three machines on wheels, set for the lunch machine 3 0 / 4 5. What you put in on the left comes out on the right.](figs/01-en.svg)
 
-They found a small lever on the side of each turning rack. If one pulled it, the plate was turned over on its way. It became no longer and no shorter by that. So this too was a kind of turning, and nobody had to haul.
+Here is the plan. A turn to the left means against the hands of the clock, and a turn to the right means with them. The special cross of the lunch machine stands at a slant of $45$ degrees when it goes in. The stretching machine is too simple for that. It can only take hold of something that lies along the floor or stands upright. So the first machine must turn the cross back, by $45$ degrees to the right, until one arm lies flat and the other stands up. Now the second machine pulls the flat arm to $6.71$ and the upright arm to $2.24$. The last machine turns both arms to where they belong. The long arm lies flat and must point one step along and three steps up, to $(1,3)$. For this it needs a turn of $71.6$ degrees to the left.
 
-![Figure 4. The leaning gate, made of three machines. At the end stands a square that has only been pushed to the side.](figs/4-leaning.svg)
+![Figure 2. The special cross goes through the three machines. The first one lays it straight, the second one stretches it, and the last one brings it into its place.](figs/02-en.svg)
 
-One peg after the other went into the basket.
+So the two arms of the cross arrive exactly where the lunch machine puts them. And all other arrows? Each of them is mixed from the two arms. A machine of this kind keeps the mixture: if an arrow has two parts of the first arm and one part of the second, then what comes out has two parts of the stretched first arm and one part of the stretched second arm. So it is enough to check the two arms.
 
-"So these three can do what all of them do," said the keeper. "Then what have I been polishing the other hundred and eleven for?"
+## Oliver removes a machine
 
-Nobody had an answer to that. Alice thought that one ought to have one.
+Oliver, who had carried most of the iron, looked at the first machine for some time. What goes in is a round disc. The first machine turns it. And what is a round disc after it has been turned? He rolled the thing out into the grass and sat down on it.
 
-"They know their numbers by heart," she said at last. "These three have to be told each time."
+"I have saved us a third," he said.
 
-"That's true," said the keeper, and sat up straighter.
+Alice had to admit that it looked well. She sent a round biscuit through the two machines that were left and another through the old lunch machine, and she laid the results on top of each other. The two rims were the same all the way round.
 
-::: verse
-| I hung up a duster, I took down a sheet,
-| I hung up a sheet, and it grew.
-| For forty long years I've had cloths at my feet
-| and I thought, that is just what cloths do.
+But these biscuits had come from the baker. He was fond of Euclid, the professor's cat, and had drawn him on every one of them in black icing. From the old machine came a cat who was long and thin and leaned forward, as if he had seen a bird. From Oliver's two machines came a cat who lay on his back, and was a great deal wider than any cat has a right to be.
+
+![Figure 3. The same biscuit from the lunch machine and from Oliver's two machines. The rims are the same. The cat on the right lies on his back, with his head to the left.](figs/03-en.svg)
+
+::: {.verse}
+**What the Circle Said**
+
+| You may turn me to left, you may turn me to right,
+|     You may turn me from breakfast till tea,
+| And whoever comes in will declare at first sight
+|     That nobody's been turning me.
+|
+| But draw on my middle a nose and an ear
+|     And a tail with a curl at the end,
+| Then turn me the least little bit, and it's clear
+|     Which way I was standing, my friend.
 :::
 
-## The small wheel
+A turned circle looks the same as a whole, but each of its points is in another place. The first machine decides which arrow is pulled most. In the lunch machine this is the arrow at $45$ degrees. Without the first turn it is the arrow that lies flat, so Oliver's cat is pulled from side to side. The first machine can stay in the grass only if nobody asks for more than the rim. Oliver got up and rolled it back.
 
-At three o'clock they set the wheels for the last gate again, 71.6 and 6.7 and 2.2 and 45. This time they did not send a plate to look at. They sent it on, right up to the door.
+## The order in which they stand
 
-And the gate began to hum.
+To see the whole work, follow an arrow through all three. Here are the two that Oliver had scratched into the loaf, and the slanted arrow $(1,1)$.
 
-It had never done that. The keeper stood up, and the pegs rolled over the floor. All the gates of the hall hummed, each on its own note, and they had always known that this one was missing. Behind the rising line something heavy began to slide, and behind the falling line something light. Two bolts! They slid, and they got slower, and they stopped.
+| Goes in | After the first turn | After the stretch | After the last turn |
+|---|---|---|---|
+| (1, 0) | (0.71, −0.71) | (4.74, −1.58) | (3, 4) |
+| (0, 1) | (0.71, 0.71) | (4.74, 1.58) | (0, 5) |
+| (1, 1) | (1.41, 0) | (9.49, 0) | (3, 9) |
 
-"Not quite," said the professor. He had his ear on the door. "About half-way, I think. Both of them."
+The last column is right, for the plate says that $(1,0)$ goes to $(3,4)$ and $(0,1)$ goes to $(0,5)$. The third row shows why the first turn pays. The slanted arrow becomes flat, and the stretching machine has only one number to multiply.
 
-"Six point seven isn't right," said Oliver. "It was six point seven and a bit." He looked it up in the notebook. "Six point seven one." He took the large wheel in both hands and moved it by the width of a pencil line. *Rrrk.* The long bolt slid on, slowly and heavily, and it stopped with a thump that one could feel in one's feet.
+![Figure 4. The arrow (1, 0) on its way through the three machines.](figs/04-en.svg)
 
-"One!" said Oliver.
+On paper the three machines stand the other way round:
 
-"Now two point two four," said the professor.
+$$A=U\,\Sigma\,V^{\mathsf T}$$
 
-"Is that exact?"
+The arrow $\mathbf x$ is written at the right end, as in $A\mathbf x$, so the machine beside it works first. One reads the formula from right to left. If you change the order, you get another machine, as you do with a sock and a shoe.
 
-"No. It's the root of five. Two point two three six, and then nought, six, seven..."
+![Figure 5. The four numbers of the lunch machine, taken apart. The arrow goes in at the right end.](figs/05-en.svg)
 
-"Then I want the root of five," said Oliver. "I've been wrong once today. This one is going to be *right*."
+The numbers in Figure 5 are not new either. The columns of $U$ are the arms that come out, $\mathbf u_1$ and $\mathbf u_2$, cut to length $1$. The rows of $V^{\mathsf T}$ are the arms that go in, $\mathbf v_1$ and $\mathbf v_2$. A matrix with $\mathbf v_1$ and $\mathbf v_2$ as its columns is called $V$, and it turns the flat and the upright arrow into the slanted cross. We need the way back, from slanted to straight. For a turn the way back is the same table with rows and columns exchanged, as chapter 10 showed, and this is what the small $\mathsf T$ says.
 
-The small wheel was stiff. He turned it to two point two four, and that was a little too far, and he turned it back, and that was too far as well. Behind the falling line the short bolt slid out and in and out again. Two point two three. Two point two three seven. He took one of the rods, put it between the spokes of the wheel, and leaned on it.
+The dials for any machine are found in three steps. The symmetric table $A^{\mathsf T}A$ of the last tale gives the arms $\mathbf v_1$ and $\mathbf v_2$ and the squares of the two lengths. Take the roots. Then send the arms through the machine and divide by the lengths, $\mathbf u_1=A\mathbf v_1/\sigma_1$, and the same for $\mathbf u_2$. This last step needs a length that is not $0$. If $\sigma_2=0$, nothing comes out of the second arm, and you take for $\mathbf u_2$ any arrow of length $1$ at a right angle to $\mathbf u_1$. It gets multiplied by $0$ anyhow.
 
-"Oliver," said Alice.
+## Orders from everywhere
 
-"Just a hair more."
+Now the orders could come. The tailor got the machine that leans to the right. It stands in the second row of the table, and by the look of its plate it neither turns nor stretches:
 
-"It doesn't *end*," said the professor. "The root of five has no last..."
+| Plate | First turn, to the right | Stretch | Last turn, to the left |
+|---|---:|---:|---:|
+| 3 0 / 4 5 | 45° | 6.71 and 2.24 | 71.6° |
+| 1 2 / 0 1 | 67.5° | 2.41 and 0.41 | 22.5° |
+| 0 −1 / 1 0 | 0° | 1 and 1 | 90° |
+| 2 0 / 0 0 | 0° | 2 and 0 | 0° |
 
-It cracked. It was not a loud noise. A tooth of brass jumped over the chalk, and the small wheel ran backwards, past the two and past the one, and it stopped at nought.
+For the machine 0 −1 / 1 0, which is a quarter turn, Oliver found $20$ degrees to the right and then $110$ degrees to the left. That is correct as well. If the two stretches are equal, every cross stays a cross, and you may choose. The two lengths have no such freedom. They are always the same, whoever does the work.
 
-Behind the falling line the short bolt fell back into its place.
+A customer from the post office wanted 0 1 / 1 0, which lays every letter on its face. No turn does this. So the turning machines got a lever on the side that turns things over, as a mirror does. It pulls nothing either, so from now on the word turn includes the mirror. The determinant of chapter 7 is negative if a machine turns figures over, and then the lever is needed once.
 
-The humming was over.
+## The sculptor's plate
 
-![Figure 5. The small wheel stands at nought. One tooth is missing.](figs/5-broken.svg)
+The last customer was a sculptor. Her machine had two numbers for what goes in and three for what comes out:
 
-Nobody said anything. That was the worst of it. Oliver knelt down and looked for the tooth. When he had found it he held it to the place where it belonged, as if it might grow on again.
+$$B=\begin{pmatrix}1&1\\0&1\\1&0\end{pmatrix}$$
 
-"Two point two four would have done," he said to the floor.
+A flat drawing goes in, and it comes out standing at a slant in the room, like a plate that leans in a rack. The three machines manage this too. The first turns the drawing by $45$ degrees on the table. The second stretches it by $\sqrt3\approx1.73$ and $1$, and it needs a third row, because three numbers must come out:
 
-Alice did not say yes, and she did not say no. She took a plate out of the box and pushed it through the three racks, because she had to do something. It was turned, and it was hauled. What slid against the door was not an egg any more. It was a stick, thirteen hands long, and it lay along the rising line, and somewhere in it there had to be a cat.
+$$\Sigma=\begin{pmatrix}\sqrt3&0\\0&1\\0&0\end{pmatrix}$$
 
-Euclid sniffed at it from one end to the other. Then he went and sat down beside Oliver.
+The third row makes a third number, a height, and with a row of zeros this height is always $0$. The last machine takes the plate, still flat on the table, and turns it in the room.
+
+Take the arrow $(1,1)$ once more. After the first turn it is $(1.41,0)$, after the stretch it is $(2.45,0,0)$, and the last turn puts it at $(2,1,1)$. That is what the plate of $B$ says, and the length is right: $\sqrt{4+1+1}\approx2.45$.
+
+![Figure 6. The sculptor's machine. The disc is turned and stretched on the table, and then the last machine turns it in the room.](figs/06-en.svg)
+
+The height is $0$ for every arrow, so the row of zeros in $\Sigma$ and the third column of $U$ do no work. You may cross them out, and you have the **reduced** decomposition. With the third column you have the **full** one, and then $U$ is a real turn of the whole room.
+
+![Figure 7. Full and reduced decomposition of the sculptor's machine. A pale field is a number 0. The grey parts are only ever multiplied by 0.](figs/07-en.svg)
+
+## What the professor knew already
+
+"But we have taken machines apart before," said Oliver. That was in chapter 8, with eigenvectors, and he was right. There a machine is written as $A=PDP^{-1}$, and the arrows in $P$ serve for the way in and for the way out. This is excellent if a machine has to work a hundred times, because the way out and the next way in cancel each other. But the arrows in $P$ can be crooked, and some machines, such as 1 2 / 0 1, do not have enough of them. The three machines need two crosses, and for that price they have right angles and never refuse a plate.
+
+One warning is for people who let a computer do it. Take the plate 1 1 / 0 0.00001 and a calculator that keeps eight digits after the point. In $A^{\mathsf T}A$ stands the number $1+0.0000000001$, and the calculator writes $1$. Then the second singular value comes out as $0$, although it is about $0.000007$. The number itself would have fitted into the calculator, but its square is too small. Good programs therefore find the two crosses without computing $A^{\mathsf T}A$ first. For paper and pencil it is the right way.
+
+## The road so far
+
+![Figure 8. How to set the three machines for any plate.](figs/08-en.svg)
+
+In the evening the cart took the old children to a farmer who needed something heavy to hold down his haystack. Only the lunch machine was allowed to stay. The professor patted it, and nobody looked at him just then. Alice painted three lines of rules on the wall, and then five more, because the wall was so empty now:
+
+::: {.verse}
+**Rules of the House**
+
+| One to turn it, one to stretch,
+| One to turn it on its way:
+| That is all you need to fetch
+| For a thousand jobs a day.
+|
+| Never let the last begin,
+| Never leave the first outside,
+| Or the cat that you put in
+| Comes out on his back, and wide.
+:::
+
+The shed had never been so tidy. Three machines stood there, each with a job that a child can understand, and together they are any machine at all. Oliver still walked round them, for he had a feeling that they were hiding something. If a machine lies open in its parts, what else can one read from them?
 
 ## The mathematical secret
 
-Each gate can be made of three machines. If $A$ is any table of real numbers, then there are a turn $V^{\mathsf T}$, a stretching along the axes $\Sigma$ and one more turn $U$ with
+> **Singular value decomposition (SVD):** each real matrix $A$ with $m$ rows and $n$ columns can be written as
+>
+> $$A=U\Sigma V^{\mathsf T}$$
+>
+> **$U$ and $V$** are orthogonal, with $m$ and with $n$ columns: their columns have length $1$ and are at right angles to each other, so $U^{\mathsf T}U=I$ and $V^{\mathsf T}V=I$.
+>
+> **$\Sigma$** has $m$ rows and $n$ columns. On its diagonal stand $\sigma_1\ge\sigma_2\ge\dots\ge0$, and all other entries are $0$.
+>
+> **How to find it:** the columns of $V$ are eigenvectors of $A^{\mathsf T}A$, the $\sigma_i$ are the roots of its eigenvalues, and $\mathbf u_i=A\mathbf v_i/\sigma_i$ if $\sigma_i>0$. Fill up the rest of $U$ with arrows of length $1$ at right angles.
+>
+> **What is unique:** the singular values are. The columns of $U$ and $V$ are not. You may, for example, put a minus sign before $\mathbf u_i$ and $\mathbf v_i$ together, because the two signs cancel in the product.
 
-$$A=U\,\Sigma\,V^{\mathsf T}.$$
+The letter $I$ is the machine that changes nothing, and $U^{\mathsf T}U=I$ says that $U^{\mathsf T}$ undoes what $U$ has done. The word orthogonal means turns together with mirrors.
 
-We read it from the right, because the machine on the right works first. This is the **singular value decomposition**, or SVD for short. For the last gate it says
+## Alice's notebook
 
-$$\begin{pmatrix}3&4\\0&5\end{pmatrix}=\frac1{\sqrt2}\begin{pmatrix}1&-1\\1&1\end{pmatrix}\begin{pmatrix}3\sqrt5&0\\0&\sqrt5\end{pmatrix}\frac1{\sqrt{10}}\begin{pmatrix}1&3\\-3&1\end{pmatrix}.$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| $A=U\Sigma V^{\mathsf T}$ | Three small machines on wheels | Build and understand any machine from simple parts |
+| First turn $V^{\mathsf T}$ | A slanted cross is laid straight | Decide which arrow is pulled most |
+| Stretch $\Sigma$ | A machine that only pulls along the floor and upwards | Carry the singular values |
+| Last turn $U$ | The stretched cross is brought into its place | Put the result where it belongs |
+| From right to left | First the sock and then the shoe | Read the formula in the right order |
+| Reduced form | A height that is always 0 is crossed out | Save space |
 
-The rows of $V^{\mathsf T}$ are the two spokes $\mathbf v_1,\mathbf v_2$ that go in, made to have length 1. The columns of $U$ are the two directions $\mathbf u_1,\mathbf u_2$ that come out. So the whole statement is only what we saw on Monday, written for both spokes at once: $A\mathbf v_1=\sigma_1\mathbf u_1$ and $A\mathbf v_2=\sigma_2\mathbf u_2$.
+## Think about it
 
-Why does it work for *each* gate? The table $A^{\mathsf T}A$ pulls evenly, and Chapter 12 has shown that such a table always has directions at right angles to each other. These are the $\mathbf v$. One sends them through the gate, and what comes out is again at right angles. The table need not be square, and it need not have an inverse. In this it differs from the diagonal form of Chapter 8, which some machines do not have.
+1. The first machine is set to $0$ degrees, the stretches are $3$ and $2$, and the last machine turns by $90$ degrees to the left. Which plate has this machine? Where do $(1,0)$ and $(0,1)$ go?
+2. Oliver leaves out the last machine instead of the first. What is wrong with the biscuit now, the shape of the rim, its direction or the cat?
+3. Somebody finds $\sigma_1=4$ and $\sigma_2=4$ for a machine with four numbers. What does the machine do to a drawing of a cat?
 
-"Turn" means here: change no length. A table that does this is called *orthogonal*, and it may also turn things over like a mirror. That is the small lever.
-
-The wheels of the middle machine are fixed by the gate, up to their order. The turns are not. One can add half a turn to the first *and* the last one, and nothing changes. If one adds it only to the first one, then all of it comes out with the wrong sign. That is why one does not look for $U$ and $V$ apart. One takes $\mathbf v_1$, sends it through the gate, and lets the gate say what $\mathbf u_1$ is.
-
-## Try it at home: the leaning gate in a pack of cards
-
-Take a pack of playing cards, or a thick block of notes, and lay it on the table. Look for a coin that is about as wide as the pack is high. Draw round it on the *side* of the pack, over the edges of all the cards. Now push the pack askew, evenly, until the topmost card has moved to the side by as much as the pack is high.
-
-You have built the leaning gate. The circle has become an egg. Measure its longest way and its shortest one, and divide both by the width of the coin. You should get about 1.6 and 0.6. That is $1.618$ and $0.618$, the two wheels of the middle rack, and nobody has turned or hauled anything.
-
-## Puzzles
-
-1. A gate has the rows 0 −2 and 3 0. It sends (1, 0) to (0, 3) and (0, 1) to (−2, 0). How do you set the three racks?
-2. The first rack turns 30 degrees to the right, both middle wheels stand at 2, and the last rack turns 50 degrees to the left. What does it do all together? The first rack is taken away. Can the other two still do it?
-3. Somebody has exchanged the two wheels in the middle. Now it hauls by 2.24 to the right and by 6.71 up. Can you still make the last gate, if you may set the first and the last rack anew?
-
-::: answers
-**1.** The first rack stands at 0, the middle one at 3 and 2, and the last one turns by 90 degrees to the left. **2.** It turns everything by 20 degrees to the left and makes it twice as large. Yes: the last rack is set to 20. When both wheels are the same, the first rack has nothing to lay straight. **3.** Yes. Now the spoke (1, 3) must point *up* when it comes to the middle, so the first rack turns by 18.4 degrees to the left. After that the long way points up, and the last rack turns by 45 degrees to the right.
+::: {.answers}
+**Answers.** 1. The arrow $(1,0)$ becomes $(3,0)$ and then $(0,3)$. The arrow $(0,1)$ becomes $(0,2)$ and then $(-2,0)$. These are the columns, so the plate is 0 −2 / 3 0. 2. The rim has the right shape and size, but it lies in the wrong direction. The cat is stretched in the right way, and only the whole biscuit has to be turned. 3. It makes the drawing four times as wide and four times as high, and it may turn it or lay it on its face. The cat keeps its shape, because it is pulled equally in all directions.
 :::
 
-## Where the story is not quite true
+## History notes
 
-Cloth does not grow on a rack, not even in forty years. And a frame of brass with a wheel can turn only a flat thing. In space, a turn needs more than one wheel, and in a world with a thousand numbers it needs a great many of them. The three machines are still three. In these worlds the middle one may also have more ways out than ways in, or fewer.
+**A lesson for students.** Eugenio Beltrami published the first of these decompositions in 1873, in a journal for the students of the Italian universities. He wanted to encourage them to become familiar with bilinear forms. These are formulas such as $3xu+4yu+5yv$, and the numbers in them make up a table, here 3 0 / 4 5. He treated only square tables whose inverse exists and whose singular values are all different. In the next year Camille Jordan published his own work, which did not depend on Beltrami's and was more complete. So the three machines were discovered twice within two years.
 
-The story also hides who does the work. For four numbers one can find the wheels with a cross and a protractor. For large tables a computer does it, and it does not take the way over $A^{\mathsf T}A$, because rounding does damage there. It turns two columns at a time until all of them are at right angles.
+*Source: G. W. Stewart, "On the Early History of the Singular Value Decomposition", SIAM Review 35, 1993, pages 551 to 566.*
 
-## On the landing
+**The matrix on the bridge of the Enterprise.** In 1976 Cleve Moler and the film group of the laboratory in Los Alamos made a computer film of six minutes. Its title was "Matrices and Their Singular Values", and until then it had been shown only a few dozen times. In 1979 it came to the cinema with the first Star Trek film, where it runs on a display of the science officer on the bridge of the Enterprise. Very few of the people in the cinema can have known that they were looking at a matrix.
 
-Clara had kept the soup warm. Oliver put the tooth on the table beside his plate, and he did not eat.
-
-"What does it do now, your machine?" asked Clara.
-
-"It makes sticks."
-
-"Always?"
-
-"Always. No matter what you put in." He pushed the tooth to and fro with his spoon. Then he stopped. "One bolt has stayed open," he said. "The long one. I heard the short one fall, but I didn't hear the long one."
-
-"Well then," said Clara. "Something in there must still be right."
-
-Oliver looked at her. Then he looked at the soup, as if somebody had only just put it there.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Who was it? · Two who did not wait for each other**
-
-Eugenio Beltrami (1835 to 1899) published the decomposition in 1873, in an Italian journal for students of the universities. He wanted to encourage them to become familiar with such forms. He wrote only about square tables that can be undone, and he left out the case that two of the numbers are the same. Camille Jordan (1838 to 1921) published his own way to it one year later, without knowing of Beltrami's, and he treated the subject completely. Neither of them wrote with matrices. Most of the classical decompositions are older than the common use of matrices.
-
-*Source: G. W. Stewart, On the Early History of the Singular Value Decomposition, SIAM Review 35 (1993), pages 551 to 566.*
-:::
-
-::: card
-**It really happened · Three machines on the bridge**
-
-In 1976, Cleve Moler and Charlie Barnett of the film group in Los Alamos made a film of six minutes. It showed with moving computer pictures how a program finds the singular values of a matrix. A few years later the makers of the first Star Trek film asked Los Alamos for computer pictures for the screens on the bridge of the Enterprise. They chose the film about the matrix, and it runs on the screen of the science officer. The film came to the cinema in 1979.
-
-*Source: C. Moler, 1976 Matrix Singular Value Decomposition Film, blog "Cleve's Corner", MathWorks, 10 December 2012.*
-:::
-
-::: links
-**Next tale:** 13.3, *One Wheel Turns, One Does Not*, where Oliver listens to what is still right.
-
-**Look back:** 8.7, *Edmund's Rabbits*, where 1.618 was the number of a herd. And in 3.2, *Two Machines That Would Not Change Places*, you can read why the order of the racks matters.
-
-**A postcard from the station P8** (The High Halls): *"Dear Alice, three racks of brass have arrived. We use them to answer questions about data with a thousand columns. Somebody has left a peg on one of them. Is it yours? Edmund & Sons, High Hall Branch."*
-
-**In the Math3 Handbook:** A1, section 13.2, theorem `thm:svd`, definition `def:svd`, algorithm `alg:svd-jacobi`.
-:::
+*Source: C. Moler, "1976 Matrix Singular Value Decomposition Film", Cleve's Corner, MathWorks, 10 December 2012.*

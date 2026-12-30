@@ -1,228 +1,201 @@
 ---
-title: Cỗ máy quay ngược thời gian
+title: Hươu cao cổ và nhím
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Thứ Bảy này cây cầu kéo của lâu đài phải nằm xuống, vì đó là ngày thư viện cho mượn sách. Hai cỗ máy đã rơi khỏi nó, một cỗ xoay và một cỗ kéo dài. Trong nhà kho của giáo sư, hai anh em đã tìm ra rằng máy xoay phải đi trước. Giờ chỉ cần một tấm biển, 0 −2 và 1 0, là cầu đi từ $(0,4)$ đến $(-8,0)$. Nhưng tối thứ Bảy cầu còn phải đứng lên lại, mà trong nhà kho chẳng có tay quay nào quay ngược được.
-:::
+Cậu bé Oliver tìm ra cái cần gạt là nhờ đi tìm miếng bánh mì kẹp. Cần gạt nằm ở lưng cỗ máy, chỗ trước nay không ai ngó tới, bên dưới gắn mấy chữ nhỏ bằng đồng: TRỞ LẠI. Miếng bánh cũng ở đó.
 
-"Cây cầu mà chỉ biết hạ xuống," Alice nói, "thì gọi là cái sàn."
+Cậu kéo cần. Cỗ máy ho khục một tiếng, rồi băng chuyền chạy ngược. Bây giờ hình đi vào từ khay và chui ra ở khe. Cô bé Alice lấy ngôi nhà cỗ máy vừa làm ra, một ngôi nhà bề thế, cao ngất, đặt lên khay. Từ trong khe hiện ra ngôi nhà nhỏ ban sáng, góc nào về đúng chỗ góc ấy.
 
-Hôm ấy là thứ Tư, và trời mưa. Oliver ngồi trên bậc cửa nhà kho, ra sức kéo chiếc ủng bên trái. Khu vườn ướt đến nỗi cậu đã lội qua một chỗ còn sâu hơn cả ủng.
+![Hình 1. Một cỗ máy có cần gạt. Chạy tới thì ngôi nhà lớn lên, gạt TRỞ LẠI thì ngôi nhà lấy lại hình cũ.](figs/01-vi.svg)
 
-"Tay quay không chịu quay ngược," Alice nói, "thì mình cần một cỗ máy khác. Cỗ nào gỡ lại được việc của nó."
+Thế là Oliver đi dọc cả dãy, gạt thử từng cái cần, vui được đúng mười lăm phút. Rồi cậu tới chỗ máy ép. Máy ép là cỗ máy có các số 1, 0, 0, 0. Máy nhớ mỗi điểm lệch sang phải bao nhiêu, còn điểm ấy cao bao nhiêu thì quên sạch. Sáng nay hai bạn đã cho một con hươu cao cổ vào đó. Hươu đi ra thành một cái vạch nằm trên mặt đất, và Oliver thương nó lắm. Cậu đặt cái vạch lên khay rồi lần tay ra sau tìm cần gạt.
 
-"Làm gì có. Anh đọc hết biển rồi."
+Không có cần gạt nào. Đến cái lỗ để lắp cần cũng không.
 
-"Còn chiếc hộp." Cô nhấc nó từ trên kệ xuống. "Máy xoay thì xoay sang trái. Vậy em cần một cỗ xoay sang phải. Còn với máy kéo dài thì em cần một cỗ làm mọi thứ hẹp đi một nửa." Cô viết hai tấm biển lên sàn:
+Vì sao có cỗ máy quay lại được, có cỗ thì không? Và nếu quay lại được thì bốn ô cửa sổ của cỗ máy đi về ghi những số nào?
 
-$$\begin{pmatrix}0&1\\-1&0\end{pmatrix}\qquad\qquad\begin{pmatrix}\tfrac12&0\\0&1\end{pmatrix}$$
+## Đường về cũng là một cỗ máy
 
-"Hôm qua mình xoay rồi kéo dài. Vậy hôm nay mình xoay lại, rồi ép ngắn lại." Cô vặn núm theo tấm biển thứ nhất và đút cây cầu vào. Lúc ấy nó đang nằm trên hào, là mũi tên $(-8,0)$. Rồi cô vặn núm theo tấm biển thứ hai và đút nó vào lần nữa.
+Cái cần gạt làm đúng việc của một ma trận. Cỗ máy xóa đi việc $A$ đã làm gọi là **ma trận nghịch đảo** của $A$, viết là $A^{-1}$. Với những cỗ máy đã quen mặt, Alice và Oliver tìm được nghịch đảo mà chẳng cần đến bút chì.
 
-Cây cầu đứng lên. Nó cứ đứng lên mãi. Nó cao tám mét, mỏng như sợi mì, và bên cạnh nó cái hộp bánh quy trông bé tí.
+| Cỗ máy | Việc máy làm | Muốn trở lại thì | Nghịch đảo |
+|---|---|---|---|
+| $\begin{pmatrix}2&0\\0&3\end{pmatrix}$ | Rộng gấp đôi, cao gấp ba | Thu còn nửa chiều rộng, một phần ba chiều cao | $\begin{pmatrix}\frac12&0\\0&\frac13\end{pmatrix}$ |
+| $\begin{pmatrix}0&-1\\1&0\end{pmatrix}$ | Quay một phần tư vòng ngược chiều kim đồng hồ | Quay một phần tư vòng theo chiều kim đồng hồ | $\begin{pmatrix}0&1\\-1&0\end{pmatrix}$ |
+| $\begin{pmatrix}1&1\\0&1\end{pmatrix}$ | Xiêu sang phải | Kéo ngược về bên trái | $\begin{pmatrix}1&-1\\0&1\end{pmatrix}$ |
+| $\begin{pmatrix}0&1\\1&0\end{pmatrix}$ | Lật qua đường chéo của ô vuông | Lật thêm lần nữa | $\begin{pmatrix}0&1\\1&0\end{pmatrix}$ |
 
-"$(0,8)$," Alice nói. "Cỗ ép ngắn chỉ ép được chiều ngang. Mà nó đang đứng thì làm gì có chiều ngang. *Lại y như hôm qua*."
-
-"Thì đúng rồi," Oliver nói từ bậc cửa. Mặt cậu tím cả lại. "Em cởi tất trước khi cởi ủng."
-
-Cậu giơ chân lên. Chiếc ủng vẫn còn nguyên trên đó.
-
-"Buổi sáng anh đi tất rồi mới đi ủng," cậu nói. "Buổi tối anh đâu có bắt đầu bằng tất được. Nó ở trong mà. Việc làm sau cùng thì phải gỡ ra trước." Cậu kéo thêm một cái. Chiếc ủng tuột ra, một mảng vườn khá to tuột ra theo, rồi cậu mới cởi tất. "Việc sau cùng là kéo dài. Thì ép ngắn trước đã. *Rồi* mới xoay lại."
-
-Họ làm theo thứ tự ấy. Cây cầu ngắn lại còn bốn mét, rồi đứng lên, cao bốn mét và dày đúng như nó phải dày. Hộp bánh quy trông lại ra dáng lâu đài.
-
-![Hình 1. Kéo cầu lên. Ở hàng trên, người ta gỡ việc xoay trước, và cầu cao gấp đôi mức cần. Ở hàng dưới, việc làm sau cùng được gỡ ra trước.](figs/1-order.svg)
-
-"Gộp thành một biển đi," Oliver nói. Lúc này thì cậu ấm rồi. Cậu cho hai mũi tên đi qua cả hai cỗ, và Alice ghi lại nơi chúng đến:
-
-$$\begin{pmatrix}0&1\\-1&0\end{pmatrix}\begin{pmatrix}\tfrac12&0\\0&1\end{pmatrix}=\begin{pmatrix}0&1\\-\tfrac12&0\end{pmatrix}$$
-
-Một tấm biển để hạ, một tấm biển để kéo lên. Bao diêm chạy qua, cây cầu dựng lên sau lưng nó, và hai quả nho khô được ngủ yên trong lâu đài.
-
-"Vậy là cỗ máy nào cũng có một cỗ gỡ lại nó," Oliver nói. "Cứ làm ngược lại là xong. Cái gì cũng gỡ được hết!" Cậu nhìn ra vườn. "Gỡ được cả Chủ nhật."
-
-Giáo sư đang lau kính. "Chủ nhật thì ông muốn giữ," ông nói. "Nhưng cháu nói tiếp đi."
-
-## Ba số không
-
-Mười một giờ, bác đưa thư đến. Dưới áo mưa bác có một gói mỏng, bên ngoài ghim một lá thư.
-
-*Kính gửi giáo sư, đây là bản vẽ của bộ đồng hồ, để ông biết các cỗ máy nằm ở đâu. Em gái cụ cố tôi vẽ nó. Chỉ có một bản này thôi. Thứ Bảy ông nhớ mang trả. Delia.*
-
-Họ mở nó ra trên bàn thợ. Nó đã bị gấp mười một lần, và nếp gấp nào cũng đi qua một chỗ quan trọng. Trên đó có bánh xe, có thanh truyền, có những con số nhỏ viết bằng mực nâu. Nhìn là biết có người đã yêu từng cái răng cưa một.
-
-"Số này em không đọc được," Alice nói. "Nó nằm đúng nếp gấp."
-
-Oliver muốn làm một việc tốt. Cậu muốn thật lòng, và về sau cũng không ai nói khác đi.
-
-Cỗ thứ sáu trong dãy là một máy ép. Nó có hai trục lăn, và cô của giáo sư từng dùng nó để là khăn trải bàn. Oliver nhìn tấm biển, đúng như cậu đã học được.
-
-$$\begin{pmatrix}1&0\\0&0\end{pmatrix}$$
-
-"Một số một với ba số không," cậu nói. "Cỗ này hầu như chẳng làm gì. Nó chỉ là phẳng nếp gấp thôi."
-
-Cậu đặt bản vẽ lên khay và quay.
-
-Nó là phẳng nếp gấp thật.
-
-Thứ chui ra ở đầu bên kia là một cái vạch. Nó dài đúng bằng bề ngang của bản vẽ, và mỏng như sợi tóc. Có vài chỗ hơi nâu. Oliver lật nó lại. Mặt sau cũng là một cái vạch.
-
-![Hình 2. Trên tấm biển của máy ép có một số một và ba số không.](figs/2-press.svg)
-
-Một lúc lâu chỉ còn nghe tiếng mưa.
-
-"Không sao đâu," Oliver nói. "Không sao đâu mà. Mình còn chiếc hộp. Anh chỉ phải gỡ lại thôi." Cậu nắm lấy mấy cái núm. Mặt cậu không tím nữa, mà trắng bệch.
-
-Chiếc hộp có thể là bất kỳ cỗ máy nào có bốn con số. Bạn sẽ vặn những số nào để lấy lại bản vẽ? Nếu tìm được, hãy thử chúng với điều này: máy ép đưa $(3,2)$ đến $(3,0)$. Nó đưa $(3,100)$ đến đâu? Bạn thử đi đã, rồi hãy đọc tiếp.
-
-## Hai bức tranh, một cái vạch
-
-Cậu thử những số lớn. Cái vạch dài ra. Cậu thử những số khác, và cái vạch ngả sang trái, hoặc dựng ngược đầu lên. Nó không bao giờ dày thêm. Cậu vặn núm suốt nửa tiếng, và thứ gì chui ra khỏi hộp cũng là một cái vạch.
-
-Alice không giúp cậu, nhưng cũng không bỏ đi. Cô ngồi dưới sàn và vẽ ngôi nhà của mình, rộng ba ô. Cô cho nó đi qua máy ép. Rồi cô vẽ một con bò. Đó là một con bò rất cao, nhưng cũng chỉ rộng ba ô, và cô cho nó đi qua máy ép nốt. Cô đặt hai cái vạch cạnh nhau trên bàn.
-
-"Anh Oliver," cô nói. "Cái nào là con bò?"
-
-Cậu nhìn chúng. Cậu lật chúng lại. Cậu giơ chúng ra trước ánh sáng, như đã làm với hai ngôi nhà hôm thứ Hai.
-
-"Anh không biết," cậu nói. "Chúng giống hệt nhau."
-
-"Thế cái nào là bộ đồng hồ?"
-
-Cậu không nói gì.
-
-![Hình 3. Một ngôi nhà, một con bò và một bộ đồng hồ đi qua máy ép. Cái vạch nào là của con bò?](figs/3-same-line.svg)
-
-"Anh nhìn này," Alice nói khẽ. Cô viết lên sàn:
-
-$$\begin{pmatrix}1&0\\0&0\end{pmatrix}\begin{pmatrix}3\\2\end{pmatrix}=\begin{pmatrix}3\\0\end{pmatrix}=\begin{pmatrix}1&0\\0&0\end{pmatrix}\begin{pmatrix}3\\100\end{pmatrix}$$
-
-"Ba sang phải, hai lên trên thì ra $(3,0)$. Ba sang phải, một trăm lên trên cũng ra $(3,0)$. Bây giờ em đưa cho cỗ máy của anh một mũi $(3,0)$. Nó phải trả lại cái gì?"
-
-"Trả lại số hai."
-
-"Hoặc số một trăm. Nó làm sao biết được. Chẳng ai biết được. Em đưa cho nó cái vạch, thì nó phải trả em cả ngôi nhà *lẫn* con bò *lẫn* bộ đồng hồ, từ một cái vạch. Mà nó là một cỗ máy, nó chỉ có một câu trả lời thôi."
-
-Oliver buông mấy cái núm ra.
-
-"Vậy không phải là mình chưa tìm ra mấy con số," cậu nói.
-
-"Không phải."
-
-"Là không có."
-
-"Không có," Alice nói.
-
-Từ nãy đến giờ giáo sư chưa nói câu nào. Ông cầm cái vạch trên bàn lên, cuộn nó quanh ngón tay như cuộn một sợi chỉ, rồi cho vào phong bì. Ngoài phong bì ông viết: *Bộ đồng hồ, nhìn từ trên xuống*. Mà đúng là thế thật.
-
-"Có lần cô của ông ép một lá thư trong đó," ông nói. "Cô ấy kể đấy là thư của một người mà cô ấy rất quý. Cô ấy vẫn giữ cái vạch."
-
-::: {.play #undo}
-![](figs/play-still.svg)
-
-**Đường về.** Một ngôi nhà đã đi qua một cỗ máy, và bên trái là thứ chui ra. Vặn bốn núm của chiếc hộp cho đến khi nó trả lại ngôi nhà. Bên dưới có ghi cỗ máy đầu đã làm gì. Nếu bạn nghĩ rằng không có đường về thì cứ nói thế. Trên giấy, bạn chơi hai người với những mũi tên. Một người nêu một cỗ máy. Người kia phải nêu cỗ máy gỡ lại nó, hoặc chỉ ra hai mũi tên cùng đến một chỗ.
-:::
-
-## Bí mật toán học
-
-Cỗ máy không làm gì cả có tấm biển 1 0 và 0 1. Đó là **ma trận đơn vị** $I$. Một ma trận vuông $A$ có **nghịch đảo** nếu có một ma trận $A^{-1}$ gỡ lại được việc của nó, dù cỗ nào trong hai cỗ đi trước:
+Đi tới rồi đi về thì coi như chưa đi đâu cả. Cỗ máy không làm gì là ma trận đơn vị $I$, có số 1 trên đường chéo chính và số 0 ở mọi chỗ khác. Vậy nghịch đảo phải thỏa mãn
 
 $$A^{-1}A=I\qquad\text{và}\qquad AA^{-1}=I$$
 
-Với ma trận vuông, chỉ cần thử một trong hai điều ấy. Điều còn lại sẽ tự đúng theo.
+Đẳng thức thứ nhất nói rằng việc đã làm thì xóa được. Đẳng thức thứ hai nói rằng lùi về trước rồi mới đi tới cũng được. Số $-1$ nhỏ xíu kia chỉ là ký hiệu của "đường về". Với ma trận thì chẳng có phép "một chia cho" như với số thường.
 
-Với hai hàng và hai cột thì có sẵn một công thức. Đổi chỗ $a$ và $d$, đổi dấu $b$ và $c$, rồi chia cả bốn số cho $ad-bc$:
+Hàng đầu của bảng khiến Oliver nảy ra một ý. Ở đó số 2 thành $\frac12$, số 3 thành $\frac13$. Thế là cậu sang cỗ máy bên cạnh, hàng trên có 2 và 1, hàng dưới có 1 và 1, lấy 1 chia cho từng số rồi đặt vào các ô $\frac12$, 1, 1 và 1. Ngôi nhà không trở về hình cũ mà thành một mảnh dài ngoẵng, thò một góc ra ngoài khay.
 
-$$\begin{pmatrix}a&b\\c&d\end{pmatrix}^{-1}=\frac{1}{ad-bc}\begin{pmatrix}d&-b\\-c&a\end{pmatrix}$$
+Chia từng số như thế chỉ đúng khi mỗi hướng có con số riêng, con số ấy khác 0, và không hướng nào lẫn vào hướng nào. Trong cỗ máy của Oliver, hai hướng đã trộn vào nhau. Cách đúng là hỏi xem các cột của ma trận nghịch đảo là gì. Cột thứ nhất là nơi $A^{-1}$ đưa $(1,0)$ tới. Vậy đó chính là mũi tên mà $A$ đưa *về* $(1,0)$.
 
-Bạn còn nhớ mũi tên dài nhất hôm thứ Hai không? Cỗ máy bên cửa sổ có tấm biển 2 1 và 1 3, và nó đã biến $(4,2)$ thành $(10,10)$. Đường về đây:
+Tính một chút là tìm ra mũi tên ấy. Cỗ máy $A$ lấy $x$ phần cột thứ nhất $(2,1)$ và $y$ phần cột thứ hai $(1,1)$. Các số ở hàng dưới cộng lại phải được 0, tức là $x+y=0$, nên $y$ bằng $-x$. Các số ở hàng trên cộng lại phải được 1, tức là $2x+y=1$. Thay $y=-x$ vào, ta có $2x-x=1$, vậy $x$ bằng 1. Mũi tên cần tìm là $(1,-1)$. Với cột thứ hai, ta cần mũi tên đi về $(0,1)$. Lúc này $2x+y=0$, nên $y=-2x$, và $x+y=1$ trở thành $-x=1$. Mũi tên là $(-1,2)$. Thử lại:
 
-$$\frac{1}{2\cdot3-1\cdot1}\begin{pmatrix}3&-1\\-1&2\end{pmatrix}\begin{pmatrix}10\\10\end{pmatrix}=\frac15\begin{pmatrix}20\\10\end{pmatrix}=\begin{pmatrix}4\\2\end{pmatrix}$$
+$$\begin{pmatrix}2&1\\1&1\end{pmatrix}\begin{pmatrix}1\\-1\end{pmatrix}=\begin{pmatrix}1\\0\end{pmatrix}\qquad\begin{pmatrix}2&1\\1&1\end{pmatrix}\begin{pmatrix}-1\\2\end{pmatrix}=\begin{pmatrix}0\\1\end{pmatrix}$$
 
-Nếu $ad-bc$ bằng không, công thức bắt bạn chia cho không, và nó bắt thế là phải. Khi ấy cỗ máy là một kiểu máy ép. Ở đâu đó nó đặt hai mũi tên khác nhau vào cùng một chỗ, và không có đường về.
+Vậy cỗ máy đi về ghi 1 và $-1$ ở hàng trên, $-1$ và 2 ở hàng dưới.
 
-Nếu bạn làm $B$ trước rồi đến $A$, thì khi gỡ, bạn gỡ $A$ trước rồi đến $B$. Đó là quy tắc của chiếc ủng và chiếc tất:
+![Hình 2. Hai mũi tên được cỗ máy đưa về hai mũi tên ngắn. Đó là hai cột của ma trận nghịch đảo.](figs/02-vi.svg)
 
-$$(AB)^{-1}=B^{-1}A^{-1}$$
+## Nỗi khổ của hươu cao cổ
 
-## Thử tại nhà: lá thư dành cho hai người
+Giờ đến chuyện máy ép. Oliver đã có kế hoạch: máy chưa có cần gạt thì phải có người lắp vào, chỉ cần ốc tốt và kiên nhẫn. Alice không nói gì. Cô vẽ một con nhím, rộng đúng bằng con hươu, rồi cho nhím qua máy ép.
 
-Viết một từ không dấu rồi ghi số dưới các chữ cái, theo bảng 26 chữ từ A đến Z: A là 1, B là 2, cứ thế đến Z là 26. Lấy các số theo từng cặp. Cho mỗi cặp đi qua cỗ máy có tấm biển 2 1 và 1 1, rồi chỉ viết ra thứ chui ra. Từ MEOW là 13, 5 và 15, 23. Ra khỏi máy, nó là 31, 18 và 53, 38.
+![Hình 3. Hươu cao cổ và nhím qua máy ép. Hai cái vạch giống hệt nhau.](figs/03-vi.svg)
 
-Người bạn nào biết tấm biển thì dựng được cỗ máy gỡ lại. Cỗ ấy có tấm biển 1 −1 và −1 2. Vậy $31-18=13$ và $-31+2\cdot18=5$, thế là chữ M và chữ E quay về.
+::: {.verse}
+**Cái vạch trên khay**
 
-![Hình 4. Một lá thư bí mật. Tấm biển này khóa, tấm biển kia mở.](figs/4-letters.svg)
-
-Bây giờ hãy thử tấm biển 1 2 và 2 4. Khóa hai chữ E, A, tức là 5 và 1. Rồi khóa hai chữ C, B, tức là 3 và 2. Cả hai lần bạn đều được 7, 14. Bạn của bạn sẽ không bao giờ biết bạn đã viết chữ nào. Làm ổ khóa thì nó rất an toàn, có điều không có chìa.
-
-## Câu đố
-
-1. Cỗ máy thứ bảy đẩy mọi thứ nghiêng đi và có tấm biển $\begin{pmatrix}1&1\\0&1\end{pmatrix}$. Cỗ gỡ lại nó có tấm biển nào? Còn cỗ nào gỡ lại tấm gương $\begin{pmatrix}0&1\\1&0\end{pmatrix}$?
-2. Có hai cỗ máy rao bán, với tấm biển $\begin{pmatrix}2&3\\1&2\end{pmatrix}$ và $\begin{pmatrix}2&4\\1&2\end{pmatrix}$. Một trong hai là một kiểu máy ép. Cỗ nào? Hãy tìm hai mũi tên khác nhau mà nó đặt vào cùng một chỗ.
-3. Ai đó đã khóa một từ bằng tấm biển 2 1 và 1 1, rồi treo nó lên một cái vòng cổ: 31, 26 và 18, 15 và 22, 13. Trên đó viết gì?
-
-::: answers
-**1.** Đó là $\begin{pmatrix}1&-1\\0&1\end{pmatrix}$, nó đẩy mọi thứ nghiêng về phía ngược lại đúng chừng ấy. Tấm gương tự gỡ lại chính nó, vì ai soi qua hai tấm gương thì trái phải lại về đúng chỗ. **2.** Cỗ thứ hai, vì $2\cdot2-4\cdot1=0$. Nó đưa $(2,0)$ đến $(4,2)$, và cũng đưa $(0,1)$ đến $(4,2)$. Với cỗ thứ nhất thì $2\cdot2-3\cdot1=1$, nên có đường về, bằng tấm biển $\begin{pmatrix}2&-3\\-1&2\end{pmatrix}$. **3.** Cỗ gỡ lại cho 5, 21 rồi 3, 12 rồi 9, 4. Đó là EUCLID.
+| Hươu cúi đầu vào máy,
+| Nhím lon ton theo sau.
+| Ra khay hai cái vạch
+| Dài ngắn y như nhau.
+|
+| Vạch nằm trên khay gọi:
+| "Cho tôi về lại đi!"
+| Máy ép buồn thiu đáp:
+| "Nhưng về làm con gì?"
 :::
 
-## Chỗ câu chuyện nói chưa thật
+Trên khay có hai cái vạch, mà thật ra chỉ là một. Cỗ máy đi ngược sẽ nhận cái vạch này và phải trả ra con hươu, vì hươu đã đi vào. Rồi cũng cái vạch ấy, máy lại phải trả ra con nhím. Nhưng đưa vào một thứ thì máy chỉ trả ra một thứ. Vậy không thể có cỗ máy như thế, ốc tốt đến mấy cũng đành chịu.
 
-Máy ép thật để nguyên hình vẽ và chỉ làm tờ giấy phẳng ra. Máy ép của người cô thì ép bẹp cả hình vẽ *trong* tờ giấy, từ trên xuống dưới, và chẳng trục lăn nào làm thế. Đồ vật thật cũng ít khi mất sạch đến vậy. Có người còn nhớ, có người giữ bản sao, có người biết chắc đó không thể là con bò. Nhưng tất cả những hiểu biết ấy đến từ chỗ khác. Trong bản thân cái vạch thì chẳng còn gì.
+Chuyện thiếu cần gạt chỉ có vậy: **nếu hai thứ khác nhau đi vào mà cùng một thứ đi ra, thì không có đường về.** Ma trận có nghịch đảo gọi là **khả nghịch**. Ma trận vuông không có nghịch đảo gọi là **suy biến**.
 
-## Trên bến tàu
+Máy ép có tới ba số 0, thoạt nhìn đã thấy đáng ngờ. Nhưng có những cỗ máy ép trông rất hiền lành. Hãy xem cỗ này:
 
-Bác Thomas đã đứng dưới mái nhà kho chờ mưa ngớt. Bác còn một lá thư thứ hai, và lúc trước bác chưa nỡ đưa.
+$$\begin{pmatrix}1&2\\2&4\end{pmatrix}\begin{pmatrix}2\\-1\end{pmatrix}=\begin{pmatrix}0\\0\end{pmatrix}$$
 
-*Gửi hành khách ngày thứ Bảy,* lá thư viết. *Bảy giờ, từ quảng trường. Mỗi hành khách chỉ được mang những gì để vừa trên đầu gối. Năm ngoái cũng thế. Jonas, người đánh xe.*
+Không ô cửa nào ghi số 0. Vậy mà mũi tên $(2,-1)$ rơi đúng vào gốc tọa độ, còn mũi tên $(0,0)$ thì xưa nay vẫn ở đó. Hai thứ đi vào, một thứ đi ra. Lý do nằm ở các cột: $(2,4)$ gấp đôi $(1,2)$, nên hai mũi tên ngắn cùng rơi lên một đường thẳng, và cả tờ giấy bị ép lên đường thẳng ấy.
 
-Alice nhìn dãy máy. Máy xoay cao bằng cái bàn bếp và làm bằng sắt.
+## Chỉ cần xem một con số
 
-"Nó nặng bao nhiêu ạ?" cô hỏi.
+Giá mà biết trước được, khỏi phải nhờ đến cả sở thú. Hãy lấy một cỗ máy có hàng trên là $a$, $b$, hàng dưới là $c$, $d$, rồi xem một ô vuông nhỏ qua máy sẽ ra sao. Ô vuông trở thành khung cửa nghiêng, và diện tích khung cửa ấy là $ad-bc$. (Nếu cỗ máy lật mặt tờ giấy thì con số này mang dấu trừ.) Với cỗ máy của Oliver, hàng trên 2 và 1, hàng dưới 1 và 1, ta được $2\cdot1-1\cdot1=1$. Với cỗ máy ép trông hiền lành, ta được $1\cdot4-2\cdot2=0$. Vì sao hai tích ấy lại cho ra diện tích thì đến buổi thực hành cuối chương, bạn lấy giấy và kéo cắt thử sẽ thấy.
 
-"Có lần cô của ông đã cân," giáo sư nói. "Chín mươi cân. Cô ấy tự hào về chuyện ấy lắm."
+![Hình 4. Một ô vuông, vẽ bằng nét đứt, và hình nhận được sau khi qua mỗi cỗ máy. Khung cửa thứ nhất có diện tích 1. Khung thứ hai bị ép thành một đoạn thẳng, diện tích 0.](figs/04-vi.svg)
 
-Oliver ngồi trên bậc cửa, một chân còn đi ủng, tay cầm chiếc phong bì. Con mèo men theo bức tường, chỗ còn khô, đi đến ngồi lên bàn chân trần của cậu, và ở đó cho đến tối.
+Diện tích bằng 0 nghĩa là khung cửa đã bẹp thành một đoạn thẳng hoặc một điểm. Khi ấy nhiều điểm của ô vuông dồn về cùng một chỗ, và không còn đường về. Diện tích khác 0 thì có công thức:
 
-::: verse
-| Sáng ra đi tất trước tiên,
-| Tối về, ủng tuột ra liền mới hay.
-| Nhưng mà ép bẹp một giây,
-| Vạch kia đâu biết là cây hay bò.
+$$\begin{pmatrix}a&b\\c&d\end{pmatrix}^{-1}=\frac1{ad-bc}\begin{pmatrix}d&-b\\-c&a\end{pmatrix}$$
+
+Nói bằng lời: hai số trên đường chéo chính đổi chỗ cho nhau, hai số còn lại đổi dấu, rồi chia tất cả cho diện tích. Bạn không cần tin ngay. Cứ nhân $\begin{pmatrix}d&-b\\-c&a\end{pmatrix}$ với $\begin{pmatrix}a&b\\c&d\end{pmatrix}$, bạn sẽ được $ad-bc$ hai lần trên đường chéo chính và số 0 ở hai chỗ kia. Chia xong thì đường chéo chính thành toàn số 1. Với cỗ máy của Oliver, diện tích là 1, nên chỉ việc đổi chỗ 2 với 1 và đổi dấu hai số 1 còn lại: hàng trên 1 và $-1$, hàng dưới $-1$ và 2, đúng những con số mà hai mũi tên đã cho. Đến đây cũng rõ vì sao diện tích phải khác 0: không ai chia được cho 0.
+
+## Hai hóa đơn của ông Edmund
+
+Đường về còn giúp được việc ở cửa hàng. Ông Edmund bước vào, tay cầm hai tờ hóa đơn, mặt rầu rĩ. Nhãn giá trên các hộp hàng đã rơi mất cả. Ông chỉ còn biết hai người khách đã trả bao nhiêu.
+
+| | Hộp trà | Hộp bánh quy | Đồng xu |
+|---|---:|---:|---:|
+| Hóa đơn thứ nhất | 2 | 1 | 11 |
+| Hóa đơn thứ hai | 1 | 1 | 7 |
+
+Hai tờ hóa đơn là một cỗ máy biến giá thành số tiền phải trả. Bảng giá $\mathbf x$ đi vào, $\mathbf b=(11,7)$ đi ra: $A\mathbf x=\mathbf b$. Muốn biết cái gì đã đi vào, ta kéo cần gạt:
+
+$$\mathbf x=A^{-1}\mathbf b=\begin{pmatrix}1&-1\\-1&2\end{pmatrix}\begin{pmatrix}11\\7\end{pmatrix}=\begin{pmatrix}4\\3\end{pmatrix}$$
+
+![Hình 5. Chạy tới, cỗ máy đổi giá thành số tiền phải trả. Chạy ngược, cỗ máy tìm lại giá.](figs/05-vi.svg)
+
+Trà giá 4 đồng xu, bánh quy giá 3. Không còn đáp số nào khác, vì cỗ máy đã có đường về thì chẳng bao giờ đưa hai thứ khác nhau tới cùng một chỗ. Tuần sau khách trả những số tiền khác thì cần gạt vẫn thế, chỉ có $\mathbf b$ là mới. Nhưng nếu hóa đơn thứ hai ghi 4 hộp trà và 2 hộp bánh quy, ông Edmund sẽ chẳng biết thêm được gì so với tờ thứ nhất. Ma trận khi ấy suy biến.
+
+## Giấy gói và cái nơ
+
+Oliver còn giữ cây nến béo ở truyện trước, cây nến mà ai cũng tưởng là phô mai. Người ta đã quay cây nến trước rồi mới kéo giãn. Cậu muốn xóa cả hai việc, và bắt đầu từ phép quay, vì phép quay làm trước.
+
+Chẳng ai mở quà kiểu ấy. Lúc gói, giấy trước nơ sau, nên lúc mở phải tháo nơ trước. Ở đây cũng vậy, ta phải xóa phép kéo giãn trước rồi mới xóa phép quay:
+
+$$(SR)^{-1}=R^{-1}S^{-1}$$
+
+![Hình 6. Việc làm sau cùng được xóa trước tiên. Miếng phô mai trở lại thành cây nến.](figs/06-vi.svg)
+
+Có thể kiểm tra ngay trên băng chuyền. Trong $R^{-1}S^{-1}SR$, hai cỗ máy đứng giữa là $S^{-1}$ và $S$ hợp lại thành ra không làm gì. Lúc đó $R^{-1}$ và $R$ đứng cạnh nhau, và cũng thành ra không làm gì. Cây nến trở về, nằm ngang trên tấm bìa vuông, trông không có vẻ gì là vừa trải qua gian khổ.
+
+Phép cộng không có quy tắc như thế. Muốn cộng hai cỗ máy, ta cộng từng cặp số ở cùng một ô cửa. Cỗ máy $I$ có nghịch đảo. Cỗ máy $-I$, có $-1$ ở hai ô mà $I$ ghi số 1, quay hình đi nửa vòng và cũng có nghịch đảo. Nhưng $1+(-1)=0$, nên tổng của hai cỗ máy có toàn số 0, mà cỗ máy toàn số 0 thì quên hết mọi thứ.
+
+## Một công đôi việc
+
+Bảng lớn hơn cũng có công thức, nhưng công thức dài đến mức ít ai dùng để tính. Có một cách ngắn hơn, dựa vào những phép biến đổi hàng ở Chương 2, tức là những bước làm hệ phương trình đổi khác mà nghiệm vẫn giữ nguyên: đổi chỗ hai hàng, nhân một hàng với một số khác 0, hoặc lấy một hàng trừ đi bội của hàng khác. Viết $I$ bên cạnh ma trận. Biến đổi các hàng cho đến khi nửa bên trái thành $I$, bước nào cũng làm trên cả hàng dài. Khi đó nửa bên phải là ma trận nghịch đảo.
+
+![Hình 7. Hai bước trên một bảng đôi. Nửa trái thành I, nửa phải thành ma trận nghịch đảo.](figs/07-vi.svg)
+
+Đây không phải mẹo. Hai cột bên phải là $(1,0)$ và $(0,1)$. Ta đang tìm hai mũi tên mà cỗ máy đưa về đó, nghĩa là có hai hệ phương trình với vế trái giống nhau, và ta giải cả hai cùng lúc. Nếu nửa trái hiện ra một hàng toàn số 0 thì dừng lại: đó là máy ép, không có nghịch đảo.
+
+## Những cỗ máy không vuông
+
+Bảng cân và giá của ông Edmund nhận vào ba số là trà, đường, bột, và trả ra hai số là khối lượng và giá tiền. Mười một hộp trà với năm bao bột nặng 36 ki-lô-gam và giá 54 đồng xu. Mười tám túi đường cũng y như vậy. Chỉ có khối lượng và giá tiền thì không ai lần ra được đơn hàng. Hai thứ khác nhau đi vào, một thứ đi ra, giống như chuyện con hươu.
+
+![Hình 8. Hai đơn hàng khác nhau, cùng khối lượng, cùng giá tiền. Cỗ máy này không có cần gạt.](figs/08-vi.svg)
+
+Ma trận nào có số cột nhiều hơn số hàng cũng gặp cảnh này. Thử hỏi những $\mathbf x$ nào được đưa về $\mathbf 0$. Ta có một hệ với số ẩn nhiều hơn số phương trình, mà ở Chương 2 ta đã thấy hệ như vậy luôn có ẩn tự do. Vậy ngoài $\mathbf x=\mathbf 0$ còn có một mũi tên khác cũng về $\mathbf 0$, tức là hai thứ đi vào mà kết quả như nhau.
+
+Khi số hàng nhiều hơn số cột thì có thể không mất gì. Hãy lấy cỗ máy có ba hàng $(1,0)$, $(0,1)$ và $(0,0)$. Máy đưa $(3,2)$ tới $(3,2,0)$, nghĩa là trải hình vẽ xuống sàn một căn phòng. Cỗ máy thứ hai bỏ số thứ ba đi, và hình vẽ nào cũng trở về như cũ. Nhưng thử làm ngược lại với ngọn đèn treo ở $(3,2,5)$. Cỗ máy thứ hai cho ra $(3,2)$, rồi cỗ máy thứ nhất cho ra $(3,2,0)$. Ngọn đèn nằm dưới sàn. Vậy việc của cỗ máy này chỉ xóa được từ một phía. Muốn có nghịch đảo đúng cả hai phía, ma trận phải vuông.
+
+## Con đường đã đi
+
+![Hình 9. Từ cái cần gạt đến đường về cho bảng cỡ nào cũng được.](figs/09-vi.svg)
+
+Cỗ máy có cần gạt là cỗ máy không quên điều gì. Oliver dán cái vạch từ máy ép vào vở, rồi ghi bên cạnh cho công bằng: "Hươu cao cổ, hoặc nhím."
+
+::: {.verse}
+**Giấy gói và cái nơ**
+
+| Gói quà: giấy trước, nơ sau.
+| Mở quà, cậu bóc giấy đầu tiên ra.
+| Nơ ghì chặt lấy không tha,
+| Cậu giằng một cái, chén trà vỡ tan.
+| Cậu ngồi cậu nghĩ miên man:
+| Buộc sau thì gỡ, rõ ràng, trước tiên.
+| Nơ ra rồi giấy mới yên,
+| Lần sau cái chén còn nguyên mà dùng.
 :::
 
-"Anh phải nói với bà ấy," Oliver nói.
+Hôm ấy Oliver gạt nhiều cần quá, đến nỗi một cái rời ra nằm gọn trong tay cậu. Alice ghé mắt nhìn vào lỗ. Bên trong là bánh răng, sau bánh răng lại là bánh răng. Phải chăng cỗ máy lớn được ghép từ những cỗ máy nhỏ, và nhỏ nhất thì nhỏ đến đâu? Chuyện này đành phải hỏi một người thợ khóa.
 
-Cậu mở sổ ra và viết: *Bà Delia kính mến*. Tối hôm ấy cậu không viết thêm được chữ nào.
+## Bí mật toán học
 
-## Hai tấm thẻ trong ngăn kéo của giáo sư
+> Ma trận vuông $A$ gọi là **khả nghịch** nếu có ma trận $A^{-1}$ sao cho $A^{-1}A=I$ và $AA^{-1}=I$. Có nhiều nhất một ma trận như thế. Nếu không có, $A$ gọi là **suy biến**.
+>
+> **Khi nào không có đường về:** nếu $A\mathbf x=A\mathbf y$ với hai vector khác nhau $\mathbf x$ và $\mathbf y$ thì $A$ suy biến.
+>
+> **Hai hàng, hai cột:** $A=\begin{pmatrix}a&b\\c&d\end{pmatrix}$ khả nghịch khi và chỉ khi $ad-bc\ne0$, và khi đó $A^{-1}=\dfrac1{ad-bc}\begin{pmatrix}d&-b\\-c&a\end{pmatrix}$.
+>
+> **Phương trình:** nếu $A$ khả nghịch thì $A\mathbf x=\mathbf b$ có đúng một nghiệm, $\mathbf x=A^{-1}\mathbf b$.
+>
+> **Tích:** nếu $A$ và $B$ khả nghịch thì $(AB)^{-1}=B^{-1}A^{-1}$.
+>
+> **Hai bảng:** nếu các phép biến đổi hàng đưa $[A\mid I]$ về $[I\mid B]$ thì $B=A^{-1}$.
 
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
+Dấu $\ne$ nghĩa là "khác". Trong $[A\mid I]$, vạch đứng chỉ để ngăn hai nửa của một bảng dài. "Khi và chỉ khi" nói hai điều cùng lúc: $ad-bc\ne0$ thì có nghịch đảo, $ad-bc=0$ thì không. Có nhiều nhất một nghịch đảo, vì nếu $B$ và $C$ đều xóa được việc của $A$ thì $B=B(AC)=(BA)C=C$.
 
-::: card
-**Người ấy là ai? · Hai người có bằng sáng chế cho những bí mật**
+## Sổ tay của Alice
 
-Tháng 2 năm 1929, Louis Weisner và Lester S. Hill ở New York nộp đơn xin một bằng sáng chế. Cỗ máy của họ tên là *Message Protector*, nghĩa là máy bảo vệ tin nhắn, và năm 1932 họ được cấp bằng. Nó có bánh xe in chữ, bánh răng và dây xích, và người ta quay bằng tay. Nó nhận một dãy số rồi tính cùng lúc nhiều thứ mà họ gọi là hàm tuyến tính của dãy ấy. Vậy nó là một ma trận bằng kim loại. Khi tổng quá lớn, nó đếm lại từ đầu, như giờ trên đồng hồ. Máy dùng cho séc ngân hàng, để cho thấy chưa ai sửa chúng. Họ viết rằng nó còn có thể "dịch một tin nhắn sang mật mã rồi dịch trở lại".
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| $A^{-1}$ | Cần gạt mang chữ TRỞ LẠI | Xóa một phép biến đổi |
+| Khả nghịch | Mỗi hình vẽ cho một kết quả riêng | Biết rằng không mất gì |
+| Suy biến | Hươu và nhím hóa thành một cái vạch | Thôi không tìm đường về nữa |
+| $ad-bc$ | Diện tích khung cửa nghiêng | Kiểm tra ma trận $2\times2$ trong một dòng |
+| $\mathbf x=A^{-1}\mathbf b$ | Từ hai hóa đơn về hai giá | Giải phương trình với nhiều vế phải |
+| $(AB)^{-1}=B^{-1}A^{-1}$ | Tháo nơ trước, bóc giấy sau | Xóa nhiều bước liên tiếp |
+| $[A\mid I]$ | Một bảng có hai nửa | Tìm nghịch đảo của bảng cỡ nào cũng được |
 
-*Nguồn: L. Weisner và L. S. Hill, "Message Protector", bằng sáng chế Hoa Kỳ 1.845.947, ngày 16 tháng 2 năm 1932.*
+## Thử nghĩ xem
+
+1. Tìm nghịch đảo của $\begin{pmatrix}3&1\\5&2\end{pmatrix}$ và thử lại bằng một phép nhân.
+2. Trong hai ma trận $\begin{pmatrix}1&3\\2&6\end{pmatrix}$ và $\begin{pmatrix}1&3\\2&7\end{pmatrix}$, ma trận nào là máy ép trông hiền lành?
+3. Một người bạn gửi cho bạn thư mật. Bạn ấy đổi chữ cái thành từng cặp số, rồi nhân mỗi cặp với một ma trận mà cả hai cùng biết. Ma trận ấy phải thỏa mãn điều gì, và nhận được thư thì bạn làm thế nào?
+
+::: {.answers}
+**Đáp án.** 1. Ở đây $ad-bc=3\cdot2-1\cdot5=1$, nên nghịch đảo là $\begin{pmatrix}2&-1\\-5&3\end{pmatrix}$. Lấy hàng nhân cột thì được $I$. 2. Ma trận thứ nhất, vì $1\cdot6-3\cdot2=0$. Ở đó cột thứ hai gấp ba cột thứ nhất. Ma trận thứ hai có $1\cdot7-3\cdot2=1$ nên khả nghịch. 3. Ma trận phải khả nghịch. Nếu ma trận suy biến thì hai cặp số khác nhau có thể biến thành cùng một cặp, và bạn không biết người viết muốn nói cặp nào. Nhận được thư, bạn nhân từng cặp với ma trận nghịch đảo.
 :::
 
-::: card
-**Hôm nay vẫn dùng · Chiều đã mất**
+## Ghi chú lịch sử
 
-Tấm phim X-quang là một kiểu máy ép. Mọi thứ nằm trên đường đi của một tia đều dồn vào một điểm trên phim, và "chiều sâu bị mất đi". Năm 1979, giải Nobel y học được trao cho hai người đã tìm ra đường vòng. Allan Cormack là nhà vật lý, còn Godfrey Hounsfield làm cùng việc ấy mà không biết đến ông. Một tấm phim thì không gỡ lại được, và họ cũng không thử gỡ. Họ cho các tia đi qua cơ thể theo nhiều hướng. Như thế có rất nhiều phương trình với chừng ấy ẩn số, và máy tính tìm ra mỗi ô vuông nhỏ đặc đến đâu. Kết quả là một bảng số, và hội đồng giải Nobel gọi đúng tên nó: một ma trận.
+**Điều mà tấm phim X quang bỏ quên.** Tấm phim X quang thông thường là một cỗ máy ép. Cả cơ thể đi vào, một tấm hình phẳng đi ra, chiều sâu mất hẳn. Năm 1979, Allan Cormack và Godfrey Hounsfield nhận giải Nobel y học nhờ phương pháp chụp cắt lớp có máy tính trợ giúp. Theo phương pháp này, tia X đi xuyên cơ thể theo nhiều hướng. Mỗi lần đo cho một phương trình, và máy tính giải một hệ rất nhiều phương trình với chừng ấy ẩn số. Đáp số là hình ảnh của lát cắt, ghép từ những ô vuông nhỏ. Một tấm phim chụp từ một phía thì không thể cho ra hình ấy.
 
-*Nguồn: Hội đồng Nobel, thông cáo báo chí, giải Nobel Sinh lý học hoặc Y học 1979, ngày 11 tháng 10 năm 1979.*
-:::
-
-::: links
-**Truyện sau:** 3.4, *Ba thao tác làm nên mọi chuyện*. Máy xoay nặng chín mươi cân, mà phải có thứ gì đó để vừa trên đầu gối.
-
-**Quay lại:** 3.2, *Hai cỗ máy không chịu đổi chỗ*. Ở đó thứ tự là một điều bất ngờ. Ở đây thứ tự phải lật ngược lại, và bạn cảm thấy điều ấy ngay ở bàn chân.
-
-**Bưu thiếp từ ga C9** (Mật mã học): *"Alice thân mến, thư của cháu đã đến nơi an toàn, chìa khóa cũng đến nơi, trên cùng một tấm thiếp. Lần sau cháu nhờ hai bác đưa thư nhé. Edmund & Sons, chi nhánh Thì Thầm."*
-
-**Bưu thiếp từ ga N40** (Bài toán ngược): *"Oliver thân mến, chúng tôi cũng hay chỉ nhận được cái vạch. Khi ấy chúng tôi hỏi xem còn biết gì nữa: tờ giấy cao bao nhiêu, trong nhà có nuôi bò không. Hỏi thế có ích hơn người ta tưởng. Edmund & Sons, chi nhánh Sau Bức Tường."*
-
-**Trong Math3 Handbook:** A1, mục 3.3, định nghĩa `def:inverse-matrix`, công thức `eq:inverse-two`, và mệnh đề `prop:inverse-product`.
-:::
+*Nguồn: Hội đồng Nobel tại Học viện Karolinska, thông cáo báo chí về giải Nobel Sinh lý học và Y học năm 1979, ngày 11 tháng 10 năm 1979.*

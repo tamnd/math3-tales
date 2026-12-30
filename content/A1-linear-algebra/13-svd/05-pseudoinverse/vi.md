@@ -1,243 +1,185 @@
 ---
-title: Những cái móc trống
+title: Một cái đĩa, ba người nhận
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Hai then của cánh cổng cuối cùng đều đã mở, mà không ai đẩy. Đại sảnh nằm dưới lòng sông, và người giữ sảnh ngồi chặn trước cổng cho đến khi có người *biết* sau đó là gì. Sáu giờ chiều thứ Bảy sảnh đóng cửa cả năm. Hôm nay là thứ Sáu. Thứ Sáu là ngày bà thắp đèn đến, mà bà đã làm ở dưới này ba mươi mốt năm.
+Ba người cùng đến nhận một cái đĩa đất sét, ai cũng chứng minh được đó là của mình.
+
+Đó là buổi sáng đầu tiên ở văn phòng mới của Oliver. Hội chợ vừa tan, cậu chuyển quầy trò chơi vào nhà kho gạch đỏ rồi treo lên một tấm bảng: TRẢ LẠI MỌI THỨ NHƯ CŨ. Trong góc kho có một cái máy ép cũ với bánh quay to tướng, ngày trước mua về để ép hoa khô. Cả kho chỉ có mỗi cỗ máy này là chưa từng bị ai phàn nàn. Đêm qua có người đem một khối đất sét ra ép. Sáng ra chỉ còn một cái đĩa tròn dẹt, và Oliver đặt lên kệ.
+
+Thầy giáo làng bảo đó là quả cầu của thầy. Bác thợ mộc bảo đó là khối trụ của bác, rộng bằng quả cầu nhưng cao gấp đôi. Một em gái bảo đó là con quay của em, có cái chân nhọn. Ai cũng mang theo bản vẽ nhìn từ trên xuống, và đặt lên đĩa thì cả ba bản vẽ đều vừa khít.
+
+## Cái mà máy ép quên mất
+
+Mỗi điểm trong khối đất có ba con số. Hai số cho biết điểm ấy nằm ở đâu trên mặt bàn, số thứ ba là độ cao. Máy ép giữ hai số đầu và quên số thứ ba. Máy ép thật thì đẩy đất lan ra hai bên. Máy này chỉ lấy chiều cao đi, đến khi không còn gì. Tấm biển trên máy ghi
+
+$$P=\begin{pmatrix}1&0&0\\0&1&0\end{pmatrix}$$
+
+và máy biến $(x;y;z)$ thành $(x;y)$. Hướng thẳng đứng là không gian nghiệm của máy này, giống như gian đã nuốt chiếc ô bữa nọ.
+
+![Hình 1. Quả cầu, khối trụ hay con quay, cho cái nào vào máy ép cũng ra cùng một cái đĩa.](figs/01-vi.svg)
+
+Oliver hứa sẽ làm một cỗ máy cho đường quay về. Nhưng máy ấy phải làm gì với cái đĩa? Trả ra quả cầu thì có thể sai, vì biết đâu trước đó là khối trụ. Trả ra khối trụ thì cũng có thể sai, vì biết đâu trước đó là con quay. Một cái đĩa đưa vào chỉ cho một câu trả lời, mà cả ba trường hợp đều là cùng một cái đĩa. Thay bánh răng tốt hơn cũng vô ích. Trong cái đĩa không còn độ cao nữa.
+
+::: {.verse}
+**Lời cái đĩa**
+
+| Vốn tôi là quả cầu tròn,
+| Máy đi một nhát, chẳng còn chiều cao.
+| Hỏi tôi cao thấp ra sao,
+| Tôi đâu biết được, máy nào biết cho!
+| Xin đừng đoán nhỏ đoán to,
+| Điều không ai biết, ghi cho số không.
 :::
 
-"Sau cánh cổng cuối cùng là gì à?" bà thắp đèn nói. "Bà biết có người thấy rồi đấy. Giữ hộ bà cái giỏ."
+## Không biết thì ghi số 0
 
-Bà nói câu ấy từ bậc thang thứ bảy, miệng ngậm cây thước, nên thoạt đầu mấy ông cháu tưởng mình nghe nhầm.
+Oliver định trả cho mỗi người một vật cao vừa vừa. Giáo sư hỏi cái chiều cao vừa vừa ấy cậu lấy ở đâu ra. Oliver đành nhận là chẳng lấy ở đâu cả.
 
-"*Ai* cơ ạ?" Alice kêu lên.
+Cỗ máy thật thà chỉ quay về đến chỗ còn nhìn thấy. Hãy nhớ lại ba cỗ máy trên bánh xe. Phép xoay thì lúc nào cũng xoay ngược lại được. Ở máy giữa, hướng nào bị kéo giãn gấp $5$ thì đem chia cho $5$, hướng nào bị kéo giãn gấp $2$ thì đem chia cho $2$. Riêng hướng bị nhân với $0$ thì không chia cho $0$ được, vì số nào nhân với $0$ cũng thành $0$, chọn số nào cũng có lý như nhau. Ở hướng ấy, máy thật thà gửi về số $0$. Không ai tính ra số $0$ này. Người ta chọn như thế để nói rằng từ hướng ấy không mang về được gì.
 
-"Lát nữa. Thư từ trước đã." Bà trèo xuống, ngồi lên bậc thang cuối cùng và dốc cái giỏ. Bốn mươi lá thư trượt ra khắp sàn căn phòng tối. Lá nào cũng như lá nào. "Mỗi năm chúng viết cho bà một lần, mấy cánh cổng hay quên ấy. *Thưa bà, chúng tôi rất tiếc là đường về vẫn chưa đến. Đường về sẽ gửi đến sau.* Ba mươi mốt năm, năm nào bà cũng trả lời đủ. Đến tối mới xong. Hôm nay ai muốn nói chuyện với bà thì ngồi liếm tem."
-
-Oliver nhìn dọc bức tường. Những cái khung treo ở đó, mỗi cái ngân một tiếng, mỗi cái là đường về của một cánh cổng ngoài sảnh. Xen giữa là những cái móc chỉ treo toàn bụi. Cậu đếm được bốn mươi.
-
-"Thế nếu đường về đến *thật* thì sao ạ?" cậu hỏi. "Ngay hôm nay?"
-
-"Thì bà chẳng còn gì mà trả lời," bà thắp đèn nói. "Và rảnh cả buổi chiều để nói chuyện."
-
-![Hình 1. Căn phòng tối vào ngày thứ Sáu. Bốn mươi cái móc, bốn mươi lá thư, và một người đã thôi không chờ nữa.](figs/1-letters.svg)
-
-## Năm và không
-
-Họ bắt đầu từ cái móc sát tấm rèm. Cánh cổng của nó đứng ngay bên ngoài, và tấm bảng đá dưới móc ghi bốn con số của nó, hàng trên 1 2, hàng dưới 2 4.
-
-"Với cánh này thì bà còn một món nợ chưa đòi," bà thắp đèn nói. "Năm đầu tiên, bà đưa cây thước của bà vào thử. Ba ô sang phải, một ô lên trên, thước tốt, của mẹ bà để lại. Nó trả ra cái của kia kìa." Trong góc dựng một cây sào gần chạm trần. "Năm sang phải, mười lên trên. Ba mươi mốt năm nay bà vẫn chờ có người gửi trả."
-
-"Để chúng cháu lấy thước về cho bà," Alice nói, và viên phấn đã ở trong tay cô. Cách tính đường về cô thuộc từ hồi ở nhà kho. Đổi chỗ hai số, viết hai dấu trừ, rồi chia cho con số bằng đồng. Một nhân bốn, trừ đi hai nhân hai. Cô dừng lại.
-
-"Không," Oliver nói qua vai cô.
-
-"Làm sao chia cho không được."
-
-"Thì chính vì thế nó mới chưa đến," bà thắp đèn nói, rồi liếm một con tem.
-
-Alice xóa phép tính. Bốn con số thì cô để lại. Hôm thứ Ba họ đã học được rằng cánh cổng nào trong sảnh cũng là ba cỗ máy, một lần xoay, hai cái bánh, rồi một lần xoay nữa. Cánh này cũng vậy. Cô đưa một chiếc căm qua cổng và xoay từ từ. Dọc theo đường một ô sang phải, hai ô lên trên, chiếc căm đi ra dài gấp năm. Vuông góc với đường ấy thì chẳng có gì đi ra cả.
-
-"Xoay sáu mươi ba phẩy bốn độ," cô nói. "Rồi hai cái bánh, một cái ở năm, một cái ở không. Rồi xoay trả lại. Muốn về nhà thì việc nào làm sau cùng phải gỡ trước tiên. Em gỡ lần xoay. Em lật các bánh lại. Năm thành một phần năm." Cô viết xuống. "Còn không thì thành..."
-
-Nó chẳng thành gì cả. Một chia cho không vẫn chẳng khá hơn lúc nãy.
-
-"Hay cháu lấy một số thật nhỏ thay vào?" giáo sư nói. "Một phần nghìn chẳng hạn?"
-
-"Thế thì cái bánh chỉ một *nghìn* ạ. Cái gì lệch khỏi đường ấy một sợi tóc cũng bay vọt qua nóc nhà."
-
-Oliver ngồi dưới sàn giữa đống thư. Nãy giờ cậu không tính theo. Cậu đang nghĩ đến một cái bánh mất răng mà cậu đã ngồi nghe suốt một ngày thứ Tư.
-
-"Sao em lại muốn lật nó?" cậu hỏi. "Nó có làm gì đâu. Có thứ gì qua được chỗ ấy bao giờ đâu. Thế thì cũng chẳng có gì mà gửi về." Cậu nhún vai. "Kệ nó. Không thì cứ để là không."
-
-Alice mở miệng định bảo như thế đâu phải là quy tắc. Rồi cô nghĩ lại, và viết một số không bên cạnh một phần năm.
-
-Bà thắp đèn đã thôi liếm tem. Bà lấy cây thước gõ nhịp lên thang, ngâm nga trong miệng, một lúc sau thì điệu ấy có lời.
-
-::: verse
-| Việc nào sau, gỡ trước tiên,
-| bánh nào cũng lật ngược lên mà về.
-| Riêng anh đứng ngủ bên lề
-| thì xin cứ để ngủ kề tới mai.
-:::
-
-![Hình 2. Ở trên là cánh cổng, ở dưới là đường về, mỗi bên gồm ba cỗ máy. Bánh lớn bị lật ngược. Số không thì để yên.](figs/2-wheels.svg)
-
-Trong góc dưới chân thang có bốn mươi cái khung trống. Chúng được đặt làm từ ba mươi mốt năm trước, quanh khung vẫn còn rơm. Mỗi cái có một mặt đồng hồ, hai cái bánh nhỏ và một mặt đồng hồ nữa. Oliver vặn cái thứ nhất, sáu mươi ba phẩy bốn, một phần năm và không, sáu mươi ba phẩy bốn, rồi treo nó lên móc.
-
-Nó ngân. Không to, nhưng bà thắp đèn rút cây bút chì trên tai xuống, rồi lại gài lên.
-
-"Mang cây sào lại đây," bà nói.
-
-## Không phải thước của bà
-
-Họ khiêng cây sào lại, năm sang phải, mười lên trên, và đẩy vào khung. Thứ đi ra thì ngắn ngủn và gọn ghẽ. Bà thắp đèn bắt được trước khi nó chạm sàn, rồi giơ lên soi trước một ngọn đèn.
-
-"Một sang phải, hai lên trên," bà nói. "Cái này không phải của bà. Của bà là ba với một." Bà lật nó lại, như thể cái kia có thể nằm ở mặt sau. "Các cháu làm sai rồi."
-
-"Bà cứ gửi nó qua cổng đi ạ," Alice nói.
-
-Oliver cầm nó chạy ra ngoài tấm rèm. Một cộng hai lần hai là năm. Hai cộng bốn lần hai là mười. Cậu quay vào với một cây sào gần chạm trần. Bây giờ có hai cây, và không ai phân biệt được cây nào với cây nào.
-
-"Cánh cổng cũng thế," Alice nói chậm rãi. "Nó có biết cây thước nào là của bà đâu. Nó chỉ biết là ra năm với mười." Cô quỳ xuống. "Vậy thì có bao nhiêu cây cả thảy?"
-
-Chỉ một lát cô tìm ra bốn cây, và họ xếp chúng lên nền trắng trước tấm rèm, tất cả từ một cái đinh.
-
-| Thanh đi vào | Thứ đi ra | Độ dài |
+| Máy giữa kéo | Trên đường về nhân với | Vì sao |
 |---|---|---|
-| (5, 0) | (5, 10) | 5 |
-| (3, 1), của bà thắp đèn | (5, 10) | 3,16 |
-| (1, 2), từ cái khung | (5, 10) | 2,24 |
-| (−1, 3) | (5, 10) | 3,16 |
+| 5 | 1/5 | kéo bao nhiêu thì chia bấy nhiêu |
+| 2 | 1/2 | kéo bao nhiêu thì chia bấy nhiêu |
+| 0 | 0 | không biết gì nên không thêm gì |
 
-Nếu thích, bạn hãy vẽ chúng lên giấy kẻ ô và nhìn bốn cái đầu thanh trước khi đọc tiếp. Những thanh như thế còn nhiều nữa, muốn bao nhiêu cũng có. Nếu không quen bà thắp đèn thì *bạn* sẽ gửi thanh nào về? Và vì sao lại đúng thanh ấy?
+Máy giữa mới này được ký hiệu là $\Sigma^+$, có một dấu cộng nhỏ. Nếu $\Sigma$ nhận ba số và trả hai số thì $\Sigma^+$ nhận hai số và trả ba số. Lắp hai phép xoay vào chỗ cũ, vẫn theo thứ tự ngược lại như mọi khi, ta được **giả nghịch đảo**
 
-::: {.play #empty-hook}
-![](figs/play-still.svg)
+$$A^+=V\,\Sigma^+\,U^{\mathsf T}$$
 
-**Trả lời một lá thư.** Bên phải có một thanh xanh đang chờ được gửi về. Hãy dùng hai thanh trượt để chọn xem thanh đỏ nào đã đi vào ở bên trái. Cánh cổng cho thấy nó ra ở đâu bên phải. Trước hết hãy đến gần thanh xanh hết mức có thể. Rồi tìm thanh ngắn nhất mà vẫn gần được như thế. Lá thư thứ ba có câu trả lời ngắn tũn. Trên giấy: cánh cổng biến (x, y) thành (x + 2y, 2x + 4y). Hãy thử tìm cách đến (15, 5).
+Chữ "giả" ở đây không có nghĩa là lừa dối. Chữ ấy nhắc rằng đây chưa hẳn là ma trận nghịch đảo, chỉ là thứ thay thế tốt nhất. Còn nếu bảng số vuông và không giá trị kỳ dị nào bằng $0$ thì chẳng có gì bị mất, và $A^+$ chính là nghịch đảo thông thường.
+
+![Hình 2. Một máy giữa nhận ba số, trả hai số, và máy làm đường quay về thật thà.](figs/02-vi.svg)
+
+Bây giờ Oliver trả được món nợ ở hội chợ. Cỗ máy có tấm biển 3 0 / 4 0 đã cho ra $(3;4)$. Dọc theo cánh đi ra, mũi tên ấy dài $5$, chia cho $5$ còn $1$, đặt dọc theo cánh đi vào thì được $(1;0)$. Người khách sau rèm đã cho vào $(1;3)$. Vậy câu trả lời không phải mũi tên của khách. Nhưng đó là phần đã đi lọt qua máy, còn hơn nữa thì không ai biết được. Oliver đền nửa chiếc bánh gừng.
+
+![Hình 3. Mọi mũi tên có đầu nằm trên đường nét đứt đều cho ra (3; 4). Câu trả lời thật thà là mũi tên ngắn nhất.](figs/03-vi.svg)
+
+## Sáu quả táo trong hai cái giỏ
+
+Nhìn lại hình vừa rồi. Trong mọi mũi tên có thể đã được cho vào, máy chọn mũi tên ngắn nhất. Đây không phải chuyện tình cờ, và lấy táo ra xem thì rõ nhất.
+
+Có sáu quả táo trong hai cái giỏ. Mỗi giỏ có mấy quả? Cỗ máy chỉ biết cộng có tấm biển 1 1, và máy đã trả lời là $6$. Trên đường về có cả một đường thẳng những khả năng. Nếu cho phép ghi nợ thì $(10;-4)$ cũng là một.
+
+| Giỏ thứ nhất | Giỏ thứ hai | Tổng | Độ dài mũi tên |
+|---|---|---|---|
+| 6 | 0 | 6 | 6 |
+| 5 | 1 | 6 | 5,10 |
+| 3 | 3 | 6 | 4,24 |
+| 10 | −4 | 6 | 10,77 |
+
+Giả nghịch đảo trả lời $(3;3)$. Mọi nghiệm khác đều là $(3;3)$ cộng thêm một đoạn theo hướng bị mất, hướng mà giỏ này thêm bao nhiêu thì giỏ kia bớt bấy nhiêu. Chẳng hạn $(5;1)$ là $(3;3)$ cộng $(2;-2)$. Hai phần ấy vuông góc với nhau, nên theo định lý Pythagoras, cả mũi tên phải dài hơn riêng phần $(3;3)$. Nghiệm ngắn nhất là nghiệm không thêm thắt gì theo cái hướng mà chẳng ai nhìn thấy.
+
+![Hình 4. Mọi cặp số có tổng bằng 6 nằm trên một đường thẳng. Mũi tên đến (3; 3) vuông góc với đường ấy.](figs/04-vi.svg)
+
+Như thế không có nghĩa là mỗi giỏ đúng ba quả. Có khi cả sáu quả nằm trong giỏ thứ nhất. Nghiệm ngắn nhất có ích ở những chỗ ta được quyền chọn. Ví dụ một cánh tay máy nhiều khớp có thể với tới cái cốc theo nhiều cách, và ta muốn các khớp cử động ít nhất. Còn nếu bạn biết thêm điều gì về hai cái giỏ thì hãy nói ra trước khi tính.
+
+## Hai cái cân cãi nhau
+
+Cũng có khi ngược lại, chẳng có nghiệm nào. Bác bán rau cân một quả lê nhỏ với hai quả lê to, kim cân dừng ở $3$ kilôgam. Rồi bác lấy đúng gấp đôi, hai quả nhỏ với bốn quả to, đặt lên một cái cân khác, thì kim dừng ở $1$. Gọi $x$ là cân nặng của quả nhỏ, $y$ là cân nặng của quả to, tính bằng kilôgam, thì $x+2y=3$ và $2x+4y=1$. Trên đời không có quả lê nào như vậy.
+
+Tấm biển là 1 2 / 2 4, và những gì có thể đi ra từ đó đều nằm trên đường thẳng qua $(1;2)$. Hai cái cân lại nói $(3;1)$, một điểm nằm ngoài đường thẳng. Vậy ta đi đến điểm gần nhất trên đường thẳng, như ở chương 10, và đó là $(1;2)$.
+
+| Tin vào | Số chỉ đáng lẽ phải có | Số chỉ của hai cân | Độ lệch |
+|---|---|---|---|
+| riêng cái cân thứ nhất | (3; 6) | (3; 1) | 5 |
+| riêng cái cân thứ hai | (0,5; 1) | (3; 1) | 2,5 |
+| mỗi cái một ít | (1; 2) | (3; 1) | 2,24 |
+
+![Hình 5. Số chỉ của hai cái cân nằm ngoài đường thẳng của những kết quả có thể có. Đường ngắn nhất đến đường thẳng ấy là đường vuông góc.](figs/05-vi.svg)
+
+Điểm $(1;2)$ cho $x+2y=1$ và $2x+4y=2$. Hai phương trình này nói cùng một điều, nên lại có cả một đường thẳng nghiệm, và trong số đó giả nghịch đảo lấy nghiệm ngắn nhất, $x=0{,}2$ và $y=0{,}4$. Hai việc này, giả nghịch đảo làm luôn một lượt. Phép xoay $U^{\mathsf T}$ tách số chỉ thành hai phần, một phần dọc theo $(1;2)$ và một phần vuông góc với hướng ấy. Phần vuông góc gặp số $0$ rồi biến mất, và đó chính là bước đi đến điểm gần nhất.
+
+Có thể tính tay để thử lại. Bảng 1 2 / 2 4 là cột $(1;2)$ nhân với hàng $(1;2)$, nên chỉ có một nhạc công. Cánh đi vào và cánh đi ra đều theo hướng $(1;2)$, mà $(1;2)$ dài $\sqrt5$, nên $\sigma=\sqrt5\cdot\sqrt5=5$ và $A=5\,\mathbf u\mathbf u^{\mathsf T}$. Trên đường về, số $5$ thành $1/5$, và $A^+=\frac15\,\mathbf u\mathbf u^{\mathsf T}$, tức là $A$ chia cho $25$. Tính ra $(1\cdot3+2\cdot1)/25=0{,}2$ và $(2\cdot3+4\cdot1)/25=0{,}4$. Có đường tắt này chỉ vì máy có một nhạc công, và cánh đi vào cũng là cánh đi ra. Với các bảng số khác thì phải dùng $V\Sigma^+U^{\mathsf T}$.
+
+![Hình 6. Phía những quả lê có cả một đường thẳng các cặp cân nặng cùng cho (1; 2). Điểm gần gốc tọa độ nhất là (0,2; 0,4).](figs/06-vi.svg)
+
+Quy tắc có hai bước: trước hết là gần nhất, sau đó là ngắn nhất. Như thế là công bằng khi hai cái cân tốt như nhau. Nếu bạn biết một cái từng bị đem ra chặn cửa thì đừng chia đều lòng tin như vậy.
+
+::: {.verse}
+**Hai cái cân**
+
+| Hai cái cân cãi nhau,
+| Cãi từ sáng đến trưa.
+| Không nghiệm nào là đúng,
+| Chỗ gần nhất thì vừa.
+|
+| Nghiệm ở đấy nhiều lắm,
+| Nằm trên một đường dài.
+| Hãy chọn nghiệm ngắn nhất,
+| Đừng lấy thừa của ai.
 :::
 
-Bốn cái đầu thanh nằm trên một đường thẳng, như có ai lấy thước kẻ. Alice đưa ngón tay đi dọc theo nó. Ở xa thì các thanh dài, rồi ngắn dần, rồi lại dài ra.
+## Đi rồi về
 
-"Chỉ có một chỗ là ngắn nhất," cô nói. "Chỗ mà thanh đứng vuông góc với đường ấy. Chính là cái thanh từ khung ra đây bà ạ. Mà nhìn này, *giữa* nó với cây thước của bà là gì? Hai sang phải, một xuống dưới."
+Thầy giáo hỏi: nếu đem cái đĩa vừa nhận về ép thêm lần nữa thì sao? Vẫn ra một cái đĩa, và đường về lại cho một cái đĩa. Độ cao đã mất rồi thì chẳng còn gì để mất thêm. Đi rồi về có thể làm đồ vật thay đổi, nhưng chỉ ở lần đầu. Ở chương 10, cỗ máy kiểu này gọi là phép chiếu. $A^+A$ chiếu vuông góc mọi mũi tên xuống không gian hàng, còn $AA^+$ chiếu vuông góc mọi số đo xuống không gian cột.
 
-Oliver cầm một thanh hai sang phải, một xuống dưới, đi ra ngoài tấm rèm rồi trở vào tay không.
+![Hình 7. Đi rồi về một lần, quả cầu thành cái đĩa. Đi rồi về lần nữa thì không có gì khác.](figs/07-vi.svg)
 
-"Bị nuốt rồi," cậu nói. "Nó còn chẳng thèm ngân."
+Có ai làm được một cỗ máy thật thà khác không? Không, nếu máy ấy phải theo đủ bốn luật. Đi, về rồi lại đi thì giống như đi một lần: $AA^+A=A$. Về, đi rồi lại về thì giống như về một lần: $A^+AA^+=A^+$. Và cả hai chuyến khứ hồi, $AA^+$ và $A^+A$, đều chiếu vuông góc, không chiếu xiên. Vì sao theo đủ bốn luật thì chỉ còn một máy, hãy đọc phần giải thích sau khung bên dưới.
 
-"Vậy cây thước của bà là hai thanh gộp lại," Alice nói với bà thắp đèn. "Một thanh cánh cổng để ý thấy, một thanh nó quên. Cái khung trả lại cho bà tất cả những gì cánh cổng từng biết về cây thước. Còn phần kia thì nó không bịa ra."
+## Một hạt bụi
 
-![Hình 3. Tất cả những thanh này đều đi ra thành cùng một cây sào. Thanh ngắn nhất vuông góc với đường nối các đầu thanh, và trong nó không có gì bị cánh cổng quên.](figs/3-shortest.svg)
+Buổi chiều, máy ép bị kẹt. Một hạt bụi chui vào dưới tấm ép, và từ lúc đó độ cao không còn bị nhân với $0$ mà bị nhân với $0{,}000001$. Oliver mừng lắm. Nói cho chặt chẽ thì không có gì bị mất nữa, chia được rồi.
 
-Bà thắp đèn ngắm cái thanh ngắn một lúc lâu. "Của mẹ bà dài hơn cơ," bà nói. Bà không bảo đó là lỗi của hai đứa, mà đúng là không phải. Cái gì cánh cổng đã quên thì không ai tính lại được từ nó, ba mươi mốt năm cũng không.
+Cậu đo xem cái đĩa tiếp theo dày bao nhiêu, và cái thước lệch mất $0{,}01$. Trên đường về, độ lệch ấy bị chia cho $0{,}000001$. Quả cầu trả cho thầy giáo đáng lẽ rộng hai, cao hai, thì lại rộng hai, cao mười nghìn. Cả ngọn núi ấy chỉ do một lần đo lệch.
 
-Rồi bà giắt cái thanh ngắn vào thắt lưng, chỗ ngày xưa giắt cây thước kia. Cũng khá vừa.
+![Hình 8. Hệ số nhân trên đường về, ứng với từng lực kéo. Lực kéo càng gần 0 thì hệ số càng vọt lên không giới hạn, còn ở đúng số 0 thì hệ số bằng 0. Trong hình, ngưỡng được vẽ lớn hơn thật rất nhiều để nhìn cho rõ.](figs/08-vi.svg)
 
-## Một lá thư đòi quá nhiều
+Vậy lực kéo gần bằng $0$ còn gây hại hơn lực kéo bằng $0$. Vì thế, trước khi tính, người ta đặt một cái **ngưỡng**, lực nào không vượt ngưỡng thì coi như bằng $0$. Ngưỡng cao bao nhiêu? Phải so với độ lệch khi đo. Thước chỉ đúng đến một phần nghìn thì đừng tin một lực kéo yếu hơn lực mạnh nhất cả nghìn lần, vì trên đường về độ lệch sẽ lớn bằng chính mũi tên. Ở máy ép, lực mạnh nhất là $1$, ngưỡng là $0{,}001$, và $0{,}000001$ còn thấp hơn ngưỡng nhiều. Làm thế ta mất một chút sự thật, tức là phần ít ỏi đã lọt qua được. Bù lại, ngọn núi biến mất.
 
-Ở cái móc thứ hai có ghim một lá thư, và cánh cổng này thì tỉ mỉ lắm. Nó là anh em với cánh thứ nhất, cũng bốn con số ấy. *Nếu có ai mang đến một thanh mười lăm sang phải, năm lên trên, xin bà vui lòng gửi thanh ấy về nhà.*
+## Con đường đã đi
 
-"Nhưng cái đó có *bao giờ* từ đấy ra đâu," Oliver nói. "Từ đấy ra thì chỉ có những thứ nằm trên một đường thôi. Cứ một sang ngang là hai lên trên."
+![Hình 9. Đường đến một câu trả lời thật thà.](figs/09-vi.svg)
 
-"Thế thì mình viết là không làm được," Alice nói.
+Oliver hạ tấm bảng cũ xuống, viết tấm mới: TRẢ LẠI NHỮNG GÌ CÒN BIẾT. Cậu trả cái đĩa vẫn là cái đĩa, kèm một mẩu giấy ghi "chưa rõ chiều cao". Chẳng ai nói được đĩa ấy là của ai, nên thầy giáo và bác thợ mộc nhường cho em gái, vì chỉ mình em dùng được. Em xuyên một cái que qua giữa đĩa, thế là có con quay.
 
-"Ba mươi mốt năm nay bà vẫn viết thế," bà thắp đèn nói.
-
-Dù vậy họ vẫn đưa thanh ấy vào khung, chỉ để xem nó làm gì. Nó không kẹt, cũng không kêu ca. Ra một thanh một sang phải, hai lên trên.
-
-"Lại nó à?" Oliver nói. "Hỏi khác mà trả lời vẫn thế?"
-
-Lần này họ không lấy bút chì mà lấy một sợi dây. Họ buộc một đầu vào đầu thanh, chỗ mười lăm và năm, còn đầu kia thì giữ trên đường của cánh cổng. Họ đưa lên đưa xuống cho đến khi sợi dây ngắn hết mức. Lúc ấy nó vuông góc với đường, và nó đứng ở năm và mười.
-
-"Nó không bảo *không được*," Alice nói. "Nó bảo: tôi không đến được chỗ ấy, đây là chỗ gần nhất tôi đến được. Và trong tất cả các thanh đến gần được như thế, nó chọn thanh ngắn nhất."
-
-"Gần nhất trước, rồi ngắn nhất sau," Oliver nói, và cậu viết lên bảng đá như viết giờ mở cửa.
-
-"Cái này người ta thường gọi là *giả nghịch đảo*," giáo sư nói. Ông liếm tem đã quen miệng, và có một con dính trên ngón cái. "Giả tức là *không phải thật*. Ông vẫn thấy gọi thế hơi thiếu thân thiện."
-
-![Hình 4. Thanh xanh nằm ngoài đường của cánh cổng. Chỗ gần nhất trên đường là chân của sợi dây ngắn, và từ đó thì về nhà được.](figs/4-nearest.svg)
-
-Sau đó thì nhanh. Alice đọc góc xoay, Oliver vặn bánh, giáo sư treo. Có cổng thì một bánh đứng ở không, có cổng thì cả hai, và loại ấy lại dễ nhất. Cứ để yên cho chúng nó. Bốn giờ rưỡi, cái khung thứ bốn mươi lên móc. Cả bức tường ngân lên, nhiều hơn buổi sáng bốn mươi giọng, và bụi trên các móc rơi lả tả.
-
-Bà thắp đèn ngồi trước bốn mươi lá thư không cần trả lời. Bà không biết để tay vào đâu.
-
-## Người phụ nữ với cái hộp
-
-"Thôi được," bà nói. "Chuyện ba mươi năm trước rồi. Bà làm suốt đêm, sáng ra bà lên ngọn đồi phía bắc, để ngắm một thứ gì đó *không* phải là đèn. Thì ở đấy có một cô gái trẻ với cái hộp ba chân, đầu trùm khăn đen. *Bà giữ hộ cháu cái này được không ạ?* cô ấy bảo, thế là bà giữ cái khăn. Suốt một tiếng. Phải chờ cho ánh sáng vừa ý."
-
-"Máy ảnh," Oliver nói.
-
-"Bà cũng được nhìn vào trong. Phía sau có một tấm kính, và mọi thứ ở trên đó. Con sông, bức tường dài, cả phía sau tường nữa, vì trên ấy cao lắm. Nhìn thẳng vào trong được." Bà dừng lại. "Nhưng nó lộn đầu xuống đất. Sông thì ở trên cùng, mọi thứ khác treo lủng lẳng bên dưới. Ba mươi năm nay bà cố xoay nó lại mà không được. Sau bức tường có một cái gì *sáng*. Và trong bức tường có một cái gì tròn ở phía trên. Hay là tròn ở phía dưới."
-
-Người giữ sảnh đã đến bên tấm rèm, cầm cây đèn rất yên. "Thế có phải là biết không?" người giữ sảnh hỏi.
-
-Bà thắp đèn nghĩ một cách thật thà. "Không," bà nói. "Đấy là nhớ thôi. Quên mất một nửa rồi, và bà không bịa ra nửa kia đâu."
-
-"Nhưng còn *bức ảnh* cơ mà!" Alice kêu lên. "Nó có quên gì đâu! Cô ấy là ai ạ? Tên là gì ạ?"
-
-"Bà không hỏi. Cô ấy còn mải việc khác. Suốt lúc ấy cô ấy cứ ngân nga. Bà bảo, điệu gì hay thế? Cô ấy chui đầu ra khỏi khăn, nhìn bà rồi hỏi: *Điệu nào ạ?*"
-
-Alice và Oliver nhìn nhau. Cả Làng Mái Đỏ chỉ có một người ngân nga mà không biết là mình ngân nga.
-
-![Hình 5. Ngọn đồi phía bắc, ba mươi năm trước. Trên tấm kính mọi thứ đều lộn ngược.](figs/5-north-hill.svg)
+Cô bé Alice vẫn nghĩ về cái ngưỡng. Họ đã vứt đi một lực kéo vì thấy quá nhỏ. Nhưng số $1$ đứng cạnh số $20$ thì đâu phải hạt bụi, thế mà vẫn có lúc người ta muốn bỏ. Nếu được phép bỏ những thứ nhỏ thì bỏ đến đâu là vừa?
 
 ## Bí mật toán học
 
-Cỗ máy nào cũng có phân tích giá trị kỳ dị $A=U\Sigma V^{\mathsf T}$, kể cả cỗ hay quên, kể cả cỗ không vuông. Lật ngược những bánh có quay, còn các số không thì để yên, ta được **giả nghịch đảo**:
+> Cho $A=U\Sigma V^{\mathsf T}$ có $m$ hàng, $n$ cột và hạng $r$. Bảng $\Sigma^+$ có $n$ hàng, $m$ cột. Trên đường chéo chính là $1/\sigma_1,\dots,1/\sigma_r$, mọi chỗ khác là $0$.
+>
+> **Giả nghịch đảo:** $A^+=V\Sigma^+U^{\mathsf T}=\dfrac{1}{\sigma_1}\mathbf v_1\mathbf u_1^{\mathsf T}+\dots+\dfrac{1}{\sigma_r}\mathbf v_r\mathbf u_r^{\mathsf T}$.
+>
+> **Tìm ra được gì:** $\mathbf x^+=A^+\mathbf b$ làm cho $\lVert A\mathbf x-\mathbf b\rVert$ nhỏ nhất. Trong mọi $\mathbf x$ làm được điều đó, đó là vector duy nhất có độ dài $\lVert\mathbf x\rVert$ nhỏ nhất.
+>
+> **Bốn luật:** $AA^+A=A$, $\;A^+AA^+=A^+$, $\;(AA^+)^{\mathsf T}=AA^+$, $\;(A^+A)^{\mathsf T}=A^+A$. Chỉ có một ma trận tuân theo cả bốn.
+>
+> **Khi có ngưỡng** $\tau>0$: mỗi $\sigma_i\le\tau$ được coi là $0$.
 
-$$A^{+}=V\Sigma^{+}U^{\mathsf T}=\frac1{\sigma_1}\mathbf v_1\mathbf u_1^{\mathsf T}+\dots+\frac1{\sigma_r}\mathbf v_r\mathbf u_r^{\mathsf T}.$$
+Ở đây $\mathbf b$ là số chỉ, $A\mathbf x$ là số chỉ đáng lẽ phải có nếu $\mathbf x$ đúng, và hai vạch đứng đo độ lệch giữa hai thứ ấy. Ký hiệu $\tau$ là chữ tau trong tiếng Hy Lạp. Luật thứ ba và thứ tư nói rằng chuyến khứ hồi vẫn như cũ khi đổi hàng thành cột. Với một phép chiếu, điều đó cũng có nghĩa là chiếu vuông góc.
 
-Ở đây $r$ là hạng, tức là số bánh có quay. Ở cái móc thứ nhất chỉ còn một bánh. Căm của nó là $(1,2)$, rút lại cho dài đúng một ô, và bánh của nó là 5:
+Vì sao chỉ có một ma trận như thế? Cứ thử với hai cái cân. Số chỉ $(3;1)$ đi về rồi lại đi. Theo luật thứ nhất và luật thứ ba, số chỉ ấy phải rơi đúng vào hình chiếu vuông góc là $(1;2)$. Theo luật thứ hai, đường về từ $(3;1)$ khi ấy cũng giống như đường về từ $(1;2)$. Vậy chỉ cần biết câu trả lời cho $(1;2)$. Cặp cân nặng $(1;0)$ cho ra $(1;2)$, cặp $(0{,}2;0{,}4)$ và mọi cặp khác trên đường thẳng ở Hình 6 cũng thế. Bây giờ cho các cặp ấy đi rồi về. Theo luật thứ tư, cặp nào cũng được chiếu vuông góc xuống đường thẳng qua gốc tọa độ và $(1;2)$ phía những quả lê, và chúng gặp nhau tại $(0{,}2;0{,}4)$. Vậy bốn luật không để lại lựa chọn nào khác. Với các bảng số khác, lý do cũng như vậy.
 
-$$A=\begin{pmatrix}1&2\\2&4\end{pmatrix},\qquad A^{+}=\frac1{25}\begin{pmatrix}1&2\\2&4\end{pmatrix},\qquad A^{+}\begin{pmatrix}5\\10\end{pmatrix}=A^{+}\begin{pmatrix}15\\5\end{pmatrix}=\begin{pmatrix}1\\2\end{pmatrix}.$$
+## Sổ tay của Alice
 
-**Nó làm gì.** Với mỗi $\mathbf b$, mũi tên $\mathbf x^{+}=A^{+}\mathbf b$ làm cho khoảng cách $\lVert A\mathbf x-\mathbf b\rVert$ nhỏ nhất có thể. Nếu nhiều mũi tên cùng làm được thế, nó là mũi tên ngắn nhất trong số ấy, và chỉ có một mũi tên ngắn nhất.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Hướng bị mất | Quả cầu, khối trụ, con quay cùng ra một cái đĩa | Biết khi nào không có đường về thật sự |
+| Giả nghịch đảo | Đã kéo bao nhiêu thì chia bấy nhiêu, còn lại gửi số 0 | Quay về đến chỗ còn nhìn thấy |
+| Nghiệm ngắn nhất | Góc vuông ở (3; 3) | Chọn giữa nhiều nghiệm |
+| Điểm gần nhất | Từ (3; 1) đi thẳng góc đến đường thẳng | Trả lời khi các số chỉ không khớp nhau |
+| Đi rồi về | Cái đĩa vẫn là cái đĩa | Nhận ra một phép chiếu |
+| Ngưỡng | Đường cong bị cắt trước khi vọt lên | Không để một độ lệch nhỏ thành ngọn núi |
 
-**Vì sao.** Xoay không làm đổi độ dài. Vậy ta chỉ cần nhìn các bánh, và ở đó bình phương khoảng cách là
+## Thử nghĩ xem
 
-$$(\sigma_1y_1-c_1)^2+\dots+(\sigma_ry_r-c_r)^2+c_{r+1}^2+\dots+c_m^2.$$
+1. Một cỗ máy có tấm biển 2 0 / 0 0. Có người đưa bạn $(6;4)$ và bảo mũi tên này từ máy ấy đi ra. Giả nghịch đảo trả lời thế nào, và phần nào của $(6;4)$ không thể do máy làm ra?
+2. Một quả lê nhỏ và hai quả lê to nặng tất cả là $10$. Tấm biển là 1 2, giả nghịch đảo là một cột gồm $1/5$ và $2/5$. Tính ra được cân nặng nào? Hãy tìm một cặp khác cũng đúng rồi so độ dài.
+3. Một máy giữa có ba lực kéo $8$, $2$ và $0{,}0005$. Thước của bạn chỉ đúng đến một phần nghìn. Trên đường về phải nhân với những số nào?
 
-Ở đây $y_i$ là các số của $\mathbf x$ sau lần xoay thứ nhất, còn $c_i$ là các số của $\mathbf b$ sau khi gỡ lần xoay cuối. Các ngoặc đầu có thể làm cho bằng không, bằng cách lấy $y_i=c_i/\sigma_i$. Đó là cái bánh được lật ngược. Phần còn lại thì chịu, và những $y_i$ thuộc về bánh chết thì không hề xuất hiện. Ai muốn mũi tên ngắn thì cho chúng bằng không. Đó là cái bánh được để yên.
-
-Nếu không có gì bị quên thì $A^{+}$ chính là đường về cũ $A^{-1}$. Còn nếu cỗ máy có quên thì $A^{+}A$ không phải là "không làm gì". Nó là cái bóng trên không gian hàng, và $AA^{+}$ là cái bóng trên không gian cột. Còn đi, về, rồi lại đi thì cũng như đi một lần: $AA^{+}A=A$.
-
-## Câu đố
-
-1. Ba bánh của một cánh cổng đứng ở 4, ở một phần hai và ở 0. Các bánh của đường về đứng ở đâu?
-2. Cổng dẹt ở lối vào sảnh biến (x, y) thành (x, 0). Giả nghịch đảo của nó biến (5, 0) thành gì, và (5, 3) thành gì? Nó là loại cổng nào?
-3. Một cánh cổng có hai hàng 1 1 và 1 1. Đường về của nó có một phần tư ở cả bốn chỗ. Với (4, 0) thì nó gửi thanh nào về? Và nếu lại gửi thanh ấy qua cổng thì nó ra ở đâu?
-
-::: answers
-**1.** Ở một phần tư, ở 2 và ở 0. **2.** Cả hai lần đều là (5, 0). Đó chính là cổng dẹt. Một bánh đứng ở 1 và cứ ở đó, bánh kia đứng ở 0 và cũng cứ ở đó. **3.** (1, 1), và nó ra thành (2, 2). Đó không phải là (4, 0), nhưng là chỗ gần nhất trên đường đi lên.
+::: {.answers}
+**Lời giải.** 1. Câu trả lời là $(3;0)$, và $(3;0)$ cho ra $(6;0)$. Phần $(0;4)$ không thể đi ra từ máy, vì hướng ấy không bao giờ có gì đến. 2. $x=2$ và $y=4$, vì $2+2\cdot4=10$. Cặp $(10;0)$ cũng đúng, nhưng dài $10$, còn $(2;4)$ chỉ dài $\sqrt{20}\approx4{,}47$. 3. Một phần nghìn của $8$ là $0{,}008$, mà $0{,}0005$ còn nhỏ hơn. Vậy các số là $1/8$, $1/2$ và $0$.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Trong sảnh, một cái bánh hoặc đứng ở không, hoặc không. Trong máy tính, nơi số nào cũng bị làm tròn, bánh chết thường hiện ra thành một số cỡ 0,0000000000000001. Lật ngược số ấy là hỏng hết. Vì vậy phải định trước xem bánh nhỏ đến đâu thì coi là không, và không định lý nào quyết định hộ bạn chuyện ấy.
+**Bốn đẳng thức và một cầu thang không thể có.** Năm 1955, khi còn ở Cambridge, Roger Penrose công bố bốn đẳng thức này và chứng minh rằng mỗi ma trận có đúng một ma trận đi kèm thỏa mãn cả bốn. Một năm trước đó, nhân đại hội toán học ở Amsterdam, ông xem một triển lãm tranh in của M. C. Escher. Về sau ông cùng cha là Lionel viết về những vật không thể có thật, trong đó có một cầu thang lúc nào cũng đi lên, và Escher đã đưa nó vào một bức tranh. Năm 2020, Penrose nhận giải Nobel Vật lý cho công trình về lỗ đen. Từ lỗ đen cũng không có đường quay về.
 
-Và thanh ngắn nhất không phải là thanh dễ xảy ra nhất. Nó chỉ là thanh không thêm thắt gì. Cây thước của bà thắp đèn là một cây khác, và chuyện ấy thì bà đúng.
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Roger Penrose", MacTutor, Đại học St Andrews. Escher in The Palace, "Ascending and Descending", 2018.*
 
-## Trên bến tàu
+**Hai cái tên và một chỗ nhầm.** Cỗ máy trong truyện này thường được gọi là giả nghịch đảo Moore-Penrose. Trong bài viết về lịch sử các giá trị kỳ dị, G. W. Stewart ghi hai năm bên cạnh cái tên ấy, 1920 cho E. H. Moore và 1955 cho Penrose, rồi giảng trong ba dòng cách tính: chỗ nào giá trị kỳ dị khác $0$ thì chia, chỗ nào bằng $0$ thì để $0$. Nhưng công thức in ngay sau đó lại đặt $U$ ở trước và $V^{\mathsf T}$ ở sau, như lúc đi vào. Trên đường về, hai máy ấy phải đổi chỗ. Vì vậy lần nào cũng nên kiểm tra lại: máy cuối phải làm ngược trước tiên.
 
-Họ chạy, dù trên bến thì không nên chạy. Ở tòa báo còn đèn, và sau cánh cửa có người đang ngân nga.
-
-"Ba mươi năm trước cô có chụp ảnh khu vườn khóa không ạ?" Alice hỏi, chưa kịp thở.
-
-Cô Eleanor rút một cây bút chì đỏ trên tóc xuống. "Có," cô nói. "Sao thế? Đó là bức duy nhất cô chụp được ra hồn."
-
-"Nó ở đâu ạ?"
-
-"Trên thành phố, bên kia núi. Nó treo ở bưu điện trung tâm, phòng điện báo, phía trên quầy." Cô nhìn hết đứa này đến đứa kia. "Đi tàu mất hai đêm. Mà sao mặt mũi hai đứa thế kia?"
-
-Lúc ấy là bảy giờ kém mười, tối thứ Sáu. Còn hai mươi ba giờ mười phút nữa là đại sảnh đóng cửa.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Lời của chính họ · Một phát hiện không ai đọc nổi**
-
-Tháng 4 năm 1920, nhà toán học Mỹ E. H. Moore nói chuyện ở Chicago về một đường về dành cho mọi ma trận, kể cả ma trận không vuông. Ông gọi nó là nghịch đảo tổng quát. Ba mươi năm liền hầu như không ai để ý. Một cuốn sách về đề tài này giải thích: công trình của ông "quá riêng một kiểu, lại dùng ký hiệu phức tạp không cần thiết, khiến chỉ những độc giả tận tụy lắm mới đọc nổi". Vậy là phải tìm lại từ đầu. Bjerhammar tìm ra năm 1951, khi làm việc với các phép đo trái đất, và Roger Penrose tìm ra năm 1955. Ngày nay nó tên là nghịch đảo Moore-Penrose.
-
-*Nguồn: A. Ben-Israel và T. N. E. Greville, Generalized Inverses: Theory and Applications, bản in thứ hai, phần mở đầu và phụ lục A.*
-:::
-
-::: card
-**Người ấy là ai? · Anh sinh viên và cầu thang không thể có**
-
-Năm 1955, khi bài báo về đường về cho mọi ma trận ra đời, Roger Penrose còn là sinh viên ở Cambridge. Năm trước đó anh xem tranh của M. C. Escher tại một cuộc triển lãm ở Amsterdam, rồi anh bắt đầu vẽ những vật không thể có. Cha anh cùng vẽ. Năm 1958 hai cha con đăng một bài báo có cái cầu thang cứ đi lên mãi mà lúc nào cũng về đúng chỗ cũ. Họ gửi cho Escher, và tháng 3 năm 1960 ông làm xong bức tranh in nổi tiếng *Đi lên và đi xuống*. Năm 2020 Penrose nhận giải Nobel Vật lý nhờ một chuyện khác: các hố đen.
-
-*Nguồn: Bảo tàng Escher ở La Hay, bài viết về bức "Đi lên và đi xuống", 2018; MacTutor History of Mathematics, "Roger Penrose".*
-:::
-
-::: links
-**Truyện sau:** 13.6, *Sợi dây chở được bao nhiêu*, trong đó một bức ảnh nặng một triệu con số phải chui qua một sợi dây trong một đêm.
-
-**Quay lại:** 6.6, *Hai thế giới, một bí mật*, nơi bà thắp đèn lần đầu kể về những cái móc trống. Và 10.7, nơi lộ ra ai là người ngân nga.
-
-**Bưu thiếp từ ga N40** (Bài toán ngược): *"Alice thân mến, ở đây chúng tôi gõ vào tường, lắng nghe, rồi vẽ xem sau tường có gì. Nhiều căn phòng nghe giống hệt nhau. Chúng tôi luôn gửi cho cô căn giản dị nhất mà vẫn khớp. Edmund & Sons, chi nhánh Gõ Cửa."*
-
-**Trong Math3 Handbook:** A1, mục 13.5, định nghĩa `def:pseudoinverse`, định lý `thm:pseudoinverse`, thuật toán `alg:pinv`, nhận xét `rem:penrose`.
-:::
+*Nguồn: G. W. Stewart, "On the Early History of the Singular Value Decomposition", SIAM Review 35, 1993, trang 563.*

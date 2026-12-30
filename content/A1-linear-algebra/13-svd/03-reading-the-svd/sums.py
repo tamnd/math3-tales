@@ -1,84 +1,80 @@
-"""The numbers of A1 13.3: the last gate with one dead wheel, its four rooms, and the two flat gates that are added.
+"""The numbers of A1 13.3: the umbrella machine, four rooms, two players, and the way back."""
+from math import atan2, degrees, hypot, isclose, sqrt
 
-A turn to the left is positive. The first number goes to the right and the second goes up, to the door.
-"""
-from math import atan2, cos, degrees, hypot, isclose, radians, sin, sqrt
-
-GATE, STRONG, WEAK = ((3, 4), (0, 5)), ((1.5, 4.5), (1.5, 4.5)), ((1.5, -.5), (-1.5, .5))
+A = ((3, 0), (4, 5))
+M = ((3, 0), (4, 0))                    # the machine that eats umbrellas
+B = ((1, 1), (0, 1), (1, 0))
+S1, S2 = sqrt(45), sqrt(5)
+r2, r10 = sqrt(2), sqrt(10)
+V1, V2, U1, U2 = (1 / r2, 1 / r2), (-1 / r2, 1 / r2), (1 / r10, 3 / r10), (-3 / r10, 1 / r10)
 
 
 def go(m, p):
-    return tuple(sum(a*b for a, b in zip(r, p, strict=True)) for r in m)
+    return tuple(sum(a * x for a, x in zip(row, p, strict=True)) for row in m)
 
 
-def mul(m, n):
-    return tuple(tuple(sum(m[i][k]*n[k][j] for k in range(2)) for j in range(2)) for i in range(2))
+def dot(p, q):
+    return sum(a * b for a, b in zip(p, q, strict=True))
 
 
-def add(m, n):
-    return tuple(tuple(a+b for a, b in zip(r, s, strict=True)) for r, s in zip(m, n, strict=True))
+def mul(p, q):
+    return tuple(tuple(dot(row, col) for col in zip(*q, strict=True)) for row in p)
 
 
-def turn(f):
-    c, s = cos(radians(f)), sin(radians(f))
-    return ((c, -s), (s, c))
+def flip(m):
+    return tuple(zip(*m, strict=True))
 
 
-def three(right, wide, high, left):
-    return mul(turn(left), mul(((wide, 0), (0, high)), turn(-right)))
+def piece(s, u, v):
+    """The table of rank one that measures along v, multiplies by s and sends along u."""
+    return tuple(tuple(s * a * b for b in v) for a in u)
 
 
-def near(m, n, e=1e-9):
-    return all(abs(m[i][j]-n[i][j]) < e for i in range(2) for j in range(2))
+def values(m):
+    (a, b), (_, d) = mul(flip(m), m)
+    r = sqrt((a - d) ** 2 + 4 * b * b)
+    return sqrt((a + d + r) / 2), sqrt(max(0.0, (a + d - r) / 2))
 
 
-def sizes(m):
-    """The two wheels of a table with two columns, the larger one first."""
-    a, b, c = sum(r[0]**2 for r in m), sum(r[0]*r[1] for r in m), sum(r[1]**2 for r in m)
-    d = sqrt((a-c)**2+4*b*b)
-    return sqrt((a+c+d)/2), sqrt(max(0, (a+c-d)/2))
+P1, P2 = piece(S1, U1, V1), piece(S2, U2, V2)
+OUT1, OUT2 = go(P1, (1, 0)), go(P2, (1, 0))     # what the two players make of (1, 0)
+BACK = ((1 / 3, 0), (-4 / 15, 1 / 5))
 
-
-# The broken racks: one wheel at nought. The two square rods, and four others.
-first, good, lost = degrees(atan2(3, 1)), 3*sqrt(5), sqrt(5)
-assert near(three(first, good, 0, 45), STRONG)
-assert go(STRONG, (1, 3)) == (15, 15) == go(GATE, (1, 3)) and go(STRONG, (-3, 1)) == (0, 0) and go(GATE, (-3, 1)) == (-5, 5)
-assert go(STRONG, (-2, 4)) == go(STRONG, (4, 2)) == go(STRONG, (7, 1)) == (15, 15)
-assert (1-3, 3+1) == (-2, 4) and (1+3, 3-1) == (4, 2) and (1+6, 3-2) == (7, 1)
-# The four rooms are two pairs of square lines.
-assert 1*-3+3*1 == 0 and 1*-1+1*1 == 0
-
-# What is missing at the two single steps.
-assert go(STRONG, (1, 0)) == (1.5, 1.5) and go(STRONG, (0, 1)) == (4.5, 4.5) and go(GATE, (1, 0)) == (3, 0) and go(GATE, (0, 1)) == (4, 5)
-assert (3-1.5, 0-1.5) == (1.5, -1.5) and (4-4.5, 5-4.5) == (-.5, .5)
-assert add(STRONG, WEAK) == GATE and sizes(WEAK)[1] == 0 and isclose(sizes(WEAK)[0], lost) and isclose(sizes(STRONG)[0], good)
-
-# The good wheel makes the other half: 161.6 degrees to the right, 2.24, 135 degrees to the left.
-other = degrees(atan2(1, -3))
-assert round(other, 1) == 161.6 and near(three(other, lost, 0, 135), WEAK) and near(three(161.6, 2.24, 0, 135), WEAK, .01)
-assert go(WEAK, (-3, 1)) == (-5, 5) and go(WEAK, (1, 3)) == (0, 0)
-# One after the other is not both at once.
-assert go(WEAK, go(STRONG, (1, 3))) == (15, -15) and mul(WEAK, STRONG) == ((1.5, 4.5), (-1.5, -4.5)) and mul(STRONG, WEAK) == ((-4.5, 1.5), (-4.5, 1.5))
-
-# The stick of the plate is thirteen hands long, the other one four and a half.
-print('sticks', 2*good, 2*lost)
-assert round(2*lost, 1) == 4.5 and int(2*good) == 13
-# Product of the wheels, and the way back.
-assert isclose(good*lost, 15)
-# The machine of Edmund in 5.6 has one wheel, the root of 70.
-r = sizes(((1, 2), (2, 4), (3, 6)))
-print('Edmund', r)
-assert isclose(r[0], sqrt(70)) and r[1] < 1e-6 and round(r[0], 2) == 8.37
-
-# Puzzles.
-P = ((3, 0), (4, 0))
-assert sizes(P) == (5, 0) and go(P, (1, 0)) == (3, 4) and go(P, (0, 1)) == (0, 0) and 3*-4+4*3 == 0
-assert (2, 3-2, 2, 5-2) == (2, 1, 2, 3)
-assert isclose(5*2*.1, 1) and isclose(1/.1, 10)
-
-# The play: the last machine swallows nothing, but nearly.
-D = ((2, 2), (1, 1.1))
-s = sizes(D)
-print('play', s, s[0]/s[1], degrees(.5*atan2(2*(4+1.1), 5-5.21))+90, hypot(*go(D, (-.7, .7))))
-assert round(s[1], 2) == .06 and isclose(s[0]*s[1], .2)
-print('ok')
+if __name__ == '__main__':
+    # the umbrella machine: what stands upright is lost, all that comes out is on the line of (3, 4)
+    assert go(M, (1, 0)) == (3, 4) and go(M, (0, 1)) == (0, 0)
+    assert go(M, (1, 1)) == go(M, (1, 3)) == (3, 4)
+    assert mul(flip(M), M) == ((25, 0), (0, 0)) and values(M) == (5, 0)
+    assert round(degrees(atan2(4, 3)), 1) == 53.1 and dot((3, 4), (-4, 3)) == 0
+    assert go(flip(M), (-4, 3)) == (0, 0)
+    # four numbers that are not 0, and only one good direction
+    assert values(((1, 1), (1, 1))) == (2, 0)
+    # the sculptor's machine never sends anything along (1, -1, -1)
+    assert all(dot((1, -1, -1), go(B, p)) == 0 for p in ((1, 0), (0, 1), (2, -5)))
+    # the two players
+    assert [round(x, 10) for r in P1 for x in r] == [1.5, 1.5, 4.5, 4.5]
+    assert [round(x, 10) for r in P2 for x in r] == [1.5, -1.5, -.5, .5]
+    assert all(isclose(P1[i][j] + P2[i][j], A[i][j], abs_tol=1e-12) for i in (0, 1) for j in (0, 1))
+    assert isclose(S1, 3 * S2)
+    assert (round(V1[0], 3), round(S1, 3), round(S1 * V1[0], 3), round(.707 * 6.708, 3)) == (.707, 6.708, 4.743, 4.743)
+    assert (round(V2[0], 3), round(S2, 3), round(S2 * V2[0], 3), round(.707 * 2.236, 3)) == (-.707, 2.236, -1.581, 1.581)
+    assert all(isclose(a, b) for a, b in zip(OUT1 + OUT2, (1.5, 4.5, 1.5, -.5), strict=True))
+    # one plate, number by number
+    assert (round(U1[0], 3), round(U1[1], 3), round(U2[0], 3), round(U2[1], 3)) == (.316, .949, -.949, .316)
+    assert (round(4.743 * .316, 1), round(4.743 * .949, 1), round(-1.581 * -.949, 1), round(-1.581 * .316, 1)) == (1.5, 4.5, 1.5, -.5)
+    assert go(((1, 1), (1, 1)), (1, 1)) == (2, 2) and go(((1, 1), (1, 1)), (1, -1)) == (0, 0)
+    # area
+    assert isclose(S1 * S2, 15) and 3 * 5 - 0 * 4 == 15
+    assert values(((1000, 1000), (1000, 1000))) == (2000, 0)
+    assert isclose(6.71 * 2.24, 15, abs_tol=.04)
+    # the way back
+    assert all(isclose(x, y, abs_tol=1e-12) for r, s in zip(mul(BACK, A), ((1, 0), (0, 1)), strict=True) for x, y in zip(r, s, strict=True))
+    assert (round(1 / S1, 2), round(1 / S2, 2)) == (.15, .45)
+    b1, b2 = values(BACK)
+    assert isclose(b1, 1 / S2) and isclose(b2, 1 / S1)
+    # twice through the machine is less than 6.71 times 6.71
+    assert mul(A, A) == ((9, 0), (32, 25)) and round(S1 * S1) == 45
+    assert round(values(mul(A, A))[0], 1) == 41.2
+    # think about it
+    assert 4 * 2 * .5 == 4 and hypot(3, 4) == 5
+    assert values(((0, 3), (0, 0))) == (3, 0) and go(((0, 3), (0, 0)), (1, 0)) == (0, 0) and go(((0, 3), (0, 0)), (0, 1)) == (3, 0)

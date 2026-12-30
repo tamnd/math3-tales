@@ -1,230 +1,188 @@
 ---
-title: The Three Tools in the Cigar Box
+title: No Screw Left Over
+form: 2
 ---
 
-::: sofar
-**The story so far.** On Saturday the drawbridge of the castle must lie down. It needs the turner and the stretcher from the professor's shed. The driver of the coach takes only what fits on the knees, and the turner weighs ninety kilos. On Wednesday Oliver sent the only drawing of the clockwork through the press, and now it is a line in an envelope. He has begun a letter to Delia, who keeps the bridge. It says *Dear Delia*.
+Before Edmund sold tea he had been a locksmith, and people still sent for him when a door was in a bad temper. Alice and Oliver sent for him because of a lever. It had come off in Oliver's hand, and the machine that it belonged to stood there with 2 and 1 in the upper windows, 2 and 2 in the lower ones, and a hole in its back.
+
+They had expected a man with a large chest and an apron. Edmund came with a cigar box. There were three tools in it. He put them on the table side by side, looked at the machine, and looked at the box again, as if he wondered whether he had brought too much.
+
+"I shall have to take it apart," he said, "and put it together again."
+
+Oliver knew about that. He had once taken a clock apart, and he still had the piece that was left over. Is it possible to take any machine to pieces with three small tools, until only the machine that does nothing is left, and to build it again with no screw left over?
+
+## Three tools
+
+Edmund works on the rows of the windows. Each of his tools does one small thing to them.
+
+| Tool | What it does to the rows | Example for two rows | What undoes it |
+|---|---|---|---|
+| The first | Two rows change places | $\begin{pmatrix}0&1\\1&0\end{pmatrix}$ | The same tool once more |
+| The second | One row is multiplied by a number $c$, but not by 0 | $\begin{pmatrix}\frac12&0\\0&1\end{pmatrix}$ | The second tool with $\frac1c$ |
+| The third | A multiple of one row is added to another row | $\begin{pmatrix}1&0\\-1&1\end{pmatrix}$ | The third tool with the opposite multiple |
+
+If you have solved equations by elimination, as in Chapter 2, you know these three steps already. The new thing is in the third column of the table. Each tool is itself a machine, a square matrix. It is called an **elementary matrix**.
+
+![Figure 1. The cigar box. Each tool differs from the identity matrix only a little.](figs/01-en.svg)
+
+How does one get such a matrix? Edmund shows it in this way. He takes the machine that does nothing, the identity matrix $I$, and uses the tool on *that*. If the third tool takes row 1 away from row 2, then the rows $(1,0)$ and $(0,1)$ become $(1,0)$ and $(-1,1)$. What you see now is the tool.
+
+And why does it do the same to every other machine? Multiply it from the left, and look at row 2 of the result:
+
+$$\begin{pmatrix}1&0\\-1&1\end{pmatrix}\begin{pmatrix}2&1\\2&2\end{pmatrix}=\begin{pmatrix}2&1\\0&1\end{pmatrix}$$
+
+The row $(-1,1)$ of the tool is a recipe: take $-1$ times the first row of the machine and 1 time the second row. That gives $(-2+2,\,-1+2)=(0,1)$. The row $(1,0)$ says: take the first row and leave it alone. Each row of the left matrix says how to mix the rows of the right one.
+
+![Figure 2. The rows of the tool are recipes for the rows of the machine.](figs/02-en.svg)
+
+::: {.verse}
+**The Cigar Box**
+
+| The first of my tools lets two rows change their places.
+| Just use it once more, and it leaves you no traces.
+| The second one stretches a row, or it squeezes.
+| It turns to whatever small number one pleases,
+| But never to zero, for zero's a hole,
+| And no one can bring back a row that it stole.
+| The third one takes this row, say three times or four,
+| And adds it to that one. The box holds no more.
 :::
 
-On Thursday morning they lifted the turner. They lifted it by the thickness of a biscuit, and then they put it down again, on the biscuit.
+## A zero, and then the wrong side
 
-"Ninety kilos," said Alice. She sat down on the floor. "And I've only got the two knees."
+The second tool has a dial for the number $c$, and between 1 and $-1$ there is a pin, so that the dial cannot stand on 0. Oliver thought that this was a fault, and he had a file with him. When the pin was gone he set 0 and tried it on the first row of an old machine that nobody needed. The row became $(0,0)$. He turned the dial to 2, to 5, to 1000. The row stayed $(0,0)$.
 
-"We could sit side by side," said Oliver.
+The pin was no fault. Two times nothing is nothing, and so is a thousand times nothing. All three tools have a way back, and that is the reason why they are in the box. With $c=0$ the second tool becomes the press of the last tale, and a press has no lever.
 
-"That's four knees. It would still go through the coach."
+Alice was allowed to hand Edmund the third tool, and she put it on the machine from the right side instead of the left. Something happened, but not to the rows:
 
-The professor had watched them with interest. Now he pulled out the drawer below the bench and looked behind the string and the candles. "My aunt did not like to lift things either," he said. "When a machine on the wall broke down, she sat on that stool and mended it out of this."
+$$\begin{pmatrix}2&1\\2&2\end{pmatrix}\begin{pmatrix}1&0\\-1&1\end{pmatrix}=\begin{pmatrix}1&1\\0&2\end{pmatrix}$$
 
-It was a cigar box. On the lid somebody had written *Not cigars*.
+The second *column* was taken away from the first one. On the right side the columns of the tool are the recipes, and they mix columns, as in every product. So the rule is short: **a tool on the left works on rows, a tool on the right works on columns.** We shall need the left side only.
 
-In it, on green cloth, lay three little tools of brass. None of them was longer than a mouth organ. Each had a slot at one end, a slot at the other end, and a small plate. Beside them lay an old pack of cards with a string round it.
+![Figure 3. The same tool on the left and on the right of the same machine.](figs/03-en.svg)
 
-![Figure 1. The turner, the biscuit and the cigar box.](figs/1-box.svg)
+## The machine comes apart
 
-Alice wrote $(2,3)$ on a strip of paper and pushed it through the first tool. It came out as $(3,2)$.
+Now Edmund began. His aim was the identity, because a machine that does nothing has nothing left to repair. He first made the number below the upper left corner a zero, then the number beside the corner, and then he put the 1 in the corner.
 
-"Swap," she said. She wrote the numbers under each other, as the plates like them:
+| Step | The tool | What is left of the machine |
+|---|---|---|
+| Before | | $\begin{pmatrix}2&1\\2&2\end{pmatrix}$ |
+| 1. Row 2 minus row 1 | $E_1=\begin{pmatrix}1&0\\-1&1\end{pmatrix}$ | $\begin{pmatrix}2&1\\0&1\end{pmatrix}$ |
+| 2. Row 1 minus row 2 | $E_2=\begin{pmatrix}1&-1\\0&1\end{pmatrix}$ | $\begin{pmatrix}2&0\\0&1\end{pmatrix}$ |
+| 3. Half of row 1 | $E_3=\begin{pmatrix}\frac12&0\\0&1\end{pmatrix}$ | $\begin{pmatrix}1&0\\0&1\end{pmatrix}$ |
 
-$$\begin{pmatrix}0&1\\1&0\end{pmatrix}\begin{pmatrix}2\\3\end{pmatrix}=\begin{pmatrix}3\\2\end{pmatrix}$$
+![Figure 4. Three tools, and nothing is left of the machine except the identity.](figs/04-en.svg)
 
-The second tool gave $(4,3)$. "Twice the first one," said Oliver.
+Each new tool comes in from the left, so the first tool stands next to the machine, and the whole work is one line:
 
-$$\begin{pmatrix}2&0\\0&1\end{pmatrix}\begin{pmatrix}2\\3\end{pmatrix}=\begin{pmatrix}4\\3\end{pmatrix}$$
+$$E_3E_2E_1A=I$$
 
-The third tool gave $(2,9)$, and they had to look at that one for longer. The first number had not changed. But the second had got the first one on top of it, three times.
+Read this line slowly, because it gives a present. The three tools together, multiplied to one matrix, undo $A$. So they *are* the way back:
 
-$$\begin{pmatrix}1&0\\3&1\end{pmatrix}\begin{pmatrix}2\\3\end{pmatrix}=\begin{pmatrix}2\\9\end{pmatrix}$$
+$$A^{-1}=E_3E_2E_1=\begin{pmatrix}1&-\frac12\\-1&1\end{pmatrix}$$
 
-"It has a screw for the three," said Alice. "You can set it to any number. It goes below nought too." She turned the tool over on its other side, and now the plate said 1 3 over 0 1. "And like this it adds the second number to the first. Oliver! We know these! It's Edmund's price book."
+This also tells us why the double table $[A\mid I]$ works, which we used for the inverse. On the left half the tools turn $A$ into $I$. On the right half the same tools work on $I$, and what they leave there is $E_3E_2E_1I$, which is $E_3E_2E_1$. The right half has only kept a list of the tools.
 
-It was. For the whole of last week they had swapped two lines, or doubled a line, or taken one line three times away from another one.
+(If there is a 0 in the corner, as in $\begin{pmatrix}0&1\\1&1\end{pmatrix}$, nothing can be taken away with it. Then the quickest way is to use the first tool and let the two rows change places. Here it was not needed.)
 
-"I miss it a little," said Oliver, who did not.
+## And together again
 
-![Figure 2. What the three tools do to the arrow (2, 3): swap, stretch and slide.](figs/2-tools.svg)
+To build the machine, Edmund went back the same way. What he had done last he undid first. The opposite of halving is doubling, and the opposite of taking a row away is adding it:
 
-## Things that do not turn
+$$A=\begin{pmatrix}1&0\\1&1\end{pmatrix}\begin{pmatrix}1&1\\0&1\end{pmatrix}\begin{pmatrix}2&0\\0&1\end{pmatrix}=\begin{pmatrix}2&1\\2&2\end{pmatrix}$$
 
-The stretcher was there, then. It had been in the box from the beginning, and it weighed as much as an egg. The turner was not there.
+On squared paper you can watch these three at work, from right to left. The house gets twice as wide. Then it is sheared to the right, and then upwards. The last picture is exactly what the machine $A$ does in one thump.
 
-Alice wanted to make one. She put her house through the slide. The house leaned over. She put it through again, and it leaned over more. After six slides it lay almost flat, and it was so long that the chimney was in the next sheet.
+![Figure 5. A stretch, a shear to the right, a shear upwards. The last house is the work of the whole machine.](figs/05-en.svg)
 
-"It won't," she said. "And I know why. When I slide a thing to the side, everything stays as high as it was. The roof goes far and the door goes nowhere, but the roof is *still up there*. If the bridge is to lie down, its top must come down. I can slide until Christmas."
+There was no screw left over, for the last one held the lever. Oliver pulled it, very gently, and a large house went in and a small one came out.
 
-"And the others?" asked the professor.
+Alice took the same machine apart on paper, in another order. She began with half of row 1, which gave $\begin{pmatrix}1&\frac12\\2&2\end{pmatrix}$. Then she took 2 times row 1 away from row 2, and at the end half of row 2 away from row 1. That was the identity again, after three tools, but not the same three. So a machine can have more than one set of pieces.
 
-"One stretches and one is a mirror. None of them turns." She folded her arms. "You can't make a turn out of things that don't turn. That's like making milk out of forks."
+## Which machines can be built like this?
 
-It was a good reason. The professor wrote it down, which made her a little uneasy.
+Precisely those that have a way back, and both halves of this sentence have a reason.
 
-Oliver had not listened. He was supposed to be writing to Delia, so he had untied the pack of cards.
+If a machine is a product of tools, each tool can be undone, and so can the product, the last one first.
 
-On the long side of the pack, across the edges of all fifty-two cards, somebody had drawn a small house in ink. "To see whether a card is in the wrong place," said the professor. "My aunt played patience, and she did not trust anybody." Oliver laid his hand on top and pushed. The highest card went farthest. The lowest one stayed where it was. The house leaned to the left, without a sound, and each card had only moved a little along the one below.
+Now take a square machine that has a way back, and start to take it apart. What could stop us? In Chapter 2 we worked on the rows until each row either began with a 1 or had only zeros, and the 1s went down like a staircase, each one further to the right than the 1 above it. If a square table has no row of zeros at the end, there is a 1 for each row and for each column, and the 1s must stand on the main diagonal. Below them are only zeros. The numbers above them can be cleared with the third tool, as Edmund cleared the 1 beside the corner. Then we have reached $I$.
 
-"This is your slide," he said.
+The only other end is a row of zeros. A machine with such a row gives out 0 in that place, whatever goes in. So there are arrows that it can never give out, for example each arrow with a 1 in that place. But a machine with a way back can give out every arrow $\mathbf b$: put in $A^{-1}\mathbf b$, and $A$ makes $\mathbf b$ of it, because $AA^{-1}=I$. So a machine with a row of zeros has no way back. Our tools cannot be the reason, because each of them can be undone. The fault was in the machine from the beginning. This is just what happens to the press in good clothes from the last tale:
 
-"I know that it's my slide."
+$$\begin{pmatrix}1&0\\-2&1\end{pmatrix}\begin{pmatrix}1&2\\2&4\end{pmatrix}=\begin{pmatrix}1&2\\0&0\end{pmatrix}$$
 
-He pushed it back, and he pushed it again. Then he stood the pack on its end, like books on a shelf, and pushed once more. Now the cards slid up and down, and each one went a bit higher than its neighbour.
+Edmund looked at the lower row, shut the box, and said that there would be no charge.
 
-He stopped.
+![Figure 6. On the left a machine that comes apart to the identity. On the right a press, which ends with a row of zeros.](figs/06-en.svg)
 
-"Alice," he said. "You've only pushed it when it was lying down."
+For larger machines the box is the same. A tool with three rows is the $3\times3$ identity with one small change. There are more steps, but the tools are of the same three kinds.
 
-![Figure 3. A pack that lies slides to the side. A pack that stands slides up and down.](figs/3-cards.svg)
+![Figure 7. The three tools for machines with three rows. Only the coloured numbers differ from the identity.](figs/07-en.svg)
 
-## Lean, lean, lean
+This is worth having for a second reason. If you want to know something about *all* machines with a way back, it is often enough to look at three tools. Take the area of a figure on the paper. The first tool turns the sheet over and leaves each area as it is. The second one multiplies each area by $c$ (without its sign). The third one is a shear, and a shear changes no area, just as a pile of cards has as much paper when you push it to one side. So $A$, which is made of two shears and one doubling, makes each area twice as large. And in fact $ad-bc=2\cdot2-1\cdot2=2$.
 
-He took squared paper and drew two arrows. The red one was the bridge, standing up, $(0,4)$. The blue one lay on the ground, $(4,0)$. "The turner takes the red one to $(-4,0)$ and the blue one to $(0,4)$," he said. "Those two are enough. You said so on Monday."
+## The road so far
 
-He laid the slide on its side and set the screw to −1. Each point went to the left, as many squares as it was high. The top of the bridge was four high, so it went four to the left. The blue arrow had no height, so it stayed.
+![Figure 8. From three tools to every machine with a way back.](figs/08-en.svg)
 
-"It's leaning," said Alice. "It's still four high."
+So Oliver's question has its answer. Three tools are enough for each machine that can be undone, and nothing is left over, provided that you go back by the way you came.
 
-"Now the other way up." He turned the tool over and set the screw to 1. Now each point went up, as many squares as it was to the right. The point of the blue arrow was four to the right, and it went up to $(4,4)$. The top of the bridge was four to the *left*. So it did not go up, it went down, by four.
+::: {.verse}
+**No Screw Left Over**
 
-It lay on the ground, at $(-4,0)$. It was four long, and it had come down without a turn.
-
-Alice unfolded her arms.
-
-"But the blue one is wrong," she said. "It should stand up at $(0,4)$. It's at $(4,4)$. You've got a bridge and it's crooked."
-
-"I've got one more go," said Oliver. "Nobody's counting."
-
-One more slide, then. It must bring $(4,4)$ to $(0,4)$, and it must leave the bridge at $(-4,0)$ in peace. Should the tool lie or stand, and which number goes on the screw? Try it before you read on.
-
-"The bridge is on the ground," said Alice slowly. "And what's on the ground doesn't move when you slide to the side. The lowest card stays. You can push as much as you like, and the bridge won't notice!"
-
-Oliver was already turning the screw. The tool lay on its side, and the number was −1, the same as in the beginning. The blue arrow went back by four and stood up straight.
-
-They tried it with a house, to be sure. The house leaned to the left. It leaned upwards and looked terrible. It leaned to the left once more, and there it was, on its back, with every corner square and the door on the proper side.
-
-$$\begin{pmatrix}1&-1\\0&1\end{pmatrix}\begin{pmatrix}1&0\\1&1\end{pmatrix}\begin{pmatrix}1&-1\\0&1\end{pmatrix}=\begin{pmatrix}0&-1\\1&0\end{pmatrix}$$
-
-![Figure 4. Lean, lean, lean. The red arrow comes down with the second slide, and the third one puts the blue arrow straight.](figs/4-lean.svg)
-
-"It has turned," said Alice. "And nothing in it has turned." She looked at the plate of the big machine and then at the tool, which lay in Oliver's palm. "*Milk*," she said.
-
-The professor crossed something out in his notebook, very neatly. "I had written it down," he said, "because I thought the same for eleven years."
-
-::: {.play #slides}
-![](figs/play-still.svg)
-
-**Lean, lean, lean.** You have three slides: one to the side, one up and down, and one more to the side. Set the three screws until the golden house lies exactly on the dashed one. There are five jobs. Not all of them can be done with slides, and if you think so, there is a button to say it. On paper you can play it with two arrows, as Oliver did.
+| My uncle took his clock apart
+| And cleaned each wheel, and knew by heart
+| The place of every single one,
+| And had three left when he was done.
+| It ticks, and says that noon is two.
+| But Edmund, when his work was through,
+| Had gone the same way back in line,
+| The last tool first, and all was fine.
+| He looked for screws upon the floor
+| And found a button. Nothing more.
 :::
 
-## Inside the lid
-
-Alice tied the string round the cards, and that was how she saw the writing inside the lid. It was small and in pencil, and it was the hand from the first page of the book.
-
-*With these three I have made every machine on the wall, except number six.*
-
-"Number six is the press," said Oliver. He did not have to look.
-
-"Then that's a list of good machines," said Alice. She thought about it. "Each of the small ones can be undone. Swap, and swap back. Twice, and half. Slide, and slide back. So whatever you make out of them, you can undo it too, the last one first. Like boots. You could never get the press by accident."
-
-"And if a machine can be undone, can you always make it out of these?" the professor asked. "My aunt said so. But an aunt can be wrong."
-
-They took the plate from Oliver's sum of last week, 1 2 over 3 7, and tried to clean it. They used the slides on it until only 1 0 over 0 1 was left, the machine that does nothing.
-
-$$\begin{pmatrix}1&0\\-3&1\end{pmatrix}\begin{pmatrix}1&2\\3&7\end{pmatrix}=\begin{pmatrix}1&2\\0&1\end{pmatrix}\qquad\begin{pmatrix}1&-2\\0&1\end{pmatrix}\begin{pmatrix}1&2\\0&1\end{pmatrix}=\begin{pmatrix}1&0\\0&1\end{pmatrix}$$
-
-Two slides, and it was clean. So they went back the same way, from the end to the beginning, and the two slides had made the machine.
-
-"Twenty-six letters," said Oliver, "and they fill a library. And here you only need three."
-
-"Two and a half," said Alice. "The swap was in a corner and nobody asked it." This was not quite fair, as you will see in the play.
+The button was his own. While he sewed it on, Alice laid two of the pieces side by side, the shear to the right and the shear upwards. They had the same numbers, and only the rows of one were the columns of the other. What does it mean when rows and columns change places? In Edmund's shop two clerks were quarrelling about this at that moment.
 
 ## The mathematical secret
 
-The three tools are the **elementary matrices**. You get each of them if you do one row operation on the matrix that does nothing: swap two rows, multiply a row by a number that is not zero, or add a multiple of one row to another row.
+> An **elementary matrix** $E$ is what one row step makes of the identity matrix $I$. The three kinds of row step are: two rows change places, one row is multiplied by a number $c\ne0$, a multiple of one row is added to another row.
+>
+> **Left and right:** $EA$ is the matrix $A$ after this row step. $AE$ is the matrix $A$ after the matching column step.
+>
+> **The way back:** each elementary matrix has an inverse, and it is an elementary matrix of the same kind.
+>
+> **Taking apart:** if $E_k\cdots E_2E_1A=I$, then $A^{-1}=E_k\cdots E_2E_1$ and $A=E_1^{-1}E_2^{-1}\cdots E_k^{-1}$.
+>
+> **Which matrices:** a square matrix is invertible exactly if it is a product of elementary matrices. If row steps lead to a row of zeros, it is singular.
 
-And they do the same to every other matrix. If you multiply $A$ by an elementary matrix *from the left*, its row operation happens to $A$. So all the cleaning of Chapter 2 is a product. The first operation stands next to $A$:
+Here $E_1$ is the first tool that was used, $E_2$ the second one, and $E_k$ the last one. The three dots stand for the tools between them. A singular matrix is one without an inverse, and $\ne$ means "is not equal to".
 
-$$E_k\cdots E_2E_1A=U$$
+## Alice's notebook
 
-Each tool can be undone by a tool of the same kind. A square matrix has an inverse exactly when it can be cleaned until $U=I$. Then you can walk back, and $A$ itself is a product of elementary matrices:
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Elementary matrix | One of three tools in a cigar box | Write a row step as a matrix |
+| Use the tool on $I$ | The machine that does nothing shows the tool | Find the numbers of a tool |
+| Left and right | Rows on the left, columns on the right | Put the tool on the correct side |
+| $E_3E_2E_1A=I$ | The first tool stands next to the machine | Find the inverse on the way |
+| $A$ as a product | A stretch and two shears | Build a machine from small pieces |
+| Row of zeros | Edmund shuts his box | See that a matrix is singular |
 
-$$A=E_1^{-1}E_2^{-1}\cdots E_k^{-1}$$
+## Think about it
 
-For Oliver's plate this says:
+1. Take the machine $\begin{pmatrix}0&2\\1&3\end{pmatrix}$ apart. Which tool do you take first?
+2. What do you get if you use $\begin{pmatrix}1&0\\3&1\end{pmatrix}$ and then $\begin{pmatrix}1&0\\2&1\end{pmatrix}$? Guess first and then multiply.
+3. Oliver says: "Two rows can change places without the first tool. The other two tools are enough." Try it with the rows $u$ and $v$: add row 2 to row 1, then take row 1 away from row 2, then add row 2 to row 1. What is still missing?
 
-$$\begin{pmatrix}1&2\\3&7\end{pmatrix}=\begin{pmatrix}1&0\\3&1\end{pmatrix}\begin{pmatrix}1&2\\0&1\end{pmatrix}$$
-
-In the plane this is a picture. Every machine that can be undone is a row of mirrors, stretches and slides. The press can never be cleaned, because it has a whole row of noughts, and there is nothing in it to work with.
-
-## Try it at home: an F that lies down
-
-You need squared paper and a pencil. Colour an F out of whole squares, five high. Give each row a number, and begin with 0 for the lowest row. Now draw the F again, but move each row to the left by its number.
-
-Then number the columns of the new picture. The column in which the foot of the F stands has the number 0, those to the left are −1, −2 and so on. Draw it again, and move each column up by its number, so −2 means two squares down. In the end do the rows once more, with the same numbers as in the beginning, but let the lowest row of the first picture still be row 0.
-
-The two pictures in the middle look like something that has been sat on. The last one is a perfect F that lies on its back, and not one square is missing.
-
-![Figure 5. The F after each of the three slides. The dot marks the square that never moves.](figs/5-squares.svg)
-
-## Puzzles
-
-1. Send the arrow $(5,1)$ through each of the three tools, with the screw at 3. Which setting undoes each of them?
-2. Oliver sets the three screws to 1, −1 and 1. Where do $(1,0)$ and $(0,1)$ go, and which machine has he built?
-3. Clean the plate $\begin{pmatrix}2&6\\1&4\end{pmatrix}$ with the tools until only 1 0 over 0 1 is left. Then try it with $\begin{pmatrix}2&6\\1&3\end{pmatrix}$. What goes wrong?
-
-::: answers
-**1.** The swap gives $(1,5)$, and it undoes itself. The stretch gives $(10,1)$, and half of the first number undoes it. The slide gives $(5,16)$, and the same slide with the screw at −3 undoes it. **2.** $(1,0)$ goes to $(0,-1)$ and $(0,1)$ goes to $(1,0)$. It is the quarter turn to the right, which undoes the turner. **3.** Halve the upper row: 1 3 over 1 4. Take the upper row away from the lower one: 1 3 over 0 1. Take the lower row three times away from the upper one, and it is clean. The second plate becomes 1 3 over 0 0. The lower row is all noughts, and no tool brings a one back into it. It is a kind of press.
+::: {.answers}
+**Answers.** 1. The corner is 0, so the quickest way is to let the rows change places first. That gives $\begin{pmatrix}1&3\\0&2\end{pmatrix}$. Then take half of row 2, and then subtract 3 times row 2 from row 1. 2. Both add multiples of row 1 to row 2, first 3 and then 2. Together that is 5: $\begin{pmatrix}1&0\\5&1\end{pmatrix}$. 3. The rows go from $u$, $v$ to $u+v$, $v$, then to $u+v$, $-u$, and then to $v$, $-u$. They have changed places, but one of them has the wrong sign. Multiply row 2 by $-1$ with the second tool, and it is done. Oliver is right, but the first tool is quicker.
 :::
 
-## Where the story is not quite true
+## History notes
 
-A real pack of cards is not thick enough for this. If you want to slide the picture on its edge a second time, up and down, you need other cards that stand, and the picture has to get from one pack to the other. This is why Oliver takes paper. The bridge has the same problem. It is made of brass and does not like to be crooked, not even for a moment. In a drawing nobody minds what a house looks like on the way.
+**A turn made of three shears.** How does a computer turn a picture? One way uses only the third tool. A shear is easy for a picture made of small dots, because each row of dots is only pushed to the side. Three shears, sideways, up and down, and sideways again, can turn a picture. Alan Paeth wrote about this in the book *Graphics Gems* of 1990. If the dots were infinitely small, the turn would be perfect. Real dots have a size, so the edges become a little jagged.
 
-## On the landing
-
-Three small tools fit on two knees, and there was room for a sandwich. Alice wrote the two plates on a card for Delia, 0 −1 over 1 0 and 2 0 over 0 1, first the one, then the other. She asked her to try them on the model.
-
-"You could write something below," she said to Oliver.
-
-He took the pencil, and he wrote *Kind regards*. Then he gave the card to Thomas very quickly.
-
-At six Thomas was back. The answer was in an envelope, and there was a round spot on it, and it smelled of onions.
-
-::: verse
-| One push to the left, and one push to the sky,
-| one push to the left, and you see the bridge lie.
-| Not one of the three ever turned it around,
-| and yet there it is, with its back on the ground.
-:::
-
-"That's soup," said Alice.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**At work today · A turn made of slides**
-
-Computers do Oliver's trick with pictures. A picture is a table of small dots, and a slide only has to move whole rows of dots to the side or whole columns up and down. A guide for a program library puts it like this: three slides, by turns to the side and up and down, "can be used to rotate an image perfectly by any angle". That is true if the dots are infinitely small. Real dots have a size, so sharp edges get little steps. The program can also turn the picture in its own place, without a second sheet. For the dots that become free at the border you can choose white or black.
-
-*Source: "Rotation by Sampling and Shear", notes on an image library, idc-online.com, opened 29 December 2026.*
-:::
-
-::: card
-**Who was it? · Heron, who lifted things**
-
-Heron taught in Alexandria, most likely in the first century. Some of his books look like the notes for his lessons. In the second book of his *Mechanica* he explains how to lift heavy things with a few simple tools: a lever, a pulley, a wedge or a screw. In the third book come sledges, cranes and wine presses. He also described a ball that spins because steam comes out of its bent tubes. We do not know when he was born. People have argued about it for a long time, and two of the proposed dates were later shown to rest on wrong arguments.
-
-*Source: J. J. O'Connor and E. F. Robertson, "Heron of Alexandria", MacTutor History of Mathematics, University of St Andrews.*
-:::
-
-::: links
-**Next tale:** 3.5, *The Mirror of Numbers*. Delia has tried the plates on her model, and it was standing next to her supper.
-
-**Look back:** 3.3, *The Machine That Ran Backwards*. The last thing must be undone first, and the press cannot be undone. Now you can see it from the other side.
-
-**A postcard from the station S16** (Euclidean Geometry): *"Dear Alice, in the night somebody pushed the far fence of our long field ten paces to the side. We have mown it, and it is the same hay as before. Edmund & Sons, Garden Branch."*
-
-**A postcard from the station A3** (Groups): *"Dear Oliver, here every step can be undone, and two steps make a step. We have danced since noon with three steps only, and nobody has done the same dance twice. Edmund & Sons, Ballroom Branch."*
-
-**In the Math3 Handbook:** A1, section 3.4, definition `def:elementary-matrix`, the propositions about row operations as products, and the theorem `thm:invertible-elementary`.
-:::
+*Source: "Rotation by Sampling and Shear", course notes on image processing, which refer to A. W. Paeth, "A Fast Algorithm for General Raster Rotation", Graphics Gems, 1990.*

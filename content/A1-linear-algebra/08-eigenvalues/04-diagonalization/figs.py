@@ -1,84 +1,152 @@
-"""The pictures of A1 8.4: the great winch, one winch on two maps, the long way and the short way."""
-from kit import *
+"""Pictures of A1 8.4: a counter with two clerks, an arrow in two parts, three desks and two rooms."""
+from kit import person
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
+from sums import WARM, passes, rooms
 
-UP, DOWN = 1.01, .99
+TEXT = {
+    'en': dict(sep=',', cut='cut', tie='tie', three='times 3', one='times 1', goes='goes in', out='comes out', first='first part', second='second part',
+               ties='ties up', stretch='stretches', cuts='cuts', off='tie and cut: nothing', stay='remains',
+               hours='hours', degrees='degrees', front='front office', back='back office', mean='average',
+               road=[('Eigenvalues', 'from the equation'), ('Eigenvectors', 'n independent ones?'), ('P and D', 'same order'),
+                     ('A = PDP⁻¹', 'cut, stretch, tie'), ('Powers', 'only D is raised')],
+               titles=['A counter with a girl who cuts parcels, two clerks and a woman who ties them up', 'The arrow (3, 1) in two parts before and after the machine',
+                       'Three desks that are read from the right', 'Three rounds in a row, in which the inner knots fall away',
+                       'Two temperatures that approach their average', 'The road from the eigenvalues to the powers']),
+    'vi': dict(sep=';', cut='cắt', tie='buộc', three='nhân 3', one='nhân 1', goes='đi vào', out='đi ra', first='phần thứ nhất', second='phần thứ hai',
+               ties='buộc lại', stretch='kéo giãn', cuts='cắt ra', off='buộc rồi cắt: bỏ', stay='giữ lại',
+               hours='giờ', degrees='độ', front='phòng ngoài', back='phòng trong', mean='trung bình',
+               road=[('Trị riêng', 'từ phương trình'), ('Vector riêng', 'n vector độc lập?'), ('P và D', 'cùng thứ tự'),
+                     ('A = PDP⁻¹', 'cắt, kéo, buộc'), ('Lũy thừa', 'chỉ lũy thừa D')],
+               titles=['Quầy hàng có cô gái cắt gói, hai nhân viên và người buộc gói', 'Mũi tên (3; 1) tách làm hai phần, trước và sau khi qua máy',
+                       'Ba chiếc bàn đọc từ phải sang trái', 'Ba vòng liền nhau, các nút ở giữa được bỏ đi',
+                       'Hai nhiệt độ tiến dần về trung bình', 'Con đường từ trị riêng đến lũy thừa']),
+}
 
 
-def end(a, b, n=100):
-    s, c = (a+b)/2*UP**n, (a-b)/2*DOWN**n
-    return s+c, s-c
+def counter(t, num):
+    s = Sheet(700, 470)
+    (a, b), (c, d) = passes(0)[0], passes(1)[0]
+    pair = lambda p: f'({num(p[0])}{t["sep"]} {num(p[1])})'  # noqa: E731
+    s.add(person(('nell', dict(h=118, coat='#8f4a5a', hair='#5a3a22')), 100, 285, 1, 1, 10))
+    s.add(person(('dealer', dict(coat='#6a6f7a', hair='#444', h=140)), 350, 182, 1, 1, 20))
+    s.add(person(('bernard', dict(coat='#5b7a5f', h=128)), 350, 396, 1, 1))
+    s.add(person(('clara', dict(coat='#4d6480', hair='#7a5a3a')), 600, 285, 1, -1, 10))
+    # the knife of the girl and the two halves of a parcel, the knot of the woman
+    s.poly([(153, 192), (184, 186), (186, 191), (156, 199)], '#dfe3e6', INK, 1.2)
+    for x in (134, 160):
+        s.rect(x, 228, 22, 24, '#d9b98a', INK, 1.4, r=2)
+    s.rect(518, 226, 50, 26, '#d9b98a', INK, 1.4, r=2)
+    s.line(543, 226, 543, 252, ORANGE, 2.5)
+    s.line(518, 239, 568, 239, ORANGE, 2.5)
+    # the newspaper of the second clerk
+    s.rect(356, 302, 42, 34, '#fbfaf5', INK, 1.2, r=2)
+    s.line(377, 302, 377, 336, GREY, 1)
+    for k in range(4):
+        for x in (360, 381):
+            s.line(x, 309 + 7 * k, x + 12, 309 + 7 * k, GREY, 1)
+    for x, y, words in ((100, 252, t['cut']), (350, 152, t['three']), (350, 366, t['one']), (600, 252, t['tie'])):
+        s.rect(x - 78, y + 8, 156, 56, '#c9a36b', INK, r=4)
+        s.rect(x - 86, y, 172, 12, '#a97f47', INK, r=3)
+        s.rect(x - 48, y + 20, 96, 34, SAND, INK, r=5)
+        s.text(x, y + 43, words, bold=True)
+    s.text(100, 340, pair(passes(0)[1]), bold=True)
+    s.text(600, 340, pair(passes(1)[1]), bold=True)
+    for x1, y1, x2, y2, value, colour, dy in ((196, 236, 256, 200, a, ORANGE, -14), (196, 330, 256, 366, b, BLUE, 26),
+                                             (444, 200, 504, 236, c, ORANGE, -14), (444, 366, 504, 330, d, BLUE, 26)):
+        s.arrow(x1, y1, x2, y2, colour, 3)
+        s.text((x1 + x2) / 2, (y1 + y2) / 2 + dy, num(value), bold=True, size=18)
+    return s
 
 
-def path(P, a, b, c, w=3):
-    p = ' '.join('{:.1f},{:.1f}'.format(*P(*end(a, b, n))) for n in range(101))
-    return f'<polyline points="{p}" fill="none" stroke="{c}" stroke-width="{w}" stroke-linecap="round"/>'
+def parts(t, num):
+    s, u = Sheet(700, 430), 42
+    for x0, k in ((35, 0), (320, 1)):
+        (a, b), whole = passes(k)
+
+        def at(x, y, x0=x0):
+            return x0 + x * u, 330 - y * u
+        top = 3 if k == 0 else 7
+        s.line(*at(0, 0), *at(top + .5 if k == 0 else 8, 0), GREY, 1.2)
+        s.line(*at(0, 0), *at(0, top - .2 if k == 0 else 6.8), GREY, 1.2)
+        s.line(*at(0, 0), *at(top + .3 if k else 3, top + .3 if k else 3), GREY, 1, '4 4')
+        s.arrow(*at(0, 0), *at(a, a), ORANGE, 3.5)
+        for j in range(1, a):
+            s.dot(*at(j, j), ORANGE, 4)
+        s.arrow(*at(a, a), *at(a + b, a - b), BLUE, 3.5)
+        s.arrow(*at(0, 0), *at(*whole), INK, 3)
+        s.text(at(*whole)[0] + 10, at(*whole)[1] + 26, f'({num(whole[0])}{t["sep"]} {num(whole[1])})', bold=True, at='start' if k == 0 else 'middle')
+        s.text(x0 + (70 if k == 0 else 150), 375, t['goes'] if k == 0 else t['out'], bold=True)
+    s.line(60, 410, 95, 410, ORANGE, 3.5)
+    s.text(104, 415, t['first'], at='start')
+    s.line(270, 410, 305, 410, BLUE, 3.5)
+    s.text(314, 415, t['second'], at='start')
+    s.text(at(3, 3)[0] - 14, at(3, 3)[1] - 14, 'λ = 3', at='end')
+    s.text(at(6.5, 5.5)[0] + 16, at(6.5, 5.5)[1] - 4, 'λ = 1', at='start')
+    return s
 
 
-def dot(p, c, r=6):
-    return f'<circle cx="{p[0]:.1f}" cy="{p[1]:.1f}" r="{r}" fill="{c}" stroke="#fff" stroke-width="1.5"/>'
+def desks(t, num):
+    s = Sheet(700, 250)
+    rows = {'P': [['1', '1'], ['1', '−1']], 'D': [['3', '0'], ['0', '1']], 'P⁻¹': [['½', '½'], ['½', '−½']]}
+    for x, (name, words) in zip((130, 312, 494), ((n, w) for n, w in zip(rows, (t['ties'], t['stretch'], t['cuts']), strict=True)), strict=True):
+        s.matrix(x, 80, rows[name], w=40, h=36)
+        s.text(x + 42, 60, name, bold=True, size=18)
+        s.text(x + 42, 188, words)
+    (a, b), first = passes(0)
+    (c, d), last = passes(1)
+    for x, p in ((648, first), (457, (a, b)), (275, (c, d)), (62, last)):
+        s.text(x, 222, f'({num(p[0])}{t["sep"]} {num(p[1])})', bold=True)
+    for x1, x2 in ((612, 494), (420, 312), (238, 100)):
+        s.arrow(x1, 217, x2, 217, ORANGE, 2.5)
+    return s
 
-# ---- 1. the winch at night: tower and stone, two drums, two ropes, the barge in the mud
-b = ['<rect width="760" height="430" fill="#2b3a55"/>', f'<circle cx="596" cy="62" r="26" fill="{PAPER}"/><circle cx="606" cy="56" r="24" fill="#2b3a55"/>']
-b += [f'<circle cx="{x}" cy="{y}" r="1.6" fill="{PAPER}"/>' for x, y in ((60, 40), (210, 30), (330, 60), (420, 34), (500, 90), (690, 40), (720, 120), (545, 140), (30, 110))]
-b += ['<rect y="258" width="760" height="172" fill="#1d5066"/>', '<path d="M0 430 L0 400 C120 388 230 404 330 396 C420 384 470 402 560 392 C640 384 700 400 760 392 L760 430 Z" fill="#6b5236"/>']
-b += [f'<path d="M{x} 266 q9 -6 18 0 t18 0" fill="none" stroke="#7fb0c2" stroke-width="2"/>' for x in (54, 156, 254, 364, 486, 590, 690)]
-b += ['<rect x="0" y="232" width="350" height="16" fill="#8d6b43"/>'] + [f'<rect x="{x}" y="248" width="14" height="182" fill="#6d5233"/>' for x in (20, 120, 220, 326)]
-# tower and stone
-b += [f'<path d="M36 232 L46 52 L134 52 L144 232 Z" fill="#cdbb95" stroke="{INK}" stroke-width="2"/><path d="M34 54 L90 14 L146 54 Z" fill="{RED}" stroke="{INK}" stroke-width="2"/>', '<rect x="64" y="66" width="52" height="160" fill="#3a332b"/>']
-b += [line(90, 66, 90, 86, '#d8d2c2', 4), f'<path d="M70 92 L82 84 L102 86 L111 98 L108 122 L92 130 L74 124 Z" fill="#a9a59b" stroke="{INK}" stroke-width="2"/>']
-# winch: frame, two drums, small wheels
-b += [line(172, 232, 184, 160, WOOD, 9), line(318, 232, 306, 160, WOOD, 9), line(116, 178, 316, 178, '#8a8a90', 6)]
-for x, c, n in ((190, BLUE, 6), (258, RED, 3)):
-    b += [f'<rect x="{x}" y="156" width="44" height="44" rx="5" fill="{WOOD}" stroke="{INK}" stroke-width="2"/>'] + [line(x+5+6*i, 157, x+5+6*i, 199, c, 4.5) for i in range(n)]
-b += [f'<circle cx="246" cy="{y}" r="10" fill="{GOLD}" stroke="{INK}" stroke-width="2"/><circle cx="246" cy="{y}" r="3" fill="{INK}"/>' for y in (168, 188)]
-# beam with two wheels, ropes and hooks down to the barge
-b += [line(318, 226, 330, 112, WOOD, 11), line(330, 112, 700, 112, WOOD, 11), line(330, 170, 420, 112, WOOD, 7)]
-b += ['<path d="M212 157 L470 124 L470 336" fill="none" stroke="#6f93ff" stroke-width="3.5"/>', '<path d="M278 157 L664 124 L664 376" fill="none" stroke="#ef7a4d" stroke-width="3.5"/>']
-b += [f'<circle cx="{x}" cy="124" r="10" fill="{GOLD}" stroke="{INK}" stroke-width="2"/>' for x in (470, 664)]
-b += ['<g transform="translate(566 366) rotate(11.5)"><path d="M-122 -14 L122 -14 L102 22 L-108 22 Z" fill="#5a3b25" stroke="#1c1712" stroke-width="2.5"/>'] + [f'<rect x="{-86+22*i}" y="{-26-8*(i % 2)}" width="20" height="{12+8*(i % 2)}" fill="{RED}" stroke="#7a2a0b"/>' for i in range(8)] + ['</g>']
-b += ['<rect x="330" y="258" width="430" height="138" fill="#1d5066" opacity=".28"/>']
-b += ['<circle cx="300" cy="190" r="62" fill="#ffe59a" opacity=".3"/>', f'<g transform="translate(0 -12)">{person("alice", 24, 244, .78, 1, 30)}</g>', person('oliver', 158, 232, .78, 1, -40), person('sorrel', 338, 232, .8, -1, 35), f'<rect x="298" y="150" width="13" height="18" rx="3" fill="#ffe59a" stroke="{INK}" stroke-width="2"/>', cat(276, 233, .56, look=-1)]
-save('1-winch.svg', 760, 430, b, 'A pier at night: a tower with a large stone in its shaft, a winch with two drums, and two ropes over a beam down to a barge that lies crooked in the mud')
 
-# ---- 2. one winch, two maps
-u = 4.3; b = []
-for ox, new in ((46, False), (386, True)):
-    P = lambda x, y, ox=ox: (ox+u*x, 306-u*y)
-    b += [f'<rect x="{ox}" y="{306-u*66:.1f}" width="{u*66:.1f}" height="{u*66:.1f}" fill="#fff" stroke="{SOFT}"/>']
-    c = '#f1ecdf' if new else '#ddd5c0'
-    b += [line(*P(10*i, 0), *P(10*i, 66), c, 1.2) for i in range(1, 7)] + [line(*P(0, 10*i), *P(66, 10*i), c, 1.2) for i in range(1, 7)]
-    if new:
-        for k in range(10, 70, 10):      # straight part k: a street that crosses the diagonal
-            t = min(k, 66-k)
-            b += [line(*P(k-t, k+t), *P(k+t, k-t), '#e9b7a2', 1.5)]
-        for k in range(-60, 70, 10):     # crooked part k: a street along the diagonal
-            if k: b += [line(*P(max(2*k, 0), max(-2*k, 0)), *P(min(66, 66+2*k), min(66, 66-2*k)), '#aebfef', 1.5)] if abs(2*k) < 66 else []
-        b += [line(*P(0, 0), *P(66, 66), BLUE, 2.5)]
-        m = end(30, 10); s = (30+10)/2*UP**100
-        b += [arrow(*P(0, 0), *P(20, 20), BLUE, 5, 13), arrow(*P(20, 20), *P(30, 10), RED, 5, 13), arrow(*P(20.8, 20.8), *P(s, s), BLUE, 3, 12), arrow(*P(s, s), *P(*m), RED, 4, 9)]
-        b += [text(P(9, 15)[0], P(9, 15)[1], '20', 18, BLUE), text(P(28.5, 17)[0], P(28.5, 17)[1], '10', 18, RED), text(P(44, 50)[0], P(44, 50)[1], '54.1', 18, BLUE), text(P(60, 45)[0], P(60, 45)[1], '3.66', 16, RED)]
-    else:
-        b += [path(P, 30, 10, INK, 3)] + [dot(P(*end(30, 10, n)), GOLD, 4.5) for n in range(10, 100, 10)]
-        b += [text(P(30, 4)[0], P(30, 4)[1], '30 · 10', 16), text(P(56, 60)[0]-12, P(56, 60)[1]+8, '57.8 · 50.4', 16)]
-    b += [dot(P(30, 10), INK), dot(P(*end(30, 10)), GREEN, 7), f'<circle cx="{P(0, 0)[0]}" cy="{P(0, 0)[1]}" r="4" fill="{INK}"/>']
-    b += [text(P(33, 0)[0], 328, '→', 20, BLUE if not new else SOFT), text(ox-14, P(0, 33)[1], '↑', 20, RED if not new else SOFT)]
-save('2-maps.svg', 690, 338, b, 'Left: the ropes start at 30 and 10 and bend to 57.8 and 50.4 on a net of squares. Right: the same two points on streets that lie at an angle, 20 straight and 10 crooked become 54.1 straight and 3.66 crooked')
+def rounds(t, num):
+    s = Sheet(700, 190)
+    names = ['P', 'D', 'P⁻¹', 'P', 'D', 'P⁻¹', 'P', 'D', 'P⁻¹']
+    for i, name in enumerate(names):
+        x, gone = 14 + 76 * i, i in (2, 3, 5, 6)
+        s.rect(x, 50, 64, 54, '#ffffff' if gone else SAND, GREY if gone else INK, r=6)
+        s.text(x + 32, 84, name, GREY if gone else INK, bold=not gone, size=18)
+        if gone:
+            s.line(x + 8, 98, x + 56, 56, ORANGE, 3)
+    for x in (14 + 76 * 2, 14 + 76 * 5):
+        s.line(x, 118, x + 140, 118, ORANGE, 2)
+        s.text(x + 70, 140, t['off'])
+    s.text(350, 178, 'P D D D P⁻¹ = P D³ P⁻¹', bold=True, size=18)
+    return s
 
-# ---- 3. the long way and the short way
-b = [f'<path d="M104 78 L536 78" stroke="{SOFT}" stroke-width="3"/>'] + [f'<circle cx="{108+4.28*i:.1f}" cy="{78+(3 if i % 2 else -3)}" r="2.6" fill="{GOLD}"/>' for i in range(100)] + [text(320, 58, '100', 22, GOLD)]
-def card(x, y, t1, t2, c1, c2):
-    return f'<rect x="{x-52}" y="{y-36}" width="104" height="72" rx="10" fill="#fff" stroke="{INK}" stroke-width="2"/>' + text(x, y-6, t1, 22, c1) + text(x, y+23, t2, 22, c2)
-b += [card(56, 78, '30', '10', INK, INK), card(588, 78, '57.8', '50.4', INK, INK), card(140, 236, '20', '10', BLUE, RED), card(504, 236, '54.1', '3.66', BLUE, RED)]
-b += [arrow(66, 122, 108, 192, INK, 3, 13), arrow(200, 236, 444, 236, INK, 3, 13), arrow(536, 192, 578, 122, INK, 3, 13)]
-b += [text(322, 218, '× 2.7048', 19, BLUE), text(322, 266, '× 0.366', 19, RED)]
-b += [text(60, 172, 'P⁻¹', 22), text(322, 296, 'D¹⁰⁰', 22), text(588, 172, 'P', 22)]
-save('3-steps.svg', 644, 310, b, 'Above: a hundred small steps from 30 and 10 to 57.8 and 50.4. Below: change the map to 20 and 10, multiply once each to 54.1 and 3.66, change the map back')
 
-# ---- the still picture of the play: the start, the hundred turns and the goal
-u = 3.5; P = lambda x, y: (40+u*x, 246-u*y)
-b = [f'<rect x="40" y="{246-u*66:.1f}" width="{u*66:.1f}" height="{u*66:.1f}" fill="#fff" stroke="{SOFT}"/>'] + [line(*P(0, 0), *P(66, 66), '#aebfef', 2)]
-x, y = P(54, 60); b += [f'<rect x="{x}" y="{y}" width="{6*u}" height="{6*u}" fill="#cfe0c8" stroke="{GREEN}" stroke-width="2"/>', path(P, 30, 10, INK, 2.5), dot(P(30, 10), INK), dot(P(*end(30, 10)), RED)]
-for k, (h, v, c) in enumerate(((20, '20', BLUE), (54.1, '54.1', BLUE), (10, '10', RED), (3.66, '3.7', RED))):
-    X = 322+44*k+(16 if k > 1 else 0)
-    b += [f'<rect x="{X}" y="{216-3*h:.1f}" width="32" height="{3*h:.1f}" fill="{c}" opacity="{1 if k % 2 else .45}"/>', text(X+16, 238, v, 16, c)]
-save('play-still.svg', 530, 262, b, 'The ropes start at 30 and 10 feet. After a hundred turns they miss the small green square between 54 and 60 feet. The straight part has grown from 20 to 54.1 and the crooked part has shrunk from 10 to 3.7')
+def temperatures(t, num):
+    s = Sheet(700, 350)
+    q = s.plane(90, 290, 70, xs=(0, 7), ys=(0, 30), step=5, unit_y=8, names=(t['hours'], t['degrees']), numbers=False, grid=False)
+    for k in range(8):
+        s.line(*q(k, 0), *q(k, .7), GREY, 1.5)
+        s.text(q(k, 0)[0], 310, num(k), GREY, size=14)
+    for d in (10, 18, 26):
+        s.text(78, q(0, d)[1] + 5, num(d), GREY, at='end', size=14)
+    s.line(*q(0, 18), *q(7, 18), GREY, 2, '7 5')
+    for i, colour in ((0, ORANGE), (1, BLUE)):
+        half = (WARM[i] - 18)
+        s.curve([q(k / 20, 18 + half * .6 ** (k / 20)) for k in range(141)], colour, 2)
+        for k in range(8):
+            s.dot(*q(k, rooms(k)[i]), colour, 5)
+    s.text(q(1, 24)[0] + 6, q(1, 24)[1], t['front'], at='start', bold=True)
+    s.text(q(1, 11.2)[0] + 6, q(1, 11.2)[1] + 5, t['back'], at='start', bold=True)
+    s.text(q(7, 18)[0] + 8, q(7, 18)[1] + 5, t['mean'], at='start', size=14)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    pictures = counter, parts, desks, rounds, temperatures, road
+    for n, (picture, title) in enumerate(zip(pictures, t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)

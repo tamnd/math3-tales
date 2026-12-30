@@ -1,53 +1,58 @@
-"""The numbers of A1 14.2: rectangles on a lawn, two units, and one number that is negative."""
+"""The numbers of A1 14.2: the covariance of five leaves, of five irises, and of water with growth."""
 import runpy
 from math import isclose, sqrt
 from pathlib import Path
 
-S1 = runpy.run_path(str(Path(__file__).parent.parent / '01-data-matrix' / 'sums.py'))
-IRIS, FIVE, centred = S1['IRIS'], S1['FIVE'], S1['centred']
-SEEDLINGS = [(1, 2), (3, 4), (4, 5), (5, 8), (7, 6)]        # thick and tall, in fingers
+ONE = runpy.run_path(str(Path(__file__).parent.with_name('01-data-matrix') / 'sums.py'))
+IRIS, FIVE, mean, centred = ONE['IRIS'], ONE['FIVE'], ONE['mean'], ONE['centred']
+LEAVES = [(1, 2), (3, 4), (4, 5), (5, 8), (7, 6)]  # width and length in centimetres of a leaf from each pumpkin seedling
+INVENTED = (2, 7)  # a leaf that did not grow in the greenhouse
+WATER = [(1, 2), (2, 5), (3, 6), (4, 5), (5, 2)]  # cups of water in a week, and growth in centimetres
+AGAINST = [(1, 7), (3, 8), (4, 5), (5, 3), (7, 2)]  # an invented cloud that goes down
+NONE = [(1, 6), (3, 2), (4, 7), (5, 5), (7, 5)]  # an invented cloud with covariance 0
 
 
-def covariance(rows):
-    c, n, d = centred(rows), len(rows), len(rows[0])
-    return [[sum(r[j] * r[k] for r in c) / (n - 1) for k in range(d)] for j in range(d)]
+def cov(rows):
+    z, n, d = centred(rows), len(rows), len(rows[0])
+    return [[sum(r[i] * r[j] for r in z) / (n - 1) for j in range(d)] for i in range(d)]
 
 
-def correlation(rows, j, k):
-    s = covariance(rows)
-    return s[j][k] / sqrt(s[j][j] * s[k][k])
+def corr(rows):
+    s = cov(rows)
+    return [[s[i][j] / sqrt(s[i][i] * s[j][j]) for j in range(len(s))] for i in range(len(s))]
 
 
-C = centred(SEEDLINGS)
-assert C == [(-3, -3), (-1, -1), (0, 0), (1, 3), (3, 1)]
-assert [x * y for x, y in C] == [9, 1, 0, 3, 3] and sum(x * y for x, y in C) == 16
-assert [x * x for x, _ in C] == [9, 1, 0, 1, 9] and sum(x * x for x, _ in C) == sum(y * y for _, y in C) == 20
-assert covariance(SEEDLINGS) == [[5, 4], [4, 5]] and isclose(correlation(SEEDLINGS, 0, 1), .8)
-# a finger is ten millimetres: each area is a hundred times as large, the share stays
-mm = [(10 * a, 10 * b) for a, b in SEEDLINGS]
-assert covariance(mm) == [[500, 400], [400, 500]] and isclose(correlation(mm, 0, 1), .8) and 16 / 20 == 1600 / 2000 == .8
-# only the two thickest are in the wrong order
-thick = [s for s, _ in sorted(enumerate(SEEDLINGS), key=lambda p: p[1][0])]
-tall = [s for s, _ in sorted(enumerate(SEEDLINGS), key=lambda p: p[1][1])]
-assert thick == [0, 1, 2, 3, 4] and tall == [0, 1, 2, 4, 3]
-# the five irises of Sunday
-P = [(a, b) for a, b, _, _ in centred(FIVE)]
-assert [round(100 * a * b, 1) for a, b in P] == [-21.8, 13.4, 7.8, -12.2, -2.6]
-assert round(covariance(FIVE)[0][1], 2) == -.04
-# all hundred and fifty
-S = covariance(IRIS)
-assert [[round(x, 2) for x in r] for r in S] == [
-    [.69, -.04, 1.27, .52], [-.04, .19, -.33, -.12], [1.27, -.33, 3.12, 1.3], [.52, -.12, 1.3, .58]]
-assert round(correlation(IRIS, 0, 1), 2) == -.12
-A = [(a, b) for a, b, _, _ in centred(IRIS)]
-assert (sum(a * b > 0 for a, b in A), sum(a * b < 0 for a, b in A)) == (63, 87)
-# w^T S w is never negative: the smallest of all directions of the plane for the seedlings is 1
-assert min(5 * a * a + 8 * a * b + 5 * b * b for a, b in ((1, 0), (0, 1), (1, 1), (1, -1), (-1, 2))) > 0
-# puzzles
-assert covariance([(2, 0), (4, 1), (6, 5)]) == [[4, 5], [5, 7]] and round(correlation([(2, 0), (4, 1), (6, 5)], 0, 1), 2) == .94
-corners = [(1, 1), (1, -1), (-1, 1), (-1, -1)]
-assert covariance(corners)[0][1] == 0
-bowl = [(-2, 4), (-1, 1), (0, 0), (1, 1), (2, 4)]
-assert covariance(bowl)[0][1] == 0
+def along(s, w):
+    """The variance of the mixture with the weights w: w^T S w."""
+    return sum(w[i] * s[i][j] * w[j] for i in range(len(w)) for j in range(len(w)))
+
+
 if __name__ == '__main__':
-    print('ok')
+    z = centred(LEAVES)
+    assert mean(LEAVES) == (4, 5) and z == [(-3, -3), (-1, -1), (0, 0), (1, 3), (3, 1)]
+    assert [a * b for a, b in z] == [9, 1, 0, 3, 3] and cov(LEAVES) == [[5, 4], [4, 5]]
+    # an invented leaf, narrower and longer than the average
+    assert (INVENTED[0] - 4) * (INVENTED[1] - 5) == -4
+    # water and growth: a relation, and the covariance is 0
+    assert centred(WATER) == [(-2, -2), (-1, 1), (0, 2), (1, 1), (2, -2)]
+    assert [a * b for a, b in centred(WATER)] == [4, -1, 0, 1, -4] and cov(WATER)[0][1] == 0
+    assert cov(AGAINST)[0][1] == -5 and cov(NONE)[0][1] == 0
+    # the irises
+    s, r = cov(FIVE), corr(FIVE)
+    assert [[round(x, 2) for x in row] for row in s] == [[.51, -.04, 1.45, .64], [-.04, .05, -.21, -.1], [1.45, -.21, 4.49, 1.99], [.64, -.1, 1.99, .88]]
+    assert [round(a[0] * a[2], 2) for a in centred(FIVE)] == [1.46, 1.92, .57, 1.61, .23] and round(s[0][2], 3) == 1.446
+    assert [[round(x, 2) for x in row] for row in r] == [[1, -.23, .96, .96], [-.23, 1, -.43, -.44], [.96, -.43, 1, 1], [.96, -.44, 1, 1]]
+    assert round(r[2][3], 3) == .999
+    # two mixtures of width and length
+    plus, minus = [a + b for a, b in z], [a - b for a, b in z]
+    assert plus == [-6, -2, 0, 4, 4] and minus == [0, 0, 0, -2, 2]
+    assert sum(x * x for x in plus) / 4 == along([[5, 4], [4, 5]], (1, 1)) == 5 + 5 + 2 * 4 == 18
+    assert sum(x * x for x in minus) / 4 == along([[5, 4], [4, 5]], (1, -1)) == 5 + 5 - 2 * 4 == 2
+    assert along([[1, 3], [3, 1]], (1, -1)) == -4  # so this table is not a covariance matrix
+    # units and correlation
+    milli = [(10 * a, b) for a, b in LEAVES]
+    assert cov(milli) == [[500, 40], [40, 5]] and isclose(corr(milli)[0][1], .8) and isclose(corr(LEAVES)[0][1], .8)
+    # think about it: every leaf has length = 2 times width
+    line = [(1, 2), (2, 4), (3, 6)]
+    assert cov(line)[0][1] == 2 and isclose(corr(line)[0][1], 1) and isclose(corr([(1, 5), (2, 4), (3, 3)])[0][1], -1)
+    print('all numbers of 14.2 agree')

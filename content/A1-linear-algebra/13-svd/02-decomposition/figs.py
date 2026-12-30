@@ -1,184 +1,259 @@
-"""The pictures of A1 13.2: the washing on the racks, two cats, the cross in three machines, the leaning gate, and the small wheel."""
-from math import atan2, cos, degrees, pi, radians, sin, sqrt
+"""The eight pictures of A1 13.2: three machines on wheels, and a cat on a biscuit."""
+from math import cos, hypot, pi, radians, sin, sqrt
 
-from kit import BLUE, GOLD, INK, PAPER, RED, SKIN, SOFT, WOOD, arrow, cat, line, person, save, text
+from kit import cat, person
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import LAZY, OUT, SB, STEPS, UB, A, B, S, U, V, flip, go, mul
 
-STONE, JOINT, WALL, BRASS, CLOAK, CLAY = '#f4f0e4', '#d9d2bf', '#e3dcc9', '#b98d3c', '#8d8c88', '#e9d3b4'
-GATE = ((3, 4), (0, 5))
-
-
-def go(p, m=GATE):
-    return tuple(a*p[0]+b*p[1] for a, b in m)
-
-
-def rect(x, y, w, h, c, extra=''):
-    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" fill="{c}" {extra}/>'
-
-
-def nail(x, y, r=5):
-    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{GOLD}" stroke="{INK}" stroke-width="1.4"/>'
-
-
-def lantern(x, y):
-    return f'<path d="M{x-7} {y+6} q7 -12 14 0" fill="none" stroke="{INK}" stroke-width="2"/><rect x="{x-9}" y="{y+6}" width="18" height="22" rx="3" fill="#ffd95e" stroke="{INK}" stroke-width="2"/><path d="M{x-11} {y+6} h22 M{x-11} {y+28} h22" stroke="{INK}" stroke-width="3"/>'
-
-
-def keeper(x, y, s=1.0, look=1, glow=0):
-    """The keeper of the hall: a grey cloak with a hood, and the lantern in one hand."""
-    g = f'<g transform="translate({x} {y}) scale({s*look} {s})">'
-    g += f'<circle cx="46" cy="-74" r="{glow}" fill="#ffe9a8" opacity=".35"/><circle cx="46" cy="-74" r="{glow*.55:.0f}" fill="#ffe9a8" opacity=".45"/>' if glow else ''
-    g += '<path d="M-7 -8 V-2 h7 M8 -8 V-2 h7" fill="none" stroke="#4a4a55" stroke-width="7" stroke-linecap="round"/>'
-    g += f'<path d="M-13 -100 C-22 -70 -26 -30 -27 -9 H25 C24 -36 20 -72 13 -100 Z" fill="{CLOAK}" stroke="{INK}" stroke-width="1.4"/><path d="M3 -98 C5 -64 6 -34 6 -9" fill="none" stroke="{INK}" stroke-width="1.2" opacity=".5"/>'
-    g += f'<circle cx="1" cy="-118" r="15.5" fill="{SKIN}"/><path d="M9 -130 C2 -124 -4 -112 -8 -104 C-14 -108 -14 -128 -4 -133 Z" fill="#f2efe6"/>'
-    g += f'<path d="M13 -132 C2 -146 -24 -140 -23 -112 C-22 -100 -18 -96 -14 -92 L12 -96 C4 -99 -8 -102 -9 -114 C-9 -126 2 -132 13 -132 Z" fill="{CLOAK}" stroke="{INK}" stroke-width="1.4"/>'
-    g += f'<circle cx="6" cy="-119" r="1.7" fill="{INK}"/><circle cx="12.5" cy="-119" r="1.7" fill="{INK}"/><path d="M5 -110 h7" stroke="{INK}" stroke-width="1.4" stroke-linecap="round"/>'
-    g += f'<path d="M8 -90 L40 -92" stroke="{INK}" stroke-width="11.5" stroke-linecap="round"/><path d="M8 -90 L40 -92" stroke="{CLOAK}" stroke-width="9" stroke-linecap="round"/><circle cx="45" cy="-92" r="4.6" fill="{SKIN}"/>'
-    return g+lantern(46, -90)+'</g>'
-
-
-def lastgate(x, y, s=1.0):
-    """The last gate, 330 high at s = 1, with two lines that meet at a square corner, a gap under the door, writing and a black number."""
-    g = f'<g transform="translate({x} {y}) scale({s})"><path d="M-128 0 V-210 A128 128 0 0 1 128 -210 V0 H104 V-210 A104 104 0 0 0 -104 -210 V0 Z" fill="{BRASS}" stroke="{INK}" stroke-width="2"/>'
-    g += f'<path d="M-104 -10 V-210 A104 104 0 0 1 104 -210 V-10 Z" fill="#cdbb8f" stroke="{INK}" stroke-width="1.6"/><rect x="-104" y="-10" width="208" height="10" fill="{INK}"/>'
-    g += line(-104, -56, 94, -254, INK, 2.2)+line(104, -56, -94, -254, INK, 2.2)
-    g += ''.join(f'<path d="M{116*cos(radians(a)):.1f} {-210-116*sin(radians(a)):.1f} l{7*sin(radians(a)):.1f} {7*cos(radians(a)):.1f}" stroke="{INK}" stroke-width="2.4"/>' for a in range(8, 176, 7))
-    return g+'</g>'
+CRUST, DOUGH, VIOLET = '#8a5a24', '#f0d9ae', '#8a63b0'
+ONE = ((1, 0), (0, 1))
+BACK = flip(V)
+TEXT = {
+    'en': dict(
+        comma=', ', first='First', second='Second', last='Last', turns='turns', pulls='stretches', left='to the left', right='to the right',
+        biscuit='The biscuit', old='The lunch machine', lazy="Oliver's two machines", stage=['Goes in', 'After the first turn', 'After the stretch', 'After the last turn'],
+        inn='the arrow goes in here', order=['3. turn', '2. stretch', '1. turn'], table='on the table', room='in the room', full='Full', thin='Reduced', out='comes out', height='height',
+        nothing='multiplied by 0', zero='the number 0', two='After turn and stretch', road=[('The plate', 'the numbers of A'), ('Squared lengths', 'the table AᵀA'), ('V and Σ', 'its axes and the roots'),
+                                         ('U', 'send v through, divide by σ'), ('Turn, stretch, turn', 'x meets Vᵀ first')],
+        titles=['Three machines on wheels. The first turns 45 degrees to the right, the second stretches by 6.71 and 2.24, the last turns 71.6 degrees to the left',
+                'The special cross in four stages: slanted, straight, stretched, and turned to its place',
+                'A biscuit with a cat, the long leaning cat from the lunch machine, and the cat on his back from two machines, inside the same rim',
+                'The arrow (1, 0) in four small planes: (1, 0), (0.71, −0.71), (4.74, −1.58) and (3, 4)',
+                'The matrix 3 0 / 4 5 as a product of U, Sigma and V transposed with their numbers',
+                'A disc on a table, a stretched disc on the table, and an ellipse that stands at a slant in the room',
+                'Blocks of the sizes of U, Sigma and V transposed. In the full form a column of U and a row of Sigma are grey',
+                'Five steps: the plate, squared lengths, V and Sigma, U, and the order turn, stretch, turn']),
+    'vi': dict(
+        comma='; ', first='Máy đầu', second='Máy giữa', last='Máy cuối', turns='xoay', pulls='kéo', left='sang trái', right='sang phải',
+        biscuit='Chiếc bánh quy', old='Cỗ máy cũ', lazy='Hai máy của Oliver', stage=['Đi vào', 'Sau máy đầu', 'Sau máy giữa', 'Sau máy cuối'],
+        inn='mũi tên đi vào từ đây', order=['3. xoay', '2. kéo', '1. xoay'], table='trên mặt bàn', room='trong không gian', full='Đầy đủ', thin='Rút gọn', out='đi ra', height='độ cao',
+        nothing='bị nhân với 0', zero='số 0', two='Sau khi xoay và kéo', road=[('Tấm biển', 'các số của A'), ('Bình phương độ dài', 'bảng AᵀA'), ('V và Σ', 'trục và căn bậc hai'),
+                                       ('U', 'cho v qua máy, chia cho σ'), ('Xoay, kéo, xoay', 'x gặp Vᵀ trước tiên')],
+        titles=['Ba cỗ máy trên bánh xe. Máy đầu xoay 45 độ sang phải, máy giữa kéo 6,71 và 2,24, máy cuối xoay 71,6 độ sang trái',
+                'Chữ thập đặc biệt qua bốn chặng: nghiêng, ngay ngắn, được kéo, và về đúng chỗ',
+                'Chiếc bánh có hình con mèo, con mèo cao gầy từ cỗ máy cũ, và con mèo nằm ngửa từ hai cỗ máy, trong cùng một đường viền',
+                'Mũi tên (1; 0) trên bốn mặt phẳng nhỏ: (1; 0), (0,71; −0,71), (4,74; −1,58) và (3; 4)',
+                'Ma trận 3 0 / 4 5 là tích của U, Sigma và V chuyển vị, có ghi các con số',
+                'Hình tròn trên mặt bàn, hình đã kéo trên mặt bàn, và một elip đứng nghiêng trong không gian',
+                'Các khối theo kích thước của U, Sigma và V chuyển vị. Ở dạng đầy đủ, một cột của U và một hàng của Sigma có màu xám',
+                'Năm bước: tấm biển, bình phương độ dài, V và Sigma, U, rồi thứ tự xoay, kéo, xoay']),
+}
 
 
-CAT = ('<circle cx="0" cy="-.28" r=".3" fill="#6f7d8c"/><path d="M-.29 -.36 L-.27 -.76 L-.05 -.54 Z M.05 -.54 L.27 -.76 L.29 -.36 Z" fill="#6f7d8c"/><path d="M-.36 .62 C-.44 .16 -.2 -.02 0 -.02 C.2 -.02 .44 .16 .36 .62 Z" fill="#6f7d8c"/>'
-       '<circle cx="-.11" cy="-.32" r=".05" fill="#fff"/><circle cx=".11" cy="-.32" r=".05" fill="#fff"/><path d="M-.12 -.17 q.06 .08 .12 0 q.06 .08 .12 0" fill="none" stroke="#fff" stroke-width=".04" stroke-linecap="round"/>')
+def blob(s, m, cx, cy, u, fill=SAND, stroke=INK):
+    points = [go(m, (cos(i * pi / 90), sin(i * pi / 90))) for i in range(180)]
+    s.poly([(cx + x * u, cy - y * u) for x, y in points], fill, stroke, 2)
 
 
-def plate(x, y, k, m=((1, 0), (0, 1)), flat=1.0):
-    """The round plate with the painted cat after the gate m; a hand is k wide. flat squeezes the picture for a floor that is seen from the side."""
+def ray(s, p, cx, cy, u, colour, width=3):
+    s.arrow(cx, cy, cx + p[0] * u, cy - p[1] * u, colour, width)
+
+
+def square(s, p, q, cx, cy, d=10):
+    a, b = ((v[0] / hypot(*v) * d, -v[1] / hypot(*v) * d) for v in (p, q))
+    s.poly([(cx + a[0], cy + a[1]), (cx + a[0] + b[0], cy + a[1] + b[1]), (cx + b[0], cy + b[1])], stroke=INK, width=1.5, closed=False)
+
+
+def biscuit(s, m, cx, cy, u):
+    """The round biscuit with the cat, after the machine m."""
+    blob(s, m, cx, cy, u, DOUGH, CRUST)
     (a, b), (c, d) = m
-    g = f'<g transform="translate({x:.1f} {y:.1f}) scale({k} {k*flat:.2f}) matrix({a} {-c} {-b} {d} 0 0)">'
-    return g+f'<circle r="1" fill="{CLAY}"/><circle r=".86" fill="none" stroke="#fff" stroke-width=".05"/>{CAT}<circle r="1" fill="none" stroke="{INK}" stroke-width="1.8" vector-effect="non-scaling-stroke"/></g>'
+    k = u / 40
+    s.add(f'<g transform="matrix({a*k:.4f} {-c*k:.4f} {-b*k:.4f} {d*k:.4f} {cx} {cy})">{cat(5, 30, .95, INK)}</g>')
 
 
-def field(x, y, w, h, cx, cy, k):
-    """A piece of the floor with squares of chalk and the nail at (cx, cy)."""
-    g = rect(x, y, w, h, STONE, f'rx="6" stroke="{SOFT}" stroke-width="1.4"')
-    n = int(max(w, h)/k)+2
-    for i in range(-n, n+1):
-        if x < cx+k*i < x+w: g += line(cx+k*i, y, cx+k*i, y+h, '#b9b19c' if i == 0 else JOINT, 1.1)
-        if y < cy-k*i < y+h: g += line(x, cy-k*i, x+w, cy-k*i, '#b9b19c' if i == 0 else JOINT, 1.1)
-    return g
+def wheels(t, num):
+    s, y, w, h = Sheet(700, 290), 70, 138, 150
+    s.add(person('alice', 32, 268, 1.1, 1, 20))
+    s.dot(76, 145, DOUGH, 13)
+    s.ring(76, 145, 13, 13, CRUST, 2, '')
+    for k, x in enumerate((112, 278, 444)):
+        s.rect(x, y, w, h, (BLUE, ORANGE, BLUE)[k], INK, 2, 10, .13)
+        for dx in (28, w - 28):
+            s.dot(x + dx, y + h + 14, INK, 14)
+            s.dot(x + dx, y + h + 14, '#fff', 5)
+        s.text(x + w / 2, 30, t[('first', 'second', 'last')[k]], bold=True, size=17)
+        s.text(x + w / 2, 54, t['pulls' if k == 1 else 'turns'], size=15)
+        cx, cy = x + w / 2, y + 58
+        if k == 1:
+            s.arrow(cx - 40, cy + 26, cx + 44, cy + 26, ORANGE, 4)
+            s.arrow(cx - 40, cy + 26, cx - 40, cy - 22, BLUE, 4)
+            s.text(cx + 4, cy + 16, num(S[0][0], 2), size=16, bold=True)
+            s.text(cx - 30, cy - 14, num(S[1][1], 2), at='start', size=16, bold=True)
+            s.text(cx, y + 130, 'Σ', size=20, bold=True)
+        else:
+            s.ring(cx, cy, 34, 34, INK, 2, '')
+            for a in range(0, 360, 30):
+                c, d = cos(radians(a)), sin(radians(a))
+                s.line(cx + 29 * c, cy + 29 * d, cx + 34 * c, cy + 29 * d + 5 * d, GREY, 1.5)
+            angle = -45 if k == 0 else OUT
+            s.line(cx, cy, cx + 30, cy, GREY, 1.5, '4 4')
+            s.arrow(cx, cy, cx + 30 * cos(radians(angle)), cy - 30 * sin(radians(angle)), INK, 3)
+            s.arc(cx, cy, 16, 0, angle, ORANGE, 2.5)
+            s.text(cx + 42, cy + (32 if k == 0 else -24), num(abs(angle), 1 if k else None) + '°', size=15, bold=True)
+            s.text(cx, y + 130, 'Vᵀ' if k == 0 else 'U', size=20, bold=True)
+        if k != 1:
+            s.text(cx, y + h + 54, t['right' if k == 0 else 'left'], size=15)
+        if k < 2:
+            s.arrow(x + w + 4, y + 75, x + 162, y + 75, INK, 2.5)
+    s.arrow(94, 145, 109, 145, INK, 2.5)
+    s.arrow(586, 145, 606, 145, INK, 2.5)
+    blob(s, A, 650, 145, 11, DOUGH, CRUST)
+    s.line(10, y + h + 28, 690, y + h + 28, GREY, 1.5)
+    return s
 
 
-def turn(f):
-    c, s = cos(radians(f)), sin(radians(f))
-    return ((c, -s), (s, c))
+def stages(t, num):
+    s, u, y = Sheet(700, 400), 21, 190
+    a, b = (sqrt(.5), sqrt(.5)), (-sqrt(.5), sqrt(.5))
+    for k, (m, x, scale) in enumerate(((ONE, 55, u), (BACK, 180, u), (mul(S, BACK), 375, u), (A, 615, u))):
+        s.text((62, 193, 385, 612)[k], 28, t['stage'][k], size=15, bold=True)
+        blob(s, m, x, y, scale)
+        p, q = go(m, a), go(m, b)
+        ray(s, p, x, y, scale, ORANGE, 4)
+        ray(s, q, x, y, scale, BLUE, 4)
+        square(s, p, q, x, y)
+    s.text(375 + 66, y + 24, num(S[0][0], 2), size=16, bold=True)
+    s.text(375 - 10, y - 14, num(S[1][1], 2), size=16, bold=True, at='end')
+    s.text(180, y + 60, '45° ↻', size=16)
+    s.text(55, y + 60, '45°', size=16)
+    s.text(500, y + 100, num(OUT, 1) + '° ↺', size=16)
+    for x1, x2 in ((86, 148), (208, 228), (522, 554)):
+        s.arrow(x1, y, x2, y, INK, 2.5)
+    for x, c, w in ((190, ORANGE, 'v₁ → σ₁u₁'), (380, BLUE, 'v₂ → σ₂u₂')):
+        s.arrow(x, 380, x + 30, 380, c, 4)
+        s.text(x + 40, 385, w, at='start', size=15)
+    return s
 
 
-def mul(m, n):
-    return tuple(tuple(sum(m[i][k]*n[k][j] for k in range(2)) for j in range(2)) for i in range(2))
+def cats(t, num):
+    s, y = Sheet(700, 400), 210
+    biscuit(s, ONE, 80, y, 40)
+    s.text(80, 28, t['biscuit'], bold=True)
+    s.arrow(135, y, 190, y, INK, 2.5)
+    biscuit(s, A, 300, y, 25)
+    s.text(300, 28, t['old'], bold=True)
+    s.line(422, 45, 422, 385, PALE, 2)
+    biscuit(s, LAZY, 555, y, 25)
+    s.text(555, 28, t['lazy'], bold=True)
+    return s
 
 
-def wheel(x, y, r, at=0.0, teeth=16, gone=()):
-    """A brass wheel with teeth, spokes and a red mark on the rim; at is the angle of the mark, gone are the teeth that are missing."""
-    g = ''.join(f'<rect x="{-r*.09:.1f}" y="{-r*1.16:.1f}" width="{r*.18:.1f}" height="{r*.24:.1f}" fill="{BRASS}" stroke="{INK}" stroke-width="1.2" transform="rotate({360/teeth*i:.1f})"/>' for i in range(teeth) if i not in gone)
-    g += f'<circle r="{r}" fill="#e3c877" stroke="{INK}" stroke-width="1.8"/><circle r="{r*.72:.1f}" fill="{PAPER}" stroke="{INK}" stroke-width="1.2"/>'
-    g += ''.join(f'<path d="M0 0 L{r*.72*cos(radians(a)):.1f} {-r*.72*sin(radians(a)):.1f}" stroke="{BRASS}" stroke-width="{r*.11:.1f}"/>' for a in range(30, 390, 60))
-    g += f'<circle r="{r*.17:.1f}" fill="{BRASS}" stroke="{INK}" stroke-width="1.2"/><circle cx="{r*.86*cos(radians(at)):.1f}" cy="{-r*.86*sin(radians(at)):.1f}" r="{r*.1:.1f}" fill="{RED}" stroke="{INK}" stroke-width="1"/>'
-    return f'<g transform="translate({x:.1f} {y:.1f})">{g}</g>'
+def one_arrow(t, num):
+    s, u = Sheet(700, 250), 24
+    names = []
+    for k, (x, low, high, right) in enumerate(((30, -2, 4, 2), (150, -2, 4, 2), (290, -2, 4, 5), (520, -2, 4, 4))):
+        y = 150
+        for i in range(0, right + 1):
+            s.line(x + i * u, y - high * u, x + i * u, y - low * u, PALE, 1)
+        for j in range(low, high + 1):
+            s.line(x, y - j * u, x + right * u, y - j * u, PALE, 1)
+        s.line(x, y, x + right * u + 6, y, GREY, 1.5)
+        s.line(x, y - high * u - 6, x, y - low * u, GREY, 1.5)
+        p = STEPS[1, 0][k]
+        ray(s, p, x, y, u, ORANGE, 4)
+        words = f"({num(p[0], None if k in (0, 3) else 2)}{t['comma']}{num(p[1], None if k in (0, 3) else 2)})"
+        s.text(x + right * u / 2, 226, words, bold=True)
+        s.text(x + right * u / 2, 24, t['stage'][k], size=14)
+        names.append(x + right * u)
+    for a, b in ((names[0], 150), (names[1], 290), (names[2], 520)):
+        s.arrow(a + 16, 176, b - 12, 176, INK, 2.5)
+    return s
 
 
-def rack(x, y, s=1.0, wheels=1, at=(60, 30), gone=(), castors=True):
-    """One of the three clothes horses, 180 high at s = 1: a frame of brass that one can walk through, with one wheel or with two."""
-    g = f'<path d="M-62 0 V-172 H62 V0" fill="none" stroke="{INK}" stroke-width="13" stroke-linejoin="round"/><path d="M-62 0 V-172 H62 V0" fill="none" stroke="{BRASS}" stroke-width="9.5" stroke-linejoin="round"/>'
-    if castors: g += ''.join(f'<path d="M{u-20} -6 H{u+20}" stroke="{INK}" stroke-width="6" stroke-linecap="round"/><circle cx="{u-16}" cy="1" r="6" fill="{INK}"/><circle cx="{u+16}" cy="1" r="6" fill="{INK}"/>' for u in (-62, 62))
-    g += wheel(62, -92, 27, at[0], gone=gone)+(wheel(0, -172, 27, at[1]) if wheels == 2 else '')
-    return f'<g transform="translate({x} {y}) scale({s})">{g}</g>'
+def numbers(t, num):
+    s, y, w, h = Sheet(700, 230), 66, 58, 42
+
+    def two(m):
+        return [[num(v, 2) if v else '0' for v in row] for row in m]
+
+    s.matrix(22, y, A, 34, h)
+    s.text(116, y + 52, '=', size=22)
+    arms = (ORANGE, BLUE)
+    s.matrix(146, y, two(U), w, h, lambda i, j: (arms[j], .22))
+    s.matrix(292, y, two(S), w, h, lambda i, j: (arms[i], .5) if i == j else (SAND, 1))
+    s.matrix(438, y, two(BACK), w, h, lambda i, j: (arms[i], .22))
+    s.matrix(640, y, [['x'], ['y']], 34, h)
+    s.arrow(622, y + 45, 574, y + 45, INK, 2.5)
+    for x, a, b in ((206, 'U', 0), (352, 'Σ', 1), (498, 'Vᵀ', 2)):
+        s.text(x, 40, a, size=20, bold=True)
+        s.text(x, y + 124, t['order'][b], size=15)
+    s.text(60, 40, 'A', size=20, bold=True)
+    s.text(690, y + 150, t['inn'], at='end', size=15)
+    return s
 
 
-def cloth(x, y, w, h, c, rot=0):
-    """A cloth that hangs, with two stripes and two pegs."""
-    g = f'<path d="M0 0 H{w} V{h} q{-w/8:.1f} -5 {-w/4:.1f} 0 t{-w/4:.1f} 0 t{-w/4:.1f} 0 t{-w/4:.1f} 0 Z" fill="{c}" stroke="{INK}" stroke-width="1.5"/>'
-    g += f'<path d="M0 {h*.72:.1f} H{w} M0 {h*.82:.1f} H{w}" stroke="{BLUE}" stroke-width="{max(1.4, h*.03):.1f}" opacity=".6"/>'+''.join(rect(u-2.5, -7, 5, 14, WOOD, f'stroke="{INK}" stroke-width="1"') for u in (w*.15, w*.85))
-    return f'<g transform="translate({x} {y}) rotate({rot})">{g}</g>'
+def flat(p):
+    """A point of the room on the paper: two directions on the floor, and the height."""
+    x, y, z = p
+    return .86 * x - .62 * y, -.34 * x - .42 * y + z
 
 
-EDGE = f'stroke="{INK}" stroke-width="1.6"'
-SPOKES = ((1/sqrt(10), 3/sqrt(10)), (-3/sqrt(10), 1/sqrt(10)))
+def room(t, num):
+    s = Sheet(700, 310)
+
+    def shape(cx, cy, u, m, colour, table=True):
+        if table:
+            s.poly([(cx + flat((a, b, 0))[0] * u, cy - flat((a, b, 0))[1] * u) for a, b in ((-1.95, -1.25), (1.95, -1.25), (1.95, 1.25), (-1.95, 1.25))], '#e9dfcc', '#b9a27e', 1.5, .6)
+        ring = [go(m, (cos(i * pi / 90), sin(i * pi / 90))) for i in range(180)]
+        s.poly([(cx + flat(p)[0] * u, cy - flat(p)[1] * u) for p in ring], colour, INK, 2, .55)
+        for p, c in (((1, 0), ORANGE), ((0, 1), BLUE)):
+            q = flat(go(m, p))
+            s.arrow(cx, cy, cx + q[0] * u, cy - q[1] * u, c, 3.5)
+
+    shape(100, 170, 36, ((1, 0), (0, 1), (0, 0)), DOUGH)
+    s.arrow(194, 170, 230, 170, INK, 2.5)
+    shape(325, 170, 36, mul(SB, BACK), DOUGH)
+    s.arrow(420, 170, 462, 170, INK, 2.5)
+    cx, cy, u = 580, 175, 58
+    for end in ((1.7, 0, 0), (0, 1.7, 0), (0, 0, 1.9)):
+        q = flat(end)
+        s.arrow(cx - q[0] * u * .3, cy + q[1] * u * .3, cx + q[0] * u, cy - q[1] * u, GREY, 1.5, head=8)
+    s.text(cx + 10, cy - 1.9 * u + 6, t['height'], at='start', size=14)
+    shape(cx, cy, u, B, DOUGH, False)
+    for x, a, b in ((100, t['stage'][0], t['table']), (325, t['two'], t['table']), (580, t['stage'][3], t['room'])):
+        s.text(x, 28, a, bold=True, size=15)
+        s.text(x, 296, b, size=15)
+    return s
 
 
-def cross(x, y, k, m, scale=1.0):
-    """The two square spokes after the machine m; one hand is k wide."""
-    g = ''
-    for p, c, w in ((SPOKES[0], BLUE, 5), (SPOKES[1], RED, 3)):
-        q = go(p, m)
-        g += line(x, y, x-k*q[0], y+k*q[1], c, w*.5, 'opacity=".45"')+arrow(x, y, x+k*q[0]*scale, y-k*q[1]*scale, c, w, 12)
-    return g+nail(x, y, 4)
+def sizes(t, num):
+    s, c = Sheet(700, 362), 30
+
+    def block(x, y, m, grey=lambda i, j: False, colour=BLUE):
+        for i, row in enumerate(m):
+            for j, v in enumerate(row):
+                off = grey(i, j)
+                s.rect(x + j * (c + 4), y + i * (c + 4), c, c, GREY if off else colour, r=4, opacity=.35 if off else .3 if v else .1)
+        return x + len(m[0]) * (c + 4)
+
+    for y, name, full in ((26, 'full', True), (186, 'thin', False)):
+        s.text(20, y + 54, t[name], at='start', bold=True)
+        block(140, y, B, colour=VIOLET)
+        s.text(236, y + 54, '=', size=22)
+        block(270, y, UB if full else [r[:2] for r in UB], lambda i, j, f=full: f and j == 2)
+        block(410, y, SB if full else SB[:2], lambda i, j, f=full: f and i == 2, ORANGE)
+        block(516, y, BACK)
+        for x, w in ((172, '3 × 2'), (319 if full else 302, '3 × 3' if full else '3 × 2'), (442, '3 × 2' if full else '2 × 2'), (548, '2 × 2')):
+            s.text(x, y + 122, w, size=14)
+    for x, w in ((172, 'B'), (319, 'U'), (442, 'Σ'), (548, 'Vᵀ')):
+        s.text(x if x != 319 else 319, 18, w, bold=True)
+    for k, (c, o, w) in enumerate(((GREY, .35, t['nothing']), (BLUE, .1, t['zero']))):
+        s.rect(200 + 190 * k, 332, 18, 18, c, r=3, opacity=o)
+        s.text(226 + 190 * k, 346, w, at='start', size=14)
+    return s
 
 
-if __name__ == '__main__':
-    ONE, V = ((1, 0), (0, 1)), turn(-degrees(atan2(3, 1)))
-    S, U = ((3*sqrt(5), 0), (0, sqrt(5))), turn(45)
+def road(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road'], w=204)
+    return s
 
-    # ---- 1: the washing
-    W, H = 760, 400
-    b = [rect(0, 0, W, H, WALL), rect(0, 316, W, 84, STONE), line(0, 316, W, 316, SOFT, 1.6)]+[line(x, 316, 380+(x-380)*1.5, H, JOINT, 1.2) for x in range(-60, 821, 80)]+[line(0, 350, W, 350, JOINT, 1.2)]
-    b += [f'<path d="M0 44 Q190 78 380 50 T760 46" fill="none" stroke="{INK}" stroke-width="1.6"/>', cloth(40, 57, 60, 66, '#f3ecd9', 5), cloth(640, 40, 70, 58, '#dfe7ea', 3)]
-    b += [rack(170, 340, 1.12), cloth(128, 158, 84, 92, '#f6efdf', 17), rack(396, 346, 1.12, 2)]
-    b += [cloth(366, 172, 40, 34, '#eddcb8')]
-    b += [arrow(502, 224, 530, 224, INK, 4, 14), cloth(540, 150, 142, 186, '#eddcb8', 0)]
-    b += [keeper(716, 372, 1.25, -1, 50), person('alice', 274, 378, 1.3, 1, 42), cat(56, 372, 1.2, INK, 1)]
-    b += [f'<path d="M{x} {y} c-5 8 -6 11 -6 14 a6 6 0 0 0 12 0 c0 -3 -1 -6 -6 -14 Z" fill="#8fc1dc" stroke="{BLUE}" stroke-width="1.2"/>' for x, y in ((330, 92), (510, 82), (108, 150))]
-    save('1-washing.svg', W, H, b, 'Two brass racks with wheels. On the first one a cloth hangs askew. On the second one, which has two wheels, hangs a small duster, and to the right of it the keeper holds up a cloth with the same stripes that is several times as large. Alice points at the racks')
 
-    # ---- 2: two cats, the same rim
-    W, H = 760, 380
-    b = [rect(0, 0, W, H, PAPER)]
-    for x0, m in ((12, GATE), (388, mul(U, S))):
-        b += [field(x0, 14, 360, 352, x0+180, 190, 30), plate(x0+180, 190, 30, m)]
-        b += [line(x0+180-6.7*30*.707, 190+6.7*30*.707, x0+180+6.7*30*.707, 190-6.7*30*.707, INK, 1.4, 'stroke-dasharray="4 7" opacity=".55"')]
-    save('2-two-cats.svg', W, H, b, 'Twice the same egg on squares of chalk. On the left the cat is long and thin and leans to the right. On the right the cat is broad and low and falls over backwards to the left')
+def draw(lang, t, num):
+    pictures = (wheels, stages, cats, one_arrow, numbers, room, sizes, road)
+    for n, (picture, title) in enumerate(zip(pictures, t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
 
-    # ---- 3: the cross in three machines
-    W, H = 760, 400
-    b = [rect(0, 0, W, H, PAPER)]
-    k, y = 17, 262
-    cells = ((72, 118, ONE), (208, 118, V), (400, 236, mul(S, V)), (636, 222, GATE))
-    for x, w, m in cells:
-        b += [field(x-w/2, y-118, w, 236, x, y, k), plate(x, y, k, m).replace(CAT, ''), cross(x, y, k, m, 1 if m in (S, GATE) or w > 200 else 1.55)]
-    for x, n in ((140, 1), (274, 2), (522, 1)):
-        b += [rack(x, 124, .56, n, castors=False), arrow(x-26, 92, x+12, 92, INK, 3.4, 12)]
-    save('3-three-steps.svg', W, H, b, 'A round plate with a square cross of a blue and a red spoke. After the first machine the blue spoke points to the right. After the second machine it is nearly seven hands long and the red one more than two. After the third machine both lie on the slanting axes of the egg')
 
-    # ---- 4: the leaning gate from three machines
-    W, H = 760, 330
-    g, f = (1+sqrt(5))/2, degrees(atan2((1+sqrt(5))/2, 1))
-    L1, LS, L3 = turn(-f), ((g, 0), (0, g-1)), turn(90-f)
-    b = [rect(0, 0, W, H, PAPER)]
-    k, y = 44, 222
-    for x, m in ((92, ONE), (284, L1), (476, mul(LS, L1)), (668, mul(L3, mul(LS, L1)))):
-        b += [field(x-82, y-90, 164, 180, x, y, k), plate(x, y, k, m).replace(CAT, '')]
-        sq = [go(p, m) for p in ((-.7, -.7), (.7, -.7), (.7, .7), (-.7, .7))]
-        b += [f'<polygon points="{" ".join(f"{x+k*p:.1f},{y-k*q:.1f}" for p, q in sq)}" fill="{BLUE}" fill-opacity=".16" stroke="{BLUE}" stroke-width="3" stroke-linejoin="round"/>']
-        p, q = go((-.35, .35), m)
-        b += [f'<circle cx="{x+k*p:.1f}" cy="{y-k*q:.1f}" r="6" fill="{RED}" stroke="{INK}" stroke-width="1.2"/>', nail(x, y, 4)]
-    for x, n in ((188, 1), (380, 2), (572, 1)):
-        b += [rack(x, 112, .5, n, castors=False), arrow(x-24, 84, x+10, 84, INK, 3.2, 11)]
-    save('4-leaning.svg', W, H, b, 'A square with a red dot goes through three small machines: it is turned, then stretched to the right and pressed from above, then turned back. At the end stands a square that is only pushed to the side')
-
-    # ---- 5: the small wheel at nought
-    W, H = 760, 420
-    b = [rect(0, 0, W, H, WALL), rect(0, 330, W, 90, STONE), line(0, 330, W, 330, SOFT, 1.6)]+[line(x, 330, 380+(x-380)*1.5, H, JOINT, 1.2) for x in range(-60, 821, 80)]+[line(0, 366, W, 366, JOINT, 1.2)]
-    b += [lastgate(648, 330, .78), rack(330, 366, 1.55, 2, at=(90, 200), castors=False)]
-    # the dial beside the small wheel
-    X, Y = 330+62*1.55, 366-92*1.55
-    b += [wheel(X, Y, 66, 90, 18, (4,))]
-    b += [text(X+(92)*cos(radians(a)), Y-(92)*sin(radians(a))+7, str(n), 20, RED if n == 0 else INK) for n, a in ((0, 90), (1, 55), (2, 20), (3, -15), (4, -50))]
-    b += [f'<g transform="translate(512 392) rotate(24)">{rect(-8, -11, 16, 22, BRASS, EDGE)}</g>', f'<path d="M{X+58} {Y+44} Q{X+100} {Y+90} 512 372" fill="none" stroke="{INK}" stroke-width="1.6" stroke-dasharray="3 7"/>']
-    b += [person('oliver', 166, 394, 1.4, 1, -20), person('alice', 92, 398, 1.36, 1, -50), cat(300, 404, 1.2, INK, 1)]
-    save('5-broken.svg', W, H, b, 'The middle rack with its two wheels before the last gate. The wheel at the side stands with its red mark at 0. One tooth is missing and lies on the floor. Oliver, Alice and Euclid look at it')
-
-    # ---- the play
-    b = [rect(0, 0, 460, 290, PAPER), field(100, 8, 260, 230, 230, 122, 16)]
-    m = mul(U, S)
-    ring = ' '.join(f'{230+16*p:.1f},{122-16*q:.1f}' for p, q in (go((cos(t*pi/36), sin(t*pi/36))) for t in range(72)))
-    b += [plate(230, 122, 16, m), f'<polygon points="{ring}" fill="none" stroke="{BLUE}" stroke-width="3" stroke-dasharray="8 6"/>']
-    b += [arrow(230, 122, 230+16*4*.95, 122-16*5*.95, BLUE, 4, 13)]
-    b += [line(24+x, 266, 104+x, 266, SOFT, 5)+f'<circle cx="{24+x+80*p:.0f}" cy="266" r="9" fill="{BRASS}" stroke="{INK}" stroke-width="1.4"/>' for x, p in ((0, .08), (110, .7), (220, .3), (330, .5))]
-    save('play-still.svg', 460, 290, b, 'The egg of the last gate as a dashed line with a blue arrow, and in it a plate with a cat that lies the wrong way. Below are four sliders')
+both(draw, TEXT)

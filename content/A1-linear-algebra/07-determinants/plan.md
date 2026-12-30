@@ -1,66 +1,79 @@
-# Plan: The Surveyor's Field
+# Plan: The Fields That Stretched
 
-A1, Chapter 7, sections 7.1 to 7.8. This page is for writers. It tells the end.
+A1, Chapter 7, sections 7.1 to 7.8 and the workshop. This page is for writers.
 
-| Line | Answer |
-| --- | --- |
-| Trouble | Gregory and Queenie own one field together and have two old drawings of it. On his there is a 5 in brass, on hers a minus 5. He says that she owes him five |
-| Clock | The deed must be signed on Sunday, before the weather breaks. The hill moves, and after a storm all drawings are old |
-| Mystery | What the brass number is. The professor sees one beside the last gate in the hall on Saturday, at the end of Chapter 6, and nobody can read it |
-| Low point | 7.5. The castle wants the number of the whole hill in two ways. The second way is behind 3,628,800 cupboards, and that takes six weeks |
-| Rescue | 7.6. The hill was changed ten times, once in each year. The ten small numbers are multiplied |
-| Tool | One number for each gate. It tells how many squares of the hill come out of one square of the book |
-| Door riddle | It is printed over 7.1 and is cut in the brass ruler of the First Surveyors. *How much* and *less* are solved in 7.1, *nought* in 7.2. The answer is the determinant |
-| Way out | The deed is signed. The number beside the last gate tells how much bigger the egg is than the round thing. The gate stays shut. Clouds stand over the bay, and in the night comes the storm of Chapter 8 |
+Place: the house of the surveyor outside the town, his garden and his fields, the castle on the hill, and the hall of the gates. Guest: the surveyor, who has only a trade (vi: người đo đất). Residents: Alice, Oliver, Professor Abel and the cat Euclid.
 
-## The world of the chapter
+The question of the chapter comes from Chapter 6: how much larger or smaller does a gate make a field? The answer is one number for each gate. The chapter ends with the question of Chapter 8: when the whole land is pulled, does any arrow keep its road?
 
-The First Surveyors drew each field of the hill as one neat square in a book. A gate of four numbers laid the square on the hill. The two columns of the gate are the two sides of the field that start at the corner stone. In the corner of each drawing there is a small brass number, and most people think that it is the number of the drawing.
+## The knowledge list
 
-One square of the book has sides of twenty paces and feeds one goose. Gregory believes only in geese.
-
-New people: **Gwen**, the surveyor, with a chain of brass links and a folding table (vi: cô Gwen). **Gregory**, who keeps geese (vi: ông Gregory). **Queenie**, who grows quinces (vi: bà Queenie). The clerk of the Land Office has only a trade. The Land Office stands at the top of the hill and is called "the castle", because for three hundred years each clerk has added a room. It is not the castle in the east from Chapter 3.
-
-## The chain
-
-| Day | Tale | What happens | Then |
+| Section | Idea | Wrong belief | Scene |
 | --- | --- | --- | --- |
-| Monday | 7.1 The Field That Became a Parallelogram | Two drawings, 5 and minus 5, one field. Oliver puts a box around the field and takes away what is too much. Alice walks round it in the other direction and finds where the minus comes from | but the drawings are sixty years old, and the hill has moved since then |
-| Tuesday | 7.2 The Surveyor's Three Laws | The hedge has slid along. It is longer now, and Queenie wants to be paid for a longer field. Three laws are enough to show that a slide costs nothing | but on the field there is a barn, and it leans in three directions |
-| Wednesday | 7.3 How to Measure a Crooked Barn | With three pulls of a rope the barn stands straight, and no hay has fallen out. Alice doubles a row to avoid a half and gets twice the hay. Where the barn stood, an old drain comes to light. Water runs out of the hill in it, and on the water there are blue petals | but the neighbours do not trust a number that comes from a rope |
-| Thursday | 7.4 The Party Where the Numbers Changed Places | Four guests, four chairs, and a rule that nobody may give way more often than the other. It cannot work. Two empty stools save the soup. Then the six ways to sit give the number of the barn a second time | so both sign the page of the barn, and it must go to the castle for a stamp |
-| Friday | 7.5 The Castle in Small Pieces | Behind each door there are smaller doors. Behind the one door that counts stands the barn of Wednesday. Then the clerk brings the table of the whole hill. It has ten rows and no nought, and the second way takes six weeks | the tale ends with a loss |
-| Saturday | 7.6 A Field That Changed Twice | In the hall of gates a painted board goes through two gates. The numbers are multiplied, not added. The hill has gone through ten | so the castle gives its stamp on Saturday evening |
-| Sunday morning | 7.7 The Secret Method of Mr Cramer | A goose has eaten two numbers out of the deed. Alice gets them back with three fields, Oliver with sums, and it is a tie | so the well is in the deed again, and only the pond is missing |
-| Sunday evening | 7.8 When the Whole World Shrinks | A round pond in the book is an egg on the hill, and the brass number is right for the egg too. The village stands on a table with a knob. They read the number beside the last gate | clouds over the bay. Chapter 8 begins |
+| 7.1 | The number of times by which a gate multiplies area belongs to the gate, and it is the area of the parallelogram that one square becomes | Each field needs its own calculation | The garden of one square and its second map. A meadow of six squares becomes six equal pieces |
+| 7.1 | The lengths of the sides do not fix the area | Multiply the two sides | Oliver buys seven sacks of seed for five squares. A frame with hinges falls flat round the cat |
+| 7.1 | The area is ad − bc: the box round the field without the pieces outside | One needs a protractor | Twelve squares without seven squares |
+| 7.1 | The sign shows the turn from the first side to the second. It is not a size | A negative area is less than nothing | A map that is seen from the back. The second side turns past the flat position |
+| 7.1 | Zero says that the sides are on one line, so the gate cannot be undone | A flat garden can be opened again | Two different places land on the same place |
+| 7.1 | A triangle is half of a parallelogram, so the corners on a map are enough for each field with straight edges | A crooked field needs a new formula | A field with four corners is cut into two triangles |
+| 7.1 | Three arrows make a leaning box, and the determinant is its volume with a sign | The determinant is only for flat things | The leaning shed: floor 4, height 1.5, volume 6 |
+| 7.2 | The number is linear in each side when the other side stays: longer by a factor, and two sides end to end add | Two sides of double length give double area | Oliver doubles both sides and gets four boards of land |
+| 7.2 | Two equal sides give 0, and from this an exchange of two sides changes the sign | The order of the sides does not matter | A field between a hedge and the same hedge |
+| 7.2 | The unit square gives 1. This fixes the unit | It is too plain to need a law | The board of the surveyor |
+| 7.2 | A push along another side changes nothing | A leaning thing has another area | The pile of cards with the cat on it |
+| 7.2 | The three laws give ad − bc, so only one number can obey them | The formula is a trick that somebody found | Four small pieces, two of them flat |
+| 7.2 | The determinant is not linear in the whole matrix: 2A gives 2 to the power n times det A, and det(A + B) is not det A + det B | Double everything and the answer doubles | The bill for the doubled field |
+| 7.3 | A triangular matrix has the product of its diagonal as its determinant, and why | Each entry counts | The grain store is pushed until it stands upright |
+| 7.3 | Row steps: a push changes nothing, an exchange changes the sign, a factor comes out as a factor | Each tidy step is free | Oliver halves a row and half of the grain is gone |
+| 7.3 | Elimination gives the volume when each step is written down | One needs a formula for each size | The grain store holds 4 |
+| 7.3 | A zero at the corner asks for an exchange. If no exchange helps, the answer is 0 | A zero stops the work | The second store |
+| 7.3 | Elimination needs about two thirds of n cubed steps | All correct methods are equally good | A race against the list of 7.4 |
+| 7.3 | A small determinant does not mean that a matrix is nearly impossible to undo | Close to 0 is close to flat | A hundred directions, each shortened to one tenth |
+| 7.4 | A permutation is an order without repeats, and there are n! of them | There are n times n | Three guests and three chairs |
+| 7.4 | An inversion is a pair in the wrong order. It is a crossing of two strings | One must know the exchanges to know the sign | Strings from the guests to the chairs |
+| 7.4 | Each exchange changes the number of crossings by an odd number, so even and odd are fixed | With enough exchanges one can reach anything | Oliver tries to undo one exchange with two |
+| 7.4 | The determinant is the sum over all permutations of the products with their signs, and why the other products vanish | The formula falls from the sky | One dish from each row and each column |
+| 7.4 | Rows and columns give the same number | Rows and columns are two theories | The strings upside down |
+| 7.4 | The rule of the diagonals works for size 3 only. The formula is for proofs, not for large sums | The picture works for all sizes | Eight diagonals for twenty-four products |
+| 7.5 | A minor is the determinant after one row and one column are crossed out | The rest of the matrix is lost | One wing of the castle is closed |
+| 7.5 | A cofactor is a minor with the sign of its place on the checkerboard, and why | All signs are plus | Oliver measures the same tower from another side and loses twelve |
+| 7.5 | The expansion works along each row and each column | Only the first row works | Row 1 and column 1 give 42 |
+| 7.5 | Choose the row or the column with most zeros. First make zeros | One must take the first row | The new room of the last owner |
+| 7.5 | The work grows faster than n!, so it is for small, empty or lettered matrices | Smaller problems are less work | The tree of the rooms |
+| 7.6 | Two gates one after the other multiply their numbers, and why | They add | Oliver orders eight pieces of fence cloth |
+| 7.6 | The order of the gates changes the shape and not the area | Equal area means equal shape | Two fields of 12 |
+| 7.6 | The way back has 1/det, and a gate has a way back exactly when det is not 0 | A gate of zero needs a clever key | The turf that comes home |
+| 7.6 | Two mirrors give plus. Rotations and mirrors have 1 or −1 | Twice minus is more minus | The map from the back, twice |
+| 7.6 | Powers: ten times double is 1,024 | Ten times double is 20 | The turf fills the hall |
+| 7.6 | The rule needs square matrices of the same size. It has no sister for sums | It works for each product | A field that goes through a narrow door |
+| 7.7 | Each unknown is a quotient of two areas: put the right side in the place of its column | One must know a secret | The slip of paper about the stones |
+| 7.7 | Why: a push along the other side leaves x times the field | It is only a trick | Three parallelograms between the same rails |
+| 7.7 | With determinant 0 there is no answer or there are too many, and the rule cannot say which | 0/0 is an answer | The witness who repeats himself |
+| 7.7 | The inverse of a matrix is the turned table of the cofactors, divided by det | The inverse exists only as a recipe | The professor's table for three kinds of stone |
+| 7.7 | The formula shows how the answer depends on the data. It is slow for large systems | A short formula is a fast method | A hundred and one determinants |
+| 7.8 | A factor s in each direction gives s to the power n | Double size means double everything | The knob of the model town |
+| 7.8 | A small change in many directions is a large change | 90 per cent is always almost all | The cake in a hundred directions |
+| 7.8 | The number multiplies the area of each shape, also of a round one, and why | It is for parallelograms only | The pond becomes an ellipse |
+| 7.8 | The number does not know the shape | Equal numbers mean equal gates | Three gates with 4 |
+| 7.8 | A volume of 0 can still have an area | Zero means that nothing is left | The town becomes a sheet of paper |
+| 7.8 | A curved gate has a number at each place: the determinant of its small steps | A curved gate has one number or none | The gate that squares the height |
 
-The batons are a change in the world (7.1, 7.3), a thing (the barn in 7.2, the table in 7.5), a question (7.3), a debt (the stamp in 7.4) and an accident (the goose in 7.7).
+## The workshop
 
-The sign from the garden is in 7.3: blue petals in a drain that comes from under the hill. Nobody explains it before Chapter 14.
-
-## Who finds what
-
-| Tale | Who finds the idea | Who is wrong |
-| --- | --- | --- |
-| 7.1 | Oliver finds the size, Alice finds the sign | Gregory, who reads the minus as a debt. Alice first, who thinks that the sides tell the size |
-| 7.2 | Alice | Oliver, who bets on the longer fence |
-| 7.3 | Oliver | Alice, who doubles a row |
-| 7.4 | Alice counts the crossings, Oliver finds the two stools | Gregory and Queenie, who think that they only have to go on |
-| 7.5 | Alice understands the doors, Oliver chooses the column | Oliver, who forgets the sign. The tale ends with a loss |
-| 7.6 | Oliver | Alice, who adds six and two |
-| 7.7 | Alice with three fields | Nobody. Oliver has the same answer by another way |
-| 7.8 | Alice sees that a pond is made of small squares, Oliver reads the last number | Oliver, who thinks that a small model needs a small part less of everything |
+The workshop has one play about a field with a given number, one play about the round pond, and one experiment with a pack of cards and four straws. Its last lines open Chapter 8 with the gate that has the rows (2, 1) and (1, 2).
 
 ## The numbers that must agree
 
-- The corner stone is at (0, 0). East is the first number, north is the second. One step is twenty paces.
-- The wall goes from the corner stone to (3, 1). On the old drawings the hedge goes to (1, 2). Since the slide it goes to (4, 3), and that is (1, 2) and (3, 1) together. The number is 5 both times.
-- Gregory's drawing names the wall first and has 5. Queenie's names the hedge first and has minus 5.
-- The barn: its three edges are (2, 1, 1), (2, 3, 1) and (2, 2, 4). The hay-room is 12. After three pulls the rows are (2, 1, 1), (0, 2, 0) and (0, 0, 3). The six products are 24, 2 and 4 with a plus and 6, 4 and 8 with a minus.
-- At the party the order at the start is 3 1 4 2, with three crossings. Alice has chair 1, Gregory chair 2, Queenie chair 3 and Oliver chair 4.
-- The rent of the barn in 7.5: four rows (0, 2, 1, 1), (0, 2, 3, 1), (0, 2, 2, 4), (5, 3, 1, 2). The first column is years. The number is minus 60, because the years stand first and the row of the years stands last.
-- The hill in 7.6: ten stakes, ten years, and the ten numbers 1, 1, 2, 1, minus 1, 1, 1, one half, 3 and 1. Multiplied that is minus 3.
-- 10! is 3,628,800. One cupboard each second makes 42 days.
-- The well stands at (9, 8), on rock, and has not moved. It is 2 walls and 3 old hedges from the corner stone. The three numbers are 5, 10 and 15.
-- The pond is round in the book, with an area of one fifth of a square. On the hill it is an egg with an area of one square.
-- Oliver still owes a month of washing-up. He pays one evening in 7.4.
+| What | Numbers |
+| --- | --- |
+| The garden | Columns (3, 1) and (1, 2), determinant 5. The unit is one square of garden, which needs one sack of seed |
+| The frame | Boards of 2 and 5. Areas 10, 6 and 0 |
+| The grain store | Rows (2, 1, 1), (4, 3, 3), (2, 2, 4), determinant 4. Tales 7.3 and 7.4 use it |
+| The tower of the castle | Rows (2, 0, 1), (3, 4, 0), (1, 2, 5), determinant 42. With the new room 126 |
+| The two gates | A = diag(2, 3) and B with the rows (1, 1) and (0, 2). Determinants 6 and 2, both products 12 |
+| The stones | 2x + y = 7 and x + 3y = 11. Determinants 5, 10 and 15. The answer is 2 and 3 |
+| The model town | A factor 2 gives 2, 4 and 8 |
+
+## Rows and columns
+
+Tales 7.1, 7.2, 7.6, 7.7 and 7.8 write the arrows as columns, as the draft and the earlier chapters do. Tale 7.3 writes the edges as rows, because elimination works with rows. Tale 7.4 gives the reason why both lists have the same number, and 7.3 says that this reason comes later.

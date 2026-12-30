@@ -1,218 +1,165 @@
 ---
 title: The Perfect Rulers
+form: 2
 ---
 
-::: sofar
-**The story so far.** The big piano has to leave its corner, because in the corner the two hands of Eleanor lean on each other. In the lid is a sheet of paper with six lines, and it says how the piano must stand. The first line reads: *Three along the one strip and four along the other.* The concert is on Saturday.
+William the builder was standing in the duck pond, up to his knees, with a plank in his arms, and eleven ducks were looking at him as if he had come about the rent. The plank was new. It was exactly five metres long. One end should have been on the post at the edge of the pond and the other end on the doorstep of the duck house, which stands out in the water on four legs.
+
+A tape across a pond sags into the water, so William had measured round it. From the post he went three metres along the bank, in the direction of his first ruler. There he turned, and went four metres along the old jetty in the direction of his second ruler, and that brought him to the duck house. (The ducks did not use the jetty. The cat Euclid slept on it. That was why they needed a plank.) Then he had asked Oliver how long the plank must be, and Oliver had not even slowed down. Three and four make five. He had known this for years.
+
+Now he came through the gate with Alice and saw what his sum had done.
+
+"I measured it with the best rulers there are," said William from the water, and he pointed to the grass, where the two rulers still lay with their ends at the post. Each had its own certificate in a frame. The first said that the ruler was exactly one metre long. The second said the same about the other one.
+
+![Figure 1. The pond from above. Three metres along the first ruler and four along the second lead to the duck house, but a plank of five metres stops too early.](figs/01-en.svg)
+
+## What the certificates did not say
+
+Alice read both certificates twice. There was nothing wrong with either of them, but each spoke of one ruler only. Not a word was said about how the two lay towards each other. She borrowed a protractor from somebody who had one in his pocket, and between the rulers she found $60°$.
+
+Write $\mathbf b_1$ and $\mathbf b_2$ for the rulers, as arrows of length $1$. The way to the duck house is $3\mathbf b_1+4\mathbf b_2$. Its length comes from its product with itself, as for the tunes of Eleanor. When a sum is multiplied by itself, every part is multiplied by every part, so $3\cdot4=12$ comes twice, once in each order:
+
+$$\|3\mathbf b_1+4\mathbf b_2\|^2=9+16+2\cdot12\,\langle\mathbf b_1,\mathbf b_2\rangle$$
+
+Oliver's $25$ is there, and behind it stands a third part that he had not counted. For rulers of length $1$ the product $\langle\mathbf b_1,\mathbf b_2\rangle$ is the cosine of the angle between them. At $60°$ it is $\tfrac12$, the third part is $12$, and the way is $\sqrt{37}$ metres long.
+
+Both rulers start at the post, but on his way the second one began where the first one ended. So $60°$ is the turn that William made there, away from straight on. The corner of the triangle itself is $180°-60°=120°$. It is wider than a right angle, and a wide corner has a long side opposite to it.
+
+| Angle between the rulers | Third part of the sum | The straight way | A plank of 5 metres |
+|---:|---:|---:|---|
+| 60° | +12 | √37 ≈ 6.08 m | falls into the pond |
+| 90° | 0 | √25 = 5 m | fits |
+| 120° | −12 | √13 ≈ 3.61 m | goes in at the door and across the room |
+
+![Figure 2. The same three metres and the same four metres, for three different angles between the rulers. The angle is the turn away from the dashed line.](figs/02-en.svg)
+
+So three and four do make five, but only when they meet at a right angle. Two perfect rulers can still be a bad pair.
+
+::: {.verse}
+**Three and Four**
+
+| When three and four stand straight and square,
+| You'll find that five is always there.
+| But lean them close, and five's too short,
+| As ducks and one wet builder taught.
+| Or lean them wide, and five's too long,
+| And stands where planks do not belong.
+| So ask, before you saw a plank,
+| How three and four stand on the bank.
 :::
 
-On Monday morning they rolled up the carpet. It took five people, and the dust took the rest of the hour.
+## A certificate for two
 
-From the brass nail in the middle of the stage two strips of brass ran away over the boards. Each of them had a notch at every metre, as clean as on the day when they were made. One strip went off to the back of the stage, a little to the right. The other ran along the front, straight as a gutter.
+What should a certificate say, so that nobody falls into a pond? William dried his hands and Alice wrote. For two rulers there are four products, each ruler with itself and each with the other, and a small table holds them all.
 
-"The grandmother of William made those herself," said the professor. "They say that she sent the first ones back because they were too long by the thickness of a hair."
+![Figure 3. Two tables of products. On the left are the rulers of William, and on the right is a pair that one can trust.](figs/03-en.svg)
 
-"So here is the metre," said Oliver, and he put his foot next to a notch, because one always does.
+The two numbers $1$ on the diagonal say that each ruler has length $1$. The numbers $0$ beside them say that the rulers are at a right angle. Vectors with this table are called **orthonormal**: "ortho" is for the right angle and "normal" is for the length $1$. The table can be larger. Three orthonormal rulers have three numbers $1$ and six numbers $0$.
 
-Alice was playing a game. The stool of Eleanor stood two metres to the right of the nail and one to the back, and nobody was allowed to move it. "Where does it live?" she said. "On which notches?" She stretched a string from the stool to each strip, so that it met the brass square on. It came to notch two on the one strip and to notch two on the other. So she started at the nail, went two along the one and then two in the direction of the other, and looked round for the stool.
+Both parts are needed. The rulers on the grass had length $1$ and leaned. The arrows $(1,1)$ and $(1,-1)$ stand at a right angle, but each of them is $\sqrt2$ long, so whoever counts three steps of them has gone more than three metres.
 
-It was more than a metre away, behind her.
+William took an iron square out of his shed and screwed the rulers to it. Now they formed an iron corner that kept its right angle wherever one laid it.
 
-"I must have counted wrong," said Alice, and she thought no more about it. That was a pity, because it would have saved them the morning.
+## Where is the frog?
 
-## Five metres of cable
+A frog sat in the grass, two metres to the east of the post and one metre to the north, at $\mathbf v=(2,1)$. Alice had put the iron corner down crookedly, so its rulers pointed along
 
-Clara had come about the light. There was to be a small lamp on the piano, so that Arthur could see his pages, and the socket for it was in the floor beside the nail.
+$$\mathbf q_1=\left(\tfrac35,\tfrac45\right),\qquad\mathbf q_2=\left(-\tfrac45,\tfrac35\right)$$
 
-"How much cable?" she asked. "I don't like to cut it twice."
+Both have length $1$, because $\tfrac{9}{25}+\tfrac{16}{25}=1$, and their product is $-\tfrac{12}{25}+\tfrac{12}{25}=0$. How far must one go along each ruler to reach the frog? In other words, what are the numbers $c_1$ and $c_2$ in $\mathbf v=c_1\mathbf q_1+c_2\mathbf q_2$? These numbers are the **coordinates** of the frog for this pair of rulers. In earlier chapters we had to solve a system of equations to find them. Alice asked the frog two questions instead. She took its product with each ruler:
 
-"Three along the one and four along the other," said Oliver. He did not even take out his notebook. "Three times three is nine and four times four is sixteen. That's twenty-five, so it is five metres. Exactly five."
+| Question | Place by place | Answer |
+|---|---|---:|
+| First ruler and frog | 3/5 · 2 + 4/5 · 1 | 2 |
+| Second ruler and frog | −4/5 · 2 + 3/5 · 1 | −1 |
 
-Clara cut five metres. She put the one end into the socket and gave Oliver the other. William walked three notches along the front strip, turned, and went four long steps in the direction of the other one, with a folding rule. There he drew a cross on the boards with chalk.
+Two metres along the first ruler, then one metre backwards along the second, and there was the frog, who had not expected visitors from that side.
 
-Oliver walked towards the cross with his cable. Then he stopped, because the cable had stopped.
+![Figure 4. The frog and the crooked corner. The shadow on each ruler is a coordinate.](figs/04-en.svg)
 
-"Pull," said Clara.
+This is the question to the chord once more. In $\langle\mathbf q_1,\mathbf v\rangle=c_1\langle\mathbf q_1,\mathbf q_1\rangle+c_2\langle\mathbf q_1,\mathbf q_2\rangle$ the first product is $1$ and the second is $0$, so only $c_1$ is left. Nothing has to be solved, and nobody needs to know the second ruler in order to use the first.
 
-"I *am* pulling."
+With the leaning rulers the same question goes wrong. The duck house is at $3$ and $4$, but the first ruler answers $3+4\cdot\tfrac12=5$ and the second answers $4+3\cdot\tfrac12=5.5$. Each ruler has also counted half of what belongs to the other. If you walk $5$ along the one and $5.5$ along the other, you walk far past the house and into the next field.
 
-There was more than a metre between his hand and the cross. Alice measured it: one metre and twenty-eight centimetres. Somewhere behind them somebody was humming. It was not Clara, because Clara had a screwdriver in her mouth.
+![Figure 5. On leaning rulers the shadows are 5 and 5.5, although the right numbers are 3 and 4.](figs/05-en.svg)
 
-![Figure 1. Three along the front strip, four in the direction of the other, and the cable is too short.](figs/1-short.svg)
+Sometimes the vectors are at right angles but their length is not $1$. The question still works, if we divide the answer by the product of the vector with itself. For $(1,2,3)$ and the three vectors $(1,1,1)$, $(1,-1,0)$, $(1,1,-2)$, the answers are $6$, $-1$ and $-3$. Divided by $3$, $2$ and $6$ they give $2$, $-\tfrac12$ and $-\tfrac12$. Put them back to see that they are right: the first places give $2-\tfrac12-\tfrac12=1$, the second give $2+\tfrac12-\tfrac12=2$, and the third give $2+0+1=3$. With orthonormal vectors there is nothing to divide, because each product with itself is $1$.
 
-Now somebody had to be wrong, and there were only three to choose from: Oliver, the cable or the brass. Whom would you ask first?
+## Nobody in the list is useless
 
-"Brass doesn't change its mind," said Alice. "Perhaps it was three times three *times* something."
+Alice had a worry from the chapter about bricks and worlds. A list of vectors can contain one that is a mixture of the others and adds nothing new. Must one check this for orthonormal vectors too?
 
-Oliver did the sum again. He did it on paper, and then he did it backwards. Clara measured the cable, and it was five metres long to the width of a finger. William went over the notches with his rule, and there was nothing wrong with any of them.
+If one of them were a mixture of the others, we could bring everything to one side and get a mixture that gives nothing, although not all its numbers are $0$. So suppose that some mixture gives nothing: $c_1\mathbf q_1+c_2\mathbf q_2+c_3\mathbf q_3=\mathbf 0$. Ask it the question of $\mathbf q_1$. On the left only $c_1$ is left, and on the right is $0$. So $c_1=0$, and in the same way all the others are $0$. No vector of the list is a mixture of the others: they are independent. In a space with $n$ dimensions, $n$ independent vectors are a basis, which means that their mixtures reach every place in exactly one way (Chapter 5). So any $n$ orthonormal vectors there are an **orthonormal basis**, and every place has its coordinates. For vectors that are only orthogonal it is just as true, provided that none of them is $\mathbf 0$.
 
-"So everybody is right," said William, "and it doesn't fit. I know that from building."
+## The longest thing in the box
 
-Oliver sat down on the floor. He was fairly sure that he was not stupid. He was so sure of it that he began to look for the other place where the mistake could be.
+William keeps his sticks in a box in the shed. It is $1$ metre wide, $2$ long and $2$ high. What is the longest stick that fits into it, from one corner to the corner farthest away? The three edges are orthogonal, so all the mixed products are $0$, and only the squares are left:
 
-"My sum is right," he said slowly. "But it never said that it works for *all* roads. It works if you walk three, and turn a corner like the corner of a book, and then walk four." He put his notebook down at the nail, with one edge along the front strip.
+$$1^2+2^2+2^2=9=3^2$$
 
-The other strip did not run along the other edge. It leaned over, and a good deal too.
+![Figure 6. Pythagoras twice: first across the floor of the box, then up to the far corner.](figs/06-en.svg)
 
-"Nobody has measured *that*," said Oliver.
+The stick is $3$ metres long. This is Pythagoras for three directions, and it works for any number of them. With orthonormal rulers you can always read a length from the coordinates. The frog shows it too: $2^2+(-1)^2=5$ on the crooked corner, and $2^2+1^2=5$ from east and north.
 
-## Who tidied up?
+## A matrix that carries its certificate
 
-They had looked at each metre of the brass, and not one of them had looked at the angle.
+If the rulers are the columns of a matrix $Q$, then the rows of the transpose $Q^{\mathsf T}$ are the same rulers lying down, because transposing makes columns into rows (Chapter 3). Each number in the product $Q^{\mathsf T}Q$ is one ruler times one ruler. So this product is just the table of the certificate, and for orthonormal columns it is the identity matrix $I$, with $1$ on the diagonal and $0$ everywhere else. The product $Q^{\mathsf T}\mathbf v$ asks all the questions about $\mathbf v$ at once.
 
-"One of the strips has slipped," said Alice. She was red in the face, because she had just remembered the stool. "But which one?"
+![Figure 7. The table of products is a product of matrices, and the coordinates of the frog are one too.](figs/07-en.svg)
 
-William knelt down. The strip that went to the back had eight screws in it, and all eight were tight. The one along the front had no screws at all. It hung on the nail only, and he could push it round with one finger, like the hand of a clock.
+## The road so far
 
-"Somebody laid the carpet," he said, "and here was a strip that ran crooked over the stage. So they took out the screws and put it nice and straight, along the front. People are like that. They can't leave a thing crooked, even when it's right."
+Now the plank. William laid the iron corner at the post, with its first ruler along the bank as before. Even now nobody had to hold a tape over the water. The four metres of the jetty go $4\cdot\tfrac12=2$ metres along the bank and $\sqrt{4^2-2^2}=\sqrt{12}\approx3.46$ metres straight out. So the new numbers of the duck house were $3+2=5$ and $3.46$. Their squares are $25$ and $12$, their sum is $37$, and the plank must be $\sqrt{37}\approx6.08$ metres long. He sawed a new one, with a hand's breadth more for the doorstep. It lay there without a sound, and the ducks went over it one after another, as if it had always been there.
 
-"Then where was it before?" said Clara. "I have cut five metres now."
+![Figure 8. The same duck house, measured with rulers at a right angle. Now Pythagoras gives the true length.](figs/08-en.svg)
 
-And Oliver, who had five metres of cable in his hand, looked at the cable.
+![Figure 9. From two good rulers to coordinates without a system of equations.](figs/09-en.svg)
 
-"It isn't too short," he said. "It's the only thing here that is right."
-
-He saw it all at once, and he talked so fast that William had to ask him to begin again. You go three along the loose strip. From there you go four in the direction of the one with the screws. If the strips are square to each other, then you are five metres from the nail. If they are not, then you are not. So you turn the loose strip, and the chalk cross goes with it, until the end of the cable lies on the cross. Then stop. There is your right angle, and nobody had to measure an angle.
-
-They did it so. William turned the strip, a hand's breadth at a time, and Alice went four steps from the third notch and called out. The cross came nearer and nearer. When the strip pointed down towards the first row of chairs, on the right, the cable lay on the cross, and there was nothing left over.
-
-"There are two places," said Alice.
-
-"What?"
-
-"If you turn the strip half way round, so that it points to the back on the left, it is five metres too. That is square on the other side. The cable can't tell the one from the other."
-
-They tried it, and she was right. So for a moment they had one strip and two right angles. It was William who settled it. On the left side the boards were smooth. On the right side he wiped the dust away with his sleeve, and under the strip were eight small holes, in a row, each one exactly below its hole in the brass.
-
-![Figure 2. The cable is the judge. The loose strip turns about the nail and takes the cross with it. Only at two places is the cross five metres from the nail.](figs/2-swing.svg)
-
-## Where does the stool live?
-
-"It's crooked now," said Clara. "To the wall, I mean."
-
-"The wall doesn't matter," said Oliver. "They only have to be square to *each other*."
-
-Alice went back to her stool. She wanted to know something, and she did not say what it was. She stretched her string from the stool to the one strip, square on, and read the notch. *One.* She did the same with the other. *Two.* Then she stood at the nail, went one along the one strip and two in the direction of the other, with her eyes shut, and put out her hand.
-
-Her hand was on the stool.
-
-"This morning I did just the same," she said, "and I came out over there, by the curtain."
-
-"What did you do, exactly?" asked the professor, who knew it perfectly well.
-
-"I asked each strip alone. *How far along you is the stool?* I looked at its shadow, one could say. And today each strip tells me the truth, without asking the other one."
-
-"And this morning?"
-
-Alice thought. "This morning they leaned. When I went along the one, I was moving along the other as well, a bit, and I didn't know it. So I counted that bit twice."
-
-"The Wave string heard a little of the March," said Oliver.
-
-![Figure 3. In the morning the strips lean, and the two shadows of the stool, two and two, lead to the wrong place. Square strips have the shadows one and two, and these are the steps.](figs/3-stool.svg)
-
-You could have found the stool in the morning too. There is always one way to walk along the one and then along the other. But to find it you would have had to ask both strips at once, and that means two equations with two unknowns. Now it was only two shadows. "I'd like to have a hundred rulers like that," said Alice, and she meant it.
-
-Just then the big door opened, and Thomas the postman came down between the chairs with a card from Edmund. (*Do you need a mast? I have a mast. E.*) He listened to the whole story, and he was not surprised at all. In his trade everybody knew that, he said. He sang it while he looked for his pencil.
-
-::: verse
-| One long is the first, and one long is the second,
-| and square to each other they lie.
-| So drop me one shadow on each, and you've reckoned
-| my street and my number. Goodbye!
-:::
-
-Now take the loose strip yourself. The cable is five metres long, and it does not lie.
-
-::: {.play #loose-strip}
-![](figs/play-still.svg)
-
-**The loose strip.** Turn the strip until the cable reaches the cross. Then choose other steps, and compare them with the two shadows. On paper: draw one line and a point three along it, go four on in another direction, and measure how far you are from the start. It is five only if you turned a square corner.
-:::
+Oliver put the certificate for two on Professor Abel's desk, because he wanted a signature. The professor signed it, laid his pencil on the sheet of paper, and then stood the pencil on its end. Two rulers were enough for the whole sheet. But the pencil pointed to a place that neither of them could reach. What is there outside a sheet of paper, and how large is it?
 
 ## The mathematical secret
 
-The two strips now keep all that one can ask from a ruler. We call them $\mathbf q_1$ and $\mathbf q_2$, one metre of each. In a list like this, each one has the length $1$, and any two of them are at a right angle:
+> The vectors $\mathbf q_1,\dots,\mathbf q_k$ are **orthonormal** when $\langle\mathbf q_i,\mathbf q_i\rangle=1$ for each $i$, and $\langle\mathbf q_i,\mathbf q_j\rangle=0$ for $i\ne j$.
+>
+> **They are independent.** If there are $n$ of them in $\mathbb R^n$, they are an orthonormal basis.
+>
+> **Coordinates:** if $\mathbf v=c_1\mathbf q_1+\dots+c_k\mathbf q_k$, then $c_i=\langle\mathbf q_i,\mathbf v\rangle$.
+>
+> **Pythagoras:** then also $\|\mathbf v\|^2=c_1^2+\dots+c_k^2$.
+>
+> **Only orthogonal, and none is zero:** $c_i=\dfrac{\langle\mathbf w_i,\mathbf v\rangle}{\langle\mathbf w_i,\mathbf w_i\rangle}$.
+>
+> **As a matrix:** if the columns of $Q$ are orthonormal, then $Q^{\mathsf T}Q=I$, and the coordinates are $Q^{\mathsf T}\mathbf v$.
 
-| Multiplied by | $\mathbf q_1$ | $\mathbf q_2$ |
+The small letters $i$ and $j$ are the numbers of the rulers, so $\mathbf q_i$ is "ruler number $i$". The sign $\mathbb R^n$ is the space of all lists of $n$ real numbers. The raised $\mathsf T$ means that the rows and the columns of the matrix change places.
+
+## Alice's notebook
+
+| Idea | Picture to remember | What it is for |
 |---|---|---|
-| $\mathbf q_1$ | $1$ | $0$ |
-| $\mathbf q_2$ | $0$ | $1$ |
+| Orthonormal | A table with 1 on the diagonal and 0 beside it | Know which rulers one can trust |
+| Coordinate | The shadow of the frog on one ruler | Find a place without solving equations |
+| Orthogonal, not of length 1 | The same question, then a division | Use longer vectors too |
+| Independent | Each vector answers for itself only | Be sure of a basis |
+| Pythagoras | The long stick in the box | Read a length from the coordinates |
+| $Q^{\mathsf T}Q=I$ | A matrix that carries its certificate | Do all the checks in one product |
 
-Such a list is called **orthonormal**. If you can reach every place with it, it is an **orthonormal basis**. On the stage it is $\mathbf q_1=(\frac45,-\frac35)$ and $\mathbf q_2=(\frac35,\frac45)$, where the first number goes along the front and the second goes to the back.
+## Think about it
 
-If a place $\mathbf v$ is $c_1\mathbf q_1+c_2\mathbf q_2$, multiply both sides by $\mathbf q_1$. On the right the first part gives $c_1\cdot1$ and the second gives $c_2\cdot0$. So the steps are the shadows:
+1. Are $(1,1)$ and $(1,-1)$ orthonormal? If not, how can one repair them?
+2. The iron corner with $\mathbf q_1=(\tfrac35,\tfrac45)$ and $\mathbf q_2=(-\tfrac45,\tfrac35)$ still lies on the grass. A duck sits at $(5,0)$. What are its coordinates, and does Pythagoras agree?
+3. A vector has the coordinates $1$, $2$, $2$ and $4$ for four orthonormal vectors in a space that nobody can draw. How long is it?
 
-$$\mathbf v=\langle\mathbf v,\mathbf q_1\rangle\,\mathbf q_1+\langle\mathbf v,\mathbf q_2\rangle\,\mathbf q_2$$
-
-For the stool, $\mathbf v=(2,1)$, this is $2\cdot\frac45-1\cdot\frac35=1$ and $2\cdot\frac35+1\cdot\frac45=2$. Two small sums have done the work of two equations.
-
-And the sum of Oliver is now allowed, for each place and in each number of dimensions:
-
-$$\lVert\mathbf v\rVert^2=c_1^2+c_2^2$$
-
-There is one more thing that Alice noticed later, in the bath. If all the arrows of a list are at right angles to each other, then none of them can be a mixture of the others. Its shadow on each of the others is nought, and a mixture of noughts has no length. So arrows that stand square, and are not zero, are always independent.
-
-## Try it at home: a corner without a set square
-
-Take a string and tie knots into it at the same distance, twelve gaps in all, and tie the ends together. Hold it with a friend so that the sides have three, four and five gaps. The corner between three and four is a right angle. Hold it against a door, and then against a shelf that you have put up yourself.
-
-## Puzzles
-
-1. Clara puts a lamp at $(1,7)$. How far along each strip is it? Check the answer with its distance from the nail.
-2. Another workshop sells the two rulers $(1,1)$ and $(1,-1)$. They are square to each other. Why are they still not perfect, and how would you mend them?
-3. With the rulers of puzzle 2, not mended, find the address of $(5,1)$. You may still use shadows, but you must divide by something.
-4. A cat sits five along the one strip and twelve along the other. How far is it from the nail?
-
-::: answers
-**1.** $1\cdot\frac45-7\cdot\frac35=-3.4$ and $1\cdot\frac35+7\cdot\frac45=6.2$. The minus means that you must go backwards from the nail. Check: $3.4^2+6.2^2=11.56+38.44=50=1^2+7^2$. **2.** Each has the length $\sqrt2$ and not $1$. Divide each by $\sqrt2$. **3.** Multiply by the ruler, and divide by the ruler times itself: $\frac{5+1}{2}=3$ and $\frac{5-1}{2}=2$. Check: $3(1,1)+2(1,-1)=(5,1)$. **4.** $25+144=169$, so it is $13$ metres. The strips must be long.
+::: {.answers}
+**Answers.** 1. No. They are at a right angle, since $1-1=0$, but each has the length $\sqrt2$. Divide both by $\sqrt2$. 2. The answers are $\tfrac35\cdot5=3$ and $-\tfrac45\cdot5=-4$. And $3^2+(-4)^2=25=5^2$, so Pythagoras agrees. This time three and four do make five. 3. $1+4+4+16=25$, so its length is $5$.
 :::
 
-## Where the story is not quite true
+## History notes
 
-A strip that is a metre long to the hair is a metre long on one day only. Brass grows when it gets warm. A string and a pair of eyes will not find the notch *exactly* either. And the stage slopes a little, as you will hear tomorrow, so "five metres" means five metres along the boards.
+**A normal corner.** The Latin word "norma" could mean the square with which carpenters and masons make right angles. It could also mean the right angle itself, or a standard, something that others must follow. Mathematics has kept both sides. A "normal" line stands at a right angle, and a "normal" vector in the word "orthonormal" has the standard length $1$. The iron square of William and the certificates of his rulers come from one word.
 
-## On the landing
+*Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", letter N, MacTutor, University of St Andrews.*
 
-By the evening William had put eight new screws into eight old holes. On the boards was a fresh cross, 4.8 metres to the right of the nail and 1.4 to the back. It was not a place that anybody would have chosen. It was not in the middle, and it was not straight in front of anything.
+**A metre in the wall.** In 1791 the Academy of Sciences in Paris chose a new unit: one ten-millionth of the distance from the North Pole to the equator. People had to get used to it, so between 1796 and 1799 sixteen metres of marble were put up in public places in Paris. Anybody could compare a ruler with them. One of the two that remain is in the wall at 36, rue de Vaugirard. Such a stone can promise the length of one ruler, and the angle between two rulers is left to the builder.
 
-Eleanor carried her stool there herself. She sat down in front of a piano that was not there yet, held her hands over the keys that were not there either, and listened to the empty hall for a while.
-
-"Yes," she said. "Here."
-
-"Second line," said Oliver, who had the sheet. "*The mast square to the floor.*"
-
-"That is the easy one," said William, and he took a plumb line out of his pocket and hung it from his hand. He laid the chalk down on the boards, so that he had both hands free.
-
-The chalk thought for a moment. Then it began to roll. It rolled down the stage, slowly at first, past the nail and past Euclid, and it fell over the edge into the first row.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Somebody was wrong · The rope of the Egyptians**
-
-You can read in many books that the builders of Egypt made their right angles with a rope of twelve equal parts, held as a triangle of three, four and five. The rope works, as you know now. But no old text says that they used it for this. It was a guess, made by the historian Moritz Cantor in his great history of mathematics in 1880. He knew that the surveyors of Egypt worked with ropes and were called after them, and so he thought that they did it like this. Other books repeated the guess, and after a while they forgot that it was one.
-
-*Source: R. Cooke, The History of Mathematics: A Brief Course, the chapter on Egyptian geometry.*
-:::
-
-::: card
-**Go and see · A metre in the wall**
-
-In 1791 the French Academy of Sciences proposed a new measure that no king had made: the metre, one ten-millionth of the way from the North Pole to the equator. But nobody can hold a stick against the way to the equator. So between 1796 and 1799 sixteen metres of marble were fixed to houses in Paris, and merchants and citizens could check their sticks there. Two of them are left. One is on the wall of 36 rue de Vaugirard, across the road from the Luxembourg Garden. Put your arm against it.
-
-*Source: E. Sheridan, "The Last Meter: A Hidden Monument in Paris", Bonjour Paris, 2025.*
-:::
-
-::: links
-**Next tale:** 10.3, *The World outside a World*. A mast must stand square to a floor that is not flat.
-
-**Look back:** 5.5, *The Postman with Two Maps*, where one place has two addresses, and 1.4, *The Man Who Pulled for Nothing*, where arrows had shadows for the first time.
-
-**A postcard from the station S16** (The Surveyor's Garden): *"Dear Oliver, we make forty right angles a day with one string and two pegs. If you find an old one lying about, please send it back. Edmund & Sons, Garden Branch."*
-
-**A postcard from the station N7** (The Ocean of Functions): *"Dear Alice, you wanted a hundred rulers, all square to each other. Here nobody has ever counted them to the end. Bring a boat."*
-
-**In the Math3 Handbook:** A1, section 10.2, definitions `def:orthogonal-set` and `def:orthonormal`, theorem `thm:orthogonal-independent`, and propositions `prop:orth-coordinates` and `prop:orth-parseval`.
-:::
+*Source: E. Sheridan, "The Last Meter: A Hidden Monument in Paris", Bonjour Paris.*

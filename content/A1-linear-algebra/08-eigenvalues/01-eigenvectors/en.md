@@ -1,227 +1,190 @@
 ---
 title: The Arrow That Would Not Turn
+form: 2
 ---
 
-::: riddle
-| When all the land is pushed and pulled
-| I keep the road I know.
-| Find all of us, and you can tell
-| where everything will go.
+The town council had asked for a map that would never tear, so the printer printed one on rubber. Then he hung it up to dry by its top right corner, went away for the winter, and forgot it. All winter the map hung there and thought about nothing, and its own weight pulled it longer and longer from corner to corner. In spring they laid it on a table in Professor Abel's factory, the red brick shed at the end of the lane. It was three times as long from corner to corner as it had been, and the rubber was too old to go back.
 
-*Chapter 8. The Week after the Storm*
+Oliver did not know this. He wanted buns. Under the map was printed "One inch is one street", so he laid his ruler on the rubber. From the town hall to the bakery it was two inches east and one inch north. He walked two streets east and one street north, and looked up. He was standing in the duck pond.
+
+Nobody should be met in such trousers, so he decided to go home by train. By his ruler the station was three streets east and three streets north. He set out to the north-east, and came to the station after one third of the way.
+
+Now this was odd. The map was wrong about the bakery, wrong about the post office and very wrong about the pond. It was wrong about the station too, but only about the distance. The direction was perfectly right. How can a map that is stretched out of shape still be right about one street? And is there any other street like it?
+
+## What the winter did to the arrows
+
+Alice put the true map beside the rubber one. On both maps she drew an arrow from the town hall to each place and measured it with the same ruler. An arrow is written with two numbers, the inches to the east and the inches to the north. South counts as minus.
+
+![Figure 1. The true map and the rubber map, at the same scale. The dotted squares are one inch wide on both, because Oliver's ruler did not stretch. The square town has become a long diamond.](figs/01-en.svg)
+
+| Place | True arrow | Arrow on the rubber map | What happened |
+|---|---:|---:|---|
+| Bakery | (1, 0) | (2, 1) | It turned |
+| Post office | (0, 1) | (1, 2) | It turned |
+| Duck pond | (2, 1) | (5, 4) | It turned |
+| Station | (1, 1) | (3, 3) | 3 times as long, same direction |
+| Old bridge | (1, −1) | (1, −1) | Nothing at all |
+
+There was the reason for the wet trousers. The rubber bakery was at $(2,1)$, and in the true town that is the place of the pond.
+
+The rubber had stretched evenly, so the first two lines of the table decide all the others. A place that is $x$ inches east and $y$ inches north goes to $x$ times $(2,1)$ plus $y$ times $(1,2)$. Written as a **matrix**, a table whose columns say where $(1,0)$ and $(0,1)$ land (see tale 3.1), it looks like this:
+
+$$A=\begin{pmatrix}2&1\\1&2\end{pmatrix},\qquad A\begin{pmatrix}x\\y\end{pmatrix}=\begin{pmatrix}2x+y\\x+2y\end{pmatrix}$$
+
+Alice called the winter a machine: you put in the true arrow $\mathbf v$, and the rubber arrow $A\mathbf v$ comes out.
+
+::: {.verse}
+**The Boy Who Trusted Rubber**
+
+| He had a map, he had a hat,
+|     He had a bag for bread,
+| And all he got in place of that
+|     Was pondweed on his head.
+|
+| "The baker's shop," he told a drake,
+|     "Is written here, you see."
+| The drake replied, "There's some mistake.
+|     There's no one here but me."
+|
+| "Then not one street," the boy complained,
+|     "On all this map is true!"
+| "There's one," the dripping drake explained.
+|     "The station's. Off with you!"
 :::
 
-::: sofar
-**The story so far.** Behind the smallest door in Edmund's shop, Oliver and Alice have found the hall of gates, and they have learned to tell from one number how much a gate makes a field grow. They have still not reached the garden on the far bank. And now there has been a storm.
-:::
+## An arrow that keeps to its line
 
-In the night a great storm had crossed the town. By morning there were broken branches all over the road, and the weathervane on Professor Abel's roof was still spinning, although there was no wind. A dozen small boats had torn loose. They lay far out in the bay, and the odd thing was that they lay almost in a row.
+The pull went from corner to corner, and that is why most streets turned. Take the way to the pond. It runs partly along the pull and partly across it. The part along the pull became three times as long, and the part across stayed as it was, because this rubber grew longer without growing thinner. When one part of an arrow grows and the other does not, the arrow leans over towards the part that grows.
 
-"Somebody has tidied them," said Alice.
+The street to the station has no part across. It runs straight along the pull, so there is nothing to make it lean. The street to the bridge has no part along the pull. It was not touched.
 
-"In a storm?" said Oliver.
+![Figure 2. Each true arrow is dashed, and its rubber arrow is orange. Three of them lean towards the pull. Two stay on their own lines.](figs/02-en.svg)
 
-There was no time to think about it.
-
-They ran across to ask if the professor needed any help. He did. It was not because of the storm. It was because of the cat.
-
-In the middle of the laboratory stood a square wooden frame with a white rubber sheet stretched across it. The professor had stayed up late to draw twenty-four arrows on the sheet, all starting from the centre, as even as the spokes of a wheel. At about two in the morning there had been a loud clap of thunder, and Euclid had run through the ink.
-
-"So now we have twenty-four arrows," said the professor, "and seven paw prints."
-
-Euclid sat on top of the cupboard and studied the view from the window. He did not look like somebody who was involved.
-
-![Figure 1. The rubber sheet that morning: the professor's twenty-four arrows and Euclid's seven paw prints.](figs/1-frame.svg)
-
-"What does this machine do?" asked Alice.
-
-The professor took hold of the crank. Two opposite corners of the sheet were pulled apart, while pegs held the other two in place. The squares slowly became diamonds, and the arrows began to move.
-
-"I see," said Oliver. "It is a machine for turning arrows. If you pull the whole sheet, then everything on it has to turn. No arrow can escape."
-
-"Are you sure?"
-
-"I bet a week of washing-up."
-
-The professor did not bet. He only took a piece of chalk and wrote on the blackboard: *Oliver: no arrow can escape.* He had a habit of writing down things that people were sure of. They often came in useful later.
-
-## Oliver looks for proof
-
-He began with an arrow that pointed east, one step long. It went in as $(1,0)$ and came out as $(2,1)$: longer, with its nose lifted by almost 27 degrees.
-
-The arrow that pointed north went in as $(0,1)$ and came out as $(1,2)$. It leaned well over to the east.
-
-"If you know those two, you know the machine," said the professor. "Every arrow is made of an east part and a north part. The machine changes each part and adds them together again."
-
-"And every arrow turns," added Oliver, who felt that this was worth repeating.
-
-He could have stopped there and gone to breakfast. But then he thought of a game. He took the arrow that had just come out and put it back in. Then he did it again. Alice sat beside him and wrote down the direction each time.
-
-| Times through the machine | 0 | 1 | 2 | 3 | 4 | 5 |
-|---|---|---|---|---|---|---|
-| Direction (degrees) | 0 | 26.6 | 38.7 | 42.9 | 44.3 | 44.8 |
-
-![Figure 2. The same arrow after each trip through the machine, drawn shorter so that it fits on the page. It turns less each time.](figs/2-chase.svg)
-
-"That's odd," said Oliver. "It still turns, but a little less each time. It is as if somebody in the northeast were calling it home."
-
-"Who?" asked Alice.
-
-Nobody could answer that, so the question stayed in the room.
-
-## Alice stops trying things
-
-Alice looked at the row of numbers for a long time.
-
-"It keeps going towards 45 degrees and it never arrives," she said. "So what happens if we put an arrow there to begin with?"
-
-She drew the arrow $(1,1)$ and turned the crank. The arrow that came out was $(3,3)$. It was three times as long, and it had not turned by a hair.
-
-The room was silent. Oliver looked at the blackboard, and then at the pile of dishes.
-
-"One arrow has escaped," said the professor. "Is there another?"
-
-This time it was Euclid who answered. To be exact, it was one of his seven paw prints. The professor turned the crank once more, slowly, and six of the prints slid away, each in its own direction. The print in the lower right corner stayed exactly where it was, as if neither the storm nor the machine had anything to do with it.
-
-Alice drew an arrow from the centre of the sheet to that paw print. It was the arrow $(1,-1)$. She sent it through the machine and got back $(1,-1)$. It had not turned, or grown, or shrunk.
-
-![Figure 3. Before and after the crank is turned. The blue arrow is three times as long. The red arrow, and the paw print at its tip, have not moved at all. Every other arrow has changed direction.](figs/3-before-after.svg)
-
-"So there are two ways to escape," said Alice. "One arrow escapes because it is pulled in exactly the direction that it was going anyway. The other escapes because nobody is pulling it."
-
-Oliver was not ready to give in. He tried an arrow that was only one degree away from the red one. The first time it turned by just 2 degrees, and he was secretly pleased. After the seventh time it had run all the way round to the other side, and was less than 2 degrees from the blue one.
-
-Now it is your turn at the crank.
-
-::: {.play #rubber-sheet}
-![](figs/play-still.svg)
-
-**Professor Abel's laboratory.** Drag the dark arrow to change its direction. The pale arrow is what comes out of the machine. On paper or on an e-reader, use Figure 3 and a protractor.
-:::
-
-Professor Abel opened Oliver's notebook and wrote one sentence in it:
-
-> *To understand a machine, do not look at the arrows that it turns. Look for the arrows that it cannot turn.*
-
-## The mathematical secret
-
-The professor's machine can be written down with four numbers. The first column is where the east arrow goes, and the second column is where the north arrow goes:
-
-$$A=\begin{pmatrix}2&1\\1&2\end{pmatrix}$$
-
-A vector $\mathbf v$ that is not zero is called an **eigenvector** of $A$ if the machine only multiplies it by a number:
+An arrow like the last two is called an **eigenvector** of the machine. After the machine it lies on the same line as before, and only its length has been multiplied by a number. This number is called the **eigenvalue** and is written $\lambda$, the Greek letter lambda:
 
 $$A\mathbf v=\lambda\mathbf v$$
 
-The number $\lambda$ is called its **eigenvalue**. The word *eigen* is German and means "own": the arrow keeps to a road of its own.
+The left side is a machine with four numbers at work. The right side is one multiplication. For this one arrow they do the same thing. For the station $\lambda=3$, and for the bridge $\lambda=1$. "Eigen" is a German word that means "own", so these are the machine's own arrows.
 
-Today's machine has two eigenvalues: $\lambda=3$ for the arrow $(1,1)$, and $\lambda=1$ for the arrow $(1,-1)$. In other machines, $\lambda$ has other stories to tell.
+To test an arrow you need not measure any angle. Put it through the machine once, and see whether both entries were multiplied by the same number. For the pond, $(2,1)$ went to $(5,4)$. The first entry became $2.5$ times as large and the second $4$ times, so the way to the pond is not an eigenvector. If an entry is $0$, it must stay $0$, because every multiple of $0$ is $0$, and then the other entry gives the factor. The bakery fails here: $(1,0)$ went to $(2,1)$, and its $0$ became $1$.
 
-| Eigenvalue | What happens to the arrow |
-|---|---|
-| $3$ | It becomes three times as long |
-| $1$ | Nothing |
-| $\tfrac12$ | It shrinks to half its length |
-| $0$ | It disappears |
-| $-1$ | It turns back, but stays on its old road |
+Oliver went round the whole circle to look for more. He put in arrow after arrow, all of the same length.
 
-"And the arrow with no length?" asked Oliver. "That one never turns either. I think I should get a point back for it."
+![Figure 3. Twelve arrows of the same length, before and after. The circle becomes a long ellipse, and only the arrows on the two dashed lines keep their line.](figs/03-en.svg)
 
-"That arrow escapes from every machine," said the professor, "so it can tell us nothing about any of them. That is why nobody counts it."
+Every other arrow has some part along the pull and some part across, so it turned a little. This machine has two such lines and no more.
 
-## Two arrows that know the future
+## What the number says
 
-"But what are they good for, once you have found them?" asked Oliver.
+The number $\lambda$ tells you what happens to life in that street. If $\lambda$ is greater than $1$, everything in it moves farther out. If $\lambda=1$, nobody notices anything. If $\lambda$ is between $0$ and $1$, the street gets shorter. The other two cases are less polite. If $\lambda=0$, the whole street is squashed into the town hall. If $\lambda$ is negative, each house lands on the opposite side of the town hall. Such an arrow points backwards, but it is still on its own line, so we count it as an eigenvector.
 
-The professor wrote the east arrow as a sum of the two special ones:
+![Figure 4. One arrow and six eigenvalues. The blue arrow goes in, and the orange one comes out on the same line.](figs/04-en.svg)
 
-$$(1,0)=\tfrac12(1,1)+\tfrac12(1,-1)$$
+Oliver had more good arrows than he thought. The station is at $(1,1)$, but there is also a hatter at $(2,2)$, and he went to $(6,6)$, three times as far out. A machine of this kind treats a long arrow and a short one alike: if $\mathbf v$ is made $c$ times as long before the machine, the result is $c$ times as long after it. The reason is in the formula: if $x$ and $y$ are both $c$ times as large, then so are $2x+y$ and $x+2y$.
 
-Each trip through the machine makes the first part three times as long and leaves the second part alone. So after ten trips the first part has been multiplied by $3^{10}=59{,}049$:
+$$A(c\mathbf v)=c\,A\mathbf v=c\lambda\mathbf v=\lambda(c\mathbf v)$$
 
-$$\tfrac12\cdot 59{,}049\,(1,1)+\tfrac12(1,-1)=(29{,}525,\ 29{,}524)$$
+So every multiple of an eigenvector, except the one with $0$, is an eigenvector with the same $\lambda$, and one good arrow gives us its whole street.
 
-Oliver checked this by turning the crank ten times. It took him almost an hour. It had taken the professor half a minute.
+![Figure 5. The street to the station. Every house in it has the same eigenvalue 3, also the houses on the other side of the town hall.](figs/05-en.svg)
 
-"And now you can answer Alice's question," said the professor. "Who was calling Oliver's arrow?"
+There is one arrow that we must send away, and it is the arrow of length zero. A man who never leaves the town hall finds every map correct, and for the same reason he can tell you nothing about maps. For the zero vector $A\mathbf 0=\lambda\mathbf 0$ is true with every $\lambda$ you like, so it would make every number an eigenvalue. Therefore an eigenvector must not be zero. The *number* $\lambda$, however, may well be $0$, as we saw in the squashed street.
 
-The children looked at the two parts on the blackboard. One part grew three times as long each time, and the other stood still. Soon, beside the first, the second was too small for anybody to see.
+## Do all machines have such a street?
 
-"The blue arrow," said Alice. "It wasn't calling. It was just growing faster."
+By now Oliver was sure that every machine hides two good streets. The professor put four more machines on the table.
 
-## Try it at home: the sliding cards
+![Figure 6. Four machines. The dashed lines are the lines that stay. A quarter turn has none.](figs/06-en.svg)
 
-Take a pack of cards or a thick pile of paper. Draw a star of eight arrows on the *side* of the pile. Push it gently so that the whole pile slides over. Which arrows keep their direction?
+| Machine | Lines that stay | Eigenvalues |
+|---|---|---|
+| Mirror in the floor | The floor, and the line straight up | 1 and −1 |
+| Shadow at noon | The floor, and the line straight up | 1 and 0 |
+| Sideways push of a pile of paper | The bottom edge | 1 |
+| Quarter turn | None | None among the ordinary numbers |
 
-![Figure 4. The pile before and after the push. Each layer slides by an amount that is proportional to its height.](figs/4-cards.svg)
+In the mirror a pole that stands up hangs down, so its $\lambda$ is $-1$. At noon, on a day when the sun stands straight overhead, the shadow of that pole is one point, so its $\lambda$ is $0$. That machine can never be undone, because nobody can tell from one point how high the pole was. In general, a square matrix, that is, one with as many rows as columns, has the eigenvalue $0$ exactly when it has no **inverse**, no machine that undoes it (see tale 3.3). If some arrow lands on zero, where the zero arrow lands too, nobody can send both back. That nothing else spoils the way back comes out in tale 8.2.
 
-Only the arrows that lie along the cards. This machine has one road that does not turn, and not two. The number of roads depends on the machine.
+A pile of paper that is pushed sideways keeps only its bottom edge, since every other line leans over. A quarter turn swings every arrow through a right angle, so no arrow stays on its line.
 
-## Puzzles
+## Why anybody looks for them
 
-1. A record turns by exactly a quarter of a circle. Which arrows on it keep their direction?
-2. What if it turns by exactly half a circle?
-3. A mirror stands along the east-west line. Which arrows have the eigenvalue $1$, and which have $-1$?
+When you know such an arrow, you know it in many machines at once. Suppose the rubber map is stretched a second time in the same way. The station street is made $3$ times as long, and then $3$ times as long again. In the table $A^2$ means that the machine $A$ is used twice, and $I$ is the machine that changes nothing.
 
-::: answers
-**1.** None. But that is not the end of the story: see tale 8.6. **2.** All of them, with the eigenvalue $-1$: each arrow turns back along its own road. **3.** The arrows east and west lie along the mirror and have the eigenvalue $1$. The arrows north and south are flipped over and have the eigenvalue $-1$.
+| Machine | What it does to the station arrow | Its eigenvalue |
+|---|---|---:|
+| $A$, one winter | (1, 1) → (3, 3) | 3 |
+| $A^2$, two winters | (1, 1) → (3, 3) → (9, 9) | 9 |
+| $A+I$, the rubber arrow plus the true one | (1, 1) → (3, 3) + (1, 1) = (4, 4) | 4 |
+| $A^{-1}$, the winter undone | (3, 3) → (1, 1) | 1/3 |
+
+After a hundred winters the arrow is $3^{100}$ times as long, and nobody has to multiply a hundred matrices to know it. This works because the arrow stays on its line, where a machine is only a number.
+
+Take a globe and turn it about its axle. The towns are carried round, but the arrow from the centre to the North Pole stays exactly where it is. It is an eigenvector with $\lambda=1$. So when we have the matrix of a turn in space and want to find the axle, we look for the arrow with the eigenvalue $1$.
+
+![Figure 7. A turn of a globe. The arrow to the town moves, and the arrow along the axle has the eigenvalue 1.](figs/07-en.svg)
+
+Engineers ask the same question about a loaded beam of concrete. In most directions a small piece of it is pulled askew by its neighbours. The directions in which it is pulled straight apart are the eigenvectors of a matrix that describes the forces there. Concrete tears easily, so steel bars should run along the strongest of these pulls.
+
+## The road so far
+
+![Figure 8. From an arrow to its eigenvalue.](figs/08-en.svg)
+
+The council decided to keep the rubber map, since it was right about two streets: the one to the station and the one to the bridge. A line of small print was added in the corner:
+
+::: {.verse}
+**Small Print for a Rubber Map**
+
+| Pull at a map: most arrows swing,
+| But some just lengthen, like a string.
+| One number tells you what was done:
+| It's more than one, or less than one,
+| Or nothing left, or facing back,
+| But always on the selfsame track.
+| If one holds straight, then all the rest
+| Along its street will stand the test.
+| A quarter turn, though, you will find,
+| Leaves no such street of any kind.
 :::
 
-## Where the story is not quite true
+Alice was not content. They had found the good streets only because Oliver had been in a hurry to leave the town. A new machine has no railway station. Must we try every direction round the circle, one by one, or is there a way to make the arrows give themselves up?
 
-Real rubber that is pulled one way gets narrower the other way, which is why the professor needs pegs for the other two corners. And today's two special arrows are at a right angle, but only because the four numbers of this machine are symmetric. Most machines are not like that. Chapter 12 tells that story.
+## The mathematical secret
 
-## On the landing
+> Let $A$ be a square matrix. A vector $\mathbf v\ne\mathbf 0$ with $A\mathbf v=\lambda\mathbf v$ is an **eigenvector** of $A$, and the number $\lambda$ is its **eigenvalue**.
+>
+> **Multiples:** if $c\ne0$, then $c\mathbf v$ is an eigenvector with the same $\lambda$.
+>
+> **Zero:** the vector $\mathbf v$ must not be $\mathbf 0$. The number $\lambda$ may be $0$, and this happens exactly when $A$ has no inverse.
+>
+> **Related machines:** if $A\mathbf v=\lambda\mathbf v$, then $A^k\mathbf v=\lambda^k\mathbf v$ and $(A+cI)\mathbf v=(\lambda+c)\mathbf v$. If $A$ has an inverse, then $A^{-1}\mathbf v=\dfrac1\lambda\mathbf v$.
 
-That evening Oliver did the washing-up. Euclid was given a fish as a reward. It was not one that the professor had caught. Since a week is long, Oliver had made himself a song.
+Read $A\mathbf v=\lambda\mathbf v$ aloud as "the machine $A$ does to $\mathbf v$ what the number $\lambda$ does". As before, $I$ changes nothing, and $A^k$ means that $A$ is used $k$ times. The matrix must be square, because an arrow can only be compared with its result if both have the same number of entries.
 
-::: verse
-| Sing a song of arrows, a bottle full of ink,
-| four and twenty arrows and seven paws, I think.
-| When the crank was turning, twenty swung about.
-| Four stayed on the roads they had: two roads, and none left out.
+## Alice's notebook
+
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Eigenvector | The street to the station | Find a line where the machine is only a number |
+| Eigenvalue | A street made 3 times as long | Say what happens on that line |
+| The test | (2, 1) goes to (5, 4), and 2.5 is not 4 | Check an arrow in one pass, without measuring angles |
+| Multiples | All the houses in one street | Think of lines and not of single arrows |
+| The zero vector is not counted | The man who never leaves the town hall | Otherwise every number would be an eigenvalue |
+| Eigenvalue 0 | The noon shadow of a pole | See that a machine cannot be undone |
+| No such line | The quarter turn | Do not expect that every machine has one |
+
+## Think about it
+
+1. A machine makes every arrow $5$ times as long and turns none. Which arrows are eigenvectors?
+2. The rubber map hangs for a second winter and is stretched again in the same way. Where is the old bridge now?
+3. Oliver claims that $(1,1)$ and $(1,-1)$ are eigenvectors of $A$, so their sum $(2,0)$ is one as well. Test his claim.
+
+::: {.answers}
+**Answers.** 1. All of them except the zero vector. Each arrow stays on its line, and the eigenvalue is $5$. 2. Still at $(1,-1)$. Its eigenvalue is $1$, and $1^2=1$. 3. The machine sends $(2,0)$ to $(4,2)$, which is not on the same line. The two arrows have different eigenvalues, so one part grew more than the other and the sum leaned over.
 :::
 
-"Four?" said Alice, who was drying. "I counted two."
+## History notes
 
-"You counted roads. I counted arrows. Each road has one at both ends."
-
-Alice went over it in her head, and it was so. The opposite of an arrow that does not turn does not turn either. It annoyed her a little that she had learned this from a song about dishes.
-
-And something else would not leave her alone. They had been lucky today, because there had been a paw print in the right place. The professor had written a verse on the first page of her notebook, and it began to look like homework: *Find all of us*, it said.
-
-"What if there is no cat?" she said. "How do you find those arrows without trying every direction there is?"
-
-Oliver looked out of the window over the sink. The tide had come in and gone out again. The boats in the bay lay a little straighter than in the morning, and nobody had touched them.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Where the word comes from · Why "eigen"?**
-
-In 1904 David Hilbert wrote about certain numbers that belong to an equation, and he called them *Eigenwerte*, "own values". English could not decide. For half a century people wrote proper, characteristic, latent and secular values. In 1883 James Joseph Sylvester had explained "latent" like this: they are there as vapour is in water, or smoke in a tobacco leaf. In the end English kept half of the German word and translated the other half.
+**Smoke in a tobacco leaf.** In 1883 the English mathematician James Joseph Sylvester called these numbers the latent roots of a matrix. "Latent" means hidden, and he explained that they are latent as vapour is in water, or smoke in a tobacco leaf. In 1904 David Hilbert used the German word *Eigenwerte*, which means "own values". For many years English writers could not agree, and they wrote proper, latent, characteristic and secular values. In the end, English kept one half of the German word and translated the other half. All the names speak of the same thing: a number that is in the machine all the time, and that shows itself only when you find the right arrow.
 
 *Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", letter E, MacTutor.*
-:::
-
-::: card
-**Who was it? · The real Abel**
-
-The professor of this tale is invented. The real Niels Henrik Abel was born in Norway in 1802. At school he believed that he had found a formula for all equations of degree five. A professor asked him for an example, and while he was working one out he found his own mistake. In 1824 he proved that no such formula made of roots exists. He was poor all his life, and he died after a long illness at 26. Two days later a friend in Berlin, who did not know, wrote to tell him that a post had been found for him at last.
-
-*Source: MacTutor, "Niels Henrik Abel".*
-:::
-
-::: links
-**Next tale:** 8.2, *The Equation That Finds the Special Arrows*. The boats are explained in 8.8, and the weathervane in 8.6.
-
-**Look back:** 3.1, *The Box with Four Numbers*, where Alice learns to read the four numbers of a machine.
-
-**A postcard from the station N4** (Differential Equations): *"Dear Oliver, we do not turn a crank here. The machine runs all the time, day and night. And your two arrows still keep to their roads. Edmund & Sons, River Branch."*
-
-**A postcard from the station C14** (Quantum Mechanics): *"Each atom can sing only certain notes. We have found the list of the notes. It is a list of eigenvalues."*
-
-**In the Math3 Handbook:** A1, section 8.1, definitions `def:eigenvector` and `def:eigenvalue`.
-:::
