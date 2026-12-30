@@ -1,27 +1,27 @@
 ---
 title: Xưởng thực hành trong bếp bà Domgrun
 form: 2
-quote: "Kim thì tôi tháo rồi. Cứ có người chạy vào bảo với nồi súp là trễ giờ."
+quote: "Kim thì tôi tháo rồi. Cứ có người chạy vào giục nồi súp là trễ rồi."
 by: "Domgrun, nói về chiếc đồng hồ trong bếp"
 ---
 
-Hai cây kim của chiếc đồng hồ trong bếp nằm trong ngăn kéo, cạnh mấy cái nút chai. Mặt đồng hồ có mười hai con số thì vẫn còn tốt nên được đem làm khay, to bằng cái bánh xe bò. Sáng hôm sau buổi họp hội, chiếc khay nằm trên bàn lớn. Bên cạnh có mười ba chiếc tách, một cuộn dây buộc bánh, hai cái khuôn bánh và hai hũ đậu, một hũ trắng, một hũ đỏ. Bà Domgrun bảo biết đâu mấy chiếc ghế chỉ nể khách, chứ tách thì chẳng nể ai. Ai ghé vào cũng được thử.
+Hai cây kim của chiếc đồng hồ trong bếp nằm trong ngăn kéo, cạnh mấy cái nút chai. Mặt đồng hồ có mười hai con số thì vẫn còn tốt nên được đem làm khay, to bằng cái bánh xe bò. Sáng hôm sau buổi họp hội, chiếc khay nằm trên bàn lớn. Bên cạnh có mười ba chiếc tách, một cuộn dây buộc bánh, hai cái khuôn bánh và hai hũ đậu, một hũ trắng, một hũ đỏ. Bà Domgrun bảo ghế thì còn có khi chiều khách, chứ tách thì chẳng chiều ý ai. Ai ghé vào cũng được thử.
 
 ## Phòng thí nghiệm
 
 ### 1. Nối dây giữa các tách
 
-Đặt lên mỗi con số của mặt đồng hồ một chiếc tách. Chiếc thứ mười ba là tách $0$, đứng bên cạnh. Vậy là ta có một chiếc bàn mười ba chỗ. Bây giờ chọn một số nhân, ví dụ $5$. Từ mỗi tách $k$ kéo một sợi dây đến tách $5k$, bớt đi các vòng $13$: từ $1$ đến $5$, từ $5$ đến $25-13=12$, từ $12$ đến $60-52=8$, và từ $8$ đến $40-39=1$. Đến đây dây về lại chỗ bắt đầu, và bốn chiếc tách được buộc với nhau thành một vòng dây. Tách $0$ không nối với tách nào khác, vì $5\cdot0=0$.
+Đặt lên mỗi con số của mặt đồng hồ một chiếc tách. Chiếc thứ mười ba là tách $0$, đứng bên cạnh. Vậy là ta có một chiếc bàn mười ba chỗ. Bây giờ chọn một số nhân, ví dụ $5$. Từ mỗi tách $k$ kéo một sợi dây đến tách $5k$, cứ quá $13$ thì bớt $13$: từ $1$ đến $5$, từ $5$ đến $25-13=12$, từ $12$ đến $60-52=8$, và từ $8$ đến $40-39=1$. Đến đây dây về lại chỗ bắt đầu, và bốn chiếc tách được buộc với nhau thành một vòng dây. Tách $0$ không nối với tách nào khác, vì $5\cdot0=0$.
 
 ::: {.play #cup-strings}
 ![](figs/01-vi.svg)
 
-**Có làm được một vòng dây gồm năm chiếc tách không?** Trước hết hãy nói xem bạn định thử số nhân nào. Rồi chọn số ấy và đếm số tách của một vòng.
+**Có làm được một vòng dây gồm năm chiếc tách không?** Số nhân $5$ cho các vòng bốn tách. Thử đoán trước xem: nên chọn số nhân nào khác? Rồi chọn số ấy, ở đây hoặc trên giấy, và đếm số tách của một vòng.
 
-Không có máy thì làm trên giấy. Vẽ một mặt đồng hồ và chọn một số nhân từ $1$ đến $12$. Bắt đầu ở số $1$, nhân lên, bớt đi các vòng mười ba, rồi kẻ một đường đến con số vừa tìm được, cứ thế cho đến khi về lại số $1$. Sau đó bắt đầu lại ở một con số chưa có đường nào.
+Không có máy thì làm trên giấy. Vẽ một mặt đồng hồ và chọn một số nhân từ $1$ đến $12$. Bắt đầu ở số $1$, nhân lên, cứ quá mười ba thì bớt mười ba, rồi kẻ một đường đến con số vừa tìm được, cứ thế cho đến khi về lại số $1$. Sau đó bắt đầu lại ở một con số chưa có đường nào.
 :::
 
-Đây là kết quả. Đoán xong hãy đọc.
+Đoán xong rồi hãy đọc tiếp.
 
 | Số nhân | Số tách trong mỗi vòng dây | Số vòng dây |
 |---|---:|---:|
@@ -51,22 +51,22 @@ Cần có một cái khuôn nhiều lỗ để nướng bánh nhỏ, không có 
 | 4 hàng 6 cột | 24 | 12 | 12 |
 | 6 hàng 9 cột | 54 | 18 | 36 |
 
-Mỗi quả nho có hai địa chỉ: số của quả ấy modulo số hàng, và modulo số cột. Ta về lại góc đầu khi con số là bội của cả hai, và lần đầu tiên chính là bội chung nhỏ nhất. Với $3$ và $4$ thì đó là $12$, nên lỗ nào cũng được dùng. Đây là định lý số dư Trung Hoa viết bằng nho khô. Với $4$ và $6$ cũng là $12$, nhưng khuôn có tới $24$ lỗ. Hãy đánh số hàng và cột từ $0$. Ở mỗi bước, cả hàng lẫn cột đều đổi từ chẵn sang lẻ hoặc ngược lại, kể cả lúc ra khỏi mép, vì $4$ và $6$ là số chẵn. Thế nên lỗ nào ở hàng chẵn mà cột lẻ thì không bao giờ có nho. Mấy chiếc bánh ấy bà Domgrun để phần những người không thích nho khô.
+Mỗi quả nho có hai địa chỉ: số của quả ấy modulo số hàng, và modulo số cột. Ta về lại góc đầu khi con số là bội của cả hai, và lần đầu tiên chính là bội chung nhỏ nhất. Với $3$ và $4$ thì đó là $12$, nên lỗ nào cũng được dùng. Đây là định lý thặng dư Trung Hoa viết bằng nho khô. Với $4$ và $6$ cũng là $12$, nhưng khuôn có tới $24$ lỗ. Hãy đánh số hàng và cột từ $0$. Ở mỗi bước, cả hàng lẫn cột đều đổi từ chẵn sang lẻ hoặc ngược lại, kể cả lúc ra khỏi mép, vì $4$ và $6$ là số chẵn. Thế nên lỗ nào ở hàng chẵn mà cột lẻ thì không bao giờ có nho. Mấy chiếc bánh ấy bà Domgrun để phần những người không thích nho khô.
 
 ### 3. Hạt đậu trên khay xoay
 
 Xếp năm chiếc đĩa nhỏ thành vòng tròn trên một cái khay tròn. Đặt lên mỗi đĩa một hạt đậu, trắng hay đỏ tùy bạn. Có $2^5=32$ cách đặt. Bây giờ xoay khay đi một đĩa, rồi một đĩa nữa, mỗi lần ghi lại hình đang ở trước mặt. Một khay cho được bao nhiêu hình khác nhau?
 
-![Hình 3. Hàng trên: một khay năm đĩa trong năm lần xoay, hình nào cũng khác. Hàng dưới: khay bốn đĩa, trắng đỏ xen kẽ. Xoay hai lần là lại như lúc đầu.](figs/04-vi.svg)
+![Hình 3. Hàng trên: một khay năm đĩa. Có năm hình khác nhau, và lần xoay thứ năm đưa hình đầu trở lại. Hàng dưới: khay bốn đĩa, trắng đỏ xen kẽ. Xoay hai lần là lại như lúc đầu.](figs/04-vi.svg)
 
-Với năm đĩa thì chỉ có hai khả năng. Nếu các hạt đậu cùng một loại thì hình không bao giờ đổi. Còn lại thì được năm hình khác nhau. Các hình của một khay nối nhau thành vòng, giống như những chiếc tách, và cứ xoay năm lần thì hình đầu trở lại. Vì thế số hình trong một vòng là ước của $5$, mà số nguyên tố ấy chỉ có hai ước là $1$ và $5$. Hai khay chỉ có một loại đậu thì đứng riêng, còn $32-2=30$ hình kia chia thành từng nhóm năm.
+Với năm đĩa thì chỉ có hai khả năng. Nếu các hạt đậu cùng một loại thì hình không bao giờ đổi. Còn lại thì được năm hình khác nhau. Các hình của một khay nối nhau thành vòng, giống như những chiếc tách, và cứ xoay năm lần thì hình đầu trở lại. Giả sử hình đầu trở lại lần thứ nhất sau $L$ lần xoay. Từ đó mọi thứ lặp lại, nên hình ấy trở lại sau $L$, $2L$, $3L$ lần xoay, cứ thế, và không vào lúc nào khác. Sau năm lần xoay hình ấy có trở lại, nên $5$ nằm trong dãy số này, và $L$ là ước của $5$. Mà $5$ là số nguyên tố, chỉ có ước là $1$ và $5$. Hai khay chỉ có một loại đậu thì đứng riêng, còn $32-2=30$ hình kia chia thành từng nhóm năm.
 
 | Số đĩa $n$ | 2 | 3 | 4 | 5 | 6 | 7 |
 |---|---:|---:|---:|---:|---:|---:|
 | $2^n-2$ | 2 | 6 | 14 | 30 | 62 | 126 |
 | Số dư khi chia cho $n$ | 0 | 0 | **2** | 0 | **2** | 0 |
 
-Với bốn đĩa thì còn có vòng chỉ gồm $2$ hình, như trong hàng dưới, nên có nhóm không đủ bốn. Cách chứng minh này cần số đĩa là số nguyên tố, còn số loại đậu thì bao nhiêu cũng được. Với $a$ loại đậu và $p$ chiếc đĩa, ta có $a^p$ hình, trong đó $a$ hình đứng riêng, vậy $p$ là ước của $a^p-a$. Lại là định lý Fermat nhỏ, mà lần này chưa ai phải làm phép nhân nào.
+Với bốn đĩa thì còn có vòng chỉ gồm $2$ hình, như trong hàng dưới, nên có nhóm không đủ bốn. Cách chứng minh này cần số đĩa là số nguyên tố, còn số loại đậu thì bao nhiêu cũng được. Với $a$ loại đậu và $p$ chiếc đĩa, ta có $a^p$ hình, trong đó $a$ hình đứng riêng, vậy $p$ là ước của $a^p-a$. Lại là định lý Fermat nhỏ, mà lần này chỉ nhờ đếm hình.
 
 ## Câu đố
 
@@ -80,7 +80,7 @@ Ba câu đầu thì đứng cũng làm được. Đến ba câu cuối thì nên
 6. Những bàn nào có đúng hai số khả nghịch?
 7. Mười bảy chiếc tách xếp thành vòng, dây kéo từ $k$ đến $ak$. Không kể tách $0$, một vòng dây có thể gồm bao nhiêu tách? Hãy tìm một số nhân cho các vòng hai tách và một số nhân cho các vòng bốn tách.
 8. $25\cdot25=625$ có tận cùng là $25$. Hãy tìm mọi số từ $0$ đến $999$ mà bình phương có ba chữ số tận cùng là chính số ấy. Dùng $1000=8\cdot125$.
-9. Bác Karrdom đánh rơi một lá bài. Từ lúc đó bác tráo theo kiểu khác: vẫn chia đôi bộ bài, mỗi nửa $26$ lá, nhưng bây giờ lá trên cùng xuống vị trí thứ hai. Đánh số các vị trí từ $1$ đến $52$. Lá ở vị trí $k$ chuyển đến vị trí $2k$, quá lớn thì bớt đi $53$. Sau bao nhiêu lần tráo thì bộ bài lại như cũ? Bạn chỉ cần tính vài lũy thừa của $2$.
+9. Bác Karrdom đánh rơi một lá bài rồi nhặt lên. Từ lúc đó bác tráo cả $52$ lá theo kiểu khác: vẫn chia đôi bộ bài, mỗi nửa $26$ lá, nhưng bây giờ lá trên cùng xuống vị trí thứ hai. Đánh số các vị trí từ $1$ đến $52$. Lá ở vị trí $k$ chuyển đến vị trí $2k$, quá lớn thì bớt đi $53$. Sau bao nhiêu lần tráo thì bộ bài lại như cũ? Bạn chỉ cần tính vài lũy thừa của $2$.
 
 ::: {.answers}
 **Lời giải.**
@@ -88,12 +88,12 @@ Ba câu đầu thì đứng cũng làm được. Đến ba câu cuối thì nên
 1. Modulo $10$, các lũy thừa của $7$ là $7,9,3,1$, rồi lặp lại từ đầu. Vì $2026=506\cdot4+2$ nên chữ số cuối cùng là $9$.
 2. Vì $10\equiv1$ nên mỗi số chia cho chín có cùng số dư với tổng các chữ số của số ấy. Trong $11!$ có thừa số $9$, nên số dư là $0$. Các chữ số còn đọc được có tổng là $28$, và bội tiếp theo của chín là $36$. Chữ số bị che là $8$.
 3. Số trứng chia cho $60$ dư $1$, vì $60$ là bội chung nhỏ nhất của $3$, $4$ và $5$. Thử $1$, $61$, $121$, cứ thế, xem chia cho bảy dư bao nhiêu. Các số dư là $1,5,2,6,3,0$, vậy đó là số thứ sáu, $301=43\cdot7$.
-4. Ghế $7$. Số mũ được tính modulo $10$, mà $3\cdot7=21\equiv1\pmod{10}$. Vậy lũy thừa bậc bảy gỡ lại được lũy thừa bậc ba: $2^7=128\equiv7$. Thử lại: $7^3=343=31\cdot11+2$.
+4. Ghế $7$. Theo định lý Fermat nhỏ, lũy thừa bậc mười của mọi số khác $0$ đều là $1$, nên số mũ được tính modulo $10$. Vì $3\cdot7=21=2\cdot10+1$ nên lũy thừa bậc bảy gỡ lại được lũy thừa bậc ba: $2^7=128\equiv7$. Thử lại: $7^3=343=31\cdot11+2$.
 5. Trong tích, mỗi số khả nghịch gặp nghịch đảo của mình và cả hai biến mất. Chỉ còn những số tự gỡ được cho mình. Ở bàn chín ghế, đó là $1$ và $8$, và tích là $8\equiv-1$. Ở bàn mười hai ghế, cả bốn số đều tự gỡ được, và $1\cdot5\cdot7\cdot11=385=32\cdot12+1$.
-6. Các bàn $3$, $4$ và $6$ ghế. Nếu số nguyên tố $p$ là ước của $n$ thì $p-1$ là ước của $\varphi(n)$, nên khi $\varphi(n)=2$, trong $n$ chỉ có thể có các số nguyên tố $2$ và $3$. Nếu $8$ hay $9$ là ước của $n$ thì $\varphi(8)=4$ hay $\varphi(9)=6$ phải là ước của $2$, và điều đó không xảy ra. Còn lại $2,3,4,6,12$, với số các số khả nghịch là $1,2,2,2,4$.
+6. Các bàn $3$, $4$ và $6$ ghế. Số $\varphi(n)$ là tích của các số $\varphi(p^k)=p^{k-1}(p-1)$ ứng với các lũy thừa số nguyên tố hợp thành $n$. Vì thế nếu số nguyên tố $p$ là ước của $n$ thì $p-1$ là ước của $\varphi(n)$, và khi $\varphi(n)=2$, trong $n$ chỉ có thể có các số nguyên tố $2$ và $3$. Nếu $8$ hay $9$ là ước của $n$ thì $\varphi(8)=4$ hay $\varphi(9)=6$ phải là ước của $2$, và điều đó không xảy ra. Còn lại $2,3,4,6,12$, với số các số khả nghịch là $1,2,2,2,4$.
 7. Số tách trong một vòng là ước của $16$, tức là $1,2,4,8,16$, và số nào cũng xảy ra thật. Vòng hai tách có được nhờ $16\equiv-1$. Vòng bốn tách có được nhờ $4$, vì $4^2=16\equiv-1$ nên $4^4\equiv1$. Số nhân còn lại cho vòng bốn tách là $13$.
-8. Ta cần $x(x-1)\equiv0$ modulo $8$ và modulo $125$. Hai số liền nhau thì nguyên tố cùng nhau, nên một trong hai số phải nhận trọn cả lũy thừa của số nguyên tố. Vậy trên mỗi mặt số, $x$ là $0$ hoặc $1$, và có bốn đáp số: $0$, $1$, $376$ và $625$. Thử lại: $376^2=141\,376$ và $625^2=390\,625$.
-9. Sau $52$ lần tráo. Ta tìm cấp của $2$ modulo số nguyên tố $53$. Cấp là ước của $52$, nên là $1,2,4,13,26$ hoặc $52$. Ta có $2^4=16$, $2^{13}\equiv30$ và $2^{26}\equiv30^2=900\equiv-1$. Nếu cấp nhỏ hơn $52$ thì cấp phải là ước của $4$ hoặc của $26$, và một trong các lũy thừa ấy phải bằng $1$. Lá bài bị rơi chẳng liên quan gì, nhưng bác nên nhặt lên.
+8. Ta cần $x(x-1)\equiv0$ modulo $8$ và modulo $125$. Hai số liền nhau thì nguyên tố cùng nhau, nên một trong hai số phải nhận trọn cả lũy thừa của số nguyên tố. Vậy trên mỗi mặt số, $x$ là $0$ hoặc $1$, và có bốn đáp số. Hai lần $0$ thì được $0$, hai lần $1$ thì được $1$. Muốn có $1$ modulo $125$ và $0$ modulo $8$ thì dò $1,126,251,376$. Chia cho tám, các số này dư $1,6,3,0$, vậy đó là $376$. Muốn có $0$ modulo $125$ và $1$ modulo $8$ thì dò $125,250,375,500,625$. Các số dư là $5,2,7,4,1$, vậy đó là $625$. Thử lại: $376^2=141\,376$ và $625^2=390\,625$.
+9. Sau $52$ lần tráo. Ta tìm cấp của $2$ modulo số nguyên tố $53$. Cấp là ước của $52$, nên là $1,2,4,13,26$ hoặc $52$. Ta có $2^4=16$, $2^{13}\equiv30$ và $2^{26}\equiv30^2=900\equiv-1$. Nếu cấp nhỏ hơn $52$ thì cấp phải là ước của $4$ hoặc của $26$, và một trong các lũy thừa ấy phải bằng $1$.
 :::
 
 ## Sổ tay của cả chương
@@ -116,10 +116,10 @@ Ba câu đầu thì đứng cũng làm được. Đến ba câu cuối thì nên
 | Mười hai chiếc tách xếp vào một vòng.
 | Nối dây bà vẫn ngóng trông
 | Có vòng năm tách, mà không thấy gì.
-| Năm chia chẳng hết, thôi thì
-| Cuộn dây, cất tách, ta đi ăn chiều.
-| Súp không học được bao nhiêu
-| Mà sôi đúng bữa, lại nhiều hành thơm.
+| Chia năm chẳng hết, thôi thì
+| Cuộn dây, cất tách, ta đi dọn nhà.
+| Vòng hai, vòng bốn, vòng ba,
+| Mười hai cũng có, chỉ là không năm.
 :::
 
 ## Cánh cửa tiếp theo
@@ -128,7 +128,7 @@ Chiều tối, bà Domgrun đòi lại tách. Alice vẫn giữ bảng ghi các 
 
 $$1,2,4,8,3,6,12,11,9,5,10,7$$
 
-rồi về. Như vậy modulo $13$, mọi số từ $1$ đến $12$ đều là lũy thừa của $2$, và một con số đã làm ra tất cả các số khác. Ở bàn chín mươi bảy ghế, lọ muối không làm được như thế. Mỗi bước nhân ba, lọ muối mới đi được một nửa số ghế đã về đến nhà.
+rồi về. Như vậy modulo $13$, mọi số từ $1$ đến $12$ đều là lũy thừa của $2$, từ một số mà ra đủ mọi số khác. Ở bàn chín mươi bảy ghế, lọ muối không làm được như thế. Cứ nhân ba mãi, lọ muối mới ghé được nửa số ghế đã quay về chỗ cũ.
 
 Oliver muốn thử các bàn khác, bảy tách trước, tám tách sau. Với bảy tách, số nhân $2$ cho hai vòng dây, còn số $3$ cho một vòng qua tất cả. Với tám tách, cậu chỉ lấy các số khả nghịch $1$, $3$, $5$ và $7$. Chọn số nhân nào thì dây cũng về chỗ cũ sau nhiều nhất hai tách.
 

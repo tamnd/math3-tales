@@ -79,6 +79,7 @@ if __name__ == '__main__':
     assert [x for x in range(11) if x ** 3 % 11 == 2] == [7] and 7 ** 3 == 343 == 31 * 11 + 2 and 2 ** 7 == 128 == 11 * 11 + 7
     assert prod(units(9)) % 9 == 8 and prod(units(12)) % 12 == 1 and [a for a in units(9) if a * a % 9 == 1] == [1, 8] and prod(units(12)) == 385 == 32 * 12 + 1
     assert [x for x in range(1000) if x * x % 1000 == x] == [0, 1, 376, 625] and 376 == 3 * 125 + 1 == 47 * 8 and 625 == 78 * 8 + 1 == 5 * 125
+    assert [x % 8 for x in (1, 126, 251, 376)] == [1, 6, 3, 0] and [x % 8 for x in (125, 250, 375, 500, 625)] == [5, 2, 7, 4, 1]
     assert 376 ** 2 == 141376 and 625 ** 2 == 390625
     assert sorted({order(a, 17) for a in range(1, 17)}) == [1, 2, 4, 8, 16]
     assert [a for a in range(1, 17) if order(a, 17) == 2] == [16] and [a for a in range(1, 17) if order(a, 17) == 4] == [4, 13]
