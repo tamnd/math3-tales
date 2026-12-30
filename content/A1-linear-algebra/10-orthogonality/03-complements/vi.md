@@ -1,223 +1,162 @@
 ---
 title: Thế giới nằm ngoài một thế giới
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Cây đàn đã có chỗ mới trên sân khấu, và chỗ ấy chẳng vuông vắn với cái gì, ngoài chính nó. Nhưng tờ giấy trong nắp đàn còn đòi thêm. Dòng thứ hai viết: *Cột phải vuông góc với sàn.* "Dòng ấy thì dễ," bác William nói rồi rút quả dọi ra. Đúng lúc đó viên phấn của bác lăn dọc sân khấu và rơi khỏi mép.
+Đối với một tờ giấy, trên đời này ngoài tờ giấy ra chẳng còn gì khác. Con kiến sống trên đó đi được sang phải, sang trái, lên đầu trang, xuống cuối trang, và đi chéo kiểu nào cũng được. Nếu tờ giấy rộng vô tận, con kiến có đi cả năm thì dưới chân vẫn là giấy.
+
+Tờ giấy trong truyện này được ghim trên bàn đọc sách trong thư viện của giáo sư Abel. Mặt bàn dốc như mái nhà, mép dưới có một thanh gỗ chặn lại, kẻo sách tuột xuống thảm trước khi người đọc kịp ngồi vào ghế. Giáo sư đi câu, để quên cây bút chì. Oliver đã hứa sẽ dựng bút lên cho thật vuông góc với tờ giấy, và cược luôn bữa tối của mình. Còn cô bé Alice thì muốn biết bên ngoài một tờ giấy có những gì, và liệu có kể ra hết được không.
+
+Oliver dựng cây bút thẳng đứng như cột đèn. Rồi cậu áp chiếc ê ke sắt của bác William vào, dọc theo mép dưới tờ giấy. Khít, không hở chút nào.
+
+"Chín mươi độ," cậu nói. "Bữa tối vẫn còn nguyên."
+
+Mèo Euclid nãy giờ ngủ trên bộ bách khoa toàn thư. Nó dậy, đi vòng sang bên kia bàn, ngắm cây bút từ phía bên hông. Rồi nó thò một chân ra khều, và cây bút lăn dọc trang giấy, vượt qua thanh gỗ, chui tọt xuống gầm tủ sách.
+
+![Hình 1. Vẫn một cây bút, nhìn từ phía trước và nhìn từ bên hông. Lần thử thứ nhất thấy góc vuông, lần thử thứ hai thì không.](figs/01-vi.svg)
+
+## Thử một lần chưa đủ
+
+Đứng ở bên hông mà nhìn thì rõ. Mặt bàn thì dốc, cây bút thì thẳng đứng, nên so với tờ giấy thì bút nghiêng đi khá nhiều. Bút vuông góc với một đường trên giấy và những đường song song với đường ấy, còn với các đường khác thì không.
+
+Alice viết lại bằng số. Mép dưới tờ giấy đi theo hướng $\mathbf a=(2;-1;0)$. Cô kẻ thêm một đường nữa trên giấy, cắt ngang đường thứ nhất, theo hướng $\mathbf b=(0;1;-1)$. Hai hướng vuông góc khi tổng các tích bằng $0$, nên với mỗi cây bút cô chỉ cần tính hai tổng. Với cây bút $(x;y;z)$, hai tổng ấy là $2x-y$ và $y-z$. Muốn cả hai bằng $0$, cô chọn $x=1$, thế thì $y$ phải là $2$ và $z$ cũng phải là $2$.
+
+| Cây bút | Với a | Với b | Vuông góc với tờ giấy? |
+|---|---:|---:|---|
+| thẳng đứng, (0; 0; 1) | 0 | −1 | không |
+| (1; 2; 2) | 0 | 0 | có |
+
+Nhưng vì sao hàng cuối dám ghi "có"? Trên một tờ giấy có vô số hướng, mà cô mới thử hai. Các hướng kia không phải thử sao?
+
+Hướng nào trên giấy cũng pha được từ $\mathbf a$ và $\mathbf b$, nói theo chương 1 thì là một **tổ hợp tuyến tính** của $\mathbf a$ và $\mathbf b$. Lấy $\mathbf a+2\mathbf b=(2;1;-2)$ chẳng hạn. Tích có tính tuyến tính, nên tích của cây bút với hướng này cũng được pha y như vậy từ hai tích đã biết: $0+2\cdot0=0$. Tính thẳng cũng ra thế: $1\cdot2+2\cdot1+2\cdot(-2)=0$. Lấy toàn số $0$ mà pha thì chỉ được $0$. Thế là hai lần thử làm thay cho vô số lần. Chỉ có điều hai đường phải cắt nhau. Nếu cả hai cùng chạy dọc mép dưới, pha kiểu gì cũng không ra khỏi mép ấy, và cây bút muốn nghiêng bao nhiêu cũng được.
+
+![Hình 2. Cây bút (1; 2; 2) vuông góc với hai đường cắt nhau, nên vuông góc với mọi đường trên giấy.](figs/02-vi.svg)
+
+::: {.verse}
+**Cây bút trên bàn dốc**
+
+| Bút chì đứng thẳng như cau,
+| Thử theo mép giấy, gật đầu: vuông ngay.
+| Mèo sang bên ngắm: nghiêng thay!
+| Giơ chân khều nhẹ, bút bay xuống sàn.
+| Mới vuông một phía, khoan bàn,
+| Thử hai đường cắt, cả ngàn đường vuông.
 :::
 
-Bác William xuống hàng ghế đầu nhặt viên phấn, đặt nó lên cái đinh đồng rồi buông tay. Nó lại lăn đi, theo đúng đường cũ.
+## Căn phòng của những góc vuông
 
-"Sàn này dốc," bác nói.
+Tất cả những mũi tên trong không gian vuông góc với mọi mũi tên trên tờ giấy có một tên chung. Nếu gọi tờ giấy là $W$ thì chúng làm thành **phần bù trực giao** của $W$, viết là $W^\perp$. Ở đây, đó là đường thẳng chứa cây bút: $(1;2;2)$, mũi tên dài gấp đôi, mũi tên ngắn bằng nửa, các mũi tên ngược chiều, và mũi tên có độ dài $0$.
 
-"Sân khấu nào chẳng dốc," cô Eleanor nói. Cô đang ngồi trên ghế đàn, đơm lại cái cúc cho chiếc váy đen mặc tối thứ bảy. "Càng về phía sau càng cao. Không thế thì hàng ghế cuối làm sao thấy chân tôi?"
+Căn phòng này cũng là một thế giới, tức là một không gian con. Hai mũi tên vuông góc với tờ giấy thì tổng và mọi bội số của chúng cũng vuông góc với tờ giấy. Lý do vẫn như trên: lấy toàn số $0$ mà pha thì chỉ được $0$.
 
-Rồi cánh cửa lớn mở ra, và cái cột đi vào. Nó nằm trên xe đẩy, còn ông Edmund đi bên cạnh, một tay đặt lên nó như người ta dắt ngựa. Bốn mét gỗ vân sam tốt, chân bọc sắt, lấy từ một con tàu đã chìm.
+Oliver cứ tưởng "phần bù" là tất cả những gì còn lại, tức là cả không gian trừ tờ giấy. Đó là chuyện khác, và rộng hơn nhiều. Đúng lúc ấy có con ruồi đậu trên một sợi tơ nhện giữa không trung, chẳng ở trên giấy, cũng chẳng ở trên đường thẳng của cây bút. Hầu hết các điểm trong không gian đều như vậy.
 
-"Sao tàu chìm ạ?" Oliver hỏi.
+![Hình 3. Tờ giấy, đường thẳng của cây bút, và con ruồi không ở trên cái nào cả.](figs/03-vi.svg)
 
-"Không phải tại cái cột," ông Edmund nói.
+## Con ruồi ở đâu?
 
-Họ đặt chân sắt vào cái đế sắt đã nằm chờ dưới sàn năm chục năm nay. Đứng trong đế, cột muốn ngả về phía nào cũng được, nên phải có ba sợi dây chằng giữ nó.
+Ấy thế mà hai căn phòng là đủ cho con ruồi. Tính từ chân cây bút, con ruồi ở $\mathbf x=(3;3;0)$. Alice đem hướng cây bút $\mathbf n=(1;2;2)$ ra hỏi như trong truyện trước, có thêm phép chia vì $\mathbf n$ không dài bằng $1$:
 
-## Thẳng
+$$\frac{\langle\mathbf n,\mathbf x\rangle}{\langle\mathbf n,\mathbf n\rangle}=\frac{3+6+0}{1+4+4}=\frac99=1$$
 
-Alice dựng cột bằng quả dọi, và làm rất cẩn thận. Quả dọi là một sợi dây buộc vật nặng. Nó bao giờ cũng chỉ thẳng xuống, ở trên đồi nào, trong nhà nào cũng vậy. Cô đứng trên ghế, tay cầm sợi dây, miệng gọi "sang phía cháu một tí", "sang phía bác một tí", cho đến khi cột và dây trùng nhau từ ngọn tới chân. Lúc ấy mọi người mới buộc chằng.
+Vậy tới chỗ con ruồi phải leo đúng một mũi tên bút chì. Bớt mũi tên ấy ra, còn lại $(3;3;0)-(1;2;2)=(2;1;-2)$. Phần còn lại này ta đã gặp rồi, chính là $\mathbf a+2\mathbf b$, pha từ hai đường trên giấy, cho nên nằm trên tờ giấy:
 
-"Thẳng rồi," Alice nói.
+$$(3;3;0)=(2;1;-2)+(1;2;2)$$
 
-"Nghiêng mà," Oliver nói. Cậu đã xuống ngồi giữa phòng để nhìn cho rõ.
+May chăng? Không. Phần còn lại lúc nào cũng vuông góc với cây bút, vì cả phần bút chì đã được bớt đi rồi. Ở đây $2+2-4=0$. Mà cái gì vuông góc với cây bút thì nằm trên tờ giấy. Thật vậy, nếu $x+2y+2z=0$ thì $y=-\tfrac x2-z$, và viết được ngay cách pha:
 
-"*Không* nghiêng. Anh nhìn sợi dây đi!"
+$$(x;y;z)=\tfrac x2\,\mathbf a-z\,\mathbf b$$
 
-Bác William không nói gì. Bác lấy cái ê ke sắt, thứ có hai cánh, đặt xuống sàn ngay chân cột. Phía sau, cột ngả về phía bác, ê ke không sao lọt vào được. Phía trước thì hở ra một khe, và Euclid lập tức thò một chân vào khe ấy.
+Muốn tới con ruồi, hãy đi bộ một quãng trên giấy rồi leo dọc theo cây bút. Điểm nào trong không gian cũng tới được như thế: trước hết hỏi xem phải leo bao nhiêu phần bút chì, phần còn lại là của tờ giấy. Trong không gian rộng hơn, ta có thể bắt đầu ngay từ thế giới $W$: lần lượt hỏi từng hướng của $W$, miễn là các hướng ấy vuông góc với nhau từng đôi một, thì phần còn lại sau cùng vuông góc với cả $W$, tức là nằm trong $W^\perp$, đúng theo nghĩa của tên gọi ấy. Truyện 10.5 sẽ cho biết cách tìm những hướng như thế.
 
-![Hình 1. Cột đứng theo quả dọi, và ê ke không khít. Sàn thì dốc, mà sợi dây chẳng biết gì về chuyện đó.](figs/1-plumb.svg)
+Hai người có thể tới con ruồi bằng hai cách khác nhau kiểu ấy không? Nếu có, hai quãng đi bộ chênh nhau một mũi tên, và hai quãng leo chênh nhau đúng mũi tên ấy quay ngược lại. Mũi tên chênh lệch đó sẽ nằm trong cả hai căn phòng. Nhưng mũi tên nằm trong cả hai phòng thì vuông góc với chính mình, tức là dài bằng $0$. Vậy chỉ có một cách. Cũng vì thế mà hai căn phòng chỉ gặp nhau ở một điểm, ngay chân cây bút.
 
-"Nó thẳng," giáo sư nói. "Chỉ có điều, thẳng với ai?"
+Giờ thì đếm được rồi. Tờ giấy có $2$ chiều, đường thẳng của cây bút có $1$ chiều, và $2+1=3$ là số chiều của không gian. Đó không phải chuyện tình cờ. Lấy hai hướng $\mathbf a$, $\mathbf b$ của tờ giấy và một hướng $\mathbf n$ của cây bút. Pha ba hướng ấy với nhau thì tới được mọi điểm, mỗi điểm chỉ theo một cách, nên cả ba làm thành một cơ sở của không gian. Mà mọi cơ sở của một không gian đều có số vector bằng nhau (chương 5). Trong không gian $10$ chiều, một thế giới $W$ có $7$ chiều thì phần bù của $W$ có $3$ chiều. Cả hai đều không ai nhìn thấy, nhưng ta biết chúng rộng đến đâu. Thế còn những gì vuông góc với $W^\perp$? Mọi thứ trong $W$ đều như vậy, nên $W$ nằm gọn trong căn phòng đang hỏi. Mà căn phòng ấy có $10-3=7$ chiều, chẳng rộng hơn $W$. Vậy $W$ lấp đầy căn phòng, và căn phòng lại chính là $W$.
 
-"Với cả thế giới ạ," Alice nói.
+| Thế giới W | Phần bù của W | Số chiều |
+|---|---|---|
+| Tờ giấy | Đường thẳng của cây bút | 2 + 1 = 3 |
+| Đường thẳng của cây bút | Tờ giấy | 1 + 2 = 3 |
+| Chỉ một điểm 0 | Cả không gian | 0 + 3 = 3 |
+| Bảy trong mười chiều | Ba chiều | 7 + 3 = 10 |
 
-"Đàn của tôi có biết phía dưới là phía nào đâu," cô Eleanor nói rồi cắn đứt sợi chỉ. "Nó chỉ biết đứng trên sàn."
+## Hai bức tường
 
-Alice tự tay nhét quả dọi trở lại túi bác William.
+"Bức tường sau với bức tường bên," Oliver nói vọng ra từ gầm tủ sách, nơi cậu đang lục tìm cây bút. "Chúng cũng vuông góc, vậy chúng là phần bù của nhau."
 
-## Ba mươi sáu tấm ván
+Nửa đầu câu ấy thì người thợ xây nào cũng đồng ý. Nhưng $2+2$ là $4$, mà thư viện chỉ có $3$ chiều. Alice miết ngón tay dọc theo góc tường, từ sàn lên đến trần. Cạnh ấy nằm trong cả hai bức tường. Mũi tên dọc theo cạnh vừa thuộc bức này vừa thuộc bức kia, mà mũi tên khác $\mathbf 0$ thì không bao giờ vuông góc với chính mình. Vậy hai bức tường không phải là phần bù của nhau. Phần bù của bức tường sau chỉ có một hướng, hướng đâm thẳng từ tường ra giữa phòng.
 
-Vậy là cột phải vuông góc với sàn. Nhưng cái sàn có phải một đường thẳng đâu. Nó chạy sang phải, chạy về phía sau, và chạy theo mọi hướng ở giữa, mà những hướng ấy thì kể không bao giờ hết.
+![Hình 4. Hai bức tường có chung một cạnh nên không phải là phần bù của nhau. Phần bù của bức tường sau chỉ là một đường thẳng.](figs/04-vi.svg)
 
-"Tôi đã nghĩ đến chuyện đó," ông Edmund nói. Ông ra xe và mang vào một cái hộp. Ngoài hộp đề *Bộ thử sàn trọn vẹn*. Trong hộp có ba mươi sáu tấm ván mỏng, cứ mười độ một tấm. Chỉ việc xếp chúng quanh chân cột như tia nắng, rồi áp ê ke vào từng tấm. "Còn ai muốn thật chính xác," ông nói, "thì lấy hộp lớn. Hộp ấy có ba trăm sáu mươi."
+## Điều mà ma trận không nghe thấy
 
-Cần bao nhiêu tấm? Một? Hay đủ cả ba mươi sáu? Bạn hãy nói một con số rồi mới đọc tiếp. Nên nói đi, không thì đêm nay bạn lại nằm nghĩ mãi.
+Alice xếp hai phép thử của mình vào một ma trận, mỗi phép thử một hàng, rồi viết tổng của chúng làm hàng thứ ba:
 
-Bác William đặt một tấm chỉ sang phải. Mọi người kéo dây, kéo cho đến khi ê ke nằm khít vào góc giữa cột và ván, không hở chút nào.
+$$A=\begin{pmatrix}2&-1&0\\0&1&-1\\2&0&-1\end{pmatrix}$$
 
-"Vuông rồi," Oliver nói và tựa lưng vào cột.
+Nhân $A$ với $\mathbf x$ tức là hỏi $\mathbf x$ ba câu ấy. Hỏi con ruồi thì được $(3;3;6)$. Hỏi mũi tên bút chì thì được $(0;0;0)$, vì cô đã chọn cây bút đúng như thế. Còn hỏi riêng phần nằm trên giấy, $(2;1;-2)$, thì lại được $(3;3;6)$.
 
-Cột đi luôn cùng cậu. Nó từ từ xoay ra phía trước, như một cánh cửa, còn cái ê ke vẫn đứng nguyên chỗ cũ, và suốt lúc ấy vẫn khít.
+![Hình 5. Ma trận trả lời con ruồi và phần của con ruồi trên giấy y như nhau.](figs/05-vi.svg)
 
-"Vuông với *tấm ấy* thôi," Alice nói.
+Trong ngôi nhà bốn phòng (chương 5), mỗi phòng là một không gian con. Tất cả những gì pha được từ các hàng gọi là **không gian hàng**, còn tất cả những gì bị đưa về $\mathbf 0$ gọi là **không gian nghiệm**. Hãy đọc phương trình $A\mathbf x=\mathbf 0$ từng hàng một. Phương trình nói rằng $\mathbf x$ vuông góc với hàng thứ nhất, vuông góc với hàng thứ hai, vuông góc với hàng thứ ba. Vậy $\mathbf x$ vuông góc với mọi thứ pha được từ các hàng. Với ma trận nào cũng thế, không gian nghiệm là phần bù trực giao của không gian hàng, vì chính phương trình nói như vậy. Phần nào của $\mathbf x$ vuông góc với mọi câu hỏi thì ma trận quên, và chỉ quên phần ấy.
 
-![Hình 2. Một tấm ván chưa đủ. Cột nào trong hình cũng vuông với nó, và có bao nhiêu chỗ cho một cánh cửa thì có bấy nhiêu cột như thế.](figs/2-door.svg)
+Hai căn phòng còn lại ở phía các câu trả lời. Một phòng là **không gian cột**, gồm những gì pha được từ các cột, và đó chính là những câu trả lời $A\mathbf x$ có thể xảy ra. Ở đây cũng có một góc vuông. Câu hỏi thứ ba là tổng của hai câu đầu, nên bộ ba câu trả lời nào cũng phải có $b_1+b_2=b_3$. Đó chính là một góc vuông: $\mathbf b$ phải vuông góc với $(1;1;-1)$. Các bội số của $(1;1;-1)$ là căn phòng thứ tư, gồm những bộ ba vuông góc với mọi cột. Các cột của $A$ là các hàng của ma trận chuyển vị $A^{\mathsf T}$, nên căn phòng này là không gian nghiệm của $A^{\mathsf T}$, viết là $N(A^{\mathsf T})$.
 
-Bác William một tay túm cổ áo Oliver, một tay giữ dây chằng. "Tấm nữa," bác nói.
+Ngoài góc vuông ấy, $\mathbf b$ không phải chịu điều kiện nào thêm. Các bộ ba vuông góc như thế làm thành một mặt phẳng, $3-1=2$ chiều. Hai cột $(2;0;2)$ và $(-1;1;0)$ nằm trong mặt phẳng này và chỉ về hai hướng khác nhau, nên pha chúng với nhau là lấp đầy cả mặt phẳng. Vậy chỉ một phép tính nhỏ là biết phương trình $A\mathbf x=\mathbf b$ có nghiệm hay không. Với $(3;3;6)$ ta được $3+3-6=0$, có nghiệm. Với $(3;3;7)$ ta được $-1$, khỏi mất công tìm.
 
-"Tấm này tôi biếu không," ông Edmund nói, và ông đặt nó xuống cạnh tấm thứ nhất, cùng một hướng.
+![Hình 6. Bốn căn phòng đứng thành hai cặp, cặp nào cũng vuông góc và lấp đầy không gian của mình.](figs/06-vi.svg)
 
-Cả bọn đứng nhìn tấm ván một lúc. Ván tốt đấy. Nó nói y hệt điều tấm thứ nhất đã nói.
+## Con đường đã đi
 
-Oliver bèn lấy trong hộp ra tấm thứ ba, đặt nó chỉ về phía sau. Nó không vuông với tấm đầu, mà cậu cũng chẳng bận tâm. Giờ thì phải kéo sao cho ê ke khít ở cả hai tấm. Việc này lâu hơn. Khít bên này thì hở bên kia, phải mười lăm phút sau hai góc mới cùng kín. Bác William buộc dây lại.
+![Hình 7. Từ hai lần thử đến bốn căn phòng của một ma trận.](figs/07-vi.svg)
 
-"Tựa vào xem nào," bác nói.
+Hóa ra kể hết được, mà danh sách lại ngắn. Bên ngoài một tờ giấy chỉ có thêm một hướng mới, hướng của cây bút, rồi đến những gì pha được từ hướng ấy và tờ giấy. Oliver cuối cùng cũng tìm thấy cây bút, kèm theo hai cây khác và một chiếc bánh quy. Cậu dựng bút trên bàn theo hướng $(1;2;2)$, áp ê ke dọc mép giấy rồi áp theo đường cắt ngang, cả hai lần đều khít. Cậu phải giữ tay, vì vật gì vuông góc với mặt bàn dốc thì không tự đứng được. Chuyện cược được phân xử công bằng: Oliver thua ở cây bút thứ nhất, thắng ở cây bút thứ hai, nên cậu được ăn nửa bữa tối, còn nửa có con cá thì về phần mèo Euclid, kẻ đã tìm ra chỗ sai.
 
-Oliver tựa vào, rón rén. Cột còn đi đâu được nữa? Ngả ra trước thì nó bỏ tấm này, ngả sang bên thì nó bỏ tấm kia.
-
-"Xong," Oliver nói. "Hai tấm."
-
-"Hai tấm," ông Edmund nói. "Cho cả một cái sàn. Tôi cược nguyên cái hộp này là thế nào cũng có một hướng không khít."
-
-Ông xếp ván suốt nửa tiếng. Ông xếp chéo, ông xếp ra đằng trước. Có tấm ông nhắm mắt mà đặt, có tấm ông để Euclid chọn. Lần nào ê ke cũng khít. Đến tấm thứ mười một thì ông bắt đầu cất ván vào hộp.
-
-## Vì sao thế là đủ
-
-"Anh dám để ông ấy cược," Alice nói, "mà anh có biết vì sao đâu."
-
-"Anh gần biết," Oliver nói. "Em nhìn con kia kìa."
-
-Một con bọ nhỏ màu nâu đang bò trên ván. Nó đã trông thấy một mẩu bánh. Từ chân cột nó bò sang phải một quãng, rồi bò về phía sau một quãng, và mẩu bánh ở đó.
-
-"Nó đi *một ít* theo tấm này, *một ít* theo tấm kia," Oliver nói. "Mà ai đi đâu trên cái sàn này thì cũng thế thôi. Sang phải một ít, ra sau một ít, là tới. Cột chẳng nghe thấy gì từ tấm này, cũng chẳng nghe thấy gì từ tấm kia. Vậy nó nghe thấy gì từ con bọ?"
-
-"Một ít của không, cộng một ít của không," Alice nói.
-
-Cô không nói gì thêm, nhưng rút bút chì ra, vì cô muốn nhìn thấy điều ấy bằng số. Bác William đã đo bằng bàn tay mình. Đi sang phải tám bàn tay thì sàn cao thêm một bàn. Đi ra sau bốn bàn tay thì sàn cũng cao thêm một bàn. Vậy hai tấm ván là hai mũi tên $(8,0,1)$ và $(0,4,1)$, và nhân với mũi tên nào thì cột cũng phải ra không. Cô thử một cái cột vươn lên tám bàn tay.
-
-$$\begin{aligned}8x+0y+1\cdot8&=0\\0x+4y+1\cdot8&=0\end{aligned}$$
-
-"Cứ lên tám thì nó sang trái một, ra trước hai," cô nói. "$(-1,-2,8)$. Không có cái nào khác." Còn mẩu bánh nằm ở $(8,4,2)$. Cô nhân nó với cột, từng nhịp một, như nhân hai điệu nhạc: $-8-8+16$. Bằng không.
-
-Oliver cũng ghi điều đó vào sổ, nhưng theo cách của cậu.
-
-::: verse
-| Hỏi riêng một tấm, còn đưa
-| Như là cánh cửa ai vừa đẩy ra.
-| Hỏi thêm tấm nữa thì ta
-| Vuông cùng mọi lối gần xa trên sàn.
-:::
-
-## Điều con bọ không biết
-
-Con bọ ăn xong mẩu bánh và quay về. Gặp cái cột, nó sờ đế sắt bằng một chân, rồi một chân nữa, rồi đi vòng qua.
-
-"Với nó thì làm gì có cột," Alice nói. "Chỉ có một cái gì tròn tròn chắn đường thôi."
-
-Cô nằm sấp xuống sàn, cằm tì lên hai bàn tay, để nhìn như con bọ nhìn. Nó muốn chạy bao lâu cũng được, sang phải, ra sau, đi khắp mọi phía, mà chẳng bao giờ gần ngọn cột thêm được một sợi tóc. Đường nào của nó cũng ghép từ hai tấm ván, và trong hai tấm ván ấy không có lối đi lên.
-
-"Ngoài thế giới của nó còn một thế giới nữa," giáo sư nói. "Một thế giới nhỏ thôi. Chỉ có một con đường, đi tới và đi lui. Nhưng dùng chân thì nó không tìm ra được đâu."
-
-"Thế nếu đứng ở bên ấy?" Oliver nói. "Nếu cháu sống trong *cái cột*. Thì bên ngoài là gì ạ?"
-
-Mọi người cùng nghĩ. Là tất cả những gì vuông góc với cột. Mà đó lại chính là cái sàn, cả cái sàn, không thừa không thiếu.
-
-Vừa lúc ấy Euclid, từ nãy vẫn ngồi ở chân cột, nhìn thấy cái bánh mì kẹp giăm bông bác William để quên trên thang. Nó nhảy. Nó bay sang phải bảy bàn tay, ra sau hai bàn và lên cao mười bàn, một cú nhảy rất ra gì.
-
-"Nó ở ngoài cả hai," Oliver nói. "Không ở trên sàn, cũng không ở trên cột."
-
-"Nó mỗi thứ một ít," Alice nói, và cô đã vẽ xong rồi. "Nó tới chỗ mẩu bánh, rồi từ đó đi lên, theo lối của cột."
-
-$$(7,2,10)=(8,4,2)+(-1,-2,8)$$
-
-![Hình 3. Cú nhảy của Euclid gồm một phần nằm trên sàn và một phần đi theo cột. Cú nhảy nào trong nhà hát cũng tách được như thế, và chỉ có một cách tách.](figs/3-jump.svg)
-
-Mời bạn tự kéo dây. Cái cột nằm trong tay bạn, và có một tấm ván thứ ba dành cho ông Edmund.
-
-::: {.play #two-boards}
-![](figs/play-still.svg)
-
-**Hai tấm ván.** Kéo cột cho đến khi nó vuông với tấm A và tấm B. Rồi xoay tấm ván của ông Edmund, tìm thử một hướng không khít. Sau đó đặt B nằm cạnh A và làm lại. Trên giấy: kê một quyển sách lên quyển khác cho nó dốc, dựng cây bút chì lên trên, rồi lấy góc tấm bưu thiếp làm ê ke. Thử hai hướng, rồi thử hướng thứ ba.
-:::
+Con ruồi thì đã bay ra cửa sổ. Từ đó nhìn thấy con đường cũ và tháp đồng hồ, cái tháp không đứng sát đường mà lùi vào trong cánh đồng. Phần của con ruồi trên tờ giấy là điểm ngay dưới con ruồi, nếu coi tờ giấy là mặt đất. Đó có phải cũng là điểm gần con ruồi nhất không? Còn trên con đường kia, điểm nào gần tháp nhất, nếu ta không muốn thử từng hòn đá một?
 
 ## Bí mật toán học
 
-Cái sàn là một thế giới $W$ trong không gian của nhà hát: một mặt phẳng đi qua chân cột. Tất cả những mũi tên vuông góc với *mọi* mũi tên của $W$ cũng làm thành một thế giới. Nó tên là **phần bù trực giao** của $W$, viết như dưới đây và đọc là "W vuông góc":
+> Cho $W$ là một không gian con của $\mathbb R^n$. **Phần bù trực giao** của $W$ là
+>
+> $$W^\perp=\{\mathbf x\in\mathbb R^n:\ \langle\mathbf x,\mathbf w\rangle=0\ \text{với mọi}\ \mathbf w\in W\}$$
+>
+> **Phép thử:** nếu $\mathbf w_1,\dots,\mathbf w_k$ sinh ra $W$ thì chỉ cần thử $\langle\mathbf x,\mathbf w_i\rangle=0$ với từng $i$.
+>
+> **Chỉ một cách:** mỗi $\mathbf x\in\mathbb R^n$ viết được thành $\mathbf w+\mathbf z$ với $\mathbf w\in W$ và $\mathbf z\in W^\perp$, và chỉ theo một cách duy nhất.
+>
+> **Số chiều:** $\dim W+\dim W^\perp=n$, và $(W^\perp)^\perp=W$.
+>
+> **Bốn căn phòng:** với ma trận $A$ có $m$ hàng và $n$ cột, $N(A)=C(A^{\mathsf T})^\perp$ trong $\mathbb R^n$, và $N(A^{\mathsf T})=C(A)^\perp$ trong $\mathbb R^m$. Vì thế $A\mathbf x=\mathbf b$ có nghiệm khi và chỉ khi $\mathbf b$ vuông góc với mọi $\mathbf y$ thỏa mãn $A^{\mathsf T}\mathbf y=\mathbf 0$.
 
-$$W^{\perp}=\{\mathbf v:\langle\mathbf v,\mathbf w\rangle=0\ \ (\mathbf w\in W)\}$$
+Dấu $\in$ đọc là "thuộc", còn dấu ngoặc nhọn đọc là "tập hợp mọi $\mathbf x$ có tính chất này". Các vector "sinh ra" $W$ khi những gì pha được từ chúng lấp đầy $W$. $C(A)$ là căn phòng gồm mọi thứ pha được từ các cột, $C(A^{\mathsf T})$ cũng vậy với các hàng, $N(A)$ và $N(A^{\mathsf T})$ là không gian nghiệm của hai ma trận, còn $\dim$ là số chiều.
 
-Trên sàn có vô số mũi tên $\mathbf w$, nhưng chỉ cần hỏi những mũi tên dựng nên nó. Nếu $\mathbf v$ nhân với $\mathbf w_1$ ra không và nhân với $\mathbf w_2$ cũng ra không, thì nhân với $a\mathbf w_1+b\mathbf w_2$ cũng ra không, vì đó là $a\cdot0+b\cdot0$. Cho nên cái hộp của ông Edmund mới to quá mức cần.
+## Sổ tay của Alice
 
-Có ba điều đúng trong mọi không gian hữu hạn chiều, và bạn đã thấy cả ba trên sân khấu:
+| Ý chính | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Phần bù trực giao | Đường thẳng của cây bút trên tờ giấy | Gọi tên những gì vuông góc với cả một thế giới |
+| Thử trên các vector sinh | Ê ke áp vào hai đường cắt nhau | Thay vô số lần thử bằng vài lần |
+| Chỉ một cách tách | Đi bộ trên giấy, rồi leo theo cây bút | Tách mọi vector làm hai |
+| Số chiều | 2 + 1 = 3 | Biết độ rộng của thứ không nhìn thấy |
+| Không gian hàng và không gian nghiệm | Ma trận không nghe thấy phần bút chì | Biết ma trận quên điều gì |
+| Không gian cột và phần bù | Bộ ba câu trả lời có $b_1+b_2=b_3$ | Biết phương trình có nghiệm hay không |
 
-| Trên sân khấu | Nói chung |
-|---|---|
-| Cú nhảy nào cũng là một phần sàn cộng một phần cột, chỉ theo một cách | $V=W\oplus W^{\perp}$ |
-| Sàn có hai chiều, bên ngoài một chiều, cả nhà hát ba chiều | $\dim W+\dim W^{\perp}=\dim V$ |
-| Bên ngoài cái cột lại là cái sàn | $(W^{\perp})^{\perp}=W$ |
+## Thử nghĩ xem
 
-Bây giờ bạn có thể trở lại Ngôi nhà bốn phòng và nhìn thấy một điều mà hồi ấy không ai kể. Hãy đặt hai tấm ván vào hai hàng của một ma trận. Những mũi tên bị ma trận biến thành không chính là những mũi tên nhân với hàng nào cũng ra không. Vậy căn phòng của những mũi tên bị quên đứng vuông góc với căn phòng của các hàng, và hai phòng ấy gộp lại thì đầy cả nhà:
+1. Trong mặt phẳng, $W$ là đường thẳng theo hướng $(1;1)$. $W^\perp$ là gì? Hãy tách $(4;1)$ thành hai phần.
+2. Trong không gian $5$ chiều, có thể có hai mặt phẳng mà mọi mũi tên của mặt này vuông góc với mọi mũi tên của mặt kia không? Chúng có thể là phần bù của nhau không?
+3. Một ma trận có hai hàng $(1;0;-1)$ và $(1;1;1)$. Ma trận ấy đưa những mũi tên nào về $\mathbf 0$?
 
-$$N(A)=C(A^{\mathsf T})^{\perp}$$
-
-## Thử ở nhà: cánh cửa nhà bạn có thật thà không?
-
-Bạn cần một cái ê ke thợ mộc, hoặc một tờ giấy to gấp đôi hai lần để có một góc thật vuông. Mở cửa ra nửa chừng. Cạnh có bản lề đã vuông góc với sàn chưa? Đừng dùng quả dọi. Đặt góc vuông xuống sàn, áp vào cạnh cửa, thử một hướng rồi thử thêm một hướng nữa. Nếu cả hai lần đều khít thì đẩy cửa tới đâu nó cũng không quệt sàn. Ở nhà cũ, bạn hãy thử với cửa chính.
-
-## Câu đố
-
-1. Một sân khấu khác có hai tấm ván $(2,0,1)$ và $(0,3,1)$. Cột vươn lên sáu. Nó lệch sang bên bao nhiêu, ra trước bao nhiêu, và mũi tên dài bao nhiêu?
-2. Sàn nhà và bức tường phía sau vuông góc với nhau. Bức tường có phải là phần bù trực giao của sàn không?
-3. Euclid nhảy từ chân cột tới $(6,-8,16)$. Phần nào của cú nhảy nằm trên sàn, phần nào đi theo cột?
-4. Có người sở hữu một không gian mười chiều, và trong đó một thế giới bảy chiều. Thế giới bên ngoài có mấy chiều?
-
-::: answers
-**1.** $2x+6=0$ và $3y+6=0$, vậy cột là $(-3,-2,6)$. Nó dài $\sqrt{9+4+36}=7$. **2.** Không. Đường thẳng nơi tường gặp sàn nằm trong cả hai, mà nó thì không vuông góc với chính nó. Bên ngoài sàn chỉ đủ chỗ cho một con đường, còn bức tường có tới hai. **3.** Nhân với cột: $-6+16+128=138$, đúng bằng hai lần $69$, mà $69$ là cột nhân với chính nó. Vậy cú nhảy chứa hai mũi tên cột, $(-2,-4,16)$, và còn lại $(8,-4,0)$ cho sàn. **4.** Ba.
+::: {.answers}
+**Lời giải.** 1. Đường thẳng theo hướng $(1;-1)$. Hỏi hướng $(1;1)$ ta được $5/2$, nên phần nằm trên $W$ là $(2{,}5;\ 2{,}5)$, phần còn lại là $(1{,}5;\ -1{,}5)$. 2. Có, chẳng hạn mặt phẳng của hai hướng đầu và mặt phẳng của hai hướng tiếp theo. Nhưng chúng không thể là phần bù của nhau, vì $2+2$ mới được $4$, còn thiếu hướng thứ năm. 3. Những mũi tên vuông góc với cả hai hàng. Từ $x_1=x_3$ và $x_1+x_2+x_3=0$ ta được các bội số của $(1;-2;1)$.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Trên cái sân khấu này, cây đàn chẳng đợi đến thứ sáu đâu, nó đã lăn xuống hàng ghế đầu từ thứ ba. Sân khấu thật dốc ít hơn nhiều. Tôi chọn một cái thật dốc để các con số được nhỏ. Ván của sàn thật cũng không nằm trọn trên một mặt phẳng, và cái ê ke sắt chẳng nhận ra được chỗ chênh bằng một sợi tóc. Lại nữa, mọi mũi tên ở đây đều xuất phát từ chân cột. Nếu bạn bắt đầu từ chỗ khác thì trước hết phải dời số không của mình tới đó.
+**Lá thư cho cậu bé lên mười.** Khoảng năm 1391, nhà thơ Geoffrey Chaucer viết một cuốn sách về cái astrolabe, dụng cụ đo bầu trời, cho con trai là Lewis, lúc ấy lên mười và mới biết chút ít tiếng La-tinh. Trong sách, cậu bé được dặn treo một quả dọi trên sợi dây cao quá đầu, sao cho dây dọi rủ "evene perpendiculer", nghĩa là thẳng góc, ở giữa cực của bầu trời và mắt mình. Đó là lần đầu tiên người ta thấy chữ này trong tiếng Anh. Dây dọi tìm ra hướng vuông góc với mặt đất bằng phẳng. Còn với một mặt bàn dốc thì phải thử hai lần ngay trên mặt bàn.
 
-## Trên bến tàu
+*Nguồn: G. Chaucer, "A Treatise on the Astrolabe", W. W. Skeat biên tập, Project Gutenberg; J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", chữ cái P, MacTutor.*
 
-Đến tối thì cột đã đứng yên, hơi xiên với thế giới và rất đúng với cái sàn. Cô Eleanor đã đơm xong cúc. Suốt buổi chiều, vừa khâu cô vừa ngân nga. Ông Arthur đứng sau ghế cô, nhìn cô, rồi nhìn xuống bốn con số viết chì của mình, rồi ra ngoài cho thoáng.
+**Hai phòng bên này, hai phòng bên kia.** Gilbert Strang, người dạy đại số tuyến tính nhiều năm ở MIT, kể chuyện một ma trận thành chuyện của bốn không gian con, hai ở $\mathbb R^n$ và hai ở $\mathbb R^m$. Ông chia câu chuyện làm ba phần. Phần đầu đếm số chiều. Phần hai cho biết phòng nào vuông góc với phòng nào, phần ba chọn cho chúng những cơ sở tốt nhất. Alice và Oliver vừa đi hết hai phần đầu. Phần ba đợi ở chương 13.
 
-"Dòng thứ ba," Oliver nói. "*Tấm ván ở trên gác mái.*"
-
-"Ván nào nữa ạ?" Alice hỏi.
-
-"Tấm to ấy. Nó treo trên cột và đưa tiếng đàn xuống cho cả nhà hát nghe," bác William nói. "Bà bác bào nó mất cả một mùa đông. Gác mái ở ngay trên đầu mình đây, cửa lên thì ở kia, sau tấm màn."
-
-Bác kéo màn sang một bên. Cửa vẫn ở đó. Bác mở ra, và sau cửa là một khoang hẹp cao vút, tối om, trên đỉnh có chút ánh sáng ban ngày.
-
-Cầu thang cũng ở đó. Nó nằm dưới đáy, đủ cả, thành một đống.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện xảy ra thế nào? · Ngọn núi kéo sợi dây**
-
-Không phải ở đâu quả dọi cũng chỉ thẳng xuống. Năm 1774, nhà thiên văn Nevil Maskelyne đến Schiehallion, một ngọn núi ở Scotland có hình dáng rất đều đặn. Ông treo quả dọi ở sườn phía nam, rồi ở sườn phía bắc, và dựa vào nó để đo xem các ngôi sao đứng ở đâu. Ở mỗi sườn, ngọn núi kéo vật nặng về phía mình một chút. Sau khi hiệu chỉnh và so sánh, ông tìm ra một sức kéo bằng 11,7 giây cung, chưa bằng một phần trăm của một độ. Từ đó ông tính ra cả trái đất nặng gấp chừng bốn lần rưỡi một quả cầu nước to bằng nó.
-
-*Nguồn: MacTutor History of Mathematics, "Nevil Maskelyne".*
-:::
-
-::: card
-**Lời của chính họ · Quả dọi cho cậu bé mười tuổi**
-
-Khoảng năm 1391, Geoffrey Chaucer viết một cuốn sách nhỏ cho một cậu bé tên là Lewis, dạy cách dùng astrolabe, một dụng cụ để đo sao. Lewis đang ở "tendre age of ten yeer", tức cái tuổi lên mười non nớt. Tiếng Latin của cậu còn ít, nên Chaucer viết bằng tiếng Anh. Có một chỗ ông cần đến quả dọi. Cậu bé phải treo một vật nặng vào sợi dây cao quá đầu mình, và sợi dây ấy, Chaucer viết, "mot hange evene perpendiculer", nghĩa là phải buông thật thẳng, ở giữa thiên cực và mắt cậu. Đó là chỗ sớm nhất trong tiếng Anh mà người ta tìm thấy chữ này.
-
-*Nguồn: G. Chaucer, A Treatise on the Astrolabe, bản do W. W. Skeat biên tập (Project Gutenberg 45027), Lời mở đầu và phần II, mục 23; về năm viết, J. Miller, "Earliest Known Uses", chữ P.*
-:::
-
-::: links
-**Truyện sau:** 10.4, *Cái bóng của ngọn tháp*. Tấm ván ở trên gác mái, còn cầu thang thì không. Có một cái lỗ trên mái, một ô cửa sổ ở tháp đồng hồ, và một cái thang mà với đâu cũng thiếu.
-
-**Quay lại:** 5.6, *Ngôi nhà bốn phòng*, nơi góc vuông vẫn nằm sẵn từ đầu, và 4.6, *Khi hai thế giới hợp lại*.
-
-**Bưu thiếp từ ga A2** (Những chiều không gian vô hình): *"Oliver thân mến, chúng tôi lấy thế giới nằm ngoài một thế giới, rồi lại lấy thế giới nằm ngoài cái ấy. Cứ tưởng thế là về đến nhà. Chưa hẳn. Ở đây không có chiều cuối cùng. Gửi thêm dây nhé. Edmund & Sons, chi nhánh Vô Tận."*
-
-**Bưu thiếp từ ga G3** (Đồi của người thợ gốm): *"Alice thân mến, trên một cái bình, chỗ nào cũng có cột riêng của mình, và chẳng hai chỗ nào cạnh nhau chịu giống nhau. Chúng tôi bán lẻ từng cái. Edmund & Sons, chi nhánh Bình Gốm."*
-
-**Trong Math3 Handbook:** A1, mục 10.3, định nghĩa `def:orthogonal-complement`, các mệnh đề `prop:orth-complement-subspace` và `prop:fundamental-orthogonality`, định lý `thm:complement`, và cái bẫy `pit:orth-perpendicular-planes`, tức là câu đố 2.
-:::
+*Nguồn: G. Strang, "The Four Fundamental Subspaces: 4 Lines", Học viện Công nghệ Massachusetts.*

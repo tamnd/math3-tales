@@ -1,237 +1,207 @@
 ---
-title: Cái bóng rộng nhất
+title: Phương hướng kể được nhiều chuyện nhất
+form: 2
 ---
 
-::: riddle
-| Đèn soi, ta mới ra đời,
-| Lúc co một nắm, lúc phơi rộng dài.
-| Bạn đâu có nhích gót hài,
-| Cầm đèn đi một vòng ngoài mà xem.
-| Ta xòe rộng nhất thì nên
-| Lấy con số ấy khắc lên nhãn này.
+Đứng ở cổng mà nhìn vào, luống hoa dài nhất vườn bà Margaret chỉ có đúng một bông hoa. Oliver được giao đi đếm diên vĩ, vì mỗi bông cần một cốc nước. Cậu nhìn qua cổng, đếm đến một, rồi quay về với một chiếc cốc.
+
+Bà Margaret đặt tay lên vai cậu, dắt cậu vòng sang lối đi bên cạnh luống. Ở đó có ba mươi mốt bông. Bà trồng chúng thành một hàng chạy thẳng từ cổng vào trong, và bông đầu tiên cao quá, che khuất hết các bông đứng sau.
+
+![Hình 1. Một hàng diên vĩ nhìn từ hai chỗ. Luống hoa vẫn là một.](figs/01-vi.svg)
+
+::: {.verse}
+**Đứng ở cổng**
+
+| Đứng ngay ở cổng mà trông,
+| Oliver đếm một bông, ghi liền.
+| Luống hoa ong lượn vang rền,
+| Một bông đâu thể ồn lên thế này?
+| Vòng qua cái máy bơm tay,
+| Qua cây lê cổ, thấy đầy những hoa.
+| Ba mươi mốt đóa hiện ra.
+| Hoa đâu có trốn, cậu ta đứng nhầm.
 :::
 
-::: sofar
-**Chuyện đã qua.** Đến thứ Bảy, Alice và Oliver vẫn ở nhờ trong nhà kính của bà Margaret, bên kia sông. Hôm thứ Hai, hai đứa bày năm cây con thành năm viên sỏi, trung bình nằm ở cái bơm, một lối đi là *to*, lối kia là *cao*. Hai thứ ấy đi cùng nhau đến tám phần mười. Nhưng trong cuốn sổ lớn có một con số mà bà Margaret biết chắc là sai, và chẳng ai tìm ra nó sai ở đâu.
+Alice thì vẫn nghĩ về mấy chiếc lá bí hôm trước. Chúng cũng là một đám mây điểm, mà đám mây thì nhìn được từ nhiều phía. Nhìn từ phía nào thì các điểm đứng cách xa nhau nhất? Và có phải đi hết một vòng mới biết được không?
+
+## Mỗi chiếc lá một con số
+
+Đây lại là năm chiếc lá ấy, đã định tâm. Hai con số cho biết mỗi lá rộng hơn và dài hơn trung bình bao nhiêu.
+
+| Lá | 1 | 2 | 3 | 4 | 5 |
+|---|---:|---:|---:|---:|---:|
+| Rộng − 4 | −3 | −1 | 0 | 1 | 3 |
+| Dài − 5 | −3 | −1 | 0 | 3 | 1 |
+
+Giả sử nhãn của mỗi chiếc lá chỉ đủ chỗ cho một con số. Oliver sẽ ghi chiều rộng. Alice sẽ ghi chiều dài. Cả hai đều có phương sai $5$, nên chẳng bên nào phân biệt các chiếc lá giỏi hơn bên nào.
+
+Nhưng đâu chỉ có hai cách. Hãy kẻ một đường thẳng bất kỳ qua gốc tọa độ, rồi từ mỗi điểm đi vuông góc tới đường thẳng ấy. Chỗ ta gặp đường thẳng là bóng của điểm. Khoảng cách từ gốc đến bóng, một phía ghi dấu cộng, phía kia ghi dấu trừ, là **tọa độ** của chiếc lá trên đường thẳng.
+
+![Hình 2. Bóng của năm chiếc lá trên ba đường thẳng. Trên đường nghiêng, chúng nằm cách xa nhau nhất.](figs/02-vi.svg)
+
+Để tính tọa độ, ta tả đường thẳng bằng một mũi tên $\mathbf w$ dài $1$. Cái bóng này ta đã gặp ở Chương 10: lấy từng số của chiếc lá nhân với số tương ứng của mũi tên, rồi cộng lại. Với mũi tên $(0{,}6;\ 0{,}8)$, lá 4 có tọa độ $1\cdot0{,}6+3\cdot0{,}8=3$. Vậy tọa độ là một tổ hợp của các đặc điểm, giống như cỡ và dáng ở truyện trước, còn hai con số của mũi tên chính là hai hệ số.
+
+Sao mũi tên phải dài đúng $1$? Mũi tên dài gấp đôi thì mọi tọa độ cũng gấp đôi, và phương sai lớn gấp bốn, dù các chiếc lá chẳng hề xa nhau thêm chút nào. Nếu mũi tên dài bao nhiêu cũng được thì cứ mũi tên dài hơn là thắng. Bắt mọi mũi tên cùng dài $1$ thì cuộc thi mới công bằng.
+
+Hướng nào cho các tọa độ có phương sai lớn nhất thì gọi là **phương chính** thứ nhất của đám mây. Cách nhìn dữ liệu theo các phương chính có tên là **phân tích thành phần chính**.
+
+## Xoay đường thẳng
+
+Alice đặt thước qua giữa hình rồi xoay từng chút một. Mỗi lần dừng lại, cô tính phương sai của năm tọa độ. Mũi tên ứng với góc 0° là $(1;\ 0)$, còn ứng với góc 90° là $(0;\ 1)$. Ở góc 45°, mũi tên đi về phía rộng bao nhiêu thì đi về phía dài bấy nhiêu. Mũi tên $(1;\ 1)$ đúng là như thế, nhưng dài $\sqrt2$, nên mũi tên dài $1$ phải là $(1;\ 1)/\sqrt2\approx(0{,}71;\ 0{,}71)$.
+
+![Hình 3. Phương sai của các tọa độ khi đường thẳng xoay. Góc tính từ trục chiều rộng.](figs/03-vi.svg)
+
+| Góc | 0° | 45° | 90° | 135° | 180° |
+|---|---:|---:|---:|---:|---:|
+| Phương sai | 5 | 9 | 5 | 1 | 5 |
+
+Đường tốt nhất nghiêng 45°, nằm chính giữa chiều rộng và chiều dài. Còn ở 135° thì các cái bóng nép sát vào nhau, như những bông diên vĩ khi nhìn từ cổng. Đường tốt nhất và đường tệ nhất cách nhau đúng một góc vuông. Liệu có phải tình cờ không?
+
+Với hai đặc điểm thì xoay thước còn được. Nhưng mỗi bông diên vĩ có bốn đặc điểm, và trong không gian bốn chiều thì số hướng để xoay nhiều vô kể. Phải có cách nào hay hơn là thử.
+
+## Những mũi tên không chịu xoay
+
+Cách ấy nằm trong ma trận hiệp phương sai $S$. Ta có thể đem $S$ nhân với một mũi tên, và thường thì mũi tên nhận được chỉ sang hướng khác. Chẳng hạn mũi tên $(1;\ 0)$ biến thành $(5;\ 4)$. Nhưng hai mũi tên Alice gặp ở góc 45° và góc 135° thì giữ nguyên đường thẳng của mình:
+
+$$\begin{bmatrix}5&4\\4&5\end{bmatrix}\begin{bmatrix}1\\1\end{bmatrix}=\begin{bmatrix}9\\9\end{bmatrix}=9\begin{bmatrix}1\\1\end{bmatrix},\qquad\begin{bmatrix}5&4\\4&5\end{bmatrix}\begin{bmatrix}-1\\1\end{bmatrix}=\begin{bmatrix}-1\\1\end{bmatrix}.$$
+
+![Hình 4. Ma trận S xoay mũi tên đầu tiên. Hai mũi tên kia chỉ dài ra hoặc giữ nguyên.](figs/04-vi.svg)
+
+Mũi tên không bị ma trận đẩy ra khỏi đường thẳng của mình gọi là **vector riêng**, và số lần mũi tên dài ra gọi là **trị riêng**. Ta đã quen chúng từ Chương 8, và ở đó cũng có cách tìm chúng mà không cần thước. Ở đây, mũi tên thứ nhất nghiêng 45° và có trị riêng $9$. Mũi tên thứ hai nghiêng 135° và có trị riêng $1$. Hai trị riêng đúng bằng hai phương sai mà Alice vừa tìm được bằng thước.
+
+Không phải tình cờ. Muốn biết vì sao, hãy lấy một mũi tên khác, chẳng hạn mũi tên $(0{,}6;\ 0{,}8)$ lúc nãy. Công thức ở truyện trước cho phương sai của các tọa độ: $5\cdot0{,}6^2+5\cdot0{,}8^2+2\cdot0{,}6\cdot0{,}8\cdot4=8{,}84$. Còn một cách nữa cũng ra số ấy. Ma trận $S$ biến mũi tên thành $(6{,}2;\ 6{,}4)$. Tích vô hướng của mũi tên ban đầu với mũi tên mới là $0{,}6\cdot6{,}2+0{,}8\cdot6{,}4$, và lại bằng $8{,}84$. Lúc nào cũng vậy: muốn có phương sai dọc theo một mũi tên, ta lấy tích vô hướng của mũi tên với chính mũi tên ấy sau khi được $S$ kéo giãn.
+
+Bây giờ ta đi tới đầu mũi tên bằng hai bước: một bước $c$ theo vector riêng thứ nhất, một bước $s$ theo vector riêng thứ hai. Độ dài của hai bước là bóng của mũi tên trên hai đường thẳng ấy: $c=(0{,}6+0{,}8)/\sqrt2\approx0{,}99$ và $s=(0{,}8-0{,}6)/\sqrt2\approx0{,}14$. Bình phương lên thì $c^2=1{,}96/2=0{,}98$ và $s^2=0{,}04/2=0{,}02$. Cộng lại được đúng $1$, như định lý Pythagoras đòi hỏi, vì hai bước vuông góc với nhau và mũi tên dài $1$.
+
+Ma trận kéo giãn bước thứ nhất dài gấp $9$ lần và giữ nguyên bước thứ hai. Trong tích vô hướng, hai bước vuông góc nhân nhau được $0$, nên phần nào chỉ nhân với phần cùng phương: $c$ nhân với $9c$, $s$ nhân với $1s$. Vậy phương sai dọc theo một mũi tên bất kỳ dài $1$ là
+
+$$9c^2+1s^2,\qquad\text{với}\qquad c^2+s^2=1.$$
+
+Với mũi tên của ta thì được $9\cdot0{,}98+1\cdot0{,}02=8{,}82+0{,}02=8{,}84$. Đây là lần thứ ba ta gặp số này.
+
+Công thức trên là một trung bình của $9$ và $1$, trong đó $c^2$ và $s^2$ cho biết mỗi số nặng bao nhiêu. Trung bình thì không bao giờ vượt quá số lớn hơn. Muốn đạt tới $9$ phải dồn hết trọng số cho số $9$, tức là $c^2=1$: mũi tên phải nằm đúng theo vector riêng thứ nhất. Trục chiều rộng nằm chính giữa hai vector riêng, nên $c^2=s^2=\tfrac12$ và trung bình là $5$, đúng như Alice đã tính.
+
+Lập luận này chỉ cần các vector riêng vuông góc với nhau và có đủ nhiều. Chương 12 đã hứa cả hai điều ấy cho mọi ma trận đối xứng, mà ma trận hiệp phương sai thì luôn đối xứng. Có bốn đặc điểm thì có bốn vector riêng. Vector riêng ứng với trị riêng lớn nhất là phương chính thứ nhất, và chẳng ai phải đi hết một vòng nữa.
+
+## Phương thứ hai thêm được gì
+
+Nếu nhãn còn chỗ cho một con số nữa, số ấy nên nói một điều mới. Vì vậy ta tìm đường tốt nhất trong những đường vuông góc với đường thứ nhất. Cũng lập luận như trên, đó là vector riêng ứng với trị riêng lớn thứ hai. Trong hình của ta thì chỉ còn một đường, đường 135°.
+
+![Hình 5. Năm chiếc lá trên hai trục mới, vẽ đúng theo số đo.](figs/05-vi.svg)
+
+Theo phương thứ nhất, chiều rộng và chiều dài có hệ số bằng nhau, nên tọa độ thứ nhất đo cỡ lá. Theo phương thứ hai, chiều dài được cộng vào còn chiều rộng bị trừ đi, nên tọa độ thứ hai đo dáng lá. Lá 4 dài so với bề rộng của mình thì nằm phía trên trục ngang, lá 5 rộng so với bề dài của mình thì nằm phía dưới. Lá 1 nằm ngay trên trục, vì dáng ở đây tính bằng xen-ti-mét chứ không theo tỉ lệ.
+
+Ở truyện trước, Alice nghĩ ra cỡ và dáng vì Oliver muốn một câu trả lời duy nhất. Bây giờ hai đặc điểm ấy tự hiện ra từ đám mây. Chỉ có phương sai của cỡ lá là $9$ chứ không phải $18$. Các hệ số $(1;\ 1)$ của truyện trước tạo thành một mũi tên dài $\sqrt2$, nên khi ấy mỗi tọa độ lớn gấp $\sqrt2$ lần ở đây, còn bình phương thì lớn gấp đôi.
+
+Chiều rộng và chiều dài đi cùng nhau, với hiệp phương sai $4$. Hai tọa độ mới thì có hiệp phương sai $0$. Các lá 1, 2 và 3 có tọa độ thứ hai bằng $0$. Lá 4 và lá 5 có cùng tọa độ thứ nhất là $2{,}83$, còn tọa độ thứ hai là $1{,}41$ và $-1{,}41$. Hai tích là $4$ và $-4$, nên tổng bằng $0$. Xét về xu hướng thẳng, số thứ hai không nhắc lại điều gì số thứ nhất đã nói.
+
+Hai trục mới có làm đám mây phân tán hơn trước không? Không. Lúc trước tổng hai phương sai là $5+5=10$, bây giờ là $9+1=10$. Tổng ấy đo các điểm nằm xa tâm đến đâu, mà điều đó thì xoay trục kiểu gì cũng vậy. Chỉ có cách chia phần là khác.
+
+![Hình 6. Tổng phương sai giữ nguyên. Hai trục mới chia phần không đều.](figs/06-vi.svg)
+
+Riêng tọa độ thứ nhất giữ $9/10$ tổng phương sai. Người ta nói tọa độ này **giải thích** được 90 phần trăm phương sai. Nếu không cần đến phần còn lại, ta có thể bỏ số thứ hai đi. Khi có nhiều đặc điểm, ta lấy lần lượt từng phương, cho đến khi tổng các phần đủ lớn cho việc mình cần.
+
+## Mỗi bông diên vĩ một con số
+
+Alice làm y như vậy với năm bông diên vĩ. Ma trận $S$ của chúng có bốn trị riêng: $5{,}844$; $0{,}070$; $0{,}013$ và $0{,}001$. Riêng trị riêng đầu đã chiếm 98,6 phần trăm của tổng, nên mỗi bông hoa chỉ cần một con số là giữ được gần hết độ phân tán của cả bốn số đo.
+
+![Hình 7. Năm bông diên vĩ trên phương chính thứ nhất, và công thức tính tọa độ của chúng.](figs/07-vi.svg)
+
+Các hệ số giống như một công thức nấu ăn, đọc lên là hiểu. Chiều dài cánh hoa góp phần nhiều nhất, còn chiều rộng lá đài hầu như không góp gì. Nhìn chung, bông nào có tọa độ lớn thì cánh dài, cánh rộng và đài dài. Bông 1 và bông 2 nằm tít bên trái, ba bông kia nằm bên phải, vậy là chỉ cần một đường thẳng cũng thấy được hai nhóm hoa trong vườn bà Margaret.
+
+Một người khác, hay một máy tính khác, có thể tìm ra đúng công thức ấy nhưng mọi dấu đều ngược lại. Khi đó bông 1 và bông 2 sang bên phải. Như thế không sai, vì mũi tên và mũi tên ngược với nó cùng nằm trên một đường thẳng.
+
+## Khi nhìn rộng nhất lại là nhìn nhầm
+
+Oliver đã nhớ đời chuyện cái cổng. Lần sau, khi được cử đi xem luống đậu thơm, cậu đi thẳng tới bên cạnh luống rồi về báo rằng đậu nở hoa đỏ. Thật ra có cả đỏ lẫn trắng. Đậu trồng thành hai hàng, và hàng đỏ đứng trước che mất hàng trắng. Lần này thì phải đứng ở cổng mới thấy đủ hai màu.
+
+![Hình 8. Ba đám mây hay gây rắc rối. Ở đám giữa, một chiều rộng bị ghi là 14 chứ không phải 4.](figs/08-vi.svg)
+
+| Đám mây | Chuyện gì xảy ra | Nên làm gì |
+|---|---|---|
+| Vòng tròn, phía nào cũng rộng như nhau | Đường nào cũng cho cùng một phương sai, nên không có phương nào đứng đầu | Vẽ ra xem, đừng tin mũi tên |
+| Một số bị ghi sai | Mũi tên chạy theo đúng một điểm, từ 45° sụp xuống còn khoảng 11° | Tìm những điểm nằm xa hẳn các điểm khác và kiểm tra lại |
+| Hai hàng dài | 91 phần trăm phương sai nằm dọc theo luống, còn hai màu lại khác nhau theo chiều ngang | Xem cả những phương có phương sai nhỏ |
+
+Chuyện ở hàng thứ hai ta đã gặp với số trung bình ở truyện 14.1: bình phương khiến một điểm ở xa trở nên rất nặng. Hàng thứ ba quan trọng nhất. Phương pháp này cho biết các vật khác nhau nhiều nhất theo hướng nào, chứ không biết bạn đang muốn tìm sự khác nhau nào.
+
+Rắc rối về đơn vị cũng còn nguyên. Nếu các đặc điểm khác đơn vị, hãy chuẩn hóa các cột trước đã.
+
+## Con đường đã đi
+
+![Hình 9. Cách tìm các phương chính. Bước cuối cùng dành cho đôi mắt.](figs/09-vi.svg)
+
+Alice viết bài này lên mặt sau mười bảy chiếc nhãn cây, mỗi nhãn một dòng, nhãn đầu tiên ghi tên bài:
+
+::: {.verse}
+**Tìm hướng mà nhìn**
+
+| Từ điểm, đi vuông góc
+| Cho tới đường kẻ xiên.
+| Tọa độ là chỗ gặp,
+| Trừ, cộng tùy mỗi bên.
+|
+| Tìm mũi tên qua S
+| Chỉ dài, chẳng quay ngang.
+| Mũi nào dài ra nhất
+| Cho bóng trải thênh thang.
+|
+| Phương sau đứng vuông góc,
+| Kể thêm điều chưa hay.
+| Cộng phương sai các phía,
+| Tổng chẳng hề đổi thay.
+|
+| Nhưng nếu bút ghi lầm
+| Hay điều tìm quá nhỏ,
+| Đứng chỗ nhìn rộng nhất
+| Vẫn có khi không rõ.
 :::
 
-Tấm nhãn làm bằng kẽm, to bằng ngón tay cái. Người ta lấy đinh mà khắc lên, và chỉ đủ chỗ cho một dấu trừ với một chữ số.
-
-"Một trăm hai mươi tấm," bà Margaret bảo cái hộp đựng nhãn. "Mỗi chậu một tấm."
-
-Các chậu đứng thành một hàng dài bên vách kính, từ lò sưởi ra đến cửa, chậu nào cũng có một cây con. Đêm bắt đầu lạnh. Cây bé phải được đứng cạnh lò, cây khỏe thì ra phía cửa, chỗ gió lùa, còn những cây khác xếp ở giữa, lần lượt từ bé đến lớn. Vậy mỗi cây cần một con số cho biết nó lớn đến chừng nào. Trong sổ của bà Margaret, mỗi cây lại có hai số, to bao nhiêu và cao bao nhiêu.
-
-"Thế bà khắc số nào?" bà hỏi đôi ủng của Oliver. Chưa hẳn là hỏi Oliver, nhưng cũng không còn là hỏi ấm trà nữa.
-
-"Số to ạ," Oliver nói.
-
-"Số cao ạ," Alice nói.
-
-Là bạn thì bạn ghi gì lên nhãn? Mỗi cây chỉ được một con số, và người ta sẽ chỉ đọc con số ấy thôi.
-
-"Nhỡ cây nào cũng to như nhau thì sao?" Alice nói. "Thì bà phải khắc một trăm hai mươi lần cùng một số. Khắc làm gì cho mòn đinh."
-
-"Thế thì lấy cái nào mà chúng *khác nhau* nhiều nhất," Oliver nói. "Cái ấy mới kể được chuyện!" Cậu giở lại trang hôm thứ Hai. *To* được 5, *cao* cũng được 5. Hòa. Cậu nhìn hai số 5 một lúc. "Nhưng ai bảo cứ phải là to hay cao?" cậu nói. "Trên bãi cỏ, ở *giữa* hai lối còn bao nhiêu là chỗ!"
-
-![Hình 1. Một trăm hai mươi cái chậu từ lò sưởi ra đến cửa, và một tấm nhãn chỉ đủ chỗ cho một con số.](figs/1-label.svg)
-
-## Mười tám lần xoay
-
-Cậu vác cây sào đậu dài nhất ra bãi cỏ. Nếu đặt sào dọc theo lối này, mỗi viên sỏi cứ theo đường ngắn nhất mà đi thẳng sang sào, và chỗ nó tới cho biết cây to bao nhiêu. Đặt sào dọc theo lối kia thì chỗ ấy cho biết cây cao bao nhiêu. Nhưng sào muốn nằm thế nào chẳng được. Nếu nó nằm chéo, chỗ tới sẽ kể mỗi thứ một ít. Cậu chỉ việc xoay sào cho đến khi các viên sỏi tới những chỗ xa nhau nhất.
-
-Năm viên sỏi vẫn nằm nguyên từ hôm qua. Có sáu viên.
-
-"Có thêm một cây nữa ạ?" cậu gọi với.
-
-Bà Margaret đang tỉa hàng rào phía bờ sông. Cái kéo của bà kêu *xoẹt, xoẹt, xoẹt*, nghỉ một nhịp, rồi lại *xoẹt, xoẹt, xoẹt*.
-
-"Bao giờ cũng có thêm một, hơn số mình tưởng," bà bảo hàng rào. "Bà cắt theo nhịp đàn dương cầm bên kia. Cho có bạn. Tháng trước có hôm tay trái đánh hơi chậm."
-
-Oliver không hỏi gì về cây đàn. Cậu đang mải đếm bước. Viên mới nằm tít ngoài xa, một mình một chỗ. To mười ngón, cao không ngón.
-
-"Đấy là cái củ," cậu bảo Alice, lúc ấy vừa cầm cuộn dây đi ra. "Nó chưa nảy mầm."
-
-Alice định nói gì đó, nhưng giáo sư lại đang cần người kéo ông ra khỏi ghế vải.
-
-Sáu không phải là năm, nên Oliver tính lại trung bình, đúng như phải làm. To được 5, cao được hơn 4 một chút. Cậu cắm cái cào vào chỗ ấy, cách bơm hơn một bước, rồi đặt sào tựa vào cào. Sáu viên sỏi đi sang sào. Cậu đếm xem mỗi viên tới chỗ cách cào bao xa, bình phương lên rồi cộng lại. Xong cậu xoay sào đi mười độ và làm lại từ đầu. Dọc theo lối *to*, tổng là 50, dọc theo lối *cao* là 41. Cậu làm mười tám lần, và cỏ quanh cái cào nằm rạp cả xuống. Tổng lớn nhất là 56. Khi ấy cây sào chỉ lệch sang phải lối ra sông ba mươi độ, về phía những cây to mà *thấp*.
-
-"Lùn và mập," Oliver nói. "Hóa ra với hoa diên vĩ thì cái ấy mới đáng kể. Ai mà ngờ!"
-
-![Hình 2. Cây sào của Oliver ở chỗ tốt nhất. Sáu viên sỏi đi thẳng sang sào, và cậu ghi lại xem mỗi viên tới chỗ cách cái cào bao xa.](figs/2-pole.svg)
-
-Thế là cậu có một công thức cho mọi cây. Lấy gần hết phần to hơn trung bình, rồi bớt đi một nửa phần cao hơn trung bình. Năm cây hôm thứ Hai được −2, −2, −1, −2 và 1, còn cây thứ sáu được 6. Rồi cậu ngồi xuống trước một trăm hai mươi cái chậu, tay cầm đinh. Cây nào cậu cũng đo hai lần. Cậu quên cả bữa trưa. Khi cậu khắc xong dấu trừ cuối cùng, bà Margaret đã châm đèn.
-
-## Cây nào số sáu?
-
-Bà Margaret nhìn nhãn mà xếp các chậu thành hàng. Bà không nhìn cây. Bà tin mấy tấm nhãn, vì cậu đã làm cẩn thận đến thế.
-
-"Trừ một," bà đọc. "Trừ hai. Trừ hai. Trừ một. Trừ một." Bà tháo kính ra lau, rồi đọc tiếp. Hơn một nửa số nhãn ghi −1 hoặc −2. "Tấm nào cũng nói gần như tấm nào."
-
-Rồi bà dí mũi vào mấy cái cây. Ngay cạnh lò là cây số 1, cái cây đứng lọt trong chén đựng trứng. Sát bên nó, chậu kề chậu, là cây số 4, cây cao nhất trong năm cây. Cả hai đều mang nhãn −2.
-
-![Hình 3. Hai người hàng xóm bên lò sưởi, cùng một con số trên nhãn.](figs/3-labels.svg)
-
-"Lại có một cây khỏe, đáng ra phía cửa," bà nói. "Cây thứ sáu, được 6. Bà làm gì có cây thứ sáu."
-
-"Nó ở ngoài bãi cỏ ạ," Oliver nói. "Nó chưa nảy mầm."
-
-Họ xách đèn đi ra. Cỏ đã ướt. Các viên sỏi từ 1 đến 5 vẫn ở chỗ cũ. Chỗ viên thứ sáu thì chẳng còn gì, và từ đó một vệt bạc mảnh chạy qua bãi cỏ, thẳng tắp, về phía luống rau diếp.
-
-"Ôi," Alice nói.
-
-"Củ gì mà củ," bà Margaret nói. "Đấy là đứa *ăn* mấy cái củ."
-
-Không ai cười, dù giáo sư phải ngước lên ngắm trăng một lát. Con ốc sên nằm im cả ngày nếu trời nắng. Tối đến nó mới bò. Nó đã kéo cây sào về phía mình. Với năm cây còn lại, cây sào nằm như thế gần như là tệ nhất trong mọi cách nằm. Và sau đó thì cậu đã làm đúng hết, một trăm hai mươi lần.
-
-Oliver cất cây đinh vào túi. Cậu không nói một lời nào.
-
-## Tấm khăn trải giường
-
-"Anh sẽ làm lại," mãi sau cậu mới nói. "Không có nó. Mười tám lần." Cậu nhìn bãi cỏ tối om. "Mà có thấy viên sỏi nào nữa đâu."
-
-Alice bèn cắm bên mỗi viên sỏi một cây que. Ít ra như thế còn tìm được chúng. Cô vừa cắm đến que thứ năm thì bà Margaret xách đèn đi ngang bãi cỏ, gọi mọi người vào ăn xúp.
-
-Hôm ấy là ngày giặt. Phía sau cái bơm, trên dây phơi còn một tấm khăn trải giường, và trên tấm khăn có năm cái bóng dài. Bà Margaret đi tới đâu, chúng cử động tới đó. Chúng chụm lại như các ngón của một bàn tay đang nắm, rồi lại xòe ra.
-
-"Bà cứ đi tiếp đi ạ!" Alice nói. "Đi vòng quanh ạ! Anh Oliver, *nhìn kìa*. Cây sào của anh đấy!"
-
-"Khăn trải giường mà."
-
-"Là *cả hai*! Anh bắt từng viên một đi thẳng sang sào. Ánh đèn thì làm cho cả năm que cùng một lúc. Que nào cũng đi thẳng sang khăn, thế là có bóng. Mấy cái bóng xa nhau bao nhiêu thì các chỗ của anh cũng xa nhau bấy nhiêu!"
-
-Họ gỡ tấm khăn khỏi dây. Alice cầm một đầu, Oliver cầm một đầu, đứng ở một bên bãi cỏ. Bà Margaret cầm đèn đứng bên đối diện, xa hết mức mà khu vườn cho phép. "Lúc nào bà cũng phải ở ngay trước mặt bọn cháu nhé," Alice nói. "Tấm khăn phải nhìn thẳng vào ngọn đèn." Rồi cả ba chậm rãi đi ngang quanh cái bơm, như người ta khiêng tủ qua một ngôi nhà tối. Giáo sư bưng nồi xúp đi theo sau.
-
-Bạn nghĩ sao? Ở chỗ nào thì các bóng chụm lại nhất, và từ đó phải đi bao xa thì chúng rộng nhất?
-
-Đến một chỗ, trên khăn chỉ còn ba cái bóng. Ba que đầu đứng thẳng hàng sau lưng nhau, nên một bóng là đủ cho cả ba. Hai que kia đứng sát ngay hai bên.
-
-"Đứng đây thì chúng nó chẳng kể được gì mấy," Oliver nói. "Mà chỗ này gần đúng chỗ anh đặt sào."
-
-Họ đi tiếp. Các bóng tách ra, tách ra nữa, rồi lại bắt đầu chụm vào. "Lùi lại!" Alice gọi. "Chút nữa. *Đây*."
-
-Lúc này tấm khăn nằm chéo qua bãi cỏ, đúng chính giữa hai lối đi, từ mảnh của những cây gầy và thấp sang mảnh của những cây to và cao. Ở một đầu là bóng của cây số 1. Ở đầu kia là cây số 4 và cây số 5, đứng sau lưng nhau.
-
-"Bé ở phía ấy, lớn ở phía này," Oliver nói chậm rãi. "Đấy là *cỡ*. Không phải to, cũng không phải cao. Chỉ là cái cây lớn chừng nào thôi." Cậu bước trên cỏ, đo từ chỗ đứng ban nãy sang chỗ này. "Đúng một phần tư vòng. Từ chỗ hẹp nhất đến chỗ rộng nhất là một phần tư vòng, không sai một li."
-
-![Hình 4. Hai lần nhìn bãi cỏ từ trên xuống. Bên trái, đèn chiếu dọc theo hàng que nên các bóng chụm vào nhau. Bên phải, tấm khăn đã đi thêm một phần tư vòng, và các bóng rộng hết cỡ. Hai số 1 và 9 đo cái gì thì phần bí mật sẽ kể.](figs/4-sheet.svg)
-
-"Người ta gọi đó là **phương chính** thứ nhất," giáo sư nói và đưa cho cậu bát xúp. "Còn chỗ bóng của một cây rơi xuống, tính từ giữa ra, gọi là **điểm số** của cây ấy. Đó chính là thứ cần ghi lên nhãn."
-
-Dưới ánh đèn, Oliver lật năm tấm nhãn lại. Kẽm có hai mặt, nhưng cũng chỉ có hai. Cậu khắc −4, −1, 0, 3 và 3.
-
-"Còn mấy tấm kia?" Alice hỏi.
-
-"Mai," Oliver nói. "Tất cả." Cậu nhấc nhấc cái hộp trong tay. "Chỉ còn mỗi mặt này thôi đấy."
+Vậy nhìn từ phía nào thì các điểm đứng cách xa nhau nhất? Dọc theo mũi tên mà $S$ kéo giãn nhiều nhất, và không cần đi vòng quanh mới tìm được. Nhưng con đường vừa rồi phải đi vòng qua $S$: lập bảng của mọi cặp đặc điểm trước, rồi mới tìm mũi tên. Liệu chính bảng số đã định tâm có cho ngay được các phương, và cho luôn cả chỗ đứng của từng chiếc lá không?
 
 ## Bí mật toán học
 
-Lấy một bảng đã quy tâm $X_c$ và một mũi tên $\mathbf w$ dài 1. Bóng của một hàng trên đường thẳng của $\mathbf w$ là tích vô hướng của hàng ấy với $\mathbf w$, và đó là **điểm số**. Tất cả các điểm số gộp lại là $X_c\mathbf w$. Chúng cộng lại bằng 0, và phương sai của chúng là
+> Cho $Z$ là ma trận dữ liệu đã định tâm có $n\ge2$ hàng, $d$ cột, và $S=\frac1{n-1}Z^{\mathsf T}Z$.
+>
+> **Tọa độ theo vector đơn vị $\mathbf w$:** $Z\mathbf w$. Trung bình của chúng bằng $0$ và phương sai bằng $\mathbf w^{\mathsf T}S\mathbf w$.
+>
+> **Vector riêng:** vì $S$ đối xứng nên có các vector đơn vị $\mathbf w_1,\dots,\mathbf w_d$ đôi một vuông góc sao cho $S\mathbf w_k=\lambda_k\mathbf w_k$ và $\lambda_1\ge\lambda_2\ge\dots\ge\lambda_d\ge0$.
+>
+> **Phương chính:** phương sai lớn nhất theo một vector đơn vị là $\lambda_1$, đạt được theo $\mathbf w_1$. Trong các vector đơn vị vuông góc với $\mathbf w_1,\dots,\mathbf w_{k-1}$, phương sai lớn nhất là $\lambda_k$, đạt được theo $\mathbf w_k$.
+>
+> **Tỉ lệ:** $\lambda_1+\dots+\lambda_d$ là tổng phương sai. Nếu tổng ấy khác $0$, phương thứ $k$ giải thích được tỉ lệ $\lambda_k/(\lambda_1+\dots+\lambda_d)$. Tọa độ theo hai phương $\mathbf w_k$ khác nhau có hiệp phương sai bằng $0$.
 
-$$\frac{\lVert X_c\mathbf w\rVert^2}{N-1}=\mathbf w^{\mathsf T}S\,\mathbf w.$$
+Chữ $\lambda$ là chữ l của tiếng Hy Lạp, đọc là lam-đa. Ký hiệu $\lambda_1\ge\lambda_2$ nghĩa là số thứ nhất lớn hơn hoặc bằng số thứ hai. Nếu hai trị riêng bằng nhau, như ở vòng tròn, thì hai phương của chúng không cố định, và cặp phương vuông góc nào trong mặt phẳng ấy cũng dùng được. Với các chiếc lá thì $\mathbf w_1=(1;\ 1)/\sqrt2$ và $\mathbf w_2=(-1;\ 1)/\sqrt2$. Trong tiếng Anh, tọa độ theo phương chính gọi là score.
 
-Vậy ma trận hiệp phương sai $S$ của hôm qua biết bóng rộng bao nhiêu theo *mọi* phương. Nếu tấm khăn làm với lối *to* một góc $\theta$ thì $\mathbf w=(\cos\theta;\sin\theta)$, và với năm cây con ta được
+Vì sao hiệp phương sai của hai tọa độ bằng $0$? Vì nó bằng $\mathbf w_1^{\mathsf T}S\mathbf w_2=\lambda_2\,\mathbf w_1^{\mathsf T}\mathbf w_2$, mà tích sau cùng bằng $0$ do hai mũi tên vuông góc.
 
-$$\mathbf w^{\mathsf T}\begin{pmatrix}5&4\\4&5\end{pmatrix}\mathbf w=5+4\sin2\theta.$$
+## Sổ tay của Alice
 
-Dọc theo cả hai lối đi, số này bằng 5. Nó lớn nhất ở 45°, bằng 9, và nhỏ nhất ở 135°, bằng 1.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Tọa độ trên một đường thẳng | Bóng của một điểm | Cho mỗi vật một con số |
+| Phương chính thứ nhất | Lối đi bên cạnh luống, nơi thấy đủ mọi bông hoa | Thấy các điểm cách xa nhau nhất |
+| Vector riêng của $S$ | Mũi tên dài ra mà không bị xoay | Tìm hướng mà không phải thử hết |
+| Phương thứ hai | Lá 4 ở trên trục, lá 5 ở dưới trục | Thêm điều mà số thứ nhất chưa nói |
+| Tỉ lệ phương sai | Hai thanh dài bằng nhau | Quyết định giữ lại bao nhiêu con số |
+| Lời nhắc | Hàng hoa đỏ che mất hàng hoa trắng | Nhớ rằng lớn chưa chắc đã quan trọng |
 
-![Hình 5. Độ rộng của bóng theo mọi phương. Ở phương nào, đường cong cách cái bơm một quãng bằng phương sai của phương ấy. Nó có hình củ lạc, và hai đường được đánh dấu vuông góc với nhau.](figs/5-peanut.svg)
+## Thử nghĩ xem
 
-Vậy có phải thử hết mọi phương không? Không. Hãy xem $S$ làm gì với hai mũi tên quen nhất của đêm nay:
+1. Ở một khu vườn khác, các chiếc lá có $S=\begin{bmatrix}3&0\\0&7\end{bmatrix}$, trong đó chiều rộng đứng trước. Nếu chỉ ghi một con số lên nhãn thì bạn ghi số nào, và số ấy giữ được bao nhiêu phần phương sai?
+2. Một chiếc lá bí mới rộng $6$ xen-ti-mét, dài $9$ xen-ti-mét. Dùng các trung bình cũ là $4$ và $5$, hãy tìm hai tọa độ của lá này. Lá có to không? Có dài so với bề rộng của mình không?
+3. Mọi điểm của một đám mây nằm trên cùng một đường thẳng nghiêng. Nếu có hai đặc điểm thì hai trị riêng bằng bao nhiêu?
 
-$$S\begin{pmatrix}1\\1\end{pmatrix}=\begin{pmatrix}9\\9\end{pmatrix}=9\begin{pmatrix}1\\1\end{pmatrix}\qquad S\begin{pmatrix}-1\\1\end{pmatrix}=\begin{pmatrix}-1\\1\end{pmatrix}$$
-
-Chúng là những mũi tên không quay, tức **vectơ riêng** của $S$, và các phương sai chính là trị riêng của chúng. Bảng nào cũng thế. $S$ là tấm gương của chính nó, và từ Chương 12 ta biết một ma trận như vậy có đủ bộ vectơ riêng đôi một vuông góc. Xếp chúng theo trị riêng, $\lambda_1\ge\lambda_2\ge\dots\ge\lambda_d$. Dọc theo $\mathbf w_1$, phương sai lớn nhất trong mọi phương, và nó bằng $\lambda_1$. Trong các phương vuông góc với $\mathbf w_1$, phương sai lớn nhất là $\lambda_2$, dọc theo $\mathbf w_2$, và cứ thế tiếp tục.
-
-- **Không mất gì cả, chỉ chia lại thôi.** $9+1$ cũng bằng $5+5$. Phương thứ nhất giữ $9/10$ tổng phương sai, nên một con số trên nhãn kể được 90 phần trăm. Đó là tỉ lệ **phương sai được giải thích** của nó.
-- **Các con số mới không nhắc lại lời nhau.** Điểm số trên $\mathbf w_1$ và điểm số trên $\mathbf w_2$ có hiệp phương sai 0. Với *to* và *cao*, con số ấy là 4.
-- **Mũi tên này không có đầu có đuôi.** Lấy $-\mathbf w_1$ thì mọi điểm số đổi dấu, và như thế cũng đúng. Nếu hai chương trình cho dấu khác nhau thì chẳng chương trình nào sai.
-
-::: verse
-| Nhãn con chỉ một số thôi,
-| Thì ghi chỗ chúng khác đôi khác mười.
-| Xách đèn đi một vòng chơi,
-| Bóng xòe rộng nhất là nơi nên dừng.
-| Rẽ ngang, bóng rúm lại cùng.
-| Nhưng xem lại sỏi, xin đừng vội tin:
-| Ốc sên một chú nằm im
-| Cũng xoay cả hướng ta tìm nãy nay.
+::: {.answers}
+**Lời giải.** 1. Chiều dài. Ma trận kéo giãn $(1;\ 0)$ dài gấp $3$ và $(0;\ 1)$ dài gấp $7$, nên hai trục có sẵn đã là hai phương chính. Tỉ lệ là $7/10$. 2. Hai độ lệch là $2$ và $4$. Tọa độ thứ nhất là $(2+4)/\sqrt2\approx4{,}24$, tọa độ thứ hai là $(4-2)/\sqrt2\approx1{,}41$. Lá này to hơn cả năm chiếc lá kia, và so với bề rộng thì cũng dài như lá 4. 3. Trị riêng thứ hai bằng $0$, vì các điểm không phân tán chút nào theo phương vuông góc với đường thẳng. Trị riêng thứ nhất là tổng phương sai.
 :::
 
-::: {.play #widest-shadow}
-![Năm cây que và bóng của chúng trên tấm khăn](figs/play-still.svg)
+## Ghi chú lịch sử
 
-**Cái bóng rộng nhất.** Hãy xoay tấm khăn bằng thanh trượt, tìm chỗ các bóng xòe rộng nhất và chỗ chúng chụm lại. Từ chỗ này sang chỗ kia là bao xa? Những số nào sẽ được ghi lên nhãn? Rồi cho con ốc vào và tìm lại chỗ rộng nhất. Trên giấy: vẽ năm viên sỏi lên giấy kẻ ô, cắt một dải giấy có mép thẳng, đặt nó qua điểm giữa, rồi đánh dấu chỗ mỗi viên sỏi tới.
-:::
+**Con la tên là Dynamite.** Harold Hotelling đặt tên cho phương pháp này vào năm 1933, trong một bài báo về nhiều số đo có liên hệ với nhau. Ông viết: "Chúng ta sẽ gọi đây là phương pháp các thành phần chính." Trước đó, trong Thế chiến thứ nhất, quân đội cho rằng ông hợp nhất với việc chăm sóc la. Một con la tên là Dynamite, nghĩa là thuốc nổ, đá ông gãy chân. Vì thế ông không phải ra trận, và đến tháng 2 năm 1919 thì giải ngũ.
 
-## Thử tại nhà: củ khoai dưới ánh đèn
+*Nguồn: "Harold Hotelling", MacTutor History of Mathematics Archive; J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", chữ P.*
 
-Bổ đôi một củ khoai tây, cắm năm sáu cây tăm thẳng đứng lên mặt phẳng, thành một hàng chéo, nhưng đừng ngay ngắn quá. Đặt một ngọn đèn ở cuối phòng và cầm một tờ giấy sau củ khoai. Bây giờ xoay củ khoai thật chậm. Đánh dấu lên giấy vị trí các bóng khi chúng rộng nhất và khi chúng hẹp nhất. Sau đó cắm thêm một cây tăm sát tận mép, và xem nó làm gì với cả bọn.
+**Khi vài con số bị sai.** Chỉ vài lần lỡ bút là đủ làm các phương chính quay đi chỗ khác. Năm 2009, Emmanuel Candès, Xiaodong Li, Yi Ma và John Wright hỏi liệu có sửa được một bảng số khi vài ô bị sai nặng mà không ai biết là ô nào. Họ chứng minh rằng, với những điều kiện thích hợp, có thể tách đúng bảng ấy thành hai bảng: một bảng chỉ cần vài phương, và một bảng gần như toàn số $0$, chứa các chỗ sai. Một ví dụ của họ là đoạn phim từ chiếc máy quay canh một nơi nào đó. Phông nền vào bảng thứ nhất, còn những gì chuyển động phía trước vào bảng thứ hai.
 
-## Câu đố
-
-1. Ở một khu vườn khác, ma trận hiệp phương sai của *to* và *cao* là $\begin{pmatrix}3&0\\0&7\end{pmatrix}$. Ở đó nên ghi gì lên nhãn, và nó giữ bao nhiêu phần của phương sai?
-2. Alice và Oliver mệt quá nên cầm khăn hơi lệch, dọc theo $(3;4)$ chứ không dọc theo $(1;1)$. Khi ấy bóng rộng bao nhiêu? Có tệ lắm không?
-3. Có người lấy mũi tên $(-1;-1)/\sqrt2$ làm phương thứ nhất. Bây giờ năm tấm nhãn ghi gì, và bà Margaret phải biết điều gì trước khi xếp chậu?
-
-::: answers
-**1.** Chiều cao. Các vectơ riêng của ma trận nằm dọc theo hai lối đi, và số lớn hơn là 7. Phần nó giữ là $7/10$. **2.** Với $\mathbf w=(3;4)/5$, ta được $(5\cdot9+2\cdot4\cdot12+5\cdot16)/25=8{,}84$. Nhiều nhất là 9, nên gần như chẳng mất gì. Gần đỉnh, đường cong rất phẳng. **3.** Là 4, 1, 0, −3 và −3. Vẫn là hàng ấy, nhưng ngược đầu, nên bà phải biết đầu nào là lò sưởi.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Ngọn đèn ở cuối vườn tỏa sáng ra như cái quạt, nên trên tấm khăn thật, các bóng xa nhau hơn các que một chút. Đèn phải ở rất xa thì các tia mới đi song song. Oliver cũng không may. Nếu có một trăm hai mươi viên sỏi thì một con ốc kéo lệch được ít hơn nhiều. Nhưng nó vẫn kéo, vì các khoảng cách được bình phương. Và ta không được bỏ một điểm chỉ vì nó làm ta vướng. Viên thứ sáu của Oliver không phải là cây con, và họ đã thấy nó bò đi đâu. Có khi chính kẻ lạc loài lại là điều đáng tìm.
-
-## Trên bến tàu
-
-Ngồi trên bậc cửa nhà kính ăn xúp, họ nhìn thấy bến tàu ở bên kia. Sau lưng họ, bà Margaret đặt đèn lên bàn và mở cuốn sổ ra.
-
-"Tối nào bà cũng thắp ngọn đèn ấy ạ?" Oliver hỏi.
-
-"Phải thấy thì mới viết được chứ."
-
-"Suốt *ba mươi năm* ạ?" Cậu bỏ thìa xuống. "Trên đài thiên văn có người ghi bà vào sổ đấy! Ông ấy tên là Henry. Một ánh sáng nhỏ, đêm nào cũng có, mà ông ấy không tìm ra nó là gì. Ông ấy chỉ biết là nó không ở trên trời."
-
-"Đúng rồi," bà Margaret nói. "Nó ở trên bàn."
-
-Bà tìm thấy con ốc trong luống rau diếp, đúng chỗ bà nghĩ. Bà không ném nó qua tường. Oliver đi lấy một tấm nhãn trong hộp, tấm ghi số 6, và cắm xuống đất bên cạnh nó. "Chỉ có tấm này là đúng," cậu nói.
-
-Alice lại đặt cuốn sổ lên đầu gối. "Bãi cỏ có hai chiều," cô nói. "Mình cầm khăn đi vòng quanh được. Nhưng hoa diên vĩ có những *bốn* số. Bốn chiều thì đi vòng đằng nào?"
-
-Giáo sư dịch ngọn đèn lại gần, đẩy một chồng giấy cũ sang bên. Trên cùng là một tờ kẻ toàn ô vuông nhỏ, một trăm ô, có ô bị tô đen. Dưới nó là một tờ nữa, một tờ nữa, rồi lại một tờ nữa.
-
-"Cái gì đây ạ?" Alice hỏi.
-
-"À, cái ấy," bà Margaret nói. "Con mèo ấy mà."
-
-"Nhưng có những *bốn* tờ! Bọn cháu chỉ nhận được hai thôi!"
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Người ấy là ai? · Con la tên là Thuốc Nổ**
-
-Harold Hotelling sinh năm 1895 ở Fulda, bang Minnesota, nơi cha ông bán cỏ khô. Rồi ô tô ra đời, và chẳng ai cần cỏ khô nữa. Người con đi học làm báo. Trong Thế chiến thứ nhất, quân đội giao cho ông trông la. Một con la tên là Thuốc Nổ đá ông gãy chân, vì thế ông không phải sang Pháp cùng sư đoàn. Một thầy giáo, E. T. Bell, thuyết phục ông theo toán. Năm 1933, Hotelling viết một bài về cách rút ra vài con số mới từ nhiều con số có liên quan với nhau. Trong bài ông gọi đó là phương pháp thành phần chính.
-
-*Nguồn: Bài "Harold Hotelling", kho lưu trữ lịch sử toán học MacTutor, và J. Miller, trang về những lần dùng đầu tiên của các từ toán học, chữ P.*
-:::
-
-::: card
-**Hôm nay, ở chỗ làm · Nhặt con ốc ra**
-
-Vài con số sai có thể làm các phương chính quay đi hẳn. Năm 2009, bốn nhà nghiên cứu Candès, Li, Ma và Wright hỏi liệu có tìm được các phương ấy không, khi một phần các ô trong bảng đã hỏng mà không ai biết là ô nào. Họ chứng minh rằng nhiều khi vẫn được. Bảng được tách làm hai. Một phần chỉ cần ít phương, phần kia gần như chỗ nào cũng bằng 0. Họ thử với phim của một máy quay trông coi một nơi. Khung cảnh đứng yên phía sau vào phần thứ nhất. Những gì cử động phía trước vào phần thứ hai.
-
-*Nguồn: E. J. Candès, X. Li, Y. Ma và J. Wright, bài về thành phần chính khi dữ liệu có ô hỏng, arXiv 0912.3599, 2009.*
-:::
-
-::: links
-**Truyện sau:** 14.4, *Bốn buổi tối của con mèo*, nơi một bảng số hóa ra là một cánh cổng, và con mèo có hai nửa cái đuôi.
-
-**Quay lại:** 14.2, *Bốn góc của bãi cỏ*, nơi có các số 5, 4 và 5. Cả 10.4, *Cái bóng của ngọn tháp*, nơi cái bóng là chỗ gần nhất có thể tới.
-
-**Bưu thiếp từ ga P7** (Thống kê toán học): *"Oliver thân mến, các vị quan tòa đã gạch tên con ốc của cháu khỏi danh sách. Con ốc xin xử lại. Nó bảo nó đến trước. Edmund & Sons, chi nhánh Ý kiến thứ hai."*
-
-**Trong Math3 Handbook:** A1, mục 14.3, định lý `thm:pca-variance`, định nghĩa `def:principal-direction` và `def:explained-variance`. Năm cây con nằm trong `ex:pca-five-directions`.
-:::
+*Nguồn: E. J. Candès, X. Li, Y. Ma và J. Wright, bài báo về các thành phần chính của một bảng có ô sai, arXiv 0912.3599, 2009.*

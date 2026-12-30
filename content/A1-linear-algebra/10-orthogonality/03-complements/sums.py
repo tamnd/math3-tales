@@ -1,36 +1,57 @@
-"""Every number of A1 10.3 that a reader can check."""
-from math import acos, asin, degrees, isclose, sin
+"""The numbers of A1 10.3: a steep reading desk, a pencil, a fly and the rooms of a matrix."""
+from math import acos, degrees, sqrt
 
-dot = lambda u, v: sum(a*b for a, b in zip(u, v, strict=True))
-mix = lambda a, u, b, v: tuple(a*x+b*y for x, y in zip(u, v, strict=True))
-angle = lambda u, v: degrees(acos(dot(u, v)/(dot(u, u)*dot(v, v))**.5))
-RIGHT, BACK, MAST, PLUMB = (8, 0, 1), (0, 4, 1), (-1, -2, 8), (0, 0, 1)
+EDGE, DOWN = (2, -1, 0), (0, 1, -1)   # two lines on the sheet: along the edge, and one that crosses it
+PENCIL, UPRIGHT = (1, 2, 2), (0, 0, 1)  # square to the sheet, and straight up
+FLY = (3, 3, 0)
+ON, OFF = (2, 1, -2), (1, 2, 2)       # the part of the fly on the sheet and the part along the pencil
+A = [EDGE, DOWN, tuple(p + q for p, q in zip(EDGE, DOWN, strict=True))]
+CHECK = (1, 1, -1)                    # square to all columns of A
 
-# the plumb line is not square to the floor, the mast of the tale is
-assert dot(PLUMB, RIGHT) == 1 == dot(PLUMB, BACK) and round(angle(PLUMB, BACK)) == 76
-assert dot(MAST, RIGHT) == 0 == dot(MAST, BACK)
-assert 15 < angle(PLUMB, MAST) < 16 and 1 < 4*sin(asin(1)*angle(PLUMB, MAST)/90) < 1.1    # four metres of mast, a good metre at the top
-assert [(x, y) for x in range(-9, 10) for y in range(-9, 10) if 8*x+8 == 0 and 4*y+8 == 0] == [(-1, -2)]
 
-# the crumb of the beetle, and every other place of the floor
-assert mix(1, RIGHT, 1, BACK) == (8, 4, 2) and -8-8+16 == 0
-assert all(dot(MAST, mix(a, RIGHT, b, BACK)) == 0 for a in range(-9, 10) for b in range(-9, 10))
+def dot(u, v):
+    return sum(a * b for a, b in zip(u, v, strict=True))
 
-# the jump of Euclid
-jump = (7, 2, 10)
-assert dot(jump, MAST) == 69 == dot(MAST, MAST) and mix(1, (8, 4, 2), 1, MAST) == jump and -7-4+80 == 69
 
-# with one board only, the mast can swing: all of these are square to RIGHT
-assert all(dot((-1, y, 8), RIGHT) == 0 for y in range(-9, 10))
+def times(rows, x):
+    return tuple(dot(r, x) for r in rows)
 
-# puzzles
-m = (-3, -2, 6)
-assert dot(m, (2, 0, 1)) == 0 == dot(m, (0, 3, 1)) and dot(m, m) == 49
-p = (6, -8, 16)
-assert dot(p, MAST) == 138 == 2*69 and mix(1, p, -2, MAST) == (8, -4, 0) == mix(1, RIGHT, -1, BACK) and dot((8, -4, 0), MAST) == 0
 
-# the play: boards (8, 4, 2) and (8, -4, 0), mast (x, y, 8) in half steps, and the second board laid beside the first
-A, B = (8, 4, 2), (8, -4, 0)
-half = [k/2 for k in range(-10, 11)]
-assert [(x, y) for x in half for y in half if isclose(dot((x, y, 8), A), 0) and isclose(dot((x, y, 8), B), 0)] == [(-1, -2)]
-assert len([1 for x in half for y in half if dot((x, y, 8), A) == 0]) > 5
+def on_the_desk(v):
+    """The place of v seen from the sheet: along the edge, down the sheet, away from the sheet."""
+    down = (2, 4, -5)
+    return dot(v, EDGE) / sqrt(5), dot(v, down) / sqrt(45), dot(v, PENCIL) / 3
+
+
+if __name__ == '__main__':
+    assert times((EDGE, DOWN), PENCIL) == (0, 0) and times((EDGE, DOWN), UPRIGHT) == (0, -1)
+    assert round(degrees(acos(2 / 3))) == 48  # between straight up and the pencil, so also the slope of the desk
+    # a mixture of the two lines
+    c, d = 1, 2
+    mixed = tuple(c * p + d * q for p, q in zip(EDGE, DOWN, strict=True))
+    assert mixed == (2, 1, -2) == ON and dot(mixed, PENCIL) == 0
+    # whatever is square to the pencil is x/2 times a less z times b
+    for x in range(-4, 5, 2):
+        for z in range(-3, 4):
+            y = -x // 2 - z
+            assert dot((x, y, z), PENCIL) == 0 and tuple(x // 2 * p - z * q for p, q in zip(EDGE, DOWN, strict=True)) == (x, y, z)
+    # the fly
+    assert dot(FLY, PENCIL) == 9 == dot(PENCIL, PENCIL) and tuple(p + q for p, q in zip(ON, OFF, strict=True)) == FLY
+    assert dot(ON, PENCIL) == 0 and dot(ON, OFF) == 0 and ON == tuple(p - 2 * -1 * q for p, q in zip((2, -1, 0), (0, 1, -1), strict=True))
+    assert dot(ON, ON) + dot(OFF, OFF) == dot(FLY, FLY) == 18
+    # the machine hears only the part on the sheet
+    assert A[2] == (2, 0, -1)
+    assert times(A, FLY) == times(A, ON) == (3, 3, 6) and times(A, OFF) == (0, 0, 0)
+    for j in range(3):
+        assert dot(CHECK, [row[j] for row in A]) == 0
+    assert dot(CHECK, (3, 3, 6)) == 0 and dot(CHECK, (3, 3, 7)) == -1
+    # two walls of a room, 2 + 2 > 3, and the edge that lies in both
+    assert dot((0, 0, 1), (0, 0, 1)) == 1
+    assert 7 + 3 == 10
+    # the directions of the sheet are at right angles and have length 1
+    u, v, h = on_the_desk(FLY)
+    assert abs(u * u + v * v + h * h - 18) < 1e-9 and abs(h - 3) < 1e-9
+    # think about it
+    assert dot((4, 1, 0), (1, 1, 0)) / dot((1, 1, 0), (1, 1, 0)) == 2.5
+    assert times(((1, 0, -1), (1, 1, 1)), (1, -2, 1)) == (0, 0)
+    print('ok')

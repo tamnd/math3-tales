@@ -1,276 +1,189 @@
 ---
 title: The Mirror of Mr Householder
+form: 2
 ---
 
-::: sofar
-**The story so far.** The piano stands on its cross, and it has lost eleven strings. Verity had ten. One key is silent, nine hundred tickets are sold, and Eleanor has gone home without a word. In the lid of the piano there is only one line left: *Turn the board until the last row hears what the first row hears.*
+Oliver had been standing before the tall mirror in the corridor for ten minutes, and he was losing an argument with it.
+
+He maintained that a mirror exchanges left and right. When he raised his right hand, the boy in the glass raised his left, and that was the proof. The boy in the glass did not deny it.
+
+"He does it on purpose," said Oliver.
+
+But then, asked Alice, why does he not stand on his head? A mirror has no idea which way is up. If it exchanges left and right, it ought to exchange top and bottom as well.
+
+So they made a trial, one direction after another. The window was at Oliver's side, and the ceiling was above him.
+
+| Oliver points | The boy in the glass points |
+|---|---|
+| up at the ceiling | up at the ceiling |
+| at the window beside him | at the window beside him |
+| straight at the mirror | straight at Oliver |
+
+Up stayed up, and the window stayed the window. Only one single direction was turned round, and that was the one that goes straight into the glass. Nobody had exchanged any hands. Oliver looks into the glass, and the boy looks out of it. To compare the two, we turn the boy round in our thoughts until he faces the same way as Oliver, and only by this turning does his hand become a left one.
+
+![Figure 1. An arrow that points upwards stays as it is. An arrow that points straight at the glass is turned round, and so is Oliver's arm.](figs/01-en.svg)
+
+Behind the two hung the signpost "To the garden", and it still pointed up askew, as if the garden were in the attic. For this they had come. A mirror was all that the corridor had to offer, and now they knew at least what it does. An upright one leaves up as up, so it is of no use for a crooked sign. But this mirror hung on two pins between its posts, and one could tilt it as far as one liked. Can a tilted mirror bring a signpost level?
+
+## Once to the glass, once more behind it
+
+The direction that goes straight out of the glass is called the **normal** of the mirror, and we write it as an arrow $\mathbf v$. For any arrow $\mathbf x$ we can do what we did with the tower. We split it into a part along $\mathbf v$, which is its shadow on $\mathbf v$, and a rest that is square to $\mathbf v$. The rest lies in the mirror and stays. The shadow is turned round.
+
+To turn it round, one takes it off twice. After the first time the arrow ends on the glass, and after the second time it ends just as far behind it:
+
+$$H\mathbf x=\mathbf x-2\,\frac{\langle\mathbf v,\mathbf x\rangle}{\langle\mathbf v,\mathbf v\rangle}\,\mathbf v$$
+
+Put a mirror along the old road to the tower. The road has the direction $(2,1)$, so $\mathbf v=(-1,2)$ is a normal. The tower stood at $\mathbf x=(4,3)$. The products are $\langle\mathbf v,\mathbf x\rangle=2$ and $\langle\mathbf v,\mathbf v\rangle=5$. Taking off $\tfrac25\mathbf v$ once leads to $(4.4,\ 2.2)$, and there lies the white pebble. Taking it off a second time leads to $(4.8,\ 1.4)$, and there stands the tower in the mirror.
+
+![Figure 2. The way of the tower through the mirror. The pebble lies exactly halfway.](figs/02-en.svg)
+
+How long the normal is does not matter, for if $\mathbf v$ is doubled, then the fraction is halved. It must only not be the arrow $\mathbf 0$, which has no direction.
+
+A mirror keeps every length. The two parts stand at a right angle, so the square of the length is the sum of their two squares, and a square does not care whether its arrow points forwards or backwards. The machine $H$ is therefore an orthogonal matrix, and in the plane it is the flip from the kitchen. In books a flip is called a **reflection**. The mirror has one more good quality. Whoever looks at the reflection of a reflection sees the thing itself, so $HH=I$. This machine is its own way back.
+
+## Which mirror brings it level?
+
+Seen from its nail, the signpost was the arrow $(3,4)$. It is $5$ long. Level, and pointing to the garden, it would be $(5,0)$. A mirror could never make $(6,0)$ of it, because it keeps the length. But will it make $(5,0)$?
+
+The mirror stood on rollers. They pushed it with one side against the wall, so that one of its pins came to stand right at the nail, and Oliver tilted the glass a little more and a little less. Each time the signpost in the glass pointed somewhere else, and its end was always on the same circle. Once it pointed at a jar of plums on the shelf.
+
+![Figure 3. Three tilts of the mirror and three images of the signpost. All of them lie on the circle of radius 5.](figs/03-en.svg)
+
+Alice left the mirror alone and looked at the wall. A mirror moves an arrow only along its normal. The way from the old place to the new one must therefore be the normal itself, and she could simply write it down:
+
+$$\mathbf v=\mathbf x-\mathbf y=(3,4)-(5,0)=(-2,4)$$
+
+She tried it out. The products are $\langle\mathbf v,\mathbf x\rangle=-6+16=10$ and $\langle\mathbf v,\mathbf v\rangle=4+16=20$. Twice $\tfrac{10}{20}$ is $1$, so exactly one whole $\mathbf v$ is taken off, and $(3,4)-(-2,4)=(5,0)$. The mirror itself is square to $\mathbf v$. It runs along the direction $(2,1)$, and so it is tilted far down, almost like a table.
+
+![Figure 4. The difference of the two arrows is the normal. The mirror passes through the middle between them.](figs/04-en.svg)
+
+It was no accident that one whole $\mathbf v$ came out. The two arrows are equally long, and so the way to the middle between their ends is at a right angle to their difference. This way is half of $\mathbf x+\mathbf y$, and the product says:
+
+$$\langle\mathbf x+\mathbf y,\ \mathbf x-\mathbf y\rangle=\|\mathbf x\|^2-\|\mathbf y\|^2=0$$
+
+Four pieces belong to this product, and two of them, $-\langle\mathbf x,\mathbf y\rangle$ and $\langle\mathbf y,\mathbf x\rangle$, have cancelled. So the mirror can go from the nail through this middle. With two arrows of different length the $0$ is missing, and no mirror helps. If $\mathbf x$ and $\mathbf y$ have the same length and are not the same arrow, there is exactly one mirror through the nail that exchanges them. No angle is needed for it, only a subtraction.
+
+They tilted the mirror until it had this direction. In the glass the signpost now pointed level to the garden door, although its words were in mirror writing, as one must expect of a flip. Alice drew the direction of the image on the wall with chalk. This was necessary, for whoever turns the sign turns the image too. Then they rolled the mirror aside, and Oliver turned the real signpost on its nail until it lay on the chalk line. The professor came by and asked who had measured the angle. Nobody had.
+
+## The other mirror
+
+There is a second level arrow of length $5$, the one that points the other way, to the broom cupboard: $(-5,0)$. Its mirror has the normal $(3,4)-(-5,0)=(8,4)$. The two normals have the product $-16+16=0$, so the two mirrors stand square to each other.
+
+![Figure 5. Two mirrors for one signpost. One sends it to the garden, the other to the broom cupboard.](figs/05-en.svg)
+
+In exact arithmetic one is as good as the other. A computer, however, keeps only so many digits, and then there is a great difference. Suppose that the signpost is already nearly level, $\mathbf x=(5,\ 0.2)$, and we calculate with two decimals only. The exact length is $5.004$, and we write $5.00$.
+
+| | the near mirror | the far mirror |
+|---|---|---|
+| We want | (5.00, 0) | (−5.00, 0) |
+| First number of the normal | 5 − 5.00 = 0.00 | 5 + 5.00 = 10.00 |
+| It should have been | −0.004 | 10.004 |
+| Normal | (0, 0.2) | (10, 0.2) |
+| What comes out | (5, −0.20) | (−5.00, 0.00) |
+
+The near mirror has to work with the small difference of two numbers that are nearly equal, and rounding has eaten up all of it. Its image is as crooked as before, only downwards. In the far mirror two numbers are added, and a rounding of $0.004$ does no harm to a $10$. So the rule is: send the arrow to the side where it is not. The minus sign that this brings is no error. One knows about it, and one can take it off at the end.
+
+![Figure 6. The arrow that is nearly level, with the heights drawn ten times too large. The near mirror lies level and sends the arrow down. The far mirror stands upright and hits.](figs/06-en.svg)
+
+::: {.verse}
+**Instructions for Tilting a Mirror**
+
+| Don't ask the angle, let it be,
+| But mark two places you can see:
+| The end you have, the end you need.
+| Subtract, and let the answer lead.
+| Then set the glass square to that line,
+| And level lies the crooked sign.
+| But if the two are close, decide
+| To send it to the other side.
 :::
 
-At seven o'clock on Saturday morning, Oliver rang the bell at Eleanor's door. He had prepared three sentences. When the door opened, he had one left.
+## A staircase of zeros
 
-"It was me," he said. "I read a number, and I didn't ask what it was about."
+For one signpost this would be a lot of trouble. But the columns of a matrix are signposts as well, and "level" then means that all numbers below the first one are $0$. Take
 
-Eleanor looked at him for some time. She had her coat on again, or still.
+$$A=\begin{pmatrix}1&-4&-3\\2&2&-1\\2&3&1\end{pmatrix}$$
 
-"How many strings did Verity have?" she asked.
+The first column $(1,2,2)$ is $3$ long. The far mirror sends it to $(-3,0,0)$, and its normal is $(1,2,2)-(-3,0,0)=(4,2,2)$. All three columns go through this mirror. The second column $(-4,2,3)$, for example, has the product $-16+4+6=-6$ with the normal, and the normal has the product $24$ with itself. Twice $\tfrac{-6}{24}$ is $-\tfrac12$, so half a normal is added, and $(-2,3,4)$ comes out. Now the lower part of the second column is $(3,4)$, and that is our old signpost. The far mirror for it had the normal $(8,4)$. The first row is finished, and nobody may touch it again. So we put a $0$ in front: a mirror with the normal $(0,8,4)$ changes only the second and the third place. It sends this part to $(-5,0)$.
 
-"Ten."
+$$A\ \xrightarrow{\ H_1\ }\ \begin{pmatrix}-3&-2&1\\0&3&1\\0&4&3\end{pmatrix}\ \xrightarrow{\ H_2\ }\ \begin{pmatrix}-3&-2&1\\0&-5&-3\\0&0&1\end{pmatrix}=R$$
 
-"And which key did she leave without?"
+Does the second mirror not spoil what the first one has done? It cannot. The first row is safe because of the $0$ in the normal. And the first column $(-3,0,0)$ has the product $0$ with this normal. It lies in the glass, and what lies in the glass stays.
 
-He told her.
+![Figure 7. Two mirrors, and the zeros go down like a staircase. The gold cells are still on the way, and the blue ones are finished.](figs/07-en.svg)
 
-"Oh, not *that* one!" said Eleanor, and she was down the stairs before him.
+At the end there is a triangle, as with the receipts in William's box, and it is the same thing. We have $H_2H_1A=R$. Each mirror is its own way back, so $A=H_1H_2R$, and $Q=H_1H_2$ is orthogonal, because two machines that keep all lengths keep them together as well. That is $A=QR$ once more. William takes off shadows until the bars are straight, and the receipts are left over. The mirrors make zeros until the receipts are left, and the bars come out by the way. If the columns are independent, the two results can differ only in signs, because the far mirrors like to put a minus on the diagonal.
 
-Verity took one string out and put it in a little further along. Now another key was silent, and that one had a rest after it. "People will think that it belongs there," said Eleanor. She took off her coat. Then she played a line and called down the hall: "And what do you hear in the last row?"
+## The bar that was nearly flat
 
-"Nothing," said Rosamund. She had to say it twice, because one did not hear her on the stage either.
+A promise from the workshop is still open. If one of the slanted bars lies nearly in the plane of the others, the process of William leaves a tiny rest, and most of this rest is rounding error. Alice let the professor's computer straighten the bars $(1,\tfrac12,\tfrac13,\dots)$, $(\tfrac12,\tfrac13,\tfrac14,\dots)$, $(\tfrac13,\tfrac14,\tfrac15,\dots)$ and so on, which lean on each other more and more. With four bars each has four numbers, and with eight bars each has eight.
 
-## Fold it
+The computer did it in three ways. First it worked as William does and measured every shadow on the bar as it came. Then it measured each shadow on what was still left of the bar, after the earlier shadows were off. On paper this gives the same, as we saw in the workshop. The third time it used mirrors. After each run Alice looked for the two new bars whose angle was farthest from $90°$.
 
-The board hung over the piano on its three arms, as large as a barn door. One could tilt it like the lid of a box and screw it tight. Below the last line on the sheet, in small letters, was one more: *For this one needs the householder.*
+| Number of bars | Worst angle, measured on the bar as it came | Worst angle, measured on what is left | Worst angle, mirrors |
+|---:|---:|---:|---:|
+| 4 | 90° | 90° | 90° |
+| 6 | 90° | 90° | 90° |
+| 8 | less than 1° | 90° | 90° |
+| 12 | less than 1° | less than 80° | 90° |
 
-"What's a householder?" asked Alice.
+![Figure 8. The two worst of eight new bars. On the left each shadow was measured on the bar as it came, on the right mirrors did the work.](figs/08-en.svg)
 
-"Whoever holds the house up," said William. "That was my grandmother. Now it's me."
+With eight bars two of William's "straight" ones lay almost on top of each other. Every shadow carries a small rounding error, and when nearly the whole bar is taken off, hardly anything but these errors is left. Whoever measures on what is left also measures the errors made so far, and takes a part of them off again. That helps for a long time, but with twelve bars it no longer helps enough.
 
-The professor coughed. "I think that she meant *Mr* Householder. The sum has his name."
+The mirrors did not notice any difficulty. The reason is that a mirror is a mirror whatever its normal is. Even if a rounding error turns the normal a little, the machine is still orthogonal, and orthogonal machines do not make old errors larger, as the crumb in the kitchen has shown. For a few bars that lean only a little, William's way is good and easier to understand. But the usual computer programs for $A=QR$ work with mirrors.
 
-"Does he live here?"
+They do not even write the matrix $H$ down. For a column of a thousand numbers it would have a million entries. The formula needs only products of lists and one subtraction, and that is a few thousand small steps.
 
-"No," said the professor. "He is in my drawer."
+## The road so far
 
-So they did it without him. William tilted the board, Eleanor played, and Rosamund was to lift a knitting needle when she heard something. First the sound went to the ceiling. Then the third row had all of it, and then the cleaning cupboard. By eleven o'clock Rosamund had knitted half a sleeve, and she had not lifted a needle once.
+![Figure 9. From an argument with a mirror to a triangle of zeros.](figs/09-en.svg)
 
-Verity crept under the lid and listened. "The deep strings send it up at a slant," she said. "Three forward for four up."
+The signpost points to the garden now, and Oliver has made peace with the boy in the glass. He maintains that he was right about the hands and only wrong about the reason.
 
-"And from the board it has to go straight to the back," said William. "The last row is as high as the board."
-
-Alice took one of the new programmes and drew it on the back. From one point she drew the arrow that they had, $(3,4)$, and the arrow that they wanted, $(5,0)$. She made them the same length, because a mirror does not stretch anything, and since yesterday everybody was rather careful about that.
-
-Now you have what they had: a sheet of paper and two arrows from one point, both five long. Somewhere between them there is a mirror that takes the one to the other. How do you find it, if you are not allowed to calculate?
-
-Oliver was still thinking about the strings. He was not thinking about the programme in his hands at all, and so he was folding it. He folded it through the point, and he held it against the lamp. One could see both arrows through the paper, and the one tip lay nearly on the other.
-
-He pushed a little, until it lay on it exactly. Then he pressed the crease with his thumb.
-
-"That's it," he said, and he was as surprised as anybody. "The crease is the mirror. It *put* the one on the other."
-
-He opened the sheet again. The crease went through the point where the arrows began, and it went through $(4,2)$, half way between the tips.
-
-![Figure 1. Lay the tip of the one arrow on the tip of the other and press. The crease is the mirror.](figs/1-fold.svg)
-
-"Two forward and one up," said William. He laid his spirit level on the board, and he tilted it until it rose by one for every two. Then he turned the screws.
-
-Eleanor played a line with the left hand.
-
-At the very back of the hall a knitting needle went up.
-
-## Twice the shadow
-
-"Can one do that without a programme as well?" asked Edmund. He had had them printed, and he had counted them.
-
-Alice took the one arrow away from the other, tip from tip, and got $(-2,4)$. That arrow stood square across the crease. "What lies along the mirror stays where it is," she said. "And what stands across it turns over. So I need the shadow on this one. If I take the shadow away once, I'm *on* the mirror. If I take it away twice, I'm through."
-
-$$(3,4)-2\cdot\frac{10}{20}\cdot(-2,4)=(5,0)$$
-
-"So that's how your friend does it," she said to the professor. "Twice the shadow."
-
-"He does nothing else," said the professor.
-
-![Figure 2. The hall from the side. The sound of the deep strings goes up to the board and then level to the last row.](figs/2-hall.svg)
-
-## Too close
-
-"I hear only your left hand, my dear," Rosamund called at noon. "The right one goes over my hat."
-
-Verity crept under the lid once more. The high strings were quite different. They sent their sound out almost level, five forward and only a fifth of a one up: $(5,\,0.2)$. It was nearly right as it was. But the hall was thirty metres long, and at the end of it that was more than a metre too high.
-
-"Then they get a mirror of their own," said Oliver. Edmund went to fetch the largest silver tray in his shop, and Oliver drew the new arrow on a new programme, and beside it the one that they wanted.
-
-He looked for a place to begin. The two tips were one millimetre apart. The dot of his pencil was thicker than that.
-
-He laid dot on dot as well as he could and pressed. He did it again, to be sure, and got another crease. The third was different again. "It's three mirrors," he said, "and I made them all from the same two arrows!"
-
-"It's because they're almost the same," said Alice. "What you need is the *difference*, and there's hardly any of it. It's all thumb."
-
-She turned the sheet round and round. A mirror could do more than one thing with an arrow. It could send it forwards, but it could also send it *back*. She made a dot on the other side, just as far away and exactly opposite. From the one tip to the other it was now ten squares. That was as long as her hand is wide, and a pencil dot more or less did not matter at all.
-
-"Alice," said Oliver, "that sends the music away from the people. That's the *wall* back there!"
-
-"Yes," said Alice. "And what does a wall do?"
-
-William turned round and looked at it. It was bare stone, perfectly upright. "I always wondered why she never let anybody hang a curtain there," he said.
-
-Edmund's tray came almost upright in front of the lid. The sound of the high strings went from there to the wall, and the wall sent it back over the piano, level, into the hall.
-
-At the back, two needles went up.
-
-![Figure 3. On the left the tips are so close that each thumb makes another crease. On the right the arrow goes the other way, and there is only one crease.](figs/3-close.svg)
-
-"Every computer does it like that," said the professor. "It has two mirrors to choose from, and it takes the far one. Then it changes the sign, and that costs nothing."
-
-In the evening one could read it in the lid of the piano, below the brown ink, in pencil:
-
-::: verse
-| Lay tip on tip and press the fold:
-| the crease will be the glass.
-| What lies along it keeps its place,
-| what stands across must pass.
-|
-| And if the two are far too near
-| for any thumb to tell,
-| then send the one the other way.
-| The wall will do as well.
-:::
-
-::: {.play #fold-line}
-![](figs/play-still.svg)
-
-**The fold line.** Turn the crease through the point until the arrow lands on the mark. Then press the button "Too close" and try the same with a thick thumb. Take the mark on the other side, and look at the difference. On paper: draw two arrows of the same length from one point on thin paper, lay tip on tip, hold it against a lamp and press.
-:::
-
-## Saturday, eight o'clock
-
-All nine hundred came. In the first row sat the baker, and in the last one sat Rosamund, who did not want to change her seat now.
-
-Eleanor came out, sat down, and looked at the board above her, and at the tray, and at the ten new strings. Then she began. The left hand had the Wave and the right hand had the March. They were square to each other, and they stayed square to the last row.
-
-Alice was waiting for the silent key. It came on the ninth line. There was the little knock of wood, and then there was the rest. And in the quiet between two notes one could hear a pair of garden shears.
-
-*Snip.*
-
-It was exactly in time. Oliver looked at Alice. The windows were closed, and there is no garden on Clock Square. When the line came back, the shears came back with it, and nobody in the hall seemed to find it strange.
-
-In the pause Rosamund came down to the piano with her knitting under her arm.
-
-"Lovely, my dear," she said. "I heard all three."
-
-"All three?" said Eleanor.
-
-"The left hand, the right hand, and you."
-
-Nobody spoke. Arthur looked at his shoes.
-
-"You hum," he said at last. "When you play. You've always done it. I sat beside you for eleven years. I thought that everybody could hear it. I thought that *you* could."
-
-"I do *not* hum," said Eleanor.
-
-Without a word, Arthur gave Alice the sheet on which he had written tonight's last line, in pencil, because he always did. It said $(12,-8,-6,2)$. Alice did not need long. Two Waves, as always, and three Marches. What was left over was loud, soft, soft, loud, and it was there seven times.
-
-"The Stranger," said Oliver.
-
-Eleanor had gone white, and then she went red. "But it got louder each evening!"
-
-"You got *better* each evening," said Arthur. "You only do it when you forget that you're there."
-
-"And I stopped because of that," said Eleanor slowly. "I thought that it was spoiling the two others."
-
-"But it can't," said Alice. "It's square to both of them. It's nought with your left hand, and it's nought with your right. It has never taken anything away from them. You could always have had all three."
-
-Eleanor sat down on her stool. It took a while. Then she asked Rosamund:
-
-"And one can hear it in the last row?"
-
-"Every note."
-
-"Good," said Eleanor.
-
-![Figure 4. The concert, and Arthur's pencil row. W is the Wave, M is the March, and S is the Stranger.](figs/4-concert.svg)
+From the small theatre to this corridor the same thing helped again and again. Two directions at a right angle do not disturb each other, and so one may ask about the first and leave the second in peace. At the end of the corridor there is a door that nobody had ever found open. Today it was, and on it hung a card in the professor's handwriting: "Laboratory. Everything may be touched." What does one see if one tilts the mirror with one's own hand?
 
 ## The mathematical secret
 
-Take an arrow $\mathbf v$ that stands square on a mirror. The mirror leaves everything alone that is square to $\mathbf v$, and it turns over what lies along $\mathbf v$. So one must take away the shadow on $\mathbf v$ twice:
+> For $\mathbf v\ne\mathbf 0$, the **Householder reflection** with the normal $\mathbf v$ is
+>
+> $$H=I-2\,\frac{\mathbf v\mathbf v^{\mathsf T}}{\mathbf v^{\mathsf T}\mathbf v},\qquad H\mathbf x=\mathbf x-2\,\frac{\langle\mathbf v,\mathbf x\rangle}{\langle\mathbf v,\mathbf v\rangle}\,\mathbf v$$
+>
+> It satisfies $H^{\mathsf T}=H$ and $HH=I$, so $H$ is orthogonal. It sends $\mathbf v$ to $-\mathbf v$, and every arrow square to $\mathbf v$ stays.
+>
+> **Target:** if $\|\mathbf x\|=\|\mathbf y\|$ and $\mathbf x\ne\mathbf y$, then $\mathbf v=\mathbf x-\mathbf y$ gives $H\mathbf x=\mathbf y$.
+>
+> **QR with mirrors:** for a square matrix $A$ with $n$ columns, at most $n-1$ reflections give a triangle, $H_{n-1}\cdots H_1A=R$. Then $A=QR$ with $Q=H_1\cdots H_{n-1}$.
 
-$$H\mathbf x=\mathbf x-2\,\frac{\mathbf v\cdot\mathbf x}{\mathbf v\cdot\mathbf v}\,\mathbf v,\qquad H=I-\frac{2\,\mathbf v\mathbf v^{\mathsf T}}{\mathbf v^{\mathsf T}\mathbf v}$$
+In $\mathbf v\mathbf v^{\mathsf T}$ a column stands before a row. This product is a whole matrix, with the entry $v_iv_j$ in row $i$ and column $j$. In $\mathbf v^{\mathsf T}\mathbf v$ the row stands first, and this is the number $\langle\mathbf v,\mathbf v\rangle$. So the first formula says: leave everything as it is, and take off the shadow on $\mathbf v$ twice.
 
-This is a **Householder reflection**. Look into the mirror twice and everything is as before, so $H^2=I$. It changes no length, so it is orthogonal, and it is its own way back. And if $\mathbf x$ and $\mathbf y$ have the same length, then $\mathbf v=\mathbf x-\mathbf y$ gives the mirror that sends $\mathbf x$ to $\mathbf y$. For $(3,4)$ there are two that make it level:
+## Alice's notebook
 
-| Send $(3,4)$ to | The arrow $\mathbf v$ | The table $H$ |
-| --- | --- | --- |
-| $(5,0)$ | $(-2,4)$ | $\begin{bmatrix}0.6&0.8\\0.8&-0.6\end{bmatrix}$ |
-| $(-5,0)$ | $(8,4)$ | $\begin{bmatrix}-0.6&-0.8\\-0.8&0.6\end{bmatrix}$ |
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Normal | The arm that points straight at the glass | Describe a mirror by one arrow |
+| Take off twice | Tower, pebble, tower in the mirror | Calculate the image |
+| $HH=I$ | The reflection of a reflection | Go back with the same mirror |
+| $\mathbf v=\mathbf x-\mathbf y$ | The mirror through the middle | Send an arrow where one wants it |
+| The far mirror | The signpost to the broom cupboard | Lose nothing by rounding |
+| Mirrors for $A=QR$ | A staircase of zeros | Get columns that stay square |
 
-On paper both are equally good. A computer has a thick thumb, because it rounds. If the first number of $\mathbf x$ is positive, it sends $\mathbf x$ to the negative side, and then it adds two numbers where it would have had to subtract two that are nearly equal.
+## Think about it
 
-What does it want with level arrows? It makes noughts. One mirror turns the first column of a table into one number with noughts below it. The next mirror leaves that column alone and does the same with the second one:
+1. Which mirror exchanges $(0,1)$ and $(1,0)$? Find a normal and the direction of the mirror.
+2. A signpost points to $(-3,4)$. Which of the two level targets is the safe one for a computer, and what is the normal?
+3. In space a mirror has the normal $(1,1,1)$. Where does $(1,2,3)$ go?
 
-$$\begin{bmatrix}-0.6&-0.8\\-0.8&0.6\end{bmatrix}\begin{bmatrix}3&1\\4&3\end{bmatrix}=\begin{bmatrix}-5&-3\\0&1\end{bmatrix}$$
-
-At the end there is a triangle, and that is the $R$ of Thursday. The mirrors together make the $Q$. It is the same $A=QR$ as in the smithy, but nothing was bent and nothing was cut off. So the arms stay square, also when they were almost the same at the beginning, and that is the repair which we promised you on Thursday.
-
-## Try it at home: the honest mirror
-
-Stand in front of a mirror and raise your right hand. The person in the mirror raises the hand on the same side as you, and for that person it is the left one. Now take two hand mirrors and put them together like an open book, exactly square to each other. Look into the corner and raise your right hand again. This time the person raises the hand on the other side, as somebody does who really stands opposite you. Two mirrors have turned you over twice, and that makes a turn, and not a mirror image.
-
-## Puzzles
-
-1. The sound of another string goes along $(5,12)$, and it has to be level. Which two mirrors can do it? Which of them would a computer take?
-2. Send $(3,4)$ through the first mirror of the table above, and then send what comes out through the second one. Where does it end? And where does any other arrow end?
-3. It works with four beats too. A mirror sends $(1,1,1,1)$ to $(-2,0,0,0)$. Before you calculate: what must be the first number of the March $(1,-1,1,-1)$ after this mirror? Then find the rest.
-
-::: answers
-**1.** The length is 13. The arrow $(-8,12)$ sends it to $(13,0)$, and $(18,12)$ sends it to $(-13,0)$. The computer takes the second one. **2.** At $(-3,-4)$. Every arrow ends exactly opposite, because the two mirrors are square to each other. That is the open book. **3.** It must be nought. The March is square to $(1,1,1,1)$, a mirror keeps each right angle, and so the new March is square to $(-2,0,0,0)$. With $\mathbf v=(3,1,1,1)$ one gets $(0,-\frac43,\frac23,-\frac43)$. Its length is 2, as before.
+::: {.answers}
+**Answers.** 1. The difference is $(0,1)-(1,0)=(-1,1)$, and the mirror stands along $(1,1)$. 2. The arrow points to the left, so the far target is $(5,0)$. The normal is $(-3,4)-(5,0)=(-8,4)$. 3. The products are $6$ and $3$, and twice $\tfrac63$ is $4$. So $(1,2,3)-4\,(1,1,1)=(-3,-2,-1)$. Both arrows have the squared length $14$.
 :::
 
-## Where the story is not quite true
+## History notes
 
-Sound is not an arrow. It spreads out on all sides, and only the high notes, with their short waves, are thrown back by a board as light is by a mirror. The deep notes go round it. So in a real hall one would treat the two hands the other way about, and one would measure for weeks. The sound that comes back from the wall would also have to get past Edmund's tray, which nobody in the hall mentioned. And nobody hears the three shares of a concert with four numbers in pencil. But it is true that a person can hum for years at the piano and not hear it. One of the cards is about that.
+**A philosopher among the matrices.** Alston Householder studied philosophy first. He became a doctor of mathematics in Chicago in 1937 and worked for eight years on the mathematics of living things. In 1946 he went to the laboratory at Oak Ridge in Tennessee, where he turned to calculating with the new computers. His paper on the mirrors appeared in 1958. It fills four pages, from page 339 to page 342, and it uses the same trick as Alice: one difference of two arrows, and a whole column becomes level.
 
-## On the landing
+*Sources: J. J. O'Connor and E. F. Robertson, "Alston Scott Householder", MacTutor, University of St Andrews; A. S. Householder, "Unitary Triangularization of a Nonsymmetric Matrix", Journal of the ACM 5 (1958), 339 to 342.*
 
-The bell for the second half was ringing when somebody fell in at the stage door. It was Henry, from the observatory. He had no hat, and he pressed a large notebook to his chest.
+**Order in the chaos.** In the 1950s there was a great number of methods for large systems of equations, and nobody had compared them properly. James Wilkinson, who was a master of this subject himself, wrote that the order in this chaos is mainly due to Householder. He had shown that many methods with quite different faces were at bottom the same one. In April 1961 he invited people from all over the world to Tennessee to talk about such questions. They still meet, and the meetings now bear his name. Two roads to $A=QR$, one with shadows and one with mirrors, are a good example for them.
 
-"Five nights," he said when he could speak. "The new light. I measured it five times, and I made no mistake, and the five numbers don't agree with each other! And next week the whole village wants to know from *me* where it will stand."
-
-"Which one is wrong?" asked Oliver.
-
-"None of them! That is the terrible thing."
-
-"Sit down," said Eleanor. "You can be desperate afterwards. Now there is music."
-
-She went out, and she played, and this time she knew it. In the middle there was a song that was on no sheet. She sang it as she had always sung, without opening her mouth very much, and one understood each word up to the last row.
-
-::: verse
-| My left hand had a road to go,
-| my right hand had its own,
-| and somebody went in between
-| whom I had never known.
-|
-| She took no beat from left or right.
-| I asked her for her name.
-| "I've sat here every single night,"
-| she said. "We are the same."
-:::
-
-Henry sat between Alice and Oliver with his five numbers on his knees. He forgot to look at them until the end.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Who was it? · The real Mr Householder**
-
-Alston Householder was born in 1904 in Rockford, Illinois. At the university he first studied philosophy, and not mathematics. After his doctorate in 1937 he worked for eight years on the mathematics of living things, and he was a joint author of a book about the nervous system. In 1946 he came to the laboratory at Oak Ridge and changed his subject once more: how does one calculate well with the new computers? There were many methods, and he showed that a good number of them were the same thing in different clothes. In 1961 he brought the experts together in the Smoky Mountains. Those meetings went on after he had left.
-
-*Source: MacTutor History of Mathematics, "Alston Scott Householder".*
-:::
-
-::: card
-**In their own words · "It's just an inevitable thing"**
-
-The Canadian pianist Glenn Gould sang when he played, and one can hear it on his recordings. In 1974 a reporter asked whether he would get rid of it if he could. Oh yes, said Gould, if it were on one frequency only, one that the piano did not need: "I would cue it out in a second; to me it's not a valuable asset, it's just an inevitable thing that has always been with me." When he was nine or ten years old, people had told him the same as they did now. At another time he said that he played "very much less well" without it.
-
-*Source: Jonathan Cott's interview in Rolling Stone, 1974, and Richard Beaudoin, "Gould's Creaking Chair, Schoenberg's Metric Clarity", Music Theory Online 27.1, 2021.*
-:::
-
-::: links
-**Next tale:** 11.1. Henry has five witnesses, all of them are honest, and no line goes through all five.
-
-**Look back:** 10.1, *The Angle between Two Tunes*, where the Stranger had no name yet, and 3.5, *The Mirror of Numbers*, where a table looked into a mirror for the first time.
-
-**A postcard from the station A20** (The Mirrors That Never Close): *"Dear Alice, I stand between two mirrors, and there are infinitely many of me. We have been discussing since Tuesday who has to sweep the shop. Edmund & Sons, and Sons, and Sons, Mirror Branch."*
-
-**In the Math3 Handbook:** A1, section 10.7, definition `def:householder-reflection`, the propositions `prop:orth-householder` and `prop:orth-householder-target`, example `ex:orth-reflect-34`, algorithm `alg:householder-qr`, and the pitfall `pit:orth-householder-sign`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "Alston Scott Householder", MacTutor, University of St Andrews.*

@@ -1,77 +1,60 @@
-"""The numbers of A1 7.8: the pond, its small squares, and the village on the table.
+"""The numbers of A1 7.8: the knob, the hundred directions, the pond and the curved gate."""
+from math import cos, isclose, pi, radians
 
-One square of the book is twenty paces a side, so it holds 400 square paces. The ring in the book holds 80 of them.
-"""
-from fractions import Fraction as F
-from math import cos, isclose, pi, sin, sqrt
+POND = [[2, 1], [.5, 1.5]]
+FOURS = [[[2, 0], [0, 2]], [[4, 0], [0, 1]], [[1, 3], [0, 4]]]
+KNOB = {.5: (.5, .25, .125), 1: (1, 1, 1), 2: (2, 4, 8), 3: (3, 9, 27)}
+STREETS = (0, 1, 2, 3)
 
 
 def det(m):
-    (a, b), (c, d) = m
-    return a*d-b*c
+    return m[0][0] * m[1][1] - m[0][1] * m[1][0]
 
 
-GATE = ((3, 1), (1, 2))  # the columns are the wall (3, 1) and the old hedge (1, 2)
-SIDE, R = 20, sqrt(80/pi)  # in paces
-CX, CY = 14, 6  # the middle of the ring on the page
-assert det(GATE) == 5 and isclose(pi*R*R, 80) and 10 < 2*R < 10.1
-assert R < min(CX, CY, SIDE-CX, SIDE-CY)
+def cells(k):
+    """The squares with side 1/k that meet the disk with radius 1, and for each if it lies inside."""
+    out = []
+    for a in range(-k, k):
+        for b in range(-k, k):
+            near = min(a * a, (a + 1) ** 2) + min(b * b, (b + 1) ** 2)
+            far = max(a * a, (a + 1) ** 2) + max(b * b, (b + 1) ** 2)
+            if near < k * k:
+                out.append((a, b, far <= k * k))
+    return out
 
 
-def count(n):
-    """Whole small squares inside the ring, and small squares that touch it, with n squares on a side of the page."""
-    h, inside, touch = SIDE/n, 0, 0
-    for a in range(n):
-        for b in range(n):
-            x, y = (a*h-CX, (a+1)*h-CX), (b*h-CY, (b+1)*h-CY)
-            far = max(map(abs, x))**2+max(map(abs, y))**2
-            near = sum(0 if s[0] < 0 < s[1] else min(map(abs, s))**2 for s in (x, y))
-            inside += far <= R*R
-            touch += near < R*R
-    return inside, touch
+def bounds(k):
+    """The area of the squares inside, and of all squares that meet the disk."""
+    c = cells(k)
+    return sum(w for *_, w in c) / k ** 2, len(c) / k ** 2
 
 
-assert (count(10), count(20), count(40)) == ((12, 32), (60, 104), (284, 368))
-last = (0, 10**9)
-for n in (10, 20, 40, 80, 160):
-    low, high = (c*(SIDE/n)**2*5 for c in count(n))
-    assert last[0] < low < 400 < high < last[1]
-    last = low, high
-    print(f'{n:3} squares a side: the pond has between {low:.0f} and {high:.0f} square paces')
-assert [c*5 for c in count(20)] == [300, 520] and [c*5/4 for c in count(40)] == [355, 460]
-
-# The egg on the hill: walk round the ring, go through the gate, and measure the longest and the shortest way across.
-half = [sqrt((3*x+y)**2+(x+2*y)**2) for x, y in ((R*cos(t*pi/5000), R*sin(t*pi/5000)) for t in range(5000))]
-assert isclose(pi*max(half)*min(half), 400, rel_tol=1e-6) and round(2*max(half), 1) == 36.5 and round(2*min(half)) == 14
-assert round(pi*18.25*7) == 401
-
-# The middle of the pond, in the field of today: wall (3, 1), hedge (4, 3). The ring stays between the four sides.
-for t in range(360):
-    x, y = (CX+R*cos(t*pi/180))/SIDE, (CY+R*sin(t*pi/180))/SIDE
-    assert 0 < x-y < 1 and 0 < y < 1
-    hill = (3*x+y, x+2*y)
-    assert isclose(hill[0], 3*(x-y)+4*y) and isclose(hill[1], (x-y)+3*y)
-assert 5-1 == 4 and F(4, 2) == 2
-
-# The village on the table.
-assert [2**n for n in (1, 2, 3, 10)] == [2, 4, 8, 1024]
-s = F(9, 10)
-assert [s**n for n in (1, 2, 3)] == [F(9, 10), F(81, 100), F(729, 1000)]
-assert round(float(s**10), 3) == .349 and round(float(s**100), 7) == 2.66e-05
-assert 9-10*s**3 == F(171, 100)  # mugs on the floor
-assert .06 < 2500*float(s**100) < .07  # ten mugs of a quarter of a litre, in millilitres: about one drop
-
-# Puzzles, home and cards.
-assert det(((2, 0), (1, 3))) == 6 and det(((2, 0), (1, 1))) == 2
-assert (3**2, 3**3) == (9, 27)
-FISH = [(1, 2), (2, 3), (4, 3), (5, 2), (6, 3), (6, 1), (5, 2), (4, 1), (2, 1)]
+def local(y, h):
+    """How many times larger a square with side h at the height y becomes under (x, y) to (x, y squared)."""
+    return h * ((y + h) ** 2 - y ** 2) / h ** 2
 
 
-def area(p):
-    return abs(sum(a*d-b*c for (a, b), (c, d) in zip(p, p[1:]+p[:1], strict=True)))/2
-
-
-assert area(FISH) == 7 and area([(2*x+y, y) for x, y in FISH]) == 14
-assert 8**3 == 512 and 1000-512 == 488
-assert 12**3 == 1728 and 1728-1724 == 4 and (9**2, 9**3) == (81, 729)
-print('ok')
+if __name__ == '__main__':
+    for s, row in KNOB.items():
+        assert row == (s, s ** 2, s ** 3)
+    assert isclose(.9 ** 2, .81) and isclose(.9 ** 3, .729) and round(.9 ** 10, 2) == .35
+    assert round(100 * .9 ** 100, 4) == .0027 and 1 / .9 ** 100 > 37_000
+    assert det(POND) == 2.5 and round(pi, 2) == 3.14 and round(2.5 * pi, 2) == 7.85
+    assert bounds(2) == (1, 4) and bounds(5) == (2.4, 3.52) and bounds(10) == (2.76, 3.44)
+    inner, outer = bounds(50)
+    assert (round(inner, 2), round(outer, 2)) == (3.06, 3.21)
+    assert [(round(2.5 * a, 2), round(2.5 * b, 2)) for a, b in map(bounds, (2, 5, 10, 50))] == [(2.5, 10), (6, 8.8), (6.9, 8.6), (7.64, 8.02)]
+    gaps = [b - a for a, b in map(bounds, (5, 10, 50))]
+    assert [round(g, 2) for g in gaps] == [1.12, .68, .15]
+    assert all(det(m) == 4 for m in FOURS)
+    assert 2 * 3 * 0 == 0 and 2 * 3 == 6
+    for y in (.5, 1, 2, 3):
+        assert isclose(local(y, .1), 2 * y + .1) and isclose(local(y, .01), 2 * y + .01)
+    assert [y * y for y in STREETS] == [0, 1, 4, 9] and (-1) ** 2 == 1 ** 2
+    assert isclose(1 / cos(radians(60)) ** 2, 4)
+    # think about it: the knob at 1.5, the ellipse with half axes 2 and 3, the number 40 twice
+    assert (1.5 ** 2, 1.5 ** 3) == (2.25, 3.375)
+    assert round(6 * pi, 2) == 18.85
+    # history
+    assert (9 ** 2, 9 ** 3, 12 ** 3, 1728 - 1724) == (81, 729, 1728, 4)
+    print('all sums agree')

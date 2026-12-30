@@ -1,135 +1,193 @@
-"""The pictures of A1 3.5. The bridges are computed with the plates, once read across and once read downwards."""
-from kit import BLUE, GREEN, INK, PAPER, RED, SOFT, WOOD, arrow, line, person, save, text
+"""The seven pictures of A1 3.5: the mirror, the wrong way back, the two bills, the number 19, the roads, two parcels as arrows."""
+from math import cos, radians, sin
 
-BRASS, WATER, STONE = '#d2ad55', '#9cc3d8', '#c7d3a8'
-TURN, STRETCH = (0, -1, 1, 0), (2, 0, 0, 1)
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import ANGLE, CARD, GOODS, GRAM, LENGTHS, ORDER, PARCEL_PRICES, PRICES, ROADS, WRONG, K, product, turned
 
-
-def go(m, p):
-    """Send the point p through the machine with the plate m."""
-    return m[0]*p[0]+m[1]*p[1], m[2]*p[0]+m[3]*p[1]
-
-
-def shape(pts, ox, oy, u, fill, stroke=INK, w=2, extra=''):
-    p = ' '.join(f'{ox+u*x:.1f},{oy-u*y:.1f}' for x, y in pts)
-    return f'<polygon points="{p}" fill="{fill}" stroke="{stroke}" stroke-width="{w}" stroke-linejoin="round" {extra}/>'
-
-
-def paper(ox, oy, u, x0, x1, y0, y1):
-    """Squared paper with its two axes."""
-    b = [f'<rect x="{ox+u*x0:.1f}" y="{oy-u*y1:.1f}" width="{u*(x1-x0):.1f}" height="{u*(y1-y0):.1f}" fill="#fff" stroke="{SOFT}"/>']
-    b += [line(ox+u*x, oy-u*y0, ox+u*x, oy-u*y1, '#ddd8cb', 1) for x in range(x0, x1+1)]
-    b += [line(ox+u*x0, oy-u*y, ox+u*x1, oy-u*y, '#ddd8cb', 1) for y in range(y0, y1+1)]
-    return [*b, line(ox+u*x0, oy, ox+u*x1, oy, '#9a958a', 1.6), line(ox, oy-u*y0, ox, oy-u*y1, '#9a958a', 1.6)]
-
-
-def flip(m):
-    """The mirror in the diagonal."""
-    return m[0], m[2], m[1], m[3]
-
-
-def table(x, y, rows, w=40, h=34, cs=None, fs=20, fill='#fff'):
-    """A table of numbers; (x, y) is the corner at the upper left. cs gives a colour for each row and column."""
-    b = [f'<rect x="{x}" y="{y}" width="{w*len(rows[0])}" height="{h*len(rows)}" rx="4" fill="{fill}" stroke="{INK}" stroke-width="1.8"/>']
-    for r, row in enumerate(rows):
-        for c, n in enumerate(row): b.append(text(x+w*(c+.5), y+h*(r+.5)+fs*.34, str(n).replace('-', '−'), fs, cs(r, c) if cs else INK))
-    return b
-
-
-def plate(x, y, m, s=1.0, cs=None):
-    """A brass plate; (x, y) is its middle."""
-    return ''.join(table(round(x-33*s, 1), round(y-27*s, 1), (m[:2], m[2:]), round(33*s, 1), round(27*s, 1), cs, round(20*s, 1), BRASS))
+GREEN = '#4d7c5a'
+COLOURS = (BLUE, ORANGE, GREEN)
+TEXT = {
+    'en': dict(
+        goods=['tea', 'sugar', 'candles'], parcels=['small', 'large'], mirror='main diagonal', order='order', things='goods', home='not (5, 2)', ask='parcels?',
+        through=['through K', 'through Kᵀ'], order_l='parcels', goods_l='goods', price_g='price of goods', price_p='price of parcels',
+        bill='bill: 100 coins', cosine='cosine ≈ 0.66', both=['K', 'Kᵀ'], price='price', large='large', before='before', after='after the turn', places=['village', 'mill', 'harbour'], km='km',
+        small_a='small parcel', large_a='large parcel',
+        road=[('Two books', 'rows become columns'), ('Not a way back', '41 small parcels'), ('Goods and prices', 'one bill, two ways'),
+              ('A product', 'the order turns'), ('Symmetric', 'its own mirror image'), ('KᵀK', 'lengths and angles')],
+        titles=['A table with the rows tea, sugar and candles, and beside it the turned table in which these rows are columns',
+                'The order 5, 2 becomes the goods 9, 16, 8, and the turned table makes 41, 98 from them and not 5, 2',
+                'Goods run from left to right and prices run from right to left, and both bills are 100',
+                'The number 25 comes from a row of C and a column of K, and after the turn from a row of K turned and a column of C turned',
+                'A triangle of roads with 3, 5 and 4 kilometres and the symmetric table of the same numbers',
+                'Two arrows with the lengths root of 5 and root of 29 and the cosine 0.66 for the angle between them',
+                'Six steps: two books, not a way back, goods and prices, a product, symmetric, K turned times K']),
+    'vi': dict(
+        goods=['trà', 'đường', 'nến'], parcels=['nhỏ', 'lớn'], mirror='đường chéo chính', order='đơn hàng', things='số món', home='không phải (5, 2)', ask='số gói?',
+        through=['qua K', 'qua Kᵀ'], order_l='số gói', goods_l='số món', price_g='giá món', price_p='giá gói',
+        bill='hóa đơn: 100 đồng xu', cosine='cosin ≈ 0,66', both=['K', 'Kᵀ'], price='giá tiền', large='gói lớn', before='trước', after='sau khi chuyển vị', places=['làng', 'cối xay', 'bến cảng'], km='km',
+        small_a='gói nhỏ', large_a='gói lớn',
+        road=[('Hai cuốn sổ', 'hàng thành cột'), ('Không phải đường về', '41 gói nhỏ'), ('Món và giá', 'một hóa đơn, hai cách'),
+              ('Chuyển vị một tích', 'thứ tự đảo ngược'), ('Đối xứng', 'giống ảnh trong gương'), ('KᵀK', 'độ dài và góc')],
+        titles=['Bảng có các hàng trà, đường, nến, và bên cạnh là bảng chuyển vị, trong đó các hàng này thành cột',
+                'Đơn hàng 5, 2 thành số món 9, 16, 8, rồi bảng chuyển vị cho ra 41, 98 chứ không phải 5, 2',
+                'Các món đi từ trái sang phải, giá tiền đi từ phải sang trái, hai hóa đơn đều là 100',
+                'Số 25 do một hàng của C nhân một cột của K, sau khi chuyển vị thì do một hàng của K chuyển vị nhân một cột của C chuyển vị',
+                'Tam giác đường đi dài 3, 5 và 4 ki-lô-mét cùng bảng đối xứng ghi các số ấy',
+                'Hai mũi tên có độ dài căn 5 và căn 29, cosin của góc ở giữa là 0,66',
+                'Sáu bước: hai cuốn sổ, không phải đường về, món và giá, chuyển vị một tích, đối xứng, K chuyển vị nhân K']),
+}
 
 
-BRIDGE = ((0, 0), (0, 4), (-.4, 4), (-.4, 0))
+def words(m, num):
+    return [[num(v) for v in row] for row in m]
 
 
-def bridge(ms, ox, oy, u):
-    """The bridge after the machines ms, with its arrow."""
-    def f(p):
-        for m in ms: p = go(m, p)
-        return p
-    x, y = f((0, 4))
-    return [shape([f(p) for p in BRIDGE], ox, oy, u, '#e2bd6b', INK, 1.8), arrow(ox, oy, ox+u*x, oy-u*y, RED, 3.4, 11)]
+def slant(s, x, y, first, step, n, last):
+    """The diagonal of a matrix at (x, y). It leaves the numbers free. first is the middle of the first cell."""
+    stops = [-6] + [v for k in range(n) for v in (first[0] + k * step[0] - 13, first[0] + k * step[0] + 13)] + [last]
+    for a, b in zip(stops[::2], stops[1::2], strict=True):
+        slope = step[1] / step[0]
+        s.line(x + a, y + first[1] + (a - first[0]) * slope, x + b, y + first[1] + (b - first[0]) * slope, INK, 2.5)
 
 
-# ---- 1: the supper of Delia
-b = ['<rect width="760" height="390" fill="#cfc8ba"/>']
-for r in range(9):
-    b.append(line(0, 32*r, 760, 32*r, '#b8b0a0', 1.6))
-    b += [line(76*k+(38 if r % 2 else 0), 32*r, 76*k+(38 if r % 2 else 0), 32*r+32, '#b8b0a0', 1.6) for k in range(11)]
-b += ['<rect y="288" width="760" height="102" fill="#8d8172"/>', f'<path d="M60 170 V80 q42 -56 84 0 V170 Z" fill="#e8b98a" stroke="{INK}" stroke-width="2"/>', line(102, 54, 102, 170, INK, 2), line(60, 112, 144, 112, INK, 2)]
-b += [f'<circle cx="640" cy="72" r="34" fill="#fff" stroke="{INK}" stroke-width="3"/>', *(f'<circle cx="{x}" cy="{y}" r="2.2" fill="{INK}"/>' for x, y in ((640, 45), (667, 72), (640, 99), (613, 72))), line(640, 72, 665, 72, INK, 2.6), line(640, 72, 646, 86.4, INK, 4)]
-b += [f'<rect x="40" y="262" width="580" height="18" rx="4" fill="{WOOD}" stroke="{INK}" stroke-width="1.8"/>', *(f'<rect x="{x}" y="280" width="18" height="90" fill="{WOOD}" stroke="{INK}" stroke-width="1.5"/>' for x in (64, 578))]
-gx = 276
-b += [f'<path d="M66 226 L82 262 H{gx-8} L{gx} 226 Z" fill="{WATER}"/><path d="M60 218 L80 264 H{gx-6} L{gx} 226" fill="none" stroke="#5b6066" stroke-width="5" stroke-linejoin="round"/><path d="M70 234 q17 -7 34 0 t34 0 t34 0 t34 0 t34 0 t26 0" fill="none" stroke="#fff" stroke-width="2"/>']
-b += [f'<rect x="{gx}" y="130" width="88" height="132" fill="{STONE}" stroke="{INK}" stroke-width="2"/>', *(f'<rect x="{gx+k}" y="112" width="20" height="20" fill="{STONE}" stroke="{INK}" stroke-width="2"/>' for k in (0, 34, 68)), f'<path d="M{gx+4} 262 V206 q40 -34 80 0 V262 Z" fill="#6b5a4a" stroke="{INK}" stroke-width="1.6"/>']
-b += [f'<path d="M500 216 H596 Q592 262 548 262 Q504 262 500 216 Z" fill="#fff" stroke="{INK}" stroke-width="2"/><ellipse cx="548" cy="216" rx="48" ry="10" fill="#d98a3a" stroke="{INK}" stroke-width="2"/>']
-b += [f'<path d="M{gx} 226 L540 206 L541 217 L{gx} 238 Z" fill="#e2bd6b" stroke="{INK}" stroke-width="2"/>', *(line(gx+44*k, round(226-3.35*k, 1), gx+44*k, round(238-3.4*k, 1), '#8d6f2c', 1.6) for k in range(1, 6))]
-b += [f'<circle cx="{x}" cy="{y}" r="{r}" fill="#d98a3a" stroke="{INK}" stroke-width="1.2"/>' for x, y, r in ((520, 176, 6), (546, 158, 8), (574, 178, 5), (590, 154, 6), (504, 154, 4))]
-b += [f'<circle cx="561" cy="134" r="11" fill="#f3ead2" stroke="{INK}" stroke-width="1.6"/><circle cx="561" cy="134" r="5.5" fill="none" stroke="{INK}" stroke-width="1.2"/>']
-b += [person(('clara', dict(coat='#3f6b52', hair='#c8c2b6')), 676, 380, 1.4, -1, 42), line(626, 246, 604, 226, '#5b6066', 4)]
-save('1-soup.svg', 760, 390, b, 'In the kitchen of the castle the model bridge has fallen inwards, through the gate and into the soup; Delia stands beside it with a spoon')
-
-# ---- 2: one plate, two ways
-b, u = [], 19
-for side in (0, 1):
-    ox = 110 if side == 0 else 340
-    m = flip(TURN) if side else TURN
-    c = (lambda r, c: (BLUE, GREEN)[c]) if side else (lambda r, c: (BLUE, GREEN)[r])
-    b += [*paper(ox, 122, u, -5 if side == 0 else -1, 1 if side == 0 else 5, -1, 5), f'<g opacity=".35">{"".join(bridge([], ox, 122, u))}</g>', *bridge([m], ox, 122, u)]
-    px = 224 if side == 0 else 504
-    b.append(plate(px, 74, TURN, 1.35, c))
-    for k in (0, 1):
-        if side: b.append(arrow(px-22+44*k, 18, px-22+44*k, 34, (BLUE, GREEN)[k], 3.4, 10))
-        else: b.append(arrow(px-68, 56+36*k, px-49, 56+36*k, (BLUE, GREEN)[k], 3.4, 10))
-b += [line(293, 14, 293, 146, SOFT, 1.6)]
-save('2-two-ways.svg', 566, 156, b, 'The same plate 0 −1 over 1 0 read along its rows turns the bridge to the left; read along its columns it turns the bridge to the right')
-
-# ---- 3: the mirror on the diagonal
-L = ((12, 8, 15), (10, 14, 9))
-b = [*table(20, 34, L, 48, 40, lambda r, c: (BLUE, GREEN)[r], 23), arrow(178, 74, 226, 74, INK, 3.4, 11), *table(244, 14, tuple(zip(*L, strict=True)), 48, 40, lambda r, c: (BLUE, GREEN)[c], 23)]
-for k, m in enumerate((TURN, STRETCH)):
-    x = 424+212*k
-    b += [plate(x, 74, m, 1.15, lambda r, c: INK if r == c else (RED if r < c else BLUE)), line(x-46, 37, x+46, 111, '#7fa9b8', 5), arrow(x+50, 74, x+68, 74, INK, 3, 9), plate(x+108, 74, flip(m), 1.15, lambda r, c: INK if r == c else (BLUE if r < c else RED))]
-save('3-diagonal.svg', 796, 148, b, 'The table 12 8 15 over 10 14 9 becomes a table with three rows and two columns; a glass on the diagonal exchanges the numbers of the turner, and the stretcher stays the same')
+def mirror(t, num):
+    s, c = Sheet(700, 250), 48
+    x, y = 130, 62
+    s.matrix(x, y, words(K, num), c, c, fill=lambda i, j: (COLOURS[i], .28))
+    for i, word in enumerate(t['goods']):
+        s.text(x - 14, y + 30 + i * 53, word, COLOURS[i], at='end', bold=True)
+    for j, word in enumerate(t['parcels']):
+        s.text(x + 30 + j * 53, y - 16, word, size=15)
+    slant(s, x, y, (30, 30), (53, 53), 2, 124)
+    s.text(x + 124, y + 142, t['mirror'], at='start', size=15, italic=True)
+    s.arrow(300, 124, 372, 124, INK, 2.5)
+    x2, y2 = 470, 88
+    s.matrix(x2, y2, words(turned(K), num), c, c, fill=lambda i, j: (COLOURS[j], .28))
+    for j, word in enumerate(t['goods']):
+        s.text(x2 + 30 + j * 53, y2 - 16, word, COLOURS[j], size=15, bold=True)
+    for i, word in enumerate(t['parcels']):
+        s.text(x2 - 14, y2 + 30 + i * 53, word, at='end', size=15)
+    slant(s, x2, y2, (30, 30), (53, 53), 2, 124)
+    return s
 
 
-# ---- 4: a line in front of the glass
-def lying(x, y):
-    return ''.join(table(x-33, y-14, ((0, 4),), 33, 28, lambda r, c: RED, 20))
+def wrong(t, num):
+    s = Sheet(700, 210)
+    for x, m, word in ((40, ORDER, t['order']), (300, GOODS, t['things']), (560, WRONG, t['ask'])):
+        high = 40 * len(m)
+        s.matrix(x, 116 - high / 2, words(m, num), 60, 38, fill=lambda i, j, w=word: (ORANGE, .4) if w == t['ask'] else (SAND, 1))
+        s.text(x + 36, 34, word, bold=True)
+    for n, x in enumerate((122, 382)):
+        s.arrow(x, 120, x + 160, 120, INK, 3)
+        s.text(x + 76, 106, t['through'][n], BLUE, bold=True)
+    s.text(596, 198, t['home'], ORANGE, bold=True)
+    return s
 
 
-def standing(x, y):
-    return ''.join(table(x-16, y-27, ((0,), (4,)), 32, 27, lambda r, c: RED, 20))
+def bills(t, num):
+    s = Sheet(700, 290)
+
+    def slip(x, y, m, word, colour):
+        s.rect(x, y, 176, 62, colour, colour, 1.5, r=6, opacity=.18)
+        s.text(x + 88, y + 25, word, size=15, bold=True)
+        s.text(x + 88, y + 50, '(' + ', '.join(num(v[0]) for v in m) + ')', size=18)
+
+    slip(24, 30, ORDER, t['order_l'], BLUE)
+    slip(500, 30, GOODS, t['goods_l'], BLUE)
+    slip(24, 198, PARCEL_PRICES, t['price_p'], ORANGE)
+    slip(500, 198, PRICES, t['price_g'], ORANGE)
+    s.arrow(212, 61, 488, 61, BLUE, 3)
+    s.text(350, 49, t['both'][0], BLUE, bold=True, size=19)
+    s.arrow(488, 229, 212, 229, ORANGE, 3)
+    s.text(350, 217, t['both'][1], ORANGE, bold=True, size=19)
+    for x in (112, 588):
+        s.line(x, 96, x, 194, GREY, 2, dash='3 5')
+    s.rect(200, 118, 300, 48, SAND, INK, 1.5, r=6)
+    s.text(350, 148, t['bill'], bold=True, size=18)
+    s.line(116, 142, 198, 142, GREY, 2)
+    s.line(502, 142, 584, 142, GREY, 2)
+    return s
 
 
-b, u = [], 13
-for r, order in enumerate(((STRETCH, TURN), (TURN, STRETCH))):
-    oy = 66+112*r
-    b += [plate(60, oy, STRETCH, 1), plate(142, oy, TURN, 1), standing(204, oy)]
-    b += [lying(306, oy), plate(388, oy, flip(order[0]), 1), plate(470, oy, flip(order[1]), 1), arrow(514, oy, 540, oy, INK, 3, 9)]
-    b += [*paper(666, oy+30, u, -9, 1, -1, 5), *bridge(order, 666, oy+30, u)]
-b += [f'<rect x="240" y="16" width="9" height="212" rx="4" fill="#bcd6df" stroke="{INK}" stroke-width="1.4"/>', *(line(243, y, 247, y-10, '#fff', 2) for y in (50, 100, 150, 200))]
-save('4-order.svg', 696, 244, b, 'Left of a mirror stand the stretcher, the turner and the arrow. Right of it the arrow lies in front; in the upper row the plates keep their order and the bridge is too short, in the lower row they have changed places and it reaches across')
+def nineteen(t, num):
+    s = Sheet(700, 400)
+    c = product(CARD, K)
 
-# ---- 5: the table of Thomas
-D = ((0, 3, 4, 7), (3, 0, 2, 4), (4, 2, 0, 3), (7, 4, 3, 0))
+    def line(y, parts, marks, names, word):
+        x = 60
+        s.text(24, y - 30, word, at='start', bold=True)
+        for k, (m, mark, name) in enumerate(zip(parts, marks, names, strict=True)):
+            high = len(m) * 40
+            wide = s.matrix(x, y + 62 - high / 2, words(m, num), 46, 36, fill=lambda i, j, mark=mark: (mark[2], .38) if (mark[0] in (i, None) and mark[1] in (j, None)) else (SAND, 1))[0]
+            s.text(x + wide / 2, y + 62 - high / 2 - 14, name, bold=True, size=18)
+            x += wide + 46
+            if k < 2:
+                s.text(x - 26, y + 70, '×' if k == 0 else '=', size=22)
+
+    line(60, (CARD, K, c), ((1, None, BLUE), (None, 1, ORANGE), (1, 1, GREEN)), ('C', 'K', 'CK'), t['before'])
+    line(250, (turned(K), turned(CARD), turned(c)), ((1, None, ORANGE), (None, 1, BLUE), (1, 1, GREEN)), ('Kᵀ', 'Cᵀ', '(CK)ᵀ'), t['after'])
+    for i, (colour, word) in enumerate(((BLUE, t['price']), (ORANGE, t['large']), (GREEN, num(c[1][1])))):
+        s.rect(566, 160 + i * 34, 22, 22, colour, colour, 1, r=4, opacity=.38)
+        s.text(598, 177 + i * 34, word, at='start', size=17)
+    return s
 
 
-def place(k, x, y):
-    """Four small signs: a fountain, a tree, a mill wheel, a castle."""
-    if k == 0: return f'<path d="M{x-14} {y+12} H{x+14} L{x+10} {y+2} H{x-10} Z" fill="{WATER}" stroke="{INK}" stroke-width="1.4"/><path d="M{x} {y+2} V{y-8} M{x} {y-8} q-9 -5 -9 5 M{x} {y-8} q9 -5 9 5" fill="none" stroke="{BLUE}" stroke-width="2"/>'
-    if k == 1: return f'<rect x="{x-2.5}" y="{y+3}" width="5" height="10" fill="{WOOD}"/><path d="M{x} {y-15} L{x+12} {y+5} H{x-12} Z" fill="{GREEN}" stroke="{INK}" stroke-width="1.3"/>'
-    if k == 2: return f'<circle cx="{x}" cy="{y}" r="11" fill="none" stroke="{WOOD}" stroke-width="4"/>'+''.join(line(round(x-a, 1), round(y-c, 1), round(x+a, 1), round(y+c, 1), WOOD, 3) for a, c in ((15, 0), (0, 15), (10.6, 10.6), (10.6, -10.6)))
-    return f'<path d="M{x-13} {y+13} V{y-12} H{x-7} V{y-7} H{x-3} V{y-12} H{x+3} V{y-7} H{x+7} V{y-12} H{x+13} V{y+13} Z" fill="{STONE}" stroke="{INK}" stroke-width="1.4"/><path d="M{x-4} {y+13} v-8 q4 -5 8 0 v8 Z" fill="#6b5a4a"/>'
+def roads(t, num):
+    s = Sheet(700, 270)
+    places = ((70, 210), (70 + 105, 70), (70 + 260, 180))
+    # the triangle has the sides 3, 5 and 4 and so a right angle at the mill
+    u = 52
+    a = (60, 200)
+    th = radians(53)
+    b = (a[0] + 3 * u * cos(th), a[1] - 3 * u * sin(th))
+    c = (a[0] + 5 * u, a[1])
+    places = (a, b, c)
+    pairs = ((0, 1, BLUE), (1, 2, GREEN), (0, 2, ORANGE))
+    for i, j, colour in pairs:
+        s.line(*places[i], *places[j], colour, 5)
+    for (x, y), word, dy in zip(places, t['places'], (30, -16, 30), strict=True):
+        s.dot(x, y, INK, 7)
+        s.text(x, y + dy, word, bold=True, size=16)
+    for i, j, colour in pairs:
+        x, y = (places[i][0] + places[j][0]) / 2, (places[i][1] + places[j][1]) / 2
+        dx, dy = {(0, 1): (-34, -4), (1, 2): (30, -8), (0, 2): (0, 24)}[i, j]
+        s.text(x + dx, y + dy, f'{num(ROADS[i][j])} {t["km"]}', colour, bold=True, size=16)
+    x, y = 458, 72
+    colour = {frozenset((i, j)): k for i, j, k in pairs}
+    s.matrix(x, y, words(ROADS, num), 62, 44, fill=lambda i, j: (SAND, 1) if i == j else (colour[frozenset((i, j))], .32))
+    slant(s, x, y, (37, 27), (67, 49), 3, 206)
+    for i, word in enumerate(t['places']):
+        s.text(x + 38 + i * 67, y - 18, word, size=14)
+        s.text(x - 14, y + 28 + i * 49, word, at='end', size=14)
+    return s
 
 
-b = [f'<rect x="6" y="6" width="272" height="236" rx="6" fill="{PAPER}" stroke="{WOOD}" stroke-width="5"/>', *(place(k, 90+48*k, 32) for k in range(4)), *(place(k, 36, 74+42*k) for k in range(4))]
-b += [*table(66, 53, D, 48, 42, lambda r, c: '#a39c8c' if r == c else (BLUE if r < c else GREEN), 23), line(66, 53, 258, 221, '#7fa9b8', 3)]
-save('5-roads.svg', 284, 248, b, 'A table with four rows and four columns and small signs for the square, the wood, the mill and the castle; the numbers on both sides of the diagonal are the same')
+def arrows(t, num):
+    s, u = Sheet(700, 220), 62
+    x, y = 40, 175
+    a = radians(ANGLE)
+    s.arrow(x, y, x + LENGTHS[1] * u, y, ORANGE, 4)
+    s.arrow(x, y, x + LENGTHS[0] * u * cos(a), y - LENGTHS[0] * u * sin(a), BLUE, 4)
+    s.arc(x, y, 48, 0, ANGLE, INK, 2)
+    s.dot(x, y, INK, 5)
+    s.text(x + 62, y - 20, t['cosine'], at='start', bold=True)
+    s.text(x + LENGTHS[0] * u * cos(a) + 12, y - LENGTHS[0] * u * sin(a) + 4, t['small_a'] + ', √5', BLUE, at='start', bold=True)
+    s.text(x + 250, y + 28, t['large_a'] + ', √29', ORANGE, bold=True)
+    s.text(560, 40, 'KᵀK', bold=True, size=18)
+    s.matrix(490, 56, words(GRAM, num), 64, 50, fill=lambda i, j: ((BLUE, ORANGE)[i], .3) if i == j else (PALE, .8))
+    return s
 
-# ---- the play, standing still
-b = [plate(48, 40, STRETCH, 1), plate(128, 40, TURN, 1), standing(188, 40), line(16, 82, 372, 82, SOFT, 1.5), lying(49, 124), plate(128, 124, flip(STRETCH), 1), plate(208, 124, flip(TURN), 1)]
-b += [*paper(348, 148, 13, -7, 1, -1, 4), *bridge((STRETCH, TURN), 348, 148, 13)]
-save('play-still.svg', 376, 172, b, 'Above the two plates of the village with a standing arrow at the end, below the two plates for the castle with a lying arrow in front, and a bridge that is too short')
+
+def road(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    pictures = [mirror, wrong, bills, nineteen, roads, arrows, road]
+    for n, (picture, title) in enumerate(zip(pictures, t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)
