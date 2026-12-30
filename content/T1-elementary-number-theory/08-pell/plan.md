@@ -15,7 +15,7 @@ The letters are the same in all tales: $x$ is the side of the large field, $y$ i
 | 8.1 | The size of the least solution does not follow the size of $d$ | 61 lies between 60 and 62, so its answer does too | A row of bars, and the bar of 13 leaves the page |
 | 8.2 | Numbers $x+y\sqrt d$ keep the two sides apart, and their product is again such a number | One adds two answers | The notary marries two fields, and the child has a miss of 8 |
 | 8.2 | The norm of a product is the product of the norms, because mirror and product change places | It is a lucky sum | The mirror $x-y\sqrt d$ |
-| 8.2 | So misses multiply. A miss of $-1$ or $\pm2$ can be repaired, a miss of 3 can not in this way | Only true answers are useful | 83, and then 61 |
+| 8.2 | So misses multiply. A miss of $-1$ or $\pm2$ can always be repaired, a miss of 3 only for some $d$ | Only true answers are useful | 83, and then 61 |
 | 8.2 | The solutions form a group: the mirror goes one step back | From an answer one can only go up | The chain with $(1, 0)$ in the middle |
 | 8.2 | Each squaring gives about twice as many correct digits of $\sqrt d$ | A root needs a machine | 3/2, 17/12, 577/408 |
 | 8.3 | Each solution is a convergent of $\sqrt d$ | One must try all $y$ | The tower for 7 |
@@ -29,7 +29,7 @@ The letters are the same in all tales: $x$ is the side of the large field, $y$ i
 | 8.4 | Each new solution comes from the last two | One needs the root | $6\cdot35-6=204$ |
 | 8.5 | The chakravala keeps $a^2-db^2=k$ and makes a new pair with a small $k$ | A wrong pair must be thrown away | The wheel with three windows |
 | 8.5 | $m$ must make $b'$ whole. Then the other two windows are whole too | The nearest $m$ is the best | The wheel jams at $m=8$ |
-| 8.5 | $k'=(m^2-d)/k$ stays small if $m$ is near the root | The method is luck | The marks of the allowed $m$ |
+| 8.5 | $k'=(m^2-d)/k$ stays small if $m^2$ is near $d$ | The method is luck | The marks of the allowed $m$ |
 | 8.5 | It needs fewer steps than the tower. That it always ends has a proof, which is not given here | It works each time that we try, so it is proved | 13 turns for 61 |
 | 8.6 | $x^2-dy^2=-1$ is another question. A remainder can forbid it | If $+1$ always has an answer, so has $-1$ | A cousin has misread the will |
 | 8.6 | It has a solution when the period is odd, and only then. The remainder test does not see all: 34 | No objection means yes | A board with the numbers up to 100 |
@@ -55,7 +55,7 @@ The letters are the same in all tales: $x$ is the side of the large field, $y$ i
 
 ## What is taken on trust
 
-- 8.3: a fraction that is nearer to $\sqrt d$ than $1/(2y^2)$ is a convergent, and the identity that ties the misses to the remainders for each $d$. Both are in the handbook, sections 7.4 and 8.3. The tale checks the identity on 7.
+- 8.3: a fraction that is nearer to $\sqrt d$ than $1/(2y^2)$ is a convergent, and the identity that ties the misses to the remainders for each $d$. Both are in the handbook, sections 7.4 and 8.3. The tale checks the identity on 7. Also that the number on a floor fixes the number on the floor below it, from Chapter 7 of the handbook. The tale uses it to show that a 1 must come.
 - 8.5: the wheel always ends. The handbook gives no proof, and the tale says so.
 - 8.6: each prime that leaves 1 modulo 4 has a solution for $-1$. The handbook proves it.
 - 8.7: the digits of the smallest herd come from a computer. `sums.py` calculates them again.

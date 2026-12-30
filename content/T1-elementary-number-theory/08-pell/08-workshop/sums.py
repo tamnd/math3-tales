@@ -53,6 +53,9 @@ if __name__ == '__main__':
     assert count == [8, 32, 9] and 2 * 25 - 49 == 9 - 8 == 1
     for x, y in ((3, 2), (7, 5), (17, 12), (41, 29), (99, 70)):
         assert (2 * y - x) ** 2 - 2 * (x - y) ** 2 == -(x * x - 2 * y * y)
+    # the wheel never makes a common factor, and it jams at 4 on the first turn
+    assert turn(13, START[13], 4) is None and turn(13, START[13], 5) == (11, 3, 4)
+    assert all(gcd(s[0], s[1]) == 1 for hs in (FIRST, OTHER) for s in way(13, hs))
     # paper
     assert F(297, 210) == F(99, 70) and 99**2 == 9801 == 2 * 70**2 + 1
     assert round(210 * sqrt(2), 3) == 296.985 and round(297 - 210 * sqrt(2), 3) == 0.015

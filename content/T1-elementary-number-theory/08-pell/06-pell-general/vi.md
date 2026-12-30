@@ -53,9 +53,9 @@ Với $29$, một vòng có năm tầng. Âm, dương, âm, dương, âm: tầng
 
 | Ta biết gì về $d$ | Suy ra gì về độ lệch $-1$ | Ví dụ |
 |---|---|---|
-| Chia hết cho $4$ hoặc cho một số nguyên tố chia $4$ dư $3$ | Không có đáp số | 3, 7, 12, 60 |
+| Chia hết cho $4$ hoặc cho một số nguyên tố chia $4$ dư $3$ | Không có đáp số | 3; 7; 12; 60 |
 | Không có ước như thế, nhưng chu kỳ chẵn | Vẫn không có đáp số | 34 |
-| Chu kỳ lẻ | Có vô số đáp số | 2, 13, 29, 61 |
+| Chu kỳ lẻ | Có vô số đáp số | 2; 13; 29; 61 |
 
 Với các số nguyên tố chia $4$ dư $1$, chu kỳ luôn lẻ. $61$ là một số như vậy. Cuốn cẩm nang có chứng minh, còn ở đây ta tạm tin.
 

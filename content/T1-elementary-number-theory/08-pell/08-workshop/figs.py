@@ -1,4 +1,6 @@
 """The four pictures of the workshop of T1 Chapter 8. The numbers come from sums.py."""
+from math import sqrt
+
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
 from sums import START, TOP
 
@@ -6,14 +8,14 @@ TEXT = {
     'en': dict(names=('large side x', 'small side y', 'miss'), handle='handle m', two='2 beans', none='empty', one='1 bean', box='boxes', size='7 by 7 boxes',
                crease='crease', first='first sheet', second='second sheet', short='210 mm', long='297 mm', tops='two table tops', floors='three floors', less='one missing', more='one left over',
                titles=['A box with three windows that show 4, 1 and 3. Below it the numbers from 1 to 20, and an arrow at 4.',
-                       'A board of 7 by 7 boxes. 3 by 3 boxes in the middle hold two beans, two corners of 2 by 2 boxes are empty, all others hold one.',
-                       'Two sheets of paper side by side. The slanted crease of the first is as long as the long side of the second.',
+                       'A board of 7 by 7 boxes. 3 by 3 boxes in the middle hold two beans, two corners of 2 by 2 boxes are empty, all others hold one. Below it the measures y, x, y.',
+                       'A sheet of paper with a slanted crease. Beside it the same sheet, folded, with the crease against the long side of a second sheet. They look equally long.',
                        'Above, two squares with 1 tile each and three squares with 1 tile. Below, squares with 4 and 9 tiles and three squares with 4.']),
     'vi': dict(names=('cạnh lớn x', 'cạnh nhỏ y', 'độ lệch'), handle='tay quay m', two='2 hạt', none='trống', one='1 hạt', box='ô', size='7 nhân 7 ô',
                crease='nếp gấp', first='tờ thứ nhất', second='tờ thứ hai', short='210 mm', long='297 mm', tops='hai mặt bàn', floors='ba cái sàn', less='thiếu một', more='thừa một',
                titles=['Một cái hộp có ba ô cửa sổ hiện 4, 1 và 3. Bên dưới là các số từ 1 đến 20, có mũi tên chỉ số 4.',
-                       'Bảng 7 nhân 7 ô. Phần 3 nhân 3 ô ở giữa có hai hạt đậu mỗi ô, hai góc 2 nhân 2 ô để trống, các ô khác có một hạt.',
-                       'Hai tờ giấy đặt cạnh nhau. Nếp gấp xiên của tờ thứ nhất dài bằng cạnh dài của tờ thứ hai.',
+                       'Bảng 7 nhân 7 ô. Phần 3 nhân 3 ô ở giữa có hai hạt đậu mỗi ô, hai góc 2 nhân 2 ô để trống, các ô khác có một hạt. Bên dưới ghi các cạnh y, x, y.',
+                       'Tờ giấy có nếp gấp xiên. Bên cạnh là tờ ấy đã gấp, nếp gấp áp vào cạnh dài của tờ thứ hai. Nhìn thì dài bằng nhau.',
                        'Bên trên là hai hình vuông 1 viên và ba hình vuông 1 viên. Bên dưới là hai hình vuông 4 và 9 viên và ba hình vuông 4 viên.']),
 }
 
@@ -36,7 +38,7 @@ def wheel(t, num):
 
 
 def beans(t, num):
-    s = Sheet(700, 330)
+    s = Sheet(700, 372)
     x0, y0, u = 60, 14, 41
     for i in range(7):
         for j in range(7):
@@ -47,7 +49,10 @@ def beans(t, num):
                 s.dot(x + u / 2 + (0 if n == 1 else 9 * (2 * k - 1)), y + u / 2, INK, 6.5)
     s.rect(x0, y0, 5 * u, 5 * u, 'none', BLUE, 3.5)
     s.rect(x0 + 2 * u, y0 + 2 * u, 5 * u, 5 * u, 'none', ORANGE, 3.5)
-    s.text(x0 + 3.5 * u, 322, t['size'], size=15)
+    s.text(x0 + 3.5 * u, 364, t['size'], size=15)
+    for a, b, name in ((0, 2, 'y'), (2, 5, 'x'), (5, 7, 'y')):
+        s.size(x0 + a * u + 3, y0 + 7 * u + 14, x0 + b * u - 3, y0 + 7 * u + 14)
+        s.text(x0 + (a + b) / 2 * u, y0 + 7 * u + 36, name, size=18, bold=True, italic=True)
     for y, n, words in ((70, 2, f'{t["two"]}: 9 {t["box"]}'), (150, 0, f'{t["none"]}: 4 + 4 = 8 {t["box"]}'), (230, 1, f'{t["one"]}: 32 {t["box"]}')):
         s.rect(430, y - 20, u, u, PALE if n else '#fff', GREY, 1)
         for k in range(n):
@@ -57,20 +62,29 @@ def beans(t, num):
 
 
 def paper(t, num):
-    s = Sheet(700, 340)
-    u = .95
+    s = Sheet(700, 326)
+    u = .8
     w, h, y = 210 * u, 297 * u, 16
-    s.rect(70, y, w, h, '#fff', INK, 2)
-    s.line(70, y + w, 70 + w, y, ORANGE, 4, dash='9 5')
-    s.line(70, y + w, 70 + w, y + w, GREY, 1.2, dash='4 4')
-    s.text(70 + w / 2 + 12, y + w / 2 + 34, t['crease'], ORANGE, at='start', bold=True)
-    s.text(70 + w / 2, y + h - 34, t['first'])
-    s.text(70 + w / 2, y + h + 20, t['short'], size=15)
-    s.rect(420, y, w, h, '#fff', INK, 2)
-    s.line(420, y, 420, y + h, ORANGE, 5)
-    s.text(410, y + h / 2, t['long'], ORANGE, at='end', bold=True)
-    s.text(420 + w / 2, y + h - 34, t['second'])
-    s.text(420 + w / 2, y + h + 20, t['short'], size=15)
+    s.rect(30, y, w, h, '#fff', INK, 2)
+    s.poly([(30, y + w), (30 + w, y), (30 + w, y + w)], PALE, GREY, 1.2)
+    s.line(30, y + w, 30 + w, y, ORANGE, 4, dash='9 5')
+    s.text(30 + w / 2 + 16, y + w / 2 + 40, t['crease'], bold=True, at='start')
+    s.text(30 + w / 2, y + h - 24, t['first'])
+    s.text(30 + w / 2, y + h + 20, t['short'], size=15)
+    s.arrow(220, 120, 270, 120, INK)
+    # the folded sheet, turned so that the crease stands upright against the second sheet
+    side, r = 470, sqrt(.5) * u
+
+    def place(a, b):
+        return side - (a + b - 210) * r, y + h / 2 - (a - b) * r
+    s.poly([place(0, 210), place(210, 0), place(210, 297), place(0, 297)], '#fff', INK, 2)
+    s.poly([place(0, 210), place(210, 0), place(210, 210)], PALE, GREY, 1.2)
+    s.rect(side + 5, y, w, h, '#fff', INK, 2)
+    s.line(side, y, side, y + h, ORANGE, 5)
+    s.text(side - 10, y + h / 2 - 8, t['crease'], bold=True, at='end')
+    s.text(side + 14, y + h / 2, t['long'], at='start', bold=True)
+    s.text(side + 5 + w / 2, y + h - 24, t['second'])
+    s.text(side + 5 + w / 2, y + h + 20, t['short'], size=15)
     return s
 
 
