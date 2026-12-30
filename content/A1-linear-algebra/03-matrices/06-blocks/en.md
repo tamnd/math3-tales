@@ -5,7 +5,7 @@ form: 2
 
 The sparrows were the first to notice that the new machine was not coming in. It stood in front of the red brick shed like a cow that has changed its mind. Edmund measured the door twice, and it was the same width both times. Then he measured the machine. It had sixteen windows, four rows of four.
 
-He had ordered it for his two shops. One is in the upper village, on the mountain, where there are bees and goats. The other is in the lower village, by the river. From the numbers of parcels it works out what must be fetched from the stores.
+He had ordered it for two of his shops. One is in the upper village, on the mountain, where there are bees and goats. The other is in the lower village, by the river. From the numbers of parcels it works out what must be fetched from the stores.
 
 | | Upper village, small parcels | Upper village, large parcels | Lower village, small parcels | Lower village, large parcels |
 |---|---:|---:|---:|---:|
@@ -46,7 +46,7 @@ The first order came: 3 small and 1 large parcel for the upper village, 2 small 
 
 $$2\cdot3+1\cdot1+1\cdot2+0\cdot4=9$$
 
-Now look at this sum with the cut in mind. The first two terms use only the block $A$ and the upper village. They make 7. The last two terms use only the block $B$ and the lower village. They make 2. A sum may be done in two parts, and that is the whole secret of blocks. The two small machines work separately, and in the end somebody adds:
+Now look at this sum with the cut in mind. The first two terms use only the block $A$ and the upper village. They make 7. The last two terms use only the block $B$ and the lower village. They make 2. A sum may be done in two parts, and blocks rest on nothing more than this. The two small machines work separately, and in the end somebody adds:
 
 $$\begin{pmatrix}9\\12\end{pmatrix}=A\begin{pmatrix}3\\1\end{pmatrix}+B\begin{pmatrix}2\\4\end{pmatrix}=\begin{pmatrix}7\\4\end{pmatrix}+\begin{pmatrix}2\\8\end{pmatrix}$$
 
@@ -94,11 +94,11 @@ So 2 small and 4 large ones went to the lower village. These parcels had used 2 
 
 ![Figure 5. First the lower village, then take its honey and cheese away, then the upper village.](figs/05-en.svg)
 
-Oliver wanted to build this way back as one machine. He took the inverse of each block and put it where the block had been. For $A$ and $D$ that was right. For $B$ it was wrong, and the honey came out with a minus sign. $B$ is not there to be undone by itself. What must be undone is the amount that the lower village has taken from the upper store, and on this way one first goes back through $D$, then through $B$, then takes away, and then goes back through $A$:
+Oliver wanted to build this way back as one machine. He took the inverse of each block and put it where the block had been. For $A$ and $D$ that was right. For $B$ it was wrong. His machine said that 3 small and 13 large parcels had gone up the mountain, and the goats could not have eaten so many. $B$ is not there to be undone by itself. What must be undone is the amount that the lower village has taken from the upper store, and on this way one first goes back through $D$, then through $B$, then takes away, and then goes back through $A$:
 
 $$M^{-1}=\begin{pmatrix}A^{-1}&-A^{-1}BD^{-1}\\0&D^{-1}\end{pmatrix}$$
 
-Read the corner from the right, and you find Alice's steps in it. It works if $A$ and $D$ have an inverse, and only then. The block $B$ may be anything, it does not even need to be square.
+Read the corner from the right, and you find Alice's steps in it. With the numbers of that evening, $D^{-1}$ makes 2 and 4 from the 6 and the 10, $B$ makes 2 and 8 from these, and $A^{-1}$ makes $-6$ and 14. From the 9 and the 12, $A^{-1}$ alone makes $-3$ and 15. Take away what the corner found, and there remain $-3+6=3$ and $15-14=1$, as before. The formula works if the square blocks $A$ and $D$ have an inverse, and only then. The block $B$ may be anything, it does not even need to be square.
 
 ## Oliver and the cellar stairs
 

@@ -45,6 +45,8 @@ if __name__ == '__main__':
     assert product(M, whole) == unit == product(whole, M)
     wrong = tuple(p + q for p, q in zip(back(A) + ZERO, back(B) + back(D), strict=True))
     assert product(M, wrong) != unit
+    assert product(wrong, UPPER + LOWER) == ((3,), (13,), (2,), (4,))  # Oliver's machine: 13 large parcels in place of 1
+    assert product(back(A), UPPER) == ((-3,), (15,)) and product(back(A), product(B, y)) == ((-6,), (14,))
     assert (BY_ROWS, BY_TILES) == (32, 8)
     # the questions
     q = ((1, 2, 0), (3, 4, 0), (0, 0, 5))

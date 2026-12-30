@@ -24,7 +24,7 @@ TEXT = {
         no='không khớp', yes='khớp', machine='cỗ máy', paper='tờ đơn', parcels='gói của', store=['mật ong, phô mai', 'trà, đường'], none='không có mũi tên: 0',
         back=['trà, đường', 'mật ong, phô mai'], take='bớt đi', rest='còn lại', rows='theo hàng', tiles='theo ô gạch', trips='chuyến', first='bảng thứ nhất', second='bảng thứ hai',
         need='cần cho một bước',
-        road=[('Cắt', 'thành khối'), ('Cộng từng phần', 'Ax + By'), ('Nhát cắt khớp', 'rồi coi như số'), ('Khối không', 'không ảnh hưởng'),
+        road=[('Cắt', 'thành khối'), ('Cộng từng phần', 'Ax + By'), ('Nhát cắt khớp', 'rồi coi như số'), ('Khối 0', 'không ảnh hưởng'),
               ('Đường về', 'bắt đầu từ dưới'), ('Ô gạch', 'bớt số chuyến')],
         titles=['Bảng bốn hàng bốn cột được cắt thành các khối A, B, 0 và D',
                 'Hàng 2, 1, 1, 0 và đơn hàng 3, 1, 2, 4 được cắt ở giữa: 7 cộng 2 bằng 9',
@@ -32,7 +32,7 @@ TEXT = {
                 'Các mũi tên A, B và D đi từ các gói đến món hàng. Không có mũi tên từ Làng Trên đến trà và đường',
                 'Từ 6 trà và 10 đường suy ra 2 và 4. Chúng dùng hết 2 và 8, còn lại 7 và 4, từ đó suy ra 3 và 1',
                 'Theo hàng thì mỗi hàng cần cả bảng thứ hai, 32 chuyến. Theo ô gạch thì mỗi ô cần một ô, 8 chuyến',
-                'Sáu bước: cắt, cộng từng phần, nhát cắt khớp, khối không, đường về, ô gạch']),
+                'Sáu bước: cắt, cộng từng phần, nhát cắt khớp, khối 0, đường về, ô gạch']),
 }
 
 
@@ -125,7 +125,7 @@ def way_back(t, num):
     def slip(x, y, v, word, c):
         s.rect(x, y, 158, 62, c, c, 1.5, r=6, opacity=.18)
         s.text(x + 79, y + 25, word, size=15, bold=True)
-        s.text(x + 79, y + 50, '; '.join(num(a[0]) for a in v), size=19)
+        s.text(x + 79, y + 50, ', '.join(num(a[0]) for a in v), size=19)
 
     used = product(B, Y)
     slip(20, 190, LOWER, t['back'][0], GREEN)
@@ -136,7 +136,7 @@ def way_back(t, num):
     s.arrow(186, 221, 263, 221, GREEN, 3)
     s.text(224, 209, 'D⁻¹', GREEN, bold=True)
     s.arrow(350, 184, 350, 98, ORANGE, 3)
-    s.text(362, 136, f'{t["take"]} By = ({"; ".join(num(a[0]) for a in used)})', ORANGE, at='start', bold=True)
+    s.text(362, 136, f'{t["take"]} By = ({", ".join(num(a[0]) for a in used)})', ORANGE, at='start', bold=True)
     s.arrow(186, 61, 263, 61, BLUE, 3)
     s.arrow(437, 61, 514, 61, BLUE, 3)
     s.text(475, 49, 'A⁻¹', BLUE, bold=True)
