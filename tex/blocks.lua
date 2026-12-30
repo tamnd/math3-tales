@@ -170,6 +170,17 @@ local function widths(tbl)
   return tbl
 end
 
+-- LaTeX cannot find the end of \\textbf in a cell when a matrix in it has an "&". Braces around the bold text hide the "&".
+local function bold(strong)
+  local matrix = false
+  strong:walk({ Math = function(math) matrix = matrix or math.text:find('&', 1, true) ~= nil end })
+  if not matrix then return nil end
+  local out = pandoc.List({ pandoc.RawInline('latex', '{\\bfseries ') })
+  out:extend(strong.content)
+  out:insert(pandoc.RawInline('latex', '}'))
+  return out
+end
+
 -- The rules of tales.sty go into the table: a tint behind the heads and a thin line between two rows.
 function Table(tbl)
   tbl = widths(tbl)
@@ -180,6 +191,7 @@ function Table(tbl)
       end })
     end
   end
+  tbl = tbl:walk({ Strong = bold })
   local text = pandoc.write(pandoc.Pandoc({ tbl }), 'latex', { wrap_text = 'none' })
   text = text:gsub('{@{}', '{@{\\hspace{6pt}}', 1):gsub('@{}}', '@{\\hspace{6pt}}}', 1)
   text = text:gsub('\\linewidth %- (%d+)\\tabcolsep', function(n) return '\\linewidth - 12pt - ' .. n .. '\\tabcolsep' end)
