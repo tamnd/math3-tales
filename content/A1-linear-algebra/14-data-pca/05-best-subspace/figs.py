@@ -15,13 +15,13 @@ TEXT = {
                 'Bars for lines at 0, 45, 90 and 135 degrees. Kept and lost are 20 and 20, 36 and 4, 20 and 20, 4 and 36', 'The lost squares of four maps with two axes: 21.47, 3.73, 2.24 and 0.055',
                 'The principal line with short ways at a right angle, and the regression line with ways straight up and down', 'A rolled sheet seen from its end, with two marks on neighbouring turns', 'Six steps: centre, directions, project, draw, go back, say what is lost']),
     'vi': dict(
-        lamp='đèn', spain='Tây Ban Nha', zealand='New Zealand', wall='bức tường', same='cả hai chung một điểm', leaf4='lá 4', shadow='bóng', middle='tâm đám mây', long='từ tâm đến chiếc lá', keep='dọc đường thẳng: giữ được', lose='đi ngang: mất đi', square='bình phương bằng',
-        kept='giữ được', lost='mất đi', whole='luôn là 40', pairs=['Đài: dài và Đài: rộng', 'Đài: dài và Cánh: dài', 'Cánh: dài và Cánh: rộng', 'hai phương chính'], loss='tổng bình phương bị mất',
+        lamp='đèn', spain='Tây Ban Nha', zealand='New Zealand', wall='bức tường', same='cả hai chung một điểm', leaf4='lá 4', shadow='bóng', middle='tâm đám mây', long='từ tâm đến chiếc lá', keep='dọc đường thẳng: giữ được', lose='vuông góc: mất đi', square='bình phương bằng',
+        kept='giữ được', lost='mất đi', whole='luôn là 40', pairs=['chiều dài và rộng lá đài', 'chiều dài lá đài và cánh', 'chiều dài và rộng cánh', 'hai phương chính'], loss='phần mất',
         principal='đường theo phương chính', regression='đường hồi quy', across='đo vuông góc', up='đo thẳng đứng', width='rộng', length='dài', air='1 cm nếu bay thẳng', paper='16,5 cm nếu bò theo giấy',
-        road=[('Định tâm', 'trung bình về gốc'), ('Tìm hướng', 'lấy k hướng đầu tiên'), ('Chiếu', 'đi vuông góc tới tờ giấy'), ('Vẽ', 'tọa độ là bản đồ'), ('Đi ngược về', 'trung bình cộng k lớp'), ('Ghi phần đã mất', 'tổng của các hướng còn lại')],
-        titles=['Ngọn đèn chiếu qua quả bóng. Tây Ban Nha ở phía trước và New Zealand ở phía sau rơi vào cùng một điểm trên tường', 'Một tam giác vuông: các bình phương là 10 từ tâm đến lá, 8 dọc đường thẳng và 2 theo chiều ngang',
-                'Các thanh ứng với đường thẳng ở 0, 45, 90 và 135 độ. Giữ được và mất đi là 20 và 20, 36 và 4, 20 và 20, 4 và 36', 'Tổng bình phương bị mất của bốn tấm bản đồ hai trục: 21,47; 3,73; 2,24 và 0,055',
-                'Đường theo phương chính với các đoạn vuông góc, và đường hồi quy với các đoạn thẳng đứng', 'Một cuộn giấy nhìn từ đầu cuộn, có hai dấu trên hai vòng kề nhau', 'Sáu bước: định tâm, tìm hướng, chiếu, vẽ, đi ngược về, ghi phần đã mất']),
+        road=[('Định tâm', 'trung bình về gốc'), ('Tìm phương', 'k phương đầu tiên'), ('Chiếu', 'vuông góc tới giấy'), ('Vẽ', 'tọa độ là bản đồ'), ('Đi ngược về', 'trung bình cộng k lớp'), ('Ghi phần mất', 'các phương còn lại')],
+        titles=['Ngọn đèn chiếu qua quả bóng. Tây Ban Nha ở phía trước và New Zealand ở phía sau rơi vào cùng một điểm trên tường', 'Một tam giác vuông: các bình phương là 10 từ tâm đến lá, 8 dọc đường thẳng và 2 theo góc vuông',
+                'Các thanh ứng với đường thẳng ở 0, 45, 90 và 135 độ. Giữ được và mất đi là 20 và 20, 36 và 4, 20 và 20, 4 và 36', 'Phần mất của bốn tấm bản đồ hai trục: 21,47; 3,73; 2,24 và 0,055',
+                'Đường theo phương chính với các đoạn vuông góc, và đường hồi quy với các đoạn thẳng đứng', 'Một cuộn giấy nhìn từ đầu cuộn, có hai dấu trên hai vòng kề nhau', 'Sáu bước: định tâm, tìm phương, chiếu, vẽ, đi ngược về, ghi phần mất']),
 }
 
 

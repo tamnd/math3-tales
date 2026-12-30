@@ -18,16 +18,16 @@ They began with something small. The five pumpkin leaves went in, centred, as a 
 | Card | Letter | What is written on it | For the leaves |
 |---|---|---|---|
 | The recipes | $W^{\mathsf T}$ | The principal directions, one in each row | $(0.71,\ 0.71)$ for size and $(-0.71,\ 0.71)$ for shape |
-| The strengths | $\Sigma$ | How much the leaves differ along each direction | $6$ and $2$ |
+| The strengths | $\Sigma$ | How long the column of the scores is along each direction | $6$ and $2$ |
 | The places | $U$ | Where each leaf stands along each direction, one row for each leaf | Leaf 4 has $0.47$ and $0.71$ |
 
-In Chapter 13 the first card had the letter $V$. Here we write $W$, because its rows are the weights $\mathbf w_1$ and $\mathbf w_2$ of the last tale.
+In Chapter 13 the first card had the letter $V$. Here we write $W$, because its rows are the weights $\mathbf w_1$ and $\mathbf w_2$ of the last tale. On paper the first card stands at the right end, because it is next to the thing that goes in.
 
 Multiply the three cards, and the table comes back. Leaf 4, for example, is $1$ centimetre wider than the average. Its size gives place times strength times weight, and its shape gives the same kind of product:
 
 $$0.47\cdot6\cdot0.71+0.71\cdot2\cdot(-0.71)\approx2-1=1.$$
 
-The leaf is large, and that makes it $2$ centimetres wider. It is also slender, and that takes $1$ centimetre away.
+The leaf is large, and that makes it $2$ centimetres wider. It is also long for its width, and that takes $1$ centimetre away.
 
 So a table is a kind of machine after all. Put in the weights of a mixture, and out come the scores of all five leaves. That is what $Z\mathbf w$ did in the last tale, when nobody thought of calling it a machine.
 
@@ -44,17 +44,19 @@ The first machine had never heard of the matrix $S$. It takes hold of two column
 
 We have seen the last two lines before. They are the scores of the leaves for size and for shape.
 
-The second machine measures each new column. Its length is the square root of the sum of its squares, and these lengths, $6$ and $2$, are the **singular values**. The last machine divides each column by its length. What is left tells only the places. If there are more than two columns, the first machine takes them two by two, again and again, until each pair stands at a right angle.
+The second machine measures each new column. Its length is the square root of the sum of its squares, and these lengths, $6$ and $2$, are the **singular values**. The last machine divides each column by its length. That does not sound like the turn of Chapter 13, and yet it is the same machine. The columns that it writes on its card have the length $1$ and stand at right angles. A table like that carries an arrow somewhere else without changing its length, as a turn or a mirror does. All the lengths have gone to the second machine, and what is left tells only the places.
 
-The three cards together are the **singular value decomposition** of the centred table, or SVD for short. We write $Z=U\Sigma W^{\mathsf T}$, with the first machine at the right end, because it stands next to the thing that goes in.
+If there are more than two columns, the first machine takes them two by two, again and again, until each pair stands at a right angle.
+
+The three cards together are the **singular value decomposition** of the centred table, or SVD for short. We write $Z=U\Sigma W^{\mathsf T}$.
 
 ## Why the two roads meet
 
-Are the recipes really the principal directions? Let us make $S$ this once, but write the three cards in place of the table. Then the places meet themselves in the middle. The columns of $U$ have length $1$ and stand at right angles, so $U^{\mathsf T}U$ is the matrix that changes nothing, and it drops out:
+Are the recipes really the principal directions? Let us make $S$ this once, but write the three cards in place of the table. For $Z^{\mathsf T}Z$ we need the table laid on its side. In tale 14.2 we saw what this does to a product: each factor is laid on its side, and their order is reversed. So $Z^{\mathsf T}=W\Sigma U^{\mathsf T}$, where $\Sigma$ looks the same as before. Now the two cards with the places stand next to each other. The columns of $U$ have length $1$ and stand at right angles, so $U^{\mathsf T}U$ is the matrix that changes nothing, and it drops out:
 
 $$Z^{\mathsf T}Z=W\Sigma U^{\mathsf T}U\Sigma W^{\mathsf T}=W\Sigma^2W^{\mathsf T}.$$
 
-This is a turn, a stretch and the same turn back. Along $\mathbf w_1$ it only stretches, by the square of the first singular value. So $\mathbf w_1$ is an eigenvector. To get from $Z^{\mathsf T}Z$ to $S$ we divide by $n-1$, which is $4$ for five leaves.
+Send the arrow $\mathbf w_1$ through this product. The first machine turns it to $(1,\ 0)$. The strengths work twice and make $(36,\ 0)$ of it. Then $W$ turns it back, to $36\,\mathbf w_1$. In the end $\mathbf w_1$ has only been stretched, by the square of the first singular value, and so it is an eigenvector. To get from $Z^{\mathsf T}Z$ to $S$ we divide by $n-1$, which is $4$ for five leaves.
 
 | Direction | Singular value | Its square | Divided by 4 | Variance in tale 14.3 |
 |---|---:|---:|---:|---:|
@@ -109,7 +111,7 @@ The reason is that the machines measure everything from the origin. In the raw t
 
 After that, the centred irises went in, and the strengths came out as $4.83$, $0.53$, $0.22$ and $0.07$. Each strength has one column of places and one row of recipes. Multiply these three, and you get a whole table of five rows and four columns. We call it a **layer**. The four layers, added up, are the centred table.
 
-![Figure 4. The centred table of the five irises and its layers. The stronger the colour, the farther the number is from 0.](figs/04-en.svg)
+![Figure 4. The centred table of the five irises and its layers. The stronger the colour, the farther the number is from 0. The numbers are rounded at the end, so a sum can miss by 0.1.](figs/04-en.svg)
 
 In the first layer all rows have the same pattern, only stronger or weaker or with the signs turned round. That is why the layer can be told so shortly: one recipe, and one number for each flower. For flower 3 this number is $4.83\cdot0.25\approx1.20$, its first score.
 
@@ -155,15 +157,15 @@ Before they left, the machines gave Alice their three cards. She pinned them to 
 ::: {.verse}
 **The Three Cards**
 
-| The first card tells you where to stand,
+| The first card shows you where to look,
 |     The second tells how wide
-| The flowers spread on either hand
-|     When looked at from that side.
+| The flowers of the garden book
+|     Are spread from side to side.
 |
 | The third card gives each flower its place,
-|     A line for every one.
-| Now multiply, and face by face
-|     They stand there in the sun.
+|     A row for every one.
+| Now multiply, and in its space
+|     Each number is. You're done.
 |
 | You need not multiply the whole
 |     Big table by its twin.
@@ -175,7 +177,7 @@ Can the directions be found without making $S$? Yes. Turn the columns of the cen
 
 ## The mathematical secret
 
-> Let $Z=X-\mathbf 1\mathbf m^{\mathsf T}$ be the centred table of $n\ge2$ objects with $d$ features, and $r$ its rank. Then
+> Let $Z=X-\mathbf 1\mathbf m^{\mathsf T}$ be the centred table of $n\ge2$ objects with $d$ features, and $r$ its rank, the number of layers that are not $0$. Then
 >
 > $$Z=U\Sigma W^{\mathsf T}=\sum_{k=1}^{r}\sigma_k\,\mathbf u_k\mathbf w_k^{\mathsf T},\qquad\sigma_1\ge\dots\ge\sigma_r>0.$$
 >
@@ -187,7 +189,7 @@ Can the directions be found without making $S$? Yes. Turn the columns of the cen
 >
 > **Rank:** $r\le n-1$ and $r\le d$.
 
-Read the first line like this. The letter $\mathbf 1$ is a column of ones, and $\mathbf 1\mathbf m^{\mathsf T}$ is a table in which each row is the average, so the subtraction centres the table. The large sign in the middle adds up the layers from $k=1$ to $k=r$, and the rank $r$ is the number of layers that are not $0$. A column times a row, $\mathbf u_k\mathbf w_k^{\mathsf T}$, is a whole table. If two of the $\sigma_k$ are equal, their directions can be chosen in many ways.
+Read the first line like this. The letter $\mathbf 1$ is a column of ones, and $\mathbf 1\mathbf m^{\mathsf T}$ is a table in which each row is the average, so the subtraction centres the table. The sign $\sum$ with $k=1$ below and $r$ above adds up the layers, from the first to the last. A column times a row, $\mathbf u_k\mathbf w_k^{\mathsf T}$, is a whole table. If two of the $\sigma_k$ are equal, their directions can be chosen in many ways.
 
 Why is $ZW=U\Sigma$? Multiply $Z=U\Sigma W^{\mathsf T}$ by $W$ from the right, and use $W^{\mathsf T}W=I$.
 

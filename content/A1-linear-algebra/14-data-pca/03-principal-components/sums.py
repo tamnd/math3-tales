@@ -49,6 +49,11 @@ if __name__ == '__main__':
     assert [round(x, 2) for x in scores(LEAVES, W1)] == [-4.24, -1.41, 0, 2.83, 2.83]
     # one score by hand: leaf 4 and the arrow (0.6, 0.8), and an arrow that is twice as long
     assert round(scores(LEAVES, (.6, .8))[3], 9) == 3 and round(along(s, (.6, .8)), 2) == 8.84 and round(along(s, (1.2, 1.6)), 2) == 35.36
+    # the same variance three times: the formula of 14.2, the dot product with S times the arrow, and the two steps c and s
+    x = tuple(5 * a + 4 * b for a, b in ((.6, .8), (.8, .6)))
+    assert near(x, (6.2, 6.4)) and round(5 * .36 + 5 * .64 + 2 * .48 * 4, 9) == round(.6 * x[0] + .8 * x[1], 9) == 8.84
+    c, d = (.6 + .8) / sqrt(2), (.8 - .6) / sqrt(2)
+    assert (round(c, 2), round(d, 2), round(c * c, 9), round(d * d, 9)) == (.99, .14, .98, .02) and round(9 * c * c + d * d, 9) == 8.84
     # the curve
     assert [round(along(s, unit(t)), 9) for t in (0, 45, 90, 135, 180)] == [5, 9, 5, 1, 5]
     assert all(abs(along(s, unit(t)) - (5 + 4 * sin(radians(2 * t)))) < 1e-9 for t in range(181))
@@ -64,6 +69,7 @@ if __name__ == '__main__':
     t1, t2 = scores(LEAVES, W1), scores(LEAVES, W2)
     assert [round(x, 2) for x in t2] == [0, 0, 0, 1.41, -1.41]
     assert abs(sum(a * b for a, b in zip(t1, t2, strict=True))) < 1e-9 and round(sum(x * x for x in t2) / 4, 9) == 1
+    assert [round(a * b, 9) for a, b in zip(t1, t2, strict=True)] == [0, 0, 0, 4, -4]
     # the five irises
     e = directions(cov(FIVE))
     lam, (w1, w2, _, _) = [x for x, _ in e], [w for _, w in e]

@@ -7,7 +7,7 @@ LEAF, PETAL = '#4f8a4c', '#7a5ea8'
 TEXT = {
     'en': dict(
         plan='the bed from above', gate='gate', path='path', fromgate='from the gate', fromside='from the path at the side', width='along the width', length='along the length', slant='between the two',
-        var='variance', angle='angle of the line', first='first', second='second', turned='turned', nine='9 times as long', one='just as before', before='arrow', after='S times arrow',
+        var='variance', angle='angle of the line', first='first', second='second', turned='turned', nine='9 times as long', one='just as before', before='arrow', after='S times arrow', moved='S times arrow, turned',
         size='first score: size', shape='second score: shape', old='width and length', new='size and shape', total='total 10', leaf='Leaf', flower='Flower', foot='its shadow on the line', point='leaf', score='score', recipe='the weights of the four features',
         f=['sepal length', 'sepal width', 'petal length', 'petal width'], ring='a ring', slip='a slip of the pen', peas='two rows of sweet peas', none='every line: 0.55', true='without the slip', wrong='14 in place of 4', long='along: 10.48', across='across: 1.05',
         bands=['weak', 'strong'], road=[('Centre', 'average at the origin'), ('Matrix S', 'variances, covariances'), ('Eigenvectors', 'arrows that do not turn'), ('Order', 'largest variance first'), ('Scores', 'new numbers'), ('Look', 'ring? slip? small gap?')],
@@ -19,16 +19,16 @@ TEXT = {
                 'Three clouds: a ring, the five leaves with one wrong number, and two rows of sweet peas', 'Six steps: centre, matrix S, eigenvectors, order, scores, look']),
     'vi': dict(
         plan='luống hoa nhìn từ trên xuống', gate='cổng', path='lối đi', fromgate='nhìn từ cổng', fromside='nhìn từ lối đi bên cạnh', width='dọc theo chiều rộng', length='dọc theo chiều dài', slant='nằm giữa hai chiều',
-        var='phương sai', angle='góc của đường thẳng', first='thứ nhất', second='thứ hai', turned='bị xoay', nine='dài gấp 9 lần', one='giữ nguyên', before='mũi tên', after='S nhân mũi tên',
+        var='phương sai', angle='góc của đường thẳng', first='thứ nhất', second='thứ hai', turned='bị xoay', nine='dài gấp 9 lần', one='giữ nguyên', before='mũi tên', after='S nhân mũi tên', moved='S nhân mũi tên, bị xoay',
         size='tọa độ thứ nhất: cỡ', shape='tọa độ thứ hai: dáng', old='rộng và dài', new='cỡ và dáng', total='tổng 10', leaf='Lá', flower='Bông', foot='bóng của lá trên đường thẳng', point='chiếc lá', score='tọa độ', recipe='hệ số của bốn đặc điểm',
-        f=['Đài: dài', 'Đài: rộng', 'Cánh: dài', 'Cánh: rộng'], ring='một vòng tròn', slip='một lần lỡ bút', peas='hai hàng đậu hoa', none='đường nào cũng 0,55', true='khi không lỡ bút', wrong='14 chứ không phải 4', long='dọc: 10,48', across='ngang: 1,05',
-        bands=['yếu', 'mạnh'], road=[('Định tâm', 'trung bình về gốc'), ('Ma trận S', 'phương sai, hiệp phương sai'), ('Vector riêng', 'mũi tên không bị xoay'), ('Xếp thứ tự', 'phương sai lớn đứng trước'), ('Tọa độ mới', 'những con số mới'), ('Vẽ ra xem', 'vòng? lỡ bút? khe nhỏ?')],
+        f=['chiều dài lá đài', 'chiều rộng lá đài', 'chiều dài cánh', 'chiều rộng cánh'], ring='một vòng tròn', slip='một lần lỡ bút', peas='hai hàng đậu thơm', none='đường nào cũng 0,55', true='khi không lỡ bút', wrong='14 chứ không phải 4', long='dọc: 10,48', across='ngang: 1,05',
+        bands=['yếu', 'mạnh'], road=[('Định tâm', 'trung bình về gốc'), ('Ma trận S', 'bảng của mọi cặp'), ('Vector riêng', 'mũi tên không bị xoay'), ('Xếp thứ tự', 'lớn đứng trước'), ('Tọa độ mới', 'những con số mới'), ('Vẽ ra xem', 'có gì lạ không?')],
         titles=['Một luống ba mươi mốt bông diên vĩ xếp một hàng. Từ cổng chỉ thấy một bông, từ bên cạnh thấy đủ', 'Bóng của năm chiếc lá trên ba đường thẳng. Phương sai lần lượt là 5, 5 và 9',
                 'Phương sai dọc theo một đường thẳng xoay từ 0 đến 180 độ, bằng 9 ở 45 độ và bằng 1 ở 135 độ',
-                'Ma trận S xoay mũi tên (1; 0) thành (5; 4), kéo mũi tên (1; 1) dài gấp chín lần và giữ nguyên mũi tên (âm 1; 1)',
+                'Ma trận S xoay mũi tên (1; 0) thành (5; 4), kéo giãn mũi tên (1; 1) dài gấp chín lần và giữ nguyên mũi tên (âm 1; 1)',
                 'Năm chiếc lá trên tấm bản đồ có cỡ lá nằm ngang và dáng lá thẳng đứng', 'Hai thanh dài bằng nhau: 5 và 5, 9 và 1',
                 'Năm bông diên vĩ trên một đường thẳng, và hệ số của bốn đặc điểm: 0,28; âm 0,04; 0,88; 0,39',
-                'Ba đám mây: một vòng tròn, năm chiếc lá có một số ghi sai, hai hàng đậu hoa', 'Sáu bước: định tâm, ma trận S, vector riêng, xếp thứ tự, tọa độ mới, vẽ ra xem']),
+                'Ba đám mây: một vòng tròn, năm chiếc lá có một số ghi sai, hai hàng đậu thơm', 'Sáu bước: định tâm, ma trận S, vector riêng, xếp thứ tự, tọa độ mới, vẽ ra xem']),
 }
 
 
@@ -135,7 +135,7 @@ def arrows(t, num):
         s.text(mid, 262, name, bold=True)
         show = lambda q: '(' + sep.join(num(x) for x in q) + ')'
         s.text(mid, 286, f'{show(v)} → {show(w)}')
-    for x, colour, word in ((180, INK, t['before']), (360, ORANGE, t['after'])):
+    for x, colour, word in ((40, INK, t['before']), (180, BLUE, t['moved']), (450, ORANGE, t['after'])):
         s.arrow(x, 314, x + 34, 314, colour, 3)
         s.text(x + 44, 319, word, at='start', size=15)
     return s

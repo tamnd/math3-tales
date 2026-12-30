@@ -15,7 +15,7 @@ Whoever makes a round thing flat loses something. For the flowers it is hardly b
 
 Take the pumpkin leaves again. They live in a plane, and our map of them is only a line. Each leaf has its true place, and it has a place on the map. The map is better when these two places are near each other. What we lose for one leaf is the distance between the two, squared, and for the whole cloud we add up these squares.
 
-First we must choose the place on the map with care. From leaf 4 one can go to the line in many ways. The shortest one meets the line at a right angle, because every other way is the long side of a right-angled triangle that has the short way as one of its sides. So the best place on the map is the shadow, the same one that gave us the scores. To go there is called **projection**.
+First we must choose the place on the map with care. From leaf 4 one can go to the line in many ways. The shortest one meets the line at a right angle, because every other way is the long side of a right-angled triangle that has the short way as one of its sides. So the best place on the map is the shadow, the same one that gave us the scores. To go there is called **projection**. The lamp did something like it with the ball. But its rays spread, and here each point goes straight across, at a right angle.
 
 ![Figure 2. Leaf 4, its shadow on the line, and the middle of the cloud make a right-angled triangle.](figs/02-en.svg)
 
@@ -23,7 +23,7 @@ Now look at the triangle. Its long side goes from the middle to the leaf. One sh
 
 $$1^2+3^2=10=8+2.$$
 
-The ten belongs to the leaf, whatever line we draw. The line can only divide it.
+The ten belongs to the leaf, and a line can only divide it into two parts.
 
 | Leaf | Square of the way from the middle | Kept along the line at 45° | Lost |
 |---|---:|---:|---:|
@@ -41,12 +41,12 @@ Alice wanted the line that keeps most, and Oliver wanted the line that loses lea
 ::: {.verse}
 **Back to Back**
 
-| "I shall keep all I can," Alice said to her thread.
-|     "I shall lose what I must, and no more," the boy said.
+| "I shall keep all I can," Alice said to the floor.
+|     "I shall lose what I must," said the boy, "and no more."
 | So they sat back to back, and each looked for a line,
 |     And each of them muttered, "The best one is mine."
 | Then at last they turned round. There was one line, not two.
-|     It was hers, it was his, it was straight, it was blue.
+|     It was hers, it was his, it was straight, it was true.
 | For forty is forty, however you share:
 |     The more there is here, then the less there is there.
 :::
@@ -61,13 +61,15 @@ Alice's doubt was settled, but there was one more thing to try. All these lines 
 |---|---:|---:|---:|
 | Lost squares | 4 | 9 | 24 |
 
-It gets worse at once. The average is the point where the differences on both sides are in balance. If the line moves away by $h$, a leaf that was at the distance $a$ is now at $a-h$, and its square $a^2$ becomes $a^2-2ah+h^2$. For the five leaves together the terms with $2ah$ cancel, because the distances on the two sides are in balance, and $5h^2$ is added. So the best line goes through the average, and that is one more reason for centring.
+It gets worse at once. The average is the point where the differences on both sides are in balance. Let $a$ be the distance of a leaf from the first line, with a plus on one side and a minus on the other. If the line moves away by $h$, the distance becomes $a-h$, and its square is $a^2-2ah+h^2$. The five numbers $a$ add up to $0$, so for the five leaves together the terms with $2ah$ cancel, and $5h^2$ is added. So the best line goes through the average, and that is one more reason for centring.
 
 ## A sheet for the flowers
 
-With four features the map can be more than a line. It can be a sheet with two directions, or a space with three. We call each of them a **flat**, and the number of its directions is $k$. The triangle is the same as before, only the short side that lies in the flat now holds several scores. For flower 3, the score $1.20$ and the score $0.29$ belong to the sheet.
+With four features the map can be more than a line. It can be a sheet with two directions, or a space with three. We need one word for all three. None of them is curved, so each is called a **flat**, and the number of its directions is $k$. The triangle is the same as before, only the short side that lies in the flat is now made of several scores. For flower 3, the score $1.20$ and the score $0.29$ belong to the sheet.
 
-Which sheet is the best? You need not begin again. Take the first principal direction, add the second, then the third, and stop when you like. Each new direction takes the largest share of what the others have left over, and the mathematical secret below says why no other sheet can do better. The loss is the sum of the squares of the strengths that you did not use.
+Which sheet is the best? Each of the four principal directions holds one part of the squares, and this part is the square of its strength: about $23.376$, $0.280$, $0.050$ and $0.005$. A sheet keeps a share of each part. The share is $1$ if the direction lies in the sheet, $0$ if it stands at a right angle to the sheet, and something between them otherwise, because a shadow is never longer than its arrow. But a sheet with two directions has only two whole shares to give away. The four shares together make $2$, and the end of this tale shows why. What would you do with them? You would give both to the two largest parts.
+
+So the best sheet lies along the first two principal directions. A flat with $k$ directions lies along the first $k$ in the same way. The loss is the sum of the squares of the strengths that you did not use.
 
 | Directions kept, $k$ | 0 | 1 | 2 | 3 | 4 |
 |---|---:|---:|---:|---:|---:|
@@ -78,7 +80,7 @@ With $k=0$ all the flowers are in one point, the average. The last line is easie
 
 Could one not simply choose two of the four measurements? One could. The best pair is the length and the width of the petals, and it loses $2.24$. The sheet of the principal directions loses only $0.055$, about forty times less, because each of its axes mixes all four measurements.
 
-![Figure 4. What different maps of the five irises lose. All of them have two axes.](figs/04-en.svg)
+![Figure 4. What different maps of the five irises lose. All of them have two axes. Three of the six pairs of measurements are shown.](figs/04-en.svg)
 
 And from a place on the map one can go back. Start at the average, go the first score along the first direction and the second score along the second direction. You arrive at the shadow of the flower, not at the flower itself. That is what we did in the last tale when we built flower 3 from two layers.
 
@@ -108,7 +110,7 @@ A rolled sheet of paper is worse, because it looks harmless.
 
 ![Figure 6. A roll of paper seen from its end. The two marks are 1 centimetre apart through the air, but 16.5 centimetres apart along the paper.](figs/06-en.svg)
 
-An ant on the paper would say that the two marks are far from each other. The map, which knows only straight distances, puts them side by side. The true shape has one direction, along the paper, but it is a curved one, and projection knows only flat things. There are methods that unroll such clouds, and they need more than one summer.
+An ant on the paper would say that the two marks are far from each other. The map, which knows only straight distances, puts them side by side. The true shape has one direction, along the paper, but it is a curved one, and projection knows only flat things. There are methods that unroll such clouds. They ask each point only for its near neighbours, as the ant does.
 
 So ask three questions before you trust a map. Is the cloud nearly flat, that is, are the left-out strengths small? Is there one point far away from all the others, whose square pulls the sheet to it? And do all features have a unit that makes their squares comparable? If one of the answers worries you, the sheet is still the best sheet, but it may be a poor map.
 
@@ -137,7 +139,7 @@ The professor let the air out of the world and folded it up. Alice wrote on the 
 |     Can ever show the whole.
 :::
 
-Is the sheet with the largest spread also the sheet that loses least? Among all sheets through the average, yes, because for them the two parts have a fixed sum. A sheet that misses the average only loses more. The five irises lie very near to their sheet. But Margaret has three species in her garden, and on each pot there is a label with a name. If one took the labels off and drew the map from the numbers alone, would the flowers still find their families?
+Is the sheet with the largest spread also the sheet that loses least? Among all sheets through the average, yes, because for them the two parts have a fixed sum. A sheet that misses the average only loses more. The five irises lie very near to their sheet. But Margaret has three species in her garden, and beside each iris stands a label with a name. If one took the labels away and drew the map from the numbers alone, would each flower still find its own kind?
 
 ## The mathematical secret
 
@@ -155,7 +157,7 @@ Is the sheet with the largest spread also the sheet that loses least? Among all 
 
 Read the first formula as Pythagoras in many dimensions. The double bars mean the length of an arrow. $Q^{\mathsf T}\mathbf z_i$ is the list of the $k$ scores, which one can write on paper, and $QQ^{\mathsf T}\mathbf z_i$ is the shadow in the large space. The hat on $\hat{\mathbf x}_i$ says that this is not the object itself but its copy. If $\sigma_k=\sigma_{k+1}$, as for the ball, more than one flat is the best.
 
-Why is $W_k$ the best? The kept part of any $Q$ is $\sigma_1^2c_1+\sigma_2^2c_2+\cdots$, where $c_j$ is the squared length of the shadow that the unit arrow $\mathbf w_j$ throws on the flat. A shadow is never longer than its arrow, so each $c_j$ is between $0$ and $1$. Over all directions they add up to $k$, because each of the $k$ unit columns of $Q$ adds $1$. You get most if you give the full $1$ to the $k$ largest squares.
+Why is $W_k$ the best? The kept part of any $Q$ is $\sigma_1^2c_1+\sigma_2^2c_2+\cdots$, where $c_j$ is the squared length of the shadow that the unit arrow $\mathbf w_j$ throws on the flat. A shadow is never longer than its arrow, so each $c_j$ is between $0$ and $1$. Now add them up over all principal directions. A column of $Q$ is an arrow of length $1$, and by Pythagoras the squares of its shadows on all these directions make $1$. There are $k$ columns, so the numbers $c_j$ make $k$. You get most if you give the full $1$ to the $k$ largest squares.
 
 ## Alice's notebook
 

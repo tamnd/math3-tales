@@ -17,11 +17,11 @@ TEXT = {
                 'Five irises by sepal length and petal length. One arrow goes from the origin to the cloud, the other lies along the cloud',
                 'The centred table of five irises is the sum of layer 1, layer 2 and a pale rest', 'A thin strip of 100 rows and a large square of 4,096 rows, both with 4,096 columns', 'Six steps: centre, turn, measure, divide, scores, keep']),
     'vi': dict(
-        machine=['xoay', 'kéo', 'xoay'], card=['công thức', 'độ mạnh', 'chỗ đứng'], letter=['Wᵀ', 'Σ', 'U'], sub=['pha thế nào', 'mạnh đến đâu', 'ai đứng ở đâu'], table='bảng đã định tâm Z', width='rộng', length='dài', leaf='Lá',
+        machine=['xoay', 'kéo giãn', 'xoay'], card=['công thức', 'độ mạnh', 'chỗ đứng'], letter=['Wᵀ', 'Σ', 'U'], sub=['pha thế nào', 'mạnh đến đâu', 'ai đứng ở đâu'], table='bảng đã định tâm Z', width='rộng', length='dài', leaf='Lá',
         size='cỡ', shape='dáng', x='chiều dài lá đài', y='chiều dài cánh hoa', raw='bảng chưa định tâm:', raw2='mũi tên chỉ tới đám mây', own='bảng đã định tâm:', own2='mũi tên nằm dọc đám mây', middle='bông hoa trung bình', origin='gốc',
-        whole='bảng đã định tâm', one='lớp 1', two='lớp 2', rest='lớp 3 và lớp 4', columns='các cột: Đài: dài, Đài: rộng, Cánh: dài, Cánh: rộng', flower='bông',
+        whole='bảng đã định tâm', one='lớp 1', two='lớp 2', rest='lớp 3 và lớp 4', columns='các cột: chiều dài lá đài, chiều rộng lá đài, chiều dài cánh, chiều rộng cánh', flower='bông',
         photos='bảng số', rows='100 hàng', cols='4096 cột', s='ma trận S', rs='4096 hàng', entries='409 600 ô', many='16 777 216 ô',
-        road=[('Định tâm', 'trung bình về gốc'), ('Xoay', 'đến khi các cột vuông góc'), ('Đo', 'độ dài cột là độ mạnh'), ('Chia', 'còn lại là chỗ đứng'), ('Tọa độ mới', 'chỗ đứng nhân độ mạnh'), ('Giữ lại', 'những lớp mạnh')],
+        road=[('Định tâm', 'trung bình về gốc'), ('Xoay', 'các cột vuông góc'), ('Đo', 'độ dài cột là độ mạnh'), ('Chia', 'còn lại là chỗ đứng'), ('Tọa độ mới', 'chỗ đứng nhân độ mạnh'), ('Giữ lại', 'những lớp mạnh')],
         titles=['Ba cỗ máy trên bánh xe đứng giữa những bông diên vĩ. Ba tấm thẻ ghi công thức, độ mạnh và chỗ đứng', 'Bảng đã định tâm của năm chiếc lá là tích của bảng chỗ đứng U, hai độ mạnh 6 và 2, và bảng công thức',
                 'Năm bông diên vĩ theo chiều dài lá đài và chiều dài cánh. Một mũi tên đi từ gốc tới đám mây, mũi tên kia nằm dọc theo đám mây',
                 'Bảng đã định tâm của năm bông diên vĩ là tổng của lớp 1, lớp 2 và một phần dư rất nhạt', 'Một dải mỏng có 100 hàng và một hình vuông lớn có 4096 hàng, cả hai đều có 4096 cột', 'Sáu bước: định tâm, xoay, đo, chia, tọa độ mới, giữ lại']),
@@ -42,7 +42,7 @@ def machines(t, num):
     s, w, top, ground = Sheet(700, 330), 140, 78, 300
     s.line(10, ground, 690, ground, GREY, 1.5)
     s.add(person('alice', 46, ground, 1.15, 1, 20))
-    for x, h in ((108, 74), (124, 58), (308, 66), (322, 82), (506, 78), (520, 60), (682, 70)):
+    for x, h in ((108, 74), (124, 58), (308, 66), (322, 82), (506, 78), (520, 60), (690, 70)):
         iris(s, x, ground, h)
     for k, x in enumerate((144, 342, 538)):
         cx, colour = x + w / 2, (BLUE, ORANGE, BLUE)[k]
@@ -140,7 +140,7 @@ def layers(t, num):
         for i in range(5):
             for j in range(4):
                 v = round(m[i][j], 1) + 0.
-                s.rect(x + w * j, y + h * i, w, h, ORANGE if m[i][j] > 0 else BLUE, '#fff', 1, opacity=.06 + .7 * min(1, abs(m[i][j]) / 2.3))
+                s.rect(x + w * j, y + h * i, w, h, ORANGE if m[i][j] > 0 else BLUE, '#fff', 1, opacity=.06 + .7 * min(1, abs(m[i][j]) / 2.3) if v else 0)
                 s.text(x + w * j + w / 2, y + h * i + 20, num(v, 1) if v else '0', size=14)
         if k:
             s.text(x - 12, y + 2.5 * h + 6, '=' if k == 1 else '+', size=18)

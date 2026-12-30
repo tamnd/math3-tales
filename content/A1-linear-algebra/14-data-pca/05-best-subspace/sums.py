@@ -63,6 +63,7 @@ if __name__ == '__main__':
     q = losses(FIVE)
     assert [round(x, 2) for x in q] == [23.71, .34, .06, 0, 0] and [round(x, 3) for x in q[:4]] == [23.712, .336, .055, .005]
     assert all(abs(q[k] - 4 * sum(x for x, _ in directions(cov(FIVE))[k:])) < 1e-9 for k in range(5))
+    assert [round(a - b, 3) for a, b in zip(q, q[1:], strict=False)] == [23.376, .28, .05, .005]
     direct = [sum(sum((a - b) ** 2 for a, b in zip(FIVE[i], rebuilt(FIVE, i, k), strict=True)) for i in range(5)) for k in range(5)]
     assert near(direct, q)
     assert [round(sqrt(x / 5), 2) for x in q[:4]] == [2.18, .26, .11, .03]
