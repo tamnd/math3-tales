@@ -1,250 +1,168 @@
 ---
 title: Flat at the Top
+form: 2
+quote: "Climbed all morning. Then it stopped going up, so I sat down."
+by: "Entry in the visitors' book of a small hill"
 ---
 
-::: riddle
-| Whoever goes up and comes down again
-| has stood upon me, and cannot say when.
-| I am flat as a table. I last for no time.
-| One step more in me, and there's nothing to climb.
+Oliver had four sandwiches and nothing to carry them in. What he did have was a sheet of tin, twelve centimetres long and twelve wide, that had once been the bottom of a biscuit box. If he cut the same small square out of each corner and bent up the four sides, he would have an open box. Small squares give a wide, low box, and large squares give a narrow, high one. A sheet of tin can be cut only once, so he wanted to know beforehand which box holds the most. While he thought about it he ate three of the sandwiches, to make the problem smaller.
 
-*Chapter 8. The Fine without a Witness*
+How does one find the best size without trying all of them?
+
+## One sheet, many boxes
+
+Call the side of a small square $x$, in centimetres. The sides that are bent up are then $x$ high. The bottom has lost a piece $x$ at both ends, so it is a square with the side $12-2x$. The box holds
+
+$$V(x)=x\,(12-2x)^2$$
+
+cubic centimetres, and $x$ can be anything from $0$ to $6$. At $0$ nothing has been bent up, and at $6$ nothing is left of the bottom. Neither of them holds a sandwich.
+
+![Figure 1. The sheet with its four small squares, and the box that comes out of it.](figs/01-en.svg)
+
+| $x$ in cm | 0 | 1 | 2 | 3 | 4 | 5 | 6 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Side of the bottom | 12 | 10 | 8 | 6 | 4 | 2 | 0 |
+| Holds, in cm³ | 0 | 100 | **128** | 108 | 64 | 20 | 0 |
+
+Oliver had bet on the cube, because a cube favours nobody: as long as it is wide, and as wide as it is high. In the table it stands at $x=4$. It holds $64$, exactly half of what the box with $x=2$ holds.
+
+![Figure 2. Oliver's cube and the box with x = 2, cut from sheets of the same size. The low box holds twice as much.](figs/02-en.svg)
+
+Among the whole numbers $2$ wins. But the tin doesn't care about whole numbers. The best place may be at $1.9$ or at $2.07$, and between $0$ and $6$ there are more sizes than Oliver has afternoons.
+
+## A little more to the right
+
+Alice drew all the boxes at once, as a curve. The size $x$ goes to the right and the volume goes up. Then she asked each size the same question: what happens if the squares get a little larger?
+
+At $x=1$ the curve goes up, so a little larger is better, and $1$ isn't the best size. At $x=3$ it goes down. There a little smaller is better, and $3$ isn't the best size either. How steeply a curve goes up is its slope, and the slope at a single place is the derivative $V'(x)$: the number that $\frac{V(x+h)-V(x)}h$ comes close to when the step $h$ gets small. From $V(x)=4x^3-48x^2+144x$ comes
+
+$$V'(x)=12x^2-96x+144=12\,(x-2)(x-6).$$
+
+At $1$ it is $60$, and at $3$ it is $-36$. The best size must be where the curve goes neither up nor down. The slope there is $0$, and that happens only at $2$ and at $6$.
+
+![Figure 3. The volumes of all boxes. At 1 the curve goes up, at 3 it goes down, and at 2 the line that touches it is level.](figs/03-en.svg)
+
+At $6$ the box is empty. So only $2$ is left, and that's the end of the search. But is it certain that a curve is level at its highest place? Couldn't it be a little crooked at the top? Alice stood at $x=2$ and took steps in both directions.
+
+| Step $h$ from $x=2$ | −1 | −0.1 | −0.01 | 0.01 | 0.1 | 1 |
+|---|---:|---:|---:|---:|---:|---:|
+| Change of the volume | −28 | −0.244 | −0.002404 | −0.002396 | −0.236 | −20 |
+| Change divided by $h$ | 28 | 2.44 | 0.2404 | −0.2396 | −2.36 | −20 |
+
+The change is negative on both sides, for at the top every step leads down. But on the right we divide it by a positive step, and on the left by a negative one. So the slopes from the right are all below $0$, and the slopes from the left are all above $0$. Both rows of numbers come close to the slope at $2$ itself, and there is only one such number.
+
+Now forget the tin. Let $c$ be the place of a top, and let the curve go on a little on both sides. No value near $c$ is higher than $f(c)$, so for small steps $f(c+h)-f(c)\le0$. For $h>0$ the quotient is $\le0$, and a limit of numbers that are never above $0$ isn't above $0$ either. So $f'(c)\le0$. For $h<0$ the quotient is $\ge0$, so $f'(c)\ge0$. Only one number is both, and it's $0$. This is **Fermat's rule**: at a top that isn't at the end, a curve with a slope has the slope $0$. At a lowest place it's the same, with both signs turned round.
+
+::: {.verse}
+**At the Top**
+
+| Step to the right, and down you go.
+| Step to the left, the same.
+| What rises here? I'd like to know.
+| No slope will give its name.
+|
+| It can't be more than nought, you see,
+| It can't be less, so there:
+| Whoever has a slope must be
+| As level as a chair.
 :::
 
-::: sofar
-**The story so far.** The question in the letter has an answer, and the wheel of the mill turns again. On Saturday morning Oliver took the pony and the sledge of the miller, to bring the answer to the post, and he was in a hurry. Alice, Professor Abel and the cat Euclid came up on Sunday by the steps through the gorge. Now they are all in the second post house, before the gate of the last town on the river.
+## The bump and the doorstep
+
+Oliver bent the box and put the last sandwich in it. He wanted to eat at the highest place of the garden path. The path begins at the river and ends at the front door, and it is thirty metres long. If $x$ counts tens of metres, its height above the river is $f(x)=x^3-\frac92x^2+6x$ metres.
+
+After ten metres Oliver stood on a bump. In front of him it went down, and behind him it went down. He sat, opened the box, and declared this to be the top. Then something black moved above his head. Euclid was sitting on the doorstep, two metres higher up.
+
+![Figure 4. The garden path. The bump is a top for its neighbours, but the doorstep is higher.](figs/04-en.svg)
+
+The bump has a name for all that. A place $c$ is a **local maximum** if there is some distance $\delta>0$ (a small Greek d, "delta") so that nothing nearer to $c$ than $\delta$ is higher. On the bump $\delta=1$ will do, ten metres in each direction. In the same way the dip at $x=2$ is a **local minimum**. Fermat's rule needs no more than that, because it looks only at small steps. That's also why it can't tell a bump from the highest place of all.
+
+And the doorstep? The slope there is $f'(3)=6$, which is anything but level. The rule isn't broken. At the end of the path one can step only to the left, and one of our two inequalities is missing.
+
+So Oliver needs a list. A path in one piece, without a jump and with both its ends, has a highest place somewhere. That was the extreme value theorem of Chapter 6. This place is an end, or it lies between the ends. If it lies between, and the path has a slope there, the slope is $0$. An inner place with the slope $0$ is called a **critical point**. Here $f'(x)=3(x-1)(x-2)$, so there are two of them, and the list is short.
+
+| Place | $x=0$, the river | $x=1$, the bump | $x=2$, the dip | $x=3$, the doorstep |
+|---|---:|---:|---:|---:|
+| Slope | 6 | 0 | 0 | 6 |
+| Height in metres | **0** | 2.5 | 2 | **4.5** |
+
+The highest and the lowest place are both at the ends. Oliver took his box and went up to the cat. And for the tin the same list settles it: $V(0)=0$, $V(2)=128$, $V(6)=0$. No other size of box, tried or not, holds as much.
+
+## Flat is only a suspicion
+
+A slope of $0$ makes a place suspicious. It proves nothing yet. The curve $x^3$ comes up from below, lies level for an instant at $0$, and goes on up, like a path with a resting place. And the lowest place of a gutter with a sharp fold, $|x|$, has no slope at all: from the left the slopes are all $-1$, from the right all $1$. So one also puts the corners on the list.
+
+![Figure 5. Level and no top. A lowest place without a slope. A highest place that is steep, because it is the end.](figs/05-en.svg)
+
+With this list people look for the best of anything that has a price. A small steamer burns $100$ kilograms of coal an hour for its fire and its lamps, and at $v$ kilometres an hour another $v^2$ kilograms. For one kilometre it is on the way $\frac1v$ hours, so the kilometre costs $\frac{100}v+v$ kilograms. The slower the thriftier, says Oliver. But at $5$ kilometres an hour the fire burns for ever. The slope is $-\frac{100}{v^2}+1$, and it is $0$ at $v=10$.
+
+| Speed, km/h | 5 | 8 | 10 | 12.5 | 20 |
+|---|---:|---:|---:|---:|---:|
+| Coal for one kilometre, kg | 25 | 20.5 | **20** | 20.5 | 25 |
+
+![Figure 6. The coal for one kilometre at speeds from 5 to 20. At 10 the curve is level, and the ends are both dearer.](figs/06-en.svg)
+
+There's one more thing that a flat top gives away for nothing. Near $2$ the box hardly changes. If the scissors slip by a millimetre, Oliver loses a quarter of a cubic centimetre, about one crumb.
+
+## The road so far
+
+![Figure 7. From the sheet of tin to the list of suspects.](figs/07-en.svg)
+
+The sandwich was eaten on the doorstep, and the box was empty for less than a minute. Euclid is a good deal larger than $128$ cubic centimetres. He sat in it all the same.
+
+::: {.verse}
+**The List**
+
+| Where is the best? Don't search the lot,
+| But write a list instead:
+| Each inner place that's flat. (It's not
+| A proof, as has been said.)
+|
+| Each corner where no slope is known,
+| And then, before you go,
+| Both ends, for there a slope alone
+| Can't tell you yes or no.
+|
+| Compare them all. The largest one
+| Is largest anywhere.
+| And if you find, when that is done,
+| A cat on it, be fair.
 :::
 
-On Monday there was a letter for Oliver. That had never happened before. He was so pleased that he cut it open with the butter knife.
-
-> *To Mr Oliver, Second Post, the table beside the stove.*
->
-> *On Saturday the first post stamped your card at 10.00. The second post stamped it at 10.30. Between the posts lie nine kilometres. The sledge road allows fifteen kilometres an hour. Witnesses: none. Until this case is closed, the gate stays shut for the driver, the pony, the sledge and the cat.*
->
-> *Jolumm, Judge*
-
-"The cat wasn't even on the sledge," said Oliver.
-
-"There is always a cat," said the clerk of the post, who had brought the letter. He had a rubber stamp in one hand and the coffee pot in the other. He did everything in this house, and he did it standing up.
-
-"Did you drive fast?" asked Alice.
-
-"There's no clock on a sledge," said Oliver, and he looked at his egg. "I may have driven a bit fast."
-
-"How fast?"
-
-"A bit."
-
-Through the window they could see the gate, twenty steps away. It was made of oak, and it had an arch and one window above the arch. In front of it, in the yard, stood the miller's sledge with a red seal on its left runner. The pony looked out of the stable. It looked rested.
-
-"How does one close a case?" asked Professor Abel.
-
-"With a witness or with a reason," said the clerk. "The court closes its book on Saturday at noon. What is still open then waits for the thaw."
-
-"And until the thaw no sledge comes through?" said Alice slowly. "But there's only one between the mill and the town. Who brings the flour?"
-
-The clerk put down the coffee pot. He stood still for the first time that morning.
-
-"There's flour until Saturday," he said.
-
-For a while they heard only the stove. Then Alice took the letter out of Oliver's hand and read it once more. "So we needn't win it," she said. "We only have to finish it."
-
-"There are people who have been trying to do that for some time," said the clerk. "The gentleman in the yard, for one. He comes in at one o'clock, for his soup."
-
-![Figure 1. The yard on Monday. The judge has the window above the gate, the clerk has the post house, and the miller's sledge has a seal. The tin box goes up and down on its rope.](figs/1-yard.svg)
-
-## One sheet for each case
-
-The soup was a matter of law too. "The court feeds its guests," said the clerk, and he laid a sheet of tin on the table. It was thirty centimetres long and thirty centimetres wide. "One sheet for each case. Fold a box from it. Once a day I fill it to the brim. If it leaks, that's your business."
-
-"And if it's small?" asked Oliver.
-
-"That's your business too."
-
-They tried it with paper first. One cuts a square out of each corner, bends up the four sides, and there stands a box without a lid. The clerk had a soldering iron for the edges. He used it for seals as well.
-
-"How large should the squares be?" asked Alice.
-
-"It doesn't matter," said Oliver. "It's one sheet. The same tin, so the same soup. If it's lower, it's wider." He was already sharpening his pencil. Alice looked at him until he put it down again.
-
-"Then I cut a hair off each corner," she said, "and you get a plate with a rim. How much soup stays on a plate with the rim of a hair?"
-
-Oliver thought about it.
-
-"And if I cut fourteen centimetres, there are two left in the middle. That's a chimney. You can put it over your nose." She moved the paper scissors along the edge of the sheet, from the corner to the middle. "Here's no soup, and there's no soup, and in between there's some. So it does matter."
-
-![Figure 2. Three boxes from the same sheet. The plate holds less than a litre, and the chimney holds one cup. The box in the middle holds two litres.](figs/2-boxes.svg)
-
-If one cuts squares with the side $x$, the bottom is $30-2x$ long and just as wide, and the box is $x$ high. Oliver did the sums, and the professor held the lamp for him.
-
-| Cut, in centimetres | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 10 |
-|---|---|---|---|---|---|---|---|---|
-| Soup, in cubic centimetres | 784 | 1,352 | 1,728 | 1,936 | 2,000 | 1,944 | 1,792 | 1,000 |
-
-"Five!" said Oliver. "Two litres, to the drop. Give me the shears."
-
-"You've only tried the whole ones," said Alice. "What about five and a bit? What about four and nine tenths?"
-
-"Then I'll try the tenths."
-
-"And then the hundredths? You'll never be done. Between any two of them there's always another one, and one of those could be better."
-
-Oliver let the shears sink. The soup had begun to smell. It is hard to think about hundredths when one can smell onions.
-
-Look at the table for a moment yourself. Suppose that somebody shows you a box and says, "This is the best one." With which question could you catch them, if it's not true?
-
-## A millimetre this way, a millimetre that way
-
-Alice took the three first. "I don't ask how good it is," she said. "I ask if it wants to go somewhere. At three centimetres I cut a millimetre more. What happens?"
-
-Oliver reckoned. "Twenty-eight more. That's two spoonfuls."
-
-"For one millimetre! Then three isn't the best. I don't have to know the best one for that. As long as a millimetre more gives more, I go on. If a millimetre less gives more, I go back." She pushed the sheet over to him. "And now five."
-
-This took longer, because there were three places behind the point. "At four point nine it's 1,999.396," said Oliver. "At five point one it's 1,999.404." He looked at the two numbers. "I lose on both sides. But I lose almost nothing! Half a cubic centimetre. That's ten drops."
-
-"So it doesn't want to go anywhere," said Alice.
-
-The professor had drawn a line through Oliver's numbers, with the cut along the bottom and the soup going up. It was a hill, steep on the left and long on the right. Alice took the lath from the mill out of her bag, the thin one that they had used for the slope of the river, and laid it on the hill. At three it pointed steeply upwards. She let it slide along. It turned, and at five it lay as level as the table.
-
-"It has to," she said. "If it pointed up here, then one step to the right would be higher, and this wouldn't be the top. If it pointed down, one step to the left would be higher, and it wouldn't be the top either. It can't go up, and it can't go down. There's only one thing left."
-
-"Flat," said Oliver.
-
-"On the top it's flat. That's why you can't see it in the numbers. They hardly move there."
-
-"But then it's easy!" Oliver jumped up. "Then I needn't try anything at all. I only look for the place where it's flat, and that's the best box!" Since last week he knew how to get the slope from a rule, and he covered a page. "The slope is $(30-2x)(30-6x)$. It's nought when one of the two is nought. Six times five is thirty. So five! And two times fifteen is thirty. So also..." He stopped.
-
-"Fifteen," said Alice kindly.
-
-"At fifteen it's flat too."
-
-"At fifteen you've cut away the whole sheet. You've got four squares of tin and no soup."
-
-It was flat there, no doubt about it. It was the flattest and the worst box that one can cut.
-
-"I would keep the rule all the same," said the professor. "Before, you had infinitely many boxes to try. Now you have two that are flat, and the two ends of the sheet. One can taste as many as that." He looked over his glasses. "A highest place is flat, if one can take a step to both sides of it. That does not mean that everything flat is a highest place. I know several people who mix that up, and one of them has built a tower on it."
-
-![Figure 3. The soup, drawn over the cut. At three the lath points up, and a step to the right gives more. At five it lies level. At fifteen it lies level as well, and there is nothing in the box.](figs/3-level.svg)
-
-## The gentleman in the yard
-
-So they cut at five. In the last corner the shears slipped, by a whole millimetre, and Oliver turned pale.
-
-"How much is that?" asked Alice.
-
-He thought of the two numbers, and he began to breathe again. "Not even ten drops. If I'd slipped at three, it would have been two spoonfuls. That's a kind hill. It forgives you, on the top."
-
-The clerk soldered the edges and filled the box. It held two litres, and it didn't leak.
-
-At one o'clock the door opened, and the gentleman from the yard came in. He was so old that his beard had gone yellow again, and he brought a good deal of snow with him. He said, "Jothsev. Good day." Then he put his own box on the table. It was high and narrow, a cube of ten centimetres.
-
-"One litre," said Oliver without thinking. "You've cut ten."
-
-Jothsev sat down. He looked into the children's box, and he looked into it for a long time. One could see the bottom in his own.
-
-"It's the same sheet," he said at last.
-
-"Yes," said Alice.
-
-"I was in a hurry that day," said the old man. "I thought it was for one week."
-
-"How long have you been here?"
-
-"Eleven years," said Jothsev, and he picked up his spoon.
-
-Nobody knew what to say. Then Alice took the ladle and poured the soup from both boxes into the big bowl of the clerk. There were three litres. That was enough for five people and a cat, if the cat was reasonable.
-
-::: {.play #soup-box}
-![](figs/play-still.svg)
-
-**The box with the most soup.** Choose how much to cut, and fold. A box shows you what a millimetre more would give, and a millimetre less. Find the best cut on three sheets, with as few boxes as you can. The third sheet has a trap: the shears are short. On paper, fold one box from a square sheet and let a friend fold another one. Fill them with rice and compare.
-:::
+For the box we knew the formula, and the formula told us where the flat place is. But suppose somebody hides the formula and tells us only this: it went up, and later it was back at the same height. A thing like that lies in the kitchen every Sunday, in the pan. Must there have been a flat place too, even if nobody can say where?
 
 ## The mathematical secret
 
-The soup is a function $V(x)=x(30-2x)^2$ for $0\le x\le15$. Fermat saw what a highest place looks like, long before there was a word for the slope:
+> **Local maximum.** Let $f$ be a function with the domain $D$, and $c$ in $D$. It has a local maximum at $c$ if there is a $\delta>0$ so that $f(x)\le f(c)$ for all $x$ in $D$ with $|x-c|<\delta$. With $\ge$ it is a local minimum.
+>
+> **Fermat's rule.** Let $f$ be defined on an open interval that contains $c$. If $f$ has a local maximum or minimum at $c$, and $f$ is differentiable at $c$, then $f'(c)=0$. The converse is false.
+>
+> **The search on $[a,b]$.** Let $f$ be continuous on $[a,b]$ and differentiable in $(a,b)$. The largest and the smallest value exist. Each of them is taken at $a$, at $b$, or at a critical point, a place $c$ in $(a,b)$ with $f'(c)=0$. Where $f'$ is missing at some inner points, these points go on the list too.
 
-> **Fermat's rule.** Let $f$ have its largest or its smallest value, compared with its neighbours, at a point $c$. If one can go from $c$ a little to both sides, and if $f$ has a slope at $c$, then $f'(c)=0$.
+The bars in $|x-c|$ mean the distance from $x$ to $c$. The square brackets of $[a,b]$ say that the ends belong to it, and the round ones of $(a,b)$ say that they don't.
 
-The proof is the sentence of Alice. At a highest place each step to the right goes down or stays level, so the average slope of the step is not above 0. Each step to the left was lower too, so there the average slope is not below 0. The slope $f'(c)$ is the number on which both close in. It is not above nought and not below it, so it is nought.
+## Alice's notebook
 
-Now read the rule once more. It says less than one would like.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| $f'(c)=0$ at an inner top | Each step leads down, to the right and to the left | Find the best size without trying them all |
+| Local maximum | The bump on the path | Say "highest" only about the neighbours |
+| The ends | The cat on the doorstep | Not to forget the winner |
+| Critical points are suspects | A resting place on a climb | Check before one believes |
+| A corner | The fold of a gutter | Put it on the list as well |
 
-*It does not say that a flat place is a top.* At 15 the soup is flat, and it is a lowest place. And $x^3$ is flat at 0, but it comes from below and goes on upwards. That is neither a top nor a bottom. It is a landing on the stairs.
+## Think about it
 
-*It says nothing about the ends.* If the way stops while it is still going up, the last step is the highest one, and it is steep.
+1. A fence of $40$ metres is to close off a rectangle at the river. The river side needs no fence. How long are the sides of the largest rectangle?
+2. Find the largest and the smallest value of $x^3-3x$ on $[0,2]$.
+3. Oliver walks from $0$ to $1$ along the path $f(x)=x$. The highest place is $1$, and the slope there is $1$. Which condition of Fermat's rule is missing?
 
-*It says nothing about corners.* The function $|x|$ has its lowest place at 0, and there it has no slope at all.
-
-So this is how one finds the best on a closed piece. That there is one, we know from the hut on the ridge: a function without a jump has a highest place there. It can only be at one of the two ends, at a corner, or where it is flat. In most cases these are a handful of places. One works out the value at each of them, and the largest one wins. For the soup the list is 0, 5 and 15, and the values are 0, 2,000 and 0.
-
-![Figure 4. Four highest places, or not? On the left it is flat at the top. Then come a top at the end of the way, a top with a corner, and a flat place that is no top.](figs/4-tops.svg)
-
-## Puzzles
-
-1. The post has short shears. They cannot cut deeper than four centimetres. What is the best box from the sheet of 30 by 30 now, and is the curve level there?
-2. Oliver has 20 metres of fence and a long wall. He wants a yard for hens with three sides of fence, and the wall is the fourth side. How wide must the yard be, so that it is as large as possible?
-3. Where on the piece from 0 to 3 does $x^3-3x$ have its largest value, and where its smallest one?
-
-::: answers
-**1.** Four centimetres, with 1,936 cubic centimetres. The curve is not level there. It would like to go on, but the way ends. **2.** If the yard goes $x$ metres out from the wall, its size is $x(20-2x)$. The slope is $20-4x$, and it is nought for $x=5$. So the yard is five metres deep and ten metres long, and it has 50 square metres. At both ends, for $x=0$ and $x=10$, there is no yard. **3.** The slope $3x^2-3$ is nought at 1. The list is 0, 1 and 3, and the values are 0, $-2$ and 18. The smallest value is at 1, where it is flat. The largest is at the end, and there it is steep.
+::: {.answers}
+**Answers.** 1. If the two sides at the river are $x$ long, the third one is $40-2x$, and the area is $x(40-2x)$. Its slope is $40-4x$, which is $0$ at $x=10$. The ends $0$ and $20$ give the area $0$, so the best rectangle is $10$ by $20$ metres, with $200$ square metres. 2. The slope is $3x^2-3$, and inside it is $0$ only at $1$. The list is $0$, $-2$ and $2$ for the places $0$, $1$ and $2$. The largest value is $2$, at the end, and the smallest is $-2$. 3. The place $1$ is an end. The rule needs an open interval round $c$, so that there are steps in both directions.
 :::
 
-## Where the story is not quite true
+## History notes
 
-Real tin has a thickness, and a fold needs a little of it. Nobody fills a box to the brim and carries it across a kitchen. The court of the town is an odd one as well: a real court does not make the flour of a whole town wait for one driver.
+**The quarrel about a line.** Pierre de Fermat had a method for the largest, the smallest and the tangent, and he sent it to the mathematicians in Paris. René Descartes attacked it. He was proud of his own book on geometry, and he saw that this method made it look smaller. Roberval and Étienne Pascal joined the quarrel, and in the end Girard Desargues was asked to be the referee. Fermat was right. Descartes wrote that the method was very good, and that he would not have contradicted it at all if it had been explained like this at once. The quarrel was about the line that touches a curve. At a top this line is level.
 
-## On the landing
-
-In the evening the clerk knocked. "The box must go up," he said. "Everything that the court gives out, it wants to see again. Only for a night."
-
-They carried it across the yard. A rope hung down from the window above the gate. Its hook was at the height of Alice's hands. She had wiped the box dry, and she had put a slip of paper into it, with one line: *How does one finish a case with a reason?* Before she hung it up, she told it goodbye, in a low voice, because of the soup.
-
-::: verse
-| I went uphill as long as I could
-| gain with each step a little ground.
-| I went back down when going back
-| was where the higher ground was found.
-|
-| And where a step to left or right
-| gave nothing more to me at all,
-| there it was level, there I stood.
-| It is not far from there to fall.
-:::
-
-The rope jerked. The box went up along the wall, past the arch, past the iron lamp, and it turned a little on its hook. Then it went over the sill, and it was gone.
-
-"Now she has our soup," said Oliver.
-
-"Now she has our question," said Alice, and she stayed below the window, with her hand still in the air.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · The wedding and the wine barrels**
-
-In 1613 the astronomer Johannes Kepler married for the second time, and he bought wine for the wedding. The merchant pushed a rod slantwise through the hole of the barrel as far as the lid, read off a length, and named a price. Kepler was angry, because a narrow barrel can have the same length as a wide one and hold much less. In 1615 he published a whole book about the volume of wine barrels. He found that the barrels of Austria were close to the best shape for a given rod. Close is good enough: near the best shape the volume hardly changes. So in Austria the rod was fair after all.
-
-*Source: O. Toeplitz, "The Calculus: A Genetic Approach", quoted at matematicasvisuales.com; MacTutor History of Mathematics, "Johannes Kepler".*
-:::
-
-::: card
-**Somebody was wrong · Descartes gives in, a little**
-
-Pierre de Fermat was a lawyer at a court in Toulouse. He had a method to find largest and smallest values, and lines that touch a curve. In the 1630s René Descartes attacked it. Friends of both joined the quarrel, and Descartes asked the geometer Desargues to be the referee. Fermat was right. In the end Descartes wrote to him that the method was "very good and that, if you had explained it in this manner at the outset, I would have not contradicted it at all". It was no real peace. To others Descartes went on to write that Fermat was not good enough as a mathematician.
-
-*Source: MacTutor History of Mathematics, "Pierre de Fermat".*
-:::
-
-::: links
-**Next tale:** 8.2, *Up and Back Again*. The box comes back into Alice's hand. The judge says that it never stopped on the way.
-
-**Look back:** 6.3, *The Highest Point Exists*. There they knew that there is a highest place, and they could not find it. Now they know what it looks like.
-
-**A postcard from the station G1** (Topology): *"Dear Oliver, our tin can be pulled, so here every box holds as much soup as you like. A top is still a top after pulling. But flat it is only until somebody leans on it. Edmund & Sons, Tin Branch."*
-
-**In the Math3 Handbook:** N1, section 8.1, definitions `def:local-maximum` and `def:local-minimum`, theorem `thm:fermat-extremum`, examples `ex:mvt-box` and `ex:mvt-closed-interval`, pitfall `pit:mvt-critical-point`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "Pierre de Fermat", MacTutor History of Mathematics Archive.*
