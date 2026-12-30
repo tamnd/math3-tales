@@ -1,5 +1,5 @@
-"""The four pictures of the workshop of N1 Chapter 6: the four slopes, the rubber band, the table that turns, and the hole in the speed of the cork."""
-from math import cos, radians, sin
+"""The five pictures of the workshop of N1 Chapter 6: the four slopes, the rubber band, the table that turns, the hole in the speed of the cork, and the path of puzzle 7."""
+from math import acos, cos, pi, radians, sin, sqrt
 
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
 from sums import WOBBLE, height, mean, stays
@@ -9,18 +9,22 @@ TEXT = {
         hut='path of the hut', bank='bank: 100√x', wall='wall: 100/x', hill='hill: 10x²', start='starts vertically', gone='end missing', no='no end', ends='both ends', km='x (km)', comma=',',
         before='before', after='after', cm='ruler (cm)', same='16 beside 16', above='four feet from above', turn='turned by (degrees)', w='w (mm)', zero='here it stands', quarter='a quarter turn',
         time='time measured from second 10 (s)', speed='mean speed (m/s)', hole='what belongs here?',
+        twice='twice is too few', thrice='three times each',
         titles=['Four small graphs. The path of the hut and the bank have both ends. The wall has a missing end at 0, and the hill goes on beyond the picture',
                 'A ruler from 6 to 23. The band lies from 10 to 20 and then, stretched, from 7 to 22. The mark 16 stays beside the 16',
                 'Left: a square of four feet A, B, C, D on a circle, and in orange the same square on its way through the turn. Right: a line of w that goes from below 0 to above 0 and crosses at 55 degrees',
-                'A rising line of the mean speed with an empty ring at time 0 and height 2']),
+                'A rising line of the mean speed with an empty ring at time 0 and height 2',
+                'Left: a path that has the height v at a and at b, the top M at c, and M again at d. A dashed line below M meets it three times. Right: a zigzag path that goes up 1, down 1, up 1 and so on, and two thin lines that meet it three times each']),
     'vi': dict(
         hut='đường lên lều', bank='bờ dốc: 100√x', wall='bức tường: 100/x', hill='ngọn đồi: 10x²', start='bắt đầu dựng đứng', gone='thiếu đầu mút', no='không có điểm cuối', ends='đủ hai đầu mút', km='x (km)', comma='',
         before='trước', after='sau', cm='thước (cm)', same='16 bên cạnh 16', above='bốn chân bàn nhìn từ trên', turn='góc đã xoay (độ)', w='w (mm)', zero='ở đây bàn vững', quarter='một phần tư vòng',
         time='thời gian tính từ giây thứ 10 (s)', speed='tốc độ trung bình (m/s)', hole='chỗ này là số nào?',
+        twice='không thể chỉ hai lần', thrice='đúng ba lần',
         titles=['Bốn đồ thị nhỏ. Đường lên lều và bờ dốc có đủ hai đầu mút. Bức tường thiếu đầu mút ở 0, ngọn đồi kéo dài ra ngoài hình',
                 'Cây thước từ 6 đến 23. Sợi chun nằm từ 10 đến 20, rồi sau khi kéo thì từ 7 đến 22. Vạch 16 vẫn ở cạnh số 16',
                 'Bên trái: hình vuông bốn chân A, B, C, D trên một đường tròn, màu cam là hình vuông ấy khi đang xoay. Bên phải: đường biểu diễn w đi từ dưới 0 lên trên 0, cắt trục ở 55 độ',
-                'Đường tốc độ trung bình đi lên, có một vòng tròn rỗng ở thời gian 0 và độ cao 2']),
+                'Đường tốc độ trung bình đi lên, có một vòng tròn rỗng ở thời gian 0 và độ cao 2',
+                'Bên trái: con đường có độ cao v tại a và b, đỉnh M tại c, rồi lại M tại d. Đường nét đứt thấp hơn M cắt con đường ba lần. Bên phải: đường gấp khúc lên 1, xuống 1, lên 1, cứ thế mãi, và hai đường mảnh, mỗi đường cắt ba lần']),
 }
 
 
@@ -152,7 +156,49 @@ def cork(t, num):
     return s
 
 
-PICTURES = [slopes, band, table, cork]
+def thrice(t, num):
+    s = Sheet(700, 330)
+    s.text(170, 26, t['twice'], bold=True)
+    s.text(525, 26, t['thrice'], bold=True)
+
+    def at(x, y):
+        return 50 + 60 * x, 270 - 50 * y
+
+    def rise(x):
+        """Through v = 1 at 0.6 to M = 4 at 1.6, down to a valley at v at 3, and up again to M at 4.3."""
+        if x < 1.6:
+            return 4 - 3 * (x - 1.6)**2
+        return 2.5 + 1.5 * (cos(pi * (x - 1.6) / 1.4) if x < 3 else -cos(pi * (x - 3) / 1.3))
+    for y, name in ((1, 'v'), (4, 'M')):
+        s.line(*at(0, y), *at(4.6, y), GREY, 1.2)
+        s.text(at(0, y)[0] - 12, at(0, y)[1] + 5, name, italic=True, at='end')
+    s.line(*at(0, 3.2), *at(4.6, 3.2), ORANGE, 2, '7 5')
+    s.curve([at(.45 + 3.85 * k / 200, rise(.45 + 3.85 * k / 200)) for k in range(201)], BLUE, 3.5)
+    for x, name in ((.6, 'a'), (1.6, 'c'), (3, 'b'), (4.3, 'd')):
+        s.line(*at(x, rise(x)), *at(x, -.2), GREY, 1.2, '3 4')
+        s.dot(*at(x, rise(x)), INK, 5.5)
+        s.text(at(x, 0)[0], 300, name, italic=True)
+    part = acos(-7 / 15) / pi                                                    # the share of the climb at which the height 3.2 is reached
+    for x in (1.6 - sqrt(.8 / 3), 3 - 1.4 * part, 3 + 1.3 * part):
+        s.dot(*at(x, 3.2), ORANGE, 6.5)
+
+    def to(x, y):
+        return 400 + 78 * x, 270 - 66 * y
+    for y in range(4):
+        s.text(to(0, y)[0] - 12, to(0, y)[1] + 5, num(y), '#666', at='end', size=14)
+        s.line(*to(0, y), *to(3.35, y), PALE, 1)
+    s.line(*to(0, 0), *to(0, 3.4), GREY, 1.5)
+    s.line(*to(0, 0), *to(3.4, 0), GREY, 1.5)
+    for y in (.5, 2):
+        s.line(*to(0, y), *to(3.35, y), ORANGE, 1.6)
+    s.poly([to(n + a / 3, n + b) for n in range(3) for a, b in ((0, 0), (1, 1), (2, 0))] + [to(3, 3)], stroke=BLUE, width=3.5, closed=False)
+    s.arrow(*to(3, 3), *to(3.12, 3.36), BLUE, 3)
+    for x, y in ((1 / 6, .5), (.5, .5), (5 / 6, .5), (4 / 3, 2), (2, 2), (8 / 3, 2)):
+        s.dot(*to(x, y), ORANGE, 6.5)
+    return s
+
+
+PICTURES = [slopes, band, table, cork, thrice]
 
 
 def draw(lang, t, num):

@@ -1,11 +1,11 @@
 ---
 title: Phòng thí nghiệm trong căn lều
 form: 2
-quote: "Cái bàn có gập ghềnh đâu. Cái sàn gập ghềnh đấy chứ."
+quote: "Cái bàn có cập kênh đâu. Tại cái sàn đấy chứ."
 by: "Alice, đang chui dưới gầm bàn"
 ---
 
-Hôm cuối của kỳ nghỉ, phải quét lều. Bác Imsoll bắt đầu từ cửa, vì xưa nay bác làm xong việc này mới sang việc khác, nên đến trưa mới sạch được một mét. Những thứ vướng chổi được dồn hết lên bàn bếp: một cây thước, một sợi dây chun, và một chiếc hộp của cửa hàng bán dây. Cửa hàng đã chịu thua, gửi đến bốn sợi dây cho chọn, "dành cho khách không biết mình muốn gì". Bạn cứ thử thoải mái. Chỉ xin đừng động đến cái nồi súp. Hôm nay đến lượt bác Imsoll.
+Hôm cuối của kỳ nghỉ, phải quét lều. Bác Imsoll bắt đầu từ cửa, vì xưa nay bác làm xong việc này mới sang việc khác, nên đến trưa mới sạch được một mét. Những thứ vướng chổi được dồn hết lên bàn bếp: một cây thước, một sợi dây chun, và một chiếc hộp của cửa hàng bán dây. Cửa hàng đã chịu thua, gửi đến bốn sợi dây cho chọn, "dành cho khách không biết mình muốn gì". Bạn cứ thử thoải mái. Chỉ xin đừng động đến cái nồi súp. Hôm nay đến lượt bác Imsoll rửa nồi.
 
 ## Phòng thí nghiệm
 
@@ -28,7 +28,7 @@ Bạn chọn dây trước. Sau đó Oliver mới đi tìm hai người làm h�
 Trên giấy thì đây là trò chơi cho hai người. Một người chọn con dốc và sợi dây. Người kia tìm hai chỗ gần nhau hơn độ dài sợi dây mà độ cao chênh nhau từ 10 mét trở lên. Tìm được thì sợi dây ấy bị loại, và thử tiếp sợi ngắn hơn.
 :::
 
-Đây là những gì Oliver tìm ra. Mỗi số cho biết độ cao của hai người có thể chênh nhau bao nhiêu mét, dù họ đứng cách nhau chưa đến một sợi dây. Dây nào dùng được thì in đậm.
+Đây là những gì Oliver tìm ra. Mỗi số cho biết hai người mà Oliver chọn đứng cao thấp chênh nhau bao nhiêu mét, dù họ cách nhau chưa đến một sợi dây. Với đường lên lều và bờ dốc thì không có cặp nào tệ hơn. Với bức tường và ngọn đồi thì không có cặp nào là tệ nhất: Oliver thấy đủ thì dừng, chứ muốn chênh 1000 mét cũng tìm được. Dây nào dùng được thì in đậm.
 
 | Con dốc | 100 m | 30 m | 10 m | 1 m |
 |---|---:|---:|---:|---:|
@@ -37,9 +37,9 @@ Trên giấy thì đây là trò chơi cho hai người. Một người chọn c
 | Bức tường, $100/x$ | 100 | 100 | 100 | 100 |
 | Ngọn đồi, $10x^2$ | 20 | 20 | 20 | 20 |
 
-Phần đông đoán sai bờ dốc, vì ngay chỗ bắt đầu bờ đã dựng đứng. Nhưng dựng đứng thế không được lâu, và sợi dây 10 mét là đủ. (Độ cao chênh nhau *chưa đến* 10,0, vì hai người đứng cách nhau chưa đến 10 mét.) Trên bức tường, Oliver chọn hai chỗ $\frac1n$ và $\frac1{n+1}$. Với dây 100 mét cậu cần $n=3$, với dây 1 mét cần $n=32$, và lần nào cũng chênh 100 mét. Trên ngọn đồi, cậu chọn $n$ và $n+\frac1n$, lần nào cũng được hơn 20 mét một chút. Với sợi dây 1 mét, cậu phải đi ra tận kilômét 1001, nơi ngọn đồi cao 10 020 kilômét. Cậu đi thật. Dây ngắn hơn chỉ làm Oliver phải đi xa hơn, ngoài ra không được gì.
+Nhiều người tưởng bờ dốc là tệ nhất, vì ngay chỗ bắt đầu bờ đã dựng đứng. Nhưng dựng đứng thế không được lâu, và sợi dây 10 mét là đủ. (Độ cao chênh nhau *chưa đến* 10,0, vì hai người đứng cách nhau chưa đến 10 mét.) Trên bức tường, Oliver chọn hai chỗ $\frac1n$ và $\frac1{n+1}$. Với dây 100 mét cậu cần $n=3$, với dây 1 mét cần $n=32$, và lần nào cũng chênh 100 mét. Trên ngọn đồi, cậu chọn $n$ và $n+\frac1n$, lần nào cũng được hơn 20 mét một chút. Với sợi dây 1 mét, cậu phải đi ra tận kilômét 1001, nơi ngọn đồi cao 10 020 kilômét. Dây ngắn hơn thì cậu chỉ phải đi xa hơn thôi.
 
-Hai con dốc đầu có đủ hai đầu mút. Hai con dốc sau thì không. Đó là định lý Heine và Cantor, gói gọn trong một chiếc hộp.
+Hai con dốc đầu có đủ hai đầu mút, và với những con dốc như thế, định lý Heine và Cantor hứa rằng có dây dùng được. Về hai con dốc sau, định lý không nói gì, vì thiếu một đầu mút. Muốn biết thì phải đi tìm như Oliver. Một con dốc không có đầu mút thứ hai vẫn có thể có dây dùng được: xem câu đố 5.
 
 ### 2. Sợi dây chun bên cây thước
 
@@ -49,7 +49,7 @@ Bạn cần một sợi dây chun, một cái kéo, một cây bút và một c�
 
 Đó là vạch 16. Chưa cần nhìn bạn cũng biết chắc là phải có một chỗ như thế. Vạch 10 đã chạy sang trái, vạch 20 đã chạy sang phải. Sợi chun còn liền một mạch, nên từ chỗ này sang chỗ kia, quãng chạy không nhảy bậc. Giữa sang trái và sang phải có một chỗ đứng yên. Đó vẫn là mẹo của sợi dây phơi, chỉ khác là lần này hai đầu dây đi ra ngoài.
 
-Nếu sợi chun giãn đều thì còn tính được chỗ ấy ở đâu. Sợi chun trước dài 10 xentimét, giờ dài 15, vậy mỗi xentimét thành 1,5. Điểm cách vạch bên trái $x$ xentimét giờ nằm ở $-3+1{,}5x$, và số này bằng $x$ chỉ khi $x=6$. Hãy thử kéo kiểu khác, nhớ đoán trước:
+Nếu sợi chun giãn đều thì còn tính được chỗ ấy ở đâu. Sợi chun trước dài 10 xentimét, giờ dài 15, vậy mỗi xentimét thành 1,5. Ta đo mọi thứ từ số 10 của thước, chỗ ban đầu của vạch bên trái. Vạch bên trái giờ nằm ở $-3$. Vạch trước ở $x$ thì giờ nằm ở $-3+1{,}5x$, vẫn đo từ số 10, và số này bằng $x$ chỉ khi $x=6$. Đó là số 16 trên thước. Hãy thử kéo kiểu khác. Lấy tay che cột cuối và đoán trước đã:
 
 | Đầu trái kéo ra | Đầu phải kéo ra | Vạch đứng yên |
 |---:|---:|---:|
@@ -58,13 +58,13 @@ Nếu sợi chun giãn đều thì còn tính được chỗ ấy ở đâu. S�
 | 2 cm | 3 cm | 14 |
 | 1 cm | 4 cm | 12 |
 
-Vạch đứng yên chia sợi chun theo đúng tỉ số của hai quãng kéo. Với 1 và 4 thì vạch ấy cách đầu trái một phần năm sợi chun. Nếu sợi chun của bạn có chỗ dày chỗ mỏng thì các số trên không còn đúng. Nhưng chỗ đứng yên thì vẫn có, có khi nằm giữa hai vạch bút. Còn nếu sợi chun đứt thì mất luôn điều kiện "liền một mạch", và mất luôn sợi chun.
+Vạch đứng yên chia sợi chun theo đúng tỉ số của hai quãng kéo. Với 1 và 4 thì vạch ấy cách đầu trái một phần năm sợi chun. Nếu sợi chun của bạn có chỗ dày chỗ mỏng thì các số trên không còn đúng. Nhưng chỗ đứng yên thì vẫn có, có khi nằm giữa hai vạch bút. Chỉ khi sợi chun đứt thì không còn gì chắc chắn, vì lúc ấy chun không liền một mạch nữa.
 
-### 3. Cái bàn gập ghềnh
+### 3. Cái bàn cập kênh
 
-Bạn cần một cái bàn vuông có bốn chân dài bằng nhau và một cái sàn hơi lồi lõm. Bếp của căn lều có cả hai. Cái bàn gập ghềnh, và người ta thường gấp tờ khăn giấy nhét dưới một chân. Đừng lấy khăn giấy. Hãy xoay cái bàn thật chậm tại chỗ, nhiều nhất là một phần tư vòng, thỉnh thoảng ấn tay lên mặt bàn. Đến một góc nào đó, bàn đứng vững.
+Bạn cần một cái bàn vuông có bốn chân dài bằng nhau và một cái sàn lồi lõm nhè nhẹ, không có bậc. Bếp của căn lều có cả hai. Cái bàn cập kênh, và người ta thường gấp tờ khăn giấy nhét dưới một chân. Đừng lấy khăn giấy. Hãy xoay cái bàn thật chậm tại chỗ, nhiều nhất là một phần tư vòng, thỉnh thoảng ấn tay lên mặt bàn. Đến một góc nào đó, bàn đứng vững.
 
-Vì sao phải có góc ấy? Gọi bốn chân, theo thứ tự đi vòng, là A, B, C, D, vậy A đối diện với C. Cộng độ cao của mặt sàn dưới A và dưới C, rồi trừ đi độ cao dưới B và dưới D. Gọi kết quả là $w$. Nếu $w=0$ thì điểm chính giữa hai chỗ đặt chân A và C cao đúng bằng điểm chính giữa hai chỗ đặt chân B và D. Vậy hai đường chéo cắt nhau, cùng nằm trong một mặt phẳng, và cả bốn chân đều đứng được. Nếu $w$ khác 0 thì ba chân đứng, chân thứ tư lơ lửng, và thế là gập ghềnh.
+Vì sao phải có góc ấy? Gọi bốn chân, theo thứ tự đi vòng, là A, B, C, D, vậy A đối diện với C. Cộng độ cao của mặt sàn dưới A và dưới C, rồi trừ đi độ cao dưới B và dưới D. Gọi kết quả là $w$. Nếu $w=0$ thì hai tổng bằng nhau, và một nửa của chúng cũng bằng nhau. Một nửa tổng của A và C là độ cao của điểm chính giữa hai chỗ đặt chân A và C, với B và D cũng vậy. Vậy hai điểm chính giữa cao bằng nhau. Nhìn từ trên xuống, chúng lại cùng nằm ở tâm bàn. Thế thì chúng là một điểm. Hai đường thẳng cắt nhau cùng nằm trong một mặt phẳng: bốn chỗ đặt chân cùng nằm trong một mặt phẳng, và cả bốn chân đều đứng được. Nếu $w$ khác 0 thì ba chân đứng, chân thứ tư lơ lửng, và thế là cập kênh.
 
 Giờ xoay bàn 90 độ. Khi đó A đứng vào chỗ cũ của B, B vào chỗ của C, cứ thế đi vòng: A và C chiếm chỗ của B và D. Phần trước được cộng thì nay bị trừ. Vậy $w$ đã đổi dấu, và nếu sàn không có bậc thì giữa đường có lúc $w$ bằng 0.
 
@@ -76,19 +76,19 @@ Giờ xoay bàn 90 độ. Khi đó A đứng vào chỗ cũ của B, B vào ch�
 | 60° | 4 mm | 3 mm | 1 mm |
 | 90° | 5 mm | 2 mm | 3 mm |
 
-![Hình 2. Bên trái: bốn chân bàn nhìn từ trên xuống. Hình vuông màu cam là cái bàn khi đang xoay. Bên phải: số $w$ trong bếp của căn lều. Ở khoảng 55 độ, số này bằng 0.](figs/03-vi.svg)
+![Hình 2. Bên trái: bốn chân bàn nhìn từ trên xuống. Hình vuông màu cam là cái bàn khi đã xoay 30 độ. Bên phải: số $w$ trong bếp của căn lều. Ở khoảng 55 độ, số này bằng 0.](figs/03-vi.svg)
 
-Trong lý lẽ này có một chỗ ăn gian nho nhỏ. Bàn đã nghiêng thì chân bàn không còn đứng đúng trên đường tròn ta vẽ. Với mặt sàn chỉ lồi lõm nhẹ thì chẳng ai nhận ra, nhưng một chứng minh thật sự phải lo cả chuyện đó. Năm 2005, bốn nhà toán học đã làm việc này trong bài báo "Mathematical table turning revisited". Và trước khi đặt nồi súp lên bàn, xin nhìn lại cho kỹ. Cái bàn đứng vững. Chưa ai hứa là mặt bàn nằm ngang.
+Trong lý lẽ này có một chỗ ăn gian nho nhỏ. Bàn đã nghiêng thì chân bàn không còn đứng đúng trên đường tròn ta vẽ. Sàn lồi lõm nhẹ thì chẳng ai nhận ra, nhưng một chứng minh thật sự phải lo cả chuyện đó. Năm 2005, bốn nhà toán học đã làm việc này trong bài báo "Mathematical table turning revisited". Và trước khi đặt nồi súp lên bàn, xin nhìn lại cho kỹ. Cái bàn không cập kênh nữa, nhưng mặt bàn có thể vẫn nghiêng.
 
 ## Câu đố
 
 Mấy câu đầu dễ. Đến câu cuối thì nên kéo ghế lại, sau khi đã xoay bàn.
 
-1. Alice nghĩ ra một số nguyên từ 1 đến 1000. Oliver được hỏi những câu như "Có lớn hơn 500 không?" Bao nhiêu câu thì chắc chắn đủ? Và phải chia đôi con đường 3200 mét bao nhiêu lần thì khúc còn lại không dài quá một xentimét?
+1. Alice nghĩ ra một số nguyên từ 1 đến 1000. Oliver được hỏi những câu như "Có lớn hơn 500 không?" Bao nhiêu câu thì chắc chắn đủ? Và phải chia đôi con đường 3200 mét bao nhiêu lần thì đoạn còn lại không dài quá một xentimét?
 2. Chứng tỏ rằng $x^4=x+1$ có nghiệm giữa 1 và 2, rồi tìm nghiệm ấy, sai không quá một phần tư. Giữa hai số nguyên liên tiếp nào thì $2x^3-7x+30$ có nghiệm?
 3. Hàm số nào dưới đây có giá trị lớn nhất, hàm số nào có giá trị nhỏ nhất? (a) $1-|x|$ từ $-2$ đến 1, có cả hai đầu mút. (b) $\frac1x$ từ 1 trở đi, không có điểm cuối. (c) $x$ trừ phần nguyên của nó, từ 0 đến 2, nên 1,7 cho ta 0,7. Nếu thiếu một giá trị, hãy nói xem định lý cần thêm điều gì.
 4. Từ mười giờ đến mười hai giờ, một cabin cáp treo chạy lên chạy xuống dọc sườn núi, tùy ý, không nhảy bậc. Cabin có ít nhất một lần ở ga dưới cùng và ít nhất một lần ở ga trên cùng. Trong hai giờ đó, một con dê cũng đi lại tùy ý trên sườn núi, ngay dưới dây cáp. Chứng tỏ rằng có lúc cabin ở ngay trên đầu con dê.
-5. Với $\dfrac{x}{1+x}$, xét mọi $x$ từ 0 trở đi, một sợi dây có đủ không? Với $\dfrac1{x^2}$ từ 0 đến 1, không kể số 0, một sợi dây có đủ không?
+5. Với $\dfrac{x}{1+x}$, xét mọi $x$ từ 0 trở đi, một sợi dây có đủ không? Với $\dfrac1{x^2}$, xét $x$ từ 0 đến 1, không kể 0, một sợi dây có đủ không?
 6. Hàm ngược của $f(x)=\dfrac{x}{1+x}$ với $x\ge0$ là gì? Một người đọc được giá trị 0,9 và muốn biết chỗ. Người khác đọc được 0,99. Hai chỗ cách nhau bao xa? Từ đó nói được gì về một sợi dây chung cho hàm ngược?
 7. Một con đường kéo dài mãi về cả hai phía và không nhảy bậc. Đường có thể đi qua mỗi độ cao đúng hai lần không? Còn đúng ba lần?
 
@@ -101,7 +101,9 @@ Mấy câu đầu dễ. Đến câu cuối thì nên kéo ghế lại, sau khi �
 4. Lấy vị trí của cabin trừ vị trí của con dê, đo dọc theo sườn núi. Lúc cabin ở ga dưới cùng, hiệu này không lớn hơn $0$. Lúc cabin ở ga trên cùng, hiệu này không nhỏ hơn $0$. Hiệu không nhảy bậc, nên giữa hai lúc ấy có lúc bằng $0$.
 5. Với hàm số đầu thì đủ. Hiệu của hai giá trị là $\dfrac{x-y}{(1+x)(1+y)}$, độ lớn không quá $|x-y|$. Vậy với sai số $\varepsilon$ thì dây $\varepsilon$ dùng được, dù không có đầu mút thứ hai. Với hàm số sau thì không. Tại $\frac1n$ và $\frac1{n+1}$, độ cao là $n^2$ và $(n+1)^2$. Chúng chênh nhau $2n+1$, trong khi hai chỗ sát lại gần nhau.
 6. Từ $v=\frac{x}{1+x}$ suy ra $x=\frac{v}{1-v}$, với $v$ từ $0$ đến $1$, không kể $1$. Hai chỗ là $9$ và $99$, vậy cách nhau $90$, dù hai giá trị chỉ chênh nhau $0{,}09$. Giữa $0{,}99$ và $0{,}999$ còn tệ hơn. Không sợi dây nào dùng được cho hàm ngược, dù hàm số ban đầu có một sợi.
-7. Hai lần thì không. Giả sử độ cao $v$ chỉ gặp tại $a$ và $b$, ngoài ra không ở đâu nữa. Giữa hai chỗ ấy, con đường nằm hẳn trên $v$ hoặc hẳn dưới $v$. Xét trường hợp nằm trên, và gọi $M$ là độ cao lớn nhất giữa $a$ và $b$, đạt được tại $c$. Mỗi độ cao thấp hơn $M$ một chút đều gặp trên đường từ $a$ đến $c$, rồi gặp lại trên đường từ $c$ đến $b$. Nhưng $M$ cũng phải gặp lần thứ hai, tại một chỗ $d$. Nếu $d$ nằm giữa $a$ và $b$ thì những độ cao ngay dưới $M$ gặp thêm lần nữa ở cạnh $d$. Nếu $d$ nằm ngoài thì chúng gặp thêm lần nữa trên đường từ $d$ đến chỗ gần hơn trong hai chỗ $a$, $b$. Thế là ba lần. Còn đúng ba lần thì được: lên 1, xuống 1, lên 1, rồi lại như vậy, kéo dài mãi về cả hai phía, chặng sau bắt đầu ở nơi chặng trước kết thúc.
+7. Hai lần thì không. Giả sử mỗi độ cao đều gặp đúng hai lần, và độ cao $v$ gặp tại $a$ và $b$. Giữa $a$ và $b$ con đường không có chỗ nào cao đúng $v$, nên nằm hẳn trên $v$ hoặc hẳn dưới $v$. Xét trường hợp nằm trên. (Trường hợp kia thì lật ngược hình lại.) Gọi $M$ là độ cao lớn nhất giữa $a$ và $b$, đạt được tại $c$. Trước $c$, đường lên từ $v$ đến $M$, sau $c$ đường xuống từ $M$ về $v$. Vậy mỗi độ cao giữa $v$ và $M$ đã gặp hai lần rồi. Nhưng $M$ cũng phải gặp lần thứ hai, tại một chỗ $d$. Nếu $d$ nằm ngoài, chẳng hạn bên phải $b$, thì từ $b$ đến $d$ đường phải lên từ $v$ đến $M$ thêm một lần. Thế là mỗi độ cao giữa $v$ và $M$ gặp lần thứ ba. Nếu $d$ nằm giữa $a$ và $b$ thì giữa $c$ và $d$ đường phải đi xuống rồi lại đi lên, nên những độ cao ngay dưới $M$ gặp bốn lần. Cả hai trường hợp đều trái với "đúng hai lần". Còn đúng ba lần thì được: lên 1, xuống 1, lên 1. Lúc này ta cao hơn lúc đầu 1. Từ đó lại làm như vậy, mãi mãi. Về phía bên trái thì làm y như thế theo chiều ngược lại.
+
+![Hình 3. Câu đố 7. Bên trái: nếu gặp lại $M$ tại $d$ thì một độ cao thấp hơn $M$ một chút gặp ba lần. Bên phải: một con đường gặp mỗi độ cao đúng ba lần. Hai đường mảnh là độ cao 0,5 và độ cao 2.](figs/05-vi.svg)
 :::
 
 ## Sổ tay của cả chương
@@ -119,17 +121,17 @@ Mấy câu đầu dễ. Đến câu cuối thì nên kéo ghế lại, sau khi �
 **Quét lều**
 
 | Chia đôi mãi cũng đến nơi,
-| Dựng lều cho đúng với lời biển đồng.
-| Thứ Hai gặp Thứ Ba xong,
-| Hai cái trán đụng, sưng chung một giờ.
+| Một nghìn mét đúng như lời biển ghi.
+| Người lên, kẻ xuống, cùng đi,
+| Hai vầng trán đụng, sưng vì gặp nhau.
 |
-| Đỉnh thì hai, chỉ một cờ,
-| Cắt cờ làm nửa, còn chờ dây sang.
-| Dây đầu ngắn quá, thành hàng
-| Biển dày như giậu, dê ngang khó lòng.
+| Đỉnh hai, cờ một, tính sao?
+| Cắt cờ làm nửa, cắm vào cả đôi.
+| Thử dây, thử mãi rồi thôi,
+| Một dây đủ cả, khỏi ngồi đắn đo.
 |
-| Súp mang xuống núi lòng vòng,
-| Nghìn thì đúng cả, người không thấy người.
+| Súp bưng một chiếc nồi to,
+| Nghìn thì ba chỗ, phải dò từng nơi.
 | Bàn xoay đã vững đây rồi,
 | Chỉ mong bát súp đừng trôi xuống sàn.
 :::
@@ -147,8 +149,8 @@ Alice bắt đầu từ những gì đo được. Trong một giây tiếp theo,
 | Quãng trôi | 2,1 m | 0,201 m | 0,02001 m | 0 m |
 | Quãng trôi chia cho thời gian (m/s) | 2,1 | 2,01 | 2,001 | ? |
 
-Cột cuối cùng mới là điều Oliver hỏi. Trong khoảng thời gian bằng không, nút bần không trôi được chút nào, mà 0 thì không ai chia cho 0 được. Lại đúng như sống núi thứ nhất: đường dẫn đến tận mép đá, còn hòn đá cuối cùng thì thiếu.
+Cột cuối cùng mới là điều Oliver hỏi. Trong khoảng thời gian bằng không, nút bần không trôi được chút nào, mà 0 chia cho 0 thì ai cũng chịu. Lại đúng như sống núi thứ nhất: đường dẫn đến tận mép đá, còn hòn đá cuối cùng thì thiếu.
 
-![Hình 3. Tốc độ trung bình của nút bần khi thời gian ngắn dần. Bên trái số 0 là khoảng thời gian ngay trước giây thứ 10, bên phải là ngay sau đó. Ở số 0 có một lỗ hổng.](figs/04-vi.svg)
+![Hình 4. Tốc độ trung bình của nút bần khi thời gian ngắn dần. Bên trái số 0 là khoảng thời gian ngay trước giây thứ 10, bên phải là ngay sau đó. Ở số 0 có một lỗ hổng.](figs/04-vi.svg)
 
 Nhưng lần này không ai cắm cờ. Alice nhìn cái lỗ hổng thật lâu, từ bên trái, rồi từ bên phải. Các điểm ở cạnh đều như biết chỗ ấy phải là số nào. Có được phép đặt hòn đá trở lại không? Và số ấy có phải là tốc độ tại một khoảnh khắc mà dòng sông chẳng đi được chút nào?
