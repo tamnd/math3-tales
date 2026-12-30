@@ -41,7 +41,7 @@ The dance is the same in each tale. A dancer has one number on the back. The dan
 | 2.7 | The period of 1/n is the order of 10 modulo n, if n has no factor 2 or 5 | A large denominator has a long period | 1/7, 1/13, 1/11, 1/37 and 1/101 |
 | 2.7 | A factor 2 or 5 gives a tail | Each fraction starts its ring at once | 1/12 and the road with a tail |
 | 2.7 | The numbers 99...9 show which denominators have a given period | One must divide to know it | Which prime has the period 5? |
-| 2.7 | It is not known if 10 visits everybody on endlessly many prime dials | A long table is an answer | The list of the good dials, and the share of about 37 of 100 |
+| 2.7 | Artin believed that 10 visits everybody on endlessly many prime dials. A proof was announced in 2026 | A long table is an answer | The list of the good dials, and the share of about 37 of 100 |
 | 2.8 | A group, and a cyclic group with a generator | The two plates are two subjects | The round dance and the wall clock |
 | 2.8 | The index is a map that turns times into plus, both ways. 1 goes to 0 | Equal numbers belong together | Oliver puts 1 beside 1 |
 | 2.8 | All cyclic groups of the same size are the same clock | One must learn each dial anew | The dials of 5 and of 10 on one clock with four hours |

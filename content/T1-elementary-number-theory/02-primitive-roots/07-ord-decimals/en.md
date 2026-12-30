@@ -13,19 +13,19 @@ One divides 1 by 7 in small steps. What is left gets a zero at its end, then one
 
 $$1:7=0.142857\,142857\,142857\ldots$$
 
-Oliver did not notice this, because he was concentrating. He wrote for the sake of justice. The strip went through the kitchen door, over the yard and around the pear tree, and the musicians followed it with their instruments, reading.
+Oliver did not notice this, because he was concentrating. The strip went through the kitchen door, over the yard and around the pear tree, and the musicians followed it with their instruments, reading.
 
 ::: {.verse}
 **The Price of Music**
 
 | One coin for seven! Who can share?
-| He wrote the digits, wrote them small,
-| He crossed the yard, he climbed the stair,
-| He wrote them down along the wall.
+| He wrote the digits, row on row,
+| Across the yard and round the pear,
+| And still he had some way to go.
 |
 | The flute, the drum, the violin
 | Came after him with patient feet,
-| And always, when they'd settled in,
+| And every time they settled in
 | The same six digits would repeat.
 :::
 
@@ -47,7 +47,7 @@ The other shares are on the same ring. For three coins one starts at the remaind
 
 ## A large number and a short ring
 
-Oliver now expected that large denominators have long periods. For 7 he had needed six digits, and for 101 he had already laid out a second strip.
+Oliver now expected that large denominators have long periods. For 101 he had already laid out a second strip.
 
 | Denominator | Fraction | Period | Largest possible |
 |---:|---|---:|---:|
@@ -58,7 +58,7 @@ Oliver now expected that large denominators have long periods. For 7 he had need
 | 37 | $0.027\,027\ldots$ | 3 | 36 |
 | 101 | $0.0099\,0099\ldots$ | 4 | 100 |
 
-The second strip was not needed. There are only $n-1$ remainders that are not 0, so a ring cannot be longer than that. But it can be much shorter. On a prime dial with $p$ stones the order of dancer 10 divides $p-1$, and that is all one can say about it from the size. For 101 it could have been 1, 2, 4, 5, 10, 20, 25, 50 or 100, and it is 4.
+The second strip was not needed. There are only $n-1$ remainders that are not 0, so a ring cannot be longer than that. But it can be much shorter. On a prime dial with $p$ stones the order of dancer 10 divides $p-1$. For 101 this leaves 1, 2, 4, 5, 10, 20, 25, 50 and 100. After one step he is on stone 10, and after two steps on stone 100, so 1 and 2 are out. The next number in the list is 4, and it is the right one.
 
 What decides, then? Let us ask the other way round: which primes have the period 2? After two steps dancer 10 has reached 100, and he is home if $100-1=99$ can be divided by $p$. For the period 6 it is $10^6-1=999999$. So one only has to take apart the numbers that are made of nines.
 
@@ -71,11 +71,17 @@ What decides, then? Let us ask the other way round: which primes have the period
 | 5 | $99999=9\cdot41\cdot271$ | 3, 41, 271 | 41, 271 |
 | 6 | $999999=27\cdot7\cdot11\cdot13\cdot37$ | 3, 7, 11, 13, 37 | 7, 13 |
 
-The last column says more than any strip could. Among all the primes, however far one goes, only 41 and 271 have a period of five digits, and only 7 and 13 have one of six. And the block itself can be read off: $999999:7=142857$. That is why $\tfrac17$ is the same as $\tfrac{142857}{999999}$.
+The last column says more than any strip could. Among all the primes, however far one goes, only 41 and 271 have a period of five digits, and only 7 and 13 have one of six.
+
+The nines also give the block itself, for $999999:7=142857$. A million is 999999 and 1 more, so a million sevenths are 142857 whole ones and one seventh more:
+
+$$1000000\cdot\tfrac17=142857+\tfrac17.$$
+
+To multiply by a million is to move the point by six places. Behind the point there is then $\tfrac17$ again, with the same digits as at the beginning. So the block must repeat.
 
 ## A road with a tail
 
-Next to the musicians stood the boy who turned the pages. If one counts him and the four who had carried the piano, there were twelve to pay. Oliver divided 1 by 12 and got
+Oliver now counted the helpers too, four men who had carried the piano and a boy who had turned the pages. That made twelve to pay. He divided 1 by 12 and got
 
 $$1:12=0.08333\ldots$$
 
@@ -83,9 +89,13 @@ Here the 0 and the 8 never come again. The remainders are 1, 10, 4, 4, 4 and so 
 
 ![Figure 3. On the left the remainders for 12: a tail of two steps and then a ring of one stone. On the right those for 7: one ring and no tail.](figs/03-en.svg)
 
-How long is the tail? $12=4\cdot3$. The factor 4 is used up after two steps, because 4 divides 100, and what then remains is the dance on the dial of three. In general one takes the factors 2 and 5 out of $n$. If the larger of their two exponents is $t$, then the tail has $t$ digits, and the ring belongs to what is left of $n$. If nothing is left, there is no ring, and the remainder becomes 0: $1:8=0.125$, and everybody can go home.
+How long is the tail? Let us begin with $1:6=0.1666\ldots$. Since $6=2\cdot3$, the dancer has one foot on the dial of 2 and the other on the dial of 3. After one step he is at 10. This is an even number, so the foot on the dial of 2 stands on stone 0, and from stone 0 no dancer gets away. From now on only the other foot dances, and it makes the ring. The tail has one digit.
 
-So each fraction ends in a ring or stops, because there are only finitely many remainders. This also says something about numbers that do neither. A number like $\pi$, whose digits never settle into a ring, is not a fraction of whole numbers.
+For 12 the feet are on the dials of 4 and 3. The first foot goes from 1 to 10, which is stone 2, and then to 100, which is stone 0. So it needs two steps, and the tail has two digits. For $40=8\cdot5$ one looks at 10, 100 and 1000. All of them can be divided by 5, but only 1000 can be divided by 8. The tail has three digits, and then both feet stand on 0. There is no ring, the division stops: $1:40=0.025$.
+
+So one takes the factors 2 and 5 out of $n$. Each step brings $10=2\cdot5$, one factor of each kind. Therefore the tail is as long as the larger of the two exponents: $40=2^3\cdot5^1$ needs 3 steps. The ring belongs to what is left of $n$.
+
+So each fraction ends in a ring or stops, because there are only finitely many remainders. A number like $\pi$ is not a fraction of whole numbers, as one can prove in another way. And a ring always comes from a fraction, as one sees with the nines: the ring of 142857 is $\tfrac{142857}{999999}$. So the digits of $\pi$ never settle into a ring.
 
 ## How many good dials are there?
 
@@ -93,13 +103,15 @@ For 7 and 17 the period is as long as it can be. There dancer 10 visits all the 
 
 ![Figure 4. The primes from 3 to 97 without 5. The white column is $p-1$, the coloured part is the period. The nine orange columns are full.](figs/04-en.svg)
 
-Does the list go on without end? The computer finds more and more. Of the 9592 primes below 100000, dancer 10 visits all the stones on 37.7 of 100, and dancer 2 on 37.6 of 100. The share hardly moves any more, as if it knew where it wanted to stay.
+Does the list go on without end? The computer finds more and more. Of the 9592 primes below 100000, dancer 10 visits all the stones on 37.7 percent, and dancer 2 on 37.6 percent. The share hardly moves any more.
 
-![Figure 5. The share of the primes on whose dial dancer 10 visits everything, counted up to each place. The dashed line is Artin's guess.](figs/05-en.svg)
+![Figure 5. The share of the primes on whose dial dancer 10 visits everything, counted up to each place. The scale begins at 30 percent. The dashed line is Artin's guess.](figs/05-en.svg)
 
-This is a pattern and not a reason. Emil Artin said in 1927 what he believed: each whole number $a$ is a primitive root for infinitely many primes, if $a$ is not $-1$ and not a square. He could even say how large the share should be, for 10 and for 2 about 37.4 of 100. One sees why the two exceptions are needed. Dancer $-1$ is home after two steps. And dancer 4 is dancer 2 in jumps of two, so on each odd prime dial he is home at half-time at the latest.
+The computer shows a pattern, but it gives no reason. In 1927 Emil Artin said what he believed: each whole number $a$ is a primitive root for infinitely many primes, if $a$ is not $-1$ and not a square. He could even say how large the share should be, for 10 and for 2 about 37.4 percent. One sees why the exceptions are needed. On a dial with $p$ stones the number $-1$ is stone $p-1$, and this dancer is home after two steps, because $(-1)\cdot(-1)=1$. And dancer 4 is dancer 2 in jumps of two, so on each odd prime dial he is home at half-time at the latest.
 
-But a proof is another matter. In 1967 Christopher Hooley proved the conjecture from an assumption that is itself unproved, a relative of the Riemann hypothesis. In 1986 Roger Heath-Brown showed without any assumption that among the primes $a$ at most two can fail. So at least one of the dancers 2, 3 and 5 sweeps infinitely many prime dials. Which one, he could not say. In the autumn of 2026 two preprints appeared that claim more. A preprint is a text that no referee has checked yet. So at the end of 2026 there is no checked proof for any single dancer, not for 2 and not for 10. One can write strips of paper for a whole life, and it would remain a long table.
+A proof is much harder. In 1967 Christopher Hooley proved the conjecture, but he had to assume a second one that nobody has proved, the Riemann hypothesis in a wider form. In 1986 Roger Heath-Brown needed no assumption. He showed that among the primes $a$ at most two can fail. So at least one of the dancers 2, 3 and 5 sweeps infinitely many prime dials, but he could not say which one.
+
+In October 2026 a preprint appeared that claims a proof for every $a$ that Artin allowed. How large the share is, it does not say. A preprint is a text that no journal has checked yet. Others have written this proof out for a computer program that checks each step, and they report that the program accepts it. We know of no journal that has printed it yet.
 
 ## The road so far
 
@@ -114,12 +126,12 @@ But a proof is another matter. In 1967 Christopher Hooley proved the conjecture 
 | Some rounds of stones are set aside.
 |
 | And if the One comes back, you know
-| That he is home, and you are through.
+| That he is home. Now look once more:
 | The digits, standing in a row,
-| Will go around again for you.
+| Begin again just as before.
 :::
 
-In the end each musician got 14 pennies, and the man with the triangle got the 2 that were left, because his part had been the most difficult one. When they had gone, it was quiet, and one could hear the clock on the wall. Its hand went around in twelve steps, always one hour further. Outside on the dial with the thirteen stones dancer 2 still went around, also in twelve steps, and always twice as far. One adds, the other multiplies. Alice looked from one to the other. Could it be that these are not two dances at all?
+In the end each musician got 14 pennies, and the man with the triangle got the 2 that were left, because his part had been the most difficult one. When they had gone, it was quiet, and one could hear the clock on the wall. Its hand went around in twelve steps, always one hour further. Outside on the dial with the thirteen stones dancer 2 still went around, also in twelve steps, and always twice as far. Alice looked from one to the other. Could it be that the two dances are the same?
 
 ## The mathematical secret
 
@@ -131,7 +143,7 @@ In the end each musician got 14 pennies, and the man with the triangle got the 2
 >
 > **The longest period.** For a prime $p\ne2,5$ the period divides $p-1$. It is equal to $p-1$ exactly when 10 is a primitive root modulo $p$.
 >
-> **Artin's conjecture (open).** Each integer $a$ that is not $-1$ and not a square is a primitive root modulo infinitely many primes.
+> **Artin's conjecture.** Each integer $a$ that is not $-1$ and not a square is a primitive root modulo infinitely many primes. A proof was announced in October 2026. We know of no journal that has printed it yet.
 
 The sign $n\mid m$ means that $n$ divides $m$. The block may begin with zeros: for $n=13$ one has $999999:13=76923$, and written with six digits this is 076923. In another number system with the base $b$ the period of $\tfrac1n$ is $\operatorname{ord}_n(b)$, if $n$ and $b$ have no common divisor.
 
@@ -157,9 +169,9 @@ The sign $n\mid m$ means that $n$ divides $m$. The block may begin with zeros: f
 
 ## History notes
 
-**The conjecture in a diary.** Emil Artin told his conjecture to the mathematician Helmut Hasse on 27 September 1927. We know the day because Hasse wrote it down in his diary. Artin would have been good company for the seven musicians, too: he played the flute, the harpsichord and the clavichord, and it is said that he loved music as much as mathematics. He also built his own telescope. His guess says not only that there are infinitely many good dials, but how large their share is, and it is still open.
+**The conjecture in a diary.** Emil Artin told his conjecture to the mathematician Helmut Hasse on 27 September 1927. We know the day because Hasse wrote it down in his diary. Artin would have been good company for the seven musicians, too: he played the flute, the harpsichord and the clavichord, and it is said that he loved music as much as mathematics.
 
-*Source: J. J. O'Connor and E. F. Robertson, "Emil Artin", MacTutor History of Mathematics Archive.*
+*Source: J. J. O'Connor and E. F. Robertson, "Emil Artin", MacTutor History of Mathematics Archive. For the results of 1967 and 1986: S. Li and C. Pomerance, "Primitive roots: a survey". For 2026: OpenAI, "Primitive roots for every admissible integer base", preprint of 4 October 2026, and "Artin's Second Conjecture", Wolfram MathWorld.*
 
 **The man who wrote even longer.** William Shanks lived at a private boarding school in the north of England and used his free hours for calculating digits. In the morning he calculated new ones, and in the afternoon he checked them. In 1873 he printed $\pi$ with 707 places. Much later it was found that he had left out two terms and that only the first 527 places were right. With $\pi$ no ring comes to help, so nobody can see from the digits before that something is wrong. Oliver on his strip would have noticed an error after six places, if he had looked up once.
 
