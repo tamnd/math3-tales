@@ -1,218 +1,168 @@
 ---
 title: Về lâu về dài
+form: 2
+quote: "Tôi được mời đến đúng một ngày trong 5039 ngày. Tôi đến, tôi uống trà, và chẳng ai để dành cho tôi một chiếc bánh."
+by: "Số 5039, trong sổ khách đến"
 ---
 
-::: sofar
-**Chuyện đã qua.** Quyển sổ bị mất phải được viết lại, đủ một trăm trang. Nó cần 482 dòng, và lọ mực duy nhất đủ cho 500 dòng. Oliver đã tìm ra điều đó trên sàn sảnh lớn, bằng những viên đường. Thứ họ còn thiếu là một ngày vắng khách, vì từ chín giờ trở đi quầy nào cũng có người đứng. Cô bé bưng trà bảo ngày mai sẽ có. Cô bé chỉ phải rửa hai cái chén. Vì sao cô bé biết thì cô bé không nói.
+Tối ngày 5038, phải có người quyết định xem sáng mai bày ra bao nhiêu chén trà. Việc này không dễ. Ở phòng hồ sơ ước số, ngày nào số 1 cũng đến uống trà. Số 2 cứ hai ngày đến một lần, số 3 cứ ba ngày một lần, và cứ thế mãi, mà chẳng số nào chịu báo trước. Khách của ngày $n$ chính là các ước của $n$.
+
+Từ hôm có hộp mực, Oliver đã có một quy tắc. Số khách trung bình tính đến ngày $x$ thì gần bằng $\log x$. Cậu còn cẩn thận cộng cả sổ khách: tính đến tối hôm ấy, trung bình mỗi ngày có 8,7 vị khách. Thế là cậu bày chín cái chén rồi đi ngủ, ra dáng nhà khoa học lắm.
+
+Ngày 5039 có hai vị khách, số 1 và số 5039. Hai vị ngồi trước bảy cái chén không và nói chuyện khe khẽ. Oliver rút kinh nghiệm ngay. Tối hôm ấy cậu bày hai cái chén. Ngày 5040 có sáu mươi vị khách. Các số từ 1 đến 10 đứng cả trên cầu thang, sau lưng họ là năm mươi vị nữa, cuối cùng là chính số 5040, vị này nói đây đều là bạn mình và chính mình đã rủ họ đến.
+
+![Hình 1. Số khách của tám ngày liền nhau. Đường kẻ ngang là trung bình của mọi ngày tính đến lúc ấy.](figs/01-vi.svg)
+
+"Số trung bình thì để làm gì," Oliver hỏi, mỗi tay một ấm trà, "nếu chẳng bao giờ đúng?"
+
+## Đường kẻ yên lặng và những ngày ồn ào
+
+Trong đám khách trên cầu thang có giáo sư Abel, người dạy đại số trong thành phố và hễ thấy ấm trà là ghé vào. Ông không phải là ước của 5040. Ông hỏi mượn sổ khách và đặt hai cột số cạnh nhau.
+
+| Ngày | Số khách | Trung bình của mọi ngày đến lúc ấy |
+|---:|---:|---:|
+| 5038 | 8 | 8,7 |
+| 5039 | 2 | 8,7 |
+| 5040 | 60 | 8,7 |
+| 5041 | 3 | 8,7 |
+
+Sáu mươi vị khách ập đến một lúc, mà số trung bình chẳng buồn nhúc nhích. Đem sáu mươi chia cho 5040 ngày, mỗi ngày chỉ được thêm chừng một phần trăm của một vị khách. Vì thế mà số trung bình điềm tĩnh như vậy, và cũng vì thế mà số ấy chẳng cho biết gì về ngày mai.
+
+Càng về sau, các ngày cũng không yên ắng hơn. Có vô số số nguyên tố, và ngày nào là số nguyên tố thì chỉ có hai vị khách, dù muộn đến đâu. Mặt khác, hãy xem ngày $1\cdot2\cdot3\cdot4\cdot5\cdot6\cdot7=5040$. Số này chia hết cho mọi số từ 1 đến 7. Nếu cứ nhân tiếp cho đến 100 thì ta được một ngày có ít nhất một trăm vị khách. Vậy mãi mãi vẫn có những ngày hai chén trà, và vẫn có những ngày đông bao nhiêu cũng được.
+
+Ngày trung bình cũng chẳng phải ngày hay gặp. Oliver đếm: trong 5040 ngày đầu, có 3518 ngày vắng khách hơn mức trung bình, tức là mười ngày thì có bảy. Vài ngày lớn kéo số trung bình lên, cũng như một người khổng lồ ngồi trong lớp thì gần như cả lớp đều "thấp hơn trung bình".
+
+![Hình 2. Bao nhiêu ngày có chừng ấy vị khách? Phần lớn các ngày nằm bên trái số trung bình.](figs/02-vi.svg)
+
+::: {.verse}
+**Bài ca pha trà**
+
+| Chín phần trà sẵn trên khay,
+|     Hai người đến uống rồi quay ra về.
+| Hôm sau hai chén đặt kề,
+|     Sáu mươi khách kéo tràn trề cầu thang.
+| Trung bình điềm đạm, khẽ khàng:
+|     "Uống trà tôi chẳng ghé ngang bao giờ.
+| Bao nhiêu ngày gộp một tờ,
+|     Là tôi, nào phải một giờ, một hôm."
 :::
 
-Cô bé nói đúng.
+Với một ngày thì số trung bình không dùng được. Nhưng với ông hàng trà, người giao hàng cho cả vạn ngày, thì số ấy vừa khéo. Câu hỏi của ông hàng mực chính là hỏi về số ấy. Nếu cứ thế không bao giờ dừng thì số trung bình sẽ ra sao?
 
-Sáng thứ Sáu, tấm bảng trong sảnh ghi *HÔM NAY LÀ NGÀY 5.039*, và trước các quầy không có một ai. Đến chín rưỡi thì có một ông cao lớn mặc áo khoác đi đường bước vào. Ông dừng ở bậu cửa và chùi chân rất lâu.
+## "Về lâu về dài" nghĩa là gì
 
-"Tôi chưa đến đây bao giờ," ông nói.
+Số trung bình tăng vượt mọi mức, vì $\log x$ cũng vậy. Tự số ấy chẳng dừng lại ở đâu cả. Nhưng ta có thể so với $\log x$, bằng cách lấy số này chia cho số kia.
 
-Thẻ của ông có bốn chữ số. *5.039.* Cô bé bưng trà đưa ông một chén và lấy cho mình một chén. Thế là hai.
+| Đến ngày $x$ | Trung bình | Trung bình $:\log x$ | Trung bình $-\log x$ |
+|---:|---:|---:|---:|
+| 10 | 2,70 | 1,173 | 0,3974 |
+| 100 | 4,82 | 1,047 | 0,2148 |
+| 1000 | 7,07 | 1,023 | 0,1612 |
+| 10 000 | 9,37 | 1,017 | 0,1565 |
+| 1 000 000 | 13,97 | 1,011 | 0,1545 |
+| 1 000 000 000 | 20,88 | 1,007 | 0,1544 |
 
-"Ông không phải là khách ạ?" Alice hỏi ông cụ mặc áo gi-lê. Ông đang ngồi trên ghế dài như mọi buổi sáng, và mang theo trà của mình trong một cái chai.
+Cột thứ ba tiến về 1. Có lúc nào đến nơi không? Người ta không hỏi như thế. Người ta chơi một trò chơi. Bạn nêu một mức chênh cho phép, nhỏ bao nhiêu tùy bạn, một phần trăm chẳng hạn. Tôi phải chỉ ra một ngày mà kể từ đó cột này chênh với 1 ít hơn mức ấy, không phải chỉ vài ngày mà là mọi ngày về sau. Nếu bạn nêu mức nào tôi cũng đáp được thì 1 gọi là **giới hạn** của cột ấy.
 
-"Hôm nay thì không," ông cụ nói. "Hôm nay không phải ngày của ông. Nói cho đúng thì thứ Hai cũng không phải." Ông nhìn mấy cái cúc. "Chẳng qua ở nhà không ai hỏi ông điều gì cả."
+Tôi đáp được. Ta đã biết số trung bình và $\log x$ chênh nhau nhiều nhất là 1. Chia cho $\log x$ thì chỗ chênh không quá $1/\log x$, mà $\log x$ tăng vượt mọi mức, nên chỗ chênh ấy rồi sẽ nhỏ hơn bất cứ mức nào bạn nêu. Viết bằng ký hiệu:
 
-Alice muốn nghĩ thêm về chuyện ấy. Nhưng bà trưởng phòng đã bắt đầu đẩy các bàn lại gần nhau.
+$$\lim_{x\to\infty}\frac{D(x)}{x\,\log x}=1$$
 
-## Một ngày vắng khách
+Ở đây $D(x)$ là số khách của mọi ngày cộng lại, tính đến ngày $x$. Người ta nói số ước có **cấp trung bình** là $\log n$. Câu ấy nói về nhiều ngày gộp lại, chứ không nói về riêng ngày nào.
 
-Đã nhiều năm văn phòng chưa có ngày nào dễ chịu như thế. Quầy thứ bảy vẫn đóng, sáu quầy kia không có khách, nên tất cả ngồi chung một cái bàn dài. Lọ mực đứng ở giữa. Ông thư ký thứ sáu nói *cộng*, *trừ* hoặc *không gì cả*, và không sai lần nào. Cô thư ký thứ ba tra số trong quyển màu đỏ. Cô thứ hai cộng, còn những người khác viết. Chỉ nghe tiếng ngòi bút, thỉnh thoảng có ai thổi cho trang giấy khô.
+Cột ấy đi khá thong thả. Với mức một phần trăm, lý lẽ của ta đòi $\log x>100$, và ngày ấy có 44 chữ số. Thật ra chỉ cần đợi đến khoảng ngày thứ năm triệu.
 
-![Hình 1. Ngày thứ Sáu yên tĩnh. Hai chén trà, một cái bàn dài, và ai cũng viết.](figs/1-quiet.svg)
+Giáo sư Abel có một cách viết ngắn cho những mức chặn như thế:
 
-Trang 60 là một trang vất vả, có tới mười hai dòng. Ông khách mặc áo khoác hỏi mình có giúp được gì không. Họ giao cho ông trang 97. Trang ấy có hai dòng. "Hợp với tôi đấy," ông nói.
+$$D(x)=x\log x+O(x)$$
 
-Oliver thì không được viết. Cậu đã làm một trang, và không ai đọc nổi. Thế là cậu lau chén. Có hai cái.
+Chữ O lớn là một hàng rào. Chữ ấy nói rằng có một số cố định $C$, ở đây là 1, và sai số luôn ở giữa $-Cx$ và $Cx$.
 
-"Từ trước đến giờ cậu đã rửa bao nhiêu cái rồi?" cậu hỏi.
+## Mẩu nhỏ còn lại
 
-"Ở văn phòng này à? Tính đến tối qua là 43.714." Cô bé bưng trà mở cái tủ phía trên chậu rửa. Mặt trong cánh tủ chi chít những vạch bút chì. "Tớ phải đếm, chứ không thì chán lắm. Sau mười ngày đầu là hai mươi bảy. Sau một trăm ngày là 482. Sau một nghìn ngày là 7.069."
+Alice nhìn cột cuối. Cột này không về 0. Cột này tiến mỗi lúc một gần 0,1544, và nhanh hơn nhiều so với cột thứ ba tiến về 1. Cái gì còn lại vậy?
 
-"482 à?" Alice nói từ phía bàn dài và nhấc bút lên. "Đúng bằng số dòng của bọn mình."
+Hôm trước ta đã so tổng $1+\frac12+\dots+\frac1x$ với diện tích dưới đường cong $1/t$. Các bậc thang nhô lên khỏi đường cong, và phần nhô lên là những mẩu nhỏ giống vây cá mập. Cộng tất cả lại thì được bao nhiêu? Hãy đẩy mọi mẩu sang trái, vào cùng một cột rộng 1. Mẩu thứ nhất nằm giữa hai độ cao 1 và $\frac12$, mẩu tiếp theo giữa $\frac12$ và $\frac13$, mẩu nữa giữa $\frac13$ và $\frac14$. Các mẩu nằm trên dưới nhau, không mẩu nào đè lên mẩu nào. Dù có bao nhiêu mẩu thì tất cả cũng nằm vừa trong một hình vuông cạnh 1.
 
-"Số thì cũng chỉ có chừng ấy số thôi," Oliver nói. Cậu đã mải tính rồi.
+![Hình 3. Bên trái là các mẩu giữa bậc thang và đường cong. Bên phải, các mẩu được đẩy vào một hình vuông, và không mẩu nào chạm vào chỗ của mẩu nào.](figs/03-vi.svg)
 
-## Oliver hứa hẹn
+Vì thế tổng các vây cá không thể lớn mãi. Tổng ấy tiến mỗi lúc một gần một con số gọi là **hằng số Euler**, viết bằng chữ gamma của Hy Lạp: $\gamma=0{,}5772\dots$. Con số này hơn nửa hình vuông một chút, vì đường cong võng xuống, nên mẩu nào cũng to hơn hình tam giác một chút. Các số dư mà ta bỏ quên khi chia lấy bớt đi một phần của $\gamma$, và còn lại 0,1544. Phần bớt ấy lớn bao nhiêu thì ở đây không chứng minh.
 
-"43.714 chén trong 5.038 ngày," cậu nói. "Tính cả hôm nay là 43.716 chén trong 5.039 ngày. Tức là... đợi tí... mỗi ngày 8,7 chén!" Cậu lấy bút chì vẽ lên mặt sau một tờ khai. Sau mười ngày là 2,7. Sau một trăm ngày là 4,8. Sau một nghìn ngày là 7,1. Và bây giờ là 8,7. "Nó đi lên, nhưng càng ngày càng chậm. Giờ thì gần như không nhúc nhích nữa. Xem đường này phẳng chưa kìa!"
+## Vườn cây
 
-Đường vẽ trông rất ổn. Chú thư ký thứ nhất đến xem, rồi đến cô thứ hai.
+Uống trà xong, cả ba ra vườn cây sau phòng hồ sơ. Cây trồng thành hàng thẳng, mỗi giao điểm của giấy kẻ ô một cây, và Alice đứng ở góc vườn. Cô bé thấy cây ở cột 3, hàng 2, nhưng không thấy cây ở cột 6, hàng 4. Cây ấy nằm trên cùng một đường ngắm, xa gấp đôi, và bị cây đầu che mất. Cũng như thế, cây ở cột $a$, hàng $b$ bị che nếu $a$ và $b$ cùng chia hết cho một số lớn hơn 1. Vậy những cây nhìn thấy được chính là các cặp số lạ nhau.
 
-"Vậy ngày mai có khoảng chín người đến," Oliver nói. "Có khi hơn một chút, vì hôm nay chỉ có hai. Phải bù lại cho đều chứ."
+![Hình 4. Vườn cây nhìn từ góc. Cây xanh thì nhìn thấy. Cây xám đứng sau một cây khác.](figs/04-vi.svg)
 
-"Ai bảo họ thế?" giáo sư hỏi từ sau tờ báo.
+Cô bé thấy được bao nhiêu cây? Quầy thứ ba biết. Ở cột $a$, tính đến hàng $a$, số cây nhìn thấy đúng bằng số các số lạ của $a$. Với các cột từ 1 đến 10, ta được $1+1+2+2+4+2+6+4+6+4=32$ cây. Nửa vườn bên kia là ảnh trong gương. Chỉ có cây ở cột 1, hàng 1 nằm trong cả hai nửa, nên cô bé thấy $2\cdot32-1=63$ cây trong một trăm cây. Đến 100 là 60,87 phần trăm, đến 1000 là 60,84, đến 10 000 là 60,79. Lần này chính con số ấy có giới hạn. Giới hạn nào, và vì sao?
 
-"Bảo ai ạ?"
+Một cây bị số 2 che nếu cả cột lẫn hàng đều là số chẵn. Một nửa số cột và một nửa số hàng là chẵn, nên một phần tư số cây bị che, còn lại $1-\frac14$. Số 3 che một phần ba của một phần ba, tức một phần chín, và $1-\frac19$ số cây qua được. Gộp cả hai thì sao? Hãy nhìn một khoảnh sáu cột sáu hàng. Trong 36 cây, số 2 che chín cây, số 3 che bốn cây, và có một cây, ở cột 6 hàng 6, nằm trong cả hai danh sách. Vậy còn lại $36-9-4+1=24$ cây. Đó đúng là $36\cdot\frac34\cdot\frac89$. Trong những cột mà số 2 cho qua, số 3 vẫn cứ ba cột lấy một, nên các phần được nhân với nhau.
 
-"Bảo khách. Rằng phải bù lại cho đều."
+![Hình 5. Một khoảnh sáu nhân sáu cây. Số 2 che chín cây, số 3 che bốn cây, còn cây ở góc bị cả hai số che.](figs/05-vi.svg)
 
-Oliver mở miệng rồi lại ngậm vào. Nhưng các thư ký đã nghe thấy chữ *chín*. Chín thì đâu có nhiều. Có chín khách thì vẫn viết xen vào được! Lúc ấy là ba giờ chiều, họ đã có 260 dòng, và ngón tay ai cũng đau. Cô thư ký thứ tư đặt bút xuống. Chú thứ nhất vươn vai. "Vậy nửa kia để mai làm nốt," chú vui vẻ nói, và có người đi lấy bánh quy.
+Cứ thêm một số nguyên tố là thêm một thừa số.
 
-Cô bé bưng trà nhìn các thư ký, rồi nhìn đĩa bánh. Sau đó cô bé đi ra cái tủ ngoài hành lang và bắt đầu khuân chén ra. Cô bé bưng ra một khay đầy. Rồi thêm một khay nữa.
+| Sau các số nguyên tố | Phần còn lại |
+|:---|---:|
+| 2 | 0,7500 |
+| 2, 3 | 0,6667 |
+| 2, 3, 5 | 0,6400 |
+| 2, 3, 5, 7 | 0,6269 |
+| 2, 3, 5, 7, 11, 13 | 0,6181 |
+| mọi số nguyên tố | 0,6079 |
 
-"Cậu làm gì thế?" Alice hỏi.
+Dòng cuối là $6/\pi^2$. Con số này đến từ một tổng mà Euler tìm ra, $1+\frac14+\frac19+\frac1{16}+\dots=\frac{\pi^2}6$, và thật bất ngờ, vì có ai vẽ hình tròn nào trong vườn đâu. Ở đây ta không chứng minh tổng ấy, cũng không chứng minh rằng được phép đi hết vô số số nguyên tố một lượt.
 
-"Mai tớ cần nhiều hơn," cô bé bưng trà nói. Và vì đang đếm nên cô bé hát khe khẽ.
+Vậy nếu bạn viết một phân số với tử và mẫu là hai số lớn chọn hú họa, thì có khoảng 61 phần trăm khả năng là phân số ấy không rút gọn được. Và trong một vòng $n$ ngọn đèn, trung bình có khoảng 61 phần trăm đèn sáng.
 
-::: verse
-| Một thì ngày nào cũng qua,
-| Hai thì cách bữa, còn Ba ba ngày.
-| Ghế không lạnh ngắt bấy nay,
-| bỗng đâu một sáng cả bầy tới nơi.
-:::
+## Con đường đã đi
 
-## Trang 100 có những ai
+![Hình 6. Từ chín chén trà đến vườn cây.](figs/06-vi.svg)
 
-Alice đứng giữa hành lang, không nhúc nhích.
-
-*Một thì ngày nào cũng qua.* Cô bé bưng trà là số 1, và ngày nào cũng có mặt. Còn số 2? Cô đã thấy cậu bé ấy hôm thứ Ba, rồi lại thấy hôm thứ Năm. Số 3 thì đến hôm thứ Tư.
-
-"Một trăm ngày!" cô nói với Oliver. "Trong một trăm ngày có 482 chén trà. Trong một trăm trang có 482 *dòng*. Không phải tình cờ đâu. Ngày 100 thì ai đến?"
-
-"Làm sao anh biết được?"
-
-"Chính là những ai đứng ở trang 100! Số 1, số 2, số 4, số 5... Anh tự tay làm bằng đường rồi còn gì. Số 2 cứ hai *cửa* gõ một cửa. Còn ở đây thì cứ hai *ngày* đến một ngày."
-
-"Như những quả chuông," Oliver nói.
-
-Đó là điều họ đã học ở ngọn đồi thứ nhất. Mỗi quả chuông có số ngày của riêng nó, và nó chẳng bận tâm những quả khác làm gì. Ở đây không ai sáng dậy mới quyết định là có đến hay không. Ai cũng đi theo vòng, người vòng nhỏ, người vòng lớn. Và mỗi ngày, tấm bảng trong sảnh cho biết ai vừa đi hết vòng của mình.
-
-"5.039 ngày," ông khách mặc áo khoác nói. "Đi cũng lâu đấy." Ông ngẫm nghĩ. "Lần sau thì bảng sẽ ghi 10.078."
-
-"Vậy số trung bình của anh chẳng nói gì về ngày mai cả," Alice nói. "Phải hỏi chính *ngày* ấy. Oliver, mai bảng ghi số mấy?"
-
-Mặt Oliver tái đi. "5.040," cậu nói.
-
-Trước khi đọc tiếp, bạn thử tự xem. Số 2 có đến không? Số 3? Số 4? Bạn đi được đến đâu?
-
-Số 2 chia hết, tất nhiên rồi. Số 3 cũng thế. Số 4 đến hôm thứ Ba, nên mai là tới lượt. Số 5 đến hôm thứ Hai. Năm ngày sau chính là ngày mai. Số 6, số 7, số 8. "Không thể nào *tất cả* đều..." Oliver nói. Số 9. Số 10. Số 11 thì không, nó vừa đến hôm qua. Nhưng số 12 thì có.
-
-![Hình 2. Vòng đi của các vị khách từ 1 đến 10. Ai cũng đi như mọi khi, và đến ngày 5.040 thì tất cả cùng đứng trước cửa.](figs/2-circles.svg)
-
-"Hỏi từng phần," Alice nói, và cây bút chì của cô đã chạy trên giấy. "5.040 là 2 nhân 2 nhân 2 nhân 2, nhân 3 nhân 3, nhân 5, nhân 7. Số 2 thì em có thể không lấy, hoặc lấy đến bốn lần. Thế là năm cách. Số 3 có ba cách. Số 5 hai cách, số 7 hai cách. Năm nhân ba nhân hai nhân hai."
-
-Hành lang im phăng phắc.
-
-"*Sáu mươi*," Oliver nói.
-
-"Đúng sáu mươi, không thiếu một ai," cô bé bưng trà nói. Cô bé đặt khay thứ ba xuống. "Chưa có ngày nào đông đến thế. Tớ mong mấy tuần nay rồi."
-
-"Sao cậu không *nói* gì cả?"
-
-"Tớ có nói mà," cô bé bưng trà nói. "Tớ nói hai chén. Còn thứ Bảy thì có ai hỏi đâu."
-
-Ông cụ mặc áo gi-lê đã đứng dậy. Ông cài cái cúc trên cùng. "Mai *mới* là ngày của ông," ông nói. "Lần thứ mười bốn."
-
-## Chén trà thứ sáu mươi
-
-Ngày mai sẽ chẳng ai viết được dòng nào. Đĩa bánh quy nằm nguyên tại chỗ.
-
-Còn 222 dòng nữa, mà đã bốn giờ. Ai cũng cầm lấy bút. Hóa ra ông khách mặc áo khoác viết chữ rất đẹp. Bà trưởng phòng đích thân ngồi vào bàn, lần đầu tiên sau mười một năm. Bà rút cả hai cây bút chì sau tai ra và cầm bút mực. Ông cụ giữ giấy thấm. Sáu giờ, chuông đồi thứ ba reo, nhưng sau những cánh cửa chớp thì không ai nghe thấy, và Alice cũng chẳng đứng lên để nghe. Bảy giờ, có người thắp đèn. Tám giờ, không ai khóa cửa.
-
-Oliver gọt bút, thấm mực, bưng bê, và cất đường vẽ của mình trong túi. Một lúc sau, cậu lại lấy nó ra.
-
-"Nhưng nó có *sai* đâu," cậu nói với giáo sư. "Cháu tính lại rồi. Mai có sáu mươi người đến. Gấp bảy lần ngày thường! Thế mà ông biết số trung bình làm gì không ạ? Nó từ 8,68 lên 8,69. Có thế thôi. Sau năm nghìn ngày thì sáu mươi người cũng chẳng đẩy nổi nó."
-
-"Phải," giáo sư nói. "Đường của cháu hiểu rất rõ chuyện lâu dài."
-
-"Nó chỉ không biết ngày mai thôi ạ."
-
-"Thế còn tấm bảng?"
-
-"Tấm bảng thì biết ngày mai," Oliver nói. "Nhưng nó không nói được mười năm nữa cần bao nhiêu cái chén." Cậu nhìn đường vẽ, rồi vẽ thêm bên cạnh một vạch rất cao, trên đầu ghi số 60.
-
-![Hình 3. Số khách trong ba mươi ngày gần nhất. Đường ngang là số trung bình, và nó không nhúc nhích. Cột nét đứt là ngày mai.](figs/3-line.svg)
-
-::: {.play #tomorrow-morning}
-![](figs/play-still.svg)
-
-**Mai cần mấy cái chén?** Bạn thấy những ngày gần đây và số trung bình. Hãy đoán xem mai sẽ có nhiều hơn hay ít hơn trung bình, rồi mở cửa. Sau đó thử lại lần nữa, nhưng nhìn số của ngày trước khi trả lời. Trên giấy, bạn lấy các ngày từ 31 đến 40 và viết dưới mỗi ngày những ai sẽ đến.
-:::
+Từ nay, tối nào Oliver cũng đếm các ước của ngày hôm sau, còn ông hàng trà thì được nhận lôgarit. Rửa xong sáu mươi cái chén, cậu nằm trên cỏ, thử đếm những cây bị che. Một phần tư bị số 2 che, một phần chín bị số 3 che. Cậu bớt cả hai, rồi ngồi bật dậy. Cây ở cột 6 hàng 6 đã bị bớt hai lần, y như chuỗi toàn hạt xanh. Thế còn cây bị ba số nguyên tố cùng che thì sao? Đúng lúc ấy, bà trưởng phòng bước qua cổng vườn, tay cầm một lá thư từ Thành phố Những Cây Cầu. Một thư ký ở đó đã lấy 372 tấm thẻ ra khỏi một ngăn kéo chỉ có 360 tấm, và xin được giúp. Ai đã bớt quá tay, và ai sẽ sửa lại?
 
 ## Bí mật toán học
 
-Đến vào ngày $n$ là những số $d$ chia hết $n$. Vậy có $\tau(n)$ khách, và đến hết ngày $x$ thì cô bé bưng trà đã rửa $D(x)=\sum_{n\le x}\tau(n)$ cái chén.
+> **Giới hạn của các trung bình** (giới hạn thứ hai không chứng minh ở đây). Khi $x\to\infty$,
+>
+> $$\frac{1}{x\log x}\sum_{n\le x}\tau(n)\to1,\qquad\frac1{x^2}\sum_{n\le x}\varphi(n)\to\frac3{\pi^2}.$$
+>
+> Tỉ lệ các cặp $(a,b)$ với $1\le a,b\le N$ và $\gcd(a,b)=1$ là $\frac{2\Phi(N)-1}{N^2}$ với $\Phi(N)=\sum_{n\le N}\varphi(n)$. Tỉ lệ ấy tiến đến $\frac6{\pi^2}=0{,}6079\dots$
+>
+> **Hằng số Euler.** $\gamma=\lim_{n\to\infty}\left(1+\frac12+\dots+\frac1n-\log n\right)=0{,}5772\dots$
+>
+> **Số hạng thứ hai** (ở đây không chứng minh). $\lim_{x\to\infty}\left(\frac1x\sum_{n\le x}\tau(n)-\log x\right)=2\gamma-1=0{,}1544\dots$
+>
+> **Hàng rào.** $f(x)=O(g(x))$ nghĩa là: có một số $C$ sao cho $|f(x)|\le C\,g(x)$ với mọi $x\ge1$.
 
-**Về lâu về dài.** Từ $x\ln x-x<D(x)\le x\ln x+x$, chia cho $x\ln x$, ta được
+Cách đọc: $\to$ đọc là "tiến đến", còn $x\to\infty$ đọc là "$x$ tiến ra vô cực", tức là $x$ tăng vượt mọi mức. Hàm $g$ là một **cấp trung bình** của $f$ nếu thương của tổng các giá trị $f$ và tổng các giá trị $g$ đến $x$ tiến đến 1. Vậy $\tau(n)$ có cấp trung bình $\log n$, còn $\varphi(n)$ có cấp trung bình $6n/\pi^2$. Số $C$ trong hàng rào không được thay đổi theo $x$. Tờ giấy gập đôi của câu chuyện trước cho kết quả chính xác hơn, $D(x)=x\log x+(2\gamma-1)x+O(\sqrt x)$. Ký hiệu $\gcd(a,b)$ là ước chung lớn nhất, nên $\gcd(a,b)=1$ nghĩa là $a$ và $b$ lạ nhau. Chữ $\Phi$ là chữ phi hoa của Hy Lạp. Tỉ lệ $\frac3{\pi^2}$ của $\varphi$ bằng một nửa của $\frac6{\pi^2}$, vì các ngọn đèn đến $N$ chỉ chiếm một nửa hình vuông.
 
-$$\lim_{x\to\infty}\frac{D(x)}{x\ln x}=1.$$
+## Sổ tay của Alice
 
-Người ta nói $\tau(n)$ có **cấp trung bình** là $\ln n$. Số trung bình không bao giờ đứng yên, nhưng nó đi lên chậm như lôgarit. Cái đứng yên là hiệu:
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Cấp trung bình | Chín cái chén, hai vị khách, sáu mươi vị khách | Nói về nhiều ngày, không nói về một ngày |
+| Giới hạn | Trò chơi với mức chênh cho phép | Nói cho chính xác "về lâu về dài" là gì |
+| Hằng số Euler $\gamma$ | Vây cá mập trong một hình vuông | Biết rõ tổng $1+\frac12+\dots+\frac1n$ |
+| $O(x)$ | Hàng rào hai bên | Nói xem được phép sai bao nhiêu |
+| $6/\pi^2$ | Những cái cây nhìn từ góc vườn | Khả năng hai số lạ nhau |
 
-$$\lim_{x\to\infty}\left(\frac{D(x)}{x}-\ln x\right)=2\gamma-1\approx0{,}1544.$$
+## Thử nghĩ xem
 
-Ở đây $\gamma\approx0{,}5772$ là hằng số Euler. Sau 10 ngày, hiệu là 0,397, sau 100 ngày là 0,215, và sau 1.000 ngày là 0,161.
+1. Ngày 5042 có bao nhiêu vị khách, và đó là những số nào? Những ngày nào thì số khách là số lẻ?
+2. Có đúng là $x=O(x^2)$ với $x\ge1$ không? Còn $x^2=O(x)$?
+3. Một vườn cây có 10 000 cột và 10 000 hàng. Đứng ở góc vườn thì nhìn thấy khoảng bao nhiêu cây?
 
-**Một ngày.** Số trung bình không nói gì về một $n$ cụ thể. Với mọi số nguyên tố thì $\tau(n)=2$, mà số nguyên tố thì có vô hạn. Với $n=5.040=2^4\cdot3^2\cdot5\cdot7$ thì được $5\cdot3\cdot2\cdot2=60$. Cả hai điều đều đúng mãi mãi, và số trung bình cứ thong thả đi ở giữa.
-
-## Thử tại nhà: tờ lịch trong bếp
-
-Bạn lấy tờ lịch của một tháng có 30 ngày. Số 1 gạch một vạch vào mỗi ngày, số 2 cứ hai ngày gạch một vạch, số 3 cứ ba ngày, và tiếp tục đến 30. Mỗi ngày có mấy vạch? Ngày 24 và ngày 30 đông nhất, có tám vạch. Ngày 29 chỉ có hai. Tất cả có 111 vạch, tức là mỗi ngày 3,7 vạch. Bây giờ bạn khoanh những ngày có ba hoặc bốn vạch. Đó là những ngày bình thường, và chỉ có mười hai ngày như thế.
-
-## Câu đố
-
-1. Thứ Hai tới, bảng sẽ ghi 5.041. Có bao nhiêu khách đến, và là những ai? Số 1 thì ngày nào cũng có tên. Còn những người kia, thứ Bảy họ có đến không?
-2. Vì có sáu mươi vị khách, số trung bình tăng thêm bao nhiêu? Nhiều hơn hay ít hơn một phần mười cái chén?
-3. Dành cho lúc yên tĩnh: ngày nào thì các vị khách từ 1 đến 10 lần đầu tiên cùng đến? Hôm ấy có tất cả bao nhiêu khách?
-
-::: answers
-**1.** Ba người. 5.041 là 71 nhân 71, nên có số 1, số 71 và số 5.041. Thứ Bảy thì cả số 71 lẫn số 5.041 đều không đến. **2.** Ít hơn nhiều. Từ 43.716 : 5.039 lên 43.776 : 5.040, nó tăng 0,01, tức là một phần trăm cái chén. **3.** Ngày 2.520. Đó là số nhỏ nhất chia hết cho mọi số từ 1 đến 10. Hôm ấy có 48 khách, vì 2.520 là 2 · 2 · 2 · 3 · 3 · 5 · 7, và 4 · 3 · 2 · 2 là 48.
+::: {.answers}
+**Lời giải.** 1. $5042=2\cdot2521$, và 2521 là số nguyên tố. Vậy 1, 2, 2521 và 5042 đến, tất cả là bốn vị khách. Số khách là số lẻ vào những ngày là số chính phương, chẳng hạn $5041=71^2$ có ba vị khách, cũng như trên nếp gập của tờ giấy. 2. Đúng, với $C=1$, vì $x\le x^2$ khi $x\ge1$. Còn điều sau thì không: từ $x^2\le C\,x$ suy ra $x\le C$, mà $x$ tăng vượt mọi số $C$. 3. Khoảng $0{,}6079\cdot100\,000\,000$, tức gần 61 triệu cây. Con số chính xác là 60 794 971.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Khách thật không phải là số và không đi theo vòng. Nếu người ta đến văn phòng một cách tình cờ thì số trung bình là thứ tốt nhất mình có, và không ai đọc được ngày mai trên một tấm bảng. Nhưng cả khi ấy Oliver vẫn sai. Sự tình cờ không nhớ hôm qua, và sau một ngày có hai khách thì khách không đến đông hơn mọi khi. Số trung bình yên ổn là nhờ có nhiều ngày, chứ không phải nhờ bù lại. Và ai chỉ chuẩn bị theo số trung bình thì sẽ thiếu chén đúng vào ngày cần nhất.
+**Con số mà chưa ai biết rõ.** Năm 1740, Euler mô tả hằng số $\gamma$ và cho rằng con số này "đáng được xem xét nghiêm túc". Muốn tính bao nhiêu chữ số cũng được. Nhưng $\gamma$ có phải là phân số của hai số nguyên hay không thì chưa ai biết, và đến năm 2026 vẫn vậy. Hilbert từng nhắc đến câu hỏi này như một bài toán mà các nhà toán học đành bó tay. Người ta đồn rằng nhà toán học Anh Hardy từng hứa nhường ghế giáo sư của mình ở Oxford cho ai chứng minh được đó không phải là phân số, nhưng chưa ai tìm thấy ông viết điều ấy ở đâu.
 
-## Trên bến tàu
+*Nguồn: MathWorld, E. W. Weisstein, "Euler-Mascheroni Constant".*
 
-Mười một giờ kém mười, ông thư ký thứ sáu nói "không gì cả" lần cuối cùng, và trang 100 đã đầy.
+**Trò may rủi.** Các con số đã cố định từ muôn đời, vậy có được phép nói đến may rủi không? Mark Kac cho là được. Cùng với Paul Erdős, ông đưa các phương pháp xác suất vào lý thuyết số, và về sau ông kể rằng đó là việc khiến ông vui nhất. "Nói cho có chất thơ," ông bảo, "thì các số nguyên tố chơi trò may rủi." Ta cũng đã chơi trò ấy trong vườn cây, khi để số 2 và số 3 che cây như thể hai số ấy chẳng biết gì về nhau.
 
-Bà thư ký của cái khung trống khâu các trang lại. Bà trưởng phòng đếm số dòng. 482. Rồi bà dốc ngược lọ mực, và chỉ một giọt rơi ra. Tất cả cùng mang quyển sổ vào chỗ để sổ, dù nó chẳng nặng gì. Chỗ hở trên giá rộng vừa khít.
-
-"*Giờ* thì dòng 7 đã có sổ," Alice nói. Bà trưởng phòng mở trang 12, đặt tờ khai bên cạnh và nhìn từ bên này sang bên kia. 4.020. Bà đánh một dấu móc nhỏ phía sau.
-
-"Thế là xong!" Oliver nói.
-
-"Chỉ còn con dấu nữa thôi," bà trưởng phòng thì thầm. "Nó treo bằng một sợi dây ở trong sảnh, sát trên trần. Sáu giờ thì nó hạ xuống, nếu sổ sách của ngày hôm ấy khớp."
-
-Mọi người cùng nhìn đồng hồ.
-
-"Hôm nay thì khớp," bà trưởng phòng thì thầm. "Có hai khách thì lúc nào cũng khớp." Rồi bà nghĩ đến ngày mai. Nhìn mặt bà là biết.
-
-![Hình 4. Mười một giờ kém mười. Quyển sổ lại đứng vào chỗ của nó, và sáu mươi cái chén đang chờ.](figs/4-gap.svg)
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Lời của chính họ · Đáng một con tem**
-
-Mark Kac muốn rời Ba Lan, và thấy ở London có một chỗ làm với lương 150 bảng một năm. Ông hỏi thầy mình là Hugo Steinhaus xem có nên nộp đơn không. "Nào, ta thử ước lượng cơ hội của anh," Steinhaus nói, nửa đùa. "Tôi cho là 1 trên 5000." Lấy số ấy nhân với lương một năm, rồi đem so với giá con tem. Kac viết thư, nhưng chỗ ấy đã có người. Về sau, ông cùng Paul Erdős đưa sự ngẫu nhiên vào lý thuyết số. "Nói cho thơ một chút," Kac bảo, "thì các số nguyên tố chơi một trò may rủi."
-
-*Nguồn: J. J. O'Connor và E. F. Robertson, "Mark Kac", MacTutor.*
-:::
-
-::: card
-**Chưa ai biết · 0,5772 và còn nữa**
-
-Hằng số Euler nằm trong số chén trà, trong số viên đường và ở nhiều chỗ khác. Muốn bao nhiêu chữ số của nó cũng tính được. Nhưng nó có phải là phân số hay không thì chưa ai biết. Người ta kể rằng G. H. Hardy hứa nhường ghế giáo sư ở Oxford cho ai chứng minh được là không phải. Chưa ai tìm ra ông viết điều đó ở đâu. David Hilbert thì cho rằng câu hỏi này không có lối nào đến gần. John Conway và Richard Guy sẵn sàng đánh cuộc rằng nó còn lạ hơn phân số nhiều, nhưng họ không trông đợi được thấy một chứng minh.
-
-*Nguồn: Eric W. Weisstein, "Euler-Mascheroni Constant", MathWorld.*
-:::
-
-::: links
-**Truyện sau:** 5.8, *Bớt quá tay thì trả lại*, nơi sáu mươi người muốn uống trà.
-
-**Quay lại:** 5.2, *Hỏi từng phần rồi nhân lại*, nơi người ta nhân các phần với nhau, và 1.4, *Hai mặt số nhỏ, một mặt số lớn*, nơi những quả chuông trên đồi gặp nhau.
-
-**Bưu thiếp từ ga T3** (Số học giải tích): *"Alice thân mến, chúng tôi biết về lâu về dài có bao nhiêu người đến, và đang cãi nhau về chữ số thứ ba sau dấu phẩy. Xin đừng bao giờ hỏi chúng tôi về ngày mai. Edmund & Sons, chi nhánh Lâu Dài."*
-
-**Trong Math3 Handbook:** T1, mục 5.7, `sec:arf-limits`, nơi các bất đẳng thức của mục 5.6 trở thành giới hạn.
-:::
+*Nguồn: MacTutor History of Mathematics, J. J. O'Connor và E. F. Robertson, "Mark Kac".*

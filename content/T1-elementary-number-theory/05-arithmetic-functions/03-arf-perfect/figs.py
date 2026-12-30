@@ -1,125 +1,171 @@
-"""The pictures of T1 5.3: the two windows with the frames, the perfect numbers as rectangles, the glasses of the odd numbers, and the door behind the empty frame."""
-from math import cos, radians, sin
+"""The eight pictures of T1 5.3: the clean window, three scales, the chain of 28, the bags of 120, six ones, the row of exponents, the full pan, the road."""
+import kit
+from sheet import BLUE, GREY, INK, ORANGE, PALE, Sheet, both
+from sums import EXTRA, ONES, divisors, prime, rest
 
-from kit import BLUE, GOLD, INK, PAPER, RED, SKIN, WOOD, cat, line, person, save, text
-
-HILL, HILL2, WALL, STONE = '#7f9a76', '#8fa888', '#efe6d2', '#d9d2c3'
-
-
-def folk(x, y, h, coat, hair, s=1.0, look=1, arm=-60, style='', legs='#3b3a36'):
-    """A person of the office from the side of the reader; style: bun, bald, cap, plait, short; bust cuts the legs off."""
-    a, sh = radians(arm), -h+36
-    ax, ay, hy = 7+40*cos(a), sh+8-40*sin(a), -h+17
-    g = f'<g transform="translate({x} {y}) scale({s*look} {s})">'
-    if 'bust' not in style: g += f'<path d="M-6 -24 V-3 H1 M7 -24 V-3 H14" fill="none" stroke="{legs}" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>'
-    if 'skirt' in style: g += f'<path d="M-10 {sh+2} H10 L20 -12 H-19 Z" fill="{coat}" stroke="{coat}" stroke-width="5" stroke-linejoin="round"/>'
-    else: g += f'<path d="M-11 {sh} H11 L15 -20 H-15 Z" fill="{coat}" stroke="{coat}" stroke-width="6" stroke-linejoin="round"/>'
-    g += f'<path d="M-2 {sh-2} L4 {sh+12} L10 {sh-2} Z" fill="{PAPER}"/>'
-    g += f'<line x1="7" y1="{sh+8}" x2="{ax:.1f}" y2="{ay:.1f}" stroke="{PAPER}" stroke-width="11" stroke-linecap="round"/><line x1="7" y1="{sh+8}" x2="{ax:.1f}" y2="{ay:.1f}" stroke="{coat}" stroke-width="8" stroke-linecap="round"/><circle cx="{ax:.1f}" cy="{ay:.1f}" r="4.6" fill="{SKIN}"/>'
-    if 'bun' in style: g += f'<circle cx="-13" cy="{hy-13}" r="8" fill="{hair}"/>'
-    if 'plait' in style: g += f'<path d="M-12 {hy} q-9 16 -5 32" fill="none" stroke="{hair}" stroke-width="7" stroke-linecap="round"/>'
-    g += f'<circle cx="0" cy="{hy}" r="15.5" fill="{SKIN}"/>'
-    if 'bald' in style: g += f'<path d="M-15.5 {hy+6} C-22 {hy} -20 {hy-10} -13 {hy-10} C-12 {hy-3} -11 {hy+2} -15.5 {hy+6} Z" fill="{hair}"/>'
-    else: g += f'<path d="M-16 {hy+5} C-20 {hy-19} 12 {hy-25} 15.5 {hy-5} C6 {hy-6} -5 {hy-8} -16 {hy+5} Z" fill="{hair}"/>'
-    if 'pencil' in style: g += f'<path d="M-14 {hy-9} L10 {hy-3}" stroke="{GOLD}" stroke-width="3.4" stroke-linecap="round"/><path d="M10 {hy-3} l4 1" stroke="{INK}" stroke-width="2.4" stroke-linecap="round"/>'
-    if 'beard' in style: g += f'<path d="M7 {hy+4} C2 {hy+3} -2 {hy+7} -4 {hy+12} C2 {hy+12} 6 {hy+9} 8 {hy+7} C11 {hy+9} 16 {hy+12} 19 {hy+11} C17 {hy+6} 13 {hy+3} 7 {hy+4} Z" fill="{hair}"/>'
-    eye = f'<path d="M1 {hy-1} h5 M9 {hy-1} h5" stroke="{INK}" stroke-width="1.6" stroke-linecap="round"/>' if 'sleep' in style else f'<circle cx="4" cy="{hy-1}" r="1.7" fill="{INK}"/><circle cx="11" cy="{hy-1}" r="1.7" fill="{INK}"/>'
-    if 'glass' in style: eye += f'<g fill="none" stroke="{INK}" stroke-width="1.2"><circle cx="3.4" cy="{hy-1}" r="4"/><circle cx="11.6" cy="{hy-1}" r="4"/></g>'
-    return g+eye+f'<path d="M4 {hy+7} q4 3 7 0" fill="none" stroke="{INK}" stroke-width="1.4" stroke-linecap="round"/></g>'
-
-
-def tag(x, y, n, s=1.0, size=20):
-    """A tin tag with a number and a hole."""
-    n = str(n); w = (len(n)*11+18)*size/20
-    g = f'<rect x="{x-w*s/2:.1f}" y="{y-15*s:.1f}" width="{w*s:.1f}" height="{30*s:.1f}" rx="{6*s:.1f}" fill="#e3e0d8" stroke="{INK}" stroke-width="{1.6*s:.1f}"/>'
-    return g+text(x, y+size*.35*s, n, size*s, INK, 'middle', 'font-weight="700"')
+GREEN = '#2f8462'
+REGISTRAR = ('clara', dict(coat='#5b6b7a', hair='#6b5a4a'))
+TEXT = {
+    'en': dict(
+        sign='ODD AND PERFECT', verdict=['deficient', 'perfect', 'abundant'], smaller='smaller divisors',
+        first='1 + 2 + 4 = 7', then=['7 + 7 = 14', '14 + 14 = 28'], own='the visitor', chain='the bags of the chain', extra='the bags from 15 = 3 · 5',
+        ones='63 = 32 + 16 + 8 + 4 + 2 + 1', twos='in twos: 3 · (16 + 4 + 1) = 3 · 21', threes='in threes: 7 · (8 + 1) = 7 · 9',
+        k='k', kprime='k is a prime', knot='k is not a prime', good='prime', parts='= 23 · 89',
+        all='all bags of m together: 8c', big='7c, the largest bag', small='c', full='No room for a third bag',
+        road=[('A pair of scales', 'n and its smaller divisors'), ('Four on a list', 'a rule that is not one'), ('The chain doubles', '1, 2, 4, then 7, 14'), ('A prime is needed', '120 is too heavy'), ('No other even ones', 'two bags fill the pan'), ('Odd ones', 'nobody knows')],
+        titles=['The window for odd perfect numbers, with the registrar, Alice, Oliver and the cat', 'Three pairs of scales with 10, 28 and 12', 'The divisors of 28 as a chain of bars that doubles', 'The smaller divisors of 120',
+                'A row of six powers of two in groups of two and in groups of three', 'The numbers k from 2 to 13 and the numbers two to the k minus one', 'The bags of m fill the length 8c', 'The steps of the tale']),
+    'vi': dict(
+        sign='SỐ HOÀN HẢO LẺ', verdict=['thiếu hụt', 'hoàn hảo', 'phong phú'], smaller='các ước nhỏ hơn',
+        first='1 + 2 + 4 = 7', then=['7 + 7 = 14', '14 + 14 = 28'], own='vị khách', chain='các túi của dây chuyền', extra='các túi do 15 = 3 · 5',
+        ones='63 = 32 + 16 + 8 + 4 + 2 + 1', twos='nhóm hai: 3 · (16 + 4 + 1) = 3 · 21', threes='nhóm ba: 7 · (8 + 1) = 7 · 9',
+        k='k', kprime='k là số nguyên tố', knot='k là hợp số', good='nguyên tố', parts='= 23 · 89',
+        all='mọi túi của m gộp lại: 8c', big='7c, túi lớn nhất', small='c', full='Không còn chỗ cho túi thứ ba',
+        road=[('Chiếc cân hai đĩa', 'n và các ước nhỏ hơn'), ('Bốn số trên tường', 'quy luật hóa ra sai'), ('Dây chuyền nhân đôi', '1, 2, 4, rồi 7, 14'), ('Phải là số nguyên tố', '120 thì quá nặng'), ('Không sót số chẵn nào', 'hai túi là đầy đĩa'), ('Số lẻ', 'chưa ai biết')],
+        titles=['Ô cửa cho số hoàn hảo lẻ, với bà trưởng phòng, Alice, Oliver và con mèo', 'Ba chiếc cân với 10, 28 và 12', 'Các ước của 28 là một dây chuyền nhân đôi', 'Các ước nhỏ hơn của 120',
+                'Một hàng sáu lũy thừa của 2 chia nhóm hai và nhóm ba', 'Các số k từ 2 đến 13 và các số 2 mũ k trừ 1', 'Các túi của m lấp đầy độ dài 8c', 'Các chặng của câu chuyện']),
+}
 
 
-def counter(x, y, k, w=92, h=92, who='', shut=False):
-    """A counter window with its number above; (x, y) is the middle of its sill."""
-    cid = f'c{x:.0f}{y:.0f}'
-    g = f'<clipPath id="{cid}"><rect x="{x-w/2+4}" y="{y-h}" width="{w-8}" height="{h}"/></clipPath><rect x="{x-w/2}" y="{y-h-4}" width="{w}" height="{h+4}" fill="{"#b9b2a4" if shut else "#fff6dd"}" stroke="{WOOD}" stroke-width="7"/>'
-    g += f'<g clip-path="url(#{cid})">{who}</g>'
-    if shut: g += f'<rect x="{x-w/2+4}" y="{y-h}" width="{w-8}" height="{h*.62}" fill="#8f8a7c"/>'+''.join(line(x-w/2+4, y-h+i*9, x+w/2-4, y-h+i*9, '#6f6a5e', 1.2) for i in range(1, 7))
-    g += f'<rect x="{x-w/2-7}" y="{y}" width="{w+14}" height="9" fill="{WOOD}" stroke="{INK}" stroke-width="1"/><circle cx="{x}" cy="{y-h-20}" r="15" fill="{PAPER}" stroke="{INK}" stroke-width="1.8"/>'
-    return g+text(x, y-h-13, k, 20, INK, 'middle', 'font-weight="700"')
+def window(t, num):
+    s = Sheet(700, 290)
+    s.rect(0, 236, 700, 54, '#e4ddcc')
+    s.rect(230, 26, 220, 176, '#f8efe0', '#7a4a2b', 7, r=6)
+    s.rect(246, 42, 188, 144, '#cfe2f2', '#7a4a2b', 2)
+    s.line(340, 42, 340, 186, '#7a4a2b', 4)
+    for x in (262, 356):
+        s.path(f'M{x} 106l34 -46M{x + 14} 120l34 -46', stroke='#fff', width=5)
+    s.rect(212, 202, 256, 14, '#a9764a', '#7a4a2b', 1.5)
+    s.rect(248, 128, 184, 30, '#fffdf7', '#7a4a2b', 1.5, r=3)
+    s.text(340, 149, t['sign'], bold=True)
+    s.add(kit.person(REGISTRAR, 512, 274, 1.05, -1, 45), kit.person('alice', 116, 276, .95, 1), kit.person('oliver', 60, 276, .95, 1), kit.cat(606, 280, .75, look=-1))
+    s.rect(446, 134, 26, 20, '#fff', GREY, 1.5, r=4)
+    return s
 
 
-def frame(x, y, w, h, body=''):
-    """A golden frame with its picture."""
-    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="#f7efdd" stroke="{INK}" stroke-width="13"/>'+body+f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="none" stroke="{GOLD}" stroke-width="9"/>'
+def scales(t, num):
+    s = Sheet(700, 270)
+    for i, n in enumerate((10, 28, 12)):
+        x, tilt = 122 + 228 * i, [16, 0, -16][i]
+        s.line(x, 70, x, 200, '#7a4a2b', 6)
+        s.rect(x - 34, 198, 68, 12, '#7a4a2b', r=3)
+        s.line(x - 72, 70 + tilt, x + 72, 70 - tilt, '#7a4a2b', 5)
+        s.dot(x, 70, '#7a4a2b', 7)
+        for side, colour in ((-1, BLUE), (1, ORANGE)):
+            px, py = x + 72 * side, 70 - tilt * side
+            s.line(px, py, px - 26, py + 44, GREY, 1.5)
+            s.line(px, py, px + 26, py + 44, GREY, 1.5)
+            s.path(f'M{px - 34} {py + 44}h68c-6 16 -62 16 -68 0z', '#d9c7a3', '#7a4a2b', 2)
+            s.rect(px - 22, py + 18, 44, 26, colour, r=4)
+            s.text(px, py + 37, n if side < 0 else rest(n), '#fff', bold=True)
+        s.text(x, 234, f"{n}: {' + '.join(map(str, divisors(n)[:-1]))} = {rest(n)}", size=15)
+        s.text(x, 258, t['verdict'][i], bold=True)
+    return s
 
 
-def win(k, x, w, who):
-    """A window of the fifth counter with somebody in it."""
-    return f'<clipPath id="w{k}"><rect x="{x}" y="150" width="{w}" height="130"/></clipPath><rect x="{x}" y="150" width="{w}" height="130" fill="#d8c9a6" stroke="#8a6a45" stroke-width="9"/><g clip-path="url(#w{k})">{who}</g><rect x="{x-14}" y="278" width="{w+28}" height="13" fill="{WOOD}" stroke="{INK}" stroke-width="1.4"/><rect x="{x-6}" y="291" width="{w+12}" height="100" fill="#a98c62" stroke="{INK}" stroke-width="1.4"/>'
+def chain(t, num):
+    s = Sheet(700, 240)
+    x0, u = 34, 15.6
+    rows = [([1, 2, 4], t['first']), ([7, 7], t['then'][0]), ([14, 14], t['then'][1])]
+    for i, (parts, words) in enumerate(rows):
+        y, x = 24 + 76 * i, x0
+        for j, v in enumerate(parts):
+            collected = i > 0 and j == 0
+            s.rect(x, y, u * v, 44, PALE if collected else (BLUE if v < 7 else ORANGE), INK, 1.3, opacity=1 if collected else .45)
+            s.text(x + u * v / 2, y + 28, v, bold=not collected)
+            x += u * v
+        s.text(x + 18, y + 28, words, at='start', bold=True)
+        if i < 2:
+            s.line(x0, y + 46, x0, y + 74, GREY, 1.4, '4 4')
+            s.line(x, y + 46, x, y + 74, GREY, 1.4, '4 4')
+    return s
 
 
-def frames():
-    b = [f'<rect width="760" height="440" fill="{WALL}"/><rect y="391" width="760" height="49" fill="#c9b48f"/>']
-    looks = ((6, '#4d6b66', '#a8492e', 'bust short'), (28, '#7a4a72', '#d9b25a', 'bust bun'), (496, '#55753a', '#8d8a86', 'bust bald beard'), (8128, '#4a5a7a', '#26211f', 'bust glass'))
-    for i, (n, c, h, st) in enumerate(looks):
-        x = 34+i*92
-        b.append(f'<clipPath id="f{i}"><rect x="{x}" y="24" width="70" height="68"/></clipPath>'+frame(x, 24, 70, 68, f'<g clip-path="url(#f{i})">'+folk(x+33, 122, 94, c, h, 1, 1, -80, st)+'</g>')+text(x+35, 122, n, 22, INK, 'middle', 'font-weight="700"'))
-    b.append(frame(548, 20, 96, 92, '<rect x="555" y="27" width="82" height="78" fill="#b9b5aa"/>'))
-    b.append(win(0, 120, 190, folk(215, 296, 112, '#4a5a7a', '#8a5a2b', 1.15, 1, 60, 'bust glass'))+win(1, 500, 190, folk(612, 298, 114, '#8f4331', '#c9c2b4', 1.15, -1, -40, 'bust bun')))
-    b.append(f'<rect x="506" y="270" width="60" height="8" fill="#f7efdd" stroke="{INK}" stroke-width="1.3"/>')
-    b.append(person('oliver', 92, 428, 1.25, 1, 64)+person('alice', 470, 428, 1.15, 1, 48)+cat(404, 428, .95))
-    b.append(folk(690, 430, 78, '#5d8a8a', '#8a5a2b', 1.05, -1, -30, 'skirt plait')+tag(642, 372, 1, .9, 24)+folk(738, 430, 128, '#55753a', '#26211f', 1, -1, -70, ''))
-    b.append(f'<path d="M716 316 H758" stroke="{RED}" stroke-width="6" stroke-linecap="round"/><path d="M725 314 V292 H750 V314 Z" fill="{RED}" stroke="{INK}" stroke-width="1.2"/>')
-    save('1-frames.svg', 760, 440, b, 'Two windows. Over the left one hang the pictures of 6, 28, 496 and 8128. Over the right one hangs an empty golden frame.')
+def heavy(t, num):
+    s = Sheet(700, 236)
+    u, x0 = 2.75, 20
+    s.rect(x0, 34, u * 120, 40, BLUE, INK, 1.3, opacity=.35)
+    s.text(x0 + u * 60, 60, f"{t['own']} 120", bold=True)
+    x = x0
+    for v in (1, 2, 4, 8, 15, 30, 60, *EXTRA):
+        extra = v in EXTRA
+        s.rect(x, 124, u * v, 40, ORANGE if extra else PALE, INK, 1.1, opacity=.55 if extra else 1)
+        if v > 4:
+            s.text(x + u * v / 2, 150, v, size=14 if v < 10 else 16, bold=extra)
+        x += u * v
+    s.line(x0 + u * 120, 30, x0 + u * 120, 176, INK, 1.6, '6 5')
+    s.text(x0 + u * 60, 196, f"{t['chain']}: 120", size=15, bold=True)
+    s.text(x0 + u * 180, 196, f"{t['extra']}: 120", ORANGE, size=15, bold=True)
+    s.text(x0, 114, t['smaller'], at='start', size=15)
+    s.text(x0 + u * 60, 222, '1 + 2 + 4 + 8 + 15 + 30 + 60', size=15)
+    s.text(x0 + u * 180, 222, ' + '.join(map(str, EXTRA)), size=15)
+    return s
 
 
-def rows():
-    col = ['#f3c98b', '#a9cfa0', '#9cc3e0', '#d9a9c4', '#c8bfe6', '#f0d78f', '#b9d6cf', '#e8b7a2', '#cfd7a6']
-    b = [f'<rect width="760" height="430" fill="{WALL}"/>']
-    for q, h, u, x0, y0 in ((3, 2, 34, 40, 46), (7, 4, 34, 196, 46), (31, 16, 9.2, 456, 46)):
-        run, y, k, c = 0, 0, 1, 0
-        while k <= h:
-            b.append(f'<rect x="{x0+run*u:.1f}" y="{y0}" width="{k*u:.1f}" height="{u}" fill="{col[c]}" stroke="{INK}" stroke-width="1.6"/>')
-            if k*u > 20: b.append(text(round(x0+(run+k/2)*u, 1), y0+u-(1 if u < 20 else 9), k, 10 if u < 20 else 22, INK, 'middle', 'font-weight="700"'))
-            run, k, c = run+k, 2*k, c+1
-        y, k = 1, 1
-        while y < h:
-            b.append(f'<rect x="{x0}" y="{y0+y*u:.1f}" width="{q*u:.1f}" height="{k*u:.1f}" fill="{col[c]}" stroke="{INK}" stroke-width="1.6"/>')
-            b.append(text(round(x0+q*u/2, 1), round(y0+(y+k/2)*u+(3.6 if u*k < 12 else 6 if u*k < 20 else 8), 1), q*k, 10.5 if u*k < 12 else 17 if u*k < 20 else 23, INK, 'middle', 'font-weight="700"'))
-            y, k, c = y+k, 2*k, c+1
-        if u > 20: b.append(''.join(line(x0+i*u, y0, x0+i*u, y0+h*u, '#3b3a36', .35) for i in range(1, q))+''.join(line(x0, y0+j*u, x0+q*u, y0+j*u, '#3b3a36', .35) for j in range(1, h)))
-        b.append(text(round(x0+q*u/2, 1), round(y0+h*u+36), q*h, 30, INK, 'middle', 'font-weight="700"'))
-    b.append(person('oliver', 110, 412, 1.35, 1, 58)+folk(330, 414, 128, '#4a5a7a', '#8a5a2b', 1.1, -1, 40, 'glass')+cat(230, 412, 1.0))
-    b.append(f'<path d="M420 396 h250 v18 h-250 Z" fill="{WOOD}" stroke="{INK}" stroke-width="1.4"/><path d="M640 396 l-26 -52 l6 -3 l26 55 Z" fill="{BLUE}" stroke="{INK}" stroke-width="1.2"/><rect x="450" y="386" width="120" height="10" fill="{PAPER}" stroke="{INK}" stroke-width="1.2"/>')
-    save('2-rows.svg', 760, 430, b, 'Three rectangles for 6, 28 and 496. The doubles fill the first row, and each further divisor fills as many rows as are above it.')
+def ones(t, num):
+    s = Sheet(700, 268)
+    values = [32, 16, 8, 4, 2, 1]
+    for r, (group, words) in enumerate(((1, 'ones'), (2, 'twos'), (3, 'threes'))):
+        y = 18 + 84 * r
+        for i, v in enumerate(values):
+            c = GREY if group == 1 else [BLUE, ORANGE, GREEN][i // group]
+            s.cell(24 + 50 * i, y + 8, 46, 42, v, c, .3, bold=True)
+        for g in range(6 // group if group > 1 else 0):
+            s.rect(21 + 50 * group * g, y + 4, 50 * group - 2, 50, 'none', [BLUE, ORANGE, GREEN][g], 3, r=8)
+        s.text(348, y + 35, t[words], at='start', bold=True)
+    return s
 
 
-def glasses():
-    b = [f'<rect width="760" height="380" fill="{WALL}"/><rect y="322" width="760" height="58" fill="#c9b48f"/>']
-    for i, (n, s) in enumerate(((3, 1), (15, 9), (45, 33), (105, 87), (315, 309), (945, 975))):
-        x, h = 28+i*108, 210*min(s/n, 1)
-        b.append(f'<path d="M{x+5} {318-h:.1f} H{x+79} V318 H{x+5} Z" fill="#7fb4d8"/>')
-        if s > n: b.append(f'<path d="M{x-3} 108 C{x+10} 86 {x+74} 86 {x+87} 108 C{x+100} 140 {x+90} 200 {x+94} 322 H{x+84} V108 H{x} V322 H{x-10} C{x-6} 210 {x-16} 140 {x-3} 108 Z" fill="#7fb4d8"/>')
-        b.append(f'<path d="M{x} 96 V322 H{x+84} V96" fill="none" stroke="{INK}" stroke-width="3.4" stroke-linejoin="round"/>')
-        b.append(text(x+42, 356, n, 28, INK, 'middle', 'font-weight="700"')+text(x+42, 78 if s > n else 82, s, 24, RED if s > n else BLUE, 'middle', 'font-weight="700"'))
-    b.append(f'<path d="M18 108 H664" stroke="{RED}" stroke-width="2" stroke-dasharray="7 6"/>')
-    b.append(person('alice', 712, 372, 1.25, -1, 62)+cat(20+664, 376, .7))
-    save('3-glasses.svg', 760, 380, b, 'Six glasses for 3, 15, 45, 105, 315 and 945. The water is the sum of the smaller divisors. The glass of 315 is almost full, and the glass of 945 runs over.')
+def mark(s, x, y, ok):
+    """A tick or a cross, drawn as lines, because not every font has these signs."""
+    s.path(f'M{x - 6} {y}l4 6l8 -12' if ok else f'M{x - 5} {y - 5}l10 10M{x + 5} {y - 5}l-10 10', stroke=INK, width=2.2)
 
 
-def door():
-    b = [f'<rect width="760" height="410" fill="#4a4653"/><rect y="344" width="760" height="66" fill="#5c5348"/><circle cx="212" cy="196" r="250" fill="{GOLD}" opacity=".13"/><circle cx="212" cy="196" r="160" fill="{GOLD}" opacity=".16"/>']
-    b.append('<path d="M336 344 V52 H520 V344" fill="#5a5366" stroke="#d9b25a" stroke-width="3"/><path d="M356 324 V72 H500 V324 Z" fill="none" stroke="#6d667a" stroke-width="3"/>')
-    b.append(f'<circle cx="378" cy="196" r="15" fill="{GOLD}" stroke="{INK}" stroke-width="1.6"/><path d="M378 187 a5 5 0 0 1 3 9 l3 10 h-12 l3 -10 a5 5 0 0 1 3 -9 Z" fill="{INK}"/>')
-    b.append('<g transform="rotate(16 470 40)">'+frame(446, 86, 116, 110, '<rect x="454" y="94" width="100" height="94" fill="#cfcbc0"/>'+''.join(f'<path d="M464 {112+i*18} q8 -8 16 0 t16 0 t16 0 t16 0 t{w} 0" fill="none" stroke="{INK}" stroke-width="2"/>' for i, w in enumerate((14, 9, 14, 4))))+'</g>')
-    b.append(f'<g transform="translate(130 296)"><path d="M-90 8 H80 V48 H-90 Z" fill="#a98c62"/><path d="M-100 0 H90 V10 H-100 Z" fill="{WOOD}"/><path d="M-14 0 H14 L9 -12 H-9 Z" fill="{WOOD}" stroke="{INK}" stroke-width="1.2"/><path d="M-10 -12 C-18 -34 -8 -40 -7 -52 H7 C8 -40 18 -34 10 -12 Z" fill="#fff7dc" stroke="{INK}" stroke-width="1.2"/><path d="M0 -16 C-9 -26 0 -32 0 -42 C6 -32 9 -26 0 -16 Z" fill="{GOLD}"/></g>')
-    b.append(folk(286, 392, 142, '#8f4331', '#c9c2b4', 1.15, 1, 24, 'skirt bun'))
-    b.append(f'<g fill="none" stroke="{GOLD}" stroke-width="4"><circle cx="336" cy="256" r="8"/><path d="M344 254 L366 246 M358 249 l3 8 M364 247 l3 8"/></g>')
-    b.append(person('alice', 604, 394, 1.2, -1, 30)+f'<path d="M548 330 q-10 16 -4 34 q10 -6 18 0 q8 -16 0 -34 Z" fill="{PAPER}" stroke="{INK}" stroke-width="1.3"/>'+person('oliver', 684, 394, 1.3, -1, -40)+cat(440, 392, 1.0, INK, -1))
-    save('4-door.svg', 760, 410, b, 'In the lamplight the empty frame hangs aside. Behind it a door with a keyhole can be seen, and the woman in the Sunday dress holds a key.')
+def exponents(t, num):
+    s = Sheet(700, 196)
+    s.text(8, 32, t['k'], at='start', bold=True, size=18)
+    s.text(8, 76, '2ᵏ − 1', at='start', bold=True)
+    for i, k in enumerate(ONES):
+        x = 66 + 52.5 * i
+        s.text(x + 24, 32, k, BLUE if prime(k) else GREY, bold=True, size=18)
+        ok = prime(2 ** k - 1)
+        s.rect(x, 48, 49, 58, GREEN if ok else ORANGE if prime(k) else '#bdbdbd', INK if prime(k) else None, 1.5, r=5, opacity=.4)
+        s.text(x + 24, 74, 2 ** k - 1, bold=True)
+        mark(s, x + 24, 91, ok)
+    s.text(66 + 52.5 * 9 + 25, 126, t['parts'], ORANGE, size=15, bold=True)
+    s.rect(60, 156, 22, 18, GREEN, INK, 1.2, opacity=.4)
+    s.text(90, 171, t['kprime'], at='start', size=15)
+    mark(s, 220, 166, True)
+    s.rect(280, 156, 22, 18, ORANGE, INK, 1.2, opacity=.4)
+    s.text(310, 171, t['kprime'], at='start', size=15)
+    mark(s, 440, 166, False)
+    s.rect(500, 156, 22, 18, '#bdbdbd', opacity=.6)
+    s.text(530, 171, t['knot'], at='start', size=15)
+    return s
 
 
-def still():
-    b = [f'<rect width="360" height="250" fill="{WALL}"/>', frame(110, 24, 140, 130, '<rect x="118" y="32" width="124" height="114" fill="#cfcbc0"/>')]
-    for i, p in enumerate((2, 2, 7)): b.append(f'<circle cx="{110+i*70}" cy="202" r="25" fill="{PAPER}" stroke="{INK}" stroke-width="2"/>'+text(110+i*70, 211, p, 27, INK, 'middle', 'font-weight="700"'))
-    save('play-still.svg', 360, 250, b, 'An empty golden frame, and under it three primes, 2, 2 and 7.')
+def full(t, num):
+    s = Sheet(700, 200)
+    x0, u = 38, 78
+    s.size(x0, 46, x0 + 8 * u, 46)
+    s.text(350, 32, t['all'], bold=True)
+    s.rect(x0, 62, 7 * u, 52, BLUE, INK, 1.5, opacity=.35)
+    s.text(x0 + 3.5 * u, 94, t['big'], bold=True)
+    s.rect(x0 + 7 * u, 62, u, 52, ORANGE, INK, 1.5, opacity=.55)
+    s.text(x0 + 7.5 * u, 94, t['small'], bold=True)
+    s.text(350, 158, t['full'], bold=True)
+    return s
 
 
-frames(); rows(); glasses(); door(); still()
+def road(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    for n, (picture, title) in enumerate(zip((window, scales, chain, heavy, ones, exponents, full, road), t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)

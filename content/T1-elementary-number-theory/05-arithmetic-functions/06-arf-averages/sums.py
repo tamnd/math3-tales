@@ -1,33 +1,53 @@
-"""The sums of T1 5.6: how many lines the book of a hundred pages needs."""
+"""The numbers of T1 5.6: stamps counted by pages and by divisors, the folded sheet, the mean and the logarithm."""
 from math import isqrt, log
 
-
-def tau(n): return sum(1 for d in range(1, n+1) if n % d == 0)
-
-
-def total(n): return sum(tau(k) for k in range(1, n+1))
+LIMIT = 100000
 
 
-def rows(n, k): return [n//d for d in range(1, k+1)]
+def sieve(limit):
+    """How many divisors each number has: divisor d leaves one stamp on each of its multiples."""
+    tau = [0] * (limit + 1)
+    for d in range(1, limit + 1):
+        for n in range(d, limit + 1, d):
+            tau[n] += 1
+    return tau
 
 
-# Alice, page by page
-assert [tau(n) for n in range(1, 13)] == [1, 2, 2, 3, 2, 4, 2, 4, 3, 4, 2, 6] and total(12) == 35 and total(20) == 66 and total(30) == 111
-# the sugar on the floor: 30 columns, a lump in row d under each multiple of d; pushed to the left it is its own mirror
-floor = {(d, e) for d in range(1, 31) for e in range(1, 31) if d*e <= 30}
-assert len(floor) == 111 and floor == {(e, d) for d, e in floor} and [(d, d) for d in range(1, 31) if (d, d) in floor] == [(d, d) for d in range(1, 6)]
-assert (4, 7) in floor and (7, 4) in floor and rows(30, 5) == [30, 15, 10, 7, 6] and sum(rows(30, 5)) == 68 and 2*68-25 == 111 and rows(30, 30)[15:] == [1]*15
-# a hundred pages
-assert rows(100, 10) == [100, 50, 33, 25, 20, 16, 14, 12, 11, 10] and sum(rows(100, 10)) == 291 and 2*291-100 == 482 == total(100) == sum(rows(100, 100))
-assert 12*100 == 1200 and 500-482 == 18 and 4.8 < 482/100 < 4.9
-for n in (30, 100, 1000, 10**6):
-    s = isqrt(n); D = 2*sum(rows(n, s))-s*s
-    assert n*log(n)-n < D <= n*log(n)+n
-assert 2*sum(rows(10**6, 1000))-10**6 == 13970034 and 4.60 < log(100) < 4.61
-# puzzles, and the lines without a nought
-assert total(50) == 207 == 2*128-49 and rows(50, 7) == [50, 25, 16, 12, 10, 8, 7] and sum(rows(50, 7)) == 128
-assert max(tau(n) for n in range(1, 101)) == 12 and [n for n in range(1, 101) if tau(n) == 12] == [60, 72, 84, 90, 96]
-assert all(total(n) % 2 == isqrt(n) % 2 for n in range(1, 201))
-assert sum(1 for n in range(1, 101) for d in range(1, n+1) if n % d == 0 and all(d % (p*p) for p in range(2, 11))) == 359
-assert sum(1 for a in range(1, 11) for b in range(1, 11) if a*b <= 10) == 27 == total(10)
-print('T1 5.6 ok')
+def columns(x):
+    """All stamps up to page x, asked of the divisors one by one."""
+    return sum(x // d for d in range(1, x + 1))
+
+
+def folded(x):
+    """The same count with the sheet folded: only the columns up to the root of x."""
+    s = isqrt(x)
+    return 2 * sum(x // d for d in range(1, s + 1)) - s * s
+
+
+TAU = sieve(LIMIT)
+PAGES = {x: folded(x) for x in (10, 100, 1000, 10000, 100000, 1000000)}
+
+if __name__ == '__main__':
+    assert TAU[1:18] == [1, 2, 2, 3, 2, 4, 2, 4, 3, 4, 2, 6, 2, 4, 4, 5, 2] and sum(TAU[1:18]) == 52
+    assert [10 // d for d in range(1, 11)] == [10, 5, 3, 2, 2, 1, 1, 1, 1, 1] and sum(TAU[1:11]) == columns(10) == 27
+    assert [100 // d for d in range(1, 11)] == [100, 50, 33, 25, 20, 16, 14, 12, 11, 10]
+    assert sum(100 // d for d in range(1, 11)) == 291 and 2 * 291 - 100 == 482 == PAGES[100] == columns(100) and 500 - 482 == 18
+    assert 2 * (10 + 5 + 3) - 9 == 27 and all(100 // d == 1 for d in range(51, 101)) and 100 // 50 == 2 and 11 * 11 == 121
+    run = 0
+    harmonic = 0
+    for x in range(1, LIMIT + 1):
+        run += TAU[x]
+        harmonic += 1 / x
+        assert log(x) < harmonic <= 1 + log(x) and x * log(x) - x < run <= x * log(x) + x and x * harmonic - x < run <= x * harmonic + 1e-6
+        if x <= 3000:
+            assert run == columns(x) == folded(x)
+        if x in PAGES:
+            assert run == PAGES[x]
+    assert PAGES == {10: 27, 100: 482, 1000: 7069, 10000: 93668, 100000: 1166750, 1000000: 13970034}
+    assert [max(TAU[1:x + 1]) for x in (10, 100, 1000, 10000, 100000)] == [4, 12, 32, 64, 128] and max(sieve(1000000)) == 240
+    assert [round(PAGES[x] / x, 2) for x in PAGES] == [2.7, 4.82, 7.07, 9.37, 11.67, 13.97]
+    assert [round(log(x), 2) for x in PAGES] == [2.3, 4.61, 6.91, 9.21, 11.51, 13.82] and round(log(2), 2) == .69
+    assert round(sum(1 / d for d in range(1, 101)), 2) == 5.19
+    assert PAGES[1000000] == 2 * sum(1000000 // d for d in range(1, 1001)) - 1000 ** 2 and 180 // 7 == 25
+    assert columns(20) == 66 and 2 * (20 + 10 + 6 + 5) - 16 == 66 and round(log(1000) + log(1000), 2) == 13.82
+    assert TAU[1:101].count(2) == 25 and [n for n in range(1, 101) if TAU[n] % 2] == [k * k for k in range(1, 11)]

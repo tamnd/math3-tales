@@ -1,157 +1,177 @@
-"""The pictures of T1 5.8: the queue, the three circles, the box of signs, and the stamp."""
-from math import cos, radians, sin
+"""The seven pictures of T1 5.8: three heaps longer than the drawer, thirty cards in three hoops, the balance of four cards, the choices in pairs,
+the hoop for 4, six rings, the road."""
+from math import cos, pi, sin
 
-from kit import BLUE, GOLD, INK, PAPER, RED, SKIN, WOOD, cat, line, person, save, text
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import CUTS, HOOPS, balance, free, rounds
 
-HILL, HILL2, WALL, STONE = '#7f9a76', '#8fa888', '#efe6d2', '#d9d2c3'
-
-
-def folk(x, y, h, coat, hair, s=1.0, look=1, arm=-60, style='', legs='#3b3a36'):
-    """A person of the office from the side of the reader; style: bun, bald, cap, plait, short; bust cuts the legs off."""
-    a, sh = radians(arm), -h+36
-    ax, ay, hy = 7+40*cos(a), sh+8-40*sin(a), -h+17
-    g = f'<g transform="translate({x} {y}) scale({s*look} {s})">'
-    if 'bust' not in style: g += f'<path d="M-6 -24 V-3 H1 M7 -24 V-3 H14" fill="none" stroke="{legs}" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>'
-    if 'skirt' in style: g += f'<path d="M-10 {sh+2} H10 L20 -12 H-19 Z" fill="{coat}" stroke="{coat}" stroke-width="5" stroke-linejoin="round"/>'
-    else: g += f'<path d="M-11 {sh} H11 L15 -20 H-15 Z" fill="{coat}" stroke="{coat}" stroke-width="6" stroke-linejoin="round"/>'
-    g += f'<path d="M-2 {sh-2} L4 {sh+12} L10 {sh-2} Z" fill="{PAPER}"/>'
-    g += f'<line x1="7" y1="{sh+8}" x2="{ax:.1f}" y2="{ay:.1f}" stroke="{PAPER}" stroke-width="11" stroke-linecap="round"/><line x1="7" y1="{sh+8}" x2="{ax:.1f}" y2="{ay:.1f}" stroke="{coat}" stroke-width="8" stroke-linecap="round"/><circle cx="{ax:.1f}" cy="{ay:.1f}" r="4.6" fill="{SKIN}"/>'
-    if 'bun' in style: g += f'<circle cx="-13" cy="{hy-13}" r="8" fill="{hair}"/>'
-    if 'plait' in style: g += f'<path d="M-12 {hy} q-9 16 -5 32" fill="none" stroke="{hair}" stroke-width="7" stroke-linecap="round"/>'
-    g += f'<circle cx="0" cy="{hy}" r="15.5" fill="{SKIN}"/>'
-    if 'bald' in style: g += f'<path d="M-15.5 {hy+6} C-22 {hy} -20 {hy-10} -13 {hy-10} C-12 {hy-3} -11 {hy+2} -15.5 {hy+6} Z" fill="{hair}"/>'
-    else: g += f'<path d="M-16 {hy+5} C-20 {hy-19} 12 {hy-25} 15.5 {hy-5} C6 {hy-6} -5 {hy-8} -16 {hy+5} Z" fill="{hair}"/>'
-    if 'pencil' in style: g += f'<path d="M-14 {hy-9} L10 {hy-3}" stroke="{GOLD}" stroke-width="3.4" stroke-linecap="round"/><path d="M10 {hy-3} l4 1" stroke="{INK}" stroke-width="2.4" stroke-linecap="round"/>'
-    if 'beard' in style: g += f'<path d="M7 {hy+4} C2 {hy+3} -2 {hy+7} -4 {hy+12} C2 {hy+12} 6 {hy+9} 8 {hy+7} C11 {hy+9} 16 {hy+12} 19 {hy+11} C17 {hy+6} 13 {hy+3} 7 {hy+4} Z" fill="{hair}"/>'
-    eye = f'<path d="M1 {hy-1} h5 M9 {hy-1} h5" stroke="{INK}" stroke-width="1.6" stroke-linecap="round"/>' if 'sleep' in style else f'<circle cx="4" cy="{hy-1}" r="1.7" fill="{INK}"/><circle cx="11" cy="{hy-1}" r="1.7" fill="{INK}"/>'
-    if 'glass' in style: eye += f'<g fill="none" stroke="{INK}" stroke-width="1.2"><circle cx="3.4" cy="{hy-1}" r="4"/><circle cx="11.6" cy="{hy-1}" r="4"/></g>'
-    return g+eye+f'<path d="M4 {hy+7} q4 3 7 0" fill="none" stroke="{INK}" stroke-width="1.4" stroke-linecap="round"/></g>'
-
-
-def old360(x, y, s=1.0, look=1, arm=20):
-    """The visitor 360: small and round, white whiskers, a red waistcoat with two rows of buttons."""
-    g = folk(x, y, 118, '#6d5a43', '#efece4', s, look, arm, 'bald beard')
-    b = f'<path d="M-9 -84 L10 -84 L16 -22 L-9 -22 Z" fill="#a33a35" stroke="{INK}" stroke-width="1.2"/>'
-    b += ''.join(f'<circle cx="{x0+i*k:.1f}" cy="{-79+i*4.8:.1f}" r="1.9" fill="{GOLD}"/>' for x0, k in ((-3, -.1), (7, .4)) for i in range(12))
-    return g+f'<g transform="translate({x} {y}) scale({s*look} {s})">{b}</g>'
+GREEN = '#2f8462'
+WOOD = '#7a4a2b'
+PRIME = {2: BLUE, 3: ORANGE, 5: GREEN}
+DASH = {2: '', 3: '10 5', 5: '2 5'}
+BEAD = (BLUE, ORANGE)
+TEXT = {
+    'en': dict(
+        drawer='the drawer: 360', heaps='the three heaps together: 372', over='12 too many', card='card', rounds='after round',
+        without='without the 2', withit='with the 2', none='no hoop', nil='no hoop', two='hoop for 2', four='hoop for 4',
+        strings=['1 string', '2 strings', '4 strings'], turns=['1 turn', '2 turns', '4 turns'],
+        road=[('Minus twelve cards', '180 + 120 + 72 = 372'), ('One card at a time', '1 − 3 + 3 − 1 = 0'), ('A favourite hoop', 'every pair gives 0'), ('The stamps', 'μ writes the signs'), ('The hoop for 4', 'it changes nothing'), ('Six rings', '24 ÷ 4 = 6')],
+        titles=['A long bar for the drawer and below it three bars end to end that stick out', 'The cards 1 to 30 lying in three overlapping hoops', 'Four small graphs of the sum for the cards 7, 4, 6 and 30', 'Eight choices of hoops in four pairs with opposite signs',
+                'A hoop for 4 that lies inside the hoop for 2, with the cards 1 to 16', 'The six rings of four beads with their strings and turns', 'The steps of the tale']),
+    'vi': dict(
+        drawer='ngăn kéo: 360', heaps='ba chồng thẻ nối lại: 372', over='thừa 12', card='thẻ', rounds='sau lượt',
+        without='không có vành 2', withit='có vành 2', none='không vành nào', nil='không chọn', two='vành số 2', four='vành số 4',
+        strings=['1 chuỗi', '2 chuỗi', '4 chuỗi'], turns=['1 phép xoay', '2 phép xoay', '4 phép xoay'],
+        road=[('Âm mười hai tấm', '180 + 120 + 72 = 372'), ('Từng tấm thẻ một', '1 − 3 + 3 − 1 = 0'), ('Vành yêu thích', 'cặp nào cũng bằng 0'), ('Những con dấu', 'μ viết các dấu'), ('Vành số 4', 'không làm đổi gì'), ('Sáu chiếc vòng', '24 : 4 = 6')],
+        titles=['Một thanh dài cho ngăn kéo, bên dưới là ba thanh nối nhau dài hơn', 'Các thẻ từ 1 đến 30 nằm trong ba chiếc vành gối lên nhau', 'Bốn đồ thị nhỏ về tổng của các thẻ 7, 4, 6 và 30', 'Tám cách chọn vành xếp thành bốn cặp mang dấu trái nhau',
+                'Vành số 4 nằm gọn trong vành số 2, cùng các thẻ từ 1 đến 16', 'Sáu vòng bốn hạt với số chuỗi và số phép xoay', 'Các chặng của câu chuyện']),
+}
 
 
-def registrar(x, y, s=1.0, look=1, arm=-60):
-    """The registrar: a grey dress, a grey bun, pencils behind the ears and slippers of felt."""
-    return folk(x, y, 134, '#5d6b78', '#a9a39a', s, look, arm, 'skirt bun pencil', '#9a958a')
+def hoop(s, x, y, p, r=13):
+    s.ring(x, y, r, colour=PRIME[p], width=4, dash='')
+    s.text(x, y + 5, p, bold=True, size=14)
 
 
-def tag(x, y, n, s=1.0, size=20):
-    """A tin tag with a number and a hole."""
-    n = str(n); w = (len(n)*11+18)*size/20
-    g = f'<rect x="{x-w*s/2:.1f}" y="{y-15*s:.1f}" width="{w*s:.1f}" height="{30*s:.1f}" rx="{6*s:.1f}" fill="#e3e0d8" stroke="{INK}" stroke-width="{1.6*s:.1f}"/>'
-    return g+text(x, y+size*.35*s, n, size*s, INK, 'middle', 'font-weight="700"')
+def tag(s, x, y, n, w=30, fill='#fffaf0'):
+    s.rect(x - w / 2, y - 12, w, 24, fill, INK, 1.1, r=3)
+    s.text(x, y + 5, n, size=14, bold=True)
 
 
-def table(x, y, w, h=34):
-    """A table from the side; (x, y) is the middle of its top."""
-    return f'<path d="M{x-w/2+14} {y+6} V{y+h} M{x+w/2-14} {y+6} V{y+h}" stroke="#8a6a45" stroke-width="7"/><rect x="{x-w/2}" y="{y}" width="{w}" height="9" rx="2" fill="{WOOD}" stroke="{INK}" stroke-width="1.2"/>'
+def stamp(s, x, y, v, r=12):
+    s.dot(x, y, {1: BLUE, -1: ORANGE, 0: '#a8a8a8'}[v], r)
+    if v:
+        s.line(x - r * .5, y, x + r * .5, y, '#fff', r / 5)
+    if v == 1:
+        s.line(x, y - r * .5, x, y + r * .5, '#fff', r / 5)
 
 
-def book(x, y, w, h, c, s=''):
-    """A closed book that stands, with a sign on its back."""
-    return f'<rect x="{x}" y="{y-h}" width="{w}" height="{h}" rx="2" fill="{c}" stroke="{INK}" stroke-width="1.3"/>'+line(x+3, y-h+8, x+w-3, y-h+8, GOLD, 2)+line(x+3, y-8, x+w-3, y-8, GOLD, 2)+(text(x+w/2, y-h/2+6, s, 17, PAPER, 'middle', 'font-weight="700"') if s else '')
+def heaps(t, num):
+    s = Sheet(700, 232)
+    k, x = 1.55, 58
+    s.text(x, 26, t['drawer'], at='start', bold=True)
+    s.rect(x, 36, 360 * k, 44, SAND, WOOD, 2.5, r=4)
+    for i in range(1, 60):
+        s.line(x + 6 * k * i, 42, x + 6 * k * i, 74, '#cdb58c', 1)
+    s.text(x, 112, t['heaps'], at='start', bold=True)
+    at = x
+    for p, n in zip(HOOPS, rounds(360)[1], strict=True):
+        s.rect(at, 122, n * k, 44, PRIME[p], INK, 1.5, opacity=.3, r=4)
+        s.text(at + n * k / 2 + 12, 150, n, bold=True, size=18)
+        hoop(s, at + n * k / 2 - 26, 144, p)
+        at += n * k
+    end = x + 360 * k
+    s.line(end, 30, end, 186, INK, 1.8, '6 4')
+    s.line(end, 178, at, 178, INK, 2.5)
+    s.line(at, 170, at, 186, INK, 1.8)
+    s.text((end + at) / 2, 208, t['over'], bold=True)
+    return s
 
 
-def stamp(x, y, s=1.0):
-    """The stamp of the office; (x, y) is the middle of its face."""
-    return f'<g transform="translate({x} {y}) scale({s})"><path d="M-9 -34 C-9 -52 -20 -56 -20 -70 A20 20 0 0 1 20 -70 C20 -56 9 -52 9 -34 Z" fill="#8a5a2b" stroke="{INK}" stroke-width="2"/><rect x="-46" y="-36" width="92" height="24" rx="5" fill="{WOOD}" stroke="{INK}" stroke-width="2"/><rect x="-42" y="-12" width="84" height="12" fill="#4a5a7a" stroke="{INK}" stroke-width="2"/></g>'
+def thirty(t, num):
+    s = Sheet(700, 446)
+    for p, x, y in ((2, 270, 152), (3, 430, 152), (5, 350, 288)):
+        s.add(f'<circle cx="{x}" cy="{y}" r="136" fill="{PRIME[p]}" fill-opacity=".09" stroke="{PRIME[p]}" stroke-width="5" stroke-dasharray="{DASH[p]}"/>')
+    spots = {
+        (2,): [(168, 122), (204, 92), (244, 62), (166, 160), (204, 130), (244, 100), (180, 198), (216, 168)],
+        (3,): [(460, 72), (500, 104), (526, 146), (482, 150)], (5,): [(318, 382), (382, 382)],
+        (2, 3): [(333, 94), (367, 94), (333, 124), (367, 124)], (2, 5): [(258, 232), (270, 262)], (3, 5): [(434, 246)], (2, 3, 5): [(350, 196)],
+        (): [(576, 270), (612, 270), (648, 270), (576, 304), (612, 304), (648, 304), (594, 338), (630, 338)]}
+    for n in range(1, 31):
+        x, y = spots[tuple(h for h in HOOPS if n % h == 0)].pop(0)
+        tag(s, x, y, n, fill='#ffe39a' if n in (6, 30) else '#fffaf0')
+    assert not any(spots.values()) and len(free(30)) == 8
+    s.text(612, 244, t['none'], bold=True, size=15)
+    for p, x, y in ((2, 120, 58), (3, 580, 58), (5, 500, 404)):
+        s.dot(x, y, PRIME[p], 17)
+        s.text(x, y + 6, p, '#fff', bold=True, size=17)
+    return s
 
 
-def card(x, y, n, s=1.0, c=PAPER):
-    return f'<g transform="translate({x} {y}) scale({s})"><rect x="-19" y="-14" width="38" height="28" rx="3" fill="{c}" stroke="{INK}" stroke-width="1.6"/>'+text(0, 7, n, 20, INK, 'middle', 'font-weight="700"')+'</g>'
+def rest(t, num):
+    s = Sheet(700, 262)
+    for i, c in enumerate((7, 4, 6, 30)):
+        x0, y = 66 + 165 * i, lambda v: 104 - 42 * v
+        for v in (-2, -1, 0, 1):
+            s.line(x0, y(v), x0 + 118, y(v), INK if v == 0 else PALE, 2 if v == 0 else 1.3)
+            if i == 0:
+                s.text(x0 - 16, y(v) + 5, num(v), at='end', size=15)
+        pts = [(x0 + 14 + 30 * k, y(v)) for k, v in enumerate(balance(c))]
+        s.curve(pts, ORANGE if balance(c)[-1] == 0 else BLUE, 3)
+        for k, (a, b) in enumerate(pts):
+            s.dot(a, b, ORANGE if balance(c)[-1] == 0 else BLUE, 6)
+            s.text(a, 214, k, GREY, size=14)
+        s.text(x0 + 59, 32, f"{t['card']} {c}", bold=True)
+    s.text(372, 246, t['rounds'], GREY, size=15)
+    return s
 
 
-def coin(x, y, s, r=15):
-    c = {'+': GOLD, '-': BLUE}[s]
-    g = f'<circle cx="{x}" cy="{y}" r="{r}" fill="{c}" stroke="{INK}" stroke-width="1.8"/>'+line(x-r*.5, y, x+r*.5, y, PAPER, 3.6)
-    return g+(line(x, y-r*.5, x, y+r*.5, PAPER, 3.6) if s == '+' else '')
+def pairs(t, num):
+    s = Sheet(700, 250)
+    s.text(158, 72, t['without'], at='end', bold=True, size=15)
+    s.text(158, 192, t['withit'], at='end', bold=True, size=15)
+    for i, c in enumerate(((), (3,), (5,), (3, 5))):
+        x = 178 + 130 * i
+        for y, d in ((26, c), (146, (2, *c))):
+            s.rect(x, y, 112, 80, '#fbf6ea', WOOD, 1.8, r=8)
+            for k, p in enumerate(d):
+                hoop(s, x + 56 - 17 * (len(d) - 1) + 34 * k, y + 26, p, 14)
+            if not d:
+                s.text(x + 56, y + 31, t['nil'], GREY, size=14)
+            stamp(s, x + 56, y + 61, (-1) ** len(d), 12)
+        s.arrow(x + 40, 108, x + 40, 143, GREY, 2)
+        hoop(s, x + 68, 126, 2, 11)
+    return s
 
 
-def lady(x, y, s=1.0, look=1, arm=-30):
-    """The visitor 5040: tall, with a coat to the ground and two rows of thirty buttons."""
-    g = f'<g transform="translate({x} {y}) scale({s*look} {s})"><path d="M-14 -138 H13 L27 -4 H-25 Z" fill="#6a4a6e" stroke="#6a4a6e" stroke-width="7" stroke-linejoin="round"/></g>'+folk(x, y, 176, '#6a4a6e', '#d8d3c8', s, look, arm, 'bust bun')
-    b = ''.join(f'<circle cx="{x0+i*k:.1f}" cy="{-134+i*4.4:.1f}" r="1.7" fill="{GOLD}"/>' for x0, k in ((-3, -.1), (8, .3)) for i in range(30))
-    return g+f'<g transform="translate({x} {y}) scale({s*look} {s})">{b}</g>'
+def barrel(t, num):
+    s = Sheet(700, 292)
+    s.add(f'<circle cx="250" cy="146" r="132" fill="{BLUE}" fill-opacity=".09" stroke="{BLUE}" stroke-width="5"/>')
+    s.add('<circle cx="298" cy="150" r="68" fill="#7b3fa0" fill-opacity=".13" stroke="#7b3fa0" stroke-width="5" stroke-dasharray="10 5"/>')
+    for n, x, y in ((2, 200, 62), (6, 164, 112), (10, 164, 168), (14, 202, 220), (4, 278, 130), (8, 318, 130), (12, 278, 172), (16, 318, 172)):
+        tag(s, x, y, n)
+    for i, n in enumerate((1, 3, 5, 7, 9, 11, 13, 15)):
+        tag(s, 556 + 36 * (i % 4), 128 + 36 * (i // 4), n)
+    s.line(338, 46, 430, 34, BLUE, 1.6)
+    s.text(438, 39, t['two'], '#1f4f8f', 'start', bold=True)
+    s.line(357, 118, 430, 88, '#7b3fa0', 1.6)
+    s.text(438, 92, t['four'], '#5f2d80', 'start', bold=True)
+    return s
 
 
-def queue():
-    b = [f'<rect width="760" height="420" fill="{WALL}"/><rect y="350" width="760" height="70" fill="{STONE}"/><rect y="0" width="760" height="24" fill="{WOOD}"/>']
-    b.append('<path d="M470 116 V34 Q470 28 478 28 H716 Q724 28 724 36 V250" fill="none" stroke="#a8492e" stroke-width="3"/>'+stamp(470, 186, 1.05))
-    b.append(f'<rect x="24" y="44" width="172" height="58" rx="6" fill="{PAPER}" stroke="{WOOD}" stroke-width="6"/>'+text(110, 84, 5040, 32, INK, 'middle', 'font-weight="700"'))
-    b.append(registrar(646, 404, 1.36, 1, 6)+table(712, 292, 84, 116)+f'<path d="M682 290 l6 -34 h54 l-6 34 Z" fill="#fff6dd" stroke="{INK}" stroke-width="1.8"/>')
-    b.append(f'<g>{folk(38, 398, 140, "#4d6b66", "#26211f", 1.1, 1, -50)}{tag(44, 330, 1260, .66)}</g>')
-    b.append(lady(112, 402, 1.25, 1, -36)+tag(118, 322, 5040, .74))
-    b.append(old360(204, 402, 1.22, -1, 60))
-    b.append(folk(272, 400, 136, '#55753a', '#a8492e', 1.12, 1, -50, 'skirt bun')+tag(278, 334, 40, .72))
-    b.append(folk(338, 400, 150, '#8f4331', '#3b2f28', 1.1, 1, -50)+tag(344, 326, 7, .72))
-    b.append(folk(398, 402, 74, '#c8992b', '#d9b25a', 1.34, 1, -40, 'skirt plait')+tag(402, 366, 4, .66))
-    b.append(folk(448, 402, 78, '#44678f', '#3b2f28', 1.34, 1, -30)+tag(452, 364, 2, .66))
-    b.append(folk(544, 404, 78, '#5d8a8a', '#8a5a2b', 1.5, -1, 20, 'skirt plait')+tag(544, 372, 1, .7))
-    b.append(f'<path d="M478 346 h44" stroke="{INK}" stroke-width="4" stroke-linecap="round"/>'+''.join(f'<path d="M{x} 332 h11 q0 11 -5.5 11 q-5.5 0 -5.5 -11 Z" fill="{PAPER}" stroke="{INK}" stroke-width="1.3"/>' for x in (481, 495, 509)))
-    save('1-queue.svg', 760, 420, b, 'Under a board with 5040 visitors with tags stand in a queue. A tall lady wears a coat with sixty buttons. Above them a large stamp hangs from a cord, and the cord runs down to the book of the registrar.')
+def bead(s, x, y, c, r):
+    """Blue beads are round and orange ones are square, so that one can tell them apart without the colour."""
+    if c:
+        s.rect(x - r + 1, y - r + 1, 2 * r - 2, 2 * r - 2, BEAD[c], INK, 1.2, r=2)
+    else:
+        s.dot(x, y, INK, r + .6)
+        s.dot(x, y, BEAD[c], r - .6)
 
 
-C3 = ((290, 156, BLUE), (470, 156, GOLD), (380, 296, RED))
+def six(t, num):
+    s = Sheet(700, 196)
+    for i, w in enumerate(sorted(CUTS, key=lambda w: (CUTS[w], w))):
+        x, y, k = 62 + 115 * i, 58, CUTS[w]
+        s.ring(x, y, 34, colour=GREY, width=1.6, dash='')
+        for j, c in enumerate(w):
+            a = -pi / 2 + pi * j / 2
+            bead(s, x + 34 * cos(a), y + 34 * sin(a), c, 11)
+        at = {1: 0, 2: 1, 4: 2}
+        s.text(x, 128, t['strings'][at[k]], size=14)
+        s.text(x, 149, t['turns'][at[4 // k]], size=14)
+        s.text(x, 178, f'{k} · {4 // k} = 4', bold=True, size=15)
+    return s
 
 
-def rings(b, r, cs=C3, op=.2):
-    b.append(''.join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{c}" fill-opacity="{op}" stroke="{c}" stroke-width="4"/>' for x, y, c in cs))
+def road(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road'])
+    return s
 
 
-def circles():
-    b = ['<rect width="760" height="430" fill="#ded6c2"/>'+''.join(line(i, 0, i, 430, '#cfc6b0', 2) for i in range(10, 760, 54))+''.join(line(0, i, 760, i, '#cfc6b0', 2) for i in range(26, 430, 54))]
-    rings(b, 124)
-    b.append(''.join(text(x, y, n, 34, c, 'middle', 'font-weight="700"') for x, y, n, c in ((150, 80, 2, BLUE), (610, 80, 3, '#8a6412'), (236, 396, 5, RED))))
-    pts = [(222, 116, 2), (268, 78, 4), (210, 168, 8), (262, 146, 14), (538, 116, 3), (492, 78, 9), (550, 168, 21), (352, 370, 5), (410, 382, 25), (380, 338, 35)]
-    pts += [(380, 86, 6), (380, 126, 12), (302, 226, 10), (331, 258, 20), (458, 226, 15), (429, 258, 45)]
-    pts += [(76, 180, 1), (110, 280, 7), (60, 350, 11), (650, 220, 13), (690, 320, 17), (610, 372, 49)]
-    b.append(''.join(card(x, y, n) for x, y, n in pts)+card(380, 196, 30, 1.3, '#ffd76a'))
-    save('2-circles.svg', 760, 430, b, 'Three circles for 2, 3 and 5 on the tiles, with cards. 6 and 12 lie in two circles, 10 and 20 in two, 15 and 45 in two, and 30 in all three. The cards 1, 7, 11, 13, 17 and 49 lie outside.')
+def draw(lang, t, num):
+    for n, (picture, title) in enumerate(zip((heaps, thirty, rest, pairs, barrel, six, road), t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
 
 
-def box():
-    at = {1: (380, 392), 2: (190, 286), 3: (380, 286), 5: (570, 286), 6: (190, 166), 10: (380, 166), 15: (570, 166), 30: (380, 58)}
-    b = [f'<rect width="760" height="450" fill="{WALL}"/>']
-    for d, (x, y) in at.items():
-        for e, (u, v) in at.items():
-            if e > d and e % d == 0 and e//d in (2, 3, 5): b.append(line(x, y, u, v, {2: BLUE, 3: GOLD, 5: RED}[e//d], 5))
-    for d, (x, y) in at.items():
-        s = '+' if d in (1, 6, 10, 15) else '-'
-        b.append(f'<rect x="{x-80}" y="{y-25}" width="160" height="50" rx="8" fill="{PAPER}" stroke="{INK}" stroke-width="2"/>'+text(x-52, y+8, d, 24, INK, 'middle', 'font-weight="700"')+coin(x-8, y, s, 14)+text(x+68, y+8, 360//d, 24, {'+': '#8a6412', '-': '#44678f'}[s], 'end', 'font-weight="700"'))
-    save('3-box.svg', 760, 450, b, 'The numbers 1, 2, 3, 5, 6, 10, 15 and 30 as the corners of a box. Beside each stands plus or minus and the number of cards: 360, 180, 120, 72, 60, 36, 24 and 12.')
-
-
-def down():
-    b = [f'<rect width="760" height="420" fill="{WALL}"/><rect y="350" width="760" height="70" fill="{STONE}"/><rect y="0" width="760" height="22" fill="{WOOD}"/>']
-    b.append(f'<clipPath id="w"><rect x="40" y="52" width="250" height="196"/></clipPath><g clip-path="url(#w)"><rect x="40" y="52" width="250" height="196" fill="#fbe3b8"/><circle cx="92" cy="146" r="20" fill="#f6c667"/><path d="M20 248 Q90 150 190 166 T330 226 V260 H20 Z" fill="{HILL2}"/><path d="M20 260 Q110 206 200 226 T330 214 V260 Z" fill="{HILL}"/>')
-    b.append(f'<path d="M186 172 V106 H232 V172 Z" fill="{STONE}" stroke="{INK}" stroke-width="2"/><path d="M178 106 L209 74 L240 106 Z" fill="#a8492e" stroke="{INK}" stroke-width="2"/><path d="M196 146 q3 -4 3 -14 q0 -12 10 -12 q10 0 10 12 q0 10 3 14 Z" fill="{GOLD}" stroke="{INK}" stroke-width="1.6" transform="rotate(14 209 122)"/><path d="M168 118 q-7 12 0 24 M157 112 q-11 18 0 36 M250 118 q7 12 0 24 M261 112 q11 18 0 36" fill="none" stroke="{RED}" stroke-width="2.6" stroke-linecap="round"/></g>')
-    b.append(f'<rect x="40" y="52" width="250" height="196" fill="none" stroke="{WOOD}" stroke-width="9"/><rect x="32" y="248" width="266" height="11" fill="{WOOD}" stroke="{INK}" stroke-width="1"/>')
-    for x in (8, 296): b.append(f'<rect x="{x}" y="48" width="26" height="204" fill="#55705f" stroke="{INK}" stroke-width="1.6"/>'+''.join(line(x+4, 60+i*13, x+22, 60+i*13, '#3f5548', 2.2) for i in range(14)))
-    b.append(f'<path d="M298 266 q18 40 -6 84 h34 q14 -46 -4 -84 Z" fill="#a9a59b" stroke="{INK}" stroke-width="1.2"/>')
-    b.append(person('alice', 372, 404, 1.36, -1, 30)+person('oliver', 706, 404, 1.38, -1, 30))
-    b.append(table(552, 300, 220, 104)+f'<path d="M470 298 L488 246 H622 L638 298 Z" fill="{PAPER}" stroke="{INK}" stroke-width="2"/>')
-    b.append('<path d="M506 288 L514 256 H556 L554 288 Z M566 288 L567 270 H588 L590 288 Z" fill="#9db9d9" stroke="#44678f" stroke-width="2.6"/>')
-    b.append('<path d="M560 96 V22" stroke="#a8492e" stroke-width="3"/>'+stamp(560, 186, 1.1)+cat(440, 402, .9))
-    b.append(f'<circle cx="672" cy="96" r="40" fill="{PAPER}" stroke="{WOOD}" stroke-width="6"/><path d="M672 96 V66 M672 96 V118" stroke="{INK}" stroke-width="4" stroke-linecap="round"/>')
-    save('4-stamp.svg', 760, 420, b, 'The clock shows six. A stamp on a cord hangs just above a paper, and on the paper are a large square and a small square. The window is open, and on the next hill a bell rings. Alice listens, and Oliver looks at the paper.')
-
-
-def still():
-    b = [f'<rect width="360" height="250" fill="{WALL}"/>']
-    rings(b, 72, ((112, 88, BLUE), (208, 88, GOLD), (160, 168, RED)), .22)
-    for x, y, t, c in ((84, 76, 0, INK), (236, 76, 0, INK), (160, 208, 0, INK), (160, 66, 1, RED), (108, 142, 1, RED), (212, 142, 1, RED), (160, 118, '?', RED), (30, 226, 1, INK)): b.append(text(x, y+9, t, 27, c, 'middle', 'font-weight="700"'))
-    b.append('<path d="M310 74 V0" stroke="#a8492e" stroke-width="3"/>'+stamp(310, 150, .84)+f'<rect x="272" y="196" width="76" height="34" fill="{PAPER}" stroke="{INK}" stroke-width="1.6"/>')
-    save('play-still.svg', 360, 250, b, 'Three circles with small numbers in their parts and a question mark in the middle. Beside them a stamp hangs above a paper.')
-
-
-queue()
-circles()
-box()
-down()
-still()
+both(draw, TEXT)
