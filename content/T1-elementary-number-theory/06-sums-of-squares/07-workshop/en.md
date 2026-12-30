@@ -44,7 +44,7 @@ Watch out at $32$. Whoever puts down the largest floor first lays $25+4+1+1+1$, 
 
 ### Second experiment: the walk of the windmills
 
-For this you need squared paper, or $29$ sugar cubes and a table that nobody bumps into. In tale 6.2 there were two dances for windmills. In the first one, each sail makes a quarter turn at its corner. In the second one, all tiles stay where they are, and you find the other mill with the same outline. Take care: in the new mill the sails sometimes go round the other way, as in a mirror. With $17$ tiles this happens between $(3,2,1)$ and $(1,2,2)$, on the right of Figure 2. A mill and its mirror image count as one mill, so this is allowed.
+For this you need squared paper, or $29$ sugar cubes and a table that nobody bumps into. In tale 6.2 there were two dances for windmills. In the first one, each sail makes a quarter turn at its corner. In the second one, all tiles stay where they are, and you find the other mill with the same outline. Take care: in the new mill the sails sometimes go round the other way, as in a mirror. With $17$ tiles this happens between $(3,2,1)$ and $(1,2,2)$, as Figure 5 of tale 6.2 shows. A mill and its mirror image count as one mill, so this is allowed.
 
 Begin at the cross, the mill with the middle $1$ and sails that are one tile wide. *Get from there to a mill with square sails.* Below there are eight loads. For two of them it cannot be done. Which two? Guess before you begin, and guess too how many dances you will need for $41$.
 

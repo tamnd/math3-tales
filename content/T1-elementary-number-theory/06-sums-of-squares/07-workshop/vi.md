@@ -44,7 +44,7 @@ Hãy cẩn thận với $32$. Ai xếp sàn to nhất trước thì sẽ đượ
 
 ### Thí nghiệm thứ hai: chuyến đi của những cối xay gió
 
-Bạn cần giấy kẻ ô vuông, hoặc $29$ viên đường và một cái bàn không ai va vào. Ở truyện 6.2, cối xay gió có hai điệu nhảy. Trong điệu thứ nhất, mỗi cánh xoay một phần tư vòng quanh góc của nó. Trong điệu thứ hai, mọi viên gạch nằm yên, và bạn tìm chiếc cối xay kia có cùng đường viền. Hãy để ý: ở cối mới, có khi các cánh xoay theo chiều ngược lại, như soi gương. Với $17$ viên, chuyện ấy xảy ra giữa $(3,2,1)$ và $(1,2,2)$, ở bên phải Hình 2. Một chiếc cối và ảnh của nó trong gương được tính là một chiếc, nên như thế vẫn đúng luật.
+Bạn cần giấy kẻ ô vuông, hoặc $29$ viên đường và một cái bàn không ai va vào. Ở truyện 6.2, cối xay gió có hai điệu nhảy. Trong điệu thứ nhất, mỗi cánh xoay một phần tư vòng quanh góc của nó. Trong điệu thứ hai, mọi viên gạch nằm yên, và bạn tìm chiếc cối xay kia có cùng đường viền. Hãy để ý: ở cối mới, có khi các cánh xoay theo chiều ngược lại, như soi gương. Với $17$ viên, chuyện ấy xảy ra giữa $(3,2,1)$ và $(1,2,2)$, như Hình 5 của truyện 6.2 cho thấy. Một chiếc cối và ảnh của nó trong gương được tính là một chiếc, nên như thế vẫn đúng luật.
 
 Hãy bắt đầu từ hình chữ thập, tức là cối xay có sàn giữa $1$ viên và các cánh rộng một viên. *Hãy đi từ đó đến một cối xay có cánh vuông.* Dưới đây có tám xe gạch. Có hai xe đi mãi cũng không tới. Hai xe nào? Hãy đoán trước khi bắt đầu, và đoán luôn xem với $41$ thì cần bao nhiêu lần nhảy.
 
