@@ -95,7 +95,9 @@ The clerk of the parcels wants this in his own way, on its side. May he turn eac
 
 $$(CK)^{\mathsf T}=K^{\mathsf T}C^{\mathsf T}$$
 
-and the reason is in each single number. The 25 comes from the row "price" of $C$ and the column "large" of $K$. In a product the rows come from the left table and the columns from the right one. After the turn "large" is a row and "price" is a column. So the table with "large" must stand on the left now, and that is $K^{\mathsf T}$.
+and the reason is in each single number.
+
+Look at the 25. It comes from the row "price" of $C$ and the column "large" of $K$. In a product the rows come from the left table and the columns from the right one. After the turn "large" is a row and "price" is a column. So the table with "large" must stand on the left now, and that is $K^{\mathsf T}$.
 
 ![Figure 4. The number 25 before and after the turn. What was a row is a column, so the two tables change places.](figs/04-en.svg)
 
@@ -123,7 +125,9 @@ But one product is always symmetric, whatever table you begin with: the mirror i
 
 $$K^{\mathsf T}K=\begin{pmatrix}5&8\\8&29\end{pmatrix}$$
 
-Each number here is the dot product of two parcels. The small one with itself gives $1\cdot1+2\cdot2+0\cdot0=5$, and the small one with the large one gives $1\cdot2+2\cdot3+0\cdot4=8$. Think of a parcel as an arrow in a room. Each tin of tea is a step to the right, each bag of sugar a step forwards, and each candle a step upwards. Then 5 and 29 are the squares of the two lengths, and the 8 tells us about the angle. In Chapter 1 the cosine of an angle was the dot product divided by the two lengths. Here that is $\frac{8}{\sqrt5\,\sqrt{29}}\approx0.66$. The cosine is 1 for two arrows in the same direction and 0 for a right angle, so our two parcels lie somewhere between. If they had no goods in common, there would be 0 instead of the 8, and the arrows would stand at a right angle. So this small table keeps all lengths and angles, and we shall need it in Chapter 11, when we look for the best answer to a question that has none.
+Each number here is the dot product of two parcels. The small one with itself gives $1\cdot1+2\cdot2+0\cdot0=5$, and the small one with the large one gives $1\cdot2+2\cdot3+0\cdot4=8$. Think of a parcel as an arrow in a room. Each tin of tea is a step to the right, each bag of sugar a step forwards, and each candle a step upwards. Then 5 and 29 are the squares of the two lengths, and the 8 tells us about the angle. In Chapter 1 the cosine of an angle was the dot product divided by the two lengths. Here that is $\frac{8}{\sqrt5\,\sqrt{29}}\approx0.66$. The cosine is 1 for two arrows in the same direction and 0 for a right angle, so our two parcels lie somewhere between. If they had no goods in common, there would be 0 instead of the 8, and the arrows would stand at a right angle.
+
+So this small table keeps all lengths and angles, and we shall need it in Chapter 11, when we look for the best answer to a question that has none.
 
 ![Figure 6. The two parcels as arrows. The 5 and the 29 in the table give their lengths, and with the 8 we get the cosine of the angle between them.](figs/06-en.svg)
 

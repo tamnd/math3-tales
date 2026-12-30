@@ -23,21 +23,21 @@ TEXT = {
                 'Three matrices with three rows that differ from the identity only in the coloured numbers',
                 'Six steps: three tools, a tool is a matrix, left and right, come apart, build again, every machine with a way back']),
     'vi': dict(
-        tools=['1. đổi chỗ', '2. nhân', '3. cộng bội'], tool='đồ nghề', changed='chỗ thay đổi', machine='cỗ máy', result='kết quả',
+        tools=['1. đổi chỗ', '2. nhân', '3. cộng bội một hàng'], tool='đồ nghề', changed='chỗ thay đổi', machine='cỗ máy', result='kết quả',
         recipe=['1 × hàng 1 + 0 × hàng 2', '−1 × hàng 1 + 1 × hàng 2'], left='bên trái: hàng', right='bên phải: cột',
         steps=['hàng 2 − hàng 1', 'hàng 1 − hàng 2', '½ hàng 1'], house=['ngôi nhà', 'rộng gấp đôi', 'trượt sang phải', 'trượt lên trên'],
         minus='hàng 2 − 2 × hàng 1', good='tháo được', bad='hàng toàn số 0',
-        big=['hàng 1 và hàng 3', 'đổi chỗ', '4 lần hàng 2', '', 'hàng 3 trừ', '2 lần hàng 1'],
-        road=[('Ba món đồ nghề', 'đổi chỗ, nhân, cộng'), ('Đồ nghề là ma trận', 'dùng lên I'), ('Trái và phải', 'hàng hay cột'),
-              ('Tháo ra', 'chỉ còn lại I'), ('Lắp lại', 'tháo sau lắp trước'), ('Mọi cỗ máy', 'có đường về')],
+        big=['hàng 1 và hàng 3', 'đổi chỗ', 'hàng 2 nhân 4', '', 'hàng 3 trừ', '2 lần hàng 1'],
+        road=[('Ba món đồ nghề', 'đổi chỗ, nhân, cộng'), ('Đồ nghề là ma trận', 'làm với I'), ('Trái và phải', 'hàng hay cột'),
+              ('Tháo ra', 'chỉ còn lại I'), ('Lắp lại', 'tháo sau lắp trước'), ('Máy có đường về', 'đều lắp được')],
         titles=['Chiếc hộp mở có ba ma trận nhỏ: đổi chỗ, nhân, cộng bội',
-                'Các hàng của món đồ nghề, 1, 0 và -1, 1, cho biết cách pha các hàng của cỗ máy',
+                'Các hàng của món đồ nghề, 1, 0 và -1, 1, cho biết cách trộn các hàng của cỗ máy',
                 'Món đồ ở bên trái làm đổi một hàng của cỗ máy, ở bên phải làm đổi một cột',
                 'Cỗ máy 2, 1, 2, 2 trở thành ma trận đơn vị sau ba bước',
                 'Ngôi nhà, rộng gấp đôi, rồi trượt sang phải, rồi trượt lên trên',
                 'Một cỗ máy tháo được đến ma trận đơn vị, còn máy ép thì ra một hàng toàn số 0',
                 'Ba ma trận ba hàng chỉ khác ma trận đơn vị ở những số được tô màu',
-                'Sáu bước: ba món đồ nghề, đồ nghề là ma trận, trái và phải, tháo ra, lắp lại, mọi cỗ máy có đường về']),
+                'Sáu bước: ba món đồ nghề, đồ nghề là ma trận, trái và phải, tháo ra, lắp lại, máy có đường về đều lắp được']),
 }
 
 
@@ -111,8 +111,8 @@ def apart(t, num):
             s.arrow(x + 104, 118, x + 172, 118, INK, 2.5)
             s.text(x + 138, 40, f'E{"₁₂₃"[n]}', BLUE, bold=True, size=18)
             s.text(x + 138, 60, t['steps'][n], size=14)
-    s.text(24 + 44, 60, 'A', bold=True, size=18)
-    s.text(24 + 558 + 44, 60, 'I', bold=True, size=18)
+    s.text(24 + 30, 60, 'A', bold=True, size=18)
+    s.text(24 + 558 + 58, 60, 'I', bold=True, size=18)
     return s
 
 

@@ -59,7 +59,7 @@ Now for the press. Oliver had a plan. The machine had no lever, so somebody had 
 | Which line had gone in with the hat.
 |
 | "Now pull us both back!" said the line on the floor.
-| "I would," said the lever, "but who?
+| "I would," said the old press, "but who?
 | For one little line is one line and no more,
 | And I'd have to make it be two."
 :::

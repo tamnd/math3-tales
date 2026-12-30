@@ -22,19 +22,19 @@ TEXT = {
                 'Two arrows with the lengths root of 5 and root of 29 and the cosine 0.66 for the angle between them',
                 'Six steps: two books, not a way back, goods and prices, a product, symmetric, K turned times K']),
     'vi': dict(
-        goods=['trà', 'đường', 'nến'], parcels=['nhỏ', 'lớn'], mirror='đường chéo chính', order='đơn hàng', things='món hàng', home='không phải (5, 2)', ask='số gói?',
-        through=['qua K', 'qua Kᵀ'], order_l='số gói', goods_l='số món hàng', price_g='giá món hàng', price_p='giá gói',
-        bill='hóa đơn: 100 đồng xu', cosine='cô-sin ≈ 0,66', both=['K', 'Kᵀ'], price='giá tiền', large='gói lớn', before='trước', after='sau khi chuyển vị', places=['làng', 'cối xay', 'bến cảng'], km='km',
+        goods=['trà', 'đường', 'nến'], parcels=['nhỏ', 'lớn'], mirror='đường chéo chính', order='đơn hàng', things='số món', home='không phải (5, 2)', ask='số gói?',
+        through=['qua K', 'qua Kᵀ'], order_l='số gói', goods_l='số món', price_g='giá món', price_p='giá gói',
+        bill='hóa đơn: 100 đồng xu', cosine='cosin ≈ 0,66', both=['K', 'Kᵀ'], price='giá tiền', large='gói lớn', before='trước', after='sau khi chuyển vị', places=['làng', 'cối xay', 'bến cảng'], km='km',
         small_a='gói nhỏ', large_a='gói lớn',
-        road=[('Hai cuốn sổ', 'hàng thành cột'), ('Không phải đường về', '41 gói nhỏ'), ('Hàng và giá', 'một hóa đơn, hai cách'),
+        road=[('Hai cuốn sổ', 'hàng thành cột'), ('Không phải đường về', '41 gói nhỏ'), ('Món và giá', 'một hóa đơn, hai cách'),
               ('Chuyển vị một tích', 'thứ tự đảo ngược'), ('Đối xứng', 'giống ảnh trong gương'), ('KᵀK', 'độ dài và góc')],
         titles=['Bảng có các hàng trà, đường, nến, và bên cạnh là bảng chuyển vị, trong đó các hàng này thành cột',
-                'Đơn hàng 5, 2 thành món hàng 9, 16, 8, rồi bảng chuyển vị cho ra 41, 98 chứ không phải 5, 2',
-                'Món hàng đi từ trái sang phải, giá tiền đi từ phải sang trái, hai hóa đơn đều là 100',
+                'Đơn hàng 5, 2 thành số món 9, 16, 8, rồi bảng chuyển vị cho ra 41, 98 chứ không phải 5, 2',
+                'Các món đi từ trái sang phải, giá tiền đi từ phải sang trái, hai hóa đơn đều là 100',
                 'Số 25 do một hàng của C nhân một cột của K, sau khi chuyển vị thì do một hàng của K chuyển vị nhân một cột của C chuyển vị',
                 'Tam giác đường đi dài 3, 5 và 4 ki-lô-mét cùng bảng đối xứng ghi các số ấy',
-                'Hai mũi tên có độ dài căn 5 và căn 29, cô-sin của góc ở giữa là 0,66',
-                'Sáu bước: hai cuốn sổ, không phải đường về, hàng và giá, chuyển vị một tích, đối xứng, K chuyển vị nhân K']),
+                'Hai mũi tên có độ dài căn 5 và căn 29, cosin của góc ở giữa là 0,66',
+                'Sáu bước: hai cuốn sổ, không phải đường về, món và giá, chuyển vị một tích, đối xứng, K chuyển vị nhân K']),
 }
 
 
@@ -154,10 +154,10 @@ def roads(t, num):
         s.text(x + dx, y + dy, f'{num(ROADS[i][j])} {t["km"]}', colour, bold=True, size=16)
     x, y = 458, 72
     colour = {frozenset((i, j)): k for i, j, k in pairs}
-    s.matrix(x, y, words(ROADS, num), 54, 44, fill=lambda i, j: (SAND, 1) if i == j else (colour[frozenset((i, j))], .32))
-    slant(s, x, y, (33, 27), (59, 49), 3, 182)
+    s.matrix(x, y, words(ROADS, num), 62, 44, fill=lambda i, j: (SAND, 1) if i == j else (colour[frozenset((i, j))], .32))
+    slant(s, x, y, (37, 27), (67, 49), 3, 206)
     for i, word in enumerate(t['places']):
-        s.text(x + 34 + i * 59, y - 18, word, size=14)
+        s.text(x + 38 + i * 67, y - 18, word, size=14)
         s.text(x - 14, y + 28 + i * 49, word, at='end', size=14)
     return s
 
