@@ -47,7 +47,7 @@ The question of the chapter: which spaces have a ruler that fits their open sets
 | 10.1 | An empty box that eleven customers brought back | Two stones in a matchbox lose a letter because of a ruler | What can one measure with, if a city has open sets and no distance? |
 | 10.2 | A drawer that opens only if one pulls the one below it | A porter carries infinitely many paintings under one arm | Can one ruler serve a whole palace, when each room has its own? |
 | 10.3 | A note from Bernard the librarian, who wants one ruler for a palace | A clock with a wrong hand that nobody notices for forty years | How can infinitely many helpers come, so that at each door there are only a few? |
-| 10.4 | A very small fire | All the brigades of the kingdom come to one waste-paper basket | If a ruler puts the districts in order, can districts in order make a ruler? |
+| 10.4 | A small fire | All the brigades of the kingdom come to one waste-paper basket | If a ruler puts the districts in order, can districts in order make a ruler? |
 | 10.5 | A postcard from a city where nobody has a neighbour | Oliver has to hang up more paintings than there are numbers to count | Where does a walk end, if its steps come nearer and nearer? |
 
 New persons: Nagata the ruler maker is the guest of the chapter. He is invented. The history note of 10.1 says who the real Jun-iti Nagata was. Bernard sends only a note in 10.3, and the king speaks in 10.4 only through his decrees. Victor and Urysohn are only named.
