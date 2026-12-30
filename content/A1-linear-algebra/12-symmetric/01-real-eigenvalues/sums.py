@@ -1,55 +1,58 @@
-"""Every number of A1 12.1 that a reader can check."""
-from math import isqrt, sqrt
+"""The numbers of A1 12.1: two teapots on springs, three pushes, a quarter turn, and one pair of arrows multiplied twice."""
+from cmath import sqrt as csqrt
+from math import acos, degrees, hypot
 
-K = ((2, -1), (-1, 2))
+K = [[2, -1], [-1, 2]]  # the force on each cart, for one step of each cart
+TURN = [[0, -1], [1, 0]]
+B = [[2, 1], [0, 1]]  # real eigenvalues, and not symmetric
+A3 = [[3, 2, 1], [2, 5, 4], [1, 4, 7]]
+PUSHES = [(1, 0), (0, 1), (2, 1), (1, 1), (1, -1)]
+X, Y = (1, 2), (3, 1)  # the pair of arrows of the rule
 
 
-def run(m, v):
+def times(m, v):
     return tuple(sum(a * b for a, b in zip(row, v, strict=True)) for row in m)
 
 
-def dot(v, w):
-    return sum(a * b for a, b in zip(v, w, strict=True))
+def dot(a, b):
+    return sum(p * q for p, q in zip(a, b, strict=True))
 
 
-# the two measurements, and the two roads of the boards
-assert run(K, (1, 0)) == (2, -1) and run(K, (0, 1)) == (-1, 2)
-assert run(K, (1, 1)) == (1, 1) and run(K, (1, -1)) == (3, -3)
-assert dot((1, 1), (1, -1)) == 0
-for lam in (1, 3):
-    assert (2 - lam) ** 2 - 1 == 0
-
-# the weathervane of 8.6: its square is minus one
-R = ((0, -1), (1, 0))
-assert run(R, run(R, (1, 0))) == (-1, 0)
+def turned(m):
+    return [list(r) for r in zip(*m, strict=True)]
 
 
-# under the root: (a - c)^2 + 4 b^2
-def under(a, b, c):
-    return (a - c) ** 2 + 4 * b * b
+def eigenvalues(m):
+    (a, b), (c, d) = m
+    root = csqrt((a + d) ** 2 - 4 * (a * d - b * c))
+    return ((a + d - root) / 2, (a + d + root) / 2)
 
 
-assert under(2, -1, 2) == 4 and under(3, 0, 7) == 16 and under(1, 5, 1) == 100 and under(6, 2, 1) == 41
-assert all(under(a, b, c) >= 0 for a in range(-9, 10) for b in range(-9, 10) for c in range(-9, 10))
-assert all(under(a, b, c) > 0 or (a == c and b == 0) for a in range(-9, 10) for b in range(-9, 10) for c in range(-9, 10))
-assert (0 - 0) ** 2 + 4 * (-1) * 1 == -4  # the weathervane
+def springs(x1, x2):
+    """The three springs: the wall, the middle and the other wall. Each pulls with 1 for each step."""
+    return (x1 + (x1 - x2), x2 + (x2 - x1))
 
-# the exchange: the pull of one page along the way of the other
-x, y = (3, 1), (1, 2)
-assert run(K, x) == (5, -1) and run(K, y) == (0, 3)
-assert dot(run(K, x), y) == 5 * 1 - 1 * 2 == 3 and dot(x, run(K, y)) == 3 * 0 + 1 * 3 == 3
-# a machine with unequal corners does not keep this rule
-U = ((2, 1), (0, 1))
-assert dot(run(U, x), y) != dot(x, run(U, y))
-assert run(U, (1, 0)) == (2, 0) and run(U, (1, -1)) == (1, -1)
-assert abs(dot((1, 0), (1, -1)) / sqrt(2) - sqrt(0.5)) < 1e-12  # 45 degrees
 
-# the puzzles
-A = ((1, 3), (3, 1))
-assert run(A, (1, 1)) == (4, 4) and run(A, (1, -1)) == (-2, 2)
-B = ((5, 2), (2, 2))
-assert run(B, (2, 1)) == (12, 6) and run(B, (1, -2)) == (1, -2) and dot((2, 1), (1, -2)) == 0
-assert under(5, 2, 2) == 25 == isqrt(25) ** 2
-a = 0  # (1,2,2) and (2,a,-1) are square to each other when 2 + 2a - 2 = 0
-assert dot((1, 2, 2), (2, a, -1)) == 0
-assert (1 - 1) ** 2 + 4 * 4 * 1 == 16 and (1 - 1) ** 2 + 4 * (-4) * 1 == -16
+if __name__ == '__main__':
+    assert all(times(K, p) == springs(*p) for p in PUSHES)
+    assert [times(K, p) for p in PUSHES] == [(2, -1), (-1, 2), (3, 0), (1, 1), (3, -3)]
+    assert turned(K) == K and turned(A3) == A3 and turned(B) != B and turned(TURN) != TURN
+    assert eigenvalues(K) == (1, 3) and eigenvalues(TURN) == (-1j, 1j) and eigenvalues(B) == (1, 2)
+    assert dot((1, 1), (1, -1)) == 0
+    # the rule: the matrix changes sides
+    assert times(K, X) == (0, 3) and times(K, Y) == (5, -1)
+    assert dot(times(K, X), Y) == dot(X, times(K, Y)) == 3
+    assert times(B, X) == (4, 2) and times(B, Y) == (7, 1)
+    assert dot(times(B, X), Y) == 14 and dot(X, times(B, Y)) == 9
+    # the machine B: directions (1, 0) and (1, -1), and 45 degrees between their lines
+    assert times(B, (1, 0)) == (2, 0) and times(B, (1, -1)) == (1, -1)
+    assert round(degrees(acos(1 / hypot(1, -1)))) == 45
+    # the quarter turn has the eigenvalue i, and with -i in place of i the eigenvalue -i
+    assert times(TURN, (1, -1j)) == (1j, 1) == (1j * 1, 1j * -1j) and times(TURN, (1, 1j)) == (-1j, 1) == (-1j * 1, -1j * 1j)
+    # one piece of the rule: the -1 meets the 2 of x and the 3 of y on both sides
+    assert K[0][1] * X[1] * Y[0] == X[1] * K[1][0] * Y[0] == -6
+    # a number with an i, times its mirror image
+    assert (2 + 3j) * (2 - 3j) == 13
+    # think about it
+    assert eigenvalues([[1, 4], [4, 1]]) == (-3, 5) and dot(times([[1, 4], [4, 1]], (1, 1)), (1, -1)) == 0
+    print('ok')

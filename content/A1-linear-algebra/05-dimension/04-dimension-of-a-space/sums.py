@@ -1,68 +1,45 @@
-"""Every number of A1 5.4 that a reader can check. The hill keys have eight teeth; Oliver writes only the last three."""
+"""The numbers of A1 5.4: the price list, the roof, the curves with three handles and the shortcut."""
 from fractions import Fraction as F
-from itertools import permutations, product
 
-H1, H2, H3 = (1, 3, 0, 2, 1, 1, 0, 0), (1, 3, 0, 2, 1, 0, 1, 0), (-1, -3, 0, -2, -1, 0, 0, 1)   # crossing, field, balloon shed
-HENRY, SILVER = (0, 0, 0, 0, 0, 1, 1, 1), (1, 3, 0, 2, 1, 0, 0, 0)
+ROOF = ((2, 0, 1), (0, 2, 1))   # two arrows on the roof: east, north, up
+LONG = (17, -4)                  # the clever key of the rival
+HANDLES = (1, F(-1), F(1, 2))    # a, b, c of the first curve in the picture
 
 
 def rank(rows):
-    M, r = [[F(x) for x in row] for row in rows], 0
-    for c in range(len(M[0]) if M else 0):
-        p = next((i for i in range(r, len(M)) if M[i][c]), None)
-        if p is None: continue
-        M[r], M[p] = M[p], M[r]
-        for i in range(r + 1, len(M)):
-            f = M[i][c] / M[r][c]
-            M[i] = [x - f * y for x, y in zip(M[i], M[r], strict=True)]
+    rows, r = [[F(x) for x in row] for row in rows], 0
+    for j in range(len(rows[0]) if rows else 0):
+        p = next((i for i in range(r, len(rows)) if rows[i][j]), None)
+        if p is None:
+            continue
+        rows[r], rows[p] = rows[p], rows[r]
+        for i in range(r + 1, len(rows)):
+            k = rows[i][j] / rows[r][j]
+            rows[i] = [x - k * y for x, y in zip(rows[i], rows[r], strict=True)]
         r += 1
     return r
 
 
-def mix(a, b, c):
-    return tuple(a * x + b * y + c * z for x, y, z in zip(H1, H2, H3, strict=True))
+def roof(x, y):
+    """The height of the roof above the point (x, y)."""
+    return F(x + y, 2)
 
 
-# the velvet keeps the same number in each order
-def velvet(keys):
-    box = []
-    for k in keys:
-        if rank([*box, k]) > len(box): box.append(k)
-    return len(box)
+def curve(x, a, b, c):
+    return a + b * x + c * x * x
 
 
-assert [rank([H1]), rank([H1, H2]), rank([H1, H2, H3]), rank([H1, H2, H3, HENRY])] == [1, 2, 3, 4]
-field = [mix(a, b, 0) for a, b in ((1, 0), (0, 1), (1, 1), (2, -1), (3, 1))]
-assert {velvet(p) for p in permutations(field)} == {2}
-shed = [mix(*t) for t in ((1, 0, 0), (0, 1, 0), (0, 0, 1), (1, 1, 0), (1, 0, 1), (1, 1, 1))]
-assert {velvet(p) for p in permutations(shed)} == {3}
-# in the railway, the field and the shed the front teeth go along with the back ones
-tune = (1, 3, 0, 2, 1)
-for a, b, c in product(range(-3, 4), repeat=3): assert mix(a, b, c)[:5] == tuple((a + b - c) * t for t in tune)
-# Henry: the back three say (1, 1, 1), but the front bolts are at 1, 3, 0, 2, 1
-assert mix(1, 1, 1) == (1, 3, 0, 2, 1, 1, 1, 1) != HENRY
-assert tuple(x - y for x, y in zip(mix(1, 1, 1), HENRY, strict=True)) == SILVER
-assert 2 + 3 + 4 == 9 and 28 == 1 + 9 + 17 + 1
-assert (100 * 100, 1920 * 1080 * 3) == (10_000, 6_220_800)
-# the game: a table of 3 by 3 whose rows and columns make nought; a field is free if the others do not fix it
-lines = [[int(i // 3 == r) for i in range(9)] for r in range(3)] + [[int(i % 3 == c) for i in range(9)] for c in range(3)]
-unit = [[int(i == j) for i in range(9)] for j in range(9)]
-
-
-def play(order):
-    rows, n = list(lines), 0
-    for i in order:
-        if rank([*rows, unit[i]]) > rank(rows): rows.append(unit[i]); n += 1
-    return n
-
-
-assert 9 - rank(lines) == 4
-assert {play(p) for k, p in enumerate(permutations(range(9))) if k % 1777 == 0} == {4}       # each game has four free fields
-T = ((2, 3, -5), (-1, 4, -3), (-1, -7, 8))                   # the table of the picture
-assert all(sum(r) == 0 for r in T) and all(sum(c) == 0 for c in zip(*T, strict=True))
-U = ((4, -6, 2), (1, 5, -6), (-5, 1, 4))
-assert all(sum(r) == 0 for r in U) and all(sum(c) == 0 for c in zip(*U, strict=True))
-for free in ((0, 1, 3, 4), (0, 4, 7, 8)): assert rank([*lines, *(unit[i] for i in free)]) == 9    # the bright fields fix the grey ones
-# puzzles: tables of 2 by 3; symmetric tables of 2 by 2; 4 numbers with sum nought
-assert (2 * 3, 3, 4 - 1) == (6, 3, 3)
-print('ok')
+if __name__ == '__main__':
+    assert rank([LONG]) == 1 and rank([LONG, (1, 0)]) == 2 and rank([LONG, (1, 0), (0, 1)]) == 2
+    # the roof z = (x + y)/2: the height has no choice, and the two arrows reach each point of it
+    p, q = ROOF
+    assert all(p[2] * F(x, 2) + q[2] * F(y, 2) == roof(x, y) for x in range(-6, 7) for y in range(-6, 7))
+    assert rank(ROOF) == 2 and roof(3, 1) == 2
+    # polynomials: a + bx + cx^2 with p(1) = 0 is b(x - 1) + c(x^2 - 1)
+    assert all(curve(x, -b - c, b, c) == b * (x - 1) + c * (x * x - 1) for x in range(-3, 4) for b in range(-3, 4) for c in range(-3, 4))
+    # 1, x - 1, (x - 1)^2 as lists of three numbers
+    assert rank([(1, 0, 0), (-1, 1, 0), (1, -2, 1)]) == 3
+    # symmetric matrices of size 3: the places on and above the diagonal
+    assert sum(1 for i in range(3) for j in range(3) if i <= j) == 6
+    assert len(range(0, 11)) == 11 and 10 * 10 == 100 and 1920 * 1080 * 3 == 6_220_800
+    print('ok')

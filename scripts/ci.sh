@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# The checks of math3-tales. CI runs this script, and each author runs it before a pull request.
+# The checks of math3-tales. Each author runs this script before a pull request, and CI runs it again after the merge.
 #
 # Usage: scripts/ci.sh [--build]
 #   --build   also make the web edition and open each play in Chrome (needs pandoc and Chrome)

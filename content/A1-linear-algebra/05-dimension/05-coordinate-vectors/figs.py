@@ -1,98 +1,221 @@
-"""The pictures of A1 5.5. The maps, the list and the curve are drawn from the numbers of sums.py."""
-from kit import BLUE, GOLD, GREEN, INK, PAPER, RED, SOFT, arrow, line, person, save, text
+"""The pictures of A1 5.5, drawn from the numbers in sums.py."""
+from math import hypot
 
-BRASS, VELVET = '#d3a63c', '#a3243b'
-THOMAS = ('officer', {'coat': '#2f5a86', 'hair': '#b9b4a8'})
+from sheet import BLUE, INK, ORANGE, PALE, SAND, Plane, Sheet, both
+from sums import BASIS, C1, C2, HOUSE, POLY, value
 
-
-def house(x, y, h, wall='#e6c79a'):
-    """A house whose door stands on (x, y)."""
-    w = h*.85
-    return (f'<rect x="{x-w/2:.1f}" y="{y-h*.62:.1f}" width="{w:.1f}" height="{h*.62:.1f}" fill="{wall}" stroke="{INK}" stroke-width="1.6"/>'
-            f'<polygon points="{x-w*.62:.1f},{y-h*.6:.1f} {x:.1f},{y-h:.1f} {x+w*.62:.1f},{y-h*.6:.1f}" fill="#a8492e" stroke="{INK}" stroke-width="1.6"/>'
-            f'<rect x="{x-w*.14:.1f}" y="{y-h*.4:.1f}" width="{w*.28:.1f}" height="{h*.4:.1f}" fill="{GREEN}"/>')
-
-
-def duck(x, y, s=1, d=1):
-    return (f'<g transform="translate({x} {y}) scale({s*d} {s})"><path d="M-22 0 C-24 14 18 16 22 2 C16 -4 12 -2 6 -4 C-4 -8 -14 -2 -26 -8 Z" fill="#f4efe2" stroke="{INK}" stroke-width="1.8"/>'
-            f'<circle cx="17" cy="-14" r="9" fill="#4f7d63" stroke="{INK}" stroke-width="1.8"/><path d="M25 -15 l12 3 l-12 4 Z" fill="#e0962f"/><circle cx="20" cy="-16" r="1.7" fill="{PAPER}"/><path d="M-10 0 C-2 8 6 6 10 0" fill="none" stroke="{INK}" stroke-width="1.5"/></g>')
-
-
-# ---- 1: the pond at night
-b = ['<rect width="760" height="400" fill="#33455c"/><circle cx="630" cy="70" r="30" fill="#f6ebc4"/><circle cx="643" cy="62" r="26" fill="#33455c"/>']
-b += [f'<circle cx="{x}" cy="{y}" r="{r}" fill="#f6ebc4"/>' for x, y, r in ((70, 60, 2), (150, 110, 1.6), (250, 46, 2.2), (330, 96, 1.5), (430, 54, 2), (520, 118, 1.7), (720, 130, 2), (560, 36, 1.5))]
-b += ['<path d="M0 220 C160 190 420 206 760 186 V400 H0 Z" fill="#53684f"/>', *(house(x, y, h, '#8f8574') for x, y, h in ((60, 214, 46), (112, 210, 40), (690, 194, 42)))]
-b += ['<ellipse cx="500" cy="318" rx="236" ry="66" fill="#6f8fa8" stroke="#3d4f42" stroke-width="5"/><path d="M590 292 q22 6 44 0 M600 304 q14 4 30 0" stroke="#f6ebc4" stroke-width="3" fill="none"/>']
-b += [f'<path d="M{x} {y} q-3 -34 {d} -58" stroke="#7f9a5c" stroke-width="4" fill="none"/><ellipse cx="{x+d}" cy="{y-62}" rx="4" ry="11" fill="#6b4a2f"/>' for x, y, d in ((700, 352, 8), (716, 344, 14), (684, 362, -4))]
-b += [duck(430, 306, 1.15, -1), duck(560, 340, 1.15, -1), '<path d="M392 318 q40 10 78 0 M520 354 q40 10 80 0" stroke="#dfe9ee" stroke-width="2" fill="none"/>']
-b += ['<ellipse cx="246" cy="372" rx="42" ry="9" fill="#6f8fa8"/>', person(THOMAS, 238, 376, 1.2, 1, -2)]
-b += [f'<path d="M278 296 h58 l-8 16 h-42 Z" fill="#c9cdd0" stroke="{INK}" stroke-width="2"/><path d="M274 297 C280 274 334 274 340 297 Z" fill="#d79a4a" stroke="{INK}" stroke-width="2"/><path d="M292 290 l6 -8 M306 288 v-9 M321 290 l-5 -8" stroke="#8a5a2b" stroke-width="2.5"/>']
-b += [f'<path d="M190 306 h30 v26 h-30 Z" fill="#8a5a2b" stroke="{INK}" stroke-width="2"/>', line(192, 306, 232, 280, '#6b4426', 4)]
-b += [f'<path d="M318 244 l46 -8 l4 26 l-46 8 Z" fill="{PAPER}" stroke="{INK}" stroke-width="1.5"/>', text(343, 260, '3, 1', 17), line(330, 270, 318, 286, '#d8cba8', 2)]
-save('1-pond.svg', 760, 400, b, 'Night at a pond with two ducks; Thomas the postman stands with one foot in the water and holds a pie, and beside it is a paper with the numbers 3, 1')
-
-# ---- 2: one house, two maps
-u = 46
-b = []
-
-
-def P(ox, oy, p):
-    return ox+u*p[0], oy-u*p[1]
+GREEN = '#398d76'
+NAVY = '#1d3f66'
+TEXT = {
+    'en': dict(
+        duke="the duke's map: 4, 1", fish="the fishermen's map: 2, 1", hall='town hall', pond='pond', door='green door',
+        right='right angle: 2½, wrong', along='along the other street: 2', herring='Herring Street, c₁', rope='Rope Street, c₂',
+        school='school', walks=['the duke: 4, 1 and 3, 0', 'the fishermen: 2, 1 and 1, 1'], low='the lowest point',
+        x='x', y='y', heads=['1 at x = 0', '1 at x = 1', '1 at x = 2'],
+        road=[('a vector v', 'a place, a picture, a polynomial'), ('a list of numbers', 'one weight for each basis vector'), ('a basis', 'streets in a certain order')],
+        forth='solve a system', back='walk along the streets', change='another basis gives another list'),
+    'vi': dict(
+        duke='bản đồ của công tước: 4, 1', fish='bản đồ của dân chài: 2, 1', hall='tòa thị chính', pond='ao', door='cửa xanh',
+        right='kẻ vuông góc: 2½, sai', along='kẻ dọc theo phố kia: 2', herring='phố Cá Trích, c₁', rope='phố Dây Chão, c₂',
+        school='trường học', walks=['công tước: 4, 1 và 3, 0', 'dân chài: 2, 1 và 1, 1'], low='điểm thấp nhất',
+        x='x', y='y', heads=['bằng 1 tại x = 0', 'bằng 1 tại x = 1', 'bằng 1 tại x = 2'],
+        road=[('một vector v', 'một chỗ, một bức ảnh, một đa thức'), ('một bộ số', 'mỗi vector cơ sở một hệ số'), ('một cơ sở', 'các phố theo thứ tự')],
+        forth='giải hệ phương trình', back='đi theo các phố', change='đổi cơ sở thì bộ số đổi theo'),
+}
+TITLES = {
+    'en': ['The town twice, with straight streets and with slanted streets, and the same green door on both maps',
+           'A slanted map with two lines from the door to the first street. The one that is parallel to the second street arrives at 2',
+           'The way from the town hall to the green door and on to the school, on both maps, and a dashed way with the same blocks in another order',
+           'The curve of the polynomial, with its lowest point at height 2 and its values 3, 6 and 11 marked',
+           'Three curves. Each one has the value 1 at one of the places 0, 1 and 2, and the value 0 at the other two',
+           'A vector and a list of numbers, with an arrow in each direction. An arrow goes from a basis below to the list'],
+    'vi': ['Thị trấn vẽ hai lần, một lần với phố thẳng, một lần với phố chéo, và cùng một cánh cửa xanh trên cả hai bản đồ',
+           'Bản đồ phố chéo với hai đường kẻ từ cánh cửa về phố thứ nhất. Đường song song với phố thứ hai gặp số 2',
+           'Đường từ tòa thị chính đến cửa xanh rồi đến trường học trên cả hai bản đồ, và một đường gạch đứt đi từng ấy dãy nhà theo thứ tự khác',
+           'Đồ thị của đa thức, có đánh dấu điểm thấp nhất ở độ cao 2 và các giá trị 3, 6, 11',
+           'Ba đường cong. Mỗi đường có giá trị 1 tại một trong ba chỗ 0, 1, 2 và giá trị 0 tại hai chỗ kia',
+           'Một vector và một bộ số, có mũi tên theo hai chiều. Từ cơ sở ở bên dưới có mũi tên đến bộ số'],
+}
 
 
-for ox in (44, 364):
-    oy = 206
-    b.append(f'<rect x="{ox-30}" y="14" width="284" height="240" rx="4" fill="{"#f3ecd9" if ox < 300 else "#ecdcb8"}" stroke="{INK}" stroke-width="2"/>')
-    if ox < 300:
-        b += [line(ox+u*i, 24, ox+u*i, 244, '#cfc5aa', 5) for i in range(6)]+[line(ox-22, oy-u*j, ox+246, oy-u*j, '#cfc5aa', 5) for j in range(4)]
-        way, c = ((0, 0), (1, 0), (2, 0), (3, 0), (4, 0), (4, 1), (4, 2)), (RED,)*4+(BLUE,)*2
-    else:
-        b.append(f'<clipPath id="map"><rect x="{ox-28}" y="16" width="280" height="236"/></clipPath><g clip-path="url(#map)">')
-        for k in range(-8, 13, 2): b += [line(*P(ox, oy, (-2, -2-k)), *P(ox, oy, (7, 7-k)), '#c9ad78', 5), line(*P(ox, oy, (-2, k+2)), *P(ox, oy, (7, k-7)), '#c9ad78', 5)]
-        b.append('</g>')
-        way, c = ((0, 0), (1, 1), (2, 2), (3, 3), (4, 2)), (GREEN,)*3+(GOLD,)
-    b.append(house(*P(ox, oy, (4, 2)), 44))
-    b += [arrow(*P(ox, oy, p), *P(ox, oy, q), k, 5, 13) for p, q, k in zip(way, way[1:], c, strict=False)]
-    b.append(f'<circle cx="{ox}" cy="{oy}" r="9" fill="{BRASS}" stroke="{INK}" stroke-width="2"/>')
-b += [text(158, 284, '(4, 2)', 24), text(478, 284, '(3, 1)', 24)]
-save('2-maps.svg', 632, 300, b, 'Two maps side by side with the same house; on the left the way goes four steps to the right and two up, on the right three steps slantwise up and one slantwise down; under them stand (4, 2) and (3, 1)')
-
-# ---- 3: the list
-LIST = ((0, 1, 1, 0, 0, 0, 0, 0), (0, 0, 1, -1, 0, 0, 0, 0), (0, 0, 0, 0, 0, 2, 0, 0), (0, 0, 0, 0, -1, 1, 1, 1), (0, 0, 0, 0, 1, 0, 0, 0))
-RUNES = ('M0 0 v-18 l10 9 M18 0 v-18 M18 -10 l10 -8 M36 0 l6 -18 l6 18 M58 0 v-18 l8 6 l-8 5', 'M0 -18 l10 18 l10 -18 M30 0 v-18 h9 M30 -9 h8 M50 -18 v18 h9', 'M0 0 l6 -18 l6 18 M3 -7 h7 M22 0 v-18 l9 18 v-18 M42 -9 l12 -9 M42 -9 l12 9 M64 0 v-18',
-         'M0 0 v-18 h10 v18 M20 -18 l10 18 M30 -18 l-10 18 M42 0 v-18 l9 9 l9 -9 v18')
-b = [f'<rect x="8" y="8" width="604" height="254" rx="10" fill="{VELVET}"/><rect x="26" y="22" width="568" height="226" rx="6" fill="#dfb95c" stroke="#8a6a24" stroke-width="3"/>']
-b += [f'<circle cx="{x}" cy="{y}" r="4" fill="#8a6a24"/>' for x in (38, 582) for y in (34, 236)]
-cols = [186+38*i for i in range(4)]+[368]+[430+38*i for i in range(3)]
-b += [line(334, 38, 334, 232, '#8a6a24', 1.5), line(400, 38, 400, 232, '#8a6a24', 1.5)]
-for j, row in enumerate(LIST):
-    y = 64+36*j+(14 if j == 4 else 0)
-    if j < 4: b.append(f'<path transform="translate(62 {y})" d="{RUNES[j]}" fill="none" stroke="#5a4316" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>')
-    b += [text(x, y, str(v).replace('-', '−'), 23, '#4a360f' if v else '#94712a') for x, v in zip(cols, row, strict=True)]
-b.append('<polygon points="{}" fill="#f4f1ea" stroke="#5a4316" stroke-width="2"/>'.format(' '.join(f'{x},{y}' for x, y in ((92, 200), (96.5, 209.8), (107.2, 211), (99.3, 218.4), (101.4, 228.9), (92, 223.6), (82.6, 228.9), (84.7, 218.4), (76.8, 211), (87.5, 209.8)))))
-save('3-list.svg', 620, 270, b, 'A brass plate under red velvet with five lines; four of them begin with signs that nobody can read, and the last one with a star; behind each stand eight numbers in groups of four, one and three, and behind the star they are 0, 0, 0, 0, then 1, then 0, 0, 0')
-
-# ---- 4: one curve, two crosses
-ux, uy, ox, oy = 62, 26, 330, 262
+def cut(p, d, xs, ys):
+    """The two ends of the line through p in the direction d inside the box, or None."""
+    lo, hi = -99.0, 99.0
+    for at, by, (a, b) in ((p[0], d[0], xs), (p[1], d[1], ys)):
+        if by:
+            u, v = sorted(((a - at) / by, (b - at) / by))
+            lo, hi = max(lo, u), min(hi, v)
+        elif not a <= at <= b:
+            return None
+    return ((p[0] + lo * d[0], p[1] + lo * d[1]), (p[0] + hi * d[0], p[1] + hi * d[1])) if hi - lo > 1e-6 else None
 
 
-def Q(x, y):
-    return ox+ux*x, oy-uy*y
+def town(s, x, y, unit, xs, ys, slanted):
+    s.rect(x, y, (xs[1] - xs[0]) * unit, (ys[1] - ys[0]) * unit, SAND, INK, r=0)
+    p = Plane(x - xs[0] * unit, y + ys[1] * unit, unit)
+    for d, e, colour in ((C1, C2, '#8fb0d9'), (C2, C1, '#e8b88f')) if slanted else (((1, 0), (0, 1), '#8fb0d9'), ((0, 1), (1, 0), '#e8b88f')):
+        for k in range(-9, 10):
+            ends = cut((k * e[0], k * e[1]), d, xs, ys)
+            if ends:
+                s.line(*p(*ends[0]), *p(*ends[1]), colour, 2)
+    return p
 
 
-b = [line(ox+ux*i, 14, ox+ux*i, 290, SOFT, 1.2) for i in range(-4, 4)]+[line(60, oy-uy*j, 540, oy-uy*j, SOFT, 1.2) for j in range(0, 10)]
-b += [arrow(*Q(-4, 0), *Q(3.2, 0), INK, 2.5, 10), arrow(*Q(0, -1), *Q(0, 9.4), INK, 2.5, 10), arrow(*Q(-4, 2), *Q(2.4, 2), RED, 2.5, 10), arrow(*Q(-1, .4), *Q(-1, 9.4), RED, 2.5, 10)]
-pts = [Q(-1+t/20, 2+(t/20)**2) for t in range(-53, 54)]
-b.append(f'<polyline points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in pts)}" fill="none" stroke="{BLUE}" stroke-width="5"/>')
-b += [f'<circle cx="{Q(-1, 2)[0]}" cy="{Q(-1, 2)[1]}" r="7" fill="{RED}" stroke="{INK}" stroke-width="2"/><circle cx="{ox}" cy="{oy}" r="6" fill="{INK}"/>']
-b += [f'<rect x="{x}" y="{y}" width="92" height="32" rx="5" fill="{PAPER}" stroke="{c}" stroke-width="2.5"/>'+text(x+46, y+23, t, 19, c) for x, y, t, c in ((432, 246, '(3, 2, 1)', INK), (86, 194, '(2, 0, 1)', RED))]
-save('4-curve.svg', 600, 300, b, 'A blue curve that has its lowest point at the middle of a red cross; a black cross lies further down on the right; at the black cross stands (3, 2, 1) and at the red one (2, 0, 1)')
+def go(s, p, a, b, colour, stop=0):
+    """An arrow from a to b. It can stop some points earlier, so that a house does not cover its tip."""
+    (x0, y0), (x1, y1) = p(*a), p(*b)
+    k = 1 - stop / hypot(x1 - x0, y1 - y0)
+    s.arrow(x0, y0, x0 + k * (x1 - x0), y0 + k * (y1 - y0), colour, 4.5, head=14)
 
-# ---- the play, standing still
-s, ox, oy = 40, 60, 180
-b = ['<rect width="420" height="250" fill="#f3ecd9"/>', *(line(20+s*i, 8, 20+s*i, 242, '#ddd3b8', 1.6) for i in range(11)), *(line(8, 20+s*j, 412, 20+s*j, '#ddd3b8', 1.6) for j in range(6))]
-b.append(house(ox+4*s, oy-2*s, 40))
-way = ((0, 0), (1, 1), (2, 2), (3, 3), (4, 2))
-b += [arrow(ox+s*p[0], oy-s*p[1], ox+s*q[0], oy-s*q[1], c, 5, 13) for p, q, c in zip(way, way[1:], (GREEN, GREEN, GREEN, GOLD), strict=False)]
-b += [f'<circle cx="{ox}" cy="{oy}" r="8" fill="{BRASS}" stroke="{INK}" stroke-width="2"/>', f'<rect x="300" y="186" width="92" height="40" rx="6" fill="{PAPER}" stroke="{INK}" stroke-width="2"/>', text(346, 214, '(3, 1)', 24)]
-save('play-still.svg', 420, 250, b, 'A map with a house; a way of three steps slantwise up and one slantwise down leads to its door, and beside it stands (3, 1)')
+
+def house(s, p, x, y):
+    a, b = p(x, y)
+    s.poly([(a - 15, b - 6), (a, b - 21), (a + 15, b - 6)], NAVY)
+    s.rect(a - 12, b - 7, 24, 18, '#fff', NAVY, 2)
+    s.rect(a - 4, b - 2, 8, 13, GREEN)
+
+
+def hall(s, p):
+    a, b = p(0, 0)
+    s.rect(a - 8, b - 8, 16, 16, NAVY)
+
+
+def tag(s, x, y, words, size=15, bold=False, at='middle'):
+    w = len(words) * size * .56 + 8
+    s.rect(x - (w / 2 if at == 'middle' else 4 if at == 'start' else w - 4), y - size, w, size + 6, '#fff', r=4, opacity=.88)
+    s.text(x, y, words, at=at, size=size, bold=bold)
+
+
+def two_maps(t, num):
+    s, xs, ys = Sheet(700, 268), (-1, 6), (-2, 3)
+    p = town(s, 14, 40, 44, xs, ys, False)
+    s.text(168, 26, t['duke'], bold=True)
+    for i in range(4):
+        go(s, p, (i, 0), (i + 1, 0), BLUE)
+    go(s, p, (4, 0), HOUSE, ORANGE, 13)
+    hall(s, p)
+    house(s, p, *HOUSE)
+    s.ring(*p(2, 1), 15, 9, colour=BLUE, width=2, dash='')
+    tag(s, p(2, 1)[0], p(2, 1)[1] - 16, t['pond'], 14)
+    tag(s, p(0, 0)[0] + 14, p(0, 0)[1] + 28, t['hall'], 14)
+    tag(s, p(4, 1)[0], p(4, 1)[1] - 28, t['door'], 14)
+    p = town(s, 378, 40, 44, xs, ys, True)
+    s.text(532, 26, t['fish'], bold=True)
+    go(s, p, (0, 0), C1, BLUE)
+    go(s, p, C1, (2, 2), BLUE)
+    go(s, p, (2, 2), HOUSE, ORANGE, 21)
+    hall(s, p)
+    house(s, p, *HOUSE)
+    tag(s, p(0, 0)[0] + 14, p(0, 0)[1] + 28, t['hall'], 14)
+    tag(s, p(4, 1)[0] + 12, p(4, 1)[1] - 28, t['door'], 14)
+    return s
+
+
+def ruler(t, num):
+    s, xs, ys = Sheet(700, 330), (-1, 6), (-1, 3.4)
+    p = town(s, 24, 16, 66, xs, ys, True)
+    s.line(*p(-1, -1), *p(3.4, 3.4), BLUE, 4)
+    s.line(*p(*HOUSE), *p(2, 2), ORANGE, 4)
+    s.line(*p(*HOUSE), *p(2.5, 2.5), INK, 2.5, dash='7 5')
+    a = .16
+    s.poly([p(2.5 - a, 2.5 - a), p(2.5, 2.5 - 2 * a), p(2.5 + a, 2.5 - a)], stroke=INK, width=1.5, closed=False)
+    for k in (1, 2):
+        s.dot(*p(k, k), BLUE, 6)
+        tag(s, p(k, k)[0] - 18, p(k, k)[1] - 6, num(k), 16, True)
+    s.dot(*p(2.5, 2.5), INK, 5)
+    hall(s, p)
+    house(s, p, *HOUSE)
+    for y, colour, words, dash in ((60, BLUE, t['herring'], None), (100, '#e8b88f', t['rope'], None), (160, ORANGE, t['along'], None), (200, INK, t['right'], '6 4')):
+        s.line(500, y - 5, 524, y - 5, colour, 4, **({'dash': dash} if dash else {}))
+        s.text(532, y, words, at='start', size=14)
+    return s
+
+
+def school(s, p, t):
+    a, b = p(7, 1)
+    s.rect(a - 14, b - 11, 28, 22, '#fff', NAVY, 2)
+    s.line(a, b - 11, a, b - 28, NAVY, 2)
+    s.poly([(a, b - 28), (a + 13, b - 23), (a, b - 18)], ORANGE)
+    tag(s, a - 10, b + 30, t['school'], 14)
+
+
+def walks(t, num):
+    s, xs, ys, u = Sheet(700, 246), (-.6, 7.8), (-1.6, 3.4), 40
+    for k, slanted in enumerate((False, True)):
+        x = 8 + k * 348
+        p = town(s, x, 38, u, xs, ys, slanted)
+        s.text(x + 4.2 * u, 25, t['walks'][k], bold=True)
+        if slanted:
+            s.line(*p(0, 0), *p(3, 3), GREEN, 3, dash='7 5')
+            s.line(*p(3, 3), *p(7, 1), GREEN, 3, dash='7 5')
+        steps = [C1, C1, C2, C1, C2] if slanted else [(1, 0)] * 4 + [(0, 1)] + [(1, 0)] * 3
+        at = (0, 0)
+        for d in steps:
+            to = (at[0] + d[0], at[1] + d[1])
+            go(s, p, at, to, BLUE if d in (C1, (1, 0)) else ORANGE, {HOUSE: 13 if d == (0, 1) else 20, (7, 1): 20}.get(to, 0))
+            at = to
+        hall(s, p)
+        house(s, p, *HOUSE)
+        school(s, p, t)
+        tag(s, p(0, 0)[0] + 36, p(0, 0)[1] + 28, t['hall'], 14)
+    return s
+
+
+def curve(t, num):
+    s, x0, y0, u, v = Sheet(700, 310), 350, 262, 74, 19
+    s.arrow(x0 - 4.2 * u, y0, x0 + 3.4 * u, y0, INK, 1.5, head=8)
+    s.arrow(x0, y0 + 14, x0, 14, INK, 1.5, head=8)
+    s.text(x0 + 3.4 * u, y0 + 24, t['x'], size=15)
+    s.text(x0 - 16, 24, t['y'], size=15)
+    s.curve([(x0 + x / 20 * u, y0 - value(POLY, x / 20) * v) for x in range(-84, 45)], BLUE, 4)
+    for x in (-1, 0, 1, 2):
+        a, b = x0 + x * u, y0 - value(POLY, x) * v
+        s.line(a, y0, a, b, ORANGE if x >= 0 else GREEN, 2, dash='5 4')
+        s.dot(a, b, ORANGE if x >= 0 else GREEN, 7)
+        s.text(a + (0 if x else 14), y0 + 24, num(x), size=15)
+        s.text(a + (14 if x >= 0 else 0), b + (5 if x > 0 else 10 if x == 0 else -14), num(value(POLY, x)), at='start' if x >= 0 else 'middle', bold=True)
+    s.text(x0 - 1.1 * u, y0 - 2 * v - 36, t['low'], size=15)
+    return s
+
+
+def bumps(t, num):
+    s = Sheet(700, 240)
+    for k, (coeffs, colour) in enumerate(zip(BASIS, (BLUE, ORANGE, GREEN), strict=True)):
+        x0, y0, u = 56 + 232 * k, 172, 62
+        s.text(x0 + 64, 24, f'\u2113{"₀₁₂"[k]}: ' + t['heads'][k], bold=True, size=15)
+        s.arrow(x0 - 34, y0, x0 + 164, y0, INK, 1.5, head=8)
+        s.arrow(x0, y0 + 44, x0, 46, INK, 1.5, head=8)
+        s.text(x0 + 162, y0 + 22, t['x'], size=15)
+        s.text(x0 - 14, 54, t['y'], size=15)
+        s.line(x0, y0 - u, x0 + 140, y0 - u, PALE, 1.5)
+        s.text(x0 - 10, y0 - u + 5, '1', size=14, at='end')
+        pts = [(x / 40, float(value(coeffs, x / 40))) for x in range(-20, 101)]
+        s.curve([(x0 + x * u, y0 - y * u) for x, y in pts if -.6 < y < 1.75], colour, 3.5)
+        for x in (0, 1, 2):
+            v = float(value(coeffs, x))
+            s.dot(x0 + x * u, y0 - v * u, colour, 6)
+            s.text(x0 + x * u + (11 if x == 0 else 0), y0 + 22, num(x), size=14)
+    return s
+
+
+def road(t, num):
+    s, r = Sheet(700, 270), t['road']
+    for x, y, w, k in ((14, 20, 260, 0), (426, 20, 260, 1), (220, 180, 260, 2)):
+        s.rect(x, y, w, 72, '#fff' if k == 2 else SAND, INK, r=9)
+        s.text(x + w / 2, y + 31, r[k][0], bold=True)
+        s.text(x + w / 2, y + 55, r[k][1], size=14)
+    s.arrow(278, 42, 420, 42, INK, 2)
+    s.text(349, 32, t['forth'], size=14)
+    s.arrow(422, 74, 280, 74, INK, 2)
+    s.text(351, 94, t['back'], size=14)
+    s.arrow(430, 178, 520, 98, INK, 2)
+    s.text(446, 142, t['change'], at='end', size=14)
+    return s
+
+
+def draw(lang, t, num):
+    for n, (picture, title) in enumerate(zip((two_maps, ruler, walks, curve, bumps, road), TITLES[lang], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)

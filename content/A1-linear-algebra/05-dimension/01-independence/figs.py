@@ -1,88 +1,209 @@
-"""The pictures of A1 5.1. The keys and the walk are drawn from the numbers of sums.py."""
-from math import cos, radians, sin
+"""The seven pictures of A1 5.1, drawn from the keys in sums.py."""
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Plane, Sheet, both
+from sums import D1, D2, D3, D4, C, P, Q, R, U, V, W, steps
 
-from kit import BLUE, GOLD, GREEN, INK, PAPER, RED, SOFT, WOOD, arrow, line, person, save, text
-
-BRASS, STONE, RUST = '#d3a63c', '#cfc8b8', '#8d6a4f'
-KEYS = {'T': ((2, 1, 0, 0, 0, 0, 0, 0), BLUE), 'W': ((-1, 0, 0, 0, 0, 0, 0, 0), GREEN), 'C': ((1, 1, 0, 0, 0, 0, 0, 0), RED)}
-
-
-def key(x, y, teeth, c, u=13, w=13):
-    """A key that lies with its bow on the left; (x, y) is the middle of the bow. A tooth is a number: down is forward, a cut is back."""
-    n = len(teeth); x1 = x+58+n*w+8
-    p = [(x+17, y-7), (x1, y-7), (x1, y+7)]
-    for i in reversed(range(n)):
-        a, b, d = x+58+(i+1)*w, x+58+i*w, y+7+(u if teeth[i] > 0 else u*.9)*teeth[i]
-        if teeth[i]: p += [(a-1.5, y+7), (a-1.5, d), (b+1.5, d), (b+1.5, y+7)]
-    p.append((x+17, y+7))
-    return (f'<circle cx="{x}" cy="{y}" r="16" fill="none" stroke="{c}" stroke-width="7"/>'
-            f'<polygon points="{" ".join(f"{q:.1f},{r:.1f}" for q, r in p)}" fill="{c}" stroke="{c}" stroke-width="1.5" stroke-linejoin="round"/>')
-
-
-def cross(x, y, c=RED, r=9):
-    return line(x-r, y-r, x+r, y+r, c, 4)+line(x-r, y+r, x+r, y-r, c, 4)
-
-
-# ---- 1: three keys and the window
-b = []
-for i, (t, c) in enumerate(KEYS.values()):
-    b += [key(40, 60+92*i, t, c), text(226, 67+92*i, '({}, {})'.format(*t[:2]).replace('-', '−'), 22, c, 'start')]
-x0, y0, st = 340, 30, 27
-b.append(f'<rect x="{x0}" y="{y0}" width="250" height="236" rx="8" fill="#efe6d2" stroke="{WOOD}" stroke-width="8"/>')
-for i in range(8):
-    y = y0+24+27*i; at, mark = KEYS['T'][0][i], KEYS['C'][0][i]
-    b.append(line(x0+18, y, x0+232, y, STONE, 5))
-    b += [line(x0+70+st*k, y-4, x0+70+st*k, y+4, '#a59c88', 1.4) for k in range(-1, 6)]
-    if mark: b.append(line(x0+70+st*mark, y-13, x0+70+st*mark, y+13, RED, 4))
-    if at: b.append(f'<rect x="{x0+57}" y="{y-8}" width="26" height="16" rx="3" fill="none" stroke="#a59c88" stroke-dasharray="3 3"/>')
-    b.append(f'<rect x="{x0+57+st*at}" y="{y-8}" width="26" height="16" rx="3" fill="{BRASS}" stroke="{INK}"/>')
-save('1-window.svg', 620, 300, b, 'On the left three keys with eight teeth each and their numbers (2, 1), (−1, 0) and (1, 1); on the right a window with eight brass bolts on rails; the first bolt has moved two steps and the second one step, and red marks stand at one step on both rails')
-
-# ---- 2: the street, the kettle and the drain
-b = ['<rect width="760" height="400" fill="#dfe9ee"/>', f'<rect x="0" y="0" width="560" height="312" fill="#e9d6b4"/><path d="M0 0 H560 V24 H0 Z" fill="{RED}" opacity=".85"/>', '<rect x="560" y="60" width="200" height="252" fill="#d9c4a4"/><path d="M546 60 H760 V84 H560 Z" fill="#a8492e"/>']
-b += [f'<rect x="50" y="86" width="220" height="150" fill="#fff3cf" stroke="{WOOD}" stroke-width="10"/>', line(160, 86, 160, 236, WOOD, 6)]
-b += [f'<rect x="60" y="206" width="200" height="26" fill="#4a4a55"/><path d="M176 206 L182 166 H232 L238 206 Z" fill="#8fa3ad" stroke="{INK}" stroke-width="1.6"/><path d="M236 190 L254 168" stroke="#8fa3ad" stroke-width="9"/><path d="M184 164 C184 142 230 142 230 164" fill="none" stroke="{INK}" stroke-width="4"/><circle cx="207" cy="162" r="5" fill="{INK}"/>']
-b += [f'<path d="M{256+d} {162-d} c10 -10 -8 -18 4 -30 c10 -10 -4 -16 2 -24" fill="none" stroke="#b9c4c9" stroke-width="5" stroke-linecap="round"/>' for d in (0, 13)]
-b += [f'<rect x="330" y="104" width="112" height="208" fill="{GREEN}" stroke="{INK}" stroke-width="2"/><rect x="344" y="118" width="84" height="66" fill="#6d9a78"/><circle cx="424" cy="214" r="6" fill="{INK}"/><path d="M422 216 h4 l2 12 h-8 Z" fill="{INK}"/>', f'<rect x="352" y="240" width="76" height="17" fill="#efe6d2" stroke="{WOOD}" stroke-width="3"/>', *(f'<rect x="{357+8.6*i:.1f}" y="245" width="5" height="7" fill="{BRASS}"/>' for i in range(8))]
-b += ['<rect y="312" width="760" height="88" fill="#a7a294"/>', *(f'<ellipse cx="{18+38*i+(19 if j%2 else 0)}" cy="{324+21*j}" rx="17" ry="8.5" fill="{"#bab4a5" if (i+j)%3 else "#b0aa9b"}"/>' for i in range(20) for j in range(4))]
-b += [f'<ellipse cx="560" cy="362" rx="62" ry="25" fill="#23262e" stroke="{INK}" stroke-width="4"/><g transform="translate(528 366) scale(.5)">{key(0, 0, KEYS["C"][0], "#c2683f")}</g>', *(line(x, 362-22*(1-((x-560)/62)**2)**.5, x, 362+22*(1-((x-560)/62)**2)**.5, '#6b6f78', 5) for x in range(512, 612, 16))]
-b += [person('clara', 300, 384, 1.12, -1, 4), person('alice', 478, 376, 1.08, 1, -30), person('oliver', 648, 378, 1.1, -1, -48)]
-save('2-drain.svg', 760, 400, b, 'A street with cobbles: through the window of a workshop one sees a steaming kettle on a stove; Clara looks at it; Alice and Oliver stand on both sides of a drain, and under its bars lies a key')
-
-# ---- 3: the walk on the cobbles
-u = 92
-ox, oy = 150, 236
+GREEN = '#398d76'
+TEXT = {
+    'en': dict(
+        east='east', north='north', pin='brass pin', u='key u', v='key v', w='key w', turn='one turn', back='one turn back', home='home', the_same='the same place',
+        one='One turn of w', two='One turn of u, then one of v', only='only c pushes north', idle='weight 0',
+        net='p and q cover the lid', third='r = p + 2q', start='first', clear='first column cleared', end='second column cleared',
+        lost='the third key: (4, 5, 5)', kept='the third key: (4, 5, 6)', free='no pivot', key='orange = pivot',
+        road=[('Turn the keys', 'a combination'), ('Can the pin come home?', 'at least one key turns'), ('No', 'independent: pack all'),
+              ('Yes', 'dependent'), ('Look at the weights', 'which are not 0?'), ('Leave one at home', 'the others replace it')],
+        titles=['A square lid with a pin in the middle and three arrows: u to the east, v to the north, w to the north-east',
+                'Two lids. On the left one arrow w goes to (1, 1). On the right the arrows u and v go to the same place',
+                'A triangle of three arrows: east, north, and back to the start',
+                'The arrows a and b lie on one line to the east. The arrow c points north',
+                'A slanted net made by p and q. The arrow r ends at a crossing of the net',
+                'Two rows with three matrices each. In the first the last row becomes zero, in the second there are three pivots',
+                'A map of the test: turn the keys, ask whether the pin comes home, and look at the weights']),
+    'vi': dict(
+        east='đông', north='bắc', pin='chốt đồng', u='chìa u', v='chìa v', w='chìa w', turn='một vòng', back='một vòng ngược', home='nhà', the_same='cùng một chỗ',
+        one='Vặn w một vòng', two='Vặn u một vòng, rồi v một vòng', only='chỉ có c đẩy lên bắc', idle='hệ số 0',
+        net='p và q phủ kín nắp hộp', third='r = p + 2q', start='lúc đầu', clear='khử xong cột thứ nhất', end='khử xong cột thứ hai',
+        lost='chìa thứ ba: (4, 5, 5)', kept='chìa thứ ba: (4, 5, 6)', free='không có phần tử trụ', key='màu cam = phần tử trụ',
+        road=[('Vặn các chìa', 'một tổ hợp'), ('Chốt về được nhà?', 'phải vặn ít nhất một chìa'), ('Không', 'độc lập: mang đủ'),
+              ('Được', 'phụ thuộc'), ('Nhìn các hệ số', 'số nào khác 0?'), ('Bỏ một chiếc như thế', 'các chiếc kia làm thay')],
+        titles=['Một nắp hộp vuông có cái chốt ở giữa và ba mũi tên: u sang đông, v lên bắc, w lên đông bắc',
+                'Hai nắp hộp. Bên trái một mũi tên w đi đến (1, 1). Bên phải hai mũi tên u và v đi đến cùng chỗ ấy',
+                'Tam giác gồm ba mũi tên: sang đông, lên bắc, rồi về chỗ xuất phát',
+                'Hai mũi tên a và b nằm trên một đường sang đông. Mũi tên c chỉ lên bắc',
+                'Tấm lưới nghiêng do p và q tạo ra. Mũi tên r kết thúc ở một mắt lưới',
+                'Hai hàng, mỗi hàng ba ma trận. Ở phần trên, hàng cuối toàn số 0, ở phần dưới có ba phần tử trụ',
+                'Sơ đồ phép thử: vặn các chìa, hỏi xem chốt có về nhà không, rồi nhìn các hệ số']),
+}
 
 
-def at(p):
-    return ox+u*p[0], oy-u*p[1]
+def lid(s, x, y, unit, xs, ys):
+    """A lid with squares. The square (xs[0], ys[1]) is at the corner (x, y). It returns the plane."""
+    w, h = (xs[1] - xs[0]) * unit, (ys[1] - ys[0]) * unit
+    s.rect(x - 12, y - 12, w + 24, h + 24, SAND, INK, r=8)
+    s.rect(x, y, w, h, '#fff')
+    for i in range(xs[1] - xs[0] + 1):
+        s.line(x + i * unit, y, x + i * unit, y + h, PALE, 1)
+    for j in range(int(ys[1] - ys[0]) + 1):
+        s.line(x, y + h - j * unit, x + w, y + h - j * unit, PALE, 1)
+    return Plane(x - xs[0] * unit, y + ys[1] * unit, unit)
 
 
-b = []
-for i in range(-1, 5):
-    for j in range(-1, 3): b.append(f'<rect x="{ox+u*i-u/2+3}" y="{oy-u*j-u/2+3}" width="{u-6}" height="{u-6}" rx="20" fill="#efeadd" stroke="{SOFT}"/>')
-b += [f'<ellipse cx="{ox}" cy="{oy}" rx="30" ry="24" fill="#4a4d55"/>', *(line(ox+d, oy-17, ox+d, oy+17, '#8b8f99', 4) for d in (-16, -5.5, 5.5, 16))]
-O, P, Q = (0, 0), (2, 1), (1, 1)
-for s, e, c, dx, dy, name in ((O, P, BLUE, 26, 24, '(2, 1)'), (P, Q, GREEN, 0, -16, '(−1, 0)'), (Q, O, RED, -48, -8, '−(1, 1)')):
-    (x1, y1), (x2, y2) = at(s), at(e)
-    b += [arrow(x1, y1, x2, y2, c, 6, 20), text((x1+x2)/2+dx, (y1+y2)/2+dy, name, 20, c)]
-save('3-walk.svg', 620, 330, [f'<g transform="translate(0 4)">{"".join(b)}</g>'], 'Cobbles as a grid with a drain; a blue arrow goes from the drain two to the right and one up, a green one goes one back to the left, and a red one goes back to the drain')
+def pin(s, p, x=0, y=0, faint=False):
+    s.dot(*p(x, y), '#d8c48a' if faint else '#a8811f', 8)
 
-# ---- 4: two threads and three threads on a ring
-b = []
-for x0, y0, pulls in ((105, 120, ((0, 1), (180, 1))), (310, 120, ((20, 1), (140, 1), (260, 1))), (515, 120, ((-10, 1), (200, 1), (90, 1)))):
-    up = x0 == 515
-    b.append(f'<ellipse cx="{x0}" cy="{y0+(46 if up else 0)}" rx="94" ry="{34 if up else 94}" fill="#eadfc8" stroke="{WOOD}" stroke-width="3"/>')
-    y = y0+(46 if up else 0)
-    for i, (a, r) in enumerate(pulls):
-        c = (BLUE, GREEN, RED)[i]; dy = -r*sin(radians(a))*(1 if a == 90 or not up else .35)
-        b.append(arrow(x0+12*cos(radians(a)), y+12*dy, x0+76*cos(radians(a)), y+76*dy*(1.5 if a == 90 else 1), c, 5, 16))
-    b.append(f'<ellipse cx="{x0}" cy="{y}" rx="12" ry="{12 if not up else 6}" fill="{PAPER}" stroke="{GOLD}" stroke-width="5"/>')
-save('4-ring.svg', 620, 240, b, 'Three tables with a small ring: two threads that pull in opposite directions; three threads that pull in three directions of the table; two threads along the table and a third one straight up')
 
-# ---- the play, standing still
-W, H, s = 420, 280, 40
-b = [f'<rect width="{W}" height="{H}" fill="#efe6d2"/>', *(line(10+s*i, 10, 10+s*i, 270, SOFT, 1.4) for i in range(11)), *(line(10, 30+s*j, 410, 30+s*j, SOFT, 1.4) for j in range(7))]
-ox, oy = 170, 190
-b += [cross(ox+s, oy-s), arrow(ox, oy, ox+2*s, oy-s, BLUE, 4, 13), f'<circle cx="{ox}" cy="{oy}" r="5" fill="{INK}"/><circle cx="{ox+2*s}" cy="{oy-s}" r="8" fill="{BRASS}" stroke="{INK}" stroke-width="2"/>']
-save('play-still.svg', W, H, b, 'Squared paper with a red mark one step to the right and one step up; a blue arrow goes two steps to the right and one step up, and a brass point stands at its tip')
+def go(s, p, a, b, colour):
+    s.arrow(*p(*a), *p(*b), colour, 4, head=14)
+
+
+def lid_and_keys(t, num):
+    s = Sheet(700, 370)
+    p = lid(s, 160, 26, 80, (-2, 2), (-2, 2))
+    for end, colour in ((U, BLUE), (V, ORANGE), (W, GREEN)):
+        go(s, p, (0, 0), end, colour)
+    pin(s, p)
+    s.text(*p(.35, -.27), t['u'] + ' = (1, 0)', at='start', bold=True)
+    s.text(*p(-.12, 1.14), t['v'] + ' = (0, 1)', bold=True)
+    s.text(*p(1.05, .8), t['w'], at='start', bold=True)
+    s.text(*p(1.05, .56), '= (1, 1)', at='start', bold=True)
+    s.text(*p(-.17, -.07), t['pin'], at='end', size=15)
+    s.arrow(570, 240, 630, 240, GREY, 1.5, head=8)
+    s.arrow(570, 240, 570, 180, GREY, 1.5, head=8)
+    s.text(602, 262, t['east'], size=15)
+    s.text(570, 168, t['north'], size=15)
+    return s
+
+
+def two_ways(t, num):
+    s = Sheet(700, 312)
+    for x, words in ((36, t['one']), (424, t['two'])):
+        s.text(x + 120, 24, words, bold=True)
+        p = lid(s, x, 52, 60, (-2, 2), (-2, 2))
+        pin(s, p, faint=True)
+        if x == 36:
+            go(s, p, (0, 0), W, GREEN)
+            s.text(*p(.36, .66), 'w', size=18, bold=True)
+        else:
+            go(s, p, (0, 0), U, BLUE)
+            go(s, p, U, W, ORANGE)
+            s.text(*p(.5, -.34), 'u', size=18, bold=True)
+            s.text(*p(1.22, .4), 'v', size=18, bold=True)
+        pin(s, p, *W)
+        s.text(*p(1, 1.24), '(1, 1)', bold=True)
+    s.text(350, 172, '=', size=34, bold=True)
+    s.text(350, 202, t['the_same'], size=15)
+    return s
+
+
+def round_trip(t, num):
+    s = Sheet(700, 324)
+    p = lid(s, 150, 24, 92, (-1, 2), (-1, 2))
+    go(s, p, (0, 0), U, BLUE)
+    go(s, p, U, W, ORANGE)
+    go(s, p, W, (.07, .07), GREEN)
+    pin(s, p)
+    s.text(*p(.5, -.24), 'u', size=18, bold=True)
+    s.text(*p(1.14, .45), 'v', size=18, bold=True)
+    s.text(*p(.36, .6), '\u2212w', size=18, bold=True)
+    s.text(*p(-.14, -.06), t['home'], at='end', bold=True)
+    for y, colour, words in ((110, BLUE, f"1. u: {t['turn']}"), (145, ORANGE, f"2. v: {t['turn']}"), (180, GREEN, f"3. w: {t['back']}")):
+        s.line(475, y - 5, 505, y - 5, colour, 5)
+        s.text(515, y, words, at='start', size=15)
+    return s
+
+
+def idle_key(t, num):
+    s = Sheet(700, 268)
+    p = lid(s, 110, 24, 80, (-3, 3), (-1, 1.5))
+    x, y = p(0, 0)
+    s.arrow(x, y + 11, p(2, 0)[0], y + 11, ORANGE, 4, head=14)
+    s.arrow(x, y, p(1, 0)[0], y, BLUE, 4, head=14)
+    go(s, p, (0, 0), C, GREEN)
+    pin(s, p)
+    s.text(*p(.55, .12), 'a', size=18, bold=True)
+    s.text(*p(1.5, -.42), 'b', size=18, bold=True)
+    s.text(*p(-.17, .5), 'c', size=18, bold=True)
+    s.text(*p(.16, .82), t['only'], at='start')
+    s.text(350, 260, f"2a \u2212 b + 0c = 0     (c: {t['idle']})", size=15)
+    return s
+
+
+def net(t, num):
+    s = Sheet(700, 410)
+    p = lid(s, 132, 24, 34, (-6, 6), (-5, 5))
+    for k in range(-12, 13):  # the lines m P + k Q and k P + m Q, cut at the edge of the lid
+        for d, e in ((P, Q), (Q, P)):
+            pts = [(k * e[0] + m / 20 * d[0], k * e[1] + m / 20 * d[1]) for m in range(-240, 241)]
+            pts = [a for a in pts if -6 <= a[0] <= 6 and abs(a[1]) <= 5]
+            if len(pts) > 1:
+                s.line(*p(*pts[0]), *p(*pts[-1]), '#9db9dc' if d is P else '#ecc39c', 1.5)
+    go(s, p, (0, 0), P, BLUE)
+    go(s, p, P, (P[0] + Q[0], P[1] + Q[1]), ORANGE)
+    go(s, p, (P[0] + Q[0], P[1] + Q[1]), R, ORANGE)
+    go(s, p, (0, 0), Q, ORANGE)
+    s.arrow(*p(0, 0), *p(*R), GREEN, 3, dash='8 6', head=14)
+    pin(s, p)
+
+    def tag(a, b, word):
+        px, py = p(a, b)
+        s.rect(px - 9, py - 13, 18, 20, '#fff', r=4, opacity=.9)
+        s.text(px, py + 1, word, size=17, bold=True)
+    tag(1.5, .1, 'p')
+    tag(.0, 1.3, 'q')
+    tag(3.1, 1.7, 'q')
+    tag(4.1, 3.7, 'q')
+    tag(4.6, 4.8, 'r')
+    s.text(562, 80, t['third'], at='start', size=15, bold=True)
+    s.text(336, 402, t['net'], size=15)
+    return s
+
+
+def elimination(t, num):
+    s = Sheet(700, 420)
+    for k, (third, head) in enumerate(((D3, t['lost']), (D4, t['kept']))):
+        top = 50 + k * 194
+        s.text(20, top - 26, head, at='start', bold=True)
+        for n, m in enumerate(steps((D1, D2, third))):
+            pivots = {(0, 0)} if n == 1 else {(0, 0), (1, 1)} | ({(2, 2)} if m[2][2] else set()) if n == 2 else set()
+
+            def fill(i, j, pivots=pivots, n=n):
+                return (ORANGE, .45) if (i, j) in pivots else (SAND, 1)
+            x = 30 + n * 235
+            s.matrix(x, top, [[num(float(v)) for v in row] for row in m], 50, 32, fill)
+            if k == 1:
+                s.text(x + 80, top + 138, (t['start'], t['clear'], t['end'])[n], size=14)
+            if n:
+                s.arrow(x - 60, top + 53, x - 18, top + 53, GREY, 2)
+    s.text(670, 24, t['free'], at='end', size=14)
+    s.line(636, 30, 636, 42, GREY, 1.5)
+    s.text(670, 412, t['key'], at='end', size=14)
+    return s
+
+
+def road(t, num):
+    s, r = Sheet(700, 306), t['road']
+
+    def box(x, y, k, w=212):
+        s.rect(x, y, w, 68, SAND, INK, r=9)
+        s.text(x + w / 2, y + 29, r[k][0], bold=True)
+        s.text(x + w / 2, y + 51, r[k][1], size=14)
+    box(12, 118, 0, 176)
+    box(236, 118, 1, 224)
+    box(476, 20, 2)
+    box(476, 118, 3)
+    box(476, 222, 4)
+    box(236, 222, 5, 200)
+    s.arrow(190, 152, 232, 152, INK, 2)
+    s.arrow(400, 114, 472, 60, INK, 2)
+    s.arrow(462, 152, 474, 152, INK, 2)
+    s.arrow(582, 188, 582, 219, INK, 2)
+    s.arrow(474, 256, 440, 256, INK, 2)
+    return s
+
+
+def draw(lang, t, num):
+    pictures = (lid_and_keys, two_ways, round_trip, idle_key, net, elimination, road)
+    for n, (picture, title) in enumerate(zip(pictures, t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)

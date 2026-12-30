@@ -1,47 +1,58 @@
-"""Every number of A1 5.1 that a reader can check. A key is a list: how far one turn moves each bolt."""
+"""The numbers of A1 5.1: the keys of the box, the round trips of the pin, and the test by elimination."""
 from fractions import Fraction as F
-from itertools import combinations, permutations, product
-from math import comb
 
-T, W, C = (2, 1), (-1, 0), (1, 1)                            # Thomas, William, Clara
-
-
-def turn(*parts):
-    """The bolts after some turns, given as pairs of a number and a key."""
-    return tuple(sum(c * k[i] for c, k in parts) for i in range(len(parts[0][1])))
-
-
-def rank(rows):
-    """The number of independent rows, by elimination with fractions."""
-    M, r = [[F(x) for x in row] for row in rows], 0
-    for c in range(len(M[0])):
-        p = next((i for i in range(r, len(M)) if M[i][c]), None)
-        if p is None: continue
-        M[r], M[p] = M[p], M[r]
-        for i in range(r + 1, len(M)):
-            f = M[i][c] / M[r][c]
-            M[i] = [x - f * y for x, y in zip(M[i], M[r], strict=True)]
-        r += 1
-    return r
+# The keys of the customer. One turn pushes the pin by this arrow.
+U, V, W = (1, 0), (0, 1), (1, 1)
+# Edmund's three keys, of which one cannot be replaced
+A, B, C = (1, 0), (2, 0), (0, 1)
+# two slanted keys, and a third key
+P, Q, R = (2, 1), (1, 2), (4, 5)
+# three keys with three numbers each. A tooth of the third key is filed, and all is different
+D1, D2, D3, D4 = (1, 2, 1), (2, 1, 3), (4, 5, 5), (4, 5, 6)
+# Edmund's account book: price, postage, total
+BOOK = [(10, 2, 12), (7, 3, 10), (15, 2, 17)]
 
 
-assert turn((1, T), (1, W)) == C and turn((1, C), (-1, W)) == T and turn((1, C), (-1, T)) == W
-assert turn((1, T), (1, W), (-1, C)) == (0, 0)
-assert all(rank(p) == 2 for p in combinations((T, W, C), 2)) and rank((T, W, C)) == 2
-assert [p for p in product(range(-9, 10), repeat=2) if turn((p[0], T), (p[1], W)) == (0, 0)] == [(0, 0)]
-assert turn((2, T), (-1, (4, 2))) == (0, 0) and turn((0, T), (5, (0, 0))) == (0, 0)
-assert 212 - 172 == 40 and comb(40, 3) == 9880 and comb(40, 4) == 91390
+def mix(weights, keys):
+    return tuple(sum(c * k[i] for c, k in zip(weights, keys, strict=True)) for i in range(len(keys[0])))
 
-P1 = ((1, -1, 0), (0, 1, -1), (-1, 0, 1))                    # puzzle 1
-assert turn(*((1, k) for k in P1)) == (0, 0, 0) and all(rank(p) == 2 for p in combinations(P1, 2))
-assert rank(((1, 1, 0), (0, 1, 1), (1, 0, 1))) == 3          # puzzle 2
-four = ((2, 1, 0), (-1, 0, 0), (1, 1, 0), (0, 0, 1))         # puzzle 3
-assert rank(four) == 3
-assert [rank(four[:i] + four[i + 1:]) for i in range(4)] == [3, 3, 3, 2]
 
-S3 = list(permutations(range(3)))                            # the postcard: six dances of three, made from two
-made, new = {(0, 1, 2)}, {(0, 1, 2)}
-while new:
-    new = {tuple(p[i] for i in g) for p in new for g in ((1, 0, 2), (1, 2, 0))} - made
-    made |= new
-assert len(S3) == 6 and made == set(S3)
+def steps(keys):
+    """Elimination with the keys as columns: the table at the start, after the first column, and at the end."""
+    m = [[F(k[i]) for k in keys] for i in range(3)]
+    out = [[r[:] for r in m]]
+    for i in (1, 2):
+        c = m[i][0] / m[0][0]
+        m[i] = [a - c * b for a, b in zip(m[i], m[0], strict=True)]
+    out.append([r[:] for r in m])
+    c = m[2][1] / m[1][1]
+    m[2] = [a - c * b for a, b in zip(m[2], m[1], strict=True)]
+    out.append([r[:] for r in m])
+    return out
+
+
+if __name__ == '__main__':
+    # the third key does nothing new, and each of the three can be replaced by the other two
+    assert mix((1, 1), (U, V)) == W and mix((1, -1), (W, V)) == U and mix((1, -1), (W, U)) == V
+    assert mix((2, 1, 3), (U, V, W)) == mix((5, 4), (U, V)) == (5, 4)
+    assert mix((1, 1, -1), (U, V, W)) == (0, 0)
+    # east, twice east and north: the round trip has weight 0 on north
+    assert mix((2, -1, 0), (A, B, C)) == (0, 0)
+    # each round trip c1 A + c2 B + c3 C = 0 has c3 = 0, because C alone moves the pin north
+    assert A[1] == B[1] == 0 and C[1] == 1
+    # the slanted keys: no round trip, and they reach each place (x, y)
+    assert P[0] * Q[1] - P[1] * Q[0] == 3 and P[0] * Q[0] + P[1] * Q[1] == 4  # not 0, so there is no right angle
+    for x in range(-6, 7):
+        for y in range(-6, 7):
+            assert mix((F(2 * x - y, 3), F(2 * y - x, 3)), (P, Q)) == (x, y)
+    assert mix((1, 2), (P, Q)) == R and mix((1, 2, -1), (P, Q, R)) == (0, 0)
+    # the test by elimination
+    s, t = steps((D1, D2, D3)), steps((D1, D2, D4))
+    assert s[0] == [[1, 2, 4], [2, 1, 5], [1, 3, 5]] and s[1] == [[1, 2, 4], [0, -3, -3], [0, 1, 1]] and s[2][2] == [0, 0, 0]
+    assert mix((2, 1), (D1, D2)) == D3 and mix((2, 1, -1), (D1, D2, D3)) == (0, 0, 0)
+    assert t[1] == [[1, 2, 4], [0, -3, -3], [0, 1, 2]] and t[2][2] == [0, 0, 1]
+    # the account book: price + postage = total
+    assert all(p + q == s for p, q, s in BOOK)
+    # polynomials as lists 1, x, x^2: (1 + x)^2 = (1 + x) + (x + x^2)
+    assert mix((1, 1), ((1, 1, 0), (0, 1, 1))) == (1, 2, 1)
+    print('ok')

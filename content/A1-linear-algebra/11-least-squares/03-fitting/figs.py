@@ -1,72 +1,185 @@
-"""The pictures of A1 11.3: the willow with its stake, the line and the curve on their way to Saturday, the covered mark."""
-from kit import *
+"""The seven pictures of A1 11.3: the apple tree, two lines, the pin, and a curve that leaves the garden."""
+from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
+from sums import BEST, MEAN, NEXT, ONE_DAY, SILL, TALL, TOUCHES, WEEKS, area, curve, residual, value
 
-YARROW = ('clara', dict(coat='#7a5a3a', hair='#a9a39a'))
-WILLOW = [2, 3, 5, 5, 8]
-SAT = 4+3/7
-CURVE = lambda t: 2-2.5*t+17/3*t*t-2.5*t**3+t**4/3
-FOUR = lambda t: 2-.5*t+2*t*t-.5*t**3
+GREEN = '#5b8a3c'
+TEXT = {
+    'en': dict(
+        week='week', tall='height (cm)', sill='the sill, 12 cm', scope='telescope', his="Oliver's line: y = 2 + t", best='Regression line: y = 1.8 + 1.4t', sum='sum of squares',
+        one='ones', weeks='weeks', heights='heights', sunday='Sunday', pin='the pin', mean='mean week 2', meany='mean height', same='every slope is as good',
+        after='the next Sunday: 9 cm', line='line', bent='curve with t⁴', says='27 cm',
+        road=[('Five Sundays', 'weeks and heights'), ('Matrix', 'ones and weeks'), ('Normal equations', 'two for two unknowns'),
+              ('Regression line', '1.8 + 1.4t'), ('A new Sunday', 'judges the rule'), ('Forecast', 'near the dots')],
+        titles=['Five small trees with the heights 2, 3, 5, 5 and 8 cm. A dashed line at 12 cm is the sill with the telescope',
+                "Two lines through the same five dots with squares on their misses. Oliver's line has the area 5, the regression line 1.6",
+                'A matrix with a column of ones and a column of the weeks 0 to 4, multiplied by a and b, beside the heights 2, 3, 5, 5, 8',
+                'Five dots, the mean point (2, 4.6) with a pin, the regression line through it and other lines turned around it',
+                'Five dots above each other at week 2 and four lines of different slopes through their mean point',
+                'The regression line and the curve of degree four through five dots. In week 5 the curve is at 27 cm, the line at 8.8, the tree at 9',
+                'Six steps from five Sundays to a forecast']),
+    'vi': dict(
+        week='tuần', tall='chiều cao (cm)', sill='bậu cửa, 12 cm', scope='kính thiên văn', his='Đường của Oliver: y = 2 + t', best='Đường hồi quy: y = 1,8 + 1,4t', sum='tổng bình phương',
+        one='toàn số 1', weeks='tuần', heights='chiều cao', sunday='Chủ nhật', pin='chiếc đinh', mean='tuần trung bình 2', meany='chiều cao trung bình', same='độ dốc nào cũng tốt như nhau',
+        after='chủ nhật sau: 9 cm', line='đường thẳng', bent='đường cong có t⁴', says='27 cm',
+        road=[('Năm chủ nhật', 'tuần và chiều cao'), ('Ma trận', 'cột toàn số 1, cột tuần'), ('Phương trình chuẩn', 'hai ẩn, hai phương trình'),
+              ('Đường hồi quy', '1,8 + 1,4t'), ('Một chủ nhật mới', 'chấm điểm quy tắc'), ('Dự đoán', 'gần các chấm thôi')],
+        titles=['Năm cây nhỏ cao 2, 3, 5, 5 và 8 cm. Đường đứt nét ở 12 cm là bậu cửa sổ có kính thiên văn',
+                'Hai đường thẳng qua cùng năm chấm, trên mỗi chỗ lệch có một hình vuông. Đường của Oliver có diện tích 5, đường hồi quy 1,6',
+                'Ma trận có một cột toàn số 1 và một cột các tuần 0 đến 4, nhân với a và b, bên cạnh các chiều cao 2, 3, 5, 5, 8',
+                'Năm chấm, điểm trung bình (2; 4,6) có đinh ghim, đường hồi quy qua đó và các đường khác xoay quanh nó',
+                'Năm chấm đứng trên đầu nhau ở tuần 2 và bốn đường có độ dốc khác nhau qua điểm trung bình',
+                'Đường hồi quy và đường cong bậc bốn qua năm chấm. Ở tuần 5 đường cong lên tới 27 cm, đường thẳng 8,8, cái cây 9',
+                'Sáu bước từ năm chủ nhật đến một lời dự đoán']),
+}
 
 
-def dot(p, c=INK, r=7):
-    return f'<circle cx="{p[0]:.1f}" cy="{p[1]:.1f}" r="{r}" fill="{c}" stroke="#fff" stroke-width="1.5"/>'
+def leaf(s, x, y, side, u=1.0):
+    s.path(f'M{x} {y}C{x + side * 10 * u} {y - 15 * u} {x + side * 26 * u} {y - 12 * u} {x + side * 30 * u} {y - 2 * u}C{x + side * 20 * u} {y + 6 * u} {x + side * 8 * u} {y + 5 * u} {x} {y}Z', fill=GREEN)
 
 
-def path(P, f, a, b, c, w=4, extra=''):
-    return '<path d="M'+' L'.join('{:.1f} {:.1f}'.format(*P(a+(b-a)*i/80, f(a+(b-a)*i/80))) for i in range(81))+f'" fill="none" stroke="{c}" stroke-width="{w}" stroke-linecap="round" {extra}/>'
+def trees(t, num):
+    s, y0, u = Sheet(700, 370), 310, 21
+    for k in range(0, 13, 2):
+        s.line(78, y0 - k * u, 84, y0 - k * u, GREY, 1.5)
+        s.text(70, y0 - k * u + 5, k, '#555', at='end', size=14)
+    s.line(84, y0, 84, y0 - 12.6 * u, GREY, 1.5)
+    s.text(40, 20, t['tall'], at='start', size=15)
+    s.rect(84, y0, 440, 10, '#9db97f')
+    for i, h in enumerate(TALL):
+        x, top = 135 + i * 85, y0 - h * u
+        s.line(x, y0, x, top, '#6d8b45', 5)
+        leaf(s, x, top, 1, .62 + h / 20)
+        leaf(s, x, top, -1, .62 + h / 20)
+        s.text(x, y0 + 32, i, size=16)
+        s.text(x + 13, y0 - 10, h, at='start', bold=True)
+    s.text(305, y0 + 54, t['week'], size=15)
+    y = y0 - SILL * u
+    s.line(84, y, 560, y, INK, 1.5, '6 5')
+    s.rect(560, y, 16, y0 - y + 10, '#b9a27e')
+    s.text(552, y + 24, t['sill'], at='end', size=15)
+    s.poly([(566, y - 20), (566, y - 4), (664, y + 12), (668, y - 20)], '#d8b24c', INK, 1.5)
+    s.line(622, y + 4, 604, y0 + 8, INK, 4)
+    s.line(622, y + 4, 648, y0 + 8, INK, 4)
+    s.text(616, y - 34 + 8, t['scope'], size=15) if y > 50 else s.text(636, y + 200, t['scope'], at='middle', size=15)
+    return s
 
 
-def willow(x, y, h, wide=1.0):
-    """A young willow with its foot at (x, y); h is its height in the picture."""
-    b = [f'<path d="M{x} {y} C{x-6} {y-h*.35:.1f} {x+7} {y-h*.6:.1f} {x} {y-h}" fill="none" stroke="#8a6a3a" stroke-width="6" stroke-linecap="round"/>']
-    for k, f in enumerate((.3, .42, .54, .66, .78, .9, 1)):
-        for s in (-1, 1):
-            L = (46-26*f)*wide; y0 = y-h*f
-            b += [f'<path d="M{x} {y0:.1f} q{s*L*.7:.1f} {-10 if k < 6 else -4} {s*L:.1f} {16-6*f:.1f} q{-s*L*.45:.1f} {2} {-s*L:.1f} {-16+6*f:.1f} Z" fill="{GREEN}" opacity="{.8 if k % 2 else 1}"/>']
-    return ''.join(b)
+def frame(s, t, x0, y0, u, v, top, right=4, step=2, low=0):
+    """The axes of week and height. Week 0 stands a little to the right of the axis, so its dot does not hide a number."""
+    y0, axis, x0 = y0 + low * v, x0, x0 + 24
+    base = y0 - low * v
+    s.arrow(axis, base, x0 + right * u + 26, base, GREY, 1.5, head=8)
+    s.arrow(axis, base, axis, y0 - top * v - 14, GREY, 1.5, head=8)
+    for k in range(right + 1):
+        s.text(x0 + k * u, base + 20, k, '#555', size=14)
+    for k in range(low + step, top + 1, step):
+        s.line(axis - 4, y0 - k * v, axis, y0 - k * v, GREY, 1.5)
+        s.text(axis - 9, y0 - k * v + 5, k, '#555', at='end', size=14)
+    s.text(x0 + right * u / 2, base + 42, t['week'], size=15)
+    s.text(axis - 26, y0 - top * v - 24, t['tall'], at='start', size=15)
+    return lambda a, b: (x0 + float(a) * u, y0 - float(b) * v)
 
-# ---- 1. the bed: wall, window, willow, stake with five notches, Yarrow, the children
-G, H = 404, 14
-b = ['<rect width="760" height="470" fill="#dcebf0"/>', f'<path d="M0 {G} C120 {G-26} 220 {G-8} 330 {G} L760 {G} L760 470 L0 470 Z" fill="#8a6a48"/>', f'<path d="M0 {G} C120 {G-26} 220 {G-8} 330 {G} L760 {G} L760 {G+12} L0 {G+12} Z" fill="#9db27c"/>']
-b += [f'<path d="M470 92 C480 10 700 -20 800 0 L800 92 Z" fill="#6f8496" stroke="{INK}" stroke-width="2"/>', f'<rect x="470" y="88" width="300" height="{G-88}" fill="#efe3cc" stroke="{INK}" stroke-width="2"/>', f'<rect x="462" y="80" width="310" height="14" fill="{WOOD}" stroke="{INK}" stroke-width="1.5"/>']
-b += [f'<path d="M{x} {y} h34" stroke="#d3c3a2" stroke-width="3" stroke-linecap="round"/>' for x, y in ((490, 130), (716, 380), (486, 330), (700, 150), (690, 196), (494, 226))]
-sill = G-12*H
-b += [f'<rect x="548" y="{sill-84}" width="120" height="80" fill="#2b3a55" stroke="{INK}" stroke-width="3"/>', line(608, sill-84, 608, sill-4, INK, 3), f'<rect x="536" y="{sill-6}" width="144" height="10" rx="2" fill="{WOOD}" stroke="{INK}" stroke-width="1.5"/>']
-b += [f'<path d="M694 {sill-1} L694 {G}" stroke="{INK}" stroke-width="1.6" stroke-dasharray="5 5"/>', text(706, (sill+G)/2-30, '12', 24, INK, 'start')]
-b += [willow(604, G+2, 8*H, .85)]
-b += [f'<rect x="646" y="{G-9*H}" width="14" height="{9*H+8}" rx="3" fill="#d9b779" stroke="{INK}" stroke-width="1.6"/>']
-for y, s in ((2, '2'), (3, '3'), (5, '5 5'), (8, '8')):
-    b += [line(644, G-y*H, 662, G-y*H, RED, 3), text(666, G-y*H+5, s, 14, RED, 'start')]
-b += [person(YARROW, 508, G+34, 1.72, 1, 6), f'<g transform="translate(508 {G+34}) scale(1.72)"><path d="M-23 -112 L25 -115" stroke="#d9b25a" stroke-width="6" stroke-linecap="round"/><path d="M-14 -113 C-13 -131 14 -133 15 -115 Z" fill="#d9b25a"/></g>']
-b += [f'<path d="M{x} {G+2} L{x} {G-h}" stroke="#8a6a3a" stroke-width="4"/><circle cx="{x}" cy="{G-h-12}" r="{r}" fill="{GREEN}" opacity=".85"/>' for x, h, r in ((36, 74, 22), (92, 52, 17), (330, 66, 19))]
-b += [f'<path d="M150 {G+4} L212 {G+4} L205 {G+48} L157 {G+48} Z" fill="#8fa0aa" stroke="{INK}" stroke-width="2"/>', person('oliver', 250, G+42, 1.75, 1, 14), person('alice', 374, G+46, 1.75, 1, 2), cat(180, G+4, .95)]
-save('1-bed.svg', 760, 470, b, 'A garden bed under the wall of an observatory. A young willow of eight hands stands under a window, whose sill is at twelve hands. A stake beside it has notches at 2, 3, 5, 5 and 8. A gardener with a straw hat stands by the tree. Two children look on, and a cat sits on an upturned bucket')
 
-# ---- 2. line and curve up to the next Wednesday, with the sill
-P = lambda t, y: (76+118*t, 420-26*y)
-b = [f'<rect x="20" y="16" width="720" height="440" rx="10" fill="#fff" stroke="{SOFT}"/>'] + [line(*P(0, y), *P(5.2, y), '#eae4d4', 1.2) for y in range(0, 15)] + [line(*P(t, 0), *P(t, 14.6), '#eae4d4', 1.2) for t in range(6)]
-b += [line(*P(0, 0), *P(5.2, 0), INK, 2)] + [text(P(0, y)[0]-14, P(0, y)[1]+6, y, 17, INK, 'end') for y in (0, 4, 8, 12)] + [text(P(t, 0)[0], 444, t, 17) for t in range(6)]
-b += [f'<rect x="{P(3.55, 0)[0]:.1f}" y="{P(0, 12)[1]-6:.1f}" width="{P(5.2, 0)[0]-P(3.55, 0)[0]:.1f}" height="8" fill="{WOOD}" stroke="{INK}" stroke-width="1.2"/>', line(*P(SAT, 0), *P(SAT, 14.6), GOLD, 3, 'stroke-dasharray="7 6"')]
-b += [path(P, lambda t: 1.8+1.4*t, 0, 5.1, GREEN, 5), path(P, CURVE, 0, 4, RED, 4.5), path(P, CURVE, 4, 4.53, RED, 4.5, 'stroke-dasharray="4 8"')]
-b += [dot(P(t, y), INK, 8) for t, y in enumerate(WILLOW)]
-q, r = P(SAT, CURVE(SAT)), P(SAT, 8)
-b += [dot(q, RED, 9), text(q[0]+18, q[1]+7, '13.1', 23, RED, 'start'), dot(r, GREEN, 9), text(r[0]+14, r[1]+30, '8.0', 23, GREEN, 'start')]
-save('2-curve.svg', 760, 472, b, 'Five black marks at 2, 3, 5, 5 and 8. A green straight line passes between them and is at 8.0 on Saturday. A red curve goes through all five marks, climbs over the sill at 12 and is at 13.1 on Saturday')
+def two(t, num):
+    s = Sheet(700, 400)
+    for i, (c, word) in enumerate(((TOUCHES, t['his']), (BEST, t['best']))):
+        u = 34
+        p = frame(s, t, 46 + i * 350, 340, 58, u, 8)
+        s.text(200 + i * 350, 24, word, bold=True, size=15)
+        for w, h, r in zip(WEEKS, TALL, residual(c), strict=True):
+            a, m = p(w, h), p(w, value(c, w))
+            side = abs(float(r)) * u
+            if side:
+                left = a[0] - side if w == 4 else a[0]
+                s.rect(left, min(a[1], m[1]), side, side, ORANGE, ORANGE, 1.2, opacity=.25)
+                s.line(*a, *m, INK, 2.5)
+        s.line(*p(-.25, value(c, -.25)), *p(4.3, value(c, 4.3)), BLUE, 3)
+        for w, h in zip(WEEKS, TALL, strict=True):
+            s.dot(*p(w, h), ORANGE, 6)
+        s.text(292 + i * 350, 310, f"{t['sum']}: {num(float(area(c)))}", at='end', bold=True)
+    return s
 
-# ---- 3. the hand on the last mark
-P = lambda t, y: (84+138*t, 380-34*y)
-b = [f'<rect x="20" y="16" width="720" height="410" rx="10" fill="#fff" stroke="{SOFT}"/>'] + [line(*P(0, y), *P(4.4, y), '#eae4d4', 1.2) for y in range(0, 10)] + [line(*P(t, 0), *P(t, 9.6), '#eae4d4', 1.2) for t in range(5)]
-b += [line(*P(0, 0), *P(4.4, 0), INK, 2)] + [text(P(0, y)[0]-14, P(0, y)[1]+6, y, 17, INK, 'end') for y in (0, 4, 8)] + [text(P(t, 0)[0]-(14 if t == 4 else 0), 408, t, 17) for t in range(5)]
-b += [path(P, lambda t: 2.1+1.1*t, 0, 3, GREEN, 5), path(P, lambda t: 2.1+1.1*t, 3, 4, GREEN, 5, 'stroke-dasharray="4 9"'), path(P, FOUR, 0, 3, RED, 4.5), path(P, FOUR, 3, 4, RED, 4.5, 'stroke-dasharray="4 9"')]
-b += [dot(P(t, y), INK, 8) for t, y in enumerate(WILLOW[:4])]
-x, y = P(4, 8)
-b += [f'<g transform="translate({x:.1f} {y:.1f})"><path d="M86 34 L34 22 C18 34 -14 34 -20 22 C-34 24 -40 16 -32 10 C-42 6 -40 -4 -30 -4 C-36 -12 -28 -20 -18 -16 C-16 -24 -4 -24 4 -18 L40 -14 L92 -6 Z" fill="#f0cba8" stroke="{INK}" stroke-width="2" stroke-linejoin="round"/><path d="M-32 10 L-6 10 M-30 -4 L-4 -3 M-18 -16 L0 -13" stroke="{INK}" stroke-width="1.6" stroke-linecap="round"/><path d="M58 -12 L96 -7 L92 36 L54 26 Z" fill="#d9a41c" stroke="{INK}" stroke-width="2" stroke-linejoin="round"/></g>']
-b += [dot(P(4, 6.5), GREEN, 9), text(P(4, 0)[0]+18, P(4, 6.5)[1]+12, '6.5', 23, GREEN, 'start'), dot(P(4, 0), RED, 9), text(P(4, 0)[0]+18, P(4, 0)[1]-10, '0', 23, RED, 'start')]
-save('3-covered.svg', 760, 442, b, 'Four marks at 2, 3, 5 and 5, and a hand that covers the fifth one at 8. The green line through the four marks reaches 6.5 at week 4. The red curve through all four falls to 0')
 
-# ---- the still picture of the play
-P = lambda t, y: (54+104*t, 292-19.5*y)
-b = [line(*P(0, y), *P(5.1, y), '#eae4d4', 1.2) for y in range(0, 15, 2)] + [line(*P(t, 0), *P(t, 14.4), '#eae4d4', 1.2) for t in range(6)]
-b += [line(*P(0, 0), *P(5.1, 0), INK, 2), line(*P(SAT, 0), *P(SAT, 14.4), GOLD, 3, 'stroke-dasharray="6 5"')] + [text(P(0, y)[0]-10, P(0, y)[1]+5, y, 14, INK, 'end') for y in (0, 4, 8, 12)] + [text(P(t, 0)[0], 316, t, 15) for t in range(6)]
-b += [f'<rect x="{P(3.7, 0)[0]:.1f}" y="{P(0, 12)[1]-4:.1f}" width="{P(5.1, 0)[0]-P(3.7, 0)[0]:.1f}" height="7" fill="{WOOD}"/>', path(P, CURVE, 0, 4.5, RED, 4)] + [dot(P(t, y), INK, 7) for t, y in enumerate(WILLOW)] + [dot(P(SAT, CURVE(SAT)), RED, 7), text(P(SAT, 0)[0]+12, P(0, 13.1)[1]+5, '13.1', 17, RED, 'start')]
-save('play-still.svg', 640, 330, b, 'Five marks and a curve that goes through all of them and rises to 13.1 on Saturday')
+def matrix(t, num):
+    s, w, h, y = Sheet(700, 300), 50, 38, 48
+    for i, k in enumerate(WEEKS):
+        s.text(104, y + 26 + i * 43, f"{t['sunday']} {k}", at='end', size=15)
+    s.matrix(130, y, [[1, k] for k in WEEKS], w, h, lambda i, j: (ORANGE if j else BLUE, .18))
+    s.text(150, y - 18, t['one'], size=15)
+    s.text(212, y - 18, t['weeks'], size=15)
+    s.matrix(272, y + 64, [['a'], ['b']], w, h, lambda i, j: (ORANGE if i else BLUE, .18))
+    s.text(353, y + 113, '≈', size=26)
+    s.matrix(388, y, [[v] for v in TALL], w, h)
+    s.text(413, y - 18, t['heights'], size=15)
+    for i, (k, v) in enumerate(zip(WEEKS, TALL, strict=True)):
+        s.text(498, y + 26 + i * 43, f'a + {k}b ≈ {v}' if k > 1 else ('a + b ≈ 3' if k else 'a ≈ 2'), at='start', size=17)
+    s.text(155, 286, 'a ×', size=15)
+    s.text(212, 286, 'b ×', size=15)
+    return s
+
+
+def pin(t, num):
+    s = Sheet(700, 390)
+    p = frame(s, t, 130, 335, 95, 32, 9)
+    m, my = MEAN
+    for slope in (.5, .95, 1.85, 2.3):
+        s.line(*p(0 if my - 2 * slope > 0 else .2, my + ((0 if my - 2 * slope > 0 else .2) - 2) * type(my)(slope).limit_denominator(100)), *p(3.9, my + type(my)(slope).limit_denominator(100) * type(my)(19, 10)), GREY, 1.3, '5 5')
+    s.line(*p(-.2, value(BEST, -.2)), *p(4.2, value(BEST, 4.2)), BLUE, 3.5)
+    x, y = p(m, my)
+    s.line(x, y, *p(2, 0), INK, 1.3, '3 4')
+    s.line(x, y, *p(0, my), INK, 1.3, '3 4')
+    for w, h in zip(WEEKS, TALL, strict=True):
+        s.dot(*p(w, h), ORANGE, 6)
+    s.line(x, y, x + 20, y + 34, INK, 2.5)
+    s.dot(x, y, INK, 7)
+    s.text(x + 28, y + 50, f"{t['pin']} (2{';' if num(.5) == '0,5' else ','} {num(4.6)})", at='start', bold=True)
+    s.text(p(0, my)[0] + 8, p(0, my)[1] - 10, f"{t['meany']} {num(4.6)}", at='start', size=15)
+    s.text(p(2, 0)[0] + 8, p(2, 0)[1] - 12, t['mean'], at='start', size=15)
+    return s
+
+
+def oneday(t, num):
+    s = Sheet(700, 370)
+    p = frame(s, t, 150, 315, 90, 62, 7, step=1, low=3)
+    for slope in (-.7, 0, .55, 1):
+        s.line(*p(.15, 5 - 1.85 * slope), *p(3.85, 5 + 1.85 * slope), BLUE, 2.2)
+    for v in ONE_DAY:
+        s.dot(*p(2, v), ORANGE, 3.6)
+    s.text(540, 172, t['same'].split(' ')[0] + ' ' + ' '.join(t['same'].split(' ')[1:3]), at='start', size=15, bold=True)
+    s.text(540, 192, ' '.join(t['same'].split(' ')[3:]), at='start', size=15, bold=True)
+    return s
+
+
+def wild(t, num):
+    s = Sheet(700, 400)
+    p = frame(s, t, 70, 345, 92, 10.6, 28, right=5, step=4)
+    four = curve(4)
+    pts = [k / 40 for k in range(-1, 201)]
+    s.curve([p(k, value(four, k)) for k in pts], ORANGE, 3)
+    s.line(*p(0, value(BEST, 0)), *p(5.2, value(BEST, 5.2)), BLUE, 3)
+    for w, h in zip(WEEKS, TALL, strict=True):
+        s.dot(*p(w, h), INK, 6)
+    s.dot(*p(5, 27), ORANGE, 7)
+    s.text(p(5, 27)[0] + 14, p(5, 27)[1] + 5, t['says'], at='start', bold=True)
+    s.text(p(4.5, 19)[0] - 12, p(4.5, 19)[1], t['bent'], at='end', bold=True)
+    x, y = p(5, NEXT)
+    s.ring(x, y, 10, 10, INK, 2, '')
+    s.line(x + 9, y + 8, x + 14, y + 34, GREY, 1.2)
+    s.text(672, y + 50, t['after'], at='end', size=15)
+    s.text(p(3.1, 3)[0], p(3.1, 3)[1], t['line'], at='start', bold=True)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    pictures = (trees, two, matrix, pin, oneday, wild, road)
+    for n, (picture, title) in enumerate(zip(pictures, t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)
