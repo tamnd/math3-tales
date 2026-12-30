@@ -43,7 +43,7 @@ if __name__ == '__main__':
     assert [phi[d] for d in (1, 2, 4, 8)] == [1, 1, 2, 4] and [phi[d] for d in (1, 3, 9)] == [1, 2, 6] and 8 * 9 == 72
     assert 1 + 2 + 4 + 8 == 16 - 1 and 2 * (1 + 3 + 9) == 27 - 1 and sigma[28] == sigma[4] * sigma[7] == 7 * 8 == 56 == 2 * 28
     assert sum(divisors(28)[:-1]) == 28
-    assert [omega[2], omega[3], omega[6]] == [1, 1, 2] and mangoldt[6] == 0 < mangoldt[2] * mangoldt[3] and 89 * 97 == 8633 and primes_in(8633) == [89, 97]
+    assert [omega[2], omega[3], omega[6]] == [1, 1, 2] and mangoldt[6] == 0 < mangoldt[2] * mangoldt[3]
     assert [(tau[q], sigma[q], phi[q]) for q in (4, 8, 9, 5, 7)] == [(3, 7, 2), (4, 15, 4), (3, 13, 6), (2, 6, 4), (2, 8, 6)]
     assert sum(divisors(343)) == 400 == 20 ** 2 and 5040 == 16 * 9 * 5 * 7 and 5 * 3 * 2 * 2 == 60 and 2520 == 8 * 9 * 5 * 7
     # the rule of each counter, checked for all pairs m, n with mn <= LIMIT

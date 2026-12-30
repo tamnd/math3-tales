@@ -9,33 +9,33 @@ On Tuesday the queue at the Office of Divisors was so long that its end stood in
 
 At the counters nobody hurried. Each large visitor opened a large case, and the clerk packed bag after bag to see which divisors there were. The registrar walked up and down in her felt slippers and looked unhappy, as far as one can do that in a whisper.
 
-Oliver had thought about it all night. The heavy visitors were the trouble. So one should cut each of them into two light ones, send the halves to two clerks, and put the two answers together. He had brought the garden scissors.
+Oliver had thought about it all night. Only the heavy visitors took so long. So one should cut each of them into two light ones, send the halves to two clerks, and put the two answers together. He had brought a pair of scissors.
 
 ![Figure 1. The queue of the office on Tuesday. Oliver has an idea and a pair of scissors.](figs/01-en.svg)
 
-It was a good idea. It was also a bad idea, and it took him until lunch to find out which it was on which occasion.
+For some cuts it was a good idea and for others a bad one, and he needed the whole morning to find out for which.
 
 ## A cut that goes well
 
 The number 12 was the first who agreed to be cut. Its suitcase holds the blocks 2, 2 and 3. Oliver put 2 and 2 into one case and the 3 into another, so that $12=4\cdot3$. One clerk packed the bags of 4, which are 1, 2 and 4. A second clerk packed the bags of 3, which are 1 and 3.
 
-And now? A bag of 12 may hold some 2s and perhaps a 3. So it is one bag of the first clerk and one bag of the second, tipped together. Each bag from the left can meet each bag from the right, so there are not $3+2$ bags but $3\cdot2=6$. That is the correct answer for 12, and nobody has opened the large suitcase.
+A bag of 12 may hold some 2s and perhaps a 3. So it is one bag of the first clerk and one bag of the second, tipped together. Each bag from the left can meet each bag from the right, so there are not $3+2$ bags but $3\cdot2=6$. That is correct, and nobody has opened the large suitcase.
 
 $$\tau(12)=\tau(4)\cdot\tau(3)=3\cdot2=6$$
 
-This is why the answers are multiplied and not added. Whoever owns three hats and two coats can go out in six ways.
+The answers are multiplied, just as somebody with three hats and two coats can go out in six ways.
 
 ## A cut that goes wrong
 
 Oliver was so pleased that he cut 12 once more, because the scissors were still warm. This time he took $12=2\cdot6$. The clerk of 2 reported 2 bags, the clerk of 6 reported 4 bags, and Oliver multiplied and announced that 12 had 8 divisors.
 
-The number 12 turned pale. In all its life it had never had more than six.
+The number 12 turned pale. It had never had more than six.
 
 ![Figure 2. Each cell is one bag from the left number times one bag from the top number. On the left each divisor of 12 appears once. On the right the orange ones appear twice.](figs/02-en.svg)
 
-The picture shows what had happened. With the parts 2 and 6, both clerks had a block 2 on the desk. The bag 2 was packed by the first clerk, who took the 2 and left the other desk empty. It was packed a second time by the clerk of 6. In the end nobody can see from which desk a 2 has come. The bag 6 was counted twice in the same way. With the parts 4 and 3 this cannot happen: if you see a 2 in a bag, it came from the first desk, and if you see a 3, it came from the second. Each bag shows by itself how it was made, so it is counted once.
+The picture shows what had happened. With the parts 2 and 6, both clerks had a block 2 on the desk. The bag 2 was packed once by the first clerk and once by the clerk of 6, and in the end nobody can see from which desk a 2 has come. The bag 6 was counted twice in the same way. With the parts 4 and 3 this cannot happen. A 2 in a bag came from the first desk, and a 3 came from the second. Each bag shows by itself how it was made, so it is counted once.
 
-What spoils the cut is not the size of the parts. It is a prime that both of them have. The scissors may go only between strangers, which are two numbers without a common prime. The word for this in the books is coprime.
+The cut is spoiled by a prime that both parts have. So the scissors may go only between strangers, that is, between two numbers without a common prime. The word for this in the books is coprime.
 
 ::: {.verse}
 **The Boy with the Scissors**
@@ -62,9 +62,7 @@ A counter where the cut between strangers works is called **multiplicative**. If
 
 $$f(m\cdot n)=f(m)\cdot f(n)\quad\text{for strangers }m\text{ and }n.$$
 
-Why must the number 1 get the answer 1? Because 1 is a stranger to everybody, one may always cut $n=1\cdot n$, and then $f(n)=f(1)\cdot f(n)$. As soon as one $f(n)$ is different from 0, the factor $f(1)$ has to be 1.
-
-The numbers must be strangers, and the smallest case shows what happens if they are not. The number 4 has three divisors, and $\tau(2)\cdot\tau(2)=4$. A few counters are so easy-going that every cut is allowed, also between equal blocks. They are called **completely multiplicative**. The first little window, which says 1 to everybody, is one of them, and so is the second, which gives each number back to itself. The clerk who counts all the blocks and stamps plus or minus, $\lambda$, is one too: when two suitcases are tipped together, no block gets lost, and an odd count and an odd count make an even one, just as minus times minus makes plus.
+For two numbers that are not strangers this can fail. The number 4 has three divisors, but $\tau(2)\cdot\tau(2)=4$. A few counters allow every cut, also between equal blocks. They are called **completely multiplicative**. The plainest of them gives each number back to itself, so that $f(n)=n$.
 
 ## The lamps in a grid
 
@@ -72,23 +70,27 @@ Does the third counter allow the cut? It asks how many of the lamps from 1 to 12
 
 ![Figure 3. The numbers 1 to 12, sorted by two remainders. A column is blue if its remainder is a stranger of 4, and a row is orange if its remainder is a stranger of 3. A lamp is on where the two cross.](figs/03-en.svg)
 
-There are 12 numbers for 12 cells, and no cell gets two of them. For two numbers in one cell would have a difference that can be divided by 4 and by 3, and so by 12, and between 1 and 12 there is no room for this. Whether a number is even can be seen from its remainder at 4, and whether it can be divided by 3 can be seen from its remainder at 3. So the lit lamps are the crossings of 2 good columns with 2 good rows, and $\varphi(12)=\varphi(4)\cdot\varphi(3)=2\cdot2=4$. The same grid works for any two strangers $m$ and $n$, with $m$ columns and $n$ rows. If $m$ and $n$ had a common prime, the grid would have empty cells and crowded ones.
+There are 12 numbers for 12 cells, and no cell gets two of them. For two numbers in one cell would have a difference that can be divided by 4 and by 3, and so by 12, and the numbers from 1 to 12 are never so far apart. The column shows whether a number is even, and the row shows whether it can be divided by 3. So the lit lamps are the crossings of 2 good columns with 2 good rows, and $\varphi(12)=\varphi(4)\cdot\varphi(3)=2\cdot2=4$. The same grid works for any two strangers $m$ and $n$, with $m$ columns and $n$ rows.
 
-And the stamps? If all blocks are different on both desks, and the desks have no block in common, then all of them are different, and the signs multiply. If one desk has two equal blocks, its $0$ makes the product $0$, as it should. So $\mu$ is multiplicative too.
+The stamps multiply too. If all blocks are different on both desks, the signs multiply, and if one desk has two equal blocks, its $0$ makes the product $0$, as it should. So $\mu$ is multiplicative.
 
 ## Cut until nothing can be cut
 
-If one cut is good, more cuts are better. The number 360 can be cut twice, and then each case holds only one kind of prime: $360=8\cdot9\cdot5$. Here the scissors must stop. One more cut would go between two equal blocks.
+The number 360 can be cut twice, and then each case holds only one kind of prime: $360=8\cdot9\cdot5$. Here the scissors must stop. One more cut would go between two equal blocks.
 
 ![Figure 4. The suitcase of 360 in three parts. In each row the three light answers are multiplied.](figs/04-en.svg)
 
-A multiplicative counter is therefore known completely when one knows its answers for the **prime powers** 2, 4, 8, ..., 3, 9, 27, ..., 5, 25, ... Everything else is multiplication. For a prime power each question is easy, as the case has only one kind of block. The divisors of 8 are 1, 2, 4 and 8, so there are four of them. The strangers of 9 are all the numbers up to 9 except every third one, so $\varphi(9)=9-3=6$.
+A multiplicative counter is therefore known completely when one knows its answers for the **prime powers** 2, 4, 8, ..., 3, 9, 27, ..., 5, 25, ... Everything else is multiplication. For a prime power each question is easy, as the case has only one kind of block. The divisors of 8 are 1, 2, 4 and 8, so there are four of them. The strangers of 9 are all the numbers up to 9 except every third one, so $\varphi(9)=9-3=6$. In the same way $\varphi(8)=8-4$. For a prime $p$ every $p$-th number has to go, and that gives
 
-Only the sum looks like work. Must one add up $1+2+4+8$? With four numbers one may do it. With forty it is a sad way to spend a morning. Alice wrote the row down and then the same row doubled.
+$$\varphi(p^a)=p^a-p^{a-1}.$$
+
+Only the sum looks like work. Must one add up $1+2+4+8$? With four numbers one may do it, but forty would take the whole morning. Alice wrote down the row, called it $S$, and drew the doubled row $2S$ below it.
 
 ![Figure 5. The row S and the doubled row 2S. The grey blocks appear in both.](figs/05-en.svg)
 
-If you double each block, you get nearly the same row again. Only the 1 at the front is gone, and a 16 has come at the end. So the difference is $16-1$. But the doubled row minus the row is one row. Therefore $1+2+4+8=15$. With 3 it goes like this: three times the row minus the row is two rows, and so $1+3+9$ is half of $27-1$, which is $13$. For the prime $p$ it is one row fewer than $p$ rows, and one divides by $p-1$.
+The doubled row is nearly the same row again. Only the 1 at the front is gone, and a 16 has come at the end. So the difference $2S-S$ is $16-1$, and it is also one row. Therefore $1+2+4+8=15$. With 3, three rows minus one row are two rows, and so $1+3+9$ is half of $27-1$, which is $13$. With a prime $p$, take $p$ rows and put one away. What remains is $p-1$ rows, and it is also $p^{a+1}-1$:
+
+$$1+p+p^2+\cdots+p^a=\frac{p^{a+1}-1}{p-1}$$
 
 ## The rectangle
 
@@ -96,29 +98,26 @@ The sum of the divisors allows the cut as well, and the reason can be laid on th
 
 ![Figure 6. The twelve divisors of 72 as twelve tiles. The number on a tile is its area. The lower row is 9 times as high as the upper one.](figs/06-en.svg)
 
-Each tile is a bag of 72, and its area is the number on the bag. All tiles together are the sum of the divisors. But a rectangle does not care for tiles: its area is one side times the other, $15\cdot13=195$. In this way one adds twelve numbers with one multiplication.
+Each tile is a bag of 72, and its area is the number on the bag. All tiles together are the sum of the divisors. But the area of the rectangle is one side times the other, $15\cdot13=195$.
 
-Now comes the best part. The sides need not be cut into the bags themselves. Alice took for each bag $d$ the answer of the third counter, $\varphi(d)$. For 1, 2, 4, 8 these are 1, 1, 2, 4, and for 1, 3, 9 they are 1, 2, 6. The tile of the divisor $d$ has the area $\varphi(d)$, since the third counter allows the cut. And the sides had the lengths 8 and 9.
+The sides need not be cut into the bags themselves. Alice took for each bag $d$ the answer of the third counter, $\varphi(d)$. For 1, 2, 4, 8 these are 1, 1, 2, 4, and for 1, 3, 9 they are 1, 2, 6. The tile of the divisor $d$ has the area $\varphi(d)$, since the third counter allows the cut. And the sides had the lengths 8 and 9.
 
 ![Figure 7. The same twelve divisors. The sides are now cut into the values of φ, and the whole rectangle has the area 72.](figs/07-en.svg)
 
-The strangers of all the divisors of 72, added up, made 72. This is no accident of one number. The bags of 8 bring $1+(2-1)+(4-2)+(8-4)$, and each piece takes away what the piece before had put down, until only 8 is left. The same happens for each prime power, and the rectangle does the rest. So for every number $n$ the values $\varphi(d)$ of all its divisors add up to $n$.
-
-There is a rule behind both rectangles. Take any multiplicative counter $f$, and ask for the sum of $f(d)$ over all divisors $d$ of $n$. This is a new question, and so a new counter. It is multiplicative again, because the tiles of $m\cdot n$ always form a rectangle, with the bags of $m$ on one side and those of $n$ on the other.
+The strangers of all the divisors of 72, added up, made 72. This is no accident. The bags of 8 bring $1+(2-1)+(4-2)+(8-4)$. The first 1 and the $-1$ cancel, the 2 and the $-2$ cancel, the 4 and the $-4$ cancel, and 8 is left. The same happens for each prime power, and the rectangle does the rest. So for every number $n$ the values $\varphi(d)$ of all its divisors add up to $n$. Such a rectangle can be laid for every multiplicative counter.
 
 ## Who allows the cut?
 
 | Counter | A cut between strangers | A cut between any two |
 |---|---|---|
-| $\tau$, $\sigma$, $\varphi$, $\mu$ | multiply | goes wrong |
-| $\lambda$ and the three small windows | multiply | multiply |
-| $\omega$, kinds of primes | add | goes wrong |
+| $\tau$, $\sigma$, $\varphi$, $\mu$ | multiply | can go wrong |
+| each number itself | multiply | multiply |
+| $\omega$, kinds of primes | add | can go wrong |
 | $\Omega$, all blocks | add | add |
-| $\Lambda$, one kind only | goes wrong | goes wrong |
 
-The two bells do something of their own. If two suitcases without a common prime are tipped together, the bells ring first for one and then for the other. Such counts are added. And $\Lambda$ is of no use for cutting at all: it hears 2, and it hears 3, but for 6 it says $0$. So look at the question first, and bring the scissors afterwards.
+The two bells of the fourth counter add. If two suitcases without a common prime are tipped together, the bells ring first for one and then for the other.
 
-So the queue moved. The registrar's clerks now kept a list of the prime powers on the desk.
+So the queue moved. The clerks now kept a list of the prime powers on the desk.
 
 | Prime power | Its bags | $\tau$ | $\sigma$ | $\varphi$ |
 |---:|---|---:|---:|---:|
@@ -128,9 +127,7 @@ So the queue moved. The registrar's clerks now kept a list of the prime powers o
 | 5 | 1, 5 | 2 | 6 | 4 |
 | 7 | 1, 7 | 2 | 8 | 6 |
 
-Any other visitor is a row of multiplications from this list. When 360 came again, one of the clerks had 72 in the book already, with the sum 195, and 5 with the sum 6. He wrote 1170 without opening anything. A computer that needs the answers for all numbers up to a million does it like this: it takes each number apart into a smaller one that it has met before and one prime.
-
-But there is one visitor against whom scissors do not help. The number 8633 stood at the counter for a long time, and no one could see where to cut. It is $89\cdot97$. Whoever knows this has the answers in a moment, and whoever does not know it has to search. With two primes of several hundred digits, the search would last longer than the office. Secret messages are protected in this way.
+Any other visitor is a row of multiplications from this list. When 360 came again, the clerk had 72 in the book already, with the sum 195, and 5 with the sum 6. He wrote 1170 without opening anything.
 
 ## The road so far
 
@@ -146,14 +143,12 @@ At five o'clock the number 2520 came to the counter, with wet socks. It was cut 
 | Snip where kind from kind is parted,
 | And you'll finish what you started.
 | Ask each part, and multiply:
-| Every bag will pass you by
-| Once, not twice, and in its place,
-| Like a tile that knows its space.
+| No bag twice will pass you by.
 | But for bells you add instead.
 | Hang us up, and go to bed.
 :::
 
-The last visitor of that day was 28. It was cut into 4 and 7, and the second counter wrote $7\cdot8=56$. The clerk looked at the number, then at the visitor, then at the number again. For 56 is exactly twice 28. One of the divisors of 28 is 28 itself, and so all the others together, $1+2+4+7+14$, must make 28 as well. Can a number be its own sum?
+One sheet of that day still lay on the second counter. It belonged to the visitor 28, who had been cut into 4 and 7, and on it stood $7\cdot8=56$. The clerk looked at it once more. For 56 is exactly twice 28. One of the divisors of 28 is 28 itself, and so all the others together, $1+2+4+7+14$, must make 28 as well. Can a number be its own sum?
 
 ## The mathematical secret
 
@@ -169,7 +164,7 @@ The last visitor of that day was 28. It was cut into 4 and 7, and the second cou
 >
 > **Sum of the strangers.** $\displaystyle\sum_{d\mid n}\varphi(d)=n$.
 
-How to read the signs: $\gcd(m,n)$ is the greatest common divisor, and $\gcd(m,n)=1$ says that $m$ and $n$ are strangers. The prime power $p^a$ is a suitcase with $a$ blocks $p$. The large letter $F$ is the new counter, which adds the answers of the old counter $f$ over all divisors $d$ of $n$.
+How to read the signs: $\gcd(m,n)$ is the greatest common divisor, and $\gcd(m,n)=1$ says that $m$ and $n$ are strangers. One can always cut $n=1\cdot n$, so $f(n)=f(1)f(n)$, and that is why $f(1)$ has to be 1. The function $\lambda$ is completely multiplicative, and $\Lambda$ is not multiplicative. The prime power $p^a$ is a suitcase with $a$ blocks $p$. The large letter $F$ is the new counter, which adds the answers of the old counter $f$ over all divisors $d$ of $n$.
 
 ## Alice's notebook
 
