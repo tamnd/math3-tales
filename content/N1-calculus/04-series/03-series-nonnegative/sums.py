@@ -42,6 +42,8 @@ if __name__ == '__main__':
         assert sum(sides) <= 1 and max(sides) == F(1, 2 ** k) and sum(s * s for s in sides) <= F(1, 2 ** k)
     # powers: the bundle factor
     assert [f'{2 ** (1 - p):.3f}' for p in (0.5, 1, 1.1, 2, 3)] == ['1.414', '1.000', '0.933', '0.500', '0.250']
+    assert [sum(F(1, n ** 3) for n in r) <= b for r, b in ((range(4, 8), F(4, 64)), (range(8, 16), F(8, 512)))] == [True, True]
+    assert 1 / (1 - F(1, 4)) == F(4, 3) and abs(1024 ** 1.1 - 2048) < 1e-9 and 2 ** 10 == 1024
     assert 14.9 < 1 / (1 - 2 ** (1 - 1.1)) < 15
     for p in (1.1, 1.5, 2, 3):
         for k in range(0, 10):
