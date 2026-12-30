@@ -79,9 +79,11 @@ $$P=\frac15\begin{pmatrix}4&2\\2&1\end{pmatrix},\qquad P\begin{pmatrix}4\\3\end{
 
 What happens if we put the pebble into $P$? It lies on the road already, and the nearest place to it is itself. A second time changes nothing: $P^2=P$.
 
-The matrix is also symmetric, $P^{\mathsf T}=P$, and this is the mark of the square light. For the shadow of one arrow, multiplied by a second arrow, only the shadow of the second one counts, and so it does not matter which of the two is thrown on the road. The noon light, which falls straight down the map, takes $(x,y)$ to $(x,\tfrac x2)$. Its matrix has the rows $(1,0)$ and $(\tfrac12,0)$. A second time changes nothing there either, but it is not symmetric, and its place, stone $2$, is not the nearest.
+The matrix is also symmetric: the two numbers beside the diagonal are equal, so $P^{\mathsf T}=P$. This is the mark of the square light. The number in the first row, on the right, is the product of $(1,0)$ with the shadow of $(0,1)$. Take $(1,0)$ apart into its own shadow and a rest. The rest is square to the road and adds nothing. So only the product of the two shadows is left, $\tfrac25\cdot\tfrac15\cdot5=\tfrac25$. The number in the second row, on the left, is the product of the same two shadows in the other order.
 
-There is one thing that $P$ cannot do. The cat had meanwhile sat down behind the tower, at $(3.4,\ 4.2)$. His shadow is $(4.4,\ 2.2)$, the same as that of the tower. From the pebble alone nobody can say whether a tower or a cat has thrown it, and so $P$ has no inverse. What it forgets is the part square to the road. This is the splitting of the fly from the library: $P\mathbf b$ is the part in the world $W$, and $\mathbf b-P\mathbf b$ is the part in $W^\perp$.
+The noon light, which falls straight down the map, takes $(x,y)$ to $(x,\tfrac x2)$. Its matrix has the rows $(1,0)$ and $(\tfrac12,0)$. A second time changes nothing there either, but it is not symmetric, and its place, stone $2$, is not the nearest.
+
+There is one thing that $P$ cannot do. The cat had meanwhile sat down behind the tower, at $(3.4,\ 4.2)$. His shadow is $(4.4,\ 2.2)$, the same as that of the tower. From the pebble alone nobody can say whether a tower or a cat has thrown it, and so $P$ has no inverse, no matrix that could undo it. What it forgets is the part square to the road. This is the splitting of the fly from the library: $P\mathbf b$ is the part in the world $W$, and $\mathbf b-P\mathbf b$ is the part in $W^\perp$.
 
 ![Figure 5. The tower and the cat have the same shadow. The shadow does not know who made it.](figs/05-en.svg)
 
@@ -91,17 +93,17 @@ Behind the tower somebody is building a shed. So far it has two beams, which sta
 
 Oliver suggested taking the shadow of the sparrow on each beam and adding the two. On the first beam he found $\tfrac42\mathbf a_1$, on the second $\tfrac52\mathbf a_2$. Together that is $(2,\ 4.5,\ 2.5)$, which is $2.55$ beanpoles from the sparrow. The cat was sitting somewhere else, and nearer. The two beams do not stand at a right angle. Part of the way along one is also a way along the other, and Oliver had counted this part twice, as the leaning rulers did at the pond.
 
-The condition itself is as good as before. The error must be square to the whole cloth, and we know from the pencil that two tests are enough, one for each beam. The place is $\mathbf p=x_1\mathbf a_1+x_2\mathbf a_2$, and the tests are $\langle\mathbf a_1,\mathbf b-\mathbf p\rangle=0$ and $\langle\mathbf a_2,\mathbf b-\mathbf p\rangle=0$. With the products $2$, $1$, $2$ of the beams and $4$, $5$ for the sparrow they become
+The condition itself is as good as before. The error must be square to the whole cloth, and we know from the pencil that two tests are enough, one for each beam. The place is $\mathbf p=x_1\mathbf a_1+x_2\mathbf a_2$, and the tests are $\langle\mathbf a_1,\mathbf b-\mathbf p\rangle=0$ and $\langle\mathbf a_2,\mathbf b-\mathbf p\rangle=0$. Take the first test. The product of $\mathbf a_1$ with the sparrow is $4$, with itself $2$, and with $\mathbf a_2$ it is $1$. So the test says $4-2x_1-1x_2=0$. The second test goes in the same way, with $5$ for the sparrow, and together they are
 
 $$2x_1+x_2=4,\qquad x_1+2x_2=5$$
 
-These are called the **normal equations**, and "normal" here means square. The $1$ in each of them is the product of the two beams, the thing that Oliver had left out. The solution is $x_1=1$, $x_2=2$. So the place is $(1,3,2)$, and the error is $(1,-1,1)$, square to both beams and $\sqrt3\approx1.73$ long. There sat the cat.
+These are called the **normal equations**, and "normal" here means square. The $1$ in each of them is the product of the two beams, the thing that Oliver had left out. The first equation gives $x_2=4-2x_1$. Put this into the second, and $8-3x_1=5$ is left. So $x_1=1$ and $x_2=2$, the place is $(1,3,2)$, and the error is $(1,-1,1)$, square to both beams and $\sqrt3\approx1.73$ long. There sat the cat.
 
 ![Figure 6. The sparrow, the cloth and the nearest place on it.](figs/06-en.svg)
 
 ![Figure 7. The cloth seen from straight above. The two shadows on the beams, added, go too far.](figs/07-en.svg)
 
-Why is it the nearest place? For the same reason as the pebble: from any other place of the cloth, the square of the way is $3$ and something more. The two equations have exactly one solution as long as neither beam is a multiple of the other. If both beams ran along one line, they would carry no roof, but only a clothes line.
+Why is it the nearest place? For the same reason as the pebble: from any other place of the cloth, the square of the way is $3$ and something more. There is only one nearest place, and if neither beam is a multiple of the other, there is only one mixture of beams that reaches it. Then the two equations have exactly one solution. If both beams ran along one line, they would carry no roof, but only a clothes line.
 
 ## The road so far
 
@@ -127,7 +129,7 @@ What did all this need? One right angle, and no trying. The same sum finds the n
 >
 > **The matrix** $P=A(A^{\mathsf T}A)^{-1}A^{\mathsf T}$ gives $\mathbf p=P\mathbf b$. It has $P^2=P$ and $P^{\mathsf T}=P$. For orthonormal columns $Q$ it is only $P=QQ^{\mathsf T}$.
 
-The columns of $A$ are the beams, so $A^{\mathsf T}A$ is the table of their products with each other, and $A^{\mathsf T}\mathbf b$ is the list of their products with the sparrow. The hat on $\hat{\mathbf x}$ says "the best numbers that we can get". They need not hit $\mathbf b$ itself.
+The columns of $A$ are the beams, so $A^{\mathsf T}A$ is the table of their products with each other, and $A^{\mathsf T}\mathbf b$ is the list of their products with the sparrow. The small $-1$ means the inverse, the matrix that undoes $A^{\mathsf T}A$ (Chapter 3). It exists because the normal equations have exactly one solution when the columns are independent. The hat on $\hat{\mathbf x}$ says "the best numbers that we can get". They need not hit $\mathbf b$ itself.
 
 ## Alice's notebook
 

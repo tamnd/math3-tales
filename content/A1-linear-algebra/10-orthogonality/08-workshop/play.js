@@ -35,7 +35,6 @@ Tales.start('turn-mirror', (box, lang) => {
     else if (hit) say.textContent = (vi ? `Tới ${name} rồi! Gương ở ${num(turn, 1)}°. Chỗ cũ trừ chỗ mới là ${pair(v, 0)}, vuông góc với gương.` : `The image has reached ${name}! The mirror is at ${num(turn, 1)}°. Old place minus new place is ${pair(v, 0)}, and this is square to the mirror.`) + (found.has(0) && found.has(1) && goal < 2 ? (vi ? ' Gương của vườn và gương của tủ chổi vuông góc với nhau.' : ' The mirrors of the garden and of the cupboard are square to each other.') : '');
     else say.textContent = vi ? `Đích là ${name}, ${pair(y, 0)}. Gương ở ${num(turn, 1)}°. Ảnh chỉ tới ${pair(q, 1)}, còn cách đích ${num(miss, 1)}.` : `The target is ${name}, ${pair(y, 0)}. The mirror is at ${num(turn, 1)}°. The image points to ${pair(q, 1)} and misses by ${num(miss, 1)}.`;
     buttons.forEach((b, i) => b.setAttribute('aria-pressed', i === goal));
-    if (found.size === 4) box.dataset.won = 1;
   }
   const slider = el('input', { type: 'range', name: 'mirror', min: 0, max: 180, step: .5, value: turn, oninput: () => { turn = +slider.value; verdict = false; draw(); } });
   const button = (text, onclick) => el('button', { type: 'button', onclick }, text);

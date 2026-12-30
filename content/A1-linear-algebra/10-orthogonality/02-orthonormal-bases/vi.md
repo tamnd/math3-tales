@@ -21,7 +21,7 @@ Gọi hai chiếc thước là $\mathbf b_1$ và $\mathbf b_2$, tức là hai m�
 
 $$\|3\mathbf b_1+4\mathbf b_2\|^2=9+16+2\cdot12\,\langle\mathbf b_1,\mathbf b_2\rangle$$
 
-Số $25$ của Oliver có ở đó, nhưng phía sau còn một phần thứ ba mà cậu quên tính. Hai thước cùng dài $1$ nên tích $\langle\mathbf b_1,\mathbf b_2\rangle$ chính là cô-sin của góc giữa chúng. Với góc $60°$, tích ấy là $\tfrac12$, phần thứ ba là $12$, và đường tới nhà vịt dài $\sqrt{37}$ mét.
+Số $25$ của Oliver có ở đó, nhưng phía sau còn một phần thứ ba mà cậu quên tính. Hai thước cùng dài $1$ nên tích $\langle\mathbf b_1,\mathbf b_2\rangle$ chính là côsin của góc giữa chúng. Với góc $60°$, tích ấy là $\tfrac12$, phần thứ ba là $12$, và đường tới nhà vịt dài $\sqrt{37}$ mét.
 
 | Góc giữa hai thước | Phần thứ ba | Đường thẳng tới nơi | Tấm ván 5 mét |
 |---:|---:|---:|---|
@@ -70,7 +70,7 @@ Có con ếch ngồi trong cỏ, cách cây cọc hai mét về phía đông và
 
 $$\mathbf q_1=\left(\tfrac35;\tfrac45\right),\qquad\mathbf q_2=\left(-\tfrac45;\tfrac35\right)$$
 
-Phải đi bao xa theo mỗi chiếc thước thì tới chỗ con ếch? Nói cách khác, hai số $c_1$ và $c_2$ trong $\mathbf v=c_1\mathbf q_1+c_2\mathbf q_2$ là bao nhiêu? Hai số ấy gọi là **tọa độ** của con ếch theo cặp thước này. Ở những chương trước, muốn tìm chúng ta phải giải một hệ phương trình. Lần này Alice chỉ hỏi con ếch hai câu. Cô lấy tích của nó với từng chiếc thước:
+Chiếc nào cũng dài $1$, vì $\tfrac{9}{25}+\tfrac{16}{25}=1$, và tích của hai chiếc là $-\tfrac{12}{25}+\tfrac{12}{25}=0$. Phải đi bao xa theo mỗi chiếc thước thì tới chỗ con ếch? Nói cách khác, hai số $c_1$ và $c_2$ trong $\mathbf v=c_1\mathbf q_1+c_2\mathbf q_2$ là bao nhiêu? Hai số ấy gọi là **tọa độ** của con ếch theo cặp thước này. Ở những chương trước, muốn tìm chúng ta phải giải một hệ phương trình. Lần này Alice chỉ hỏi con ếch hai câu. Cô lấy tích của nó với từng chiếc thước:
 
 | Câu hỏi | Nhân từng vị trí | Trả lời |
 |---|---|---:|
@@ -87,13 +87,13 @@ Hỏi như thế với hai chiếc thước nằm nghiêng thì hỏng. Số đ�
 
 ![Hình 5. Trên hai thước nằm nghiêng, hai cái bóng dài 5 và 5,5, trong khi số đúng là 3 và 4.](figs/05-vi.svg)
 
-Cũng có khi các vector vuông góc với nhau nhưng độ dài không bằng $1$. Vẫn hỏi như thế được, chỉ cần chia câu trả lời cho tích của vector với chính nó. Với $(1;2;3)$ và ba vector $(1;1;1)$, $(1;-1;0)$, $(1;1;-2)$, ba câu trả lời là $6$, $-1$ và $-3$. Đem chia cho $3$, $2$ và $6$, ta được $2$, $-\tfrac12$ và $-\tfrac12$. Thước trực chuẩn thì không phải chia, vì số chia luôn là $1$.
+Cũng có khi các vector vuông góc với nhau nhưng độ dài không bằng $1$. Vẫn hỏi như thế được, chỉ cần chia câu trả lời cho tích của vector với chính nó. Với $(1;2;3)$ và ba vector $(1;1;1)$, $(1;-1;0)$, $(1;1;-2)$, ba câu trả lời là $6$, $-1$ và $-3$. Đem chia cho $3$, $2$ và $6$, ta được $2$, $-\tfrac12$ và $-\tfrac12$. Thử lại xem có đúng không: vị trí thứ nhất cho $2-\tfrac12-\tfrac12=1$, vị trí thứ hai cho $2+\tfrac12-\tfrac12=2$, vị trí thứ ba cho $2+0+1=3$. Với các vector trực chuẩn thì không phải chia, vì số chia luôn là $1$.
 
 ## Trong dãy không có ai thừa
 
 Alice còn một nỗi lo từ hồi học về những viên gạch xây nên một thế giới. Trong một dãy vector có thể lẫn một vector pha được từ những vector khác, có nó cũng chẳng thêm được gì. Với các vector trực chuẩn, có phải kiểm tra điều đó không?
 
-Giả sử một cách pha nào đó cho ra vector không: $c_1\mathbf q_1+c_2\mathbf q_2+c_3\mathbf q_3=\mathbf 0$. Lấy tích hai vế với $\mathbf q_1$. Bên trái chỉ còn $c_1$, bên phải là $0$. Vậy $c_1=0$, và làm tương tự thì các số kia cũng bằng $0$. Không vector nào pha được từ những vector còn lại, tức là chúng độc lập tuyến tính. Trong không gian $n$ chiều, $n$ vector độc lập làm thành một cơ sở. Cho nên cứ có $n$ vector trực chuẩn ở đó là ta có một **cơ sở trực chuẩn**, và chỗ nào cũng có tọa độ. Các vector mới chỉ trực giao cũng độc lập như thế, miễn là không vector nào bằng $\mathbf 0$.
+Nếu có một vector pha được từ các vector kia, ta chuyển hết sang một vế và được một cách pha cho ra vector không, dù các hệ số không cùng bằng $0$. Vậy hãy giả sử một cách pha nào đó cho ra vector không: $c_1\mathbf q_1+c_2\mathbf q_2+c_3\mathbf q_3=\mathbf 0$. Lấy tích hai vế với $\mathbf q_1$. Bên trái chỉ còn $c_1$, bên phải là $0$. Vậy $c_1=0$, và làm tương tự thì các số kia cũng bằng $0$. Không vector nào pha được từ những vector còn lại, tức là chúng độc lập tuyến tính. Trong không gian $n$ chiều, $n$ vector độc lập làm thành một cơ sở, nghĩa là pha chúng với nhau thì tới được mọi chỗ, mỗi chỗ đúng một cách (chương 5). Cho nên cứ có $n$ vector trực chuẩn ở đó là ta có một **cơ sở trực chuẩn**, và chỗ nào cũng có tọa độ. Các vector mới chỉ trực giao cũng độc lập như thế, miễn là không vector nào bằng $\mathbf 0$.
 
 ## Cây gậy dài nhất trong thùng
 
@@ -107,7 +107,7 @@ Cây gậy dài $3$ mét. Đó là định lý Pythagoras cho ba hướng, và b
 
 ## Ma trận mang theo giấy chứng nhận
 
-Xếp các chiếc thước thành các cột của một ma trận $Q$. Khi đó các hàng của ma trận chuyển vị $Q^{\mathsf T}$ cũng chính là những chiếc thước ấy, chỉ là nằm ngang. Mỗi số trong tích $Q^{\mathsf T}Q$ là một chiếc thước nhân với một chiếc thước. Vậy tích này chính là bảng trong giấy chứng nhận, và khi các cột trực chuẩn thì nó là ma trận đơn vị $I$. Còn tích $Q^{\mathsf T}\mathbf v$ là hỏi $\mathbf v$ mọi câu cùng một lúc.
+Xếp các chiếc thước thành các cột của một ma trận $Q$. Khi đó các hàng của ma trận chuyển vị $Q^{\mathsf T}$ cũng chính là những chiếc thước ấy, chỉ là nằm ngang. Mỗi số trong tích $Q^{\mathsf T}Q$ là một chiếc thước nhân với một chiếc thước. Vậy tích này chính là bảng trong giấy chứng nhận, và khi các cột trực chuẩn thì nó là ma trận đơn vị $I$, có $1$ trên đường chéo và $0$ ở mọi chỗ khác. Còn tích $Q^{\mathsf T}\mathbf v$ là hỏi $\mathbf v$ mọi câu cùng một lúc.
 
 ![Hình 7. Bảng tích là một phép nhân ma trận, tọa độ của con ếch cũng thế.](figs/07-vi.svg)
 

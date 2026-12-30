@@ -61,7 +61,7 @@ Bớt đi vừa đúng một $\mathbf v$ không phải do may. Hai mũi tên dà
 
 $$\langle\mathbf x+\mathbf y,\ \mathbf x-\mathbf y\rangle=\|\mathbf x\|^2-\|\mathbf y\|^2=0$$
 
-Tấm gương đi từ cái đinh qua điểm giữa ấy. Hai mũi tên dài khác nhau thì không ra số $0$, và không tấm gương nào giúp được. Còn nếu $\mathbf x$ và $\mathbf y$ dài bằng nhau mà không trùng nhau, bao giờ cũng có đúng một tấm gương đổi chỗ chúng. Không cần biết góc nào cả, chỉ cần một phép trừ.
+Tấm gương đi từ cái đinh qua điểm giữa ấy. Hai mũi tên dài khác nhau thì không ra số $0$, và không tấm gương nào giúp được. Còn nếu $\mathbf x$ và $\mathbf y$ dài bằng nhau mà không trùng nhau, có đúng một tấm gương đi qua cái đinh đổi chỗ chúng. Không cần biết góc nào cả, chỉ cần một phép trừ.
 
 Hai đứa đẩy gương vào đúng chỗ. Trong gương, tấm biển giờ nằm ngang, chỉ ra cửa vườn, dù chữ trên đó viết ngược, đã là phép lật thì phải thế. Rồi Oliver xoay tấm biển thật quanh cái đinh cho tới khi nó cùng hướng với ảnh. Giáo sư đi ngang qua, hỏi ai đã đo góc. Chẳng ai đo cả.
 
@@ -81,7 +81,7 @@ Nếu tính chính xác thì hai tấm tốt như nhau. Nhưng máy tính chỉ 
 | Pháp tuyến | (0; 0,2) | (10; 0,2) |
 | Kết quả | (5; −0,20) | (−5,00; 0,00) |
 
-Gương gần phải dựa vào một hiệu rất nhỏ của hai số gần bằng nhau, mà làm tròn đã nuốt mất cả cái hiệu ấy. Ảnh của nó vẫn lệch y như trước, chỉ khác là lệch xuống dưới. Ở gương xa, hai số được cộng lại, và sai $0{,}004$ thì chẳng hại gì tới số $10$. Từ đó có quy tắc: luôn đưa mũi tên sang phía mà nó không ở. Dấu trừ sinh ra lúc ấy không phải là sai số. Ta biết có nó, và cuối cùng đổi lại dấu là được.
+Gương gần phải dựa vào một hiệu rất nhỏ của hai số gần bằng nhau, mà làm tròn đã nuốt mất cả cái hiệu ấy. Ảnh của nó vẫn lệch y như trước, chỉ khác là lệch xuống dưới. Ở gương xa, hai số được cộng lại, và sai $0{,}004$ thì chẳng hại gì tới số $10$. Từ đó có quy tắc: hãy đưa mũi tên sang phía mà nó không ở. Dấu trừ sinh ra lúc ấy không phải là sai số. Ta biết có nó, và cuối cùng đổi lại dấu là được.
 
 ![Hình 6. Mũi tên gần nằm ngang, chiều cao vẽ lớn gấp mười lần. Gương gần đưa trượt, gương xa đưa trúng.](figs/06-vi.svg)
 
@@ -102,7 +102,7 @@ Chỉ vì một tấm biển mà làm từng ấy việc thì hơi phí công. N
 
 $$A=\begin{pmatrix}1&-4&-3\\2&2&-1\\2&3&1\end{pmatrix}$$
 
-Cột thứ nhất $(1;2;2)$ dài $3$. Gương xa đưa nó tới $(-3;0;0)$, pháp tuyến là $(4;2;2)$. Cả ba cột cùng đi qua tấm gương này. Sau đó phần dưới của cột thứ hai là $(3;4)$, đúng tấm biển hồi nãy. Tấm gương thứ hai có pháp tuyến $(0;8;4)$ và đưa phần ấy tới $(-5;0)$.
+Cột thứ nhất $(1;2;2)$ dài $3$. Gương xa đưa nó tới $(-3;0;0)$, pháp tuyến là $(4;2;2)$. Cả ba cột cùng đi qua tấm gương này. Chẳng hạn cột thứ hai $(-4;2;3)$ có tích với pháp tuyến là $-16+4+6=-6$, còn tích của pháp tuyến với chính nó là $24$. Hai lần $\tfrac{-6}{24}$ là $-\tfrac12$, nên ta cộng thêm nửa pháp tuyến và được $(-2;3;4)$. Bây giờ phần dưới của cột thứ hai là $(3;4)$, đúng tấm biển hồi nãy. Tấm gương thứ hai có pháp tuyến $(0;8;4)$ và đưa phần ấy tới $(-5;0)$.
 
 $$A\ \xrightarrow{\ H_1\ }\ \begin{pmatrix}-3&-2&1\\0&3&1\\0&4&3\end{pmatrix}\ \xrightarrow{\ H_2\ }\ \begin{pmatrix}-3&-2&1\\0&-5&-3\\0&0&1\end{pmatrix}=R$$
 
@@ -110,7 +110,7 @@ Liệu gương thứ hai có làm hỏng việc của gương thứ nhất? Khô
 
 ![Hình 7. Hai tấm gương, và các số không đi xuống như bậc thang. Ô vàng còn đang làm, ô xanh đã xong.](figs/07-vi.svg)
 
-Cuối cùng ta có một tam giác, như tam giác biên lai trong hộp của bác William, và đúng là cùng một thứ. Ta có $H_2H_1A=R$. Gương nào cũng tự đưa về được, nên $A=H_1H_2R$, và $Q=H_1H_2$ trực giao vì nó ghép từ những máy trực giao. Lại là $A=QR$. Bác William bớt hình chiếu cho tới khi các thanh vuông góc. Còn gương thì làm ra số không cho tới khi chỉ còn một tam giác. Hai cách chỉ có thể khác nhau ở dấu, vì gương xa hay để lại dấu trừ trên đường chéo.
+Cuối cùng ta có một tam giác, như tam giác biên lai trong hộp của bác William, và đúng là cùng một thứ. Ta có $H_2H_1A=R$. Gương nào cũng tự đưa về được, nên $A=H_1H_2R$, và $Q=H_1H_2$ trực giao, vì hai cỗ máy đều giữ nguyên mọi độ dài thì chạy nối nhau cũng giữ nguyên. Lại là $A=QR$. Bác William bớt hình chiếu cho tới khi các thanh vuông góc. Còn gương thì làm ra số không cho tới khi chỉ còn một tam giác. Hai cách chỉ có thể khác nhau ở dấu, vì gương xa hay để lại dấu trừ trên đường chéo.
 
 ## Thanh gỗ gần như nằm bẹp
 
@@ -125,7 +125,7 @@ Còn một lời hứa từ xưởng của bác William. Khi một thanh xiên g
 
 ![Hình 8. Hai thanh lệch nhất trong tám thanh mới. Bên trái làm bằng cách bớt hình chiếu, bên phải làm bằng gương.](figs/08-vi.svg)
 
-Với tám thanh, trong số các thanh "đã vuông góc" có hai thanh gần như chập vào nhau. Còn gương thì không thấy khó khăn gì. Lý do là: pháp tuyến có thế nào thì gương vẫn là gương. Dù sai số làm tròn đẩy pháp tuyến lệch đi một chút, cỗ máy vẫn trực giao, mà máy trực giao không phóng to sai số cũ, như vụn bánh trong bếp đã cho thấy. Với vài thanh chỉ hơi ngả, cách của bác William vẫn tốt và dễ hiểu hơn. Với những ma trận lớn hoặc khó, máy tính dùng gương.
+Với tám thanh, trong số các thanh "đã vuông góc" có hai thanh gần như chập vào nhau. Còn gương thì không thấy khó khăn gì. Lý do là: pháp tuyến có thế nào thì gương vẫn là gương. Dù sai số làm tròn đẩy pháp tuyến lệch đi một chút, cỗ máy vẫn trực giao, mà máy trực giao không phóng to sai số cũ, như vụn bánh trong bếp đã cho thấy. Với vài thanh chỉ hơi ngả, cách của bác William vẫn tốt và dễ hiểu hơn. Nhưng các chương trình máy tính thông dụng để tìm $A=QR$ thì dùng gương.
 
 Người ta thậm chí không viết ma trận $H$ ra. Với một cột có một nghìn số, $H$ sẽ có một triệu số. Công thức chỉ cần tích của các dãy số và một phép trừ, cỡ vài nghìn bước nhỏ.
 
@@ -135,7 +135,7 @@ Người ta thậm chí không viết ma trận $H$ ra. Với một cột có m�
 
 Tấm biển bây giờ chỉ ra vườn, và Oliver đã làm lành với cậu bé trong gương. Cậu vẫn bảo rằng về hai bàn tay thì cậu nói đúng, chỉ sai có lý do.
 
-Từ nhà hát tới hành lang này, lần nào cũng chỉ một điều giúp được. Hai hướng vuông góc không quấy rầy nhau, nên cứ hỏi hướng này mà để yên hướng kia. Cuối hành lang có một cánh cửa xưa nay vẫn khóa. Hôm nay nó mở, trên cửa treo tấm thiếp có nét chữ của giáo sư: "Phòng thí nghiệm. Thứ gì cũng được sờ vào." Tự tay xoay tấm gương thì sẽ thấy những gì?
+Từ nhà hát tới hành lang này, cùng một điều đã giúp hết lần này đến lần khác. Hai hướng vuông góc không quấy rầy nhau, nên cứ hỏi hướng này mà để yên hướng kia. Cuối hành lang có một cánh cửa xưa nay vẫn khóa. Hôm nay nó mở, trên cửa treo tấm thiếp có nét chữ của giáo sư: "Phòng thí nghiệm. Thứ gì cũng được sờ vào." Tự tay xoay tấm gương thì sẽ thấy những gì?
 
 ## Bí mật toán học
 

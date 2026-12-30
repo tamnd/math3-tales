@@ -64,7 +64,7 @@ A frog sat in the grass, two metres to the east of the post and one metre to the
 
 $$\mathbf q_1=\left(\tfrac35,\tfrac45\right),\qquad\mathbf q_2=\left(-\tfrac45,\tfrac35\right)$$
 
-How far must one go along each ruler to reach the frog? In other words, what are the numbers $c_1$ and $c_2$ in $\mathbf v=c_1\mathbf q_1+c_2\mathbf q_2$? These numbers are the **coordinates** of the frog for this pair of rulers. In earlier chapters we had to solve a system of equations to find them. Alice asked the frog two questions instead. She took its product with each ruler:
+Both have length $1$, because $\tfrac{9}{25}+\tfrac{16}{25}=1$, and their product is $-\tfrac{12}{25}+\tfrac{12}{25}=0$. How far must one go along each ruler to reach the frog? In other words, what are the numbers $c_1$ and $c_2$ in $\mathbf v=c_1\mathbf q_1+c_2\mathbf q_2$? These numbers are the **coordinates** of the frog for this pair of rulers. In earlier chapters we had to solve a system of equations to find them. Alice asked the frog two questions instead. She took its product with each ruler:
 
 | Question | Place by place | Answer |
 |---|---|---:|
@@ -81,13 +81,13 @@ With the leaning rulers the same question goes wrong. The duck house is at $3$ a
 
 ![Figure 5. On leaning rulers the shadows are 5 and 5.5, although the right numbers are 3 and 4.](figs/05-en.svg)
 
-Sometimes the vectors are at right angles but their length is not $1$. The question still works, if we divide the answer by the product of the vector with itself. For $(1,2,3)$ and the three vectors $(1,1,1)$, $(1,-1,0)$, $(1,1,-2)$, the answers are $6$, $-1$ and $-3$. Divided by $3$, $2$ and $6$ they give $2$, $-\tfrac12$ and $-\tfrac12$. An orthonormal pair has done these divisions in advance.
+Sometimes the vectors are at right angles but their length is not $1$. The question still works, if we divide the answer by the product of the vector with itself. For $(1,2,3)$ and the three vectors $(1,1,1)$, $(1,-1,0)$, $(1,1,-2)$, the answers are $6$, $-1$ and $-3$. Divided by $3$, $2$ and $6$ they give $2$, $-\tfrac12$ and $-\tfrac12$. Put them back to see that they are right: the first places give $2-\tfrac12-\tfrac12=1$, the second give $2+\tfrac12-\tfrac12=2$, and the third give $2+0+1=3$. With orthonormal vectors there is nothing to divide, because each product with itself is $1$.
 
 ## Nobody in the list is useless
 
 Alice had a worry from the chapter about bricks and worlds. A list of vectors can contain one that is a mixture of the others and adds nothing new. Must one check this for orthonormal vectors too?
 
-Suppose that some mixture gives nothing: $c_1\mathbf q_1+c_2\mathbf q_2+c_3\mathbf q_3=\mathbf 0$. Ask it the question of $\mathbf q_1$. On the left only $c_1$ is left, and on the right is $0$. So $c_1=0$, and in the same way all the others are $0$. No vector of the list is a mixture of the others, and they are independent. In a space with $n$ dimensions, $n$ independent vectors are a basis, so any $n$ orthonormal vectors there are an **orthonormal basis**, and every place has its coordinates. For vectors that are only orthogonal it is just as true, provided that none of them is $\mathbf 0$.
+If one of them were a mixture of the others, we could bring everything to one side and get a mixture that gives nothing, although not all its numbers are $0$. So suppose that some mixture gives nothing: $c_1\mathbf q_1+c_2\mathbf q_2+c_3\mathbf q_3=\mathbf 0$. Ask it the question of $\mathbf q_1$. On the left only $c_1$ is left, and on the right is $0$. So $c_1=0$, and in the same way all the others are $0$. No vector of the list is a mixture of the others: they are independent. In a space with $n$ dimensions, $n$ independent vectors are a basis, which means that their mixtures reach every place in exactly one way (Chapter 5). So any $n$ orthonormal vectors there are an **orthonormal basis**, and every place has its coordinates. For vectors that are only orthogonal it is just as true, provided that none of them is $\mathbf 0$.
 
 ## The longest thing in the box
 
@@ -101,7 +101,7 @@ The stick is $3$ metres long. This is Pythagoras for three directions, and it wo
 
 ## A matrix that carries its certificate
 
-If the rulers are the columns of a matrix $Q$, then the rows of $Q^{\mathsf T}$, the transpose, are the same rulers lying down. Each number in the product $Q^{\mathsf T}Q$ is one ruler times one ruler. So this product is just the table of the certificate, and for orthonormal columns it is the identity matrix $I$. The product $Q^{\mathsf T}\mathbf v$ asks all the questions about $\mathbf v$ at once.
+If the rulers are the columns of a matrix $Q$, then the rows of $Q^{\mathsf T}$, the transpose, are the same rulers lying down. Each number in the product $Q^{\mathsf T}Q$ is one ruler times one ruler. So this product is just the table of the certificate, and for orthonormal columns it is the identity matrix $I$, with $1$ on the diagonal and $0$ everywhere else. The product $Q^{\mathsf T}\mathbf v$ asks all the questions about $\mathbf v$ at once.
 
 ![Figure 7. The table of products is a product of matrices, and the coordinates of the frog are one too.](figs/07-en.svg)
 

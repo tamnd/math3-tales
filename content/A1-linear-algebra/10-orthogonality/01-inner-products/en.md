@@ -37,13 +37,13 @@ $$\|\mathbf u-\mathbf v\|^2=\|\mathbf u\|^2+\|\mathbf v\|^2-2\,(u_1v_1+u_2v_2)$$
 
 ![Figure 2. The same calculation for two pairs of arrows. The third side obeys Pythagoras only when the sum of products is 0.](figs/02-en.svg)
 
-Pythagoras says that a corner is square exactly when the square of the third side is the sum of the other two squares. So the corner is square exactly when the last bracket is $0$. If the bracket is positive, the third side is too short for a right angle, and the arrows lean towards each other. If it is negative, they lean apart. For the angle itself, divide the sum by the two lengths. The first pair gives $5/(\sqrt{10}\cdot\sqrt5)\approx0.707$, which is the cosine of $45°$.
+Pythagoras says that a corner is square exactly when the square of the third side is the sum of the other two squares. So the corner is square exactly when the last bracket is $0$. If the bracket is positive, the third side is too short for a right angle, and the arrows lean towards each other. If it is negative, they lean apart. For the angle itself, divide the sum by the two lengths, as in Chapter 1. The result is the **cosine** of the angle, a number that a calculator turns back into degrees: $1$ belongs to $0°$, $0$ belongs to $90°$, and $-1$ belongs to $180°$. The first pair gives $5/(\sqrt{10}\cdot\sqrt5)\approx0.707$, the cosine of $45°$.
 
 This rule needs no eye and no corner. It needs two lists of numbers that are equally long, and it does not care how long they are.
 
 ## The forks give eight readings
 
-Eleanor owned two tuning forks. When you strike a fork, its arm swings out and back and pushes the air, and the air pushes your ear. In the time in which the low fork swings once, the high fork swings twice. Alice wrote down how far each arm was from its place of rest at eight equal moments, with $1$ for the farthest it ever goes.
+Eleanor owned two tuning forks. When you strike a fork, its arm swings out and back and pushes the air, and the air pushes your ear. In the time in which the low fork swings once, the high fork swings twice. Alice wrote down how far each arm was from its place of rest at eight moments with equal gaps between them, with $1$ for the farthest it ever goes. An arm that swings like this draws a smooth wave, the sine curve of trigonometry. We need only its heights: halfway in time between rest and the farthest point, the height is $\sqrt{1/2}$, about $0.71$.
 
 | Moment | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | Sum |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -102,7 +102,9 @@ A rule that gives lengths and angles has to keep three promises. A rule that kee
 
 Then the length is $\|\mathbf v\|=\sqrt{\langle\mathbf v,\mathbf v\rangle}$, the distance is the length of $\mathbf u-\mathbf v$, and the cosine of the angle is $\langle\mathbf u,\mathbf v\rangle$ divided by the two lengths.
 
-One danger is left. A cosine is never above $1$ or below $-1$. If the division gave $1.3$, there would be no angle at all. Alice drew the shadow of $\mathbf v$ on the line of $\mathbf u$. What is left of $\mathbf v$ after we take the shadow away is square to $\mathbf u$, so Pythagoras holds: shadow squared plus rest squared is $\|\mathbf v\|^2$. The square of the rest is never negative, so the shadow is never longer than $\mathbf v$. And the shadow has the length $|\langle\mathbf u,\mathbf v\rangle|/\|\mathbf u\|$. Therefore
+One danger is left. A cosine is never above $1$ or below $-1$. If the division gave $1.3$, there would be no angle at all. Alice drew the shadow of $\mathbf v$ on the line of $\mathbf u$. The shadow is a multiple $c\,\mathbf u$, and the rest $\mathbf v-c\,\mathbf u$ is square to $\mathbf u$. So Pythagoras holds: shadow squared plus rest squared is $\|\mathbf v\|^2$. The square of the rest is never negative, and therefore the shadow is never longer than $\mathbf v$.
+
+How long is the shadow? That the rest is square to $\mathbf u$ means $\langle\mathbf u,\mathbf v\rangle-c\,\langle\mathbf u,\mathbf u\rangle=0$. So $c$ is $\langle\mathbf u,\mathbf v\rangle/\|\mathbf u\|^2$, and $c\,\mathbf u$ has the length $|\langle\mathbf u,\mathbf v\rangle|/\|\mathbf u\|$. This is at most $\|\mathbf v\|$, or in other words
 
 $$|\langle\mathbf u,\mathbf v\rangle|\le\|\mathbf u\|\,\|\mathbf v\|$$
 
@@ -124,7 +126,7 @@ Eleanor told Oliver to shut his eyes. She made a sound with $3$ parts of the low
 
 $$\langle s,\text{low}\rangle=3\,\langle\text{low},\text{low}\rangle+5\,\langle\text{high},\text{low}\rangle$$
 
-and the second part is $0$, because the two tones are orthogonal. However loud the high tone is, it does not say a word. Divide by $\langle\text{low},\text{low}\rangle$, which is $\pi$, and out comes $3$. The same question with the high tone gives $5$.
+and the second part is $0$, because the two tones are orthogonal. However loud the high tone is, it does not say a word. Now divide by $\langle\text{low},\text{low}\rangle$. This number is $\pi$: the squares of the eight readings of a fork add up to $4$, so a square is $\tfrac12$ on the average, and that during the time $2\pi$ makes $\pi$. Out comes $3$. The same question with the high tone, divided by the same $\pi$, gives $5$.
 
 ![Figure 8. Above, each question gets one answer, because the tones are orthogonal. Below, the second tone leans on the first, and the answer is wrong.](figs/08-en.svg)
 

@@ -25,7 +25,7 @@ vừa đúng một thanh thứ nhất. Còn lại $\mathbf u_2=(1;3)-(2;1)=(-1;2
 
 ![Hình 2. Thanh thứ hai bỏ đi hình chiếu của mình lên thanh thứ nhất. Phần còn lại đứng vuông góc.](figs/02-vi.svg)
 
-Bác William viết biên lai: "Bớt của thanh 2: một thanh 1." Alice nhìn tờ biên lai hồi lâu rồi thấy yên tâm về cái lán. Tờ giấy ấy nói rằng $\mathbf a_2=\mathbf u_2+1\,\mathbf a_1$, nên ai có hai thanh mới đều ghép lại được thanh cũ. Cái gì pha được từ hai thanh cũ thì cũng pha được từ hai thanh mới, và ngược lại. Hai cặp sinh ra cùng một không gian con.
+Bác William viết biên lai: "Bớt của thanh 2: một thanh 1." Alice nhìn tờ biên lai hồi lâu rồi thấy yên tâm về cái lán. Tờ giấy ấy nói rằng $\mathbf a_2=\mathbf u_2+1\,\mathbf a_1$, nên ai có hai thanh mới đều ghép lại được thanh cũ, và cái gì pha được từ hai thanh cũ thì cũng pha được từ hai thanh mới. Đọc ngược lại, nó nói rằng $\mathbf u_2=\mathbf a_2-1\,\mathbf a_1$, nên chiều kia cũng đúng. Hai cặp sinh ra cùng một không gian con.
 
 ![Hình 3. Cùng một chỗ, tới bằng hai cách: theo hai thanh cũ và theo hai thanh mới.](figs/03-vi.svg)
 
@@ -46,7 +46,7 @@ Giờ đến ba thanh lớn, $\mathbf a_1=(1;1;0)$, $\mathbf a_2=(1;0;1)$ và $\
 
 Tích với thanh thứ nhất là $-\tfrac12$. Lúc trước thanh gỗ ngả về một phía, bây giờ nó ngả sang phía kia.
 
-Sai ở đâu? Trong thanh cũ $\mathbf a_2$ vẫn còn một mẩu của thanh thứ nhất. Bớt đi một phần $\mathbf a_2$ là lại bớt thêm một ít $\mathbf a_1$ nữa. Còn thanh $\mathbf u_2$ đã chỉnh thì vuông góc với $\mathbf a_1$, bớt theo nó bao nhiêu cũng không động đến góc vuông với thanh thứ nhất. Cho nên thanh thứ ba phải bớt theo những thanh đã chỉnh xong, không theo thanh cũ. Hình chiếu của $\mathbf a_3$ lên $\mathbf u_2$ là $\tfrac13\mathbf u_2$, và
+Sai ở đâu? Trong thanh cũ $\mathbf a_2$ vẫn còn một mẩu của thanh thứ nhất. Bớt đi một phần $\mathbf a_2$ là lại bớt thêm một ít $\mathbf a_1$ nữa. Còn thanh $\mathbf u_2$ đã chỉnh thì vuông góc với $\mathbf a_1$: tích của nó với $\mathbf a_1$ bằng $0$, tích của mọi bội số của nó cũng vậy. Bớt theo $\mathbf u_2$ bao nhiêu thì tích với thanh thứ nhất vẫn giữ nguyên. Cho nên thanh thứ ba phải bớt theo những thanh đã chỉnh xong, không theo thanh cũ. Tích của $\mathbf a_3$ với $\mathbf u_2$ là $-\tfrac12+1=\tfrac12$, tích của $\mathbf u_2$ với chính nó là $\tfrac14+\tfrac14+1=\tfrac32$. Vậy hình chiếu của $\mathbf a_3$ lên $\mathbf u_2$ là $\tfrac13\mathbf u_2$, và
 
 $$\mathbf u_3=\mathbf a_3-\tfrac12\,\mathbf a_1-\tfrac13\,\mathbf u_2=\left(-\tfrac23;\ \tfrac23;\ \tfrac23\right)$$
 
@@ -92,7 +92,7 @@ $$\underbrace{\begin{pmatrix}2&1\\1&3\end{pmatrix}}_{A}=\underbrace{\frac1{\sqrt
 
 Dưới đường chéo của $R$ là số $0$. Nhất định phải thế, vì thanh thứ nhất xong trước khi thanh thứ hai đến, trong nó không có gì của thanh thứ hai. Với mười thanh thì sẽ có cả một tam giác số không. Cách viết này gọi là **phân tích QR**: $A=QR$, trong đó $Q$ có các cột trực chuẩn, còn $R$ là ma trận tam giác trên.
 
-Vậy hộp biên lai dùng để làm gì? Giả sử phải giải $A\mathbf x=\mathbf b$ với $\mathbf b=(4;7)$. Nhân bên trái với $Q^{\mathsf T}$. Vì $Q^{\mathsf T}Q=I$ nên chỉ còn $R\mathbf x=Q^{\mathsf T}\mathbf b=(3\sqrt5;\ 2\sqrt5)$. Hàng cuối nói $\sqrt5\,x_2=2\sqrt5$, vậy $x_2=2$. Hàng trên nói $x_1+x_2=3$, vậy $x_1=1$. Hệ tam giác cứ giải từ dưới lên, mỗi hàng chỉ có thêm một ẩn mới.
+Vậy hộp biên lai dùng để làm gì? Giả sử phải giải $A\mathbf x=\mathbf b$ với $\mathbf b=(4;7)$. Nhân bên trái với $Q^{\mathsf T}$. Vì $Q^{\mathsf T}Q=I$ nên chỉ còn $R\mathbf x=Q^{\mathsf T}\mathbf b$. Vế phải là tích của $\mathbf b$ với hai cây thước, $\tfrac{8+7}{\sqrt5}=3\sqrt5$ và $\tfrac{-4+14}{\sqrt5}=2\sqrt5$. Hàng cuối nói $\sqrt5\,x_2=2\sqrt5$, vậy $x_2=2$. Hàng trên nói $x_1+x_2=3$, vậy $x_1=1$. Thử lại: một lần $(2;1)$ cộng hai lần $(1;3)$ được đúng $(4;7)$. Hệ tam giác cứ giải từ dưới lên, mỗi hàng chỉ có thêm một ẩn mới.
 
 ## Con đường đã đi
 

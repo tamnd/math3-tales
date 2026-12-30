@@ -19,7 +19,7 @@ Mèo Euclid nãy giờ ngủ trên bộ bách khoa toàn thư. Nó dậy, đi v�
 
 Đứng ở bên hông mà nhìn thì rõ. Mặt bàn thì dốc, cây bút thì thẳng đứng, nên so với tờ giấy, nó nghiêng đi khá nhiều. Nó vuông góc với một đường trên giấy, còn với các đường khác thì không.
 
-Alice viết lại bằng số. Mép dưới tờ giấy đi theo hướng $\mathbf a=(2;-1;0)$. Cô kẻ thêm một đường nữa trên giấy, cắt ngang đường thứ nhất, theo hướng $\mathbf b=(0;1;-1)$. Hai hướng vuông góc khi tổng các tích bằng $0$, nên với mỗi cây bút cô chỉ cần tính hai tổng.
+Alice viết lại bằng số. Mép dưới tờ giấy đi theo hướng $\mathbf a=(2;-1;0)$. Cô kẻ thêm một đường nữa trên giấy, cắt ngang đường thứ nhất, theo hướng $\mathbf b=(0;1;-1)$. Hai hướng vuông góc khi tổng các tích bằng $0$, nên với mỗi cây bút cô chỉ cần tính hai tổng. Với cây bút $(x;y;z)$, hai tổng ấy là $2x-y$ và $y-z$. Muốn cả hai bằng $0$, cô chọn $x=1$, thế thì $y$ phải là $2$ và $z$ cũng phải là $2$.
 
 | Cây bút | Với a | Với b | Vuông góc với tờ giấy? |
 |---|---:|---:|---|
@@ -63,11 +63,11 @@ Vậy trong con ruồi có đúng một mũi tên bút chì. Bỏ nó ra, còn l
 
 $$(3;3;0)=(2;1;-2)+(1;2;2)$$
 
-Muốn tới chỗ con ruồi, hãy đi bộ một quãng trên giấy rồi leo dọc theo cây bút. Chỗ nào trong không gian cũng tới được như thế: trước hết hỏi xem trong đó có bao nhiêu phần bút chì, phần còn lại là của tờ giấy.
+Muốn tới chỗ con ruồi, hãy đi bộ một quãng trên giấy rồi leo dọc theo cây bút. Chỗ nào trong không gian cũng tới được như thế: trước hết hỏi xem trong đó có bao nhiêu phần bút chì, phần còn lại là của tờ giấy. Nếu căn phòng thứ hai có nhiều hướng thì lần lượt hỏi từng hướng, miễn là các hướng ấy vuông góc với nhau từng đôi một. Truyện 10.5 sẽ cho biết cách tìm những hướng như thế.
 
 Hai người có thể tới chỗ con ruồi bằng hai cách khác nhau kiểu ấy không? Nếu có, hai quãng đi bộ chênh nhau một mũi tên, và hai quãng leo chênh nhau đúng mũi tên ấy quay ngược lại. Mũi tên chênh lệch đó sẽ nằm trong cả hai căn phòng. Nhưng mũi tên nằm trong cả hai phòng thì vuông góc với chính nó, tức là dài bằng $0$. Vậy chỉ có một cách. Cũng vì thế mà hai căn phòng chỉ gặp nhau ở một điểm, chỗ đặt chân cây bút.
 
-Giờ thì đếm được rồi. Tờ giấy có $2$ chiều, đường thẳng của cây bút có $1$ chiều, và $2+1=3$ là số chiều của không gian. Phải như thế, vì gộp các hướng của hai phòng lại thì tới được mọi chỗ, mỗi chỗ đúng một cách. Trong không gian $10$ chiều, một thế giới $W$ có $7$ chiều thì phần bù của nó có $3$ chiều. Không ai nhìn thấy cái nào trong hai cái ấy, nhưng ta biết chúng rộng đến đâu. Và nếu hỏi tiếp những gì vuông góc với $W^\perp$ thì ta lại gặp $W$, không mất đi chút nào.
+Giờ thì đếm được rồi. Tờ giấy có $2$ chiều, đường thẳng của cây bút có $1$ chiều, và $2+1=3$ là số chiều của không gian. Đó không phải chuyện tình cờ. Lấy hai hướng $\mathbf a$, $\mathbf b$ của tờ giấy và một hướng $\mathbf n$ của cây bút. Pha ba hướng ấy với nhau thì tới được mọi chỗ, mỗi chỗ chỉ theo một cách, nên cả ba làm thành một cơ sở của không gian. Mà mọi cơ sở của một không gian đều có số vector bằng nhau (chương 5). Trong không gian $10$ chiều, một thế giới $W$ có $7$ chiều thì phần bù của nó có $3$ chiều. Không ai nhìn thấy cái nào trong hai cái ấy, nhưng ta biết chúng rộng đến đâu. Thế còn những gì vuông góc với $W^\perp$? Mọi thứ trong $W$ đều vuông góc với nó, mà căn phòng đang hỏi có $10-3=7$ chiều, rộng đúng bằng $W$. Vậy đó lại là $W$.
 
 | Thế giới W | Phần bù của nó | Số chiều |
 |---|---|---|
@@ -96,7 +96,7 @@ Nhân $A$ với $\mathbf x$ tức là hỏi $\mathbf x$ ba câu ấy. Hỏi con 
 
 Trong ngôi nhà bốn phòng, tất cả những gì pha được từ các hàng gọi là **không gian hàng**, còn tất cả những gì bị đưa về $\mathbf 0$ gọi là **không gian không**, nhiều sách gọi là không gian nghiệm. Hãy đọc phương trình $A\mathbf x=\mathbf 0$ từng hàng một. Nó nói rằng $\mathbf x$ vuông góc với hàng thứ nhất, vuông góc với hàng thứ hai, vuông góc với hàng thứ ba. Vậy $\mathbf x$ vuông góc với mọi thứ pha được từ các hàng. Với ma trận nào cũng thế, không gian không là phần bù trực giao của không gian hàng, vì chính phương trình nói như vậy. Ma trận chỉ quên phần nào của $\mathbf x$ vuông góc với mọi câu hỏi của nó.
 
-Hai căn phòng còn lại, ở phía các câu trả lời, cũng ghép đôi như thế. Câu hỏi thứ ba là tổng của hai câu đầu, nên dãy trả lời nào cũng phải có $b_1+b_2=b_3$. Đó là một góc vuông: $\mathbf b$ phải vuông góc với $(1;1;-1)$. Ngoài ra không cần gì thêm. Các dãy có góc vuông ấy làm thành một mặt phẳng $2$ chiều, mà những gì pha được từ các cột cũng làm thành một mặt phẳng $2$ chiều nằm trong đó, nên hai mặt là một. Chỉ một phép tính nhỏ là biết phương trình $A\mathbf x=\mathbf b$ có nghiệm hay không. Với $(3;3;6)$ ta được $3+3-6=0$, có nghiệm. Với $(3;3;7)$ ta được $-1$, khỏi mất công tìm.
+Hai căn phòng còn lại ở phía các câu trả lời. Một phòng là **không gian cột**, gồm những gì pha được từ các cột, và đó chính là những câu trả lời $A\mathbf x$ có thể xảy ra. Ở đây cũng có một góc vuông. Câu hỏi thứ ba là tổng của hai câu đầu, nên dãy trả lời nào cũng phải có $b_1+b_2=b_3$. Đó là một góc vuông: $\mathbf b$ phải vuông góc với $(1;1;-1)$. Ngoài ra không cần gì thêm. Các dãy có góc vuông ấy làm thành một mặt phẳng, $3-1=2$ chiều. Hai cột $(2;0;2)$ và $(-1;1;0)$ nằm trong mặt phẳng này và chỉ về hai hướng khác nhau, nên pha chúng với nhau là lấp đầy nó. Chỉ một phép tính nhỏ là biết phương trình $A\mathbf x=\mathbf b$ có nghiệm hay không. Với $(3;3;6)$ ta được $3+3-6=0$, có nghiệm. Với $(3;3;7)$ ta được $-1$, khỏi mất công tìm.
 
 ![Hình 6. Bốn căn phòng đứng thành hai cặp, cặp nào cũng vuông góc và lấp đầy không gian của mình.](figs/06-vi.svg)
 

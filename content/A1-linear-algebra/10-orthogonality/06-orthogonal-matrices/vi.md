@@ -25,7 +25,7 @@ Người bánh chui ra xiêu vẹo, như đang đi ngược gió. Giáo sư đ�
 
 ![Hình 2. Máy thứ nhất. Bột vẫn nhiều như trước, nhưng người bánh ngả ra ngoài khuôn.](figs/02-vi.svg)
 
-Định thức chỉ đếm bột bánh. Khoảng cách thì nó không biết, mà trong các khoảng cách, cái đã dài ra, cái đã ngắn lại. Hai chỗ $(1;1)$ và $(-1;1)$ trước đó cách hạt nho khô bằng nhau. Bây giờ chỗ thứ nhất nằm ở tổng của hai cây kim, chỗ thứ hai nằm ở hiệu của chúng. Tổng và hiệu chỉ dài bằng nhau khi hai cây kim vuông góc, mà hai cây kim này thì không.
+Định thức chỉ đếm bột bánh. Khoảng cách thì nó không biết, mà trong các khoảng cách, cái đã dài ra, cái đã ngắn lại. Hai chỗ $(1;1)$ và $(-1;1)$ trước đó cách hạt nho khô bằng nhau. Bây giờ chỗ thứ nhất nằm ở tổng của hai cây kim, chỗ thứ hai nằm ở hiệu của chúng. Bình phương độ dài của tổng và của hiệu chênh nhau đúng bốn lần tích của hai cây kim. Vậy tổng và hiệu chỉ dài bằng nhau khi hai cây kim vuông góc, mà hai cây kim này thì không.
 
 ## Vuông góc rồi mà vẫn quá to
 
@@ -66,7 +66,7 @@ Với máy thứ nhất, bảng các tích có hai hàng $(1;1)$ và $(1;2)$, v�
 
 Người bánh đã bị xoay sang trái, còn chỗ trống trên khay lại cần cậu ta xoay sang phải. Vậy trước hết phải đưa cậu ta về như cũ. Đưa về nghĩa là cần một cỗ máy làm ngược lại máy kia, mà từ những chương trước ta đã biết, tìm một ma trận nghịch đảo có khi mất cả buổi tối.
 
-Ở đây thì không mất gì. Hãy đọc lại dòng công thức trên: làm $Q$ rồi làm $Q^{\mathsf T}$ thì như chưa làm gì. Vậy cỗ máy cho đường về chính là $Q^{\mathsf T}$, chỉ cần đổi hàng thành cột. Hai cây kim lúc ấy chỉ tới $(\tfrac35;-\tfrac45)$ và $(\tfrac45;\tfrac35)$. Với máy thứ nhất, mẹo này hỏng, vì đường về của máy ấy có hai kim $(1;0)$ và $(-1;1)$, không phải là $S^{\mathsf T}$.
+Ở đây thì không mất gì. Hãy đọc lại dòng công thức trên. Nhân hai ma trận là cho hai cỗ máy chạy nối nhau, còn $I$ là cỗ máy không làm gì. Vậy chạy $Q$ rồi chạy $Q^{\mathsf T}$ thì như chưa làm gì. Cỗ máy cho đường về chính là $Q^{\mathsf T}$, chỉ cần đổi hàng thành cột. Hai cây kim lúc ấy chỉ tới $(\tfrac35;-\tfrac45)$ và $(\tfrac45;\tfrac35)$. Với máy thứ nhất, mẹo này hỏng, vì đường về của máy ấy có hai kim $(1;0)$ và $(-1;1)$, không phải là $S^{\mathsf T}$.
 
 Với ma trận vuông, làm theo thứ tự kia cũng được, $QQ^{\mathsf T}=I$, nên các hàng cũng là những cây thước hoàn hảo. Với ma trận không vuông thì phải cẩn thận. Giáo sư để bánh nguội trên một cái giá nghiêng, và có một cỗ máy đặt bánh lên đó. Nó có hai cây kim, mỗi kim ba con số, $\tfrac13(2;-2;1)$ và $\tfrac13(1;2;2)$, và đó cũng là hai cây thước hoàn hảo. Lên giá, người bánh vẫn giữ mọi khoảng cách, và $Q^{\mathsf T}$ đưa cậu ta về được. Nhưng một con ruồi đang bay giữa bếp thì không: cho nó đi qua $Q^{\mathsf T}$ rồi qua $Q$, nó sẽ đậu trên giá, ở đúng hình chiếu của mình. Vì vậy chỉ ma trận vuông mới được mang tên "trực giao".
 
@@ -94,7 +94,7 @@ Máy này không xoay mà **lật**. Sách phổ thông gọi đó là phép đ�
 | Chỗ nào ở yên | chỉ có điểm giữa, trừ khi không quay chút nào | cả một đường thẳng, là tấm gương |
 | Làm hai lần | góc quay gấp đôi | như chưa làm gì |
 
-Trên mặt gỗ không có loại thứ ba, và quay mãi cũng không thành lật. Muốn lật thì phải nhấc người bánh lên khỏi bàn. Với một quả táo thì hơi khác. Hãy xoay quả táo quanh tâm của nó, hướng này rồi hướng kia, bao nhiêu lần cũng được. Cuối cùng thế nào cũng có một đường thẳng qua tâm mà mọi điểm trên đó nằm đúng chỗ lúc đầu. Có thể xiên một cái que đan theo đường ấy, rồi chỉ quay một lần quanh que là được đúng kết quả kia.
+Trên mặt gỗ không có loại thứ ba, vì kim thứ hai không có chỗ thứ ba. Và chỉ quay thôi thì quay mãi cũng không thành lật: các máy chạy nối nhau thì định thức nhân với nhau (chương 7), mà $1\cdot1$ vẫn là $1$. Muốn lật thì phải nhấc người bánh lên khỏi bàn. Với một quả táo thì hơi khác. Hãy xoay quả táo quanh tâm của nó, hướng này rồi hướng kia, bao nhiêu lần cũng được. Cuối cùng thế nào cũng có một đường thẳng qua tâm mà mọi điểm trên đó nằm đúng chỗ lúc đầu. Có thể xiên một cái que đan theo đường ấy, rồi chỉ quay một lần quanh que là được đúng kết quả kia.
 
 ::: {.verse}
 **Lời phán của cái khuôn**
@@ -109,7 +109,7 @@ Trên mặt gỗ không có loại thứ ba, và quay mãi cũng không thành l
 
 ## Một vụn bánh, một nghìn lần
 
-Không làm bánh thì cỗ máy này dùng để làm gì? Để dùng ở mọi chỗ mà một vật phải xoay đi xoay lại: tấm ảnh trên màn hình, cánh tay rô-bốt, một phép tính dài. Không máy nào chính xác tuyệt đối. Giả sử một vụn bánh nằm lệch chỗ đúng của nó một phần nghìn đơn vị. Máy coi mũi tên nhỏ ấy như mọi mũi tên khác. Máy trực giao giữ nguyên độ dài của nó, kể cả sau một nghìn lần, còn hai máy kia thì không.
+Không làm bánh thì cỗ máy này dùng để làm gì? Để dùng ở mọi chỗ mà một vật phải xoay đi xoay lại: tấm ảnh trên màn hình, cánh tay rô-bốt, một phép tính dài. Không máy nào chính xác tuyệt đối. Giả sử một vụn bánh nằm lệch lên phía trên chỗ đúng của nó một phần nghìn đơn vị. Máy coi mũi tên nhỏ ấy như mọi mũi tên khác. Máy trực giao giữ nguyên độ dài của nó, kể cả sau một nghìn lần, còn hai máy kia thì không.
 
 | Số lần chạy | vụn bánh trong máy thứ nhất | trong máy thứ hai | trong máy thứ ba |
 |---:|---:|---:|---:|
@@ -119,7 +119,7 @@ Không làm bánh thì cỗ máy này dùng để làm gì? Để dùng ở mọ
 
 ![Hình 8. Một sai số nhỏ, sau hai mươi lần chạy thì ra sao. Chỉ trong máy thứ ba nó vẫn nhỏ như lúc đầu.](figs/08-vi.svg)
 
-Mỗi lần chạy có thể thêm sai số mới, nhưng không sai số cũ nào bị phóng to. Vì thế, hễ được chọn thì máy tính chọn ma trận trực giao.
+Mỗi lần chạy có thể thêm sai số mới, nhưng không sai số cũ nào bị phóng to. Vì thế, nhiều phép tính dài trên máy tính được ghép từ những ma trận trực giao. Truyện sau sẽ kể một phép tính như vậy.
 
 ## Con đường đã đi
 

@@ -25,7 +25,7 @@ The man came out in a slant, as if he were walking against the wind. The profess
 
 ![Figure 2. The first machine. There is as much dough as before, but the man leans out of his tin.](figs/02-en.svg)
 
-The determinant counts dough. It knows nothing of distances, and some of them had grown while others had shrunk. The two places $(1,1)$ and $(-1,1)$ had been equally far from the raisin before. Now the first was at the sum of the two hands and the second at their difference. A sum and a difference are equally long only when the hands stand at a right angle, and these two did not.
+The determinant counts dough. It knows nothing of distances, and some of them had grown while others had shrunk. The two places $(1,1)$ and $(-1,1)$ had been equally far from the raisin before. Now the first was at the sum of the two hands and the second at their difference. The square of the sum and the square of the difference are not the same: they differ by four times the product of the hands. So the two are equally long only when the hands stand at a right angle, and these two did not.
 
 ## A right angle, and still too large
 
@@ -66,7 +66,7 @@ For the first machine the table of products has the rows $(1,1)$ and $(1,2)$, an
 
 The man had been turned to the left, and the gap in the row needed him turned to the right. So he had to go back first. Back means a machine that undoes the other one, and we know from earlier chapters that finding an inverse matrix can cost a whole evening.
 
-Here it costs nothing. Read the line above once more: $Q^{\mathsf T}$ after $Q$ changes nothing. So the machine for the way back is $Q^{\mathsf T}$, and one only has to exchange rows and columns. The hands then stand at $(\tfrac35,-\tfrac45)$ and $(\tfrac45,\tfrac35)$. For the first machine this trick fails, because its way back has the hands $(1,0)$ and $(-1,1)$, and that is not $S^{\mathsf T}$.
+Here it costs nothing. Read the line above once more. Two matrices multiplied are two machines, one after the other, and $I$ is the machine that does nothing. So $Q^{\mathsf T}$ after $Q$ changes nothing. The machine for the way back is $Q^{\mathsf T}$, and one only has to exchange rows and columns. The hands then stand at $(\tfrac35,-\tfrac45)$ and $(\tfrac45,\tfrac35)$. For the first machine this trick fails, because its way back has the hands $(1,0)$ and $(-1,1)$, and that is not $S^{\mathsf T}$.
 
 For a square matrix the other order works too, $QQ^{\mathsf T}=I$, so the rows are perfect rulers as well. With a matrix that is not square one must be careful. The professor lets his gingerbread cool on a slanted shelf, and there is a machine that puts it there. It has two hands with three numbers each, $\tfrac13(2,-2,1)$ and $\tfrac13(1,2,2)$, and these are perfect rulers too. The man keeps every distance on the shelf, and $Q^{\mathsf T}$ brings him back. But a fly in the middle of the room does not come back when one sends it through $Q^{\mathsf T}$ and then through $Q$. It lands on the shelf, at its own shadow. Therefore only square matrices bear the name "orthogonal".
 
@@ -94,7 +94,7 @@ This machine does not turn, it **flips**. The line in the direction $(2,1)$ stay
 | What stays in its place | only the middle, unless nothing is turned at all | a whole line, the mirror |
 | Done twice | twice the angle | as if nothing had happened |
 
-There is no third kind on the plate, and no turning ever makes a flip. For that one must lift him off the table. For an apple it is a little different. Turn an apple about its middle, this way and that way, as often as you like. In the end there is a straight line through the middle on which every point lies where it lay at first. You could push a knitting needle through it and get the same result with a single turn about the needle.
+There is no third kind on the plate, because there is no third place for the second hand. And turns alone never make a flip: for machines one after the other the determinants are multiplied (Chapter 7), and $1\cdot1$ is always $1$. To flip him, one must lift him off the table. For an apple it is a little different. Turn an apple about its middle, this way and that way, as often as you like. In the end there is a straight line through the middle on which every point lies where it lay at first. You could push a knitting needle through it and get the same result with a single turn about the needle.
 
 ::: {.verse}
 **The Judgement of the Tin**
@@ -111,7 +111,7 @@ There is no third kind on the plate, and no turning ever makes a flip. For that 
 
 ## One crumb, a thousand times
 
-What is such a machine good for, if one does not bake? For everything that is turned again and again: a picture on a screen, the arm of a robot, a long calculation. No machine is exact. Suppose that a crumb lies a thousandth of a unit beside its right place. The machine treats this small arrow like any other arrow. An orthogonal machine leaves it its length, even after a thousand turns, and the other two do not.
+What is such a machine good for, if one does not bake? For everything that is turned again and again: a picture on a screen, the arm of a robot, a long calculation. No machine is exact. Suppose that a crumb lies a thousandth of a unit above its right place. The machine treats this small arrow like any other arrow. An orthogonal machine leaves it its length, even after a thousand turns, and the other two do not.
 
 | Runs | a crumb in the first machine | in the second | in the third |
 |---:|---:|---:|---:|
@@ -121,7 +121,7 @@ What is such a machine good for, if one does not bake? For everything that is tu
 
 ![Figure 8. One small error, and what becomes of it in twenty runs. Only in the third machine does it stay as small as it was.](figs/08-en.svg)
 
-New errors can be added at every run. But no old one is made larger, and for this reason computers prefer orthogonal matrices wherever they have the choice.
+New errors can be added at every run. But no old one is made larger, and for this reason many long calculations on computers are built from orthogonal matrices. The next tale shows one of them.
 
 ## The road so far
 

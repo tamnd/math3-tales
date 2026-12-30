@@ -37,13 +37,13 @@ $$\|\mathbf u-\mathbf v\|^2=\|\mathbf u\|^2+\|\mathbf v\|^2-2\,(u_1v_1+u_2v_2)$$
 
 ![Hình 2. Cùng một phép tính cho hai cặp mũi tên. Cạnh thứ ba chỉ theo đúng định lý Pythagoras khi tổng các tích bằng 0.](figs/02-vi.svg)
 
-Theo định lý Pythagoras và định lý đảo của nó, góc là góc vuông đúng khi bình phương cạnh thứ ba bằng tổng bình phương hai cạnh kia. Vậy góc là góc vuông đúng khi dấu ngoặc cuối cùng bằng $0$. Dấu ngoặc dương thì cạnh thứ ba ngắn hơn mức của góc vuông, hai mũi tên ngả về phía nhau. Dấu ngoặc âm thì chúng ngả ra xa nhau. Muốn biết góc bao nhiêu độ, ta chia tổng cho hai độ dài. Cặp thứ nhất cho $5/(\sqrt{10}\cdot\sqrt5)\approx0{,}707$, đúng là cô-sin của $45°$.
+Theo định lý Pythagoras và định lý đảo của nó, góc là góc vuông đúng khi bình phương cạnh thứ ba bằng tổng bình phương hai cạnh kia. Vậy góc là góc vuông đúng khi dấu ngoặc cuối cùng bằng $0$. Dấu ngoặc dương thì cạnh thứ ba ngắn hơn mức của góc vuông, hai mũi tên ngả về phía nhau. Dấu ngoặc âm thì chúng ngả ra xa nhau. Muốn biết góc bao nhiêu độ, ta chia tổng cho hai độ dài, như ở chương 1. Kết quả là **côsin** của góc, bấm máy tính là đổi lại được ra độ: $1$ ứng với $0°$, $0$ ứng với $90°$, còn $-1$ ứng với $180°$. Cặp thứ nhất cho $5/(\sqrt{10}\cdot\sqrt5)\approx0{,}707$, đúng là côsin của $45°$.
 
 Quy tắc này không cần mắt, cũng không cần thấy góc. Nó cần hai dãy số dài bằng nhau, còn dài bao nhiêu thì tùy.
 
 ## Tám lần ghi của hai chiếc âm thoa
 
-Cô Eleanor có hai chiếc âm thoa, một chiếc kêu trầm, một chiếc kêu bổng. Gõ vào âm thoa thì nhánh của nó rung qua rung lại, đẩy không khí, và không khí đẩy vào tai ta. Trong lúc chiếc trầm rung trọn một vòng thì chiếc bổng rung được hai vòng. Alice chọn tám thời điểm cách đều nhau, mỗi thời điểm ghi lại nhánh âm thoa đang lệch khỏi chỗ đứng yên bao nhiêu, và coi chỗ lệch xa nhất là $1$.
+Cô Eleanor có hai chiếc âm thoa, một chiếc kêu trầm, một chiếc kêu bổng. Gõ vào âm thoa thì nhánh của nó rung qua rung lại, đẩy không khí, và không khí đẩy vào tai ta. Trong lúc chiếc trầm rung trọn một vòng thì chiếc bổng rung được hai vòng. Alice chọn tám thời điểm cách đều nhau, mỗi thời điểm ghi lại nhánh âm thoa đang lệch khỏi chỗ đứng yên bao nhiêu, và coi chỗ lệch xa nhất là $1$. Một nhánh rung như thế vẽ nên một đường lượn sóng đều đặn, chính là đường hình sin trong lượng giác. Ta chỉ cần độ cao của nó: khi mới hết nửa thời gian đi từ chỗ đứng yên đến chỗ lệch xa nhất, độ cao là $\sqrt{1/2}$, khoảng $0{,}71$.
 
 | Thời điểm | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | Tổng |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -100,9 +100,11 @@ Quy tắc nào muốn cho ta độ dài và góc thì phải giữ ba lời hứ
 | Tuyến tính | Âm mạnh gấp đôi thì số gấp đôi, hai âm cộng lại thì hai số cộng lại | Có thể hỏi một hợp âm từng phần một |
 | Xác định dương | Một vật với chính nó luôn cho số lớn hơn 0, trừ khi vật ấy bằng 0 ở mọi vị trí | Căn bậc hai của số ấy là độ dài |
 
-Có tích trong rồi thì độ dài là $\|\mathbf v\|=\sqrt{\langle\mathbf v,\mathbf v\rangle}$, khoảng cách là độ dài của $\mathbf u-\mathbf v$, còn cô-sin của góc là $\langle\mathbf u,\mathbf v\rangle$ chia cho hai độ dài.
+Có tích trong rồi thì độ dài là $\|\mathbf v\|=\sqrt{\langle\mathbf v,\mathbf v\rangle}$, khoảng cách là độ dài của $\mathbf u-\mathbf v$, còn côsin của góc là $\langle\mathbf u,\mathbf v\rangle$ chia cho hai độ dài.
 
-Vẫn còn một chỗ đáng lo. Cô-sin không bao giờ lớn hơn $1$ hay nhỏ hơn $-1$. Nếu phép chia cho ra $1{,}3$ thì chẳng có góc nào cả. Alice vẽ cái bóng của $\mathbf v$ trên đường thẳng của $\mathbf u$. Bỏ cái bóng đi, phần còn lại của $\mathbf v$ vuông góc với $\mathbf u$, nên theo Pythagoras, bình phương cái bóng cộng bình phương phần còn lại bằng $\|\mathbf v\|^2$. Bình phương thì không âm, vậy cái bóng không bao giờ dài hơn $\mathbf v$. Mà độ dài cái bóng là $|\langle\mathbf u,\mathbf v\rangle|/\|\mathbf u\|$. Do đó
+Vẫn còn một chỗ đáng lo. Côsin không bao giờ lớn hơn $1$ hay nhỏ hơn $-1$. Nếu phép chia cho ra $1{,}3$ thì chẳng có góc nào cả. Alice vẽ cái bóng của $\mathbf v$ trên đường thẳng của $\mathbf u$. Cái bóng là một bội số $c\,\mathbf u$, còn phần dư $\mathbf v-c\,\mathbf u$ thì vuông góc với $\mathbf u$. Vậy theo Pythagoras, bình phương cái bóng cộng bình phương phần dư bằng $\|\mathbf v\|^2$. Bình phương thì không âm, nên cái bóng không bao giờ dài hơn $\mathbf v$.
+
+Cái bóng dài bao nhiêu? Phần dư vuông góc với $\mathbf u$ nghĩa là $\langle\mathbf u,\mathbf v\rangle-c\,\langle\mathbf u,\mathbf u\rangle=0$. Vậy $c$ bằng $\langle\mathbf u,\mathbf v\rangle/\|\mathbf u\|^2$, và $c\,\mathbf u$ dài $|\langle\mathbf u,\mathbf v\rangle|/\|\mathbf u\|$. Số này không vượt quá $\|\mathbf v\|$, tức là
 
 $$|\langle\mathbf u,\mathbf v\rangle|\le\|\mathbf u\|\,\|\mathbf v\|$$
 
@@ -124,7 +126,7 @@ Cô Eleanor bảo Oliver nhắm mắt lại. Cô tạo ra một âm thanh gồm 
 
 $$\langle s,\text{trầm}\rangle=3\,\langle\text{trầm},\text{trầm}\rangle+5\,\langle\text{bổng},\text{trầm}\rangle$$
 
-và phần sau bằng $0$ vì hai âm trực giao. Âm bổng có to đến đâu cũng không chen vào được tiếng nào. Chia cho $\langle\text{trầm},\text{trầm}\rangle$, tức là $\pi$, ta được $3$. Đem câu ấy hỏi với âm bổng thì được $5$.
+và phần sau bằng $0$ vì hai âm trực giao. Âm bổng có to đến đâu cũng không chen vào được tiếng nào. Giờ đem chia cho $\langle\text{trầm},\text{trầm}\rangle$. Số này là $\pi$: bình phương tám lần ghi của một âm thoa cộng lại được $4$, trung bình mỗi bình phương là $\tfrac12$, kéo dài suốt thời gian $2\pi$ thì thành $\pi$. Chia xong ta được $3$. Đem câu ấy hỏi với âm bổng, cũng chia cho $\pi$, thì được $5$.
 
 ![Hình 8. Phía trên, hai âm trực giao nên hỏi âm nào chỉ âm ấy trả lời. Phía dưới, âm thứ hai ngả về âm thứ nhất nên câu trả lời sai.](figs/08-vi.svg)
 

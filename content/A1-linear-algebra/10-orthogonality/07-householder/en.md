@@ -61,7 +61,7 @@ It was no accident that one whole $\mathbf v$ came out. The two arrows are equal
 
 $$\langle\mathbf x+\mathbf y,\ \mathbf x-\mathbf y\rangle=\|\mathbf x\|^2-\|\mathbf y\|^2=0$$
 
-The mirror goes from the nail through this middle, and there is no slant in the way. With two arrows of different length the $0$ is missing, and no mirror helps. If $\mathbf x$ and $\mathbf y$ have the same length and are not the same arrow, there is always exactly one mirror that exchanges them. No angle is needed for it, only a subtraction.
+The mirror goes from the nail through this middle, and there is no slant in the way. With two arrows of different length the $0$ is missing, and no mirror helps. If $\mathbf x$ and $\mathbf y$ have the same length and are not the same arrow, there is exactly one mirror through the nail that exchanges them. No angle is needed for it, only a subtraction.
 
 They pushed the mirror into its place. In the glass the signpost now pointed level to the garden door, although its words were in mirror writing, as one must expect of a flip. Then Oliver turned the real signpost on its nail until it lay in the same direction as its image. The professor came by and asked who had measured the angle. Nobody had.
 
@@ -81,7 +81,7 @@ In exact arithmetic one is as good as the other. A computer, however, keeps only
 | Normal | (0, 0.2) | (10, 0.2) |
 | What comes out | (5, −0.20) | (−5.00, 0.00) |
 
-The near mirror has to work with the small difference of two numbers that are nearly equal, and rounding has eaten up all of it. Its image is as crooked as before, only downwards. In the far mirror two numbers are added, and a rounding of $0.004$ does no harm to a $10$. So the rule is: always send the arrow to the side where it is not. The minus sign that this brings is no error. One knows about it, and one can take it off at the end.
+The near mirror has to work with the small difference of two numbers that are nearly equal, and rounding has eaten up all of it. Its image is as crooked as before, only downwards. In the far mirror two numbers are added, and a rounding of $0.004$ does no harm to a $10$. So the rule is: send the arrow to the side where it is not. The minus sign that this brings is no error. One knows about it, and one can take it off at the end.
 
 ![Figure 6. The arrow that is nearly level, with the heights drawn ten times too large. The near mirror misses, and the far mirror hits.](figs/06-en.svg)
 
@@ -104,7 +104,7 @@ For one signpost this would be a lot of trouble. But the columns of a matrix are
 
 $$A=\begin{pmatrix}1&-4&-3\\2&2&-1\\2&3&1\end{pmatrix}$$
 
-The first column $(1,2,2)$ is $3$ long. The far mirror sends it to $(-3,0,0)$, and its normal is $(4,2,2)$. All three columns go through this mirror. Afterwards the lower part of the second column is $(3,4)$, and that is our old signpost. The second mirror has the normal $(0,8,4)$ and sends this part to $(-5,0)$.
+The first column $(1,2,2)$ is $3$ long. The far mirror sends it to $(-3,0,0)$, and its normal is $(4,2,2)$. All three columns go through this mirror. The second column $(-4,2,3)$, for example, has the product $-16+4+6=-6$ with the normal, and the normal has the product $24$ with itself. Twice $\tfrac{-6}{24}$ is $-\tfrac12$, so half a normal is added, and $(-2,3,4)$ comes out. Now the lower part of the second column is $(3,4)$, and that is our old signpost. The second mirror has the normal $(0,8,4)$ and sends this part to $(-5,0)$.
 
 $$A\ \xrightarrow{\ H_1\ }\ \begin{pmatrix}-3&-2&1\\0&3&1\\0&4&3\end{pmatrix}\ \xrightarrow{\ H_2\ }\ \begin{pmatrix}-3&-2&1\\0&-5&-3\\0&0&1\end{pmatrix}=R$$
 
@@ -112,7 +112,7 @@ Does the second mirror not spoil what the first one has done? It cannot. Its nor
 
 ![Figure 7. Two mirrors, and the zeros go down like a staircase. The gold cells are still on the way, and the blue ones are finished.](figs/07-en.svg)
 
-At the end there is a triangle, as with the receipts in William's box, and it is the same thing. We have $H_2H_1A=R$. Each mirror is its own way back, so $A=H_1H_2R$, and $Q=H_1H_2$ is orthogonal because it is made of orthogonal machines. That is $A=QR$ once more. William takes shadows away until the bars are straight. The mirrors make zeros until a triangle is left. Only the signs may differ, because the far mirrors like to put a minus on the diagonal.
+At the end there is a triangle, as with the receipts in William's box, and it is the same thing. We have $H_2H_1A=R$. Each mirror is its own way back, so $A=H_1H_2R$, and $Q=H_1H_2$ is orthogonal, because two machines that keep all lengths keep them together as well. That is $A=QR$ once more. William takes shadows away until the bars are straight. The mirrors make zeros until a triangle is left. Only the signs may differ, because the far mirrors like to put a minus on the diagonal.
 
 ## The bar that was nearly flat
 
@@ -127,7 +127,7 @@ A promise from the workshop is still open. If one of the slanted bars lies nearl
 
 ![Figure 8. The two worst of eight new bars. On the left they come from taking shadows away, on the right from mirrors.](figs/08-en.svg)
 
-With eight bars two of the "straight" ones lay almost on top of each other. The mirrors did not notice any difficulty. The reason is that a mirror is a mirror whatever its normal is. Even if a rounding error turns the normal a little, the machine is still orthogonal, and orthogonal machines do not make old errors larger, as the crumb in the kitchen has shown. For a few bars that lean only a little, William's way is good and easier to understand. For large or difficult matrices, computers use mirrors.
+With eight bars two of the "straight" ones lay almost on top of each other. The mirrors did not notice any difficulty. The reason is that a mirror is a mirror whatever its normal is. Even if a rounding error turns the normal a little, the machine is still orthogonal, and orthogonal machines do not make old errors larger, as the crumb in the kitchen has shown. For a few bars that lean only a little, William's way is good and easier to understand. But the usual computer programs for $A=QR$ work with mirrors.
 
 They do not even write the matrix $H$ down. For a column of a thousand numbers it would have a million entries. The formula needs only products of lists and one subtraction, and that is a few thousand small steps.
 
@@ -137,7 +137,7 @@ They do not even write the matrix $H$ down. For a column of a thousand numbers i
 
 The signpost points to the garden now, and Oliver has made peace with the boy in the glass. He maintains that he was right about the hands and only wrong about the reason.
 
-From the music hall to this corridor it was always the same thing that helped. Two directions at a right angle do not disturb each other, and so one may ask about the first and leave the second in peace. At the end of the corridor there is a door that nobody had ever found open. Today it was, and on it hung a card in the professor's handwriting: "Laboratory. Everything may be touched." What does one see if one turns the mirror with one's own hand?
+From the music hall to this corridor the same thing helped again and again. Two directions at a right angle do not disturb each other, and so one may ask about the first and leave the second in peace. At the end of the corridor there is a door that nobody had ever found open. Today it was, and on it hung a card in the professor's handwriting: "Laboratory. Everything may be touched." What does one see if one turns the mirror with one's own hand?
 
 ## The mathematical secret
 

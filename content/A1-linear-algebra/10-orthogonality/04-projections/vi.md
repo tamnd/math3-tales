@@ -77,9 +77,11 @@ $$P=\frac15\begin{pmatrix}4&2\\2&1\end{pmatrix},\qquad P\begin{pmatrix}4\\3\end{
 
 Nếu bỏ chính viên sỏi vào $P$ thì sao? Nó đã nằm trên đường rồi, chỗ gần nó nhất là chính nó. Chiếu lần thứ hai không thay đổi gì nữa: $P^2=P$.
 
-Ma trận này còn đối xứng, $P^{\mathsf T}=P$, và đó là dấu hiệu của ánh sáng vuông góc. Khi lấy hình chiếu của mũi tên này nhân với mũi tên kia, chỉ hình chiếu của mũi tên kia là đáng kể, nên chiếu mũi tên nào xuống đường cũng ra cùng một số. Còn nắng trưa, rọi thẳng từ trên xuống dưới bản đồ, thì đưa $(x;y)$ đến $(x;\tfrac x2)$. Ma trận của nó có hai hàng $(1;0)$ và $(\tfrac12;0)$. Chiếu lần thứ hai cũng không thay đổi gì, nhưng ma trận không đối xứng, và chỗ nó tìm được, cột $2$, không phải chỗ gần nhất.
+Ma trận này còn đối xứng: hai số ở hai bên đường chéo bằng nhau, nên $P^{\mathsf T}=P$. Đó là dấu hiệu của ánh sáng vuông góc. Số ở hàng thứ nhất, bên phải, là tích của $(1;0)$ với hình chiếu của $(0;1)$. Hãy tách $(1;0)$ thành hình chiếu của nó và phần dư. Phần dư vuông góc với con đường nên không góp gì. Vậy chỉ còn tích của hai hình chiếu với nhau, $\tfrac25\cdot\tfrac15\cdot5=\tfrac25$. Số ở hàng thứ hai, bên trái, cũng là tích của hai hình chiếu ấy, theo thứ tự ngược lại.
 
-Có một việc $P$ chịu thua. Mèo Euclid lúc này đã ra ngồi sau tháp, ở $(3{,}4;\ 4{,}2)$. Hình chiếu của mèo là $(4{,}4;\ 2{,}2)$, trùng với của ngọn tháp. Chỉ nhìn viên sỏi thì không ai biết đó là bóng tháp hay bóng mèo, cho nên $P$ không có nghịch đảo. Cái mà $P$ quên đi là phần vuông góc với con đường. Đây chính là cách tách con ruồi trong thư viện: $P\mathbf b$ là phần nằm trong thế giới $W$, còn $\mathbf b-P\mathbf b$ là phần nằm trong $W^\perp$.
+Còn nắng trưa, rọi thẳng từ trên xuống dưới bản đồ, thì đưa $(x;y)$ đến $(x;\tfrac x2)$. Ma trận của nó có hai hàng $(1;0)$ và $(\tfrac12;0)$. Chiếu lần thứ hai cũng không thay đổi gì, nhưng ma trận không đối xứng, và chỗ nó tìm được, cột $2$, không phải chỗ gần nhất.
+
+Có một việc $P$ chịu thua. Mèo Euclid lúc này đã ra ngồi sau tháp, ở $(3{,}4;\ 4{,}2)$. Hình chiếu của mèo là $(4{,}4;\ 2{,}2)$, trùng với của ngọn tháp. Chỉ nhìn viên sỏi thì không ai biết đó là bóng tháp hay bóng mèo, cho nên $P$ không có nghịch đảo, tức là không ma trận nào gỡ lại được việc của nó. Cái mà $P$ quên đi là phần vuông góc với con đường. Đây chính là cách tách con ruồi trong thư viện: $P\mathbf b$ là phần nằm trong thế giới $W$, còn $\mathbf b-P\mathbf b$ là phần nằm trong $W^\perp$.
 
 ![Hình 5. Ngọn tháp và con mèo có chung một cái bóng. Cái bóng không biết ai đã làm ra mình.](figs/05-vi.svg)
 
@@ -89,17 +91,17 @@ Sau tháp có người đang dựng một cái lán. Mới có hai thanh xà, t�
 
 Oliver đề nghị lấy hình chiếu của chim sẻ lên từng thanh xà rồi cộng lại. Trên thanh thứ nhất cậu được $\tfrac42\mathbf a_1$, trên thanh thứ hai được $\tfrac52\mathbf a_2$. Cộng lại là $(2;\ 4{,}5;\ 2{,}5)$, cách chim sẻ $2{,}55$ sào. Mèo thì ngồi chỗ khác, gần hơn. Hai thanh xà không vuông góc với nhau, nên đi dọc thanh này cũng là đi được một phần dọc thanh kia. Phần ấy Oliver đã tính hai lần, giống như hai cây thước xiên bên bờ ao.
 
-Điều kiện thì vẫn như trước. Sai số phải vuông góc với cả tấm bạt, mà từ chuyện cây bút chì ta biết chỉ cần thử hai lần, mỗi thanh xà một lần. Chỗ cần tìm là $\mathbf p=x_1\mathbf a_1+x_2\mathbf a_2$, và hai phép thử là $\langle\mathbf a_1,\mathbf b-\mathbf p\rangle=0$, $\langle\mathbf a_2,\mathbf b-\mathbf p\rangle=0$. Tích giữa các thanh xà là $2$, $1$, $2$, tích của chúng với chim sẻ là $4$, $5$, nên ta được
+Điều kiện thì vẫn như trước. Sai số phải vuông góc với cả tấm bạt, mà từ chuyện cây bút chì ta biết chỉ cần thử hai lần, mỗi thanh xà một lần. Chỗ cần tìm là $\mathbf p=x_1\mathbf a_1+x_2\mathbf a_2$, và hai phép thử là $\langle\mathbf a_1,\mathbf b-\mathbf p\rangle=0$, $\langle\mathbf a_2,\mathbf b-\mathbf p\rangle=0$. Lấy phép thử thứ nhất. Tích của $\mathbf a_1$ với chim sẻ là $4$, với chính nó là $2$, với $\mathbf a_2$ là $1$. Vậy phép thử nói rằng $4-2x_1-1x_2=0$. Phép thử thứ hai cũng thế, với số $5$ của chim sẻ, và ta được cả hai:
 
 $$2x_1+x_2=4,\qquad x_1+2x_2=5$$
 
-Đây gọi là **hệ phương trình chuẩn**, chữ "chuẩn" ở đây có nghĩa là vuông góc. Số $1$ trong mỗi phương trình là tích của hai thanh xà với nhau, đúng cái mà Oliver bỏ sót. Nghiệm là $x_1=1$, $x_2=2$. Vậy chỗ ấy là $(1;3;2)$, sai số là $(1;-1;1)$, vuông góc với cả hai thanh xà và dài $\sqrt3\approx1{,}73$ sào. Mèo đang ngồi ở đó.
+Đây gọi là **hệ phương trình chuẩn**, chữ "chuẩn" ở đây có nghĩa là vuông góc. Số $1$ trong mỗi phương trình là tích của hai thanh xà với nhau, đúng cái mà Oliver bỏ sót. Từ phương trình đầu có $x_2=4-2x_1$. Thay vào phương trình sau thì còn $8-3x_1=5$. Vậy $x_1=1$, $x_2=2$, chỗ ấy là $(1;3;2)$, sai số là $(1;-1;1)$, vuông góc với cả hai thanh xà và dài $\sqrt3\approx1{,}73$ sào. Mèo đang ngồi ở đó.
 
 ![Hình 6. Con chim sẻ, tấm bạt, và chỗ gần chim sẻ nhất trên tấm bạt.](figs/06-vi.svg)
 
 ![Hình 7. Tấm bạt nhìn thẳng từ trên xuống. Cộng hai hình chiếu trên hai thanh xà thì đi quá xa.](figs/07-vi.svg)
 
-Vì sao chỗ ấy gần nhất? Cũng vì lý do của viên sỏi: từ bất cứ chỗ nào khác trên tấm bạt, bình phương quãng đường bằng $3$ cộng thêm một chút nữa. Hai phương trình có đúng một nghiệm, miễn là không thanh xà nào là bội của thanh kia. Nếu hai thanh nằm trên cùng một đường thẳng thì chúng chẳng đỡ được mái nào, chỉ phơi quần áo được thôi.
+Vì sao chỗ ấy gần nhất? Cũng vì lý do của viên sỏi: từ bất cứ chỗ nào khác trên tấm bạt, bình phương quãng đường bằng $3$ cộng thêm một chút nữa. Chỗ gần nhất chỉ có một, và nếu không thanh xà nào là bội của thanh kia thì chỉ có một cách pha hai thanh để tới đó. Khi ấy hai phương trình có đúng một nghiệm. Nếu hai thanh nằm trên cùng một đường thẳng thì chúng chẳng đỡ được mái nào, chỉ phơi quần áo được thôi.
 
 ## Con đường đã đi
 
@@ -125,7 +127,7 @@ Tất cả chuyện này cần đến cái gì? Một góc vuông, và không ph
 >
 > **Ma trận chiếu** $P=A(A^{\mathsf T}A)^{-1}A^{\mathsf T}$ cho $\mathbf p=P\mathbf b$. Nó có $P^2=P$ và $P^{\mathsf T}=P$. Nếu các cột trực chuẩn, viết là $Q$, thì chỉ còn $P=QQ^{\mathsf T}$.
 
-Các cột của $A$ là các thanh xà. Vì thế $A^{\mathsf T}A$ là bảng tích của chúng với nhau, còn $A^{\mathsf T}\mathbf b$ là dãy tích của chúng với con chim sẻ. Cái mũ trên $\hat{\mathbf x}$ có nghĩa là "những con số tốt nhất ta có thể có". Chúng không nhất thiết đưa ta tới đúng $\mathbf b$.
+Các cột của $A$ là các thanh xà. Vì thế $A^{\mathsf T}A$ là bảng tích của chúng với nhau, còn $A^{\mathsf T}\mathbf b$ là dãy tích của chúng với con chim sẻ. Số $-1$ nhỏ chỉ nghịch đảo, tức là ma trận gỡ lại việc của $A^{\mathsf T}A$ (chương 3). Có ma trận ấy là vì khi các cột độc lập tuyến tính, hệ phương trình chuẩn có đúng một nghiệm. Cái mũ trên $\hat{\mathbf x}$ có nghĩa là "những con số tốt nhất ta có thể có". Chúng không nhất thiết đưa ta tới đúng $\mathbf b$.
 
 ## Sổ tay của Alice
 

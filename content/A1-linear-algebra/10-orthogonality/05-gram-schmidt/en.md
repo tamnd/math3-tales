@@ -25,7 +25,7 @@ exactly one whole first bar. What was left is $\mathbf u_2=(1,3)-(2,1)=(-1,2)$. 
 
 ![Figure 2. The second bar gives away its shadow on the first bar. The rest stands at a right angle.](figs/02-en.svg)
 
-William wrote on the receipt: "From bar 2, one bar 1." Alice looked at this receipt for a while and saw that the shed was safe. It says that $\mathbf a_2=\mathbf u_2+1\,\mathbf a_1$. So whoever has the new bars can put the old one together again. Every mixture of the old bars is also a mixture of the new ones, and the other way round. Both pairs span the same subspace.
+William wrote on the receipt: "From bar 2, one bar 1." Alice looked at this receipt for a while and saw that the shed was safe. It says that $\mathbf a_2=\mathbf u_2+1\,\mathbf a_1$. So whoever has the new bars can put the old one together again, and every mixture of the old bars is also a mixture of the new ones. Read backwards it says $\mathbf u_2=\mathbf a_2-1\,\mathbf a_1$, and so it is true the other way round as well. Both pairs span the same subspace.
 
 ![Figure 3. One place, reached in two ways: with the old bars, and with the new ones.](figs/03-en.svg)
 
@@ -46,7 +46,7 @@ Now for the big bars, $\mathbf a_1=(1,1,0)$, $\mathbf a_2=(1,0,1)$ and $\mathbf 
 
 The product with the first bar was $-\tfrac12$. The bar had leaned to one side before, and now it leaned to the other.
 
-What had gone wrong? The old bar $\mathbf a_2$ still has a piece of the first bar in it. Whoever takes off a piece of $\mathbf a_2$ takes off a bit of $\mathbf a_1$ once more. The straightened bar $\mathbf u_2$ is square to $\mathbf a_1$. One can take off as much of it as one likes, and the right angle with the first bar does not notice. So the third bar has to pay the bars that are ready, and not the old ones. The shadow of $\mathbf a_3$ on $\mathbf u_2$ is $\tfrac13\mathbf u_2$, and
+What had gone wrong? The old bar $\mathbf a_2$ still has a piece of the first bar in it. Whoever takes off a piece of $\mathbf a_2$ takes off a bit of $\mathbf a_1$ once more. The straightened bar $\mathbf u_2$ is square to $\mathbf a_1$. Its product with $\mathbf a_1$ is $0$, and so is the product of every multiple of it. Take off any piece of $\mathbf u_2$, and the product with the first bar stays as it was. So the third bar has to pay the bars that are ready, and not the old ones. The product of $\mathbf a_3$ with $\mathbf u_2$ is $-\tfrac12+1=\tfrac12$, and that of $\mathbf u_2$ with itself is $\tfrac14+\tfrac14+1=\tfrac32$. So the shadow of $\mathbf a_3$ on $\mathbf u_2$ is $\tfrac13\mathbf u_2$, and
 
 $$\mathbf u_3=\mathbf a_3-\tfrac12\,\mathbf a_1-\tfrac13\,\mathbf u_2=\left(-\tfrac23,\ \tfrac23,\ \tfrac23\right)$$
 
@@ -94,7 +94,7 @@ $$\underbrace{\begin{pmatrix}2&1\\1&3\end{pmatrix}}_{A}=\underbrace{\frac1{\sqrt
 
 Under the diagonal of $R$ stands a $0$. It must, for the first bar was finished before the second one came, and has nothing of it. With ten bars there would be a whole triangle of zeros. This is the **QR decomposition**: $A=QR$, with orthonormal columns in $Q$ and an upper triangle $R$.
 
-And what is a box of receipts good for? Suppose that we must solve $A\mathbf x=\mathbf b$ for $\mathbf b=(4,7)$. Multiply by $Q^{\mathsf T}$ from the left. Since $Q^{\mathsf T}Q=I$, only $R\mathbf x=Q^{\mathsf T}\mathbf b=(3\sqrt5,\ 2\sqrt5)$ remains. The last row says $\sqrt5\,x_2=2\sqrt5$, so $x_2=2$. The row above it says $x_1+x_2=3$, so $x_1=1$. A triangle is solved from the bottom upwards, and each row has only one new unknown.
+And what is a box of receipts good for? Suppose that we must solve $A\mathbf x=\mathbf b$ for $\mathbf b=(4,7)$. Multiply by $Q^{\mathsf T}$ from the left. Since $Q^{\mathsf T}Q=I$, only $R\mathbf x=Q^{\mathsf T}\mathbf b$ remains. On the right are the products of $\mathbf b$ with the two rulers, $\tfrac{8+7}{\sqrt5}=3\sqrt5$ and $\tfrac{-4+14}{\sqrt5}=2\sqrt5$. The last row says $\sqrt5\,x_2=2\sqrt5$, so $x_2=2$. The row above it says $x_1+x_2=3$, so $x_1=1$. Try it: one $(2,1)$ and two $(1,3)$ make $(4,7)$. A triangle is solved from the bottom upwards, and each row has only one new unknown.
 
 ## The road so far
 

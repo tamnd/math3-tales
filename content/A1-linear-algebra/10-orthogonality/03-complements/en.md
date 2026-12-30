@@ -19,7 +19,7 @@ Euclid had been asleep on the encyclopaedia. He got up, walked round the desk, a
 
 Seen from the side there was no doubt. The desk sloped, and the pencil stood up straight, so it leaned away from the paper by a good deal. It had been square to one line of the sheet and not to the others.
 
-Alice wrote it down in numbers. The bottom edge runs in the direction $\mathbf a=(2,-1,0)$. She drew a second line on the sheet, across the first, in the direction $\mathbf b=(0,1,-1)$. A thing is at a right angle to a line when the sum of the products is $0$, so she needed only two sums for each pencil.
+Alice wrote it down in numbers. The bottom edge runs in the direction $\mathbf a=(2,-1,0)$. She drew a second line on the sheet, across the first, in the direction $\mathbf b=(0,1,-1)$. A thing is at a right angle to a line when the sum of the products is $0$, so she needed only two sums for each pencil. For a pencil $(x,y,z)$ they are $2x-y$ and $y-z$. To make both of them $0$ she chose $x=1$, and then $y$ had to be $2$ and $z$ had to be $2$ as well.
 
 | Pencil | With a | With b | Square to the sheet? |
 |---|---:|---:|---|
@@ -71,11 +71,11 @@ So the fly has exactly one pencil arrow in it. Take that away, and $(3,3,0)-(1,2
 
 $$(3,3,0)=(2,1,-2)+(1,2,2)$$
 
-To reach the fly, one walks on the paper for a while and then climbs along the pencil. Every place in space can be reached so. First ask how much pencil there is in it, and the rest belongs to the paper.
+To reach the fly, one walks on the paper for a while and then climbs along the pencil. Every place in space can be reached so. First ask how much pencil there is in it, and the rest belongs to the paper. If the second room has more than one direction, one asks each direction in turn, provided that they are square to each other. Tale 10.5 shows how to find such directions.
 
 Can two people reach the fly by two different ways of this kind? Then the two walks on the paper would differ by some arrow, and the two climbs would differ by the same arrow turned round. That arrow would lie in both rooms. But an arrow in both rooms is square to itself, so its length is $0$. There is only one way. This is also why the rooms share nothing but the point where the pencil stands.
 
-Now they could count. The sheet has dimension $2$, the line of the pencil has dimension $1$, and $2+1=3$, the dimension of space. It must be so, because one direction for each step of the way, taken from the two rooms together, reaches everything exactly once. In a space with $10$ dimensions, a world $W$ of dimension $7$ has a complement of dimension $3$. Nobody can see either of them, but we know how large they are. And if you then ask what is square to $W^\perp$, you come back to $W$, with nothing lost.
+Now they could count. The sheet has dimension $2$, the line of the pencil has dimension $1$, and $2+1=3$, the dimension of space. This is no accident. Take the two directions $\mathbf a$ and $\mathbf b$ of the sheet and the one direction $\mathbf n$ of the pencil. Their mixtures reach every place, and each place in one way only, so the three together are a basis of space. And all bases of a space have equally many members (Chapter 5). In a space with $10$ dimensions, a world $W$ of dimension $7$ has a complement of dimension $3$. Nobody can see either of them, but we know how large they are. And what is square to $W^\perp$? Everything in $W$ is, and the room we ask for has dimension $10-3=7$, as large as $W$. So it is $W$ again.
 
 | The world W | Its complement | Dimensions |
 |---|---|---|
@@ -104,7 +104,7 @@ To multiply $A$ by $\mathbf x$ is to ask $\mathbf x$ these three questions. For 
 
 In the house with four rooms, all mixtures of the rows were called the **row space**, and everything that is sent to $\mathbf 0$ was the **null space**. Read the equation $A\mathbf x=\mathbf 0$ row by row. It says that $\mathbf x$ is square to the first row, square to the second and square to the third. So it is square to every mixture of rows. The null space is the orthogonal complement of the row space, for every matrix, because this is what the equation says. The matrix forgets just the part of $\mathbf x$ that is square to all its questions.
 
-The other two rooms, on the side of the answers, make a pair in the same way. The third question was the sum of the first two, so every list of answers must have $b_1+b_2=b_3$. That is one right angle: $\mathbf b$ must be square to $(1,1,-1)$. Nothing more is asked of it, for the lists with this right angle make a sheet of $2$ dimensions, and the mixtures of the columns fill a sheet of $2$ dimensions inside it, so the two are the same. One small sum now tells us whether $A\mathbf x=\mathbf b$ has a solution at all. For $(3,3,6)$ the sum is $3+3-6=0$, and a solution exists. For $(3,3,7)$ it is $-1$, and one may stop looking.
+The other two rooms are on the side of the answers. One is the **column space**, the mixtures of the columns, and these are the answers $A\mathbf x$ that can occur. Here too there is a right angle. The third question was the sum of the first two, so every list of answers must have $b_1+b_2=b_3$. That is one right angle: $\mathbf b$ must be square to $(1,1,-1)$. Nothing more is asked of it, for the lists with this right angle make a sheet of $3-1=2$ dimensions. The columns $(2,0,2)$ and $(-1,1,0)$ lie in this sheet and point in different directions, so their mixtures fill it. One small sum now tells us whether $A\mathbf x=\mathbf b$ has a solution at all. For $(3,3,6)$ the sum is $3+3-6=0$, and a solution exists. For $(3,3,7)$ it is $-1$, and one may stop looking.
 
 ![Figure 6. The four rooms stand in two pairs, and each pair is square and fills its whole space.](figs/06-en.svg)
 
