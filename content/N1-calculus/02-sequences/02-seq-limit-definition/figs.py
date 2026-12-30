@@ -7,18 +7,18 @@ PALSEV = ('officer', dict(coat='#e2b714', hair='#5a4632'))
 TEXT = {
     'en': dict(t1='Oliver and Palsev play the bet at a table', card=['Name how near,', 'and I name', 'the day.'], near='0.3 metres', said='day 67', plates='plates to wash',
                t2='A band of five metres around the mark 20', metres='metres', lamp='lamp', band='band', out='outside', from_='from day 5 on inside', mark='mark 20',
-               t3='Three bands and three days', how='how near:', day='day',
+               t3='Three bands and three days', how='nearer than', day='day',
                t4='The days that are right answers', no='wrong', yes='right', first='first right day', lazy='lazy sum', lady='landlady', far='distance to 30',
-               t5='The jumping row with two bands', band28='band round 28, 1 metre', band20='band round 20, 8 metres', edge='on the edge, not inside',
+               t5='The jumping row with two bands', band28='round 28, 1 metre to each side', band20='round 20, 8 metres to each side', edge='on the edge, not inside',
                t6='Oliver names half of the distance', hang='lamp', cm2='2 cm', cm1='Oliver: 1 cm', mm2='0.02 mm', mm1='Oliver: 0.01 mm',
                t7='The road of tale 2.2',
                road=[('name how near', 'the distance ε'), ('name the day', 'the index N'), ('always', 'all lamps from N on'),
                      ('a rule for N', 'that is a proof'), ('the limit', 'no last step'), ('two harbours?', 'the next tale')]),
-    'vi': dict(t1='Oliver và bà Palsev chơi trò đánh cược bên bàn', card=['Hãy nói gần', 'bao nhiêu, tôi', 'sẽ nói ngày.'], near='0,3 mét', said='ngày 67', plates='bát đĩa chờ rửa',
+    'vi': dict(t1='Oliver và bà Palsev chơi trò cược bên bàn', card=['Cứ nói gần', 'bao nhiêu, tôi', 'sẽ nói ngày.'], near='0,3 mét', said='ngày 67', plates='bát đĩa chờ rửa',
                t2='Dải năm mét quanh mốc 20', metres='mét', lamp='đèn số', band='dải', out='ngoài dải', from_='từ ngày 5 trở đi ở trong dải', mark='mốc 20',
-               t3='Ba dải và ba ngày', how='gần đến:', day='ngày',
+               t3='Ba dải và ba ngày', how='gần hơn', day='ngày',
                t4='Những ngày là câu trả lời đúng', no='sai', yes='đúng', first='ngày đúng sớm nhất', lazy='tính kiểu lười', lady='bà chủ quán', far='cách mốc 30',
-               t5='Dãy đèn nhảy cùng hai dải', band28='dải quanh 28, rộng 1 mét', band20='dải quanh 20, rộng 8 mét', edge='nằm ở mép, không ở trong',
+               t5='Dãy đèn nhảy cùng hai dải', band28='quanh 28, mỗi phía 1 mét', band20='quanh 20, mỗi phía 8 mét', edge='nằm ở mép, không ở trong',
                t6='Oliver nêu một nửa khoảng cách', hang='đèn', cm2='2 cm', cm1='Oliver: 1 cm', mm2='0,02 mm', mm1='Oliver: 0,01 mm',
                t7='Con đường của truyện 2.2',
                road=[('nói gần bao nhiêu', 'khoảng cách ε'), ('nói ngày', 'chỉ số N'), ('luôn', 'mọi đèn từ N trở đi'),
@@ -87,7 +87,7 @@ def draw(lang, t, num):
         s.text(p(n, 0)[0], 338, str(n), size=14)
     s.text(p(14, 0)[0] + 20, 338, t['lamp'], at='start', size=14)
     s.line(*p(4.5, 0), *p(4.5, 34), INK, 1.5, '4 4')
-    s.arrow(*p(4.5, 34), *p(9, 34), INK, 2)
+    s.arrow(*p(4.5, 34), *p(11.5, 34), INK, 2)
     s.text(*p(4.8, 36), t['from_'], at='start', size=15, bold=True)
     s.save('02', lang, t['t2'])
 
@@ -96,6 +96,7 @@ def draw(lang, t, num):
     for k, near in enumerate((5, 2, 1)):
         x0 = 44 + 226 * k
         s.text(x0 + 92, 24, f"{t['how']} {near} {t['metres'] if near > 1 or lang == 'vi' else 'metre'}", size=16)
+        s.text(x0 + 6, 58, t['metres'], GREY, at='start', size=14)
         p = s.plane(x0, 508, 6.2, (0, 30), (12, 28), unit_y=16, grid=False, numbers=False)
         s.line(x0, 296, x0 + 190, 296, GREY, 1.5)
         s.rect(x0 - 40, 297, 226, 34, '#fff')
@@ -106,7 +107,7 @@ def draw(lang, t, num):
         for n in range(1, 31):
             if lamp(n) <= 28:
                 x, y = p(n, float(lamp(n)))
-                s.dot(x, y, INK if n >= first else '#b5b5b5', 3.6)
+                s.dot(x, y, INK if n >= first else '#b5b5b5', 6 if n == first else 3.6)
         s.line(*p(first, 14), *p(first, 20 + near + 1.2), INK, 1.5, '4 4')
         s.text(p(first, 0)[0], 318, f"{t['day']} {first}", bold=True)
     s.save('03', lang, t['t3'])
