@@ -1,38 +1,57 @@
-"""Every number of G1 5.5 that a reader can check: the hooks of the cupboard, the ball of glass, the rug at the lamp."""
+"""The numbers of G1 5.5: hand luggage, the hole between the fractions, nine rugs, the lamp and the knot.
+
+The theorems are those of the handbook section tcpt-local: one point more gives a compact space, it is Hausdorff exactly if the
+old space is Hausdorff and locally compact, and the line, the plane and N give the circle, the sphere and the set of all 1/n with 0.
+"""
 from fractions import Fraction as F
-from itertools import combinations
-from math import ceil, hypot, sqrt
+from itertools import chain, combinations
 
-# the cupboard: the first 30 hooks are one step from the corner and all equally far apart
-hook = lambda i: [int(i == j) for j in range(30)]
-far2 = {sum((a-b)**2 for a, b in zip(hook(i), hook(j), strict=True)) for i, j in combinations(range(30), 2)}
-assert far2 == {2} and 1.41 < sqrt(2) < 1.42
-assert 2*.5 < sqrt(2)                           # a round rug of radius 1/2 does not reach two hooks
+LUGGAGE = [(1000, 999, 1001), (F(1, 100), F(1, 200), F(3, 200)), (3, 2, 4), (F(1, 1000), F(1, 2000), F(1, 500))]
+DIGITS = [F(14, 10), F(141, 100), F(1414, 1000), F(14142, 10000)]
+PLACES = (0, 1, 2, 3, 10, -10)
+RUGS = [(F(-41, 4) + F(5, 2) * k, F(-41, 4) + F(5, 2) * k + 3) for k in range(8)]
 
-# the ball is one step tall and stands on the ground at 0; the lamp is at the top, at (0, 1)
-def glass(t): return t/(1+t*t), t*t/(1+t*t)
 
-for t in map(F, (1, 2, 3, 4, F(1, 2), 7, 1000)):
-    x, z = glass(t)
-    assert x*x+(z-F(1, 2))**2 == F(1, 4)        # on the ball
-    assert x == t*(1-z)                         # on the straight line from the lamp to the point t of the ground
-    assert x*x+(1-z)**2 == 1/(1+t*t)            # the square of the distance to the lamp
-assert [glass(F(t))[1] for t in (1, 2, 3, 4)] == [F(1, 2), F(4, 5), F(9, 10), F(16, 17)]
-assert abs(1/sqrt(1+1000**2)-1/1000) < 1e-9     # a thousand steps away, a thousandth of a step from the lamp
-assert [6*glass(F(t))[1] for t in (1, 2, 3)] == [3, F(24, 5), F(27, 5)]   # the drawing: 3 cm, 4.8 cm, 5.4 cm
+def bead(t):
+    """The place on the ring whose shadow is t: across and up. The lamp is at (0, 1)."""
+    t = F(t)
+    return 2 * t / (t * t + 1), (t * t - 1) / (t * t + 1)
 
-# five thousand steps away a house of 10 metres is smaller on the glass than the wave of green light, 550 millionths of a millimetre
-assert 10/(1+5000**2) < 550e-9 < 10/(1+3000**2)
 
-# the rug at the lamp: everything farther than R; the rest is covered by open rugs of radius 1 on a square net
-# the step of the net is 1.4 and not sqrt(2), because then the corners of the squares would be bare
-def rugs(R):
-    s, m = 1.4, ceil(R)+1
-    near = lambda k: max(0.0, abs(k*s)-s/2)
-    return sum(hypot(near(i), near(j)) <= R for i in range(-m, m+1) for j in range(-m, m+1))
+def subsets(points):
+    return [frozenset(c) for c in chain.from_iterable(combinations(points, k) for k in range(len(points) + 1))]
 
-assert hypot(.7, .7) < 1
-assert [rugs(R) for R in (1, 2, 10)] == sorted(rugs(R) for R in (1, 2, 10)) and rugs(10) >= 100
 
-# puzzle 2: the hops 1, -2, 3, -4, ... leave each fence for ever
-for fence in (5, 40): assert all(abs((-1)**(n+1)*n) > fence for n in range(fence+1, 400))
+def topologies(points):
+    inner = [p for p in subsets(points) if 0 < len(p) < len(points)]
+    for choice in subsets(inner):
+        t = {frozenset(), frozenset(points), *choice}
+        if all(u | v in t and u & v in t for u in t for v in t):
+            yield t
+
+
+def hausdorff(points, t):
+    return all(any(p in u and q in v and not u & v for u in t for v in t) for p, q in combinations(points, 2))
+
+
+if __name__ == '__main__':
+    assert all(a < p < b for p, a, b in LUGGAGE) and all(0 < a and b < 1 for p, a, b in LUGGAGE if p < 1)
+    # the bites at fractions: below the hole, and nearer each time
+    assert all(x * x < 2 < (x + F(1, 10 ** k)) ** 2 for k, x in enumerate(DIGITS, 1)) and F(7, 5) == DIGITS[0]
+    # eight pieces of length 3 cover the piece from -10 to 10, seven with the same overlap do not
+    assert all(b - a == 3 for a, b in RUGS) and all(RUGS[k][1] - RUGS[k + 1][0] == F(1, 2) for k in range(7))
+    assert RUGS[0][0] < -10 and 10 < RUGS[-1][1] and 3 + 6 * F(5, 2) < 20 and len(RUGS) + 1 == 9
+    # the lamp: each bead is on the ring, and lamp, bead and shadow lie on one line
+    for t in range(-60, 61):
+        x, y = bead(F(t, 4))
+        assert x * x + y * y == 1 and x == F(t, 4) * (1 - y) and y < 1
+    assert [bead(t) for t in (0, 1, 2, 3)] == [(0, -1), (1, 0), (F(4, 5), F(3, 5)), (F(3, 5), F(4, 5))]
+    assert [round(float(v), 3) for v in bead(10)] == [.198, .980] and bead(-10) == (-bead(10)[0], bead(10)[1])
+    assert all(bead(t + 1)[1] > bead(t)[1] and bead(-t - 1)[1] > bead(-t)[1] for t in range(100))  # farther away means nearer to the lamp
+    # all worlds with three points and a knot: the rule gives a topology, and Hausdorff stays Hausdorff (finite worlds are locally compact)
+    for t in topologies('abc'):
+        full = frozenset('abc*')
+        new = t | {full - (frozenset('abc') - u) for u in t}
+        assert all(u | v in new and u & v in new for u in new for v in new) and frozenset() in new and full in new
+        assert hausdorff('abc*', new) == hausdorff('abc', t) and frozenset('*') in new  # the knot sits alone
+    print('ok')

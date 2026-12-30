@@ -1,275 +1,174 @@
 ---
-title: Một thế giới nhỏ gọn quanh mỗi ngôi nhà
+title: Thế giới chỉ thiếu một điểm
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Một thế giới chỉ vào được vali của ông Bernard nếu người ta trải thảm kiểu *nào* cũng được, và lần nào giữ lại vài tấm cũng đủ che kín. Chiều nay cung điện phương bắc phải nhận được một chiếc vali xếp sẵn. Tối qua Alice đọc mặt sau lá thư: *Dĩ nhiên, chúng tôi muốn nói đến Topolia. Trọn cả xứ, xin quý vị, cùng tất cả mọi người.* Mà Topolia thì không có mép. Oliver đã tiêu hết tiền mua thước vào một chiếc vali tre chỉ được cái ngồi êm. Trên mái thư viện có một ngọn tháp, và tối qua trong tháp có ánh đèn.
+Cư dân của đường thẳng vô tận gửi đến một tấm bưu thiếp. "Thưa ông, nhà tôi quá dài so với vali của ông. Vậy ít ra tôi có được mang hành lý xách tay không?" Tấm bưu thiếp nằm trên một dải ruy băng chạy xuyên qua cả thư viện, thò ra ngoài cửa sổ phía đông và cửa sổ phía tây, rồi cả hai phía cứ thế đi mãi không dứt. Dải ruy băng này là đường thẳng của mọi con số, và người viết thư sống trên đó, ở đúng số $3$.
+
+Cả đường thẳng thì không xếp được, vì trên đó con mọt sách có thể chạy trốn với những miếng cắn $1,2,3$, cứ thế mãi. Nhưng người ấy đâu có xin cả đường thẳng. Ông ta chỉ muốn một đoạn quanh nhà mình, vừa vào được vali, vừa còn chút chỗ trống ở mỗi bên. Ông Bernard nhẩm tính rồi cắt lấy đoạn từ $2$ đến $4$ có đủ hai đầu. Đó là sợi dây đủ hai đầu nên compact, và khoảng mở giữa $2$ và $4$ nằm trong đó, với người ấy ở chính giữa.
+
+Quy tắc hành lý xách tay là như vậy. Điểm $p$ có hành lý xách tay nếu có một tập mở $U$ và một tập compact $K$ sao cho $p$ thuộc $U$ và $U$ nằm trong $K$. Tập mở cho chỗ trống, tập compact cho cái vali. **Thế giới mà mỗi điểm đều có hành lý xách tay gọi là compact địa phương.**
+
+| Thế giới | Compact? | Hành lý xách tay của một cư dân |
+|---|---|---|
+| Đường thẳng vô tận | không | $1000$ mang đoạn từ $999$ đến $1001$ |
+| Mặt phẳng | không | Một hình tròn có cả viền, điểm ấy ở giữa |
+| Sợi dây mất hai đầu | không | $0{,}01$ mang đoạn từ $0{,}005$ đến $0{,}015$ |
+| Con phố mà mỗi nhà có một tấm thảm riêng | không | Mỗi nhà chỉ mang chính mình |
+| Sợi dây đủ hai đầu | có | Ai cũng mang cả sợi dây |
+
+Ở dòng thứ ba, cư dân của $0{,}01$ phải tránh xa cái đầu dây đã mất. Đoạn từ chỗ ấy đến $0{,}015$ thì đủ ngắn đấy, nhưng không compact. Ở dòng cuối, cả sợi dây vừa là tập mở vừa là tập compact, vì toàn bộ một thế giới bao giờ cũng là tập mở của chính nó. Nhờ vậy hai đầu dây cũng có chỗ trống.
+
+![Hình 1. Dải ruy băng thò ra ngoài hai cửa sổ. Cư dân của số 3 có hành lý xách tay là đoạn đóng từ 2 đến 4, hai bên đều còn chỗ trống.](figs/01-vi.svg)
+
+## Dân tộc có lỗ thủng trong mọi túi áo
+
+Giờ thì ai cũng muốn có hành lý xách tay, và có một dân tộc không được món nào. Họ sống cũng trên đường thẳng ấy, nhưng chỉ ở các phân số, mà sách gọi là số hữu tỉ và viết cả thế giới ấy là $\mathbb Q$. Vậy $\frac75$ là một cư dân, còn $\sqrt2$ là một lỗ thủng.
+
+Hãy lấy cư dân $1{,}4$ và một đoạn bất kỳ còn chừa chút chỗ trống quanh nơi ấy, ngắn bao nhiêu cũng được. Trong chỗ trống này có một lỗ thủng, vì giữa hai phân số khác nhau $a$ và $b$ lúc nào cũng có lỗ, chẳng hạn $a+\frac{b-a}{\sqrt2}$. Nếu đó là phân số thì $\sqrt2$ cũng thành phân số mất. Con mọt cắn ở những phân số càng lúc càng gần cái lỗ. Với lỗ $\sqrt2$ thì đó là $1{,}4$, rồi $1{,}41$, rồi $1{,}414$, rồi $1{,}4142$. Trên cả đường thẳng, các miếng cắn đi tới $\sqrt2$. Trong thế giới phân số, chúng không đi tới đâu cả, và có chọn bớt cách nào cũng thế thôi. Vậy đoạn ấy không compact. Mọi cư dân khác và mọi đoạn khác cũng thế, nên **thế giới phân số không compact địa phương**, ở bất kỳ điểm nào.
+
+![Hình 2. Những miếng cắn ở các phân số khép dần về phía một lỗ thủng. Trong thế giới phân số, chúng không đi tới đâu cả.](figs/02-vi.svg)
+
+## Nút thắt ở hai đầu không hề có
+
+Theo ý Oliver, ai chịu thua rồi mới phải dùng đến hành lý xách tay. Cậu nắm lấy ruy băng ở cửa sổ phía đông, nắm lấy ruy băng ở cửa sổ phía tây, rồi tuyên bố sẽ buộc hai đầu vào nhau. Alice nhắc rằng ruy băng không có đầu nào cả. "Thế thì chẳng ai bảo được là buộc nhầm đầu," Oliver nói, rồi kéo.
+
+Cậu kéo một hồi lâu. Kéo vào hết mét này lại còn mét khác. Nhưng trong điều cậu muốn có một ý hay, và Giáo sư Abel ghi lại trước khi Oliver kịp làm rối tung. Muốn buộc hai đầu thì không cần thêm ruy băng, chỉ cần **thêm một điểm**. Ta gọi điểm ấy là nút thắt và viết là $\infty$. Nút thắt không nằm ở chỗ nào trên ruy băng, phía đông không, phía tây cũng không.
+
+Một điểm mới thì chưa thuộc về thế giới nào cả, chừng nào chưa ai nói những tấm thảm nào phủ lên điểm ấy. Vậy quy tắc là thế này. Các tấm thảm cũ giữ nguyên. Một tấm thảm phủ lên nút thắt phải chứa nút thắt và **chỉ được để hở một phần đóng và compact** của thế giới cũ. Chẳng hạn "tất cả những gì ở ngoài đoạn từ $-10$ đến $10$, cùng với nút thắt" là một tấm thảm như vậy. Trong thế giới Hausdorff, phần nào compact thì vốn đã đóng. Còn ở chỗ có những hàng xóm như anh em nhà Nought thì chưa chắc, nên quy tắc phải nói đủ hai chữ.
+
+Hãy xem chuyện gì đã xảy ra với con mọt. Chú ta chạy trốn với những miếng cắn $1,2,3$, cứ thế mãi. Bạn trải tấm thảm nào lên nút thắt cũng vậy, tấm ấy chỉ để hở một phần có chỗ kết thúc, và sớm muộn con mọt cũng vượt qua. Vậy các miếng cắn có đi tới một nơi, chính là nút thắt. Những miếng cắn $-1,-2,-3$ cũng đi tới đó, và $1,-2,3,-4$, cứ thế tiếp, cũng đi tới đó. Cái nơi người ta chạy trốn về đã thành một nơi thật.
+
+![Hình 3. Tấm thảm phủ nút thắt trùm lên tất cả những gì ở ngoài đoạn từ -10 đến 10. Ai chạy trốn, sang đông hay sang tây, cũng đi vào dưới tấm thảm này.](figs/03-vi.svg)
+
+::: {.verse}
+**Kẻ chạy trốn**
+
+| Tôi chạy khỏi nhà tôi,
+| Chạy qua làng qua chợ,
+| Chạy đến khi hết thở,
+| Số đã cao ngất trời.
+|
+| Em tôi chạy phía tây,
+| Tôi thì sang hướng khác,
+| Càng xa càng ngơ ngác,
+| Chắc chỉ mình tôi đây.
+|
+| Tới nút thắt, nằm dài,
+| Quay sang nhìn bên cạnh:
+| Em tôi, miệng ngậm bánh,
+| Đang ngồi thở bằng tai.
 :::
 
-Sáng thứ năm, giáo sư Abel xuống ăn sáng với chiếc bàn chải đánh răng trong túi áo.
+## Vì sao thế giới mới xếp được
 
-"Ông sẽ tự đi chuyến xe ấy," ông nói. "Phải có người đến thưa với cung điện, và nên là một người tóc bạc. Topolia sẽ không bao giờ vừa. Ông biết điều đó ba mươi mốt năm nay rồi, và ông chứng minh được. Trải một tấm thảm tròn lên bậc thềm thư viện, rồi một tấm lớn hơn bao quanh, rồi một tấm lớn hơn nữa. Giữ vài tấm nào thì trong đó cũng có một tấm lớn nhất."
+Cứ để ông khách mang thảm tới. Trong đó phải có một tấm phủ lên nút thắt, vì nút thắt cũng đòi được phủ. Giữ tấm này lại. Tấm ấy chỉ để hở một phần compact, và với một phần compact thì vài tấm trong số còn lại là đủ. Xong: **thế giới cũ thêm nút thắt là compact.**
 
-"Bọn cháu biết rồi ạ," Oliver nói. "Cả đêm bọn cháu nằm nghĩ về nó."
+Ta thử đếm một lần cho rõ. Giả sử tấm thảm phủ nút thắt để hở đoạn từ $-10$ đến $10$, còn các tấm khác là những khoảng mở dài $3$ nằm ở khắp nơi. Tám tấm, nếu mỗi tấm đè lên tấm trước $\frac12$, phủ kín đoạn này, thêm tấm phủ nút thắt là chín. Tất cả những gì ở phía đông số $10$ và phía tây số $-10$, dù xa một triệu hay một triệu triệu, chỉ một tấm là phủ hết. Đây không phải mẹo của riêng bộ thảm này. Bộ nào cũng có một tấm phủ lên nút thắt.
 
-"Vậy là các cháu biết ngang với ông," giáo sư nói, rồi phết bơ lên bánh mì.
+Ông Bernard đọc câu ấy hai lần. Rồi ông lấy danh sách chờ ra, gạch tên đường thẳng vô tận, cái tên đã nằm đó bốn mươi năm chỉ vì một điểm.
 
-Alice nhìn về phía cầu thang. "Lên tháp đi lối nào ạ?" cô hỏi. "Cháu muốn xem nó đi tiếp đến đâu. Nếu không xếp được thì ít ra cháu cũng muốn nhìn nó một lần."
+## Ngọn đèn trên đỉnh chiếc vòng
 
-## Cái tủ ở lưng chừng cầu thang
+Thế thế giới mới trông ra sao? Hãy dựng một chiếc vòng bán kính $1$, tâm đặt ở số $0$ của đường thẳng, để đường thẳng chạy ngang qua vòng. Trên đỉnh vòng treo một ngọn đèn. Có một hạt cườm xâu trên vòng, và đường kẻ thẳng qua đèn và hạt cườm cắt đường thẳng của các con số tại đúng một chỗ $t$. Đó là chỗ của hạt cườm. Hạt ở nửa trên của vòng thì $t$ nằm xa hơn hạt, hạt ở nửa dưới thì từ đèn đi xuống ta gặp $t$ trước.
 
-Có ba trăm bậc. Ông Bernard xách theo chiếc vali nâu, vì cứ đến thứ năm là ông không chịu rời mắt khỏi nó. Đến bậc một trăm năm mươi, trên tường có một cánh cửa nhỏ. Oliver đang cần một cái cớ để đứng lại, thế là cậu mở ra.
+| Chỗ $t$ trên đường thẳng | Hạt cườm trên vòng, ngang và cao |
+|---:|---|
+| $0$ | $(0;-1)$, điểm thấp nhất |
+| $1$ | $(1;0)$ |
+| $2$ | $(0{,}8;\ 0{,}6)$ |
+| $3$ | $(0{,}6;\ 0{,}8)$ |
+| $10$ | khoảng $(0{,}198;\ 0{,}980)$ |
+| $-10$ | khoảng $(-0{,}198;\ 0{,}980)$ |
 
-"Tủ treo mũ thôi mà," ông Bernard nói. "Đừng để lạc mũ trong ấy. Bác lạc bốn cái rồi."
+Có thể thử lại từng dòng. Từ đèn đến chỗ $2$ phải đi ngang $2$ và xuống $1$. Hạt cườm ở ngang $0{,}8$ và xuống $0{,}4$, vậy hạt nằm trên đường ấy, còn $0{,}8^2+0{,}6^2=1$ cho biết hạt nằm trên vòng.
 
-Bên trong tối om, và có vẻ chỉ vừa một người đứng. Ở góc cạnh cửa có một cái móc nằm ở đầu một thanh gỗ. Thanh gỗ dài đúng một bước. Vuông góc với nó là thanh thứ hai, cũng dài một bước. Vuông góc với cả hai là thanh thứ ba.
+Mỗi con số có hạt cườm của mình, và mỗi hạt cườm có con số của mình. Chỉ có đúng chỗ ngọn đèn là không ứng với số nào. Chỗ $t$ chạy càng xa, về phía nào cũng vậy, thì hạt cườm càng tới gần đèn. Vậy ngọn đèn là nút thắt, và một cung nhỏ mở phủ lên đèn là tấm thảm chỉ để hở một đoạn đường thẳng có đủ hai đầu. **Đường thẳng vô tận thêm một điểm thành một đường tròn.**
 
-"Thế là hết," Oliver nói, vì tủ nào thì đến đấy cũng hết.
+![Hình 4. Ngọn đèn trên đỉnh chiếc vòng. Chỗ trên đường thẳng càng xa thì hạt cườm càng tới gần đèn.](figs/04-vi.svg)
 
-Alice giơ cây nến lên. Vuông góc với cả ba thanh ấy là thanh thứ tư. Vuông góc với cả bốn là thanh thứ năm. Chúng còn chẳng chen chúc gì.
+Xoay hình vẽ quanh trục đứng, chiếc vòng thành quả cầu còn đường thẳng thành mặt phẳng. Vậy cả mặt phẳng vô tận, thêm một điểm nữa, là mặt của một quả cầu. Những thế giới khác cũng nhận nút thắt theo cách ấy.
 
-"Có bao nhiêu thanh ạ?"
+| Thế giới | Khi thêm một điểm |
+|---|---|
+| Đường thẳng vô tận | Một đường tròn |
+| Mặt phẳng | Mặt của quả cầu |
+| Sợi dây mất hai đầu | Cũng là một đường tròn |
+| Sợi dây chỉ còn một đầu | Sợi dây đủ hai đầu |
+| Con phố mà mỗi nhà có một tấm thảm riêng | Những ngôi nhà ở $1,\frac12,\frac13,\frac14$, cứ thế tiếp, với nút thắt ở $0$ |
 
-"Bác treo mũ bốn mươi năm nay," ông Bernard nói, "lúc nào cũng còn một cái móc trống."
+![Hình 5. Bốn thế giới và những gì chúng trở thành khi thêm một điểm. Nút thắt màu cam.](figs/05-vi.svg)
 
-Trên cánh cửa có đóng đinh một cây thước gấp, cây thước duy nhất trong cả thư viện. Oliver nhìn nó lâu hơn mức cần thiết một chút. Rồi cậu đo. Từ góc tủ đến móc nào cũng đúng một bước. Từ một móc đến bất kỳ móc nào khác cũng luôn bằng nhau, hơn 1,41 bước một tí.
+## Khi nút thắt buộc không khéo
 
-"Thế thì anh biết một điều về cái tủ này," cậu chậm rãi nói. "Anh trải thảm tròn. Trải khắp nơi, cho cả tủ kín thảm. Nhưng toàn thảm nhỏ, từ giữa ra mép chỉ nửa bước. Tấm như thế rộng nhất cũng chỉ một bước, nên không tấm nào với tới hai cái móc. Vậy mỗi móc phải có một tấm riêng." Cậu khép cửa lại rất nhẹ. "Nó không vừa. Nó *to có một bước*, mà không vừa vali!"
+Bây giờ Oliver muốn tặng mỗi người một nút thắt. Lý lẽ bên trên không cấm, vì với thế giới nào cũng dùng được. Nhưng xếp được vào vali rồi, nút thắt vẫn có thể gây chuyện. Các phân số thêm một nút thắt thì cũng compact. Có điều không phân số nào giữ được khoảng cách với nút thắt: một tấm thảm phủ $1{,}4$ và một tấm phủ nút thắt bao giờ cũng có chỗ chồng lên nhau. Bởi nếu không chồng thì tấm phủ $1{,}4$ nằm gọn trong phần để hở, mà phần ấy compact, vậy thành ra hành lý xách tay. Các phân số thì làm gì có. Nút thắt và $1{,}4$ giống như anh em nhà Nought, không có hai ngọn đèn nào tách nổi.
 
-"Nếu chỉ lấy cái góc thôi thì sao?" Alice hỏi. "Một mẩu bé tí, bằng bàn tay?"
+Có hành lý xách tay thì mọi sự êm đẹp. Điểm $p$ lấy tập mở $U$ của mình, nút thắt lấy tất cả những gì ở ngoài $K$, và hai tấm không chồng lên nhau. Vậy **thế giới mới là Hausdorff khi và chỉ khi thế giới cũ là Hausdorff và compact địa phương.**
 
-"Thì các thanh gỗ chỉ còn dài bằng bàn tay, anh lấy thảm nhỏ hơn, và mọi thứ lại y như cũ. Một mẩu vụn của nó cũng không xếp được."
+Có cách nào khác để chọn thảm cho nút thắt mà thế giới mới vẫn compact và Hausdorff không? Không. Tấm phủ nút thắt nào cũng để hở một phần đóng của thế giới compact, nên phần hở ấy compact. Ngoài ra không được để hở gì khác. Bây giờ lấy một phần compact bất kỳ của thế giới cũ. Trong thế giới Hausdorff, phần ấy đóng, nên tất cả những gì ở ngoài là tập mở, và đó là một tấm thảm phủ nút thắt. Vậy phần compact nào cũng được phép để hở. Đó đúng là quy tắc của ta, không có quy tắc nào khác.
 
-![Hình 1. Cái tủ treo mũ. Móc nào cũng cách góc tủ một bước, và hai móc nào cũng cách nhau như nhau. Không tấm thảm nhỏ nào với tới hai móc, mà lúc nào cũng còn một thanh nữa.](figs/1-cupboard.svg)
+Lại có thêm một vị khách bấm chuông, sợi dây đủ hai đầu, và cũng xin một nút thắt. Xin thì được. Nhưng sợi dây này vốn đã compact, nên tấm thảm phủ nút thắt được phép để hở cả sợi dây. Nút thắt ở một mình trên tấm thảm riêng, chẳng ai lại gần.
 
-Một trăm năm mươi bậc còn lại, cậu leo mà không nói lời nào. "Anh cứ tưởng Topolia không vừa là vì nó to," lên đến nơi cậu mới nói. "Hóa ra to hay nhỏ chẳng liên quan gì."
+![Hình 6. Ba nút thắt. Trên đường thẳng thì buộc khéo. Giữa các phân số, tấm phủ nút thắt có thể để hở vài chỗ lẻ nhưng không để hở được cả một đoạn, nên gặp mọi tấm phủ 1,4. Cạnh sợi dây đủ hai đầu thì nút thắt ở một mình.](figs/06-vi.svg)
 
-## Nhìn từ trên cao
+## Con đường đã đi
 
-Căn phòng trên đỉnh tháp có tám cửa sổ. Giữa phòng có một vật gì cao cao tròn tròn, phủ khăn xám. Chưa ai hỏi về nó, vì còn mải nhìn.
+![Hình 7. Từ hành lý xách tay đến chiếc vòng.](figs/07-vi.svg)
 
-Nó đi tiếp thật. Kia là quảng trường, là những mái nhà, là khoảng đất sạch bong cạnh bậc thềm, nơi hôm qua có một chiếc xe đỗ. Con đường chạy về phía bắc, qua cánh đồng, tới dãy đồi thứ nhất, và sau dãy đồi thứ nhất là dãy thứ hai màu xanh lam. Sau nữa vẫn còn. Không nhìn thấy, nhưng biết là còn.
+Thêm một điểm thì thế giới nào cũng xếp được trọn vẹn. Điểm ấy cho biết ta tới đâu khi đã bỏ lại sau lưng mọi phần compact. Còn điểm ấy có giữ được khoảng cách với những điểm khác hay không thì phải hỏi hành lý xách tay.
 
-Oliver tì tay lên bậu cửa. Một lúc sau, cậu bắt đầu lấy ngón tay vẽ vẽ trong không khí.
+::: {.verse}
+**Nút thắt**
 
-"Anh làm gì đấy?" Alice hỏi.
-
-"Anh tìm một chỗ hỏng. Như cái chỗ sau cánh cửa tủ ấy." Cậu vẽ một vòng quanh chiếc cối xay gió. "Đây là một căn nhà, anh dựng hàng rào quanh nó. Hàng rào cũng tính vào, nên không thiếu đầu nào. Như *thế* thì có vừa vali không ạ? Chỉ cối xay, khu vườn và hàng rào thôi?"
-
-"Khác gì tờ giấy còn nguyên mép," ông Bernard nói. "Vừa chứ."
-
-"Căn nhà ống khói đỏ cũng vừa. Căn lều trên quả đồi kia cũng vừa." Cậu sang cửa sổ bên cạnh. "Cả căn lều sau quả đồi nữa. Anh không thấy nó, nhưng sao nó lại không vừa được? Anh chẳng tìm ra chỗ nào hỏng cả. Quanh nhà nào cũng có một thế giới nhỏ gọn! Topolia không bừa bộn ở *đâu* hết." Ngón tay cậu hạ xuống. "Chỉ là nhiều quá thôi."
-
-"Hay mình gửi từng mảnh?" Alice hỏi. "Mỗi hàng rào một vali?"
-
-"Bác có mấy cái vali?" giáo sư hỏi ông Bernard.
-
-"Chín."
-
-![Hình 2. Nhìn từ đỉnh tháp. Nhà nào cũng có một hàng rào, và mọi thứ trong hàng rào, tính cả hàng rào, đều vừa một chiếc vali.](figs/2-tower.svg)
-
-## Ngọn đèn
-
-"Dưới tấm khăn là gì thế ạ?" Alice hỏi.
-
-Đó là một quả cầu thủy tinh đặt trên sàn, cao đúng một bước. Trên đỉnh nó, phải nhìn kỹ mới thấy, có một ngọn đèn tí xíu gắn vào mặt kính.
-
-"Tối qua mình trông thấy nó đấy," ông Bernard nói. "Thứ tư nào bác cũng thắp. Người vẽ tấm bản đồ lớn dưới nhà vốn muốn vẽ trọn Topolia lên tường, nhưng bức tường nào rồi cũng hết. Thế là bà ấy vẽ lên đây. Nhìn thẳng vào thì khó đọc lắm, vì mọi thứ đều cong. Bác đóng cửa chớp nhé?"
-
-Ông đóng cửa chớp rồi thắp đèn.
-
-Và trên sàn hiện ra tấm bản đồ. Ánh sáng từ đỉnh quả cầu chiếu xuống, qua lớp kính vẽ, và mỗi căn nhà trên kính in một cái bóng nhỏ sắc nét lên ván sàn. Thư viện nằm dưới chân quả cầu, đúng chỗ thủy tinh chạm sàn. Quanh nó là quảng trường với đủ các con phố, và chẳng còn gì cong nữa. Con đường chạy về phía bắc, qua sàn nhà, lên tới tường, rồi đứt.
-
-"Phần còn lại đâu ạ?" Oliver hỏi.
-
-Alice hé một cánh cửa chớp. "Ở ngoài kia," cô nói.
-
-Những cái bóng chạy qua bậu cửa, qua những mái nhà, rồi đi tiếp trên đồng, đến tận dãy đồi.
-
-Oliver lập tức nằm sấp xuống sàn, tìm cửa hàng bán vali. Nhưng Alice vẫn đứng cạnh quả cầu. Cô đặt một ngón tay lên kính, vào chỗ thư viện, rồi cho ngón tay đi dọc con đường, còn mắt thì đi dọc cái bóng của nó trên sàn.
-
-Trên sàn đi về phía bắc một bước thì ngón tay lên đến nửa quả cầu. Hai bước thì đến bốn phần năm chiều cao. Ba bước thì đến chín phần mười. Từ đấy ngón tay gần như không lên thêm nữa, và những quả đồi trên kính nhỏ như bụi. "Bác Bernard ơi, cách đây một nghìn bước là cái gì ạ?"
-
-"Cối xay ở Đồng Dài."
-
-Ngón tay cô sát ngọn đèn đến nỗi thấy nóng.
-
-"Giờ đến phía nam," Alice nói. Cô lại bắt đầu từ thư viện, và ngón tay đi lên phía bên kia. Rồi phía đông, rồi phía tây. Rồi cô theo một con suối chỉ biết lang thang, nhưng càng lang thang càng xa. Cô không nói gì. Cô nhìn cái vòng đồng nhỏ giữ ngọn đèn.
-
-![Hình 3. Quả cầu thủy tinh. Thư viện nằm dưới chân, và căn nhà nào càng xa thì được vẽ càng gần ngọn đèn.](figs/3-lamp.svg)
-
-"Bốn," Oliver nói từ dưới sàn. "Thiếu bốn đầu. Một ở phía bắc, một ở phía nam, một ở phía đông, một ở phía tây. Mà phải hơn thế. Thiếu cả một đường mép, vòng quanh khắp nơi. Còn tệ hơn sợi dây."
-
-"Một," Alice nói.
-
-"Một là thế nào?"
-
-"Anh lại đây. Phía bắc thì con đường đi tới đâu?"
-
-"Lên tới ngọn đèn."
-
-"Còn phía nam?"
-
-Oliver đã đứng dậy. Cậu nhìn quả cầu từ bên này, rồi đi vòng quanh, nhìn từ bên kia. "Lên tới ngọn đèn," cậu nói.
-
-"Topolia không có mép. Mình cứ tưởng nó thiếu một đường mép, nhưng không phải. Cả xứ nằm trên tấm kính này, mỗi căn nhà đúng một lần, không chỗ nào bị xé. Và trên kính có đúng một chỗ không ai vẽ gì, vì chẳng có căn nhà nào cho chỗ ấy. Là cái lỗ cắm ngọn đèn." Cô nói mỗi lúc một nhanh. "Nó là sợi dây của anh đấy, anh Oliver. Sợi dây mất hai đầu. Để nó thẳng thì nó thiếu hai cái núm. Nhưng uốn cong lại thì hai đầu cùng đi về *một* cái núm, và nó chỉ thiếu có thế. Và lúc ấy nó là..."
-
-Cô mở chiếc vali nâu, lấy chiếc vòng đồng ra. Nó nằm trong đó từ hôm thứ ba, và chưa ai hỏi nó câu nào.
-
-"Vậy mình không làm cho Topolia nhỏ đi," Alice nói. "Mình cho nó thêm một chỗ."
-
-Trên cái vòng giữ ngọn đèn có những chữ bé tí, phải đi vòng quanh quả cầu mới đọc hết. Alice đi một vòng.
-
-::: verse
-| Anh đi về phía mặt trời,
-| em về phía núi, chẳng lời hẹn nhau.
-| Đếm đồi, đếm núi đã lâu,
-| hết đồi, hết núi, thấy đâu một đèn.
-| Dưới đèn một chiếc ghế quen,
-| ai ngồi thế nhỉ? Thì em chứ ai!
+| Vali chẳng đựng nổi nhà,
+| Chỉ vì một điểm, thế mà lao đao.
+| Treo đèn trên đỉnh vòng cao,
+| Đường xa vạn dặm cuốn vào thành khuyên.
+| Đông tây hai ngả nối liền,
+| Gặp nhau ở điểm thần tiên trên không.
+| Ai khen nhà rộng mênh mông,
+| Giơ tay khoe chiếc nhẫn đồng, thế thôi.
 :::
 
-## Tấm thảm chưa ai có
-
-"Khoan đã," giáo sư nói. "Ông vẫn còn chồng thảm. Những tấm tròn, tấm sau lớn hơn tấm trước. Chúng che mọi căn nhà ở Topolia."
-
-"Nhưng không che cái chỗ mới," Oliver nói. "Chỗ ấy trơ ra! Ông nhìn xem, trên kính thì tấm nào của ông cũng dừng ở bên dưới ngọn đèn." Cậu đã khuân thảm suốt hai ngày, và chưa kịp nghĩ thì hai tay đã ôm thảm. "Cung điện phải che *tất cả*. Vậy thế nào cũng phải có người mang đến một tấm cho cả chỗ mới. Mà tấm ấy nhỏ được đến đâu? Nó phải là một khu vườn của ngọn đèn. Vậy phía nào nó cũng thò xuống một chút. Cả vòng." Cậu nhìn xuống sàn. Trên ván, trong ánh sáng, cậu thấy một vòng nhỏ quanh ngọn đèn ở dưới kia là gì. "Là mọi thứ nằm ngoài một hàng rào nào đó! Phía bắc, phía nam, cả phía đông. Trọn cái phần không bao giờ hết, mà chỉ *một* tấm thảm!"
-
-"Thế trong hàng rào có gì?" Alice hỏi.
-
-"Một khu vườn to có rào. Nó gọn. Vài tấm là đủ." Cậu ngồi phịch xuống sàn. "Vậy là vài tấm, thêm một tấm nữa. Mình tìm đúng cái tấm ấy từ hôm thứ ba đến giờ."
-
-![Hình 4. Quả cầu bổ đôi. Tấm thảm ở ngọn đèn thì nhỏ xíu trên kính, còn dưới đất nó là mọi thứ nằm ngoài một hàng rào.](figs/4-cut.svg)
-
-Không ai nói gì. Giáo sư lấy chiếc bàn chải ra khỏi túi áo, nhìn nó, rồi cất lại, nhưng sang túi bên kia, chỗ ông để bút chì.
-
-"Topolia sẽ không bao giờ vừa," ông nói. "Ông nói câu ấy ba mươi mốt năm. Lần nào cũng đúng, và chưa lần nào ông tự hỏi xem nó thiếu gì." Ông mượn bút chì của Alice, viết một dòng vào mặt sau bức thư ông định gửi cung điện, rồi đưa cho cô giữ.
-
-> *Topolia không phải quá lớn. Nó thiếu mất một chỗ.*
-
-"Thế thì với cái gì mình cũng làm được!" Oliver nói. "Thêm một chỗ là nắp nằm yên. Cái tủ cũng thế."
-
-"Cháu thử xem," giáo sư nói. "Ở đó, khu vườn của chỗ mới là gì?"
-
-"Là mọi thứ nằm ngoài một thứ xếp được." Oliver nghĩ. "Nhưng trong cái tủ thì một mẩu vụn cũng không xếp được. Quanh móc nào cũng không. Vậy cháu xếp gì đi nữa thì nó cũng không bao giờ trọn được khu vườn của ai, phần thừa của khu vườn vẫn nằm ngoài. Thế thì chỗ mới ở sát vách với *mọi* cái móc, và không ai dựng nổi hàng rào ở giữa. Giống hai bác thợ bánh." Cậu nhìn qua khe cửa ra những mái nhà trong nắng. "Còn ở đây thì được. Nhà nào cũng có thế giới nhỏ gọn của mình, và chỗ mới nằm ở ngoài. Hóa ra chúng dùng để làm việc ấy!"
-
-"Câu ấy đáng lẽ ông muốn được nói," giáo sư bảo.
-
-## Tách, tách
-
-Họ xếp nó như xếp mọi thế giới khác, thứ gần vào trước, thứ xa vào sau. Ông Bernard tắt đèn, gỡ nó ra khỏi cái vòng. Cái lỗ trên kính chỉ bằng đầu đinh ghim, nhưng vẫn là một cái lỗ, và qua đó nghe được một chút gió. Alice nhìn quanh tìm một vật gì tạm coi được là một điểm. Cuối cùng giáo sư cắt một chiếc cúc trên áo khoác tím của mình.
-
-"Chỗ này tên là gì nhỉ?" ông Bernard hỏi, tay cầm bút chờ trên tờ danh sách.
-
-"Xa," Alice nói. "Vì ở đâu nhìn nó cũng xa."
-
-Chiếc vali nâu đặt trên bậc cao nhất. *Tách*, *tách*. Oliver đếm đến bảy. Cậu đếm đến hai mươi. Cái nắp chẳng buồn nhúc nhích.
-
-"*Cùng tất cả mọi người*," Oliver đọc lại lá thư. "Thế cả mình cũng ở trong đó ạ?"
-
-"Thư viết là tất cả," ông Bernard nói.
-
-"Cả chiếc vali nữa ạ?"
-
-"Chắc là ở trong chiếc vali," ông Bernard nói. "Bác khuyên cháu đừng nhìn kỹ quá. Chóng mặt đấy."
-
-Quả cầu thủy tinh và ánh đèn trên sàn cũng có ở đây. Hãy đi dạo dưới đất và nhìn lên kính. Rồi trải một tấm thảm ở ngọn đèn.
-
-::: {.play #far}
-![](figs/play-still.svg)
-
-**Còn bao xa thì tới ngọn đèn?** Hãy chọn một hướng rồi đi. Sau đó chuyển sang tấm thảm, thu nó nhỏ bao nhiêu tùy bạn, và xem phần còn lại cần mấy tấm thảm thường. Trên giấy, hãy kẻ một đường thẳng, rồi vẽ một đường tròn đường kính 6 cm đứng trên đường ấy. Chấm một chấm ở đỉnh đường tròn. Đánh dấu trên đường thẳng ở 6, 12 và 18 cm tính từ chân, rồi nối mỗi dấu với cái chấm. Bạn cắt đường tròn ở độ cao nào? (3 cm, 4,8 cm và 5,4 cm.)
-:::
+Thế là cư dân của đường thẳng lên đường, đeo cả thế giới của mình trên ngón tay. Ở cửa khẩu, người ta hỏi ông ta đã dùng cỗ máy gì mà làm cho nhỏ được đến vậy. Ông ta bảo chẳng dùng cỗ máy nào. Nhưng câu hỏi vẫn đi theo ông. Mỗi cỗ máy đưa một thế giới sang một thế giới khác. Kẻ chạy trốn ở bên này có khi lại đứng yên ở bên kia. Một cỗ máy có tôn trọng nút thắt không?
 
 ## Bí mật toán học
 
-Một không gian là **compact địa phương** nếu với mỗi điểm $x$ có một tập mở $U$ và một tập compact $K$ sao cho $x\in U\subseteq K$. Đó là khu vườn và hàng rào. Đường thẳng, mặt phẳng và mọi không gian $\mathbb R^n$ đều compact địa phương, và không cái nào compact.
+> **Compact địa phương.** Không gian $X$ là compact địa phương nếu với mỗi điểm $p$ có một tập mở $U$ và một tập compact $K$ sao cho $p\in U\subseteq K$.
+>
+> **Thêm một điểm.** Gọi $X^*$ là $X$ thêm một điểm mới $\infty$. Các tập mở của $X^*$ là các tập mở của $X$ và mọi tập $X^*\setminus C$, trong đó $C$ là một phần đóng và compact của $X$. Khi đó $X^*$ compact. Không gian này là Hausdorff khi và chỉ khi $X$ là Hausdorff và compact địa phương, và lúc ấy đây là cách duy nhất để thêm một điểm mà được một không gian compact Hausdorff.
+>
+> **Ngọn đèn.** Chỗ $t$ của đường thẳng ứng với điểm $\left(\dfrac{2t}{t^2+1};\ \dfrac{t^2-1}{t^2+1}\right)$ của đường tròn. Vậy đường thẳng thêm một điểm cho đường tròn, và cũng theo cách ấy mặt phẳng thêm một điểm cho mặt cầu.
 
-**Compact hóa một điểm** của không gian $X$ là $X^*=X\cup\{\infty\}$. Các tập mở của $X$ vẫn mở. Những tập mở mới có dạng $X^*\setminus K$, trong đó $K$ là một tập con đóng và compact của $X$. Đó là tấm thảm ở ngọn đèn.
+Dấu $\setminus$ đọc là "bỏ đi". Vậy $X^*\setminus C$ là thế giới mới bỏ đi phần $C$, và đó là một tấm thảm phủ nút thắt. Không gian $X^*$ gọi là compact hóa một điểm của $X$.
 
-**Nó luôn compact.** Lấy một phủ mở bất kỳ của $X^*$. Một tập của phủ chứa $\infty$, vậy tập ấy là $X^*\setminus K$ với một $K$ compact nào đó. Vài tập khác che kín $K$. Chỉ có thế.
+## Sổ tay của Alice
 
-**Nó là không gian Hausdorff nếu $X$ là không gian Hausdorff và compact địa phương.** Hai điểm của $X$ đã có vườn riêng từ trước. Với $x$ và $\infty$, hãy lấy $x\in U\subseteq K$. Khi ấy $U$ và $X^*\setminus K$ là hai khu vườn tách nhau.
-
-Mà cũng chẳng ai được chọn cách khác. Thêm một điểm vào một $X$ như thế theo cách *nào* cũng được, hễ ra một không gian compact Hausdorff mà $X$ vẫn giữ các tập mở của mình, thì đó chính là không gian này.
-
-| Thế giới | Quanh mỗi điểm có gọn không? | Khi có thêm một chỗ |
+| Ý | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
-| Đường thẳng | Có | Chiếc vòng |
-| Mặt phẳng | Có | Mặt cầu |
-| Sợi dây $[0,1)$ mất một núm | Có | Sợi dây đủ hai núm |
-| Những hòn đá mang số 1, 2, 3, ... | Có | Các điểm $1,\tfrac12,\tfrac13,\ldots$ cùng với 0 |
-| Các phân số, tức là các số hữu tỉ | **Không** | Compact nhưng không Hausdorff |
-| Cái tủ treo mũ | **Không** | Compact nhưng không Hausdorff |
+| Compact địa phương | Hành lý xách tay còn chỗ trống mỗi bên | Dùng những phần compact trong một thế giới không compact |
+| Các phân số | Lỗ thủng trong mọi túi áo | Thấy rằng đoạn ngắn vẫn có thể vô dụng |
+| Điểm $\infty$ | Nút thắt ở hai đầu không hề có | Nói về "xa vô tận" như về một nơi thật |
+| Tấm thảm phủ nút thắt | Chỉ để hở một phần compact | Xếp một thế giới vô tận |
+| Đường thẳng thêm một điểm | Ngọn đèn trên đỉnh vòng | Nhìn đường thẳng vô tận như một đường tròn |
+| Hausdorff hay không | Nút thắt biết giữ khoảng cách | Biết khi nào thế giới mới dùng tốt |
 
-Cái tủ treo mũ là không gian $\ell^2$, hoặc phần của nó nằm gần góc tủ. Mỗi điểm là một danh sách $(x_1,x_2,x_3,\ldots)$ mà tổng $x_1^2+x_2^2+x_3^2+\cdots$ hữu hạn. Các móc là $e_1=(1,0,0,\ldots)$, $e_2=(0,1,0,\ldots)$ và cứ thế, và theo định lý Pythagoras thì hai móc bất kỳ cách nhau $\sqrt2$.
+## Thử nghĩ xem
 
-**Quả cầu.** Ánh sáng đi thẳng từ ngọn đèn, qua lớp kính, xuống mặt đất. Phép này tên là **phép chiếu nổi**. Nếu quả cầu cao một bước và đứng trên mặt đất tại 0, thì căn nhà ở điểm $x$ dưới đất được vẽ tại
+1. Hãy tìm hành lý xách tay cho cư dân $0{,}001$ của sợi dây mất hai đầu.
+2. Hai đường thẳng vô tận rời nhau hợp thành một thế giới. Thêm một điểm thì thế giới ấy trông ra sao?
+3. Trong thế giới có nút thắt, các miếng cắn $1,\frac12,3,\frac14,5,\frac16$, cứ thế tiếp, đi tới đâu? Hãy nhìn cách một miếng một.
 
-$$x\longmapsto\Bigl(\frac{x}{1+|x|^2},\ \frac{|x|^2}{1+|x|^2}\Bigr).$$
-
-Phần thứ hai là độ cao: $\tfrac12$, $\tfrac45$, $\tfrac9{10}$ khi đi một, hai và ba bước. Khoảng cách từ đó đến ngọn đèn là $1/\sqrt{1+|x|^2}$. Vậy căn nhà cách thư viện một nghìn bước chỉ cách ngọn đèn chừng một phần nghìn bước, dù nó nằm ở hướng nào. Phép này và phép ngược của nó đều liên tục, nên mặt phẳng *chính là* mặt cầu bớt đi một điểm. Handbook đặt tâm quả cầu trên mặt đất, nhưng ý thì vẫn thế.
-
-## Câu đố
-
-1. Một căn nhà được vẽ ở $\tfrac{16}{17}$ chiều cao quả cầu. Nó cách thư viện bao xa?
-2. Con dế thiếc nhảy dọc con đường, tới $1,-2,3,-4,5,\ldots$, lần nào cũng sang phía bên kia thư viện và xa hơn. Nó có tới nơi nào ở Topolia không? Có tới nơi nào ở Topolia có thêm một chỗ không? Còn $0,1,0,2,0,3,\ldots$ thì sao?
-3. Lấy một thế giới vốn đã vừa vali, chẳng hạn sợi dây đủ hai núm, rồi cứ cho nó thêm một chỗ. Chỗ mới nằm ở đâu?
-
-::: answers
-**1.** Bốn bước, vì $\tfrac{16}{16+1}$ là độ cao khi $|x|=4$. **2.** Ở Topolia thì nó chẳng tới đâu. Có thêm một chỗ thì nó tới Xa, vì từ một bước nào đó trở đi nó ra hẳn khỏi mỗi hàng rào. Trong trường hợp thứ hai, nó tới được hai nơi. Quên các số 0 thì nó tới Xa. Chỉ giữ các số 0 thì nó ở 0. **3.** Nằm một mình. Cả sợi dây compact, nên phần nằm ngoài nó, tức là chỗ mới, là tập mở: một khu vườn chỉ có đúng một điểm.
+::: {.answers}
+**Lời giải.** 1. Chẳng hạn đoạn đóng từ $0{,}0005$ đến $0{,}002$, với khoảng mở ở giữa làm chỗ trống. Đoạn đóng nào tránh xa $0$ và $1$ mà có $0{,}001$ ở bên trong cũng được. 2. Giống hình số tám. Mỗi đường thẳng thành một chiếc vòng, và hai chiếc vòng chung nhau nút thắt. 3. Gộp tất cả thì không đi tới đâu. Các miếng $1,3,5$, cứ thế tiếp, đi tới nút thắt, còn các miếng $\frac12,\frac14,\frac16$, cứ thế tiếp, đi tới $0$.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Không ngọn đèn nào là một điểm, và không cây bút nào mảnh đến thế. Cách thư viện chừng năm nghìn bước, cả một căn nhà vẽ trên kính đã nhỏ hơn bước sóng của chính thứ ánh sáng phải chiếu nó xuống. Tháp lại cao, nên trên cánh đồng thật, hình sẽ hiện ra to quá. Toán học không phải lo chuyện ấy, vì điểm của toán học không có kích thước.
+**Đường cong không có điểm dừng.** John Wallis là người đầu tiên dùng dấu $\infty$, trong một cuốn sách về các đường conic năm 1655. Ông chọn dấu ấy vì đó là hình một đường cong có thể tô đi tô lại vô số lần. Vậy chính cái dấu cũng là một dải ruy băng quay về nút thắt của mình.
 
-"Xa" không phải là một khoảng cách. Điểm $\infty$ không nằm ở cuối một chuyến đi thật dài, và không ai đi tới được chiếc ghế trong bài thơ. Những tập mở mới chỉ nói thế nào là *gần* nó: ở ngoài mọi hàng rào mà bạn kể ra được.
+*Nguồn: J J O'Connor và E F Robertson, "John Wallis", MacTutor History of Mathematics Archive.*
 
-Thêm một chỗ là cách khép kín một thế giới tốn ít nhất, nhưng không phải cách duy nhất. Để đường thẳng cứ thẳng rồi cho nó hai cái núm thì nó cũng khép lại. Ở Chương 9 có cách thêm nhiều chỗ hết mức có thể, và chưa ai thấy được hết những chỗ ấy.
+**Ngọn đèn đã cũ.** Ptolemy, người quan sát bầu trời ở Alexandria từ năm 127 đến năm 141, viết một cuốn sách tên là Planisphaerium. Trong đó ông đưa mặt cầu của bầu trời lên mặt phẳng xích đạo bằng những tia xuất phát từ cực nam. Ở đó ngọn đèn treo dưới đáy.
 
-## Trên bến tàu
-
-Oliver ngồi trên chiếc vali tre, tấm bưu thiếp đặt trên đầu gối. Cậu viết, lưỡi thè ra một chút ở khóe miệng.
-
-"*Thưa bác*," Alice đọc qua vai cậu. "*Con đường của bác vừa chiếc vali nâu. Nó chỉ cần thêm một căn nhà ở cuối, sau tất cả những nhà khác. Tấm thảm của nhà ấy che mọi thứ từ một cánh cửa nào đó trở đi, còn phần trước cánh cửa thì gọn. Kính thư, Oliver.*" Cô nghĩ một lát. "Thật thế ạ?"
-
-"Anh thử trước bữa trưa rồi. Nắp nằm yên." Từ hôm qua đến giờ, đây là lần đầu cậu trông vui. "Chỉ có con dế là không bao giờ tìm ra căn nhà ấy. Nó mang về một danh sách, mà danh sách thì hết sớm quá. Nhưng căn nhà vẫn ở đó."
-
-"Bác ấy sẽ thích lắm," Alice nói.
-
-Ông Bernard bước xuống cầu thang, tay cầm tờ giờ xe. "Sáu giờ, trước thềm," ông nói. "À, bác phải nói với các cháu về biên giới. Ở biên giới, mọi hành lý đều phải qua máy."
-
-"Máy làm gì ạ?" Oliver hỏi.
-
-"Chúng biến đổi hành lý," ông Bernard nói.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Họ là ai? · Người vẽ dấu ∞**
-
-Dấu ∞ là của John Wallis, giáo sư ở Oxford. Nó xuất hiện lần đầu trong cuốn sách về các đường conic của ông năm 1655, rồi vài tháng sau ông dùng lại trong một cuốn nữa. Thời nội chiến ở Anh, ông giải mật thư cho phe Nghị viện. Ông khó ngủ, và ban đêm ông nằm làm tính trong đầu. Có lần ông khai căn một số có 53 chữ số theo kiểu ấy. Sáng ra, ông đọc 27 chữ số của đáp số, hoàn toàn từ trí nhớ. Hội Hoàng gia phải cử người đến hỏi xem ông làm cách nào.
-
-*Nguồn: MacTutor, "John Wallis".*
-:::
-
-::: card
-**Có thật đấy · Quả cầu in ra ô vuông**
-
-Nhà toán học Henry Segerman làm một quả cầu nhựa bằng máy in 3D. Trên nó là một tấm lưới toàn nét cong, và càng lên gần đỉnh, mắt lưới càng nhỏ. Trông cứ như của một người không biết vẽ hình vuông. Rồi bạn đặt một ngọn đèn nhỏ lên đỉnh quả cầu, và trên mặt bàn hiện ra một tấm lưới nét thẳng, toàn ô vuông vắn, ô nào cũng bằng nhau. Đó chính là ngọn đèn trên tháp. Ông bảo có lẽ đây là tác phẩm hiệu quả nhất của mình, mà nó chỉ là "một cái đèn pin và một miếng nhựa".
-
-*Nguồn: Art the Science, "Creators: Henry Segerman", 2016.*
-:::
-
-::: links
-**Truyện sau:** 5.6, *Cánh cổng giữ cho vali đóng kín*. Sáu giờ xe chạy, và những cỗ máy đang đợi ở biên giới.
-
-**Quay lại:** 5.1, *Một nghìn tấm thảm phủ thế giới*, để gặp sợi dây mất hai đầu. 5.2, *Hai người không thể ở cùng một chỗ*, để gặp hai bác thợ bánh và khu vườn của họ. 2.3, *Chiếc tách và chiếc bánh vòng*, để gặp những xứ giống hệt nhau dù trông chẳng giống.
-
-**Bưu thiếp từ mặt phẳng của những con số biết quay:** *"Ở đây Xa là một địa chỉ bình thường, thứ sáu nào chúng tôi cũng giao hàng tới đó. Đường đến không dài, miễn là bạn biết chia một cho một số thật nhỏ. Edmund & Sons, chi nhánh Mặt Phẳng."*
-
-**Trong Math3 Handbook:** G1, mục 5.5, định nghĩa `def:tcpt-one-point`, định lý `thm:tcpt-one-point` và mệnh đề `prop:tcpt-sphere`; N5, mục 1.4, về mặt cầu Riemann.
-:::
+*Nguồn: J J O'Connor và E F Robertson, "Claudius Ptolemy", MacTutor History of Mathematics Archive.*
