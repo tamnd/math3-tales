@@ -1,243 +1,190 @@
 ---
 title: The Secret Method of Mr Cramer
+form: 2
 ---
 
-::: sofar
-**The story so far.** Everything is ready. The barn has its stamp, the field has its stamp, and the deed only has to be signed. The clerk will come down from the castle on Sunday at noon. Since Saturday evening the deed has been lying up on the field, on Gwen's folding table, under a stone. And in the night Alice and Oliver heard one of Gregory's geese, who sounded very pleased.
+The slip of paper had once been wrapped round a sandwich, and one could read it where there had been no butter. Two red stones and one grey stone in a row are seven hands long, it said. One red stone and three grey ones are eleven hands long. A hand is as wide as the hand of the surveyor, who had no other measure since his tape lay under the lawn. All red stones are equally long, and so are all grey ones, but nobody had ever thought of measuring a single stone.
+
+If $x$ is the length of a red stone and $y$ the length of a grey one, then the slip says
+
+$$\begin{aligned}2x+y&=7\\x+3y&=11\end{aligned}$$
+
+In the corner stood the words "Secret method, see the appendix". The professor knew that appendix. It belongs to a book about curves by a Mr Cramer from Geneva, and he had it on his shelf. How can one know the length of one stone if one has only seen it in company?
+
+![Figure 1. The two rows on the slip. Only their whole lengths are known.](figs/01-en.svg)
+
+## Three fields
+
+Oliver could have done this by elimination, and he said so. But the appendix does something else: it makes fields out of the slip. We read the numbers by columns. The red stones stand in the two rows two times and one time, and the grey ones one time and three times. The lengths on the right side make a column too.
+
+$$\mathbf a_1=\begin{pmatrix}2\\1\end{pmatrix},\qquad \mathbf a_2=\begin{pmatrix}1\\3\end{pmatrix},\qquad \mathbf b=\begin{pmatrix}7\\11\end{pmatrix}$$
+
+The slip now says $x\mathbf a_1+y\mathbf a_2=\mathbf b$. We walk $x$ steps of the kind $\mathbf a_1$ and $y$ steps of the kind $\mathbf a_2$, and we arrive at $\mathbf b$. Both unknown lengths have become numbers of steps.
+
+![Figure 2. To the point (7, 11) with red steps and grey steps. How many of each?](figs/02-en.svg)
+
+The appendix wants three fields. The first has the two columns as its sides. For the second we take the red column out and put $\mathbf b$ in its place. For the third we put $\mathbf b$ in the place of the grey column.
+
+| The field | Its two sides | Its number |
+|---|---|---:|
+| As on the slip | $\mathbf a_1$ and $\mathbf a_2$ | $2\times3-1\times1=5$ |
+| $\mathbf b$ instead of red | $\mathbf b$ and $\mathbf a_2$ | $7\times3-1\times11=10$ |
+| $\mathbf b$ instead of grey | $\mathbf a_1$ and $\mathbf b$ | $2\times11-7\times1=15$ |
+
+Then one divides, and there are the stones:
+
+$$x=\frac{10}{5}=2,\qquad y=\frac{15}{5}=3$$
+
+This is **Cramer's rule**. The slip agrees, for $2\times2+3=7$ and $2+3\times3=11$.
+
+![Figure 3. Three fields with the numbers 5, 10 and 15.](figs/03-en.svg)
+
+## What the fields have to do with the stones
+
+Alice did not like it that the answer was correct and that she could not see why. A stone is not a field. How does the length of a red stone get into the second one?
+
+The second field has the sides $\mathbf b$ and $\mathbf a_2$. Now $\mathbf b$ consists of $x$ red steps and $y$ grey ones. In tale 7.2 we saw that a field keeps its area if we push one side along the other. So we push $\mathbf b$ back along $\mathbf a_2$ until all its grey steps are gone. We do not know how many there were, but this does not matter, because a push costs nothing, however long it is. What is left of $\mathbf b$ is $x\mathbf a_1$.
+
+The pushed field has the sides $x\mathbf a_1$ and $\mathbf a_2$. It is $x$ times as large as the first one. So the second field has the number $5x$, and if we find that it is $10$, then $x$ must be $2$.
+
+![Figure 4. The end of the blue side slides along a rail that is parallel to the grey side. The area stays 10, and at the end two of the first fields lie in it.](figs/04-en.svg)
+
+The laws of tale 7.2 say the same in one line:
+
+$$\det(x\mathbf a_1+y\mathbf a_2,\ \mathbf a_2)=x\det(\mathbf a_1,\mathbf a_2)+y\det(\mathbf a_2,\mathbf a_2)$$
+
+The last determinant has two equal columns and is $0$. That is how the grey stones leave the calculation. With ten kinds of stones, nine kinds would leave it in the same way, and only the one that we ask for would stay.
+
+## The witness who repeats himself
+
+Oliver now liked the appendix so much that he looked for more slips. He found one at the bottom of the box. Two red and one grey make seven, it said, and four red and two grey make fourteen. He was delighted to have two rows again. All three fields came out as $0$, and he wrote $x=\frac00$ and asked how many hands that was.
+
+::: {.verse}
+**The Witness**
+
+| "Two red, one grey," the witness swore,
+|     "Are seven. That is true."
+| "And do you know of something more?"
+|     "I do, and it is new:
+|
+| "Four red, two grey, fourteen in all."
+|     The judge, who was a cat,
+| Looked long and slowly at the wall
+|     And said: "We know all that.
+|
+| "The red may measure one or three,
+|     And none of us can say.
+| You brought one row, not two, to me.
+|     The court is closed today."
 :::
 
-The deed was still there. So was the stone. Between them there were two holes.
+The second row is the first one, laid twice. It tells nothing new. A red stone could have one hand and a grey one five, or two and three, or three and one, and the slip would be content each time. If the second row were $15$ hands long, the slip would contradict itself, and no stones would fit.
 
-*From the corner stone go (hole) times along the wall and (hole) times along the hedge. There stands the well.*
+In both cases the two columns $(2,4)$ and $(1,2)$ lie on one line, and the first field is flat. We must not divide by $0$, so the rule is silent.
 
-"She has eaten the numbers," said Gwen. She held the paper up to the sky, and one could see two small pieces of Sunday morning through it. "Only the numbers. All the rest is there."
+![Figure 5. Each row of a slip is a line of possible lengths. The lines meet in one point, or they are the same line, or they never meet.](figs/05-en.svg)
 
-"I write numbers with quince ink," said Queenie. "It's sweeter."
+| The slip | First field | The other two fields | Lengths that fit |
+|---|---:|---:|---|
+| 7 and 11 | 5 | 10 and 15 | exactly one pair |
+| 7 and 14, the same row twice | 0 | 0 and 0 | endlessly many |
+| 7 and 15, a contradiction | 0 | −1 and 2 | none |
 
-The goose stood beside the table and looked past them all.
+One could think that three zeros always mean endlessly many answers. For three kinds of stones this is wrong. If $x+y+z$ is $1$ in the first row, $2$ in the second and $3$ in the third, then all four determinants are $0$ and still nothing fits. When the first field is $0$, one has to go back to elimination, which shows which of the two cases it is.
 
-"She's always been a good reader," said Gregory.
+## One table for all slips
 
-![Figure 1. Two numbers are missing. The goose knows them, but she keeps them to herself.](figs/1-deed.svg)
+Next day the surveyor had measured the first row again, and it was seven and a half hands long. Do we have to begin from the start? We leave the letters $b_1$ and $b_2$ in the place of the two lengths and calculate once:
 
-"And what were they?" asked Alice.
+$$x=\frac{3b_1-b_2}{5},\qquad y=\frac{-b_1+2b_2}{5}$$
 
-"How should I know?" said Queenie. "I copied them from the old deed. One doesn't *read* when one copies. And the old deed lit the stove this morning."
+This answers every slip with the same stones in the same rows. For $7.5$ and $11$ it gives $x=2.3$ and $y=2.9$. We also see what a mistake does. Half a hand too much in the first row makes the red stone $0.3$ longer and the grey one $0.1$ shorter. If the number below the line were much smaller than $5$, the same mistake would do much more harm.
 
-## A recipe that nobody could cook
+The four numbers $3$, $-1$, $-1$, $2$, divided by $5$, are the inverse of the matrix. They are the cofactors of tale 7.5, and this is no accident. In the field for $x$, the column $\mathbf b$ stands where column 1 had been. If we expand along it, each $b$ is multiplied by the cofactor of its place. So the cofactors of *column* 1 make *row* 1 of the inverse. The whole table of cofactors has to be turned, rows into columns, and then divided by the determinant:
 
-"Then we'll measure it again," said Oliver. "Where's the well?"
+$$A=\begin{pmatrix}1&2&0\\0&1&3\\1&0&1\end{pmatrix},\qquad A^{-1}=\frac17\begin{pmatrix}1&-2&6\\3&1&-3\\-1&2&1\end{pmatrix}$$
 
-The well was easy to find. It stood on rock and had never moved in sixty years. Gwen had written it down in the squares of the book, and it was nine to the east and eight to the north of the corner stone.
+![Figure 6. Three kinds of stones. The table of cofactors is turned, and then it answers the slip with the lengths 5, 5 and 2.](figs/06-en.svg)
 
-"So write *nine* and *eight*," said Oliver.
+The turned table of cofactors is called the **adjugate**, $\operatorname{adj}A$. It contains no fractions if $A$ contains none. So if all numbers in $A$ are whole numbers and the determinant is $1$ or $-1$, the inverse has only whole numbers too. Teachers look for such a matrix when they want an exercise with whole answers.
 
-"It doesn't say squares there. It says walls and hedges." Gwen laid the oldest drawing next to it. "The wall goes three east and one north. The hedge as it was then goes one east and two north. The clerk knows this sentence by heart. If there are other numbers in it than sixty years ago, he'll notice."
+## A hundred kinds of stones
 
-$$\text{wall}=\begin{pmatrix}3\\1\end{pmatrix}\qquad\text{hedge}=\begin{pmatrix}1\\2\end{pmatrix}\qquad\text{well}=\begin{pmatrix}9\\8\end{pmatrix}$$
+Oliver had a last idea. He wanted to do all his homework by this method from now on, and also the homework of a shipyard that he had read about, with a hundred unknowns.
 
-"How many walls and how many hedges make a well?" said Alice.
+For a hundred unknowns the rule needs $101$ determinants: the first one, and one more for each unknown. Done by elimination, each of them costs about $670{,}000$ steps, together $67$ million. But if one eliminates in the system itself, all hundred unknowns come out for little more than a single $670{,}000$. And if the numbers are rounded, the rule can also lose more digits than a careful elimination.
 
-"That's two sums with two unknowns. I'll *pull*," said Oliver, and he turned over a tax form.
+![Figure 7. The work for 100 unknowns. Each small square is one elimination.](figs/07-en.svg)
 
-But Queenie had gone into the house, and she came back with a cookery book that was held together by a string. "My grandmother had something for that," she said. "It's right at the back, after the jams. We've tried it with cake for three generations. It always ended with flour on the ceiling."
+| What we want | What to take |
+|---|---|
+| Two or three unknowns | The rule |
+| Letters instead of numbers | The rule, for it is one formula for all cases |
+| How an answer moves when a length moves | The rule |
+| Many unknowns, all numbers known | Elimination |
 
-*The Secret Method of Mr Cramer. To find how much of one thing is in the whole. Take the one thing out. Put the whole in its place. Measure. Divide by what it was before.*
+## The road so far
 
-"There are no quinces in it," said Gregory.
+![Figure 8. The way of the appendix.](figs/08-en.svg)
 
-"There's nothing in it at *all*," said Queenie. "That's the trouble."
+So the method had never been a secret. The book is about curves, and Mr Cramer did not want to stop in the middle of a curve to explain equations. That is what an appendix is for. The surveyor laid his red and grey stones round the lawn. Alice copied the page, a little shorter, for the back of the slip:
 
-Alice read it twice. Then she looked at the drawing. There were two sides, the wall and the hedge, and between them lay the field, and its number was five.
+::: {.verse}
+**From the Appendix**
 
-"Take the one thing out," she murmured, and she put her hand over the wall. "Put the whole in its place." With the other hand she drew a line from the corner stone all the way to the well. "Now it's a new field. It has the well for one side and the hedge for the other."
-
-$$\begin{vmatrix}9&1\\8&2\end{vmatrix}=9\cdot2-8\cdot1=10$$
-
-It was a long, narrow field, and its number was ten. Before, it had been five. Do you see already what the recipe means by that? Try it with your own hands before you read on. You may push the well about, but only along the hedge.
-
-::: {.play #well-finder}
-![](figs/play-still.svg)
-
-**How many walls, how many hedges?** The green field has the well and the hedge as its sides. Push the far end along the hedge and watch the number on the plate. When the end lies on the wall, you can count. Then say how many walls and how many hedges lead to the well. There are four wells, and at the end a place where the wall and the hedge lie in one line. On paper, draw the wall, the hedge and the well on squared paper, and go back from the well one hedge at a time.
+| First take the columns, one and all,
+| And write their number on the wall.
+| If it is nought, then shut the book
+| And find another place to look.
+| If not, one column leaves its place
+| And lets the right side fill the space.
+| Now measure what the new field shows,
+| Divide, and one more length one knows.
+| Put back the column. Do the same
+| For every stone that has a name.
+| For two or three the way is short.
+| A hundred is another sort.
 :::
 
-## The well that slides
-
-"Ten divided by five is two," said Alice. "Two walls!"
-
-"It may be chance," said Gwen, who was careful by profession. "Why should it be walls? The hedge is in there as well."
-
-That was a good question. Alice walked round the table with it. She thought of Queenie's quince cheese, the loaf in slices that one could push to a slant without its getting bigger or smaller. If one pushed *along the hedge* ...
-
-"May I move the well?" she asked.
-
-"It stands on rock," said Gregory.
-
-"Only on paper."
-
-She put her finger on the well and pushed it back by one hedge. The far side of the field slid along itself, and the field stayed ten. She pushed it by one more hedge, and it was still ten. She pushed a third time. Now her finger lay on the wall, or rather, on the line of the wall. It lay exactly at the place where a *second* wall would end.
-
-"There!" said Alice. "Look. Now it's two fields, one behind the other. Two walls long. And it has been ten all the time." She was talking faster and faster. "The hedges in the well don't count at all! If I walk along the hedge, the field with the hedge doesn't notice. All it notices is the walls. So one can ask for the walls *alone*."
-
-"And for the hedges?" asked Gwen.
-
-"Then I leave the wall standing and take the hedge out."
-
-$$\begin{vmatrix}3&9\\1&8\end{vmatrix}=3\cdot8-9\cdot1=15$$
-
-"Fifteen divided by five," said Alice.
-
-![Figure 2. Three hedges back, and the well lies on the line of the wall. The number stays ten.](figs/2-slide.svg)
-
-"*Two and three!*" two voices called at the same time.
-
-One was Alice's. The other came from under the table, where Oliver had been sitting in the shade with his tax form.
-
-"Three x plus y is nine," he said and crawled out. "And x plus two y is eight. Twice the first, take away the second, and there's five x left, and that's ten. I was first."
-
-"I was first!"
-
-"You were exactly equal," said Gregory. "I'd have asked the goose."
-
-![Figure 3. The three fields of Alice. Five, ten and fifteen.](figs/3-fields.svg)
-
-Queenie took the cookery book back. She read the page once more, slowly, and then she looked at it as one looks at a neighbour whom one has done wrong for sixty years.
-
-"So it was never about *cake*," she said.
-
-## Eleven fields
-
-"Mine is better, though," said Alice while Gwen was writing the two numbers into the holes, with ordinary ink this time. "One sees *why*."
-
-"Mine is quicker," said Oliver. "Suppose there are ten things. Ten unknowns, like the hill on Friday. How many fields do you need?"
-
-Alice counted. There was one with everything as it is. Then one for each thing that you take out. "Eleven."
-
-"Eleven big numbers! And if I do each of them with the rope, that's more than three thousand seven hundred multiplications. I just pull once at the whole lot, and it takes four hundred and thirty."
-
-"But if I only want to know *one* of the ten, I needn't look at the other nine."
-
-"You need two fields for that. That's still more than mine."
-
-Alice thought about it. It was true, unfortunately. "But if there are letters in it and not numbers," she said, "your rope gets into a terrible tangle, and I can write it all in one line."
-
-Oliver thought about that. It was true, unfortunately.
-
-"And if the five had been a nought?" said somebody. The clerk stood behind them, in his good coat, and this time without a nightcap. It was a quarter to twelve.
-
-"Then wall and hedge would lie in one line," said Alice. "Then there'd be no field between them, and I couldn't divide."
-
-"And the well?"
-
-"If it's beside the line, one never gets there," said Oliver. "And if it's on the line, there are lots of ways. The recipe can't tell you which it is. For that you *have* to pull."
-
-The clerk nodded as if that had been the last thing he still wanted to know.
-
-![Figure 4. Wall and hedge in one line. There is no way to the first well, and there are many to the second.](figs/4-line.svg)
+When the professor put the book back, he opened the wrong door of his cupboard. Behind it stood a town. It had a church, a baker, a round pond and, on the side of its board, a knob with the numbers from 1 to 3. The surveyor had measured many fields with two sides, but he had never seen a pond with sides. What would happen to the pond if somebody turned the knob?
 
 ## The mathematical secret
 
-You are looking for two numbers $x$ and $y$ with $x\,\mathbf a+y\,\mathbf b=\mathbf c$. Here $\mathbf a$ was the wall, $\mathbf b$ the hedge and $\mathbf c$ the well. The field with the sides $\mathbf c$ and $\mathbf b$ is
+> **Cramer's rule.** Let $A$ be an $n\times n$ matrix with $\det A\ne0$, and let $\mathbf b$ be a vector with $n$ entries. Then $A\mathbf x=\mathbf b$ has exactly one solution, and $x_i=\dfrac{\det A_i}{\det A}$ for $i=1,\dots,n$. Here $A_i$ is the matrix $A$ with $\mathbf b$ in the place of column $i$.
+>
+> **Inverse.** The entry of $\operatorname{adj}A$ in row $i$ and column $j$ is the cofactor $C_{ji}$. For every $n\times n$ matrix $A$, $A\operatorname{adj}A=(\det A)\,I$. If $\det A\ne0$, then $A^{-1}=\dfrac{1}{\det A}\operatorname{adj}A$.
+>
+> **Zero.** If $\det A=0$, then $A\mathbf x=\mathbf b$ has no solution or infinitely many.
 
-$$\det(\mathbf c,\mathbf b)=\det(x\,\mathbf a+y\,\mathbf b,\ \mathbf b)=x\det(\mathbf a,\mathbf b)+y\det(\mathbf b,\mathbf b)=x\det(\mathbf a,\mathbf b)$$
+The small $i$ in $x_i$ counts the unknowns, and in $A_i$ it says which column has been replaced. In $C_{ji}$ the two indices stand in the other order, and this is the turning of the table.
 
-The last piece is gone because two sides that are one side hold no land. So one only has to divide. This is **Cramer's rule**, and it holds for any number of unknowns:
+## Alice's notebook
 
-$$x_i=\frac{\det A_i}{\det A}$$
-
-In $A_i$ the column $i$ has been taken out of the table $A$, and the right side has been put in its place. The rule needs $\det A\neq0$.
-
-If one does this once and for all, for every possible well, one gets a formula for the way back. For four numbers it is short enough to learn by heart:
-
-$$\begin{pmatrix}a&b\\c&d\end{pmatrix}^{-1}=\frac{1}{ad-bc}\begin{pmatrix}d&-b\\-c&a\end{pmatrix}$$
-
-For larger tables the cofactors of 7.5 stand there, with rows and columns exchanged. This table is called the **adjugate**.
-
-| Unknowns | Oliver, one pull for all | Alice, all fields with the rope |
+| Idea | Picture to remember | What it is for |
 |---|---|---|
-| 2 | 6 | 11 |
-| 10 | 430 | 3,739 |
+| Two rows as steps | Red steps and grey steps to one point | See a system as a question about arrows |
+| Cramer's rule | One side leaves the field, and $\mathbf b$ takes its place | Get one unknown without the others |
+| The reason | The blue side slides along its rail | See why the other unknowns fall out |
+| First field 0 | The witness with the same row twice | Know when to go back to elimination |
+| Adjugate | The turned table of cofactors | Write the inverse as one formula |
+| Cost | 101 small squares beside one | Not use the rule for large systems |
 
-The table counts multiplications and divisions. So for large systems one takes Oliver's way. Cramer's rule is for looking, for proving, and for letters.
+## Think about it
 
-## Try it at home: the hidden button
+1. Solve $x+2y=4$ and $3x-y=5$ with Cramer's rule.
+2. A matrix has the rows $(4,3)$ and $(1,1)$. Find its inverse. Why are there no fractions in it?
+3. A slip says $x+2y=3$ and $2x+ty=6$, and the number $t$ has disappeared under a spot of butter. What does the rule say, and for which $t$ does it say nothing?
 
-Two people play, with squared paper. Draw a corner stone, and from it two arrows. One goes two to the right and one up, the other goes one to the right and three up. The first player secretly thinks of two small numbers, walks along the first arrow so many times and along the second so many times, and puts a button on the spot. The other player sees only the button and must find the two numbers, with three fields.
-
-![Figure 5. The button lies at (8, 9). Which two numbers has the first player thought of?](figs/5-button.svg)
-
-For the button in the picture the three fields are $2\cdot3-1\cdot1=5$, then $8\cdot3-1\cdot9=15$ and $2\cdot9-8\cdot1=10$. So it was three and two. Now walk it with your finger. You are allowed negative numbers too, and then the button may lie behind the corner stone.
-
-## Puzzles
-
-1. The hen house stands at $(7,4)$. How many walls and how many old hedges lead there from the corner stone?
-2. The scarecrow stands at $(1,-3)$, south of the wall. How do you get to it with walls and hedges?
-3. On another field the wall is $(2,1)$ and the hedge is $(4,2)$. One stake stands at $(6,3)$ and one at $(5,4)$. What does the recipe say, and what is true?
-
-::: answers
-**1.** The fields are $7\cdot2-1\cdot4=10$ and $3\cdot4-7\cdot1=5$, so two walls and one hedge. **2.** The fields are $1\cdot2-1\cdot(-3)=5$ and $3\cdot(-3)-1\cdot1=-10$. That is one wall, and two hedges backwards. **3.** The recipe says nothing, because the field of the two has the number 0 and one cannot divide by it. There are many ways to $(6,3)$, for example three walls, or one wall and one hedge. There is no way at all to $(5,4)$.
+::: {.answers}
+**Answers.** 1. The first field is $1\times(-1)-2\times3=-7$. The other two are $4\times(-1)-2\times5=-14$ and $1\times5-4\times3=-7$. So $x=2$ and $y=1$. 2. The determinant is $4\times1-3\times1=1$, and the inverse has the rows $(1,-3)$ and $(-1,4)$. The cofactors are whole numbers, and we divide by $1$. 3. The first field is $t-4$, the other two are $3t-12$ and $0$. For $t\ne4$ we get $x=3$ and $y=0$, whatever $t$ is. For $t=4$ the first field is $0$. Then the second row is the first one laid twice, and there are endlessly many answers.
 :::
 
-## Where the story is not quite true
+## History notes
 
-Alice's sentence that one can ask for the walls alone is true, but it is only cheap for two or three unknowns. And Oliver's numbers count every step the same. A computer has other worries as well, for example rounding, and when the bottom number is nearly nought, both ways become shaky.
+**Two professors on one chair.** In 1724 three men wanted to be professor in Geneva, and two of them, Gabriel Cramer and Giovanni Ludovico Calandrini, were very young. The magistrates gave these two one chair of mathematics together, and they shared the work and the salary. Each was allowed to travel for two or three years while the other did all the work and took all the salary. Their friends called them Castor and Pollux. In 1750 Cramer's book about curves came out. In it he looks for a curve through five given points. This leads to five equations with five unknowns, and he sends the reader to an appendix, where the rule stands.
 
-Nor does one find Mr Cramer's rule after the jams. He printed it at the end of a book about curves.
+*Source: J. J. O'Connor and E. F. Robertson, "Gabriel Cramer" and "Matrices and determinants", MacTutor.*
 
-## On the landing
+**He was not the first.** Colin Maclaurin had proved the rule for two and for three unknowns in his "Treatise of Algebra". He wrote the book in the 1730s, but it was printed only in 1748, two years after his death. In 1745 an army was marching on Edinburgh, and Maclaurin had to prepare the walls. He "laboured night and day" and was promised hundreds of workers, but he could hardly get dozens. The city opened its gates, and he fled to England. Two years after Maclaurin's book Cramer gave the rule for any number of unknowns, and it has his name.
 
-There was a little time left until noon, and it was hot. So they ran down to the harbour, put their feet in the water, and Oliver sang the recipe, because it could be sung.
-
-::: verse
-| Take one out, and put the whole
-| in the place where it has been.
-| Weigh the new against the old,
-| and you know how much was in.
-:::
-
-When they got up to the field again, the bell in the castle was just ringing twelve. Gregory had already signed, in large letters. Queenie had the pen in her hand. All that was missing was her name.
-
-*Splash.*
-
-They all turned round. The goose had gone swimming. She paddled round in a circle, in the middle of the field, on the pond.
-
-Queenie lowered the pen.
-
-"What does it say in the deed," she asked, "about the *pond*?"
-
-It said nothing about the pond. The clerk looked on the back as well.
-
-"What has been begun at noon may be finished until the sun goes down," he said at last. He sat down on the edge of the well and took out a sandwich. "But I'll not stamp a field with a hole in it. How big is it?"
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Who was it? · Two professors on one chair**
-
-In 1724 three men wanted to be professor in Geneva. One was older and experienced, and the other two were only 20 and 21. The town could not choose, and so it found a place for all three. The two young ones, Gabriel Cramer and Giovanni Ludovico Calandrini, had to share theirs, and the pay too. But each was allowed to travel for two or three years, and meanwhile the other one had all the work and all the money. Their friends called them Castor and Pollux, like the twins in the sky. In 1750 Cramer printed his rule, in an appendix to a book about curves. He needed it to find a curve through given points.
-
-*Source: MacTutor History of Mathematics, "Gabriel Cramer" and "Matrices and determinants".*
-:::
-
-::: card
-**Whose theorem is it? · The professor on the city wall**
-
-Cramer's rule for two and for three unknowns had been in print two years earlier, in a book by Colin Maclaurin. He had written it in the 1730s, but it did not come out until 1748, and by then he was dead. When an army marched on Edinburgh in 1745, Maclaurin was given the care of the city walls. He "laboured night and day", he wrote. It did not help, the city opened its gates, and he had to flee. On the way back there was the winter cold and a fall from his horse. He fell ill and died the next summer.
-
-*Source: MacTutor History of Mathematics, "Colin Maclaurin" and "Matrices and determinants".*
-:::
-
-::: links
-**Next tale:** 7.8, *When the Whole World Shrinks*, about a pond that is round in the book and not on the hill.
-
-**Look back:** 7.2, *The Surveyor's Three Laws*, with the quince cheese that may be pushed.
-
-**A postcard from the station S9** (The Syrup Mill): *"Dear Alice, two parts of this and three parts of that, we do it all day. But nobody has ever told us that one can taste the two parts alone. Edmund & Sons, Syrup Branch."*
-
-**A postcard from the station P2** (The Weights and Doubts Office): *"Dear Oliver, you say that you were first. Alice says that she was. We have weighed both statements, and we doubt them equally. Edmund & Sons, Doubts Branch."*
-
-**In the Math3 Handbook:** A1, section 7.7, definition `def:adjugate`, proposition `prop:adjugate` and corollary `cor:cramer`. The nought at the bottom is the pitfall `pit:cramer-singular`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "Colin Maclaurin" and "Matrices and determinants", MacTutor.*
