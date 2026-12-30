@@ -9,23 +9,23 @@ TEXT = {
     'en': dict(
         teeth='teeth', pin='pin', pins='pins', error='error after one turn, in days', wheel='teeth q', oliver="Oliver's wheel", records='records',
         little='too little', much='too much', e29='error of 29', e4='minus the error of 4', sum='error of 25: 0.055', year='0.2422', add='each step: + 8 above, + 33 below', next='next floor', product='error times q²', none='292: almost nothing left',
-        road=[('One full turn', 'the fair test'), ('Five records', '1, 4, 29, 33, 128'), ('Mixtures', 'the errors add up'), ('One year', 'steps in between'), ('A large floor', 'stop just above it'), ('The limit', 'the root of 5')],
+        road=[('One full turn', 'the fair test'), ('Five records', '1, 4, 29, 33, 128'), ('Mixtures', '25 = 29 − 4'), ('Opposite sides', 'the errors add up'), ('One year', '23/95 beats 8/33'), ('A large floor', 'stop just above it')],
         titles=['Three toothed wheels with 4, 30 and 33 teeth, and on them 1, 7 and 8 orange pins',
                 'Bars for the wheels from 1 to 40 teeth. The bars of 1, 4, 29 and 33 are lower than all bars before them',
                 'A line with zero in the middle. An arrow of 0.0238 to the right, and one of 0.0312 is put behind it, also to the right',
                 'A number line with 7/29, 15/62, 23/95, 31/128 on the left and 8/33 on the right of 0.2422',
                 'Bars for 3, 22/7, 333/106 and 355/113 with the next floors 7, 15, 1 and 292',
-                'Six steps: one full turn, five records, mixtures, one year, a large floor, the limit']),
+                'Six steps: one full turn, five records, mixtures, opposite sides, one year, a large floor']),
     'vi': dict(
         teeth='răng', pin='chốt', pins='chốt', error='sai số sau một vòng, tính bằng ngày', wheel='số răng q', oliver='bánh của Oliver', records='kỷ lục',
         little='còn thiếu', much='quá tay', e29='sai số của 29', e4='bớt đi sai số của 4', sum='sai số của 25: 0,055', year='0,2422', add='mỗi bậc: tử + 8, mẫu + 33', next='tầng kế tiếp', product='sai số nhân q²', none='292: gần như không còn gì',
-        road=[('Một vòng trọn', 'phép thử công bằng'), ('Năm kỷ lục', '1, 4, 29, 33, 128'), ('Bánh pha', 'sai số cộng dồn'), ('Một năm', 'bậc thang ở giữa'), ('Tầng mang số lớn', 'dừng ngay phía trên'), ('Giới hạn', 'căn hai của 5')],
+        road=[('Một vòng trọn', 'phép thử công bằng'), ('Năm kỷ lục', '1, 4, 29, 33, 128'), ('Bánh ghép', '25 = 29 − 4'), ('Sai hai phía', 'sai số cộng dồn'), ('Một năm', '23/95 hơn 8/33'), ('Tầng mang số lớn', 'dừng ngay phía trên')],
         titles=['Ba bánh răng có 4, 30 và 33 răng, trên đó gắn 1, 7 và 8 chốt màu cam',
                 'Các thanh cho bánh từ 1 đến 40 răng. Thanh của 1, 4, 29 và 33 thấp hơn mọi thanh đứng trước',
                 'Một đường thẳng có số 0 ở giữa. Mũi tên 0,0238 sang phải, nối tiếp là mũi tên 0,0312 cũng sang phải',
                 'Trục số có 7/29, 15/62, 23/95, 31/128 ở bên trái và 8/33 ở bên phải số 0,2422',
                 'Các thanh cho 3, 22/7, 333/106 và 355/113 với các tầng kế tiếp 7, 15, 1 và 292',
-                'Sáu bước: một vòng trọn, năm kỷ lục, bánh pha, một năm, tầng mang số lớn, giới hạn']),
+                'Sáu bước: một vòng trọn, năm kỷ lục, bánh ghép, sai hai phía, một năm, tầng mang số lớn']),
 }
 
 
@@ -101,11 +101,11 @@ def steps(t, num):
         colour = BLUE if i in (0, 3) else GREEN
         s.dot(at(p / q), y, colour, 7)
         if i < 3:
-            s.text(at(p / q), y + 32, f'{p}/{q}', colour, bold=True)
+            s.text(at(p / q) - 10 * (i == 2), y + 32, f'{p}/{q}', colour, bold=True)
             a, b = at(p / q), at(marks[i + 1][0] / marks[i + 1][1])
             s.path(f'M{a:.1f} {y - 10}Q{(a + b) / 2:.1f} {y - 10 - .2 * (b - a) - 16:.1f} {b - 2:.1f} {y - 11}', stroke=GREY, width=1.8)
-    s.text(at(31 / 128) - 6, y + 58, '31/128', BLUE, 'end', bold=True)
-    s.line(at(31 / 128) - 2, y + 9, at(31 / 128) - 22, y + 43, GREY, 1.2)
+    s.text(at(31 / 128) - 14, y + 74, '31/128', BLUE, 'end', bold=True)
+    s.path(f'M{at(31 / 128):.1f} {y + 9}L{at(31 / 128):.1f} {y + 69}L{at(31 / 128) - 10:.1f} {y + 69}', stroke=GREY, width=1.2)
     s.dot(at(8 / 33), y, BLUE, 7)
     s.text(at(8 / 33), y + 32, '8/33', BLUE, bold=True)
     s.text(40, 218, t['add'], at='start', size=15)

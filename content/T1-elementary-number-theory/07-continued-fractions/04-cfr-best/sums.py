@@ -52,6 +52,8 @@ if __name__ == '__main__':
     assert (29 - 4, 7 - 1) == (25, 6) and F('0.0238') + F('0.0312') == F('0.055')
     assert (9 * 29 - 7 * 33, 9 * 7 - 7 * 8) == (30, 7) and 9 * F('0.0238') + 7 * F('0.0074') == F('0.266') and 9 * .0238 == .2142
     assert 29 * 8 - 33 * 7 == 1 and round(24 * 60 * .0312) == 45 and round(24 * .266, 1) == 6.4
+    # Oliver's wheel, worked out line by line
+    assert (29 * 8, 33 * 8, 30 * 8) == (232, 264, 240) and (7 * 33, 8 * 33, 7 * 33) == (231, 264, 231) and 7 * 9 + 8 * -7 == 7
     # each other wheel is a mixture with opposite signs, checked for all wheels below 128 teeth and all p
     for n in range(len(TOWER) - 1):
         (p0, q0), (p1, q1) = TOWER[n], TOWER[n + 1]
@@ -79,7 +81,8 @@ if __name__ == '__main__':
     assert abs(pi - 22 / 7) < 1 / 98 and abs(pi - 333 / 106) > 1 / (2 * 106 ** 2) and abs(pi - 355 / 113) < 1 / (2 * 113 ** 2)
     assert round(113 ** 2 * abs(pi - 355 / 113), 3) == .003 and round(49 * abs(pi - 22 / 7), 3) == .062
     gold = (1 + sqrt(5)) / 2
-    assert [round(q * q * abs(gold - p / q), 3) for p, q in [(8, 5), (13, 8), (21, 13), (34, 21)]] == [.451, .446, .448, .447] and round(1 / sqrt(5), 3) == .447
+    steps = [(1, 1), (2, 1), (3, 2), (5, 3), (8, 5), (13, 8), (21, 13), (34, 21)]
+    assert [round(q * q * abs(gold - p / q), 3) for p, q in steps] == [.618, .382, .472, .438, .451, .446, .448, .447] and round(1 / sqrt(5), 3) == .447
     # general checks for the roots of 2 to 40: Dirichlet, Legendre, best for one turn
     for d in range(2, 41):
         if isqrt(d) ** 2 == d:
