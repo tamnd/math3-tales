@@ -74,7 +74,7 @@ Then he put in a present. It was a very small pea, and he put it at the place $0
 | For nought was the end, and the end was just air.
 |
 | He shook it. It rattled no more than a hat.
-| He looked in the boxes, and that, then, was that.
+| The cat listened, too, and was sure about that.
 | He tied it with string, and he wrote on the lid:
 | "It's empty. I know what I put in. I did."
 :::
@@ -95,21 +95,23 @@ And if the line has only fractions, then even the parcel of the professor is emp
 
 ## An address with digits
 
-You have used such parcels since you were small, for each decimal number is one. Take $\sqrt2=1.4142\ldots$ again, and cut each box not in halves but in ten equal parts. The $1$ before the point says: in the box $[1,2]$. The first digit after the point is $4$ and says which of its ten parts is meant: $[1.4,1.5]$. The next digit says $[1.41,1.42]$. Each digit is an instruction to open one box, and each box is a tenth as long as the one before.
+You have used such parcels since you were small, for each decimal number is one. Take $\sqrt2=1.4142\ldots$ again, and cut each box not in halves but in ten equal parts. The $1$ before the point says: in the box $[1,2]$. The first digit after the point is $4$ and says which of its ten parts to open: $[1.4,1.5]$. This is the fifth part, for the first one has the number $0$. The next digit says $[1.41,1.42]$. Each box is a tenth as long as the one before.
 
 ![Figure 6. The digits of a number say which of ten small boxes to open next.](figs/06-en.svg)
 
 So whoever writes an endless row of digits, whatever they are, has packed a parcel with exactly one place in it. Each row of digits is a number.
 
-This settles an old quarrel. What place is $0.999\ldots$, with nothing but nines? "A hair before $1$," said Oliver. Let us open it. The boxes are $[0.9,1]$, then $[0.99,1]$, then $[0.999,1]$. The place $1$ lies in all of them, as the right end. Their lengths go to $0$, so there is only one place in the parcel. Therefore
+It also works the other way. Take any place in the box $[1,2]$. The ten parts fill the box without a gap, so the place lies in one of them. That one is filled by ten smaller parts, and so on, and the place has a next digit at each step. If it lies on the border of two parts, let us agree on the right one, which begins there. So $1.25$ is found in $[1.2,1.3]$, then in $[1.25,1.26]$, and from then on always in the first part. Its row is $1.25000\ldots$ and does not stop either. Each place on the line has an address.
+
+This settles a quarrel that comes up in most classrooms. What place is $0.999\ldots$, with nothing but nines? "A hair before $1$," said Oliver. Let us open it. The boxes are $[0.9,1]$, then $[0.99,1]$, then $[0.999,1]$. The place $1$ lies in all of them, as the right end. Their lengths go to $0$, so there is only one place in the parcel. Therefore
 
 $$0.999\ldots=1.$$
 
-![Figure 7. The parcel of 0.999... The place 1 is the right end of each box, and nothing else lies in all of them.](figs/07-en.svg)
+![Figure 7. The parcel of 0.999..., each row drawn ten times larger than the one above. The place 1 is the right end of each box, and nothing else lies in all of them.](figs/07-en.svg)
 
 The number $1$ simply has two addresses. If Oliver wants a hair between them, he has to say how thick it is, and some box is thinner.
 
-Digits can also tell a fraction from other numbers. If you divide $1$ by $7$, then after each step a remainder below $7$ is left. There are only seven of these, so one of them must come back, and from there on all repeats: $\frac17=0.142857\,142857\ldots$ It is like this for each fraction. So the row $0.101001000100001\ldots$, in which one more $0$ is put in each time, is no fraction, because it never repeats.
+Digits can also tell a fraction from other numbers. If you divide $1$ by $7$, then after each step a remainder below $7$ is left. There are only seven of these, so one of them must come back, and from there on all repeats: $\frac17=0.142857\,142857\ldots$ It is like this for each fraction. With $\frac14$ the remainder $0$ comes after two steps, and it comes back for ever: $\frac14=0.25000\ldots$, and what repeats is the $0$. So the row $0.101001000100001\ldots$, in which one more $0$ is put in each time, is no fraction, because it never repeats.
 
 There are computers that calculate in this manner on purpose. They do not keep one rounded number, but two ends, and take care at each step that the true value stays between them. Where a bridge depends on the answer, it is good to have a box in which it certainly lies.
 
@@ -154,7 +156,7 @@ How to read the signs: $\supseteq$ means "contains". $\sup$ is the least upper b
 
 Why $[s,t]$? A point $x$ lies in all the boxes when no left end is beyond it and no right end is before it. The first says $x\ge s$, the second says $x\le t$.
 
-The property needs closed and bounded intervals and the completeness axiom. In fact it is nearly as strong as the axiom. If an ordered field has this property, and equal steps pass each place in it, then the completeness axiom holds there too.
+The property needs intervals that are closed and bounded, that is, boxes with a board at both ends. It also needs the completeness axiom, and it is nearly as strong as the axiom. Suppose that an ordered field has this property, and that equal steps pass each place in it. Take a set with an upper bound, and a box from a member of the set to that bound. Halve it. Keep the right half if a member of the set lies in it, and the left half if not. The lengths go to $0$, and the one place in all the boxes is the least upper bound. So the completeness axiom holds there too.
 
 ## Alice's notebook
 

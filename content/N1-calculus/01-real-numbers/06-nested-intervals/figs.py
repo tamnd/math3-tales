@@ -10,7 +10,7 @@ WOOD, DARK, PEA = '#e2c79c', '#8a5a2b', '#6c8a4a'
 TEXT = {
     'en': dict(
         box='box', card='present: in all boxes', left='left ends', right='right ends', long='distance d', small='too short for both', all='in all the boxes', pea='pea at 0.1',
-        out='outside', inside='inside', digit='digit', zoom='ten parts each', both='1 is in each box',
+        out='outside', inside='inside', digit='digit', zoom='ten parts each', both='1 is in each box', larger='ten times larger',
         steps=[('Boxes in boxes', 'one inside the other'), ('The left ends', 'go up to a first place s'), ('s is in all boxes', 'nested interval property'),
                ('Two are too many', 'when lengths go to 0'), ('Without ends', 'the pea falls out'), ('Digits', 'an address for each place')],
         titles=['Five boxes one below the other, each inside the one above, with thick boards at both ends',
@@ -22,13 +22,13 @@ TEXT = {
                 'The boxes from 0.9, 0.99 and 0.999 to 1, each drawn larger than the one before',
                 'The steps of the tale in six boxes']),
     'vi': dict(
-        box='hộp', card='quà: nằm trong mọi hộp', left='đầu trái', right='đầu phải', long='khoảng cách d', small='quá ngắn cho cả hai', all='nằm trong mọi hộp', pea='đậu ở 0,1',
-        out='ở ngoài', inside='ở trong', digit='chữ số', zoom='mỗi hộp chia mười', both='1 nằm trong mọi hộp',
-        steps=[('Hộp trong hộp', 'hộp sau trong hộp trước'), ('Các đầu trái', 'tiến tới chỗ đầu tiên s'), ('s ở trong mọi hộp', 'dãy đoạn lồng nhau'),
-               ('Hai là quá nhiều', 'khi độ dài về 0'), ('Bỏ hai đầu', 'hạt đậu rơi ra ngoài'), ('Chữ số', 'địa chỉ cho mỗi chỗ')],
+        box='hộp', card='quà: nằm trong mọi hộp', left='đầu trái', right='đầu phải', long='khoảng cách d', small='không đủ chỗ cho cả hai', all='nằm trong mọi hộp', pea='đậu ở 0,1',
+        out='ở ngoài', inside='ở trong', digit='chữ số', zoom='mỗi hộp chia mười', both='1 nằm trong mọi hộp', larger='vẽ to gấp mười',
+        steps=[('Hộp trong hộp', 'hộp sau trong hộp trước'), ('Các đầu trái', 'tiến tới điểm đầu tiên s'), ('s ở trong mọi hộp', 'dãy đoạn lồng nhau'),
+               ('Không chứa nổi hai', 'khi độ dài về 0'), ('Bỏ hai đầu', 'hạt đậu rơi ra ngoài'), ('Chữ số', 'địa chỉ cho mỗi điểm')],
         titles=['Năm cái hộp xếp từ trên xuống, hộp dưới nằm trong hộp trên, hai đầu có ván dày',
-                'Các đầu trái đi sang phải, các đầu phải đi sang trái, và chỗ s ở giữa',
-                'Hai chỗ cách nhau d và một cái hộp ngắn hơn',
+                'Các đầu trái đi sang phải, các đầu phải đi sang trái, và điểm s ở giữa',
+                'Hai điểm cách nhau d và một cái hộp ngắn hơn',
                 'Những hộp có đầu nằm ngoài 0 và 1 một chút, và khúc từ 0 đến 1 nằm trong tất cả',
                 'Các hộp không có đầu từ 0 đến 1/n, và hạt đậu ở 0,1 nằm ngoài kể từ hộp 10',
                 'Ba trục số, trục dưới phóng to gấp mười một phần mười của trục trên',
@@ -179,6 +179,8 @@ def nines(t, num):
             s.line(x2 - w, y + 30, x1, y + 66, ORANGE, 1.5, '5 4')
         s.text(x1 - 12, y + 19, num(a, i + 1), at='end', bold=True)
         s.text(x2 + 14, y + 19, '1', at='start', bold=True)
+        if i:
+            s.text(x2 - 24, y - 10, t['larger'], '#a8492e', at='end', size=15)
     s.line(x2, 24, x2, 214, BLUE, 3)
     s.dot(x2, 214, BLUE, 7)
     s.text(x2, 238, t['both'], '#1f4f7a', bold=True)
