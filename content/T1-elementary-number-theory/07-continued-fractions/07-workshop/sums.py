@@ -79,9 +79,9 @@ if __name__ == '__main__':
     # puzzles
     assert tower(89, 55) == [1] * 8 + [2]
     assert value([2, 3, 4, 2]) == Fraction(67, 29) and value([2, 4, 3, 2]) == Fraction(67, 30)
-    assert tower(43, 19) == [2, 3, 1, 4] and convergents([2, 3, 1, 4])[2] == Fraction(9, 4) and 4 * 43 - 9 * 19 == 1
-    x = (3 + sqrt(13)) / 2
-    assert abs(x - 3 - 1 / x) < 1e-12 and round(x, 3) == 3.303
+    assert tower(31, 22) == [1, 2, 2, 4] and convergents([1, 2, 2, 4])[2] == Fraction(7, 5) and 5 * 31 - 7 * 22 == 1
+    x = (5 + sqrt(29)) / 2
+    assert abs(x - 5 - 1 / x) < 1e-12 and round(x, 2) == 5.19
     print(convergents([1, 2, 1, 90, 3]))
     assert all(not (2 * q < 5 * p and 8 * p < 3 * q) for q in range(1, 13) for p in range(q))
     assert Fraction(3, 8) < Fraction(5, 13) < Fraction(2, 5)

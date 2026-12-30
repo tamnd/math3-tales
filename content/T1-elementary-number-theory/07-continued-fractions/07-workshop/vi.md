@@ -125,10 +125,10 @@ Không hề. Nhà $60$ và nhà $62$ mỗi nhà bốn hạt, còn nhà $61$ ở 
 ## Câu đố
 
 1. Một tờ giấy dài $89$, rộng $55$. Kéo sẽ cắt ra những hình vuông nào? Cỡ nhỏ nhất có mấy hình?
-2. Bạn có hai cái que không khắc vạch, một que dài $43$ cm, một que dài $19$ cm. Làm sao dùng hai que ấy để đánh dấu đúng $1$ cm? (Hãy dựng tháp của $\frac{43}{19}$ và nhìn tầng áp chót.)
+2. Bạn có hai cái que không khắc vạch, một que dài $31$ cm, một que dài $22$ cm. Làm sao dùng hai que ấy để đánh dấu đúng $1$ cm? (Hãy dựng tháp của $\frac{31}{22}$ và nhìn tầng áp chót.)
 3. Tháp của $\frac{67}{29}$ là $[2;3,4,2]$. Oliver treo ngược tháp lên tường, thành $[2;4,3,2]$. Bây giờ đó là phân số nào? Hai phân số có gì chung?
 4. Mực bị nhòe, cả ngọn tháp chỉ còn đọc được $[2;5,\dots]$. Bên dưới vẫn còn tầng nữa. Con số ấy nằm giữa hai phân số nào?
-5. Có một tờ giấy, cắt đi ba hình vuông bằng nhau thì phần còn lại có đúng hình dáng của cả tờ. Tháp của tờ giấy ấy ra sao? Chiều dài gấp mấy lần chiều rộng?
+5. Có một dải giấy, cắt đi năm hình vuông bằng nhau thì phần còn lại có đúng hình dáng của cả dải. Tháp của dải giấy ấy ra sao? Chiều dài gấp mấy lần chiều rộng?
 6. Hai phân số $\frac38$ và $\frac25$ là hai hàng xóm: nhân chéo thì được $16$ và $15$. Trong các phân số nằm giữa chúng, phân số nào có mẫu nhỏ nhất? Vì sao không có mẫu nào nhỏ hơn?
 7. Một con số có tháp $[1;2,1,90,3,\dots]$. Nếu phải cắt một chiếc bánh răng, bạn sẽ dừng ở đâu?
 8. Một sợi dây chỉ xâu một hạt ghi số $12$. Sợi khác xâu hai hạt, $1$ và $12$. Hai chiếc vòng ấy của nhà số mấy?
@@ -138,10 +138,10 @@ Không hề. Nhà $60$ và nhà $62$ mỗi nhà bốn hạt, còn nhà $61$ ở 
 **Lời giải.**
 
 1. Các hình vuông có cạnh $55,34,21,13,8,5,3,2$ và $1$. Mỗi cỡ được một hình, riêng cỡ nhỏ nhất được hai. Vậy $\frac{89}{55}=[1;1,1,1,1,1,1,1,2]$.
-2. Tháp là $[2;3,1,4]$, và tầng áp chót cho phân số $\frac94$. Nhân chéo: $4\cdot43-9\cdot19=172-171=1$. Vậy từ một vạch, bạn đặt que dài bốn lần về phía trước, rồi từ đó đặt que ngắn chín lần ngược lại. Bạn sẽ dừng cách vạch đúng $1$ cm.
+2. Tháp là $[1;2,2,4]$, và tầng áp chót cho phân số $\frac75$. Nhân chéo: $5\cdot31-7\cdot22=155-154=1$. Vậy từ một vạch, bạn đặt que dài năm lần về phía trước, rồi từ đó đặt que ngắn bảy lần ngược lại. Bạn sẽ dừng cách vạch đúng $1$ cm.
 3. Đó là $\frac{67}{30}$. Cả hai có cùng tử số $67$. Trong ngọn tháp đầu, tử của các giản phân là $2,7,30,67$, và mỗi số được tạo ra từ hai số đứng trước: $67=2\cdot30+7$, còn $30=4\cdot7+2$. Vì thế khi chia $67$ cho $30$, ta gặp lại đúng các tầng ấy, chỉ khác là từ dưới lên trên.
 4. Phần nằm dưới số $2$ lớn hơn $5$ và nhỏ hơn $6$. Vậy con số nằm giữa $2+\frac16=\frac{13}6$ và $2+\frac15=\frac{11}5$.
-5. Cắt ba hình vuông xong thì mọi chuyện bắt đầu lại từ đầu, nên tháp là $[3;3,3,3,\dots]$. Gọi chiều rộng là $1$, chiều dài là $x$ thì $x=3+\frac1x$. Suy ra $x^2=3x+1$ và $x=\frac{3+\sqrt{13}}2\approx3{,}30$.
+5. Cắt năm hình vuông xong thì mọi chuyện bắt đầu lại từ đầu, nên tháp là $[5;5,5,5,\dots]$. Gọi chiều rộng là $1$, chiều dài là $x$ thì $x=5+\frac1x$. Suy ra $x^2=5x+1$ và $x=\frac{5+\sqrt{29}}2\approx5{,}19$.
 6. Đó là $\frac{3+2}{8+5}=\frac5{13}$. Hai hàng xóm cách nhau $\frac1{40}$. Một phân số $\frac pq$ nằm giữa thì cách bên này ít nhất $\frac1{8q}$, cách bên kia ít nhất $\frac1{5q}$, cộng lại là $\frac{13}{40q}$. Tổng ấy không được vượt quá $\frac1{40}$, nên $q$ ít nhất là $13$.
 7. Dừng ngay trước số $90$, ở $[1;2,1]=\frac43$. Mẫu tiếp theo là $90\cdot3+2=272$, nên sai số của $\frac43$ nhỏ hơn $\frac1{3\cdot272}$, khoảng một phần nghìn. Bánh có ba răng mà được thế là giỏi lắm rồi.
 8. Hạt cuối gấp đôi nóc, nên cả hai nhà đều có nóc là $6$. Vòng một hạt của nhà số $37$, vì $\sqrt{37}=[6;12,12,\dots]$. Vòng hai hạt của nhà số $48$, vì $\sqrt{48}=[6;1,12,1,12,\dots]$. Cứ làm ba việc ở trên là kiểm tra được.

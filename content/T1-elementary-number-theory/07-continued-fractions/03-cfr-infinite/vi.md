@@ -9,7 +9,7 @@ Khách là một bác thợ lát nền, và bác mang tới nửa viên gạch. 
 
 Bây giờ bác đã có một chiếc ghế êm để ngồi. Bác Urradom lấy cạnh ngắn đo đường cắt dài, như vẫn làm xưa nay. Được một lần, thừa một mẩu. Mẩu ấy đặt vào cạnh ngắn được hai lần, thừa một mẩu nhỏ hơn. Mẩu nhỏ hơn đặt vào mẩu trước được hai lần. Mẩu tiếp theo được hai lần. Mẩu sau nữa vẫn hai lần.
 
-Bác viết $1$ lên nóc một ngọn tháp mới, bên dưới viết $2$, rồi $2$, rồi $2$. Dải giấy bò ra khỏi nhà. Oliver cho rằng viên gạch bị cắt lệch. Alice thì không chắc. Liệu ngọn tháp này chỉ dừng muộn hơn mọi khi, hay sẽ không bao giờ dừng? Mà nếu không bao giờ dừng thì nó có còn là một con số nữa không?
+Bác viết $1$ lên nóc một ngọn tháp mới, bên dưới viết $2$, rồi $2$, rồi $2$. Dải giấy bò ra khỏi nhà. Oliver cho rằng viên gạch bị cắt lệch. Alice thì không chắc. Liệu ngọn tháp này chỉ dừng muộn hơn mọi khi, hay sẽ không bao giờ dừng? Mà một ngọn tháp không bao giờ dừng thì có còn là một con số nữa không?
 
 ## Mẩu thừa quay trở lại
 

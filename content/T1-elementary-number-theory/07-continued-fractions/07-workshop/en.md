@@ -125,10 +125,10 @@ It does not. Houses $60$ and $62$ have four beads each, and $61$ between them ha
 ## Puzzles
 
 1. A sheet is $89$ long and $55$ wide. Which squares do the scissors make of it? How many of the smallest?
-2. You have two sticks without any marks, one $43$ cm long and one $19$ cm. How can you mark off exactly $1$ cm with them? (Build the tower of $\frac{43}{19}$ and look at the floor before the last.)
+2. You have two sticks without any marks, one $31$ cm long and one $22$ cm. How can you mark off exactly $1$ cm with them? (Build the tower of $\frac{31}{22}$ and look at the floor before the last.)
 3. The tower of $\frac{67}{29}$ is $[2;3,4,2]$. Oliver hangs it on the wall upside down, $[2;4,3,2]$. Which fraction is it now? What do the two have in common?
 4. The ink has run, and of a tower one can read only $[2;5,\dots]$. There are more floors below. Between which two fractions does the number lie?
-5. From a certain sheet one can cut three equal squares, and what is left has exactly the shape of the whole sheet. What is its tower? How many times as long as it is wide is it?
+5. From a certain strip one can cut five equal squares, and what is left has exactly the shape of the whole strip. What is its tower? How many times as long as it is wide is it?
 6. The fractions $\frac38$ and $\frac25$ are neighbours: crosswise one gets $16$ and $15$. Which fraction between them has the smallest denominator? Why is there none with a smaller one?
 7. A number has the tower $[1;2,1,90,3,\dots]$. Where would you stop if you had to cut a wheel?
 8. On a string there is a single bead with a $12$. On another there are two, a $1$ and a $12$. At which houses do they belong?
@@ -138,10 +138,10 @@ It does not. Houses $60$ and $62$ have four beads each, and $61$ between them ha
 **Answers.**
 
 1. The sides of the squares are $55,34,21,13,8,5,3,2$ and $1$. There is one square of each size, and only of the smallest there are two. So $\frac{89}{55}=[1;1,1,1,1,1,1,1,2]$.
-2. The tower is $[2;3,1,4]$, and the floor before the last gives $\frac94$. Crosswise, $4\cdot43-9\cdot19=172-171=1$. So lay the long stick four times forwards from a line, and from there the short one nine times back. You end $1$ cm beyond the line.
+2. The tower is $[1;2,2,4]$, and the floor before the last gives $\frac75$. Crosswise, $5\cdot31-7\cdot22=155-154=1$. So lay the long stick five times forwards from a line, and from there the short one seven times back. You end $1$ cm beyond the line.
 3. It is $\frac{67}{30}$. Both have the $67$ on top. In the first tower the convergents have $2,7,30,67$ on top, and each is made from the two before it: $67=2\cdot30+7$ and $30=4\cdot7+2$. If one divides $67$ by $30$, one therefore meets the same floors, only from the bottom to the top.
 4. The number below the $2$ is more than $5$ and less than $6$. So the number lies between $2+\frac16=\frac{13}6$ and $2+\frac15=\frac{11}5$.
-5. After three squares everything begins again, so the tower is $[3;3,3,3,\dots]$. If the width is $1$ and the length $x$, then $x=3+\frac1x$. This gives $x^2=3x+1$ and $x=\frac{3+\sqrt{13}}2\approx3.30$.
+5. After five squares everything begins again, so the tower is $[5;5,5,5,\dots]$. If the width is $1$ and the length $x$, then $x=5+\frac1x$. This gives $x^2=5x+1$ and $x=\frac{5+\sqrt{29}}2\approx5.19$.
 6. It is $\frac{3+2}{8+5}=\frac5{13}$. The two neighbours are $\frac1{40}$ apart. A fraction $\frac pq$ between them is at least $\frac1{8q}$ from one and at least $\frac1{5q}$ from the other, together $\frac{13}{40q}$. That must not be more than $\frac1{40}$, so $q$ is at least $13$.
 7. Before the $90$, at $[1;2,1]=\frac43$. The next denominator is $90\cdot3+2=272$, so the error of $\frac43$ is less than $\frac1{3\cdot272}$, about one thousandth. That is a lot of accuracy for three teeth.
 8. The last bead is twice the roof, so both houses have the roof $6$. The single bead belongs to $37$, for $\sqrt{37}=[6;12,12,\dots]$. The two beads belong to $48$, for $\sqrt{48}=[6;1,12,1,12,\dots]$. Your three rules will confirm it.
