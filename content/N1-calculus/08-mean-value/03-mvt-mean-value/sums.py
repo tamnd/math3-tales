@@ -58,6 +58,8 @@ if __name__ == '__main__':
     assert F(9) / F(1, 2) == 18 and 18 - 15 == 3 and 18 * METRES == 300
     assert [way(m) for m in (0, 4, 10, 13, 14, 15, 19, 26, 30)] == [0, 900, 3600, 4275, F(8325, 2), 4050, 4950, 8100, 9000]
     assert [gap(m) for m in (0, 4, 10, 13, 15, 19, 26, 30)] == [0, -300, 600, 375, -450, -750, 300, 0]
+    assert (way(14), even(14), gap(14), speed(14)) == (F(8325, 2), 4200, F(-75, 2), F(-27, 2)) and way(13) - way(15) == 225
+    assert 15 * F(1, 2) == F(15, 2) < 9                                      # never above 15: at most 7.5 km
     assert EIGHTEEN == [F(8, 3), 11, F(53, 3), F(82, 3)]                      # 2:40, 11:00, 17:40, 27:20
     assert all(speed(m) == 18 for m in EIGHTEEN)
     assert max(speed(F(k, 10)) for k in range(301)) == 27 and min(speed(F(k, 10)) for k in range(301)) == F(-27, 2)
@@ -73,6 +75,7 @@ if __name__ == '__main__':
     # the walk
     assert (east(0), north(0), east(2.5), north(2.5)) == (0, 0, 1.25, 2.5)
     assert 3 - 2 * 1.25 == .5 and 1.25 / 2.5 == .5 and east(1.25) == 2.1875
+    assert 2.5 / 1.25 == 2 and 2 * (3 - 2 * 1.25) == 1                       # Cauchy: north by east, for the walk and for the speeds
     h = [2 * east(k / 100) - north(k / 100) for k in range(251)]
     assert h[0] == h[250] == 0 and max(h) == h[125]                          # farthest from the beeline
     # the questions

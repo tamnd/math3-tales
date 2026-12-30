@@ -28,14 +28,14 @@ TEXT = {
         upper='trạm trên', lower='trạm dưới', first='10 giờ', last='10 giờ 30', way='9 km đường', none='khúc này không ai trông thấy gì', lake='hồ',
         gap='ở trước (mét)', behind='ở sau (mét)', minutes='số phút sau mười giờ', speed='vận tốc (km/h)', mean='18', ahead='độ chênh (mét)',
         chord='dây cung, hệ số góc 1/2', tangent='tiếp tuyến tại 1, hệ số góc 1/2', curve='√x',
-        north='km về phía bắc', east='km về phía đông', door='cửa nhà', bench='cái ghế', crow='đường chim bay', walk='1,25 giờ',
-        steps=[('Hai con dấu', '9 km trong nửa giờ, 18'), ('Chiếc xe chạy đều', 'độ chênh hai đầu bằng 0'), ('Rolle', 'có lúc độ chênh nằm ngang'),
+        north='km về phía bắc', east='km về phía đông', door='cửa nhà', bench='ghế băng', crow='đường chim bay', walk='1,25 giờ',
+        steps=[('Hai dấu đóng', '9 km trong nửa giờ, 18'), ('Chiếc xe chạy đều', 'độ chênh hai đầu bằng 0'), ('Rolle', 'có lúc độ chênh nằm ngang'),
                ('Giá trị trung bình', 'tiếp tuyến dốc như dây cung'), ('Chẳng biết c', 'nhưng biết hai mức chặn'), ('Cauchy', 'một thời điểm cho hai')],
-        titles=['Con đường ven hồ có trạm trên và trạm dưới, hai con dấu ghi 10 giờ và 10 giờ 30, và chiếc xe trượt ở giữa',
+        titles=['Con đường ven hồ có trạm trên và trạm dưới, hai dấu đóng ghi 10 giờ và 10 giờ 30, và chiếc xe trượt ở giữa',
                 'Ba đường có thể có của độ chênh giữa hai xe. Đường nào cũng bắt đầu và kết thúc ở 0 và có chỗ nằm ngang',
                 'Ở trên là vận tốc của Oliver trong ba mươi phút với bốn thời điểm bằng 18. Ở dưới là độ chênh giữa cậu và chiếc xe chạy đều',
                 'Đường cong căn bậc hai từ 0 đến 4 với dây cung và tiếp tuyến tại 1 song song với dây cung',
-                'Đường đi cong của bà thẩm phán từ cửa nhà đến cái ghế, đường chim bay thẳng, và hướng đi của bà sau 1,25 giờ',
+                'Đường đi cong của bà thẩm phán từ cửa nhà đến ghế băng, đường chim bay thẳng, và hướng đi của bà sau 1,25 giờ',
                 'Sáu ô ghi lại các bước của câu chuyện']),
 }
 
@@ -118,7 +118,7 @@ def drive(t, num):
     for m in EIGHTEEN:
         s.line(*p(float(m), 18), *q(float(m), float(gap(m))), ORANGE, 1.5, '4 5')
     s.line(*p(0, 18), *p(30, 18), INK, 1.5, '7 5')
-    for v in (0, 9, 18, 27):
+    for v in (-9, 0, 9, 18, 27):
         s.text(68, p(0, v)[1] + 5, num(v), INK if v == 18 else GREY, at='end', size=14, bold=v == 18)
     s.arrow(80, 170, 674, 170, GREY, 1.5, head=8)
     s.arrow(80, 232, 80, 34, GREY, 1.5, head=8)
@@ -188,7 +188,8 @@ def walk(t, num):
     s.text(p(1.25, 2.5)[0] + 14, p(0, 2.5)[1] + 4, t['bench'], at='start', bold=True)
     s.text(p(.62, 1.24)[0] + 16, p(0, 1.24)[1] + 4, t['crow'], at='start', size=16)
     s.text(a[0] + 18, a[1] + 8, t['walk'], at='start', bold=True)
-    s.add(kit.person(('clara', dict(coat='#3c3f52', hair='#8d8a86')), 610, 270, .95, look=-1, arm=25))
+    s.rect(534, 110, 150, 178, '#f4efe6', r=8)
+    s.add(kit.person(('clara', dict(coat='#3c3f52', hair='#8d8a86')), 609, 270, .95, look=-1, arm=25))
     return s
 
 

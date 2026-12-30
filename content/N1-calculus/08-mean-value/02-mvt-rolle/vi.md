@@ -122,7 +122,7 @@ Bốn giờ kém mười lăm, cái bánh thứ nhất cũng trở về. Bánh b
 | Miễn hai đầu bằng nhau.
 :::
 
-Thế nếu lúc cuối không cao bằng lúc đầu? Khi ấy chẳng chỗ nào buộc phải nằm ngang. Nhưng hai đầu hẳn vẫn nói được điều gì đó về những độ dốc ở giữa. Sáng thứ hai, bên cạnh cái bánh rán cuối cùng có một lá thư gửi Oliver. Trên thư có hai con dấu đóng cách nhau chín kilômét, và thư nói về một việc chẳng ai trông thấy.
+Thế nếu lúc cuối không cao bằng lúc đầu? Khi ấy chẳng chỗ nào buộc phải nằm ngang. Nhưng hai đầu hẳn vẫn nói được điều gì đó về những độ dốc ở giữa. Sáng thứ hai, bên cạnh cái bánh rán cuối cùng có một lá thư gửi Oliver. Trên thư có hai dấu đóng cách nhau chín kilômét, và thư nói về một việc chẳng ai trông thấy.
 
 ## Bí mật toán học
 

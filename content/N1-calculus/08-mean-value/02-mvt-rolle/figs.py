@@ -68,7 +68,7 @@ def cake(t, num):
         v = pancake_speed(x)
         if v:
             s.arrow(a, b - 9 if v > 0 else b + 9, a, b - 9 - 13 * v if v > 0 else b + 9 - 13 * v, ORANGE, 3)
-            s.text(a + (-9 if x == .4 else 24 if x == .8 else 16 if x == .6 else 9), b - 12 - 6.5 * v if v > 0 else b + 18 - 6.5 * v, num(v), at='end' if x == .4 else 'start', size=15)
+            s.text(a + (-9 if .3 < x < .9 else 9), b - 12 - 6.5 * v if v > 0 else b + 18 - 6.5 * v, num(v), at='end' if .3 < x < .9 else 'start', size=15)
     s.text(p(.5, 0)[0], p(0, 1.25)[1] - 16, t['still'], RUST, bold=True, size=17)
     s.path(f'M{p(0, 0)[0] - 30} 309 Q{p(0, 0)[0]} 322 {p(0, 0)[0] + 30} 309', stroke=PAN, width=4)
     s.path(f'M{p(1, 0)[0] - 30} 309 Q{p(1, 0)[0]} 322 {p(1, 0)[0] + 30} 309', stroke=PAN, width=4)
