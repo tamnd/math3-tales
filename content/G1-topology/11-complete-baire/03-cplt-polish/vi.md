@@ -138,7 +138,7 @@ Có điều sách không hứa là mỗi chỗ chỉ có một vé, vì các vù
 >
 > **Cây vé $\mathcal N$:** các điểm là những dãy số tự nhiên $x=(x_0;x_1;x_2;\ldots)$. Nếu $x\ne y$ và $n$ là chỉ số đầu tiên mà $x_n\ne y_n$ thì $d(x,y)=2^{-n}$. Metric này đầy đủ, $\mathcal N$ là không gian Ba Lan, và $\mathcal N$ không compact, cũng không compact địa phương.
 >
-> **Liên phân số:** ánh xạ biến $(a_1;a_2;a_3;\ldots)$, với các số nguyên $a_i\ge1$, thành $$\cfrac1{a_1+\cfrac1{a_2+\cfrac1{a_3+\cdots}}}$$ là một phép đồng phôi từ cây vé lên tập các số vô tỉ nằm giữa $0$ và $1$.
+> **Liên phân số:** ánh xạ biến $(a_1;a_2;a_3;\ldots)$, với các số nguyên $a_i\ge1$, thành $$\dfrac{1}{a_1+\dfrac{1}{a_2+\dfrac{1}{a_3+\cdots}}}$$ là một phép đồng phôi từ cây vé lên tập các số vô tỉ nằm giữa $0$ và $1$.
 >
 > **Cuốn sách chỉ đường:** mọi không gian Ba Lan khác rỗng đều là ảnh của $\mathcal N$ qua một ánh xạ liên tục.
 

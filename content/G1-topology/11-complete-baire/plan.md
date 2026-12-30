@@ -45,4 +45,4 @@ One question goes through the chapter. In 11.1 Baire asks if a cleverer ruler ca
 - The open sets of the pictures have a dashed edge and the closed sets a solid edge. Each tale says this at its first picture with an edge.
 - The finite space of the chapter is the set of four houses in 11.5. `sums.py` finds all its uniform structures.
 - "Baire space" has two meanings in the books: a space in which the theorem holds, and the tree of 11.3. Tale 11.4 says so.
-- The handbook counts the floors of the tree from 0. The tales do the same.
+- The handbook counts the floors of the tree from 0. The story of 11.3 counts them from 1, and the formula in its secret uses the count from 0. Two tickets that go together on n floors have the distance 1 divided by 2 to the power n in both counts.

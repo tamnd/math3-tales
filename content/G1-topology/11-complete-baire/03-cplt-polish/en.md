@@ -137,7 +137,7 @@ Baire copied his ticket into the notebook, on the last page, because the first o
 >
 > **The tree $\mathcal N$:** its points are the sequences $x=(x_0,x_1,x_2,\ldots)$ of natural numbers. If $x\ne y$ and $n$ is the first index with $x_n\ne y_n$, then $d(x,y)=2^{-n}$. This metric is complete, $\mathcal N$ is a Polish space, and $\mathcal N$ is neither compact nor locally compact.
 >
-> **Continued fractions:** the map that sends $(a_1,a_2,a_3,\ldots)$ with whole numbers $a_i\ge1$ to $$\cfrac1{a_1+\cfrac1{a_2+\cfrac1{a_3+\cdots}}}$$ is a homeomorphism from the tree to the set of the irrational numbers between $0$ and $1$.
+> **Continued fractions:** the map that sends $(a_1,a_2,a_3,\ldots)$ with whole numbers $a_i\ge1$ to $$\dfrac{1}{a_1+\dfrac{1}{a_2+\dfrac{1}{a_3+\cdots}}}$$ is a homeomorphism from the tree to the set of the irrational numbers between $0$ and $1$.
 >
 > **The guidebook:** each Polish space that is not empty is the image of $\mathcal N$ under a continuous map.
 
