@@ -176,7 +176,7 @@ def road(t, num):
     s.rect(200, 10, 300, 68, SAND, INK, r=9)
     s.text(350, 39, title, bold=True)
     s.text(350, 61, line, size=14)
-    for i, (trouble, cure) in enumerate(zip(troubles, cures)):
+    for i, (trouble, cure) in enumerate(zip(troubles, cures, strict=False)):
         x = 12 + 232 * i
         s.arrow(350 + 80 * (i - 1), 82, x + 106, 118, INK, 2)
         s.rect(x, 122, 212, 90, '#fff', INK, r=9)

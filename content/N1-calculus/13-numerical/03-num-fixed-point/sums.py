@@ -45,9 +45,9 @@ def slope(x):
 
 
 if __name__ == '__main__':
-    for k, (a, b) in enumerate(zip(ALICE, OLIVER)):
+    for k, (a, b) in enumerate(zip(ALICE, OLIVER, strict=False)):
         print(k, a, b, abs(a - b))
-    for (a, b), (c, d) in zip(zip(ALICE, OLIVER), zip(ALICE[1:8], OLIVER[1:8])):
+    for (a, b), (c, d) in zip(zip(ALICE, OLIVER, strict=False), zip(ALICE[1:8], OLIVER[1:8], strict=False), strict=False):
         assert abs(c - d) <= Decimal('0.65') * abs(a - b)
     print([str(x) for x in run(cube_windows, Decimal('0.5'), 10)])
     assert abs(FIXED - .6823278038280193) < 1e-15 and abs(cube(FIXED) - FIXED) < 1e-15
@@ -55,13 +55,13 @@ if __name__ == '__main__':
     assert .6495 < STEEP < .65 and max(abs(slope(k / 1000)) for k in range(5000)) <= STEEP + 1e-12
     print('keeper', [round(x, 4) for x in KEEPER])
     print('errors', [round(abs(x - FIXED), 4) for x in KEEPER])
-    print('moves ', [round(abs(a - b), 4) for a, b in zip(KEEPER, KEEPER[1:])])
+    print('moves ', [round(abs(a - b), 4) for a, b in zip(KEEPER, KEEPER[1:], strict=False)])
     print('other ', [round(x, 4) for x in OTHER])
-    print('apart ', [round(abs(a - b), 4) for a, b in zip(KEEPER, OTHER)], [round(abs(c - d) / abs(a - b), 3) for a, b, c, d in zip(KEEPER, OTHER, KEEPER[1:], OTHER[1:])])
+    print('apart ', [round(abs(a - b), 4) for a, b in zip(KEEPER, OTHER, strict=False)])
     print('wild  ', [round(x, 4) for x in WILD])
-    for a, b, c, d in zip(KEEPER, OTHER, KEEPER[1:], OTHER[1:]):
+    for a, b, c, d in zip(KEEPER, OTHER, KEEPER[1:], OTHER[1:], strict=False):
         assert abs(c - d) <= .65 * abs(a - b)
     # the last move bounds the rest: 0.65/0.35 < 1.86
-    for a, b in zip(KEEPER, KEEPER[1:]):
+    for a, b in zip(KEEPER, KEEPER[1:], strict=False):
         assert abs(b - FIXED) <= 1.86 * abs(b - a)
     assert F(65, 35) < F(186, 100)

@@ -115,7 +115,7 @@ Bước thứ mười hai của Alice đi từ 0,6835 đến 0,6817, dài khoả
 
 Trưa, chuông rung, và cống đứng ở 0,68. Bác giữ cống ra xem đồng hồ đo. Nước sâu 0,68 mét. Bác quay lại bên bánh lái, nhìn tấm biển, và suốt một giờ không phải làm gì, đến nỗi bác phải tập cho quen.
 
-Mười hai giờ kém hai mươi hôm thứ năm, lúc đàn vịt vừa quay về, có một lá thư đến. Sở Thủy lợi muốn biết quả bóng chìm sâu bao nhiêu, chính xác đến mười chữ số, và phải có trước mười hai giờ trưa. Chia đôi thì cần hơn ba mươi bước, mà xích lại gần theo một hệ số cố định cũng chẳng nhanh hơn. Có cách nào càng đi càng nhanh không?
+Mười hai giờ kém hai mươi hôm thứ năm, lúc đàn vịt vừa quay về, có một lá thư đến. Sở Thủy lợi muốn biết quả bóng chìm sâu bao nhiêu, chính xác đến mười chữ số, và phải có trước mười hai giờ trưa. Chia đôi thì cần chừng ba mươi bước, mà xích lại gần theo một hệ số cố định cũng chẳng nhanh hơn. Có cách nào càng đi càng nhanh không?
 
 ## Bí mật toán học
 

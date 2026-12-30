@@ -115,7 +115,7 @@ Alice's twelfth move went from 0.6835 to 0.6817, about two millimetres. So she w
 
 At noon the bell rang, and the gate stood at 0.68. The keeper went to the gauge. The water was 0.68 metres deep. He went back to the wheel, looked at the plate, and did nothing for a whole hour, and he had to get used to that.
 
-On Thursday at twenty to twelve, when the ducks had just come back, a letter came. The Water Office wanted to know how deep the ball floats, to ten digits, and by noon. Halving would need more than thirty steps for that, and pulling closer by a fixed factor is no quicker. Is there a way that gets faster while it goes?
+On Thursday at twenty to twelve, when the ducks had just come back, a letter came. The Water Office wanted to know how deep the ball floats, to ten digits, and by noon. Halving would need about thirty steps for that, and pulling closer by a fixed factor is no quicker. Is there a way that gets faster while it goes?
 
 ## The mathematical secret
 

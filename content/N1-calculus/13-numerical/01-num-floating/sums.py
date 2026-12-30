@@ -51,7 +51,7 @@ if __name__ == '__main__':
     # the pit
     assert RATE == D('15.87') and DEPTH**3 == D('12.167') and show(DEPTH**3) == D('12.17')
     want = [('13.82', '1.65', '16.5'), ('12.33', '0.16', '16'), ('12.18', '0.01', '10'), ('12.17', '0', '0')]
-    for h, row in zip(STEPS, want):
+    for h, row in zip(STEPS, want, strict=False):
         assert quotient(h) == tuple(map(D, row))
         exact = ((DEPTH + h)**3 - DEPTH**3) / h
         assert exact == RATE + D('6.9') * h + h * h

@@ -86,7 +86,7 @@ def cross(t, num):
 def web(s, at, runs, t):
     """Up or down to the curve, across to the diagonal."""
     path = [at(runs[0], 0)]
-    for a, b in zip(runs, runs[1:]):
+    for a, b in zip(runs, runs[1:], strict=False):
         path += [at(a, b), at(b, b)]
     s.curve(path, ORANGE, 2.2)
     s.arrow(*path[0], path[0][0], (path[0][1] + path[1][1]) / 2, ORANGE, 2.2)
@@ -132,7 +132,7 @@ def pieces(t, num):
 def road(t, num):
     s = Sheet(700, 270)
     spots = ((8, 100, 156), (196, 32, 146), (196, 168, 146), (374, 32, 150), (374, 168, 150), (554, 32, 138))
-    for i, ((title, line), (x, y, w)) in enumerate(zip(t['road'], spots)):
+    for i, ((title, line), (x, y, w)) in enumerate(zip(t['road'], spots, strict=False)):
         s.rect(x, y, w, 68, SAND if i == 0 else '#fff', INK if i != 4 else ORANGE, 1.5 if i != 4 else 2.2, r=9)
         s.text(x + w / 2, y + 29, title, bold=True, size=15)
         if len(line) > 20:
