@@ -35,11 +35,14 @@ PARTS = [8, 9, 5]
 if __name__ == '__main__':
     assert CUT[4] == [[1, 2, 4], [3, 6, 12]] and sorted(x for r in CUT[2] for x in r) == [1, 2, 2, 3, 4, 6, 6, 12]
     assert tau[2] * tau[6] == 8 and tau[12] == 6 and tau[4] == 3 and tau[2] ** 2 == 4 and phi[4] == 2 and phi[2] == 1
-    assert len(LAMPS) == 12 and all((gcd(k, 12) == 1) == (gcd(r, 4) == 1 and gcd(s, 3) == 1) for (r, s), k in LAMPS.items()) and phi[12] == phi[4] * phi[3] == 4
+    assert len(LAMPS) == 12 and all((gcd(k, 12) == 1) == (gcd(r, 4) == 1 and gcd(s, 3) == 1) for (r, s), k in LAMPS.items())
+    assert phi[12] == phi[4] * phi[3] == 4
     assert [[f[n] for n in PARTS] for f in (tau, sigma, phi)] == [[4, 3, 2], [15, 13, 6], [4, 6, 4]] and [f[360] for f in (tau, sigma, phi)] == [24, 1170, 96]
-    assert divisors(72) == sorted(2 ** i * 3 ** j for i in range(4) for j in range(3)) and tau[72] == 12 and sigma[72] == 15 * 13 == 195 == 15 + 45 + 135 and phi[72] == 24
+    assert divisors(72) == sorted(2 ** i * 3 ** j for i in range(4) for j in range(3)) and tau[72] == 12
+    assert sigma[72] == 15 * 13 == 195 == 15 + 45 + 135 and phi[72] == 24
     assert [phi[d] for d in (1, 2, 4, 8)] == [1, 1, 2, 4] and [phi[d] for d in (1, 3, 9)] == [1, 2, 6] and 8 * 9 == 72
-    assert 1 + 2 + 4 + 8 == 16 - 1 and 2 * (1 + 3 + 9) == 27 - 1 and sigma[28] == sigma[4] * sigma[7] == 7 * 8 == 56 == 2 * 28 and sum(divisors(28)[:-1]) == 28
+    assert 1 + 2 + 4 + 8 == 16 - 1 and 2 * (1 + 3 + 9) == 27 - 1 and sigma[28] == sigma[4] * sigma[7] == 7 * 8 == 56 == 2 * 28
+    assert sum(divisors(28)[:-1]) == 28
     assert [omega[2], omega[3], omega[6]] == [1, 1, 2] and mangoldt[6] == 0 < mangoldt[2] * mangoldt[3] and 89 * 97 == 8633 and primes_in(8633) == [89, 97]
     assert [(tau[q], sigma[q], phi[q]) for q in (4, 8, 9, 5, 7)] == [(3, 7, 2), (4, 15, 4), (3, 13, 6), (2, 6, 4), (2, 8, 6)]
     assert sum(divisors(343)) == 400 == 20 ** 2 and 5040 == 16 * 9 * 5 * 7 and 5 * 3 * 2 * 2 == 60 and 2520 == 8 * 9 * 5 * 7
@@ -51,7 +54,8 @@ if __name__ == '__main__':
         assert all(f[m * n] == f[m] * f[n] for m, n in pairs)
     for f in (tau, sigma, phi, mu):
         assert any(f[m * n] != f[m] * f[n] for m, n in pairs)
-    assert all(omega[m * n] == omega[m] + omega[n] for m, n in pairs if gcd(m, n) == 1) and all(big[m * n] == big[m] + big[n] for m, n in pairs) and omega[4] == 1
+    assert all(omega[m * n] == omega[m] + omega[n] for m, n in pairs if gcd(m, n) == 1)
+    assert all(big[m * n] == big[m] + big[n] for m, n in pairs) and omega[4] == 1
     for m, n in pairs:  # each divisor of mn is d * e in exactly one way when m and n are strangers
         assert (len({d * e for d in divisors(m) for e in divisors(n)}) == tau[m] * tau[n]) == (gcd(m, n) == 1)
         if gcd(m, n) == 1:

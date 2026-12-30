@@ -53,7 +53,7 @@ def scales(t, num):
         s.rect(x - 34, 198, 68, 12, '#7a4a2b', r=3)
         s.line(x - 72, 70 + tilt, x + 72, 70 - tilt, '#7a4a2b', 5)
         s.dot(x, 70, '#7a4a2b', 7)
-        for side, words, colour in ((-1, str(n), BLUE), (1, ' + '.join(map(str, divisors(n)[:-1])), ORANGE)):
+        for side, colour in ((-1, BLUE), (1, ORANGE)):
             px, py = x + 72 * side, 70 - tilt * side
             s.line(px, py, px - 26, py + 44, GREY, 1.5)
             s.line(px, py, px + 26, py + 44, GREY, 1.5)

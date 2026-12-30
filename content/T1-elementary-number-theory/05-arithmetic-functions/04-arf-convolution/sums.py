@@ -54,8 +54,10 @@ if __name__ == '__main__':
     assert sigma[12] == 28 != 12 * 1 and [phi[d] for d in STRIP] == [1, 1, 2, 2, 2, 4] and sum(phi[d] for d in STRIP) == 12
     assert mix(one, one) == tau and mix(ident, one) == sigma and mix(phi, one) == ident and mix(sigma, eps) == sigma
     assert [phi[d] * tau[12 // d] for d in STRIP] == [6, 4, 6, 4, 4, 4] and [tau[12 // d] for d in STRIP] == [6, 4, 3, 2, 2, 1] and mix(phi, tau) == sigma
-    assert mix(phi, one) == mix(one, phi) and mix(mix(phi, sigma), tau) == mix(phi, mix(sigma, tau)) and mix(phi, {n: one[n] + mu[n] for n in N}) == {n: ident[n] + mix(phi, mu)[n] for n in N}
-    assert len(TRIPLES) == 9 and [sum(a * b == d for a, b, c in TRIPLES) for d in (1, 2, 3, 6)] == [1, 2, 2, 4] and [sum(b * c == e for a, b, c in TRIPLES) for e in (6, 3, 2, 1)] == [4, 2, 2, 1]
+    assert mix(phi, one) == mix(one, phi) and mix(mix(phi, sigma), tau) == mix(phi, mix(sigma, tau))
+    assert mix(phi, {n: one[n] + mu[n] for n in N}) == {n: ident[n] + mix(phi, mu)[n] for n in N}
+    assert len(TRIPLES) == 9 and [sum(a * b == d for a, b, c in TRIPLES) for d in (1, 2, 3, 6)] == [1, 2, 2, 4]
+    assert [sum(b * c == e for a, b, c in TRIPLES) for e in (6, 3, 2, 1)] == [4, 2, 2, 1]
     assert sum(a + b == 7 for a in range(1, 7) for b in range(1, 7)) == 6
     g = undo(one)
     assert [g[n] for n in range(1, 7)] == BOOKMARK and g == mu and mix(one, g) == eps

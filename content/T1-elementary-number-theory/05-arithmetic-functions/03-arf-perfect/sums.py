@@ -28,9 +28,11 @@ if __name__ == '__main__':
     assert PERFECT == [6, 28, 496, 8128, 33550336, 8589869056] and all(rest(n) == n for n in PERFECT)
     assert [n for n in range(1, LIMIT) if rest(n) == n] == [6, 28, 496, 8128]
     assert [len(str(n)) for n in PERFECT] == [1, 2, 3, 4, 8, 10] and [n % 10 for n in PERFECT] == [6, 8, 6, 8, 6, 6]
-    assert 1 + 2 + 4 + 7 + 14 == 28 and [7, 14, 28] == [1 + 2 + 4, 7 + 7, 14 + 14] and 16 * 31 == 496 and 1 + 2 + 4 + 8 + 16 == 31 and 64 * 127 == 8128 and 248 * 2 == 496
+    assert 1 + 2 + 4 + 7 + 14 == 28 and [7, 14, 28] == [1 + 2 + 4, 7 + 7, 14 + 14] and 16 * 31 == 496 and 1 + 2 + 4 + 8 + 16 == 31
+    assert 64 * 127 == 8128 and 248 * 2 == 496
     assert EXTRA == [3, 5, 6, 10, 12, 20, 24, 40] and sum(EXTRA) == 120 and rest(120) == 240 and 1 + 2 + 4 + 8 + 15 + 30 + 60 == 120
-    assert GOOD == [2, 3, 5, 7, 13] and 2 ** 11 - 1 == 2047 == 23 * 89 and 2 ** 13 - 1 == 8191 and 4096 * 8191 == 33550336 and 63 == 3 * 21 == 7 * 9 and 3 * (1 + 4 + 16) == 63
+    assert GOOD == [2, 3, 5, 7, 13] and 2 ** 11 - 1 == 2047 == 23 * 89 and 2 ** 13 - 1 == 8191 and 4096 * 8191 == 33550336
+    assert 63 == 3 * 21 == 7 * 9 and 3 * (1 + 4 + 16) == 63
     assert all(rest(4 * m) != 4 * m for m in range(1, 2001, 2) if m != 7)  # with two blocks 2 there is only 28
     assert 945 == 27 * 5 * 7 and rest(945) == 975 and [n for n in range(1, 946, 2) if rest(n) > n] == [945]
     assert min(n for n in range(1, 100) if rest(n) > n) == 12 and sum(rest(n) > n for n in range(1, 201)) == 46
@@ -45,4 +47,5 @@ if __name__ == '__main__':
     for k in range(2, 31):
         assert prime(k) or not prime(2 ** k - 1)
     # the questions at the end
-    assert rest(24) == 36 and rest(56) == 64 and 56 == 2 * 28 and rest(20) == 22 and rest(32) == 31 and all(rest(6 * j) > 6 * j for j in range(2, 200)) and rest(2 ** 9) == 2 ** 9 - 1
+    assert rest(24) == 36 and rest(56) == 64 and 56 == 2 * 28 and rest(20) == 22 and rest(32) == 31
+    assert all(rest(6 * j) > 6 * j for j in range(2, 200)) and rest(2 ** 9) == 2 ** 9 - 1

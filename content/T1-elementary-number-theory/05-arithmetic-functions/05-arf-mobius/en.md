@@ -1,214 +1,201 @@
 ---
 title: Plus, Minus, Nothing
+form: 2
+quote: "I went straight across. If they had wanted me to walk round it, they should have said so on the page."
+by: "The cat, about page 6"
 ---
 
-::: sofar
-**The story so far.** Alice needs the own amount of the number 12 for line 7 of her form. The book with the own amounts was sold as waste paper. In the archive she has seen that the big red book is the lost book, mixed with the book of ones: on page 12 the own amounts of 1, 2, 3, 4, 6 and 12 are added up to 4,096. Nobody can take them apart. But one more book is missing on the shelf, next to a very thin one, and the sixth clerk sleeps on it.
+The answer came in the next morning on four purple paws. During the night the office cat had slept on the ink pad of the fifth counter. Then he had got up, stretched himself, and walked across a book that lay open on the table.
+
+The registrar was so upset that her slippers squeaked. It was not one of the old books. It had been ordered by the bead seller of the Bell Hills, who came for it at noon.
+
+![Figure 1. The bead seller's book in the morning. The cat did not see anything wrong with it.](figs/01-en.svg)
+
+The bead seller threads beads on strings, blue ones and orange ones. A string with six beads costs twice as much as one with three. But whoever buys the pattern blue, blue, orange, blue, blue, orange has been cheated. That is only blue, blue, orange, written twice. The seller called a string honest if it is not a shorter one, written several times. His book says on page $n$ how many honest strings with $n$ beads there are.
+
+| Page | All strings | Honest strings |
+|---:|---:|---:|
+| 1 | 2 | 2 |
+| 2 | 4 | 2 |
+| 3 | 8 | 6 |
+| 4 | 16 | 12 |
+| 5 | 32 | 30 |
+| 6 | 64 | a paw |
+
+The numbers in the middle can be had without a book. Each bead has two colours to choose from, so with six beads there are $2\cdot2\cdot2\cdot2\cdot2\cdot2=2^6=64$ strings. But how many of them are honest?
+
+## Too much is taken away
+
+Oliver was sure that this would take a minute. From the 64 strings one takes away the dishonest ones. Some of these are a string of three, written twice. There are 8 strings of three, so 8 go away. The others are a string of two, written three times, and so 4 more go away. That leaves 52.
+
+Alice wrote down the eight and the four, to be on the safe side. The string with only blue beads was in the first list. It was also in the second.
+
+![Figure 2. The dishonest strings with six beads. The two strings with a single colour lie in both rings.](figs/02-en.svg)
+
+Blue, blue, blue, twice, is the same as blue, blue, three times. The two strings with a single colour have been taken away two times each. One must give them back once:
+
+$$64-8-4+2=54$$
+
+::: {.verse}
+**The All-Blue String**
+
+| "I'm three and three," the blue string cried,
+|     "And I am two and two and two!
+| They struck me off from either side,
+|     And once, I think, would surely do.
+|
+| You owe me one. So put it back
+|     And mark it with a plus this time,
+| A purple one upon the black,
+|     And we'll be even. End of rhyme."
 :::
 
-"One needs a second pillow," said Oliver. "Then it goes by itself."
+Are there no others in both lists? Close such a string to a ring. If it is made of threes, it looks the same after a turn by three beads. If it is made of pairs, it looks the same after a turn by two. Then turn it by three forwards and by two backwards. It has moved by one bead and still looks the same, so each bead has the colour of its neighbour.
 
-It was Thursday, day 32, and the board in the hall said *DAY 5,038*. They stood before the sixth counter and spoke quietly. The clerk had laid his cheek on the book and one arm around it. He was smiling.
+Fifty-four could be written over the paw. But Alice was looking at the signs. The 64 has a plus, the 8 a minus, the 4 a minus, the 2 a plus. She fetched yesterday's bookmark: 1, $-1$, $-1$, 0, $-1$, 1. And then the clerk of the fifth counter came past with her three stamps, and they were wet with purple ink.
 
-"What have we got that's soft and just as high?" asked Alice.
+## The stamps of the fifth counter
 
-They looked at the professor's hat. They looked at the professor's bag. Then all three of them looked at Euclid.
+One remembers her rule. If a suitcase has two equal blocks, she stamps nothing, $0$. If all blocks are different, she counts them: an even number gets plus, an odd number gets minus. So 1 gets a plus, 2 and 3 a minus, 4 nothing, 5 a minus, and 6, with the blocks 2 and 3, a plus. That is the bookmark. It seems that the undoing book of yesterday is $\mu$.
 
-It went better than one would think. Oliver pulled, a finger's breadth at a time. Alice pushed the cat after it. For one moment the head of the clerk hung in the air. Then it sank down, and it sank a little deeper than before. "Softer today," he murmured. Euclid began to purr. That was the last one heard of the two of them for an hour.
+Six pages prove nothing. What does the undoing book have to do? If one adds up its values at all divisors of $n$, the sum must be 1 for $n=1$ and $0$ for all others. So one has to show that the stamps of all bags of a number cancel each other. This is a strange claim. Why should there always be just as many plus stamps as minus stamps?
 
-## A book with three words
+Alice packed the bags of 30. In the suitcase are 2, 3 and 5. She laid the bags without a 2 in the upper row: 1, 3, 5, 15. Below each bag she laid the same bag with the 2 in it.
 
-The book was grey and rather narrow. On page 1 it said *plus*. On page 2 it said *minus*, on page 3 as well, and on page 4 it said *nothing*.
+![Figure 3. The bags of 30 in pairs. The lower bag has one block more, and therefore the opposite stamp.](figs/03-en.svg)
 
-"And that's what he does all day," whispered Oliver. "He doesn't make it up at all. He looks it up in his sleep."
+One block more turns even into odd and odd into even. So in each pair there is one plus and one minus, and nothing is left. This does not depend on the number 30. Any number larger than 1 has some prime in its suitcase. Take one of them, and pair each bag without it with the bag in which it is added. And what about bags with equal blocks, such as 4 and 12 in the suitcase of 12? They get a $0$ and need no partner. Only the number 1 has no block for the pairing. It has a single bag, the empty one, with a plus that nobody cancels.
 
-Alice wrote the first twelve pages on her sheet. *Plus, minus, minus, nothing, minus, plus, minus, nothing, nothing, plus, minus, nothing.* The *nothing* she knew since Monday. It came whenever the same prime was there twice, like the 2 in 4 and in 12. "But why does the 6 get a plus?" she said. "The 2 is minus. The 3 is minus. And together they're plus?"
+$$\sum_{d\mid n}\mu(d)=\begin{cases}1&\text{for }n=1\\0&\text{for }n>1\end{cases}$$
 
-Behind them somebody put down a tag. It was a tall man with the number 5,038, and he wanted to go home. "Minus," said the clerk into the cat's fur.
+This is the same as $\mu*1=\varepsilon$. The clerk with the stamps had been writing the undoing book all the time, page by page, and had taken it for a list of moods.
 
-She turned over the man's tag. *2 · 11 · 229.* That was three. Then came the 2,519, *11 · 229*, that was two, and the clerk said "plus". The 458 was 2 times 229, two again, and plus again. The 229 was alone, minus. The 22, plus. The 11, minus. The 2, minus.
+## From the sums back to the book
 
-"Each prime turns it round," said Alice. "None is plus. One is minus. Two is plus again, and three is minus again. Like a coin that you turn over!"
+Now it is clear what the stamps are for. Suppose that somebody has written on page $n$ of a book $g$ the sum of all $f(d)$ for the divisors $d$ of $n$. That is $g=f*1$. If one mixes $g$ with the stamps, the ones go away, and $f$ is left:
 
-"And with twins it falls off the table," said Oliver.
+$$f(n)=\sum_{d\mid n}\mu(d)\cdot g\!\left(\frac nd\right)$$
 
-The tea girl was the last. She held out her 1, and she put a cup beside the cat. "Plus," said the clerk. It sounded almost friendly.
+This is **Möbius inversion**. Put into words: take page $n$, go through its divisors $d$, open $g$ at the partner $n/d$ each time, and let the stamp of $d$ say if the number is added, taken away or left out.
 
-Alice looked at her list. Without thinking she had made strokes, on the left for plus and on the right for minus. Four on the left and four on the right. "He worked all morning," she said, "and what comes out is nought."
+With the beads it is like this. Every string is an honest one, written once or several times, and the length of the honest one divides $n$. So the 64 strings with six beads are the honest ones of the lengths 1, 2, 3 and 6 together: $2+2+6+54$. The book of all strings is the book of sums, and it can never be spoilt, because on page $n$ stands $2^n$. The divisors 1, 2, 3 and 6 have the stamps plus, minus, minus and plus, and their partners are 6, 3, 2 and 1. That gives $2^6-2^3-2^2+2^1$, Alice's sum with the string of one colour that came back.
 
-## What the thin book is good for
+Whatever the cat may walk through next, it can be written again. For page 12 one needs only four pages of the book of sums. The divisors 4 and 12 have two equal blocks, and so they do not take part.
 
-![Figure 1. The sixth counter on Thursday. The clerk has a new pillow, and Alice has the old one.](figs/1-pillow.svg)
+| Book of sums $g$ | Page 12 with stamps: $g(12)-g(6)-g(4)+g(2)$ | The book $f$ comes back |
+|---|---|---|
+| $\sigma$, sum of the divisors | $28-12-7+3=12$ | $\mathrm{id}$, the number itself |
+| $\tau$, how many divisors | $6-4-3+2=1$ | $1$ |
+| $\mathrm{id}$, the number itself | $12-6-4+2=4$ | $\varphi$, the strangers |
+| $2^n$, all strings | $4096-64-16+4=4020$ | the honest strings |
+| $\log$ | $\log12-\log6-\log4+\log2=0$ | $\Lambda$, one kind of prime |
 
-They carried the book into the archive and put it in its place, to the left of the thin book. It fitted exactly.
+## The strangers come back
 
-"Now they're two again," said the clerk of the empty frame. She was so glad about it that she wiped the shelf.
+The third row deserves a second look. The strangers of all the divisors of $n$ add up to $n$, so the third counter is hidden in the most ordinary of all books, the one with $n$ on page $n$. And the stamps fetch it out. With the lamps one can watch how.
 
-"Two by two," said Alice. "On the left the mother, on the right the child, mixed with ones. Then *plus, minus, nothing* mixed with ones must be the thin one!"
+![Figure 4. The lamps from 1 to 12. The multiples of 2 are switched off, then the multiples of 3. The lamps 6 and 12 were switched off twice, so 2 is given back in the sum. The four strangers of 12 are left.](figs/04-en.svg)
 
-Oliver took the thin one down. He had not opened it yesterday, because it was so thin. On page 1 there was a 1. After that came noughts and nothing else, up to page 100. "Let's see. Page 12. One plus, two minus, three minus, four nothing, six plus, twelve nothing." He moved his lips. "Nought. Page 10: plus, minus, minus, plus. Nought. The one with three primes..., page 30, that's four plus and four minus. Like the visitors this morning! They cancel out. *Always.* Only on page 1 there's one plus alone, and nobody comes and takes it away." He put the book on the table. "A whole book in which nothing is left over. Who needs a thing like that?"
+Six lamps go out because of the 2 and four because of the 3. The lamps 6 and 12 were counted at both, and so one gives back 2. It is the all-blue string once more in another coat. One can also put it as a product. Half of the lamps survive the 2, and of these, two thirds survive the 3:
 
-"What happened yesterday," asked the professor, "when you mixed something with the thin book?"
+$$\varphi(12)=12\cdot\left(1-\tfrac12\right)\cdot\left(1-\tfrac13\right)=4$$
 
-Oliver shrugged. "Nothing. You mix the strangers with it, and out come the strangers. It's the only book that doesn't do anything."
+If you multiply out the brackets, you get $12-6-4+2$. So the product and the stamps say the same. For 1000, with the primes 2 and 5, there are $1000\cdot\frac12\cdot\frac45=400$ strangers, and nobody has to look at a thousand lamps.
 
-Alice had been holding the pencil in the air. Now she forgot it there.
+## Rings
 
-"Say that again," she said.
+At noon the bead seller came. He was content with 54, but he sells rings too. He closes a string, and then nobody can see where it began. How many honest rings with six beads are there? One wants to say: 64 strings, six places to begin, so $64\div6$. This is 10 and a remainder of 4, and a remainder of rings is hard to sell.
 
-"It doesn't do anything?"
+![Figure 5. One honest ring, cut open in six places. It gives six different strings.](figs/05-en.svg)
 
-"It doesn't do anything." She ran to the gap. She laid her left hand on the red book and her right hand on the grey one. "In here is the lost one, mixed with the ones. And if I mix *this* one in too? Then it's three. The lost one, the ones, and plus-minus-nothing." She turned to the clerk. "May one choose which two get mixed first?"
+An honest ring can be cut open in six places, and all six strings are different. If two of them were equal, the ring would look the same after a turn by fewer than six beads. Then it would be made of equal pieces and would not be honest. So the 54 honest strings lie in heaps of exactly six, and there are $54\div6=9$ rings. The dishonest ones do not give full heaps. The all-blue ring gives the same string at each cut. That is why $64\div6$ goes wrong.
 
-"With three books it doesn't matter," said the woman. "It never has."
+![Figure 6. The nine honest rings with six beads.](figs/06-en.svg)
 
-"Then I'll first take the ones and plus-minus-nothing! They make the thin book. And the thin book does *nothing*. And then what's left is..." She could not get any further, because Oliver was shouting.
+There is a present in this. The number of honest strings with $n$ beads can always be divided by $n$, for each number of colours. If $n$ is a prime $p$, only the strings of one colour are dishonest. With $a$ colours these are $a$ strings. So $a^p-a$ can be divided by $p$ for every prime $p$. This is Fermat's little theorem, which people use to test large numbers for primes, and here it was sold with the beads. For $p=7$ and two colours, $128-2=126=7\cdot18$. For 4, which is not a prime, $16-2=14$ cannot be divided by 4, because blue, orange, blue, orange is dishonest too.
 
-"The lost one! *The lost one is left!* It takes the sugar out! It's the opposite of stirring!"
+The same count appears where nobody would look for beads. There are polynomials whose coefficients are only 0 and 1, with $1+1=0$. Some of them can be split into factors, as numbers can, and some cannot. With degree 4 there are 3 which cannot be split, just as many as honest rings with four beads. The numbers agree for each degree. A theorem about these polynomials gives them the same sum over the divisors as the strings have, and what has the same sums comes back as the same book.
 
-The candle nearly went out.
+## A hundred stamps
 
-## 4,096 less 64 less 16 and 4 back
+The clerk of the fifth counter had listened with her mouth open. She got out her list of the first hundred visitors.
 
-Now it had to be done. Alice drew the strip for 12, but this time she wrote on the left what the grey book said and on the right what the red book said on the page of the partner.
+![Figure 7. The stamps for the numbers 1 to 100, row by row. Plus 31 times, minus 30 times, nothing 39 times.](figs/07-en.svg)
 
-Page 1 was plus, and with it went page 12. Plus 4,096. Page 2 was minus, and with it went page 6. Minus 64. Page 3 was minus, with page 4. Minus 16. Page 4 was nothing. Page 6 was plus, with page 2. Plus 4. Page 12 was nothing.
+There is no pattern to be seen here, although the divisors of a single number add up so well. If one adds up the stamps from 1 on, in the order in which the visitors come, the sum up to 100 stays between $-4$ and 2. How far away from 0 it can get later is one of the great questions about the primes. Somebody once believed that he knew. His story is at the end.
 
-Before you read on, work it out. It is the number that nobody has been able to tell Alice since Monday.
+## The road so far
 
-"4,020," said Alice.
+![Figure 8. From a paw on page 6 to the book of strangers.](figs/08-en.svg)
 
-She did not cheer. She looked at it as one looks at somebody who gets off a train and whom one knows only from letters. "But why?" she said then. "I want to *see* it."
+The page with the paw was not thrown away. It hangs over the fifth counter, and the clerk sings under it when the registrar is at lunch:
 
-Oliver still had his sheet from yesterday, with the six boxes and the six question marks. "Everything's in the 4,096," he said. "All six. We only want the last one." He put his finger on it. "On page 6 there's what the 1, 2, 3 and 6 say. We take that away. Four boxes are gone. On page 4 there's 1, 2 and 4. Away." He stopped. "But we've already taken away the 1 and the 2. Now they've been taken away *twice*."
+::: {.verse}
+**Song of the Fifth Counter**
 
-"So we give them back once," said Alice, "and the two of them together are page 2! That's the plus!" She crossed out and drew in again, and in the end five boxes were empty, and there was one left. "He doesn't say *plus* because he likes somebody. He says it because too much was taken away."
-
-![Figure 2. The six boxes of page 12. Page 6 and page 4 are taken away, and page 2 is given back. Only the last box is left.](figs/2-boxes.svg)
-
-::: {.play #plus-minus}
-![](figs/play-still.svg)
-
-**Take the ones out.** Choose a number. Each row is a page of the red book, and the coloured boxes show whose amounts are in it. Give each page a plus, a minus or nothing, until only the last box is left with 1 and all the others show 0. Then compare your signs with what the sixth clerk says. On paper, draw a box for each divisor of 30, and put coins in and take them out.
+| One block, and down the minus comes,
+|     And two blocks make it plus,
+| But two alike, and I put down
+|     A nothing, without fuss.
+|
+| The bags come in by two and two,
+|     One with, one less a block.
+| A plus, a minus, out they go,
+|     And I look at the clock.
+|
+| But when the number 1 comes in,
+|     With one bag, light as air,
+| He gets a plus, and no one comes
+|     To take it off his chair.
 :::
 
-## What the beads were for
-
-Alice wanted to be sure. She took the key of the empty frame, went round the back and raised the blind of the seventh counter by the width of a hand. There stood the tray with the short cords. She blew the dust off.
-
-On each cord there were beads in two colours, blue and gold. The shortest ones had one bead, and there were two of them. Then came some with two beads, with three, with four. Alice took out those with four. There were sixteen, each one different. "Sixteen," she said. "The red book says 16 on page 4! The red book counts the cords!"
-
-"Then what does ours count?" said Oliver. "It should be 12 with the four." By now he could do the sum in his head: 16, less 4, and the rest was nothing.
-
-She laid the sixteen on the sill, one below the other. Four of them looked different from the rest. Only blue. Only gold. Blue, gold, blue, gold. And the same thing the other way round.
-
-"Those are cheating," said Alice. "They're not real fours. They're a two, done twice, or a one, done four times." She pushed them aside. "They belong to the short ones, and there they've been counted. The other twelve are *new*. Nobody shorter has them." She became quite quiet. "The own amount. That's what a number has that it hasn't got from its parts."
-
-![Figure 3. The sixteen cords with four beads. Four are only shorter ones repeated. Twelve belong to the 4 alone.](figs/3-cords.svg)
-
-"And you have 4,020 of those," said Oliver. "I'd have one bead stuck in my nose by then."
+The registrar had become thoughtful. If one cat can spoil one book, then all books should be written again for safety, a hundred pages each. For page $n$ one needs a stamp for each divisor of $n$, even if it is the stamp for nothing. She looked at the ink pad, which was small and rather hairy. How much purple ink does one need for the whole year?
 
 ## The mathematical secret
 
-The sixth counter is the **Möbius function**: $\mu(1)=1$, further $\mu(n)=(-1)^r$ if $n$ is a product of $r$ different primes, and $\mu(n)=0$ if a prime is in it twice.
+> **The sum of the stamps.** $\sum_{d\mid n}\mu(d)=1$ for $n=1$ and $=0$ for $n>1$. In short, $\mu*1=\varepsilon$.
+>
+> **Theorem (Möbius inversion).** For arithmetic functions $f$ and $g$,
+>
+> $$g(n)=\sum_{d\mid n}f(d)\ \text{ for all }n$$
+>
+> if and only if
+>
+> $$f(n)=\sum_{d\mid n}\mu(d)\,g(n/d)\ \text{ for all }n.$$
+>
+> **Strangers.** $\varphi(n)=\sum_{d\mid n}\mu(d)\,\frac nd=n\prod_{p\mid n}\left(1-\frac1p\right)$.
+>
+> **Strings.** With $a$ colours there are $P_a(n)=\sum_{d\mid n}\mu(d)\,a^{n/d}$ **primitive** strings of length $n$. The number $n$ divides $P_a(n)$, and there are $P_a(n)/n$ primitive rings.
 
-**Everything cancels out.** For $n>1$ we have $\sum_{d\mid n}\mu(d)=0$. For choose a prime $p$ of $n$. Only divisors without twins count, and they stand in pairs, $d$ without $p$ and $dp$ with it. In each pair there is one plus and one minus. So $\mu*\mathbf 1=\varepsilon$, and that is the thin book.
+How to read the signs: $\sum_{d\mid n}$ adds over all divisors $d$ of $n$, and $\prod_{p\mid n}$ multiplies over all primes $p$ that divide $n$, each one once. "Primitive" is the word in the books for "honest". The proof of the theorem is one line in each direction: if $g=f*1$, then $g*\mu=f*(1*\mu)=f*\varepsilon=f$, and if $f=g*\mu$, then $f*1=g*(\mu*1)=g$. The theorem needs the sums for all divisors of $n$. A single page of $g$ is not enough.
 
-**Möbius inversion.** If $g(n)=\sum_{d\mid n}f(d)$ for all $n$, then
+## Alice's notebook
 
-$$f(n)=\sum_{d\mid n}\mu(d)\,g\!\left(\frac nd\right).$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| $\mu*1=\varepsilon$ | Bags in pairs, with and without the 2 | See why the stamps cancel |
+| Möbius inversion | A paw on page 6 | Get a book back from its sums |
+| Giving back | The all-blue string | Do not take away twice |
+| $\varphi(n)=n\prod(1-\frac1p)$ | Twelve lamps | Count strangers without a list |
+| Primitive strings and rings | A ring, cut in six places | Divide by $n$ without a remainder |
+| $p$ divides $a^p-a$ | Only strings of one colour are left out | Test for primes |
 
-The proof is Alice's line: $g*\mu=(f*\mathbf 1)*\mu=f*(\mathbf 1*\mu)=f*\varepsilon=f$.
+## Think about it
 
-**The cords.** Each of the $2^n$ rows of $n$ beads in two colours is one shorter row, repeated, and the length of the shortest one divides $n$. If $P(d)$ is the number of rows of length $d$ that are not a repeated shorter one, then $\sum_{d\mid n}P(d)=2^n$. So
+1. Add up the stamps of all divisors of 60. Then use the stamps to find $\varphi(60)$.
+2. With three colours, how many honest strings with four beads are there, and how many honest rings?
+3. In the suitcase of $n$ there are three different primes, some of them perhaps several times. How many divisors of $n$ have a stamp that is not $0$?
 
-$$P(n)=\sum_{d\mid n}\mu(d)\,2^{n/d},\qquad P(12)=2^{12}-2^6-2^4+2^2=4020.$$
-
-## Try it at home: a book out of nothing
-
-You can write the book of the sixth counter yourself, without knowing a single prime. Write the numbers from 1 to 30 in a column, and write plus beside the 1. From then on there is one rule only: for each number, the signs of all its divisors must cancel out. The 2 has the divisors 1 and 2, so it needs a minus. The 4 has 1, 2 and 4, and plus and minus are there already, so it gets nothing. Go on like that to 30. Then look at who has nothing, and at who has a plus.
-
-## Puzzles
-
-1. What is the own amount of 6? The red book says 64, 8, 4 and 2 on the pages 6, 3, 2 and 1.
-2. Take the ones out of the book of the plain numbers, on page 12. Which book comes out?
-3. For quiet hours: tie each of the 54 rows of puzzle 1 to a ring. How many different rings are there, if one may turn them? And why does it have to come out even?
-
-::: answers
-**1.** Page 1 plus, page 2 minus, page 3 minus, page 6 plus. So 64 less 8 less 4 and 2 back, that is 54. **2.** 12 less 6 less 4 and 2 back, that is 4. So many strangers does 12 have, and it is the book of strangers. We made the plain numbers out of it on Wednesday. **3.** There are 9. A ring with six beads can be cut open in six places. All six rows are different, because if two were the same, the row would be a shorter one, repeated. So the rows come in bundles of six, and 54 divided by 6 is 9.
+::: {.answers}
+**Answers.** 1. The sum is $0$, as for each number larger than 1. $\varphi(60)=60-30-20-12+10+6+4-2=16$. 2. $3^4-3^2=81-9=72$ strings, since the stamp of 4 is $0$. That makes $72\div4=18$ rings. 3. Only bags without equal blocks count, so each prime is in or out: $2\cdot2\cdot2=8$. Four have a plus and four have a minus.
 :::
 
-## Where the story is not quite true
+## History notes
 
-The grey book takes the ones out, and nothing else. If somebody has mixed with the strangers, one needs a different book. For each book with a number other than 0 on page 1 there is exactly one that undoes the mixing, but only seldom does it look as tidy as this one. The tray at the seventh counter would also need a bigger windowsill. For the 12 alone it has to hold 4,096 cords.
+**The lecture that cost nothing.** August Ferdinand Möbius, the only child of a dancing teacher, became professor of astronomy in Leipzig in 1816. He was not a good lecturer, and paying students stayed away. So he had to announce that his lectures were free of charge before anybody thought them worth taking. In 1832 there appeared his paper on turning series back into the ones they came from, and in it is the function that bears his name. He had no sign for it. Franz Mertens gave it the letter $\mu$ in 1874. So the plus and minus stamps waited 42 years for a name on the counter.
 
-## On the landing
+*Source: MacTutor History of Mathematics, J. J. O'Connor and E. F. Robertson, "August Ferdinand Möbius"; Jeff Miller, "Earliest Uses of Symbols of Number Theory".*
 
-When they came back to the sixth counter, the clerk was awake. He was sitting upright and looking at Euclid, and Euclid was looking at him.
+**Very probable, and false.** In 1897 the same Mertens added up the stamps from 1 to $x$. The sum stayed smaller than $\sqrt x$ in all that he had calculated, and he called it "very probable" that this is always so. It would have been a great piece of luck, because an important guess about the primes, the Riemann hypothesis, would have followed from it. In 1985 A. M. Odlyzko and H. J. J. te Riele proved that he was wrong. Their proof does not name any $x$ at which it fails. So we know that the balance of the stamps breaks out somewhere, and not where.
 
-"My pillow has ears," he said.
-
-Alice gave him his book back and told him everything. It took a while, because he kept asking her to say it again from the beginning. "Twenty years," he said at last. "The others count, they add, they check. And I say *nothing* to people and see how they go away. I thought they'd given me the counter that was left over."
-
-"You have the only book in the house that can take something back," said Alice.
-
-He got up, washed his face at the tap and sat down again without leaning on anything. "Minus!" they heard him say to somebody, so loud and so clear that the man thanked him.
-
-The tea girl collected the cup. She hummed again, the song from last night, and again she got as far as *until*. The clerk went on without looking up, as one says one's own address.
-
-::: verse
-| Somebody comes by who knows
-| which one stays and which one goes.
-| Minus one and plus for two,
-| nothing for a twin. You're through.
-:::
-
-"My predecessor always said that," he said. "I thought it was about tea."
-
-At six two bells rang, the first and the seventh. Alice laid her ear on the shutter. Nothing. But this time she was in a hurry. She ran up to the registrar, and on line 7 stood *4,020*, in ink.
-
-The registrar took one pencil from behind her ear. She checked the sum. Then she took the other pencil and checked it again. "That is correct," she whispered.
-
-"Then you can stamp it?"
-
-"Where is it copied from?"
-
-"It isn't copied. We worked it out."
-
-The registrar laid the form back on the table, very gently. "On this paper every line is copied from a book that is on the shelf," she whispered. "It has to be like that, child. Otherwise somebody comes tomorrow and has worked out that 5 goes into 12." She looked at the empty place behind the glass. "Put the book on the shelf for me, and I'll stamp it. The whole book. It had a hundred pages."
-
-She opened a drawer and put something down in front of them. It was a small bottle of ink.
-
-"That's the last one until the first of the month," she whispered. "It's enough for five hundred lines."
-
-![Figure 4. Thursday at six. Line 7 is right, and all the same it does not count yet. On the table stands one bottle of ink.](figs/4-ink.svg)
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Who was it? · The lecture that cost nothing**
-
-August Ferdinand Möbius was an astronomer in Leipzig, and he looked after the observatory there. He was not a gifted lecturer. Students paid for each course in those days, and for his they did not want to pay. So he had to announce that his lectures were free of charge, before anybody came. In the early 1830s he printed a paper on how to turn certain series round, and in it stand plus, minus and nothing. The letter $\mu$ for it came from Franz Mertens in 1874. The strip with one side only, which made his name famous, was found among his papers after his death.
-
-*Source: J. J. O'Connor and E. F. Robertson, "August Ferdinand Möbius", MacTutor; Jeff Miller, "Earliest Uses of Symbols of Number Theory".*
-:::
-
-::: card
-**Somebody was wrong · Ten thousand times right**
-
-Go through the grey book from the front, one step up for each plus and one step down for each minus. How far from the start do you get? Franz Mertens tried it in 1897 up to page 10,000. He was never farther away than the square root of the page number, and he believed that it stays like that. In 1985 Andrew Odlyzko and Herman te Riele proved that it does not. Somewhere the walk goes too far. But their proof does not say where, and nobody has seen the page yet. The two of them did not expect it below a number with 21 digits.
-
-*Source: Eric W. Weisstein, "Mertens Conjecture", MathWorld.*
-:::
-
-::: links
-**Next tale:** 5.6, *How Many Divisors on an Average Day*, where a bottle of ink has to be enough.
-
-**Look back:** 5.4, *Two Books, One Product*, where the sugar went into the tea, and 5.1, *The Visitor with the Number 360*, where the sixth counter spoke for the first time.
-
-**A postcard from the station A3** (Groups): *"Dear Alice, with us everything that can be done can be undone. It's a condition for getting in. Your red book may come at any time. The tea has to stay outside. Edmund & Sons, Return Branch."*
-
-**In the Math3 Handbook:** T1, section 5.5, propositions `prop:arf-mobius-sum` and `prop:arf-irreducible-count`, and theorem `thm:arf-mobius-inversion`.
-:::
+*Source: MathWorld, E. W. Weisstein, "Mertens Conjecture"; MacTutor History of Mathematics, "Franz Mertens".*
