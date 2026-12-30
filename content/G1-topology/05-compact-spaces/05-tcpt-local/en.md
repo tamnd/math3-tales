@@ -3,7 +3,7 @@ title: The World That Lacked One Point
 form: 2
 ---
 
-He sent a postcard. "Dear Sir, my home is too long for your suitcase. May I at least have some hand luggage?" The postcard lay on a ribbon which ran through the whole library, out of the east window and out of the west window, and on both sides it went on without end. This ribbon was the line of all numbers, and the writer lived on it, near the number $3$.
+A resident of the endless line sent a postcard. "Dear Sir, my home is too long for your suitcase. May I at least have some hand luggage?" The postcard lay on a ribbon which ran through the whole library, out of the east window and out of the west window, and on both sides it went on without end. This ribbon was the line of all numbers, and the writer lived on it, at the number $3$.
 
 As a whole the line cannot be packed, for on it the bookworm can run away with the bites $1,2,3$ and so on. But the man had not asked for the whole. He wanted a piece round his house that goes into the suitcase, and it should leave him some room on each side. Bernard cut off, in thought, the piece from $2$ to $4$ with both its ends. It is a string with ends, so it is compact, and the open piece between $2$ and $4$ lies in it, with the man in the middle.
 
@@ -17,15 +17,15 @@ This is the rule for hand luggage. A point $p$ has it if there are an open set $
 | A street in which each house has its own rug | no | Each house takes only itself |
 | The string with both ends | yes | Everybody takes the whole string |
 
-The third line shows how the word "small" can mislead. The resident of $0.01$ must keep away from the end that is missing. A piece from there to $0.015$ would be short enough, but it would not be compact.
+In the third line, the resident of $0.01$ must keep away from the end that is missing. A piece from there to $0.015$ would be short enough, but it would not be compact. In the last line the whole string is the open set and the compact set at once, because a whole world is always open in itself. So the ends have their room too.
 
 ![Figure 1. A ribbon hangs out of two windows. The resident of 3 has the closed piece from 2 to 4 as hand luggage, and room on both sides.](figs/01-en.svg)
 
 ## The people with holes in every pocket
 
-Now everybody wants hand luggage, and one people gets none. It lives on the same line, but only at the fractions. So $\frac75$ is a resident, and $\sqrt2$ is a hole.
+Now everybody wants hand luggage, and one people gets none. It lives on the same line, but only at the fractions, and in books it is written $\mathbb Q$. So $\frac75$ is a resident, and $\sqrt2$ is a hole.
 
-Take the resident $1.4$ and any piece that leaves some room round this place, as short as you like. In this room there is a hole, for between two different fractions there is always one. The worm bites at fractions that come nearer and nearer to the hole. With the hole $\sqrt2$ these are $1.4$, then $1.41$, then $1.414$, then $1.4142$. On the whole line the bites arrive at $\sqrt2$. In the world of fractions they arrive nowhere, and no choice among them helps. So the piece is not compact. It is the same for all other residents and for every piece, and **the world of fractions is not locally compact**, at any of its points.
+Take the resident $1.4$ and any piece that leaves some room round this place, as short as you like. In this room there is a hole, for between two different fractions $a$ and $b$ there is always one, for example $a+\frac{b-a}{\sqrt2}$. If this were a fraction, then $\sqrt2$ would be one too. The worm bites at fractions that come nearer and nearer to the hole. With the hole $\sqrt2$ these are $1.4$, then $1.41$, then $1.414$, then $1.4142$. On the whole line the bites arrive at $\sqrt2$. In the world of fractions they arrive nowhere, and no choice among them helps. So the piece is not compact. It is the same for all other residents and for every piece, and **the world of fractions is not locally compact**, at any of its points.
 
 ![Figure 2. The bites at fractions close in on a hole. In the world of fractions they arrive nowhere.](figs/02-en.svg)
 
@@ -33,9 +33,9 @@ Take the resident $1.4$ and any piece that leaves some room round this place, as
 
 Oliver was of the opinion that hand luggage is for people who have given up. He took hold of the ribbon at the east window, he took hold of it at the west window, and announced that he would now tie the two ends together. Alice mentioned that the ribbon had no ends. "Then nobody can say that I have tied the wrong ones," said Oliver, and he pulled.
 
-He pulled until the evening. Each metre that came in was followed by another. But in the thing he wanted there was a good thought, and Professor Abel wrote it down before Oliver could tangle it. One needs no ribbon to tie the ends, one needs **one more point**. We call it the knot and write it $\infty$. It lies on no place of the ribbon, neither in the east nor in the west.
+He pulled for a good while. Each metre that came in was followed by another. But in the thing he wanted there was a good thought, and Professor Abel wrote it down before Oliver could tangle it. One needs no ribbon to tie the ends, one needs **one more point**. We call it the knot and write it $\infty$. It lies on no place of the ribbon, neither in the east nor in the west.
 
-A new point is still no part of a world as long as nobody has said which rugs lie over it. So here is the rule. The old rugs stay as they are. A rug over the knot has to contain the knot and to leave bare **only a closed and compact piece** of the old world. For example, "everything outside the piece from $-10$ to $10$, together with the knot" is such a rug.
+A new point is still no part of a world as long as nobody has said which rugs lie over it. So here is the rule. The old rugs stay as they are. A rug over the knot has to contain the knot and to leave bare **only a closed and compact piece** of the old world. For example, "everything outside the piece from $-10$ to $10$, together with the knot" is such a rug. In a Hausdorff world a compact piece is closed anyhow. Among neighbours like the brothers Nought it need not be, so the rule has both words.
 
 Look at what has happened to the worm. It runs away with the bites $1,2,3$ and so on. Whatever rug you lay over the knot, it leaves bare a piece that has an end somewhere, and sooner or later the worm is past it. So the bites arrive, namely at the knot. The bites $-1,-2,-3$ arrive there too, and so do $1,-2,3,-4$ and so on. The place to which one runs away has become a place.
 
@@ -65,7 +65,7 @@ Bernard read the sentence twice. Then he took the waiting list and crossed out t
 
 ## The lamp at the top of the ring
 
-And what does the new world look like? Put up a ring of radius $1$ with its middle at the $0$ of the line, so that the line runs across it. At the top of the ring hangs a lamp. A bead sits on the ring, and the ray from the lamp through the bead meets the line at exactly one place $t$. That is the shadow of the bead.
+And what does the new world look like? Put up a ring of radius $1$ with its middle at the $0$ of the line, so that the line runs across it. At the top of the ring hangs a lamp. A bead sits on the ring, and the straight line through the lamp and the bead meets the line of numbers at exactly one place $t$. This is the place of the bead. If the bead sits on the upper half, $t$ lies beyond it, and if it sits on the lower half, one comes to $t$ first.
 
 | Place $t$ on the line | Bead on the ring, across and up |
 |---:|---|
@@ -76,9 +76,11 @@ And what does the new world look like? Put up a ring of radius $1$ with its midd
 | $10$ | about $(0.198,\ 0.980)$ |
 | $-10$ | about $(-0.198,\ 0.980)$ |
 
-Each number has its own bead place, and each bead place has its number. Only the lamp itself throws no shadow on the line. The farther the shadow runs, in whichever direction, the closer the bead comes to the lamp. So the lamp is the knot, and a small open arc over the lamp is a rug that leaves bare only a piece of the line with both its ends. **The endless line and one point make a circle.**
+One can check such a row. From the lamp to the place $2$ one goes $2$ across and $1$ down. The bead is $0.8$ across and $0.4$ down, so it lies on this way, and $0.8^2+0.6^2=1$ says that it lies on the ring.
 
-![Figure 4. A lamp at the top of a ring. The shadows of the beads run away on the line, and the beads come near to the lamp.](figs/04-en.svg)
+Each number has its own bead, and each bead has its number. Only at the lamp itself is there none. The farther $t$ runs, in whichever direction, the closer the bead comes to the lamp. So the lamp is the knot, and a small open arc over the lamp is a rug that leaves bare only a piece of the line with both its ends. **The endless line and one point make a circle.**
+
+![Figure 4. A lamp at the top of a ring. The farther the place on the line, the nearer the bead comes to the lamp.](figs/04-en.svg)
 
 Turn the picture round its upright axis, and the ring becomes a ball while the line becomes a plane. So the whole endless plane, with one more point, is the surface of a ball. Other worlds get their knot in the same way.
 
@@ -94,25 +96,27 @@ Turn the picture round its upright axis, and the ring becomes a ball while the l
 
 ## When the knot sits badly
 
-Oliver now wanted to give everybody a knot. The proof above does not forbid it, for it works for each world. But one may be packed and still sit badly. The fractions with a knot are compact too. Yet no fraction can keep apart from the knot: a rug over $1.4$ and a rug over the knot always meet. For if they did not, the rug over $1.4$ would lie in the bare piece, which is compact, and that would be hand luggage. The fractions have none. It is again two readers on one chair.
+Oliver now wanted to give everybody a knot. The proof above does not forbid it, for it works for each world. But one may be packed and still sit badly. The fractions with a knot are compact too. Yet no fraction can keep apart from the knot: a rug over $1.4$ and a rug over the knot always meet. For if they did not, the rug over $1.4$ would lie in the bare piece, which is compact, and that would be hand luggage. The fractions have none. The knot and $1.4$ are like the brothers Nought, whom no two lamps could keep apart.
 
-With hand luggage it goes well. The point $p$ takes its open set $U$, and the knot takes everything outside $K$, and the two do not meet. So **the new world is a Hausdorff world exactly if the old one is Hausdorff and locally compact.** And in this case our rule for the rugs is the only one possible. For the part that is left bare by a rug over the knot is a closed part of a compact world, so it is compact in any case. And each compact part of a Hausdorff world is closed, so each of them may be left bare. No freedom remains.
+With hand luggage it goes well. The point $p$ takes its open set $U$, and the knot takes everything outside $K$, and the two do not meet. So **the new world is a Hausdorff world exactly if the old one is Hausdorff and locally compact.**
 
-One more guest rang, the string with both ends, and wanted a knot too. It got one. But this string is compact already, so a rug over the knot may leave the whole string bare. The knot sits alone on its own rug, nobody comes near to it, and it looks out of the window.
+Could one choose the rugs over the knot in another way, so that the new world is compact and Hausdorff again? No. What such a rug leaves bare is a closed part of a compact world, so it is compact. Nothing else may be left bare. Now take any compact piece of the old world. In a Hausdorff world it is closed, so all that is outside it is open, and this is a rug over the knot. So each compact piece may be left bare. That is our rule, and no other one.
 
-![Figure 6. Three knots: on the line it is well tied, among the fractions it cannot be kept apart, and beside the string with both ends it sits alone.](figs/06-en.svg)
+One more guest rang, the string with both ends, and wanted a knot too. It got one. But this string is compact already, so a rug over the knot may leave the whole string bare. The knot sits alone on its own rug, and nobody comes near to it.
+
+![Figure 6. Three knots. On the line it is well tied. Among the fractions a rug over the knot may leave single places bare but no whole stretch, so it meets each rug over 1.4. Beside the string with both ends it sits alone.](figs/06-en.svg)
 
 ## The road so far
 
 ![Figure 7. From hand luggage to the ring.](figs/07-en.svg)
 
-A world in which each point has hand luggage lacks only one point to be packed as a whole. This point says where one arrives if one leaves every compact piece behind.
+With one more point each world can be packed as a whole. This point says where one arrives if one leaves every compact piece behind. Whether it also keeps its distance from the others is a question of hand luggage.
 
 ::: {.verse}
 **The Knot**
 
 | They told him his home was too long to be packed,
-| And all that it was, was one point that it lacked.
+| Yet nothing was wrong but one point that it lacked.
 | They hung up a lamp and they gave him a ring,
 | And that was his line, the whole length of the thing.
 |
@@ -140,7 +144,7 @@ The sign $\setminus$ is read "without". So $X^*\setminus C$ is the new world wit
 |---|---|---|
 | Locally compact | Hand luggage with room on each side | Use compact pieces in a world that is not compact |
 | The fractions | A hole in each pocket | See that short pieces may be worthless |
-| The point $\infty$ | A knot in two ends that do not exist | Say where a runaway arrives |
+| The point $\infty$ | A knot in two ends that do not exist | Speak of "far away" as of a place |
 | Rug over the knot | Leaves only a compact piece bare | Pack an endless world |
 | Line and one point | The lamp at the top of the ring | See the endless line as a circle |
 | Hausdorff or not | A knot that keeps its distance | Know when the new world is a good one |
@@ -161,6 +165,6 @@ The sign $\setminus$ is read "without". So $X^*\setminus C$ is the new world wit
 
 *Source: J J O'Connor and E F Robertson, "John Wallis", MacTutor History of Mathematics Archive.*
 
-**The lamp is old.** Ptolemy, who made observations in Alexandria from 127 to 141, wrote a book called Planisphaerium. In it he maps the sphere of the sky onto the plane of the equator, by rays from the south pole. He does not prove that circles on the sphere become circles on the plane.
+**The lamp is old.** Ptolemy, who made observations in Alexandria from 127 to 141, wrote a book called Planisphaerium. In it he maps the sphere of the sky onto the plane of the equator, by rays from the south pole. There the lamp hangs at the bottom.
 
 *Source: J J O'Connor and E F Robertson, "Claudius Ptolemy", MacTutor History of Mathematics Archive.*

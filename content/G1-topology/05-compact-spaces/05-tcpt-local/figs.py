@@ -9,7 +9,7 @@ GREEN = '#3f8f5b'
 TEXT = {
     'en': dict(
         east='east', west='west', room='room', case='goes into the suitcase', hole='a hole', zoom='50 times larger', bites='bites at fractions', knot='the knot', rug='one rug over the knot', bare='left bare: from -10 to 10',
-        lamp='lamp', shadow='shadow on the line', bead='bead', plus='and one point',
+        lamp='lamp', place='its place on the line', bead='bead', plus='and one point',
         worlds=['string without its ends', 'string with one end', 'the plane', 'street of houses'], become=['circle', 'string with both ends', 'surface of a ball', '1, 1/2, 1/3, ... and 0'],
         three=[('The line', 'kept apart'), ('The fractions', 'the rugs always meet'), ('String with both ends', 'alone')],
         road=[('Hand luggage', 'room and a suitcase'), ('The fractions', 'a hole in each pocket'), ('The knot', 'one more point'),
@@ -19,12 +19,12 @@ TEXT = {
                 'The line with its two sides led up to a knot. A dashed rug covers the knot and both sides beyond 10 and -10',
                 'A ring across a line with a lamp at the top. Rays from the lamp through beads at the places 0, 1, 2, 3 and -2',
                 'Four worlds above and what they become with one more point below',
-                'Three knots: on a ring with two rugs that do not meet, over the fractions with two rugs that meet, and alone beside a string']),
+                'Three knots: on a ring with two rugs that do not meet, over the fractions with a rug that leaves only single places bare and meets the other rug, and alone beside a string']),
     'vi': dict(
         east='đông', west='tây', room='chỗ trống', case='vào được vali', hole='lỗ thủng', zoom='phóng to 50 lần', bites='miếng cắn ở các phân số', knot='nút thắt', rug='một tấm thảm phủ nút thắt', bare='để hở: từ -10 đến 10',
-        lamp='đèn', shadow='bóng trên đường thẳng', bead='hạt cườm', plus='thêm một điểm',
+        lamp='đèn', place='chỗ của hạt trên đường thẳng', bead='hạt cườm', plus='thêm một điểm',
         worlds=['dây mất hai đầu', 'dây còn một đầu', 'mặt phẳng', 'dãy nhà'], become=['đường tròn', 'dây đủ hai đầu', 'mặt quả cầu', '1, 1/2, 1/3, ... và 0'],
-        three=[('Đường thẳng', 'giữ được khoảng cách'), ('Các phân số', 'thảm luôn chồng nhau'), ('Dây đủ hai đầu', 'ngồi một mình')],
+        three=[('Đường thẳng', 'giữ được khoảng cách'), ('Các phân số', 'thảm luôn chồng nhau'), ('Dây đủ hai đầu', 'ở một mình')],
         road=[('Hành lý xách tay', 'chỗ trống và vali'), ('Các phân số', 'túi nào cũng thủng'), ('Nút thắt', 'thêm một điểm'),
               ('Thảm của nút thắt', 'để hở phần compact'), ('Ngọn đèn', 'đường thẳng là vòng'), ('Nút thắt tốt', 'giữ khoảng cách')],
         titles=['Bức tường có hai cửa sổ. Dải ruy băng thò ra ngoài cả hai. Đoạn từ 2 đến 4 được đánh dấu, cư dân ở số 3',
@@ -32,7 +32,7 @@ TEXT = {
                 'Đường thẳng có hai phía dẫn lên một nút thắt. Tấm thảm nét đứt phủ nút thắt và cả hai phía ngoài 10 và -10',
                 'Chiếc vòng cắt ngang đường thẳng, trên đỉnh có đèn. Các tia từ đèn qua hạt cườm tới những chỗ 0, 1, 2, 3 và -2',
                 'Bốn thế giới ở trên và những gì chúng trở thành khi thêm một điểm ở dưới',
-                'Ba nút thắt: trên vòng với hai tấm thảm không chồng nhau, giữa các phân số với hai tấm chồng nhau, và một mình cạnh sợi dây']),
+                'Ba nút thắt: trên vòng với hai tấm thảm không chồng nhau, giữa các phân số với một tấm chỉ để hở vài chỗ lẻ và chồng lên tấm kia, và một mình cạnh sợi dây']),
 }
 
 
@@ -91,11 +91,11 @@ def hole(t, num):
         s.arrow(hx + 8, y - 36, hx + 2, y - 12, GREY, 2)
         for k, v in enumerate(bites):
             s.add(f'<circle cx="{at(v):.1f}" cy="{y}" r="6" fill="{ORANGE}" stroke="{INK}" stroke-width="1.6"/>')
-            s.text(at(v), y + 30, num(float(v), digits - (k == 0)), size=15)
+            s.text(at(v) + 8, y + 27, num(float(v), digits - (k == 0)), size=15, at='end')
         a, b = (at(v) for v in bites)
         s.path(f'M{a} {y - 14}Q{(a + b) / 2} {y - 56} {b - 4} {y - 14}', 'none', ORANGE, 2)
-    s.line(490 - 4, 98, 40, 178, PALE, 2)
-    s.line(490 + 4, 98, 660, 178, PALE, 2)
+    s.line(490 - 4, 98, 40, 194, PALE, 2)
+    s.line(490 + 4, 98, 660, 194, PALE, 2)
     s.text(660, 250, t['zoom'], at='end', size=14)
     s.text(350, 284, t['bites'], bold=True)
     return s
@@ -140,7 +140,7 @@ def lamp(t, num):
     s.text(cx - 18, cy - u - 12, t['lamp'] + ' = ∞', bold=True, at='end')
     s.text(cx + 122, cy - 88, t['bead'], at='start', size=15)
     s.arrow(cx + 118, cy - 92, cx + 94, cy - 68, GREY, 1.8)
-    s.text(676, cy + 60, t['shadow'], at='end', size=15)
+    s.text(676, cy + 60, t['place'], at='end', size=15)
     s.arrow(cx + 2 * u, cy + 46, cx + 2 * u, cy + 32, GREY, 1.8)
     s.arrow(640, cy, 690, cy, INK, 3)
     s.arrow(60, cy, 10, cy, INK, 3)
@@ -208,10 +208,11 @@ def three(t, num):
     cx = 350
     for k in range(-10, 11):
         s.dot(cx + 9.5 * k, 190, GREY, 2.8)
-    s.dot(cx - 28, 190, GREEN, 7)
+    s.dot(cx - 28.5, 190, GREEN, 5.5)
     knot(s, cx, 82)
-    s.path(f'M{cx - 68} 174H{cx + 14}V206H{cx - 68}Z', GREEN, INK, 1.8, .28, 'stroke-dasharray="5 4"')
-    s.path(f'M{cx - 18} 66H{cx + 18}C{cx + 26} 130 {cx + 104} 140 {cx + 104} 206H{cx - 26}C{cx - 14} 150 {cx - 26} 110 {cx - 18} 66Z', ORANGE, INK, 1.8, .28, 'stroke-dasharray="5 4"')
+    s.path(f'M{cx - 72} 160H{cx + 14}V220H{cx - 72}Z', GREEN, INK, 1.8, .28, 'stroke-dasharray="5 4"')
+    holes = ''.join(f'M{cx + 9.5 * k - 8} 190a8 8 0 1 0 16 0a8 8 0 1 0 -16 0Z' for k in (-3, 3, 7))
+    s.path(f'M{cx - 18} 66H{cx + 18}C{cx + 26} 130 {cx + 104} 140 {cx + 104} 206H{cx - 104}C{cx - 104} 140 {cx - 26} 130 {cx - 18} 66Z{holes}', ORANGE, INK, 1.8, .28, 'fill-rule="evenodd" stroke-dasharray="5 4"')
     cx = 580
     s.line(cx - 70, 190, cx + 70, 190, BLUE, 5)
     for x in (cx - 70, cx + 70):
