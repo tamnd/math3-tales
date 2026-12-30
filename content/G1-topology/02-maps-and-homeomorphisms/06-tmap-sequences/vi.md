@@ -3,7 +3,7 @@ title: Con kiến tới nơi
 form: 2
 ---
 
-Còn đúng một viên đường, và một con kiến đã nhìn thấy trước. Viên đường nằm trên chiếc bàn dài của bà Weyla, phía sau cái cốc, chiếc vòng và ngôi nhà búp bê, và kiến ta lên đường từ chỗ cách đó đúng một mét. Giáo sư Abel đang cần viên đường cho tách trà của mình. Nhưng ông là người công bằng, và ông nói sẽ không giành đường của một con kiến sắp tới nơi.
+Còn đúng một viên đường, và một con kiến đã nhìn thấy trước. Viên đường nằm trên chiếc bàn dài của bà Weyla, phía sau cái cốc, chiếc nhẫn và ngôi nhà búp bê, và kiến ta lên đường từ chỗ cách đó đúng một mét. Giáo sư Abel đang cần viên đường cho tách trà của mình. Nhưng ông là người công bằng, và ông nói sẽ không giành đường của một con kiến sắp tới nơi.
 
 Vậy là mọi chuyện tùy ở chỗ con kiến có *sắp tới nơi* hay không, mà điều này thì không nói ngay được. Vì con kiến ấy có một nguyên tắc. Mỗi phút cô kiến đi một nửa quãng đường còn lại, rồi nghỉ chân.
 
@@ -65,7 +65,7 @@ Vậy chỉ một dãy là đủ để kết tội một ánh xạ. Oliver có n
 
 Trong lúc đó người ta tìm thấy một con kiến thứ hai. Cô kiến này nằm ngủ trên viên đường, và đã nằm đó từ chiều. Dãy của cô là $0,0,0,\dots$, và tập nào chứa viên đường thì cũng có cô ở trong từ trạm thứ nhất.
 
-Hãy coi con đường là đường thẳng gồm mọi số, và lần lượt trao cho nó bốn danh sách. Ở danh sách thứ ba, một tập mở chỉ được bỏ sót ít điểm đến mức đánh số được các điểm ấy: điểm thứ nhất, thứ hai, thứ ba, có thể cứ thế không dứt. Tập rỗng cũng có mặt. Đó là một danh sách đúng luật. Vì những điểm mà hai tập như thế bỏ sót có thể đánh số chung, bằng cách luân phiên lấy một điểm bên này rồi một điểm bên kia. Còn mọi điểm của đường thẳng thì không bao giờ đánh số hết được. Georg Cantor đã chứng minh điều đó.
+Hãy coi con đường là đường thẳng gồm mọi số, và lần lượt trao cho đường thẳng ấy bốn danh sách. Ở danh sách thứ ba, một tập mở chỉ được bỏ sót ít điểm đến mức đánh số được các điểm ấy: điểm thứ nhất, thứ hai, thứ ba, có thể cứ thế không dứt. Tập rỗng cũng có mặt. Đó là một danh sách đúng luật. Vì những điểm mà hai tập như thế bỏ sót có thể đánh số chung, bằng cách luân phiên lấy một điểm bên này rồi một điểm bên kia. Còn mọi điểm của đường thẳng thì không bao giờ đánh số hết được. Georg Cantor đã chứng minh điều đó.
 
 | Các tập mở trong danh sách | Kiến đi | Kiến ngủ |
 |---|---|---|
@@ -74,7 +74,7 @@ Hãy coi con đường là đường thẳng gồm mọi số, và lần lượt
 | $\varnothing$, và mọi tập chỉ bỏ sót những điểm đánh số được | chẳng tới đâu | tới viên đường |
 | tất cả các tập | chẳng tới đâu | tới viên đường |
 
-Hàng thứ nhất dễ đọc. Quanh chỗ nào cũng chỉ có một tập mở là cả đường thẳng, mà ở đó thì lúc nào kiến cũng đang ở. Ở hàng cuối, riêng viên đường đã là một tập mở, và kiến đi không bao giờ ở trong tập ấy. Hàng thứ ba mới bất ngờ. Các trạm của kiến đánh số được, chúng có số sẵn rồi. Vậy đường thẳng *bỏ đi mọi trạm của kiến* là một tập mở. Tập ấy chứa viên đường, và không chứa lấy một trạm nào. Với danh sách này, con kiến nào cũng gặp cảnh ấy: chỉ có thể tới một chỗ mà từ một trạm nào đó trở đi kiến đậu luôn ở đấy.
+Hàng thứ nhất dễ đọc. Quanh chỗ nào cũng chỉ có một tập mở là cả đường thẳng, mà ở đó thì lúc nào kiến cũng đang ở. Ở hàng cuối, riêng viên đường đã là một tập mở, và kiến đi không bao giờ ở trong tập ấy. Hàng thứ ba mới bất ngờ. Các trạm của kiến đánh số được, trạm nào cũng có số sẵn rồi. Vậy đường thẳng *bỏ đi mọi trạm của kiến* là một tập mở. Tập ấy chứa viên đường, và không chứa lấy một trạm nào. Với danh sách này, con kiến nào cũng gặp cảnh ấy: chỉ có thể tới một chỗ mà từ một trạm nào đó trở đi kiến đậu luôn ở đấy.
 
 ![Hình 5. Cùng một con đường với bốn danh sách. Mỗi hàng tô một tập mở quanh viên đường, tập nào khắt khe với kiến nhất mà danh sách cho phép. Ở hàng thứ ba, tập ấy thủng một lỗ tại mỗi trạm.](figs/05-vi.svg)
 
@@ -82,7 +82,7 @@ Hàng thứ nhất dễ đọc. Quanh chỗ nào cũng chỉ có một tập m�
 **Cuộc đua**
 
 | Chị này đi suốt đêm thâu,
-|     Chị kia ngủ gối mái đầu lên đường.
+|     Chị kia đánh giấc gối đầu viên đường.
 | Hỏi xem ai thắng cho tường,
 |     Hai tờ bảo cả hai nường tới nơi.
 |

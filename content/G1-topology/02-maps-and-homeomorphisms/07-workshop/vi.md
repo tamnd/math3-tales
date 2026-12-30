@@ -3,7 +3,7 @@ title: Chiếc bàn sau bữa tối
 form: 2
 ---
 
-Những thứ sau đây trên bàn của bà Weyla thì không được ăn: cái cốc, chiếc vòng, quả bóng, ngôi nhà búp bê, bột nhào khi còn sống, và chữ X, vì bà còn cần đến. Những thứ khác đều ăn được, và khi trang này bắt đầu thì đã ăn hết cả rồi.
+Những thứ sau đây trên bàn của bà Weyla thì không được ăn: cái cốc, chiếc nhẫn, quả bóng, ngôi nhà búp bê, bột nhào khi còn sống, và chữ X, vì bà còn cần đến. Những thứ khác đều ăn được, và khi trang này bắt đầu thì đã ăn hết cả rồi.
 
 Bà Weyla dồn đĩa sang một bên và đặt một cái bát vào giữa bàn. "Có thứ này thì khám phá được gì ạ?" Oliver hỏi, trong bụng vẫn mong có món tráng miệng. Trong bát là bột mì và một ít nước. Hai bạn ngồi lại bên bàn cho đến khi cây nến chỉ còn ngắn bằng ngón tay cái. Dưới đây là những gì họ đã làm, để bạn cũng làm được.
 
@@ -115,7 +115,7 @@ Bên dưới, cô viết câu trả lời cho câu hỏi đầu tiên của cả
 |
 | Lượt về cũng hỏi như khi
 |     Lượt đi, không rách chút gì mới thôi.
-| Cốc và vòng khác nhau rồi,
+| Cốc và nhẫn khác nhau rồi,
 |     Mà hai danh sách một đôi như in.
 :::
 

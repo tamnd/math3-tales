@@ -71,11 +71,11 @@ Sau nhà kho có một con suối chảy qua vườn, theo thước dây của O
 
 Gọi $x$ là vị trí trên con suối. Nửa trái có độ cao $f(x)=1+\frac x2$ mét, với $x$ từ $0$ đến $2$. Nửa phải đáng lẽ có độ cao $g(x)=3-\frac x2$, với $x$ từ $2$ đến $4$. Tại giữa cầu $f(2)=2$ và $g(2)=2$. Nhưng nửa phải lúc mới dựng cho $2{,}54$, thành ra vị trí $2$ có tới hai độ cao. Ánh xạ thì mỗi điểm chỉ có một câu trả lời, nên cây cầu này thậm chí chưa phải là một ánh xạ.
 
-Hai người thợ cưa suốt một buổi chiều, và hai nửa cầu khớp nhau ở chỗ duy nhất mà chúng có chung. Vậy cả cây cầu đã liên tục chưa? Để trả lời, dùng tập đóng tiện hơn tập mở. Một tập là đóng nếu phần còn lại mở, và ánh xạ liên tục nếu mỗi tập đóng có ảnh ngược đóng. Alice chọn các độ cao từ $1{,}5$ đến $1{,}8$, lấy cả hai đầu. Trên nửa trái đó là các vị trí từ $1$ đến $1{,}6$, trên nửa phải là các vị trí từ $2{,}4$ đến $3$. Trên cả cây cầu thì lấy cả hai đoạn, mà hai tập đóng gộp lại vẫn đóng. Nói chung, nếu $h$ là ánh xạ trên cả cây cầu và $F$ là một tập đóng thì
+Hai người thợ cưa suốt một buổi chiều, và hai nửa cầu khớp nhau ở chỗ chung duy nhất của hai nửa. Vậy cả cây cầu đã liên tục chưa? Để trả lời, dùng tập đóng tiện hơn tập mở. Một tập là đóng nếu phần còn lại mở, và ánh xạ liên tục nếu mỗi tập đóng có ảnh ngược đóng. Alice chọn các độ cao từ $1{,}5$ đến $1{,}8$, lấy cả hai đầu. Trên nửa trái đó là các vị trí từ $1$ đến $1{,}6$, trên nửa phải là các vị trí từ $2{,}4$ đến $3$. Trên cả cây cầu thì lấy cả hai đoạn, mà hai tập đóng gộp lại vẫn đóng. Nói chung, nếu $h$ là ánh xạ trên cả cây cầu và $F$ là một tập đóng thì
 
 $$h^{-1}(F)=f^{-1}(F)\cup g^{-1}(F).$$
 
-Trong lý lẽ này có một cái bẫy, mà ta đã gặp rồi. Mỗi đoạn đóng trong nửa cầu của mình. Đoạn ấy cũng đóng trong cả cây cầu, chỉ vì bản thân nửa cầu là tập đóng, có đủ đầu mút tại $2$. Nửa đầu buổi chiều của người đưa thư thì không có đầu mút: nó dừng lại ngay trước 2 giờ. Hãy hỏi lúc nào ông ở quãng từ cổng đến nhà số 2, và câu trả lời là toàn bộ nửa buổi ấy. Xét trong nửa buổi thì tập này đóng, xét trong cả buổi chiều thì không.
+Trong lý lẽ này có một cái bẫy, mà ta đã gặp rồi. Mỗi đoạn đóng trong nửa cầu của mình. Đoạn ấy cũng đóng trong cả cây cầu, chỉ vì bản thân nửa cầu là tập đóng, có đủ đầu mút tại $2$. Nửa đầu buổi chiều của người đưa thư thì không có đầu mút: nửa buổi ấy dừng lại ngay trước 2 giờ. Hãy hỏi lúc nào ông ở quãng từ cổng đến nhà số 2, và câu trả lời là toàn bộ nửa buổi ấy. Xét trong nửa buổi thì tập này đóng, xét trong cả buổi chiều thì không.
 
 Đó là **bổ đề ghép**: nếu hai phần đóng phủ kín không gian, trên mỗi phần có một ánh xạ liên tục, và hai ánh xạ ấy bằng nhau ở chỗ hai phần chồng lên nhau, thì ghép lại ta được một ánh xạ liên tục.
 

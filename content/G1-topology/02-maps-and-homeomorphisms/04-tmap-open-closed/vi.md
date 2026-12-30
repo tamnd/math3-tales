@@ -91,7 +91,7 @@ Alice tìm được một ánh xạ còn đơn giản hơn mà cũng được đ
 
 ![Hình 5. Một cung mở quanh mối nối rời thành hai mảnh, và cả hai đều mở trong dải đồng. Mảnh đầu có số 0, và trước 0 thì không có dải.](figs/05-vi.svg)
 
-Mở, đóng, và không liên tục: ngăn thứ tám đã có chủ, và Oliver ăn hai miếng bánh. Đây là lần đầu tiên trong đời cậu thắng cược, nên gặp ai cậu cũng giảng lý do: với một song ánh thì bao giờ cũng có hai cách nhìn một sự việc. Ảnh qua lượt đi chính là ảnh ngược qua lượt về. Vì vậy, nếu $f$ là một song ánh liên tục thì đòi dấu M, đòi dấu Đ hay đòi lượt về liên tục cũng là một. Hóa ra câu hỏi của Alice là một câu hỏi hay: ở phép đồng phôi, các tập mở phải khớp theo cả hai hướng.
+Mở, đóng, và không liên tục: ngăn thứ tám đã có chủ, và Oliver ăn hai miếng bánh. Đây là lần đầu tiên trong đời cậu thắng cược, nên gặp ai cậu cũng giảng lý do: với một song ánh thì bao giờ cũng có hai cách nhìn một sự việc. Ảnh qua lượt đi chính là ảnh ngược qua lượt về. Vì vậy, nếu $f$ là một song ánh liên tục thì đòi dấu M, đòi dấu Đ hay đòi lượt về liên tục cũng là một. Hóa ra câu hỏi của Alice là một câu hỏi hay: ở phép đồng phôi, các tập mở phải khớp theo cả hai hướng. Phép thử gồm hai con dấu, L và M.
 
 | Ánh xạ | L | M | Đ |
 |---|:-:|:-:|:-:|
@@ -155,7 +155,7 @@ Cách đọc các ký hiệu: $f(U)$ là tập mọi điểm $f(x)$ với $x$ th
 3. Nối hai ánh xạ mở thành hàng, trước $f$, sau $g$. Ánh xạ $g\circ f$ có mở không? Còn nếu $f$ được dấu L và $g$ được dấu M thì sao?
 
 ::: {.answers}
-**Lời giải.** 1. L và Đ. Ảnh ngược của các tập mở là $\varnothing$, với $\{a\}$ lại là $\varnothing$, rồi $\{a,b\}$ và cả ngôi nhà, tất cả đều mở. Ảnh của các tập đóng $\{c\}$, $\{b,c\}$ và cả ngôi nhà là $\{c\}$, $\{b,c\}$ và $\{b,c\}$, tất cả đều đóng. Nhưng ảnh của $\{a\}$ là $\{b\}$, và tập này không mở. 2. Có. Khoảng từ $-1$ đến $1$ vẫn đi đến các số từ $0$ đến $1$, có $0$ và không có $1$, nhưng trong nửa đường thẳng thì tập này mở, vì ở đó dưới $0$ chẳng thiếu gì. Con dấu thuộc về ánh xạ cùng với cả hai bản danh sách. 3. Có: $f(U)$ mở, nên $g(f(U))$ mở. Trong trường hợp sau thì không biết được cả hai dấu. Lấy $f$ là ánh xạ $bbb$ và $g$ là ánh xạ đồng nhất: nối lại được $bbb$, chỉ có một dấu L.
+**Lời giải.** 1. L và Đ. Ảnh ngược của các tập mở là $\varnothing$, với $\{a\}$ lại là $\varnothing$, rồi $\{a,b\}$ và cả ngôi nhà, tất cả đều mở. Ảnh của các tập đóng $\{c\}$, $\{b,c\}$ và cả ngôi nhà là $\{c\}$, $\{b,c\}$ và $\{b,c\}$, tất cả đều đóng. Nhưng ảnh của $\{a\}$ là $\{b\}$, và tập này không mở. 2. Có. Khoảng từ $-1$ đến $1$ vẫn đi đến các số từ $0$ đến $1$, có $0$ và không có $1$, nhưng trong nửa đường thẳng thì tập này mở, vì ở đó dưới $0$ chẳng thiếu gì. Con dấu thuộc về ánh xạ cùng với cả hai bản danh sách. 3. Có: $f(U)$ mở, nên $g(f(U))$ mở. Trong trường hợp sau, dấu nào cũng có thể mất. Lấy $f$ là ánh xạ $bbb$ và $g$ là ánh xạ đồng nhất: nối lại được $bbb$, có L mà không có M. Lấy $f$ là ánh xạ đồng nhất và $g$ là ánh xạ $aba$: nối lại được $aba$, có M mà không có L.
 :::
 
 ## Ghi chú lịch sử

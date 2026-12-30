@@ -159,7 +159,7 @@ $$f^{-1}\Bigl(\bigcup_i V_i\Bigr)=\bigcup_i f^{-1}(V_i),\qquad f^{-1}\Bigl(\bigc
 | Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
 | Ảnh ngược $f^{-1}(V)$ | Alice đứng đợi bên mảng sơn xanh | Hỏi xem ai đến |
-| Ánh xạ liên tục | Chỗ đến nào cũng chừa cho chỗ đi một chút chỗ | Nói "không rách" mà không cần thước |
+| Ánh xạ liên tục | Nơi đến đòi thế nào, nơi đi vẫn còn chút chỗ | Nói "không rách" mà không cần thước |
 | Không thử bằng ảnh | Người đưa thư ngồi ăn trưa | Tránh một phép thử loại cả ánh xạ tốt |
 | Chỉ cần danh sách | Những con búp bê trên cầu thang | Thử ánh xạ ở nơi không có xa gần |
 | Liên tục tại một điểm | 2 giờ, và chỉ lúc 2 giờ | Tìm ra chỗ rách |
