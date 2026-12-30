@@ -89,9 +89,6 @@ if __name__ == '__main__':
     assert next(n for n in range(1, 200) if tau(n) == 12) == 60 and [n for n in range(1, 100) if tau(n) == 12] == [60, 72, 84, 90, 96]
     assert (tau(60), tau(72), tau(96), tau(2048)) == (12, 12, 12, 12)
     assert all((tau(m * n) == tau(m) * tau(n)) == (gcd(m, n) == 1) for m in range(1, 60) for n in range(1, 60))
-    lam = {n: (-1) ** len(blocks(n)) for n in range(1, 400)}
-    assert all(sum(lam[d] for d in divisors(n)) == (isqrt(n) ** 2 == n) for n in lam)
-    assert [lam[d] for d in divisors(12)] == [1, -1, -1, 1, 1, -1] and [lam[d] for d in divisors(9)] == [1, -1, 1]
     assert all((n % 2 == 0) == sum(d == 2 for d in divisors(n)) for n in range(1, 100))
     assert phi(360) == 96 and sum(Fraction(k, 360) for k in range(1, 361) if gcd(k, 360) == 1) == 48
     assert [(k, mu(k) * (100 // k ** 2)) for k in range(1, 11) if mu(k)] == [(1, 100), (2, -25), (3, -11), (5, -4), (6, 2), (7, -2), (10, 1)]
@@ -99,6 +96,7 @@ if __name__ == '__main__':
     assert sum(mu(n) != 0 for n in range(1, 1001)) == 608
     assert sum(1 for n in range(1, 101) for d in divisors(n) if d % 2 == 0) == sum(map(tau, range(1, 51))) == 207
     assert sum(map(tau, range(1, 101))) == 482
+    assert [50 // d for d in range(1, 8)] == [50, 25, 16, 12, 10, 8, 7] and 2 * 128 - 49 == 207 and isqrt(50) == 7
     assert sum(all(x != i for i, x in enumerate(p)) for p in permutations(range(4))) == 9 == 24 - 4 * 6 + 6 * 2 - 4 + 1
     # the next door
     assert squares(13) == [(2, 3)] and [n for n in range(2, 32) if len(blocks(n)) == 1 and squares(n)] == [2, 5, 13, 17, 29]

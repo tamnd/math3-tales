@@ -10,8 +10,8 @@ TEXT = {
                titles=['Thirty coins in three rows, the odd ones with a moon and the even ones with a sun', 'The eight rings with five pieces of two kinds',
                        'Two rings with six pieces that are mirror images', 'A floor of thirteen tiles as two squares, and two rows of primes']),
     'vi': dict(sun='mặt trời', moon='mặt trăng', turn='lật lại', floor='13 = 4 + 9', yes='xếp được', no='không bao giờ',
-               titles=['Ba mươi đồng xu trong ba hàng, đồng lẻ ngửa mặt trăng, đồng chẵn ngửa mặt trời', 'Tám vòng gồm năm món thuộc hai loại',
-                       'Hai vòng sáu món là ảnh của nhau trong gương', 'Nền gạch mười ba viên gồm hai hình vuông, và hai hàng số nguyên tố']),
+               titles=['Ba mươi đồng xu trong ba hàng, đồng lẻ ngửa mặt trăng, đồng chẵn ngửa mặt trời', 'Tám vòng gồm năm mẩu thuộc hai loại',
+                       'Hai vòng sáu mẩu là ảnh của nhau trong gương', 'Nền gạch mười ba viên gồm hai hình vuông, và hai hàng số nguyên tố']),
 }
 
 
@@ -49,11 +49,13 @@ def piece(s, x, y, c, r=10):
         s.dot(x, y, BLUE, r - .6)
 
 
-def ring(s, x, y, w, big, r=10):
+def ring(s, x, y, w, big, r=10, names=()):
     s.ring(x, y, big, colour=GREY, width=1.6, dash='')
     for j, c in enumerate(w):
         a = -pi / 2 + 2 * pi * j / len(w)
         piece(s, x + big * cos(a), y + big * sin(a), c, r)
+        if names:
+            s.text(x + big * cos(a), y + big * sin(a) + 5, names[j], '#fff', bold=True, size=15)
 
 
 def eight(t, num):
@@ -67,8 +69,8 @@ def twins(t, num):
     s = Sheet(700, 206)
     first = TWINS[0]
     # the second ring is the first one seen in a mirror, so the picture shows what turning over does
-    ring(s, 190, 102, first, 66, 15)
-    ring(s, 510, 102, first[:1] + first[:0:-1], 66, 15)
+    ring(s, 190, 102, first, 66, 15, (1, 2, 3, 4, 5, 6))
+    ring(s, 510, 102, first[:1] + first[:0:-1], 66, 15, (1, 6, 5, 4, 3, 2))
     s.arrow(292, 102, 408, 102, GREY, 2.5)
     s.text(350, 88, t['turn'], bold=True)
     return s
