@@ -1,89 +1,206 @@
-"""The pictures of N1 2.6: the pool with two gates, a debt in days and pairs of days, and the four rows of the book."""
+"""The pictures of tale 2.6."""
 from math import cos, pi, sin
 
-from kit import BLUE, GOLD, GREEN, INK, PAPER, RED, SOFT, WOOD, line, save, text
+import kit
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
+from sums import bound, left, race, root
 
-LAMP, NIGHT, DEEP, STONE, SNOW = '#f2b632', '#34405c', '#2b3b58', '#b9b6ad', '#e9edf2'
-
-
-def lamp(x, y, s=1.0):
-    """A lamp on a rope; (x, y) is the middle of its light."""
-    return (''.join(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r*s:.1f}" fill="{LAMP}" opacity="{o}"/>' for r, o in ((26, .13), (17, .22)))
-            + f'<rect x="{x-5*s:.1f}" y="{y-7*s:.1f}" width="{10*s:.1f}" height="{14*s:.1f}" rx="{3*s:.1f}" fill="{LAMP}" stroke="{INK}" stroke-width="{1.3*s:.1f}"/>'
-            f'<path d="M{x-6*s:.1f} {y-7*s:.1f} L{x:.1f} {y-13*s:.1f} L{x+6*s:.1f} {y-7*s:.1f} Z" fill="{INK}"/>')
-
-
-# 1: the pool from above, the boat below, the two gates at the top
-W, H = 640, 470
-
-
-def mark(m):
-    return 180+m*170
-
-
-body = [f'<rect width="{W}" height="{H}" fill="{DEEP}"/>', f'<path d="M0 0 H84 C96 120 60 260 96 {H} H0 Z" fill="{SNOW}"/>', f'<path d="M560 0 H{W} V{H} H590 C560 330 600 200 560 0 Z" fill="{SNOW}"/>']
-body += [f'<rect x="84" y="0" width="60" height="46" fill="{STONE}" stroke="{INK}" stroke-width="1.6"/>', f'<rect x="222" y="0" width="86" height="120" fill="{STONE}" stroke="{INK}" stroke-width="1.6"/>', f'<rect x="392" y="0" width="170" height="60" fill="{STONE}" stroke="{INK}" stroke-width="1.6"/>']
-body += [f'<path d="M150 {8+k*11} q9 -8 18 0 t18 0 t18 0 t14 0" fill="none" stroke="#dfe8f5" stroke-width="2.6"/>' for k in range(4)]
-body += [f'<path d="M308 14 L350 34 L392 14" fill="none" stroke="{WOOD}" stroke-width="8"/>']
-body += [f'<path d="M{x} {y} l{14*s} {-24*s} l{12*s} {9*s} l{12*s} {-14*s} l{16*s} {30*s} Z" fill="#23232b" stroke="{INK}"/>' for x, y, s in ((486, 222, 1), (520, 262, 1.2), (500, 172, .8), (536, 200, .8))]
-rows = [n**(1/n) for n in range(1, 8)]
-ys = [392-46*i for i in range(7)]
-body += [line(96, y, 580, y, '#7f8fae', 1.4)+''.join(line(mark(m), y-4, mark(m), y+4, '#c9d3e6', 1.6) for m in (0, 1, 2)) for y in ys]
-body += [line(mark(1), 440, mark(1), 60, '#c9d3e6', 1.4, 'stroke-dasharray="5 7"')]
-body += [lamp(mark(m), y, 1.05) for m, y in zip(rows, ys, strict=True)]
-body += [text(mark(m), 414, str(m), 17, '#e9edf2') for m in (0, 1, 2)]
-body += [f'<path d="M{mark(1)-15} 462 V436 Q{mark(1)} 408 {mark(1)+15} 436 V462 Z" fill="{RED}" stroke="{PAPER}" stroke-width="1.6"/>']
-save('1-pool.svg', W, H, body, 'A pool from above with a weir on the left and a lock on the right, and seven lamps that go away from the lock and turn back to it')
-
-# 2: the debt after three days as blocks, and ten days with a line for each pair
-W, H = 640, 300
-u, x, h = 150, 26, .42                                                       # drawn for a daily part of 0.42
-body = [f'<rect x="{x}" y="{228-u}" width="{u*.62:.1f}" height="{u}" fill="{GOLD}" stroke="{INK}" stroke-width="1.6"/>', text(x+u*.31, 160, '1', 24)]
-x += u*.62+14
-for _ in range(3):
-    body += [f'<rect x="{x:.1f}" y="{228-u*h:.1f}" width="{u*.3:.1f}" height="{u*h:.1f}" fill="{BLUE}" opacity=".75" stroke="{INK}" stroke-width="1.2"/>', text(x+u*.15, 202, 'h', 19, PAPER)]
-    x += u*.3+5
-x += 9
-for _ in range(3):
-    body += [f'<rect x="{x:.1f}" y="{228-u*h*h:.1f}" width="{u*.2:.1f}" height="{u*h*h:.1f}" fill="{GREEN}" stroke="{INK}" stroke-width="1.2"/>', text(x+u*.1, 219, 'h²', 13, PAPER)]
-    x += u*.2+5
-x += 6
-body += [f'<rect x="{x:.1f}" y="{228-u*h**3:.1f}" width="14" height="{u*h**3:.1f}" fill="{RED}" stroke="{INK}" stroke-width="1.2"/>', text(x+8, 208, 'h³', 13, RED), line(20, 228, x+22, 228, INK, 2)]
-body += [text(26+u*.31, 256, '1', 17), text(26+u*.62+14+74, 256, '3 h', 17, BLUE), text(26+u*.62+14+165+45, 256, '3 h²', 17, GREEN), text(x+8, 256, 'h³', 17, RED)]
-cx, cy, r = 530, 148, 88
-dots = [(cx+r*cos(2*pi*i/10-pi/2), cy+r*sin(2*pi*i/10-pi/2)) for i in range(10)]
-body += [line(*(round(v, 1) for v in (*dots[i], *dots[j])), GREEN, 1.1) for i in range(10) for j in range(i)]+[f'<circle cx="{a:.1f}" cy="{b:.1f}" r="8" fill="{BLUE}" stroke="{INK}" stroke-width="1.4"/>' for a, b in dots]
-body += [text(cx, 284, '45', 20, GREEN)]
-save('2-pairs.svg', W, H, body, 'A large block for one crown, three blocks h, three small blocks h squared and a tiny one h cubed; ten points with a line for each pair')
-
-# 3: the four rows
-W, H = 640, 400
-X0, DX, N = 44, 29, 20
+PALSEV = ('officer', dict(coat='#e2b714', hair='#5a4632'))
+GREEN = '#2f6b5e'
+TEXT = {
+    'en': dict(t1='A cake that is halved each day', day='day', card='half of the rest', book='the little book',
+               t2='What is left of the cake and of the cheese', part='part left', days='days', cake='cake', cheese='cheese',
+               t3='Growth and the staircase with equal steps', amount='amount', real='real growth', stairs='equal steps',
+               t4='The roots of 1,000 go to 1', value='value', one='limit 1',
+               t5='The n-th root of n rises to n = 3 and then falls to 1', peak='largest, at n = 3',
+               t6='Five brackets and their ten pairs', bracket='bracket', pairs='10 pairs', h2='each pair gives h · h',
+               t7='The quotient of the square of n and the n-th power of 2', top='peak',
+               t8='A quotient that rises for a hundred terms and then falls to 0', ten='n = 10: almost 0', share='share of the peak', far='from here on almost 0',
+               t9='The road of tale 2.6',
+               road=[('the slow ones', '1/n and its family'), ('cake and cheese', 'powers of r'), ('roots', 'go to 1'),
+                     ('races', 'growth beats powers'), ('two tricks', 'first interest, pairs'), ('a lamp on a kite', 'the next tale')]),
+    'vi': dict(t1='Cái bánh mỗi ngày còn một nửa', day='ngày', card='một nửa chỗ còn lại', book='cuốn sổ nhỏ',
+               t2='Phần còn lại của bánh và của pho mát', part='phần còn lại', days='số ngày', cake='bánh', cheese='pho mát',
+               t3='Mức tăng thật và cầu thang có các bậc bằng nhau', amount='số tiền', real='mức tăng thật', stairs='bậc bằng nhau',
+               t4='Các căn của 1000 đi về 1', value='giá trị', one='giới hạn 1',
+               t5='Căn bậc n của n đi lên đến n = 3 rồi đi xuống về 1', peak='lớn nhất, ở n = 3',
+               t6='Năm ngoặc và mười đôi', bracket='ngoặc', pairs='10 đôi', h2='mỗi đôi cho h · h',
+               t7='Thương của bình phương n và lũy thừa bậc n của 2', top='đỉnh',
+               t8='Một thương đi lên suốt một trăm số hạng rồi về 0', ten='n = 10: gần 0', share='so với đỉnh', far='từ đây gần như bằng 0',
+               t9='Con đường của truyện 2.6',
+               road=[('bạn chậm chạp', '1/n và họ hàng'), ('bánh và pho mát', 'lũy thừa của r'), ('các căn bậc', 'đi về 1'),
+                     ('những cuộc đua', 'cấp số nhân thắng'), ('hai cái mẹo', 'lãi đầu tiên, các đôi'), ('đèn trên diều', 'truyện tiếp theo')]),
+}
 
 
-def yy(m):
-    return 360-m*105
+def cake(s, x, y, part, r=38):
+    """A cake from above; the part that is left is coloured."""
+    s.ring(x, y, r, colour=GREY)
+    if part == 1:
+        s.dot(x, y, INK, r + 1.5)
+        s.dot(x, y, '#f3dcc0', r)
+        s.dot(x, y, '#c2402e', 7)
+        return
+    a = 2 * pi * part
+    s.path(f'M{x} {y} L{x} {y - r} A{r} {r} 0 {int(a > pi)} 1 {x + r * sin(a):.2f} {y - r * cos(a):.2f} Z', '#f3dcc0', INK, 2)
 
 
-f = [(lambda n: .5**n, BLUE, 1), (lambda n: 100**(1/n), RED, 2), (lambda n: n**(1/n), INK, 3), (lambda n: n*n/2**n, GREEN, 4)]
-body = [f'<rect x="{X0}" y="{yy(1.1):.1f}" width="{DX*N+8}" height="{yy(.9)-yy(1.1):.1f}" fill="{LAMP}" opacity=".35"/>', f'<rect x="{X0}" y="{yy(.1):.1f}" width="{DX*N+8}" height="{yy(-.1)-yy(.1):.1f}" fill="{BLUE}" opacity=".2"/>']
-body += [line(X0, yy(m), X0+DX*N+8, yy(m), SOFT, 1.2)+text(X0-10, yy(m)+5, str(m), 14, INK, 'end') for m in (0, 1, 2, 3)]
-for g, c, k in f:
-    pts = [(X0+DX*n, yy(g(n))) for n in range(1, N+1) if g(n) < 3.3]
-    body += ['<polyline points="'+' '.join(f'{a:.1f},{b:.1f}' for a, b in pts)+f'" fill="none" stroke="{c}" stroke-width="1.6"/>']+[f'<circle cx="{a:.1f}" cy="{b:.1f}" r="4.6" fill="{c}"/>' for a, b in pts]
-    if k == 2:
-        body += [line(pts[0][0], pts[0][1], pts[0][0]-13, 4, c, 1.6, 'stroke-dasharray="4 4"')]
-body += [f'<circle cx="{a}" cy="{b:.1f}" r="12" fill="{PAPER}" stroke="{c}" stroke-width="1.8"/>'+text(a, b+5.5, s, 15, c) for a, b, s, c in ((X0+DX*2-2, yy(.25)+24, '1', BLUE), (X0+DX*5+24, yy(2.6), '2', RED), (X0+DX*7, yy(1.32)-24, '3', INK), (X0+DX*7+20, yy(.38)-20, '4', GREEN))]
-body += [text(X0+DX*n, 390, str(n), 13) for n in (1, 3, 5, 10, 15, 20)]
-save('3-four.svg', W, H, body, 'Four rows of points: two of them end in a strip at 1 and two of them in a strip at 0')
+def pipe(s, x, y, look=1):
+    s.line(x, y, x + 13 * look, y + 5, '#4a2f1e', 3)
+    s.rect(x + 13 * look - 4, y - 3, 9, 12, '#4a2f1e', r=2)
 
-# the play on paper
-W, H = 620, 210
-body, x = [], 30
-for w, c in ((52, GOLD), (52, BLUE), (23, GREEN), (8, RED)):
-    body.append(f'<rect x="{x}" y="40" width="{w*2.9:.0f}" height="46" fill="{c}" stroke="{INK}" stroke-width="1.6"/>')
-    x += w*2.9
-body += [line(548, 26, 548, 102, INK, 2.4, 'stroke-dasharray="6 5"')]
-body += [line(40, 160, 580, 160, INK, 2)]+[line(40+54*i, 153, 40+54*i, 167, INK, 1.4) for i in range(11)]+[f'<circle cx="{40+54*i}" cy="160" r="9" fill="{BLUE}" stroke="{INK}"/>' for i in range(10)]
-body += [f'<path d="M{40+54*i} 150 Q{40+54*(i+j)/2} {150-14*(j-i)} {40+54*j} 150" fill="none" stroke="{GREEN}" stroke-width="1.6"/>' for i, j in ((0, 1), (0, 2), (1, 2))]
-save('play-still.svg', W, H, body, 'A bar in four colours that has to reach a line, and ten days with bows between them')
+
+def axis(s, p, ns, name):
+    for n in ns:
+        s.text(p(n, 0)[0], p(0, 0)[1] + 21, str(n), size=14)
+    s.text(p(ns[-1], 0)[0] + 22, p(0, 0)[1] + 21, name, at='start', size=14)
+
+
+def draw(lang, t, num):
+    # 1: the cake on the first days
+    s = Sheet(700, 330)
+    s.rect(0, 0, 700, 330, '#f6efe2')
+    s.rect(0, 262, 700, 68, '#c9a27a')
+    s.add(kit.person('oliver', 70, 262, 1.2, 1, 20), kit.person(PALSEV, 630, 262, 1.25, -1, 35))
+    pipe(s, 617, 262 - 1.25 * 103, -1)
+    s.rect(564, 97, 20, 26, '#7a3b2e', INK, 1.5, 2)
+    s.text(574, 84, t['book'], size=15)
+    s.rect(130, 252, 420, 12, '#8a5a2b', INK, 1.5, 3)
+    for k in range(5):
+        x = 180 + k * 80
+        cake(s, x, 196, .5 ** k, 34)
+        s.text(x, 290, f"{t['day']} {k}", size=15, bold=True)
+        s.text(x, 313, '1' if k == 0 else f'1/{2 ** k}', size=15)
+    s.rect(200, 60, 200, 44, '#fff', INK, 1.5, 4)
+    s.text(300, 88, t['card'], bold=True)
+    s.line(300, 104, 206, 160, GREY, 1.5)
+    s.save('01', lang, t['t1'])
+
+    # 2: cake and cheese
+    s = Sheet(700, 320)
+    p = s.plane(60, 276, 27, (0, 20), (0, 1), grid=False, unit_y=210, names=('', t['part']), numbers=False)
+    for v in (.25, .5, .75, 1):
+        s.line(*p(0, v), *p(20, v), '#e0e0e0', 1)
+        s.text(50, p(0, v)[1] + 5, num(v), at='end', size=14)
+    for n in range(0, 21):
+        s.dot(*p(n, left(.5, n)), BLUE, 5.5)
+        x, y = p(n, left(.9, n))
+        s.rect(x - 5, y - 5, 10, 10, ORANGE)
+    s.text(*p(6.4, .62), t['cheese'], ORANGE, 'start', 16, True)
+    s.text(*p(3.4, .16), t['cake'], BLUE, 'start', 16, True)
+    axis(s, p, range(0, 21, 2), t['days'])
+    s.save('02', lang, t['t2'])
+
+    # 3: Bernoulli's staircase
+    s = Sheet(700, 350)
+    p = s.plane(60, 306, 60, (0, 8), (0, 6), grid=False, unit_y=43, names=('', t['amount']), numbers=False)
+    for v in range(1, 7):
+        s.line(*p(0, v), *p(8, v), '#e0e0e0', 1)
+        s.text(50, p(0, v)[1] + 5, str(v), at='end', size=14)
+    for n in range(0, 9):
+        real, low = (1.25) ** n, bound(.25, n)
+        s.line(*p(n, low), *p(n, real), GREY, 1.5, '4 4')
+        s.dot(*p(n, real), BLUE, 6)
+        s.line(p(n, 0)[0] - 30 * (n > 0), p(0, low)[1], p(n, 0)[0] + 30, p(0, low)[1], ORANGE, 3)
+        if n:
+            s.line(p(n, 0)[0] - 30, p(0, low)[1], p(n, 0)[0] - 30, p(0, low - .25)[1], ORANGE, 3)
+    s.text(p(8, 0)[0] + 38, p(0, 5.9)[1], t['real'], BLUE, 'start', 15, True)
+    s.text(p(8, 0)[0] + 38, p(0, 3)[1] + 5, t['stairs'], ORANGE, 'start', 15, True)
+    axis(s, p, range(0, 9), t['days'])
+    s.save('03', lang, t['t3'])
+
+    # 4: roots of 1,000
+    s = Sheet(700, 320)
+    p = s.plane(60, 276, 18.5, (0, 30), (0, 10), grid=False, unit_y=22, names=('', t['value']), numbers=False)
+    for v in (2, 4, 6, 8, 10):
+        s.line(*p(0, v), *p(30, v), '#e0e0e0', 1)
+    for v in (1, 2, 4, 6, 8, 10):
+        s.text(50, p(0, v)[1] + 5, str(v), at='end', size=14, bold=v == 1)
+    s.line(*p(0, 1), *p(30, 1), ORANGE, 2)
+    s.text(p(30, 1)[0] + 8, p(0, 1)[1] + 5, t['one'], ORANGE, 'start', 15, True)
+    for n in range(3, 31):
+        s.dot(*p(n, root(1000, n)), BLUE, 5)
+    for n, dx, dy in ((3, 14, 5), (10, 0, -14)):
+        x, y = p(n, root(1000, n))
+        s.text(x + dx, y + dy, f"n = {n}: {num(root(1000, n), 3 if n > 3 else 0)}", at='start', size=15)
+    axis(s, p, range(0, 31, 5), 'n')
+    s.save('04', lang, t['t4'])
+
+    # 5: the tug of war
+    s = Sheet(700, 320)
+    p = s.plane(60, 276, 18.5, (0, 30), (0, 5), grid=False, unit_y=42, names=('', t['value']), numbers=False)
+    for v in range(6):
+        if v:
+            s.line(*p(0, v), *p(30, v), '#e0e0e0', 1)
+        s.text(50, p(0, v)[1] + 5, num(1 + v / 10), at='end', size=14, bold=v == 0)
+    s.line(*p(0, 0), *p(30, 0), ORANGE, 2.5)
+    s.text(p(30, 0)[0] + 8, p(0, 0)[1] - 8, t['one'], ORANGE, 'start', 15, True)
+    for n in range(1, 31):
+        s.dot(*p(n, 10 * root(n, n) - 10), ORANGE if n == 3 else BLUE, 6)
+    s.text(p(3, 0)[0] + 14, p(0, 10 * root(3, 3) - 10)[1] - 6, t['peak'], at='start', size=15)
+    axis(s, p, range(0, 31, 5), 'n')
+    s.save('05', lang, t['t5'])
+
+    # 6: pairs of brackets
+    s = Sheet(700, 290)
+    spots = [(190 + 108 * sin(2 * pi * k / 5), 150 - 108 * cos(2 * pi * k / 5)) for k in range(5)]
+    for i in range(5):
+        for j in range(i):
+            chosen = (i, j) == (3, 1)
+            s.line(*spots[i], *spots[j], ORANGE if chosen else '#a9bccd', 5 if chosen else 2)
+    for k, (x, y) in enumerate(spots):
+        s.dot(x, y, INK, 18)
+        s.dot(x, y, SAND, 16)
+        s.text(x, y + 6, str(k + 1), bold=True)
+    for k in range(5):
+        x = 372 + k * 64
+        on = k in (1, 3)
+        s.rect(x - 30, 84, 60, 40, ORANGE if on else BLUE, INK, 1.5, 4, .3 if on else .1)
+        s.text(x, 110, '1 + h', bold=on)
+        s.text(x, 74, str(k + 1), size=14)
+        s.text(x, 150, 'h' if on else '1', ORANGE if on else INK, bold=on, size=18)
+    s.text(500, 190, t['h2'])
+    s.text(500, 222, t['pairs'], bold=True)
+    s.text(500, 40, t['bracket'], size=15)
+    s.save('06', lang, t['t6'])
+
+    # 7: n^2 against 2^n
+    s = Sheet(700, 300)
+    p = s.plane(60, 256, 44, (0, 12), (0, 1), grid=False, unit_y=170, names=('', t['value']), numbers=False)
+    for v in (.5, 1):
+        s.line(*p(0, v), *p(12.5, v), '#e0e0e0', 1)
+        s.text(50, p(0, v)[1] + 5, num(v), at='end', size=14)
+    for n in range(1, 13):
+        v = float(race(2, 2, n))
+        x, y = p(n, v)
+        s.rect(x - 14, y, 28, 170 * v, ORANGE if n == 3 else BLUE)
+        if n < 6 or n == 10:
+            s.text(x, y - 8, num(v, {3: 3, 10: 3, 5: 2}.get(n)), size=14)
+    axis(s, p, range(1, 13), 'n')
+    s.save('07', lang, t['t7'])
+
+    # 8: a hundred misleading terms
+    s = Sheet(700, 320)
+    p = s.plane(76, 266, 1.85, (0, 300), (0, 1), grid=False, step=400, unit_y=200, names=('', t['share']), numbers=False)
+    for v in (.5, 1):
+        s.line(*p(0, v), *p(300, v), '#e0e0e0', 1)
+        s.text(66, p(0, v)[1] + 5, f'{round(100 * v)}%', at='end', size=14)
+    s.text(66, p(0, 0)[1] + 5, '0%', at='end', size=14)
+    s.arrow(p(300, 0)[0] - 10, p(0, 0)[1], p(300, 0)[0] + 18, p(0, 0)[1], GREY, 1.5, head=8)
+    peak = race(10, 1.1, 105)
+    s.curve([p(n, float(race(10, 1.1, n) / peak)) for n in range(1, 301, 2)], BLUE, 3)
+    s.dot(*p(105, 1), ORANGE, 7)
+    s.text(p(105, 0)[0], p(0, 1)[1] - 13, f"{t['top']}: n = 105", bold=True)
+    s.dot(*p(10, 0), ORANGE, 6)
+    s.text(p(3, 0)[0], p(0, .66)[1], t['ten'], at='start', size=15)
+    s.line(p(10, 0)[0], p(0, .63)[1], p(10, 0)[0], p(0, .05)[1], GREY, 1.5)
+    s.text(p(228, 0)[0], p(0, .16)[1], t['far'], at='start', size=15)
+    axis(s, p, (0, 50, 100, 150, 200, 250, 300), 'n')
+    s.save('08', lang, t['t8'])
+
+    s = Sheet(700, 214)
+    s.road(t['road'])
+    s.save('09', lang, t['t9'])
+
+
+both(draw, TEXT)

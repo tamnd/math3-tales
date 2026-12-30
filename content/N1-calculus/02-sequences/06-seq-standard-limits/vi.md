@@ -1,228 +1,199 @@
 ---
 title: Cuốn sổ tay của hoa tiêu
+form: 2
+quote: "Cái bánh ấy họ chẳng bao giờ ăn hết. Cả nhà tôi sống nhờ chỗ còn lại."
+by: "Con chuột trong bếp của quán"
 ---
 
-::: sofar
-**Chuyện đã qua.** Thuyền thư đã lọt qua khe của thanh xà dù không còn đèn, và người làm được việc ấy là Oliver. Bây giờ ba con thuyền nằm trong một vũng nước, cuối vũng có hai cái cửa. Cửa ở vạch 1 là âu thuyền, cửa ở vạch 0 là đập tràn. Trước hai cửa có đèn. Cuốn sổ nhỏ của hoa tiêu vốn ghi rõ đèn dẫn về đâu. Nhưng một con sóng đã tràn vào, và cột cuối cùng đã chảy khỏi trang giấy.
+Cuốn sổ của bà Palsev đã rơi xuống sông bốn lần, và lúc này đang được hong trên bếp lò, giữa hai chiếc tất.
+
+Sổ chỉ to bằng bao diêm. Mỗi trang ghi vài dãy số, bên cạnh là chỗ mà dãy đi về. Đó là những láng giềng của bà trong sương mù: gặp một công thức lạ, bà tìm trong sổ hai người bạn cũ, mỗi bên một người. "Bốn trang là đủ cho hầu hết các kiểu thời tiết," bà nói. "Thêm trang thứ năm thì không đút vừa túi."
+
+Trên bàn có một cái bánh. Người ta lấy nĩa cắm vào bánh một tấm thẻ ghi nội quy của quán: *Mỗi ngày một khách. Khách ăn một nửa chỗ bánh đang có.* Khách hôm nay là Oliver, và cậu đọc tấm thẻ hai lần.
+
+![Hình 1. Cái bánh trong những ngày đầu. Mỗi ngày người ta ăn một nửa chỗ còn lại.](figs/01-vi.svg)
+
+## Trang một: những bạn chậm chạp
+
+Trang đầu dễ đọc, trừ một vết dầu cá. Trên cùng là $\frac1n$, ngọn đèn của buổi tối đầu tiên, dãy này dần tới 0. Bên dưới là $\frac1{n^2}$, $\frac1{n^3}$ và cứ như thế. Các dãy ấy nằm giữa 0 và $\frac1n$, nên định lý kẹp đưa tất cả về 0. Alice nhận ngay ra đàn ngỗng.
+
+Cuối trang là $\frac1{\sqrt n}$, và bên cạnh có ghi: *lười.* Muốn số này nhỏ hơn 0,01 thì phải chờ đến khi $n$ lớn hơn 10 000. Nhưng rồi cũng đến. Dãy nào ở trang này cũng là số một chia cho một thứ vượt qua mọi con số.
+
+## Trang hai: cái bánh
+
+Sau $n$ ngày, bánh còn lại $\left(\frac12\right)^n$. Lúc đầu bánh nặng một kilôgam. Sau mười ngày còn chừng một gam, sau hai mươi ngày còn chừng một miligam, phải ăn bằng nhíp. Chuyện dãy này dần tới 0 chẳng làm ai quanh bàn ngạc nhiên.
+
+Nhưng cạnh cái bánh có một tảng pho mát, và ở đây mỗi khách chỉ cắt một phần mười. Vậy mỗi ngày còn lại 0,9 của hôm trước. Pho mát có biến mất không? Người ta dễ nghĩ rằng ăn dè như thế thì chẳng bao giờ đi đến đâu.
+
+| Số ngày $n$ | 1 | 5 | 10 | 20 | 50 |
+|---|---|---|---|---|---|
+| Bánh $0{,}5^n$, làm tròn | 0,5 | 0,031 | 0,001 | 0,000001 | gần như không còn gì |
+| Pho mát $0{,}9^n$, làm tròn | 0,9 | 0,59 | 0,349 | 0,122 | 0,005 |
+
+![Hình 2. Phần còn lại của bánh và của pho mát. Pho mát chỉ cần nhiều thời gian hơn.](figs/02-vi.svg)
+
+Cái bảng thì đáng tin đấy. Nhưng có một lý do thì vẫn hơn, và lý do ấy phải dùng được cho cả 0,999. Bà Palsev lật mặt sau của trang. Nhìn một thứ lớn lên dễ hơn nhìn một thứ nhỏ đi, nên bà xét $\frac1{0{,}9}=\frac{10}9$. Số này hơn 1 một chút, cụ thể là $1+\frac19$. Vậy $\left(1+\frac19\right)^n$ lớn đến đâu?
+
+Hãy nghĩ đến tiền gửi ngân hàng. Lúc đầu có 1 đồng, và mỗi ngày được thêm một phần chín **số tiền đang có**. Trong đó lúc nào cũng có ít nhất 1 đồng ban đầu, nên mỗi ngày được thêm ít nhất $\frac19$. Sau $n$ ngày có ít nhất $1+\frac n9$. Thay $\frac19$ bằng một mức tăng $h$ bất kỳ, ta được
+
+$$(1+h)^n\ge1+nh.$$
+
+Đó là **bất đẳng thức Bernoulli**. Vế phải là tiền lãi mà chưa kể lãi của lãi. Vế này nhỏ hơn sự thật rất nhiều, nhưng là một láng giềng ở đúng bên.
+
+![Hình 3. Mức tăng h = 0,25. Số tiền thật không bao giờ thấp hơn cầu thang có các bậc bằng nhau.](figs/03-vi.svg)
+
+Mà cầu thang có các bậc bằng nhau thì vượt qua mọi con số, như chiếc bè đứt dây. Vì thế với tảng pho mát ta có
+
+$$0{,}9^n\le\frac1{1+\frac n9}=\frac9{9+n}.$$
+
+Vế phải dần tới 0, và pho mát bị kẹp ở giữa. Đến ngày 90, cận này hứa rằng còn không quá $\frac1{11}$. Sự thật là còn chưa đến một phần vạn. Cận khá thô, nhưng không cần đến bảng nào và đúng cho mọi ngày.
+
+Mẹo ấy dùng được cho mọi $r$ nằm giữa 0 và 1, vì khi đó $\frac1r$ bằng $1+h$ với một số dương $h$. Nếu $r$ âm, như $-0{,}9$, thì dấu đổi qua đổi lại, nhưng độ lớn vẫn dần tới 0. Còn bên ngoài thì sao?
+
+| $r$ | $r^n$ làm gì |
+|---|---|
+| giữa $-1$ và 1 | dần tới 0 |
+| 1 | mãi là 1 |
+| $-1$ | nhảy: $-1,1,-1,1$ |
+| lớn hơn 1 hoặc nhỏ hơn $-1$ | không bị chặn, theo Bernoulli |
+
+::: {.verse}
+**Nửa cái bánh**
+
+| Bà rằng: "Ăn nửa, nửa chừa."
+| Tôi ăn một nửa, ngủ trưa vẫn thèm.
+| Hôm sau một nửa ăn thêm,
+| Nửa còn để đó, nửa đêm chuột mò.
+|
+| Mười hôm, kính lúp soi dò,
+| Vụn còn một hạt, gọi to đàn gà.
+| Gà ăn một nửa, thật thà,
+| Nửa còn chừa lại làm quà cho anh.
 :::
 
-Mực dính vào mèo thì không ra được. Alice đã thử xà phòng, và kết quả là Euclid chỉ xanh đều hơn một chút. Nó đi đi lại lại trên bàn, mỗi bước để lại một dấu chân, và dấu nào cũng rõ hơn mọi thứ còn lại trong cột cuối cùng.
+## Trang ba: những căn bậc yên dần
 
-"Chỗ này trước đây ghi gì ạ?" Alice hỏi.
+Trang thứ ba có $\sqrt[n]{1000}$. Đó là số mà nhân $n$ lần với nhau thì được 1000. Với $n=3$, số ấy là 10. Với $n=10$ là khoảng 1,995, với $n=100$ khoảng 1,072, với $n=1000$ khoảng 1,007. Dãy đi về 1.
 
-"Ghi hàng đèn đi về đâu," bác Palsev nói.
+Bernoulli biết vì sao. Viết căn ấy thành $1+h$. Khi đó $1000=(1+h)^n\ge1+nh$, nên $h$ không quá $\frac{999}n$. Phải lên tới một nghìn trong $n$ bước, và khi có nhiều bước thì mỗi bước chỉ cần nhích một tí. Thay 1000 bằng một số cố định $c>0$ bất kỳ cũng vậy.
 
-"Vâng. Nhưng là về đâu?"
+![Hình 4. Các căn của 1000. Càng nhiều bước thì mỗi bước càng gần 1.](figs/04-vi.svg)
 
-"Tôi có học thuộc bao giờ đâu," bác Palsev nói. "Đã có sổ rồi mà."
+## Nửa dưới trang ba: trò kéo co
 
-Vũng nước sau thanh xà rất dài. Ba trăm sợi thừng treo ngang phía trên, sợi nọ sát sợi kia. Vạch ở đây là vạch lớn, từ vạch này sang vạch kia là hai mươi mét. Tận cuối vũng, một bức tường đứng giữa nước. Bên phải nó là lối vào âu, ở vạch 1. Bên trái nó là lối ra đập, ở vạch 0. Không phải đêm nào đèn cũng dẫn vào âu. Có đêm đèn treo cho người gác đập, vì bác ấy phải chèo chiếc thuyền đáy bằng xuống đập mà đục băng trên cửa cống. Những đêm ấy đèn dẫn đến chỗ người gác đập muốn đến, còn người khác thì chớ nên theo.
+Rồi Oliver nhìn thấy $\sqrt[n]{n}$. Cậu bật cười, vì lần này số dưới dấu căn cũng lớn lên. Dấu căn kéo xuống, còn $n$ ở bên trong kéo lên, và cậu đem một cái đĩa ra cược cho $n$. Những lần thử đầu tiên đứng về phía cậu.
 
-"Có bốn hàng," bác Palsev nói. "Mỗi đêm một hàng. Quy tắc thì vẫn còn đây, mấy vạch đầu cũng còn." Bác giơ trang giấy lại gần bếp lò.
+| $n$ | 1 | 2 | 3 | 4 | 5 | 10 | 100 | 1000 |
+|---|---|---|---|---|---|---|---|---|
+| $\sqrt[n]n$, làm tròn | 1 | 1,414 | 1,442 | 1,414 | 1,380 | 1,259 | 1,047 | 1,007 |
 
-| Hàng | Quy tắc cho sợi thừng $n$ | Mấy vạch đầu | Đi về |
-|---|---|---|---|
-| 1 | một nửa, rồi cứ bằng nửa ngọn trước | 0,5; 0,25; 0,13; 0,06; 0,03 | (xanh lè) |
-| 2 | căn bậc $n$ của 100 | 100; 10; 4,64; 3,16; 2,51 | (xanh lè) |
-| 3 | căn bậc $n$ của $n$ | 1; 1,41; 1,44; 1,41; 1,38 | (xanh lè) |
-| 4 | $n$ nhân $n$, rồi chia đôi $n$ lần | 0,5; 1; 1,13; 1; 0,78 | (xanh lè) |
+Đến 3 thì dãy còn đi lên. Sau đó dãy đi xuống, xuống mãi, về 1. Oliver đi rửa cái đĩa.
 
-"Căn bậc bảy của bảy là cái gì?" người thủy thủ cao thò đầu qua cửa khoang hỏi.
+![Hình 5. Dấu căn thắng. Giá trị lớn nhất ở n = 3, sau đó dãy đi xuống về phía 1.](figs/05-vi.svg)
 
-"Là con số mà lấy bảy lần nó nhân với nhau thì được bảy ạ," Alice nói.
+Bernoulli có chứng minh được không? Lại viết $\sqrt[n]n=1+h$. Bernoulli cho $n\ge1+nh$, tức là $h\le\frac{n-1}n$. Số này gần bằng 1 và chẳng giúp được gì. Bernoulli đã bỏ đi phần lãi của lãi, mà ở đây ta lại cần đúng phần ấy.
 
-"Tôi cũng định nói thế," người thủy thủ cao đáp.
+Vậy thì nhân hết ra. Trong $(1+h)^n$ có $n$ cặp ngoặc, và từ mỗi ngoặc ta lấy số 1 hoặc lấy $h$. Nếu lấy $h$ ở đúng hai ngoặc thì được $h^2$. Có bao nhiêu cách chọn **đôi** ngoặc thì có bấy nhiêu lần $h^2$: đó là $\frac{n(n-1)}2$. Năm ngoặc cho mười đôi.
 
-## Ngọn đèn thứ ba
+![Hình 6. Năm ngoặc và mười đôi. Mỗi đôi cho một h².](figs/06-vi.svg)
 
-Họ treo cái đèn lồng của thuyền chèo lên cột buồm thuyền thư, và chín giờ thì nhổ neo.
+Mọi phần còn lại đều dương, nên ta được phép bỏ đi:
 
-Ở sợi thừng thứ nhất, đèn treo ở vạch 1. Thế là tốt, vì vạch ấy nằm thẳng trước cửa âu. Ở sợi thứ hai, đèn treo ở 1,41. Ở sợi thứ ba, đèn treo ở 1,44, và từ đó nhìn sang phải thấy có gì đen đen, lởm chởm.
+$$n=(1+h)^n>\frac{n(n-1)}2\,h^2,\qquad\text{vậy}\qquad h^2<\frac2{n-1}.$$
 
-"Hàng ba," bác Palsev nói. "Sau vạch 2 là gì?"
+Bây giờ $h$ nhỏ hơn $\sqrt{\frac2{n-1}}$, và số này dần tới 0. Với $n=201$, ta biết $h$ nhỏ hơn 0,1. (Sự thật là khoảng 0,027.) Trò kéo co đã ngã ngũ, vì số đôi lớn lên cỡ $n^2$, một mình $n$ không chống lại được.
 
-"Đá," người thủy thủ thấp nói. Mùa hè bác ta sống ở quãng này.
+## Trang bốn: rùa thi với tiền lãi
 
-"Nó leo lên!" Oliver nói. "Một, rồi hơn, rồi hơn nữa. Mà phải thế thôi! Nó là căn của số sợi thừng, mà số ấy càng lúc càng lớn. Đến cuối là căn của tận ba trăm! Nó đưa mình rời khỏi âu để lao vào đá. Phải quay lại thôi."
+Trang cuối nói về những cuộc chạy đua. Một bên là lũy thừa như $n^2$, một bên là tăng theo cấp số nhân như $2^n$. Bên nào dẫn trước? Hãy nhìn thương $\frac{n^2}{2^n}$:
 
-"Ở đây tôi còn quay được," bác Palsev nói. "Đến sợi thứ mười là hết. Sau đấy nước khỏe hơn máy. Lúc ấy đèn đi đâu thì mình đi đấy."
+| $n$ | 1 | 2 | 3 | 4 | 5 | 10 | 20 |
+|---|---|---|---|---|---|---|---|
+| $\frac{n^2}{2^n}$ | 0,5 | 1 | 1,125 | 1 | khoảng 0,78 | khoảng 0,098 | khoảng 0,0004 |
 
-Bác đã lấy cái tẩu ra khỏi miệng. Chỉ khi nào hỏi thật bác mới làm thế.
+![Hình 7. Thương lúc đầu đi lên, và sau n = 3 thì cấp số nhân vượt lên.](figs/07-vi.svg)
 
-Ngọn đèn thứ tư hiện ra từ sương mù. Nó treo ở 1,41.
+Lần này lúc đầu dãy cũng đi sai hướng. Lý do cho đoạn cuối vẫn là mẹo đếm đôi, tiến thêm một bước. Trong $2^n=(1+1)^n$, mỗi lần ta chọn ba ngoặc. Có $\frac{n(n-1)(n-2)}6$ **bộ ba**, và số này lớn lên cỡ $n^3$. Vì thế $\frac{n^2}{2^n}$ chỉ còn cỡ $\frac{6}{n}$ là cùng, và dần tới 0. Nếu lũy thừa là $n^{10}$ thì mỗi lần chọn mười một ngoặc. Lúc nào cũng chọn nhiều hơn số mũ một ngoặc.
 
-"Mới có một ngọn," Oliver nói. "Thỉnh thoảng nó cũng thế." Nhưng cậu nói nhỏ hơn.
+Cái hướng sai ấy có thể kéo dài bao lâu? Bà Palsev có thêm một dòng cho câu hỏi này, gạch chân hẳn hoi: $\frac{n^{10}}{1{,}1^n}$. Ở $n=10$ thương này khoảng 4 tỉ. Ở $n=105$ là khoảng 7 triệu tỉ, và ai dừng lại ở đấy sẽ thề rằng dãy lớn lên mãi. Đó chính là đỉnh. Ở $n=1000$, thương chỉ còn khoảng 0,000000000004.
 
-![Hình 1. Vũng nước với hai cái cửa, và những ngọn đèn đầu tiên của hàng đèn đêm nay. Âu thuyền ở vạch 1, đập tràn ở vạch 0. Lúc đầu đèn đi sang phải, về phía đá.](figs/1-pool.svg)
+![Hình 8. Thương của lũy thừa mười và 1,1ⁿ, so với đỉnh ở n = 105. Một trăm số hạng đầu nói ngược với sự thật.](figs/08-vi.svg)
 
-"Cái gì đang kéo ngọn đèn này?" giáo sư hỏi. Ông cũng chưa bao giờ vào vũng này.
+Vậy một cái bảng có thể nói dối suốt một trăm dòng. Vì thế cuốn sổ ghi cả lý do.
 
-"Hai thứ ạ," Alice nói chậm rãi. "Con số trong căn cứ lớn dần. Nó kéo đèn lên. Còn bậc của căn thì cứ cao dần. Nó kéo đèn xuống." Cô nghĩ đến hai người thủy thủ với hai tấm ván. "Cả hai cùng kéo, và chẳng bên nào chịu thôi."
+## Dùng cuốn sổ thế nào
 
-"Thế bên nào thắng?"
+Hãy lấy $\frac{3\cdot2^n+n^2}{2^n+5}$. Người chạy khỏe nhất là $2^n$, nên ta chia cho số ấy:
 
-Câu hỏi nằm ở đấy, và chỉ còn sáu sợi thừng để trả lời. Số của sợi thừng lớn lên không ngừng. Căn thì muốn kéo về một. Theo bạn, ngọn đèn có trở lại 1 không, hay nó dừng ở đâu đó trước đấy, hay nó xuống tận 0, ra ngoài đập? Bạn có mấy vạch đầu. Chừng ấy không đủ, và bạn biết điều đó từ hôm thứ Hai rồi.
+$$\frac{3+\frac{n^2}{2^n}}{1+5\cdot\left(\frac12\right)^n}\to\frac{3+0}{1+0}=3.$$
 
-## Món nợ của ông em rể
+Trang bốn lo cho tử số, trang hai lo cho mẫu số, và các quy tắc của dây phơi làm nốt phần còn lại. Phần lớn các giới hạn được tìm ra như thế: tìm phần khỏe nhất, chia cho phần ấy, rồi gặp lại bạn cũ.
 
-"Nó không bao giờ xuống đến đập," Alice nói. "Ít ra thì cũng biết được một điều. Nếu đèn treo dưới vạch một thì em đang nhân một số nhỏ hơn một với chính nó. Càng nhân càng bé, chẳng đời nào được bảy. Vậy nó luôn ở trên một."
+## Con đường đã đi
 
-"Thế thì nó có thể dừng ở một phẩy ba," Oliver nói. "Mà ở một phẩy ba làm gì có cửa. Ở đấy là tường."
+![Hình 9. Bốn trang sổ, và hai cái mẹo dùng để chứng minh.](figs/09-vi.svg)
 
-Sợi thứ năm. 1,38. Cái máy ho khù khụ. Alice nhìn giỏ bánh mì mang theo từ quán trọ, rồi cô nghĩ đến ông em rể của bà chủ quán, người càng lúc càng gần đến ngày trả nợ.
+Bernoulli chỉ đếm phần lãi đầu tiên, và như thế là đủ cho lũy thừa và cho căn của một số cố định. Với $\sqrt[n]n$ và với các cuộc đua thì ta đếm đôi, đếm bộ ba hoặc nhiều hơn nữa. Còn những số hạng đầu thì không chứng minh được gì.
 
-"Ông ấy nợ bà một đồng vàng," cô nói. "Mỗi ngày nợ tăng thêm một phần nhất định. Phần ấy ngày nào cũng như nhau, nhưng là một phần của *tất cả* số đang nợ lúc đó. Sau $n$ ngày ông ấy nợ $n$ đồng. Hỏi phần ấy lớn bao nhiêu?"
-
-"Chuyện ấy thì dính gì đến cái đèn?" người thủy thủ cao hỏi.
-
-"Nó *chính là* cái đèn. Nếu đèn treo ở 1,38 thì cháu nhân với 1,38 năm lần là được năm. Số một là đồng vàng. Còn 0,38 là phần tăng thêm mỗi ngày." Cô đã viết rồi. "Cháu muốn biết phần ấy có thể cứ to mãi không. Cứ cho nó là một phần mười. Mỗi ngày một phần mười, trong một nghìn ngày."
-
-"Thế thì ông ấy nợ một đồng, cộng một nghìn cái một phần mười," Oliver nói. "Là một trăm lẻ một. Mà ông ấy *phải* nợ một nghìn cơ. Vậy một phần mười còn thiếu, phần ấy còn to hơn nữa được!"
-
-"Đấy là phần tăng của riêng đồng đầu tiên. Nhưng mỗi cái một phần mười lại cũng tăng thêm một phần mười. Cái thêm vào hôm thứ Hai thì thứ Ba lớn thêm. Rồi thứ Tư. Rồi thứ Năm." Cô chấm mỗi ngày một chấm, và bắt đầu nối các chấm với nhau. "Một phần trăm cho thứ Hai với thứ Ba. Một phần trăm cho thứ Hai với thứ Tư. Mỗi *cặp ngày* là một phần trăm! Một nghìn ngày thì có bao nhiêu cặp?"
-
-Sợi thứ bảy. 1,32.
-
-Oliver đếm như đếm những cái bắt tay. Mỗi ngày trong một nghìn ngày bắt tay 999 ngày kia, rồi lấy một nửa, vì cái bắt tay nào cũng bị đếm hai lần. "Bốn trăm chín mươi chín nghìn năm trăm," cậu nói, và cậu ngừng lại một chút. "Mỗi cặp một phần trăm. Gần *năm nghìn* đồng!"
-
-"Mà ông ấy chỉ nợ một nghìn," Alice nói. "Em còn chưa đếm đến bộ ba ngày đấy. Vậy không phải là một phần mười. Phải nhỏ hơn."
-
-"Thế nếu bảo là một phần trăm?"
-
-"Thì cần nhiều ngày hơn. Anh nói bao nhiêu cũng thế thôi! Số ngày tăng, mà số cặp ngày tăng *nhanh hơn nhiều*. Muốn cho ông ấy chỉ nợ mỗi ngày một đồng thì phần kia phải tan dần. Nó phải về không." Cô đặt bút chì xuống. "Ngọn đèn đi về một. Bác cứ đi thẳng ạ."
-
-![Hình 2. Món nợ sau ba ngày. Bên trái là đồng vàng, rồi đến ba ngày, rồi đến ba cặp ngày, và một mẩu nhỏ cho cả ba ngày cùng nhau. Bên phải, mỗi chấm là một ngày trong mười ngày, mỗi đoạn thẳng là một cặp. Có 45 cặp.](figs/2-pairs.svg)
-
-Sợi thứ chín. Bác Palsev nhìn tờ giấy có một nghìn ngày, rồi nhìn Oliver.
-
-"Cháu muốn quay lại cơ mà," bác nói.
-
-"Bây giờ cháu vẫn muốn," Oliver thật thà nói. "Nhưng cháu không tìm ra chỗ sai."
-
-Sợi thứ mười. Bác ngậm lại cái tẩu, và dòng nước cuốn họ đi.
-
-## Hai mét xê dịch
-
-Đèn quay về, nhưng chúng cứ thong thả. 1,26 ở sợi thứ 10. 1,16 ở sợi thứ 20. Cửa âu rộng bảy mét, thuyền rộng ba mét, vậy mỗi bên có hai mét để xê dịch. Hai mét là một phần mười của một vạch.
-
-"Từ sợi 202 trở đi mình ở gần hơn thế," Alice nói. "Em hứa đấy. Đến đó thì chỉ riêng các cặp ngày đã là quá nhiều."
-
-Đến sợi 39, Oliver đọc được 1,099. "Đã gần hơn *từ bây giờ* rồi đây này," cậu trách.
-
-"Em chỉ đếm các cặp thôi. Đếm cả bộ ba thì được sớm hơn. Nhưng em cần nó đúng, chứ không cần nó sát."
-
-Bên trái có cái gì to lắm bắt đầu thở. Đó là cái đập. Không ai nhìn thấy nó, nhưng sương mù ở bên ấy cứ dạt ra rồi dạt vào, và phía ấy lạnh hơn. Những ngọn đèn nối nhau đi dọc bức tường, lúc nào cũng hơi lệch sang phải, và mỗi lúc một ít hơn. Đến sợi 300 thì chỉ còn lệch ba mươi tám xăng-ti-mét. Rồi hai bên là đá ướt, tiếng máy bỗng to hẳn lên, và mặt nước phẳng như cái đĩa.
-
-Đó là âu thuyền.
-
-![Hình 3. Bốn hàng đèn trong cuốn sổ. Dải vàng là âu thuyền, dải xanh là đập tràn. Hàng 2 đi từ rất cao xuống. Hàng 3 và hàng 4 lúc đầu cùng leo lên, trông như hai chị em.](figs/3-four.svg)
-
-::: {.play #crown-debt}
-![](figs/play-still.svg)
-
-**Tìm phần tăng mỗi ngày.** Hãy chọn số ngày, rồi tìm xem mỗi ngày nợ phải tăng thêm phần bao nhiêu để cuối cùng món nợ vừa đúng. Thanh màu cho thấy món nợ từ đâu ra: từ đồng vàng đầu tiên, từ từng ngày, từ từng cặp ngày, và từ phần còn lại. Với nút thứ nhất, ông em rể nợ bằng đúng số ngày. Với nút thứ hai, món nợ luôn là một trăm. Trên giấy, hãy lấy mười ngày với phần tăng một phần mười rồi đếm các cặp.
-:::
+Sau trang bốn hóa ra vẫn còn một thứ. Đó là tấm bìa, và trên bìa có thêm một ngọn đèn, viết bằng bút chì. Bên cạnh không có con số nào, chỉ có một mũi tên chỉ lên trời và dòng chữ: *Tôi treo đèn này lên một cái diều.* Một ngọn đèn không đến gần chỗ nào cả thì đi về đâu?
 
 ## Bí mật toán học
 
-Đây là bốn giới hạn trong cuốn sổ. Ta sẽ còn gặp lại chúng nhiều lần.
+> **Bốn trang sổ.** Với $k=1,2,3,\ldots$ cố định và các số cố định $r$ và $c>0$:
+>
+> $$\frac1{n^k}\to0,\qquad r^n\to0\ \text{ nếu }|r|<1,$$
+>
+> $$\sqrt[n]c\to1,\qquad\sqrt[n]n\to1,$$
+>
+> $$\frac{n^k}{r^n}\to0\ \text{ nếu }r>1.$$
+>
+> **Bất đẳng thức Bernoulli.** Với $h\ge0$ và $n=1,2,3,\ldots$
+>
+> $$(1+h)^n\ge1+nh.$$
 
-- $r^n\to0$ nếu $|r|<1$.
-- $\sqrt[n]{c}\to1$ với mỗi số $c>0$ cố định.
-- $\sqrt[n]{n}\to1$.
-- $\dfrac{n^k}{r^n}\to0$ với mỗi $k$ cố định, nếu $r>1$.
+Cách đọc ký hiệu: $r^n$ là tích của $n$ số $r$. Căn $\sqrt[n]c$ là số dương mà lũy thừa bậc $n$ bằng $c$. Số $k$ đứng yên, còn $n$ chạy. Trong $n^k$ số chạy nằm ở dưới, trong $r^n$ số chạy nằm ở trên, và điều đó quyết định cuộc đua.
 
-Ở cả bốn, ta viết một số lớn hơn 1 thành $1+h$ rồi nhân ra. (Ở hàng thứ nhất, số ấy là $\frac1{|r|}$.) Với $h>0$ ta được
+**Chứng minh bất đẳng thức Bernoulli.** Với $n=1$, cả hai vế là $1+h$. Nếu bất đẳng thức đúng với $n$ thì nhân hai vế với $1+h$:
 
-$$(1+h)^n=1+nh+\frac{n(n-1)}{2}h^2+\dots$$
+$$(1+h)^{n+1}\ge(1+nh)(1+h)=1+(n+1)h+nh^2\ge1+(n+1)h.$$
 
-Mỗi ngày có một số hạng, mỗi cặp ngày có một số hạng, cứ thế. Mọi số hạng đều dương, nên muốn bỏ bớt bao nhiêu cũng được, chỉ cần viết dấu $\ge$.
+**Chứng minh cho** $r^n$. Với $r=0$ thì mọi số hạng bằng 0. Nếu không, viết $\frac1{|r|}=1+h$ với $h>0$. Khi đó $|r^n|=\frac1{(1+h)^n}\le\frac1{1+nh}<\frac1{nh}$, và số này dần tới 0.
 
-Với hai hàng đầu, chỉ cần từng ngày là đủ. Với hàng thứ ba thì không, và Oliver đã vướng chính ở chỗ này. Với $\sqrt[n]n=1+h$, các cặp ngày cho ta $n>\frac{n(n-1)}{2}h^2$, vậy
+**Chứng minh cho** $\sqrt[n]c$. Nếu $c\ge1$ thì căn bằng $1+h_n$ với $0\le h_n\le\frac{c-1}n\to0$. Nếu $c<1$ thì $\frac1c>1$, và $\sqrt[n]c$ là số một chia cho $\sqrt[n]{1/c}$, nên đi về $\frac11=1$.
 
-$$0<h<\sqrt{\frac{2}{n-1}}\;.$$
+**Chứng minh cho** $\frac{n^k}{r^n}$. Viết $r=1+h$. Lấy tất cả các tích có $k+1$ lần $h$, ta được, với $n>2k$,
 
-Vế phải đi về 0, vế trái là 0, và $h$ là con thuyền kẹp giữa hai thuyền. Với hàng cuối cùng, ta lấy các nhóm $k+1$ ngày. Số nhóm ấy lớn nhanh hơn $n^k$.
+$$r^n>\frac{n(n-1)\cdots(n-k)}{(k+1)!}\,h^{k+1}>\left(\frac n2\right)^{k+1}\frac{h^{k+1}}{(k+1)!},$$
 
-> Lũy thừa của $n$ thì lớn dần. Còn $r^n$ với $r>1$ rốt cuộc lớn nhanh hơn, dù lúc đầu bé đến đâu.
+vì mỗi thừa số trong $k+1$ thừa số đều lớn hơn $\frac n2$. Vậy $\frac{n^k}{r^n}$ nhỏ hơn một số cố định chia cho $n$. Ở đây $(k+1)!$ là $1\cdot2\cdots(k+1)$, số cách xếp thứ tự $k+1$ vật.
 
-"Rốt cuộc" có khi rất muộn. Mấy vạch đầu tiên chẳng chứng minh được gì ở đây, dù là lúc hàng 3 leo lên hay lúc hàng 4 leo lên.
+## Sổ tay của Alice
 
-## Câu đố
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| $r^n\to0$ khi $\lvert r\rvert<1$ | Nửa cái bánh, một phần mười pho mát | Thấy rằng cứ bớt đi một phần cố định thì cuối cùng sẽ hết |
+| Bất đẳng thức Bernoulli | Cầu thang có các bậc bằng nhau | Đổi sự tăng trưởng thành một láng giềng dễ tính |
+| $\sqrt[n]c\to1$ | Lên 1000 bằng nhiều bước nhỏ | Bỏ qua một thừa số cố định dưới dấu căn |
+| $\sqrt[n]n\to1$ | Trò kéo co | Biết rằng dấu căn khỏe hơn $n$ |
+| Các đôi ngoặc | Năm điểm và mười đoạn nối | Có thêm sức khi Bernoulli quá yếu |
+| $\frac{n^k}{r^n}\to0$ | Đỉnh ở 105, rồi gần như không còn gì | Biết ai thắng, mặc cho lúc đầu ra sao |
 
-1. Từ $n$ nào trở đi thì $0{,}9^n$ nhỏ hơn một phần trăm? Nếu chỉ dùng từng ngày, và dùng $\frac1{0{,}9}>1{,}1$, thì ta hứa được số nào?
-2. $\dfrac{2^n+3^n}{4^n}$ đi về đâu? Còn $\sqrt[n]{5n}$ đi về đâu?
-3. Dãy $\dfrac{n^{10}}{1{,}1^n}$ ở sợi thứ nhất là khoảng 0,9, và ở sợi thứ hai đã gấp khoảng 930 lần. Vậy mà nó đi về 0. Nó quay đầu ở đâu?
+## Thử nghĩ xem
 
-::: answers
-**1.** Từ 44 trở đi. Cách ước lượng kia nói $\left(\frac1{0{,}9}\right)^n>1+0{,}1\,n$. Số này ít nhất là 100 kể từ $n=990$. Muộn thật, nhưng đúng, và với giới hạn thì thế là đủ. **2.** Về 0, vì nó bằng $\left(\frac12\right)^n+\left(\frac34\right)^n$. Dãy thứ hai đi về 1, vì nó bằng $\sqrt[n]5\cdot\sqrt[n]n$, mà cả hai thừa số đều đi về 1. **3.** Từ sợi này sang sợi kế tiếp, nó được nhân với $\left(1+\frac1n\right)^{10}$ và chia cho 1,1. Chừng nào số trước còn lớn hơn thì dãy còn leo. Điều đó đúng đến hết $n=104$. Số hạng lớn nhất là số hạng thứ 105, và nó lớn hơn 7.000.000.000.000.000. Sau đó dãy đi xuống, và rốt cuộc xuống đến chẳng còn gì.
+1. Sau bao nhiêu ngày thì Bernoulli hứa rằng pho mát còn chưa đến 0,01? Thật ra thì từ ngày nào? (Hãy dùng máy tính bỏ túi.)
+2. Dãy $\sqrt[n]{5n}$ đi về đâu?
+3. Dãy $\frac{n^3+2^n}{3^n}$ đi về đâu?
+
+::: {.answers}
+**Lời giải.** 1. Cận $\frac9{9+n}$ nhỏ hơn 0,01 khi $n$ lớn hơn 891, tức là từ ngày 892. Thật ra thì đã đúng từ ngày 44: $0{,}9^{43}$ khoảng 0,0108 còn $0{,}9^{44}$ khoảng 0,0097. 2. Dãy bằng $\sqrt[n]5\cdot\sqrt[n]n$, cả hai phần đều đi về 1, nên dãy đi về 1. 3. Tách ra: $\frac{n^3}{3^n}+\left(\frac23\right)^n$. Trang bốn và trang hai đưa cả hai phần về 0, nên dãy dần tới 0.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Chẳng ai treo đèn trước cửa âu theo quy tắc căn bậc $n$ của $n$. Treo thẳng hàng thì tử tế hơn. Hàng 2 có ngọn đèn đầu tiên ở vạch 100, cách âu gần hai cây số, và bên cạnh nó trong sổ có ghi chú: *sau tiệm phô mai*. Cũng chẳng ngân hàng nào có một món nợ mà người ta định trước nó phải lớn đến đâu. Alice đã lật ngược câu hỏi. Cô không hỏi món nợ sẽ lớn đến đâu. Cô hỏi phần tăng mỗi ngày nhiều nhất được bao nhiêu để món nợ khỏi lớn quá. Cú lật ấy là tất cả cái khéo của chứng minh.
+**Cuốn sách chỉ còn lại lời khoe.** Omar Khayyam sống ở Ba Tư cách đây khoảng chín trăm năm. Ông nổi tiếng nhờ thơ, nhưng trong cuốn đại số của mình ông còn nhắc đến một công trình khác. Ở đó ông đã chỉ ra cách tìm căn bậc bốn, bậc năm, bậc sáu và cứ thế "đến độ dài bất kỳ". Ông nói thêm rằng việc này "trước nay chưa ai làm". Công trình ấy đã thất lạc. Các nhà sử học cho rằng ông đã dùng khai triển của $(1+h)^n$ thành mọi tích có thể có, đúng cái khai triển mà bà Palsev lấy ra các đôi.
 
-## Trên bến tàu
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Omar Khayyam", MacTutor History of Mathematics Archive, University of St Andrews.*
 
-Gần hai giờ sáng. Họ nằm trong âu thấp nhất, cánh cửa sau lưng đã đóng, và Alice đặt cuốn sổ trên đầu gối. Cô viết lại cột cuối cùng.
+**Cuộc đua làm cả một nước sợ.** Năm 1798, Thomas Malthus viết rằng dân số, nếu không bị kìm lại, tăng theo cấp số nhân, còn lương thực chỉ tăng theo cấp số cộng. Ông lấy nước Anh với 7 triệu dân và cho dân số tăng gấp đôi sau mỗi 25 năm: 14, 28, 56, 112 triệu. Với lương thực, ông chỉ cho thêm mỗi lần một lượng như nhau, đủ nuôi 14, 21, 28, 35 triệu người. Phần toán trong cuộc đua này là cầu thang của Bernoulli, và phần ấy đúng. Các giả thiết thì kém chắc chắn hơn. Từ đó đến nay mùa màng đã tăng nhanh hơn nhiều so với ông nghĩ, và ở nhiều nước các gia đình đã ít con hơn.
 
-"Hàng ba: *một*. Hàng hai cũng *một*. Đó là món nợ lúc nào cũng một trăm, và chỉ cần đếm từng ngày là đủ."
-
-"Hàng một thì ra đập," Oliver nói. "Một nửa, một nửa, lại một nửa. Hàng ấy là của người gác đập."
-
-"Thế hàng bốn?" bác Palsev hỏi. "Nó leo đến ngọn thứ ba rồi quay đầu. Y như hàng đêm nay."
-
-Đúng thật. Alice thấy lạnh cả bụng. 0,5; 1; 1,13; 1. Nếu ai chỉ thấy các ngọn từ thứ hai đến thứ tư, giữa sương mù và đang vội, thì rất dễ nhầm hàng nọ với hàng kia. "Hàng này cũng có hai bên kéo," cô nói. "$n$ nhân $n$ kéo nó lên. Nhưng việc chia đôi kéo mạnh hơn, và nó không dừng ở một đâu. Đến sợi thứ 20 thì chỉ còn cách đập tám mi-li-mét."
-
-Cô định viết số không. Nhưng ở đó đã có gì rồi. Euclid đã đi qua trang giấy, và trong cột cuối của hàng bốn là một dấu chân mèo tròn xoe, màu xanh. Cô nhìn nó một lúc, rồi để nguyên như thế.
-
-Ngoài kia hai người thủy thủ đang hát, khe khẽ, vì đã khuya lắm. Đó là bài hát bà chủ quán vẫn hát mỗi khi tính sổ.
-
-::: verse
-| Mỗi ngày thêm một chút thôi,
-| chút con con ấy, ai ngồi đếm chi.
-| Ngày sau ngày trước rủ đi
-| thành đôi thành cặp, nợ thì lớn nhanh.
-| Muốn cho nợ lớn hiền lành,
-| ngày bao nhiêu, nợ cũng thành bấy nhiêu,
-| chút kia phải bé thật nhiều,
-| càng lâu càng phải tiêu điều, về không.
-:::
-
-"Nhìn lên kia kìa," Oliver nói.
-
-Sương mù thủng một lỗ. Cạnh âu thuyền, một ngọn đồi vươn lên giữa đêm, và trên đồi có những ngọn đèn, ngọn này cao hơn ngọn kia. Bậc thứ nhất cao, bậc thứ hai thấp hơn, bậc thứ ba thấp hơn nữa. Cậu lấy ngón tay dò theo chúng. Lên cao nữa thì chúng đứng sát nhau đến mức chỉ còn là một sợi chỉ sáng.
-
-"Mỗi lần lên một ít hơn," cậu nói, vừa mệt lắm vừa chắc chắn lắm. "Vậy là chúng dừng ở đâu đó thôi. Ở trên kia, chỗ sợi chỉ ấy."
-
-Alice mở miệng định nói. Rồi cô nhớ đến sợi thừng thứ ba, và nhớ lúc ấy anh cũng chắc chắn đến thế nào, và cô để cho anh ngủ.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Người ấy là ai? · Những cái căn của người dựng lều**
-
-Omar Khayyam sinh năm 1048 ở Nishapur, xứ Ba Tư. Tên ông có nghĩa là "người làm lều". Nhiều người biết ông vì thơ. Nhưng ông còn đứng đầu một đài thiên văn suốt 18 năm, và viết một cuốn sách về đại số. Trong đó ông kể rằng người Ấn Độ biết tìm cạnh của hình vuông và hình lập phương, còn ông thì đi xa hơn. Ông đã chỉ ra cách tìm căn bậc bốn, bậc năm, bậc sáu, cứ thế đến bậc nào cũng được, "điều mà trước nay chưa ai làm". Tác phẩm viết về việc ấy đã thất lạc. Các nhà sử học cho rằng ông đã dùng chính cách khai triển mà Alice dùng, với từng ngày, từng cặp, rồi từng bộ ba.
-
-*Nguồn: "Omar Khayyam", MacTutor History of Mathematics, Đại học St Andrews.*
-:::
-
-::: card
-**Lời của chính họ · Quen sơ sơ với các con số**
-
-Năm 1798, Thomas Malthus in ở London một cuốn sách về dân số. Ông viết, đại ý: nếu không bị kìm lại, dân số tăng theo cấp số nhân, còn lương thực chỉ tăng theo cấp số cộng. Ai quen sơ sơ với các con số cũng thấy sức mạnh thứ nhất lớn đến mức nào so với sức mạnh thứ hai. Bên thứ nhất, ông muốn nói là cứ hai mươi lăm năm lại gấp đôi. Bên thứ hai là lần nào cũng thêm một lượng như nhau. Ông cho mỗi bên một thế kỷ. Bảy triệu người thành 112 triệu, còn lương thực đủ cho 35 triệu. Con số lương thực chỉ là ông phỏng đoán, và ông bảo đoán thế đã là cao. Nhưng gấp đôi rốt cuộc thắng những bước bằng nhau thì không phải là phỏng đoán.
-
-*Nguồn: Thomas Malthus, "An Essay on the Principle of Population", 1798, chương 1 và 2, Project Gutenberg.*
-:::
-
-::: links
-**Truyện sau:** 2.7, *Ngọn đèn đi mãi*. Những bậc đèn lên đồi mỗi lúc một thấp, và Oliver tin chắc chúng phải dừng ở đâu đó.
-
-**Quay lại:** 2.5, *Con thuyền kẹp giữa hai thuyền*. Ở đó một con thuyền tối bị kẹp, còn ở đây là phần tăng mỗi ngày của một món nợ.
-
-**Bưu thiếp từ ga S21** (Vũ hội hóa trang): *"Alice thân mến, ở vũ hội của chúng tôi ai cũng bắt tay tất cả mọi người. Có mười khách thì vui lắm. Có một nghìn khách thì đến bữa sáng vẫn chưa xong. Edmund & Sons, chi nhánh Mặt Nạ."*
-
-**Trong Math3 Handbook:** N1, mục 2.6, các mệnh đề `prop:geometric-sequence-limit`, `prop:seq-root-of-constant`, `prop:seq-nth-root-n` và `prop:seq-power-over-exp`.
-:::
+*Nguồn: T. R. Malthus, "An Essay on the Principle of Population", 1798, Project Gutenberg.*

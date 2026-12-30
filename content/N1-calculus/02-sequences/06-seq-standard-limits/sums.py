@@ -1,33 +1,59 @@
-"""Every number of N1 2.6 that a reader can check. Four rows of lamps, and a debt that grows on each day."""
+"""The numbers of tale 2.6: the little book of the pilot."""
 from fractions import Fraction as F
-from math import comb, floor
+from math import comb
 
 
-def root(n):
-    return n**(1/n)
+def left(r, n):
+    return r ** n
 
 
-assert [round(root(n), 2) for n in range(1, 8)] == [1, 1.41, 1.44, 1.41, 1.38, 1.35, 1.32]
-assert max(range(1, 5000), key=root) == 3 and all(root(n) > 1 for n in range(2, 5000)) and round((root(3)-1)*20, 1) == 8.8
-assert [float(F(1, 2)**n) for n in range(1, 6)] == [.5, .25, .125, .0625, .03125]
-assert [round(100**(1/n), 2) for n in range(1, 6)] == [100, 10, 4.64, 3.16, 2.51] and 99*20 == 1980
-assert [round(n*n/2**n, 2) for n in range(1, 7)] == [.5, 1, 1.12, 1, .78, .56] and 9/8 == 1.125 and round(100/2**10, 3) == .098
-assert round(400/2**20*20*1000) == 8                                         # rope 20 of the fourth row: eight millimetres from mark 0
-# the debt: on day n it is n crowns, and each day the same part comes on top
-assert [round((root(n)-1)*100, 1) for n in (2, 3, 10, 100, 1000)] == [41.4, 44.2, 25.9, 4.7, .7]
-assert comb(1000, 2) == 499500 and 499500/100 == 4995 and 1000/10 == 100      # a tenth a day for a thousand days
-assert comb(3, 2) == 3 and 1.1**3-1-.3-3*.01-.001 < 1e-12                     # start, three days, three pairs, one triple
-assert next(n for n in range(2, 999) if F(n*(n-1), 200) > n) == 202            # the pairs alone are too many from rope 202 on
-assert next(n for n in range(2, 999) if n*(n-1) == 200*n) == 201
-assert next(n for n in range(4, 999) if root(n) < 1.1) == 39 and all(root(n) < 1.1 for n in range(39, 5000)) and root(38) > 1.1
-assert .1*20 == 2 and round((root(300)-1)*20, 2) == .38 and round((root(202)-1)*20, 2) == .53
-assert round(100**(1/50), 3) == 1.096 and round(50**(1/50), 3) == 1.081
-assert floor(99/.1) == 990                                                    # the plain bound for the second row
-# the puzzles
-assert .9**44 < .01 < .9**43
-assert round(5000**(1/1000), 3) == 1.009 and (F(1, 2)**10+F(3, 4)**10) < F(6, 100)
-e = [n**10/1.1**n for n in range(1, 400)]
-assert e.index(max(e)) == 104 and round(e[1]/e[0]) == 931 and 7.2e15 < max(e) < 7.4e15
-assert 11**10/1.1**10 < 11**10 and (1+1/104)**10 > 1.1 > (1+1/105)**10
-# the card about Malthus: seven millions, and the food for them
-assert [7*2**k for k in range(5)] == [7, 14, 28, 56, 112] and [7*(1+k) for k in range(5)] == [7, 14, 21, 28, 35]
+def bound(h, n):  # Bernoulli: (1 + h)^n is at least this
+    return 1 + n * h
+
+
+def root(c, n):
+    return c ** (1 / n)
+
+
+def race(k, r, n):  # n^k against r^n
+    return F(n ** k) / F(r) ** n
+
+
+if __name__ == '__main__':
+    half, nine = F(1, 2), F(9, 10)
+    assert [left(half, n) for n in (1, 2, 5, 10)] == [half, F(1, 4), F(1, 32), F(1, 1024)]
+    assert 0.9 < 2 ** -20 * 1e6 < 1  # milligrams of a cake of one kilogram
+    assert [round(float(left(nine, n)), 3) for n in (1, 2, 5, 10, 20, 50)] == [0.9, 0.81, 0.59, 0.349, 0.122, 0.005]
+    assert [round(float(left(half, n)), 6) for n in (5, 10, 20)] == [0.03125, 0.000977, 0.000001]
+    # Bernoulli for the cheese: 10/9 = 1 + 1/9
+    assert 1 / nine == 1 + F(1, 9)
+    for h in (F(1, 9), F(1, 4), F(1), F(1, 10)):
+        assert all((1 + h) ** n >= bound(h, n) for n in range(1, 120))
+    assert all(left(nine, n) <= F(9, 9 + n) for n in range(1, 300))
+    assert F(9, 9 + 90) == F(1, 11) and left(nine, 90) < F(1, 10000)
+    assert (F(5, 4)) ** 8 > 5.9 and bound(F(1, 4), 8) == 3
+    # roots of 1,000
+    assert [round(root(1000, n), 4) for n in (1, 3, 10, 100, 1000)] == [1000, 10, 1.9953, 1.0715, 1.0069]
+    assert all(root(1000, n) - 1 <= 999 / n for n in range(1, 3000))
+    # roots of n
+    assert [round(root(n, n), 3) for n in (1, 2, 3, 4, 5, 10, 100, 1000)] == [1, 1.414, 1.442, 1.414, 1.38, 1.259, 1.047, 1.007]
+    assert max(range(1, 2000), key=lambda n: root(n, n)) == 3
+    assert all(root(n, n) - 1 <= (2 / (n - 1)) ** .5 for n in range(2, 3000))
+    assert (2 / 200) ** .5 == 0.1 and round(root(201, 201), 3) == 1.027
+    assert comb(5, 2) == 10
+    # n^2 against 2^n
+    assert [race(2, 2, n) for n in (1, 2, 3, 4, 5)] == [half, 1, F(9, 8), 1, F(25, 32)]
+    assert round(float(race(2, 2, 10)), 3) == 0.098 and round(float(race(2, 2, 20)), 5) == 0.00038
+    assert all(2 ** n >= comb(n, 3) for n in range(3, 200)) and comb(10, 3) == 120
+    # n^10 against 1.1^n
+    tenth = F(11, 10)
+    assert max(range(1, 2000), key=lambda n: race(10, tenth, n)) == 105
+    assert 3.8e9 < race(10, tenth, 10) < 3.9e9 and 7.2e15 < race(10, tenth, 105) < 7.4e15 and 4.0e-12 < race(10, tenth, 1000) < 4.1e-12
+    # question 1
+    assert left(nine, 44) < F(1, 100) < left(nine, 43) and F(9, 9 + 891) == F(1, 100)
+    # the example (3 * 2^n + n^2) / (2^n + 5)
+    assert [round((3 * 2 ** n + n * n) / (2 ** n + 5), 3) for n in (1, 5, 10, 20)] == [1, 3.27, 3.083, 3.0]
+    # the note on Malthus
+    assert [7 * 2 ** k for k in range(5)] == [7, 14, 28, 56, 112] and [7 * (k + 1) for k in range(5)] == [7, 14, 21, 28, 35]
+    assert 2 ** 9 == 512 and 2 ** 12 == 4096
+    print('ok')
