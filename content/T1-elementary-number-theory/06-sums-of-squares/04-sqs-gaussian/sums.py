@@ -1,43 +1,82 @@
-"""The numbers of T1 6.4: the houses of the town, the slanting horse, the main street, and one division in the Gaussian integers."""
+"""The numbers of T1 6.4: addresses a + bi, their product, division, and the primes among them."""
 
 
-def mul(a, b): return (a[0]*b[0]-a[1]*b[1], a[0]*b[1]+a[1]*b[0])
+def mul(z, w):
+    return z[0] * w[0] - z[1] * w[1], z[0] * w[1] + z[1] * w[0]
 
 
-def norm(a): return a[0]**2+a[1]**2
+def norm(z):
+    return z[0] ** 2 + z[1] ** 2
 
 
-R = range(-14, 15)
-TOWN = {(x, y): x*x+y*y for x in R for y in R}
-houses = sorted(set(TOWN.values()))
-assert [n for n in range(1, 23) if n not in houses] == [3, 6, 7, 11, 12, 14, 15, 19, 21, 22]
-assert [n for n in range(11) if n in houses] == [0, 1, 2, 4, 5, 8, 9, 10] and [n for n in range(20, 31) if n in houses] == [20, 25, 26, 29]
-# there are eight houses with the number 5 and none with 7, 11, 15, 21 or 28
-assert [list(TOWN.values()).count(n) for n in (5, 7, 11, 15, 21, 28)] == [8, 0, 0, 0, 0, 0]
-# a quarter turn, twice, is back
-I = (0, 1)
-assert mul(I, I) == (-1, 0) and mul(I, (2, 1)) == (-1, 2) and mul((0, -1), (2, 1)) == (1, -2)
-# two steps and one turned to the right: five blocks along the main street
-assert (2*2+1, 2*1-2) == (5, 0) == mul((2, 1), (2, -1)) and mul((3, 2), (3, -2)) == (13, 0) and mul((4, 1), (4, -1)) == (17, 0)
+def near(n, d):
+    """The whole number nearest to n/d."""
+    return (2 * n + d) // (2 * d)
 
 
-def walks(step, n):
-    """All places that the horse reaches with sums of its step and the turned ones."""
-    return {mul(step, (a, b)) for a in range(-n, n+1) for b in range(-n, n+1)}
+def divide(z, w):
+    """Quotient and remainder, with the corner of the tilted grid that is nearest to z."""
+    n, t = norm(w), mul(z, (w[0], -w[1]))
+    k = near(t[0], n), near(t[1], n)
+    m = mul(k, w)
+    return k, (z[0] - m[0], z[1] - m[1])
 
 
-# the horse comes to the main street only at the multiples of its number, and each house it visits has a multiple of it
-for s in ((1, 1), (2, 1), (3, 2), (4, 1)):
-    w = walks(s, 20)
-    assert min(x for x, y in w if y == 0 and x > 0) == norm(s) and all(TOWN.get(p, 0) % norm(s) == 0 for p in w)
-# who comes to 3? a step with a number that divides 9, so 1 or 9, because no house has the number 3
-hit = [s for s in TOWN if s != (0, 0) and any(mul(s, t) == (3, 0) for t in TOWN)]
-assert {norm(s) for s in hit} == {1, 9} and {norm(s) for s in TOWN if s != (0, 0) and any(mul(s, t) == (7, 0) for t in TOWN)} == {1, 49}
-assert (1, 2) in TOWN and {norm(s) for s in TOWN if s != (0, 0) and any(mul(s, t) == (5, 0) for t in TOWN)} == {1, 5, 25}
-# the numbers are multiplied
-assert all(norm(mul(a, b)) == norm(a)*norm(b) for a in list(TOWN)[::7] for b in list(TOWN)[::11])
-assert mul((2, 1), (3, 2)) == (4, 7) and norm((4, 7)) == 65 and mul((2, 1), (2, 1)) == (3, 4) and norm((3, 4)) == 25
-# the division: 13 = 3 (5 + i) + (-2 - 3i), and 5 + i = (-1 + i)(-2 - 3i)
-t = mul((3, 0), (5, 1))
-assert (t[0]-2, t[1]-3) == (13, 0) and mul((-1, 1), (-2, -3)) == (5, 1) and 5*5+1 == 26 and norm((-2, -3)) == 13
-print('T1 6.4 ok')
+def euclid(z, w):
+    """All steps of the algorithm of Euclid as (z, quotient, w, remainder)."""
+    out = []
+    while w != (0, 0):
+        k, r = divide(z, w)
+        out.append((z, k, w, r))
+        z, w = w, r
+    return out
+
+
+def is_prime(n):
+    return n > 1 and all(n % d for d in range(2, int(n ** .5) + 1))
+
+
+def gauss_prime(z):
+    a, b = abs(z[0]), abs(z[1])
+    return is_prime(a + b) and (a + b) % 4 == 3 if 0 in (a, b) else is_prime(norm(z))
+
+
+def splits(z):
+    """Is z a product of two addresses that are no units?  By trial."""
+    n = norm(z)
+    m = int(n ** .5) + 1
+    return any(1 < norm(w) < n and divide(z, w)[1] == (0, 0) for w in ((a, b) for a in range(-m, m + 1) for b in range(-m, m + 1)) if w != (0, 0))
+
+
+def root(p):
+    """A number a with a*a + 1 a multiple of p."""
+    return next(a for a in (pow(c, (p - 1) // 4, p) for c in range(2, p)) if (a * a + 1) % p == 0)
+
+
+TURNS = [(1, 0), (0, 1), (-1, 0), (0, -1)]
+
+if __name__ == '__main__':
+    assert [mul((2, 1), u) for u in TURNS] == [(2, 1), (-1, 2), (-2, -1), (1, -2)]
+    assert mul((2, 1), (3, 2)) == (4, 7) and mul((2, 1), (2, -1)) == (5, 0) and mul((1, 2), (1, -2)) == (5, 0)
+    assert mul((1, 1), (1, -1)) == (2, 0) and mul((0, -1), (1, 1)) == (1, -1)
+    assert mul((0, -1), (2, 1)) == (1, -2) and mul((0, 1), (2, -1)) == (1, 2)
+    assert mul((3, 2), (3, -2)) == (13, 0)
+    assert divide((5, 3), (2, 1)) == ((3, 0), (-1, 0)) and mul((5, 3), (2, -1)) == (13, 1)
+    assert euclid((13, 0), (5, 1)) == [((13, 0), (3, 0), (5, 1), (-2, -3)), ((5, 1), (-1, 1), (-2, -3), (0, 0))]
+    for a in range(-12, 13):
+        for b in range(-12, 13):
+            if norm((a, b)) > 1:
+                assert gauss_prime((a, b)) == (not splits((a, b)))
+                assert all(2 * norm(divide((x, y), (a, b))[1]) <= norm((a, b)) for x in range(-20, 21, 3) for y in range(-20, 21, 4))
+    assert sum(gauss_prime((a, b)) for a in range(-20, 21) for b in range(-20, 21) if norm((a, b)) < 400) == 316
+    good = [(mul(x, y)) for x in ((2, 1), (2, -1)) for y in ((3, 2), (3, -2))]
+    assert good == [(4, 7), (8, -1), (8, 1), (4, -7)] and len({mul(z, u) for z in good for u in TURNS}) == 16
+    assert mul((2, 1), (2, 1)) == (3, 4)
+    s = {a * a + 5 * b * b for a in range(-3, 4) for b in range(-3, 4)}
+    assert {1, 4, 9, 6} <= s and not {2, 3} & s
+    assert divide((3, 0), (2, 1)) == ((1, -1), (0, 1))
+    p, a = 1069, 249
+    assert is_prime(p) and root(p) == p - a and pow(2, 267, p) == p - a and a * a + 1 == 58 * p
+    assert [(k, r) for _, k, _, r in euclid((p, 0), (a, 1))] == [((4, 0), (73, -4)), ((3, 0), (30, 13)), ((2, -1), (0, 0))]
+    assert [norm(z) for z in ((p, 0), (a, 1), (73, -4), (30, 13))] == [1142761, 62002, 5345, 1069] and 30 ** 2 + 13 ** 2 == p
+    print('ok')
