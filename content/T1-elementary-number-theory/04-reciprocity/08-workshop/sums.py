@@ -49,6 +49,8 @@ if __name__ == '__main__':
             assert taps(q, p) == below + on and taps(p, q) == above + on
             if prime(p) and prime(q) and p != q:
                 assert (below % 2 == 0) == (q % p in squares(p)) and (above % 2 == 0) == (p % q in squares(q))
+    assert max((p - 1) * (q - 1) // 4 for p in range(3, 16, 2) for q in range(3, 16, 2) if p != q) == 42 == 7 * 6
+    assert 7 not in squares(11) and 11 % 7 in squares(7)
     assert walks(3, 13) == [(1, 0, 3), (2, 0, 6), (3, 0, 9), (4, 0, 12), (5, 1, 2), (6, 1, 5)]
     assert PLATE == [(2, 3, 0, False), (3, 2, 2, True), (4, 4, 3, True), (5, 3, 5, False), (6, 3, 6, False), (7, 3, 9, False)]
     assert all((mud(a, 13) % 2 == 0) == (a in squares(13)) for a in range(1, 13)) and 4 * 4 == 3 + 13

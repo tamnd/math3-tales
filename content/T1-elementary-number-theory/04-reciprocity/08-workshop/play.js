@@ -1,6 +1,6 @@
 // The play of the workshop: a field of beans between two dials, a thread, and a guess before it is stretched.
 Tales.start('rope-field', (box, lang) => {
-  const { el } = Tales, vi = lang === 'vi', INK = '#3b3a36', LOW = '#e08a2e', HIGH = '#2b6cb0', HIT = '#c8372d', NONE = '#e9e2d0';
+  const { el } = Tales, vi = lang === 'vi', INK = '#3b3a36', LOW = '#2b6cb0', HIGH = '#e08a2e', HIT = '#c8372d', NONE = '#e9e2d0';
   const MARKS = [3, 5, 7, 9, 11, 13, 15], n = [11, 7];
   let guess = null, right = 0, asked = 0;
   const gcd = (a, b) => b ? gcd(b, a % b) : a, even = k => k % 2 === 0;
@@ -47,7 +47,7 @@ Tales.start('rope-field', (box, lang) => {
   const button = (label, name, f) => el('button', { type: 'button', 'aria-label': name, onclick: f }, label);
   const marks = [el('strong', {}), el('strong', {})];
   // the two numbers stay different: an equal one is passed over
-  const turn = (i, d) => () => {
+  const step = (i, d) => () => {
     do n[i] = MARKS[(MARKS.indexOf(n[i]) + d + MARKS.length) % MARKS.length]; while (n[0] === n[1]);
     guess = null; show();
   };
@@ -59,9 +59,9 @@ Tales.start('rope-field', (box, lang) => {
   };
   const ask = [button(vi ? 'Cùng chẵn hoặc cùng lẻ' : 'Both even or both odd', vi ? 'Đoán: cùng chẵn hoặc cùng lẻ' : 'Guess: both even or both odd', bet(true)),
     button(vi ? 'Một chẵn một lẻ' : 'One of each', vi ? 'Đoán: một chẵn một lẻ' : 'Guess: one even and one odd', bet(false))];
-  const row = (i, words, less, more) => el('div', { class: 'row' }, el('span', {}, words), button('−', less, turn(i, -1)), marks[i], button('+', more, turn(i, 1)));
+  const row = (i, words, less, more) => el('div', { class: 'row' }, el('span', {}, words), button('−', less, step(i, -1)), marks[i], button('+', more, step(i, 1)));
   box.append(
-    el('p', {}, vi ? 'Đoán trước, rồi sợi chỉ mới căng. Hãy tìm một thửa ruộng mà sợi chỉ đi đúng qua giữa một hạt đậu.' : 'Guess first, and then the thread is stretched. Look for a field in which it runs exactly through the middle of a bean.'),
+    el('p', {}, vi ? 'Đoán trước, rồi sợi chỉ mới căng. Có những thửa ruộng xảy ra chuyện mà cái bảng không có.' : 'Guess first, and then the thread is stretched. In some of the fields something happens that is not in the table.'),
     svg, say, el('div', { class: 'row' }, ...ask),
     row(0, vi ? 'Mặt thứ nhất, số vạch:' : 'Marks on the first dial:', vi ? 'Mặt thứ nhất: bớt vạch' : 'First dial: fewer marks', vi ? 'Mặt thứ nhất: thêm vạch' : 'First dial: more marks'),
     row(1, vi ? 'Mặt thứ hai, số vạch:' : 'Marks on the second dial:', vi ? 'Mặt thứ hai: bớt vạch' : 'Second dial: fewer marks', vi ? 'Mặt thứ hai: thêm vạch' : 'Second dial: more marks'));

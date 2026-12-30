@@ -10,16 +10,16 @@ STONE, WOOD, THREAD, MUD, POT = '#efece4', '#c99a5f', '#8c2f39', '#8a6a45', '#5b
 TEXT = {
     'en': dict(
         morning='Good morning!', low='below: 9', high='above: 9', to='to the point (13, 7)', mud='mud', dry='dry', glass='a tap on the glass', walk='walk {}',
-        ruler='22.4 cm', straw='10 cm each', silent='five straws: back at the start', arch='four straws of the squares',
-        titles=['A kitchen table with a plate, a glass, a spoon, a bag of beans, straws and squared paper. Quennadom and Pirrakarr stand on both sides and say Good morning to each other. A pot stands on a stove at the back',
-                'A field of six columns and three rows of beans. The thread from the corner leaves nine orange beans below it and nine blue beans above it',
+        ruler='22.4 cm', straw='10 cm each', silent='five straws: back at the start', arch='four straws, 2 and 3 reversed',
+        titles=['A kitchen table with a plate with crumbs, a glass, a spoon, a bag of beans, straws, a half circle for angles and squared paper. Quennadom and Pirrakarr stand on both sides and say Good morning to each other. A pot stands on a stove at the back',
+                'A field of six columns and three rows of beans. The thread from the corner leaves nine blue beans below it and nine orange beans above it',
                 'A plate with thirteen places. The first four walks stop at 3, 6, 9 and 12, the last two at 2 and 5. The places 9 and 12 lie in the brown half',
                 'On the left five straws make a closed pentagon. On the right four straws make an arch over a ruler that shows 22.4 centimetres']),
     'vi': dict(
         morning='Chào buổi sáng!', low='phía dưới: 9', high='phía trên: 9', to='tới điểm (13, 7)', mud='bùn', dry='khô', glass='một tiếng gõ cốc', walk='chuyến {}',
-        ruler='22,4 cm', straw='mỗi ống 10 cm', silent='năm ống hút: về chỗ cũ', arch='bốn ống hút của số chính phương',
-        titles=['Cái bàn bếp có đĩa, cốc, thìa, túi đậu, ống hút và giấy kẻ ô. Bà Quennadom và ông Pirrakarr đứng hai bên, chào nhau buổi sáng. Phía sau có nồi đặt trên bếp',
-                'Thửa ruộng sáu cột ba hàng đậu. Sợi chỉ từ góc để lại chín hạt màu cam phía dưới và chín hạt màu xanh phía trên',
+        ruler='22,4 cm', straw='mỗi ống 10 cm', silent='năm ống hút: về chỗ cũ', arch='bốn ống hút, ống 2 và 3 bị đảo ngược',
+        titles=['Cái bàn bếp có đĩa với vụn bánh, cốc, thìa, túi đậu, ống hút, thước đo góc và giấy kẻ ô. Bà Quennadom và ông Pirrakarr đứng hai bên, chào nhau buổi sáng. Phía sau có nồi đặt trên bếp',
+                'Thửa ruộng sáu cột ba hàng đậu. Sợi chỉ từ góc để lại chín hạt màu xanh phía dưới và chín hạt màu cam phía trên',
                 'Cái đĩa có mười ba vị trí. Bốn chuyến đầu dừng ở 3, 6, 9 và 12, hai chuyến cuối dừng ở 2 và 5. Vị trí 9 và 12 nằm trong nửa màu nâu',
                 'Bên trái, năm ống hút khép thành ngũ giác. Bên phải, bốn ống hút xếp thành vòm cong trên cái thước chỉ 22,4 xentimét']),
 }
@@ -61,6 +61,11 @@ def table(t, num):
         s.line(197 - (y - 238) * .6, y, 271, y, '#b8c4cc', 1)
     s.ring(326, 240, 38, 10, INK, 1.6, '')
     s.add('<ellipse cx="326" cy="239" rx="36" ry="9" fill="#fff"/><ellipse cx="326" cy="240" rx="24" ry="5" fill="none" stroke="#aebac0" stroke-width="1.4"/>')
+    for k in range(13):
+        cx, cy = at(0, 0, 1, k, 13)
+        s.add(f'<circle cx="{326 + 30 * cx:.1f}" cy="{239.5 + 7 * cy:.1f}" r="1.7" fill="#a8713a"/>')
+    s.path('M262 254A17 14 0 0 1 296 254Z', '#f0d58a', INK, 1.4)
+    s.path('M272 254A7 6 0 0 1 286 254', stroke=INK, width=1)
     s.path('M380 206H406L402 244H384Z', '#d6e8ef', INK, 1.5, .85)
     for k, colour in enumerate((ORANGE, BLUE, '#6b8e3d')):
         s.line(214 + 9 * k, 226 - 3 * k, 282 + 9 * k, 222 - 3 * k, colour, 4)
@@ -91,13 +96,13 @@ def beans(t, num):
         for y in range(1, 4):
             low = 7 * x > 13 * y
             seen[low] += 1
-            bean(s, x0 + u * x, y0 - u * y, ORANGE if low else BLUE)
+            bean(s, x0 + u * x, y0 - u * y, BLUE if low else ORANGE)
     assert (seen[1], 0, seen[0]) == field(13, 7)
     s.line(x0, y0, x0 + 6.6 * u, y0 - 6.6 * u * 7 / 13, THREAD, 2.8)
     s.dot(x0, y0, THREAD, 5)
     s.text(x0 + 6.6 * u - 8, y0 - 6.6 * u * 7 / 13 - 12, t['to'], THREAD, size=15, italic=True)
-    s.text(642, y0 - .9 * u, t['low'], '#b5521b', size=16, bold=True)
-    s.text(38 + u, 22, t['high'], BLUE, size=16, bold=True)
+    s.text(636, y0 - .5 * u, t['low'], BLUE, size=16, bold=True)
+    s.text(38 + u, 22, t['high'], '#b5521b', size=16, bold=True)
     return s
 
 
@@ -137,10 +142,10 @@ def straws(t, num):
             s.arrow(x, y, nx, ny, colour, 5, head=11)
             x, y = nx, ny
         return x, y
-    x, y = lay(110, 216, 92, (0, 72, 144, 216, 288), ('#7d868b',) * 5)
-    assert abs(x - 110) + abs(y - 216) < 1e-6
-    s.dot(110, 216, INK, 5)
-    s.text(156, 276, t['silent'], size=16)
+    x, y = lay(84, 216, 112, (0, 72, 144, 216, 288), ('#7d868b',) * 5)
+    assert abs(x - 84) + abs(y - 216) < 1e-6
+    s.dot(84, 216, INK, 5)
+    s.text(140, 276, t['silent'], size=16)
     x, y = lay(376, 212, 112, (72, 36, -36, -72), (BLUE, ORANGE, ORANGE, BLUE))
     assert abs((x - 376) / 112 - 5 ** .5) < 1e-6
     s.rect(376, 218, x - 376, 24, '#f0d58a', INK, 1.4)
