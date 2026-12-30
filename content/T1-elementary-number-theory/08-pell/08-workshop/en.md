@@ -119,9 +119,9 @@ The first three need a pencil. For the last two you should also have something t
 
 ## The next door
 
-Towards noon a carpenter came up the hill, with a folding rule in one pocket and a pencil behind one ear. The barn needed a new door. "In my village there are no halves," said the carpenter. "If you saw a board through, you have two boards."
+Towards noon a carpenter came up the hill, a tall woman with a folding rule in her pocket and a pencil behind each ear. The barn needed a new door. "In my village there are no halves," she said. "If you saw a board through, you have two boards."
 
-There was also an order that caused trouble. Somebody has two square table tops with tiles on them, perhaps of different sizes. The tiles are to be enough for three equal square floors, with none left over and none missing. In letters this is $x^2+y^2=3z^2$, in whole numbers above zero.
+She also had an order that gave her trouble. Somebody has two square table tops with tiles on them, perhaps of different sizes. The tiles are to be enough for three equal square floors, with none left over and none missing. In letters this is $x^2+y^2=3z^2$, in whole numbers above zero.
 
 ![Figure 3. Two trials. One tile is missing, or one is left over.](figs/04-en.svg)
 

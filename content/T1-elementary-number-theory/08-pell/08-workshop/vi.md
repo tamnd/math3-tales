@@ -117,7 +117,7 @@ Ba câu đầu cần một cây bút chì. Đến hai câu cuối thì nên có 
 
 ## Cánh cửa tiếp theo
 
-Gần trưa, một bác thợ mộc lên đồi, túi áo có cây thước gấp, vành tai giắt cây bút chì. Nhà kho cần một cánh cửa mới. "Làng tôi không có nửa cái nào hết," bác nói. "Cưa đôi một tấm ván thì được hai tấm ván."
+Gần trưa, có bác thợ mộc lên đồi. Đó là một người phụ nữ cao lớn, túi áo có cây thước gấp, mỗi bên tai gài một cây bút chì. Nhà kho cần một cánh cửa mới. "Làng tôi không có nửa cái nào hết," bác nói. "Cưa đôi một tấm ván thì được hai tấm ván."
 
 Bác còn đang vướng một đơn hàng. Có người có hai mặt bàn vuông lát gạch, to nhỏ có thể khác nhau. Số gạch ấy phải lát vừa đủ ba cái sàn vuông bằng nhau, không thừa viên nào, cũng không thiếu viên nào. Viết bằng chữ thì đó là $x^2+y^2=3z^2$, với các số nguyên dương.
 
