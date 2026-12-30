@@ -7,7 +7,7 @@ LUNCH = ((3, 0), (4, 5))
 TURNED = ((5, 4), (0, 3))               # the lunch machine after a turn of 53.13 degrees to the right
 STALL = (10, .1)
 X, READ, GUESS = (1, 0), (10, .01), (1, .1)     # what goes in, what Oliver reads, what he says
-RATIOS = ((1, 1), (4, 2), (10, .1), (10, .0001))
+RATIOS = ((1, 1), (4, 2), (10, 1), (10, .1), (10, .0001))
 
 
 def go(m, p):
@@ -50,8 +50,9 @@ if __name__ == '__main__':
     assert go(((10, 0), (0, .1)), X) == (10, 0)
     assert all(isclose(READ[i] / STALL[i], GUESS[i]) for i in (0, 1))
     assert isclose((READ[1] / 10) * 100, GUESS[1] / 1) and isclose(READ[1] / 10, .001)
-    assert [round(a / b) for a, b in RATIOS] == [1, 2, 100, 100000]
-    assert [round(.001 * a / b, 6) for a, b in RATIOS] == [.001, .002, .1, 100]
+    assert [round(a / b) for a, b in RATIOS] == [1, 2, 10, 100, 100000]
+    assert [round(.001 * a / b, 6) for a, b in RATIOS] == [.001, .002, .01, .1, 100]
+    assert (4 + 3) ** 2 == 25 + 2 * 4 * 3 == 49 and isclose(.1 / 10, 1 / 100)
     assert isclose(.004 / 4, .001) and isclose(.004 / 2, .002)
     # the kind case: the arrow (0, 1), and the slip along the strong arm
     assert isclose(.0001 / .1, .001) and isclose(.0001 / 10, .00001)

@@ -3,23 +3,23 @@ title: Một cái đĩa, ba người nhận
 form: 2
 ---
 
-Ba người cùng đến nhận một cục đất sét, ai cũng chứng minh được đó là của mình.
+Ba người cùng đến nhận một cái đĩa đất sét, ai cũng chứng minh được đó là của mình.
 
-Đó là buổi sáng đầu tiên ở văn phòng mới của Oliver. Hội chợ vừa tan, cậu chuyển quầy trò chơi vào nhà kho gạch đỏ rồi treo lên một tấm bảng: TRẢ LẠI MỌI THỨ NHƯ CŨ. Trong góc kho có một cái máy ép cũ với bánh quay to tướng, ngày trước mua về để ép hoa khô. Cả kho chỉ có mỗi cỗ máy này là chưa từng bị ai phàn nàn. Đêm qua có ba khối đất sét bị đem ép. Sáng ra thành ba cái đĩa tròn giống hệt nhau, và Oliver xếp chúng lên kệ.
+Đó là buổi sáng đầu tiên ở văn phòng mới của Oliver. Hội chợ vừa tan, cậu chuyển quầy trò chơi vào nhà kho gạch đỏ rồi treo lên một tấm bảng: TRẢ LẠI MỌI THỨ NHƯ CŨ. Trong góc kho có một cái máy ép cũ với bánh quay to tướng, ngày trước mua về để ép hoa khô. Cả kho chỉ có mỗi cỗ máy này là chưa từng bị ai phàn nàn. Đêm qua có ai đó đem một khối đất sét ra ép. Sáng ra chỉ còn một cái đĩa tròn dẹt, và Oliver đặt lên kệ.
 
-Thầy giáo làng đòi lại quả cầu. Bác thợ mộc đòi lại khối trụ, to bằng quả cầu mà cao gấp đôi. Một cô bé đòi lại con quay có cái chân nhọn. Ai cũng đem bản vẽ của mình ướm lên đĩa để chứng minh là vừa, và lần nào cũng vừa khít.
+Thầy giáo làng bảo đó là quả cầu của thầy. Bác thợ mộc bảo đó là khối trụ của bác, to bằng quả cầu mà cao gấp đôi. Một cô bé bảo đó là con quay của em, có cái chân nhọn. Ai cũng mang theo bản vẽ nhìn từ trên xuống, và đặt lên đĩa thì cả ba bản vẽ đều vừa khít.
 
 ## Cái mà máy ép quên mất
 
-Mỗi điểm trong khối đất có ba con số. Hai số cho biết điểm ấy nằm ở đâu trên mặt bàn, số thứ ba là độ cao. Máy ép giữ hai số đầu và quên số thứ ba. Tấm biển của nó là
+Mỗi điểm trong khối đất có ba con số. Hai số cho biết điểm ấy nằm ở đâu trên mặt bàn, số thứ ba là độ cao. Máy ép giữ hai số đầu và quên số thứ ba. Máy ép thật thì đẩy đất lan ra hai bên. Máy này chỉ lấy chiều cao đi, đến khi không còn gì. Tấm biển của nó là
 
 $$P=\begin{pmatrix}1&0&0\\0&1&0\end{pmatrix}$$
 
 và máy biến $(x;y;z)$ thành $(x;y)$. Hướng thẳng đứng là không gian nghiệm của máy này, giống như gian đã nuốt chiếc ô bữa nọ.
 
-![Hình 1. Quả cầu, khối trụ và con quay lần lượt vào máy ép. Cả ba lần đều ra cùng một cái đĩa.](figs/01-vi.svg)
+![Hình 1. Quả cầu, khối trụ hay con quay, cho cái nào vào máy ép cũng ra cùng một cái đĩa.](figs/01-vi.svg)
 
-Oliver hứa sẽ làm một cỗ máy cho đường quay về. Nhưng máy ấy phải làm gì với cái đĩa? Nếu trả ra quả cầu thì bác thợ mộc giận dữ bỏ về. Nếu trả ra khối trụ thì cô bé khóc. Một cái đĩa đưa vào chỉ cho một câu trả lời, mà máy thì không biết ai trong ba người đang đứng trước mặt. Khéo tay đến mấy cũng vô ích, thay bánh răng tốt hơn cũng vô ích. Độ cao không nấp ở đâu trong cái đĩa. Độ cao đã mất rồi.
+Oliver hứa sẽ làm một cỗ máy cho đường quay về. Nhưng máy ấy phải làm gì với cái đĩa? Trả ra quả cầu thì có thể sai, vì biết đâu trước đó là khối trụ. Trả ra khối trụ thì cũng có thể sai, vì biết đâu trước đó là con quay. Một cái đĩa đưa vào chỉ cho một câu trả lời, mà cả ba trường hợp đều là cùng một cái đĩa. Thay bánh răng tốt hơn cũng vô ích. Trong cái đĩa không còn độ cao nữa.
 
 ::: {.verse}
 **Lời cái đĩa**
@@ -36,7 +36,7 @@ Oliver hứa sẽ làm một cỗ máy cho đường quay về. Nhưng máy ấy
 
 Oliver định trả cho mỗi người một vật cao vừa vừa. Giáo sư hỏi cái chiều cao vừa vừa ấy cậu lấy ở đâu ra. Oliver đành nhận là chẳng lấy ở đâu cả.
 
-Cỗ máy thật thà chỉ quay về đến chỗ còn nhìn thấy. Hãy nhớ lại ba cỗ máy trên bánh xe. Phép xoay thì lúc nào cũng xoay ngược lại được. Ở máy giữa, hướng nào bị kéo $5$ lần thì đem chia cho $5$, hướng nào bị kéo $2$ lần thì đem chia cho $2$. Riêng hướng bị nhân với $0$ thì không chia cho $0$ được, vì số nào nhân với $0$ cũng thành $0$, chọn số nào cũng có lý như nhau. Ở hướng ấy, máy thật thà gửi về số $0$. Đây không phải kết quả của một phép chia. Đây là một lựa chọn, có nghĩa là: từ hướng này tôi không mang về được gì.
+Cỗ máy thật thà chỉ quay về đến chỗ còn nhìn thấy. Hãy nhớ lại ba cỗ máy trên bánh xe. Phép xoay thì lúc nào cũng xoay ngược lại được. Ở máy giữa, hướng nào bị kéo $5$ lần thì đem chia cho $5$, hướng nào bị kéo $2$ lần thì đem chia cho $2$. Riêng hướng bị nhân với $0$ thì không chia cho $0$ được, vì số nào nhân với $0$ cũng thành $0$, chọn số nào cũng có lý như nhau. Ở hướng ấy, máy thật thà gửi về số $0$. Không ai tính ra số $0$ này. Người ta chọn như thế để nói rằng từ hướng ấy không mang về được gì.
 
 | Máy giữa kéo | Trên đường về nhân với | Vì sao |
 |---|---|---|
@@ -52,7 +52,7 @@ Chữ "giả" ở đây không có nghĩa là lừa dối. Chữ ấy nhắc r�
 
 ![Hình 2. Một máy giữa nhận ba số, trả hai số, và máy làm đường quay về thật thà.](figs/02-vi.svg)
 
-Bây giờ Oliver trả được món nợ ở hội chợ. Cỗ máy có tấm biển 3 0 / 4 0 đã cho ra $(3;4)$. Dọc theo cánh đi ra, mũi tên ấy dài $5$, chia cho $5$ còn $1$, đặt dọc theo cánh đi vào thì được $(1;0)$. Người khách sau rèm đã cho vào $(1;3)$. Vậy câu trả lời không phải mũi tên của khách. Nhưng đó là phần đã đi lọt qua máy, và trong những gì có thể biết được thì cậu không nói sai điều gì. Oliver đền nửa chiếc bánh gừng.
+Bây giờ Oliver trả được món nợ ở hội chợ. Cỗ máy có tấm biển 3 0 / 4 0 đã cho ra $(3;4)$. Dọc theo cánh đi ra, mũi tên ấy dài $5$, chia cho $5$ còn $1$, đặt dọc theo cánh đi vào thì được $(1;0)$. Người khách sau rèm đã cho vào $(1;3)$. Vậy câu trả lời không phải mũi tên của khách. Nhưng đó là phần đã đi lọt qua máy, còn hơn nữa thì không ai biết được. Oliver đền nửa chiếc bánh gừng.
 
 ![Hình 3. Mọi mũi tên có đầu nằm trên đường nét đứt đều cho ra (3; 4). Câu trả lời thật thà là mũi tên ngắn nhất.](figs/03-vi.svg)
 
@@ -73,11 +73,11 @@ Giả nghịch đảo trả lời $(3;3)$. Mọi đáp số khác đều là $(3
 
 ![Hình 4. Mọi cặp số có tổng bằng 6 nằm trên một đường thẳng. Mũi tên đến (3; 3) vuông góc với đường ấy.](figs/04-vi.svg)
 
-Như thế không có nghĩa là mỗi giỏ đúng ba quả. Có khi cả sáu quả nằm trong giỏ thứ nhất. Đáp số ngắn nhất chỉ là đáp số khiêm tốn, có ích ở những chỗ ta được quyền chọn. Ví dụ một cánh tay máy nhiều khớp có thể với tới cái cốc theo nhiều cách, và ta muốn các khớp cử động ít nhất. Còn nếu bạn biết thêm điều gì về hai cái giỏ thì hãy nói ra trước khi tính.
+Như thế không có nghĩa là mỗi giỏ đúng ba quả. Có khi cả sáu quả nằm trong giỏ thứ nhất. Đáp số ngắn nhất có ích ở những chỗ ta được quyền chọn. Ví dụ một cánh tay máy nhiều khớp có thể với tới cái cốc theo nhiều cách, và ta muốn các khớp cử động ít nhất. Còn nếu bạn biết thêm điều gì về hai cái giỏ thì hãy nói ra trước khi tính.
 
 ## Hai cái cân cãi nhau
 
-Cũng có khi ngược lại, chẳng có đáp số nào. Bác bán rau cân một quả lê nhỏ với hai quả lê to, cái cân chỉ $3$. Rồi bác lấy đúng gấp đôi, hai quả nhỏ với bốn quả to, đặt lên một cái cân khác, thì cân này chỉ $1$. Gọi $x$ là cân nặng của quả nhỏ, $y$ là cân nặng của quả to thì $x+2y=3$ và $2x+4y=1$. Trên đời không có quả lê nào như vậy.
+Cũng có khi ngược lại, chẳng có đáp số nào. Bác bán rau cân một quả lê nhỏ với hai quả lê to, cái cân chỉ $3$ kilôgam. Rồi bác lấy đúng gấp đôi, hai quả nhỏ với bốn quả to, đặt lên một cái cân khác, thì cân này chỉ $1$. Gọi $x$ là cân nặng của quả nhỏ, $y$ là cân nặng của quả to, tính bằng kilôgam, thì $x+2y=3$ và $2x+4y=1$. Trên đời không có quả lê nào như vậy.
 
 Tấm biển là 1 2 / 2 4, và những gì có thể đi ra từ đó đều nằm trên đường thẳng qua $(1;2)$. Hai cái cân lại nói $(3;1)$, một điểm nằm ngoài đường thẳng. Vậy ta đi đến điểm gần nhất trên đường thẳng, như ở chương 10, và đó là $(1;2)$.
 
@@ -89,7 +89,9 @@ Tấm biển là 1 2 / 2 4, và những gì có thể đi ra từ đó đều n�
 
 ![Hình 5. Số đo của hai cái cân nằm ngoài đường thẳng của những kết quả có thể có. Muốn đến đường thẳng ấy thật ngắn thì phải đi vuông góc.](figs/05-vi.svg)
 
-Nhưng $x+2y=1$ lại có cả một đường thẳng nghiệm, và trong số đó giả nghịch đảo lấy nghiệm ngắn nhất, $x=0{,}2$ và $y=0{,}4$. Hai việc này, giả nghịch đảo làm luôn một lượt. Phép xoay $U^{\mathsf T}$ tách số đo thành hai phần, một phần dọc theo $(1;2)$ và một phần vuông góc với hướng ấy. Phần vuông góc gặp số $0$ rồi biến mất, và đó chính là bước đi đến điểm gần nhất. Với bảng số này, $A^+$ chỉ là $A$ chia cho $25$, nên có thể tính tay để thử lại: $(1\cdot3+2\cdot1)/25=0{,}2$ và $(2\cdot3+4\cdot1)/25=0{,}4$.
+Nhưng $x+2y=1$ lại có cả một đường thẳng nghiệm, và trong số đó giả nghịch đảo lấy nghiệm ngắn nhất, $x=0{,}2$ và $y=0{,}4$. Hai việc này, giả nghịch đảo làm luôn một lượt. Phép xoay $U^{\mathsf T}$ tách số đo thành hai phần, một phần dọc theo $(1;2)$ và một phần vuông góc với hướng ấy. Phần vuông góc gặp số $0$ rồi biến mất, và đó chính là bước đi đến điểm gần nhất.
+
+Có thể tính tay để thử lại. Bảng 1 2 / 2 4 là cột $(1;2)$ nhân với hàng $(1;2)$, nên chỉ có một nhạc công. Cánh đi vào và cánh đi ra đều theo hướng $(1;2)$, mà $(1;2)$ dài $\sqrt5$, nên $\sigma=\sqrt5\cdot\sqrt5=5$ và $A=5\,\mathbf u\mathbf u^{\mathsf T}$. Trên đường về, số $5$ thành $1/5$, và $A^+=\frac15\,\mathbf u\mathbf u^{\mathsf T}$, tức là $A$ chia cho $25$. Tính ra $(1\cdot3+2\cdot1)/25=0{,}2$ và $(2\cdot3+4\cdot1)/25=0{,}4$. Có đường tắt này chỉ vì máy có một nhạc công, và cánh đi vào cũng là cánh đi ra. Với các bảng số khác thì phải dùng $V\Sigma^+U^{\mathsf T}$.
 
 ![Hình 6. Phía những quả lê có cả một đường thẳng các cặp cân nặng cùng cho (1; 2). Điểm gần gốc tọa độ nhất là (0,2; 0,4).](figs/06-vi.svg)
 
@@ -111,31 +113,29 @@ Quy tắc có hai bước: trước hết là gần nhất, sau đó là ngắn 
 
 ## Đi rồi về
 
-Thầy giáo hỏi: nếu đem cái đĩa vừa nhận về ép thêm lần nữa thì sao? Thì ra một cái đĩa, đường về lại cho một cái đĩa, cứ thế đến bữa tối. Độ cao đã mất rồi thì chẳng còn gì để mất thêm. Đi rồi về không giống như chưa từng đi, nhưng chỉ lần đầu mới có thay đổi. Ở chương 10, cỗ máy kiểu này gọi là phép chiếu. $A^+A$ chiếu vuông góc mọi mũi tên xuống không gian hàng, còn $AA^+$ chiếu vuông góc mọi số đo xuống không gian cột.
+Thầy giáo hỏi: nếu đem cái đĩa vừa nhận về ép thêm lần nữa thì sao? Thì ra một cái đĩa, và đường về lại cho một cái đĩa. Độ cao đã mất rồi thì chẳng còn gì để mất thêm. Đi rồi về có thể làm đồ vật thay đổi, nhưng chỉ ở lần đầu. Ở chương 10, cỗ máy kiểu này gọi là phép chiếu. $A^+A$ chiếu vuông góc mọi mũi tên xuống không gian hàng, còn $AA^+$ chiếu vuông góc mọi số đo xuống không gian cột.
 
 ![Hình 7. Đi rồi về một lần, quả cầu thành cái đĩa. Đi rồi về lần nữa thì không có gì khác.](figs/07-vi.svg)
 
-Có ai làm được một cỗ máy thật thà khác không? Không, nếu máy ấy phải theo đủ bốn luật. Đi, về rồi lại đi thì phải giống như đi một lần. Về, đi rồi lại về thì phải giống như về một lần. Và cả hai chuyến khứ hồi đều phải chiếu vuông góc, không được chiếu xiên.
-
-Cứ thử với hai cái cân. Số đo $(3;1)$ đi về rồi lại đi thì phải rơi đúng vào hình chiếu vuông góc là $(1;2)$. Theo luật thứ hai, đường về từ $(3;1)$ khi ấy cũng giống như đường về từ $(1;2)$. Vậy chỉ cần biết câu trả lời cho $(1;2)$. Cặp cân nặng $(1;0)$ cho ra $(1;2)$, cặp $(0{,}2;0{,}4)$ cũng thế, và còn nhiều cặp khác nữa. Chuyến khứ hồi kia phải chiếu vuông góc tất cả các cặp ấy xuống không gian hàng, ở đây là đường thẳng qua $(1;2)$ phía những quả lê, và chúng gặp nhau tại $(0{,}2;0{,}4)$. Chưa ai đóng máy mà câu trả lời đã được định sẵn. Với các tấm biển khác, lý do cũng như vậy.
+Có ai làm được một cỗ máy thật thà khác không? Không, nếu máy ấy phải theo đủ bốn luật. Đi, về rồi lại đi thì giống như đi một lần: $AA^+A=A$. Về, đi rồi lại về thì giống như về một lần: $A^+AA^+=A^+$. Và cả hai chuyến khứ hồi, $AA^+$ và $A^+A$, đều chiếu vuông góc, không chiếu xiên. Vì sao theo đủ bốn luật thì chỉ còn một máy, hãy đọc phần giải thích sau khung bên dưới.
 
 ## Một hạt bụi
 
 Buổi chiều, máy ép bị kẹt. Một hạt bụi chui vào dưới tấm ép, và từ lúc đó độ cao không còn bị nhân với $0$ mà bị nhân với $0{,}000001$. Oliver mừng lắm. Nói cho chặt chẽ thì không có gì bị mất nữa, chia được rồi.
 
-Cậu đo xem cái đĩa tiếp theo dày bao nhiêu, và cái thước lệch mất $0{,}01$. Trên đường về, độ lệch ấy bị chia cho $0{,}000001$. Quả cầu trả cho thầy giáo đáng lẽ rộng hai, cao hai, thì lại rộng hai, cao mười nghìn. Quả cầu thành ngọn núi, mà chỉ vì một ngón tay cái đặt lệch.
+Cậu đo xem cái đĩa tiếp theo dày bao nhiêu, và cái thước lệch mất $0{,}01$. Trên đường về, độ lệch ấy bị chia cho $0{,}000001$. Quả cầu trả cho thầy giáo đáng lẽ rộng hai, cao hai, thì lại rộng hai, cao mười nghìn. Cả ngọn núi ấy chỉ do một lần đo lệch.
 
-![Hình 8. Hệ số nhân trên đường về, ứng với từng lực kéo. Lực kéo càng gần 0 thì hệ số càng vọt lên không giới hạn, còn ở đúng số 0 thì hệ số bằng 0.](figs/08-vi.svg)
+![Hình 8. Hệ số nhân trên đường về, ứng với từng lực kéo. Lực kéo càng gần 0 thì hệ số càng vọt lên không giới hạn, còn ở đúng số 0 thì hệ số bằng 0. Trong hình, ngưỡng được vẽ lớn hơn thật rất nhiều để nhìn cho rõ.](figs/08-vi.svg)
 
-Lực kéo bằng $0$ thì vô hại, vì ta biết chắc điều đó. Lực kéo gần bằng $0$ mới là thứ hứa mà không giữ lời. Vì vậy, trước khi tính, người ta đặt một cái **ngưỡng**, lực nào ở dưới ngưỡng thì coi như bằng $0$. Thước chỉ đúng đến một phần nghìn thì đừng tin một lực kéo yếu hơn lực mạnh nhất cả nghìn lần. Làm thế ta mất một chút sự thật, tức là phần ít ỏi đã lọt qua được. Bù lại, ngọn núi biến mất.
+Vậy lực kéo gần bằng $0$ còn gây hại hơn lực kéo bằng $0$. Vì thế, trước khi tính, người ta đặt một cái **ngưỡng**, lực nào không vượt ngưỡng thì coi như bằng $0$. Ngưỡng cao bao nhiêu? Phải so với độ lệch khi đo. Thước chỉ đúng đến một phần nghìn thì đừng tin một lực kéo yếu hơn lực mạnh nhất cả nghìn lần, vì trên đường về độ lệch sẽ lớn bằng chính mũi tên. Ở máy ép, lực mạnh nhất là $1$, ngưỡng là $0{,}001$, và $0{,}000001$ còn thấp hơn ngưỡng nhiều. Làm thế ta mất một chút sự thật, tức là phần ít ỏi đã lọt qua được. Bù lại, ngọn núi biến mất.
 
 ## Con đường đã đi
 
 ![Hình 9. Đường đến một câu trả lời thật thà.](figs/09-vi.svg)
 
-Ba người chủ ra về, mỗi người cầm một cái đĩa và một mẩu giấy ghi "chưa rõ chiều cao". Oliver hạ tấm bảng cũ xuống, viết tấm mới: TRẢ LẠI NHỮNG GÌ CÒN BIẾT. Từ đó ít ai than phiền. Chỉ có cô bé là vui. Cô xuyên một cái que qua giữa đĩa, thế là lại có con quay.
+Oliver hạ tấm bảng cũ xuống, viết tấm mới: TRẢ LẠI NHỮNG GÌ CÒN BIẾT. Cậu trả cái đĩa vẫn là cái đĩa, kèm một mẩu giấy ghi "chưa rõ chiều cao". Chẳng ai nói được đĩa ấy là của ai, nên thầy giáo và bác thợ mộc nhường cho cô bé, vì chỉ mình em dùng được. Em xuyên một cái que qua giữa đĩa, thế là có con quay.
 
-Mèo Euclid nằm cuộn trên máy ép, và phải công nhận là bây giờ cái máy vừa ấm vừa có ích. Cô bé Alice vẫn nghĩ về cái ngưỡng. Họ đã vứt đi một lực kéo vì thấy quá nhỏ, và nhờ vậy mới thoát nạn. Nhưng số $1$ đứng cạnh số $20$ thì đâu phải hạt bụi, thế mà vẫn có lúc người ta muốn bỏ. Nếu được phép bỏ những thứ nhỏ thì bỏ đến đâu là vừa?
+Cô bé Alice vẫn nghĩ về cái ngưỡng. Họ đã vứt đi một lực kéo vì thấy quá nhỏ. Nhưng số $1$ đứng cạnh số $20$ thì đâu phải hạt bụi, thế mà vẫn có lúc người ta muốn bỏ. Nếu được phép bỏ những thứ nhỏ thì bỏ đến đâu là vừa?
 
 ## Bí mật toán học
 
@@ -150,6 +150,8 @@ Mèo Euclid nằm cuộn trên máy ép, và phải công nhận là bây giờ 
 > **Khi có ngưỡng** $\tau>0$: mỗi $\sigma_i\le\tau$ được coi là $0$.
 
 Ở đây $\mathbf b$ là số đo đọc được, $A\mathbf x$ là số đo đáng lẽ phải có nếu $\mathbf x$ đúng, và hai vạch đứng đo độ lệch giữa hai thứ ấy. Ký hiệu $\tau$ là chữ tau trong tiếng Hy Lạp. Luật thứ ba và thứ tư nói rằng chuyến khứ hồi vẫn như cũ khi đổi hàng thành cột. Với một phép chiếu, điều đó cũng có nghĩa là chiếu vuông góc.
+
+Vì sao chỉ có một ma trận như thế? Cứ thử với hai cái cân. Số đo $(3;1)$ đi về rồi lại đi. Theo luật thứ nhất và luật thứ ba, số đo ấy phải rơi đúng vào hình chiếu vuông góc là $(1;2)$. Theo luật thứ hai, đường về từ $(3;1)$ khi ấy cũng giống như đường về từ $(1;2)$. Vậy chỉ cần biết câu trả lời cho $(1;2)$. Cặp cân nặng $(1;0)$ cho ra $(1;2)$, cặp $(0{,}2;0{,}4)$ và mọi cặp khác trên đường thẳng ở Hình 6 cũng thế. Bây giờ cho các cặp ấy đi rồi về. Theo luật thứ tư, cặp nào cũng được chiếu vuông góc xuống đường thẳng qua gốc tọa độ và $(1;2)$ phía những quả lê, và chúng gặp nhau tại $(0{,}2;0{,}4)$. Vậy bốn luật không để lại lựa chọn nào khác. Với các bảng số khác, lý do cũng như vậy.
 
 ## Sổ tay của Alice
 
@@ -174,10 +176,10 @@ Mèo Euclid nằm cuộn trên máy ép, và phải công nhận là bây giờ 
 
 ## Ghi chú lịch sử
 
-**Bốn đẳng thức và một cầu thang không thể có.** Năm 1955, khi còn ở Cambridge, Roger Penrose công bố bốn đẳng thức này và chứng minh rằng mỗi ma trận có đúng một ma trận đi kèm thỏa mãn cả bốn. Một năm trước đó, nhân đại hội toán học ở Amsterdam, ông xem một triển lãm tranh in của M. C. Escher. Về sau ông cùng cha là Lionel viết về những vật không thể có thật, trong đó có một cầu thang lúc nào cũng đi lên, và Escher đã đưa nó vào một bức tranh. Năm 2020, Penrose nhận giải Nobel Vật lý cho công trình về lỗ đen. Từ lỗ đen cũng không có đường quay về, nhưng đó là một cỗ máy khác.
+**Bốn đẳng thức và một cầu thang không thể có.** Năm 1955, khi còn ở Cambridge, Roger Penrose công bố bốn đẳng thức này và chứng minh rằng mỗi ma trận có đúng một ma trận đi kèm thỏa mãn cả bốn. Một năm trước đó, nhân đại hội toán học ở Amsterdam, ông xem một triển lãm tranh in của M. C. Escher. Về sau ông cùng cha là Lionel viết về những vật không thể có thật, trong đó có một cầu thang lúc nào cũng đi lên, và Escher đã đưa nó vào một bức tranh. Năm 2020, Penrose nhận giải Nobel Vật lý cho công trình về lỗ đen. Từ lỗ đen cũng không có đường quay về.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Roger Penrose", MacTutor, Đại học St Andrews. Escher in The Palace, "Ascending and Descending", 2018.*
 
-**Hai cái tên và một chỗ nhầm.** Cỗ máy trong truyện này thường được gọi là giả nghịch đảo Moore-Penrose. Trong bài viết về lịch sử các giá trị kỳ dị, G. W. Stewart ghi hai năm bên cạnh cái tên ấy, 1920 cho E. H. Moore và 1955 cho Penrose, rồi giảng trong ba dòng cách tính: chỗ nào giá trị kỳ dị khác $0$ thì chia, chỗ nào bằng $0$ thì để $0$. Nhưng công thức in ngay sau đó lại đặt $U$ ở trước và $V^{\mathsf T}$ ở sau, như lúc đi vào. Trên đường về, hai máy ấy phải đổi chỗ. Người am tường đến thế còn nhầm được, nên mỗi lần quay về ta cứ nên nhắc lại: máy cuối phải làm ngược trước tiên.
+**Hai cái tên và một chỗ nhầm.** Cỗ máy trong truyện này thường được gọi là giả nghịch đảo Moore-Penrose. Trong bài viết về lịch sử các giá trị kỳ dị, G. W. Stewart ghi hai năm bên cạnh cái tên ấy, 1920 cho E. H. Moore và 1955 cho Penrose, rồi giảng trong ba dòng cách tính: chỗ nào giá trị kỳ dị khác $0$ thì chia, chỗ nào bằng $0$ thì để $0$. Nhưng công thức in ngay sau đó lại đặt $U$ ở trước và $V^{\mathsf T}$ ở sau, như lúc đi vào. Trên đường về, hai máy ấy phải đổi chỗ. Vì vậy lần nào cũng nên kiểm tra lại: máy cuối phải làm ngược trước tiên.
 
 *Nguồn: G. W. Stewart, "On the Early History of the Singular Value Decomposition", SIAM Review 35, 1993, trang 563.*

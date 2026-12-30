@@ -3,23 +3,23 @@ title: Three Owners for One Disc
 form: 2
 ---
 
-Three people came for the same lump of clay, and all three could prove that it was theirs.
+Three people came for the same disc of clay, and all three could prove that it was theirs.
 
-It was the first morning of Oliver's new office. After the fair he had carried his stall into the red shed and hung up a sign: EVERYTHING RETURNED AS IT WAS. In the corner stood an old press with a large wheel. It had been bought for drying flowers, and it was the only machine in the shed whose work nobody had ever complained about. During the night three pieces of clay had been pressed in it. In the morning there were three discs, all alike, and Oliver had put them on the shelf.
+It was the first morning of Oliver's new office. After the fair he had carried his stall into the red shed and hung up a sign: EVERYTHING RETURNED AS IT WAS. In the corner stood an old press with a large wheel. It had been bought for drying flowers, and it was the only machine in the shed whose work nobody had ever complained about. During the night somebody had pressed a piece of clay in it. In the morning there was one flat disc, and Oliver had put it on the shelf.
 
-The schoolmaster wanted his ball back. The carpenter wanted a cylinder, as wide as the ball and twice as high. A small girl wanted a spinning top with a point at the bottom. Each of them laid his plan on the disc to show that it fitted, and it did fit, each time, to a hair.
+The schoolmaster said that it was his ball. The carpenter said that it was his cylinder, as wide as the ball and twice as high. A small girl said that it was her spinning top, with a point at the bottom. Each of them had brought a plan, seen from above, and laid it on the disc. All three plans fitted.
 
 ## What the press forgets
 
-A point of the clay has three numbers. Two of them say where it lies on the table, and the third is its height. The press keeps the first two and forgets the third. Its plate is
+A point of the clay has three numbers. Two of them say where it lies on the table, and the third is its height. The press keeps the first two and forgets the third. A real press would push the clay to the sides. This one only takes the height away, until none is left. Its plate is
 
 $$P=\begin{pmatrix}1&0&0\\0&1&0\end{pmatrix}$$
 
 and it makes $(x,y,z)$ into $(x,y)$. The upright direction is its null space, the room of the lost umbrella.
 
-![Figure 1. A ball, a cylinder and a top go under the press. The same disc comes out three times.](figs/01-en.svg)
+![Figure 1. A ball, a cylinder or a top: whichever of them goes under the press, the same disc comes out.](figs/01-en.svg)
 
-Oliver promised to build a machine for the way back. But what should it do with the disc? If it makes a ball, the carpenter goes home angry. If it makes a cylinder, the girl cries. A machine gives one answer to one disc, and it cannot know which of the three people is standing in front of it. No cleverness helps here, and no better gears. The height is not hidden in the disc, it is simply not there.
+Oliver promised to build a machine for the way back. But what should it do with the disc? If it makes a ball, it may be wrong, because it was a cylinder. If it makes a cylinder, it may be wrong, because it was a top. A machine gives one answer to one disc, and the disc is the same in all three cases. Better gears do not help. The height is no longer in the disc.
 
 ::: {.verse}
 **The Disc Speaks**
@@ -39,7 +39,7 @@ Oliver promised to build a machine for the way back. But what should it do with 
 
 Oliver wanted to give everybody something of middling height. The professor asked him where he had got it from, and Oliver had to admit that he had got it from nowhere.
 
-An honest machine goes back only as far as it can see. Think of the three machines on wheels. The turns can always be turned back. In the middle machine, a direction that was pulled by $5$ is divided by $5$, and one that was pulled by $2$ is divided by $2$. Only a direction that was pulled by $0$ cannot be divided by $0$, since every number becomes $0$ when it is pulled like this, and all of them would be right. There the honest machine sends $0$. This is not the result of a division. It is a decision, and it means: from here I bring nothing back.
+An honest machine goes back only as far as it can see. Think of the three machines on wheels. The turns can always be turned back. In the middle machine, a direction that was pulled by $5$ is divided by $5$, and one that was pulled by $2$ is divided by $2$. Only a direction that was pulled by $0$ cannot be divided by $0$, since every number becomes $0$ when it is pulled like this, and all of them would be right. There the honest machine sends $0$. Nobody has calculated this $0$. It is chosen, and it means that from this direction nothing is brought back.
 
 | The middle machine pulls by | On the way back it multiplies by | Why |
 |---|---|---|
@@ -51,11 +51,11 @@ The new middle machine is written $\Sigma^+$, with a small plus sign. If $\Sigma
 
 $$A^+=V\,\Sigma^+\,U^{\mathsf T}$$
 
-"Pseudo" is Greek and means that something is not quite what it is called. If no singular value is $0$ and the table is square, there is nothing to be honest about, and $A^+$ is the ordinary inverse.
+"Pseudo" is Greek and means that something is not quite what it is called. If no singular value is $0$ and the table is square, nothing is lost, and $A^+$ is the ordinary inverse.
 
 ![Figure 2. A middle machine that takes three numbers and gives two, and its honest way back.](figs/02-en.svg)
 
-Now Oliver could pay his debt from the fair. The machine with the plate 3 0 / 4 0 had sent out $(3,4)$. That is $5$ along the arm that comes out, divided by $5$ it is $1$, and this goes along the arm that went in: $(1,0)$. The guest behind the curtain had put in $(1,3)$. So the answer was not what he had put in. But it was the part of it that had gone through the machine, and it was wrong in nothing that could be known. Oliver paid half a gingerbread heart.
+Now Oliver could pay his debt from the fair. The machine with the plate 3 0 / 4 0 had sent out $(3,4)$. That is $5$ along the arm that comes out, divided by $5$ it is $1$, and this goes along the arm that went in: $(1,0)$. The guest behind the curtain had put in $(1,3)$. So the answer was not what he had put in. But it was the part of it that had gone through the machine, and more cannot be known. Oliver paid half a gingerbread heart.
 
 ![Figure 3. All arrows that end on the dashed line come out as (3, 4). The honest answer is the shortest of them.](figs/03-en.svg)
 
@@ -76,11 +76,11 @@ The pseudoinverse says $(3,3)$. Every other answer is $(3,3)$ and something else
 
 ![Figure 4. All pairs with the sum 6 lie on a line. The arrow to (3, 3) meets this line at a right angle.](figs/04-en.svg)
 
-This does not mean that there are three apples in each basket. Perhaps there are six in the first one. The shortest answer is modest, and it is useful wherever one is free to choose, for instance when a jointed arm can reach a cup in many ways and should move as little as possible. If you know something more about the baskets, then say so before the sum begins.
+This does not mean that there are three apples in each basket. Perhaps there are six in the first one. The shortest answer is useful wherever one is free to choose, for instance when a jointed arm can reach a cup in many ways and should move as little as possible. If you know something more about the baskets, then say so before the sum begins.
 
 ## Two scales that quarrel
 
-It can also be the other way round, and there is no answer at all. The greengrocer weighed one small pear and two large ones, and the scale said $3$. Then he weighed two small ones and four large ones on another scale, exactly twice as much, and that scale said $1$. If $x$ is the weight of a small pear and $y$ of a large one, then $x+2y=3$ and $2x+4y=1$, and no pears in the world weigh that.
+It can also be the other way round, and there is no answer at all. The greengrocer weighed one small pear and two large ones, and the scale said $3$ kilograms. Then he weighed two small ones and four large ones on another scale, exactly twice as much, and that scale said $1$. If $x$ is the weight of a small pear in kilograms and $y$ of a large one, then $x+2y=3$ and $2x+4y=1$, and no pears in the world weigh that.
 
 The table is 1 2 / 2 4, and all that can come out of it lies on the line through $(1,2)$. The scales said $(3,1)$, which is beside the line. So one goes to the nearest place on the line, as in chapter 10, and that is $(1,2)$.
 
@@ -92,7 +92,9 @@ The table is 1 2 / 2 4, and all that can come out of it lies on the line through
 
 ![Figure 5. What the scales said lies beside the line of possible answers. The shortest way to the line meets it at a right angle.](figs/05-en.svg)
 
-But $x+2y=1$ again has a whole line of solutions, and among them the pseudoinverse takes the shortest, $x=0.2$ and $y=0.4$. Here it does so without being asked twice. The turn back $U^{\mathsf T}$ sorts what was read into two parts, the part along $(1,2)$ and the part beside it. The part beside it meets a $0$ and disappears, and this is the step to the nearest point. For this table $A^+$ is just $A$ divided by $25$, so one can check it by hand: $(1\cdot3+2\cdot1)/25=0.2$ and $(2\cdot3+4\cdot1)/25=0.4$.
+But $x+2y=1$ again has a whole line of solutions, and among them the pseudoinverse takes the shortest, $x=0.2$ and $y=0.4$. It does both steps at once. The turn back $U^{\mathsf T}$ sorts what was read into two parts, the part along $(1,2)$ and the part beside it. The part beside it meets a $0$ and disappears, and this is the step to the nearest point.
+
+One can check this by hand. The table 1 2 / 2 4 is the column $(1,2)$ times the row $(1,2)$, so it has one player only. Both arms have the direction $(1,2)$, and its length is $\sqrt5$, so $\sigma=\sqrt5\cdot\sqrt5=5$ and $A=5\,\mathbf u\mathbf u^{\mathsf T}$. On the way back the $5$ becomes $1/5$, and $A^+=\frac15\,\mathbf u\mathbf u^{\mathsf T}$, which is $A$ divided by $25$. That gives $(1\cdot3+2\cdot1)/25=0.2$ and $(2\cdot3+4\cdot1)/25=0.4$. Such a short way exists only because there is one player and the arm that goes in is also the arm that comes out. For other tables you need $V\Sigma^+U^{\mathsf T}$.
 
 ![Figure 6. On the side of the pears there is a line of weights that all give (1, 2). The nearest of them to the origin is (0.2, 0.4).](figs/06-en.svg)
 
@@ -107,38 +109,36 @@ So the rule has two steps, first the nearest, then the shortest. It is a fair ru
 |     Had not been weighed that day.
 |
 | So go as near as you can get,
-|     And if they stand in line,
-| The shortest answer of the set
-|     Will suit the pear just fine.
+|     And of the pairs in line
+| Take out the shortest of the set:
+|     That one will do just fine.
 :::
 
 ## There and back
 
-The schoolmaster asked what would happen if he pressed the returned disc a second time. A disc would come out, and the way back would give a disc, and so on until supper. Once the height is gone, nothing more is lost. There and back is not the same as having stayed at home, but it changes things only once. In chapter 10 a machine of this kind was called a projection. $A^+A$ throws every arrow straight down on the row space, and $AA^+$ throws every reading straight on the column space.
+The schoolmaster asked what would happen if he pressed the returned disc a second time. A disc would come out, and the way back would give a disc again. Once the height is gone, nothing more is lost. There and back can change a thing the first time, but not the second time. In chapter 10 a machine of this kind was called a projection. $A^+A$ throws every arrow straight down on the row space, and $AA^+$ throws every reading straight on the column space.
 
 ![Figure 7. There and back once makes a disc of the ball. There and back again changes nothing.](figs/07-en.svg)
 
-Could somebody else build another honest machine? No, if it obeys four laws. There, back and there again must be the same as there. Back, there and back again must be the same as back. And both round trips must throw straight, at a right angle, and not at a slant.
-
-Try it with the two scales. The reading $(3,1)$ goes back and there again, and it must land on its straight shadow, $(1,2)$. By the second law, the way back from $(3,1)$ is then the same as the way back from $(1,2)$. So the answer for $(1,2)$ is all that we need. The weights $(1,0)$ give $(1,2)$, and so do $(0.2,0.4)$ and many others. The other round trip must throw all of them straight on the row space, the line through $(1,2)$ on the side of the pears, and there they all meet in $(0.2,0.4)$. The answer is settled before anybody builds the machine. For other tables the reason is the same.
+Could somebody else build another honest machine? No, if it obeys four laws. There, back and there again is the same as there: $AA^+A=A$. Back, there and back again is the same as back: $A^+AA^+=A^+$. And both round trips, $AA^+$ and $A^+A$, throw straight, at a right angle, and not at a slant. Why these four leave only one machine, you can read after the box below.
 
 ## A speck of dust
 
 In the afternoon the press jammed. A speck of dust had got under the plate, and since then the height was no longer multiplied by $0$ but by $0.000001$. Oliver was delighted. Strictly speaking nothing was lost any more, and one could divide.
 
-He measured how thick the next disc was, and his ruler slipped by $0.01$. On the way back the slip was divided by $0.000001$, and the ball for the schoolmaster, which should have been two wide and two high, was two wide and ten thousand high. It was a mountain, and it consisted entirely of a slip of the thumb.
+He measured how thick the next disc was, and his ruler slipped by $0.01$. On the way back the slip was divided by $0.000001$, and the ball for the schoolmaster, which should have been two wide and two high, was two wide and ten thousand high. The whole mountain came from one slip.
 
-![Figure 8. The factor on the way back, for each pull. It grows without end near 0, and at 0 itself it is 0.](figs/08-en.svg)
+![Figure 8. The factor on the way back, for each pull. It grows without end near 0, and at 0 itself it is 0. The threshold is drawn far too large here, so that you can see it.](figs/08-en.svg)
 
-A pull of $0$ is harmless, because one knows about it. A pull of nearly $0$ promises something that it cannot keep. So one sets a **threshold** before one begins. What is below it counts as $0$. With a ruler that is right to one part in a thousand, it makes no sense to believe a pull that is a thousand times weaker than the strongest. One loses something true with this, namely the little that did come through. In return the mountain disappears.
+So a pull of nearly $0$ does more harm than a pull of $0$. That is why one sets a **threshold** before one begins. Each pull that is not above it counts as $0$. How high should it be? One compares it with the slips. With a ruler that is right to one part in a thousand, it makes no sense to believe a pull that is a thousand times weaker than the strongest, because on the way back the slip would then be as large as the arrow itself. In the press the strongest pull is $1$, the threshold is $0.001$, and $0.000001$ lies far below it. One loses something true with this, namely the little that did come through. In return the mountain disappears.
 
 ## The road so far
 
 ![Figure 9. The way to an honest answer.](figs/09-en.svg)
 
-The three owners each went home with a disc and a slip of paper on which stood "height unknown". Oliver took down his sign and wrote a new one, RETURNED AS FAR AS KNOWN, and complaints became rare. The girl was the only one who was pleased. She put a stick through the middle, and it was a top again.
+Oliver took down his sign and wrote a new one, RETURNED AS FAR AS KNOWN. He gave the disc back as a disc, with a slip of paper on which stood "height unknown". Nobody could say whose it was, and so the schoolmaster and the carpenter left it to the girl, who was the only one with a use for it. She put a stick through the middle and had a top.
 
-Euclid had lain down on the press, and one had to admit that it was now warm and useful. Alice was still thinking about the threshold. They had thrown away a pull because it was tiny. That had been a rescue. But a pull of $1$ beside a pull of $20$ is not a speck of dust, and one might be tempted all the same. If one may leave out small things, how much may one leave out?
+Alice was still thinking about the threshold. They had thrown away a pull because it was tiny. But a pull of $1$ beside a pull of $20$ is not a speck of dust, and one might be tempted all the same. If one may leave out small things, how much may one leave out?
 
 ## The mathematical secret
 
@@ -153,6 +153,8 @@ Euclid had lain down on the press, and one had to admit that it was now warm and
 > **With a threshold** $\tau>0$: each $\sigma_i\le\tau$ counts as $0$.
 
 Here $\mathbf b$ is what was read, $A\mathbf x$ is what should have been read if $\mathbf x$ were true, and the double lines measure the miss between them. The sign $\tau$ is the Greek letter tau. The third and the fourth law say that a round trip stays the same if you exchange rows and columns, and for a projection this is the same as throwing at a right angle.
+
+Why is there only one such matrix? Try it with the two scales. The reading $(3,1)$ goes back and there again. By the first and the third law it must land on its straight shadow, $(1,2)$. By the second law, the way back from $(3,1)$ is then the same as the way back from $(1,2)$. So we need only the answer for $(1,2)$. The weights $(1,0)$ give $(1,2)$, and so do $(0.2,0.4)$ and all other pairs on the line of Figure 6. Now send these pairs there and back. By the fourth law each falls straight on the line through the origin and $(1,2)$ on the side of the pears, and there they all meet in $(0.2,0.4)$. So the four laws leave no choice. For other tables the reason is the same.
 
 ## Alice's notebook
 
@@ -177,10 +179,10 @@ Here $\mathbf b$ is what was read, $A\mathbf x$ is what should have been read if
 
 ## History notes
 
-**Four laws and an impossible staircase.** Roger Penrose published the four equations in 1955, while he was at Cambridge, and showed that each matrix has exactly one partner that fulfils them all. A year before, at the congress of mathematicians in Amsterdam, he had seen an exhibition of the prints of M. C. Escher. With his father Lionel he then wrote about impossible objects, among them a staircase that always leads upwards, and Escher made a print of it. In 2020 Penrose received the Nobel Prize in Physics for his work on black holes. From a black hole there is no way back either, but that is another machine.
+**Four laws and an impossible staircase.** Roger Penrose published the four equations in 1955, while he was at Cambridge, and showed that each matrix has exactly one partner that fulfils them all. A year before, at the congress of mathematicians in Amsterdam, he had seen an exhibition of the prints of M. C. Escher. With his father Lionel he then wrote about impossible objects, among them a staircase that always leads upwards, and Escher made a print of it. In 2020 Penrose received the Nobel Prize in Physics for his work on black holes. From a black hole there is no way back either.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Roger Penrose", MacTutor, University of St Andrews. Escher in The Palace, "Ascending and Descending", 2018.*
 
-**Two names and a slip.** The machine of this tale is often called the Moore-Penrose pseudoinverse. In his history of the singular values, G. W. Stewart puts two years beside the name, 1920 for E. H. Moore and 1955 for Penrose, and explains in three lines how to calculate it: divide where the singular value is not $0$, and leave $0$ where it is. Then the printed formula puts $U$ in front and $V^{\mathsf T}$ behind, as on the way in. On the way back they must change places. If this can happen to a master of the subject, one may well say it to oneself again each time: the last machine is undone first.
+**Two names and a slip.** The machine of this tale is often called the Moore-Penrose pseudoinverse. In his history of the singular values, G. W. Stewart puts two years beside the name, 1920 for E. H. Moore and 1955 for Penrose, and explains in three lines how to calculate it: divide where the singular value is not $0$, and leave $0$ where it is. Then the printed formula puts $U$ in front and $V^{\mathsf T}$ behind, as on the way in. On the way back they must change places. So it is worth a check each time: the last machine is undone first.
 
 *Source: G. W. Stewart, "On the Early History of the Singular Value Decomposition", SIAM Review 35, 1993, page 563.*

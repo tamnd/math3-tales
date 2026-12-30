@@ -11,7 +11,7 @@ TEXT = {
         back='2 numbers in, 3 out', inn='can go in', out='comes out', honest='the shortest', baskets=('first basket', 'second basket'), sum6='sum 6', lost='lost direction', scales=('first scale', 'second scale'),
         can='can come out', said='the scales said', near='nearest', pears=('small pear', 'large pear'), gives='all give', once=['ball', 'disc', 'disc'], trip='there and back', nothing='height 0',
         pull='pull σ', factor='factor on the way back', limit='threshold', below='a pull to the left of this line counts as 0',
-        road=[('Look at the σ', 'which pulls are 0?'), ('Set a threshold', 'what is below it is 0'), ('Undo the pulls', '1/σ, and 0 for the rest'), ('Turn back', 'V Σ⁺ Uᵀ'), ('The answer', 'first nearest, then shortest')],
+        road=[('Look at the σ', 'which pulls are 0?'), ('Set a threshold', 'up to there σ counts as 0'), ('Divide', '1/σ, and 0 for the rest'), ('Build A⁺', 'V Σ⁺ Uᵀ'), ('The answer', 'first nearest, then shortest')],
         titles=['A ball, a cylinder and a spinning top with a point at the bottom, each under the press, and three times the same flat disc',
                 'The middle machine 5 0 0 / 0 2 0 and the way back with 1/5, 1/2 and a row of noughts',
                 'The arrows (1, 0), (1, 1) and (1, 3) end on one dashed line and all give (3, 4). The shortest is (1, 0)',
@@ -20,13 +20,13 @@ TEXT = {
                 'The line x + 2y = 1 and its point nearest to the origin, (0.2, 0.4)',
                 'A ball becomes a disc on the first round trip and stays a disc on the second',
                 'The curve 1/σ climbs near 0. At 0 stands a point with the value 0, and below the threshold the curve is cut off',
-                'Five boxes: look at the σ, set a threshold, undo the pulls, turn back, the answer']),
+                'Five boxes: look at the σ, set a threshold, divide, build A⁺, the answer']),
     'vi': dict(
         comma='; ', things=['quả cầu', 'khối trụ', 'con quay'], owners=['thầy giáo', 'bác thợ mộc', 'cô bé'], disc='cùng một cái đĩa', wide='vào 3 số, ra 2 số',
         back='vào 2 số, ra 3 số', inn='có thể đã đi vào', out='đi ra', honest='ngắn nhất', baskets=('giỏ thứ nhất', 'giỏ thứ hai'), sum6='tổng bằng 6', lost='hướng bị mất', scales=('cân thứ nhất', 'cân thứ hai'),
         can='có thể đi ra', said='hai cân đã chỉ', near='gần nhất', pears=('quả nhỏ', 'quả to'), gives='đều cho ra', once=['quả cầu', 'cái đĩa', 'cái đĩa'], trip='đi rồi về', nothing='độ cao 0',
         pull='lực kéo σ', factor='hệ số nhân trên đường về', limit='ngưỡng', below='lực kéo nằm bên trái đường này coi như 0',
-        road=[('Xem các σ', 'lực kéo nào bằng 0?'), ('Đặt ngưỡng', 'dưới ngưỡng coi như 0'), ('Trả lại lực kéo', '1/σ, còn lại là 0'), ('Xoay trở lại', 'V Σ⁺ Uᵀ'), ('Câu trả lời', 'gần nhất, rồi ngắn nhất')],
+        road=[('Xem các σ', 'lực kéo nào bằng 0?'), ('Đặt ngưỡng', 'không vượt thì coi như 0'), ('Chia', '1/σ, còn lại là 0'), ('Lắp A⁺', 'V Σ⁺ Uᵀ'), ('Câu trả lời', 'gần nhất, rồi ngắn nhất')],
         titles=['Quả cầu, khối trụ và con quay chân nhọn lần lượt nằm dưới máy ép, và ba lần ra cùng một cái đĩa dẹt',
                 'Máy giữa 5 0 0 / 0 2 0 và đường quay về với 1/5, 1/2 và một hàng số 0',
                 'Các mũi tên (1; 0), (1; 1) và (1; 3) có đầu trên cùng một đường nét đứt và đều cho ra (3; 4). Ngắn nhất là (1; 0)',
@@ -35,7 +35,7 @@ TEXT = {
                 'Đường thẳng x + 2y = 1 và điểm gần gốc tọa độ nhất trên đó, (0,2; 0,4)',
                 'Đi rồi về lần thứ nhất, quả cầu thành cái đĩa. Lần thứ hai, cái đĩa vẫn là cái đĩa',
                 'Đường cong 1/σ vọt lên khi gần 0. Ở số 0 có một điểm mang giá trị 0, và phần dưới ngưỡng bị cắt bỏ',
-                'Năm ô: xem các σ, đặt ngưỡng, trả lại lực kéo, xoay trở lại, câu trả lời']),
+                'Năm ô: xem các σ, đặt ngưỡng, chia, lắp A⁺, câu trả lời']),
 }
 
 
@@ -49,7 +49,7 @@ def square(s, p, q, cx, cy, d=12):
 
 
 def clay(s, kind, x, y, r):
-    """A piece of clay that stands on the line y: the ball, the cylinder, the top or the flat disc."""
+    """A piece of clay that stands on the line y: the ball, the cylinder, the top or the disc of height 0."""
     if kind == 0:
         s.path(f'M{x - r} {y - r}a{r} {r} 0 1 0 {2 * r} 0a{r} {r} 0 1 0 {-2 * r} 0z', DOUGH, CRUST)
         s.path(f'M{x - r} {y - r}a{r} {r * .3} 0 0 0 {2 * r} 0', 'none', CRUST, 1.2)
@@ -62,9 +62,7 @@ def clay(s, kind, x, y, r):
         s.path(f'M{x - r} {y - 1.2 * r}L{x} {y}L{x + r} {y - 1.2 * r}a{r} {e} 0 1 0 {-2 * r} 0a{r} {e} 0 0 0 {2 * r} 0', DOUGH, CRUST)
         s.line(x, y - 1.2 * r, x, y - 2.1 * r, CRUST, 5)
     else:
-        e = r * .3
-        s.path(f'M{x - r} {y - e - 4}v4a{r} {e} 0 0 0 {2 * r} 0v-4', DOUGH, CRUST)
-        s.path(f'M{x - r} {y - e - 4}a{r} {e} 0 1 0 {2 * r} 0a{r} {e} 0 1 0 {-2 * r} 0z', DOUGH, CRUST)
+        s.path(f'M{x - r} {y - r * .3}a{r} {r * .3} 0 1 0 {2 * r} 0a{r} {r * .3} 0 1 0 {-2 * r} 0z', DOUGH, CRUST)
 
 
 def press(t, num):
@@ -143,8 +141,8 @@ def apples(t, num):
 
 
 def scales(t, num):
-    s = Sheet(700, 400)
-    p = s.plane(190, 370, 50, (0, 4), (0, 6), names=t['scales'], num=num)
+    s = Sheet(700, 462)
+    p = s.plane(190, 430, 60, (0, 4), (0, 6), names=t['scales'], num=num)
     s.line(*p(0, 0), *p(3.2, 6.4), ORANGE, 4)
     s.text(p(3.2, 6.4)[0] + 12, p(3.2, 6.4)[1] + 14, t['can'], at='start', size=15)
     s.arrow(*p(*READ), *p(*NEAREST), BLUE, 3.5)
@@ -156,11 +154,11 @@ def scales(t, num):
     s.dot(*p(*NEAREST), ORANGE, 8)
     s.text(p(*READ)[0] + 14, p(*READ)[1] + 5, f"{point(t, num, READ)}  {t['said']}", at='start', bold=True)
     s.text(p(3, 6)[0] + 14, p(3, 6)[1] + 26, point(t, num, (3, 6)), at='start')
-    s.text(*p(1.32, 2.12), f"{point(t, num, (1, 2))}  {t['near']}", at='start', bold=True)
+    s.text(*p(1.32, 2.12), f"{point(t, num, (1, 2))}  {t['near']}", at='start', bold=True, size=14)
     s.text(*p(.55, .58), point(t, num, (.5, 1)), at='start')
     s.text(*p(2.5, 1.5), num(hypot(2, 1), 2), size=15, bold=True)
     s.text(p(3, 3.6)[0] + 10, p(3, 3.6)[1], '5', size=15, at='start')
-    s.text(*p(2.1, .68), num(2.5), size=15)
+    s.text(*p(2.1, .72), num(2.5), size=15)
     return s
 
 
