@@ -72,8 +72,8 @@ One helper serves the whole chapter, the flag test. Give each resident a red fla
 
 | Part | What the reader does | What can go wrong |
 | --- | --- | --- |
-| The egg and the candle | Halves the table until the shadow is as high as the teapot. The play `egg-shadow` has four jugs and 501 positions | The reader moves the slider step by step and needs many tries |
-| Two fingers | Changes places on a string, a ring and a cloth. The butler on the stairs is the same idea | On the string it never works |
+| The egg and the candle | Halves the stretch until the shadow is as high as the teapot. The play `egg-shadow` has four jugs and 501 positions | The reader moves the slider step by step and needs many tries |
+| Two fingers | Changes places on a string, a ring and a cloth. The butler on the ramp of the tower is the same idea, with heights, because step numbers jump | On the string it never works |
 | The builder of bridges | Joins eight islands with 7 bridges, and with 9 so that no bridge can be missed. The play is `bridge-builder` | One ring with 8 bridges looks right, but this sea has no such ring |
 
 `sums.py` of the workshop goes through all 4096 sets of the twelve bridges.

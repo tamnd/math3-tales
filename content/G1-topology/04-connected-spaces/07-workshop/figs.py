@@ -10,10 +10,10 @@ GREEN = '#2f7d4f'
 
 TEXT = {
     'en': dict(attempt='try ', dist='distance of the egg from the flame, in cm', wall='wall', flame='flame', jug='jug', egg='egg', shadow='shadow', string='string', ring='ring', cloth='cloth', alice='Alice', oliver='Oliver', meet='they meet', cake='Monday, with the cake', plate='Tuesday, with the plate',
-               step='step', hour='time', hours=['8.00', '8.15', '8.30', '8.45', '9.00'], path='path-connected', connected='connected', flags='all flags have one colour', middle='no value in the middle is left out', locally='if also locally path-connected', both='with both ends', none='without the ends', metre='1 metre',
+               step='height, m', hour='time', hours=['8.00', '8.15', '8.30', '8.45', '9.00'], path='path-connected', connected='connected', flags='all flags have one colour', middle='no value in the middle is left out', locally='if also locally path-connected', both='with both ends', none='without the ends', metre='1 metre',
                titles=['Five bars that get shorter, each one half of the bar before', 'A candle, an egg at two places, its two shadows on the wall and a jug', 'Two fingers on a string, on a ring and on a cloth', 'Two walks on one page, one up and one down', 'Eight islands with three bridges and nine dotted places', 'Four ideas with arrows between them', 'Two strings and the librarian with his key']),
     'vi': dict(attempt='lần ', dist='khoảng cách từ ngọn lửa đến quả trứng, tính bằng cm', wall='tường', flame='ngọn lửa', jug='bình', egg='trứng', shadow='bóng', string='sợi dây', ring='cái vòng', cloth='tấm khăn', alice='Alice', oliver='Oliver', meet='gặp nhau', cake='thứ hai, bưng bánh', plate='thứ ba, bưng đĩa',
-               step='bậc', hour='giờ', hours=['8h00', '8h15', '8h30', '8h45', '9h00'], path='liên thông đường', connected='liên thông', flags='mọi lá cờ cùng một màu', middle='không giá trị nào ở giữa bị bỏ sót', locally='nếu còn liên thông đường địa phương', both='có hai đầu mút', none='thiếu hai đầu mút', metre='1 mét',
+               step='độ cao, m', hour='giờ', hours=['8h00', '8h15', '8h30', '8h45', '9h00'], path='liên thông đường', connected='liên thông', flags='mọi lá cờ cùng một màu', middle='không giá trị nào ở giữa bị bỏ sót', locally='nếu thêm: liên thông đường địa phương', both='có hai đầu mút', none='thiếu hai đầu mút', metre='1 mét',
                titles=['Năm thanh ngắn dần, thanh sau bằng nửa thanh trước', 'Ngọn nến, quả trứng ở hai chỗ, hai cái bóng trên tường và chiếc bình', 'Hai ngón tay trên sợi dây, trên cái vòng và trên tấm khăn', 'Hai chuyến đi trên một trang giấy, một lên một xuống', 'Tám hòn đảo với ba cây cầu và chín chỗ vẽ nét chấm', 'Bốn ý tưởng và các mũi tên giữa chúng', 'Hai sợi dây và ông thủ thư cầm chìa khóa']),
 }
 
@@ -61,6 +61,7 @@ def candle(t, num):
     s.path(f'M{x0} {y0 - 23}q7 9 0 13q-7 -4 0 -13z', ORANGE)
     s.text(x0, y0 - 34, t['flame'], size=15)
     top = y0 - 33 * v
+    s.line(wall - 34, top, wall + 40, top, INK, 2.5, '2 5')
     s.path(f'M{wall + 42} {y0}q-10 -4 -10 -18V{top + 16}q0 -16 10 -16h28q10 0 10 16V{y0 - 18}q0 14 -10 18z', '#cfe0f2', INK, 2)
     s.path(f'M{wall + 80} {top + 34}q24 4 22 34t-22 34', stroke=INK, width=5)
     s.text(wall + 56, top - 30, t['jug'], size=15)
@@ -106,28 +107,28 @@ def fingers(t, num):
     return s
 
 
-def stairs(t, num):
+def ramp(t, num):
     s = Sheet(700, 350)
 
-    def at(k, step):
-        return 90 + 125 * k, 290 - step * 2
+    def at(k, height):
+        return 90 + 125 * k, 290 - height * 10
 
-    for step in range(0, 121, 40):
-        s.line(*at(0, step), *at(4, step), PALE, 1.5)
-        s.text(78, at(0, step)[1] + 5, num(step), at='end', size=15)
+    for height in range(0, 25, 8):
+        s.line(*at(0, height), *at(4, height), PALE, 1.5)
+        s.text(78, at(0, height)[1] + 5, num(height), at='end', size=15)
     for k, hour in enumerate(t['hours']):
-        s.line(*at(k, 0), *at(k, 120), PALE, 1.5)
+        s.line(*at(k, 0), *at(k, 24), PALE, 1.5)
         s.text(at(k, 0)[0], 314, hour, size=15)
     s.text(78, 26, t['step'], at='end', size=15)
     s.text(at(4, 0)[0] + 40, 314, t['hour'], at='start', size=15)
     s.curve([at(k, v) for k, v in enumerate(MONDAY)], BLUE, 4)
     s.curve([at(k, v) for k, v in enumerate(TUESDAY)], ORANGE, 4)
-    k = 2 + 20 / 65
-    s.dot(*at(k, 40 + 50 * 20 / 65), INK, 7)
-    x, y = at(k, 55.4)
-    s.text(x - 60, y - 36, t['meet'], at='start', size=15)
+    k = 2 + 4 / 13
+    x, y = at(k, 8 + 10 * 4 / 13)
+    s.dot(x, y, INK, 7)
+    s.text(x - 28, y + 46, t['meet'], at='start', size=15)
     s.text(at(3, 0)[0] - 4, 74, t['cake'], at='end', size=15)
-    s.line(at(3, 0)[0] + 2, 72, *at(3.6, 109), GREY, 1.3)
+    s.line(at(3, 0)[0] + 2, 72, *at(3.6, 21.8), GREY, 1.3)
     s.text(at(2, 0)[0] + 10, 270, t['plate'], at='start', size=15)
     return s
 
@@ -186,7 +187,7 @@ def strings(t, num):
 
 
 def draw(lang, t, num):
-    for n, (picture, title) in enumerate(zip((halves, candle, fingers, stairs, islands, ideas, strings), t['titles'], strict=True), 1):
+    for n, (picture, title) in enumerate(zip((halves, candle, fingers, ramp, islands, ideas, strings), t['titles'], strict=True), 1):
         picture(t, num).save(f'{n:02d}', lang, title)
 
 

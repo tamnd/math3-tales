@@ -64,7 +64,7 @@ Có phép ghép đôi nào tốt hơn, liên tục cả hai chiều không? Alic
 
 ![Hình 5. Sợi chỉ thiếu một điểm thì đứt làm hai mảnh. Trên tấm khăn, ta đi vòng qua cái lỗ.](figs/05-vi.svg)
 
-Hay là nhà vua bớt đòi hỏi đi? Giả sử ngài chỉ đánh số một mẩu vụn của xứ sở, một hình tròn bé tí. Ngài đòi hai điều: con số thay đổi mà không nhảy, và không có hai chỗ nào chung một số. Hình tròn liền một mảnh, nên các con số ấy lấp kín một khoảng số, không chừa chỗ hở. Bây giờ bỏ đi một chỗ mà con số nằm bên trong khoảng ấy, không ở đầu mút. Chỗ như thế có thật, vì hình tròn có vô số chỗ, mà nhiều nhất hai chỗ mang con số ở đầu mút. Hình tròn thiếu chỗ này vẫn liền một mảnh, nhưng các con số thì đã hở một chỗ ở giữa. Ánh xạ liên tục không thể làm thế với một thứ liền một mảnh. Vậy cách nào cho mỗi chỗ của mẩu vụn một con số thì cũng phải nhảy ở đâu đó, hoặc có số được dùng hai lần.
+Hay là nhà vua bớt đòi hỏi đi? Giả sử ngài chỉ đánh số một mẩu vụn của xứ sở, một hình tròn bé tí. Ngài đòi hai điều: con số thay đổi mà không nhảy, và không có hai chỗ nào chung một số. Hình tròn liền một mảnh, nên các con số ấy lấp kín một khoảng số, không chừa chỗ trống. Bây giờ bỏ đi một chỗ mà con số nằm bên trong khoảng ấy, không ở đầu mút. Chỗ như thế có thật, vì hình tròn có vô số chỗ, mà nhiều nhất hai chỗ mang con số ở đầu mút. Hình tròn thiếu chỗ này vẫn liền một mảnh, nhưng các con số thì đã hở một chỗ ở giữa. Ánh xạ liên tục không thể làm thế với một thứ liền một mảnh. Vậy cách nào cho mỗi chỗ của mẩu vụn một con số thì cũng phải nhảy ở đâu đó, hoặc có số được dùng hai lần.
 
 ![Hình 6. Một mẩu vụn của tấm khăn và các con số của mẩu ấy. Hình tròn thiếu một chỗ vẫn liền một mảnh, khoảng số thiếu con số của chỗ ấy thì không.](figs/06-vi.svg)
 
