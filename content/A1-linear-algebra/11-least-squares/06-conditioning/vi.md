@@ -152,7 +152,7 @@ Alice giữ lại một mẩu bột. Phương bị cây cán kéo dài nhất v�
 
 ## Bí mật toán học
 
-> **Số điều kiện.** Cho ma trận $A$ cỡ $m\times n$ có các cột độc lập tuyến tính. Gọi $\sigma_{\max}$ và $\sigma_{\min}$ là giá trị lớn nhất và nhỏ nhất của $\lVert A\mathbf x\rVert/\lVert\mathbf x\rVert$ khi $\mathbf x$ chạy qua mọi vectơ khác $\mathbf 0$. Khi đó $\sigma_{\min}>0$ và
+> **Số điều kiện.** Cho ma trận $A$ cỡ $m\times n$ có các cột độc lập tuyến tính. Gọi $\sigma_{\max}$ và $\sigma_{\min}$ là giá trị lớn nhất và nhỏ nhất của $\lVert A\mathbf x\rVert/\lVert\mathbf x\rVert$ khi $\mathbf x$ chạy qua mọi vector khác $\mathbf 0$. Khi đó $\sigma_{\min}>0$ và
 > $$\kappa(A)=\frac{\sigma_{\max}}{\sigma_{\min}}\ge1.$$
 >
 > **Sai số trong số liệu.** Gọi $\hat{\mathbf x}$ là nghiệm bình phương tối thiểu ứng với $\mathbf b$, và giả sử giá trị khớp $\mathbf p=A\hat{\mathbf x}$ khác $\mathbf 0$. Nếu $\mathbf b$ thay đổi một lượng $\Delta\mathbf b$ còn $A$ giữ nguyên thì
