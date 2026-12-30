@@ -19,7 +19,7 @@ What does it look at?
 
 ## The rule above the desk
 
-It looks at the wrapping. A world is delicate, and it must lie under rugs before it is packed. In this library a rug is an **open set**, that is, a part of the world in which each resident has some room on all sides. If a point lies under a rug, then a small piece of the world all round it lies under the same rug. So the edge of a rug does not belong to the rug. In the pictures such an edge is dashed.
+It looks at the wrapping. A world is delicate, and it must lie under rugs before it is packed. In this library a rug is an **open set**, that is, a part of the world in which each resident has some room on all sides. If a point lies under a rug, then a small piece of the world all round it lies under the same rug. So the edge of a rug does not belong to the rug. In the pictures such an edge is dashed. Only the world itself counts. A rug over the end point of a string must cover a small piece of string beside it. On the other side it hangs over into the empty air, and that is allowed.
 
 The rugs may overlap, and there may be infinitely many of them. If each point of the world lies under at least one rug, the rugs together are called an **open cover**.
 
@@ -29,7 +29,7 @@ The customer brings the rugs. Bernard has no say in the choice, and he may do on
 
 Over the desk hangs the rule, in Bernard's best handwriting. **A world goes into the suitcase if, whatever open cover anybody brings, finitely many of its rugs already cover the world.** A world of this kind is called **compact**.
 
-The heavy word in this sentence is "whatever". Take the line that never ends. You can cover it with a single rug, as long as the line itself, and one is certainly a finite number. This does not help the line at all, because the next customer brings the rug from $-1$ to $1$, the rug from $-2$ to $2$, the rug from $-3$ to $3$, and so on. Each place of the line lies under some of them. But keep any few, and the longest of these, perhaps the one from $-1000$ to $1000$, leaves the place $1000$ bare, and all places behind it. The line stays out.
+Everything in this sentence depends on the word "whatever". Take the line that never ends. You can cover it with a single rug, as long as the line itself, and one is certainly a finite number. This does not help the line at all, because the next customer brings the rug from $-1$ to $1$, the rug from $-2$ to $2$, the rug from $-3$ to $3$, and so on. Each place of the line lies under some of them. But keep any few, and the longest of these, perhaps the one from $-1000$ to $1000$, leaves the place $1000$ bare, and all places behind it. The line stays out.
 
 ![Figure 2. Two customers with the same endless line. The first cover is one rug. From the second, no finite number of rugs is enough.](figs/02-en.svg)
 
@@ -52,7 +52,7 @@ Each of these rugs covers everything that the earlier ones cover. So if you keep
 | 99 | $\frac1{100}$ | 1 cm |
 | 1000 | $\frac1{1001}$ | about 1 mm |
 
-Oliver tried it all the same. He carried rugs until the evening, and by then he was laying them from the top of a ladder. After rug number 1000 he climbed down, crept under the pile and looked at the lost end through Bernard's magnifying glass. One millimetre was bare. In this millimetre there were as many points as in the whole string, and all of them were cold. "One more," said Oliver, and he went on saying it until the library closed.
+Oliver tried it all the same. He carried rugs until the evening, and by then he was laying them from the top of a ladder. After rug number 1000 he climbed down, crept under the pile and looked at the lost end through Bernard's magnifying glass. One millimetre was bare. Drawn a thousand times larger, this millimetre is a metre of string again, so it has as many points as the whole, and all of them were cold. "One more," said Oliver, and he went on saying it until the library closed.
 
 ![Figure 3. The first five of Oliver's rugs. Each comes nearer to the lost end, and none of them reaches it.](figs/03-en.svg)
 
@@ -61,8 +61,8 @@ Oliver tried it all the same. He carried rugs until the evening, and by then he 
 
 | He laid a rug, he laid a score,
 | He laid nine hundred ninety-nine.
-| The end was bare as just before,
-| Though all the rest was warm and fine.
+| Less string lay bare than just before,
+| And all the rest was warm and fine.
 |
 | "One more," he said, "and then we close!"
 | But every rug, when it was spread,
@@ -92,11 +92,11 @@ Nobody asked what the rugs looked like. This is the theorem of Heine and Borel: 
 
 ## Streets for people who have no ruler
 
-A string on a table makes us think of lengths. The rule never mentions a length. It needs only the list of open sets, the **topology**, and one can see this best in a street of houses with the numbers $1,2,3$ and so on.
+A string on a table makes us think of lengths. The rule never mentions a length. It needs only the list of open sets, the **topology**. On the string the ruler makes this list. In a street of houses with the numbers $1,2,3$ and so on there is no ruler, and the shop may choose the list freely, as long as it keeps three rules. The empty rug and the rug over the whole street are in stock. Rugs of the list, however many, may be sewn together into one rug of the list. And what two rugs of the list both cover is a rug of the list as well.
 
 | The street | The rugs in stock | Compact? | Why |
 |---|---|---|---|
-| Three houses | any list at all | yes | There are at most 8 different rugs, so no cover is infinite |
+| Three houses | any list at all | yes | A rug covers each house or misses it. That makes at most $2\cdot2\cdot2=8$ different rugs, so no cover is infinite |
 | Houses without end | each set of houses | no | Somebody brings one rug for each house, and nobody can do without his own |
 | The same houses without end | the empty rug, and each rug that misses only finitely many houses | yes | A first rug that is not empty misses perhaps five houses, and five more rugs are enough |
 
@@ -104,13 +104,13 @@ A string on a table makes us think of lengths. The rule never mentions a length.
 
 The second street and the third have the same houses. Only the list of open sets is different, and it decides whether the street can be packed.
 
-The same can happen to the string. In one shop they sell rugs with a hem on the left side, so that the left edge belongs to the rug and the right edge does not. A customer brings the rugs from $0$ to $\frac12$, from $0$ to $\frac23$, from $0$ to $\frac34$ and so on, and a last one that begins at $1$ and covers only this point of the string. They cover everything, both ends too, and yet no finite number of them does. For the rug over $1$ does not reach to the left any more, and Alice's walk stops there. Nobody had touched the string.
-
 ## What the rugs leave bare
 
-One can also tell the whole story from below, where the cold points are. What a rug leaves bare is a closed set. "Finitely many rugs never cover the world" means that finitely many of these bare sets always have a point in common. "All rugs together cover the world" means that all the bare sets together have no common point. In a compact world the two cannot happen at once. So there one may say: **if any finitely many of some closed sets have a common point, then all of them have a common point.**
+One can also tell the story from below, where the cold points are. What a rug leaves bare is called a **closed set**. A set is closed, then, if everything outside it makes an open set. A point that lies in several bare sets lies under none of their rugs.
 
-Oliver's bare pieces go from the lost end to $\frac12$, to $\frac13$, to $\frac14$, each inside the one before. On $(0,1)$ they have nothing in common, since each point is covered at some time. Give the point $0$ back, and it lies in every one of them. This is what the rule is good for. If a search in a compact world becomes narrower and narrower and never runs empty, there is something to be found.
+Oliver's bare pieces go from the lost end to $\frac12$, to $\frac13$, to $\frac14$, each inside the one before. Any few of them have common points, namely those of the shortest one. All of them together have none on $(0,1)$, since each point is covered at some time. Give the point $0$ back, and it lies in every one of them.
+
+This is no accident. Take closed sets in a compact world, and suppose that all of them together have no common point. Then each point lies outside at least one of them, so it lies under that one's rug, and the rugs cover the world. A few rugs are enough, because the world is compact. So those few closed sets have no common point either. Read this backwards: **if any finitely many of some closed sets in a compact world have a common point, then all of them have a common point.** This is what the rule is good for. If a search goes through closed pieces, each inside the one before and none of them empty, there is something to be found.
 
 ![Figure 7. The bare pieces, each inside the one before. With the point 0 they have one common point, and without it they have none.](figs/07-en.svg)
 
@@ -118,7 +118,7 @@ Oliver's bare pieces go from the lost end to $\frac12$, to $\frac13$, to $\frac1
 
 ![Figure 8. From the rugs to the points that nobody loses.](figs/08-en.svg)
 
-The suitcase holds infinitely many points, but it never has to deal with infinitely many rugs. Whatever comes to the desk, a few rugs do the work of all.
+The suitcase holds infinitely many points, but it never has to deal with infinitely many rugs. Whatever rugs somebody lays over a world that goes in, a few of them do the work of all.
 
 ::: {.verse}
 **The Rule above the Desk**
@@ -180,6 +180,6 @@ The union is what the sets cover together. A subcover is made only by leaving se
 
 *Source: Jeff Miller and contributors, "Earliest Known Uses of Some of the Words of Mathematics (C)", MacTutor History of Mathematics Archive.*
 
-**The theorem with too many fathers.** In his thesis of 1894 Émile Borel proved that infinitely many small intervals that cover a piece of a line can be replaced by finitely many of them. Eduard Heine had used a similar idea in 1872 for another theorem, and Schoenflies saw the likeness and joined the two names. But Dirichlet had proved Heine's theorem in his lectures already in 1852, and he had used covers more openly. These lectures were not printed until 1904.
+**The theorem with too many fathers.** In his thesis of 1894 Émile Borel proved that infinitely many small intervals that cover a piece of a line can be replaced by finitely many of them. In 1895 Cousin carried this over to covers of every kind, and hardly anybody noticed. Eduard Heine had used a similar idea in 1872 for another theorem, and Schoenflies saw the likeness and joined the two names. But Dirichlet had proved Heine's theorem in his lectures already in 1852, and he had used covers more openly. These lectures were not printed until 1904.
 
 *Source: Manya Raman-Sundström, "A pedagogical history of compactness", arXiv 1006.4131, 2014.*

@@ -3,14 +3,14 @@ title: Một nghìn tấm thảm và một mi-li-mét hở
 form: 2
 ---
 
-Thư viện của ông Bernard có mười một nghìn cuốn sách và một chiếc vali, mà người ta lại xếp hàng chờ chiếc vali. Vali màu nâu, có hai cái khóa đồng, xếp được hai cái áo sơ mi với một đôi giày là chật. Vậy mà khách cứ khệ nệ mang cả một thế giới đến quầy, nhờ ông xếp hộ vào. Có thế giới xếp vào được. Có thế giới thì không, ngồi cả người lên nắp cũng vô ích. Suốt bốn mươi năm làm thủ thư, ông Bernard ghi lại tất cả vào một bản danh sách.
+Thư viện của ông Bernard có mười một nghìn cuốn sách và một chiếc vali, vậy mà khách xếp hàng là vì chiếc vali. Vali màu nâu, có hai cái khóa đồng, xếp được hai cái áo sơ mi với một đôi giày là chật. Vậy mà khách cứ khệ nệ mang cả một thế giới đến quầy, nhờ ông xếp hộ vào. Có thế giới xếp vào được. Có thế giới thì không, ngồi cả người lên nắp cũng vô ích. Suốt bốn mươi năm làm thủ thư, ông Bernard ghi lại tất cả vào một bản danh sách.
 
 | Khách mang đến | Có bao nhiêu điểm | Xếp vào được không? |
 |---|---|---|
 | Ngôi làng có ba nhà | 3 | được |
 | Sợi dây còn đủ hai đầu | vô số | được |
 | Chiếc vòng đồng | vô số | được |
-| Sợi dây đã mất hai điểm đầu mút | vô số, chỉ ít hơn hai điểm | không |
+| Sợi dây đã mất hai điểm đầu mút | vô số, bớt đi hai điểm | không |
 | Đường thẳng không có điểm cuối | vô số | không |
 
 Cô bé Alice cùng Oliver đến trả sách. Cô đọc bản danh sách rồi quên luôn cuốn sách. Sợi dây còn đủ hai đầu có vô số điểm mà vẫn vào vali. Sợi dây kia chỉ mất có hai điểm mà phải ở ngoài. Vậy là chiếc vali không đếm điểm, và xem ra cũng chẳng để ý mấy đến chuyện to nhỏ.
@@ -19,7 +19,7 @@ Thế thì chiếc vali xét cái gì?
 
 ## Quy tắc treo trên quầy
 
-Chiếc vali xét lớp thảm bọc. Một thế giới rất dễ sứt mẻ, nên trước khi xếp vào vali phải lấy thảm trùm cho kín. Trong thư viện này, mỗi tấm thảm là một **tập mở**, tức là một phần của thế giới mà ai ở trong đó cũng có chút chỗ trống ở mọi phía. Điểm nào nằm dưới thảm thì một mẩu nhỏ quanh điểm ấy cũng nằm dưới chính tấm thảm ấy. Cho nên mép thảm không thuộc về tấm thảm. Trong các hình vẽ, mép như thế được kẻ nét đứt.
+Chiếc vali xét lớp thảm bọc. Một thế giới rất dễ sứt mẻ, nên trước khi xếp vào vali phải lấy thảm trùm cho kín. Trong thư viện này, mỗi tấm thảm là một **tập mở**, tức là một phần của thế giới mà ai ở trong đó cũng có chút chỗ trống ở mọi phía. Điểm nào nằm dưới thảm thì một mẩu nhỏ quanh điểm ấy cũng nằm dưới chính tấm thảm ấy. Cho nên mép thảm không thuộc về tấm thảm. Trong các hình vẽ, mép như thế được kẻ nét đứt. Chỉ những gì thuộc về thế giới mới đáng kể. Tấm thảm ở điểm đầu dây phải trùm luôn một mẩu dây bên cạnh, còn phía bên kia thì thò ra khoảng không, và như thế là được phép.
 
 Các tấm thảm được phép chồng lên nhau, và có thể nhiều vô hạn. Nếu điểm nào của thế giới cũng nằm dưới ít nhất một tấm, thì tất cả những tấm thảm ấy hợp thành một **phủ mở**.
 
@@ -29,7 +29,7 @@ Thảm là do khách mang đến. Ông Bernard không được chọn, và chỉ
 
 Trên quầy treo một quy tắc, ông Bernard nắn nót viết bằng tay. **Một thế giới xếp được vào vali nếu, dù người ta mang đến phủ mở nào, chỉ hữu hạn tấm thảm trong đó cũng đã phủ kín thế giới ấy.** Thế giới như vậy gọi là **compact**.
 
-Chữ nặng nhất trong câu là chữ "dù". Hãy lấy đường thẳng không có điểm cuối. Chỉ một tấm thảm dài bằng cả đường thẳng là phủ kín được, mà một thì đúng là hữu hạn. Nhưng điều đó chẳng giúp gì cho đường thẳng, vì người khách kế tiếp lại mang đến tấm thảm từ $-1$ đến $1$, tấm từ $-2$ đến $2$, tấm từ $-3$ đến $3$, cứ thế mãi. Chỗ nào trên đường thẳng cũng nằm dưới một tấm nào đó. Thế nhưng cứ giữ lại vài tấm mà xem: tấm dài nhất trong số ấy, chẳng hạn tấm từ $-1000$ đến $1000$, để hở điểm $1000$ và mọi điểm phía sau. Đường thẳng đành ở lại bên ngoài.
+Cả câu đứng được là nhờ chữ "dù". Hãy lấy đường thẳng không có điểm cuối. Chỉ một tấm thảm dài bằng cả đường thẳng là phủ kín được, mà một thì đúng là hữu hạn. Nhưng điều đó chẳng giúp gì cho đường thẳng, vì người khách kế tiếp lại mang đến tấm thảm từ $-1$ đến $1$, tấm từ $-2$ đến $2$, tấm từ $-3$ đến $3$, cứ thế mãi. Chỗ nào trên đường thẳng cũng nằm dưới một tấm nào đó. Thế nhưng cứ giữ lại vài tấm mà xem: tấm dài nhất trong số ấy, chẳng hạn tấm từ $-1000$ đến $1000$, để hở điểm $1000$ và mọi điểm phía sau. Đường thẳng đành ở lại bên ngoài.
 
 ![Hình 2. Hai người khách với cùng một đường thẳng. Phủ thứ nhất chỉ có một tấm thảm. Với phủ thứ hai, giữ lại hữu hạn tấm nào cũng không đủ.](figs/02-vi.svg)
 
@@ -37,7 +37,7 @@ Vậy là một phủ dễ dãi chẳng chứng tỏ được gì, còn một ph
 
 ## Một nghìn tấm thảm
 
-Oliver không ưa tin vào bản danh sách do người khác viết. Cậu lấy một sợi dây dài một mét, đo bằng cây thước trong túi. Cây thước ấy cậu mang từ nhà đi, vì ở Topolia không ai có thước. Rồi cậu gỡ hai điểm đầu mút, điểm $0$ và điểm $1$, ngoài ra không động đến chỗ nào. Phần còn lại được viết là $(0,1)$, với hai dấu ngoặc tròn, vì đã mất hai đầu. Trông vẫn y như một mét dây.
+Oliver vốn không tin danh sách do người khác lập. Cậu lấy một sợi dây dài một mét, đo bằng cây thước trong túi. Cây thước ấy cậu mang từ nhà đi, vì ở Topolia không ai có thước. Rồi cậu gỡ hai điểm đầu mút, điểm $0$ và điểm $1$, ngoài ra không động đến chỗ nào. Phần còn lại được viết là $(0,1)$, với hai dấu ngoặc tròn, vì đã mất hai đầu. Trông vẫn y như một mét dây.
 
 Thảm thì cậu tự chọn. Tấm số 1 trải từ $\frac12$ đến $1$, tấm số 2 từ $\frac13$ đến $1$, tấm số 3 từ $\frac14$ đến $1$. Nói chung, tấm số $n$ trải từ $\frac1{n+1}$ đến $1$.
 
@@ -52,22 +52,22 @@ Mỗi tấm trùm lên hết phần của các tấm trước. Vì thế, giữ 
 | 99 | $\frac1{100}$ | 1 cm |
 | 1000 | $\frac1{1001}$ | khoảng 1 mm |
 
-Oliver vẫn cứ thử. Cậu vác thảm đến tận tối, về cuối phải đứng trên thang mà trải. Xong tấm số 1000, cậu trèo xuống, chui vào dưới chồng thảm, lấy kính lúp của ông Bernard soi chỗ đầu dây. Còn hở một mi-li-mét. Trong một mi-li-mét ấy có nhiều điểm chẳng kém gì cả sợi dây, và điểm nào cũng đang rét. "Một tấm nữa thôi," Oliver nói, và cậu cứ nói thế cho đến giờ thư viện đóng cửa.
+Oliver vẫn cứ thử. Cậu vác thảm đến tận tối, về cuối phải đứng trên thang mà trải. Xong tấm số 1000, cậu trèo xuống, chui vào dưới chồng thảm, lấy kính lúp của ông Bernard soi chỗ đầu dây. Còn hở một mi-li-mét. Phóng to một nghìn lần thì một mi-li-mét ấy lại là một mét dây, nên số điểm chẳng kém gì cả sợi, và điểm nào cũng đang rét. "Một tấm nữa thôi," Oliver nói, và cậu cứ nói thế cho đến giờ thư viện đóng cửa.
 
 ![Hình 3. Năm tấm thảm đầu tiên của Oliver. Tấm sau vươn gần đầu dây hơn tấm trước, nhưng không tấm nào tới nơi.](figs/03-vi.svg)
 
 ::: {.verse}
 **Một tấm nữa thôi**
 
-| Một tấm, rồi chín mươi chín tấm,
+| Trải chín trăm chín chín tấm,
 | Chất chồng cao quá đầu thang.
-| Đầu dây vẫn còn một mẩu
-| Rét run trong gió thu sang.
+| Đầu dây vẫn hở một mẩu,
+| Những điểm co ro xếp hàng.
 |
 | "Một tấm nữa thôi!" cậu nói,
-| Trải xong lại ló ngón chân.
-| Ngón này vừa êm vừa ấm,
-| Ngón kia nhỏ nữa, kề gần.
+| Trải xong, chỗ hở nhỏ dần.
+| Nhưng sát đầu dây vẫn thấy
+| Vô số điểm còn lạnh chân.
 :::
 
 ## Hai đầu dây trở lại
@@ -82,7 +82,7 @@ Nhưng đây mới là một phủ, mà quy tắc thì nói "dù phủ mở nào
 
 ## Alice đi dọc sợi dây
 
-Cứ để trên sợi dây $[0,1]$ một phủ mở bất kỳ. Alice cầm bút chì xanh, bắt đầu từ $0$. Cô tô xanh một chỗ nếu đoạn dây từ $0$ tới chỗ đó phủ kín được bằng hữu hạn tấm trong đống thảm. Điểm $0$ được tô xanh, vì một tấm là đủ, và tấm ấy làm xanh luôn một mẩu đầu tiên. Màu xanh đi được đến đâu?
+Giả sử trên sợi dây $[0,1]$ đã trải sẵn một phủ mở bất kỳ. Alice cầm bút chì màu xanh lá cây, bắt đầu từ $0$. Cô tô xanh một chỗ nếu đoạn dây từ $0$ tới chỗ đó phủ kín được bằng hữu hạn tấm trong đống thảm. Điểm $0$ được tô xanh, vì một tấm là đủ, và tấm ấy làm xanh luôn một mẩu đầu tiên. Màu xanh đi được đến đâu?
 
 Giả sử màu xanh dừng lại ở một chỗ $c$ nào đó. Chỗ $c$ cũng nằm dưới một tấm thảm, và tấm này lấn một chút về bên trái, một chút sang bên phải. Phía bên trái thì dây vẫn còn xanh. Ví dụ cần 17 tấm để đi tới đó. Vậy hãy lấy tấm trùm lên $c$ làm tấm thứ mười tám. Thế là $c$ được tô xanh, và cả một mẩu bên phải $c$ nữa, nếu bên phải còn dây. Hóa ra màu xanh đâu có dừng ở $c$. Chỗ duy nhất có thể dừng là đầu mút $1$, và ở đó cũng bước ấy làm cho $1$ được tô xanh. Cả sợi dây được phủ kín bằng hữu hạn tấm thảm.
 
@@ -92,11 +92,11 @@ Từ đầu đến cuối chẳng ai hỏi các tấm thảm trông ra sao. Đâ
 
 ## Những con phố không cần thước
 
-Nhìn sợi dây trên bàn, ta cứ nghĩ đến chuyện dài ngắn. Quy tắc thì không hề nhắc đến độ dài. Quy tắc chỉ cần danh sách các tập mở, tức là **tô pô**, và điều này thấy rõ nhất ở một con phố có các nhà đánh số $1,2,3$ và cứ thế tiếp tục.
+Nhìn sợi dây trên bàn, ta cứ nghĩ đến chuyện dài ngắn. Quy tắc thì không hề nhắc đến độ dài. Quy tắc chỉ cần danh sách các tập mở, tức là **tô pô**. Với sợi dây, chính cây thước cho ra danh sách ấy. Còn ở một con phố có các nhà đánh số $1,2,3$ và cứ thế tiếp tục thì không có thước, nên cửa hàng muốn lập danh sách thế nào cũng được, miễn là giữ ba điều. Tấm rỗng và tấm trùm cả phố lúc nào cũng có. Khâu các tấm trong danh sách lại với nhau, bao nhiêu tấm cũng được, thì ra một tấm trong danh sách. Và phần nằm chung dưới hai tấm trong danh sách cũng là một tấm trong danh sách.
 
 | Con phố | Cửa hàng có những tấm thảm nào | Compact? | Vì sao |
 |---|---|---|---|
-| Ba nhà | danh sách nào cũng được | có | Nhiều nhất chỉ có 8 tấm khác nhau, nên không phủ nào vô hạn |
+| Ba nhà | danh sách nào cũng được | có | Mỗi nhà hoặc được trùm, hoặc không. Vậy nhiều nhất chỉ có $2\cdot2\cdot2=8$ tấm khác nhau, nên không phủ nào vô hạn |
 | Vô số nhà | mọi tập hợp nhà | không | Có người mang đến mỗi nhà một tấm riêng, và không nhà nào chịu nhường tấm của mình |
 | Vẫn vô số nhà ấy | tấm rỗng, và mọi tấm chỉ bỏ sót hữu hạn nhà | có | Một tấm khác rỗng bỏ sót chẳng hạn năm nhà, thêm năm tấm nữa là đủ |
 
@@ -104,13 +104,13 @@ Nhìn sợi dây trên bàn, ta cứ nghĩ đến chuyện dài ngắn. Quy tắ
 
 Con phố thứ hai và con phố thứ ba có cùng những ngôi nhà. Chỉ danh sách tập mở là khác, và chính danh sách ấy quyết định con phố có xếp vào vali được hay không.
 
-Sợi dây cũng có thể gặp chuyện như vậy. Có một cửa hàng bán loại thảm viền ở bên trái, nên mép trái thuộc về tấm thảm còn mép phải thì không. Một người khách mang đến tấm từ $0$ đến $\frac12$, tấm từ $0$ đến $\frac23$, tấm từ $0$ đến $\frac34$, cứ thế mãi, và một tấm cuối cùng bắt đầu từ $1$, trên sợi dây chỉ trùm được đúng điểm $1$. Tất cả hợp lại thì kín, kín cả hai đầu, thế mà hữu hạn tấm thì không bao giờ kín. Lý do là tấm ở điểm $1$ không còn lấn về bên trái nữa, và chuyến đi của Alice tắc lại ở đó. Sợi dây thì chẳng ai động đến.
-
 ## Những chỗ thảm để hở
 
-Cũng có thể kể lại toàn bộ câu chuyện từ phía những điểm đang rét. Phần mà một tấm thảm để hở là một tập đóng. Nói "hữu hạn tấm thảm không bao giờ phủ kín" nghĩa là hữu hạn phần hở luôn có một điểm chung. Nói "tất cả các tấm hợp lại thì kín" nghĩa là tất cả các phần hở không có điểm nào chung. Trong một thế giới compact, hai điều ấy không thể cùng xảy ra. Vậy ở đó ta được phép nói: **nếu cứ lấy hữu hạn tập trong một họ tập đóng thì chúng có điểm chung, thì cả họ cũng có điểm chung.**
+Cũng có thể kể lại câu chuyện từ phía những điểm đang rét. Phần mà một tấm thảm để hở gọi là một **tập đóng**. Nói cách khác, một tập là đóng nếu tất cả những gì ở ngoài tập ấy làm thành một tập mở. Điểm nào nằm trong nhiều phần hở thì không nằm dưới tấm nào trong số những tấm thảm ấy.
 
-Các đoạn hở của Oliver đi từ đầu dây tới $\frac12$, tới $\frac13$, tới $\frac14$, đoạn sau nằm gọn trong đoạn trước. Trên $(0,1)$ chúng không có điểm chung nào, vì điểm nào rồi cũng có lúc được thảm trùm lên. Trả điểm $0$ về, thì $0$ nằm trong tất cả các đoạn. Quy tắc này có ích ở chỗ đó. Trong một thế giới compact, nếu vùng tìm kiếm cứ hẹp dần mà không lúc nào rỗng, thì chắc chắn có một thứ để tìm thấy.
+Các đoạn hở của Oliver đi từ đầu dây tới $\frac12$, tới $\frac13$, tới $\frac14$, đoạn sau nằm gọn trong đoạn trước. Lấy vài đoạn thì lúc nào cũng có điểm chung, đó là những điểm của đoạn ngắn nhất. Lấy tất cả thì trên $(0,1)$ không còn điểm chung nào, vì điểm nào rồi cũng có lúc được thảm trùm lên. Gắn lại điểm $0$ thì đoạn nào cũng có $0$.
+
+Đây không phải chuyện tình cờ. Lấy những tập đóng trong một thế giới compact, và giả sử tất cả chúng không có điểm chung. Khi ấy điểm nào cũng nằm ngoài ít nhất một tập, tức là nằm dưới tấm thảm của tập ấy, nên các tấm thảm phủ kín thế giới. Thế giới là compact nên chỉ vài tấm đã đủ. Vậy thì vài tập đóng ứng với vài tấm ấy cũng không có điểm chung. Đọc ngược lại, ta được: **cho một họ tập đóng trong một thế giới compact. Nếu lấy ra hữu hạn tập nào trong họ cũng thấy có điểm chung, thì cả họ có điểm chung.** Quy tắc này có ích ở chỗ đó. Nếu ta tìm trong những phần đóng, phần sau nằm trong phần trước, và không phần nào rỗng, thì chắc chắn có một thứ để tìm thấy.
 
 ![Hình 7. Các đoạn hở, đoạn sau nằm trong đoạn trước. Có điểm 0 thì chúng có một điểm chung, thiếu điểm 0 thì không có điểm chung nào.](figs/07-vi.svg)
 
@@ -118,21 +118,21 @@ Các đoạn hở của Oliver đi từ đầu dây tới $\frac12$, tới $\fra
 
 ![Hình 8. Từ những tấm thảm đến những điểm không ai để lạc.](figs/08-vi.svg)
 
-Chiếc vali chứa vô số điểm, nhưng không bao giờ phải lo đến vô số tấm thảm. Dù khách mang gì đến quầy, vài tấm cũng làm thay được việc của tất cả.
+Chiếc vali chứa vô số điểm, nhưng không bao giờ phải lo đến vô số tấm thảm. Khách trải thảm gì lên một thế giới xếp vào được, vài tấm trong đó cũng làm thay được việc của tất cả.
 
 ::: {.verse}
 **Quy tắc treo trên quầy**
 
-| Thảm này là của khách mang,
+| Thảm này của khách mang sang,
 | Tôi không cắt xén, chẳng màng vá thêm.
-| Tấm thừa trả lại trong đêm,
+| Tấm thừa trả khách ngoài thềm,
 | Giữ dăm ba tấm ấm êm mọi nhà.
-| Dù ai đem thảm lại qua
-| Mà dăm ba tấm vẫn là phủ xong,
-| Thế gian bao điểm mặc lòng,
-| Nắp vali đóng, ung dung lên đường.
-| Chỉ cần một đống dị thường
-| Bớt đi là hở, hết đường vào đây.
+| Phủ nào khách trải cho ta
+| Cũng dăm ba tấm đã là đủ thôi,
+| Thế gian dù rộng bằng trời,
+| Nắp vali mở, xin mời vào đây.
+| Chỉ cần một đống thảm dày
+| Bớt đi là hở, chia tay ở quầy.
 :::
 
 Ông Bernard vừa ghi "sợi dây, đủ hai đầu" vào danh sách thì trong phòng đọc có tiếng thì thầm khá to. Hai độc giả không muốn bị nhau làm phiền, và ai cũng đòi một tập mở của riêng mình. Có phải lúc nào cũng tách được hai điểm ra như thế không?
@@ -145,7 +145,7 @@ Chiếc vali chứa vô số điểm, nhưng không bao giờ phải lo đến v
 >
 > **Hữu hạn và rời rạc.** Không gian chỉ có hữu hạn tập mở thì compact, nên mọi không gian hữu hạn đều compact. Nếu tập nào cũng mở, thì không gian compact khi và chỉ khi nó hữu hạn.
 >
-> **Tập đóng.** $X$ compact khi và chỉ khi điều sau đúng: họ tập đóng nào mà mọi hữu hạn tập trong họ đều có điểm chung thì cả họ có điểm chung.
+> **Tập đóng.** $X$ compact khi và chỉ khi điều sau đúng: họ tập đóng nào mà mọi họ con hữu hạn đều có điểm chung thì cả họ có điểm chung.
 
 Hợp là tất cả những gì các tập cùng nhau phủ được. Phủ con chỉ được tạo ra bằng cách bỏ bớt tập đi. Muốn xét một phần của một không gian lớn, bạn cứ dùng tập mở của không gian lớn, vì chỉ chỗ chúng phủ lên phần ấy mới đáng kể.
 
@@ -154,8 +154,8 @@ Hợp là tất cả những gì các tập cùng nhau phủ được. Phủ con
 | Ý | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
 | Phủ mở | Đống thảm do người khác mang đến | Nói về cả thế giới bằng nhiều mẩu nhỏ |
-| Phủ con hữu hạn | Vài tấm ông Bernard giữ lại | Có lúc làm xong |
-| Compact | Dù phủ nào cũng được | Coi một thế giới vô hạn như thể hữu hạn |
+| Phủ con hữu hạn | Vài tấm ông Bernard giữ lại | Để công việc có điểm dừng |
+| Compact | Phủ nào cũng chỉ cần giữ vài tấm | Coi một thế giới vô hạn như thể hữu hạn |
 | $(0,1)$ không compact | Một nghìn tấm thảm, còn hở một mi-li-mét | Thấy rằng ngắn thôi chưa đủ |
 | $[0,1]$ compact | Bút chì xanh vượt qua mọi chỗ dừng | Có một ví dụ đầu tiên để dựa vào |
 | Tập đóng | Hẹp dần mà không bao giờ rỗng | Biết là có một điểm, trước cả khi tìm ra |
@@ -176,6 +176,6 @@ Hợp là tất cả những gì các tập cùng nhau phủ được. Phủ con
 
 *Nguồn: Jeff Miller và các cộng sự, "Earliest Known Uses of Some of the Words of Mathematics (C)", MacTutor History of Mathematics Archive.*
 
-**Định lý có quá nhiều cha.** Trong luận án năm 1894, Émile Borel chứng minh rằng nếu vô số khoảng nhỏ phủ kín một đoạn thẳng thì có thể thay bằng hữu hạn khoảng trong số đó. Năm 1872, Eduard Heine đã dùng một ý tương tự cho một định lý khác, Schoenflies thấy chỗ giống nhau nên ghép hai cái tên lại. Nhưng Dirichlet đã chứng minh định lý kia của Heine trong bài giảng từ năm 1852, và còn dùng phủ một cách rõ ràng hơn. Những bài giảng ấy mãi đến năm 1904 mới được in.
+**Định lý có quá nhiều cha.** Trong luận án năm 1894, Émile Borel chứng minh rằng nếu vô số khoảng nhỏ phủ kín một đoạn thẳng thì có thể thay bằng hữu hạn khoảng trong số đó. Năm 1895, Cousin mở rộng điều này cho mọi loại phủ, mà gần như chẳng ai để ý. Năm 1872, Eduard Heine đã dùng một ý tương tự cho một định lý khác, Schoenflies thấy chỗ giống nhau nên ghép hai cái tên lại. Nhưng Dirichlet đã chứng minh định lý kia của Heine trong bài giảng từ năm 1852, và còn dùng phủ một cách rõ ràng hơn. Những bài giảng ấy mãi đến năm 1904 mới được in.
 
 *Nguồn: Manya Raman-Sundström, "A pedagogical history of compactness", arXiv 1006.4131, 2014.*

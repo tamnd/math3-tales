@@ -20,7 +20,7 @@ The question of the chapter: how can a suitcase with a finite size hold a world 
 | 5.1 | The string without its ends is not compact, although it is short | Compact means small | A thousand rugs, and one millimetre is still bare |
 | 5.1 | The string with its ends is compact. The walk from 0 shows it for every cover | Infinitely many points need infinitely many rugs | Alice walks along the string with a pencil |
 | 5.1 | A finite world is compact. A world in which each rug misses only finitely many houses is compact. A world in which each house has its own rug is compact only if it is finite | The number of points decides | A street of houses with two different lists of rugs |
-| 5.1 | The answer depends on the topology and not only on the points | A string is a string | Rugs with a hem on the left |
+| 5.1 | The answer depends on the topology and not only on the points | A street is a street | The same endless street with two stocks of rugs |
 | 5.1 | The same rule in closed sets: closed sets that never run out in a finite number have a common point | Nested sets always have a common point | The bare pieces 1/2, 1/3, 1/4 and so on |
 | 5.2 Hausdorff | Two different points have two open sets that do not meet | Different points can always be kept apart | Readers with lamps in the reading room |
 | 5.2 | The line with two origins, and a finite space that is not Hausdorff | The rule holds in each space | Two brothers on one chair |
