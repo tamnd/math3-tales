@@ -29,11 +29,11 @@ The chapter before asks if a pair of scissors and a pot of glue are sufficient t
 | 3.3 | A continuous map that gives the same value to glued points passes to the quotient | Each map on the sheet is a map on the world | The temperature on the map |
 | 3.4 | Two spaces side by side, and an open set is one on each side | There must be a distance between them | Two bowls on the table |
 | 3.4 | Two discs sewn along the rim make a sphere | The seam is a special place | The bowls |
-| 3.4 | $X\cup_fY$: a seam is a map from a part of $X$ to $Y$ | Glue only joins equal edges | The patch, the button |
+| 3.4 | $X\cup_fY$: a seam is a map from a part of $X$ to $Y$ | Glue only joins equal edges | The patch on the sleeve |
 | 3.4 | A wedge, a collapsed part and a cone are cases of it | Each needs a new theory | A table of patterns |
 | 3.4 | A line with two origins: two points with no room to part them | A quotient of a good space is good | The two inns at milestone 0 |
-| 3.5 | A group with continuous multiplication and inverse | It is enough that both structures are there | The cogwheel, and the half-open pieces |
-| 3.5 | A translation is a homeomorphism, so each point looks like each other point | One must study each point | The wheel has no first tooth |
+| 3.5 | A group with continuous multiplication and inverse | It is enough that both structures are there | The brass wheel of the clockmaker, and the half-open pieces |
+| 3.5 | A translation is a homeomorphism, so each point looks like each other point | One must study each point | The wheel has no first place |
 | 3.5 | An orbit is all the places to which the group brings a point, and the orbits are the points of a new space | An orbit is a path | The tape round the wheel |
 | 3.5 | $\mathbb R/\mathbb Z$ is the circle, and $\mathbb R^2/\mathbb Z^2$ is the torus | Only edges can be glued | The tape, the floor with tiles |
 | 3.5 | $S^1/\{\pm1\}$ is again a circle | Half the points make half a circle | The clock whose hand has no tip |
@@ -52,7 +52,7 @@ The chapter before asks if a pair of scissors and a pot of glue are sufficient t
 
 ## Things that must agree
 
-- Möbius has a brown leather bag. In it are scissors, a pot of glue, a roll of paper and maps. He leaves the scissors and the glue to the children in the workshop. Later volumes use them.
+- Möbius has a brown leather bag. In it are scissors, a pot of glue, a roll of paper and maps. In the workshop he leaves the scissors and the glue to the children, on a box of paper rings. On the lid he writes: "For A. and O. Draw first." Later volumes use them.
 - He buys a map in each town, and never a postcard.
 - The strips and the brass ring of 3.1 come again in 3.3 and 3.5.
 - In the pictures, a dashed edge does not belong to the set and a solid edge does. Arrows on the sides of a sheet show what is glued to what. The same colour and the same heads mean the same edge.

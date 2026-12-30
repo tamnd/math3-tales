@@ -8,15 +8,15 @@ Tales.start('walking-letter', (box, lang) => {
     { name: vi ? 'chai Klein' : 'Klein bottle', flip: true, wall: false }];
   const N = 5, S = 50, X0 = 195, Y0 = 28;
   let world = 0, secret = false, solved = false, row = 3, col = 3, mirror = false, moves = 0, way = [], news = '';
-  const svg = el('svg', { viewBox: '0 0 640 306', role: 'img', 'aria-label': vi ? 'Bàn năm nhân năm ô vuông có chữ R. Các cạnh được dán vào nhau.' : 'A board of five by five squares with the letter R. Its sides are glued.' });
+  const svg = el('svg', { viewBox: '0 0 640 316', role: 'img', 'aria-label': vi ? 'Bàn năm nhân năm ô vuông có chữ R. Các cạnh được dán vào nhau.' : 'A board of five by five squares with the letter R. Its sides are glued.' });
   const say = el('p', { class: 'say', 'aria-live': 'polite' });
   const x = c => X0 + S * (c - 0.5), y = r => Y0 + S * (r - 0.5);
 
-  function side(x1, y1, x2, y2, color, heads) {
+  function side(x1, y1, x2, y2, color, heads, at = 0.5) {
     const g = el('g'), L = Math.hypot(x2 - x1, y2 - y1), dx = (x2 - x1) / L, dy = (y2 - y1) / L;
     g.append(el('line', { x1, y1, x2, y2, stroke: color, 'stroke-width': 5 }));
     for (let k = 0; k < heads; k++) {
-      const mx = (x1 + x2) / 2 + dx * (12 - 15 * k), my = (y1 + y2) / 2 + dy * (12 - 15 * k);
+      const mx = x1 + (x2 - x1) * at + dx * (12 - 15 * k), my = y1 + (y2 - y1) * at + dy * (12 - 15 * k);
       g.append(el('polygon', { points: `${mx},${my} ${mx - 19 * dx - 11 * dy},${my - 19 * dy + 11 * dx} ${mx - 19 * dx + 11 * dy},${my - 19 * dy - 11 * dx}`, fill: color }));
     }
     return g;
@@ -33,10 +33,11 @@ Tales.start('walking-letter', (box, lang) => {
       kids.push(el('rect', { x: X0, y: Y0, width: N * S, height: N * S, fill: 'none', stroke: GREY, 'stroke-width': 4, 'stroke-dasharray': '8 6' }));
       for (const [a, b] of [[X0 - 26, Y0 + 132], [X1 + 26, Y0 + 132]]) kids.push(el('text', { x: a, y: b, 'text-anchor': 'middle', 'font-size': 26, fill: GREY }, '?'));
     } else {
-      kids.push(side(X0, Y1, X0, Y0, ORANGE, 1), w.flip ? side(X1, Y0, X1, Y1, ORANGE, 1) : side(X1, Y1, X1, Y0, ORANGE, 1));
+      kids.push(side(X0, Y1, X0, Y0, ORANGE, 1, 0.6), w.flip ? side(X1, Y0, X1, Y1, ORANGE, 1, 0.4) : side(X1, Y1, X1, Y0, ORANGE, 1, 0.6));
       for (const b of [Y0, Y1]) kids.push(w.wall ? el('line', { x1: X0, x2: X1, y1: b, y2: b, stroke: INK, 'stroke-width': 5 }) : side(X0, b, X1, b, BLUE, 2));
     }
     for (let r = 1; r <= N; r++) kids.push(el('text', { x: X0 - 52, y: y(r) + 6, 'text-anchor': 'middle', 'font-size': 17, fill: GREY }, String(r)));
+    for (let c = 1; c <= N; c++) kids.push(el('text', { x: x(c), y: Y1 + 26, 'text-anchor': 'middle', 'font-size': 17, fill: GREY }, String(c)));
     const letter = el('text', { x: 0, y: 14, 'text-anchor': 'middle', 'font-size': 40, 'font-weight': 700, fill: mirror ? ORANGE : BLUE }, 'R');
     kids.push(el('g', { transform: `translate(${x(col)} ${y(row)}) scale(1 ${mirror ? -1 : 1})` }, letter));
     svg.replaceChildren(...kids);
