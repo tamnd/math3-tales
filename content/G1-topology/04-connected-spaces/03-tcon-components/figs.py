@@ -3,7 +3,7 @@ from fractions import Fraction
 from math import cos, pi, sin
 
 import kit
-from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
 from sums import BRIDGES, HILLTOPS, address, ribbon
 
 DASH = '7 5'
@@ -75,7 +75,7 @@ def bridges(t, num):
     s = Sheet(700, 280)
     sea(s, 280)
     ends = [((252, 100), (303, 78)), ((345, 108), (322, 168)), ((205, 146), (252, 180)), ((568, 158), (606, 106)), ((354, 200), (420, 194))]
-    for n, ((a, b), (p, q)) in enumerate(zip(BRIDGES, ends, strict=True), 1):
+    for n, (p, q) in enumerate(ends[:len(BRIDGES)], 1):
         if n != 3:
             s.line(*p, *q, INK, 9)
             s.line(*p, *q, ORANGE, 5)

@@ -31,7 +31,7 @@ def separations(points, opens):
 def flag_maps(points, opens):
     """All continuous maps to two separate points: the red set and the blue set are both open."""
     points = sorted(points)
-    maps = [dict(zip(points, colours)) for colours in product('RB', repeat=len(points))]
+    maps = [dict(zip(points, colours, strict=True)) for colours in product('RB', repeat=len(points))]
     return [m for m in maps if all({p for p in points if m[p] == c} in opens for c in 'RB')]
 
 
