@@ -23,8 +23,8 @@ TEXT = {
                edge='mép tường, 2 m', bell='hồi', may='được phép dùng', inn='cho vào', step='từ hồi {} sang hồi {}', wet='ướt: có vạch vượt lên trên', dry='khô: không vạch nào vượt lên trên',
                lowest='s, độ cao khô thấp nhất', shoes=['ướt ở hồi 7', 'ướt ở hồi 22'], bells='hồi chuông', height='độ cao (m)', band='dải từ s − ε đến s', first='hồi N',
                three=['Âu thứ nhất', 'Mỗi hồi nửa mét', 'Lên rồi xuống'], end=['dừng lại', 'vượt mọi độ cao', 'không bao giờ dừng'], m='m', area='2 m²',
-               road=[('Vạch phấn', 'mỗi hồi chuông một số'), ('Một chiều', 'dãy đơn điệu'), ('Một cận trên', 'tường luôn còn khoảng trống'),
-                     ('Cận trên đúng', 'chỗ khô thấp nhất, s'), ('Đánh cược', 'từ hồi N, gần đến thế'), ('Rồi mới tìm chỗ', 'L = f(L)')]),
+               road=[('Vạch phấn', 'mỗi hồi chuông một số'), ('Một chiều', 'dãy đơn điệu'), ('Một cận trên', 'tường còn chỗ trống'),
+                     ('Cận trên đúng', 'chỗ khô thấp nhất, s'), ('Đánh cược', 'từ hồi N đều gần s'), ('Rồi mới tìm chỗ', 'L = f(L)')]),
 }
 
 
@@ -84,17 +84,17 @@ def shoes(s, lang, t, num):
 def band(s, lang, t, num):
     x, y = (lambda n: 60 + 24 * n), (lambda h: 270 - (h - .95) * 310)
     rest = 1.6449
-    s.rect(60, y(rest), 505, .1 * 310, ORANGE, opacity=.22)
+    s.rect(60, y(rest), 505, .2 * 310, ORANGE, opacity=.22)
     s.line(60, y(rest), 565, y(rest), ORANGE, 2.5)
-    s.line(60, y(rest - .1), 565, y(rest - .1), ORANGE, 1.5, '6 5')
+    s.line(60, y(rest - .2), 565, y(rest - .2), ORANGE, 1.5, '6 5')
     s.text(572, y(rest) + 3, 's', at='start', bold=True)
-    s.text(572, y(rest - .1) + 8, 's − ε', at='start')
+    s.text(572, y(rest - .2) + 8, 's − ε', at='start')
     s.arrow(60, 285, 590, 285, GREY, 1.5, head=8)
     s.text(604, 290, t['bells'], at='start', size=15)
-    n0 = next(n for n in range(1, 30) if mark(n) > rest - .1)
+    n0 = next(n for n in range(1, 30) if mark(n) > rest - .2)
     for n in range(1, 21):
         s.dot(x(n), y(mark(n)), BLUE if n < n0 else INK, 5)
-    for n in (1, 5, 15, 20):
+    for n in (1, 10, 15, 20):
         s.text(x(n), 305, n, GREY, size=14)
     s.line(x(n0), y(mark(n0)) + 8, x(n0), 285, INK, 1.5, '4 4')
     s.text(x(n0), 305, t['first'], bold=True, size=15)

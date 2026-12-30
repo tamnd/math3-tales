@@ -14,20 +14,20 @@ KOLUMM = ('edmund', dict(h=154, coat='#33473f', hair='#2f2a28', legs='#33302e'))
 SWING = [None] + [float(v) for v in accumulate(F((-1) ** (n + 1), n) for n in range(1, 400))]
 TEXT = {
     'en': dict(titles=['The cellar with a shelf, a bucket and six marks', 'Twenty marks between a falling and a rising stair', 'The same marks with a splash of three metres at bell 6',
-                       'Forty marks and two shelves, at 1.1 and at 0.9 metres', 'Marks on a wall with four places to which parts of the list go',
+                       'Forty marks and two shelves, at 1.1 and at 0.9 metres', 'Marks on a wall with four places to which subsequences go',
                        'The two stairs of lock eight and of lock eleven', 'The steps of the tale'],
                zero='the painted line', bell='bell {}', shelf='how low?', cord='how short?', bells='bells', height='height (m)', top='highest still to come', floor='lowest still to come',
                splash='Oliver', jump='changed up to bell 6', same='from bell 7 on as before', dry='shelf at 1.1 m', damp='shelf at 0.9 m', four='wet 4 times, then dry', ever='wet again and again',
-               sup='limit superior', inf='limit inferior', part='parts of the list', eight='lock eight', eleven='lock eleven',
+               sup='limit superior', inf='limit inferior', part='a subsequence', eight='lock eight', eleven='lock eleven',
                road=[('A wet cheese', 'no limit, two wishes'), ('Highest to come', 'it can only fall'), ('Lock one helps', 'so it has a limit'),
                      ('The splash', 'a record is no habit'), ('A hair higher', 'wet, then never again'), ('Two equal numbers', 'then it converges')]),
     'vi': dict(titles=['Căn hầm với cái kệ, cái xô và sáu vạch phấn', 'Hai mươi vạch nằm giữa một đường đi xuống và một đường đi lên', 'Vẫn các vạch ấy, thêm cú nhảy làm nước bắn lên ba mét ở hồi 6',
-                       'Bốn mươi vạch và hai cái kệ, ở 1,1 và 0,9 mét', 'Các vạch trên tường với bốn chỗ mà các phần của danh sách đi tới',
+                       'Bốn mươi vạch và hai cái kệ, ở 1,1 và 0,9 mét', 'Các vạch trên tường với bốn chỗ mà các dãy con tiến đến',
                        'Hai đường bậc thang của âu thứ tám và âu thứ mười một', 'Các bước của câu chuyện'],
-               zero='vạch sơn', bell='hồi {}', shelf='thấp đến đâu?', cord='ngắn đến đâu?', bells='hồi chuông', height='độ cao (m)', top='cao nhất còn chưa đến', floor='thấp nhất còn chưa đến',
+               zero='vạch sơn', bell='hồi {}', shelf='thấp đến đâu?', cord='ngắn đến đâu?', bells='hồi chuông', height='độ cao (m)', top='cao nhất từ hồi này trở đi', floor='thấp nhất từ hồi này trở đi',
                splash='Oliver', jump='thay đổi cho đến hồi 6', same='từ hồi 7 trở đi như cũ', dry='kệ ở 1,1 m', damp='kệ ở 0,9 m', four='ướt 4 lần rồi khô hẳn', ever='ướt hết lần này đến lần khác',
-               sup='giới hạn trên', inf='giới hạn dưới', part='các phần của danh sách', eight='âu thứ tám', eleven='âu thứ mười một',
-               road=[('Pho mát ướt', 'không giới hạn, hai điều ước'), ('Cao nhất chưa đến', 'chỉ có thể giảm'), ('Âu thứ nhất giúp', 'nên có giới hạn'),
+               sup='giới hạn trên', inf='giới hạn dưới', part='một dãy con', eight='âu thứ tám', eleven='âu thứ mười một',
+               road=[('Pho mát ướt', 'hai điều cần biết'), ('Cao nhất từ đây', 'chỉ có thể giảm'), ('Âu thứ nhất giúp', 'nên có giới hạn'),
                      ('Cú nhảy', 'kỷ lục khác thói quen'), ('Nhích lên một chút', 'ướt vài lần rồi thôi'), ('Hai số bằng nhau', 'khi đó dãy hội tụ')]),
 }
 
@@ -48,7 +48,7 @@ def stair(s, x, y, value, last, colour, first=1, width=2.5):
 
 
 def cellar(s, lang, t, num):
-    y = lambda v: 175 - 62 * float(v)
+    y = lambda v: 215 - 44 * float(v)
     s.rect(24, 20, 420, 324, STONE)
     s.rect(24, y(-1.2), 420, 344 - y(-1.2), WATER)
     s.line(24, y(0), 444, y(0), ORANGE, 2.5)
@@ -62,24 +62,25 @@ def cellar(s, lang, t, num):
         s.line(x, y(mark(n)), x + 34, y(mark(n)), BLUE, 3.5)
         s.text(x + 17, y(mark(n)) + (22 if n % 2 else -12), t['bell'].format(n), size=15)
     # the platform, the shelf and the bucket
-    s.rect(444, 172, 236, 12, '#8d867a')
-    s.rect(444, 184, 14, 160, '#8d867a')
-    s.add(kit.person(KOLUMM, 642, 172, .82, -1, 25))
-    s.rect(462, y(1.25), 86, 7, kit.WOOD)
-    s.add(f'<path d="M482 {y(1.25):.1f} V{y(1.25) - 18:.1f} L520 {y(1.25) - 26:.1f} V{y(1.25):.1f}Z" fill="#f0c548" stroke="#222" stroke-width="1.5"/>')
-    s.arrow(538, y(1.25) + 12, 538, y(1.25) + 48, INK, 2)
-    s.text(462, 58, t['shelf'], bold=True, at='start', size=17)
-    s.line(500, 184, 500, 240, INK, 2)
-    s.add('<path d="M484 240 H516 L511 268 H489Z" fill="#9aa5ad" stroke="#222" stroke-width="1.6"/>')
-    s.text(526, 222, t['cord'], bold=True, at='start', size=17)
-    s.rect(458, y(-1.2), 222, 344 - y(-1.2), WATER, opacity=.8)
+    s.rect(444, y(-1.2), 236, 344 - y(-1.2), WATER)
+    s.rect(560, 136, 120, 10, '#8d867a')
+    s.rect(666, 146, 14, 198, '#8d867a')
+    s.add(kit.person(KOLUMM, 636, 136, .8, -1, 25))
+    s.rect(444, y(1.25), 86, 7, kit.WOOD)
+    s.add(f'<path d="M466 {y(1.25):.1f} V{y(1.25) - 18:.1f} L504 {y(1.25) - 26:.1f} V{y(1.25):.1f}Z" fill="#f0c548" stroke="#222" stroke-width="1.5"/>')
+    s.arrow(520, y(1.25) + 12, 520, y(1.25) + 40, INK, 2)
+    s.text(454, 112, t['shelf'], bold=True, at='start', size=17)
+    s.line(590, 146, 590, 252, INK, 2)
+    s.add('<path d="M574 252 H606 L601 280 H579Z" fill="#9aa5ad" stroke="#222" stroke-width="1.6"/>')
+    s.text(582, 236, t['cord'], bold=True, at='end', size=17)
+    s.rect(560, y(-1.2), 104, 344 - y(-1.2), WATER, opacity=.6)
 
 
 def bands(s, lang, t, num):
     x, y = (lambda n: 60 + 26 * n), (lambda v: 176 - 66 * float(v))
     frame(s, t, num, y, 60, 604, y(0), 34, (-2, -1, 0, 1))
     s.line(60, y(0), 60, y(-2.1), GREY)
-    s.text(612, y(0) + 5, t['bells'], at='start', size=16)
+    s.text(694, y(0) + 5, t['bells'], at='end', size=14)
     s.text(18, 22, t['height'], GREY, at='start', size=15)
     s.curve([(x(n), y(mark(n))) for n in range(1, 21)], '#c4c4c4', 1.2)
     stair(s, x, y, high, 20, ORANGE)
@@ -99,7 +100,7 @@ def splash(s, lang, t, num):
     row = lambda n: 3 if n == 6 else mark(n)
     frame(s, t, num, y, 60, 604, y(0), 24, (-2, -1, 0, 1, 2, 3))
     s.line(60, y(0), 60, y(-2.1), GREY)
-    s.text(612, y(0) + 5, t['bells'], at='start', size=16)
+    s.text(694, y(0) + 5, t['bells'], at='end', size=14)
     stair(s, x, y, high, 14, '#e9b58c', width=2)
     stair(s, x, y, lambda n: 3 if n < 7 else high(n), 14, ORANGE, width=3.5)
     for n in range(1, 15):
@@ -115,7 +116,7 @@ def splash(s, lang, t, num):
 
 def shelves(s, lang, t, num):
     for j, (h, name, note) in enumerate(((1.1, 'dry', 'four'), (.9, 'damp', 'ever'))):
-        x, y = (lambda n: 26 + 344 * j + 7.4 * n), (lambda v: 262 - 330 * (float(v) - .85))
+        x, y = (lambda n: 46 + 344 * j + 7 * n), (lambda v: 262 - 330 * (float(v) - .85))
         s.line(x(0), 262, x(41), 262, GREY, 1.5)
         for n in range(2, 41, 2):
             over = mark(n) > F(h).limit_denominator(100)
@@ -126,6 +127,10 @@ def shelves(s, lang, t, num):
         s.text(x(22), 304, t[note], size=17)
         for n in (2, 20, 40):
             s.text(x(n), 281, n, GREY, size=15)
+        for v in (1, 1.25, 1.5):
+            s.line(x(0) - 4, y(v), x(0) + 4, y(v), GREY)
+            s.text(x(0) - 8, y(v) + 5, num(v, 2 if v == 1.25 else None), GREY, at='end', size=14)
+        s.line(x(0), 40, x(0), 262, GREY, 1.5)
         s.text(x(41) + 4, y(1) + 5, 'L', bold=True, at='start', size=17)
 
 
@@ -144,7 +149,11 @@ def places(s, lang, t, num):
     s.text(488, 317, t['bells'], at='start', size=16)
     s.text(490, y(1) + 6, t['sup'], '#a85000', bold=True, at='start', size=17)
     s.text(490, y(-1) + 6, t['inf'], '#a85000', bold=True, at='start', size=17)
-    s.text(490, y(.45) + 6, t['part'], at='start', size=16)
+    for g in (.45, -.2):
+        s.text(490, y(g) + 6, t['part'], at='start', size=16)
+    for v in (-1, 0, 1):
+        s.line(54, y(v), 60, y(v), GREY)
+        s.text(48, y(v) + 5, num(v), GREY, at='end', size=15)
 
 
 def two(s, lang, t, num):

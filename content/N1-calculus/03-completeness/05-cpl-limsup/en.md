@@ -28,6 +28,8 @@ One could put the shelf at $1.5$ metres, at the highest of all marks. No water e
 
 So let us ask at each bell $n$ for the highest mark that is *still to come*, bell $n$ included. We call it $S_n$. And for the bucket we ask for the lowest mark that is still to come. That is $I_n$.
 
+In lock eleven there is always a highest mark among those still to come. In another list there may be none, for example if the heights still to come are $0.9$, $0.99$, $0.999$ and so on. Then $S_n$ is the lowest height that none of them gets above, here $1$. This is the supremum from Chapter 1. If there is a highest mark, that mark is the supremum. In the same way $I_n$ is the infimum.
+
 | Bell $n$ | Mark | Highest from now on, $S_n$ | Lowest from now on, $I_n$ |
 |---:|---:|---:|---:|
 | 1 | −2.000 | 1.500 | −2.000 |
@@ -39,13 +41,12 @@ So let us ask at each bell $n$ for the highest mark that is *still to come*, bel
 
 Look down the third column. The marks jump, but this column never rises. That is no luck. From one bell to the next, one mark drops out of what is still to come, and no new one is added. If one takes something out of a collection, its highest number can stay or fall, it can't grow. For the same reason the last column never falls.
 
-And now lock one is of use to us, where the water kept one direction. $S_n$ decreases, and it can't fall for ever, because it stays above every low mark. So it has a limit. It is called the **limit superior** of the sequence, for short $\limsup$. Here $S_n$ is $1$ and a little more, and the little goes to $0$, so
+And now lock one is of use to us, where the water kept one direction. $S_n$ decreases, perhaps at every second bell without end. But it can't fall below every height, because the low marks hold it up: $S_n$ is never lower than $I_1$, the lowest height of all. So it has a limit. It is called the **limit superior** of the sequence, for short $\limsup$. Here $S_n$ is $1$ and a little more, and the little goes to $0$, so
 
 $$\limsup_{n\to\infty}a_n=1,\qquad\liminf_{n\to\infty}a_n=-1.$$
 
 The second one is the **limit inferior**, the limit of $I_n$. We have asked nothing of the water except that it stays between two fixed heights. *Each bounded sequence has these two numbers*, even the most restless.
 
-There is one small thing to add. If the heights still to come are, for example, $0.9$, $0.99$, $0.999$ and so on, then none of them is the highest. Then $S_n$ is the lowest height that none of them gets above, the supremum. With that word the sentence is good for every bounded sequence.
 
 ![Figure 2. The marks jump between two stairs. The upper stair only falls, the lower one only rises.](figs/02-en.svg)
 
@@ -57,6 +58,8 @@ What did this change? The highest mark of all time is now $3$ and no longer $1.5
 
 It would not have noticed a thousand jumps either, for a thousand is still a finite number. The supremum of all marks is a *record*. One single evening can set it. The limit superior is a *habit*. It says up to where the water comes again and again, and whatever happened only a finite number of times is forgotten.
 
+Not only cheese needs this difference. Think of a river that comes up to about two metres each spring, and that once came up to five. Who puts a bench on the bank asks for the habit. Who builds a house there should ask for the record.
+
 ![Figure 3. With the splash of bell 6. The stair of the highest marks is changed up to bell 6, and after that it is the old one.](figs/03-en.svg)
 
 ::: {.verse}
@@ -67,17 +70,17 @@ It would not have noticed a thousand jumps either, for a thousand is still a fin
 | The habit is lower. It comes and it goes,
 | And each time it comes, it will moisten your toes.
 |
-| Don't hang up your cheese by the record, my dear.
-| That splash was one evening in one single year.
-| And don't hang it up where the habit will be.
-| A hair over habit, and wait, and you'll see.
+| Don't hang up your cheese where that splash reached the wall.
+| You'd fetch it with ladders, or never at all.
+| And right at the habit? Again it gets wet.
+| One finger above is the best you can get.
 :::
 
 ## Exactly one metre
 
 Kolumm heard "one metre" and fetched his hammer. He nailed the shelf at a height of exactly $1$. At bell 8 the cheese was wet, at bell 10 again, and at bell 12. At bell 1000 the water would still get over the shelf by a millimetre.
 
-A habit is no wall. Let us count how often the water gets above a shelf.
+A habit is no wall. Let us count how often the water gets above a shelf. If it only touches the shelf from below, the cheese stays dry, and we do not count it.
 
 | Height of the shelf (m) | The water gets above it |
 |---:|---|
@@ -93,19 +96,25 @@ The table shows how one recognises the limit superior from the marks themselves.
 - Above $L+\varepsilon$ the water gets only a finite number of times. So from some bell on it stays below.
 - Above $L-\varepsilon$ it gets again and again, without end.
 
-One number $L$ does both, and it is the limit superior. The first line says that the habit is not higher, the second that it is not lower. What happens at the height $L$ itself is left open. In lock eleven the water always gets a little above it. In another lock it might always stay a little below.
+Only one number $L$ does both, and it is the limit superior. For a higher number the second line is false, and for a lower number the first line is false. The two lines say nothing about the height $L$ itself. In lock eleven the water always gets a little above it. In another lock it might always stay a little below.
 
-![Figure 4. Two shelves, a little above and a little below the habit. Orange marks are wet cheese. On the left they come to an end, on the right they don't.](figs/04-en.svg)
+![Figure 4. Two shelves, a little above and a little below the habit. Orange marks are wet cheese. On the left they come to an end, on the right they don't. The bottom of the picture is at 0.85 metres.](figs/04-en.svg)
 
-So the shelf went to $1.1$ metres. At this height it has been dry since bell 11, and it stays dry. With more patience it could have been $1.01$, after bell 100. The cord was measured in the same way from below, and it now ends a little below $-1$.
+So the shelf went to $1.1$ metres. At this height the last wet bell was bell 8. At bell 10 the water came up to exactly $1.1$ and only touched the wood from below, and since then it stays lower. A shelf at $1.01$ would do as well, for one who waits until bell 100.
+
+The cord was measured in the same way from below. The bucket now hangs at $-1.1$ metres. At bell 9 the water was still a centimetre too low for it. From bell 10 on the bucket has reached the water at every bell, and Kolumm had his tea.
 
 ## The gull once more
 
-In the tale of the gull we looked for places to which a part of the list goes. Lock eleven has two of them. The even bells go to $1$, the odd bells go to $-1$.
+In the tale of the gull we looked for places to which a subsequence goes. Lock eleven has two of them. The even bells go to $1$, the odd bells go to $-1$.
 
-Could some other part go to a higher place than $1$, say to $1.2$? No, because above $1.1$ there are only finitely many marks, and with these no endless part can be made. On the other hand there is always a part that goes to $L$ itself: choose a mark less than $\frac12$ away from $L$, then a later one less than $\frac13$ away, then a later one less than $\frac14$. The two lines of the last section promise that there is always one. So *the limit superior is the highest place to which a subsequence goes, and the limit inferior is the lowest*. If the gull has many places on her wall, these are the outermost ones.
+Can a subsequence go to a higher place than $1$, say to $1.2$? Then its marks would have to be above $1.1$ from some point on. But only four marks of the whole list are above $1.1$. So no subsequence goes higher than $L$.
 
-![Figure 5. Where the parts of a restless list go. The highest of these places is the limit superior, the lowest is the limit inferior.](figs/05-en.svg)
+And does one always go to $L$ itself? Here we need both lines of the last section. By the first line all marks from some bell on are below $L+\varepsilon$. By the second line there are again and again marks above $L-\varepsilon$, also after that bell. These marks lie between the two heights, so they are less than $\varepsilon$ away from $L$. Now choose a mark less than $\frac12$ away from $L$, then a later one less than $\frac13$ away, then a later one less than $\frac14$, and so on. There is always one left to choose, and the chosen marks go to $L$.
+
+So *the limit superior is the highest place to which a subsequence goes, and the limit inferior is the lowest*. If the gull has many places on her wall, these are the outermost ones.
+
+![Figure 5. Where the subsequences of a restless list go. The highest of these places is the limit superior, the lowest is the limit inferior.](figs/05-en.svg)
 
 ## When the two are one
 
@@ -119,7 +128,7 @@ Between the stairs $S_n$ and $I_n$ lies the room in which the water still moves.
 | Lock eleven | −1 | 1 | no |
 | Lock nine, the crumbs | $\infty$ | $\infty$ | no, it goes beyond every height |
 
-![Figure 6. Lock eight and lock eleven, each with its two stairs. On the left the room between them closes, on the right it stays open.](figs/06-en.svg)
+![Figure 6. Lock eight and lock eleven, each with its two stairs. On the left the room between them closes, on the right it stays open. The left picture has a larger scale than the right one.](figs/06-en.svg)
 
 A bounded sequence converges if and only if the two numbers are equal, and then that number is the limit. This turns a question into two easier ones. One need not know beforehand whether there is a limit. The two numbers are always there, one works them out, and then one compares.
 
@@ -128,15 +137,15 @@ The last row belongs to a water without an upper bound. There one writes $\infty
 ::: {.verse}
 **Two Lines**
 
-| One line comes down, the other climbs,
-|     The water goes between.
-| It knocks at both of them at times
-|     And nowhere else is seen.
+| One line comes down and one goes up.
+|     The water runs between.
+| It knocks at both, it fills my cup,
+|     Outside it's never seen.
 |
-| And if the two lines meet one day,
-|     The water must lie still.
-| And if they stay a step away,
-|     It never, never will.
+| And if they close up, hair by hair,
+|     There's one place it can go.
+| And if they leave a metre there,
+|     It wanders, high and low.
 :::
 
 ## The road so far
@@ -158,7 +167,7 @@ Then he put the forks, the marks and the bell on the kitchen table and said that
 >
 > **Convergence.** A bounded sequence converges if and only if $\liminf a_n=\limsup a_n$.
 
-The braces $\{a_k:k\ge n\}$ hold all marks from bell $n$ on. If a sequence is not bounded above, one writes $\limsup a_n=\infty$, and if it is not bounded below, $\liminf a_n=-\infty$.
+The braces $\{a_k:k\ge n\}$ hold all marks from bell $n$ on, that is $a_n$, $a_{n+1}$, $a_{n+2}$ and so on. The sign $\sup$ stands for their supremum and $\inf$ for their infimum. If a sequence is not bounded above, one writes $\limsup a_n=\infty$, and if it is not bounded below, $\liminf a_n=-\infty$.
 
 ## Alice's notebook
 
@@ -182,7 +191,7 @@ The braces $\{a_k:k\ge n\}$ hold all marks from bell $n$ on. If a sequence is no
 
 ## History notes
 
-**The habit of the sea.** The people who look after the tide gauges on the British coast distinguish the same two things. For each harbour they give the "highest astronomical tide", the highest level that is to be expected in average weather, whatever the moon and the sun do. They add that this is not the highest level of all. With wind and air pressure a storm surge can push the water higher. So on the wall of a harbour there are two lines, what the sea can do by habit, and what it once did.
+**A height for the sea.** The people who look after the tide gauges on the British coast must also say how high the water comes. They use the "highest astronomical tide". This is the highest level that one can predict for average weather, whatever the moon and the sun do. They add that it is not the highest level of all, because a storm surge can push the water higher. This is not a limit superior, for it is the largest of many predicted heights and so a kind of record. But here too one has to say which highest water one means.
 
 *Source: National Tidal and Sea Level Facility, "Definitions of tidal levels and other parameters".*
 

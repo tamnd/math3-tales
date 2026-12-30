@@ -7,7 +7,7 @@ by: "Kolumm, with the dish still in his hand"
 
 On Monday the gull took Kolumm's sandwich, on Tuesday she took the next one, and on Wednesday he bought a dish of fish. A gull who has fish within reach leaves a sandwich alone. The dish had one screw. It could be fixed to the wall in one place, and there it would stay for ever. The question was where.
 
-The gull lives over lock six. The wall there is four metres long, and in the middle of it stands a lamp. Every hour the bell frightens the gull, she flies up, and she comes down again somewhere else on the wall. Kolumm had made a list. He measured in metres from the lamp, to the right with plus and to the left with minus.
+The gull lives over lock six. The wall there is four metres long, and in the middle of it stands a lamp. Every hour the bell frightens the gull, she flies up, and she comes down again somewhere else on the wall. Kolumm had made a list. It is a sequence, like the chalk marks of lock one, with one number for each bell and no last bell. He measured in metres from the lamp, to the right with plus and to the left with minus.
 
 | Bell $n$ | Place $a_n$ (m) | Side |
 |---:|---:|---|
@@ -21,7 +21,7 @@ The gull lives over lock six. The wall there is four metres long, and in the mid
 
 The gull had a rule in those days. At odd bells she sat on the left, at even bells on the right, and always $\frac12+\frac1n$ of a metre from the lamp. The list does not settle, she goes to and fro without end. So there seems to be no place for the dish. But Kolumm does not ask that she stays. He asks that she comes near the dish *again and again*, however late it gets.
 
-![Figure 1. The wall of lock six with the lamp in the middle, and the landings of the first ten bells.](figs/01-en.svg)
+![Figure 1. The wall of lock six with the lamp in the middle, and the landings of the first ten bells. The landings of bells 7 to 10 lie close to those of bells 5 and 6 and have no number here.](figs/01-en.svg)
 
 ## Lines that are kept
 
@@ -52,14 +52,14 @@ The odd bells go to $-\frac12$, and the even bells go to $\frac12$. The dish may
 |     And she went to the left. Wouldn't you?
 |
 | "Let it stand in one place. You are running in vain.
-|     She has gone, but she'll come, never fear.
+|     She has gone, but she won't disappear.
 | She goes off, and comes back, and goes off once again,
-|     And each time that she comes, she's more near."
+|     And she lands every time nearer here."
 :::
 
 ## Two places mean no limit
 
-The two places prove something. Suppose that a whole list converges to $L$. You name how near, and from some bell $N$ on all landings are that near to $L$. Now strike out lines. The first line that is left has a bell of at least $1$, the second a bell of at least $2$, and line $k$ a bell of at least $k$, because each kept line takes a later bell. So from line $N$ on all the kept landings are late enough, and they are that near to $L$ as well.
+The two places prove something. Suppose that a whole list converges to $L$. You name how near, and from some bell $N$ on all landings are that near to $L$. Now strike out lines. The second line that is left can't be earlier than bell $2$, the third can't be earlier than bell $3$, and line $k$ can't be earlier than bell $k$. So from line $N$ on all the kept landings belong to bell $N$ or later bells, and they are that near to $L$ as well.
 
 *A subsequence of a convergent sequence goes to the same limit.* The gull's list has two subsequences that go to different places. So the whole list has no limit. This is a quick way to show that something does not settle: find two parts of it that go to different places.
 
@@ -81,15 +81,15 @@ It is two metres long. Now divide it again, and for the same reason one of its h
 | 5 | 12.5 cm | endlessly many |
 | 10 | about 4 mm | endlessly many |
 
-Each piece lies inside the one before it, and the lengths go to $0$. Chapter 1 has told what happens then: closed pieces of this kind, one inside the other, have a number in common, because the number line has no gaps. Let $x$ be this number. That is where the dish goes.
+Each piece lies inside the one before it, and the lengths go to $0$. Both ends of a piece belong to it. Such a piece is called *closed*, and $[a,b]$ is the closed piece from $a$ to $b$. Chapter 1 has told what happens then: closed pieces, one inside the other, have a number in common, because the number line has no gaps. Let $x$ be this number. That is where the dish goes.
 
-To see that this does what it should, we try it with the list from Wednesday, where we know the answer. Both halves get endlessly many landings there. In such a case we agree to take the left one.
+To see that this does what it should, we try it with the list from Wednesday, where we know the answer. Both halves get endlessly many landings there. In such a case either half will do, and here we always take the left one.
 
 ![Figure 3. The wall of Wednesday, divided five times. The orange piece always gets endlessly many landings, and it closes in on −½. On its right stands the bell that was chosen.](figs/03-en.svg)
 
-The pieces are $[-2,0]$, then $[-1,0]$, then $\left[-1,-\frac12\right]$, and they close in on $-\frac12$.
+The pieces are $[-2,0]$, then $[-1,0]$, then $\left[-1,-\frac12\right]$, and they close in on $-\frac12$. With the right half at the first step they would close in on $\frac12$. The place that one finds may be one of several.
 
-Now we still need the subsequence, and we choose it one landing at a time. From the first piece take any landing, say bell $1$. From the second piece take one that comes *later*. There must be one, since the piece gets endlessly many landings and only a finite number of bells have rung so far. In the third piece again a later one, and so on. On Wednesday's list this can give the bells $1,3,5,7,9$. The landing number $k$ and the place $x$ lie in the same piece, whose length is $4$ metres divided by $2^k$. So
+Now we still need the subsequence, and we choose it one landing at a time. From the first piece take any landing, say bell $1$. From the second piece take one that comes *later*. There must be one, since the piece gets endlessly many landings and only a finite number of bells have rung so far. In the third piece again a later one, and so on. On Wednesday's list this can give the bells $1,3,5,7,9$. The landing that we chose as number $k$ is $a_{n_k}$. It lies in the piece that we get after dividing $k$ times. The place $x$ lies in this piece too, and its length is $4$ metres divided by $2^k$. So
 
 $$|a_{n_k}-x|\le\frac4{2^k},$$
 
@@ -117,27 +117,33 @@ That can't be read from the list. A hundred landings on the left tell nothing ab
 | Is it left or is it right?
 | No one tells you, day or night.
 |
-| Cut the half, then cut the quarter.
-| What is left is short, then shorter,
-| Till the place where she'll be seen
+| Halve the half, and halve it twice.
+| Every time you keep one slice,
+| Till the last that you have seen
 | Is no wider than a bean.
 :::
 
 ## The lookouts, and the open sea
 
-There is a second way to the same theorem, and it uses lock one. Call a landing a *lookout* if no later landing is further to the right. If there are endlessly many lookouts, take these: each one is at most as far to the right as the one before it, so they decrease. If the lookouts come to an end, or if there are none, start after the last of them. No landing there is a lookout, so each one has a later one further to the right. Go to that one, and from there to the next, and the places increase.
+There is a second way to the same theorem, and it uses lock one. Call a landing a *lookout* if no later landing is further to the right. Then there are two cases.
+
+*There are endlessly many lookouts.* Then keep just these. On Wednesday they are the landings on the right, $1$, $0.75$, $0.667$, $0.625$ and so on. After a lookout nothing lies further to the right, and so the next lookout does not either. The kept places decrease.
+
+*The lookouts come to an end, or there are none.* Take a gull who goes a little further out each time: $-0.5$, $1$, $-1.167$, $1.25$, $-1.3$, $1.333$. She has no lookout, so begin with her first landing. In a list with some lookouts, begin after the last of them. From there on no landing is a lookout, so after each one there is a later one further to the right. Go to that one, and from there again to a later one further to the right. Here this gives $-0.5$, $1$, $1.25$, $1.333$ and so on. The kept places increase.
 
 Either way one gets a *monotone* subsequence. This works for each sequence whatever. If the sequence is bounded too, the monotone convergence theorem from lock one does the rest.
 
-![Figure 5. Two lists, with right drawn upwards. In the first there are endlessly many lookouts, and they go down. In the second there is none, and one can always climb on.](figs/05-en.svg)
+![Figure 5. Two lists, with right drawn upwards. In the first there are endlessly many lookouts. No later point lies above the dotted line of a lookout. In the second there is no lookout, and one can always climb on.](figs/05-en.svg)
 
-Without the wall all this fails. Take a gull who flies out to sea, one metre further at each bell: $a_n=n$. One can strike out lines as one likes, what is left goes out to sea as well. The proof stops at its first step, because there is no wall to divide. And where there is a wall, one has something in hand even if nothing seems to have an order. Somebody makes better and better attempts at a thing, the attempts jump about, and still there is a place near which they gather. Many proofs in calculus begin like that.
+Without the wall all this fails. Take a gull who flies out to sea, one metre further at each bell: $a_n=n$. One can strike out lines as one likes, what is left goes out to sea as well. The proof stops at its first step, because there is no wall to divide.
+
+What is the theorem good for? Somebody looks for the highest place on a road between two villages. He puts up a flag, then a flag at a higher place, and so on, so that the heights go to their supremum. The flags may jump from one end of the road to the other. But the road is bounded, so some of the flags form a subsequence that goes to one place. Chapter 5 will show that no place on the road is higher than this one. There may be others that are just as high.
 
 ## The road so far
 
 ![Figure 6. From a list that does not settle to a place for the dish.](figs/06-en.svg)
 
-In the end Kolumm fixed the dish beside the lamp, in the middle, because there the screw held best.
+In the end Kolumm fixed the dish beside the lamp, in the middle, because there the screw held best. For a screw it was the best place, and for a dish the worst one. By Wednesday's rule the gull always lands more than half a metre from the lamp.
 
 On his way home he thought about lock eight. Its marks jump up and down like the gull, but the jumps get smaller, and he had the feeling that this water has only *one* place. Can one know such a thing from the marks, without knowing the place?
 

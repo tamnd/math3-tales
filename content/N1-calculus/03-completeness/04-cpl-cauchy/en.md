@@ -19,9 +19,9 @@ Lock eight gives and takes. At bell 1 Kolumm lets in one metre, at bell 2 he let
 | 10 | 1/10 out | 0.646 |
 | 11 | 1/11 in | 0.737 |
 
-These marks keep no direction, so the theorem of lock one is silent. To make a bet as in the last chapter, one would have to name the goal, and nobody knows it. But the forks do not ask for a goal. A fork has a width, for example ten centimetres. One holds it against two marks. If both of them go between the prongs, the fork fits.
+These marks keep no direction, so the theorem of lock one is silent. To make a bet as in the last chapter, one would have to name the goal, and nobody knows it. But the forks do not ask for a goal. A fork has a width, for example ten centimetres. One holds it against two marks. If both of them go between the prongs, the fork fits. A pair that is exactly as wide as the fork does not go in.
 
-![Figure 1. A fork of ten centimetres against two marks of lock eight. The late pair fits, the early pair does not.](figs/01-en.svg)
+![Figure 1. A fork of ten centimetres against two pairs of marks of lock eight. The late pair fits, the early pair does not.](figs/01-en.svg)
 
 ## Any two of the later marks
 
@@ -67,7 +67,7 @@ At lock nine Kolumm only lets water in: one metre, then a half, then a third, at
 | 100 | 200 | 0.691 |
 | 1000 | 2000 | 0.693 |
 
-It fits nowhere in this table. And it can't fit on any pair of this kind. From bell $n$ to bell $2n$ there are $n$ steps, and the smallest of them is the last, $\frac1{2n}$. So together they bring at least
+No pair in this table fits. In the first row the rise is exactly half a metre, and that is already too much. And it can't fit on any pair of this kind. From bell $n$ to bell $2n$ there are $n$ steps, and the smallest of them is the last, $\frac1{2n}$. So together they bring at least
 
 $$n\cdot\frac1{2n}=\frac12.$$
 
@@ -92,7 +92,7 @@ So there is no bell from which on this fork always fits. The steps go to zero, a
 
 Now for the thing that the office wanted. The forks fit in lock eight. Does it follow that the water comes to rest?
 
-The other direction is easy. If the marks have a goal $L$, then from some bell on each of them is less than five centimetres away from it. To get from one such mark to another one can go by way of $L$, and that is less than five and five centimetres. So the fork of ten centimetres fits. Whoever comes near to one goal comes near to each other.
+The other direction is easy. If the marks have a goal $L$, then from some bell on each of them is less than five centimetres away from it. To get from one such mark to another one can go by way of $L$, and that is less than five and five centimetres. So the fork of ten centimetres fits. Marks that all come near to one goal come near to each other.
 
 But can marks not crowd together round nothing? They press closer and closer, and in the middle there is no number? For this we call the gull from the last tale.
 
@@ -104,7 +104,7 @@ But can marks not crowd together round nothing? They press closer and closer, an
 
 ![Figure 4. One late mark lies near L, and every other late mark lies near to it. So all late marks lie near L.](figs/04-en.svg)
 
-Five and five are ten here, and in the same way half of $\varepsilon$ and half of $\varepsilon$ make $\varepsilon$. So we have the **Cauchy criterion**: a sequence of real numbers converges if and only if it is a Cauchy sequence. Lock eight got its certificate. Its water comes to rest at about $0.693$ metres, but nobody had to know that beforehand.
+Five and five are ten here, and in the same way half of $\varepsilon$ and half of $\varepsilon$ make $\varepsilon$. So we have the **Cauchy criterion**: a sequence of real numbers converges if and only if it is a Cauchy sequence. Lock eight got its certificate. Its water comes to rest at about $0.693$ metres. One can see this from two neighbouring marks, because all later marks lie between them: mark $1000$ is at about $0.6926$ and mark $1001$ at about $0.6936$. But for the certificate nobody had to know the place.
 
 ## What one may say before the end
 
@@ -118,11 +118,13 @@ and so on. If one adds the right sides, $\frac1{11}$ goes away against $\frac1{1
 
 ## Marks on a wall of fractions
 
-There is one place where all this goes wrong. The sides of the square cloth from lock one were $2$, $\frac32$, $\frac{17}{12}$, $\frac{577}{408}$. They are fractions, and each fork fits on them from some step on. Their goal is $\sqrt2$, and that is no fraction. If a wall knows only fractions, there really is a crowd that presses together round nothing.
+There is a wall on which the criterion fails. The sides of the square cloth from lock one were $2$, $\frac32$, $\frac{17}{12}$, $\frac{577}{408}$. They are fractions. They go down to $\sqrt2$ and never below it, so any two late sides lie between $\sqrt2$ and the first late side. That is why each fork fits on them from some step on. But their goal $\sqrt2$ is no fraction. If a wall knows only fractions, there really is a crowd that presses together round nothing.
 
-![Figure 5. The sides of the cloth press together. Among the fractions there is a gap where they should arrive.](figs/05-en.svg)
+The picture shows this wall three times, each time a smaller piece of it and larger. In each row a side of the cloth lies still nearer to $\sqrt2$. There are fractions as near to $\sqrt2$ as you like, but none of them is $\sqrt2$.
 
-In our proof it was the gull's place that helped, and that place is there because the number line has no gaps. One can also turn this round. Start with nothing but the fractions. Wherever fractions press together round nothing, put a new number there. In this way one can build *all* real numbers, and two crowds count as the same number if the distance between their fractions goes to zero.
+![Figure 5. The sides of the cloth press together. At the place where they should arrive there is no fraction.](figs/05-en.svg)
+
+In our proof it was the gull's place that helped, and that place is there because the number line has no gaps. One can also turn this round. Start with nothing but the fractions. Wherever fractions press together round nothing, put a new number there. In this way one can build *all* real numbers. Different crowds can give the same number. The fractions $1.4$, $1.41$, $1.414$ and so on are such a crowd, and the sides of the cloth are another one. Compare the first fraction with the first side, the second with the second, and so on. If these distances go to zero, the two crowds count as one number. Here it is $\sqrt2$.
 
 ## The road so far
 
@@ -139,7 +141,9 @@ Kolumm sent the certificate for lock eight and kept the forks. In the evening he
 > **Steps that shrink fast.** If $0\le r<1$ and $|a_{n+1}-a_n|\le C\,r^n$ for all $n$, then $(a_n)$ is a Cauchy sequence, and its limit $L$ satisfies
 > $$|a_n-L|\le\frac{C\,r^n}{1-r}.$$
 
-The third box is good for steps of which each is, for example, at most half of the one before. Then all steps that are still to come make together at most twice the next one. In lock nine the steps do not shrink by a fixed factor, and so the box says nothing about it.
+The third box is good for steps that shrink by a fixed factor $r$ or faster. The number $C$ says how large the first step may be. For example, let the steps be $\frac12,\frac14,\frac18$ of a metre and so on. After the step $\frac18$ there are still $\frac1{16},\frac1{32}$ and so on to come. Each of them fills half of what is missing, so together they make $\frac18$, twice the next step.
+
+For another factor one needs the sum $1+r+r^2+\cdots+r^k$. Multiply it by $1-r$, and all goes away except $1-r^{k+1}$. That is at most $1$. So the sum is at most $\frac1{1-r}$, however many steps there are. For $r=\frac12$ this is $2$, and for $r=\frac13$ it is $\frac32$. In lock nine the steps do not shrink by a fixed factor, and so the box says nothing about it.
 
 ## Alice's notebook
 
@@ -155,10 +159,10 @@ The third box is good for steps of which each is, for example, at most half of t
 
 1. What must one show if one wants to prove that a sequence is *not* a Cauchy sequence?
 2. The marks are $1,\frac12,\frac13,\frac14$ and so on. From which bell on does the fork of one centimetre fit on any two?
-3. The water starts at $0$. The steps are $-\frac13,+\frac19,-\frac1{27},+\frac1{81}$ and so on, each a third of the one before. After the step $\frac1{81}$ Oliver stops. How far away from the place of rest is he at most?
+3. The water starts at a height of $1$ metre. The steps are $-\frac13,+\frac19,-\frac1{27},+\frac1{81}$ and so on, each a third of the one before. After the step $\frac1{81}$ Oliver stops. How far away from the place of rest is he at most?
 
 ::: {.answers}
-**Answers.** 1. One fork is enough, a single width for which no bell works: from each bell on there is a pair on which it does not fit. In lock nine it is the half-metre fork, with the pair $n$ and $2n$. 2. From bell 100 on. All later marks lie between $0$ and $\frac1{100}$, and none of them is $0$, so two of them are less than $\frac1{100}$ apart. 3. The next step has the size $\frac1{243}$, and each further one is a third of the one before. Together they are at most $\frac1{243}\cdot\left(1+\frac13+\frac19+\cdots\right)=\frac1{243}\cdot\frac32=\frac1{162}$. Oliver is less than a hundredth away, and he has not asked where the goal is.
+**Answers.** 1. One fork is enough, a single width for which no bell works: from each bell on there is a pair on which it does not fit. In lock nine it is the half-metre fork, with the pair $n$ and $2n$. 2. From bell 100 on. All later marks lie between $0$ and $\frac1{100}$, and none of them is $0$, so two of them are less than $\frac1{100}$ apart. 3. The next step has the size $\frac1{243}$, and each further one is a third of the one before. The sum $1+\frac13+\frac19+\cdots$ is at most $\frac32$, as the third box says. So all further steps make together at most $\frac1{243}\cdot\frac32=\frac1{162}$. Oliver is less than a hundredth away, and he has not asked where the goal is.
 :::
 
 ## History notes

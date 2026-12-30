@@ -25,6 +25,8 @@ if __name__ == '__main__':
         assert b - a == F(1, n + 1) and all(a <= v <= b for v in SWING[n - 1:])
     assert F(1, 11) < F(1, 10) and 0.090 < 1 / 11 < 0.091 and F(1, 101) < F(1, 100)
     assert abs(float(swing(400)) - log(2)) < 0.002 and f'{log(2):.3f}' == '0.693'
+    late = float(sum(F((-1) ** (n + 1), n) for n in range(1, 1001)))
+    assert f'{late:.4f}' == '0.6926' and f'{late + 1 / 1001:.4f}' == '0.6936' and late < log(2) < late + 1 / 1001
     # lock nine: from bell n to bell 2n at least half a metre
     for n in range(1, 200):
         assert creep(2 * n) - creep(n) >= F(1, 2) and all(F(1, k) >= F(1, 2 * n) for k in range(n + 1, 2 * n + 1))
@@ -42,10 +44,13 @@ if __name__ == '__main__':
         x = (x + 2 / x) / 2
         cloth.append(x)
     assert cloth[:4] == [2, F(3, 2), F(17, 12), F(577, 408)] and all(v * v != 2 for v in cloth) and cloth[2] - cloth[3] < F(1, 400)
+    assert all(cloth[k] > cloth[k + 1] and cloth[k] ** 2 > 2 for k in range(4))
+    assert F(1, 16) + F(1, 32) + F(1, 64) + F(1, 128) + F(1, 128) == F(1, 8)
+    assert all((1 - r) * sum(r ** j for j in range(k + 1)) == 1 - r ** (k + 1) for r in (F(1, 2), F(1, 3)) for k in range(9))
     # the questions: 1/n, and steps of 1/3, 1/9, ...
     assert all(abs(F(1, m) - F(1, n)) < F(1, 100) for n in range(100, 140) for m in range(100, 400))
-    thirds = [F(0), *accumulate(F((-1) ** n, 3 ** n) for n in range(1, 40))]
-    limit = -F(1, 4)
+    thirds = [1 + v for v in (F(0), *accumulate(F((-1) ** n, 3 ** n) for n in range(1, 40)))]
+    limit = F(3, 4)
     assert abs(thirds[4] - limit) < F(1, 162) and F(1, 3 ** 5) / (1 - F(1, 3)) == F(1, 162)
-    assert thirds[4] == F(-20, 81) and abs(thirds[-1] - limit) < F(1, 10 ** 15)
+    assert thirds[4] == F(61, 81) and abs(thirds[-1] - limit) < F(1, 10 ** 15)
     print('ok')

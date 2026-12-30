@@ -10,16 +10,16 @@ STONE = '#d9d2c3'
 TEXT = {
     'en': dict(titles=['The wall with ten landings', 'The landings after each bell, two groups', 'A wall that is divided five times', 'Forty landings without a rule',
                        'A list with lookouts and a list without', 'The steps of the tale'],
-               lamp='lamp', bell='bell', place='place (m)', bells='bells', kept='odd bells: to −½', other='even bells: to ½', chosen='chosen bell', count='{} on the left', count2='{} on the right',
+               lamp='lamp', bell='bell', place='place (m)', bells='bells', kept='odd bells: to −½', other='even bells: to ½', chosen='chosen bell', whole='the whole wall', count='{} on the left', count2='{} on the right',
                yes='lookouts', no='no lookout',
                road=[('A list', 'she flies to and fro'), ('Struck out lines', 'a subsequence'), ('Two places', 'so there is no limit'),
                      ('No rule', 'only the wall is sure'), ('Halving', 'endlessly many each time'), ('A place', 'nobody can point to it')]),
     'vi': dict(titles=['Bức tường với mười chỗ đậu', 'Các chỗ đậu theo từng hồi chuông, chia hai nhóm', 'Bức tường được chia năm lần', 'Bốn mươi lần đậu không theo quy tắc',
                        'Một danh sách có chỗ canh và một danh sách không có', 'Các bước của câu chuyện'],
-               lamp='cây đèn', bell='hồi', place='chỗ đậu (m)', bells='hồi chuông', kept='hồi lẻ: về −½', other='hồi chẵn: về ½', chosen='hồi được chọn', count='{} lần bên trái', count2='{} lần bên phải',
+               lamp='cây đèn', bell='hồi', place='chỗ đậu (m)', bells='hồi chuông', kept='hồi lẻ: đến −½', other='hồi chẵn: đến ½', chosen='hồi được chọn', whole='cả bức tường', count='{} lần bên trái', count2='{} lần bên phải',
                yes='chỗ canh', no='không có chỗ canh',
                road=[('Danh sách', 'chim bay qua bay lại'), ('Gạch bớt dòng', 'được dãy con'), ('Hai chỗ', 'nên không có giới hạn'),
-                     ('Không quy tắc', 'chỉ chắc là còn trên tường'), ('Chia đôi mãi', 'luôn được đậu vô hạn lần'), ('Có một chỗ', 'mà không ai chỉ ra được')]),
+                     ('Không quy tắc', 'chỉ biết còn trên tường'), ('Chia đôi mãi', 'luôn được đậu vô hạn lần'), ('Có một chỗ', 'mà không ai chỉ ra được')]),
 }
 
 
@@ -97,6 +97,8 @@ def halving(s, lang, t, num):
         if k:
             s.dot(x(first(CHOSEN[k - 1])), y, INK, 5)
             s.text(632, y + 6, CHOSEN[k - 1], bold=True)
+        else:
+            s.text(632, y + 5, t['whole'], GREY, size=14)
     s.line(x(-.5), 30, x(-.5), 292, INK, 1.5, '5 5')
     s.text(x(-.5), 312, '−½', bold=True)
     for v in (-2, 0, 2):
@@ -112,7 +114,7 @@ def forty(s, lang, t, num):
     lamp(s, 350, 90, 40)
     s.line(350, 90, 350, 160, INK, 2, '6 5')
     for v in row:
-        s.line(x(v), 94, x(v), 128, BLUE if v < 0 else ORANGE, 2.5)
+        s.line(x(v), 94, x(v), 128, BLUE if v < 0 else ORANGE, 1.6)
     left = sum(v < 0 for v in row)
     s.text(x(-1), 165, t['count'].format(left), BLUE, bold=True)
     s.text(x(1), 165, t['count2'].format(40 - left), '#a85000', bold=True)

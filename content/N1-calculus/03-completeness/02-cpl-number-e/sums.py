@@ -42,7 +42,12 @@ if __name__ == '__main__':
         if n > 1:
             assert highs[n - 2] == (1 + F(1, n)) ** n * (1 + F(1, n * n - 1)) ** n and 1 + F(n, n * n - 1) > 1 + F(1, n)
     assert highs[:2] == [4, F(27, 8)] and f'{high(3):.4f}' == '3.1605'
-    assert f'{high(5):.3f}' == '2.986' and high(5) < 3
+    assert f'{high(5):.3f}' == '2.986' and high(5) < 3 and all(lows[k] < lows[4] < 3 for k in range(4))
+    # the general steps: the multipliers of n and n + 1 parts, for the honest and the dishonest year
+    for n in range(1, 80):
+        assert (1 + F(1, n + 1)) / (1 + F(1, n)) == F(n * (n + 2), (n + 1) ** 2) == 1 - F(1, (n + 1) ** 2)
+        assert (1 - F(1, n + 1)) * (1 + F(1, n)) == 1 and F(n + 1, n * (n + 2)) > F(1, n + 1)
+        assert highs[n - 1] == ((1 + F(1, n + 1)) * (1 + F(1, n * (n + 2)))) ** (n + 1)
     # the table of the two columns
     assert [f'{high(n):.4f}' for n in (1, 10, 100, 1000)] == ['4.0000', '2.8531', '2.7319', '2.7196']
     assert [f'{low(n):.4f}' for n in (1, 10, 100, 1000)] == ['2.0000', '2.5937', '2.7048', '2.7169']

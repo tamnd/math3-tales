@@ -32,6 +32,7 @@ if __name__ == '__main__':
             assert F(1, n - 1) - F(1, n) == F(1, (n - 1) * n) > POUR[n - 1]   # what may be used, and what is poured
             assert MARKS[n - 1] > MARKS[n - 2]
     assert [f'{float(EDGE - MARKS[n - 1]):.3f}' for n in (1, 2, 3, 4)] == ['1.000', '0.750', '0.639', '0.576']
+    assert EDGE - MARKS[2] == F(3, 4) - F(1, 9) == F(23, 36) > F(1, 3) and F(1, 9) < F(1, 2) - F(1, 3) == F(1, 6)
     # Oliver on the ladder: the first bell after which a height is wet
     wet = {h: next(n for n in range(1, 1001) if MARKS[n - 1] > h) for h in (F(3, 2), F(8, 5))}
     assert wet == {F(3, 2): 7, F(8, 5): 22}

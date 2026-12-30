@@ -13,17 +13,17 @@ TEXT = {
     'en': dict(titles=['A fork of ten centimetres on two pairs of marks', 'Thirty marks of lock eight and the band from bell 10 on', 'Lock nine with the rises from 5 to 10 to 20 to 40',
                        'A mark near L and the other marks near to it', 'Fractions that press together, in three enlargements', 'The steps of the tale'],
                pair='mark {} and mark {}', yes='The fork fits.', no='The fork does not fit.', height='height (m)', bells='bells', band='the band is 1/11 m wide', from10='bell 10',
-               one='one late mark', other='any other late mark', five='less than 5 cm', ten='together less than 10 cm', gap='no fraction here',
+               one='one late mark', other='any other late mark', five='less than 5 cm', ten='together less than 10 cm', gap='not a fraction',
                zoom=['the wall', 'about seven times larger', 'about 120 000 times larger'],
                road=[('A fork', 'it asks for no goal'), ('Any two late marks', 'a Cauchy sequence'), ('Lock nine', 'small steps are too little'),
-                     ('A wall', 'the marks are bounded'), ('The gull\'s place', 'near it again and again'), ('Half and half', 'so all marks go there')]),
+                     ('The gull on a wall', 'near a place for ever'), ('Half and half', 'so all marks go there'), ('Before the end', 'how much can still come')]),
     'vi': dict(titles=['Nĩa mười xentimét áp vào hai cặp vạch', 'Ba mươi vạch của âu thứ tám và dải từ hồi 10 trở đi', 'Âu thứ chín, nước dâng từ hồi 5 đến 10, đến 20, đến 40',
                        'Một vạch gần L và các vạch khác gần vạch ấy', 'Các phân số xúm lại gần nhau, phóng to ba mức', 'Các bước của câu chuyện'],
                pair='vạch {} và vạch {}', yes='Nĩa vừa.', no='Nĩa không vừa.', height='độ cao (m)', bells='hồi chuông', band='dải rộng 1/11 m', from10='hồi 10',
-               one='một vạch đến muộn', other='vạch đến muộn bất kỳ khác', five='chưa tới 5 cm', ten='cộng lại chưa tới 10 cm', gap='ở đây không có phân số',
+               one='một vạch về sau', other='vạch về sau bất kỳ khác', five='chưa tới 5 cm', ten='cộng lại chưa tới 10 cm', gap='không phải phân số',
                zoom=['bức tường', 'phóng to khoảng bảy lần', 'phóng to khoảng 120 000 lần'],
                road=[('Cái nĩa', 'không hỏi đích ở đâu'), ('Hai vạch bất kỳ', 'dãy Cauchy'), ('Âu thứ chín', 'bước nhỏ chưa đủ'),
-                     ('Bức tường', 'dãy bị chặn'), ('Chỗ của hải âu', 'quay lại gần mãi'), ('Một nửa, một nửa', 'nên mọi vạch về đó')]),
+                     ('Hải âu, bức tường', 'quay lại gần mãi'), ('Một nửa, một nửa', 'nên mọi vạch về đó'), ('Khi chưa xong', 'còn thêm được bao nhiêu')]),
 }
 
 
@@ -37,7 +37,7 @@ def fork(s, x, y, wide):
 
 def pairs(s, lang, t, num):
     unit = 520
-    for j, (m, n) in enumerate(((11, 12), (3, 4))):
+    for j, (m, n) in enumerate(((10, 11), (3, 4))):
         x0 = 14 + 342 * j
         y = lambda v: 250 - (float(v) - .5) * unit
         s.rect(x0, 50, 92, 210, STONE)
@@ -125,13 +125,13 @@ def crowd(s, lang, t, num):
     for i, (a, b, marks) in enumerate(rows):
         x = lambda v: 40 + 620 * (v - a) / (b - a)
         y = 78 + 100 * i
-        s.text(40, y - 46, t['zoom'][i], GREY, at='start', size=15)
+        s.text(660, y - 46, t['zoom'][i], GREY, at='end', size=15)
         s.line(40, y, 660, y, INK, 2)
         for v, name in marks:
-            s.line(x(v), y - 11, x(v), y + 11, BLUE, 4)
-            s.text(x(v) + (6 if i == 0 and name == '17/12' else 0), y - 18, name, bold=True, size=15)
+            s.line(x(v), y - 20, x(v), y + 9, BLUE, 4)
+            s.text(x(v) + (6 if i == 0 and name == '17/12' else 0), y - 26, name, bold=True, size=15)
         s.add(f'<circle cx="{x(root):.1f}" cy="{y}" r="7" fill="#fff" stroke="{ORANGE}" stroke-width="3"/>')
-        s.text(x(root), y + 30, '√2: ' + t['gap'] if i else '√2', '#a85000', size=15)
+        s.text(x(root) - 8, y + 30, '√2: ' + t['gap'], '#a85000', at='start', size=15)
 
 
 def draw(lang, t, num):

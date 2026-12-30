@@ -52,6 +52,9 @@ if __name__ == '__main__':
     assert lookouts(row)[:60] == list(range(2, 121, 2)) and first(2) > first(4) > first(6)
     assert all(wide(n + 2) > wide(n) for n in range(2, 300, 2)) and all(wide(n) < 0 for n in range(1, 300, 2))
     assert all(-2 <= wild(n) <= 2 for n in range(1, 400))
+    assert [f'{float(first(n)):.3f}' for n in (2, 4, 6, 8)] == ['1.000', '0.750', '0.667', '0.625'] and all(abs(first(n)) > F(1, 2) for n in range(1, 500))
+    assert [f'{float(wide(n)):.3f}' for n in range(1, 7)] == ['-0.500', '1.000', '-1.167', '1.250', '-1.300', '1.333']
+    assert all(any(wide(m) > wide(n) for m in range(n + 1, n + 3)) for n in range(1, 300))      # nobody is a lookout
     # the questions: 1, 2, 1/3, 4, 1/5 ...; the place of the bells 6k in cos(n pi / 3)
     odd = [F(1, n) for n in range(1, 40, 2)]
     assert odd == sorted(odd, reverse=True)

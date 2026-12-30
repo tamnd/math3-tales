@@ -37,6 +37,8 @@ if __name__ == '__main__':
     assert [wet(F(s, 100)) for s in (150, 130, 120, 110, 105)] == [0, 1, 2, 4, 9]
     assert wet(1) == 5000 and wet(F(9, 10)) == 5000 and mark(1000) - 1 == F(1, 1000)
     assert mark(10) == F(11, 10) and all(mark(n) < F(11, 10) for n in range(11, 3000))
+    assert [n for n in range(1, 3000) if mark(n) > F(11, 10)] == [2, 4, 6, 8] and mark(100) == F(101, 100) == high(99)
+    assert .01 < float(-F(11, 10) - mark(9)) < .012 and all(mark(n) > F(-11, 10) for n in range(10, 3000))
     # Oliver at bell 6
     jump = [F(3) if n == 6 else mark(n) for n in range(1, 2001)]
     assert all(max(jump[n - 1:]) == 3 for n in range(1, 7)) and all(max(jump[n - 1:]) == high(n) for n in range(7, 200))

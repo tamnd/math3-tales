@@ -31,21 +31,25 @@ But increasing is not enough. If Kolumm let in half a metre at each bell, that w
 
 So does the water of the rule book run over? The wall is two metres high. Up to now every mark has been lower than that, but Alice did not want to stand there until the last bell. She made a promise instead: *after bell $n$ at least $\frac1n$ of a metre is still free below the edge.*
 
-After bell 1 it is true, for one metre is free. After bell 2 there should be a half, and there is three quarters. Now go from bell 2 to bell 3. The promise shrinks from a half to a third, so a sixth of a metre may be used up. Kolumm lets in only a ninth. The promise holds again.
+After bell 1 it is true, for one metre is free. After bell 2 there should be a half, and there is three quarters. At bell 3 Kolumm lets in a ninth. What is left is
+
+$$\frac34-\frac19=\frac{23}{36},\qquad\text{and that is more than}\qquad\frac13.$$
+
+Alice did not want to do such a sum for every bell. So she looked at the promise itself. Before bell 3 at least a half was free. After it, a third is enough. A half less a third is a sixth, so Kolumm may take up to a sixth of a metre, and he takes only a ninth. The promise holds again.
 
 ![Figure 2. What the promise lets Kolumm use, and what he lets in. The orange bar is always the shorter one.](figs/02-en.svg)
 
 It goes like this at every bell. From $\frac1{n-1}$ to $\frac1n$ the promise shrinks by
 
-$$\frac1{n-1}-\frac1n=\frac1{(n-1)\,n},\qquad\text{and}\qquad\frac1{n\cdot n}<\frac1{(n-1)\,n}.$$
+$$\frac1{n-1}-\frac1n=\frac{n-(n-1)}{(n-1)\,n}=\frac1{(n-1)\,n}.$$
 
-What he lets in is less than what may be used, whichever bell it is. There is always a little free wall, and the water never reaches the edge. The sequence is **bounded above**, and $2$ is an upper bound: a number that no mark ever passes.
+Kolumm lets in $\frac1{n\cdot n}$, and that is less, because $n\cdot n$ is more than $(n-1)\,n$. If the old promise held, the new one holds too, whichever bell it is. There is always a little free wall, and the water never reaches the edge. The sequence is **bounded above**, and $2$ is an upper bound: a number that no mark ever passes.
 
 ## Oliver's shoes
 
 Oliver took this to mean that the water would come to rest at the edge. To be near when it happened, he climbed down the ladder in the lock and sat on a rung with his shoes just over the water.
 
-Let us call a height *dry* if no mark ever gets above it, at no bell whatever. Two metres is dry; Alice has just shown it. Oliver wanted the lowest place with dry shoes. He sat at $1.5$ metres, and bell 7 drove him away. He sat at $1.6$, and at bell 22 he emptied his shoes again. After that he sat a little below $1.7$, and there he stayed dry through the whole evening. It proved nothing. One wet shoe shows that a height is not dry. A dry shoe shows only that it is early.
+Let us call a height *dry* if no mark ever gets above it, at no bell whatever. Two metres is dry; Alice has just shown it. Oliver wanted the lowest place with dry shoes. He sat at $1.5$ metres, and bell 7 drove him away. He sat at $1.6$, and at bell 22 he emptied his shoes again. After that he sat a little below $1.7$, and there he stayed dry through the whole evening. It proved nothing. One wet shoe shows that a height is not dry. But no shoe can show that a height is dry, because the next bell is always still to come.
 
 ::: {.verse}
 **The Sitter on the Ladder**
@@ -63,17 +67,17 @@ Let us call a height *dry* if no mark ever gets above it, at no bell whatever. T
 
 Is there a lowest dry height at all? This is a question about numbers and not about shoes, and Chapter 1 has answered it. The number line has no gaps: if a collection of numbers has an upper bound, it has a lowest upper bound, its **supremum**. The marks have the upper bound $2$. So there is a lowest dry height, and we call it $s$. We do not know how high $s$ is. We know that it is there.
 
-![Figure 3. Wet heights and dry heights. The border between them is s, the lowest height that stays dry for ever.](figs/03-en.svg)
+![Figure 3. Wet heights and dry heights. The border between them is s, the lowest height that stays dry for ever. The picture begins at 1.4 metres.](figs/03-en.svg)
 
 ## The water comes to rest at s
 
-What does it mean that the water comes to rest at $s$? It is the bet of the last chapter. You name how near, as small as you like. I name a bell from which on every mark is that near to $s$. If I can always answer, then $s$ is the **limit** of the marks, and one says that they converge to $s$.
+What does it mean that the water comes to rest at $s$? The surface never stands quite still. Kolumm lets in some water at each bell, so the marks go on rising, and none of them is ever exactly at $s$. But they come as near to $s$ as you like, and they stay that near. It is the bet of the last chapter. You name how near, as small as you like. I name a bell from which on every mark is that near to $s$. If I can always answer, then $s$ is the **limit** of the marks, and one says that they converge to $s$.
 
 "A hundredth of a metre," said Kolumm.
 
 Alice looked at the height $s-0.01$. It is lower than $s$, and $s$ is the *lowest* dry height. So $s-0.01$ is not dry, which means that some mark gets above it. Let that be the mark of bell $N$. From then on the marks can't go down, so all later ones are above $s-0.01$ too. And none of them is above $s$, because $s$ is dry. From bell $N$ on every mark lies in the last hundredth below $s$, and the bet is won.
 
-The hundredth did no work in this. With any width $\varepsilon>0$ in its place the three steps are the same:
+Nothing in this depends on the hundredth. Take any width in its place and call it $\varepsilon$, the Greek letter epsilon. It may be as small as you like, but not zero. The three steps are the same:
 
 $$s-\varepsilon<a_N\le a_n\le s\qquad\text{for all }n\ge N.$$
 
@@ -110,13 +114,17 @@ Kolumm had a use for it. He needed a square cloth of exactly two square metres t
 
 ![Figure 6. Three cloths of two square metres. The long side falls, the short side rises, and the shape goes to a square.](figs/06-en.svg)
 
-Why does the long side only fall? The square on the middle of two different numbers is larger than the rectangle made of them:
+Why does the long side only fall? Look at the middle of the two sides, and make a square with it. That square is larger than the cloth:
 
 $$\Bigl(\frac{x+\frac2x}2\Bigr)^2-2=\Bigl(\frac{x-\frac2x}2\Bigr)^2>0.$$
 
-So each new side is again too long for the square, the other side is too short, and the next middle is lower. The sides fall and never go below $1$. By the theorem they have a limit $L$.
+So the new side is again too long. The other side is then too short, because the area is exactly $2$. The middle of a long side and a short side is less than the long one. So the next side is lower again. The sides fall and never go below $1$, and by the theorem they have a limit $L$.
 
-And now that there is a limit, one can catch it. The new side is made from the old side, and both go to $L$. In the end the rule must therefore read $L=\frac12\left(L+\frac2L\right)$. That gives $L=\frac2L$, so $L^2=2$. The side is $\sqrt2$.
+And now that there is a limit, one can find it. When $x$ is very near $L$, then $\frac2x$ is very near $\frac2L$, and the new side is very near $\frac12\left(L+\frac2L\right)$. But the new sides go to $L$ as well. Marks can't come to rest at two different heights, so
+
+$$L=\frac12\Bigl(L+\frac2L\Bigr).$$
+
+That gives $L=\frac2L$, so $L^2=2$. The side is $\sqrt2$.
 
 Each side in the table is a fraction, and no fraction has the square $2$. On a wall that knew only fractions, these marks would fall and be bounded, and they would have nowhere to rest. The theorem holds because the number line has no gaps.
 
@@ -139,9 +147,14 @@ His sum was right. If this water had a limit, the limit would be $0$. But the su
 |     Will bring it all that way.
 |
 | Without the lid it climbs for good.
-|     If it may turn, it may.
-| And where it rests is something else
-|     To ask another day.
+|     If up and down it goes,
+| The lid alone won't make it rest,
+|     As every harbour knows.
+|
+| So ask it first if it will rest,
+|     And only then ask where.
+| The sum will gladly name a place
+|     For rest that isn't there.
 :::
 
 Oliver hung his socks over the gate of lock two. A contract was nailed to it, about water that is lent at one hundred percent interest. "Payable in as many parts as the keeper likes," it said at the bottom. If Kolumm asks for more and more parts, does the water in lock two rise over everything, or does this one stop too, and at which number?

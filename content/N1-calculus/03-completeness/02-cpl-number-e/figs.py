@@ -13,19 +13,19 @@ TEXT = {
                parts=['1 part', '2 parts', '4 parts', '12 parts'], start='start', end='end of year', m='m',
                mult='multiplier 1 + 1/n', times='how often one multiplies', n='parts',
                whole='a ninth of the whole each time', left='a ninth of what is left each time', begin='start', after='after 3 times',
-               honest='honest: e_n', more='one too many: f_n', parts_axis='parts n',
-               forms=['12 parts: each month', '365 parts: each day', '31 536 000 parts: each second'], line='e', below='below e',
+               honest='the honest year', more='one part too many', parts_axis='parts n',
+               forms=['12 parts: each month', '365 parts: each day', '31 536 000 parts: each second'], line='e', below='{} below e',
                road=[('A contract', '100 % in n parts'), ('Two pulls', '1 + 1/n, and n times'), ('More brings more', 'by the small rule'),
                      ('A lid', 'one part too many'), ('The gap closes', 'less than 3/n'), ('The number e', 'about 2.71828')]),
-    'vi': dict(titles=['Chiều cao trong một năm, chia 1, 2, 4 và 12 phần', 'Số đem nhân giảm về 1, số lần nhân tăng', 'Ba lần mất một phần chín, của số ban đầu và của phần còn lại',
-                       'Hai cột chiều cao, số e nằm giữa', 'Chiều cao ứng với 12, 365 và 31536000 phần, dưới số e', 'Các bước của câu chuyện'],
-               parts=['1 phần', '2 phần', '4 phần', '12 phần'], start='đầu năm', end='cuối năm', m='m',
-               mult='số đem nhân 1 + 1/n', times='số lần nhân', n='phần',
+    'vi': dict(titles=['Chiều cao trong một năm, chia 1, 2, 4 và 12 kỳ', 'Hệ số nhân tiến đến 1, số lần nhân tăng', 'Ba lần mất một phần chín, của số ban đầu và của phần còn lại',
+                       'Hai cột chiều cao, số e nằm giữa', 'Chiều cao ứng với 12, 365 và 31536000 kỳ, dưới số e', 'Các bước của câu chuyện'],
+               parts=['1 kỳ', '2 kỳ', '4 kỳ', '12 kỳ'], start='đầu năm', end='cuối năm', m='m',
+               mult='hệ số nhân 1 + 1/n', times='số lần nhân', n='số kỳ',
                whole='mỗi lần mất 1/9 của số ban đầu', left='mỗi lần mất 1/9 của phần còn lại', begin='lúc đầu', after='sau 3 lần',
-               honest='năm ngay: e_n', more='thừa một phần: f_n', parts_axis='số phần n',
-               forms=['12 phần: mỗi tháng', '365 phần: mỗi ngày', '31 536 000 phần: mỗi giây'], line='e', below='dưới e',
-               road=[('Hợp đồng', '100 % chia n phần'), ('Hai lực kéo', '1 + 1/n, và n lần'), ('Thêm thì được thêm', 'nhờ quy tắc nhỏ'),
-                     ('Có cái chặn trên', 'nhận thừa một phần'), ('Khoảng cách khép', 'nhỏ hơn 3/n'), ('Con số e', 'khoảng 2,71828')]),
+               honest='năm nhận đúng', more='năm nhận lố một kỳ', parts_axis='số kỳ n',
+               forms=['12 kỳ: mỗi tháng', '365 kỳ: mỗi ngày', '31 536 000 kỳ: mỗi giây'], line='e', below='thấp hơn e {}',
+               road=[('Hợp đồng', '100 % chia n kỳ'), ('Hai lực kéo', '1 + 1/n, và n lần'), ('Thêm kỳ, thêm nước', 'nhờ quy tắc nhỏ'),
+                     ('Có trần', 'nhận lố một kỳ'), ('Khoảng cách khép', 'nhỏ hơn 3/n'), ('Con số e', 'khoảng 2,71828')]),
 }
 
 
@@ -82,6 +82,13 @@ def loss(s, lang, t, num):
         s.text(x0 + 223, 270, t['after'], GREY, size=14)
 
 
+def label(s, x, y, letter, words):
+    """The letter with a small n below, and what it means."""
+    s.text(x, y, letter, at='start', italic=True)
+    s.text(x + 9, y + 5, 'n', at='start', size=11, italic=True)
+    s.text(x + 26, y, words, at='start')
+
+
 def columns(s, lang, t, num):
     x, y = (lambda n: 60 + 25 * n), (lambda h: 280 - 118 * (h - 1.85))
     s.arrow(60, 280, 600, 280, GREY, 1.5, head=8)
@@ -98,9 +105,9 @@ def columns(s, lang, t, num):
     for n in (1, 5, 10, 15, 20):
         s.text(x(n), 300, n, GREY, size=14)
     s.dot(330, 50, ORANGE, 6)
-    s.text(344, 55, t['more'], at='start')
+    label(s, 344, 55, 'f', t['more'])
     s.dot(330, 76, BLUE, 6)
-    s.text(344, 81, t['honest'], at='start')
+    label(s, 344, 81, 'e', t['honest'])
 
 
 def grain(s, lang, t, num):
@@ -115,7 +122,10 @@ def grain(s, lang, t, num):
         s.line(x, top, x + 180, top, BLUE, 3)
         s.text(x + 90, 276, t['forms'][i], size=14)
         d = (e - low(n)) * 1000
-        s.text(x + 90, 230 if i else 242, (num(d, 0) if n == 12 else num(d, 1)) + ' mm ' + t['below'] if n < SECONDS else '< 0' + (',' if lang == 'vi' else '.') + '001 mm ' + t['below'], size=15)
+        gap = num(d, 0 if n == 12 else 1) + ' mm' if n < SECONDS else '< ' + num(.001, 3) + ' mm'
+        s.text(x + 90, 230 if i else 208, t['below'].format(gap), size=15)
+        for k in (0, 1):                                                # the sign that the column goes on below
+            s.line(x + 6, 254 - 5 * k, x + 20, 246 - 5 * k, INK, 1.5)
     s.line(40, 250, 660, 250, GREY)
 
 

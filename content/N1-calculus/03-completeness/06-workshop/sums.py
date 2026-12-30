@@ -62,7 +62,9 @@ if __name__ == '__main__':
         seen.append((float(m), float(crease), float(new)))
         m = new
     assert seen == [(14, 22, 11), (11, 20.5, 10.25), (10.25, 20.125, 10.0625)]
-    assert [float(v) for v in fold(5)] == [17.5, 8.75] and fold(10)[1] == 10
+    a, b, c = fold(5), fold(fold(5)[1]), fold(fold(fold(5)[1])[1])
+    assert [float(v) for v in (*a, *b, *c)] == [17.5, 8.75, 19.375, 9.6875, 19.84375, 9.921875] and fold(10)[1] == 10
+    assert all(F(1, k) - F(1, k + 1) < F(1, k * k) < F(1, k - 1) - F(1, k) for k in range(2, 200))
     assert sum(F(3, 4 ** k) for k in range(40)) < 4 and 4 - sum(F(3, 4 ** k) for k in range(40)) == F(1, 4 ** 39) / 1
     # the puzzles
     assert F(1, 2 ** 7) < F(1, 100) < F(1, 2 ** 6)

@@ -10,10 +10,10 @@ BRASS, PAPER, GREEN = '#c79a3b', '#f4ecd6', '#4d7c5a'
 TEXT = {
     'en': dict(titles=['A fork of ten centimetres on the late marks of lock one, from bell 5 and from bell 10', 'Ten cards, each with the length of its longest rising and falling run',
                        'A strip of thirty centimetres and three rounds of folding', 'Four centimetres filled with pieces of 3, 0.75 and 0.1875'],
-               start='from bell {}', no='The fork does not fit.', yes='The fork fits.', up='rising', down='falling', first='guess', second='round {}', goal='one third'),
+               start='from bell {}', no='The fork does not fit.', yes='The fork fits.', up='longest rising', down='longest falling', first='guess', second='round {}', goal='one third'),
     'vi': dict(titles=['Nĩa mười xentimét áp vào các vạch về sau của âu thứ nhất, từ hồi 5 và từ hồi 10', 'Mười lá bài, mỗi lá ghi độ dài dãy tăng và dãy giảm dài nhất kết thúc ở đó',
                        'Dải giấy ba mươi xentimét và ba lượt gấp', 'Bốn xentimét được lấp bằng các khúc 3; 0,75 và 0,1875'],
-               start='từ hồi {}', no='Nĩa không vừa.', yes='Nĩa vừa.', up='tăng', down='giảm', first='đoán', second='lượt {}', goal='một phần ba'),
+               start='từ hồi {}', no='Nĩa không vừa.', yes='Nĩa vừa.', up='dài nhất, tăng', down='dài nhất, giảm', first='đoán', second='lượt {}', goal='một phần ba'),
 }
 
 
@@ -39,14 +39,14 @@ def fork(s, lang, t, num):
 
 def cards(s, lang, t, num):
     for i, (c, (up, down)) in enumerate(zip(CARDS, runs(CARDS), strict=True)):
-        x, chosen = 88 + 60 * i, c in (1, 2, 6, 8)
+        x, chosen = 126 + 55 * i, c in (1, 2, 6, 8)
         y = 40 - (10 if chosen else 0)
         s.rect(x, y, 48, 70, '#fff', BLUE if chosen else INK, 3.5 if chosen else 1.5, 6)
         s.text(x + 24, y + 45, c, BLUE if chosen else INK, bold=True, size=27)
         s.text(x + 24, 146, up, GREEN, bold=True, size=20)
         s.text(x + 24, 178, down, '#a85000', bold=True, size=20)
-    s.text(74, 146, t['up'], GREEN, at='end', size=17)
-    s.text(74, 178, t['down'], '#a85000', at='end', size=17)
+    s.text(114, 146, t['up'], GREEN, at='end', size=15)
+    s.text(114, 178, t['down'], '#a85000', at='end', size=15)
 
 
 def strip(s, lang, t, num):

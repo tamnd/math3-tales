@@ -35,7 +35,7 @@ Oliver looked at the last column and saw a flood coming. Each new part brings in
 
 The clerk, when he heard of it, wrote back quite calmly. With many parts the height is multiplied by $1.0027$, then by $1.0001$, in the end by hardly more than $1$. And $1$ times $1$ times $1$ is $1$, however often one does it. In his opinion Kolumm would get nothing at all.
 
-Both had seen something true, and each had seen only half of it. The number by which one multiplies goes down to $1$. The number of times goes up without end. One pulls the height down and the other pulls it up, and from the outside nobody can say who wins.
+The clerk had looked only at the number by which one multiplies. It goes down to $1$. Oliver had looked only at how often one does it, and that goes up without end. Each was right about his half. But which half wins?
 
 ![Figure 2. Two pulls. With more parts the multiplier gets nearer to 1, and one multiplies more often.](figs/02-en.svg)
 
@@ -49,24 +49,28 @@ First, does each further part bring more? The table says so for five rows, and a
 
 $$(1+x)^m\ge1+mx.$$
 
-The rule holds for a loss as well. If you lose one ninth of what you have, three times, then the second ninth is taken from something that is already smaller, and it takes less away. So you have more left than $1-\frac39$. In numbers it is $0.702$ against $0.667$. It is called Bernoulli's inequality, and it is good for every $x$ from $-1$ upwards.
+The rule holds for a loss as well. If you lose one ninth of what you have, three times, then the second ninth is taken from something that is already smaller, and it takes less away. So you have more left than $1-\frac39$. In numbers it is $0.702$ against $0.667$. It is called Bernoulli's inequality. It is good for every $x$ from $-1$ upwards, and $-1$ is the end because nobody can lose more than all that he has.
 
 ![Figure 3. A ninth is taken away three times. From what is left it takes less than from the whole.](figs/03-en.svg)
 
-Now two parts against three. With two parts one multiplies by $\frac32$, with three parts by $\frac43$, which is one ninth less than $\frac32$, because $\frac32\cdot\frac89=\frac43$. So
+Now two parts against three. In numbers this is $2.25$ against about $2.37$. But we want a reason that will also do for a hundred parts. With two parts one multiplies by $\frac32$. With three parts one multiplies once more, but only by $\frac43$. That is one ninth less than $\frac32$, because $\frac32\cdot\frac89=\frac43$. So
 
 $$e_3=\Bigl(\frac43\Bigr)^3=\Bigl(\frac32\Bigr)^3\Bigl(1-\frac19\Bigr)^3>\Bigl(\frac32\Bigr)^3\cdot\frac23=\Bigl(\frac32\Bigr)^2=e_2.$$
 
-Read it slowly. The third part gives one more factor $\frac32$, but all three factors are a ninth smaller. By the small rule the three losses together leave more than $\frac23$. And $\frac23$ just takes back the additional $\frac32$. So something is won.
+Read it slowly. The third part gives one more factor $\frac32$, but all three factors are a ninth smaller. By the small rule the three losses together leave more than $\frac23$. If they left exactly $\frac23$, nothing would be won or lost, because $\frac32\cdot\frac23=1$. They leave more, so three parts bring more than two.
 
-From $n$ parts to $n+1$ it is the same calculation. The multiplier becomes smaller by the part $\frac1{(n+1)^2}$. The losses, $n+1$ of them, leave more than $1-\frac1{n+1}$, and that is just what takes back the additional factor. So $e_{n+1}>e_n$, always.
+From $n$ parts to $n+1$ it is the same calculation. First compare the two multipliers:
+
+$$\frac{1+\frac1{n+1}}{1+\frac1n}=\frac{n\,(n+2)}{(n+1)^2}=1-\frac1{(n+1)^2}.$$
+
+So each of the $n+1$ factors loses the part $\frac1{(n+1)^2}$. By the small rule, more than $1-\frac{n+1}{(n+1)^2}$ is left, which is $\frac n{n+1}$. The additional factor is $1+\frac1n$, which is $\frac{n+1}n$. The product of these two is exactly $1$, and we have more. So $e_{n+1}>e_n$, always.
 
 ::: {.verse}
 **More Forms, Please**
 
 | He asked for a part every day of the year,
 |     And a hand was the height that he won.
-| He asked every second, with ink to his ear,
+| He asked every second. The ink cost him dear,
 |     And he won but a crumb, and was done.
 |
 | The parts come more often, but each one is small,
@@ -77,17 +81,17 @@ From $n$ parts to $n+1$ it is the same calculation. The multiplier becomes small
 
 ## A keeper who takes one part too many
 
-Second, is there something above the heights? Here a mistake of Kolumm's helped. Among his forms there was a year with one part too many: twelve parts were agreed, and he had signed for thirteen. Such a dishonest year ends higher than an honest one. Let us write
+Second, is there something above the heights? Here a mistake of Kolumm's helped. Among his forms there was a year with one part too many: twelve parts were agreed, and he had signed for thirteen. Each of them was a twelfth, so the thirteenth was water that nobody owed him. Such a dishonest year ends higher than an honest one. Let us write
 
 $$f_n=\Bigl(1+\frac1n\Bigr)^{n+1}.$$
 
-With $n=1$ this gives $4$, then $3.375$, then about $3.16$. The honest heights rise, and the dishonest ones *fall*. The reason is the small rule again, this time with a gain. Since $\frac32=\frac43\cdot\frac98$,
+With $n=1$ this gives $4$, then $3.375$, then about $3.16$. The honest heights rise, and the dishonest ones *fall*. The reason is the small rule again, this time with a gain. For two parts the formula says $f_2=\left(\frac32\right)^3$. Since $\frac32=\frac43\cdot\frac98$,
 
 $$f_2=\Bigl(\frac43\Bigr)^3\Bigl(1+\frac18\Bigr)^3>\Bigl(\frac43\Bigr)^3\cdot\frac43=f_3,$$
 
-because three gains of an eighth bring at least $\frac38$, and that is more than $\frac13$. It goes the same way for each $n$.
+because three gains of an eighth bring at least $\frac38$, and that is more than $\frac13$. For each $n$ it goes the same way, with $n+1$ gains of $\frac1{n(n+2)}$. Together they bring at least $\frac{n+1}{n(n+2)}$. That is more than $\frac1{n+1}$, because $(n+1)^2$ is one more than $n(n+2)$.
 
-Now there are two columns. An honest height is lower than the dishonest height beside it, and that one has only fallen since $f_5\approx2.986$. So no honest height ever reaches three metres. The sequence $e_n$ increases and is bounded above, and by the monotone convergence theorem it has a limit. Oliver could have had his breakfast downstairs.
+Now there are two columns, and an honest height is always lower than the dishonest height beside it. The fifth dishonest height is $f_5\approx2.986$, and all later ones are lower. So from $n=5$ on each honest height is below $2.986$. The first four honest heights are lower than the fifth, because the honest ones rise. So no honest height ever reaches three metres. The sequence $e_n$ increases and is bounded above, and by the monotone convergence theorem it has a limit. Oliver could have had his breakfast downstairs.
 
 | Parts | Honest, $e_n$ | One too many, $f_n$ | Gap |
 |---:|---:|---:|---:|
@@ -98,7 +102,7 @@ Now there are two columns. An honest height is lower than the dishonest height b
 
 ![Figure 4. The honest heights come up from below, the dishonest ones come down from above, and there is one number between them.](figs/04-en.svg)
 
-How large is the gap? The one part too many is $\frac1n$ of what is in the lock, so
+How large is the gap? At the end of the honest year $e_n$ metres are in the lock. The one part too many is $\frac1n$ of that. And $e_n$ is less than $3$, so
 
 $$f_n-e_n=\frac{e_n}n<\frac3n.$$
 
@@ -106,17 +110,17 @@ You name how near, and from some $n$ on the two are that near. So they close in 
 
 $$e\approx2.71828.$$
 
-Now the quarrel can be settled. The clerk's $1$ was wrong, and so was Oliver's flood. The two pulls hold each other in balance, and they do it at a height that neither of them would have guessed.
+Now the quarrel can be settled. The clerk's $1$ was wrong, and so was Oliver's flood. The water goes to a height that neither of them would have guessed.
 
 ## What a grain of rice costs
 
 Kolumm had wanted to be thorough. From one part a month to one part a day the water rises by about ten centimetres. So he filled in a form for each second of the year, and that is $31\,536\,000$ forms. It brought him less than four millimetres more.
 
-![Figure 5. The last stretch below e, drawn large. A great many forms and hardly any water.](figs/05-en.svg)
+![Figure 5. The last stretch below e, drawn large. A great many forms and hardly any water. The columns are cut off below, so compare only their upper ends.](figs/05-en.svg)
 
-The gap in the table shows why. It is about $2.7$ divided by $n$. For one more correct decimal one needs ten times as many parts. As a way to *calculate* $e$ this is a poor one. There are much quicker ways. The sum $1+1+\frac1{1\cdot2}+\frac1{1\cdot2\cdot3}+\cdots$ gives ten correct decimals after fourteen numbers, although nothing in lock two shows us why. But the forms show us what the number *is*.
+The gap in the table shows why. It is about $2.7$ divided by $n$. So as a rule one more correct decimal costs about ten times as many parts. As a way to *calculate* $e$ this is a poor one. There are much quicker ways. The sum $1+1+\frac1{1\cdot2}+\frac1{1\cdot2\cdot3}+\cdots$ gives ten correct decimals after fourteen numbers, although nothing in lock two shows us why. But the forms show us what the number *is*.
 
-It is good for more than water. Whenever something grows at each moment by an amount that is in proportion to what is there, there are no steps in the year any more, only the end of the table. If the rate is one hundred percent for a year, one metre becomes $e$ metres, and three metres become $3e$. The starting height does not matter to $e$. Nor does the year: an hour with one hundred percent does the same.
+It is good for more than water. Take the yeast in a dough. It does not wait for the end of a month to grow. While there is enough food, it grows at each moment, and the more yeast there is, the more is added. That is interest with more and more parts, and the result is the number to which the table goes. If the rate is one hundred percent for a day, then one gram becomes $e$ grams in that day, and three grams become $3e$. The amount at the start does not change the factor $e$. Nor does the length of time: a year with one hundred percent does the same.
 
 ## The road so far
 
@@ -127,10 +131,10 @@ It is good for more than water. Whenever something grows at each moment by an am
 
 | One column climbs, the other falls.
 | They are a pair of moving walls.
-| Each time that further parts are tried
-| The gap between them gets less wide.
-| And what is left when it is gone?
-| One number that they both close on.
+| Add further parts. The gap grows thin,
+| With just one number left within.
+| No wall will touch it, low or high,
+| However many parts you try.
 | It isn't two, it isn't three.
 | It has one letter, and it's e.
 :::
