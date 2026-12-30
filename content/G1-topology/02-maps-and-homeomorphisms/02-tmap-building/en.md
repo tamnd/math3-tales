@@ -155,7 +155,7 @@ Oliver was still at the door. He wanted his hat. He offered the button, first po
 
 How to read the signs: $A\cup B$ is all that lies in $A$ or in $B$ or in both, and $A\cap B$ is what lies in both. The set $\{f>a\}$ contains the points $x$ of $X$ with $f(x)>a$. The line of all numbers with its usual open sets is $\mathbb R$. For the larger and the lower of two functions one writes $\max(f,g)$ and $\min(f,g)$. If $f$ and $g$ are continuous, these two sets are open:
 
-$$\{\min(f,g)>a\}=\{f>a\}\cap\{g>a\},\qquad \{\min(f,g)<b\}=\{f<b\}\cup\{g<b\}.$$
+$$\begin{gathered}\{\min(f,g)>a\}=\{f>a\}\cap\{g>a\},\\ \{\min(f,g)<b\}=\{f<b\}\cup\{g<b\}.\end{gathered}$$
 
 ## Alice's notebook
 
