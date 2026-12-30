@@ -1,64 +1,148 @@
-"""The pictures of N1 9.5: the case under the arch with the three sieves, and rust against splinters."""
-from kit import BLUE, INK, RED, SOFT, WOOD, cat, line, person, save, text
+"""The six pictures of tale 9.5. The numbers come from sums.py."""
+import os
+import sys
+from math import log10
 
-SNOW, SKY, STONE, DARK = '#f6f8fa', '#dbe6ee', '#b9b6ad', '#8f8c84'
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), *['..'] * 4, 'figs'))
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import ROOT, SLIDE, STEPS, bell, bell_copy, miss, wall
+
+TEXT = {
+    'en': dict(scale=('0.01 mm', '0.1 mm', '1 mm', '1 cm', '10 cm', '1 m', '10 m'), dist='distance h from the nail', title1='Lengths of h over 10, h squared and 100 h squared on the wall for five distances. The first stays at 10 cm, the others fall',
+               left='o(h): leave out', right='O(h): keep', title2='Two baskets. The left one holds h squared, 100 h squared and h cubed, the right one h over 10, 7h and 3h plus h squared',
+               ramp='the ramp 1 + h', other='the line 1 + 1.1h', share='share of h', title3='The share of h that the ramp and another line leave of the horn, for h from 0 to 0.12', bell='bell', title4='The curve 1 over 1 plus x squared and its copy of degree four', basket='basket', title5='A table of nine products. Six of them are kept and three go into the basket',
+               road=[('Small beside h', ('a piece is compared', 'with the distance')), ('The bet', ('first the share,', 'then the distance')), ('Basket o', ('loses every share of h,', 'it may be left out')),
+                     ('Tangent', ('the only line that', 'leaves only o(h)')), ('Copies', ('found by any way,', 'there is only one')), ('Limits', ('see what remains', 'near the nail'))],
+               title6='From the comparison with h comes the bet, from the bet the basket, and the basket has three uses'),
+    'vi': dict(scale=('0,01 mm', '0,1 mm', '1 mm', '1 cm', '10 cm', '1 m', '10 m'), dist='khoảng cách h tới cây đinh', title1='Độ dài của h chia 10, h bình phương và 100 h bình phương trên tường ở năm khoảng cách. Mảnh đầu giữ nguyên 10 cm, hai mảnh kia giảm dần',
+               left='o(h): bỏ được', right='O(h): giữ lại', title2='Hai cái sọt. Sọt trái đựng h bình phương, 100 h bình phương và h mũ ba, sọt phải đựng h chia 10, 7h và 3h cộng h bình phương',
+               ramp='vạch dốc 1 + h', other='đường 1 + 1,1h', share='phần của h', title3='Phần của h mà vạch dốc và một đường thẳng khác để sót lại, với h từ 0 đến 0,12', bell='chuông', title4='Đường cong 1 chia cho 1 cộng x bình phương và bản chép bậc bốn của nó', basket='sọt', title5='Bảng chín tích. Sáu tích giữ lại, ba tích vào sọt',
+               road=[('Nhỏ so với h', ('đem một mảnh so', 'với khoảng cách')), ('Ván cược', ('nêu phần trước,', 'đáp khoảng cách sau')), ('Sọt o', ('nhỏ hơn mọi phần của h,', 'nên bỏ được')),
+                     ('Tiếp tuyến', ('đường thẳng duy nhất', 'chỉ để sót o(h)')), ('Bản chép', ('tìm cách nào cũng được,', 'vì chỉ có một')), ('Giới hạn', ('xem còn lại gì', 'khi gần cây đinh'))],
+               title6='Từ phép so với h có ván cược, từ ván cược có cái sọt, và cái sọt có ba cách dùng'),
+}
 
 
-def baker(x, y, s=1.0, look=1, arm=None):       # a big man with white eyebrows and a white cap
-    b = person(('magnus', dict(coat='#dfe5e8', hair='#ffffff', legs='#6b6a63')), x, y, s, look, arm)
-    return b+f'<g transform="translate({x} {y}) scale({s*look} {s})"><path d="M-17 -156 C-30 -176 -14 -186 -4 -180 C4 -190 22 -184 18 -172 C22 -164 16 -158 15 -154 Z" fill="#fff" stroke="{INK}" stroke-width="1.6"/><path d="M0 -151 l7 -2 M9 -153 l7 2" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/></g>'
+def graph(p, f, a, b, low, high, steps=400):
+    """The points of the graph of f from a to b that lie between low and high."""
+    xs = [a + (b - a) * i / steps for i in range(steps + 1)]
+    return [p(x, f(x)) for x in xs if low <= f(x) <= high]
 
 
-def digger(x, y, wide, high, look, coat):       # a person who is stretched or pressed, with a shovel in the snow
-    who = person(('magnus', dict(coat=coat, hair='#5b4632', legs='#4b4a45')), 0, 0, 1, look, None)
-    return f'<g transform="translate({x} {y}) scale({wide} {high})">{who}</g>'
+def boxes(s, items, joins, w=196, h=88):
+    """Boxes with a title and two lines at the places of items, and an arrow for each pair in joins."""
+    for x, y, title, lines in items:
+        s.rect(x, y, w, h, SAND, INK, r=9)
+        s.text(x + w / 2, y + 27, title, bold=True)
+        for i, line in enumerate(lines):
+            s.text(x + w / 2, y + 49 + 20 * i, line, size=14)
+    for i, j in joins:
+        (x, y), (u, v) = items[i][:2], items[j][:2]
+        if y == v:
+            s.arrow(x + w + 4, y + h / 2, u - 4, v + h / 2, INK, 2)
+        else:
+            s.arrow(x + w / 2, y + h + 4, u + w / 2, v - 4, INK, 2)
 
 
-def shovel(x, y, h):
-    return line(x, y, x, y-h, WOOD, 5)+line(x-9, y-h, x+9, y-h, WOOD, 5)+f'<path d="M{x-11} {y-4} h22 v18 q-11 12 -22 0 Z" fill="{DARK}" stroke="{INK}" stroke-width="1.4"/>'
+def basket(s, x, y, w=250, h=120):
+    """A waste-paper basket with its top edge at height y."""
+    left, right = lambda k: x - w / 2 + 34 * k, lambda k: x + w / 2 - 34 * k
+    s.poly([(left(0), y), (right(0), y), (right(1), y + h), (left(1), y + h)], SAND, INK, 2.5)
+    for k in (.25, .5, .75):
+        s.line(left(k) + 1, y + h * k, right(k) - 1, y + h * k, '#c9b78f', 1.5)
+    s.line(left(0) - 6, y, right(0) + 6, y, INK, 5)
 
 
-def sieve(x, y, w, mesh, lumps, r):             # a wooden ring seen from the side, with something in it
-    b = f'<rect x="{x-w/2}" y="{y}" width="{w}" height="17" rx="3" fill="{WOOD}" stroke="{INK}" stroke-width="1.6"/>'
-    b += line(x-w/2+3, y+18, x+w/2-3, y+18, INK, 2.4, f'stroke-dasharray="{mesh}"')
-    return ''.join(f'<circle cx="{x+dx:.1f}" cy="{y-dy:.1f}" r="{r}" fill="#fff" stroke="#c9c6bd" stroke-width="1"/>' for dx, dy in lumps)+b
+def draw(lang, t, num):
+    # 1. on the wall
+    s = Sheet(700, 350)
+    p = lambda i, cm: (130 + 105 * i, 222 - 38 * (log10(cm) + 1))
+    for k, words in enumerate(t['scale'], -3):
+        y = 222 - 38 * (k + 1)
+        s.line(90, y, 580, y, PALE, 1.5)
+        s.text(82, y + 5, words, GREY, at='end', size=14)
+    s.arrow(90, 316, 90, 16, GREY, 1.5, head=8)
+    for name, colour, words in (('hundred', ORANGE, '100h²'), ('square', BLUE, 'h²'), ('tenth', INK, 'h/10')):
+        pts = [p(i, wall(name, h)) for i, h in enumerate(STEPS)]
+        s.curve(pts, colour, 2.5)
+        for q in pts:
+            s.dot(*q, colour, 6)
+        u, v = pts[-1]
+        s.text(u + 14, v + 5, words, colour, at='start', bold=True)
+    for i, h in enumerate(STEPS):
+        s.text(p(i, 1)[0], 322, num(float(h), i + 1), GREY, size=14)
+    s.text(340, 344, t['dist'], size=15)
+    s.save('01', lang, t['title1'])
+
+    # 2. the baskets
+    s = Sheet(700, 310)
+    for x, words, pieces in ((185, t['left'], ('h²', '100h²', 'h³')), (515, t['right'], ('h/10', '7h', '3h + h²'))):
+        basket(s, x, 140)
+        for (dx, y), piece in zip(((-72, 98), (0, 48), (66, 98)), pieces):
+            s.rect(x + dx - 44, y - 22, 88, 34, 'white', GREY, 1.5, 4)
+            s.text(x + dx, y + 1, piece)
+        s.text(x, 296, words, bold=True)
+    s.save('02', lang, t['title2'])
+
+    # 3. what two lines leave
+    s = Sheet(700, 330)
+    x0, y0 = 110, 130
+    p = lambda x, y: (x0 + 3700 * x, y0 - 1400 * y)
+    s.arrow(x0, y0, 600, y0, GREY, 1.5, head=8)
+    s.arrow(x0, 300, x0, 30, GREY, 1.5, head=8)
+    s.text(x0 - 40, 20, t['share'], at='start', size=15)
+    s.text(612, y0 + 5, 'h', size=15)
+    for y in (-.1, -.05, .05):
+        s.line(x0, p(0, y)[1], 570, p(0, y)[1], PALE, 1.5)
+        s.text(x0 - 10, p(0, y)[1] + 5, num(y, 2), GREY, at='end', size=14)
+    s.text(x0 - 10, y0 + 5, num(0), GREY, at='end', size=14)
+    for x in (.05, .1):
+        s.line(p(x, 0)[0], y0 - 4, p(x, 0)[0], y0 + 4, GREY, 1.5)
+        s.text(p(x, 0)[0], y0 + 22, num(x, 2), GREY, size=14)
+    for m, colour, words, dy in ((1, INK, 'ramp', -34), (1.1, ORANGE, 'other', 26)):
+        s.curve([p(x / 1000, miss(m, x / 1000) / (x / 1000)) for x in range(1, 121)], colour, 3)
+        y = miss(m, .06) / .06
+        s.text(p(.03 if m == 1 else .063, 0)[0], p(0, y)[1] + dy, t[words], colour, at='start', bold=True)
+    s.save('03', lang, t['title3'])
+
+    # 4. the bell
+    s = Sheet(700, 330)
+    p = s.plane(350, 275, 120, xs=(-2, 2), ys=(0, 1), unit_y=190, num=num, names=('x', ''), numbers=False)
+    for k in range(-2, 3):
+        s.text(p(k, 0)[0], 297, num(k), GREY, size=14)
+    s.text(p(-2, 1)[0] - 10, p(0, 1)[1] + 5, num(1), GREY, at='end', size=14)
+    s.curve(graph(p, bell, -2.4, 2.4, -1, 2), '#c4c4c4', 9)
+    s.curve(graph(p, bell_copy, -1.2, 1.2, -1, 1.22), BLUE, 2.5)
+    s.dot(*p(0, 1), ORANGE, 6)
+    s.text(p(1.12, 1.15)[0] + 10, p(0, 1.13)[1], 'T₄', BLUE, at='start', bold=True)
+    s.text(p(1.55, bell(1.55))[0] + 8, p(0, bell(1.55))[1] - 18, t['bell'], at='start')
+    s.save('04', lang, t['title4'])
+
+    # 5. the product
+    s = Sheet(700, 270)
+    fraction = {'1': '1', '1/2': '½', '-1/8': '−⅛'}
+    power = ('', 'x', 'x²', 'x³', 'x⁴')
+    words = lambda c, k: (fraction[str(c)] if k == 0 or c != 1 else '') + power[k]
+    w, h, x0, y0 = 120, 52, 190, 60
+    for j, b in enumerate(SLIDE):
+        s.text(x0 + w * (j + .5), y0 - 16, words(b, j), bold=True)
+    for i, a in enumerate(ROOT):
+        s.text(x0 - 20, y0 + h * (i + .5) + 6, words(a, i), at='end', bold=True)
+        for j, b in enumerate(SLIDE):
+            k = i + j
+            fill = ('#fbe3cb', '#d5e6f7', '#dcebd2')[k] if k < 3 else '#e6e6e6'
+            s.rect(x0 + w * j, y0 + h * i, w, h, fill, 'white', 3)
+            s.text(x0 + w * (j + .5), y0 + h * (i + .5) + 6, words(a * b, k), INK if k < 3 else '#777777')
+    s.arrow(x0 + 3 * w + 8, y0 + 2.2 * h, x0 + 3 * w + 50, y0 + 2.2 * h, GREY, 2)
+    s.text(x0 + 3 * w + 58, y0 + 2.2 * h + 5, t['basket'], at='start', size=15)
+    s.text(x0 + w * 1.5, y0 + 3 * h + 36, '√(1+x) / (1−x)', size=16)
+    s.save('05', lang, t['title5'])
+
+    # 6. the road
+    s = Sheet(700, 260)
+    r = t['road']
+    boxes(s, [(12 + 240 * (i % 3), 12 + 146 * (i // 3), *r[i]) for i in range(6)], [(0, 1), (1, 2), (2, 3), (2, 4), (2, 5)])
+    s.save('06', lang, t['title6'])
 
 
-if __name__ == '__main__':
-    # 1: under the arch
-    W, H = 640, 400
-    b = [f'<rect width="{W}" height="{H}" fill="{SKY}"/><rect x="60" y="0" width="520" height="356" fill="{STONE}"/>']
-    b += [line(60, y, 580, y, '#a5a298', 1.4) for y in range(28, 356, 36)]
-    b += [line(x+(26 if k % 2 else 0), 28+36*k, x+(26 if k % 2 else 0), 64+36*k, '#a5a298', 1.4) for k in range(9) for x in range(86, 560, 62)]
-    b += [f'<path d="M116 356 V226 C116 116 524 116 524 226 V356 Z" fill="#e8eef2" stroke="{INK}" stroke-width="2.4"/>', f'<path d="M116 330 C230 312 400 320 524 330 V356 H116 Z" fill="{SNOW}"/>']
-    b += [f'<rect x="284" y="18" width="72" height="82" fill="#4a4640" stroke="{INK}" stroke-width="2.4"/><rect x="276" y="98" width="88" height="10" fill="#d8d5cb" stroke="{INK}" stroke-width="1.8"/>']
-    b += ['<clipPath id="w"><rect x="285" y="19" width="70" height="79"/></clipPath><g clip-path="url(#w)">'+person(('clara', dict(coat='#3a3a46', hair='#d8d5cf')), 312, 164, .86, -1, None)+'</g>']
-    b += [line(344, 100, 344, 214, INK, 1.8), f'<rect x="326" y="214" width="36" height="24" rx="2" fill="#c3ccd2" stroke="{INK}" stroke-width="1.8"/><path d="M332 214 l5 -13 h16 l-4 13" fill="#fff" stroke="{INK}" stroke-width="1.2"/>']
-    b += [f'<rect y="354" width="{W}" height="46" fill="{SNOW}"/>', line(0, 355, W, 355, '#b9c9d6', 2)]
-    b += [digger(176, 374, .92, 1.16, 1, '#6d7f8c'), digger(262, 374, 1.06, .74, -1, '#a0673f'), shovel(130, 366, 118), shovel(306, 366, 84)]
-    top = [(-34, 5), (-20, 6), (-6, 5), (8, 6), (22, 5), (-13, 15), (2, 16), (15, 15)]
-    mid = [(-32+6*k, 3) for k in range(12)]+[(-22+6*k, 8) for k in range(8)]
-    low = [(-32+4*k, 1.5) for k in range(17)]
-    b += [line(396, 150, 396, 322, INK, 1.6), line(488, 150, 488, 322, INK, 1.6)]
-    b += [sieve(442, 196, 96, '7 7', top, 7), sieve(442, 252, 96, '4 4', mid, 3.6), sieve(442, 304, 96, '1.6 1.8', low, 2)]
-    b += [f'<circle cx="{402+j*37 % 84}" cy="{330+j*23 % 30}" r="1.5" fill="#fff" stroke="#c9c6bd" stroke-width=".7"/>' for j in range(26)]
-    b += ['<path d="M398 366 C420 344 464 346 486 366 Z" fill="#fff" stroke="#c9c6bd" stroke-width="1.2"/>', baker(552, 378, .98, -1, 60), cat(372, 372, .62, INK, 1)]
-    save('1-court.svg', W, H, b, 'A stone gate with a wide arch. In the window above it stands the judge, and a tin box with a slip hangs on a rope. On the left are a long and a short person with shovels, on the right the baker beside three sieves that hung one below the other. Lumps lie in the first, grains in the second, and dust falls out of the last')
-
-    # 2: rust and splinters, both scales in steps of ten
-    W, H = 640, 440
-    X, Y = (lambda k: 566-54*k), (lambda e: 40+(3-e)*36/3)
-    b = [line(X(k), Y(3)-8, X(k), Y(-24)+6, '#e3e0d6', 1.4) for k in range(10)]+[line(X(9)-8, Y(e), X(0)+8, Y(e), '#e3e0d6', 1.4) for e in range(3, -25, -3)]
-    b += [line(X(0), Y(3), X(9), Y(-24), BLUE, 4.6), line(X(0), Y(-3), X(9), Y(-21), RED, 4.6)]
-    b += [f'<circle cx="{X(6)}" cy="{Y(-15)}" r="8" fill="#fffdf6" stroke="{INK}" stroke-width="3"/>', line(X(6), Y(-15)+10, X(6), Y(-24)+8, INK, 1.6, 'stroke-dasharray="4 5"')]
-    b += [text(X(1.5)-26, Y(-1.5)-14, '1000 x³', 24, BLUE, 'end'), text(X(2)+6, Y(-7)+34, 'x² : 1000', 24, RED, 'start')]
-    b += [text(X(k), Y(-24)+34, s, 20) for k, s in ((0, '1'), (3, '10⁻³'), (6, '10⁻⁶'), (9, '10⁻⁹'))]
-    save('2-cross.svg', W, H, b, 'Two straight lines in a grid. On the right the blue one for 1000 times the cube is far above the red one for a thousandth of the square. They cross at ten to the minus six, and further to the left the red one is above')
-
-    # the play on paper
-    W, H = 620, 220
-    b = [f'<rect x="200" y="96" width="220" height="30" rx="5" fill="{WOOD}" stroke="{INK}" stroke-width="2"/>', line(206, 128, 414, 128, INK, 4, 'stroke-dasharray="16 12"')]
-    b += [f'<circle cx="262" cy="74" r="21" fill="#e9c98e" stroke="{INK}" stroke-width="1.8"/>', text(262, 82, '?', 24, RED)]
-    b += [f'<circle cx="{x}" cy="{y}" r="{r}" fill="#e9c98e" stroke="{INK}" stroke-width="1.2"/>' for x, y, r in ((352, 152, 6), (330, 174, 4.4), (368, 188, 3.2), (342, 198, 2.2))]
-    b += [person('oliver', 96, 206, 1.1, 1, 60), person('alice', 530, 206, 1.1, -1, 60), line(14, 207, 606, 207, SOFT, 2)]
-    save('play-still.svg', W, H, b, 'A sieve seen from the side. On it lies a round thing with a question mark, and below it small crumbs are falling. Oliver stands on the left and Alice on the right')
+both(draw, TEXT)
