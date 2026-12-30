@@ -27,7 +27,7 @@ The question of the chapter: how can a suitcase with a finite size hold a world 
 | 5.2 | In a Hausdorff space a sequence has at most one limit | A limit is always unique | A bookworm arrives at two places |
 | 5.2 | A closed part of a compact space is compact. A compact part of a Hausdorff space is closed. Each half needs its own condition | Closed and compact mean the same | One more rug, and the smallest of finitely many lamps |
 | 5.2 | The continuous image of a compact space is compact. So a continuous function to the numbers has a largest value | A machine can stretch a string for ever | Rugs are carried back through the machine |
-| 5.2 | A continuous bijection from a compact space to a Hausdorff space is a homeomorphism | One must always check the way back | The string that becomes a ring, with one end and with two ends |
+| 5.2 | A continuous bijection from a compact space to a Hausdorff space is a homeomorphism | One must always check the way back | The string with one end becomes a ring and tears on the way back, the string with both ends becomes a letter S |
 | 5.3 Products | The tube lemma: an open set about a whole column holds a tube, if the column is compact | Room at each height gives room for one ladder | The ladder in the tall aisle |
 | 5.3 | It fails for a column without end | The same | The aisle with room 1/y on each side, the ladder of 10 cm stops at 20 m |
 | 5.3 | The product of finitely many compact spaces is compact, and why | Two infinite things give a worse one | The wall of rugs |
