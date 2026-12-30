@@ -58,8 +58,8 @@ Vị khách ở $(1;2;3)$ lại có hai địa chỉ. Có thể đi trên sàn �
 | Thảm dày, tường dựng, tôi qua mỗi ngày.
 | Tôi theo sàn đến tận đây,
 | Rồi leo ba bước, gõ ngay cửa nhà.
-| Em tôi hai bước gọi là,
-| Còn bao nhiêu nữa leo qua bức tường.
+| Em tôi hai bước tách ra,
+| Còn bao nhiêu nữa giao qua bức tường.
 | Anh em mỗi đứa một đường,
 | Gặp nhau trước cửa, biết nhường ai đây?
 :::

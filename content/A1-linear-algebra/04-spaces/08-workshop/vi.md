@@ -61,7 +61,7 @@ Cái bóng là một cỗ máy có ba khe và hai cửa ra. Giả sử mặt tr�
 
 ## Câu đố
 
-1. Trong ngăn kéo đựng kính lúp, cộng nghĩa là nhân các độ phóng đại. Ở đó $-2$ lần kính $3$ là kính nào, và $0$ lần kính $3$ là kính nào?
+1. Trong ngăn kéo đựng kính lúp, cộng nghĩa là nhân các độ phóng to. Ở đó $-2$ lần kính $3$ là kính nào, và $0$ lần kính $3$ là kính nào?
 2. Oliver lại có một cách nhân mới. Lần này cậu để yên số thứ hai: $a\cdot(x;y)=(ax;y)$. Phép cộng vẫn như thường. Điều luật nào trong mười điều bị phạm?
 3. Có người phát âm đối của âm $\sin t$, nhưng phát muộn mất một khoảng thời gian $\pi$. Ta nghe thấy gì?
 4. Trong thế giới gồm mọi hàm số trên trục số, những phần nào sau đây là không gian con? Các hàm số có $f(0)=0$, có $f(0)=1$, có $f(0)\geq0$, và có $f(0)=f(1)$.
@@ -111,9 +111,9 @@ Cái bóng là một cỗ máy có ba khe và hai cửa ra. Giả sử mặt tr�
 **Những nơi đã đi qua**
 
 | Có vương quốc một người dân,
-| Có hai bài hát hợp quần thì im.
+| Có hai bài hát, đứng gần là im.
 | Có hai viên gạch đi tìm
-| Khắp đồng cỏ rộng, như chim khắp trời.
+| Giếng sâu giữa cỏ im lìm đợi người.
 | Có ngôi nhà nọ lạ đời,
 | Hai lời chỉ lối, một nơi ra vào.
 | Bật rồi bật nữa thì sao?
