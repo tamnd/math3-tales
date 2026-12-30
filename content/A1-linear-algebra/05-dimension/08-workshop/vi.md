@@ -37,7 +37,7 @@ Cho hạt đậu đi hết chiều dài con dao, đến tận mũi dao. Từ đ�
 
 Được, và lần nào cũng được. Đẩy chiếc thìa cho đường thẳng của nó đi qua hạt đậu, đẩy chiếc nĩa cho đường thẳng của nó đi qua chỗ xuất phát. Món nào ngắn quá thì lấy ngón tay kẻ tiếp. Hai đường thẳng ấy không song song nên phải cắt nhau ở một chỗ. Hạt đậu đi theo thìa đến chỗ cắt, rồi theo nĩa về nhà. Đó là một chuyến đi vòng, trong đó không phải món nào cũng đứng yên. Vậy ba mũi tên như thế trên mặt bàn là phụ thuộc. Còn nếu có hai món cùng phương thì riêng hai món ấy đã đủ làm một chuyến đi vòng, chẳng cần món thứ ba.
 
-![Hình 2. Bên trái: hạt đậu đi một dao, một thìa, rồi lùi một nĩa là về đến nhà. Bên phải: hạt đậu đi hết con dao rồi leo lên theo chiếc thìa, dao và nĩa không đưa xuống được.](figs/02-vi.svg)
+![Hình 2. Bên trái: hạt đậu đi hết con dao, đi hết chiếc thìa, rồi đi lùi theo chiếc nĩa là về đến nhà. Bên phải: hạt đậu đi hết con dao rồi leo lên theo chiếc thìa, dao và nĩa không đưa xuống được.](figs/02-vi.svg)
 
 Bây giờ cất chiếc thìa đi, chỉ dùng dao và nĩa. Hạt đậu vừa rời chỗ xuất phát theo con dao là hết đường về, vì đường thẳng theo phương chiếc nĩa kẻ qua hạt đậu không đi qua chỗ xuất phát. Hai mũi tên khác phương thì độc lập.
 
