@@ -1,213 +1,162 @@
 ---
-title: The Driver Who Never Moved
+title: The Cat Who Never Moved
+form: 2
+quote: "The accused gave no statement. He washed one ear, and later the other."
+by: "Minutes of the court, kept by the clerk"
 ---
 
-::: sofar
-**The story so far.** Oliver has shown that at some instant he drove at exactly eighteen kilometres an hour. That would cost three crowns, and the case would be over. But the judge does not write a speed into her book before she knows what follows from it. In the yard sits an old man, and a very small speed has been lying in his case for eleven years.
+The sausage had been the judge's lunch. At nine it lay on a plate on the window sill, and at noon there was only the plate. In the room there had been one person without a lawyer: Euclid. He lay on the mat before the stove, three metres from the window, with his eyes shut. Alice spoke for him. She had sat beside him from nine to half past eleven and had written down his speed, page after page, and on each page there was the same number. At each instant it had been $0$. So he had stayed where he was.
+
+"The first sentence is about instants," said the judge. "The second is about a morning. How do you get from one to the other?"
+
+If the speed is $0$ at each single instant, can it still add up to three metres?
+
+## A book full of noughts
+
+Oliver found the question silly. Speed nought means staying where you are, he said, that's what the words mean. But the judge remembered a pancake. At the highest point its speed had been $0$, and it hadn't stayed up there. One instant without speed is no proof of rest. Why should many instants be one? Many times nothing is nothing, said Oliver. The judge asked him to count the instants of a morning. He got as far as a quarter past nine.
+
+![Figure 1. The room of the court. From the mat to the window sill it is three metres.](figs/01-en.svg)
+
+Alice tried it from the other end. Suppose he wasn't in the same place all the time. Then there are two times at which he was in two different places. Say that at ten he was on the mat, and at eleven on the window sill, three metres farther on. In one hour he has made three metres. So his mean speed was three metres an hour. And now comes the theorem of the lake road, the mean value theorem: at some instant between ten and eleven his speed was exactly equal to the mean. At that instant it was three metres an hour, and not $0$. But the book says $0$ for each instant. So this can't have happened, and it can't have happened with any other two times or places either, because two different places always give a mean speed that isn't $0$.
+
+![Figure 2. Suppose he was in two places. Then the chord isn't level, and somewhere a tangent has the same slope as the chord. In the book no such slope occurs.](figs/02-en.svg)
+
+If $f(t)$ is his distance from the mat at the time $t$, it looks like this. For any two times $x<y$ there is a $c$ between them with
+
+$$f(y)-f(x)=f'(c)\,(y-x)=0\cdot(y-x)=0.$$
+
+So $f(x)=f(y)$. **If the derivative is $0$ everywhere on an interval, the function is constant there.** It sounds like nothing at all. But from the definition alone nobody gets there, because the definition looks at one instant at a time. The mean value theorem is the bridge from the instants to the morning.
+
+## The witness with the broom
+
+The judge was satisfied with the sentence and not with the cat. She called two witnesses. The clerk had stepped over Euclid on the mat at ten o'clock. The woman with the broom had swept under his tail at eleven, and that was on the window sill.
+
+Now there was a proof that he couldn't have moved, and there were two people who had seen him in two places. Oliver looked from one to the other. The judge didn't. "A proof is a contract," she said. "It speaks of each instant between ten and eleven. Count the pages."
+
+There was a page for each quarter of an hour. The one from a quarter past ten to half past ten was missing. It turned up in Oliver's coat. He had needed paper for his defence against the fine, and Alice had torn the page out for him and had held the ink.
+
+| Time | 9:00 to 10:15 | 10:15 to 10:30 | 10:30 to 11:30 |
+|---|---|---|---|
+| Speed in the book | 0 | page missing | 0 |
+| Place | on the mat | nobody knows | on the window sill |
+| Distance from the mat | 0 m | ? | 3 m |
+
+![Figure 3. The distance from the mat. On each of the two pieces the slope is 0, and on each of them the distance is constant. But they are two different constants.](figs/03-en.svg)
+
+So the book was right at each instant that it had, and still the cat was somewhere else in the end. (By noon he was on the mat again, but then the book was already closed.) The proof needs the whole way from $x$ to $y$, without a hole. The times must form **one interval in one piece**. The function $\frac x{|x|}$ is the same case without a cat. It is $-1$ for all negative $x$ and $1$ for all positive $x$, it has the slope $0$ wherever it is defined, and it isn't constant. At $0$ it is missing.
+
+::: {.verse}
+**The Book of Noughts**
+
+| At every instant nought, and nought,
+| She wrote it line by line.
+| He hasn't moved at all, we thought,
+| From nine to half past nine.
+|
+| But take one single page away,
+| And there's a hole to use.
+| A cat may go a long, long way
+| Through pages that you lose.
 :::
 
-On Thursday Jothsev had swept the snow out of his sledge, because he was expecting visitors. Alice sat beside him, Oliver sat on the runner, and the professor stood, and he held the lantern although it was light. The clerk brought coffee. He did not go in again. He looked at the floor boards.
+## Same speed, same gap
 
-"There isn't much to tell," said Jothsev. "I drove the post in those days. One evening, at eight, I came into this yard, and I put the sledge here behind the well. I was tired. I lay down in the back under the furs. At six in the morning I woke up, and I was over there." He pointed to the gate with his cup. "Forty metres from here. Right in front of the arch, where nobody may stand at night. That costs something."
+The rule has a brother. Two sledges start on the same road, one $200$ metres ahead of the other, and at each instant they have the same speed. Sometimes both are slow and sometimes both are quick. The gap between them then changes at the speed $0$ at each instant, so it is constant. It is $200$ metres when they start and $200$ metres when they stop.
 
-"So you drove in your sleep," said Oliver.
+**If two functions have the same derivative on an interval, their difference is constant.** So the speed doesn't tell us the place, but it tells us everything except for one number. Who knows that a slope is $3x^2$ everywhere knows a function with this slope, $x^3$, and all the others are $x^3$ moved up or down. If he also knows that at $1$ the height is $2$, then he knows it all: it is $x^3+1$. Chapter 11 lives on this.
 
-"That's what the court said too. But the sledges of the post had a pen in those days." Behind the seat stood a small box with a glass lid. In it was a roll, and over the roll hung a pen as thin as a whisker. "A little wheel runs along in the snow. The roll turns, and the pen writes how fast one goes, at each instant. They got it out, and they looked. From eight until six it had written nought."
+![Figure 4. On the left two sledges with the same speed at each instant. On the right some curves with the slope 3x². Only one of them has the height 2 at the place 1.](figs/04-en.svg)
 
-He took a paper out of his coat. It was yellow, and it was folded so often that it was nearly cloth. A line ran along the bottom of it, as straight as a ruler. *Nought. Nought. Nought.*
+## Plus is up, minus is down
 
-"The pen belongs to the court, so it doesn't lie," said Jothsev. "And the yard belongs to the court, so the forty metres don't lie either. So they left the case open. I was to wait here a moment."
+What works with $0$ works with a sign as well. If the slope is above $0$ at each place of an interval, then the function climbs there: for $x<y$ the difference $f(y)-f(x)=f'(c)(y-x)$ is a positive number times a positive number. If the slope is below $0$ everywhere, it falls. So the judge doesn't need a hundred points to know a curve. She needs the signs. Take $f(x)=\frac13x^3-x^2-3x$. Its slope is $x^2-2x-3=(x+1)(x-3)$. It is $0$ at $-1$ and at $3$. One test in each of the three pieces is enough, because on its way from plus to minus the slope would have to go through $0$.
 
-He drank his coffee.
+| Piece | left of $-1$ | between $-1$ and $3$ | right of $3$ |
+|---|---|---|---|
+| Test | $f'(-2)=5$ | $f'(0)=-3$ | $f'(4)=5$ |
+| Sign of the slope | + | − | + |
+| The curve | climbs | falls | climbs |
 
-"In the first years I knew that I had not driven," he said. "By now I'm not so sure. One has much time to think. Perhaps I did drive, only a little, and very slowly."
+![Figure 5. The curve and, below it, the sign of its slope. Up and then down makes a top, down and then up makes a bottom.](figs/05-en.svg)
 
-![Figure 1. The yard eleven years ago. In the evening the sledge stood behind the well, and in the morning it stood before the gate, forty metres further on. The pen had written nought all night.](figs/1-night.svg)
+At $-1$ it goes from climbing to falling. So there is a local maximum, with the height $\frac53$. At $3$ it goes from falling to climbing, and there is a local minimum, with the height $-9$. This is the **first derivative test**. It settles what Fermat's rule left open: a level place with a change from $+$ to $-$ is a top, from $-$ to $+$ a bottom, and with the same sign on both sides it is neither.
 
-## A question that sounds silly
+The curve $x^3$ is such a case. Its slope $3x^2$ is $0$ at $0$, and yet the curve climbs without a rest, from each $x$ to each larger one. Who climbs strictly may be level at an instant. So from "it climbs" follows only that the slope is nowhere below $0$. And the plus is needed on a whole piece. The slope at one single place says nothing about how long the climbing lasts.
 
-"But that's impossible," said Oliver up to the window. "If the speed is nought the whole time, he is where he was. Every child knows that."
+## What the signs are good for
 
-"I'm not a child," said the voice behind the sill. "What is the reason?"
+A penny in a hundred is little. What becomes of a sum that grows by a hundredth a hundred times, each time from its new size? Oliver guessed: it doubles, since a hundred hundredths are one whole. It is at least that. For $x>-1$ and each whole number $n\ge1$
 
-"If you don't move, you don't move!"
+$$(1+x)^n\ge1+nx.$$
 
-"Who says that he didn't move? The pen says that his speed was nought." It was quiet for a moment, and then the judge spoke slowly, like somebody who has thought about it for many nights. "On Tuesday your sister taught me something. My box had speed nought up there, and it moved all the same. It came from below, and it was already on its way back. It stood still without stopping. That was one instant. But a night has very many instants. What if he always stood still in that way? At each instant a little nought like that, one after the other, and in the morning he is forty metres further on?"
+To see why, look at the gap $g(x)=(1+x)^n-1-nx$. Its slope is $n\big((1+x)^{n-1}-1\big)$. For $x$ between $-1$ and $0$ it isn't above $0$, and for positive $x$ it isn't below. So the gap falls until $0$ and climbs from there. At $0$ it is $0$, and that is its lowest value. This is **Bernoulli's inequality**. For $x=0.01$ and $n=100$ it says "at least double". The calculator says $2.7048$ times.
 
-Oliver opened his mouth. Then he shut it again, for he had noticed that it was not a silly question.
+A limit for the speed is good for something too. A cat does eight metres a second at most, let us say. Then after five seconds he is at most $40$ metres away, wherever he went, because his mean speed was the speed of some instant. The judge calculated with it how far away Euclid could have been during the missing quarter of an hour. In $900$ seconds he makes $7200$ metres, so he could have gone to a place $3.6$ kilometres off and back again.
 
-"A flying arrow is in one place at each instant, too," said the professor. "Somebody has already lost sleep over that."
+![Figure 6. A cat that never runs faster than eight metres a second. After five seconds he is somewhere between 40 metres on the left and 40 metres on the right.](figs/06-en.svg)
 
-"So you want to know how one gets from the single instants to the whole night," said Alice.
+## The road so far
 
-"That's what a speed is *for*," said the judge. "If one can't do that, I need not write it down."
+![Figure 7. From the noughts in the book to the limit for a cat.](figs/07-en.svg)
 
-Alice looked at the yellow paper for a long time. Then she looked at her brother. "Your boring sledge," she said.
+So there were a great many sausages that he could have reached. The judge gave her sentence standing. It was proved that Euclid had moved, some time between a quarter past ten and half past ten. It wasn't proved that he had eaten. Euclid opened one eye. Then he went on not moving, and Alice began a new page.
 
-"What about it?"
+::: {.verse}
+**What the Slope Knows**
 
-"You didn't need to know anything about your drive. You only said: he was here at ten and there at half past ten, so at some instant he drove at the mean speed. Take any two times of the night. If he was at two different places then, what's his mean speed?"
-
-"Not nought," said Oliver. "Whatever it is." He jumped up. "And he had it at some instant! Really had it! For the whole night it's four metres an hour. That's one millimetre a second, like a snail, but it isn't nought. The pen would have had to write it, at least once!"
-
-"And it didn't," said Alice. "So there aren't two times at which he was at different places. Not at midnight, not at three, never." She turned to the window. "There's your reason, Mrs Judge. From nought at each instant there follows nought for the whole night. He didn't move."
-
-"Granted," said the judge at once. One could hear that she was pleased. Then she added, "But he stood in front of my gate."
-
-It got quiet. Euclid jumped from the edge of the well to the sledge, and it was exactly one of those silences in which one hears a cat land.
-
-Now it is your turn. The reason is good, and the pen was in order. And yet in the morning the sledge stood forty metres further on. What would you ask the old man? Or what would you ask for, if you could look at one thing once more?
-
-## Two pieces of paper
-
-"The edge," murmured Alice. "On Tuesday I didn't tell her the edge." She counted on her fingers. "There must be no jump. And there must be a speed at each instant. At *each* one, from the evening until the morning." She looked up. "May I hold the paper?"
-
-She did not look at the line. She looked at the ends. Then she held the paper up against the sun, and right in the middle there was a second line, from top to bottom, as fine as a hair.
-
-"This isn't one strip," said Alice. "It's two. They've been glued."
-
-"Of course it's two," said the clerk. "A strip lasts four hours in the evening and six in the night. One changes it at midnight. I did that myself. It was my first week."
-
-"And what did the pen write while you were changing it?"
-
-"Nothing. There was no paper in it, after all." The clerk laughed. Then he stopped laughing. He put the coffee pot down on the edge of the well, very carefully, as if it were an egg.
-
-"How long does it take?" asked Alice.
-
-"Not long," said the clerk. "One takes the old strip out. One warms the ink, for it freezes. And then that night the snow plough came, and it had to get out through the yard, and here behind the well..." He looked at the place where the sledge was standing. "Here somebody was in the way. He was sleeping so soundly. I didn't want to wake him. I took the horse of the plough and I pulled him a bit to one side. Over there, where there was room. And then I put in the new strip."
-
-Nobody said anything.
-
-"I wrote it down," said the clerk in a low voice. "I write down everything. *Sledge moved, forty metres.* I filed it under *Snow*."
-
-"For eleven years?" said Oliver.
-
-"Nobody asked me. They asked if he had driven." The clerk sat down on the edge of the well, beside the pot. In eleven years nobody had seen him sit. "They ought to have asked me."
-
-![Figure 2. The strip of the pen. On the left piece the line is nought, and on the right piece it is nought too. In between there is no paper, and there the forty metres are.](figs/2-strips.svg)
-
-Alice went to Jothsev and sat down beside him again. "You didn't move," she said. "Not before midnight. That's certain, for there the paper is whole. And not after midnight either. You were quite right in the first years."
-
-The old man looked at the yellow paper. He laid his thumb on the thin line in the middle, and it was quite covered by it.
-
-"I was asleep," said Jothsev. "I always said that I was asleep." And then he said nothing more for a while, and the professor suddenly had to clean his glasses.
-
-## What a speed is good for
-
-A rustling came from above, and it went on for a long time. "The court was wrong for eleven years," said the judge at last. "I'm writing that down as I say it, with the same ink as everything else. The case is closed. Mr Jothsev, you may go home."
-
-Jothsev climbed down from the sledge. He did it slowly, for he had not done it for any other reason than soup for eleven years. He stood in the snow, and he looked to the left and to the right.
-
-"The horse is no longer alive," he said. "It was old even then."
-
-"The court has a mare," said the voice behind the sill. "She pulls the plough, and she's getting fat. She needs somebody who can drive. If you like."
-
-It turned out that he liked. He went across to the stable, and through the open door one heard that he was introducing himself to the mare.
-
-"And now to you," said the judge. "I've learnt something, and I want to see if I can use it. Your boring sledge of yesterday, young man. Suppose that somebody drives beside it, and his pen writes the same as its pen, at each instant. Not only eighteen, but any line, up and down. What follows?"
-
-Oliver thought. "Then the distance between them has speed nought," he said. "The whole time. So..."
-
-"So it stays as it is," said Alice. "They needn't be side by side. But if one is ten metres ahead, it's ten metres ahead until evening."
-
-"So the pen tells me everything about a drive," said the judge. "Except where it began."
-
-"And if you know the place at one single instant, you know that too," said Oliver.
-
-"As long as nobody has glued the paper," said Alice.
-
-![Figure 3. Two sledges with the same strip. They set out at different places, and the distance between them stays the same. The pen does not know where they began.](figs/3-pair.svg)
-
-"Good," said the judge. "That's what it's good for. I believe in speeds from now on." The glove took the box. "And since I believe in them, I want to know more about them. Your eighteen, for one instant. Where did it come from, and where did it go? The night watchman stands at the hill down there, and he hears everything. I've sent for his book."
-
-Alice looked at her brother. She wanted to laugh with him. But Oliver was looking down at the runner of the miller's sledge, and he was no longer laughing.
-
-::: {.play #glued-paper}
-![](figs/play-still.svg)
-
-**The two pens.** Two sledges stand twenty metres apart, and both pens write the same line all night. Bend this line as you like. Can you bring it about that in the morning they stand side by side? If you give up, take the scissors. On paper, draw a curve, trace it on thin paper and push it straight up. Measure the gap in five places.
+| If all along the slope is plus,
+| The curve goes up the hill.
+| If all along it's nought for us,
+| The curve is standing still.
+|
+| From plus to minus, there's a crest,
+| From minus up, a dale.
+| And if one piece is lost, the rest
+| Can tell but half the tale.
 :::
+
+Eighteen on the lake road, noughts on the mat: whatever is measured at the instants decides about the whole. Oliver still had one hope. He thought that a speed might leave something out. If somebody drives at five and later at eighteen, must he have been driving at twelve in between?
 
 ## The mathematical secret
 
-> **Slope nought, all the way.** If a function has the slope 0 at each point of an interval, it is constant there.
+> **Slope 0.** Let $f$ be continuous on an interval $I$, and let $f'(x)=0$ at each inner point of $I$. Then $f$ is constant on $I$.
+>
+> **Equal slopes.** If $f'=g'$ on an interval, then $f-g$ is constant there.
+>
+> **The sign.** Let $f$ be continuous on an interval $I$ and differentiable inside. If $f'>0$ inside, then $f$ is strictly increasing on $I$. If $f'\ge0$ inside, then $f$ is increasing, which means that $x<y$ gives $f(x)\le f(y)$. With $<$ and $\le$ it is decreasing in the same way. If $f$ is increasing, then $f'\ge0$ inside, and more doesn't follow.
+>
+> **The first derivative test.** Let $f$ be continuous on an open interval around $c$ and differentiable there, except perhaps at $c$ itself. If $f'$ changes at $c$ from $+$ to $-$, then $f$ has a local maximum at $c$. If it changes from $-$ to $+$, then $f$ has a local minimum at $c$.
+>
+> **A bound.** If $|f'|\le M$ inside $I$, then $|f(x)-f(y)|\le M\,|x-y|$ for all $x$ and $y$ in $I$.
 
-An *interval* is a piece in one part, with nothing missing in between. The proof is Alice's. Take two points $x<y$ of the interval. By the mean value theorem $f(y)-f(x)=f'(c)\,(y-x)$ for some $c$ between them. But $f'(c)=0$, so $f(y)=f(x)$.
+An interval is a piece of the line without a hole, and its inner points are those that aren't ends. "Strictly" means that $f(x)<f(y)$, so the curve is never level for a while.
 
-The judge has already drawn the first conclusion. If $f'=g'$ on an interval, then $f-g$ has the slope 0, so $f=g+C$ with a fixed number $C$. For example, which function has the slope $3x^2$ and the value 2 at 1? We know one with this slope, $x^3$. So each one is $x^3+C$, and from $1+C=2$ we get $x^3+1$. There is no other.
+## Alice's notebook
 
-The word "interval" must not be forgotten. Take $\frac{x}{|x|}$. To the left of 0 it is $-1$, to the right it is 1, and at 0 it is not there at all. Its slope is 0 wherever it has a value, and yet it is not constant. In between somebody has changed the paper.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Slope $0$ everywhere, so constant | The book full of noughts | Get from instants to a whole morning |
+| One interval, in one piece | The page in Oliver's coat | See through a false proof |
+| Same slope, constant gap | Two sledges, always 200 metres apart | Find a function from its slope and one value |
+| Plus is up, minus is down | Three pieces and three tests | Draw a curve with few points, find tops and bottoms |
+| A limit for the slope | A cat for five seconds | Know how far something can have got |
 
-![Figure 4. A function whose slope is nought wherever it lives. It lives on two pieces, so it can have two values.](figs/4-gap.svg)
+## Think about it
 
-The same step from the instants to the whole gives still more. $f(y)-f(x)=f'(c)\,(y-x)$, and so:
+1. Show that $x^3+x$ is strictly increasing on the whole line.
+2. Where does $x^3-12x$ climb, where does it fall, and where are its local extrema?
+3. The slope of $f$ is $2x+1$ everywhere, and $f(0)=3$. Which function is it?
 
-- If the slope is never below 0, the function never goes down. If it is above 0 everywhere, the function climbs.
-- If the speed is never more than 15, one gets at most 15 kilometres further in an hour, and in ten minutes at most 2.5.
-
-## Puzzles
-
-1. The slope of $x^3-12x$ is $3x^2-12$. Where does the function climb, and where does it fall? Where does it turn?
-2. A pen writes $3t^2$, and at the time 1 the sledge is at the place 2. Where is it at the time 5?
-3. Show that $(1+x)^{10}$ is never smaller than $1+10x$, if $x\ge-1$. Hint: look at the difference, and ask where it falls and where it climbs.
-
-::: answers
-**1.** It climbs up to $-2$, it falls from $-2$ to 2, and then it climbs again. It turns at $-2$ with the value 16 and at 2 with the value $-16$. **2.** The place is $t^3+1$, so at the time 5 it is 126. **3.** The difference $(1+x)^{10}-1-10x$ has the slope $10(1+x)^9-10$. For $x$ below 0 this is below 0, and for $x$ above 0 it is above 0. So the difference falls as far as 0, and then it climbs. Its smallest value is at 0, and there it is 0.
+::: {.answers}
+**Answers.** 1. The slope is $3x^2+1$, and it is at least $1$ everywhere. So it is above $0$ on the whole line, which is one interval. 2. The slope $3x^2-12$ is $0$ at $-2$ and at $2$. It is positive to the left of $-2$ and to the right of $2$, and negative between them. So there is a local maximum at $-2$ with the height $16$ and a local minimum at $2$ with the height $-16$. 3. One function with this slope is $x^2+x$. All others differ from it by a constant, and the height at $0$ must be $3$. So it is $x^2+x+3$.
 :::
 
-## Where the story is not quite true
+## History notes
 
-A real pen has a thickness, and a real wheel sticks a little before it turns. A snail's speed of a millimetre a second would probably have escaped it. The reason needs a pen that writes each speed exactly, however small. And no decent court lets anybody sit in a yard for eleven years because of forty metres. This happens only in tales, and with papers that are filed under *Snow*.
+**The arrow that never moves.** Zeno of Elea argued in the fifth century before our era that a flying arrow is at rest: at any instant it fills a place exactly as long as itself, and so it isn't moving. Aristotle tells this in his "Physics" and calls it false, because time isn't made of instants. The tale gives a second answer. If the speed of the arrow were $0$ at each instant, Zeno would be right, and it would never arrive. But filling a place at an instant isn't the same as having the speed $0$ then. The speed is the limit of ways divided by times, and for the arrow this limit isn't $0$.
 
-## On the landing
+*Source: Aristotle, "Physics", Book VI, Chapter 9.*
 
-That evening there were two sheets of tin on the kitchen table. "Every case gets one," said the clerk, "and yours is a new one, for it's closed now." Jothsev took the shears. He measured five centimetres at each corner, and he did not hurry.
+**Stones without a witness.** On a dry lake in Death Valley in California there are heavy stones with long tracks behind them, and scientists had discussed since the 1940s how they moved. In December 2013 Richard Norris and his colleagues saw it. Thin sheets of floating ice, pushed by a light wind, drove more than sixty stones over the wet ground in one day, at two to five metres a minute. Some of the stones carried a receiver that noted their place. These stones moved for up to sixteen minutes at a time, and so the authors think that a visitor is likely to miss it.
 
-::: verse
-| I sat so still, I sat so long,
-| they took me for a piece of yard.
-| The pen said right, the place said wrong,
-| and to be both of them is hard.
-|
-| The pen wrote nought, the pen wrote nought,
-| it wrote it down till it was day.
-| And nobody looked up and thought
-| that paper, too, can look away.
-|
-| If you are sure, but all the rest
-| shake heads at you and shut the book,
-| then hold the page up, to the west,
-| or east, or anywhere, and look.
-:::
-
-The soup came up to the brim. The clerk sat at the table with them, on a chair, and he looked as if he were trying it out. At seven there was a stamping of boots outside, and somebody knocked with a book.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · The stones that wander**
-
-In Death Valley in California there is a dry lake, as flat as a table. Hundreds of stones lie on it, and behind them there are long tracks in the mud. Since the 1940s people had asked who pushed them, for nobody had seen it. Then researchers put position recorders into fifteen stones and waited. On 20 December 2013 more than sixty stones moved at once. In the night thin ice had formed on a pool, only a few millimetres thick. In the sun it broke into large panes, and a light wind pushed them against the stones. They crept along at two to five metres a minute.
-
-*Source: R. D. Norris and others, "Sliding Rocks on Racetrack Playa, Death Valley National Park", PLOS ONE, 2014.*
-:::
-
-::: card
-**Somebody was wrong · The arrow that rests**
-
-About 2,500 years ago Zeno of Elea said that a flying arrow rests. For at each moment it is in one place, as large as itself, and what is in one place does not move. So it never moves. Aristotle tells this in his Physics, and he calls it false. Time, he says, is not made up of single moments. The professor would say it like this today. At one instant one cannot see whether something moves. A speed is a comparison with the instants next to it. And if this comparison gives nought everywhere, then the arrow really does rest.
-
-*Source: Aristotle, Physics, Book VI, Part 9.*
-:::
-
-::: links
-**Next tale:** 8.5, *The Speed Leaves Out Nothing Either*. The watchman has heard something, and Oliver turns red.
-
-**Look back:** 6.1, *The Path Leaves Out No Height*. There, too, everything hung on a way in one piece.
-
-**A postcard from the station F1** (Proofs): *"Dear Alice, our watchman reports that nothing happened from eight to midnight, and nothing from midnight to six. We are only missing the safe. Edmund & Sons, Guard Branch."*
-
-**In the Math3 Handbook:** N1, section 8.4, proposition `prop:zero-derivative-constant`, corollary `cor:mvt-same-derivative`, pitfall `pit:mvt-interval-needed`, proposition `prop:derivative-sign-monotone`, example `ex:mvt-bernoulli`, proposition `prop:mvt-lipschitz`.
-:::
+*Source: R. D. Norris and others, "Sliding Rocks on Racetrack Playa, Death Valley National Park", PLOS ONE 9 (2014), e105948.*

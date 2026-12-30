@@ -1,85 +1,224 @@
-"""The pictures of N1 8.4: the yard at night, the glued strip, two sledges with one strip, and a function on two pieces."""
-from math import sin
+import os
+import sys
 
-from kit import BLUE, GOLD, INK, PAPER, RED, WOOD, cat, line, save, text
-from sums import EVENING, MIDNIGHT, MORNING, MOVED
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), *['..'] * 4, 'figs'))
+import kit
+from sheet import BLUE, GREY, INK, ORANGE, PALE, Plane, Sheet, both
+from sums import cubic, cubic_slope, pair
 
-SKY, SNOW, STONE, GREY = '#2f3b55', '#c9d4e2', '#8f93a0', '#8d8a86'
+RUST, GLASS, WALL = '#a8492e', '#d5e6ee', '#f7f2e6'
+
+TEXT = {
+    'en': dict(
+        mat='mat', sill='window sill', stove='stove', plate='the plate', metres='metres from the mat', hours='time of day', chord='chord: 3 m in 1 hour',
+        tangent='the same slope', missing='page missing', zero='slope 0', way='way in metres', minutes='minutes', gap='200 m',
+        same=['Same speed', 'the gap is constant'], cubes=['Slope 3x²', 'moved up or down'], climbs='climbs', falls='falls', sign='slope',
+        seconds='seconds', left='metres to the left', right='metres to the right', here='he can be here', never='not here',
+        steps=[('The book', 'slope 0 at each instant'), ('Two places?', 'then a slope is not 0'), ('The missing page', 'one interval in one piece'),
+               ('Same slope', 'the gap is constant'), ('The sign', 'plus is up, minus is down'), ('The bound', '8 m/s for 5 s, 40 m')],
+        titles=['The room of the court with Euclid on the mat before the stove and an empty plate on the window sill three metres away',
+                'A possible way of the cat from 0 to 3 metres between ten and eleven, its chord, and a tangent that is parallel to the chord',
+                'The distance from the mat: 0 until a quarter past ten, 3 metres from half past ten, and a gap between the two',
+                'Two curves of ways that always differ by 200 metres, and five curves of x cubed moved up and down with the point 1, 2 on one of them',
+                'The curve with a top at minus 1 and a bottom at 3, and below it the signs plus, minus, plus of its slope',
+                'The places that a cat can reach in five seconds make a wedge from 0 to 40 metres on both sides',
+                'The steps of the tale in six boxes']),
+    'vi': dict(
+        mat='tấm thảm', sill='bậu cửa sổ', stove='lò sưởi', plate='cái đĩa', metres='cách thảm (mét)', hours='giờ', chord='dây cung: 3 m trong 1 giờ',
+        tangent='dốc bằng dây cung', missing='mất trang', zero='hệ số góc 0', way='quãng đường (mét)', minutes='phút', gap='200 m',
+        same=['Cùng vận tốc', 'độ chênh không đổi'], cubes=['Hệ số góc 3x²', 'dời lên hoặc dời xuống'], climbs='đi lên', falls='đi xuống', sign='dấu',
+        seconds='giây', left='mét về bên trái', right='mét về bên phải', here='mèo có thể ở đây', never='không ở đây',
+        steps=[('Quyển sổ', 'thời điểm nào cũng dốc 0'), ('Hai chỗ khác nhau?', 'thì có lúc dốc khác 0'), ('Trang bị mất', 'một khoảng liền một mảnh'),
+               ('Cùng hệ số góc', 'độ chênh không đổi'), ('Xét dấu', 'cộng thì lên, trừ thì xuống'), ('Mức chặn', '8 m/s trong 5 s, 40 m')],
+        titles=['Phòng xử với mèo Euclid trên tấm thảm trước lò sưởi và cái đĩa không trên bậu cửa sổ cách đó ba mét',
+                'Một đường đi có thể có của mèo từ 0 đến 3 mét giữa mười giờ và mười một giờ, dây cung, và một tiếp tuyến song song với dây cung',
+                'Khoảng cách đến tấm thảm: bằng 0 đến mười giờ mười lăm, bằng 3 mét từ mười giờ ba mươi, ở giữa là chỗ trống',
+                'Hai đường cong quãng đường luôn hơn kém nhau 200 mét, và năm đường cong x mũ ba dời lên dời xuống, một đường đi qua điểm 1, 2',
+                'Đường cong có đỉnh tại trừ 1 và đáy tại 3, ở dưới là các dấu cộng, trừ, cộng của hệ số góc',
+                'Những chỗ mèo có thể tới trong năm giây tạo thành một cái nêm từ 0 đến 40 mét về cả hai bên',
+                'Sáu ô ghi lại các bước của câu chuyện']),
+}
 
 
-def gate(x, y, s=1.0):
-    """The gate of the town: a tower with an arch, oak doors, one window and an iron lamp; (x, y) is the middle of its base."""
-    g = f'<g transform="translate({x:.1f} {y:.1f}) scale({s})">'
-    g += f'<path d="M-90 0 V-250 h18 v14 h22 v-14 h24 v14 h26 v-14 h24 v14 h24 v-14 h18 V0 Z" transform="translate(6 0)" fill="{STONE}" stroke="{INK}" stroke-width="2"/>'
-    g += f'<path d="M-46 0 V-84 A46 46 0 0 1 46 -84 V0 Z" fill="{WOOD}" stroke="{INK}" stroke-width="2.4"/>'+line(0, 0, 0, -130, INK, 2)
-    g += ''.join(line(a, 0, a, -122, '#8a6a42', 1.2) for a in (-30, -15, 15, 30))+f'<circle cx="-7" cy="-58" r="4" fill="{INK}"/><circle cx="7" cy="-58" r="4" fill="{INK}"/>'
-    g += f'<rect x="-22" y="-212" width="44" height="46" fill="#4a4a55" stroke="{INK}" stroke-width="2"/><rect x="-28" y="-167" width="56" height="7" fill="{PAPER}" stroke="{INK}" stroke-width="1.4"/>'
-    return g+'</g>'
+def court(t, num):
+    s = Sheet(700, 300)
+    s.rect(0, 0, 700, 236, WALL)
+    s.rect(0, 236, 700, 64, '#d9c3a0')
+    s.rect(60, 90, 92, 146, '#5a5a60', INK, 1.5, 6)
+    s.rect(76, 150, 60, 44, '#e2822e', INK, 1.5, 4)
+    s.rect(94, 0, 24, 90, '#5a5a60')
+    s.text(106, 128, t['stove'], '#fff', size=15)
+    s.rect(500, 36, 140, 122, GLASS, INK, 2.5)
+    s.line(570, 36, 570, 158, INK, 2.5)
+    s.line(500, 97, 640, 97, INK, 2.5)
+    s.rect(486, 158, 168, 12, '#b08a5b', INK, 1.5)
+    s.add(f'<ellipse cx="560" cy="155" rx="34" ry="6" fill="#fff" stroke="{INK}" stroke-width="1.5"/>')
+    s.text(560, 192, t['sill'], bold=True)
+    s.add(f'<ellipse cx="220" cy="248" rx="66" ry="11" fill="{RUST}" fill-opacity=".55"/>')
+    s.add(kit.cat(220, 246, 1))
+    s.text(220, 288, t['mat'], bold=True)
+    s.line(560, 200, 560, 262, GREY, 1.5, '4 5')
+    s.size(296, 262, 560, 262, '', gap=2)
+    s.text(428, 254, '3 m', bold=True)
+    s.add(kit.person('alice', 330, 236, .95, look=-1, arm=-20))
+    return s
 
 
-def sledge(x, y, s=1.0, seal=True, c='#8f3d2c', edge=INK, dash=''):
-    """The sledge of the miller; (x, y) is the ground below its middle."""
-    g = f'<g transform="translate({x} {y}) scale({s})"><path d="M-62 -4 H44 C62 -4 66 -18 56 -26" fill="none" stroke="{edge}" stroke-width="5" stroke-linecap="round"/>'
-    g += line(-44, -4, -44, -24, edge, 4)+line(28, -4, 28, -24, edge, 4)+f'<path d="M-62 -24 H46 L40 -46 H-58 Z" fill="{c}" stroke="{edge}" {dash} stroke-width="2"/><path d="M-58 -46 L-66 -72 L-52 -72 L-44 -46 Z" fill="{c}" stroke="{edge}" {dash} stroke-width="2"/>'
-    if seal: g += f'<circle cx="-8" cy="-6" r="9" fill="{RED}" stroke="{INK}" stroke-width="1.4"/><circle cx="-8" cy="-6" r="4.6" fill="none" stroke="{PAPER}" stroke-width="1.4"/>'
-    return g+'</g>'
+def suppose(t, num):
+    s = Sheet(700, 320)
+    p = Plane(100, 270, 480, 72)
+
+    def way(u):
+        return 3 * (3 * u * u - 2 * u ** 3)
+    s.arrow(100, 270, 668, 270, GREY, 1.5, head=8)
+    s.arrow(100, 270, 100, 26, GREY, 1.5, head=8)
+    s.text(110, 30, t['metres'], at='start', size=15)
+    s.text(668, 310, t['hours'], at='end', size=15)
+    for y in range(4):
+        s.text(88, p(0, y)[1] + 5, num(y), GREY, at='end', size=14)
+        s.line(95, p(0, y)[1], 100, p(0, y)[1], GREY, 1.5)
+    s.text(100, 292, '10:00', GREY, size=14)
+    s.text(p(1, 0)[0], 292, '11:00', GREY, size=14)
+    s.line(*p(0, 0), *p(1, 3), INK, 2.5, '8 6')
+    c = (1 - 3 ** -.5) / 2  # where 18 u (1 - u) = 3
+    s.line(*p(c - .17, way(c) - .51), *p(c + .25, way(c) + .75), ORANGE, 3)
+    s.curve([p(k / 100, way(k / 100)) for k in range(101)], BLUE, 3.5)
+    for u in (0, c, 1):
+        s.dot(*p(u, way(u)), INK, 6)
+    s.text(p(.5, 0)[0] - 8, p(0, 1.95)[1], t['chord'], at='end', size=16)
+    s.text(p(c, 0)[0] + 104, 240, t['tangent'], at='start', size=16)
+    return s
 
 
-def curve(f, a, b, X, Y, n=80):
-    return 'M'+' L'.join(f'{X(a+(b-a)*i/n):.1f} {Y(f(a+(b-a)*i/n)):.1f}' for i in range(n+1))
+def torn(t, num):
+    s = Sheet(700, 310)
+    p = Plane(90, 250, 220, 56)
+    s.rect(p(1.25, 0)[0], 50, 55, 200, PALE, opacity=.8)
+    s.arrow(90, 250, 668, 250, GREY, 1.5, head=8)
+    s.arrow(90, 250, 90, 34, GREY, 1.5, head=8)
+    s.text(100, 38, t['metres'], at='start', size=15)
+    s.text(668, 294, t['hours'], at='end', size=15)
+    for y in (0, 1, 2, 3):
+        s.text(78, p(0, y)[1] + 5, num(y), GREY, at='end', size=14)
+        s.line(85, p(0, y)[1], 90, p(0, y)[1], GREY, 1.5)
+    for u, w in ((0, '9:00'), (1.25, '10:15'), (1.5, '10:30'), (2.5, '11:30')):
+        s.text(p(u, 0)[0] + (-10 if u == 1.25 else 10 if u == 1.5 else 0), 272, w, GREY, size=14)
+        s.line(p(u, 0)[0], 250, p(u, 0)[0], 255, GREY, 1.5)
+    s.line(*p(0, 0), *p(1.25, 0), BLUE, 5)
+    s.line(*p(1.5, 3), *p(2.5, 3), BLUE, 5)
+    for u, y in ((0, 0), (1.25, 0), (1.5, 3), (2.5, 3)):
+        s.dot(*p(u, y), INK, 6)
+    s.text(p(.6, 0)[0], 234, t['zero'], size=16)
+    s.text(p(2, 0)[0], p(0, 3)[1] - 14, t['zero'], size=16)
+    s.text(p(1.375, 0)[0], 160, '?', RUST, bold=True, size=34)
+    s.text(p(1.25, 0)[0] - 12, 130, t['missing'], RUST, at='end', bold=True)
+    s.add(kit.cat(p(.6, 0)[0], 212, .7))
+    s.add(kit.cat(p(2, 0)[0], p(0, 3)[1] + 66, .7, look=-1))
+    return s
 
 
-def furs(x, y, s):
-    """Somebody asleep under furs, on the sledge at (x, y)."""
-    return f'<g transform="translate({x} {y}) scale({s})"><path d="M-50 -46 C-44 -66 -18 -62 -4 -58 C14 -66 30 -58 36 -46 Z" fill="#7a5a3a" stroke="{INK}" stroke-width="2"/><circle cx="-46" cy="-54" r="9" fill="#f0d0b0" stroke="{INK}" stroke-width="1.6"/><path d="M-56 -56 a10 10 0 0 1 18 -6" fill="#e9e6de" stroke="{INK}" stroke-width="1.4"/></g>'
+def brothers(t, num):
+    s = Sheet(700, 370)
+    s.text(180, 26, t['same'][0], bold=True, size=17)
+    s.text(530, 26, t['cubes'][0], bold=True, size=17)
+    p = Plane(76, 310, 24, .106)
+    for y in (0, 1000, 2000):
+        s.text(66, p(0, y)[1] + 5, num(y), GREY, at='end', size=14)
+        s.line(71, p(0, y)[1], 76, p(0, y)[1], GREY, 1.5)
+    for x in (0, 5, 10):
+        s.text(p(x, 0)[0], 332, num(x), GREY, size=14)
+    s.arrow(76, 310, 338, 310, GREY, 1.5, head=8)
+    s.arrow(76, 310, 76, 54, GREY, 1.5, head=8)
+    s.text(86, 58, t['way'], at='start', size=15)
+    s.text(338, 300, t['minutes'], at='end', size=15)
+    for d, colour in ((0, BLUE), (200, ORANGE)):
+        s.curve([p(k / 10, pair(k / 10) + d) for k in range(101)], colour, 3.5)
+    for x in (2, 5, 9):
+        s.line(*p(x, pair(x)), *p(x, pair(x) + 200), INK, 2)
+        s.text(p(x, 0)[0] + 9, p(0, pair(x) + 60)[1] + 14, t['gap'], at='start', size=14)
+    s.text(180, 358, t['same'][1], size=16)
+    q = Plane(530, 220, 84, 38)
+    s.arrow(400, 220, 672, 220, GREY, 1.5, head=8)
+    s.arrow(530, 316, 530, 50, GREY, 1.5, head=8)
+    for c in (-1, 0, 1, 2):
+        s.curve([q(k / 50, (k / 50) ** 3 + c) for k in range(-70, 71) if -2.4 < (k / 50) ** 3 + c < 4.2], BLUE if c == 1 else GREY, 3.8 if c == 1 else 2)
+    s.dot(*q(1, 2), ORANGE, 7)
+    s.rect(q(1, 2)[0] + 14, q(1, 2)[1] - 10, 50, 22, '#fff')
+    s.text(q(1, 2)[0] + 18, q(1, 2)[1] + 6, '(1; 2)' if num(.5) == '0,5' else '(1, 2)', at='start', bold=True)
+    s.text(q(1, 0)[0] + 13, 238, num(1), GREY, size=14)
+    s.text(530, 358, t['cubes'][1], size=16)
+    return s
 
 
-# 1: the yard at night
-W, H = 640, 360
-body = [f'<rect width="{W}" height="{H}" fill="{SKY}"/>']+[f'<circle cx="{x}" cy="{y}" r="1.8" fill="{PAPER}"/>' for x, y in ((40, 40), (110, 84), (180, 30), (250, 70), (330, 36), (88, 140), (390, 90), (612, 44), (300, 120))]
-body += [f'<path d="M0 252 L110 160 L200 236 L300 150 L400 240 L640 120 V{H} H0 Z" fill="#46536e"/>', f'<path d="M0 304 C160 292 420 296 640 300 V{H} H0 Z" fill="{SNOW}" stroke="{INK}" stroke-width="1.4"/>', gate(520, 302, 1.02)]
-# the well
-body += [f'<rect x="40" y="262" width="62" height="42" fill="{STONE}" stroke="{INK}" stroke-width="2"/>', line(48, 262, 48, 214, INK, 4), line(94, 262, 94, 214, INK, 4), f'<path d="M34 216 L71 190 L108 216 Z" fill="{WOOD}" stroke="{INK}" stroke-width="2"/>']
-body += ['<path d="M186 322 H444 M186 329 H444" stroke="#8fa0b8" stroke-width="2.6"/>', sledge(176, 326, .92, False, '#5f6b86', '#93a0b8', 'stroke-dasharray="5 4"'), sledge(486, 326, .92, False), furs(486, 326, .92)]
-body += [line(176, 346, 486, 346, GOLD, 2.4), f'<path d="M184 340 L176 346 L184 352 M478 340 L486 346 L478 352" fill="none" stroke="{GOLD}" stroke-width="2.4"/>', f'<rect x="294" y="332" width="74" height="26" rx="6" fill="{SKY}"/>', text(331, 352, f'{MOVED} m', 20, GOLD)]
-save('1-night.svg', W, H, body, 'A yard at night. A dashed sledge stands beside a well. Forty metres further on the same sledge stands before the gate, and somebody sleeps in it under furs')
+def signs(t, num):
+    s = Sheet(700, 400)
+    p = Plane(282, 130, 66, 11)
+    s.arrow(60, 130, 672, 130, GREY, 1.5, head=8)
+    s.arrow(282, 300, 282, 28, GREY, 1.5, head=8)
+    for x in (-3, -2, -1, 1, 2, 3, 4, 5):
+        s.line(p(x, 0)[0], 130, p(x, 0)[0], 135, GREY, 1.5)
+        if x not in (-3, -1):
+            s.text(p(x, 0)[0] - (6 if x == -2 else 0), 121 if x == -2 else 150, num(x), GREY, size=14)
+    s.text(p(-1, 0)[0], 150, num(-1), GREY, size=14)
+    s.line(p(-1, 0)[0], 156, p(-1, 0)[0], 322, GREY, 1.5, '4 5')
+    s.line(p(3, 0)[0], 240, p(3, 0)[0], 322, GREY, 1.5, '4 5')
+    pieces = [(-3.3, -1, BLUE), (-1, 3, RUST), (3, 5.35, BLUE)]
+    for a, b, colour in pieces:
+        s.curve([p(a + (b - a) * k / 80, cubic(a + (b - a) * k / 80)) for k in range(81)], colour, 3.8)
+    for x in (-1, 3):
+        y = p(x, cubic(x))[1]
+        s.line(p(x, 0)[0] - 40, y, p(x, 0)[0] + 40, y, ORANGE, 3)
+        s.dot(p(x, 0)[0], y, INK, 6)
+    s.text(p(-1, 0)[0] - 10, p(0, 5 / 3)[1] - 14, '(−1; 5/3)' if num(.5) == '0,5' else '(−1, 5/3)', size=15)
+    s.text(p(3, 0)[0] + 20, p(0, -9)[1] + 24, '(3; −9)' if num(.5) == '0,5' else '(3, −9)', at='start', size=15)
+    s.text(50, 350, t['sign'], at='end', size=15)
+    for (a, b, colour), sign, word in zip(pieces, ('+', '−', '+'), ('climbs', 'falls', 'climbs'), strict=True):
+        assert (cubic_slope((a + b) / 2) > 0) == (sign == '+')
+        x1, x2 = p(a, 0)[0] + 3, p(b, 0)[0] - 3
+        s.rect(x1, 326, x2 - x1, 38, colour, r=5, opacity=.18)
+        s.text((x1 + x2) / 2, 354, sign, bold=True, size=24)
+        s.text((x1 + x2) / 2, 386, t[word], size=16)
+    return s
 
-# 2: the glued strip
-W, H = 640, 300
-X = lambda h: 74+(h-EVENING)*50                                                # noqa: E731
-m = X(MIDNIGHT)
-body = [f'<path d="M{X(EVENING)} 60 H{m-12} V190 H{X(EVENING)} l-8 -16 l8 -16 l-8 -16 l8 -16 l-8 -16 l8 -16 l-8 -16 Z" fill="#f3e6bd" stroke="{INK}" stroke-width="2"/>', f'<path d="M{m+12} 60 H{X(MORNING)} l8 16 l-8 16 l8 16 l-8 16 l8 16 l-8 16 l8 16 l-8 18 H{m+12} Z" fill="#f3e6bd" stroke="{INK}" stroke-width="2"/>']
-body += [line(X(EVENING)+2, y, m-13, y, '#dccb95', 1.4)+line(m+13, y, X(MORNING)-2, y, '#dccb95', 1.4) for y in (85, 110, 135)]
-body += [line(X(EVENING)+2, 165, m-14, 165, BLUE, 4.6), line(m+14, 165, X(MORNING)-2, 165, BLUE, 4.6), text(X(-2), 152, '0', 24, BLUE), text(X(3), 152, '0', 24, BLUE)]
-body += [f'<path d="M{m-8} 44 V206 M{m+8} 44 V206" stroke="{RED}" stroke-width="2.4" stroke-dasharray="6 5"/>', text(m, 34, '?', 28, RED)]
-body += [text(X(h), 222, str(t), 20) for h, t in ((-4, 20), (-2, 22), (0, 24), (2, 2), (4, 4), (6, 6))]
-body += [sledge(m-76, 282, .5, False), sledge(m+76, 282, .5, False), line(m-36, 270, m+34, 270, GOLD, 2.6), f'<path d="M{m+26} 264 L{m+35} 270 L{m+26} 276" fill="none" stroke="{GOLD}" stroke-width="2.6"/>', cat(600, 288, .52, look=-1)]
-save('2-strips.svg', W, H, body, 'Two strips of paper with a gap between them at midnight. On both of them the pen has drawn a line at nought. Below the gap a sledge moves on')
 
-# 3: two sledges with one strip
-W, H = 640, 360
+def wedge(t, num):
+    s = Sheet(700, 300)
+    p = Plane(350, 250, 6.6, 38)
+    s.poly([p(0, 0), p(-40, 5), p(40, 5)], BLUE, None, opacity=.18)
+    s.line(*p(0, 0), *p(-40, 5), BLUE, 3)
+    s.line(*p(0, 0), *p(40, 5), BLUE, 3)
+    s.arrow(350, 250, 350, 34, GREY, 1.5, head=8)
+    s.line(60, 250, 640, 250, GREY, 1.5)
+    for x in (-40, -20, 20, 40):
+        s.line(p(x, 0)[0], 250, p(x, 0)[0], 255, GREY, 1.5)
+        s.text(p(x, 0)[0], 272, num(abs(x)), GREY, size=14)
+    s.text(350, 272, '0', GREY, size=14)
+    for y in (1, 2, 3, 4, 5):
+        s.text(342, p(0, y)[1] + 5, num(y), GREY, at='end', size=14)
+    s.text(360, 38, t['seconds'], at='start', size=15)
+    s.text(p(-30, 0)[0], 292, t['left'], size=15)
+    s.text(p(30, 0)[0], 292, t['right'], size=15)
+    way = [(0, 0), (4, .7), (5, 1.4), (-2, 2.4), (-9, 3.5), (-6, 4.2), (-12, 5)]
+    s.curve([p(*w) for w in way], ORANGE, 3)
+    s.dot(*p(-12, 5), ORANGE, 6)
+    s.text(p(15, 0)[0] - 6, p(0, 4)[1], t['here'], size=16)
+    s.text(p(-31, 0)[0], p(0, 1.5)[1], t['never'], size=16)
+    s.add(kit.cat(350, 249, .55))
+    return s
 
-f = lambda t: 1.7*t+18*sin(t*.62)                                              # noqa: E731
-X, Y = lambda t: 70+t*53, lambda s: 318-s*3.1                                  # noqa: E731
-body = [line(70, 318, 620, 318, INK, 2), line(70, 318, 70, 20, INK, 2)]
-for t in (0, 2.5, 5, 7.5, 10): body += [line(X(t), Y(f(t)), X(t), Y(f(t)+34), RED, 3), line(X(t)-7, Y(f(t)), X(t)+7, Y(f(t)), RED, 3), line(X(t)-7, Y(f(t)+34), X(t)+7, Y(f(t)+34), RED, 3)]
-body += [f'<path d="{curve(f, 0, 10, X, Y)}" fill="none" stroke="{GREY}" stroke-width="5"/>', f'<path d="{curve(lambda t: f(t)+34, 0, 10, X, Y)}" fill="none" stroke="{BLUE}" stroke-width="5"/>']
-body += [sledge(470, Y(f(7.6))-24, .44, False, '#d8d5cc', GREY), sledge(180, Y(f(1.9)+34)-16, .44, False)]
-save('3-pair.svg', W, H, body, 'Two curves of the same shape, one above the other. At five places the distance between them is marked, and it is always the same')
 
-# 4: two pieces
-W, H = 640, 260
-X, Y = lambda x: 320+x*68, lambda v: 130-v*70                                  # noqa: E731
-body = [line(40, 130, 600, 130, INK, 1.8), line(320, 20, 320, 240, INK, 1.8)]
-body += [line(X(-4), Y(-1), X(0)-9, Y(-1), BLUE, 5), line(X(0)+9, Y(1), X(4), Y(1), BLUE, 5)]+[f'<circle cx="{X(0)}" cy="{Y(v)}" r="9" fill="{PAPER}" stroke="{BLUE}" stroke-width="4"/>' for v in (-1, 1)]
-body += [line(X(x)-34, Y(v), X(x)+34, Y(v), WOOD, 9)+line(X(x)-60, Y(v), X(x)+60, Y(v), BLUE, 2.4) for x, v in ((-2, -1), (2, 1))]
-body += [text(346, Y(1)-12, '1', 21), text(288, Y(-1)+30, '−1', 21), text(302, 122, '0', 20)]
-save('4-gap.svg', W, H, body, 'Two level lines. The left one lies at minus one and the right one at one, and both end at nought in an open ring')
+def road(t, num):
+    s = Sheet(700, 214)
+    s.road(t['steps'], w=206)
+    return s
 
-# the play without a program
-W, H = 420, 236
-X = lambda t: 34+t*36                                                          # noqa: E731
-body = [f'<rect x="34" y="20" width="360" height="80" fill="#f3e6bd" stroke="{INK}" stroke-width="1.6"/>', line(34, 60, 394, 60, '#c9b77c', 1.4)]
-body += [f'<circle cx="{X(t)}" cy="{y}" r="8" fill="{GOLD}" stroke="{INK}" stroke-width="1.8"/>' for t, y in ((0, 60), (2.5, 40), (5, 74), (7.5, 50), (10, 60))]
-body += [line(34, 206, 394, 206, INK, 1.6), sledge(90, 206, .5, False, '#d8d5cc', GREY), sledge(190, 206, .5, False), line(90, 220, 190, 220, RED, 2.6), line(90, 214, 90, 226, RED, 2.6), line(190, 214, 190, 226, RED, 2.6), text(300, 200, '?', 26, RED)]
-save('play-still.svg', W, H, body, 'A strip of paper with five points, and below it two sledges with a marked distance between them')
+
+PICTURES = [court, suppose, torn, brothers, signs, wedge, road]
+
+
+def draw(lang, t, num):
+    for n, picture in enumerate(PICTURES, 1):
+        picture(t, num).save(f'{n:02d}', lang, t['titles'][n - 1])
+
+
+both(draw, TEXT)
