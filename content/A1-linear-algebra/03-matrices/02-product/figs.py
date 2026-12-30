@@ -25,18 +25,18 @@ TEXT = {
         card='tấm bìa', stretch='S kéo giãn', turn='R quay', sign='tấm biển', now=['ban đầu', 'sau S', 'sau R'], shop='TRÀ  ĐƯỜNG  BỘT',
         front='S trước, R sau', back='R trước, S sau', doors=['cửa trước', 'cửa sau'], row='hàng 1 của A', col='cột 2 của B', entry='hàng 1, cột 2',
         flow=['số giỏ', 'trà, đường, bột', 'khối lượng, giá'], count=['2 số', '3 số', '2 số'], out='ra', enter='vào',
-        half='nửa vòng', full='trọn vòng', before='ngôi nhà', once='sau N', twice='sau N lần nữa',
+        half='nửa vòng', full='trọn vòng', before='ngôi nhà', once='qua N lần đầu', twice='qua N lần thứ hai',
         road=[('Hai cỗ máy', 'một băng chuyền'), ('Hai mũi tên', 'các cột của AB'), ('Thứ tự', 'đọc từ bên phải'),
-              ('Hàng nhân cột', 'một phần tử'), ('Kích thước', 'số ở giữa phải khớp'), ('Quy tắc', 'ngoặc, I, giản ước')],
-        titles=['Tấm bìa vuông có cây nến nằm đi từ phải sang trái qua máy kéo giãn và máy quay rồi thành tấm biển cao',
+              ('Hàng nhân cột', 'một phần tử'), ('Cỡ', 'số ở giữa phải khớp'), ('Quy tắc', 'ngoặc, I, không giản ước')],
+        titles=['Tấm bìa vuông có cây nến nằm đi từ phải sang trái qua cỗ kéo giãn và cỗ quay rồi thành tấm biển cao',
                 'Hai mũi tên ngắn lúc ban đầu, sau khi kéo giãn và sau khi quay, vẽ từ phải sang trái',
-                'Cửa trước có cây nến cao và hẹp trên cột, cửa sau có cây nến thấp và rộng, béo như miếng phô mai',
+                'Cửa trước có cây nến cao và hẹp trên trụ, cửa sau có cây nến thấp và rộng, béo như miếng phô mai',
                 'Hàng 1 của A và cột 2 của B được tô màu, cho ra phần tử 20 của tích',
                 'Số giỏ đi vào B, số trà, đường, bột đi từ B sang A, khối lượng và giá đi ra từ A',
                 'Ba cỗ máy A, B và C. Phía trên A và B chung một hộp. Phía dưới B và C chung một hộp',
                 'Từ phải sang trái: tấm bìa có cây nến sau một, hai, ba và bốn lần quay một phần tư vòng',
                 'Từ phải sang trái: một ngôi nhà cao 3 ô, rồi một vạch dài 3 ô trên mặt đất, rồi một điểm',
-                'Sáu bước: hai cỗ máy, hai mũi tên, thứ tự, hàng nhân cột, kích thước, quy tắc']),
+                'Sáu bước: hai cỗ máy, hai mũi tên, thứ tự, hàng nhân cột, cỡ, quy tắc']),
 }
 
 

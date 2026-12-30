@@ -3,7 +3,7 @@ title: Cỗ máy có bốn con số
 form: 2
 ---
 
-Cuối vườn nhà giáo sư Abel, khuất sau mấy bụi dâu, có một nhà kho gạch đỏ suốt ngày kêu thình thịch. Đàn sẻ làm tổ trên mái nghe mãi thành quen, cứ thế mà ngủ, chỉ khi nào tiếng thình thịch im bặt chúng mới giật mình bay túa lên. Một buổi sáng nọ nhà kho im bặt. Giáo sư bèn đưa chìa khóa cho cô bé Alice và cậu bạn Oliver, nhờ hai bạn ra xem có chuyện gì.
+Cuối vườn nhà giáo sư Abel, khuất sau mấy bụi dâu, có một nhà kho gạch đỏ suốt ngày kêu thình thịch. Đàn sẻ làm tổ trên mái nghe mãi thành quen, cứ thế mà ngủ, chỉ khi nào tiếng thình thịch im bặt chúng mới giật mình bay túa lên. Một buổi sáng nọ nhà kho im bặt. Giáo sư bèn đưa chìa khóa cho cô bé Alice và cậu bé Oliver, nhờ hai bạn ra xem có chuyện gì.
 
 Chẳng có chuyện gì cả. Các cỗ máy chỉ hết giấy mà thôi. Chúng đứng thành một dãy dài, cỗ nào cũng là một cái hộp gỗ, một bên có khe để đút giấy vào, bên kia có khay để hứng giấy ra. Mặt trước hộp có bốn ô cửa sổ nhỏ, hai ô trên, hai ô dưới. Trong mỗi ô hiện một con số, dưới mỗi ô có một núm vặn để đổi số.
 
@@ -15,7 +15,7 @@ Oliver mải ngắm ngôi nhà, còn Alice cứ nhìn mấy ô cửa sổ. Một
 
 ## Chỉ cần hai mũi tên
 
-Ta cho mỗi điểm trên giấy hai con số: điểm ấy nằm cách bao xa về bên phải và bao xa về phía trên. Góc nhà nơi cả hai số đều bằng 0 gọi là **gốc tọa độ**. Mũi tên vẽ từ gốc đến một điểm cũng được ghi bằng hai số của điểm đó. Chẳng hạn $(3,1)$ là mũi tên đi sang phải 3 ô và đi lên 1 ô.
+Ta cho mỗi điểm trên giấy hai con số: điểm ấy lệch sang phải mấy ô, lên trên mấy ô. Góc nhà nơi cả hai số đều bằng 0 gọi là **gốc tọa độ**. Mũi tên vẽ từ gốc đến một điểm cũng được ghi bằng hai số của điểm đó. Chẳng hạn $(3,1)$ là mũi tên đi sang phải 3 ô và đi lên 1 ô.
 
 Giáo sư vặn núm cho cỗ máy thứ hai hiện ra những số mới. Rồi ông đút vào khe đúng hai mũi tên, không thêm gì khác. Đó là hai mũi tên ngắn nhất vẽ được dọc theo dòng kẻ: một mũi tên sang phải một ô, một mũi tên đi lên một ô.
 
@@ -51,7 +51,7 @@ Oliver tin chắc rằng mỗi điểm phải có một tờ lệnh riêng, nên
 | Alice viết hai lá:
 | Một cho mũi tên ngang,
 | Một cho mũi tên dọc,
-| Rồi dạo chơi thênh thang.
+| Viết xong, nắng còn vàng.
 |
 | Điểm nào cũng ghép được
 | Từ hai mũi tên này,
@@ -67,7 +67,7 @@ Cô đút mũi tên vào khe xem mình đoán có đúng không. Mũi tên dừn
 
 ![Hình 3. Trước và sau cỗ máy, công thức vẫn là một: ba phần mũi tên thứ nhất, một phần mũi tên thứ hai.](figs/03-vi.svg)
 
-Đó chính là ý nghĩa của phép nhân **ma trận với vector**. (Vector là một mũi tên, hay danh sách các số của mũi tên ấy.) Các số của vector cho biết phải lấy bao nhiêu phần của mỗi cột. Có một cách tính nhanh hơn mà ai cũng dùng: đi dọc theo một hàng, nhân từng phần tử với số tương ứng của vector rồi cộng lại. Hàng thứ nhất cho $2\cdot3+(-1)\cdot1=5$, hàng thứ hai cho $1\cdot3+1\cdot1=4$. Tính theo hàng thì nhanh tay hơn, còn nghĩ theo cột thì thấy được các mũi tên đi đâu.
+Đó chính là ý nghĩa của phép nhân **ma trận với vector**. (Vector là một mũi tên, hay bộ số của mũi tên ấy.) Các số của vector cho biết phải lấy bao nhiêu phần của mỗi cột. Có một cách tính nhanh hơn mà ai cũng dùng: đi dọc theo một hàng, nhân từng phần tử với số tương ứng của vector rồi cộng lại. Hàng thứ nhất cho $2\cdot3+(-1)\cdot1=5$, hàng thứ hai cho $1\cdot3+1\cdot1=4$. Tính theo hàng thì nhanh tay hơn, còn nghĩ theo cột thì thấy được các mũi tên đi đâu.
 
 ## Hai lời hứa
 
@@ -77,12 +77,12 @@ Từ đó suy ra hai lời hứa. Lời hứa thứ nhất nói về phép cộn
 
 | Lời hứa | Viết bằng ký hiệu | Vì sao giữ được |
 |---|---|---|
-| Cộng hai mũi tên trước hay sau khi qua máy, kết quả như nhau | $A(\mathbf x+\mathbf y)=A\mathbf x+A\mathbf y$ | Hai công thức pha cộng lại với nhau |
-| Kéo mũi tên dài gấp bốn trước hay sau khi qua máy, kết quả như nhau | $A(4\mathbf x)=4(A\mathbf x)$ | Mỗi cột lấy gấp bốn thì kết quả cũng gấp bốn |
+| Cộng rồi cho qua máy, hay qua máy rồi mới cộng, kết quả như nhau | $A(\mathbf x+\mathbf y)=A\mathbf x+A\mathbf y$ | Hai công thức pha cộng lại với nhau |
+| Kéo giãn gấp bốn rồi cho qua máy, hay qua máy rồi mới kéo giãn, kết quả như nhau | $A(4\mathbf x)=4(A\mathbf x)$ | Mỗi cột lấy gấp bốn thì kết quả cũng gấp bốn |
 
 Ta thử lời hứa thứ nhất với hai mũi tên vừa cộng. Qua máy, $(1,1)$ đến $(1,2)$, còn $(2,0)$ đến $(4,2)$. Cộng hai chỗ dừng lại được $(5,4)$, đúng nơi $(3,1)$ đã dừng.
 
-Lời hứa thứ hai đúng với mọi số chứ không riêng số 4. Phép biến đổi nào giữ được cả hai lời hứa thì gọi là **tuyến tính**. Chiều ngược lại cũng đúng. Giả sử có một cỗ máy khác, ruột gan kỳ quặc đến đâu cũng được, miễn là giữ đủ hai lời hứa. Khi ấy chỉ cần biết hai mũi tên ngắn đi đâu là biết hết mọi mũi tên khác. Vậy có đúng một ma trận mô tả cỗ máy đó, không hơn không kém.
+Lời hứa thứ hai đúng với mọi số chứ không riêng số 4. Phép biến đổi nào giữ được cả hai lời hứa thì gọi là **tuyến tính**. Chiều ngược lại cũng đúng. Giả sử có một cỗ máy khác, ruột gan kỳ quặc đến đâu cũng được, miễn là giữ đủ hai lời hứa. Khi ấy chỉ cần biết hai mũi tên ngắn đi đâu là biết hết mọi mũi tên khác. Vậy có đúng một ma trận mô tả cỗ máy đó.
 
 Trên giấy kẻ ô, ta nhìn thấy được hai lời hứa. Đường thẳng vẫn thẳng, vì đi những bước đều nhau theo một hướng thì qua máy vẫn là những bước đều nhau theo một hướng khác. (Chỉ khi những bước ấy thành 0 thì cả đường thẳng mới co lại còn một điểm. Lát nữa ta sẽ gặp một cỗ máy làm được như thế.) Các dòng kẻ cách đều vẫn cách đều. Ô vuông có thể xiêu đi thành những khung cửa sổ nghiêng, nhưng tất cả nghiêng giống hệt nhau.
 
@@ -95,19 +95,19 @@ Cả buổi chiều hôm đó, hai bạn chơi với mấy cái núm. Oliver v�
 | Ma trận | Mũi tên thứ nhất dừng ở | Mũi tên thứ hai dừng ở | Ngôi nhà ra sao |
 |---|---|---|---|
 | $\begin{pmatrix}0&1\\1&0\end{pmatrix}$ | $(0,1)$ | $(1,0)$ | Lật qua đường chéo của ô vuông, ngang và dọc đổi chỗ cho nhau |
-| $\begin{pmatrix}1&1\\0&1\end{pmatrix}$ | $(1,0)$ | $(1,1)$ | Xiêu sang một bên. Đây là **phép trượt** |
+| $\begin{pmatrix}1&1\\0&1\end{pmatrix}$ | $(1,0)$ | $(1,1)$ | Xiêu sang một bên: chân nhà đứng yên, càng lên cao càng xô sang phải. Đây là **phép trượt** |
 | $\begin{pmatrix}0&-1\\1&0\end{pmatrix}$ | $(0,1)$ | $(-1,0)$ | Quay một phần tư vòng, ngược chiều kim đồng hồ |
 | $\begin{pmatrix}1&0\\0&0\end{pmatrix}$ | $(1,0)$ | $(0,0)$ | Bẹp dí, chỉ còn cái bóng nằm trên mặt đất |
 
 ![Hình 5. Cùng một ngôi nhà đi qua bốn cỗ máy. Dấu chấm là gốc tọa độ.](figs/05-vi.svg)
 
-Bảng này còn dạy ta cách đặt làm một cỗ máy. Đừng nghĩ đến ngôi nhà. Hãy hỏi hai mũi tên ngắn phải dừng ở đâu, rồi viết hai chỗ dừng thành hai cột. Chẳng hạn ta muốn quay 30 độ. Mũi tên thứ nhất dài 1 ô, nên đầu mũi tên vẫn nằm trên đường tròn bán kính 1 quanh gốc. Vẽ ra rồi đo, ta thấy đầu mũi tên dừng cách gốc 0,87 về bên phải và 0,5 về phía trên. Đó là cột thứ nhất. Mũi tên thứ hai lúc nào cũng đi trước mũi tên thứ nhất một phần tư vòng. Theo cỗ máy ở hàng thứ ba của bảng, quay một phần tư vòng thì $(2,1)$ đến $(-1,2)$, và điểm $(x,y)$ nào cũng đến $(-y,x)$. Vậy mũi tên thứ hai dừng ở $(-0{,}5;\,0{,}87)$, và đó là cột thứ hai.
+Bảng này còn dạy ta cách đặt làm một cỗ máy. Đừng nghĩ đến ngôi nhà. Hãy hỏi hai mũi tên ngắn phải dừng ở đâu, rồi viết hai chỗ dừng thành hai cột. Chẳng hạn ta muốn quay 30 độ. Mũi tên thứ nhất dài 1 ô, nên đầu mũi tên vẫn nằm trên đường tròn bán kính 1 quanh gốc. Vẽ ra rồi đo, ta thấy đầu mũi tên lệch sang phải 0,87 ô và lên trên 0,5 ô. Đó là cột thứ nhất. Mũi tên thứ hai lúc nào cũng đi trước mũi tên thứ nhất một phần tư vòng. Theo cỗ máy ở hàng thứ ba của bảng, quay một phần tư vòng thì $(2,1)$ đến $(-1,2)$, và điểm $(x,y)$ nào cũng đến $(-y,x)$. Vậy mũi tên thứ hai dừng ở $(-0{,}5;\,0{,}87)$, và đó là cột thứ hai.
 
-Số 0,87 gọi là cosin của góc 30 độ, còn 0,5 là sin. Hai số ấy cho biết đầu mũi tên nằm cách gốc bao xa về bên phải và bao xa về phía trên. Khi chưa chọn góc nào, người ta viết chữ Hy Lạp $\theta$, đọc là tê-ta, và cỗ máy quay một góc $\theta$ là
+Số 0,87 gọi là cosin của góc 30 độ, còn 0,5 là sin. Hai số ấy cho biết đầu mũi tên lệch sang phải bao nhiêu, lên trên bao nhiêu. Khi chưa chọn góc nào, người ta viết chữ Hy Lạp $\theta$, đọc là tê-ta, và cỗ máy quay một góc $\theta$ là
 
 $$R_\theta=\begin{pmatrix}\cos\theta&-\sin\theta\\\sin\theta&\cos\theta\end{pmatrix}$$
 
-![Hình 6. Phép quay 30 độ. Mũi tên thứ nhất dừng cách gốc 0,87 về bên phải và 0,5 về phía trên, và đó là cột thứ nhất.](figs/06-vi.svg)
+![Hình 6. Phép quay 30 độ. Đầu mũi tên thứ nhất lệch sang phải 0,87 ô, lên trên 0,5 ô, và đó là cột thứ nhất.](figs/06-vi.svg)
 
 ## Ngôi nhà không chịu dời chỗ
 
@@ -115,7 +115,7 @@ Rồi Oliver muốn một điều rất đỗi khiêm tốn. Ngôi nhà không c
 
 ![Hình 7. Điều Oliver muốn và điều cậu nhận được. Với ngôi nhà màu xanh, cửa sổ hiện 1,5 và 0 ở hàng trên, 1 và 1 ở hàng dưới.](figs/07-vi.svg)
 
-Cái đinh nằm ngay trong công thức. Gốc tọa độ là điểm $(0,0)$, nghĩa là không lấy phần nào của cột một và cũng không lấy phần nào của cột hai. Hai cột có là gì đi nữa, không lấy gì cả thì vẫn được $(0,0)$. Vậy ma trận không bao giờ dời được gốc, và một phép tịnh tiến, tức là dời cả hình đi mà không xoay không nghiêng, không thể là việc của ma trận. Uốn cong cũng thế. Cỗ máy nào biến bức tường thẳng thành bức tường tròn thì đã thất hứa rồi, vặn số nào vào cửa sổ cũng không ra.
+Cái đinh nằm ngay trong công thức. Gốc tọa độ là điểm $(0,0)$, nghĩa là không lấy phần nào của cột một và cũng không lấy phần nào của cột hai. Hai cột có là gì đi nữa, không lấy gì cả thì vẫn được $(0,0)$. Vậy ma trận chẳng bao giờ dời được gốc, và một phép tịnh tiến, tức là dời cả hình đi mà không xoay không nghiêng, không thể là việc của ma trận. Uốn cong cũng thế. Cỗ máy nào biến bức tường thẳng thành bức tường tròn thì đã thất hứa rồi, vặn số nào vào cửa sổ cũng không ra.
 
 (Người vẽ bằng máy tính vẫn dùng ma trận để dời hình. Họ cho mỗi điểm thêm một số thứ ba, lúc nào cũng bằng 1. Khi đó cột thứ ba luôn được lấy đúng một lần, và quãng đường cần dời nằm ở cột ấy. Với ba hàng 1, 0, 1 rồi 0, 1, 0 rồi 0, 0, 1, điểm $(1,2,1)$ đến $(2,2,1)$, tức là sang phải một ô.)
 
@@ -181,8 +181,8 @@ Chữ in đậm như $\mathbf x$ chỉ một vector, còn $x_1$ là số thứ n
 | Cột | Chỗ dừng của một mũi tên ngắn | Đặt làm cỗ máy theo ý mình |
 | $A\mathbf x$ | Ba phần cột này, một phần cột kia | Tìm chỗ đến của bất kỳ điểm nào |
 | Tuyến tính | Lưới ô nghiêng đều tăm tắp | Biết rằng hai mũi tên là đủ |
-| Gốc đứng yên | Ngôi nhà bị đóng đinh một góc | Thấy ngay điều ma trận không làm được |
-| Cỡ $m\times n$ | Máy của ông Edmund, vào ba số, ra hai số | Đổi một danh sách loại này thành danh sách loại khác |
+| Gốc đứng yên | Ngôi nhà bị đóng đinh một góc | Thấy ngay điều ma trận chẳng làm được |
+| Cỡ $m\times n$ | Máy của ông Edmund, vào ba số, ra hai số | Đổi bộ số này thành bộ số khác |
 
 ## Thử nghĩ xem
 
@@ -196,10 +196,10 @@ Chữ in đậm như $\mathbf x$ chỉ một vector, còn $x_1$ là số thứ n
 
 ## Ghi chú lịch sử
 
-**Ma trận hay khối?** Năm 1850, James Joseph Sylvester cần một cái tên cho bảng số hình chữ nhật. Ông gọi bảng ấy là "matrix", một từ cổ chỉ nơi mà một thứ khác từ đó sinh ra, vì từ bảng ấy ông lập ra nhiều định thức. (Định thức là một con số tính từ một bảng vuông.) Sau đó bạn ông là Arthur Cayley xây cho các bảng số này một phép tính riêng. Không phải ai cũng thích cái tên ấy. Trong một cuốn sách năm 1867, Charles Dodgson, người mà ta quen gọi là Lewis Carroll, viết rằng ông thích chữ "Block", nghĩa là khối, hơn. Theo ông, "matrix" đúng ra phải là cái khuôn để đặt các đại lượng vào. Chiếc hộp có bốn ô cửa sổ của giáo sư Abel chính là một cái khuôn như thế.
+**Ma trận hay khối?** Năm 1850, James Joseph Sylvester cần một cái tên cho bảng số hình chữ nhật. Ông gọi bảng ấy là "matrix", một từ cổ, chỉ cái nôi sinh ra vật khác, vì từ bảng ấy ông lập ra nhiều định thức. (Định thức là một con số tính từ một bảng vuông.) Sau đó bạn ông là Arthur Cayley xây cho các bảng số này một phép tính riêng. Không phải ai cũng thích cái tên ấy. Trong một cuốn sách năm 1867, Charles Dodgson, người mà ta quen gọi là Lewis Carroll, viết rằng ông thích chữ "Block", nghĩa là khối, hơn. Theo ông, "matrix" đúng ra phải là cái khuôn để đặt các đại lượng vào. Chiếc hộp có bốn ô cửa sổ của giáo sư Abel chính là một cái khuôn như thế.
 
 *Nguồn: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", chữ M, MacTutor, Đại học St Andrews.*
 
-**Con cá đi qua cỗ máy.** Năm 1917, nhà động vật học D'Arcy Thompson vẽ một loài cá biển nhỏ, *Argyropelecus olfersi*, lên lưới ô vuông. Rồi ông vẽ lại đúng đường nét ấy lên một tấm lưới có hai trục hợp với nhau góc 70 độ. Theo ông, hình thu được là một bức vẽ rất đạt của một loài cá họ hàng, *Sternoptyx diaphana*. Ông gọi phép biến đổi ấy là một phép trượt đơn giản. Đó cũng là loại biến đổi đã làm xiêu một ngôi nhà trong dãy nhà của Oliver.
+**Con cá đi qua cỗ máy.** Năm 1917, nhà động vật học D'Arcy Thompson vẽ một loài cá biển nhỏ, *Argyropelecus olfersi*, lên lưới ô vuông. Rồi ông vẽ lại đúng đường nét ấy lên một tấm lưới có hai trục hợp với nhau góc 70 độ. Theo ông, hình thu được cho ra rất đúng dáng một loài cá họ hàng, *Sternoptyx diaphana*. Ông gọi phép biến đổi ấy là một phép trượt đơn giản. Ngôi nhà xiêu ở Hình 5 cũng đi qua một cỗ máy loại ấy.
 
 *Nguồn: D'Arcy W. Thompson, On Growth and Form, Cambridge University Press, 1917, trang 748 và 749.*

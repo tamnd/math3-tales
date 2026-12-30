@@ -3,13 +3,13 @@ title: Tấm biển trước cửa hàng Edmund
 form: 2
 ---
 
-Ông Edmund cần treo một tấm biển, mà cả cửa hàng chỉ còn đúng một chỗ treo được. Đó là cây cột gỗ cạnh cửa ra vào, cao lêu nghêu và hẹp đến nỗi con mèo ngồi trước cột là che khuất cả chân cột. Hình vẽ thì đã có sẵn: một cây nến trên tấm bìa vuông. Ông vẽ lúc đêm khuya, cây nến nằm ngang, vì lúc ấy ông cũng đang nằm nghiêng.
+Ông Edmund cần treo một tấm biển, mà cả cửa hàng chỉ còn đúng một chỗ treo được. Đó là cây trụ gỗ cạnh cửa ra vào, cao lêu nghêu và hẹp đến nỗi con mèo ngồi phía trước là che khuất cả chân trụ. Hình vẽ thì đã có sẵn: một cây nến trên tấm bìa vuông. Ông vẽ lúc đêm khuya, cây nến nằm ngang, vì lúc ấy ông cũng đang nằm nghiêng.
 
-Bìa vuông mà treo lên cột hẹp thì trông như con tem dán vào cán chổi. Nhưng cô bé Alice và cậu bạn Oliver biết trong nhà kho có hai cỗ máy giúp được việc này. Một cỗ kéo mọi hình rộng gấp đôi, một cỗ quay mọi hình một phần tư vòng. Cho tấm bìa qua cỗ kéo rồi qua cỗ quay, cây nến sẽ dài ra, rồi đứng dậy.
+Bìa vuông mà treo lên trụ hẹp thì trông như con tem dán vào cán chổi. Nhưng cô bé Alice và cậu bé Oliver biết trong nhà kho có hai cỗ máy giúp được việc này. Một cỗ kéo giãn mọi hình cho rộng gấp đôi, một cỗ quay mọi hình một phần tư vòng. Cho tấm bìa qua cỗ kéo giãn rồi qua cỗ quay, cây nến sẽ dài ra, rồi đứng dậy.
 
-Các cỗ máy trong kho đứng trên một băng chuyền chạy từ phải sang trái. Không ai biết vì sao ngày xưa người ta lắp như thế, chỉ nghe giáo sư Abel bảo rằng nhờ vậy mà ông đỡ phải giảng rất nhiều. Alice đặt tấm bìa lên đầu bên phải. Ở đầu bên trái, một cây nến cao và thon hiện ra, ngọn lửa ở trên cùng, vừa khít cây cột như thể được vẽ riêng cho nó.
+Các cỗ máy trong kho đứng trên một băng chuyền chạy từ phải sang trái. Không ai biết vì sao ngày xưa người ta lắp như thế, chỉ nghe giáo sư Abel bảo rằng nhờ vậy mà ông đỡ phải giảng rất nhiều. Alice đặt tấm bìa lên đầu bên phải. Ở đầu bên trái, một cây nến cao và thon hiện ra, ngọn lửa ở trên cùng, vừa khít cây trụ, như thể được vẽ riêng cho chỗ này.
 
-![Hình 1. Băng chuyền chạy từ phải sang trái. Tấm bìa gặp máy kéo trước, máy quay sau.](figs/01-vi.svg)
+![Hình 1. Băng chuyền chạy từ phải sang trái. Tấm bìa gặp cỗ kéo giãn trước, cỗ quay sau.](figs/01-vi.svg)
 
 Việc gì ông Edmund cũng làm hai lần, nên ông xin thêm một tấm biển nữa cho cửa sau. Lần này Alice đứng nhìn hai cái hộp mà nghĩ. Hai cỗ máy, tám ô cửa sổ. Liệu một cỗ máy bốn ô có làm thay được việc của cả hai không?
 
@@ -40,7 +40,7 @@ Trên khay hiện ra một dấu chấm bé tí.
 
 Cả bốn kết quả của cậu đều bằng 0, mà cỗ máy toàn số 0 thì đưa mọi điểm về gốc tọa độ. Nhân hai bảng theo từng ô như thế không phải là bị cấm, có nơi người ta vẫn dùng. Nhưng phép nhân ấy chẳng cho biết gì về hai cỗ máy đứng nối nhau. Một ô của $R$ không chờ con số nằm cùng ô trong $S$. Ô ấy chờ con số mà cỗ máy trước thả vào khe.
 
-Lần thử thứ hai sai một cách thú vị hơn. Oliver khiêng hai cỗ máy thật ra cửa sau, đặt cạnh nhau dưới đất. Quen đọc sách, cậu bắt đầu từ bên trái. Thế là tấm bìa cho cửa sau qua máy quay trước, máy kéo sau. Hình trên bìa vẫn giống tấm thứ nhất, và vẫn là hai cỗ máy ấy.
+Lần thử thứ hai sai một cách thú vị hơn. Oliver khiêng hai cỗ máy thật ra cửa sau, đặt cạnh nhau dưới đất. Quen đọc sách, cậu bắt đầu từ bên trái. Thế là tấm bìa cho cửa sau qua cỗ quay trước, cỗ kéo giãn sau. Hình trên bìa vẫn giống tấm thứ nhất, và vẫn là hai cỗ máy ấy.
 
 ![Hình 3. Hai cửa của cửa hàng. Cả hai tấm bìa đều qua đúng hai cỗ máy ấy, nhưng thứ tự khác nhau.](figs/03-vi.svg)
 
@@ -48,9 +48,9 @@ Lần thử thứ hai sai một cách thú vị hơn. Oliver khiêng hai cỗ m�
 **Cây nến và miếng phô mai**
 
 | Nến nằm, kéo trước cho dài,
-| Dựng lên một cái, treo ngoài cột hiên.
+| Rồi quay cho đứng, treo ngoài trụ hiên.
 | Khách qua cứ thấy là liền
-| Vào mua nến sáng, trả tiền, xách đi.
+| Vào mua nến thắp, trả tiền, xách đi.
 |
 | Cây sau dựng trước, lạ kỳ!
 | Kéo ra mới thấy béo ì một cây.
@@ -61,11 +61,11 @@ Lần thử thứ hai sai một cách thú vị hơn. Oliver khiêng hai cỗ m�
 | Chỉ sai thứ tự một lần mà thôi.
 :::
 
-Kéo lúc cây nến đang nằm thì nến dài ra. Kéo lúc nến đã đứng thì lực kéo đi ngang thân, và nến béo ra. Hai mũi tên kể lại chuyện ấy bằng số:
+Kéo giãn lúc cây nến đang nằm thì nến dài ra. Kéo giãn lúc nến đã đứng thì lực kéo đi ngang thân, và nến béo ra. Hai mũi tên kể lại chuyện ấy bằng số:
 
 $$SR=\begin{pmatrix}2&0\\0&1\end{pmatrix}\begin{pmatrix}0&-1\\1&0\end{pmatrix}=\begin{pmatrix}0&-2\\1&0\end{pmatrix}$$
 
-Vậy $RS$ và $SR$ là hai cỗ máy khác nhau. Với số thường, $3\cdot5$ và $5\cdot3$ bằng nhau. Với ma trận thì **thứ tự có ý nghĩa**. Cũng có những cặp không bận tâm. Hai phép quay đổi chỗ cho nhau được, vì góc cộng theo thứ tự nào cũng thế. Kéo sang ngang và kéo lên cao cũng đổi chỗ được, vì mỗi phép lo một hướng riêng. Ta nói hai ma trận như vậy **giao hoán**. Nhưng đó là gặp may, lần nào cũng phải kiểm tra.
+Vậy $RS$ và $SR$ là hai cỗ máy khác nhau. Với số thường, $3\cdot5$ và $5\cdot3$ bằng nhau. Với ma trận thì **thứ tự có ý nghĩa**. Cũng có những cặp đổi chỗ thế nào cũng được. Hai phép quay là một cặp như thế, vì góc cộng theo thứ tự nào cũng vậy. Kéo giãn sang ngang và kéo giãn lên cao cũng là một cặp, vì mỗi phép lo một hướng riêng. Ta nói hai ma trận như vậy **giao hoán**. Nhưng đó là gặp may, lần nào cũng phải kiểm tra.
 
 ## Hàng, cột và giỏ ăn sáng
 
@@ -85,11 +85,11 @@ Số 20 ở đâu ra? Đó là khối lượng của một giỏ làm bánh. H�
 
 ![Hình 4. Một phần tử của tích. Đi dọc một hàng của ma trận thứ nhất và đi xuống một cột của ma trận thứ hai.](figs/04-vi.svg)
 
-Phần tử nào cũng tính như vậy: phần tử của $AB$ ở hàng $i$, cột $j$ là **hàng $i$ của $A$ nhân cột $j$ của $B$**. Khối lượng của một giỏ là tổng theo mọi thứ nằm trong giỏ, còn hàng và cột là hai bản kê cần cho phép cộng ấy.
+Phần tử nào cũng tính như vậy: phần tử của $AB$ ở hàng $i$, cột $j$ là **hàng $i$ của $A$ nhân cột $j$ của $B$**. Khối lượng của một giỏ là tổng theo mọi món nằm trong giỏ: hàng của $A$ ghi mỗi món nặng bao nhiêu, cột của $B$ ghi có mấy món.
 
-Câu chuyện này cũng cho biết khi nào thì có tích. Hàng hóa đi ra từ $B$ rồi đi vào $A$, nên hai bảng phải nói về cùng ba mặt hàng. Tính bằng số thì số cột của $A$ phải bằng số hàng của $B$. Ma trận $m\times n$ nhân ma trận $n\times p$ được ma trận $m\times p$, và số $n$ ở giữa biến mất. Đem bảng giá và cân nhân với chính bảng ấy thì vô nghĩa, vì khe đang chờ trà, đường và bột, không ai nhét khối lượng với giá tiền vào đó được.
+Câu chuyện này cũng cho biết khi nào thì có tích. Các món đi ra từ $B$ rồi đi vào $A$, nên hai bảng phải nói về cùng ba món. Tính bằng số thì số cột của $A$ phải bằng số hàng của $B$. Ma trận $m\times n$ nhân ma trận $n\times p$ được ma trận $m\times p$, và số $n$ ở giữa biến mất. Lấy bảng $A$ nhân với chính $A$ thì vô nghĩa, vì khe đang chờ trà, đường và bột, không ai nhét khối lượng với giá tiền vào đó được.
 
-![Hình 5. Kích thước của một tích. Thứ đi ra từ B phải đúng là thứ đi vào A.](figs/05-vi.svg)
+![Hình 5. Cỡ của một tích. Thứ đi ra từ B phải đúng là thứ đi vào A.](figs/05-vi.svg)
 
 ## Ba cỗ trên băng chuyền
 
@@ -101,7 +101,7 @@ $$(AB)C=A(BC)$$
 
 Vì thế tích của ba ma trận không cần dấu ngoặc. Kết quả như nhau, nhưng công sức thì khác. Nhân hai bảng 1000 hàng 1000 cột, mỗi phần tử tốn 1000 phép nhân, mà có một triệu phần tử, vậy là một tỉ phép nhân. Nhưng nếu chỉ có một mũi tên $\mathbf x$ cần đi qua thì không phải nhân hai bảng làm gì. Tính $B\mathbf x$ tốn một triệu phép nhân, đem $A$ nhân với kết quả tốn thêm một triệu, vậy $A(B\mathbf x)$ chỉ tốn hai triệu.
 
-Có nhiều mũi tên thì ngược lại. Hãy nghĩ đến một con rồng phẳng trong phim hoạt hình. Con rồng ấy có thể có $100\,000$ đỉnh, và mỗi đỉnh phải quay, phải kéo, phải nghiêng, cứ cho là qua năm cỗ máy. Mỗi đỉnh có hai số, mà cỗ máy bốn ô dùng mỗi ô đúng một lần, nên hết 4 phép nhân. Với cả con rồng là $5\cdot4\cdot100\,000=2\,000\,000$ phép.
+Có nhiều mũi tên thì ngược lại. Hãy nghĩ đến một con rồng phẳng trong phim hoạt hình. Con rồng ấy có thể có $100\,000$ đỉnh, và mỗi đỉnh phải quay, phải kéo giãn, phải nghiêng, cứ cho là qua năm cỗ máy. Mỗi đỉnh có hai số, mà cỗ máy bốn ô dùng mỗi ô đúng một lần, nên hết 4 phép nhân. Với cả con rồng là $5\cdot4\cdot100\,000=2\,000\,000$ phép.
 
 Bây giờ ta nhân năm ma trận với nhau trước. Phải làm bốn phép nhân ma trận, mỗi lần tính bốn phần tử, mỗi phần tử 2 phép nhân số, vậy hết $4\cdot8=32$. Sau đó mỗi đỉnh chỉ còn qua một cỗ máy, và cả con rồng tốn $32+400\,000=400\,032$ phép. Bức hình nào trong phim cũng phải tính lại một lượt, nên rất đáng công.
 
@@ -109,7 +109,7 @@ Một cỗ máy cũng có thể đứng nhiều lần trên băng chuyền. Khi 
 
 ![Hình 7. Các lũy thừa của phép quay một phần tư vòng, đi từ phải sang trái như băng chuyền. Qua bốn lần, tấm bìa trở về như cũ.](figs/07-vi.svg)
 
-Còn một thói quen của số thường mà ta phải để lại ngoài cửa nhà kho. Tích của hai số bằng 0 thì phải có một số bằng 0. Nhưng hãy xem cỗ máy này. Điểm nào cao 3 ô thì đến nằm trên mặt đất, cách gốc 3 ô về bên phải. Trước đó điểm ấy ở xa bao nhiêu về bên phải thì không còn dấu vết:
+Còn một thói quen khi tính với số thường, vào nhà kho là phải bỏ. Tích của hai số bằng 0 thì phải có một số bằng 0. Nhưng hãy xem cỗ máy này. Điểm nào cao 3 ô thì đến nằm trên mặt đất, cách gốc 3 ô về bên phải. Trước đó điểm ấy lệch sang phải mấy ô thì không còn dấu vết:
 
 $$N=\begin{pmatrix}0&1\\0&0\end{pmatrix}\qquad N^2=\begin{pmatrix}0&0\\0&0\end{pmatrix}$$
 
@@ -123,7 +123,7 @@ $$N\begin{pmatrix}1&2\\3&4\end{pmatrix}=N\begin{pmatrix}5&6\\3&4\end{pmatrix}=\b
 
 ![Hình 9. Từ hai cỗ máy trên băng chuyền đến các quy tắc của phép nhân.](figs/09-vi.svg)
 
-Một cỗ máy làm thay được việc của hai cỗ, và cỗ nào làm trước thì phải để ý. Cây cột cửa trước đã có cây nến thon. Cây nến béo treo ở cửa sau đúng một ngày, và từ đó ông Edmund bán thêm phô mai.
+Một cỗ máy làm thay được việc của hai cỗ, nhưng phải nhớ cỗ nào làm trước. Cây trụ cửa trước đã có cây nến thon. Cây nến béo treo ở cửa sau đúng một ngày, và từ đó ông Edmund bán thêm phô mai.
 
 ::: {.verse}
 **Ba cỗ máy cãi nhau**
@@ -149,11 +149,11 @@ Oliver thấy thương tấm bìa đã hóa thành phô mai. Cậu gỡ tấm b�
 >
 > **Từng phần tử:** $(AB)_{ij}=a_{i1}b_{1j}+a_{i2}b_{2j}+\dots+a_{in}b_{nj}$, tức là hàng $i$ của $A$ nhân cột $j$ của $B$.
 >
-> **Những quy tắc vẫn đúng,** khi các kích thước khớp nhau: $(AB)C=A(BC)$, $A(B+C)=AB+AC$, $(A+B)C=AC+BC$ và $AI=IA=A$.
+> **Những quy tắc vẫn đúng,** khi các cỡ khớp nhau: $(AB)C=A(BC)$, $A(B+C)=AB+AC$, $(A+B)C=AC+BC$ và $AI=IA=A$.
 >
 > **Những quy tắc không còn đúng:** $AB$ và $BA$ thường khác nhau. Từ $AB=0$ không suy ra $A=0$ hoặc $B=0$. Từ $AB=AC$ không suy ra $B=C$.
 
-Ký hiệu $(AB)_{ij}$ là phần tử của $AB$ ở hàng $i$, cột $j$. Muốn cộng hai ma trận cùng kích thước, ta cộng các phần tử ở cùng vị trí. Quy tắc $A(B+C)=AB+AC$ chính là lời hứa ở truyện trước, rằng cỗ máy giữ nguyên phép cộng, áp dụng lần lượt cho từng cột. Số $0$ đứng một mình ở đây chỉ ma trận gồm toàn số 0. Nếu $A$ không vuông thì hai ma trận $I$ ở bên trái và bên phải $A$ có cỡ khác nhau.
+Ký hiệu $(AB)_{ij}$ là phần tử của $AB$ ở hàng $i$, cột $j$. Muốn cộng hai ma trận cùng cỡ, ta cộng các phần tử ở cùng vị trí. Quy tắc $A(B+C)=AB+AC$ chính là lời hứa ở truyện trước, rằng cỗ máy giữ nguyên phép cộng, áp dụng lần lượt cho từng cột. Số $0$ đứng một mình ở đây chỉ ma trận gồm toàn số 0. Nếu $A$ không vuông thì hai ma trận $I$ ở bên trái và bên phải $A$ có cỡ khác nhau.
 
 ## Sổ tay của Alice
 
@@ -163,7 +163,7 @@ Ký hiệu $(AB)_{ij}$ là phần tử của $AB$ ở hàng $i$, cột $j$. Mu�
 | Đọc từ phải sang | Băng chuyền chạy từ phải sang trái | Biết cỗ máy nào làm trước |
 | Hàng nhân cột | Khối lượng của giỏ làm bánh | Tính nhanh một phần tử |
 | Thứ tự có ý nghĩa | Một cây nến thon và một miếng phô mai | Không đổi chỗ khi chưa kiểm tra |
-| Kích thước | Giỏ, hàng hóa, khối lượng và giá tiền | Biết tích có tồn tại hay không |
+| Cỡ | Giỏ, các món, khối lượng và giá tiền | Biết tích có tồn tại hay không |
 | $(AB)C=A(BC)$ | Ba cỗ máy, hai cỗ nào chung hộp cũng được | Chọn cặp nào đỡ tốn công |
 | $N^2=0$ | Ngôi nhà, một vạch, một điểm | Nhớ rằng không được giản ước |
 
@@ -174,11 +174,11 @@ Ký hiệu $(AB)_{ij}$ là phần tử của $AB$ ở hàng $i$, cột $j$. Mu�
 3. Có người đặt 3 giỏ ăn sáng và 2 giỏ làm bánh. Hãy tìm khối lượng và giá tiền theo hai cách: tính số trà, đường, bột trước rồi mới cân và tính tiền, hoặc dùng ngay $AB$.
 
 ::: {.answers}
-**Đáp án.** 1. Phần tử ở góc trên bên phải đếm số lần trượt: $L^2=\begin{pmatrix}1&2\\0&1\end{pmatrix}$, $L^3=\begin{pmatrix}1&3\\0&1\end{pmatrix}$, còn $L^{10}$ có số 10 ở chỗ ấy. Mỗi lần trượt đẩy mũi tên $(0,1)$ sang phải thêm một ô. 2. $AB=\begin{pmatrix}4&6\\10&12\end{pmatrix}$ và $BA=\begin{pmatrix}2&4\\10&14\end{pmatrix}$, hai kết quả khác nhau. 3. Lượng hàng là $B(3,2)=(8,7,9)$ (ở đây ta viết các cột nằm ngang cho gọn), tức là 8 hộp trà, 7 túi đường và 9 bao bột. Đem cân và tính tiền được $A(8,7,9)=(67,71)$. Dùng ngay $AB$: $9\cdot3+20\cdot2=67$ ki-lô-gam và $13\cdot3+16\cdot2=71$ đồng xu.
+**Đáp án.** 1. Phần tử ở góc trên bên phải đếm số lần trượt: $L^2=\begin{pmatrix}1&2\\0&1\end{pmatrix}$, $L^3=\begin{pmatrix}1&3\\0&1\end{pmatrix}$, còn $L^{10}$ có số 10 ở chỗ ấy. Mỗi lần trượt đẩy mũi tên $(0,1)$ sang phải thêm một ô. 2. $AB=\begin{pmatrix}4&6\\10&12\end{pmatrix}$ và $BA=\begin{pmatrix}2&4\\10&14\end{pmatrix}$, hai kết quả khác nhau. 3. Số món là $B(3,2)=(8,7,9)$ (ở đây ta viết các cột nằm ngang cho gọn), tức là 8 hộp trà, 7 túi đường và 9 bao bột. Đem cân và tính tiền được $A(8,7,9)=(67,71)$. Dùng ngay $AB$: $9\cdot3+20\cdot2=67$ ki-lô-gam và $13\cdot3+16\cdot2=71$ đồng xu.
 :::
 
 ## Ghi chú lịch sử
 
-**Quy tắc mà Max Born không dứt ra được.** Mùa hè năm 1925, Werner Heisenberg, khi ấy là phụ tá của Max Born, bị sốt cỏ khô nên xin nghỉ ra biển. Ông để lại cho Born một bài báo, trong đó những bảng số hình vuông lấy từ bên trong nguyên tử được nhân với nhau theo một quy tắc lạ. Về sau Born kể rằng ông cứ nghĩ mãi về quy tắc ấy. Suy nghĩ và mò mẫm suốt một tuần, ông chợt nhớ ra điều từng học ở thầy Rosanes tại Breslau: các bảng kia là ma trận, còn quy tắc kia là phép nhân ma trận. Trong nền vật lý mới này, tích phụ thuộc vào thứ tự, y như trên băng chuyền có cây nến.
+**Quy tắc mà Max Born không dứt ra được.** Mùa hè năm 1925, Werner Heisenberg, khi ấy là phụ tá của Max Born, bị dị ứng phấn hoa nên xin nghỉ ra biển. Ông để lại cho Born một bài báo, trong đó những bảng số hình vuông mô tả bên trong nguyên tử được nhân với nhau theo một quy tắc lạ. Về sau Born kể rằng ông cứ nghĩ mãi về quy tắc ấy. Suy nghĩ và mò mẫm suốt một tuần, ông chợt nhớ ra điều từng học ở thầy Rosanes tại Breslau: các bảng kia là ma trận, còn quy tắc kia là phép nhân ma trận. Trong nền vật lý mới này, tích phụ thuộc vào thứ tự, y như trên băng chuyền có cây nến.
 
 *Nguồn: Max Born, "The Statistical Interpretation of Quantum Mechanics", bài giảng Nobel, ngày 11 tháng 12 năm 1954.*

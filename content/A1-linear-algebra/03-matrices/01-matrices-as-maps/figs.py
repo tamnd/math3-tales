@@ -23,8 +23,8 @@ TEXT = {
                 'Six steps: two short arrows, two columns, A times x, two promises, limits, any size']),
     'vi': dict(
         before='trước', after='sau', first='mũi tên thứ nhất', second='mũi tên thứ hai', origin='gốc', x='sang phải', y='lên trên',
-        names=['đối xứng', 'trượt', 'quay ¼ vòng', 'cái bóng'], start='ngôi nhà', want='Điều Oliver muốn', get='Điều núm vặn làm được',
-        nail='Cái đinh: (0, 0) vẫn ở (0, 0)', step='sang phải một ô', goods=['trà', 'đường', 'bột'], order='đơn hàng',
+        names=['đối xứng', 'trượt xiêu', 'quay ¼ vòng', 'ép thành bóng'], start='ngôi nhà', want='Điều Oliver muốn', get='Điều núm vặn làm được',
+        nail='Cái đinh: (0, 0) vẫn ở (0, 0)', step='dời sang phải một ô', goods=['trà', 'đường', 'bột'], order='đơn hàng',
         out=['khối lượng', 'giá'], units=['9 kg', '13 đồng xu'], col1='cột 1', col2='cột 2',
         road=[('Hai mũi tên ngắn', 'dừng ở đâu?'), ('Hai cột', 'ma trận A'), ('A nhân x', 'giữ nguyên công thức'),
               ('Hai lời hứa', 'cộng và kéo giãn'), ('Giới hạn', 'gốc đứng yên'), ('Cỡ nào cũng được', 'vào 3 số, ra 2 số')],
