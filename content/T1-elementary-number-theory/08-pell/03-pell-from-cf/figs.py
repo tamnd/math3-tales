@@ -19,14 +19,14 @@ TEXT = {
     'vi': dict(sep='; ', floor='tầng', whole='phần nguyên', so='phân số', again='cứ thế tiếp', fits='khoảng sau xếp được {} lần', gap='khoảng hở của', start='ngọn tháp bắt đầu lại từ đây',
                round1='vòng thứ nhất', round2='vòng thứ hai', miss='độ lệch', sun='mặt trời', km='1\u2009391\u2009000 km', field='1\u2009766\u2009319 km', small='một thửa nhỏ: 226\u2009154 km',
                titles=['Ngọn tháp năm tầng với các số nguyên 2, 1, 1, 1, 4 từ dưới lên, bên cạnh là các phân số 2/1, 3/1, 5/2, 8/3, 37/14.',
-                       'Bốn thanh, thanh sau ngắn hơn thanh trước: 0,646, 0,354, 0,292 và 0,063. Các vạch cho thấy mỗi thanh xếp được bao nhiêu lần vào thanh đứng trước.',
+                       'Bốn thanh, thanh sau ngắn hơn thanh trước: 0,646; 0,354; 0,292 và 0,063. Các vạch cho thấy mỗi thanh xếp được bao nhiêu lần vào thanh đứng trước.',
                        'Một vòng tròn với các mẫu số 3, 2, 3 và 1. Có mũi tên từ số 1 trở về số 3.',
                        'Mười đoạn thẳng đứng với các độ lệch −4, 3, −3, 4, −1, 4, −3, 3, −4 và 1. Đoạn thứ năm là −1, đoạn thứ mười là 1.',
                        'Hai mươi hai đoạn thẳng đứng với các độ lệch của số 61. Đoạn thứ mười một là −1, đoạn cuối là 1.',
                        'Một hình vuông lớn, bên trong là mặt trời hình tròn. Hình tròn hẹp hơn hình vuông. Bên cạnh là một hình vuông nhỏ.',
                        'Sáu ô: ngọn tháp, khoảng hở, mẫu số, chu kỳ, đi hai vòng, con số khổng lồ.'],
                road=[('Ngọn tháp', 'những phân số sát căn'), ('Khoảng hở', 'xếp vào khoảng trước'), ('Mẫu số', 'chính là độ lệch'),
-                     ('Cuối chu kỳ', 'số 1 đứng ở đó'), ('Chu kỳ lẻ', 'phải leo hai vòng'), ('Khổng lồ cho số 61', 'ở tầng 22')]),
+                     ('Cuối chu kỳ', 'số 1 đứng ở đó'), ('Chu kỳ lẻ', 'phải leo hai vòng'), ('Số khổng lồ của 61', 'ở tầng 22')]),
 }
 
 
@@ -74,7 +74,7 @@ def ring(t, num):
         x, y = cx + r * cos(pi / 2 - i * pi / 2), cy - r * sin(pi / 2 - i * pi / 2)
         s.dot(x, y, ORANGE if q == 1 else BLUE, 21)
         s.text(x, y + 8, q, '#fff', size=22, bold=True)
-    s.text(400, 118, '3, 2, 3, 1, 3, 2, 3, 1', at='start', size=20, bold=True)
+    s.text(400, 118, t['sep'].join('32313231'), at='start', size=20, bold=True)
     s.text(400, 160, '1:', at='start', bold=True)
     s.text(424, 160, t['start'], at='start')
     return s

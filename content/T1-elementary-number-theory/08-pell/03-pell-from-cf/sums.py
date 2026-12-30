@@ -39,6 +39,8 @@ if __name__ == '__main__':
     assert [p for _, p in t] == [(2, 1), (3, 1), (5, 2), (8, 3), (37, 14)] and MISS7 == [-3, 2, -3, 1] * 2
     assert [round((sqrt(7) + p) / q, 3) for (p, q, _), _ in t] == [2.646, 1.549, 1.823, 1.215, 4.646]
     assert [round(g, 3) for g in GAPS7] == [1, .646, .354, .292, .063]
+    assert (3 * 1 + 2, 1 + 1) == (5, 2) and (5 + 3, 2 + 1) == (8, 3) and (4 * 8 + 5, 4 * 3 + 2) == (37, 14)
+    assert [round(g, 4) for g in GAPS7[2:]] == [.3542, .2915, .0627]
     # the number on a floor says how often the new gap fits into the gap before it, and its denominator is the last miss
     for d in (7, 13, 61, 62, 109):
         rows = tower(d, 6)

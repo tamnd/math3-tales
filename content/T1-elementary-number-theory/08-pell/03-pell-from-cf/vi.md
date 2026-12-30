@@ -5,7 +5,7 @@ quote: "Xin đừng giẫm lên các mẫu số."
 by: "Tờ giấy dán ở chân thang gác xép"
 ---
 
-Bức vẽ bắt đầu trên gác xép, men theo cái thang xuống đất, băng qua sân và dừng dưới gốc lê. Đó là một ngọn tháp, vẽ lên mặt sau những tờ hóa đơn mua hạt giống cũ, mỗi tầng một tờ. Cách dựng tháp như vậy Alice học được từ người thợ làm bánh răng. Bữa sáng cô bé bắt đầu với số $\sqrt{61}$, đến trưa thì nhà kho đã hết chỗ.
+Bức vẽ bắt đầu trên gác xép, men theo cái thang xuống đất, băng qua sân và dừng dưới gốc lê. Đó là một ngọn tháp, vẽ lên mặt sau những tờ hóa đơn mua hạt giống cũ, mỗi tầng một tờ. Cách dựng tháp như vậy Alice học được từ người thợ làm bánh răng. Bữa sáng cô bắt đầu với số $\sqrt{61}$, đến trưa thì nhà kho đã hết chỗ.
 
 Cô đang tìm một cặp đầu tiên. Chỉ cần biết một cặp $(x;\ y)$ có $x^2-61y^2=1$, ta nhân lên là được vô số cặp khác. Nhưng chưa ai có cặp nào. Dưới gốc lê họ đã thử một nghìn cạnh mà chẳng cạnh nào dùng được.
 
@@ -15,11 +15,11 @@ Oliver đi dọc theo dải giấy, hết tầng này đến tầng khác. Với
 
 Hai bạn dựng một ngọn nhỏ hơn để xem nó đứng thế nào. Tháp là một con số được viết ra chỉ bằng số nguyên. Lấy $\sqrt7$, khoảng $2{,}646$. Phần nguyên là $2$, đặt vào tầng trệt. Còn lại $\sqrt7-2$, khoảng $0{,}646$. Lật ngược số ấy, tức là lấy một chia cho nó, ta được $1{,}549$. Phần nguyên $1$ đặt vào tầng kế tiếp, phần còn lại lật ngược tiếp, cứ thế mà lên cao mãi. Đó là một **liên phân số**.
 
-Nếu dừng ở một tầng và tính xem đến đó được bao nhiêu, ta có một phân số gần bằng $\sqrt7$. Phân số như thế gọi là **giản phân**. Mấy giản phân đầu tiên là $2$, rồi $2+\tfrac11=3$, rồi $\tfrac52$, rồi $\tfrac83$.
+Nếu dừng ở một tầng và tính xem đến đó được bao nhiêu, ta có một phân số gần bằng $\sqrt7$. Phân số như thế gọi là **giản phân**. Hai giản phân đầu tiên là $2$ và $2+\tfrac11=3$, tức là $\tfrac21$ và $\tfrac31$. Muốn có giản phân kế tiếp thì không cần tháo cả ngọn tháp ra. Lấy phân số vừa có, nhân cả tử lẫn mẫu với số ở tầng mới, rồi cộng thêm phân số đứng trước nó, tử với tử, mẫu với mẫu. Tầng $3$ có số $1$, nên ta được $\frac{1\cdot3+2}{1\cdot1+1}=\tfrac52$. Rồi đến $\frac{1\cdot5+3}{1\cdot2+1}=\tfrac83$, và với số $4$ ở tầng $5$ thì được $\frac{4\cdot8+5}{4\cdot3+2}=\tfrac{37}{14}$.
 
 ![Hình 1. Ngọn tháp của căn bảy. Mỗi tầng có một số nguyên, bên cạnh là phân số ta có được nếu dừng ở tầng ấy.](figs/01-vi.svg)
 
-Alice không lật ngược các số thập phân, vì lên vài tầng là chúng lấm lem hết. Cô giữ nguyên dấu căn và viết từng số thật chính xác. Chẳng hạn, một chia cho $\sqrt7-2$ là $\frac{\sqrt7+2}3$, vì $(\sqrt7-2)(\sqrt7+2)=7-4=3$. Tiện tay, cô ghi luôn bên cạnh mỗi phân số $x/y$ độ lệch $x^2-7y^2$ của nó.
+Alice giữ nguyên dấu căn và viết từng số thật chính xác. Chẳng hạn, một chia cho $\sqrt7-2$ là $\frac{\sqrt7+2}3$, vì $(\sqrt7-2)(\sqrt7+2)=7-4=3$. Tiện tay, cô ghi luôn bên cạnh mỗi phân số $x/y$ độ lệch $x^2-7y^2$ của nó.
 
 | Tầng | Số ở tầng ấy | Phần nguyên | Phân số đến đó | Độ lệch |
 |---:|---|---:|---:|---:|
@@ -29,15 +29,15 @@ Alice không lật ngược các số thập phân, vì lên vài tầng là ch�
 | 4 | $(\sqrt7+1)/3$ | 1 | 8/3 | 1 |
 | 5 | $(\sqrt7+2)/1$ | 4 | 37/14 | −3 |
 
-Ở tầng $4$ có độ lệch $1$. Cặp số là $(8;\ 3)$, và đó là một đáp số cho bảy thửa ruộng, vì $64=63+1$. Oliver bảo đấy là may mắn thôi, nhiều số thế kia thì thỉnh thoảng cũng phải có một số $1$ chứ.
+Ở tầng $4$ có độ lệch $1$. Cặp số là $(8;\ 3)$, và đó là một đáp số cho bảy thửa ruộng, vì $64=63+1$. Oliver bảo đấy chỉ là may mắn.
 
-Nhưng Alice đặt cột độ lệch cạnh cột các số. Bỏ dấu đi, các độ lệch là $3$, $2$, $3$, $1$. Các mẫu số, tính từ tầng ngay phía trên, là $3$, $2$, $3$, $1$.
+Nhưng Alice đặt cột độ lệch cạnh cột các số. Bỏ dấu đi, các độ lệch từ tầng $1$ đến tầng $4$ là $3$; $2$; $3$; $1$. Còn các mẫu số, đọc từ tầng $2$ đến tầng $5$, cũng là $3$; $2$; $3$; $1$. Độ lệch ở tầng nào thì bằng mẫu số ở tầng ngay trên.
 
 ::: {.verse}
 **Ngọn tháp của số bảy**
 
 | Tầng trệt để số hai,
-| Ba số một chồng lên.
+| Ba con một chồng lên.
 | Thêm số bốn trên cùng,
 | Ngồi thở, tưởng đã yên.
 |
@@ -49,53 +49,53 @@ Nhưng Alice đặt cột độ lệch cạnh cột các số. Bỏ dấu đi, c
 
 ## Khoảng hở nằm trong khoảng hở
 
-Bốn con số trùng nhau là lời mời đi tìm lý do, và cũng chỉ là lời mời. Vậy ta hãy hỏi các số ở mỗi tầng đếm cái gì.
+Bốn con số trùng nhau thì đáng để ta đi tìm lý do, chứ chưa phải là lý do. Vậy ta hãy hỏi các số ở mỗi tầng đếm cái gì.
 
-Với một cặp $(x;\ y)$, cạnh lớn $x$ đáng lẽ phải bằng $y\sqrt7$, mà không bao giờ bằng. Chỗ chênh nhau giữa hai số ấy ta gọi là khoảng hở. Với $(3;\ 1)$, khoảng hở là $3-\sqrt7$, khoảng $0{,}354$, hơi thừa. Với $(5;\ 2)$, khoảng hở là $2\sqrt7-5$, khoảng $0{,}292$, hơi thiếu. Thừa và thiếu cứ thay phiên nhau, nên ngọn tháp có thể đem khoảng này trừ khoảng kia. Nó lấy khoảng hở mới xếp vào khoảng hở cũ, xếp được bao nhiêu lần thì xếp, và phần còn lại là khoảng hở kế tiếp.
+Với một cặp $(x;\ y)$, cạnh lớn $x$ đáng lẽ phải bằng $y\sqrt7$, mà không bao giờ bằng. Chỗ chênh nhau giữa hai số ấy ta gọi là khoảng hở. Với $(3;\ 1)$, khoảng hở là $3-\sqrt7$, vào cỡ $0{,}3542$, hơi thừa. Với $(5;\ 2)$, khoảng hở là $2\sqrt7-5$, vào cỡ $0{,}2915$, hơi thiếu. Cặp kế tiếp làm theo quy tắc lúc nãy: một lần $(5;\ 2)$, cộng thêm $(3;\ 1)$, được $(8;\ 3)$. Bên thừa gặp bên thiếu nên hai khoảng hở trừ nhau: $0{,}3542-0{,}2915=0{,}0627$, và đó là khoảng hở của $(8;\ 3)$. Tầng nào cũng vậy. Lấy khoảng hở mới xếp vào khoảng hở cũ, xếp được bao nhiêu lần thì xếp, và phần còn lại là khoảng hở kế tiếp.
 
-![Hình 2. Khoảng hở của mấy cặp đầu tiên. Số ở mỗi tầng cho biết khoảng hở mới xếp được bao nhiêu lần vào khoảng hở đứng trước.](figs/02-vi.svg)
+![Hình 2. Khoảng hở của mấy cặp đầu tiên. Số ở mỗi tầng cho biết khoảng hở mới xếp được bao nhiêu lần vào khoảng hở đứng trước: 1,82 lần ở tầng 3, 1,22 lần ở tầng 4 và 4,65 lần ở tầng 5.](figs/02-vi.svg)
 
-Vậy số ở tầng $4$ là khoảng hở của $(3;\ 1)$ chia cho khoảng hở của $(5;\ 2)$. Đây là một phân số có căn ở mẫu, và bệnh này có thuốc chữa từ lâu. Ta nhân cả tử và mẫu với hình trong gương của mẫu, tức là chỉ đổi dấu ở giữa:
+Vậy số ở tầng $4$ là khoảng hở của $(3;\ 1)$ chia cho khoảng hở của $(5;\ 2)$. Phân số này có căn ở mẫu. Ta nhân cả tử và mẫu với hình trong gương của mẫu, tức là chỉ đổi dấu ở giữa:
 
 $$\frac{3-\sqrt7}{2\sqrt7-5}=\frac{(3-\sqrt7)(2\sqrt7+5)}{(2\sqrt7-5)(2\sqrt7+5)}=\frac{\sqrt7+1}{3}$$
 
-Hãy nhìn xuống mẫu. Một số nhân với hình trong gương của nó được $28-25=3$, và đó chính là độ lệch của $(5;\ 2)$, bỏ dấu đi. Không thể khác được. Ở tầng nào thì dưới mẫu cũng là khoảng hở của cặp vừa có, và hình trong gương biến khoảng hở ấy thành độ lệch. **Mẫu của số ở tầng kế tiếp là độ lệch của cặp ta đang có.** Dấu của độ lệch chỉ cho biết ta đang hơi thấp hay hơi cao.
+Hãy nhìn xuống mẫu. Một số nhân với hình trong gương của nó được $28-25=3$, và đó chính là độ lệch của $(5;\ 2)$, bỏ dấu đi. Ở tầng nào thì dưới mẫu cũng là khoảng hở của cặp vừa có, và hình trong gương biến khoảng hở ấy thành độ lệch. **Mẫu của số ở tầng kế tiếp là độ lệch của cặp ta đang có.** Dấu của độ lệch chỉ cho biết ta đang hơi thấp hay hơi cao.
 
 (Còn vì sao tử số lúc nào cũng thành căn cộng một số nguyên, không có hệ số đứng trước căn, thì cuốn cẩm nang đã chứng minh. Ở đây ta tạm tin.)
 
 ## Nhà của số một
 
-Giờ ta đã biết độ lệch $1$ trông thế nào khi đứng trong tháp. Đó là một tầng có mẫu bằng $1$, nên số ở tầng ấy là căn cộng một số nguyên. Với số bảy thì đó là $\sqrt7+2$. Bỏ phần nguyên là $4$ đi, còn lại $\sqrt7-2$. Mà đó đúng là phần còn lại ở tầng trệt! Từ đây ngọn tháp lặp lại chính mình, sau tầng $5$ lại là tầng $2$: $1,1,1,4,1,1,1,4$ và cứ thế mãi mãi.
+Giờ ta đã biết độ lệch $1$ trông thế nào khi đứng trong tháp. Đó là một tầng có mẫu bằng $1$, nên số ở tầng ấy là căn cộng một số nguyên. Với số bảy thì đó là $\sqrt7+2$. Bỏ phần nguyên là $4$ đi, còn lại $\sqrt7-2$. Mà đó đúng là phần còn lại ở tầng trệt! Từ đây ngọn tháp lặp lại chính mình, sau tầng $5$ lại là tầng $2$: $1$; $1$; $1$; $4$; $1$; $1$; $1$; $4$ và cứ thế mãi mãi.
 
 ![Hình 3. Bốn mẫu số đi thành vòng. Số 1 đứng đúng chỗ ngọn tháp bắt đầu lại.](figs/03-vi.svg)
 
-Đoạn lặp lại gọi là **chu kỳ**. Chu kỳ của số bảy dài $4$. Thế là số $1$ không đến nhờ may mắn, cũng không nằm ở một chỗ bất kỳ. Lần nào nó cũng đứng ở cuối chu kỳ, và chỉ ở đó thôi.
+Đoạn lặp lại gọi là **chu kỳ**. Chu kỳ của số bảy dài $4$, gồm bốn tầng từ tầng $2$ đến tầng $5$. Mẫu số $1$ đứng ở tầng cuối của chu kỳ, tức là tầng $5$, và chỉ ở đó thôi. Cặp số có độ lệch ấy thì đứng thấp hơn một tầng, ở tầng $4$. Nói chung, nếu chu kỳ dài $k$ thì cặp đầu tiên có độ lệch $1$ hoặc $-1$ đứng ở tầng $k$.
 
-Và đây là lý do cuộc tìm kiếm có thể dừng. Tháp của một căn bậc hai bao giờ cũng có chu kỳ. Đó là đoạn kết của chương trước, và lý do là chỉ có hữu hạn số có thể đứng ở các tầng, nên phải có một số quay lại. Vì vậy mẫu số $1$ sẽ đến với mọi $d$ không phải số chính phương. Không cần may mắn, cũng không cần cả một mùa hè. **Bao giờ cũng có đáp số.**
+Có phải hễ $d$ không phải số chính phương là số $1$ ấy sẽ đến? Chỉ có hữu hạn số có thể đứng ở các tầng, nên phải có một số quay lại. Đó là đoạn kết của chương trước. Nhưng biết đâu số quay lại là một số ở lưng chừng tháp. Ở đây ta cần thêm một điều nữa: số ở một tầng cũng quyết định luôn số ở tầng ngay dưới. Chương 7 của cuốn cẩm nang chứng minh điều này, còn ta tạm tin. Vậy nếu hai tầng có cùng một số thì hai tầng ngay dưới chúng cũng có cùng một số, cứ thế xuống tới tầng $2$. Cho nên số ở tầng $2$ phải quay lại. Mà số ấy có được là nhờ lật ngược phần còn lại ở tầng trệt, tức là $\sqrt d$ bỏ đi phần nguyên. Vậy trên cao có một tầng cũng còn lại đúng phần ấy, và số ở tầng đó là căn cộng một số nguyên. Mẫu của nó bằng $1$. **Bao giờ cũng có đáp số.**
 
-Liệu có đáp số nào mà ngọn tháp không cho thấy? Một đáp số $x/y$ nằm cực sát $\sqrt d$. Khoảng cách nhỏ hơn $1$ chia cho $2y^2$. Có một định lý, chứng minh ở Chương 7 của cuốn cẩm nang, nói rằng phân số nào sát đến mức ấy thì phải là một giản phân. Thế nên mọi đáp số đều đứng đâu đó trên cầu thang, và ai leo lần lượt từng tầng thì sẽ đi qua tất cả.
+Liệu có đáp số nào mà ngọn tháp không cho thấy? Một đáp số $x/y$ nằm cực sát $\sqrt d$. Khoảng cách nhỏ hơn $1$ chia cho $2y^2$. Có một định lý, chứng minh ở cùng chương ấy, nói rằng phân số nào sát đến mức ấy thì phải là một giản phân. Thế nên mỗi đáp số đều đứng ở một tầng nào đó, và ai leo lần lượt từng tầng thì sẽ gặp tất cả.
 
 ## Số mười ba phải đi hai vòng
 
-Oliver cầm lấy bút chì. Cậu dựng tháp cho số mười ba. Các tầng là $3$ rồi $1,1,1,1,6$, vậy chu kỳ dài $5$. Cậu leo đến cuối chu kỳ, thấy cặp $(18;\ 5)$, và reo lên rằng số mười ba đã xong.
+Oliver cầm lấy bút chì. Cậu dựng tháp cho số mười ba. Các tầng là $3$ rồi $1$; $1$; $1$; $1$; $6$, vậy chu kỳ dài $5$. Cậu leo đến tầng $5$, thấy cặp $(18;\ 5)$, và reo lên rằng số mười ba đã xong.
 
-Về độ lớn của độ lệch thì cậu đúng. Bình phương của $18$ là $324$, còn $13\cdot25$ là $325$. Độ lệch là $-1$. Thiếu mất một mét vuông.
+Bỏ dấu đi thì cậu đúng. Bình phương của $18$ là $324$, còn $13\cdot25$ là $325$. Độ lệch là $-1$. Thiếu mất một mét vuông.
 
-Dấu cứ thay phiên nhau, trừ, cộng, trừ, cộng. Đi $4$ tầng như số bảy thì đến nơi gặp dấu cộng. Đi $5$ tầng thì gặp dấu trừ. Nếu độ dài chu kỳ là số lẻ, ta phải đi thêm một vòng nữa. Mười tầng là số chẵn, và ở đó có $(649;\ 180)$, chính cặp số đã chọc thủng mép trên của trang giấy.
+Dấu cứ thay phiên nhau, trừ, cộng, trừ, cộng. Ở tầng $4$, như với số bảy, là dấu cộng, còn ở tầng $5$ là dấu trừ. Nếu độ dài chu kỳ là số lẻ, ta phải đi thêm một vòng nữa. Mười là số chẵn, và ở tầng $10$ có $(649;\ 180)$, chính cặp số đã chọc thủng mép trên của trang giấy.
 
-![Hình 4. Các độ lệch của số 13. Cuối vòng thứ nhất là −1, cuối vòng thứ hai là 1.](figs/04-vi.svg)
+![Hình 4. Các độ lệch của số 13. Ở tầng 5 là −1, và ở tầng 10, sau một vòng nữa, là 1.](figs/04-vi.svg)
 
-Ai mỏi gối thì có đường tắt. Cặp $(18;\ 5)$ có độ lệch $-1$, nên ta nhân nó với chính nó, và độ lệch thành $1$. Cặp mới là $(324+325;\ 90+90)=(649;\ 180)$. Vẫn là cặp ấy.
+Ai mỏi gối thì có đường tắt. Cặp $(18;\ 5)$ có độ lệch $-1$, nên ta nhân nó với chính nó, và độ lệch thành $1$. Cặp mới là $(324+325;\ 90+90)=(649;\ 180)$.
 
 ## Tầng hai mươi hai
 
-Sau đó thì hai bạn đọc được bức vẽ. Tháp của $\sqrt{61}$ bắt đầu bằng $7$, và chu kỳ là $1,4,3,1,2,2,1,3,4,1,14$. Mười một tầng, một số lẻ. Cuối vòng thứ nhất, ở quãng gần chuồng gà, Alice tìm được $(29\,718;\ 3805)$, với độ lệch $-1$. Còn ở tầng hai mươi hai, dưới gốc lê, là cặp kia:
+Sau đó thì hai bạn đọc được bức vẽ. Tháp của $\sqrt{61}$ bắt đầu bằng $7$, và chu kỳ là $1$; $4$; $3$; $1$; $2$; $2$; $1$; $3$; $4$; $1$; $14$. Mười một tầng, một số lẻ. Ở tầng $11$, quãng gần chuồng gà, Alice tìm được $(29\,718;\ 3805)$, với độ lệch $-1$. Còn ở tầng hai mươi hai, dưới gốc lê, là cặp kia:
 
 $$1\,766\,319\,049^2-61\cdot226\,153\,980^2=1$$
 
 ![Hình 5. Độ lệch của số 61 trên 22 tầng. Chúng nhảy lên nhảy xuống nhưng không bao giờ lớn, và cuối cùng là số 1.](figs/05-vi.svg)
 
-Đó là đáp số. Nó cũng là đáp số nhỏ nhất, vì không tầng nào bên dưới có số $1$. Thử lần lượt từng cạnh thì chẳng ai tìm ra nổi: mỗi giây một cạnh, suốt ngày đêm, cũng phải bảy năm.
+Đó cũng là đáp số nhỏ nhất, vì không tầng nào bên dưới có số $1$. Thử lần lượt từng cạnh thì chẳng ai tìm ra nổi: mỗi giây một cạnh, suốt ngày đêm, cũng phải bảy năm.
 
 Giờ thì ta hiểu vì sao hàng xóm không giúp được gì.
 
@@ -105,11 +105,11 @@ Giờ thì ta hiểu vì sao hàng xóm không giúp được gì.
 | 61 | 11 | 22 | $(1\,766\,319\,049;\ 226\,153\,980)$ |
 | 62 | 4 | 4 | $(63;\ 8)$ |
 
-Cứ lên một tầng thì phân số lại dài thêm, thường là khoảng nửa chữ số. Chu kỳ ngắn thì đáp số nhỏ, chu kỳ dài thì đáp số khổng lồ. Mà chu kỳ dài hay ngắn thì chẳng liên quan gì đến hàng xóm.
+Cứ lên một tầng thì phân số lại dài thêm, thường là khoảng nửa chữ số. Vì thế chu kỳ ngắn thì đáp số thường nhỏ, chu kỳ dài thì đáp số thường khổng lồ. Mà hai số đứng cạnh nhau có thể có chu kỳ dài ngắn rất khác nhau.
 
 Ba người cháu nhảy múa quanh cây lê. Khi họ đã mệt đứt hơi, bà công chứng viên hỏi thửa ruộng ở đâu.
 
-Bà đã đeo kính lên và tính rồi. Thửa lớn có cạnh $1\,766\,319$ kilômét. Mặt trời rộng chừng $1\,391\,000$ kilômét, nên có thể đặt cả mặt trời lên thửa ruộng ấy mà vẫn còn lối đi vòng quanh. Mỗi thửa nhỏ có cạnh dài hơn nửa đường lên mặt trăng, mà phải có tới sáu mươi mốt thửa. Còn ngọn đồi này, bà nhắc, dài tám trăm mét, và có một con suối chảy qua.
+Bà đã đeo kính lên và tính rồi. Thửa lớn có cạnh $1\,766\,319$ km. Mặt trời rộng chừng $1\,391\,000$ km, nên có thể đặt cả mặt trời lên thửa ruộng ấy mà vẫn còn lối đi vòng quanh. Mỗi thửa nhỏ có cạnh dài hơn nửa đường lên mặt trăng, mà phải có tới sáu mươi mốt thửa. Còn ngọn đồi này, bà nhắc, dài tám trăm mét, và có một con suối chảy qua.
 
 ![Hình 6. Thửa ruộng lớn và mặt trời, vẽ cùng một tỉ lệ.](figs/06-vi.svg)
 
@@ -125,18 +125,20 @@ Bức vẽ dài quá, không kịp cuộn trước khi trời tối, nên nó c�
 **Ruộng ở đâu?**
 
 | Mỗi tầng một số treo tường,
-| Dưới gạch là độ lệch đường đã qua.
+| Mẫu kia ghi độ lệch đường đã qua.
 | Khi nào số một hiện ra,
 | Hết vòng, tháp lại như là mới xây.
 | Vòng nào lẻ, nhớ điều này:
 | Leo thêm vòng nữa mới đầy một đôi.
-| Bà công chứng hỏi một lời:
-| "Ruộng này anh trải ở nơi nào giờ?"
-| Đo đi đo lại trên bờ,
-| Mặt trời đặt xuống, còn thừa bốn bên.
+| Chẳng vuông thì cứ leo thôi,
+| Thế nào đáp số cũng ngồi trên cao.
+| Bà công chứng hỏi: "Thế sao,
+| Ruộng kia trải xuống chỗ nào cho xong?"
+| Đo đi đo lại trên đồng,
+| Mặt trời đặt xuống mà không kín bờ.
 :::
 
-Alice không nghĩ về độ lớn. Trên tầng hai mươi hai, ngọn tháp vẫn đi tiếp, hết vòng này đến vòng khác, và cứ hai vòng lại có thêm một đáp số. Từ con số khổng lồ kia ta cũng được thêm đáp số, bằng cách nhân nó với chính nó mãi. Đó có phải vẫn là những đáp số ấy không, hay đường này tìm được cặp mà đường kia bỏ sót?
+Alice không nghĩ về độ lớn. Trên tầng hai mươi hai, ngọn tháp vẫn đi tiếp, hết vòng này đến vòng khác, và cứ hai mươi hai tầng lại có thêm một đáp số. Từ con số khổng lồ kia ta cũng được thêm đáp số, bằng cách nhân nó với chính nó mãi. Đó có phải vẫn là những đáp số ấy không, hay đường này tìm được cặp mà đường kia bỏ sót?
 
 ## Bí mật toán học
 
@@ -144,11 +146,11 @@ Alice không nghĩ về độ lớn. Trên tầng hai mươi hai, ngọn tháp v
 >
 > **1.** Mọi nghiệm của $x^2-d\,y^2=\pm1$ với $x,y>0$ đều là một trong các cặp $(p_n;\ q_n)$.
 >
-> **2.** Các nghiệm là các cặp ở cuối mỗi chu kỳ: $p_{jk-1}^2-d\,q_{jk-1}^2=(-1)^{jk}$ với $j=1,2,3,\ldots$
+> **2.** Các nghiệm là các cặp ở các tầng $k$, $2k$, $3k$, và cứ thế: $p_{jk-1}^2-d\,q_{jk-1}^2=(-1)^{jk}$ với $j=1,2,3,\ldots$
 >
 > **3.** Do đó $x^2-d\,y^2=1$ luôn có nghiệm với $y>0$. Nghiệm nhỏ nhất là $(p_{k-1};\ q_{k-1})$ nếu $k$ chẵn, và là $(p_{2k-1};\ q_{2k-1})$ nếu $k$ lẻ.
 
-Cách đọc các ký hiệu: $p_n/q_n$ là phân số ta có ở tầng $n+1$, vì tầng trệt được đánh số $0$. Số $j$ cho biết ta đã leo bao nhiêu vòng. Biểu thức $(-1)^{jk}$ bằng $1$ nếu $jk$ chẵn, bằng $-1$ nếu $jk$ lẻ.
+Cách đọc các ký hiệu: $p_n/q_n$ là phân số ta có ở tầng $n+1$, vì các giản phân được đánh số từ $0$. Số $j$ cho biết ta đã leo bao nhiêu vòng. Biểu thức $(-1)^{jk}$ bằng $1$ nếu $jk$ chẵn, bằng $-1$ nếu $jk$ lẻ.
 
 ## Sổ tay của Alice
 
@@ -157,12 +159,12 @@ Cách đọc các ký hiệu: $p_n/q_n$ là phân số ta có ở tầng $n+1$, 
 | Ngọn tháp của $\sqrt d$ | Cầu thang cứ bắt đầu lại | Lấy lần lượt mọi phân số tốt |
 | Khoảng hở | Khoảng này xếp vào khoảng đứng trước | Hiểu các tầng đếm cái gì |
 | Mẫu số và độ lệch | Con số dưới gạch, ở tầng trên một bậc | Thấy độ lệch mà không cần bình phương |
-| Cuối chu kỳ | Nhà của số 1 | Tìm đáp số nhỏ nhất |
+| Cuối chu kỳ | Tầng có mẫu số bằng 1 | Tìm đáp số nhỏ nhất |
 | Chu kỳ lẻ | Đi hai vòng | Từ $-1$ đến $1$ |
 
 ## Thử nghĩ xem
 
-1. Tháp của $\sqrt{17}$ có các tầng $4$, rồi $8,8,8$ mãi mãi. Bạn biết ngay điều gì về đáp số cho $17$ thửa ruộng?
+1. Tháp của $\sqrt{17}$ có các tầng $4$, rồi $8$; $8$; $8$ mãi mãi. Bạn biết ngay điều gì về đáp số cho $17$ thửa ruộng?
 2. Vì sao với $d=16$ ngọn tháp chẳng cho ta biết gì?
 3. Oliver gặp một tầng có độ lệch $-3$ và muốn dừng ở đó, vì cặp số còn nhỏ. Cậu dùng nó làm được gì, và không làm được gì?
 
@@ -172,7 +174,7 @@ Cách đọc các ký hiệu: $p_n/q_n$ là phân số ta có ở tầng $n+1$, 
 
 ## Ghi chú lịch sử
 
-**Một hai giờ đồng hồ.** Sau lời thách đố của Fermat năm 1657, nhà toán học Pháp Frenicle, người đã lập một bảng dài các đáp số như thế, đố William Brouncker ở Anh giải trường hợp $313$ thửa ruộng. Brouncker tìm ra. Cạnh lớn là $32\,188\,120\,829\,134\,849$, một số có mười bảy chữ số, và ông bảo chỉ mất "một hai giờ". Ông có một phương pháp hoạt động như ngọn tháp. Vì thế ông không phải thử từng cạnh một. Ông chỉ việc leo, mà với số $313$ thì có ba mươi tư tầng.
+**Một hai giờ đồng hồ.** Sau lời thách đố của Fermat năm 1657, nhà toán học Pháp Frenicle, người đã lập một bảng dài các đáp số như thế, đố William Brouncker ở Anh giải trường hợp $313$ thửa ruộng. Brouncker tìm ra. Cạnh lớn là $32\,188\,120\,829\,134\,849$, một số có mười bảy chữ số, và ông bảo chỉ mất "một hai giờ". Ông có một phương pháp hoạt động như ngọn tháp, nên không phải thử từng cạnh một. Với số $313$ thì có ba mươi tư tầng.
 
 *Nguồn: MacTutor, "Pell's equation".*
 
