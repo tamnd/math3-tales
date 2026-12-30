@@ -42,7 +42,9 @@ if __name__ == '__main__':
     assert LEVELS == {2: [1], 4: [1, 3], 8: [1, 3, 5, 7], 16: [1, 7, 9, 15]}
     assert CHILDREN == {(2, 1): [1, 3], (4, 1): [1, 5], (4, 3): [3, 7], (8, 1): [1, 9], (8, 3): [], (8, 5): [], (8, 7): [7, 15]}
     assert all(len([x for x in range(2 ** k) if x * x % 2 ** k == 1]) == 4 for k in range(3, 12))
-    # the tray: the last three digits 041
+    # the bill: the last three digits 041
+    assert 108 ** 2 == 11664 and 11662 == 34 * 343 and 34 % 7 == 216 % 7 == 6
+    assert (1 + 10 * 4) % 25 == 41 % 25 and 441 - 41 == 16 * 25 and (16 + 42 * 2) % 5 == 0 and -71 % 125 == 54 and 179 ** 2 == 32041
     assert chain(1, 5, 3, 41) == [1, 21, 71] and 71 ** 2 == 5041 and [x for x in range(1000) if x * x % 1000 == 41] == [71, 179, 321, 429, 571, 679, 821, 929]
     # the questions
     assert chain(1, 3, 3, 7) == [1, 4, 13] and 13 ** 2 == 169 == 6 * 27 + 7

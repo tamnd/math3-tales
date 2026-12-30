@@ -5,7 +5,7 @@ quote: "The key is quite safe. It hangs in the pantry, and nobody can get into t
 by: "A line in the household book of Domgrun, the cook"
 ---
 
-The key of the pantry hung on its nail. This could be seen through the keyhole, and Oliver, Alice and Domgrun had each looked twice. The nail was inside. The door was outside, and shut.
+The key of the pantry hung on its nail. This could be seen through the keyhole, and Oliver, Alice and Domgrun had each looked twice. The nail was on the inner side of the door, and the door was shut.
 
 There was a second lock for such days. It had four wheels, each with the digits $0$ to $6$. Domgrun had forgotten the number. The maker of the lock, who knew cooks, had scratched a rule under it. *Multiply my number by itself, and at 2401 it leaves 2.*
 
@@ -24,15 +24,15 @@ Now the second wheel. With digit $t$ on it, the last two wheels show the number 
 
 ![Figure 1. The seven numbers that end in the digit 3, and what their squares leave at forty-nine. Only one of them leaves 2.](figs/01-en.svg)
 
-One number is right, and it is $10$, for $100=2\cdot49+2$. So the second wheel stands on $1$. The four wheels ask four small questions of seven tries each, in place of one question with $2401$ tries. To carry an answer from $7$ to $49$, and from there to $343$, is called **lifting** it, and that it works so well is the content of **Hensel's lemma**. A lemma is a small theorem that is kept in a drawer for use in larger ones.
+One number is right, and it is $10$, for $100=2\cdot49+2$. So the second wheel stands on $1$. The four wheels ask four small questions of seven tries each, in place of one question with $2401$ tries. To carry an answer from $7$ to $49$, and from there to $343$, is called **lifting** it. The seven numbers in the table are the *lifts* of $3$. A lift that is an answer again is a *child* of the old answer, so $3$ has the one child $10$. **Hensel's lemma** says when this goes on so well. A lemma is a small theorem that helps to prove larger ones.
 
 ::: {.verse}
 **The Key Inside**
 
-| The pantry key was on its nail,
+| The key was hanging in its nook,
 |     The pantry door was closed.
-| The cook stood outside with a pail,
-|     A little less composed.
+| Outside of it there stood a cook
+|     More hungry than composed.
 |
 | They did not try two thousand ways.
 |     They set the last wheel right,
@@ -44,17 +44,21 @@ One number is right, and it is $10$, for $100=2\cdot49+2$. So the second wheel s
 
 In the table the squares go down by $7$ from one number to the next: $9$, then $2$, then $44$, which is $-5$. If one knew why, one could save even the seven tries. Draw a square with the side $3+7t$ and cut it.
 
-![Figure 2. A square with the side 3 + 7t. The corner on the right is 49 times t times t, and at forty-nine it is nothing. Two strips remain.](figs/02-en.svg)
+![Figure 2. A square with the side 3 + 7t. The large white corner is 49 times t times t, and at forty-nine it is nothing. Two strips remain, each 3 times 7t.](figs/02-en.svg)
 
 $$(3+7t)^2=9+2\cdot3\cdot7t+49t^2$$
 
-The corner $49t^2$ is made of whole rounds at $49$, so it falls away. What remains has no $t^2$ in it. The lock wants $9+42t\equiv2$, which is $7+42t\equiv0\pmod{49}$. Everything here is a multiple of $7$. Divide by it, and the modulus is divided too:
+The corner $49t^2$ is made of whole rounds at $49$, so it falls away. What remains has no $t^2$ in it. The lock wants $9+42t\equiv2$, which is $7+42t\equiv0\pmod{49}$. Everything here is a multiple of $7$. If $7+42t=49k$, then $1+6t=7k$. So one divides by $7$, and the modulus is divided too, as with the glued drum:
 
 $$1+6t\equiv0\pmod7$$
 
 This is a question with one step, like those of the bell rope. Since $6$ is a unit at $7$, it has exactly one answer, $t=1$.
 
-The third wheel goes in the same way. Take $10+49t$. Its square at $343$ is $100+20\cdot49t$, for the corner $49^2t^2$ is a multiple of $343$. Subtract $2$ and divide by $49$, and $2+20t\equiv0\pmod7$ is left, with $t=2$. The number is now $10+2\cdot49=108$. The fourth wheel gives $34+216t\equiv0\pmod7$, so $t=6$, and $108+6\cdot343=2166$.
+Domgrun looked at the clock, and then at Oliver, who had come to $0016$.
+
+The third wheel goes in the same way. Take $10+49t$. Its square at $343$ is $100+20\cdot49t$, for the corner $49^2t^2$ is a multiple of $343$. Subtract $2$ and divide by $49$, and $2+20t\equiv0\pmod7$ is left, with $t=2$. The number is now $10+2\cdot49=108$.
+
+Now the fourth wheel, with the number $108+343t$. At $2401$ its square is $108^2+2\cdot108\cdot343t$, and the corner falls away again. Here $108^2=11664$. Take away the $2$, and $11662=34\cdot343$ is left. After division by $343$ the question is $34+216t\equiv0\pmod7$. Both $34$ and $216$ leave $6$ at seven, so it is $6+6t\equiv0$, and $t=6$. The number is $108+6\cdot343=2166$.
 
 | Wheels | At | Question for $t$ at $7$ | $t$ | Number so far |
 |---:|---:|---|---:|---:|
@@ -77,19 +81,23 @@ Domgrun wanted another rule on the lock at once, one that nobody had seen. The p
 
 He was right. A number with the last digit $0$ is $7t$, and its square $49t^2$ is $0$ at $49$, for each $t$. It is never $7$. The answer $0$ is right at $7$ and cannot be lifted. With the rule $x^2\equiv0$ it would be the other way round: all the seven numbers $0,7,14,\dots,42$ are right at $49$, and any thief gets in.
 
-The strips show what has gone wrong. Their number is $2\cdot3$ for the answer $3$ and $2\cdot0$ for the answer $0$. Without strips, turning the wheel changes nothing. Then either all seven digits are right or none is.
+The strips show what has gone wrong. For the answer $3$ the two strips together are $2\cdot3$ times $7t$. For the answer $0$ they are $2\cdot0$ times $7t$. They have no width at all, and so turning the wheel changes nothing. Then either all seven digits are right or none is.
 
-Now it can also be said why four guests came for two plates. At $2$, the question $x^2\equiv1$ has the answer $1$. The strips are $2\cdot1$, and at $2$ this is $0$. So each answer has two children or none.
+Now it can also be said why four guests came for two plates. At $2$, the question $x^2\equiv1$ has the answer $1$. The strips together are $2\cdot1$ times $2t$, and the factor $2\cdot1$ is $0$ at $2$. It is the same for each odd number. So turning the wheel changes nothing, and each answer has two children or none.
 
 ![Figure 4. The answers of the question about the cake at 2, 4, 8 and 16 chairs. Each number has two children or none. From eight chairs on there are four answers.](figs/04-en.svg)
 
-At sixteen chairs $3$ and $5$ have no children, while $1$ and $7$ have two each. The count stays at four.
+In the row of eight chairs $3$ and $5$ have no children, while $1$ and $7$ have two each. So there are four answers at sixteen chairs too.
 
-## The tray of tarts
+## The bill for the floor
 
-In the pantry stood the tarts for the feast, on a square tray under a cloth. On the bill the first part of the number was gone, under a spot of jam. The end could be read: $041$. How many tarts are in a row?
+On a shelf in the pantry, under the jam, lay the bill for the floor of the great hall. The hall is square and laid with square tiles. The first part of the number of tiles was gone, under a red spot. The end could be read: $041$. How many tiles are in a row?
 
-This is $x^2\equiv41\pmod{1000}$. The tale of the two dials splits it, for $1000=8\cdot125$ and the two parts have no common divisor. At $8$ the square has to be $1$, and all odd numbers do that. At $125$ one starts with $5$, where $x^2\equiv1$. The answer $1$ is lifted to $21$ and then to $71$, and $71^2=5041$. The next answer is $179$, and no pantry has a tray for that. Alice lifted the cloth and counted: $71$.
+This is $x^2\equiv41\pmod{1000}$. The tale of the two dials splits it, for $1000=8\cdot125$ and the two parts have no common divisor.
+
+At $125$ one starts at $5$, where $x^2\equiv1$ has the answers $1$ and $4$. Lift the $1$. The square of $1+5t$ is $1+10t$ at $25$, and it has to be $41$, so $10t\equiv40$ and $t=4$. That is $21$. The square of $21+25t$ is $441+42\cdot25t$ at $125$. This minus $41$, divided by $25$, gives $16+42t\equiv0\pmod5$, with $t=2$. That is $71$. The $4$ leads in the same way to $-71$, which is $54$.
+
+At $8$ the square has to be $1$, and all odd numbers do that. Now the two sides are joined. The number $71$ is odd, so it is right at both. The next one is $54+125=179$. That would be $32{,}041$ tiles, and the hall is not a field. Oliver went and counted along the wall: $71$. The bill was for $5041$.
 
 Any modulus can be treated so. Split it into powers of primes, find the answers at each prime by trying, lift them, and put them together again. The trying is done with small numbers only.
 
@@ -97,19 +105,19 @@ Any modulus can be treated so. Split it into powers of primes, find the answers 
 
 ![Figure 5. From a shut door to a number without an end.](figs/05-en.svg)
 
-The professor had not come in for the tarts. He sat on the stairs with the old lock and a box of spare wheels from the workshop, and he was putting one after the other on the left. After $6213$ came $16213$, then $216213$. Each new wheel had one right digit, and the old ones never moved. When the box was empty he had nine, and he asked whether there was a second box.
+The professor had not come in for the jam. He sat on the stairs with the old lock and a box of spare wheels from the workshop, and he was putting one after the other on the left. After $6213$ came $16213$, then $216213$. Each new wheel had one right digit, and the old ones never moved. When the box was empty he had nine, and he asked whether there was a second box.
 
 ![Figure 6. The lock of the professor after nine wheels. Read as a number in sevens, its square leaves 2 for as many wheels as there are.](figs/06-en.svg)
 
-A row of digits that ends on the right and goes on to the left without end is a number of a new kind, a **7-adic number**. Its square is $2$, on all wheels at once. No fraction can do that.
+A row of digits that ends on the right and goes on to the left without end is a number of a new kind, a **7-adic number**. Its square is $2$, on all wheels at once. No fraction $r/s$ can do that. If $r^2=2s^2$, the factor $2$ would be in the left side an even number of times and in the right side an odd number of times.
 
 ::: {.verse}
 **One More Wheel**
 
-| He put a wheel on at the left,
+| He put a wheel on at the side,
 |     And then another one.
-| The workshop was of wheels bereft,
-|     And still he was not done.
+| The box was empty, and he sighed,
+|     For he was far from done.
 |
 | The right-hand wheels all kept their place,
 |     The left-hand ones came new.
@@ -129,7 +137,7 @@ For a lock with a thousand wheels he would have to take a thousand steps. Alice 
 >
 > **Without strips.** If $p$ divides $f'(a)$, all $p$ lifts are roots when $f(a)\equiv0\pmod{p^{k+1}}$, and otherwise none is.
 
-How to read the signs: $f'(a)$ is said "f prime of a" and is the number of the strips. For $x^2$ it is $2a$, for $x^3$ it is $3a^2$, for $x^m$ it is $m\,a^{m-1}$, a fixed number has $0$, and for a sum one adds. In Analysis the same rule is called the derivative. The power $p^k$ is the product of $k$ factors $p$.
+How to read the signs: $f'(a)$ is said "f prime of a" and says how many times $p^kt$ the strips contain together. For $x^2$ it is $2a$, for $x^3$ it is $3a^2$, for $x^m$ it is $m\,a^{m-1}$, a fixed number has $0$, and for a sum one adds. In Analysis the same rule is called the derivative. The power $p^k$ is the product of $k$ factors $p$.
 
 ## Alice's notebook
 
@@ -153,6 +161,6 @@ How to read the signs: $f'(a)$ is said "f prime of a" and is the number of the s
 
 ## History notes
 
-**A book in a second-hand shop.** Kurt Hensel came to his new numbers in 1897, by way of a method that Weierstrass had for functions: he wrote numbers as endless rows of powers of a prime. In 1913 he published a book on number theory. A student named Helmut Hasse found a copy at an antiquarian's in Göttingen, bought it, and was so taken by it that he moved to Marburg in 1920 to study with its author. In October of that year he found out when certain equations with squares have fractions as answers: exactly when they have answers among all of Hensel's numbers and among the real ones. So he asked each lock by itself, and then knew about the fractions.
+**A book in a second-hand shop.** Kurt Hensel came to his new numbers in 1897, by way of a method that Weierstrass had for functions: he wrote numbers as endless rows of powers of a prime. In 1913 he published a book on number theory. A student named Helmut Hasse found a copy at an antiquarian's in Göttingen, bought it, and was so taken by it that he moved to Marburg in 1920 to study with its author. In October of that year he found out when certain equations with squares have fractions as answers: exactly when they have answers among all of Hensel's numbers and among the real ones. So one can look at each prime by itself, and at the real numbers, and then one knows about the fractions.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Kurt Hensel" and "Helmut Hasse", MacTutor History of Mathematics Archive.*

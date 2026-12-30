@@ -12,14 +12,14 @@ def wheel(s, x, y, w, h, digit, colour=SAND, words=INK, size=26):
 
 
 TEXT = {
-    'en': dict(t1='Seven numbers that end in 3', number='number', square='leaves at 49', t2='Two strips and a corner', zero='multiple of 49', strip='strip', t3='Two ways to open the lock', wheels='wheels',
+    'en': dict(t1='Seven numbers that end in 3', number='number', square='leaves at 49', t2='Two strips and a corner', zero='multiple of 49', strip='strip', t3='Two ways to open the lock', wheels='wheels set',
                t4='The answers of the question about the cake', chairs='{} chairs', none='no child', t6='The lock of the professor', more='and on', old='the four wheels of the pantry',
-               t5='The road of this tale', road=[('A lock of 2401', 'wheel by wheel'), ('Lift from 7 to 49', 'one of seven is right'), ('Two strips', 'the corner falls away'), ('No strips', 'all children or none'),
-                                                 ('The tray', '1000 = 8 · 125'), ('No last wheel', 'a 7-adic number')]),
-    'vi': dict(t1='Bảy số có chữ số cuối là 3', number='số', square='dư khi chia 49', t2='Hai dải và một góc', zero='bội của 49', strip='dải', t3='Hai cách mở ổ khóa', wheels='số vòng',
-               t4='Các nghiệm của câu hỏi chia bánh', chairs='{} ghế', none='không con', t6='Ổ khóa của giáo sư', more='còn nữa', old='bốn vòng của kho thức ăn',
-               t5='Con đường của truyện này', road=[('Ổ khóa 2401 số', 'vặn từng vòng một'), ('Nâng từ 7 lên 49', 'trong bảy số đúng một'), ('Hai dải', 'góc bỏ đi được'), ('Không có dải', 'đủ con hoặc không con'),
-                                                    ('Khay bánh', '1000 = 8 · 125'), ('Không vòng cuối', 'số 7-adic')]),
+               t5='The road of this tale', road=[('A lock of 2401', 'wheel by wheel'), ('Lift from 7 to 49', 'one of seven is right'), ('Two strips', 'the corner falls away'), ('Strips of width 0', 'all children or none'),
+                                                 ('The bill', '1000 = 8 · 125'), ('No last wheel', 'a 7-adic number')]),
+    'vi': dict(t1='Bảy số có chữ số cuối là 3', number='số', square='dư khi chia 49', t2='Hai dải và một góc', zero='bội của 49', strip='dải', t3='Hai cách mở ổ khóa', wheels='số vòng đã đúng',
+               t4='Các nghiệm của câu hỏi chia bánh', chairs='{} ghế', none='không có con', t6='Ổ khóa của giáo sư', more='còn nữa', old='bốn vòng của kho thức ăn',
+               t5='Con đường của truyện này', road=[('Ổ khóa 2401 số', 'vặn từng vòng một'), ('Nâng từ 7 lên 49', 'trong bảy số đúng một'), ('Hai dải', 'góc bỏ đi được'), ('Dải rộng bằng 0', 'đủ con hoặc không có con'),
+                                                    ('Tờ hóa đơn', '1000 = 8 · 125'), ('Không có vòng cuối', 'số 7-adic')]),
 }
 
 
@@ -46,11 +46,10 @@ def draw(lang, t, num):
     s.rect(x0 + a, y0, b, a, ORANGE, INK, 2, opacity=.3)
     s.rect(x0, y0 + a, a, b, ORANGE, INK, 2, opacity=.3)
     s.rect(x0 + a, y0 + a, b, b, '#fff', GREY, 2)
-    s.line(x0 + a, y0 + a, x0 + a + b, y0 + a + b, GREY, 1.4, '5 5')
     s.text(x0 + a / 2, y0 + a / 2 + 7, '9', bold=True, size=20)
     s.text(x0 + a + b / 2, y0 + a / 2 + 7, '3 · 7t', bold=True, size=20)
     s.text(x0 + a / 2, y0 + a + b / 2 + 7, '3 · 7t', bold=True, size=20)
-    s.text(x0 + a + b * .68, y0 + a + b * .36, '49t²', bold=True, size=20)
+    s.text(x0 + a + b / 2, y0 + a + b / 2 + 7, '49t²', bold=True, size=20)
     s.text(x0 + a / 2, y0 - 10, '3')
     s.text(x0 + a + b / 2, y0 - 10, '7t')
     s.text(x0 - 14, y0 + a / 2 + 6, '3', at='end')
