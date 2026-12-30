@@ -5,19 +5,19 @@ quote: "Tôi bận lắm. Cái gì tôi cũng đọc nửa đầu, còn nửa sa
 by: "Người anh cả, trong một bức thư mà chính anh cũng chưa đọc hết"
 ---
 
-Người anh cả đẩy một chiếc xe cút kít lên đồi, và trên xe toàn là giấy. Mười một ngày liền anh ngồi trong phòng, không hay biết gì về ngọn tháp lẫn bánh xe. Anh thử cạnh thửa ruộng nhỏ bằng $1$ trên tờ thứ nhất, bằng $2$ trên tờ thứ hai, cứ thế mãi, và đến tờ $3805$ thì tìm ra. Thửa ruộng lớn phải dài $29\,718$ mét. Anh xin nhận phần thừa kế và xin một bữa ăn.
+Người anh cả đẩy một chiếc xe cút kít lên đồi, và trên xe toàn là giấy. Anh vốn không tin gì mấy vào tháp với bánh xe, và suốt mười một ngày, cứ lúc nào không ai cần đến là anh lại vào phòng ngồi tính. Anh thử cạnh thửa ruộng nhỏ bằng $1$ trên tờ thứ nhất, bằng $2$ trên tờ thứ hai, cứ thế mãi, và đến tờ $3805$ thì tìm ra. Thửa ruộng lớn phải dài $29\,718$ mét. Anh xin nhận phần thừa kế và xin một bữa ăn.
 
 Bà công chứng viên tính: một bên là $29\,718^2=883\,159\,524$, bên kia là $61\cdot3805^2=883\,159\,525$. Rồi bà đọc to bản di chúc, hai lần. Thửa ruộng lớn phải rộng hơn một mét vuông. Thửa của anh lại hẹp hơn một mét vuông. Anh chỉ đọc di chúc có một lần, mà lại đọc vội.
 
 ![Hình 1. Cũng chênh lệch ấy với hai thửa ruộng nhỏ. Bên trái thừa một mét vuông, bên phải thiếu một.](figs/01-vi.svg)
 
-Anh không cho đó là chuyện quan trọng. Thêm một hay bớt một thì cũng thế, anh nói, cứ đặt cái mét vuông ấy sang phía bên kia hàng rào là được. Oliver đồng tình. Nếu thừa một lúc nào cũng có đáp số thì thiếu một chắc cũng vậy. Có đúng thế không? Và một xe đầy những phép tính đúng mà trả lời nhầm câu hỏi thì chỉ để nhóm bếp thôi sao?
+Anh không cho đó là chuyện quan trọng. Thừa một hay thiếu một thì cũng thế, anh nói. Oliver đồng tình. Nếu thừa một lúc nào cũng có đáp số thì thiếu một chắc cũng vậy. Có đúng thế không? Và một xe đầy những phép tính đúng mà trả lời nhầm câu hỏi thì chỉ để nhóm bếp thôi sao?
 
 ## Ba thửa ruộng nói không
 
-Nói theo cách của chúng ta, người anh cả đã tìm được một cặp có độ lệch $-1$. Phương trình của anh là $x^2-dy^2=-1$, gọi là **phương trình Pell âm**.
+Nói theo cách của ta, người anh cả đã tìm được một cặp có độ lệch $-1$. Phương trình của anh là $x^2-dy^2=-1$, gọi là **phương trình Pell âm**, có sách gọi là phương trình Pell loại II.
 
-Alice muốn thử với ít ruộng hơn. Với hai thửa thì được ngay: $1-2=-1$ và $49-50=-1$. Với ba thửa, cô thử cạnh nhỏ từ $1$ đến $20$ mà không thấy gì. Cô có thể bảo người anh cả mang thêm giấy về phòng. Nhưng cô lại hỏi: nếu chia hình vuông lớn thành từng nhóm ba mét vuông thì còn dư bao nhiêu?
+Alice muốn thử với ít ruộng hơn. Với hai thửa thì được ngay: $1-2=-1$ và $49-50=-1$. Với ba thửa, cô thử cạnh nhỏ từ $1$ đến $20$ mà không thấy gì. Thế là cô hỏi: nếu chia hình vuông lớn thành từng nhóm ba mét vuông thì còn dư bao nhiêu?
 
 Độ lệch $-1$ nghĩa là $x^2+1=3y^2$. Vậy $x^2+1$ phải là bội của $3$. Mà số nguyên nào cũng hoặc là bội của $3$, hoặc hơn một bội của $3$ một đơn vị, hoặc hơn hai đơn vị. Chỉ có ba trường hợp, không có trường hợp thứ tư:
 
@@ -27,21 +27,21 @@ Alice muốn thử với ít ruộng hơn. Với hai thửa thì được ngay: 
 | 1 | 1 | 2 |
 | 2 | 1 | 2 |
 
-Cột cuối cần có một số $0$ mà không có. Vậy không thửa ruộng lớn nào vừa cả, dài $20$ mét cũng không, dài một trăm triệu mét cũng không. Ba dòng ngắn làm được điều mà không xe giấy nào làm nổi, vì mọi số $x$ đều nằm trong ba dòng ấy.
+Cột cuối cần có một số $0$ mà không có. Vậy không thửa ruộng lớn nào vừa cả, dài $20$ mét cũng không, dài một trăm triệu mét cũng không. Mọi số $x$ đều nằm trong ba dòng ấy.
 
 Cũng ba dòng ấy cấm luôn $6$, $15$ và mọi bội của $3$, vì khi đó $x^2+1$ lại phải là bội của $3$. Số $4$ cũng tương tự. Số chính phương chia $4$ dư $0$ hoặc $1$, mà ta lại cần dư $3$. Nhưng với $5$ thì không cấm được: $2^2+1=5$.
 
 ![Hình 2. Màu xanh là các số dư mà số chính phương có thể để lại. Khung cam là số dư ta cần. Với 3, 4 và 7, khung ấy trống.](figs/02-vi.svg)
 
-Những số nguyên tố nào thì cấm? Một truyện trước về số dư của các bình phương đã cho biết: $-1$ là số dư của một bình phương khi chia cho số nguyên tố lẻ nào chia $4$ dư $1$, và không bao giờ như thế với số nguyên tố chia $4$ dư $3$. Vậy một số thửa ruộng là **bị cấm** nếu nó chia hết cho $4$, hoặc chia hết cho một số nguyên tố chia $4$ dư $3$ như $3$, $7$, $11$ hay $19$. Với những số ấy, câu hỏi đã xong hẳn.
+Những số nguyên tố nào thì cấm? Phải hỏi: với số nguyên tố $p$ nào thì có một bình phương $x^2$ sao cho $x^2+1$ chia hết cho $p$? Khi ấy $x^2$ kém một bội của $p$ đúng một đơn vị, và người ta nói nó chia $p$ dư $-1$. Với $5$ thì đó là $4$, với $13$ thì đó là $12=25-13$. Một truyện trước về số dư của các bình phương đã cho biết: số nguyên tố nào chia $4$ dư $1$ cũng có một bình phương như thế, còn số nguyên tố chia $4$ dư $3$ thì không bao giờ có. Vậy ta gọi $d$ là số **bị cấm** nếu nó chia hết cho $4$, hoặc chia hết cho một số nguyên tố chia $4$ dư $3$ như $3$, $7$, $11$ hay $19$. Với những số ấy, câu hỏi đã xong hẳn.
 
-Còn với thừa một thì không có cái cớ nào như vậy. Cặp $(1;\ 0)$ lúc nào cũng thỏa mãn phương trình ấy, nên không số dư nào phản đối được. Đó là chỗ khác nhau mà người anh cả coi là chuyện vặt.
+Còn với thừa một thì không có cái cớ nào như vậy. Cặp $(1;\ 0)$ lúc nào cũng thỏa mãn phương trình ấy, nên không số dư nào phản đối được.
 
 ## Không ai phản đối chưa phải là được
 
 Alice kẻ một cái bảng ghi các số đến $100$. Cô gạch các số chính phương và các số bị cấm, còn lại hai mươi mốt số. Oliver nói không có gì phản đối chúng, vậy là được. Cậu bắt đầu đi tìm các cặp, và tìm được cho $2$, cho $5$, cho $10$, cho $13$. Đến số $34$ thì cậu không tìm ra, mà trời đã tối.
 
-![Hình 3. Các số đến 100. Màu cam: có đáp số thiếu một. Trắng có gạch chéo: bị số dư cấm. Xám: số chính phương. Riêng số 34 có khung đậm.](figs/03-vi.svg)
+![Hình 3. Các số đến 100. Màu cam: có đáp số thiếu một. Trắng có gạch chéo: bị số dư cấm. Xám: số chính phương. Riêng số 34 màu xanh, có khung đậm.](figs/03-vi.svg)
 
 Ta có thể hỏi ngọn tháp. Ở cuối mỗi vòng, độ lệch là $1$ hoặc $-1$, và chỉ ở những chỗ ấy mới có. Mà từ tầng này sang tầng kế, độ lệch trên ngọn tháp lại đổi dấu, bắt đầu từ phía âm. Vậy tất cả là do số tầng của một vòng:
 
@@ -49,7 +49,7 @@ Ta có thể hỏi ngọn tháp. Ở cuối mỗi vòng, độ lệch là $1$ ho
 
 Với $29$, một vòng có năm tầng. Âm, dương, âm, dương, âm: tầng thứ năm ở phía âm, và ở đó là $-1$ với cặp $(70;\ 13)$. Với $34$, một vòng có bốn tầng. Tầng thứ tư ở phía dương, tầng thứ tám và thứ mười hai cũng vậy. Vòng nào cũng kết thúc ở phía dương. Mà ngọn tháp cho thấy mọi đáp số của $1$ và của $-1$, nên với $34$ thì không có đáp số nào.
 
-Vậy đây là câu trả lời đầy đủ. **Có đáp số với độ lệch $-1$ khi và chỉ khi độ dài của vòng là số lẻ.** Độ dài ấy chính là chu kỳ mà ta đã biết ở ngọn tháp. Phép thử số dư không nhìn thấy điều này. Nó là một ông quan tòa nhanh nhẹn, chỉ biết nói "không" chứ chẳng bao giờ dám nói "được".
+**Có đáp số với độ lệch $-1$ khi và chỉ khi độ dài của vòng là số lẻ.** Độ dài ấy chính là chu kỳ mà ta đã biết ở ngọn tháp. Thử số dư thì không thấy được điều này. Phép thử ấy chỉ biết nói "không", chẳng bao giờ nói được "có".
 
 | Ta biết gì về $d$ | Suy ra gì về độ lệch $-1$ | Ví dụ |
 |---|---|---|
@@ -57,46 +57,46 @@ Vậy đây là câu trả lời đầy đủ. **Có đáp số với độ lệ
 | Không có ước như thế, nhưng chu kỳ chẵn | Vẫn không có đáp số | 34 |
 | Chu kỳ lẻ | Có vô số đáp số | 2, 13, 29, 61 |
 
-Trong các số nguyên tố chia $4$ dư $1$ thì không số nào làm ta thất vọng. Chu kỳ của chúng luôn lẻ. $61$ là một số như vậy. Cuốn cẩm nang có chứng minh, còn ở đây ta tạm tin.
+Với các số nguyên tố chia $4$ dư $1$, chu kỳ luôn lẻ. $61$ là một số như vậy. Cuốn cẩm nang có chứng minh, còn ở đây ta tạm tin.
 
 ::: {.verse}
 **Thiếu một**
 
-| "Thêm một, bớt một, khác gì?"
-| Anh cả vừa nói vừa đi đẩy xe.
+| "Thừa hay thiếu một, khác gì?"
+| Anh vừa lớn tiếng vừa đi đẩy xe.
 | Bà rằng: "Đọc lại mà nghe,
-| Ba thửa thì chịu, chẳng hề có đâu."
-| "Ba mươi bốn, thử đã lâu?"
-| "Vòng đi bốn bậc, trước sau cũng hoài."
-| "Sáu mươi mốt, tính chẳng sai?"
-| "Đúng, mà lại đúng cho bài khác cơ."
-| "Mười hôm lẻ một, ai ngờ!"
-| "Đọc thêm lần nữa, bây giờ đã xong."
+| Ruộng ba thửa ấy chẳng hề có đâu."
+|
+| Anh nài: "Thử nữa thật lâu!"
+| "Ba mươi bốn cũng trước sau không thành."
+| "Sáu mươi mốt?" "Tính đúng rành,
+| Nhưng đâu phải số ông dành trong thư."
+|
+| "Mười ngày lẻ một, mệt nhừ!"
+| "Một đêm học đọc, từ từ là xong."
 :::
 
 ## Tờ giấy nhầm đáng giá bao nhiêu
 
-Chính người cháu thứ hai đã kịp rút một tờ trong xe trước khi cái bếp nuốt mất. Anh bình phương cặp số ấy. Các độ lệch nhân với nhau, mà $(-1)\cdot(-1)=1$:
+May mà người cháu thứ hai kịp rút một tờ trước khi cả xe vào bếp. Anh bình phương cặp số ấy. Các độ lệch nhân với nhau, mà $(-1)\cdot(-1)=1$:
 
 $$(29\,718+3805\sqrt{61})^2=1\,766\,319\,049+226\,153\,980\sqrt{61}$$
 
 Con số khổng lồ hiện ra sau đúng một phép nhân. Cặp nào thiếu một cũng cho ta một cặp thừa một. Còn đường ngược lại thì đóng, với $34$ và với phần lớn các số khác.
 
-Hơn nữa, đó còn là số nhỏ nhất trong các đáp số thừa một. Gọi $\eta$ là số đứng sau cặp nhỏ nhất có độ lệch $-1$, và $\varepsilon$ là hạt giống của độ lệch $1$. Trước hết, $\eta$ nhỏ hơn $\varepsilon$. Nếu không, ta chia nó cho $\varepsilon$ và được một cặp nhỏ hơn cũng có độ lệch $-1$. Vậy $\eta^2$ nhỏ hơn $\varepsilon^2$. Nhưng $\eta^2$ có độ lệch $1$, nên là một lũy thừa của $\varepsilon$, mà dưới $\varepsilon^2$ thì chỉ có chính $\varepsilon$.
+Hơn nữa, đó còn là số nhỏ nhất trong các đáp số thừa một. Gọi $\eta$ là số đứng sau cặp nhỏ nhất có độ lệch $-1$, và $\varepsilon$ là hạt giống của độ lệch $1$. Hai chữ ấy đọc là ê-ta và ép-xi-lon. Trước hết, $\eta$ nhỏ hơn $\varepsilon$. Nếu không, ta chia $\eta$ cho $\varepsilon$. Kết quả $\gamma$, đọc là gam-ma, lớn hơn $1$ và có độ lệch $-1$, nên hình trong gương của nó là $-1/\gamma$, nằm giữa $-1$ và $0$. Tổng và hiệu của hai số đều lớn hơn $0$. Vậy $\gamma$ thuộc về một cặp có $x$ và $y$ lớn hơn $0$, và cặp ấy lại nhỏ hơn cặp nhỏ nhất. Điều đó không thể có. Vậy $\eta^2$ nhỏ hơn $\varepsilon^2$. Nhưng $\eta^2$ có độ lệch $1$, nên là một lũy thừa của $\varepsilon$, mà dưới $\varepsilon^2$ thì chỉ có chính $\varepsilon$.
 
 ![Hình 5. Cây thước của số 61. Đáp số thiếu một đứng đúng giữa hai đáp số thừa một.](figs/05-vi.svg)
 
-Nhờ thế ta cũng hiểu thêm về cỡ của con số khổng lồ. $1\,766\,319\,049$ dài như vậy vì nó sinh ra từ một phép bình phương. Số của người anh cả có năm chữ số, chỉ dài bằng một nửa.
+Vậy số khổng lồ $1\,766\,319\,049$ sinh ra từ một phép bình phương, còn số của người anh cả có năm chữ số, chỉ dài bằng một nửa.
 
 ## Bảy mét vuông và hai gia đình
 
 Người em út không cần thừa một mét vuông. Anh cần thừa bảy, để làm cái chuồng chó, và anh chỉ có hai thửa ruộng nhỏ. Vậy anh phải giải $x^2-2y^2=7$.
 
-Anh tìm ra $(3;\ 1)$ rất nhanh, vì $9-2=7$. Hạt giống cho hai thửa ruộng là $(3;\ 2)$, ứng với số $3+2\sqrt2$ và độ lệch $1$. Cưới một đáp số với hạt giống thì độ lệch không đổi, vì $7\cdot1=7$. Vậy từ $(3;\ 1)$ sinh ra cả một gia đình: trước là $(13;\ 9)$, rồi $(75;\ 53)$. Anh tưởng thế là hết. Lần trước một hạt giống đã đủ cho cả ngọn đồi kia mà.
+Anh tìm ra $(3;\ 1)$ rất nhanh, vì $9-2=7$. Hạt giống cho hai thửa ruộng là $(3;\ 2)$, ứng với số $3+2\sqrt2$ và độ lệch $1$. Cưới một đáp số với hạt giống thì độ lệch không đổi, vì $7\cdot1=7$. Vậy từ $(3;\ 1)$ sinh ra cả một gia đình: trước là $(13;\ 9)$, rồi $(75;\ 53)$. Anh tưởng thế là hết. Nhưng bà công chứng viên vốn hay nhìn lại lần thứ hai, và bà chỉ vào $(5;\ 3)$. $25-18=7$. Đó là một đáp số, mà không có trong gia đình kia. Nó có gia đình riêng, gồm $(27;\ 19)$ và $(157;\ 111)$. Còn bao nhiêu gia đình nữa?
 
-Nhưng bà công chứng viên vốn hay nhìn lại lần thứ hai, và bà chỉ vào $(5;\ 3)$. $25-18=7$. Đó là một đáp số, mà không có trong gia đình kia. Nó có gia đình riêng, gồm $(27;\ 19)$ và $(157;\ 111)$. Còn bao nhiêu gia đình nữa?
-
-Ta làm như đã làm với người lạ. Ta chia cho hạt giống, mỗi lần nhỏ đi $5{,}83$ lần, đến khi số ấy lọt vào một cửa sổ rộng đúng một bước. Lần này cho cửa sổ bắt đầu ở $\sqrt7$, khoảng $2{,}65$, và kết thúc ở $15{,}42$. Mỗi gia đình có đúng một thành viên trong cửa sổ, vì chỉ bước một bước sang trái hay sang phải là ra ngoài. Bây giờ ta nhìn vào trong. Các số $x+y\sqrt2$ ở đó ít nhất bằng $\sqrt7$, nên hình trong gương $x-y\sqrt2$, tức là $7$ chia cho chúng, nằm giữa $0$ và $\sqrt7$. Hiệu của hai số là $2y\sqrt2$. Hiệu ấy không âm và nhỏ hơn $15{,}42$. Vậy $y$ nhiều nhất là $5$. Ta thử được hết:
+Ta làm như đã làm với người lạ. Ta chia cho hạt giống, mỗi lần nhỏ đi $5{,}83$ lần, đến khi số ấy lọt vào một cửa sổ rộng đúng một bước. Lần này cho cửa sổ bắt đầu ở $\sqrt7$, khoảng $2{,}65$, và kết thúc ở $15{,}42$. Mép phải của nó gấp $5{,}83$ lần mép trái. Một gia đình đi từ bên phải sang bằng những bước như thế thì không thể nhảy qua cửa sổ, cũng không thể đặt chân vào đó hai lần. Vậy mỗi gia đình có đúng một thành viên trong cửa sổ. Bây giờ ta nhìn vào trong. Các số $x+y\sqrt2$ ở đó ít nhất bằng $\sqrt7$, nên hình trong gương $x-y\sqrt2$, tức là $7$ chia cho chúng, nằm giữa $0$ và $\sqrt7$. Hiệu của hai số là $2y\sqrt2$, khoảng $2{,}83\,y$. Hiệu ấy không âm và nhỏ hơn $15{,}42$. Mà $15{,}42/2{,}83$ vào khoảng $5{,}45$, nên $y$ nhiều nhất là $5$. Ta thử được hết:
 
 | $y$ | 0 | 1 | 2 | 3 | 4 | 5 |
 |---|---:|---:|---:|---:|---:|---:|
@@ -106,13 +106,13 @@ Có hai số chính phương, vậy có hai gia đình, và không có gia đìn
 
 ![Hình 6. Mọi đáp số của phương trình có số 7 trên cây thước. Mỗi gia đình có một thành viên trong cửa sổ.](figs/06-vi.svg)
 
-Đặt số nào vào vế phải thì cũng thế. Cửa sổ là hữu hạn, nên chỉ có hữu hạn gia đình, có thể là hai, có thể là một, cũng có thể không có. Giả sử người em út xin thừa ba mét vuông thì chỉ phải thử $y=0,1,2,3$. Khi đó $3+2y^2$ là $3$, $5$, $11$, $21$, không có số chính phương nào. Cửa sổ trống nghĩa là không ở đâu có đáp số. Vậy chỉ với bốn phép tính nhỏ, ta chứng minh được rằng một thứ không hề có mặt trong vô số các số.
+Đặt số nào vào vế phải thì cũng thế. Cửa sổ là hữu hạn, nên chỉ có hữu hạn gia đình. Có thể là một, là hai hay nhiều hơn nữa, cũng có thể không có gia đình nào. Giả sử người em út xin thừa ba mét vuông thì chỉ phải thử $y=0;\ 1;\ 2;\ 3$. Khi đó $3+2y^2$ là $3$; $5$; $11$; $21$, không có số chính phương nào. Cửa sổ trống nghĩa là không ở đâu có đáp số.
 
 ## Con đường đã đi
 
 ![Hình 7. Từ một lần đọc nhầm đến mọi vế phải.](figs/07-vi.svg)
 
-Người anh cả được một bát súp. Tờ giấy đúng của anh được kẹp vào bản di chúc, có thể gọi là căn bậc hai của phần thừa kế. Còn $3804$ tờ kia thì vào bếp, và nhờ chúng mà tối ấy cả nhà ấm. Bà công chứng viên dán lên chiếc xe cút kít một mẩu giấy:
+Người anh cả được một bát súp. Tờ giấy cuối của anh được kẹp vào bản di chúc, còn $3804$ tờ kia thì vào bếp. Bà công chứng viên dán lên chiếc xe cút kít một mẩu giấy:
 
 ::: {.verse}
 **Dán trên xe cút kít**
@@ -122,10 +122,10 @@ Người anh cả được một bát súp. Tờ giấy đúng của anh đượ
 | Nó không lắc, từ từ,
 | Được hay không, chưa biết.
 |
-| Hãy đếm bậc một vòng,
-| Lẻ thì âm một đến.
+| Hãy đếm tầng một vòng,
+| Lẻ thì âm một hiện.
 | Bình phương lên là xong,
-| Thừa một liền xuất hiện.
+| Thừa một ra, thật tiện.
 |
 | Bảy mét cho chuồng chó,
 | Tìm trong cửa sổ thôi.
@@ -173,7 +173,7 @@ Cách đọc các ký hiệu: $\eta$, đọc là ê-ta, và $\beta$, đọc là 
 
 ## Ghi chú lịch sử
 
-**Bao nhiêu phần được?** Lấy các số $d$ mà không số dư nào phản đối. Trong đó bao nhiêu phần có đáp số cho phương trình với $-1$? Năm 1993, nhà toán học Hà Lan Peter Stevenhagen đưa ra một công thức và dự đoán vào khoảng $58$ trên một trăm. Ông không nghĩ sẽ sớm được thấy chứng minh. Năm 2022, Peter Koymans và Carlo Pagano chứng minh được. Trên cái bảng nhỏ của chúng ta thì được hai mươi trên hai mươi mốt, vậy cái bảng không cho biết chuyện gì xảy ra với các số lớn. Càng đi xa, số $34$ càng bớt lẻ loi.
+**Bao nhiêu phần được?** Lấy các số $d$ mà không số dư nào phản đối. Trong đó bao nhiêu phần có đáp số cho phương trình với $-1$? Năm 1993, nhà toán học Hà Lan Peter Stevenhagen đưa ra một công thức và dự đoán vào khoảng $58$ phần trăm. Ông không nghĩ sẽ sớm được thấy chứng minh. Năm 2022, Peter Koymans và Carlo Pagano chứng minh được. Trên cái bảng nhỏ trong truyện thì được hai mươi trên hai mươi mốt, vậy cái bảng không cho biết chuyện gì xảy ra với các số lớn.
 
 *Nguồn: J. Cepelewicz, "Mathematicians Crack a Simple but Stubborn Class of Equations", Quanta Magazine, 10/8/2022.*
 

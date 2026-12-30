@@ -16,7 +16,7 @@ TEXT = {
                        'Six boxes: one too few, ask for remainders, count the floors, square it, a window one step wide, all families.'],
                road=[('One too few', 'the miss −1'), ('Ask for remainders', 'they can only say no'), ('Count the floors', 'odd: yes, even: no'),
                      ('Square the pair', 'from −1 to +1'), ('Any right side', 'a window, one step wide'), ('All families', 'finitely many')]),
-    'vi': dict(sep='; ', many='9 = 4 + 4 + 1', few='49 = 25 + 25 − 1', left='các số dư khi chia cho', need='cần', floor='tầng', round='vòng thứ nhất', again='vòng thứ hai', small='nhỏ nhất với −1', seed='nhỏ nhất với +1',
+    'vi': dict(sep='; ', many='9 = 4 + 4 + 1', few='49 = 25 + 25 − 1', left='các số dư khi chia cho', need='số cần có', floor='tầng', round='vòng thứ nhất', again='vòng thứ hai', small='nhỏ nhất với −1', seed='nhỏ nhất với +1',
                window='cửa sổ', first='gia đình thứ nhất', second='gia đình thứ hai',
                titles=['Hình vuông 3 nhân 3 cạnh hai hình vuông 2 nhân 2 và một ô lẻ. Hình vuông 7 nhân 7 cạnh hai hình vuông 5 nhân 5, trong đó một ô bị trắng.',
                        'Năm hàng ô cho 3, 4, 5, 7 và 13. Ô cuối có khung cam. Với 5 và 13 ô ấy màu xanh, với 3, 4 và 7 thì trống.',

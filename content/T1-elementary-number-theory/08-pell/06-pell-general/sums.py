@@ -60,6 +60,7 @@ if __name__ == '__main__':
     assert small == sorted(BLUE_ONES + ORANGE_ONES)
     assert [7 + 2 * y * y for y in range(6)] == [7, 9, 15, 25, 39, 57] and WINDOW[1] / 2 / sqrt(2) < 6
     assert [3 + 2 * y * y for y in range(4)] == [3, 5, 11, 21] and STEP * sqrt(3) / 2 / sqrt(2) < 4
+    assert (5 ** 2 - 13, 2 ** 2) == (12, 4) and round(WINDOW[1], 2) == 15.42 and round(2 * sqrt(2), 2) == 2.83 and round(15.42 / 2.83, 2) == 5.45
     x, y = tower(313)[1][-1][:2]
     assert x * x - 313 * y * y == -1 and times(313, (x, y), (x, y)) == (32188120829134849, 1819380158564160)
     print('sums of 8.6 agree', WINDOW, (x, y), [round(a + b * sqrt(2), 2) for a, b in small])

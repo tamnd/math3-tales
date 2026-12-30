@@ -5,19 +5,19 @@ quote: "I am a busy man. I read the first half of everything and guess the rest.
 by: "The eldest cousin, in a letter that he had not finished reading either"
 ---
 
-The eldest cousin came up the hill with a wheelbarrow, and in the wheelbarrow was paper. He had been in his room for eleven days and had seen neither the tower nor the wheel. He had tried the side $1$ for the small fields on one sheet, the side $2$ on the next, and so on, and on sheet $3{,}805$ he had found it. The large field must be $29{,}718$ metres long. He asked for his inheritance and for something to eat.
+The eldest cousin came up the hill with a wheelbarrow, and in the wheelbarrow was paper. He had never put much trust in towers and wheels, and for eleven days he had been calculating in his room whenever nobody needed him. He had tried the side $1$ for the small fields on one sheet, the side $2$ on the next, and so on, and on sheet $3{,}805$ he had found it. The large field must be $29{,}718$ metres long. He asked for his inheritance and for something to eat.
 
 The notary calculated: $29{,}718^2=883{,}159{,}524$ on one side and $61\cdot3{,}805^2=883{,}159{,}525$ on the other. Then she read out the will, twice. The large field shall be larger by one square metre. The cousin's field was smaller by one. He had read the will only once, and quickly.
 
 ![Figure 1. The same difference with two small fields. On the left there is one square metre too many, on the right there is one too few.](figs/01-en.svg)
 
-He did not think that it mattered. One more, one less, he said, one could put the metre on the other side of the fence. Oliver agreed with him. If there is always an answer for one too many, then there will always be one for one too few. Is that so? And is a wheelbarrow of correct sums that answer the wrong question good for nothing but lighting the stove?
+He did not think that it mattered. One more or one less, he said, was all the same. Oliver agreed with him. If there is always an answer for one too many, then there will always be one for one too few. Is that so? And is a wheelbarrow of correct sums that answer the wrong question good only for the stove?
 
 ## Three fields say no
 
 In our words the cousin has found a pair with the miss $-1$. His equation is $x^2-dy^2=-1$, and it is called the **negative Pell equation**.
 
-Alice wanted to try it with fewer fields. For two it works at once: $1-2=-1$ and $49-50=-1$. For three she tried the small sides from $1$ to $20$, and nothing came. She could have sent the eldest cousin back to his room with more paper. Instead she asked what would be left over if one laid the large square out in threes.
+Alice wanted to try it with fewer fields. For two it works at once: $1-2=-1$ and $49-50=-1$. For three she tried the small sides from $1$ to $20$, and nothing came. Then she asked what would be left over if one laid the large square out in threes.
 
 The miss $-1$ means $x^2+1=3y^2$. So $x^2+1$ has to be a multiple of $3$. Now each whole number is a multiple of $3$, or one more, or two more. That makes three cases and no fourth:
 
@@ -27,21 +27,21 @@ The miss $-1$ means $x^2+1=3y^2$. So $x^2+1$ has to be a multiple of $3$. Now ea
 | 1 | 1 | 2 |
 | 2 | 1 | 2 |
 
-A $0$ would have to stand in the last column, and there is none. So no large field fits, not with $20$ metres and not with a hundred million. Three short lines have done what no wheelbarrow could do, for all $x$ are in them.
+A $0$ would have to stand in the last column, and there is none. So no large field fits, not with $20$ metres and not with a hundred million. All $x$ are in these three lines.
 
 And the same three lines forbid $6$, $15$ and each multiple of $3$, since then $x^2+1$ would again have to be a multiple of $3$. With $4$ it goes the same way. A square leaves $0$ or $1$ on division by $4$, and $3$ would be needed. With $5$ however it does not go this way: $2^2+1=5$.
 
 ![Figure 2. Blue are the remainders that a square can leave. The orange frame is the remainder that we need. For 3, 4 and 7 it is empty.](figs/02-en.svg)
 
-Which primes forbid it? An earlier tale about the remainders of squares has told us: $-1$ is the remainder of a square for each odd prime that leaves $1$ on division by $4$, and for no prime that leaves $3$. So a number of fields is **forbidden** if $4$ divides it, or a prime such as $3$, $7$, $11$ or $19$ that leaves $3$. For those numbers the question is settled for ever.
+Which primes forbid it? The question is for which primes $p$ there is a square $x^2$ such that $p$ divides $x^2+1$. Then $x^2$ is one less than a multiple of $p$, and one says that it leaves the remainder $-1$. For $5$ this is $4$, for $13$ it is $12=25-13$. An earlier tale about the remainders of squares has told us: there is such a square for each prime that leaves $1$ on division by $4$, and for no prime that leaves $3$. So a number of fields is **forbidden** if $4$ divides it, or a prime such as $3$, $7$, $11$ or $19$ that leaves $3$. For those numbers the question is settled for ever.
 
-For one too many there is no such objection. The pair $(1,\ 0)$ satisfies that equation always, so no remainder can speak against it. This is the difference that the eldest cousin had taken for a trifle.
+For one too many there is no such objection. The pair $(1,\ 0)$ satisfies that equation always, so no remainder can speak against it.
 
 ## No objection is not yet a yes
 
 Alice drew a board with the numbers up to $100$. She crossed out the squares and the forbidden ones, and twenty-one numbers were left over. Nothing speaks against them, said Oliver, so they are allowed. He began to look for the pairs, and he found one for $2$, for $5$, for $10$, for $13$. For $34$ he found none, and it grew dark.
 
-![Figure 3. The numbers up to 100. Orange: there is an answer with one too few. White with a line: forbidden by a remainder. Grey: squares. 34 stands alone in a thick frame.](figs/03-en.svg)
+![Figure 3. The numbers up to 100. Orange: there is an answer with one too few. White with a line: forbidden by a remainder. Grey: squares. 34 stands alone, blue in a thick frame.](figs/03-en.svg)
 
 One can ask the tower. At the end of each round it has the miss $1$ or $-1$, and nowhere else. And the misses in the tower change their sign from floor to floor, beginning below zero. So everything hangs on the number of floors in one round:
 
@@ -49,7 +49,7 @@ One can ask the tower. At the end of each round it has the miss $1$ or $-1$, and
 
 For $29$ a round has five floors. Below, above, below, above, below: the fifth floor is below zero, and there stands $-1$ with the pair $(70,\ 13)$. For $34$ a round has four floors. The fourth is above zero, and so is the eighth and the twelfth. Each round ends above. And since the tower shows all answers for $1$ and for $-1$, there is none for $34$.
 
-So here is the whole truth. **There is an answer with the miss $-1$ if the length of the round is odd, and in no other case.** The length of the round is the period that we know from the tower. The remainder test cannot see this. It is a quick judge who can say no and can never say yes.
+**There is an answer with the miss $-1$ if the length of the round is odd, and in no other case.** The length of the round is the period that we know from the tower. The remainder test cannot see this. It can say no, but it can never say yes.
 
 | What we find out about $d$ | What follows for the miss $-1$ | Example |
 |---|---|---|
@@ -57,7 +57,7 @@ So here is the whole truth. **There is an answer with the miss $-1$ if the lengt
 | No such divisor, but an even period | There is no answer either | 34 |
 | An odd period | There are endlessly many answers | 2, 13, 29, 61 |
 
-Among the primes that leave $1$ on division by $4$ nobody is ever disappointed. For them the period is always odd. $61$ is such a prime. The handbook has the proof, and we take it on trust.
+For the primes that leave $1$ on division by $4$ the period is always odd. $61$ is such a prime. The handbook has the proof, and we take it on trust.
 
 ::: {.verse}
 **One Too Few**
@@ -86,21 +86,19 @@ $$(29{,}718+3{,}805\sqrt{61})^2=1{,}766{,}319{,}049+226{,}153{,}980\sqrt{61}$$
 
 There was the giant, out of one multiplication. A pair for one too few always gives a pair for one too many, and the way back is closed for $34$ and for most other numbers.
 
-It is even the smallest giant that one gets. Let $\eta$ be the number behind the smallest pair with the miss $-1$, and $\varepsilon$ the seed for the miss $1$. First, $\eta$ is smaller than $\varepsilon$. Otherwise one could divide it by $\varepsilon$ and would have a smaller pair with the miss $-1$. So $\eta^2$ is smaller than $\varepsilon^2$. But $\eta^2$ has the miss $1$, so it is a power of $\varepsilon$, and below $\varepsilon^2$ there is only $\varepsilon$ itself.
+It is even the smallest giant that one gets. Let $\eta$ be the number behind the smallest pair with the miss $-1$, and $\varepsilon$ the seed for the miss $1$. These two letters are read eta and epsilon. First, $\eta$ is smaller than $\varepsilon$. Otherwise divide $\eta$ by $\varepsilon$. The result $\gamma$, gamma, is above $1$ and has the miss $-1$, so its mirror picture is $-1/\gamma$, between $-1$ and $0$. The sum of the two and their difference are both above $0$. So $\gamma$ belongs to a pair with $x$ and $y$ above $0$, and this pair would be smaller than the smallest. So $\eta^2$ is smaller than $\varepsilon^2$. But $\eta^2$ has the miss $1$, so it is a power of $\varepsilon$, and below $\varepsilon^2$ there is only $\varepsilon$ itself.
 
 ![Figure 5. The ruler for 61. The answers with one too few stand exactly half way between the answers with one too many.](figs/05-en.svg)
 
-This also tells us something about the size of the giant. $1{,}766{,}319{,}049$ is long because it is the square of something, and the cousin's number with its five digits is about half as long.
+So the giant $1{,}766{,}319{,}049$ comes from a square, and the cousin's number with its five digits is half as long.
 
-## Seven metres and two families
+## Seven square metres and two families
 
-The youngest cousin did not want one metre too many. He wanted seven, for a dog kennel, and he had only two small fields. So he needed $x^2-2y^2=7$.
+The youngest cousin did not want one square metre too many. He wanted seven, for a dog kennel, and he had only two small fields. So he needed $x^2-2y^2=7$.
 
-He found $(3,\ 1)$ quickly, for $9-2=7$. The seed for two fields is $(3,\ 2)$, with the number $3+2\sqrt2$ and the miss $1$. If one marries an answer to the seed, its miss does not change, for $7\cdot1=7$. So a whole family grows out of $(3,\ 1)$: first $(13,\ 9)$, then $(75,\ 53)$. The youngest thought that this was all. One seed had been enough for the whole hill before.
+He found $(3,\ 1)$ quickly, for $9-2=7$. The seed for two fields is $(3,\ 2)$, with the number $3+2\sqrt2$ and the miss $1$. If one marries an answer to the seed, its miss does not change, for $7\cdot1=7$. So a whole family grows out of $(3,\ 1)$: first $(13,\ 9)$, then $(75,\ 53)$. The youngest thought that this was all. But the notary, who likes to look twice, pointed to $(5,\ 3)$. $25-18=7$. It is an answer, and it is not in the family. It has a family of its own, with $(27,\ 19)$ and $(157,\ 111)$. How many more are there?
 
-But the notary, who likes to look twice, pointed to $(5,\ 3)$. $25-18=7$. It is an answer, and it is not in the family. It has a family of its own, with $(27,\ 19)$ and $(157,\ 111)$. How many more are there?
-
-We do what we did with the stranger. We divide by the seed, $5.83$ times smaller each time, until the number lies in a window that is just one step wide. This time let the window begin at $\sqrt7$, which is about $2.65$, and end at $15.42$. Each family has exactly one member in it, because one step further to the left or right leads out of it. Now we look into the window. Its numbers $x+y\sqrt2$ are at least $\sqrt7$, so the mirror picture $x-y\sqrt2$, which is $7$ divided by them, lies between $0$ and $\sqrt7$. The difference of the two is $2y\sqrt2$. It is not below $0$ and it is less than $15.42$. So $y$ is at most $5$. We can try them all:
+We do what we did with the stranger. We divide by the seed, $5.83$ times smaller each time, until the number lies in a window that is just one step wide. This time let the window begin at $\sqrt7$, which is about $2.65$, and end at $15.42$. Its end is $5.83$ times its beginning. A family that comes from the right in such steps cannot jump over the window, and it cannot step into it twice. So each family has exactly one member there. Now we look into the window. Its numbers $x+y\sqrt2$ are at least $\sqrt7$, so the mirror picture $x-y\sqrt2$, which is $7$ divided by them, lies between $0$ and $\sqrt7$. The difference of the two is $2y\sqrt2$, about $2.83\,y$. It is not below $0$ and it is less than $15.42$. Now $15.42/2.83$ is about $5.45$, so $y$ is at most $5$. We can try them all:
 
 | $y$ | 0 | 1 | 2 | 3 | 4 | 5 |
 |---|---:|---:|---:|---:|---:|---:|
@@ -110,19 +108,19 @@ There are two squares, and so there are two families, and no third one.
 
 ![Figure 6. All answers of the equation with 7 on the ruler. Each family has one member in the window.](figs/06-en.svg)
 
-It is the same for each number that one may put on the right side. The window is finite, so there are finitely many families, perhaps two, perhaps one, perhaps none. If the youngest had asked for three square metres, only $y=0,1,2,3$ would have to be tried. $3+2y^2$ is then $3$, $5$, $11$, $21$, and there is no square among them. An empty window means that there is no answer anywhere. So one can prove with four small sums that something does not exist among endlessly many numbers.
+It is the same for each number that one may put on the right side. The window is finite, so there are finitely many families. There may be one or two or many more, and there may be none. If the youngest had asked for three square metres, only $y=0,1,2,3$ would have to be tried. $3+2y^2$ is then $3$, $5$, $11$, $21$, and there is no square among them. An empty window means that there is no answer anywhere.
 
 ## The road so far
 
 ![Figure 7. From a wrong reading to all right sides.](figs/07-en.svg)
 
-The eldest cousin was given soup. His one sheet was filed with the will, as a square root of the inheritance, so to speak, and the other $3{,}804$ went into the stove, where they answered the question of the evening. The notary put a note on the wheelbarrow:
+The eldest cousin was given soup. His last sheet was filed with the will, and the other $3{,}804$ went into the stove. The notary put a note on the wheelbarrow:
 
 ::: {.verse}
 **For the Wheelbarrow**
 
-| First ask by threes, by fours, by sevens:
-| A no is a no, on earth, in heavens.
+| First ask by threes and then by fours:
+| One no, and you may shut the doors.
 | But if no number says you nay,
 | You have no yes yet, anyway.
 |
@@ -133,8 +131,8 @@ The eldest cousin was given soup. His one sheet was filed with the will, as a sq
 |
 | For seven, search the window through.
 | It's one step wide, and that will do.
-| Whoever knows who's living there
-| Knows all the families everywhere.
+| Then step by step from those in there
+| You reach the answers everywhere.
 :::
 
 While she was filing the sheet she turned the will over. Nobody had done this before, not even she. On the back there was more writing, in the old farmer's hand, and it did not speak of fields. It spoke of cows. "Is there a question," it began, "that sounds quite small and needs a giant?"
@@ -177,7 +175,7 @@ How to read the signs: $\eta$, eta, and $\beta$, beta, are again numbers of the 
 
 ## History notes
 
-**How often is the answer yes?** Take the numbers $d$ against which no remainder speaks. For what part of them does the equation with $-1$ have an answer? In 1993 Peter Stevenhagen, a Dutch mathematician, gave a formula for this and predicted about $58$ of each hundred. He did not expect to see a proof soon. It came in 2022, by Peter Koymans and Carlo Pagano. On our small board it was twenty out of twenty-one, so the board does not tell what happens among large numbers. The number $34$ is less lonely further out.
+**How often is the answer yes?** Take the numbers $d$ against which no remainder speaks. For what part of them does the equation with $-1$ have an answer? In 1993 Peter Stevenhagen, a Dutch mathematician, gave a formula for this and predicted about $58$ of each hundred. He did not expect to see a proof soon. It came in 2022, by Peter Koymans and Carlo Pagano. On our small board it was twenty out of twenty-one, so the board does not tell what happens among large numbers.
 
 *Source: J. Cepelewicz, "Mathematicians Crack a Simple but Stubborn Class of Equations", Quanta Magazine, 10 August 2022.*
 
