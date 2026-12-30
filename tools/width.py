@@ -1,7 +1,7 @@
 """A rough width, in points, of a displayed formula in the PDF.
 
 It adds up average widths of letters, signs and spaces. It was compared with the widths that LaTeX reports for
-the widest formulas of A1, G1, T1 and N1, and it was about 10 points wrong at most. The release measures the real width.
+three wide formulas of T1, and they differed by up to 15 points. The release measures the real width.
 """
 
 import re
@@ -30,7 +30,10 @@ NONE = set(
     "displaystyle textstyle left right big Big bigl bigr Bigl Bigr bigg Bigg biggl biggr Biggl Biggr limits nolimits bigm Bigm scriptstyle middle".split()
 )
 WRAP = set(
-    "mathbb mathbf mathrm mathcal mathsf mathfrak mathit text textbf operatorname overline underline hat bar vec tilde widehat widetilde dot ddot boldsymbol textit boxed phantom overbrace underbrace mathop mathscr emph".split()
+    (
+        "mathbb mathbf mathrm mathcal mathsf mathfrak mathit text textbf operatorname overline underline hat bar vec tilde widehat "
+        "widetilde dot ddot boldsymbol textit boxed phantom overbrace underbrace mathop mathscr emph"
+    ).split()
 )
 
 
