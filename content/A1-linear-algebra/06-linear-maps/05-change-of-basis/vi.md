@@ -5,7 +5,7 @@ form: 2
 
 Giáo sư Abel, nhà toán học già tối nào cũng ghé tiệm, đọc hai bản vẽ, giơ lên soi trước đèn, rồi hỏi lúc vẽ thì hai người thợ ngồi ở góc nào của xưởng.
 
-Câu hỏi thật lạ, nhưng ông Edmund trả lời được ngay, vì chính ông trả tiền mua đồ đạc cho xưởng ấy. Người thợ thứ nhất ngồi ghế, lưng tựa vào tường. Người thứ hai nằm võng mà vẽ, và cái võng mắc chéo từ góc phòng này sang góc phòng kia. Cả hai đo cùng một cánh cổng. Mỗi bản vẽ là một ma trận, giống như trên mảnh giấy nhỏ của Alice:
+Câu hỏi thật lạ, nhưng ông Edmund trả lời được ngay, vì chính ông trả tiền mua đồ đạc cho xưởng ấy. Người thợ thứ nhất ngồi ghế, lưng tựa vào tường. Người thứ hai nằm võng mà vẽ, và cái võng mắc chéo từ góc phòng này sang góc phòng kia. Cả hai đo cùng một cánh cổng. Mỗi bản vẽ là một ma trận, giống như trên mảnh giấy nhỏ của cô bé Alice:
 
 $$A=\begin{pmatrix}2&1\\1&2\end{pmatrix}\qquad\text{và}\qquad B=\begin{pmatrix}3&0\\0&1\end{pmatrix}$$
 
