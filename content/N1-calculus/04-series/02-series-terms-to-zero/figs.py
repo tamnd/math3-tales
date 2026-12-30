@@ -6,28 +6,28 @@ STONE = '#cfc9bb'
 TEXT = {
     'en': dict(
         bank='the bank', river='the river', stones='stones in the pile', metres='m over the river', three='the centre of the three', one='the centre of the fourth', all4='the centre of all four',
-        edge='edge', half='1/2', lots=['1/3 + 1/4', '1/5 to 1/8', '1/9 to 1/16'], ruler='total, metres', missing='pictures still missing', packets='packets, on the average',
-        road=[('Small steps', 'do they have a sum?'), ('Not to 0', 'there is no sum'), ('To 0', 'nothing is decided'),
-              ('Take bundles', 'one half each time'), ('No limit', 'the harmonic series'), ('Ask all blocks', "Cauchy's test")],
+        edge='edge', half='1/2', lots=['1/3 + 1/4', '1/5 to 1/8', '1/9 to 1/16'], ruler='total, metres', block='one block: from n + 1 = 9 to 2n = 16', missing='pictures still missing', packets='packets, on the average',
+        road=[('The terms', 'do they go to 0?'), ('Yes', 'nothing is decided yet'), ('The late blocks', 'are all of them small?'),
+              ('No: no sum', '1/2, 2/3, 3/4, ...'), ('Yes: a sum', '±1/2, ±1/4, ±1/8, ...'), ('No: no sum', '1, 1/2, 1/3, ...')],
         titles=['Five flat stones on a bank. Each one hangs out over the river farther than the stone below it',
                 'A curve that rises fast at first and then slowly. It passes 2, 3, 4 and 5 metres at 4, 11, 31 and 83 stones',
                 'Four stones. Three points mark the centre of the upper three, of the lowest one, and of all four',
                 'Bars of the heights 1/3 to 1/16 in three bundles, each with a grey rectangle of the area one half',
                 'A ruler with the totals for 1, 2, 4, 8, 16 and 32 stones. Each jump is at least one half',
                 'Bars that rise from 1 packet to 50 packets as fewer pictures are missing',
-                'Six boxes with arrows: small steps, not to 0, to 0, take bundles, no limit, ask all blocks']),
+                'Two questions with arrows. Do the terms go to 0? If not, there is no sum. If yes, are all late blocks small? If yes, there is a sum, and if not, there is none']),
     'vi': dict(
-        bank='bờ', river='mặt sông', stones='số phiến đá', metres='m trên mặt sông', three='trọng tâm của ba phiến', one='trọng tâm phiến thứ tư', all4='trọng tâm của cả bốn',
-        edge='mép', half='1/2', lots=['1/3 + 1/4', '1/5 đến 1/8', '1/9 đến 1/16'], ruler='tổng riêng, mét', missing='số ảnh còn thiếu', packets='số gói, tính trung bình',
-        road=[('Các bậc nhỏ dần', 'có tổng không?'), ('Không về 0', 'không có tổng'), ('Về 0', 'chưa biết được gì'),
-              ('Gom thành bó', 'bó nào cũng góp 1/2'), ('Không giới hạn', 'chuỗi điều hòa'), ('Xét mọi đoạn', 'tiêu chuẩn Cauchy')],
+        bank='bờ', river='mặt sông', stones='số phiến đá', metres='nhô ra, mét', three='trọng tâm của ba phiến', one='trọng tâm phiến thứ tư', all4='trọng tâm của cả bốn',
+        edge='mép', half='1/2', lots=['1/3 + 1/4', '1/5 đến 1/8', '1/9 đến 1/16'], ruler='tổng riêng, mét', block='một đoạn: từ n + 1 = 9 đến 2n = 16', missing='số ảnh còn thiếu', packets='số gói, tính trung bình',
+        road=[('Các số hạng', 'có tiến về 0 không?'), ('Có', 'chưa biết được gì'), ('Các đoạn về sau', 'có nhỏ hết không?'),
+              ('Không: không có tổng', '1/2, 2/3, 3/4, ...'), ('Có: có tổng', '±1/2, ±1/4, ±1/8, ...'), ('Không: không có tổng', '1, 1/2, 1/3, ...')],
         titles=['Năm phiến đá phẳng trên bờ. Phiến nào cũng nhô ra sông xa hơn phiến nằm dưới',
                 'Đường cong lúc đầu lên nhanh rồi chậm dần, qua 2, 3, 4 và 5 mét ở 4, 11, 31 và 83 phiến đá',
                 'Bốn phiến đá. Ba điểm chỉ trọng tâm của ba phiến trên, của phiến dưới cùng và của cả bốn',
                 'Các cột cao từ 1/3 đến 1/16 chia thành ba bó, mỗi bó có một hình chữ nhật xám diện tích một nửa',
                 'Một chiếc thước ghi các tổng riêng ứng với 1, 2, 4, 8, 16 và 32 phiến đá. Bước nhảy nào cũng ít nhất là một nửa',
                 'Các cột cao dần từ 1 gói đến 50 gói khi số ảnh còn thiếu giảm đi',
-                'Sáu ô nối bằng mũi tên: các bậc nhỏ dần, không về 0, về 0, gom thành bó, không giới hạn, xét mọi đoạn']),
+                'Hai câu hỏi nối bằng mũi tên. Các số hạng có tiến về 0 không? Không thì không có tổng. Có thì hỏi tiếp: các đoạn về sau có nhỏ hết không? Có thì có tổng, không thì không có tổng']),
 }
 
 
@@ -72,7 +72,7 @@ def growth(t, num):
 
 
 def balance(t, num):
-    s = Sheet(700, 270)
+    s = Sheet(700, 282)
     unit, edge, h, y = 150, 360, 30, 130
     steps = [1, 1 / 2, 1 / 3]
     out = edge
@@ -80,7 +80,7 @@ def balance(t, num):
         out += d * unit
         s.rect(out - 2 * unit, y - (i + 1) * h, 2 * unit, h, STONE, INK, 1.4, opacity=.7)
     s.rect(edge - 2 * unit, y, 2 * unit, h, SAND, INK, 2)
-    s.line(edge, 26, edge, y + 100, GREY, 1.5, '5 4')
+    s.line(edge, 26, edge, y + 108, GREY, 1.5, '5 4')
     s.dot(edge, y - 1.5 * h, BLUE, 7)
     s.text(edge + 14, y - 1.5 * h - 60, t['three'], BLUE, 'start', 15, True)
     s.line(edge + 4, y - 1.5 * h - 8, edge + 26, y - 1.5 * h - 54, BLUE, 1.4)
@@ -89,8 +89,9 @@ def balance(t, num):
     s.dot(edge - unit / 4, y + h / 2, ORANGE, 7)
     s.line(edge - unit / 4, y + h / 2, edge + 30, y + h + 46, ORANGE, 1.4)
     s.text(edge + 36, y + h + 54, t['all4'], ORANGE, 'start', 15, True)
-    s.size(edge - unit, y + 82, edge, y + 82, '1 m', gap=18)
-    s.text(edge + 8, y + 20, '1/4 m', ORANGE, 'start', 15, True)
+    s.size(edge - unit / 4, y + 62, edge, y + 62)
+    s.text(edge - unit / 8, y + 84, '1/4 m', ORANGE, size=15, bold=True)
+    s.size(edge - unit, y + 100, edge, y + 100, '1 m', gap=14)
     return s
 
 
@@ -118,13 +119,14 @@ def bundles(t, num):
 
 
 def ruler(t, num):
-    s = Sheet(700, 190)
+    s = Sheet(700, 222)
     x0, u, y = 50, 143, 110
     s.line(x0, y, x0 + 4.3 * u, y, INK, 2)
     for v in range(5):
         s.line(x0 + v * u, y - 6, x0 + v * u, y + 6, INK, 1.5)
         s.text(x0 + v * u, y + 26, v, size=15)
-    s.text(x0 + 2.15 * u, y + 56, t['ruler'], size=15)
+    s.text(x0 + 2.15 * u, y + 100, t['ruler'], size=15)
+    s.size(x0 + reach(8) * u, y + 44, x0 + reach(16) * u, y + 44, t['block'], gap=8)
     ns = [1, 2, 4, 8, 16, 32]
     for i in range(5):
         a, b = x0 + reach(ns[i]) * u, x0 + reach(ns[i + 1]) * u
@@ -155,9 +157,30 @@ def album(t, num):
     return s
 
 
+def tree(s, boxes, links, w=208, h=68, down=118, y=14):
+    """Boxes at (column, row) and arrows between them. A box with several arrows below it is a question, and each arrow is one answer."""
+    at = [(350 + c * 234, y + r * down) for c, r, *_ in boxes]
+    for (x, top), (_, _, title, line, *fill) in zip(at, boxes, strict=True):
+        s.rect(x - w / 2, top, w, h, fill[0] if fill else SAND, INK, r=9, opacity=.18 if fill else 1)
+        s.text(x, top + 29, title, bold=True)
+        s.text(x, top + 51, line, size=14)
+    for a, ends in links:
+        x, top = at[a]
+        for b in ends:
+            bx, below = at[b]
+            if below == top:
+                side = 1 if bx > x else -1
+                s.arrow(x + side * (w / 2 + 3), top + h / 2, bx - side * (w / 2 + 3), top + h / 2, INK, 2)
+                continue
+            s.line(x, top + h + 3, x, top + h + 22, INK, 2)
+            s.line(x, top + h + 22, bx, top + h + 22, INK, 2)
+            s.arrow(bx, top + h + 22, bx, below - 3, INK, 2)
+
+
 def map_(t, num):
     s = Sheet(700, 214)
-    s.road(t['road'])
+    a, b, c, d, e, g = t['road']
+    tree(s, [(-1, 0, *a), (0, 0, *b), (1, 0, *c), (-1, 1, *d, ORANGE), (0, 1, *e, BLUE), (1, 1, *g, ORANGE)], [(0, [1, 3]), (1, [2]), (2, [4, 5])])
     return s
 
 

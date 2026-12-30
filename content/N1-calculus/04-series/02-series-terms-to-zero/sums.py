@@ -54,6 +54,10 @@ if __name__ == '__main__':
     assert [f'{float(sum(bundle(k))):.3f}' for k in (1, 2, 3, 4, 5)] == ['0.500', '0.583', '0.635', '0.663', '0.678']
     assert 1 + F(18, 2) == 10 and 2 ** 18 == 262144
     assert len(str(2 ** 100)) == 31
+    # walks 1/2, 1/4, ... with any signs: a block after the n-th is shorter than 1/2**n
+    assert all(sum(F(1, 2 ** k) for k in range(n + 1, m)) < F(1, 2 ** n) for n in range(12) for m in range(n + 2, 30))
+    assert F(1, 2 ** 7) < F(1, 100) <= F(1, 2 ** 6) and F(1, 2 ** 10) < F(1, 1000) <= F(1, 2 ** 9)
+    assert all(len(bundle(k)) == 1 + sum(len(bundle(j)) for j in range(1, k)) for k in range(1, 9))
     assert 2 ** 100 * THICK / 9.46e15 > 6e12          # light years; what we can see is about 9.3e10 across
     for n in range(1, 60):
         assert block(n) >= F(1, 2)

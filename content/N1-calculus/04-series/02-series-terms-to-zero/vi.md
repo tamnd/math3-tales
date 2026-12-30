@@ -5,7 +5,7 @@ quote: "Tôi đặt một cây cầu. Tôi có đặt quả núi nào đâu."
 by: "Ông trưởng làng, sau khi đọc hóa đơn của bác Dolsemm"
 ---
 
-Bác Dolsemm bán đá theo phiến, và chưa bao giờ hỏi khách cần bao nhiêu phiến. Bác là thợ nề, người to khỏe, điềm đạm, lông mày lúc nào cũng dính bụi trắng. Đá của bác dài $2$ mét, dày $5$ xăng-ti-mét. Không vữa, cũng không đinh. Bác đặt phiến nọ lên phiến kia, để phiến trên nhô ra mặt sông, rồi đi ăn trưa. Phiến đá vẫn nằm yên đó.
+Bác Dolsemm bán đá theo phiến, và chưa bao giờ hỏi khách cần bao nhiêu phiến. Bác là một nữ thợ nề, người to khỏe, điềm đạm, lông mày lúc nào cũng dính bụi trắng. Đá của bác dài $2$ mét, dày $5$ xentimét. Không vữa, cũng không đinh. Bác đặt phiến nọ lên phiến kia, để phiến trên nhô ra mặt sông, rồi đi ăn trưa. Phiến đá vẫn nằm yên đó.
 
 Cô bé Alice và cậu Oliver đứng xem trên bờ, chỗ cây cầu xây dở. Phiến trên cùng nhô ra $1$ mét so với phiến thứ hai. Phiến thứ hai nhô ra $\frac12$ mét so với phiến thứ ba, phiến thứ ba $\frac13$, phiến thứ tư $\frac14$. Phiến mới bao giờ cũng được lót xuống dưới cùng. Còn nhấc cả chồng đá lên bằng cách nào thì bác Dolsemm bảo: tiền công ấy đã tính trong giá.
 
@@ -15,7 +15,7 @@ Bậc sau nào cũng ngắn hơn bậc trước. Vậy một chồng đá như t
 
 ## Oliver cược món tráng miệng
 
-"Chưa tới ba mét là hết cỡ," Oliver nói. Cậu có lý do hẳn hoi. Cậu quen một người bộ hành mỗi ngày đi một nửa quãng còn lại, và các chặng $\frac12+\frac14+\frac18+\cdots$ cộng lại không bao giờ quá $1$. Mấy bậc đá này cũng ngắn dần, vậy thế nào chẳng có lúc đuối sức.
+"Chưa tới ba mét là hết cỡ," Oliver nói. Cậu có lý do hẳn hoi. Cậu quen một khách bộ hành mỗi ngày đi một nửa quãng còn lại, và các chặng $\frac12+\frac14+\frac18+\cdots$ cộng lại không bao giờ quá $1$. Mấy bậc đá này cũng ngắn dần, vậy thế nào chẳng có lúc phải dừng.
 
 Cậu đem món tráng miệng ra cược. Alice ngồi cộng các bậc.
 
@@ -29,7 +29,7 @@ Cậu đem món tráng miệng ra cược. Alice ngồi cộng các bậc.
 | 31 | 4,027 |
 | 83 | 5,002 |
 
-Với $4$ phiến, chồng đá đã nhô ra hơn $2$ mét. Tức là cả phiến trên cùng nằm ngoài mặt nước, bên dưới chỉ có không khí rồi đến sông. Với $11$ phiến, Oliver mất món tráng miệng. Cậu cược luôn món của ngày mai cho mốc bốn mét, rồi món của ngày kia cho mốc năm mét.
+Với $4$ phiến, chồng đá đã nhô ra hơn $2$ mét. Tức là cả phiến trên cùng đã ra khỏi bờ, và chỉ còn mấy phiến đá kia đỡ lấy. Với $11$ phiến, Oliver mất món tráng miệng. Cậu cược luôn món của ngày mai cho mốc bốn mét, rồi món của ngày kia cho mốc năm mét.
 
 ![Hình 2. Chồng đá nhô ra bao xa, tính đến 90 phiến. Thêm được một mét thì tốn nhiều đá hơn hẳn mét trước.](figs/02-vi.svg)
 
@@ -37,9 +37,9 @@ Nhưng thua ba món tráng miệng chưa phải là một chứng minh. Đườn
 
 ## Vì sao đá không rơi?
 
-Trước hết, sao chồng đá lại không đổ? Một vật nằm yên trên mép nếu trọng tâm không vượt ra ngoài mép. Trọng tâm của một phiến đá nằm chính giữa, cách đầu phiến $1$ mét. Nên một phiến được nhô ra $1$ mét, và lúc ấy vừa vặn thăng bằng. (Khi làm thật, bác Dolsemm kéo lùi vào một đốt ngón tay.)
+Trước hết, sao chồng đá lại không đổ? Một vật nằm yên trên mép nếu trọng tâm không vượt ra ngoài mép. Trọng tâm của một phiến đá nằm chính giữa, cách đầu phiến $1$ mét. Nên một phiến được nhô ra $1$ mét, và lúc ấy vừa đủ để không đổ. (Khi làm thật, bác Dolsemm kéo lùi vào bằng bề ngang một ngón tay.)
 
-Bây giờ lấy một chồng ba phiến đang vừa vặn thăng bằng trên mép phiến thứ tư. Trọng tâm chung của ba phiến nằm đúng phía trên mép ấy. Phiến thứ tư có trọng tâm riêng, lùi vào $1$ mét. Vậy trong bốn vật nặng bằng nhau, ba vật ở khoảng cách $0$, một vật ở khoảng cách $1$. Trung bình là $\frac{0+0+0+1}4=\frac14$. Trọng tâm chung của cả bốn lùi vào $\frac14$ mét, và phiến thứ tư được nhô ra đúng chừng ấy.
+Mấy vật nặng bằng nhau thì trọng tâm chung nằm ở trung bình các vị trí. Hai đứa trẻ nặng bằng nhau ngồi bập bênh thì điểm tựa ở chính giữa hai đứa. Bây giờ lấy một chồng ba phiến vừa đủ để không đổ trên mép phiến thứ tư. Trọng tâm chung của ba phiến nằm đúng phía trên mép ấy. Phiến thứ tư có trọng tâm riêng, lùi vào $1$ mét. Ta đo mọi vị trí từ mép lùi vào. Trong bốn vật nặng bằng nhau, ba vật ở vị trí $0$, một vật ở vị trí $1$. Trung bình là $\frac{0+0+0+1}4=\frac14$. Trọng tâm chung của cả bốn lùi vào $\frac14$ mét, và phiến thứ tư được nhô ra đúng chừng ấy.
 
 ![Hình 3. Ba phiến trên có trọng tâm chung ở ngay trên mép phiến thứ tư. Trọng tâm phiến thứ tư lùi vào 1 mét. Trọng tâm của cả bốn lùi vào 1/4 mét.](figs/03-vi.svg)
 
@@ -63,60 +63,64 @@ Chuỗi này gọi là **chuỗi điều hòa**. Câu hỏi bên sông giờ th�
 | 1/9 đến 1/16 | 8 | 1/16 | 1/2 | 0,663 |
 | 1/17 đến 1/32 | 16 | 1/32 | 1/2 | 0,678 |
 
-Bậc nhỏ đi một nửa, nhưng số bậc lại gấp đôi. Bảng cứ thế kéo dài, và dòng nào cũng góp thêm nửa mét hoặc hơn. Vậy sau phiến đầu tiên và $k$ bó, ta có
+Từ dòng này sang dòng sau, bậc nhỏ nhất ngắn đi một nửa, nhưng số bậc lại gấp đôi. Bảng cứ thế kéo dài, và dòng nào cũng góp thêm nửa mét hoặc hơn. Bây giờ ta đếm đá. Phiến đầu tiên với bó thứ nhất là $2$ phiến. Thêm bó thứ hai là $4$, thêm bó thứ ba là $8$, vì bó nào cũng có số phiến bằng tất cả các phiến trước đó cộng lại. Vậy sau $k$ bó có $2^k$ phiến, và
 
 $$s_{2^k}\ge1+\frac k2 .$$
 
-Bạn cần $10$ mét ư? Lấy $18$ bó, được ít nhất $1+9=10$. Bạn muốn sang bên kia sông, hay bên kia biển? Cứ nói khoảng cách, tôi sẽ nói số bó. Không có mét nào mà chồng đá buộc phải dừng trước đó. Ta nói chuỗi điều hòa **phân kỳ**, và các tổng riêng tiến ra vô cực.
+Bạn cần $10$ mét ư? Lấy $18$ bó, được ít nhất $1+9=10$. Bạn muốn sang bên kia sông, hay bên kia biển? Cứ nói khoảng cách, tôi sẽ nói số bó. Ta nói chuỗi điều hòa **phân kỳ**, và các tổng riêng tiến ra vô cực.
 
 ::: {.verse}
 **Luật của người thợ nề**
 
-| Một viên, rồi một viên thôi,
-| Hai viên rồi bốn, tiếp rồi tám viên.
-| Bậc sau cứ ngắn liền liền,
-| Mà sao mỗi bó vẫn nguyên nửa phần?
-| Bậc tuy ngắn nửa mỗi lần,
-| Số viên gấp bội, bù phần ngắn đi.
+| Chồng này một phiến rồi hai,
+| Thêm hai, thêm bốn, đếm hoài chưa thôi.
+| Bó sau số phiến gấp đôi,
+| Bậc tuy ngắn nửa, bù rồi vừa xong.
+| Bó nào cũng nửa mét ròng,
+| Có khi còn trội, chẳng hòng kém đi.
 | Đừng xem một bậc làm gì,
-| Gom thành từng bó, có khi qua bờ.
+| Gom thành từng bó, sông thì cũng qua.
 :::
 
 ## Xa, mà chậm
 
 "Thế thì xây sang tận bờ bên kia đi ạ," Oliver nói. Bác Dolsemm viết hóa đơn. Riêng cho $10$ mét đã là $12\,367$ phiến đá, và chồng đá ấy cao khoảng $618$ mét.
 
-Các bó cũng cho biết vì sao chậm đến thế. Lần này để bậc lớn nhất đứng đầu mỗi bó: $\frac12+\frac13$ không quá $\frac22$, còn $\frac14+\frac15+\frac16+\frac17$ không quá $\frac44$. Vậy mỗi bó góp không quá $1$ mét, trong khi số phiến đá gấp đôi. Muốn vượt $100$ mét, bạn cần ít nhất $2^{100}$ phiến, một số có $31$ chữ số. Trên sông không có mét nào ngoài tầm với của chồng đá, chỉ là thế gian không đủ đá.
+Các bó cũng cho biết vì sao chậm đến thế. Lần này ta chia bó khác đi, để các bó bắt đầu bằng $\frac12$, $\frac14$, $\frac18$. Bậc đứng đầu khi ấy là bậc lớn nhất của bó: $\frac12+\frac13$ không quá $\frac22$, còn $\frac14+\frac15+\frac16+\frac17$ không quá $\frac44$. Vậy mỗi bó góp không quá $1$ mét, trong khi số phiến đá gấp đôi. Muốn vượt $100$ mét, bạn cần ít nhất $2^{100}$ phiến, một số có $31$ chữ số. Sông rộng mấy chồng đá cũng với tới, chỉ hiềm thế gian không đủ đá.
 
-Vì vậy, không bảng số nào, không máy tính nào trả lời được câu hỏi này bằng cách cộng. Sau một tỉ bậc, tổng mới khoảng $21$, trông cứ như đã đứng yên.
+Vì vậy, không bảng số nào, không máy tính nào trả lời được câu hỏi này bằng cách cộng. Sau một tỉ bậc, tổng riêng mới khoảng $21$, trông cứ như đã đứng yên.
 
 ## Bậc ngắn dần thì được việc gì?
 
 Vậy chuyện các bậc tiến về $0$ là vô ích sao? Có ích chứ, nhưng theo chiều ngược lại. Giả sử một chuỗi có tổng $S$. Khi đó các tổng riêng gần $S$ đến mức bạn đòi, và ở lại đó. Hai tổng riêng liền nhau $s_{n-1}$ và $s_n$ cùng ở gần $S$, nên chúng gần nhau. Mà hiệu của chúng chính là số hạng $a_n$. Vậy nếu có tổng thì các số hạng phải tiến về $0$.
 
-Ta được một phép thử nhanh, nhưng phép thử này chỉ biết nói "không".
+Ta được một tiêu chuẩn dùng rất nhanh, nhưng chỉ biết nói "không". Người ta gọi đó là điều kiện cần: thiếu thì chắc chắn không có tổng, đủ thì vẫn chưa biết.
 
 | Các số hạng | Có tiến về 0? | Có tổng? |
 |---|---|---|
-| $\frac12,\frac23,\frac34,\ldots,\frac n{n+1},\ldots$ | Không, chúng tiến về 1 | Không, và phép thử đã cho biết |
-| $\frac12,\frac14,\frac18,\ldots$ | Có | Có, nhưng phép thử không nói |
-| $1,\frac12,\frac13,\ldots$ | Có | Không, và phép thử chẳng hay biết |
+| $\frac12,\frac23,\frac34,\ldots,\frac n{n+1},\ldots$ | Không, chúng tiến về 1 | Không, và tiêu chuẩn đã cho biết |
+| $\frac12,\frac14,\frac18,\ldots$ | Có | Có, nhưng tiêu chuẩn không nói |
+| $1,\frac12,\frac13,\ldots$ | Có | Không, và tiêu chuẩn chẳng hay biết |
 
-Muốn có phép thử biết nói "có", phải nhìn cả một đoạn dài. Một **đoạn** gồm mọi số hạng đứng sau số hạng thứ $n$, cho đến một số hạng nào đó về sau. Cộng cả đoạn lại thì được hiệu của hai tổng riêng. Nếu chuỗi có tổng, các tổng riêng về sau đều ở gần tổng ấy, nên mọi đoạn về sau đều nhỏ, dài bao nhiêu cũng nhỏ. Bây giờ nhìn đống đá. Đoạn từ $\frac1{n+1}$ đến $\frac1{2n}$ có $n$ số hạng, số nào cũng ít nhất $\frac1{2n}$, vậy cả đoạn ít nhất là một nửa, dù bắt đầu muộn đến đâu.
+## Alice hỏi các đoạn
+
+Muốn có tiêu chuẩn biết nói "có", phải nhìn cả một đoạn dài. Một **đoạn** gồm mọi số hạng đứng sau số hạng thứ $n$, cho đến một số hạng nào đó về sau. Cộng cả đoạn lại thì được hiệu của hai tổng riêng. Nếu chuỗi có tổng, các tổng riêng về sau đều ở gần tổng ấy, nên mọi đoạn về sau đều nhỏ, dài bao nhiêu cũng nhỏ. Bây giờ nhìn đống đá. Đoạn từ $\frac1{n+1}$ đến $\frac1{2n}$ có $n$ số hạng, số nào cũng ít nhất $\frac1{2n}$, vậy cả đoạn ít nhất là một nửa, dù bắt đầu muộn đến đâu.
 
 ![Hình 5. Các tổng riêng của chuỗi điều hòa trên thước. Lần nào đoạn từ phiến n + 1 đến phiến 2n cũng dài ít nhất một nửa.](figs/05-vi.svg)
 
-Xét theo đoạn thì chuỗi điều hòa lộ ngay. Và xét theo đoạn còn nói "có" được nữa. Nếu bạn đòi nhỏ bao nhiêu cũng có một chỗ mà từ đó về sau mọi đoạn đều nhỏ hơn thế, thì các tổng riêng dồn lại sát nhau. Trục số không có lỗ hổng nào để chúng lọt xuống, nên phải có một số làm nơi chúng tìm về. Đó là **tiêu chuẩn Cauchy**. Còn chuyện trục số không có lỗ hổng là một tính chất của các số thực, ta mượn từ một chương trước.
+Vậy chuỗi điều hòa không có tổng. Mà xét theo đoạn thì còn nói "có" được nữa. Alice lấy các chặng $\frac12,\frac14,\frac18,\ldots$ rồi tung đồng xu cho từng chặng: ngửa thì đi tới, sấp thì đi lui. Đi như thế thì về đâu? Tất cả các chặng sau chặng thứ $n$ cộng lại, dấu nào cũng được, không bao giờ dài quá $\frac1{2^n}$. Bạn đòi đoạn nào cũng dưới $\frac1{100}$ ư? Sau chặng thứ bảy là được, vì $\frac1{2^7}=\frac1{128}$. Đòi dưới $\frac1{1000}$? Sau chặng thứ mười.
+
+Trả lời được một lần chưa chứng minh được gì. Bạn đòi nhỏ đến đâu, tôi cũng phải chỉ ra được một chỗ mà từ đó về sau đoạn nào cũng nhỏ hơn mức ấy. Ở đây tôi làm được, vì $\frac1{2^n}$ xuống dưới mọi số dương. Khi đó các tổng riêng dồn lại sát nhau. Trục số không có lỗ hổng nào để chúng lọt xuống, nên phải có một số làm nơi chúng tìm về. Đó là **tiêu chuẩn Cauchy**. Đồng xu sấp ngửa ra sao thì chuyến đi của Alice cũng có tổng, dù chẳng ai biết trước tổng ấy là bao nhiêu. Còn chuyện trục số không có lỗ hổng là một tính chất của các số thực, ta mượn từ một chương trước.
 
 ## Đá thì liên quan gì đến ảnh dán?
 
 Oliver sưu tập ảnh những cây cầu. Cuốn album có chỗ cho $50$ ảnh khác nhau, mỗi gói có một ảnh, ảnh nào cũng dễ gặp như nhau. Trung bình phải mua bao nhiêu gói thì đầy album?
 
-Gói đầu tiên chắc chắn được việc. Đến cuối, khi chỉ thiếu một ảnh, thì $50$ gói mới có một gói được việc, nên trung bình phải chờ $50$ gói. Khi thiếu hai ảnh thì chờ $\frac{50}2$ gói, thiếu ba thì $\frac{50}3$, và tiếp tục như thế. Cộng lại được $50\,(1+\frac12+\cdots+\frac1{50})$, khoảng $225$ gói.
+Gói đầu tiên chắc chắn được việc. Đến cuối, khi chỉ thiếu một ảnh, thì $50$ gói mới có một gói được việc. Trong một nghìn gói có chừng $20$ gói được việc, và từ gói này đến gói kia trung bình cách nhau $50$ gói. Phải chờ lâu chừng ấy. Khi thiếu hai ảnh thì chờ $\frac{50}2$ gói, thiếu ba thì $\frac{50}3$, và tiếp tục như thế. Cộng lại được $50\,(1+\frac12+\cdots+\frac1{50})$, khoảng $225$ gói.
 
 ![Hình 6. Trung bình phải chờ bao nhiêu gói khi còn thiếu chừng ấy ảnh. Các cột bằng 50 lần các bậc của chồng đá.](figs/06-vi.svg)
 
-Ở đây chuỗi điều hòa làm một việc không dính gì đến cầu. Chuỗi cho biết phải đợi bao lâu để trong nhiều thứ, thứ nào cũng đến ít nhất một lần. Và cho biết vì sao tấm ảnh cuối cùng làm sứt mẻ tình cảm với bà cô vẫn cho tiền mua ảnh. Riêng tấm ấy phải chờ $50$ gói, hơn một phần năm của tất cả.
+Ở đây chuỗi điều hòa làm một việc không dính gì đến cầu. Chuỗi cho biết phải đợi bao lâu để trong nhiều thứ, thứ nào cũng đến ít nhất một lần. Và cho biết bà cô vẫn cho tiền mua ảnh sẽ hết kiên nhẫn vào lúc nào: riêng tấm cuối cùng đã tốn $50$ gói, hơn một phần năm của tất cả.
 
 ## Con đường đã đi
 
@@ -127,17 +131,17 @@ Chiều tối, Alice viết vào mặt sau tờ hóa đơn:
 ::: {.verse}
 **Mặt sau tờ hóa đơn**
 
-| Dòng sau chẳng chịu về không,
-| Thì thôi, khỏi tính, đừng mong tổng gì.
-| Còn như cứ nhỏ dần đi,
-| Chớ mừng vội nhé, biết gì đã xong.
-| Hãy xem từng đoạn nối dòng:
-| Đoạn dài đoạn ngắn, càng trông càng gầy?
-| Đoạn nào cũng thế thì hay:
-| Tổng kia có thật, dẫu nay chưa tìm.
+| Dòng sau chẳng nhỏ về không,
+| Thì đừng ngồi cộng, viển vông chẳng thành.
+| Còn như về thật ngon lành,
+| Mới là nửa chuyện, chưa rành ra sao.
+| Đoạn sau, dài ngắn thế nào,
+| Miễn thu nhỏ hết, tổng vào tay ta.
+| Cứ còn đoạn lớn ló ra,
+| Thì đừng tìm tổng, tìm là phí công.
 :::
 
-Bác Dolsemm gài bút chì lên tai. Bác bảo phần lớn hóa đơn đâu có giống những nửa con đường, chẳng ai đọc ra được tổng chính xác. Rồi bác viết một tờ mới: dòng đầu $1$, dòng thứ hai $\frac14$, dòng thứ ba $\frac19$, cứ như thế không có dòng cuối. Không ai gọi được tên cái tổng, vậy làm sao biết tờ hóa đơn ấy có tổng?
+Bác Dolsemm gài bút chì lên tai. Bác bảo phần lớn hóa đơn đâu có dễ như chuyện đi nửa đường, chẳng ai đọc ra được tổng chính xác. Rồi bác viết một tờ mới: dòng đầu $1$, dòng thứ hai $\frac14$, dòng thứ ba $\frac19$, cứ như thế không có dòng cuối. Không ai gọi được tên cái tổng, vậy làm sao biết tờ hóa đơn ấy có tổng?
 
 ## Bí mật toán học
 
@@ -147,7 +151,7 @@ Bác Dolsemm gài bút chì lên tai. Bác bảo phần lớn hóa đơn đâu c
 >
 > **Tiêu chuẩn Cauchy.** Một chuỗi số thực hội tụ khi và chỉ khi với mọi $\varepsilon>0$ có một $N$ sao cho $\lvert a_{n+1}+a_{n+2}+\cdots+a_m\rvert<\varepsilon$ với mọi $m>n\ge N$.
 
-Ở đây $a_n$ là số hạng thứ $n$, còn $s_n$ là tổng của $n$ số hạng đầu. Trong tiêu chuẩn Cauchy, $\varepsilon$ là mức nhỏ mà bạn đòi, $N$ là chỗ tôi chỉ ra sau khi bạn đã nói. Đoạn chỉ có một số hạng cho lại đúng khẳng định đầu tiên. Thứ tự các lời ở đây rất quan trọng: chọn $N$ trước, rồi điều kiện phải đúng cho các đoạn dài ngắn bất kỳ. Trong chuỗi điều hòa, đoạn có độ dài cố định cũng tiến về $0$, chỉ những đoạn càng về sau càng dài mới không chịu nhỏ đi.
+Ở đây $a_n$ là số hạng thứ $n$, còn $s_n$ là tổng của $n$ số hạng đầu. Mũi tên $\to0$ đọc là "tiến về $0$". Trong tiêu chuẩn Cauchy, $\varepsilon$ là mức nhỏ mà bạn đòi, $N$ là chỗ tôi chỉ ra sau khi bạn đã nói. Đoạn chỉ có một số hạng cho lại đúng khẳng định đầu tiên. Thứ tự các lời ở đây rất quan trọng: chọn $N$ trước, rồi điều kiện phải đúng cho các đoạn dài ngắn bất kỳ. Trong chuỗi điều hòa, đoạn mười số hạng thì nhỏ bao nhiêu cũng được, miễn là bắt đầu đủ muộn. Nhưng đoạn từ $n+1$ đến $2n$ càng về sau càng dài, và lúc nào cũng ít nhất là một nửa.
 
 ## Sổ tay của Alice
 
@@ -170,6 +174,6 @@ Bác Dolsemm gài bút chì lên tai. Bác bảo phần lớn hóa đơn đâu c
 
 ## Ghi chú lịch sử
 
-**Một chứng minh cũ từng thất lạc.** Chứng minh bằng cách gom bó là của học giả người Pháp Nicole Oresme, có từ khoảng năm 1350. Sau đó hình như không ai biết đến nữa, mãi sau thời Trung cổ mới xuất hiện lại. Năm 1650, ở Bologna, Pietro Mengoli in một cuốn sách cho thấy chuỗi điều hòa không có tổng. Ông gom từng ba bậc một, không gom thành những bó gấp đôi. Hai thầy cô giáo người Mỹ đã góp hai mươi chứng minh vào một bài báo, và đặt chứng minh của Oresme lên đầu. Chứng minh ấy chẳng cần gì hơn những thứ Alice có trên bờ sông: số bậc gấp đôi, mà bậc nào cũng còn ít nhất một nửa.
+**Một chứng minh cũ từng thất lạc.** Chứng minh bằng cách gom bó là của học giả người Pháp Nicole Oresme, có từ khoảng năm 1350. Sau đó hình như không ai biết đến nữa, mãi sau thời Trung cổ mới xuất hiện lại. Năm 1650, ở Bologna, Pietro Mengoli in một cuốn sách cho thấy chuỗi điều hòa không có tổng. Ông gom từng ba bậc một, không gom thành những bó gấp đôi. Hai nhà giáo người Mỹ đã gom hai mươi chứng minh vào một bài báo, và đặt chứng minh của Oresme lên đầu. Chứng minh ấy chẳng cần gì hơn những thứ Alice có trên bờ sông: bó sau có số bậc gấp đôi bó trước, còn bậc nhỏ nhất thì ngắn đi một nửa.
 
 *Nguồn: S. J. Kifowit và T. A. Stamps, "The Harmonic Series Diverges Again and Again", The AMATYC Review, 2006; J. J. O'Connor và E. F. Robertson, "Pietro Mengoli", MacTutor.*

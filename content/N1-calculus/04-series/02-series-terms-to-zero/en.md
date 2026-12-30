@@ -15,7 +15,7 @@ If each step is smaller than the one above it, how far over the river can such a
 
 ## Oliver bets his dessert
 
-"It stops before three metres," said Oliver. He had good reasons. He knew a walker who walks one half of the rest each day, and the walks $\frac12+\frac14+\frac18+\cdots$ never add up to more than $1$. The steps of the stones shrink too. So they must run out of strength somewhere.
+"It stops before three metres," said Oliver. He had good reasons. He knew a walker who walks one half of the rest each day, and the walks $\frac12+\frac14+\frac18+\cdots$ never add up to more than $1$. The steps of the stones shrink too. So they must stop somewhere, he thought.
 
 He bet his dessert on it. Alice added the steps.
 
@@ -29,7 +29,7 @@ He bet his dessert on it. Alice added the steps.
 | 31 | 4.027 |
 | 83 | 5.002 |
 
-With $4$ stones the pile hangs out by more than $2$ metres. So the whole top stone is over the water, and nothing but air is under it down to the river. With $11$ stones Oliver lost his dessert. He bet the one of the next day on four metres, and then the one of the day after on five.
+With $4$ stones the pile hangs out by more than $2$ metres. So the whole top stone is over the water. No part of the bank is under it, and only the other stones hold it up. With $11$ stones Oliver lost his dessert. He bet the one of the next day on four metres, and then the one of the day after on five.
 
 ![Figure 2. How far the pile hangs out, up to 90 stones. Each metre costs many more stones than the metre before.](figs/02-en.svg)
 
@@ -39,7 +39,7 @@ But three lost desserts are not a proof. The curve becomes flatter and flatter, 
 
 First, why does the pile not fall? A thing stays on an edge if its centre of weight is not beyond the edge. For one stone the centre is in the middle, $1$ metre from its end. So one stone may hang out by $1$ metre, and then it is just balanced. (In practice Dolsemm pulls it back by the width of a finger.)
 
-Now take a pile of three stones that is just balanced on the edge of a fourth. The common centre of the three lies exactly above this edge. The fourth stone has its own centre $1$ metre behind the edge. So of four equal weights, three are at distance $0$ and one is at distance $1$. The mean is $\frac{0+0+0+1}4=\frac14$. The common centre of all four lies $\frac14$ metre behind the edge, and the fourth stone may hang out by just that much.
+If several things have the same weight, their common centre is the mean of their places. Two equal children on a seesaw balance in the middle between them. Now take a pile of three stones that is just balanced on the edge of a fourth. The common centre of the three lies exactly above this edge. The fourth stone has its own centre $1$ metre behind the edge. Measure all the places from the edge backwards. Of four equal weights, three are at $0$ and one is at $1$. The mean is $\frac{0+0+0+1}4=\frac14$. The common centre of all four lies $\frac14$ metre behind the edge, and the fourth stone may hang out by just that much.
 
 ![Figure 3. Three stones have their common centre above the edge of the fourth. The centre of the fourth is 1 metre behind it. The centre of all four is 1/4 metre behind it.](figs/03-en.svg)
 
@@ -63,11 +63,11 @@ Do not look at one step. Look at a bundle of steps, and let each bundle have twi
 | 1/9 to 1/16 | 8 | 1/16 | 1/2 | 0.663 |
 | 1/17 to 1/32 | 16 | 1/32 | 1/2 | 0.678 |
 
-The steps are half as large, but there are twice as many of them. The table goes on in the same way for ever, and each line brings one half metre or more. So after the first stone and $k$ bundles we have
+From one line to the next the smallest step is half as large, but there are twice as many steps. The table goes on in the same way for ever, and each line brings one half metre or more. Now count the stones. The first stone and the first bundle are $2$ stones. The second bundle makes $4$ of them, the third makes $8$, for each bundle has as many stones as all that came before it. After $k$ bundles there are $2^k$ stones, and
 
 $$s_{2^k}\ge1+\frac k2 .$$
 
-You want $10$ metres? Take $18$ bundles, and you have at least $1+9=10$. You want to cross the river, or the sea? Name the distance, and I name the number of bundles. There is no metre before which the pile must stop. We say that the harmonic series **diverges**, and that its totals go to infinity.
+You want $10$ metres? Take $18$ bundles, and you have at least $1+9=10$. You want to cross the river, or the sea? Name the distance, and I name the number of bundles. We say that the harmonic series **diverges**, and that its totals go to infinity.
 
 ::: {.verse}
 **The Mason's Rule**
@@ -78,16 +78,16 @@ You want $10$ metres? Take $18$ bundles, and you have at least $1+9=10$. You wan
 | Each lot puts one half on the bill.
 |
 | "They shrink!" the thrifty mayor cries.
-| They do. Each stone is half the size
-| In what it brings. But look, my friend:
-| The lots have twice the stones to send.
+| Each lot has steps of half the size
+| And twice as many as before,
+| And so it brings one half, or more.
 :::
 
 ## Far, and slow
 
 "Then build it to the other bank," said Oliver. Dolsemm wrote the bill. For $10$ metres it had $12{,}367$ stones, and that pile is about $618$ metres high.
 
-The bundles also tell why it is so slow. Begin each bundle with its largest step: $\frac12+\frac13$ is at most $\frac22$, and $\frac14+\frac15+\frac16+\frac17$ is at most $\frac44$. So a bundle never brings more than $1$ metre, while the number of stones doubles. To pass $100$ metres you need at least $2^{100}$ stones, a number with $31$ digits. The river has no metre that the pile cannot reach, but the world has not enough stones.
+The bundles also tell why it is so slow. For this, cut the steps in another way, so that the bundles begin with $\frac12$, $\frac14$, $\frac18$. Now the first step of each bundle is its largest: $\frac12+\frac13$ is at most $\frac22$, and $\frac14+\frac15+\frac16+\frac17$ is at most $\frac44$. So a bundle never brings more than $1$ metre, while the number of stones doubles. To pass $100$ metres you need at least $2^{100}$ stones, a number with $31$ digits. The pile can cross each river, but the world has not enough stones.
 
 This is why no table and no computer can decide the question by adding. After a billion steps the total is only about $21$, and it looks as if it had come to rest.
 
@@ -103,21 +103,25 @@ This gives a quick test, but it can only say no.
 | $\frac12,\frac14,\frac18,\ldots$ | Yes | Yes, but the test does not say it |
 | $1,\frac12,\frac13,\ldots$ | Yes | No, and the test does not notice |
 
-A test that can say yes must look at whole blocks of terms. Take a **block**: all terms after the $n$-th, up to some later one. Its value is the difference of two totals. If there is a sum, all the late totals are near it. So all the late blocks are small, however long they are. Now look at the stones. The block from $\frac1{n+1}$ to $\frac1{2n}$ has $n$ terms, each at least $\frac1{2n}$, so it is at least one half, however late it begins.
+## Alice asks the blocks
+
+A test that can say yes must look at whole blocks of terms. Take a **block**: all terms after the $n$-th, up to some later one. Added up, it is the difference of two totals. If there is a sum, all the late totals are near it. So all the late blocks are small, however long they are. Now look at the stones. The block from $\frac1{n+1}$ to $\frac1{2n}$ has $n$ terms, each at least $\frac1{2n}$, so it is at least one half, however late it begins.
 
 ![Figure 5. The totals of the harmonic series on a ruler. The block from stone n + 1 to stone 2n is at least one half each time.](figs/05-en.svg)
 
-So with blocks the harmonic series is caught at once. And blocks can also say yes. If for each nearness that you ask for there is a place after which all blocks are smaller than it, then the totals crowd together. On the number line there is no hole into which they could fall, so there is a number where they go. This is **Cauchy's test**. That the line has no holes is a fact about the real numbers that we take from an earlier chapter.
+So the harmonic series has no sum. And blocks can also say yes. Alice took the walks $\frac12,\frac14,\frac18,\ldots$ and tossed a coin for each one: forwards or backwards. Where does such a walk end? All the walks after the $n$-th together are never longer than $\frac1{2^n}$, with any signs. You ask for blocks below $\frac1{100}$? After the seventh walk all of them are, for $\frac1{2^7}=\frac1{128}$. You ask for $\frac1{1000}$? After the tenth.
+
+One such answer proves nothing. There must be an answer for each nearness that you can ask for, and here there is one, because $\frac1{2^n}$ falls below each number. Then the totals crowd together. On the number line there is no hole into which they could fall, so there is a number where they go. This is **Cauchy's test**. Alice's walk has a sum, whatever the coin says, and nobody knows it before the last toss, which never comes. That the line has no holes is a fact about the real numbers that we take from an earlier chapter.
 
 ## What the stones have to do with stickers
 
 Oliver collects pictures of bridges. An album has places for $50$ different ones, each packet holds one, and all are equally frequent. How many packets does one need on the average for a full album?
 
-The first packet always helps. At the end, when one picture is missing, only one packet in $50$ helps, so one waits $50$ packets on the average. When two are missing, it is $\frac{50}2$ packets, for three it is $\frac{50}3$, and so on. Added up, this is $50\,(1+\frac12+\cdots+\frac1{50})$, and that is about $225$ packets.
+The first packet always helps. At the end, when one picture is missing, only one packet in $50$ helps. Among a thousand packets there are about $20$ that help, and from one of them to the next it is $50$ packets on the average. So long does one wait. When two are missing, it is $\frac{50}2$ packets, for three it is $\frac{50}3$, and so on. Added up, this is $50\,(1+\frac12+\cdots+\frac1{50})$, and that is about $225$ packets.
 
 ![Figure 6. How many packets one waits on the average, when so many pictures are missing. The bars are 50 times the steps of the stones.](figs/06-en.svg)
 
-Here the harmonic series has a use that is not a bridge. It says how long it takes until each of many things has come at least once. And it says why the last picture is the one that costs you the friendship of your aunt. The waiting for that one picture is $50$ packets, more than a fifth of the whole.
+Here the harmonic series has a use that is not a bridge. It says how long it takes until each of many things has come at least once. And it says when an aunt who pays for the packets loses her patience. The last picture alone takes $50$ packets, more than a fifth of the whole.
 
 ## The road so far
 
@@ -149,7 +153,7 @@ Dolsemm put her pencil behind her ear. Most bills, she said, are not like halves
 >
 > **Cauchy's test.** A series of real numbers converges if and only if for each $\varepsilon>0$ there is an $N$ such that $\lvert a_{n+1}+a_{n+2}+\cdots+a_m\rvert<\varepsilon$ for all $m>n\ge N$.
 
-Here $a_n$ is the $n$-th term and $s_n$ the total of the first $n$ terms. In the test, $\varepsilon$ is the nearness that you ask for, and $N$ is the place that I name after you have spoken. A block of one term gives the first statement again. The order of the words matters: first $N$, and then the test must hold for blocks of all lengths. In the harmonic series each block of a fixed length goes to $0$ too, but the blocks that become longer do not.
+Here $a_n$ is the $n$-th term and $s_n$ the total of the first $n$ terms. The arrow $\to0$ is read "goes to $0$". In the test, $\varepsilon$ is the nearness that you ask for, and $N$ is the place that I name after you have spoken. A block of one term gives the first statement again. The order of the words matters: first $N$, and then the test must hold for blocks of all lengths. In the harmonic series a block of ten terms is as small as you like if it begins late enough. But the block from $n+1$ to $2n$ becomes longer and longer, and it always stays at one half or more.
 
 ## Alice's notebook
 
@@ -172,6 +176,6 @@ Here $a_n$ is the $n$-th term and $s_n$ the total of the first $n$ terms. In the
 
 ## History notes
 
-**An old proof that got lost.** The proof with the bundles is by the French scholar Nicole Oresme and dates back to about 1350. Then it seems to have disappeared until after the Middle Ages. In 1650 Pietro Mengoli in Bologna showed in a book that the harmonic series has no sum. He took the steps in threes, not in bundles that double. Two American teachers have collected twenty proofs in one article, and they put the proof of Oresme first. It needs nothing that Alice did not have on the river bank: twice as many steps, each at least half as large.
+**An old proof that got lost.** The proof with the bundles is by the French scholar Nicole Oresme and dates back to about 1350. Then it seems to have disappeared until after the Middle Ages. In 1650 Pietro Mengoli in Bologna showed in a book that the harmonic series has no sum. He took the steps in threes, not in bundles that double. Two American teachers have collected twenty proofs in one article, and they put the proof of Oresme first. It needs nothing that Alice did not have on the river bank: in each bundle twice as many steps, and the smallest of them half as large as in the bundle before.
 
 *Source: S. J. Kifowit and T. A. Stamps, "The Harmonic Series Diverges Again and Again", The AMATYC Review, 2006; J. J. O'Connor and E. F. Robertson, "Pietro Mengoli", MacTutor.*
