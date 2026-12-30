@@ -49,8 +49,8 @@ Oliver không nản. Cậu bảo số lớn có nhiều ước hơn số nhỏ, 
 |
 | Khách ngồi ăn bánh lẻ,
 | Trăng đã lên từ lâu.
-| Mèo liếm ria, thủng thẳng:
-| "Phần tôi, lẻ gì đâu!"
+| Riêng mèo nằm liếm mép:
+| Phần mèo, lẻ gì đâu!
 :::
 
 Mười một lần hỏng chưa phải là một lý do. Chưa ai thử mời ba mươi lăm khách, mà cũng chẳng ai định thử, vì phải nướng 34 359 738 367 chiếc bánh. Nếu có lý do thì phải tìm cách nào không cần đến lò nướng.

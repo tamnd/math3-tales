@@ -48,9 +48,9 @@ Oliver was not worried. Large numbers are divided by many more things than small
 |     Till very late at night.
 |
 | The guests went home. The cat lay down
-|     And licked his whiskers clean.
-| "My share," he said, "came out each time.
-|     What can the trouble mean?"
+|     Beside the last warm bun.
+| His share had come out every time,
+|     For he divides by one.
 :::
 
 Eleven failures are not a reason. Nobody had tried thirty-five guests, and nobody was going to, because that takes 34,359,738,367 buns. If there was a reason, it had to be found without baking.

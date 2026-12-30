@@ -79,7 +79,7 @@ def bench(t, num):
 
 def arrows(t, num):
     s, x0, u = Sheet(700, 232), 170, 76
-    for row, y, words in ((0, 40, t['edge']), (1, 188, t['stop'])):
+    for y, words in ((40, t['edge']), (188, t['stop'])):
         s.text(120, y + 6, words, at='end', size=16)
     for x, y in enumerate(CUBES7):
         s.arrow(x0 + x * u, 60, x0 + y * u, 166, ORANGE, 2.5)
@@ -168,7 +168,7 @@ def nines(t, num):
 def ladder(t, num):
     s, x0, u, y = Sheet(700, 172), 24, 20, 96
     s.line(x0, y, x0 + 33 * u, y, INK, 2)
-    for a, b in zip(TWOS, TWOS[1:5]):
+    for a, b in zip(TWOS[:4], TWOS[1:5], strict=True):
         near = b - a == 2
         xa, xb = x0 + a * u, x0 + b * u
         s.path(f'M{xa} {y - 12}Q{(xa + xb) / 2} {y - 34 - (b - a) * 2.4} {xb} {y - 12}', 'none', ORANGE if near else GREY, 3 if near else 2)

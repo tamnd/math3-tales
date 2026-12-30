@@ -36,9 +36,9 @@ Không có ai mới. Ông Pirrakarr đứng một lúc trước khung tranh tr�
 | Bảy theo chân, nón ướt đầm mưa.
 |
 | Chẳng ai lạ, khung đành để trống,
-| Mèo trèo lên, cuộn giữa khung vừa:
-| "Tranh đẹp thế, treo từ dạo trước,
-| Sao đến nay mới có người ưa?"
+| Mèo trèo lên, cuộn giữa khung vừa.
+| Khung đẹp thế, treo từ dạo trước,
+| Mà đến nay mới có người ưa!
 :::
 
 ![Hình 2. Năm thứ sáu. Có ba lượt khách mà không có gương mặt mới, vì một vị đến hai lần.](figs/02-vi.svg)

@@ -48,9 +48,9 @@ In the lock of the door sat a brass disc with seven places, and at five of them 
 | It had a front, it had no back.
 |     The cat went in to explore it.
 |
-| "It's full," he said. "I am inside,"
-|     The cat observed with grace.
-| A cube is full when there's a die,
+| "It's full," he said, and beamed with pride.
+|     The cat looked out with grace.
+| A cube is full with dice inside,
 |     Not whiskers, in each place.
 :::
 

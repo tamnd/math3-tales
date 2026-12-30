@@ -49,7 +49,7 @@ Trong ổ khóa có một chiếc đĩa đồng chia bảy chỗ, năm chỗ có
 | Mèo chui vào đó tìm nơi ngả lưng.
 |
 | "Đặc rồi!" cậu nói tưng bừng.
-| "Có tôi trong ấy," mèo mừng thưa ra.
+| Mèo nằm trong ấy, tưởng chừng nhà ta.
 | Đặc thì ở khắp trong nhà
 | Phải toàn xúc xắc, không là bộ râu.
 :::

@@ -37,7 +37,7 @@ T1, Chapter 12, sections 12.1 to 12.6 and the workshop. This page is for writers
 | 12.6 | The form of a riddle shows which way to begin | The tool of yesterday opens the lock of today | Oliver takes the wheel of 7 everywhere |
 | 12.6 | One riddle can need two ways: a tail and a loop for $1978^m$ | One riddle, one tool | The lasso |
 | 12.6 | $\tfrac12+\tfrac13+\tfrac16=1$ on each dial, so each prime divides a term of $2^n+3^n+6^n-1$ | Division has no meaning among whole numbers | The three slices |
-| 12.6 | A square less one is a product of two neighbours | A sum must stay a sum | $4\cdot2^{2x}$ and the rope of the tenth hill |
+| 12.6 | A square less one is a product of two neighbours | A sum must stay a sum | 22 and 24 beside 23 |
 | 12.6 | Small cases first, then the reason | A pattern is the answer | The bag with twelve riddles |
 
 ## The way in and the end of each tale
