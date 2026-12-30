@@ -33,7 +33,7 @@ One word holds the chapter together. An open set is called a **district**. A dis
 | 1.4 | Two bases give the same topology if each tile has room for one of the other | Another shape gives another space | Round tiles and square tiles |
 | 1.4 | Countably many tiles are enough for the line. A finite town has one smallest basis, so towns are counted by it | A smaller basis is a smaller space | Tiles with fractions at the ends |
 | 1.4 | Finer and coarser. Half open tiles give more open sets than the usual ones | Two lists can always be compared | Tiles with one edge |
-| 1.5 Subbases | Each family gives a topology: overlaps of finitely many, then unions | A family must obey the laws first | Two rolls of clear paper |
+| 1.5 Subbases | Each family gives a topology: overlaps of finitely many, then unions | A family must obey the laws first | Strips of clear paper from a wheelbarrow, and two trays |
 | 1.5 | It is the coarsest topology that has the family | One can add too few or too many | Three wishes become nine districts |
 | 1.5 | The order topology comes from the strips to the left and to the right | Order says nothing about near | A queue in front of an office |
 | 1.5 | The last place after all numbers, and a square in the order of a dictionary | Order topologies look like the line | A lady who always comes last, and a dictionary |

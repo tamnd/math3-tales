@@ -45,7 +45,7 @@ The other words of the week can be measured now too. A point is disturbed by a s
 
 ## A timetable is no ruler
 
-What did we use of the ruler? Only that the way over Euclid's seat is not shorter than the straight way. That sounds as if it went without saying. Oliver took the timetable of the Topolian railway from the wall. From A to B the train needs one hour, from B to C half an hour. From A to C there is also a direct train. It takes ten hours, but one does not have to change.
+What did we use of the ruler? Only that the way over Euclid's seat is not shorter than the straight way. That seems to go without saying. Oliver took the timetable of the Topolian railway from the wall. From A to B the train needs one hour, from B to C half an hour. From A to C there is also a direct train. It takes ten hours, but one does not have to change.
 
 Take the timetable as a ruler. The ball round A with $2$ hours consists of A and B. B is $1$ hour away, so $1$ hour should be left. But the ball round B with $1$ hour contains C, and C is not in the first ball at all. The room that was left is no room.
 
@@ -79,7 +79,7 @@ Then there is Oliver's own ruler. It ends at $30$. What is farther away he calls
 
 ![Figure 4. According to Oliver's ruler all these things are at most 30 away. The small lawns are the same as the crow's.](figs/04-en.svg)
 
-Thereby we see what gets lost. If the districts are the same for both rulers, no question about districts can find out whether a meadow is large or small. "This set is bounded", that is, it fits on a lawn with some string, is a sentence about the ruler. "This set is open" is a sentence about the list.
+So we see what gets lost. If the districts are the same for both rulers, no question about districts can find out whether a meadow is large or small. "This set is bounded", that is, it fits on a lawn with some string, is a sentence about the ruler. "This set is open" is a sentence about the list.
 
 | Question | Needs the ruler | The list is enough |
 |---|:---:|:---:|
