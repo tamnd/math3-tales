@@ -58,8 +58,8 @@ def fates(t, num):
         s.text(x + w / 2, 26, t['fates'][k], size=16, bold=True)
         s.line(x, y, x + w, y, GREY, 1.5)
         s.line(x, y, x, y - h - 6, GREY, 1.5)
-        span = (8, 8, 12)[k]
-        for m in range(0, span + 1, span // 2):
+        span = (8, 8, 9)[k]
+        for m in range(0, span + 1, 3 if k == 2 else 4):
             s.text(x + m * w / span, y + 20, m, size=14)
         s.text(x + w / 2, y + 42, t['units'][k], size=14)
         s.text(x + 6, y - h - 6, t[('height', 'shift', 'people')[k]], at='start', size=14)
@@ -78,10 +78,10 @@ def fates(t, num):
                 cx = x + (18, 58, 122)[i]
                 s.add(f'<ellipse cx="{cx}" cy="{96 - r * .5:.1f}" rx="{r * 1.15:.1f}" ry="{r * .9:.1f}" fill="{SAND}" stroke="{ORANGE}" stroke-width="2.5"/>')
                 s.poly([(cx - r * .3, 96 + r * .3), (cx + r * .3, 96 + r * .3), (cx - r * .5, 96 + r)], SAND, ORANGE, 2)
-                s.text(cx, 101 - r * .5, (10, 17, 89)[i], size=14, bold=True)
-            s.curve([(x + m * w / 120, y - 10 * 1.2 ** (m / 10) * h / 95) for m in range(121)], ORANGE, 3)
-            for m, v in ((0, 10), (12, 89)):
-                s.text(x + m * w / 12 - 8 * (m > 0) - 8 * (m == 0), y - v * h / 95 + 5, v, at='end', size=14)
+                s.text(cx, 101 - r * .5, (10, 17, 52)[i], size=14, bold=True)
+            s.curve([(x + m * w / 90, y - 10 * 1.2 ** (m / 10) * h / 56) for m in range(91)], ORANGE, 3)
+            for m, v in ((0, 10), (9, 52)):
+                s.text(x + m * w / 9 - 8, y - v * h / 56 + 5, v, at='end', size=14)
     return s
 
 

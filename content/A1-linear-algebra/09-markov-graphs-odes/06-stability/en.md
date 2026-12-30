@@ -7,7 +7,7 @@ The band of the fire brigade had eleven players, and nine of them played the dru
 
 The lamp swung on its hook. Rings ran over the water of the fountain. A flower pot had walked a hand's width to the left, the door of the bookshop flew in and out, and ten people were telling each other that a puppy had been frightened and had run away.
 
-In Lamp Street there is a night watchman. His name was Mr Hobb, and he had a duty that was written on a card: *After every disturbance, wait until all is quiet, then go to bed.* He wanted to go to bed. So he asked Alice and the professor which of these things he had to wait for, which would never come back, and for which he had better wake the mayor.
+The night watchman of Lamp Street was a Mr Hobb, and his duty was written on a card: *After every disturbance, wait until all is quiet, then go to bed.* He wanted to go to bed. So he asked Alice and the professor which of these things he had to wait for, which would never come back, and for which he had better wake the mayor.
 
 ## Three columns
 
@@ -17,13 +17,13 @@ Alice took them one at a time. For each thing she wrote down one number $y$, whi
 |---|---|---|
 | Rings on the water | −0.5 per second | After 6 seconds one twentieth is left |
 | Flower pot | 0 | It stays a hand's width too far to the left |
-| Rumour | 0.18 per hour | Every hour the number of tellers grows by one fifth |
+| Rumour | 0.1823 per hour | Every hour the number of tellers grows by one fifth |
 
-A negative $\lambda$ makes $e^{\lambda t}$ die away, a positive one lets it grow, and with $0$ it stays at $1$. The rings would soon be gone. The pot would stand there in the morning. The rumour was the dangerous one, although it was the quietest of the three. Ten people knew it at nine o'clock. At midnight there were $17$, and the puppy was a wolf. By the next evening it would be $795$, and a lion.
+A negative $\lambda$ makes $e^{\lambda t}$ die away, a positive one lets it grow, and with $0$ it stays at $1$. The rings would soon be gone, and the pot would stay where it was. The quiet rumour was the dangerous one. ($0.1823$ is the number for which $e^\lambda=1.2$, and that is one fifth more in each hour.) Ten people knew it at nine o'clock. At midnight there would be $17$, and the puppy a wolf. At six in the morning there would be $10\,e^{9\cdot0.1823}\approx52$, and the wolf a lion. At nine in the next evening there would be $795$, and no animal is large enough for that.
 
 ![Figure 1. Three fates of a small push: it dies away, it stays, or it grows.](figs/01-en.svg)
 
-A state of rest is called **stable** if everything comes back to it by itself after a small push. (Many books say *asymptotically stable* for this.) The still water is stable. The pot is not, and the silence before the rumour is not. How much noise the thing makes does not matter. What matters is where it goes after the push.
+A state of rest is called **stable** if everything comes back to it by itself after a small push. (Many books say *asymptotically stable* for this.) The still water is stable. The pot is not, and the silence before the rumour is not. The loudest thing in the street may be stable, and the quietest may not.
 
 ## The part that turns
 
@@ -33,15 +33,17 @@ Take $\lambda=a+bi$. Then $e^{\lambda t}$ is a product of two pieces:
 
 $$e^{\lambda t}=e^{at}\cdot(\cos bt+i\sin bt).$$
 
-The second piece is a point that runs round a circle of radius $1$. It never becomes larger or smaller. So $b$ says only how fast the thing swings, and $a$ alone decides whether the swinging dies. The number $a$ is called the **real part** of $\lambda$, written $\operatorname{Re}\lambda$. For the lamp it is $-0.1$, and after half a minute one twentieth of the swing is left.
+Why does the cosine come in? In Chapter 8, to multiply by $i$ was to make a quarter turn round $0$. Now think of $z=e^{ibt}$ as a point that moves. Its speed is $ib\cdot z$, so it always goes at a right angle to the line that joins it to $0$, like a dog on a tight lead. Such a point runs round a circle. It starts at $1$, and in the time $t$ it turns through the angle $bt$. The point of the circle at this angle is $\cos bt+i\sin bt$.
 
-![Figure 2. Every point of this plane is a number λ. The small curve shows what a push does with it. On the left of the thick line it dies.](figs/02-en.svg)
+This second piece never becomes larger or smaller. So $b$ says only how fast the thing swings, and $a$ alone decides whether the swinging dies. The number $a$ is called the **real part** of $\lambda$, written $\operatorname{Re}\lambda$. For the lamp it is $-0.1$, and after half a minute one twentieth of the swing is left.
 
-If a system has many numbers, its state is a sum of parts, one for each eigenvector, and each part has its own $e^{\lambda t}$. When all the parts die, the sum dies. When only one of them does not, then there is a push that contains it, and for this push the system does not come back. So
+![Figure 2. Every point of this plane is a number λ. The small curve shows what becomes of a push. On the left of the thick line it dies. The lowest row repeats the highest, because a − bi swings as a + bi does.](figs/02-en.svg)
+
+If a system has many numbers, its state is a sum of parts, one for each eigenvector, and each part has its own $e^{\lambda t}$. When all the parts die, the sum dies. When one of them does not, no push that contains it is ever forgotten. So
 
 $$\mathbf x'=A\mathbf x\ \text{ is stable exactly when }\ \operatorname{Re}\lambda<0\ \text{ for every eigenvalue }\lambda\text{ of }A.$$
 
-A pencil on its point has one good eigenvalue and one bad one. That is why nobody has ever left one standing on a desk.
+A pencil on its point has one negative eigenvalue and one positive one. If it leans a little and gets exactly the right push, it stands up again. That is the part that dies. But every breath of air contains a little of the other part, and this one grows until the pencil lies on the desk.
 
 ## The bookseller and the screw
 
@@ -49,7 +51,7 @@ The door of the bookshop swung in and out, and it banged against the shelves. It
 
 $$\begin{pmatrix}x\\v\end{pmatrix}'=\begin{pmatrix}0&1\\-1&-c\end{pmatrix}\begin{pmatrix}x\\v\end{pmatrix}.$$
 
-Mr Hobb held his watch, and the bookseller turned the screw.
+The bookseller turned the screw, and Mr Hobb held his watch.
 
 | Oil $c$ | Eigenvalues | What the door does | Nearly closed after |
 |---:|---|---|---:|
@@ -58,7 +60,7 @@ Mr Hobb held his watch, and the bookseller turned the screw.
 | 2 | $-1$, twice | Comes back and does not pass the middle | 5 seconds |
 | 5 | $-0.21$ and $-4.79$ | Creeps | 15 seconds |
 
-(Nearly closed means that from then on less than one twentieth of the first gap is left.) One would think that more oil always means more peace. But with a lot of oil the door is held back on its way home too. The last part to die sets the time, and with $c=5$ this is the slow $-0.21$.
+(Nearly closed means that from then on less than one twentieth of the first gap is left.) One would think that more oil always means more peace. But thick oil also holds the door back on its way home. The last part to die sets the time, and with $c=5$ this is the slow $-0.21$.
 
 ![Figure 3. The door with four settings of the screw. The dashed line is the closed door.](figs/03-en.svg)
 
@@ -76,21 +78,21 @@ Mr Hobb held his watch, and the bookseller turned the screw.
 |     And is hoping to be here for tea.
 :::
 
-For a matrix with two rows one need not even calculate the eigenvalues. Their sum is the **trace**, the sum of the numbers on the diagonal, and their product is the determinant. Two negative numbers have a negative sum and a positive product, and no other two real numbers have both. A pair $a\pm bi$ has the sum $2a$ and the product $a^2+b^2$, which is positive. So such a system is stable exactly when the trace is negative and the determinant is positive. The door has the trace $-c$ and the determinant $1$. The smallest drop of oil makes it stable.
+For a matrix with two rows one need not even calculate the eigenvalues. Their sum is the **trace**, the sum of the numbers on the diagonal, and their product is the determinant (both in Chapter 8). Two negative numbers have a negative sum and a positive product, and no other two real numbers have both. A pair $a\pm bi$ has the sum $2a$ and the product $a^2+b^2$, which is positive. So such a system is stable exactly when the trace is negative and the determinant is positive. The door has the trace $-c$ and the determinant $1$. The smallest drop of oil makes it stable.
 
 ## The watchman comes only once an hour
 
-Mr Hobb does not look at a thing all the time. He makes his round, and then he sees how it stands. For somebody who goes by steps, one step is a multiplication, $\mathbf x_{k+1}=M\mathbf x_k$. After $k$ steps a part has the factor $\lambda^k$, and this dies exactly when the size of $\lambda$ is less than $1$, $\lvert\lambda\rvert<1$. (The size of $a+bi$ is $\sqrt{a^2+b^2}$.)
+Mr Hobb does not look at a thing all the time. He makes his round, and then he sees how it stands. For somebody who goes by steps, one step is a multiplication, $\mathbf x_{k+1}=M\mathbf x_k$. After $k$ steps a part has the factor $\lambda^k$, and this dies exactly when the size of $\lambda$ is less than $1$, $\lvert\lambda\rvert<1$. (The size of $a+bi$ is $\sqrt{a^2+b^2}$, the modulus of Chapter 8.)
 
 So there are two rules, and one must know which question they answer. The number $-2$ is excellent in the rule for speeds. In the rule for steps it is a disaster, for each step makes the thing twice as large and throws it to the other side.
 
 ![Figure 4. The numbers λ for which a push dies. On the left for a speed, on the right for a step.](figs/04-en.svg)
 
-The two rules belong together. If one looks at a thing with the speed number $\lambda$ after each time $h$, one sees steps with the factor $e^{h\lambda}$. Its size is $e^{h\operatorname{Re}\lambda}$, and this is less than $1$ exactly when $\operatorname{Re}\lambda<0$.
+The two rules belong together. If one looks at a thing with the speed number $\lambda$ after each time $h$, one sees steps with the factor $e^{h\lambda}$. Its size is $e^{h\operatorname{Re}\lambda}$, because the turning piece has the size $1$. And $e$ with an exponent is less than $1$ exactly when the exponent is negative, that is, when $\operatorname{Re}\lambda<0$.
 
 ## Tea on paper
 
-Oliver wanted to help, and he had a pencil. If one knows the speeds, he said, one can calculate everything in steps. He tried it with Clara's two vessels of tea, which are joined by a copper rod. They had $80$ and $20$ degrees, and in each minute $0.15$ of the difference goes over. He took steps of ten minutes, to have it over with.
+Oliver wanted to help, and he had a pencil. If one knows the speeds, he said, one can calculate everything in steps. He tried it with Clara's two vessels of tea and their copper rod. They had $80$ and $20$ degrees, and heat goes over at a speed of $0.15$ of the difference per minute. He took steps of ten minutes, to have it over with.
 
 | Minute | Oliver's paper | The vessels |
 |---:|---:|---:|
@@ -101,15 +103,15 @@ Oliver wanted to help, and he had a pencil. If one knows the speeds, he said, on
 
 After ten minutes one vessel was ice and the other one steam. After twenty they had changed places. Meanwhile the tea stood on the table and grew peacefully lukewarm.
 
-Nothing was wrong with the speeds. Oliver had put a speed into steps, so the rule for steps had to be asked. Between the vessels the gap has $\lambda=-0.3$. A step of $h$ minutes adds $h\lambda$ times the gap to it, so its factor is $1+h\lambda$, and with $h=10$ this is $1-3=-2$. With steps of two minutes the factor is $0.4$, and the paper comes to rest too. The steps must be shorter than $6.67$ minutes. This way of calculating is called **Euler's method**. Computers use it and its relatives for bridges and aeroplanes, and whoever writes the program must know that a quiet thing can explode on paper.
+The speeds were right, but Oliver had turned them into steps, so the rule for steps had to be asked. Between the vessels the gap has $\lambda=-0.3$. A step of $h$ minutes adds $h\lambda$ times the gap to it, so its factor is $1+h\lambda$, and with $h=10$ this is $1-3=-2$. With steps of two minutes the factor is $0.4$, and the paper comes to rest too. The steps must be shorter than $6.67$ minutes. This way of calculating is called **Euler's method**. Computers use it and its relatives for bridges and aeroplanes, where nobody likes an explosion, even on paper.
 
 ![Figure 5. The first vessel in life and on two papers. With steps of ten minutes the paper explodes.](figs/05-en.svg)
 
 ## What the rule does not promise
 
-It speaks of the end, and not of the way. Over the bakery a small bell hung from a large awning. As long as the bell swings, it pulls the awning, and the matrix of the two is $\begin{pmatrix}-1&20\\0&-1\end{pmatrix}$. Both eigenvalues are $-1$. But if the bell gets a push of $1$, the awning first goes up to $7.4$, and only then does all become quiet. Mr Hobb wrote on his card: do not stand under it at once.
+It speaks only of the end. Over the bakery a small bell hung from a large awning. Both were too rusty to swing, and after a push they could only creep back. But as long as the bell was out of its place, it pulled the awning along, and the matrix of the two was $\begin{pmatrix}-1&20\\0&-1\end{pmatrix}$. Both eigenvalues are $-1$. Push the bell by $1$. After the time $t$ the bell is at $e^{-t}$ and the awning at $20\,t\,e^{-t}$. At first the factor $t$ is stronger, and at $t=1$ the awning is up at $20/e\approx7.4$. Then $e^{-t}$ wins. Mr Hobb wrote on his card: do not stand under it at once.
 
-![Figure 6. A stable system that first goes up. The bell pulls the awning, and later both come to rest.](figs/06-en.svg)
+![Figure 6. A stable system that first goes up. The bell creeps home and pulls the awning along, and later both come near to rest.](figs/06-en.svg)
 
 If the real part is exactly $0$, the thing stands on the border, and the rule says only that it does not come back. The pot stays where it is. A door without oil swings for ever. Some things on the border even roll away, like a trolley on a smooth floor. There one must look at the eigenvectors too.
 
@@ -117,7 +119,7 @@ And the rule is good for small pushes. A rumour cannot grow by one fifth for eve
 
 ## Why the city can sleep
 
-Mr Hobb's card was now full, and Alice turned it over. She thought of the other things in the city that had come to rest in the course of the year. Each of them had one part that stays, because something is never lost: the whole chance, the whole rank, the whole heat. All the other parts die, and here one can see how fast.
+Mr Hobb's card was now full, and Alice turned it over. She thought of the other things in the city that had come to rest in the course of the year. Each of them had one part that stays, because something is never lost: the whole chance, the whole rank, the whole heat. By the strict rule none of the four is stable, for a part with $\lambda=1$ in steps, or $\lambda=0$ in speeds, does not die. If somebody pours in more hot tea, the vessels never come back to the old middle. But all the other parts die, and in the table one can see how fast.
 
 | Thing | How it goes | Part that stays | The other parts |
 |---|---|---|---|
@@ -126,7 +128,7 @@ Mr Hobb's card was now full, and Alice turned it over. She thought of the other 
 | The baths on the islands | A step each quarter of an hour | $\lambda=1$ | At most $0.8$ |
 | Clara's two vessels | A speed per minute | $\lambda=0$ | $-0.3$ |
 
-A traveller, a list of names, four baths and a pot of tea have nothing to do with each other. But one can ask them all the same question. What stays, and does the rest die?
+So the question for the whole city is this one. What stays, and does the rest die?
 
 ## The road so far
 
@@ -143,12 +145,12 @@ A traveller, a list of names, four baths and a pot of tea have nothing to do wit
 | The noise means nothing. Read the sign
 |     Of every part they make.
 | If all are minus, all is fine,
-|     And I need not stay awake.
+|     So sleep, for goodness' sake.
 :::
 
-He did wake the mayor. At six in the morning she stood on the steps of the town hall and showed everybody the puppy. It had slept in the big drum the whole time. By then $52$ people knew about the lion, and they went home a little disappointed. Mr Hobb put the pot back with his foot, looked once along the street, and went to bed.
+He did wake the mayor. At six in the morning she stood on the steps of the town hall and showed everybody the puppy. It had slept in the big drum the whole time. By then $52$ people had heard about the lion, and they went home a little disappointed. Mr Hobb put the pot back with his foot, looked once along the street, and went to bed.
 
-Alice was not tired. She wanted to see with her own eyes how something forgets its start, and not only on paper. Can one do it on a kitchen table, with a coin and a bag of beans?
+Alice was not tired. She wanted to see with her own eyes how something forgets its start. Can one do it on a kitchen table, with a coin and a bag of beans?
 
 ## The mathematical secret
 

@@ -39,7 +39,7 @@ def awning(t):
 
 
 if __name__ == '__main__':
-    assert round(RUMOUR, 2) == .18 and [round(10 * 1.2 ** k) for k in (1, 3, 12, 24)] == [12, 17, 89, 795]
+    assert round(RUMOUR, 4) == .1823 and [round(10 * exp(.1823 * k)) for k in (1, 3, 9, 24)] == [12, 17, 52, 795]
     assert round(abs(cexp(LAMP * 30)), 2) == .05 and round(exp(RIPPLE * 6), 2) == .05
     for c in DAMP:
         h = 1e-4

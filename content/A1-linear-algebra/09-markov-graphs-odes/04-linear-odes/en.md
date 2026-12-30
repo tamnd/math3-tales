@@ -13,7 +13,7 @@ After three minutes and twenty seconds the first vessel stood at $61$ degrees an
 
 ## How fast, and not how much
 
-Oliver had read the speed once and used it for the whole journey. But the rod carries more heat when the gap is large, and less when it is small. Clara had measured her rod: in each minute it moves $0.15$ of the gap. As soon as some heat has crossed, the gap is smaller, and so the speed is smaller too.
+Oliver had read the speed once and used it for the whole journey. But the rod carries more heat when the gap is large, and less when it is small. Clara had measured her rod. At each moment the heat goes over at a speed of $0.15$ of the gap per minute. As soon as some heat has crossed, the gap is smaller, and so the speed is smaller too.
 
 Write $T_1$ and $T_2$ for the two temperatures, and put a small dash behind a letter when you mean how fast it is changing at this moment, here in degrees per minute. This speed is called the **derivative**. Then the rod says
 
@@ -23,7 +23,7 @@ What the one loses, the other gains. In a matrix this is
 
 $$\begin{pmatrix}T_1'\\T_2'\end{pmatrix}=\begin{pmatrix}-0.15&0.15\\0.15&-0.15\end{pmatrix}\begin{pmatrix}T_1\\T_2\end{pmatrix},\qquad\text{or in short}\qquad \mathbf x'=A\mathbf x.$$
 
-This is a **linear system of differential equations**. It looks like the rule of the baths in the last tale, but it says something else. There the matrix gave the next state, one round later. Here it gives the speed now, and there is no next, because between any two moments there is another one.
+This is a **linear system of differential equations**. It looks like the rule of the baths in the last tale, but it says something else. There the matrix gave the next state, one round later. Here it gives the speed at this moment, and no moment has a next one, because between any two there is a third.
 
 ![Figure 1. The two vessels at the start and after five minutes. The arrow shows how much heat the rod carries.](figs/01-en.svg)
 
@@ -38,6 +38,8 @@ This is a **linear system of differential equations**. It looks like the rule of
 
 ![Figure 2. The two temperatures and Oliver's guess. He followed the first speed in a straight line. The true curve bends at once.](figs/02-en.svg)
 
+(Each number is rounded by itself.) Look at the first minute. The speed at its start is $9$, but the first vessel does not come down to $71$. It comes only to $72.2$, because during this minute the speed has already sunk from $9$ to $6.7$.
+
 Where did Alice get these numbers, if at every moment the speed is a different one?
 
 ## The middle and the gap
@@ -50,7 +52,13 @@ The first part is two vessels of $50$ degrees. There is no gap, so nothing flows
 
 $$y'=-0.3\,y.$$
 
-(It is $0.3$ and not $0.15$, because the one vessel comes down while the other comes up.) There is one kind of function whose speed is always a fixed multiple of itself. It is the exponential function. If $y'=\lambda y$, then $y(t)=y(0)\,e^{\lambda t}$, where $e$ is the number $2.718\ldots$ So the thirty degrees become $30e^{-0.3t}$, and the whole tea is
+Why $0.3$? The first vessel comes down with $0.15$ of the gap per minute, and the second comes up with $0.15$ of it. Together they close the gap with $0.3$ of itself per minute, and $y$ is half the gap.
+
+Now divide one minute into a thousand short moments. In each of them $y$ loses about $0.3$ thousandths of itself, so it is multiplied by $0.9997$. A thousand times this makes $0.9997^{1000}\approx0.741$. The finer one divides, the nearer one comes to the number that is written $e^{-0.3}$, with $e=2.718\ldots$ The next minute multiplies by the same factor again, and after $t$ minutes the factor is $e^{-0.3t}$. In the same way $y'=\lambda y$ always gives
+
+$$y(t)=y(0)\,e^{\lambda t}.$$
+
+Try it for one minute: $30\cdot0.741\approx22.2$, so the first vessel stands at $50+22.2=72.2$ degrees, as in the table. The whole tea is
 
 $$\mathbf x(t)=50\begin{pmatrix}1\\1\end{pmatrix}+30\,e^{-0.3t}\begin{pmatrix}1\\-1\end{pmatrix}.$$
 
@@ -58,7 +66,7 @@ $$\mathbf x(t)=50\begin{pmatrix}1\\1\end{pmatrix}+30\,e^{-0.3t}\begin{pmatrix}1\
 
 The two arrows are eigenvectors of $A$, with the eigenvalues $0$ and $-0.3$. That was not luck. If $A\mathbf v=\lambda\mathbf v$, then a state along $\mathbf v$ has a speed along $\mathbf v$, so it never leaves its line, and the whole system is one number there. For each new start one does the same three things: divide the start into eigenvectors, let each part run by itself with $e^{\lambda t}$, and add the parts again. One may add them because the rule is linear: the speed of a sum is the sum of the speeds.
 
-And the cake? The gap is $60e^{-0.3t}$. It falls to one half in every $2.31$ minutes, and then to one half of that, and a half of something is never nothing.
+And the cake? The gap is $60e^{-0.3t}$. In every $2.31$ minutes it falls to one half of what it was, and half of something is always something.
 
 ::: {.verse}
 **The Promise**
@@ -79,7 +87,7 @@ And the cake? The gap is $60e^{-0.3t}$. It falls to one half in every $2.31$ min
 |     To be no gap at all?"
 :::
 
-Clara's thermometer had marks for each tenth of a degree. After $21.3$ minutes the gap was smaller than one of these marks, and no witness could have found it. By the formula the vessels never become equal. In the kitchen they do, as soon as nobody can tell the difference. Oliver thought that this was a very sound piece of mathematics, and took two slices.
+Clara's thermometer had marks for each tenth of a degree. After $21.4$ minutes the gap was smaller than one of these marks, and no witness could have found it. By the formula the vessels never become equal. In the kitchen they do, as soon as nobody can tell the difference. Oliver thought that this was a very sound piece of mathematics, and took two slices.
 
 ## A tea leaf that knows the way
 
@@ -87,13 +95,13 @@ Two temperatures are two numbers, and two numbers are a point in the plane. So t
 
 ![Figure 4. All starts at once. Each path runs straight to the line of equal temperatures and gets slower on the way.](figs/04-en.svg)
 
-Such a map is called a **phase portrait**. There is no clock in it, only the way. The vessels rest on a whole line and not at one point, because one of the eigenvalues is $0$. Two paths never cross, because the arrow at a point depends only on the point. A leaf there has one way to go, and never two.
+Such a map is called a **phase portrait**. It shows the way of each leaf, but not the time. The vessels can rest at every point of a whole line, because one of the eigenvalues is $0$. Two paths never cross, because the arrow at a point depends only on the point, and so a leaf there has only one way to go.
 
 ## Four saucers
 
 Clara said that not everything in her workshop comes to rest so well, and she put four saucers on the table. In each of them the leaves moved by a different matrix, and in the middle was the state $\mathbf 0$, where nothing moves.
 
-![Figure 5. Four phase portraits. The straight lines in the first two are the lines of the eigenvectors.](figs/05-en.svg)
+![Figure 5. Four phase portraits. The dashed lines in the first two are the lines of the eigenvectors, and each is marked with its eigenvalue.](figs/05-en.svg)
 
 | Saucer | Matrix | Eigenvalues | What a leaf does |
 |---|---|---|---|
@@ -102,19 +110,19 @@ Clara said that not everything in her workshop comes to rest so well, and she pu
 | Spiral | $\begin{pmatrix}-1&-4\\1&-1\end{pmatrix}$ | $-1\pm2i$ | It turns round the middle and comes in |
 | Centre | $\begin{pmatrix}0&1\\-4&0\end{pmatrix}$ | $\pm2i$ | It goes round for ever and comes back to its start |
 
-The reason stands in $e^{\lambda t}$. With a negative $\lambda$ this number dies away, with a positive one it grows without end. If $\lambda$ has a part with $i$, the number with $i^2=-1$ from Chapter 8, there is no real line that keeps its direction, and so the leaf must turn. The real part of $\lambda$ decides whether it comes in, and the number before the $i$ decides how fast it turns.
+The reason stands in $e^{\lambda t}$. With a negative $\lambda$ this number dies away, with a positive one it grows without end. If $\lambda$ has a part with $i$, the number with $i^2=-1$ from Chapter 8, then the eigenvectors have an $i$ in them too. No line on the paper keeps its direction, and so the leaf must turn. The real part of $\lambda$ decides whether it comes in, and the number before the $i$ decides how fast it turns. If both eigenvalues of a node were positive, all its arrows would point the other way, and the leaves would run outwards.
 
 ## A lamp needs two numbers
 
 The fourth saucer looked like a game, until somebody pushed the lamp above the table. It swung to and fro. What is the state of a lamp? Oliver said, the place where it is. But at the lowest point the lamp is sometimes on its way to the left and sometimes on its way to the right, and these are two different futures. One must know the place $x$ and also the speed $v$.
 
-Then everything fits. The place changes as the speed says. The speed changes because the lamp is pulled back, and the farther out it is, the stronger the pull. For this lamp
+Then everything fits. The place changes as the speed says. The speed changes because the lamp is pulled back, and the farther out it is, the stronger the pull. As long as the lamp swings only a little, the pull is very nearly a fixed multiple of the place. For this lamp
 
 $$\begin{aligned}x'&=v\\v'&=-4x\end{aligned}\qquad\text{so}\qquad\begin{pmatrix}x\\v\end{pmatrix}'=\begin{pmatrix}0&1\\-4&0\end{pmatrix}\begin{pmatrix}x\\v\end{pmatrix}.$$
 
-That is the matrix of the fourth saucer. From $10$ centimetres and at rest, the lamp moves as $x=10\cos2t$, with $t$ in seconds, and is back after $3.14$ seconds. The cosine is the first coordinate of a point that walks round a circle of radius $1$, so it goes to and fro between $1$ and $-1$. One way round is $2\pi\approx6.28$ long, and $2t$ gets there when $t$ is $3.14$. Every pull that is a fixed multiple of the place can be treated like this: give the speed a letter of its own, and the equation becomes a system of our kind.
+That is the matrix of the fourth saucer. From $10$ centimetres and at rest, the lamp moves as $x=10\cos2t$, with $t$ in seconds, and is back after $3.14$ seconds. The cosine is the first coordinate of a point that walks round a circle of radius $1$, so it goes to and fro between $1$ and $-1$. One way round is $2\pi\approx6.28$ long, and $2t$ gets there when $t$ is $3.14$. Give the speed a letter of its own, and every such swing becomes a system of our kind.
 
-![Figure 6. The lamp, its place in time, and its path in the plane of place and speed. The four numbers mark the same four moments. The scale for the speed is smaller, and so the long loop of the fourth saucer looks round here.](figs/06-en.svg)
+![Figure 6. The lamp, its place in time, and its path in the plane of place and speed. The four numbers mark the same four moments. The swing is drawn wider than it is. The scale for the speed is smaller, and so the long loop of the fourth saucer looks round here.](figs/06-en.svg)
 
 ## Where the method stops
 
@@ -122,7 +130,7 @@ If the felt comes off, the room of $10$ degrees joins in, and it pulls every ves
 
 ![Figure 7. The same vessels without felt. They still come together, and then both go down to the room.](figs/07-en.svg)
 
-It is worse if something grows with its own square, $x'=x^2$. Then twice the start does not give twice the result, so one may not divide the start into parts and add them. From $x=1$ such a thing is infinitely large after one minute. No linear system can do that.
+It is worse if something grows with its own square, $x'=x^2$. Then twice the start does not give twice the result, so one may not divide the start into parts and add them. And look how it grows from $x=1$. It is at $2$ after half a minute, at $4$ after a quarter of a minute more, at $8$ after an eighth more. Twice the size, twice the haste. All these times together never make more than one minute, so before the minute is over the thing has passed every number. No linear system can do that.
 
 ## The road so far
 
@@ -140,7 +148,7 @@ Oliver wrote the poem this time, with crumbs on it:
 |
 | A part with minus fades from sight,
 |     A part with plus will grow,
-| With i it circles day and night,
+| With i it turns by day and night,
 |     With nought it does not go.
 |
 | Then lay the parts together. Look,
@@ -180,7 +188,7 @@ The numbers $c_1,\dots,c_n$ say how much of each eigenvector is in the start. Th
 3. In the saddle most leaves are carried off in the end. Is there any start from which a leaf comes to the middle?
 
 ::: {.answers}
-**Answers.** 1. The middle is again $50$, and the halving time is the same. Only the second part is smaller: $10$ and not $30$. After five minutes the first vessel is at $52.2$ degrees. 2. No. Each gap needs $2.31$ minutes to become one half of itself, whether it is large or small. 3. Yes, each start that lies exactly on the line of the eigenvalue $-1$. The smallest push to the side is enough to lose the way, because then a small part of the other eigenvector is in the start, and it grows.
+**Answers.** 1. The middle is again $50$, and the halving time is the same. Only the second part is smaller: $10$ instead of $30$. After five minutes the first vessel is at $52.2$ degrees. 2. No. Each gap needs $2.31$ minutes to become one half of itself, whether it is large or small. 3. Yes, each start that lies exactly on the line of the eigenvalue $-1$. The smallest push to the side is enough to lose the way, because then a small part of the other eigenvector is in the start, and it grows.
 :::
 
 ## History notes

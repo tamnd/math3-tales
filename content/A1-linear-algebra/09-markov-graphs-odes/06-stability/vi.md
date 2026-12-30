@@ -11,41 +11,43 @@ Phố Đèn Lồng có một người gác đêm tên là Hobb. Nhiệm vụ c�
 
 ## Ba cột trên tấm thẻ
 
-Alice xem từng thứ một. Với mỗi thứ cô ghi một con số $y$, cho biết nó đang lệch khỏi trạng thái nghỉ bao nhiêu. Tốc độ của con số nào cũng bằng một số cố định nhân với chính nó, $y'=\lambda y$. Vậy sau thời gian $t$ ta có $y(0)\,e^{\lambda t}$, và mọi chuyện đều do số $\lambda$ quyết định.
+Cô bé Alice xem từng thứ một. Với mỗi thứ cô ghi một con số $y$, cho biết thứ ấy đang lệch khỏi trạng thái nghỉ bao nhiêu. Tốc độ của con số nào cũng bằng một số cố định nhân với chính nó, $y'=\lambda y$. Vậy sau thời gian $t$ ta có $y(0)\,e^{\lambda t}$, và mọi chuyện đều do số $\lambda$ quyết định.
 
 | Thứ | $\lambda$ | Rồi sẽ ra sao |
 |---|---|---|
 | Gợn sóng trên mặt nước | −0,5 mỗi giây | Sau 6 giây còn một phần hai mươi |
 | Chậu hoa | 0 | Vẫn lệch sang trái một gang tay |
-| Lời đồn | 0,18 mỗi giờ | Mỗi giờ số người kể tăng thêm một phần năm |
+| Lời đồn | 0,1823 mỗi giờ | Mỗi giờ số người kể tăng thêm một phần năm |
 
-Nếu $\lambda$ âm thì $e^{\lambda t}$ tắt dần, nếu $\lambda$ dương thì nó lớn lên, còn nếu $\lambda=0$ thì nó luôn bằng $1$. Gợn sóng sắp hết. Chậu hoa đến sáng vẫn đứng đó. Đáng lo là lời đồn, dù trong ba thứ nó êm nhất. Lúc chín giờ tối có mười người biết. Đến nửa đêm là $17$ người, và con chó con đã thành con sói. Đến tối hôm sau sẽ là $795$ người, và một con sư tử.
+Nếu $\lambda$ âm thì $e^{\lambda t}$ tắt dần, nếu $\lambda$ dương thì nó lớn lên, còn nếu $\lambda=0$ thì nó luôn bằng $1$. Gợn sóng sắp hết. Chậu hoa đến sáng vẫn đứng đó. Đáng lo là lời đồn, tuy êm nhất. ($0{,}1823$ là số làm cho $e^\lambda=1{,}2$, tức là mỗi giờ thêm một phần năm.) Lúc chín giờ tối có mười người biết. Đến nửa đêm sẽ là $17$ người, và con chó con thành con sói. Đến sáu giờ sáng sẽ là $10\,e^{9\cdot0{,}1823}\approx52$ người, và con sói thành sư tử. Đến chín giờ tối hôm sau sẽ là $795$ người, mà to bằng ngần ấy thì chẳng còn con vật nào nữa.
 
 ![Hình 1. Ba số phận của một cú đẩy nhỏ: tắt dần, ở nguyên, hoặc lớn lên.](figs/01-vi.svg)
 
-Một trạng thái nghỉ gọi là **ổn định** nếu sau mỗi cú đẩy nhỏ mọi thứ đều tự trở về trạng thái ấy. (Nhiều sách gọi đây là *ổn định tiệm cận*.) Mặt nước lặng thì ổn định. Chậu hoa thì không, và sự im lặng trước khi có lời đồn cũng không. Ồn hay êm không quan trọng. Quan trọng là sau cú đẩy, mọi thứ đi về đâu.
+Một trạng thái nghỉ gọi là **ổn định** nếu sau mỗi cú đẩy nhỏ mọi thứ đều tự trở về trạng thái ấy. (Nhiều sách gọi đây là *ổn định tiệm cận*.) Mặt nước lặng thì ổn định. Chậu hoa thì không, và sự im lặng trước khi có lời đồn cũng không. Thứ ồn nhất phố có khi lại ổn định, còn thứ êm nhất có khi lại không.
 
 ## Phần biết quay
 
-Ngọn đèn không vừa cột nào. Nó có trở về, nhưng lại đi quá chỗ của mình, rồi quay lại, hết lần này đến lần khác, mỗi lần gần hơn một chút. Muốn tả một ngọn đèn phải có hai con số, vị trí và vận tốc, nên quy tắc của nó là $\mathbf x'=A\mathbf x$ với một ma trận. Hai trị riêng là $-0{,}1\pm2i$ mỗi giây.
+Ngọn đèn không vừa cột nào. Nó có trở về, nhưng lại đi quá chỗ của mình, rồi quay lại, hết lần này đến lần khác, mỗi lần gần hơn một chút. Muốn tả ngọn đèn phải có hai con số, vị trí và vận tốc, nên quy tắc là $\mathbf x'=A\mathbf x$ với một ma trận. Hai trị riêng là $-0{,}1\pm2i$ mỗi giây.
 
 Lấy $\lambda=a+bi$. Khi ấy $e^{\lambda t}$ là tích của hai thừa số:
 
 $$e^{\lambda t}=e^{at}\cdot(\cos bt+i\sin bt).$$
 
-Thừa số thứ hai là một điểm chạy trên đường tròn bán kính $1$, không bao giờ lớn lên hay nhỏ đi. Vậy $b$ chỉ cho biết đèn lắc nhanh hay chậm, còn việc có tắt dần hay không là do $a$ quyết định. Số $a$ gọi là **phần thực** của $\lambda$, viết là $\operatorname{Re}\lambda$. Với ngọn đèn, phần thực là $-0{,}1$, và sau nửa phút chỉ còn một phần hai mươi độ lắc.
+Vì sao ở đây lại có cosin? Ở Chương 8, nhân với $i$ là quay một phần tư vòng quanh số $0$. Bây giờ hãy coi $z=e^{ibt}$ là một điểm đang chuyển động. Tốc độ của điểm ấy là $ib\cdot z$, nên lúc nào điểm cũng đi vuông góc với đoạn thẳng nối mình với số $0$, như con chó chạy khi sợi dây dắt căng thẳng. Đi như thế là chạy trên một đường tròn. Điểm bắt đầu ở $1$, và sau thời gian $t$ thì quay được góc $bt$. Điểm của đường tròn ở góc ấy chính là $\cos bt+i\sin bt$.
 
-![Hình 2. Mỗi điểm của mặt phẳng này là một số λ. Đường cong nhỏ cho thấy cú đẩy sẽ ra sao. Bên trái đường kẻ đậm, cú đẩy tắt dần.](figs/02-vi.svg)
+Thừa số thứ hai này không bao giờ lớn lên hay nhỏ đi. Vậy $b$ chỉ cho biết đèn lắc nhanh hay chậm, còn việc có tắt dần hay không là do $a$ quyết định. Số $a$ gọi là **phần thực** của $\lambda$, viết là $\operatorname{Re}\lambda$. Với ngọn đèn, phần thực là $-0{,}1$, và sau nửa phút chỉ còn một phần hai mươi độ lắc.
 
-Nếu hệ có nhiều con số thì trạng thái là tổng của nhiều phần, mỗi vector riêng một phần, và mỗi phần có $e^{\lambda t}$ riêng. Mọi phần đều tắt thì tổng cũng tắt. Chỉ cần một phần không tắt là đã có cú đẩy chứa phần ấy, và sau cú đẩy đó hệ không trở về. Vậy
+![Hình 2. Mỗi điểm của mặt phẳng này là một số λ. Đường cong nhỏ cho thấy cú đẩy sẽ ra sao. Bên trái đường kẻ đậm, cú đẩy tắt dần. Hàng dưới cùng giống hàng trên cùng, vì a − bi lắc y như a + bi.](figs/02-vi.svg)
+
+Nếu hệ có nhiều con số thì trạng thái là tổng của nhiều phần, mỗi vector riêng một phần, và mỗi phần có $e^{\lambda t}$ riêng. Mọi phần đều tắt thì tổng cũng tắt. Chỉ cần một phần không tắt là hễ cú đẩy nào chứa phần ấy, hệ sẽ không trở về. Vậy
 
 $$\mathbf x'=A\mathbf x\ \text{ ổn định khi và chỉ khi }\ \operatorname{Re}\lambda<0\ \text{ với mọi trị riêng }\lambda\text{ của }A.$$
 
-Chiếc bút chì dựng trên đầu nhọn có một trị riêng tốt và một trị riêng xấu. Vì thế chưa ai rời bàn mà để lại được một chiếc bút chì đứng như vậy.
+Chiếc bút chì dựng trên đầu nhọn có một trị riêng âm và một trị riêng dương. Nếu bút hơi nghiêng mà được đẩy vừa đúng một cái thì bút đứng thẳng lại. Đó là phần tắt dần. Nhưng hơi thở nào cũng mang theo một chút của phần kia, và phần ấy lớn mãi cho đến khi bút nằm lăn ra bàn.
 
 ## Ông hàng sách và con ốc
 
-Cánh cửa hiệu sách bật ra bật vào, đập cả vào giá sách. Cửa có một lò xo kéo nó về giữa, và một ống dầu làm nó chậm lại. Vặn con ốc trên ống thì dầu đặc hơn hoặc loãng hơn. Gọi $x$ là vị trí cánh cửa, $v$ là vận tốc, $c$ là độ đặc của dầu, ta có
+Cánh cửa hiệu sách bật ra bật vào, đập cả vào giá sách. Cửa có một lò xo kéo về giữa, và một ống dầu hãm cho chậm lại. Vặn con ốc trên ống thì dầu đặc hơn hoặc loãng hơn. Gọi $x$ là vị trí cánh cửa, $v$ là vận tốc, $c$ là độ đặc của dầu, ta có
 
 $$\begin{pmatrix}x\\v\end{pmatrix}'=\begin{pmatrix}0&1\\-1&-c\end{pmatrix}\begin{pmatrix}x\\v\end{pmatrix}.$$
 
@@ -75,21 +77,21 @@ Bác Hobb cầm đồng hồ, ông hàng sách vặn ốc.
 | Nhắn rằng sáng sớm sẽ về uống trà.
 :::
 
-Với ma trận hai hàng, thậm chí chẳng cần tính trị riêng. Tổng hai trị riêng là **vết** của ma trận, tức tổng các số trên đường chéo, còn tích của chúng là định thức. Hai số âm thì tổng âm, tích dương, và ngoài hai số âm ra không có hai số thực nào được cả hai điều ấy. Một cặp $a\pm bi$ có tổng $2a$ và tích $a^2+b^2$, tích này dương. Vậy hệ như thế ổn định khi và chỉ khi vết âm và định thức dương. Cánh cửa có vết $-c$ và định thức $1$. Chỉ một giọt dầu cũng đủ làm nó ổn định.
+Với ma trận hai hàng, thậm chí chẳng cần tính trị riêng. Tổng hai trị riêng là **vết** của ma trận, tức tổng các số trên đường chéo chính, còn tích của chúng là định thức (cả hai đều ở Chương 8). Hai số âm thì tổng âm, tích dương, và ngoài hai số âm ra không có hai số thực nào được cả hai điều ấy. Một cặp $a\pm bi$ có tổng $2a$ và tích $a^2+b^2$, tích này dương. Vậy hệ như thế ổn định khi và chỉ khi vết âm và định thức dương. Cánh cửa có vết $-c$ và định thức $1$. Chỉ một giọt dầu cũng đủ làm cửa ổn định.
 
 ## Mỗi giờ bác Hobb mới đi qua một lần
 
-Bác Hobb không đứng nhìn suốt. Bác đi một vòng rồi mới xem mọi thứ ra sao. Với người đi theo từng bước, mỗi bước là một phép nhân, $\mathbf x_{k+1}=M\mathbf x_k$. Sau $k$ bước, mỗi phần được nhân với $\lambda^k$, và thừa số này tắt dần khi và chỉ khi độ lớn của $\lambda$ nhỏ hơn $1$, viết là $\lvert\lambda\rvert<1$. (Độ lớn của $a+bi$ là $\sqrt{a^2+b^2}$, sách giáo khoa gọi là môđun.)
+Bác Hobb không đứng nhìn suốt. Bác đi một vòng rồi mới xem mọi thứ ra sao. Với người đi theo từng bước, mỗi bước là một phép nhân, $\mathbf x_{k+1}=M\mathbf x_k$. Sau $k$ bước, mỗi phần được nhân với $\lambda^k$, và thừa số này tắt dần khi và chỉ khi độ lớn của $\lambda$ nhỏ hơn $1$, viết là $\lvert\lambda\rvert<1$. (Độ lớn của $a+bi$ là $\sqrt{a^2+b^2}$, tức môđun ở Chương 8.)
 
-Thế là có hai quy tắc, và phải biết quy tắc nào trả lời câu hỏi nào. Với quy tắc cho tốc độ, số $-2$ rất tốt. Với quy tắc cho từng bước thì nó là tai họa, vì mỗi bước mọi thứ lớn gấp đôi và văng sang phía bên kia.
+Thế là có hai quy tắc, và phải biết quy tắc nào trả lời câu hỏi nào. Với quy tắc cho tốc độ, số $-2$ rất tốt. Với quy tắc cho từng bước thì số ấy là tai họa, vì mỗi bước mọi thứ lớn gấp đôi và văng sang phía bên kia.
 
 ![Hình 4. Những số λ làm cú đẩy tắt dần. Bên trái là quy tắc cho tốc độ, bên phải là quy tắc cho từng bước.](figs/04-vi.svg)
 
-Hai quy tắc ấy vẫn là họ hàng. Nếu một thứ có trị riêng $\lambda$ trong quy tắc tốc độ, và cứ sau thời gian $h$ ta mới nhìn một lần, thì ta thấy từng bước với thừa số $e^{h\lambda}$. Độ lớn của thừa số là $e^{h\operatorname{Re}\lambda}$, nhỏ hơn $1$ khi và chỉ khi $\operatorname{Re}\lambda<0$.
+Hai quy tắc ấy vẫn là họ hàng. Nếu một thứ có trị riêng $\lambda$ trong quy tắc tốc độ, và cứ sau thời gian $h$ ta mới nhìn một lần, thì ta thấy từng bước với thừa số $e^{h\lambda}$. Độ lớn của thừa số là $e^{h\operatorname{Re}\lambda}$, vì thừa số biết quay có độ lớn $1$. Mà $e$ mang số mũ thì nhỏ hơn $1$ khi và chỉ khi số mũ âm, tức là $\operatorname{Re}\lambda<0$.
 
 ## Trà trên giấy
 
-Oliver muốn giúp một tay, mà cậu có sẵn bút chì. Cậu bảo biết tốc độ rồi thì cứ tính từng bước là xong. Cậu thử với hai bình trà của bà Clara, hai bình nối với nhau bằng thanh đồng. Chúng ở $80$ và $20$ độ, mỗi phút có $0{,}15$ lần độ chênh chuyển sang. Cậu bước mỗi bước mười phút cho chóng.
+Oliver muốn giúp một tay, mà cậu có sẵn bút chì. Cậu bảo biết tốc độ rồi thì cứ tính từng bước là xong. Cậu thử với hai bình trà của bà Clara, hai bình nối với nhau bằng thanh đồng. Chúng ở $80$ và $20$ độ, và nhiệt chuyển sang với tốc độ $0{,}15$ lần độ chênh mỗi phút. Cậu bước mỗi bước mười phút cho chóng.
 
 | Phút | Giấy của Oliver | Hai bình trà |
 |---:|---:|---:|
@@ -100,15 +102,15 @@ Oliver muốn giúp một tay, mà cậu có sẵn bút chì. Cậu bảo biết
 
 Sau mười phút, một bình đóng băng, bình kia sôi thành hơi. Sau hai mươi phút, hai bình đổi vai cho nhau. Trong khi đó trà vẫn ở trên bàn, lặng lẽ ấm đều.
 
-Các tốc độ không sai chút nào. Nhưng Oliver đã đem tốc độ chia thành từng bước, nên phải hỏi quy tắc cho từng bước. Độ chênh giữa hai bình có $\lambda=-0{,}3$. Một bước $h$ phút cộng thêm $h\lambda$ lần độ chênh vào chính nó, nên thừa số là $1+h\lambda$, và với $h=10$ thì được $1-3=-2$. Nếu bước hai phút thì thừa số là $0{,}4$, và trên giấy trà cũng yên. Mỗi bước phải ngắn hơn $6{,}67$ phút. Cách tính này gọi là **phương pháp Euler**. Máy tính dùng nó và những phương pháp cùng họ để tính cầu, tính máy bay, và người viết chương trình phải biết rằng một thứ đang yên vẫn có thể nổ tung trên giấy.
+Các tốc độ đều đúng cả. Nhưng Oliver đã đem tốc độ đổi thành từng bước, nên phải hỏi quy tắc cho từng bước. Độ chênh giữa hai bình có $\lambda=-0{,}3$. Một bước $h$ phút cộng thêm $h\lambda$ lần độ chênh vào chính nó, nên thừa số là $1+h\lambda$, và với $h=10$ thì được $1-3=-2$. Nếu bước hai phút thì thừa số là $0{,}4$, và trên giấy trà cũng yên. Mỗi bước phải ngắn hơn $6{,}67$ phút. Cách tính này gọi là **phương pháp Euler**. Máy tính dùng cách này và những cách cùng họ để tính cầu, tính máy bay, là những thứ chẳng ai muốn thấy nổ tung, dù chỉ trên giấy.
 
 ![Hình 5. Bình thứ nhất ngoài đời và trên hai tờ giấy. Với bước mười phút, tờ giấy nổ tung.](figs/05-vi.svg)
 
 ## Điều quy tắc không hứa
 
-Quy tắc nói về lúc cuối, không nói về dọc đường. Trước hiệu bánh có một cái chuông nhỏ treo dưới tấm mái hiên lớn. Chuông còn lắc thì còn kéo mái hiên, và ma trận của cả hai là $\begin{pmatrix}-1&20\\0&-1\end{pmatrix}$. Hai trị riêng đều bằng $-1$. Nhưng nếu đẩy chuông một khoảng $1$ thì mái hiên trước hết vọt lên tới $7{,}4$, rồi mới dần dần yên. Bác Hobb ghi vào thẻ: chớ vội đứng ở dưới.
+Quy tắc chỉ nói về lúc cuối. Trước hiệu bánh có một cái chuông nhỏ treo dưới tấm mái hiên lớn. Cả hai han gỉ đến mức không lắc được nữa, ai đẩy thì chỉ biết từ từ bò về. Nhưng chuông còn lệch chỗ thì còn kéo theo mái hiên, và ma trận của cả hai là $\begin{pmatrix}-1&20\\0&-1\end{pmatrix}$. Hai trị riêng đều bằng $-1$. Hãy đẩy chuông một khoảng $1$. Sau thời gian $t$, chuông ở $e^{-t}$, còn mái hiên ở $20\,t\,e^{-t}$. Lúc đầu thừa số $t$ mạnh hơn, và khi $t=1$ thì mái hiên đã vọt lên tới $20/e\approx7{,}4$. Sau đó $e^{-t}$ mới thắng. Bác Hobb ghi vào thẻ: chớ vội đứng ở dưới.
 
-![Hình 6. Một hệ ổn định mà lúc đầu lại vọt lên. Chuông kéo mái hiên, về sau cả hai cùng yên.](figs/06-vi.svg)
+![Hình 6. Một hệ ổn định mà lúc đầu lại vọt lên. Chuông bò về và kéo theo mái hiên, về sau cả hai cùng gần như yên.](figs/06-vi.svg)
 
 Nếu phần thực đúng bằng $0$ thì ta ở ngay ranh giới, và quy tắc chỉ nói rằng hệ không trở về. Chậu hoa đứng nguyên chỗ mới. Cánh cửa không dầu bật ra bật vào mãi. Có thứ ở ranh giới lại lăn đi luôn, như chiếc xe đẩy trên sàn nhẵn. Khi ấy phải xem cả các vector riêng.
 
@@ -116,7 +118,7 @@ Quy tắc cũng chỉ đúng với những cú đẩy nhỏ. Lời đồn không
 
 ## Vì sao thành phố ngủ được
 
-Tấm thẻ của bác Hobb đã kín chữ, Alice bèn lật sang mặt sau. Cô nhớ lại những thứ khác trong thành phố năm ấy cũng đã trở về yên. Thứ nào cũng có một phần ở lại, vì có một thứ không bao giờ mất đi: toàn bộ xác suất, toàn bộ thứ hạng, toàn bộ hơi nóng. Các phần khác đều tắt, và ở đây ta thấy chúng tắt nhanh thế nào.
+Tấm thẻ của bác Hobb đã kín chữ, Alice bèn lật sang mặt sau. Cô nhớ lại những thứ khác trong thành phố năm ấy cũng đã trở về yên. Thứ nào cũng có một phần ở lại, vì có một thứ không bao giờ mất đi: toàn bộ xác suất, toàn bộ thứ hạng, toàn bộ hơi nóng. Xét cho đúng quy tắc thì cả bốn đều không ổn định, vì phần có $\lambda=1$ khi đi từng bước, hoặc $\lambda=0$ khi tính tốc độ, không hề tắt. Nếu ai rót thêm trà nóng thì hai bình chẳng bao giờ về lại mức giữa cũ. Nhưng mọi phần khác đều tắt, và bảng này cho thấy các phần ấy tắt nhanh thế nào.
 
 | Thứ | Đi thế nào | Phần ở lại | Các phần khác |
 |---|---|---|---|
@@ -125,7 +127,7 @@ Tấm thẻ của bác Hobb đã kín chữ, Alice bèn lật sang mặt sau. C�
 | Bể tắm trên các đảo | Mỗi khắc một bước | $\lambda=1$ | Nhiều nhất $0{,}8$ |
 | Hai bình trà của bà Clara | Tốc độ mỗi phút | $\lambda=0$ | $-0{,}3$ |
 
-Một người đi đường, một danh sách tên, bốn bể nước và một bàn trà chẳng dính dáng gì đến nhau. Nhưng có thể hỏi tất cả cùng một câu: phần nào ở lại, và phần còn lại có tắt không?
+Vậy với cả thành phố, câu hỏi là thế này: phần nào ở lại, và phần còn lại có tắt không?
 
 ## Con đường đã đi
 
@@ -145,9 +147,9 @@ Một người đi đường, một danh sách tên, bốn bể nước và mộ
 | Thì tôi đi rửa chân.
 :::
 
-Bác Hobb đã gọi bà thị trưởng thật. Sáu giờ sáng, bà đứng trên bậc thềm tòa thị chính, giơ con chó con lên cho mọi người xem. Suốt đêm nó ngủ trong chiếc trống to nhất. Lúc ấy đã có $52$ người biết chuyện con sư tử, và họ ra về, hơi thất vọng. Bác Hobb lấy chân đẩy chậu hoa về chỗ cũ, nhìn dọc phố một lần, rồi đi ngủ.
+Bác Hobb đã gọi bà thị trưởng thật. Sáu giờ sáng, bà đứng trên bậc thềm tòa thị chính, giơ con chó con lên cho mọi người xem. Suốt đêm nó ngủ trong chiếc trống to nhất. Lúc ấy đã có $52$ người nghe chuyện con sư tử, và họ ra về, hơi thất vọng. Bác Hobb lấy chân đẩy chậu hoa về chỗ cũ, nhìn dọc phố một lần, rồi đi ngủ.
 
-Alice chưa buồn ngủ. Cô muốn tận mắt thấy một thứ quên đi điểm xuất phát của mình, chứ không chỉ thấy trên giấy. Liệu có làm được ngay trên bàn bếp, với một đồng xu và một túi đậu không?
+Alice chưa buồn ngủ. Cô muốn tận mắt thấy một thứ quên đi điểm xuất phát của mình. Liệu có làm được ngay trên bàn bếp, với một đồng xu và một túi đậu không?
 
 ## Bí mật toán học
 

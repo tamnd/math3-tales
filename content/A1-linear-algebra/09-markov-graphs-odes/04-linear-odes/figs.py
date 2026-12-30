@@ -60,8 +60,8 @@ def vessels(t, num):
         s.arrow(x0 + 116, 118, x0 + 180, 118, ORANGE, 2 + (v[0] - v[1]) / 9, head=20 if minute == 0 else 12)
         s.text(x0 + 148, 172, t['rod'], size=14)
         s.text(x0 + 148, 34, t['minute'][p], size=16, bold=True)
-    s.line(18, 74, 12, 252, GREY, 1)
-    s.text(12, 266, t['felt'], at='start', size=14)
+    s.line(136, 196, 162, 206, GREY, 1.5)
+    s.text(166, 212, t['felt'], at='start', size=14)
     return s
 
 
@@ -145,6 +145,11 @@ def gallery(t, num):
         for a, b in lines:
             w = 2.5 / max(abs(a), abs(b))
             s.line(cx - a * w * u, cy + b * w * u, cx + a * w * u, cy - b * w * u, INK, 1.5, '6 5')
+            # the eigenvalue, close to the end of its line
+            value = dot(m, (a, b))[0] / a
+            z = (1.4 if k == 0 else 2.15) / max(abs(a), abs(b))
+            s.add(f'<circle cx="{cx + a * z * u:.1f}" cy="{cy - b * z * u:.1f}" r="14" fill="#fff" stroke="{INK}" stroke-width="1.5"/>')
+            s.text(cx + a * z * u, cy - b * z * u + 5, num(value), size=15, bold=True)
         if k == 0:
             starts = [(d * a, d * 2.5) for d in (1, -1) for a in (-1.6, -1.35, -1.15, -.9)]
         elif k == 1:

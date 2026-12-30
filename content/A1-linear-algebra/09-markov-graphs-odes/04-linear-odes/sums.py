@@ -55,7 +55,8 @@ if __name__ == '__main__':
     assert TABLE[:3] == [(0, 80, 20, 60, 9), (1, 72.2, 27.8, 44.4, 6.7), (2, 66.5, 33.5, 32.9, 4.9)]
     assert TABLE[3:] == [(5, 56.7, 43.3, 13.4, 2), (10, 51.5, 48.5, 3, .4), (20, 50.1, 49.9, .1, 0)]
     assert round(K * (tea(20)[0] - tea(20)[1]), 2) == .02
-    assert round(log(2) / (2 * K), 2) == 2.31 and round(log(600) / (2 * K), 1) == 21.3
+    assert round(log(2) / (2 * K), 2) == 2.31 and 60 * exp(-.3 * 21.3) > .1 > 60 * exp(-.3 * 21.4)
+    assert round(.9997 ** 1000, 3) == .741 == round(exp(-.3), 3) and round(30 * .741, 1) == 22.2
     assert max(map(abs, dot(VESSELS, (1, 1)))) == 0 and dot(VESSELS, (1, -1)) == (-.3, .3)
     assert eigen(SADDLE) == (3, -1) and eigen(NODE) == (-1, -3) and eigen(SPIRAL) == (-1 + 2j, -1 - 2j) and eigen(CENTRE) == (2j, -2j)
     assert dot(SADDLE, (1, 2)) == (3, 6) and dot(SADDLE, (1, -2)) == (-1, 2) and dot(NODE, (1, 1)) == (-1, -1) and dot(NODE, (1, -1)) == (-3, 3)
@@ -68,6 +69,7 @@ if __name__ == '__main__':
     assert all(abs(a + ROOM - b) < 1e-9 for a, b in zip(u, cold(7), strict=True))
     assert [round(x, 2) for x in eigen(m)] == [-.05, -.35] and [round(x) for x in cold(60)] == [12, 12], cold(60)
     # x' = x^2 from 1 is 1 / (1 - t); from 2 it is 2 / (1 - 2 t)
+    assert [1 / (1 - t) for t in (1 / 2, 3 / 4, 7 / 8)] == [2, 4, 8]
     for a in (1, 2):
         x, n = a, 200000
         for _ in range(n):
