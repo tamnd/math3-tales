@@ -51,6 +51,6 @@ One word holds the chapter together. An open set is called a **district**. A dis
 | 1.2 | Three painters of one sign | Two rubber stamps that stop after 14 sheets | Can one come nearer to a house if near has no number? |
 | 1.3 | A birthday with an invitation that helps nobody | A walk that arrives at each house of a street | Who can hand over a list that nobody can finish? |
 | 1.4 | A cart with round tiles for a square floor | A guest from the left who never arrives | What can one build from any heap of scraps? |
-| 1.5 | The builder comes on foot | A wish list that grows by night | What has been in Oliver's pocket all week? |
+| 1.5 | A wheelbarrow of scraps at an office with nobody in it | A lady who always comes last arrives as the goal of a queue | What has been in Oliver's pocket all week? |
 | 1.6 | The ruler looks out of the pocket | Euclid eats a square dinner in a round lawn | Can one try this at the kitchen table? |
 | Workshop | A table with seven cups | A town with seven districts that nobody can build | How can a clay cup become a ring? |
