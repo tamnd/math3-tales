@@ -77,7 +77,7 @@ Xưởng khóa hài lòng, nhưng họ kỹ tính. Họ hỏi ai nói rằng $2$
 
 ![Hình 5. Gia đình của lá thư cho 10 007. Dưới mỗi số nguyên tố là các thừa số nguyên tố của số đứng ngay trước nó.](figs/05-vi.svg)
 
-Chuyện này có bao giờ hết không? Có, mà còn sớm nữa. Số $n-1$ là số chẵn, nên thừa số nguyên tố nào của nó cũng không quá một nửa $n$. Sau vài đời, nhà nào cũng về tới số $2$. Vì vậy, số nguyên tố nào cũng có một lá thư ngắn so với chính nó. Còn việc số nguyên tố nào cũng có ít nhất một bước nhân đi trọn vòng thì ở đây ta tạm tin.
+Chuyện này có bao giờ hết không? Có, mà còn sớm nữa. Với số nguyên tố $n$ từ $5$ trở lên, $n-1$ là số chẵn, nên thừa số nguyên tố nào của nó cũng không quá một nửa $n$. Sau vài đời, nhà nào cũng về tới số $2$. Vì vậy, số nguyên tố nào cũng có một lá thư ngắn so với chính nó. Còn việc số nguyên tố nào cũng có ít nhất một bước nhân đi trọn vòng thì ở đây ta tạm tin.
 
 Có một chỗ kẹt, nhưng kẹt lúc viết chứ không kẹt lúc đọc. Người viết phải biết các thừa số của $n-1$. Gặp một số nguyên tố $300$ chữ số tìm được do tình cờ thì có thể chẳng ai biết các thừa số ấy. Trường hợp đó có những loại thư khác, với những chuyến đi khác. Xưởng khóa thì có cách đơn giản. Họ đọc cây gia đình từ dưới lên và tự làm lấy số nguyên tố:
 
@@ -150,6 +150,6 @@ Vì sao quy tắc thứ nhất đúng? Cấp của $a$ là ước của $n-1$. N
 
 ## Ghi chú lịch sử
 
-**Ba mươi chín chữ số tính tay.** Năm 1876, Édouard Lucas chứng minh rằng $2^{127}-1$ là số nguyên tố. Số ấy có $39$ chữ số, và đến nay vẫn là số nguyên tố lớn nhất tìm được mà không cần máy tính. Lucas đã thấy cách lật ngược câu hỏi của Fermat, để câu trả lời trở thành một chứng minh. Derrick Henry Lehmer hoàn thiện phương pháp vào năm 1930, và ngày nay nó mang tên cả hai người. Gần một trăm năm sau Lucas, câu hỏi đổi đi một chút. Năm 1974, Vaughan Pratt nhận ra rằng số nguyên tố nào cũng có một chứng chỉ ngắn, kiểm lại rất nhanh. Chuyến đi với ba lần nhìn cũng là một chứng chỉ như thế.
+**Ba mươi chín chữ số tính tay.** Năm 1876, Édouard Lucas chứng minh rằng $2^{127}-1$ là số nguyên tố. Số ấy có $39$ chữ số, và cho tới thời máy tính điện tử, không ai biết số nguyên tố nào lớn hơn. Lucas đã thấy cách lật ngược câu hỏi của Fermat, để câu trả lời trở thành một chứng minh. Derrick Henry Lehmer hoàn thiện phương pháp vào năm 1930, và ngày nay nó mang tên cả hai người. Gần một trăm năm sau Lucas, câu hỏi đổi đi một chút. Năm 1974, Vaughan Pratt nhận ra rằng số nguyên tố nào cũng có một chứng chỉ ngắn, kiểm lại rất nhanh. Chuyến đi với ba lần nhìn cũng là một chứng chỉ như thế.
 
 *Nguồn: MacTutor History of Mathematics, "François Édouard Anatole Lucas" và "Prime numbers". M. Agrawal, N. Kayal và N. Saxena, "PRIMES is in P", phần mở đầu. GIMPS, thông báo ngày 21 tháng 10 năm 2024.*

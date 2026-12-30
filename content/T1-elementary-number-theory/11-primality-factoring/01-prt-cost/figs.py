@@ -106,7 +106,7 @@ def pairs(t, num):
         s.dot(x(n), 232, BLUE if n <= 6 else GREY, 7)
         s.text(x(n), 262, n, bold=True)
     s.line(350, 30, 350, 222, GREY, 1.5, '5 5')
-    s.text(360, 176, t['root'], at='start', size=15)
+    s.text(360, 66, t['root'], at='start', size=15)
     s.text(185, 284, t['stop'], size=14)
     s.arrow(270, 279, 336, 246, GREY, 1.5, head=8)
     return s

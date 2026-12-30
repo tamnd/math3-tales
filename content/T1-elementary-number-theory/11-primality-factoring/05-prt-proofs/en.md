@@ -80,7 +80,7 @@ The factory was pleased, but thorough. It asked who had said that $2$ and $3$ ar
 
 ![Figure 5. The family of the letter for 10007. Under each prime stand the primes from which the number before it is made.](figs/05-en.svg)
 
-Does that ever stop? Yes, and soon. $n-1$ is even, so each part is at most half as large as $n$. After a few generations everybody arrives at $2$. So each prime has a letter that is short, compared with the number itself. That each prime has at least one step with a full walk is taken on trust here.
+Does that ever stop? Yes, and soon. For a prime $n$ from $5$ on, $n-1$ is even, so each prime in it is at most half as large as $n$. After a few generations everybody arrives at $2$. So each prime has a letter that is short, compared with the number itself. That each prime has at least one step with a full walk is taken on trust here.
 
 There is a catch, and it is not in the reading but in the writing. The writer must know the parts of $n-1$. For a prime with $300$ digits that somebody has found by chance, it may be that nobody knows them. There are other kinds of letters for such cases, with other walks. The factory has a simple way out. It reads the family from the bottom upwards and builds its primes itself:
 
@@ -156,6 +156,6 @@ Why does the first rule hold? The order divides $n-1$. If it were smaller, it wo
 
 ## History notes
 
-**Thirty-nine digits by hand.** In 1876 Édouard Lucas proved that $2^{127}-1$ is prime. It is a number with $39$ digits, and it is still the largest prime that was found without a computer. Lucas had seen how to turn Fermat's question round, so that the answer is a proof. Derrick Henry Lehmer refined his method in 1930, and today it carries both names. Almost a hundred years after Lucas the question changed a little. In 1974 Vaughan Pratt noticed that each prime number has a short certificate that can be checked quickly. The walk with the three looks is such a certificate.
+**Thirty-nine digits by hand.** In 1876 Édouard Lucas proved that $2^{127}-1$ is prime. It is a number with $39$ digits, and until the age of the electronic computer nobody knew a larger prime. Lucas had seen how to turn Fermat's question round, so that the answer is a proof. Derrick Henry Lehmer refined his method in 1930, and today it carries both names. Almost a hundred years after Lucas the question changed a little. In 1974 Vaughan Pratt noticed that each prime number has a short certificate that can be checked quickly. The walk with the three looks is such a certificate.
 
 *Source: MacTutor History of Mathematics, "François Édouard Anatole Lucas" and "Prime numbers". M. Agrawal, N. Kayal and N. Saxena, "PRIMES is in P", introduction. GIMPS, notice of 21 October 2024.*
