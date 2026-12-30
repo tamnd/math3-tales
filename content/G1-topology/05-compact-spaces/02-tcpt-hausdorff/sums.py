@@ -1,59 +1,99 @@
-"""Every number of G1 5.2 that a reader can check: the king, the pawns, and the road through the two Noughts."""
+"""The numbers of G1 5.2: lamps on a line, all small rooms, the three pairs of lamps, the folding machine and the ring.
+
+The theorems are tcpt-thm-closed-in-compact, tcpt-thm-compact-in-hausdorff and tcpt-thm-compact-to-hausdorff.
+"""
 from fractions import Fraction as F
+from itertools import chain, combinations
+from math import cos, dist, pi, sin
+
+X = F(6, 5)
+PAIRS = (F(0), F(3, 4), F(1))
+RUGS = [(-.1, .55), (.45, 1.1), (.2, .4), (.6, .8)]  # the first two are kept
+ROOMS = [('', 'a', 'b', 'ab'), ('', 'a', 'ab'), ('', 'ab')]
 
 
-def garden(y, d):
-    """The garden of a pawn at y when the king stands at -d: halfway to the king, and as far on the other side."""
-    r = F(y+d, 2)
-    return y-r, y+r
+def lamps(y, x=X):
+    """Half of the distance between y and x, and the two lamps with this reach."""
+    r = abs(x - y) / 2
+    return r, (y - r, y + r), (x - r, x + r)
 
 
-def covered(rugs, a, b):
-    """True if open intervals cover the closed interval from a to b."""
-    c = a
+def covered(intervals, lo, hi):
+    """Do these open intervals cover [lo, hi]?"""
+    at = lo
     while True:
-        right = [q for p, q in rugs if p < c < q]
-        if not right: return False
-        c = max(right)
-        if c > b: return True
+        far = max((b for a, b in intervals if a < at < b), default=None)
+        if far is None:
+            return False
+        if far > hi:
+            return True
+        at = far
 
 
-def reach(n):
-    """n pawns come as near as you like to this many steps, measured from the knob, where the king is one step away."""
-    r = F(0)
-    for _ in range(n):
-        y = 2*r+1            # the garden of a pawn at y starts at (y-1)/2, so y must be a little less than this
-        r = garden(y, 1)[1]
-    return r
+def tent(t):
+    return 1 - abs(2 * t - 1)
 
 
-assert [reach(n) for n in range(1, 8)] == [3**n-1 for n in range(1, 8)] == [2, 8, 26, 80, 242, 728, 2186]
-least = lambda length: next(n for n in range(1, 20) if reach(n) > length)
-assert least(10) == 3 and least(100) == 5 and least(1000) == 7
+def back(rug):
+    """The points of [0, 1] that the folding machine sends into the rug: one or two intervals."""
+    a, b = rug
+    return [(a / 2, b / 2), (1 - b / 2, 1 - a / 2)] if b <= 1 else [(a / 2, 1 - a / 2)]
 
-# the king one hundredth away: five pawns, and the last one covers more than half of the string
-five = [F(9, 10), F(9, 2), F(15), F(45), F(100)]
-rugs = [garden(y, 1) for y in five]
-assert covered(rugs, 0, 100) and not covered(rugs[:4], 0, 100) and not covered(rugs[1:], 0, 100)
-assert 100-rugs[4][0] > 50 and five[0] < 1
-king = min((y+1)/2 for y in five)
-assert king == (five[0]+1)/2 and 0 < king < 1
-assert all(-1+king <= p for p, _ in rugs)                    # the smallest garden of the king meets none of the five
-assert garden(F(0), 1) == (F(-1, 2), F(1, 2))                 # a pawn on the knob covers little
 
-# the picture and the game: the king 1 cm away from a line of 10 cm
-three = [F(9, 10), F(9, 2), F(10)]
-assert covered([garden(y, 1) for y in three], 0, 10)
-assert least(F(10, 2)) == 2                                   # the king 2 cm away: two dots are enough
+def topologies(points):
+    """Each topology on a small set, as a set of frozensets."""
+    parts = [frozenset(c) for c in chain.from_iterable(combinations(points, k) for k in range(len(points) + 1))]
+    inner = [p for p in parts if 0 < len(p) < len(points)]
+    for choice in chain.from_iterable(combinations(inner, k) for k in range(len(inner) + 1)):
+        t = {frozenset(), frozenset(points), *choice}
+        if all(u | v in t and u & v in t for u in t for v in t):
+            yield t
 
-# the king on Upper Nought: a pawn at y > 0 never reaches 0, so the piece near Nether Nought stays bare
-for y in (F(1), F(1, 2), F(1, 100), F(1, 10**6)):
-    assert garden(y, 0)[0] == y/2 > 0
 
-# two gardens round the two Noughts share the road up to the smaller one
-a, b = F(1, 2), F(1, 10**6)
-shared = [x for x in (F(1, 10**7), F(-1, 10**7)) if abs(x) < a and abs(x) < b]
-assert len(shared) == 2
+def hausdorff(points, t):
+    return all(any(x in u and y in v and not u & v for u in t for v in t) for x, y in combinations(points, 2))
 
-# puzzle 3: five points, four gardens for each point
-assert 5-1 == 4
+
+def closed(points, t, c):
+    return frozenset(points) - frozenset(c) in t
+
+
+if __name__ == '__main__':
+    # picture 1: chairs 2 and 5
+    assert lamps(F(2), F(5)) == (F(3, 2), (F(1, 2), F(7, 2)), (F(7, 2), F(13, 2)))
+    # the three rooms, and all rooms up to three chairs: a finite world is Hausdorff only if each set is open
+    tops = [{frozenset(u) for u in room} for room in ROOMS]
+    assert [hausdorff('ab', t) for t in tops] == [True, False, False] and not closed('ab', tops[1], 'a')
+    assert [sum(1 for _ in topologies('abc'[:n])) for n in (1, 2, 3)] == [1, 4, 29]
+    assert all(hausdorff('abc', t) == (len(t) == 8) for t in topologies('abc'))
+    # in a small room each part is compact, so in a Hausdorff room each part must be closed
+    assert all(closed('abc', t, c) for t in topologies('abc') if hausdorff('abc', t) for c in ('a', 'b', 'c', 'ab', 'bc'))
+    # the first puzzle
+    assert not hausdorff('abc', {frozenset(u) for u in ('', 'a', 'bc', 'abc')})
+    # the twins: lamps of 1/10 and 1/100 share 1/200, and each pair of lamps shares half of the shorter reach
+    assert 0 < F(1, 200) < min(F(1, 10), F(1, 100)) and all(0 < min(r, q) / 2 < min(r, q) for r in (F(1, 3), F(1, 999)) for q in (F(1, 2), F(1, 10**6)))
+    # the table of the quarrels
+    table = [lamps(y) for y in PAIRS]
+    assert [float(r) for r, _, _ in table] == [.6, .225, .1]
+    assert [tuple(map(float, u)) for _, u, _ in table] == [(-.6, .6), (.525, .975), (.9, 1.1)]
+    assert [tuple(map(float, v)) for _, _, v in table] == [(.6, 1.8), (.975, 1.425), (1.1, 1.3)]
+    assert covered([u for _, u, _ in table], F(0), F(1))
+    small = table[2][2]
+    assert all(v[0] <= small[0] and small[1] <= v[1] for _, _, v in table) and all(u[1] <= small[0] for _, u, _ in table)
+    # without the end 0: the reach of the lamps of x = 0 goes to nothing
+    assert [lamps(F(1, n), F(0))[0] for n in (10, 100)] == [F(1, 20), F(1, 200)]
+    # the second puzzle
+    two = [lamps(y, F(3, 2)) for y in (F(0), F(1))]
+    assert [r for r, _, _ in two] == [F(3, 4), F(1, 4)] and two[0][1][1] == two[1][1][0] == F(3, 4)
+    more = lamps(F(7, 10), F(3, 2))
+    assert not covered([u for _, u, _ in two], F(0), F(1)) and covered([u for _, u, _ in two] + [more[1]], F(0), F(1)) and more[0] == F(2, 5)
+    # the folding machine: rugs carried back, and the first two are enough on both sides
+    assert covered(RUGS[:2], 0, 1) and covered(back(RUGS[0]) + back(RUGS[1]), 0, 1)
+    for a, b in RUGS:
+        assert all((a < tent(t) < b) == any(p < t < q for p, q in back((a, b))) for t in ((k + .5) / 1000 for k in range(1000)))
+    # 1/x on the string without its end 0
+    assert [round(1 / x) for x in (.1, .01, .001)] == [10, 100, 1000]
+    # the ring: 0.99 and 0 are near on the ring and far on the string
+    ring = lambda t: (cos(2 * pi * t), sin(2 * pi * t))  # noqa: E731
+    assert dist(ring(.99), ring(0)) < .063 and .99 - 0 > .9
+    print('ok')

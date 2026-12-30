@@ -1,34 +1,59 @@
-"""Every number of G1 5.6 that a reader can check: the addresses of the gates, and what comes back for each room."""
+"""The numbers of G1 5.6: the orders of the four machines, the far readers, the valley and the exercises.
+
+The theorems are those of the handbook section tcpt-proper: a map between locally compact Hausdorff spaces is proper exactly if its
+extension to the knots is continuous, a proper map into such a space is closed, and a proper function has a lowest value.
+"""
 from fractions import Fraction as F
-from math import atan, exp, pi
 
-grid = [F(k, 40) for k in range(-4000, 4001)]       # the road from -100 to 100, in steps of 1/40
-back = lambda f, a, b: [x for x in grid if a <= f(x) <= b]
-ends = lambda xs: (min(xs), max(xs))
 
-# the Small-Maker: one divided by one plus the square of the distance
-small = lambda x: 1/(1+x*x)
-assert [small(F(d)) for d in (0, 1, 2, 3)] == [1, F(1, 2), F(1, 5), F(1, 10)]
-assert [1-small(F(d)) for d in (1, 2, 3)] == [F(1, 2), F(4, 5), F(9, 10)]       # the heights of the houses on the ball of 5.5
-assert ends(back(small, F(1, 10), 1)) == (-3, 3)                                # the first room of Oliver
-assert back(small, 0, F(1, 10)) == [x for x in grid if abs(x) >= 3]             # the second room: all the rest
+def square(x):
+    return x * x
 
-# the table
-square, cube = (lambda x: x*x), (lambda x: x**3-x)
-assert ends(back(square, 0, 9)) == (-3, 3)
-assert ends(back(cube, -6, 6)) == (-2, 2) and cube(2) == 6 and all(abs(cube(x)) > 6 for x in grid if abs(x) > 2)
-assert ends(back(lambda x: exp(x), 0, 1)) == (-100, 0)                          # as far as the road goes
-assert back(lambda x: atan(x), -2, 2) == grid and pi/2 < 2
-assert back(small, 0, 1) == grid
 
-# the third gate: the distance times itself, the angle doubled
-z = lambda x, y: (x*x-y*y, 2*x*y)
-for x, y in ((3, 0), (0, 3), (1, 2), (-2, 5)):
-    u, v = z(x, y)
-    assert u*u+v*v == (x*x+y*y)**2 and z(-x, -y) == (u, v)                      # two houses, one address: like socks
-assert z(3, 0) == (9, 0) and z(0, 3) == (-9, 0)                                 # a quarter of a circle becomes half a circle
+def double(x):
+    return 2.0 ** float(x)
 
-# puzzle 1: two rooms, the same two pieces of the road
-two = back(square, 4, 9)
-assert two == back(small, F(1, 10), F(1, 5)) == [x for x in grid if 2 <= abs(x) <= 3]
-assert back(small, 0, F(1, 5)) == [x for x in grid if abs(x) >= 2]
+
+def third(x):
+    return 1 / (1 + x * x)
+
+
+def valley(x):
+    return x * x - 6 * x + 11
+
+
+GRID = [F(k, 20) for k in range(-4000, 4001)]  # readers from -200 to 200
+
+
+def owners(f, a, b):
+    """The readers of the grid whose books lie from a to b, as pieces (first, last)."""
+    pieces, old = [], None
+    for x in GRID:
+        if a <= f(x) <= b:
+            if old is not None and x - old == F(1, 20):
+                pieces[-1][1] = x
+            else:
+                pieces.append([x, x])
+            old = x
+    return [tuple(p) for p in pieces]
+
+
+if __name__ == '__main__':
+    assert owners(square, 0, 9) == [(-3, 3)] and owners(square, 1, 4) == [(-2, -1), (1, 2)]
+    assert owners(double, 0, 1) == [(GRID[0], 0)] and owners(third, 0, 1) == [(GRID[0], GRID[-1])]  # to the end of the grid: without end
+    assert owners(third, F(1, 10), 1) == [(-3, 3)] and owners(lambda x: 5, 5, 5) == [(GRID[0], GRID[-1])]
+    assert [F(2) ** k for k in (0, -1, -2, -10)] == [1, F(1, 2), F(1, 4), F(1, 1024)]
+    # the closed set of the readers from 2 on: the owners of 1 to 9, and those of our readers among them
+    assert owners(square, 1, 9) == [(-3, -1), (1, 3)] and [square(x) for x in (2, 3)] == [4, 9]
+    # the far readers
+    assert F(2) ** -100 < F(1, 10 ** 30) and 2 ** 100 > 10 ** 30 and square(-100) == 10000 and 2 ** 10 == 1024
+    assert abs(third(10) - .01) < .0002 and abs(third(100) - .0001) < 1e-7 and abs(double(-10) - .001) < .0001
+    # the valley: nobody outside 0 to 6 lives lower than the house, and 3 is the lowest place
+    assert valley(0) == 11 and owners(valley, 0, 11) == [(0, 6)] and min((valley(x), x) for x in GRID) == (2, 3)
+    assert all(valley(x) == (x - 3) ** 2 + 2 for x in GRID)
+    # the plane: the owners of the order from 0 to 9 lie in the disc of radius 3, the shadow machine has an endless column
+    assert all((x * x + y * y <= 9) == (0 <= x * x + y * y <= 9) for x in range(-5, 6) for y in range(-5, 6))
+    # the exercises
+    assert owners(lambda x: x ** 3, 0, 8) == [(0, 2)] and [x for x in GRID if x ** 3 - x == 0] == [-1, 0, 1]
+    assert min((x + 1 / x, x) for x in GRID if x > 0) == (2, 1) and all(x + 1 / x - 2 == (x - 1) ** 2 / x for x in GRID if x > 0)
+    print('ok')

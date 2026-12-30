@@ -154,7 +154,7 @@ Alice ghi vào sổ điều cô muốn biết từ hôm trước. Tùy ta hỏi 
 >
 > **Định lý Eckart và Young:** với mọi ma trận $B$ cùng cỡ có hạng không quá $k$,
 >
-> $$\lVert A-B\rVert\ \ge\ \lVert A-A_k\rVert=\sigma_{k+1},\qquad \lVert A-B\rVert_F\ \ge\ \lVert A-A_k\rVert_F=\sqrt{\sigma_{k+1}^2+\dots+\sigma_r^2}$$
+> $$\begin{aligned}\lVert A-B\rVert&\ge\lVert A-A_k\rVert=\sigma_{k+1},\\ \lVert A-B\rVert_F&\ge\lVert A-A_k\rVert_F=\sqrt{\sigma_{k+1}^2+\dots+\sigma_r^2}\end{aligned}$$
 >
 > **Chi phí** cho $A_k$: $k(m+n+1)$ số thay cho $mn$ số.
 >
@@ -177,10 +177,10 @@ Alice ghi vào sổ điều cô muốn biết từ hôm trước. Tùy ta hỏi 
 
 1. Một bảng số có các giá trị kỳ dị $10$, $3$, $1$ và $0{,}5$. Bạn giữ hai mảnh. Sai số theo chuẩn toán tử là bao nhiêu, theo chuẩn Frobenius là bao nhiêu?
 2. Một bảng có $200$ hàng và $300$ cột. Mười mảnh tốn bao nhiêu số? Từ bao nhiêu mảnh trở đi thì hết có lợi?
-3. Thay cỗ máy 5 0 / 0 5 bằng một mảnh duy nhất. Hãy nêu một mảnh tốt nhất và cho biết sai số. Có phải chỉ có một mảnh như vậy không?
+3. Thay cỗ máy $\begin{pmatrix}5&0\\0&5\end{pmatrix}$ bằng một mảnh duy nhất. Hãy nêu một mảnh tốt nhất và cho biết sai số. Có phải chỉ có một mảnh như vậy không?
 
 ::: {.answers}
-**Lời giải.** 1. Theo chuẩn toán tử là $1$, giá trị kỳ dị kế tiếp. Theo chuẩn Frobenius là $\sqrt{1+0{,}25}\approx1{,}118$. 2. Một mảnh tốn $200+300+1=501$ số, mười mảnh tốn $5010$ số thay cho $60\,000$ số. Với $119$ mảnh thì vẫn dưới $60\,000$, với $120$ mảnh thì đã vượt. 3. Mảnh 5 0 / 0 0 có sai số $5$. Không thể tốt hơn, vì giá trị kỳ dị kế tiếp là $5$. Mảnh 0 0 / 0 5 cũng tốt y như thế, nên không phải chỉ có một.
+**Lời giải.** 1. Theo chuẩn toán tử là $1$, giá trị kỳ dị kế tiếp. Theo chuẩn Frobenius là $\sqrt{1+0{,}25}\approx1{,}118$. 2. Một mảnh tốn $200+300+1=501$ số, mười mảnh tốn $5010$ số thay cho $60\,000$ số. Với $119$ mảnh thì vẫn dưới $60\,000$, với $120$ mảnh thì đã vượt. 3. Mảnh $\begin{pmatrix}5&0\\0&0\end{pmatrix}$ có sai số $5$. Không thể tốt hơn, vì giá trị kỳ dị kế tiếp là $5$. Mảnh $\begin{pmatrix}0&0\\0&5\end{pmatrix}$ cũng tốt y như thế, nên không phải chỉ có một.
 :::
 
 ## Ghi chú lịch sử
