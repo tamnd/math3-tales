@@ -1,193 +1,190 @@
 ---
 title: The Lamps along the Channel
+form: 2
+quote: "I have nothing against boats. I have something against boats at breakfast."
+by: "The landlady, in a letter to the insurance company"
 ---
 
-::: riddle
-| No lamp need ever touch the place
-| to which the lamps draw near.
-| Name any gap that leaves a space,
-| and I can say: from here.
+In the kitchen wall of the inn there was a hole in the shape of a mail boat. The landlady had hung a curtain over it, with a pattern of small anchors, and when the wind blew from the river one could see the bow, the mast and the place where the flag had been.
 
-*Chapter 2. The Walker's Bet*
+The inn stood on the bank of the Long River, and its name was At the Last Step But One. This was a joke only for strangers. The people of the river have eleven words for "nearer". There is one for a thing that is nearer by a field, and another for a thing that is nearer by a nose. For "arrived" they have no word at all. If you ask whether the boat has arrived, they look at you kindly and say that she is nearer.
+
+Alice liked this, because she had carried a question with her since the last chapter: what does it mean to come nearer and nearer without a last step? Oliver liked it less. He wanted his breakfast to arrive.
+
+What arrived was the pilot of the mail boat. Her name was Palsev. She wore yellow oilskin from head to foot and smoked a pipe without tobacco. On a river with so much fog, she said, it would be a waste to buy smoke.
+
+## One lamp each evening
+
+There was a new channel to learn. No lamp had ever hung there, so the lamplighters of the river had made a plan. On the evening of day 1 they lit lamp 1. On the evening of day 2 they lit lamp 2, a little farther up the river, and so on, one lamp each evening. Each lamp hung on a post in the water, and its place was measured from the bank of the inn. Lamp 1 stood 40 metres from the bank, lamp 2 stood 30 metres from it.
+
+![Figure 1. The channel from above. The posts go up the river, one for each evening, and each number is the distance from the bank of the inn in metres.](figs/01-en.svg)
+
+| Lamp | 1 | 2 | 3 | 4 | 5 | 6 | ... |
+|---|---|---|---|---|---|---|---|
+| Metres from the bank | 40 | 30 | 26.7 | 25 | 24 | 23.3 | ... |
+
+Oliver asked for the number of the last lamp. Palsev took the pipe out of her mouth to be able to laugh. There was no last lamp. The river went on, the evenings went on, and the lamplighters had a contract.
+
+He then asked where lamp 7 would be, and he could have the answer at once. But a pilot in fog sees three lamps, or two, and then three others. "I don't steer by one lamp," she said. "I want to know where they all go."
+
+That is a strange question. A lamp does not go anywhere, it hangs on a post. What goes is the row, and to ask where a row goes we need to know what a row is.
+
+## One number for each number
+
+It is not a list with an end. It is not even a list that somebody has finished writing. All that the lamplighters have is a **rule**: name one of the numbers 1, 2, 3, ..., and the rule names one place. Nobody has lit lamp 1,000, and its place is known already.
+
+Mathematicians call this a **sequence**. The number of the lamp is the **index**, written $n$, and the place of lamp $n$ is the **term** $a_n$, which is read "a n". So $a_1=40$, $a_2=30$ and $a_4=25$. For the whole row at once one writes $(a_n)$, with brackets round it. The difference is the same as between one lamp and the whole channel: $a_4$ is a number, and $(a_n)$ is a rule with an answer for each $n$.
+
+![Figure 2. A sequence as a rule. Each of the numbers 1, 2, 3, ... goes in, and one place in metres comes out.](figs/02-en.svg)
+
+The rule can be written in more than one way. Three lamplighters worked along the river, and each had a method.
+
+The first one had a **formula**. For lamp $n$ he divided 20 by $n$ and added 20:
+
+$$a_n=20+\frac{20}{n}.$$
+
+This gives the table above, and it gives lamp 100 at one stroke: $20+\frac{20}{100}=20.2$.
+
+The second one hated division by large numbers. She looked only at the **lamp before**. Her first lamp stood at 36, and for each new lamp she took half of the last number and added 10. Half of 36 is 18, and 10 more is 28. Half of 28 is 14, and 10 more is 24. So she had
+
+$$36,\quad 28,\quad 24,\quad 22,\quad 21,\quad 20.5,\quad\ldots$$
+
+A rule of this kind is called a **recursion**. It is short and it never gets lost, but it has a price: whoever wants lamp 100 must first work through the 99 lamps before it.
+
+The third one had neither formula nor step. He had a **description**. If the number of the lamp is prime, it stands at 12, and if not, at 28. His row began 28, 12, 12, 28, 12, 28, 12, 28, 28, 28. It looks like a row hung by a man with hiccups, yet it leaves no doubt about any lamp. For a sequence that is enough.
+
+::: {.verse}
+**The Lamplighter's Round**
+
+| One lamp a night, and never two,
+| Is what I do, and all I do.
+| Just name a number, and I'll state
+| How far from shore that lamp must wait.
+|
+| "And which is last?" the strangers say.
+| I fill my can and walk away,
+| For when I've lit the lamp called last,
+| Tomorrow comes, and that is past.
 :::
 
-::: sofar
-**The story so far.** Somebody has written to Oliver and Alice: "How fast does it flow at one instant? I shall be at the source." So they are on their way up the river that never stops. On Saturday the ferry landed at a place that had no mark, and in the night a steamer brought them half of the way. It turned round at an inn, because the river is too narrow for it from there on. In the book of the inn the last guest has written two words, six weeks ago: "Nearly there."
+## Two arms, two lights
+
+Behind the inn the river splits into two arms. Oliver stood on the landing stage and looked up the north arm, and he saw two lights, one at 12 metres and one at 28. He looked up the south arm and saw two lights, one at 12 metres and one at 28. The posts stood so well in line that each lamp hid all those behind it. He bet his second breakfast that the two arms were the same.
+
+![Figure 3. From the landing stage the two arms show the same two lights. The charts below give the lamps one by one, and there the arms are different.](figs/03-en.svg)
+
+He was wrong, and the charts say why. A chart puts the number of the lamp on the flat axis and its place on the upright one, so it keeps the order. In the north arm the lamps jump from side to side for ever:
+
+$$b_n=20+8\cdot(-1)^n,\qquad\text{which is }12,\,28,\,12,\,28,\,\ldots$$
+
+because $(-1)^n$ is $-1$ for odd $n$ and $1$ for even $n$. In the south arm only lamp 1 stands at 12, and each later one stands at 28.
+
+| Lamp | 1 | 2 | 3 | 4 | 5 | 6 |
+|---|---|---|---|---|---|---|
+| North arm | 12 | 28 | 12 | 28 | 12 | 28 |
+| South arm | 12 | 28 | 28 | 28 | 28 | 28 |
+
+The places that occur are the same in both, 12 and 28. The sequences are not. In the south arm Palsev can tie the wheel after the first lamp and make tea. In the north arm she must turn the wheel at every lamp, and she will never drink tea again. A collection of places has forgotten the order, and the order is what a pilot needs.
+
+## The lamps in the plum tree
+
+Lamps 1, 2 and 3 of the new channel had a further problem: they were not there. The cook had been asked to hang them, and he had hung them in his plum tree, 3 metres from the bank on the dry side, where he had more use for them.
+
+![Figure 4. Three lamps have moved into the plum tree. From lamp 4 on the row is the same as before, and so it goes to the same place.](figs/04-en.svg)
+
+Oliver wanted to wait until they were moved. Palsev did not. From lamp 4 on each post was right, and most of the river lies behind lamp 4. What follows from some lamp on is called a **tail** of the sequence, and the question where a row goes is a question about its tails alone. If three lamps are wrong, or three hundred, there is still a lamp after the last wrong one, and behind it comes all the rest, which has no end.
+
+This is worth the detour to the plum tree. It says that no single lamp can answer the pilot's question, and that no three lamps can, and no million.
+
+## How the boat came into the kitchen
+
+So what does answer it? Oliver looked at the first table again, and he had it. The numbers go down: 40, 30, 26.7, 25, 24. Each lamp is nearer to the bank of the inn than the lamp before. "They come nearer and nearer to the inn," he said, "so the channel goes to the inn."
+
+The landlady stopped with the teapot in the air. Those, she said, had been the words of the pilot before the last one. He had said them through the kitchen wall.
+
+![Figure 5. The pilot saw that each lamp was nearer to the inn than the one before. He was right, and he steered there.](figs/05-en.svg)
+
+What is wrong with these words? Not that they are false. We can check them. Lamp 1 is 40 metres away from the inn, lamp 2 is 30, lamp 3 is 26.7, and it goes on like this, because $\frac{20}{n}$ gets smaller each time. The trouble is that the same is true for many other places. Alice counted the distance from each lamp to three marks: to 20, in the middle of the river, to 15, and to 0, the bank of the inn.
+
+| Lamp | 1 | 2 | 4 | 10 | 100 |
+|---|---|---|---|---|---|
+| Distance to 20 | 20 | 10 | 5 | 2 | 0.2 |
+| Distance to 15 | 25 | 15 | 10 | 7 | 5.2 |
+| Distance to 0 | 40 | 30 | 25 | 22 | 20.2 |
+
+All three rows go down. The lamps come nearer and nearer to 20, to 15, to the inn, and to the henhouse behind the inn as well. If "nearer and nearer" were enough, the channel would go to all these places at once.
+
+But the rows go down in different ways. Since $20+\frac{20}{n}$ is always more than 20, no lamp is ever less than 20 metres from the inn, and no lamp is ever less than 5 metres from the mark 15. There the distances shrink and get stuck. Only the row for 20 looks as if it could become as small as we like.
+
+![Figure 6. The place of each lamp, and the way to three marks. The lamps come nearer to all three, and only at 20 is there no gap that stays.](figs/06-en.svg)
+
+::: {.verse}
+**The Pilot Who Was Right**
+
+| Each lamp was nearer to the inn.
+| He saw it, and he steered straight in.
+| The soup was hot, the wall was thin,
+| And with the porridge he came in.
+|
+| "But they come nearer!" "True," said she,
+| "And nearer to my henhouse. See?
+| A thing may near you every day
+| And still stay twenty steps away."
 :::
 
-On Monday morning the fog was so thick that the landlady had tied the jetty to the house with a clothes line. "Last winter a gentleman went out to look at the river," she said, "and he came back on Wednesday."
+## The road so far
 
-The inn was called *The Long Breath*, and it had a red stove, eleven beds and one other guest. The other guest wore a yellow oilskin at breakfast and smoked a pipe without any tobacco in it. In front of her lay a pocket watch. She looked at it as one looks at a dog that is about to do something.
+![Figure 7. From one lamp to the question where the whole row goes.](figs/07-en.svg)
 
-"Saturday, at dusk," she said. "Then the last ship of the winter goes up through the locks. My mail has to be on it. Thirty-two kilometres. On a clear day I do that between two cups of coffee."
+A sequence is a rule with an answer for each number 1, 2, 3, .... The answer may come from a formula, from the term before, or from a description. The order belongs to it, the first terms do not matter for the place where it goes, and "each time nearer" does not name that place.
 
-This was Palsev, the pilot of the mail boat. She had two sailors, forty-one sacks of letters and no view.
-
-"Take us with you," said Oliver. "We're going up as well."
-
-"I'm not going up," said Palsev. "I'm sitting here."
-
-She was sitting there because of the lamps. The river has a deep channel, but the sand moves, and one can never see where the channel is. So every ten metres a rope goes across from bank to bank, higher than a boat, and the ropes are numbered, one, two, three, all the way up. Each rope has marks, one for each metre, counted from the side of the inn. And on each rope hangs one lamp, over the deepest water. The boat goes from lamp to lamp.
-
-"In fog I see three lamps," said Palsev. "That's all right for a duck. My boat is fourteen metres long, and she weighs what she weighs. When I turn the wheel at one lamp, she turns at the next one but two. I don't need to know where a lamp is. I need to know where they all *go*."
-
-## The same two lights
-
-Behind the inn the river comes down in two arms, with a long island between them. They come together again half a kilometre further up. In November there had been a storm, the sand had moved, and the lamplighter had hung the lamps anew in both arms. One of the two was good. He had told the landlady which one, and she had written it on a piece of paper, and she had lit the stove with it.
-
-"Then we'll look," said Oliver.
-
-They stood at the end of the jetty. If you look straight up an arm of the river, all the ropes hang behind each other, and a lamp that hangs behind another lamp disappears in it. On the left was the west arm. Two lights shone in the fog, one at mark 10 and one at mark 30. On the right was the east arm. Two lights shone in the fog, one at mark 10 and one at mark 30.
-
-![Figure 1. What one sees from the jetty. The lamps of each arm hang behind each other, and only two lights are left.](figs/1-jetty.svg)
-
-"That's easy, then," said Oliver. "They're the same. It doesn't matter which one she takes. I'll wash up tonight if there's any difference."
-
-"The numbers are the same," said the professor. He had a red nose and shone with happiness, because he had taught this river for forty years and had never before been cold on it. "Which lamp hangs at thirty, Oliver?"
-
-"Well, the one that... one of them," said Oliver.
-
-Alice had already climbed into the dinghy.
-
-Can two rows of lamps have the same two places, and can one of them be a good channel and the other one not? Draw two rows of your own before you read on.
-
-They rowed up the west arm first. Euclid did not come with them. He went by rope. He walked out over the water on rope number 1, sniffed at the lamp, came back, and sat waiting on the post of rope number 2 when they got there.
-
-Alice held the notebook on her knees and wrote. Rope 1, mark 10. Rope 2, mark 30. Rope 3, mark 10 again. Then 30. Then 10. Oliver, who rowed, had to cross the whole river between one lamp and the next. After the sixth rope he took his coat off, and after the tenth he said that the lamplighter must be a wicked person.
-
-"He isn't," said Alice. "The deep water runs like that. He only hangs the lamps over it."
-
-They let themselves drift back to the inn and tried the east arm. Rope 1, mark 10. Rope 2, mark 30. Rope 3, mark 30. Rope 4, mark 30. Oliver kept waiting for the ten. It did not come. After the first lamp the arm ran as straight as a corridor, and he could have rowed it asleep.
-
-$$\begin{array}{l|cccccccc}\text{Rope} & 1 & 2 & 3 & 4 & 5 & 6 & 7 & \cdots\\\hline\text{West} & 10 & 30 & 10 & 30 & 10 & 30 & 10 & \cdots\\\text{East} & 10 & 30 & 30 & 30 & 30 & 30 & 30 & \cdots\end{array}$$
-
-"The same two places," said Alice. "But you only ever asked where there's a lamp. You didn't ask which one it is, and you didn't ask how often. From the jetty a place with one lamp looks just like a place with fifty."
-
-![Figure 2. The two arms from above, drawn with the ropes side by side. In the west the lamps change for ever. In the east only the first one is different.](figs/2-arms.svg)
-
-Oliver took the notebook. He turned it round and held it far away from him. Then he drew a line under the two rows, slowly, like somebody who pays a bill.
-
-"And if you mixed the lamps up, they'd still look the same from the jetty," he said. "It's not a heap of lamps. It's a *row*. First, second, third."
-
-::: {.play #lamp-rows}
-![](figs/play-still.svg)
-
-**From the jetty and from above.** Light one rope after the other. At the top you see what one sees from the jetty, and below it the row with its numbers. Where does the row go? Set the red mark and say it, or say that it goes nowhere. The storm can also put out the first five lamps. On paper one player writes a rule for a row on a hidden sheet and reads out one number after the other. The other player may stop the reading at any time and name the place where the row goes, or say "nowhere".
-:::
-
-## The first ones don't count
-
-The landlady gave them pea soup, and Palsev came to their table with her pipe. Alice showed her the east arm. She told her honestly that the first lamp was in the wrong place.
-
-"One lamp," said Palsev. "Pooh. The first one, the first ten, the first hundred, I don't mind. That's where the boys stand with their poles and push. You can put out the first hundred lamps, and you can hang them on the church tower. It changes nothing in the question. A row can be silly for as long as it likes, if it only stops being silly some time."
-
-"And the west arm?" asked Oliver.
-
-"That one never stops." She put the watch into her pocket. "We go tomorrow. East arm. And what comes after that?"
-
-For they had not turned round at the end of the island. They had rowed on, into the river itself, where the two arms are one. There the counting begins again with rope number 1. Alice turned the page. It was the longest row of all, and she had written down eight of its lamps before the soup:
-
-$$40,\quad 10,\quad 26.7,\quad 15,\quad 24,\quad 16.7,\quad 22.9,\quad 17.5$$
-
-"Too far, too short, too far, too short," said Oliver. "It's the west arm again. We can go home."
-
-"Look at *how much* too far," said Alice.
-
-The professor had taken his spectacles off to wipe the soup from them. "Is there a rule?" he asked. "I'm not asking to be polite. I should like to know."
-
-It took them the whole of the pudding. There was a sheet of old instructions on the wall, and one could still read a third of it: *Main river. Rope n. Divide twenty by n. Odd ropes, more than twenty. Even ropes, less than twenty.* At rope 5 that made twenty and four, so 24. At rope 8 it made twenty less two and a half.
-
-![Figure 3. The row of the main river. Each dot is a lamp: across is the number of its rope, and upwards is its mark.](figs/3-river.svg)
-
-"With that I don't need to row there," said Oliver. "I can tell you lamp number one hundred. Nineteen metres eighty." He looked at the picture for a while. "And no lamp ever hangs at twenty. Not one. There's always a bit too much or a bit too little."
-
-"But that's where they go," said Alice.
-
-Palsev looked at the row for a long time. It was a pilot's look. It did not stop at any of the lamps.
-
-"Twenty," she said. "Good. And how near?"
+Palsev knocked out her empty pipe on the curtain rail. "Nearer isn't enough," she said. "I want to know how near." On the wall beside her hung an old card in a frame, and on the card was a bet about this. Can a word like "near" be made so exact that one can bet on it?
 
 ## The mathematical secret
 
-A **sequence** of real numbers is a rule that gives one real number $a_n$ to each $n=1,2,3,\ldots$ The numbers are its **terms**, and the whole row is written $(a_n)$. The little number $n$ is the number of the rope. The big number $a_n$ is the mark at which the lamp hangs.
+> A **sequence** of real numbers is a rule that gives a real number $a_n$ to each integer $n\ge1$. The number $a_n$ is the **term** with **index** $n$. The whole sequence is written $(a_n)$.
+>
+> Two sequences are equal when $a_n=b_n$ for each $n$. It is not enough that the same values occur.
+>
+> A **recursion** gives the first term, and a rule that makes $a_{n+1}$ from $a_n$. It defines exactly one sequence.
+>
+> The **tail** from $N$ on is $a_N,\ a_{N+1},\ a_{N+2},\ \ldots$
 
-There are three usual ways to tell somebody a row.
+How to read the signs: $n\ge1$ says "$n$ is at least 1". The small number below the line is the number of the lamp, and it is not multiplied by anything. So $a_{n+1}$ is the lamp after lamp $n$, while $a_n+1$ is a place one metre beside lamp $n$. The second lamplighter writes her rule as
 
-| Way | The row | Its first terms |
+$$a_1=36,\qquad a_{n+1}=\tfrac12a_n+10.$$
+
+In other words, a sequence is a function in which only the numbers 1, 2, 3, ... may go in. The chart in Figure 3 is the graph of such a function. It has separate points and no line, because there is no lamp $2\frac12$.
+
+One word of this tale has no exact meaning yet: "goes". The box does not use it. The next tale gives it one.
+
+## Alice's notebook
+
+| Idea | Picture to remember | What it is for |
 |---|---|---|
-| A formula for each rope | $a_n=20-(-1)^n\dfrac{20}{n}$ | $40,\ 10,\ 26.7,\ 15,\ 24$ |
-| A first term, and a rule from each term to the next | $a_1=100,\quad a_{n+1}=\dfrac{a_n}{2}+8$ | $100,\ 58,\ 37,\ 26.5,\ 21.25$ |
-| Words | $a_n$ is the $n$-th prime number | $2,\ 3,\ 5,\ 7,\ 11$ |
+| Sequence | A number goes in, a lamp comes out | Speak about endlessly many places with one rule |
+| $a_n$ and $(a_n)$ | One lamp, and the whole channel | Say which of the two we mean |
+| Recursion | Each lamp is measured from the lamp before | Describe growth and repetition step by step |
+| Chart of a sequence | Two arms with the same lights and other charts | See the order, which a set of places has lost |
+| Tail | The row behind the plum tree | Forget a bad beginning |
+| "Nearer and nearer" | A boat in a kitchen | Remember that these words are not enough |
 
-Two rows are equal if they agree at every rope. It is not enough that the same places appear. The west row and the east row have the same set of values, $\{10,30\}$, and they are different sequences. A set forgets the order, and it forgets how often. A sequence forgets nothing.
+## Think about it
 
-If you take away the first lamps, what is left is called a **tail** of the row. You will hear one phrase very often in this book: "from some rope on". It means that there is a rope after which all the lamps do what you say, and that nobody cares about the ones before it. Whatever is true only of the first million terms says nothing about where a row goes.
+1. The second lamplighter starts at 20 and not at 36, with the same rule. What does her row look like, and why?
+2. A row begins with 1, 2, 4. What is the next term?
+3. Can each lamp be nearer to the mark 20 than the one before, although the row does not go to 20?
 
-## Puzzles
-
-1. A row begins $1, 4, 9, 16, 25$. Find a formula. Is there a lamp at mark 26?
-2. The storm puts out the first six lamps of the row $a_n=\dfrac1n$. The lamplighter gives the remaining ropes new numbers, 1, 2, 3 and so on. What is the formula now?
-3. A row begins $2, 4, 6, 8$. Oliver bets that the next lamp hangs at 10. Can he lose?
-
-::: answers
-**1.** The rule $a_n=n^2$ gives these five. With this rule there is no lamp at 26, because 26 lies between $5^2$ and $6^2$, and the row only goes up. **2.** The new rope 1 is the old rope 7, so the formula is $\dfrac{1}{n+6}$. It is a different row, and it goes to the same place. **3.** Yes. The rule $2n+(n-1)(n-2)(n-3)(n-4)$ gives 2, 4, 6, 8 and then 34. A few lamps never tell you the rule. In a quiz one bets on the plainest rule. A pilot asks to see it.
+::: {.answers}
+**Answers.** 1. Half of 20 is 10, and 10 more is 20. So each lamp stands at 20. The rule leaves this one place where it is, and that is a hint about where her other rows go. 2. Nobody can know. The rule may be "double it", and then the next term is 8. It may be "add 1, then 2, then 3", and then it is 7. Three terms do not decide a rule, and neither do three hundred. 3. Yes. Take lamps at $25+\frac1n$. Each is nearer to 20 than the one before, but no lamp is nearer than 5 metres.
 :::
 
-## Where the story is not quite true
+## History notes
 
-A river ends, and so its ropes end too. A sequence does not end. Each whole number has its rope. When Palsev asks where the lamps go, she asks about the rule and not about the wood and the wire, and in this chapter the river is always as long as the rule. A real deep channel also does not know any formula. It is where the water has left it, and a real pilot takes soundings. And a lamp that hangs behind another lamp does not quite disappear. In clear air you would see that the light is a little stronger.
-
-## On the landing
-
-Oliver washed up. There was a great deal of it, because the landlady had cooked for a full house, as she does every day, in case one comes. He sang while he did it, so that it went faster. Alice dried, and she wrote it down, because it was useful.
-
-::: verse
-| Don't tell me where a lamp may be,
-| nor yet how many burn.
-| Tell me the first, and two, and three,
-| and take them in their turn.
-| A dozen here may dance about,
-| a hundred may be wrong.
-| The wind can blow the first ones out,
-| the row is just as long.
-:::
-
-"*And how near?*" said Oliver into the dishwater. "What sort of question is that? They go to twenty. Near is near."
-
-"I don't think it is," said the landlady.
-
-She said it in such a strange voice that they both turned round. She was standing in the doorway to the guest room with a candle, and she was not looking at them. On the wall in there, over a little shelf, somebody had written something with a carpenter's pencil. It was in the same thin hand as the two words in the book.
-
-*Name how near, and I name the day from which I am always nearer.*
-
-Under it stood the word *landlady*. It stood there nine times, and each time it was a little smaller and a little more angry.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Go and see · The library of rows**
-
-In early 1964 Neil Sloane was a student at Cornell University. In his work he met the row 1, 8, 78, 944, and he wanted a formula for the $n$-th term. No book in the library had it. So he began to write rows of numbers on file cards and put them in order, like words in a dictionary. In 1973 the cards became a book with 2,372 sequences. Today it is the On-Line Encyclopedia of Integer Sequences, open to everybody at oeis.org. Type in the first few terms of a row, and it shows you the rows that begin like that. The row of 1964 is in it too. Its number is A000435.
+**The man who collected sequences.** In 1964 Neil Sloane was a graduate student at Cornell University. In his work he met the numbers 1, 8, 78, 944 and looked for a formula for the $n$th term. The library had books with many similar rows, but this one was missing. So he began to write sequences on file cards, sorted by their first numbers. The cards became a book with 2,372 sequences in 1973, and a second one with 5,487 in 1995. By the early 1990s the letters with new sequences filled more than a cubic metre. Today the collection is on the web, and one can type in the first terms and see which known rows begin like that.
 
 *Source: "Welcome to The On-Line Encyclopedia of Integer Sequences", section "Brief History", oeis.org.*
-:::
 
-::: card
-**At work today · Same lamp, other row**
+**Heron looks only at the term before.** Heron of Alexandria wanted the square root of 720. He began with 27, because $27^2=729$ is near. He divided 720 by 27, which is $26\frac23$, added 27 and took half: $26\frac56$. The square of this number is $720\frac1{36}$. If that is not good enough, he wrote, do the same again with the new number. This is a recursion. The method is far older than Heron: the Babylonians knew it about two thousand years before him.
 
-Real lamps at sea say who they are by the order of light and dark. An isophase light is bright and dark for equally long. In a flashing light the dark lasts longer than the bright, and in an occulting light the bright lasts longer than the dark. The coast guard of the United States prints them all in the *Light List*, and there each kind has a short name. "Fl (2)" means that two flashes come together, again and again. "Fl (2+1)" means two flashes and then one, and that is another lamp. The number of flashes in a night may be the same. The order is not, and the order is the name.
-
-*Source: United States Coast Guard, Light List, Volume I, Atlantic Coast, table "Characteristics of Lights".*
-:::
-
-::: links
-**Next tale:** 2.2, *Name How Near*, where Oliver says "a hair's breadth", and it does not help him.
-
-**Look back:** 1.1, *The Landing without a Mark*. There one rope had very many marks. Here very many ropes have one lamp each.
-
-**A postcard from the station A1** (Linear Algebra): *"Dear Alice, a hundred numbers in a list were one point with a hundred directions. A list that never ends is a point too. Bring a large map. Edmund & Sons, Red Roof Village."*
-
-**In the Math3 Handbook:** N1, section 2.1, example `ex:seq-first-terms`, pitfall `pit:seq-not-a-set` and the paragraph on tails.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "Heron of Alexandria", MacTutor History of Mathematics Archive, University of St Andrews.*

@@ -1,66 +1,48 @@
 # Plan: The Walker's Bet
 
-N1, Chapter 2, sections 2.1 to 2.7. This page is for writers. It tells the end.
+N1, Chapter 2, sections 2.1 to 2.7 and the workshop. This page is for writers. It has the knowledge list of the chapter.
 
-| Line | Answer |
-| --- | --- |
-| Trouble | Fog. The mail boat has to go 32 kilometres up the river, from the inn to the locks. The pilot sees three lamps at a time, and she must know where the whole row of lamps goes |
-| Clock | The mail must be at the lowest lock by Saturday at dusk, because the last ship of the winter takes it up. The chapter starts on Monday |
-| Mystery | A bet on the wall of the inn: "Name how near, and I name the day from which I am always nearer." Under it lie nine things, each smaller than the one before, and beside each stands a day. The guest has never said what it is that comes nearer |
-| Low point | 2.5. The lamp of the mail boat goes out in the thickest fog, a few hundred metres before the weir, and nobody can see her |
-| Rescue | The two boats at her sides can be seen, and what is always between them must go where they go |
-| Tool | A bet between two people. One names how near, and the other one names the lamp from which on it holds |
-| Door riddle | It is printed over 2.1. The answer is the limit: the place where the lamps go, and where no lamp has to hang |
-| Way out | On Saturday Oliver plays the bet from the other side and wins it, and so he knows why he has lost it. The boat lies before the lowest lock. The water in the lock rises a little more slowly each hour, and nobody knows whether it will run over. This opens Chapter 3 |
+The place is an inn on the bank of a channel of the Long River, with the name At the Last Step But One. The people here have many words for "nearer" and no word for "arrived". Each evening one new lamp is lit on a post in the channel: lamp $n$ on day $n$, $a_n$ metres from the bank of the inn. The guest is Palsev, the pilot of the mail boat, a woman in yellow oilskin with a pipe and no tobacco. On the wall of the inn hangs a card with a bet: "Name how near, and I name the day from which I am always so near." It is signed "The Walker". The Walker is never seen and sends a postcard each Monday, each from half as far away as the last. In Vietnamese Palsev is "bà Palsev", and the Walker is "Người Đi Bộ". The landlady of the inn, two harbour masters and a brass band have no names.
 
-## The lamps
+## The knowledge list
 
-The old ferry ropes of Chapter 1 have relatives here. Every ten metres a rope goes across the river, from bank to bank, about three metres over the water. The ropes have numbers, 1, 2, 3, and so on up the river. Each rope has a mark for each metre, counted from the side of the inn. On each rope hangs one lamp, and the deep water is under the lamp. So a row of lamps is a list of numbers: at rope $n$ the lamp hangs at the mark $a_n$.
-
-The river ends, and the ropes end with it. The rule of a row does not end. Palsev says this in 2.2, and it is said again where the story is not quite true.
-
-## The chain
-
-| Day | Tale | What happens | Then |
+| Section | Idea | Wrong belief | Scene |
 | --- | --- | --- | --- |
-| Monday | 2.1 The Lamps along the Channel | Behind the inn the river has two arms, and in each of them one sees two lights, at 10 and at 30. Oliver bets that the arms are the same. In the west arm the lamps jump to and fro for ever, and in the east arm only the first one is wrong. Beyond the arms the real row begins: 40, 10, 26.7, 15, 24 | so the pilot asks where they all go, and Alice asks back: how near? |
-| Tuesday | 2.2 Name How Near | The bet on the wall. Oliver plays against the lamps, and Alice names the rope for each nearness that he names, until he asks for a rope that is good for all of them. The river has no such rope, and the bet never promised one. It is a loss | so they can start, and Oliver takes the smallest thing on the shelf with him in an envelope |
-| Wednesday | 2.3 You Cannot Land in Two Harbours | The mail boat swings at her line and swings less with each bell. Two sailors have each built a gangplank, one at 12 and one at 18, and each swears. Oliver looks at the middle, 15: she cannot be on both sides of it. She comes to rest at 14 | so there is one plank too many, and it becomes the bridge to a second boat |
-| Thursday | 2.4 Two Boats on One Rope | The mail is too heavy for the shallow reach, so half of it goes into a barge. A rope with the lanterns hangs between the two boats. Alice asks each boat for half of the nearness. Then the rope is at rest too | so three boats go on in a row, side by side |
-| Friday | 2.5 The Boat between Two Boats | A floating beam shuts the river, with a gap in it. Oliver is on the bank to open it. The mail boat is dark in the fog. He sees only the boats at her two sides, and he opens at the right place | so she is through, but water has come in, and the book of the pilot is wet |
-| Friday night | 2.6 The Pilot's Little Book | Before the locks lie two gates, the lock at 1 and the weir at 0. The book has four rows, and the last column is washed out. Tonight's row is the $n$-th root of $n$. It climbs, and Oliver wants to turn back. At the third rope it turns round | so they reach the lock |
-| Saturday | 2.7 The Lamp That Goes Away | A row of lamps climbs the hill beside the stair of locks, and each step is smaller than the one before. Oliver first thinks that it stops. Then he takes the bet himself: name how high, and I name the lamp | so he writes his name under the bet, and a stake with 32,768 stands beside the path |
-
-The batons are a question (2.1), a poppy seed in an envelope (2.2), a plank (2.3), three boats in a row (2.4), a wet book (2.5), a row of lamps up a hill (2.6) and a lock that fills (2.7).
-
-## Who finds what
-
-| Tale | Who finds the idea | Who is wrong |
-| --- | --- | --- |
-| 2.1 | Alice | Oliver, who thinks that two rows with the same places are the same row |
-| 2.2 | Alice | Oliver, who wants one rope for every nearness. The tale ends with a loss |
-| 2.3 | Oliver | The two sailors, and both of them |
-| 2.4 | Alice | Oliver, who thinks that two errors make one that never rests |
-| 2.5 | Oliver | Palsev, who thinks that what is not seen cannot be known |
-| 2.6 | Alice | Oliver, who thinks that a row that climbs goes on climbing |
-| 2.7 | Oliver | Oliver first, who thinks that smaller steps must come to rest |
-
-## New people
-
-- **Palsev**, the pilot of the mail boat, a woman of about sixty in a yellow oilskin with a pipe that is never lit. She does not ask where a lamp is. She asks where they all go. The name is made from *pal* and *sev*, "flow". A search of the web on 2026-12-29 found no book, film or game with this name.
-- **The landlady** of the inn. She has only her trade and no name. She has lost the bet nine times, and she is still angry about the ninth.
-- **The two sailors** of the mail boat, a long one and a short one. They agree about nothing and row in time.
-
-## Things that must agree
-
-- The bet has these words and no others: "Name how near, and I name the day from which I am always nearer." It is a bet, and not yet the promise with two letters. The letter ε comes in 2.2 as the name for what one player says.
-- The nine things on the shelf are a loaf (a quarter of a metre), a roll, an egg, a walnut, a hazelnut, a pea, a lentil, a mustard seed and a poppy seed (one 1,024th of a metre). Each is half of the one before. Each day is a Saturday, and each is one week later than the one before. The first one is in the middle of April. The guest comes nearer to the source, and nobody says it in this chapter. The landlady says only: "The guest never said to what."
-- The price of the bet: who loses writes the name under it on the wall. The word "landlady" stands there nine times. Oliver sends his name on a postcard in 2.7.
-- The row of the main river is 20 + 20/n at the odd ropes and 20 − 20/n at the even ones: 40, 10, 26.7, 15, 24, 16.7, 22.9, 17.5. No lamp hangs at 20.
-- Within one metre from rope 21, within ten centimetres from rope 201, within one centimetre from rope 2,001. The river has 3,276 ropes from the inn to the locks. A hair, a tenth of a millimetre, would need rope 200,001.
-- The mail boat on Wednesday is at 22, 10, 16, 13, 14.5, 13.75, at one bell after the other. That is $14+8\left(-\tfrac12\right)^{n-1}$.
-- The marks are counted from the side of the inn. In a picture that shows a row, the number of the rope goes to the right and the mark goes up.
-- It is January. There is snow on the banks, and the river is the only one in the land that is not frozen.
-- Nobody sees the guest. The entry in the book of the inn is six weeks old: "Nearly there."
-- The stake with 32,768 stands beside the path at the lowest lock on Saturday evening. Nobody pulls it out. Alice writes the number under the 65,536 of last week. There is no other stake and no other word about one.
-- Debts: Oliver has washed up at the inn on Monday and Tuesday. He has no debt when the chapter ends, only a name on a wall.
+| 2.1 | A sequence is a rule that gives one number to each of 1, 2, 3, ... | It is a long list that has an end | Lamp 1, lamp 2, lamp 3 on the posts |
+| 2.1 | $a_n$ is one term, $(a_n)$ is the whole sequence | The two signs mean the same | One lamp and the whole row |
+| 2.1 | A formula, a step from the term before, or a description can give the rule | Without a formula there is no sequence | Three lamplighters, three rules |
+| 2.1 | The order belongs to the sequence | The set of the values is enough | Two arms of the channel show the same two lights |
+| 2.1 | Where a sequence goes depends only on its tail | Each term counts | The cook has hung the first lamps in a plum tree |
+| 2.1 | "Always nearer" does not say where the terms go | What comes nearer and nearer goes there | The mail boat in the kitchen of the inn |
+| 2.2 | The limit is a bet: first the nearness $\varepsilon$, then the day $N$ | A limit is a last step that is reached | The card on the wall |
+| 2.2 | $N$ depends on $\varepsilon$, and a later $N$ is as good | One must find the smallest $N$ | From a boot to a hair's breadth |
+| 2.2 | A proof gives an answer for each $\varepsilon$ at one time | Many good trials are a proof | A rule for the day, and not a list of days |
+| 2.2 | Near again and again is not enough: "always from that day on" | A row that visits a place goes to it | The row that jumps between 12 and 28 |
+| 2.2 | The order of the two questions counts | Day first and nearness second is the same bet | Oliver turns the card round and wins too much |
+| 2.2 | A sequence without a limit diverges | Each sequence goes to a place | The jumping row fits into no narrow band |
+| 2.3 | A sequence has at most one limit | A boat can be near two places in the end | Two harbour masters, 12 and 18, and a brass band |
+| 2.3 | From the later of two days both promises hold | Each promise has its own day, so they never meet | The later day on the calendar |
+| 2.3 | A convergent sequence is bounded | An endless list can always grow out of a fence | A carpet that is long enough for all days |
+| 2.3 | A finite list has a largest number, an endless list need not have one | There is always a largest | The first twelve days |
+| 2.3 | Bounded is not enough for a limit | What stays in a fence comes to rest | The jumping row on the carpet |
+| 2.3 | Unbounded means: no limit | One must try each place | A quick test |
+| 2.4 | The limit of a sum or a difference: each part gets half of the allowed error | Two errors cannot be kept small together | Two boats and the washing line between them |
+| 2.4 | The limit of a product: the error is two strips | The error of a product is the product of the errors | The tarpaulin over the mail |
+| 2.4 | The limit of a quotient needs a denominator with a limit that is not 0 | One may divide always | Sharing the soup among almost nobody |
+| 2.4 | Divide by the highest power, then use the rules | One must play the bet each time | $(3n^2+n)/(n^2+5)$ |
+| 2.4 | The rules go in one direction, and for a fixed number of parts | If the sum rests, the parts rest | Two boats that swing against each other |
+| 2.5 | $a_n \leq b_n$ passes to the limits | Order can turn round in the end | Two boats that never change sides |
+| 2.5 | Strict order becomes weak | $a_n < b_n$ gives $a < b$ | A gap that shrinks to nothing |
+| 2.5 | The squeeze theorem gives the limit and also that it exists | One must know the limit of the middle first | Geese on one side, trombones on the other |
+| 2.5 | Both outer sequences need the same limit | Between two quiet boats all is quiet | A free lane of 12 metres |
+| 2.5 | The width between the outer boats is an error bound | The theorem says nothing about one day | How wrong can the pilot be tonight? |
+| 2.6 | $1/n^k \to 0$ and $\sqrt[n]{c} \to 1$ | A root of a big number stays big | The pilot's little book |
+| 2.6 | $r^n \to 0$ for $\lvert r\rvert < 1$, by Bernoulli's inequality | It is a matter of taste | The cake of the landlady |
+| 2.6 | $\sqrt[n]{n} \to 1$, and one more term of the binomial is needed | $n$ grows, so its root grows | A tug of war that surprises Oliver |
+| 2.6 | $n^k/r^n \to 0$ for $r > 1$ | $n^{10}$ beats $1.1^n$ for ever | The tortoise and the interest |
+| 2.6 | Early terms can go the wrong way | What grows at first grows always | 0.5, 1, 1.125, 1, 0.78 |
+| 2.7 | $a_n \to \infty$: name how high, and I name the day | Small steps come to a stop | A lamp on a kite, $\sqrt{n}$ metres high |
+| 2.7 | Unbounded is not the same as going to infinity | High again and again is enough | The kite that comes down for tea |
+| 2.7 | $\infty$ is not a number and not a place | One can calculate with it | A harbour without a quay |
+| 2.7 | $1/a_n \to 0$ if $a_n \to \infty$, and back only for positive terms | It works back always | The angle of the string |
+| 2.7 | $\infty - \infty$ and $0 \cdot \infty$ have no fixed answer | $\infty - \infty = 0$ | Two kites, and three differences |
