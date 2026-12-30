@@ -1,6 +1,8 @@
 ---
 title: Where Is the Boat Going?
 form: 2
+quote: "I was going the right way. It was the river that was wrong."
+by: "Oliver, wet to the knees"
 ---
 
 By the time the Long River reaches Red Roof Village it has come so far that it sees no reason to hurry over the last mile. It goes past a white lighthouse and an old wooden landing, and then it becomes the sea.
