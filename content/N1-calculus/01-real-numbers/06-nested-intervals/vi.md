@@ -1,276 +1,179 @@
 ---
 title: Những chiếc hộp khép dần
+form: 2
+quote: "Xin nhẹ tay. Bên trong có một cái hộp. Bên trong hộp có gì: xem hộp."
+by: "Nhãn dán trên một bưu kiện ở bến thứ nhất"
 ---
 
-::: sofar
-**Chuyện đã qua.** Cái vạch trên sợi dây mới đã có tên là √2, và thứ Bảy thì dây xong. Bà bện dây tìm một chỗ bằng chỉ và dao. Sau cánh cửa thứ hai trong xưởng, chồng bà ngồi cưa gỗ và không đồng ý với bà. Tối thứ Năm ông gửi cho hai anh em một chiếc hộp gỗ, đầu bên trái có số 1, đầu bên phải có số 2. Trong hộp có một cái hộp.
+Bưu kiện đề gửi giáo sư Abel, dài một mét, và bà Fenoth nhất định không cho xuống đò. Người lái đò ở bến thứ nhất chở gì cũng phải điền tờ khai. "Bên trong có gì?" tờ khai hỏi. Chưa thấy tận mắt thì bà chưa ghi.
+
+Thế là họ mở hộp ra trên bàn. Trong hộp có một cái hộp, chỉ dài bằng nửa hộp ngoài. Trong cái ấy lại có một cái hộp nữa, dài bằng nửa cái thứ hai. Dọc theo cạnh mỗi hộp, ai đó đã in một đoạn thước dây, nhờ vậy mà thấy được chúng nằm ở đâu: hộp thứ nhất từ vạch $1$ đến vạch $2$, hộp thứ hai từ $1$ đến $1{,}5$. Có một tấm thiệp ghi rằng món quà của giáo sư nằm trong *tất cả* các hộp, và không có hộp nào là hộp cuối cùng.
+
+"Thế thì rỗng rồi," Oliver nói. Bà Fenoth cầm bút chì chờ trên tờ khai. Bưu kiện rỗng được chở miễn phí, bưu kiện có đồ thì một xu. Rốt cuộc trong ấy có gì không?
+
+## Những đầu hộp biết đi
+
+Alice ghi lại mấy hộp đầu tiên.
+
+| Hộp | Đầu trái | Đầu phải | Độ dài |
+|---:|---:|---:|---:|
+| 1 | 1 | 2 | 1 |
+| 2 | 1 | 1,5 | 1/2 |
+| 3 | 1,25 | 1,5 | 1/4 |
+| 4 | 1,375 | 1,5 | 1/8 |
+| 5 | 1,375 | 1,4375 | 1/16 |
+
+![Hình 1. Những hộp đầu tiên của bưu kiện, hộp sau nằm trong hộp trước. Hai tấm ván ở hai đầu cũng thuộc về hộp.](figs/01-vi.svg)
+
+Oliver giải thích vì sao trong ấy phải rỗng. Hộp sau chật hơn hộp trước. Đến cuối cùng thì hết chỗ, mà hết chỗ thì còn đặt quà vào đâu. Nghe có lý, và giá mà có cái "cuối cùng" ấy thì đã thành một chứng minh. Nhưng làm gì có hộp cuối cùng để mở ra mà thấy nó rỗng. Mở hộp nào ra cũng còn chỗ. Câu hỏi là về tất cả các hộp cùng một lúc: có điểm nào nằm trong hộp thứ nhất, cả trong hộp thứ hai, thứ ba, và trong mọi hộp sau đó không?
+
+Mỗi hộp là một khúc của đường thẳng, kể cả hai đầu. Khúc ấy được viết là $[a;b]$ và gồm mọi $x$ có $a\le x\le b$. Người ta gọi đó là một **đoạn**. Nếu hộp sau nằm trong hộp trước thì ta nói các hộp **lồng nhau**. Số thứ tự của hộp được viết nhỏ ở dưới chữ: hộp thứ $n$ là $[a_n;b_n]$.
+
+Bây giờ bạn hãy đọc bảng từ trên xuống. Đầu trái không bao giờ lùi sang trái. Đầu phải không bao giờ lùi sang phải. Và không đầu trái nào vượt qua được một đầu phải, dù là đầu phải của một hộp khác hẳn. Lấy đầu trái của hộp $3$ và đầu phải của hộp $5$ mà xem. Hộp $5$ nằm trong hộp $3$, nên đầu trái của hộp $5$ không ở trước $1{,}25$, còn đầu phải của hộp $5$ lại ở xa hơn đầu trái của chính nó. Trong hai hộp thì luôn có một hộp nằm trong hộp kia, nên với hai hộp bất kỳ chuyện cũng như vậy.
+
+![Hình 2. Các đầu trái đi sang phải, các đầu phải đi sang trái, và không bên nào vượt qua bên nào. Điểm đầu tiên mà không đầu trái nào vượt qua là s.](figs/02-vi.svg)
+
+Vậy các đầu trái là một đám đông đi sang phải, và mỗi đầu phải là một điểm mà không ai trong đám ấy vượt qua. Đến đây Alice nhìn lên tường. Trên chiếc đinh thứ mười hai có treo quy tắc về những đám đông như thế, tức là tiên đề về tính đầy đủ: nếu có một điểm không ai vượt qua thì có một điểm đầu tiên như vậy. Gọi $s$ là điểm đầu tiên mà không đầu trái nào vượt qua. Nó nằm ở đâu?
+
+- Nó không ở trước đầu trái nào, vì không đầu trái nào vượt qua nó.
+- Nó không ở sau đầu phải nào, vì mỗi đầu phải cũng là một điểm không ai vượt qua, mà $s$ là điểm đầu tiên trong số đó.
+
+Vậy $s$ nằm giữa hai đầu của mỗi hộp, nghĩa là nằm trong tất cả các hộp. Đó là **tính chất dãy đoạn lồng nhau**: các hộp có đủ hai đầu, lồng vào nhau không dứt, bao giờ cũng có một điểm chung.
+
+"Một điểm," bà Fenoth ghi vào tờ khai. Rồi bà dừng bút. Có đúng là một không?
+
+## Trong ấy có mấy món quà
+
+Giả sử trong bưu kiện có hai món quà, ở hai điểm khác nhau, cách nhau một khoảng $d$. Cả hai đều nằm trong mọi hộp. Thế thì hộp nào cũng phải dài ít nhất là $d$. Nhưng độ dài các hộp cứ giảm đi một nửa. Hộp thứ mười một đã ngắn hơn một phần nghìn mét, và bạn đưa ra số nào lớn hơn $0$ thì cũng có hộp ngắn hơn số ấy. Vậy có một hộp quá ngắn, không đủ chỗ cho cả hai.
+
+![Hình 3. Hai điểm cách nhau d không thể cùng nằm trong một hộp ngắn hơn d.](figs/03-vi.svg)
+
+Thế là bưu kiện chứa đúng một điểm. Giáo sư nhận ra ngay, vì các vạch trên thước dây là của một người quen cũ. Bình phương các đầu trái thì luôn được số bé hơn $2$, bình phương các đầu phải thì được số lớn hơn $2$. Điểm nằm trong mọi hộp là $\sqrt2$. Nhân ngày sinh nhật, một đồng nghiệp đã tặng ông một điểm trên đường thẳng, và gói rất cẩn thận.
+
+Nếu độ dài không giảm về $0$ thì sao? Ta lấy các hộp từ $-\frac1n$ đến $1+\frac1n$. Chúng cũng ngắn dần, nhưng không bao giờ ngắn xuống tới $1$. Nằm trong tất cả các hộp ấy là cả một khúc từ $0$ đến $1$, kể cả hai đầu. Tính chất trên vẫn đúng, có điều món quà to hơn.
+
+![Hình 4. Những hộp luôn dài hơn 1. Thứ nằm trong tất cả các hộp là cả một khúc của đường thẳng.](figs/04-vi.svg)
+
+## Bưu kiện của Oliver
+
+Oliver cũng muốn gửi một bưu kiện, và để đỡ tốn gỗ, cậu bỏ hai tấm ván ở hai đầu. Hộp thứ nhất của cậu từ $0$ đến $1$, hộp thứ hai từ $0$ đến $\frac12$, hộp thứ ba từ $0$ đến $\frac13$, cứ thế mãi. Hộp nào cũng bắt đầu ở $0$, nhưng ở $0$ không có ván, đầu kia cũng không, nên hai đầu không thuộc về hộp. Một khúc như thế gọi là một **khoảng**, viết với dấu ngoặc tròn là $(0;\frac1n)$.
+
+Rồi cậu bỏ quà vào. Món quà là một hạt đậu bé tí, cậu đặt ở vạch $0{,}1$. Trong chín hộp đầu, hạt đậu nằm yên. Hộp $10$ đi từ $0$ đến $0{,}1$, không kể hai đầu, và thế là hạt đậu ở ngoài. Cậu dời nó đến $0{,}01$ thì hộp $100$ làm rơi. Đặt gần $0$ đến đâu thì cũng có hộp quá ngắn, vì $\frac1n$ xuống thấp hơn bất kỳ số nào lớn hơn $0$. Còn ngay tại $0$ thì hạt đậu chưa bao giờ ở trong hộp.
+
+::: {.verse}
+**Quà của Oliver**
+
+| Cậu đem đóng hộp gửi quà,
+| Hai đầu không ván, gọi là nhẹ thôi.
+| Đặt vào hạt đậu, xong rồi,
+| Chưa qua mười hộp, đậu rơi ra ngoài.
+| Dời vào sát vạch, vẫn sai,
+| Đậu nằm thêm được ít ngày rồi lăn.
+| Đặt ngay đầu hộp, hụt chân,
+| Vì đầu có ván nào ngăn giữ đâu.
+| Buộc dây cẩn thận trước sau,
+| Lắc lên nghe thử hồi lâu, chẳng gì.
+| Ngoài thùng nắn nót cậu ghi:
+| "Hộp này rỗng tuếch. Tôi thì biết ngay."
 :::
 
-Đến cái hộp thứ sáu là hết mở được bằng móng tay.
+![Hình 5. Hộp của Oliver không có hai đầu. Hạt đậu ở 0,1 bị rơi ở hộp thứ 10, hạt nào nằm gần 0 hơn thì rơi muộn hơn.](figs/05-vi.svg)
 
-Mở cái thứ bảy thì bà Fenoth cho mượn cây ghim mũ. Cái thứ tám chỉ to bằng vụn bánh, và không cách nào mở được. Thế mà nó kêu lục cục. Chẳng ai nghe thấy, chỉ có Euclid là chĩa một tai về phía nó và cứ để yên như thế.
+Còn nhiều cách khác để gửi đi một bưu kiện rỗng. Nếu hộp có đầu trái rồi chạy mãi về bên phải, ta viết là $[n;+\infty)$. Ký hiệu $+\infty$, đọc là "dương vô cực", không phải là một số, cũng không phải là một điểm. Nó chỉ nói rằng bên phải không có đầu. Các hộp $[1;+\infty)$, $[2;+\infty)$, $[3;+\infty)$ lồng nhau, và hộp nào cũng dài vô tận. Nhưng điểm nào rồi cũng bị một số nguyên vượt qua, nên không có gì nằm trong tất cả các hộp.
 
-Bây giờ chúng đứng thành hàng trên bàn bếp, từ cái dài bằng bàn tay cho đến cái gần như chẳng còn gì. Cái nào cũng dài đúng bằng một nửa cái trước. Hai đầu hộp nào cũng có số đóng bằng sắt nung, và đến mấy cái cuối thì hai anh em phải mượn kính của giáo sư.
+Còn nếu trên đường thẳng chỉ có phân số thì ngay cả bưu kiện của giáo sư cũng rỗng. Các hộp khép lại quanh $\sqrt2$, mà ở đó không có phân số nào.
 
-"Một và hai," Alice đọc. "Một và ba phần hai. Năm phần tư và ba phần hai. Mười một phần tám và ba phần hai." Cô thôi không vẽ nữa mà chỉ chép. "Lần nào ông ấy cũng để yên một đầu, còn đầu kia thì đẩy vào. Vào chính giữa."
+| Các hộp | Thiếu cái gì | Nằm trong tất cả các hộp |
+|---|---|---|
+| $[a_n;b_n]$, mỗi lần ngắn đi một nửa | không thiếu gì | đúng một điểm |
+| $[-\frac1n;1+\frac1n]$ | độ dài không về $0$ | khúc $[0;1]$ |
+| $(0;\frac1n)$ | hai đầu | không có gì |
+| $[n;+\infty)$ | đầu phải | không có gì |
+| như dòng đầu, trên đường thẳng chỉ có phân số | quy tắc thứ mười hai | không có gì |
 
-"Thế cái bến ở đâu?" Oliver hỏi.
+## Địa chỉ bằng chữ số
 
-Cô bình phương từng số, mất nửa tiếng. Rồi cô đặt bút xuống. "Ở giữa," cô nói. "Lần nào cũng thế. Số bên trái lúc nào cũng quá nhỏ, còn số bên phải thì không bao giờ. Nó ở trong cả tám cái."
+Bạn đã dùng loại bưu kiện này từ hồi nhỏ, vì mỗi số thập phân là một bưu kiện như thế. Lấy lại $\sqrt2=1{,}4142\ldots$, nhưng lần này chia mỗi hộp thành mười phần bằng nhau chứ không chia đôi. Chữ số $1$ trước dấu phẩy nói: trong hộp $[1;2]$. Chữ số đầu tiên sau dấu phẩy là $4$, cho biết phải mở phần nào trong mười phần ấy: $[1{,}4;1{,}5]$. Đó là phần thứ năm, vì phần đầu tiên mang số $0$. Chữ số tiếp theo nói $[1{,}41;1{,}42]$. Hộp sau dài bằng một phần mười hộp trước.
 
-Mặt trong bốn cái nắp đầu tiên, mỗi nắp có một dòng chữ. Phải mở được vào trong rồi mới đọc được:
+![Hình 6. Các chữ số của một số cho biết phải mở hộp nào trong mười hộp nhỏ.](figs/06-vi.svg)
 
-::: verse
-| Mở ra, lại gặp nắp thôi,
-| mở thêm nắp nữa, hỏi tôi chốn nào.
-| Bên trong còn rộng biết bao,
-| hộp con, hộp lớn, hộp nào cũng tôi.
+Vậy ai viết ra một hàng chữ số không dứt, bất kể là những chữ số gì, người ấy đã gói một bưu kiện có đúng một điểm ở trong. Mỗi hàng chữ số là một số.
+
+Chiều ngược lại cũng đúng. Lấy một điểm bất kỳ trong hộp $[1;2]$. Mười phần ghép lại kín cả hộp, nên điểm ấy nằm trong một phần nào đó. Phần ấy lại gồm mười phần nhỏ hơn, cứ thế mãi, và bước nào điểm ấy cũng có thêm một chữ số. Nếu nó nằm đúng ranh giới của hai phần thì ta quy ước lấy phần bên phải, phần bắt đầu từ điểm ấy. Chẳng hạn $1{,}25$ nằm trong $[1{,}2;1{,}3]$, rồi trong $[1{,}25;1{,}26]$, và từ đó về sau luôn nằm trong phần đầu tiên. Hàng chữ số của nó là $1{,}25000\ldots$, cũng không dứt. Vậy điểm nào trên đường thẳng cũng có địa chỉ.
+
+Nhờ vậy mà xử được một vụ cãi nhau mà hầu như lớp học nào cũng có lần xảy ra. Số $0{,}999\ldots$, toàn chữ số chín, nằm ở đâu? "Trước số $1$ một sợi tóc," Oliver nói. Ta thử mở ra xem. Các hộp là $[0{,}9;1]$, rồi $[0{,}99;1]$, rồi $[0{,}999;1]$. Số $1$ nằm trong tất cả, vì nó là đầu phải. Độ dài của chúng giảm về $0$, nên trong bưu kiện chỉ có một điểm. Do đó
+
+$$0{,}999\ldots=1.$$
+
+![Hình 7. Bưu kiện của số 0,999..., hàng dưới vẽ to gấp mười hàng trên. Số 1 là đầu phải của mọi hộp, và ngoài nó ra không có gì nằm trong tất cả các hộp.](figs/07-vi.svg)
+
+Số $1$ có hai địa chỉ, thế thôi. Oliver muốn có một sợi tóc ở giữa thì phải nói sợi tóc dày bao nhiêu, và sẽ có một hộp mỏng hơn sợi tóc ấy.
+
+Chữ số còn giúp phân biệt phân số với những số khác. Khi chia $1$ cho $7$, sau mỗi bước còn lại một số dư bé hơn $7$. Chỉ có bảy số dư như thế, nên phải có một số quay lại, và từ đó mọi thứ lặp lại từ đầu: $\frac17=0{,}142857\,142857\ldots$ Với mọi phân số, chuyện cũng như vậy. Với $\frac14$ thì sau hai bước số dư là $0$, và từ đó số dư $0$ quay lại mãi: $\frac14=0{,}25000\ldots$, chữ số lặp lại là chữ số $0$. Vậy hàng chữ số $0{,}101001000100001\ldots$, mỗi lần thêm vào một chữ số $0$, không phải là phân số, vì nó không bao giờ lặp lại.
+
+Có những chương trình máy tính cố ý tính theo kiểu này. Chúng không giữ một số đã làm tròn mà giữ hai đầu, và ở mỗi bước đều lo sao cho giá trị đúng vẫn nằm ở giữa. Tính toán để xây cầu mà có được một cái hộp chắc chắn chứa kết quả đúng thì ai cũng yên tâm hơn.
+
+## Con đường đã đi
+
+![Hình 8. Từ một bưu kiện đến địa chỉ cho mỗi điểm.](figs/08-vi.svg)
+
+"Bên trong: một điểm," bà Fenoth ghi. "Chiều dài: không. Cân nặng: không." Bà vẫn lấy một xu, tính tiền giấy gói. Giáo sư ngồi ở ghế dài cạnh bờ nước, đọc lại tấm thiệp. Mặt sau có mấy dòng:
+
+::: {.verse}
+**Tìm nhà**
+
+| Nhà tôi giữa một và hai,
+| Bác đưa thư nhớ, chớ sai lối vào.
+| Có mười cái ngõ, chọn nào?
+| Ngõ mang số bốn, rẽ vào là ra.
+| Bên trong lại có mười nhà,
+| Gõ nhà số một, lại ra mười gian.
+| Mỗi gian lại có mười ngăn,
+| Bác ngồi mép nước, băn khoăn một mình:
+| "Đường đi tôi thuộc phân minh,
+| Mà tìm cái cửa, thật tình, chưa ra."
 :::
 
-![Hình 1. Tám chiếc hộp, cái nào cũng dài bằng nửa cái trước. Đường gạch đứt đi xuyên qua tất cả.](figs/1-boxes.svg)
-
-## Đừng mang cái gì cắt được
-
-Sáng thứ Sáu hai anh em đứng trước cửa xưởng, và Oliver dốc hết túi ra. Có một con dao nhíp, nửa cái kéo, và một cái mở đồ hộp mà cậu không giải thích nổi. Cậu xếp tất cả xuống tuyết. Alice thì chỉ mang theo những câu hỏi của mình, mà cái đó không ai dặn gì.
-
-"Chào ông ấy hộ tôi nhé," bà bện dây nói, không ngẩng lên. *Phập.* "Ông ấy chẳng nghe thấy đâu. Đang cưa."
-
-Sau cánh cửa thứ hai có mùi gỗ mới, và mọi thứ rất ngăn nắp. Vợ thấp bao nhiêu thì chồng cao bấy nhiêu. Mỗi bên tai ông cài một cây bút chì. Và ông nói chuyện theo cách mà cứ sau mỗi câu, người ta lại tưởng đó là câu cuối.
-
-"Đấy," ông nói.
-
-Ở đấy có một sợi dây. Nó cũng to bằng cánh tay, chui vào qua một ô cửa bên này và chui ra qua một ô cửa bên kia, và trên nó không có sợi chỉ nào, cũng không có nhát cắt nào. Chỉ có hai tấm ván lồng vào nó, như vòng cổ lồng vào con chó, và giữa hai tấm ván là một cái nắp gỗ nhỏ.
-
-![Hình 2. Xưởng gỗ sau cánh cửa thứ hai. Sợi dây vào ở bên này, ra ở bên kia, và cái bến nằm đâu đó dưới cái nắp.](figs/2-workshop.svg)
-
-"Cái bến ở dưới nắp ạ?" Oliver hỏi.
-
-"Ừ."
-
-"Đúng chỗ nào ạ?"
-
-Ông thợ nghĩ một lát. "Tôi không biết," ông nói. Một lúc lâu trôi qua. "Tôi biết chỗ nào không phải."
-
-Ông cho hai anh em xem cách làm. Ông bắt đầu với hai tấm ván đầu, một tấm ở chỗ một đoạn, một tấm ở chỗ hai đoạn. Đó là cái hộp thứ nhất. "Hộp to thì chỉ có ván thôi," ông nói. "Còn lại là không khí. Gỗ đắt lắm." Rồi ông đến chỗ chính giữa và hỏi nó đúng một câu: *nhân với chính mình thì có nhỏ hơn hai không?* Nó bảo có thì tấm ván bên trái dời vào giữa. Nó bảo không thì tấm bên phải dời. Thế là được cái hộp thứ hai.
-
-"Rồi lại thế nữa," Oliver nói.
-
-"Rồi lại thế nữa."
-
-Đến lần thứ mười, cái hộp dài bằng bề ngang bàn tay. Mười phân, từ một trăm mét. Đến lần thứ mười bảy thì chưa được một mi li mét. "Lúc ấy tôi phải lấy cặp kính kia," ông thợ nói.
-
-"Thế khi nào thì ông dừng ạ?"
-
-"Khi khách bảo là gần đủ rồi." Ông đưa cưa hai cái. "Ai cũng bảo thế. Lúc nào cũng sớm quá." Ông nhìn sợi dây như người ta nhìn một con đường mà mình chưa được đi đến cùng. "Tôi thì tôi làm tiếp."
-
-## Không có ván
-
-Alice đi một vòng quanh sợi dây. "Sao ông biết là trong ấy có cái gì ạ?" cô hỏi.
-
-"Trong cái hộp này?"
-
-"Trong *tất cả* cơ ạ. Cùng một lúc. Ông mới làm mười cái. Nhưng ông bảo ông làm tiếp, thế thì hộp ở trong hộp ở trong hộp, không bao giờ hết."
-
-Vì câu ấy ông đặt cái cưa xuống. "Nếu cái nào cũng nằm trong cái trước," ông nói, "mà cái nào cũng có đủ hai tấm ván, thì có một cái gì đó ở trong tất cả." Nghe là biết ông đã nói câu này nhiều lần, và lần nào cũng nói với cùng một người. "Tôi chưa gặp cái nào rỗng bao giờ."
-
-"Nhưng đã có ai nhìn vào *tất cả* các hộp đâu ạ."
-
-"Chưa," ông thợ nói. "Thế thì lâu lắm."
-
-Trong lúc ấy Oliver ngắm chỗ gỗ. Có cả một chồng ván đầu hộp to tướng, bào nhẵn, đánh bóng, và riêng mỗi tấm đã tốn công hơn cả phần còn lại của cái hộp. "Cần chúng làm gì ạ?" cậu hỏi. "Chúng chỉ là cái đầu mút thôi. Quan trọng là cái ở *giữa* chứ! Cháu thì cháu bỏ hết ván, thế là nhanh gấp đôi."
-
-Cây bút chì bên tai trái hơi nhúc nhích. "Thì cháu làm đi," ông thợ nói.
-
-"Cháu cá là cháu bắt được cái gì đó. Không được thì cháu quét xưởng."
-
-Cậu cầm phấn. Ở đầu sợi dây, chỗ mà trên bờ sông là cây cọc trắng, cậu kẻ một vạch. "Hộp của cháu bắt đầu ngay *sau* cái vạch này. Vạch thì không ở trong hộp, cháu làm gì có ván, cháu chỉ có phần ruột thôi. Hộp thứ nhất đi đến một đoạn, mà cái đầu ấy cũng không ở trong hộp. Hộp thứ hai đi đến một phần hai. Hộp thứ ba đến một phần ba, hộp thứ tư đến một phần tư. Cái nào cũng nằm trong cái trước, và ngắn bao nhiêu cũng được." Cậu phủi phấn khỏi tay. "Xong. Và bây giờ có cái gì ngồi trong ấy."
-
-"Ai cơ?" Alice hỏi.
-
-Ừ, ai? Bây giờ bạn cũng là khách. Hãy đưa cho ông thợ và cho Oliver một chỗ, và xem nó ở lại trong hộp được bao lâu.
-
-::: {.play #every-box}
-![](figs/play-still.svg)
-
-**Ai ở trong mọi chiếc hộp?** Có bốn đơn hàng. Ở đơn thứ nhất bạn làm việc của ông thợ, mỗi lần chọn nửa trái hoặc nửa phải. Ở ba đơn còn lại thì hộp đã làm xong, và bạn đưa ra một chỗ. Trò chơi sẽ nói hộp nào ném nó ra. Nếu bạn nghĩ chẳng có ai ở trong tất cả thì cứ nói ra. Trên giấy: một người nói một số lớn hơn 0, và người kia phải chỉ ra một chiếc hộp của Oliver không dài đến đấy. Ai cầm cự được lâu hơn?
-:::
-
-"Cái gì đó bé lắm," Oliver nói. "Một phần nghìn."
-
-"Hộp thứ một nghìn hết đúng ở đấy, mà đầu hộp thì không ở trong hộp. Nó bị ra ngoài."
-
-"Một phần triệu!"
-
-"Ra. Muộn hơn một tí." Cô thương anh, nhưng chưa đủ thương để thôi. "Anh nói gì thì nó cũng cách cái vạch một quãng. Rồi có một con mèo bước ngắn hơn quãng ấy. Đi một bước nó vẫn còn ở trước chỗ của anh, và có một cái hộp hết đúng ở đó."
-
-"Thế thì chính cái vạch. Cái vạch ở trước tất cả."
-
-"Cái vạch có ở *trong* đâu. Anh vừa nói đấy thôi. Anh làm gì có ván."
-
-Oliver nhìn cái vạch phấn, rồi nhìn vào ruột những chiếc hộp. Hộp nào cũng rộng chán. Hộp nào cũng có nhiều chỗ hơn mức người ta kể ra được. Vậy mà trong tất cả các hộp cùng một lúc thì chẳng có ai.
-
-"Cái nào cũng đầy," cậu nói, "mà tất cả thì rỗng. Chơi xấu thật." Rồi cậu cười, vì cái ấy hay, và vì người ta phải biết lúc nào là thua. "Có ván thì cái vạch đã ở trong rồi. Trong mọi hộp! Thế là anh bắt được. Tấm ván đâu phải cái đầu mút của hộp. Tấm ván *chính là chỗ ấy*."
-
-"Chổi," ông thợ nói, "ở sau cửa."
-
-![Hình 3. Ở trên là những chiếc hộp của Oliver. Chỗ nào rồi cũng có lúc bị ném ra. Ở dưới là chính những hộp ấy có thêm ván, và tấm ván bên trái ở trong tất cả.](figs/3-boards.svg)
-
-## Đỏ bên trái, xanh bên phải
-
-Oliver quét nhà, còn Alice đứng vướng chổi.
-
-"Tôi chưa gặp cái nào rỗng bao giờ thì chưa phải là lý do ạ," cô nói. "Ông Edmund cũng chưa gặp khách nào kêu thiếu vạch bao giờ. Cho đến khi gặp chúng cháu."
-
-Ông thợ không nói gì. Không phải là khó chịu. Chỉ là đến lượt ông, và ông nhường.
-
-Cô thò tay vào túi áo khoác. Trong ấy vẫn còn chỉ từ hôm thứ Tư, một nắm đỏ và một nắm xanh, mà chỉ thì không cắt được gì. Cô buộc một sợi đỏ vào tấm ván bên trái, chỗ nó đang đứng, một sợi vào chỗ nó đứng trước đó, và một sợi vào chỗ trước đó nữa. Những tấm ván bên phải thì cô buộc chỉ xanh. Đỏ, đỏ, đỏ, một khoảng trống, xanh, xanh. Cô biết bức tranh này. Chính cô đã làm ra nó, có điều từ phía bên kia.
-
-"Ván bên trái thì chỉ đi sang phải," cô nói. "Ván bên phải thì chỉ đi sang trái. Và không tấm bên trái nào vượt qua được một tấm bên phải. Dù chúng ở hai hộp khác nhau cũng thế. Ví dụ tấm này của hộp ba, tấm kia của hộp chín. Vào đến hộp chín thì cả hai đều có mặt, mà ở đó trái là trái, phải là phải."
-
-"Hừm," ông thợ nói. Cái cưa vẫn nằm yên.
-
-"Vậy cháu có hai câu hỏi. Có sợi chỉ đỏ nào không ạ? Có, sợi đầu tiên. Có chỗ nào ở sau tất cả các sợi đỏ không ạ? Có, sợi xanh nào cũng được! Thế thì có một chỗ đầu tiên như vậy. Nó ở sau mọi tấm ván trái, hoặc đứng đúng ở đó. Và nó không ở sau tấm ván phải nào, vì tấm ván phải nào cũng đã đủ tốt, mà mình thì lấy cái *đầu tiên*." Cô lấy hơi. "Vậy nó ở giữa. Trong mọi chiếc hộp. Lúc nào cũng thế. Khỏi ai phải nhìn ạ."
-
-Không ai nói gì. Im đến mức nghe thấy được là bên kia cũng đang im.
-
-"Đấy là con dao của *bà ấy*," ông thợ nói.
-
-"Chỉ ở trong đầu cháu thôi ạ," Alice nói. "Cháu không mang cái gì cắt được."
-
-Ông lấy một cây bút chì trên tai xuống, ngắm nó, rồi cài sang tai kia, nơi vốn đã có một cây. "Không cần kể với bà ấy đâu," ông nói.
-
-*Phập*, bức vách nói.
-
-"Mà chỉ có một thôi," Oliver nói, tì lên cán chổi. "Nếu có hai thì chúng phải cách nhau một quãng. Rồi sẽ đến một cái hộp ngắn hơn quãng ấy, và hai đứa không vào vừa cả. Có một cái ở trong tất cả, và chỉ một thôi!"
-
-![Hình 4. Ván trái thì đỏ, ván phải thì xanh. Chỗ đầu tiên không nằm trước sợi đỏ nào thì ở trong mọi hộp.](figs/4-threads.svg)
-
-## Lá thư khiếu nại
-
-Trên tường chỉ treo có một tờ giấy. Ông thợ không thích nhắc đến nó, nhưng ông cũng không gỡ xuống.
-
-*Tôi đặt không phẩy chín chín chín, rồi cứ chín mãi,* tờ giấy viết. *Hàng giao đến lại là số một. Đề nghị gửi trả tôi miếng còn thiếu. Tôi đợi.* Nó đã treo mười một năm.
-
-"Tôi tìm rồi," ông thợ nói. "Cái miếng ấy."
-
-"Ông làm nó thế nào ạ?" Alice hỏi.
-
-Ông làm như mọi khi, chỉ khác là mỗi lần ông lấy một phần mười chứ không lấy một nửa. Chữ số đầu là chín, vậy hộp thứ nhất đi từ 0,9 đến 1. Hộp thứ hai từ 0,99 đến 1. Rồi từ 0,999.
-
-"Thế thì số 1 ở trong mọi hộp," Oliver nói. "Nó là tấm ván bên phải. *Lúc nào* nó cũng là tấm ván bên phải." Cậu tì vào cán chổi. "Mà ở trong tất cả thì chỉ có một chỗ thôi. Vậy đó là số 1. Ai đến bảo tôi là không phẩy chín chín chín mãi mãi, và tôi kém một một tẹo, thì người ấy phải cách số một một quãng, và sẽ có một cái hộp ném người ấy ra."
-
-"Còn cái miếng?"
-
-"Không có miếng nào cả! Khách có hai cái tên cho một chỗ. Như bà Fenoth ấy ạ. Bà ấy tên là Fenoth, còn trên mũ thì ghi ÔNG LÁI ĐÒ, mà dưới cái mũ chỉ có một người."
-
-Ông thợ nghĩ về chuyện ấy lâu đến nỗi Oliver quét xong cả sàn. Rồi ông lấy một tờ giấy ra viết, và cho Alice đọc: *Chúng tôi đã xem trong mọi hộp. Không giữ lại thứ gì.* Ông thổi cho mực khô. Trông ông như người đêm nay sẽ ngủ ngon.
-
-Oliver cũng viết câu của ngày hôm nay, và cậu phải tì cuốn sổ vào tường: *Đừng bỏ hai đầu.*
+Alice thích nhất là điểm nào trên đường thẳng cũng có địa chỉ, và địa chỉ nào cũng dẫn tới một điểm. Thế thì có thể gom các địa chỉ vào một cuốn sổ, cô nghĩ: dòng một ghi điểm thứ nhất, dòng hai ghi điểm thứ hai, cứ thế mãi. Cuốn sổ sẽ không bao giờ viết xong, nhưng điểm nào cũng có một dòng. Hay là không?
 
 ## Bí mật toán học
 
-Đoạn đóng $[a,b]$ là tập mọi $x$ có $a\le x\le b$. Hai đầu mút đều thuộc về nó. Với khoảng mở $(a,b)$ thì người ta chỉ lấy những $x$ có $a<x<b$, và đó là chiếc hộp không có ván. Trong cả hai trường hợp, độ dài là $b-a$.
+> **Đoạn và khoảng.** $[a;b]$ là tập mọi $x$ có $a\le x\le b$, gọi là **đoạn**. $(a;b)$ là tập mọi $x$ có $a<x<b$, gọi là **khoảng**. $[a;+\infty)$ là tập mọi $x\ge a$.
+>
+> **Tính chất dãy đoạn lồng nhau.** Cho các đoạn $[a_1;b_1]\supseteq[a_2;b_2]\supseteq[a_3;b_3]\supseteq\dots$ Khi đó có một điểm nằm trong tất cả các đoạn ấy. Mọi điểm như vậy hợp thành đoạn $[s;t]$ với $s=\sup a_n$ và $t=\inf b_n$.
+>
+> **Một điểm.** Nếu với mỗi $\varepsilon>0$ có một đoạn ngắn hơn $\varepsilon$, thì có đúng một điểm như vậy.
+>
+> **Số thập phân.** Gọi $D_k$ là $d_0{,}d_1d_2\ldots d_k$, tức là số bị cắt sau $k$ chữ số thập phân. Các đoạn $[D_k;\ D_k+\frac1{10^k}]$ lồng nhau, và độ dài của chúng giảm về $0$. Số thập phân vô hạn $d_0{,}d_1d_2d_3\ldots$ là điểm duy nhất nằm trong tất cả các đoạn ấy.
 
-**Các đoạn lồng nhau.** Cho các đoạn đóng $[a_1,b_1]$, $[a_2,b_2]$, và cứ thế, đoạn nào cũng nằm trong đoạn trước. Khi ấy có một số $s$ ở trong tất cả. Nếu độ dài trở nên nhỏ hơn mọi $\varepsilon>0$ thì chỉ có một số như vậy.
+Cách đọc các ký hiệu: $\supseteq$ nghĩa là "chứa". $\sup$ là cận trên đúng, tức là điểm đầu tiên không ai vượt qua, còn $\inf$ là cận dưới đúng, cũng là chuyện ấy nhìn từ phía bên kia.
 
-*Vì sao?* Mọi $a_n$ đều không lớn hơn mọi $b_m$, vì trong chiếc hộp đến sau của hai hộp ấy, cả hai đầu đều đứng đúng bên của mình. Vậy các $a_n$ có chặn trên, và tính đầy đủ cho $s=\sup a_n$. Mỗi $b_m$ cũng là một chặn trên, mà $s$ là chặn trên nhỏ nhất. Do đó
+Vì sao lại là $[s;t]$? Điểm $x$ nằm trong mọi hộp khi không đầu trái nào ở sau nó và không đầu phải nào ở trước nó. Điều thứ nhất nói $x\ge s$, điều thứ hai nói $x\le t$.
 
-$$a_n\le s\le b_n$$
+Tính chất này cần các đoạn, tức là những hộp có ván ở cả hai đầu. Nó cũng cần tiên đề về tính đầy đủ, và mạnh gần bằng chính tiên đề ấy. Giả sử một trường sắp thứ tự có tính chất này, và ở đó những bước đều nhau vượt qua được mọi điểm. Lấy một tập có cận trên, rồi lấy một hộp đi từ một phần tử của tập đến cận trên ấy. Chia đôi hộp. Nửa bên phải có phần tử của tập thì giữ nửa bên phải, không có thì giữ nửa bên trái. Độ dài các hộp giảm về $0$, và điểm duy nhất nằm trong tất cả các hộp là cận trên đúng của tập. Vậy tiên đề về tính đầy đủ cũng đúng ở đó.
 
-với mọi $n$. Nếu $s$ và $t$ là hai số như thế thì hộp nào cũng phải dài ít nhất $|s-t|$.
+## Sổ tay của Alice
 
-| Hộp | Ở trong tất cả | |
+| Ý tưởng | Hình ảnh cần nhớ | Dùng để làm gì |
 |---|---|---|
-| $[1,2]$, $[1,\frac32]$, $[\frac54,\frac32]$ và cứ thế | $\sqrt2$ | hộp của ông thợ |
-| $[0,\frac1n]$ | $0$ | tấm ván bên trái |
-| $(0,\frac1n)$ | không có gì | thiếu ván bên trái |
-| $[n,\infty)$ | không có gì | thiếu ván bên phải |
-| $[1-10^{-k},1]$ | $1$ | vậy $0{,}999\ldots=1$ |
+| Dãy đoạn lồng nhau | Bưu kiện chứa toàn bưu kiện | Bắt được một số chưa gọi được tên |
+| $s=\sup a_n$ | Điểm đầu tiên không đầu trái nào vượt qua | Chứng tỏ bưu kiện không rỗng |
+| Độ dài giảm về $0$ | Cái hộp quá ngắn cho hai món quà | Chứng tỏ chỉ có một điểm |
+| Khoảng | Hạt đậu rơi ra ngoài | Hiểu vì sao cần hai đầu |
+| $0{,}999\ldots=1$ | Một điểm, hai địa chỉ | Biết ba dấu chấm nghĩa là gì |
 
-Cũng theo cách ấy, mỗi số thập phân vô hạn là một chuỗi hộp: 1,4 nghĩa là $[1{,}4;\,1{,}5]$, rồi 1,41 nghĩa là $[1{,}41;\,1{,}42]$. Định lý nói rằng dãy chữ số nào cũng trúng một chỗ. Trên dây của Edmund, nơi chỉ có phân số, điều ấy sai. Ở đó dòng đầu của bảng khép dần về một chỗ chẳng có gì.
+## Thử nghĩ xem
 
-## Thử tại nhà: dải giấy có bí mật
+1. Cái gì nằm trong tất cả các hộp $[2-\frac1n;\ 2+\frac1n]$? Nếu bỏ ván ở hai đầu thì sao?
+2. Hãy viết ba hộp thập phân đầu tiên của $\frac23$, và cho biết hộp thứ ba dài bao nhiêu.
+3. Có người quả quyết rằng các hộp lồng nhau mà thiếu ván ở đầu thì rốt cuộc bao giờ cũng rỗng. Hãy tìm một bưu kiện gồm toàn khoảng mà bên trong vẫn có gì đó.
 
-Cắt một dải theo cạnh dài của tờ giấy A4. Nó dài 29,7 xăng ti mét. Nhờ ai đó chấm lên một chấm nhỏ, chỗ nào tùy ý.
-
-Gấp đôi dải giấy rồi mở ra. Xé bỏ nửa *không có* chấm. Làm lại với phần còn lại, và đếm. Sau năm lần nó ngắn hơn một xăng ti mét, sau bảy lần thì còn chừng hai mi li mét. Rồi ngón tay bạn chịu thua. Cái chấm thì không.
-
-![Hình 5. Dải giấy cứ bị chia đôi mãi, và cái chấm lúc nào cũng ở trên đó.](figs/5-strip.svg)
-
-Nếu cái chấm rơi đúng vào nếp gấp thì làm thế nào? Thì nó ở trên cả hai nửa, vì nửa nào cũng có mép của mình. Giữ nửa nào cũng được. Ván mà thuộc về hộp thì chẳng phải xé đôi cái chấm nào.
-
-## Câu đố
-
-1. Có người nghĩ ra một số từ 1 đến 1000 và chỉ trả lời có hoặc không. Nếu hỏi khéo thì nhiều nhất bạn cần bao nhiêu câu là chắc chắn biết?
-2. Oliver đóng loại hộp mới. Hộp $n$ đi từ $-\frac1n$ đến $\frac1n$, không có ván. Có ai ở trong tất cả không?
-3. Ông thợ làm cho cạnh của ba thửa ruộng và bắt đầu với 1 và 2. Hai đầu hộp thứ tư của ông ghi số gì?
-
-::: answers
-**1.** Mười. Mỗi câu hỏi chia đôi chỗ còn lại, và $2^{10}=1024$ thì lớn hơn 1000. Chín câu thì chưa chắc, vì $2^9=512$. **2.** Có, số 0. Ở đây nó không nằm ở đầu mà nằm giữa, nên không cần ván. Có ván thì chắc chắn. Không có ván thì đôi khi vẫn gặp may. **3.** $\frac74^2=\frac{49}{16}$ lớn hơn 3, còn $\frac32^2=\frac94$ thì nhỏ hơn. Vậy hộp hai là $[\frac32,2]$, hộp ba là $[\frac32,\frac74]$, và vì $\frac{13}8^2=\frac{169}{64}$ nhỏ hơn 3 nên hộp bốn là $[\frac{13}8,\frac74]$.
+::: {.answers}
+**Lời giải.** 1. Chỉ có số $2$, vì độ dài $\frac2n$ giảm về $0$. Bỏ hai đầu thì cũng vẫn thế, vì $2$ không bao giờ là một đầu. 2. $\frac23=0{,}666\ldots$, nên các hộp là $[0{,}6;0{,}7]$, $[0{,}66;0{,}67]$ và $[0{,}666;0{,}667]$. Hộp thứ ba dài $0{,}001$. 3. Các hộp $(-\frac1n;\frac1n)$ là những khoảng, và $0$ nằm trong tất cả. Thiếu hai đầu thì bưu kiện *có thể* rỗng, chứ không nhất thiết phải rỗng.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Không ai đóng được bằng gỗ một cái hộp ngắn hơn một nguyên tử, mà chia đôi một trăm mét đến lần thứ bốn mươi thì hộp ngắn đến thế thật. Ông thợ thì vẫn làm tiếp. Trong toán học ông được phép.
+**Cuốn sách nhỏ cho người đo thùng rượu.** Năm 1585, Simon Stevin cho in một tập sách hai mươi chín trang, tên là La Thiende, nghĩa là "phần mười". Sách giảng về số thập phân, viết cho người ngắm sao, người đo đất, thợ làm thảm, người đo thùng rượu, người đúc tiền và mọi hạng lái buôn. Stevin không phải là người nghĩ ra số thập phân. Người Ả Rập và người Trung Quốc đã dùng từ lâu, nhưng nhờ ông mà châu Âu bắt đầu dùng. Trong cách viết của ông chỉ có những số thập phân hữu hạn, và có người không chịu dùng vì đến $\frac13$ cũng không viết được cho đúng. Một hàng chữ số không dứt cần một lời hứa rằng ở cuối đường có một cái gì đó. Lời hứa ấy chính là chuyện những chiếc hộp trong truyện.
 
-Alice đã mượn con dao của bà vợ. Có thể đi theo chiều ngược lại không, chỉ từ những chiếc hộp mà làm ra được cái chỗ đầu tiên? Ông thợ nghĩ là được. Muốn thế còn phải có con mèo của truyện 1.4, để các hộp thật sự ngắn đi. Hai ông bà sẽ phải nói chuyện với nhau. Ngày mai.
-
-## Trên bến tàu
-
-"Dây của ông bao giờ thì xong ạ?" Oliver hỏi lúc ra cửa.
-
-"Sáng mai."
-
-"Nhưng đấy là dây của *bà ấy* mà."
-
-"Của tôi cũng thế," ông thợ nói. Khá lâu sau ông mới nói tiếp. "Lần nào tôi cũng làm một sợi."
-
-"Thế ai đặt ạ?"
-
-Ông không trả lời câu ấy, và cầm cưa lên.
-
-Họ về đến nhà đò thì trời đã nhá nhem. Bà Fenoth đã dồn cốc sang một bên. Trên bàn là một quyển sổ to bằng cái khay trà, có khóa đồng, và bên cạnh là một lọ mực đầy.
-
-"Sổ bến," bà nói. "Tôi quên bẵng đi mất. *Chỉ cái gì có trong sổ mới được treo trên dây.*" Bà gõ lên bìa, chỗ in chữ vàng. "Dây cũ thì có trong ấy rồi, vạch nào cũng có số. Edmund giao dây kèm cả danh sách. Bây giờ dây mới lại có những chỗ không phải phân số. Phải ghi hết vào, trước khi tàu hơi nước đến."
-
-"Hết ạ?" Alice hỏi.
-
-"Mỗi chỗ một dòng. Có bao nhiêu chỗ?"
-
-"Nhiều vô hạn ạ," Oliver vui vẻ nói, và kéo lọ mực lại. "Có gì đâu! Chúng cháu từng ở một khách sạn có vô hạn khách, mà ai cũng có phòng. Chỉ cần bắt đầu ở đâu đó là được."
-
-Cậu chấm bút và viết số *1.* vào dòng đầu tiên.
-
-Alice nhìn quyển sổ. Rồi cô nhìn chiếc hộp thứ tám, nó vẫn đứng cạnh lọ đường, và trong đó có cái gì kêu lục cục mà chưa ai trông thấy.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện xảy ra thế nào? · Hình vuông trên một cục đất sét**
-
-Trong bộ sưu tập của Đại học Yale có một tấm đất sét mang số YBC 7289. Nó thuộc khoảng thời gian từ năm 1900 đến năm 1600 trước Công nguyên. Trên đó vẽ một hình vuông với hai đường chéo. Cạnh mang số 30. Trên đường chéo có các số 1, 24, 51, 10, và đó là những chữ số trong cơ số sáu mươi: 1 và 24/60 và 51/3600 và 10/216000. Tức là 1,41421296, và nó thiếu chưa đến một phần triệu. Người ta đã tìm ra nó thế nào thì trên ấy không ghi.
-
-*Nguồn: MacTutor, "Pythagoras's theorem in Babylonian mathematics".*
-:::
-
-::: card
-**Có thật đấy · Thay đổi nào làm hỏng?**
-
-Một chương trình mùa xuân còn chạy, hôm nay thì không. Ở giữa là hàng trăm lần sửa. Lần nào làm hỏng? Công cụ git có một lệnh cho việc này, `git bisect`. Bạn đưa cho nó một phiên bản tốt và một phiên bản hỏng. Nó lấy một phiên bản ở giữa, và bạn trả lời tốt hay hỏng. Trong ví dụ của sách hướng dẫn, câu đầu tiên nó đáp là: "Bisecting: 675 revisions left to test after this (roughly 10 steps)", còn 675 phiên bản, chừng 10 bước. Thử thêm một lần thì còn 337 và chín bước.
-
-*Nguồn: sách hướng dẫn của Git, "git-bisect", git-scm.com.*
-:::
-
-::: links
-**Truyện sau:** 1.7, *Người khách không có trong danh sách nào*. Oliver đã có mực, và chiều tối mai thì tàu hơi nước đến.
-
-**Quay lại:** 1.3, *Vạch đầu tiên không quá nhỏ*. Ở đó có chỉ đỏ, chỉ xanh, và con dao mà hôm nay không ai mang theo.
-
-**Bưu thiếp từ ga S11** (Biểu thức và phương trình): *"Alice thân mến, hộp của chúng tôi cũng đóng kín, và trên nắp có một chữ cái. Ở chỗ chúng tôi lúc nào bên trong cũng có gì đó. Chính chúng tôi bỏ vào mà. Edmund & Sons, chi nhánh Hộp Kín."*
-
-**Bưu thiếp từ ga F1** (Chứng minh): *"Oliver thân mến, chúng tôi có nghe về những chiếc hộp không ván của cháu. HỘP NÀO cũng có gì đó, vậy mà chẳng có gì ở trong HỘP NÀO cũng thế. Cặp kính để nhìn ra chỗ khác nhau, chúng tôi bán ngay lối vào. Edmund & Sons, chi nhánh Vương quốc Vì Sao."*
-
-**Trong Math3 Handbook:** N1, mục 1.6, định nghĩa `def:reals-interval` và mệnh đề `prop:reals-nested-intervals`. Phép chia đôi ở mục 1.5, thuật toán `alg:reals-bisection-sqrt`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Simon Stevin" và "The real numbers: Pythagoras to Stevin", MacTutor History of Mathematics Archive.*

@@ -1,244 +1,197 @@
 ---
 title: The Rules of the Ferry
+form: 2
+quote: "I charge for the way. The regrets are free."
+by: "Fenoth, ferrywoman of the first landing"
 ---
 
-::: sofar
-**The story so far.** The only way over the river that never freezes is a ferry on a rope. It stops only at a mark, and the rope has a mark for every fraction. The landing lies where the diagonal of a square ends, and there is no fraction. On Monday Oliver came as near as one millimetre and lost his bet. Now he washes up in the ferry house until the steamer goes on Saturday, and on the wall hangs a bill for three hundred and three metres.
+The bill was longer than the voyage. It lay on the breakfast table of the ferry house, between the jam and the cat, and it said that on Monday Oliver had been pulled along the rope for sixteen pennies. A penny was the price of ten metres. "Forward, from mark $0$ to mark $3/2$: fifteen. Back, from $3/2$ to $7/5$: one. Two last pulls, less than two metres: free, because I was sorry for you."
+
+Oliver read it twice. At the end of all that pulling the ferry had stood about fourteen pennies from the start, and it had not even landed. In his opinion the way back should be taken off and not added on. He worked it out on the tablecloth: fifteen take away one is fourteen.
+
+Fenoth, who drove the ferry and also wrote the bills, was sorry to hear it about the tablecloth. "Find me a stop that makes the way shorter," she said, "and I shall eat the bill."
+
+She was so calm about this that Alice became curious. The rope has more marks than anybody can try. How could Fenoth know that no stop among them would ever make the way shorter?
+
+## Eleven boards on twelve nails
+
+The answer hung on the wall. In the ferry house there were twelve nails, and on eleven of them hung a small board with a rule. The boards were older than the ferry. They told what you may do with the numbers on the rope, and Professor Abel said that he had never needed to be told anything else about adding.
+
+| Group | What the rules say | On the rope |
+|---|---|---|
+| Adding, boards 1 to 3 | The order of adding does not matter. Adding $0$ changes nothing. Each number has a partner that brings it back to $0$. | $1.5$ and $-1.5$ together are $0$ |
+| Multiplying, boards 4 to 6 | The order does not matter. The factor $1$ changes nothing. Each number except $0$ has a partner that brings it to $1$. | $4$ times $1/4$ is $1$ |
+| Both, board 7 | A bracket may be multiplied out. | $2(1.5+0.1)=3+0.2$ |
+| Which comes first, boards 8 to 11 | Of two numbers one is smaller, or they are equal. If $x<y$ and $y<z$, then $x<z$. You may add the same number on both sides. You may multiply both sides by the same number above $0$. | $2<3$, so $2+1<3+1$ |
+
+A set of numbers that obeys the first seven boards is called a **field**. If it obeys all eleven, it is an **ordered field**. On the twelfth nail there was no board, only Oliver's cap, which he had lost on Monday to nobody.
+
+![Figure 1. Twelve nails and eleven boards.](figs/01-en.svg)
+
+Oliver was disappointed. He had known all this since he was seven. But rules are like the stones of a bridge: the interesting thing is what walks over them.
+
+## What a minus does
+
+Nothing on the boards tells you what happens when you multiply by a number below $0$. It has to be found out, and this is how. Take $2<3$ and add $-5$ on both sides, which board 10 allows. You get $-3<-2$. The two numbers have got their minus signs, and they have changed places. For any $x<y$ the number to add is $-x-y$. On the left $x+(-x-y)$ is $-y$, on the right $y+(-x-y)$ is $-x$, and so $-y<-x$.
+
+![Figure 2. The marks behind the start have a minus. Half a turn about 0 carries 2 to -2 and 3 to -3, and what was farther right is now farther left.](figs/02-en.svg)
+
+Behind the start the rope runs back through the wall of the ferry house to its winch, and there the marks have a minus sign. A minus gives the rope half a turn about the point $0$, so the mark that was ahead is now behind. A factor like $-4$ first stretches by $4$ and then turns. Therefore a factor below $0$ **turns the order round**: from $2<3$ you get $-4\cdot2>-4\cdot3$. Forgetting this is the oldest mistake in the trade.
+
+More follows. A number above $0$ times itself is above $0$, by board 11. A number below $0$ times itself is turned about twice, and so it is above $0$ too. So a **square is never below $0$**. And since $1=1\cdot1$, and $1$ is not $0$, the number $1$ is above $0$. You may feel that you knew this. But is it so in each world with adding and multiplying?
+
+Think of the light on the stairs of the ferry house. It has a button at the top and a button at the bottom. Press once, and it changes. Press twice, and it is as it was. Write $0$ for "do nothing" and $1$ for "press", and then $1+1=0$. Multiply as you always do: $1\cdot1=1$, and with a factor $0$ you get $0$. Now try the first seven boards. It does not take long, because there are only two numbers to try them on. The partner of $1$ for adding is $1$ itself, for $1+1=0$, and its partner for multiplying is $1$ too. All seven boards hold. But there can be no order. Here too $1$ is its own square and is not $0$, so it would have to be above $0$. Add $1$ on both sides of $0<1$, and you get $1<0$. The two cannot both be right.
+
+![Figure 3. The light on the stairs. The number 1 means one press. One press and one more are as good as none, and so neither number can come first.](figs/03-en.svg)
+
+So the last four boards are not there for decoration. A rope has a "sooner" and a "later", and a switch has none.
+
+## Twenty metres behind the start
+
+To check a bill you need a number that does not care about directions. The **absolute value** $|x|$ is the size of $x$ without its sign: $|1.5|=1.5$ and $|-0.1|=0.1$. In general $|x|=x$ if $x$ is not below $0$, and $|x|=-x$ if it is. With it you get the **distance** between two marks: subtract them, in either order, and take the size of the result.
+
+![Figure 4. Distance is the size of the difference. From -2 to 3 it is 5, because the two sizes 2 and 3 lie on different sides of 0.](figs/04-en.svg)
+
+$$|x-y|=|y-x|$$
+
+Now Oliver's idea can be stated without a tablecloth. He wanted to count the movements with their signs, $1.5$ and $-0.1$, and that makes $1.4$. This number is good for something: it says where the ferry is in the end. But Fenoth does not sell where you are. If she did, then a trip across the river and back would cost nothing. Oliver asked whether this could be arranged.
+
+It could not. So he went out to look for the shortening stop. Each trip began at $0$ and ended at $1.4$, and in between he had the lever pulled where he liked.
+
+| Stop at | To the stop | From there to 1.4 | Together |
+|---|---:|---:|---:|
+| 0.7 | 0.7 | 0.7 | 1.4 |
+| 1 | 1 | 0.4 | 1.4 |
+| 1.5 | 1.5 | 0.1 | 1.6 |
+| −0.2 | 0.2 | 1.6 | 1.8 |
+
+For the last stop he went to the winch first, twenty metres behind the start, because nobody would expect it. The rope was not surprised. Each trip went on the bill, and by tea it had grown from sixteen pennies to seventy-eight. The ways home were not even on it. Alice wrote underneath:
+
+::: {.verse}
+**By Way of Somewhere Else**
+
+| He tried a stop at half the way,
+| And next a stop behind,
+| And once he took it by surprise.
+| The rope just didn't mind.
+|
+| "If I go there by way of here,
+| It must be less," he cried.
+| They pulled, and then he added up.
+| It never was. He sighed.
+|
+| A stop that lies along the track
+| Will never cost you more.
+| A stop outside costs there and back,
+| And Fenoth keeps the score.
 :::
 
-A wet boot leaves a print, and it does not care which way you are going.
+![Figure 5. Three stops. A stop on the way changes nothing, and a stop outside costs its piece twice.](figs/05-en.svg)
 
-This was to be important on Tuesday, but at breakfast nobody knew it yet. Oliver had slept on a bench and thought about the bill for most of the night, and in the morning he was in a very good mood.
+## Why no stop is shorter
 
-"It's nought," he said, and put his notebook on the table between the cups. "You only forgot the minus."
+Four trips prove nothing about the fifth. But now the boards can do the work. Call the first movement $x$ and the second one $y$, with their signs. For the two pieces on the bill they were $1.5$ and $-0.1$. The ferry ends up at $x+y$ from the start, and Fenoth charges for $|x|+|y|$.
 
-Fenoth went on buttering her bread.
+Each number lies between minus its size and its size. This is all that you need to know:
 
-"We went out a hundred metres. Plus a hundred. Then on to three halves, plus fifty. Then back a bit, so that's *minus* ten." He had written all of it down, with a red pencil for the minuses. "And so on. It comes to a hundred and forty-one and a bit. And then we went home, minus a hundred and forty-one and a bit. Nought. I could even say that you owe us something, for the work on the crank."
+$$\begin{gathered}-1.5\le 1.5\le 1.5\\ -0.1\le -0.1\le 0.1\end{gathered}$$
 
-It was good arithmetic. Alice looked it through twice and found no mistake, and it made her uneasy.
+Now add the two lines. The boards allow it, because the same number added on both sides keeps the order, and two such steps can be joined. You get $-1.6\le1.4\le1.6$. So the sum is caught between $-1.6$ and $1.6$, and a number caught there has a size of at most $1.6$.
 
-Fenoth put down her knife. "Go to the door," she said.
+![Figure 6. Two movements, each caught between minus its size and its size. Their sum is caught between the sums.](figs/06-en.svg)
 
-Oliver went to the door. It had snowed in the night, and he had been out for wood.
+Nothing in these lines depends on $1.5$ or on $0.1$. For all $x$ and $y$ the same addition gives
 
-"Now come back."
+$$-(|x|+|y|)\ \le\ x+y\ \le\ |x|+|y|,$$
 
-He came back.
+and therefore
 
-"How far was that?"
+$$|x+y|\le|x|+|y|.$$
 
-"Nought," said Oliver. "I'm here again."
+This is the **triangle inequality**. In a meadow it says that a side of a triangle is never longer than the other two sides together, and that is where the name comes from. On a rope the triangle has been folded flat. When are the two sides equal? If both movements go the same way, or one of them is $0$, nothing is lost: $|3+2|=5$ and $3+2=5$. If they go against each other, something is lost: $|5-2|=3$, but $5+2=7$. A traveller who changes his mind pays for it twice, there and back.
 
-Fenoth pointed with her bread at the floor. Six wet prints went to the door, and six wet prints came back. She counted them aloud, all twelve. "That's where you *got*," she said. "And that's how far you *went*. The rope doesn't grow younger when you go home on it."
+The rule is useful to people without a ferry. A carpenter puts two planks end to end, and each may be wrong by a millimetre. One is a little too long, the other a little too short, and how wrong is the table? By two millimetres at most, whatever the signs are. Whoever adds things that are nearly right leans on this rule.
 
-![Figure 1. Tuesday morning in the ferry house. On the board are eleven rules, and on the twelfth nail hangs a cap.](figs/1-house.svg)
+It also gives a clean way to say "near". The sentence $|x-c|<r$ means that $x$ is less than $r$ away from $c$, on either side, and so it means the same as $c-r<x<c+r$. If the ferry must be less than $3$ metres from the mark at $100$ metres, it must be between $97$ and $103$.
 
-## Two posts and no minus
+![Figure 7. A window round c. The two sentences |x - c| < r and c - r < x < c + r say the same.](figs/07-en.svg)
 
-The professor had put his glasses on to look at the prints. "When a way has a direction, it may have a minus," he said. "If you only want to know how long it is, you put it between two posts, and the minus stays outside." He dipped his finger in his tea and wrote on the table:
+It works for things that are wrapped up, too. The sentence $|2x-5|<3$ says that $-3<2x-5<3$. Add $5$ everywhere, and you get $2<2x<8$. Halve, and you get $1<x<4$.
 
-$$\lvert 10\rvert=10\qquad\lvert -10\rvert=10\qquad\lvert 0\rvert=0$$
+## The road so far
 
-"Is that all it does?" asked Oliver.
+![Figure 8. From a bill to a rule for all detours.](figs/08-en.svg)
 
-"It is all it does. It forgets the side."
+Oliver paid. He asked for the bill as a souvenir, for it was the most thorough piece of work he had ever done. Fenoth wiped the boards with her sleeve, as she did each evening, and hummed:
 
-So Alice wrote the bill again. From one stop to the next she took the difference and put it between two posts, and it no longer mattered which of the two came first. She drew the day under it, one line for each call, because she never believes a sum until she has seen it.
+::: {.verse}
+**The Eleven Boards**
 
-![Figure 2. Monday, call after call. The arrows show the direction, and the bill adds the lengths.](figs/2-monday.svg)
-
-A hundred, and fifty, and ten, and then the little ones. It was one hundred and sixty-two metres out and one hundred and forty-one metres home.
-
-"Three hundred and three," said Alice. "I'm sorry, Oliver. She's right."
-
-"I don't have any money, though," said Oliver.
-
-"I don't want money," said Fenoth. "The rope wants tar." Behind the stove stood a pot with a brush in it. "By the metre. Three hundred and three of them. That's there and back, and then a bit."
-
-Oliver looked at the pot. He looked out of the window, where it had begun to snow again.
-
-Fenoth chewed for a while. She was a fair woman, and she did not like to see anybody tar a rope in January without a chance. "I'll tell you what," she said. "You go from one mark to another. On the way you may stop wherever you like, once. Find me a stop that makes the way *shorter*, and I'll wipe the slate."
-
-"Anywhere I like?"
-
-"Anywhere on the rope."
-
-"One single stop?" He was grinning already. "There must be *thousands*."
-
-## The stop that saves a metre
-
-They did it on the table, with a tape measure for the rope. One cup stood at 40 and one cup at 100. The way from cup to cup was sixty centimetres, and one could see that at once. For the stop they took the pepper pot.
-
-Oliver put the pepper at 70. Thirty and thirty, sixty. He put it at 55, and that was fifteen and forty-five. "The same," he said. "Funny." He put it close to one cup and he put it *under* one cup, and it was always sixty.
-
-"Then outside," he said, and moved the pepper to 120. "One takes a run-up."
-
-It was eighty there and twenty back. A hundred.
-
-He tried 110, and he tried it on the other side, at 10, and that was the dearest of them all. Euclid sat down on the tape measure at 86, and even that was no use.
-
-Does he find a stop that saves something? He has the whole rope for it, and nobody hurries him, except for the snow. Try it yourself first.
-
-::: {.play #stop-finder}
-![](figs/play-still.svg)
-
-**The stop that saves a metre.** Move the stop along the rope and read the bill. You have three jobs. For one of them there is no stop at all, for one there are exactly two, and for one there are more than you can count. First say which is which. On paper, take a tape measure and three coins. One player lays two coins down and says a price. The other lays the third coin so that the way over it has exactly this price, or says that there is no such place.
+| Add me before, add me behind,
+| The sum will be the same.
+| Add nought to me, and you will find
+| I still have my old name.
+|
+| A minus turns the line about,
+| And last is now ahead.
+| A second minus turns it back,
+| And no more need be said.
+|
+| Eleven boards for all we do,
+| We keep them clean and dry.
+| One nail is left without a board,
+| And no one tells us why.
 :::
 
-It was Oliver who found it, and nobody had expected that, least of all Oliver. He had stopped moving the pepper. He walked his fingers along the tape, from one cup to the other, again and again, first straight, then over the pepper.
-
-"It's this bit," he said. "The bit *between* the cups. I can stop where I like, and I can run past it and come back, but each centimetre between the cups has to be under my fingers at least once. I can't get out of that. There's no way round on a rope." He pushed the pepper out to 120. "And everything out here comes on top. And I pay for it *twice*, because I go out and I have to come back."
-
-He stood quite still, with two fingers on the tape.
-
-"So there's no such stop," he said. "Not one. I don't have to try the others." And then, much more slowly: "I've just proved that I have to do the tarring."
-
-"And very tidily," said the professor.
-
-![Figure 3. From cup to cup over the pepper. Between the cups the stop costs nothing extra. Outside, each centimetre costs two.](figs/3-stops.svg)
-
-Alice made a picture for it. Along the bottom she put all the places for the pepper, and upwards what each of them costs. She got a bathtub. It had a perfectly flat bottom from one cup to the other, at sixty, and on both sides the wall went up steeply, two for one.
-
-![Figure 4. The price of each stop. The bottom of the tub is flat, and nothing is below it.](figs/4-tub.svg)
-
-## What one can do with it
-
-Fenoth wiped nothing off the slate, but she cut Oliver a second slice of bread and put butter on both sides of it.
-
-"The landing is a stop too," said Alice.
-
-She was still looking at her bathtub. "Seven fifths and seventeen twelfths. We went from one to the other on Monday, and we ran over the landing on the way. So it lies between them. How far is it from one mark to the other?"
-
-Oliver worked it out. "One sixtieth of a length. A metre and two thirds."
-
-"Then the way over the landing is a metre and two thirds as well. Both pieces together. So neither piece can be longer than that."
-
-"We know how near we were," said Oliver, "and we don't need to know where it *is*?" He put down the bread. This was worth something. You could stand in the fog in front of a thing that you had never seen and had no number for, and say how far away it was at most. You only needed one mark on each side.
-
-"One can also read it the other way round," said the professor. "If two marks are both near to the landing, they are near to each other. You will need that so often that one day you won't notice it any more."
-
-Then Oliver took the pot and went out to pay. He tarred until it was dark, in the ferry, metre by metre, and he sang to keep the brush moving:
-
-::: verse
-| A stop between will cost you nought,
-| a stop outside costs double.
-| No stop on earth will save a step,
-| and that is why I'm in this trouble.
-:::
-
-A little after seventy metres he put the pot on the railing, for one second only, to blow on his fingers. That was a mistake. A piece of rope as long as his forearm was now a good deal blacker than the rest. He wiped it as well as he could, and in the ferry house he said nothing about it.
+Alice was looking at the twelfth nail. Sums and products of fractions are fractions, she thought, and fractions stand in good order. So the fractions alone obey all eleven boards. And yet there is no fraction whose square is $2$, and so on a rope of fractions the gate at the landing has no mark. Then nothing that follows from the eleven boards can ever promise a mark there, for they are just as content with a rope that has the hole. What would have to be written on a twelfth board, so that no such hole can be left?
 
 ## The mathematical secret
 
-The **absolute value** $\lvert x\rvert$ of a number is $x$ if $x\ge 0$, and $-x$ if $x<0$. It says how far the number is from nought. The distance between $x$ and $y$ is $\lvert x-y\rvert$. What Oliver found with two fingers is the **triangle inequality**. For all $x$, $y$ and $z$
+> An **ordered field** is a set with two operations $+$ and $\cdot$, two different members $0$ and $1$, and an order $<$ such that for all $x,y,z$:
+>
+> **Adding.** $x+y=y+x$ and $(x+y)+z=x+(y+z)$; $x+0=x$; each $x$ has a $-x$ with $x+(-x)=0$.
+>
+> **Multiplying.** $xy=yx$ and $(xy)z=x(yz)$; $x\cdot1=x$; each $x\ne0$ has an $x^{-1}$ with $x\,x^{-1}=1$.
+>
+> **Both.** $x(y+z)=xy+xz$.
+>
+> **Order.** Exactly one of $x<y$, $x=y$, $y<x$ holds; if $x<y$ and $y<z$, then $x<z$; if $x<y$, then $x+z<y+z$; if $x<y$ and $0<z$, then $xz<yz$.
+>
+> **Consequences.** $0\cdot x=0$. If $x<y$ and $z<0$, then $xz>yz$. Always $x^2\ge0$, and $1>0$. If $0<x<y$, then $0<\frac1y<\frac1x$.
+>
+> **Absolute value.** $|x|=x$ for $x\ge0$ and $|x|=-x$ for $x<0$. **Triangle inequality:** $|x+y|\le|x|+|y|$, and with a stop $z$: $|x-y|\le|x-z|+|z-y|$.
 
-$$\lvert x-y\rvert\le\lvert x-z\rvert+\lvert z-y\rvert$$
+How to read the signs: $x^{-1}$ is the partner of $x$ for multiplying, also written $\frac1x$. The sign $\le$ means "smaller or equal". The last rule about $\frac1x$ is the rule of the shared cake: more guests, smaller pieces. The form with the stop is the same rule as before, with the movements $x-z$ and $z-y$, whose sum is $x-y$.
 
-and on a line both sides are equal exactly if $z$ lies between $x$ and $y$ or at one of them. In the plane the three places are the corners of a triangle, and this is where the name comes from.
+Both $\mathbb Q$, the set of the fractions, and the real numbers are ordered fields. The switch with $1+1=0$ is a field that has no order. Why is $0\cdot x=0$? Because $0\cdot x=(0+0)\cdot x=0\cdot x+0\cdot x$, and now take one $0\cdot x$ away from both sides.
 
-One needs surprisingly little for a proof. On the board of the ferry house hang eleven rules, and all the arithmetic of the school follows from them, also this inequality.
+## Alice's notebook
 
-| Rule of the ferry | In letters |
-|---|---|
-| 1. First this way and then that way is as far as first that way and then this. Rest where you like. | $x+y=y+x$, $\;(x+y)+z=x+(y+z)$ |
-| 2. If you stay where you are, you add nought. | $x+0=x$ |
-| 3. For each way out there is a way home. | $x+(-x)=0$ |
-| 4. Three times two steps are two times three steps. Bundle them as you like. | $xy=yx$, $\;(xy)z=x(yz)$ |
-| 5. A way taken once is the way. | $x\cdot 1=x$ |
-| 6. Each way that is not nought can be scaled down to one. | $x\cdot x^{-1}=1$ if $x\ne 0$ |
-| 7. If you stretch the whole way, you stretch each part. | $x(y+z)=xy+xz$ |
-| 8. Of two marks one comes first, or they are the same mark. | $x<y$ or $x=y$ or $y<x$, only one of them |
-| 9. Who comes before somebody who comes before me comes before me. | $x<y$ and $y<z$ give $x<z$ |
-| 10. If both go on by the same way, the first stays first. | $x<y$ gives $x+z<y+z$ |
-| 11. If both are stretched alike, the first stays first. | $x<y$ and $0<z$ give $xz<yz$ |
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Ordered field | Eleven boards | Know what you may do |
+| Factor below $0$ | Half a turn about $0$ | Turn the sign $<$ round in time |
+| $1+1=0$ | The light on the stairs | See that an order is not free of charge |
+| $\lvert x-y\rvert$ | The way between two marks | Measure without a direction |
+| Triangle inequality | A stop outside costs double | Add errors safely |
+| $\lvert x-c\rvert<r$ | A window round $c$ | Say "near" in numbers |
 
-A world of numbers in which all eleven hold, and in which $0$ and $1$ are different, is an **ordered field**. The fractions are one. If you add, subtract, multiply or divide two fractions, you get a fraction, as long as you do not divide by nought.
+## Think about it
 
-## Try it at home: the liar with the coin
+1. A ferry goes from $-3$ by way of $6$ to $4$. How long is the way, how long is the straight way, and which piece was paid twice?
+2. Oliver solves $-4x<12$ and gets $x<-3$. Test his answer with $x=0$, and repair it.
+3. For which numbers $x$ and $y$ is $|x+y|$ exactly $|x|+|y|$?
 
-Lay a tape measure on the floor and put a coin at 40 and a coin at 100. Somebody thinks of a third place on the tape and tells you only how far it is from the first coin and how far from the second. The somebody may also lie. Can you find out?
-
-If the answer is "20 and 40", you know the place. If it is "20 and 30", it is a lie, because the two together must be at least 60. And "20 and 80" is the place 20, on the outside. But what about "50 and 40"? The sum is large enough, and still there is no such place on the tape. On the floor beside the tape there is one, however. Take two strings of 50 and 40 centimetres, hold each at its coin, and pull the ends together.
-
-![Figure 5. Fifty from one coin and forty from the other. On the tape there is no such place, and beside the tape there is.](figs/5-strings.svg)
-
-## Puzzles
-
-1. At night the ferry may lie at most 3 metres from the mark at 20 metres. Write this with two posts, and then without posts. For which $x$ is $\lvert 2x-5\rvert<3$?
-2. A passenger from the first week of January says that the landing is at most 60 centimetres from $7/5$ and at most one metre from $17/12$. What does Oliver say, without looking out of the window?
-3. A ferryman makes two moves. He has gone 9 metres, and he is 1 metre from where he began. What were the moves?
-
-::: answers
-**1.** $\lvert x-20\rvert\le 3$, and this says $17\le x\le 23$. For the second one $-3<2x-5<3$, so $2<2x<8$ and $1<x<4$. **2.** That cannot be true. From $7/5$ to $17/12$ it is $1.67$ metres, and over the landing it cannot be shorter. But 60 centimetres and one metre are only $1.60$. **3.** Five metres one way and four metres back. Here $\lvert x\rvert+\lvert y\rvert=9$ and $\lvert x+y\rvert=1$. It does not matter which move comes first or on which side he begins.
+::: {.answers}
+**Answers.** 1. The way is $9+2=11$, and the straight way is $7$. The piece from $4$ to $6$ was paid twice, and $11-7=2\cdot2$. 2. For $x=0$ we have $0<12$, which is true, but $0<-3$ is false. He multiplied by $-\frac14$ and forgot to turn the sign round. The answer is $x>-3$. 3. When $x$ and $y$ have the same sign, or when at least one of them is $0$.
 :::
 
-## Where the story is not quite true
+## History notes
 
-The ferry moves only on a rope, and so Oliver could use his fingers. In the plane there is a way round the bit between the cups, and one needs a better proof there. A real rope also becomes longer if you pull at it, and a real ferry would send a bill for the time.
+**The rule in the oldest schoolbook.** In Book I of the Elements, Euclid proves as Proposition 20: "In any triangle the sum of any two sides is greater than the remaining one." He does not leave it to common sense. He lays the second side in one line with the first, and shows that the angle opposite this long line is the larger one. Heron of Alexandria, who lived in the first century, used the same proposition to find the shortest way from one point to another that must touch a given line. The best way meets the line and leaves it at equal angles. Of all the ways with a stop, it is the one that wastes the least.
 
-The professor says that the two posts only forget the side. That is true for numbers on a line. The numbers with two parts that wait for you in another volume have posts as well, and more than two sides.
+*Source: D. E. Joyce, Euclid's Elements, Book I, Proposition 20, with the guide, Clark University.*
 
-## On the landing
+**Boards for all numbers.** In 1900 David Hilbert did not build the real numbers out of the fractions, as others had done before him. He wrote down what they have to obey, in eighteen axioms. An axiom is a rule that is laid down and not proved. Sixteen of them say what we now call an ordered field. He counted in his own way, so his sixteen say no more than the eleven boards of the ferry house. Two axioms were left over, and one of them, the axiom of completeness, asks for what the fractions cannot give. The empty nail in the ferry house is waiting for something of that kind.
 
-When Oliver came in with black hands, Alice was standing in front of the board with the eleven rules. She had not taken her coat off.
-
-"I've been through all of them," she said. "I wanted to find the one that the rope breaks. If you add two marks, you get a mark. If you double a mark, you get a mark. One comes first and the other comes after. It keeps them, Oliver. *All eleven.* This rope does everything that is written there."
-
-"And it still doesn't land," said Oliver.
-
-They looked at the board for a while.
-
-"There's a twelfth nail," said Alice.
-
-There was. It stood in line with the others, at the bottom, and Fenoth's cap was hanging on it.
-
-Oliver looked on the floor under the board. He looked behind the stove and under the bench, and he found a brass button, two walnuts and Euclid. "Has a rule fallen down here?" he asked.
-
-"Not in my time," said Fenoth. "The nail was empty when I came. I thought that somebody had counted wrong. It's good for the cap."
-
-"The First Surveyors," said the professor quietly, "did not count wrong."
-
-With the evening post a roll of paper had come from the Kingdom of Why, a little crumpled, with the stamp of Edmund & Sons. It was the List of Wishes that they had written there in autumn, about a line without gaps. Alice unrolled it and held it beside the board. She went down the lines with her finger. This one was there. This one was there too, only in other words. At the end one wish was left over. It was in Oliver's writing, and it had three exclamation marks. *No holes!!!*
-
-"There it is," said Oliver. "Hang it up."
-
-Fenoth read it. She read it from close up and from far away, and then she shook her head.
-
-"That's no rule," she said. "A rule I can check. I walk along the rope and I look between two marks, and there's a mark. Always. I've never seen a hole in it. How do I *see* it?"
-
-Nobody had an answer. Outside the ferry pulled at its rope, and the river went by.
-
-"There's a shed upstream," said Fenoth after a while, and she took the cap off its nail and put it on. "The rope makers. She cuts marks with a knife, and she doesn't ask for fractions. She'll cut you one wherever you say." She opened the stove and put a log in. "You only have to say where."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Somebody was wrong · The ass and the hay**
-
-In Book I of his *Elements* Euclid proves that two sides of a triangle are together longer than the third. The Epicureans laughed at it. Even an ass knows that, they said. Put hay at one corner and the ass at another, and it will not walk along two sides to get there. Nobody says that they were wrong about the ass. But knowing a thing and knowing why it is so are two different things, and Euclid wanted to need as few rules as possible. What can be proved, he proved.
-
-*Source: L. Spector, "Euclid's Elements, Book I, Proposition 20", TheMathPage; Euclid, "Elements", I.20.*
-:::
-
-::: card
-**Who was it? · The sign that he never wrote**
-
-The signs $>$ and $<$ first stand in a book of 1631 by Thomas Harriot, the *Artis Analyticae Praxis*. Harriot had been dead for ten years by then. He had published no mathematics while he lived, and others made the book from his papers. In those of his papers that we still have, the two signs do not occur a single time. He used other ones. So the signs probably come from an editor, perhaps from Walter Warner. Whoever it was did not say so, and for a long time Harriot got the praise.
-
-*Source: MacTutor, "Thomas Harriot"; J. Miller, "Earliest Uses of Symbols of Relation", MacTutor.*
-:::
-
-::: links
-**Next tale:** 1.3, *The First Mark Not Too Small*. Somebody has a knife and cuts wherever you like. But where?
-
-**Look back:** 1.1, *The Landing without a Mark*. There the ferry went to and fro. Here somebody adds it up.
-
-**A postcard from the station A1** (Linear algebra): *"Dear Alice, with us the three places do not lie on a rope. There the way round is really longer, except on the straight road. Edmund & Sons, Land of Arrows Branch."*
-
-**A postcard from the station F1** (Proofs): *"Dear Oliver, a hundred stops that save nothing are a hundred stops. You had one reason for all of them. We have put it on the shelf by the gate. Edmund & Sons, Kingdom of Why."*
-
-**In the Math3 Handbook:** N1, section 1.2, definitions `def:reals-ordered-field` and `def:reals-absolute-value`, proposition `prop:reals-order-rules` and theorem `thm:reals-triangle`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "The real numbers: Stevin to Hilbert", MacTutor History of Mathematics Archive.*
