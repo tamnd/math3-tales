@@ -5,7 +5,7 @@ from sums import ARROW, GLASSES, SHELF, TUESDAY, WEDNESDAY, add, lazy, times
 TEXT = {
     'en': dict(
         things=['map', 'notebook', 'algebra', 'paints', 'music'], sure='surely a vector', unsure='?',
-        adding='add', double='multiply by 2', first='first', second='second', sum='sum', parts=['Morning', 'Noon', 'Evening'], days=['Tuesday', 'Wednesday'],
+        adding='add', double='multiply by 2', first='first', second='second', sum='sum', parts=['Morning', 'Noon', 'Evening'], days=['to Tuesday', 'to Wednesday'],
         laws=['Law 2', 'Law 9', 'Law 10'], notes=['two orders, one end', 'twice the sum', '3 times = 1 time + 2 times'],
         shelf1='first shelf', shelf2='second shelf', floor='floor', right='steps to the right', up='steps up', half='½ of (1, 0)', whole='whole-number points',
         inn='goes in', out='comes out', times1='Oliver, times 1', lost='lost', laws8='law 8 says no', nine='nine laws say yes',
@@ -22,21 +22,21 @@ TEXT = {
                 'Two members claim to be the zero, and their sum is both of them', 'Six steps from five things on a table to the proofs']),
     'vi': dict(
         things=['bản đồ', 'cuốn sổ', 'đại số', 'màu vẽ', 'bản nhạc'], sure='chắc chắn là vector', unsure='?',
-        adding='cộng', double='nhân với 2', first='thứ nhất', second='thứ hai', sum='tổng', parts=['Sáng', 'Trưa', 'Tối'], days=['thứ ba', 'thứ tư'],
+        adding='cộng', double='nhân với 2', first='thứ nhất', second='thứ hai', sum='tổng', parts=['Sáng', 'Trưa', 'Tối'], days=['sang thứ ba', 'sang thứ tư'],
         laws=['Điều 2', 'Điều 9', 'Điều 10'], notes=['đổi thứ tự, cùng một đích', 'gấp đôi cả tổng', '3 lần = 1 lần + 2 lần'],
-        shelf1='ngăn thứ nhất', shelf2='ngăn thứ hai', floor='sàn nhà', right='số bước sang phải', up='số bậc đi lên', half='½ của (1; 0)', whole='các điểm nguyên',
+        shelf1='tầng thứ nhất', shelf2='tầng thứ hai', floor='sàn nhà', right='số bước sang phải', up='số bậc đi lên', half='½ của (1; 0)', whole='các điểm nguyên',
         inn='đi vào', out='đi ra', times1='Oliver nhân với 1', lost='bị mất', laws8='điều 8 không chịu', nine='chín điều đồng ý',
-        strength='độ phóng to của kính', zero='vector không', plus2='cộng thêm kính 2', smaller='làm nhỏ đi', larger='làm to lên',
+        strength='độ phóng to của kính', zero='vector-không', plus2='cộng thêm kính 2', smaller='làm nhỏ đi', larger='làm to lên',
         keep0="0' không làm ai đổi", keep1='0 không làm ai đổi', so="vậy 0 = 0'",
         road=[('Năm món đồ', 'một món có mũi tên'), ('Cộng và nhân', 'việc ta làm với chúng'), ('Mười điều luật', 'phải cư xử ra sao'),
-              ('Khi luật bị phạm', 'mỗi điều để làm gì'), ('Thế giới lạ', 'số không là chức vụ'), ('Chứng minh', 'đúng cho mọi nơi')],
+              ('Khi luật bị phạm', 'mỗi điều để làm gì'), ('Thế giới lạ', 'vector-không là chức vụ'), ('Chứng minh', 'đúng cho mọi nơi')],
         titles=['Tấm bản đồ, cuốn sổ, trang đại số, hộp màu, bản nhạc và chiếc kính lúp',
                 'Bên trái: hai mũi tên và tổng của chúng. Bên phải: hai mức thay đổi nhiệt độ và tổng của chúng',
                 'Ba hình mũi tên cho các điều 2, 9 và 10',
-                'Bên trái: tổng của hai mũi tên lên ngăn thứ nhất lại lên đến ngăn thứ hai. Bên phải: một nửa mũi tên rơi vào giữa các điểm',
+                'Bên trái: tổng của hai mũi tên lên tầng thứ nhất lại lên đến tầng thứ hai. Bên phải: một nửa mũi tên rơi vào giữa các điểm',
                 'Cặp số 3; 2 đi vào, cặp số 3; 0 đi ra. Chín điều đồng ý, điều 8 thì không',
                 'Một trục có các số từ một phần tư đến 8, số sau gấp đôi số trước',
-                'Hai vector cùng nhận là vector không, tổng của chúng bằng cả hai', 'Sáu bước từ năm món đồ trên bàn đến chứng minh']),
+                'Hai vector cùng nhận là vector-không, tổng của chúng bằng cả hai', 'Sáu bước từ năm món đồ trên bàn đến chứng minh']),
 }
 
 
@@ -94,7 +94,7 @@ def two_things(t, num):
     s.arrow(*a, *b, BLUE)
     s.arrow(*b, *c, ORANGE)
     s.arrow(*a, *c, INK, 3)
-    s.text(112, 186, t['first'], size=15)
+    s.text(124, 186, t['first'], size=15)
     s.text(200, 122, t['second'], at='start', size=15)
     s.text(118, 98, t['sum'], size=15, at='end')
     s.text(150, 258, t['double'], bold=True, size=17)
@@ -116,7 +116,7 @@ def two_things(t, num):
                 v = row[j]
                 s.rect(x - 9, y - max(v, 0) * unit, 18, max(abs(v) * unit, 2), colour, r=2)
                 s.text(x, y - max(v, 0) * unit - 6 if v >= 0 else y - v * unit + 17, num(v, sign=True), size=14)
-    for x, colour, word in ((380, BLUE, t['days'][0]), (478, ORANGE, t['days'][1]), (596, INK, t['sum'])):
+    for x, colour, word in ((372, BLUE, t['days'][0]), (490, ORANGE, t['days'][1]), (612, INK, t['sum'])):
         s.rect(x, 46, 13, 13, colour, r=2)
         s.text(x + 19, 58, word, at='start', size=14)
     for y in (216, 412):
@@ -147,7 +147,10 @@ def three_laws(t, num):
     a, b = (o[0] + u[0], o[1] + u[1]), (o[0] + u[0] + v[0], o[1] + u[1] + v[1])
     s.arrow(*a, *b, ORANGE, 2, '5 4')
     s.dot(*b, INK, 5)
-    s.text(312, 232, '2u', bold=True)
+    s.text(334, 222, '2u', bold=True)
+    s.text(282, 229, 'u', size=14)
+    s.text(b[0] - 10, b[1] + 1, 'u + v', at='end', size=14)
+    s.text(a[0] + 21, a[1] - 18, 'v', at='start', size=14)
     s.text(396, 142, '2v', bold=True)
     s.text(334, 100, '2(u + v)', bold=True, at='end')
     s.text(350, 262, t['notes'][1], size=15)

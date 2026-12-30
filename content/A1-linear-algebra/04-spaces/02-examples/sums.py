@@ -5,7 +5,7 @@ LAMP, OTHER = (200, 60, 30), (55, 120, 10)  # red, green, blue; the knob of each
 FULL = 255
 WALL_A = [[0, 3, 0], [0, 3, 0], [0, 3, 0]]  # an upright line
 WALL_B = [[0, 0, 0], [2, 2, 2], [0, 0, 0]]  # a line that lies down
-MOMENTS = [0, pi / 4, pi / 2, 3 * pi / 4, pi]
+MOMENTS = [0, 1, 2, 3, 4]  # thousandths of a second
 P, Q = (1, 2, 3), (4, 1, 2)  # 1 + 2x + 3x^2 and 4 + x + 2x^2
 UP, DOWN = (0, 1, 1), (1, 0, -1)  # x + x^2 and 1 - x^2
 
@@ -22,12 +22,12 @@ def add_tables(a, b):
     return [list(add(x, y)) for x, y in zip(a, b, strict=True)]
 
 
-def one(t):
-    return sin(t)
+def one(t):  # a hum, one wave takes 8 thousandths of a second
+    return sin(pi * t / 4)
 
 
-def two(t):
-    return sin(2 * t) / 2
+def two(t):  # half as strong, one wave takes 4 thousandths
+    return sin(pi * t / 2) / 2
 
 
 def value(p, x):
@@ -52,5 +52,10 @@ if __name__ == '__main__':
     assert add(UP, DOWN) == (1, 1, 0)
     # the questions
     assert add((1, -1, 2), (0, 1, 0)) == (1, 0, 2)
-    assert isclose(sin(pi / 4), 2 ** .5 / 2)
+    assert isclose(one(1), 2 ** .5 / 2)
+    for t in range(20):  # the waves repeat, and an opposite that is late does not cancel
+        assert isclose(one(t), one(t + 8), abs_tol=1e-9) and isclose(two(t), two(t + 4), abs_tol=1e-9)
+    late = [one(t / 9) - one(t / 9 - .5) for t in range(72)]
+    very_late = [one(t / 9) - one(t / 9 - 3) for t in range(72)]
+    assert .1 < max(late) < 1 < max(very_late)
     print('ok')

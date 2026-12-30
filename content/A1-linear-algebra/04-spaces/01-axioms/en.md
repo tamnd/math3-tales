@@ -7,7 +7,7 @@ The clock in Professor Abel's library called like a bird on the hour. Nobody had
 
 "Which of these are vectors?" he asked.
 
-Oliver did not need long. All summer a vector had been an arrow, or the two or three numbers that describe an arrow. The map was full of arrows, and nothing else on the table had a point at the end. So he drew the map towards him and pushed the rest politely away, as one does with somebody else's soup.
+Oliver did not need long. All summer a vector had been an arrow, or the two or three numbers that describe an arrow. The map was full of arrows, and nothing else on the table had a point at the end. So he drew the map towards him and pushed the rest politely away.
 
 Alice did not push anything yet. An arrow is one kind of vector. She wanted to know what the word means when there is no arrow to look at. What must a thing be able to do, to be a vector?
 
@@ -25,11 +25,11 @@ Now look into the notebook. Every evening the professor writes down how many deg
 | From Tuesday to Wednesday | +1 | +3 | −2 |
 | From Monday to Wednesday | +3 | +2 | −2 |
 
-The third row is the sum of the first two. There is no arrow anywhere, and still it makes sense to add: first comes one change, and then the other. It makes sense to multiply too. There is a change that is three times as large, $(+6,-3,0)$, and there is a change that takes everything back, $(-2,+1,0)$.
+The third row is the sum of the first two. There is no arrow anywhere, and still it makes sense to add: first comes one change, and then the other. It makes sense to multiply too. Write the first row as a list, $(+2,-1,0)$. Three times this change is $(+6,-3,0)$, and minus one times it, $(-2,+1,0)$, is the change that takes everything back.
 
 ![Figure 2. Adding and multiplying, on the left with arrows and on the right with changes of temperature.](figs/02-en.svg)
 
-So the professor does not ask what a vector looks like. He asks how it behaves. He took a clean sheet and wrote across the top: *The Constitution of a World*.
+So the professor's question was how a thing must behave, to be a vector. He took a clean sheet and wrote across the top: *The Constitution of a World*.
 
 ## Ten laws
 
@@ -39,18 +39,18 @@ In the table, $\mathbf u$, $\mathbf v$ and $\mathbf w$ are any members of $V$, a
 
 | Law | In words | In signs |
 |---:|---|---|
-| 1 | Nobody is thrown out for adding | $\mathbf u+\mathbf v$ is in $V$ |
+| 1 | The sum of two members is a member | $\mathbf u+\mathbf v$ is in $V$ |
 | 2 | It does not matter who comes first | $\mathbf u+\mathbf v=\mathbf v+\mathbf u$ |
 | 3 | It does not matter which two begin | $(\mathbf u+\mathbf v)+\mathbf w=\mathbf u+(\mathbf v+\mathbf w)$ |
 | 4 | One member, called zero, changes nobody | $\mathbf v+\mathbf 0=\mathbf v$ |
 | 5 | Everybody has an opposite | $\mathbf v+(-\mathbf v)=\mathbf 0$ |
-| 6 | Nobody is thrown out for being multiplied | $a\mathbf v$ is in $V$ |
+| 6 | A multiple of a member is a member | $a\mathbf v$ is in $V$ |
 | 7 | Two multiplications can be done as one | $a(b\mathbf v)=(ab)\mathbf v$ |
 | 8 | The number 1 changes nobody | $1\mathbf v=\mathbf v$ |
 | 9 | Multiply a sum, or multiply its parts and add | $a(\mathbf u+\mathbf v)=a\mathbf u+a\mathbf v$ |
 | 10 | Add two numbers first, or add the results | $(a+b)\mathbf v=a\mathbf v+b\mathbf v$ |
 
-Read the list once more and look for what is not there. No law asks for a length. No law asks for a direction, and none of them mentions a point at the end.
+Read the list once more and look for what is not there. Nothing is said about a length, a direction or a point at the end.
 
 ![Figure 3. Three of the laws, drawn with arrows. Each picture reaches the same place by two different ways.](figs/03-en.svg)
 
@@ -58,13 +58,13 @@ The changes of temperature pass all ten. The reason is that a change is three or
 
 ## Worlds that fail
 
-A law is easiest to understand where it is broken. Take a bookshelf that is exactly one step above the floor, and all the arrows that start in the corner on the floor and end on that shelf. The arrow $(2,1)$ goes two steps to the right and one up. The arrow $(1,1)$ goes one to the right and one up. Both end on the shelf. Their sum is $(3,2)$, and that is the next shelf. So law 1 fails. Law 4 fails too, because the zero arrow stays in the corner, on the floor.
+A law is easiest to understand where it is broken. Take a bookshelf that is exactly one step above the floor, and all the arrows that start in the corner on the floor and end on that shelf. The arrow $(2,1)$ goes two steps to the right and one up. The arrow $(1,1)$ goes one to the right and one up. Both end on the shelf. Their sum is $(3,2)$, and that is the next shelf. So law 1 fails. Law 6 fails in the same way, because twice $(1,1)$ is $(2,2)$. The zero arrow stays in the corner, on the floor, so law 4 fails, and law 5 fails with it, because the opposite of $(1,1)$ points down through the floor.
 
 Next take only the arrows with whole numbers, such as $(1,0)$ and $(4,-7)$. Adding two of them always gives another one, and the zero arrow is there. But half of $(1,0)$ is $(\tfrac12,0)$, which is not a pair of whole numbers. Nine laws hold, and law 6 fails.
 
 ![Figure 4. Left: two arrows end on the first shelf, and their sum ends on the second. Right: half of an arrow with whole numbers falls between the points.](figs/04-en.svg)
 
-Laws 1 and 6 are promises about the size of a world. It must be so large that no sum and no multiple ever leads out of it.
+Laws 1 and 6 say that no sum and no multiple ever leads out of a world. A world that keeps these two laws is called **closed** under adding and multiplying. It may have few members or many, as long as nothing that one does with them ends outside.
 
 ## Oliver saves ink
 
@@ -101,11 +101,13 @@ This is the work of law 8. It ties the result of a multiplication to the vector 
 
 ## The drawer with the glasses
 
-The professor's eyes were not what they had been, and he had a whole drawer of magnifying glasses. One made everything $2$ times as large, another $3$ times, and there was every strength between. In this story, if you look through two glasses at the same time, their strengths multiply. The glasses $2$ and $3$ together make things $6$ times as large.
+The professor's eyes were not what they had been, and he had a whole drawer of magnifying glasses. One made everything $2$ times as large, another $3$ times, and there was a glass for every other strength too. Those with a strength below $1$ made things smaller. In this story, if you look through two glasses at the same time, their strengths multiply. The glasses $2$ and $3$ together make things $6$ times as large.
 
 Alice asked herself if the glasses were a world. To "add" two glasses is to use them together. She drew a ring round the plus sign, so that nobody would take it for the usual one: $2\oplus3=6$. To "multiply a glass by $3$" is to use it three times, and this makes the strength $2\cdot2\cdot2=2^3=8$. The members of this world are all positive numbers.
 
-Where is the zero? The number $0$ is not even in the drawer. But law 4 does not ask for the number $0$. It asks for a member that changes nobody, and that is the glass with strength $1$: a plain piece of window glass. The opposite of the glass $2$ is the glass $\tfrac12$, which makes things half as large, because $2\cdot\tfrac12=1$.
+What is half times the glass $2$? Two such halves, used together, must make the glass $2$ again. So it is the glass whose strength times itself is $2$, and that is $\sqrt2$, about $1.41$. Minus one times the glass $2$ must undo the glass $2$, so it is the glass $\tfrac12$. At school both are written as powers, $2^{1/2}=\sqrt2$ and $2^{-1}=\tfrac12$. In this world, $a$ times the glass $x$ is always the glass $x^a$.
+
+Where is the zero? The number $0$ is not even in the drawer. But law 4 does not ask for the number $0$. It asks for a member that changes nobody, and that is the glass with strength $1$: a plain piece of window glass. The opposite of the glass $2$ is the glass $\tfrac12$, because $2\cdot\tfrac12=1$.
 
 | | Changes of temperature | Glasses |
 |---|---|---|
@@ -113,9 +115,10 @@ Where is the zero? The number $0$ is not even in the drawer. But law 4 does not 
 | The zero | $(0,0,0)$ | $1$ |
 | An opposite | of $(2,-1,0)$: $(-2,1,0)$ | of $2$: $\tfrac12$ |
 | Three times | $(2,-1,0)$ gives $(6,-3,0)$ | $2$ gives $2^3=8$ |
+| Law 7 says | $a(b\mathbf v)=(ab)\mathbf v$ | $(x^b)^a=x^{ab}$ |
 | Law 10 says | $(a+b)\mathbf v=a\mathbf v+b\mathbf v$ | $x^{a+b}=x^a\cdot x^b$ |
 
-All ten laws hold. In the world of glasses they are the rules for powers that one learns at school. So "zero" is the name of a job and not of a number. In each world it is done by whichever member changes nobody.
+All ten laws hold. In the world of glasses they are the rules for powers that one learns at school. So "zero" is the name of a job, and in each world it is done by the member that changes nobody.
 
 ![Figure 6. The world of the glasses. A step to the right makes things twice as large, and the zero of this world is at 1.](figs/06-en.svg)
 
@@ -125,10 +128,11 @@ Could a world have two zeros? Suppose that two glasses, $\mathbf 0$ and $\mathbf
 
 ![Figure 7. Two members both claim to be the zero. Their sum has to be each of them, so they are one.](figs/07-en.svg)
 
-Nothing in this argument is about glass. It uses laws 2 and 4 and nothing more, so it is true in each world that keeps the laws. Two other facts come in the same way.
+Nothing in this argument is about glass. It uses laws 2 and 4 and nothing more, so it is true in each world that keeps the laws. Other facts come in the same way.
 
-- **Zero times anything is the zero.** By law 10, $0\mathbf v=(0+0)\mathbf v=0\mathbf v+0\mathbf v$. Take $0\mathbf v$ away on both sides, which law 5 allows, and what is left is $\mathbf 0=0\mathbf v$.
+- **Zero times anything is the zero.** By law 10, $0\mathbf v=(0+0)\mathbf v=0\mathbf v+0\mathbf v$. Now add the opposite of $0\mathbf v$ on both sides. Law 5 says that there is one, and laws 3 and 4 clear up what is left: $\mathbf 0=0\mathbf v$. Law 9 gives $a\mathbf 0=\mathbf 0$ in the same way, from $a\mathbf 0=a(\mathbf 0+\mathbf 0)=a\mathbf 0+a\mathbf 0$.
 - **Minus one times a vector is its opposite.** By laws 8 and 10, $\mathbf v+(-1)\mathbf v=(1+(-1))\mathbf v=0\mathbf v=\mathbf 0$.
+- **Nobody has two opposites.** If $\mathbf w$ and $\mathbf w'$ both undo $\mathbf v$, look at $\mathbf w+\mathbf v+\mathbf w'$. Begin on the left and it is $\mathbf w'$. Begin on the right and it is $\mathbf w$. So the two are the same.
 
 This is why it is worth the trouble to have laws. Somebody proves a thing once, from the laws, and it is true for arrows, for temperatures, for glasses, and for worlds that nobody has thought of yet. The methods in the rest of this book are of that kind.
 
@@ -151,11 +155,12 @@ The professor hung the constitution on the library door, and under it Alice pinn
 | Must still be found a member too.
 | There must be one whom we can add
 | And still have only what we had.
-| One times yourself must still be you,
-| And each must have another who
-| Undoes whatever it can do.
-| Keep these, and five small laws beside,
-| And, shape or no shape, step inside.
+| And each must have a twin, whose trade
+| Is to unmake what it has made.
+| One times yourself is you, no more.
+| Five other laws hang on this door.
+| If you will keep them, every one,
+| Come in, with any shape or none.
 :::
 
 One thing was left on the table, and that was the sheet of music. The clock had just tried to be a nightingale, and it had not gone well. It would be useful to be able to add something to a song, or to take something away. But how does one add a song to another song?
@@ -170,7 +175,7 @@ One thing was left on the table, and that was the sheet of music. The clock had 
 >
 > **Theorem.** In each vector space the zero is unique, each vector has only one opposite, $0\mathbf v=\mathbf 0$, $a\mathbf 0=\mathbf 0$ and $(-1)\mathbf v=-\mathbf v$.
 
-How to read the signs: $\mathbb R$ is the set of all real numbers, and $\in$ means "is a member of", so $\mathbf v\in V$ says that $\mathbf v$ lives in $V$. Many books, and our handbook, count eight laws and put laws 1 and 6 into the first sentence, as it is done here. The laws are the same.
+How to read the signs: $\mathbb R$ is the set of all real numbers, and $\in$ means "is a member of", so $\mathbf v\in V$ says that $\mathbf v$ lives in $V$. Many books count eight laws and put laws 1 and 6 into the first sentence, as it is done here. The laws are the same.
 
 ## Alice's notebook
 

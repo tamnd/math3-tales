@@ -20,7 +20,7 @@ Clara was a careful person, and she looked. Then she sold him something that was
 ::: {.verse}
 **An Order for Darkness**
 
-| "I'd like a lamp," the customer said,
+| "I'd like a lamp," the young man said,
 |     "That makes a room less bright.
 | I'd hang it by the other lamp
 |     And cancel all its light."
@@ -36,7 +36,7 @@ Clara was a careful person, and she looked. Then she sold him something that was
 |     Was lying all around.
 :::
 
-So the lamps are not a world. No lamp that shines has an opposite, because a knob does not turn below $0$. Twice the first lamp would be $(400,120,60)$, and no knob turns that far either.
+So the lamps are not a world. No lamp that shines has an opposite, because a knob does not turn below $0$. Not even law 1 holds. Two lamps like the first one give $(400,120,60)$ together, and no single lamp can do that, since no knob turns so far.
 
 But nothing is wrong with the lists. Take away the ends of the knobs, let all three numbers be any real numbers, and each law holds. This is the world $\mathbb R^3$, and the lists of $n$ numbers make the world $\mathbb R^n$ in the same way. The real lamps fill a box in one corner of it. It is still worth having the whole world. A list with a minus in it is not a lamp, but it can be a change from one lamp to another: a little less red, a little more blue.
 
@@ -56,20 +56,20 @@ With half of one picture and half of another you get a mixture, in which both ca
 
 Now for the song. While Clara talked, the wheel went on humming, and a hum is a movement of the air. The pressure of the air at your ear goes a little above its average, then a little below, then above again. At each moment it is one number, positive or negative. So a sound is a **function**: you put in a time $t$, and you get out a number $f(t)$.
 
-Take two sounds, $f(t)=\sin t$ and $g(t)=\tfrac12\sin2t$, and measure them at five moments. If both are in the room, the air has to obey both of them at once, and their pressures add up.
+Let $f$ be the hum of the wheel. Its pressure rises and falls in a smooth wave, and one wave takes $8$ thousandths of a second. Let $g$ be a second sound, half as strong, whose waves take only $4$ thousandths. (Such a smooth curve is called a **sine curve**. We need only its heights, and they stand in the table. The number $1$ is the highest pressure of $f$.) If both sounds are in the room, the air has to obey both of them at once, and their pressures add up.
 
-| Time $t$ | $0$ | $\pi/4$ | $\pi/2$ | $3\pi/4$ | $\pi$ |
+| Time $t$, in thousandths of a second | 0 | 1 | 2 | 3 | 4 |
 |---|---:|---:|---:|---:|---:|
 | First sound $f$ | 0 | 0.71 | 1 | 0.71 | 0 |
 | Second sound $g$ | 0 | 0.5 | 0 | −0.5 | 0 |
 | Both together | 0 | 1.21 | 1 | 0.21 | 0 |
 | Opposite of $f$ | 0 | −0.71 | −1 | −0.71 | 0 |
 
-That is the answer to the question on the sheet of music. One adds two songs moment by moment, and $(f+g)(t)=f(t)+g(t)$ says exactly this. To multiply a song by $3$ means to multiply each of its numbers by $3$, which makes it louder.
+That is the answer to the question on the sheet of music. One adds two songs moment by moment, and $(f+g)(t)=f(t)+g(t)$ says exactly this. To multiply a song by $3$ means to multiply each of its numbers by $3$. It is the same song, three times as strong, and it sounds louder.
 
 ![Figure 3. Two sounds and their sum. At each moment the height of the third curve is the sum of the two heights above it.](figs/03-en.svg)
 
-The zero of this world is the function that is $0$ at each moment. On Clara's wall the zero was black, and here it is silence. And what no lamp could do, a sound can. The opposite of $f$ goes below the average whenever $f$ goes above it, and $f+(-f)$ is silence. Oliver was very much taken with this. He could not buy darkness, but it seemed that he could buy quiet, and somebody has indeed built it into headphones. A small microphone listens to the noise, and the loudspeaker plays the opposite. It must be the opposite at each moment, though. If it comes a little late, the numbers no longer cancel, and there are two noises where there was one.
+The zero of this world is the function that is $0$ at each moment, and that is silence. And what no lamp could do, a sound can. The opposite of $f$ goes below the average whenever $f$ goes above it, and $f+(-f)$ is silence. Oliver was very much taken with this, and somebody has indeed built it into headphones. A small microphone listens to the noise, and the loudspeaker plays the opposite. It must be the opposite at each moment, though. If it comes a little late, the numbers no longer cancel, and a part of the noise is left. If it comes very late, the noise even grows.
 
 ![Figure 4. A sound, its opposite, and what is left when both are played at the same time.](figs/04-en.svg)
 
@@ -93,13 +93,13 @@ May one be sure that all ten laws hold for songs? A song has infinitely many mom
 
 ![Figure 5. Through the slit one sees one moment, and there the songs are only numbers.](figs/05-en.svg)
 
-The argument never uses that $t$ is a time. Take any set $S$ that is not empty. The functions that give a number to each member of $S$ are a world, which is called $\mathcal F(S)$. This is less strange than it looks, for the lists were such functions all along. The list $(200,60,30)$ gives a number to knob 1, to knob 2 and to knob 3. A picture gives a number to each lamp. If $S$ is $1,2,3,\dots$ without an end, the function is a sequence. A song is a list that has an entry for each moment.
+The argument never uses that $t$ is a time. It uses only that a song gives one number to each moment. But the list $(200,60,30)$ does this too, for it gives one number to each knob. A picture gives one number to each lamp. A sequence gives one number to each of $1,2,3,\dots$ without an end. So all these are functions, and the slit works for them all. Let $S$ be the set of the places, whatever they are, as long as there is at least one. The functions that give a number to each member of $S$ are a world, and it is called $\mathcal F(S)$.
 
 ![Figure 6. A list with 4 entries, a list with 16 entries, and a function with an entry at each moment.](figs/06-en.svg)
 
 ## The page of algebra
 
-A polynomial such as $1+2x+3x^2$ is a function too. The number in front of $1$, of $x$ and of $x^2$ is called a **coefficient**, and the highest power that is there is the **degree**. Here the degree is $2$. To add two polynomials, nobody has to know what $x$ is. Whatever number it is, $2x$ and $1x$ make $3x$, by law 10, and so the coefficients do all the work.
+A polynomial such as $1+2x+3x^2$ is a function too. The number in front of $1$, of $x$ and of $x^2$ is called a **coefficient**, and the highest power that is there is the **degree**. Here the degree is $2$. To add two polynomials, nobody has to know what $x$ is. Whatever number it is, $2x$ and $1x$ make $3x$, because law 10 lets us add the $2$ and the $1$ first. So the coefficients do all the work.
 
 | | $1$ | $x$ | $x^2$ |
 |---|---:|---:|---:|
@@ -108,9 +108,9 @@ A polynomial such as $1+2x+3x^2$ is a function too. The number in front of $1$, 
 | Their sum | 5 | 3 | 5 |
 | Twice the first one | 2 | 4 | 6 |
 
-The table could stand in Clara's shop. It adds three knobs at a time, only that these knobs have no end. A computer keeps a polynomial in this way, as a list of coefficients. All the polynomials of degree at most $2$ are a world, called $\mathcal P_2$, and with "at most $n$" it is $\mathcal P_n$.
+The table adds three knobs at a time, only that these knobs have no end. A computer keeps a polynomial in this way, as a list of coefficients. All the polynomials of degree at most $2$ are a world, called $\mathcal P_2$, and with "at most $n$" it is $\mathcal P_n$.
 
-Oliver did not like "at most". It sounded to him like somebody who will not say how many cakes are left. Why not take the polynomials of degree exactly $2$, and know what one has? He took two of them, $x+x^2$ and $1-x^2$, and added them. The squares cancelled, and what he had was $1+x$, a straight line. So this collection breaks law 1. It has no zero either, since the polynomial $0$ has no $x^2$ in it. The words "at most" keep a place for all that can be left over.
+Oliver did not like "at most". Why not take the polynomials of degree exactly $2$, and know what one has? He took two of them, $x+x^2$ and $1-x^2$, and added them. The squares cancelled, and what he had was $1+x$, a straight line. So this collection breaks law 1. It has no zero either, since the polynomial $0$ has no $x^2$ in it. The words "at most" keep a place for all that can be left over.
 
 ![Figure 7. Two curves of degree 2. Their sum is a straight line.](figs/07-en.svg)
 
@@ -125,7 +125,7 @@ Oliver did not like "at most". It sounded to him like somebody who will not say 
 | $\mathcal F(S)$ | a song | moment by moment | silence |
 | $\mathcal P_n$ | $1+2x+3x^2$ | coefficient by coefficient | the polynomial $0$ |
 
-This is what it is good for. A sound engineer who makes the violin twice as loud, the drum half as loud, and adds the two, is doing arithmetic with vectors. Whatever this book proves about vectors will be true of the songs on the desk, of photographs and of polynomials, and no one has to prove it again for each of them.
+This is what it is good for. A sound engineer who turns the violin up to twice its strength and the drum down to half, and adds the two, is doing arithmetic with vectors. Whatever this book proves about vectors will be true of the songs on the desk, of photographs and of polynomials, and no one has to prove it again for each of them.
 
 When they left, Clara was mending a pair of lamps for the baker. One was red and one was green, and somebody had joined their two knobs with a stick, so that they always turned together. They could still shine in any strength from dark to full. But they could no longer shine in any colour, and Alice looked back at them from the door. Suppose the knobs had no ends. Would the colours of this one poor stick be a world of their own?
 

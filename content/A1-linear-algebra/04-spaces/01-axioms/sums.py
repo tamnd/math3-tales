@@ -35,8 +35,8 @@ if __name__ == '__main__':
     assert add(TUESDAY, WEDNESDAY) == (3, 2, -2)
     assert times(3, TUESDAY) == (6, -3, 0) and times(-1, TUESDAY) == (-2, 1, 0) and times(F(1, 2), TUESDAY) == (1, F(-1, 2), 0)
     assert add(TUESDAY, times(-1, TUESDAY)) == (0, 0, 0)
-    # the shelf: the sum is one shelf higher, and half of a whole number is not whole
-    assert add(*SHELF) == (3, 2)
+    # the shelf: the sum and the double are one shelf higher, the opposite is under the floor, and half of a whole number is not whole
+    assert add(*SHELF) == (3, 2) and times(2, SHELF[1]) == (2, 2) and times(-1, SHELF[1])[1] < 0
     assert times(F(1, 2), (1, 0)) == (F(1, 2), 0)
     # the lazy way breaks the eighth law and no other
     some, numbers = list(product((-2, 0, 1, 3), repeat=2)), (-1, 0, F(1, 2), 1, 2, 5)
@@ -46,6 +46,7 @@ if __name__ == '__main__':
     assert broken(lambda c, v: (0, 0), some, numbers) == [8]
     # the glasses: adding is multiplying, and multiplying by c is the power c
     a, b = GLASSES
+    assert round(a ** .5, 2) == 1.41 and round(a ** .5 * a ** .5, 9) == 2
     assert a * b == 6 and a ** 3 == 8 and F(a) * F(1, a) == 1 and 9 ** .5 == 3 and a ** 0 == 1 and F(a) ** -1 == F(1, 2)
     for x, y, c, d in product((F(1, 3), F(1), F(2), F(5)), (F(1, 2), F(3)), (-2, 0, 1, 3), (-1, 2)):
         assert (x ** c) ** d == x ** (c * d) and (x * y) ** c == x ** c * y ** c and x ** (c + d) == x ** c * x ** d and x ** 1 == x

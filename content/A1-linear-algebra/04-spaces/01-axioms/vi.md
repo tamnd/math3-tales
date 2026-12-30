@@ -3,13 +3,13 @@ title: Những điều luật của một thế giới
 form: 2
 ---
 
-Trong thư viện của giáo sư Abel có một chiếc đồng hồ, cứ đến giờ chẵn lại cất tiếng chim. Chưa ai nói cho nó biết nó là chim gì, nên mỗi giờ nó thử một giọng, và mười giờ sáng chủ nhật hôm ấy nó làm chim cú. Dưới đồng hồ kê một chiếc bàn dài. Giáo sư đã bày sẵn lên bàn năm món: một tấm bản đồ có vẽ mũi tên, một cuốn sổ ghi nhiệt độ, một trang đại số, một hộp màu vẽ và một bản nhạc. Trên cùng ông đặt chiếc kính lúp, để giấy khỏi cuộn lại.
+Trong thư viện của giáo sư Abel có một chiếc đồng hồ, cứ đúng giờ lại cất tiếng chim. Chưa ai bảo cho đồng hồ biết mình là chim gì, nên mỗi giờ nó thử một giọng, và mười giờ sáng chủ nhật hôm ấy nó làm chim cú. Dưới đồng hồ kê một chiếc bàn dài. Giáo sư đã bày sẵn lên bàn năm món: một tấm bản đồ có vẽ mũi tên, một cuốn sổ ghi nhiệt độ, một trang đại số, một hộp màu vẽ và một bản nhạc. Trên cùng ông đặt chiếc kính lúp, để giấy khỏi cuộn lại.
 
 "Trong mấy món này, món nào là vector?" ông hỏi.
 
-Oliver chẳng cần nghĩ lâu. Suốt mùa hè, cậu biết vector là một mũi tên, hoặc là hai, ba con số để tả mũi tên ấy. Bản đồ thì đầy mũi tên. Mấy món kia không món nào có đầu nhọn. Cậu kéo tấm bản đồ về phía mình, rồi lịch sự đẩy những thứ còn lại ra xa, như người ta đẩy bát canh gọi nhầm.
+Oliver chẳng cần nghĩ lâu. Suốt mùa hè, cậu biết vector là một mũi tên, hoặc là hai, ba con số để tả mũi tên ấy. Bản đồ thì đầy mũi tên. Mấy món kia không món nào có đầu nhọn. Cậu kéo tấm bản đồ về phía mình, rồi lịch sự đẩy những thứ còn lại ra xa.
 
-Alice chưa đẩy món nào. Mũi tên là một loại vector, điều đó cô biết. Cô muốn biết chữ "vector" nghĩa là gì khi trước mặt không có mũi tên nào. Một vật phải làm được những gì thì mới được gọi là vector?
+Cô bé Alice chưa đẩy món nào. Mũi tên là một loại vector, điều đó cô biết. Cô muốn biết chữ "vector" nghĩa là gì khi trước mặt không có mũi tên nào. Một vật phải làm được những gì thì mới được gọi là vector?
 
 ![Hình 1. Năm món trên bàn và chiếc kính lúp. Lúc đầu, Oliver chỉ chắc chắn về một món.](figs/01-vi.svg)
 
@@ -25,46 +25,46 @@ Bây giờ mở cuốn sổ ra. Tối nào giáo sư cũng ghi xem buổi sáng,
 | Từ thứ ba sang thứ tư | +1 | +3 | −2 |
 | Từ thứ hai sang thứ tư | +3 | +2 | −2 |
 
-Hàng thứ ba là tổng của hai hàng trên. Chẳng thấy mũi tên đâu, vậy mà cộng vẫn có nghĩa: thay đổi lần này rồi đến lần kia. Nhân cũng có nghĩa. Có mức thay đổi lớn gấp ba, $(+6;-3;0)$, và có mức thay đổi trả mọi thứ về như cũ, $(-2;+1;0)$.
+Hàng thứ ba là tổng của hai hàng trên. Chẳng thấy mũi tên đâu, vậy mà cộng vẫn có nghĩa: thay đổi lần này rồi đến lần kia. Nhân cũng có nghĩa. Viết hàng thứ nhất thành một bộ số, $(+2;-1;0)$. Nhân nó với ba thì được $(+6;-3;0)$. Nhân nó với trừ một thì được $(-2;+1;0)$, mức thay đổi đưa mọi thứ về như cũ.
 
 ![Hình 2. Phép cộng và phép nhân với một số. Bên trái làm với mũi tên, bên phải làm với mức thay đổi nhiệt độ.](figs/02-vi.svg)
 
-Vì thế giáo sư không hỏi vector trông như thế nào. Ông hỏi nó cư xử ra sao. Ông lấy một tờ giấy mới, viết lên đầu trang mấy chữ: *Hiến pháp của một thế giới*.
+Vậy điều giáo sư muốn hỏi là một vật phải cư xử thế nào thì mới là vector. Ông lấy một tờ giấy mới, viết lên đầu trang mấy chữ: *Hiến pháp của một thế giới*.
 
 ## Mười điều luật
 
 Lấy một tập hợp $V$ gồm những vật bất kỳ. Giả sử ta có cách cộng hai vật trong $V$, và có cách nhân một vật với một số thực, tức là một số bất kỳ trên trục số. Nếu mười điều luật dưới đây đều đúng thì $V$ được gọi là một **không gian vector**, và mỗi vật trong đó được gọi là một **vector**. Chữ "vector" chỉ có nghĩa ấy thôi. Một vật là vector vì nó sống trong một thế giới như thế.
 
-Trong bảng, $\mathbf u$, $\mathbf v$, $\mathbf w$ là những vector bất kỳ của $V$, còn $a$, $b$ là những số bất kỳ. Số không in đậm $\mathbf 0$ là một vector của $V$, không phải một con số.
+Trong bảng, $\mathbf u$, $\mathbf v$, $\mathbf w$ là những vector bất kỳ của $V$, còn $a$, $b$ là những số bất kỳ. Chữ $\mathbf 0$ in đậm là một vector của $V$, gọi là vector-không, chứ không phải số $0$.
 
 | Điều | Nói bằng lời | Viết bằng ký hiệu |
 |---:|---|---|
-| 1 | Cộng với nhau không ai bị đuổi ra ngoài | $\mathbf u+\mathbf v$ thuộc $V$ |
+| 1 | Tổng của hai thành viên vẫn là thành viên | $\mathbf u+\mathbf v$ thuộc $V$ |
 | 2 | Ai đứng trước cũng được | $\mathbf u+\mathbf v=\mathbf v+\mathbf u$ |
 | 3 | Hai người nào cộng trước cũng được | $(\mathbf u+\mathbf v)+\mathbf w=\mathbf u+(\mathbf v+\mathbf w)$ |
-| 4 | Có một vector, gọi là vector không, cộng vào ai cũng không làm người ấy đổi khác | $\mathbf v+\mathbf 0=\mathbf v$ |
+| 4 | Có một vector $\mathbf 0$, cộng vào ai cũng để người ấy y nguyên | $\mathbf v+\mathbf 0=\mathbf v$ |
 | 5 | Ai cũng có một vector đối | $\mathbf v+(-\mathbf v)=\mathbf 0$ |
-| 6 | Nhân lên không ai bị đuổi ra ngoài | $a\mathbf v$ thuộc $V$ |
+| 6 | Bội của một thành viên vẫn là thành viên | $a\mathbf v$ thuộc $V$ |
 | 7 | Nhân hai lần có thể gộp làm một | $a(b\mathbf v)=(ab)\mathbf v$ |
 | 8 | Nhân với 1 thì ai vẫn là người ấy | $1\mathbf v=\mathbf v$ |
 | 9 | Cộng rồi nhân, hay nhân từng người rồi cộng, đều như nhau | $a(\mathbf u+\mathbf v)=a\mathbf u+a\mathbf v$ |
 | 10 | Cộng hai số rồi nhân, hay nhân với từng số rồi cộng, đều như nhau | $(a+b)\mathbf v=a\mathbf v+b\mathbf v$ |
 
-Đọc lại lần nữa và để ý xem bảng này thiếu gì. Không điều nào nhắc đến chiều dài. Không điều nào nhắc đến hướng, càng không có điều nào bắt phải có đầu nhọn.
+Đọc lại lần nữa và để ý xem bảng này thiếu gì. Không thấy nói gì đến chiều dài, đến hướng, hay đến đầu nhọn.
 
 ![Hình 3. Ba điều luật vẽ bằng mũi tên. Trong mỗi hình, đi hai cách khác nhau vẫn đến cùng một chỗ.](figs/03-vi.svg)
 
-Những mức thay đổi nhiệt độ giữ đúng cả mười điều. Lý do là mỗi mức thay đổi gồm ba con số thường, mà với số thường thì điều nào cũng đã đúng sẵn. Trong cuốn sổ, ta chỉ dùng mỗi điều ba lần: cho buổi sáng, cho buổi trưa và cho buổi tối. Vector không của thế giới này là cái ngày chẳng có gì thay đổi, $(0;0;0)$.
+Những mức thay đổi nhiệt độ giữ đúng cả mười điều. Lý do là mỗi mức thay đổi gồm ba con số thường, mà với số thường thì điều nào cũng đã đúng sẵn. Trong cuốn sổ, ta chỉ dùng mỗi điều ba lần: cho buổi sáng, cho buổi trưa và cho buổi tối. Vector $\mathbf 0$ của thế giới này là cái ngày chẳng có gì thay đổi, $(0;0;0)$.
 
 ## Những thế giới không đạt
 
-Muốn hiểu một điều luật thì hãy nhìn vào chỗ nó bị phạm. Lấy một ngăn sách cao hơn sàn nhà đúng một bậc, và xét tất cả những mũi tên xuất phát từ góc sàn rồi kết thúc trên ngăn ấy. Mũi tên $(2;1)$ đi sang phải hai bước, lên một bậc. Mũi tên $(1;1)$ đi sang phải một bước, lên một bậc. Cả hai đều kết thúc trên ngăn thứ nhất. Tổng của chúng là $(3;2)$, tức là đã lên ngăn thứ hai. Vậy điều 1 bị phạm. Điều 4 cũng bị phạm, vì vector không nằm nguyên ở góc sàn, đâu có lên ngăn.
+Muốn hiểu một điều luật thì hãy nhìn vào chỗ nó bị phạm. Lấy một tầng kệ cao hơn sàn nhà đúng một bậc, và xét tất cả những mũi tên xuất phát từ góc sàn rồi kết thúc trên tầng ấy. Mũi tên $(2;1)$ đi sang phải hai bước, lên một bậc. Mũi tên $(1;1)$ đi sang phải một bước, lên một bậc. Cả hai đều kết thúc trên tầng thứ nhất. Tổng của chúng là $(3;2)$, tức là đã lên tầng thứ hai. Vậy điều 1 bị phạm. Điều 6 cũng thế, vì hai lần $(1;1)$ là $(2;2)$. Vector-không thì vẫn nằm ở góc sàn, có lên kệ đâu, nên điều 4 bị phạm. Kéo theo đó là điều 5, vì vector đối của $(1;1)$ chỉ xuống dưới sàn.
 
-Bây giờ lấy riêng những mũi tên có tọa độ nguyên, như $(1;0)$ hay $(4;-7)$. Cộng hai mũi tên như thế vẫn ra một mũi tên có tọa độ nguyên, và vector không cũng có mặt. Nhưng một nửa của $(1;0)$ là $(\tfrac12;0)$, tọa độ không còn nguyên nữa. Chín điều đúng, riêng điều 6 bị phạm.
+Bây giờ lấy riêng những mũi tên có tọa độ nguyên, như $(1;0)$ hay $(4;-7)$. Cộng hai mũi tên như thế vẫn ra một mũi tên có tọa độ nguyên, và $\mathbf 0=(0;0)$ cũng có tọa độ nguyên. Nhưng một nửa của $(1;0)$ là $(\tfrac12;0)$, tọa độ không còn nguyên nữa. Chín điều đúng, riêng điều 6 bị phạm.
 
-![Hình 4. Bên trái: hai mũi tên kết thúc trên ngăn thứ nhất, tổng của chúng lên ngăn thứ hai. Bên phải: một nửa của một mũi tên nguyên rơi vào giữa các điểm.](figs/04-vi.svg)
+![Hình 4. Bên trái: hai mũi tên kết thúc trên tầng thứ nhất, tổng của chúng lên tầng thứ hai. Bên phải: một nửa của một mũi tên nguyên rơi vào giữa các điểm.](figs/04-vi.svg)
 
-Điều 1 và điều 6 đòi thế giới phải đủ rộng: cộng thế nào, nhân thế nào cũng không ra khỏi nó.
+Điều 1 và điều 6 nói rằng cộng thế nào, nhân thế nào cũng không ra khỏi thế giới. Khi hai điều ấy đúng, ta nói thế giới **đóng** với phép cộng và phép nhân với số. Thế giới có thể đông hay vắng, miễn là làm tính với các thành viên thì kết quả vẫn ở trong.
 
 ## Oliver tiết kiệm mực
 
@@ -74,11 +74,11 @@ $$5\cdot(3;2)=(15;0)$$
 
 Phép cộng vẫn để như cũ. Alice dò từ trên xuống để bắt lỗi. Nhân với $5$ rồi nhân với $2$, được $(30;0)$. Nhân thẳng với $10$, cũng được $(30;0)$. Điều 7 không có ý kiến gì. Điều 9 và điều 10 cũng không, vì chúng đúng với số thứ nhất, còn ở chỗ số thứ hai thì vế nào cũng là $0$.
 
-Thế rồi đến $1\cdot(3;2)=(3;0)$. Có người xin được để yên như cũ, và bị mất một nửa.
+Thế rồi đến $1\cdot(3;2)=(3;0)$. Nhân với $1$ là xin để yên, vậy mà mất một nửa.
 
 ![Hình 5. Cách nhân của Oliver qua được chín điều. Chỉ điều 8 nhận ra có một con số đã mất.](figs/05-vi.svg)
 
-Điều 8 sinh ra là vì vậy. Nó buộc kết quả của phép nhân phải dính với vector đã đem nhân. Bỏ nó đi, phép nhân có thể đánh rơi một phần của mọi vector mà chín điều kia không hề hay biết. Alice viết xuống cuối tờ giấy của Oliver:
+Điều 8 sinh ra là vì vậy. Nhờ điều ấy, nhân xong vẫn còn nguyên vector ban đầu để mà nhận ra. Bỏ điều 8 đi, phép nhân có thể đánh rơi một phần của mọi vector mà chín điều kia không hề hay biết. Alice viết xuống cuối tờ giấy của Oliver:
 
 ::: {.verse}
 **Điều luật ngủ gật**
@@ -101,38 +101,42 @@ Thế rồi đến $1\cdot(3;2)=(3;0)$. Có người xin được để yên nh�
 
 ## Ngăn kéo đựng kính lúp
 
-Mắt giáo sư không còn tinh như xưa, nên ông có cả một ngăn kéo đựng kính lúp. Có chiếc phóng to $2$ lần, có chiếc phóng to $3$ lần, và giữa hai số ấy cỡ nào cũng có. Trong truyện này, nhìn qua hai chiếc kính chồng lên nhau thì độ phóng to của chúng nhân với nhau. Kính $2$ chồng lên kính $3$ thì mọi thứ to gấp $6$.
+Mắt giáo sư không còn tinh như xưa, nên ông có cả một ngăn kéo đựng kính lúp. Có chiếc phóng to $2$ lần, có chiếc phóng to $3$ lần, và cỡ nào khác cũng có. Những chiếc có độ phóng to nhỏ hơn $1$ thì làm mọi thứ nhỏ đi. Trong truyện này, nhìn qua hai chiếc kính chồng lên nhau thì độ phóng to của chúng nhân với nhau. Kính $2$ chồng lên kính $3$ thì mọi thứ to gấp $6$.
 
 Alice tự hỏi những chiếc kính có họp thành một thế giới không. "Cộng" hai chiếc kính là dùng chúng cùng một lúc. Cô khoanh một vòng tròn quanh dấu cộng để khỏi ai nhầm với dấu cộng thường: $2\oplus3=6$. "Nhân một chiếc kính với $3$" là dùng nó ba lần, được độ phóng to $2\cdot2\cdot2=2^3=8$. Các vector của thế giới này là tất cả các số dương.
 
-Vector không ở đâu? Số $0$ thì trong ngăn kéo không có. Nhưng điều 4 có đòi số $0$ đâu. Nó đòi một vector cộng vào ai cũng không làm người ấy đổi khác, và đó là chiếc kính có độ phóng to $1$: một miếng kính cửa sổ. Vector đối của kính $2$ là kính $\tfrac12$, chiếc kính làm mọi thứ nhỏ đi một nửa, vì $2\cdot\tfrac12=1$.
+Thế một nửa lần kính $2$ là kính nào? Hai cái "một nửa" ấy chồng lên nhau phải cho lại kính $2$. Vậy đó là chiếc kính có độ phóng to nhân với chính nó thì bằng $2$, tức là $\sqrt2$, khoảng $1{,}41$. Còn trừ một lần kính $2$ phải xóa được tác dụng của kính $2$, nên đó là kính $\tfrac12$. Ở trường, hai số ấy được viết thành lũy thừa: $2^{1/2}=\sqrt2$ và $2^{-1}=\tfrac12$. Trong thế giới này, $a$ lần kính $x$ luôn là kính $x^a$.
+
+Còn vector-không là kính nào? Trong ngăn kéo chẳng có kính nào ghi số $0$. Nhưng điều 4 có đòi số $0$ đâu. Điều ấy chỉ đòi một vector cộng vào ai cũng để người ấy y nguyên, và đó là chiếc kính có độ phóng to $1$: một miếng kính cửa sổ. Vector đối của kính $2$ là kính $\tfrac12$, vì $2\cdot\tfrac12=1$.
 
 | | Mức thay đổi nhiệt độ | Kính lúp |
 |---|---|---|
 | Phép cộng | $(2;-1;0)+(1;3;-2)=(3;2;-2)$ | $2\oplus3=2\cdot3=6$ |
-| Vector không | $(0;0;0)$ | $1$ |
+| Vector $\mathbf 0$ | $(0;0;0)$ | $1$ |
 | Vector đối | của $(2;-1;0)$ là $(-2;1;0)$ | của $2$ là $\tfrac12$ |
 | Nhân với ba | $(2;-1;0)$ thành $(6;-3;0)$ | $2$ thành $2^3=8$ |
+| Điều 7 nói | $a(b\mathbf v)=(ab)\mathbf v$ | $(x^b)^a=x^{ab}$ |
 | Điều 10 nói | $(a+b)\mathbf v=a\mathbf v+b\mathbf v$ | $x^{a+b}=x^a\cdot x^b$ |
 
-Cả mười điều đều đúng. Trong thế giới kính lúp, chúng chính là các quy tắc lũy thừa ta học ở trường. Vậy "vector không" là tên một chức vụ, không phải tên một con số. Ở mỗi thế giới, ai cộng vào mà không làm người khác đổi thì người ấy giữ chức.
+Cả mười điều đều đúng. Trong thế giới kính lúp, chúng chính là các quy tắc lũy thừa ta học ở trường. Vậy "vector-không" là tên một chức vụ. Ở mỗi thế giới, ai cộng vào mà không làm người khác đổi thì người ấy giữ chức.
 
-![Hình 6. Thế giới của những chiếc kính. Bước một bước sang phải thì mọi thứ to gấp đôi, và vector không của thế giới này đứng ở số 1.](figs/06-vi.svg)
+![Hình 6. Thế giới của những chiếc kính. Bước một bước sang phải thì mọi thứ to gấp đôi, và vector-không của thế giới này đứng ở số 1.](figs/06-vi.svg)
 
 ## Những điều được tặng thêm
 
-Một thế giới có thể có hai vector không được không? Giả sử hai chiếc kính $\mathbf 0$ và $\mathbf 0'$ cùng nhận chức ấy. Hãy chồng chúng lên nhau. Vì $\mathbf 0'$ không làm ai đổi khác nên kết quả là $\mathbf 0$. Vì $\mathbf 0$ cũng không làm ai đổi khác nên kết quả là $\mathbf 0'$. Kết quả chỉ có một, nên hai chiếc kính ấy là một.
+Có thế giới nào có đến hai vector-không chăng? Giả sử hai chiếc kính $\mathbf 0$ và $\mathbf 0'$ cùng nhận chức ấy. Hãy chồng chúng lên nhau. Vì $\mathbf 0'$ không làm ai đổi khác nên kết quả là $\mathbf 0$. Vì $\mathbf 0$ cũng không làm ai đổi khác nên kết quả là $\mathbf 0'$. Kết quả chỉ có một, nên hai chiếc kính ấy là một.
 
-![Hình 7. Hai vector cùng nhận mình là vector không. Tổng của chúng phải bằng cả hai, nên chúng chỉ là một.](figs/07-vi.svg)
+![Hình 7. Hai vector cùng nhận mình là vector-không. Tổng của chúng phải bằng cả hai, nên chúng chỉ là một.](figs/07-vi.svg)
 
-Trong lập luận trên không có gì riêng của kính. Ta chỉ dùng điều 2 và điều 4, nên nó đúng ở mọi thế giới giữ đủ mười điều. Có hai điều nữa cũng suy ra được như thế.
+Trong lập luận trên không có gì riêng của kính. Ta chỉ dùng điều 2 và điều 4, nên nó đúng ở mọi thế giới giữ đủ mười điều. Có những điều khác cũng suy ra được như thế.
 
-- **Số không nhân với ai cũng ra vector không.** Theo điều 10, $0\mathbf v=(0+0)\mathbf v=0\mathbf v+0\mathbf v$. Bớt $0\mathbf v$ ở cả hai vế, việc này điều 5 cho phép, thì còn lại $\mathbf 0=0\mathbf v$.
+- **Số $0$ nhân với ai cũng ra vector $\mathbf 0$.** Theo điều 10, $0\mathbf v=(0+0)\mathbf v=0\mathbf v+0\mathbf v$. Bây giờ cộng vào cả hai vế vector đối của $0\mathbf v$. Điều 5 nói rằng có vector ấy, điều 3 và điều 4 giúp thu gọn phần còn lại, và ta được $\mathbf 0=0\mathbf v$. Điều 9 cũng cho $a\mathbf 0=\mathbf 0$ theo cách ấy, từ $a\mathbf 0=a(\mathbf 0+\mathbf 0)=a\mathbf 0+a\mathbf 0$.
 - **Trừ một nhân với một vector ra vector đối của nó.** Theo điều 8 và điều 10, $\mathbf v+(-1)\mathbf v=(1+(-1))\mathbf v=0\mathbf v=\mathbf 0$.
+- **Không ai có hai vector đối.** Giả sử $\mathbf w$ và $\mathbf w'$ cùng là vector đối của $\mathbf v$. Hãy tính $\mathbf w+\mathbf v+\mathbf w'$. Cộng hai vector bên trái trước thì được $\mathbf w'$. Cộng hai vector bên phải trước thì được $\mathbf w$. Vậy hai vector ấy là một.
 
-Đặt ra luật tốn công như vậy là để được việc này. Chứng minh một lần, chỉ dựa vào mười điều luật, thì kết quả đúng cho mũi tên, cho nhiệt độ, cho kính lúp, và cho cả những thế giới chưa ai nghĩ ra. Các phương pháp ở phần còn lại của cuốn sách đều thuộc loại ấy.
+Bõ công đặt luật là ở chỗ này. Chứng minh một lần, chỉ dựa vào mười điều luật, thì kết quả đúng cho mũi tên, cho nhiệt độ, cho kính lúp, và cho cả những thế giới chưa ai nghĩ ra. Các phương pháp ở phần còn lại của cuốn sách đều thuộc loại ấy.
 
-Giờ thì dọn bàn được rồi. Mũi tên trên bản đồ là vector, mức thay đổi trong cuốn sổ cũng là vector. Trang đại số cũng đạt, vì $1+2x$ và $3-x$ có tổng là $4+x$ và có các bội, còn từng điều luật thì truyện 4.2 sẽ kiểm tra. Cả chiếc kính lúp cũng đạt, dù nó chỉ được gọi đến để chặn giấy. Riêng hộp màu vẽ thì không. Đỏ trộn với xanh ra tím, nhưng không có màu nào trộn thêm vào tím mà trả lại được chiếc đĩa sạch. Màu vẽ không có vector đối, điều 5 bị phạm.
+Giờ thì dọn bàn được rồi. Mũi tên trên bản đồ là vector, mức thay đổi trong cuốn sổ cũng là vector. Trang đại số cũng đạt, vì $1+2x$ và $3-x$ cộng lại được $4+x$, nhân lên cũng được. Còn từng điều luật thì để truyện 4.2. Cả chiếc kính lúp cũng đạt, dù nó chỉ được gọi đến để chặn giấy. Riêng hộp màu vẽ thì không. Đỏ trộn với xanh ra tím, nhưng không có màu nào trộn thêm vào tím mà trả lại được chiếc đĩa sạch. Màu vẽ không có vector đối, điều 5 bị phạm.
 
 ## Con đường đã đi
 
@@ -145,14 +149,16 @@ Giáo sư treo bản hiến pháp lên cửa thư viện. Bên dưới, Alice gh
 
 | Không cần đầu nhọn, đuôi dài,
 | Cao hay là thấp chẳng ai hỏi gì.
-| Cộng đôi, nhân mấy lần thì
-| Cũng người trong nước, chẳng đi nước ngoài.
-| Có ông Không, cộng vào ai
-| Người kia vẫn vậy, chẳng sai chút nào.
-| Mỗi người có bạn, cộng vào
-| Là ra ngay số Không: chào cả hai.
-| Nhân với một, chẳng đổi ai.
-| Giữ thêm năm luật, mời ngài ngồi chơi.
+| Cộng, nhân cho đến mấy khi
+| Vẫn người trong nước, chẳng đi nước ngoài.
+| Cộng vào mà chẳng đổi ai,
+| Là ông Không đó, ngồi ngai giữa tòa.
+| Bước nào đi được ra xa
+| Cũng mang bước đối đưa ta về nhà.
+| Đem nhân với một, vẫn là
+| Chính ta khi trước, chẳng già chẳng non.
+| Năm điều còn lại cỏn con.
+| Mời vào ngồi đã, trà ngon đây rồi.
 :::
 
 Trên bàn chỉ còn lại bản nhạc. Chiếc đồng hồ vừa thử làm chim họa mi, và kết quả không được hay cho lắm. Giá mà có thể cộng thêm vào một bài hát chút gì, hoặc bớt đi chút gì. Nhưng cộng một bài hát với một bài hát khác thì cộng thế nào?
@@ -165,7 +171,7 @@ Trên bàn chỉ còn lại bản nhạc. Chiếc đồng hồ vừa thử làm 
 >
 > có một vector $\mathbf 0\in V$ với $\mathbf v+\mathbf 0=\mathbf v$ cho mọi $\mathbf v\in V$, và với mỗi $\mathbf v\in V$ có một vector $-\mathbf v\in V$ với $\mathbf v+(-\mathbf v)=\mathbf 0$.
 >
-> **Định lý.** Trong mọi không gian vector, vector không là duy nhất, mỗi vector có đúng một vector đối, $0\mathbf v=\mathbf 0$, $a\mathbf 0=\mathbf 0$ và $(-1)\mathbf v=-\mathbf v$.
+> **Định lý.** Trong mọi không gian vector, chỉ có duy nhất một vector $\mathbf 0$, mỗi vector có đúng một vector đối, $0\mathbf v=\mathbf 0$, $a\mathbf 0=\mathbf 0$ và $(-1)\mathbf v=-\mathbf v$.
 
 Cách đọc ký hiệu: $\mathbb R$ là tập hợp tất cả các số thực, còn $\in$ đọc là "thuộc", nên $\mathbf v\in V$ nghĩa là $\mathbf v$ sống trong $V$. Nhiều giáo trình chỉ đếm tám điều, còn điều 1 và điều 6 thì đưa vào câu mở đầu, như ở đây. Luật vẫn là những luật ấy.
 
@@ -174,20 +180,20 @@ Cách đọc ký hiệu: $\mathbb R$ là tập hợp tất cả các số thực
 | Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
 | Không gian vector | Bản hiến pháp treo trên cửa thư viện | Nói được vector là gì mà không cần vẽ |
-| Điều 1 và điều 6 | Tổng vẫn nằm trên ngăn của mình | Biết chắc kết quả không ra khỏi thế giới |
+| Điều 1 và điều 6 | Hai mũi tên lên tầng một, tổng lên tầng hai | Biết chắc kết quả không ra khỏi thế giới |
 | Điều 8 | $(3;2)$ đi vào, $(3;2)$ đi ra | Chặn những phép nhân đánh rơi mất số |
-| Vector không | Miếng kính cửa sổ | Biết ai cộng vào mà không làm đổi người khác |
+| Vector $\mathbf 0$ | Miếng kính cửa sổ | Biết ai cộng vào mà để người khác y nguyên |
 | Vector đối | Kính $\tfrac12$ đặt sau kính $2$ | Lấy lại những gì đã cộng |
 | Chứng minh từ luật | Một lập luận cho mọi thế giới | Làm một lần, dùng khắp nơi |
 
 ## Thử nghĩ xem
 
-1. Có thế giới nào chỉ gồm đúng một vector không?
+1. Thế giới chỉ gồm đúng một vector, có thế giới nào như vậy chăng?
 2. Oliver cải tiến cách nhân. Bây giờ nhân gì cậu cũng viết $0$ cho cả hai số: $5\cdot(3;2)=(0;0)$. Lần này những điều nào bị phạm?
-3. Trong một thế giới nọ có vector $\mathbf v$ với $5\mathbf v=\mathbf 0$. Có thể nào $\mathbf v$ khác vector không?
+3. Trong một thế giới nọ có vector $\mathbf v$ với $5\mathbf v=\mathbf 0$. Liệu $\mathbf v$ có thể khác $\mathbf 0$ chăng?
 
 ::: {.answers}
-**Lời giải.** 1. Có, nếu đó là vector không. Khi ấy $\mathbf 0+\mathbf 0=\mathbf 0$ và $a\mathbf 0=\mathbf 0$, nên không gì ra khỏi thế giới, và điều nào cũng chỉ nói rằng $\mathbf 0=\mathbf 0$. Tập hợp rỗng thì không phải là thế giới, vì điều 4 đòi phải có một vector. 2. Vẫn chỉ điều 8. Ở các điều 7, 9 và 10, cả hai vế đều là $(0;0)$, chỉ có $1\cdot(3;2)=(3;2)$ là sai. 3. Không. Nhân hai vế với $\tfrac15$. Vế phải là $\tfrac15\mathbf 0=\mathbf 0$. Vế trái, theo điều 7 và điều 8, là $\tfrac15(5\mathbf v)=1\mathbf v=\mathbf v$. Vậy $\mathbf v=\mathbf 0$.
+**Lời giải.** 1. Có, nếu đó là vector $\mathbf 0$. Khi ấy $\mathbf 0+\mathbf 0=\mathbf 0$ và $a\mathbf 0=\mathbf 0$, nên không gì ra khỏi thế giới, và điều nào cũng chỉ nói rằng $\mathbf 0=\mathbf 0$. Tập hợp rỗng thì không phải là thế giới, vì điều 4 đòi phải có một vector. 2. Vẫn chỉ điều 8. Ở các điều 7, 9 và 10, cả hai vế đều là $(0;0)$, chỉ có $1\cdot(3;2)=(3;2)$ là sai. 3. Không. Nhân hai vế với $\tfrac15$. Vế phải là $\tfrac15\mathbf 0=\mathbf 0$. Vế trái, theo điều 7 và điều 8, là $\tfrac15(5\mathbf v)=1\mathbf v=\mathbf v$. Vậy $\mathbf v=\mathbf 0$.
 :::
 
 ## Ghi chú lịch sử
