@@ -21,7 +21,7 @@ The simplest rule is a straight line: so much at the beginning, and then so much
 
 $$y=a+bt$$
 
-At school $t$ and $y$ are the unknown letters. Here it is the other way round. The weeks $t$ and the heights $y$ stand in Henry's table, and nobody is looking for them. We are looking for $a$, the height at the start, and $b$, the growth in one week. Each Sunday gives one equation for these two:
+At school $t$ and $y$ are the unknown letters. Here it is the other way round. The weeks $t$ and the heights $y$ stand in Henry's table, and nobody is looking for them. We are looking for $a$, the height at the start, and $b$, the growth in one week, which is called the slope of the line. (This $b$ is a single number and not a list of readings. The readings are called $y$ here.) Each Sunday gives one equation for these two:
 
 $$a=2,\quad a+b=3,\quad a+2b=5,\quad a+3b=5,\quad a+4b=8$$
 
@@ -140,8 +140,8 @@ Henry's question lies nearer. The line reaches the sill, $12$ centimetres, when 
 | Cut squares of paper, white or brown.
 | The line that needs the least is best,
 | And on the middle it will rest.
-| Put in more bends, it meets each dot.
-| Next Sunday's height? That it does not.
+| Add bend on bend, it meets each dot
+| And thinks it knows what it does not.
 :::
 
 Henry copied everything into the big book of the observatory. There the weeks are not counted from a tree. They are counted from the first night, thirty years ago, so his five Sundays were the weeks $1560$ to $1564$. Then he put the numbers into his calculating machine, a brass one with four little windows, to have the slope confirmed. The machine hummed, rattled, and put out its paper tongue. What had it swallowed? That is the next story.

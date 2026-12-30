@@ -61,7 +61,7 @@ Alice wrote the three equations under each other:
 
 $$\begin{pmatrix}1\\1\\1\end{pmatrix}x=\begin{pmatrix}10\\12\\11\end{pmatrix}$$
 
-This has the old form $A\mathbf x=\mathbf b$. The matrix $A$ is a single column of ones, because each ruler looked at the rod once. The vector $\mathbf b$ is what we heard.
+This has the form $A\mathbf x=\mathbf b$ of Chapter 3: each row of $A$ is multiplied by the unknown, and must give one number of $\mathbf b$. The matrix $A$ is a single column of ones, because each ruler looked at the rod once. The vector $\mathbf b$ is what we heard.
 
 Suppose the rod were exactly $x$ long. Then three perfect rulers would say $(x,x,x)$. The answer $10$ says $(10,10,10)$, the answer $12$ says $(12,12,12)$, and no answer can say $(10,12,11)$. Now let the three measurements be three directions in space: Henry's to the front, William's to the right, Eleanor's upwards. All that an answer can say lies on one straight line. This line is the **column space** of $A$: all the points that $A\mathbf x$ can reach. The point $\mathbf b$ is beside the line, and that is what "no solution" looks like.
 
@@ -93,7 +93,7 @@ There is a second reason for the squares, and it is in Figure 2. By the theorem 
 
 ## Why the winner is the mean
 
-What about $10.9$, or $11.2$? Nobody wants to try every number between $10$ and $12$. Alice wrote the area for any answer $x$, opened the brackets, and put them together again in another way:
+What about $10.9$, or $11.2$? Nobody wants to try every number between $10$ and $12$. Alice wrote the area for any answer $x$ and opened the brackets. That gave $3x^2-66x+365$. Now $3(x-11)^2$ is $3x^2-66x+363$, which is only $2$ less, and so
 
 $$(x-10)^2+(x-12)^2+(x-11)^2=3(x-11)^2+2$$
 
@@ -101,7 +101,7 @@ The last $2$ is there whatever we choose. The part before it is never negative, 
 
 ![Figure 4. The area for each answer. The curve has one lowest point, at 11, and it does not touch 0, because the witnesses do not agree.](figs/04-en.svg)
 
-The best answer wears a small hat, $\hat x=11$, so that nobody takes it for the true length. And you have met this number before: $(10+12+11)/3=11$. It is the mean. The same calculation works for any list of numbers. We take the mean not because it is a habit but because it has the least sum of squares.
+The best answer wears a small hat, $\hat x=11$, so that nobody takes it for the true length. And you have met this number before: $(10+12+11)/3=11$. It is the mean. The same calculation works for any list of numbers. So the mean, which most people take out of habit, is also the number with the least sum of squares.
 
 ## One nearest place, many ways to it
 
@@ -135,7 +135,7 @@ William's ruler has a second trick. It can count in half centimetres, and then i
 
 ![Figure 7. The equation 2x = 24 pulls like four witnesses at 12. The balance point moves from 11 to 11.5.](figs/07-en.svg)
 
-If it happens by accident, this is a trap: never multiply one equation by a number before you use least squares. If you do it on purpose, it is a tool. Somebody who trusts William's ruler more than the others can let it count four times. This is called **weighted least squares**.
+If it happens by accident, this is a trap: whoever multiplies a single equation by a number before least squares has changed the question. If you do it on purpose, it is a tool. Somebody who trusts William's ruler more than the others can let it count four times. This is called **weighted least squares**.
 
 A surveyor who measures one field from many corners has Henry's trouble. So has a telephone that hears more satellites than it needs: it must make one place out of messages that do not quite agree.
 
@@ -198,6 +198,6 @@ The sign $\lVert\mathbf r\rVert$ is the length of the arrow $\mathbf r$, and $\h
 
 ## History notes
 
-**The name.** The words "least squares" come from Adrien-Marie Legendre. In 1805, in the appendix of a book on the orbits of comets, he proposed to make the sum of the squares of the errors as small as possible. He wrote that this makes "a sort of equilibrium" among the errors. He also showed what we saw with the three rulers: the mean of several observations is "only a very simple consequence" of the method. Four years later Carl Friedrich Gauss wrote that he had used the same principle since 1795. Each of them had more measurements than unknowns, and neither wanted to throw a witness away.
+**The name.** The words "least squares" come from Adrien-Marie Legendre. In 1805, in the appendix of a book on the orbits of comets, he proposed to make the sum of the squares of the errors as small as possible. He wrote that this makes "a sort of equilibrium" among the errors. He also showed what we saw with the three rulers: the mean of several observations is "only a very simple consequence" of the method. Four years later Carl Friedrich Gauss wrote that he had used the same principle since 1795.
 
 *Source: A.-M. Legendre, "On the Method of Least Squares" (1805), translated by H. A. Ruger and H. M. Walker, with their introduction.*

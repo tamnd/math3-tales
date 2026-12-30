@@ -11,7 +11,7 @@ Oliver cầm thước trèo lên, cứ mỗi xen-ti-mét lại ghi một chiều
 
 ## Mái nhà ghép từ các khối
 
-Alice chỉ đo mái ở năm chỗ. Đơn vị là nửa bề rộng của mái, còn $x$ cho biết chỗ đo cách chính giữa bao xa.
+Alice chỉ đo mái ở năm chỗ. Đơn vị là nửa bề rộng của mái, còn $x$ cho biết chỗ đo cách chính giữa bao xa. (Ở đây $x$ đã biết. Các ẩn sẽ mang chữ $c$.)
 
 | Chỗ đo $x$ | −1 | −0,5 | 0 | 0,5 | 1 |
 |---|---:|---:|---:|---:|---:|
@@ -29,7 +29,7 @@ Mái vòm bên trái giống bên phải, còn con dốc thì không. Tích vô 
 
 $$\begin{aligned}5c_0+2{,}5c_2&=2{,}732\\2{,}5c_0+2{,}125c_2&=0{,}433\end{aligned}$$
 
-Giải ra $c_0=1{,}08$ và $c_2=-1{,}07$. Bức điện ghi "1,08; 0; −1,07" và mất ba xu. Người nhận điện tính tiền cả số $0$. Ông bảo: không có gì thì cũng vẫn là một con số.
+Phương trình sau trừ nửa phương trình đầu được $0{,}875c_2=-0{,}933$. Vậy $c_2=-1{,}07$, rồi $c_0=1{,}08$. Bức điện ghi "1,08; 0; −1,07" và mất ba xu. Người nhận điện tính tiền cả số $0$. Ông bảo: không có gì thì cũng vẫn là một con số.
 
 ![Hình 2. Ba hình và lượng của mỗi hình. Dấu trừ lật úp cái bát lại.](figs/02-vi.svg)
 
@@ -72,7 +72,7 @@ Giá mà các cột vuông góc với nhau thì lượng nào tìm riêng lượ
 
 ## Những con sóng dọc bức tường
 
-Đến bức tường, giáo sư Abel chọn những hình khác, và ông lấy chúng từ nhà tắm của Oliver: một nốt nhạc ngân lên là một con sóng của không khí. Tường răng lược cứ lặp đi lặp lại, nên chỉ cần xét một đoạn, từ chân răng này tới chân răng kế. Gọi đoạn ấy là một vòng, $t$ đi từ $0$ đến $2\pi$. Nửa đầu tường nhô lên, bằng $1$, nửa sau thụt xuống, bằng $-1$. Các hình là $\sin t$, $\sin 3t$ và $\sin 5t$, trong đoạn ấy lên xuống lần lượt một, ba và năm lượt.
+Đến bức tường, giáo sư Abel chọn những hình khác, và ông lấy chúng từ nhà tắm của Oliver: một nốt nhạc ngân lên là một con sóng của không khí. Tường răng lược cứ lặp đi lặp lại, nên chỉ cần xét một đoạn, từ chân răng này tới chân răng kế. Gọi đoạn ấy là một vòng, $t$ đi từ $0$ đến $2\pi$. Nửa đầu tường nhô lên, bằng $1$, nửa sau thụt xuống, bằng $-1$. Các hình lần này lấy từ một chiếc đu quay dựng đứng, bán kính $1$. Một đứa trẻ ngồi trên vành, bắt đầu từ bên phải và quay ngược chiều kim đồng hồ. Quay được góc $t$ thì **sin** của $t$, viết là $\sin t$, cho biết đứa trẻ cao hơn tâm bao nhiêu, còn côsin, $\cos t$, cho biết nó ở bên phải tâm bao xa. Với $\sin 3t$ và $\sin 5t$, đu quay chạy nhanh gấp ba và gấp năm. Vậy trong đoạn ấy ba con sóng lên xuống lần lượt một, ba và năm lượt.
 
 Mọi người đo ở mười hai chỗ cách đều nhau. Đây là sáu chỗ đầu. Ở sáu chỗ sau, cả hai sóng cùng đổi dấu, nên các tích lặp lại y như cũ.
 
@@ -82,11 +82,13 @@ Mọi người đo ở mười hai chỗ cách đều nhau. Đây là sáu chỗ
 | $\sin 3t$ | 0,71 | 0,71 | −0,71 | −0,71 | 0,71 | 0,71 | |
 | Tích | 0,18 | 0,50 | −0,68 | −0,68 | 0,50 | 0,18 | **0** |
 
-Tích vô hướng bằng $0$, và với hai sóng khác nhau nào ở đây cũng vậy. Có lý do cả. Theo công thức biến tích thành tổng, $\sin t\cdot\sin3t$ bằng nửa hiệu của hai sóng khác, $\cos2t$ và $\cos4t$. Mà một con sóng đo ở những chỗ cách đều nhau, trọn vòng, thì các số của nó luôn có tổng bằng $0$. Cứ nghĩ tới một đám trẻ đứng cách đều quanh chiếc đu quay và cùng kéo ra ngoài, đứa nào cũng mạnh như nhau. Đu quay đứng yên, vì chẳng có hướng nào hơn hướng nào. Các số của một con sóng chính là độ cao của đám trẻ ấy so với tâm, tính cả dấu, nên cộng lại cũng bằng $0$.
+Tích vô hướng bằng $0$, và chọn hai sóng nào trong ba sóng này cũng vậy. Có lý do cả. Công thức biến tích thành tổng, mà ở đây ta mượn chứ không chứng minh, cho biết $\sin t\cdot\sin3t$ bằng nửa hiệu của hai sóng khác, $\cos2t$ và $\cos4t$. Vậy chỉ cần biết mỗi sóng ấy có tổng bằng $0$.
+
+Cứ nghĩ tới mười hai đứa trẻ ở cách đều quanh vành đu quay và cùng kéo ra ngoài, đứa nào cũng mạnh như nhau. Đu quay đứng yên, vì chẳng có hướng nào hơn hướng nào. Vậy độ cao của đám trẻ so với tâm, đứa ở dưới mang dấu trừ, cộng lại bằng $0$, và khoảng cách sang phải cũng thế. Mười hai số của một con sóng chính là những độ cao hay những khoảng cách như vậy. Sóng nhanh hơn thì ghé các chỗ trên vành theo thứ tự khác, hoặc chỉ ghé vài chỗ nhưng mỗi chỗ nhiều lần: $\cos4t$ ghé ba chỗ, mỗi chỗ bốn lần. Tổng chỉ khác $0$ khi sóng lên xuống đúng mười hai lượt, hay một bội của mười hai, vì khi ấy bước nào nó cũng về lại chỗ cũ.
 
 ![Hình 4. Mười hai lực kéo bằng nhau quanh một vòng tròn triệt tiêu nhau. Vì thế các số của một con sóng có tổng bằng 0.](figs/04-vi.svg)
 
-Vậy các sóng đôi một vuông góc, và mỗi lượng chỉ là một tích vô hướng, chia cho tích vô hướng của sóng với chính nó, ở đây là $6$. Với sóng thứ nhất, ta được $7{,}73/6=1{,}29$. Lượng như thế gọi là **hệ số Fourier**. Những sóng lên xuống hai hay bốn lượt, và cả các sóng côsin, đều có lượng bằng $0$ trên bức tường này.
+Vậy các sóng đôi một vuông góc, và mỗi lượng chỉ là một tích vô hướng, chia cho tích vô hướng của sóng với chính nó. Tích này bằng $6$, vì các bình phương ở dòng đầu là $0{,}07$, $0{,}50$ và $0{,}93$, mỗi số gặp bốn lần. Với sóng thứ nhất, ta được $7{,}73/6=1{,}29$. Lượng như thế gọi là **hệ số Fourier**. Những sóng lên xuống hai hay bốn lượt, và cả các sóng côsin, đều có lượng bằng $0$ trên bức tường này.
 
 | Điện tín | Số mới | Bình phương còn lại | Các số cũ |
 |---|---:|---:|---|
@@ -95,7 +97,7 @@ Vậy các sóng đôi một vuông góc, và mỗi lượng chỉ là một tí
 | $\sin3t$ | 0,47 | 0,71 | giữ nguyên |
 | $\sin5t$ | 0,35 | 0 | giữ nguyên |
 
-Mỗi sóng cắt khúc riêng của mình trên dải ruy băng và để yên các khúc khác: $12-6\cdot1{,}29^2$ vào khoảng $2$. Bác thợ có thể bắt tay vào cưa ngay sau đồng xu đầu tiên. Có người thấy ông nhận điện thở dài.
+Mỗi sóng cắt khúc riêng của mình trên dải ruy băng và để yên các khúc khác: $12-6\cdot1{,}29^2$ vào khoảng $2$. Bác thợ có thể bắt tay vào cưa ngay sau đồng xu đầu tiên.
 
 ![Hình 5. Một, hai rồi ba con sóng. Mười hai chấm là các chỗ đo.](figs/05-vi.svg)
 
@@ -120,7 +122,7 @@ Mỗi sóng cắt khúc riêng của mình trên dải ruy băng và để yên 
 
 ## Cặp sừng và bánh xe
 
-Ở mười hai chỗ đo, chỗ lệch bằng $0$, nhưng giữa các chỗ ấy bức tường vẫn dập dềnh như mặt biển. Vậy lấy thêm chỗ đo và thêm sóng. Khi đó bình phương tính trên cả bức tường nhỏ tới mức nào cũng được. Chỉ có một thứ không chịu mất. Cạnh mỗi chỗ tường nhảy bậc, tổng các sóng vọt quá đỉnh, và dù thêm bao nhiêu sóng, chỗ cao nhất vẫn quanh quẩn ở $1{,}18$, trong khi tường chỉ cao $1$. Không con sóng nào có bậc nhảy cả. Một tổng các sóng muốn leo vách đứng thì phải lấy đà thật nhanh, và không dừng ngay lại được. Cặp sừng hẹp dần mà không thấp đi. Bình phương tối thiểu chẳng để ý, vì nó tính diện tích, mà cái sừng mảnh thì gần như không có diện tích. Những thứ như thế, bác thợ đã có giấy nhám.
+Ở mười hai chỗ đo, chỗ lệch bằng $0$, nhưng giữa các chỗ ấy bức tường vẫn dập dềnh như mặt biển. Vậy lấy thêm chỗ đo và thêm sóng. Khi đó tổng bình phương trên cả bức tường, tính bằng tích phân, nhỏ tới mức nào cũng được. Chỉ có một thứ không chịu mất. Cạnh mỗi chỗ tường nhảy bậc, tổng các sóng vọt quá đỉnh, và dù thêm bao nhiêu sóng, chỗ cao nhất vẫn quanh quẩn ở $1{,}18$, trong khi tường chỉ cao $1$. Không con sóng nào có bậc nhảy cả. Một tổng các sóng muốn leo vách đứng thì phải lấy đà thật nhanh, và không dừng ngay lại được. Cặp sừng hẹp dần mà không thấp đi. Bình phương tối thiểu chẳng để ý, vì nó tính diện tích, mà cái sừng mảnh thì gần như không có diện tích. Những thứ như thế, bác thợ đã có giấy nhám.
 
 ![Hình 6. Ba con sóng và hai mươi lăm con sóng. Cặp sừng hẹp lại nhưng vẫn cao.](figs/06-vi.svg)
 
@@ -128,7 +130,7 @@ Rắc rối thứ hai là của Oliver. Để đỡ mất công, cậu chỉ nh�
 
 ![Hình 7. Nhìn bốn lần trong một vòng. Sóng nhanh và sóng chậm đi qua cùng những chấm ấy.](figs/07-vi.svg)
 
-Người ta gửi một bài hát qua điện thoại, hay một bức ảnh qua dây dẫn, cũng theo cách này. Âm thanh được đo hàng chục nghìn lần mỗi giây, đủ cho con sóng nhanh nhất mà tai nghe được. Rồi người ta tính lượng của từng sóng, giữ những lượng lớn và bỏ những lượng nhỏ. Nhờ dải ruy băng, họ biết chính xác mình đã bỏ đi bao nhiêu.
+Muốn thu nhỏ một bài hát để gửi qua điện thoại, người ta cũng làm gần giống như vậy. Âm thanh được đo hàng chục nghìn lần mỗi giây, đủ cho con sóng nhanh nhất mà tai nghe được. Rồi người ta tính lượng của từng sóng, giữ những lượng lớn và bỏ những lượng nhỏ. Chừng nào các sóng còn vuông góc với nhau, dải ruy băng cho biết tổng bình phương đã bỏ đi là bao nhiêu.
 
 ## Con đường đã đi
 
@@ -183,6 +185,6 @@ Chữ $\varphi$ là chữ f của người Hy Lạp, ở đây chỉ một hình
 
 ## Ghi chú lịch sử
 
-**Một hội đồng không hài lòng.** Joseph Fourier viết về sự truyền nhiệt, và trong công trình ấy ông ghép các hàm số từ sin và côsin. Bản luận của ông được đọc trước Viện Paris ngày 21 tháng 12 năm 1807. Hội đồng xem xét gồm Lagrange, Laplace, Monge và Lacroix. Năm 1808, Lagrange và Laplace phản đối đúng những tổng sóng ấy, và Fourier giải thích thêm cũng không thuyết phục được họ. Khi Viện lấy sự truyền nhiệt làm đề tài giải thưởng năm 1811, Fourier gửi bản luận cũ cùng phần viết thêm và đoạt giải, dù bản nhận xét vẫn còn chê. Ngày nay những tổng như thế gọi là chuỗi Fourier, và mỗi lượng trong đó là một tích vô hướng, như những đồng xu trả cho bức tường.
+**Một hội đồng không hài lòng.** Joseph Fourier viết về sự truyền nhiệt, và trong công trình ấy ông ghép các hàm số từ sin và côsin. Bản luận của ông được đọc trước Viện Paris ngày 21 tháng 12 năm 1807. Hội đồng xem xét gồm Lagrange, Laplace, Monge và Lacroix. Năm 1808, Lagrange và Laplace phản đối đúng những tổng sóng ấy, và Fourier giải thích thêm cũng không thuyết phục được họ. Khi Viện lấy sự truyền nhiệt làm đề tài giải thưởng năm 1811, Fourier gửi bản luận cũ cùng phần viết thêm và đoạt giải, dù bản nhận xét vẫn còn chê. Ngày nay những tổng như thế gọi là chuỗi Fourier, và mỗi lượng trong đó là một tích vô hướng.
 
 *Nguồn: MacTutor History of Mathematics, "Jean Baptiste Joseph Fourier".*

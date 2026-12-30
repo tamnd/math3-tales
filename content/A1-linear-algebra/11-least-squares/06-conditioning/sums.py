@@ -54,6 +54,10 @@ if __name__ == '__main__':
     assert cross((F(2001, 1000), F(2002, 1000))) == (F(1001, 1000), 1) and cross((F(1999, 1000), F(2002, 1000))) == (F(-1001, 1000), 3)
     assert [round(factor(c), 1 if c == (m, m) else 0) for c in ((m, m), (0, m), (-m, m))] == [1.4, 2829, 4002]
     assert round(dist((1, 1), cross((F(1999, 1000), F(2002, 1000)))), 1) == 2.8
+    # two places that show the two stretches
+    far, near = hypot(2, 2.001), hypot(-1.0005 + 1, -1.0005 + 1.001)
+    assert round(hypot(1, 1), 3) == 1.414 and round(hypot(1.0005, 1), 2) == 1.41 and round(far, 3) == 2.829 and round(near, 4) == .0007
+    assert round(far / hypot(1, 1), 4) == 2.0005 and round(near / hypot(1.0005, 1), 4) == .0005
     # the determinant and a factor 1000
     big = stretches([(1000, 1000), (1000, 1000 * SLANT)])
     assert SLANT - 1 == m and 1000 * 1000 * SLANT - 1000 * 1000 == 1000 and isclose(big[0] / big[1], KAPPA)

@@ -56,7 +56,7 @@ Nhưng không phải bảng nào cũng có một điểm giữa cứu được. 
 
 ## Bớt cái bóng đi
 
-Gram và Schmidt có một cách như vậy, và cách ấy ngắn thôi. Lần lượt xét từng cột. Với mỗi cột, bớt đi cái bóng của nó trên những cột đã làm xong, tức là hình chiếu vuông góc của nó. Phần còn lại vuông góc với những cột ấy. Rồi chia phần còn lại cho độ dài của chính nó, để được độ dài $1$.
+Gram và Schmidt có một cách như vậy, và cách ấy ngắn thôi. Lần lượt xét từng cột. Với mỗi cột, bớt đi cái bóng của nó trên những cột đã làm xong, tức là hình chiếu vuông góc của nó. Phần còn lại vuông góc với những cột ấy. Rồi chia phần còn lại cho độ dài của chính nó, để được độ dài $1$. Tìm cái bóng thì làm như lúc cân mèo, chỉ khác là có một ẩn: bóng là $s$ lần cột số một, và phép thử $\text{số một}\cdot(\text{tuần}-s\,\text{số một})=0$ cho $7.810-5s=0$.
 
 | Cột | Bóng trên các cột trước | Phần còn lại | Độ dài | Mũi tên dài 1 |
 |---|---|---|---:|---|
@@ -127,9 +127,9 @@ Cũng có khi cách này chịu thua. Năm lần đo trong một buổi chiều 
 | Công tính, với bảng dài | ít hơn, chừng một nửa | nhiều hơn, chừng gấp đôi |
 | Số chữ số cần giữ | có khi gấp đôi | bằng số chữ số các cột cần |
 | Nếu tính chính xác | cùng một đường thẳng | cùng một đường thẳng |
-| Dùng được khi | các cột còn xa mới song song | luôn luôn, miễn là các cột độc lập |
+| Dùng được khi | các cột còn xa mới song song | các cột độc lập, kể cả khi gần song song |
 
-Khi một chương trình thống kê kẻ đường thẳng qua số liệu của mười nghìn bệnh nhân, thường thì nó đi lối $QR$. Có điều nó không bớt bóng. Trên một chiếc máy có làm tròn, bớt bóng nhiều lần thì chính các góc vuông cũng méo dần. Vì vậy các chương trình dùng gương để lật các cột, mà lật qua gương thì góc vuông vẫn là góc vuông. Hai chữ $Q$ và $R$ vẫn mang nghĩa như ở đây.
+Khi một chương trình thống kê kẻ đường thẳng qua số liệu của mười nghìn bệnh nhân, thường thì nó đi lối $QR$. Có điều nó không bớt bóng. Trên một chiếc máy có làm tròn, bớt bóng nhiều lần thì chính các góc vuông cũng méo dần. Vì vậy các chương trình dùng gương để lật các cột, mà lật qua gương thì góc vuông vẫn là góc vuông. Hai chữ $Q$ và $R$ vẫn mang nghĩa như ở đây. Còn nếu chính số đo đã xấu thì cách nào cũng đành chịu, và truyện cuối của chương sẽ kể về chuyện ấy.
 
 ## Con đường đã đi
 
@@ -186,6 +186,6 @@ Công thức đầu suy ra từ phương trình chuẩn. Thay $A=QR$ vào, ta c�
 
 ## Ghi chú lịch sử
 
-**Hai chữ cái.** Vì sao lại là $Q$ và $R$? Cleve Moler, một nhà toán học tính toán, giải thích rằng $Q$ đứng thay cho chữ O trong "orthogonal" (vuông góc), còn $R$ lấy từ "right" (bên phải), một cách gọi khác của "tam giác trên": các số của $R$ nằm về bên phải đường chéo. Cách dùng gương là của Alston Householder, người làm việc ở Phòng thí nghiệm Quốc gia Oak Ridge và công bố nó năm 1958 trên tạp chí của hội ACM. Moler cũng nói vì sao người ta quý góc vuông, và chiếc máy của bác Henry hẳn sẽ gật đầu: phép tính với ma trận trực giao không làm sai số lớn lên, dù là sai số có sẵn trong số liệu hay sai số do làm tròn.
+**Hai chữ cái.** Vì sao lại là $Q$ và $R$? Cleve Moler, một nhà toán học tính toán, giải thích rằng $Q$ đứng thay cho chữ O trong "orthogonal" (vuông góc), còn $R$ lấy từ "right" (bên phải), một cách gọi khác của "tam giác trên": các số của $R$ nằm về bên phải đường chéo. Cách dùng gương là của Alston Householder, người làm việc ở Phòng thí nghiệm Quốc gia Oak Ridge và công bố nó năm 1958 trên tạp chí của hội ACM. Moler cũng nói vì sao những ma trận như thế có lợi cho máy tính: phép tính với ma trận trực giao không làm sai số lớn lên, dù là sai số có sẵn trong số liệu hay sai số do làm tròn.
 
 *Nguồn: Cleve Moler, "Householder Reflections and the QR Decomposition", Cleve's Corner, 3 tháng 10 năm 2016.*

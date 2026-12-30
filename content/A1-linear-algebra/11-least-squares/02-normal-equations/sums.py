@@ -55,6 +55,10 @@ if __name__ == '__main__':
     assert [F(dot(r, B), 3) for r in P3] == NEAR and [F(dot(r, NEAR), 3) for r in P3] == NEAR
     assert [[dot(r, c) for c in cols(P3)] for r in P3] == [[3 * v for v in r] for r in P3] and cols(P3) == [tuple(r) for r in P3]
     assert all([F(dot(r, c), 3) for r in P3] == list(c) for c in cols(A))
+    # the first column of the projection matrix, and x with the small matrix is the squared length of the fit
+    c, k = F(2, 3), F(-1, 3)
+    assert 2 * c + k == 1 and c + 2 * k == 0 and [c, k, c + k] == [F(v, 3) for v in P3[0]]
+    assert all(c * (2 * c + k) + k * (c + 2 * k) == c * c + k * k + (c + k) ** 2 for c in range(-4, 5) for k in range(-4, 5))
     # the rod of 11.1, and the cat who stays in the basket
     assert F(10 + 12 + 11, 3) == 11
     same = [(1, 1)] * 3

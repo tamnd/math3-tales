@@ -110,6 +110,9 @@ if __name__ == '__main__':
     assert round(dot(WALL, wave(1)), 2) == 7.73 and [round(AMOUNT[j], 2) for j in (1, 3, 5)] == [1.29, .47, .35] and abs(AMOUNT[2]) + abs(AMOUNT[4]) < 1e-12
     assert [round(error(k), 2) for k in (0, 1, 3, 5)] == [12, 2.05, .71, 0]
     assert isclose(12 - 6 * AMOUNT[1] ** 2, error(1))
+    assert [round(v * v, 2) for v in wave(1)] == [.07, .5, .93, .93, .5, .07] * 2
+    assert len({(round(cos(4 * t), 9), round(sin(4 * t), 9)) for t in TIMES}) == 3
+    assert round(.433 - 2.732 / 2, 3) == -.933 and round(-.933 / .875, 2) == -1.07
     # the limits for ever more places, and the horns
     assert [round(LIMIT[j], 2) for j in (1, 3, 5)] == [1.27, .42, .25]
     assert [round(horn(k), 2) for k in (3, 5, 10, 25, 100)] == [1.19, 1.18, 1.18, 1.18, 1.18]

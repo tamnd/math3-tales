@@ -46,7 +46,7 @@ There was dough left over from the party, and Professor Abel sent for it. How ba
 
 He pressed out a round piece. It stood for all places that are at most one kilometre from the observatory. For each place one can work out the two numbers that the letter would have had for it, and mark them as a point on a second map. This is what $A$ does. It takes a place and gives a letter. The round piece of places becomes a long and thin piece of letters, and Professor Abel made it with the rolling pin: a noodle, four kilometres long and one metre wide.
 
-So $A$ pulls one direction to $2.0005$ times its length, and it presses another to $0.0005$ times its length. The largest stretch is called $\sigma_{\max}$ and the smallest $\sigma_{\min}$, with a Greek s. Their ratio is the **condition number** of $A$, written with a Greek k:
+So $A$ pulls one direction to $2.0005$ times its length, and it presses another to $0.0005$ times its length. One can test this with two places. The place $(1,1)$ is $1.414$ long as an arrow, and its letter $(2,2.001)$ is $2.829$ long, about $2.0005$ times as much. The place $(-1.0005,1)$ is almost equally long, but its letter is $(-0.0005,0.0005)$, only $0.0007$ long. That no other direction is pulled more or pressed more is shown in Chapter 13. The largest stretch is called $\sigma_{\max}$ and the smallest $\sigma_{\min}$, with a Greek s. Their ratio is the **condition number** of $A$, written with a Greek k:
 
 $$\kappa(A)=\frac{\sigma_{\max}}{\sigma_{\min}}\approx4002$$
 
@@ -76,7 +76,7 @@ Tables with many rows have a largest and a smallest stretch too, and so least sq
 
 $$\kappa(A^{\mathsf T}A)=\kappa(A)^2$$
 
-A condition number of $1000$ becomes a million, and six figures are in danger where it was three. For this reason Henry's machine put out its tongue at $A^{\mathsf T}A$. The way of $A=QR$ works with the columns themselves and does not square anything.
+A condition number of $1000$ becomes a million, and six figures are in danger where it was three. For this reason Henry's machine put out its tongue at $A^{\mathsf T}A$. The way of $A=QR$ works with the columns themselves and does not make this square.
 
 ![Figure 4. A computer keeps about sixteen figures. The orange ones can be lost.](figs/04-en.svg)
 
@@ -118,8 +118,8 @@ The new table has the condition number $1.4$. The other half of the window, whic
 |
 | But five steps on, the world had not
 | Changed more than by a hair.
-| So twice he sent the line we'd got,
-| And not one word of where.
+| He sent two lines to mark the spot,
+| And neither told us where.
 |
 | The miller's wife looked from the side
 | Just once, and dropped a sheet.
@@ -127,7 +127,7 @@ The new table has the condition number $1.4$. The other half of the window, whic
 | And there the two lines meet.
 :::
 
-A captain does the same when he takes his bearings from two lighthouses in different directions, and not from two that stand side by side. And a doctor who always gives two medicines together has two columns that are nearly parallel. She can say that the patients got better. She cannot say from which medicine.
+A captain does the same when he takes his bearings from two lighthouses in different directions, and not from two that stand side by side. And a doctor who nearly always gives two medicines together has two columns that are nearly parallel. She can say that the patients got better, but hardly from which medicine.
 
 ## The road so far
 
@@ -142,8 +142,8 @@ A captain does the same when he takes his bearings from two lighthouses in diffe
 | To see how much a slip's increased.
 | The square of that is what you pay
 | When $A$ transposed comes in the way.
-| No sum will mend it. Lace your shoe,
-| And look from where the view is new.
+| The sum was never at a loss.
+| Go, find a line that runs across.
 :::
 
 They dug halfway between the two holes, and the spade struck tin. The cake was thirty years old and hard to tell from the box. On the inside of the lid the careful friend had painted the exact place where it was buried, to six figures, so that nobody would ever have to search for it.
@@ -187,6 +187,6 @@ The fraction $\lVert A\mathbf x\rVert/\lVert\mathbf x\rVert$ says how many times
 
 ## History notes
 
-**A term of abuse.** The word "ill-conditioned" was already well known when Alan Turing set out to measure what it means. In 1948 he published an article about rounding errors in work with matrices, "Rounding-off Errors in Matrix Processes". The expression, he remarks there, is sometimes used "merely as a term of abuse applicable to matrices or equations". Mostly, however, it seems to mean something like what he was about to define, and the measures that he defined he called condition numbers. It was the year in which he left the National Physical Laboratory for a post in Manchester, where a computing machine was being built. Since then one need not scold an equation. One can say that it has a $\kappa$ of $4002$, and look for a window on another side.
+**A term of abuse.** The word "ill-conditioned" was already well known when Alan Turing set out to measure what it means. In 1948 he published an article about rounding errors in work with matrices, "Rounding-off Errors in Matrix Processes". The expression, he remarks there, is sometimes used "merely as a term of abuse applicable to matrices or equations". Mostly, however, it seems to mean something like what he was about to define, and the measures that he defined he called condition numbers. It was the year in which he left the National Physical Laboratory for a post in Manchester, where a computing machine was being built.
 
 *Source: Jeff Miller, "Earliest Known Uses of Some of the Words of Mathematics (C)", MacTutor. MacTutor History of Mathematics, "Alan Mathison Turing".*

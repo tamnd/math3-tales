@@ -56,7 +56,7 @@ But not every table has a middle that helps. With a third column, for a bent cur
 
 ## Take away the shadow
 
-Gram and Schmidt have such a method, and it is short. Take the columns one after the other. From each one take away its shadow on those that are already done. What is left stands at a right angle to them. Then divide it by its length, so that it has the length $1$.
+Gram and Schmidt have such a method, and it is short. Take the columns one after the other. From each one take away its shadow on those that are already done. What is left stands at a right angle to them. Then divide it by its length, so that it has the length $1$. The shadow is found as in the tale of the cat, with one unknown: it is $s$ times the ones, and the test $\text{ones}\cdot(\text{weeks}-s\,\text{ones})=0$ says $7{,}810-5s=0$.
 
 | Column | Its shadow on the earlier ones | What is left | Length | Arrow of length 1 |
 |---|---|---|---:|---|
@@ -127,9 +127,9 @@ Sometimes the method fails too. Oliver's five measurements in one afternoon had 
 | Work for a long table | less, about half | more, about double |
 | Figures that are needed | up to twice as many | as many as the columns need |
 | In exact numbers | the same line | the same line |
-| Good when | the columns are far from parallel | always, if they are independent |
+| Good when | the columns are far from parallel | the columns are independent, also if they are nearly parallel |
 
-When a statistics program lays a line through ten thousand patients, it usually goes the way of $QR$. It does not use shadows, however. If one takes shadows away again and again on a machine that rounds, the right angles themselves become a little crooked. So the programs turn the columns with mirrors, and a mirror does not bend a right angle. The letters $Q$ and $R$ mean the same as here.
+When a statistics program lays a line through ten thousand patients, it usually goes the way of $QR$. It does not use shadows, however. If one takes shadows away again and again on a machine that rounds, the right angles themselves become a little crooked. So the programs turn the columns with mirrors, and a mirror does not bend a right angle. The letters $Q$ and $R$ mean the same as here. Against bad measurements neither method helps, and the last tale of this chapter is about them.
 
 ## The road so far
 
@@ -188,6 +188,6 @@ The first formula follows from the normal equations. Put in $A=QR$, and $R^{\mat
 
 ## History notes
 
-**Two letters.** Why $Q$ and $R$? Cleve Moler, a mathematician of computing, explains that $Q$ stands in for the letter O of "orthogonal", and that $R$ comes from "right", another way to say "upper": the numbers of $R$ lie to the right of the diagonal. The way with mirrors goes back to Alston Householder, who worked at the Oak Ridge National Laboratory and published it in 1958 in the journal of the ACM. Moler gives a reason for the love of right angles that Henry's machine would sign with its tongue: sums with orthogonal matrices do not magnify errors, neither those that came with the data nor those that rounding brings in.
+**Two letters.** Why $Q$ and $R$? Cleve Moler, a mathematician of computing, explains that $Q$ stands in for the letter O of "orthogonal", and that $R$ comes from "right", another way to say "upper": the numbers of $R$ lie to the right of the diagonal. The way with mirrors goes back to Alston Householder, who worked at the Oak Ridge National Laboratory and published it in 1958 in the journal of the ACM. Moler also says why such matrices are good for a machine: sums with orthogonal matrices do not magnify errors, neither those that came with the data nor those that rounding brings in.
 
 *Source: Cleve Moler, "Householder Reflections and the QR Decomposition", Cleve's Corner, 3 October 2016.*

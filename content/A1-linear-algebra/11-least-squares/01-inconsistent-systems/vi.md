@@ -61,7 +61,7 @@ Alice viết ba phương trình chồng lên nhau:
 
 $$\begin{pmatrix}1\\1\\1\end{pmatrix}x=\begin{pmatrix}10\\12\\11\end{pmatrix}$$
 
-Đây là dạng $A\mathbf x=\mathbf b$ quen thuộc. Ma trận $A$ chỉ có một cột toàn số $1$, vì mỗi chiếc thước đo thanh đồng đúng một lần. Vector $\mathbf b$ là những gì ta nghe được.
+Đây là dạng $A\mathbf x=\mathbf b$ đã gặp ở chương 3: mỗi hàng của $A$ nhân với ẩn, và phải ra một số của $\mathbf b$. Ma trận $A$ chỉ có một cột toàn số $1$, vì mỗi chiếc thước đo thanh đồng đúng một lần. Vector $\mathbf b$ là những gì ta nghe được.
 
 Giả sử thanh đồng dài đúng $x$. Khi ấy ba chiếc thước hoàn hảo sẽ đọc $(x;x;x)$. Đoán $10$ thì ba thước phải đọc $(10;10;10)$, đoán $12$ thì phải đọc $(12;12;12)$, và không con số nào khiến chúng đọc $(10;12;11)$. Bây giờ, hãy coi ba lần đo là ba hướng trong không gian: thước Henry hướng ra trước, thước William sang phải, thước Eleanor lên trên. Mọi điều mà một con số có thể nói đều nằm trên một đường thẳng. Đường thẳng ấy là **không gian cột** của $A$, gồm mọi điểm mà $A\mathbf x$ tới được. Điểm $\mathbf b$ nằm chệch ra ngoài. Hệ vô nghiệm, vẽ ra, trông như thế.
 
@@ -93,7 +93,7 @@ Dùng bình phương còn một lý do nữa, nằm ngay trong Hình 2. Theo đ�
 
 ## Vì sao trung bình thắng kiện
 
-Còn $10{,}9$ thì sao, hay $11{,}2$? Chẳng ai muốn thử hết mọi số từ $10$ đến $12$. Alice viết tổng diện tích cho một câu trả lời $x$ bất kỳ, khai triển ra, rồi gom lại theo cách khác:
+Còn $10{,}9$ thì sao, hay $11{,}2$? Chẳng ai muốn thử hết mọi số từ $10$ đến $12$. Alice viết tổng diện tích cho một câu trả lời $x$ bất kỳ rồi khai triển ra, được $3x^2-66x+365$. Mà $3(x-11)^2$ là $3x^2-66x+363$, chỉ kém đúng $2$, cho nên
 
 $$(x-10)^2+(x-12)^2+(x-11)^2=3(x-11)^2+2$$
 
@@ -101,7 +101,7 @@ Số $2$ ở cuối lúc nào cũng còn đó, dù ta chọn $x$ thế nào. Ph�
 
 ![Hình 4. Tổng diện tích ứng với mỗi câu trả lời. Đường cong có đúng một chỗ thấp nhất, tại 11. Nó không chạm tới 0, vì các nhân chứng không đồng ý với nhau.](figs/04-vi.svg)
 
-Câu trả lời tốt nhất được đội một chiếc mũ nhỏ, $\hat x=11$, để không ai nhầm nó với chiều dài thật. Mà con số này ta quen từ lâu: $(10+12+11)/3=11$, chính là trung bình cộng. Với dãy số nào cũng tính được như vậy. Người ta lấy trung bình không phải chỉ vì thói quen, mà vì trung bình làm cho tổng các bình phương nhỏ nhất.
+Câu trả lời tốt nhất được đội một chiếc mũ nhỏ, $\hat x=11$, để không ai nhầm nó với chiều dài thật. Mà con số này ta quen từ lâu: $(10+12+11)/3=11$, chính là trung bình cộng. Với dãy số nào cũng tính được như vậy. Hóa ra cái trung bình mà ai cũng lấy theo thói quen lại chính là con số có tổng các bình phương nhỏ nhất.
 
 ## Một điểm gần nhất, nhiều lối đi tới
 
@@ -135,7 +135,7 @@ Thước của ông William còn một trò nữa. Nó đếm được bằng n�
 
 ![Hình 7. Phương trình 2x = 24 kéo mạnh bằng bốn nhân chứng cùng đứng ở vạch 12. Điểm thăng bằng dời từ 11 sang 11,5.](figs/07-vi.svg)
 
-Nếu vô tình thì đây là một cái bẫy: trước khi dùng bình phương tối thiểu, đừng nhân riêng một phương trình nào với một số. Nếu cố ý thì đây lại là một dụng cụ. Ai tin thước của ông William hơn hai chiếc kia thì cứ cho nó được tính bốn lần. Cách này gọi là **bình phương tối thiểu có trọng số**.
+Nếu vô tình thì đây là một cái bẫy: nhân riêng một phương trình với một số rồi mới dùng bình phương tối thiểu là đã đổi sang một câu hỏi khác. Nếu cố ý thì đây lại là một dụng cụ. Ai tin thước của ông William hơn hai chiếc kia thì cứ cho nó được tính bốn lần. Cách này gọi là **bình phương tối thiểu có trọng số**.
 
 Người đo đạc ngắm một thửa ruộng từ nhiều góc cũng gặp chuyện khó như bác Henry. Chiếc điện thoại bắt được nhiều vệ tinh hơn mức cần cũng thế: nó phải tìm ra một vị trí từ những tín hiệu không hoàn toàn khớp nhau.
 

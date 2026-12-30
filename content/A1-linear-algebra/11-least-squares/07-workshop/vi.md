@@ -77,8 +77,8 @@ Mấy câu đầu dễ. Đến hai câu cuối thì nên kiếm cái ghế mà n
 | Nhận ra lời giải ấy bằng cách nào? | Phần dư vuông góc với từng cột | Giá trị khớp luôn duy nhất, còn $\hat{\mathbf x}$ chỉ duy nhất khi các cột độc lập tuyến tính |
 | Tính ra sao? | $A^{\mathsf T}A\hat{\mathbf x}=A^{\mathsf T}\mathbf b$ | $A^{\mathsf T}A$ có thể cần gấp đôi số chữ số |
 | Còn trên máy? | $A=QR$ và $R\hat{\mathbf x}=Q^{\mathsf T}\mathbf b$ | Số liệu xấu thì cách này cũng không chữa được |
-| Những gì làm cột được? | Số một, thời gian, lũy thừa, sóng: cứ biết giá trị ở từng chỗ đo là được | Số cột bằng số lần đo thì cái gì cũng khớp |
-| Khi nào tìm riêng được từng ẩn? | Khi các cột vuông góc với nhau | Các sóng đo cách đều thì vuông góc, các lũy thừa thì không |
+| Những gì làm cột được? | Số một, thời gian, lũy thừa, sóng: cứ biết giá trị ở từng chỗ đo là được | Số cột độc lập bằng số lần đo thì cái gì cũng khớp |
+| Khi nào tìm riêng được từng ẩn? | Khi các cột vuông góc với nhau | Các sóng đo cách đều thì vuông góc, các lũy thừa thì thường không |
 | Tin lời giải được tới đâu? | $\kappa(A)=\sigma_{\max}/\sigma_{\min}$ cho biết sai số có thể lớn lên bao nhiêu | Nhìn phần dư nhỏ thì không thấy được điều này |
 
 ::: {.verse}

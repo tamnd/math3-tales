@@ -46,7 +46,7 @@ Sau bữa tiệc còn thừa ít bột, giáo sư Abel cho người mang lên. �
 
 Ông ấn bột thành một miếng tròn. Miếng tròn ấy là tất cả những chỗ cách đài quan sát không quá một cây số. Với mỗi chỗ, ta tính được hai con số mà lá thư lẽ ra phải ghi, rồi chấm chúng thành một điểm trên tấm bản đồ thứ hai. Đó chính là việc của $A$: nhận vào một chỗ, trả ra một lá thư. Cả miếng tròn những chỗ chôn biến thành một dải những lá thư, vừa dài vừa mảnh, và giáo sư Abel dùng cây cán bột làm ra đúng hình ấy: một sợi mì dài bốn cây số, rộng một mét.
 
-Như vậy $A$ kéo một phương dài ra gấp $2{,}0005$ lần và ép một phương khác chỉ còn $0{,}0005$ lần. Độ giãn lớn nhất ký hiệu là $\sigma_{\max}$, nhỏ nhất là $\sigma_{\min}$; $\sigma$ là chữ s của người Hy Lạp, đọc là "xích-ma". Tỉ số của hai độ giãn gọi là **số điều kiện** của $A$, viết bằng chữ $\kappa$, đọc là "kap-pa":
+Như vậy $A$ kéo một phương dài ra gấp $2{,}0005$ lần và ép một phương khác chỉ còn $0{,}0005$ lần. Có thể thử bằng hai chỗ. Mũi tên chỉ chỗ $(1;1)$ dài $1{,}414$, còn lá thư của nó, $(2;\ 2{,}001)$, dài $2{,}829$, tức là gấp khoảng $2{,}0005$ lần. Mũi tên chỉ chỗ $(-1{,}0005;\ 1)$ dài gần bằng thế, nhưng lá thư của nó là $(-0{,}0005;\ 0{,}0005)$, chỉ dài $0{,}0007$. Vì sao không phương nào bị kéo nhiều hơn hay bị ép nhiều hơn hai phương này thì đến chương 13 sẽ rõ. Độ giãn lớn nhất ký hiệu là $\sigma_{\max}$, nhỏ nhất là $\sigma_{\min}$; $\sigma$ là chữ s của người Hy Lạp, đọc là "xích-ma". Tỉ số của hai độ giãn gọi là **số điều kiện** của $A$, viết bằng chữ $\kappa$, đọc là "kap-pa":
 
 $$\kappa(A)=\frac{\sigma_{\max}}{\sigma_{\min}}\approx4002$$
 
@@ -76,7 +76,7 @@ Những ma trận nhiều hàng cũng có độ giãn lớn nhất và nhỏ nh�
 
 $$\kappa(A^{\mathsf T}A)=\kappa(A)^2$$
 
-Số điều kiện $1000$ thành một triệu. Đáng lẽ chỉ có nguy cơ mất ba chữ số thì nay là sáu. Vì vậy mà chiếc máy của bác Henry thè lưỡi khi gặp $A^{\mathsf T}A$. Cách tính theo $A=QR$ làm việc với chính các cột, không bình phương gì cả.
+Số điều kiện $1000$ thành một triệu. Đáng lẽ chỉ có nguy cơ mất ba chữ số thì nay là sáu. Vì vậy mà chiếc máy của bác Henry thè lưỡi khi gặp $A^{\mathsf T}A$. Cách tính theo $A=QR$ làm việc với chính các cột, nên không sinh ra bình phương ấy.
 
 ![Hình 4. Máy tính giữ được khoảng mười sáu chữ số. Những ô màu cam là phần có thể mất.](figs/04-vi.svg)
 
@@ -127,7 +127,7 @@ Ma trận mới có số điều kiện $1{,}4$. Cánh cửa sổ kia từng d�
 | Gặp nhau ngay giữa bãi.
 :::
 
-Thuyền trưởng định vị con tàu cũng làm như thế: ông ngắm hai ngọn hải đăng ở hai hướng khác hẳn nhau, chứ không ngắm hai ngọn đứng sát cạnh nhau. Còn một bác sĩ lúc nào cũng cho uống hai thứ thuốc cùng lúc thì có trong tay hai cột gần như song song. Bác sĩ nói được là người bệnh đã đỡ, nhưng không nói được đỡ nhờ thứ thuốc nào.
+Thuyền trưởng định vị con tàu cũng làm như thế: ông ngắm hai ngọn hải đăng ở hai hướng khác hẳn nhau, chứ không ngắm hai ngọn đứng sát cạnh nhau. Còn một bác sĩ hầu như lần nào cũng cho uống hai thứ thuốc cùng lúc thì có trong tay hai cột gần như song song. Bác sĩ nói được là người bệnh đã đỡ, nhưng khó mà nói được đỡ nhờ thứ thuốc nào.
 
 ## Con đường đã đi
 
@@ -187,6 +187,6 @@ Phân số $\lVert A\mathbf x\rVert/\lVert\mathbf x\rVert$ cho biết $\mathbf x
 
 ## Ghi chú lịch sử
 
-**Một lời mắng.** Từ "ill-conditioned", tức "điều kiện xấu", đã quen thuộc từ trước khi Alan Turing tìm cách đo xem nó nghĩa là gì. Năm 1948 ông đăng một bài báo về sai số làm tròn khi tính toán với ma trận, nhan đề "Rounding-off Errors in Matrix Processes". Ông nhận xét rằng đôi khi người ta dùng từ ấy chỉ để mắng một ma trận hay một phương trình. Nhưng phần nhiều nó có nghĩa gần với điều ông sắp định nghĩa, và những số đo ông đưa ra được ông gọi là "condition number", số điều kiện. Cũng năm ấy ông rời Phòng thí nghiệm Vật lý Quốc gia Anh để đến Manchester, nơi người ta đang chế tạo một chiếc máy tính. Từ đó không cần mắng phương trình nữa. Chỉ cần nói $\kappa$ của nó là $4002$, rồi đi tìm một khung cửa sổ ở phía khác.
+**Một lời mắng.** Từ "ill-conditioned", tức "điều kiện xấu", đã quen thuộc từ trước khi Alan Turing tìm cách đo xem nó nghĩa là gì. Năm 1948 ông đăng một bài báo về sai số làm tròn khi tính toán với ma trận, nhan đề "Rounding-off Errors in Matrix Processes". Ông nhận xét rằng đôi khi người ta dùng từ ấy chỉ để mắng một ma trận hay một phương trình. Nhưng phần nhiều nó có nghĩa gần với điều ông sắp định nghĩa, và những số đo ông đưa ra được ông gọi là "condition number", số điều kiện. Cũng năm ấy ông rời Phòng thí nghiệm Vật lý Quốc gia Anh để đến Manchester, nơi người ta đang chế tạo một chiếc máy tính.
 
 *Nguồn: Jeff Miller, "Earliest Known Uses of Some of the Words of Mathematics (C)", MacTutor. MacTutor History of Mathematics, "Alan Mathison Turing".*

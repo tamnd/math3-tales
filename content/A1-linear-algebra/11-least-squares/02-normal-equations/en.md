@@ -73,7 +73,7 @@ Put the unknowns on one side:
 
 $$\begin{aligned}2c+k&=13\\c+2k&=14\end{aligned}$$
 
-Two equations for two unknowns, and they agree with each other: $c=4$ and $k=5$. The best answer is a cat of $4$ kilograms in a basket of $5$. Nobody had read either of these numbers on the scales.
+Now there are two equations for two unknowns, and they agree with each other. Twice the first minus the second is $3c=12$, so $c=4$, and then $k=13-8=5$. The best answer is a cat of $4$ kilograms in a basket of $5$. Nobody had read either of these numbers on the scales.
 
 | Which readings Oliver trusts | Cat | Basket | Residual | Sum of squares |
 |---|---:|---:|---:|---:|
@@ -108,7 +108,7 @@ The total is $9$, and that is all we know. It can be a cat of $4$ in a basket of
 
 ![Figure 5. When both columns are the same, each point of the line c + k = 9 is a best answer. The fit is the same for all of them.](figs/05-en.svg)
 
-So there is a condition. If the columns of $A$ are **independent**, which means that none of them can be built from the others, there is exactly one best answer. Here is the reason. The matrix $A^{\mathsf T}A$ fails only if it sends some $\mathbf x\ne\mathbf 0$ to $\mathbf 0$. But $\mathbf x\cdot A^{\mathsf T}A\mathbf x$ is the squared length of $A\mathbf x$. If it is $0$, then $A\mathbf x$ itself is $\mathbf 0$, and the columns were not independent. The small matrix is blind only where the readings were blind already. And even then the fit $A\hat{\mathbf x}$ is one and the same, because the table still has only one nearest point.
+So there is a condition. If the columns of $A$ are **independent**, which means that none of them can be built from the others, there is exactly one best answer. Here is the reason. The matrix $A^{\mathsf T}A$ fails only if it sends some $\mathbf x\ne\mathbf 0$ to $\mathbf 0$. Take the dot product of $\mathbf x$ with $A^{\mathsf T}A\mathbf x$. In our first three weighings it is $c(2c+k)+k(c+2k)$, and this is the same as $c^2+k^2+(c+k)^2$: the three perfect readings, squared and added. It is so for each matrix, because the numbers of $\mathbf x$ only mix the tests with the columns: $\mathbf x\cdot A^{\mathsf T}A\mathbf x=A\mathbf x\cdot A\mathbf x$. If $A^{\mathsf T}A\mathbf x$ is $\mathbf 0$, this sum of squares is $0$. Then each square is $0$, so $A\mathbf x=\mathbf 0$, and one column could be built from the others. The small matrix is blind only where the readings were blind already. And even then the fit $A\hat{\mathbf x}$ is one and the same, because the table still has only one nearest point.
 
 ## A machine for shadows
 
@@ -116,7 +116,7 @@ Eleven more passengers wanted to use the lift that week, each with a basket, and
 
 $$P=A(A^{\mathsf T}A)^{-1}A^{\mathsf T}=\frac13\begin{pmatrix}2&-1&1\\-1&2&1\\1&1&2\end{pmatrix}$$
 
-It is called a **projection matrix**, because it drops every point straight down on the table, like a shadow at noon. The readings $(3,4,10)$ fall on $(4,5,9)$. A point that is already on the table stays where it is, so to use $P$ twice is the same as to use it once.
+The numbers can be found one column at a time. For the readings $(1,0,0)$ the tests say $2c+k=1$ and $c+2k=0$, so $c=\frac23$ and $k=-\frac13$. The fit $(c,k,c+k)$ is $\frac13(2,-1,1)$, and that is the first column of $P$. This $P$ is called a **projection matrix**, because it drops every point straight down on the table, like a shadow at noon. The readings $(3,4,10)$ fall on $(4,5,9)$. A point that is already on the table stays where it is, so to use $P$ twice is the same as to use it once.
 
 ![Figure 6. The projection matrix sends the readings to the fit. Used again, it changes nothing.](figs/06-en.svg)
 

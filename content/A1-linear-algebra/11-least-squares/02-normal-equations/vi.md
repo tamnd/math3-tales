@@ -76,7 +76,7 @@ Chuyển các ẩn sang một vế:
 
 $$\begin{aligned}2c+k&=13\\c+2k&=14\end{aligned}$$
 
-Hai phương trình, hai ẩn, và lần này chúng không cãi nhau: $c=4$, $k=5$. Lời giải tốt nhất là mèo $4$ ki-lô-gam, giỏ $5$ ki-lô-gam. Trong ba lần cân, kim chưa lần nào chỉ hai số ấy.
+Hai phương trình, hai ẩn, và lần này chúng không cãi nhau. Hai lần phương trình đầu trừ phương trình sau được $3c=12$, vậy $c=4$, rồi $k=13-8=5$. Lời giải tốt nhất là mèo $4$ ki-lô-gam, giỏ $5$ ki-lô-gam. Trong ba lần cân, kim chưa lần nào chỉ hai số ấy.
 
 | Oliver tin lần cân nào | Mèo | Giỏ | Phần dư | Tổng bình phương |
 |---|---:|---:|---:|---:|
@@ -111,7 +111,7 @@ Ta biết tổng là $9$, ngoài ra không biết gì. Có thể mèo nặng $4$
 
 ![Hình 5. Khi hai cột giống nhau, mỗi điểm của đường thẳng c + k = 9 là một lời giải tốt nhất. Giá trị khớp của chúng như nhau.](figs/05-vi.svg)
 
-Vậy phải có một điều kiện. Nếu các cột của $A$ **độc lập tuyến tính**, nghĩa là không cột nào ghép được từ những cột còn lại, thì có đúng một lời giải tốt nhất. Lý do như sau. Ma trận $A^{\mathsf T}A$ chỉ hỏng khi nó đưa một $\mathbf x\ne\mathbf 0$ nào đó về $\mathbf 0$. Nhưng $\mathbf x\cdot A^{\mathsf T}A\mathbf x$ chính là bình phương độ dài của $A\mathbf x$. Số ấy bằng $0$ thì $A\mathbf x$ đã bằng $\mathbf 0$, tức là các cột vốn không độc lập. Điều gì ba lần cân cho biết, ma trận nhỏ không làm mất. Và ngay cả khi có nhiều lời giải, giá trị khớp $A\hat{\mathbf x}$ vẫn chỉ có một, vì mặt bàn vẫn chỉ có một điểm gần nhất.
+Vậy phải có một điều kiện. Nếu các cột của $A$ **độc lập tuyến tính**, nghĩa là không cột nào ghép được từ những cột còn lại, thì có đúng một lời giải tốt nhất. Lý do như sau. Ma trận $A^{\mathsf T}A$ chỉ hỏng khi nó đưa một $\mathbf x\ne\mathbf 0$ nào đó về $\mathbf 0$. Hãy lấy tích vô hướng của $\mathbf x$ với $A^{\mathsf T}A\mathbf x$. Với ba lần cân đầu tiên, tích ấy là $c(2c+k)+k(c+2k)$, cũng chính là $c^2+k^2+(c+k)^2$: lấy ba số mà chiếc cân hoàn hảo sẽ chỉ, bình phương lên rồi cộng lại. Ma trận nào cũng vậy, vì các số của $\mathbf x$ chỉ pha các phép thử theo đúng cách nó pha các cột: $\mathbf x\cdot A^{\mathsf T}A\mathbf x=A\mathbf x\cdot A\mathbf x$. Nếu $A^{\mathsf T}A\mathbf x=\mathbf 0$ thì tổng các bình phương này bằng $0$. Khi đó bình phương nào cũng bằng $0$, nên $A\mathbf x=\mathbf 0$, tức là có một cột ghép được từ các cột kia. Điều gì ba lần cân cho biết, ma trận nhỏ không làm mất. Và ngay cả khi có nhiều lời giải, giá trị khớp $A\hat{\mathbf x}$ vẫn chỉ có một, vì mặt bàn vẫn chỉ có một điểm gần nhất.
 
 ## Chiếc máy làm ra bóng
 
@@ -119,7 +119,7 @@ Tuần ấy còn mười một vị khách nữa muốn đi giỏ, vị nào cũ
 
 $$P=A(A^{\mathsf T}A)^{-1}A^{\mathsf T}=\frac13\begin{pmatrix}2&-1&1\\-1&2&1\\1&1&2\end{pmatrix}$$
 
-Tên nó là **ma trận chiếu**, vì điểm nào cũng được thả thẳng góc xuống mặt bàn, như cái bóng giữa trưa. Bộ số $(3;4;10)$ rơi xuống $(4;5;9)$. Điểm nào đã nằm sẵn trên bàn thì nằm yên, nên chiếu hai lần cũng như chiếu một lần.
+Có thể tìm các số ấy từng cột một. Với bộ số $(1;0;0)$, hai phép thử cho $2c+k=1$ và $c+2k=0$, nên $c=\frac23$ và $k=-\frac13$. Giá trị khớp $(c;k;c+k)$ là $\frac13(2;-1;1)$, đúng cột thứ nhất của $P$. Tên nó là **ma trận chiếu**, vì điểm nào cũng được thả thẳng góc xuống mặt bàn, như cái bóng giữa trưa. Bộ số $(3;4;10)$ rơi xuống $(4;5;9)$. Điểm nào đã nằm sẵn trên bàn thì nằm yên, nên chiếu hai lần cũng như chiếu một lần.
 
 ![Hình 6. Ma trận chiếu đưa số đọc được tới giá trị khớp. Dùng thêm lần nữa thì không có gì thay đổi.](figs/06-vi.svg)
 

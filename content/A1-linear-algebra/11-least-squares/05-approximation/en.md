@@ -11,7 +11,7 @@ Oliver climbed up with a ruler and began to write down the height of the roof fo
 
 ## A roof made of blocks
 
-Alice measured the roof at five places only. The unit is half its width, and $x$ says how far a place is from the middle.
+Alice measured the roof at five places only. The unit is half its width, and $x$ says how far a place is from the middle. (Here $x$ is known. The unknowns will get the letter $c$.)
 
 | Place $x$ | −1 | −0.5 | 0 | 0.5 | 1 |
 |---|---:|---:|---:|---:|---:|
@@ -29,7 +29,7 @@ The roof is the same on the left and on the right, and the slope is not. Its dot
 
 $$\begin{aligned}5c_0+2.5c_2&=2.732\\2.5c_0+2.125c_2&=0.433\end{aligned}$$
 
-They give $c_0=1.08$ and $c_2=-1.07$. The telegram read "1.08, 0, −1.07" and cost three pence. The clerk charged for the $0$ as well. Nothing, he said, is also a number.
+The second minus half the first is $0.875c_2=-0.933$. So $c_2=-1.07$, and then $c_0=1.08$. The telegram read "1.08, 0, −1.07" and cost three pence. The clerk charged for the $0$ as well. Nothing, he said, is also a number.
 
 ![Figure 2. The three shapes and their amounts. The bowl is turned upside down by the minus sign.](figs/02-en.svg)
 
@@ -72,7 +72,7 @@ If the columns stood at right angles, each amount would be found alone. Then a n
 
 ## Waves along the wall
 
-For the wall Professor Abel chose other shapes, and he took them from Oliver's bath: a sung tone is a wave of the air. The battlements repeat, so one piece is enough, from the foot of one tooth to the foot of the next. Call this piece one full turn, $t$ from $0$ to $2\pi$. In the first half the wall is up, $1$, and in the second half it is down, $-1$. The shapes are $\sin t$, $\sin 3t$ and $\sin 5t$, which swing once, three times and five times in this piece.
+For the wall Professor Abel chose other shapes, and he took them from Oliver's bath: a sung tone is a wave of the air. The battlements repeat, so one piece is enough, from the foot of one tooth to the foot of the next. Call this piece one full turn, $t$ from $0$ to $2\pi$. In the first half the wall is up, $1$, and in the second half it is down, $-1$. The shapes are made with a wheel of radius $1$. A child sits on its rim, starts at the right and rides round against the clock. After the turn $t$ the **sine**, $\sin t$, says how high the child is above the middle, and the cosine, $\cos t$, how far to the right of it. For $\sin 3t$ and $\sin 5t$ the wheel turns three times and five times as fast. So the three waves swing once, three times and five times in this piece.
 
 They measured at twelve places in equal steps. Here are the first six. In the other six both waves change their sign, and the products are the same again.
 
@@ -82,11 +82,13 @@ They measured at twelve places in equal steps. Here are the first six. In the ot
 | $\sin 3t$ | 0.71 | 0.71 | −0.71 | −0.71 | 0.71 | 0.71 | |
 | Product | 0.18 | 0.50 | −0.68 | −0.68 | 0.50 | 0.18 | **0** |
 
-The dot product is $0$, and it is $0$ for each two different waves. This has a reason. By a rule of trigonometry $\sin t\cdot\sin3t$ is half the difference of two other waves, $\cos2t$ and $\cos4t$. And a wave that is measured in equal steps over whole turns always has the sum $0$. Think of children who stand at equal distances around a merry-go-round and pull outwards with equal strength. It does not move, for it would not know in which direction. The numbers of a wave are the heights of such children above the middle, or below it with a minus, and so they add up to $0$ too.
+The dot product is $0$, and it is $0$ for any two of the three waves. This has a reason. A rule of trigonometry, which we borrow here without a proof, says that $\sin t\cdot\sin3t$ is half the difference of two other waves, $\cos2t$ and $\cos4t$. So it is enough to know that each of these has the sum $0$.
+
+Think of twelve children who stand at equal distances around the wheel and pull outwards with equal strength. The wheel does not move, for it would not know in which direction. So the heights of the children add up to $0$, those below the middle with a minus, and so do their distances to the right. The twelve numbers of a wave are such heights or distances. A quicker wave visits the places on the rim in another order, or only some of them and each more often: $\cos4t$ visits three places, four times each. The sum fails to be $0$ only if the wave makes twelve whole swings, or a multiple of twelve, because then it comes back to the same place at every step.
 
 ![Figure 4. Twelve equal pulls around a circle cancel. For this reason the numbers of a wave add up to 0.](figs/04-en.svg)
 
-So the waves stand at right angles, and each amount is one dot product, divided by the dot product of the wave with itself, which is $6$. For the first wave this is $7.73/6=1.29$. Such an amount is called a **Fourier coefficient**. The waves that swing twice or four times, and the cosines, all get the amount $0$ on this wall.
+So the waves stand at right angles, and each amount is one dot product, divided by the dot product of the wave with itself. That is $6$, for the squares of the first line are $0.07$, $0.50$ and $0.93$, and each of them comes four times. For the first wave this is $7.73/6=1.29$. Such an amount is called a **Fourier coefficient**. The waves that swing twice or four times, and the cosines, all get the amount $0$ on this wall.
 
 | Telegram | New number | Squares that are left | Old numbers |
 |---|---:|---:|---|
@@ -95,7 +97,7 @@ So the waves stand at right angles, and each amount is one dot product, divided 
 | $\sin3t$ | 0.47 | 0.71 | stay |
 | $\sin5t$ | 0.35 | 0 | stay |
 
-Each wave cuts its own piece from the ribbon and leaves the other pieces alone: $12-6\cdot1.29^2$ is about $2$. The toymaker could begin to saw after the first penny. The clerk was seen to sigh.
+Each wave cuts its own piece from the ribbon and leaves the other pieces alone: $12-6\cdot1.29^2$ is about $2$. The toymaker could begin to saw after the first penny.
 
 ![Figure 5. One, two and three waves. The twelve dots are the measured places.](figs/05-en.svg)
 
@@ -120,7 +122,7 @@ Each wave cuts its own piece from the ribbon and leaves the other pieces alone: 
 
 ## Horns and wheels
 
-At twelve places the error was $0$, but between the places the wall still rolled like the sea. So take more places and more waves. Over the whole wall the squares then become as small as one likes. One thing does not go away. Beside every jump the sum of the waves shoots over the top, and with ever more waves the highest point stays near $1.18$, where the wall has $1$. A wave has no jump in it. A sum of waves can run up a cliff only at great speed, and it cannot stop at once. The horns become narrower and not lower, and least squares does not mind them, because it counts areas and a thin horn has almost none. The toymaker has sandpaper for such things.
+At twelve places the error was $0$, but between the places the wall still rolled like the sea. So take more places and more waves. Then the squares over the whole wall, measured with the integral, become as small as one likes. One thing does not go away. Beside every jump the sum of the waves shoots over the top, and with ever more waves the highest point stays near $1.18$, where the wall has $1$. A wave has no jump in it. A sum of waves can run up a cliff only at great speed, and it cannot stop at once. The horns become narrower and not lower, and least squares does not mind them, because it counts areas and a thin horn has almost none. The toymaker has sandpaper.
 
 ![Figure 6. Three waves and twenty-five waves. The horns become narrow, but they stay high.](figs/06-en.svg)
 
@@ -128,7 +130,7 @@ The other trouble was Oliver's. To save time he had looked at the wave $\sin3t$ 
 
 ![Figure 7. Four looks in a turn. The quick wave and the slow one go through the same dots.](figs/07-en.svg)
 
-This is how a song is sent through a telephone, or a picture through a wire. The sound is measured many thousand times in a second, with room for the quickest wave that an ear can hear. Then the amounts of the waves are calculated, the large ones are kept, and the small ones are left out. By the ribbon one knows exactly how much is lost.
+In much the same way a song is made small enough for a telephone. The sound is measured many thousand times in a second, with room for the quickest wave that an ear can hear. Then the amounts of the waves are calculated, the large ones are kept, and the small ones are left out. As long as the waves stand at right angles, the ribbon says how large the lost squares are.
 
 ## The road so far
 
@@ -183,6 +185,6 @@ The letter $\varphi$ is a Greek f and stands for a shape. $[a,b]$ means all plac
 
 ## History notes
 
-**A committee that was not happy.** Joseph Fourier wrote about the propagation of heat, and in his work he built up functions out of sines and cosines. His memoir was read to the Paris Institute on 21 December 1807. A committee was to judge it: Lagrange, Laplace, Monge and Lacroix. In 1808 Lagrange and Laplace objected to these very sums of waves, and further explanations by Fourier did not convince them. When the Institute chose the propagation of heat as the subject of its prize for 1811, Fourier sent in the memoir with additions and won, though the report still had complaints. Today such a sum is called a Fourier series, and each of its amounts is one dot product, like the pennies for the wall.
+**A committee that was not happy.** Joseph Fourier wrote about the propagation of heat, and in his work he built up functions out of sines and cosines. His memoir was read to the Paris Institute on 21 December 1807. A committee was to judge it: Lagrange, Laplace, Monge and Lacroix. In 1808 Lagrange and Laplace objected to these very sums of waves, and further explanations by Fourier did not convince them. When the Institute chose the propagation of heat as the subject of its prize for 1811, Fourier sent in the memoir with additions and won, though the report still had complaints. Today such a sum is called a Fourier series, and each of its amounts is one dot product.
 
 *Source: MacTutor History of Mathematics, "Jean Baptiste Joseph Fourier".*

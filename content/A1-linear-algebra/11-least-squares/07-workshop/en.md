@@ -77,8 +77,8 @@ The first ones are easy. For the last two take a chair.
 | How does one recognize it? | The residual stands at a right angle to each column | The fit is always unique, but $\hat{\mathbf x}$ only if the columns are independent |
 | How does one calculate it? | $A^{\mathsf T}A\hat{\mathbf x}=A^{\mathsf T}\mathbf b$ | $A^{\mathsf T}A$ needs up to twice as many figures |
 | And on a machine? | $A=QR$ and $R\hat{\mathbf x}=Q^{\mathsf T}\mathbf b$ | It cannot repair bad data |
-| What else can be a column? | Ones, times, powers, waves: whatever is known at each place | With as many columns as measurements everything fits |
-| When is each unknown found alone? | When the columns stand at right angles | Waves do so at equal steps, powers do not |
+| What else can be a column? | Ones, times, powers, waves: whatever is known at each place | With as many independent columns as measurements everything fits |
+| When is each unknown found alone? | When the columns stand at right angles | Waves do so at equal steps, powers usually do not |
 | How far can one trust the answer? | $\kappa(A)=\sigma_{\max}/\sigma_{\min}$ says how much an error can grow | A small residual does not show it |
 
 ::: {.verse}

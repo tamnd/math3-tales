@@ -59,6 +59,8 @@ if __name__ == '__main__':
     def loud(x):
         return (10 - x) ** 2 + (24 - 2 * x) ** 2 + (11 - x) ** 2
     assert all(loud(11.5) < loud(11.5 + d) for d in (-.5, -.01, .01, .5))
+    # the brackets of the area
+    assert all(area(x) == 3 * x * x - 66 * x + 365 == 3 * (x - 11) ** 2 + 2 for x in range(30))
     # think about it
     assert mean([10, 12, 11, 11]) == 11 and area(11, [10, 12, 11, 11]) == 2 and mean([10, 12, 12.5]) == 11.5
     print('ok')
