@@ -4,7 +4,7 @@ Five sections and one workshop, set in the post office of Topolia, in Fog Street
 
 The question of the chapter: how many open districts does a postman need to find each house, and to keep any two houses apart? The answer: two lists of properties, one that counts the districts and one that separates points and closed sets. Each step up the ladder T0, T1, Hausdorff, regular, normal repairs one letter that went to the wrong person, and for each step there is a space that stops on it.
 
-The rule of the chapter: an open district gives each of its houses some room on all sides. A directory is a basis, and each page of it is one open district.
+The rule of the chapter: each town says which of its districts are open, and on a street with distances a district is open if each resident can take a small step to any side and is still inside. A directory is a basis, and each page of it is one open district.
 
 ## The knowledge list
 

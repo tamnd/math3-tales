@@ -103,7 +103,7 @@ Tales.start('two-fences', (box, lang) => {
     else say.textContent = vi ? `Ở dặm ${x}, hai dải rộng ${W} không gặp nhau. Hãy đi xa hơn về phía Đông.` : `At mile ${x} the two strips of width ${W} do not meet. Go further east.`;
     out1.textContent = third ? '' : ' ' + W;
     out2.textContent = ' ' + x;
-    rule.textContent = third ? (vi ? 'Trở lại một bề rộng' : 'Back to one width') : (vi ? 'Một phần ba khoảng trống' : 'A third of the gap');
+    rule.textContent = third ? (vi ? 'Trở lại hàng rào rộng đều' : 'Back to one width') : (vi ? 'Một phần ba khoảng trống' : 'A third of the gap');
     slide.disabled = third;
   }
   const out1 = el('span'), out2 = el('span');
