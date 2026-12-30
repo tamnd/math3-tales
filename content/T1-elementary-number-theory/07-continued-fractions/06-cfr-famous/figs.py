@@ -1,103 +1,157 @@
-"""The pictures of T1 7.6."""
-from math import cos, pi, sin
+"""The eight pictures of T1 7.6, drawn from the towers of e and of pi."""
+from fractions import Fraction
+from math import e
 
-from kit import INK, PAPER, RED, WOOD, cat, person, save, text
+from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
+from sums import CARDS, LAW, PI, SHARES, E, floors
 
-BRASS, BRASS2, STEEL = '#d9b45a', '#b98a35', '#8f9aa3'
-WALL = '#efe7d3'
-BOLD = 'font-weight="700"'
-
-
-def urra(x, y, s=1.0, look=1, arm=None):
-    """Urradom, the gear cutter: about fifty, a red knot of hair, a green dress, a leather apron, a magnifying glass on her forehead."""
-    g = person(('clara', dict(coat='#3f6b5e', hair='#b5502c', h=130)), x, y, s, look, arm)
-    return g+f'<g transform="translate({x} {y}) scale({s*look} {s})"><path d="M-14 -121 L14 -125" stroke="{INK}" stroke-width="2.6"/><circle cx="9" cy="-126" r="6.5" fill="#dcebf0" stroke="{BRASS2}" stroke-width="2.6"/></g>'
-
-
-def boy(x, y, s=1.0, look=1, arm=None):
-    """The apprentice: eleven, a grey shirt, brass filings in his dark hair."""
-    g = person(('oliver', dict(coat='#8a7f6a', hair='#3a2f2a', h=106)), x, y, s, look, arm)
-    return g+f'<g transform="translate({x} {y}) scale({s*look} {s})">'+''.join(f'<circle cx="{a}" cy="{b}" r="1.7" fill="#ffd764"/>' for a, b in ((-11, -97), (-6, -103), (1, -100), (6, -104), (-14, -91)))+'</g>'
-
-
-def gear(cx, cy, r, n, c=BRASS, d=None, turn=0.0, long=(), spokes=5, extra=''):
-    """A wheel with n teeth. r is the middle of the teeth, d their height. long: numbers of the teeth that are longer."""
-    d = d or min(12, 2.6*r/n+3); p = []
-    for k in range(n):
-        a = 2*pi*(k+turn)/n-pi/2; h = d*1.9 if k in long else d/2; w = 2*pi/n
-        for t, q in ((-.30, -d/2), (-.17, h), (.17, h), (.30, -d/2)): p.append(f'{cx+(r+q)*cos(a+t*w):.1f},{cy+(r+q)*sin(a+t*w):.1f}')
-    g = f'<polygon points="{" ".join(p)}" fill="{c}" stroke="{INK}" stroke-width="1.6" stroke-linejoin="round" {extra}/>'
-    return g+hub(cx, cy, r-d*.9, c, spokes, turn/n)
-
-
-def hub(cx, cy, r, c=BRASS, spokes=5, turn=0.0):
-    """The inside of a wheel: a ring, spokes and an axle."""
-    if r < 16: return f'<circle cx="{cx}" cy="{cy}" r="{max(2.5, r*.25):.1f}" fill="{INK}"/>'
-    g = f'<circle cx="{cx}" cy="{cy}" r="{r*.80:.1f}" fill="{WALL}" stroke="{INK}" stroke-width="1.3"/>'
-    for k in range(spokes):
-        a = 2*pi*(k/spokes+turn)-pi/2
-        g += f'<line x1="{cx}" y1="{cy}" x2="{cx+r*.84*cos(a):.1f}" y2="{cy+r*.84*sin(a):.1f}" stroke="{INK}" stroke-width="{r*.15+2.4:.1f}"/><line x1="{cx}" y1="{cy}" x2="{cx+r*.88*cos(a):.1f}" y2="{cy+r*.88*sin(a):.1f}" stroke="{c}" stroke-width="{r*.15:.1f}"/>'
-    return g+f'<circle cx="{cx}" cy="{cy}" r="{r*.2:.1f}" fill="{c}" stroke="{INK}" stroke-width="1.3"/><circle cx="{cx}" cy="{cy}" r="{max(2.4, r*.07):.1f}" fill="{INK}"/>'
+GREEN = '#398d76'
+TEXT = {
+    'en': dict(
+        coins='coins after one year', times='payments in a year', guest='the guest', floor='floor', bet='bet', ends='ends: 355/113', repeats='repeats for ever', goes='goes on: the number pi',
+        next='the next floor is', rest='the rest t', pi='pi, a thousand floors', law='the law of chance', more='> 4',
+        road=[('The coin', 'a law without repetition'), ('Two cards', 'which floors are certain'), ('The biscuits', 'not 4 but 14'), ('One beginning', 'and three ways'), ('A thousand floors', 'the shares of chance'), ('The map', 'ends, repeats, neither')],
+        titles=['Five bars: 2, 2.25, 2.441, 2.613 and 2.715 coins, and above them a line at 2.718',
+                'Bars for the floors 1 to 24 of e. Between ones of the same height stand 2, 4, 6, 8, 10, 12, 14 and 16 like stairs',
+                'Five rows of boxes with floors, for 3.14, 3.1416, 3.14159, 3.14159265 and the number pi',
+                'Boxes with 1, 1, 1, 2, 1, 3, 1 in blue, and then a box with a 4 crossed out and a box with 14',
+                'Four boxes 3, 7, 15, 1, and from there three ways: ends, repeats, goes on with 292',
+                'A line from 0 to 1. The part from one half to 1 is marked 1, from one third to one half 2, and so on',
+                'Bars for the shares of 1, 2, 3, 4 and larger floors of pi, with a dot for the law near the top of each bar',
+                'Six steps: the coin, two cards, the biscuits, one beginning, a thousand floors, the map']),
+    'vi': dict(
+        coins='số đồng sau một năm', times='số lần trả lãi trong năm', guest='vị khách', floor='tầng', bet='cược', ends='dừng: 355/113', repeats='lặp lại mãi', goes='đi tiếp: số pi',
+        next='tầng kế tiếp là', rest='phần dư t', pi='số pi, một nghìn tầng', law='luật may rủi', more='> 4',
+        road=[('Đồng tiền', 'quy luật không lặp lại'), ('Hai tấm danh thiếp', 'tầng nào chắc chắn'), ('Đĩa bánh quy', 'không phải 4 mà 14'), ('Một đoạn đầu', 'và ba ngả đường'), ('Một nghìn tầng', 'tỉ lệ của may rủi'), ('Tấm bản đồ', 'dừng, lặp, hay không')],
+        titles=['Năm thanh: 2; 2,25; 2,441; 2,613 và 2,715 đồng, phía trên là đường kẻ ở mức 2,718',
+                'Các thanh cho tầng 1 đến 24 của số e. Xen giữa các số 1 là 2, 4, 6, 8, 10, 12, 14 và 16 như bậc thang',
+                'Năm hàng ô ghi các tầng của 3,14; 3,1416; 3,14159; 3,14159265 và của số pi',
+                'Các ô xanh ghi 1, 1, 1, 2, 1, 3, 1, rồi một ô số 4 bị gạch và một ô số 14',
+                'Bốn ô 3, 7, 15, 1, từ đó có ba ngả: dừng, lặp lại, đi tiếp với 292',
+                'Đoạn thẳng từ 0 đến 1. Đoạn từ một phần hai đến 1 ghi số 1, từ một phần ba đến một phần hai ghi số 2, và cứ thế',
+                'Các thanh cho tỉ lệ của 1, 2, 3, 4 và các số lớn hơn trong tháp của pi, gần đỉnh mỗi thanh có một chấm chỉ luật',
+                'Sáu bước: đồng tiền, hai tấm danh thiếp, đĩa bánh quy, một đoạn đầu, một nghìn tầng, tấm bản đồ']),
+}
 
 
-E_FLOORS = [2, 1, 2, 1, 1, 4, 1, 1, 6, 1, 1, 8, 1, 1, 10, 1, 1, 12]
-PI_FLOORS = [3, 7, 15, 1, 292, 1, 1, 1, 2, 1, 3, 1, 14, 2, 1, 1]
+def coins(t, num):
+    s, x0, y0, k = Sheet(700, 310), 60, 250, 74
+    s.line(x0, y0, 680, y0, INK, 2)
+    s.line(x0, y0 - e * k, 640, y0 - e * k, ORANGE, 2.5, '8 5')
+    s.text(650, y0 - e * k + 6, 'e', ORANGE, 'start', size=22, italic=True)
+    for i, n in enumerate((1, 2, 4, 12, 365)):
+        v, x = (1 + 1 / n)**n, x0 + 24 + 114 * i
+        s.rect(x, y0 - v * k, 72, v * k, BLUE, opacity=.55)
+        s.text(x + 36, y0 - v * k + 26, num(v, 3 if n > 2 else 2 if n == 2 else 0), bold=True)
+        s.text(x + 36, y0 + 24, n)
+    s.text(x0, 26, t['coins'], at='start', size=15)
+    s.text(680, y0 + 48, t['times'], at='end', size=15)
+    return s
 
 
-def machine(x, y, s=1.0):
-    """The tower machine: a wooden box on legs with two drums, a crank on the right, a bell on top and a paper ribbon."""
-    g = f'<g transform="translate({x} {y}) scale({s})"><path d="M-70 -70 V0 M70 -70 V0" stroke="{WOOD}" stroke-width="13"/><rect x="-88" y="-168" width="176" height="104" rx="6" fill="{WOOD}" stroke="{INK}" stroke-width="2.4"/>'
-    g += gear(-36, -116, 32, 16)+gear(28, -116, 22, 11, STEEL)
-    g += f'<path d="M88 -130 H112 V-105 H130" fill="none" stroke="{STEEL}" stroke-width="7" stroke-linejoin="round"/><circle cx="133" cy="-105" r="7" fill="{RED}" stroke="{INK}" stroke-width="1.8"/>'
-    g += f'<path d="M-14 -178 a14 17 0 0 1 28 0 L20 -170 H-20 Z" fill="{BRASS}" stroke="{INK}" stroke-width="2"/><rect x="-88" y="-90" width="10" height="16" fill="{INK}"/>'
-    return g+f'<path d="M-84 -82 C-116 -82 -98 -40 -126 -34 S-112 -4 -150 -4" fill="none" stroke="{INK}" stroke-width="15"/><path d="M-84 -82 C-116 -82 -98 -40 -126 -34 S-112 -4 -150 -4" fill="none" stroke="{PAPER}" stroke-width="11"/></g>'
+def stairs(t, num):
+    s, x0, y0, k = Sheet(700, 270), 34, 220, 11
+    s.line(20, y0, 690, y0, INK, 2)
+    for i, a in enumerate(E[1:25], 1):
+        x = x0 + 27 * (i - 1)
+        s.rect(x, y0 - a * k, 21, a * k, ORANGE if a > 1 else BLUE, opacity=.85)
+        s.text(x + 10.5, y0 - a * k - 8, a, ORANGE if a > 1 else BLUE, size=15, bold=a > 1)
+        if i % 3 == 1:
+            s.path(f'M{x} {y0 + 8}v7h75v-7', stroke=GREY, width=1.5)
+            s.text(x + 37.5, y0 + 34, (i + 2) // 3, GREY, size=15)
+    return s
 
 
-def bars(floors, x0, base, step, unit, top, wide, size):
-    """One strip for each floor, with the number under it. A strip that is too long goes out at the top."""
-    g = ''
-    for k, a in enumerate(floors):
-        x = x0+step*k; h = min(a*unit, base-top)
-        g += f'<rect x="{x-wide/2:.1f}" y="{base-h:.1f}" width="{wide}" height="{h:.1f}" fill="{BRASS if a == 1 else RED}" stroke="{INK}" stroke-width="1.6"/>'+text(round(x), base+34, a, size, INK, 'middle', BOLD)
-    return g
+def cards(t, num):
+    s = Sheet(700, 280)
+    rows = [(c.replace('.', num(.5)[1]), floors(Fraction(c))) for c in CARDS] + [(t['guest'], PI[:10])]
+    for r, (label, tower) in enumerate(rows):
+        y = 16 + 52 * r
+        s.text(150, y + 25, label, at='end', bold=r == 4)
+        for i, a in enumerate(tower):
+            right = tower[:i + 1] == PI[:i + 1]
+            s.cell(166 + 44 * i, y, 40, 36, a, BLUE if right else ORANGE, .2 if right else .45, bold=True)
+    s.text(166 + 44 * 10 + 10, 16 + 208 + 25, '...', at='start')
+    return s
 
 
-if __name__ == '__main__':
-    # ---- 1: the machine in the yard
-    b = ['<rect width="760" height="430" fill="#cfe4ea"/><rect y="330" width="760" height="100" fill="#b9cf95"/>']
-    b += [f'<rect x="0" y="0" width="210" height="330" fill="{WALL}" stroke="{INK}" stroke-width="2"/>', f'<rect x="34" y="30" width="150" height="120" fill="#46524b" stroke="{WOOD}" stroke-width="7"/>', *(text(60, y, a, 26, PAPER, 'middle') for a, y in ((1, 64), (2, 100), (3, 136)))]
-    b += [f'<path d="M{86+i*11} {y-18} V{y}" stroke="{PAPER}" stroke-width="2.6"/>' for y, m in ((64, 8), (100, 4), (136, 2)) for i in range(m)]
-    b += [machine(330, 400, 1.15), boy(520, 408, 1.3, -1, 62), urra(92, 408, 1.45, 1)]
-    b += [person(('clara', dict(coat='#7a5a86', hair='#d8d4cc', h=118)), 604, 404, 1.25, -1, 36), f'<ellipse cx="574" cy="322" rx="17" ry="11" fill="{PAPER}" stroke="{INK}" stroke-width="1.8"/><circle cx="560" cy="316" r="8" fill="#f1cfae" stroke="{INK}" stroke-width="1.6"/>']
-    b += [person('oliver', 668, 404, 1.3, -1), person('alice', 724, 404, 1.25, -1), cat(392, 207, .9)]
-    save('1-machine.svg', 760, 430, b, 'In the yard of the workshop stands a wooden machine with wheels, a bell and a crank; a paper ribbon comes out of it; the apprentice turns the crank, Urradom stands beside it, and a grandmother with a baby, Oliver and Alice wait in a queue; the cat sits on the machine, and on a board there are strokes for the ones, twos and threes')
+def biscuits(t, num):
+    s = Sheet(700, 200)
+    for i, a in enumerate(PI[5:12]):
+        s.cell(74 + 58 * i, 70, 50, 54, a, BLUE, .2, bold=True)
+        s.text(99 + 58 * i, 148, 5 + i, GREY, size=15)
+    x = 74 + 58 * 7 + 20
+    s.cell(x, 20, 54, 54, 4, GREY, .12, GREY)
+    s.line(x + 8, 66, x + 46, 28, ORANGE, 3)
+    s.text(x + 66, 54, t['bet'], GREY, 'start', size=15)
+    s.cell(x, 92, 54, 54, PI[12], ORANGE, .5, bold=True)
+    s.text(x + 27, 170, 12, GREY, size=15)
+    s.text(20, 148, t['floor'], GREY, 'start', size=15)
+    return s
 
-    # ---- 2: the floors of e
-    b = ['<rect width="760" height="330" fill="#efe7d3"/>', bars(E_FLOORS, 38, 276, 40.2, 20, 16, 24, 28)]
-    save('2-e.svg', 760, 330, b, 'Eighteen strips for the first floors of e: 2, 1, 2, 1, 1, 4, 1, 1, 6, 1, 1, 8, 1, 1, 10, 1, 1, 12; the ones are brass, and the red strips between them grow like a stair')
 
-    # ---- 3: the floors of pi
-    b = ['<rect width="760" height="350" fill="#efe7d3"/>', bars(PI_FLOORS, 38, 296, 45.6, 16, 0, 27, 28)]
-    save('3-pi.svg', 760, 350, b, 'Sixteen strips for the first floors of pi: 3, 7, 15, 1, 292, 1, 1, 1, 2, 1, 3, 1, 14, 2, 1, 1; the strip for 292 goes out of the picture at the top')
+def ways(t, num):
+    s = Sheet(700, 260)
+    for i, a in enumerate((3, 7, 15, 1)):
+        s.cell(24 + 58 * i, 98, 50, 50, a, BLUE, .2, bold=True)
+    for y, colour, words, boxes in ((40, GREY, t['ends'], ()), (123, GREEN, t['repeats'], (3, 7, 15, 1)), (206, ORANGE, t['goes'], (292, 1, 1, 1))):
+        s.arrow(260, 123, 318, y, colour, 2.5)
+        if boxes:
+            for i, a in enumerate(boxes):
+                s.cell(326 + 50 * i, y - 20, 44, 40, a, colour, .3, bold=True)
+            s.text(532, y + 6, '...', colour, 'start', bold=True)
+            s.text(326, y + 40, words, colour, 'start', size=15, bold=True)
+        else:
+            s.line(328, y - 20, 328, y + 20, INK, 5)
+            s.text(344, y + 6, words, INK, 'start', size=15, bold=True)
+    return s
 
-    # ---- 4: the law
-    law, have = [415, 170, 93, 59, 41, 30, 23, 18], [413, 178, 82, 65, 40, 29, 27, 17]
-    b = ['<rect width="760" height="350" fill="#efe7d3"/>', f'<path d="M20 292 H740" stroke="{INK}" stroke-width="2.4"/>']
-    for k in range(8):
-        x = 66+90*k
-        b += [f'<rect x="{x+d}" y="{292-n*.62:.1f}" width="30" height="{n*.62:.1f}" fill="{c}" stroke="{INK}" stroke-width="1.8"/>' for d, n, c in ((-31, law[k], BRASS), (1, have[k], RED))]+[text(x, 332, k+1, 34, INK, 'middle', BOLD)]
-    save('4-law.svg', 760, 350, b, 'Pairs of bars for the floors 1 to 8: brass for the law of Gauss and red for the first thousand floors of pi; the bars of each pair are almost equally high, and the ones are by far the most frequent')
 
-    # ---- 5: midnight
-    b = ['<rect width="760" height="450" fill="#26304a"/><rect y="380" width="760" height="70" fill="#4d5a44"/>', *(f'<circle cx="{x}" cy="{y}" r="2.2" fill="#fff6c2"/>' for x, y in ((60, 50), (130, 110), (90, 190), (440, 40), (520, 96), (610, 48), (700, 100), (660, 170), (480, 180)))]
-    b += ['<path d="M520 380 Q640 250 760 300 V380 Z" fill="#1b2336"/>']
-    b += [f'<path d="M180 380 V120 L285 20 L390 120 V380 Z" fill="#8c8573" stroke="{INK}" stroke-width="2.6"/><circle cx="285" cy="160" r="74" fill="#fff6d8" stroke="{INK}" stroke-width="4"/>', *(f'<line x1="{285+60*sin(k*pi/6):.1f}" y1="{160-60*cos(k*pi/6):.1f}" x2="{285+69*sin(k*pi/6):.1f}" y2="{160-69*cos(k*pi/6):.1f}" stroke="{INK}" stroke-width="4"/>' for k in range(12)), f'<path d="M285 160 V98" stroke="{INK}" stroke-width="5"/><path d="M285 160 V118" stroke="{INK}" stroke-width="9"/><circle cx="285" cy="160" r="7" fill="{INK}"/>']
-    b += [f'<rect x="262" y="306" width="46" height="74" rx="4" fill="#ffd98a" stroke="{INK}" stroke-width="2.4"/>']
-    b += [f'<rect x="596" y="336" width="120" height="13" fill="{WOOD}" stroke="{INK}" stroke-width="2.2"/><path d="M610 349 V424 M702 349 V424" stroke="{WOOD}" stroke-width="11"/>', f'<rect x="668" y="322" width="40" height="13" fill="{RED}" stroke="{INK}" stroke-width="2"/>']
-    b += [person('abel', 80, 428, 1.45, 1), person('oliver', 160, 430, 1.35, 1), person('alice', 410, 430, 1.3, 1), urra(476, 430, 1.45, 1), boy(554, 430, 1.3, 1, 56)]
-    b += [f'<g transform="translate(604 288) rotate(-6)"><rect x="0" y="0" width="70" height="46" fill="{PAPER}" stroke="{INK}" stroke-width="7"/><path d="M4 4 L35 26 L66 4" fill="none" stroke="{INK}" stroke-width="2"/></g>']
-    save('5-midnight.svg', 760, 450, b, 'Night on the seventh hill: the clock on the tower shows twelve; Professor Abel, Oliver, Alice and Urradom stand in front of it, and the apprentice holds a white letter with a black edge beside the table with the guest book')
+def target(t, num):
+    s, x0, k, y = Sheet(700, 165), 40, 620, 56
+    colours = [BLUE, ORANGE, GREEN, '#9670b5', '#b58b45']
+    for n in range(1, 40):
+        a, b = 1 / (n + 1), 1 / n
+        s.rect(x0 + a * k, y, (b - a) * k, 58, colours[(n - 1) % 5], opacity=.45)
+        if n < 6:
+            s.text(x0 + (a + b) / 2 * k, y + 36, n, bold=True, size=20 if n < 4 else 16)
+    s.rect(x0, y, k / 40, 58, GREY, opacity=.4)
+    s.line(x0, y + 58, x0 + k, y + 58, INK, 2)
+    for v, label in ((0, '0'), (1 / 4, '1/4'), (1 / 3, '1/3'), (1 / 2, '1/2'), (1, '1')):
+        s.line(x0 + v * k, y + 58, x0 + v * k, y + 67, INK, 1.6)
+        s.text(x0 + v * k, y + 86, label, size=15)
+    s.text(x0 + .75 * k, y - 16, t['next'] + ' 1', BLUE, bold=True)
+    s.text(x0 + .75 * k, y + 86, t['rest'], size=15)
+    return s
 
-    # ---- the still picture of the play
-    b = ['<rect width="360" height="200" fill="#efe7d3"/>', bars([1, 2, 1, 3, 1], 44, 150, 52, 32, 10, 30, 36), f'<rect x="289" y="22" width="44" height="128" fill="none" stroke="{RED}" stroke-width="3" stroke-dasharray="7 6"/>', text(311, 186, '?', 40, RED, 'middle', BOLD)]
-    save('play-still.svg', 360, 200, b, 'Strips for the floors 1, 2, 1, 3, 1, and then an empty place with a question mark')
+
+def shares(t, num):
+    s, x0, y0, k = Sheet(700, 300), 60, 250, 470
+    for v in (.1, .2, .3, .4):
+        s.line(x0, y0 - v * k, 690, y0 - v * k, '#e2ded5', 1)
+        s.text(x0 - 8, y0 - v * k + 5, f'{round(100 * v)}%', at='end', size=14)
+    s.line(x0, y0, 690, y0, INK, 2)
+    for i, (share, law) in enumerate(zip(SHARES, LAW, strict=True)):
+        x = x0 + 30 + 122 * i
+        s.rect(x, y0 - share * k, 70, share * k, BLUE, opacity=.5)
+        s.dot(x + 35, y0 - law * k, ORANGE, 7)
+        s.text(x + 35, y0 + 24, i + 1 if i < 4 else t['more'], bold=True)
+    s.rect(380, 36, 22, 16, BLUE, opacity=.5)
+    s.text(410, 50, t['pi'], at='start', size=15)
+    s.dot(391, 76, ORANGE, 7)
+    s.text(410, 81, t['law'], at='start', size=15)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    for n, (picture, title) in enumerate(zip((coins, stairs, cards, biscuits, ways, target, shares, road), t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)

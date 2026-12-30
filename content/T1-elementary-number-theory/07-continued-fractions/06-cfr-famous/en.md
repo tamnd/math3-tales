@@ -1,279 +1,198 @@
 ---
 title: The Tower of a Famous Guest
+form: 2
+quote: "They both hung up their hats as if I ought to know whose they were."
+by: "The coat hook in the workshop"
 ---
 
-::: sofar
-**The story so far.** On the seventh hill nothing that is left over is thrown away any more. It is divided again, and so each number gets a tower. The tower of the root of 61 comes back to its start after eleven floors, and since yesterday the chimes can play it. For the farmer on the eighth hill it was no help, and his order is still open. Alice carries the sketch. Now it is Saturday, day 48. Tomorrow at six the clock has to pull the rope of the seventh bell. And a week ago it struck midnight a quarter of an hour too early.
+Two gentlemen sat on the bench in Urradom's workshop and did not want to say who they were. "One knows us," said the first. He was tall and thin, and one had the feeling that he had been a little shorter when he came in. The second was round and could not sit still. He kept rolling to the edge of the bench and back again. Each of them handed in a card, and on the cards there were only digits:
+
+$$2.71828\dots\qquad\text{and}\qquad3.14159\dots$$
+
+They wished to be measured, both of them, all the way down. Urradom said that she could not promise the last part.
+
+Oliver sat beside her and wrote. By now he had seen many towers, and he thought that he knew how such things go on. He asked whether he might call out the next floors himself, before she had measured them, and he put a plate of biscuits on it. Is there a law in every endless tower, if one only looks long enough? And how can one be sure of a law that one has only seen?
+
+## The gentleman who grows
+
+The first guest was the number $e$. One meets him wherever something grows out of itself. Put a coin into a bank that pays it back double after a year, that is, one coin of interest for each coin. After a year there are $2$ coins. If the bank pays half the interest after half a year already, this half earns interest as well, and one gets $(1+\frac12)^2=2.25$ coins. With twelve payments one gets $2.613$ and with $365$ payments $2.7146$.
+
+![Figure 1. One coin after one year. The more often the interest is paid, the closer one comes to e.](figs/01-en.svg)
+
+One might hope to become rich if the bank paid every second. But the sums do not go beyond a certain number, and this number is $e=2.71828\dots$. Urradom measured, and Oliver wrote:
+
+$$e=[2;1,2,1,1,4,1,1,6,1,1,8,\dots].$$
+
+After the $8$ he had it. "A ten!" he cried, before the next group was measured, and it was a ten.
+
+![Figure 2. The first floors of e. Between two ones there is always the next even number.](figs/02-en.svg)
+
+Below the roof the floors come in groups of three: $1,2,1$, then $1,4,1$, then $1,6,1$. In the group with the number $k$ the middle floor is $2k$. On floor $299$ there is $200$. Here we have a law, and yet nothing repeats, because the even numbers become larger and larger. A pattern does not have to be a repetition. Two things follow at once:
+
+- The tower does not end. So $e$ is no fraction, for each fraction has a tower that ends.
+- The tower does not repeat. So $e$ solves no equation with squares and whole numbers, for each irrational number that solves one has a tower that repeats.
+
+One line of floors says both. But the line has to be right down to the bottom, and nobody can look that far. That the groups go on like this for ever was found by Euler, and one proves it from the number $e$ itself and not from its digits. The proof needs more tools than we have on the bench, so we take it on trust.
+
+Such a law is useful too. Anyone who wants good fractions for $e$ can stop where he likes, and the best places are just above a large even number: $\frac{19}7$, $\frac{193}{71}$. The second one is wrong by less than three hundred-thousandths.
+
+## What a card can tell
+
+The second guest was $\pi$. A wheel one metre across rolls $\pi$ metres in one turn. "Shall we take the number on the card?" asked Oliver. It would have saved much time. But let us see what happens if one measures the card instead of the guest.
+
+![Figure 3. The towers of four cards and of the guest himself. The orange floors are wrong.](figs/03-en.svg)
+
+| On the card | The tower of the card |
+|---|---|
+| $3.14$ | $[3;7,7]$ |
+| $3.1416$ | $[3;7,16,11]$ |
+| $3.14159$ | $[3;7,15,1,25,1,7,4]$ |
+| $3.14159265$ | $[3;7,15,1,288,1,2,1,3,1,7,4]$ |
+
+All these towers end, and they must, for a number with a last digit is a fraction. The upper floors are right, and the lower ones are nonsense. The bad thing is that the nonsense looks just as tidy as the rest. The $288$ on the last card should be a $292$.
+
+So how many floors of a card can one believe? There is a simple test. If the card says $3.14159265$, then the guest himself lies between $3.14159265$ and $3.14159266$. Measure both ends:
+
+$$\begin{gathered}3.14159265=[3;7,15,1,288,\dots]\\3.14159266=[3;7,15,1,299,\dots]\end{gathered}$$
+
+The numbers that begin with the floors $3,7,15,1$ fill a stretch of the line without a gap. If both ends of the card lie in this stretch, the guest lies in it as well. So these four floors are certain, and the fifth is not. With ten digits after the point instead of eight, the $292$ is certain too. As a rule, a tower swallows about one digit for each floor.
+
+## Oliver's biscuits
+
+This time Urradom took a value with a great many digits. After the big $292$ came $1,1,1,2,1,3,1$. Oliver put down his pen. A one, a one, a one, a two, a one, a three, a one: the count goes up, and between two numbers there is always a $1$. So the next floor was a $4$. He pushed the plate with the biscuits into the middle of the table.
+
+![Figure 4. The floors of pi from 5 to 12. A rule that was right for seven floors, and the eighth.](figs/04-en.svg)
+
+It was a $14$. Oliver said that there was a $4$ in it, only somebody was standing in front. The round guest took a biscuit. He was used to this.
+
+And it was no bad luck. Professor Abel, who follows such things, knew that by November $2025$ people had calculated $653\,520\,000\,000$ floors of $\pi$. No rule has been found in them. Whether there is one, nobody knows.
+
+::: {.verse}
+**The Bet**
+
+| One, one, one, two, one, three and one:
+|     He saw the rule and placed his bet.
+| The rule had held, as rules have done,
+|     For seven floors without a threat.
+|
+| "The next is four," he told the door.
+|     A fourteen came and wiped its feet.
+| "I've brought along," it said, "your four.
+|     The one in front was there to greet."
 :::
 
-A number was standing at the door. It was a six with something after it, and the grandmother had written it on a bib.
+## A beginning proves nothing
 
-"Six weeks and three days," she said. "That's how old she is. Does one get a tower for that?"
+Why does it not help to have seen many floors? Take the four floors $3,7,15,1$. Which towers begin like this?
 
-"For that, too," said Urradom.
+![Figure 5. Three towers with the same beginning. After floor 3 each goes its own way.](figs/05-en.svg)
 
-Once a year the workshop was open to everybody, and this time it said on the gate: BRING A NUMBER, TAKE A TOWER HOME. The queue went down the stairs and round the well. Urradom had carried a machine into the yard which she had built out of what was left over. You set the number on it. Then you turned a crank, and at each turn the machine laid the short strip on the long one, once. When it did not fit any more, a little bell rang, and the machine punched the floor into a paper ribbon and took the next strip.
+One can stop there, and then it is the fraction $\frac{355}{113}$. One can write the four floors again and again, and then it is a number that solves an equation with squares, $113y^2=249y+333$, and it is about $3.14157$. Or one can go on with $292$ and get to $\pi$. With four billion floors in place of four it would be the same. Below each beginning, however long it is, there is room for a tower that ends, for one that repeats and for one that does neither.
 
-The apprentice turned. Six times, *ping*. Twice, *ping*. Three times, *ping*, and then the machine stood still, because nothing was left over. He tore off the ribbon and tied it round the baby's foot.
+So a law can never be read off from the floors that one has seen. It has to come from the number itself: for $\sqrt{14}$ from its square, for $e$ from the way in which it grows. For $\pi$, nobody has found a way.
 
-$$6+\frac37=[6;2,3]$$
+Even the simple question whether the tower of $\pi$ ends was open for a long time. In $1768$ Johann Heinrich Lambert showed that it does not. Think of a road that climbs, and measure its angle by the arc that it cuts out of a circle with radius $1$. The slope tells how many metres one goes up for each metre forwards. Lambert proved, with a tower of another kind for the slope: if the arc is a fraction (and not $0$), the slope is no fraction. Now take the road that climbs half as steeply as a wall. It goes up one metre for each metre, so its slope is $1$, and $1$ is a fraction. Hence its arc is none. This arc is an eighth of the full circle, $\frac\pi4$. If $\pi$ were a fraction, a quarter of it would be one too. So $\pi$ is no fraction, and its tower has no last floor.
 
-A boy had brought his shoe size, thirty-six and a half. A woman had her height, and a baker had what is left over of a cake. A very small girl had a seven. The machine went *ping* once, and that was all.
+It is also known that the tower of $\pi$ does not repeat. This comes from a proof that has nothing to do with towers, and we take it on trust.
 
-"That isn't a tower," she said. "That's a hut."
+## A thousand floors
 
-"Yes," said Urradom. "But it's finished. You don't see that often."
+If one cannot find a law for the next floor, one can still count. Alice made a tally of the first thousand floors of $\pi$ below the roof. Ones came $413$ times, twos $178$ times and threes $82$ times. The largest floor was number $431$ with $20\,776$. Then Urradom let a number be drawn by lot, digit by digit, and then three thousand more of them, and Alice counted there too.
 
-Beside the machine the apprentice kept a list on the wall with chalk. He made a stroke for each floor: so many ones, so many twos, so many threes. Nobody had told him to.
+| Number on the floor | $\pi$, a thousand floors | Numbers drawn by lot | $e$, three hundred floors |
+|---|---:|---:|---:|
+| $1$ | $41\%$ | $42\%$ | $67\%$ |
+| $2$ | $18\%$ | $17\%$ | $0.3\%$ |
+| $3$ | $8\%$ | $9\%$ | $0\%$ |
+| $4$ | $7\%$ | $6\%$ | $0.3\%$ |
+| more than $4$ | $26\%$ | $26\%$ | $33\%$ |
 
-![Figure 1. The open day. At each turn the machine lays the short strip on the long one, and it punches the floors into a ribbon.](figs/1-machine.svg)
+The guest who follows no rule looks like a number that chance has made. But why does chance like the $1$ so much? Because the floors are unequal targets. On each floor the rest $t$ lies between $0$ and $1$, and the next floor is the whole part of $\frac1t$. This is $1$ for each $t$ above $\frac12$, so for half of the line. It is $2$ between $\frac13$ and $\frac12$, which is a sixth of the line, and $3$ between $\frac14$ and $\frac13$, which is a twelfth.
 
-## The bank of Edmund & Sons
+![Figure 6. The line of the rests. Where the rest falls decides the next floor.](figs/06-en.svg)
 
-Towards eleven Edmund came. He was wearing the waistcoat with the wheel in it, and he looked worried.
+If the rest fell on each place equally often, there would be $50$ percent ones, $17$ percent twos and $8$ percent threes. This is true for the first floor. Further down the small rests become a little more frequent, because each rest comes from turning over another one, and the shares settle at $41.5$, $17.0$ and $9.3$ percent. Gauss knew this law and Kuzmin proved it. It holds for nearly every number: if one draws a number by lot, the chance is nothing that it breaks the law. The proof is not for our bench, but the count above shows the law at work.
 
-"I'm a bank now," he said. "Since Thursday. You bring me a coin, and after a year I give you two. For that, people hardly get up from their chairs. So I thought that I'd count more often. If I count after half a year, and then again with what's come to it, you get two and a quarter. Each month: 2.61. Each day: 2.71." He pulled a slip of paper out of his sleeve. "I was already painting the sign. RICH IN A YEAR. And then I counted at each blink of an eye. And do you know what comes out?"
+![Figure 7. A thousand floors of pi as bars, and the law of chance as dots.](figs/07-en.svg)
 
-On the slip it said 2.718281828.
+"Nearly every" does not mean every. For $\sqrt2$ there are only twos, and $e$ has two thirds ones. And $\pi$? For a thousand floors it obeys, and nobody who counted further has reported anything else. That it does so for ever is seen and not proved.
 
-"It doesn't go any further," said Edmund. "It simply stops growing. I've tried everything."
+## The road so far
 
-"I know that one," said Oliver. "That's e. It's on my button."
+![Figure 8. From two cards to a map of all towers.](figs/08-en.svg)
 
-They set it on the machine, and the apprentice turned. Two. One. Two. One, one. Four. One, one. Six.
+Urradom drew a map of all towers on the back of the two cards.
 
-Oliver had stopped chewing. He pushed himself in front of the ribbon. *2; 1, 2, 1, 1, 4, 1, 1, 6.*
+| The tower | The number | An example |
+|---|---|---|
+| ends | a fraction | $\frac{100}{23}=[4;2,1,7]$ |
+| repeats | solves an equation with squares | $\sqrt{14}=[3;\overline{1,2,1,6}]$ |
+| has a law and does not repeat | neither of the two | $e=[2;1,2,1,1,4,1,\dots]$ |
+| shows no law | neither of the two, and more is not known | $\pi=[3;7,15,1,292,\dots]$ |
 
-"Stop!" he shouted. "Don't turn! I know what's coming."
+The first two lines are complete: we know exactly which numbers belong there. Between the last two there is no proper fence, only the edge of what people have found out.
 
-Look at the ribbon, too, and cover the next line with your hand. What are the next three floors?
+::: {.verse}
+**Two Guests**
 
-"One," said Oliver. "Then another one. And then *eight*."
-
-The apprentice turned. *Ping*. One. *Ping*. One. And then the crank went round, two, three, four, and the whole queue counted, and at eight it said *ping*, and somebody threw a hat into the air.
-
-"One, one, ten," said Oliver. "One, one, twelve. I can do that until tomorrow. I don't need a machine at all!"
-
-## The paper runs out
-
-The machine said one. It said one again. And then it said three.
-
-It was so quiet that one could hear the clock.
-
-"*Three*," said the baker.
-
-Oliver looked at the ribbon and then at the machine. His ears grew red. But he did not take the ten back. He took Edmund's slip instead, and turned it over, and there was nothing on the back.
-
-"The number isn't wrong," he said slowly. "The *paper* is. You've stopped after the ninth digit. From there on the machine doesn't get e at all, but a number that only begins in the same way."
-
-"I had no more room," said Edmund.
-
-"Then we'll do it the other way round," said Alice. She had the pencil out already. She wrote down Oliver's floors as far as the twelve and one more, though nobody had measured them. Then she calculated from the top, the last two each time, as on Tuesday. At the end there stood one large fraction, and round it all the ones that she had crossed out.
-
-$$\frac{14{,}665{,}106}{5{,}394{,}991}=2.7182818284590\dots$$
-
-"That's four digits more than there are on the slip," she said. "Are they right?"
-
-The professor took his notebook out of his coat and turned a few pages. "Four, five, nine, nought," he read out. "They are right."
-
-Now even Urradom took the magnifying glass off her forehead. A boy had written down a few small numbers because he liked how they went on. And they knew more about Edmund's money than Edmund did.
-
-![Figure 2. The first floors of e. Two ones, and between them a step that grows by two each time.](figs/2-e.svg)
-
-"And how do you know that it goes on like that for ever?" asked the professor.
-
-"One can see it," said Oliver.
-
-"Yes," said the professor. "One can see it." He put the notebook away, and he said nothing more. But he looked as if he had wanted to hear something else.
-
-## The famous guest
-
-On the gate there was a second line, in red: AT FOUR O'CLOCK, THE FAMOUS GUEST.
-
-By a quarter to four Oliver was famous himself. He had guessed the root of 2 after three floors, and the root of 61 he could sing. He was standing on the bucket. "Anybody can do it," he said. "You look at the first floors, and then you see what it wants. I bet I can do it with every number. If I'm wrong, I'll wash up all the lemonade glasses."
-
-"All of them?" asked the apprentice. There were a great many.
-
-At four a cooper came through the gate, pushing a hoop with one hand and a pram with the other. In the pram lay a roll of paper, and people took off their hats. They knew it from school. It sits in every hoop and in every plate and in every wheel, and it says how often the width goes round the rim. On the roll it said 3.14159265, and then it went on for a long time.
-
-"Forty digits," said the cooper proudly. "This paper won't run out so soon."
-
-Three. *Ping*. Seven. *Ping*. Fifteen. *Ping*.
-
-"Twice, and one more!" shouted Oliver. "Three, seven, fifteen, thirty-one!"
-
-One. *Ping*.
-
-"That was... that was on the way," said Oliver. "It wants to start slowly. Go on."
-
-The apprentice turned. Ten. Twenty. The queue counted with him. At thirty-one Oliver held his breath, and at thirty-two he let it out again. At fifty the apprentice changed his arm. At a hundred, people began to go and get sausages. At two hundred some came back for a second one. The cat had fallen asleep on the pram.
-
-At two hundred and ninety-two it said *ping*.
-
-"I'd have got there," said Oliver, but not very loudly.
-
-"Look at what's left over," said Urradom. She was bending over the machine, with the glass right in front of her eye. "Hardly anything. If the next strip fits in two hundred and ninety-two times, then it's so thin that you could have forgotten it." She was already working down the floors before it, on her apron. Three. 22 over 7. 333 over 106. 355 over 113. "A hoop a kilometre wide, and I'm out by a quarter of a millimetre. *That's* a pair! I'm keeping that."
-
-But nobody was listening, because the machine was going on. One. One. One. Two. One. Three. One.
-
-Oliver looked at the ribbon. He pushed his hair out of his face. *1, 2, 1, 3, 1.* Something ran down his back, warm and quick. There it was. It had only been hiding.
-
-What would you bet?
-
-"Four!" he called. "Now comes four! One, two, one, three, one, *four*! It counts!"
-
-The crank went round. One, said the queue. Two. Three. Four.
-
-It did not say *ping*.
-
-Five. Six. The apprentice looked at Oliver, and he turned as slowly as he could, but that did not help. At fourteen the little bell rang.
-
-![Figure 3. The first floors of pi. The strip of the 292 goes out of the picture at the top. After the 1, 2, 1, 3, 1 comes no four.](figs/3-pi.svg)
-
-## Just like anybody else
-
-Oliver got down from the bucket.
-
-"What was it?" he asked the professor. "What does it do?"
-
-"I don't know," said the professor.
-
-"But somebody knows."
-
-"No," said the professor. "They have been looking for more than two hundred years. They have worked out so many floors that everybody on earth could have about eighty of them. Nobody has ever seen a pattern there. Nobody has shown that there is none, either."
-
-Oliver sat for a while. It is one thing to lose against somebody who knows better. This was another thing. There was nobody on the other side at all.
-
-"And I'd have sworn to that four," he said. "It looked just as right as the eight. Exactly the same." He turned to the professor. "That's what you wanted to hear this morning, isn't it? With e I didn't know it, either. I only saw it."
-
-"Someone found a reason for that one later on," said the professor. "His name was Euler. Before that it was a very good guess."
-
-Alice had gone to the wall with the chalk strokes. The apprentice had counted all day, four hundred floors in all, and among them were 163 ones, 71 twos and 38 threes. "That's four ones in ten floors," she said. "Two twos, nearly. One three. And now look at the guest." She held the ribbon of pi against the wall. The ones, the twos. She laid it beside the woman's height and the baker's cake. "It isn't special at all. It looks like anybody."
-
-"That's a pity," said the cooper.
-
-"I don't think so," said Alice. "Everybody takes their hat off to it. And then it queues up here like us."
-
-::: {.play #guest-tower}
-![](figs/play-still.svg)
-
-**What comes next?** Invite a guest, look at the floors, set your guess and turn the crank. With which guests can you be right each time? And how often are you right with pi, if you always say one? On paper: let somebody read out the ribbon of pi, floor by floor, and write down your guess first. 3; 7, 15, 1, 292, 1, 1, 1, 2, 1, 3, 1, 14, 2, 1, 1, 2, 2, 2, 2, 1, 84.
+| The first one climbed a tidy stair,
+|     With two, four, six along the way.
+| No one has seen the end up there,
+|     But what comes next we all can say.
+|
+| The second rolled from door to door.
+|     We wrote his floors down, big and small.
+| We wrote a billion, then some more,
+|     And know no rule for them at all.
 :::
+
+At the door the thin guest had to duck. He had fitted through it when he came. The round one was already far down the lane. Oliver ate the last biscuit, and Urradom gave the children a whole drawer full of paper, scissors and string. Everything that had been measured in this workshop, she said, had been measured by her. What can one find out about towers at one's own table?
 
 ## The mathematical secret
 
-The number $e$ has a pattern that never ends:
+> **Theorem 1 (Euler).** $e=[2;1,2,1,1,4,1,1,6,1,\dots]$, that is, $a_0=2$ and for each $k\ge1$
+>
+> $$a_{3k-2}=1,\quad a_{3k-1}=2k,\quad a_{3k}=1.$$
+>
+> So $e$ is irrational and no quadratic irrational.
+>
+> **Theorem 2 (Lambert).** If $x\ne0$ is rational, then $\tan x$ is irrational. Since $\tan\frac\pi4=1$, the number $\pi$ is irrational.
+>
+> **Theorem 3 (Gauss, Kuzmin).** Let $x$ be drawn at random from the interval between $0$ and $1$. The probability that $a_n=k$ tends, as $n$ grows, to
+>
+> $$\log_2\left(1+\frac1{k(k+2)}\right).$$
+>
+> **Certain floors.** If two numbers have the same first floors $a_0,\dots,a_n$, then each number between them has these floors too.
 
-$$e=[2;\,1,2,1,\,1,4,1,\,1,6,1,\,1,8,1,\dots]$$
+An irrational number is one that is no fraction, and a quadratic irrational is an irrational number that solves an equation $Ax^2+Bx+C=0$ with whole numbers, not all $0$. The sign $\tan x$ is the slope of a road whose arc is $x$. The sign $\log_2 z$ asks which power of $2$ gives $z$. For $k=1,2,3$ the law gives $0.415$, $0.170$ and $0.093$. In all three theorems we have shown what follows from them, and not proved them.
 
-Euler found it, and he found the reason, too. With it one gets two answers for nothing. The tower has no last floor, so $e$ is not a fraction. And it does not repeat, because the even numbers grow. So by yesterday's theorem $e$ does not solve any quadratic equation with whole coefficients.
+## Alice's notebook
 
-The tower of $\pi$ has no last floor, either, because $\pi$ is not a fraction. But no rule for its floors is known:
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| A law without repetition | The stairs of $e$: $2,4,6,8$ between ones | To see that $e$ is no fraction and no root |
+| Certain floors | Measure both ends of the card | To know which floors to believe |
+| A beginning proves nothing | $3,7,15,1$ and then three different ways | To be careful with a guess |
+| Lambert's road | The slope $1$ and the arc $\frac\pi4$ | To know that $\pi$ is no fraction |
+| The shares | Half of the line belongs to the $1$ | To know what an ordinary tower looks like |
+| The map | Ends, repeats, or neither | To place each number that one meets |
 
-$$\pi=[3;\,7,15,1,292,1,1,1,2,1,3,1,14,\dots]$$
+## Think about it
 
-One can use it all the same. **If a large floor comes, stop just before it.** A convergent is wrong by less than 1 over its own denominator times the next one, and after a large floor the next denominator is huge:
+1. A card says $2.718$. Which floors of $e$ are certain, if the guest lies between $2.718$ and $2.719$? (The two ends are $[2;1,2,1,1,4,1,12]$ and $[2;1,2,1,1,3,1,\dots]$.)
+2. Make up a tower that has a law, does not end and does not repeat. What do you know about its number at once?
+3. In the tower of a number, somebody has counted $1$ on every floor for a billion floors. Is it the golden number $[1;1,1,1,\dots]$?
 
-$$\left|\pi-\frac{355}{113}\right|<\frac1{113\cdot33{,}102}$$
-
-And what does the tower of a number look like that somebody has picked at random? A floor is a 1 when the remainder is longer than half of the strip. One would think that this happens half of the time. But short remainders come a little more often than long ones. Gauss found out how much. On floor $n$, far enough down, the number $k$ comes with the probability
-
-$$\log_2\left(1+\frac1{k(k+2)}\right)$$
-
-| Floor | 1 | 2 | 3 | 4 | 5 or more |
-|---|---|---|---|---|---|
-| Out of 1,000, by this law | 415 | 170 | 93 | 59 | 263 |
-| The first 1,000 of $\pi$ | 413 | 178 | 82 | 65 | 262 |
-
-Kuzmin proved the law in 1928. It holds for almost all numbers. It does not hold for $e$, and not for the roots of yesterday. For $\pi$ it looks as if it holds. Nobody can prove it.
-
-![Figure 4. Brass: how often each floor comes for a number picked at random. Red: how often it comes among the first thousand floors of pi.](figs/4-law.svg)
-
-## Try it at home: towers from telephone numbers
-
-You need a calculator with the button $\frac1x$, and the last eight digits of a few telephone numbers. Put a nought and a point in front of the digits. Now press $\frac1x$. Write down what stands before the point and take it away. Press $\frac1x$ again. Do this five times for each number and then stop, because after that the calculator is working with rounding errors. With ten telephone numbers you have fifty floors. How many of them are ones? About twenty would be right.
-
-## Puzzles
-
-1. Read the tower of $e$ from the top as far as the 4. Which fractions do you get? Which is the best pair of wheels for Edmund, if no wheel may have more than 130 teeth?
-2. The 113 fits into Urradom's box, but the 355 does not. She still builds the pair, with two more small wheels. How?
-3. A guest brings the tower $[2;1,2,3,4,5,6,\dots]$, and he promises that it always goes on like this. Is his number a fraction? Can it be the solution of a quadratic equation with whole coefficients?
-
-::: answers
-**1.** 2, 3, $\frac83$, $\frac{11}4$, $\frac{19}7$, $\frac{87}{32}$. The next one is $\frac{106}{39}$, then comes $\frac{193}{71}$, and that is too large. So 106 and 39, and this is wrong by three ten-thousandths. **2.** $355=5\cdot71$. A wheel with 71 teeth turns one with 113, and in front of it there are two small ones, 50 and 10, which make everything five times as fast. **3.** Neither. The tower does not end, so the number is not a fraction. And it does not repeat, because no floor comes twice after the third one.
+::: {.answers}
+**Answers.** 1. The first five, $2,1,2,1,1$. On the next floor one end has a $4$ and the other a $3$. 2. For example $[0;1,2,3,4,5,\dots]$. It is no fraction, because the tower does not end, and it solves no equation with squares and whole numbers, because it does not repeat. 3. One cannot know. On the next floor there may be a $2$. One only knows that the number is extremely close to the golden number.
 :::
 
-## Where the story is not quite true
+## History notes
 
-A strip of brass that fits in 292 times cannot be cut by any workshop. The machine in the yard would have to work with the digits, and not with metal. For the fourteen after the 1, 2, 1, 3, 1 one needs fifteen digits of pi after the point. In real life the visitors would also have spoiled the apprentice's list a little: shoe sizes and birthdays have short towers, and their last floor is never a one. The law of Gauss speaks of numbers that somebody has drawn out of all numbers between 0 and 1, and nobody brings such a number in a pram.
+**The tailor's son and the circle.** Johann Heinrich Lambert was the son of a tailor in Mulhouse and had to leave school at twelve to help with the sewing. In the evenings he taught himself the sciences. In $1768$ he presented a paper to the Academy in Berlin in which he showed that neither $e^x$ nor $\tan x$ is a fraction if $x$ is a fraction other than $0$. Euler had already shown in $1737$ that $e$ is no fraction. Lambert's paper gave the first strict proof for $\pi$. The tower of the round guest has had no bottom since then.
 
-## On the landing
+*Source: J. J. O'Connor and E. F. Robertson, "Johann Heinrich Lambert", MacTutor History of Mathematics Archive.*
 
-At six the third bell rang, and then the fourth. Oliver washed glasses. There were eighty-four. He did not know that this is a floor of the famous guest as well.
+**A letter about chance.** On January $30$, $1812$, Gauss wrote to Laplace about the floors of a number drawn by chance. He could show by a simple argument, he said, which shares they come to in the end. But he could not describe how fast they get there. The first published study of this question came from the mathematician Kuzmin in $1928$, more than a century later. The records for $\pi$ are younger: a table by Gosper appeared in $1977$, and in November $2025$ M. Frank reported $653.52$ billion floors. The largest among them is $845\,188\,380\,288$. A law of chance allows such giants, only they must be rare.
 
-Nobody went home. They sat on the steps, round the well and on the wall, and looked up at the clock. It had a new wheel for the bit, it had its old ones for the chimes, and tonight it had to show what it could do.
-
-Soon after ten there was a stroke. It did not come from above.
-
-It came up through the stones, deep and slow. The clean glasses trembled on the wall. One. Two. Three. The people counted, and only their lips moved. After the sixth it was quiet. Alice opened her notebook. 1, 1, 4, 1, 8 and 8 stood there. She wrote a 6 beside them. Oliver looked over her shoulder with the dishcloth in his hand, and he opened his mouth. Then he shut it again.
-
-"Well?" asked Alice.
-
-"I'm not saying anything today," said Oliver.
-
-At midnight the clock cleared its throat. The professor held his watch to the lamp. *Twelve*, said the clock, stroke by stroke, and the watch said twelve, too. Urradom did not cheer. She took the magnifying glass off, rubbed her eyes with her sleeve and put it on again the wrong way round.
-
-The apprentice went to clear up the guest book. Under it lay a letter. It must have been there since noon. The envelope was white, and all round it ran a narrow black edge.
-
-It was from a notary on the eighth hill. She had dictated it, and somebody had written down every word that she said.
-
-*To the gear cutter, comma. Is the order still open, question mark. Whoever has the sketch is to come on Monday, comma, to the pear tree, comma, because of the sixty-one fields. It is about his will. Full stop.*
-
-Nobody said anything for a long time. On the hill opposite there was no light.
-
-"He said there was no hurry," said Urradom.
-
-Alice felt for the sketch. She had not folded it.
-
-![Figure 5. Midnight on the seventh hill. The clock strikes twelve at twelve, and under the guest book lay a letter.](figs/5-midnight.svg)
-
-::: verse
-| Two ones and a two, and two ones and a four,
-| you know who is coming, you open the door.
-| Two ones and a six: so you stand there and wait,
-| and right on the minute comes in number eight.
-| But he in the hoop has his hat on his nose.
-| He comes when he wants to. He comes as he goes.
-| A one and a two and a one and a three.
-| And what will be next? Turn the handle and see.
-:::
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Who was that? · The son of a tailor**
-
-Johann Heinrich Lambert was the son of a tailor in Mulhouse. When he was twelve he had to leave school and help his father. What he knew later he had mostly taught himself. In 1764 he came to Berlin, but King Frederick II did not want to have him in the Academy at first. He was too strange for the king, and so were his clothes. In a paper of 1768 Lambert was the first to prove that $\pi$ is not a fraction. He did it with a tower without an end, for the tangent. In those years the Academy lived on something that Edmund would have liked: it had the privilege of selling calendars.
-
-*Source: MacTutor History of Mathematics, "Johann Heinrich Lambert".*
-:::
-
-::: card
-**At work today · 653 billion floors**
-
-People still turn the crank for $\pi$. In 1977 Bill Gosper worked out many floors of its tower with a computer. In April 2021 S. Fahad had thirty billion. On 1 November 2025 M. Frank came to 653,520,000,000 floors. The largest of them is 845,188,380,288. If a machine laid a strip a thousand times in each second, it would need more than twenty-six years for this one floor. One looks at the ones and twos, too, and at certain averages of the floors. They seem to come out as they do for numbers picked at random. This has not been proved, and no pattern has been found.
-
-*Source: E. W. Weisstein, "Pi Continued Fraction", Wolfram MathWorld.*
-:::
-
-::: links
-**Next tale:** 8.1, *One Square Metre Too Many*, where a notary under a green umbrella reads out a will.
-
-**Look back:** T1 7.2, *The Tower Read from the Top*, for Alice's way to calculate, T1 7.4, *The Best Wheel in the Box*, for the reason why such pairs are the best, and T1 7.5, *The Pattern in the Roots*, for the towers that come back.
-
-**A postcard from the station N16** (Ergodic Theory): *"Dear Oliver, our wanderer goes from floor to floor and has no plan. But we know how much of his time he spends on each. Guess one. You will be right four times out of ten. Edmund & Sons, In the Long Run Branch."*
-
-**In the Math3 Handbook:** T1, section 7.6, proposition `prop:cfr-gauss-kuzmin`, and T1, section 7.4, theorem `thm:cfr-best-approximation`.
-:::
+*Source: E. W. Weisstein, "Gauss-Kuzmin Distribution" and "Pi Continued Fraction", MathWorld.*
