@@ -164,7 +164,7 @@ def draw(lang, t, num):
     for v in (14, 16, 18, 20, 22, 24):
         s.text(46, p(0, v)[1] + 5, str(v), at='end', size=14, bold=v == 20)
     sides(s, p, range(1, 21), True)
-    for a, b in zip(range(1, 20), range(2, 21)):
+    for a, b in zip(range(1, 20), range(2, 21), strict=True):
         s.line(*p(a, mail(a)), *p(b, mail(b)), BLUE, 1.6)
     for n in range(1, 21):
         s.dot(*p(n, mail(n)), BLUE, 5)
