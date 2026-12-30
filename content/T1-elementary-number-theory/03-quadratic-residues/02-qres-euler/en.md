@@ -1,233 +1,183 @@
 ---
 title: A Test Before the Rain
+form: 2
+quote: "Ten calls a day, and none of them for the goats."
+by: "The doctor in the valley"
 ---
 
-::: sofar
-**The story so far.** In the Bell Hills there is a cave that hears only numbers. You call one, the cave multiplies it by itself, and what is left on the dial opens the gate with that number. The goatherd Gunnakarr has called himself hoarse, and sixteen of his goats are still inside. On Saturday the water comes. In the round hall half of the gates can never open, because a call and its mirror have the same echo. Now it is Tuesday, day 16, and they are standing in a long gallery with eighteen gates. In front of the second one the ground is trampled flat.
+The doctor had to unwind the scarf first. That took a quarter of an hour, and then he looked into Gunnakarr's throat and wrote on a piece of paper: ten calls a day, not one more. Gunnakarr put the paper into his hat and climbed back to the cave.
+
+There, in the hall of 101, stood the goats in front of gate 5, and above the hill stood a cloud. We know the rule of this cave: the hall squares the number that you call, and the echo is the remainder after division by $101$. If the echo is $5$, gate 5 opens. If no number has the echo $5$, the gate stays shut for ever, and then the goats must go down to the village now, before the rain. But fifty numbers may have to be tried, and the doctor allows ten. How can one find out if a gate ever opens, without finding its caller?
+
+![Figure 1. The goats wait in front of gate 5 in the hall of 101. The cloud does not.](figs/01-en.svg)
+
+::: {.verse}
+**What the Doctor Wrote**
+
+| The doctor looked into his throat with a light
+| And followed the scarf to its end.
+| "Ten calls in a day, and not one in the night,
+| And a spoonful of honey, my friend."
+|
+| "But sir, there are fifty to call for one gate!"
+| "Then call for five days," said the man.
+| "The cloud," said a goat, "is not going to wait."
+| So somebody needed a plan.
 :::
 
-"It's this one," said Oliver.
+## Half of a round
 
-He was standing in front of gate 2, and he was right about the tracks. There were so many that they lay on top of each other. In front of most of the other gates there was only dust. In front of gate 5 a single line of small hooves went up to the stone, and there it ended.
+Alice took a small hall to think with, the hall of 11. Its gates run from 1 to 10. An old fact helps here. If one multiplies by the same number $a$ again and again modulo a prime $p$, then after $p-1$ steps one is back at $1$. This is **Fermat's little theorem**: if the prime $p$ does not divide $a$, then $a^{p-1}\equiv1\pmod p$. (The sign $\equiv$ together with the words $\pmod p$ says that both sides leave the same remainder when they are divided by $p$.) We borrow this theorem, and its proof is not told here. In the hall of 11 that means ten steps.
 
-"Where many go in," said Oliver, "there must be something inside."
+Where is it after five steps, halfway? Take $3$. The power $3^5$ is $243=22\cdot11+1$, and so $3$ is at $1$ already. Take $2$. The power $2^5$ is $32=2\cdot11+10$, and so $2$ is at $10$. Alice worked out all ten.
 
-Gunnakarr put his mouth to his ear. In this gallery, he whispered, it was not as in the round hall. It was so long that one got no answer, only a mumble. Here each gate had an ear of its own. A call at a gate opened *this* gate, or it opened nothing.
+| Gate $a$ | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| $a^5$ modulo 11 | 1 | 10 | 1 | 1 | 1 | 10 | 10 | 10 | 1 | 10 |
+| Does it open? | yes | no | yes | yes | yes | no | no | no | yes | no |
 
-"And when it rains, it hears nothing at all. The whole hill hums then." He bent his left knee and listened to it. "Four o'clock."
+![Figure 2. The powers of 3 and of 2 modulo 11. After ten steps both are at 1. After five steps one is at 1 and the other is at 10.](figs/02-en.svg)
 
-It was a little after one.
+Oliver looked at the second row and expected a trick. Why only $1$ and $10$? A power might stop anywhere. But let us call the halfway number $y$. Its square is $a^{10}$, and that is $1$. So $y$ is a caller of gate 1, and gate 1 has exactly two callers, $1$ and its mirror image $10$. On a dial with $11$ places $10$ stands where $-1$ stands. So halfway there are only two stops: $1$ and $-1$.
 
-"Nine calls," said Oliver. "Ten is only nine from the other side, we've had that. So I need nine at most, and with a bit of luck two." He put a lozenge into each cheek. "*One!*"
+And the two rows agree in each of the ten places. Where the gate opens stands $1$, and where it does not stands $10$, that is $-1$. This is the test that we need: **raise the number of the gate to half of the round and see where it stops**. It is called **Euler's criterion**.
 
-## A very popular gate
+## Why the test cannot be wrong
 
-The gallery mumbled. Gate 2 stood where it had always stood.
+Ten places that agree are a good reason to ask why. They are not yet a proof, for the next hall could behave otherwise.
 
-"*Two!* ... *Three!*"
+The first half of the reason is short. Suppose that gate $a$ opens, and call its caller $b$. Then $a\equiv b^2$, and
 
-Euclid had found the only dry place, on top of the professor's bag. Alice wanted to say something, but one could not say anything between two calls. After four Oliver took his scarf off. After six he put it on again. At seven his voice jumped up and did not come down any more. "*Eight*," he squeaked, and the gate did not think of it. For the ninth call he held on to the wall. What came out was not a number. It was more like air with a corner in it.
+$$a^5\equiv(b^2)^5=b^{10}\equiv1\pmod{11}.$$
 
-![Figure 1. The most popular gate in the gallery. Oliver has called nine times, and now his voice is gone.](figs/1-gate-two.svg)
+One step of $a$ is as long as two steps of $b$, because $a$ is $b^2$. So the caller has gone the whole round when the gate has gone half of it, and each open gate stops at $1$.
 
-Oliver opened and closed his mouth. He pointed at the tracks. He pointed at the gate, and then with both arms at the whole mountain.
+But this does not yet help the goats. A shut gate might stop at $1$ too, by accident, and we would wait in the rain for nobody. Here we need a second fact about primes: modulo a prime, an equation of degree $5$ has at most $5$ solutions. (The degree is the highest power of the unknown in the equation. For degree $2$ we saw it in the last tale: no gate has more than two callers. The fact for all degrees is borrowed, and its proof is not told here.) Think of the equation $x^5\equiv1\pmod{11}$ as a bench with five seats. The hall has five open gates, and each of them stops at $1$. So $1$, $3$, $4$, $5$ and $9$ sit down, and the bench is full. The shut gates $2$, $6$, $7$, $8$ and $10$ find no seat. They cannot stop at $1$, and the only other stop is $-1$.
 
-"There are so many," said Alice slowly, "because they all *stood* here."
+![Figure 3. The bench of the equation x⁵ ≡ 1 modulo 11. The five open gates fill it.](figs/03-en.svg)
 
-He looked at her.
+In the hall $p$ each number changes, and the steps stay. The round has $p-1$ steps, and halfway is $\frac{p-1}{2}$. The bench has $\frac{p-1}{2}$ seats. And in the last tale we counted the open gates: exactly half, $\frac{p-1}{2}$. It fits to the last seat, in each hall whose size is an odd prime.
 
-"If a goat gets in, there's one line, and it ends at the stone. If it doesn't get in, it goes up and down, and bleats, and waits for the next one. The longest queue is in front of the shop that's shut."
+## The rain test
 
-It was not nice to say this to somebody who could not answer. She noticed it herself, and gave him her last lozenge.
+Now the hall of 101. Half of the round is $50$, and we need $5^{50}$. That looks like fifty multiplications. But look what the cave does with a call: it squares it and gives back the remainder. So the cave does the squaring for us, and with squares one gets to $50$ in a few steps. Gunnakarr called $5$, and the echo was $25$. He called $25$, and the echo was $19$. He called each echo back into the cave:
 
-"By the way, I could have told you before," she said after a while. "I only needed a pencil. One, four, nine, sixteen, six, seventeen, eleven, seven, five. Those are the nine squares, and there isn't a 2 among them. It took me as long as you needed for *three*."
+| Call | 5 | 25 | 19 | 58 | 31 |
+|---|---|---|---|---|---|
+| Echo | 25 | 19 | 58 | 31 | 52 |
+| This is | $5^2$ | $5^4$ | $5^8$ | $5^{16}$ | $5^{32}$ |
 
-Oliver took the pencil out of her hand. He wrote on the wall, in large letters: *WHY DIDN'T YOU SAY SO?*
+After five calls he had $5^{32}$. Now $50$ must be put together from the exponents $1$, $2$, $4$, $8$, $16$ and $32$. This works for every number: take away the largest one that fits, and go on with the rest. From $50$ take $32$, from $18$ take $16$, and $2$ is left. So $50=32+16+2$, and Alice multiplied three of the echoes with a pencil and threw away the hundred-and-ones:
 
-"You were so loud," said Alice.
+$$5^{50}=5^{32}\cdot5^{16}\cdot5^2\equiv52\cdot31\cdot25\equiv97\cdot25\equiv1\pmod{101}.$$
 
-The professor held the lamp up to the ceiling, where the rope ran along above the first gate. "Nine lines are soon written," he said. "I once knew a hall with a thousand gates. That's five hundred lines, and then somebody asks you about the next hall." He looked kindly at the wall. "It would be good to ask a gate itself. Quietly."
+Halfway, the $5$ stands at $1$. The gate opens for somebody. The goats could stay.
 
-## Six beats
+![Figure 4. Five calls make the powers of 5 with the exponents 2, 4, 8, 16 and 32. The three full boxes give the power with the exponent 50.](figs/04-en.svg)
 
-Oliver sat down on the ground and was silent. He had never been silent for so long, and it was a new country. One hears things there. He heard a drop. He heard that Gunnakarr's knee creaked. And then he heard that there was a tune in his head, and that it had been there since last week. It was the roll of the organ man. It had six beats, and then it began again.
+This way of making a high power is called **repeated squaring**. With each call the exponent doubles, and so a hall that is a thousand times larger costs only about ten calls more.
 
-He took off his cap and looked into the lining. There was not only the way of the Two. Below it he had written who has a chair at beat six. *1, 4, 3, 12, 9, 10.* These six dancers are at home when the tune is over, if everybody goes on dancing and nobody bows.
+| Size of the hall | Numbers to try at most | Calls for the test | Multiplications with a pencil |
+|---|---|---|---|
+| 11 | 5 | 2 | 1 |
+| 101 | 50 | 5 | 2 |
+| 1 000 003 | 500 001 | 18 | 7 |
 
-He read it a second time. Then he crept on his knees to Alice's notebook, turned back one page and put his finger on Monday.
+For a hall whose size has a hundred digits the test needs at most 331 calls. That is 34 days under the doctor's rule, and to try half of the numbers would take longer than there have been doctors.
 
-*Gates that open: 1, 3, 4, 9, 10, 12.*
+What does the test not tell? It does not tell who the caller is. The goats knew that somebody could open gate 5, and it began to rain, and nobody knew the number. Oliver has a healthy throat. He started at $1$ and was hoarse at $45$, because $45^2=2025=20\cdot101+5$. Then gate 5 opened, and the rain stopped.
 
-He held the cap beside it. They were the same six.
+## A small sign on each gate
 
-"That's chance," said Alice. Then she said nothing more, because Oliver had put a hand over her mouth. He needed quiet.
+Gunnakarr did not want to test the same gate two times, so he asked for signs. For an odd prime $p$ write
 
-Before you read on, look for it yourself. The round of thirteen has twelve steps, and the tune has six beats. This gallery is counted by nineteen, and a round has eighteen steps. How many beats must a tune have here? And where is the 2 when it is over?
+$$\left(\frac{a}{p}\right)=\begin{cases}1&\text{if gate }a\text{ opens},\\-1&\text{if it stays shut},\\0&\text{if }p\text{ divides }a.\end{cases}$$
 
-Oliver whistled. He could still do that, if he did it carefully. He put nineteen pebbles in a circle and put the lozenge paper on the 2, and with each beat he took it times two and threw away nineteens. Two, four, eight, sixteen, thirteen, seven, fourteen, nine, eighteen. That made nine beats, half of the round, and the tune was over.
+This is the **Legendre symbol**. It looks like a fraction, but it is not one. Nothing is divided here, and one may not reduce it or turn it over. It is a question with a prime below and the number of a gate above, and the answer is $1$, $-1$ or $0$.
 
-The paper lay on 18. It had not come home. It was next door.
+![Figure 5. The signs of the hall of 11. The number 0 has no gate, and its sign is 0.](figs/05-en.svg)
 
-He took the 5. Five, six, eleven, seventeen, nine, seven, sixteen, four. And one.
-
-![Figure 2. Nine beats, half of the round. The 5 is home when the tune is over, and the 2 is only next door.](figs/2-half-time.svg)
-
-He wrote under his question on the wall: *HALF THE ROUND. HOME = OPEN. NEXT DOOR = NEVER.* And because he was Oliver, he wrote below it: *COSTS NO VOICE.*
-
-## Why half is enough
-
-"For thirteen it's right," said Alice. "But why should it be right *here?*"
-
-Oliver shrugged his shoulders. Then he pointed at her, as one points at the person whose turn it is.
-
-She walked up and down in front of the gates. Her lips moved. "A gate that opens is a call times itself," she said. "Say that somebody has called $x$. Then each step of the gate is *two* steps of the call. If the gate goes nine beats, the call has gone eighteen. That's a whole round! And after a whole round everybody is home, always, on each prime dial." She stopped. "So a gate that opens *must* be home at half time. It can't do anything else."
-
-Oliver nodded. Then he held up nine fingers, and with the other hand he pointed at the gates that never open. *And those? Couldn't one of them be home too?*
-
-"The chairs!" said Alice.
-
-It was almost a shout, and the gallery mumbled at once. She put her hand on her mouth and went on more quietly. "Whoever is home at beat nine needs a chair at beat nine. On a prime dial there are at most nine of them. Never more guests than chairs! And the nine gates that open are all sitting there already. It's full. So the others have to stay outside."
-
-"But why do they all stand on the same doorstep?" asked the professor.
-
-She had to think about that longer. She pushed the lozenge paper to and fro between the 18 and the 1. "Because after another nine beats they're home," she said at last. "The place at half time, times itself, is one. And who's one, times himself? We had that yesterday! A call and its mirror. The 1 and the 18. There are only these two places. If you're not at home, you're next door."
-
-![Figure 3. There are nine chairs at beat nine, and nine gates that open sit on them. The other nine stand next door.](figs/3-chairs.svg)
-
-Gunnakarr had listened with his mouth open. He looked at the many tracks in front of gate 2. One could see that he was thinking of all the evenings on which he had stood here himself. "Nobody ever told the *goats*," he whispered.
-
-::: {.play #half-time}
-![](figs/play-still.svg)
-
-**When the tune is over.** Choose a gallery and a gate. Say first what you think: does it open, or will it never open? Then let the tune play, beat by beat, and see who comes home at half time. On paper, take the gallery of eleven, where the tune has five beats, and test gate 3 and gate 2.
-:::
-
-## The ninth line
-
-They stood in front of gate 5. The single track led up to the stone. It was twenty minutes to four.
-
-"It opens," said Alice. "That's certain now. But the test doesn't tell us the *call*. It's like a letter that says, you've won something, and it doesn't say what." She turned to a new page. "So I do it with the pencil. We've got only my voice, and I'd like to use it once."
-
-She could not find the old page at first, and then it was wet, and one could read only the beginning of it. So she did the sums again. One is 1. Two is 4. Three is 9. Four is 16. Five times five, 6. Six times six, 17. At eleven for the seven a drop fell on the paper. The eight gave 7. She read the line from the beginning, and then she read it again.
-
-"There's no 5," she said.
-
-Above them it began. It sounded as if somebody far away was moving a cupboard. Then the whole hill hummed.
-
-"It's too early!" whispered Gunnakarr. He looked at his knee as if it had lied to him.
-
-The next drop hit the lamp. It hissed, and it was dark. Alice had the pencil in her hand and could not see the paper. Eight lines, and none of them was a 5. Somebody who had only tried would have gone home now.
-
-"It opens," she said aloud in the dark, and it was not quite clear to whom. "It was home. So there *is* a call. And it isn't one, two, three, four, five, six, seven or eight." She drew a breath down to her boots. "Then it's the one that's left. *NINE!*"
-
-For a moment there was only the humming. Then something heavy moved in the dark, and warm air came out, and it smelled of goat.
-
-"The wedge!" croaked somebody. It was Oliver. It was the only word that he had left, and he used it at the right moment.
-
-![Figure 4. Twenty minutes to four. Alice has not worked out the ninth line. She has called it.](figs/4-nine.svg)
-
-They came out one behind the other, five of them, and looked as if they had been waiting for a bus. The first one walked past Alice, stopped in front of gate 2, and bleated.
-
-Later, when the lamp was burning again, Alice worked it out. Nine times nine is eighty-one. Four nineteens are seventy-six. There were five left.
-
-"I knew it," she said, and she went and sat down for a while.
-
-## The mathematical secret
-
-Let $p$ be an odd prime and $a$ a number that $p$ does not divide. The **Legendre symbol** writes the answer to "does gate $a$ open?" as a number:
-
-$$\left(\frac{a}{p}\right)=\begin{cases}1&\text{if }a\text{ is a quadratic residue,}\\-1&\text{if }a\text{ is a quadratic nonresidue.}\end{cases}$$
-
-If $p$ divides $a$, the symbol is 0. It looks like a fraction, but it is none. **Euler's criterion** is the test of the gallery:
-
-$$\left(\frac{a}{p}\right)\equiv a^{(p-1)/2}\pmod p.$$
-
-**Why?** Let $b=a^{(p-1)/2}$. Then $b^2=a^{p-1}\equiv 1$ by Fermat's little theorem, so $b\equiv 1$ or $b\equiv -1$. If $a\equiv x^2$, then $b\equiv x^{p-1}\equiv 1$. That makes $\frac{p-1}{2}$ residues, and all of them are roots of $x^{(p-1)/2}-1$. This polynomial has at most $\frac{p-1}{2}$ roots modulo $p$. So there is no room for a nonresidue, and for each nonresidue $b\equiv -1$.
-
-**Doubling instead of walking.** You do not need nine beats for the ninth power. With squares it goes $5^2\equiv 6$, $5^4\equiv 17$, $5^8\equiv 4$, and so $5^9\equiv 4\cdot 5=20\equiv 1$. That is four multiplications. For a prime with a hundred digits it is some hundreds, and nobody could write down the list of all the squares.
-
-**The product rule.** The power of a product is the product of the powers. So
+With the sign, the test is one line: $\left(\frac{a}{p}\right)\equiv a^{(p-1)/2}\pmod p$. And there is more in this line. The power of a product is the product of the powers, $(ab)^{(p-1)/2}=a^{(p-1)/2}\cdot b^{(p-1)/2}$, and so
 
 $$\left(\frac{ab}{p}\right)=\left(\frac{a}{p}\right)\left(\frac{b}{p}\right).$$
 
-The test says *whether* there is a call. It does not say which one.
+In the last tale we needed half a page to see that shut times shut is open. Here it is only $(-1)\cdot(-1)=1$. And large numbers become small. Does gate 12 open in the hall of 13? Because $12=2\cdot2\cdot3$, the sign of $2$ comes two times. It is $-1$ here, but two times $-1$ gives $1$, and two times $1$ would give $1$ too. What stays is the sign of $3$, and $4^2=16$ has the echo $3$. So gate 12 opens.
 
-| Beat | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| The 5 on the dial of 19 | 5 | 6 | 11 | 17 | 9 | 7 | 16 | 4 | 1 |
-| The 2 on the dial of 19 | 2 | 4 | 8 | 16 | 13 | 7 | 14 | 9 | 18 |
+![Figure 6. Gate 12 in the hall of 13. The two signs of 2 make 1 together, and only the sign of 3 counts.](figs/06-en.svg)
 
-## Try it at home: only three answers
+So one does not need to know all gates. The signs of the primes and of $-1$ are enough, because each whole number except $0$ is made of them by multiplication.
 
-Ask somebody to think of a whole number and to take it times itself and times itself again. A phone may help. Now they divide by seven and keep what is left. There are seven possible remainders, but you will only ever hear 0, 1 or 6. If you hear 1, say, "In a hall of seven your number opens a gate." If you hear 6, shake your head sadly. Three is half of the round of seven, and so the cube is the test.
+## What if the size is no prime?
 
-## Puzzles
+Try the test in the hall of 15. Half of the round would be $7$, and $2^7=128=8\cdot15+8$. The number $2$ stops at $8$. That is neither $1$ nor $-1$, and in the hall of a prime no gate can stop there.
 
-1. Test gate 3 in the gallery of nineteen. Where is it after nine beats?
-2. Gate 5 opens and gate 2 never does. What about gate 10? You need no beat for it.
-3. Somebody makes the test in a hall of fifteen. Half of fourteen is seven, and after seven beats the 2 is on 8. It is not at home and not next door. What has one learned about the number fifteen?
+One can be annoyed about it, or one can turn it around. The test has just told us that $15$ is not a prime, and it did not look for a factor. For a number with hundreds of digits this is a great thing, for there nobody can try the factors one by one. Only the other direction is a trap. In the hall of 341 the number $2$ stops politely at $1$, and yet $341=11\cdot31$.
 
-::: answers
-**1.** Its way is 3, 9, 8, 5, 15, 7, 2, 6, 18. It is next door, so gate 3 never opens. **2.** Ten is two times five. Never times open is never. **3.** That fifteen is not a prime. In a hall of a prime there are only two places at half time. So the test has found out something without a single factor.
+![Figure 7. Halfway stops for 2. In the hall of 11 it stops at −1. In the hall of 15 it stops at 8, and this shows that 15 is no prime.](figs/07-en.svg)
+
+## The road so far
+
+![Figure 8. The steps of the tale.](figs/08-en.svg)
+
+::: {.verse}
+**Halfway**
+
+| Half of the round, and you stop at a door
+| That says one, or says minus one.
+| Five seats for five squares, and never one more:
+| They sit, and the seating is done.
+|
+| So all of the others walk on to the end,
+| Where minus one waits for them all.
+| One sign on each gate is enough now, my friend,
+| And nobody calls through the hall.
+|
+| Square it, and square it, and halfway you know
+| If somebody ever will come.
+| But who it will be, and which number will go?
+| On that the good test will stay mum.
 :::
 
-## Where the story is not quite true
+Each new hall still needs its own test. But there are two gates that Gunnakarr asks about in every hall. One is the last gate, because behind it there is grass. The other is gate 2, because the goats like the number. Is there an answer for all halls at once?
 
-In a real cave, rain does make noise, but no hill hums so that one cannot call any more. And knees are bad at the weather. If you write down when a knee hurts and when it rains, the two lists agree about as well as two lists of anything.
+## The mathematical secret
 
-## On the landing
+> **Euler's criterion.** Let $p$ be an odd prime that does not divide $a$. If $a$ is a quadratic residue modulo $p$, then $a^{(p-1)/2}\equiv1\pmod p$. If $a$ is a quadratic nonresidue, then $a^{(p-1)/2}\equiv-1\pmod p$.
+>
+> **Legendre symbol.** $\left(\frac{a}{p}\right)$ is $1$ for a residue, $-1$ for a nonresidue and $0$ if $p$ divides $a$. It depends only on the remainder of $a$ modulo $p$, and $x^2\equiv a\pmod p$ has exactly $1+\left(\frac{a}{p}\right)$ solutions.
+>
+> **Products.** $\left(\frac{ab}{p}\right)=\left(\frac{a}{p}\right)\left(\frac{b}{p}\right)$ for all whole numbers $a$ and $b$.
+>
+> **Sum.** The symbols of $1,2,\dots,p-1$ have the sum $0$.
 
-On this evening no bell rang. It was still raining, and they sat with five wet goats in a hut that had been built for one goatherd. Oliver drank his milk in silence. One goat was eating his cap, on the side without numbers.
+One reads $\left(\frac{a}{p}\right)$ as "the Legendre symbol of $a$ modulo $p$", or shorter as "$a$ over $p$". The sum is $0$ because half of the signs are $1$ and half are $-1$.
 
-"He's so polite today," said the professor.
+## Alice's notebook
 
-Oliver wrote something on a piece of paper and pushed it over to Alice. *THE NINTH LINE WAS GOOD.*
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Half of the round | Two stops, 1 and −1 | To test a gate without its caller |
+| The full bench | Five seats for five open gates | To see why a shut gate cannot stop at 1 |
+| Repeated squaring | Each echo is called back into the cave | To reach a high power in a few steps |
+| Legendre symbol | A small sign on each gate | To multiply signs in place of testing again |
+| A wrong stop | 2 stands at 8 in the hall of 15 | To show that a number is not a prime |
 
-She read it twice. Then she folded it, and put it into her notebook, in the place where the dial of nineteen was.
+## Think about it
 
-::: verse
-| Walk half of the round with the number you see.
-| When the tune is over, look where it will be:
-| at home, and the gate has a call of its own,
-| next door, and you'd better leave it alone.
+1. In the hall of 17, half of the round is $8$. Find $3^8$ with three squarings. Does gate 3 open?
+2. In the hall of 19 the gates 2 and 3 are shut. What about gate 6? Find a caller.
+3. The sign of $18$ modulo $11$ is the sign of another number that is smaller than $11$. Which one? What is the sign?
+
+::: {.answers}
+**Answers.** 1. The squares are $9$, then $81\equiv13$, then $169\equiv16$. So $3^8\equiv-1$, and gate 3 stays shut. 2. The sign is $(-1)\cdot(-1)=1$, so gate 6 opens. A caller is $5$, because $25=19+6$. 3. $18\equiv7$, and by the table of the tale $7^5\equiv10\equiv-1$, so the sign is $-1$.
 :::
 
-"Where do the others come out?" she asked. "There are eleven left."
+## History notes
 
-Gunnakarr did not answer at once. Behind gate 5, he whispered, it went down. He had held the lamp in. There was a hall, and behind it another one, and in each one there were more gates than in the last. He had been a goatherd here for fifteen years, and he had not known it.
+**The wrong face.** The symbol is named after Adrien-Marie Legendre, who lived from 1752 to 1833. For a long time his biographies showed one and the same portrait. But it is the portrait of Louis Legendre, a politician who had been a sailor for ten years and then a butcher in Paris. The mathematician was found at last in a sketchbook from 1820, in which Julien-Léopold Boilly had drawn 73 caricatures of members of the Institut de France. He is on a page with Fourier. For the face there was no quick test. For a gate there is one, and its answer is written with a symbol that carries his name.
 
-"Is there a map?" asked Alice.
+*Source: Gérard P. Michon, "The True Face of Adrien-Marie Legendre", numericana.com, 2007.*
 
-He thought about it. "Somebody has to know where the rope goes," he whispered.
+**A test for primes.** In 1977 Robert Solovay and Volker Strassen published a way to test whether a large number is a prime. They compare the halfway stop of a number that is chosen by chance with its symbol. The symbol can be worked out in another way too, and that way also takes a size that is not a prime. If the large number is not a prime, then at least half of the choices show it. So after many choices without a complaint one can be almost certain. The wrong stop in the hall of 15 shows the same thing in a small case.
 
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Somebody was wrong · The face of Legendre**
-
-The symbol of this tale has its name from Adrien-Marie Legendre, who lived from 1752 to 1833. Up to our century each book about him showed the same portrait, and it was the portrait of somebody else. It was Louis Legendre, a politician of the French Revolution, who had been a sailor and then a butcher in Paris. Then people looked for the right face and found just one. It is in a book of 73 caricatures that Julien-Léopold Boilly drew of members of the Institut de France in 1820. Beside it on the page is Joseph Fourier.
-
-*Source: Gérard P. Michon, "The True Face of Adrien-Marie Legendre", numericana.com, 2007 and later.*
-:::
-
-::: card
-**At work today · Half of all numbers are witnesses**
-
-To keep a message secret, a computer needs large primes, and it must know that they are primes. In 1977 Robert Solovay and Volker Strassen published a test that asks witnesses. One picks a number by chance and does a sum with it, and the sum is built on the test of this tale. A prime always passes. If the large number is not a prime, at least half of all possible choices find it out. After twenty choices the chance that a wrong one slips through is less than one in a million. In 2003 the two shared a prize with Gary Miller and Michael Rabin for tests of this kind.
-
-*Source: J. J. O'Connor and E. F. Robertson, "Volker Strassen", MacTutor.*
-:::
-
-::: links
-**Next tale:** 3.3, *Two Special Gates*, where a short way is on the map, and the map does not say one thing.
-
-**Look back:** T1 1.5, *No More Guests Than Chairs*, where the chairs come from. They have now been useful for the third time.
-
-**A postcard from the station S10** (Integers and Rational Numbers): *"Dear Oliver, our lift stops at plus one and at minus one, and nowhere between. If you press the minus twice, you're upstairs again. Edmund & Sons, Frost Cellar Branch."*
-
-**A postcard from the station P3** (Probability Theory): *"Dear Alice, we ask twenty witnesses here, and each may be wrong half of the time. It's enough. The twentieth usually falls asleep. Edmund & Sons, Weighing House Branch."*
-
-**In the Math3 Handbook:** T1, section 3.2, definition `def:qres-legendre`, theorem `thm:qres-euler-criterion`, example `ex:qres-euler-19`, proposition `prop:qres-multiplicative`, and algorithm `alg:qres-legendre`.
-:::
+*Source: MacTutor History of Mathematics, "Volker Strassen".*

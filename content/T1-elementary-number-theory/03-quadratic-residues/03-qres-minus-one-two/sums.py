@@ -1,49 +1,52 @@
-"""The numbers of T1 3.3: the back door p-1 and the side door 2 in each hall of the map, and the count of the turned numbers."""
+"""The numbers of T1 3.3: the last gate, the half factorial, the lemma of Gauss for 2, the rule modulo 8 and the prime 23."""
+from math import factorial, prod
+
+ROUND23 = [pow(2, k, 23) for k in range(12)]
 
 
-def calls(a, p): return [x for x in range(1, p) if (x*x-a) % p == 0]
-def turned(a, p): return sum(k*a % p > p/2 for k in range(1, (p-1)//2+1))
-def doors(p): return ('back ' if calls(-1, p) else '')+('side' if calls(2, p) else '')
+def is_prime(n):
+    return n > 1 and all(n % d for d in range(2, int(n**.5)+1))
 
 
-HALLS = (17, 29, 43, 23, 37, 31, 19, 13, 11, 41)
-WANT = {17: 'back side', 29: 'back', 43: '', 23: 'side', 37: 'back', 31: 'side', 19: '', 13: 'back', 11: '', 41: 'back side'}
-assert {p: doors(p).strip() for p in HALLS} == WANT
-# the calls of the tale
-assert 6*6 == 36 == 2*17+2 and 4*4 == 16 == 17-1 and 12*12 == 144 == 4*29+28 and 5*5 == 25 == 23+2 and 8*8 == 64 == 2*31+2
-assert not calls(2, 43) and not calls(42, 43)
-# Alice at the side door of 43: the numbers that are 2 more than some forty-threes
-near = [2+43*k for k in range(1, 11)]
-assert near == [45, 88, 131, 174, 217, 260, 303, 346, 389, 432] and max(near) < 21*21 == 441 and not any(int(n**.5)**2 == n for n in near)
-# half of the round
-assert [(p-1)//2 for p in (17, 29, 43, 23, 31, 41)] == [8, 14, 21, 11, 15, 20]
-# the strip of thirteen
-row = [2*k for k in range(1, 7)]
-assert row == [2, 4, 6, 8, 10, 12] and sorted(min(n, 13-n) for n in row) == [1, 2, 3, 4, 5, 6] and [13-n for n in row if n > 6] == [5, 3, 1]
-assert {p: turned(2, p) for p in (17, 13, 7, 11, 23, 43, 19)} == {17: 4, 13: 3, 7: 2, 11: 3, 23: 6, 43: 11, 19: 5}
-# the two rules, and the lemma of Gauss, for all odd primes below 400
-primes = [p for p in range(3, 400) if all(p % q for q in range(2, p))]
-for p in primes:
-    assert bool(calls(-1, p)) == (p % 4 == 1) and bool(calls(2, p)) == (p % 8 in (1, 7)) == (turned(2, p) % 2 == 0)
-    assert turned(-1, p) == (p-1)//2
-    if p < 60: assert all(bool(calls(a, p)) == (turned(a, p) % 2 == 0) for a in range(1, p))
-# puzzles
-assert [(p, p % 8) for p in (73, 79, 83)] == [(73, 1), (79, 7), (83, 3)] and doors(73) == 'back side' and doors(79) == 'side' and doors(83) == ''
-assert 16*16 == 256 == 5*43+41 and calls(41, 43) == [16, 27]
-# infinitely many: 2 times 5 times 13
-n = (2*5*13)**2+1
-f = [q for q in primes if n % q == 0]
-assert n == 16901 and all(q % 4 == 1 for q in f) and 101 == (2*5)**2+1
-# the cards
-assert 2**11-1 == 2047 == 23*89 and pow(2, 11, 23) == 1 and (2**23-1) % 47 == 0
-c = {1: 0, 3: 0}
-lead = None
-sieve = bytearray([1])*26864
-for q in range(2, 164):
-    if sieve[q]: sieve[q*q::q] = bytes(len(sieve[q*q::q]))
-for q in range(3, 26864, 2):
-    if sieve[q]:
-        c[q % 4] += 1
-        if c[1] > c[3] and lead is None: lead = q
-assert lead == 26861 and sieve[26863]
-print('T1 3.3 ok')
+def opens(a, p):
+    return pow(a, (p-1)//2, p) == 1
+
+
+def upper(p, a=2):
+    """The multiples a, 2a, ... of the lower half that leave a remainder above p/2."""
+    return [k*a % p for k in range(1, (p+1)//2) if k*a % p > p/2]
+
+
+PRIMES = [p for p in range(3, 500) if is_prime(p)]
+
+if __name__ == '__main__':
+    small = [p for p in PRIMES if p < 32]
+    assert [p for p in small if opens(-1, p)] == [5, 13, 17, 29] and [p for p in small if opens(2, p)] == [7, 17, 23, 31]
+    assert [(p, x) for p in (5, 13, 17, 29) for x in range(1, p) if x*x % p == p-1] == [(5, 2), (5, 3), (13, 5), (13, 8), (17, 4), (17, 13), (29, 12), (29, 17)]
+    for p in PRIMES:
+        h = (p-1)//2
+        assert opens(-1, p) == (p % 4 == 1) and opens(2, p) == (p % 8 in (1, 7)) and opens(-2, p) == (p % 8 in (1, 3))
+        assert factorial(p-1) % p == p-1
+        if p % 4 == 1:
+            assert factorial(h)**2 % p == p-1
+        for a in range(1, min(p, 30)):
+            assert opens(a, p) == (len(upper(p, a)) % 2 == 0)
+            assert sorted(min(k*a % p, p-k*a % p) for k in range(1, h+1)) == list(range(1, h+1))
+        assert len(upper(p)) == h-p//4
+    assert factorial(6) == 720 == 55*13+5 and 5*5 == 26-1
+    assert prod(range(7, 13)) % 13 == 720 % 13
+    assert sorted(2*k % 13 for k in range(1, 13)) == list(range(1, 13)) and 2*7 % 13 == 1 and [k for k in range(4, 13, 4)] == [4, 8, 12]
+    assert all(len([k for k in range(1, p) if 4*k < p]) == (p-1)//2-len(upper(p)) for p in PRIMES)
+    assert 16901 % 5 == 1 == 16901 % 13
+    assert upper(13) == [8, 10, 12] and [13-x for x in upper(13)] == [5, 3, 1]
+    assert upper(3) == [2] and upper(5) == [4] and upper(7) == [4, 6] and upper(17) == [10, 12, 14, 16]
+    assert upper(11) == [6, 8, 10] and upper(19) == [10, 12, 14, 16, 18]
+    assert all((p+8-1)//2-(p+8)//4 == (p-1)//2-p//4+2 for p in range(3, 999, 2))
+    assert (2*5)**2+1 == 101 and is_prime(101) and (2*5*13)**2+1 == 16901 and is_prime(16901) and 101 % 4 == 1 == 16901 % 4
+    assert 2**11-1 == 2047 == 23*89 and 23 % 8 == 7 and ROUND23 == [1, 2, 4, 8, 16, 9, 18, 13, 3, 6, 12, 1]
+    assert 47 % 8 == 7 and (2**23-1) % 47 == 0 and is_prime(47)
+    assert 3*3 == 7+2 and 6*6 == 2*17+2 and 1 == -2 % 3 and 3*3 == 9 == 11-2
+    assert 61 % 4 == 1 and 61 % 8 == 5 and 73 % 8 == 1 and 71 % 8 == 7 and 71 % 4 == 3
+    assert 21 % 4 == 1 and not any(x*x % 21 == 20 for x in range(21)) and 15 % 8 == 7 and not any(x*x % 15 == 2 for x in range(15))
+    assert upper(7, 3) == [6] and [k*3 % 7 for k in (1, 2, 3)] == [3, 6, 2] and not opens(3, 7)
+    print('ok')
