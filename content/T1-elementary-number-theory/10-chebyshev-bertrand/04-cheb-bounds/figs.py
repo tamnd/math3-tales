@@ -27,14 +27,14 @@ TEXT = {
         lid='n log 4', cap='không ai vác quá 60', prime='số nguyên tố', houses='số nhà', up='không nhiều hơn', low='không ít hơn',
         share='tỉ lệ mốc có nhà, tính theo phần trăm',
         road=[('Tờ đơn', 'hai dòng, đều đúng'), ('Cái nắp', 'nhà to nằm dưới 4ⁿ'), ('Cắt đôi', 'nắp cho cả con đường'),
-              ('Quả cân', 'nhà nhỏ thì ít'), ('Người khuân vác', 'mỗi người không quá 2n'), ('Hai hàng rào', 'hằng số nhân x/log x')],
+              ('Quả cân', 'nhà nhỏ thì ít'), ('Phu khuân vác', 'mỗi người không quá 2n'), ('Hai hàng rào', 'hằng số nhân x/log x')],
         titles=['Tờ đơn có hai dòng. Oliver đã viết 1 000 000 và 0. Cậu đứng bên cạnh cùng con mèo',
                 'Con đường 1000 mốc cắt ở 500, 250, 125 và 62, trên mỗi khúc có một cái nắp',
                 'Cầu thang của tổng các log p đến n = 200, phía trên là đường thẳng n log 4',
                 'Mười hai cột cho các lũy thừa 16, 7, 11, 17, 19, 31, 37, 41, 43, 47, 53 và 59, dưới vạch 60',
                 'Cầu thang số các số nguyên tố đến 1000 nằm giữa hai đường cong',
                 'Các điểm chỉ tỉ lệ số nguyên tố, từ 25 phần trăm ở 100 xuống 3,8 phần trăm ở một triệu triệu, giữa hai đường cong',
-                'Sáu bước: tờ đơn, cái nắp, cắt đôi, quả cân, người khuân vác, hai hàng rào']),
+                'Sáu bước: tờ đơn, cái nắp, cắt đôi, quả cân, phu khuân vác, hai hàng rào']),
 }
 
 
@@ -140,7 +140,8 @@ def share(t, num):
     s.text(p(2, 0)[0], p(0, 45)[1], t['up'], at='start', size=16, bold=True)
     s.text(p(.4, 0)[0], p(0, 26)[1], num(25) + ' %', at='start', size=15)
     s.text(p(2, 0)[0], p(0, 2)[1], t['low'], at='end', size=16, bold=True)
-    s.text(356, 354, t['share'], size=15)
+    s.text(56, 30, t['share'], at='start', size=15)
+    s.text(356, 354, t['stone'] + ' x', size=15)
     return s
 
 

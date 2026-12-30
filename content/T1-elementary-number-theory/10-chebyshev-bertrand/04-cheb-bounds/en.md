@@ -21,8 +21,8 @@ Tullakarr wanted oil for the first million stones. While she looked for her glas
 |
 | I've not been wrong in years," he said,
 |     "Not once, by day or night."
-| "Then be a little wrong instead,"
-|     Said they, "and shed some light."
+| "And which of us has got ahead,"
+|     We asked, "by being right?"
 :::
 
 A bound is a promise in one direction. It costs nothing if it is far away. So the question is how close one can bring the two lines to the truth without counting the houses. We have a tool for this from the last tale, the number in the middle, $\binom{2n}n$. We know that it is less than $4^n$ and at least $4^n/(2n)$, and we know which primes are in it. If we compare its size with its primes, we get both lines of the form.
@@ -39,13 +39,13 @@ This is how one gets an upper bound for things that one has not seen. They must 
 
 What about the road before stone 500? It gets a lid too. The houses from 250 to 500 have a product below $4^{250}$, those from 125 to 250 a product below $4^{125}$, and so on down the road.
 
-![Figure 2. The road is cut in halves again and again. Each piece has its own lid, and the exponents of all lids together stay below 1000.](figs/02-en.svg)
+![Figure 2. The road is cut in halves again and again. Each piece has its own lid, and the exponents of all lids together stay below 1000. In the grey piece at the start the cutting goes on.](figs/02-en.svg)
 
 If one multiplies all these products, one adds the exponents: $500+250+125+\dots$ However long one goes on, the sum stays below 1,000, because each new piece fills only half of what is still open. So the product of all houses up to stone 1,000 is less than $4^{1000}$. The halves do not always come out even, but with a little care this is true for each stone $n\ge1$:
 
 $$\prod_{p\le n}p<4^n.$$
 
-The sign on the left is a product over all primes up to $n$. The little care is in the box at the end of the tale.
+The sign on the left is a product over all primes up to $n$. The little care comes after the box at the end of the tale.
 
 | Stone $n$ | Product of all houses up to $n$ | Lid $4^n$ |
 |---:|---:|---:|
@@ -59,11 +59,11 @@ The lid sits rather high. But both columns grow in the same way: ten stones more
 
 ## From weights to houses
 
-Tullakarr does not need weights. She needs houses. The trouble is that small houses weigh little, and many of them could sit under the lid. But there cannot be many small numbers. Up to $\sqrt n$ there are at most $\sqrt n$ houses, even if one stood on each stone. All others are larger than $\sqrt n$, so each of them has a weight of more than $\frac12\log n$. If there are $k$ of those, then
+Tullakarr does not need weights. She needs houses. The trouble is that small houses weigh little, and many of them could sit under the lid. But there cannot be many small numbers. Up to $\sqrt n$ there are at most $\sqrt n$ houses, even if one stood on each stone. All others are larger than $\sqrt n$, and $\log\sqrt n$ is half of $\log n$, because $\sqrt n\cdot\sqrt n=n$. For a million stones, for example, $\log1{,}000{,}000\approx13.8$ and $\log1000\approx6.9$. So each of these houses has a weight of more than $\frac12\log n$. If there are $k$ of them, then all weights together give
 
 $$k\cdot\tfrac12\log n<n\log4,\qquad\text{so}\qquad k<2\log4\cdot\frac n{\log n}.$$
 
-With the small ones added, the first line of the form is ready:
+Here both sides were multiplied by 2 and divided by $\log n$. With the small houses added, the first line of the form is ready:
 
 $$\pi(n)<\sqrt n+2\log4\cdot\frac n{\log n}.$$
 
@@ -73,7 +73,7 @@ The constant $2\log4$ is about 2.77. For a million stones this gives at most 201
 
 Now the second line, "not less than". Here one has to show that there are many houses, and a lid cannot help. But the same number can.
 
-Think of $\binom{2n}n$ as a heavy load that is delivered to the road. The primes have to carry it together, and each prime $p$ takes its own power $p^k$, the one that is in the number. From the last tale we know the rule of the porters: this power is at most $2n$. Even the 2, who in $2^{50}$ would have been a giant, may carry no more than the others.
+Think of $\binom{2n}n$ as a heavy load that is delivered to the road. The primes have to carry it together, and each prime $p$ takes its own power $p^k$, the one that is in the number. From the last tale we know the rule of the porters: this power is at most $2n$. Even the 2 may carry no more than the others.
 
 ![Figure 4. The load for n = 30. Each of the twelve porters carries a power of his prime, and none of them carries more than 60.](figs/04-en.svg)
 
@@ -81,11 +81,11 @@ And the load is large, at least $4^n/(2n)$. If nobody can take more than $2n$, t
 
 $$\frac{4^n}{2n}\le\binom{2n}n\le(2n)^{\pi(2n)}.$$
 
-For $2n=1000$ the load is a little more than $10^{298}$. A porter may carry at most $1000=10^3$, so 99 porters can carry at most $10^{297}$, and that is not enough. There must be at least 100 of them. Logarithms do the same sum for each $n$. With $x=2n$:
+For $2n=1000$ the load is a little more than $10^{298}$. A porter may carry at most $1000=10^3$, so 99 porters can carry at most $10^{297}$, and that is not enough. There must be at least 100 of them. Logarithms do the same sum for each $n$. Put $x=2n$, so that $4^n=2^x$, and multiply both ends of the line above by $x$. Then $2^x\le x^{\pi(x)+1}$, and the logarithms of the two sides are $x\log2$ and $(\pi(x)+1)\log x$. For $x=1000$ this says that $693.1$ is at most $6.908$ times $\pi(x)+1$. So $\pi(x)+1$ is at least $100.3$, and $\pi(x)$ is at least $99.3$, which means 100. For each even $x$ in the same way:
 
 $$\pi(x)\ge\log2\cdot\frac x{\log x}-1.$$
 
-What would break here if the powers had no limit? Then the 2 alone could carry everything, and one house would be enough for the largest number in the world. The rule of the porters is the only reason why there must be so many.
+What would break here if the powers had no limit? Then the 2 alone could carry everything, and one house would be enough for any load.
 
 ## Two fences
 
@@ -99,9 +99,9 @@ The form can be filled in now, and both lines have the same shape: a constant ti
 
 ![Figure 5. The number of houses up to stone x between its two fences.](figs/05-en.svg)
 
-Tullakarr sent the last row to the merchant, without the column in the middle, which nobody had counted for her yet. He wrote back that this was the first form in thirty years from which he had learnt something.
+The column in the middle is Alice's count from the first tale, and the fences were found without it. Tullakarr sent the two fences of the last row to the merchant. He wrote back that this was the first form in thirty years from which he had learnt something.
 
-The two fences say more than two numbers do. In the first tale Alice had seen in a table that there are about $x/\log x$ houses. A table ends somewhere. The fences do not end, and so $x/\log x$ is the right measure on the whole road. In particular the share of the stones with a house goes to zero. The upper fence, divided by $x$, is $1/\sqrt x+2\log4/\log x$, and both parts become as small as one likes. At the same time the lower fence grows without end. So the houses never stop, and still they are lost among the empty stones.
+The two fences say more than two numbers do. In the first tale Alice had seen in a table that there are about $x/\log x$ houses. A table ends, but the fences hold for each stone, so $x/\log x$ is the right measure on the whole road. In particular the share of the stones with a house goes to zero. The upper fence, divided by $x$, is $1/\sqrt x+2\log4/\log x$, and both parts become as small as one likes. At the same time the lower fence grows without end. So the houses never stop, and still they become a smaller and smaller part of the stones.
 
 ![Figure 6. The share of the stones that have a house, from a hundred stones to a million million, between the two fences. It sinks to zero, but slowly.](figs/06-en.svg)
 
@@ -124,11 +124,11 @@ On the back of the merchant's letter there was some space, and Alice used it:
 | Then halve the road, and halve again,
 |     And put on lids like these.
 | Add all the exponents: the sum
-|     Fits under $n$ with ease.
+|     Fits in two $n$ with ease.
 |
-| Each house can lift two $n$ at most.
-|     The load is large and round.
-| So many houses must have come
+| Each house can lift two $n$ at most,
+|     And when a load comes round
+| As large as this, it takes a host
 |     To lift it off the ground.
 |
 | Two fences now, to left and right,
@@ -160,7 +160,7 @@ Now the little care for the product. We go up from small $n$ to larger ones. For
 | Upper bound by a box | A lid of size $4^n$ over large houses | Show that there are not too many |
 | Halve again and again | Lids for 500, 250, 125 and so on | Go from half of the road to all of it |
 | Lower bound by loads | Porters who carry at most $2n$ | Show that there must be many |
-| Two fences | The form with two honest lines | Know the order of size without a count |
+| Two fences | The form with two true lines | Know the order of size without a count |
 | Share goes to 0 | Houses lost among empty stones | See that primes are rare in the long run |
 
 ## Think about it

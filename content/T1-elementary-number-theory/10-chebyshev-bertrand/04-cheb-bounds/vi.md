@@ -7,7 +7,7 @@ by: "Người thư ký của nhà buôn dầu"
 
 Nhà buôn dầu đã quá quen với những người thắp đèn, và từ lâu ông thôi không hỏi họ một con số chính xác. Tờ đơn đặt hàng của ông chỉ có hai dòng. "Chắc chắn không nhiều hơn ... can." "Chắc chắn không ít hơn ... can." Bên dưới, bằng chữ nhỏ, có ghi là cả hai dòng đều phải đúng.
 
-Bà Tullakarr cần dầu cho một triệu mốc đầu tiên. Trong lúc bà đi tìm kính, Oliver điền luôn tờ đơn. Nhà không thể nhiều hơn mốc, nên cậu viết: không nhiều hơn 1 000 000. Mà cũng không thể ít hơn không nhà nào, nên cậu viết: không ít hơn 0. Cậu ký tên, và tờ đơn ra bưu điện trước khi có ai kịp đọc lại. Hôm sau có thư trả lời. Nhà buôn cảm ơn, và hẹn sẽ gửi một lượng dầu nằm trong khoảng từ không can đến một triệu can.
+Bà Tullakarr cần dầu cho một triệu mốc đầu tiên. Trong lúc bà đi tìm kính, Oliver điền luôn tờ đơn. Nhà không thể nhiều hơn mốc, nên cậu viết: không nhiều hơn 1 000 000. Mà ít nhất thì cũng là không có nhà nào, nên cậu viết: không ít hơn 0. Cậu ký tên, và tờ đơn ra bưu điện trước khi có ai kịp đọc lại. Hôm sau có thư trả lời. Nhà buôn cảm ơn, và hẹn sẽ gửi một lượng dầu nằm trong khoảng từ không can đến một triệu can.
 
 ![Hình 1. Tờ đơn cho một triệu mốc. Điều Oliver viết là đúng.](figs/01-vi.svg)
 
@@ -17,7 +17,7 @@ Bà Tullakarr cần dầu cho một triệu mốc đầu tiên. Trong lúc bà �
 | Mèo đen có mấy cái đuôi?
 | Nhiều hơn âm một, chưa mười vạn đâu.
 | Tàu về chẳng sớm thì lâu,
-| Từ nay cho tới mùa sau thể nào.
+| Chẳng mai thì mốt, năm sau, lúc nào.
 |
 | Tớ cao chưa tới ngôi sao,
 | Cao hơn con kiến đi vào trong hang.
@@ -39,7 +39,7 @@ Muốn chặn trên số lượng của những thứ chưa hề nhìn thấy, n
 
 Còn đoạn đường trước mốc 500? Đoạn ấy cũng có nắp. Các nhà từ 250 đến 500 có tích nhỏ hơn $4^{250}$, các nhà từ 125 đến 250 có tích nhỏ hơn $4^{125}$, và ngược dần về đầu đường.
 
-![Hình 2. Con đường được cắt đôi nhiều lần. Mỗi khúc có một cái nắp riêng, và các số mũ của mọi cái nắp cộng lại vẫn dưới 1000.](figs/02-vi.svg)
+![Hình 2. Con đường được cắt đôi nhiều lần. Mỗi khúc có một cái nắp riêng, và các số mũ của mọi cái nắp cộng lại vẫn dưới 1000. Ở khúc màu xám đầu đường, việc cắt đôi còn tiếp tục.](figs/02-vi.svg)
 
 Nhân tất cả các tích này với nhau thì các số mũ cộng lại: $500+250+125+\dots$ Cộng thêm bao nhiêu số hạng nữa thì tổng vẫn dưới 1000, vì mỗi khúc mới chỉ lấp một nửa chỗ còn trống. Vậy tích của mọi nhà đến mốc 1000 nhỏ hơn $4^{1000}$. Không phải lúc nào cũng chia đôi được cho chẵn, nhưng cẩn thận một chút thì điều này đúng với mọi mốc $n\ge1$:
 
@@ -59,11 +59,11 @@ Cái nắp để hơi cao. Nhưng hai cột lớn lên theo cùng một kiểu: 
 
 ## Từ quả cân đến số nhà
 
-Bà Tullakarr không cần quả cân, bà cần số nhà. Cái khó là nhà nhỏ thì cân nhẹ, dưới nắp có thể chứa rất đông nhà nhẹ. Nhưng số nhỏ thì làm gì có nhiều. Đến $\sqrt n$ có nhiều nhất $\sqrt n$ nhà, dù mốc nào cũng có nhà đi nữa. Các nhà còn lại đều lớn hơn $\sqrt n$, nên quả cân nào cũng nặng hơn $\frac12\log n$. Nếu có $k$ nhà như thế thì
+Bà Tullakarr không cần quả cân, bà cần số nhà. Cái khó là nhà nhỏ thì quả cân nhẹ, dưới nắp nhét được rất nhiều nhà như thế. Nhưng số nhỏ thì làm gì có nhiều. Đến $\sqrt n$ có nhiều nhất $\sqrt n$ nhà, dù mốc nào cũng có nhà đi nữa. Các nhà còn lại đều lớn hơn $\sqrt n$, mà $\log\sqrt n$ bằng một nửa $\log n$, vì $\sqrt n\cdot\sqrt n=n$. Chẳng hạn với một triệu mốc, $\log1\,000\,000\approx13{,}8$ còn $\log1000\approx6{,}9$. Vậy quả cân của những nhà ấy đều nặng hơn $\frac12\log n$. Nếu có $k$ nhà như thế thì cộng các quả cân lại ta được
 
 $$k\cdot\tfrac12\log n<n\log4,\qquad\text{nên}\qquad k<2\log4\cdot\frac n{\log n}.$$
 
-Cộng thêm các nhà nhỏ là xong dòng thứ nhất của tờ đơn:
+Ở đây ta đã nhân hai vế với 2 rồi chia cho $\log n$. Cộng thêm các nhà nhỏ là xong dòng thứ nhất của tờ đơn:
 
 $$\pi(n)<\sqrt n+2\log4\cdot\frac n{\log n}.$$
 
@@ -73,19 +73,19 @@ Hằng số $2\log4$ xấp xỉ 2,77. Với một triệu mốc, ta được nhi
 
 Giờ đến dòng "không ít hơn". Ở đây phải chỉ ra rằng có nhiều nhà, và một cái nắp thì không giúp được. Nhưng vẫn con số cũ giúp được.
 
-Hãy tưởng tượng $\binom{2n}n$ là một kiện hàng nặng vừa chở đến con đường. Các số nguyên tố phải cùng nhau vác, và mỗi số nguyên tố $p$ nhận phần lũy thừa $p^k$ của mình, đúng cái lũy thừa có trong con số. Từ truyện trước ta biết nội quy của những người khuân vác: lũy thừa ấy không quá $2n$. Ngay cả số 2, nếu được vác $2^{50}$ thì đã là người khổng lồ, cũng không được vác nhiều hơn ai.
+Hãy tưởng tượng $\binom{2n}n$ là một kiện hàng nặng vừa chở đến con đường. Các số nguyên tố phải cùng nhau vác, và mỗi số nguyên tố $p$ nhận phần lũy thừa $p^k$ của mình, đúng cái lũy thừa có trong con số. Từ truyện trước ta biết nội quy của đám phu khuân vác: lũy thừa ấy không quá $2n$. Ngay cả số 2 cũng không được vác nhiều hơn ai.
 
-![Hình 4. Kiện hàng khi n = 30. Mười hai người khuân vác, mỗi người vác một lũy thừa của số nguyên tố mình, và không ai vác quá 60.](figs/04-vi.svg)
+![Hình 4. Kiện hàng khi n = 30. Mười hai phu khuân vác, mỗi người vác một lũy thừa của số nguyên tố mình, và không ai vác quá 60.](figs/04-vi.svg)
 
 Mà kiện hàng thì lớn, ít nhất bằng $4^n/(2n)$. Không ai vác được quá $2n$ thì phải có đông người. Số người vác không nhiều hơn số nhà đến mốc $2n$, tức là $\pi(2n)$. Vậy
 
 $$\frac{4^n}{2n}\le\binom{2n}n\le(2n)^{\pi(2n)}.$$
 
-Với $2n=1000$, kiện hàng nặng hơn $10^{298}$ một chút. Mỗi người vác nhiều nhất $1000=10^3$, nên 99 người vác nhiều nhất $10^{297}$, chưa đủ. Phải có ít nhất 100 người. Với $n$ bất kỳ thì logarit làm phép tính ấy giúp ta. Đặt $x=2n$:
+Với $2n=1000$, kiện hàng nặng hơn $10^{298}$ một chút. Mỗi người vác nhiều nhất $1000=10^3$, nên 99 người vác nhiều nhất $10^{297}$, chưa đủ. Phải có ít nhất 100 người. Với $n$ bất kỳ thì logarit làm phép tính ấy giúp ta. Đặt $x=2n$, khi đó $4^n=2^x$, rồi nhân hai đầu của dòng trên với $x$. Ta được $2^x\le x^{\pi(x)+1}$, và logarit của hai vế là $x\log2$ và $(\pi(x)+1)\log x$. Với $x=1000$, điều này nói rằng $693{,}1$ không quá $6{,}908$ lần $\pi(x)+1$. Vậy $\pi(x)+1$ ít nhất là $100{,}3$, còn $\pi(x)$ ít nhất là $99{,}3$, tức là 100. Với mọi $x$ chẵn cũng làm y như thế:
 
 $$\pi(x)\ge\log2\cdot\frac x{\log x}-1.$$
 
-Nếu lũy thừa không bị giới hạn thì hỏng ở đâu? Khi ấy một mình số 2 vác được tất cả, và con số to nhất trên đời cũng chỉ cần một nhà. Phải có nhiều nhà, lý do duy nhất là nội quy của những người khuân vác.
+Nếu lũy thừa không bị giới hạn thì hỏng ở đâu? Khi ấy một mình số 2 vác được tất cả, kiện hàng nào cũng chỉ cần một nhà.
 
 ## Hai hàng rào
 
@@ -99,9 +99,9 @@ Bây giờ điền được tờ đơn rồi, và hai dòng có cùng một dán
 
 ![Hình 5. Số nhà đến mốc x đi giữa hai hàng rào.](figs/05-vi.svg)
 
-Bà Tullakarr gửi dòng cuối cho nhà buôn, bỏ trống cột ở giữa, vì chưa ai đếm giúp bà. Ông viết thư trả lời rằng ba mươi năm nay đây là tờ đơn đầu tiên cho ông biết thêm được điều gì.
+Cột ở giữa là kết quả Alice đếm ở truyện thứ nhất, và hai hàng rào được dựng mà không cần đến cột ấy. Bà Tullakarr gửi cho nhà buôn hai hàng rào ở dòng cuối. Ông viết thư trả lời rằng ba mươi năm nay đây là tờ đơn đầu tiên cho ông biết thêm được điều gì.
 
-Hai hàng rào nói được nhiều hơn hai con số. Ở truyện thứ nhất, nhìn bảng, Alice thấy có chừng $x/\log x$ nhà. Nhưng bảng nào rồi cũng hết, còn hàng rào thì không, nên $x/\log x$ là thước đo đúng cho cả con đường. Chẳng hạn, tỉ lệ mốc có nhà dần về 0. Đem hàng rào trên chia cho $x$ thì được $1/\sqrt x+2\log4/\log x$, và cả hai phần đều nhỏ tùy ý khi $x$ đủ lớn. Đồng thời hàng rào dưới lại lớn lên không có giới hạn. Vậy nhà không bao giờ hết, thế mà vẫn lạc lõng giữa những mốc trống.
+Hai hàng rào cho biết nhiều hơn là hai con số. Ở truyện thứ nhất, nhìn bảng, Alice thấy có chừng $x/\log x$ nhà. Nhưng bảng nào rồi cũng hết, còn hai hàng rào thì đúng với mọi mốc, nên $x/\log x$ là thước đo đúng cho cả con đường. Chẳng hạn, tỉ lệ mốc có nhà dần về 0. Đem hàng rào trên chia cho $x$ thì được $1/\sqrt x+2\log4/\log x$, và cả hai phần đều nhỏ tùy ý khi $x$ đủ lớn. Đồng thời hàng rào dưới lại lớn lên không có giới hạn. Vậy nhà không bao giờ hết, nhưng chiếm một phần ngày càng nhỏ trong các mốc.
 
 ![Hình 6. Tỉ lệ mốc có nhà, từ một trăm mốc đến một triệu triệu mốc, nằm giữa hai hàng rào. Tỉ lệ ấy giảm dần về 0, nhưng chậm.](figs/06-vi.svg)
 
@@ -124,7 +124,7 @@ Mặt sau lá thư của nhà buôn còn trống, và Alice dùng luôn:
 | Cắt đôi, rồi cắt nữa,
 | Mỗi khúc một nắp con.
 | Cộng bao nhiêu số mũ
-| Vẫn chưa tới $n$ tròn.
+| Chưa vượt hai $n$ tròn.
 |
 | Mỗi nhà vác có hạn,
 | Hai $n$ là oằn lưng.
@@ -132,9 +132,9 @@ Mặt sau lá thư của nhà buôn còn trống, và Alice dùng luôn:
 | Phải nhiều nhà vác chung.
 |
 | Hai hàng rào, hai phía,
-| Chạy mãi theo con đường.
-| $x$ chia log cả đấy,
-| Hằng số chẳng chịu nhường.
+| Chạy suốt cả dặm trường.
+| Cùng $x$ chia log $x$,
+| Hai hằng số, hai đường.
 :::
 
 Nhà buôn hài lòng. Nhưng dầu chưa phải là thứ duy nhất bà Tullakarr phải mang theo. Đêm đêm bà xách một chiếc đèn lồng đi từ ngọn đèn này sang ngọn đèn kia, và chiếc đèn lồng chẳng quan tâm đến mốc một triệu có bao nhiêu nhà. Điều cần biết là nhà kế tiếp còn cách bao xa. Có phải lúc nào cũng gặp một ngọn đèn trước khi đèn lồng tắt không?
@@ -159,18 +159,18 @@ Còn chỗ phải cẩn thận của tích thì như sau. Ta đi từ $n$ nhỏ 
 |---|---|---|
 | Chặn trên bằng một cái hộp | Cái nắp cỡ $4^n$ trên những ngôi nhà to | Chỉ ra rằng không có quá nhiều |
 | Cắt đôi nhiều lần | Những cái nắp cho 500, 250, 125, ... | Đi từ nửa đường ra cả con đường |
-| Chặn dưới bằng kiện hàng | Người khuân vác không vác quá $2n$ | Chỉ ra rằng phải có nhiều |
-| Hai hàng rào | Tờ đơn có hai dòng thành thật | Biết cỡ của con số mà không cần đếm |
+| Chặn dưới bằng kiện hàng | Phu khuân vác không vác quá $2n$ | Chỉ ra rằng phải có nhiều |
+| Hai hàng rào | Tờ đơn có hai dòng đều đúng | Biết cỡ của con số mà không cần đếm |
 | Tỉ lệ dần về 0 | Nhà lạc lõng giữa các mốc trống | Thấy số nguyên tố thưa dần về lâu dài |
 
 ## Thử nghĩ xem
 
 1. Vì sao để chặn trên, ta cần các số nguyên tố giữa $n$ và $2n$ là số lớn? Nếu chỉ đậy nắp lên các số nhỏ thì hỏng ở đâu?
 2. Hàng rào dưới lớn lên không có giới hạn. Điều đó chứng minh lại định lý cũ nào?
-3. Giả sử có người tìm được một số có đúng các số nguyên tố như $\binom{2n}n$ và cũng lớn như thế, nhưng mỗi người khuân vác được vác tới $(2n)^2$. Hàng rào dưới sẽ ra sao?
+3. Giả sử có người tìm được một số có đúng các số nguyên tố như $\binom{2n}n$ và cũng lớn như thế, nhưng mỗi phu khuân vác được mang tới $(2n)^2$. Hàng rào dưới sẽ ra sao?
 
 ::: {.answers}
-**Lời giải.** 1. Biết độ lớn của tích thì chỉ suy ra được số thừa số nếu thừa số nào cũng lớn hơn một mức đã biết. Dưới cùng một cái nắp có thể chứa rất nhiều thừa số nhỏ. Vì vậy các số nguyên tố đến $\sqrt n$ được đếm riêng, bằng một nhận xét đơn giản: có không quá $\sqrt n$ số như thế. 2. Định lý nói rằng có vô hạn số nguyên tố. Ở đây còn biết thêm đến mỗi mốc có ít nhất bao nhiêu. 3. Mỗi người vác được phần có số chữ số gấp đôi, nên chỉ cần một nửa số người. Hàng rào giữ nguyên dáng, còn hằng số giảm một nửa.
+**Lời giải.** 1. Biết độ lớn của tích thì chỉ suy ra được số thừa số nếu thừa số nào cũng lớn hơn một mức đã biết. Dưới cùng một cái nắp có thể chứa rất nhiều thừa số nhỏ. Vì vậy các số nguyên tố đến $\sqrt n$ được đếm riêng, bằng một nhận xét đơn giản: có không quá $\sqrt n$ số như thế. 2. Định lý nói rằng có vô hạn số nguyên tố. Ở đây còn biết thêm đến mỗi mốc có ít nhất bao nhiêu. 3. Mỗi người vác được số dài gấp đôi, nên chỉ cần một nửa số người. Hàng rào giữ nguyên dáng, còn hằng số giảm một nửa.
 :::
 
 ## Ghi chú lịch sử

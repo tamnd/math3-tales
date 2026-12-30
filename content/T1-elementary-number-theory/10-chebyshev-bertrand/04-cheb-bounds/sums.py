@@ -73,6 +73,8 @@ if __name__ == '__main__':
     assert 4 ** 500 > 1000 * 10 ** 298 and 1000 ** 99 == 10 ** 297
     assert all(sqrt(n) < .74 * n / log(n) for n in range(2, 5000)) and 2 * log(4) + .74 < 4
     assert all(lower(n) >= log(2) / 2 * n / log(n) for n in range(8, 5000))
+    assert round(1000 * log(2), 1) == 693.1 and round(log(1000), 3) == 6.908 and round(1000 * log(2) / log(1000), 1) == 100.3
+    assert round(log(10 ** 6), 1) == 13.8 and round(log(1000), 1) == 6.9
     # the share
     assert [round(100 * c / x, 1) for x, c in PI.items()][::4] == [25.0, 7.8, 4.6] and round(100 * PI[10 ** 12] / 10 ** 12, 1) == 3.8
     assert round(100 * upper(10 ** 12) / 10 ** 12) == 10 and round(100 * upper(10 ** 6) / 10 ** 6) == 20
