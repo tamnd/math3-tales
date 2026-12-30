@@ -1,253 +1,197 @@
 ---
-title: Khi nhiều bí mật có cùng một tên
+title: Hai thùng hàng một nhãn
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Chiếc sà lan đã nổi, cửa cảng đã thông. Oliver đã biết rằng một cỗ máy trở nên đơn giản trên tấm bản đồ gồm những con đường mà nó không làm quay, và bên dưới cậu viết bằng mực: *Cỗ máy nào cũng có một tấm bản đồ như thế.* Cậu đã cược cái chốt của cánh buồm xuất phát vào câu ấy. Giáo sư đẩy một cỗ bài cho nó trượt đi, và không nói vì sao. Bây giờ đã gần một giờ sáng.
+Chuyến tàu trưa chở đến hai thùng hàng cùng một nhãn, nặng bằng nhau, đóng số đinh cũng bằng nhau. Một thùng gửi cho bác thợ bánh, bác đặt cỗ máy làm mọi thứ to gấp đôi. Thùng kia gửi cho ông thợ may, ông đặt cỗ máy vừa làm to ra vừa kéo xiên đi, để cắt tay áo. Ở xứ ấy, nhãn dán trên thùng không nói cỗ máy dùng làm gì. Nó ghi phương trình đặc trưng, phương trình có nghiệm là các trị riêng. Cả hai nhãn đều ghi
+
+$$(\lambda-2)^2=0$$
+
+Ông trưởng ga ngó thùng này rồi ngó thùng kia, và phán rằng nhãn nào cũng là nhãn, ai đến trước thì lấy thùng bên trái. Oliver tán thành: hai cỗ máy có cùng phương trình thì phải là hai cỗ máy như nhau. Đinh lại đóng rất chắc, chẳng ai muốn nhổ. Làm sao cô bé Alice biết được họ nói đúng hay sai?
+
+![Hình 1. Hai thùng hàng trên sân ga. Phương trình trên hai nhãn giống hệt nhau.](figs/01-vi.svg)
+
+## Một cái khe và hai mũi tên
+
+Thùng nào cũng có một cái khe để bỏ thư, hay ở đây là khe bỏ mũi tên. Oliver bỏ $(1;0)$ vào cả hai, và cả hai đều trả ra $(2;0)$. Cậu thấy thế là đủ. Alice bỏ tiếp $(0;1)$. Thùng bên trái trả ra $(0;2)$. Thùng bên phải trả ra $(1;2)$, một mũi tên ngả sang bên như người nghiêng mình ngó qua góc tường. Muốn biết một cỗ máy hai hàng thì hai mũi tên ấy là đủ, vì hai câu trả lời chính là hai cột của ma trận:
+
+$$B=\begin{pmatrix}2&0\\0&2\end{pmatrix},\qquad T=\begin{pmatrix}2&1\\0&2\end{pmatrix}$$
+
+| Câu hỏi | Máy của bác thợ bánh $B$ | Máy của ông thợ may $T$ |
+|---|---|---|
+| Phương trình | $(\lambda-2)^2=0$ | $(\lambda-2)^2=0$ |
+| Tổng đường chéo chính (vết) | 4 | 4 |
+| Định thức | 4 | 4 |
+| Đưa (1; 0) đến đâu | (2; 0) | (2; 0) |
+| Đưa (0; 1) đến đâu | (0; 2) | (1; 2) |
+| Mũi tên nào giữ nguyên đường thẳng của mình | mọi mũi tên | chỉ những mũi tên dọc theo (1; 0) |
+
+Vậy cái nhãn không nói hết mọi chuyện. Cái nhãn cho biết cỗ máy có những con số nào, nhưng không nói có bao nhiêu mũi tên đi cùng mỗi con số.
+
+![Hình 2. Tám mũi tên đi vào, màu xanh, và đi ra, màu cam. Nét mảnh nối đầu mỗi mũi tên với chỗ mới của nó. Máy của bác thợ bánh không làm mũi tên nào lệch hướng. Máy của ông thợ may làm lệch tất cả, trừ hai mũi tên nằm ngang.](figs/02-vi.svg)
+
+## Ghế và khách
+
+Nhưng chỉ có một hướng đi cùng số $2$, sao trên nhãn số ấy lại xuất hiện hai lần? Hãy hình dung phương trình là người dọn bàn. Thừa số $(\lambda-2)$ xuất hiện hai lần, nên ở bàn Số Hai người ta kê hai cái ghế. Số ghế gọi là **bội đại số** của trị riêng. Rồi khách đến. Khách là các vector riêng, nhưng những bội của cùng một mũi tên chỉ tính là một người, vì họ khoác tay nhau đi trên cùng một đường thẳng. Vậy ta đếm số hướng độc lập với nhau. Con số ấy, cũng là số chiều của không gian riêng, gọi là **bội hình học**.
+
+Máy của bác thợ bánh có hai ghế và hai khách. Máy của ông thợ may có hai ghế mà chỉ có một khách.
+
+![Hình 3. Nhãn quyết định số ghế. Còn bao nhiêu ghế có người ngồi thì phải hỏi chính cỗ máy.](figs/03-vi.svg)
+
+::: {.verse}
+**Bữa tối ở bàn Số Hai**
+
+| Nhãn ghi hai người ăn,
+| Ta bày hai chiếc đĩa,
+| Hai ghế, hai cái khăn,
+| Hai thìa và hai nĩa.
+|
+| Tám giờ, chào Một-Không!
+| Nàng xin một lát bánh.
+| Ta ngồi chờ, ngồi trông,
+| Nồi canh đã nguội lạnh.
+|
+| "Còn ai nữa đâu nào?"
+| Nàng bảo, và cười khẽ.
+| Ghế bên chẳng ai vào,
+| Chiếc khăn nằm lặng lẽ.
 :::
 
-Vừa mới thắng xong thì chẳng ai muốn nghe rằng còn một cái tời thứ hai.
+Bữa tối này có hai quy tắc. Quy tắc thứ nhất: bàn nào cũng có ít nhất một khách. Sở dĩ có cái bàn ấy là vì $\det(A-\lambda I)=0$, mà cỗ máy có định thức bằng $0$ thì thế nào cũng đưa một mũi tên khác vector $\mathbf 0$ về vector $\mathbf 0$. Mũi tên đó chính là khách.
 
-Nó đứng ở cuối bến tàu thứ hai, giữa hai cây cột, vừa nhỏ vừa cũ. Cả năm nó chỉ có mỗi một việc là kéo cánh buồm xuất phát lên. Cánh buồm treo dưới một thanh gỗ dài. Một sợi dây buộc vào đầu trái thanh gỗ, một sợi buộc vào đầu phải, và tít trên hai cây cột, cách sàn gỗ hai mươi tư bước, có hai cái móc sắt đợi sẵn hai đầu ấy.
+Quy tắc thứ hai: khách không bao giờ nhiều hơn ghế. Hãy xem lý do với một cỗ máy ba hàng có hai vị khách độc lập ngồi ở bàn Số Hai:
 
-"Bốn giờ thì thuyền cá ra khơi," bà Sorrel nói. "Nếu cánh buồm đã nằm trên móc, họ sẽ báo cho mọi bến cảng dọc bờ biển là chủ nhật này có đua thuyền. Nếu chưa, họ cũng báo y như thế, là không có." Bà đặt cái đèn xuống. "Nhưng hai đầu phải lên bằng nhau. Một đầu mà cao hơn chừng một bàn tay thì móc trượt khỏi thanh gỗ, và cả đống rơi xuống đầu bà cháu mình."
+1. Ta đo mọi mũi tên bằng những bước theo vị khách thứ nhất, theo vị khách thứ hai, và theo một hướng thứ ba nào đó nằm ngoài mặt phẳng của hai vị. Đo như vậy, cỗ máy có một ma trận mới, gọi là $N$. Mỗi cột của $N$ cho biết một bước thuộc mỗi loại biến thành gì.
+2. Một bước theo vị khách thứ nhất được nhân đôi, nên cột đầu là $(2;0;0)$. Một bước theo vị khách thứ hai cũng được nhân đôi, nên cột sau là $(0;2;0)$. Cột thứ ba thì ta không biết gì, cứ gọi là $(a;b;c)$.
+3. Dưới đường chéo chính của $N$ toàn số $0$, nên phương trình đọc được ngay từ đường chéo chính (xem mục 8.2):
 
-"Thế cái tời bị sao ạ?" Oliver hỏi.
+$$N=\begin{pmatrix}2&0&a\\0&2&b\\0&0&c\end{pmatrix},\qquad(\lambda-2)^2(\lambda-c)=0$$
 
-"Trước thì chẳng sao cả. Nó là cái tời tốt nhất cảng. Mỗi vòng, trống nào đang có bao nhiêu dây thì cuốn thêm bấy nhiêu. Cứ quấn tay sáu bước bên trái, sáu bước bên phải, rồi quay hai vòng. Sáu, mười hai, hai mươi tư." Bà xoay đèn về phía trống trái. Ở đó treo một cái bánh xe nhỏ chẳng có việc gì mà ở đó. "Giờ trống trái cũng vẫn gấp đôi, nhưng nó còn lấy thêm đúng bằng số dây ở bên *phải*."
-
-![Hình 1. Cái tời thứ hai. Trống trái vướng phải một cái bánh xe của trống phải, nên đầu trái của thanh gỗ lên quá nhanh.](figs/1-sail.svg)
-
-Họ thử với mỗi trống một bước dây, và quay thật chậm.
-
-| Vòng | Trái | Phải |
-| --- | --- | --- |
-| 0 | 1 | 1 |
-| 1 | 3 | 2 |
-| 2 | 8 | 4 |
-| 3 | 20 | 8 |
-| 4 | 48 | 16 |
-
-Cánh buồm treo như lá cờ trên cây cột gãy. Bà Sorrel nói một từ không có trong quyển sách này.
-
-## Một con số gọi hai lần
-
-Oliver xoa tay. Cậu mệt, nhưng giờ cậu đã biết đường, và cậu thích đi trên con đường mà mình biết.
-
-"Mình hỏi xem nó có những con số nào," cậu nói, rồi viết.
-
-$$A=\begin{pmatrix}2&1\\0&2\end{pmatrix}\qquad\det(A-\lambda I)=(2-\lambda)(2-\lambda)$$
-
-"Hai," cậu nói. "Rồi lại hai."
-
-"Thế có tốt không?" bà Sorrel hỏi.
-
-"Không thể tốt hơn được ạ! Cái trục của bà Nell nói số 1 đến hai lần, và trong ngăn kéo là cả một bức tường. Cái tời này nói số 2 hai lần. Vậy trong ngăn kéo này cũng có một bức tường, mà ở chỗ phẳng thì bức tường là tất cả mọi thứ. Đường nào cũng là phố. Mình muốn dùng bản đồ nào cũng được." Cậu nhìn Alice và cố không mỉm cười. "Anh mở nhé?"
-
-"Anh mở đi," Alice nói.
-
-Cậu lấy 2 ra khỏi đường dốc.
-
-$$A-2I=\begin{pmatrix}0&1\\0&0\end{pmatrix}\qquad\text{vậy}\qquad y=0$$
-
-Cậu nhìn nó một lúc. Rồi cậu viết lại lần nữa ở bên dưới, nắn nót hơn, như thể tại chữ xấu.
-
-"Một câu hỏi," Alice nói khẽ. "Mà có hai lựa chọn. Còn lại một."
-
-Trong ngăn kéo có một con đường. Đó là con đường của trống phải trống không. Nếu bên phải không có dây thì trống trái chẳng có gì để lấy thêm, và nó chỉ gấp đôi. Mọi con đường khác đều bị bẻ cong về phía con đường ấy.
-
-"Nhưng phương trình nói *hai lần* cơ mà," Oliver nói.
-
-"Cái tời trước trận bão cũng nói hai lần," giáo sư nói. "Cháu thử tính xem."
-
-Oliver tính. Trước trận bão, chỗ bây giờ là số một thì khi ấy là số không. Phương trình vẫn thế, giống đến từng dấu. Với cái tời kia, con đường nào cũng là đường riêng của nó, còn với cái tời này thì chỉ còn đúng một. Vậy mà phương trình chẳng nhận ra điều gì khác cả.
-
-![Hình 2. Cùng một con số, gọi hai lần. Mỗi mũi tên cho biết đầu của một cặp dây bị kéo về đâu. Trước trận bão, mũi tên nào cũng giữ được đường của mình. Sau trận bão, chỉ còn hai mũi tên nằm ngang.](figs/2-before-after.svg)
-
-## Một dải vải buồm
-
-"Anh chưa thua đâu," Oliver nói.
-
-Cậu đi quanh cái tời một vòng, rồi một vòng nữa. Sau đó cậu lấy trong thùng ra một dải vải buồm cũ, quấn quanh cái bánh xe bên phải, cho bánh xe dày thêm một chút.
-
-"Bây giờ trống phải cuốn thêm nhiều hơn số nó có một tí. Không phải gấp hai mà gấp 2,1. Vậy hai con số là 2 và 2,1, và chúng *khác nhau*, mà số khác nhau thì lúc nào cũng cho đường khác nhau." Bút chì của cậu chạy vun vút. "Đường cũ là $(1,0)$. Đường mới là $(10,1)$, vì nó thành $(21;2{,}1)$. Hai con đường! Bản đồ của em đây."
-
-Đó là một ý hay. Hay đến nỗi trong chốc lát không ai nói gì, và ngay cả bà Sorrel cũng nhìn dải vải với vẻ kính trọng.
-
-"Cháu vẽ đi," giáo sư nói.
-
-Oliver quỳ xuống sàn gỗ với viên phấn. Con phố thứ nhất chạy thẳng dọc bến tàu. Con phố thứ hai bắt đầu từ cùng một góc rồi tách sang một bên, nhưng chỉ một chút thôi, như hai người vừa cãi nhau mà vẫn phải về chung một đường.
-
-"Thế mỗi trống một bước dây thì nhà ở đâu?" Alice hỏi.
-
-Cậu tính. "Số một trên phố mới," cậu nói chậm rãi. "Và số trừ chín trên phố cũ."
-
-$$\begin{pmatrix}1\\1\end{pmatrix}=\begin{pmatrix}10\\1\end{pmatrix}-9\begin{pmatrix}1\\0\end{pmatrix}$$
-
-"Có một bước dây mà đi xa thế," bà Sorrel nói.
-
-"Tại vải dày quá. Quấn vải vào thì nó không hẳn là cái tời *này* nữa. Cháu sẽ lấy cái gì mỏng hơn." Với một tờ giấy xé trong sổ, bánh xe cuốn gấp 2,01 lần. Lúc này số nhà là trừ chín mươi chín. Với tờ giấy bạc gói thanh sô-cô-la cuối cùng của bà Sorrel, thứ mỏng đến mức gần như không có, số nhà là trừ chín trăm chín mươi chín, và ở tận cuối bến tàu, một chiếc giày cũng che được cả hai con phố.
-
-![Hình 3. Tấm bản đồ của Oliver. Dải quấn trên bánh xe càng mỏng thì con phố thứ hai càng sát con phố thứ nhất, và muốn đến đâu cũng phải đi càng xa. Bỏ dải quấn đi thì chỉ còn một con phố.](figs/3-streets.svg)
-
-Oliver ngồi bệt xuống gót chân.
-
-"Nếu anh gỡ nó ra," cậu nói, "thì hai con phố là một."
-
-Không ai trả lời. Cậu gỡ tờ giấy bạc khỏi bánh xe, đưa trả bà Sorrel. Hai giờ hai mươi phút.
-
-"Nó không có bản đồ," cậu nói. "Anh sai rồi. Cái chốt là của em."
-
-Alice cứ tưởng mình sẽ vui.
-
-## Cỗ bài
-
-"Nhưng nó vẫn phải lên," bà Sorrel nói. "Có bản đồ hay không cũng thế."
-
-Giáo sư không nói gì. Nhưng ông đã đặt cỗ bài hôm thứ hai lên cái thùng, và một lần nữa ông đẩy nó bằng một ngón tay.
-
-Alice nhìn cỗ bài, rồi nhìn cái bảng ghi mỗi trống một bước dây.
-
-"Nó gấp đôi," cô nói. "Dù còn làm gì khác thì lúc nào nó cũng gấp đôi. Vậy mình bỏ phần gấp đôi ra đi." Cô chia dòng sau vòng thứ nhất cho 2, dòng tiếp theo cho 4, dòng tiếp nữa cho 8.
-
-| Vòng | 0 | 1 | 2 | 3 | 4 |
-| --- | --- | --- | --- | --- | --- |
-| Trái, bỏ phần gấp đôi | 1 | 1,5 | 2 | 2,5 | 3 |
-| Phải, bỏ phần gấp đôi | 1 | 1 | 1 | 1 | 1 |
-
-"Bên phải đứng yên," Oliver nói. Cậu đã định không nhìn, nhưng không nhịn được. "Còn bên trái thì tăng một nửa. Lần nào cũng *đúng* một nửa."
-
-"Là cỗ bài đấy," Alice nói. "Nó trượt. Trận bão chỉ làm nó thêm có thế thôi. Mỗi vòng nó gấp đôi mọi thứ, rồi đẩy đầu trái lên trước một đoạn bằng nửa bên phải. Nó không có con đường thứ hai, nhưng nó có một bước chân."
-
-Thế còn một người lúc nào cũng đi quá nửa bước thì bạn làm gì với họ?
-
-Lần này đến lượt bạn quấn dây. Khoan nhìn xuống cuối trang.
-
-::: {.play #level-sail}
-![](figs/play-still.svg)
-
-**Cánh buồm xuất phát.** Hãy quấn dây bằng tay lên hai cái trống, rồi quay tời. Hai đầu thanh gỗ đều phải dừng ở 24 bước. Có nhiều hơn một cách. Cách nào phải quấn tay ít nhất? Trên giấy: sau mỗi vòng, trái mới bằng hai lần trái cũ cộng một lần phải cũ, còn phải mới bằng hai lần phải cũ.
-:::
-
-"Thì cho họ xuất phát sau," Alice nói. "Hai vòng là hai nửa bước. Tức là đúng bằng cả bên phải. Vậy đầu trái phải xuất phát sau đúng bằng cả bên phải."
-
-"Bên phải sáu," Oliver nói. "Vậy bên trái phải ít hơn sáu là sáu." Cậu ngừng lại. "Thế là không có gì. Em định quấn *không bước nào* à?"
-
-"Em định quấn không bước nào."
-
-Bà Sorrel nhìn thanh gỗ nằm trên sàn. Một sợi dây quấn căng, còn sợi kia thõng xuống như dây giày. Ba mươi năm nay bà chưa thấy ai kéo buồm kiểu ấy, và bà nói thẳng như thế. Rồi bà quay tay quay.
-
-$$\begin{pmatrix}0\\6\end{pmatrix}\longmapsto\begin{pmatrix}6\\12\end{pmatrix}\longmapsto\begin{pmatrix}24\\24\end{pmatrix}$$
-
-Đầu phải lên một mình, sáu bước, chín, mười hai, và thanh gỗ dựng lên như cái thang. Rồi đầu trái tỉnh dậy đuổi theo, mỗi lúc một nhanh. Có một khoảnh khắc hai đầu cao bằng nhau, và đúng khoảnh khắc ấy hai cái móc kêu *tách*.
-
-Cánh buồm xuất phát mở ra trong gió đêm, đỏ và trắng, thẳng như một bức tranh.
-
-Đêm ấy giáo sư viết một câu, và lần này ông viết vào cả hai quyển sổ:
-
-> *Phương trình cho cháu biết một con số được gọi mấy lần. Hãy đến ngăn kéo mà đếm xem ai đến.*
-
-## Bí mật toán học
-
-Với mỗi trị riêng có hai cách đếm, và chúng có hai cái tên.
-
-**Bội đại số** là số lần phương trình nói con số ấy. Với $(\lambda-2)^2$ thì nó là 2. **Bội hình học** là số con đường độc lập trong ngăn kéo của nó, tức là số chiều của $E_\lambda$. Phương trình đếm được cái thứ nhất, còn muốn đếm cái thứ hai thì phải mở ngăn kéo.
-
-| Cỗ máy | Con số | Phương trình nói | Số đường trong ngăn |
-| --- | --- | --- | --- |
-| Cái tời thứ hai trước trận bão | 2 | hai lần | 2 |
-| Cái tời thứ hai sau trận bão | 2 | hai lần | 1 |
-| Cái trục có ba sợi dây | 1 | hai lần | 2 |
-| Cỗ bài | 1 | hai lần | 1 |
-
-Hai số đếm ấy không phải muốn ra sao cũng được:
+Dù $a$, $b$, $c$ là gì, thừa số $(\lambda-2)$ vẫn có mặt hai lần. Mà phương trình của cỗ máy cũng chính là phương trình của $N$, vì đổi cách đo không làm thay đổi định thức (xem mục 7.6). Vậy khách nào đến cũng mang theo ghế của mình. Nhiều hàng hơn, nhiều khách hơn thì cũng lý luận như thế:
 
 $$1\le\text{bội hình học}\le\text{bội đại số}$$
 
-Có ít nhất một con đường, vì không có đường thì con số ấy đã chẳng phải là trị riêng. Và số đường không bao giờ nhiều hơn số lần gọi. Nếu ngăn kéo của $\lambda$ có $g$ con đường độc lập, hãy lấy chúng làm $g$ con phố đầu tiên của một tấm bản đồ. Trên tấm bản đồ ấy, $\lambda$ đứng $g$ lần trên đường dốc, nên phương trình phải nói nó ít nhất $g$ lần.
+## Khi ghế nào cũng có người
 
-Bây giờ có thể chữa lại câu của Oliver. Nếu mọi nghiệm của phương trình đều là số thực, thì một cỗ máy có tấm bản đồ gồm những con đường riêng của nó đúng khi, với mỗi con số, gọi bao nhiêu lần thì có bấy nhiêu con đường đến. Con số nào chỉ được gọi một lần thì không thể có chuyện gì. Bạn chỉ cần mở ngăn kéo ra xem khi một con số được gọi từ hai lần trở lên.
+Giờ ta nói được khi nào một cỗ máy **chéo hóa được**, nghĩa là có đủ vector riêng để tách mọi mũi tên ra thành từng phần. Khi ấy, những ông nhân viên chỉ biết làm phép nhân cũng làm thay được cỗ máy (xem mục 8.4). Cỗ máy $n$ hàng cần $n$ vector riêng độc lập tuyến tính. Nếu phương trình của nó chỉ có nghiệm thực thì cái nhãn kê ra tất cả $n$ ghế. Khách ở những bàn khác nhau thì luôn độc lập với nhau. Vậy cỗ máy chéo hóa được khi và chỉ khi ghế nào cũng có người ngồi. Còn dù chỉ một ghế trống thì cỗ máy **không chéo hóa được**. Tiếng Anh gọi cỗ máy như thế là "defective", nghĩa là thiếu. Máy thiếu khách nhưng vẫn chạy tốt.
 
-Còn khi không có bản đồ thì vẫn có một bước chân. Hãy tách cái tời thành phần gấp đôi và phần trượt:
+| Cỗ máy | Bàn số | Ghế | Khách | Chéo hóa được? |
+|---|---:|---:|---:|---|
+| $\begin{pmatrix}2&1\\1&2\end{pmatrix}$ | 3 | 1 | 1 | được |
+| | 1 | 1 | 1 | |
+| $\begin{pmatrix}2&1&1\\1&2&1\\1&1&2\end{pmatrix}$ | 1 | 2 | 2 | được |
+| | 4 | 1 | 1 | |
+| $\begin{pmatrix}3&1&0\\0&3&0\\0&0&3\end{pmatrix}$ | 3 | 3 | 2 | không |
+| $\begin{pmatrix}3&1&0\\0&3&1\\0&0&3\end{pmatrix}$ | 3 | 3 | 1 | không |
 
-$$\begin{pmatrix}2&1\\0&2\end{pmatrix}=2I+N\qquad N=\begin{pmatrix}0&1\\0&0\end{pmatrix}\qquad N^2=0$$
+Bàn một ghế thì chẳng bao giờ sinh chuyện, vì ít nhất một khách sẽ đến mà nhiều nhất cũng chỉ một khách ngồi được. Bởi vậy cỗ máy có $n$ trị riêng khác nhau thì luôn ổn. Bàn nhiều ghế thì vẫn có thể đủ khách, như cỗ máy thứ hai trong bảng. Phải nhìn mới biết.
 
-Nếu chỉ trượt bằng $N$ hai lần liền thì chẳng còn lại gì. Vì thế bước chân lúc nào cũng dài như nhau, và $n$ vòng viết ra thật dễ:
+Mà phải nhìn cho kỹ, vì không phải lúc nào ghế trống cũng dễ thấy như ở máy của ông thợ may. Đây là một cỗ máy không có số $0$ nào, cũng chẳng có số $2$ nào:
 
-$$\begin{pmatrix}2&1\\0&2\end{pmatrix}^n=\begin{pmatrix}2^n&n\,2^{n-1}\\0&2^n\end{pmatrix}$$
+$$H=\begin{pmatrix}3&1\\-1&1\end{pmatrix}$$
 
-Cỗ máy nào có đủ mọi nghiệm thì cũng tách được như thế, thành những phần kéo giãn và những phần bước đi. Cách viết ấy gọi là **dạng Jordan**. Alice ghi cái tên này vào trang cuối quyển sổ, nơi cô để dành những thứ cho năm sau.
+Vết của nó là $4$, định thức là $3\cdot1-1\cdot(-1)=4$, nên nhãn vẫn là $(\lambda-2)^2=0$. Bớt $2$ ở mỗi số trên đường chéo chính. Hàng đầu nói $x+y=0$, hàng sau nói $-x-y=0$, cũng thế thôi, và chỉ có một khách là $(1;-1)$. Lúc nào cũng đếm khách theo một cách: giải hệ $(A-\lambda I)\mathbf v=\mathbf 0$ rồi đếm số hướng tự do.
 
-## Câu đố
+## Người khách thứ hai ở đâu
 
-1. Một cỗ máy cho ba sợi dây có các con số $\begin{pmatrix}3&1&0\\0&3&0\\0&0&3\end{pmatrix}$. Phương trình nói số 3 mấy lần, và có mấy con đường đến?
-2. Cỗ máy $\begin{pmatrix}3&1\\-1&1\end{pmatrix}$ trông chẳng giống cái tời thứ hai chút nào. Hãy tìm con số và con đường của nó.
-3. Bà Sorrel muốn quay tời một vòng chứ không phải hai. Bà phải quấn bao nhiêu dây lên mỗi trống? Và vì sao bà không thể quay ba vòng?
-4. Với những số $b$ nào thì cỗ máy $\begin{pmatrix}1&b\\0&4\end{pmatrix}$ có bản đồ?
+Alice không ưa cái ghế trống. Cô sửa một con số trong máy của ông thợ may, chỉ sửa một chút, và gọi chút ấy là $\varepsilon$, chữ cái người ta hay dùng cho những thứ nhỏ xíu:
 
-::: answers
-**1.** Ba lần, nhưng chỉ có hai con đường đến: $y$ phải bằng không, còn $x$ và $z$ thì tùy ý. Vậy nó không có bản đồ. **2.** Đường dốc cộng lại bằng 4 và định thức bằng 4, nên phương trình là $(\lambda-2)^2=0$. Con số là 2, và con đường duy nhất đi qua $(1,-1)$. Nó cùng loại với cái tời kia, chỉ là nhìn trên một tấm bản đồ khác. **3.** Sáu bước bên trái và mười hai bước bên phải, tức là quấn tay mười tám bước chứ không phải sáu. Với ba vòng thì trống phải cần 3 bước, còn trống trái phải bắt đầu từ $-1{,}5$. Không cái trống nào chứa ít hơn không. **4.** Với mọi số. Hai con số 1 và 4 khác nhau, mỗi số được gọi một lần, nên có hai con đường đến.
+$$\begin{pmatrix}2&1\\0&2+\varepsilon\end{pmatrix}$$
+
+Bây giờ có hai số khác nhau là $2$ và $2+\varepsilon$, và có hai khách là $(1;0)$ và $(1;\varepsilon)$. Có thể thử lại người khách thứ hai: cỗ máy đưa mũi tên ấy đến $(2+\varepsilon;\ 2\varepsilon+\varepsilon^2)$, đúng bằng $2+\varepsilon$ lần mũi tên cũ. Khi $\varepsilon$ nhỏ dần, mũi tên thứ hai hạ xuống sát mũi tên thứ nhất như lưỡi kéo khép lại, và khi $\varepsilon$ bằng $0$ thì hai mũi tên thành một.
+
+![Hình 4. Vector riêng thứ hai khi ε = 1, khi ε = 0,5, khi ε = 0,1, và cuối cùng khi ε = 0.](figs/04-vi.svg)
+
+Ai làm việc với số đo thật thì nên nhớ. Chỉ cần một sai số tí hon ở một con số trong máy của ông thợ may là lưỡi kéo hé ra, thế là có hai khách và cỗ máy chéo hóa được. Nhưng thử tách $(0;1)$ khi $\varepsilon=0{,}001$ mà xem:
+
+$$\begin{pmatrix}0\\1\end{pmatrix}=1000\begin{pmatrix}1\\0{,}001\end{pmatrix}-1000\begin{pmatrix}1\\0\end{pmatrix}$$
+
+Hai phần dài đến $1000$ gần như triệt tiêu nhau, chỉ để lại một mũi tên dài $1$. Phần dài mà sai một chút thì mũi tên ngắn sai rất nhiều.
+
+## Dấu vết của chiếc ghế trống
+
+Sau một trăm lần qua máy thì ra gì, ta có còn đoán trước được không? Với máy của bác thợ bánh thì dễ, vì $B^k$ nhân mọi thứ với $2^k$. Alice cho $(0;1)$ qua máy của ông thợ may mấy lần liền và ghi lại.
+
+| Số lần qua máy $k$ | Số thứ nhất | Số thứ hai | Số thứ nhất chia số thứ hai |
+|---:|---:|---:|---:|
+| 0 | 0 | 1 | 0 |
+| 1 | 1 | 2 | 0,5 |
+| 2 | 4 | 4 | 1 |
+| 3 | 12 | 8 | 1,5 |
+| 4 | 32 | 16 | 2 |
+| 5 | 80 | 32 | 2,5 |
+
+Số thứ hai cứ gấp đôi, đúng như mong đợi. Số thứ nhất cũng gấp đôi, nhưng mỗi lần lại được số thứ hai cho thêm quà. Sau $k$ lần thì đã nhận $k$ món. Món nhận sớm thì nhỏ nhưng được gấp đôi nhiều lần. Món nhận muộn thì lớn nhưng ít được gấp đôi. Vì vậy cuối cùng món nào cũng bằng nhau, bằng $2^{k-1}$. Chẳng hạn sau 3 lần, số thứ nhất đã nhận $1$, $2$ và $4$, đến lúc này đều thành $4$, cộng lại là $12$. Nói chung:
+
+$$T^k=\begin{pmatrix}2^k&k\,2^{k-1}\\0&2^k\end{pmatrix}$$
+
+Vậy là có thêm một thừa số mới, thừa số $k$. Thấy chữ $k$ ấy là biết có ghế trống. Mũi tên ngả dần về phía vị khách duy nhất, nhưng ngả chậm, vì mỗi lần qua máy thương số ở cột cuối chỉ tăng $0{,}5$.
+
+![Hình 5. Hướng của mũi tên (0; 1) sau 0 đến 8 lần qua máy của ông thợ may. Hướng ấy ngả dần về đường thẳng của (1; 0), mỗi lần một ít hơn.](figs/05-vi.svg)
+
+Cỗ máy $H$ ban nãy cũng thế, vì $H$ chính là $T$ cải trang. Ta đo bằng những bước theo vị khách $(1;-1)$ và theo $(1;0)$. Vị khách được nhân đôi, còn $(1;0)$ đi đến $(3;-1)$, tức là một lần $(1;-1)$ cộng hai lần $(1;0)$. Vậy hai cột mới là $(2;0)$ và $(1;2)$, đúng hai cột của $T$.
+
+Cỗ máy nào chỉ có trị riêng thực cũng làm được tương tự. Chọn hướng cho khéo thì các trị riêng nằm trên đường chéo chính, ngay phía trên đường chéo ấy có vài số $1$, cứ mỗi ghế trống một số. Mọi chỗ khác đều là số $0$. Đó gọi là **dạng Jordan**. Chứng minh thì để dành cho một cuốn sách sau. Thừa số đứng cạnh lũy thừa như thế còn xuất hiện trong công thức của cánh cửa đóng nhanh hết mức mà không đu qua đu lại. Những công thức ấy là chuyện của chương 9.
+
+## Con đường đã đi
+
+![Hình 6. Cách biết một bàn đã đủ khách hay chưa.](figs/06-vi.svg)
+
+Bác thợ bánh nhận thùng bên trái, ông thợ may nhận thùng bên phải, và ai cũng hài lòng. Ông trưởng ga chép mấy câu vào mặt sau tờ vận đơn:
+
+::: {.verse}
+**Cái nhãn nói gì**
+
+| Nhãn ghi số ghế mà thôi,
+|     Còn bao nhiêu khách đến ngồi, không ghi.
+| Muốn tường, trừ số ấy đi,
+|     Giải ra mấy hướng, đếm thì biết ngay.
+| Ít ra một khách tới đây,
+|     Nhiều thì vừa đủ ghế này, không hơn.
+| Đủ người, phép tính giản đơn,
+|     Thiếu người, thừa chữ $k$ vờn trên khăn.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+Vậy là hai cỗ máy có thể cùng phương trình mà vẫn khác nhau, và cái phân biệt chúng là số khách. Trong lúc mọi người khuân thùng, con mèo Euclid chui qua một cái cổng tròn phía sau nhà ga. Nhãn trên cổng ghi $\lambda^2+1=0$. Không số thực nào thỏa mãn phương trình đó. Nhãn không ghi con số nào thì biết dọn bàn ở đâu?
 
-Không cái tời thật nào cuốn thêm được đúng bằng số dây nó đang có. Trống như thế chỉ vài vòng là đầy, nên cái tời trong truyện chỉ quay hai vòng. Thanh gỗ thật cũng sẽ không lịch sự đứng chờ khi nó đã dựng lên như cái thang. Nhưng dải vải của Oliver thì thật hơn vẻ ngoài. Gần như cỗ máy nào cũng có bản đồ, và nếu gặp một cỗ máy không có, chỉ cần thay đổi mỏng như tờ giấy bạc là nó có ngay. Chỉ có điều tấm bản đồ ấy không ai dùng được. Một chiếc máy tính phải làm việc với hai con phố sát nhau như thế sẽ phải trừ những số nhà rất lớn cho nhau, và khi trừ thì nó đánh mất những chữ số cuối.
+## Bí mật toán học
 
-## Trên bến tàu
+> Cho $\lambda$ là một trị riêng của ma trận $A$ cỡ $n\times n$.
+>
+> **Bội đại số:** số lần $\lambda$ là nghiệm của $p_A(\lambda)=\det(\lambda I-A)$.
+>
+> **Bội hình học:** $\dim E_\lambda$, tức là số vector riêng độc lập tuyến tính ứng với trị riêng này, bằng $n$ trừ đi hạng của $A-\lambda I$.
+>
+> **Luôn luôn:** $1\le$ bội hình học $\le$ bội đại số.
+>
+> **Chéo hóa được:** nếu cả $n$ nghiệm của $p_A$, tính cả bội, đều là số thực thì $A$ chéo hóa được khi và chỉ khi hai bội bằng nhau với mọi trị riêng. Chỉ cần một trị riêng có hai bội khác nhau là $A$ **không chéo hóa được**.
 
-Bốn giờ, đoàn thuyền cá ra khơi. Từng chiếc một đi qua dưới cánh buồm xuất phát, và chiếc nào cũng rung chuông.
+Bội đại số đọc ra từ đa thức, bội hình học có được nhờ giải một hệ phương trình. Hạng là số phương trình thật sự nói thêm điều mới trong hệ ấy, nên $n$ trừ đi hạng chính là số hướng tự do.
 
-Oliver không rung gì cả. Cậu ngồi trên cái thùng, quyển sổ mở ở trang có cái khung. Cậu gạch đi một chữ. Rồi vì là người thật thà, kể cả lúc bốn giờ sáng, cậu viết ra tất cả:
+## Sổ tay của Alice
 
-::: verse
-| Phương trình réo gọi hai lần,
-| Mà trong ngăn có một thân bước ra.
-| Đếm tên, chẳng đếm đường xa,
-| Thì đêm nay đúng anh là người thua.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Cùng đa thức, khác cỗ máy | Hai thùng hàng một nhãn | Đừng chỉ tin vào trị riêng |
+| Bội đại số | Ghế quanh bàn | Đếm nghiệm |
+| Bội hình học | Khách đến ăn | Đếm hướng |
+| Ít nhất là 1, nhiều nhất là bội đại số | Một khách chắc chắn đến, ai cũng có ghế | Chỉ phải xem những bàn nhiều ghế |
+| Chéo hóa được | Ghế nào cũng có người | Biết có tách được mọi mũi tên không |
+| Hai vector riêng thành một | Lưỡi kéo khép lại | Cẩn thận với những số gần bằng nhau |
+| Thừa số $k$, dạng Jordan | Mỗi lần qua máy một món quà | Tính lũy thừa khi không chéo hóa được |
+
+## Thử nghĩ xem
+
+1. Một ma trận có $5$ hàng, một trị riêng của nó có bội đại số là $2$. Bội hình học của trị riêng ấy có thể là bao nhiêu?
+2. Với những số $b$ nào thì $\begin{pmatrix}1&b\\0&4\end{pmatrix}$ chéo hóa được? Còn $\begin{pmatrix}4&b\\0&4\end{pmatrix}$ thì sao?
+3. Một ma trận hai hàng chéo hóa được, và nhãn của nó là $(\lambda-2)^2=0$. Trong thùng là cỗ máy nào?
+
+::: {.answers}
+**Lời giải.** 1. Là $1$ hoặc $2$. Số hàng của ma trận không ảnh hưởng gì. 2. Ma trận đầu thì với mọi $b$, vì $1$ và $4$ khác nhau. Ma trận sau thì chỉ khi $b=0$, còn khi $b\ne0$ thì có hai ghế mà chỉ một khách. 3. Chỉ có thể là máy của bác thợ bánh. Bàn Số Hai có hai khách độc lập, nên mũi tên nào cũng ghép từ những phần được nhân đôi, vì thế mũi tên nào cũng được nhân đôi.
 :::
 
-*Cỗ máy ~~nào cũng~~ có một tấm bản đồ như thế nếu có đủ đường đến*, dòng bên dưới viết.
+## Ghi chú lịch sử
 
-"Ý dùng dải vải hay lắm," Alice nói.
+**Ba ông cùng tên Jordan.** Camille Jordan (1838 đến 1922) là một kỹ sư người Pháp, vừa làm việc vừa nghiên cứu toán. Bộ khảo luận về đại số của ông ra đời năm 1870, trong đó có định lý về dạng ma trận mang tên ông. Ở đấy ông không nói về những con số quen thuộc mà về một kho số hữu hạn, đếm hết vòng thì quay lại từ đầu như trên mặt đồng hồ. Có vẻ ông không biết rằng Karl Weierstrass đã tìm ra những kết quả cùng loại trước mình. Ông Jordan trong phép khử Gauss-Jordan là người khác, tên là Wilhelm, dùng phép khử vào việc đo đất. Còn ông Jordan trong đại số Jordan là người thứ ba, nhà vật lý Pascual. Rắc rối y như trên sân ga, một cái nhãn dán cho mấy thùng hàng.
 
-"Hay cho một cái tời khác."
-
-Cô không biết đáp thế nào, nên cô ngồi xuống cái thùng, bên cạnh cậu. Cái thùng chỉ vừa cho một người rưỡi. Cái chốt của cánh buồm xuất phát nằm trong túi cô. Nó bằng sắt, và nặng hơn vẻ ngoài của nó.
-
-"Vẫn còn may," bà Sorrel nói, bà vốn không giỏi an ủi người khác. "Một con đường thì cũng là đường."
-
-"Còn tệ hơn được nữa ạ?" Oliver hỏi. "Có cỗ máy nào không có con đường nào không?"
-
-Alice định nói là không. Nhưng giáo sư đã quay người lại, và ông đang nhìn lên đồi, về phía ngôi nhà của mình. Lúc này trời không một gợn gió. Ánh sáng xám đầu tiên đã chạm mái nhà, và trên đó, chiếc chong chóng đang quay, và quay, và quay.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Người ấy là ai? · Người kỹ sư và hai người trùng tên**
-
-Camille Jordan sinh năm 1838 ở Lyon. Ông học để làm kỹ sư và đã làm kỹ sư thật, lúc đầu ở Privas, rồi ở Chalon-sur-Saône, rồi ở Paris, vừa làm vừa viết toán. Quyển sách lớn của ông về các phép thế ra đời năm 1870, và trong đó có cái dạng mà Alice ghi ở trang cuối. Ông có tám người con, và ba trong sáu người con trai mất trong Chiến tranh thế giới thứ nhất. Trong toán học còn hai cái tên giống tên ông mà không phải ông. Jordan trong "phép khử Gauss-Jordan" là Wilhelm Jordan, người đo đạc đất đai ở Đức. Jordan trong "đại số Jordan" là nhà vật lý Pascual Jordan. Ba người có cùng một tên, nên phải mở ngăn kéo ra mới biết ai đến.
-
-*Nguồn: MacTutor, "Camille Jordan"; J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", vần J.*
-:::
-
-::: card
-**Chuyện xảy ra thế nào? · Vải và sách**
-
-Nếu đẩy cho cỗ bài trượt đi, nó thành nghiêng, nhưng vẫn chiếm đúng từng ấy chỗ. Bonaventura Cavalieri ở Bologna đã dựng cả một phương pháp trên ý nghĩ ấy. Năm 1647, năm ông mất, ông mời người đọc hãy coi các hình phẳng như tấm vải dệt bằng những sợi chỉ song song, và các vật thể như quyển sách làm bằng những trang giấy song song. Ông nói ngay hình ảnh ấy chưa đúng ở đâu: chỉ thật và giấy thật thì có bề dày, và chỉ có một số hữu hạn. Ở Trung Quốc, Tổ Hằng đã dùng một nguyên lý như thế để tính thể tích quả cầu từ hơn một nghìn năm trước đó.
-
-*Nguồn: Cavalieri, Exercitationes geometricae sex, 1647, trang 3 và 4, theo bản dịch; MacTutor, "Zu Geng".*
-:::
-
-::: links
-**Truyện sau:** 8.6, *Mũi tên bước vào thế giới số ảo*. Chiếc chong chóng không có con đường nào cả, và Alice bảo là chẳng có gì để tìm.
-
-**Quay lại:** 8.1, *Mũi tên không chịu đổi phương*, nơi bạn có thể tự tay đẩy cỗ bài, và 8.3, *Một gia đình những mũi tên bất biến*, nơi một con số được gọi hai lần mang đến cả một bức tường.
-
-**Bưu thiếp từ ga F1** (Vương quốc Vì Sao): *"Oliver thân mến, chúng tôi có một cái kệ dành cho những câu bắt đầu bằng chữ Mọi. Phần lớn quay về với một chữ bị gạch. Câu của cậu có nhiều bạn lắm. Edmund & Sons, chi nhánh Ngã Tư."*
-
-**Bưu thiếp từ ga A2** (Những chiều không gian vô hình): *"Alice thân mến, cái tên ở trang cuối đang đợi cô ở đây. Nó đi kèm một bộ cầu thang nhỏ, và không hai căn phòng nào có bộ giống nhau. Edmund & Sons, chi nhánh Gác Mái."*
-
-**Trong Math3 Handbook:** A1, mục 8.5, định nghĩa `def:algebraic-multiplicity` và `def:geometric-multiplicity`, định lý `thm:multiplicity-bound` và nhận xét `rem:eig-jordan`.
-:::
+*Nguồn: MacTutor, "Marie Ennemond Camille Jordan".*

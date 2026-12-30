@@ -1,8 +1,8 @@
 name: Release
 
 # By hand: a patch release after some pull requests, or a minor release at the end of a milestone.
-# Each Monday: a patch release, if content/ changed after the last release.
-# A release by hand makes only the books whose content changed, and takes the others from the last release. On Monday all books are made again.
+# Every three hours: a patch release, if content/ changed after the last release.
+# A release makes only the books whose content changed, and takes the others from the last release. On Monday all books are made again.
 on:
   workflow_dispatch:
     inputs:
@@ -16,7 +16,8 @@ on:
         type: boolean
         default: false
   schedule:
-    - cron: "17 5 * * 1"
+    - cron: "47 */3 * * *"
+    - cron: "17 5 * * 1" # this line is the full build, see the job "build"
 
 permissions: {}
 
@@ -57,7 +58,7 @@ jobs:
       attestations: read # checks the signature of the last release
     with:
       version: ${{ needs.plan.outputs.version }}
-      full: ${{ github.event_name == 'schedule' || inputs.full }}
+      full: ${{ github.event.schedule == '17 5 * * 1' || inputs.full == true }}
 
   publish:
     name: Publish

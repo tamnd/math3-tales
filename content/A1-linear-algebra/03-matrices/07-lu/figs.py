@@ -1,112 +1,179 @@
-"""The pictures of A1 3.7. The triangles and the loads come from sums.py."""
-from kit import BLUE, GOLD, GREEN, INK, PAPER, RED, SOFT, WOOD, arrow, line, person, save, text
-from sums import LOADS, LOW, UP, A, down, up
+"""The seven pictures of A1 3.7: the three steps, the third row of the card, the two staircases, the cost, the rows that change places, the calculator, the road."""
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import EACH, FIRST, SLIPS, TINY, WORK, A, L, U, calculator, down, eliminate, up
 
-BRASS, FLOOR = '#d2ad55', '#9b958a'
-
-
-def table(x, y, rows, w=40, h=34, cs=None, fs=20, fill='#fff'):
-    """A table of numbers; (x, y) is the corner at the upper left. cs gives a colour for each row and column."""
-    b = [f'<rect x="{x}" y="{y}" width="{w*len(rows[0])}" height="{h*len(rows)}" rx="4" fill="{fill}" stroke="{INK}" stroke-width="1.8"/>']
-    for r, row in enumerate(rows):
-        for c, n in enumerate(row): b.append(text(x+w*(c+.5), y+h*(r+.5)+fs*.34, str(n).replace('-', '−'), fs, cs(r, c) if cs else INK))
-    return b
-
-
-def plate(x, y, m, s=1.0, cs=None):
-    """A brass plate; (x, y) is its middle."""
-    return ''.join(table(round(x-33*s, 1), round(y-27*s, 1), (m[:2], m[2:]), round(33*s, 1), round(27*s, 1), cs, round(20*s, 1), BRASS))
-
-
-
-def num(v):
-    """A number as a reader writes it."""
-    return f'{float(v):g}'
-
-
-CAT = f'''<g fill="{INK}"><ellipse rx="42" ry="15"/><circle cx="38" cy="-10" r="12.5"/><path d="M28 -17 L29 -32 L38 -21 Z M39 -21 L49 -31 L50 -15 Z"/>
-<path d="M-36 6 Q-60 16 -30 14" fill="none" stroke="{INK}" stroke-width="7" stroke-linecap="round"/></g>
-<g stroke="{PAPER}" stroke-width="1.6" fill="none"><path d="M31 -10 q3 3 6 0 M41 -10 q3 3 6 0"/></g>'''
-
-
-# ---- 1: the ledger on the bench
-b = ['<rect width="760" height="380" fill="#7d4434"/>']
-for r in range(15):
-    b.append(line(0, 18*r, 760, 18*r, '#6a3729', 1.4))
-    b += [line(38*k+(19 if r % 2 else 0), 18*r, 38*k+(19 if r % 2 else 0), 18*r+18, '#6a3729', 1.4) for k in range(21)]
-b += [f'<rect y="262" width="760" height="118" fill="{FLOOR}"/>', f'<rect x="600" y="30" width="120" height="120" fill="#27364d" stroke="{WOOD}" stroke-width="8"/>', line(660, 30, 660, 150, WOOD, 5), line(600, 90, 720, 90, WOOD, 5)]
-b += [f'<circle cx="{x}" cy="{y}" r="1.8" fill="{PAPER}"/>' for x, y in ((622, 52), (640, 74), (684, 48), (706, 70), (676, 118), (624, 126))]
-b += [line(380, 0, 380, 52, INK, 2.5), f'<path d="M346 78 L364 50 H396 L414 78 Z" fill="#3f6b52" stroke="{INK}" stroke-width="2"/><path d="M352 80 L212 262 H548 L408 80 Z" fill="#ffe7a0" opacity=".28"/><ellipse cx="380" cy="80" rx="15" ry="7" fill="#fff3c4"/>']
-b += [person('edmund', 170, 330, 1.25, 1, -30), person('oliver', 80, 338, 1.2, 1, -20), person('alice', 596, 338, 1.25, -1, -36), person('abel', 696, 340, 1.12, -1, 20)]
-b += [f'<ellipse cx="634" cy="208" rx="26" ry="6" fill="#fff" stroke="{INK}" stroke-width="1.6"/><path d="M616 204 v-12 h16 v12 Z M630 204 v-15 h16 v15 Z" fill="#c98d4a" stroke="{INK}" stroke-width="1.4"/>']
-b += [f'<rect x="206" y="262" width="352" height="16" rx="3" fill="{WOOD}" stroke="{INK}" stroke-width="2"/><rect x="226" y="278" width="16" height="84" fill="{WOOD}" stroke="{INK}" stroke-width="1.6"/><rect x="522" y="278" width="16" height="84" fill="{WOOD}" stroke="{INK}" stroke-width="1.6"/>']
-b += [f'<path d="M262 260 L284 212 Q336 200 384 214 Q432 200 482 212 L506 260 Q440 246 384 260 Q326 246 262 260 Z" fill="{PAPER}" stroke="{INK}" stroke-width="2"/>', line(384, 214, 384, 260, INK, 2)]
-for i, row in enumerate(A): b += [text(314+42*j, 228+20*i, v, 18) for j, v in enumerate(row)]
-b += [f'<g transform="translate(440 224)">{CAT}</g>']
-save('1-ledger.svg', 760, 380, b, 'An evening in the shed: under a lamp a thick ledger lies open on the bench, with the numbers 2, 1, 4 and 5 on the left page, and the cat lies on the right page')
-
-# ---- 2: three loads, side by side
-b = []
-for k, load in enumerate(LOADS[:3]):
-    x, z = 16+246*k, down(LOW, load)
-    b += [f'<rect x="{x}" y="14" width="226" height="262" rx="5" fill="#fff" stroke="{INK}" stroke-width="2"/>', f'<rect x="{x+12}" y="54" width="118" height="208" rx="6" fill="#dfe7ee"/>', f'<rect x="{x+142}" y="54" width="70" height="208" rx="6" fill="#fbe0d4"/>']
-    b += [f'<circle cx="{x+113}" cy="34" r="14" fill="{GOLD}" stroke="{INK}" stroke-width="1.4"/>', text(x+113, 40, k+1, 17)]
-    for y, rows, right in ((92, A, load), (196, UP, z)):
-        for i, row in enumerate(rows):
-            b += [text(x+46+50*j, y+36*i, num(v), 25, BLUE) for j, v in enumerate(row)]
-            b.append(text(x+177, y+36*i, num(right[i]), 25, RED))
-    b.append(arrow(x+71, 140, x+71, 168, BLUE, 3, 9))
-    b.append(arrow(x+177, 140, x+177, 168, RED, 3, 9))
-save('2-pages.svg', 740, 290, b, 'Three pages of the ledger; the blue numbers on the left, 2 1 4 5 and below them 2 1 0 3, are the same on each page, and only the red numbers on the right differ')
-
-# ---- 3: the coach goes through two rooms
-load, z = LOADS[4], down(LOW, LOADS[4])
-x = up(UP, z)
+GREEN = '#4d7c5a'
+TEXT = {
+    'en': dict(thousand=',',
+        goods=['tea', 'sugar', 'candles'], table='the table', slip='slip', times='take away', row='row', of='row', card='row 3 of L', rest='rows of U', old='row 3 of the table',
+        order='order b', boxes='boxes x', down='down by L', up='up by U',
+        again=['begin again', 'each time'], keep=['keep', 'L and U'], unit='millions of steps', small='tea', large='sugar', before='before', after='after', zero='pivot 0', one='pivot 1',
+        true='true answer', wrong=['with the', 'tiny pivot'],
+        road=[('Two, one, three', 'steps of the table'), ('Card L', 'what was taken'), ('Rest U', 'a triangle'), ('Down and up', 'one unknown a step'),
+              ('Pay once', 'then each slip is cheap'), ('Rows change places', 'if the pivot is small')],
+        titles=['The table goes through three steps with the numbers 2, 1 and 3 to a triangle',
+                'One times (1, 2, 1), three times (0, 1, 1) and one times (0, 0, 2) give (1, 5, 6)',
+                'The order 7, 17, 20 becomes 7, 3, 4 on the way down and 3, 1, 2 on the way up',
+                'A bar of 66,900 million steps above a bar of 870 million steps',
+                'The rows of the table and the numbers of the slip change places together',
+                'Two lines cross near the point (1, 1). The wrong answer of the calculator is the point (0, 1)',
+                'Six steps: two one three, card, rest, down and up, pay once, rows change places']),
+    'vi': dict(thousand='\u2009',
+        goods=['trà', 'đường', 'nến'], table='bảng', slip='phiếu', times='bớt đi', row='hàng', of='hàng', card='hàng 3 của L', rest='các hàng của U', old='hàng 3 của bảng',
+        order='đơn hàng b', boxes='số hộp x', down='xuống cầu thang L', up='lên cầu thang U',
+        again=['làm lại', 'từ đầu'], keep=['giữ lại', 'L và U'], unit='triệu phép tính', small='trà', large='đường', before='trước', after='sau', zero='phần tử trụ 0', one='phần tử trụ 1',
+        true='nghiệm đúng', wrong=['với phần tử', 'trụ quá nhỏ'],
+        road=[('Hai, một, ba', 'các bước của bảng'), ('Tấm thẻ L', 'những gì đã bớt'), ('Phần còn lại U', 'một tam giác'), ('Xuống rồi lên', 'mỗi bậc một ẩn'),
+              ('Làm một lần', 'rồi phiếu nào cũng nhanh'), ('Đổi chỗ hàng', 'khi phần tử trụ nhỏ')],
+        titles=['Bảng qua ba bước với các số 2, 1 và 3 thì thành tam giác',
+                'Một lần (1, 2, 1), ba lần (0, 1, 1) và một lần (0, 0, 2) cộng lại thành (1, 5, 6)',
+                'Đơn hàng 7, 17, 20 thành 7, 3, 4 khi đi xuống và thành 3, 1, 2 khi đi lên',
+                'Thanh 66\u2009900 triệu phép tính nằm trên thanh 870 triệu phép tính',
+                'Các hàng của bảng và các số trên phiếu cùng đổi chỗ',
+                'Hai đường thẳng cắt nhau gần điểm (1, 1). Kết quả sai của máy tính là điểm (0, 1)',
+                'Sáu bước: hai một ba, tấm thẻ, phần còn lại, xuống rồi lên, làm một lần, đổi chỗ hàng']),
+}
 
 
-def room(cx, m, tint, downwards):
-    """A room with its plate on the wall, a door on each side and the way inside."""
-    s = [f'<path d="M{cx-88} 58 L{cx} 14 L{cx+88} 58 Z" fill="#a9553f" stroke="{INK}" stroke-width="2"/>', f'<rect x="{cx-80}" y="58" width="160" height="150" fill="{tint}" stroke="{INK}" stroke-width="2"/>']
-    s += [line(cx-80, 88, cx-80, 182, PAPER, 6), line(cx+80, 88, cx+80, 182, PAPER, 6), plate(cx+12, 133, [num(v) for r in m for v in r], 1.35)]
-    y = (92, 178) if downwards else (178, 92)
-    return [*s, arrow(cx-54, y[0], cx-54, y[1], GREEN, 4.5, 13)]
+def words(m, num):
+    return [[num(v) for v in row] for row in m]
 
 
-def pair(cx, v, c):
-    return [f'<rect x="{cx-31}" y="86" width="62" height="94" rx="6" fill="#fff" stroke="{c}" stroke-width="2.4"/>', text(cx, 124, num(v[0]), 27, c), text(cx, 166, num(v[1]), 27, c)]
+def steps(t, num):
+    """Four tables. The number of each step stands on its arrow and the slip changes below."""
+    s = Sheet(700, 262)
+    stages, used = eliminate(A)
+    slips = [list(FIRST)]
+    for i, k, f in used:
+        b = list(slips[-1])
+        b[i] -= f * b[k]
+        slips.append(b)
+    for n, (m, b) in enumerate(zip(stages, slips, strict=True)):
+        x0 = 14 + n * 190
+        s.matrix(x0, 44, words(m, num), w=32, h=42, fill=lambda i, j, m=m, n=n: (GREEN, .3) if n and i > j and m[i][j] == 0 else (SAND, 1))
+        s.text(x0 + 50, 28, t['table'] if n == 0 else num(n) + '.', INK if n == 0 else '#666', size=15, bold=True)
+        s.text(x0 + 50, 222, t['slip'], '#666', size=14)
+        s.text(x0 + 50, 244, ', '.join(num(v) for v in b), BLUE, size=16)
+        if n < 3:
+            i, k, f = used[n]
+            s.arrow(x0 + 112, 108, x0 + 176, 108, ORANGE, 3)
+            s.text(x0 + 144, 94, num(f), ORANGE, size=26, bold=True)
+            s.text(x0 + 144, 196, f'{t["row"]} {i + 1}', size=14)
+            s.text(x0 + 144, 214, f'− {num(f)} × {t["of"]} {k + 1}', size=14)
+    return s
 
 
-b = [*pair(42, load, RED), arrow(78, 133, 110, 133, INK, 3, 10), *room(204, LOW, '#f3e3bd', True), arrow(292, 133, 322, 133, INK, 3, 10), *pair(360, z, RED)]
-b += [arrow(396, 133, 428, 133, INK, 3, 10), *room(522, UP, '#d6e4ee', False), arrow(610, 133, 640, 133, INK, 3, 10), *pair(678, x, BLUE)]
-save('3-rooms.svg', 724, 222, b, 'The numbers 7 and 20 go into the first room, where one goes down, and come out as 7 and 6; in the second room one goes up, and they come out as 2.5 and 2')
+def mix(t, num):
+    s = Sheet(700, 250)
+    for i, c in enumerate((BLUE, ORANGE, GREEN)):
+        y = 44 + i * 62
+        s.cell(60, y, 54, 44, num(L[2][i]), c, .3, bold=True)
+        s.text(140, y + 28, '×', size=20)
+        for j, v in enumerate(U[i]):
+            s.cell(166 + j * 58, y, 54, 44, num(v), c, .3)
+        s.path(f'M 350 {y + 22} C 400 {y + 22} 400 128 448 128', stroke=c, width=2.5)
+    s.arrow(446, 128, 462, 128, INK, 2.5)
+    for j, v in enumerate(A[2]):
+        s.cell(474 + j * 58, 106, 54, 44, num(v), SAND, 1, bold=True)
+    s.text(87, 28, t['card'], bold=True, size=15)
+    s.text(253, 28, t['rest'], bold=True, size=15)
+    s.text(561, 90, t['old'], bold=True, size=15)
+    return s
 
-# ---- 4: one full table and two triangles
-b, n, s = [], 6, 27
+
+def stairs(t, num):
+    """Two real staircases. On each step stands its equation, and the numbers used there come from the steps before."""
+    s = Sheet(700, 388)
+    c, x = down(FIRST), up(down(FIRST))
+    top, h, floor = 110, 62, 322
+    first = [f'c₁ = {num(FIRST[0])}', f'c₂ = {num(FIRST[1])} − {num(L[1][0])} · {num(c[0])} = {num(c[1])}',
+             f'c₃ = {num(FIRST[2])} − {num(L[2][0])} · {num(c[0])} − {num(L[2][1])} · {num(c[1])} = {num(c[2])}']
+    second = [f'x₁ = {num(c[0])} − {num(U[0][1])} · {num(x[1])} − {num(U[0][2])} · {num(x[2])} = {num(x[0])}',
+              f'x₂ = {num(c[1])} − {num(U[1][2])} · {num(x[2])} = {num(x[1])}', f'x₃ = {num(c[2])}/{num(U[2][2])} = {num(x[2])}']
+    for i, (a, b) in enumerate(((14, 94), (94, 174), (174, 352))):
+        y = top + i * h
+        s.rect(a, y, b - a, floor - y, BLUE, BLUE, 1.5, opacity=.2)
+        s.text(a + 4, y - 12, first[i], BLUE, at='start', size=16, bold=True)
+    for i, (a, b) in enumerate(((606, 686), (526, 606), (352, 526))):
+        y = top + i * h
+        s.rect(a, y, b - a, floor - y, GREEN, GREEN, 1.5, opacity=.2)
+        s.text(b - 4, y - 12, second[i], GREEN, at='end', size=16, bold=True)
+    s.text(14, 34, f'{t["order"]} = ({", ".join(num(v) for v in FIRST)})', at='start', bold=True)
+    s.text(686, 34, f'{t["boxes"]} = ({", ".join(num(v) for v in x)})', at='end', bold=True)
+    s.text(352, 174, f'c = ({", ".join(num(v) for v in c)})', bold=True)
+    s.arrow(30, 344, 336, 344, BLUE, 3)
+    s.text(183, 370, f'{t["down"]}:  L c = b', BLUE, bold=True)
+    s.arrow(368, 344, 670, 344, GREEN, 3)
+    s.text(519, 370, f'{t["up"]}:  U x = c', GREEN, bold=True)
+    return s
 
 
-def tiles(ox, kind, c):
-    q = [f'<rect x="{ox}" y="20" width="{n*s}" height="{n*s}" fill="#fff" stroke="{INK}" stroke-width="1.8"/>']
-    for i in range(n):
-        for j in range(n):
-            full = kind == 'A' or (kind == 'L' and i >= j) or (kind == 'U' and i <= j)
-            q.append(f'<rect x="{ox+s*j+2}" y="{20+s*i+2}" width="{s-4}" height="{s-4}" rx="3" fill="{c if full else "#f1ede2"}"/>')
-            if kind == 'L' and i == j: q.append(text(ox+s*(j+.5), 20+s*(i+.5)+6, 1, 17, '#fff'))
-    return [*q, text(ox+n*s/2, 212, kind, 24)]
+def cost(t, num):
+    s = Sheet(700, 190)
+    long, short = (WORK + EACH) * SLIPS / 1e6, (WORK + EACH * SLIPS) / 1e6
+    full = 460
+    for y, name, v, c, shown in ((26, t['again'], long, ORANGE, round(long, -2)), (100, t['keep'], short, GREEN, round(short, -1))):
+        s.text(122, y + 20, name[0], at='end', size=15, bold=True)
+        s.text(122, y + 38, name[1], at='end', size=15, bold=True)
+        s.rect(136, y, full * v / long, 50, c, opacity=.75)
+        s.text(146 + full * v / long, y + 31, f'{int(shown):,}'.replace(',', t['thousand']), c, at='start', size=17, bold=True)
+    s.text(136, 176, t['unit'], '#666', at='start', size=15)
+    return s
 
 
-b = [*tiles(20, 'A', '#5b7fb5'), text(208, 112, '=', 34), *tiles(236, 'L', '#a9713a'), *tiles(422, 'U', '#3d7f69')]
-save('4-triangles.svg', 604, 224, b, 'A square table with all places full is the product of a table with a lower triangle and ones on its diagonal, and a table with an upper triangle')
+def swap(t, num):
+    s = Sheet(700, 230)
+    rows, slip = ((0, 1), (1, 1)), (3, 10)
+    for x0, order, head, word, c in ((70, (0, 1), t['before'], t['zero'], ORANGE), (448, (1, 0), t['after'], t['one'], GREEN)):
+        s.text(x0 + 56, 26, f'{t["table"]}, {head}', bold=True, size=15)
+        s.text(x0 + 172, 26, t['slip'], bold=True, size=15)
+        for k, r in enumerate(order):
+            y, col = 46 + k * 62, (BLUE, ORANGE)[r]
+            s.text(x0 - 10, y + 30, (t['small'], t['large'])[r], at='end')
+            for j, v in enumerate(rows[r]):
+                s.cell(x0 + j * 56, y, 52, 48, num(v), col, .28)
+            s.cell(x0 + 146, y, 52, 48, num(slip[r]), col, .28, bold=True)
+        s.ring(x0 + 26, 70, 22, 20, c, 2.5, dash='')
+        s.text(x0 + 26, 194, word, c, bold=True, size=15)
+        s.line(x0 + 26, 162, x0 + 26, 178, c, 2)
+    for a, b in ((70, 132), (132, 70)):
+        s.arrow(290, a, 380, b, INK, 2.5)
+    return s
 
-# ---- 5: a hundred loads with a thousand unknowns: one square is two thirds of a billion steps
-b, u = [], 24
-for k in range(100): b.append(f'<rect x="{20+u*(k % 10)}" y="{16+u*(k//10)}" width="{u-3}" height="{u-3}" rx="2" fill="{RED}"/>')
-solve = 100*2*1000**2/(2/3*1000**3)
-b += [f'<rect x="400" y="{16+u*9}" width="{u-3}" height="{u-3}" rx="2" fill="{BLUE}"/>', f'<rect x="{400+u}" y="{16+u*9}" width="{(u-3)*solve:.1f}" height="{u-3}" rx="1.5" fill="{GREEN}"/>', line(320, 16, 320, 253, SOFT, 2)]
-save('5-hundred.svg', 520, 270, b, 'On the left a hundred red squares of work, on the right one blue square and a narrow green strip')
 
-# ---- the play, standing still
-b = ['<rect x="12" y="14" width="190" height="140" rx="8" fill="#dfe7ee"/><rect x="214" y="14" width="86" height="140" rx="8" fill="#fbe0d4"/>']
-for i, row in enumerate(UP): b += [text(66+80*j, 66+58*i, num(v), 34, BLUE) for j, v in enumerate(row)]
-b += [text(257, 66, 7, 34, RED), text(257, 124, 6, 34, RED), arrow(322, 142, 322, 26, GREEN, 5, 14)]
-for y, h, v in ((42, 24, '2'), (104, 30, '2.5')): b += [f'<path d="M{384-h} {y+24} L{384-h+9} {y-22} H{384+h-9} L{384+h} {y+24} Z" fill="#4b4f55"/><path d="M376 {y-22} v-9 h16 v9" fill="none" stroke="#4b4f55" stroke-width="4"/>', text(384, y+13, v, 23, '#fff')]
-save('play-still.svg', 430, 168, b, 'The numbers 2 1 0 3 on the left, 7 and 6 beside them, an arrow that goes up, and two weights with the numbers 2 and 2.5')
+def calculator_picture(t, num):
+    s = Sheet(700, 330)
+    a, b = TINY[0]
+    p = s.plane(260, 280, 105, xs=(-1, 3), ys=(0, 2), names=('x', 'y'), num=num)
+    s.line(*p(-1, 1 + a), *p(3, 1 - 3 * a), BLUE, 3)
+    s.line(*p(0, 2), *p(2, 0), GREEN, 3)
+    s.dot(*p(1, 1), GREEN, 7)
+    s.dot(*p(*calculator(TINY, (1, 2))), ORANGE, 8)
+    s.arrow(p(1, 1)[0] + 50, 118, p(1, 1)[0] + 9, 168, INK, 1.8)
+    s.text(p(1, 1)[0] + 56, 112, t['true'], GREEN, at='start', bold=True)
+    s.arrow(150, 112, 250, 165, INK, 1.8)
+    for k, line in enumerate(t['wrong']):
+        s.text(142, 86 + 20 * k, line, ORANGE, at='end', bold=True)
+    s.text(p(3, 1)[0] - 4, p(3, 1)[1] + 24, f'{num(a, 4)}x + y = 1', BLUE, at='end', size=15)
+    s.text(*(p(2, 0)[0] + 2, p(2, .32)[1]), 'x + y = 2', GREEN, at='start', size=15)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    assert PALE and GREY and b_is_one()
+    pictures = [steps, mix, stairs, cost, swap, calculator_picture, road]
+    for n, (picture, title) in enumerate(zip(pictures, t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+def b_is_one():
+    return TINY[0][1] == TINY[1][0] == TINY[1][1] == 1
+
+
+both(draw, TEXT)

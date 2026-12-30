@@ -1,67 +1,66 @@
-"""The numbers of A1 7.7: the well between the wall and the old hedge, three fields, and the race for ten unknowns."""
-from fractions import Fraction as F
-from itertools import product
+"""The numbers of A1 7.7: the slips of paper about the stones."""
+from fractions import Fraction
+
+A, B = [[2, 1], [1, 3]], [7, 11]
+THREE, FIVES = [[1, 2, 0], [0, 1, 3], [1, 0, 1]], [5, 5, 2]
 
 
-def field(a, b):
-    """The signed area of the field with the sides a and b."""
-    return a[0]*b[1]-a[1]*b[0]
+def rest(m, i, j):
+    return [[*r[:j], *r[j + 1:]] for k, r in enumerate(m) if k != i]
 
 
-def go(x, a, y, b):
-    return (x*a[0]+y*b[0], x*a[1]+y*b[1])
+def det(m):
+    return m[0][0] if len(m) == 1 else sum((-1) ** j * a * det(rest(m, 0, j)) for j, a in enumerate(m[0]))
 
 
-wall, hedge, well = (3, 1), (1, 2), (9, 8)
-assert go(2, wall, 3, hedge) == well
-assert (field(wall, hedge), field(well, hedge), field(wall, well)) == (5, 10, 15)
-assert (10//5, 15//5) == (2, 3)
-# the well slides along the hedge, and the field with the hedge does not change; after three hedges it lies on the wall
-for t in range(-3, 6):
-    assert field(go(1, well, -t, hedge), hedge) == 10
-assert go(1, well, -3, hedge) == (6, 2) == go(2, wall, 0, hedge)
-assert go(1, well, -2, wall) == (3, 6) == go(0, wall, 3, hedge)
-
-# ---- Oliver: 3x + y = 9 and x + 2y = 8, twice the first minus the second
-assert (2*3-1, 2*1-2, 2*9-8) == (5, 0, 10) and 9-3*2 == 3
-
-# ---- the table of the way back
-adj = ((2, -1), (-1, 3))
-assert tuple(sum(p*q for p, q in zip(r, well, strict=True)) for r in adj) == (10, 15)
-assert (2*9-8, -9+3*8) == (10, 15)
-A = ((3, 1), (1, 2))
-assert [[sum(A[i][t]*adj[t][j] for t in (0, 1)) for j in (0, 1)] for i in (0, 1)] == [[5, 0], [0, 5]]
+def changed(m, j, b):
+    """The matrix with column j replaced by b."""
+    return [[*r[:j], v, *r[j + 1:]] for r, v in zip(m, b, strict=True)]
 
 
-# ---- ten unknowns: once with the rope for the system, or eleven determinants
-def rope(n):
-    """Multiplications and divisions to solve n equations by elimination and back substitution."""
-    ops = sum((n-k)*(1+(n-k)+1) for k in range(1, n+1))
-    return ops+sum(n-k+1 for k in range(1, n+1))
+def solve(m, b):
+    return [Fraction(det(changed(m, j, b)), det(m)) for j in range(len(m))]
 
 
-def one_number(n):
-    return sum((n-k)*(1+(n-k)) for k in range(1, n+1))+n-1
+def cofactors(m):
+    n = range(len(m))
+    return [[(-1) ** (i + j) * det(rest(m, i, j)) for j in n] for i in n]
 
 
-assert one_number(10) == 339 and rope(10) == 430 == (10**3-10)//3+10**2
-assert 11*one_number(10)+10 == 3739 and 3739/430 > 8.6
-assert rope(2) == 6 and 3*one_number(2)+2 == 11
+def turned(m):
+    return [list(c) for c in zip(*m, strict=True)]
 
-# ---- try it at home: two sticks, 2 east 1 north and 1 east 3 north, the button at (8, 9)
-a, b, p = (2, 1), (1, 3), (8, 9)
-assert (field(a, b), field(p, b), field(a, p)) == (5, 15, 10) and go(3, a, 2, b) == p
 
-# ---- puzzles
-assert (field((7, 4), hedge), field(wall, (7, 4))) == (10, 5) and go(2, wall, 1, hedge) == (7, 4)
-assert (field((1, -3), hedge), field(wall, (1, -3))) == (5, -10) and go(1, wall, -2, hedge) == (1, -3)
-low, high = (2, 1), (4, 2)
-assert field(low, high) == 0 and field((6, 3), high) == 0 and field((5, 4), high) == -6
-assert go(1, low, 1, high) == go(3, low, 0, high) == (6, 3)
+def tops(m, b):
+    return [det(changed(m, j, b)) for j in range(len(m))]
 
-# ---- the play: each well can be reached with whole numbers from -3 to 3
-for w in ((9, 8), (7, 4), (1, -3), (5, 0), (-1, 3)):
-    ways = [(x, y) for x, y in product(range(-3, 4), repeat=2) if go(x, wall, y, hedge) == w]
-    assert ways == [(F(field(w, hedge), 5), F(field(wall, w), 5))], w
-    print(w, ways)
-print('ok')
+
+if __name__ == '__main__':
+    assert det(A) == 5 and tops(A, B) == [10, 15] and solve(A, B) == [2, 3]
+    assert 2 * 2 + 3 == 7 and 2 + 3 * 3 == 11
+    # b goes back along the grey side by three steps: (7, 11) - 3 (1, 3) = (4, 2) = 2 (2, 1)
+    assert (7 - 3, 11 - 9) == (4, 2) and det([[4, 1], [2, 3]]) == 10
+    # the witness
+    again = [[2, 1], [4, 2]]
+    assert det(again) == 0 and tops(again, [7, 14]) == [0, 0] and tops(again, [7, 15]) == [-1, 2]
+    assert all(2 * x + y == 7 and 4 * x + 2 * y == 14 for x, y in ((1, 5), (2, 3), (3, 1)))
+    ones = [[1, 1, 1]] * 3
+    assert det(ones) == 0 and tops(ones, [1, 2, 3]) == [0, 0, 0]
+    # the table for all slips
+    assert turned(cofactors(A)) == [[3, -1], [-1, 2]]
+    assert solve(A, [Fraction(15, 2), 11]) == [Fraction(23, 10), Fraction(29, 10)]
+    assert det(THREE) == 7 and cofactors(THREE) == [[1, 3, -1], [-2, 1, 2], [6, -3, 1]]
+    assert turned(cofactors(THREE)) == [[1, -2, 6], [3, 1, -3], [-1, 2, 1]]
+    assert tops(THREE, FIVES) == [7, 14, 7] and solve(THREE, FIVES) == [1, 2, 1]
+    # the table that shows the turning, and the lines of the text for three kinds
+    assert cofactors([[2, 5], [1, 3]]) == [[3, -1], [-5, 2]] and det([[2, 5], [1, 3]]) == 1
+    assert -(0 * 1 - 3 * 1) == 3 and 1 * 1 + 2 * 3 + 0 * -1 == 7 and 1 * 5 - 2 * 5 + 6 * 2 == 7
+    # the cost for 100 kinds
+    assert round(2 * 100 ** 3 / 3, -4) == 670_000 and round(101 * 2 * 100 ** 3 / 3, -6) == 67_000_000
+    # think about it
+    assert (det([[1, 2], [3, -1]]), tops([[1, 2], [3, -1]], [4, 5])) == (-7, [-14, -7])
+    assert det([[4, 3], [1, 1]]) == 1 and turned(cofactors([[4, 3], [1, 1]])) == [[1, -3], [-1, 4]]
+    for t in (0, 1, 5, 9):
+        assert solve([[1, 2], [2, t]], [3, 6]) == [3, 0]
+    assert det([[1, 2], [2, 4]]) == 0
+    print('all sums agree')

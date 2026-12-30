@@ -1,253 +1,198 @@
 ---
-title: When Many Secrets Have One Name
+title: Two Crates with One Label
+form: 2
 ---
 
-::: sofar
-**The story so far.** The barge is afloat and the harbour is open. Oliver has learned that a machine becomes simple on a map of the roads that it does not turn, and he has written under it, in ink: *Every machine has such a map.* He has bet the pin of the starting sail on that sentence. The professor has pushed a pack of cards so that it slid, and has not said why. It is nearly one o'clock in the morning.
+Two crates came with the noon train, and they had the same label, the same weight and the same number of nails. One was for the baker, who had ordered a machine that makes everything twice as large. The other was for the tailor, who had ordered something with a slant in it, for sleeves. In that country the label of a machine does not say what the machine is for. It gives the characteristic equation, whose solutions, also called roots, are the eigenvalues. Both labels said
+
+$$(\lambda-2)^2=0$$
+
+The station master looked at one crate and then at the other. He said that a label was a label. He would give the left crate to whoever came first. Oliver agreed with him: if two machines have the same equation, they must be the same machine. The nails were good ones, and nobody wanted to pull them out. How could Alice find out whether he was right?
+
+![Figure 1. Two crates on the platform. The equations on their labels are the same.](figs/01-en.svg)
+
+## A slot and two arrows
+
+Each crate had a slot for letters, or in this case for arrows. Oliver put $(1,0)$ into both of them, and both gave back $(2,0)$. He was satisfied. Alice put in $(0,1)$. From the left crate came $(0,2)$, and from the right crate came $(1,2)$, leaning over like a man who looks round a corner. Two arrows are enough to know a machine with two rows, for the answers are its columns:
+
+$$B=\begin{pmatrix}2&0\\0&2\end{pmatrix},\qquad T=\begin{pmatrix}2&1\\0&2\end{pmatrix}$$
+
+| What we ask | Baker's machine $B$ | Tailor's machine $T$ |
+|---|---|---|
+| The equation | $(\lambda-2)^2=0$ | $(\lambda-2)^2=0$ |
+| Sum of the diagonal (trace) | 4 | 4 |
+| Determinant | 4 | 4 |
+| Where it sends (1, 0) | (2, 0) | (2, 0) |
+| Where it sends (0, 1) | (0, 2) | (1, 2) |
+| Arrows that keep their line | all | only those along (1, 0) |
+
+So the label does not tell everything. It tells which numbers a machine has, but not how many arrows live with each of them.
+
+![Figure 2. Eight arrows go in, blue, and come out, orange. A thin line joins each tip to its new place. The baker's machine turns none of the arrows. The tailor's machine turns all except the two that lie flat.](figs/02-en.svg)
+
+## Chairs and guests
+
+But why does the number $2$ stand twice on the label, if only one direction belongs to it? Think of the equation as somebody who lays the table. The factor $(\lambda-2)$ occurs twice, so two chairs are put out at table Two. The number of chairs is called the **algebraic multiplicity** of the eigenvalue. Then the guests arrive. They are the eigenvectors, but multiples of one arrow count as one guest, because they come arm in arm on the same line. So we count independent directions. This number, the dimension of the eigenspace, is the **geometric multiplicity**.
+
+For the baker's machine there are two chairs and two guests. For the tailor's there are two chairs and one guest.
+
+![Figure 3. The label sets the chairs. How many of them are taken, only the machine can tell.](figs/03-en.svg)
+
+::: {.verse}
+**Dinner at Table Two**
+
+| The label said that two would dine,
+|     And so we laid for two:
+| Two plates, two chairs, two spoons in line,
+|     A bowl of turnip stew.
+|
+| At eight came One-and-Nought, polite,
+|     And sat, and passed the bread.
+| We waited for the rest all night.
+|     "There is no rest," she said.
 :::
 
-Nobody who has just won wants to hear that there is a second winch.
+There are two rules at this dinner. The first is that at least one guest comes to every table. A table stands there only because $\det(A-\lambda I)=0$, and a machine with determinant zero sends some arrow to zero, although it is not zero itself. That arrow is the guest.
 
-It stood at the end of the second pier, between two masts, and it was small and old. Its only work in the whole year was to lift the starting sail. The sail hung from a long wooden bar. One rope went to the left end of the bar and one rope to the right end, and high up on the masts, twenty-four feet above the planks, two iron hooks waited for the two ends.
+The second rule is that there are never more guests than chairs. Here is the reason for a machine with three rows and two independent guests at table Two:
 
-"At four the fishing boats go out," said Sorrel. "If the sail is on its hooks, they tell every harbour along the coast that there's a regatta on Sunday. If it isn't, they tell them that too." She put down the lamp. "But both ends have to come up level. If one of them is a hand too high, the hooks miss the bar, and the whole thing comes down on our heads."
+1. Measure every arrow by steps along the first guest, along the second guest and along any third direction that is not in the plane of these two. This gives the machine a new matrix $N$. Its columns say what becomes of one step of each kind.
+2. One step along the first guest is doubled, so the first column is $(2,0,0)$. One step along the second is doubled too, so the second column is $(0,2,0)$. We know nothing about the third column and call it $(a,b,c)$.
+3. Below the diagonal of $N$ there are only zeros, so the equation can be read off from the diagonal (see tale 8.2):
 
-"And what is wrong with the winch?" asked Oliver.
+$$N=\begin{pmatrix}2&0&a\\0&2&b\\0&0&c\end{pmatrix},\qquad(\lambda-2)^2(\lambda-c)=0$$
 
-"Nothing was. It was the best winch in the harbour. Each turn, each drum winds on as much rope as it already has. You wind six feet on the left and six on the right by hand, then you turn it twice. Six, twelve, twenty-four." She turned the lamp to the left drum. A small wheel hung there that had no business to be there. "Now the left one doubles too, but it also takes as much as there is on the *right*."
+The factor $(\lambda-2)$ is there twice, whatever $a$, $b$ and $c$ may be. And the machine itself has the same equation as $N$, because a new way of measuring does not change a determinant (see tale 7.6). Each guest has brought a chair, and with more rows and more guests it goes in the same way:
 
-![Figure 1. The second winch. The left drum has caught a wheel that belongs to the right one, and so the left end of the bar goes up too fast.](figs/1-sail.svg)
+$$1\le\text{geometric multiplicity}\le\text{algebraic multiplicity}$$
 
-They tried it with one foot on each drum, and they turned it slowly.
+## When every chair is taken
 
-| Turn | Left | Right |
-| --- | --- | --- |
-| 0 | 1 | 1 |
-| 1 | 3 | 2 |
-| 2 | 8 | 4 |
-| 3 | 20 | 8 |
-| 4 | 48 | 16 |
+Now we can say when a machine can be **diagonalized**, that is, when enough of its eigenvectors exist to take every arrow apart. Then clerks who only multiply can do its work (see tale 8.4). A machine with $n$ rows needs $n$ independent ones. If its equation has only real solutions, then the label puts out $n$ chairs in all. Guests from different tables are always independent. So the machine is diagonalizable exactly when every chair is taken. If one stays empty, the machine is called **defective**. The word says that something is missing. The machine itself runs as well as any other.
 
-The sail hung like a flag on a broken pole. Sorrel said a word that is not in this book.
+| Machine | Table | Chairs | Guests | Diagonalizable? |
+|---|---:|---:|---:|---|
+| $\begin{pmatrix}2&1\\1&2\end{pmatrix}$ | 3 | 1 | 1 | yes |
+| | 1 | 1 | 1 | |
+| $\begin{pmatrix}2&1&1\\1&2&1\\1&1&2\end{pmatrix}$ | 1 | 2 | 2 | yes |
+| | 4 | 1 | 1 | |
+| $\begin{pmatrix}3&1&0\\0&3&0\\0&0&3\end{pmatrix}$ | 3 | 3 | 2 | no |
+| $\begin{pmatrix}3&1&0\\0&3&1\\0&0&3\end{pmatrix}$ | 3 | 3 | 1 | no |
 
-## The same number twice
+A table with one chair never makes trouble, because at least one guest comes and at most one can sit. That is why a machine with $n$ different numbers is always all right. A table with several chairs may be full, as in the second line. You must look.
 
-Oliver rubbed his hands. He was tired, but he knew the way now, and he liked to walk on a road that he knew.
+And you must look with care, because an empty chair is not always so easy to see as in the tailor's machine. Here is one without a zero and without a single $2$:
 
-"We ask it for its numbers," he said, and wrote.
+$$H=\begin{pmatrix}3&1\\-1&1\end{pmatrix}$$
 
-$$A=\begin{pmatrix}2&1\\0&2\end{pmatrix}\qquad\det(A-\lambda I)=(2-\lambda)(2-\lambda)$$
+Its trace is $4$ and its determinant is $3\cdot1-1\cdot(-1)=4$, so its label is once more $(\lambda-2)^2=0$. Subtract $2$ on the diagonal. Then the first row says $x+y=0$ and the second says $-x-y=0$, which is the same, and there is only one guest, $(1,-1)$. To count guests you always do the same: solve $(A-\lambda I)\mathbf v=\mathbf 0$ and count the free directions.
 
-"Two," he said. "And two again."
+## Where the second guest is
 
-"Is that good?" asked Sorrel.
+Alice did not like the empty chair. She changed one number of the tailor's machine by a little, and called the change $\varepsilon$, which is a letter that people use for small things:
 
-"It's the best thing that can happen! Nell's drum said the number 1 twice, and in the drawer was a whole wall. This one says 2 twice. So there'll be a wall in that drawer as well, and in a flat place a wall is everything there is. Every road is a street. We can use whatever map we like." He looked at Alice, and he tried not to smile. "Shall I open it?"
+$$\begin{pmatrix}2&1\\0&2+\varepsilon\end{pmatrix}$$
 
-"Open it," said Alice.
+Now there are two different numbers, $2$ and $2+\varepsilon$, and two guests, $(1,0)$ and $(1,\varepsilon)$. You can test the second one: the machine sends it to $(2+\varepsilon,\ 2\varepsilon+\varepsilon^2)$, and this is $2+\varepsilon$ times the arrow. If $\varepsilon$ gets smaller, the second arrow comes down towards the first like the blade of a pair of scissors, and when $\varepsilon$ is $0$, they are one arrow.
 
-He took 2 away from the slope.
+![Figure 4. The second eigenvector for ε = 1, 0.5 and 0.1, and at last for ε = 0.](figs/04-en.svg)
 
-$$A-2I=\begin{pmatrix}0&1\\0&0\end{pmatrix}\qquad\text{so}\qquad y=0$$
+This matters to everybody who calculates with measured numbers. A tiny error in one number of the tailor's machine is enough to open the scissors, and then two guests come and the machine can be diagonalized. But try to take $(0,1)$ apart when $\varepsilon=0.001$:
 
-He looked at it for some time. Then he wrote it down again underneath, more neatly, as if it had been a matter of handwriting.
+$$\begin{pmatrix}0\\1\end{pmatrix}=1000\begin{pmatrix}1\\0.001\end{pmatrix}-1000\begin{pmatrix}1\\0\end{pmatrix}$$
 
-"One question," said Alice gently. "And two choices. It leaves one."
+Two parts of length $1000$ nearly cancel each other, and an arrow of length $1$ is left. A small mistake in one of the long parts is a large mistake in the short arrow.
 
-There was one road in the drawer. It was the road of an empty right drum. If there is no rope on the right, the left drum has nothing extra to take, and it only doubles. Every other road bends towards that one.
+## What the empty chair leaves behind
 
-"But the equation said it *twice*," said Oliver.
+Can we still say what a hundred passes will do? For the baker's machine it is easy, since $B^k$ multiplies everything by $2^k$. Alice sent $(0,1)$ through the tailor's machine several times and kept a list.
 
-"The winch before the storm said it twice too," said the professor. "Work it out."
+| Passes $k$ | First number | Second number | First divided by second |
+|---:|---:|---:|---:|
+| 0 | 0 | 1 | 0 |
+| 1 | 1 | 2 | 0.5 |
+| 2 | 4 | 4 | 1 |
+| 3 | 12 | 8 | 1.5 |
+| 4 | 32 | 16 | 2 |
+| 5 | 80 | 32 | 2.5 |
 
-Oliver did. Before the storm there had been a zero where there was now a one. The equation was the same, down to the last sign. For that winch, every road had been a road of its own, and for this one, a single road was left. And the equation had not noticed any difference.
+The second number doubles, as it should. The first number also doubles, but in every pass it is given a present by the second. After $k$ passes it has received $k$ presents. An early present is small, but it is doubled in many passes. A late one is large, but it is doubled in few. So in the end all are of the same size, $2^{k-1}$. In pass 3, for example, the first number was given $1$, $2$ and $4$, which have become $4$, $4$ and $4$, and that makes $12$. In general:
 
-![Figure 2. The same number twice. Each arrow shows which way the end of a rope pair is pulled. Before the storm, every arrow keeps its road. After the storm, only the two on the level line do.](figs/2-before-after.svg)
+$$T^k=\begin{pmatrix}2^k&k\,2^{k-1}\\0&2^k\end{pmatrix}$$
 
-## A strip of sailcloth
+A new factor $k$ has come in. This is the sign by which you know an empty chair. The arrow leans over more and more towards the only guest, but slowly, since the quotient in the last column grows only by $0.5$ in each pass.
 
-"I haven't lost yet," said Oliver.
+![Figure 5. The direction of the arrow (0, 1) after 0 to 8 passes through the tailor's machine. It comes closer to the line of (1, 0), in smaller and smaller steps.](figs/05-en.svg)
 
-He walked round the winch, and round it again. Then he took a strip of old sailcloth from a barrel and wound it round the right wheel, so that the wheel became a little thicker.
+The machine $H$ behaves in the same way, because it is $T$ in disguise. Take steps along its guest $(1,-1)$ and along $(1,0)$. The guest is doubled, and $(1,0)$ goes to $(3,-1)$, which is once $(1,-1)$ and twice $(1,0)$. So the new columns are $(2,0)$ and $(1,2)$, the columns of $T$.
 
-"Now the right drum winds on a little more than it has. Not twice, but 2.1 times. So the numbers are 2 and 2.1, and they're *different*, and different numbers always bring different roads." His pencil flew. "The old road is $(1,0)$. The new one is $(10,1)$, because it makes $(21,2.1)$. Two roads! There's your map."
+Something like this can be done with every machine that has only real eigenvalues. In good directions its matrix has the eigenvalues on the diagonal and some ones just above them, one for each empty chair. Everything else is zero. This is called the **Jordan form**. The proof belongs to a later book. The factor beside the power also turns up in the formula for a door that closes as fast as it can without swinging, and such formulas are the business of Chapter 9.
 
-This was a good idea. It was such a good idea that nobody spoke for a moment, and even Sorrel looked at the strip of cloth with respect.
+## The road so far
 
-"Draw it," said the professor.
+![Figure 6. How to find out whether a table is full.](figs/06-en.svg)
 
-Oliver knelt on the planks with the chalk. The first street ran straight along the pier. The second one started at the same corner and went off to one side, but only a little, like two people who have quarrelled and still have to walk home the same way.
+The baker got the left crate and the tailor the right one, and each was content. The station master copied a rhyme on the back of the freight bill:
 
-"Where does one foot on each drum live?" asked Alice.
+::: {.verse}
+**What a Label Tells**
 
-He calculated. "Number one in the new street," he said slowly. "And minus nine in the old one."
-
-$$\begin{pmatrix}1\\1\end{pmatrix}=\begin{pmatrix}10\\1\end{pmatrix}-9\begin{pmatrix}1\\0\end{pmatrix}$$
-
-"That's a long walk, for one foot," said Sorrel.
-
-"The cloth is too thick. It isn't really *this* winch, with the cloth. I'll take something thinner." With a page from his notebook, the wheel wound 2.01 times. Now the house number was minus ninety-nine. With the silver paper from Sorrel's last chocolate, which is as near to nothing as a thing can be, it was minus nine hundred and ninety-nine, and at the far end of the pier you could have covered the two streets with one shoe.
-
-![Figure 3. Oliver's map. The thinner the strip on the wheel, the nearer the second street comes to the first, and the farther you must walk to get anywhere. Without the strip there is one street.](figs/3-streets.svg)
-
-Oliver sat back on his heels.
-
-"If I take it off," he said, "they're the same street."
-
-Nobody answered. He took the silver paper off the wheel and gave it back to Sorrel. It was twenty past two.
-
-"It has no map," he said. "I was wrong. The pin is yours."
-
-Alice had thought that she would be pleased.
-
-## The pack of cards
-
-"It still has to go up," said Sorrel. "Map or no map."
-
-The professor said nothing. But he had put Monday's pack of cards on the barrel, and once again he gave it a push with one finger.
-
-Alice looked at the cards, and then at the table with one foot on each drum.
-
-"It doubles," she said. "Whatever else it does, it always doubles. So let us take the doubling out." She divided the first row of turns by 2, the next by 4, the next by 8.
-
-| Turn | 0 | 1 | 2 | 3 | 4 |
-| --- | --- | --- | --- | --- | --- |
-| Left, without the doubling | 1 | 1.5 | 2 | 2.5 | 3 |
-| Right, without the doubling | 1 | 1 | 1 | 1 | 1 |
-
-"The right one stands still," said Oliver. He had not meant to look, but he could not help it. "And the left one goes up by a half. By *the same* half, each time."
-
-"It's the pack," said Alice. "It slides. That is all that the storm has done to it. Each turn it doubles everything, and then it slides the left end forward by half of what is on the right. It has no second road, but it has a step."
-
-And what do you do with somebody who always goes half a step too far?
-
-This time it is your turn to load the winch. Do not look at the bottom of the page yet.
-
-::: {.play #level-sail}
-![](figs/play-still.svg)
-
-**The starting sail.** Wind rope on the two drums by hand, and then turn the winch. Both ends of the bar must stop at 24 feet. There is more than one way to do it. Which way needs the least rope by hand? On paper: each turn, the new left is twice the left and once the right, and the new right is twice the right.
+| The label tells how many chairs
+|     To set for every number.
+| It does not tell who climbs the stairs
+|     And who prefers to slumber.
+|
+| One guest at least will always come,
+|     And never more than places.
+| Subtract the number, solve the sum,
+|     And count the different faces.
+|
+| If every chair is filled, my friend,
+|     Your clerks are fit and able.
+| If not, a $k$ is, in the end,
+|     Left over on the table.
 :::
 
-"You let them start behind," said Alice. "Two turns are two half steps. That is one whole right side. So the left end has to start one whole right side behind."
-
-"Six on the right," said Oliver. "Then the left needs six less than six." He stopped. "That's nothing. You want to wind *nothing* on it?"
-
-"I want to wind nothing on it."
-
-Sorrel looked at the bar, which lay on the planks. One rope was wound on tight, and the other hung down like a shoelace. In thirty years she had never seen a sail go up like that, and she said so. Then she turned the crank.
-
-$$\begin{pmatrix}0\\6\end{pmatrix}\longmapsto\begin{pmatrix}6\\12\end{pmatrix}\longmapsto\begin{pmatrix}24\\24\end{pmatrix}$$
-
-The right end rose alone, six feet, nine, twelve, and the bar stood up like a ladder. Then the left end woke up and came after it, faster and faster. For one moment both were at the same height, and in that moment the two hooks said *click*.
-
-The starting sail opened in the night wind, red and white, and it hung as straight as a picture.
-
-The professor wrote one sentence that night, and this time he wrote it in both notebooks:
-
-> *The equation tells you how often a number is called. Go to the drawer, and count who comes.*
+So two machines can have the same equation and be different, and what tells them apart is the number of guests. While they were loading the crates, Euclid the cat walked through a round gate behind the station. The label on this gate said $\lambda^2+1=0$. No real number solves that. Where should one lay the table, if the label does not name a number?
 
 ## The mathematical secret
 
-For each eigenvalue there are two ways to count, and they have two names.
+> Let $\lambda$ be an eigenvalue of an $n\times n$ matrix $A$.
+>
+> **Algebraic multiplicity:** how many times $\lambda$ is a root of $p_A(\lambda)=\det(\lambda I-A)$.
+>
+> **Geometric multiplicity:** $\dim E_\lambda$, the number of independent eigenvectors with this eigenvalue. It equals $n$ minus the rank of $A-\lambda I$.
+>
+> **Always:** $1\le$ geometric $\le$ algebraic.
+>
+> **Diagonalizable:** if all $n$ roots of $p_A$ are real, counted with multiplicity, then $A$ is diagonalizable exactly when the two multiplicities are equal for every eigenvalue. If they differ for some eigenvalue, $A$ is **defective**.
 
-The **algebraic multiplicity** is the number of times that the equation says the number. For $(\lambda-2)^2$ it is 2. The **geometric multiplicity** is the number of independent roads in its drawer, which is the dimension of $E_\lambda$. The equation counts the first one, and you must open the drawer to count the second one.
+The algebraic number is read from the polynomial, and the geometric number comes from solving a system of equations. The rank is the number of equations of that system that say something new, so $n$ minus the rank counts the free directions.
 
-| Machine | Number | The equation says it | Roads in the drawer |
-| --- | --- | --- | --- |
-| The second winch before the storm | 2 | twice | 2 |
-| The second winch after the storm | 2 | twice | 1 |
-| The drum with three ropes | 1 | twice | 2 |
-| The pack of cards | 1 | twice | 1 |
+## Alice's notebook
 
-The two counts are not free to do what they like:
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Same polynomial, different machines | Two crates with one label | Do not trust the eigenvalues alone |
+| Algebraic multiplicity | Chairs at a table | Count the roots |
+| Geometric multiplicity | Guests who come | Count the directions |
+| At least 1, at most algebraic | One guest comes, each has a chair | Look only at tables with several chairs |
+| Diagonalizable | Every chair is taken | Know whether clerks can do the work |
+| Two eigenvectors become one | Scissors that close | Be careful with numbers that are nearly equal |
+| Factor $k$, Jordan form | A present in every pass | Find powers without a diagonal form |
 
-$$1\le\text{geometric}\le\text{algebraic}$$
+## Think about it
 
-There is at least one road, because without a road the number would not be an eigenvalue. And there are never more roads than calls. If the drawer of $\lambda$ has $g$ independent roads, make them the first $g$ streets of a map. On that map $\lambda$ stands $g$ times on the slope, so the equation must say it at least $g$ times.
+1. A matrix has $5$ rows, and one of its eigenvalues has the algebraic multiplicity $2$. What can its geometric multiplicity be?
+2. For which numbers $b$ is $\begin{pmatrix}1&b\\0&4\end{pmatrix}$ diagonalizable? And $\begin{pmatrix}4&b\\0&4\end{pmatrix}$?
+3. A matrix with two rows is diagonalizable, and its label is $(\lambda-2)^2=0$. Which machine is in the crate?
 
-Now Oliver's sentence can be put right. If all roots of the equation are real numbers, a machine has a map of its own roads exactly when, for every number, as many roads come as were called. If a number is called once, nothing can go wrong. You need to look into the drawer only when a number is called twice or more.
-
-And when there is no map, there is still a step. Split the winch into the part that doubles and the part that slides:
-
-$$\begin{pmatrix}2&1\\0&2\end{pmatrix}=2I+N\qquad N=\begin{pmatrix}0&1\\0&0\end{pmatrix}\qquad N^2=0$$
-
-If you slide twice with $N$ alone, nothing is left. That is why the step always stays the same size, and why $n$ turns are so easy to write down:
-
-$$\begin{pmatrix}2&1\\0&2\end{pmatrix}^n=\begin{pmatrix}2^n&n\,2^{n-1}\\0&2^n\end{pmatrix}$$
-
-Every machine whose roots are all there can be split like this, into parts that stretch and parts that take steps. This is called the **Jordan form**. Alice wrote the name on the last page of her notebook, where she keeps the things for next year.
-
-## Puzzles
-
-1. A machine for three ropes has the numbers $\begin{pmatrix}3&1&0\\0&3&0\\0&0&3\end{pmatrix}$. How often does the equation say 3, and how many roads come?
-2. The machine $\begin{pmatrix}3&1\\-1&1\end{pmatrix}$ does not look like the second winch at all. Find its number and its road.
-3. Sorrel wants to turn the winch once, not twice. How much rope must she wind on each drum? And why can she not turn it three times?
-4. For which numbers $b$ does the machine $\begin{pmatrix}1&b\\0&4\end{pmatrix}$ have a map?
-
-::: answers
-**1.** Three times, but only two roads come: $y$ must be zero, and $x$ and $z$ are free. So it has no map. **2.** The slope adds up to 4 and the determinant is 4, so the equation is $(\lambda-2)^2=0$. The number is 2, and its only road is the one through $(1,-1)$. It is the same kind of machine, seen on another map. **3.** Six on the left and twelve on the right, which is eighteen feet by hand and not six. For three turns the right drum needs 3 feet, and the left one would have to start with $-1.5$. A drum cannot hold less than nothing. **4.** For all of them. The numbers 1 and 4 are different, each is called once, and so two roads come.
+::: {.answers}
+**Answers.** 1. It is $1$ or $2$. The number of rows does not matter. 2. The first one for every $b$, because $1$ and $4$ are different. The second one only for $b=0$, because otherwise there are two chairs and one guest. 3. The baker's machine and no other. Two independent guests come to table Two, so every arrow is made of parts that are doubled, and every arrow is doubled.
 :::
 
-## Where the story is not quite true
+## History notes
 
-No real winch winds on as much rope as it already has. A drum that did this would be full after a few turns, and that is why the winch in the tale makes only two. The bar would also not wait politely while it stands up like a ladder. But Oliver's strip of cloth is truer than it looks. Almost every machine has a map, and if you meet one without a map, a change as thin as silver paper gives it one. It is only a map that nobody can use. A computer that works with two streets so close together must subtract very large house numbers from each other, and it loses its last digits when it does so.
+**Three men called Jordan.** Camille Jordan (1838 to 1922) was a French engineer who did mathematics beside his work. His treatise on algebra appeared in 1870, and in it stands the theorem on the form that has his name. There it is not about ordinary numbers, but about a finite supply of numbers in which one counts round and round as on a clock. He seems not to have known that Karl Weierstrass had found results of this kind before him. The Jordan of Gauss-Jordan elimination is another man, Wilhelm, who used the method for measuring land. The Jordan of the Jordan algebras is a third, the physicist Pascual. It is the same trouble as on the platform, one label on several crates.
 
-## On the landing
-
-At four o'clock the fishing boats went out. They passed under the starting sail one after another, and each of them rang its bell.
-
-Oliver did not ring anything. He sat on the barrel with his notebook open at the page with the frame. He crossed out one word. Then, because he was honest even at four in the morning, he wrote it all down:
-
-::: verse
-| The equation said it twice,
-| the drawer could show it once:
-| who counts the calls and not the roads
-| will be tonight's dunce.
-:::
-
-*~~Every machine~~ A machine has such a map if enough roads come*, it said underneath.
-
-"The cloth was a very good idea," said Alice.
-
-"It was a good idea for another winch."
-
-She did not know what to say to that, so she sat down beside him on the barrel. There was room for one and a half. The pin of the starting sail was in her pocket. It was made of iron and was heavier than it looked.
-
-"It could have been worse," said Sorrel, who was not good at comforting people. "One road is a road."
-
-"Can it be worse?" asked Oliver. "Is there a machine that has none?"
-
-Alice wanted to say no. But the professor had turned round, and he was looking up at the hill, to his own house. There was not a breath of wind now. The first grey light was on the roof, and up there the weathervane was turning, and turning, and turning.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Who was it? · The engineer and his two namesakes**
-
-Camille Jordan was born in Lyon in 1838. He was trained as an engineer and worked as one, first in Privas, then in Chalon-sur-Saône and then in Paris, while he wrote mathematics. His large book about substitutions came out in 1870, and in it is the form that Alice wrote on her last page. He had eight children, and three of his six sons were killed in the First World War. Two other names in mathematics look like his and are not. The Jordan of "Gauss-Jordan elimination" is Wilhelm Jordan, who measured land in Germany. The Jordan of "Jordan algebras" is the physicist Pascual Jordan. Three people have one name, so you must open the drawer to see who comes.
-
-*Source: MacTutor, "Camille Jordan"; J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", J.*
-:::
-
-::: card
-**How it happened · Cloth and books**
-
-If you push a pack of cards so that it slides, it becomes crooked, but it still takes up the same amount of space. Bonaventura Cavalieri of Bologna built a whole method on thoughts of this kind. In 1647, the year of his death, he asked his readers to think of flat figures as cloth that is woven of parallel threads, and of solid bodies as books that are made of parallel pages. He said at once what was wrong with the picture: real threads and pages have some thickness, and there is only a finite number of them. In China, Zu Geng had used such a principle for the volume of a ball more than a thousand years earlier.
-
-*Source: Cavalieri, Exercitationes geometricae sex, 1647, pages 3 and 4, in translation; MacTutor, "Zu Geng".*
-:::
-
-::: links
-**Next tale:** 8.6, *The Arrow in the Imaginary World*. The weathervane has no road at all, and Alice says that there is nothing to find.
-
-**Look back:** 8.1, *The Arrow That Would Not Turn*, where you can push the pack of cards yourself, and 8.3, *A Family of Arrows That Stay*, where a number that is called twice brings a whole wall.
-
-**A postcard from the station F1** (The Kingdom of Why): *"Dear Oliver, we keep a shelf for sentences that begin with Every. Most of them come back with one word crossed out. Yours is in good company. Edmund & Sons, Crossroads Branch."*
-
-**A postcard from the station A2** (The Invisible Dimensions): *"Dear Alice, the name on your last page is waiting here. It comes with a set of small staircases, and no two rooms have the same ones. Edmund & Sons, Attic Branch."*
-
-**In the Math3 Handbook:** A1, section 8.5, definitions `def:algebraic-multiplicity` and `def:geometric-multiplicity`, theorem `thm:multiplicity-bound` and remark `rem:eig-jordan`.
-:::
+*Source: MacTutor, "Marie Ennemond Camille Jordan".*

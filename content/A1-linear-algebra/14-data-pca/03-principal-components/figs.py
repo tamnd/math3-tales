@@ -1,148 +1,237 @@
-"""The pictures of A1 14.3: a label, a pole and six pebbles, two neighbours, a sheet in lamplight, and a peanut."""
-import runpy
-from math import cos, radians, sin
-from pathlib import Path
+"""The nine pictures of A1 14.3, drawn from the numbers of the tale."""
 
-from kit import BLUE, GOLD, GREEN, INK, PAPER, RED, SOFT, WOOD, arrow, line, person, save, text
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Plane, Sheet, both
+from sums import FIVE, LEAVES, PEAS, RING, SLIP, W1, W2, along, centred, cov, directions, mean, scores, unit
 
-S = runpy.run_path(str(Path(__file__).with_name('sums.py')))
-C = S['centred'](S['SEEDLINGS'])
-GLASS, LAWN, LAWN2, BRICK, VIOLET, WATER = '#e4eee6', '#cfe0b8', '#c2d6a8', '#c98f6f', '#6a62b7', '#bcd3e6'
-
-
-def margaret(x, y, s=1.0, look=1, arm=None):
-    """The gardener: a green coat with pockets, grey hair, a straw hat and thick spectacles."""
-    g = person(('clara', dict(coat='#4d7448', hair='#b9b4a8')), x, y, s, look, arm)
-    g += f'<g transform="translate({x} {y}) scale({s*look} {s})"><ellipse cx="0" cy="-119" rx="27" ry="5.5" fill="#e2c37a" stroke="{INK}" stroke-width="1.2"/><path d="M-14 -120 C-13 -137 13 -137 14 -120 Z" fill="#e2c37a" stroke="{INK}" stroke-width="1.2"/><path d="M-14 -122 L14 -122" stroke="{RED}" stroke-width="3"/>'
-    g += f'<circle cx="3.5" cy="-108" r="5.2" fill="#fff" fill-opacity=".75" stroke="{INK}" stroke-width="2"/><circle cx="13" cy="-108" r="5.2" fill="#fff" fill-opacity=".75" stroke="{INK}" stroke-width="2"/><circle cx="4" cy="-108" r="2.4" fill="{INK}"/><circle cx="13" cy="-108" r="2.4" fill="{INK}"/>'
-    return g+'<rect x="-11" y="-52" width="10" height="11" rx="2" fill="none" stroke="#2f4a2c" stroke-width="1.6"/><rect x="-12" y="-34" width="11" height="12" rx="2" fill="none" stroke="#2f4a2c" stroke-width="1.6"/></g>'
-
-
-def pot(x, y, s=1.0):
-    return f'<path d="M{x-12*s} {y-20*s} L{x-8*s} {y} L{x+8*s} {y} L{x+12*s} {y-20*s} Z" fill="#c8703f" stroke="{INK}" stroke-width="1.3"/><rect x="{x-14*s}" y="{y-25*s}" width="{28*s}" height="{6*s}" rx="1.5" fill="#d98352" stroke="{INK}" stroke-width="1.3"/>'
-
-
-def pump_top(x, y, r=9):
-    return f'<rect x="{x-r}" y="{y-r}" width="{2*r}" height="{2*r}" fill="#fffdf7" stroke="{INK}" stroke-width="2"/><path d="M{x-r} {y-r} L{x+r} {y+r} M{x+r} {y-r} L{x-r} {y+r}" stroke="{WOOD}" stroke-width="2"/>'
-
-
-def pebble(x, y, r=8, c='#8f8b80'):
-    return f'<ellipse cx="{x:.1f}" cy="{y:.1f}" rx="{r}" ry="{r*.8:.1f}" fill="{c}" stroke="{INK}" stroke-width="1.4"/>'
-
-
-def seedling(x, y, wide, tall, s=9.0):
-    """A plant with its foot at (x, y): the stem is as wide and the plant as tall as the numbers say."""
-    w, h = 1.1*wide+1.5, s*tall
-    g = f'<path d="M{x-w} {y} L{x-w*.6} {y-h} L{x+w*.6} {y-h} L{x+w} {y} Z" fill="#7da35f" stroke="{INK}" stroke-width="1"/>'
-    for k in range(int(tall/1.6)+1):
-        d, t = (1 if k % 2 else -1), y-h+6+k*13
-        if t < y-4: g += f'<path d="M{x} {t} q{d*13} -13 {d*25} -2 q{-d*12} 10 {-d*25} 2" fill="{GREEN}" stroke="{INK}" stroke-width=".7"/>'
-    return g+f'<path d="M{x} {y-h} q-9 -9 -3 -17 q9 5 3 17 q2 -13 11 -13 q1 10 -11 13" fill="{GREEN}" stroke="{INK}" stroke-width=".7"/>'
+LEAF, PETAL = '#4f8a4c', '#7a5ea8'
+TEXT = {
+    'en': dict(
+        plan='the bed from above', gate='gate', path='path', fromgate='from the gate', fromside='from the path at the side', width='along the width', length='along the length', slant='between the two',
+        var='variance', angle='angle of the line', first='first', second='second', turned='turned', nine='9 times as long', one='just as before', before='arrow', after='S times arrow', moved='S times arrow, turned',
+        size='first score: size', shape='second score: shape', old='width and length', new='size and shape', total='total 10', leaf='Leaf', flower='Flower', foot='its shadow on the line', point='leaf', score='score', recipe='the weights of the four features',
+        f=['sepal length', 'sepal width', 'petal length', 'petal width'], ring='a ring', slip='a slip of the pen', peas='two rows of sweet peas', none='every line: 0.55', true='without the slip', wrong='14 in place of 4', long='along: 10.48', across='across: 1.05',
+        bands=['weak', 'strong'], road=[('Centre', 'average at the origin'), ('Matrix S', 'variances, covariances'), ('Eigenvectors', 'arrows that do not turn'), ('Order', 'largest variance first'), ('Scores', 'new numbers'), ('Look', 'ring? slip? small gap?')],
+        titles=['A bed of thirty-one irises in one row. From the gate one sees one flower, and from the side all of them', 'The shadows of five leaves on three lines. The variances are 5, 5 and 9',
+                'The variance along a line that turns from 0 to 180 degrees. It is 9 at 45 degrees and 1 at 135 degrees',
+                'The matrix S turns the arrow (1, 0) to (5, 4). It makes the arrow (1, 1) nine times as long, and it leaves the arrow (minus 1, 1) as it is',
+                'The five leaves on a map with the size to the right and the shape upwards', 'Two bars of the same length: 5 and 5, and 9 and 1',
+                'The five irises on one line, and the weights of the four features: 0.28, minus 0.04, 0.88 and 0.39',
+                'Three clouds: a ring, the five leaves with one wrong number, and two rows of sweet peas', 'Six steps: centre, matrix S, eigenvectors, order, scores, look']),
+    'vi': dict(
+        plan='luống hoa nhìn từ trên xuống', gate='cổng', path='lối đi', fromgate='nhìn từ cổng', fromside='nhìn từ lối đi bên cạnh', width='dọc theo chiều rộng', length='dọc theo chiều dài', slant='nằm giữa hai chiều',
+        var='phương sai', angle='góc của đường thẳng', first='thứ nhất', second='thứ hai', turned='bị xoay', nine='dài gấp 9 lần', one='giữ nguyên', before='mũi tên', after='S nhân mũi tên', moved='S nhân mũi tên, bị xoay',
+        size='tọa độ thứ nhất: cỡ', shape='tọa độ thứ hai: dáng', old='rộng và dài', new='cỡ và dáng', total='tổng 10', leaf='Lá', flower='Bông', foot='bóng của lá trên đường thẳng', point='chiếc lá', score='tọa độ', recipe='hệ số của bốn đặc điểm',
+        f=['chiều dài lá đài', 'chiều rộng lá đài', 'chiều dài cánh', 'chiều rộng cánh'], ring='một vòng tròn', slip='một lần lỡ bút', peas='hai hàng đậu thơm', none='đường nào cũng 0,55', true='khi không lỡ bút', wrong='14 chứ không phải 4', long='dọc: 10,48', across='ngang: 1,05',
+        bands=['yếu', 'mạnh'], road=[('Định tâm', 'trung bình về gốc'), ('Ma trận S', 'bảng của mọi cặp'), ('Vector riêng', 'mũi tên không bị xoay'), ('Xếp thứ tự', 'lớn đứng trước'), ('Tọa độ mới', 'những con số mới'), ('Vẽ ra xem', 'có gì lạ không?')],
+        titles=['Một luống ba mươi mốt bông diên vĩ xếp một hàng. Từ cổng chỉ thấy một bông, từ bên cạnh thấy đủ', 'Bóng của năm chiếc lá trên ba đường thẳng. Phương sai lần lượt là 5, 5 và 9',
+                'Phương sai dọc theo một đường thẳng xoay từ 0 đến 180 độ, bằng 9 ở 45 độ và bằng 1 ở 135 độ',
+                'Ma trận S xoay mũi tên (1; 0) thành (5; 4), kéo giãn mũi tên (1; 1) dài gấp chín lần và giữ nguyên mũi tên (âm 1; 1)',
+                'Năm chiếc lá trên tấm bản đồ có cỡ lá nằm ngang và dáng lá thẳng đứng', 'Hai thanh dài bằng nhau: 5 và 5, 9 và 1',
+                'Năm bông diên vĩ trên một đường thẳng, và hệ số của bốn đặc điểm: 0,28; âm 0,04; 0,88; 0,39',
+                'Ba đám mây: một vòng tròn, năm chiếc lá có một số ghi sai, hai hàng đậu thơm', 'Sáu bước: định tâm, ma trận S, vector riêng, xếp thứ tự, tọa độ mới, vẽ ra xem']),
+}
 
 
-def lawn(w, h, X, Y):
-    """The lawn from above with the two mown paths."""
-    b = [f'<rect width="{w}" height="{h}" fill="{LAWN}"/>']+[f'<rect x="{x}" width="38" height="{h}" fill="{LAWN2}"/>' for x in range(0, w, 76)]
-    return b+[f'<rect x="0" y="{Y-9}" width="{w}" height="18" fill="#ecf1dc"/>', f'<rect x="{X-9}" y="0" width="18" height="{h}" fill="#ecf1dc"/>']
+def leaf(s, x, y, w, h):
+    """A pumpkin leaf that is w wide and h long. (x, y) is the end of its stalk, and the leaf hangs from it."""
+    a, b = w / 2, h
+    s.path(f'M0 {b*.16:.1f}C{-a*.15:.1f} {-b*.06:.1f} {-a*.75:.1f} {-b*.04:.1f} {-a*.86:.1f} {b*.22:.1f}C{-a*1.04:.1f} {b*.42:.1f} {-a*1.04:.1f} {b*.56:.1f} {-a*.72:.1f} {b*.72:.1f}'
+           f'C{-a*.45:.1f} {b*.82:.1f} {-a*.2:.1f} {b*.92:.1f} 0 {b:.1f}C{a*.2:.1f} {b*.92:.1f} {a*.45:.1f} {b*.82:.1f} {a*.72:.1f} {b*.72:.1f}'
+           f'C{a*1.04:.1f} {b*.56:.1f} {a*1.04:.1f} {b*.42:.1f} {a*.86:.1f} {b*.22:.1f}C{a*.75:.1f} {-b*.04:.1f} {a*.15:.1f} {-b*.06:.1f} 0 {b*.16:.1f}z',
+           LEAF, LEAF, width=1.5, opacity=.35, extra=f'transform="translate({x:.1f} {y:.1f})"')
+    s.line(x, y + b * .14, x, y + b * .88, LEAF, 1.5)
 
 
-def label(x, y, s, n, tilt=0):
-    """A zinc label with one number, centre at (x, y)."""
-    return f'<g transform="translate({x} {y}) rotate({tilt}) scale({s})"><path d="M-30 -14 L22 -14 L32 0 L22 14 L-30 14 Z" fill="#c9ced1" stroke="{INK}" stroke-width="1.4"/><circle cx="23" cy="0" r="2.6" fill="{PAPER}" stroke="{INK}"/>{text(-4, 8, n, 22, INK)}</g>'
+def iris(s, x, y, h):
+    """An iris that stands at (x, y) and is h high."""
+    s.line(x, y, x, y - h * .62, LEAF, max(1.5, h * .03))
+    s.path(f'M0 0C{h*.03:.1f} {-h*.2:.1f} {h*.1:.1f} {-h*.35:.1f} {h*.16:.1f} {-h*.42:.1f}C{h*.12:.1f} {-h*.2:.1f} {h*.06:.1f} {-h*.05:.1f} 0 0z', LEAF, opacity=.7, extra=f'transform="translate({x:.1f} {y:.1f})"')
+    for side in (-1, 1):
+        s.path(f'M0 {-h*.68:.1f}C{side*h*.16:.1f} {-h*.76:.1f} {side*h*.26:.1f} {-h*.62:.1f} {side*h*.2:.1f} {-h*.46:.1f}C{side*h*.1:.1f} {-h*.5:.1f} {side*h*.03:.1f} {-h*.58:.1f} 0 {-h*.68:.1f}z',
+               PETAL, opacity=.75, extra=f'transform="translate({x:.1f} {y:.1f})"')
+    s.path(f'M0 {-h*.62:.1f}C{-h*.16:.1f} {-h*.76:.1f} {-h*.1:.1f} {-h*.96:.1f} 0 {-h:.1f}C{h*.1:.1f} {-h*.96:.1f} {h*.16:.1f} {-h*.76:.1f} 0 {-h*.62:.1f}z', PETAL, opacity=.55, extra=f'transform="translate({x:.1f} {y:.1f})"')
 
 
-def snail(x, y, s=1.0):
-    return f'<g transform="translate({x} {y}) scale({s})"><path d="M-20 0 q4 -7 14 -6 l20 0 q8 -2 9 -13 q5 -3 7 2 q1 14 -8 17 Z" fill="#c9b08a" stroke="{INK}" stroke-width="1.2"/><path d="M25 -13 l-1 -9 M29 -13 l5 -8" stroke="{INK}" stroke-width="1.4"/><circle cx="2" cy="-12" r="12" fill="#8f8b80" stroke="{INK}" stroke-width="1.5"/><path d="M2 -12 q4 -4 5 1 q-1 7 -8 4 q-7 -6 0 -12 q9 -4 13 5" fill="none" stroke="{INK}" stroke-width="1.5"/></g>'
+def bed(t, num):
+    s = Sheet(700, 370)
+    s.text(410, 24, t['plan'], size=15)
+    s.rect(180, 40, 470, 40, SAND, r=8)
+    for i in range(31):
+        s.dot(190 + 15 * i, 60, PETAL, 5)
+    s.line(92, 38, 92, 82, INK, 4)
+    s.text(92, 28, t['gate'], size=15)
+    s.arrow(104, 60, 168, 60, ORANGE, 3)
+    s.arrow(415, 124, 415, 88, BLUE, 3)
+    s.text(430, 116, t['path'], at='start', size=15)
+    s.line(210, 150, 210, 330, PALE, 2)
+    s.line(30, 320, 180, 320, GREY, 1.5)
+    s.line(230, 320, 680, 320, GREY, 1.5)
+    iris(s, 105, 320, 130)
+    for i in range(31):
+        iris(s, 240 + 14 * i, 320, 46 + 5 * ((i * 7) % 4))
+    s.text(105, 350, t['fromgate'], ORANGE, bold=True)
+    s.text(455, 350, t['fromside'], BLUE, bold=True)
+    return s
 
 
-# ---- 1: the row and the label
-b = [f'<rect width="760" height="380" fill="{GLASS}"/>']+[line(x, 0, x, 250, '#fff', 5) for x in range(40, 760, 97)]+[line(0, 60, 760, 60, '#fff', 5)]
-b += [f'<rect y="250" width="760" height="10" fill="{WOOD}" stroke="{INK}" stroke-width="1.2"/>', '<rect y="260" width="760" height="120" fill="#cdb78f"/>']
-b += [f'<rect x="14" y="150" width="62" height="100" rx="6" fill="#4b4a47" stroke="{INK}" stroke-width="1.6"/><rect x="26" y="186" width="38" height="34" rx="4" fill="#e98b3a" stroke="{INK}"/><path d="M45 150 L45 0" stroke="#4b4a47" stroke-width="13"/>']
-sizes = [(2, 3), (5, 8), (3, 3), (7, 6), (1, 2), (4, 6), (6, 7), (3, 5), (2, 4), (5, 5), (7, 8), (4, 3), (1, 3)]
-for k, (w, t) in enumerate(sizes):
-    b += [seedling(106+44*k, 229, w, t, 8), pot(106+44*k, 250, .95)]
-b += [f'<rect x="686" y="70" width="66" height="180" fill="#6d8fa6" stroke="{INK}" stroke-width="1.6"/><path d="M686 70 L666 84 L666 262 L686 250 Z" fill="{WOOD}" stroke="{INK}" stroke-width="1.4"/>']+[f'<path d="M{700} {y} q14 -8 26 0 t22 0" fill="none" stroke="#fff" stroke-width="2"/>' for y in (110, 150, 196)]
-b += [margaret(610, 372, 1.15, -1, 20), person('oliver', 180, 372, 1.05, 1, 10), person('alice', 258, 374, 1, 1, 14), label(420, 318, 2.2, '?', -4)]
-save('1-label.svg', 760, 380, b, 'A long row of potted seedlings of all sizes, in no order, between a stove on the left and an open door on the right. Below, Oliver, Alice and Margaret, and between them a large zinc label with a question mark')
-
-# ---- 2: the pole
-U, X, Y = 47, 300, 226
-MX, MY = X+U*1, Y+U*(5-25/6)
-b = lawn(760, 480, X, Y)
-b += [arrow(610, Y, 740, Y, '#7a8a62', 2.4, 12), arrow(X, 70, X, 12, '#7a8a62', 2.4, 12)]
-for t in range(0, 180, 10):
-    b.append(line(MX-330*cos(radians(t)), MY+330*sin(radians(t)), MX+330*cos(radians(t)), MY-330*sin(radians(t)), WOOD, 1.1, 'opacity=".45"'))
-c, s = cos(radians(-30)), sin(radians(-30))
-b.append(line(MX-300*c, MY+300*s, MX+390*c, MY-390*s, WOOD, 7))
-for k, ((x, y), z) in enumerate(zip(S['SIX'], S['scores'](S['SIX'], -30), strict=True)):
-    px, py = X+U*(x-4), Y-U*(y-5)
-    fx, fy = MX+U*z*c, MY-U*z*s
-    b += [line(px, py, fx, fy, RED, 2.2, 'stroke-dasharray="6 5"'), f'<circle cx="{fx:.1f}" cy="{fy:.1f}" r="5" fill="{RED}"/>']
-    if k == 5: b += [snail(px, py+9, .85), text(px-30, py+5, '6', 18)]
-    elif k != 2: b += [pebble(px, py, 11), text(px-19, py+5, f'{k+1}', 18)]
-b += [pump_top(X, Y, 14), pebble(X, Y, 8), text(X-24, Y-14, '3', 18)]
-b += [f'<circle cx="{MX:.1f}" cy="{MY:.1f}" r="8" fill="{GOLD}" stroke="{INK}" stroke-width="2"/>', person('oliver', 560, 170, 1, -1, 30)]
-save('2-pole.svg', 760, 480, b, 'The lawn from above with six pebbles. Many thin lines show the places of the pole, and the thick pole points down to the right, thirty degrees from the river path. From each pebble a dashed line goes straight to the pole. The sixth pebble lies far out at the bottom right, and it has a spiral on its back and two horns')
-
-# ---- 3: two neighbours
-b = ['<rect width="760" height="360" fill="#dfe4d3"/>', f'<rect y="268" width="760" height="10" fill="{WOOD}" stroke="{INK}" stroke-width="1.2"/>', '<rect y="278" width="760" height="82" fill="#cdb78f"/>']
-b += [f'<rect x="16" y="120" width="92" height="148" rx="8" fill="#4b4a47" stroke="{INK}" stroke-width="1.6"/><rect x="34" y="176" width="56" height="50" rx="5" fill="#e98b3a" stroke="{INK}"/><path d="M62 120 L62 0" stroke="#4b4a47" stroke-width="18"/>']
-for x, w, t, n in ((190, 1, 2, '−2'), (310, 5, 8, '−2'), (424, 3, 4, '−2'), (524, 4, 5, '−1')):
-    b += [seedling(x, 232, w, t, 21), pot(x, 268, 1.55), label(x, 304, 1.05, n)]
-b += [margaret(660, 352, 1.5, -1, 36)]
-save('3-labels.svg', 760, 360, b, 'Pots on a shelf beside a stove. The first holds a tiny seedling, the second the tallest one, and both have the label −2. The next two have −2 and −1. Margaret bends towards them')
-
-# ---- 4: the sheet, twice
-b = ['<rect width="760" height="430" fill="#33415c"/>', line(380, 14, 380, 416, '#7f8aa3', 1.4)]
+def shadows(t, num):
+    s, k = Sheet(700, 354), 21
+    for i, (name, w) in enumerate(((t['width'], (1, 0)), (t['length'], (0, 1)), (t['slant'], W1))):
+        p = Plane(118 + 232 * i, 165, k)
+        reach = 4.9
+        s.line(*p(-reach * w[0], -reach * w[1]), *p(reach * w[0], reach * w[1]), INK, 2)
+        at = scores(LEAVES, w)
+        for z, a in zip(centred(LEAVES), at, strict=True):
+            s.line(*p(*z), *p(a * w[0], a * w[1]), GREY, 1.3, '3 4')
+        for a in at:
+            s.dot(*p(a * w[0], a * w[1]), ORANGE, 6)
+        for z in centred(LEAVES):
+            s.dot(*p(*z), LEAF, 4)
+        s.text(118 + 232 * i, 28, name, bold=True)
+        s.text(118 + 232 * i, 296, f"{t['var']} {num(round(along(cov(LEAVES), w), 9), 0)}")
+    s.dot(190, 334, LEAF, 4)
+    s.text(202, 339, t['point'], at='start', size=15)
+    s.dot(330, 334, ORANGE, 6)
+    s.text(344, 339, t['foot'], at='start', size=15)
+    return s
 
 
-def night(ox, oy, u, deg):
-    """The five sticks from above, the lamp on one side and the sheet on the other, at the angle deg."""
-    w, n = (cos(radians(deg)), sin(radians(deg))), (-sin(radians(deg)), cos(radians(deg)))
-    P = lambda a, d: (ox+u*(a*w[0]+d*n[0]), oy-u*(a*w[1]+d*n[1]))
-    g = []
-    q = [P(-4.6, 3.1), P(4.6, 3.1), P(4.6, -3.9), P(-4.6, -3.9)]
-    g.append('<path d="M'+' L'.join(f'{x:.1f} {y:.1f}' for x, y in q)+' Z" fill="#ffd27a" opacity=".3"/>')
-    lx, ly = P(0, -5.3)
-    g.append(f'<circle cx="{lx:.1f}" cy="{ly:.1f}" r="15" fill="#ffd27a" opacity=".45"/><circle cx="{lx:.1f}" cy="{ly:.1f}" r="8" fill="#ffe9a8" stroke="{INK}" stroke-width="1.4"/>')
-    (x1, y1), (x2, y2) = P(-4.9, 3.2), P(4.9, 3.2)
-    g.append(line(x1, y1, x2, y2, '#fffdf7', 9))
-    for (a, d) in C:
-        z, h = a*w[0]+d*w[1], a*n[0]+d*n[1]
-        (x3, y3), (x4, y4) = P(z, h), P(z, 3.2)
-        g += [line(x3, y3, x4, y4, '#1b2438', 3), f'<circle cx="{x4:.1f}" cy="{y4:.1f}" r="7" fill="#1b2438"/>']
-    for (a, d) in C:
-        z, h = a*w[0]+d*w[1], a*n[0]+d*n[1]
-        x3, y3 = P(z, h)
-        g.append(f'<circle cx="{x3:.1f}" cy="{y3:.1f}" r="6.5" fill="{WOOD}" stroke="#fffdf7" stroke-width="1.6"/>')
-    for a in (-2.5, 0, 2.5):
-        (x5, y5), (x6, y6) = P(a, -3.7), P(a, -2.7)
-        g.append(arrow(x5, y5, x6, y6, GOLD, 3, 11))
-    return g
+def curve(t, num):
+    s = Sheet(700, 330)
+    x0, y0 = 90, 270
+    X, Y = lambda a: x0 + a * 3, lambda v: y0 - v * 23
+    for v in range(1, 11, 2):
+        s.line(x0, Y(v), X(180), Y(v), PALE, 1)
+        s.text(x0 - 10, Y(v) + 5, num(v), GREY, at='end', size=14)
+    for a in (0, 45, 90, 135, 180):
+        s.line(X(a), y0, X(a), y0 + 5, GREY, 1.5)
+        s.text(X(a), y0 + 22, f'{a}°', GREY, size=14)
+    s.arrow(x0, y0, X(180) + 18, y0, GREY, 1.5, head=8)
+    s.arrow(x0, y0, x0, Y(10.4), GREY, 1.5, head=8)
+    s.text(x0, Y(10.4) - 8, t['var'], size=15)
+    s.text(X(90), y0 + 46, t['angle'], size=15)
+    s.curve([(X(a), Y(along(cov(LEAVES), unit(a)))) for a in range(0, 181, 2)], BLUE)
+    for a, v, dy in ((45, 9, -14), (135, 1, -14)):
+        s.dot(X(a), Y(v), ORANGE, 7)
+        s.text(X(a), Y(v) + dy, num(v), ORANGE, bold=True, size=18)
+    for a in (0, 90, 180):
+        s.dot(X(a), Y(5), GREY, 5)
+    return s
 
 
-b += night(176, 218, 29.5, 135)+night(562, 200, 29.5, 45)
-b += [text(330, 396, '1', 32, '#fffdf7'), text(430, 396, '9', 32, '#fffdf7')]
-save('4-sheet.svg', 760, 430, b, 'Two views of the lawn at night from above. On the left the sheet stands so that three of the five sticks are one behind the other, and the shadows lie close together. Below it the number 1. On the right the sheet has turned by a quarter turn, and the shadows are spread over nearly its whole length. Below it the number 9')
+def arrows(t, num):
+    s, k = Sheet(700, 330), 17
+    sep = '; ' if num(.5) == '0,5' else ', '
+    for i, (v, name, colour) in enumerate((((1, 0), t['turned'], GREY), ((1, 1), t['nine'], ORANGE), ((-1, 1), t['one'], ORANGE))):
+        x0 = (60, 280, 570)[i]
+        p = Plane(x0, 225, k)
+        w = tuple(sum(a * b for a, b in zip(r, v, strict=True)) for r in cov(LEAVES))
+        lo = -3 if i == 2 else 0
+        s.arrow(*p(lo, 0), *p(10, 0) if i == 1 else p(6 if i == 0 else 3, 0), GREY, 1.2, head=8)
+        s.arrow(*p(0, 0), *p(0, 9.8 if i == 1 else 6), GREY, 1.2, head=8)
+        s.arrow(*p(0, 0), *p(*w), colour if i else BLUE, 5 if i == 2 else 3)
+        s.arrow(*p(0, 0), *p(*v), INK, 2.5, head=8)
+        mid = (110, 365, 570)[i]
+        s.text(mid, 262, name, bold=True)
+        show = lambda q: '(' + sep.join(num(x) for x in q) + ')'
+        s.text(mid, 286, f'{show(v)} → {show(w)}')
+    for x, colour, word in ((40, INK, t['before']), (180, BLUE, t['moved']), (450, ORANGE, t['after'])):
+        s.arrow(x, 314, x + 34, 314, colour, 3)
+        s.text(x + 44, 319, word, at='start', size=15)
+    return s
 
-# ---- 5: the peanut and the curve
-b = [f'<rect width="760" height="370" fill="{PAPER}"/>']
-X, Y, u = 190, 186, 17
-V = lambda t: 5+4*sin(radians(2*t))
-b += [line(20, Y, 360, Y, SOFT, 1.4), line(X, 20, X, 352, SOFT, 1.4)]
-b.append('<path d="M'+' L'.join(f'{X+u*V(t)*cos(radians(t)):.1f} {Y-u*V(t)*sin(radians(t)):.1f}' for t in range(0, 360, 3))+f' Z" fill="{GREEN}" fill-opacity=".22" stroke="{GREEN}" stroke-width="3"/>')
-r = u*9/2**.5
-b += [line(X-r, Y+r, X+r, Y-r, RED, 3.4), line(X-u*2.4, Y-u*2.4, X+u*2.4, Y+u*2.4, BLUE, 3.4), text(X+r+16, Y-r+2, '9', 24, RED), text(X-u*2.4-13, Y-u*2.4+2, '1', 24, BLUE)]
-b += [text(X+u*5+15, Y-8, '5', 20, INK), text(X+14, Y-u*5-8, '5', 20, INK)]
-GX, GY, gu = 440, 316, 27
-b += [line(GX, GY, GX+288, GY, INK, 1.6), line(GX, GY, GX, 40, INK, 1.6)]
-for t in (0, 45, 90, 135, 180): b += [line(GX+1.55*t, GY, GX+1.55*t, GY+7, INK, 1.4), text(GX+1.55*t, GY+26, f'{t}°', 16)]
-for v in (1, 5, 9): b += [line(GX, GY-gu*v, GX+280, GY-gu*v, '#cfc6b2', 1.2, 'stroke-dasharray="4 5"'), text(GX-10, GY-gu*v+6, f'{v}', 17, INK, 'end')]
-b.append('<path d="M'+' L'.join(f'{GX+1.55*t:.1f} {GY-gu*V(t):.1f}' for t in range(0, 181, 3))+f'" fill="none" stroke="{GREEN}" stroke-width="3.4"/>')
-b += [f'<circle cx="{GX+1.55*45:.1f}" cy="{GY-gu*9}" r="7" fill="{RED}"/>', f'<circle cx="{GX+1.55*135:.1f}" cy="{GY-gu}" r="7" fill="{BLUE}"/>']
-save('5-peanut.svg', 760, 370, b, 'On the left a curve like a peanut around the pump. It reaches 9 along the slanting line, 5 along both paths and only 1 at a right angle to the slanting line. On the right the same numbers over the angle: 5 at 0 degrees, 9 at 45, 5 at 90, 1 at 135 and 5 at 180')
 
-# ---- the play
-b = ['<rect width="460" height="270" fill="#33415c"/>']+night(230, 118, 23, 20)
-save('play-still.svg', 460, 270, b, 'Five sticks on a dark lawn. The light throws their shadows straight onto a sheet')
+def chart(t, num):
+    s = Sheet(700, 370)
+    p = Plane(390, 170, 62)
+    s.arrow(*p(-5.4, 0), *p(4.5, 0), GREY, 1.5, head=9)
+    s.arrow(*p(0, -2.4), *p(0, 2.5), GREY, 1.5, head=9)
+    for i, (a, b, (w, h)) in enumerate(zip(scores(LEAVES, W1), scores(LEAVES, W2), LEAVES, strict=True)):
+        x, y = p(a, b)
+        leaf(s, x, y - h * 5.5, w * 11, h * 11)
+        s.text(x if i != 2 else x - 34, y - h * 5.5 - 8 if i != 2 else y + 46, f"{t['leaf']} {i + 1}", size=15)
+    s.text(p(4.5, 0)[0], 194, t['size'] + ' →', at='end', size=15)
+    s.text(p(0, 2.5)[0] - 10, 24, t['shape'] + ' ↑', at='end', size=15)
+    return s
+
+
+def shares(t, num):
+    s = Sheet(700, 190)
+    for i, (name, (a, b), colours) in enumerate(((t['old'], (5, 5), (GREY, GREY)), (t['new'], (9, 1), (ORANGE, BLUE)))):
+        y = 30 + 66 * i
+        s.text(180, y + 26, name, at='end')
+        s.rect(200, y, a * 44, 40, colours[0], opacity=.45, stroke='#fff')
+        s.rect(200 + a * 44, y, b * 44, 40, colours[1], opacity=.45, stroke='#fff')
+        s.text(200 + a * 22, y + 26, num(a), bold=True)
+        s.text(200 + a * 44 + b * 22, y + 26, num(b), bold=True)
+    s.size(200, 160, 640, 160)
+    s.text(420, 182, t['total'], size=15)
+    return s
+
+
+def irises(t, num):
+    s = Sheet(700, 330)
+    w = directions(cov(FIVE))[0][1]
+    X = lambda v: 350 + v * 105
+    s.arrow(X(-3.2), 90, X(3.1), 90, GREY, 1.5, head=8)
+    s.line(X(0), 84, X(0), 96, GREY, 1.5)
+    s.text(X(0), 116, '0', GREY, size=14)
+    for i, v in enumerate(scores(FIVE, w)):
+        s.dot(X(v), 90, BLUE if i < 2 else ORANGE, 6)
+        up = i not in (1, 4)
+        s.text(X(v), 58 if up else 120, f"{t['flower']} {i + 1}", bold=True, size=15)
+        s.text(X(v), 76 if up else 138, num(v, 2), size=15)
+    s.text(X(3.1), 122, t['score'], at='end', size=15)
+    s.text(350, 178, t['recipe'], bold=True)
+    for j, v in enumerate(w):
+        y = 188 + 32 * j
+        s.text(240, y + 17, t['f'][j], at='end', size=15)
+        s.rect(290 if v > 0 else 290 + v * 280, y, abs(v) * 280, 22, ORANGE if v > 0 else BLUE, opacity=.7)
+        s.text(300 + max(v, 0) * 280, y + 17, num(v, 2), at='start', size=15)
+    s.line(290, 184, 290, 314, INK, 1.5)
+    return s
+
+
+def failures(t, num):
+    s = Sheet(700, 330)
+    for i, name in enumerate((t['ring'], t['slip'], t['peas'])):
+        s.text((110, 345, 582)[i], 28, name, bold=True)
+    for x, y in RING:
+        s.dot(110 + 72 * x, 150 - 72 * y, BLUE, 6)
+    s.text(110, 290, t['none'], size=15)
+    m, k = mean(SLIP), 14
+    p = Plane(250, 220, k)
+    a = directions(cov(SLIP))[0][1]
+    s.line(*p(4 - 4.2, 5 - 4.2), *p(4 + 5, 5 + 5), GREY, 2, '6 5')
+    s.line(*p(m[0] - 6.5 * a[0], m[1] - 6.5 * a[1]), *p(m[0] + 9 * a[0], m[1] + 9 * a[1]), ORANGE, 2.5)
+    for j, q in enumerate(SLIP):
+        s.dot(*p(*q), ORANGE if j == 2 else BLUE, 6)
+    s.ring(*p(14, 5), 13, colour=ORANGE)
+    s.line(262, 270, 290, 270, GREY, 2, '6 5')
+    s.text(298, 275, t['true'], at='start', size=15)
+    s.line(262, 296, 290, 296, ORANGE, 2.5)
+    s.text(298, 301, t['wrong'], at='start', size=15)
+    for x, y in PEAS:
+        if y > 0:
+            s.dot(582 + 17 * x, 150 - 17 * y, '#c0392b', 6)
+        else:
+            s.add(f'<circle cx="{582 + 17 * x}" cy="{150 - 17 * y}" r="5.3" fill="#fff" stroke="{INK}" stroke-width="1.4"/>')
+    s.arrow(490, 200, 676, 200, ORANGE, 3)
+    s.arrow(582, 118, 582, 78, GREY, 2)
+    s.text(582, 228, t['long'], ORANGE, size=15)
+    s.text(582, 68, t['across'], size=15)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    for n, (picture, title) in enumerate(zip((bed, shadows, curve, arrows, chart, shares, irises, failures, road), t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)

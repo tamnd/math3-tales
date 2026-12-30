@@ -1,217 +1,188 @@
-"""The pictures of A1 13.4: gate eighty-eight, the mistakes of all spokes, the beam, the way through the hall, and the keeper before the gate."""
-from math import cos, pi, radians, sin, sqrt
+"""The seven pictures of A1 13.4: three norms in one triangle, an error that grows, and the way to the nearest machine that flattens."""
+from math import cos, pi, sin
 
-from kit import BLUE, GOLD, INK, PAPER, RED, SKIN, SOFT, WOOD, arrow, cat, line, person, save, text
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import FARMER, GUESS, LUNCH, OTHER, TURNED, go
 
-STONE, JOINT, WALL, BRASS, CLOAK, CLAY = '#f4f0e4', '#d9d2bf', '#e3dcc9', '#b98d3c', '#8d8c88', '#e9d3b4'
-GATE = ((3, 4), (0, 5))
-
-
-def go(p, m=GATE):
-    return tuple(a*p[0]+b*p[1] for a, b in m)
-
-
-def rect(x, y, w, h, c, extra=''):
-    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" fill="{c}" {extra}/>'
-
-
-def nail(x, y, r=5):
-    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{GOLD}" stroke="{INK}" stroke-width="1.4"/>'
-
-
-def lantern(x, y):
-    return f'<path d="M{x-7} {y+6} q7 -12 14 0" fill="none" stroke="{INK}" stroke-width="2"/><rect x="{x-9}" y="{y+6}" width="18" height="22" rx="3" fill="#ffd95e" stroke="{INK}" stroke-width="2"/><path d="M{x-11} {y+6} h22 M{x-11} {y+28} h22" stroke="{INK}" stroke-width="3"/>'
-
-
-def keeper(x, y, s=1.0, look=1, glow=0):
-    """The keeper of the hall: a grey cloak with a hood, and the lantern in one hand."""
-    g = f'<g transform="translate({x} {y}) scale({s*look} {s})">'
-    g += f'<circle cx="46" cy="-74" r="{glow}" fill="#ffe9a8" opacity=".35"/><circle cx="46" cy="-74" r="{glow*.55:.0f}" fill="#ffe9a8" opacity=".45"/>' if glow else ''
-    g += '<path d="M-7 -8 V-2 h7 M8 -8 V-2 h7" fill="none" stroke="#4a4a55" stroke-width="7" stroke-linecap="round"/>'
-    g += f'<path d="M-13 -100 C-22 -70 -26 -30 -27 -9 H25 C24 -36 20 -72 13 -100 Z" fill="{CLOAK}" stroke="{INK}" stroke-width="1.4"/><path d="M3 -98 C5 -64 6 -34 6 -9" fill="none" stroke="{INK}" stroke-width="1.2" opacity=".5"/>'
-    g += f'<circle cx="1" cy="-118" r="15.5" fill="{SKIN}"/><path d="M9 -130 C2 -124 -4 -112 -8 -104 C-14 -108 -14 -128 -4 -133 Z" fill="#f2efe6"/>'
-    g += f'<path d="M13 -132 C2 -146 -24 -140 -23 -112 C-22 -100 -18 -96 -14 -92 L12 -96 C4 -99 -8 -102 -9 -114 C-9 -126 2 -132 13 -132 Z" fill="{CLOAK}" stroke="{INK}" stroke-width="1.4"/>'
-    g += f'<circle cx="6" cy="-119" r="1.7" fill="{INK}"/><circle cx="12.5" cy="-119" r="1.7" fill="{INK}"/><path d="M5 -110 h7" stroke="{INK}" stroke-width="1.4" stroke-linecap="round"/>'
-    g += f'<path d="M8 -90 L40 -92" stroke="{INK}" stroke-width="11.5" stroke-linecap="round"/><path d="M8 -90 L40 -92" stroke="{CLOAK}" stroke-width="9" stroke-linecap="round"/><circle cx="45" cy="-92" r="4.6" fill="{SKIN}"/>'
-    return g+lantern(46, -90)+'</g>'
+DOUGH, CRUST, VIOLET = '#f0d9ae', '#8a5a24', '#8a63b0'
+TEXT = {
+    'en': dict(
+        comma=', ', farmer="The farmer's machine", other="The neighbour's machine", inn='goes in', out='comes out', oliver='Oliver, longest pull', abel='Professor Abel, all squares', alice='Alice, sum of the pulls',
+        before='Before the turn', after='After the turn', long='length 5', sq='sum of the squares', stall=['Goes in', 'Comes out', 'Oliver reads', 'Oliver answers'],
+        slip='slip', part=['1 part in 1000', '1 part in 10'], back='divided by 10 and 0.1', det='determinant', side='side', short='comes out', small='harmless', bad='dangerous',
+        road=[('Operator norm', 'how long at most?'), ('Frobenius norm', 'how large is the table?'), ('Nuclear norm', 'how much altogether?'), ('κ, the ratio', 'how much can errors grow?'), ('Smallest σ', 'how far is the ruin?')],
+        titles=['A disc becomes a stick of half-length 5 in one machine, and an ellipse with the arms 4 and 3 in the other',
+                'For 5 and 0 all three measures are 5. For 4 and 3 there is a right triangle with the longer side 4, the slanted side 5 and the way round 7',
+                'The columns (3, 4) and (0, 5) turn to (5, 0) and (4, 3), and both keep the length 5',
+                'The arrow (1, 0) becomes (10, 0), is read as (10, 0.01), and is answered as (1, 0.1)',
+                'Four ellipses with κ = 1, 2, 10 and 100, from a circle to a line',
+                'A square that becomes a small square with the area 0.01, and a square that becomes a long thin strip of area 1',
+                'Five boxes: operator norm, Frobenius norm, nuclear norm, condition number, smallest singular value']),
+    'vi': dict(
+        comma='; ', farmer='Máy của bác nông dân', other='Máy của bác hàng xóm', inn='đi vào', out='đi ra', oliver='Oliver, lực kéo lớn nhất', abel='Giáo sư Abel, căn của tổng bình phương', alice='Alice, tổng các lực kéo',
+        before='Trước khi xoay', after='Sau khi xoay', long='dài 5', sq='tổng các bình phương', stall=['Đi vào', 'Đi ra', 'Oliver đọc', 'Oliver trả lời'],
+        slip='độ lệch', part=['1 phần 1000', '1 phần 10'], back='chia cho 10 và 0,1', det='định thức', side='cạnh', short='đi ra', small='vô hại', bad='đáng ngại',
+        road=[('Chuẩn toán tử', 'dài nhất bao nhiêu?'), ('Chuẩn Frobenius', 'bảng số lớn cỡ nào?'), ('Chuẩn hạt nhân', 'kéo cả thảy bao nhiêu?'), ('κ, tỉ số', 'sai số lớn lên mấy lần?'), ('σ nhỏ nhất', 'còn cách chỗ hỏng bao xa?')],
+        titles=['Hình tròn thành cái que với nửa độ dài 5 ở một máy, thành elip có hai cánh 4 và 3 ở máy kia',
+                'Với 5 và 0, cả ba cách đo đều cho 5. Với 4 và 3, ta có tam giác vuông với cạnh góc vuông dài 4, cạnh huyền 5 và đường vòng 7',
+                'Hai cột (3; 4) và (0; 5) xoay thành (5; 0) và (4; 3), cả hai vẫn dài 5',
+                'Mũi tên (1; 0) thành (10; 0), được đọc là (10; 0,01), và câu trả lời là (1; 0,1)',
+                'Bốn elip với κ = 1, 2, 10 và 100, từ hình tròn đến một nét mảnh',
+                'Hình vuông thành hình vuông nhỏ có diện tích 0,01, và hình vuông thành dải dài mảnh có diện tích 1',
+                'Năm ô: chuẩn toán tử, chuẩn Frobenius, chuẩn hạt nhân, số điều kiện, giá trị kỳ dị nhỏ nhất']),
+}
 
 
-def lastgate(x, y, s=1.0):
-    """The last gate, 330 high at s = 1, with two lines that meet at a square corner, a gap under the door, writing and a black number."""
-    g = f'<g transform="translate({x} {y}) scale({s})"><path d="M-128 0 V-210 A128 128 0 0 1 128 -210 V0 H104 V-210 A104 104 0 0 0 -104 -210 V0 Z" fill="{BRASS}" stroke="{INK}" stroke-width="2"/>'
-    g += f'<path d="M-104 -10 V-210 A104 104 0 0 1 104 -210 V-10 Z" fill="#cdbb8f" stroke="{INK}" stroke-width="1.6"/><rect x="-104" y="-10" width="208" height="10" fill="{INK}"/>'
-    g += line(-104, -56, 94, -254, INK, 2.2)+line(104, -56, -94, -254, INK, 2.2)
-    g += ''.join(f'<path d="M{116*cos(radians(a)):.1f} {-210-116*sin(radians(a)):.1f} l{7*sin(radians(a)):.1f} {7*cos(radians(a)):.1f}" stroke="{INK}" stroke-width="2.4"/>' for a in range(8, 176, 7))
-    return g+'</g>'
+def blob(s, m, cx, cy, u):
+    s.poly([(cx + p[0] * u, cy - p[1] * u) for p in (go(m, (cos(i * pi / 90), sin(i * pi / 90))) for i in range(180))], DOUGH, CRUST, 2)
 
 
-CAT = ('<circle cx="0" cy="-.28" r=".3" fill="#6f7d8c"/><path d="M-.29 -.36 L-.27 -.76 L-.05 -.54 Z M.05 -.54 L.27 -.76 L.29 -.36 Z" fill="#6f7d8c"/><path d="M-.36 .62 C-.44 .16 -.2 -.02 0 -.02 C.2 -.02 .44 .16 .36 .62 Z" fill="#6f7d8c"/>'
-       '<circle cx="-.11" cy="-.32" r=".05" fill="#fff"/><circle cx=".11" cy="-.32" r=".05" fill="#fff"/><path d="M-.12 -.17 q.06 .08 .12 0 q.06 .08 .12 0" fill="none" stroke="#fff" stroke-width=".04" stroke-linecap="round"/>')
+def plate(s, x, y, m, num, w=30):
+    s.rect(x - w - 6, y - 30, 2 * w + 12, 60, '#e8c766', INK, 1.5, 5)
+    for i, row in enumerate(m):
+        for j, v in enumerate(row):
+            s.text(x - w / 2 + w * j, y - 6 + 25 * i, num(v), bold=True, size=17)
 
 
-def plate(x, y, k, m=((1, 0), (0, 1)), flat=1.0):
-    """The round plate with the painted cat after the gate m; a hand is k wide. flat squeezes the picture for a floor that is seen from the side."""
-    (a, b), (c, d) = m
-    g = f'<g transform="translate({x:.1f} {y:.1f}) scale({k} {k*flat:.2f}) matrix({a} {-c} {-b} {d} 0 0)">'
-    return g+f'<circle r="1" fill="{CLAY}"/><circle r=".86" fill="none" stroke="#fff" stroke-width=".05"/>{CAT}<circle r="1" fill="none" stroke="{INK}" stroke-width="1.8" vector-effect="non-scaling-stroke"/></g>'
+def ray(s, p, x, y, u, colour, width=4, dash=''):
+    s.arrow(x, y, x + p[0] * u, y - p[1] * u, colour, width, dash)
 
 
-def field(x, y, w, h, cx, cy, k):
-    """A piece of the floor with squares of chalk and the nail at (cx, cy)."""
-    g = rect(x, y, w, h, STONE, f'rx="6" stroke="{SOFT}" stroke-width="1.4"')
-    n = int(max(w, h)/k)+2
-    for i in range(-n, n+1):
-        if x < cx+k*i < x+w: g += line(cx+k*i, y, cx+k*i, y+h, '#b9b19c' if i == 0 else JOINT, 1.1)
-        if y < cy-k*i < y+h: g += line(x, cy-k*i, x+w, cy-k*i, '#b9b19c' if i == 0 else JOINT, 1.1)
-    return g
+def point(t, num, p):
+    return f"({num(p[0])}{t['comma']}{num(p[1])})"
 
 
-def turn(f):
-    c, s = cos(radians(f)), sin(radians(f))
-    return ((c, -s), (s, c))
+def same(t, num):
+    s, u, y = Sheet(700, 290), 23, 165
+    for x0, m, name, vals in ((0, FARMER, 'farmer', (5, 0)), (355, OTHER, 'other', (4, 3))):
+        s.text(x0 + 172, 28, t[name], bold=True)
+        blob(s, ((1, 0), (0, 1)), x0 + 40, y, u)
+        ray(s, (1, 0), x0 + 40, y, u, ORANGE)
+        ray(s, (0, 1), x0 + 40, y, u, BLUE)
+        plate(s, x0 + 132, y, m, num)
+        s.arrow(x0 + 70, y, x0 + 90, y, INK, 2.5)
+        s.arrow(x0 + 174, y, x0 + 196, y, INK, 2.5)
+        x = x0 + 268
+        blob(s, m, x, y, u)
+        ray(s, go(m, (1, 0)), x, y, u, ORANGE)
+        ray(s, go(m, (0, 1)), x, y, u, BLUE)
+        s.text(x0 + 172, 282, f"σ₁ = {vals[0]},  σ₂ = {vals[1]}", bold=True)
+    s.line(350, 45, 350, 265, PALE, 2)
+    return s
 
 
-def mul(m, n):
-    return tuple(tuple(sum(m[i][k]*n[k][j] for k in range(2)) for j in range(2)) for i in range(2))
+def triangle(t, num):
+    s, u = Sheet(700, 330), 46
+    y = 190
+    s.text(125, 28, t['farmer'], bold=True)
+    s.line(20, y - 6, 20 + 5 * u, y - 6, ORANGE, 4)
+    s.line(20, y, 20 + 5 * u, y, VIOLET, 4)
+    s.line(20, y + 6, 20 + 5 * u, y + 6, BLUE, 4)
+    s.text(135, y - 20, 'σ₁ = 5,  σ₂ = 0')
+    x = 370
+    s.text(x + 92, 28, t['other'], bold=True)
+    y = 200
+    s.line(x, y + 7, x + 4 * u + 7, y + 7, BLUE, 4)
+    s.line(x + 4 * u + 7, y + 7, x + 4 * u + 7, y - 3 * u, BLUE, 4)
+    s.line(x, y, x + 4 * u, y, ORANGE, 4)
+    s.line(x + 4 * u, y, x + 4 * u, y - 3 * u, GREY, 1.5)
+    s.line(x, y - 2, x + 4 * u, y - 3 * u, VIOLET, 4)
+    s.poly([(x + 4 * u - 12, y - 3), (x + 4 * u - 12, y - 14), (x + 4 * u - 2, y - 14)], stroke=INK, width=1.5, closed=False)
+    s.text(x + 2 * u, y + 30, 'σ₁ = 4')
+    s.text(x + 4 * u + 18, y - 1.5 * u + 5, 'σ₂ = 3', at='start')
+    for k, (c, name, a, b) in enumerate(((ORANGE, 'oliver', 5, 4), (VIOLET, 'abel', 5, 5), (BLUE, 'alice', 5, 7))):
+        yy = 262 + 26 * k
+        s.line(150, yy - 5, 184, yy - 5, c, 5)
+        s.text(196, yy, t[name], at='start', size=15)
+        s.text(90, yy, a, bold=True)
+        s.text(x + 122, yy, b, bold=True)
+    return s
 
 
-def wheel(x, y, r, at=0.0, teeth=16, gone=()):
-    """A brass wheel with teeth, spokes and a red mark on the rim; at is the angle of the mark, gone are the teeth that are missing."""
-    g = ''.join(f'<rect x="{-r*.09:.1f}" y="{-r*1.16:.1f}" width="{r*.18:.1f}" height="{r*.24:.1f}" fill="{BRASS}" stroke="{INK}" stroke-width="1.2" transform="rotate({360/teeth*i:.1f})"/>' for i in range(teeth) if i not in gone)
-    g += f'<circle r="{r}" fill="#e3c877" stroke="{INK}" stroke-width="1.8"/><circle r="{r*.72:.1f}" fill="{PAPER}" stroke="{INK}" stroke-width="1.2"/>'
-    g += ''.join(f'<path d="M0 0 L{r*.72*cos(radians(a)):.1f} {-r*.72*sin(radians(a)):.1f}" stroke="{BRASS}" stroke-width="{r*.11:.1f}"/>' for a in range(30, 390, 60))
-    g += f'<circle r="{r*.17:.1f}" fill="{BRASS}" stroke="{INK}" stroke-width="1.2"/><circle cx="{r*.86*cos(radians(at)):.1f}" cy="{-r*.86*sin(radians(at)):.1f}" r="{r*.1:.1f}" fill="{RED}" stroke="{INK}" stroke-width="1"/>'
-    return f'<g transform="translate({x:.1f} {y:.1f})">{g}</g>'
+def turned(t, num):
+    s, u, y = Sheet(700, 292), 27, 195
+    for x, m, name, words in ((100, LUNCH, 'before', '9 + 16 + 25 = 50'), (440, TURNED, 'after', '25 + 16 + 9 = 50')):
+        s.text(x + 60, 28, t[name], bold=True)
+        for i in range(-1, 6):
+            s.line(x + i * u, y + u, x + i * u, y - 5 * u, PALE if i else GREY, 1 if i else 1.5)
+            s.line(x - u, y - i * u, x + 5 * u, y - i * u, PALE if i else GREY, 1 if i else 1.5)
+        p, q = zip(*m, strict=True)
+        ray(s, p, x, y, u, ORANGE)
+        ray(s, q, x, y, u, BLUE)
+        plate(s, x + 205, y - 40, m, num)
+        s.text(x + 60, y + 60, words, bold=True)
+        s.text(x + 60, y + 84, t['sq'], size=15)
+    s.text(100 + 3 * u + 8, y - 4 * u - 6, t['long'], at='start', size=14)
+    s.text(100 - 8, y - 5 * u + 24, t['long'], at='end', size=14)
+    s.text(440 + 4 * u - 14, y - 3 * u - 12, t['long'], at='middle', size=14)
+    s.text(440 + 3.4 * u, y + 20, t['long'], size=14)
+    s.arrow(355, 155, 400, 155, INK, 2.5)
+    return s
 
 
-def rack(x, y, s=1.0, wheels=1, at=(60, 30), gone=(), castors=True):
-    """One of the three clothes horses, 180 high at s = 1: a frame of brass that one can walk through, with one wheel or with two."""
-    g = f'<path d="M-62 0 V-172 H62 V0" fill="none" stroke="{INK}" stroke-width="13" stroke-linejoin="round"/><path d="M-62 0 V-172 H62 V0" fill="none" stroke="{BRASS}" stroke-width="9.5" stroke-linejoin="round"/>'
-    if castors: g += ''.join(f'<path d="M{u-20} -6 H{u+20}" stroke="{INK}" stroke-width="6" stroke-linecap="round"/><circle cx="{u-16}" cy="1" r="6" fill="{INK}"/><circle cx="{u+16}" cy="1" r="6" fill="{INK}"/>' for u in (-62, 62))
-    g += wheel(62, -92, 27, at[0], gone=gone)+(wheel(0, -172, 27, at[1]) if wheels == 2 else '')
-    return f'<g transform="translate({x} {y}) scale({s})">{g}</g>'
+def stall(t, num):
+    s = Sheet(700, 230)
+    y = 130
+    for x, k, p, length, up in ((36, 0, (1, 0), 20, 0), (104, 1, (10, 0), 200, 0), (354, 2, (10, .01), 200, 7), (616, 3, GUESS, 20, 40)):
+        s.text(x + length / 2 + 4, 28, t['stall'][k], bold=True, size=15)
+        s.arrow(x, y, x + length, y, ORANGE, 5, head=9)
+        if up:
+            s.arrow(x + length, y, x + length, y - up, BLUE, 5, head=9)
+            s.text(x + length, y - up - 12, t['slip'], size=15)
+            s.text(x + length / 2 + 4, 200, t['part'][k - 2], size=15, bold=True)
+        s.text(x + length / 2 + 4, y + 32, point(t, num, p), bold=True)
+    for x, w in ((66, 28), (312, 34), (570, 34)):
+        s.arrow(x, y, x + w, y, INK, 2)
+    s.text(564, 222, t['back'], size=14)
+    return s
 
 
-def cloth(x, y, w, h, c, rot=0):
-    """A cloth that hangs, with two stripes and two pegs."""
-    g = f'<path d="M0 0 H{w} V{h} q{-w/8:.1f} -5 {-w/4:.1f} 0 t{-w/4:.1f} 0 t{-w/4:.1f} 0 t{-w/4:.1f} 0 Z" fill="{c}" stroke="{INK}" stroke-width="1.5"/>'
-    g += f'<path d="M0 {h*.72:.1f} H{w} M0 {h*.82:.1f} H{w}" stroke="{BLUE}" stroke-width="{max(1.4, h*.03):.1f}" opacity=".6"/>'+''.join(rect(u-2.5, -7, 5, 14, WOOD, f'stroke="{INK}" stroke-width="1"') for u in (w*.15, w*.85))
-    return f'<g transform="translate({x} {y}) rotate({rot})">{g}</g>'
+def thin(t, num):
+    s = Sheet(700, 210)
+    for k, (a, b) in enumerate(((1, 1), (4, 2), (10, 1), (10, .1))):
+        x = 92 + 172 * k
+        s.ring(x, 100, 72, 72, PALE, 1.5)
+        r = 72 * b / a
+        s.poly([(x + 72 * cos(i * pi / 90), 100 - r * sin(i * pi / 90)) for i in range(180)], DOUGH, CRUST, 2 if r > 2 else 1)
+        s.arrow(x, 100, x + 72, 100, ORANGE, 3)
+        if r > 2:
+            s.arrow(x, 100, x, 100 - r, BLUE, 3)
+        s.text(x, 200, f'κ = {num(a / b)}', bold=True, size=17)
+    return s
 
 
-EDGE = f'stroke="{INK}" stroke-width="1.6"'
-SPOKES = ((1/sqrt(10), 3/sqrt(10)), (-3/sqrt(10), 1/sqrt(10)))
+def dets(t, num):
+    s = Sheet(700, 290)
+    for y, m, w, h, d, k, name in ((82, ((.1, 0), (0, .1)), 7, 7, .01, 1, 'small'), (212, ((10, 0), (0, .1)), 400, 4, 1, 100, 'bad')):
+        side = 70 if name == 'small' else 40
+        s.rect(48 - side / 2, y - side / 2, side, side, SAND, INK, 1.5)
+        s.text(48, y + side / 2 + 18, f"{t['side']} 1", size=14)
+        s.text(258 + w if name == 'small' else 450, y + (6 if name == 'small' else -10), f"{t['side']} {num(.1)}" if name == 'small' else f"{num(10)} × {num(.1)}", at='start' if name == 'small' else 'middle', size=14)
+        plate(s, 150, y, m, num, 36)
+        s.arrow(88, y, 104, y, INK, 2.5)
+        s.arrow(200, y, 226, y, INK, 2.5)
+        s.rect(250, y - h / 2, w, h, ORANGE, INK, 1)
+        s.text(250, y + 40, f"{t['det']} {num(d)},  κ = {k},  {t[name]}", at='start', bold=True)
+    s.text(45, 28, t['inn'], size=15)
+    s.text(250, 28, t['short'], size=15, at='start')
+    s.line(20, 147, 680, 147, PALE, 1.5)
+    return s
 
 
-def cross(x, y, k, m, scale=1.0):
-    """The two square spokes after the machine m; one hand is k wide."""
-    g = ''
-    for p, c, w in ((SPOKES[0], BLUE, 5), (SPOKES[1], RED, 3)):
-        q = go(p, m)
-        g += line(x, y, x-k*q[0], y+k*q[1], c, w*.5, 'opacity=".45"')+arrow(x, y, x+k*q[0]*scale, y-k*q[1]*scale, c, w, 12)
-    return g+nail(x, y, 4)
+def road(t, num):
+    s = Sheet(700, 180)
+    for i, (title, line) in enumerate(t['road']):
+        x, y = (12 + 236 * i, 14) if i < 3 else (130 + 236 * (i - 3), 98)
+        s.rect(x, y, 204, 68, SAND, INK, r=9)
+        s.text(x + 102, y + 29, title, bold=True)
+        s.text(x + 102, y + 51, line, size=14)
+    return s
 
 
-STRONG, WEAK = ((1.5, 4.5), (1.5, 4.5)), ((1.5, -.5), (-1.5, .5))
+def draw(lang, t, num):
+    pictures = (same, triangle, turned, stall, thin, dets, road)
+    for n, (picture, title) in enumerate(zip(pictures, t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
 
 
-def hall(W, H, y):
-    """The wall of the hall and its floor from y down."""
-    b = [rect(0, 0, W, H, WALL), rect(0, y, W, H-y, STONE), line(0, y, W, y, SOFT, 1.6)]
-    return b+[line(x, y, W/2+(x-W/2)*1.5, H, JOINT, 1.2) for x in range(-60, W+61, 80)]+[line(0, y+36, W, y+36, JOINT, 1.2)]
-
-
-def stick(x, y, k, m, w=17):
-    """What a flat gate makes of a round plate: the shadow of a cat on one line."""
-    pts = [go((cos(t*pi/90), sin(t*pi/90)), m) for t in range(180)]
-    p, q = max(pts, key=lambda v: v[1])
-    g = line(x-k*p, y+k*q, x+k*p, y-k*q, INK, w+3.4)+line(x-k*p, y+k*q, x+k*p, y-k*q, CLAY, w)
-    return g+line(x-k*p*.6, y+k*q*.6, x+k*p*.7, y-k*q*.7, '#6f7d8c', w*.45)
-
-
-WILLIAM = ('bernard', dict(coat='#b07a3c', hair='#6b4a2e'))
-RIVER, BANK = '#a9cfdd', '#e6d9b8'
-LEGS = [(900, 14), (-820, 10), (860, 12), (-900, 13), (840, 9), (-860, 12), (880, 14), (-900, 11), (850, 12), (-830, 13), (860, 9), (-860, 11), (-20, 0)]
-
-
-def sitting(x, y, s=1.0):
-    """The keeper on the floor, with the lantern beside them."""
-    g = f'<g transform="translate({x} {y}) scale({s})"><circle cx="58" cy="-20" r="62" fill="#ffe9a8" opacity=".35"/>'
-    g += f'<path d="M-13 -66 C-26 -44 -34 -16 -40 0 H46 C40 -22 26 -46 13 -66 Z" fill="{CLOAK}" stroke="{INK}" stroke-width="1.4"/><path d="M0 -62 C4 -40 6 -20 6 0" fill="none" stroke="{INK}" stroke-width="1.2" opacity=".5"/>'
-    g += f'<circle cx="1" cy="-83" r="15.5" fill="{SKIN}"/><path d="M-9 -88 C-9 -74 -6 -64 0 -62 C6 -64 10 -74 10 -88 Z" fill="{SKIN}"/>'
-    g += f'<path d="M0 -106 C-22 -106 -25 -82 -16 -62 C-14 -66 -13 -74 -12 -84 C-11 -92 -6 -96 1 -96 C8 -96 12 -92 13 -84 C14 -74 15 -66 17 -62 C26 -82 23 -106 0 -106 Z" fill="{CLOAK}" stroke="{INK}" stroke-width="1.4"/>'
-    g += f'<circle cx="-5" cy="-83" r="1.7" fill="{INK}"/><circle cx="6" cy="-83" r="1.7" fill="{INK}"/><path d="M-4 -73 h9" stroke="{INK}" stroke-width="1.4" stroke-linecap="round"/>'
-    return g+lantern(58, -28)+'</g>'
-
-
-if __name__ == '__main__':
-    # ---- 1: gate eighty-eight
-    W, H = 760, 350
-    k = 96
-    b = [rect(0, 0, W, H, PAPER), field(14, 60, 262, 250, 48, 260, k)]
-    b += [arrow(48, 260, 48+2*k, 260, BLUE, 6, 16), arrow(48, 260, 48+k, 260-k, RED, 4, 15), nail(48, 260)]
-    b += [line(48+2*k-6, 260-10, 48+k+8, 260-k+6, INK, 1.6, 'stroke-dasharray="4 5"')]
-    b += [f'<path d="M306 310 V120 A46 46 0 0 1 398 120 V310" fill="#cdbb8f" stroke="{BRASS}" stroke-width="11"/>', rect(316, 196, 72, 40, '#e3c877', EDGE), text(352, 225, '88', 27, INK)]
-    b += [f'<path d="M292 262 Q352 292 412 262" fill="none" stroke="{WOOD}" stroke-width="4"/><path d="M345 277 l14 0 l3 26 l-10 -7 l-9 7 Z" fill="{RED}" {EDGE}/>']
-    x, y = 456, 284
-    b += [field(428, 44, 318, 266, x, y, k), arrow(x, y, x+2*k, y-2*k, BLUE, 7, 18), arrow(x, y, x+2*k, y-2.01*k, RED, 2.6, 13), nail(x, y)]
-    b += [f'<circle cx="{x+2*k}" cy="{y-2*k}" r="30" fill="none" stroke="{INK}" stroke-width="5"/>', line(x+2*k+22, y-2*k+21, x+2*k+58, y-2*k+58, WOOD, 11)]
-    save('1-eighty-eight.svg', W, H, b, 'On the left two rods, a blue one and a red one, whose tips are far apart. In the middle a gate with the number 88 and a rope. On the right both rods lie on top of each other under a magnifying glass')
-
-    # ---- 2: the mistakes of all the spokes
-    W, H, k = 760, 400, 21
-    b = [rect(0, 0, W, H, PAPER)]
-    for x, m, c in ((190, ((6, 0), (0, 6)), BLUE), (570, ((4, 4), (4, 4)), RED)):
-        y = 200
-        b += [field(x-180, 14, 360, 372, x, y, k), f'<circle cx="{x}" cy="{y}" r="{7*k}" fill="none" stroke="{INK}" stroke-width="2.4" stroke-dasharray="8 7"/>']
-        for i in range(0, 360, 15):
-            p = go((cos(radians(i)), sin(radians(i))), m)
-            b += [line(x, y, x+k*p[0], y-k*p[1], c, 1.6, 'opacity=".55"'), f'<circle cx="{x+k*p[0]:.1f}" cy="{y-k*p[1]:.1f}" r="4" fill="{c}"/>']
-        b += [nail(x, y)]
-    b += [f'<circle cx="190" cy="200" r="{6*k}" fill="none" stroke="{BLUE}" stroke-width="4"/>', line(570-8*k/sqrt(2), 200+8*k/sqrt(2), 570+8*k/sqrt(2), 200-8*k/sqrt(2), RED, 6)]
-    b += [f'<circle cx="190" cy="{200-4.3*k:.1f}" r="15" fill="{STONE}"/>', text(190, 200-4.3*k+8, '6', 23, BLUE), text(190+7*k*.72+14, 200-7*k*.72-4, '7', 22, INK), text(570-7*k*.72-14, 200-7*k*.72-4, '7', 22, INK), text(570+8*k*.707+17, 200-8*k*.707+4, '8', 24, RED)]
-    save('2-mistakes.svg', W, H, b, 'Two dashed circles of the size 7. In the left one lies a blue circle of the size 6. In the right one lies a red stick on the rising line, and both its ends stand out over the dashed circle as far as 8')
-
-    # ---- 3: the door of the workshop
-    W, H = 760, 400
-    b = [rect(0, 0, W, H, '#e8dcc4'), rect(0, 344, W, 56, STONE), line(0, 344, W, 344, SOFT, 1.6)]
-    b += [line(0, v, W, v, '#d3c4a4', 1.4) for v in range(38, 340, 38)]+[line(u+(38 if r % 2 else 0), 38*r, u+(38 if r % 2 else 0), 38*r+38, '#d3c4a4', 1.4) for r in range(9) for u in range(0, W+1, 76)]
-    top = ((210, 60), (430, 84), (520, 196), (560, 202))
-    b += [f'<path d="M210 344 L{" L".join(f"{u} {v}" for u, v in top)} L560 344 Z" fill="#4b443a" {EDGE}/>', f'<path d="M196 48 L436 72 L528 186 L576 192 L576 212 L516 208 L424 96 L196 72 Z" fill="{WOOD}" {EDGE}/>']
-    area = sum((q[0]-p[0])*(344-(p[1]+q[1])/2) for p, q in zip(top, top[1:], strict=False))
-    mean = 344-area/350
-    b += [line(210, mean, 560, mean, '#ffd95e', 3, 'stroke-dasharray="10 8"')]
-    b += [person('oliver', 536, 382, 1.5, -1, -20), person(WILLIAM, 274, 376, 1.4, 1, 10), person('alice', 666, 384, 1.42, -1, 24), cat(388, 380, 1.1, INK, 1)]
-    b += [f'<path d="M{536+30*cos(radians(a)):.1f} {206-26*sin(radians(a)):.1f} L{536+46*cos(radians(a)):.1f} {206-42*sin(radians(a)):.1f}" stroke="{RED}" stroke-width="4" stroke-linecap="round"/>' for a in (-10, 25, 155, 190)]
-    print('average height', mean, 'top of Oliver', 382-118*1.5)
-    save('3-beam.svg', W, H, b, 'A door that is high on the left, with a beam that comes down on the right. William stands at the high side. Oliver stands at the low side with his head against the beam, and the dashed line of the average is far above him')
-
-    # ---- 4: the way through the hall
-    W, H, k = 760, 310, .74
-    x, y = 40, 222
-    b = [rect(0, 0, W, H, RIVER), rect(0, 198, W, 112, BANK), rect(0, 0, W, 68, '#c9d8b0'), rect(0, 68, W, 22, '#a7a399', EDGE), line(0, 198, W, 198, WOOD, 5)]
-    b += [f'<path d="M{u} {v} q9 -7 18 0 t18 0" fill="none" stroke="#fff" stroke-width="2.4"/>' for u, v in ((130, 108), (300, 104), (470, 110), (640, 106))]
-    b += [rect(16, 236, 48, 44, '#f4e8d0', EDGE), f'<path d="M8 236 L40 208 L72 236 Z" fill="{RED}" {EDGE}/>', rect(33, 256, 13, 24, INK)]
-    p = (x, y)
-    for d in LEGS:
-        q = (p[0]+k*d[0], p[1]-k*d[1])
-        b += [arrow(*p, *q, INK, 2, 9)]
-        p = q
-    b += [arrow(x, y, *p, RED, 6, 18), f'<circle cx="{p[0]:.1f}" cy="{p[1]:.1f}" r="26" fill="none" stroke="{RED}" stroke-width="2.6" stroke-dasharray="6 6"/>']
-    save('4-ribbon.svg', W, H, b, 'A map with the quay below, the river in the middle and a wall above. From the shop a way goes to and fro in twelve long arrows. A short red arrow goes straight from its start to its end, near the wall in the river')
-
-    # ---- 5: nobody pushes
-    W, H = 760, 430
-    b = hall(W, H, 338)+[lastgate(380, 338, .97)]
-    b += [sitting(380, 356, 1.2)]
-    b += [person('oliver', 236, 398, 1.4, 1, 6), person('alice', 160, 404, 1.36, 1, -30), person('abel', 74, 398, 1.3, 1, -50), person(WILLIAM, 578, 396, 1.42, -1, 60), cat(478, 398, 1.15, INK, -1)]
-    b += [f'<path d="M{u} {v} c-7 11 -8 17 0 19 c8 -2 7 -8 0 -19 Z" fill="{BLUE}" stroke="{INK}" stroke-width="1"/>' for u, v in ((306, 168), (668, 96), (60, 60))]
-    save('5-nobody-pushes.svg', W, H, b, 'The keeper sits on the floor before the last gate with the lantern. Oliver holds out a hand, and Alice, the professor, William and the cat stand round. Three drops fall')
-
-    # ---- the play
-    b = [rect(0, 0, 460, 270, PAPER), field(10, 10, 210, 210, 115, 115, 21), field(240, 10, 210, 210, 345, 115, 11)]
-    a = radians(28)
-    q = go((cos(a), sin(a)), ((3, 1), (6, 3)))
-    b += [f'<circle cx="345" cy="115" r="77" fill="none" stroke="{INK}" stroke-width="2.4" stroke-dasharray="7 6"/>', arrow(115, 115, 115+84*cos(a), 115-84*sin(a), BLUE, 5, 14), arrow(345, 115, 345+11*q[0], 115-11*q[1], RED, 5, 13), nail(115, 115), nail(345, 115)]
-    b += [line(120, 246, 340, 246, SOFT, 5), f'<circle cx="170" cy="246" r="10" fill="{BRASS}" stroke="{INK}" stroke-width="1.4"/>']
-    save('play-still.svg', 460, 270, b, 'On the left a blue spoke. On the right its mistake as a red arrow, whose tip has just passed a dashed circle. Below is one slider')
+both(draw, TEXT)

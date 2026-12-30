@@ -1,264 +1,174 @@
 ---
-title: A Million Numbers
+title: The Boy and the Smoke
+form: 2
 ---
 
-::: sofar
-**The story so far.** The keeper lets nobody push the last gate until somebody *knows* what is behind it. Eleanor's old photograph shows it. It has a million numbers, and by sixteen thirty-three on Saturday its twenty heaviest pieces can come through the wire. The cable of the telegraph runs along the ceiling of the hall, right past the gate. It is Saturday now. At six the hall closes for the year.
+The telegraph clerk had never refused a photograph, because until that afternoon nobody had asked him to send one.
+
+It was the day of the summer festival. Eleanor had carried her camera up the north hill and taken the whole town in one picture: the red roofs, the river, the stone road and the white lighthouse. In front stood Oliver and flew a kite. Now a large newspaper beyond the mountains wanted to print the picture that evening. The clerk was willing. He laid out his form, dipped his pen and asked what the picture said, in letters and numbers, please.
+
+It said a great deal. A photograph without colours is a table. It is divided into small squares, the dots, and for each dot a number says how bright it is, from $0$ for black to $255$ for white. Eleanor's picture has $120$ rows and $160$ columns, and that makes $19\,200$ numbers.
+
+![Figure 1. The photograph from the north hill. On the right, 64 of its numbers. They belong to the small frame, where roof, wall and window meet. The 146 in the corner is still a dot of the meadow behind the house.](figs/01-en.svg)
+
+The clerk sends two numbers in a second, and he does not let himself be hurried. For the whole table he would need two hours and forty minutes. But at five o'clock the wire belonged to the railway, and it was half past four.
+
+## One piece
+
+"Then we send only the heavy pieces," said Alice.
+
+A piece of a photograph is made like a piece of the Tidy Valley. There is a strip with $120$ numbers for the left edge, a strip with $160$ numbers for the top, and one weight. For each dot one multiplies three numbers, the weight, the number at the left in its row, and the number above it in its column. So $120+160+1=281$ numbers are enough to say something about all $19\,200$ dots.
+
+Of course one cannot say anything one likes in this way. In a single piece every row is the same row, only lighter or darker. The heaviest piece of the photograph shows this. It has a bright band above, where the sky is, and darker bands below. One sees that it is day, and nothing else.
+
+![Figure 2. The heaviest piece. Each dot is the product of its number in the left strip, its number in the upper strip and the weight.](figs/02-en.svg)
+
+The next pieces correct what is still wrong, each a little less than the one before. If one adds the first five, one sees houses and a lighthouse, but still blurred. After ten the edges are firmer, and the windows can be counted.
+
+![Figure 3. The sum of the first 1, 5, 10 and 20 pieces.](figs/03-en.svg)
+
+The clerk made out his bill. The typical miss is reckoned as in the valley, but now in steps of brightness.
+
+| Pieces | Numbers | Part of the whole table | Time on the wire | Typical miss |
+|---|---|---|---|---|
+| 1 | 281 | 1.5% | 2 min 21 s | 29.4 |
+| 5 | 1405 | 7.3% | 11 min 43 s | 17.9 |
+| 10 | 2810 | 14.6% | 23 min 25 s | 11.6 |
+| 20 | 5620 | 29.3% | 46 min 50 s | 7.8 |
+| all 120 | $33\,720$ | 175.6% | 4 h 41 min | 0 |
+
+Ten pieces fitted into the half hour. The last line is there as a warning. With all its pieces the photograph is exact again, but it has become dearer than it was, and that begins already at $69$ pieces.
+
+The bill counts all numbers alike, and that is a little too kind to the strips. A brightness is a whole number with at most three digits, but a number in a strip has decimals. One may round it to four decimals, and the typical miss after ten pieces stays at $11.6$. So count four digits for each strip number and three for each brightness. Then ten pieces cost about $11\,200$ digits, and the whole table $57\,600$. That is about a fifth, and not a seventh as on the bill.
+
+::: {.verse}
+**The Clerk at the Key**
+
+| He sent a strip that stood upright,
+|     A strip that lay along,
+| And both together made a light
+|     That was not very wrong.
+|
+| He sent nine more. The roofs were there,
+|     The windows, one by one.
+| The cord that climbed the summer air
+|     Had hardly yet begun.
 :::
 
-Thomas stood on the ladder and had two clamps in his mouth. He put one on the cable to the left of a blue duster and one to the right of it. Then he climbed down, sat on an upturned basket and laid his finger on the key.
+## Why so few are enough
 
-Beside him the grey board stood on a handcart. William had pushed it through the whole hall, for an hour and a half, and at each bend he had told the chalk arm to pull in its elbow. Eleanor was not there. The Saturday paper did not wait for anybody, not even for a gate. "Bring me my arch," she had said.
+Why should ten pieces do, where $120$ would be needed for the exact picture? It is because neighbours in a photograph are alike. Look at any row and then at the row below it. They are nearly the same. In the sky they differ by a trifle, and a wall is a wall from top to bottom. If two rows are exactly equal, the second one needs no new piece at all, and if they are nearly equal, a light piece is enough. So the weights fall fast. If each strip is cut to length $1$ as an arrow, the weights are the singular values of the table. In this photograph they begin with $24\,439$, $2076$, $1707$, and the tenth is $605$.
 
-The keeper sat before the gate with the big book. On the last page were two lines and the spot of a drop. There was room for one line more.
+It does not work for every picture. Eleanor had slipped on the beach that morning and photographed the sand by mistake, and in the sand each grain has a brightness of its own. No row knows anything about the next. The first piece gives the average grey, and after it the weights hardly fall. They are $17\,652$, $1714$, $1666$, and the tenth is still $1483$.
 
-*Good morning. Machine slept well. I did not. First piece. Zita. (11)*
+![Figure 4. The town and the sand, each with ten pieces. The bars are the weights of the pieces 2 to 20, and the orange ones were sent.](figs/04-en.svg)
 
-It was eleven o'clock.
+| Pieces | Typical miss, town | Typical miss, sand |
+|---|---|---|
+| 1 | 29.4 | 73.4 |
+| 10 | 11.6 | 64.8 |
+| 20 | 7.8 | 56.3 |
 
-![Figure 1. The telegraph hangs on the cable between the dusters. The board is waiting.](figs/1-hall.svg)
+A page of chance cannot be packed into a few strips. That is not the fault of the method, for no row of the sand helps to describe another.
 
-## Stripes
+## The fire that was a kite
 
-For sixteen minutes and forty seconds there was nothing to see. The key ticked. That is how long two thousand and one numbers take, and one can do nothing with a column until one has the row. Then both arms ran over the board at once, the chalk and the coal, and when they stopped, everybody came nearer.
+At five minutes to five the picture was through. At six the answer came back over the wire, and the whole telegraph office read it together.
 
-"That's your duster," said Oliver to the keeper.
+TOWN VERY FINE. LIGHTHOUSE VERY FINE. WHAT IS BURNING BEHIND THE SECOND HOUSE.
 
-It was stripes. Some lay and some stood, and where they crossed it was a little darker.
+Look at Figure 3 again, at the picture with ten pieces. Over the second house from the left there hangs a grey cloud. This is the kite. And of the cord, which runs right across the picture down to Oliver's hand, almost nothing has arrived. The large newspaper had already set the headline in type. Oliver was in the picture as well, alone in a meadow, with one arm stretched out, and they took him for the boy who had raised the alarm.
 
-"One piece can't be anything else," said Alice. "Each row is the same row, only lighter or darker. So it's stripes along and stripes down, and that's all."
+Why the cord, of all things? Alice tried it with small squares of eight times eight dots. To keep it simple she wrote $1$ for a dot on the line and $0$ for a dot of the paper.
 
-After the second piece the stripes that lay were stronger than the others. They were broad, one light and one dark, one light and one dark, and they went from edge to edge.
+![Figure 5. Three lines, and the number of pieces that each of them needs.](figs/05-en.svg)
 
-Oliver took a step back from the gate.
+A line that lies flat is one piece. The left strip says in which row it is, and the upper strip says from where to where. A line that stands upright is one piece as well. But in a slanted line every row has its $1$ at another place, where all the other rows have $0$. So no row can be mixed from the others, the rank is $8$ (Chapter 5), and eight rows need eight pieces. With Alice's numbers all eight have the same weight, and nobody can say which of them to send first. If one writes $255$ for white paper and $0$ for the black line, as in a photograph, there is one heavy piece for the paper, and the other seven are again of equal weight. The kite has slanted edges, too. In the photograph all this is thin and small, it weighs little, and it stands far back in the queue. The cord covers less than one dot in a hundred.
 
-"Waves," he said. "That's *water*."
+The measure had not failed. It counts all dots alike and adds up squares, and by this count the picture was good. But the people at the newspaper did not look at all dots alike. They looked first at the boy and at the place to which his arm pointed.
 
-Nobody spoke. A drop fell beside the ladder. The keeper laid one hand flat on the door, as one does with a horse.
+"Send the next ten," said Eleanor.
 
-The third piece came, and the fourth, and at twenty-three minutes past twelve the fifth. Above the waves there was now a light band, and in the band a dark square. And in the middle of the waves stood a post with a short bar on top.
+This could be done at once, since the railway had finished with the wire. What had been sent before was not lost, because new pieces are simply added to the old ones. It took another twenty-three minutes and twenty-five seconds. Meanwhile Alice counted on Eleanor's print and wrote a line on the form herself: *draw a dark cord from row 15, column 46, to row 97, column 104*. These are four numbers. The clerk needed two seconds for them.
 
-"That's a pump," said William.
+![Figure 6. The kite and the upper end of the cord after 10, 20 and 40 pieces, and in the photograph.](figs/06-en.svg)
 
-"In the river?" said Oliver.
+So a slanted line is dear only as long as one speaks in rows and columns. In another language it costs four numbers.
 
-"That's what I'm saying. I've put up pumps all my life. Who would put one in the *middle* of a river?"
+## Whiter than white
 
-Alice put her head on one side. The waves were quite straight, and one was as broad as the other. No water does that. "Somebody goes up and down there," she said. "With a mower."
+The people beyond the mountains had one more question. According to the first ten pieces a dot of the lighthouse was to have the brightness $264$, and their scale ended at $255$.
 
-"Grass," said Oliver, and all his breath came out with it. "It's grass! And the light thing is a wall. And the square..."
+This is no slip. The pieces know nothing about this scale. They are added up, one too bright, the next one darker again, and as long as some are missing, the sum can run over the edge at the top or at the bottom. One cuts it off. What is above $255$ becomes $255$, and what is below $0$ becomes $0$. The true picture has no number outside, so by cutting a dot comes nearer to the truth, or it stays as it was, if it lay on the scale already.
 
-"Not yet," said Alice.
+They would also have liked it in colour. A coloured photograph is three tables of the same size, one for red, one for green and one for blue, and each is sent for itself. That costs three times as much, with ten pieces each $8430$ numbers. One need not take the same number of pieces for each table. The three tables of this town resemble one another, but only in the red one are the roofs bright.
 
-They ate their sandwiches standing up. At a quarter to two, with the tenth piece, the square got round shoulders. By the fifteenth there were trees behind the wall and a bed with something in it that looked like crumbs. Close beside the arch there was a second post, a small one, and it had a light top.
+![Figure 7. Two houses in colour, and the three tables of which they consist. In the red table the roofs are bright.](figs/07-en.svg)
 
-At sixteen thirty-three and a half the key stopped.
+## Is this the best way?
 
-*Twenty. More I do not have. Is it a cow? Zita. (11)*
+Our photograph is small. A large one has a thousand rows and a thousand columns, which is a million numbers. For that the clerk would sit at the key for more than five days and nights. Here a piece costs $1000+1000+1=2001$ numbers. Ten pieces are $20\,010$ numbers, only two percent of the whole, and in the small picture they were nearly fifteen. For the table grows in both directions at once, and a strip only in one.
 
-![Figure 2. The board after 1, 2, 3, 5, 10 and 20 pieces.](figs/2-pieces.svg)
+Oliver proposed to have the thing patented. After all it was proved that nobody could do better. The professor asked him to read the proof once more, and to read it slowly. It says that no other sum of at most ten pieces comes nearer to the table, if the misses are measured by the longest pull or by the squares. About ways that do without strips it says nothing.
 
-## The wrong kind of line
+The cameras of our own time do in fact go another way. The best known one is called JPEG. It cuts the picture into small squares of eight times eight dots. For each square one could now look for the best strips. But three pieces already cost $51$ numbers, and four cost $68$, more than the $64$ dots. So JPEG looks for nothing. It has $64$ fixed patterns, the same for every picture in the world, and it only sends how much of each pattern is in the square. The patterns are waves: across the square the brightness goes down and up again, in some slowly and in others at each dot. Nobody needs to send them, because the receiver has had them in his drawer for a long time. Many of the $64$ numbers are so small that they can be left out.
 
-"An arch," said the keeper. "It's a good arch. I have a hundred and eleven of them."
+![Figure 8. Four of the 64 fixed patterns. The first goes from light to dark, the second from light to dark and back. The third is the product of the first two, and the fourth changes at each dot.](figs/08-en.svg)
 
-That was so. Alice held her lantern up to the last gate, where two thin lines went across the door from corner to corner. Then she held it up to the board. In the arch on the board it was only dark. One could see each stripe in the grass and nearly each leaf on the trees, but where the lines had to be, somebody seemed to have gone over it with a sleeve.
+The singular value decomposition makes its strips for this one table, and therefore the strips must be sent as well. That is worth it where nobody has a drawer with ready patterns. Think of a shop that keeps a row for each customer and a column for each kind of goods. Many rows will be nearly mixtures of a few shopping lists, one for people with small children, one for people with a garden. Nobody knows these lists beforehand, but the heaviest pieces show them.
 
-"Perhaps they weren't there yet, thirty years ago," said Thomas.
+## The road so far
 
-"They've always been there," said the keeper.
+![Figure 9. From a photograph to a telegram.](figs/09-en.svg)
 
-"And the pump has no handle," said William. "A pump *has* a handle. It hangs down at a slant."
+The large newspaper did print the picture, with kite and cord. Under it, in small type, stood that no fire had taken place. Eleanor cut it out and hung it in the red shed between the machines, and Euclid looked at it for a long time, especially at the sea, where one could suppose that there were fish.
 
-"Ten more pieces?" said Oliver.
-
-Alice had calculated that already. Ten pieces were two hours, forty-six minutes and forty-five seconds, and that made it twenty past seven. But something else bothered her more. The pump was sharp and its handle was missing. The wall was sharp and the lines were missing. It did not go by size. The bar on top of the pump was no larger than the handle.
-
-What do you think? On a picture with a thousand rows of a thousand dots there is one single thin line, and all the rest is dark. How many pieces does it need if it lies? How many if it stands? And how many if it goes from one corner to the other?
-
-::: {.play #straight-first}
-![](figs/play-still.svg)
-
-**Twenty pieces.** Choose a picture, and choose how many pieces come through the wire. Below you see how many numbers have been sent and how wrong a dot is on average. When do the grass, the pump and the arch come? What never gets sharp? Then try the single slanting line. At the end ask for the small square. On paper: draw eight dots in a table of eight by eight, first in one row and then from corner to corner. How many rows are different from each other?
-:::
-
-Alice knelt down and drew a small table on the floor. She put the ones in a row. "If it lies, it's one piece," she said. "One row, and all the others are nothing. If it stands, one piece too. It can be as long as it likes." Then she wiped it off and put the ones on the slant, one in the first row, one further on in the second, one further on in the third. "And now no row is like any other."
-
-Oliver looked at it upside down. "I know that one. That's the gate that does nothing! One in, one out."
-
-"What do its wheels say?"
-
-"One. All of them. Nothing gets longer there and nothing gets..." He stopped. "All the *same*. Then there's no heaviest."
-
-"A thousand dots, a thousand pieces, and each of them as light as the next," said Alice. "And we said, only the heavy ones, please. So the slanting things wait at the back until everybody else has gone through."
-
-![Figure 3. A line that lies, a line that stands, and a line that slants. Below is the number of pieces that each of them needs.](figs/3-lines.svg)
-
-They looked at the last gate. Whoever had made it had put on it the only two lines that would not go through a wire.
-
-## Forty by forty
-
-"Then we don't take it to pieces," said Oliver.
-
-"What do you mean?"
-
-"Yesterday. Zita's little card. Sixty-four dots, and the five pieces would have cost *more* than the dots. If a thing is small, one just sends it. Dot for dot, as it is." He was already counting with his finger on the board. "We don't need all of it. We need this corner. Forty rows, forty dots. That's sixteen hundred, that's less than *one* piece! Thirteen minutes!"
-
-"And twenty seconds," said Alice.
-
-He told Thomas where the square began. At the last moment he moved it to the left a little.
-
-"The arch is further to the right," said Thomas.
-
-"I know. But I want that post in it too. Who paints the top of a post white?"
-
-Thomas sent it off. It was nineteen minutes to five.
-
-*Gladly. One customer before you. Congratulates aunt. Long aunt. Zita. (10)*
-
-So the wire was singing over their heads, and it was not for them. It sang for the aunt. William tightened a screw that was tight. Thomas could hear by the ticking that the aunt was turning ninety and had a parrot. Alice had smoothed out her sandwich paper on the board, for Eleanor, and rubbed over it with her fist until the chalk and the coal came off on it. The picture was on it the wrong way round, but the paper was thin, and from the back it was right. She folded it once and put it in her pocket.
-
-"I have three lines," said the professor, who had been walking up and down. "I need a fourth."
-
-"What's it about?" asked Oliver.
-
-"I'll know that when I have the fourth."
-
-At seventeen thirty-one the wire took a breath.
-
-*Aunt was pleased. Here is your corner. Zita. (8)*
-
-Euclid had been sleeping on the hem of the keeper's cloak. Now he sat up. He looked neither at the board nor at the key. He looked at the gap under the door.
-
-At a quarter to six, less a few seconds, the arm drew the square on a clean place of the board, large, each dot as broad as a thumb. First came the wall. Then came the arch, and on the arch, from corner to corner, two light lines that crossed.
-
-"It's this one," said the keeper, very quietly.
-
-But Oliver was not looking at the arch.
-
-"That isn't a post," he said.
-
-It had a hat on. Under the hat was a pale spot, and that was a face. It had a coat and an arm, and on the arm hung a can with a long spout.
-
-![Figure 4. The small square, sent dot for dot.](figs/4-square.svg)
-
-"Somebody's watering," said Alice.
-
-And then all of them understood it at the same time, even Thomas, who still had his finger on the key. On the other side of this gate somebody had to carry water in a can.
-
-"Nobody waters a river," said Oliver.
-
-The professor had found his fourth line.
-
-::: verse
-| Straight things are quick, and they come in one go:
-| the wall and the grass, the row after row.
-| Slanting things dawdle and get here too late,
-| and last comes the somebody next to the gate.
-:::
-
-"Is that knowing?" asked the keeper.
-
-Alice thought about it honestly, because one had to do that here. "It's thirty years old," she said. "Somebody may have moved the pump. But there's a wall on this side of the grass, and the river is down there, behind the other wall." She put her hand on the lowest edge of the picture. "It isn't here. That we know."
-
-The keeper took the pencil and wrote one word on the last page. Oliver read it upside down. It said *Grass*.
-
-Then the keeper shut the book, put it under one arm, and laid the other hand on the door.
-
-"Well?" said the keeper. "I can't do it alone."
+The clerk had filed all $5624$ numbers and was rather proud of them. He only wanted to know one thing. He had neither a camera nor a brass machine, but at home he had a kitchen table and a pair of scissors, and Sunday was free. Can one try all this there?
 
 ## The mathematical secret
 
-Let a picture have $m$ rows of $n$ dots. It is a matrix $A$ with $mn$ numbers. The sum $A_k$ of its $k$ heaviest pieces needs only
+> A picture without colours is a matrix $A$ with $m$ rows and $n$ columns, whose entries lie between $0$ and $255$. With $A=U\Sigma V^{\mathsf T}$, the picture from $k$ pieces is
+>
+> $$A_k=\sigma_1\mathbf u_1\mathbf v_1^{\mathsf T}+\dots+\sigma_k\mathbf u_k\mathbf v_k^{\mathsf T}$$
+>
+> **Numbers to send:** $k(m+n+1)$ instead of $mn$. It pays only for $k<\dfrac{mn}{m+n+1}$.
+>
+> **Typical miss of a dot:** $\sqrt{\dfrac{\sigma_{k+1}^2+\dots+\sigma_r^2}{mn}}$.
+>
+> **Among all matrices of rank at most $k$** none has a smaller typical miss.
+>
+> **Afterwards** each entry below $0$ becomes $0$ and each above $255$ becomes $255$.
 
-$$k\,(m+n+1)$$
+The strip $\mathbf u_1$ stands at the left edge, the strip $\mathbf v_1^{\mathsf T}$ lies on top, and $\sigma_1$ is the weight. Both strips are measured so that their length as arrows is $1$. The number $r$ is the rank, the number of pieces with a weight that is not $0$.
 
-numbers, a column, a row and a weight for each piece. For Eleanor's picture $m=n=1000$:
+## Alice's notebook
 
-| Pieces | Numbers | Part of the picture |
+| Idea | Picture to remember | What it is for |
 |---|---|---|
-| 1 | 2,001 | 0.2 % |
-| 5 | 10,005 | 1 % |
-| 20 | 40,020 | 4 % |
-| 499 | 998,499 | 99.8 % |
-| 500 | 1,000,500 | more than all of it |
+| Photograph as a table | A window made of small numbers | Calculate with pictures |
+| A piece | A strip at the left and a strip on top | Say something about all dots with few numbers |
+| Why it works | A row and the row below it | See beforehand whether few pieces are enough |
+| Sand | Ten pieces of grey porridge | Recognize what cannot be packed |
+| Slanted line | Eight rows, none a mixture of the others | Know what comes last |
+| Adding later | The cloud that became a kite | Make a picture better without beginning again |
+| Fixed patterns | The drawer of the receiver | Know when another way is better |
 
-It pays off when the singular values fall quickly. By 13.6 nothing of rank $k$ is nearer than $A_k$, and what is missing is $\sigma_{k+1}^2+\dots+\sigma_r^2$.
+## Think about it
 
-**Straight lines are cheap.** A line along a row has only one row that is not nought, so it has rank 1. The same is true for a column, for a rectangle and for a whole lawn of stripes, because there each row is a multiple of one single row.
+1. A photograph has $200$ rows and $300$ columns. How many numbers do ten pieces need, and what part of the whole is this?
+2. Somebody photographs a tablecloth with stripes that all stand upright. How many pieces are enough for the exact picture? And what happens if he holds the camera askew?
+3. After five pieces a dot has the value $-12$. Its true value lies between $0$ and $255$. Why does the picture surely get better if you write $0$ there?
 
-**Slanting lines are expensive.** A line from corner to corner is the identity matrix $I$ of size $n$. All its singular values are 1. So each piece holds just one of the $n$ parts, and
-
-$$\lVert I-B\rVert_F^2\ \ge\ n-k\qquad\text{for each } B \text{ of rank } k.$$
-
-With 20 of 1,000 pieces, 980 of 1,000 parts are missing, and the best choice of 20 pieces is no better than many others. Noise, where each dot is thrown with dice, is nearly as bad.
-
-**The small square** costs 1,600 numbers, and one piece of the whole costs 2,001. So where something small and slanting matters, one sends the dots.
-
-## Puzzles
-
-1. A chessboard has eight rows of eight squares, light ones worth 1 and dark ones worth 0. How many pieces does it need? How many would it need if it had a thousand rows and a thousand columns?
-2. A picture has 300 rows of 400 dots. From how many pieces on do the pieces cost more than the picture itself?
-3. A thin frame runs along the edge of a picture, and inside everything is 0. How many pieces does the frame need?
-
-::: answers
-**1.** Two. There are only two kinds of row, and they are not multiples of each other. With a thousand rows it is still two. **2.** One piece costs 701 numbers, and the picture 120,000. 171 pieces cost 119,871, and 172 cost 120,572. So from 172 on. **3.** Two. The top and the bottom row are alike, and all the rows between them are alike.
+::: {.answers}
+**Answers.** 1. $10\cdot(200+300+1)=5010$ of $60\,000$ numbers, about $8.4$ percent. 2. One piece is enough, because all rows are equal. If the camera is held askew, the stripes are slanted in the picture, the rows are no longer alike, and one needs many pieces, although the tablecloth is the same. 3. The true value is $0$ or more. So $0$ lies between $-12$ and the true value, or is the true value itself, and it is nearer.
 :::
 
-## Where the story is not quite true
+## History notes
 
-Oliver now believes that he and Alice have invented the best way there is to make pictures small. They have not. The common format JPEG cuts a picture into squares of eight by eight dots and compares each of them with 64 patterns that are always the same. So it need not send the patterns, and that saves a lot. The heaviest pieces are the best choice for *one* picture when columns and rows have to be sent too. For that, nothing beats them, and in Chapter 14 you will see what else they are good for.
+**Painted by numbers.** On 28 November 1964 the space probe Mariner 4 started on its journey of $228$ days to Mars. When its first picture came to the Jet Propulsion Laboratory in California, it came as numbers. The people of the telecommunications section did not want to wait until the numbers had been turned into a photograph. A machine printed them on strips of paper, and these they fixed side by side on a board and coloured by hand, as one paints by numbers. The first television picture of Mars that one could look at was a table coloured in by hand. It was framed and given to William H. Pickering, the director of the laboratory.
 
-The picture in the figures and in the play is smaller than Eleanor's. It is drawn by a few rules, with 120 rows of 160 dots, and so its small square has 36 by 36 dots. A colour photograph is three such tables, one for red, one for green and one for blue.
+*Source: NASA Photojournal, PIA14033, "First TV Image of Mars (Hand Colored)".*
 
-## On the landing
+**A professor in twelve pieces.** The first effective method for computing the singular values was published in 1965 by Gene Golub and William Kahan. Cleve Moler, who wrote about it in 2006, thanked Golub with a picture. He took a colour photograph of Golub with $897$ rows and $598$ columns, wrote the three tables for red, green and blue one below the other into a single table with $2691$ rows, and showed the sums of $12$, $50$ and $120$ of its $598$ pieces. With twelve, he writes, Gene is recognizable, especially if you squint. With fifty one begins to read the mathematics on the board behind him.
 
-They pushed, all six of them. The gate hummed, deep, on its own note, and swung open as if it had been oiled every Saturday.
-
-It was eight minutes to six. There was light, so much of it that at first one saw only that. It smelled of wet earth. Then there was grass, in broad straight stripes, one light and one dark. There was a wall, but from the *inside*. And in the middle stood a pump, and its handle hung down at a slant and was perfectly sharp.
-
-"I didn't believe the handle until now," said William.
-
-Beside the arch, exactly where the small square had it, somebody was standing with a watering can. The can had tipped over a little. The water was running into a shoe, and nobody did anything about it.
-
-The somebody looked at Alice, and at Oliver, and at the professor. Then the somebody looked past them into the dark, for quite a long time, as if there had to be one more.
-
-Euclid walked between all the legs with his tail up. He did not hurry. He walked like someone who comes home, went round the wet shoe, and sat down.
-
-"I've got to shut," said the keeper behind them. "It's six."
-
-Thomas and William stayed inside, because somebody had to take the telegraph home. The keeper would let them out at Edmund's. Alice wanted to say thank you, and there was only a hand left with a lantern, and then there was a door. They heard the short bolt go home, and a little later the long one.
-
-It was very quiet on the grass. *Plop*, said the can.
-
-![Figure 5. The other side of the last gate.](figs/5-garden.svg)
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**It really happened · Mars by numbers**
-
-In July 1965 the probe Mariner 4 flew past Mars and sent home pictures of it as long rows of numbers. A computer had to turn them into the official picture, and the people of the telecommunications section at the Jet Propulsion Laboratory were too anxious to wait for that. A machine had printed the numbers on strips of paper. They put the strips side by side on a display panel and coloured them by hand, number by number, as in a colouring book. So a planet came out of a table. The panel was framed and given to the director of the laboratory, William H. Pickering.
-
-*Source: NASA Photojournal, "First TV Image of Mars (Hand Colored)", image PIA14033.*
-:::
-
-::: card
-**Who was it? · Professor SVD**
-
-A computer needs a good recipe to find the heavy pieces. Gene Golub, professor at Stanford, and William Kahan published the first effective one in 1965. Cleve Moler wrote an article about Golub and called it "Professor SVD". It shows the number plate of Golub's car, and it takes a photograph of Golub himself to pieces, 598 of them. With 12 pieces one recognizes him, best if one squints. With 50 one begins to read the mathematics on the board behind him. With 120 there is hardly any difference left.
-
-*Source: Cleve Moler, "Professor SVD", MathWorks, technical articles, 2006.*
-:::
-
-::: links
-**Next tale:** 14.1, *The Flower That Nobody Has*, where a cup is standing on a shelf that nobody has ever drunk from.
-
-**Look back:** 13.6, *What the Wire Can Carry*, for the reason why nothing beats the heaviest pieces. And 6.7, for the evening when they stood before the last gate for the first time.
-
-**A postcard from the station C20** (Mathematics of the Earth and the Sky): *"Dear Alice, our tower photographs the sky every ten minutes. The wind is cheap. Each small crooked cloud costs a fortune. Edmund & Sons, Weather Branch."*
-
-**In the Math3 Handbook:** A1, section 13.7, remark `rem:jpeg`, with a test picture of 128 rows and the errors for 1, 5, 20 and 50 pieces.
-:::
+*Source: C. Moler, "Professor SVD", MathWorks, 2006.*

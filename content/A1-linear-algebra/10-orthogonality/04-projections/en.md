@@ -1,207 +1,171 @@
 ---
 title: The Shadow of the Tower
+form: 2
 ---
 
-::: sofar
-**The story so far.** The piano has a place and the mast is square to the floor. The third line of the sheet reads: *The board is in the loft.* William has pulled the curtain aside. Behind it is a shaft eleven metres high, and at the bottom of it lie the stairs.
+The keeper of the clock tower may not leave his clock, and so his soup has to go to him. It travels along the old road on the baker's cart, in a blue pot with a cloth round it. The road is straight and does not pass the tower. At some place of the road the cart stops, and from there somebody must carry the pot across the field.
+
+The field is full of nettles. This week the somebody was Oliver, who had grown out of his long trousers in March.
+
+So for once he was in favour of measuring first. There are stones along the road, with numbers on them, and at which one should the cart stop, so that his knees meet as few nettles as possible? Oliver paid for the first answers himself. On Monday he started from stone $1$, on Tuesday from stone $3$, and on Wednesday from stone $2$. Alice walked behind him with a beanpole and measured each way. All lengths in this tale are in beanpoles, because that is what she had.
+
+| The cart stops at | The way through the nettles | The knees |
+|---|---:|---|
+| stone 1 | 2.83 | bad |
+| stone 2 | 1 | could be worse |
+| stone 3 | 2 | bad on both sides |
+
+![Figure 1. The old road with its stones, the tower, and three ways through the nettles.](figs/01-en.svg)
+
+"Stone two," said Oliver, and he painted a small pot on it. But the road does not consist of stones. There are places before stone $2$ and behind it, and at every one of them a cart can stop. Nobody can try them all.
+
+## A shadow for each hour
+
+Alice then thought of asking the tower itself. When the sun shines, the tower lays its shadow over the field and across the road, as if it were pointing at something. She sat down on the wall of the bridge with the cat Euclid and looked where it pointed.
+
+It pointed everywhere. In the morning the shadow crossed the road at stone $3$, at noon at stone $2$, and in the afternoon at stone $1$. A shadow tells you where the sun is. It does not care about soup.
+
+![Figure 2. The shadow of the tower at four hours. Only once a day does it lie square across the road. North is at the bottom of this map.](figs/02-en.svg)
+
+Yet between the morning and noon there was one moment when the shadow lay square across the road. It crossed a little way beyond stone $2$, at a place with no number. Alice put a white pebble there. She had a suspicion about this place, and three things to find out: where it is exactly, whether it is the nearest one, and why.
+
+## Where the pebble lies
+
+On the map of Alice the road starts at $(0,0)$ and runs in the direction $\mathbf a=(2,1)$. Stone $1$ stands at $(2,1)$, stone $2$ at $(4,2)$, and every place on the road is $c\,\mathbf a$ for some number $c$. The tower stands at $\mathbf b=(4,3)$. We look for the number $c$ of the pebble.
+
+One thing is known about it: the way from there to the tower, $\mathbf b-c\,\mathbf a$, is square to the road. So its product with $\mathbf a$ is $0$, and this condition finds $c$ at once:
+
+$$\langle\mathbf a,\ \mathbf b-c\,\mathbf a\rangle=0\qquad\Longrightarrow\qquad c=\frac{\langle\mathbf a,\mathbf b\rangle}{\langle\mathbf a,\mathbf a\rangle}=\frac{2\cdot4+1\cdot3}{2\cdot2+1\cdot1}=\frac{11}{5}=2.2$$
+
+The pebble lies at $2.2\cdot(2,1)=(4.4,\ 2.2)$. From there the way to the tower is $(4,3)-(4.4,\ 2.2)=(-0.4,\ 0.8)$, and its product with the road is $-0.8+0.8=0$, as it should be. It is $\sqrt{0.8}\approx0.89$ beanpoles long, so stone $2$ was close, but not the best.
+
+![Figure 3. The tower is a part along the road and a part square to the road. The foot of the square part is the pebble.](figs/03-en.svg)
+
+The place $\mathbf p=c\,\mathbf a$ is called the **orthogonal projection** of $\mathbf b$ on the road. "Projection" is the word for a thrown shadow, and "orthogonal" says which light is meant: the one that comes square to the road. For the light of the afternoon the formula would be wrong. The rest of the way, $\mathbf e=\mathbf b-\mathbf p$, is called the **error**, although nobody has made a mistake.
+
+## Why no place is nearer
+
+Now let the cart stop at some other place, for example at stone $3$. Tower, pebble and stone $3$ make a triangle with its right angle at the pebble. The way through the nettles is its longest side, and Pythagoras splits the square of it into two parts. One part, $0.8$, is the square of the way from pebble to tower. The other part is the square of the piece of road between pebble and stone, here $3.2$. The way itself is $2$ long, and $2^2=4=0.8+3.2$. All numbers in the next table are squares of lengths.
+
+| Stop at | Square of the way | Square from pebble to tower | Square from pebble to stop |
+|---|---:|---:|---:|
+| stone 1 | 8 | 0.8 | 7.2 |
+| stone 2 | 1 | 0.8 | 0.2 |
+| the pebble | 0.8 | 0.8 | 0 |
+| stone 3 | 4 | 0.8 | 3.2 |
+
+![Figure 4. From stone 3 the square of the way is the square from the pebble and the square of the piece of road together.](figs/04-en.svg)
+
+In every row the $0.8$ is there. You can never get rid of it, and the second part is a square, which is never less than $0$. It is $0$ only at the pebble. So the pebble is the nearest place of the whole road, among all the places that nobody has tried, and there is no second one that is just as near.
+
+::: {.verse}
+**Advice for Bare Knees**
+
+| Don't cross the field on any slant:
+| Each extra step's a stinging plant.
+| Go down the road and stop just where
+| The path and road are standing square.
+| You'll find no shorter way than this,
+| And many nettles you will miss.
+| And if your knees should burn and smart,
+| Then blame the place you stopped the cart.
 :::
 
-On Wednesday morning at seven they all stood in the shaft and looked up. The longest ladder in the town was six metres long, and the baker was standing on it. But there was daylight at the top, and daylight has to come in somewhere.
+## A machine for shadows
 
-"There's a hole in the roof," said Alice. "So one can get in from above."
+On Thursday the keeper wanted his soup in the garden, and on Friday on the roof of the henhouse. Must one start again for each place? Alice asked for the shadows of the two arrows $(1,0)$ and $(0,1)$ only. They are $\tfrac25(2,1)$ and $\tfrac15(2,1)$. Every place is a mixture of these two arrows, and products are linear, so its shadow is the same mixture of the two shadows. She wrote them as the columns of a matrix:
 
-"And how does one get above?" asked Eleanor.
+$$P=\frac15\begin{pmatrix}4&2\\2&1\end{pmatrix},\qquad P\begin{pmatrix}4\\3\end{pmatrix}=\begin{pmatrix}4.4\\2.2\end{pmatrix}$$
 
-The clock tower stood beside the hall. From the window at step ninety you look down on the roof as you look down on a plate.
+What happens if we put the pebble into $P$? It lies on the road already, and the nearest place to it is itself. A second time changes nothing: $P^2=P$.
 
-## A ladder and a half
+The matrix is also symmetric: the two numbers beside the diagonal are equal, so $P^{\mathsf T}=P$. This is the mark of the square light. Each of the two numbers is the product of the two shadows with each other, $\langle\tfrac25\mathbf a,\tfrac15\mathbf a\rangle=\tfrac25\cdot\tfrac15\cdot\langle\mathbf a,\mathbf a\rangle$, and with $\langle\mathbf a,\mathbf a\rangle=5$ this is $\tfrac25$. A product does not mind which of the two comes first, so both places get the same number.
 
-Rosamund had wound the clock and was drinking her tea at the window. She lifted the cup out of the way when William pushed a long plank past her, out into the air.
+Why the product of the shadows? The number in the first row, on the right, is the first number of the shadow of $(0,1)$, and that is the product of $(1,0)$ with this shadow. Now $(1,0)$ is its own shadow and a rest. The rest is square to the road and adds nothing, so its shadow does as well as $(1,0)$ itself.
 
-The plank ended above the roof. William walked out on it with a rope round his chest, and Oliver came behind him with another rope and a worse conscience. The roof under them was steep. Halfway up it was the hole. They needed a ladder, and there was only one that had come round all the corners of the tower stairs. It was one metre eighty long.
+The noon light falls straight down the map until it meets the road. The first number stays, and on the road the second number is always half of the first. So this light takes $(x,y)$ to $(x,\tfrac x2)$. Its matrix has the rows $(1,0)$ and $(\tfrac12,0)$. A second time changes nothing there either, but it is not symmetric, and its place, stone $2$, is not the nearest.
 
-"That's not a ladder," said Oliver. "That's a piece of one."
+There is one thing that $P$ cannot do. The cat had meanwhile sat down behind the tower, at $(3.4,\ 4.2)$. His shadow is $(4.4,\ 2.2)$, the same as that of the tower. From the pebble alone nobody can say whether a tower or a cat has thrown it, and so $P$ has no inverse, no matrix that could undo it. What it forgets is the part square to the road. This is the splitting of the fly from the library: $P\mathbf b$ is the part in the world $W$, and $\mathbf b-P\mathbf b$ is the part in $W^\perp$.
 
-William let it hang straight down from the end of the plank. It ended in the air. From the plank to the roof it was three metres, straight down.
+![Figure 5. The tower and the cat have the same shadow. The shadow does not know who made it.](figs/05-en.svg)
 
-![Figure 1. Three metres straight down, and a ladder of one metre eighty. Behind the tiles is the loft.](figs/1-tower.svg)
+## The cat and the sparrow
 
-"Down is the wrong question again," said Alice from the window. "Yesterday the piano didn't know where down is. The ladder needn't know it either. It can go slantwise."
+Behind the tower somebody is building a shed. So far it has two beams, which start from one corner in the directions $\mathbf a_1=(1,1,0)$ and $\mathbf a_2=(0,1,1)$, and a large cloth over them instead of a roof. Above it, on the end of a wire, sat a sparrow at $\mathbf b=(2,2,3)$. Euclid went up on the cloth and sat down at the place from which a sparrow is nearest. How did he find it?
 
-"Where to?" said William.
+Oliver suggested taking the shadow of the sparrow on each beam and adding the two. On the first beam he found $\tfrac42\mathbf a_1$, on the second $\tfrac52\mathbf a_2$. Together that is $(2,\ 4.5,\ 2.5)$, which is $2.55$ beanpoles from the sparrow. The cat was sitting somewhere else, and nearer. The two beams do not stand at a right angle. Part of the way along one is also a way along the other, and Oliver had counted this part twice, as the leaning rulers did at the pond.
 
-That was the point. A steep roof comes towards you if you reach for it. So there had to be a place on it that was nearer than all the others. Nobody could see it from above. All the tiles looked equally far away, which is to say, too far.
+The condition itself is as good as before. The error must be square to the whole cloth, and we know from the pencil that two tests are enough, one for each beam. The place is $\mathbf p=x_1\mathbf a_1+x_2\mathbf a_2$, and the tests are $\langle\mathbf a_1,\mathbf b-\mathbf p\rangle=0$ and $\langle\mathbf a_2,\mathbf b-\mathbf p\rangle=0$. Take the first test. The product of $\mathbf a_1$ with the sparrow is $4$, with itself $2$, and with $\mathbf a_2$ it is $1$. So the test says $4-2x_1-1x_2=0$. The second test goes in the same way, with $5$ for the sparrow, and together they are
 
-## Oliver's sum
+$$2x_1+x_2=4,\qquad x_1+2x_2=5$$
 
-But the grandmother of William had drawn the roof, and the drawing hung in the shaft. Two strong beams went up under the tiles, and you could see them as two ridges. They began at the same corner, at an iron hook. One went level and slantwise to the back, a metre to the right and a metre back with each step: $(1,1,0)$. The other went a metre back and a metre up: $(0,1,1)$. William measured with a string where the plank ended. Seen from the hook, it was two to the right, two to the back and three up: $(2,2,3)$.
+These are called the **normal equations**, and "normal" here means square. The $1$ in each of them is the product of the two beams, the thing that Oliver had left out. The first equation gives $x_2=4-2x_1$. Put this into the second, and $8-3x_1=5$ is left. So $x_1=1$ and $x_2=2$, the place is $(1,3,2)$, and the error is $(1,-1,1)$, square to both beams and $\sqrt3\approx1.73$ long. There sat the cat.
 
-"Then it's Monday again," said Oliver, who was glad to have his notebook in his hands and not the rope. "Take the shadow on each beam. On the first one it's four halves, that makes two steps. On the second one it's five halves, two steps and a half. So we go two along the one and two and a half along the other, and there it is."
+![Figure 6. The sparrow above the cloth, and the nearest place on it. The error is square to both beams.](figs/06-en.svg)
 
-William swung the ladder towards that place. It was a good swing. The ladder pointed exactly at the tile that Oliver meant, and it stopped seventy-five centimetres before it.
+![Figure 7. The cloth, looked at squarely from the side of the sparrow. The two shadows on the beams, added, go too far.](figs/07-en.svg)
 
-"Two metres fifty-five," said William when he had the string back. "A bit better than straight down."
+Why is it the nearest place? For the same reason as the pebble: from any other place of the cloth, the square of the way is $3$ and something more. There is only one nearest place. If neither beam is a multiple of the other, the beams are independent, and then only one mixture of them reaches it (Chapter 5). So the two equations have exactly one solution. If both beams ran along one line, they would carry no roof, but only a clothes line.
 
-"There's something nearer," said Oliver. "There must be. Or else I'm going home."
+For a shed with many beams one puts the beams into a matrix $A$, one in each column. Then $A^{\mathsf T}\mathbf b$ is the list of the products with the sparrow, here $4$ and $5$, and $A^{\mathsf T}A$ is the table of the products of the beams with each other, here with the rows $(2,1)$ and $(1,2)$. The two equations become one, and it can be solved with an inverse matrix, the one that undoes another (Chapter 3):
 
-How would you know the nearest place, if you had found it? You can't try them all, since a roof has a great many places. Is there anything you could see at the foot of the ladder that says: here, and nowhere else?
+$$A^{\mathsf T}A\,\hat{\mathbf x}=A^{\mathsf T}\mathbf b,\qquad\hat{\mathbf x}=(A^{\mathsf T}A)^{-1}A^{\mathsf T}\mathbf b,\qquad\mathbf p=A\hat{\mathbf x}=A(A^{\mathsf T}A)^{-1}A^{\mathsf T}\mathbf b$$
 
-## What the foot of the ladder says
+Everything that stands before $\mathbf b$ at the end is the machine $P$ for this cloth. If the beams had length $1$ and stood at right angles, $A^{\mathsf T}A$ would be the identity matrix, and only $AA^{\mathsf T}$ would be left of it.
 
-Alice did not calculate. She took a pencil, stood it on Rosamund's tray and tilted the tray. Then she leaned the pencil a little to the left, and then a little to the right.
+## The road so far
 
-"If it leans," she said slowly, "then it leans *to* somewhere. There's a side with a narrow corner. And if I push the foot that way, the pencil is too long at once. So it wasn't the nearest place. I could have been nearer."
+![Figure 8. From three stones to the nearest place in any world.](figs/08-en.svg)
 
-"And when does that stop?" asked Rosamund.
+The cart stops at the white pebble now. The soup arrives hotter than before, and the knees of Oliver are getting better, although he shows them to everybody who asks. The keeper sent his thanks and two spoons.
 
-"When there isn't any narrow corner. On no side." She set the pencil upright on the slanting tray. "It has to stand on the roof like the mast on the floor! Square to everything!"
-
-"Two boards are enough," said Oliver, out on the plank. He had understood it at the same moment, and he nearly let go of the rope. "I mean two beams."
-
-So they began again, and this time with a question that had an answer. Go $x$ steps along the first beam and $y$ steps along the second. What is left between that place and the plank is the ladder, and the ladder has to give nought with each beam. The end of the plank gives $4$ with the first beam and $5$ with the second. A step of the first beam gives $2$ with its own beam, and it also gives $1$ with the other one, because the two beams lean to each other.
-
-$$\begin{aligned}2x+y&=4\\x+2y&=5\end{aligned}$$
-
-"I had the four," said Oliver, "and I had the five, and the twos. I only forgot the ones. That little bit that each beam says about the other. I counted it twice."
-
-"On Monday it was me," said Alice kindly.
-
-One step along the first beam and two along the second. That is the place $(1,3,2)$, and from there to the end of the plank it goes $(1,-1,1)$. One and one and one makes three, and the root of three is $1.73$.
-
-"One metre seventy-three," said William. He looked at his ladder with new respect. "Seven centimetres to spare."
-
-![Figure 2. Straight down (1) it is three metres, and at the place of Oliver (2) it is 2.55. At the nearest place (3) the ladder stands square to both beams, and it reaches.](figs/2-places.svg)
-
-## Ten to ten
-
-Now they had a place on paper. On the roof they had two hundred wet tiles, and each of them looked like all the others. If William missed it by half a metre, the ladder was too short again. And there was something else. "A ladder on a roof slides," he said, "unless it stands square."
-
-"What time is it?" asked Alice.
-
-"Twenty-one minutes to ten," said Rosamund, without looking anywhere. "You could wait eleven minutes. Then you'll see it."
-
-"See what?"
-
-"The nails." She pointed with her spoon. All over the roof there were iron nails for the roofers, as long as a finger and square to the tiles. It was a clear morning. Each nail had a shadow, and all the shadows pointed to the same side. "At eight they are as long as an arm. Then they get shorter. At ten to ten they haven't got any."
-
-"All of them at once?" said Oliver.
-
-"The sun can't look at one of them without looking at the others."
-
-They waited. The shadow of the tower lay across the roof like a carpet, and out of it, quite thin, came the shadow of the plank. Nobody had taken notice of it. It moved. The shadows of the nails were as long as a thumb, then as long as a thumbnail, and then there was only a dark dot under each head, and then nothing. Above them the clock cleared its throat, as it always does at ten to ten.
-
-"The sun is standing square on the roof," said Alice. "It comes down just as our ladder has to. So the shadow of the plank ..."
-
-They all looked where the shadow ended. Alice counted the steps on the ridges aloud. One along the first beam. Two along the second.
-
-![Figure 3. At eight each nail has a shadow, and the shadow of the plank ends far away. At ten to ten the nails have none, and the shadow of the plank ends at the nearest place.](figs/3-nails.svg)
-
-"You have known this for years," said Eleanor to Rosamund.
-
-"Nobody has asked," said Rosamund.
-
-::: verse
-| Go down like a stone, and the road is too long,
-| go slanting, and longer it grows.
-| But square to the roof, where no corner is wrong,
-| the shortest one stands on its toes.
-:::
-
-Euclid had seen enough. He ran out on the plank, jumped, landed exactly where the shadow ended, and sat down there.
-
-"And which place on the roof is the nearest to *him*?" asked the professor.
-
-"The one he's sitting on," said Oliver. "He's there already."
-
-Now you may hold the ladder. You have ten steps in each metre, and William is very patient.
-
-::: {.play #short-ladder}
-![](figs/play-still.svg)
-
-**The short ladder.** Move the foot along the two beams until the ladder reaches the roof. It is 1.80 long. Then look for the place where it cannot slide. The button shows the place that Oliver had calculated. On paper: hold a pencil tip above a sloping book and measure with a thread to many places on the cover. Mark the nearest one, and test the thread there with the corner of a card.
-:::
+What did all this need? A right angle and a few products, and nobody had to try one place after another. The same condition finds the nearest place on a road, on a roof, or in a world of a hundred dimensions, and in the next chapter it will find the best answer when no answer is right. Only the equations were a nuisance, and they came from the beams that lean towards each other. On beams at a right angle, Oliver could simply have added his shadows. Can one straighten slanted beams, without losing the roof?
 
 ## The mathematical secret
 
-The roof is a world $W$, and the end of the plank is a place $\mathbf b$ outside it. The **orthogonal projection** of $\mathbf b$ on $W$ is the place $\mathbf p$ in $W$ for which the rest, $\mathbf b-\mathbf p$, is at a right angle to all of $W$. Alice pushed a pencil to see that no other place is as near. Pythagoras does it in one line. Take any other place $\mathbf w$ on the roof. The way from $\mathbf w$ to $\mathbf p$ lies in the roof, and the ladder is square to it:
+> **On a line** through $\mathbf 0$ in the direction $\mathbf a\ne\mathbf 0$, the projection of $\mathbf b$ is
+>
+> $$\mathbf p=\frac{\langle\mathbf a,\mathbf b\rangle}{\langle\mathbf a,\mathbf a\rangle}\,\mathbf a$$
+>
+> **On a subspace $W$**, the projection is the $\mathbf p$ in $W$ with $\mathbf b-\mathbf p$ in $W^\perp$. For every $\mathbf w$ in $W$
+>
+> $$\|\mathbf b-\mathbf w\|^2=\|\mathbf b-\mathbf p\|^2+\|\mathbf p-\mathbf w\|^2,$$
+>
+> so $\mathbf p$ is the one nearest place.
+>
+> **Normal equations:** if the independent columns of $A$ span $W$, then $\mathbf p=A\hat{\mathbf x}$ with $A^{\mathsf T}A\,\hat{\mathbf x}=A^{\mathsf T}\mathbf b$.
+>
+> **The matrix** $P=A(A^{\mathsf T}A)^{-1}A^{\mathsf T}$ gives $\mathbf p=P\mathbf b$. It has $P^2=P$ and $P^{\mathsf T}=P$. For orthonormal columns $Q$ it is only $P=QQ^{\mathsf T}$.
 
-$$\lVert\mathbf b-\mathbf w\rVert^2=\lVert\mathbf b-\mathbf p\rVert^2+\lVert\mathbf p-\mathbf w\rVert^2$$
+The columns of $A$ are the beams, so $A^{\mathsf T}A$ is the table of their products with each other, and $A^{\mathsf T}\mathbf b$ is the list of their products with the sparrow. The small $-1$ means the inverse, the matrix that undoes $A^{\mathsf T}A$ (Chapter 3). It exists because the normal equations have exactly one solution when the columns are independent. The hat on $\hat{\mathbf x}$ says "the best numbers that we can get". They need not hit $\mathbf b$ itself.
 
-The last piece is never negative, and it is nought only if you are standing at $\mathbf p$.
+## Alice's notebook
 
-Now for how to find it. Put the two beams into the columns of a matrix $A$, and the unknown steps into $\mathbf x$. "The ladder gives nought with each beam" then reads
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Projection on a line | The white pebble on the road | Find the nearest place with one division |
+| Error | The way through the nettles, square to the road | See how far one stays away |
+| Nearest place | A triangle with its right angle at the pebble | Know that no other place is better |
+| $P^2=P$ | The pebble is its own shadow | Recognise a projection |
+| No inverse | A tower and a cat with one shadow | Know what is lost |
+| Normal equations | The cat on the cloth, with the error square to all of it | Find the nearest place in a larger world |
 
-$$A^{\mathsf T}A\,\mathbf x=A^{\mathsf T}\mathbf b,\qquad\begin{bmatrix}2&1\\1&2\end{bmatrix}\begin{bmatrix}x\\y\end{bmatrix}=\begin{bmatrix}4\\5\end{bmatrix}$$
+## Think about it
 
-These are called the **normal equations**. The ones outside the diagonal are what Oliver forgot. If the beams were square to each other, noughts would stand there, and his sum of two shadows would be right. If they were one metre long too, you would not even have to divide. That is why it pays to have perfect rulers.
+1. Find the projection of $(1,2,6)$ on the line in the direction $(1,1,1)$, and check that the error is square to the line.
+2. A place already lies in $W$. What is its projection on $W$? And what is the projection of an arrow that is square to all of $W$?
+3. Two beams stand at a right angle, in the directions $(1,1)$ and $(1,-1)$. Is it right now to add the shadows of $(3,1)$ on both? Try it.
 
-There is also a machine that does it for each place in the air:
-
-$$P=\frac13\begin{bmatrix}2&1&-1\\1&2&1\\-1&1&2\end{bmatrix}$$
-
-It takes $(2,2,3)$ to $(1,3,2)$. And if you put $(1,3,2)$ in, you get $(1,3,2)$ back, because the cat is there already. The shadow of a shadow is the shadow: $P^2=P$.
-
-## Try it at home: the pencil without a shadow
-
-You need sunlight, a book and a lump of modelling clay. Stand a short pencil on the book with the clay, as square as you can. Now tilt and turn the book in the sun until the pencil has lost its shadow. The book is now looking straight at the sun. Hold your fingertip over it. Its shadow falls on the place of the book that is nearest to your finger, and you can test that with a thread. Look at the shadow only, and never at the sun.
-
-## Puzzles
-
-1. A road goes from the nought through $(2,1)$. A lamp stands at $(4,3)$. Which place on the road is the nearest to the lamp?
-2. Three people guess how many sweets are in a glass: one, two and six. Project $(1,2,6)$ on the line of $(1,1,1)$. What have you calculated, without wanting to?
-3. A tile lies three steps along the first beam and one along the second. How far is it from the end of the plank? Try to find it without measuring the slanting way, only from the ladder and from what lies in the roof.
-4. For which places in the air does the machine $P$ answer with the iron hook, $(0,0,0)$?
-
-::: answers
-**1.** $(4,3)$ gives $11$ with the road, and the road gives $5$ with itself. So the place is $\frac{11}5(2,1)=(4.4,\,2.2)$. The rest is $(-0.4,\,0.8)$, and it gives nought with $(2,1)$. **2.** $\frac{9}{3}=3$, so the shadow is $(3,3,3)$. It is the average. **3.** The tile is $(3,4,1)$, and from the nearest place it is $(2,1,-1)$ away, with the square $6$. The ladder has the square $3$. Together that is $9$, so it is $3$ metres. **4.** For all places on the line of $(1,-1,1)$ through the hook. Whoever stands square above the hook has the hook as the nearest place.
+::: {.answers}
+**Answers.** 1. The products are $9$ and $3$, so $c=3$ and the projection is $(3,3,3)$. The error $(-2,-1,3)$ has the product $-2-1+3=0$. 2. A place in $W$ is its own projection. An arrow that is square to all of $W$ has the projection $\mathbf 0$. 3. Yes. The shadows are $2\cdot(1,1)$ and $1\cdot(1,-1)$, and together they give $(3,1)$ again. The two beams span the whole plane, so the nearest place is the place itself.
 :::
 
-## Where the story is not quite true
+## History notes
 
-Please do not do this. A roof as steep as this one belongs to roofers with proper ropes, and a plank out of a window belongs to nobody. A real ladder may also stand a little askew before it slides, because tiles are rough. And Rosamund's morning is a rare one. The sun changes its road a little from day to day, so it stands exactly square on a certain roof on two days in the year at most. On the days near these, the nails keep a shadow as short as a crumb.
+**Shadow after shadow.** In 1937 the Polish mathematician Stefan Kaczmarz printed a method for large systems of equations. All the places that satisfy one equation make a line or a plane, or something like it in more dimensions. Start anywhere, and project on the first of these, then on the second, and so on, again and again, and you come closer to the solution. Methods of this kind have been useful in modern imaging, where a picture is computed from many measurements. Kaczmarz himself did not see this. In September 1939 he left Lwów by train as a soldier, sent his wife a postcard from the town of Nisko the next evening, and nothing more was heard from him. He was a tall, quiet man who loved to walk in the mountains.
 
-## On the landing
+*Source: J. J. O'Connor and E. F. Robertson, "Stefan Marian Kaczmarz", MacTutor, University of St Andrews.*
 
-The ladder stood as if it had grown there. William went down first, then Oliver, and they climbed through the hole into the loft. For a long time one heard only sneezing.
+**A word for a shadow.** In 1932 the American mathematician Marshall Stone wrote a book about linear transformations in spaces of infinitely many dimensions. For transformations that do nothing new the second time he needed an English word. Hilbert and his followers said "Einzeltransformation", and Stone found no graceful translation of it. He took "projection" instead. So the word for a shadow on a wall also serves in spaces where there are no walls and no sun, and it still means that a second shadow changes nothing.
 
-Then the board came down the shaft on two ropes. It was as large as a barn door and as thin as a slice of bread, and when Verity knocked on it, it hummed for so long that everybody waited politely until it had finished. On the back somebody had written in pencil: *For the last row.*
-
-"Now we hang it on the mast," said Alice. "Where are the arms?"
-
-Three iron arms had to hold it. They came down in a sack. They had been lying where the stairs fell on them, and they were bent together like three fingers round a cup.
-
-William turned them over twice, and then he put them down again without a word.
-
-"Fourth line," read Oliver, very quietly. "*Three arms, each square to the other two.*"
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Who was it? · Three pages and a postcard**
-
-Stefan Kaczmarz taught mathematics in Lwów. His colleagues called him tall, skinny and quiet, and what he liked best, after mathematics, was to walk in the mountains. In 1937 he published three pages on a way to solve many equations: go from one equation to the next, and each time step to the nearest place where it is true. In 1970 three researchers found the same method again, for making pictures from X-rays, and the first scanner for hospitals used a form of it. Kaczmarz did not live to see that. In September 1939 he went to the war by train. He sent his wife a postcard from Nisko, and nobody heard from him again.
-
-*Source: MacTutor History of Mathematics, "Stefan Marian Kaczmarz"; Y. Censor, "Projection Methods", arXiv 1406.6143.*
-:::
-
-::: card
-**Go and see · The day you lose your shadow**
-
-In Honolulu the sun stands exactly overhead at midday on only two days in the year. The people there call it Lahaina Noon. Whatever stands upright then has no shadow, and you can lose your own. On a lawn in the city stands "Sky Gate", a sculpture by Isamu Noguchi. When the sun is directly above it, its shadow on the ground is a perfect circle. On such a day in May 2022 there was a crowd around it, with music, to see a shadow that lasts for a few moments.
-
-*Source: Hawaii News Now, "For Lahaina Noon, a celebration of art and music at Honolulu's iconic Sky Gate sculpture", 27 May 2022.*
-:::
-
-::: links
-**Next tale:** 10.5, *Straightening the Slanted Roads*. Three bent arms, one fire, and the question of whose shadow must go first.
-
-**Look back:** 1.4, *The Man Who Pulled for Nothing*, where a shadow was first a number, and 10.2, *The Perfect Rulers*, where Alice made the mistake that was Oliver's turn today.
-
-**A postcard from the station S19** (The Tide Wheel): *"Dear Alice, our wheel has a shadow too. It goes up and down all day and never gets anywhere. We sell it by the hour. Edmund & Sons, Tide Branch."*
-
-**A postcard from the station P2** (The Weights and Doubts Office): *"Dear Oliver, ten people weighed the same goose, and there were ten answers. We have hung all of them in the air and are looking for the nearest place where they agree. Do bring your short ladder."*
-
-**In the Math3 Handbook:** A1, section 10.4, definition `def:orthogonal-projection`, theorem `thm:best-approximation`, the propositions `prop:orth-projection-formula`, `prop:orth-gram-invertible` and `prop:orth-projection-matrix`, and the pitfall `pit:orth-sum-needs-orthogonal`, which happened to Oliver.
-:::
+*Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", letter P, MacTutor, University of St Andrews.*

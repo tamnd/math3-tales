@@ -1,220 +1,211 @@
 ---
 title: Người kéo xe vô ích
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Suốt ba buổi tối, một ngọn đèn trong khu vườn khóa kín đã hỏi chuyện hai anh em, và nhờ có đỏ, xanh lá và xanh lam, họ trả lời được hết. Rồi nó gửi sang một trăm tia chớp, cái ngắn cái dài, mà chẳng ai đọc nổi. Từ bến cảng chỉ thấy ánh đèn chứ không thấy bàn tay cầm nó. Thế là thứ Năm, mấy ngọn đèn, tấm khăn và chiếc tách của cô Clara cùng lên đồi bắc, đến đài thiên văn. Trưa thứ Bảy thì sông cấm thuyền.
+Bỏ cuộc đầu tiên là con ngựa. Rồi ông chủ xe táo cũng bỏ cuộc, ngồi xuống bãi cỏ, lấy một quả táo của chính mình ra ăn. Chiếc xe đứng trên con đường làng ngay dưới gác xép nhà giáo sư, một bánh lọt sâu xuống rãnh. Xe phải đi tới, dọc theo con đường, mà xe thì không muốn.
+
+Giáo sư Abel mang ra một sợi dây. Ông buộc dây vào xe rồi cầm đầu kia bước đi, nhưng không đi dọc đường mà rẽ thẳng ra cánh đồng bên cạnh. Đến đó ông quay lại, tì hai chân xuống bùn và kéo. Ông kéo hết sức mình, vẻ mặt hết sức trang nghiêm. Chiếc xe không nhích nổi bằng một hạt táo.
+
+![Hình 1. Sợi dây vuông góc với con đường.](figs/01-vi.svg)
+
+::: {.verse}
+**Giáo sư giúp một tay**
+
+| Giáo sư Abel đứng
+| Thẳng như một cây thông,
+| Nắm thật chặt sợi dây
+| Kéo ra phía cánh đồng.
+|
+| Con đường đi thẳng tới,
+| Dây lại kéo sang bên.
+| Xe táo nhìn theo mãi,
+| Không buồn nhích bánh lên.
+|
+| Mũ rơi, giày lún đất,
+| Mặt đỏ như mặt trời.
+| Kéo khỏe nhất làng đấy,
+| Mà nhầm hướng mất rồi!
 :::
 
-Bác đánh xe Ivo đã kéo từ ba giờ chiều, và khuôn mặt đỏ như gấc của bác làm chứng cho điều đó.
+Ông chủ xe hỏi nhỏ xem cụ già có bị ốm không. Ông không ốm. Ông muốn cho hai bạn nhỏ thấy một điều, và vì việc ấy ông đã mặc chiếc quần chỉ kém chiếc đẹp nhất một bậc. Oliver xưa nay vẫn nghĩ kéo mạnh tức là giúp được nhiều. Vậy mà cú kéo này mạnh là thế, lại chẳng giúp được gì. Trong một cú kéo, được mấy phần sức đi dọc theo con đường?
 
-Chiếc xe của bác đứng giữa lưng chừng đồi bắc, ở chỗ con đường thắt lại. Bên phải là một bức tường trắng rất dài, bên trái là một bờ đất khô mọc cỏ. Ở giữa thì trời vừa mưa. Cả hai bánh xe lún trong rãnh đến tận trục. Trên xe có ba ngọn đèn, hai mái chèo, một tấm khăn trải giường, sáu giỏ táo cho nhà thiên văn, và cô Clara. Cô không chịu xuống, vì chiếc tách của cô cũng không chịu xuống.
+## Cái bóng của sợi dây
 
-Con lừa tên là Madam. Nó nhìn cái rãnh một cái rồi ngồi xuống vệ đường.
+Alice vẽ bản đồ con đường lên giấy kẻ ô. Con đường đi theo mũi tên $\mathbf u=(4;2)$. Cô bé buộc sợi dây thứ hai vào xe và kéo khéo hơn giáo sư một chút, với $\mathbf v=(1;3)$.
 
-"Nó vẫn thế đấy," bác Ivo nói.
+Giả sử có ánh sáng chiếu vuông góc xuống con đường như trong Hình 2. Khi ấy sợi dây in bóng lên mặt đường. Cái bóng cho biết sợi dây vươn được bao xa dọc theo con đường, và đó chính là phần sức kéo giúp được chiếc xe. Phần còn lại đi ngang qua đường, chỉ ép bánh xe vào thành rãnh.
 
-Vậy là người phải kéo lấy. Họ có ba sợi dây, sợi nào cũng dài mười bước, còn ba chiếc đồng hồ đo của bà Sorrel thì vốn đã ở sẵn trên xe. Oliver cầm sợi thứ nhất và lội xuống bùn, ra phía trước xe. Alice đang đi đôi giày sạch. Cô trèo lên bờ và kéo từ đó, về phía trước và hơi chếch sang bên. Bác Ivo cũng đứng trên bờ, ngay ngang hông xe, đúng cái chỗ bác đã đứng từ ba giờ. Bác ngả người ra sau đến mức gần như nằm.
+![Hình 2. Sợi dây v, cái bóng p trên đường, và phần còn lại vuông góc với đường.](figs/02-vi.svg)
 
-"Nào!" cô Clara hô. Cô có chỗ ngồi tốt nhất.
+Cái bóng của $\mathbf v$ trên đường thẳng chứa $\mathbf u$ gọi là **hình chiếu** của $\mathbf v$ lên $\mathbf u$, ta viết là $\mathbf p$. Trên bản đồ có thể lấy thước mà đo. Còn muốn tính, trước hết ta phải biết cách chỉ nhìn những con số mà nhận ra hai mũi tên vuông góc.
 
-Mấy chiếc đồng hồ chỉ 250 cho Oliver, 250 cho Alice và 500 cho bác Ivo. Chiếc xe thì chẳng nói gì cả.
+## Góc vuông viết bằng số
 
-![Hình 1. Lưng chừng đồi bắc. Mặt trời đã thấp và chiếu ngang qua con đường, lên bức tường.](figs/1-rut.svg)
+Định lý Pythagoras cho ta cách ấy. Vẽ $\mathbf u=(4;2)$ và $\mathbf v=(1;3)$ từ cùng một điểm. Cạnh thứ ba của tam giác đi từ ngọn của $\mathbf u$ đến ngọn của $\mathbf v$, tức là $\mathbf v-\mathbf u=(-3;1)$. Bình phương ba cạnh lần lượt là $4^2+2^2=20$, $1^2+3^2=10$ và $(-3)^2+1^2=10$. Nếu góc ở chỗ chiếc xe là góc vuông thì bình phương cạnh thứ ba phải là $20+10=30$. Ở đây chỉ có 10, vậy còn thiếu 20.
 
-## Một phần ba là đủ
+Số 20 ấy đi đâu mất? Bình phương cạnh thứ ba gồm hai phần, ta khai triển từng phần:
 
-"Nó cần bao nhiêu ạ?" Alice hỏi, khi ai nấy đã thở được.
+$$(1-4)^2=1^2+4^2-2\cdot(4\cdot1),\qquad(3-2)^2=3^2+2^2-2\cdot(2\cdot3)$$
 
-"Sáu trăm, về phía trước," bác Ivo nói. "Xe của bác thì bác biết. Mà mình có đến một nghìn! Ba tiếng đồng hồ bác kéo hết sức bình sinh. Không ai dám bảo bác lười đâu nhé."
+Bốn bình phương ở vế phải, $1^2$, $4^2$, $3^2$ và $2^2$, cộng lại đúng bằng 30. Phần bị trừ đi là $2\,(4\cdot1+2\cdot3)=2\cdot10=20$. Với hai mũi tên bất kỳ $\mathbf u=(u_1;u_2)$ và $\mathbf v=(v_1;v_2)$ cũng y như vậy:
 
-"Có ai bảo đâu ạ," Alice nói. Cô đang tính trên đầu ngón tay. "Bác kéo sang bên, nên không thể có ích *hết* được. Chuyện hai bác khổng lồ dạy mình rồi. Nhưng kéo mạnh đến thế thì phải được một ít chứ. Một phần ba là đủ! Một phần mười cũng còn hơn không."
+$$(v_1-u_1)^2+(v_2-u_2)^2=(u_1^2+u_2^2)+(v_1^2+v_2^2)-2\,(u_1v_1+u_2v_2)$$
 
-Nghe có lý đến nỗi họ thử thêm bốn lần nữa.
+Ở vế phải, hai biểu thức trong ngoặc đầu tiên là bình phương của hai cạnh gặp nhau ở chiếc xe. Vậy mọi chuyện do biểu thức trong ngoặc cuối cùng quyết định. Nếu biểu thức ấy khác 0 thì hệ thức Pythagoras sai, và góc không vuông. Nếu bằng 0 thì cạnh thứ ba dài đúng bằng cạnh huyền của tam giác vuông có cùng hai cạnh kia. Hai tam giác có ba cạnh bằng nhau thì bằng nhau, nên góc của ta cũng là góc vuông. Biểu thức này quan trọng đến mức cần có tên. Đó là **tích vô hướng** của hai vector:
 
-Sau lần thứ tư, Oliver mệt đến mức chẳng buồn đi vào bờ. Cậu ngồi phịch xuống ngay chỗ đang đứng, mà chỗ ấy thì ướt. Từ dưới đó cậu chẳng thấy gì ngoài bức tường. Nó trắng, mặt trời ở thấp phía bên kia đường, sau lưng cậu, và cái gì có trên đường thì cũng có trên tường, bằng màu xám. Kia là chiếc xe. Kia là cô Clara với chiếc tách. Kia là cái bóng dài của sợi dây của cậu, và cái bóng ngắn hơn của sợi dây của Alice.
+$$\mathbf u\cdot\mathbf v=u_1v_1+u_2v_2$$
 
-"Bác Ivo ơi," cậu nói, "dây của bác đâu?"
+![Hình 3. Hai tam giác. Con số bên mỗi cạnh là bình phương độ dài của cạnh ấy. Bên trái, bình phương cạnh thứ ba không thiếu gì. Bên phải thiếu 20, gấp đôi tích vô hướng.](figs/03-vi.svg)
 
-"Trong tay bác chứ đâu," bác Ivo nói.
+Với con đường và sợi dây của Alice, $\mathbf u\cdot\mathbf v=4\cdot1+2\cdot3=10$. Số này khác 0 nên không có góc vuông. Với sợi dây của giáo sư, có hướng $(-1;2)$, kết quả là $4\cdot(-1)+2\cdot2=0$.
 
-"Trên tường bác không có dây."
+Oliver viết kết quả cho sợi dây của Alice thành $(4;6)$, mỗi chỗ một tích, và định vẽ mũi tên ấy lên bản đồ. Nhưng còn phải cộng hai tích ấy lại nữa. Tích vô hướng của hai mũi tên không phải là mũi tên. Đó là một con số, vì thế mới có tên là vô hướng.
 
-Tất cả cùng nhìn. Trên tường có một người đàn ông to lớn màu xám, đứng ngập đến đầu gối trong đống táo xám. Ông ta ngả người vào khoảng không. Hai nắm tay ông ta chìa ra trước mặt, và trong đó có một chấm xám, chẳng to hơn một cái nút thắt.
+Bình phương độ dài cũng là một tích vô hướng, vì $\mathbf u\cdot\mathbf u=u_1^2+u_2^2=\|\mathbf u\|^2$. Và vì các thành phần chỉ là những con số, ta có thể bỏ ngoặc trong tích vô hướng như với phép nhân thường.
 
-"Bác kéo đi!" Oliver nói.
+## Cái bóng dài bao nhiêu?
 
-Bác Ivo kéo. Kim đồng hồ vọt lên 500, gân nổi đầy trán bác, và trên tường, cái chấm xám nho nhỏ vẫn cứ là một cái chấm xám nho nhỏ.
+Cái bóng nằm trên con đường, nên cái bóng là một bội của $\mathbf u$. Ta viết cái bóng là $t\,\mathbf u$, với $t$ là con số còn phải tìm. Phần còn lại của sợi dây là $\mathbf v-t\,\mathbf u$, và phần này phải vuông góc với $\mathbf u$. Vậy tích vô hướng của phần này với $\mathbf u$ bằng 0:
 
-"Bức tường chỉ cho thấy cái gì đi dọc theo con đường," Oliver nói chậm rãi. "Những thứ khác nó bỏ hết. Mà nếu bỏ hết những thứ khác đi thì bác chẳng làm gì cả!"
+$$\mathbf u\cdot(\mathbf v-t\,\mathbf u)=\mathbf u\cdot\mathbf v-t\,(\mathbf u\cdot\mathbf u)=0,\qquad\text{suy ra}\qquad t=\frac{\mathbf u\cdot\mathbf v}{\mathbf u\cdot\mathbf u}=\frac{10}{20}=\frac12$$
 
-"Cháu bảo gì cơ?" bác Ivo nói.
+Cái bóng bằng một nửa $\mathbf u$, tức là $\mathbf p=(2;1)$. Phần còn lại là $(1;3)-(2;1)=(-1;2)$. Đây chính là hướng sợi dây của giáo sư, và ông đã chọn hướng ấy rất kỹ. Bóng sợi dây của ông trên đường là vector $\mathbf 0$.
 
-## Chín bước
+Tính sẽ ngắn hơn nếu trước hết ta chia $\mathbf u$ cho độ dài $\sqrt{20}$ của chính $\mathbf u$. Ta được một mũi tên cùng hướng, có độ dài 1, gọi là **vector đơn vị**. Lấy tích vô hướng của $\mathbf v$ với vector đơn vị này thì biết ngay cái bóng: $10/\sqrt{20}\approx2{,}24$, đúng bằng độ dài của $(2;1)$. Nếu cái bóng ngả ngược về phía sau thì con số ấy mang dấu trừ, và độ dài cái bóng là con số bỏ dấu trừ đi.
 
-"Bác cứ ở trên bờ," Oliver nói, "nhưng bác đi đi. Đi lên dốc. Giữ cho dây căng."
+## Góc và cái bóng
 
-Bác Ivo bước một bước, và trên tường, cái nút thắt dài ra thành khúc xúc xích. Bác bước thêm bước nữa, và nó thành cây gậy. Cứ mỗi bước chân, sợi dây xám lại từ trong xe mọc dài ra, về phía đỉnh đồi.
+Trong Hình 2 có một tam giác vuông. Sợi dây là cạnh huyền, còn cái bóng là cạnh kề với góc giữa sợi dây và con đường. Góc này thường được ký hiệu là $\theta$, một chữ cái Hy Lạp, đọc là têta. Trong tam giác vuông, **côsin** của một góc bằng cạnh kề chia cho cạnh huyền. Vậy cái bóng dài $\|\mathbf v\|\cos\theta$, và kết quả của mục trước cho ta
 
-"Giờ bác quay lại. Rồi xuống nữa đi!"
+$$\mathbf u\cdot\mathbf v=\|\mathbf u\|\,\|\mathbf v\|\cos\theta$$
 
-Sợi dây xám co vào thành nút thắt, rồi thò ra ở phía bên kia. Bác Ivo đứng sau xe, dây của bác căng, và cái bóng của nó chỉ xuống chân đồi.
+Khi góc lớn hơn 90°, cái bóng ngả về phía sau. Ta tính bóng ấy với dấu trừ, nên côsin là số âm, và công thức vẫn đúng.
 
-"Bây giờ thì bác kéo cả nhà về đấy," cô Clara nói.
+Với sợi dây của Alice, $\cos\theta=10/(\sqrt{20}\cdot\sqrt{10})\approx0{,}707$. Góc nào có côsin như thế? Hãy cắt một hình vuông cạnh 1 theo đường chéo. Đường chéo dài $\sqrt2$ và tạo với cạnh một góc 45°, nên côsin của 45° là $1/\sqrt2\approx0{,}707$. Vậy sợi dây của Alice tạo với con đường một góc 45°. Gặp những số khác thì ta tra bảng, hoặc bấm phím $\cos^{-1}$ trên máy tính. Sách giáo khoa phổ thông thường lấy công thức có côsin này làm định nghĩa của tích vô hướng, rồi mới suy ra cách tính theo thành phần.
 
-Bác Ivo phải đứng ở đâu? Trên bờ chỗ nào cũng khô. Bạn thử đi đã, rồi hãy đọc tiếp.
+Bây giờ ta lấy cùng một lực kéo 100 niutơn và đặt theo năm hướng:
 
-::: {.play #shadow}
-![](figs/play-still.svg)
+| Góc với con đường | Côsin | Phần dọc theo đường | Chiếc xe được gì |
+|---:|---:|---:|---|
+| 0° | 1 | 100 | Toàn bộ sức kéo giúp xe |
+| 45° | 0,707 | 70,7 | Phần lớn sức kéo giúp xe |
+| 90° | 0 | 0 | Không được gì, như khi giáo sư kéo |
+| 135° | −0,707 | −70,7 | Bị giữ lại một phần |
+| 180° | −1 | −100 | Toàn bộ sức kéo giữ xe lại |
 
-**Bức tường trắng.** Dắt bác Ivo đi trên vòng tròn mà sợi dây cho phép. Ánh sáng chiếu thẳng ngang con đường, và bức tường cho biết bao nhiêu phần của sợi dây nằm dọc theo đường. Trên giấy, bạn vẽ một con đường và một vòng tròn mười ô quanh chiếc xe. Vẽ một sợi dây đến một chỗ bất kỳ trên vòng tròn. Từ đầu dây đi thẳng ngang về con đường, rồi đếm số ô từ chiếc xe đến đó.
+![Hình 4. Cùng một lực kéo theo năm hướng. Vạch dày trên mặt đường là cái bóng.](figs/04-vi.svg)
+
+Chỉ riêng dấu của tích vô hướng đã cho biết nhiều điều. Dấu dương nghĩa là góc nhỏ hơn 90°, bằng 0 nghĩa là góc vuông, dấu âm nghĩa là góc lớn hơn 90°. Vector $\mathbf 0$ thì không có hướng, nên không tạo góc với vector nào cả. Tích vô hướng của $\mathbf 0$ với mọi vector đều bằng 0, và người ta quy ước rằng $\mathbf 0$ **vuông góc** với mọi vector.
+
+## Không cái bóng nào dài hơn sợi dây
+
+Khi ánh sáng chiếu vuông góc xuống đường, cái bóng không bao giờ dài hơn vật. Cái bóng là một cạnh góc vuông, còn vật là cạnh huyền, mà cạnh huyền bao giờ cũng dài nhất. Vậy $\cos\theta$ nằm giữa $-1$ và $1$, và với mọi vector ta có
+
+$$|\mathbf u\cdot\mathbf v|\le\|\mathbf u\|\,\|\mathbf v\|$$
+
+Dấu $\le$ đọc là "nhỏ hơn hoặc bằng", còn hai vạch ở vế trái là giá trị tuyệt đối, bỏ đi dấu trừ nếu có. Đây là **bất đẳng thức Cauchy-Schwarz**. Hai vế chỉ bằng nhau khi hai mũi tên cùng phương, hoặc khi có một vector là $\mathbf 0$.
+
+![Hình 5. Sợi dây quay quanh một điểm. Không lúc nào cái bóng dài hơn sợi dây.](figs/05-vi.svg)
+
+Bất đẳng thức này giải quyết luôn chuyện hai người khổng lồ từng kéo bức tượng bằng hai sợi dây. Ta đã thấy tổng hai lực của họ không bao giờ dài hơn hai độ dài cộng lại, vì đường thẳng ngắn hơn đường gấp khúc. Bây giờ ta tính được điều đó. Thử với mũi tên con đường và sợi dây của Alice trước đã. Tổng của hai mũi tên là $(4;2)+(1;3)=(5;5)$, dài $\sqrt{50}\approx7{,}07$. Còn hai độ dài cộng lại là $\sqrt{20}+\sqrt{10}\approx7{,}63$. Nhìn vào các bình phương thì thấy vì sao lại chênh nhau:
+
+$$50=20+2\cdot10+10,\qquad\bigl(\sqrt{20}+\sqrt{10}\bigr)^2=20+2\cdot\sqrt{20}\cdot\sqrt{10}+10\approx58{,}3$$
+
+Chỉ có phần ở giữa là khác. Bên trái là tích vô hướng, bằng 10. Bên phải là tích hai độ dài, khoảng 14,1. Với hai mũi tên nào thì số trước cũng không vượt quá số sau:
+
+$$\|\mathbf u+\mathbf v\|^2=\|\mathbf u\|^2+2\,\mathbf u\cdot\mathbf v+\|\mathbf v\|^2\le\|\mathbf u\|^2+2\,\|\mathbf u\|\,\|\mathbf v\|+\|\mathbf v\|^2=\bigl(\|\mathbf u\|+\|\mathbf v\|\bigr)^2$$
+
+Trong hai độ dài, bình phương của độ dài nào lớn hơn thì độ dài ấy lớn hơn. Vậy $\|\mathbf u+\mathbf v\|\le\|\mathbf u\|+\|\mathbf v\|$. Đây là **bất đẳng thức tam giác**: một cạnh của tam giác không bao giờ dài hơn hai cạnh kia cộng lại.
+
+## Tích vô hướng dùng vào việc gì
+
+Sợi dây kéo với lực $\mathbf F$, trong khi chiếc xe dời đi theo mũi tên $\mathbf d$, gọi là độ dịch chuyển: xe đi bao xa và về hướng nào. Kỹ sư gọi $\mathbf F\cdot\mathbf d$ là **công** của lực. Giáo sư đã kéo rất vất vả, vậy mà công của ông bằng 0.
+
+Tích vô hướng còn so sánh được những thứ chẳng dính gì đến sức kéo. Lấy ba bức thư, đếm xem trong mỗi thư chữ "táo" và chữ "dây" xuất hiện mấy lần. Mỗi bức thư khi ấy là một vector:
+
+| Thư | "táo" | "dây" | Vector | Côsin với thư thứ nhất |
+|---|---:|---:|---|---:|
+| Thứ nhất | 4 | 2 | $(4;2)$ | 1 |
+| Thứ hai | 8 | 4 | $(8;4)$ | 1 |
+| Thứ ba | 1 | 3 | $(1;3)$ | 0,71 |
+
+Thư thứ hai chỉ dài hơn thư thứ nhất, còn vẫn nói về những thứ ấy theo cùng một tỉ lệ. Thư thứ ba chủ yếu nói về dây. Vậy côsin cho biết hai bộ số gần cùng hướng đến mức nào, bất kể chúng dài hay ngắn. Các máy tìm kiếm dùng cách này để so văn bản, mỗi từ ứng với một thành phần.
+
+Vậy trong một cú kéo, được mấy phần sức đi dọc theo con đường? Bóng của sợi dây dài bao nhiêu thì được bấy nhiêu. Ông chủ xe lau tay, và mọi người cùng ra phía trước xe. Lần này giáo sư kéo dây dọc theo con đường, với góc 0°. Ông chủ xe, Oliver và Alice cũng làm như thế. Bánh xe leo lên khỏi rãnh, và mười một quả táo lăn xuống ruộng.
+
+![Hình 6. Bây giờ sợi dây đi dọc theo con đường, và bóng dài đúng bằng dây.](figs/06-vi.svg)
+
+## Con đường đã đi
+
+![Hình 7. Từ một cú kéo vô ích đến góc giữa hai mũi tên.](figs/07-vi.svg)
+
+Alice đi nhặt táo, và giữa quả thứ bảy với quả thứ tám cô nghĩ ra mấy câu cuối của bài thơ:
+
+::: {.verse}
+**Cái bóng nói gì**
+
+| Số đầu nhân với số đầu,
+|     Số sau nhân với số sau, cộng vào.
+| Mũi tên chẳng thấy mũi nào,
+|     Chỉ còn con số đứng vào đó thôi.
+|
+| Số dương giúp bánh lăn rồi,
+|     Số âm là níu ngược đời cái xe.
+| Bằng 0 thì kéo suốt hè,
+|     Bánh xe vẫn cứ nằm nghe ve sầu.
+|
+| Bóng dây dẫu ngả về đâu
+|     Cũng không vượt nổi qua đầu sợi dây.
 :::
 
-Alice không nhìn bức tường. Cô đang bực, vì cô thích biết *chính xác là bao nhiêu*.
-
-Cô ngồi lên một chiếc giỏ và vẽ con đường vào cuốn sổ kẻ ô. Nó bị lệch, vì vẽ trên giỏ thì ra như thế. Cứ lên bốn ô thì nó sang phải ba ô. "Một khúc như thế dài năm ô," cô nói. "Ba, bốn, năm, thế thì dễ. Giờ đến mấy sợi dây, mỗi sợi mười ô."
-
-Dây của Oliver nằm dọc con đường, đầu của nó ở $(6,8)$. Dây của cô chạy thẳng lên đầu trang, đến $(0,10)$. Dây của bác Ivo ở $(-8,6)$. Từ mỗi đầu dây cô kẻ một đường thẳng ngang về con đường, như mặt trời vẫn làm, rồi đếm. Bóng của Oliver dài mười ô, bóng của cô tám ô, còn bóng của bác Ivo thì chẳng có ô nào.
-
-"Mười phần mười của anh Oliver," cô nói, "tám phần mười của em và không phần mười nào của bác Ivo. Vậy là 250, 200 và số không." Cô nhìn tổng. "Bốn trăm năm mươi. Mình có kéo đến Giáng Sinh cũng thế thôi."
-
-![Hình 2. Trang vở của Alice. Từ đầu mỗi sợi dây có một đường đi thẳng ngang về con đường. Các bóng dài 10, 8 và 0 ô.](figs/2-page.svg)
-
-"Nhưng mà *số không*," Alice nói. "Không được một phần mười. Không được cả một phần trăm! Em phải thấy nó biến đi đâu thì em mới tin."
-
-"Em đi bộ đến đó đi," Oliver nói, "như trên sân đá ấy. Sang ngang trước rồi đi lên."
-
-Trên con đường này, năm ô sang phải có cái bóng dài ba ô. Năm ô đi lên có cái bóng dài bốn ô. Cô đo mỗi thứ hai lần. Còn nếu bạn đi vòng thì cái bóng cũng đi vòng với bạn. Nó tiến rồi nó lùi, và cuối cùng nó đứng ngay dưới chân bạn, bạn đi lối nào cũng vậy. Thế nên cứ việc cộng bóng của từng khúc lại.
-
-Cô đi đến chỗ bác Ivo. Tám ô sang trái, và cái bóng chạy xuống dốc 4,8 ô. Sáu ô đi lên, và cái bóng leo ngược trở lại 4,8 ô.
-
-"Không lệch một sợi tóc," Alice nói. Cô đặt bút chì xuống. "Không phải là bác kéo được *một ít* đâu. Bác kéo tới một ít rồi kéo lui đúng một ít ấy, còn lại bao nhiêu thì bác kéo ngang cả."
-
-![Hình 3. Sợi dây của bác Ivo đi thành hai khúc. Bóng của khúc thứ nhất chạy lùi, và bóng của khúc thứ hai chạy tới đúng ngần ấy.](figs/3-detour.svg)
-
-Bác Ivo nghe mà há hốc miệng. "Ba tiếng đồng hồ," bác nói. "Thế cái chỗ đúng ấy cách đây bao xa?"
-
-Oliver bước thử để đo. Đến chỗ ngay sau lưng Alice là chín bước.
-
-Bác Ivo đi chín bước ấy mà không nói một lời. Bác nhổ nước bọt vào lòng bàn tay. Cô Clara ôm chặt chiếc tách.
-
-"Nào!"
-
-Mấy chiếc đồng hồ chỉ 250, 250 và 500, y như lúc nãy. Dưới gầm xe có cái gì chép miệng, rất dài và rất ướt. Rồi hai bánh xe trèo lên khỏi mép rãnh, cùng một lúc. Ai đang cầm dây cũng ngã ngồi xuống đất. Năm giỏ táo còn đứng, giỏ thứ sáu thì không. Táo nhảy từng bước dài xuống đồi bắc, và chúng chẳng cần sợi dây nào.
-
-![Hình 4. Vẫn ba sợi dây ấy, vẫn sức ấy. Chỉ có bác Ivo đứng chỗ khác.](figs/4-out.svg)
-
-Madam mở một mắt. Nó đứng dậy, bước vào giữa hai càng xe rồi đi tiếp, như thể tất cả chuyện này là do nó nghĩ ra.
-
-"Tám trăm năm mươi," Alice nói, vẫn ngồi trên cỏ. "Nó chỉ cần sáu trăm. Mình *lịch sự* với nó quá."
-
-"Bác chỉ muốn biết," bác Ivo nói, "từ ba giờ đến sáu giờ thì bác đã làm gì ở đấy."
-
-"Bác đã mệt," giáo sư nói. "Chuyện ấy là thật. Chỉ có điều chiếc xe không biết thôi."
+Lúc cô đứng thẳng dậy, trên nền trời chiều có hai vệt trắng đang dài dần ra. Hai chiếc máy bay để lại hai vệt ấy, và hai vệt sắp cắt nhau ngay phía trên ống khói. Oliver bỏ quả táo xuống. Hai chiếc máy bay có đâm vào nhau không? Và làm sao viết được cả một đường thẳng trên trời, khi đường thẳng không có điểm cuối?
 
 ## Bí mật toán học
 
-**Tích vô hướng** của hai danh sách là một con số. Bạn nhân từng cặp số cùng chỗ rồi cộng lại:
+> Cho $\mathbf u$ và $\mathbf v$ là hai vector trong $\mathbb R^2$ hoặc $\mathbb R^3$.
+>
+> **Tích vô hướng:** $\mathbf u\cdot\mathbf v=u_1v_1+u_2v_2$ trong mặt phẳng, và $u_1v_1+u_2v_2+u_3v_3$ trong không gian. Đây là một con số.
+>
+> **Độ dài:** $\|\mathbf u\|=\sqrt{\mathbf u\cdot\mathbf u}$. Nếu $\mathbf u\neq\mathbf 0$ thì $\mathbf u/\|\mathbf u\|$ là **vector đơn vị**.
+>
+> **Góc:** nếu cả hai vector đều khác $\mathbf 0$ thì $\cos\theta=\dfrac{\mathbf u\cdot\mathbf v}{\|\mathbf u\|\,\|\mathbf v\|}$.
+>
+> **Vuông góc:** $\mathbf u\cdot\mathbf v=0$.
+>
+> **Hình chiếu của v lên u:** nếu $\mathbf u\neq\mathbf 0$ thì $\mathbf p=\dfrac{\mathbf u\cdot\mathbf v}{\mathbf u\cdot\mathbf u}\,\mathbf u$, và $\mathbf v-\mathbf p$ vuông góc với $\mathbf u$.
+>
+> **Cauchy-Schwarz:** $|\mathbf u\cdot\mathbf v|\le\|\mathbf u\|\,\|\mathbf v\|$. **Bất đẳng thức tam giác:** $\|\mathbf u+\mathbf v\|\le\|\mathbf u\|+\|\mathbf v\|$.
 
-$$\mathbf{a}\cdot\mathbf{b}=a_1b_1+a_2b_2$$
+Dấu chấm trong $\mathbf u\cdot\mathbf v$ là dấu của tích vô hướng. Góc $\theta$ giữa hai mũi tên nằm trong khoảng từ 0° đến 180°.
 
-Nó bằng độ dài của mũi tên này nhân với độ dài cái bóng mà mũi tên kia in lên nó. Nếu cái bóng chỉ về phía sau thì con số là số âm. Con đường là $(3,4)$, dài 5 ô.
+## Sổ tay của Alice
 
-| Sợi dây | Tích vô hướng với con đường | Cái bóng |
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
-| Oliver, $(6,8)$ | $3\cdot6+4\cdot8=50$ | $50:5=10$ |
-| Alice, $(0,10)$ | $3\cdot0+4\cdot10=40$ | $40:5=8$ |
-| Bác Ivo, $(-8,6)$ | $3\cdot(-8)+4\cdot6=0$ | $0$ |
+| Tích vô hướng | Hai mũi tên cho một con số | Biết một cú kéo giúp, cản hay không làm gì |
+| Góc vuông | Giáo sư đứng bên đường, tích vô hướng bằng 0 | Nhận ra góc vuông mà không cần vẽ |
+| Hình chiếu | Bóng của sợi dây trên đường | Lấy ra phần dọc theo một phương |
+| Vector đơn vị | Mũi tên có độ dài 1 | Giữ lại hướng, bỏ qua độ dài |
+| Côsin | Cái bóng chia cho sợi dây | Tìm góc từ những con số, so sánh hai bộ số |
+| Cauchy-Schwarz | Sợi dây quay và cái bóng | Biết tích vô hướng lớn nhất được bao nhiêu |
 
-Ở đây chẳng còn phải đo gì nữa, không tường, không mặt trời, không thước đo góc. Vì thế mà nó đáng giá. Chỉ cần biết chỗ của bác Ivo trên trang giấy là đủ biết dây của bác vuông góc với con đường. Hai mũi tên có tích vô hướng bằng 0 thì gọi là **trực giao**.
+## Thử nghĩ xem
 
-Mũi tên nào cũng có trọn cái bóng của chính nó, nên $\mathbf{a}\cdot\mathbf{a}$ là bình phương độ dài của nó. Đó là định lý Pythagoras. Ở giữa hai đầu ấy là mọi trường hợp còn lại, và góc $\theta$ cho biết sợi dây đến nơi được bao nhiêu phần:
+1. Hai mũi tên $(3;4)$ và $(8;-6)$ bắt đầu từ cùng một điểm. Góc giữa chúng là bao nhiêu?
+2. Một lực kéo 50 niutơn tạo với con đường một góc 60°, biết $\cos60^\circ=\tfrac12$. Bao nhiêu trong đó giúp được chiếc xe? Hai lực kéo như thế, mỗi bên đường một lực, có giúp nhiều hơn một lực 50 niutơn kéo thẳng về phía trước không?
+3. Tích vô hướng của hai mũi tên là 12, độ dài của chúng là 3 và 4. Ta biết gì về hai mũi tên ấy?
 
-$$\mathbf{a}\cdot\mathbf{b}=\lVert\mathbf{a}\rVert\,\lVert\mathbf{b}\rVert\cos\theta$$
-
-Ở góc 45 độ, trong 100 newton có 70,7 đi về phía trước. Ở góc 90 độ thì chẳng có newton nào. Và vì không cái bóng nào trên bức tường như thế dài hơn sợi dây, tích vô hướng không bao giờ lớn hơn tích của hai độ dài. Đó là **bất đẳng thức Cauchy-Schwarz**.
-
-Với những danh sách dài hơn, phép tính vẫn y như vậy. Hai bản nhạc, hai bức ảnh hay hai lá thư đều có thể viết thành hai danh sách con số. Góc giữa hai danh sách mà nhỏ thì chúng giống nhau, ở những gì mà danh sách đã đếm. Cái mẹo kéo được chiếc xe ra khỏi bùn cũng tìm được một cuốn sách trong thư viện.
-
-## Thử tại nhà: chiếc ô tô bên cây thước
-
-Đặt một cây thước lên bàn và một chiếc ô tô đồ chơi sát mép thước, sao cho nó chạy tới được nhưng không đi xuyên qua thước về phía bạn được. Buộc vào nó một sợi chỉ.
-
-![Hình 5. Cây thước là cái rãnh. Kéo ngang qua nó thì chiếc xe chỉ tì vào thước và đứng yên.](figs/5-ruler.svg)
-
-Hãy kéo sợi chỉ thẳng ngang qua thước. Kéo mạnh hơn. Chiếc xe tựa vào thước, và nó chỉ làm có thế. Bây giờ đưa sợi chỉ từ từ vòng về phía trước, lúc nào cũng kéo nhẹ như nhau, và rình xem khi nào nó bắt đầu chạy. Nếu có một sợi dây chun mảnh, bạn hãy nối nó vào giữa sợi chỉ. Đó là chiếc đồng hồ đo của bạn.
-
-## Câu đố
-
-1. Trên một trang vở khác, cứ lên ba ô thì con đường sang phải bốn ô. Ba người cùng kéo, mỗi người 100 newton. Một người kéo sang phải, $(100,0)$. Một người kéo thẳng lên đầu trang, $(0,100)$. Một người kéo theo $(-60,80)$. Mỗi sức kéo có bao nhiêu phần đi dọc con đường?
-2. Alice, cô Clara và bác Ivo cho điểm táo, sương mù và kèn đồng, từ $-2$ đến $2$. Alice cho $(1,2,2)$, cô Clara cho $(2,1,2)$ và bác Ivo cho $(2,-2,1)$. Cả ba danh sách dài bằng nhau. Ai có sở thích gần với Alice, còn sở thích của ai thì chẳng dính dáng gì đến cô?
-3. Bờ đất khô cách giữa đường sáu bước, và bác Ivo không muốn ướt giày. Với sợi dây mười bước, bác đưa được nhiều nhất bao nhiêu phần sức kéo vào con đường? Còn với sợi dây hai mươi bước?
-
-::: answers
-**1.** Con đường dài 5 ô, và ba tích vô hướng chia cho 5 là 80, 60 và 0. Người thứ ba chính là bác Ivo. **2.** Danh sách nào cũng dài 3. Với Alice và cô Clara, tích vô hướng là 8, nên côsin là $8/9$, và góc chỉ khoảng 27 độ. Với Alice và bác Ivo thì được $2-4+2=0$. Về táo và kèn đồng họ hợp nhau bao nhiêu thì về sương mù họ trái nhau bấy nhiêu. **3.** Sợi dây là cạnh dài của một tam giác vuông có một cạnh bằng 6. Với mười bước thì 8 bước nằm dọc con đường, tức là tám phần mười. Với hai mươi bước thì được hơn mười chín bước, khoảng 95 phần trăm. Có dây dài thì khỏi cần ướt chân.
+::: {.answers}
+**Lời giải.** 1. $3\cdot8+4\cdot(-6)=0$, vậy góc giữa chúng là góc vuông. 2. Một nửa, tức là 25 niutơn. Hai lực như thế cho 25 và 25 dọc theo đường, cộng lại là 50, vừa bằng một lực kia. Hai phần ngang đường ngược hướng nhau nên triệt tiêu. 3. Hai độ dài cho $3\cdot4=12$, vậy tích vô hướng đã lớn hết mức. Côsin bằng 1, và hai mũi tên cùng hướng.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Mặt trời phải chiếu đúng ngang con đường, nếu không thì bóng sẽ dài quá hoặc ngắn quá. Trên đường thật, mỗi ngày nó chỉ làm thế được vài phút, và Oliver nhìn đúng lúc ấy. Kéo ngang cũng không phải lúc nào cũng vô ích. Nó có thể làm lật xe hoặc nhấc bánh xe ra khỏi rãnh, và khi đó ta có một rắc rối khác. Muốn câu chuyện đúng thì rãnh phải sâu và chắc. Còn 600 newton chỉ là để đưa bánh xe lên khỏi mép rãnh. Con dốc cũng đòi phần của nó, và chúng tôi đã gộp luôn vào con số của bác Ivo mà không nói.
+**Con ngựa bên bờ kênh.** Suốt một thời gian dài, thuyền trên kênh đào do ngựa đi trên bờ kéo. Con ngựa không bao giờ ở ngay trước mũi thuyền, nên trong mỗi cú kéo có một phần đi ngang, về phía bờ. Ở cầu máng Pontcysyllte xứ Wales, người ta còn kể lại cách xử lý của những người lái thuyền. Họ buộc dây vào một cột ngắn đặt lùi về sau mũi thuyền. Nếu buộc ngay vào mũi thì thuyền cứ liên tục bị kéo vào bờ. Dây dài thì góc nhỏ, và côsin gần bằng 1. Một con ngựa kéo được cả chiếc thuyền chở đầy, nặng 30 tấn.
 
-## Trên bến tàu
+*Nguồn: Pontcysyllte Aqueduct and Canal World Heritage Site, "Horses".*
 
-Họ nhặt táo cho đến khi trời tối, chẳng còn phân biệt được quả nào là táo, hòn nào là đá. Bác Ivo vừa nhặt vừa hát, lần nào cũng bốn câu ấy, vì bác muốn thuộc sẵn để hát cho ông anh rể nghe.
+**Người bị thiếu tên.** Bất đẳng thức mang tên một người Pháp, Augustin-Louis Cauchy, và một người Đức, Hermann Schwarz. Nhưng năm 1859, Viktor Bunyakovsky, một người Nga từng học ở Paris, đã in dạng dành cho tích phân. Đó là hai mươi lăm năm trước Schwarz. Trong một số sách, tên ông đứng giữa hai tên kia, còn ở Việt Nam nhiều thế hệ học sinh gọi luôn là bất đẳng thức Bunhiacốpxki, đọc theo tên ông. Cả ba người nói cùng một điều về những loại vector khác nhau: cái bóng không bao giờ dài hơn vật.
 
-::: verse
-| Dọc đường mà kéo, ăn trọn cả mười,
-| chếch đi một chút, rụng rơi mấy phần.
-| Kéo ngang thì có vã mồ hôi trán,
-| xe nằm trong rãnh, bánh chẳng buồn lăn.
-:::
-
-Đài thiên văn là một ngôi nhà tròn màu trắng đội mũ xanh. Một ô cửa sổ trên cao mở ra, và một người cao gầy cầm một cây nến cao gầy nhìn xuống.
-
-"Mấy người là cái ánh sáng ấy à?" bác Henry hỏi. "Tôi đã viết bốn lá thư về mấy người rồi đấy."
-
-"Chúng cháu đi *tìm* cái ánh sáng ấy ạ," Alice nói. "Chúng cháu mang táo lên cho bác."
-
-"Có năm giỏ," bác Henry nói.
-
-"Giỏ thứ sáu xuống đón bác rồi ạ," Oliver nói, "nhưng nó đi nhầm phía."
-
-Bác Henry ngẫm nghĩ về chuyện đó. Rồi bác cầm chùm chìa khóa đi xuống. Không ai được chạm vào kính viễn vọng, và không ai được thở vào kính viễn vọng. Nhưng có hai ô cửa sổ nhỏ, bác nói, một bên trái một bên phải, ở mỗi ô có một chiếc ống đồng gắn bản lề để ngắm hướng. Trước nửa đêm bác chưa cần đến chúng.
-
-Từ trên này, con sông mảnh như một sợi chỉ. Tầm mắt vượt qua hàng bạch dương, vượt qua cả bức tường. Cả khu vườn hiện ra cùng một lúc, rộng hơn họ tưởng nhiều, và tối om.
-
-Rồi ngọn đèn sáng lên bên hàng giậu, rất nhỏ và rất rõ.
-
-Nó không chớp. Nó đi chầm chậm dọc theo hàng giậu, hơi nhấp nhô, như một ngọn đèn vẫn làm khi có người cầm nó trong tay và đang bước đi.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Từ này ở đâu ra? · Công**
-
-Năm 1829, kỹ sư người Pháp Gustave-Gaspard Coriolis cho chữ "công" cái nghĩa mà ngày nay nó có trong vật lý. Đó là phần của lực đi dọc theo con đường, nhân với độ dài con đường. Với thước đo ấy, ta so sánh được việc của một người, một con ngựa và một cỗ máy hơi nước. Ông còn đề nghị một đơn vị, gọi là dynamode, bằng 1.000 ki-lô-gam-mét. Chữ thì ở lại, còn dynamode thì không. Công của bác Ivo lên chiếc xe, từ ba giờ đến sáu giờ, là 0 dynamode.
-
-*Nguồn: "Gaspard-Gustave de Coriolis", MacTutor.*
-:::
-
-::: card
-**Có thật đấy · Con ngựa đi bên con thuyền**
-
-Trước khi có đường sắt, trên các kênh đào, thuyền do ngựa kéo. Một con ngựa kéo được nhẹ nhàng một con thuyền chở đầy nặng 30 tấn. Nhưng ngựa đi trên đường chứ không đi trên nước, nên sợi dây lúc nào cũng kéo thuyền sang bên một ít. Vì thế người ta không buộc dây vào mũi thuyền. Họ buộc vào một cột ngắn lùi về phía sau, nếu không thì thuyền cứ đâm vào bờ mãi. Hãy nhìn góc những cây cầu đá cũ bắc qua kênh. Dây ướt dính đầy cát đã cứa vào đó những rãnh sâu.
-
-*Nguồn: "Horses", Pontcysyllte Aqueduct and Canal World Heritage Site.*
-:::
-
-::: links
-**Truyện sau:** 1.5, *Những con đường gặp nhau trên trời*, nơi hai đường thẳng cắt nhau trên bản đồ mà trượt qua nhau giữa không trung.
-
-**Quay lại:** 1.2, *Hai người khổng lồ kéo dây*. Ở đó mất 586 newton, và chúng cũng đã đi sang bên.
-
-**Bưu thiếp từ ga N2** (Giải tích nhiều biến): *"Oliver thân mến, trên núi của chúng tôi có một con đường mà cháu đi bao nhiêu cũng tính là không. Nó cắt vuông góc với lối dốc nhất, và đi trên đó thì chẳng ai lên cao thêm. Chúng tôi đã đặt mấy chiếc ghế. Edmund & Sons, chi nhánh Miền Núi."*
-
-**Bưu thiếp từ ga P1** (Xác suất): *"Alice thân mến, ở đây chúng tôi có hai đại lượng chẳng dính dáng gì đến nhau. Trên giấy, chúng đứng vuông góc. Nhờ cháu chúc mừng bác Ivo. Edmund & Sons, chi nhánh Vương quốc May Rủi."*
-
-**Trong Math3 Handbook:** A1, mục 1.4, các định nghĩa `def:dot-product`, `def:length`, `def:orthogonal` và `def:angle`, cùng định lý `thm:cauchy-schwarz`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Viktor Yakovlevich Bunyakovsky", MacTutor, Đại học St Andrews.*
