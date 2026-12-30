@@ -7,7 +7,7 @@ Arthur lives over the café in Clock Square, in a kitchen with one lamp, one tab
 
 "Can one make a thing forget its start, here on this table?" asked Alice.
 
-Arthur looked at his coin, and the coin was in favour. He cleared away three saucers, gave the fourth to Oliver to hold, and trimmed the lamp. They stayed until it was light. This page tells you what they did, so that you can do it too.
+Arthur looked at his coin, and the coin was in favour. He put three of the saucers on the table, gave the fourth to Oliver to hold, and trimmed the lamp. They stayed until it was light. This page tells you what they did, so that you can do it too.
 
 ## The laboratory
 
@@ -39,13 +39,13 @@ The matrix $P$ of the three squares answers the first question. Its answers stan
 
 After the eighth round there were twenty beans in each saucer. Oliver wanted to stop there and have it framed. Alice insisted on another round, and then it was $23$, $17$ and $20$.
 
-So the heaps do not freeze at $20$. They stay near it. With sixty beans a heap is usually three or four beans away, and now and then it is nine. With a hundred times as many beans the wobble is about ten times as small, compared with the size of the heap. $P$ knows the share, and it knows nothing about the red bean, which goes on walking to the last.
+So the heaps do not freeze at $20$. They stay near it. With sixty beans a heap is usually three or four beans away, and now and then it is nine. With a hundred times as many beans each heap is a hundred times as large, but it wobbles by only about ten times as many beans. Most of those that stray to one side are balanced by others that stray to the other side. So the shares become steadier and steadier. $P$ knows these shares. Of the red bean it knows nothing, and the red bean goes on walking to the last.
 
 ![Figure 2. The first saucer in twelve rounds. The line is what P expects, the dots are the evening, and the dashed line is at 20.](figs/02-en.svg)
 
 Now try the three things that taught Oliver most. Begin with all beans in the last saucer: after six rounds nobody can tell. Let every bean go on, whichever side is up: the sixty run round in one heap and never forget. And if your beans fall more often on one side than on the other, do not throw them away. As long as all of them do it in the same way, and sometimes stay and sometimes go, the end is still twenty, twenty and twenty.
 
-Then give the three saucers three different rules. Arthur's favourite question was this one. *Fountain Square, the middle one, is to have half of all the beans in the long run. What must its coin be like?* Guess first, and then move the coins.
+Then give the three saucers three different rules. Arthur's favourite question was this one. *Fountain Square, the middle one, is to have half of all the beans in the long run. What must its coin be like?* Guess first. If you read this on a screen, press the coins until the red line is reached. If you read it on paper, the lines under the picture tell you how to calculate it.
 
 ::: {.play #three-squares}
 ![Figure 3. The three squares in a ring. Each has a coin of its own, and the red line stands at one half.](figs/03-en.svg)
@@ -66,9 +66,9 @@ You need a pencil and squared paper. Five houses stand in a row, and a pipe join
 | 4 | 54.2 | 32.3 | 11.2 | 2.1 | 0.2 |
 | 20 | 27.4 | 24.5 | 19.9 | 15.4 | 12.7 |
 
-The sum is $100$ in each row, and in the end every house has $20$. House 5 feels nothing for three rounds. That is no fault. In one round heat goes through one pipe, and there are four pipes between the stove and the last bed.
+The sum is $100$ in each row, up to the rounding, and in the end every house has $20$. House 5 feels nothing for three rounds. That is no fault. In one round heat goes through one pipe, and there are four pipes between the stove and the last bed.
 
-![Figure 4. The five houses after 0, 4 and 20 rounds. The dashed line is at 20 degrees. The dotted pipe is not there yet.](figs/04-en.svg)
+![Figure 4. The five houses after 0, 4 and 20 rounds. The dashed line is at 20 degrees.](figs/04-en.svg)
 
 It takes $54$ rounds until no two houses differ by a degree. The street has money for one more pipe. Where should it go? Oliver wanted it to run from house 1 to house 3, because the heat is in house 1. Work it out before you look.
 
@@ -80,16 +80,16 @@ It takes $54$ rounds until no two houses differ by a degree. The street has mone
 | 1 to 4 | 0.83 | 20 |
 | 1 to 5 | 1.38 | 14 |
 
-The best pipe joins the two houses that were farthest apart. It turns the street into a ring, and then no house is more than two pipes away from any other. A large $\lambda_2$ says the same without counting a single round. (A machine calculated these numbers. The tale of the bridges tells what they mean.) (The pipes from 2 to 5 and from 3 to 5 are the mirror images of 1 to 4 and 1 to 3, with the same $\lambda_2$. They need a few rounds more, because the heat starts in house 1.)
+In this street the best pipe joins the two houses that are farthest apart. It turns the street into a ring, and then no house is more than two pipes away from any other. (On another map one must calculate again.) The number $\lambda_2$ comes from the tale of the bridges, and a computer calculated it here. In this table a larger $\lambda_2$ always goes with fewer rounds. But it is a guide and no clock: the pipe from 2 to 5 is the mirror image of 1 to 4 and has the same $\lambda_2$, and yet it needs $26$ rounds, because the heat starts in house 1.
 
 ### Third experiment: the spoon and the two numbers
 
 Hang a spoon on a string as long as your forearm, and push it. Count two things: how many times it swings to and fro in ten seconds, and after how many swings it goes only half as far. Then tie a postcard to the spoon, so that it must push the air aside, and count again. It dies much sooner, but in ten seconds it swings nearly as often as before.
 
-So a swing has two numbers that do not have much to do with each other. In $\lambda=a\pm bi$ they are written side by side. The place of the spoon is $e^{at}\cos bt$, where $a$ says how it dies and $b$ how fast it swings. (For the path in the plane, a second number $e^{at}\sin bt$ goes along with it.) In the machine below you can move them one at a time. *Make a lamp that swings to and fro at least three times in the first ten seconds, and after these ten seconds has no more than one twentieth of its swing left.* Which of the two sliders will you need for the second half of the wish?
+So a swing has two numbers that do not have much to do with each other. In $\lambda=a\pm bi$ they are written side by side. The place of the spoon is $e^{at}\cos bt$, where $a$ says how it dies and $b$ how fast it swings. In the last tale $e^{\lambda t}$ was a point that runs round in a plane. The place of the spoon is its first coordinate, and the second one is its partner, $e^{at}\sin bt$. On a screen you can move $a$ and $b$ one at a time in the machine below. On paper you take squared paper and the lines under the picture. *Make a lamp that swings to and fro at least three times in the first ten seconds, and after these ten seconds has no more than one twentieth of its swing left.* Which of the two numbers must you change for the second half of the wish?
 
 ::: {.play #pushed-lamp}
-![Figure 5. A lamp with a = −0.15 and b = 1.5. On the left its place in time, on the right its path in the plane. The grey band is one twentieth.](figs/05-en.svg)
+![Figure 5. A lamp with a = −0.15 and b = 1.5. On the left its place in time, on the right the path of the point in the plane. After ten seconds the curve should stay inside the grey band, which is one twentieth wide on each side.](figs/05-en.svg)
 
 On paper: three swings in ten seconds need $10b\ge3\cdot2\pi$, so $b$ must be at least $1.89$. One twentieth needs $e^{10a}\le\frac1{20}$, so $a$ must be at most $-0.30$. (The lamp in the picture makes $2.4$ swings and keeps $22$ per cent, so it misses both.) The number $b$ does not appear in the second line. And with an $a$ greater than $0$, however small, no $b$ in the world will save you.
 :::
@@ -107,7 +107,19 @@ On paper: three swings in ten seconds need $10b\ge3\cdot2\pi$, so $b$ must be at
 9. The machine that takes Clara's tea to minute five is $\begin{pmatrix}0.612&0.388\\0.388&0.612\end{pmatrix}$. Arthur says that it could be one of his. Is he right? What is its steady state?
 
 ::: {.answers}
-**Answers.** 1. Each column adds up to $1$, so after sun there is rain with $0.3$, and after rain there is sun with $0.4$. At rest the two streams are equal: $0.3$ of the sun is $0.4$ of the rain. So the shares are $\frac47$ and $\frac37$, four days of sun in a week. 2. Both end at $60$. It takes just as long, because the gap is $60$ degrees both times, and only the gap has to die. 3. The steady state is $\frac14$ in each corner. But from one corner the beetle is always at an even corner after an even number of minutes, and at an odd one after an odd number. So the chances jump to and fro and do not settle. If it sometimes rests, this order is broken, and each start goes to $\frac14$ in each corner. 4. Give Cleo $2$. She hands $1$ to Ada and $1$ to Ben. Ada hands her $1$ to Ben, so he has $2$, and he hands it to Cleo. That fits. The shares are $\frac15,\frac25,\frac25$: Ben and Cleo are equally famous, although Ben was named twice and Cleo once. 5. Five eigenvalues mean five islands, and three zeros mean three parts. The sum is $4$, and it counts each bridge at both of its ends, so there are two bridges. The map is two pairs of islands, each with a bridge, and one island alone. 6. For a speed $-2$ and $-0.5$, because they are negative. For a step $-0.5$ and $0.5$, because their size is less than $1$. 7. It is at $(e^{-2},e^{-5})\approx(0.135,\,0.007)$. The second part has nearly gone, so the leaf comes home along the line of $(1,0)$. The slower part shows the way at the end. 8. $e^{tA}=I+0+0+\cdots=I$. The hand stays where it is, whatever the time. Zero would throw each hand into the middle of the dial. 9. He is right. No number is negative and each column adds up to $1$, so it is a stochastic matrix with no zeros. Its steady state is $(\frac12,\frac12)$: in the long run half of the heat is in each vessel. *The coins for Fountain Square.* The two ways are $0,\frac12,0$ with the heaps $1:2:1$, and $\frac12,\frac34,\frac12$ with the heaps $2:4:2$.
+**Answers.**
+
+1. Each column adds up to $1$, so after sun there is rain with $0.3$, and after rain there is sun with $0.4$. At rest the two streams are equal: $0.3$ of the sun is $0.4$ of the rain. So the shares are $\frac47$ and $\frac37$, four days of sun in a week.
+2. Both end at $60$. It takes just as long, because the gap is $60$ degrees both times, and only the gap has to die.
+3. The steady state is $\frac14$ in each corner. But from one corner the beetle is always at an even corner after an even number of minutes, and at an odd one after an odd number. So the chances jump to and fro and do not settle. If it sometimes rests, this order is broken, and each start goes to $\frac14$ in each corner.
+4. Give Cleo $2$. She hands $1$ to Ada and $1$ to Ben. Ada hands her $1$ to Ben, so he has $2$, and he hands it to Cleo. That fits. The shares are $\frac15,\frac25,\frac25$: Ben and Cleo are equally famous, although Ben was named twice and Cleo once.
+5. Five eigenvalues mean five islands, and three zeros mean three parts. The sum is $4$, and it counts each bridge at both of its ends, so there are two bridges. The map is two pairs of islands, each with a bridge, and one island alone.
+6. For a speed $-2$ and $-0.5$, because they are negative. For a step $-0.5$ and $0.5$, because their size is less than $1$.
+7. It is at $(e^{-2},e^{-5})\approx(0.135,\,0.007)$. The second part has nearly gone, so the leaf comes home along the line of $(1,0)$. The slower part shows the way at the end.
+8. $e^{tA}=I+0+0+\cdots=I$. The hand stays where it is, whatever the time. Zero would throw each hand into the middle of the dial.
+9. He is right. No number is negative and each column adds up to $1$, so it is a stochastic matrix with no zeros. Its steady state is $(\frac12,\frac12)$: in the long run half of the heat is in each vessel.
+
+*The coins for Fountain Square.* The two ways are $0,\frac12,0$ with the heaps $1:2:1$, and $\frac12,\frac34,\frac12$ with the heaps $2:4:2$.
 :::
 
 ## The notebook of the chapter
@@ -152,7 +164,7 @@ On the next afternoon Professor Abel took Alice and Oliver up the hill behind th
 
 Oliver wanted a very long rope. Alice was looking at the grass, where the shadow of the tower lay, quite flat and easy to walk along. She pushed a stick upright into the ground and looked at the shadow of the stick.
 
-The professor took a small square of brass out of his pocket, the kind that carpenters use, and held it into the corner between the stick and the ground. It fitted. This corner, he said, was all that they would need for the next seven days, and it could be used in places where nobody had ever put up a stick.
+The professor took a small square of brass out of his pocket, the kind that carpenters use, and held it into the corner between the stick and the ground. It fitted. This corner, he said, would keep them busy for a whole week, and it could be used in places where nobody had ever put up a stick.
 
 ![Figure 6. The tower, the stick, and two shadows. The small square marks the right angle.](figs/06-en.svg)
 

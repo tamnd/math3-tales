@@ -2,7 +2,7 @@
 from math import cos, exp, sin
 
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
-from sums import BEANS, CLOSER, LAMP, evening, expected, houses
+from sums import BEANS, LAMP, evening, expected, houses
 
 GREEN, RED, BEAN = '#398d76', '#c8372d', '#fffdf5'
 SQUARES = (BLUE, ORANGE, GREEN)
@@ -10,7 +10,7 @@ TEXT = {
     'en': dict(
         rounds=['at the start', 'after 1 round', 'after 3 rounds', 'after 8 rounds'], saucer='saucer', beans='beans', round='round', expects='what P expects',
         real='one evening', squares=['Clock', 'Fountain', 'Book'], coins=['stays: ½', 'stays: ½', 'stays: ½'], half='one half', house='house',
-        heat=['at the start', 'after 4 rounds', 'after 20 rounds'], degrees='degrees', pipe='the new pipe?',
+        heat=['at the start', 'after 4 rounds', 'after 20 rounds'],
         place='place', seconds='seconds', cosine='place', partner='the partner number', a='a = −0.15', b='b = 1.5', band='1/20',
         tower='tower', stick='stick', shadow='shadow',
         titles=['Four rows with three saucers. At first sixty beans lie in the first saucer, after eight rounds there are twenty in each. One bean is red',
@@ -22,7 +22,7 @@ TEXT = {
     'vi': dict(
         rounds=['lúc đầu', 'sau 1 lượt', 'sau 3 lượt', 'sau 8 lượt'], saucer='đĩa', beans='số hạt', round='lượt', expects='P dự đoán',
         real='một buổi tối', squares=['Đồng Hồ', 'Đài Phun Nước', 'Sách'], coins=['ở lại: ½', 'ở lại: ½', 'ở lại: ½'], half='một nửa', house='nhà',
-        heat=['lúc đầu', 'sau 4 lượt', 'sau 20 lượt'], degrees='độ', pipe='ống mới?',
+        heat=['lúc đầu', 'sau 4 lượt', 'sau 20 lượt'],
         place='vị trí', seconds='giây', cosine='vị trí', partner='số đi kèm', a='a = −0,15', b='b = 1,5', band='1/20',
         tower='tháp', stick='gậy', shadow='bóng',
         titles=['Bốn hàng, mỗi hàng ba chiếc đĩa. Lúc đầu sáu mươi hạt nằm cả ở đĩa thứ nhất, sau tám lượt mỗi đĩa hai mươi hạt. Một hạt màu đỏ',
@@ -119,9 +119,9 @@ def boxes(t, num):
 
 
 def street(t, num):
-    s, days = Sheet(700, 560), houses(20)
+    s, days = Sheet(700, 516), houses(20)
     for r, k in enumerate((0, 4, 20)):
-        y, x0, w, h = 190 + 165 * r, 170, 104, 1.1
+        y, x0, w, h = 146 + 165 * r, 170, 104, 1.1
         s.text(20, y - 40, t['heat'][r], at='start', size=16, bold=True)
         for a in range(4):
             s.line(x0 + a * w + 66, y - 8, x0 + (a + 1) * w, y - 8, INK, 4)
@@ -134,11 +134,8 @@ def street(t, num):
             s.text(x + 33, y - 88 if v < 60 else y - 60, num(v, 1), size=16, bold=True)
         s.line(x0 - 14, y - 20 * h, x0 + 5 * w - 24, y - 20 * h, BLUE, 2, '6 5')
         s.text(x0 - 18, y - 20 * h + 5, 20, BLUE, 'end', 14)
-    a, b = (170 + 33 + 104 * k for k in CLOSER)
-    s.path(f'M{a} {190 - 134}C{a} 18 {b} 18 {b} {190 - 134}', stroke=GREY, width=3.5, extra='stroke-dasharray="2 8" stroke-linecap="round"')
-    s.text((a + b) / 2, 18, t['pipe'], GREY, size=15)
     for i in range(5):
-        s.text(170 + 104 * i + 33, 544, f"{t['house']} {i + 1}", size=15)
+        s.text(170 + 104 * i + 33, 500, f"{t['house']} {i + 1}", size=15)
     return s
 
 
