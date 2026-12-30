@@ -7,7 +7,7 @@ WOOL = '#7d9cb5'
 TEXT = {
     'en': dict(
         door='door', shoes='rule: the left one', socks='no rule', card='sold out', bare='bare feet', ok='allowed at door 1', two='allowed at door 2',
-        choice='one address, one choice', only='the card alone', all='leaves out three presents', open='open', closed='closed',
+        choice='one address, one choice', only='the card alone', all='leaves out the card and three presents', open='open', closed='closed',
         dash='doors 1, 3, 7 by hand, then the card', solid='a present at every door', axis=['door 1', 'door 2'],
         bill=[('The axiom of choice', 'all compact rooms'), ('The ultrafilter lemma', 'compact Hausdorff rooms'), ('Nothing', 'finitely many compact rooms')], price='price', goods='what one can pack',
         weaker='costs less',
@@ -16,14 +16,14 @@ TEXT = {
         titles=['A row of parcels with shoes, in each the left shoe marked. Below it a row of parcels with two equal socks and question marks',
                 'Six parcels with different numbers of presents. A line goes through one present of each parcel',
                 'A square. Two upright strips and one level strip cover it except for a small part, and a point stands there',
-                'A parcel with the card and a row of presents. One dashed patch holds only the card, the other holds all but three presents',
+                'A parcel with the card and a row of presents. One dashed patch holds only the card, the other holds all presents but three',
                 'Eight parcels with two socks and a card each. A dashed line takes socks at doors 1, 3 and 7 and cards elsewhere, a solid line takes a sock everywhere',
                 'Three prices on the left and what one can pack for them on the right, with arrows in both directions',
                 'Six steps from the shoes to the bill']),
     'vi': dict(
         door='cửa', shoes='quy tắc: chiếc bên trái', socks='không có quy tắc', card='hết hàng', bare='chân trần', ok='cửa 1 cho phép', two='cửa 2 cho phép',
-        choice='một địa chỉ, một lần chọn', only='riêng tấm thẻ', all='bỏ ra ngoài ba món quà', open='mở', closed='đóng',
-        dash='cửa 1, 3, 7 chọn tay, còn lại lấy thẻ', solid='cửa nào cũng có quà', axis=['cửa 1', 'cửa 2'],
+        choice='một địa chỉ, một lần chọn', only='riêng tấm thẻ', all='bỏ ra ngoài tấm thẻ và ba món quà', open='mở', closed='đóng',
+        dash='cửa 1, 3, 7 chọn bằng tay, còn lại lấy thẻ', solid='cửa nào cũng có quà', axis=['cửa 1', 'cửa 2'],
         bill=[('Tiên đề chọn', 'mọi phòng compact'), ('Bổ đề siêu lọc', 'phòng compact Hausdorff'), ('Không mất gì', 'hữu hạn phòng compact')], price='giá', goods='xếp được những gì',
         weaker='rẻ hơn',
         road=[('Giày', 'một quy tắc cho mọi cửa'), ('Tất', 'không ai có quy tắc'), ('Tiên đề', 'có người ở nhà'),
@@ -31,7 +31,7 @@ TEXT = {
         titles=['Một dãy gói đựng giày, gói nào chiếc bên trái cũng được đánh dấu. Bên dưới là một dãy gói đựng hai chiếc tất giống hệt nhau với dấu hỏi',
                 'Sáu gói có số món quà khác nhau. Một đường đi qua mỗi gói đúng một món',
                 'Một hình vuông. Hai dải đứng và một dải ngang phủ gần hết, còn hở một phần nhỏ, ở đó có một điểm',
-                'Một gói có tấm thẻ và một dãy quà. Một mảnh nét đứt chỉ chứa tấm thẻ, mảnh kia chứa tất cả trừ ba món quà',
+                'Một gói có tấm thẻ và một dãy quà. Một mảnh nét đứt chỉ chứa tấm thẻ, mảnh kia chứa mọi món quà trừ ba món',
                 'Tám gói, mỗi gói hai chiếc tất và một tấm thẻ. Đường nét đứt lấy tất ở cửa 1, 3, 7 và lấy thẻ ở các cửa khác, đường liền lấy tất ở mọi cửa',
                 'Ba mức giá ở bên trái và những gì xếp được với giá ấy ở bên phải, nối bằng mũi tên hai chiều',
                 'Sáu bước từ đôi giày đến tờ hóa đơn']),
@@ -117,7 +117,9 @@ def strips(t):
     s.text(at(.5), y0 + a + 44, t['axis'][0], bold=True)
     for v, words in ((0, '0'), (float(LOW), None), (float(HIGH), None), (1, '1')):
         s.text(at(v), y0 + a + 21, words or (f'{v:.1f}' if t['door'] == 'door' else f'{v:.1f}'.replace('.', ',')), size=15)
-    s.text(x0 - 14, y0 + a / 2, t['axis'][1], at='end', bold=True)
+    for v, words in ((0, '0'), (.55, None), (1, '1')):
+        s.text(x0 - 10, y0 + a * (1 - v) + 5, words or (f'{v}' if t['door'] == 'door' else f'{v}'.replace('.', ',')), at='end', size=15)
+    s.text(x0 - 14, y0 + a * .76, t['axis'][1], at='end', bold=True)
     return s
 
 
@@ -166,8 +168,10 @@ def kelley(t):
             s.dot(x, y[j], BLUE, 6)
     for x, j in zip(xs, solid, strict=True):
         s.dot(x + 12, y[j], ORANGE, 7)
-    for x in xs:
-        card(s, x, y[2], t['card'], 66, 28, False)
+    for x, j in zip(xs, dash, strict=True):
+        card(s, x, y[2], t['card'], 66, 28, j == 2)
+        if j == 2:
+            s.rect(x - 34, y[2] - 15, 68, 30, 'none', BLUE, 4, r=4)
     more(s, 628, 128)
     s.line(60, 288, 112, 288, BLUE, 3, '7 6')
     s.text(126, 294, t['dash'], at='start', size=16)

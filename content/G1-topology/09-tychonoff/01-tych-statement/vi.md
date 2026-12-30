@@ -3,7 +3,7 @@ title: Địa chỉ viết mãi không xong
 form: 2
 ---
 
-Bà cụ ngồi viết địa chỉ của mình từ hôm thứ hai, đến thứ năm vẫn chưa tới chỗ dán tem. Mà bà chỉ muốn đặt mua một đôi dép đi trong nhà.
+Bà cụ ngồi viết địa chỉ của mình từ hôm thứ Hai, đến thứ Năm vẫn chưa tới chỗ dán tem. Mà bà chỉ muốn đặt mua một đôi dép đi trong nhà.
 
 Bà sống trong tòa cung điện giữa thung lũng tuyết, ở miền bắc Topolia. Cung điện có một hành lang, dọc hành lang là một dãy cửa gỗ sồi: 1, 2, 3, cứ thế mãi, không có cửa cuối cùng. Người trong cung điện cũng không ở như người thường, kẻ phòng này người phòng kia. Ai cũng có một chỗ trong mọi căn phòng, và lúc nào cũng đang ở nhà trong tất cả các phòng ấy.
 
@@ -21,15 +21,17 @@ Vậy địa chỉ của bà là $x=(\frac12,\text{ba giờ},\text{giường},\t
 
 Gom hết mọi địa chỉ có thể có, ta được **tích** của các căn phòng. Nếu gọi $X_i$ là căn phòng sau cửa $i$ thì tích được viết là $\prod_i X_i$. Mỗi địa chỉ lấy ở mỗi phòng $X_i$ đúng một chỗ $x_i$. (Cửa cũng chẳng cần đánh số. Có những cung điện mà mỗi điểm của một đường thẳng ứng với một cánh cửa, không hành lang nào dài cho đủ. Những điều kể dưới đây vẫn đúng cho cả những cung điện ấy.)
 
-Ông Bernard, người thủ thư già của Topolia, đứng giữa sảnh với chiếc vali da. Cư dân cung điện muốn ra biển ở cho hết mùa đông. Họ không thấy có lý do gì phải bỏ nhà lại, nên đã mời ông đến.
+Ông Bernard, người thủ thư già của Topolia, đứng giữa sảnh với chiếc vali da. Đi cùng ông có Oliver, cậu bé luôn muốn luật lệ phải thật chính xác, và Alice, cô bé hay đi tìm xem luật hỏng ở chỗ nào. Cư dân cung điện muốn ra biển ở cho hết mùa đông. Họ không thấy có lý do gì phải bỏ nhà lại, nên đã mời ông đến.
 
-Vali của ông Bernard chỉ chứa được những thế giới **compact**. Đó là những thế giới mà hễ đem thảm mở phủ kín, dù dùng bao nhiêu tấm, thì chỉ cần giữ lại một số hữu hạn tấm trong đó là vẫn kín. Ông đã thử từng căn phòng, và phòng nào cũng compact. Để riêng ra thì phòng nào cũng vào vali được. Nhưng cung điện đâu phải một dãy phòng. Cung điện là tập hợp mọi địa chỉ. Tập hợp ấy có vào được vali không?
+Vali của ông Bernard chỉ chứa được những thế giới **compact**. Đó là những thế giới mà hễ đem thảm mở phủ kín, dù dùng bao nhiêu tấm, thì chỉ cần giữ lại một số hữu hạn tấm trong đó là vẫn kín. Không phải phòng nào cũng qua được phép thử này. Bạn hãy lấy một sợi dây bị mất đầu $0$. Một tấm thảm phủ hết phần dây trên $\frac12$, tấm sau phủ hết phần trên $\frac13$, tấm sau nữa phủ hết phần trên $\frac14$, cứ thế mãi. Tất cả gộp lại thì kín dây, nhưng giữ lại hữu hạn tấm thì bao giờ cũng hở một mẩu ở cạnh cái đầu đã mất.
+
+Ở cung điện này thì ông Bernard đã thử từng phòng, và phòng nào cũng compact, để riêng ra thì phòng nào cũng vào vali được. Nhưng thứ phải xếp vào vali là tập hợp mọi địa chỉ kia. Tập hợp ấy có vào được không?
 
 ## Bác đưa thư bị cóng tay
 
 Muốn trải thảm thì trước hết phải biết trong cung điện, tập nào là tập mở. Cung điện có hẳn một điều luật về chuyện này, và điều luật ấy bắt nguồn từ bác đưa thư.
 
-Trong một căn phòng thì dễ thôi. Tập mở là một vùng mà ai ở trong cũng còn chút chỗ trống ở mọi phía, chẳng hạn đoạn dây từ $0{,}4$ đến $0{,}6$ bỏ đi hai mép. Cái giường sau cửa 3, đứng riêng một mình, cũng là một tập mở, vì sát cạnh giường chẳng có gì.
+Trong một căn phòng thì dễ thôi. Một tập là mở nếu quanh mỗi chỗ của tập ấy, mọi thứ ở đủ gần cũng thuộc tập ấy, chẳng hạn đoạn dây từ $0{,}4$ đến $0{,}6$ bỏ đi hai mép. Phần dây dưới $\frac12$ cũng mở, dù có chứa đầu $0$, vì phía bên kia đầu dây chẳng còn dây nữa. Cái giường sau cửa 3, đứng riêng một mình, cũng là một tập mở, vì sát cạnh giường chẳng có gì.
 
 Nhưng những ai mới là hàng xóm của bà cụ? Bác đưa thư đọc được ba dòng địa chỉ, có khi ba mươi dòng, ai cho thêm tiền thì bác đọc cả nghìn dòng. Rồi tay bác cóng lại, và bác xỏ găng vào. Thế nên một khu trong cung điện trông như thế này: *ở cửa 1 thì nằm giữa $0{,}4$ và $0{,}6$, ở cửa 3 thì trên giường, ở cửa 7 thì trên nửa trên của quả bóng trong đó, còn ở mọi cửa khác thì đâu cũng được.*
 
@@ -49,7 +51,7 @@ Oliver bảo thế này thì khu gì, thế này là nửa tòa cung điện r�
 | "Còn bao nhiêu cửa, xin mời
 | Ở đâu tùy thích, tôi thôi từ đây."
 | Nói xong, xỏ lại găng tay,
-| Bác về uống một ấm đầy trà sen.
+| Bác về nhấp chén trà ngay bên lò.
 :::
 
 ## Năm tấm thảm, hay bao nhiêu cũng thiếu
@@ -60,7 +62,7 @@ Giờ thì trải thảm. Đứng trên tấm thảm 1 là những cư dân có 
 
 Chỉ còn đúng một người đứng chân trần. Đó là ông cư dân mà đèn trong phòng nào cũng tắt, $0000\dots$ Ta cứ gọi ông là người ngủ. Người ngủ cần thêm một tấm thảm, và đến đây hai bản thiết kế rẽ sang hai ngả.
 
-Theo luật của bác đưa thư, tấm thảm dành cho người ngủ phải chứa trọn một khu quanh ông, chẳng hạn: *đèn ở các cửa 1 đến 4 đều tắt, còn ở mọi cửa khác thế nào cũng được.* Nhưng thế thì ông đâu có đứng một mình. Ai có ngọn đèn sáng đầu tiên ở sau cửa 4 cũng đứng cả trên đó. Vậy là tấm thảm 5 cất được vào tủ, tấm 6 cũng thế, tấm 7 cũng thế, và mọi tấm sau nữa.
+Theo luật của bác đưa thư, tấm thảm dành cho người ngủ phải chứa trọn một khu quanh ông, chẳng hạn: *đèn ở các cửa 1 đến 4 đều tắt, còn ở mọi cửa khác thế nào cũng được.* Nhưng thế thì ông đâu có đứng một mình. Ai có ngọn đèn sáng đầu tiên từ cửa 5 trở đi cũng đứng cả trên đó. Vậy là tấm thảm 5 cất được vào tủ, tấm 6 cũng thế, tấm 7 cũng thế, và mọi tấm sau nữa.
 
 | Thảm | Ai đứng trên đó | Ví dụ |
 |---|---|---|
@@ -74,47 +76,47 @@ Còn lại năm tấm, và năm tấm phủ kín mọi người. Nếu bác đư
 
 ![Hình 3. Bản thiết kế của bác đưa thư. Thảm của người ngủ chứa luôn mọi người có bốn ngọn đèn đầu đều tắt, nên từ tấm số 5 trở đi không cần nữa.](figs/03-vi.svg)
 
-Theo luật của Oliver thì được phép nói: *cửa 1 tắt, cửa 2 tắt, cửa 3 tắt, và mọi cửa khác đều tắt.* Đó là một khu hẳn hoi, và trong khu ấy chỉ có mỗi người ngủ. Bây giờ bạn thử bỏ tấm thảm 100 đi. Những ai có ngọn đèn sáng đầu tiên ở cửa 100 lập tức phải đứng trên sàn lạnh, vì không tấm nào khác có họ. Bỏ tấm nào cũng vậy. Không tấm nào thừa, thành ra phải cần đến vô hạn tấm.
+Theo luật của Oliver thì được phép nói: *cửa 1 tắt, cửa 2 tắt, cửa 3 tắt, và mọi cửa khác đều tắt.* Đó là một khu hẳn hoi, và trong khu ấy chỉ có mỗi người ngủ. Bây giờ bạn thử bỏ tấm thảm 100 đi. Những ai có ngọn đèn sáng đầu tiên ở cửa 100 lập tức phải đứng trên sàn lạnh, vì không tấm nào khác có họ. Bỏ tấm nào cũng vậy. Không tấm nào thừa, thành ra cần đến vô hạn tấm.
 
 ![Hình 4. Bản thiết kế của Oliver. Người ngủ có một tấm thảm riêng, và mọi tấm khác đều phải giữ lại.](figs/04-vi.svg)
 
-Thế là cung điện thứ hai không vào được vali, dù phòng nào của cung điện ấy cũng vào được. Còn với cung điện thứ nhất, ta mới thử có một cách phủ, trong khi compact nghĩa là *mọi* cách phủ đều phải qua được. Quả là đều qua được. Đó là **định lý Tychonoff**: tích của các căn phòng compact, với tô pô tích, là compact, dù chỉ có hai cánh cửa hay có vô hạn cánh cửa. Vì sao không cách phủ nào làm khó được cung điện thì phải kể thành một truyện riêng, truyện ngay sau đây.
+Thế là cung điện thứ hai không vào được vali, dù phòng nào của cung điện ấy cũng vào được. Còn với cung điện thứ nhất, ta mới thử có một cách phủ, trong khi compact nghĩa là *mọi* cách phủ đều phải qua được. Và đúng là cách phủ nào cũng qua được. Đó là **định lý Tychonoff**: tích của các căn phòng compact, với tô pô tích, là compact, dù chỉ có hai cánh cửa hay có vô hạn cánh cửa. Vì sao không cách phủ nào làm khó được cung điện thì phải kể thành một truyện riêng, truyện ngay sau đây.
 
 ## Luật chính xác quá thì hỏng việc
 
 Kể cũng lạ, luật thô hơn lại là luật tốt hơn. Nhưng thêm một tập mở là thêm một tấm thảm có thể đem ra trải, tức là thêm một cơ hội để rơi vào cảnh cần vô hạn tấm. Tô pô tích có vừa đủ tập mở để nhìn được vào từng căn phòng, không thừa.
 
-Còn một lý do thứ hai. Bạn hãy hình dung một người đi dạo trong tòa cung điện mà sau cửa nào cũng có một sợi dây. Vào thời điểm $t$, người ấy đứng ở vạch $t$ sau tất cả các cửa cùng một lúc: $(t,t,t,\dots)$. Nhìn trong từng phòng thì đó là một cuộc đi bộ êm ả từ $0$ đến $1$, không hề nhảy cóc. Theo luật của bác đưa thư, cả cuộc đi trong cung điện cũng không có cú nhảy nào, vì mỗi khu chỉ hỏi đến hữu hạn phòng, mà trong từng phòng ấy thì không có cú nhảy nào.
+Còn một lý do thứ hai. Bạn hãy hình dung một người đi dạo trong tòa cung điện mà sau cửa nào cũng có một sợi dây. Vào thời điểm $t$, người ấy đứng ở vạch $t$ sau tất cả các cửa cùng một lúc: $(t,t,t,\dots)$. Nhìn trong từng phòng thì đó là một cuộc đi bộ êm ả từ $0$ đến $1$, không hề nhảy cóc. Theo luật của bác đưa thư, cả cuộc đi trong cung điện cũng không có cú nhảy nào, vì mỗi khu chỉ hỏi đến hữu hạn phòng, mà trong từng phòng ấy người đi dạo vẫn bước êm.
 
-Theo luật của Oliver, hãy lấy khu này: *ở cửa $n$ thì phải dưới $\frac1n$, với mọi $n$.* Lúc $t=0$ người đi dạo ở trong khu. Lúc $t=0{,}3$ thì đã ra ngoài, vì $0{,}3$ không dưới $\frac14$, và cửa 4 lắc đầu. Lúc $t=0{,}01$ thì cửa 100 lắc đầu. Thời gian ngắn đến đâu cũng có một cánh cửa nào đó lắc đầu. Vậy là người ấy rời khỏi vùng quanh điểm xuất phát mà không hề có bước đầu tiên. Đó là một vết rách, dù trong từng phòng chẳng có gì rách cả.
+Theo luật của Oliver, hãy lấy khu này: *ở cửa $n$ thì phải dưới $\frac1n$, với mọi $n$.* Lúc $t=0$ người đi dạo ở trong khu. Lúc $t=0{,}3$ thì đã ra ngoài, vì $0{,}3$ không dưới $\frac14$, và cửa 4 lắc đầu. Lúc $t=0{,}01$ thì cửa 100 lắc đầu. Thời điểm $t$ sát lúc đầu đến mấy thì vẫn có những cửa $n$ xa đến mức $\frac1n$ không vượt quá $t$, và những cửa ấy lắc đầu. Vậy không ai chỉ ra được dù chỉ một thời điểm sau lúc xuất phát mà người ấy còn ở trong vùng quanh điểm xuất phát. Đó là một vết rách, dù trong từng phòng chẳng có gì rách cả.
 
 ![Hình 5. Lúc t = 0,3 người đi dạo đứng ở vạch 0,3 sau mỗi cánh cửa. Khu này mỗi cửa một hẹp dần, và từ cửa 4 trở đi thì người ấy ở ngoài.](figs/05-vi.svg)
 
-| | Bản của bác đưa thư | Bản của Oliver |
+| | Bản thiết kế của bác đưa thư | Bản thiết kế của Oliver |
 |---|---|---|
 | Tên | tô pô tích | tô pô hộp |
 | Một khu được nêu tập mở sau | hữu hạn cánh cửa | bao nhiêu cánh cửa tùy ý |
 | Cuộc đi không nhảy cóc trong từng phòng | cũng không nhảy cóc trong cung điện | có khi bị rách |
 | Phòng nào cũng compact | thì cung điện compact | cung điện vẫn có thể không compact |
-| Nếu cung điện chỉ có hữu hạn cửa | hai bản như nhau | hai bản như nhau |
+| Nếu cung điện chỉ có hữu hạn cửa | giống hệt bản kia | giống hệt bản kia |
 
-Còn một cái bẫy, và cô bé Alice đã sa vào. Cô chọn cung điện mà sau cửa nào cũng có một sợi dây, rồi gom những cư dân tránh xa cả hai đầu dây ở mọi phòng. Tập này có mở không? Trong từng phòng thì có. Nhưng thử hỏi bác đưa thư xem. Bác đọc địa chỉ đến một dòng nào đó, và ở cánh cửa kế tiếp, khu của bác cho đứng đâu cũng được, kể cả ở đầu $0$. Vậy không khu nào nằm lọt trong tập của Alice, và theo luật của bác thì tập ấy không mở. Theo luật của Oliver thì mở.
+Còn một cái bẫy, và Alice đã sa vào. Cô chọn cung điện mà sau cửa nào cũng có một sợi dây, rồi gom những cư dân tránh xa cả hai đầu dây ở mọi phòng. Tập này có mở không? Trong từng phòng thì có. Nhưng thử hỏi bác đưa thư xem. Bác đọc địa chỉ đến một dòng nào đó, và ở cánh cửa kế tiếp, khu của bác cho đứng đâu cũng được, kể cả ở đầu $0$. Vậy không khu nào nằm lọt trong tập của Alice, và theo luật của bác thì tập ấy không mở. Theo luật của Oliver thì mở.
 
 ## Vì sao không thể xếp từng phòng một
 
-Oliver đề nghị xếp cung điện vào vali dần dần. Hai phòng compact thì có tích compact, như Chương 5 đã cho thấy: phía trên mỗi chỗ của phòng thứ nhất, hữu hạn tấm thảm phủ được cả một cái ống, và hữu hạn cái ống phủ kín phòng thứ nhất. Vậy cứ gộp phòng 1 với phòng 2 coi như một phòng. Rồi thêm phòng 3, thêm phòng 4, cứ thế mà làm.
+Oliver đề nghị xếp cung điện vào vali dần dần. Hai phòng compact thì có tích compact, Chương 5 đã cho thấy điều ấy nhờ những cái ống. Một cái ống gồm mọi địa chỉ có mục ở cửa 1 nằm gần một chỗ đã chọn. Hữu hạn tấm thảm phủ kín được một cái ống như thế, và hữu hạn cái ống là đủ cho cả phòng thứ nhất. Vậy cứ gộp phòng 1 với phòng 2 coi như một phòng. Rồi thêm phòng 3, thêm phòng 4, cứ thế mà làm.
 
-Cách ấy hoàn toàn đúng, và cho ta định lý với một nghìn cửa, với một triệu cửa. Nhưng chẳng có bước nào mà đến đó ta xếp xong vô hạn phòng. Còn nếu làm từ đầu kia, coi cung điện là phòng 1 cộng với phần còn lại, thì phần còn lại là một hành lang bắt đầu từ cửa 2 và không có cửa cuối cùng. Hành lang ấy vẫn dài y như trước, và vẫn đặt ra đúng câu hỏi cũ.
+Cách ấy hoàn toàn đúng, và cho ta định lý với một nghìn cửa, với một triệu cửa. Nhưng đi đến bước nào cũng vẫn chưa xếp xong vô hạn phòng. Còn nếu làm từ đầu kia, coi cung điện là phòng 1 cộng với phần còn lại, thì phần còn lại là một hành lang bắt đầu từ cửa 2 và không có cửa cuối cùng. Hành lang ấy vẫn dài y như trước, và vẫn đặt ra đúng câu hỏi cũ.
 
 ![Hình 6. Bớt đi một cánh cửa, phần còn lại vẫn dài bằng cả hành lang. Đi từng bước thì không bao giờ tới cuối.](figs/06-vi.svg)
 
-Chỉ có một trường hợp chẳng phải xếp gì cả. Giả sử sau một cánh cửa duy nhất nào đó không có lấy một chỗ nào. Khi ấy không ai điền được dòng địa chỉ ấy, không ai có địa chỉ trọn vẹn, và cả tòa cung điện vắng tanh, dù những phòng khác có tiện nghi đến đâu. Cung điện vắng tanh thì vali nào cũng đựng được.
+Chỉ có một trường hợp chẳng phải xếp gì cả. Nếu sau một cánh cửa nào đó không có lấy một chỗ nào thì không ai điền được dòng địa chỉ ấy, không ai có địa chỉ trọn vẹn, và cả tòa cung điện vắng tanh.
 
 ## Con đường đã đi
 
 ![Hình 7. Từ một địa chỉ dài đến định lý.](figs/07-vi.svg)
 
-Mọi chuyện đều treo trên hai chữ "hữu hạn" trong điều luật của bác đưa thư. Một khu chỉ hỏi đến hữu hạn cánh cửa, nên tấm thảm phủ được một cư dân thì cũng phủ luôn một đám đông quanh người ấy. Khi phòng nào cũng compact, chừng ấy là đủ cho cả cung điện.
+Mọi chuyện đều treo trên hai chữ "hữu hạn" trong điều luật của bác đưa thư. Một khu chỉ hỏi đến hữu hạn cánh cửa, nên tấm thảm phủ được một cư dân thì cũng phủ luôn một đám đông quanh người ấy. Vì sao nhờ vậy mà những phòng compact luôn cho một cung điện compact thì truyện sau sẽ kể.
 
 ::: {.verse}
 **Hai bản thiết kế**
@@ -124,9 +126,9 @@ Mọi chuyện đều treo trên hai chữ "hữu hạn" trong điều luật c�
 | Thảm này phủ được bao người,
 | Vali khép lại, ta rời tuyết rơi.
 | Còn như hỏi khắp mọi nơi,
-| Mỗi người một tấm, chẳng mời được ai.
-| Rút đi một tấm thảm dài,
-| Có người chân lạnh đứng ngoài sàn trơn.
+| Mỗi người một tấm, chẳng ngồi được chung.
+| Rút đi một tấm thảm nhung,
+| Có người chân lạnh đứng cùng gió đông.
 :::
 
 Tối hôm ấy, chiếc ống nói ngoài sảnh bỗng kêu lạch xạch, và một giọng nói chúc cả nhà buổi tối tốt lành. Có ai đó đang ở nhà mà không có tên trong cuốn sổ nào. Làm sao tìm được một cư dân, khi địa chỉ của người ấy chưa ai từng đọc đến cuối?
@@ -141,7 +143,7 @@ Tối hôm ấy, chiếc ống nói ngoài sảnh bỗng kêu lạch xạch, và
 >
 > **Tô pô hộp thì hỏng.** Tích của vô hạn bản $\{0,1\}$ với tô pô hộp là một không gian rời rạc vô hạn, nên không compact.
 
-Dấu $\prod$ là chữ P hoa của tiếng Hy Lạp, viết tắt cho "tích" (product), còn $i\in I$ cho biết $i$ chạy qua tất cả các cửa. "Trừ ra hữu hạn chỉ số" nghĩa là được phép có ngoại lệ, nhưng số ngoại lệ phải đếm được đến hết. Một không gian là rời rạc nếu mỗi điểm đứng riêng đã là một tập mở. Tích hữu hạn của các không gian compact là compact, điều này chứng minh bằng bổ đề ống. Với vô hạn thừa số thì cần một chứng minh mới.
+Dấu $\prod$ là chữ P hoa của tiếng Hy Lạp, viết tắt cho "tích" (product), còn $i\in I$ cho biết $i$ chạy qua tập chỉ số $I$, tức là tập tất cả các cửa. Một họ chính là một địa chỉ: mỗi cửa một mục. "Trừ ra hữu hạn chỉ số" nghĩa là được phép có ngoại lệ, nhưng số ngoại lệ phải đếm được đến hết. Một không gian là rời rạc nếu mỗi điểm đứng riêng đã là một tập mở. Tích hữu hạn của các không gian compact là compact, điều này chứng minh bằng những cái ống trong truyện. Với vô hạn thừa số thì cần một chứng minh mới.
 
 ## Sổ tay của Alice
 
@@ -149,7 +151,7 @@ Dấu $\prod$ là chữ P hoa của tiếng Hy Lạp, viết tắt cho "tích" (
 |---|---|---|
 | Tích | Bà cụ có một chỗ trong mọi căn phòng | Gộp nhiều thế giới làm một |
 | Tô pô tích | Bác đưa thư thôi đọc giữa chừng | Nói ai là hàng xóm chỉ bằng hữu hạn câu hỏi |
-| Định lý Tychonoff | Năm tấm thảm, và một tủ đầy thảm thừa | Có tính compact cho tích lớn tùy ý |
+| Định lý Tychonoff | Năm tấm thảm, và một tủ đầy thảm thừa | Biết rằng tích của bao nhiêu phòng compact cũng compact |
 | Tô pô hộp | Tấm thảm chỉ có mỗi người ngủ | Nhắc ta rằng thêm tập mở có thể làm hỏng không gian |
 | Tích hữu hạn | Hành lang bớt một cửa vẫn dài như cũ | Cho thấy vì sao đi từng bước là chưa đủ |
 
@@ -157,7 +159,7 @@ Dấu $\prod$ là chữ P hoa của tiếng Hy Lạp, viết tắt cho "tích" (
 
 1. Bác đưa thư chỉ đọc mỗi cửa 4 trong địa chỉ của người ngủ và thấy đèn tắt. Vậy thảm của người ngủ là *cửa 4 tắt, còn lại thế nào cũng được.* Trong các tấm thảm kia, những tấm nào vẫn phải giữ?
 2. Sau một cánh cửa của cung điện có một sợi dây bị mất cả hai đầu mút, tức là một phòng không compact. Sau mọi cửa khác đều là đèn. Cung điện ấy có thể compact không?
-3. Xét tập các cư dân có đèn sáng sau ít nhất một cánh cửa. Theo luật của bác đưa thư, tập ấy có mở không? Có đóng không?
+3. Xét tập các cư dân có đèn sáng sau ít nhất một cánh cửa. Theo luật của bác đưa thư, tập ấy có mở không? Tập ấy có đóng không, tức là những người còn lại có làm thành một tập mở không?
 
 ::: {.answers}
 **Lời giải.** 1. Ai có đèn sáng ở cửa 4 thì cần một tấm thảm khác. Ngọn đèn sáng đầu tiên của họ ở cửa 1, 2, 3 hoặc 4, nên phải giữ các tấm 1 đến 4, còn lại thì cất đi. Vẫn là năm tấm.
@@ -169,6 +171,6 @@ Dấu $\prod$ là chữ P hoa của tiếng Hy Lạp, viết tắt cho "tích" (
 
 ## Ghi chú lịch sử
 
-**Một định nghĩa khiến bậc thầy nghi ngờ.** Andrey Tychonoff còn là sinh viên ở Moskva khi tìm ra tô pô này cho các tích, và đến năm 1926 thì ông đã có định nghĩa ấy. Pavel Aleksandrov, bản thân cũng là một nhà tô pô học lớn, về sau kể lại rằng ông đã đón nhận định nghĩa ấy với bao nhiêu ngờ vực. Các lân cận gì mà to khủng khiếp, chỉ khác toàn bộ không gian ở hữu hạn tọa độ, thì tô pô như thế còn nói được điều gì? Đó cũng chính là câu Oliver chê trong truyện này. Nhưng Tychonoff đã chọn đúng, và nhờ vậy ông chứng minh được rằng mọi tích của các không gian compact đều compact. Tất cả những việc ấy ông làm trước khi tốt nghiệp năm 1927. Các lân cận của ông đúng là to khủng khiếp, và chính vì to như thế nên chỉ vài cái đã đủ.
+**Một định nghĩa khiến bậc thầy nghi ngờ.** Andrey Tychonoff còn là sinh viên ở Moskva khi tìm ra tô pô này cho các tích, và đến năm 1926 thì ông đã có định nghĩa ấy. Pavel Aleksandrov, bản thân cũng là một nhà tô pô học lớn, về sau kể lại rằng ông đã đón nhận định nghĩa ấy với bao nhiêu ngờ vực. Các lân cận gì mà to khủng khiếp, chỉ khác toàn bộ không gian ở hữu hạn tọa độ, thì tô pô như thế còn nói được điều gì? Đó cũng chính là câu Oliver chê trong truyện này. Nhưng Tychonoff đã chọn đúng, và nhờ vậy ông chứng minh được rằng mọi tích của các không gian compact đều compact. Ông có những kết quả ấy trước khi tốt nghiệp năm 1927, còn bài báo thì được in trong tạp chí *Mathematische Annalen* năm 1930.
 
-*Nguồn: MacTutor History of Mathematics, "Andrey Nikolayevich Tikhonov".*
+*Nguồn: MacTutor History of Mathematics, "Andrey Nikolayevich Tikhonov". Encyclopedia of Mathematics, "Tikhonov theorem".*

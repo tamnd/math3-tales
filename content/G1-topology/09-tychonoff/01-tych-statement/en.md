@@ -21,15 +21,17 @@ So her address is $x=(\frac12,\text{three o'clock},\text{bed},\text{top},0,\dots
 
 All possible addresses together are called the **product** of the rooms. If $X_i$ is the room behind door $i$, the product is written $\prod_i X_i$. An address takes one place $x_i$ out of each room $X_i$. (The doors need no numbers. There are palaces with a door for each point of a line, and no corridor is long enough for them. All that follows is true there as well.)
 
-In the hall stood Bernard, the old librarian of Topolia, with his leather suitcase. The residents wished to spend the rest of the winter by the sea. They saw no reason to leave their palace behind, and so they had sent for him.
+In the hall stood Bernard, the old librarian of Topolia, with his leather suitcase. With him had come Oliver, who likes a rule to be exact, and Alice, who likes to find out where it breaks. The residents wished to spend the rest of the winter by the sea. They saw no reason to leave their palace behind, and so they had sent for him.
 
-Bernard's suitcase holds only worlds that are **compact**. Whenever such a world is covered with open rugs, however many there are, a finite number of these rugs already covers it. Bernard had tested the rooms, and each room was compact. Every one of them would go into the suitcase by itself. But the palace is not a row of rooms. It is the set of all addresses. Does that go in too?
+Bernard's suitcase holds only worlds that are **compact**. Whenever such a world is covered with open rugs, however many there are, a finite number of these rugs already covers it. Not every room passes this test. Take a string that has lost its end $0$. One rug covers all of it above $\frac12$, the next all of it above $\frac13$, the next all of it above $\frac14$, and so on for ever. Together they cover the string, but any finite number of them leaves a bare piece beside the lost end.
+
+In the palace Bernard had tested every room, and each one was compact, so each would go into the suitcase by itself. But what had to go in was the set of all addresses. Does that go in too?
 
 ## A postman with cold fingers
 
 Before anybody lays out a rug, one has to know what an open set of the palace is. For this the palace has a law, and it goes back to the postman.
 
-In a single room there is no difficulty. An open set is a neighbourhood in which everybody has some room on all sides, for example the part of the string between $0.4$ and $0.6$ without the two edges. The bed behind door 3 is an open set by itself, because there is nothing next to it.
+In a single room there is no difficulty. A set is open if around each of its places everything that is near enough belongs to it too, for example the part of the string between $0.4$ and $0.6$ without the two edges. The part below $\frac12$ is open as well, although it contains the end $0$, because on the other side of the end there is no string. The bed behind door 3 is an open set by itself, because there is nothing next to it.
 
 But who lives near the old lady? The postman can read three lines of an address, or thirty, and for a good tip he reads a thousand. Then his fingers get cold and he puts his gloves on again. So a district of the palace looks like this: *at door 1 between $0.4$ and $0.6$, at door 3 on the bed, at door 7 in the upper half of the ball there, and at all other doors anywhere.*
 
@@ -50,7 +52,7 @@ Oliver said that this was no district, it was half the palace. In a way he was r
 | He read line five, he blew his nose,
 |     He read as far as seven.
 | "At all the rest, live where you like.
-|     I have my tea at eleven."
+|     My tea is at eleven."
 :::
 
 ## Five rugs, or no end of rugs
@@ -87,7 +89,7 @@ It is strange that the coarser law should be the better one. But every additiona
 
 There is a second reason for it. Imagine somebody who takes a walk in a palace with a string behind each door. At the time $t$ this person is at the mark $t$ behind all doors at once: $(t,t,t,\dots)$. In each room this is a quiet walk from $0$ to $1$, with no jump. On the postman's plan the whole walk has no jump either, because each district asks about finitely many rooms, and in each of them there is no jump.
 
-On Oliver's plan, take the district *at door $n$ below $\frac1n$, for each $n$.* At the time $0$ the walker is in it. At the time $0.3$ the walker is not, because $0.3$ is not below $\frac14$, and door 4 says no. At the time $0.01$ it is door 100 that says no. However short the time, some door says no. So the walker leaves the neighbourhood of the start without any first step, and this is a tear, though nothing tears in any room.
+On Oliver's plan, take the district *at door $n$ below $\frac1n$, for each $n$.* At the time $0$ the walker is in it. At the time $0.3$ the walker is not, because $0.3$ is not below $\frac14$, and door 4 says no. At the time $0.01$ it is door 100 that says no. However short the time $t$ is, there are doors $n$ so far along the corridor that $\frac1n$ is not above $t$, and they say no. So nobody can name even a moment after the start in which the walker is still in the neighbourhood of the start. This is a tear, though nothing tears in any room.
 
 ![Figure 5. At the time 0.3 the walker is at 0.3 behind each door. The district allows less and less, and from door 4 on the walker is outside.](figs/05-en.svg)
 
@@ -103,19 +105,19 @@ One trap is left, and Alice walked into it. She took a palace with a string behi
 
 ## Why nobody can pack it door by door
 
-Oliver proposed to pack the palace little by little. Two compact rooms make a compact product, as Chapter 5 has shown: above each place of the first room finitely many rugs cover a whole tube, and finitely many tubes cover the first room. So put rooms 1 and 2 together and count them as one. Put room 3 to it, then room 4, and go on.
+Oliver proposed to pack the palace little by little. Two compact rooms make a compact product, as Chapter 5 has shown with tubes. A tube is the set of all addresses whose entry at door 1 is near one chosen place. Finitely many rugs cover such a tube, and finitely many tubes are enough for the whole first room. So put rooms 1 and 2 together and count them as one. Put room 3 to it, then room 4, and go on.
 
 This is quite right, and it gives the theorem for a thousand doors and for a million. But at no step has one packed infinitely many. And if one begins at the other end and says that the palace is room 1 together with the rest, then the rest is a corridor that begins at door 2 and has no last door. It is as long as before, and it asks the same question as before.
 
 ![Figure 6. Take one door away, and what is left has the same length as the whole. Step by step one never gets to the end.](figs/06-en.svg)
 
-In one case only the packing is no work. Suppose that behind a single door there is no place at all. Then nobody can fill in that line, nobody has a complete address, and the whole palace is empty, however comfortable the other rooms may be. An empty palace goes into every suitcase.
+In one case only the packing is no work. If there is no place at all behind a single door, then nobody can fill in that line, nobody has a complete address, and the whole palace is empty.
 
 ## The road so far
 
 ![Figure 7. From one long address to the theorem.](figs/07-en.svg)
 
-The word on which it all hangs is "finitely", and it stands in the postman's law. A district asks about finitely many doors, and so a rug that covers one resident covers a great crowd with him. When every room is compact, this is enough for the whole palace.
+The word on which it all hangs is "finitely", and it stands in the postman's law. A district asks about finitely many doors, and so a rug that covers one resident covers a great crowd with him. Why this makes a compact palace out of any compact rooms is for the next tale to show.
 
 ::: {.verse}
 **Two Plans**
@@ -125,8 +127,8 @@ The word on which it all hangs is "finitely", and it stands in the postman's law
 | If you ask, when you look for the home of a friend,
 |     At a few of the doors of the place.
 |
-| But ask without end about door after door,
-|     And each has a rug of his own.
+| But if you may ask about each single door,
+|     Then each has a rug of his own.
 | Take one rug away, and there stands on the floor
 |     A resident, cold and alone.
 :::
@@ -143,7 +145,7 @@ That evening the speaking tube in the hall began to rattle, and a voice wished t
 >
 > **The box topology fails.** The product of infinitely many copies of $\{0,1\}$ with the box topology is infinite and discrete, so it is not compact.
 
-The sign $\prod$ is a large Greek P, for "product", and $i\in I$ says that $i$ runs through all doors. "All but finitely many" means that there may be exceptions, but only so many that one could count them to the end. A space is discrete if each single point is an open set. That a finite product of compact spaces is compact is proved with the tube lemma. For infinitely many factors one needs a new proof.
+The sign $\prod$ is a large Greek P, for "product", and $i\in I$ says that $i$ runs through the index set $I$, the set of all doors. A family is an address: one entry for each door. "All but finitely many" means that there may be exceptions, but only so many that one could count them to the end. A space is discrete if each single point is an open set. That a finite product of compact spaces is compact is proved with the tubes of the story. For infinitely many factors one needs a new proof.
 
 ## Alice's notebook
 
@@ -159,7 +161,7 @@ The sign $\prod$ is a large Greek P, for "product", and $i\in I$ says that $i$ r
 
 1. The postman reads only door 4 of the sleeper's address, and finds it dark. The sleeper's rug is then *door 4 is dark, all else anything.* Which of the other rugs are still needed?
 2. Behind one door of a palace hangs a string without its two ends, which is not compact. Behind all other doors there are lamps. Can the palace be compact?
-3. Is the set of the residents who have a burning lamp behind at least one door open on the postman's plan? Is it closed?
+3. Is the set of the residents who have a burning lamp behind at least one door open on the postman's plan? Is it closed, that is, do all the others together form an open set?
 
 ::: {.answers}
 **Answers.** 1. Everybody with a lamp behind door 4 needs another rug. Their first lamp is behind door 1, 2, 3 or 4, so rugs 1 to 4 are needed and the rest is not. That makes five again.
@@ -171,6 +173,6 @@ The sign $\prod$ is a large Greek P, for "product", and $i\in I$ says that $i$ r
 
 ## History notes
 
-**A definition that a great man did not trust.** Andrey Tychonoff was a student in Moscow when he found this topology for products, and by 1926 he had it. Pavel Aleksandrov, a great topologist himself, told later with what mistrust he had received it. He asked how a topology could be of any use if its neighbourhoods are so enormous that only a finite number of coordinates tells them apart from the whole space. It is the objection that Oliver makes here. But Tychonoff had chosen well, and he could go on and prove that every product of compact spaces is compact. All this he did before he took his degree in 1927. His neighbourhoods are enormous, and that is why a few of them are enough.
+**A definition that a great man did not trust.** Andrey Tychonoff was a student in Moscow when he found this topology for products, and by 1926 he had it. Pavel Aleksandrov, a great topologist himself, told later with what mistrust he had received it. He asked how a topology could be of any use if its neighbourhoods are so enormous that only a finite number of coordinates tells them apart from the whole space. It is the objection that Oliver makes here. But Tychonoff had chosen well, and he could go on and prove that every product of compact spaces is compact. He had these results before he took his degree in 1927, and his paper on them was printed in the *Mathematische Annalen* in 1930.
 
-*Source: MacTutor History of Mathematics, "Andrey Nikolayevich Tikhonov".*
+*Sources: MacTutor History of Mathematics, "Andrey Nikolayevich Tikhonov". Encyclopedia of Mathematics, "Tikhonov theorem".*

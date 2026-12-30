@@ -113,8 +113,9 @@ def district(t):
             bed(s, m, 142)
         elif i == 6:
             s.ring(m, 100, 32, colour=INK, width=3, dash='')
-            s.path(f'M{m - 32} 100A32 32 0 0 1 {m + 32} 100z', ORANGE, opacity=.35)
-            s.line(m - 36, 100, m + 36, 100, ORANGE, 2.5, '6 5')
+            s.path(f'M{m - 32} 100A32 32 0 0 1 {m + 32} 100A32 11 0 0 1 {m - 32} 100z', ORANGE, opacity=.35)
+            s.path(f'M{m - 32} 100A32 11 0 0 1 {m + 32} 100', stroke=GREY, width=1.5, extra='stroke-dasharray="3 4"')
+            s.path(f'M{m - 32} 100A32 11 0 0 0 {m + 32} 100', stroke=ORANGE, width=2.5, extra='stroke-dasharray="6 5"')
         else:
             s.rect(x + 3, 27, w - 6, h - 6, BLUE, opacity=.16)
             s.text(m, 104, t['any'], size=15)

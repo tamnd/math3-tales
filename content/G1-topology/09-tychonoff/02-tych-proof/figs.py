@@ -67,10 +67,15 @@ def scene(t):
         s.arrow(406, y + 17, 446, y + 17, GREY, 2)
         s.text(498, y + 23, (t['yes'], t['no'], t['silent'])[i], size=18 if i < 2 else 15, bold=i < 2)
     s.add(kit.person('alice', 420, 280, 1, 1, 20), kit.person(KEEPER, 96, 280, 1.15, 1))
-    for dx in (-30, 0, 30):
-        key(s, 222 + dx, 222, 1.2)
-    s.path('M184 208Q222 226 262 208', stroke='#7a4a2b', width=4)
-    s.text(222, 196, t['keys'], size=15)
+    s.path('M100 176C70 190 70 226 84 240M112 180C136 200 128 226 112 238', stroke='#b89a6a', width=5)
+    s.line(79, 234, 114, 234, INK, 5)
+    s.ring(124, 236, 9, colour='#8a6420', width=3, dash='')
+    for turn in (28, 0, -28):
+        s.add(f'<g transform="rotate({turn} 124 236)">')
+        key(s, 124, 252, .8)
+        s.add('</g>')
+    s.line(146, 252, 170, 240, GREY, 1.5)
+    s.text(174, 240, t['keys'], at='start', size=15)
     return s
 
 
@@ -162,7 +167,7 @@ def keys(t):
                 s.path(f'M{m - 30} 42h60v76h-60z', ORANGE, ORANGE, 2, .3, 'stroke-dasharray="6 5"')
                 s.path(f'M{m - 12} 56V104M{m - 12} 80H{m + 14}V104', stroke=INK, width=4)
             else:
-                s.path(f'M{m - 24} 80C{m - 30} 48 {m + 20} 46 {m + 26} 74C{m + 30} 104 {m - 14} 116 {m - 24} 80z', ORANGE, ORANGE, 2, .35, 'stroke-dasharray="6 5"')
+                s.path(f'M{m - 34} 82C{m - 38} 36 {m + 26} 28 {m + 34} 70C{m + 40} 116 {m - 18} 134 {m - 34} 82z', ORANGE, ORANGE, 2, .35, 'stroke-dasharray="6 5"')
                 s.dot(m, 80, INK, 4)
             s.text(m, 188, t['want'][k], size=14)
             key(s, m - 20, 206, .95)

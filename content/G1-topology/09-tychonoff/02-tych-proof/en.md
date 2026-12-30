@@ -20,11 +20,11 @@ The keeper was called Alexander. He had a rope over his shoulder, since he spent
 |     It was happy to go
 | On like that until spring, or till fall.
 |
-| The keeper had three on a string,
-| And Oliver said, "What a thing!
-|     There are doors without end."
-|     "But a district, my friend,
-| Asks for few, and those few I shall bring."
+| The keeper had three on a ring,
+| And Oliver asked, "Will you bring
+|     A key for each door?"
+|     "Only three, and no more,
+| For this district needs no other thing."
 :::
 
 ## Three rules for a voice
@@ -39,7 +39,7 @@ A set of answers that keeps these rules is called an **ultrafilter**. Chapter 8 
 
 ![Figure 2. The three rules. The orange part is what the question asks for.](figs/02-en.svg)
 
-Each resident who tells the truth is such a voice. But is there a resident behind each voice? Here is one that has none. Take a string from which both ends have been cut off, so that the marks $0$ and $1$ are missing. *Are you below $\frac12$?* Yes. *Below $\frac1{100}$?* Yes. *Below one millionth?* Yes, and so on for each mark that you can name. Any ten of these answers fit somebody, namely a person who stands far enough down. All of them together fit nobody, because each person on the string has some mark, and there are marks below it. And round each mark there is a patch that stops short of the lower end, to which the voice says no. The voice speaks from the place where the end used to be.
+Each resident who tells the truth is such a voice. But is there a resident behind each voice? Here is one that has none. Take a string from which both ends have been cut off, so that the marks $0$ and $1$ are missing. *Are you below $\frac12$?* Yes. *Below $\frac1{100}$?* Yes. *Below one millionth?* Yes, and so on for each mark that you can name. Any ten of these answers fit somebody, namely a person who stands far enough down. All of them together fit nobody, because each person on the string has some mark, and there are marks below it. Nor is the voice near any mark. Take $\frac12$, for example, and round it the patch from $0.4$ to $0.6$. Whoever is below $\frac1{100}$ is not in this patch, so the voice says no to it, and round each other mark there is such a patch too. The voice speaks from the place where the end used to be.
 
 This is the thing to look for. We say that the answers **close in** on a place $x$, or converge to $x$, if every open set with $x$ in it gets a yes. Then $x$ is called a **limit** of the voice. The voice on the cut string closes in on nothing.
 
@@ -51,7 +51,7 @@ Suppose that a voice there closes in on no place. Then each place has an open pa
 
 ![Figure 3. Above: three patches cover the string, and a voice cannot say no to all three. Below: a string without its ends, and a voice that is always further to the left.](figs/03-en.svg)
 
-The other direction is the one that Bernard needs. Suppose that a world is covered with open rugs and no finite number of them is enough. Then the answers *not on this rug*, one for each rug, can be used in any finite number, and somebody is always left whom they fit. Chapter 8 has shown that such a list can be completed to a voice. This voice stands on no rug. A place on which it closed in would lie on some rug, and that rug would need a yes. So the voice closes in on nothing.
+The other direction is the one that Bernard needs. Suppose that a world is covered with open rugs and no finite number of them is enough. Now write a list of answers, *not on this rug*, one for each rug. Take any ten of them. The ten rugs are not enough, so somebody stands outside all ten, and for this person the ten answers are true together. By Chapter 8 such a list can be completed to a voice: one goes through all other questions, and to each one adds an answer that agrees with those already there. That this can be carried to the end is taken on trust here. The finished voice stands on no rug. A place on which it closed in would lie on some rug, and that rug would need a yes. So the voice closes in on nothing.
 
 Therefore one need not look at rugs any more. The palace goes into the suitcase as soon as each voice in it closes in on an address.
 
@@ -69,11 +69,11 @@ He was allowed to do that. *Is your place behind door 1 between $0$ and $\frac12
 | between $\frac38$ and $\frac7{16}$? | yes | $\frac38$ to $\frac7{16}$ |
 | between $\frac38$ and $\frac{13}{32}$? | yes | $\frac38$ to $\frac{13}{32}$ |
 
-Each question halves what is left, and the pieces shrink to a single mark, which in this case is $\frac25$. Every open patch round $\frac25$ contains one of the pieces, and so it gets a yes by rule 3. The voice closes in on $\frac25$.
+Each question halves what is left. Five answers do not settle it, since $0.39$ would fit them as well. But the questions go on without end, and the pieces shrink to a single mark, which in this case is $\frac25$. Every open patch round $\frac25$ contains one of the pieces, and so it gets a yes by rule 3. The voice closes in on $\frac25$.
 
 ![Figure 4. Five questions behind door 1. The orange piece is what is left, and it shrinks to the mark at two fifths.](figs/04-en.svg)
 
-Then Alice asked whether it was exactly at $\frac25$, and the voice said no. Nobody had expected that, but no rule forbids it. A voice can be closer to a mark than any distance and still not be there. What is found in this way is the place to which all answers point, and it need not be the address of the speaker.
+Then Alice asked whether it was exactly at $\frac25$, and the voice said no. Nobody had expected that, but no rule forbids it. Give the cut string its end $0$ back, and the voice from before closes in on $0$, although it has never been there. In the same way this voice can be closer to $\frac25$ than any distance that you name, and still not be at it. What is found in this way is the place to which all answers point, and it need not be the address of the speaker.
 
 Behind the other doors one cannot always halve. The skin of a ball has no left half that comes first. But each room is compact, and by the reason with the three patches there is a place. Alexander wrote them into the house book, one line for each door.
 
@@ -93,13 +93,13 @@ Nobody has to. Take any district round $x$, as the postman draws it, for example
 
 ![Figure 5. The district asks at doors 1, 3 and 7. Three times yes is one yes for the district.](figs/05-en.svg)
 
-Each open set round $x$ contains a district round $x$, and by rule 3 it gets a yes as well. So the voice closes in on $x$. This works for each voice, and so the palace is compact. That is the whole **proof of Tychonoff's theorem**. A district may of course name a thousand doors, and then Alexander has to go back for more keys and use rule 2 many times. But he is never sent for infinitely many.
+Each open set round $x$ contains a district round $x$, and by rule 3 it gets a yes as well. So the voice closes in on $x$. This works for each voice, and so the palace is compact. That is the **proof of Tychonoff's theorem**. One step in it was borrowed from Chapter 8, that a list can be completed to a voice. A district may of course name a thousand doors, and then Alexander has to go back for more keys and use rule 2 many times. But he is never sent for infinitely many.
 
 ## A lamp that walks away
 
 On Oliver's plan a district may ask at every door at once, and there the last step breaks. Go back to the palace in which each room is only a lamp. One evening somebody carries a single burning lamp along the corridor. First it is behind door 1, then behind door 2, then behind door 3, and it never comes back. Each state of the palace on the way is an address with one lamp burning.
 
-Let a voice say yes to all that is true from some moment on. (Chapter 8 completes the answers to the questions which this leaves open.) *Is door 1 dark?* Yes, the lamp has gone by. *Is door 100 dark?* Yes, later on. For each door the answer is yes. *Is every door dark?* No, since at each moment one lamp is burning. So the voice says yes infinitely many times, and then it says no to all of it together, and it breaks no rule, because rule 2 speaks only of two questions, and so of three, or of a thousand.
+Let a voice say yes to all that is true from some moment on. (To the questions which this leaves open, answers are added as before.) *Is door 1 dark?* Yes, the lamp has gone by. *Is door 100 dark?* Yes, later on. For each door the answer is yes. *Is every door dark?* No, since at each moment one lamp is burning. So the voice says yes at each single door, and no to all the doors together. It breaks no rule. Rule 2 speaks of two questions, and if one uses it often enough, of three or of a thousand, but never of infinitely many.
 
 ![Figure 6. A lamp goes along the corridor. Below each door it is dark from some row on, but no row is dark as a whole.](figs/06-en.svg)
 
@@ -107,7 +107,7 @@ Let a voice say yes to all that is true from some moment on. (Chapter 8 complete
 |---|---|---|
 | Behind each door the voice closes in on | "dark" | "dark" |
 | The only address in question | the sleeper $0000\dots$ | the sleeper $0000\dots$ |
-| The smallest districts round it | doors 1 to $n$ dark, the rest anything | the sleeper alone |
+| Small districts round it | doors 1 to $n$ dark, the rest anything | even the sleeper alone |
 | Does the voice say yes to them? | yes, for each $n$ | no |
 | So the voice closes in on | the sleeper | nothing |
 
@@ -139,7 +139,7 @@ So the proof uses a free hand in two places. Somebody completes a list of answer
 |
 | Write all these places in a row,
 |     Then let a district call.
-| It asks at three doors, or at ten.
+| It asks at three doors, or at ten,
 |     But never asks them all.
 |
 | Three times a yes is one great yes,
@@ -152,15 +152,15 @@ Alexander shut the book, and only then did he notice the side corridor. It had n
 
 ## The mathematical secret
 
-> **The test.** An ultrafilter $\mathcal U$ on $X$ converges to $x$ if each neighbourhood of $x$ is in $\mathcal U$. A space is compact exactly when each ultrafilter on it converges.
+> **The test.** An ultrafilter $\mathcal U$ on $X$ is the family of all sets to which a voice says yes. It converges to $x$ if each neighbourhood of $x$ is in $\mathcal U$. A space is compact exactly when each ultrafilter on it converges.
 >
-> **Convergence in a product.** Let $p_i:\prod_jX_j\to X_i$ be the projections. In the product topology, $\mathcal U\to x$ holds exactly when $p_i(\mathcal U)\to x_i$ for each $i$.
+> **Convergence in a product.** Let $p_i:\prod_jX_j\to X_i$ be the projections: $p_i$ reads line $i$ of an address. Let $p_i(\mathcal U)$ contain the sets $A\subseteq X_i$ for which *is line $i$ in $A$?* gets a yes. In the product topology, $\mathcal U\to x$ holds exactly when $p_i(\mathcal U)\to x_i$ for each $i$.
 >
 > **Proof of Tychonoff's theorem.** Let $\mathcal U$ be an ultrafilter on $\prod_iX_i$. Each $p_i(\mathcal U)$ is an ultrafilter on the compact space $X_i$, so it has a limit. Choose one, $x_i$, for each $i$. Then $\mathcal U\to x=(x_i)$.
 >
 > **Hausdorff.** A product of Hausdorff spaces is a Hausdorff space, and in it each ultrafilter has at most one limit.
 
-The letter $\mathcal U$ stands for the family of all sets to which the voice says yes. The projection $p_i$ reads line $i$ of an address, and $p_i(\mathcal U)$ contains the sets $A\subseteq X_i$ for which *is line $i$ in $A$?* gets a yes. The arrow $\to$ is read "converges to". The proof uses the axiom of choice twice: for the existence of enough ultrafilters, and for the choice of the limits $x_i$. For Hausdorff rooms the second choice is not needed. With the box topology the statement on convergence is false.
+The letter $\mathcal U$ is a U in old script, for "ultrafilter". The arrow $\to$ is read "converges to". The proof uses the axiom of choice twice: for the existence of enough ultrafilters, and for the choice of the limits $x_i$. For Hausdorff rooms the second choice is not needed. With the box topology the statement on convergence is false.
 
 ## Alice's notebook
 
