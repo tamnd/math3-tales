@@ -10,8 +10,8 @@ TEXT = {
         rest='at rest', pulled='pulled', garden='garden', harbour='harbour', key='dashed edge: open', thumbs='{} thumbs',
         inside='0 and 1 are not in it', out='1 is in it', edges=['this edge is not in the set', 'this edge is in the set'], room='room of 0.9', small='room of 0.99', noroom='no room here',
         first='first district', second='second district', shared='smaller room, in both', lamps='lamp {}', post='only the post is left',
-        lists=['first list', 'second list', 'the second list, repaired'], everybody='all four', missing='missing', nobody='and the empty district',
-        towns=['indiscrete', 'garden and harbour', 'discrete'], sets=['2 open sets', '4 open sets', '16 open sets'], own='and all their unions',
+        lists=['first list', 'second list', 'the second list, repaired'], everybody='all four', missing='missing', nobody='the empty district is on it',
+        towns=['indiscrete', 'garden and harbour', 'discrete'], sets=['2 open sets', '4 open sets', '16 open sets'], own='each set of houses is one',
         d1='a district for house 1', d2='the only district for house 0', ruler='with a ruler', half='half of r', alone='only 0 is in this room',
         leaves=['leaves out 3 and 5', 'leaves out 1'], both='in both', on='and so on',
         road=[('A rubber map', 'lengths change'), ('A list', 'what always stays'), ('Room', 'on all sides'),
@@ -28,10 +28,10 @@ TEXT = {
         rest='để yên', pulled='bị kéo', garden='Vườn', harbour='Cảng', key='mép nét đứt: tập mở', thumbs='{} ngón tay',
         inside='không kể 0 và 1', out='có cả số 1', edges=['mép này không thuộc tập', 'mép này thuộc tập'], room='khoảng quanh 0,9', small='khoảng quanh 0,99', noroom='phía này không còn khoảng nào',
         first='khu thứ nhất', second='khu thứ hai', shared='khoảng nhỏ, nằm trong cả hai', lamps='bóng {}', post='chỉ còn lại cột đèn',
-        lists=['danh sách thứ nhất', 'danh sách thứ hai', 'danh sách thứ hai, đã bổ sung'], everybody='cả bốn nhà', missing='còn thiếu', nobody='và khu phố rỗng',
-        towns=['tô pô thô', 'Vườn và Cảng', 'tô pô rời rạc'], sets=['2 tập mở', '4 tập mở', '16 tập mở'], own='và mọi hợp của chúng',
-        d1='một khu phố của nhà 1', d2='khu phố duy nhất của nhà 0', ruler='nếu có thước', half='nửa của r', alone='trong khoảng này chỉ có nhà 0',
-        leaves=['bỏ nhà 3 và nhà 5', 'bỏ nhà 1'], both='thuộc cả hai', on='cứ thế mãi',
+        lists=['danh sách thứ nhất', 'danh sách thứ hai', 'danh sách hai, đã đủ'], everybody='cả bốn nhà', missing='còn thiếu', nobody='khu phố rỗng thì đã có',
+        towns=['tô pô tầm thường', 'Vườn và Cảng', 'tô pô rời rạc'], sets=['2 tập mở', '4 tập mở', '16 tập mở'], own='tập hợp nhà nào cũng là một',
+        d1='một khu phố của nhà 1', d2='khu phố duy nhất của nhà 0', ruler='nếu có thước', half='nửa r', alone='trong khoảng này chỉ có nhà 0',
+        leaves=['bỏ nhà 3 và nhà 5', 'bỏ nhà 1'], both='thuộc cả hai', on='còn nữa',
         road=[('Bản đồ cao su', 'độ dài thay đổi'), ('Danh sách', 'cái luôn giữ nguyên'), ('Một khoảng', 'ở mọi phía'),
               ('Ba điều luật', 'tất cả, hợp, giao'), ('Nhiều thị trấn', '355 với bốn nhà'), ('Không có thước', 'mà vẫn là một nơi')],
         titles=['Hai bản đồ có các nhà A, B, C, D. Trên bản đồ bị kéo, A ở xa B. Một đường nét đứt bao quanh A và B, một đường khác bao quanh C và D',
@@ -125,7 +125,8 @@ def crossing(t, num):
     s.add(kit.person('oliver', 184, 236, .62))
     s.text(174, 266, t['shared'], size=15)
     # right: the lamps
-    x0, unit = 522, 140
+    s.line(346, 20, 346, 320, PALE, 2)
+    x0, unit = 552, 118
     s.rect(x0 - 4, 26, 8, 262, '#6d6d6d')
     for n in range(1, 6):
         y, half = 70 + 42 * (n - 1), unit / n
@@ -152,6 +153,15 @@ def block(s, x, y, step=74, k=.8):
     return box
 
 
+def corner(s, box, colour, r=20):
+    """The district ABC: the houses A and B above, C under B."""
+    (x, y, _w, h), (x2, _y, w2, h2) = box('AB', 13), box('BC', 13)
+    right, low = x2 + w2, y + h2
+    s.add(f'<path d="M{x + r} {y} H{right - r} Q{right} {y} {right} {y + r} V{low - r} Q{right} {low} {right - r} {low} H{x2 + r} Q{x2} {low} {x2} {low - r} '
+          f'V{y + h} H{x + r} Q{x} {y + h} {x} {y + h - r} V{y + r} Q{x} {y} {x + r} {y} Z" fill="{colour}" fill-opacity=".07" stroke="{colour}" '
+          f'stroke-width="{3 if colour == ORANGE else 2.2}" stroke-dasharray="8 6"/>')
+
+
 def tickets(t, num):
     s = Sheet(700, 306)
     for i, (sets, gone) in enumerate(((('A', 'B'), ('AB',)), (('AB', 'BC'), ('B',)), (('AB', 'BC', 'B'), ()))):
@@ -159,19 +169,15 @@ def tickets(t, num):
         s.rect(x0, 12, 212, 282, SAND, '#c9bfa5', 1.5, r=8)
         s.text(x0 + 106, 36, t['lists'][i], bold=True, size=15 if i < 2 else 14)
         box = block(s, x0 + 64, 108, step=84)
-        zone(s, *box('ABCD', 14), GREY, .06, 30, 1.8)
+        zone(s, *box('ABCD', 20), GREY, .06, 34, 1.8)
+        if i:
+            corner(s, box, ORANGE if i == 1 else BLUE)
         for name in sets:
             zone(s, *box(name, 8 if len(name) == 2 else (1 if i == 2 else 5)), BLUE, .1)
         for name in gone:
             zone(s, *box(name, 8 if len(name) == 2 else 0), ORANGE, .12, width=3)
-        if i == 1:
-            s.text(x0 + 60, 262, 'ABC', size=15, bold=True)
-        if i == 2:
-            s.text(x0 + 106, 262, '+ ABC', size=15, bold=True)
         if gone:
-            words = t['missing'] + ': ' + ('AB' if i == 0 else 'B, ABC')
-            s.rect(x0 + 14, 246, 184, 24, SAND)
-            s.text(x0 + 106, 262, words, size=15, bold=True)
+            s.text(x0 + 106, 262, t['missing'] + ': ' + ('AB' if i == 0 else 'B, ABC'), size=15, bold=True)
         s.text(x0 + 106, 284, t['nobody'], size=14)
     assert len(REPAIRED) == 6
     return s
@@ -232,7 +238,7 @@ def street(t, num):
     for y, words in ((112, t['leaves'][0]), (156, t['leaves'][1]), (200, t['both'])):
         s.text(12, y + 5, words, size=15, at='start')
     s.arrow(x0 + 8 * step + 24, 62, 690, 62, GREY, 2)
-    s.text(690, 30, t['on'], size=14, at='end')
+    s.text(690, 20, t['on'], size=14, at='end')
     return s
 
 

@@ -29,7 +29,7 @@ $$\varnothing,\qquad\{A,B\},\qquad\{C,D\},\qquad\{A,B,C,D\}.$$
 
 The curly brackets hold the houses of a district. The sign $\varnothing$ is the empty district, in which nobody lives. She was fond of it, because it had never made a complaint.
 
-In Topolia such a list *is* the town. The set of all houses is called $X$. The list is called a **topology** on $X$ and is written $\mathcal T$, and $X$ together with its list is a **topological space**. Each district on the list is called an **open set**. That is all one is told about a place, and this whole book is about how much it is.
+In Topolia such a list *is* the town. The set of all houses is called $X$. The list is called a **topology** on $X$ and is written $\mathcal T$, and $X$ together with its list is a **topological space**. Each district on the list is called an **open set**. Nothing else is told about a place, and this book shows how much one can find out from it.
 
 ## Room on all sides
 
@@ -55,7 +55,7 @@ These are the three laws of the land:
 2. If one puts together districts of the list, as many as one likes, the result is on the list. It is called their **union**.
 3. If two districts of the list cross, the part that they share is on the list. It is called their **intersection**.
 
-For three districts one uses the third law twice, and so on for each finite number. After this Topolia kept the laws and gave up everything else, the numbers, the left and the right. A list that obeys the three laws is a topology, wherever it comes from.
+For three districts one uses the third law twice, and so on for each finite number. Once the laws were found, Topolia needed nothing more from the road, no numbers, no left and no right. A list that obeys the three laws is a topology, wherever it comes from.
 
 ::: {.verse}
 **The Shopkeeper's Rhyme**
@@ -67,8 +67,8 @@ For three districts one uses the third law twice, and so on for each finite numb
 |
 | So pull the town from here to Spain
 |     And let it go once more:
-| The baker's neighbours will remain
-|     The neighbours from before.
+| Who shared a fence will still remain
+|     Good neighbours as before.
 :::
 
 ## Oliver founds a town
@@ -79,7 +79,7 @@ The shopkeeper read it with one finger. A is a district and B is a district, so 
 
 $$\varnothing,\quad\{B\},\quad\{A,B\},\quad\{B,C\},\quad\{A,B,C\},\quad\{A,B,C,D\}.$$
 
-![Figure 4. Oliver's two lists. The dashed line in orange is a district that the laws demand and that was missing.](figs/04-en.svg)
+![Figure 4. Oliver's two lists. The dashed lines in orange are districts that the laws demand and that were missing.](figs/04-en.svg)
 
 It is not only Oliver. With two houses there are four sets of houses, and each of them is on the list or not, which makes $2\cdot2\cdot2\cdot2=16$ lists. One can try them all, and with more houses a machine can.
 
@@ -90,21 +90,23 @@ It is not only Oliver. With two houses there are four sets of houses, and each o
 | 3 | 256 | 29 |
 | 4 | 65,536 | 355 |
 
-So with four houses there are already $355$ towns. The houses are the same in all of them, and still they are different places. The two ends of the row have names. If the list has only $\varnothing$ and $X$, it is the **indiscrete topology**. No district tells one house from another. If each set of houses is on the list, it is the **discrete topology**, and each house is a district for itself.
+So with four houses there are already $355$ lists. Here each house keeps its name: a list that gives only A a district of its own and the same list with B in place of A count as two. The houses are the same in all of them, and only the lists differ. The shortest and the longest list have names. If the list has only $\varnothing$ and $X$, it is the **indiscrete topology**. No district tells one house from another. If each set of houses is on the list, it is the **discrete topology**, and each house is a district for itself.
 
 ![Figure 5. Three towns with the same four houses. On the left the only district with residents is the whole town. On the right each house is a district.](figs/05-en.svg)
 
 ## The house with the trumpeter
 
-Of the four towns with two houses, two are these ends. The other two are the same town with the names exchanged, and it is a strange one. Call the houses $0$ and $1$. The districts are $\varnothing$, $\{1\}$ and $\{0,1\}$. In house $1$ there lives a man who plays the trumpet. He has a district for himself. But the only district round house $0$ is the whole town, so whoever lives there has the trumpeter in each of his districts. For house $0$ there is no room without him, and for him there is room without house $0$.
+Of the four towns with two houses, two are these ends. The other two are the same town with the names exchanged, and it is a strange one. Call the houses $0$ and $1$. The districts are $\varnothing$, $\{1\}$ and $\{0,1\}$. In house $1$ there lives a man who plays the trumpet. He has a district for himself. A district *round* a house is a district that has this house in it. The house need not stand in the middle. The only district round house $0$ is the whole town, so whoever lives there has the trumpeter in each of his districts. House $0$ has no district without the trumpeter, but the trumpeter has one without house $0$.
 
-This town is called the **Sierpiński space**. Is there a ruler that gives such a list? Suppose that somebody measured the distance $r$ from house $0$ to house $1$, and that it is more than nothing. Then all houses that are nearer to $0$ than half of $r$ would be a room for house $0$. In this room there is only house $0$. So $\{0\}$ would be a district, and it is not.
+This town is called the **Sierpiński space**. Is there a ruler that gives such a list? A ruler makes districts as on the road: a set is a district if each house in it has some room, that is, if all houses nearer to it than some length belong to the set too. Suppose that somebody measured the distance $r$ from house $0$ to house $1$, and that it is more than nothing. Which houses are nearer to $0$ than half of $r$? Only house $0$ itself. So $\{0\}$ has all the room that it needs and would be a district, and it is not on the list.
 
 The same thought works in each finite town. Take the smallest distance between two houses, and half of it. Then each house has a room with nobody else in it, so each house is a district, and by the second law each set of houses is. A ruler can give a finite town only the discrete topology. Of the $355$ towns with four houses, $354$ have no ruler that fits.
 
 ![Figure 6. The town with the trumpeter. On the left its two districts with residents. On the right the room that a ruler would give to house 0.](figs/06-en.svg)
 
-One might think that this happens because such towns are small. So the shopkeeper told them about a street with the houses $1,2,3$ and so on without end. There a district is either empty, or it leaves out only finitely many houses. The laws hold. If one district leaves out the houses $3$ and $5$ and another one leaves out $1$, then their shared part leaves out $1$, $3$ and $5$, which is still finitely many, and their union leaves out nobody. This is the **cofinite topology**. In it, any two districts with residents share a house, and even infinitely many, because together they leave out only finitely many. With a ruler, two houses at the distance $r$ have rooms that share nobody: the houses nearer than half of $r$ to the first, and those nearer than half of $r$ to the second. Whoever lived in both would be a way from one house to the other that is shorter than $r$. So no ruler fits this street, although it has houses enough.
+One might think that this happens because such towns are small. So the shopkeeper told them about a street with the houses $1,2,3$ and so on without end. There a district is either empty, or it leaves out only finitely many houses. The laws hold. If one district leaves out the houses $3$ and $5$ and another one leaves out $1$, then their shared part leaves out $1$, $3$ and $5$, which is still finitely many, and their union leaves out nobody. This is the **cofinite topology**.
+
+In it, any two districts with residents have infinitely many houses in common, because together they leave out only finitely many. With a ruler it would be otherwise. Two houses at the distance $r$ would have rooms that share nobody: the houses nearer than half of $r$ to the first, and those nearer than half of $r$ to the second. If somebody lived in both, the way past his house would be shorter than $r$, and no way is shorter than the distance. So no ruler fits this street, although it has houses enough.
 
 ![Figure 7. The street without end. The first district leaves out 3 and 5, the second leaves out 1. All the other houses are in both.](figs/07-en.svg)
 
@@ -112,9 +114,9 @@ One might think that this happens because such towns are small. So the shopkeepe
 
 Oliver counted what he had lost. In this shop he could not ask how long, how large or how far. The bread from the baker gets cold on the way, and no list of districts says after how many steps.
 
-But what is said with districts alone stays true when somebody pulls. The map of an underground railway is made in this way. Its lengths are wrong, and everybody finds the right station, because it shows which stations belong to one line. There is more. Whatever one can prove from the three laws holds in each town at once, on the road, in the street without end and beside the trumpeter. And there are more towns than rulers can make.
+But what is said with districts alone stays true when somebody pulls. The map of an underground railway is made in this way. Its lengths are wrong, and everybody finds the right station, because it shows which stations belong to one line, and between which others each of them lies. There is more. Whatever one can prove from the three laws holds in each town at once, on the road, in the street without end and beside the trumpeter. And there are more towns than rulers can make.
 
-So the children asked in another way. They did not ask how far it was, but how they would know that they had arrived. "When you smell roses," said the shopkeeper, "and one step more in any direction still smells of roses." That is a district round house A, and nobody has to measure it. They bought the map and six yards of string, which was measured against the shopkeeper's arm.
+So the children asked another question: how would they know that they had arrived? "When you smell roses," said the shopkeeper, "and one step more in any direction still smells of roses." That is a district round house A, and nobody has to measure it. They bought the map and six yards of string, which was measured against the shopkeeper's arm.
 
 ## The road so far
 
@@ -132,8 +134,8 @@ The three laws were printed on the paper bag, in the shopkeeper's own words.
 |
 | Where two of them may cross, they share
 |     A part that we can write.
-| But endless many can lay bare
-|     One lamp post in the night.
+| Cross endlessly, and nothing's there
+|     But one post in the night.
 :::
 
 Behind the last house of the station road it began to smell of roses. There was a wall with a gate in it, and on the gate there was a sign. One hand had painted on it OPEN, and another hand CLOSED, and both words were in fresh paint. Which of the two was right?
@@ -175,6 +177,6 @@ The sign $\in$ says that something belongs to a set, and $\subseteq$ that each m
 
 ## History notes
 
-**The word and the millionth of a metre.** Johann Benedict Listing had written his thesis under Gauss, and in 1834 he went to Sicily with a friend who studied volcanoes. On the way he thought about shapes, and in a long letter to his old schoolteacher, in 1836, the word "topology" appears for the first time. In 1847 he used it in the title of a book. It should be, he wrote there, about laws of position "without regard to matters of measure or quantity". The same Listing also gave a name to the millionth of a metre. He called it one micron. So he named a small length, and he named the study of places in which one asks for no length at all.
+**The word and the millionth of a metre.** Johann Benedict Listing had written his thesis under Gauss, and in 1834 he went to Sicily with a friend who studied volcanoes. On the way he thought about shapes, and in a long letter to his old schoolteacher, in 1836, the word "topology" appears for the first time. In 1847 he used it in the title of a book. It should be, he wrote there, about laws of position "without regard to matters of measure or quantity". The same Listing also gave a name to the millionth of a metre. He called it one micron.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Johann Benedict Listing", MacTutor.*
