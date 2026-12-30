@@ -21,8 +21,8 @@ TEXT = {
                 'The road from the form as a height over the signs of the eigenvalues and the five tests to the lowest point']),
     'vi': dict(
         c=';', walks=['trái và phải', 'trước và sau', 'đường chéo', 'đường chéo kia'], middle='chính giữa', height='Độ cao so với giữa đĩa, nhìn từ bên cạnh. Mỗi chấm là một bước.',
-        kinds=['bát', 'máng', 'yên ngựa'], definite=['xác định dương', 'nửa xác định dương', 'không xác định dấu'], values='giá trị riêng', to='và',
-        tests=['mọi hướng', 'giá trị riêng', 'A = RᵀR', 'định thức con chính', 'phần tử trụ'], good=['x² + y² + (x + y)²', '3 và 1', 'R có 3 hàng', '2 và 3', '2 và 3/2'],
+        kinds=['bát', 'máng', 'yên ngựa'], definite=['xác định dương', 'nửa xác định dương', 'không xác định dấu'], values='trị riêng', to='và',
+        tests=['mọi hướng', 'trị riêng', 'A = RᵀR', 'định thức con chính', 'phần tử trụ'], good=['x² + y² + (x + y)²', '3 và 1', 'R có 3 hàng', '2 và 3', '2 và 3/2'],
         bad=['−2 tại (1; −1)', '3 và −1', 'không có R', '1 và −3', '1 và −3'], bowl='chiếc bát', plate='đĩa xúp', low='điểm thấp nhất', heights='cao hơn điểm thấp nhất', steps='bước', det='định thức',
         boxes=[('Dạng là độ cao', 'bát, máng, yên ngựa'), ('Dấu của λ', 'phải dương tất cả'), ('Năm cánh cửa', 'chọn cửa đỡ tốn công'), ('Số không ở góc', 'quay về tính λ'), ('Điểm thấp nhất', 'là nghiệm của Ax = b'), ('Đường đi xuống', 'bát hẹp thì lâu')],
         titles=['Bốn đường cong độ cao của chiếc đĩa: theo x, theo y và theo một đường chéo thì cong lên, theo đường chéo kia thì cong xuống',
@@ -31,7 +31,7 @@ TEXT = {
                 'Một ma trận ba hàng. Các hình vuông cỡ 1, 2 và 3 được đánh dấu từ góc trên bên trái',
                 'Bản đồ một chiếc bát với các đường đồng mức hình bầu dục quanh điểm thấp nhất tại x = 1, y = 2',
                 'Hai bản đồ: trong chiếc bát gần tròn đường về giữa có 4 bước, trong chiếc bát hẹp viên bi chạy qua chạy lại 35 bước',
-                'Con đường từ dạng toàn phương xem như độ cao, qua dấu của giá trị riêng và năm cách kiểm tra, đến điểm thấp nhất']),
+                'Con đường từ dạng toàn phương xem như độ cao, qua dấu của trị riêng và năm cách kiểm tra, đến điểm thấp nhất']),
 }
 
 

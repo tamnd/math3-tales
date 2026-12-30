@@ -10,7 +10,7 @@ TEXT = {
         brown='brown', blue='blue', one='spring 1', two='spring 2', three='spring 3', wall='wall', mark='mark', diagonal='diagonal',
         same='symmetric', not_same='not symmetric', push='push', answer='answer', crooked='crooked', straight='straight', steps='steps', forces='forces of the hands',
         right='right angle', turn='the quarter turn', springs='the springs', none='no arrow keeps its line', two_lines='two lines stay', dots='two ways to multiply',
-        equal='equal', differ='not equal', real='real numbers', i='numbers with i', mirror='mirror image', own='its own mirror image', comma=',', x1='steps of the brown teapot', x2='steps of the blue teapot',
+        equal='equal', differ='not equal', real='real numbers', i='imaginary axis', mirror='mirror image', own='its own mirror image', comma=',', x1='steps of the brown teapot', x2='steps of the blue teapot',
         boxes=[('Symmetric matrix', 'the same both ways'), ('Rule of two sides', 'A may change sides'), ('Real eigenvalues', 'no i can get in'), ('Right angles', 'if eigenvalues differ')],
         titles=['Two walls, two carts with teapots, and three springs between them',
                 'Three matrices: two are symmetric about the diagonal, and one is not',
@@ -25,8 +25,8 @@ TEXT = {
         brown='nâu', blue='xanh', one='lò xo 1', two='lò xo 2', three='lò xo 3', wall='tường', mark='vạch', diagonal='đường chéo chính',
         same='đối xứng', not_same='không đối xứng', push='cú đẩy', answer='lời đáp', crooked='lệch', straight='thẳng', steps='số bước', forces='lực của đôi tay',
         right='góc vuông', turn='quay một phần tư vòng', springs='các lò xo', none='không mũi tên nào giữ đường của mình', two_lines='hai đường được giữ', dots='nhân theo hai cách',
-        equal='bằng nhau', differ='khác nhau', real='trục số thực', i='các số có i', mirror='ảnh trong gương', own='trùng với ảnh của mình', comma=';', x1='số bước của ấm nâu', x2='số bước của ấm xanh',
-        boxes=[('Ma trận đối xứng', 'hai chiều như nhau'), ('Quy tắc đổi bên', 'A đứng bên nào cũng được'), ('Giá trị riêng thực', 'không có i'), ('Góc vuông', 'nếu giá trị riêng khác nhau')],
+        equal='bằng nhau', differ='khác nhau', real='trục số thực', i='trục ảo', mirror='ảnh trong gương', own='trùng với ảnh của mình', comma=';', x1='số bước của ấm nâu', x2='số bước của ấm xanh',
+        boxes=[('Ma trận đối xứng', 'hai chiều như nhau'), ('Quy tắc đổi bên', 'A đứng bên nào cũng được'), ('Trị riêng thực', 'không có i'), ('Góc vuông', 'nếu trị riêng khác nhau')],
         titles=['Hai bức tường, hai chiếc xe chở ấm trà và ba lò xo nối giữa chúng',
                 'Ba ma trận: hai ma trận đối xứng qua đường chéo chính, một ma trận không đối xứng',
                 'Ba cú đẩy hai chiếc xe: bước 1 và 0 cần lực 2 và −1, bước 1 và 1 cần lực 1 và 1, bước 1 và −1 cần lực 3 và −3',
@@ -35,7 +35,7 @@ TEXT = {
                 'Hai mũi tên x và y cùng bốn tích: 3 và 3 với ma trận đối xứng, 14 và 9 với ma trận kia',
                 'Mặt phẳng số phức có một số, ảnh của nó ở phía dưới trục thực, và một số thực nằm trên trục',
                 'Hai đường của ma trận B cắt nhau 45 độ',
-                'Từ ma trận đối xứng đến quy tắc, rồi từ quy tắc đến giá trị riêng thực và góc vuông']),
+                'Từ ma trận đối xứng đến quy tắc, rồi từ quy tắc đến trị riêng thực và góc vuông']),
 }
 
 

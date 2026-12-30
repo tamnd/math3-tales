@@ -43,7 +43,7 @@ Thế là có câu trả lời cho ngón tay cái của ông Frederick. Một b�
 
 ## Trục của quả trứng
 
-Ma trận đối xứng có những phương vuông góc mà dọc theo đó nó chỉ kéo giãn. Ở đây là $(1;1)$ với giá trị riêng $8$, và $(1;-1)$ với giá trị riêng $2$. Alice vẽ hai đường thẳng ấy qua chính giữa tờ giấy, rồi đo dọc theo chúng, không đo theo $x$ và $y$ nữa. Gọi $u$ là khoảng đi được dọc theo đường thứ nhất, $v$ là khoảng đi được dọc theo đường thứ hai. Biểu thức dài ngoằng kia trở thành
+Ma trận đối xứng có những phương vuông góc mà dọc theo đó nó chỉ kéo giãn. Ở đây là $(1;1)$ với trị riêng $8$, và $(1;-1)$ với trị riêng $2$. Alice vẽ hai đường thẳng ấy qua chính giữa tờ giấy, rồi đo dọc theo chúng, không đo theo $x$ và $y$ nữa. Gọi $u$ là khoảng đi được dọc theo đường thứ nhất, $v$ là khoảng đi được dọc theo đường thứ hai. Biểu thức dài ngoằng kia trở thành
 
 $$5x^2+6xy+5y^2=8u^2+2v^2$$
 
@@ -55,9 +55,9 @@ Hai đường ấy là hai **trục chính** của quả trứng. Số hạng $6
 
 ## Chiếc hộp
 
-Oliver vừa nhìn thấy số $8$ và số $2$ là đã cầm cưa. Tám lớn hơn hai, nên cậu đóng hộp thật dài theo phương $(1;1)$ và hẹp theo phương $(1;-1)$. Rồi hai đứa cắt một quả trứng bằng bìa để ướm thử. Quả trứng thò ra cả hai bên, như người khách bị xếp nằm ngang trên giường.
+Oliver vừa nhìn thấy số $8$ và số $2$ là đã cầm cưa. Tám lớn hơn hai, nên cậu đóng hộp thật dài theo phương $(1;1)$ và hẹp theo phương $(1;-1)$. Rồi hai bạn cắt một quả trứng bằng bìa để ướm thử. Quả trứng thò ra cả hai bên, như người khách bị xếp nằm ngang trên giường.
 
-Sai ở chỗ nào? Hãy đi từ chính giữa ra dọc theo đường thứ nhất. Ở đó giá trị là $8u^2$. Nó tăng rất dốc, mới đi một gang, $u=1$, đã đến $8$. Trên đường kia giá trị là $2v^2$. Nó tăng thoai thoải, phải đi hai gang, $v=2$, mới đến $8$. Giá trị riêng lớn nghĩa là đường dốc, mà đường dốc thì chóng đến vành.
+Sai ở chỗ nào? Hãy đi từ chính giữa ra dọc theo đường thứ nhất. Ở đó giá trị là $8u^2$. Nó tăng rất dốc, mới đi một gang, $u=1$, đã đến $8$. Trên đường kia giá trị là $2v^2$. Nó tăng thoai thoải, phải đi hai gang, $v=2$, mới đến $8$. Trị riêng lớn nghĩa là đường dốc, mà đường dốc thì chóng đến vành.
 
 ![Hình 4. Giá trị khi đi từ giữa ra, dọc theo hai trục. Đường dốc đến 8 sau 1 gang, đường thoải đến 8 sau 2 gang.](figs/04-vi.svg)
 
@@ -65,7 +65,7 @@ Khoảng cách từ tâm đến vành, đo dọc theo một trục, gọi là **
 
 $$r=\sqrt{\frac c\lambda}$$
 
-| Trục | Giá trị riêng $\lambda$ | Bán trục $\sqrt{8/\lambda}$ | Cả bề ngang quả trứng |
+| Trục | Trị riêng $\lambda$ | Bán trục $\sqrt{8/\lambda}$ | Cả bề ngang quả trứng |
 |---|---|---|---|
 | $(1;1)$ | $8$ | $1$ gang | $2$ gang |
 | $(1;-1)$ | $2$ | $2$ gang | $4$ gang |
@@ -91,19 +91,19 @@ $$r=\sqrt{\frac c\lambda}$$
 | Bắt người ta nằm ngang!
 :::
 
-Trục nằm đúng ở giữa $x$ và $y$, có phải do may mắn không? Đúng vậy. Ấy là vì hai số trên đường chéo chính bằng nhau, đều là $5$. Bảo tàng còn gửi tấm thiếp của quả trứng thứ hai, $5x^2+4xy+2y^2=6$. Ma trận của nó là $\begin{pmatrix}5&2\\2&2\end{pmatrix}$, có giá trị riêng $6$ trên $(2;1)$ và giá trị riêng $1$ trên $(-1;2)$. Hai bán trục là $\sqrt{6/6}=1$ và $\sqrt{6/1}\approx2{,}45$. Quả trứng này nằm nghiêng một góc chẳng ai đoán nổi. Vậy mà hai trục của nó vẫn vuông góc.
+Trục nằm đúng ở giữa $x$ và $y$, có phải do may mắn không? Đúng vậy. Ấy là vì hai số trên đường chéo chính bằng nhau, đều là $5$. Bảo tàng còn gửi tấm thiếp của quả trứng thứ hai, $5x^2+4xy+2y^2=6$. Ma trận của nó là $\begin{pmatrix}5&2\\2&2\end{pmatrix}$, có trị riêng $6$ trên $(2;1)$ và trị riêng $1$ trên $(-1;2)$. Hai bán trục là $\sqrt{6/6}=1$ và $\sqrt{6/1}\approx2{,}45$. Quả trứng này nằm nghiêng một góc chẳng ai đoán nổi. Vậy mà hai trục của nó vẫn vuông góc.
 
 ## Không phải phương trình nào cũng là quả trứng
 
 Giáo sư Abel ngó vào thùng rơm và bảo rằng bảo tàng gặp may. Có những tấm thiếp cũng viết kiểu ấy mà không ai đóng nổi hộp.
 
-Đo theo hai trục của mình, dạng toàn phương nào cũng là $\lambda_1u^2+\lambda_2v^2$. Vì thế chỉ dấu của hai giá trị riêng quyết định đường cong thuộc loại nào. Cả hai dương thì đi phía nào giá trị cũng tăng, và vành khép kín: đó là **đường elip**, hoặc đường tròn nếu hai số bằng nhau. Nếu một trong hai số là số âm thì dọc theo trục của số ấy, giá trị cứ giảm mãi. Đường cong đi luôn không về, và gồm hai nhánh: đó là **đường hypebol**. Nếu một trong hai số bằng $0$ thì dọc theo trục của số ấy, giá trị không thay đổi, và ta được hai đường thẳng song song. Còn nếu cả hai đều âm thì không điểm nào có giá trị dương.
+Đo theo hai trục của mình, dạng toàn phương nào cũng là $\lambda_1u^2+\lambda_2v^2$. Vì thế chỉ dấu của hai trị riêng quyết định đường cong thuộc loại nào. Cả hai dương thì đi phía nào giá trị cũng tăng, và vành khép kín: đó là **đường elip**, hoặc đường tròn nếu hai số bằng nhau. Nếu một trong hai số là số âm thì dọc theo trục của số ấy, giá trị cứ giảm mãi. Đường cong đi luôn không về, và gồm hai nhánh: đó là **đường hypebol**. Nếu một trong hai số bằng $0$ thì dọc theo trục của số ấy, giá trị không thay đổi, và ta được hai đường thẳng song song. Còn nếu cả hai đều âm thì không điểm nào có giá trị dương.
 
-![Hình 6. Năm ma trận đối xứng và những điểm mà dạng toàn phương bằng 1, phía dưới là hai giá trị riêng. Tờ cuối cùng để trống.](figs/06-vi.svg)
+![Hình 6. Năm ma trận đối xứng và những điểm mà dạng toàn phương bằng 1, phía dưới là hai trị riêng. Tờ cuối cùng để trống.](figs/06-vi.svg)
 
-Nhiều khi không cần tính giá trị riêng cũng biết dấu của chúng. Với ma trận cỡ $2\times2$, **định thức** $ac-b^2$ của $\begin{pmatrix}a&b\\b&c\end{pmatrix}$ bằng tích hai giá trị riêng, còn $a+c$ bằng tổng của chúng.
+Nhiều khi không cần tính trị riêng cũng biết dấu của chúng. Với ma trận cỡ $2\times2$, **định thức** $ac-b^2$ của $\begin{pmatrix}a&b\\b&c\end{pmatrix}$ bằng tích hai trị riêng, còn $a+c$ bằng tổng của chúng.
 
-| $ac-b^2$ | Dấu của hai giá trị riêng | Đường cong ứng với một giá trị dương |
+| $ac-b^2$ | Dấu của hai trị riêng | Đường cong ứng với một giá trị dương |
 |---|---|---|
 | lớn hơn $0$, và $a+c>0$ | cùng dương | đường elip hoặc đường tròn |
 | lớn hơn $0$, và $a+c<0$ | cùng âm | không có điểm nào |
@@ -137,13 +137,13 @@ Chiếc hộp lên đường đến bảo tàng: dài $4$ gang, rộng $2$ gang,
 | Đường cong đi mãi, chẳng ai đón về.
 :::
 
-Ngay trong tuần ấy bảo tàng gửi thêm một thùng nữa. Lần này họ đặt một chiếc đĩa để múc xúp, và trong rơm vẫn chỉ có một tấm thiếp. Alice tính ra hai giá trị riêng. Một số là $3$, số kia mang dấu trừ. Ông Frederick đã đặt đất sét lên bàn xoay mất rồi. Một dấu trừ thì gây ra chuyện gì cho đĩa xúp?
+Ngay trong tuần ấy bảo tàng gửi thêm một thùng nữa. Lần này họ đặt một chiếc đĩa để múc xúp, và trong rơm vẫn chỉ có một tấm thiếp. Alice tính ra hai trị riêng. Một số là $3$, số kia mang dấu trừ. Ông Frederick đã đặt đất sét lên bàn xoay mất rồi. Một dấu trừ thì gây ra chuyện gì cho đĩa xúp?
 
 ## Bí mật toán học
 
 > **Dạng toàn phương** hai biến là $ax^2+2bxy+cy^2=\mathbf x\cdot A\mathbf x$ với ma trận đối xứng $A=\begin{pmatrix}a&b\\b&c\end{pmatrix}$. Với $n$ biến, đó là $\mathbf x\cdot A\mathbf x=\mathbf x^{\mathsf T}A\mathbf x$, trong đó $A$ là ma trận đối xứng cỡ $n\times n$.
 >
-> **Trục chính.** Cho $\mathbf q_1,\dots,\mathbf q_n$ là các vector riêng của $A$, độ dài $1$, đôi một vuông góc, với các giá trị riêng $\lambda_1,\dots,\lambda_n$, và đặt $u_i=\mathbf q_i\cdot\mathbf x$. Khi đó
+> **Trục chính.** Cho $\mathbf q_1,\dots,\mathbf q_n$ là các vector riêng của $A$, độ dài $1$, đôi một vuông góc, với các trị riêng $\lambda_1,\dots,\lambda_n$, và đặt $u_i=\mathbf q_i\cdot\mathbf x$. Khi đó
 > $$\mathbf x\cdot A\mathbf x=\lambda_1u_1^2+\dots+\lambda_nu_n^2$$
 >
 > **Bán trục.** Nếu mọi $\lambda_i>0$ và $c>0$ thì các điểm thỏa mãn $\mathbf x\cdot A\mathbf x=c$ tạo thành một đường elip (khi $n=2$) hoặc một mặt elipxôit (khi $n=3$). Bán trục theo phương $\mathbf q_i$ dài $\sqrt{c/\lambda_i}$.
@@ -158,16 +158,16 @@ $u_i$ là tọa độ của điểm dọc theo trục thứ $i$, vậy $u_1$ và
 | Ma trận đối xứng của dạng | Hai chỗ chia nhau số sáu | Dùng được mọi điều đã biết về ma trận đối xứng |
 | Trục chính | Tờ giấy xoay, quả trứng nằm yên | Bỏ được số hạng chứa tích |
 | Bán trục $\sqrt{c/\lambda}$ | Đường dốc là đường ngắn | Tìm chiều dài và chiều rộng |
-| Dấu của giá trị riêng | Kệ hàng có quả trứng, hai nhánh cong, hai đường thẳng | Biết loại đường cong trước khi vẽ |
+| Dấu của trị riêng | Kệ hàng có quả trứng, hai nhánh cong, hai đường thẳng | Biết loại đường cong trước khi vẽ |
 
 ## Thử nghĩ xem
 
 1. Một quả trứng có phương trình $3x^2-2xy+3y^2=8$. Ma trận của nó là gì, nó nằm theo hướng nào, hai bán trục dài bao nhiêu?
-2. $x^2+6xy+y^2=1$ là loại đường cong nào? Không cần tính giá trị riêng.
+2. $x^2+6xy+y^2=1$ là loại đường cong nào? Không cần tính trị riêng.
 3. Bảo tàng viết thư đính chính: phương trình của quả trứng trong truyện là $5x^2+6xy+5y^2=32$. Chiếc hộp phải thay đổi ra sao?
 
 ::: {.answers}
-**Lời giải.** 1. Ma trận là $\begin{pmatrix}3&-1\\-1&3\end{pmatrix}$, có giá trị riêng $2$ trên $(1;1)$ và giá trị riêng $4$ trên $(1;-1)$. Quả trứng dài theo phương $(1;1)$, hai bán trục là $\sqrt{8/2}=2$ và $\sqrt{8/4}\approx1{,}41$. 2. Đường hypebol, vì $1\cdot1-3^2=-8$ là số âm, nên hai giá trị riêng trái dấu. 3. Giá trị gấp bốn nên mọi khoảng cách gấp đôi. Hộp phải dài $8$ gang và rộng $4$ gang. Hướng nằm vẫn như cũ.
+**Lời giải.** 1. Ma trận là $\begin{pmatrix}3&-1\\-1&3\end{pmatrix}$, có trị riêng $2$ trên $(1;1)$ và trị riêng $4$ trên $(1;-1)$. Quả trứng dài theo phương $(1;1)$, hai bán trục là $\sqrt{8/2}=2$ và $\sqrt{8/4}\approx1{,}41$. 2. Đường hypebol, vì $1\cdot1-3^2=-8$ là số âm, nên hai trị riêng trái dấu. 3. Giá trị gấp bốn nên mọi khoảng cách gấp đôi. Hộp phải dài $8$ gang và rộng $4$ gang. Hướng nằm vẫn như cũ.
 :::
 
 ## Ghi chú lịch sử

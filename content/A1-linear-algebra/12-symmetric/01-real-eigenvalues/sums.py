@@ -47,6 +47,10 @@ if __name__ == '__main__':
     # the machine B: directions (1, 0) and (1, -1), and 45 degrees between their lines
     assert times(B, (1, 0)) == (2, 0) and times(B, (1, -1)) == (1, -1)
     assert round(degrees(acos(1 / hypot(1, -1)))) == 45
+    # the quarter turn has the eigenvalue i, and with -i in place of i the eigenvalue -i
+    assert times(TURN, (1, -1j)) == (1j, 1) == (1j * 1, 1j * -1j) and times(TURN, (1, 1j)) == (-1j, 1) == (-1j * 1, -1j * 1j)
+    # one piece of the rule: the -1 meets the 2 of x and the 3 of y on both sides
+    assert K[0][1] * X[1] * Y[0] == X[1] * K[1][0] * Y[0] == -6
     # a number with an i, times its mirror image
     assert (2 + 3j) * (2 - 3j) == 13
     # think about it

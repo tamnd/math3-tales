@@ -59,6 +59,8 @@ if __name__ == '__main__':
     # the three steps
     lam, qt = [[1, 0], [0, 3]], [list(r) for r in zip(*Q, strict=True)]
     assert close(product(product(Q, lam), qt), K) and close(product(qt, Q), [[1, 0], [0, 1]])
+    lengths = times(qt, X)
+    assert [round(v, 2) for v in lengths] == [2.83, 1.41] and [round(v, 2) for v in times(lam, lengths)] == [2.83, 4.24]
     # the ring
     assert times(RING, (1, 1, 1)) == (1, 1, 1)
     for v in ((1, -1, 0), (1, 0, -1), (1, 1, -2), (2, -1, -1)):
@@ -71,6 +73,7 @@ if __name__ == '__main__':
     power = [[1, 0], [0, 1]]
     for _ in range(10):
         power = product(power, K)
+    assert 1 / 2 + 59049 / 2 == 29525 and 1 / 2 - 59049 / 2 == -29524
     assert power == [[29525, -29524], [-29524, 29525]] and 3 ** 10 == 59049 and (59049 + 1) / 2 == 29525
     # think about it
     assert shadow((4, 2), (1, 1)) == (3, 3) and shadow((4, 2), (1, -1)) == (1, -1) and times(K, (4, 2)) == (6, 0)

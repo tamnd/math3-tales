@@ -61,7 +61,7 @@ Gặp giá trị nhỏ là gặp tin mừng. Hướng nào giá trị tăng ch�
 
 Lấy một viên bi và một hộp trứng rỗng bằng giấy bồi, loại có những chóp nhọn nhô lên giữa các hốc. Tìm ba chỗ mà viên bi có thể nằm yên nếu đặt thật khéo: đáy một cái hốc, đỉnh một cái chóp, và bờ thấp ngăn giữa hai hốc cạnh nhau. Rồi khẽ đẩy viên bi về nhiều phía.
 
-| Chỗ đặt | Đẩy thì sao | Hai giá trị riêng | Tên gọi |
+| Chỗ đặt | Đẩy thì sao | Hai trị riêng | Tên gọi |
 |---|---|---|---|
 | Đáy hốc | Đẩy về phía nào viên bi cũng quay lại | đều dương | bát |
 | Đỉnh chóp | Đẩy về phía nào viên bi cũng lăn mất | đều âm | đỉnh đồi |
@@ -69,7 +69,7 @@ Lấy một viên bi và một hộp trứng rỗng bằng giấy bồi, loại 
 
 ![Hình 3. Hộp trứng nhìn từ trên xuống. Giữa hai hốc cạnh nhau có một chỗ hình yên ngựa.](figs/04-vi.svg)
 
-Ở cả ba chỗ, mặt giấy đều nằm ngang. Vậy chỉ biết mặt nằm ngang thì chưa biết gì cả. Phải xem hình dáng chung quanh, mà hình dáng ấy do dấu của hai giá trị riêng quyết định.
+Ở cả ba chỗ, mặt giấy đều nằm ngang. Vậy chỉ biết mặt nằm ngang thì chưa biết gì cả. Phải xem hình dáng chung quanh, mà hình dáng ấy do dấu của hai trị riêng quyết định.
 
 Với hộp trứng thì mắt nhìn ra ngay. Còn ở một chiếc bát đất, chỗ dốc thường quá nhẹ, mắt không thấy được. Đây là bốn chiếc bát trên kệ, và một viên bi.
 
@@ -83,24 +83,24 @@ Nếu bạn lỡ giữ lại chiếc bát thứ tư thì cũng đừng buồn. C
 
 ## Câu đố
 
-1. Ma trận của hai chiếc chìa khóa là $\begin{pmatrix}4&2\\2&4\end{pmatrix}$. Hai trục của nó là gì, với những giá trị riêng nào?
-2. Một ma trận có vector riêng $(1;0)$ ứng với giá trị riêng $2$ và vector riêng $(1;1)$ ứng với giá trị riêng $3$. Nó có thể đối xứng không?
+1. Ma trận của hai chiếc chìa khóa là $\begin{pmatrix}4&2\\2&4\end{pmatrix}$. Hai trục của nó là gì, với những trị riêng nào?
+2. Một ma trận có vector riêng $(1;0)$ ứng với trị riêng $2$ và vector riêng $(1;1)$ ứng với trị riêng $3$. Nó có thể đối xứng không?
 3. Bát, máng hay yên ngựa? $3x^2+2xy+3y^2$, rồi $x^2+2xy+y^2$, rồi $x^2+6xy+2y^2$.
 4. Một quả trứng có phương trình $2x^2+2xy+2y^2=3$. Nó nằm theo hướng nào, và hộp phải dài rộng bao nhiêu?
 5. Bảo tàng đã trả lời ba lá thư. Giá trị là $4$ tại $(1;0)$, cũng là $4$ tại $(0;1)$, và là $6$ tại $(1;1)$. Hãy tìm lại cả biểu thức. Quả trứng này nằm theo hướng nào?
 6. Cho $A=\begin{pmatrix}3&1\\1&3\end{pmatrix}$. Dùng các trục để tìm xem $A^5$ đưa mũi tên $(2;0)$ đến đâu, mà không phải nhân ma trận với chính nó.
 7. Hãy tách $\begin{pmatrix}4&2\\2&5\end{pmatrix}$ thành hai nửa $LL^{\mathsf T}$. Có thể giảm số $5$ xuống đến đâu mà vẫn còn tách được?
-8. Một ma trận đối xứng hai hàng có các giá trị riêng $8$ và $3$. Một mũi tên được $7{,}9$ điểm. Tính theo bình phương, bao nhiêu phần của mũi tên thuộc về người thắng, và nó lệch khỏi người thắng chừng mấy độ?
+8. Một ma trận đối xứng hai hàng có các trị riêng $8$ và $3$. Một mũi tên được $7{,}9$ điểm. Tính theo bình phương, bao nhiêu phần của mũi tên thuộc về người thắng, và nó lệch khỏi người thắng chừng mấy độ?
 9. Lấy $M=\begin{pmatrix}1&4\\0&1\end{pmatrix}$, một ma trận không đối xứng. Ma trận $M^{\mathsf T}M$ có đối xứng không? Nó có phải là bát không?
 
 ::: {.answers}
 **Lời giải.**
 
-1. $(1;1)$ được đưa đến $(6;6)$, còn $(1;-1)$ được đưa đến $(2;-2)$. Vậy đó là hai trục, với giá trị riêng $6$ và $2$.
-2. Không. Với ma trận đối xứng, hai vector riêng ứng với hai giá trị riêng khác nhau phải vuông góc, mà tích vô hướng của hai vector này lại bằng $1$.
+1. $(1;1)$ được đưa đến $(6;6)$, còn $(1;-1)$ được đưa đến $(2;-2)$. Vậy đó là hai trục, với trị riêng $6$ và $2$.
+2. Không. Với ma trận đối xứng, hai vector riêng ứng với hai trị riêng khác nhau phải vuông góc, mà tích vô hướng của hai vector này lại bằng $1$.
 3. Biểu thức đầu là bát, vì $3\cdot3-1^2=8$ và $3$ đều dương. Biểu thức thứ hai là máng, vì nó bằng $(x+y)^2$ và bằng $0$ dọc theo $(1;-1)$. Biểu thức thứ ba là yên ngựa, vì $1\cdot2-3^2=-7$. Tại $(1;-1)$ nó có giá trị $-3$.
-4. Ma trận $\begin{pmatrix}2&1\\1&2\end{pmatrix}$ có giá trị riêng $3$ trên $(1;1)$ và $1$ trên $(1;-1)$. Hai bán trục là $\sqrt{3/3}=1$ và $\sqrt{3/1}\approx1{,}73$. Hộp dài khoảng $3{,}46$ theo phương $(1;-1)$ và rộng $2$.
-5. Tại $(1;0)$ chỉ còn số đứng trước $x^2$, tại $(0;1)$ chỉ còn số đứng trước $y^2$. Tại $(1;1)$ cả ba số cộng lại, nên số đứng trước $xy$ là $6-4-4=-2$. Biểu thức là $4x^2-2xy+4y^2$. Giá trị riêng là $3$ trên $(1;1)$ và $5$ trên $(1;-1)$, vậy quả trứng dài theo phương $(1;1)$.
+4. Ma trận $\begin{pmatrix}2&1\\1&2\end{pmatrix}$ có trị riêng $3$ trên $(1;1)$ và $1$ trên $(1;-1)$. Hai bán trục là $\sqrt{3/3}=1$ và $\sqrt{3/1}\approx1{,}73$. Hộp dài khoảng $3{,}46$ theo phương $(1;-1)$ và rộng $2$.
+5. Tại $(1;0)$ chỉ còn số đứng trước $x^2$, tại $(0;1)$ chỉ còn số đứng trước $y^2$. Tại $(1;1)$ cả ba số cộng lại, nên số đứng trước $xy$ là $6-4-4=-2$. Biểu thức là $4x^2-2xy+4y^2$. Trị riêng là $3$ trên $(1;1)$ và $5$ trên $(1;-1)$, vậy quả trứng dài theo phương $(1;1)$.
 6. $(2;0)=(1;1)+(1;-1)$. Trên trục thứ nhất, nhân năm lần với $4$ được $4^5=1024$. Trên trục thứ hai, nhân năm lần với $2$ được $2^5=32$. Kết quả là $1024\,(1;1)+32\,(1;-1)=(1056;992)$.
 7. $L=\begin{pmatrix}2&0\\1&2\end{pmatrix}$. Nếu thay số $5$ bằng $s$, số cuối cùng của $L$ là $\sqrt{s-1}$. Khi $s=1$, số ấy bằng $0$ và chiếc bát đã thành máng. Vậy $s$ phải lớn hơn $1$.
 8. Gọi $s$ là phần thuộc về người thắng. Ta có $8s+3(1-s)=7{,}9$, nên $s=0{,}98$. Bóng trên người thắng dài $\sqrt{0{,}98}\approx0{,}99$ lần mũi tên, ứng với góc khoảng $8$ độ.
@@ -111,10 +111,10 @@ Nếu bạn lỡ giữ lại chiếc bát thứ tư thì cũng đừng buồn. C
 
 | Truyện | Ý chính | Hình ảnh để nhớ | Chỗ cần cẩn thận |
 |---|---|---|---|
-| 1 | Ma trận đối xứng có các giá trị riêng thực và các trục vuông góc | Hai ấm trà đẩy nhau mạnh như nhau | Giá trị riêng thực chưa đủ để ma trận đối xứng |
-| 2 | $A=Q\Lambda Q^{\mathsf T}$: đo theo các trục, kéo giãn, rồi ghép lại | Hai ấm trà và hai khúc nhạc của chúng | Giá trị riêng bị lặp thì phải tự chọn các trục vuông góc |
-| 3 | Ma trận đối xứng vẽ ra quả trứng có các bán trục $\sqrt{c/\lambda}$ | Tờ giấy xoay, quả trứng nằm yên | Giá trị riêng lớn ứng với trục ngắn |
-| 4 | Mọi giá trị riêng đều dương đúng khi mặt cong là chiếc bát | Viên bi lăn về đáy | Các số dương trong ma trận chưa nói lên điều gì, và một định thức con chính bằng $0$ che mất những gì đứng sau |
+| 1 | Ma trận đối xứng có các trị riêng thực và các trục vuông góc | Hai ấm trà đẩy nhau mạnh như nhau | Trị riêng thực chưa đủ để ma trận đối xứng |
+| 2 | $A=Q\Lambda Q^{\mathsf T}$: đo theo các trục, kéo giãn, rồi ghép lại | Hai ấm trà và hai khúc nhạc của chúng | Trị riêng bị lặp thì phải tự chọn các trục vuông góc |
+| 3 | Ma trận đối xứng vẽ ra quả trứng có các bán trục $\sqrt{c/\lambda}$ | Tờ giấy xoay, quả trứng nằm yên | Trị riêng lớn ứng với trục ngắn |
+| 4 | Mọi trị riêng đều dương đúng khi mặt cong là chiếc bát | Viên bi lăn về đáy | Các số dương trong ma trận chưa nói lên điều gì, và một định thức con chính bằng $0$ che mất những gì đứng sau |
 | 5 | Chiếc bát tách được thành hai nửa, $A=LL^{\mathsf T}$ | Chiếc khuôn và ảnh trong gương | Gặp số không dương dưới dấu căn thì ma trận không phải là bát |
 | 6 | Thương Rayleigh tìm ra các trục bằng một cuộc thi | Mũi tên không bị lệch sang bên nào | Cuộc thi chỉ công bằng với ma trận đối xứng |
 

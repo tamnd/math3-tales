@@ -2,15 +2,15 @@
 from math import cos, pi, sin, sqrt
 
 from sheet import BLUE, GREY, INK, ORANGE, PALE, Sheet, both
-from sums import P1, P2, K, X, places, shadow, times, tunes
+from sums import P1, P2, K, X, dot, places, shadow, times, tunes
 
 BROWN, SKY, GREEN, PLUM = '#a5744f', '#4f86ad', '#2f7d4f', '#8a5aa8'
 TEXT = {
     'en': dict(
         brown='brown', blue='blue', time='time', right='to the right', mark='mark', slow='slow tune', quick='quick tune', sum='sum', difference='difference', both='on each teapot',
         shadows='shadows', arrow='the arrow', not_arrow='sum of the shadows', c=',', x1='steps of the brown teapot', x2='steps of the blue teapot', own='own spring', room='room', answer='answer to w',
-        steps=['1. Drop the shadows', '2. Stretch each one', '3. Put them together'], one='times 1', three='times 3', free='dashed: 60°', chosen='in colour: 90°', first='first shadow', second='second shadow',
-        boxes=[('Symmetric matrix', 'the same both ways'), ('Square cross', 'perpendicular lines'), ('Shadows', 'one for each line'), ('Own numbers', 'stretch each shadow'), ('Sum of shadows', 'the whole matrix'), ('Powers and tunes', 'change the numbers')],
+        steps=['1. Drop the shadows', '2. Stretch each one', '3. Put them together'], lengths='lengths', und='and', one='times 1', three='times 3', free='dashed: 60°', chosen='in colour: 90°', first='first shadow', second='second shadow',
+        boxes=[('Symmetric matrix', 'the same both ways'), ('Eigenvectors', 'cross at right angles'), ('Shadows', 'one for each line'), ('Own numbers', 'stretch each shadow'), ('Sum of shadows', 'the whole matrix'), ('Powers and tunes', 'change the numbers')],
         titles=['Two strips with the paths of the brown and the blue teapot over time: both swing in an irregular way',
                 'Four curves: the slow tune, the quick tune, their sum on the brown teapot and their difference on the blue one',
                 'The arrow (3, 1) with its shadows (2, 2) and (1, −1) on two perpendicular lines',
@@ -23,15 +23,15 @@ TEXT = {
     'vi': dict(
         brown='ấm nâu', blue='ấm xanh', time='thời gian', right='sang phải', mark='vạch', slow='khúc chậm', quick='khúc nhanh', sum='tổng', difference='hiệu', both='ở mỗi ấm',
         shadows='bóng', arrow='mũi tên', not_arrow='tổng hai cái bóng', c=';', x1='số bước của ấm nâu', x2='số bước của ấm xanh', own='lò xo riêng', room='căn phòng', answer='lời đáp cho w',
-        steps=['1. Đổ bóng', '2. Kéo từng cái bóng', '3. Ghép lại'], one='nhân 1', three='nhân 3', free='nét đứt: 60°', chosen='nét liền: 90°', first='cái bóng thứ nhất', second='cái bóng thứ hai',
-        boxes=[('Ma trận đối xứng', 'hai chiều như nhau'), ('Các đường vuông góc', 'mỗi đường một phương'), ('Những cái bóng', 'mỗi đường một cái'), ('Giá trị riêng', 'kéo từng cái bóng'), ('Tổng các bóng', 'được cả ma trận'), ('Lũy thừa, khúc nhạc', 'chỉ thay con số')],
+        steps=['1. Đổ bóng', '2. Kéo giãn từng bóng', '3. Ghép lại'], lengths='độ dài', und='và', one='nhân 1', three='nhân 3', free='nét đứt: 60°', chosen='nét liền: 90°', first='cái bóng thứ nhất', second='cái bóng thứ hai',
+        boxes=[('Ma trận đối xứng', 'hai chiều như nhau'), ('Các vector riêng', 'cắt nhau thành góc vuông'), ('Những cái bóng', 'mỗi đường một cái'), ('Trị riêng', 'kéo giãn từng bóng'), ('Tổng các bóng', 'được cả ma trận'), ('Lũy thừa, khúc nhạc', 'chỉ thay con số')],
         titles=['Hai dải ghi đường đi của ấm nâu và ấm xanh theo thời gian: cả hai lắc không đều',
                 'Bốn đường cong: khúc chậm, khúc nhanh, tổng của chúng ở ấm nâu và hiệu của chúng ở ấm xanh',
                 'Mũi tên (3; 1) cùng hai cái bóng (2; 2) và (1; −1) trên hai đường vuông góc',
                 'Mũi tên (3; 1) trên hai đường cắt nhau 45 độ, hai cái bóng (3; 0) và (1; −1) cộng lại thành (4; 0)',
                 'Ba hình: hai cái bóng (2; 2) và (1; −1), hai cái bóng sau khi kéo (2; 2) và (3; −3), rồi tổng (5; −1)',
                 'Mũi tên q dựng đứng trên mặt sàn vuông góc với nó, mũi tên w và lời đáp đều nằm trên sàn',
-                'Ba ấm trà xếp thành vòng nối bằng lò xo, và mặt phẳng của giá trị riêng 4 có một cặp 60 độ và một cặp 90 độ',
+                'Ba ấm trà xếp thành vòng nối bằng lò xo, và mặt phẳng của trị riêng 4 có một cặp 60 độ và một cặp 90 độ',
                 'Ma trận của lò xo bằng 1 lần ma trận bóng thứ nhất cộng 3 lần ma trận bóng thứ hai',
                 'Con đường từ ma trận đối xứng qua các đường vuông góc và những cái bóng đến lũy thừa và khúc nhạc']),
 }
@@ -67,6 +67,9 @@ def two_tunes(t, num):
     s = Sheet(700, 430)
     strip(s, 60, 72, lambda u: tunes(u)[0], GREEN, t['slow'], t['both'])
     strip(s, 150, 72, lambda u: tunes(u)[1], PLUM, t['quick'], t['both'])
+    s.text(142, 60 - 36 + 5, '½', '#666', 'end', size=15)
+    s.text(142, 150 - 36 + 5, '½', '#666', 'end', size=15)
+    s.text(142, 270 - 44 + 5, '1', '#666', 'end', size=15)
     s.line(16, 210, 684, 210, PALE, 2)
     strip(s, 270, 44, lambda u: places(u)[0], BROWN, t['brown'], t['sum'])
     strip(s, 370, 44, lambda u: places(u)[1], SKY, t['blue'], t['difference'])
@@ -132,13 +135,17 @@ def bad_shadows(t, num):
 
 
 def three_steps(t, num):
-    s = Sheet(700, 300)
+    s = Sheet(700, 312)
+    one, two = (round(dot(X, v) / sqrt(2), 2) for v in ((1, 1), (1, -1)))
+    lengths = ((one, two), (one, round(3 * dot(X, (1, -1)) / sqrt(2), 2)), (0, 0))
     panels = (((2, 2), (1, -1), None), ((2, 2), (3, -3), None), ((2, 2), (3, -3), (5, -1)))
     for i, ((one, two, whole), title, name) in enumerate(zip(panels, t['steps'], ('Qᵀ', 'Λ', 'Q'), strict=True)):
         x0 = 12 + 232 * i
         s.rect(x0, 40, 212, 210, '#fbf9f4', '#cbbf9f', 1.2, 6)
         s.text(x0 + 106, 26, title, bold=True, size=15)
-        s.text(x0 + 106, 282, name, bold=True, size=20)
+        s.text(x0 + 106, 276, name, bold=True, size=20)
+        a, b = lengths[i]
+        s.text(x0 + 106, 302, f"{t['lengths']}: {num(a)} {t['und']} {num(b)}" if i < 2 else f"{pair(t, (2, 2))} + {pair(t, (3, -3))}", '#555', size=14)
 
         def p(x, y, x0=x0):
             return x0 + 18 + 34 * x, 126 - 34 * y

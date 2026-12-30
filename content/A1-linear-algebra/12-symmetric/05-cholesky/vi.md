@@ -69,7 +69,7 @@ Muốn thử lại, hãy nhìn dọc theo một hàng của $L$. Tổng bình ph
 
 Oliver muốn xem khi nào thì hỏng việc, và cậu đã có sẵn một ma trận: $\begin{pmatrix}1&2\\2&3\end{pmatrix}$. Mọi số trong đó đều dương. Hai bước đầu là $\sqrt1=1$ và $2/1=2$. Vị trí cuối cần $3$, nhưng $2\cdot2=4$ đã có ở đó rồi. Còn lại $-1$, mà số này không có căn bậc hai thực.
 
-Đó không phải là lỗi của cách làm. Nếu các số trên đường chéo của $L$ đều dương thì theo cánh cửa thứ ba, $LL^{\mathsf T}$ là ma trận của một chiếc bát. Vậy ma trận nào không phải là bát thì phải hỏng ở đâu đó, và nó hỏng đúng lúc khai căn. Các số dưới dấu căn chính là những phần tử trụ của cánh cửa thứ năm. Nếu chúng đều dương, ta biết đó là bát, mà lại có luôn một nửa của nó. Vì thế, khi cần biết một ma trận có xác định dương hay không, máy tính không đi tìm giá trị riêng. Nó cứ bắt tay vào đúc, rồi xem khuôn có vỡ không.
+Đó không phải là lỗi của cách làm. Nếu các số trên đường chéo của $L$ đều dương thì theo cánh cửa thứ ba, $LL^{\mathsf T}$ là ma trận của một chiếc bát. Vậy ma trận nào không phải là bát thì phải hỏng ở đâu đó, và nó hỏng đúng lúc khai căn. Các số dưới dấu căn chính là những phần tử trụ của cánh cửa thứ năm. Nếu chúng đều dương, ta biết đó là bát, mà lại có luôn một nửa của nó. Vì thế, khi cần biết một ma trận có xác định dương hay không, máy tính không đi tìm trị riêng. Nó cứ bắt tay vào đúc, rồi xem khuôn có vỡ không.
 
 ## Hai cầu thang
 
@@ -136,7 +136,7 @@ Vậy căn bậc hai của một ma trận là một nửa đi kèm ảnh trong 
 | Gặp âm xin nghỉ, không cần tìm khuôn.
 :::
 
-Ông Frederick giữ lại chiếc bình có hai nửa cái miệng. Nó đứng ở cửa sổ, và khách nào vào cũng hỏi mua. Hôm sau ông thử một loại đất sét mới. Ông cầm mép một tấm đất tròn mà kéo, và nó không còn tròn nữa. Có một hướng nó giãn nhiều hơn mọi hướng khác. Ông xoay tấm đất, kéo lại, mà vẫn không tìm ra đó là hướng nào. Các giá trị riêng sẽ cho biết, nhưng chỉ vì việc này mà phải tìm hết chúng sao? Một chiếc máy thích hướng nào nhất?
+Ông Frederick giữ lại chiếc bình có hai nửa cái miệng. Nó đứng ở cửa sổ, và khách nào vào cũng hỏi mua. Hôm sau ông thử một loại đất sét mới. Ông cầm mép một tấm đất tròn mà kéo, và nó không còn tròn nữa. Có một hướng nó giãn nhiều hơn mọi hướng khác. Ông xoay tấm đất, kéo lại, mà vẫn không tìm ra đó là hướng nào. Các trị riêng sẽ cho biết, nhưng chỉ vì việc này mà phải tìm hết chúng sao? Một chiếc máy thích hướng nào nhất?
 
 ## Bí mật toán học
 

@@ -22,16 +22,16 @@ TEXT = {
     'vi': dict(
         c=';', inside='nhỏ hơn 8: bên trong', outside='lớn hơn 8: bên ngoài', mixed='6 cho x với y', half='3 và 3', paper='tờ giấy', turned='tờ giấy đã xoay', value='giá trị', distance='khoảng cách từ tâm, tính bằng gang tay',
         rim='vành: 8', wrong='hộp của Oliver', fits='hộp vừa khít', long='4 gang', wide='2 gang', moves='nơi các điểm đi đến', level='những điểm có giá trị 8',
-        names=dict(ellipse='đường elip', circle='đường tròn', hyperbola='đường hypebol', lines='hai đường thẳng', nothing='không có điểm'), values='giá trị riêng', to='và',
-        boxes=[('Phương trình', 'thử tại từng điểm'), ('Ma trận đối xứng', 'chia đôi số trước xy'), ('Vector riêng', 'vẽ hai trục'), ('Giá trị riêng', 'xem dấu của chúng'), ('Bán trục', 'lấy căn của c/λ'), ('Chiếc hộp', 'dài ở nơi λ nhỏ')],
+        names=dict(ellipse='đường elip', circle='đường tròn', hyperbola='đường hypebol', lines='hai đường thẳng', nothing='không có điểm'), values='trị riêng', to='và',
+        boxes=[('Phương trình', 'thử tại từng điểm'), ('Ma trận đối xứng', 'chia đôi số trước xy'), ('Vector riêng', 'vẽ hai trục'), ('Trị riêng', 'xem dấu của chúng'), ('Bán trục', 'lấy căn của c/λ'), ('Chiếc hộp', 'dài ở nơi λ nhỏ')],
         titles=['Lưới điểm cùng giá trị của biểu thức. Những điểm có giá trị nhỏ hơn 8 nằm trong một hình bầu dục nghiêng',
                 'Bảng có hàng x, y và cột x, y: 5, 3, 3, 5. Số 6 được chia thành hai số 3',
                 'Cùng một quả trứng nghiêng vẽ hai lần: trên tờ giấy đặt thẳng với trục x, y và trên tờ giấy đã xoay với trục u, v',
                 'Hai đường cong bắt đầu từ 0: đường dốc lên đến 8 ở khoảng cách 1, đường thoải lên đến 8 ở khoảng cách 2',
                 'Hai chiếc hộp với cùng một quả trứng: ở hộp thứ nhất trứng thò ra hai bên, ở hộp thứ hai trứng nằm vừa',
-                'Năm tờ giấy: đường elip, đường tròn, đường hypebol, hai đường thẳng song song và một tờ trống, kèm giá trị riêng',
+                'Năm tờ giấy: đường elip, đường tròn, đường hypebol, hai đường thẳng song song và một tờ trống, kèm trị riêng',
                 'Hai đường elip: đường thứ nhất dài về góc trên bên phải, đường thứ hai dài về góc dưới bên phải',
-                'Con đường từ phương trình qua ma trận, vector riêng, giá trị riêng và bán trục đến chiếc hộp']),
+                'Con đường từ phương trình qua ma trận, vector riêng, trị riêng và bán trục đến chiếc hộp']),
 }
 
 
