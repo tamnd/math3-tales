@@ -10,7 +10,7 @@ TEXT = {
     'en': dict(
         left='powers', right='turning over', slip='slip', square='square: half power 1', other='no square: half power −1',
         l='left machine', r='right machine', turn='turn over', rest='remainder', differ='they do not agree: 561 is not prime', ok='the only answers of a prime',
-        fooled='fooled', honest='honest', dbl='times 2', places='places', want3='no square', want5='always 1', sym='symbols: −1 · 1 = −1', pw='but the power is 1 here, not −1',
+        fooled='fooled', honest='honest', dbl='times 2', places='places', want3='no square: symbol −1', want5='a square: symbol 1', sym='right machine: −1 · 1 = −1', pw='left machine: with 5 places it gives 1, so it cannot say −1',
         questions='questions', chance='chance at most', list=['1/2', '1/4', '1/8', '1/16', '1/32', '1/64', '1/128', '1/256'],
         road=[('Half exponent', 'only 1 or −1'), ('Turning over', 'the symbol, no divisor'), ('Two machines', 'do they agree?'),
               ('One honest base', 'one always exists'), ('Pairs', 'at least half honest'), ('The coin', 'half the doubt each time')],
@@ -22,12 +22,12 @@ TEXT = {
                 'Bars for one to eight questions, each half as high as the one before',
                 'Six steps: half exponent, turning over, two machines, one honest base, pairs, the coin']),
     'vi': dict(
-        left='lũy thừa', right='lật ngược', slip='phiếu', square='số chính phương: nửa chừng ra 1', other='không chính phương: nửa chừng ra −1',
+        left='lũy thừa', right='lật ngược', slip='phiếu', square='chỗ chính phương: ra 1', other='chỗ khác: ra −1',
         l='máy bên trái', r='máy bên phải', turn='lật ngược', rest='số dư', differ='không khớp: 561 không nguyên tố', ok='số nguyên tố chỉ ra hai kết quả này',
-        fooled='bị lừa', honest='thật thà', dbl='nhân 2', places='chỗ', want3='không chính phương', want5='luôn là 1', sym='ký hiệu: −1 · 1 = −1', pw='nhưng lũy thừa ở đây là 1, không phải −1',
+        fooled='bị lừa', honest='thật thà', dbl='nhân 2', places='chỗ', want3='không chính phương: ký hiệu −1', want5='chính phương: ký hiệu 1', sym='máy bên phải: −1 · 1 = −1', pw='máy bên trái: ở bàn 5 chỗ ra 1, nên không thể nói −1',
         questions='số câu hỏi', chance='xác suất nhiều nhất', list=['1/2', '1/4', '1/8', '1/16', '1/32', '1/64', '1/128', '1/256'],
         road=[('Nửa số mũ', 'chỉ ra 1 hoặc −1'), ('Lật ngược', 'ký hiệu, không cần ước'), ('Hai chiếc máy', 'có khớp nhau không?'),
-              ('Một cơ số thật thà', 'lúc nào cũng có'), ('Ghép cặp', 'ít nhất nửa thật thà'), ('Đồng xu', 'mỗi lần bớt nửa ngờ')],
+              ('Một cơ số thật thà', 'lúc nào cũng có'), ('Ghép cặp', 'ít nhất một nửa thật thà'), ('Đồng xu', 'mối ngờ giảm một nửa')],
         titles=['Hai chiếc máy đứng quay lưng vào nhau trên bàn. Máy trái tính lũy thừa, máy phải lật ngược các số. Bác gác cửa và Alice đứng bên',
                 'Bàn 13 chỗ. Các chỗ 1, 3, 4, 9, 10 và 12 màu xanh, sáu chỗ còn lại màu cam',
                 'Bên trái: 5 lũy thừa 280 dư 67. Bên phải: ký hiệu 5 trên 561 lật thành 561 trên 5, rồi 1 trên 5, bằng 1',
@@ -135,7 +135,7 @@ def partners(t, num):
 
 
 def eleven(t, num):
-    s = Sheet(700, 300)
+    s = Sheet(700, 326)
     for cx, p, words in ((170, 3, t['want3']), (490, 5, t['want5'])):
         s.ring(cx, 112, 78, colour=PALE, width=3, dash='')
         for i in range(p):
@@ -143,11 +143,11 @@ def eleven(t, num):
             here = i == 11 % p
             s.dot(x, y, ORANGE if here and p == 3 else BLUE if here else '#a9a9a9', 19 if here else 13)
             s.text(x, y + 6, i, '#fff', bold=True)
-        s.text(cx, 108, 11, size=26, bold=True)
-        s.text(cx, 130, f"{p} {t['places']}", size=14)
-        s.text(cx, 222, words, bold=True)
-    s.text(350, 256, t['sym'], bold=True)
-    s.text(490, 284, t['pw'], size=15)
+        s.text(cx, 118, f"{p} {t['places']}", size=17, bold=True)
+        s.text(cx, 220, f'11 = {11 // p} · {p} + {11 % p}', bold=True)
+        s.text(cx, 244, words, size=15)
+    s.text(350, 284, t['sym'], bold=True)
+    s.text(350, 312, t['pw'], bold=True)
     return s
 
 
