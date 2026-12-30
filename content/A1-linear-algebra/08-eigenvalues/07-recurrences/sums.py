@@ -1,81 +1,58 @@
-"""Every number of A1 8.7 that a reader can check."""
-from fractions import Fraction as F
-from itertools import product
+"""Numbers of A1 8.7: rabbits month by month, the golden number and other rules that look back two steps."""
 from math import sqrt
 
+M = ((1, 1), (1, 0))
 PHI, PSI = (1 + sqrt(5)) / 2, (1 - sqrt(5)) / 2
 
 
-def months(grown, small, n, new=1):
-    """The herd in n months: each grown pair brings `new` small pairs, and each small pair grows up."""
-    out = [(grown, small)]
-    for _ in range(n - 1):
-        g, s = out[-1]
-        out.append((g + s, new * g))
-    return out
+def go(m, v):
+    return tuple(sum(a * b for a, b in zip(r, v, strict=True)) for r in m)
 
 
-def rule(p, q, a, b, n):
+def run(p, q, a, b, n):
+    """The first n numbers of the rule: next = p times this + q times the one before."""
     out = [a, b]
     while len(out) < n:
         out.append(p * out[-1] + q * out[-2])
     return out
 
 
-# the herd of Edmund in twelve months, and one year later
-herd = months(0, 1, 24)
-total = [g + s for g, s in herd]
-assert herd[:6] == [(0, 1), (1, 0), (1, 1), (2, 1), (3, 2), (5, 3)]
-assert total[:12] == [1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144] and herd[11] == (89, 55)
-assert total[23] == 46368 == 144 * 322 and round(PHI ** 12) == 322
+def farm(n):
+    """(young pairs, grown pairs) in the months 1 to n."""
+    out = [(1, 0)]
+    while len(out) < n:
+        young, grown = out[-1]
+        out.append((grown, grown + young))
+    return out
 
-# the quotients
-assert [round(total[k + 1] / total[k], 3) for k in range(8)] == [1, 2, 1.5, 1.667, 1.6, 1.625, 1.615, 1.619]
-assert round(144 / 89, 3) == 1.618
 
-# the form of Edmund: 3 crates in the fourth month, and then 1.5 times as many each month
-crates = [3 * F(3, 2) ** k for k in range(9)]
-assert crates[0] == total[3] and round(crates[8]) == 77
-assert all(c < t for c, t in zip(crates[1:], total[4:12], strict=True))
-assert total[2] * 2 ** 9 == 1024
+F = run(1, 1, 0, 1, 40)
 
-# the two numbers of the machine
-assert round(PHI, 3) == 1.618 and round(PSI, 3) == -.618
-assert abs(PHI * PSI + 1) < 1e-12 and abs(PHI + PSI - 1) < 1e-12 and round(1 / PHI, 3) == .618
-
-# the grown pairs beside the road: each number is -0.618 times the last one
-beside = [g - PHI * s for g, s in herd]
-assert [round(x, 3) for x in beside[:7]] == [-1.618, 1, -.618, .382, -.236, .146, -.09]
-assert all(abs(beside[k + 1] - PSI * beside[k]) < 1e-9 for k in range(12))
-assert 0 < beside[11] < .01 and round(beside[3], 1) == .4
-
-# the formula, and the nearest whole number
-assert all(abs((PHI ** n - PSI ** n) / sqrt(5) - total[n - 1]) < 1e-6 for n in range(1, 25))
-assert all(round(PHI ** n / sqrt(5)) == total[n - 1] for n in range(1, 25))
-assert round(PHI ** 12 / sqrt(5), 3) == 144.001
-
-# the play: which numbers of the form are right to one part in a hundred in each of twelve months
-good = [t for t in range(1400, 1801) if all(abs(144 * (t / 1000) ** n / total[11 + n] - 1) < .01 for n in range(1, 13))]
-assert good == [1617, 1618, 1619]
-
-# thirty ships, and seven of them with children
-assert 2 * 30 + 7 == 67 and 144 - 67 == 77
-assert round(100 / PHI) == 62 and round(77 * PHI / PHI) == 77
-
-# puzzle 1
-cousin = [g + s for g, s in months(1, 3, 6)]
-assert cousin == [4, 5, 9, 14, 23, 37] and round(37 / 23, 2) == 1.61
-# puzzle 2
-marsh = [g + s for g, s in months(0, 1, 6, new=2)]
-assert marsh == [1, 1, 3, 5, 11, 21] == [(2 ** k - (-1) ** k) // 3 for k in range(1, 7)]
-# puzzle 3
-ways = [sum(1 for n in range(k + 1) for w in product((1, 2), repeat=n) if sum(w) == k) for k in range(11)]
-assert ways[1:6] == [1, 2, 3, 5, 8] and ways[10] == 89 and ways[6] == 13
-# puzzle 4
-assert rule(4, -4, 0, 1, 6) == [0, 1, 4, 12, 32, 80] == [k * 2 ** k // 2 for k in range(6)]
-
-# the red boat on Saturday
-x, y = F(6), F(0)
-for _ in range(5):
-    x, y = (5 * x + 2 * y) / 6, (x + 4 * y) / 6
-assert (x, y) == (4 + F(1, 16), 1 + F(15, 16))
+if __name__ == '__main__':
+    assert F[1:13] == [1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144] and F[24] == 46368 and 2 ** 11 == 2048
+    assert [y + g for y, g in farm(24)] == F[1:25]
+    assert farm(6) == [(1, 0), (0, 1), (1, 1), (1, 2), (2, 3), (3, 5)]
+    v = (1, 0)
+    for k in range(1, 30):
+        assert v == (F[k], F[k - 1])
+        v = go(M, v)
+    for x in (PHI, PSI):
+        assert abs(x * x - x - 1) < 1e-12 and all(abs(a - x * b) < 1e-12 for a, b in zip(go(M, (x, 1)), (x, 1), strict=True))
+    assert round(PHI, 6) == 1.618034 and round(PSI, 6) == -.618034 and abs(PHI - PSI - sqrt(5)) < 1e-12
+    assert all(abs((PHI ** k - PSI ** k) / sqrt(5) - F[k]) < 1e-6 and round(PHI ** k / sqrt(5)) == F[k] for k in range(1, 30))
+    table = [(k, round(PHI ** k / sqrt(5), 4), round(PSI ** k / sqrt(5), 4)) for k in (1, 2, 3, 6, 12)]
+    assert table == [(1, .7236, -.2764), (2, 1.1708, .1708), (3, 1.8944, -.1056), (6, 8.0249, .0249), (12, 144.0014, .0014)]
+    assert 1 / sqrt(5) < .5 and round(abs(PSI) / PHI, 2) == .38
+    assert [round(F[k + 1] / F[k], 3) for k in range(1, 9)] == [1, 2, 1.5, 1.667, 1.6, 1.625, 1.615, 1.619]
+    other = run(1, 1, 1, 3, 12)
+    assert other[:7] == [1, 3, 4, 7, 11, 18, 29] and round(29 / 18, 3) == 1.611 and round(other[11] / other[10], 3) == 1.618
+    two = run(1, 2, 0, 1, 20)
+    assert two[1:9] == [1, 1, 3, 5, 11, 21, 43, 85] and all(3 * a == 2 ** k - (-1) ** k for k, a in enumerate(two))
+    assert (2 ** 5 + 1) / 3 == two[5]
+    double = run(4, -4, 0, 1, 20)
+    assert double[1:6] == [1, 4, 12, 32, 80] and all(2 * a == k * 2 ** k for k, a in enumerate(double))
+    # question: stairs with steps of one or two
+    stairs = run(1, 1, 1, 2, 10)
+    assert stairs[4] == 8
+    assert run(5, -6, 0, 1, 6) == [3 ** k - 2 ** k for k in range(6)]
+    print('ok')

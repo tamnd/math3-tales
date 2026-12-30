@@ -1,227 +1,208 @@
 ---
-title: Phương trình tìm những mũi tên đặc biệt
+title: Phương trình bắt mũi tên
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Hôm thứ hai, buổi sáng sau cơn bão, một tấm cao su đã làm quay gần hết những mũi tên vẽ trên nó. Có hai con đường không quay, và Alice tìm được con đường thứ hai chỉ vì con mèo đã giẫm lên đó. Thế là Oliver nợ một tuần rửa bát, còn Alice thì mang trong đầu một câu hỏi: không có mèo thì tìm những con đường ấy bằng cách nào?
+Mới mười giờ rưỡi sáng, Oliver đã vạch tám mươi ba đường phấn trên sàn xưởng, mà chẳng đường nào chịu nhận là quen cậu. Cậu đang tìm một vector riêng, tức là một mũi tên đi qua máy thì dài ra hay ngắn lại nhưng không rời đường thẳng của mình. Số lần độ dài của nó thay đổi gọi là trị riêng, ký hiệu $\lambda$. Cỗ máy hôm ấy sơn màu xanh lá, có một tấm biển đồng, trên biển ghi:
+
+$$A=\begin{pmatrix}2&1\\1&2\end{pmatrix}$$
+
+Cậu làm việc như người đánh rơi chìa khóa ngoài đồng. Cậu chia nửa vòng tròn thành tám mươi ba phần bằng nhau, lần theo từng đường phấn mà bỏ mũi tên vào máy, rồi đặt mũi tên chạy ra nằm cạnh đường ấy để so. Đường số 21 suýt đúng, suýt đến mức cậu đã định cảm ơn nó. Nhưng mũi tên vẫn lệch, chừng một phần ba độ.
+
+![Hình 1. Tám mươi ba hướng, không hướng nào được giữ nguyên. Hai đường được giữ nguyên vẽ bằng nét đứt, và chúng chạy vào khe giữa các đường phấn.](figs/01-vi.svg)
+
+Giữa hai đường phấn bao giờ cũng còn chỗ cho một đường nữa. Cậu có thể vạch cho đến hết phấn, còn mũi tên cần tìm thì vẫn nằm trong một khe nào đó. Có cách nào tìm ra *con số* trước, khi chưa biết mũi tên không? Biết con số rồi, may ra mũi tên phải tự chui ra.
+
+## Chiếc đài chỉ biết làm tính trừ
+
+Trên giá có một chiếc đài cũ. Từ ngày được giáo sư sửa, đài không hát nữa. Ông đã tháo phần âm nhạc ra và lắp vào đó một phép trừ, nên bây giờ đài chỉ làm mỗi một việc: lấy mũi tên chạy ra khỏi máy, trừ đi $\lambda$ lần mũi tên đã bỏ vào. Núm xoay dùng để chọn số $\lambda$. Phần còn lại sau phép trừ kêu lên trong loa thành tiếng ồn.
+
+Nếu $\mathbf v$ là vector riêng và núm xoay đặt đúng ở trị riêng tương ứng, thì $A\mathbf v$ và $\lambda\mathbf v$ là cùng một mũi tên. Trừ đi thì chẳng còn gì, và loa im bặt:
+
+$$A\mathbf v-\lambda\mathbf v=\mathbf 0,\qquad\text{tức là}\qquad(A-\lambda I)\mathbf v=\mathbf 0$$
+
+Ở đây $I$ là ma trận không thay đổi gì: trên đường chéo chính toàn số $1$, chỗ khác toàn số $0$. Vậy bản thân chiếc đài cũng là một cỗ máy, cỗ máy $A-\lambda I$. Muốn có ma trận ấy, chỉ cần lấy mỗi số trên đường chéo chính trừ đi $\lambda$, các số khác để yên.
+
+Người ta dò đài thì thường dừng ở chỗ nghe to nhất. Oliver cũng vậy, và có một lúc ai còn tai thì nên ra khỏi xưởng. Với chiếc đài này, chỗ đúng lại là chỗ im lặng.
+
+::: {.verse}
+**Chỗ im trên mặt đài**
+
+| Người ta dò tìm nhạc,
+| Tìm tin tức, tìm thơ.
+| Đài này mê thứ khác:
+| Những chỗ lặng như tờ.
+|
+| Số 0, đài gầm gừ,
+| Số hai thì ầm ĩ.
+| Số một, số ba ư?
+| Bỗng im lìm, lạ nhỉ!
+|
+| Cậu kêu: "Hỏng rồi à?"
+| Gõ giày vào thùng máy.
+| Trong chỗ im, hóa ra
+| Có mũi tên nằm đấy.
 :::
 
-Sáng thứ ba, có tiếng đập cửa mạnh đến mức con mèo phải đứng dậy.
+## Hình vuông bị bẹp
 
-Đó là bà Nell, thợ may buồm. Mỗi bên tai bà gài một chiếc bút chì, và bà không chịu ngồi. Cơn bão đã xé rách mười một cánh buồm. Chủ nhật này là hội đua thuyền. Và một cành cây đã đâm thủng mái xưởng, rơi đúng xuống bàn vẽ mẫu.
+Có điều phải bỏ một mũi tên vào thì đài mới im được, mà biết bỏ mũi tên nào bây giờ? Lần sửa thứ hai của giáo sư giúp được chỗ này. Trên mặt kính tròn, chỗ trước kia ghi tên các thành phố, chiếc đài cho thấy cỗ máy $A-\lambda I$ làm gì với cả một hình vuông cạnh $1$ có vẽ chữ R. Mũi tên nào cũng gồm mấy phần $(1;0)$ cộng mấy phần $(0;1)$, nên nhìn hai cạnh của hình vuông là biết chuyện của mọi mũi tên cùng một lúc.
 
-Bàn vẽ mẫu chiếm nửa sàn xưởng. Ở một đầu có chiếc bàn con với một cái que dò. Người ta vẽ một cánh buồm nhỏ lên giấy, đưa que dò đi theo nét vẽ, và ở đầu kia, một viên phấn gắn trên những cánh tay gỗ dài vẽ lại đúng cánh buồm ấy xuống sàn, to đủ để cắt vải.
+![Hình 2. Hình vuông có chữ R, nhìn qua mặt đài ở sáu vị trí của núm xoay. Ở số 1 và số 3, hình bẹp dí, chữ R chỉ còn là một vạch. Ở số 2, chữ R bị lật ngược.](figs/02-vi.svg)
 
-"To gấp bốn, không lệch một nét," bà Nell nói. "Đấy là tuần trước. Còn bây giờ thì nhìn đi."
+Cô bé Alice ghi lại diện tích của từng hình. **Định thức** của ma trận chính là diện tích ấy, kèm dấu trừ nếu hình bị lật (xem mục 7.1).
 
-Họ nhìn. Trên giấy là một cánh buồm nhỏ ngay ngắn. Dưới sàn là một cái gì đó ngả nghiêng, như người đang cố nghe xem phòng bên nói chuyện gì.
+| Núm $\lambda$ | $A-\lambda I$ | Diện tích có dấu | Trên mặt kính |
+|---:|:---:|---:|---|
+| 0 | $\begin{pmatrix}2&1\\1&2\end{pmatrix}$ | 3 | Chính cỗ máy |
+| 1 | $\begin{pmatrix}1&1\\1&1\end{pmatrix}$ | 0 | Bẹp |
+| 2 | $\begin{pmatrix}0&1\\1&0\end{pmatrix}$ | −1 | Bị lật |
+| 3 | $\begin{pmatrix}-1&1\\1&-1\end{pmatrix}$ | 0 | Bẹp |
+| 4 | $\begin{pmatrix}-2&1\\1&-2\end{pmatrix}$ | 3 | Rộng như ở số 0 |
 
-![Hình 1. Bàn vẽ mẫu bị cong. Cánh buồm nhỏ trên bàn là cái bà Nell vẽ. Cánh buồm lớn dưới sàn là cái bà nhận được.](figs/1-loft.svg)
+Những chỗ bị bẹp là những chỗ ta cần, và lý do thì đơn giản. Chừng nào hình vuông còn diện tích, cỗ máy còn làm ngược lại được (xem mục 7.6), nên hai mũi tên khác nhau không bao giờ cho cùng một kết quả. Vector $\mathbf 0$ qua máy vẫn là vector $\mathbf 0$, vậy không mũi tên nào khác thành vector $\mathbf 0$ được, và đài chẳng có dịp nào để im.
 
-"Không ai uốn lại được ạ?" Alice hỏi.
+Khi hình vuông bẹp xuống, các mũi tên bắt đầu rơi trùng lên nhau. Ở $\lambda=1$, hai cạnh của hình vuông là $(1;0)$ và $(0;1)$ đều thành $(1;1)$. Hai mũi tên cho cùng một kết quả thì hiệu của chúng thành vector $\mathbf 0$. Hiệu ấy là $(1;-1)$. Ở số $1$, đài im lặng với mũi tên này, vậy đây là vector riêng với $\lambda=1$. Ở $\lambda=3$, hai cạnh thành hai mũi tên đối nhau là $(-1;1)$ và $(1;-1)$, nên lần này tổng của chúng thành vector $\mathbf 0$. Tổng ấy là $(1;1)$, với $\lambda=3$.
 
-"Bác thợ rèn uốn được. Sau chín người nữa. Nghĩa là sau chủ nhật." Bà Nell rút một chiếc bút chì ra khỏi tai rồi lại gài vào. "Bàn cong thì bà cũng làm được. Cánh buồm treo trên hai đường may dài, phần còn lại muốn nằm sao thì nằm. Nhưng bà trải vải theo tờ giấy. Bàn mà làm lệch đường may thì đường may cắt chéo sợi vải, và gió sẽ biết ngay. Vậy nên các cháu tìm cho bà hai đường mà cái bàn này không làm lệch. Và bảo cho bà biết chúng dài ra bao nhiêu, vì hôm nay bà phải mua chỉ. Năm giờ là Edmund đóng cửa."
+Lần nào cũng như vậy. Hình vuông bị bẹp nghĩa là hai cạnh của nó rơi vào cùng một đường thẳng. Khi ấy có một bội của cạnh này khử hết một bội của cạnh kia, tức là có một mũi tên $a(1;0)+b(0;1)$ khác vector $\mathbf 0$ mà qua máy thì thành vector $\mathbf 0$. Vậy $\lambda$ là trị riêng khi và chỉ khi $\det(A-\lambda I)=0$. Phương trình này không còn mũi tên, chỉ còn con số $\lambda$.
 
-Mọi người nhìn Alice, còn Alice nhìn Euclid.
+## Đường cong cắt trục
 
-Euclid đi một vòng quanh cái bàn, tìm thấy một cánh buồm gấp gọn đang có nắng chiếu vào, và nằm xuống.
+Với ma trận hai hàng, định thức bằng tích hai số trên đường chéo chính trừ đi tích hai số còn lại. Khi núm xoay ở vị trí $\lambda$, định thức bằng:
 
-"Không cần mèo," Oliver nói. "Cần kiên nhẫn."
+$$(2-\lambda)(2-\lambda)-1\cdot1=\lambda^2-4\lambda+3=(\lambda-1)(\lambda-3)$$
 
-Câu ấy làm ai cũng ngạc nhiên.
+![Hình 3. Diện tích trên mặt kính ứng với mỗi vị trí của núm xoay. Đường cong gặp trục ở số 1 và số 3.](figs/03-vi.svg)
 
-## Một trăm tám mươi đường thẳng
+Đường cong chỉ bằng $0$ ở số $1$ và số $3$. Vậy cỗ máy này không có trị riêng thứ ba, có tìm bao lâu cũng thế. Điều ấy thì có vẽ hết phấn Oliver cũng không biết. Tám mươi ba lần hỏng chỉ chứng tỏ rằng tám mươi ba đường ấy không đúng.
 
-Trước hết cậu đo cái bàn. Một nét dài một bước về hướng đông đi ra thành $(4,2)$. Một nét dài một bước về hướng bắc đi ra thành $(1,3)$. Sau đó cậu thử từng hướng, mỗi độ một nét. Chỉ cần thử nửa vòng, vì con đường nào cũng có hai đầu. Alice ghi sổ.
+Biểu thức vừa rồi gọi là **đa thức đặc trưng** của $A$. Đa thức là một tổng những lũy thừa, trước mỗi lũy thừa có một số, và bậc của nó là số mũ lớn nhất (xem mục 4.2). Nhiều sách viết đa thức này như sau:
 
-Đến mười một giờ, Oliver trắng phấn lên tận khuỷu tay, và cậu đã có một đường. Đó là đường 45 độ. Đi vào là $(1,1)$, đi ra là $(5,5)$, dài gấp năm và không lệch chút nào.
+$$p_A(\lambda)=\det(\lambda I-A)$$
 
-"Một," bà Nell nói. "Bà cần hai."
+Phép trừ ở đây đổi chiều, để đa thức luôn bắt đầu bằng $\lambda^n$, với $n$ là số hàng. Với ba hàng, cách viết này làm mọi dấu đều đổi, nhưng các nghiệm vẫn như cũ, mà ta chỉ cần nghiệm.
 
-Đến một giờ trưa, cậu đã thử đủ một trăm tám mươi hướng. Không nét nào khác giữ được phương. Oliver cầm phấn viết lên tường, vào giữa hai đơn đặt may cờ: *Cái bàn này chỉ có một con đường.* Lần này thì cậu tự tay viết.
+Biết con số rồi thì tìm mũi tên rất nhanh. Thay $\lambda=3$ vào $(A-\lambda I)\mathbf v=\mathbf 0$. Hai hàng cho $-x+y=0$ và $x-y=0$, cả hai đều là $y=x$, và đó là đường thẳng chứa $(1;1)$. Thừa ra một hàng như thế không phải chuyện tình cờ. Nếu hàng nào cũng nói thêm được điều mới thì chỉ còn lại vector $\mathbf 0$, và $3$ đã không phải là trị riêng.
 
-"Anh thử hết mọi hướng rồi," cậu nói.
+## Hai con số trên tấm biển đồng
 
-"Mọi hướng *tròn độ*," Alice nói. Cô đưa cuốn sổ ra phía cửa sổ. "Anh nhìn chỗ này xem. Ở 64 độ phía dưới hướng đông, nét của anh lệch sang phải một chút. Ở 63 độ, nó lệch sang trái một chút. Thế ở khoảng giữa thì nó làm gì?"
+Làm đến cỗ máy thứ ba thì Alice nhận ra rằng nhìn tấm biển là đọc được phương trình. Hãy lấy một tấm biển hai hàng bất kỳ. Tích thứ nhất cho $\lambda^2$, và giữa chừng ta cộng hai số trên đường chéo chính:
 
-![Hình 2. Cái bàn làm lệch mỗi nét bao nhiêu, với các hướng từ 68 đến 59 độ phía dưới hướng đông. Các chấm đi từ bên này sang bên kia, và không chấm nào nằm đúng trên vạch giữa.](figs/2-between.svg)
+$$\det\begin{pmatrix}\lambda-a&-b\\-c&\lambda-d\end{pmatrix}=\lambda^2-(a+d)\lambda+(ad-bc)$$
 
-Oliver thử 63 độ rưỡi. Nét vẽ lệch đi một phần mười độ.
+Tổng các số trên đường chéo chính, ở đây là $a+d$, gọi là **vết** của ma trận, còn $ad-bc$ là định thức. Bây giờ hãy so với một đa thức có hai nghiệm là $\lambda_1$ và $\lambda_2$:
 
-"Đấy ạ," cậu báo với bà Nell. "Gần như thẳng."
+$$(\lambda-\lambda_1)(\lambda-\lambda_2)=\lambda^2-(\lambda_1+\lambda_2)\lambda+\lambda_1\lambda_2$$
 
-"Buồm toàn rách vì hai chữ gần như," bà Nell đáp.
+Hai đa thức ấy là một. Vậy tổng các trị riêng bằng vết, và tích các trị riêng bằng định thức.
 
-Vậy thì cậu có thể thử từng phần mười độ. Rồi đến từng phần trăm độ. Số hướng nằm giữa hai cái chấm ấy còn nhiều hơn số phấn trong cả thị trấn, mà đã quá một giờ rồi.
+![Hình 4. Tấm biển đồng cho biết điều gì. Vết là tổng các trị riêng, định thức là tích của chúng.](figs/04-vi.svg)
 
-## Oliver bớt đi một thứ
+Riêng chuyện cái tích thì có thể nhìn tận mắt. Cỗ máy này kéo mọi thứ dài gấp $3$ dọc theo một đường thẳng và để yên đường thẳng kia, nên diện tích nào cũng lớn gấp $3\times1$ lần. Còn cái tổng thì rất hợp để bắt lỗi: hai nghiệm tính ra mà cộng lại không bằng vết thì phải làm lại từ đầu.
 
-Họ ăn xúp ngay trong xưởng, và Oliver rửa bát, vì một tuần là một tuần, ăn ở đâu cũng thế.
+Oliver đọc tấm biển còn nhanh hơn nữa. Trên đường chéo chính ghi $2$ và $2$, thế là cậu tuyên bố trị riêng là $2$ và $2$. Tổng thì đúng, nhưng tích là $4$ chứ không phải $3$. Nói chung, các số trên đường chéo chính không phải là trị riêng. Chúng chỉ có cùng tổng mà thôi.
 
-"Cháu bực nhất là chuyện dài ra," cậu nói với chậu nước. "Nét nào ra cũng dài gấp bốn, gấp năm. Cháu phải đi sang tận đầu kia xưởng mới biết nó có lệch không. Giá có ai bớt chỗ dài ra ấy đi, thì đứng đây cháu cũng thấy ngay."
+## Hai, một, hoặc không có
 
-"Cháu muốn bớt đi bao nhiêu?" giáo sư hỏi.
+Với hai hàng, ta có một phương trình bậc hai. Viết $\operatorname{tr}$ cho vết thì hai nghiệm là $\tfrac12\bigl(\operatorname{tr}\pm\sqrt{\operatorname{tr}^2-4\det}\bigr)$, nên số nghiệm tùy thuộc vào biệt thức, tức là số nằm dưới dấu căn. Giáo sư đem ra thêm hai cỗ máy nữa. Một cỗ xô nghiêng chồng giấy, một cỗ quay mọi thứ một phần tư vòng.
 
-"Với cái nét tốt của cháu ạ? Bớt năm lần chính nó. Tức là $(5,5)$, bớt đi năm lần $(1,1)$." Cậu dừng lại, tay vẫn cầm chiếc đĩa. "Thế thì chẳng còn gì cả."
+| Cỗ máy | Đa thức | Dưới dấu căn | Trị riêng thực |
+|---|:---:|---:|---|
+| Cỗ máy xanh | $\lambda^2-4\lambda+3$ | 4 | 3 và 1 |
+| Máy xô nghiêng $\begin{pmatrix}1&1\\0&1\end{pmatrix}$ | $\lambda^2-2\lambda+1$ | 0 | chỉ có 1 |
+| Máy quay một phần tư vòng $\begin{pmatrix}0&-1\\1&0\end{pmatrix}$ | $\lambda^2+1$ | −4 | không có |
 
-"Còn một nét ngắn chứ?" Alice hỏi.
+![Hình 5. Ba cỗ máy và ba đường cong. Một đường cắt trục hai lần, một đường chạm trục, một đường nằm hẳn bên trên.](figs/05-vi.svg)
 
-"Không còn nét nào. Mất hẳn."
+Đường cong thứ hai chỉ chạm trục vì nghiệm của nó là nghiệm kép: $\lambda^2-2\lambda+1=(\lambda-1)(\lambda-1)$. Trong tổng và trong tích, một số như thế phải tính hai lần, và khi ấy tấm biển lại đúng: $1+1=2$ và $1\cdot1=1$. Đường cong thứ ba không bao giờ chạm tới trục. Phép quay một phần tư vòng không có đường nào được giữ nguyên, nên chẳng có số nào để cộng. Những con số còn thiếu ở đâu, đó là chuyện của mục 8.6.
 
-Alice đặt thìa xuống. Cô đã từng thấy mũi tên biến mất. Đó là trong đại sảnh của những cánh cổng, và chỉ có một loại cổng làm được việc ấy.
+## Những cỗ máy ba hàng
 
-"Chỉ có cánh cổng ép cả thửa ruộng dẹp lép mới làm mũi tên biến mất được," cô nói. "Nếu thửa ruộng vẫn còn chỗ, thì mũi tên nào cũng còn. Mà muốn biết một cánh cổng có dẹp không thì đâu cần thử mũi tên. Chỉ cần bốn con số của nó."
+Với ba hàng, mặt kính chiếu một khối lập phương, và định thức là thể tích của nó có kèm dấu. Quy tắc vẫn thế: khối lập phương mà bẹp thì có một mũi tên khác vector $\mathbf 0$ bị ép thành vector $\mathbf 0$. Định thức của $\lambda I-A$ là tổng của những tích, mỗi tích lấy ở mỗi hàng một số (xem mục 7.4), mà $\lambda$ chỉ đứng trên đường chéo chính, mỗi hàng một lần. Vậy trong một tích có nhiều nhất ba chữ $\lambda$:
 
-Cô viết cái bàn lên mặt sau một tờ đơn đặt hàng, rồi bớt đi năm lần chính nét vẽ. Nét hướng đông mất năm bước về phía đông. Nét hướng bắc mất năm bước về phía bắc. Vậy là chỉ hai trong bốn con số thay đổi:
+$$A=\begin{pmatrix}2&1&0\\1&3&1\\0&1&2\end{pmatrix},\qquad p_A(\lambda)=\lambda^3-7\lambda^2+14\lambda-8=(\lambda-1)(\lambda-2)(\lambda-4)$$
 
-$$\begin{pmatrix}4-5&1\\2&3-5\end{pmatrix}=\begin{pmatrix}-1&1\\2&-2\end{pmatrix}$$
+![Hình 6. Một cỗ máy có ba hàng. Đường cong cắt trục ở 1, 2 và 4.](figs/06-vi.svg)
 
-Rồi cô tính xem một ô vuông cạnh một bước trở nên rộng bao nhiêu: $(-1)(-2)-1\cdot2=0$. Dẹp như chiếc đĩa.
+Tổng các trị riêng vẫn bằng vết: $1+2+4=2+3+2$. Tích nào chứa hai chữ $\lambda$ thì đã lấy hai số trên đường chéo chính, và số thứ ba cũng buộc phải lấy ở đó. Vì thế con số đứng trước $\lambda^2$ chỉ do đường chéo chính mà ra. Tích các trị riêng cũng lại bằng định thức: $1\cdot2\cdot4=8=2(3\cdot2-1\cdot1)-1(1\cdot2-1\cdot0)$.
 
-"Hay đấy," bà Nell nói từ phía cửa. "Nhưng số năm thì các cháu biết từ trước rồi."
+Máy có $n$ hàng thì đa thức có bậc $n$. Mỗi nghiệm cho phép tách ra một thừa số, như $(\lambda-4)$ đã được tách ra ở trên, và mỗi thừa số dùng mất một bậc trong $n$ bậc. Vậy có nhiều nhất $n$ trị riêng. Với cỗ máy có một nghìn hàng thì không ai viết đa thức ra cả, vì tính nó rất lâu, và chỉ một sai số tí xíu trong đó cũng có thể đẩy nghiệm đi rất xa. Máy tính làm thế nào, mục 8.8 sẽ kể.
 
-Im lặng. Nước vẫn chảy. Rồi Oliver quay phắt lại, nhanh đến nỗi chiếc đĩa cũng quay theo.
+## Đừng khử hàng trước
 
-"Bớt đi *số khác*!" cậu kêu lên. "Thử bớt đi ba. Nếu ở đâu đó có một nét dài gấp ba mà không lệch, nó sẽ biến mất, và ô vuông sẽ dẹp. Còn nếu ô vuông không dẹp thì không có nét nào như thế. Không ở 63 độ, không ở 63 độ rưỡi, không ở đâu hết. Cháu không phải thử các hướng nữa. Cháu chỉ phải thử các *con số*!"
+Có những cỗ máy không bắt ta làm gì cả. Nếu phía dưới đường chéo chính toàn số $0$ thì định thức bằng tích các số trên đường chéo chính (xem mục 7.3). Khi ấy đa thức tự tách thành những thừa số như $(\lambda-2)(\lambda-5)$, và trị riêng nằm ngay trên đường chéo chính, đúng chỗ Oliver mong.
 
-## Một ô vuông thay cho mọi đường thẳng
+Chuyện đó làm cậu nảy ra một ý. Cậu vốn biết cách tạo ra số $0$ ở dưới đường chéo chính: lấy một hàng trừ đi một bội của hàng khác, như khi giải hệ phương trình. Thế là cậu lấy hàng thứ hai trừ đi một nửa hàng thứ nhất.
 
-Oliver đọc số, Alice vẽ phần còn lại của ô vuông.
+| | Trước | Sau |
+|---|:---:|:---:|
+| Ma trận | $\begin{pmatrix}2&1\\1&2\end{pmatrix}$ | $\begin{pmatrix}2&1\\0&1{,}5\end{pmatrix}$ |
+| Định thức | 3 | 3 |
+| Vết | 4 | 3,5 |
+| Trị riêng | 3 và 1 | 2 và 1,5 |
 
-| Oliver bớt đi | 0 | 1 | 2 | 3 | 4 | 5 | 6 |
-|---|---|---|---|---|---|---|---|
-| Ô vuông còn rộng | 10 | 4 | 0 | −2 | −2 | 0 | 4 |
+Diện tích còn nguyên, nhưng trị riêng đã là của một cỗ máy khác. Phép biến đổi hàng giữ nguyên nghiệm của hệ phương trình, nhưng làm thay đổi mũi tên chạy ra khỏi máy, mà vector riêng lại phải so với chính mũi tên chạy ra ấy. Vì vậy phải trừ $\lambda$ trước, rồi mới được khử.
 
-Dấu trừ nghĩa là ô vuông bị lật mặt, như lật bánh xèo. Thế chưa phải là dẹp. Nhưng ở số hai thì dẹp thật.
+## Con đường đã đi
 
-![Hình 3. Cùng một ô vuông, sau khi Oliver bớt đi 0, 1, 2, 3, 4 và 5 lần nét vẽ. Có hai lần nó không còn chút chỗ nào bên trong.](figs/3-squares.svg)
+![Hình 7. Từ tấm biển của cỗ máy đến các vector riêng.](figs/07-vi.svg)
 
-"Số hai!" Oliver nói. "Trong xưởng này có một nét dài ra đúng gấp đôi mà không lệch."
+Oliver lau sạch tám mươi ba đường phấn. Giáo sư cho cậu viết đúng một thứ lên nền gạch vừa khô:
 
-"Ở đâu?" bà Nell hỏi.
+::: {.verse}
+**Viết trên sàn xưởng**
 
-Hai đứa trẻ nhìn nhau.
-
-"Chúng cháu không biết ở đâu," Alice nói. "Chúng cháu chỉ biết là có nó, và nó dài ra bao nhiêu. Giống như biết cỡ giày của một người mà chưa biết người ấy là ai."
-
-"Thế có nét thứ ba không? Ở hai rưỡi? Ở một trăm?"
-
-Để trả lời câu ấy, Alice cần thêm một dòng nữa trên mặt sau tờ đơn. Cô không bớt đi một con số. Cô bớt đi một chữ cái, và để nó muốn là số nào cũng được:
-
-$$(4-\lambda)(3-\lambda)-2=\lambda^2-7\lambda+10=(\lambda-2)(\lambda-5)$$
-
-"Hai thứ nhân với nhau mà không còn gì, thì một trong hai thứ phải là không," cô nói. "Vậy hoặc là hai, hoặc là năm. Không có số thứ ba, kể cả ở giữa những số mình đã thử."
-
-Oliver đi lại chỗ bức tường, gạch mấy chữ *chỉ có một* và viết *hai*.
-
-"Anh thử một trăm tám mươi hướng mà vẫn sót một," cậu nói. "Anh thử có bảy con số, mà bây giờ biết chắc là không sót gì."
-
-Nhưng bà Nell đã thôi nghe từ lúc có số năm. Gấp năm và gấp đôi: chừng ấy là đủ để mua chỉ. Bà tới cửa hàng của Edmund lúc năm giờ kém bốn phút, và Edmund cân cuộn chỉ hai lần.
-
-Bây giờ thì mời bạn bớt đi một thứ.
-
-::: {.play #take-away}
-![](figs/play-still.svg)
-
-**Xưởng may buồm.** Kéo thanh trượt để bớt đi một con số. Hãy tìm mọi con số làm cho ô vuông dẹp lép. Rồi thử những cỗ máy khác: có một cỗ máy không bao giờ dẹp. Trên giấy hoặc trên máy đọc sách, bạn hãy dùng cái bảng ở trên và vẽ ô vuông cho số 6.
+| Dọc đường chéo chính, trừ liền
+|     Lam-đa từng nấc, chớ nên hững hờ.
+| Ô vuông bẹp dí bất ngờ,
+|     Mũi tên thôi hết ỡm ờ, ra đây!
+| Cộng vào, vết sẵn trong tay,
+|     Nhân vào, định thức nói ngay một lời.
+| Đường cong cắt, chạm, hay rời:
+|     Được hai, được một, hay ngồi tay không.
+| Khử hàng quá sớm, toi công:
+|     Bắt nhầm hàng xóm, còn mong nỗi gì!
 :::
 
-Tối hôm ấy, giáo sư viết một câu vào sổ của Oliver:
-
-> *Đừng đi hỏi các mũi tên, vì chúng đông quá. Hãy hỏi cỗ máy xem nó có những con số nào.*
+Alice để đài ở số $3$ rồi bỏ $(1;1)$ vào. Im lặng. Cô bỏ $(2;2)$, rồi $(-5;-5)$, và vẫn im lặng. Một số có bao nhiêu mũi tên tất cả, và có phải lúc nào chúng cũng ở dọc một con đường không?
 
 ## Bí mật toán học
 
-Một mũi tên $\mathbf v$ giữ nguyên con đường và được nhân với $\lambda$ nếu $A\mathbf v=\lambda\mathbf v$. Gọi $I$ là cỗ máy không làm thay đổi gì cả. Khi đó ta có thể chuyển mọi thứ về một vế:
+> Cho $A$ là ma trận $n\times n$. Số $\lambda$ là trị riêng của $A$ khi và chỉ khi $\det(A-\lambda I)=0$.
+>
+> **Đa thức đặc trưng:** $p_A(\lambda)=\det(\lambda I-A)$. Nó bắt đầu bằng $\lambda^n$, và nghiệm của nó là các trị riêng, vậy có nhiều nhất $n$ trị riêng.
+>
+> **Hai hàng:** $p_A(\lambda)=\lambda^2-\operatorname{tr}(A)\,\lambda+\det A$, trong đó $\operatorname{tr}(A)$ là vết, tức là tổng các số trên đường chéo chính. Nếu hai nghiệm là $\lambda_1$ và $\lambda_2$, nghiệm kép thì viết hai lần, thì $\lambda_1+\lambda_2=\operatorname{tr}A$ và $\lambda_1\lambda_2=\det A$.
+>
+> **Trị riêng thực khi có hai hàng:** có hai nếu $(\operatorname{tr}A)^2-4\det A$ dương, có một nếu bằng $0$, không có nếu âm.
+>
+> **Ma trận tam giác:** trị riêng là các số trên đường chéo chính.
 
-$$(A-\lambda I)\,\mathbf v=\mathbf 0$$
+Nói bằng lời: lấy đường chéo chính trừ đi $\lambda$, hỏi khi nào diện tích bằng $0$, rồi giải ra $\lambda$. Sau đó thay từng nghiệm vào $(A-\lambda I)\mathbf v=\mathbf 0$ để tìm mũi tên.
 
-Vậy cỗ máy mới $A-\lambda I$ làm biến mất một mũi tên khác không. Một ma trận vuông chỉ làm được như thế khi định thức của nó bằng không. Toàn bộ bí mật nằm ở đây:
+## Sổ tay của Alice
 
-$$\lambda\text{ là trị riêng của }A\iff\det(A-\lambda I)=0$$
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| $A-\lambda I$ | Chiếc đài biết làm tính trừ | Đổi câu hỏi $A\mathbf v=\lambda\mathbf v$ thành $(A-\lambda I)\mathbf v=\mathbf 0$ |
+| $\det(A-\lambda I)=0$ | Hình vuông bị bẹp | Tìm con số khi chưa biết mũi tên |
+| Đa thức đặc trưng | Đường cong trên núm xoay | Có đủ mọi trị riêng, và biết chắc không còn số nào nữa |
+| Vết và định thức | Tấm biển đồng | Kiểm tra kết quả trong một dòng |
+| Số dưới dấu căn | Đường cong cắt, chạm hay nằm ngoài | Biết có hai, một hay không có trị riêng thực |
+| Không khử trước | 2 và 1,5 là số của một cỗ máy khác | Tránh một lỗi hay gặp |
 
-Hướng của mũi tên đã biến khỏi câu hỏi. Chỉ còn lại một con số chưa biết. Với một cỗ máy bốn số bất kỳ, phương trình ấy là
+## Thử nghĩ xem
 
-$$\det\begin{pmatrix}a-\lambda&b\\c&d-\lambda\end{pmatrix}=\lambda^2-(a+d)\lambda+(ad-bc)=0$$
+1. Tấm biển ghi $\begin{pmatrix}4&1\\2&3\end{pmatrix}$. Hãy đọc vết và định thức, rồi đoán các trị riêng.
+2. Núm xoay ở số $0$ mà đài im lặng với một mũi tên nào đó. Điều ấy cho biết gì về cỗ máy?
+3. Hình trên mặt kính có diện tích $-1$ ở một vị trí của núm xoay và diện tích $3$ ở một vị trí khác. Vì sao ở giữa hai vị trí ấy chắc chắn có một trị riêng?
 
-Vế trái gọi là **đa thức đặc trưng** của $A$. Sách thường viết nó là $\det(\lambda I-A)$. Với một số cỡ ma trận, cách viết ấy làm đổi dấu, nhưng không bao giờ làm đổi nghiệm. Ma trận có $n$ hàng cho một phương trình bậc $n$, nên nó có nhiều nhất $n$ trị riêng.
-
-## Hai con số vẫn ở đó từ đầu
-
-Alice nhìn phương trình $\lambda^2-7\lambda+10=0$ lâu hơn mức cần thiết.
-
-"Bảy là bốn cộng ba," cô nói. "Đó là hai con số nằm trên đường dốc của cái bàn, từ góc trên bên trái xuống góc dưới bên phải. Còn mười là số lần cái bàn làm thửa ruộng rộng ra."
-
-"Mà hai cộng năm cũng là bảy," Oliver nói. "Và hai lần năm là mười."
-
-Lúc nào cũng vậy. Tổng $a+d$ gọi là **vết** của ma trận. Với hai hàng, hai trị riêng cộng lại thì bằng vết, nhân với nhau thì bằng định thức:
-
-$$\lambda_1+\lambda_2=a+d\qquad\lambda_1\lambda_2=ad-bc$$
-
-"Thế thì tấm cao su hôm thứ hai," Oliver nói, "trên đường dốc có hai và hai, tức là bốn. Và nó làm thửa ruộng rộng gấp ba. Hai số cộng lại bằng bốn, nhân với nhau bằng ba." Cậu đếm trên đầu ngón tay, nhưng chỉ để cho có vẻ. "Một và ba. Hai giây. Hôm thứ hai mình phải nhờ đến mèo đấy."
-
-## Câu đố
-
-1. Một cỗ máy có các số $\begin{pmatrix}3&1\\0&8\end{pmatrix}$. Bớt đi những số nào thì ô vuông dẹp?
-2. Một ma trận hai hàng có vết bằng $5$ và định thức bằng $6$. Hai trị riêng của nó là gì?
-3. Hãy làm như vậy với bộ bài trượt trong truyện 8.1, $\begin{pmatrix}1&1\\0&1\end{pmatrix}$. Bạn tìm được mấy con số?
-4. Dành cho người tinh mắt: trong Hình 3, ô vuông dẹp của số 5 nằm dọc theo một đường thẳng. Hãy đọc hướng của đường ấy trên hình, rồi cho nó qua cái bàn.
-
-::: answers
-**1.** $3$ và $8$, vì $(3-\lambda)(8-\lambda)-1\cdot0$ chỉ bằng không ở hai số ấy. Có số không ở góc thì đọc được ngay câu trả lời trên đường dốc. **2.** $2$ và $3$. **3.** Chỉ có số $1$, nhưng phương trình $(1-\lambda)^2=0$ nhắc nó hai lần. Mà bộ bài chỉ có một con đường. Truyện 8.5 kể về chuyện này. **4.** Lùi một bước, lên hai bước: mũi tên $(-1,2)$. Cái bàn biến nó thành $(-2,4)$, dài gấp đôi và không lệch. Bạn đã tìm ra con đường thứ hai sớm hơn Oliver một truyện. Tấm thẻ thứ hai ở dưới cho biết vì sao nó phải nằm đúng chỗ ấy.
+::: {.answers}
+**Lời giải.** 1. Vết là $7$, định thức là $12-2=10$. Hai số có tổng $7$ và tích $10$ là $2$ và $5$. 2. Chính cỗ máy đưa một mũi tên khác vector $\mathbf 0$ về vector $\mathbf 0$. Vậy $0$ là trị riêng, định thức bằng $0$, và cỗ máy không có nghịch đảo. 3. Khi xoay núm, diện tích thay đổi liền mạch, không nhảy cóc. Muốn đi từ số âm sang số dương, nó phải qua số $0$, và ở đó hình vuông bị bẹp.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Một bàn vẽ thật mà cong tay gỗ thì không chỉ ngả nghiêng. Nó còn làm đường thẳng hơi uốn đi, và khi ấy bốn con số không đủ để tả nó. Hai đứa trẻ cũng gặp may vì 2 và 5 là số nguyên. Phần lớn cỗ máy có trị riêng kiểu như $4{,}302\ldots$, và chẳng ai đọc mò mà trúng những số ấy. Với hai hàng thì có công thức học ở trường. Từ năm hàng trở lên thì không có công thức căn thức nào dùng được cho mọi trường hợp. Chính ông Abel có thật đã chứng minh lý do của điều đó. Với ma trận lớn, máy tính không giải phương trình này. Nó làm một việc giống trò chơi của Oliver hôm thứ hai hơn, và truyện 8.8 sẽ kể.
+**Vết chân của ma trận.** Trong tiếng Đức, vết của ma trận gọi là *Spur*. Chữ này chỉ dấu vết mà con vật để lại trên đường, và có họ với chữ "spoor" trong tiếng Anh. Năm 1922, H. L. Brose dịch sang tiếng Anh một cuốn sách của Hermann Weyl về không gian, thời gian và vật chất. Ông viết "the trace (spur) of a matrix", đặt hai chữ cạnh nhau. Tiếng Việt cũng gọi là vết, và cái tên ấy rất hợp. Người tìm được vết của ma trận chưa có trị riêng trong tay, nhưng đã biết chúng cộng lại bằng bao nhiêu, cũng như người đi rừng thấy một dấu chân thì đã biết đôi điều về con vật chưa ai trông thấy.
 
-## Trên bến tàu
-
-Cái gì không thắt nút được thì bà Nell không tin. Vì vậy Alice ghi quy tắc lên nhãn cuộn chỉ, bằng những lời mà thợ may buồm dùng được.
-
-::: verse
-| Bớt đi một số thử xem,
-| Ô vuông còn rộng, chớ thèm tìm chi.
-| Bao giờ nó dẹp lép đi,
-| Có con đường ẩn, lo gì không ra.
-:::
-
-"Có con đường *ẩn*," bà Nell nói. Bà giật thử sợi chỉ xem có chắc không. "Khổ là ở chỗ ấy đấy. Bà có chỉ để may mà chưa có đường may. Tám giờ sáng mai bà cắt vải. Mang con đường đến cho bà, đừng mang cỡ giày."
-
-Từ bến tàu có thể trông thấy những chiếc thuyền bị bão cuốn đi. Tối thứ hai, chỉ vì thấy là lạ, Alice đã đánh dấu lên tấm bản đồ cũ của vịnh chỗ chiếc thuyền đỏ nằm: sáu ô về phía đông tính từ giữa vịnh, không ô nào về phía bắc. Bây giờ cô nhìn lại. Nó đang ở năm ô phía đông, một ô phía bắc.
-
-"Gió đẩy đấy," Oliver nói.
-
-Trời không có gió. Nhưng phía trên họ, trên mái nhà giáo sư, chiếc chong chóng vẫn quay hết vòng này sang vòng khác.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Từ này ở đâu ra? · Phương trình của những thế kỷ**
-
-Trong sách tiếng Anh cũ, phương trình của truyện này có tên là *secular equation*. Chữ ấy bắt nguồn từ một chữ Latinh nghĩa là "thời đại" hay "thế kỷ". Laplace và Lagrange từng hỏi về lâu về dài thì hệ Mặt Trời sẽ ra sao, và một phương trình kiểu này gắn liền với câu hỏi đó. Năm 1829, Cauchy đưa những thay đổi chậm chạp của các hành tinh vào nhan đề một bài báo về nó. Sau này Sylvester cũng đưa các hành tinh vào nhan đề, và nhan đề ấy còn ít nói lên nội dung bài báo hơn nữa. Các hành tinh đã rời khỏi phương trình, nhưng những người viết chương trình máy tính vẫn còn dùng cái tên này.
-
-*Nguồn: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", chữ E, MacTutor.*
-:::
-
-::: card
-**Người ấy là ai? · Ông luật sư không viết nốt phần chứng minh**
-
-Arthur Cayley làm luật sư ở London suốt 14 năm để có tiền làm toán. Trong những năm ấy ông công bố khoảng 250 bài báo. Năm 1858, ông viết rằng có thể đem một ma trận đặt vào chính phương trình của nó, và kết quả là không còn gì. Với cái bàn của bà Nell, điều đó nghĩa là: bớt đi 5, rồi bớt đi 2, thì mũi tên nào cũng biến mất. Ông chứng minh cho trường hợp hai hàng và nói rằng đã kiểm tra trường hợp ba hàng. Còn lại thì ông viết rằng ông "không nghĩ là cần phải bỏ công làm một chứng minh đầy đủ". Frobenius chứng minh cho mọi cỡ, và nhường vinh dự ấy cho Cayley.
-
-*Nguồn: MacTutor, "Arthur Cayley" và "Matrices and determinants".*
-:::
-
-::: links
-**Truyện sau:** 8.3, *Một gia đình những mũi tên bất biến*. Hai con số sẽ tìm được hai con đường của mình.
-
-**Quay lại:** 7.1, *Mảnh đất biến thành hình bình hành*, nơi bốn con số cho biết thửa ruộng rộng ra bao nhiêu, và 6.2, *Những vật biến mất khi qua cổng*.
-
-**Bưu thiếp từ ga S15** (Đa thức và phương trình bậc hai): *"Oliver thân mến, hai số cộng lại bằng bảy, nhân với nhau bằng mười phải không? Ở quảng trường chúng tôi, đài phun nước vẽ đường cong, còn chúng tôi xem nó chạm đất ở đâu. Edmund & Sons, chi nhánh Đài phun nước."*
-
-**Bưu thiếp từ ga N4** (Phương trình vi phân thường): *"Alice thân mến, quy tắc của cối xay chỗ chúng tôi là $y''=7y'-10y$. Chúng tôi thử những thứ lớn dần và gặp đúng phương trình của cháu. Chỉ có hai kiểu lớn vừa khít: $e^{2t}$ và $e^{5t}$, cùng các cách pha trộn. Edmund & Sons, chi nhánh Cối xay."*
-
-**Trong Math3 Handbook:** A1, mục 8.2, định nghĩa `def:characteristic-polynomial` và `def:trace`, định lý `thm:eigenvalue-root`.
-:::
+*Nguồn: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", vần T, MacTutor.*
