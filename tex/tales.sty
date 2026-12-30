@@ -31,13 +31,17 @@
 \raggedbottom
 
 % ---- colour
-\RequirePackage{xcolor}
+\RequirePackage[table]{xcolor}
 \definecolor{ink}{HTML}{2E2D29}
 \definecolor{soft}{HTML}{6D6A60}
 \definecolor{rule}{HTML}{DDD5C1}
 \definecolor{paper}{HTML}{FBF7EC}
 \definecolor{blue}{HTML}{1D4ED8}
 \definecolor{red}{HTML}{C2410C}
+% The colour of the volume. book.tex sets it from volume.yaml.
+\definecolor{accent}{HTML}{1D4ED8}
+\colorlet{tint}{accent!6!white}
+\newcommand\talesaccent[1]{\definecolor{accent}{HTML}{#1}\colorlet{tint}{accent!6!white}}
 \color{ink}
 
 % ---- pictures and tables
@@ -47,7 +51,12 @@
 \RequirePackage[font={small,color=soft},labelformat=empty,labelsep=none,skip=5pt]{caption}
 \RequirePackage{booktabs,longtable,array,calc,etoolbox,needspace}
 \AtBeginEnvironment{longtable}{\small}
-\renewcommand{\arraystretch}{1.15}
+\renewcommand{\arraystretch}{1.2}
+% blocks.lua puts these rules into each table: a tinted row for the heads, and a thin line between two rows
+\newcommand\taletop{\rowcolor{tint}}
+\newcommand\talemid{\arrayrulecolor{accent}\specialrule{0.6pt}{0pt}{2.5pt}}
+\newcommand\talehair{\arrayrulecolor{rule}\specialrule{0.3pt}{1.5pt}{2.5pt}}
+\newcommand\talebottom{\arrayrulecolor{rule}\specialrule{0.6pt}{2.5pt}{0pt}}
 \newsavebox\pandocbox
 \newcommand\pandocbounded[1]{%
   \sbox\pandocbox{#1}%
@@ -59,17 +68,25 @@
 \providecommand{\st}[1]{\leavevmode\sbox\strikebox{#1}\rlap{\rule[.5ex]{\wd\strikebox}{.5pt}}\usebox\strikebox}
 \RequirePackage{enumitem}
 \setlist{topsep=4pt,parsep=1pt}
+\setlist[enumerate]{itemsep=3pt,font=\bfseries\color{accent}}
 
 % ---- headings: the number is a part of the text
 \setcounter{secnumdepth}{-2}
 \setcounter{tocdepth}{1}
 \RequirePackage[explicit]{titlesec}
-\titleformat{\chapter}[block]{\sffamily\bfseries\color{red}\raggedright\Large}{}{0pt}{#1}
-\titlespacing*{\chapter}{0pt}{0.5in}{0.3in}
-\titleformat{\section}[block]{\bfseries\raggedright\LARGE}{}{0pt}{#1}
+% The number of a chapter or a tale stands above its title. In the contents and at the top of a page it stands before it.
+\DeclareRobustCommand\talenumber[2]{#1#2 }
+\newcommand\talesover{\renewcommand\talenumber[2]{{\normalfont\sffamily\bfseries\large\color{accent}##1\par}\vspace{5pt}}}
+\titleformat{\chapter}[block]{\sffamily\bfseries\raggedright\huge}{}{0pt}{\talesover#1}[{\vspace{9pt}\color{accent}\titlerule[1.2pt]}]
+\titlespacing*{\chapter}{0pt}{0.4in}{0.35in}
+\titleformat{\section}[block]{\bfseries\raggedright\LARGE}{}{0pt}{\talesover#1}
 \titlespacing*{\section}{0pt}{0pt}{14pt}
-\titleformat{\subsection}[block]{\bfseries\raggedright\large}{}{0pt}{#1}
-\titlespacing*{\subsection}{0pt}{16pt plus 4pt}{5pt}
+% the headings of the story have the colour of the text, and the headings of the fixed parts have the colour of the volume
+\newcommand\taleheads{ink}
+\titleformat{\subsection}[block]{\bfseries\raggedright\large\color{\taleheads}}{}{0pt}{#1}
+\titlespacing*{\subsection}{0pt}{18pt plus 4pt}{6pt}
+\titleformat{\subsubsection}[block]{\bfseries\itshape\raggedright\normalsize}{}{0pt}{#1}
+\titlespacing*{\subsubsection}{0pt}{12pt plus 3pt}{3pt}
 % each tale starts on a new page, and the first one stays under the title of its chapter
 \newif\iffirsttale
 \pretocmd{\chapter}{\global\firsttaletrue}{}{}
@@ -89,21 +106,30 @@
 \RequirePackage[most]{tcolorbox}
 \newenvironment{taleriddle}{\begin{center}\begin{minipage}{0.86\linewidth}\itshape\color{soft}\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}}{\end{minipage}\end{center}\medskip}
 % a verse, a play, a card and the box of links are never cut by the end of a page
-\newtcolorbox{taleverse}{blanker,left=1em,before skip=10pt,after skip=10pt,fontupper=\itshape,before upper={\setlength{\parindent}{0pt}}}
+\RequirePackage{varwidth}
+\newenvironment{taleverse}{\par\addvspace{12pt}\centering\noindent\begin{varwidth}{0.94\linewidth}\itshape\raggedright\setlength{\parindent}{0pt}}{\end{varwidth}\par\addvspace{14pt}}
+\newcommand\taleversetitle[1]{{\normalfont\bfseries\color{accent}#1\par}\vspace{4pt}}
+% the fixed parts at the end of a tale
+\newenvironment{talepart}{\par\renewcommand\taleheads{accent}}{\par}
+\newcommand\taleend{\par\addvspace{20pt}{\centering\color{accent}\rule[.4ex]{3.2em}{.5pt}\hspace{.8em}\raisebox{.05ex}{\rotatebox[origin=c]{45}{\rule{3.2pt}{3.2pt}}}\hspace{.8em}\rule[.4ex]{3.2em}{.5pt}\par}\nopagebreak\addvspace{2pt}}
+\newtcolorbox{talesecret}{enhanced,breakable,frame hidden,boxrule=0pt,colback=tint,arc=4pt,left=11pt,right=11pt,top=9pt,bottom=9pt,before skip=8pt,after skip=11pt,before upper={\setlength{\parindent}{0pt}\setlength{\parskip}{6pt plus 1pt}},parbox=false}
+\newenvironment{talehistory}{\setlength{\parindent}{0pt}\setlength{\parskip}{6pt plus 1pt}}{\par}
+\newenvironment{talesource}{\par\nopagebreak\begingroup\footnotesize\color{soft}\raggedright\setlength{\parskip}{2pt}}{\par\endgroup\addvspace{13pt}}
 \newtcolorbox{talesofar}{blanker,breakable,borderline west={2pt}{0pt}{rule},left=10pt,before skip=8pt,after skip=14pt,fontupper=\small\color{soft}}
-\newtcolorbox{taleplay}{colback=paper,colframe=ink,boxrule=0.8pt,arc=5pt,left=8pt,right=8pt,top=8pt,bottom=8pt,before skip=12pt,after skip=12pt,fontupper=\small,before upper={\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}\centering},parbox=false}
+\newtcolorbox{taleplay}{colback=paper,colframe=rule,boxrule=0.6pt,arc=5pt,left=8pt,right=8pt,top=8pt,bottom=8pt,before skip=12pt,after skip=12pt,fontupper=\small,before upper={\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}\raggedright},parbox=false}
 \newtcolorbox{talecard}{colback=paper,colframe=rule,boxrule=0.5pt,arc=1pt,left=10pt,right=10pt,top=9pt,bottom=7pt,before skip=10pt,after skip=10pt,fontupper=\small,before upper={\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}},parbox=false}
 \newtcolorbox{talelinks}{colback=white,colframe=rule,boxrule=0.5pt,arc=4pt,left=9pt,right=9pt,top=7pt,bottom=7pt,before skip=14pt,fontupper=\small,before upper={\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}},parbox=false}
 % program text is never cut by the end of a page
 \newtcolorbox{talecode}{blanker,left=1em,before skip=8pt,after skip=8pt,fontupper=\small,before upper={\setlength{\parindent}{0pt}\setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}},parbox=false}
-\newenvironment{taleanswers}{\par\medskip\begingroup\small\color{soft}\noindent\ignorespaces}{\par\endgroup}
+\newenvironment{taleanswers}{\par\addvspace{12pt}\begingroup\small\setlength{\parindent}{0pt}}{\par\endgroup}
 \renewenvironment{quote}{\list{}{\leftmargin=1.4em\rightmargin=1em}\item\relax}{\endlist}
 
 % ---- links
 \RequirePackage{xurl}
 \RequirePackage{bookmark}
 \RequirePackage{hyperref}
-\hypersetup{colorlinks=true,linkcolor=ink,urlcolor=blue,pdfdisplaydoctitle=true,unicode=true,bookmarksopen=true}
+\pdfstringdefDisableCommands{\def\talenumber#1#2{#1#2 }}
+\hypersetup{colorlinks=true,linkcolor=ink,urlcolor=accent,pdfdisplaydoctitle=true,unicode=true,bookmarksopen=true}
 \urlstyle{same}
 
 % ---- first pages

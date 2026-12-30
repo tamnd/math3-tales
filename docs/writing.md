@@ -138,10 +138,11 @@ The story starts here.
 
 ## Think about it
 
-**1.** ...
+1. ...
+2. ...
 
 ::: {.answers}
-**1.** ...
+**Answers.** 1. ... 2. ...
 :::
 
 ## History notes
@@ -150,6 +151,13 @@ The story starts here.
 
 *Source: where a reader can check it.*
 ```
+
+The build finds the fixed headings and gives each part its own look in the PDF, the EPUB and the web edition. Write only the text. Do not add colours, boxes or bold text to change the look.
+
+- The answers can stand in one paragraph, as in the example, or in a numbered list. In one paragraph, each number comes after the end of a sentence. Then the build makes a list of it.
+- A line that starts with `*Source:` or `*Nguồn:` ends a note. It becomes small text under the note.
+- The first column of the notebook table is the name of the idea. The build makes it bold.
+- A poem can have a title. It is a line of bold text before the first stanza.
 
 ## The pictures
 
