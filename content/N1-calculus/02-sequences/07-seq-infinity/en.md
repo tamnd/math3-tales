@@ -13,7 +13,7 @@ Palsev had hung a lamp on it. She had her reasons. All lamps on the channel go t
 
 The landlady looked up with a cold eye. She had sent the bill for the tablecloth to the kite. "Such small steps," she said. "It will come to a stop soon, and then I shall have it back."
 
-Was she right? Between evening 100 and evening 101 the lamp rises by 5 centimetres. Between evening 10,000 and evening 10,001 it rises by half a centimetre. The steps get smaller than anything. The geese in the fog had taken smaller and smaller steps too, and they had never passed 20 metres.
+Was she right? Between evening 100 and evening 101 the lamp rises by 5 centimetres. Between evening 10,000 and evening 10,001 it rises by half a centimetre. The steps get as small as you like. The geese in the fog had taken smaller and smaller steps too, and they had never passed 20 metres.
 
 ## Name how high
 

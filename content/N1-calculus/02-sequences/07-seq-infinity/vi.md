@@ -13,7 +13,7 @@ Bà Palsev treo vào diều một ngọn đèn. Bà có lý do của bà. Đèn 
 
 Bà chủ quán lạnh lùng ngước lên. Hóa đơn cái khăn bà đã gửi thẳng cho cái diều. "Bước ngắn thế kia," bà nói, "chẳng mấy chốc sẽ dừng, và tôi sẽ lấy lại khăn."
 
-Bà nói có đúng không? Từ tối 100 sang tối 101, đèn lên thêm 5 xentimét. Từ tối 10 000 sang tối 10 001, đèn lên thêm nửa xentimét. Bước đi nhỏ dần, nhỏ hơn mọi thứ. Đàn ngỗng trong sương cũng đi những bước ngày một ngắn, và chúng chưa bao giờ vượt qua mét thứ 20.
+Bà nói có đúng không? Từ tối 100 sang tối 101, đèn lên thêm 5 xentimét. Từ tối 10 000 sang tối 10 001, đèn lên thêm nửa xentimét. Bước đi nhỏ dần, muốn nhỏ bao nhiêu cũng có lúc nhỏ đến thế. Đàn ngỗng trong sương cũng đi những bước ngày một ngắn, và chúng chưa bao giờ vượt qua mét thứ 20.
 
 ## Hãy nói cao bao nhiêu
 

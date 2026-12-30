@@ -30,19 +30,23 @@ The place is an inn on the bank of a channel of the Long River, with the name At
 | 2.4 | The limit of a product: the error is two strips | The error of a product is the product of the errors | The tarpaulin over the mail |
 | 2.4 | The limit of a quotient needs a denominator with a limit that is not 0 | One may divide always | Sharing the soup among almost nobody |
 | 2.4 | Divide by the highest power, then use the rules | One must play the bet each time | $(3n^2+n)/(n^2+5)$ |
-| 2.4 | The rules go in one direction, and for a fixed number of parts | If the sum rests, the parts rest | Two boats that swing against each other |
+| 2.4 | The rules go in one direction, and for a fixed number of parts | If the sum rests, the parts rest | Two boats that jump in the same rhythm |
 | 2.5 | $a_n \leq b_n$ passes to the limits | Order can turn round in the end | Two boats that never change sides |
 | 2.5 | Strict order becomes weak | $a_n < b_n$ gives $a < b$ | A gap that shrinks to nothing |
 | 2.5 | The squeeze theorem gives the limit and also that it exists | One must know the limit of the middle first | Geese on one side, trombones on the other |
 | 2.5 | Both outer sequences need the same limit | Between two quiet boats all is quiet | A free lane of 12 metres |
 | 2.5 | The width between the outer boats is an error bound | The theorem says nothing about one day | How wrong can the pilot be tonight? |
 | 2.6 | $1/n^k \to 0$ and $\sqrt[n]{c} \to 1$ | A root of a big number stays big | The pilot's little book |
-| 2.6 | $r^n \to 0$ for $\lvert r\rvert < 1$, by Bernoulli's inequality | It is a matter of taste | The cake of the landlady |
+| 2.6 | $r^n \to 0$ for $\lvert r\rvert < 1$, by Bernoulli's inequality | It is a matter of taste | The cake and the cheese of the landlady |
 | 2.6 | $\sqrt[n]{n} \to 1$, and one more term of the binomial is needed | $n$ grows, so its root grows | A tug of war that surprises Oliver |
 | 2.6 | $n^k/r^n \to 0$ for $r > 1$ | $n^{10}$ beats $1.1^n$ for ever | The tortoise and the interest |
 | 2.6 | Early terms can go the wrong way | What grows at first grows always | 0.5, 1, 1.125, 1, 0.78 |
 | 2.7 | $a_n \to \infty$: name how high, and I name the day | Small steps come to a stop | A lamp on a kite, $\sqrt{n}$ metres high |
 | 2.7 | Unbounded is not the same as going to infinity | High again and again is enough | The kite that comes down for tea |
 | 2.7 | $\infty$ is not a number and not a place | One can calculate with it | A harbour without a quay |
-| 2.7 | $1/a_n \to 0$ if $a_n \to \infty$, and back only for positive terms | It works back always | The angle of the string |
+| 2.7 | $1/a_n \to 0$ if $a_n \to \infty$, and back only for positive terms | It works back always | How big the lamp looks from the grass |
 | 2.7 | $\infty - \infty$ and $0 \cdot \infty$ have no fixed answer | $\infty - \infty = 0$ | Two kites, and three differences |
+| Workshop | One nearness without an answer is enough to say no | Bets with the page, on paper and in the play | The page takes the chair of the landlady |
+| Workshop | A recursion gives the place only if the sequence goes to a place | The solution of $L=f(L)$ is always the limit | Two jugs, and the rule that wets the table |
+| Workshop | A table can spoil a limit, and a squeeze can prove it | A machine with 16 digits sees the truth | The square cake, $\sqrt{n^2+n}-n$ |
+| Workshop | Door to Chapter 3: a sequence without a named place | One must know the limit to know that there is one | A postcard without an address |
