@@ -16,6 +16,7 @@ def detour(z):
 
 
 if __name__ == '__main__':
+    assert way([F(7, 5), F(17, 12), F(41, 29)]) < F(1, 50)  # the two free pulls, less than two metres together
     assert way(MONDAY) == F(16, 10) and way([START, GOAL]) == F(14, 10)
     assert sum(b - a for a, b in zip(MONDAY, MONDAY[1:], strict=False)) == F(14, 10)
     assert [detour(z) for z in STOPS] == [(F(7, 10), F(7, 10), F(14, 10)), (1, F(4, 10), F(14, 10)),

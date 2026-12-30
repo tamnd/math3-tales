@@ -16,7 +16,7 @@ One length is 100 metres. The river is one length wide. The rope starts at the p
 | 1.1 | Each early mark has a better early mark, and each late mark has a better late one | There is a last mark before the landing | A recipe that keeps the sign |
 | 1.1 | So the line of the fractions has a hole without a width | A hole can be seen | The cat, a gate and a pancake |
 | 1.2 | Eleven rules say all that sums, products and order can do | Rules are only for school | The board in the ferry house |
-| 1.2 | Consequences: a factor below zero turns the order round, squares are never negative, 1 is above 0 | These are rules of their own | A picture in the water, a lamp with a switch |
+| 1.2 | Consequences: a factor below zero turns the order round, squares are never negative, 1 is above 0 | These are rules of their own | Half a turn of the rope, a lamp with a switch |
 | 1.2 | Not each system with sums and products can have an order | More or less is always possible | The switch with 1 + 1 = 0 |
 | 1.2 | Size without side, and distance as the size of a difference | The way back counts as minus | The bill for the last two pulls |
 | 1.2 | Triangle inequality, with the reason and with the case of equality | A clever stop makes the way shorter | Oliver pays for each try |

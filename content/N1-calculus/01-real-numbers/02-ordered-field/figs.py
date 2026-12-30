@@ -10,16 +10,16 @@ TEXT = {
     'en': dict(
         groups=['Adding', 'Multiplying', 'Both', 'Order'],
         boards=['any order', '+ 0', '− x', 'any order', '· 1', '1/x', 'brackets', '<, = or >', 'x < y < z', '+ z', '· z > 0'],
-        turn='turn about 0', winch='the winch', start='start',
-        light=['off', 'on', 'off'], press='press', sums=['0 + 0 = 0', '0 + 1 = 1', '1 + 1 = 0'],
+        turn='half a turn about 0', winch='the winch', start='start',
+        light=['off', 'on', 'off'], press='press', sums=['0 + 1 = 1', '1 + 1 = 0', '1 · 1 = 1'],
         dist='distance 5', way='the straight way: 1.4', stops=['stop at 0.7', 'stop at 1.5', 'stop at −0.2'], costs=['1.4', '1.6 = 1.4 + 2 · 0.1', '1.8 = 1.4 + 2 · 0.2'],
         first='first movement x', second='second movement y', both='together x + y',
         near='less than r away', far='too far',
         steps=[('The bill', 'the way back costs too'), ('The boards', 'eleven rules'), ('The minus', 'it turns the order'),
                ('The size', '|x| has no direction'), ('The detour', '|x + y| ≤ |x| + |y|'), ('The empty nail', 'the hole is still there')],
         titles=['Twelve nails in two rows, eleven with a small board and the last one with a cap',
-                'The numbers 2 and 3 to the right of 0 and their reflections -2 and -3 to the left',
-                'A lamp that is off, then on after one press, then off again after another, with the three sums of 0 and 1',
+                'The numbers 2 and 3 to the right of 0, and two arcs that carry them to -2 and -3 on the left',
+                'A lamp that is off, then on after one press, then off again after another, with two sums and a product of 0 and 1',
                 'The marks -2, 0 and 3 on a line, with the sizes 2 and 3 and the distance 5',
                 'The straight way from 0 to 1.4 and three ways with a stop at 0.7, at 1.5 and at -0.2',
                 'Three lines with the pieces from -1.5 to 1.5, from -0.1 to 0.1 and from -1.6 to 1.6, and the movements in them',
@@ -28,16 +28,16 @@ TEXT = {
     'vi': dict(
         groups=['Cộng', 'Nhân', 'Cả hai', 'Thứ tự'],
         boards=['đổi chỗ', '+ 0', '− x', 'đổi chỗ', '· 1', '1/x', 'phá ngoặc', '<, = hay >', 'x < y < z', '+ z', '· z > 0'],
-        turn='xoay quanh 0', winch='trục quay', start='xuất phát',
-        light=['tắt', 'sáng', 'tắt'], press='bấm', sums=['0 + 0 = 0', '0 + 1 = 1', '1 + 1 = 0'],
+        turn='xoay nửa vòng quanh 0', winch='trục quay', start='xuất phát',
+        light=['tắt', 'sáng', 'tắt'], press='bấm', sums=['0 + 1 = 1', '1 + 1 = 0', '1 · 1 = 1'],
         dist='khoảng cách 5', way='đi thẳng: 1,4', stops=['dừng ở 0,7', 'dừng ở 1,5', 'dừng ở −0,2'], costs=['1,4', '1,6 = 1,4 + 2 · 0,1', '1,8 = 1,4 + 2 · 0,2'],
         first='lần di chuyển đầu x', second='lần di chuyển sau y', both='cộng lại x + y',
         near='cách c chưa tới r', far='quá xa',
         steps=[('Tờ hóa đơn', 'đi lui cũng tốn tiền'), ('Các tấm bảng', 'mười một quy tắc'), ('Dấu trừ', 'làm thứ tự đổi chiều'),
                ('Độ lớn', '|x| không có chiều'), ('Đường vòng', '|x + y| ≤ |x| + |y|'), ('Chiếc đinh trống', 'cái lỗ vẫn còn đó')],
         titles=['Mười hai chiếc đinh xếp hai hàng, mười một chiếc treo bảng, chiếc cuối treo cái mũ',
-                'Các số 2 và 3 ở bên phải số 0 và bóng của chúng, -2 và -3, ở bên trái',
-                'Ngọn đèn đang tắt, bấm một lần thì sáng, bấm lần nữa thì tắt, kèm ba phép cộng của 0 và 1',
+                'Các số 2 và 3 ở bên phải số 0, và hai cung đưa chúng sang -2 và -3 ở bên trái',
+                'Ngọn đèn đang tắt, bấm một lần thì sáng, bấm lần nữa thì tắt, kèm hai phép cộng và một phép nhân của 0 và 1',
                 'Các vạch -2, 0 và 3 trên một đường thẳng, với hai độ lớn 2, 3 và khoảng cách 5',
                 'Đường thẳng từ 0 đến 1,4 và ba đường có chỗ dừng ở 0,7, ở 1,5 và ở -0,2',
                 'Ba đường thẳng với các đoạn từ -1,5 đến 1,5, từ -0,1 đến 0,1 và từ -1,6 đến 1,6, cùng các lần di chuyển nằm trong đó',
@@ -57,7 +57,7 @@ def nails(t, num):
             s.line(x, y, x - 26, y + 22, GREY, 1.2)
             s.line(x, y, x + 26, y + 22, GREY, 1.2)
             s.rect(x - 50, y + 22, 100, 60, '#fff', colour[i], 2, 5)
-            s.text(x, y + 44, t['groups'][group[i]], colour[i], size=14)
+            s.text(x, y + 44, f"{i + 1}. {t['groups'][group[i]]}", colour[i], size=14)
             s.text(x, y + 69, t['boards'][i], bold=True, size=15)
         else:
             s.path(f'M{x - 27} {y + 30}q0 -28 26 -28q26 0 26 28z', fill='#2f6f8f')
@@ -73,7 +73,6 @@ def mirror(t, num):
 
     def at(v):
         return 350 + v * u
-    s.rect(0, 0, 350, 230, '#dcebf0', opacity=.8)
     s.line(20, y, 680, y, ROPE, 5)
     for v in range(-3, 4):
         s.line(at(v), y - 9, at(v), y + 9, INK, 3)
@@ -92,7 +91,7 @@ def mirror(t, num):
 
 
 def lamp(t, num):
-    s = Sheet(700, 250)
+    s = Sheet(700, 230)
     for i, on in enumerate((False, True, False)):
         x = 110 + i * 240
         s.line(x, 10, x, 40, INK, 3)
@@ -101,13 +100,12 @@ def lamp(t, num):
             s.poly([(x - 22, 68), (x + 22, 68), (x + 66, 150), (x - 66, 150)], fill='#f5d35c', opacity=.45)
         s.dot(x, 72, '#f0b429' if on else '#c9c9c9', 11)
         s.text(x, 142, t['light'][i], bold=True, size=18)
-        s.text(x, 176, '1' if on else '0', '#a8492e' if on else '#1f4f7a', size=22, bold=True)
         if i < 2:
             s.arrow(x + 82, 90, x + 158, 90, INK, 2.5)
             s.text(x + 120, 78, t['press'], size=15)
             s.text(x + 120, 116, '+ 1', bold=True)
     for i, w in enumerate(t['sums']):
-        s.cell(110 + i * 170 - 10, 200, 150, 38, w, BLUE if i < 2 else ORANGE, .2, bold=i == 2)
+        s.cell(110 + i * 170 - 10, 178, 150, 38, w, ORANGE if i == 1 else BLUE, .2, bold=i == 1)
     return s
 
 

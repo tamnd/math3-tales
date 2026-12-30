@@ -5,9 +5,9 @@ quote: "I charge for the way. The regrets are free."
 by: "Fenoth, ferrywoman of the first landing"
 ---
 
-The bill was longer than the voyage. It lay on the breakfast table of the ferry house, between the jam and the cat, and it said that on Monday Oliver had been pulled along the rope for sixteen pennies. A penny was the price of ten metres. "Forward, from mark $0$ to mark $3/2$: fifteen. Back, from $3/2$ to $7/5$: one."
+The bill was longer than the voyage. It lay on the breakfast table of the ferry house, between the jam and the cat, and it said that on Monday Oliver had been pulled along the rope for sixteen pennies. A penny was the price of ten metres. "Forward, from mark $0$ to mark $3/2$: fifteen. Back, from $3/2$ to $7/5$: one. Two last pulls, less than two metres: free, because I was sorry for you."
 
-Oliver read it twice. At the end of all that pulling the ferry had stood at $7/5$, which is only fourteen pennies from the start, and it had not even landed. In his opinion the way back should be taken off and not added on. He worked it out on the tablecloth: fifteen take away one is fourteen.
+Oliver read it twice. At the end of all that pulling the ferry had stood about fourteen pennies from the start, and it had not even landed. In his opinion the way back should be taken off and not added on. He worked it out on the tablecloth: fifteen take away one is fourteen.
 
 Fenoth, who drove the ferry and also wrote the bills, was sorry to hear it about the tablecloth. "Find me a stop that makes the way shorter," she said, "and I shall eat the bill."
 
@@ -19,10 +19,10 @@ The answer hung on the wall. In the ferry house there were twelve nails, and on 
 
 | Group | What the rules say | On the rope |
 |---|---|---|
-| Adding, 3 boards | The order of adding does not matter. Adding $0$ changes nothing. Each number has a partner that brings it back to $0$. | $1.5$ and $-1.5$ together are $0$ |
-| Multiplying, 3 boards | The order does not matter. The factor $1$ changes nothing. Each number except $0$ has a partner that brings it to $1$. | $4$ times $1/4$ is $1$ |
-| Both, 1 board | A bracket may be multiplied out. | $2(1.5+0.1)=3+0.2$ |
-| Which comes first, 4 boards | Of two numbers one is smaller, or they are equal. If $x<y$ and $y<z$, then $x<z$. You may add the same number on both sides. You may multiply both sides by the same number above $0$. | $2<3$, so $2+1<3+1$ |
+| Adding, boards 1 to 3 | The order of adding does not matter. Adding $0$ changes nothing. Each number has a partner that brings it back to $0$. | $1.5$ and $-1.5$ together are $0$ |
+| Multiplying, boards 4 to 6 | The order does not matter. The factor $1$ changes nothing. Each number except $0$ has a partner that brings it to $1$. | $4$ times $1/4$ is $1$ |
+| Both, board 7 | A bracket may be multiplied out. | $2(1.5+0.1)=3+0.2$ |
+| Which comes first, boards 8 to 11 | Of two numbers one is smaller, or they are equal. If $x<y$ and $y<z$, then $x<z$. You may add the same number on both sides. You may multiply both sides by the same number above $0$. | $2<3$, so $2+1<3+1$ |
 
 A set of numbers that obeys the first seven boards is called a **field**. If it obeys all eleven, it is an **ordered field**. On the twelfth nail there was no board, only Oliver's cap, which he had lost on Monday to nobody.
 
@@ -32,17 +32,17 @@ Oliver was disappointed. He had known all this since he was seven. But rules are
 
 ## What a minus does
 
-Nothing on the boards tells you what happens when you multiply by a number below $0$. It has to be found out, and this is how. Take $2<3$ and add $-5$ on both sides, which the tenth board allows. You get $-3<-2$. The two numbers have got their minus signs, and they have changed places. For any $x<y$ the number to add is $-x-y$, and the same thing happens.
+Nothing on the boards tells you what happens when you multiply by a number below $0$. It has to be found out, and this is how. Take $2<3$ and add $-5$ on both sides, which board 10 allows. You get $-3<-2$. The two numbers have got their minus signs, and they have changed places. For any $x<y$ the number to add is $-x-y$. On the left $x+(-x-y)$ is $-y$, on the right $y+(-x-y)$ is $-x$, and so $-y<-x$.
 
-![Figure 2. The marks behind the start have a minus. They stand like a reflection in water, and what was farther right is now farther left.](figs/02-en.svg)
+![Figure 2. The marks behind the start have a minus. Half a turn about 0 carries 2 to -2 and 3 to -3, and what was farther right is now farther left.](figs/02-en.svg)
 
-Behind the start the rope runs back through the wall of the ferry house to its winch, and there the marks have a minus sign. A minus turns the rope about the point $0$, so the mark that was ahead is now behind. A factor like $-4$ first stretches by $4$ and then turns. Therefore a factor below $0$ **turns the order round**: from $2<3$ you get $-4\cdot2>-4\cdot3$. Forgetting this is the oldest mistake in the trade.
+Behind the start the rope runs back through the wall of the ferry house to its winch, and there the marks have a minus sign. A minus gives the rope half a turn about the point $0$, so the mark that was ahead is now behind. A factor like $-4$ first stretches by $4$ and then turns. Therefore a factor below $0$ **turns the order round**: from $2<3$ you get $-4\cdot2>-4\cdot3$. Forgetting this is the oldest mistake in the trade.
 
-More follows. A number above $0$ times itself is above $0$, by the last board. A number below $0$ times itself is turned about twice, and so it is above $0$ too. So a **square is never below $0$**. And since $1=1\cdot1$, the number $1$ is above $0$. You may feel that you knew this. But is it so in each world with adding and multiplying?
+More follows. A number above $0$ times itself is above $0$, by board 11. A number below $0$ times itself is turned about twice, and so it is above $0$ too. So a **square is never below $0$**. And since $1=1\cdot1$, and $1$ is not $0$, the number $1$ is above $0$. You may feel that you knew this. But is it so in each world with adding and multiplying?
 
-Think of the light on the stairs of the ferry house. It has a button at the top and a button at the bottom. Press once, and it changes. Press twice, and it is as it was. Write $0$ for "do nothing" and $1$ for "press", and then $1+1=0$. With this one odd sum, $0$ and $1$ obey the first seven boards without a fault. But there can be no order. Here too $1$ is its own square, so it would have to be above $0$. Add $1$ on both sides of $0<1$, and you get $1<0$. The two cannot both be right.
+Think of the light on the stairs of the ferry house. It has a button at the top and a button at the bottom. Press once, and it changes. Press twice, and it is as it was. Write $0$ for "do nothing" and $1$ for "press", and then $1+1=0$. Multiply as you always do: $1\cdot1=1$, and with a factor $0$ you get $0$. Now try the first seven boards. It does not take long, because there are only two numbers to try them on. The partner of $1$ for adding is $1$ itself, for $1+1=0$, and its partner for multiplying is $1$ too. All seven boards hold. But there can be no order. Here too $1$ is its own square and is not $0$, so it would have to be above $0$. Add $1$ on both sides of $0<1$, and you get $1<0$. The two cannot both be right.
 
-![Figure 3. The light on the stairs. One press and one more are as good as none, and so neither number can come first.](figs/03-en.svg)
+![Figure 3. The light on the stairs. The number 1 means one press. One press and one more are as good as none, and so neither number can come first.](figs/03-en.svg)
 
 So the last four boards are not there for decoration. A rope has a "sooner" and a "later", and a switch has none.
 
@@ -54,7 +54,7 @@ To check a bill you need a number that does not care about directions. The **abs
 
 $$|x-y|=|y-x|$$
 
-Now Oliver's idea can be stated without a tablecloth. He wanted to count the movements with their signs, $1.5$ and $-0.1$, and that makes $1.4$. This number is good for something: it says where the ferry is in the end. But Fenoth does not sell where you are. If she did, then a trip across the river and back would cost nothing, and anybody who sat backwards in the ferry could ask her for money. Oliver asked whether this could be arranged.
+Now Oliver's idea can be stated without a tablecloth. He wanted to count the movements with their signs, $1.5$ and $-0.1$, and that makes $1.4$. This number is good for something: it says where the ferry is in the end. But Fenoth does not sell where you are. If she did, then a trip across the river and back would cost nothing. Oliver asked whether this could be arranged.
 
 It could not. So he went out to look for the shortening stop. Each trip began at $0$ and ended at $1.4$, and in between he had the lever pulled where he liked.
 
@@ -71,9 +71,9 @@ For the last stop he went to the winch first, twenty metres behind the start, be
 **By Way of Somewhere Else**
 
 | He tried a stop at half the way,
-| He tried a stop behind,
-| He tried to take it by surprise,
-| He tried to change its mind.
+| And next a stop behind,
+| And once he took it by surprise.
+| The rope just didn't mind.
 |
 | "If I go there by way of here,
 | It must be less," he cried.
@@ -83,14 +83,14 @@ For the last stop he went to the winch first, twenty metres behind the start, be
 | A stop that lies along the track
 | Will never cost you more.
 | A stop outside costs there and back,
-| As many found before.
+| And Fenoth keeps the score.
 :::
 
 ![Figure 5. Three stops. A stop on the way changes nothing, and a stop outside costs its piece twice.](figs/05-en.svg)
 
 ## Why no stop is shorter
 
-Four trips prove nothing about the fifth. But now the boards can do the work. Call the first movement $x$ and the second one $y$, with their signs. On Monday they were $1.5$ and $-0.1$. The ferry ends up at $x+y$ from the start, and Fenoth charges for $|x|+|y|$.
+Four trips prove nothing about the fifth. But now the boards can do the work. Call the first movement $x$ and the second one $y$, with their signs. For the two pieces on the bill they were $1.5$ and $-0.1$. The ferry ends up at $x+y$ from the start, and Fenoth charges for $|x|+|y|$.
 
 Each number lies between minus its size and its size. This is all that you need to know:
 
@@ -108,15 +108,15 @@ and therefore
 
 $$|x+y|\le|x|+|y|.$$
 
-This is the **triangle inequality**. On a flat field it says that a side of a triangle is never longer than the other two sides together, and that is where the name comes from. On a rope the triangle has been folded flat. When are the two sides equal? If both movements go the same way, or one of them is $0$, nothing is lost: $|3+2|=5$ and $3+2=5$. If they go against each other, something is lost: $|5-2|=3$, but $5+2=7$. The way is longest for the traveller who changes his mind.
+This is the **triangle inequality**. In a meadow it says that a side of a triangle is never longer than the other two sides together, and that is where the name comes from. On a rope the triangle has been folded flat. When are the two sides equal? If both movements go the same way, or one of them is $0$, nothing is lost: $|3+2|=5$ and $3+2=5$. If they go against each other, something is lost: $|5-2|=3$, but $5+2=7$. A traveller who changes his mind pays for it twice, there and back.
 
-The rule is useful to people without a ferry. A carpenter cuts two boards, and each may be wrong by a millimetre. One is a little too long, the other a little too short, and how wrong is the table? By two millimetres at most, whatever the signs are. Whoever adds things that are nearly right leans on this rule.
+The rule is useful to people without a ferry. A carpenter puts two planks end to end, and each may be wrong by a millimetre. One is a little too long, the other a little too short, and how wrong is the table? By two millimetres at most, whatever the signs are. Whoever adds things that are nearly right leans on this rule.
 
 It also gives a clean way to say "near". The sentence $|x-c|<r$ means that $x$ is less than $r$ away from $c$, on either side, and so it means the same as $c-r<x<c+r$. If the ferry must be less than $3$ metres from the mark at $100$ metres, it must be between $97$ and $103$.
 
 ![Figure 7. A window round c. The two sentences |x - c| < r and c - r < x < c + r say the same.](figs/07-en.svg)
 
-It works for things that are wrapped up, too. From $|2x-5|<3$ comes $2<2x<8$, and from that $1<x<4$.
+It works for things that are wrapped up, too. The sentence $|2x-5|<3$ says that $-3<2x-5<3$. Add $5$ everywhere, and you get $2<2x<8$. Halve, and you get $1<x<4$.
 
 ## The road so far
 
@@ -170,7 +170,7 @@ Both $\mathbb Q$, the set of the fractions, and the real numbers are ordered fie
 | Idea | Picture to remember | What it is for |
 |---|---|---|
 | Ordered field | Eleven boards | Know what you may do |
-| Factor below $0$ | A reflection in water | Turn the sign $<$ round in time |
+| Factor below $0$ | Half a turn about $0$ | Turn the sign $<$ round in time |
 | $1+1=0$ | The light on the stairs | See that an order is not free of charge |
 | $\lvert x-y\rvert$ | The way between two marks | Measure without a direction |
 | Triangle inequality | A stop outside costs double | Add errors safely |
