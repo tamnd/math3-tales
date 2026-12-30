@@ -1,274 +1,196 @@
 ---
 title: Bến đò không có vạch
+form: 2
+quote: "Đò này chưa để lạc ai bao giờ. Khách kẹt ở đâu, nhà đò biết chính xác đến từng sợi tóc."
+by: "Bảng thông báo trên con đò ở bến đầu tiên"
 ---
 
-::: riddle
-| Hai bên kéo đến thăm ta,
-| gần bao nhiêu cũng được mà, tùy anh.
-| Dây đầy hai phía vây quanh,
-| mà không một vạch nào thành ra ta.
+Con đò trên sông Dài có nội quy cho đủ mọi việc, trừ việc cập bến. Đò treo vào một sợi dây to, căng chéo từ bờ này sang bờ kia, vì nước sông thứ gì cũng đẩy xuôi, và đã lâu rồi con đò thôi không cãi nhau với nước nữa. Đứng cạnh sợi dây là bà Fenoth, người lái đò, mặc chiếc áo khoác mười một túi. Đứng cạnh bà Fenoth là một cái cần sắt, trên treo tấm biển: "Xin đừng tựa vào đây."
 
-*Chương 1. Sợi dây qua sông*
+Muốn dừng đò, chỉ có cách kéo cái cần ấy. Cần kéo xuống thì một chiếc răng sắt cắm vào dây, mà răng chỉ cắm được ở chỗ dây có vạch. Bờ bên kia có một cánh cổng. Trên cổng gắn một vòng sắt, trên đò gắn một vòng nữa, và chỉ khi then sắt xuyên qua cả hai vòng, khách mới được bước lên bờ. Then thì to, vòng thì khít, sai một sợi tóc cũng không lọt.
+
+"Trên dây có bao nhiêu vạch ạ?" Oliver hỏi.
+
+"Mỗi phân số một vạch," bà Fenoth đáp. "Phần hai, phần bảy, phần nghìn, chẳng sót phân số nào."
+
+Oliver nhìn sang bến. Ở đó đã bày sẵn một cái bàn với một chiếc bánh rán nóng, phần của người đầu tiên lên bờ. Cậu đem chiếc mũ ra đánh cuộc rằng đò sẽ tới trước khi bánh nguội. Giáo sư Abel từng qua sông ở đây rồi, nên ông mang theo một cuốn sách rất dày. Phân số nào cũng có vạch, vậy thì vạch ở bến thiếu làm sao được?
+
+## Một đám đông toàn vạch
+
+Sông rộng một trăm mét, và bà Fenoth gọi quãng ấy là một sải sông. Bờ bên này có hai cột trắng cách nhau một sải, bờ bên kia cũng hai cột như thế, bốn cột làm thành bốn góc của một hình vuông. Dây bắt đầu từ cột thứ nhất, chỗ ấy là vạch $0$, rồi chạy chéo tới cột ở góc đối diện, nơi có cánh cổng. Qua cổng rồi, dây còn chạy thêm một quãng trên bãi sậy, chắc là do quen chân.
+
+![Hình 1. Khúc sông nhìn từ trên cao. Số ghi ở mỗi vạch cho biết vạch ấy cách chỗ xuất phát mấy sải, đo dọc theo dây.](figs/01-vi.svg)
+
+Vạch $1$ cách chỗ xuất phát một sải, tức là $100$ mét. Vạch $3/2$ ở mét thứ $150$, vạch $7/5$ ở mét thứ $140$. **Phân số** là một số nguyên bất kỳ viết trên một số nguyên bất kỳ khác $0$, nên đám vạch này đông lắm. Thật ra còn đông hơn ta tưởng. Lấy hai vạch nào cũng được, cộng lại rồi chia đôi, ta có vạch thứ ba nằm giữa. Giữa $7/5$ và $3/2$ có $29/20$. Giữa $7/5$ và $29/20$ có $57/40$, và nếu ai còn muốn nhìn tiếp thì lại có vạch khác.
+
+![Hình 2. Ba lần ghé mắt vào sợi dây, lần sau gần hơn lần trước. Khe nào giữa hai vạch cũng có thêm một vạch.](figs/02-vi.svg)
+
+Thế nghĩa là không vạch nào có vạch đứng ngay cạnh mình. Cũng không có khúc dây nào trống trơn: khúc nào dài hơn một phần nghìn sải thì chứa ít nhất một vạch phần nghìn, còn khúc ngắn hơn thì ta lấy tới phần triệu. Oliver rút ra điều mà ai cũng sẽ rút ra. Đâu đâu cũng có vạch, cậu bảo, thì còn chỗ nào cho một điểm không vạch nữa.
+
+Đò rời bến. Mỗi lần tới gần cổng, Oliver hô một vạch và bà Fenoth thả chiếc răng sắt xuống.
+
+| Lần thử | Vạch | Số mét dọc theo dây | Cánh cổng nằm ở |
+|---|---:|---:|---|
+| 1 | 1 | 100 | phía trước khoảng 41 mét |
+| 2 | 3/2 | 150 | phía sau khoảng 8,6 mét |
+| 3 | 7/5 | 140 | phía trước khoảng 1,4 mét |
+| 4 | 17/12 | khoảng 141,67 | phía sau khoảng 25 xentimét |
+| 5 | 41/29 | khoảng 141,38 | phía trước khoảng 4 xentimét |
+
+Lần thứ năm, hai vòng sắt đã gần như kề nhau. Oliver ngửi thấy cả mùi bơ. Cậu hỏi bốn xentimét có thể coi như không có gì được chăng. Bà Fenoth giơ cái then lên, và trông cái then không có vẻ gì là đồng ý.
+
+Mèo Euclid thì chẳng bận tâm đến then. Chú nhìn quãng bốn xentimét, thấy chưa đáng gọi là một cú nhảy, bèn bước sang. Bánh vẫn còn nóng. Alice lật mặt sau tấm vé đò và viết:
+
+::: {.verse}
+**Chú mèo không cần then**
+
+| Cổng xanh cao ngất ngưởng,
+| Vòng sắt đã kề vòng.
+| Chỉ hụt hai ngón nữa,
+| Then vẫn đứng chờ mong.
+|
+| Bà lái đò: "Chưa được!"
+| Cánh cổng cũng: "Chưa xong!"
+| Chú mèo không đáp lại,
+| Bước một bước sang sông.
+|
+| Với mèo, gần là đủ,
+| Với bánh cũng thế mà.
+| Với then, gần là trượt,
+| Cả đò chưa ai qua.
 :::
 
-::: sofar
-**Chuyện đã qua.** Ngày cuối cùng của mùa hè, một lá thư đến Làng Mái Đỏ, dài đúng hai dòng, không ký tên. Muốn đến nơi lá thư được gửi đi thì phải qua Vương quốc Vì Sao, và suốt mùa thu Oliver với Alice học cách hỏi lý do ở từng cánh cổng. Cánh cổng cuối cùng mở ra trong tuyết. Sau cổng, trong bóng tối, họ nhìn thấy một con sông rộng chừng năm phút, rồi tàu sông đưa họ về nhà ăn Giáng sinh. Bây giờ kỳ nghỉ đã hết. Hôm nay là thứ Hai, trời chưa sáng, và chuyến tàu đêm sắp đến nơi.
+## Con số của bến đò
+
+Năm lần thử, lần sau gần hơn lần trước, nhưng chưa ai biết con số nào mới đúng là của cánh cổng. Alice muốn biết điều đó trước khi hô lần thứ sáu. Cô bé vẽ bốn cột trắng thành một hình vuông cạnh $1$, còn sợi dây là đường chéo. Sợi dây cắt hình vuông thành hai nửa bằng nhau, mỗi nửa có diện tích $1/2$. Bây giờ ta dựng một hình vuông mới, lấy chính sợi dây làm cạnh.
+
+![Hình 3. Hình vuông dựng trên sợi dây gồm bốn nửa hình vuông nhỏ, nên có diện tích 2.](figs/03-vi.svg)
+
+Hình vuông mới chứa vừa đúng bốn nửa như thế, vậy diện tích của nó là $2$. Nếu cổng cách chỗ xuất phát $x$ sải thì diện tích ấy cũng bằng $x\cdot x$. Do đó con số ghi ở cổng phải là một số $x$ sao cho
+
+$$x^2=2.$$
+
+Thế là đỡ được khối công kéo đò. Từ giờ muốn thử một vạch thì cứ ngồi trên bờ, lấy số ấy nhân với chính nó rồi xem có ra $2$ hay không. Với $7/5$ ta được $49/25$, mà $2$ thì phải là $50/25$, vậy còn thiếu một phần hai mươi lăm. Với phân số $a/b$ nói chung, câu hỏi là $a^2$ và $2b^2$ có phải cùng một số nguyên hay không. Nói bằng gạch lát: có $a$ hàng gạch, mỗi hàng $a$ viên, ta có xếp lại được thành hai hình vuông bằng nhau, mỗi hình $b$ hàng, mỗi hàng $b$ viên, hay không?
+
+![Hình 4. Vạch 7/5 tính bằng gạch. Hình vuông lớn có 49 viên, hai hình vuông nhỏ cần 50 viên.](figs/04-vi.svg)
+
+| Vạch $a/b$ | Số gạch của một hình vuông lớn, $a^2$ | Số gạch của hai hình vuông nhỏ, $2b^2$ | Chênh lệch |
+|---|---:|---:|---:|
+| 1/1 | 1 | 2 | thiếu 1 |
+| 3/2 | 9 | 8 | thừa 1 |
+| 7/5 | 49 | 50 | thiếu 1 |
+| 17/12 | 289 | 288 | thừa 1 |
+| 41/29 | 1681 | 1682 | thiếu 1 |
+
+Có mỗi một viên gạch! Oliver thấy như mình bị trêu. Lệch một trăm viên thì còn bảo là xui, chứ lệch đúng một viên, lần nào cũng một viên, thì trông như có ai cố tình đùa. Cậu hỏi cái máy tính bỏ túi của nhà đò, và máy đáp $1{,}41421356$. Nhưng đó cũng chỉ là một vạch như mọi vạch khác, vạch $141\,421\,356$ trên $100\,000\,000$, và bình phương của nó hơi nhỏ hơn $2$. Máy tính cũng chưa cập bến. Nó chỉ hết chỗ trên màn hình.
+
+## Vì sao không phân số nào vừa
+
+Không ai thử hết được mọi phân số, nhưng ta chia được chúng vào hai cái rổ. Trước hết, rút gọn mỗi phân số cho đến khi không rút được nữa, chẳng hạn $14/10$ thành $7/5$. Trong một phân số đã rút gọn, tử và mẫu không thể cùng chẵn, vì nếu cùng chẵn thì ta còn chia đôi được cả hai thêm lần nữa. Vậy chỉ có hai loại.
+
+**Tử là số lẻ**, như $7/5$. Số lẻ nhân với chính nó thì được số lẻ: $7\cdot7=49$. Còn $2b^2$ là hai lần của một số nguyên nên là số chẵn. Một số gạch lẻ không bao giờ bằng một số gạch chẵn. Cả rổ này bị loại.
+
+**Tử là số chẵn**, như $24/17$, và khi ấy mẫu là số lẻ. Ở đây $a^2=576$, $2b^2=578$, cả hai đều chẵn, nên ta phải nhìn sâu thêm một bước. Chia đôi cả hai: $288$ và $289$. Một nửa của $a^2$ vẫn là số chẵn, vì tử chẵn thì viết được thành $2c$ với $c$ là số nguyên, bình phương lên là $4c^2$, chia đôi còn $2c^2$. Một nửa của $2b^2$ là $b^2$, mà mẫu lẻ thì bình phương cũng lẻ. Lại chẵn chọi với lẻ. Rổ thứ hai cũng bị loại.
+
+![Hình 5. Hai cái rổ đựng hết mọi phân số. Ở rổ nào, một số chẵn cũng phải bằng một số lẻ thì mới xong.](figs/05-vi.svg)
+
+Không có rổ thứ ba. Số $x$ với $x^2=2$ không phải là phân số, và cánh cổng không có vạch. Thử lần thứ sáu cũng vô ích, mà thử lần thứ sáu triệu cũng vậy.
+
+Lỗi không phải tại sợi dây, cũng không phải tại căng chéo. Nếu hình vuông dựng trên dây có diện tích $9/4$ thì cổng sẽ nằm đúng ở vạch $3/2$. Có những bến gặp may. Bến có diện tích $2$ thì không, dù bến ấy nằm ở góc của hình vuông giản dị nhất trần đời.
+
+## Không có vạch cuối cùng
+
+Oliver còn một kế nữa. Cổng không có vạch thì ta dừng ở vạch cuối cùng trước cổng, rồi nhờ thợ rèn làm cho cái vòng dài hơn. Kế ấy nghe rất phải. Chỉ cần trước cổng có một vạch cuối cùng.
+
+Alice biết một công thức biến vạch $a/b$ thành một vạch khác:
+
+$$\frac ab\ \longrightarrow\ \frac{2a+2b}{a+2b}$$
+
+Công thức này biến $7/5$ thành $24/17$. Hãy đếm gạch trước và sau. Trước: $49-50=-1$. Sau: $576-578=-2$. Con số tăng gấp đôi, còn dấu thì giữ nguyên, và lần nào cũng thế. Khi khai triển, các số hạng có $ab$ triệt tiêu, còn lại
+
+$$(2a+2b)^2-2(a+2b)^2=2\,(a^2-2b^2).$$
+
+Vậy vạch nằm trước cổng thì biến thành một vạch cũng nằm trước cổng. Hơn nữa vạch mới đã tiến lên, vì lấy vạch mới trừ vạch cũ ta được
+
+$$\frac{2b^2-a^2}{b\,(a+2b)},$$
+
+mà ở trước cổng thì $2b^2$ lớn hơn $a^2$. Với $7/5$, hiệu ấy là $1/85$, tức là tiến thêm hơn một mét một chút.
+
+Ai chỉ vào một vạch và gọi đó là vạch cuối cùng trước cổng, công thức sẽ đưa ngay cho người ấy một vạch xa hơn mà vẫn ở trước cổng. Vì thế không có vạch cuối cùng. Ở phía sau cổng, cũng công thức ấy lại đi lùi, từ $3/2$ về $10/7$ rồi $17/12$, và ở phía ấy cũng không có vạch nào là vạch đầu tiên.
+
+![Hình 6. Công thức chạy từ hai phía. Từ bên trái và từ bên phải, các vạch tiến lại gần cổng, nhưng không vạch nào là vạch gần nhất.](figs/06-vi.svg)
+
+Sau bốn bước từ mỗi phía, đò có thể dừng ở $41/29$ hoặc ở $58/41$. Hai vạch này cách nhau $1/1189$ sải, khoảng tám xentimét. Thêm bốn bước nữa thì chưa tới một phần mười milimét. Thợ rèn thấy thế là vừa ý, kỹ sư cũng vậy: với kỹ sư, $1{,}4142$ là một câu trả lời rất tốt. Máy tính thì phải cẩn thận hơn. Khi ta hỏi căn bậc hai của $2$, máy chỉ lưu một phân số, nên một chương trình đứng đợi cho bình phương bằng đúng $2$ có thể sẽ đợi mãi mãi. Bởi vậy người viết chương trình hỏi hai số có đủ gần nhau hay chưa, chứ không hỏi chúng có bằng nhau hay không.
+
+Thế cái lỗ ở cổng rộng bao nhiêu? Khúc dây nào có bề rộng thì trong đó đã có vạch rồi. Vậy cái lỗ không có chút bề rộng nào. Soi kính lúp cũng không thấy, luồn sợi chỉ cũng không qua. Nó chỉ rộng vừa đủ để chặn một con đò.
+
+## Con đường đã đi
+
+![Hình 7. Từ một lần đánh cuộc đến một cái lỗ trên dây.](figs/07-vi.svg)
+
+Bà Fenoth cho đò quay về. Chỗ xuất phát thì có vạch, vì $0$ cũng là phân số, nên về nhà lúc nào cũng được. Gió thổi, sợi dây ngân lên, và Alice nghe như dây đang hát:
+
+::: {.verse}
+**Khúc hát của những vạch**
+
+| Giữa hai vạch có vạch chen,
+| Chen rồi lại thấy vạch len kín dần.
+| Đông như thế, đủ mười phân,
+| Ngỡ đâu trước cổng có phần một ai.
+| Kẻ thì sớm, kẻ quá dài,
+| Kẻ nào cũng gặp một vài kẻ hơn.
+| Hai bên kéo đến dập dồn,
+| Chen vai thích cánh vẫn còn một khe.
+| Khe không bề rộng, ai dè,
+| Không tên, không vạch, mà che lối đò.
 :::
 
-Bánh tàu kêu *cạch* một tiếng ở khe ray cuối cùng, rồi hết đường ray.
-
-Con tàu thở phào và đứng lại. Nó có muốn đi tiếp cũng chẳng được, vì trước mặt nó là một con sông.
-
-"Nó vẫn còn bốc hơi kìa," Alice nói.
-
-Dọc đường họ đã qua mười chín con sông, con nào cũng cứng như mặt bàn. Trên con sông gần nhất còn có người trượt băng cùng một con chó. Con sông này thì từ bóng tối bên trái chảy ra, lại chảy vào bóng tối bên phải, và giữa trời rét nó bốc khói như nồi canh. Trông nó không giống một con sông đã từng dừng lại vì ai.
-
-Giáo sư Abel đứng trên bậc tàu lâu hơn thời gian người ta cần để bước xuống. "Ông dạy về con sông này bốn mươi năm," ông nói. "Ông đã vẽ nó lên mười một tấm bảng đen. Hồi còn là sinh viên, đến cánh cổng cuối cùng thì người ta bảo ông quay về, và ông không thử lại lần nào nữa." Ông đặt một chân xuống sân ga, rồi đặt nốt chân kia, khá là cẩn thận. "Nó to hơn trên bảng nhiều."
-
-Hai anh em không ngờ trên đời vẫn còn thứ mới mẻ đối với ông.
-
-Nhà ga có một ngọn đèn, một cầu tàu và một cửa hàng treo biển: *Edmund & Sons, chi nhánh Dòng Sông. Cho thuê ủng theo nửa giờ. Bán dây theo độ dài.* Trên tường là bảng giờ tàu, chỉ có một dòng. *Tàu hơi nước lên thượng nguồn: thứ Bảy, lúc chạng vạng. Khởi hành từ bờ bên kia.*
-
-Oliver lấy lá thư trong áo khoác ra. Đến giờ nó đã mềm như chiếc khăn tay. Cậu thuộc lòng nó rồi, mà vẫn đọc lại dưới ngọn đèn.
-
-*Trong đúng một khoảnh khắc, nó chảy nhanh bao nhiêu? Tôi chờ ở đầu nguồn.*
-
-"Thế thì mình sang sông," cậu nói, "rồi được ngồi chỗ ấm năm ngày mà đợi tàu. Thuyền đâu nhỉ?"
-
-## Phân số nào cũng có vạch
-
-Không có thuyền. Chỉ có một chiếc bè lợp mái tôn, treo trên một sợi dây.
-
-Sợi dây to bằng cánh tay Oliver và còn mới tinh. Nó buộc vào một cái cọc trắng cạnh cầu tàu, đi ra mặt sông, chếch về phía hạ lưu, rồi mất hút trong màn hơi nước. Trên cầu tàu có một bà mặc áo khoác xanh cài khuy đồng, và trên mũ bà có chữ ÔNG LÁI ĐÒ.
-
-"Cái mũ có trước tôi," bà nói. "Nó ấm. Tôi là Fenoth. Đừng tựa vào cái cần."
-
-Bà giảng cho họ về con đò như người ta giảng về cái ấm đun nước. Đẩy đò là việc của sông, mà sông thì không nghỉ bao giờ. Đò có một chiếc guốc sắt chạy dọc sợi dây. Trên dây có vạch. Cháu gọi một con số rồi gạt cần, chiếc guốc chạy đi, và đến đúng vạch của cháu thì nó cắn lại. Giữa hai vạch thì nó không cắn được. Ở đấy có gì đâu mà cắn.
-
-"Thế có bao nhiêu vạch ạ?" Alice hỏi.
-
-Bà Fenoth lật tấm nhãn treo trên dây lên. *Edmund & Sons. Bảo đảm: phân số nào cũng có vạch.*
-
-"Phân số *nào* cũng có ạ?" Oliver hỏi.
-
-"Tôi đã đố anh ta ba trăm năm mươi lăm phần hai trăm hai mươi sáu," bà Fenoth nói. "Có thật." Nghe giọng thì biết bà đã mong là không có. "Số không là cái cọc này. Số một cách đây một trăm mét. Số hai là cái cọc bên kia, tít trong bãi sậy. Bến đò ở đâu đó giữa một và hai."
-
-"Là số mấy ạ?"
-
-"Ai đến tôi cũng hỏi câu ấy. Dây cũ đứt hôm Giáng sinh, mà dây cũ chỉ có đúng một cái nút. Từ đầu năm đến giờ tôi đưa mười một người sang bến ấy. Và tôi cũng đưa đủ mười một người về."
-
-Oliver nhìn sợi dây, rồi cậu nhìn đồng hồ nhà ga. Phân số nào cũng có vạch, vậy thì chỉ cần gọi cho đúng. Sáng thứ Hai, lẽ ra không ai nên cho Oliver xem một thứ như thế.
-
-"Trước bữa trưa chúng cháu sẽ ở bên kia," cậu nói. "Không thì cháu rửa bát cho bà đến lúc tàu chạy."
-
-Bà Fenoth nhìn qua vai cậu, về phía cửa sổ nhà đò. Cửa sổ nhỏ, mà sau nó thì rất nhiều tách. "Nhất trí," bà nói.
-
-![Hình 1. Thứ Hai đầu tiên, lúc mặt trời mọc. Sợi dây đi ra từ cái cọc trắng, và con sông này không đóng băng.](figs/1-ferry.svg)
-
-## Thiếu, quá, rồi lại thiếu
-
-"Một," Oliver nói.
-
-Dòng sông đón lấy họ. Nó chạy dưới ván đò, nghe như ai kéo mãi một tấm lụa dài. Sau một trăm mét chiếc guốc cắn vào dây, *cách*, và con đò đứng giữa màn hơi nước. Chẳng thấy bến đâu cả.
-
-"Ba phần hai."
-
-Lần này họ trôi quá. Họ thấy nó hiện ra, một bến gỗ có ngọn đèn và chiếc vòng sắt. Nó lướt qua gần đến mức Alice với tay là chạm được, rồi con đò sột soạt dừng lại trong bãi sậy phía sau.
-
-"Thế là ở giữa hai số ấy," Oliver nói. "Bảy phần năm."
-
-"Sao lại bảy phần năm?" Alice hỏi.
-
-"Nghe nó hay."
-
-Nghe nó hay thật. Bà Fenoth và giáo sư quay tời, con đò lùi lại dọc theo dây và dừng trước bến một mét rưỡi. Rồi họ treo ở đấy. Euclid ngắm nghía khoảng nước đen giữa ván đò và chiếc vòng, rồi quyết định ngồi liếm lông.
-
-"Cháu nhảy qua được," Oliver nói.
-
-"Nhảy qua cái gì?" bà Fenoth hỏi.
-
-Vì con đò có cửa. Cửa bằng sắt, cao bằng giáo sư, chung quanh toàn chấn song, và chỉ mở khi một cái then xuyên qua được cả hai chiếc vòng, một chiếc của đò, một chiếc của bến. Hai chiếc vòng gần thẳng hàng thì then không chui lọt.
-
-Oliver nhìn vào sổ. Cậu đã viết một, ba phần hai, bảy phần năm, số nọ dưới số kia, và cậu nhìn chúng lâu đến nỗi mũi gần chạm vào giấy. Rồi cậu nhe răng cười.
-
-"Mẫu số mới chỉ là tử với mẫu cũ cộng lại," cậu nói. "Một với một là hai. Ba với hai là năm. Còn tử số thì cũng thế, nhưng mẫu cũ lấy hai lần. Một với hai là ba. Ba với bốn là bảy. Vậy số tiếp theo phải là bảy với mười, chia cho bảy với năm. *Mười bảy phần mười hai!*"
-
-Cái gì đã đúng hai lần thì Oliver tin nó cả đời. Cách. Họ quá bến, nhưng chỉ quá một chiếc giày.
-
-"Bốn mươi mốt phần hai mươi chín!"
-
-Cách. Thiếu, bằng bề ngang ba ngón tay.
-
-"Chín mươi chín phần bảy mươi!"
-
-Họ quá bến bảy mi li mét. Cái then chạm tới chiếc vòng, cạo vào mép nó rồi trượt ra. Oliver cởi áo khoác. "Hai lần *nữa* thôi," cậu nói, "là nó vào ngọt như dao cắt bơ."
-
-Mười hai giờ kém một phút.
-
-![Hình 2. Vẫn một chỗ ấy, soi bằng kính mỗi lúc một mạnh hơn. S là lần gọi bị thiếu, L là lần gọi bị quá, và vạch đỏ là bến đò.](figs/2-glass.svg)
-
-Cậu có tới được không? Cậu có vạch cho mọi phân số, có một công thức cứ mỗi lần lại đưa cậu đến gần hơn, và muốn kiên nhẫn bao lâu cũng được. Bạn cầm lấy cái cần đi đã, rồi hãy đọc tiếp.
-
-::: {.play #ferry-lever}
-![](figs/play-still.svg)
-
-**Cái cần của con đò.** Hãy gọi một phân số, tử và mẫu, rồi để dòng sông đẩy bạn đến vạch ấy. Cố đến gần chiếc vòng hết mức. Nếu bạn nghĩ không phân số nào mở được cửa thì cứ nói thế, nhưng phải có sẵn một lý do. Trên giấy thì đây là trò chơi hai người. Người thứ nhất nói một phân số nằm giữa 1 và 2, mẫu nhỏ hơn 100. Lấy tử nhân với chính nó. Lấy mẫu nhân với chính nó rồi gấp đôi. Số thứ nhất nhỏ hơn thì đò còn thiếu, lớn hơn thì đò đã quá. Người kia phải nói một phân số ở phía bên kia bến và gần bến hơn. Ai không tìm được thì rửa bát.
-:::
-
-## Bốn cái cọc trắng
-
-Alice im lặng đã một lúc lâu. Cô chẳng nhìn chiếc vòng lần nào. Cô nhìn mấy cái cọc.
-
-Một cái ở cầu tàu, chỗ sợi dây bắt đầu. Một cái ở bến. Khi nắng xuyên qua màn hơi nước, cô tìm ra hai cái nữa, một cái bên bờ kia phía thượng lưu, một cái bên bờ này phía hạ lưu, tất cả đều trắng và đều rất cũ. Cô vẽ chúng vào bản đồ, và chúng làm thành một hình vuông.
-
-"Những Người Đo Đất Đầu Tiên," giáo sư nói. "Họ thích bắt đầu bằng một hình vuông. Cạnh của nó dài một đơn vị, và con sông cũng rộng đúng chừng ấy."
-
-"Thế thì sợi dây là *đường chéo*," Alice nói.
-
-Cô vẽ nó vào. Rồi cô vẽ một thứ không hề có ở đấy, một hình vuông thứ hai lấy sợi dây làm cạnh, to đến nỗi tràn ra ngoài mép bản đồ. Cô cắt nó theo hai đường chéo thành bốn mảnh. Mỗi mảnh bằng nửa hình vuông của Những Người Đo Đất, vậy bốn mảnh là hai hình vuông.
-
-"Hình vuông dựng trên sợi dây có diện tích bằng hai," cô nói. "Đúng bằng hai. Vậy số mình cần, đem nhân với chính nó, thì được hai."
-
-![Hình 3. Hình vuông dựng trên sợi dây gồm bốn nửa của hình vuông nhỏ. Vậy diện tích của nó là hai.](figs/3-two.svg)
-
-Cô cầm cuốn sổ của Oliver và kẻ một cột mới. Với lần gọi $a/b$, cô viết $a$ nhân $a$ ở bên trái, và hai lần $b$ nhân $b$ ở bên phải. Nếu đò ở đúng bến thì hai số phải bằng nhau.
-
-| Lần gọi | $a\cdot a$ | $2\cdot b\cdot b$ | Con đò |
-|---|---|---|---|
-| $1/1$ | 1 | 2 | còn thiếu |
-| $3/2$ | 9 | 8 | đã quá |
-| $7/5$ | 49 | 50 | còn thiếu |
-| $17/12$ | 289 | 288 | đã quá |
-| $41/29$ | 1.681 | 1.682 | còn thiếu |
-| $99/70$ | 9.801 | 9.800 | đã quá |
-
-Trên đò lặng ngắt.
-
-"Anh lệch một," Alice nói. "Lần nào anh cũng lệch đúng một. Các số cứ to lên, nên số một ấy càng ngày càng chẳng đáng là bao, vì thế mà mình đến gần hơn. Nhưng nó không bao giờ thành số không."
-
-"*Chưa* thành thôi," Oliver nói.
-
-"Thì anh cho công thức của anh vào đây xem." Cô viết ra giúp cậu: tử tiếp theo là $a+2b$, mẫu tiếp theo là $a+b$. Rồi cô nhân ra, chậm rãi, và gần như mọi thứ biến mất.
-
-$$(a+2b)^2-2(a+b)^2=-(a^2-2b^2)$$
-
-"Lần lệch sau chính là lần lệch trước, chỉ đổi dấu," Oliver nói. Cậu đọc lại lần nữa. "Thiếu, quá, thiếu, quá. *Mãi mãi*." Cậu nhìn cái cần như thể nó vừa nói hỗn với cậu. "Được rồi. Thế thì anh cần một phân số không nằm trong công thức. Thiếu gì phân số."
-
-"Không thiếu," Alice nói, "mà chẳng cái nào được. Mình *gặp* chuyện này rồi, Oliver ạ. Nếu $a$ nhân $a$ gấp đôi một số nào đó thì $a$ chẵn. Khi ấy $b$ cũng phải chẵn, nên chia đôi được cả hai. Rồi lại chia được nữa, lại nữa. Mà một số nguyên thì không thể chia đôi mãi được. Viết ngay trên cánh cổng cuối cùng còn gì."
-
-"*Không phân số nào có bình phương bằng hai*," Oliver nói chậm rãi. Chính cậu đã đánh bóng những chữ ấy. "Nhưng đấy là chuyện con số. Đây là một *sợi dây* cơ mà."
-
-Alice vẫn cầm cây bút chì. "Anh có nhớ câu cuối cùng con tàu nói không?" cô hỏi.
-
-*Cạch.*
-
-![Hình 4. Sợi dây ở chỗ bến đò. Bên trái không có vạch cuối cùng, bên phải không có vạch đầu tiên, và ở giữa không còn chỗ cho thứ gì ngoài bến đò.](figs/4-gap.svg)
-
-"Trên dây có một cái khe," cô nói. "Dây đầy vạch. Giữa hai vạch nào cũng có cả nghìn vạch nữa. Thế mà vẫn có một cái khe, và có người đã dựng bến đúng vào đấy."
-
-"Khe rộng bao nhiêu?" Oliver hỏi.
-
-Cô nghĩ rất lâu. Nếu cái khe rộng bằng một sợi tóc thì thế nào cũng có một lần gọi rơi vào đấy, vì sớm muộn gì công thức kia cũng đến gần hơn một sợi tóc. "Nó chẳng rộng chút nào cả," cô nói. "Anh muốn vạch gần đến đâu cũng có. Chỉ là ở *đúng chỗ ấy* thì không."
-
-Giáo sư đã tháo kính ra, vì kính mờ hết hơi nước. "Muốn đến gần bao nhiêu cũng được," ông nói. "Câu ấy khắc trên cửa nhà ga đấy. Hồi sinh viên, ông cứ tưởng đó là một lời mời."
-
-Dù vậy Oliver vẫn thử thêm một lần. Cậu gọi hai trăm ba mươi chín phần một trăm sáu mươi chín, và thiếu một mi li mét. Đồng hồ nhà ga điểm mười hai tiếng, và không ai nhắc gì đến tách chén. Rồi họ quay tời, cả bốn người, một trăm bốn mươi mốt mét, về nhà.
+Oliver bỏ mũ ra định nộp, nhưng chẳng có ai nhận, vì từ đầu đã chẳng có ai cuộc với cậu. Cậu muốn sợi dây được chữa xong trước thứ Năm. Nhưng muốn chữa một thứ, trước hết phải biết thứ ấy đã làm được những gì. Sợi dây toàn phân số biết cộng, biết nhân, biết chỗ nào trước chỗ nào sau, và làm những việc ấy không sai một li. Nó theo những quy tắc nào, và trong các quy tắc ấy có câu nào nhắc đến cái lỗ không?
 
 ## Bí mật toán học
 
-Những số viết được thành phân số của hai số nguyên gọi là **số hữu tỉ**, $\mathbb{Q}$. Giữa hai số hữu tỉ nào cũng có thêm một số hữu tỉ nữa. Trông chúng như một đường thẳng không có lỗ. Vậy mà đường chéo của hình vuông cạnh 1 có một độ dài mà bình phương bằng 2, và không số hữu tỉ nào có bình phương bằng 2.
+> Các **số hữu tỉ** $\mathbb Q$ là các phân số $a/b$, trong đó $a$, $b$ là số nguyên và $b\ne0$.
+>
+> **Tính trù mật.** Nếu $p<q$ là hai số hữu tỉ thì $\dfrac{p+q}2$ là số hữu tỉ và nằm giữa chúng.
+>
+> **Định lý.** Không có số hữu tỉ $x$ nào thỏa mãn $x^2=2$.
+>
+> **Không có số lớn nhất, không có số nhỏ nhất.** Với số hữu tỉ $q>0$, đặt $p=\dfrac{2q+2}{q+2}$. Khi đó
+>
+> $$p-q=\frac{2-q^2}{q+2},\qquad p^2-2=\frac{2(q^2-2)}{(q+2)^2}.$$
+>
+> Do đó tập các số hữu tỉ $q>0$ có $q^2<2$ không có phần tử lớn nhất, và tập các số hữu tỉ $q>0$ có $q^2>2$ không có phần tử nhỏ nhất.
 
-Cái lỗ này rất lạ, vì nó không có mép. Lấy một số hữu tỉ $q>0$ bất kỳ với $q^2<2$ rồi làm từ nó một số mới:
+Cách đọc các ký hiệu: $\mathbb Q$ là tên của tập hợp mọi phân số, lấy từ chữ đầu của "quotient", nghĩa là thương. Trong công thức, $q$ là vạch cũ, $p$ là vạch mới; thay $q=a/b$ vào thì được đúng công thức trong truyện. Nếu $q^2<2$, đẳng thức thứ nhất cho biết $p$ lớn hơn $q$, đẳng thức thứ hai cho biết vẫn có $p^2<2$. Nếu $q^2>2$, cả hai dấu đều đổi chiều.
 
-$$\begin{gathered}q'=\frac{2q+2}{q+2}\\q'-q=\frac{2-q^2}{q+2}>0\qquad\text{và}\qquad(q')^2-2=\frac{2(q^2-2)}{(q+2)^2}<0\end{gathered}$$
+Chuyện hai cái rổ thường được kể thành một chứng minh phản chứng. Giả sử $a/b$ đã rút gọn và $a^2=2b^2$. Khi ấy $a$ chẵn, nên $a=2c$, nên $2c^2=b^2$, nên $b$ cũng chẵn, trái với việc $a/b$ đã rút gọn. Còn công thức biến vạch từ đâu ra? Vị trí $x$ của cổng thỏa mãn $x^2=2$, nên $x(x+2)=2+2x$, suy ra $\frac{2x+2}{x+2}=x$. Công thức ấy xê dịch mọi vạch, chỉ riêng cánh cổng là để yên.
 
-Vậy $q'$ gần hơn $q$ mà vẫn còn thiếu. Trong những vạch còn thiếu không có vạch cuối cùng. Cũng như thế, trong những vạch đã quá không có vạch đầu tiên. Bắt đầu từ $q=1$ thì được
+## Sổ tay của Alice
 
-$$1,\quad \frac{4}{3},\quad \frac{7}{5},\quad \frac{24}{17},\quad \frac{41}{29},\quad\ldots$$
+| Ý tưởng | Hình ảnh cần nhớ | Dùng để làm gì |
+|---|---|---|
+| Trù mật | Khe nào cũng có thêm một vạch | Đến gần bao nhiêu tùy ý |
+| $x^2=2$ | Bốn nửa hình vuông trên sợi dây | Thử một vạch mà không cần đò |
+| Chẵn và lẻ | Hai cái rổ, rổ nào cũng bị loại | Xét mọi phân số trong một lần |
+| Công thức biến vạch | Vạch nào cũng có vạch khác gần hơn | Thấy rằng không có vạch cuối cùng |
+| Cái lỗ không bề rộng | Cánh cổng không vạch nào chạm tới | Biết vì sao phân số chưa đủ dùng |
 
-và cứ cách một số bạn lại gặp một lần gọi của Oliver.
+## Thử nghĩ xem
 
-Máy tính bỏ túi cũng chẳng giúp được. Nó bảo là $1{,}41421356$, mà đó là một phân số có mẫu $100.000.000$. Với giải tích thì cái lỗ này là chuyện phiền thật sự. Việc đầu tiên giải tích làm là đi đến gần một thứ, gần nữa, gần nữa, và đến nơi thì cũng nên có cái gì ở đấy chứ.
+1. Một con đò khác đi từ góc này sang góc đối diện của một hình chữ nhật có hai cạnh là $3$ và $4$. Bến của đò ấy có vạch không?
+2. Oliver bảo: "Số $1{,}4142135623730950488$ nhiều chữ số thế kia thì bình phương của nó phải bằng $2$ chứ." Bạn chỉ cần nhìn chữ số cuối cùng khác $0$. Chữ số ấy cho biết gì về bình phương?
+3. Cho công thức chạy từ $1/1$, rồi từ $2/1$. Sau một bước ta được vạch nào, và vạch ấy ở phía nào của cổng?
 
-## Thử tại nhà: lần gọi thứ sáu của Oliver
-
-Lấy một tờ giấy A4. Gấp một cạnh ngắn sang cho nó nằm trùng lên cạnh dài. Nếp gấp là đường chéo của một hình vuông, và cạnh hình vuông ấy là cạnh ngắn của tờ giấy. Bây giờ đặt nếp gấp dọc theo cạnh dài của một tờ thứ hai. Chúng dài bằng nhau.
-
-![Hình 5. Nếp gấp trên tờ giấy dài bằng cạnh dài.](figs/5-a4.svg)
-
-Bạn không nhìn ra chỗ nào khác, vậy mà nhất định phải có chỗ khác. Tờ giấy dài 297 mi li mét và rộng 210, mà $297/210=99/70$. Có người đã gọi đúng cái số làm con đò quá bến bảy mi li mét, và cả giấy trong văn phòng được cắt theo nó. Trên tờ giấy của bạn, chỗ thừa ấy là mười lăm phần nghìn mi li mét.
-
-## Câu đố
-
-1. Sau 239 phần 169 thì Oliver gọi số nào? Đò còn thiếu hay đã quá, và $a\cdot a$ với $2\cdot b\cdot b$ là bao nhiêu?
-2. Bến của một con đò khác nằm ở đầu đường chéo của hình chữ nhật có hai cạnh 1 và 2. Bến này có vạch không? Còn hình chữ nhật có hai cạnh 3 và 4 thì sao?
-3. Một người khách nói: "Vạch của tôi là $1{,}42$. Bớt đi một tí xíu là gần hơn mà vẫn chưa bị thiếu." Hãy dùng $q'$ để tìm một vạch nhỏ hơn $1{,}42$ mà vẫn đã quá. Có vạch nào nhỏ nhất không?
-
-::: answers
-**1.** Hai lần 169 cộng 239 là 577, và 239 cộng 169 là 408, vậy số ấy là $577/408$. Bình phương của 577 là 332.929, và hai lần bình phương của 408 là 332.928. Đò đã quá, chừng một phần năm mi li mét. **2.** Hình vuông dựng trên đường chéo thứ nhất là $1+4=5$. Không phân số nào có bình phương bằng 5, và người ta chỉ ra điều ấy y như với số 2, chỉ thay "chẵn" bằng "chia hết cho năm". Đường chéo thứ hai có $9+16=25$, nên nó dài 5, và có vạch. **3.** Với $q=1{,}42$ quy tắc cho $4{,}84/3{,}42=242/171$, khoảng $1{,}4152$. Bình phương của nó lớn hơn 2 một chút. Không có vạch nhỏ nhất, vì bạn có vạch nào thì quy tắc lại làm được với vạch ấy.
+::: {.answers}
+**Lời giải.** 1. Có. Hình vuông dựng trên dây có diện tích $3^2+4^2=25$, mà $5^2=25$, nên bến nằm ở vạch $5$. 2. Chữ số cuối là $8$, mà $8\cdot8=64$, nên bình phương có chữ số cuối là $4$, nằm rất xa sau dấu phẩy. Số $2$ không có chữ số nào ở đó, vậy bình phương ấy khác $2$. 3. Từ $1/1$ ta được $4/3$, và $16/9<2$, nên vạch này ở trước cổng. Từ $2/1$ ta được $6/4=3/2$, và $9/4>2$, nên vạch này ở sau cổng.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Không thợ bện nào đánh được lên dây vạch của mọi phân số. Phân số thì vô hạn, còn sợi dây thì làm bằng nguyên tử. Cũng vì thế mà một bến đò thật không bao giờ nằm đúng ở căn bậc hai của hai, và một cái then thật sẽ bỏ qua cho bạn một mi li mét. Kỹ sư mà vào việc thì trước bữa trưa đã ở bên kia. Toán học nói về sợi dây trong đầu Alice, và sợi dây ấy chẳng bỏ qua cho ai điều gì.
+**Sợi dây căng qua hình vuông.** Các bộ Sulbasutra của Ấn Độ cổ là những quy tắc dựng bàn thờ, và tên gọi ấy về sau có nghĩa là sợi dây để đo bàn thờ. Bộ của Baudhayana, khoảng năm 800 trước Công nguyên, viết rằng sợi dây căng qua đường chéo của một hình vuông thì tạo ra diện tích gấp đôi hình vuông ban đầu. Hai bộ muộn hơn, của Apastamba và Katyayana, còn chỉ cách tính độ dài ấy từ cạnh: thêm vào cạnh một phần ba của nó, rồi thêm một phần tư của phần ba ấy, sau đó bớt đi một phần ba mươi tư của phần tư vừa thêm. Kết quả là $577/408$, khoảng $1{,}414216$, đúng năm chữ số thập phân đầu. Sách không nói người ta đã tìm ra bằng cách nào. Với bàn thờ thì thế là đủ, còn cái then của bà Fenoth vẫn sẽ không lọt.
 
-Công thức của Oliver là một công thức may mắn. Có những công thức đến gần chậm hơn, và có những công thức nhanh hơn nhiều. Phép chia đôi của Alice cần một bước nhỏ mà cô không nói ra: bình phương của một số lẻ là số lẻ.
+*Nguồn: J. J. O'Connor và E. F. Robertson, "The Indian Sulbasutras", MacTutor History of Mathematics Archive.*
 
-## Trên bến tàu
+**Ba con số trên một phiến đất sét.** Phiến YBC 7289 trong bộ sưu tập của Đại học Yale có từ thời Babylon cổ. Trên đó vẽ một hình vuông với hai đường chéo. Cạnh ghi số $30$, còn bên đường chéo là $1;24,51,10$ và $42;25,35$, viết theo hệ đếm sáu mươi. Số thứ nhất là $1+\frac{24}{60}+\frac{51}{3600}+\frac{10}{216000}$, khoảng $1{,}414213$, số thứ hai gấp số ấy ba mươi lần. Vậy từ thuở ấy đã có người tìm được cho đường chéo này một vạch chỉ lệch chưa tới một phần triệu. Số ấy là phân số, nên cũng chỉ là thêm một vạch trước cổng mà chưa phải vạch cuối cùng.
 
-Nhà đò có một cái bàn, một cái bếp lò, ba mươi tư chiếc tách và một cái bình cắm cành lá gì đó còn xanh. Trên tường treo một tấm bảng nội quy, cạnh tấm bảng là một phiến đá đen để ghi phấn. Oliver rửa. Cậu viết câu của mình vào sổ bằng bàn tay còn ướt: *Phân số nào cũng có vạch, nhưng không phải chỗ nào cũng có vạch.* Alice bảo một ngày như hôm nay ít nhất cũng đáng một bài thơ.
-
-::: verse
-| Thiếu rồi quá, quá rồi thiếu,
-| lần nào cũng lệch bấy nhiêu, một thôi.
-| Vạch chen kín cả dây rồi,
-| riêng nơi em đứng thì trời, trống trơn.
-:::
-
-"Có mỗi một con số," Oliver nói với chiếc tách. "Thể nào chẳng có người giữ nó."
-
-Bên kia sông có một ngọn đèn sáng lên, bé tí, và nó treo đúng ngay trên bến. "Bên ấy họ thắp đấy," bà Fenoth nói. "Để cho thứ Bảy."
-
-Giáo sư ngồi cạnh bếp lò, lật đi lật lại lá thư. Ông giơ nó lên trước ánh đèn. Có ai đó từng đặt nó xuống một mặt bàn ướt, nên mặt sau có một cái vòng tròn. "Nhanh bao nhiêu, trong đúng *một* khoảnh khắc," ông đọc. "Người ta hỏi về một khoảnh khắc, mà mình thì đến dừng ở một chỗ còn chưa xong." Ông chẳng có vẻ gì là buồn. Trông ông như mới mười chín tuổi.
-
-Bà Fenoth nãy giờ cộng gì đó trên phiến đá, đầu lưỡi thè ra giữa hai hàm răng. Bây giờ bà treo nó lên đinh cho mọi người cùng xem.
-
-"Cái gì thế ạ?" Oliver hỏi.
-
-"Hóa đơn," bà Fenoth nói. "Tính theo mét."
-
-Cậu đọc. Rồi cậu đặt chiếc tách xuống. "Ba trăm lẻ ba mét ạ? Nhưng chúng cháu đang ở *đây* mà! Chúng cháu có đi đến đâu đâu! Đi rồi về, thế là bằng không!"
-
-"Thế à," bà Fenoth nói.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Từ này ở đâu ra? · Những con số điếc**
-
-Trong tiếng Anh, căn bậc hai của hai có một cái tên cổ là "surd", nghĩa là điếc. Người Hy Lạp gọi một độ dài không phân số nào diễn tả được là *alogos*, "không có lời" hoặc "không có tỉ số". Thế kỷ thứ chín, người dịch sang tiếng Ả Rập viết *asamm*, nghĩa là điếc hoặc câm. Khoảng năm 825, al-Khwarizmi gọi hai loại số là số nghe được và số không nghe được. Khoảng năm 1150, người dịch sang tiếng Latin đổi thành *surdus*. Năm 1551 Robert Recorde đưa từ ấy vào tiếng Anh.
-
-*Nguồn: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", chữ S, MacTutor.*
-:::
-
-::: card
-**Người ấy là ai? · Theon xứ Smyrna, người đã biết trước các lần gọi**
-
-Những lần gọi của Oliver đã chừng hai nghìn tuổi. Theon sống ở Smyrna vào thế kỷ thứ hai, và viết một cuốn sách cho những ai muốn đọc Plato mà chưa hề học phần toán học cần cho việc ấy. Những cặp số như thế gọi là số cạnh và số đường chéo: 2 và 3, 5 và 7, 12 và 17. Hơn bốn trăm năm trước Theon, chính Plato đã gọi số bảy là "đường chéo hữu tỉ của năm". Hai lần hai mươi lăm là năm mươi, còn bảy lần bảy là bốn mươi chín. Plato cũng lệch một.
-
-*Nguồn: G. Baloglou và Y. Thomaidis, về số cạnh và số đường chéo, arXiv 2011.07335; MacTutor, "Theon of Smyrna".*
-:::
-
-::: links
-**Truyện sau:** 1.2, *Nội quy của con đò*. Đi một quãng chẳng đến đâu cả thì Oliver không muốn trả tiền.
-
-**Quay lại:** F1, mục 3.4, và cánh cổng cuối cùng của F1. Ở đó, "không phân số nào có bình phương bằng hai" là một câu văn. Ở đây nó là một chỗ, và bạn đứng ngay trước mặt nó.
-
-**Bưu thiếp từ ga F1** (Chứng minh): *"Alice thân mến, bản Danh sách Điều Ước của cháu còn để quên ở đây. Chúng tôi gửi nó đi tiếp. Điều nào chúng tôi cũng chịu, nhưng giấy thì đúng là giấy của cửa hàng. Edmund & Sons, chi nhánh Vương quốc Vì Sao."*
-
-**Bưu thiếp từ ga S20** (Cầu thang vô tận): *"Oliver thân mến, cầu thang chỗ chúng tôi không có bậc cuối cùng, mà vẫn nói được nó cao bao nhiêu. Nhớ mang ủng về trả. Edmund & Sons, chi nhánh Cầu Thang."*
-
-**Trong Math3 Handbook:** N1, mục 1.1, mệnh đề `prop:reals-rationals-gap` và ví dụ `ex:reals-improve-numbers`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Pythagoras's theorem in Babylonian mathematics", MacTutor History of Mathematics Archive.*

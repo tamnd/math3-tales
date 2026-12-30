@@ -1,131 +1,228 @@
-"""The pictures of N1 1.1. On the rope one length is 100 metres, and the landing is at the square root of two."""
-from math import gcd, sin, sqrt
+import os
+import sys
 
-from kit import BLUE, GOLD, GREEN, INK, PAPER, RED, SOFT, WOOD, arrow, cat, line, person, save, text
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), *['..'] * 4, 'figs'))
+import kit
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import ROOT
 
-RIVER, BANK, SNOW, IRON, TIN = '#cfe4ec', '#dfe8cf', '#f4f6f4', '#55606a', '#9aa6ad'
-FENOTH = ('officer', dict(coat='#2b4a8a', hair='#b9b4aa', h=126))
-R2 = sqrt(2)
+FENOTH = ('clara', dict(coat='#2c5f6e', hair='#4d3a2c', h=134))
+WATER = '#dcebf0'
 
-
-def reeds(x, y, s=1.0, n=9):
-    g = ''
-    for i in range(n):
-        u = x+(i-n/2)*6*s; h = (24+7*sin(i*2.3))*s; lean = 3*sin(i*1.7+1)*s
-        g += line(u, y, u+lean, y-h, '#a08f55', 2*s)
-        if i % 2: g += f'<ellipse cx="{u+lean:.1f}" cy="{y-h:.1f}" rx="{1.9*s:.1f}" ry="{5*s:.1f}" fill="#7a4a2b"/>'
-    return g
-
-
-def post(x, y, s=1.0):
-    """A white post of the First Surveyors; (x, y) is its foot."""
-    return f'<rect x="{x-5*s:.1f}" y="{y-38*s:.1f}" width="{10*s:.1f}" height="{38*s:.1f}" rx="{2*s:.1f}" fill="#fff" stroke="{INK}" stroke-width="{1.4*s:.1f}"/>'
-
-
-def ferry(x, y, s=1.0, inside=''):
-    """The raft with the tin roof and the bars; (x, y) is the middle of its deck. The iron door is on the right."""
-    g = f'<g transform="translate({x} {y}) scale({s})">'
-    g += f'<path d="M-74 0 H74 L66 15 H-66 Z" fill="{WOOD}" stroke="{INK}" stroke-width="1.5"/>' + line(-69, 7, 69, 7, '#7a5c36', 1.2)
-    g += inside + ''.join(line(u, 0, u, -84, IRON, 1.7) for u in range(-66, 50, 13))
-    g += f'<rect x="48" y="-84" width="20" height="84" fill="{IRON}" fill-opacity=".35" stroke="{IRON}" stroke-width="3"/>' + line(58, -84, 58, 0, IRON, 2)
-    g += f'<circle cx="72" cy="-40" r="5" fill="none" stroke="{GOLD}" stroke-width="3"/>'
-    g += line(-66, -38, 48, -38, IRON, 2)
-    g += f'<path d="M-82 -84 L-60 -104 H60 L82 -84 Z" fill="{TIN}" stroke="{INK}" stroke-width="1.5"/>' + ''.join(line(u*1.32, -85, u, -103, '#77838b', 1.2) for u in range(-50, 60, 20))
-    return g + '</g>'
-
-
-def steam(points):
-    return [f'<ellipse cx="{x}" cy="{y}" rx="{r}" ry="{r*.32:.1f}" fill="#fff" opacity="{o}"/>' for x, y, r, o in points]
-
-
-def waves(points, c='#fff'):
-    return [f'<path d="M{x} {y} q7 -5 14 0 t14 0" fill="none" stroke="{c}" stroke-width="2"/>' for x, y in points]
-
-
-# ---- 1: the ferry at sunrise
-b = ['<rect width="760" height="400" fill="#f6e3cf"/>', '<rect y="70" width="760" height="70" fill="#f9d9b4"/>', '<circle cx="560" cy="118" r="30" fill="#f3a45c"/>']
-b += [f'<path d="M0 128 C120 96 240 118 380 106 C520 96 650 122 760 108 V160 H0 Z" fill="{SNOW}"/>', '<rect y="150" width="760" height="190" fill="#a9cfdd"/>', '<rect y="150" width="760" height="6" fill="#86b4c4"/>']
-b += waves(((40, 190), (210, 178), (330, 226), (470, 190), (60, 262), (520, 268), (690, 214), (640, 300), (430, 318)))
-b += [arrow(250, 316, 320, 316, '#fff', 4, 13)]
-b += [post(196, 152, .7), post(646, 152, .7), reeds(735, 156, .8, 9)]
-b += [f'<rect x="604" y="142" width="62" height="10" fill="{WOOD}" stroke="{INK}"/>', line(620, 142, 620, 96, INK, 2), f'<rect x="614" y="84" width="12" height="15" fill="#f8e08a" stroke="{INK}"/>',
-      f'<circle cx="608" cy="134" r="4" fill="none" stroke="{GOLD}" stroke-width="2.4"/>']
-b += [line(126, 306, 646, 122, INK, 4.5), line(126, 306, 646, 122, '#d9c49a', 2.6)] + [line(126+520*t/24, 306-184*t/24-4, 126+520*t/24, 306-184*t/24+4, RED, 1.6) for t in range(1, 24)]
-b += [ferry(402, 246, .78, person('oliver', 20, 0, .5, 1, 30)+person(FENOTH, -30, 0, .52, 1, 10)+person('alice', -4, 0, .5, 1, 20))]
-b += steam(((300, 268, 90, .55), (470, 262, 100, .6), (150, 196, 100, .55), (330, 182, 90, .6), (560, 216, 110, .5), (700, 186, 80, .5), (230, 236, 80, .4), (650, 262, 90, .4)))
-b += [f'<path d="M0 334 C90 318 180 326 250 330 C400 336 600 344 760 332 V400 H0 Z" fill="{SNOW}"/>', f'<rect x="20" y="318" width="188" height="13" fill="{WOOD}" stroke="{INK}"/>'] + [line(x, 318, x, 331, '#7a5c36', 1) for x in range(46, 206, 24)]
-b += [f'<rect x="{x}" y="331" width="8" height="24" fill="#7a5c36"/>' for x in (36, 110, 190)] + [post(126, 318, 1.15), person('abel', 74, 318, .74, 1, 10), cat(170, 318, .56), post(676, 366, 1.15)]
-b += [f'<path d="M560 372 V308 L600 284 L640 308 V372 Z" fill="#c98f6b" stroke="{INK}" stroke-width="1.5"/>', f'<path d="M550 312 L600 280 L650 312" fill="none" stroke="{RED}" stroke-width="7" stroke-linejoin="round"/>',
-      f'<rect x="574" y="322" width="20" height="18" fill="#f8e08a" stroke="{INK}"/>', f'<rect x="608" y="334" width="18" height="38" fill="{WOOD}" stroke="{INK}"/>']
-save('1-ferry.svg', 760, 400, b, 'A steaming river at sunrise between two snowy banks. A thick rope with red marks goes slantwise from a white post on the near pier to a landing on the far bank. A raft with a tin roof and an iron door hangs on it. Two more white posts stand on the banks')
-
-# ---- 2: the same place through a stronger and stronger glass
-CALLS = [('1', 1, 'S'), ('3/2', 3/2, 'L'), ('7/5', 7/5, 'S'), ('17/12', 17/12, 'L'), ('41/29', 41/29, 'S'), ('99/70', 99/70, 'L'), ('239/169', 239/169, 'S')]
-CX, old = 310, 1
-b = []
-for row, (px, show, bar, name) in enumerate(((5.8, (0, 1, 2), 10, '10 m'), (165, (2, 3), 1, '1 m'), (980, (3, 4), .1, '10 cm'), (30000, (5, 6), .001, '1 mm'))):
-    y = 58+104*row; half = 282/px
-    if row:
-        w = half*old
-        b.append(f'<path d="M{CX-max(w, 1.5):.1f} {y-96+13} L28 {y-22} H592 L{CX+max(w, 1.5):.1f} {y-96+13} Z" fill="{BLUE}" opacity=".08"/>')
-    b += [line(28, y, 592, y, '#8a7348', 9), line(28, y, 592, y, '#d9c49a', 6)]
-    for i in show:
-        label, value, side = CALLS[i]; x = CX+(value-R2)*100*px; c = BLUE if side == 'S' else GREEN
-        b += [line(x, y-11, x, y+11, c, 4), text(x, y-17, label, 15, c), text(x, y+29, side, 13, c)]
-    b += [line(CX, y-19, CX, y+19, RED, 3), line(112, y+24, 112+bar*px, y+24, INK, 2), line(112, y+20, 112, y+28, INK, 2), line(112+bar*px, y+20, 112+bar*px, y+28, INK, 2), text(120+bar*px, y+28, name, 12, INK, 'start')]
-    old = px
-save('2-glass.svg', 620, 424, b, 'Four pieces of rope, each one a stronger enlargement of the one above. The calls lie to the left and to the right of a red line, nearer and nearer, and none lies on it')
-
-# ---- 3: the square on the rope
-K, ox, oy = 128, 170, 250
+TEXT = {
+    'en': dict(
+        far='the far bank', near='this bank', flow='the river', gate='the gate', start='the start, mark 0', side='one length = 100 m', reeds='reeds',
+        looks=['first look', 'second look', 'third look'],
+        half='half a square', halfarea='area 1/2', big='the square on the rope', four='4 halves, area 2', one='side 1', rope='the rope',
+        large='one square of 7 by 7', small='two squares of 5 by 5', sum1='49 tiles', sum2='25 + 25 = 50 tiles',
+        basket=['The top is odd', 'The top is even'], like=['1/1, 3/2, 7/5, 41/29 ...', '2/1, 4/3, 10/7, 24/17 ...'],
+        left=['a² is odd', 'half of a² is even'], right=['2b² is even', 'half of 2b² is odd'], never='never equal',
+        early='marks before the gate', late='marks behind it', zoom='the middle, 100 times larger',
+        steps=[('The bet', 'a mark for each fraction'), ('The crowd', 'a mark in each gap'), ('The gate', 'x² = 2'),
+               ('Two baskets', 'even is never odd'), ('The recipe', 'no last mark'), ('The hole', 'no width, no mark')],
+        titles=['The river from above, with the rope from the start to the gate and the marks 0, 1/2, 1, 7/5 and 3/2',
+                'Three pieces of the rope, each closer than the one before, with a new mark in the middle of each gap',
+                'A square with side 1 cut into two halves, and the square on the rope made of four such halves',
+                'A square of 49 tiles beside two squares of 25 tiles',
+                'Two baskets of fractions, one with an odd top and one with an even top, and the clash of even and odd in each',
+                'Marks that come nearer to the gate from the left and from the right, and a closer look at the middle',
+                'The steps of the tale in six boxes']),
+    'vi': dict(
+        far='bờ bên kia', near='bờ bên này', flow='dòng sông', gate='cánh cổng', start='chỗ xuất phát, vạch 0', side='một sải = 100 m', reeds='bãi sậy',
+        looks=['nhìn lần một', 'nhìn lần hai', 'nhìn lần ba'],
+        half='nửa hình vuông', halfarea='diện tích 1/2', big='hình vuông dựng trên dây', four='4 nửa, diện tích 2', one='cạnh 1', rope='sợi dây',
+        large='một hình vuông 7 × 7', small='hai hình vuông 5 × 5', sum1='49 viên', sum2='25 + 25 = 50 viên',
+        basket=['Tử là số lẻ', 'Tử là số chẵn'], like=['1/1, 3/2, 7/5, 41/29 ...', '2/1, 4/3, 10/7, 24/17 ...'],
+        left=['a² là số lẻ', 'nửa của a² chẵn'], right=['2b² là số chẵn', 'nửa của 2b² lẻ'], never='không bao giờ bằng',
+        early='các vạch trước cổng', late='các vạch sau cổng', zoom='chỗ giữa, phóng to 100 lần',
+        steps=[('Đánh cuộc', 'mỗi phân số một vạch'), ('Đám đông', 'khe nào cũng có vạch'), ('Cánh cổng', 'x² = 2'),
+               ('Hai cái rổ', 'chẵn không bằng lẻ'), ('Công thức', 'không có vạch cuối'), ('Cái lỗ', 'không bề rộng, không vạch')],
+        titles=['Khúc sông nhìn từ trên cao, sợi dây chạy từ chỗ xuất phát đến cổng, với các vạch 0, 1/2, 1, 7/5 và 3/2',
+                'Ba khúc dây, khúc sau được nhìn gần hơn khúc trước, giữa mỗi khe có thêm một vạch mới',
+                'Hình vuông cạnh 1 cắt làm hai nửa, và hình vuông dựng trên sợi dây gồm bốn nửa như thế',
+                'Hình vuông 49 viên gạch bên cạnh hai hình vuông 25 viên',
+                'Hai rổ phân số, một rổ có tử lẻ, một rổ có tử chẵn, và chỗ chẵn chọi với lẻ trong mỗi rổ',
+                'Các vạch tiến lại gần cổng từ bên trái và từ bên phải, cùng một cái nhìn gần vào chỗ giữa',
+                'Sáu ô ghi lại các bước của câu chuyện']),
+}
 
 
-def at(u, v):
-    return ox+K*u, oy-K*v
+def crossing(t, num):
+    s = Sheet(700, 372)
+    s.rect(0, 74, 700, 224, WATER)
+    s.rect(0, 0, 700, 74, '#e4ecd4')
+    s.rect(0, 298, 700, 74, '#e4ecd4')
+    x0, y0, side = 230, 298, 224
+
+    def at(q):
+        return x0 + q / 2 ** .5 * side, y0 - q / 2 ** .5 * side
+    for y in (120, 190, 262):
+        s.path(f'M560 {y}q9 -7 18 0t18 0t18 0', stroke='#8fb8c6', width=2)
+    s.arrow(566, 226, 626, 226, '#5d93a6', 2.5)
+    s.text(596, 248, t['flow'], '#3c7488', size=15)
+    for x, y in ((x0, y0), (x0 + side, y0), (x0, y0 - side), (x0 + side, y0 - side)):
+        s.rect(x - 6, y - 6, 12, 12, '#fff', INK, 2)
+    for a, b in (((x0, y0), (x0 + side, y0)), ((x0, y0), (x0, y0 - side)), ((x0 + side, y0), (x0 + side, y0 - side)), ((x0, y0 - side), (x0 + side, y0 - side))):
+        s.line(*a, *b, GREY, 1.2, '4 5')
+    s.line(*at(0), *at(1.62), '#8a5a2b', 5)
+    for q in (0, .5, 1, 1.5):
+        x, y = at(q)
+        s.line(x - 7, y - 7, x + 7, y + 7, INK, 3)
+    x, y = at(.5)
+    s.text(x + 12, y + 22, '1/2', at='start', size=17, bold=True)
+    x, y = at(1)
+    s.text(x - 14, y - 6, '1', at='end', size=17, bold=True)
+    x, y = at(1.5)
+    s.line(x + 8, y + 8, x + 26, y + 22, GREY, 1.2)
+    s.text(x + 30, y + 34, '3/2', at='start', size=17, bold=True)
+    x, y = at(1.4)
+    s.line(x - 7, y - 7, x + 7, y + 7, INK, 3)
+    s.line(x + 8, y + 8, x + 40, y + 40, GREY, 1.2)
+    s.text(x + 44, y + 52, '7/5', at='start', size=17, bold=True)
+    x, y = at(ROOT)
+    s.dot(x, y, ORANGE, 6)
+    s.text(x - 14, y - 16, t['gate'], '#a8492e', at='end', size=17, bold=True)
+    s.add(kit.person(FENOTH, 270, 268, .42), kit.person('oliver', 292, 268, .42))
+    s.path('M246 266h66l-9 14h-48z', fill='#7a4a2b')
+    s.text(x0 - 14, y0 + 26, t['start'], size=16, at='middle')
+    s.size(x0, y0 + 40, x0 + side, y0 + 40, t['side'])
+    s.text(20, 40, t['far'], GREY, at='start')
+    s.text(20, 346, t['near'], GREY, at='start')
+    x, y = at(1.62)
+    for i in range(7):
+        s.line(x + 14 + i * 9, y + 26, x + 17 + i * 9, y + 4 - i % 3 * 5, '#6c8a4a', 2.2)
+    s.text(x + 84, y + 14, t['reeds'], '#55753a', at='start', size=15)
+    return s
 
 
-def shape(points, fill, extra=''):
-    return f'<polygon points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in (at(*p) for p in points))}" fill="{fill}" {extra}/>'
+def closer(t, num):
+    s = Sheet(700, 330)
+    spans = [((7, 5), (3, 2), (29, 20)), ((7, 5), (29, 20), (57, 40)), ((7, 5), (57, 40), (113, 80))]
+    for i, (a, b, m) in enumerate(spans):
+        y = 60 + i * 104
+        s.text(20, y + 5, t['looks'][i], GREY, at='start', size=15)
+        s.line(170, y, 660, y, '#8a5a2b', 7)
+        for (p, q), x, c in ((a, 190, INK), (b, 640, INK), (m, 415, ORANGE)):
+            s.line(x, y - 13, x, y + 13, c, 4)
+            s.text(x, y - 22, f'{p}/{q}', c if c == INK else '#a8492e', size=17, bold=True)
+        if i < 2:
+            s.poly([(190, y + 16), (415, y + 16), (640, y + 74), (190, y + 74)], fill=SAND, opacity=.7)
+    return s
 
 
-b = [f'<rect width="560" height="400" fill="{BANK}"/>', f'<rect y="{oy-K}" width="560" height="{K}" fill="{RIVER}"/>'] + waves(((30, 150), (90, 210), (480, 160), (500, 226)))
-b += [arrow(40, 184, 108, 184, '#fff', 5, 15), shape(((0, 0), (1, 1), (2, 0), (1, -1)), GOLD, 'opacity=".32"'), shape(((0, 0), (1, 0), (1, 1)), GOLD, 'opacity=".35"')]
-b += [shape(((0, 0), (1, 0), (1, 1), (0, 1)), 'none', f'stroke="{BLUE}" stroke-width="2.5"')]
-b += [shape(((0, 0), (1, 1), (2, 0), (1, -1)), 'none', f'stroke="{INK}" stroke-width="2" stroke-dasharray="7 5"'), line(*at(1, 0), *at(2, 0), INK, 1.6, 'stroke-dasharray="4 5"'), line(*at(1, 0), *at(1, -1), INK, 1.6, 'stroke-dasharray="4 5"')]
-b += [line(*at(0, 0), *at(1, 1), RED, 5)]
-b += [text(*at(u, v), '½', 20) for u, v in ((.7, .28), (1.3, .28), (.7, -.4), (1.3, -.4))] + [text(at(-.1, 0)[0], at(0, .46)[1], '1', 18, BLUE), text(at(.5, 0)[0], at(0, 1.08)[1], '1', 18, BLUE)]
-b += [post(at(u, 0)[0], at(0, v)[1]+12, .72) for u, v in ((0, 0), (1, 0), (0, 1), (1, 1))]
-save('3-two.svg', 560, 400, b, 'A map of the river with four white posts at the corners of a square with side 1. The rope is the diagonal, and the square on the rope is cut into four triangles with the area one half')
+def four_halves(t, num):
+    s = Sheet(700, 330)
+    x, y, u = 70, 220, 130
+    s.poly([(x, y), (x + u, y - u), (x, y - u)], fill=BLUE, opacity=.10)
+    s.poly([(x, y), (x + u, y), (x + u, y - u)], fill=BLUE, opacity=.35)
+    s.poly([(x, y), (x + u, y), (x + u, y - u), (x, y - u)], stroke=INK)
+    s.line(x, y, x + u, y - u, '#8a5a2b', 5)
+    s.text(x + u / 2, y + 24, t['one'])
+    s.text(x + u / 2, y - u - 14, t['half'] + ':', size=15)
+    s.text(x + u / 2, y + 52, t['halfarea'], '#1f4f7a', bold=True)
+    s.arrow(236, 156, 300, 156, GREY)
+    cx, cy = 480, 156
+    corner = [(cx - u, cy), (cx, cy - u), (cx + u, cy), (cx, cy + u)]
+    for i in range(4):
+        s.poly([(cx, cy), corner[i], corner[(i + 1) % 4]], fill=BLUE, stroke=INK, width=1.5, opacity=(.35, .22, .35, .22)[i])
+        px = (corner[i][0] + corner[(i + 1) % 4][0] + cx) / 3
+        py = (corner[i][1] + corner[(i + 1) % 4][1] + cy) / 3
+        s.text(px, py + 6, '1/2', size=17)
+    s.line(*corner[3], *corner[2], '#8a5a2b', 5)
+    s.text(cx + 78, cy + 92, t['rope'], '#7a4a2b', at='start', size=15)
+    s.text(cx - 100, 312, t['big'] + ':', at='middle', size=15)
+    s.text(cx + 14 + 80, 312, t['four'], '#1f4f7a', bold=True)
+    return s
 
-# ---- 4: the marks close to the landing
-lo, hi, y = 1.352, 1.478, 250
+
+def tiles(t, num):
+    s = Sheet(700, 290)
+
+    def square(x, y, n, c):
+        for i in range(n):
+            for j in range(n):
+                s.rect(x + i * 24, y + j * 24, 21, 21, c, r=3, opacity=.55)
+    square(60, 52, 7, BLUE)
+    square(330, 76, 5, ORANGE)
+    square(490, 76, 5, ORANGE)
+    s.text(143, 34, t['large'])
+    s.text(470, 34, t['small'])
+    s.text(143, 252, t['sum1'], bold=True, size=18)
+    s.text(470, 252, t['sum2'], bold=True, size=18)
+    s.text(276, 146, '≠', INK, size=30, bold=True)
+    return s
 
 
-def px(v):
-    return 40+(v-lo)/(hi-lo)*680
+def baskets(t, num):
+    s = Sheet(700, 300)
+    for i, c in enumerate((BLUE, ORANGE)):
+        x = 20 + i * 340
+        s.path(f'M{x} 48h320l-28 88h-264z', fill=c, stroke=INK, width=2, opacity=.14)
+        s.path(f'M{x + 60} 48q100 -62 200 0', stroke=INK, width=3)
+        s.text(x + 160, 82, t['basket'][i], size=18, bold=True)
+        s.text(x + 160, 112, t['like'][i])
+        s.arrow(x + 160, 144, x + 160, 170, GREY)
+        s.cell(x + 4, 178, 150, 42, t['left'][i], c, .22)
+        s.cell(x + 166, 178, 150, 42, t['right'][i], c, .22)
+        s.line(x + 80, 228, x + 80, 240, GREY, 1.5)
+        s.line(x + 240, 228, x + 240, 240, GREY, 1.5)
+        s.line(x + 80, 240, x + 240, 240, GREY, 1.5)
+        s.text(x + 160, 266, t['never'], '#a8492e', bold=True)
+    return s
 
 
-b = [f'<rect x="30" y="{y}" width="700" height="26" fill="#d9c49a" stroke="#8a7348" stroke-width="1.5"/>'] + [line(x, y+24, x+16, y+2, '#c0a873', 1.4) for x in range(34, 712, 18)]
-for q in range(1, 141):
-    for p in range(int(lo*q), int(hi*q)+2):
-        if gcd(p, q) == 1 and lo < p/q < hi:
-            b.append(line(px(p/q), y, px(p/q), y-max(3, 330/(q+1)**.72), BLUE if p*p < 2*q*q else GREEN, 1.1 if q > 30 else 2))
-for p, q in ((7, 5), (17, 12), (10, 7), (11, 8), (16, 11), (18, 13), (13, 9)):
-    b.append(text(px(p/q)+(8 if q == 12 else 0), y-330/(q+1)**.72-7, f'{p}/{q}', 14, BLUE if p*p < 2*q*q else GREEN))
-b += [line(px(R2), 66, px(R2), y+50, RED, 3), text(px(R2), y+70, '?', 22, RED)]
-save('4-gap.svg', 760, 340, b, 'A piece of the rope with hundreds of marks of different height. They crowd from both sides against a red line, and no mark stands on the line')
+def both_sides(t, num):
+    s = Sheet(700, 372)
+    y = 138
 
-# ---- 5: the fold in the sheet
-S = .84; W, H = 210*S, 297*S
-sheet = f'<path d="M0 0 L{W:.1f} {W:.1f} V{H:.1f} H0 Z" fill="#fff" stroke="{INK}" stroke-width="1.6"/><path d="M0 0 V{W:.1f} H{W:.1f} Z" fill="#e9eef6" stroke="{INK}" stroke-width="1.2"/>' + line(0, 0, W, W, RED, 4)
-b = [f'<rect x="60" y="50" width="{W:.1f}" height="{H:.1f}" fill="none" stroke="{SOFT}" stroke-width="2" stroke-dasharray="6 5"/>', f'<g transform="translate(60 50)">{sheet}</g>']
-b += [f'<path d="M{60+W-14:.1f} 74 C{60+W-50:.1f} 90 {60+W*.5:.1f} 130 {60+W*.4-8:.1f} {50+W*.78:.1f}" fill="none" stroke="{BLUE}" stroke-width="2.4" stroke-dasharray="5 5"/>', text(60+W/2, 40, '210', 15), text(46, 50+H/2, '297', 15)]
-b += [f'<rect x="440" y="50" width="{W:.1f}" height="{H:.1f}" fill="{PAPER}" stroke="{INK}" stroke-width="1.6"/>', f'<g transform="translate(440 50) rotate(45)">{sheet}</g>', text(440+W+18, 50+H/2, '297', 15), text(440+W/2, 40, '210', 15)]
-save('5-a4.svg', 660, 366, b, 'Left, a sheet of paper with its short side folded onto its long side, and the fold is red. Right, the red fold lies against the long side of a second sheet, and they are equally long')
+    def big(v):
+        return 50 + (v - 1) * 600
+    s.poly([(big(ROOT) - 2, y + 14), (big(ROOT) + 2, y + 14), (670, 262), (30, 262)], fill=PALE, opacity=.7)
+    s.line(30, y, 670, y, '#8a5a2b', 5)
+    for v in (1, 4 / 3, 7 / 5, 2, 3 / 2, 10 / 7):
+        s.line(big(v), y - 9, big(v), y + 9, BLUE if v < ROOT else ORANGE, 3)
+    for v, w, dx in ((1, '1', 0), (4 / 3, '4/3', 0), (7 / 5, '7/5', -10), (10 / 7, '10/7', 14), (3 / 2, '3/2', 8), (2, '2', 0)):
+        s.text(big(v) + dx, y + 32, w, '#1f4f7a' if v < ROOT else '#a8492e', bold=True)
+    for a, b, c in ((1, 4 / 3, BLUE), (4 / 3, 7 / 5, BLUE), (2, 3 / 2, ORANGE), (3 / 2, 10 / 7, ORANGE)):
+        p, q = big(a), big(b)
+        h = 14 + abs(q - p) * .19
+        n = 24
+        points = [(p + (q - p) * i / n, y - 14 - 4 * h * i / n * (1 - i / n)) for i in range(n + 1)]
+        s.curve(points[:-2], c, 2)
+        s.arrow(*points[-3], q, y - 13, c, 2, head=9)
+    s.line(big(ROOT), y - 80, big(ROOT), y + 12, INK, 2, '5 4')
+    s.text(big(ROOT), y - 90, t['gate'], bold=True)
+    s.text(130, 24, t['early'], '#1f4f7a')
+    s.text(560, 24, t['late'], '#a8492e')
 
-# ---- the still picture of the play
-b = ['<rect width="420" height="240" fill="#cfe4ec"/>'] + waves(((20, 210), (120, 226), (250, 216), (360, 228)))
-b += [line(0, 176, 420, 92, INK, 4.5), line(0, 176, 420, 92, '#d9c49a', 2.6)] + [line(x, 176-x*.2-4, x, 176-x*.2+4, RED, 1.6) for x in range(14, 420, 22)]
-b += [ferry(140, 206, .9), f'<circle cx="318" cy="112" r="74" fill="{PAPER}" stroke="{INK}" stroke-width="5"/>', line(370, 166, 404, 204, WOOD, 11)]
-b += [line(250, 112, 386, 112, '#8a7348', 10), line(250, 112, 386, 112, '#d9c49a', 7), line(326, 84, 326, 140, RED, 4), line(296, 94, 296, 130, BLUE, 5), arrow(299, 150, 324, 150, INK, 2, 8), text(296, 82, '7/5', 17, BLUE)]
-save('play-still.svg', 420, 240, b, 'The ferry on its rope, and a magnifying glass over the landing: the mark 7/5 is a little too short')
+    def fine(v):
+        return 350 + (v - 1.4142) * 60000
+    y = 292
+    s.line(30, y, 670, y, '#8a5a2b', 5)
+    for v, w in ((24 / 17, '24/17'), (41 / 29, '41/29'), (58 / 41, '58/41'), (17 / 12, '17/12')):
+        c = BLUE if v < ROOT else ORANGE
+        s.line(fine(v), y - 10, fine(v), y + 10, c, 4)
+        s.text(fine(v), y + 32, w, '#1f4f7a' if c == BLUE else '#a8492e', bold=True)
+    for a, b, c in ((24 / 17, 41 / 29, BLUE), (17 / 12, 58 / 41, ORANGE)):
+        p, q = fine(a), fine(b)
+        s.arrow(p + (8 if q > p else -8), y - 18, q + (-3 if q > p else 3), y - 18, c, 2)
+    s.line(fine(ROOT), y - 26, fine(ROOT), y + 12, INK, 2, '5 4')
+    s.text(350, 356, t['zoom'], GREY, size=15)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 214)
+    s.road(t['steps'])
+    return s
+
+
+PICTURES = [crossing, closer, four_halves, tiles, baskets, both_sides, road]
+
+
+def draw(lang, t, num):
+    for n, picture in enumerate(PICTURES, 1):
+        picture(t, num).save(f'{n:02d}', lang, t['titles'][n - 1])
+
+
+both(draw, TEXT)
