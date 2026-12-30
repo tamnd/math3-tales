@@ -816,7 +816,15 @@ def build(args):
         if old and old["key"] == key:
             shutil.copy(Path(args.reuse) / name, BUILD / name)
             return job, old, False
-        path, pages = (build_epub(volume, lang, args.version), 0) if kind == "epub" else build_pdf(volume, lang, args.version)
+        try:
+            path, pages = (build_epub(volume, lang, args.version), 0) if kind == "epub" else build_pdf(volume, lang, args.version)
+        except (RuntimeError, SystemExit) as fault:
+            # one bad book does not stop the release: its last good file stays, and the old key makes the next build try again
+            if not old:
+                raise
+            print(f"::error title=The book of the last release stays::{name}: {' '.join(str(fault).split())[-300:]}")
+            shutil.copy(Path(args.reuse) / name, BUILD / name)
+            return job, old, False
         return job, {"key": key, "sha256": digest_file(path), "version": args.version, "pages": pages}, True
 
     with ThreadPoolExecutor(WORKERS) as pool:

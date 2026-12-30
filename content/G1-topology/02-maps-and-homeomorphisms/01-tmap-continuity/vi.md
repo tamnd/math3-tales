@@ -150,7 +150,7 @@ Trước mắt có chuyện gấp hơn. Alice nhẩm xem một ngày ở Topolia
 
 Cách đọc các ký hiệu: $\{x\in X: f(x)\in V\}$ là tập tất cả các $x$ của $X$ mà $f(x)$ nằm trong $V$. Tập $f(U)$ là **ảnh** của $U$, gồm mọi chỗ mà $f$ đưa các điểm của $U$ tới, còn $\subseteq$ nghĩa là "là một phần của". Ở dòng 3, nhiều sách nói **lân cận** thay cho tập mở. Lân cận của $x$ là tập bất kỳ chứa một tập mở có $x$ ở trong. Chứng minh dựa vào một điều: ảnh ngược tôn trọng mọi phép toán trên tập hợp.
 
-$$f^{-1}\Bigl(\bigcup_i V_i\Bigr)=\bigcup_i f^{-1}(V_i),\qquad f^{-1}\Bigl(\bigcap_i V_i\Bigr)=\bigcap_i f^{-1}(V_i),\qquad f^{-1}(Y\setminus V)=X\setminus f^{-1}(V).$$
+$$\begin{aligned}f^{-1}\Bigl(\bigcup_i V_i\Bigr)&=\bigcup_i f^{-1}(V_i),\\ f^{-1}\Bigl(\bigcap_i V_i\Bigr)&=\bigcap_i f^{-1}(V_i),\\ f^{-1}(Y\setminus V)&=X\setminus f^{-1}(V).\end{aligned}$$
 
 Ở đây $\bigcup$ gộp các tập lại, $\bigcap$ giữ phần chung, còn $Y\setminus V$ là tất cả những gì của $Y$ nằm ngoài $V$.
 
