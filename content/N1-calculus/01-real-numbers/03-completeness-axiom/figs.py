@@ -11,7 +11,7 @@ ROOT = 2 ** .5
 TEXT = {
     'en': dict(
         nobody='no sock beyond 1', more='and so on', step='step back 0.3', stands='Oliver', beyond='these socks have passed him',
-        sets=['3, −1, 7, 2', '1 − 1/n', '1, 2, 3 ...', 'the empty set'], ends=['sup 7 = max', 'sup 1, no max', 'no end', 'no end mark'],
+        sets=['3, −1, 7, 2', '1 − 1/n', '1, 2, 3 ...', 'the empty set'], ends=['sup = max = 7', 'sup = 1, no max', 'no upper bound', 'no least bound'],
         gate='the gate', reds='red: q² < 2', blues='blue: q² > 2', smaller='smaller and smaller, and still not passed',
         before='fractions only', after='all twelve rules', hole='no mark', mark='sup of the reds',
         near='from this bank', far='from the other bank', inf='inf 0', sup='sup 0',
@@ -21,12 +21,12 @@ TEXT = {
                 'The line near 1, with Oliver at 0.7 and the socks from 3/4 on beyond him',
                 'Four sets on four lines, with a post at the upper end where there is one',
                 'Red socks to the left of the gate and blue socks to the right, with arrows between the blue ones that lead to the left',
-                'Two ropes, one with a gap at the gate and one with a mark there',
+                'Two ropes, one with a hole at the gate and one with a mark there',
                 'Socks at 1, 1/2, 1/3 and 1/4 seen from the two banks',
                 'The steps of the tale in six boxes']),
     'vi': dict(
-        nobody='không chiếc nào vượt qua 1', more='và tiếp nữa', step='lùi 0,3', stands='Oliver', beyond='những chiếc này đã vượt qua cậu',
-        sets=['3; −1; 7; 2', '1 − 1/n', '1; 2; 3 ...', 'tập rỗng'], ends=['sup 7 = max', 'sup 1, không có max', 'đi mãi không dừng', 'không có vạch cuối'],
+        nobody='không chiếc nào vượt qua 1', more='cứ thế mãi', step='lùi 0,3', stands='Oliver', beyond='những chiếc này đã vượt qua cậu',
+        sets=['3; −1; 7; 2', '1 − 1/n', '1; 2; 3 ...', 'tập rỗng'], ends=['sup = max = 7', 'sup = 1, không có max', 'không có cận trên', 'không có cận bé nhất'],
         gate='cánh cổng', reds='đỏ: q² < 2', blues='xanh: q² > 2', smaller='bé dần, mà vẫn không bị vượt qua',
         before='chỉ có phân số', after='đủ mười hai quy tắc', hole='không có vạch', mark='sup của đám đỏ',
         near='từ bờ bên này', far='từ bờ bên kia', inf='inf 0', sup='sup 0',
@@ -34,9 +34,9 @@ TEXT = {
                ('Cận trên đúng', 'cận trên bé nhất'), ('Đám tất đỏ', 'chưa có cận bé nhất'), ('Quy tắc 12', 'bây giờ thì có')],
         titles=['Dây phơi có tất ở 0, 1/2, 2/3, 3/4 và càng lúc càng gần 1',
                 'Đoạn dây gần số 1, Oliver đứng ở 0,7 và các chiếc tất từ 3/4 trở đi ở xa hơn cậu',
-                'Bốn tập hợp trên bốn đường thẳng, có cột mốc ở đầu trên nếu đầu ấy tồn tại',
+                'Bốn tập hợp trên bốn đường thẳng, có cột mốc ở đầu trên nếu có cận trên đúng',
                 'Tất đỏ ở bên trái cổng, tất xanh ở bên phải, các mũi tên giữa những chiếc xanh chỉ về bên trái',
-                'Hai sợi dây, một sợi có khe hở ở cổng, một sợi có vạch ở đó',
+                'Hai sợi dây, một sợi có cái lỗ ở cổng, một sợi có vạch ở đó',
                 'Tất ở 1, 1/2, 1/3 và 1/4 nhìn từ hai bờ sông',
                 'Sáu ô ghi lại các bước của câu chuyện']),
 }
@@ -62,7 +62,7 @@ def short_line(t, num):
         s.text(at(v), y - (38 if v == .8 else 18), w, bold=True)
     s.line(at(1), y - 46, at(1), y + 60, BLUE, 3)
     s.text(at(1), y - 54, '1', '#1f4f7a', bold=True, size=20)
-    s.text(at(.8), y + 84, t['more'], GREY, size=15)
+    s.text(at(.72), y + 84, t['more'], GREY, size=15)
     s.arrow(at(1) + 14, y + 40, 668, y + 40, BLUE, 2)
     s.text(668, y + 84, t['nobody'], '#1f4f7a', size=15, at='end')
     return s
@@ -101,7 +101,7 @@ def four_sets(t, num):
         y = 46 + i * 78
         s.text(14, y + 6, t['sets'][i], at='start', bold=True)
         s.line(170, y, 530, y, PALE if i == 3 else GREY, 3)
-        s.text(690, y + 6, t['ends'][i], '#1f4f7a' if i < 2 else '#a8492e', at='end')
+        s.text(694, y + 6, t['ends'][i], '#1f4f7a' if i < 2 else '#a8492e', at='end', size=15)
     y = 46
     for v in (-1, 2, 3, 7):
         s.dot(at(v), y, RED, 6)
@@ -132,12 +132,12 @@ def reds(t, num):
     def at(v):
         return 60 + (v - 1.32) * 3000
     s.line(20, y, 680, y, ROPE, 4)
-    for v, w in ((4 / 3, '4/3'), (7 / 5, '7/5'), (1.36, None), (1.38, None), (41 / 29, None)):
-        sock(s, at(v), y, RED, .85 if w else .5, -1)
+    for v, w in ((4 / 3, '4/3'), (7 / 5, '7/5'), (1.36, None), (1.38, None), (1.409, None)):
+        sock(s, at(v), y, RED, .85 if w else .3 if v > 1.4 else .5, -1)
         if w:
             s.text(at(v), y - 16, w, bold=True)
     for v, w in ((10 / 7, '10/7'), (3 / 2, '3/2'), (17 / 12, None), (1.46, None), (1.48, None)):
-        sock(s, at(v), y, BLUE, .85 if w else .5)
+        sock(s, at(v), y, BLUE, .85 if w else .3 if v < 1.42 else .5)
         if w:
             s.text(at(v), y - 16, w, bold=True)
     s.line(at(ROOT), y - 44, at(ROOT), y + 80, INK, 2, '5 4')
@@ -159,8 +159,9 @@ def two_ropes(t, num):
         if i:
             s.line(20, y, 680, y, ROPE, 5)
         else:
-            s.line(20, y, x - 7, y, ROPE, 5)
-            s.line(x + 7, y, 680, y, ROPE, 5)
+            s.line(20, y, x - 2, y, ROPE, 5)
+            s.line(x + 2, y, 680, y, ROPE, 5)
+            s.line(x, y - 24, x, y + 24, '#a8492e', 1.5, '4 4')
         for d in (300, 200, 130, 82, 50, 30, 18):
             k = max(.3, min(.85, d / 160))
             sock(s, x - d, y, RED, k, -1)

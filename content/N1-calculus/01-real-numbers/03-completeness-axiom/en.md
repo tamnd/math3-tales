@@ -7,7 +7,7 @@ by: "Board of lost things, first landing"
 
 Fenoth, the ferrywoman, has never lost a passenger, but she has lost a great many socks. To be exact, it is the passengers who lose them, and always one at a time. In all the years nobody has come back for a single one. The baskets were full, the ferry house smelled, and on washing day Fenoth pegged the whole collection on the rope, one sock to each mark, because the rope has a mark for each fraction and so there was room.
 
-Being a tidy person, she sorted them by colour. A mark before the gate got a red sock, and a mark behind the gate got a blue one. The mark $q$ is before the gate if its square is less than $2$, and behind it if its square is more. The gate itself got none, for no fraction has the square $2$, and there is no mark there to put a peg on.
+Being a tidy person, she sorted them by colour. A mark before the gate got a red sock, and a mark behind the gate got a blue one. She hung them only from the start on, for behind the start the rope runs into the house, and the house smelled enough. For the marks from $0$ on there is a quick test: the mark $q$ is before the gate if its square is less than $2$, and behind it if its square is more. The gate itself got none, for no fraction has the square $2$, and there is no mark there to put a peg on.
 
 Oliver had come to repair exactly this. He had the order form of the rope makers in his hand. "One further mark," it said, "to be set at the following place", and then came a small box, just large enough for a fraction. Oliver wrote $7/5$ and crossed it out. He wrote $41/29$ and crossed it out. How do you order a mark for a place that has no name?
 
@@ -39,7 +39,7 @@ She had a method. The sock number $n$ hangs $\frac1n$ before $1$. If Oliver step
 
 ![Figure 2. One step back from 1. Oliver stands at 0.7, and all socks from 3/4 on are beyond him.](figs/02-en.svg)
 
-The game has an order, and the order is everything: first the step, and then the sock. Oliver, who was losing, proposed to change it. Let Alice show her sock first, and let him step afterwards. She showed $10/11$. He stepped back by $0.05$ to $0.95$, looked round, and there was the sock behind him. He won each round of it. In this order Alice can win only with a sock that hangs at $1$ itself, and there is none. That would be a different question, namely whether the set has a largest member.
+The game has a fixed order: first the step, and then the sock. Oliver, who was losing, proposed to change it. Let Alice show her sock first, and let him step afterwards. She showed $10/11$. He stepped back by $0.05$ to $0.95$, looked round, and there was the sock behind him. Whatever sock she showed, he took a step that was small enough, and so he won each round. In this new order Alice could win only with a sock at $1$ itself, and there is none. That would be a different question, namely whether the set has a largest member.
 
 Now the idea can have its name. The **supremum** of a set, or its **least upper bound**, is the place $s$ with two properties:
 
@@ -63,11 +63,11 @@ The last line made Oliver laugh. If there are no socks at all, nobody has passed
 
 ## The box on the form
 
-Then they went back to the long rope. The reds are all the marks $q$ above $0$ with $q^2<2$. There are reds, for example the one at $1$. And nobody passes $2$, because a number above $2$ has a square above $4$. So the reds do have upper bounds. Where is the smallest?
+Then they went back to the long rope. The reds are all the marks $q$ from $0$ on with $q^2<2$. There are reds, for example the one at $1$. And nobody passes $2$, because a number above $2$ has a square above $4$. So the reds do have upper bounds. Where is the smallest?
 
-![Figure 4. The red socks and the blue socks near the gate. Each fraction that no red sock passes can be replaced by a smaller one.](figs/04-en.svg)
+![Figure 4. The red socks and the blue socks near the gate. For each fraction that no red sock passes there is a smaller one that no red sock passes.](figs/04-en.svg)
 
-At no fraction. A red mark cannot be it, for there is no last red one, and so some other red sock has passed it. Then try the blue ones. No red passes $3/2$. But $10/7$ is smaller, and no red passes that one either, and after it comes $17/12$. For each blue mark there is a blue one that is nearer. On a rope with only fractions, the reds have plenty of upper bounds and no least one. This, and nothing else, is what the hole is.
+At no fraction. The reason is a recipe that turns the mark $q$ into the mark $\frac{2q+2}{q+2}$. It leaves a mark on its side of the gate and moves it nearer. So a red mark cannot be the place, for the recipe gives a red mark farther on, and that sock has passed it. Then try the blue ones. No red passes $3/2$. But the recipe turns $3/2$ into $10/7$, which is smaller, and no red passes that one either, and after it comes $17/12$. For each blue mark there is a blue one that is nearer. On a rope with only fractions, the reds have plenty of upper bounds and no least one. That is the hole, said without a gate and without a river.
 
 And so Oliver knew what to put in the box. He wrote it very small, and it went round the corner and up the side:
 
@@ -98,15 +98,15 @@ He was about to lick the envelope when Alice asked about the landings farther do
 
 This was the order on the back:
 
-"For each set of marks that is not empty and that has an upper bound, please set a mark at its least upper bound."
+"For each set of marks that is not empty and that has an upper bound, please set a mark at the first place that none of them passes."
 
-Professor Abel read it, took off his hat, and asked Fenoth for a small board and a pencil. Twelve nails were in the wall of the ferry house, and eleven boards with the rules for adding, multiplying and ordering had been hanging there for as long as anybody could remember. Now the last nail got its board. The new rule is called the **completeness axiom**. A set of numbers that obeys all twelve rules is called the **real numbers**, and its sign is $\mathbb R$.
+Professor Abel read it, took off his hat, and asked Fenoth for a small board and a pencil. Twelve nails were in the wall of the ferry house, and eleven boards with the rules for adding, multiplying and ordering had been hanging there for as long as anybody could remember. Now the last nail got its board: each set that is not empty and that has an upper bound has a least one. The new rule is called the **completeness axiom**. A set of numbers that obeys all twelve rules is called the **real numbers**, and its sign is $\mathbb R$.
 
-An **axiom** is a rule that you lay down and do not prove. Could one not have found it among the other eleven, if one had looked harder? No. The fractions obey the eleven, and they do not obey this one. So it says something new.
+An **axiom** is a rule that you lay down and do not prove. Could one not have found it among the other eleven, if one had looked harder? No. The fractions obey the eleven, and they do not obey this one. So it says something new. And the other eleven stay on the wall. The new marks, too, must be added, multiplied and put in order like the old ones. How a rope maker does that is his own business for now. We shall look into the workshop at the end of the chapter.
 
 ![Figure 5. The rope before and after the order. With fractions alone the reds have no end mark. With the twelfth rule they have one.](figs/05-en.svg)
 
-Look at the two conditions in it, for neither of them is politeness. If the set is empty, there is no least upper bound, as we saw. If the set runs on for ever, as $1,2,3$ and so on, there is no upper bound at all, and so there cannot be a least one. In all other cases the rope makers have to deliver.
+Look at the two conditions in it, for both are needed. If the set is empty, there is no least upper bound, as we saw. If the set runs on for ever, as $1,2,3$ and so on, there is no upper bound at all, and so there cannot be a least one. In all other cases the rope makers have to deliver.
 
 What about lower ends? The socks at $1,\ 1/2,\ 1/3$ and so on come down towards $0$ and never get there. Here $0$ is the **greatest lower bound**, the **infimum**. It needs no board of its own. Go to the other bank and look at the rope from there: left has become right, $x$ has become $-x$, and the lower end of the set is now an upper end.
 
@@ -118,7 +118,9 @@ People who build things need this idea, often without its name. How wrong can a 
 
 ![Figure 7. From a box that was too small to the twelfth rule.](figs/07-en.svg)
 
-The new rope came on Thursday, in a crate. One could not see the difference, and Oliver complained about this until Fenoth told him to pull the lever at the first place that no red sock had passed. The iron tooth dropped, and it bit. In the evening the wind was very low, and the place itself seemed to be saying:
+The new rope came on Thursday, in a crate. One could not see the difference, and Oliver complained about this. So Fenoth unrolled it along the bank, beside the washing, and let him set the iron tooth on it at the first place that no red sock had passed. The tooth dropped, and it bit.
+
+"A mark," said Fenoth. "But is it the gate? I hang no passenger on a maybe." Nobody could tell her. The order had asked for the end of the red socks, and not for a number whose square is $2$. So the old rope stayed over the river, and the new one went back into its crate. In the evening the wind was very low, and the place itself seemed to be saying:
 
 ::: {.verse}
 **The Place Called Least**
@@ -130,16 +132,16 @@ The new rope came on Thursday, in a crate. One could not see the difference, and
 |
 | But take one little step from me
 | Back to the crowded side,
-| And someone out of all the crowd
-| Has gone beyond your stride.
+| And some red sock has passed you there
+| And flaps at you with pride.
 |
 | I need not be a member there,
-| I need not wear a sock.
-| I am the first who's not too small,
-| As patient as a rock.
+| No sock need hang from me.
+| I am the first that's not too small,
+| And that's enough for me.
 :::
 
-Whether this place is really the one whose square is $2$ has still to be checked, and that is a day's work of its own. But Alice was worried by something else. A rope with so many new marks might have places that are out of all reach. If the cat walks along it with steps that are all the same, and if the steps are very short, does he get past each mark in the end? Or can a place be so far away that no number of steps will do?
+Whether this place is the one whose square is $2$ has still to be checked, and that is a piece of work of its own. But Alice was worried by something else. A rope with so many new marks might have places that are out of all reach. If the cat walks along it with steps that are all the same, and if the steps are very short, does he get past each mark in the end? Or can a place be so far away that no number of steps will do?
 
 ## The mathematical secret
 
@@ -159,7 +161,7 @@ Whether this place is really the one whose square is $2$ has still to be checked
 
 How to read the signs: $x\le b$ allows $x=b$, so an upper bound may be a member of the set. Why are the two descriptions of $s$ the same? A number below $s$ can be written as $s-\varepsilon$. To say that some member is beyond it is to say that it is not an upper bound. So "each smaller number fails" and "$s$ is the smallest that does not fail" are one statement.
 
-You may ask where a complete ordered field is to be had. For the moment it is only ordered and not yet built, like the crate before Thursday. It can be built out of the fractions, and there is only one, up to the names of its members.
+You may ask where a complete ordered field is to be had. For the moment it is only ordered and not yet built, like the crate before Thursday. In particular one must say how its new members are added and multiplied. It can be built out of the fractions, and there is only one, up to the names of its members.
 
 ## Alice's notebook
 
@@ -183,6 +185,6 @@ You may ask where a complete ordered field is to be had. For the moment it is on
 
 ## History notes
 
-**An end that had to be proved.** In 1817 Bernard Bolzano, a priest and professor in Prague, published a paper with the title "Pure analytic proof". He wanted to free calculus from quantities that are said to be infinitely small, and he showed there that a bounded sequence of a certain kind has a least upper bound. This was more than fifty years before anybody published a way to build the real numbers. It did not make him famous. In December 1819 he was suspended from his post under pressure from the government, was put under house arrest, and was not allowed to publish. His ideas became well known only after his death. He had found the place that nobody passes, and for a long time nobody noticed that he was standing there.
+**An end that had to be proved.** In 1817 Bernard Bolzano, a priest and professor in Prague, published a paper with the title "Pure analytic proof". He wanted to free calculus from quantities that are said to be infinitely small, and he showed there that a bounded sequence whose members close in on each other has a least upper bound. This was more than fifty years before anybody published a way to build the real numbers. It did not make him famous. In December 1819 he was suspended from his post under pressure from the government, was put under house arrest, and was not allowed to publish. His ideas became well known only after his death.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Bernard Placidus Johann Nepomuk Bolzano" and "The real numbers: Stevin to Hilbert", MacTutor History of Mathematics Archive.*
