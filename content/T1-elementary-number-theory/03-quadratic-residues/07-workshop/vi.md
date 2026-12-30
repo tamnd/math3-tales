@@ -67,7 +67,7 @@ Bạn hãy lấy một đồng xu trong bếp, tung 28 lần rồi ghi lại hà
 ## Câu đố
 
 1. Trong gian 13, ai mở được cổng 10?
-2. Trong gian 17, cổng 3 có mở không? Chỉ được bình phương ba lần.
+2. Trong gian 17, cổng 5 có mở không? Chỉ được bình phương ba lần.
 3. Gian 29 vừa rộng vừa tối. Trong các cổng $-1$, $2$ và $-2$, cổng nào mở? Bạn được chia 29 cho 8, ngoài ra không được làm gì khác.
 4. Gian 11 có cỡ $4\cdot2+3$. Hãy tìm một người gọi được cổng 3 bằng một lũy thừa, rồi tìm người còn lại.
 5. Trong gian 105, có bao nhiêu con dê đứng trước cổng 1? Dê số 34 là một trong số đó. Nó để lộ những ước nào của 105?
@@ -81,7 +81,7 @@ Bạn hãy lấy một đồng xu trong bếp, tung 28 lần rồi ghi lại hà
 **Lời giải.**
 
 1. Dê số $6$ và dê số $7$, vì $6^2=36=2\cdot13+10$, và $7=13-6$.
-2. Không. $3^2=9$, $3^4=81\equiv13$ và $3^8\equiv169\equiv16$, tức là $-1$. Theo tiêu chuẩn Euler, cổng ấy đóng.
+2. Không. $5^2=25\equiv8$, $5^4\equiv64\equiv13$ và $5^8\equiv169\equiv16$, tức là $-1$. Theo tiêu chuẩn Euler, cổng ấy đóng.
 3. $29$ chia cho $8$ dư $5$. Vậy nó chia cho $4$ dư $1$, nên cổng $-1$ mở. Cổng $2$ đóng, vì chỉ số dư $1$ và $7$ mới mở được nó. Còn $-2$ là mở nhân đóng, nên đóng.
 4. $\frac{11+1}4=3$ và $3^3=27\equiv5$. Những người gọi là $5$ và $6$, vì $5^2=25\equiv3$.
 5. $105=3\cdot5\cdot7$, nên có $2\cdot2\cdot2=8$ con dê. Dê $34$ và dê $1$ không đối xứng nhau. $34-1=33$ có ước chung $3$ với $105$, còn $34+1=35$ cho ước $35$.

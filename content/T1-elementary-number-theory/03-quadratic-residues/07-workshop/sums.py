@@ -54,7 +54,7 @@ if __name__ == '__main__':
     assert b != b[::-1] and any(x == y for x, y in zip(b, b[::-1], strict=True))
     # the puzzles
     assert callers(10, 13) == [6, 7]
-    assert [pow(3, k, 17) for k in (2, 4, 8)] == [9, 13, 16] and not is_open(3, 17)
+    assert [pow(5, k, 17) for k in (2, 4, 8)] == [8, 13, 16] and not is_open(5, 17)
     assert 29 % 8 == 5 and is_open(-1, 29) and not is_open(2, 29) and not is_open(-2, 29) and callers(28, 29) == [12, 17]
     assert pow(3, 3, 11) == 5 and callers(3, 11) == [5, 6]
     assert len(callers(1, 105)) == 8 and 34*34 == 11*105+1 and gcd(33, 105) == 3 and gcd(35, 105) == 35

@@ -22,7 +22,7 @@ Hai hàng này có trật tự nào không? Nếu có thì ai đó nên báo cho
 **Đàn dê trước cổng sáu**
 
 | Dê đông đợi cổng một tuần,
-|     Rồi thêm hai tháng, mùa xuân đã tàn.
+|     Rồi thêm tháng nữa, mùa xuân đã tàn.
 | Cỏ ngoài thơm phức, gió tràn,
 |     Chỉ còn một cánh cổng ngang thôi mà!
 |

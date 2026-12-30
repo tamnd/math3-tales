@@ -67,7 +67,7 @@ Take a coin from the kitchen, throw it 28 times and write down your own row. Can
 ## Puzzles
 
 1. Who opens gate 10 in the hall of 13?
-2. Is gate 3 open in the hall of 17? Use only three squarings.
+2. Is gate 5 open in the hall of 17? Use only three squarings.
 3. The hall of 29 is large and dark. Which of the gates $-1$, $2$ and $-2$ are open? You may divide 29 by 8, and nothing else.
 4. The hall of 11 has the size $4\cdot2+3$. Find a caller of gate 3 with one power, and then the other caller.
 5. How many goats stand in front of gate 1 in the hall of 105? Goat 34 is one of them. Which factors of 105 does she give away?
@@ -81,7 +81,7 @@ Take a coin from the kitchen, throw it 28 times and write down your own row. Can
 **Answers.**
 
 1. Goats $6$ and $7$, for $6^2=36=2\cdot13+10$, and $7=13-6$.
-2. No. $3^2=9$, $3^4=81\equiv13$ and $3^8\equiv169\equiv16$, which is $-1$. By Euler's criterion the gate stays shut.
+2. No. $5^2=25\equiv8$, $5^4\equiv64\equiv13$ and $5^8\equiv169\equiv16$, which is $-1$. By Euler's criterion the gate stays shut.
 3. $29$ leaves $5$ by $8$. So it leaves $1$ by $4$, and $-1$ is open. Gate $2$ is shut, because only the remainders $1$ and $7$ open it. And $-2$ is open times shut, so it is shut.
 4. $\frac{11+1}4=3$ and $3^3=27\equiv5$. The callers are $5$ and $6$, for $5^2=25\equiv3$.
 5. $105=3\cdot5\cdot7$, so $2\cdot2\cdot2=8$ goats. Goats $34$ and $1$ are no pair. $34-1=33$ shares the factor $3$ with $105$, and $34+1=35$ gives the factor $35$.

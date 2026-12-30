@@ -135,7 +135,7 @@ One can be annoyed about it, or one can turn it around. The test has just told u
 | Square it, and square it, and halfway you know
 | If somebody ever will come.
 | But who it will be, and which number will go,
-| To that the whole round remains dumb.
+| The test gives no more than a hum.
 :::
 
 Each new hall still needs its own test. But there are two gates that Gunnakarr asks about in every hall. One is the last gate, because behind it there is grass. The other is gate 2, because the goats like the number. Is there an answer for all halls at once?
