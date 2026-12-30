@@ -8,7 +8,7 @@ GREEN = '#4d7c5a'
 COLOURS = (BLUE, ORANGE, GREEN)
 TEXT = {
     'en': dict(
-        goods=['tea', 'sugar', 'candles'], parcels=['small', 'large'], mirror='diagonal', order='order', things='goods', home='not (5, 2)', ask='parcels?',
+        goods=['tea', 'sugar', 'candles'], parcels=['small', 'large'], mirror='main diagonal', order='order', things='goods', home='not (5, 2)', ask='parcels?',
         through=['through K', 'through Kᵀ'], order_l='parcels', goods_l='goods', price_g='price of goods', price_p='price of parcels',
         bill='bill: 68 coins', both=['K', 'Kᵀ'], price='price', large='large', before='before', after='after the turn', places=['village', 'mill', 'harbour'], km='km',
         small_a='small parcel', large_a='large parcel',
