@@ -1,215 +1,175 @@
 ---
 title: Bánh xe kéo bánh xe
+form: 2
+quote: "Tôi quay vì anh kia quay. Anh kia quay vì chị nọ quay. Có gì xin hỏi con sông, tôi chỉ là bánh nhỏ."
+by: "Một bánh răng mười hai răng, khi bị hỏi ai chịu trách nhiệm"
 ---
 
-::: sofar
-**Chuyện đã qua.** Con số thì đúng, mà chiếc cánh mới đầu tiên vẫn gãy. Bánh xe đang đứng yên, rồi ngay sau đó phải đi hai mét mỗi giây. Đó là một chỗ gãy, và ở chỗ gãy thì không có tốc độ. Vậy cửa máng phải mở từ từ. Nhưng nó nặng bằng ba người đàn ông, nó kẹt, rồi nó chồm. Buổi tối, ông thợ bánh xe vẽ răng lên phần còn lại của chiếc cánh.
+Bột đã bò tới giày của Oliver. Một phút trước, đó còn là một tấm bột chữ nhật ngay ngắn trên bàn bếp, rộng $40$ xentimét, dài $30$, chẳng ai nghĩ lại có thể giở trò như thế. Bà thợ xay móc tấm bột vào một cái khung, và chiếc bánh xe nước mới kéo khung giãn ra: mỗi giây chiều rộng thêm một xentimét, chiều dài thêm hai. Bà định làm một cái bánh cuộn cho cả làng. Phần Oliver là rắc bột áo: chỗ nào trên bàn sắp bị bột bò tới thì cậu phải rắc trước. Vì vậy cậu cần biết diện tích tấm bột tăng nhanh đến mức nào.
+
+Hai tốc độ thì cậu có rồi, mà diện tích là rộng nhân dài. Thế là cậu nhân. $1\cdot2=2$, mỗi giây hai xentimét vuông, một nhúm bột áo là đủ. Tấm bột dính vào bàn, rồi dính vào ghế, rồi tìm thấy đôi giày. *Sai ở chỗ nào?*
+
+## Hai dải và một góc
+
+Ta cho tấm bột dừng lại lúc đầu. Diện tích là $40\cdot30=1200$ xentimét vuông. Một giây sau, tấm bột đo được $41$ nhân $32$, tức là $1312$. Diện tích đã tăng $112$ chứ không phải $2$. Hình vẽ cho thấy từng phần ấy ở đâu ra.
+
+![Hình 1. Phần tấm bột có thêm trong một lúc ngắn: một dải ở bên này, một dải ở bên kia và một góc nhỏ. Góc nhỏ được vẽ to hơn thật.](figs/01-vi.svg)
+
+Sau $h$ giây, chiều rộng thêm $h$ xentimét. Phần thêm này là một dải dài $30$, rộng $h$. Chiều dài thêm $2h$, cho một dải $40$ nhân $2h$. Ở góc giữa hai dải còn một hình chữ nhật bé, $h$ nhân $2h$. Oliver đã tính cái góc và bỏ quên hai dải.
+
+| Thời gian $h$ | Dải thứ nhất | Dải thứ hai | Góc | Tất cả, chia cho $h$ |
+|---|---:|---:|---:|---:|
+| 1 giây | 30 | 80 | 2 | 112 |
+| 1 phần mười | 3 | 8 | 0,02 | 110,2 |
+| 1 phần trăm | 0,3 | 0,8 | 0,0002 | 110,02 |
+
+Khi $h$ nhỏ đi mười lần thì mỗi dải cũng nhỏ đi mười lần, còn cái góc nhỏ đi tới một trăm lần. Vì thế trong giới hạn, góc biến mất, hai dải ở lại: mỗi giây $30\cdot1+40\cdot2=110$ xentimét vuông. Đây là **quy tắc đạo hàm của tích**. Cạnh nào cũng lớn lên dọc theo toàn bộ cạnh kia:
+
+$$(f\cdot g)'=f'\cdot g+f\cdot g'.$$
+
+Quy tắc đúng cho mọi cặp hàm số có đạo hàm tại $a$. Chia cho $h$ xong, hai dải là $\frac{f(a+h)-f(a)}h\cdot g(a)$ và $f(a)\cdot\frac{g(a+h)-g(a)}h$, dần tới đúng hai số hạng trong quy tắc. Cái góc chia cho $h$ là tỉ số thứ nhất nhân với độ thay đổi $g(a+h)-g(a)$. Tỉ số dần tới $f'(a)$, còn độ thay đổi dần tới $0$, vì theo Chương 7.3, hàm số có đạo hàm thì không có bước nhảy. Vậy cái góc dần tới $0$.
+
+Tổng thì dễ hơn. Hai phễu cùng đổ bột vào một thùng thì hai tốc độ cộng lại: $(f+g)'=f'+g'$. Một phễu được làm cho chảy mạnh gấp ba thì tốc độ cũng gấp ba: $(c\,f)'=c\,f'$ với mỗi số cố định $c$.
+
+::: {.verse}
+**Một nhúm bột áo**
+
+| Một nhân hai nhẩm ra hai,
+| Cậu bưng một nhúm, đứng oai cạnh bàn.
+| Hai bên hai dải bò lan,
+| Dải ngang dải dọc lấn tràn tới chân.
+| Góc kia nhỏ xíu chẳng cần,
+| Cậu đi giày bột, một lần nhớ lâu.
 :::
 
-Sáng thứ Năm, bên cạnh ổ bánh mì có hai bánh xe gỗ. Ông thợ đã cưa suốt đêm. Bánh nhỏ có 12 răng, bánh lớn có 24, và nếu đặt chúng lên bàn cho răng ăn vào nhau rồi quay bánh nhỏ, thì bánh lớn cũng quay. Nó quay ngược chiều, và nó chẳng vội.
+## Tấm bột mỏng đi
 
-"Cái này để cho cửa máng," ông nói. "Kẹt rồi chồm là cánh tay người. Bánh xe thì không chồm."
+Có $2400$ xentimét khối bột, và con số này không đổi. Trải ra $1200$ xentimét vuông thì bột dày $2$ xentimét. Bột mỏng đi nhanh đến mức nào? Bề dày là $\frac{2400}g$, trong đó $g$ là diện tích. Vậy ta cần đạo hàm của $\frac1g$. Độ thay đổi của hàm này quy đồng mẫu được:
 
-Những phần còn lại ông cũng nghĩ xong cả. Bánh nhỏ lắp vào tay quay. Bánh lớn lắp vào một cái trục, trên trục ấy còn có một cái tang trống, và tang trống cuốn dây. Từ đó sợi dây chạy qua nhiều ròng rọc, qua rồi lại, đến cửa máng, sao cho hai mươi xăng-ti-mét dây thì nâng cửa lên một xăng-ti-mét.
+$$\frac1{g(a+h)}-\frac1{g(a)}=-\frac{g(a+h)-g(a)}{g(a+h)\,g(a)}.$$
 
-"Tay quay thì bác quay được," bác thợ xay nói. "Mỗi tiếng đếm một vòng. Có gì đâu." Bác quay thử lúc chưa có gì mắc vào. "Một. Hai. Ba."
+Chia cho $h$. Trên tử hiện ra tỉ sai phân của $g$, dưới mẫu $g(a+h)$ dần tới $g(a)$, cũng vì $g$ không có bước nhảy. Vậy
 
-"Mỗi giây cửa không được lên quá một xăng-ti-mét," ông thợ nói. "Mười giây thì lên mười, rồi có cái chốt chặn lại. Nó có làm đúng thế không? Nếu tôi lấy nhầm tang thì tôi muốn biết ở trên bàn, chứ không phải ở dưới máng."
+$$\left(\frac1g\right)'=-\frac{g'}{g^2}.$$
 
-## Từ bánh này sang bánh kia
+Với tấm bột, ta được $-2400\cdot\frac{110}{1200^2}$, khoảng $-0{,}18$. Mỗi giây bột mỏng đi gần hai milimét. Dấu trừ cho biết bề dày giảm, còn bình phương dưới mẫu cho biết bột đã trải rộng thì mỏng đi chậm hơn.
 
-Họ cần một cái tang. Trên gác xép của cối xay treo hai cái, mỗi cái một đinh. Một cái tròn đều, trơn như bánh pho mát, dây quấn một vòng hết bốn mươi xăng-ti-mét. Cái kia cũng bằng gỗ, nhưng có hình quả chanh. Nó phình ở giữa, còn hai đầu thì nhọn. Từng có một con chuột ở trong lỗ trục.
+![Hình 2. Bề dày của 2400 xentimét khối bột, phụ thuộc vào diện tích. Tiếp tuyến ở 1200 dốc xuống thoai thoải, còn về bên trái, chỗ tấm bột còn nhỏ, đường cong rất dốc.](figs/02-vi.svg)
 
-"Cái kia để làm gì ạ?" Oliver hỏi.
+Nếu số ở trên cũng thay đổi, vì có người ném thêm bột vào chẳng hạn, thì $\frac fg$ là tích của $f$ và $\frac1g$, và quy tắc của tích lo nốt phần còn lại:
 
-"Ông không biết," ông thợ nói. "Trước khi ông đến nó đã treo ở đó. Thầy ông dặn, cứ để nó trên đinh, nó khôn đấy. Thầy không nói nó khôn *ở chỗ nào*." Ông thổi bụi đi. "Vậy lấy cái tròn."
+$$\left(\frac fg\right)'=\frac{f'g-fg'}{g^2}.$$
 
-Alice xếp các bộ phận thành một hàng trên bàn. "Tay quay mỗi giây một vòng," cô nói. "Còn cửa máng? Đứng đây thì không thấy được. Ở giữa có bao nhiêu thứ."
+Tại chính chỗ đang xét, $g$ không được bằng $0$. Tấm bột không có diện tích thì cũng không có bề dày.
 
-"Thì anh đi dọc theo nó," Oliver nói. Cậu đặt ngón tay lên tay quay. "Quay một vòng thì mười hai răng đi qua. Vậy ở bánh lớn cũng mười hai răng đi qua, tức là một nửa. Tay quay quay được một vòng thì tang quay được *nửa* vòng." Cậu dịch ngón tay. "Tang quay một vòng thì hết bốn mươi xăng-ti-mét dây. Vậy tay quay một vòng thì được nửa của bốn mươi, là hai mươi." Cậu dịch thêm lần nữa. "Mà dây đi một xăng-ti-mét thì cửa lên một phần hai mươi. Một phần hai mươi của hai mươi là một. Mỗi giây một xăng-ti-mét!"
+## Thêm một thừa số
 
-Cậu lấy ngón tay ướt viết lên bàn, để nó còn ở đó một lúc.
+Quy tắc của tích dùng đi dùng lại cũng được. $x^2$ là $x\cdot x$, mỗi thừa số có đạo hàm $1$, nên ta được $1\cdot x+x\cdot1=2x$. Muốn có $x^3$, ta thêm một thừa số: $(x^2\cdot x)'=2x\cdot x+x^2\cdot1=3x^2$. Thêm thừa số nữa thì được $4x^3$. Mỗi lần, các số hạng cũ đều nhân thêm một $x$, và một số hạng mới góp vào. Vậy với mỗi số nguyên $n\ge1$
 
-| Từ | đến | Mỗi một thì được |
-|---|---|---|
-| tay quay | tang | 1/2 vòng |
-| tang | dây | 40 cm |
-| dây | cửa máng | 1/20 cm |
-| tay quay | cửa máng | 1/2 · 40 · 1/20 = 1 cm |
+$$(x^n)'=n\,x^{n-1}.$$
 
-"Anh nhân chúng với nhau," Alice nói.
+![Hình 3. Khối lập phương lớn lên ở ba mặt cùng lúc. Mỗi mặt có diện tích x², nên đạo hàm của x³ là 3x².](figs/03-vi.svg)
 
-"Mỗi bánh chỉ cần biết hàng xóm của mình. Bánh lớn có biết gì về cửa máng đâu. Nó chỉ bảo, *anh* đi bao nhiêu thì tôi đi một nửa. Rồi cái tiếp theo bảo, còn tôi thì đi gấp bốn mươi lần *anh*."
+Cùng với tổng và thừa số cố định, quy tắc này cho đạo hàm của mọi đa thức, tính từng số hạng một. Chẳng hạn $x^3-5x^2+7x$ có đạo hàm $3x^2-10x+7$. Không cần bảng thời gian ngắn dần nữa. Bảng ấy đã làm xong việc, một lần cho mọi hàm số.
 
-"Thế nếu có cái đi không đều thì sao?"
+## Bốn nhân ba
 
-"Thì hỏi xem đúng lúc ấy nó nhanh bao nhiêu," Oliver nói, "rồi nhân. Dây chuyền dài mấy cũng thế."
+Sau vách bếp là dãy bánh răng. Trên trục bánh xe nước có một bánh $48$ răng. Bánh này kéo một bánh nhỏ $12$ răng, nên bánh nhỏ quay nhanh gấp $4$. Trên trục của bánh nhỏ có một bánh $36$ răng, kéo một bánh $12$ răng khác, là bánh gắn với cối đá. Bánh cuối cùng này lại quay nhanh gấp $3$ nữa. Con mèo Euclid nằm trên nắp hòm gỗ đậy cối. Bánh xe nước quay một vòng thì cối đá dưới bụng mèo quay $4\cdot3=12$ vòng.
 
-"Cái đó gọi là quy tắc dây chuyền," giáo sư nói, "và ít khi người ta được thấy nó dính nhiều mùn cưa đến vậy."
+![Hình 4. Từ bánh xe nước tới cối đá. Hai thừa số 4 và 3 nhân với nhau.](figs/04-vi.svg)
 
-![Hình 1. Từ bánh này sang bánh kia. Tay quay quay một vòng, tang quay nửa vòng, mỗi vòng tang cuốn 40 xăng-ti-mét dây, và 20 xăng-ti-mét dây nâng cửa máng lên một.](figs/1-train.svg)
+Không thể là $4+3$ được, vì cặp thứ hai lấy *mỗi* vòng trong bốn vòng kia mà làm thành ba. Xe đạp cũng vậy: $44$ răng ở đĩa trước và $11$ răng ở líp sau thì mỗi vòng đạp cho $4$ vòng bánh xe. Mỗi vòng bánh xe đi $2{,}1$ mét, nên mỗi vòng đạp đi được $8{,}4$ mét.
 
-## Cái hố
+Với bánh tròn, chỗ nào thừa số cũng như nhau. Nhưng bà thợ xay còn mấy bánh kéo cái sàng, có hình vỏ ốc sên, chỗ hẹp chỗ rộng. Khi trục thứ nhất ở $x$ thì trục thứ hai ở $y=x^2$. Khi trục thứ hai ở $y$ thì trục thứ ba ở $y^3$. Bây giờ thừa số phụ thuộc vào chỗ đang đứng. Tại $x=1$, cặp thứ nhất có thừa số $2x=2$. Lúc ấy trục thứ hai cũng ở $1$, và tại đó cặp thứ hai có thừa số $3y^2=3$. Cả dãy có thừa số $6$ không?
 
-"Còn một chuyện nữa," bác thợ xay nói. "Tấm ván bên."
+| Trục thứ nhất | Trục thứ hai | Trục thứ ba | Độ thay đổi của trục ba, chia cho của trục một |
+|---:|---:|---:|---:|
+| 1,1 | 1,21 | 1,7716 | 7,716 |
+| 1,01 | 1,0201 | 1,0615 | 6,152 |
+| 1,001 | 1,002001 | 1,0060 | 6,015 |
 
-Lỗ dưới cửa máng có thêm một tấm ván ở một bên. Tấm ván ấy trượt ra ngoài để cho băng lọt qua, và nó cũng mắc vào tay quay ấy. Nó cũng đi mỗi giây một xăng-ti-mét. Đến lúc đếm năm, cái lỗ sẽ rộng bốn mươi xăng-ti-mét và cao năm.
+![Hình 5. Một mẩu dài một phần mười bị kéo giãn hai lần: lần đầu dài khoảng gấp đôi, lần sau lại khoảng gấp ba. Mẩu càng ngắn thì chữ "khoảng" càng gần đúng.](figs/05-vi.svg)
 
-"Mà sau bánh xe là cái hố. Nước phải xuống đó. Nhiều quá một lúc thì nó chạy vào bếp bác. Mỗi giây cái lỗ chỉ được to thêm sáu mươi xăng-ti-mét vuông. Sáu mươi mốt thì không. Bố bác đã thử sáu mươi mốt rồi."
+Tỉ số dần tới $6$. Đây là **quy tắc đạo hàm của hàm hợp**: hàm số nằm trong hàm số thì các thừa số nhân với nhau. Nhưng phải để ý chỗ lấy đạo hàm. Oliver thử tại $x=2$, lấy cả hai thừa số ở đó, $2\cdot2=4$ và $3\cdot2^2=12$, rồi được $48$. Thế mà trục thứ ba ở $(x^2)^3=x^6$, có đạo hàm $6\cdot2^5=192$. Hỏng ở đâu? Khi trục thứ nhất ở $2$ thì trục thứ hai ở $4$. Thừa số của trục này là $3\cdot4^2=48$, và $4\cdot48=192$. Mỗi thừa số được lấy ở chỗ bánh xe của mình đang đứng:
 
-"Vậy cái lỗ to ra nhanh bao nhiêu?" ông thợ hỏi. "Lúc đếm năm ấy?"
+$$\bigl(f(g(x))\bigr)'=f'(g(x))\cdot g'(x).$$
 
-"Cháu tính được ạ," Oliver nói, và cậu vẫn còn đang hăng từ lần trước. "Mỗi giây cửa lên một. Mỗi giây ván ra một. Cái lỗ là rộng nhân cao. Vậy một nhân một. Mỗi giây một xăng-ti-mét vuông!"
+## Khi bánh giữa đứng yên
 
-"Một," bác thợ xay nói. "Cái lỗ *bằng ngần này* mà một?" Và bác giơ cả hai tay ra cho xem nó to chừng nào.
+Vì sao lúc nào cũng thế? Ai cũng muốn viết tỉ số của cả dãy thành tích của hai tỉ số, rồi giản ước độ thay đổi của bánh giữa. Nhưng bánh giữa có thể đứng yên trong khi bánh đầu vẫn quay. Khi ấy độ thay đổi bằng $0$, và ta đã chia cho $0$. Chiếc kim run của Chương 7.3 thậm chí cứ đi qua mức cũ hết lần này đến lần khác trên đường tiến về bản lề.
 
-Bạn có thể tự thử. Lúc đếm năm, cái lỗ rộng 40 và cao 5. Một giây sau, nó rộng 41 và cao 6. Nó to thêm bao nhiêu? Và nếu nhìn trong một phần mười giây thay cho cả một giây thì sao?
+Lúc này sợi chỉ của Chương 7.2 giúp được. Cho bánh giữa ở $b=g(a)$. Với hàm số bên ngoài, ta có độ dốc $q(y)$ của sợi chỉ căng từ điểm $b$, và
 
-## Hai dải giấy và một mẩu vụn
+$$f(y)-f(b)=q(y)\,(y-b).$$
 
-"Đếm năm thì hai trăm," Alice nhẩm. "Đếm sáu thì 41 nhân 6. Được 246. Nó to thêm bốn mươi sáu, anh Oliver ạ. Có phải một đâu."
+Hệ thức đúng cả khi $y=b$, vì khi ấy chỉ nói rằng $0=0$. Còn $q$ thì không có bước nhảy tại $b$, và có giá trị $f'(b)$ tại đó. Giờ ta thay $y=g(x)$ rồi chia cho $x-a$, là số khác $0$:
 
-"Nhưng anh nhân mà," Oliver nói. "Lúc nãy anh cũng nhân, và nó đúng!"
+$$\frac{f(g(x))-f(g(a))}{x-a}=q(g(x))\cdot\frac{g(x)-g(a)}{x-a}.$$
 
-"Lúc nãy bánh này *kéo* bánh kia. Cửa máng có kéo tấm ván đâu. Cả hai cùng đi, mà mỗi cái đi một mình." Cô đã cắt cái lỗ bằng giấy gói, bốn mươi nhân năm, và đặt nó lên bàn. "Anh xem cái gì được thêm vào nhé. Cửa lên thì ở trên có thêm một dải mới. Cái lỗ rộng bao nhiêu thì dải ấy dài bấy nhiêu. Ván ra thì ở bên cũng có thêm một dải mới, và cái lỗ cao bao nhiêu thì nó dài bấy nhiêu."
+Khi $x$ dần tới $a$ thì $g(x)$ dần tới $b$, vì $g$ không có bước nhảy. Vậy thừa số thứ nhất dần tới $q(b)=f'(b)$, thừa số thứ hai dần tới $g'(a)$. Không phải giản ước gì cả, và bánh giữa muốn đứng yên bao lâu cũng được.
 
-Cô cắt luôn hai dải ấy. Dải trên dài bốn mươi, dải bên dài năm, cả hai đều rộng một. Ở góc vẫn còn thiếu một chỗ. Cô đặt vào đó một mẩu giấy vụn, một nhân một.
+Quy tắc này dùng để làm gì? Hàm số $(1+x^2)^{10}$ mà nhân ra thì thành đa thức có mười một số hạng. Với quy tắc của hàm hợp, ta nhìn từ ngoài vào: bên ngoài là lũy thừa bậc mười, bên trong là $1+x^2$. Vậy đạo hàm là $10\,(1+x^2)^9\cdot2x$.
 
-"Số một của anh đây," cô nói.
+## Con đường đã đi
 
-Oliver nhìn mẩu vụn. "Anh chỉ tính mỗi cái góc," cậu nói.
+![Hình 6. Các quy tắc trong bếp và trong dãy bánh răng.](figs/06-vi.svg)
 
-"Bốn mươi, năm, và một. Thế là bốn mươi sáu."
+::: {.verse}
+**Dưới bụng mèo**
 
-"Vậy mỗi giây bốn mươi sáu chứ gì?" ông thợ hỏi. Ông đã cầm sẵn bút chì.
-
-"Không ạ," cả hai đứa cùng nói. Lại chuyện cả một giây đây mà. Hai đứa lấy một phần mười. Bây giờ dải trên cao một phần mười mà vẫn dài bốn mươi, thế là được 4. Dải bên được một nửa. Còn mẩu vụn thì một phần mười nhân một phần mười, tức là một phần trăm, gần như không nhón lên nổi.
-
-"Một phần mười giây được 4,51," Oliver nói. "Tính cho mỗi giây là 45,1. Còn với một phần trăm giây thì là 45,01. Hai dải thì ở lại. Chỉ có mẩu vụn là..." Cậu thổi phù một cái, và mẩu vụn bay mất. "Bốn mươi lăm!"
-
-"Chiều rộng nhân tốc độ của chiều cao," Alice nói, "và chiều cao nhân tốc độ của chiều rộng. Rồi *cộng* lại. Có hai dải nên phải cộng."
-
-"Bốn mươi lăm thì ít hơn sáu mươi," bác thợ xay nói. "Thế là chân bác khô." Rồi bác tính gì đó trên ngón tay, và gật đầu.
-
-![Hình 2. Cái lỗ lúc đếm năm, và những gì mới thêm vào ngay sau đó: một dải dài ở trên, một dải ngắn ở bên, và một mẩu vụn ở góc. Quãng thời gian càng ngắn thì mẩu vụn càng chẳng đáng kể.](figs/2-strips.svg)
-
-## Quả chanh
-
-Cái tang tròn coi như đã nằm trên trục rồi. Nhưng Alice đã lấy cái kia xuống, và đang xoay nó dưới ánh sáng. Nhìn là biết có người đã bỏ công vào đó. Nó nhẵn như quả trứng.
-
-"Nó có rãnh," cô nói. "Dây bắt đầu ở đây, ở đầu nhọn này, rồi vòng mãi vòng mãi qua bụng sang đầu nhọn kia. Năm vòng." Cô quấn một sợi chỉ quanh nó, hết chỗ này đến chỗ khác.
-
-| Đã quay, vòng | 0 | 1 | 2 | 2½ | 3 | 4 | 5 |
-|---|---|---|---|---|---|---|---|
-| Một vòng hết, cm | 0 | 38,4 | 57,6 | 60 | 57,6 | 38,4 | 0 |
-
-"Tất cả hết hai mét dây, y như cái tròn," Oliver nói, sau một hồi lâu và rất nhiều mặt bàn. "Vậy trong mười giây nó cũng nâng cửa lên mười. Chỉ là không đều. Tang gì mà lại bắt đầu bằng *không* nhỉ?"
-
-"Cháu thử đi," ông thợ nói. "Bốn mươi năm nay ông vẫn muốn biết."
-
-Oliver lại đi dọc dây chuyền. "Lúc đếm năm nhé. Lúc ấy tay quay đã quay năm vòng, nên tang đã quay hai vòng rưỡi. Phải hỏi *ở đó*. Không phải ở năm." Cậu nhìn bảng của Alice. "Sáu mươi. Nửa của sáu mươi là ba mươi, một phần hai mươi của ba mươi là một rưỡi. Đúng ở giữa thì mỗi giây cửa lên một rưỡi."
-
-"Rộng bốn mươi, nhân một rưỡi," Alice nói. "Là sáu mươi. Cao năm, nhân một của tấm ván. Là năm." Cô đặt sợi chỉ xuống.
-
-"Sáu mươi lăm," bác thợ xay nói. "Vào bếp bác."
-
-"Thừa năm," Oliver nói.
-
-Thế là quả chanh không đến lượt. Ông thợ cầm nó lên nhấc nhấc một lúc. "Khôn," ông nói. "Mà khôn ở chỗ nào?" Rồi ông lại mang nó leo lên thang.
-
-![Hình 3. Cái tang tròn và quả chanh, mỗi cái có năm vòng dây. Ở cái tròn, vòng nào cũng dài như vòng nào. Ở quả chanh, những vòng đầu và vòng cuối thì ngắn, còn vòng giữa dài nhất.](figs/3-drums.svg)
-
-::: {.play #teeth-and-strips}
-![](figs/play-still.svg)
-
-**Bếp có khô không?** Bạn chọn hai bánh răng và cái tang, quay tay quay từng phần tư vòng, và xem cửa máng lên nhanh bao nhiêu. Ở mấy lượt đầu, cửa phải lên đúng tốc độ người ta đặt. Sau đó có thêm tấm ván bên, và mỗi giây cái lỗ phải to thêm đúng chừng ấy xăng-ti-mét vuông. Ở lượt cuối, tấm ván đi ngược. Chơi trên giấy thì bạn cắt một hình chữ nhật, áp hai dải giấy vào, rồi tìm mẩu vụn.
+| Nước đẩy bánh xe lớn,
+| Bánh nhỏ lật đật theo.
+| Cối đá quay sau rốt,
+| Trên cối có con mèo.
+|
+| Gấp bốn, lại gấp ba,
+| Răng gỗ chẳng đếm sai.
+| Bánh lớn xong một lượt,
+| Cối xong lượt mười hai.
 :::
+
+Người ta cắt Oliver ra khỏi tấm bột, và chiếc bánh cuộn được ăn hết, trừ đôi giày. Chỉ có bà thợ xay là chưa vừa ý. "Giờ tôi biết bánh xe quay một vòng thì cối quay mấy vòng," bà nói. "Nhưng tôi bán bột. Tôi biết mình cần bao nhiêu bột, và muốn biết chừng ấy tốn của tôi bao nhiêu thời gian." Vẫn là cỗ máy ấy, chỉ đọc từ đầu bên kia. Đọc ngược thì một tốc độ sẽ thành ra thế nào?
 
 ## Bí mật toán học
 
-> **Tích và dây chuyền.** Nếu $f$ và $g$ có đạo hàm thì $(fg)'=f'g+fg'$. Nếu $g$ có đạo hàm tại $a$ và $f$ có đạo hàm tại $g(a)$ thì $(f\circ g)'(a)=f'(g(a))\cdot g'(a)$.
+> **Các quy tắc.** Cho $f$ và $g$ khả vi tại $a$, và $c$ là một số. Khi đó tại $a$
+> $$(f+g)'=f'+g',\qquad(c\,f)'=c\,f',\qquad(f\,g)'=f'g+f\,g',$$
+> và nếu $g(a)\ne0$ thì
+> $$\left(\frac fg\right)'=\frac{f'g-f\,g'}{g^2}.$$
+>
+> **Quy tắc lũy thừa.** $(x^n)'=n\,x^{n-1}$ với mỗi số nguyên $n\ge1$.
+>
+> **Quy tắc đạo hàm của hàm hợp.** Nếu $g$ khả vi tại $a$ và $f$ khả vi tại $g(a)$ thì $f(g(x))$ khả vi tại $a$, và
+> $$\bigl(f\circ g\bigr)'(a)=f'\bigl(g(a)\bigr)\cdot g'(a).$$
 
-Công thức thứ nhất là tờ giấy của Alice. Trong một quãng thời gian ngắn $h$, chiều rộng $f$ thêm $\Delta f$ và chiều cao $g$ thêm $\Delta g$, và phần mới là
+Kí hiệu $f\circ g$ nghĩa là "$g$ trước, $f$ sau", nên phải đọc từ phải sang. Đặt $u=g(x)$ và $y=f(u)$, người ta còn viết $\frac{dy}{dx}=\frac{dy}{du}\cdot\frac{du}{dx}$. Trông như thể $du$ được giản ước. Cách viết ấy giúp ta nhớ, còn chứng minh thì đi đường khác.
 
-$$f\cdot\Delta g+g\cdot\Delta f+\Delta f\cdot\Delta g.$$
+## Sổ tay của Alice
 
-Đem chia cho $h$. Hai dải đi về $fg'$ và $gf'$. Mẩu vụn đi về $f'\cdot0=0$, vì $g$ không nhảy, và đó là truyện 7.3.
+| Ý | Hình để nhớ | Dùng để làm gì |
+|---|---|---|
+| Đạo hàm của tích | Hai dải, và một góc biến mất | Diện tích, và mọi thứ kiểu "cái này nhân cái kia" |
+| $\left(\frac1g\right)'$ | Tấm bột mỏng dần | Thương, kiểu "cái này trên mỗi cái kia" |
+| Quy tắc lũy thừa | Khối lập phương lớn lên ở ba mặt | Mọi đa thức, từng số hạng một |
+| Đạo hàm của hàm hợp | Dãy bánh răng dưới bụng mèo | Hàm số nằm trong hàm số |
+| Chứng minh của quy tắc ấy | Bánh giữa đứng yên | Nhắc ta đừng giản ước số không |
 
-Công thức thứ hai là ngón tay của Oliver. Để ý xem thừa số đầu lấy ở đâu: ở $g(a)$, không phải ở $a$. Sau năm giây thì tang đã quay hai vòng rưỡi, và phải hỏi nó ở hai vòng rưỡi. Người ta thích viết $\frac{dy}{dx}=\frac{dy}{du}\cdot\frac{du}{dx}$, cứ như $du$ giản ước được. Viết thế thì dễ nhớ. Nhưng coi là chứng minh thì nó có lỗ thủng, vì nếu bánh ở giữa đứng yên một lúc thì ta chia cho không.
+## Thử nghĩ xem
 
-Có hai quy tắc này rồi thì gần như có đủ những quy tắc khác.
+1. Về $f\cdot g$, giờ Oliver nói: "Sau một giây cái góc đâu có bằng $0$, vậy quy tắc của tích chỉ gần đúng thôi." Bạn trả lời thế nào?
+2. Tìm đạo hàm của $\frac{x^2}{x+1}$. Đạo hàm ấy bằng bao nhiêu tại $1$?
+3. Tìm đạo hàm của $(2x+1)^5$ tại $1$. Đạo hàm của hàm bên ngoài được lấy ở chỗ nào?
 
-- $t\cdot t$ có hai dải bằng nhau, nên $(t^2)'=2t$, và nút bấc với $t^2/10$ có tốc độ $t/5$. Thêm một thừa số là thêm một dải: $(x^n)'=nx^{n-1}$.
-- $\left(\frac1g\right)'=-\frac{g'}{g^2}$, và từ đó $\left(\frac fg\right)'=\frac{f'g-fg'}{g^2}$.
-- $(1+x^2)^{10}$ là một dây chuyền hai bánh. Bánh ngoài cho $10(1+x^2)^9$, bánh trong cho $2x$, vậy đạo hàm là $20x(1+x^2)^9$. Không ai phải nhân mười dấu ngoặc ra cả.
-
-## Câu đố
-
-1. Một bánh 10 răng kéo một bánh 30 răng, và trên trục bánh ấy có cái tang mỗi vòng cuốn 60 cm dây. Tay quay mỗi giây một vòng. Dây đi nhanh bao nhiêu?
-2. Một miếng bột rộng 20 cm, dài 30 cm. Mỗi giây người ta kéo nó rộng ra 2 cm, và nó ngắn lại 1 cm. Diện tích của nó tăng nhanh bao nhiêu?
-3. Tính đạo hàm của $(3t+1)^2$ tại $t=2$, một lần bằng quy tắc dây chuyền, một lần bằng cách nhân ra.
-
-::: answers
-**1.** $\frac13\cdot60=20$ xăng-ti-mét mỗi giây. **2.** $2\cdot30-1\cdot20=40$ xăng-ti-mét vuông mỗi giây. Cạnh nào co lại thì lấy mất dải của nó. **3.** Theo dây chuyền là $2(3t+1)\cdot3$, tại $t=2$ thì bằng 42. Nhân ra thì được $9t^2+6t+1$, và đạo hàm $18t+6$ cũng bằng 42.
+::: {.answers}
+**Lời giải.** 1. Đạo hàm không phải là phần tăng trong một giây. Đạo hàm là giới hạn của các tỉ số, và trong đó cái góc góp phần $2h$, dần tới $0$. Với tốc độ ở đúng khoảnh khắc ấy, quy tắc đúng tuyệt đối. Với phần tăng trong cả một giây, quy tắc cho một ước lượng, như ở Chương 7.2. 2. $\frac{2x\,(x+1)-x^2\cdot1}{(x+1)^2}=\frac{x^2+2x}{(x+1)^2}$, và tại $1$ giá trị này là $\frac34$. Chỗ $-1$ bị loại. 3. Hàm bên trong có giá trị $3$ tại $1$, nên đạo hàm của hàm bên ngoài được lấy ở $3$: $5\cdot3^4\cdot2=810$.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Răng gỗ thì có độ rơ. Quay tay quay một chút, lúc đầu chẳng có gì xảy ra, rồi nghe cạch một tiếng. Vậy một dãy bánh răng thật lại có những chỗ gãy nhỏ, và thợ đồng hồ bỏ ra một phần lớn đời mình vì chúng.
+**Cối xay của Vitruvius.** Trong cuốn thứ mười của bộ sách về kiến trúc, Vitruvius, một người La Mã, tả một cối xay chạy bằng sức nước. Dòng sông đẩy các cánh của một bánh xe. Trên trục bánh xe có một cái trống có răng, dựng đứng như chính bánh xe. Bên cạnh là một cái trống có răng thứ hai, nhỏ hơn, gắn với cối đá. Phía trên treo một cái phễu để đổ hạt xuống. Như vậy, vòng quay của dòng sông đi qua những chiếc răng, từ trống này sang trống kia, cho tới chỗ có bột. Mỗi cặp trống như thế cho một thừa số, và muốn tìm thừa số ấy thì đếm răng.
 
-Và cái lỗ to gấp đôi thì mỗi giây không hẳn cho qua gấp đôi nước. Điều đó còn tùy nước đứng trước cửa sâu bao nhiêu. Con số sáu mươi của bác thợ xay là con số kinh nghiệm, và con số như thế chỉ dùng được cho một cối xay.
+*Nguồn: Vitruvius, "The Ten Books on Architecture", bản dịch của M. H. Morgan, Quyển X, Chương V, Project Gutenberg.*
 
-## Trên bến tàu
+**Quy tắc không kèm lí do.** Trong một bản thảo ngày 21 tháng 11 năm 1675, Gottfried Wilhelm Leibniz ghi lại quy tắc đạo hàm của tích. Mùa thu năm sau, ông có quy tắc cho lũy thừa, kể cả khi số mũ là phân số. Năm 1684, ông in các quy tắc cho lũy thừa, tích và thương trên tạp chí Acta Eruditorum, nhưng không kèm chứng minh. Jacob Bernoulli gọi bài ấy là một câu đố hơn là một lời giải thích. Chữ $d$ trong bài đến nay vẫn dùng: trong $\frac{dy}{dx}=\frac{dy}{du}\cdot\frac{du}{dx}$, chữ ấy xuất hiện sáu lần.
 
-Buổi tối, họ mắc dãy bánh răng vào cửa máng, trong máng chưa có bánh xe nào. Bác thợ xay một tay quay, một tay giơ đèn. "Một," bác đếm. "Hai." Cửa không kẹt, cũng không chồm. Nó lên như trăng lên, mỗi tiếng đếm một xăng-ti-mét, và sau nó nước luồn qua dưới tấm gỗ, lúc đầu là một sợi, rồi thành một dải. Đến mười thì cái chốt sập vào.
-
-Bác làm lại lần nữa, dù chẳng cần. Lần thứ ba thì bác hát.
-
-::: verse
-| Bánh con giục bánh lớn xoay,
-| bánh to đáp: nửa vòng này, thế thôi.
-| Tang quay, dây chạy tới nơi,
-| dây đi thì cửa cũng rời máng lên.
-| Một dải trên, một dải bên,
-| lỗ cao lỗ rộng, cộng lên cho vừa.
-| Góc kia mẩu vụn bay đưa,
-| thổi đi, bàn sạch như chưa có gì.
-:::
-
-"Còn hai ngày," ông thợ bánh xe nói. Ông vẫn còn mười chiếc cánh phải bào.
-
-"Mà Chủ nhật thì cả thị trấn hết bánh mì," bác thợ xay nói. "Mai xe trượt đến lấy, có bao nhiêu lấy bấy nhiêu. Cái ông ấy đợi mười phút. Quá mười phút là ông ấy tính tiền, mà tính thì phải biết!"
-
-Ai cũng biết ông ấy là ai.
-
-Trên gác xép, quả chanh vẫn còn đu đưa ở chiếc đinh, vì lúc treo lên ông thợ đã đẩy nó một cái. Alice cầm đèn đứng trên thang nhìn nó. Nó đưa sang một bên, chậm dần, chậm dần, rồi dừng, sau đó mới quay lại. Nó chẳng va vào đâu cả.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Có người đã nhầm · Leibniz và mẩu vụn**
-
-Ngày 11 tháng 11 năm 1675, Gottfried Wilhelm Leibniz tự hỏi hiệu của một tích có phải là tích của các hiệu không, đúng như Oliver. Ông thử một ví dụ, và trông có vẻ đúng. Xuống dưới, ngay trong bản thảo ấy, ông thấy là không đúng, và viết: "Chỗ này khó. Nhưng bây giờ tôi thấy phải giải quyết nó thế nào." Mười ngày sau, trong một bản thảo ngày 21 tháng 11, ông có quy tắc đúng. Vậy người cho ta ký hiệu $\frac{dy}{dx}$ lúc đầu cũng chỉ tính mỗi cái góc, và trang giấy ấy đến nay ta vẫn đọc được.
-
-*Nguồn: J. M. Child, "The Early Mathematical Manuscripts of Leibniz", 1920, trang 100 đến 102; MacTutor, "Gottfried Wilhelm von Leibniz".*
-:::
-
-::: card
-**Chuyện xảy ra thế nào? · Cái tang phình ra là có lý do**
-
-Dây cót của đồng hồ cổ lúc mới lên thì kéo mạnh, lúc sắp hết thì kéo yếu. Thế là đồng hồ lúc đầu chạy nhanh, sau chạy chậm. Khoảng năm 1525, Jacob Zech ở Praha tìm cách chữa chuyện này. Ông đặt giữa dây cót và các bánh răng một khối nón có rãnh xoắn, gọi là *fusee*. Khi dây cót mạnh, sợi dây kéo ở đầu nhỏ. Khi dây cót yếu, nó kéo ở đầu to, và ở đó một lực nhỏ làm được nhiều hơn. Nhờ vậy đồng hồ lúc nào cũng nhận một lực gần như nhau. Về sau đồng hồ bỏ túi phải mỏng nên bỏ khối nón ấy đi, nhưng đồng hồ hàng hải vẫn giữ.
-
-*Nguồn: Harry C. Brearley, "Time Telling through the Ages", 1919, Project Gutenberg 47928.*
-:::
-
-::: links
-**Truyện sau:** 7.5, *Người thợ xay đọc ngược*. Mười phút không mất tiền. Mười phút là bao nhiêu bột?
-
-**Quay lại:** 7.3, *Chỗ gãy trên bánh xe*. Cái gì có tốc độ thì không nhảy. Nhờ thế mà mẩu vụn mới mất đi.
-
-**Bưu thiếp từ ga N2** (Dãy núi đổi thay): *"Oliver thân mến, trên này một bánh xe có nhiều hàng xóm, và mỗi hàng xóm kéo nó một chút. Vậy thay cho các con số, chúng tôi nhân cả những bảng số với nhau. Phải đúng thứ tự. Edmund & Sons, bánh răng bán theo bảng."*
-
-**Trong Math3 Handbook:** N1, mục 7.4, định lý `thm:derivative-rules` và `thm:chain-rule`, mệnh đề `prop:power-rule`, ví dụ `ex:der-rules` và `ex:der-chain`, chỗ dễ nhầm `pit:der-chain-false-proof`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Gottfried Wilhelm von Leibniz", MacTutor.*

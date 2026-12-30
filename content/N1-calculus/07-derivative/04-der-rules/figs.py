@@ -1,63 +1,158 @@
-"""The pictures of N1 7.4: the train of wheels, the hole with its two strips, the round drum and the lemon."""
+"""The pictures of N1 7.4: the dough with two strips, its thickness, the cube, the gears, the snail wheels."""
+import os
+import sys
 from math import cos, pi, sin
 
-from kit import BLUE, GREEN, INK, RED, SOFT, WOOD, arrow, line, person, save, text
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import kit
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import VOLUME, second, snail
 
-STONE, WATER, WALL, BRASS = '#b9b6ad', '#8fb3cf', '#efe6d3', '#c79a2b'
-MILLER = ('clara', dict(coat='#efe9dc', hair='#8a7f74'))
-
-
-def curve(pts, c=BLUE, w=2.4, extra=''):
-    return f'<path d="M{" L".join(f"{x:.1f} {y:.1f}" for x, y in pts)}" fill="none" stroke="{c}" stroke-width="{w}" stroke-linecap="round" stroke-linejoin="round" {extra}/>'
-
-
-def gear(x, y, n, m=5.0, turn=0.0, c='#cfa56d'):
-    """A toothed wheel with n teeth; its radius is n*m/2, so two of them fit when their middles are (n+k)*m/2 apart."""
-    r, t = n*m/2, m*.9
-    p = [(x+q*cos(2*pi*(k+d)/n+turn), y+q*sin(2*pi*(k+d)/n+turn)) for k in range(n) for d, q in ((-.27, r-t), (-.15, r+t), (.15, r+t), (.27, r-t))]
-    return [f'<path d="M{" L".join(f"{a:.1f} {b:.1f}" for a, b in p)} Z" fill="{c}" stroke="{INK}" stroke-width="1.7" stroke-linejoin="round"/>', f'<circle cx="{x}" cy="{y}" r="{r*.14:.1f}" fill="{INK}"/>']
-
-
-def turned(x, y, half, r, f, c, turns, w=5):   # a drum seen from the side: f gives the radius at -1..1, turns are the places of the rope
-    up = [(x+half*k/40, y-f(k/40)*r) for k in range(-40, 41)]
-    b = [line(x-half-26, y, x+half+26, y, INK, 5), f'<path d="M{" L".join(f"{a:.1f} {q:.1f}" for a, q in up+[(a, 2*y-q) for a, q in reversed(up)])} Z" fill="{c}" stroke="{INK}" stroke-width="1.8" stroke-linejoin="round"/>']
-    return b+[curve([(x+half*u-5*cos(pi*k/20), y-f(u)*r*cos(pi*k/20)) for k in range(21)], RED, w) for u in turns]
+TEXT = {
+    'en': dict(titles=['A rectangle of dough with two strips and a corner', 'The thickness of the dough and its tangent', 'A cube that grows on three faces', 'Two pairs of gears between the water wheel and the stone', 'A short piece, stretched twice', 'The steps of the tale'],
+               first='first strip', second='second strip', corner='corner', thick='thickness (cm)', area='area (cm²)', tangent='tangent', faces='three slabs, each x · x · h',
+               teeth='teeth', stone='millstone', turns=('1 turn', '4 turns', '12 turns'), names=('on the water wheel', 'in the middle', 'under the cat'),
+               shafts=('first shaft', 'second shaft', 'third shaft'), about=('about twice as long', 'about three times as long'), road=[
+                   ('The dough', 'two strips, no corner'), ('Thinner', 'minus, and a square below'), ('One more factor', 'powers and polynomials'), ('The gears', '4 times 3 is 12'),
+                   ('Snail wheels', 'each at its own place'), ('The still wheel', 'the thread, no cancelling')]),
+    'vi': dict(titles=['Tấm bột chữ nhật với hai dải và một góc', 'Bề dày của tấm bột và tiếp tuyến', 'Khối lập phương lớn lên ở ba mặt', 'Hai cặp bánh răng giữa bánh xe nước và cối đá', 'Một mẩu ngắn, bị kéo giãn hai lần', 'Các bước của câu chuyện'],
+               first='dải thứ nhất', second='dải thứ hai', corner='góc', thick='bề dày (cm)', area='diện tích (cm²)', tangent='tiếp tuyến', faces='ba tấm, mỗi tấm x · x · h',
+               teeth='răng', stone='cối đá', turns=('1 vòng', '4 vòng', '12 vòng'), names=('trục bánh xe nước', 'trục giữa', 'trục dưới bụng mèo'),
+               shafts=('trục thứ nhất', 'trục thứ hai', 'trục thứ ba'), about=('dài khoảng gấp đôi', 'dài khoảng gấp ba'), road=[
+                   ('Tấm bột', 'hai dải, bỏ góc'), ('Mỏng đi', 'dấu trừ, mẫu bình phương'), ('Thêm thừa số', 'lũy thừa và đa thức'), ('Bánh răng', '4 nhân 3 là 12'),
+                   ('Bánh ốc sên', 'mỗi bánh một chỗ'), ('Bánh đứng yên', 'sợi chỉ, không giản ước')]),
+}
 
 
-if __name__ == '__main__':
-    # 1: the train
-    W, H = 640, 330
-    b = [f'<rect width="{W}" height="{H}" fill="{WALL}"/>']
-    b += gear(108, 176, 12, 6.4)+gear(108+36*3.2, 176, 24, 6.4, pi/24+pi/12*0)
-    b += [line(108, 176, 66, 134, INK, 8), line(66, 134, 48, 150, INK, 8), f'<circle cx="48" cy="150" r="9" fill="{BRASS}" stroke="{INK}" stroke-width="1.6"/>']
-    b += [f'<circle cx="223" cy="176" r="42" fill="{WOOD}" stroke="{INK}" stroke-width="1.8"/>', f'<circle cx="223" cy="176" r="37" fill="none" stroke="{RED}" stroke-width="4.4"/>', f'<circle cx="223" cy="176" r="8" fill="{INK}"/>']
-    b += [line(223, 139, 384, 60, RED, 4), line(396, 64, 396, 218, RED, 3), line(420, 64, 420, 218, RED, 3), line(444, 64, 444, 218, RED, 3), line(456, 62, 546, 62, RED, 4), line(560, 72, 560, 156, RED, 4)]
-    b += [f'<rect x="376" y="44" width="88" height="34" rx="8" fill="{WOOD}" stroke="{INK}" stroke-width="1.8"/>', f'<rect x="382" y="206" width="76" height="30" rx="8" fill="{WOOD}" stroke="{INK}" stroke-width="1.8"/>']+[f'<circle cx="{x}" cy="{y}" r="10" fill="{BRASS}" stroke="{INK}" stroke-width="1.5"/>' for x, y in ((396, 61), (420, 61), (444, 61), (408, 221), (432, 221), (558, 64))]
-    b += [f'<rect x="494" y="150" width="12" height="150" fill="{STONE}" stroke="{INK}" stroke-width="1.6"/>', f'<rect x="614" y="150" width="12" height="150" fill="{STONE}" stroke="{INK}" stroke-width="1.6"/>', f'<rect x="508" y="156" width="104" height="104" fill="#cfa56d" stroke="{INK}" stroke-width="2"/>', line(508, 190, 612, 190, INK, 1.4), line(508, 224, 612, 224, INK, 1.4), f'<rect x="508" y="262" width="104" height="38" fill="{WATER}"/>', line(480, 301, 640, 301, INK, 2), arrow(560, 250, 560, 204, GREEN, 5, 14)]
-    b += [text(108, 246, '12', 24, INK), text(223, 292, '24', 24, INK), text(300, 82, '40 cm', 20, RED, 'end'), text(420, 268, '20 : 1', 21, INK), text(560, 322, '1 cm', 20, GREEN)]
-    save('1-train.svg', W, H, b, 'A crank with a wheel of 12 teeth, which drives a wheel of 24 with a drum. A red rope runs from the drum through a block to a gate, and the gate rises')
+def dough(s, lang, t, num):
+    x, y, w, h, a, b = 60, 36, 240, 156, 34, 56
+    s.rect(x, y, w, h, SAND, INK, 2)
+    s.rect(x + w, y, a, h, BLUE, INK, 2, opacity=.3)
+    s.rect(x, y + h, w, b, BLUE, INK, 2, opacity=.3)
+    s.rect(x + w, y + h, a, b, ORANGE, INK, 2, opacity=.6)
+    s.text(x + w / 2, y + h / 2 + 6, '40 · 30 = 1200', bold=True)
+    s.text(x + w / 2, y - 10, '40')
+    s.text(x + w + a / 2, y - 10, 'h', bold=True)
+    s.text(x - 12, y + h / 2 + 6, '30', at='end')
+    s.text(x - 12, y + h + b / 2 + 6, '2h', at='end', bold=True)
+    for (px, py), ty, words in (((x + w + a, 90), 90, f'{t["first"]}: 30 · h'), ((x + w + a, y + h + 28), y + h + 28, f'{t["corner"]}: h · 2h')):
+        s.line(px + 4, py, 372, ty, GREY, 1.5)
+        s.text(380, ty + 5, words, at='start')
+    s.text(x + w / 2, y + h + b / 2 + 6, f'{t["second"]}: 40 · 2h')
+    s.add(kit.person('oliver', 612, 250, 1.15, look=-1))
 
-    # 2: the hole
-    W, H = 640, 260
-    x, y, s = 60, 208, 11.2
-    w, h, e = 40*s, 5*s*2.0, 22
-    b = [f'<rect x="{x}" y="{y-h}" width="{w}" height="{h}" fill="{WATER}" stroke="{INK}" stroke-width="2"/>', f'<rect x="{x}" y="{y-h-e-5}" width="{w}" height="{e}" fill="{GREEN}" fill-opacity=".55" stroke="{INK}" stroke-width="1.6"/>', f'<rect x="{x+w+5}" y="{y-h}" width="{e}" height="{h}" fill="{BRASS}" fill-opacity=".7" stroke="{INK}" stroke-width="1.6"/>', f'<rect x="{x+w+5}" y="{y-h-e-5}" width="{e}" height="{e}" fill="{RED}" stroke="{INK}" stroke-width="1.6"/>']
-    b += [text(x+w/2, y-h/2+8, '40 × 5', 26, INK), text(x+w/2, y-h-e-16, '40 · 1', 24, GREEN), text(x+w+e+20, y-h/2+8, '5 · 1', 24, '#8a6510', 'start'), text(x+w+e+18, y-h-e+8, '1 · 1', 20, RED, 'start'), text(x+w/2, y+32, '40', 20, INK), text(x-14, y-h/2+7, '5', 20, INK, 'end')]
-    b += [arrow(x+36, y-h-e-12, x+36, y-h-e-44, GREEN, 4, 12), arrow(x+w+e+12, y-14, x+w+e+50, y-14, '#8a6510', 4, 12)]
-    save('2-strips.svg', W, H, b, 'A rectangle marked 40 by 5. On top lies a long green strip, at the right side a short yellow one, and in the corner between them a small red square')
 
-    # 3: the two drums
-    W, H = 640, 308
-    places = [-.8+.4*k for k in range(5)]
-    b = [f'<rect width="{W}" height="{H}" fill="{WALL}"/>']
-    b += turned(160, 116, 104, 50, lambda u: 1, WOOD, places)+turned(480, 116, 110, 78, lambda u: 1-u*u, '#dcb96a', places)
-    for x0, f in ((160, lambda u: 40), (480, lambda u: 60*(1-u*u))):
-        b += [line(x0-112, 286, x0+112, 286, INK, 1.6)]+[f'<rect x="{x0+104*u-11:.1f}" y="{286-f(u):.1f}" width="22" height="{f(u):.1f}" fill="{RED}" fill-opacity=".75" stroke="{INK}" stroke-width="1.3"/>' for u in places]
-    b += [text(52, 240, '40', 20, RED, 'end'), text(480, 219, '60', 20, RED)]
-    save('3-drums.svg', W, H, b, 'On the left a round drum, on the right a drum like a lemon, each with five red turns of rope. The bars below show how much rope each turn takes: always the same on the left, little, more, most, more, little on the right')
+def thickness(s, lang, t, num):
+    X, Y = (lambda v: 80 + v * .165), (lambda v: 240 - v * 34)
+    for v in range(7):
+        s.line(80, Y(v), 660, Y(v), PALE, 1)
+        s.text(70, Y(v) + 5, v, GREY, at='end', size=14)
+    for v in range(600, 3601, 600):
+        s.line(X(v), 24, X(v), 240, PALE, 1)
+        s.text(X(v), 260, v, GREY, size=14)
+    s.arrow(80, 240, 676, 240, GREY, 1.5, head=8)
+    s.arrow(80, 240, 80, 14, GREY, 1.5, head=8)
+    slope = -VOLUME / 1200 ** 2
+    s.line(X(300), Y(2 - 900 * slope), X(2300), Y(2 + 1100 * slope), ORANGE, 2.5)
+    s.curve([(X(v), Y(VOLUME / v)) for v in range(400, 3521, 20)], BLUE, 3.5)
+    s.dot(X(1200), Y(2), INK, 6)
+    s.text(X(1200) + 12, Y(2) - 12, '1200 · 2 = 2400', at='start', bold=True)
+    s.text(94, 26, t['thick'], at='start')
+    s.text(660, 284, t['area'], at='end')
+    s.text(X(1400), Y(.6), t['tangent'], ORANGE, bold=True)
 
-    # the play on paper: two gears and a strip of paper
-    W, H = 620, 220
-    b = gear(196, 116, 12, 4.6)+gear(196+36*2.3, 116, 24, 4.6, pi/24)+[f'<rect x="380" y="96" width="110" height="56" fill="{WATER}" stroke="{INK}" stroke-width="1.8"/>', f'<rect x="380" y="78" width="110" height="14" fill="{GREEN}" fill-opacity=".6" stroke="{INK}" stroke-width="1.4"/>', f'<rect x="494" y="96" width="14" height="56" fill="{BRASS}" fill-opacity=".7" stroke="{INK}" stroke-width="1.4"/>', f'<rect x="494" y="78" width="14" height="14" fill="{RED}" stroke="{INK}" stroke-width="1.4"/>']
-    b += [text(196, 180, '12', 20, INK), text(279, 204, '24', 20, INK), person(MILLER, 104, 206, 1.12, 1, 10), person('alice', 566, 206, 1.05, -1, 30), line(14, 207, 606, 207, SOFT, 2)]
-    save('play-still.svg', W, H, b, 'Two toothed wheels with 12 and 24 teeth, and a paper rectangle with two strips and a crumb in the corner')
+
+def cube(s, lang, t, num):
+    # an oblique cube with a slab on the front, on the right and on the top
+    a, d, g = 130, 62, 24
+    x, y = 120, 236
+    def face(points, colour, opacity):
+        s.poly(points, colour, INK, 1.8, opacity)
+    # the cube
+    face([(x, y), (x + a, y), (x + a, y - a), (x, y - a)], SAND, 1)
+    # slab on the top
+    top = y - a - 14
+    face([(x, top), (x + a, top), (x + a + d, top - d * .6), (x + d, top - d * .6)], BLUE, .3)
+    face([(x, top - g), (x + a, top - g), (x + a + d, top - g - d * .6), (x + d, top - g - d * .6)], BLUE, .3)
+    face([(x, top), (x + a, top), (x + a, top - g), (x, top - g)], BLUE, .45)
+    # slab on the right
+    r = x + a + 14
+    face([(r, y), (r + d, y - d * .6), (r + d, y - d * .6 - a), (r, y - a)], BLUE, .3)
+    face([(r, y), (r + g, y), (r + g, y - a), (r, y - a)], BLUE, .45)
+    face([(r + g, y), (r + g + d, y - d * .6), (r + g + d, y - d * .6 - a), (r + g, y - a)], BLUE, .3)
+    # slab in front, moved to the left
+    q = 46
+    face([(x - q - g / 2, y + 16), (x - q + a - g / 2, y + 16), (x - q + a - g / 2, y + 16 - a), (x - q - g / 2, y + 16 - a)], BLUE, .4)
+    s.text(x - q + 13, y + 22 - a / 2, 'x · x', bold=True, size=15)
+    s.text(430, 90, t['faces'], at='start', bold=True)
+    s.text(430, 128, '(x³)′ = x² + x² + x²', at='start', size=18)
+    s.text(430, 162, '= 3x²', at='start', size=18)
+
+
+def gear(s, cx, cy, r, teeth, colour, turn=0.0):
+    points = []
+    for k in range(teeth):
+        for part, rad in ((0, r - 4), (.22, r + 4), (.5, r + 4), (.72, r - 4)):
+            w = 2 * pi * (k + part + turn) / teeth
+            points.append((cx + rad * cos(w), cy + rad * sin(w)))
+    s.poly(points, colour, INK, 1.5)
+    s.dot(cx, cy, INK, 4)
+
+
+def gears(s, lang, t, num):
+    y = 130
+    gear(s, 124, y, 96, 48, SAND)
+    gear(s, 124 + 96 + 24, y, 24, 12, '#b9c9ee', .5)
+    s.add('<g opacity=".82">')
+    gear(s, 244, y, 72, 36, '#e7d3b0', .3)
+    s.add('</g>')
+    gear(s, 244, y, 24, 12, '#b9c9ee', .5)
+    gear(s, 244 + 72 + 24, y, 24, 12, '#b9c9ee', .14)
+    s.text(78, y + 6, f'48 {t["teeth"]}')
+    s.text(262, y - 40, f'36 {t["teeth"]}', size=15)
+    s.text(196, y - 100, f'12 {t["teeth"]}', at='start', size=15)
+    s.line(214, y - 94, 240, y - 22, GREY, 1.5)
+    s.text(344, y - 38, f'12 {t["teeth"]}', at='start', size=15)
+    # the axle of the stone, and the cat on its box
+    s.line(344, y, 470, y + 30, '#7a5a3c', 6)
+    s.rect(470, y - 14, 180, 78, SAND, INK, 2, 6)
+    s.rect(490, y + 14, 140, 36, PALE, INK, 1.5, 4)
+    s.text(560, y + 38, t['stone'])
+    s.add(kit.cat(560, y - 14, 1.3))
+    for x, turns, name in zip((110, 244, 560), t['turns'], t['names'], strict=True):
+        s.text(x, 256, turns, bold=True)
+        s.text(x, 276, name, size=15)
+    s.arrow(166, 251, 200, 251, ORANGE, 2.5, head=9)
+    s.text(183, 243, '· 4', ORANGE, bold=True, size=15)
+    s.arrow(300, 251, 500, 251, ORANGE, 2.5, head=9)
+    s.text(400, 243, '· 3', ORANGE, bold=True, size=15)
+
+
+def stretch(s, lang, t, num):
+    k, x0 = 560, 170
+    ends = (1.1, float(snail(1.1)), float(second(snail(1.1))))
+    for i, (end, name) in enumerate(zip(ends, t['shafts'], strict=True)):
+        y = 34 + 82 * i
+        s.rect(x0, y, k * (end - 1), 24, (SAND, BLUE, ORANGE)[i], INK, 1.5, opacity=(1, .35, .5)[i])
+        s.text(24, y + 18, name, at='start')
+        s.text(x0 - 8, y + 18, 1, at='end')
+        s.text(x0 + k * (end - 1) + 8, y + 18, num(round(end, 4)), at='start')
+        if i:
+            old = ends[i - 1]
+            s.line(x0, y - 58, x0, y, GREY, 1.3, '5 4')
+            s.line(x0 + k * (old - 1), y - 58, x0 + k * (end - 1), y, GREY, 1.3, '5 4')
+            s.text((319, 440)[i - 1], y - 32 - 6 * (i - 1), t['about'][i - 1], at='start', bold=True)
+
+
+def road(s, lang, t, num):
+    s.road(t['road'], each=3)
+
+
+def draw(lang, t, num):
+    for i, (picture, h) in enumerate(((dough, 262), (thickness, 296), (cube, 268), (gears, 288), (stretch, 236), (road, 215))):
+        s = Sheet(700, h)
+        picture(s, lang, t, num)
+        s.save(f'{i + 1:02d}', lang, t['titles'][i])
+
+
+both(draw, TEXT)

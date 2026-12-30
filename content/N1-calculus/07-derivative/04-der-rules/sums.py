@@ -1,31 +1,69 @@
-"""The sums of N1 7.4: the train of wheels, the opening with two moving boards, the lemon, the rules and the puzzles."""
+"""The numbers of N1 7.4: the dough that grows, its thickness, the third power, the gears and the two snail wheels."""
 from fractions import Fraction as F
 
 
-def d(f, a, h=F(1, 10**6)):                    # the average over 2h round a, exact for squares and nearly exact for the rest
-    return (f(F(a)+h)-f(F(a)-h))/(2*h)
+def wide(t):
+    return 40 + t
 
 
-half, girth, lift = F(12, 24), 40, F(1, 20)    # turns of the drum for a turn of the crank, rope for a turn, gate for a centimetre of rope
-assert half*girth == 20 and half*girth*lift == 1 and 10*half == 5 and 10*half*girth == 200 and 10*half*girth*lift == 10
-# the opening: at five seconds 40 wide and 5 high, both boards make one centimetre a second
-wide, high = lambda t: 35+F(t), lambda t: F(t)   # noqa: E731
-area = lambda t: wide(t)*high(t)               # noqa: E731
-assert (wide(5), high(5), area(5), area(6)-area(5)) == (40, 5, 200, 46) and 41*6 == 246
-assert [(area(5+h)-area(5))/h for h in (F(1), F(1, 10), F(1, 100))] == [46, F('45.1'), F('45.01')] and d(area, 5) == 45
-assert (area(F('5.1'))-area(5), 40*F('.1'), 5*F('.1'), F('.1')**2) == (F('4.51'), 4, F('.5'), F('.01'))
-assert max(d(area, t) for t in range(0, 11)) == 55 < 60
-# the lemon: one turn takes 48u-9.6u^2 centimetres after u turns
-rope1 = lambda u: 48*F(u)-F('9.6')*F(u)**2     # noqa: E731
-rope = lambda u: 24*F(u)**2-F('3.2')*F(u)**3   # noqa: E731
-assert [rope1(u) for u in (0, 1, 2, F('2.5'), 3, 4, 5)] == [0, F('38.4'), F('57.6'), 60, F('57.6'), F('38.4'), 0] and rope(5) == 200
-assert abs(d(rope, F('2.5'))-60) < F(1, 10**6)
-gate = lambda t: rope(F(t)/2)/20               # noqa: E731
-assert gate(5) == 5 and gate(10) == 10 and abs(d(gate, 5)-F('1.5')) < F(1, 10**6) and half*60*lift == F('1.5')
-assert 40*F('1.5')+5*1 == 65 and 40*F('1.5') == 60 and abs(d(lambda t: wide(t)*gate(t), 5)-65) < F(1, 10**4)
-# the rules: t^2/10 has t/5; (1+x^2)^10 has 20x(1+x^2)^9; the quotient
-assert d(lambda t: t*t/10, 10) == 2 and abs(d(lambda x: (1+x*x)**10, 1)-20*2**9) < F(1, 100)
-assert abs(d(lambda x: x/(1+x*x), 2)-F(1-4, 25)) < F(1, 10**6)
-# puzzles: 10 teeth drive 30, a drum of 60; a sheet of 20 x 30 that shrinks; (3t+1)^2 at 2
-assert F(10, 30)*60 == 20 and 20*F(-1)+30*F(2) == 40 and d(lambda t: t*3*t, 2) == 12 and d(lambda t: (3*t+1)**2, 2) == 2*7*3 == 42
-print('ok')
+def long(t):
+    return 30 + 2 * t
+
+
+def area(t):
+    return wide(t) * long(t)
+
+
+VOLUME = 2400
+
+
+def thick(t):
+    return F(VOLUME) / area(t)
+
+
+def snail(x):
+    return x * x
+
+
+def second(y):
+    return y ** 3
+
+
+STEPS = [F(1), F(1, 10), F(1, 100)]
+
+if __name__ == '__main__':
+    assert area(0) == 1200 and [area(h) - 1200 for h in STEPS] == [112, F(1102, 100), F(11002, 10000)]
+    assert [(area(h) - 1200) / h for h in STEPS] == [112, F(1102, 10), F(11002, 100)]
+    for h in STEPS:
+        strips = (30 * h, 40 * 2 * h, h * 2 * h)
+        assert sum(strips) == area(h) - 1200 and strips[2] / h == 2 * h
+    assert (wide(60), long(60)) == (100, 150) and thick(60) == F(16, 100)
+    # the thickness: 2 cm, and it falls by 2400 * 110 / 1200^2 cm a second
+    assert thick(0) == 2 and F(VOLUME * 110, 1200 ** 2) == F(11, 60) and round(11 / 60, 3) == .183
+    assert [round(float((thick(h) - 2) / h), 3) for h in STEPS] == [-.171, -.182, -.183]
+    # powers by the product rule: one more factor
+    for x in (F(1, 2), F(3), F(-2)):
+        for n in range(1, 9):
+            assert n * x ** (n - 1) * x + x ** n == (n + 1) * x ** n
+    # x^3 - 5x^2 + 7x
+    p = lambda x: x ** 3 - 5 * x * x + 7 * x
+    for x in (F(1), F(4)):
+        assert abs((p(x + F(1, 10 ** 6)) - p(x)) * 10 ** 6 - (3 * x * x - 10 * x + 7)) < F(1, 10 ** 4)
+    assert F(48, 12) == 4 and F(36, 12) == 3 and 4 * 3 == 12
+    # a bicycle: 44 to 11 teeth, 2.1 metres for a turn of the wheel
+    assert F(44, 11) * F(21, 10) == F(84, 10)
+    # the snail wheels at 1
+    assert snail(F(101, 100)) == F(10201, 10000) and round(float(second(snail(F(101, 100)))), 4) == 1.0615
+    assert [round(float((second(snail(1 + h)) - 1) / h), 3) for h in (F(1, 10), F(1, 100), F(1, 1000))] == [7.716, 6.152, 6.015]
+    # at 2: 4 * 48 = 192, not 4 * 12
+    assert 2 * 2 == 4 and 3 * snail(2) ** 2 == 48 and 3 * 2 ** 2 == 12 and 6 * 2 ** 5 == 4 * 48 == 192
+    assert round(((2.001) ** 6 - 64) / .001) == 192
+    # (1 + x^2)^10 at 1
+    f = lambda x: (1 + x * x) ** 10
+    assert 20 * 2 ** 9 == 10240 and abs((f(1 + F(1, 10 ** 7)) - f(1)) * 10 ** 7 - 10240) < 1
+    # questions
+    q = lambda x: x * x / (x + 1)
+    dq = lambda x: (x * x + 2 * x) / (x + 1) ** 2
+    assert dq(F(1)) == F(3, 4) and abs((q(1 + F(1, 10 ** 6)) - q(F(1))) * 10 ** 6 - F(3, 4)) < F(1, 10 ** 5)
+    assert 5 * 3 ** 4 * 2 == 810
+    print('ok')
