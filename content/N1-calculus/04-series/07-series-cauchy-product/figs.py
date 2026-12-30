@@ -1,100 +1,179 @@
-"""The pictures of N1 4.7: the hay wagon, the table with slanted lines, the hay of each evening, and the stake."""
-from fractions import Fraction as F
+"""The six pictures of N1 4.7, drawn from the floor and the lines in sums.py."""
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import BAD, LINES
 
-from kit import BLUE, GOLD, GREEN, INK, PAPER, RED, SOFT, WOOD, arrow, cat, line, person, save, text
+NAMES = ['1', '1/2', '1/4', '1/8', '1/16', '1/32', '1/64']
 
-SKY, SNOW, STONE, SLAB, WATER, BRICK, HAY = '#dce6ee', '#f6f8fa', '#b9b6ad', '#8f8a80', '#8fb3cf', '#b5563a', '#dcc06a'
-LOTS = (GOLD, RED, BLUE, GREEN, '#7c3aed', WOOD, SOFT)
-
-
-def ram(x, y, s, look=1, asleep=False):
-    """The ram of the shepherd; (x, y) is on the ground under him."""
-    g = f'<g transform="translate({x:.1f} {y:.1f}) scale({s*look:.2f} {s:.2f})">'
-    g += ''.join(f'<line x1="{d}" x2="{d}" y1="-14" y2="0" stroke="{INK}" stroke-width="3.4"/>' for d in (-13, -7, 8, 14))
-    g += ''.join(f'<circle cx="{a}" cy="{b}" r="{r}" fill="#d9cfb8" stroke="{INK}" stroke-width="1.2"/>' for a, b, r in ((-14, -22, 9), (-5, -29, 10), (6, -29, 10), (14, -22, 9), (0, -18, 10)))
-    g += f'<rect x="-14" y="-28" width="30" height="13" fill="#d9cfb8"/><ellipse cx="25" cy="-31" rx="7" ry="9" fill="{INK}"/>'
-    g += f'<path d="M25 -33 h4" stroke="{PAPER}" stroke-width="1.5"/>' if asleep else f'<circle cx="27" cy="-34" r="1.5" fill="{PAPER}"/>'
-    return g+f'<path d="M20 -37 C8 -46 6 -26 17 -25 C23 -25 23 -33 18 -33" fill="none" stroke="{GOLD}" stroke-width="4" stroke-linecap="round"/></g>'
-
-
-def shepherd(x, y, s, look=1, crook=False):
-    """The shepherd in a long coat with a wide hat. The crook reaches down to the ground in front."""
-    g = f'<g transform="translate({x:.1f} {y:.1f}) scale({s*look} {s})">'
-    if crook: g += f'<path d="M44 0 L22 -58 q-5 -13 6 -15 q10 0 8 10" fill="none" stroke="{WOOD}" stroke-width="4" stroke-linecap="round"/>'+''.join(f'<line x1="{44-22*q-3:.1f}" y1="{-58*q+1:.1f}" x2="{44-22*q+3:.1f}" y2="{-58*q-1:.1f}" stroke="{INK}" stroke-width="1.6"/>' for q in (.12, .24, .36, .48))
-    g += f'<path d="M-13 0 L-8 -40 Q0 -46 8 -40 L13 0 Z" fill="#6b7d5c" stroke="{INK}" stroke-width="1.4"/><circle cy="-52" r="10" fill="#f0cba8"/><ellipse cy="-59" rx="19" ry="4.5" fill="{WOOD}" stroke="{INK}" stroke-width="1.2"/><path d="M-9 -60 Q0 -76 9 -60 Z" fill="{WOOD}" stroke="{INK}" stroke-width="1.2"/><circle cx="4" cy="-52" r="1.5" fill="{INK}"/>'
-    if crook: g += '<path d="M3 -38 L27 -44" stroke="#f0cba8" stroke-width="5" stroke-linecap="round"/>'
-    return g+'</g>'
-
-
-def bale(x, y, w=74, h=48):
-    """A bale of hay with two strings; (x, y) is the lower left corner."""
-    g = f'<rect x="{x}" y="{y-h}" width="{w}" height="{h}" rx="6" fill="{HAY}" stroke="{INK}" stroke-width="1.4"/>'
-    g += ''.join(f'<path d="M{x+w*a:.1f} {y-h*b:.1f} l{9 if k % 2 else -8} {-4 if k % 3 else 5}" stroke="#a88a3a" stroke-width="1.5"/>' for k, (a, b) in enumerate(((.14, .3), (.16, .72), (.46, .2), (.5, .5), (.44, .8), (.84, .26), (.86, .6), (.62, .84))))
-    return g+line(x+w*.28, y-h, x+w*.28, y, '#8a5a3c', 2)+line(x+w*.72, y-h, x+w*.72, y, '#8a5a3c', 2)
-
-
-def frac(x, y, v, size=17, c=INK):
-    """A fraction in the middle of a box, on one line."""
-    return text(x, y, f'{v.numerator}' if v.denominator == 1 else f'{v.numerator}/{v.denominator}', size, c)
+TEXT = {
+    'en': dict(
+        metres='metres', column='column', row='row', line='line', whole='the whole floor: 4', square='the square: 3.754', triangle='the triangle: 3.957',
+        ones='ones: 12', tens='tens: 11', hundreds='hundreds: 2', first='first die', second='second die', seven='total 7',
+        mayor='the floor of the mayor', his='the floor of Oliver', number='number of the line', size='size of the line',
+        road=[('Two endless sums', 'they converge to A and B'), ('Each with each', 'a floor of slabs'), ('Along the slant', 'each line has an end'),
+              ('Neither is absolute', 'the lines may not go to 0'), ('One is absolute', 'the total is A · B')],
+        titles=['A square floor with sides of 2 metres. The strips halve in both directions, and the slabs carry their prices',
+                'A table with 5 rows and 5 columns and slanted lines numbered 0 to 4',
+                'A table with 9 rows and 9 columns. The triangle of the lines 0 to 8 is coloured, and a square of 5 by 5 lies in it',
+                'Left, a table with 2, 8, 3 and 12. Right, a table with 36 totals, and the six sevens are on one slant',
+                'Two rows of bars. One goes to 0, the other stays above 1',
+                'Two endless sums that converge, then each with each, then along the slant. If one of the two converges absolutely, the total is A times B. If neither does, the lines may not go to 0']),
+    'vi': dict(
+        metres='mét', column='cột', row='hàng', line='đường', whole='cả mặt sàn: 4', square='hình vuông: 3,754', triangle='tam giác: 3,957',
+        ones='hàng đơn vị: 12', tens='hàng chục: 11', hundreds='hàng trăm: 2', first='con thứ nhất', second='con thứ hai', seven='tổng 7',
+        mayor='mặt sàn của ông trưởng làng', his='mặt sàn của Oliver', number='đường số', size='độ lớn của đường',
+        road=[('Hai chuỗi hội tụ', 'có tổng A và B'), ('Số nào cũng gặp số nào', 'một mặt sàn lát đá'), ('Theo đường xiên', 'đường nào cũng có điểm cuối'),
+              ('Không có chuỗi nào', 'đường có thể không về 0'), ('Có một chuỗi', 'hội tụ tuyệt đối: tổng A · B')],
+        titles=['Mặt sàn vuông cạnh 2 mét. Các dải hẹp đi một nửa theo cả hai chiều, trên phiến đá có ghi giá',
+                'Bảng 5 hàng 5 cột với các đường xiên đánh số từ 0 đến 4',
+                'Bảng 9 hàng 9 cột. Tam giác gồm các đường 0 đến 8 được tô màu, trong đó có hình vuông 5 nhân 5',
+                'Bên trái, bảng có 2, 8, 3 và 12. Bên phải, bảng 36 tổng, sáu số bảy nằm trên một đường xiên',
+                'Hai hàng cột. Một hàng tiến về 0, hàng kia luôn trên 1',
+                'Hai chuỗi hội tụ, rồi số nào cũng gặp số nào, rồi đi theo đường xiên. Nếu một trong hai chuỗi hội tụ tuyệt đối thì tổng là A nhân B. Nếu không chuỗi nào như thế thì các đường có thể không về 0']),
+}
 
 
-# 1: Saturday noon at the wagon
-W, H, B = 640, 330, 290
-body = [f'<rect width="{W}" height="{H}" fill="{SKY}"/>', f'<path d="M0 190 Q140 140 300 178 T640 146 V{H} H0 Z" fill="{SNOW}"/>', f'<rect y="{B}" width="{W}" height="{H-B}" fill="{STONE}"/>', line(0, B, W, B, INK, 1.8)]
-body += [bale(x, 206) for x in (52, 130, 208)]+[bale(x, 157) for x in (74, 152)]+[bale(113, 108)]
-body += [f'<rect x="36" y="206" width="264" height="32" fill="{WOOD}" stroke="{INK}" stroke-width="1.6"/>', line(300, 226, 344, 250, WOOD, 7)]
-for x in (88, 248):
-    body += [f'<circle cx="{x}" cy="256" r="33" fill="{PAPER}" stroke="{INK}" stroke-width="6"/><circle cx="{x}" cy="256" r="6" fill="{INK}"/>', *[line(x-29*c, 256-29*s, x+29*c, 256+29*s, INK, 2.6) for c, s in ((1, 0), (.5, .866), (-.5, .866))]]
-body += [person('edmund', 372, B+2, 1.05, 1, 26), shepherd(438, B+2, 1.6, -1), person('oliver', 504, B+18, .98, -1, 40), person('alice', 566, B+18, .98, -1, -30), cat(614, B+18, .62, look=-1)]
-save('1-wagon.svg', W, H, body, 'A wagon with six bales of hay stands on the bridge. Edmund and the shepherd stand before it, close to each other. Oliver, Alice and the cat stand on the right')
+def floor(t, num):
+    s = Sheet(700, 430)
+    x0, y0, u = 170, 50, 180
+    at = [0]
+    for i in range(7):
+        at.append(at[-1] + 1 / 2 ** i)
+    s.rect(x0, y0, 2 * u, 2 * u, SAND, INK, 1.8)
+    for i in range(7):
+        for k in range(7):
+            w, h = u / 2 ** k, u / 2 ** i
+            s.rect(x0 + at[k] * u, y0 + at[i] * u, w, h, ('#cfc9bb', SAND)[(i + k) % 2], INK, 1)
+            if i + k <= 3 and max(i, k) <= 2:
+                s.text(x0 + at[k] * u + w / 2, y0 + at[i] * u + h / 2 + 5, NAMES[i + k], size=14 if max(i, k) else 20, bold=True)
+    for i in range(4):
+        s.text(x0 + (at[i] + .5 / 2 ** i) * u, y0 - 12, NAMES[i] if i < 3 else '...', size=15)
+        s.text(x0 - 12, y0 + (at[i] + .5 / 2 ** i) * u + 5, NAMES[i] if i < 3 else '...', at='end', size=15)
+    s.text(x0 + 2 * u + 14, y0 - 12, t['metres'], at='start', size=15)
+    s.text(x0 - 12, y0 + 2 * u + 14, t['metres'], at='end', size=15)
+    return s
 
-# 2: the table with the slanted lines
-W, H, X0, Y0, R = 640, 400, 152, 56, 58
-body = [f'<rect width="{W}" height="{H}" fill="#d9b98c"/>']
-body += [f'<path d="M{X0} {Y0+5.45*R:.0f} V{Y0} H{X0+6.7*R:.0f}" fill="none" stroke="{INK}" stroke-width="2.4"/>']
-body += [line(X0+k*R, Y0, X0+k*R, Y0+(5.45 if k < 6 else 5.2)*R, INK, 1.1) for k in range(1, 7)]+[line(X0, Y0+k*R, X0+6.7*R, Y0+k*R, INK, 1.1) for k in range(1, 6)]
-for n in range(5):                                                            # the evenings, from the left edge to the top edge
-    a, b = (X0+R*.31, Y0+R*(n+.69)), (X0+R*(n+.69), Y0+R*.31)
-    body += [line(*a, *b, LOTS[n], 34, 'opacity=".42"')]
-body += [f'<circle cx="{X0+(i+.5)*R}" cy="{Y0+(i+.5)*R}" r="24" fill="none" stroke="{INK}" stroke-width="2.6"/>' for i in range(5)]
-body += [frac(X0+(j+.5)*R, Y0+(i+.5)*R+6, F(1, 2**(i+j))) for i in range(5) for j in range(6)]
-body += [text(X0+(j+.5)*R, Y0-14, str(j+1), 18) for j in range(6)]+[text(X0-18, Y0+(i+.5)*R+6, str(i+1), 18) for i in range(5)]
-body += [text(X0+6.45*R, Y0+(i+.5)*R+2, '. . .', 18) for i in range(5)]
-body += [person('alice', 60, 388, 1.2, 1, 40), person('oliver', 596, 388, 1.15, -1, 26)]
-save('2-table.svg', W, H, body, 'A large table of boxes, drawn with chalk on wood. In the corner stands 1, and each step to the right or down halves the number. Five slanted stripes in different colours join the boxes with the same number. Rings mark the boxes from the corner downwards: 1, 1/4, 1/16, 1/64, 1/256')
 
-# 3: the hay, evening by evening
-W, H, L, T0, S = 640, 340, 56, 32, 62
-Yy = lambda v: T0+(4-float(v))*S
-body = [line(L, T0-14, L, T0+4*S, INK, 2), line(L, T0+4*S, 626, T0+4*S, INK, 2), line(L, Yy(4), 626, Yy(4), RED, 2, 'stroke-dasharray="7 5"')]+[text(L-14, Yy(v)+6, str(v), 18, RED if v == 4 else INK, 'end') for v in range(5)]
-total, dots = F(0), []
-for n in range(7):
-    x = L+22+n*80
-    for i in range(n+1):
-        v = F(1, 2**n)
-        body += [f'<rect x="{x}" y="{Yy(v*(i+1)):.1f}" width="50" height="{float(v)*S:.1f}" fill="{LOTS[i]}" stroke="{PAPER}" stroke-width="{1 if n < 5 else 0}"/>']
-    total += F(n+1, 2**n)
-    dots.append((x+25, Yy(total)))
-    body += [text(x+25, T0+4*S+26, str(n+1), 18)]
-body += [f'<path d="M{" L".join(f"{x} {y:.1f}" for x, y in dots)}" fill="none" stroke="{INK}" stroke-width="2.2"/>', *[f'<circle cx="{x}" cy="{y:.1f}" r="5.5" fill="{PAPER}" stroke="{INK}" stroke-width="2.4"/>' for x, y in dots]]
-save('3-evenings.svg', W, H, body, 'Seven columns for seven evenings, with the heights 1, 1, 3/4, 1/2, 5/16, 3/16 and 7/64. Column n is made of n equal pieces in n colours. Above them a line with dots climbs from 1 to 3.86 and stays under a dashed line at 4')
+def slants(t, num):
+    s = Sheet(700, 390)
+    x0, y0, w, h = 150, 66, 100, 58
+    for i in range(5):
+        s.text(x0 + (i + .5) * w, y0 - 14, f"{t['column']} {i}", size=15)
+        s.text(x0 - 14, y0 + (i + .5) * h + 5, f"{t['row']} {i}", at='end', size=15)
+        for k in range(5):
+            s.rect(x0 + k * w, y0 + i * h, w, h, SAND if i + k <= 4 else 'none', GREY, 1)
+            s.text(x0 + (k + .5) * w, y0 + (i + .5) * h - 10, NAMES[i + k] if i + k < 7 else f'1/{2 ** (i + k)}', INK if i + k <= 4 else GREY, size=15, bold=i + k <= 4)
+    for n in range(5):
+        a = (x0 + (n + .5) * w + 16, y0 + .5 * h + 6 - 9)
+        b = (x0 + .5 * w - 26, y0 + (n + .5) * h + 6 + 15)
+        if n == 0:
+            a, b = (x0 + .5 * w + 20, y0 + .5 * h + 2), (x0 + .5 * w - 26, y0 + .5 * h + 21)
+        s.arrow(*a, *b, ORANGE if n % 2 == 0 else BLUE, 2.4)
+        s.dot(x0 + (n + .5) * w + 32, a[1], ORANGE if n % 2 == 0 else BLUE, 11)
+        s.text(x0 + (n + .5) * w + 32, a[1] + 5, n, '#ffffff', size=14, bold=True)
+    s.text(x0 + 2.5 * w, y0 + 5 * h + 24, '...', size=20)
+    s.text(x0 + 5 * w + 20, y0 + 2.5 * h, '...', size=20)
+    return s
 
-# 4: the stake and the house
-W, H, B = 640, 340, 296
-body = [f'<rect width="{W}" height="{H}" fill="#43506a"/>', f'<path d="M0 214 Q150 150 320 196 T640 176 V{H} H0 Z" fill="#8492aa"/>', f'<path d="M0 {B-12} Q200 {B-24} 420 {B-6} T640 {B-14} V{H} H0 Z" fill="{SNOW}"/>']
-body += [f'<circle cx="{x}" cy="{y}" r="1.6" fill="{PAPER}"/>' for x, y in ((30, 40), (96, 86), (180, 30), (268, 74), (344, 26), (420, 60), (606, 30))]
-body += [f'<rect x="446" y="150" width="150" height="{B-158}" fill="#a89a86" stroke="{INK}" stroke-width="1.8"/><path d="M430 154 L521 88 L612 154 Z" fill="#6f4a3a" stroke="{INK}" stroke-width="1.8" stroke-linejoin="round"/><path d="M438 146 L521 86 L604 146 l-8 -2 L521 97 L447 144 Z" fill="{SNOW}"/>']
-body += [f'<rect x="464" y="184" width="50" height="44" fill="#f6d77a" stroke="{INK}" stroke-width="1.8"/>', line(489, 184, 489, 228, INK, 1.6), line(464, 206, 514, 206, INK, 1.6), f'<rect x="540" y="206" width="38" height="{B-214}" fill="{WOOD}" stroke="{INK}" stroke-width="1.8"/><circle cx="571" cy="250" r="2.6" fill="{INK}"/>', f'<path d="M462 232 L386 {B-6} H506 L516 232 Z" fill="#f6d77a" opacity=".28"/>']
-body += [f'<path d="M{x} {B-4} q-3 -12 -7 -16 M{x} {B-4} q0 -14 1 -20 M{x} {B-4} q3 -10 8 -14" fill="none" stroke="#6b7d5c" stroke-width="2"/>' for x in (188, 206, 262, 282, 300)]
-body += [f'<rect x="228" y="176" width="16" height="{B-176}" fill="{WOOD}" stroke="{INK}" stroke-width="1.6"/><rect x="186" y="150" width="100" height="42" rx="3" fill="{PAPER}" stroke="{INK}" stroke-width="1.8"/>', text(236, 179, '8192', 26)]
-body += [person('abel', 44, B+20, .95, 1, -30), person('oliver', 128, B+20, .95, 1, 14), person('alice', 338, B+20, .95, -1, 40), f'<path d="M286 232 l26 -8 l7 22 l-26 8 Z" fill="{PAPER}" stroke="{INK}" stroke-width="1.3"/>', cat(398, B+20, .6)]
-save('4-stake.svg', W, H, body, 'Evening in the snow. A stake with the number 8,192 stands in some grass. Alice holds a folded paper beside it, and Oliver and the professor look on. On the right is a small house with light in the window')
 
-# the play on paper: six times six boxes with 64 in the corner
-W, H, R = 620, 200, 31
-body = []
-for n in range(6): body += [line(170+R*.33, 7+R*(n+.67), 170+R*(n+.67), 7+R*.33, LOTS[n], 19, 'opacity=".45"')]
-body += [f'<rect x="{170+j*R}" y="{7+i*R}" width="{R}" height="{R}" fill="none" stroke="{INK}" stroke-width="1"/>' for i in range(6) for j in range(6)]
-body += [frac(170+(j+.5)*R, 7+(i+.5)*R+5, F(64, 2**(i+j)), 14) for i in range(6) for j in range(6) if i+j < 7]
-body += [arrow(372, 60, 424, 60, INK, 2.4), text(440, 50, '64, 64, 48,', 18, INK, 'start'), text(440, 76, '32, 20, 12', 18, INK, 'start'), person('alice', 90, 186, 1.2, 1, 40), cat(584, 188, .6, look=-1), line(24, 190, 150, 190, SOFT, 2), line(540, 191, 610, 191, SOFT, 2)]
-save('play-still.svg', W, H, body, 'Six times six boxes with 64 in the corner. Each step to the right or down halves the number. Slanted stripes join the boxes, and their sums are 64, 64, 48, 32, 20 and 12')
+def squeeze(t, num):
+    s = Sheet(700, 350)
+    x0, y0, w = 60, 44, 28
+    for i in range(10):
+        for k in range(10):
+            inside, small = i + k <= 8, i <= 4 and k <= 4
+            fill = BLUE if small else ORANGE if inside else 'none'
+            s.rect(x0 + k * w, y0 + i * w, w, w, fill, GREY, .8, opacity=.5 if inside else 1)
+    s.rect(x0, y0, 5 * w, 5 * w, 'none', BLUE, 3)
+    s.text(x0 + 10 * w + 14, y0 + 5 * w, '...', size=20)
+    s.text(x0 + 5 * w, y0 + 10 * w + 18, '...', size=20)
+    for y, colour, words in ((110, BLUE, t['square']), (160, ORANGE, t['triangle']), (210, INK, t['whole'])):
+        s.rect(410, y - 15, 20, 20, colour if colour != INK else 'none', colour, 1.6, opacity=.6 if colour != INK else 1)
+        s.text(442, y, words, at='start', size=17, bold=True)
+    for k in (0, 4, 8):
+        s.text(x0 + (k + .5) * w, y0 - 10, k, size=14)
+        s.text(x0 - 10, y0 + (k + .5) * w + 5, k, at='end', size=14)
+    return s
+
+
+def known(t, num):
+    s = Sheet(700, 330)
+    x0, y0, w = 90, 80, 70
+    for k, d in enumerate((1, 4)):
+        s.text(x0 + (k + .5) * w, y0 - 12, d, size=18, bold=True)
+    for i, d in enumerate((2, 3)):
+        s.text(x0 - 16, y0 + (i + .5) * w + 6, d, size=18, bold=True)
+        for k, e in enumerate((1, 4)):
+            colour = (BLUE, ORANGE, BLUE)[i + k]
+            s.rect(x0 + k * w, y0 + i * w, w, w, colour, INK, 1.2, opacity=.3)
+            s.text(x0 + (k + .5) * w, y0 + (i + .5) * w + 6, d * e, size=18, bold=True)
+    s.text(x0 + w, y0 + 2 * w + 34, t['hundreds'], BLUE, size=16, bold=True)
+    s.text(x0 + w, y0 + 2 * w + 58, t['tens'], ORANGE, size=16, bold=True)
+    s.text(x0 + w, y0 + 2 * w + 82, t['ones'], BLUE, size=16, bold=True)
+    s.text(x0 + w, 40, '23 · 14 = 322', size=17, bold=True)
+    x0, y0, w = 390, 70, 36
+    for i in range(6):
+        s.text(x0 + (i + .5) * w, y0 - 10, i + 1, size=14, bold=True)
+        s.text(x0 - 14, y0 + (i + .5) * w + 5, i + 1, size=14, bold=True)
+        for k in range(6):
+            total = i + k + 2
+            s.rect(x0 + k * w, y0 + i * w, w, w, ORANGE if total == 7 else SAND, GREY, 1, opacity=.6 if total == 7 else 1)
+            s.text(x0 + (k + .5) * w, y0 + (i + .5) * w + 5, total, size=14, bold=total == 7)
+    s.text(x0 + 3 * w, 34, t['first'], size=15)
+    s.text(x0 - 34, y0 + 3 * w + 5, t['second'], at='end', size=15)
+    s.text(x0 + 3 * w, y0 + 6 * w + 28, f"{t['seven']}: 6 / 36", ORANGE, size=16, bold=True)
+    return s
+
+
+def bars(t, num):
+    s = Sheet(700, 340)
+    x0, y0, h, w = 80, 270, 80, 44
+    for v in (0, 1, 2):
+        s.line(x0, y0 - v * h, x0 + 590, y0 - v * h, INK if v == 0 else GREY if v == 1 else PALE, 1.5 if v < 2 else 1, '7 5' if v == 1 else None)
+        s.text(x0 - 10, y0 - v * h + 5, v, at='end', size=14)
+    for n in range(13):
+        x = x0 + 10 + n * w
+        for dx, v, colour in ((0, float(LINES[n]), BLUE), (18, abs(BAD[n]), ORANGE)):
+            s.rect(x + dx, y0 - v * h, 16, v * h, colour, colour, opacity=.65)
+        s.text(x + 17, y0 + 20, n, size=14)
+    s.text(x0 + 290, y0 + 46, t['number'], size=15)
+    s.text(20, 28, t['size'], at='start', size=15)
+    s.rect(200, 14, 16, 16, BLUE, BLUE, opacity=.65)
+    s.text(224, 28, t['mayor'], at='start', size=15)
+    s.rect(460, 14, 16, 16, ORANGE, ORANGE, opacity=.65)
+    s.text(484, 28, t['his'], at='start', size=15)
+    return s
+
+
+def tree(s, boxes, links, w=208, h=68, down=118, y=14):
+    """Boxes at (column, row) and arrows between them. A box with several arrows below it is a question, and each arrow is one answer."""
+    at = [(350 + c * 234, y + r * down) for c, r, *_ in boxes]
+    for (x, top), (_, _, title, line, *fill) in zip(at, boxes, strict=True):
+        s.rect(x - w / 2, top, w, h, fill[0] if fill else SAND, INK, r=9, opacity=.18 if fill else 1)
+        s.text(x, top + 29, title, bold=True)
+        s.text(x, top + 51, line, size=14)
+    for a, ends in links:
+        x, top = at[a]
+        for b in ends:
+            bx, below = at[b]
+            if below == top:
+                side = 1 if bx > x else -1
+                s.arrow(x + side * (w / 2 + 3), top + h / 2, bx - side * (w / 2 + 3), top + h / 2, INK, 2)
+                continue
+            s.line(x, top + h + 3, x, top + h + 22, INK, 2)
+            s.line(x, top + h + 22, bx, top + h + 22, INK, 2)
+            s.arrow(bx, top + h + 22, bx, below - 3, INK, 2)
+
+
+def map_(t, num):
+    s = Sheet(700, 214)
+    a, b, c, d, e = t['road']
+    tree(s, [(-1, 0, *a), (0, 0, *b), (1, 0, *c), (0, 1, *d, ORANGE), (1, 1, *e, BLUE)], [(0, [1]), (1, [2]), (2, [3, 4])])
+    return s
+
+
+def draw(lang, t, num):
+    for i, make in enumerate((floor, slants, squeeze, known, bars, map_)):
+        make(t, num).save(f'{i + 1:02d}', lang, t['titles'][i])
+
+
+both(draw, TEXT)
