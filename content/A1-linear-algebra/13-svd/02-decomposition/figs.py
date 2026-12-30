@@ -218,7 +218,7 @@ def room(t, num):
 
 
 def sizes(t, num):
-    s, c = Sheet(700, 330), 30
+    s, c = Sheet(700, 362), 30
 
     def block(x, y, m, grey=lambda i, j: False, colour=BLUE):
         for i, row in enumerate(m):
@@ -239,8 +239,8 @@ def sizes(t, num):
     for x, w in ((172, 'B'), (319, 'U'), (442, 'Σ'), (548, 'Vᵀ')):
         s.text(x if x != 319 else 319, 18, w, bold=True)
     for k, (c, o, w) in enumerate(((GREY, .35, t['nothing']), (BLUE, .1, t['zero']))):
-        s.rect(546, 246 + 30 * k, 18, 18, c, r=3, opacity=o)
-        s.text(572, 260 + 30 * k, w, at='start', size=14)
+        s.rect(200 + 190 * k, 332, 18, 18, c, r=3, opacity=o)
+        s.text(226 + 190 * k, 346, w, at='start', size=14)
     return s
 
 
