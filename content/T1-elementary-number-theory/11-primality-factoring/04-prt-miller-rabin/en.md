@@ -5,9 +5,9 @@ quote: "One! It is one! Now I would like to hear the question, please. I never g
 by: "The number 2047, at the window"
 ---
 
-The strip of paper from the waste basket was so long that Alice carried it out to the stairs of the hill. There she laid it down, one number on each stair. The left machine had printed it while it calculated a power of $2$ for $561$. On the top stair stood $263$, below it $166$, then $67$, then $1$, and on the last stair once more $1$.
+The strip of paper from the waste basket was so long that Alice carried it out to the stairs of the hill. There she laid it down, one number on each stair. The left machine had printed it for the old question, when it still took the whole exponent, on the day when $561$ got its badge. On the top stair stood $263$, below it $166$, then $67$, then $1$, and on the last stair once more $1$.
 
-Each number was the square of the one above, always as a remainder modulo $561$. The guard had only ever read the bottom stair. It said $1$, and with that $561$ had once earned a badge. Oliver wanted to know what anybody could see on the other stairs. They were only on the way there.
+Each number was the square of the one above, always as a remainder modulo $561$. The guard had only ever read the bottom stair. It said $1$, and that had been enough for him. Oliver wanted to know what anybody could see on the other stairs. They were only on the way there.
 
 What does a number give away on the way, if at the end it says the right thing?
 
@@ -15,31 +15,31 @@ What does a number give away on the way, if at the end it says the right thing?
 
 ## Down the stairs
 
-The old question was $2^{560}$. Now $560$ can be cut in half several times: $560$, $280$, $140$, $70$, $35$. The $35$ is odd, so there it stops. We read it backwards. First calculate $2^{35}$, and then square four times.
+The old question was $2^{560}$. Now $560$ can be cut in half several times: $560$, $280$, $140$, $70$, $35$. The $35$ is odd, so there it stops. We read it backwards. First calculate $2^{35}$, and then square four times: each square doubles the exponent, from $35$ to $70$, to $140$, to $280$ and to $560$. That is another order than the one of Alice on the first evening, but the price is the same.
 
 | Exponent | 35 | 70 | 140 | 280 | 560 |
 |---|---:|---:|---:|---:|---:|
 | $561$ says | 263 | 166 | **67** | 1 | 1 |
 
-After the first $1$ nothing more can happen, since $1\cdot1=1$. The interesting stair is the one before it. There stands $67$, and its square is $1$. Is that allowed?
+After the first $1$ nothing more can happen, since $1\cdot1=1$. The interesting stair is the one before it. There stands $67$, and its square is $1$. Can a prime do that?
 
 ## Who has the square 1?
 
-We ask it first at a smaller table. A place $x$ with $x^2\equiv1$ is called a **square root of 1**. In everyday life that sounds dull: the root of $1$ is $1$, and perhaps one remembers $-1$ too. On a table with a prime number $p$ of places it stays like that. $p$ divides $x^2-1=(x-1)(x+1)$, so it divides one of the two parts, and $x$ is $1$ or $-1$.
+We ask it first at a smaller table. A place $x$ with $x^2\equiv1$ is called a **square root of 1**. Among the usual numbers there are only two of them, $1$ and $-1$. On a table with $p$ places, where $p$ is an odd prime, it stays like that. $p$ divides $x^2-1=(x-1)(x+1)$, so it divides one of the two parts, and $x$ is $1$ or $-1$.
 
 But now $15$ places. $4\cdot4=16$ leaves $1$. $11\cdot11=121=8\cdot15+1$ leaves $1$ too. So here $1$ has four roots: $1$, $4$, $11$ and $14$. Where do the two additional ones come from? Look at the parts $3$ and $5$, each with its small table. On each of them a root of $1$ can only stand on $1$ or on $-1$. That makes two choices on the left and two on the right.
 
 ![Figure 2. The four square roots of 1 modulo 15. Each one chooses 1 or −1 on the table with 3 places and on the table with 5 places.](figs/02-en.svg)
 
-If both small tables say $1$, it is the number $1$. If both say $-1$, it is $14$, which is $-1$. The two others are divided in themselves: $4$ is $1$ on the left and $-1$ on the right, and $11$ is the other way round. A prime has only one table, and there nobody can be divided in himself.
+If both small tables say $1$, it is the number $1$. If both say $-1$, it is $14$, which is $-1$. In the two others the small tables do not agree: $4$ is $1$ on the left and $-1$ on the right, and $11$ is the other way round. We call a root like $4$ or $11$, which is neither $1$ nor $-1$, a **false root**. A prime has no false roots.
 
-And such a divided root gives away even more. Because $4$ stands on $1$ at the table with $3$ places, $3$ divides $4-1$. Because it stands on $-1$ at the table with $5$ places, $5$ divides $4+1$. So $\gcd(3,15)=3$ and $\gcd(5,15)=5$ are the parts themselves.
+A false root gives away even more. Because $4$ stands on $1$ at the table with $3$ places, $3$ divides $4-1$. Because it stands on $-1$ at the table with $5$ places, $5$ divides $4+1$. So $\gcd(3,15)=3$ and $\gcd(5,15)=5$ are the parts themselves.
 
 Now back to the stairs. $67$ is neither $1$ nor $560$, and still its square is $1$. So $561$ is not prime. And
 
 $$66\cdot68=4488=8\cdot561$$
 
-$561$ divides the product, but neither of the factors. So it is spread over both. The greatest common divisor is found quickly, by dividing with remainders: $561=8\cdot66+33$, and $33$ divides $66$. So $\gcd(66,561)=33$, and likewise $\gcd(68,561)=17$. And $33\cdot17=561$. The strip in the waste basket did not only know that $561$ is composite. It had two parts of it, printed in ink.
+$561$ divides the product, but neither of the factors. So the prime parts of $561$ are spread over both. The greatest common divisor is found quickly, by dividing with remainders: $561=8\cdot66+33$, and $33$ divides $66$. So $\gcd(66,561)=33$, and likewise $\gcd(68,561)=17$. And $33\cdot17=561$. So the $67$ on the strip shows that $561$ is composite, and with two greatest common divisors it also gives two parts of it.
 
 ![Figure 3. 67 squares to 1, so 561 divides 66 · 68. One part of 561 is in 66 and the other in 68.](figs/03-en.svg)
 
@@ -53,7 +53,7 @@ So a prime has a strict rule for its strip. At the bottom stands $1$, as with Fe
 
 $576$ is the place just before $0$, so it is $-1$. Everything is in order. This is the **Miller-Rabin test**: take the odd part of $n-1$, calculate one power, square until the end, and look at the place before the first $1$. A number passes if the strip begins with $1$ or if $-1$ stands somewhere before the last stair. If not, it is composite.
 
-It costs no more than Fermat's test. The squares had to be calculated anyway, and until now they were thrown away. The second machine is not needed either, and the guard let it have a holiday. It is said that the left one noticed nothing.
+It costs no more than Fermat's test. In this order the squares have to be calculated anyway, and until now they were thrown away. The second machine is not needed either, and the guard gave it a holiday. The left one, they say, noticed nothing.
 
 The strip of the door had only two stairs, for $2{,}021{,}026=2\cdot1{,}010{,}513$, and $1{,}010{,}513$ is odd. On it stood $504{,}366$ and $414{,}493$. No $1$ comes there at all. So the door is composite, but we get no part of it for free. A part drops out only if the strip reaches $1$ by way of a false root.
 
@@ -70,17 +70,17 @@ Oliver said that then one could keep to the base $2$, for with $2$ even $561$ ha
 |     Took up a longer pen.
 |
 | "And three?" he asked. The hall grew still.
-|     It looked from left to right,
-| And thought, and it is thinking still,
-|     For it sat up all night
+|     It looked from left to right.
+| It would have known the two at will,
+|     For it had learned all night
 |
-| To learn by heart the two, the two,
-|     The two, and nothing more.
-| It is not hard to answer who
-|     Has told you that before.
+| One answer for the question two,
+|     One answer, and no more.
+| So ask a number something new,
+|     Not what it heard before.
 :::
 
-$2047$ has a reason to be quick. $2^{11}=2048$, and that is $1$ on its table. The odd part of $2046$ is $1023=93\cdot11$, so its strip begins with $1$ and is spotless. But $2047=23\cdot89$. With the base $3$ the strip is $1565$, $1013$, and that is the end of the shouting. Below $2047$ there is no composite odd number that passes with the base $2$. It is the smallest one, and it has made its career out of that.
+$2047$ has a reason to be quick. $2^{11}=2048=2047+1$, so $2^{11}$ leaves $1$. The odd part of $2046$ is $1023$, and $1023=93\cdot11$. So $2^{1023}$ is $2^{11}$ multiplied by itself $93$ times, and that leaves $1$ too. The strip begins with $1$, and the number passes. But $2047=23\cdot89$. With the base $3$ the strip is $1565$, $1013$, and that is the end of the shouting. $2047$ is the smallest odd composite number that passes with the base $2$.
 
 A composite number that passes with the base $a$ is called a **strong pseudoprime** to the base $a$. So here too the guard must not keep to one base. He draws it by chance when the number stands at the window.
 
@@ -90,23 +90,23 @@ We have now asked $561$ three questions, one after the other, each with all $320
 
 ![Figure 4. Of 320 bases for 561, the first question was fooled by all, the second by 80, the third by 10.](figs/04-en.svg)
 
-Ten remain. They are $1$, $50$, $101$, $103$, $256$ and the same five from the other side: $560$, $511$, $460$, $458$, $305$. And $561$ is a hard case. Here are the numbers of fooled bases for some composite numbers. This time all bases from $1$ to $n-1$ are counted.
+Ten remain. They are $1$, $50$, $101$, $103$, $256$ and the same five with a minus sign: $560$, $511$, $460$, $458$, $305$, for $560$ is $-1$, $511$ is $-50$, and so on. For the old question $561$ was the hardest case that there is, because each of the $320$ bases was fooled. For the new one it is easy. Here are the numbers of fooled bases for some composite numbers. This time all bases from $1$ to $n-1$ are counted.
 
 | $n$ | Fooled bases | Of all $n-1$ | Share |
 |---:|---:|---:|---|
 | 9 | 2 | 8 | exactly a quarter |
-| 15 | 2 | 14 | about a seventh |
-| 49 | 6 | 48 | an eighth |
-| 91 | 18 | 90 | a fifth |
+| 15 | 2 | 14 | exactly a seventh |
+| 49 | 6 | 48 | exactly an eighth |
+| 91 | 18 | 90 | exactly a fifth |
 | 561 | 10 | 560 | less than a fiftieth |
 
 A quarter is the worst case in the table, and it stays the worst. For every odd composite $n$ at most a quarter of the bases from $1$ to $n-1$ are fooled. Michael Rabin and Louis Monier proved this. We do not show the proof here, we take it on trust. The first step would be the pairs that we know from the two machines, and they give one half. The way to a quarter needs a careful count on each small table.
 
-So at least three out of four bases tell the truth. Each random question lets a composite number through with a chance of at most $\frac14$, and with independent questions the chances are multiplied.
+So at least three quarters of the bases tell the truth. Each random question lets a composite number through with a chance of at most $\frac14$, and with independent questions the chances are multiplied.
 
 ![Figure 5. The squares are cut into four parts each time. The orange part is what a composite number can still hope for.](figs/05-en.svg)
 
-After five questions that is at most $\frac1{1024}$, and after ten less than one in a million. The two machines needed twenty questions for that. For numbers that are not too long there is even a fixed list. Somebody has searched all of them by computer: an odd number between $37$ and $3\cdot10^{23}$ that passes with all the primes from $2$ to $37$ as bases is prime. There the test is a proof. Above that border it is a very good reason, and nothing more.
+After five questions that is at most $\frac1{1024}$, and after ten less than one in a million. The two machines needed twenty questions for that. For numbers that are not too long there is even a fixed list: an odd number between $37$ and $3\cdot10^{23}$ that passes with all the primes from $2$ to $37$ as bases is prime. Jonathan Sorenson and Jonathan Webster proved this with the help of computers. They could not try all these numbers one by one, but they could show that only numbers of a special form had to be tried. Up to that border the test is a proof. Above it a doubt remains.
 
 ## The road so far
 
@@ -159,11 +159,11 @@ Why must a prime pass? At the bottom stands $1$ by Fermat. Go up from there. As 
 3. What would happen if one started the strip at $a^{n-1}$ and simply left out the other stairs, because the last line is the only one that counts?
 
 ::: {.answers}
-**Answers.** 1. The $781$, since its square is $1$ and it is neither $1$ nor $1104$. $\gcd(780,1105)=65$ and $\gcd(782,1105)=17$, and $65\cdot17=1105$. 2. Only $1$ and $8$. For a divided root one needs two different small tables, and $9=3\cdot3$ has only the part $3$. Numbers like $9$ are caught in another way: with most bases their strip does not end in $1$. 3. That is Fermat's test again, and $561$ gets through with $320$ bases instead of $10$. The price would be the same.
+**Answers.** 1. The $781$, since its square is $1$ and it is neither $1$ nor $1104$. $\gcd(780,1105)=65$ and $\gcd(782,1105)=17$, and $65\cdot17=1105$. 2. Only $1$ and $8$. For a false root an odd number needs two different small tables, and $9=3\cdot3$ has only the part $3$. Numbers like $9$ are caught in another way: with most bases their strip does not end in $1$. 3. That is Fermat's test again, and $561$ gets through with $320$ bases instead of $10$. The price would be the same.
 :::
 
 ## History notes
 
-**An assumption is thrown out.** In 1975 Gary Miller found a test that gives a certain answer and is quick. But it leaned on a famous guess, the extended Riemann hypothesis, which nobody has proved up to today, in 2026. A little later Michael Rabin changed the test: instead of the guess he took random bases. Now the answer could be wrong with a small, known probability, but no unproved statement was needed any more. So one gave up certainty and got a fact in return. The Miller-Rabin test has its name from both of them, and it reads the strip that the machine printed anyway.
+**An assumption is thrown out.** In 1975 Gary Miller found a test that gives a certain answer and is quick. But it leaned on a famous guess, the extended Riemann hypothesis, which nobody has proved up to today, in 2026. A little later Michael Rabin changed the test: instead of the guess he took random bases. Now the answer could be wrong with a small, known probability, but no unproved statement was needed any more. Miller's test was certain only if the guess is true. Rabin's bound on the error is proved. The Miller-Rabin test has its name from both of them, and it reads the strip that the machine printed anyway.
 
-*Source: M. Agrawal, N. Kayal and N. Saxena, "PRIMES is in P", introduction. M. O. Rabin, "Probabilistic algorithm for testing primality", Journal of Number Theory 12 (1980), 128 to 138.*
+*Source: M. Agrawal, N. Kayal and N. Saxena, "PRIMES is in P", introduction. M. O. Rabin, "Probabilistic algorithm for testing primality", Journal of Number Theory 12 (1980), 128 to 138. J. Sorenson and J. Webster, "Strong pseudoprimes to twelve prime bases", Mathematics of Computation 86 (2017), 985 to 1003.*

@@ -52,6 +52,9 @@ if __name__ == '__main__':
     assert split(577) == (6, 9) and ROW577 == [(9, 512), (18, 186), (36, 553), (72, 576), (144, 1), (288, 1), (576, 1)]
     assert strip(2, DOOR) == [(1010513, 504366), (2021026, 414493)]
     assert ROOTS15 == {1: (1, 1), 4: (1, 4), 11: (2, 1), 14: (2, 4)} and gcd(3, 15) == 3 and gcd(5, 15) == 5 and 4 * 4 == 16 and 11 * 11 == 121 == 8 * 15 + 1
+    assert [561 - a for a in LIARS561[:5]] == [560, 511, 460, 458, 305] and 5 * 10 < 560
+    assert len(bin(560)) - 3 + bin(560).count('1') - 1 == 11 == len(bin(35)) - 3 + bin(35).count('1') - 1 + 4   # the two orders have one price
+    assert 14 == 2 * 7 and 48 == 6 * 8 and 90 == 18 * 5
     assert 2047 == 23 * 89 and ROW2047 == [(1023, 1), (2046, 1)] and 2**11 == 2048 and 1023 == 93 * 11 and OTHER2047 == [(1023, 1565), (2046, 1013)]
     assert min(n for n in range(9, 3000, 2) if not prime(n) and passes(2, n)) == 2047
     assert LIARS561 == [1, 50, 101, 103, 256, 305, 458, 460, 511, 560] and strip(50, 561)[0] == (35, 560)

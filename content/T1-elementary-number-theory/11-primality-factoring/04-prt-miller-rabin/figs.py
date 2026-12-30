@@ -8,10 +8,10 @@ from sums import LIARS561, ROOTS15, ROW561
 TEXT = {
     'en': dict(
         exp='exponent', before='before the first 1', left='table with 3 places', right='table with 5 places', m='−1',
-        divided='divided', whole='of one mind', divides='561 divides 66 · 68 = 8 · 561', part='common part', times='33 · 17 = 561',
+        divided='false root', whole='both agree', divides='66 · 68 = 8 · 561', part='shared with 561', times='33 · 17 = 561',
         q=['Fermat: the end only', 'two machines', 'the whole strip'], fooled='fooled bases, out of 320', step=['1 question', '2 questions', '3 questions'],
         road=[('The strip', 'squares on the stairs'), ('Roots of 1', 'a prime has only ±1'), ('A false root', 'and a part for free'),
-              ('Miller-Rabin', 'look before the first 1'), ('Draw the base', '2047 knows the two'), ('Three of four', 'tell the truth at least')],
+              ('Miller-Rabin', 'look before the first 1'), ('Draw the base', '2047 knows the two'), ('Three quarters', 'or more tell the truth')],
         titles=['Five stairs with 263, 166, 67, 1 and 1 for the exponents 35, 70, 140, 280 and 560. Alice stands at the top',
                 'A square of four fields: 1, 4, 11 and 14, sorted by the places 1 or −1 on the table with 3 and on the table with 5',
                 '66 is 2 times 33 and 68 is 4 times 17. The parts 33 and 17 are orange, and together they give 561',
@@ -19,10 +19,10 @@ TEXT = {
                 'Six steps: the strip, roots of 1, a false root, Miller-Rabin, draw the base, three of four']),
     'vi': dict(
         exp='số mũ', before='ngay trước số 1 đầu tiên', left='bàn 3 chỗ', right='bàn 5 chỗ', m='−1',
-        divided='bất nhất', whole='nhất trí', divides='561 chia hết 66 · 68 = 8 · 561', part='phần chung', times='33 · 17 = 561',
+        divided='căn giả', whole='hai bàn giống nhau', divides='66 · 68 = 8 · 561', part='ước chung với 561', times='33 · 17 = 561',
         q=['Fermat: chỉ xem bậc cuối', 'hai chiếc máy', 'cả dải giấy'], fooled='cơ số bị lừa, trong 320', step=['1 câu hỏi', '2 câu hỏi', '3 câu hỏi'],
-        road=[('Dải giấy', 'bình phương trên thềm'), ('Căn của 1', 'nguyên tố: chỉ có ±1'), ('Một căn giả', 'và một phần biếu không'),
-              ('Miller-Rabin', 'xem trước số 1 đầu tiên'), ('Bốc thăm cơ số', '2047 thuộc cơ số 2'), ('Ba trên bốn', 'ít nhất thế nói thật')],
+        road=[('Dải giấy', 'bình phương trên thềm'), ('Căn của 1', 'nguyên tố: chỉ có ±1'), ('Một căn giả', 'và một ước biếu không'),
+              ('Miller-Rabin', 'xem trước số 1 đầu tiên'), ('Bốc thăm cơ số', '2047 học tủ số 2'), ('Ba phần tư', 'hoặc hơn nói thật')],
         titles=['Năm bậc thềm ghi 263, 166, 67, 1 và 1 cho các số mũ 35, 70, 140, 280 và 560. Alice đứng ở bậc trên cùng',
                 'Hình vuông bốn ô: 1, 4, 11 và 14, xếp theo chỗ 1 hay −1 ở bàn 3 chỗ và ở bàn 5 chỗ',
                 '66 là 2 nhân 33 và 68 là 4 nhân 17. Hai phần 33 và 17 màu cam, nhân lại được 561',
@@ -46,7 +46,7 @@ def stairs(t, num):
     s.rect(20, 116, 90, 224, '#dfe8d6', '#8fa77f')
     s.add(kit.person('alice', 66, 116, 1.0))
     s.text(112, 360, t['exp'], at='start', size=15)
-    s.arrow(476, 86, 412, 158, GREY, 1.6, head=9)
+    s.arrow(454, 84, 388, 168, GREY, 1.6, head=9)
     s.text(450, 76, t['before'], at='start', size=15)
     s.add(kit.person('oliver', 664, 340, 1.0, look=-1))
     return s
