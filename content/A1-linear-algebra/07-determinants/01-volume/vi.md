@@ -3,7 +3,7 @@ title: Mảnh đất biến thành hình bình hành
 form: 2
 ---
 
-Bác đo đất có mười một cây thước, và cây nào bác cũng từng giận. Bác sống ngoài thị trấn, trong căn nhà nhỏ có lúa mì vây ba mặt. Bản đồ treo kín tường, có tấm cũ đến mức vài con sông trên đó nay đã chảy lối khác. Bác không giữ bí mật gì, cũng chẳng nhận mình là người học rộng. Bác chỉ có một nghề: người ta hỏi ruộng nhà mình rộng bao nhiêu, bác đo rồi trả lời.
+Bác đo đất có mười một cây thước, và bác từng giận nhau với cả mười một cây. Bác sống ngoài thị trấn, trong căn nhà nhỏ có lúa mì vây ba mặt. Bản đồ treo kín tường, có tấm cũ đến mức vài con sông trên đó nay đã chảy lối khác. Bác chẳng giấu nghề, cũng chẳng khoe chữ. Bác chỉ có một nghề: người ta hỏi ruộng nhà mình rộng bao nhiêu, bác đo rồi trả lời.
 
 Hôm cô bé Alice và cậu bạn Oliver đến chơi, trên bàn bác có hai tấm bản đồ, cùng vẽ một mảnh vườn, chính là vườn nhà bác. Ở tấm thứ nhất, mảnh vườn là hình vuông. Ở tấm thứ hai, mảnh vườn vừa đi qua một cánh cổng của giáo sư Abel và nghiêng hẳn đi, như người ghé tai nghe trộm sau cửa. Hồi còn vuông, vườn gieo vừa hết một bao hạt cỏ.
 
@@ -26,7 +26,7 @@ $$A=\begin{pmatrix}3&1\\1&2\end{pmatrix}$$
 | Đầu cạnh thứ hai | (0, 1) | (1, 2) |
 | Góc đối diện | (1, 1) | (4, 3) |
 
-Điều bác đo đất muốn biết đã có tên. Qua cổng, diện tích gấp lên bao nhiêu lần thì số lần ấy là độ lớn của **định thức**, viết là $\det A$. Việc của chúng ta là đi tìm số đó.
+Điều bác đo đất muốn biết đã có tên. Độ lớn của **định thức**, viết là $\det A$, cho biết qua cổng thì diện tích gấp lên mấy lần. Việc của chúng ta là đi tìm số đó.
 
 Oliver đo hai cạnh, được khoảng $3{,}16$ và $2{,}24$ đơn vị. Diện tích hình chữ nhật bằng cạnh này nhân cạnh kia, nên cậu nhân luôn, ra $7{,}07$, rồi ra cửa hàng vác về bảy bao hạt. Gieo kín vườn từ bờ này sang bờ kia, vẫn còn thừa hai bao. Oliver ngồi lên hai bao ấy mà nghĩ.
 
@@ -72,7 +72,7 @@ Giờ đến mảnh vườn nghiêng. Bác đo đất vẽ một khung chữ nh�
 
 Vậy mảnh vườn rộng $12-7=5$ ô vuông. Bác đo đất cần đúng năm bao hạt.
 
-Chẳng ai muốn gặp cánh cổng nào cũng lôi kéo ra cắt giấy, nên ta làm lại một lần bằng chữ. Gọi hai cạnh là $(a,c)$ và $(b,d)$. Khung có diện tích $(a+b)(c+d)$. Hai tam giác lớn lấy đi $ac$, hai tam giác kia lấy đi $bd$, hai góc khung lấy đi $2bc$. Phần còn lại là
+Chẳng ai muốn cứ gặp một cánh cổng lại lấy kéo ra cắt giấy, nên ta làm lại một lần bằng chữ. Gọi hai cạnh là $(a,c)$ và $(b,d)$. Khung có diện tích $(a+b)(c+d)=ac+ad+bc+bd$. Hai tam giác lớn cộng lại lấy đi $ac$, hai tam giác kia lấy đi $bd$, hai góc khung lấy đi $2bc$. Thế là hết $ac$ và $bd$, chỉ còn $ad+bc-2bc$:
 
 $$\det\begin{pmatrix}a&b\\c&d\end{pmatrix}=ad-bc.$$
 
@@ -90,13 +90,13 @@ Cánh cổng tiếp theo là một tấm gương. Tấm gương đổi trái th�
 
 $$B=\begin{pmatrix}-1&0\\0&1\end{pmatrix},\qquad \det B=(-1)\times1-0\times0=-1$$
 
-Một mảnh vườn chưa được đến không ô vuông! Oliver nhấc cả tấm bản đồ lên tìm. Nhưng mảnh vườn vẫn nằm đó, rộng y như trước. Diện tích chỉ là độ lớn của con số: $|\det B|=1$. Dấu trừ kể một chuyện khác.
+Vườn gì mà rộng âm một ô! Oliver nhấc cả tấm bản đồ lên tìm. Nhưng mảnh vườn vẫn nằm đó, rộng y như trước. Diện tích chỉ là độ lớn của con số: $|\det B|=1$. Dấu trừ kể một chuyện khác.
 
-Hãy đứng ở gốc tọa độ, nhìn dọc cạnh thứ nhất, rồi quay theo đường ngắn hơn cho đến khi nhìn dọc cạnh thứ hai. Nếu phải quay sang trái, định thức dương. Nếu phải quay sang phải, định thức âm. Điều đó gọi là **hướng** của mảnh đất. Áp tấm bản đồ lên cửa kính rồi nhìn từ mặt sau, ta thấy hướng đã đổi: con đường nào cũng dài như cũ, nhưng chỗ rẽ trái nào cũng thành rẽ phải.
+Hãy đứng ở gốc tọa độ, nhìn dọc cạnh thứ nhất, rồi quay theo đường ngắn hơn cho đến khi nhìn dọc cạnh thứ hai. Nếu phải quay sang trái, định thức dương. Nếu phải quay sang phải, định thức âm. Điều đó gọi là **chiều quay** của mảnh đất. Áp tấm bản đồ lên cửa kính rồi nhìn từ mặt sau, ta thấy chiều quay đã đổi: con đường nào cũng dài như cũ, nhưng chỗ rẽ trái nào cũng thành rẽ phải.
 
 ![Hình 5. Cạnh thứ nhất nằm yên, cạnh thứ hai quay. Diện tích giảm về 0 khi khung bẹp xuống, sau đó định thức mang dấu âm.](figs/05-vi.svg)
 
-Cái khung cho thấy vì sao phải có dấu trừ. Ta quay thanh gỗ thứ hai sang trái, xa dần. Diện tích tăng cho đến khi khung đứng thẳng, rồi giảm về $0$, lúc khung bẹp xuống. Quay tiếp thì khung lại mở ra, nhưng ở phía bên kia. Một con số giảm đều đều đến $0$ rồi vẫn giảm nữa thì phải thành số âm.
+Cái khung cho thấy vì sao phải có dấu trừ. Ta quay thanh gỗ thứ hai sang trái, xa dần. Diện tích tăng cho đến khi khung đứng thẳng, rồi giảm về $0$, lúc khung bẹp xuống. Quay tiếp thì khung lại mở ra, nhưng ở phía bên kia. Diện tích đi theo độ cao của thanh gỗ thứ hai so với đường thẳng chứa thanh thứ nhất. Khi thanh gỗ sang phía bên kia đường thẳng ấy, độ cao thành độ sâu, và độ sâu thì ta ghi bằng số âm.
 
 ## Mảnh vườn không có bên trong
 
@@ -106,18 +106,18 @@ Cánh cổng thứ ba có hai cột $(1,2)$ và $(2,4)$. Cột sau gấp đôi c
 
 $$\det\begin{pmatrix}1&2\\2&4\end{pmatrix}=1\times4-2\times2=0$$
 
-Oliver hỏi cánh cổng nào biến đoạn thẳng ấy trở lại thành hình vuông. Không có cánh cổng nào như thế. Hai điểm $(2,0)$ và $(0,1)$ cùng rơi vào $(2,4)$. Người đứng ở $(2,4)$ không thể biết mình đã từ đâu tới, nên cũng không biết đường mà về. Cánh cổng có định thức bằng $0$ thì không đảo ngược được.
+Oliver hỏi cánh cổng nào biến đoạn thẳng ấy trở lại thành hình vuông. Không có cánh cổng nào như thế. Điểm $(2,0)$ cách gốc hai bước dọc cạnh thứ nhất, nên rơi vào $2\,(1,2)=(2,4)$. Điểm $(0,1)$ là đầu cạnh thứ hai, và cũng rơi vào $(2,4)$. Người đứng ở $(2,4)$ không thể biết mình đã từ đâu tới, nên cũng không biết đường mà về. Cánh cổng có định thức bằng $0$ thì không đảo ngược được.
 
 | Định thức | Cánh cổng làm gì với mảnh đất |
 |---:|---|
-| 5 | Diện tích gấp 5, giữ nguyên hướng |
-| 0,5 | Diện tích còn một nửa, giữ nguyên hướng |
-| 1 | Giữ nguyên diện tích và hướng, nhưng hình dạng có thể khác |
-| −1 | Giữ nguyên diện tích, đổi hướng |
-| −3 | Diện tích gấp 3, đổi hướng |
+| 5 | Diện tích gấp 5, giữ nguyên chiều quay |
+| 0,5 | Diện tích còn một nửa, giữ nguyên chiều quay |
+| 1 | Giữ nguyên diện tích và chiều quay, nhưng hình dạng có thể khác |
+| −1 | Giữ nguyên diện tích, đổi chiều quay |
+| −3 | Diện tích gấp 3, đổi chiều quay |
 | 0 | Không còn diện tích, và không có đường về |
 
-## Ruộng méo và nhà kho xiêu
+## Ruộng méo và nhà kho nghiêng
 
 Ruộng thật ít khi là hình bình hành. Nhưng tam giác là nửa hình bình hành, mà ruộng nào có bờ thẳng thì cũng cắt được thành tam giác. Bác đo đất có một thửa với bốn góc $(0,0)$, $(4,1)$, $(5,4)$ và $(1,5)$.
 
@@ -131,9 +131,9 @@ Ruộng thật ít khi là hình bình hành. Nhưng tam giác là nửa hình b
 
 Bác đọc tọa độ bốn góc trên bản đồ, nhân, trừ, chia đôi, thế là có diện tích. Mười một cây thước vẫn nằm nguyên trong ngăn kéo.
 
-Trong không gian cũng vậy. Ba mũi tên dựng nên một cái hộp xiêu. Xếp ba mũi tên thành ba cột của một ma trận, định thức của ma trận ấy là thể tích cái hộp, cũng kèm theo dấu. Dấu bây giờ phân biệt găng tay trái với găng tay phải. Nhà kho của bác đo đất có nền rộng $4$ ô vuông và cao $1{,}5$, nên thể tích là $6$, xiêu đến đâu cũng thế. Lên bốn chiều thì không ai vẽ nổi cái hộp, nhưng định thức vẫn là thể tích của hộp.
+Trong không gian cũng vậy. Ba mũi tên dựng nên một cái hộp nghiêng. Xếp ba mũi tên thành ba cột của một ma trận, định thức của ma trận ấy là thể tích cái hộp, cũng kèm theo dấu. Dấu bây giờ cho biết ba mũi tên, theo đúng thứ tự, xòe ra như ngón cái, ngón trỏ, ngón giữa của bàn tay phải hay của bàn tay trái. Nhà kho của bác đo đất có nền rộng $4$ ô vuông và cao $1{,}5$, nên thể tích là $6$. Kho có nghiêng, nhưng mái chỉ trượt ngang mà vẫn cao như cũ. Cái khung gỗ thì khác: khung càng nghiêng càng thấp. Lên bốn chiều thì không ai vẽ nổi cái hộp, nhưng định thức vẫn là thể tích của hộp.
 
-![Hình 8. Nhà kho xiêu, nhưng thể tích vẫn bằng diện tích nền nhân chiều cao.](figs/08-vi.svg)
+![Hình 8. Nhà kho nghiêng, nhưng thể tích vẫn bằng diện tích nền nhân chiều cao.](figs/08-vi.svg)
 
 ## Con đường đã đi
 
@@ -145,13 +145,13 @@ Bác đo đất mang hai bao hạt trả lại cửa hàng. Trên tường phòn
 **Hai bờ chung một góc**
 
 | Hai bờ một góc đi ra,
-| Viết thành hai cột, đó là ruộng ta.
+| Viết thành hai cột, đó là vườn ta.
 | Nhân xuôi, nhân ngược, tính qua,
 | Lấy xuôi trừ ngược, ấy là số đo.
-| Âm thì ruộng lật, đừng lo,
-| Bề to vẫn thế, chỉ do đổi chiều.
-| Bằng không mới thật tiêu điều:
-| Hai bờ chung lối, đất nhiều cũng không.
+| Âm thì vườn lật, đừng lo,
+| Rộng y như cũ, chỉ do đổi chiều.
+| Số 0 mới thật tiêu điều:
+| Hai bờ trùng lối, còn nhiêu đất trồng?
 :::
 
 Còn một điều làm bác băn khoăn. Mảnh vườn thì bác cắt ra từ khung giấy được, nhưng trong không gian chẳng ai cắt giấy kiểu ấy, nói gì đến bốn chiều. Hẳn phải có vài điều luật mà cách đo ruộng đất nào ngay thẳng cũng tuân theo, bất kể có bao nhiêu cạnh. Ít nhất cần mấy điều? Bác đã sơn ba điều lên tấm bảng ngoài sân. Truyện sau bắt đầu từ tấm bảng ấy.
@@ -166,7 +166,7 @@ Còn một điều làm bác băn khoăn. Mảnh vườn thì bác cắt ra từ
 >
 > **Thể tích.** Nếu ma trận $A$ cỡ $3\times3$ có các cột $\mathbf u,\mathbf v,\mathbf w$ thì $\det A=\mathbf u\cdot(\mathbf v\times\mathbf w)$, và hình hộp có ba cạnh ấy có thể tích $|\det A|$.
 
-Hai vạch trong $|ad-bc|$ là giá trị tuyệt đối: chỉ lấy độ lớn, bỏ dấu. Chữ đậm là mũi tên, tức là vector. Ở dòng cuối, $\mathbf v\times\mathbf w$ là tích có hướng: một mũi tên vuông góc với mặt đáy của hình hộp, dài đúng bằng diện tích mặt đáy. Dấu chấm là tích vô hướng, ở đây nhân diện tích ấy với chiều cao.
+Hai vạch trong $|ad-bc|$ là giá trị tuyệt đối: chỉ lấy độ lớn, bỏ dấu. Chữ đậm là mũi tên, tức là vector. Ở dòng cuối, $\mathbf v\times\mathbf w$ là tích có hướng của truyện 1.6: một mũi tên vuông góc với mặt đáy của hình hộp, dài đúng bằng diện tích mặt đáy. Dấu chấm là tích vô hướng của truyện 1.4, ở đây nhân diện tích ấy với chiều cao.
 
 ## Sổ tay của Alice
 

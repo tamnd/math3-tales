@@ -5,21 +5,21 @@ from sums import FIVES, THREE, A, B, cofactors, tops, turned
 GRASS, RED, STONE = '#7fa65a', '#c0503a', '#a7a7b3'
 A1, A2 = [r[0] for r in A], [r[1] for r in A]
 TEXT = {
-    'en': dict(hands='hands', secret=['Secret method,', 'see the appendix'], red='a red stone: x', grey='a grey stone: y', rs='red step (2, 1)', gs='grey step (1, 3)', b='b = (7, 11)', field='number', rail='the rail', first='as on the slip', two='b instead of red', three='b instead of grey',
+    'en': dict(hands='hands', secret=['Secret method,', 'see the appendix'], red='a red stone: x', grey='a grey stone: y', rs='one red step (2, 1)', gs='one grey step (1, 3)', b='b = (7, 11)', right='the first row, in hands', upward='the second row, in hands', field='number', rail='the rail', first='as on the slip', two='b instead of red', three='b instead of grey',
                push='push', one='one point: (2, 3)', all='the same line twice', none='no point', rowa='first row', rowb='second row', cof='cofactors', turn='turn', adj='turned table', slip='the slip', by='divide by 7', len='lengths',
                rule="Cramer's rule: 101 times", elim='Elimination: once', steps='670,000 steps',
                road=[('Columns', 'as sides of a field'), ('First field', 'not 0? go on'), ('Exchange', 'b for one column'), ('Divide', 'new field by first'), ('Next stone', 'or use elimination')],
                titles=['A slip of paper with two rows: two red stones and a grey one are 7 hands, a red stone and three grey ones are 11 hands',
-                       'A path of two steps (2, 1) and three steps (1, 3) from the origin to the point (7, 11)', 'Three parallelograms with the numbers 5, 10 and 15',
+                       'A plane with one red step (2, 1), one grey step (1, 3) and the point (7, 11) that is to be reached', 'Three parallelograms with the numbers 5, 10 and 15',
                        'The side b slides along a line parallel to the second side until it lies along the first side. The area stays 10', 'Three pairs of lines: they meet in (2, 3), they are the same, they are parallel',
                        'The table of cofactors is turned, multiplied by (5, 5, 2) and divided by 7. The result is (1, 2, 1)', 'A block of 101 small squares and one single square', 'Five steps: columns, first field, exchange, divide, next stone']),
-    'vi': dict(hands='gang', secret=['Phương pháp bí mật,', 'xem phụ lục'], red='viên đá đỏ: x', grey='viên đá xám: y', rs='bước đỏ (2; 1)', gs='bước xám (1; 3)', b='b = (7; 11)', field='con số', rail='đường ray', first='như trên giấy', two='b thay cho đỏ', three='b thay cho xám',
-               push='đẩy', one='một điểm: (2; 3)', all='hai đường trùng nhau', none='không gặp nhau', rowa='hàng thứ nhất', rowb='hàng thứ hai', cof='phần bù đại số', turn='chuyển vị', adj='đã chuyển vị', slip='mảnh giấy', by='chia cho 7', len='chiều dài',
+    'vi': dict(hands='gang', secret=['Phương pháp bí mật,', 'xem phụ lục'], red='viên đá đỏ: x', grey='viên đá xám: y', rs='một bước đỏ (2, 1)', gs='một bước xám (1, 3)', b='b = (7, 11)', right='hàng thứ nhất, bằng gang', upward='hàng thứ hai, bằng gang', field='con số', rail='đường ray', first='như trên giấy', two='b thay cho đỏ', three='b thay cho xám',
+               push='đẩy', one='một điểm: (2, 3)', all='hai đường trùng nhau', none='không gặp nhau', rowa='hàng thứ nhất', rowb='hàng thứ hai', cof='phần bù đại số', turn='chuyển vị', adj='đã chuyển vị', slip='mảnh giấy', by='chia cho 7', len='chiều dài',
                rule='Quy tắc Cramer: 101 lần', elim='Phép khử: một lần', steps='670\u00a0000 phép tính',
-               road=[('Các cột', 'làm cạnh mảnh đất'), ('Mảnh thứ nhất', 'khác 0 thì đi tiếp'), ('Thay chỗ', 'b vào một cột'), ('Chia', 'mảnh mới cho mảnh đầu'), ('Viên tiếp theo', 'hoặc dùng phép khử')],
+               road=[('Các cột', 'làm cạnh mảnh đất'), ('Mảnh thứ nhất', 'khác 0 thì đi tiếp'), ('Thay chỗ', 'đặt b vào chỗ một cột'), ('Chia', 'mảnh mới chia mảnh đầu'), ('Viên tiếp theo', 'hoặc dùng phép khử')],
                titles=['Mảnh giấy có hai hàng đá: hai đỏ một xám dài 7 gang, một đỏ ba xám dài 11 gang',
-                       'Đường đi gồm hai bước (2; 1) và ba bước (1; 3) từ gốc tọa độ đến điểm (7; 11)', 'Ba hình bình hành có các con số 5, 10 và 15',
-                       'Cạnh b trượt trên đường thẳng song song với cạnh thứ hai cho đến khi nằm dọc theo cạnh thứ nhất. Diện tích vẫn là 10', 'Ba cặp đường thẳng: cắt nhau tại (2; 3), trùng nhau, song song',
+                       'Mặt phẳng có một bước đỏ (2, 1), một bước xám (1, 3) và điểm (7, 11) cần đi tới', 'Ba hình bình hành có các con số 5, 10 và 15',
+                       'Cạnh b trượt trên đường thẳng song song với cạnh thứ hai cho đến khi nằm dọc theo cạnh thứ nhất. Diện tích vẫn là 10', 'Ba cặp đường thẳng: cắt nhau tại (2, 3), trùng nhau, song song',
                        'Bảng phần bù đại số được chuyển vị, nhân với (5, 5, 2) rồi chia cho 7. Kết quả là (1, 2, 1)', 'Một khối 101 ô vuông nhỏ và một ô vuông đứng riêng', 'Năm bước: các cột, mảnh thứ nhất, thay chỗ, chia, viên tiếp theo']),
 }
 
@@ -60,18 +60,17 @@ def slip(t, num):
 def steps(t, num):
     s = Sheet(700, 380)
     at = s.plane(70, 345, 27, (0, 9), (0, 12), num=num)
-    x, y = 0, 0
-    for (dx, dy), n, colour in ((A1, 2, RED), (A2, 3, '#7d7d8c')):
-        for _ in range(n):
-            s.arrow(*at(x, y), *at(x + dx, y + dy), colour, 4, head=11)
-            x, y = x + dx, y + dy
+    for (dx, dy), colour in ((A1, RED), (A2, '#7d7d8c')):
+        s.arrow(*at(0, 0), *at(dx, dy), colour, 5, head=12)
     s.arrow(*at(0, 0), *at(*B), BLUE, 3, dash='7 5', head=12)
     s.dot(*at(*B), INK, 5)
     s.text(at(*B)[0] + 12, at(*B)[1] + 4, t['b'], BLUE, at='start', bold=True)
     for i, (colour, word) in enumerate(((RED, t['rs']), ('#7d7d8c', t['gs']), (BLUE, 'b'))):
         s.rect(410, 120 + 32 * i, 18, 5, colour)
         s.text(440, 127 + 32 * i, word, at='start', size=17)
-    s.text(410, 240, 'x · (2, 1) + y · (1, 3) = (7, 11)' if num(2.5) == '2.5' else 'x · (2; 1) + y · (1; 3) = (7; 11)', at='start', bold=True, size=17)
+    s.text(330, 340, t['right'] + ' →', at='start', size=15, colour=GREY)
+    s.text(86, 18, '↑ ' + t['upward'], at='start', size=15, colour=GREY)
+    s.text(410, 240, 'x · (2, 1) + y · (1, 3) = (7, 11)', at='start', bold=True, size=17)
     return s
 
 

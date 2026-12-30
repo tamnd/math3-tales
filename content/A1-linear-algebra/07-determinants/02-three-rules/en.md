@@ -45,13 +45,13 @@ There is a second trap of the same kind. If we add two matrices, we change both 
 
 The surveyor kept the visiting cards of all the people he had ever settled a quarrel for. They stood on his desk in one tall pile, and Euclid slept on it, since it was the warmest place in the office. The surveyor laid a ruler against the pile and pushed slowly. The cards slid over one another, the pile leaned out to the east, and the cat went with it and did not wake.
 
-![Figure 4. A pile of cards before and after a push. The front of the pile has the same width and the same height, so it has the same area.](figs/04-en.svg)
+![Figure 4. A pile of cards before and after a push. The lower side u stays, and v becomes v + ku. The front has the same width and the same height, so it has the same area.](figs/04-en.svg)
 
 No card had become wider or thicker, and none had been added. So the front of the pile has the same area as before. In the language of the board, the push adds some copies of the lower side $\mathbf u$ to the side $\mathbf v$, and the first two laws tell us what happens:
 
 $$\det(\mathbf u,\mathbf v+k\mathbf u)=\det(\mathbf u,\mathbf v)+k\det(\mathbf u,\mathbf u)=\det(\mathbf u,\mathbf v)$$
 
-The last piece is a field between a hedge and the same hedge, and it is worth nothing. Push the garden's second side from $(1,2)$ to $(4,3)$, which is $(1,2)+(3,1)$, and the number is $3\times3-4\times1=5$, as it was. The push must go along the other side, neither up nor down. A push that lifts the cards changes the height, and then the area changes too.
+The last piece has two equal sides, so its number is $0$. Push the garden's second side from $(1,2)$ to $(4,3)$, which is $(1,2)+(3,1)$, and the number is $3\times3-4\times1=5$, as it was. The push must go along the other side. For the cards that side is the desk, and for the garden it is the arrow $(3,1)$. A push in any other direction changes the height above that side, and then the area changes too.
 
 ::: {.verse}
 **The Cat on the Cards**
@@ -76,9 +76,9 @@ The last piece is a field between a hedge and the same hedge, and it is worth no
 
 The board does not say what happens when $\mathbf u$ and $\mathbf v$ change places. Alice asked whether somebody had forgotten a fourth law. The surveyor handed her the pencil instead.
 
-Take a field whose two sides are both $\mathbf u+\mathbf v$. By the second law its number is $0$. By the first law we may break each side into its two arrows, and the one field becomes four.
+Take a field whose two sides are both $\mathbf u+\mathbf v$. It is as flat as a line, and by the second law its number is $0$. By the first law we may break each side into its two arrows, and the one field becomes four.
 
-![Figure 5. The field with two equal sides, broken into four. All four together make 0, and two of them are 0 already.](figs/05-en.svg)
+![Figure 5. The flat field with two equal sides, broken into four. All four together make 0, and two of them are 0 already.](figs/05-en.svg)
 
 Two of the four have equal sides and are $0$. So the other two must cancel each other:
 
@@ -110,14 +110,14 @@ The same is true for three sides or for thirty: the laws leave room for one numb
 
 Now the first quarrel took four minutes.
 
-| Who | Number for the field | Which law it breaks |
+| Who | Number for the field | A law that it breaks |
 |---|---:|---|
-| The baker, by the fence | 10.8 | The first. With one side doubled he counts 17.1 and not 21.6 |
-| The tailor, side times side | 7.07 | The second. Between a hedge and the same hedge he finds 10 squares |
+| The baker, by the fence | 10.8 | The first. If the longer side is doubled, he counts 17.1 and not twice 10.8 |
+| The tailor, side times side | 7.07 | The second. For the equal sides (3, 1) and (3, 1) he gets 10, since each is √10 long |
 | The miller, in cows | 2.5 | The third. One square is half a cow |
 | The board | 5 | None |
 
-The miller was nearly right. A number that obeys the first two laws is the determinant times a fixed factor, so he only had to multiply his cows by two. The baker and the tailor had measured something, and measured it well, but it was not land. This is what the board is good for. If a new method comes to town, nobody has to try it on every field. It is enough to ask whether it keeps the three laws.
+The miller was nearly right. The third law came in only at the end of our sum, when we wrote $1$ for the unit square. Whoever keeps the first two laws gets $5$ times his own number for that square. For the miller this is $5\times\tfrac12$, so he only had to multiply his cows by two. The baker and the tailor had measured something, and measured it well, but it was not land. This is what the board is good for. If a new method comes to town, nobody has to try it on every field. It is enough to ask whether it keeps the three laws.
 
 ## The road so far
 
@@ -157,7 +157,7 @@ Only one paper was left on the table. A grain store had been built by a man who 
 >
 > **What does not follow.** $\det(cA)=c^n\det A$, and $\det(A+B)$ is in general not $\det A+\det B$.
 
-The letter $n$ is the number of columns, and $\mathbf a_1$ is read "the first column". The matrix $I$ is the unit matrix: its columns are the single steps, so in the plane they are $(1,0)$ and $(0,1)$. The box says "exactly one". The tale showed for $n=2$ that there cannot be two. For larger $n$, tale 7.3 finds the number step by step, and tale 7.4 shows that it exists. Many books take the change of sign as the second law. For ordinary numbers the two versions say the same.
+The letter $n$ is the number of columns, and $\mathbf a_1$ is read "the first column". The matrix $I$ is the unit matrix: its columns are the single steps, so in the plane they are $(1,0)$ and $(0,1)$. The box says "exactly one". The tale showed for $n=2$ that there cannot be two. For larger $n$, tale 7.3 finds the number step by step, and tale 7.4 shows that it exists. Many books take the change of sign as the second law. For ordinary numbers the two versions say the same: if two equal columns change places, nothing changes, and yet the sign must turn, and only $0$ is its own opposite. A column of zeros is $0$ times itself, so by the first law the determinant is $0$ times something.
 
 ## Alice's notebook
 
@@ -168,7 +168,7 @@ The letter $n$ is the number of columns, and $\mathbf a_1$ is read "the first co
 | Third law | One square is one, not half a cow | Fix the unit |
 | Push | The leaning pile of cards | Make a field simple and keep its area |
 | Exchange | Four pieces that make 0 | Know when the sign turns |
-| Only one number | Four neighbours and one board | Test a new method without trying it on every field |
+| Only one number | Three neighbours and one board | Test a new method without trying it on every field |
 
 ## Think about it
 

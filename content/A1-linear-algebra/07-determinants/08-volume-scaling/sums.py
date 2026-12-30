@@ -44,6 +44,8 @@ if __name__ == '__main__':
     inner, outer = bounds(50)
     assert (round(inner, 2), round(outer, 2)) == (3.06, 3.21)
     assert [(round(2.5 * a, 2), round(2.5 * b, 2)) for a, b in map(bounds, (2, 5, 10, 50))] == [(2.5, 10), (6, 8.8), (6.9, 8.6), (7.64, 8.02)]
+    gaps = [b - a for a, b in map(bounds, (5, 10, 50))]
+    assert [round(g, 2) for g in gaps] == [1.12, .68, .15]
     assert all(det(m) == 4 for m in FOURS)
     assert 2 * 3 * 0 == 0 and 2 * 3 == 6
     for y in (.5, 1, 2, 3):

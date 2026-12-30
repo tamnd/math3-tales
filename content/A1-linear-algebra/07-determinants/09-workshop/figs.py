@@ -6,12 +6,12 @@ from sums import CX, CY, FIELD, LAST, PONDS, R, cells, det, send
 
 GRASS, STRAW, WATER, RED = '#7fa65a', '#e3bd62', '#8fb8d8', '#b8442f'
 TEXT = {
-    'en': dict(area='area', height='height', push='push', gate='gate 5', before='80 square hands', after='400 square hands', small='2 or 3 rows', easy='all products, or ad − bc', zeros='a row or column with many 0', expand='expand along it',
-               large='many rows, mixed numbers', elim='elimination', chain='a product of known gates', times='multiply the numbers', what='The matrix', do='A good way', turned='turned', same='the same direction', into='before', out='after',
+    'en': dict(area='area', still='the same area', edge='20 hands', height='height', push='push', gate='gate 5', before='80 square hands', after='400 square hands', small='2 or 3 rows', easy='add all products, or ad − bc', zeros='a row or column with many 0', expand='expand along it',
+               large='many rows, few 0', elim='elimination', chain='a product of known gates', times='multiply the numbers', what='The matrix', do='A good way', turned='turned', same='the same direction', into='before', out='after',
                titles=['A leaning field with the sides (3, 1) and (1, 2) on squared paper', 'A pack of cards is pushed and keeps its area. A frame of straws leans from the height 6 to 3 and 0',
                        'A round pond on a square board, and the ellipse that it becomes', 'Four kinds of matrices and a good way to find the determinant of each', 'Four arrows before and after the gate with the rows (2, 1) and (1, 2)']),
-    'vi': dict(area='diện tích', height='cao', push='đẩy', gate='cổng số 5', before='80 gang vuông', after='400 gang vuông', small='2 hoặc 3 hàng', easy='mọi tích, hoặc ad − bc', zeros='một hàng hay cột nhiều số 0', expand='khai triển theo hàng, cột ấy',
-               large='nhiều hàng, số lộn xộn', elim='phép khử', chain='tích của những cổng đã biết', times='nhân các con số', what='Ma trận', do='Cách nên dùng', turned='bị xoay', same='vẫn hướng cũ', into='trước cổng', out='sau cổng',
+    'vi': dict(area='diện tích', still='diện tích vẫn thế', edge='20 gang', height='cao', push='đẩy', gate='cổng số 5', before='80 gang vuông', after='400 gang vuông', small='2 hoặc 3 hàng', easy='cộng đủ các tích, hoặc ad − bc', zeros='một hàng hay cột nhiều số 0', expand='khai triển theo hàng, cột ấy',
+               large='nhiều hàng, ít số 0', elim='phép khử', chain='tích của những cổng đã biết', times='nhân các con số', what='Ma trận', do='Cách nên dùng', turned='bị xoay', same='vẫn hướng cũ', into='trước khi qua cổng', out='sau khi qua cổng',
                titles=['Thửa ruộng nghiêng có hai cạnh (3, 1) và (1, 2) trên giấy kẻ ô', 'Cỗ bài bị đẩy mà diện tích vẫn thế. Khung ống hút nghiêng dần từ độ cao 6 xuống 3 và 0',
                        'Cái ao tròn trên tấm ván vuông, và hình elip sau khi qua cổng', 'Bốn loại ma trận và cách nên dùng để tìm định thức của từng loại', 'Bốn mũi tên trước và sau cánh cổng có hai hàng (2, 1) và (1, 2)']),
 }
@@ -34,11 +34,11 @@ def kitchen(t, num):
         for i in range(n):
             s.rect(x0 + lean * i, 150 - h * (i + 1), w, h, '#fbf5e4' if i % 2 else '#f0d9d2', INK, 1, 1)
         s.line(x0 + lean * (n - 1) + w if lean else x0 + w, 150 - h * n, x0 + w, 150, RED, 3)
-        s.text(x0 + w / 2 + (38 if lean else 0), 180, f"{t['area']} A", size=16)
+        s.text(x0 + w / 2 + (38 if lean else 0), 180, t['area'] if not lean else t['still'], size=16)
     s.arrow(275, 100, 345, 100, INK, 3, head=12)
     s.text(310, 86, t['push'], size=16)
     k, y0 = 14, 330
-    for x0, height, area in ((50, 6, 60), (270, 3, 30), (465, 0, 0)):
+    for x0, height, area in ((30, 6, 60), (225, 3, 30), (450, 0, 0)):
         run = (36 - height ** 2) ** .5
         p = [(x0, y0), (x0 + 10 * k, y0), (x0 + (10 + run) * k, y0 - height * k), (x0 + run * k, y0 - height * k)]
         if height:
@@ -65,8 +65,9 @@ def pond(t, num):
         s.arrow(*at(0, 0), *at(0, 1), ORANGE, 4, head=11)
     s.arrow(222, 195, 290, 195, INK, 3, head=12)
     s.text(256, 180, t['gate'], size=16)
-    s.text(115, 306, t['before'], size=16)
-    s.text(490, 306, t['after'], size=16)
+    s.text(115, 289, t['edge'], BLUE, size=14)
+    s.text(115, 312, t['before'], size=16)
+    s.text(490, 312, t['after'], size=16)
     return s
 
 
@@ -95,7 +96,7 @@ def last(t, num):
         s.arrow(*right(0, 0), *right(*w), colour, 4.5, head=12)
     s.arrow(228, 200, 290, 200, INK, 3, head=12)
     s.text(130, 40, t['into'], bold=True, size=17)
-    s.text(390, 40, t['out'], bold=True, size=17)
+    s.text(440, 40, t['out'], bold=True, size=17)
     s.text(right(3, 3)[0] + 6, right(3, 3)[1] - 12, t['same'], RED, at='end', size=16, bold=True)
     return s
 

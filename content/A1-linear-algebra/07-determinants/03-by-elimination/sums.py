@@ -26,6 +26,11 @@ def work(n):
     return sum(k + 2 * k * k for k in range(1, n)) + n - 1
 
 
+def formula(n):
+    """Products and sums of the long formula, with n! products of n numbers."""
+    return factorial(n) * (n - 1) + factorial(n) - 1
+
+
 HALF, FIFTH = Fraction(1, 2), Fraction(2, 5)
 FIELD = [[2, 1], [1, 3]]
 FIELD2 = push(FIELD, 1, 0, -HALF)
@@ -54,7 +59,9 @@ if __name__ == '__main__':
     flat = push(push([[1, 1, 1], [1, 1, 2], [2, 2, 5]], 1, 0, -1), 2, 0, -2)
     assert flat == [[1, 1, 1], [0, 0, 1], [0, 0, 3]] and det(flat) == 0
     assert [factorial(n) for n in RACE] == [6, 120, 3628800, 2432902008176640000] and [work(n) for n in RACE] == [15, 74, 624, 5149]
-    assert round(factorial(20) / 1e9 / 3600 / 24 / 365.25) == 77 and round(2 / 3 * 20 ** 3) == 5333
+    assert [formula(n) for n in RACE] == [17, 599, 36287999, 48658040163532799999] and 1500 < formula(20) / 1e9 / 3600 / 24 / 365.25 < 1550
+    assert push([[2, 1, 1], [0, 0, 3], [0, 0, 2]], 2, 1, -Fraction(2, 3))[2] == [0, 0, 0]
+    assert round(2 / 3 * 20 ** 3) == 5333
     assert prod([Fraction(1, 10)] * 100) == Fraction(1, 10 ** 100)
     # the two widest walls are the ones with the edges 2 and 3, and their area is the length of the cross product
     (a, b, c), (d, e, f) = STORE[1:]

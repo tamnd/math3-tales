@@ -15,7 +15,7 @@ Sáu món là vừa đủ. Ghế 1 có ba người để chọn. Ghế 2 còn ha
 
 Mỗi cách xếp thứ tự các số từ $1$ đến $n$ gọi là một **hoán vị**. Ta lần lượt ghi số của người ngồi ghế 1, ghế 2, ghế 3. Hoán vị $3\ 1\ 2$ nghĩa là bác đo đất ngồi ghế 1, Alice ngồi ghế 2, Oliver ngồi ghế 3.
 
-Lạ nhất là đồng xu. Từ $1\ 2\ 3$ sang $3\ 1\ 2$, có thể chỉ mất hai lần đổi ghế, có thể mất bốn lần, cũng có thể mất rất nhiều lần nếu cả bàn thích đi vòng. Giáo sư quả quyết rằng lần nào đồng xu cũng hiện dấu cộng. Dường như đồng xu biết ai đang ngồi đâu, còn khách đã đổi chỗ những lượt nào thì quên hết.
+Lạ nhất là đồng xu. Từ $1\ 2\ 3$ sang $3\ 1\ 2$, có thể chỉ mất hai lần đổi ghế, có thể mất bốn lần, cũng có thể mất rất nhiều lần nếu cả bàn thích đi vòng. Giáo sư quả quyết rằng lần nào đồng xu cũng hiện dấu cộng. Đồng xu như chỉ biết ai đang ngồi đâu, còn mọi người đi vòng thế nào thì quên sạch.
 
 Oliver không tin một đồng xu lại giỏi thế.
 
@@ -24,23 +24,23 @@ Oliver không tin một đồng xu lại giỏi thế.
 
 | "Đổi thêm một lượt nữa thôi,
 | Ai về ghế nấy mình ngồi như xưa,
-| Mà xu vẫn sấp, cược chưa?"
-| Hai người kia đáp: "Xin thưa, cứ làm."
+| Mà xu vẫn sấp, chịu chưa?"
+| Hai người kia bảo: "Cứ đưa ghế nào."
 |
-| Thử ba, phải bốn, vẫn ham,
-| Chín lần hóa chục, ai làm cho xong?
-| Khăn rơi, súp nguội, ghế long,
-| Mèo no bánh ngọt nằm cong dưới bàn.
+| Định ba, thành bốn, lạ sao,
+| Chín lần hóa chục, lần nào cũng thêm.
+| Khăn rơi, súp nguội, nửa đêm,
+| Mèo no bánh ngọt nằm êm dưới bàn.
 |
-| Cứ khi yên chỗ cả đoàn,
-| Đồng xu lại ngửa, bình an mỉm cười.
+| Cứ khi đúng ghế cả đoàn,
+| Đồng xu lại ngửa, chẳng màng ai xoay.
 :::
 
 ## Vì sao không lừa được đồng xu
 
 Alice lấy ra một cuộn dây. Từ mỗi ghế, cô căng một sợi đến cái ghế mang đúng số của người đang ngồi. Nếu ai cũng ngồi đúng chỗ thì các sợi dây buông song song. Với $3\ 1\ 2$, một sợi cắt ngang hai sợi kia.
 
-![Hình 2. Sáu thứ tự. Từ mỗi ghế ở trên có một sợi dây nối xuống đúng số của người ngồi. Số chỗ cắt chẵn thì được dấu cộng, lẻ thì dấu trừ.](figs/02-vi.svg)
+![Hình 2. Sáu thứ tự. Hàng trên là khách theo thứ tự đang ngồi, hàng dưới là ghế. Mỗi sợi dây nối một người khách với đúng ghế của mình. Số chỗ cắt chẵn thì được dấu cộng, lẻ thì được dấu trừ.](figs/02-vi.svg)
 
 Hai sợi dây cắt nhau khi và chỉ khi số lớn ngồi trước số nhỏ. Một cặp như thế gọi là một **nghịch thế**. Trong $3\ 1\ 2$ có hai nghịch thế là $3,1$ và $3,2$, ngoài ra không còn cặp nào.
 
@@ -69,13 +69,13 @@ Dấu mà đồng xu cho biết là **dấu của hoán vị**. Với hoán vị
 
 $$A=\begin{pmatrix}2&1&1\\4&3&3\\2&2&4\end{pmatrix}$$
 
-Cạnh thứ nhất đi $2$ về phía đông, $1$ về phía bắc và $1$ lên cao. Vậy cạnh ấy là tổng của ba cạnh ngắn, mỗi cạnh chỉ theo một phương. Hai hàng kia cũng thế. Ở truyện 7.2 ta đã thấy định thức tách ra được theo từng cạnh. Tách theo cả ba cạnh, cái kho xiên thành $3\times3\times3=27$ cái hộp. Mỗi hộp lấy một số từ mỗi hàng.
+Cạnh thứ nhất đi $2$ về phía đông, $1$ về phía bắc và $1$ lên cao. Vậy cạnh ấy là tổng của ba cạnh ngắn, mỗi cạnh chỉ theo một chiều. Hai hàng kia cũng thế. Ở truyện 7.2 ta đã thấy định thức tách ra được theo từng cạnh. Tách theo cả ba cạnh, cái kho nghiêng thành $3\times3\times3=27$ cái hộp. Mỗi hộp lấy một số từ mỗi hàng.
 
-Phần lớn những hộp ấy chẳng đựng được gì. Nếu hai hàng cùng chọn một cột thì hộp có hai cạnh cùng phương, và hộp ấy bẹp. Chỉ còn lại những cách chọn ba cột khác nhau. Mà ba hàng chọn ba cột khác nhau thì cũng như ba cái ghế đón ba người khách. Trong $27$ hộp chỉ còn $6$ hộp.
+Phần lớn những hộp ấy chẳng đựng được gì. Nếu hai hàng cùng chọn một cột thì hộp có hai cạnh song song, và hộp ấy bẹp. Chỉ còn lại những cách chọn ba cột khác nhau. Mà ba hàng chọn ba cột khác nhau thì cũng như ba cái ghế đón ba người khách. Trong $27$ hộp chỉ còn $6$ hộp.
 
 ![Hình 4. Tất cả 27 cách chọn một cột cho mỗi hàng. Ở những ô màu xám có cột bị chọn hai lần, và hộp bẹp.](figs/04-vi.svg)
 
-Mỗi hộp trong sáu hộp ấy đứng thẳng, độ lớn bằng tích của ba số đã chọn. Thứ tự $2\ 3\ 1$ lấy số thứ hai ở hàng 1, số thứ ba ở hàng 2, số thứ nhất ở hàng 3, được $1\times3\times2=6$. Dấu thì do đồng xu quyết định. Muốn xếp các cạnh theo thứ tự đông, bắc, cao thì phải đổi chỗ chúng, và mỗi lần đổi chỗ định thức lại đổi dấu.
+Mỗi hộp trong sáu hộp ấy đứng thẳng, độ lớn bằng tích của ba số đã chọn. Thứ tự $2\ 3\ 1$ lấy số thứ hai ở hàng 1, số thứ ba ở hàng 2, số thứ nhất ở hàng 3, được $1\times3\times2=6$. Ba cạnh của hộp lần lượt chỉ về phía bắc, lên cao và về phía đông. Muốn có thứ tự đông, bắc, cao, ta đổi chỗ cạnh đầu với cạnh cuối, rồi đổi chỗ hai cạnh sau. Mỗi lần đổi chỗ thì định thức đổi dấu, cũng như đồng xu phải lật. Hai lần đổi chỗ cho dấu cộng, vậy hộp này được tính là $+6$.
 
 ![Hình 5. Sáu cái hộp của kho thóc. Mỗi hộp lấy một số ở mỗi hàng và mỗi cột.](figs/05-vi.svg)
 
@@ -89,9 +89,9 @@ Với $n$ cạnh cũng làm y như vậy. Ứng với mỗi thứ tự $\sigma$,
 
 $$\det A=\sum_{\sigma}\operatorname{sgn}\sigma\; a_{1\sigma(1)}\,a_{2\sigma(2)}\cdots a_{n\sigma(n)}$$
 
-Dấu $\sum$ to tướng nghĩa là cộng theo tất cả $n!$ hoán vị. Đây là **công thức Leibniz**.
+Dấu $\sum$ to tướng nghĩa là cộng theo tất cả $n!$ hoán vị. Với thứ tự $2\ 3\ 1$ thì $\sigma(1)=2$, $\sigma(2)=3$ và $\sigma(3)=1$, nên tích là $a_{12}\,a_{23}\,a_{31}$, chính là $1\times3\times2$ vừa rồi. Đây là **công thức Leibniz**.
 
-Ở truyện 7.2, ba điều luật chỉ cho phép một con số duy nhất. Nhưng ở cỡ nào cũng có con số ấy thì lúc đó mới là lời hứa, vì luật cũng có thể cấm hết thảy. Công thức này giữ được lời hứa, bởi ta kiểm tra được cả ba điều luật.
+Ở truyện 7.2, ba điều luật chỉ chừa chỗ cho nhiều nhất một con số. Nhưng ba điều luật cũng có thể chống nhau, khi ấy chẳng con số nào theo nổi cả ba. Rằng cỡ nào cũng có con số ấy thì lúc đó ta mới hứa suông. Công thức này giữ được lời hứa, vì ta kiểm tra được từng điều luật.
 
 | Điều luật | Vì sao công thức tuân theo |
 |---|---|
@@ -101,17 +101,17 @@ Dấu $\sum$ to tướng nghĩa là cộng theo tất cả $n!$ hoán vị. Đâ
 
 Ở điều thứ hai, vì sao các tích đi thành từng đôi? Giả sử hàng 1 và hàng 2 trùng nhau. Lấy một thứ tự bất kỳ rồi cho người ở ghế 1 và người ở ghế 2 đổi chỗ. Vẫn những con số ấy nhân với nhau, nhưng đồng xu đã lật một lần. Nếu cả hai hàng đều là $(2,1,0)$ và hàng thứ ba kết thúc bằng số $3$ thì hai thứ tự 1 2 3 và 2 1 3 cho $2\times1\times3=6$ và $-1\times2\times3=-6$.
 
-Còn một người khách đang đợi câu trả lời. Bác đo đất xưa nay vẫn ghi các cạnh theo cột, Alice thì ghi theo hàng. Sao hai người lại ra cùng một số? Cứ lộn ngược chùm dây lại. Sợi dây đi từ ghế 1 đến số 2 giờ đi từ 2 về 1, nghĩa là hàng và cột đã đổi vai cho nhau. Nhưng không chỗ cắt nào mất đi, cũng không có thêm chỗ nào. Tích nào vẫn giữ dấu ấy, nên tổng như cũ. Đó là $\det A^{\mathsf T}=\det A$, trong đó $A^{\mathsf T}$ là ma trận chuyển vị ở truyện 3.5, tức là $A$ với các hàng viết lại thành cột.
+Còn một người khách đang đợi câu trả lời. Bác đo đất xưa nay vẫn ghi các cạnh theo cột, Alice thì ghi theo hàng. Sao hai người lại ra cùng một số? Cứ lộn ngược chùm dây lại. Sợi dây đi từ ghế 1 đến số 2 giờ đi từ 2 về 1, nghĩa là hàng và cột đã đổi vai cho nhau. Nhưng không chỗ cắt nào mất đi, cũng không có thêm chỗ nào, nên tích nào vẫn giữ dấu của tích ấy. Hai thứ tự $2\ 3\ 1$ và $3\ 1\ 2$ đổi vai cho nhau, bốn thứ tự kia giữ nguyên. Cả sáu vẫn có mặt, mỗi thứ tự đúng một lần, nên tổng như cũ. Đông khách hơn thì cũng vậy, vì lộn chùm dây thêm một lần nữa là thứ tự nào lại về thứ tự nấy. Đó là $\det A^{\mathsf T}=\det A$, trong đó $A^{\mathsf T}$ là ma trận chuyển vị ở truyện 3.5, tức là $A$ với các hàng viết lại thành cột.
 
 ![Hình 6. Lộn ngược chùm dây của 2 3 1 thì được chùm dây của 3 1 2. Vẫn có hai chỗ cắt.](figs/06-vi.svg)
 
 ## Dùng được việc gì, không dùng được việc gì
 
-Nhiều người nhớ sáu tích ấy bằng những đường chéo: ba đường đi xuống mang dấu cộng, ba đường đi lên mang dấu trừ. Đó là quy tắc Sarrus, và ở cỡ 3 thì quy tắc này đúng. Sang cỡ 4, vẽ đường chéo kiểu ấy chỉ được $8$ tích, trong khi công thức cần $4!=24$. Thiếu như thế là sai thật. Hãy lấy cái hộp đơn vị trong không gian bốn chiều rồi đổi chỗ hai cạnh đầu. Định thức là $-1$. Không đường chéo nào đi qua đủ bốn số $1$, nên quy tắc cho kết quả $0$, cứ như cái hộp đã bẹp.
+Nhiều người nhớ sáu tích ấy bằng một cách vẽ. Họ chép thêm hai cột đầu vào phía sau ma trận, rồi kẻ ba đường chéo đi xuống mang dấu cộng và ba đường chéo đi lên mang dấu trừ. Đó là quy tắc Sarrus, và ở cỡ 3 thì quy tắc này đúng. Sang cỡ 4, vẽ đường chéo kiểu ấy chỉ được $8$ tích, trong khi công thức cần $4!=24$. Thiếu thế thì sai hẳn. Hãy lấy cái hộp đơn vị trong không gian bốn chiều rồi đổi chỗ hai cạnh đầu. Định thức là $-1$. Không đường chéo nào đi qua đủ bốn số $1$, nên quy tắc cho kết quả $0$, cứ như cái hộp đã bẹp.
 
-![Hình 7. Bên trái, các đường chéo cho kết quả đúng. Bên phải, không đường chéo nào đi qua cả bốn số 1.](figs/07-vi.svg)
+![Hình 7. Bên trái, các đường chéo cho kết quả đúng. Bên phải, không đường chéo nào đi qua cả bốn số 1. Sau vạch chấm là các cột đầu được chép lại.](figs/07-vi.svg)
 
-Đừng ai dùng công thức dài này để tính một định thức lớn. Ở cỡ $20$, thóc đã thành bụi mà tính vẫn chưa xong. Công thức có ích ở chỗ cho ta thấy nhiều điều mà không phải tính. Trong công thức chỉ có nhân, cộng và trừ, nên ma trận toàn số nguyên thì định thức cũng là số nguyên, dù lúc khử có thể gặp phân số. Các phần tử chỉ xê dịch chút ít thì định thức cũng chỉ xê dịch chút ít. Và nếu phía dưới đường chéo chính toàn số $0$ thì hàng cuối buộc phải lấy số cuối, hàng ngay phía trên phải lấy số áp cuối, cứ thế lên đến hàng đầu. Chỉ còn lại một tích, vì vậy những bậc thang ở truyện 7.3 mới đọc được ngay.
+Đừng ai dùng công thức dài này để tính một định thức lớn. Ở cỡ $20$, thóc đã thành bụi mà tính vẫn chưa xong. Công thức có ích ở chỗ cho ta thấy nhiều điều mà không phải tính. Trong công thức chỉ có nhân, cộng và trừ, nên ma trận toàn số nguyên thì định thức cũng là số nguyên, dù lúc khử có thể gặp phân số. Các phần tử xê dịch đủ ít thì định thức xê dịch ít bao nhiêu cũng được. Nhưng thế nào là đủ ít thì phải coi chừng: sai $0{,}01$ ở một số sẽ bị nhân lên với các số ở những hàng khác, mà các số ấy có thể rất lớn. Và nếu phía dưới đường chéo chính toàn số $0$ thì hàng cuối buộc phải lấy số cuối, hàng ngay phía trên phải lấy số áp cuối, cứ thế lên đến hàng đầu. Chỉ còn lại một tích, vì vậy những bậc thang ở truyện 7.3 mới đọc được ngay.
 
 ## Con đường đã đi
 
@@ -122,16 +122,16 @@ Nhiều người nhớ sáu tích ấy bằng những đường chéo: ba đư�
 ::: {.verse}
 **Thực đơn**
 
-| Mỗi hàng chọn lấy một người,
-| Không ai được chọn hai nơi một lần.
-| Nhân ba con số vừa phân,
-| Buộc dây rồi đếm mấy lần cắt nhau.
-| Lẻ, xu lật sấp, trừ mau,
-| Chẵn, xu vẫn ngửa, trước sau cộng liền.
-| Lộn dây cho dưới thành trên,
-| Bao nhiêu chỗ cắt vẫn nguyên bấy nhiêu.
-| Gom cho đủ cả, chớ liều,
-| Ra ngay kho chứa bao nhiêu xe đầy.
+| Mỗi hàng mời đúng một người,
+| Cột nào cũng một khách ngồi mà thôi.
+| Ba con số ấy nhân rồi,
+| Đếm xem dây cắt mấy nơi trên bàn.
+| Chẵn, xu ngửa, cộng đàng hoàng,
+| Lẻ, xu nằm sấp, nhẹ nhàng trừ đi.
+| Lộn dây, chỗ cắt còn y,
+| Cột thay hàng, kết quả thì vẫn nguyên.
+| Sáu lần như thế, đừng quên,
+| Cộng xong, kho thóc hiện lên bốn xe.
 :::
 
 Vậy sáu tích là sáu cách ngồi quanh một cái bàn. Nếu có bốn khách, giáo sư sẽ phải kê bàn to hơn và nấu $24$ món. Ông nhìn vào bếp và không nói gì. Hay là làm từng phần, trước hết chỉ cần định xem ai ngồi ghế 1?
@@ -154,7 +154,7 @@ Nói bằng lời: $a_{1\sigma(1)}$ là số mà hàng 1 chọn, và số ấy n
 |---|---|---|
 | Hoán vị | Ba người khách trên ba cái ghế | Liệt kê mọi cách lấy một số ở mỗi hàng, mỗi cột |
 | Nghịch thế | Hai sợi dây cắt nhau | Đếm xem có bao nhiêu cặp ngồi ngược |
-| Dấu của hoán vị | Đồng xu quên mất đường đi | Chọn dấu cộng hay dấu trừ |
+| Dấu của hoán vị | Đồng xu không nhớ đường đã đi | Chọn dấu cộng hay dấu trừ |
 | Công thức Leibniz | 27 cái hộp, trong đó 21 cái bẹp | Biết chắc có định thức, và chứng minh các tính chất |
 | Chuyển vị | Chùm dây lộn ngược | Điều gì đúng với hàng thì dùng được cho cột |
 
@@ -162,7 +162,7 @@ Nói bằng lời: $a_{1\sigma(1)}$ là số mà hàng 1 chọn, và số ấy n
 
 1. Bốn người khách ngồi theo thứ tự $2\ 4\ 1\ 3$. Những cặp nào là nghịch thế, và đồng xu hiện dấu gì?
 2. Một ma trận có các hàng $(0,5,0)$, $(0,0,2)$ và $(3,0,0)$. Hãy tìm định thức bằng công thức.
-3. Oliver bảo trong $24$ thứ tự của bốn người khách có lẽ chỉ mười thứ tự mang dấu cộng. Hãy ghép các thứ tự thành từng đôi một cách khéo léo để thấy phải là $12$.
+3. Oliver bảo trong $24$ thứ tự của bốn người khách có lẽ chỉ mười thứ tự mang dấu cộng. Hãy khéo ghép các thứ tự thành từng đôi để thấy phải là $12$.
 
 ::: {.answers}
 **Lời giải.** 1. Các nghịch thế là $2,1$; $4,1$ và $4,3$. Có ba cặp, số lẻ, nên đồng xu hiện dấu trừ. 2. Chỉ có thứ tự $2\ 3\ 1$ không gặp số $0$. Thứ tự ấy có hai nghịch thế nên mang dấu cộng, và định thức bằng $5\times2\times3=30$. 3. Ghép mỗi thứ tự với thứ tự có được khi người ở ghế 1 và người ở ghế 2 đổi chỗ. Hai thứ tự trong một đôi trái dấu nhau, và mỗi thứ tự thuộc đúng một đôi. Vậy số dấu cộng bằng số dấu trừ, mỗi loại $12$.
@@ -170,10 +170,10 @@ Nói bằng lời: $a_{1\sigma(1)}$ là số mà hàng 1 chọn, và số ấy n
 
 ## Ghi chú lịch sử
 
-**Mười tám giờ chuông.** Người kéo chuông ở nước Anh không chơi thành bài. Họ gióng cả dàn chuông theo một thứ tự, rồi theo một thứ tự khác, và không lặp lại thứ tự nào. Từ lượt này sang lượt sau, mỗi quả chuông chỉ được dời nhiều nhất một vị trí, nên chỉ những quả đứng cạnh nhau đổi chỗ. Với tám quả chuông thì có $8!=40\,320$ thứ tự. Nếu mỗi người kéo một quả, hình như mới chỉ có một lần người ta gióng đủ cả, ở xưởng đúc chuông Loughborough năm 1963. Họ bắt đầu từ sáng sớm, quá nửa đêm mới xong, mất gần mười tám giờ. Bữa tiệc của giáo sư chỉ có sáu thứ tự mà ai cũng thấy dài.
+**Gióng chuông suốt mười tám tiếng.** Người kéo chuông ở nước Anh không chơi thành bài. Họ gióng cả dàn chuông theo một thứ tự, rồi theo một thứ tự khác, và không lặp lại thứ tự nào. Từ lượt này sang lượt sau, mỗi quả chuông chỉ được dời nhiều nhất một vị trí, nên chỉ những quả đứng cạnh nhau đổi chỗ. Với tám quả chuông thì có $8!=40\,320$ thứ tự. Nếu mỗi người kéo một quả, hình như mới chỉ có một lần người ta gióng đủ cả, ở xưởng đúc chuông Loughborough năm 1963. Họ bắt đầu từ sáng sớm, quá nửa đêm mới xong, mất gần mười tám tiếng. Bữa tiệc của giáo sư chỉ có sáu thứ tự mà ai cũng thấy dài.
 
 *Nguồn: B. Polster và M. Ross, "Ringing the changes", Plus Magazine.*
 
-**Trò xếp hình không có lời giải.** Năm 1880, rất nhiều người ở Mỹ và châu Âu mải mê đẩy mười lăm miếng vuông mang số trong một cái hộp có một ô trống. Mỗi lần đẩy là một miếng đổi chỗ với ô trống. Nếu cuối cùng ô trống về chỗ cũ thì ô ấy đã đi một số chẵn bước, tức là số lần đổi chỗ là chẵn. Vì vậy không bao giờ tới được một thứ tự có số nghịch thế lẻ. W. W. Johnson chứng minh điều này năm 1879, còn W. E. Story chứng minh rằng thứ tự chẵn nào cũng tới được. Một cái hộp chỉ có 14 và 15 đổi chỗ thì đẩy mãi cũng vô ích, hệt như Oliver với đồng xu.
+**Trò xếp hình không có lời giải.** Năm 1880, rất nhiều người ở Mỹ và châu Âu mải mê đẩy mười lăm miếng vuông mang số trong một cái hộp có một ô trống. Mỗi lần đẩy là một miếng đổi chỗ với ô trống. Nếu cuối cùng ô trống về chỗ cũ thì ô ấy đã sang trái bao nhiêu lần cũng sang phải bấy nhiêu lần, đi lên bao nhiêu lần cũng đi xuống bấy nhiêu lần. Vậy số lần đổi chỗ là chẵn. Vì vậy không bao giờ tới được một thứ tự có số nghịch thế lẻ. W. W. Johnson chứng minh điều này năm 1879, còn W. E. Story chứng minh rằng thứ tự chẵn nào cũng tới được. Một cái hộp chỉ có 14 và 15 đổi chỗ thì đẩy mãi cũng vô ích, hệt như Oliver với đồng xu.
 
 *Nguồn: E. W. Weisstein, "15 Puzzle", MathWorld.*

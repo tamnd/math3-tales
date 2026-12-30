@@ -42,7 +42,7 @@ Oliver did not believe this about a coin.
 
 Alice took some string. From each chair she led a string to the chair whose number the guest carried. If everybody sits right, the strings hang side by side. For $3\ 1\ 2$ two of them cross the third.
 
-![Figure 2. The six orders. A string goes from each chair above to the guest's own number below. An even number of crossings belongs to plus, and an odd number to minus.](figs/02-en.svg)
+![Figure 2. The six orders. Above are the guests as they sit, and below are the chairs. A string leads from each guest to his own chair. An even number of crossings belongs to plus, and an odd number to minus.](figs/02-en.svg)
 
 Two strings cross exactly when a larger number sits before a smaller one. Such a pair is called an **inversion**. In $3\ 1\ 2$ the inversions are $3,1$ and $3,2$, and there are no others.
 
@@ -77,7 +77,7 @@ Most of these boxes are worth nothing. If two rows choose the same column, two e
 
 ![Figure 4. All 27 choices of a column for each row. In the grey ones a column is chosen twice, and the box is flat.](figs/04-en.svg)
 
-Each of the six is an upright box, and its size is the product of its three numbers. The order $2\ 3\ 1$ takes the second number of row 1, the third of row 2 and the first of row 3, which gives $1\times3\times2=6$. Its sign comes from the coin. To bring the edges into the order east, north, up, we have to exchange them, and each exchange turns the sign of a determinant.
+Each of the six is an upright box, and its size is the product of its three numbers. The order $2\ 3\ 1$ takes the second number of row 1, the third of row 2 and the first of row 3, which gives $1\times3\times2=6$. Its three edges point north, up and east. To bring them into the order east, north, up, we exchange the first with the third, and then the last two. Each exchange turns the sign of a determinant, as it turns the coin. Two exchanges give plus, and this box counts $+6$.
 
 ![Figure 5. The six boxes of the grain store. Each takes one number from every row and every column.](figs/05-en.svg)
 
@@ -91,9 +91,9 @@ For $n$ edges it works in the same way. For every order $\sigma$ take one number
 
 $$\det A=\sum_{\sigma}\operatorname{sgn}\sigma\; a_{1\sigma(1)}\,a_{2\sigma(2)}\cdots a_{n\sigma(n)}$$
 
-The large $\sum$ means that we add for all $n!$ permutations. This is the **Leibniz formula**.
+The large $\sum$ means that we add for all $n!$ permutations. For the order $2\ 3\ 1$ we have $\sigma(1)=2$, $\sigma(2)=3$ and $\sigma(3)=1$, so its product is $a_{12}\,a_{23}\,a_{31}$, which is the $1\times3\times2$ from above. This is the **Leibniz formula**.
 
-In tale 7.2 three laws had left only one possible number, but there it was still a promise that such a number exists for every size. A law can also forbid everything. The formula keeps the promise, because we can check that it obeys all three laws.
+In tale 7.2 three laws had left room for one number at most. But three laws can also contradict each other, and then no number obeys them all. That this does not happen, at any size, was still a promise. The formula keeps it, because we can check that it obeys all three laws.
 
 | Law | Why the formula obeys it |
 |---|---|
@@ -103,17 +103,17 @@ In tale 7.2 three laws had left only one possible number, but there it was still
 
 Why do the products go in pairs? Suppose that rows 1 and 2 are equal. Take any order and let the guests in chairs 1 and 2 exchange. The same numbers are multiplied, but the coin has been turned over once. If both rows are $(2,1,0)$ and the third row ends in $3$, then the orders 1 2 3 and 2 1 3 give $2\times1\times3=6$ and $-1\times2\times3=-6$.
 
-One guest was still waiting for an answer. The surveyor had always written his edges as columns, and Alice wrote them as rows. Why did they agree? Turn the strings upside down. A string that led from chair 1 to number 2 now leads from 2 to 1, so rows and columns have changed their parts. But no crossing has gone and none has come. Each product keeps its sign, and the sum stays the same. This is $\det A^{\mathsf T}=\det A$, where $A^{\mathsf T}$ is the transpose of tale 3.5, that is, $A$ with its rows written as columns.
+One guest was still waiting for an answer. The surveyor had always written his edges as columns, and Alice wrote them as rows. Why did they agree? Turn the strings upside down. A string that led from chair 1 to number 2 now leads from 2 to 1, so rows and columns have changed their parts. But no crossing has gone and none has come, so each product keeps its sign. The orders $2\ 3\ 1$ and $3\ 1\ 2$ become each other, and the other four stay as they are. All six still occur, each of them once, and the sum is the same. For more guests it is no different, because a second turn brings every order back. This is $\det A^{\mathsf T}=\det A$, where $A^{\mathsf T}$ is the transpose of tale 3.5, that is, $A$ with its rows written as columns.
 
 ![Figure 6. Upside down, the strings of 2 3 1 become those of 3 1 2. They still have two crossings.](figs/06-en.svg)
 
 ## What it is good for, and what not
 
-Many people learn the six products as a pattern of diagonals: three diagonals down with plus, and three up with minus. This is the rule of Sarrus, and for size 3 it is correct. For size 4 the pattern has only $8$ products, and the formula needs $4!=24$. The loss is real. Take the unit box in four dimensions and exchange its first two edges. Its determinant is $-1$. The pattern of diagonals never meets the four ones together and says $0$, as if the box were flat.
+Many people learn the six products as a pattern. They write the first two columns once more behind the matrix. Then they draw three diagonals down with plus, and three up with minus. This is the rule of Sarrus, and for size 3 it is correct. For size 4 the pattern has only $8$ products, and the formula needs $4!=24$. The loss is real. Take the unit box in four dimensions and exchange its first two edges. Its determinant is $-1$. No diagonal of the pattern meets the four ones together, so the pattern says $0$, as if the box were flat.
 
-![Figure 7. On the left the diagonals work. On the right no diagonal of the pattern goes through all four ones.](figs/07-en.svg)
+![Figure 7. On the left the diagonals work. On the right no diagonal of the pattern goes through all four ones. Behind the dotted lines the first columns are written once more.](figs/07-en.svg)
 
-Nobody should use the long formula to calculate a large determinant. At size $20$ it would still be working when the grain had turned to dust. Its use is that it shows things without any calculation. It only multiplies, adds and subtracts, so a matrix of whole numbers has a whole determinant, even if elimination passes through fractions. If the entries change a little, the determinant also changes only a little. And if a matrix has zeros everywhere below its diagonal, its last row must take the last number, so the row above it must take the last but one, and so on up to the top. Only one product is left, and that is why the staircase of tale 7.3 can be read off at once.
+Nobody should use the long formula to calculate a large determinant. At size $20$ it would still be working when the grain had turned to dust. Its use is that it shows things without any calculation. It only multiplies, adds and subtracts, so a matrix of whole numbers has a whole determinant, even if elimination passes through fractions. If the entries change by a small enough amount, the determinant changes by as little as we like. But small enough can be tiny: a mistake of $0.01$ in one number is multiplied by the numbers of the other rows, and they may be large. And if a matrix has zeros everywhere below its diagonal, its last row must take the last number, so the row above it must take the last but one, and so on up to the top. Only one product is left, and that is why the staircase of tale 7.3 can be read off at once.
 
 ## The road so far
 
@@ -176,6 +176,6 @@ In words: $a_{1\sigma(1)}$ is the number that row 1 chooses, and it stands in co
 
 *Source: B. Polster and M. Ross, "Ringing the changes", Plus Magazine.*
 
-**The puzzle that cannot be solved.** In 1880 many people in America and Europe pushed fifteen numbered blocks round a square box with one empty place. Each push exchanges a block with the empty place. If the empty place comes home at the end, it has made an even number of steps, so the number of exchanges is even. An order with an odd number of inversions can never be reached. W. W. Johnson proved this in 1879, and W. E. Story proved that all the even orders can be reached. A box in which only 14 and 15 have changed places keeps its secret as firmly as the professor's coin.
+**The puzzle that cannot be solved.** In 1880 many people in America and Europe pushed fifteen numbered blocks round a square box with one empty place. Each push exchanges a block with the empty place. If the empty place comes home at the end, it has gone as often to the left as to the right, and as often up as down. So the number of exchanges is even. An order with an odd number of inversions can never be reached. W. W. Johnson proved this in 1879, and W. E. Story proved that all the even orders can be reached. A box in which only 14 and 15 have changed places keeps its secret as firmly as the professor's coin.
 
 *Source: E. W. Weisstein, "15 Puzzle", MathWorld.*

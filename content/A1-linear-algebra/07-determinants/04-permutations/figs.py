@@ -5,18 +5,19 @@ from sums import FAR, ORDERS, STORE, SWAPPED, back, sign, term, wrong
 
 DARK = '#4a4a55'
 GOLD = '#f0c75e'
+SURVEYOR = ('officer', dict(coat='#6b4a34', hair='#5a3a22', legs='#3b3a36'))  # a brown coat and a cap, so that nobody takes him for the baker of 7.2
 TEXT = {
-    'en': dict(names=['Alice', 'the surveyor', 'Oliver'], chair='chair', coin='the coin', chairs='chairs', numbers='numbers', cross='crossings', start='at the start', step='exchange', one='passes to the right', four='passes to the left',
-               row1='row 1 chooses column', row2='row 2', row3='row 3', flat='flat: 21 boxes', left='upright: 6 boxes', turned='upside down', good='size 3: 6 of 6 products', bad='size 4: 8 of 24 products', plus='plus', minus='minus',
+    'en': dict(names=['Alice', 'the surveyor', 'Oliver'], chair='chair', coin='the coin', chairs='guests', numbers='chairs', cross='crossings', start='at the start', step='exchange', one='passes to the right', four='passes to the left',
+               row1='row 1 chooses column', row2='row 2', row3='row 3', flat='flat: 21 boxes', left='upright: 6 boxes', turned='upside down', good='size 3: all 6 products', bad='size 4: only 8 of 24 products', plus='plus', minus='minus',
                road=[('Order', 'who sits where'), ('Crossings', 'count wrong pairs'), ('Sign', 'even + and odd −'), ('Products', 'one per row, column'), ('Add all', 'this is det A')],
                titles=['A table with the chairs 1, 2, 3. Alice, Oliver and the surveyor sit in order, and a coin shows plus',
                        'Six orders as strings with 0, 1, 1, 2, 2 and 3 crossings', 'Five exchanges of neighbours lead from 1 2 3 4 to 4 2 3 1',
                        'Three tables with 9 choices each. 6 of the 27 are coloured, 21 are grey', 'Six copies of the matrix with three marked numbers each: 24, -12, -16, 6, 8, -6',
                        'The strings of 2 3 1 and the same strings upside down, which belong to 3 1 2', 'Diagonals through a matrix of size 3 and of size 4. The four ones of the second matrix are on no common diagonal',
                        'Five steps: order, crossings, sign, products, add all']),
-    'vi': dict(names=['Alice', 'bác đo đất', 'Oliver'], chair='ghế', coin='đồng xu', chairs='ghế', numbers='số', cross='chỗ cắt', start='lúc đầu', step='lần', one='đi sang phải', four='đi sang trái',
-               row1='hàng 1 chọn cột', row2='hàng 2', row3='hàng 3', flat='bẹp: 21 hộp', left='đứng thẳng: 6 hộp', turned='lộn ngược', good='cỡ 3: 6 trong 6 tích', bad='cỡ 4: 8 trong 24 tích', plus='cộng', minus='trừ',
-               road=[('Thứ tự', 'ai ngồi ghế nào'), ('Chỗ cắt', 'đếm cặp ngồi ngược'), ('Dấu', 'chẵn + và lẻ −'), ('Tích', 'mỗi hàng, cột một số'), ('Cộng hết', 'được det A')],
+    'vi': dict(names=['Alice', 'bác đo đất', 'Oliver'], chair='ghế', coin='đồng xu', chairs='khách', numbers='ghế', cross='chỗ cắt', start='lúc đầu', step='lần', one='đi sang phải', four='đi sang trái',
+               row1='hàng 1 chọn cột', row2='hàng 2', row3='hàng 3', flat='bẹp: 21 hộp', left='đứng thẳng: 6 hộp', turned='lộn ngược', good='cỡ 3: đủ cả 6 tích', bad='cỡ 4: chỉ được 8 trên 24 tích', plus='cộng', minus='trừ',
+               road=[('Thứ tự', 'ai ngồi ghế nào'), ('Chỗ cắt', 'đếm cặp ngồi ngược'), ('Dấu', 'chẵn + và lẻ −'), ('Tích', 'mỗi hàng, mỗi cột 1 số'), ('Cộng hết', 'được det A')],
                titles=['Bàn tiệc có ba ghế 1, 2, 3. Alice, Oliver và bác đo đất ngồi đúng thứ tự, đồng xu hiện dấu cộng',
                        'Sáu thứ tự vẽ bằng dây, có 0, 1, 1, 2, 2 và 3 chỗ cắt', 'Năm lần đổi chỗ cạnh nhau đưa 1 2 3 4 thành 4 2 3 1',
                        'Ba bảng, mỗi bảng 9 cách chọn. Trong 27 cách có 6 ô tô màu và 21 ô xám', 'Sáu bản của ma trận, mỗi bản đánh dấu ba số: 24, -12, -16, 6, 8, -6',
@@ -46,7 +47,7 @@ def strings(s, x, y, order, w=52, h=78, size=16):
 
 def table(t, num):
     s = Sheet(700, 320)
-    for i, (who, name) in enumerate((('alice', t['names'][0]), ('oliver', t['names'][2]), ('edmund', t['names'][1]))):
+    for i, (who, name) in enumerate((('alice', t['names'][0]), ('oliver', t['names'][2]), (SURVEYOR, t['names'][1]))):
         x = 130 + 220 * i
         s.rect(x - 36, 78, 72, 140, SAND, kit.WOOD, 4, 10)
         s.add(kit.person(who, x, 226, 1.3, 1 if i < 2 else -1))
@@ -70,7 +71,8 @@ def six(t, num):
         strings(s, x, y, p, 44)
         coin(s, x + 134, y + 26, 14, sign(p))
         s.text(x + 134, y + 66, f"{len(wrong(p))} {t['cross']}" if len(wrong(p)) != 1 or t['cross'] != 'crossings' else '1 crossing', size=14)
-    s.text(14, 27, t['chairs'], at='start', size=14, colour=GREY)
+    s.text(8, 14, t['chairs'], at='start', size=14, colour=GREY)
+    s.text(8, 152, t['numbers'], at='start', size=14, colour=GREY)
     return s
 
 

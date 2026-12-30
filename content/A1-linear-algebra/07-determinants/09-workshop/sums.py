@@ -49,7 +49,7 @@ if __name__ == '__main__':
     order = (4, 3, 2, 1)
     assert sum(order[i] > order[j] for i in range(4) for j in range(i + 1, 4)) == 6
     assert det([[2, 1, 0], [4, 5, 0], [7, 9, 3]]) == 18
-    assert det([[3 - 4, 0], [0, 1 + 1]]) == -2 and det([[1 - 4, 0], [0, 3 + 1]]) == -12
+    assert det([[3 - 4, 0], [0, 1 + 1]]) == -2 and det([[1 - 1, 0], [0, 3 + 4]]) == 0 and det([[-1, 0], [0, 4]]) == -4
     assert det([[3, 0], [0, 1]]) == det([[1, 0], [0, 3]]) == 3 and det([[-4, 0], [0, 1]]) == -4
     assert send([[1, 5], [0, 1]], 0, 1) == (5, 1) and round(sqrt(26), 1) == 5.1
     assert len(str(2 ** 1000)) == 302

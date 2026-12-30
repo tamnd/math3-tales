@@ -14,7 +14,7 @@ TEXT = {
                        'Expansion along column 1. Without signs 40 - 6 - 4 = 30, with signs 40 + 6 - 4 = 42', 'A matrix of size 4. The last column has three zeros and a 3. The remaining 3 by 3 block is the tower',
                        'A tree with 1, 4, 12 and 24 branches', 'Five steps: choose a line, cross out, minor, chessboard, add up']),
     'vi': dict(east='đông', north='bắc', up='cao', edges=['cạnh thứ nhất', 'cạnh thứ hai', 'cạnh thứ ba'], sack='1 bao', ask='Mấy bao lông vũ?', lake='mặt hồ', whole='42', sum='gộp lại', forgot='khi quên dấu', right='khi đủ dấu',
-               row='hàng', col='cột', white='trắng: cộng', black='đen: trừ', size='cỡ', number='con số', zero='× 0', old='tòa tháp lúc nãy', volume='thể tích',
+               row='hàng', col='cột', white='trắng: cộng', black='đen: trừ', size='cỡ', number='số đứng riêng', zero='× 0', old='tòa tháp lúc nãy', volume='thể tích',
                road=[('Chọn một hàng', 'hoặc cột, nhiều số 0'), ('Gạch bỏ', 'hàng và cột của số'), ('Định thức con', 'đo phần còn lại'), ('Bàn cờ', 'cho biết dấu'), ('Cộng lại', 'lối nào cũng ra một số')],
                titles=['Cái tháp nghiêng có ba cạnh (2, 0, 1), (3, 4, 0) và (1, 2, 5), và một bao chứa một mét khối',
                        'Ba bản của ma trận. Mỗi bản gạch bỏ hàng 1 và một cột, các định thức con là 20, 15 và 2',
@@ -65,13 +65,23 @@ def tower(t, num):
     return s
 
 
+def cross(s, x, y, n, i, j, w, h):
+    """Two red lines through row i and column j. They stop at the chosen number, so that it can be read."""
+    cx, cy, right, foot = x + j * (w + 5) + w / 2, y + i * (h + 5) + h / 2, x + n * (w + 5) - 5, y + n * (h + 5) - 5
+    for a, b in ((x, cx - w / 2), (cx + w / 2, right)):
+        if b - a > 6:
+            s.line(a, cy, b, cy, RED, 2)
+    for a, b in ((y, cy - h / 2), (cy + h / 2, foot)):
+        if b - a > 6:
+            s.line(cx, a, cx, b, RED, 2)
+
+
 def crossed(s, x, y, m, i, j, w=42, h=36):
     """A matrix with row i and column j crossed out."""
     n = len(m)
     s.matrix(x, y, [[str(c).replace('-', '−') for c in r] for r in m], w, h,
              lambda a, b: (ORANGE, .4) if (a, b) == (i, j) else (BLUE, .2) if a != i and b != j else ('#ffffff', 0))
-    s.line(x, y + i * (h + 5) + h / 2, x + n * (w + 5) - 5, y + i * (h + 5) + h / 2, RED, 2)
-    s.line(x + j * (w + 5) + w / 2, y, x + j * (w + 5) + w / 2, y + n * (h + 5) - 5, RED, 2)
+    cross(s, x, y, n, i, j, w, h)
 
 
 def first_row(t, num):
@@ -157,8 +167,7 @@ def last_column(t, num):
     s = Sheet(700, 230)
     w, h = 54, 42
     s.matrix(60, 24, [[str(c) for c in r] for r in CASTLE], w, h, lambda i, j: (BLUE, .2) if i < 3 and j < 3 else (ORANGE, .4) if (i, j) == (3, 3) else ('#ffffff', 0))
-    s.line(60, 165 + h / 2, 291, 165 + h / 2, RED, 2)
-    s.line(237 + w / 2, 24, 237 + w / 2, 207, RED, 2)
+    cross(s, 60, 24, 4, 3, 3, w, h)
     for i in range(3):
         s.text(312, 24 + i * (h + 5) + h / 2 + 6, t['zero'], GREY, at='start', size=16)
     s.text(312, 165 + h / 2 + 6, '+ 3 ×', at='start', bold=True, size=18)

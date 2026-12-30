@@ -19,9 +19,9 @@ Oliver could have done this by elimination, and he said so. But the appendix doe
 
 $$\mathbf a_1=\begin{pmatrix}2\\1\end{pmatrix},\qquad \mathbf a_2=\begin{pmatrix}1\\3\end{pmatrix},\qquad \mathbf b=\begin{pmatrix}7\\11\end{pmatrix}$$
 
-The slip now says $x\mathbf a_1+y\mathbf a_2=\mathbf b$. We walk $x$ steps of the kind $\mathbf a_1$ and $y$ steps of the kind $\mathbf a_2$, and we arrive at $\mathbf b$. Both unknown lengths have become numbers of steps.
+The slip now says $x\mathbf a_1+y\mathbf a_2=\mathbf b$. We can draw this. The length of the first row goes to the right and the length of the second row goes upwards, both in hands. We walk $x$ steps of the kind $\mathbf a_1$ and $y$ steps of the kind $\mathbf a_2$, and we arrive at $\mathbf b$. Both unknown lengths have become numbers of steps.
 
-![Figure 2. To the point (7, 11) with red steps and grey steps. How many of each?](figs/02-en.svg)
+![Figure 2. We want to reach the point (7, 11) with red steps and grey steps. How many of each? One of each kind is drawn.](figs/02-en.svg)
 
 The appendix wants three fields. The first has the two columns as its sides. For the second we take the red column out and put $\mathbf b$ in its place. For the third we put $\mathbf b$ in the place of the grey column.
 
@@ -80,7 +80,7 @@ Oliver now liked the appendix so much that he looked for more slips. He found on
 
 The second row is the first one, laid twice. It tells nothing new. A red stone could have one hand and a grey one five, or two and three, or three and one, and the slip would be content each time. If the second row were $15$ hands long, the slip would contradict itself, and no stones would fit.
 
-In both cases the two columns $(2,4)$ and $(1,2)$ lie on one line, and the first field is flat. We must not divide by $0$, so the rule is silent.
+In both cases the two columns $(2,4)$ and $(1,2)$ lie on one line, and the first field is flat. We must not divide by $0$, so the rule cannot answer.
 
 ![Figure 5. Each row of a slip is a line of possible lengths. The lines meet in one point, or they are the same line, or they never meet.](figs/05-en.svg)
 
@@ -90,7 +90,7 @@ In both cases the two columns $(2,4)$ and $(1,2)$ lie on one line, and the first
 | 7 and 14, the same row twice | 0 | 0 and 0 | endlessly many |
 | 7 and 15, a contradiction | 0 | −1 and 2 | none |
 
-One could think that three zeros always mean endlessly many answers. For three kinds of stones this is wrong. If $x+y+z$ is $1$ in the first row, $2$ in the second and $3$ in the third, then all four determinants are $0$ and still nothing fits. When the first field is $0$, one has to go back to elimination, which shows which of the two cases it is.
+One could think that three zeros always mean endlessly many answers. For three kinds of stones this is wrong. If $x+y+z$ is $1$ in the first row, $2$ in the second and $3$ in the third, then all four determinants are $0$ and still nothing fits. So this is how to read the table. If the first field is $0$ and another one is not, no lengths fit, because $x\times0$ is never $-1$. If all of them are $0$, one has to go back to elimination, which shows which of the two cases it is.
 
 ## One table for all slips
 
@@ -100,11 +100,17 @@ $$x=\frac{3b_1-b_2}{5},\qquad y=\frac{-b_1+2b_2}{5}$$
 
 This answers every slip with the same stones in the same rows. For $7.5$ and $11$ it gives $x=2.3$ and $y=2.9$. We also see what a mistake does. Half a hand too much in the first row makes the red stone $0.3$ longer and the grey one $0.1$ shorter. If the number below the line were much smaller than $5$ and the numbers above it stayed as they are, the same mistake would do much more harm.
 
-The four numbers $3$, $-1$, $-1$, $2$, divided by $5$, are the inverse of the matrix, the way back of tale 7.6. They are the cofactors of tale 7.5, and this is no accident. In the field for $x$, the column $\mathbf b$ stands where column 1 had been. If we expand along it, each $b$ is multiplied by the cofactor of its place. So the cofactors of *column* 1 make *row* 1 of the inverse. The whole table of cofactors has to be turned, rows into columns, and then divided by the determinant:
+The four numbers $3$, $-1$, $-1$, $2$, divided by $5$, are the inverse of the matrix, the way back of tale 7.6. They are the cofactors of tale 7.5. In the field for $x$, the column $\mathbf b$ stands where column 1 had been. If we expand along it, each $b$ is multiplied by the cofactor of its place. When one row and one column of a matrix of size 2 are crossed out, a single number is left, and it counts as a determinant of size 1. So $b_1$ is multiplied by $3$ and $b_2$ by $-1$.
+
+The cofactors of *column* 1 have become *row* 1 of the inverse. Therefore the whole table of cofactors has to be turned, rows into columns. With our stones one cannot see this, because the table looks the same before and after. But take the rows $(2,5)$ and $(1,3)$. Their cofactors have the rows $(3,-1)$ and $(-5,2)$, and the turned table has the rows $(3,-5)$ and $(-1,2)$. The determinant is $1$, so this is already the inverse.
+
+With three kinds of stones it goes the same way. Let the rows of a new slip be $5$, $5$ and $2$ hands long. In the first there are one red stone and two grey ones, in the second one grey and three white, and in the third one red and one white. For the place in row 1 and column 2 we cross out that row and that column. The minor is $0\times1-3\times1=-3$, the square is black, and the cofactor is $3$. The three cofactors of row 1 are $1$, $3$ and $-1$, so the determinant is $1\times1+2\times3+0\times(-1)=7$. All nine of them, turned and divided by $7$, make the inverse:
 
 $$A=\begin{pmatrix}1&2&0\\0&1&3\\1&0&1\end{pmatrix},\qquad A^{-1}=\frac17\begin{pmatrix}1&-2&6\\3&1&-3\\-1&2&1\end{pmatrix}$$
 
-![Figure 6. Three kinds of stones. The table of cofactors is turned, and then it answers the slip with the lengths 5, 5 and 2.](figs/06-en.svg)
+The first row gives the red stone: $(1\times5-2\times5+6\times2)/7=1$. In the same way the grey stone is $2$ hands long and the white one $1$.
+
+![Figure 6. Three kinds of stones. The table of cofactors is turned, multiplied by the rows 5, 5, 2 of the slip and divided by 7. The lengths of the stones are 1, 2 and 1.](figs/06-en.svg)
 
 The turned table of cofactors is called the **adjugate**, $\operatorname{adj}A$. It contains no fractions if $A$ contains none. So if all numbers in $A$ are whole numbers and the determinant is $1$ or $-1$, the inverse has only whole numbers too. Teachers look for such a matrix when they want an exercise with whole answers.
 
@@ -112,7 +118,7 @@ The turned table of cofactors is called the **adjugate**, $\operatorname{adj}A$.
 
 Oliver had a last idea. He wanted to do all his homework by this method from now on, and also the homework of a shipyard that he had read about, with a hundred unknowns.
 
-For a hundred unknowns the rule needs $101$ determinants: the first one, and one more for each unknown. Done by elimination, each of them costs about $670{,}000$ steps, together $67$ million. But if one eliminates in the system itself, all hundred unknowns come out for little more than a single $670{,}000$. And if the numbers are rounded, the rule can also lose more digits than a careful elimination.
+For a hundred unknowns the rule needs $101$ determinants: the first one, and one more for each unknown. Done by elimination, each of them costs about $670{,}000$ steps, together $67$ million. But if one eliminates in the system itself, all hundred unknowns come out for little more than a single $670{,}000$. And if the numbers are rounded, the rule can also lose more digits than a careful elimination, because the two determinants of a fraction are rounded separately.
 
 ![Figure 7. The work for 100 unknowns. Each small square is one elimination.](figs/07-en.svg)
 
@@ -138,12 +144,12 @@ So the method had never been a secret. The book is about curves, and Mr Cramer d
 | And find another place to look.
 | If not, one column leaves its place
 | And lets the right side fill the space.
-| Now measure what the new field shows,
-| Divide, and one more length one knows.
+| Now measure this one too. Divide,
+| And one stone has no more to hide.
 | Put back the column. Do the same
 | For every stone that has a name.
-| For two or three the way is short.
-| A hundred is another sort.
+| For two or three it takes no time.
+| A hundred will not fit this rhyme.
 :::
 
 When the professor put the book back, he opened the wrong door of his cupboard. Behind it stood a town. It had a church, a baker, a round pond and, on the side of its board, a knob with the numbers from 1 to 3. The surveyor had measured many fields with two sides, but he had never seen a pond with sides. What would happen to the pond if somebody turned the knob?
@@ -156,7 +162,7 @@ When the professor put the book back, he opened the wrong door of his cupboard. 
 >
 > **Zero.** If $\det A=0$, then $A\mathbf x=\mathbf b$ has no solution or infinitely many.
 
-The small $i$ in $x_i$ counts the unknowns, and in $A_i$ it says which column has been replaced. In $C_{ji}$ the two indices stand in the other order, and this is the turning of the table.
+The small $i$ in $x_i$ counts the unknowns, and in $A_i$ it says which column has been replaced. In $C_{ji}$ the two indices stand in the other order, and this is the turning of the table. Why is $A\operatorname{adj}A=(\det A)\,I$? Row 1 of $A$ times column 1 of the turned table is the expansion along row 1, and it gives $\det A$. Row 1 times column 2 is the expansion of a matrix in which row 2 is a copy of row 1, and it gives $0$. In the last statement there are never exactly two solutions: if two points fit, every point on the line through them fits as well.
 
 ## Alice's notebook
 

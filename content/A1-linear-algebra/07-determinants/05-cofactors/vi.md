@@ -17,7 +17,7 @@ Với một mảnh ruộng thì bác thuộc lòng cách tính, chỉ cần $ad-
 
 Với ma trận này, công thức dài ở truyện 7.4 có sáu tích. Mỗi tích lấy một số ở mỗi hàng và mỗi cột, như khách chia nhau ghế ngồi. Cô bé Alice xếp sáu tích ấy thành nhóm, tùy theo hàng thứ nhất chọn số nào.
 
-Giả sử hàng 1 lấy số ở cột 1, tức là số $2$. Thế là cột 1 đã có chủ. Hàng 2 và hàng 3 chỉ còn cột 2 và cột 3 để chọn. Hai hàng ấy chọn thế nào thì gộp lại cũng thành một định thức, nhưng nhỏ hơn, chỉ có bốn số. Muốn thấy bốn số ấy, ta gạch bỏ hàng 1 và cột 1.
+Giả sử hàng 1 lấy số ở cột 1, tức là số $2$. Thế là cột 1 đã có chủ. Hàng 2 và hàng 3 chỉ còn cột 2 và cột 3 để chọn. Có hai cách chọn, cho hai tích $2\times4\times5$ và $-2\times0\times2$. Đưa số $2$ chung ra ngoài thì còn $4\times5-0\times2$. Đó lại là một định thức, nhưng nhỏ hơn, chỉ có bốn số. Muốn thấy bốn số ấy, ta gạch bỏ hàng 1 và cột 1.
 
 ![Hình 2. Hàng thứ nhất có ba cách chọn. Gạch bỏ hàng và cột của số được chọn thì còn lại bốn số.](figs/02-vi.svg)
 
@@ -29,15 +29,19 @@ Sau đó nhân mỗi định thức con với con số đã chọn ở hàng 1 r
 
 $$\det A=2\times20-0\times15+1\times2=42$$
 
-Tháp cần $42$ bao lông vũ. Số $0$ thật dễ chịu. Số ấy xóa luôn cả định thức con đi kèm, nên thật ra chẳng cần tính số $15$ làm gì.
+Tháp cần $42$ bao lông vũ. Số $0$ thật được việc. Số ấy xóa luôn cả định thức con đi kèm, nên chẳng cần tính số $15$ làm gì.
 
-Có thể nhìn tận mắt các phần này. Cạnh thứ nhất $(2,0,1)$ đi $2$ về phía đông và $1$ lên cao. Vậy ta tách tháp thành hai cái tháp có chung cạnh thứ hai và cạnh thứ ba. Một tháp có cạnh thứ nhất là $(2,0,0)$, tháp kia có $(0,0,1)$. Ở tháp đầu, ta đẩy hai cạnh còn lại theo phương đông cho đến khi chúng không lệch về phía đông chút nào nữa. Khi đó mặt đáy là một mảnh nằm trong mặt phẳng bắc và cao, có hai cạnh $(4,0)$ và $(2,5)$, diện tích đúng bằng định thức con $20$. Đi về phía đông $2$ mét thì được $40$. Tháp kia được $2$. Trong hình trông cũng to chẳng kém, nhưng tháp này mỏng như một cánh cửa.
+Có thể nhìn tận mắt các phần này. Cạnh thứ nhất $(2,0,1)$ đi $2$ về phía đông và $1$ lên cao. Vậy ta tách tháp thành hai cái tháp có chung cạnh thứ hai và cạnh thứ ba. Một tháp có cạnh thứ nhất là $(2,0,0)$, tháp kia có $(0,0,1)$. Ở tháp đầu, ta đẩy hai cạnh còn lại theo hướng đông tây cho đến khi chúng không lệch về phía đông chút nào nữa. Khi đó mặt đáy là một mảnh nằm trong mặt phẳng bắc và cao, có hai cạnh $(4,0)$ và $(2,5)$, diện tích đúng bằng định thức con $20$. Nhân với $2$ mét theo hướng đông, ta được thể tích $40$. Tháp kia có thể tích $2$. Trong hình trông cũng to chẳng kém, nhưng tháp này mỏng như một cánh cửa.
 
 ![Hình 3. Tháp lớn bằng hai cái tháp đơn giản hơn gộp lại.](figs/03-vi.svg)
 
 ## Phía bên kia của tháp
 
-Ông chủ ưng con số ấy, nhưng ông là người cẩn thận nên đòi tính lại một lần nữa từ phía khác. Oliver nhận việc này. Điều gì đúng với hàng thì cũng đúng với cột, vậy cậu đi dọc cột thứ nhất, qua các số $2$, $3$ và $1$. Cậu gạch, cậu nhân, cậu cộng tất cả lại, và được
+Ông chủ ưng con số ấy, nhưng ông là người cẩn thận nên đòi tính lại một lần nữa từ phía khác. Oliver nhận việc này. Điều gì đúng với hàng thì cũng đúng với cột, vậy cậu đi dọc cột thứ nhất, qua các số $2$, $3$ và $1$. Số $2$ vẫn có định thức con $20$ như lúc nãy. Với số $3$, cậu gạch bỏ hàng 2 và cột 1. Với số $1$, cậu gạch bỏ hàng 3 và cột 1:
+
+$$M_{21}=0\times5-1\times2=-2,\quad M_{31}=0\times0-1\times4=-4$$
+
+Cậu nhân, cậu cộng tất cả lại, và được
 
 $$2\times20+3\times(-2)+1\times(-4)=30$$
 
@@ -57,9 +61,9 @@ Từ bữa sáng đến giờ cái tháp đã mất mười hai mét khối. Ôn
 | Ông chủ đi vòng đo.
 |
 | Alice nhìn tờ giấy,
-| Thấy ô đen giữa hàng:
+| Chỉ ô đen hàng hai:
 | "Tháp có co đâu ạ,
-| Quên đổi dấu rõ ràng!"
+| Dấu trừ bị bỏ ngoài!"
 :::
 
 Cái tháp vẫn to như cũ. Chỗ sai nằm ở số $3$ của hàng 2. Lẽ ra số ấy phải mang dấu trừ:
@@ -97,7 +101,7 @@ Cách tháo một định thức ra như vậy gọi là **khai triển Laplace*
 
 ## Tìm hàng nhiều số 0 nhất
 
-Hàng nào, cột nào cũng cho một đáp số thì cứ chọn chỗ đỡ phải làm nhất. Hãy xem một ma trận cỡ 4, mỗi hàng bốn số. Không ai xây nổi cái tháp có bốn phương, nhưng tờ giấy thì không phàn nàn:
+Hàng nào, cột nào cũng cho một đáp số thì cứ chọn chỗ đỡ phải làm nhất. Hãy xem một ma trận cỡ 4, mỗi hàng bốn số. Không ai xây nổi cái tháp bốn chiều, nhưng cách tính thì vẫn thế:
 
 $$\begin{pmatrix}2&0&1&0\\3&4&0&0\\1&2&5&0\\7&8&9&3\end{pmatrix}$$
 
@@ -109,24 +113,24 @@ Hàng nào cũng ít số $0$ thì ta tự tạo thêm. Đẩy không làm đổ
 
 ## Quá nhiều phòng
 
-Oliver đã định vẽ một bản kế hoạch cho cỡ 20. Cậu nghĩ cứ mỗi bước bài toán lại nhỏ đi, thế thì việc phải ít dần. Nhưng mỗi bước cũng sinh thêm nhiều bài toán. Một định thức cỡ 4 có bốn định thức con cỡ 3. Mỗi cái lại có ba định thức con cỡ 2, thành mười hai cái, và dưới cùng là $24$ con số lẻ loi.
+Oliver đã định vẽ một bản kế hoạch cho cỡ 20. Cậu nghĩ cứ mỗi bước bài toán lại nhỏ đi, thế thì việc phải ít dần. Nhưng mỗi bước cũng sinh thêm nhiều bài toán. Một định thức cỡ 4 có bốn định thức con cỡ 3. Mỗi cái lại có ba định thức con cỡ 2, thành mười hai cái, và dưới cùng là $24$ con số đứng riêng.
 
 ![Hình 7. Một định thức cỡ 4 tách thành 4 định thức cỡ 3, 12 định thức cỡ 2 và 24 con số.](figs/07-vi.svg)
 
-Ở cỡ 20, bản kế hoạch ấy cần chừng $6\,600\,000\,000\,000\,000\,000$ phép tính, kể cả nhân lẫn cộng. Máy tính làm một tỷ phép tính mỗi giây cũng phải chạy hơn hai trăm năm. Phép khử chỉ cần khoảng năm nghìn phép tính để ra cùng con số ấy. Vậy chọn cách nào là tùy ma trận.
+Ở cỡ 20, bản kế hoạch ấy cần chừng $6\,600\,000\,000\,000\,000\,000$ phép tính, kể cả nhân lẫn cộng. Máy tính làm một tỷ phép tính mỗi giây cũng phải chạy hơn hai trăm năm. Ở truyện 7.3, nếu viết công thức dài ra từng tích một, máy ấy phải chạy hơn 1500 năm. Bản kế hoạch nhanh hơn vì các tích trong cùng một định thức con được tính chung. Phép khử chỉ cần khoảng năm nghìn phép tính để ra cùng con số ấy. Vậy chọn cách nào là tùy ma trận.
 
 | Ma trận | Nên dùng | Vì sao |
 |---|---|---|
 | Cỡ 2 hoặc 3 | Khai triển | Chỉ có vài tích |
-| Nhiều số 0 | Khai triển theo hàng hoặc cột vắng nhất | Cả định thức con biến mất |
+| Nhiều số 0 | Khai triển theo hàng hoặc cột nhiều số 0 nhất | Cả định thức con biến mất |
 | Có chữ | Khai triển | Khử thì phải chia cho một chữ có thể bằng 0 |
 | Lớn và đầy số | Phép khử | Số định thức con tăng nhanh như $n!$ |
 
-Dòng thứ ba của bảng sẽ quan trọng nhất ở phần sau cuốn sách. Một chữ cho phép ta hỏi về rất nhiều ma trận cùng một lúc. Với $t$ nào thì cái kho này bẹp?
+Dòng nói về chữ sẽ quan trọng nhất ở phần sau cuốn sách. Một chữ cho phép ta hỏi về rất nhiều ma trận cùng một lúc. Với $t$ nào thì cái tháp này bẹp?
 
 $$\det\begin{pmatrix}t&1&0\\1&t&1\\0&1&t\end{pmatrix}=t\,(t^2-1)-1\,(t-0)=t^3-2t$$
 
-Kho bẹp khi $t^3-2t=0$, tức là khi $t=0$, $t=\sqrt2$ hoặc $t=-\sqrt2$. Ta không phải thử một con số nào.
+Tháp bẹp khi $t^3-2t=t\,(t^2-2)=0$. Một tích bằng $0$ thì phải có một thừa số bằng $0$. Vậy $t=0$ hoặc $t^2=2$, tức là $t=0$, $t=\sqrt2$ hoặc $t=-\sqrt2$. Ta không phải thử một con số nào.
 
 ## Con đường đã đi
 
@@ -137,14 +141,14 @@ Chiều tối, lông vũ được chở đến, đúng bốn mươi hai bao, và
 ::: {.verse}
 **Cách chia một tòa lâu đài**
 
-| Tìm hàng, tìm cột nhiều không,
-| Mỗi con số gạch hai dòng dọc ngang.
-| Phần còn lại nhỏ gọn gàng,
-| Đo xong nhân với số đang xét này.
-| Gặp ô trắng, cộng luôn tay,
-| Gặp ô đen, nhớ trừ ngay cho rành.
-| Số sau cũng vậy, đi nhanh,
-| Phần nào còn lớn chia thành nhỏ hơn.
+| Tìm nơi nhiều nhất số 0,
+| Gặp con số khác, gạch chồng hai đường.
+| Phần còn lại, cứ đo lường,
+| Nhân vào số ấy, dấu nhường bàn cờ.
+| Đen trừ, trắng cộng, đừng ngờ,
+| Phần nào còn lớn, lại nhờ gạch thêm.
+| Lâu đài tháo đến nửa đêm,
+| Cất vào túi áo, nhẹ êm ra về.
 :::
 
 Đường về nhà đi qua hai cái cổng, cái nọ đứng sát sau cái kia. Mảnh đất nào qua cổng thứ nhất thì lúc ra rộng gấp sáu. Cổng thứ hai làm mọi mảnh đất rộng gấp đôi. Oliver đi qua cả hai, miệng đã lẩm nhẩm cộng. Cộng như thế có đúng không?
@@ -166,7 +170,7 @@ Số $a_{ij}$ nằm ở hàng $i$, cột $j$, và chỉ số đứng trước lu
 | Định thức con | Hai vạch gạch chéo nhau và phần còn lại | Đưa một định thức lớn về định thức nhỏ hơn |
 | Phần bù đại số | Định thức con nằm trên đúng ô bàn cờ | Đưa mỗi định thức con vào với đúng dấu |
 | Khai triển Laplace | Sáu cách viết trên tường, cách nào cũng ra 42 | Bắt đầu từ hàng nào, cột nào cũng được |
-| Hàng nhiều số 0 | Phòng mới sau ba cánh cửa trống | Đỡ phải tính cả định thức con |
+| Hàng nhiều số 0 | Cột có ba số 0 nằm trên số 3 | Đỡ phải tính cả định thức con |
 | Tạo số 0 trước | Đẩy một cái rồi bút chì mới gạch | Kết hợp phép khử với khai triển |
 | Số phép tính | Cái cây có 24 chiếc lá | Chỉ dùng cho ma trận nhỏ, nhiều số 0 hoặc có chữ |
 
@@ -186,6 +190,6 @@ Số $a_{ij}$ nằm ở hàng $i$, cột $j$, và chỉ số đứng trước lu
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Takakazu Seki" và "Matrices and determinants", MacTutor.*
 
-**Một Alice khác.** Charles Dodgson dạy toán ở Oxford. Với bút danh Lewis Carroll, ông viết cuốn sách về một cô bé tên là Alice, ra đời năm 1865. Một năm sau, ông công bố một cách mới để tính định thức, gọi là phép cô đặc. Cách này chỉ dùng những định thức cỡ 2 lấy từ các số đứng cạnh nhau, rồi chia cho các số ở giữa. Với cái tháp của chúng ta, bốn định thức nhỏ là $8$, $-4$, $2$ và $20$. Khi đó $8\times20-(-4)\times2=168$, chia cho số $4$ ở chính giữa thì được $42$. Nếu số ở giữa bằng $0$ thì cách này tắc.
+**Một Alice khác.** Charles Dodgson dạy toán ở Oxford. Với bút danh Lewis Carroll, ông viết một cuốn sách về cô bé tên là Alice. Cuốn sách ra mắt năm 1865. Một năm sau, ông công bố một cách mới để tính định thức, gọi là phép cô đặc. Cách này chỉ dùng những định thức cỡ 2 lấy từ các số đứng cạnh nhau, rồi chia cho các số ở giữa. Với cái tháp của chúng ta, bốn định thức nhỏ là $8$, $-4$, $2$ và $20$. Khi đó $8\times20-(-4)\times2=168$, chia cho số $4$ ở chính giữa thì được $42$. Nếu số ở giữa bằng $0$ thì cách này tắc.
 
 *Nguồn: E. W. Weisstein, "Condensation", MathWorld. C. L. Dodgson, "An Elementary Treatise on Determinants", 1867.*

@@ -3,9 +3,9 @@ title: When the Whole World Shrinks
 form: 2
 ---
 
-The town stood on a board as long as a bed, and its church was as high as a teapot. The professor had built it in a winter when he could not find his spectacles, so the streets were a little crooked, and the baker had two front doors. Everything in it had been made to measure. There was a ribbon round the square, paint on the roof of the bakery, and in the oven a tin with one spoonful of dough.
+The town stood on a board as long as a bed, and its church was as high as a teapot. The professor had built it in a winter when he could not find his spectacles, so the streets were a little crooked, and the bakery had two front doors. Behind one of them stood the baker, who was carved from wood and as long as a finger. Everything in it had been made to measure. There was a ribbon round the square, paint on the roof of the bakery, and in the oven a tin with one spoonful of dough.
 
-The knob on the side of the board stood at $1$. Oliver, who had eaten no breakfast, looked at the loaf and turned the knob to $2$. At once the town was twice as long, twice as wide and twice as high, and it no longer fitted into the cupboard. Only the ribbon, the paint and the dough had not grown, because they came from the real kitchen. Now they had to be ordered anew. Twice the ribbon, twice the paint and twice the dough, wrote Oliver, for twice the town. How much larger is a thing when the whole world round it is twice as large?
+The knob on the side of the board stood at $1$. Oliver, who had eaten no breakfast, looked at the dough and turned the knob to $2$. At once the town was twice as long, twice as wide and twice as high, and it no longer fitted into the cupboard. Only the ribbon, the paint and the dough had not grown, because they came from the real kitchen. Now they had to be ordered anew. Twice the ribbon, twice the paint and twice the dough, wrote Oliver, for twice the town. How much larger is a thing when the whole world round it is twice as large?
 
 ![Figure 1. A piece of the ribbon, a piece of the roof and a loaf, with the knob at 1 and at 2.](figs/01-en.svg)
 
@@ -18,10 +18,10 @@ The paint gave out in the middle of the roof. A roof is long and wide. Put a sma
 The dough was even worse off. The old loaf fits into the new tin eight times: four loaves on the bottom and four on top of them.
 
 ::: {.verse}
-**The Baker's Order**
+**Oliver's Order**
 
 | The knob was turned from one to two.
-|     The baker said, "That's clear.
+|     And Oliver said, "That's clear.
 | Twice ribbon, paint and dough will do,
 |     Since all is double here."
 |
@@ -32,7 +32,7 @@ The dough was even worse off. The old loaf fits into the new tin eight times: fo
 |
 | The dough, two spoonfuls, soft and white,
 |     Lay lonely in the tin.
-| The baker worked till late that night
+| And Oliver worked till late that night
 |     To put the last six in.
 :::
 
@@ -55,7 +55,7 @@ So "twice as large" says nothing until one knows what is measured. This also exp
 
 If somebody takes away one tenth of a cake, he has left nine tenths. The surveyor found this quite enough for a cake. But the knob does not cut slices. At $0.9$ it makes the cake shorter, narrower and lower, all by one tenth, and then only $0.9^3=0.729$ of it is left. More than a quarter has gone.
 
-Now a list with a hundred numbers is an arrow with a hundred directions. Nobody can bake in so many directions, but people who work with long lists do it on paper every day. Shorten each direction by one tenth, and there remains
+Now a list with a hundred numbers is an arrow with a hundred directions. If each of the numbers may lie anywhere between $0$ and $1$, all these lists together fill a box, just as all pairs of such numbers fill the unit square. Nobody can bake in so many directions, but people who work with long lists do it on paper every day. Shorten each direction of the box by one tenth, and there remains
 
 $$0.9^{100}\approx0.000027$$
 
@@ -69,7 +69,7 @@ The surveyor had not looked at the bakery at all. He stood in front of the pond.
 
 $$A=\begin{pmatrix}2&1\\0.5&1.5\end{pmatrix},\qquad\det A=2\times1.5-1\times0.5=2.5$$
 
-and out came an egg-shaped pond, an ellipse. The number $2.5$ belongs to a square that becomes a parallelogram. What right does it have to speak about ponds?
+and out came an egg-shaped pond, an ellipse. The number $2.5$ belongs to a square that becomes a parallelogram. What has it to do with ponds?
 
 Alice laid a net of small squares over the pond. A small square is only the unit square on another scale and in another place. The gate does the same with each of them: it makes a small parallelogram, and all these parallelograms are equal. Each one is $2.5$ times as large as its square. So the squares that lie wholly in the water become $2.5$ times as large together, and so do all the squares that touch the water. The pond lies between these two heaps, before the gate and behind it.
 
@@ -82,7 +82,9 @@ Alice laid a net of small squares over the pond. A small square is only the unit
 | 1/10 | 2.76 to 3.44 | 6.90 to 8.60 |
 | 1/50 | 3.06 to 3.21 | 7.64 to 8.02 |
 
-The finer the net, the less room there is between the two numbers. Only one number lies between them for every net, however fine. For the ellipse it is $2.5\times\pi\approx7.85$. This works for every pond whose edge can be caught so closely between small squares, also for a field with a wavy fence. That was the promise of tale 7.1. One number for the gate is enough for all fields, because all fields are made of small squares.
+The gap between the two numbers is made only of the squares that the edge cuts. They lie in a band along the edge, and if their sides are halved, the band is only about half as wide. So the gap can be made as small as we like: here it is $1.12$, then $0.68$, and in the last row $0.15$. Behind the gate each gap is $2.5$ times as large, and that shrinks to nothing as well. Therefore only one number lies between the two for every net. For the circle it is $\pi$, and for the ellipse it is $2.5\times\pi\approx7.85$.
+
+This works for every pond whose edge can be caught so closely, also for a field with a wavy fence. Such a field is not made of small squares, but it is caught between two heaps of them, and the gate multiplies both heaps by the same number. That was the promise of tale 7.1.
 
 If the determinant is negative, the town comes out like the town in a mirror. Then the hands of the church clock go the wrong way round, but the pond has a size and not a sign. So we take the number without its minus: $\operatorname{area}(A(S))=|\det A|\operatorname{area}(S)$, where $S$ is any field and $A(S)$ is what comes out. In space the same is true for volumes.
 
@@ -92,7 +94,7 @@ Three gates in the cupboard had the number $4$. Two of them stretch along the ax
 
 ![Figure 4. Three gates with the number 4, and what they make of the same round pond.](figs/04-en.svg)
 
-The first made a larger circle of it, the second a ditch, and the third an ellipse that leans. All three have the same water surface. The determinant is one number that has been made out of four, so it cannot remember them all. It tells how much there is and whether the picture has been turned over. It does not tell the shape.
+The first made a larger circle of it, the second a ditch, and the third an ellipse that leans. All three have the same water surface. The determinant is one number that has been made out of four, so it cannot remember them all. It tells how large the pond is and whether it has been turned over. A circle and a ditch are all the same to it.
 
 It also does not tell what is left when it is $0$. The professor pressed a button, and the gate $\operatorname{diag}(2,3,0)$ took the last direction from the town. The church, the bakery and the loaf became a street plan. The determinant is $2\times3\times0=0$, and there is indeed no dough left on a sheet of paper. But the sheet itself is $6$ times as large as the board had been. The number $0$ speaks only about volume. An area can still be there.
 
@@ -117,7 +119,11 @@ But look at a very small square at the height $y$, with the side $h$. Its width 
 | 2 | 4.1 | 4.01 | 4 |
 | 3 | 6.1 | 6.01 | 6 |
 
-Near each place the bending gate does nearly the same as a gate with a matrix, here with $1$ and $2y$ on the diagonal. The determinant of this matrix, $2y$, is the number of that place. It is called the **Jacobian determinant**. The condition $y\ge0$ was necessary: with negative heights, the streets at $-1$ and at $1$ would both land at $1$, and the town would lie double.
+Near each place the bending gate does nearly the same as a gate with a matrix. We find its columns with two tiny steps. If we go $h$ to the right, the point that comes out goes $h$ to the right as well and not upwards at all. This is $h$ times the column $(1,0)$. If we go $h$ upwards, the point that comes out goes nearly $2yh$ upwards and not to the right. This is $h$ times the column $(0,2y)$. So the matrix is
+
+$$\begin{pmatrix}1&0\\0&2y\end{pmatrix}$$
+
+Each entry says how many times as long as our step the way outside is. Such a number is a **slope**. The determinant of the matrix, $1\times2y-0\times0=2y$, is the number of that place. It is called the **Jacobian determinant**. The condition $y\ge0$ was necessary: with negative heights, the streets at $-1$ and at $1$ would both land at $1$, and the town would lie double.
 
 You have seen such a gate on the wall of a schoolroom. A flat map of the round earth cannot keep all sizes and shapes. The usual sea map keeps small shapes and lets the sizes grow. At forty-five degrees north its number is $2$, and at sixty degrees it is $4$. So a country there is drawn four times as large as an equally large one at the equator. Whoever knows the number of the place can divide by it.
 
@@ -127,46 +133,46 @@ You have seen such a gate on the wall of a schoolroom. A flat map of the round e
 
 ![Figure 8. One idea in five steps.](figs/08-en.svg)
 
-In the evening Oliver turned the knob back to $1$. The town went into its cupboard again. The dough did not shrink with it, and the baker, with eight spoonfuls in a tin for one, had bread on the ceiling. On the inside of the cupboard door the professor had written:
+In the evening Oliver turned the knob back to $1$. The town went into its cupboard again. The dough did not shrink with it. Eight spoonfuls sat in a tin for one, and the wooden baker stood in dough up to his hat. On the inside of the cupboard door the professor had written:
 
 ::: {.verse}
 **On the Cupboard Door**
 
 | Turn up the knob from one to two:
-| A fence grows twice, and that is true.
-| A roof grows four times, if you please,
-| And eight times bread, and eight times cheese.
-| Take nine tenths once, and most is there.
-| A hundred times: the plate looks bare.
-| A pond is round, but do not fret:
-| Small squares will count it, dry or wet.
-| One number may have many a shape,
-| And what is flat has no escape.
+| A double ribbon then will do.
+| The roof takes four pots, not a pair,
+| The tin takes eight, with none to spare.
+| Take nine tenths once, the loss is small.
+| A hundred times, it takes nearly all.
+| No side goes round a pond, and yet
+| It can be counted with a net.
+| A circle and a ditch can hold
+| One number. Which? You are not told.
 | A gate that bends has, place by place,
 | Its number for each bit of space.
 :::
 
-So one number was enough for the garden, the store, the tower, the lawn and the pond, and we shall meet it again in many later chapters. The professor went to bed and left the key of the hall on the table. Beside it lay a pack of cards, four straws and a note for the children: before you open a gate, can you say what it will do?
+So one number was enough for the garden, the store, the tower, the lawn and the pond, and we shall meet it again in many later chapters. The professor went to bed and left the key of the hall on the table. Beside it lay a pack of cards, four straws, a coin and a note for the children: before you open a gate, can you say what it will do?
 
 ## The mathematical secret
 
-> **Volume scaling.** Let $A$ be a real $n\times n$ matrix and let $S$ be a set in $\mathbb R^n$ that has a volume. Then $\operatorname{vol}(A(S))=|\det A|\operatorname{vol}(S)$. In particular $\det(sI_n)=s^n$. For $n=2$, volume means area.
+> **Volume scaling.** Let $\mathbb R^n$ be the set of all arrows with $n$ numbers. Let $A$ be a real $n\times n$ matrix and let $S$ be a set in $\mathbb R^n$ that has a volume. Then $\operatorname{vol}(A(S))=|\det A|\operatorname{vol}(S)$. In particular $\det(sI_n)=s^n$. For $n=2$, volume means area.
 >
 > **The sign.** If $\det A>0$, the map keeps the orientation. If $\det A<0$, it turns the orientation over.
 >
-> **Curved maps.** If a smooth map $F$ of $\mathbb R^n$ has at $\mathbf p$ the matrix of slopes $J_F(\mathbf p)$, then $|\det J_F(\mathbf p)|$ is its local factor for volumes at $\mathbf p$.
+> **Curved maps.** Let $F$ be a map from $\mathbb R^n$ to $\mathbb R^n$ whose slopes change without jumps, and let $J_F(\mathbf p)$ be the matrix of its slopes at the point $\mathbf p$. Then $|\det J_F(\mathbf p)|$ is its local factor for volumes at $\mathbf p$.
 
-$\mathbb R^n$ is the set of all arrows with $n$ numbers, and $A(S)$ is the set of all arrows $A\mathbf x$ with $\mathbf x$ in $S$. Column $j$ of $J_F(\mathbf p)$ says how fast $F$ moves if one goes from $\mathbf p$ in the direction of the $j$-th number alone. The full proof for sets with a curved edge says exactly what a volume is. It belongs to measure theory, in a later volume of the handbook. The story has shown its idea, the two heaps of small squares. A matrix that is not square, such as a sheet placed in space, has no determinant. Its columns still span an area, and Chapter 11 has the tools for it.
+$A(S)$ is the set of all arrows $A\mathbf x$ with $\mathbf x$ in $S$. Column $j$ of $J_F(\mathbf p)$ says how fast $F$ moves if one goes from $\mathbf p$ in the direction of the $j$-th number alone. For the gate of the story these are the two columns $(1,0)$ and $(0,2y)$. The full proof for sets with a curved edge says exactly what a volume is. It belongs to measure theory, in a later volume of the handbook. The story has shown its idea, the two heaps of small squares. A matrix that is not square has no determinant. An example is the matrix with three rows and two columns that places a flat sheet in space. Its columns still span an area, and Chapter 11 has the tools for it.
 
 ## Alice's notebook
 
 | Idea | Picture to remember | What it is for |
 |---|---|---|
 | $s^n$ | Four small roofs on the large one, eight loaves in the tin | Order the correct quantity for a larger or smaller model |
-| Many directions | Nearly all of the cake lies in the outer tenth | Be careful with "nearly everything" in long lists |
+| Many directions | In a box with a hundred directions nearly everything lies close to the walls | Be careful with "nearly everything" in long lists |
 | Every shape | A net of small squares goes through the gate with the pond | Find the area of an ellipse and of crooked fields |
 | Same number, other gate | Three ponds with the same water surface | Know what a determinant cannot tell |
-| Zero volume | The street plan of the town | See that a lower dimension may be left |
+| Zero volume | The street plan of the town | See that an area may be left when the volume is gone |
 | Jacobian determinant | Every street has its own number | Treat curved maps piece by piece |
 
 ## Think about it
@@ -185,6 +191,6 @@ $\mathbb R^n$ is the set of all arrows with $n$ numbers, and $A(S)$ is the set o
 
 *Source: The Model Village, Bourton-on-the-Water, page of the village. The numbers 81 and 729 are our own sums.*
 
-**Dinner for a giant.** In Jonathan Swift's "Gulliver's Travels" the sailor Gulliver comes to a land of very small people. Their mathematicians find that he is twelve times as tall as they are. They conclude, because the bodies are similar, that he needs as much food as $1{,}724$ of them. The idea is the one of the baker: twelve times in each of three directions. Only the number is not quite correct, for $12^3=1{,}728$. Four dinners are missing, and the book does not say who ate them.
+**Dinner for a giant.** In Jonathan Swift's "Gulliver's Travels" the sailor Gulliver comes to a land of very small people. Their mathematicians find that he is twelve times as tall as they are. They conclude, because the bodies are similar, that he needs as much food as $1{,}724$ of them. The idea is the one of the eight loaves: twelve times in each of three directions. Only the number is not quite correct, for $12^3=1{,}728$. Four dinners are missing, and the book does not say who ate them.
 
 *Source: J. Swift, "Gulliver's Travels", part I, chapter 3, Project Gutenberg, eBook 829.*

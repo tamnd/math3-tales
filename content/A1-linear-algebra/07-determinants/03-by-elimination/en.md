@@ -39,7 +39,7 @@ The last matrix has only zeros below its diagonal. The numbers $2$, $1$ and $2$ 
 
 $$\det A=2\times1\times2=4$$
 
-But the matrix still has some ones in its upper corner. Why may we forget them? Because they could be pushed away too. The last row is $(0,0,2)$. Half of it, taken from each of the other rows, makes the last column zero above the stair, and it touches nothing else. Then the second row clears the second column in the same way. What is left is an upright box with the edges $2$, $1$ and $2$.
+But the matrix still has some ones in its upper corner. Why may we forget them? Because they could be pushed away too. The last row is $(0,0,2)$. Take half of it away from each of the other rows. They become $(2,1,0)$ and $(0,1,0)$, and only the last column has changed. Then take the second row away from the first, which becomes $(2,0,0)$. What is left is an upright box with the edges $2$, $1$ and $2$.
 
 ![Figure 4. The crooked store and the upright box that it can be pushed into. Both hold 4 carts.](figs/04-en.svg)
 
@@ -47,7 +47,7 @@ In the picture the store looks much larger than the box. It is longer, but it is
 
 The last pushes change no stair, so nobody has to do them. It is enough to know that somebody could.
 
-And if a stair is $0$? Then the product is $0$, and the store is flat. Its stair is missing, and the rows below cannot supply the height that it lacks. All the edges lie in one plane, and not a single grain goes in.
+And if a stair is $0$? Then the product is $0$, and the store is flat. Look at the rows $(2,1,1)$, $(0,0,3)$ and $(0,0,2)$, where the middle stair is missing. The last two edges both go straight up, so they lie on one line. Three edges with only two directions lie in one plane, and not a single grain goes in.
 
 ## Half the grain is gone
 
@@ -80,7 +80,7 @@ A row is an edge of the store. If one edge becomes half as long, half of the vol
 
 $$\det\begin{pmatrix}2&1&1\\4&3&3\\2&2&4\end{pmatrix}=2\det\begin{pmatrix}2&1&1\\4&3&3\\1&1&2\end{pmatrix}=2\times2=4$$
 
-In a system of equations we may halve a row whenever we like, because the solutions stay the same. Here we do not look for solutions. We look for a volume, and so each step has its price.
+In a system of equations we may halve a row whenever we like, because the solutions stay the same. Here we do not look for solutions. We look for a volume, and only a push is free.
 
 | Step | What happens to the determinant | Why |
 |---|---|---|
@@ -98,26 +98,26 @@ The first stair is $0$. No multiple of the first row can make a zero under it, s
 
 ![Figure 6. The first two rows change places and the sign turns. Then two pushes make the staircase.](figs/06-en.svg)
 
-The stairs are $1$, $2$ and $2$. Their product is $4$, and with the price of the exchange we get $\det B=-4$. The store holds $4$ carts. The minus sign says only that the three edges were written down in a left-handed order, like the thumb and the next two fingers of a left hand.
+The stairs are $1$, $2$ and $2$. Their product is $4$, and with the price of the exchange we get $\det B=-4$. The store holds $4$ carts. The minus sign says only that the three edges were written down in a left-handed order, like the thumb, the first finger and the middle finger of a left hand.
 
-Sometimes no exchange helps. If every number from the stair downwards is $0$, there is nothing that could go first. Then the store is really flat, and the determinant is $0$.
+Sometimes no exchange helps. If every number from the stair downwards is $0$, there is nothing that could go first. The rows from there on have one direction too few, like $(0,0,3)$ and $(0,0,2)$ before. So the store is flat after all, and the determinant is $0$.
 
 ## The race
 
-One could also do without pushing. There is a formula that adds and subtracts products, as $ad-bc$ does for a field. For a store with three edges it has $6$ products. For $n$ edges it has $n!=1\times2\times\dots\times n$ of them. Alice and the professor made a race of it, at least on paper.
+One could also do without pushing. There is a formula that adds and subtracts products, as $ad-bc$ does for a field. For a store with three edges it has $6$ products. For $n$ edges it has $n!=1\times2\times\dots\times n$ of them. Professor Abel, who made the gates of the last two tales, had come to see the crooked stores, and he and Alice held a race on paper. Alice took the long formula and he took elimination. Every multiplication, division, addition and subtraction counted as one step. Six products of three numbers need $12$ multiplications, and $5$ more steps add them up. That is $17$. Our three pushes need $13$ steps and the product of the stairs needs $2$.
 
-| Size of the matrix | Products in the long formula | Steps of calculation in elimination |
-|---:|---:|---:|
-| 3 | 6 | 15 |
-| 5 | 120 | 74 |
-| 10 | 3,628,800 | 624 |
-| 20 | 2,432,902,008,176,640,000 | 5,149 |
+| Size of the matrix | Products in the long formula | Steps for the long formula | Steps for elimination |
+|---:|---:|---:|---:|
+| 3 | 6 | 17 | 15 |
+| 5 | 120 | 599 | 74 |
+| 10 | 3,628,800 | 36,287,999 | 624 |
+| 20 | 2,432,902,008,176,640,000 | 48,658,040,163,532,799,999 | 5,149 |
 
-![Figure 7. Each mark on the scale is a thousand times the one before it.](figs/07-en.svg)
+![Figure 7. The steps of both methods. Each mark on the scale is a thousand times the one before it, and 10⁹ is a one with nine zeros.](figs/07-en.svg)
 
-For the grain store the long formula wins. At size $5$ it has already lost. At size $20$, a computer that does a thousand million products in each second would need $77$ years for the formula. Elimination needs about $\tfrac23n^3$ steps for a large matrix, and here that is less than the time of a blink. For a matrix of numbers, computers today usually find the determinant in this way.
+For the grain store it is nearly a draw. At size $5$ the long formula is far behind. At size $20$, a computer that does a thousand million steps in each second would need more than $1{,}500$ years for it. Elimination needs about $\tfrac23n^3$ steps for a large matrix, and here that is less than the time of a blink. For a matrix of numbers, computers today usually find the determinant in this way.
 
-A computer must be careful with the answer, though. Take a machine that shortens each of $100$ directions to one tenth. Its determinant is $0.1^{100}$, a decimal with ninety-nine zeros after the point before the first other digit. It looks like zero, but nothing is flat, since we can make every direction ten times as long again. A small determinant does not mean that something is nearly flat. It can also mean that the unit is large or that there are many directions. Only a determinant that is exactly $0$ says that there is no way back.
+A computer must be careful with the answer, though. Take a machine that shortens each of $100$ directions to one tenth. Its determinant is $0.1^{100}$, a decimal with ninety-nine zeros after the point before the first other digit. It looks like zero, but nothing is flat, since we can make every direction ten times as long again. A small determinant does not mean that something is nearly flat. It can also mean that there are many directions, or that the unit is large: a garden has a small number in square kilometres. Only a determinant that is exactly $0$ says that there is no way back.
 
 ## The road so far
 
@@ -134,13 +134,13 @@ The owner ordered sacks for four carts of grain. On the door of the store, besid
 | Exchange two rows: the sign again.
 | And if you halve a row, take care
 | To keep the two outside somewhere.
-| Now only stairs are left to climb.
-| Go down them, one stair at a time,
+| When only stairs are left to you,
+| Begin on top and walk them through,
 | And as you go down, multiply.
 | A stair of nought? No room for rye.
 :::
 
-The professor had won the race with elimination, but he kept looking at the first column of the table. Where do six products come from, and why exactly six? The answer, he said, was a matter of who sits where, and one should ask some guests to dinner.
+The professor had won the race with elimination, but he kept looking at the number $6$ in the table. Where do six products come from, and why exactly six? The answer, he said, was a matter of who sits where, and one should ask some guests to dinner.
 
 ## The mathematical secret
 
@@ -152,7 +152,7 @@ The professor had won the race with elimination, but he kept looking at the firs
 >
 > **Cost.** For a large $n\times n$ matrix this takes about $\tfrac23n^3$ steps of calculation.
 
-The number $u_{22}$ is the one in row $2$ and column $2$, and the numbers $u_{11},u_{22},\dots$ are the diagonal, our stairs. The sign $(-1)^s$ is $+1$ if the number $s$ of exchanges is even, and $-1$ if it is odd. If a column has no number except $0$ from the stair downwards, that stair is $0$, and so is $\det A$.
+The number $u_{22}$ is the one in row $2$ and column $2$, and the numbers $u_{11},u_{22},\dots$ are the diagonal, our stairs. The sign $(-1)^s$ is $+1$ if the number $s$ of exchanges is even, and $-1$ if it is odd. If a column has only zeros from the stair downwards, that stair is $0$, and so is $\det A$.
 
 ## Alice's notebook
 

@@ -1,15 +1,15 @@
 """The eight pictures of A1 7.3, drawn from the two stores, the field and the race."""
-from math import factorial, log10
+from math import log10
 
 import kit
 from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
-from sums import BOX, FIELD, FIELD2, FIELD3, RACE, SECOND, SECOND1, SECOND2, SECOND3, STAIRS, STEP1, STEP2, STORE, TIDY, work
+from sums import BOX, FIELD, FIELD2, FIELD3, RACE, SECOND, SECOND1, SECOND2, SECOND3, STAIRS, STEP1, STEP2, STORE, TIDY, formula, work
 
 GRASS, STRAW, GREEN = '#7fa65a', '#e3bd62', '#4f8a3c'
 TEXT = {
     'en': dict(first='first edge', second='second edge', third='third edge', east='east', north='north', up='up', cart='one cart, 1 cubic metre', ask='How many carts?', area='area', carts='4 carts', two='2 carts',
-               row='row', price='the sign turns', swap='exchange', first2='rows 1 and 2', size='size', long='products in the long formula', short='steps of elimination', one='1', thousand='thousand', million='million', big=['10⁹', '10¹²', '10¹⁵', '10¹⁸'],
-               stairs='stairs', push='push', times=['1 push', '2 pushes', '3 pushes'],
+               row='row', price='the sign turns', swap='exchange', first2='rows 1 and 2', size='size', long='steps of the long formula', short='steps of elimination', one='1', thousand='thousand', million='million', big=['10⁹', '10¹²', '10¹⁵', '10¹⁸', '10²¹'],
+               stairs='stairs', push='push', times=['1 push', '2 more', '3 more'],
                road=[('Three edges', 'in three rows'), ('Push', 'to make zeros'), ('Exchange', 'only if a stair is 0'), ('Multiply', 'stair by stair'), ('The volume', 'with every price')],
                titles=['A crooked store with the edges (2, 1, 1), (4, 3, 3) and (2, 2, 4), and a cart that holds one cubic metre',
                        'A field with the sides (2, 1) and (1, 3), then with an upright second side, then a rectangle, 2 by 2.5. The area is 5 each time',
@@ -17,19 +17,19 @@ TEXT = {
                        'The store after no push, one push, three pushes and all pushes. The last one is an upright box, 2 by 1 by 2',
                        'The store with the third edge (2, 2, 4) holds 4 carts. With the edge (1, 1, 2) it holds 2 carts',
                        'Rows 1 and 2 of the second matrix change places and a minus sign appears. Two pushes give the stairs 1, 2, 2',
-                       'Bars for the sizes 3, 5, 10 and 20. The long formula grows from 6 to more than 10 to the power 18, elimination from 15 to 5,149',
+                       'Bars for the sizes 3, 5, 10 and 20. The long formula grows from 17 to more than 10 to the power 19, elimination from 15 to 5,149',
                        'Five steps: three edges, push, exchange only if a stair is 0, multiply, the volume']),
     'vi': dict(first='cạnh thứ nhất', second='cạnh thứ hai', third='cạnh thứ ba', east='đông', north='bắc', up='cao', cart='một xe, 1 mét khối', ask='Mấy xe thóc?', area='diện tích', carts='4 xe', two='2 xe',
-               row='hàng', price='dấu đổi', swap='đổi chỗ', first2='hàng 1 và 2', size='cỡ', long='số tích trong công thức dài', short='số phép tính khi khử', one='1', thousand='nghìn', million='triệu', big=['10⁹', '10¹²', '10¹⁵', '10¹⁸'],
-               stairs='bậc thang', push='đẩy', times=['đẩy 1 lần', 'đẩy 2 lần', 'đẩy 3 lần'],
+               row='hàng', price='dấu đổi', swap='đổi chỗ', first2='hàng 1 và 2', size='cỡ', long='số phép tính của công thức dài', short='số phép tính khi khử', one='1', thousand='nghìn', million='triệu', big=['10⁹', '10¹²', '10¹⁵', '10¹⁸', '10²¹'],
+               stairs='bậc thang', push='đẩy', times=['đẩy 1 lần', 'thêm 2 lần', 'thêm 3 lần'],
                road=[('Ba cạnh', 'viết thành ba hàng'), ('Đẩy', 'để có số 0'), ('Đổi chỗ', 'chỉ khi có bậc bằng 0'), ('Nhân', 'từng bậc thang'), ('Thể tích', 'tính đủ mọi giá')],
-               titles=['Kho thóc xiên có ba cạnh (2, 1, 1), (4, 3, 3) và (2, 2, 4), bên cạnh là chiếc xe chứa một mét khối',
+               titles=['Kho thóc nghiêng có ba cạnh (2, 1, 1), (4, 3, 3) và (2, 2, 4), bên cạnh là chiếc xe chứa một mét khối',
                        'Mảnh ruộng có hai cạnh (2, 1) và (1, 3), rồi cạnh thứ hai đứng thẳng, rồi thành hình chữ nhật 2 nhân 2,5. Diện tích luôn bằng 5',
                        'Ba lần đẩy biến ma trận của kho thành ma trận có số 0 dưới đường chéo chính 2, 1, 2',
                        'Kho lúc chưa đẩy, sau một lần, sau ba lần và sau mọi lần đẩy. Cuối cùng là cái hộp thẳng 2 nhân 1 nhân 2',
                        'Kho có cạnh thứ ba (2, 2, 4) chứa 4 xe. Kho có cạnh thứ ba (1, 1, 2) chỉ chứa 2 xe',
                        'Hàng 1 và hàng 2 của ma trận thứ hai đổi chỗ và hiện ra dấu trừ. Hai lần đẩy cho bậc thang 1, 2, 2',
-                       'Các thanh cho cỡ 3, 5, 10 và 20. Công thức dài tăng từ 6 lên hơn 10 mũ 18, phép khử từ 15 lên 5149',
+                       'Các thanh cho cỡ 3, 5, 10 và 20. Công thức dài tăng từ 17 lên hơn 10 mũ 19, phép khử từ 15 lên 5149',
                        'Năm bước: ba cạnh, đẩy, chỉ đổi chỗ khi có bậc bằng 0, nhân, thể tích']),
 }
 
@@ -80,7 +80,7 @@ def field(t, num):
     s, k = Sheet(700, 300), 46
     names = ((40, FIELD, '(2, 1)', '(1, 3)'), (285, FIELD2, '(2, 1)', f'(0, {num(2.5)})'), (515, FIELD3, '(2, 0)', f'(0, {num(2.5)})'))
     if num(2.5) == '2,5':
-        names = ((40, FIELD, '(2; 1)', '(1; 3)'), (285, FIELD2, '(2; 1)', '(0; 2,5)'), (515, FIELD3, '(2; 0)', '(0; 2,5)'))
+        names = ((40, FIELD, '(2, 1)', '(1, 3)'), (285, FIELD2, '(2, 1)', '(0; 2,5)'), (515, FIELD3, '(2, 0)', '(0; 2,5)'))
     for x0, (u, v), a, b in names:
         u, v = [float(c) for c in u], [float(c) for c in v]
 
@@ -174,14 +174,14 @@ def second(t, num):
 
 def race(t, num):
     s, k, x0 = Sheet(700, 380), 28, 80
-    for e in range(0, 19, 3):
+    for e in range(0, 22, 3):
         x = x0 + e * k
         s.line(x, 30, x, 318, GREY, 1, '3 5')
         s.text(x, 340, (t['one'], t['thousand'], t['million'], *t['big'])[e // 3], size=14)
     for i, n in enumerate(RACE):
         y = 38 + i * 70
         s.text(66, y + 31, f"{t['size']} {n}" if i == 0 else str(n), at='end', bold=True, size=16)
-        for value, colour, dy in ((factorial(n), ORANGE, 0), (work(n), BLUE, 25)):
+        for value, colour, dy in ((formula(n), ORANGE, 0), (work(n), BLUE, 25)):
             s.rect(x0, y + dy, log10(value) * k, 21, colour, opacity=.75)
             word = f'{value:,}' if num(2.5) == '2.5' else (f'{value:,}'.replace(',', '\u00a0') if value > 9999 else str(value))
             if value > 1e15:

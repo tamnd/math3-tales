@@ -17,7 +17,7 @@ He knew by heart how to do this for a field, where $ad-bc$ is enough. Can one fi
 
 The long formula of tale 7.4 has six products for this matrix. Each product takes one number from every row and every column, like guests who share the chairs. Alice sorted the six by the choice of the first row.
 
-Suppose that row 1 takes the number in column 1, which is $2$. Then column 1 is used up. The rows 2 and 3 have only the columns 2 and 3 left. Whatever they do there is a determinant again, but a smaller one, with four numbers. We find these four numbers if we cross out row 1 and column 1.
+Suppose that row 1 takes the number in column 1, which is $2$. Then column 1 is used up. The rows 2 and 3 have only the columns 2 and 3 left. They can do it in two ways, and the two products are $2\times4\times5$ and $-2\times0\times2$. Take the $2$ out of both, and $4\times5-0\times2$ is left. That is a determinant again, but a smaller one, with four numbers. We find these four numbers if we cross out row 1 and column 1.
 
 ![Figure 2. The first row has three choices. Cross out the row and the column of the chosen number, and four numbers are left.](figs/02-en.svg)
 
@@ -31,13 +31,17 @@ $$\det A=2\times20-0\times15+1\times2=42$$
 
 The tower needs $42$ sacks of feathers. The number $0$ was a pleasure. It wipes out its whole minor, so nobody had to calculate the $15$.
 
-One can also see these pieces with one's own eyes. The first edge $(2,0,1)$ goes $2$ to the east and $1$ up. So the tower may be broken into two towers with the same second and third edge. One has the first edge $(2,0,0)$ and the other has $(0,0,1)$. In the first one, the other two edges can be pushed along the east until they do not go east at all. The base is then a field in the plane of north and up, with the edges $(4,0)$ and $(2,5)$, and its area is the minor $20$. Two steps to the east make $40$ out of it. The other tower gives $2$. It looks nearly as large in the picture, but it is as flat as a door.
+One can also see these pieces with one's own eyes. The first edge $(2,0,1)$ goes $2$ to the east and $1$ up. So the tower may be broken into two towers with the same second and third edge. One has the first edge $(2,0,0)$ and the other has $(0,0,1)$. In the first one, the other two edges can be pushed along the east until they do not go east at all. The base is then a field in the plane of north and up, with the edges $(4,0)$ and $(2,5)$, and its area is the minor $20$. Two steps to the east make a volume of $40$ out of it. The other tower has the volume $2$. It looks nearly as large in the picture, but it is as flat as a door.
 
 ![Figure 3. The tower is as large as two simpler towers together.](figs/03-en.svg)
 
 ## The other side of the tower
 
-The owner liked the number, but he was a careful man, and he asked for it a second time from another side. Oliver took this over. Rows and columns have the same rights, so he went down the first column with the numbers $2$, $3$ and $1$. He crossed out and multiplied, he added up everything, and he got
+The owner liked the number, but he was a careful man, and he asked for it a second time from another side. Oliver took this over. Rows and columns have the same rights, so he went down the first column with the numbers $2$, $3$ and $1$. The $2$ had the minor $20$, as before. For the $3$ he crossed out row 2 and column 1, and for the $1$ he crossed out row 3 and column 1:
+
+$$M_{21}=0\times5-1\times2=-2,\quad M_{31}=0\times0-1\times4=-4$$
+
+He multiplied, he added up everything, and he got
 
 $$2\times20+3\times(-2)+1\times(-4)=30$$
 
@@ -97,7 +101,7 @@ This way of taking a determinant apart is called the **Laplace expansion**.
 
 ## The line with the most zeros
 
-If every line gives the same answer, we may take the one with the least work. Look at a matrix of size 4, with four numbers in each row. Nobody can build a tower in four directions, but the paper does not mind:
+If every line gives the same answer, we may take the one with the least work. Look at a matrix of size 4, with four numbers in each row. Nobody can build a tower in four directions, but the rules of calculation are the same:
 
 $$\begin{pmatrix}2&0&1&0\\3&4&0&0\\1&2&5&0\\7&8&9&3\end{pmatrix}$$
 
@@ -113,7 +117,7 @@ Oliver was already making a plan for size 20. Each step makes the problem smalle
 
 ![Figure 7. One determinant of size 4 becomes 4 of size 3, 12 of size 2 and 24 single numbers.](figs/07-en.svg)
 
-At size 20 the plan needs about $6{,}600{,}000{,}000{,}000{,}000{,}000$ steps of calculation, multiplications and additions together. A computer that does a thousand million in a second would work for more than two hundred years. Elimination needs about five thousand steps for the same number. So it depends on the matrix.
+At size 20 the plan needs about $6{,}600{,}000{,}000{,}000{,}000{,}000$ steps of calculation, multiplications and additions together. A computer that does a thousand million in a second would work for more than two hundred years. The long formula, written out product by product, took it more than 1,500 years in tale 7.3. The plan is faster, because all the products in one minor share their work. Elimination needs about five thousand steps for the same number. So it depends on the matrix.
 
 | The matrix | Better way | Why |
 |---|---|---|
@@ -122,11 +126,11 @@ At size 20 the plan needs about $6{,}600{,}000{,}000{,}000{,}000{,}000$ steps of
 | Letters in it | Expansion | Elimination would divide by a letter that may be 0 |
 | Large and full of numbers | Elimination | The number of minors grows like $n!$ |
 
-The third line of the table matters most later in this book. A letter can ask a question about many matrices at the same time. For which $t$ is this store flat?
+The line about letters matters most later in this book. A letter can ask a question about many matrices at the same time. For which $t$ is this tower flat?
 
 $$\det\begin{pmatrix}t&1&0\\1&t&1\\0&1&t\end{pmatrix}=t\,(t^2-1)-1\,(t-0)=t^3-2t$$
 
-It is flat when $t^3-2t=0$, that is, for $t=0$, for $t=\sqrt2$ and for $t=-\sqrt2$. We did not have to try a single number.
+It is flat when $t^3-2t=t\,(t^2-2)=0$. A product is $0$ only if one of its factors is $0$. So $t=0$ or $t^2=2$, and the second means $t=\sqrt2$ or $t=-\sqrt2$. We did not have to try a single number.
 
 ## The road so far
 
@@ -168,7 +172,7 @@ The number $a_{ij}$ stands in row $i$ and column $j$, and the first index is alw
 | Minor | Two crossed lines and what they leave | Turn a large determinant into a smaller one |
 | Cofactor | The minor on its square of the chessboard | Put each minor in with the correct sign |
 | Laplace expansion | Six walls of the tower, each with 42 | Begin with any row or any column |
-| A line with zeros | The new room behind three empty doors | Save whole minors |
+| A line with zeros | The column with three zeros above the 3 | Save whole minors |
 | Making zeros first | A push before the pencil crosses out | Join elimination and expansion |
 | Cost | The tree with 24 leaves | Keep the method for small, empty or lettered matrices |
 

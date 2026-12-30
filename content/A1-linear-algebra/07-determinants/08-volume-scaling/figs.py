@@ -8,18 +8,18 @@ GRASS, RED, STRAW, WATER = '#7fa65a', '#b8442f', '#e3bd62', '#8fb8d8'
 TEXT = {
     'en': dict(knob='knob at', ribbon='ribbon', roof='paint', loaf='dough', dirs='directions', left='what is left', pond='round pond', ellipse='ellipse', inside='wholly in the water', edge='cut by the edge',
                gate='gate', number='number 4', before='before', after='after', vol='volume 0', area='area 6 times as large', town='the town', earth='on the earth', chart='on the map', degree='degrees',
-               road=[('Knob', 's for each direction'), ('Small squares', 'one factor for all'), ('Any shape', '|det A| times'), ('Shape and rest', 'not in the number'), ('Curved gate', 'a number per place')],
+               road=[('Knob', 's for each direction'), ('Small squares', 'one factor for all'), ('Any shape', '|det A| times'), ('The shape', 'is not in the number'), ('Curved gate', 'a number per place')],
                titles=['One segment of ribbon, one roof panel and one loaf become two segments, four panels and eight loaves', 'The curve of the powers of 0.9 from 0 to 100 directions falls towards 0',
                        'A disk on a net of small squares and the ellipse on a net of small parallelograms', 'A round pond and its three images: a circle, a flat ellipse and a leaning ellipse, all with the same area',
                        'A small town of blocks becomes a flat plan', 'Three equal strips at the heights 0 to 3 become strips from 0 to 1, 1 to 4 and 4 to 9',
-                       'Three equal squares on the earth, and squares with the areas 1, 2 and 4 on the sea map', 'Five steps: knob, small squares, any shape, shape and rest, curved gate']),
+                       'Three equal squares on the earth, and squares with the areas 1, 2 and 4 on the sea map', 'Five steps: knob, small squares, any shape, what the number does not tell, curved gate']),
     'vi': dict(knob='núm ở số', ribbon='ruy băng', roof='sơn', loaf='bột', dirs='số chiều', left='phần còn lại', pond='ao tròn', ellipse='hình elip', inside='nằm trọn trong nước', edge='bị bờ ao cắt',
-               gate='cổng', number='số 4', before='trước cổng', after='sau cổng', vol='thể tích 0', area='diện tích gấp 6 lần', town='thị trấn', earth='trên trái đất', chart='trên bản đồ', degree='độ',
-               road=[('Núm vặn', 'mỗi chiều một số s'), ('Ô vuông nhỏ', 'cùng một hệ số'), ('Mọi hình', 'gấp |det A| lần'), ('Dạng, phần còn lại', 'con số chẳng nói'), ('Cổng cong', 'mỗi nơi một số')],
+               gate='cổng', number='số 4', before='trước khi qua cổng', after='sau khi qua cổng', vol='thể tích 0', area='diện tích gấp 6 lần', town='thị trấn', earth='trên Trái Đất', chart='trên bản đồ', degree='độ',
+               road=[('Núm vặn', 'mỗi chiều một số s'), ('Ô vuông nhỏ', 'cùng một hệ số'), ('Mọi hình', 'gấp |det A| lần'), ('Hình dạng', 'định thức không cho biết'), ('Cổng cong', 'mỗi nơi một số')],
                titles=['Một đoạn ruy băng, một tấm mái và một ổ bánh thành hai đoạn, bốn tấm và tám ổ', 'Đường cong của lũy thừa của 0,9 từ 0 đến 100 chiều đi xuống sát 0',
                        'Hình tròn trên lưới ô vuông nhỏ và hình elip trên lưới hình bình hành nhỏ', 'Ao tròn và ba ảnh của ao: hình tròn, hình elip dẹt và hình elip nghiêng, diện tích bằng nhau',
                        'Một thị trấn nhỏ bằng khối thành một tấm bản đồ phẳng', 'Ba dải bằng nhau ở độ cao từ 0 đến 3 thành ba dải từ 0 đến 1, từ 1 đến 4 và từ 4 đến 9',
-                       'Ba ô vuông bằng nhau trên trái đất, và ba ô vuông có diện tích 1, 2 và 4 trên bản đồ đi biển', 'Năm bước: núm vặn, ô vuông nhỏ, mọi hình, dạng và phần còn lại, cổng cong']),
+                       'Ba ô vuông bằng nhau trên Trái Đất, và ba ô vuông có diện tích 1, 2 và 4 trên bản đồ đi biển', 'Năm bước: núm vặn, ô vuông nhỏ, mọi hình, hình dạng, cổng cong']),
 }
 
 
@@ -83,7 +83,7 @@ def many(t, num):
     s.text(x0 + 50 * w, y0 + 46, t['dirs'], size=16)
     s.text(x0 - 60, 26, t['left'], at='start', size=16)
     s.curve([(x0 + n * w, y0 - h * .9 ** n) for n in range(101)], BLUE, 3)
-    for n, value, dx, dy in ((3, '0.729', 14, 0), (10, '0.35', 14, -4), (50, '0.005', 0, -12)):
+    for n, value, dx, dy in ((3, '0.729', 14, -16), (10, '0.35', 14, -4), (50, '0.005', 0, -20)):
         y = y0 - h * .9 ** n
         s.dot(x0 + n * w, y, RED, 5)
         s.text(x0 + n * w + dx, y + dy + 4, f'{n}: {value}' if num(.5) == '0.5' else f'{n}: {value}'.replace('.', ','), at='start' if dx else 'middle', size=16)
@@ -113,7 +113,7 @@ def pond(t, num):
 def fours(t, num):
     s, k = Sheet(700, 340), 23
     s.poly([(50 + k * u, 130 - k * v) for u, v in ring([[1, 0], [0, 1]])], WATER, INK, 1.6, .9)
-    s.text(50, 250, t['before'], size=15)
+    s.text(50, 250, t['pond'], size=15)
     for m, cx in zip(FOURS, (190, 355, 575), strict=True):
         s.poly([(cx + k * u, 130 - k * v) for u, v in ring(m)], WATER, INK, 1.6, .9)
         s.matrix(cx - 32, 240, m, 32, 28)
@@ -165,11 +165,12 @@ def chart(t, num):
     s.text(190, 30, t['earth'], bold=True, size=17)
     s.text(500, 30, t['chart'], bold=True, size=17)
     for deg, times, fill, x in ((0, 1, STRAW, 440), (45, 2, GRASS, 440), (60, 4, BLUE, 570)):
-        y = y0 - k * asinh(tan(radians(deg)))
-        a = k * side
-        s.line(110, y, 660, y, GREY, 1.2, '6 5')
-        s.text(100, y + 5, f"{deg} {t['degree']}", at='end', size=16)
-        s.rect(190 - a / 2, y - a / 2, a, a, fill, INK, 1.4, 0, .75)
+        y, y1 = y0 - k * asinh(tan(radians(deg))), y0 - k * radians(deg)
+        a, x1 = k * side, 160 if deg == 45 else 225
+        for (xa, ya), (xb, yb) in (((110, y1), (275, y1)), ((275, y1), (345, y)), ((345, y), (660, y))):
+            s.line(xa, ya, xb, yb, GREY, 1.2, '6 5')
+        s.text(100, y1 + 5, f"{deg} {t['degree']}", at='end', size=16)
+        s.rect(x1 - a / 2, y1 - a / 2, a, a, fill, INK, 1.4, 0, .75)
         b = a / cos(radians(deg))
         s.rect(x - b / 2, y - b / 2, b, b, fill, INK, 1.4, 0, .75)
         s.text(x, y + 6, f'× {times}', bold=True, size=18)

@@ -52,6 +52,9 @@ if __name__ == '__main__':
     assert det(THREE) == 7 and cofactors(THREE) == [[1, 3, -1], [-2, 1, 2], [6, -3, 1]]
     assert turned(cofactors(THREE)) == [[1, -2, 6], [3, 1, -3], [-1, 2, 1]]
     assert tops(THREE, FIVES) == [7, 14, 7] and solve(THREE, FIVES) == [1, 2, 1]
+    # the table that shows the turning, and the lines of the text for three kinds
+    assert cofactors([[2, 5], [1, 3]]) == [[3, -1], [-5, 2]] and det([[2, 5], [1, 3]]) == 1
+    assert -(0 * 1 - 3 * 1) == 3 and 1 * 1 + 2 * 3 + 0 * -1 == 7 and 1 * 5 - 2 * 5 + 6 * 2 == 7
     # the cost for 100 kinds
     assert round(2 * 100 ** 3 / 3, -4) == 670_000 and round(101 * 2 * 100 ** 3 / 3, -6) == 67_000_000
     # think about it

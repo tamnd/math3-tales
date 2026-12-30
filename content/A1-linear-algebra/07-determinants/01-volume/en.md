@@ -72,7 +72,7 @@ Now for the leaning garden. The surveyor drew an upright box round it, $4$ wide 
 
 So the garden has $12-7=5$ squares. The surveyor needed five sacks.
 
-Nobody wants to cut paper for every gate, so we do the same with letters. Let the sides be $(a,c)$ and $(b,d)$. The box has the area $(a+b)(c+d)$. The large triangles take away $ac$, the others take away $bd$, and the two corners take away $2bc$. What remains is
+Nobody wants to cut paper for every gate, so we do the same with letters. Let the sides be $(a,c)$ and $(b,d)$. The box has the area $(a+b)(c+d)=ac+ad+bc+bd$. The two large triangles together take away $ac$, the two others take away $bd$, and the corners take away $2bc$. So $ac$ and $bd$ are gone, and $ad+bc-2bc$ is left:
 
 $$\det\begin{pmatrix}a&b\\c&d\end{pmatrix}=ad-bc.$$
 
@@ -96,7 +96,7 @@ Stand at the origin, look along the first side, and turn the short way until you
 
 ![Figure 5. The first side lies still and the second side turns. The area shrinks to 0 when the frame is flat, and then the sign is negative.](figs/05-en.svg)
 
-The frame shows why there must be a minus. Turn the second board further and further to the left. The area grows until the frame is upright. Then it goes down to $0$, where the frame is flat, and when the frame opens again it lies on its other side. A number that goes steadily down through $0$ comes out below it.
+The frame shows why there must be a minus. Turn the second board further and further to the left. The area grows until the frame is upright. Then it goes down to $0$, where the frame is flat, and when the frame opens again it lies on its other side. The area follows the height of the second board above the line of the first. On the far side of that line the board has a depth and not a height, and we count a depth with a minus sign.
 
 ## The garden without an inside
 
@@ -106,7 +106,7 @@ A third gate had the columns $(1,2)$ and $(2,4)$. The second column is twice the
 
 $$\det\begin{pmatrix}1&2\\2&4\end{pmatrix}=1\times4-2\times2=0$$
 
-Oliver asked for the gate that would make it a square again. There is none. The points $(2,0)$ and $(0,1)$ both land on $(2,4)$, and somebody who stands at $(2,4)$ cannot tell where he came from. A gate with determinant $0$ cannot be undone.
+Oliver asked for the gate that would make it a square again. There is none. The point $(2,0)$ is two steps along the first side, so it lands on $2\,(1,2)=(2,4)$. The point $(0,1)$ is the end of the second side, and it lands on $(2,4)$ too. So somebody who stands at $(2,4)$ cannot tell where he came from. A gate with determinant $0$ cannot be undone.
 
 | Determinant | What the gate does to a field |
 |---:|---|
@@ -131,7 +131,7 @@ Real fields are seldom parallelograms. But a triangle is half of one, and every 
 
 He read the corners from the map, multiplied, and had the area while his rulers were still in their drawer.
 
-It works in space too. Three arrows make a leaning box, and the determinant of the matrix with these three columns is its volume, again with a sign. The sign now tells a left glove from a right glove. The surveyor's shed has a floor of $4$ squares and a height of $1.5$, so its volume is $6$, however much it leans. In four dimensions nobody can draw the box, but the determinant still means its volume.
+It works in space too. Three arrows make a leaning box, and the determinant of the matrix with these three columns is its volume, again with a sign. The sign now tells whether the three arrows, in their order, stand like the thumb and the next two fingers of a right hand or of a left hand. The surveyor's shed has a floor of $4$ squares and a height of $1.5$, so its volume is $6$. It leans, but its roof has only slid sideways at the same height. The frame of boards was different, because it sank when it leaned. In four dimensions nobody can draw the box, but the determinant still means its volume.
 
 ![Figure 8. The shed leans, but its volume is the area of the floor times the height.](figs/08-en.svg)
 
@@ -168,7 +168,7 @@ One thing still troubled him. He had cut the garden out of a box, but he could n
 >
 > **Volume.** If a $3\times3$ matrix $A$ has the columns $\mathbf u,\mathbf v,\mathbf w$, then $\det A=\mathbf u\cdot(\mathbf v\times\mathbf w)$, and the box with these edges has the volume $|\det A|$.
 
-The bars in $|ad-bc|$ mean the size of the number without its sign. Bold letters are arrows. In the last line, $\mathbf v\times\mathbf w$ is an arrow that stands upright on the floor of the box, and its length is the area of the floor. The dot then multiplies this area by the height.
+The bars in $|ad-bc|$ mean the size of the number without its sign. Bold letters are arrows. In the last line, $\mathbf v\times\mathbf w$ is the cross product of tale 1.6. It is an arrow that stands upright on the floor of the box, and its length is the area of the floor. The dot is the dot product of tale 1.4. It multiplies this area by the height.
 
 ## Alice's notebook
 

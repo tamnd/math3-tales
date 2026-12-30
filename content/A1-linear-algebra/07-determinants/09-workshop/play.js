@@ -5,7 +5,7 @@ Tales.start('field-maker', (box, lang) => {
   let j = 0, s = [3, 1, 1, 2];
   const det = () => s[0] * s[3] - s[2] * s[1], long = i => Math.hypot(s[i], s[i + 1]), side = i => `(${minus(s[i])}, ${minus(s[i + 1])})`;
   const jobs = [
-    { name: T('The garden', 'Mảnh vườn'), from: [3, 1, 1, 2], ok: () => det() === 5, ask: T('This is the garden of tale 7.1. How many squares is it large? Guess, and then ask the post.', 'Đây là mảnh vườn của truyện 7.1. Nó rộng mấy ô? Bạn đoán đi, rồi hỏi cột mốc.') },
+    { name: T('The garden', 'Mảnh vườn'), from: [3, 1, 1, 2], ok: () => det() === 5, ask: T('This is the garden of tale 7.1. How many squares is it large? Guess, and then look at the number.', 'Đây là mảnh vườn của truyện 7.1. Nó rộng mấy ô? Bạn đoán đi, rồi xem con số.') },
     { name: T('Seven', 'Số bảy'), from: [3, 1, 1, 2], ok: () => det() === 7, ask: T('Order: a field with the number 7.', 'Đơn đặt hàng: một thửa ruộng có con số 7.') },
     { name: T('Minus six', 'Âm sáu'), from: [3, 1, 1, 2], ok: () => det() === -6, ask: T('Order: a field with the number −6.', 'Đơn đặt hàng: một thửa ruộng có con số −6.') },
     { name: T('No grass', 'Không có cỏ'), from: [3, 1, 1, 2], ok: () => det() === 0 && long(0) > 0 && long(2) > 0, ask: T('Order: a field with two real sides and without any grass.', 'Đơn đặt hàng: một thửa ruộng có hai cạnh hẳn hoi mà không có ngọn cỏ nào.') },
@@ -41,7 +41,7 @@ Tales.start('field-maker', (box, lang) => {
   const modes = jobs.map((q, i) => el('button', { type: 'button', onclick: () => { j = i; reset(); } }, q.name));
   function reset() { s = [...jobs[j].from]; modes.forEach((b, i) => b.setAttribute('aria-pressed', i === j)); sliders(); draw('?'); say.textContent = jobs[j].ask; }
   const swap = el('button', { type: 'button', onclick: () => { s = [s[2], s[3], s[0], s[1]]; sliders(); draw('?'); say.textContent = T('The two sides have exchanged their colours. What does the number do now?', 'Hai cạnh đã đổi màu cho nhau. Bây giờ con số sẽ ra sao?'); } }, T('Exchange the sides', 'Đổi chỗ hai cạnh'));
-  box.append(svg, say, rows, el('div', { class: 'row' }, el('button', { type: 'button', onclick: ask }, T('Ask the post', 'Hỏi cột mốc')), swap), el('div', { class: 'row' }, ...modes));
+  box.append(svg, say, rows, el('div', { class: 'row' }, el('button', { type: 'button', onclick: ask }, T('Show the number', 'Xem con số')), swap), el('div', { class: 'row' }, ...modes));
   reset();
 });
 
@@ -58,7 +58,7 @@ Tales.start('pond-gate', (box, lang) => {
     { m: [2, 1, 2, 1], why: T('Both edges lie on one line. The pond has become a line too, and there is no water on a line.', 'Hai cạnh nằm trên một đường thẳng. Cái ao cũng thành một vạch, mà vạch thì không có nước.') }];
   let r = 0, n = 0, open = false;
   const number = () => gates[r].m[0] * gates[r].m[3] - gates[r].m[2] * gates[r].m[1], size = () => 80 * Math.abs(number());
-  const svg = el('svg', { viewBox: '0 0 440 250', role: 'img', 'aria-label': T('A round pond on a board, and what the gate makes of it', 'Cái ao tròn trên tấm ván, và cái ao sau cánh cổng') });
+  const svg = el('svg', { viewBox: '0 0 440 250', role: 'img', 'aria-label': T('A round pond on a board, and what the gate makes of it', 'Cái ao tròn trên tấm ván, và cái ao sau khi qua cổng') });
   const say = el('p', { class: 'say', 'aria-live': 'polite' });
   function cells(k) {
     const out = [];
@@ -90,7 +90,7 @@ Tales.start('pond-gate', (box, lang) => {
   function count() {
     const small = cells(sizes[n]), one = 400 / sizes[n] ** 2, low = small.filter(s => s.whole).length * one, high = small.length * one, f = Math.abs(number());
     return T(`With ${sizes[n]} squares along each edge, the round pond has between ${low} and ${high} square hands, and the pond behind the gate has between ${low * f} and ${high * f}.`,
-      `Khi mỗi cạnh ván chia thành ${sizes[n]} ô, ao tròn rộng từ ${low} đến ${high} gang vuông, còn ao sau cổng rộng từ ${low * f} đến ${high * f}.`);
+      `Khi mỗi cạnh ván chia thành ${sizes[n]} ô, ao tròn rộng từ ${low} đến ${high} gang vuông, còn ao đã qua cổng rộng từ ${low * f} đến ${high * f}.`);
   }
   function answer(v) {
     open = true; draw();
@@ -99,7 +99,7 @@ Tales.start('pond-gate', (box, lang) => {
   function start() {
     open = false; n = 0; draw();
     const [a, b, c, d] = gates[r].m;
-    say.textContent = T(`Gate ${r + 1} of ${gates.length}. It sends the blue edge to (${a}, ${b}) and the orange edge to (${c}, ${d}). The round pond has 80 square hands. How many has the pond behind the gate?`, `Cổng ${r + 1} trong ${gates.length} cổng. Nó đưa cạnh xanh đến (${a}, ${b}) và cạnh cam đến (${c}, ${d}). Ao tròn rộng 80 gang vuông. Ao sau cổng rộng bao nhiêu?`);
+    say.textContent = T(`Gate ${r + 1} of ${gates.length}. It sends the blue edge to (${a}, ${b}) and the orange edge to (${c}, ${d}). The round pond has 80 square hands. How many has the pond behind the gate?`, `Cổng ${r + 1} trong ${gates.length} cổng. Nó đưa cạnh xanh đến (${a}, ${b}) và cạnh cam đến (${c}, ${d}). Ao tròn rộng 80 gang vuông. Qua cổng rồi, ao rộng bao nhiêu?`);
   }
   const guess = [0, 80, 160, 320, 400].map(v => el('button', { type: 'button', onclick: () => answer(v) }, String(v)));
   const step = d => () => { n += d; draw(); say.textContent = count(); };

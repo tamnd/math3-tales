@@ -11,12 +11,12 @@ So the numbers had to be found again. A number on a gate is its determinant. It 
 
 ### A field to order
 
-People write to the surveyor and order fields by number. A field is given by two sides, the arrows $(a,c)$ and $(b,d)$, and its number is $ad-bc$. Your task is to build a field for each of five orders. Guess the number first, and then ask the post.
+People write to the surveyor and order fields by number. A field is given by two sides, the arrows $(a,c)$ and $(b,d)$, and its number is $ad-bc$. Your task is to build a field for each of five orders. Guess the number of each field first, and only then calculate it.
 
 ::: {.play #field-maker}
 ![The garden of tale 7.1, with the sides (3, 1) and (1, 2)](figs/01-en.svg)
 
-**A field to order.** The orders are the numbers $5$, $7$ and $-6$, then a field without any grass although it has two real sides, and last a field of size $1$ whose sides are both longer than $3$. On paper you need squared paper and two pencils. One player lays the two pencils from one crossing of the lines to two others. Then both write down a guess for the number, with its sign, and only then you calculate $ad-bc$. The closer guess gets a point. If both are equally close, both get one. If the pencils lie on one line, the number is $0$, and the turn counts like any other.
+**A field to order.** The orders are the numbers $5$, $7$ and $-6$, then a field without any grass although it has two real sides, and last a field of size $1$ whose sides are both longer than $3$. On paper two players need squared paper and two pencils, and they take turns with the orders. The one whose turn it is lays the two pencils from one crossing of the lines to two others, as the two sides. The other calculates $ad-bc$. If the field fits the order, the builder gets a point. If not, the builder may move one pencil once, and you calculate again. If it does not fit then either, there is no point. After the fifth order you play all five once more, and the other player begins. The player with more points wins, and with equal points it is a draw.
 :::
 
 The last order looks impossible, because the small square has the size $1$ and sides of length $1$. But a field may lean. Its size depends on its height above the first side, and long sides can lie so close together that hardly any height is left.
@@ -43,7 +43,7 @@ A pond with $80$ square hands of water lies on a board of $20$ by $20$ hands. Th
 ::: {.play #pond-gate}
 ![The round pond on its board, and the same pond behind the gate with the number 5](figs/03-en.svg)
 
-**The pond behind the gate.** Five gates wait for you. On paper, draw round a cup on squared paper. Count the squares that lie wholly inside the ring, and then all squares that touch it. The size of the ring lies between the two numbers. Then draw each small square as the gate makes it, and count again.
+**The pond behind the gate.** Five gates wait for you. They send the level edge and the upright edge of the unit square to these arrows: $(3,1)$ and $(1,2)$, then $(2,0)$ and $(0,2)$, then $(1,0)$ and $(2,1)$, then $(1,2)$ and $(3,1)$, and last $(2,1)$ and $(2,1)$. On paper, choose one of them and draw round a cup on squared paper. Count the squares that lie wholly inside the ring, and then all squares that touch it. The area inside the ring lies between the two numbers. Then draw each small square as the gate makes it, and count again.
 :::
 
 Both counts are multiplied by the size of the number of the gate, so the pond between them is multiplied by it too. Look at the second gate, which makes everything twice as long and twice as wide, and at the third, which only slides the board.
@@ -62,7 +62,7 @@ Both counts are multiplied by the size of the number of the gate, so the pond be
 10. A slip of paper says $2x+4y=6$ and $3x+6y=10$. What does Cramer's rule say about it, and what is really the matter?
 
 ::: {.answers}
-**Answers.** 1. It is $1$, for the unit box stays the unit box. 2. It becomes $15$ squares large, and left and right are exchanged. 3. Each of three rows brings a factor $2$, so all together make $7\times2^3=56$. One row alone makes $14$. 4. Plus. All six pairs stand in the wrong order, and six is even. 5. Expand along the last column. It has only one entry that is not $0$, and so the determinant is $3\times(2\times5-1\times4)=18$. 6. The number of both is $-12$. The number of the sum is not fixed: $\operatorname{diag}(3,1)+\operatorname{diag}(-4,1)$ has the determinant $-2$, but $\operatorname{diag}(1,3)+\operatorname{diag}(-4,1)$ has the determinant $-12$. 7. It is $\tfrac15$. With the number $0$ there is no way back. 8. For example the gate with the rows $(1,5)$ and $(0,1)$. It sends the upright arrow $(0,1)$ to $(5,1)$, which is about $5.1$ long. Only the area stays. 9. It is $2^{1000}$, and written out it has $302$ digits. With a single $0$ on the diagonal the whole product is $0$: one direction is pressed flat, and a box with no height is empty. 10. The first determinant is $2\times6-4\times3=0$, so the rule is silent. The first row says $x+2y=3$, and the second says $x+2y=\tfrac{10}{3}$. Both cannot be true, so there is no solution.
+**Answers.** 1. It is $1$, for the unit box stays the unit box. 2. It becomes $15$ squares large, and left and right are exchanged. 3. Each of three rows brings a factor $2$, so all together make $7\times2^3=56$. One row alone makes $14$. 4. Plus. All six pairs stand in the wrong order, and six is even. 5. Expand along the last column. It has only one entry that is not $0$, and so the determinant is $3\times(2\times5-1\times4)=18$. 6. The number of both is $-12$. The number of the sum is not fixed: with the matrices of tale 7.8, $\operatorname{diag}(3,1)+\operatorname{diag}(-4,1)$ has the determinant $-2$, but $\operatorname{diag}(1,3)+\operatorname{diag}(-1,4)$ has the determinant $0$. 7. It is $\tfrac15$. With the number $0$ there is no way back. 8. For example the gate with the rows $(1,5)$ and $(0,1)$. It sends the upright arrow $(0,1)$ to $(5,1)$, which is about $5.1$ long. Only the area stays. 9. It is $2^{1000}$, and written out it has $302$ digits. With a single $0$ on the diagonal the whole product is $0$: one direction is pressed flat, and a box with no height is empty. 10. The first determinant is $2\times6-4\times3=0$, so the rule is silent. The first row says $x+2y=3$, and the second says $x+2y=\tfrac{10}{3}$. Both cannot be true, so there is no solution.
 
 **The five fields.** There are many correct fields. The first side comes first: $5$ with $(3,1)$ and $(1,2)$, $7$ with $(3,1)$ and $(2,3)$, $-6$ with $(0,2)$ and $(3,0)$. No grass with $(2,1)$ and $(4,2)$. Size $1$ with $(4,1)$ and $(3,1)$: the sides are about $4.12$ and $3.16$ long.
 
@@ -77,7 +77,7 @@ Both counts are multiplied by the size of the number of the gate, so the pond be
 | 7.2 | Three laws fix it: linear in each side, $0$ for equal sides, $1$ for the unit square | A push changes nothing | $\det(2A)$ is not $2\det A$ if there are two or more rows and $\det A\ne0$ |
 | 7.3 | Elimination makes a triangular matrix, and its diagonal is multiplied | The grain store holds $4$ | An exchange of rows turns the sign |
 | 7.4 | It is a sum over all permutations, with plus or minus | Three rows give six products | With $n$ rows there are $n!$ products |
-| 7.5 | It can be expanded along any row or column | The tower gives $42$ each time | It is slow if few entries are $0$ |
+| 7.5 | It can be expanded along any row or column | The tower gives $42$ each time | It is slow for a large matrix with few entries $0$ |
 | 7.6 | Gates one after the other multiply their numbers | $6\times2=12$ | There is no such rule for sums |
 | 7.7 | An unknown is a quotient of two determinants | The red stone is $10/5=2$ hands long | It is silent if the first one is $0$ |
 | 7.8 | $\lvert\det A\rvert$ is the factor for every field with an area | The round pond becomes $2.5$ times as large | A gate that bends has a number for each place |
@@ -90,19 +90,19 @@ The surveyor painted the numbers back on the gates, and this time he used paint 
 **What the Number Says**
 
 | I am the number on the gate.
-|     I cannot draw or sing.
-| Ask me for colour, shape or weight:
-|     I do not know a thing.
+|     I cannot draw a line.
+| Of colour and of shape and weight
+|     The knowledge is not mine.
 |
 | But show me any field you own,
 |     With corners or with none:
 | I tell you how its size has grown
 |     Before the paint has run.
 |
-| A minus stands before my face
-|     When left is right instead,
-| And I am nought in every case
-|     Where fields lie flat and dead.
+| A minus sign in front of me
+|     Means left and right have swapped,
+| And when I'm nought, no cow will see
+|     One blade that can be cropped.
 :::
 
 ## The next door
@@ -122,4 +122,4 @@ and its number is $2\times2-1\times1=3$. The surveyor was content with that and 
 
 ![Figure 5. Four arrows go through the last gate. Three are turned, and one only becomes longer.](figs/05-en.svg)
 
-He tried the last one again, and again it came out three times as long and pointed exactly where it had pointed before. The whole land had been pulled out of shape, and this arrow had kept its road. Is it the only one? How can one find such arrows without trying them all? And what do they tell about a gate that the determinant does not?
+He tried the last one again, and again it came out three times as long and pointed exactly where it had pointed before. The number of the gate had not told him that. Is this the only arrow that keeps its direction, and how can one find such arrows without trying them all?

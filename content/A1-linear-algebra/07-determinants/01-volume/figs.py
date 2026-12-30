@@ -29,7 +29,7 @@ TEXT = {
                        'Sáu ô vuông trong một hình chữ nhật thành sáu mảnh nghiêng như nhau', 'Bên trên là mảnh vườn và ảnh trong gương, quay ngược chiều nhau. Bên dưới là năm khung có định thức 6, 10, 0, -6 và -10',
                        'Hình vuông thành một đoạn thẳng, hai điểm (2, 0) và (0, 1) cùng rơi vào (2, 4)',
                        'Thửa ruộng bốn góc được cắt thành hai tam giác có diện tích 5,5 và 10,5',
-                       'Nhà kho thẳng và nhà kho xiêu có cùng nền và cùng chiều cao',
+                       'Nhà kho thẳng và nhà kho nghiêng có cùng nền và cùng chiều cao',
                        'Năm bước: hai cạnh, ad trừ bc, độ lớn, dấu, số 0']),
 }
 

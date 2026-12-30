@@ -38,6 +38,10 @@ if __name__ == '__main__':
     assert det(S) == 5 and det(times(home, times(A, S))) == 6
     assert det(MIRROR) == det(SWAP) == -1
     assert times(SWAP, MIRROR) == [[0, 1], [-1, 0]] and det(times(SWAP, MIRROR)) == 1
+    # the garden of 7.1 goes through B, and the neighbour's map has the two directions exchanged
+    garden = [[3, 1], [1, 2]]  # the sides are the columns
+    assert times(B, garden) == [[4, 3], [2, 4]] and det(garden) == 3 * 2 - 1 * 1 == 5 and det(times(B, garden)) == 6 * 2 - 1 * 2 == 4 * 4 - 2 * 3 == 10
+    assert times(SWAP, times(A, SWAP)) == [[3, 0], [0, 2]] and -1 * 6 * -1 == 6
     assert 2 ** 10 == 1024 == HALL ** 2 and 2 * 10 == 20
     assert 100 / HALL == 3.125
     # the third gate doubles one direction and makes a quarter turn

@@ -62,21 +62,25 @@ It was easy to count, because the first gate left whole squares. Most gates leav
 
 Take any two sides $\mathbf a_1$ and $\mathbf a_2$, send them through $B$, and measure the field that comes out. This gives a number for each pair of sides. Let us test it with the laws of tale 7.2. If one side is made three times as long, its image behind the gate is three times as long, and so the area is too. If a side consists of two arrows end to end, its image also consists of two arrows end to end, and the two areas add. If both sides are the same arrow, their images are the same arrow, and the area is $0$.
 
-So the laws hold behind the gate as they hold in front of it. One thing is different: the unit square gives $\det B$ and not $1$. In tale 7.2 the laws led to the number of a field step by step, and the unit square came in at the very last step. All these steps can be repeated here. Only at the end we write $\det B$ where we wrote $1$, and the whole result becomes $\det B$ times as large.
+So the laws hold behind the gate as they hold in front of it. One thing is different: the unit square gives $\det B$ and not $1$. In tale 7.2 the laws led to the number of a field step by step, and the unit square came in at the very last step. All these steps can be repeated here.
+
+Take the garden of tale 7.1, with the sides $(3,1)$ and $(1,2)$. Broken along both sides, it is worth $3\times2=6$ unit squares with plus and $1\times1=1$ with minus, which makes $5$. The gate $B$ turns the sides into $(4,2)$ and $(3,4)$. The breaking is the same as before, but behind the gate every unit square has become a piece of area $2$. So the field is worth $6\times2-1\times2=10$, and this is $2\times5$. The sides themselves say the same: $4\times4-2\times3=10$.
+
+For any field it goes like this. Where the unit square counted $1$, it now counts $\det B$, and the whole result becomes $\det B$ times as large.
 
 $$\det(B\mathbf a_1,B\mathbf a_2)=\det B\,\det(\mathbf a_1,\mathbf a_2)$$
 
 If $\mathbf a_1$ and $\mathbf a_2$ are the columns of $A$, this is the product rule. We never used that there were only two sides, so it holds for boxes with three edges and for square matrices of every size.
 
-Tale 7.3 had used the rule without saying so. Each step with rows is a small gate of its own: a push has the number $1$, an exchange has $-1$, and a step that doubles a row has $2$. We multiplied all these numbers one after the other.
+The steps of tale 7.3 can also be seen in this way. Each step with rows is a small gate: a push has the number $1$, an exchange has $-1$, and a step that doubles a row has $2$. All these numbers are multiplied.
 
 ## The same gates in the other order
 
-The surveyor would have liked a lawn that leans less. So the turf was rolled up, and it went through $B$ first and then through $A$.
+The surveyor would have liked a lawn that leans less. So he bought a second square of turf, as small as the first one had been, and sent it through $B$ first and then through $A$.
 
 $$AB=\begin{pmatrix}2&2\\0&6\end{pmatrix},\qquad \det(AB)=2\times6-2\times0=12$$
 
-This lawn has the sides $(2,0)$ and $(2,6)$. It has another shape, and $AB$ is another gate than $BA$. But the area is $12$ again. It had to be, since $6\times2$ and $2\times6$ are the same number. When we change the order we may lose the shape, but the area stays.
+This lawn has the sides $(2,0)$ and $(2,6)$. It has another shape, and $AB$ is another gate than $BA$. But the area is $12$ again. It had to be, since $6\times2$ and $2\times6$ are the same number.
 
 ![Figure 3. Both lawns have twelve square metres. Only the order of the gates was different.](figs/03-en.svg)
 
@@ -90,9 +94,9 @@ $$\det(A^{-1})\,\det A=1,\qquad \det(A^{-1})=\frac{1}{\det A}=\frac16$$
 
 If the number of a gate is $0$, the way home would need a number that makes $1$ out of $0$. There is no such number, so there is no way home. The turf has been pressed into a line, and nobody can read from a line how wide the turf was.
 
-If the number is not $0$, there always is a way home. Elimination then finds a number to work with in every column, as in tale 7.3, and it goes on until the unit matrix is left. Every one of its steps can be undone, so the whole gate can be undone. We need to ask for one number only: the inverse exists exactly when $\det A\ne0$.
+If the number is not $0$, there always is a way home. In tale 7.3 the determinant was $0$ as soon as one column gave elimination nothing to work with. So here every column has a number that is not $0$, and elimination can go on until the unit matrix is left. Each of its steps can be undone: a push by a push back, an exchange by the same exchange, a doubling by a halving. If we undo them all, the whole gate is undone. So the inverse exists exactly when $\det A\ne0$.
 
-The way home also answers an old worry of the surveyor. He draws his maps with north at the top, and his neighbour draws them along the river. Do they find the same number for the same gate? Let $S$ take the neighbour's map to the surveyor's map. The neighbour can go over to the other map, then through the gate, and then back to his own map. The three numbers are $\det S$, $6$ and $1/\det S$, and their product is $6$. The number belongs to the gate and not to the map.
+The way home also answers an old worry of the surveyor. His neighbour writes north first and east second. On that map the gate $A$ has the rows $(3,0)$ and $(0,2)$, which is another matrix. Do they still find the same number for the same gate? Let $S$ take the neighbour's map to the surveyor's map. Here $S$ exchanges the two directions, so its number is $-1$. The neighbour can go over to the other map, then through the gate, and then back to his own map. The three numbers are $-1$, $6$ and $-1$, and their product is $6$. With any other map it would be $\det S$, $6$ and $1/\det S$, and that makes $6$ again.
 
 ## A mirror, and one more mirror
 
@@ -100,7 +104,7 @@ The signs are multiplied too. A gate that turns the turf over, like the picture 
 
 ![Figure 5. After one mirror we see the roots. After two mirrors the turf has only been turned.](figs/05-en.svg)
 
-The turf does not have to lie as it lay before. In the picture the first mirror (the dashed line) stands upright and exchanges left and right. The second one stands aslant and exchanges the two directions of the sides. Together they make a quarter turn. In the plane, all gates that keep every length are of these two kinds. They make a square with side $1$ out of a square with side $1$, so their number can only be $1$ or $-1$: turns have $1$, and mirrors have $-1$.
+In the picture the first mirror (the dashed line) stands upright and exchanges left and right. The second one stands aslant and exchanges the two directions of the sides. Together they make a quarter turn. In the plane, the gates that keep every length are turns and mirrors, and there are no others. The first side of the unit square can go in any direction. Then the second side must stand at a right angle to it, and it has two places to choose from. One place gives a turn, with the number $1$, and the other gives a mirror, with the number $-1$.
 
 | The gate | Its number | Used twice |
 |---|---:|---:|
@@ -117,7 +121,7 @@ There was a third gate in the hall, a modest one, with the number $2$. It makes 
 
 After the fifth time the turf measured $32$ square metres, and Oliver stopped carrying it. After the eighth time it measured $256$, and the professor climbed on a table. After the tenth time it lay from wall to wall. The hall is $32$ metres long and $32$ metres wide.
 
-![Figure 6. Each time the turf doubles. After ten times it covers the whole hall.](figs/06-en.svg)
+![Figure 6. Each time the turf doubles. After ten times it covers the whole hall. The table shows some of the steps, and the quarter turns are left out.](figs/06-en.svg)
 
 $$\det(A^{10})=(\det A)^{10},\qquad 2^{10}=1{,}024$$
 
@@ -129,7 +133,7 @@ At the side of the hall there is a door as flat as the slot of a letter box. A t
 
 $$C=\begin{pmatrix}1&0&0\\0&1&0\end{pmatrix},\qquad D=\begin{pmatrix}1&0\\0&1\\0&0\end{pmatrix}$$
 
-What number stands over such a door? None. A volume goes in and an area comes out, and nobody can say how many times an area is as large as a volume. So the product rule is silent here, and the order of the doors suddenly matters. First $D$ and then $C$ brings each drawing back as it was, and $\det(CD)=1$. First $C$ and then $D$ loses the thickness of the block for ever, and $\det(DC)=0$.
+What number stands over such a door? None. A volume goes in and an area comes out, and the two cannot be compared. So the product rule has nothing to say about a single door. Two doors in a row do have a number, but now the order matters. Send a drawing through $D$ into space, and then through $C$ back onto the sheet. It is as it was, and $\det(CD)=1$. Send a block through $C$ onto the sheet, and then through $D$ back into space. Its thickness has gone, and $\det(DC)=0$.
 
 ![Figure 7. From the sheet into space and back, nothing is lost. From space onto the sheet and back, the thickness is lost.](figs/07-en.svg)
 
@@ -168,7 +172,7 @@ A lawn needs an edge. The surveyor had red stones and grey stones in his shed, b
 >
 > **Turns and mirrors.** If $Q^{\mathsf T}Q=I$, then $\det Q=1$ or $\det Q=-1$.
 
-The product $AB$ means first $B$ and then $A$. The matrix $S$ goes over to another map, and $S^{-1}$ goes back. The condition $Q^{\mathsf T}Q=I$ says that the columns of $Q$ have the length $1$ and stand at right angles to each other. These are the gates that keep all lengths. Their rule has a short proof: $Q^{\mathsf T}$ has the same determinant as $Q$, so $(\det Q)^2=\det I=1$.
+The product $AB$ means first $B$ and then $A$. The matrix $S$ goes over to another map, and $S^{-1}$ goes back. The condition $Q^{\mathsf T}Q=I$ says that the columns of $Q$ have the length $1$ and stand at right angles to each other. These are the gates that keep all lengths. The quarter turn is one: its columns are $(0,1)$ and $(-1,0)$. Their rule has a short proof: $Q^{\mathsf T}$ has the same determinant as $Q$, so $(\det Q)^2=\det I=1$.
 
 ## Alice's notebook
 
@@ -185,16 +189,16 @@ The product $AB$ means first $B$ and then $A$. The matrix $S$ goes over to anoth
 ## Think about it
 
 1. Two matrices of size 4 have $\det A=3$ and $\det B=-2$. Find $\det(AB)$, $\det(A^{-1}B)$ and $\det(2A)$.
-2. A gate $C$ is not zero, but if one uses it twice, each arrow becomes $\mathbf 0$. What is $\det C$?
+2. A gate $N$ is not zero, but if one uses it twice, each arrow becomes $\mathbf 0$. What is $\det N$?
 3. Oliver looks for a gate in space that, used twice, turns every arrow $\mathbf v$ into $-\mathbf v$. Is there one? And is there one in the plane?
 
 ::: {.answers}
-**Answers.** 1. $\det(AB)=-6$ and $\det(A^{-1}B)=\frac13\times(-2)=-\frac23$. In $2A$ each of the four columns is doubled, so $\det(2A)=2^4\times3=48$. 2. Used twice, the gate has the number $(\det C)^2=0$, so $\det C=0$. 3. In space the gate $-I$ has the number $(-1)^3=-1$. No square of a real number is $-1$, so there is no such gate. In the plane $-I$ has the number $(-1)^2=1$, and there is one: a quarter turn, used twice, is a half turn.
+**Answers.** 1. $\det(AB)=-6$ and $\det(A^{-1}B)=\frac13\times(-2)=-\frac23$. In $2A$ each of the four columns is doubled, so $\det(2A)=2^4\times3=48$. 2. Used twice, the gate has the number $(\det N)^2=0$, so $\det N=0$. 3. The gate that turns $\mathbf v$ into $-\mathbf v$ is $-I$, with $-1$ all along the diagonal. In space it has the number $(-1)^3=-1$. No square of a real number is $-1$, so there is no such gate. In the plane $-I$ has the number $(-1)^2=1$, and there is one: a quarter turn, used twice, is a half turn.
 :::
 
 ## History notes
 
-**Two friends on one day.** In 1812, at one meeting of the Institut de France in Paris, Augustin-Louis Cauchy and Jacques Binet both read about determinants, and both had the product rule. The two were friends. Cauchy's proof was the better one, but Binet had also found out in that year how matrices are multiplied. In 1825 Binet, together with François Arago, wrote a letter of complaint: Cauchy's students knew too little practical mathematics. The product rule is practical enough for a lawn.
+**Two friends on one day.** In 1812, at one meeting of the Institut de France in Paris, Augustin-Louis Cauchy and Jacques Binet both read about determinants, and both had the product rule. The two were friends. Cauchy's proof was the better one, but Binet had also found out in that year how matrices are multiplied. In 1825 Binet, together with François Arago, wrote a letter of complaint: Cauchy's students knew too little practical mathematics. Nobody knows what the students thought of the letter.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Jacques Philippe Marie Binet" and "Matrices and determinants", MacTutor.*
 
