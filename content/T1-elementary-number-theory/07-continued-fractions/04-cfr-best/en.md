@@ -1,230 +1,198 @@
 ---
 title: The Best Wheel in the Box
+form: 2
+quote: "I have thirty teeth, and all of them are my own. What more can one ask of a wheel?"
+by: "The wheel at the top of the box"
 ---
 
-::: sofar
-**The story so far.** Day and Night will never stand together on the noon line again, because their tower has no last floor. The sign over the workshop now says WHEELS FOR ALMOST EVERYTHING. And the apprentice has asked the question that they were all afraid of: what about the year? On Sunday the clock pulls the rope of the seventh bell, and it still has no wheel for the bit. Now it is Thursday, day 46.
+Each wheel in the box thought well of itself. The box stood on the bench with the lid off, and in it lay wheels of all sizes, from four teeth to more than a hundred. On the top shone a new one with thirty teeth, which Oliver had cut himself in three days.
+
+Professor Abel had come up to the village with his calendar clock under his arm, a heavy brass thing that shows the day of the year and is sometimes right. A year has about $365.2422$ days. The clock counts $365$ and then begins a new year, and so it loses $0.2422$ of a day each time. To make up for it, one builds in a leap wheel. A leap wheel with $4$ teeth goes round once in four years, and on one of its teeth there is a pin which adds one day. With more teeth, there may be more pins. "I know that I shall be wrong," said the Professor. "I should like to be wrong as late as possible."
+
+Oliver gave him the wheel with thirty teeth. More teeth can do finer work, and thirty is more than four. Is that not so? And how does one find the best wheel without trying all of them?
+
+## One full turn
+
+A wheel should be judged when it has gone round once, because after that it only does the same thing again. Take the wheel with $q$ teeth. In one turn $q$ years pass, and the clock loses $q\cdot0.2422$ days. The number of pins must be whole, so take the nearest whole number $p$. What remains, $q\cdot0.2422-p$, is the error after one turn. If it is above zero, the wheel has added too little. If it is below zero, it has added too much.
+
+For four teeth: $4\cdot0.2422=0.9688$, and with one pin the error is $-0.0312$. That is $45$ minutes in four years. For thirty teeth: $30\cdot0.2422=7.266$, and with seven pins the error is $0.266$. That is more than six hours.
+
+![Figure 1. Three leap wheels. Each orange pin adds one day to the clock.](figs/01-en.svg)
+
+| Teeth $q$ | Pins $p$ | Error after one turn, in days |
+|---:|---:|---:|
+| $1$ | $0$ | $+0.2422$ |
+| $4$ | $1$ | $-0.0312$ |
+| $29$ | $7$ | $+0.0238$ |
+| $30$ | $7$ | $+0.2660$ |
+| $33$ | $8$ | $-0.0074$ |
+| $128$ | $31$ | $+0.0016$ |
+
+Even if one shares the error out among the years, the wheel with thirty teeth is worse than the one with four.
+
+Alice then tried every wheel from $1$ to $128$ and kept a list of records. A wheel got onto the list if its error after one turn was smaller than that of all wheels with fewer teeth. Only five got onto it: $1$, $4$, $29$, $33$ and $128$. All the others were beaten by a smaller one.
+
+![Figure 2. The error after one turn for each wheel up to 40 teeth. The orange wheels hold the records, and Oliver's wheel is grey. The fifth record, 128, is far outside the picture.](figs/02-en.svg)
+
+## Who are the record holders?
+
+Urradom did not try any wheels. She measured $0.2422$ in her usual way, whole part, rest, and $1$ divided by the rest, and wrote down the tower: $0.2422=[0;4,7,1,3,\dots]$. The convergents, that is, the fractions of the upper floors, are
+
+$$\frac01,\quad\frac14,\quad\frac7{29},\quad\frac8{33},\quad\frac{31}{128}.$$
+
+They are the five records, and none is missing. But why should the tower know who wins? Could there not be a clever wheel somewhere that is not in the tower and does better?
+
+## Each other wheel is a mixture
+
+Look at the wheel with $25$ teeth. The best number of pins for it is $6$. It is no record holder, but it stands between two of them, $4$ and $29$, and it is made of them: $25=29-4$ teeth and $6=7-1$ pins. So the errors can be subtracted as well:
+
+$$0.0238-(-0.0312)=0.0238+0.0312=0.055.$$
+
+The error of $29$ is on one side and that of $4$ is on the other. If one takes away what is on the other side, one gets further off on this side. Nothing cancels, and $25$ is worse than both.
+
+![Figure 3. To take away the step to the left is the same as to go one more step to the right.](figs/03-en.svg)
+
+Now let us mix Oliver's wheel, $30$ teeth and $7$ pins. We take the two neighbours $29$ and $33$, the first $u$ times and the second $v$ times. Teeth and pins must both come out right:
+
+$$29u+33v=30,\qquad 7u+8v=7.$$
+
+To get rid of $v$, take the first line $8$ times and the second line $33$ times. Then both have the same piece $264v$:
+
+$$232u+264v=240,\qquad 231u+264v=231.$$
+
+Subtract, and there stands $u=9$. The pins then say $63+8v=7$, so $v=-7$. Oliver's wheel is nine turns of $29$, less seven turns of $33$. Now the errors, in the same way:
+
+$$9\cdot0.0238-7\cdot(-0.0074)=0.2142+0.0518=0.266.$$
+
+This is the error that he had. Again both parts are on the same side.
+
+What was luck here, and what is always so? Take any two neighbours in a tower, and any wheel with fewer teeth than the larger one.
+
+*The numbers $u$ and $v$ are whole.* In front of $u$ there stood $232-231=1$ in the end. This is $29\cdot8-7\cdot33$, the difference of the crosswise products, and for two neighbours it is always $1$ or $-1$. So nothing has to be divided, and no fractions can appear.
+
+*One of them is above zero and the other below.* Two positive numbers would give too many teeth, and two negative ones would give fewer than none. (If $v$ is $0$, we have only the smaller neighbour itself, once or several times.)
+
+*The errors add up.* Neighbours are wrong on opposite sides, and one of them is counted backwards. So both errors end up on the same side, and the mixture is worse than the smaller neighbour.
+
+Nothing here depends on calendars. Whatever number one wants to come near to, the best wheels for one full turn are always convergents.
+
+::: {.verse}
+**What Wheels Are Made Of**
+
+| Each wheel that is not in the tower
+|     Is mixed out of two that are there:
+| Turn one of them forwards a few times,
+|     The other one backwards, with care.
+|
+| But one of them errs to the left hand,
+|     The other one errs to the right,
+| And left, with a right taken from it,
+|     Goes further to left, out of sight.
 :::
 
-"Take your foot away," said the apprentice. "You're standing on spring."
+## Best for a turn, or best for a year?
 
-Oliver took his foot away. He had been standing on a nail. It was a small nail of brass, hammered flat into the floor of the workshop, and beside it there was another one, and another one. Now that he looked, there were a hundred.
+The Professor put on his glasses. He would not live until the end of a full turn, he said. He wanted to know the error in one year. That is a different question, and it has a different answer.
 
-"Quiet," said Urradom. "It's coming."
+For one year one has to divide the error of the turn by the number of teeth, so a larger wheel has an advantage. Take $23$ pins on $95$ teeth. After one turn it is wrong by $0.009$ days, and $33$ teeth do better with $0.0074$. But for one year, $\frac{23}{95}$ misses by $0.00009$ and $\frac8{33}$ by $0.00022$. So $95$ is not in the tower, and yet it is nearer than the one with $33$ teeth.
 
-In the shutter was a hole as large as a pea. For the whole morning a round spot of sunlight had been creeping over the boards. Now it reached a long brass line in the floor, and all the clocks in the room struck twelve, one after the other, like people who want to say that they knew it too. The apprentice lay on his stomach and made a chalk mark where the spot lay.
+Such wheels do not stand just anywhere. Begin with $\frac7{29}$ and add $\frac8{33}$ again and again, above to above and below to below. This gives $\frac{15}{62}$, then $\frac{23}{95}$, and the third time one is at $\frac{31}{128}$, the next convergent but one. If somebody has room for at most $100$ teeth and wants the nearest fraction, there are only two candidates: the last convergent that fits, here $\frac8{33}$, and the last of these steps that fits, here $\frac{23}{95}$. (We take this rule on trust.)
 
-"In winter it lies far back, at the stove," said Urradom. "In summer it lies here, under the window. In spring it goes past the old mark, and each noon it's three fingers further. My grandmother began that when she was a girl. Each spring she counted the days and put in a nail."
+![Figure 4. The steps from 7/29 to 31/128. The fraction 23/95 is nearer to 0.2422 than 8/33, though it is not in the tower.](figs/04-en.svg)
 
-## Three fingers
+| Leap days | Error in one year, in days | One day wrong after |
+|---|---:|---:|
+| $1$ in $4$ years | $0.0078$ | $128$ years |
+| $7$ in $29$ years | $0.00082$ | $1218$ years |
+| $8$ in $33$ years | $0.00022$ | $4459$ years |
+| $97$ in $400$ years | $0.0003$ | $3333$ years |
+| $31$ in $128$ years | $0.00001$ | $80\,000$ years |
 
-It was the best way to measure a year that Alice had ever seen. If a year had whole days, the spot would come back to the same place after 365 noons. But it did not. It fell a little short, about a quarter of three fingers. In the next year it was half, and then three quarters. After the fourth year it was almost a whole step behind, and one had to wait for one noon more.
+The fourth line is the calendar that hangs in the kitchen. The small wheel with $33$ teeth would do better, but the rule of the kitchen calendar can be worked out in one's head.
 
-"And after a hundred years?" asked the professor.
+## A large floor is good news
 
-Urradom did not have to look it up. "A hundred times three hundred and sixty-five days. And then twenty-four noons more. And then it still wasn't there. Twenty-two hundredths of a step were missing. I did that one myself, with the magnifying glass."
+A large number on a floor looks like a great burden, but it is praise for the fraction just above it. The error of a convergent in one year is smaller than $1$ divided by its own denominator and the next one. If the next floor is large, the next denominator is large, and so the error is small.
 
-![Figure 1. At noon the spot of sunlight crosses the brass line. In spring it lies three fingers further each day. The nails show where it lay each year.](figs/1-spot.svg)
+The most famous case is $\pi=[3;7,15,1,292,\dots]$, the way round a circle divided by its width. If one stops before the $292$, one gets $\frac{355}{113}$. A wheel one metre across that rolls $113$ times should cover $355$ metres. It misses this by three hundredths of a millimetre. To do better, one needs a denominator of at least $16\,604$. If one stops before the $15$, one gets the well-known $\frac{22}7$.
 
-"So the bit of a hundred years is 24 days and 22 hundredths," said Alice. "Then the bit of one year is 0.2422."
+Figure 5 multiplies the error in one year by $q^2$. The next denominator is at least as large as $q$, so the error of a convergent is always smaller than $1$ divided by $q\cdot q$. The product shows how much better a wheel is than its size promises.
 
-"That's what I have to put on a wheel," said Urradom. She took an old wheel from the wall. "Look. One tooth for each year. The clock goes one tooth on at midnight on New Year's Eve. If the tooth is a long one, it pushes a lever, and the year gets a day more. Now tell me how many teeth, and how many long ones."
+![Figure 5. The convergents of pi with their next floors. The larger the next floor, the smaller the error times q squared.](figs/05-en.svg)
 
-## Almost for ever
+## The road so far
 
-At that moment somebody knocked, and in came a suitcase, and behind the suitcase came Edmund.
+![Figure 6. From a proud wheel to the best one.](figs/06-en.svg)
 
-"Calendars!" he said. "For ever! Well, almost. Every fourth year has a day more, and that's the whole secret. You hang it up, and your grandchildren can take it down."
+The number of teeth does not say how good a wheel is. For one full turn the wheels in the tower are the best, because all others are mixed from two neighbours whose errors add up. For one year, a step between two floors may win.
 
-"One long tooth in four," said Urradom. "That's a quarter. A quarter is 0.25."
+::: {.verse}
+**The Wheel with Thirty Teeth**
 
-"Which is almost 0.2422," said Edmund.
-
-Oliver was already calculating. "It's too much by 0.0078 each year. After a hundred and twenty-eight years your calendar is wrong by a whole day."
-
-"No customer has ever complained," said Edmund.
-
-"No customer has ever been a hundred and twenty-eight years old," said the apprentice.
-
-Edmund thought about this. "It *is* long enough," he said, but he sat down on his suitcase, and he did not open it again.
-
-The rest went fast, because by now they all knew how it is done. A step had ten thousand parts, and the bit had 2,422 of them. It went into the step four times, and 312 were left. These went into 2,422 seven times, and 238 were left. Then once, and 74 were left. Then three times. Alice wrote the floors in a row and calculated from the top, without going down to the cellar once.
-
-| Floor | 0 | 4 | 7 | 1 | 3 |
-|---|---|---|---|---|---|
-| Long teeth | 0 | 1 | 7 | 8 | 31 |
-| All teeth | 1 | 4 | 29 | 33 | 128 |
-| One day wrong after | | 128 years | 1,218 years | 4,459 years | 80,000 years |
-
-"There's Edmund," said the apprentice, and put his finger on the 4.
-
-"The next one has 545 teeth," said Oliver.
-
-"Not with me," said Urradom. More than a hundred and thirty were not possible, and everybody knew it.
-
-![Figure 2. The first four wheels of the tower. The long teeth are red. Each of them pushes one more day into its year.](figs/2-wheels.svg)
-
-Edmund had stood up. He was looking at the wheel with thirty-three teeth as other people look at a cake. "Four thousand years," he said. "And it would fit into my waistcoat. How much is it?"
-
-## The box
-
-But Urradom did not reach for her tools. She reached under the bench and pulled at a box, and the box did not move, because it was full. In it lay brass plates, one for each number of teeth, from one to a hundred and thirty.
-
-"A tower is a nice thing," she said. "It has given me four wheels. But I have a hundred and thirty. Who tells me that there isn't a better one in here? Eighty-nine, for example. Or a hundred and one. I wouldn't like to stand on the ladder on Sunday and find out."
-
-"Then we try them all," said the apprentice. He already had the plate with one tooth in his hand.
-
-"All of them, and with each number of long teeth?" said Oliver. "We'll be here until day ninety."
-
-Alice had drawn a line on the floor with the chalk. She wrote things on it that were too small to see, so she drew them large. "The thirty-three puts in a bit too much," she said. "The hundred and twenty-eight puts in a bit too little, but only a tiny bit. So the true year lies between them. Here, very close to the hundred and twenty-eight." She made a small sun. "If a wheel is better than that one, it has to be closer to the sun. So it lies between them as well. We needn't look through the whole box. We only have to look between these two."
-
-Try it before you read on. You need a wheel that puts in more days than 31 in 128 years, and fewer than 8 in 33 years. How many teeth does the smallest one have that you can find?
-
-## No room
-
-Oliver tried a hundred. With 24 long teeth it was too little. With 25 it was much too much. He tried ninety-nine, and got the thirty-three again, only three times as large. He tried a hundred and one, and then he threw down the chalk.
-
-"It jumps over the gap each time," he said.
-
-"How wide is the gap?" asked Alice.
-
-This Oliver could do in his sleep. One lets both run for equally long, 33 times 128 years, and that is 4,224.
-
-$$\begin{aligned}8\cdot128&=1024\\31\cdot33&=1023\end{aligned}$$
-
-"One day," he said. "One single day, in more than four thousand years. They're neighbours."
-
-Alice looked at the plate with a hundred teeth, and then at the small one with thirty-three. For a while one heard only the clocks.
-
-"What does a wheel do if it's a bit better than another one?" she asked. "It can't put in a bit of a day."
-
-"No," said Urradom. "Whole days. That's the trouble with them."
-
-"Then listen. The thirty-three and the hundred run together, 3,300 years. Then both are exactly at the end of a turn, and both have put in whole days. If they aren't the same, they're one day apart. At least one. After 3,300 years!" She had stood up. "But the gap only gets as wide as a day after 4,224 years. So the hundred isn't in the gap. It's already outside!"
-
-"And ninety?" asked Oliver.
-
-"It's even worse. After 33 times 90 years it's a day away. The fewer teeth it has, the sooner it has to be a whole day off. A small wheel can't stand close to another small wheel. They're too coarse!"
-
-Nobody moved. Then Oliver said, "So it needs more than a hundred and twenty-eight."
-
-"And a hundred and twenty-nine?" asked Urradom. "I could just cut that. And a hundred and thirty."
-
-"That one must be a whole day away from the hundred and twenty-eight, too," said Alice. "On the other side. The poor thing has to keep away from both of them."
-
-They worked it out together, on the floor, and it took them until three o'clock. The smallest wheel that has room between the two has 161 teeth. And 161 is 128 and 33. Under it, there is nothing.
-
-"Nothing," said Urradom, and she pushed the box back with her foot. It was the first time in thirty years that she had been glad about that word.
-
-![Figure 3. The line on the floor, drawn much too large. The little sun is the true year. Between 128 teeth and 33 teeth nothing has room that has fewer than 161.](figs/3-gap.svg)
-
-::: {.play #year-wheel}
-![](figs/play-still.svg)
-
-**A wheel for the year.** Choose the number of teeth, and how many of them are long. How long does it take until the calendar is one day wrong? See if you find a wheel up to 160 that beats the 128. On paper: divide the long teeth by all the teeth, take the difference from 0.2422, and divide 1 by it.
+| "I've thirty good teeth and they shine in the sun,
+|     And you, little fellow, have four."
+| They each went around with the years, one by one,
+|     Till each had come back to the door.
+|
+| The small one came home with a slip like a hair,
+|     The large one was late for its tea.
+| "It isn't the teeth," said the bench to the pair,
+|     "The tower has four. Look and see."
 :::
+
+Oliver hung his wheel over the door, where it could shine and did no harm. While he was on the ladder he saw the whole tower of $\sqrt2$ at once, and he saw nothing but twos. In the tower of $\pi$ there is a $7$, a $15$, a $1$ and a $292$, as if somebody had thrown dice. Why do the floors of a root keep such good order? Do other roots do it too?
 
 ## The mathematical secret
 
-A fraction is a **best approximation** of a number if no other fraction with an equal or smaller denominator comes as near. This is what Urradom wants of a wheel. And the theorem says: **from floor $a_1$ on, each convergent is a best approximation.** The tower does not only give good wheels. For their size it gives the best ones.
+> Let $x$ be irrational with the convergents $\frac{p_n}{q_n}$.
+>
+> **Theorem 1 (best approximation).** If $1\le q<q_{n+1}$ and $\frac pq\ne\frac{p_n}{q_n}$, then
+>
+> $$|qx-p|>|q_nx-p_n|.$$
+>
+> **Theorem 2 (Dirichlet).** For each whole number $N\ge1$ there are whole numbers $p$ and $q$ with $1\le q\le N$ and $|qx-p|<\frac1N$.
+>
+> **Theorem 3 (Legendre).** If $\left|x-\dfrac pq\right|<\dfrac1{2q^2}$ with $q\ge1$, then $\dfrac pq$ is a convergent of $x$.
+>
+> **Theorem 4 (Hurwitz).** There are infinitely many fractions with $\left|x-\dfrac pq\right|<\dfrac1{\sqrt5\,q^2}$. For $x=\dfrac{1+\sqrt5}2$ no number greater than $\sqrt5$ can stand here.
+>
+> **The nearest fraction with $q\le N$.** Let $q_n\le N<q_{n+1}$ and let $t$ be the whole part of $\dfrac{N-q_{n-1}}{q_n}$. The nearest one is $\dfrac{p_n}{q_n}$ or $\dfrac{p_{n-1}+t\,p_n}{q_{n-1}+t\,q_n}$.
 
-Alice's reason works for each tower. Let $\frac pq$ lie between the neighbours $\frac8{33}$ and $\frac{31}{128}$. It is not equal to either of them, so crosswise there is at least one whole tooth of difference on both sides:
+The lines $|\ |$ mean the size without the sign. The number $|qx-p|$ is the error after one full turn, and $\left|x-\frac pq\right|$ is the error in one year. The proof of Theorem 1 is the mixture: $p=up_n+vp_{n+1}$ and $q=uq_n+vq_{n+1}$ with whole numbers $u,v$ of opposite signs, so in $qx-p=u(q_nx-p_n)+v(q_{n+1}x-p_{n+1})$ both parts have the same sign.
 
-$$8q-33p\ge1,\qquad 128p-31q\ge1$$
+(If floor $1$ has a $1$, then the roof and floor $1$ both have one tooth, and only floor $1$ is a good wheel.)
 
-Now take the first one 128 times and the second one 33 times, and add. The $p$ falls out, and in front of the $q$ stays $1024-1023=1$. So
+Theorem 2 needs only the last convergent with at most $N$ teeth, for the next one has more than $N$. Theorem 3 is a test without a tower: $\frac{22}7$ misses $\pi$ by $0.0013$, this is less than $\frac1{98}$, and so $\frac{22}7$ is a convergent. The reason is a lack of room. If $\frac pq$ were none, a convergent with $r\le q$ teeth would be better in one turn. Then the two fractions would be less than $\frac1{2q^2}+\frac1{2qr}\le\frac1{qr}$ apart, but different fractions with these denominators are at least $\frac1{qr}$ apart. Not all convergents pass the test: $\frac{333}{106}$ fails.
 
-$$q\ge128+33=161$$
+Theorem 4 we take on trust. It says how good the wheels of each irrational number are at least. For the golden number, the error times $q^2$ is $0.618$, $0.382$, $0.472$, $0.438$, $0.451$, $0.446$, $0.448$, $0.447$ and so on, and it gathers at $\frac1{\sqrt5}$, about $0.447$. This tower has no large floor, and so it never gets a really good wheel.
 
-That the 1 stands there is the rule of the missing tooth from 7.2, and so it always works. Between two neighbours $\frac{p_n}{q_n}$ and $\frac{p_{n+1}}{q_{n+1}}$ there is no fraction with a denominator below $q_n+q_{n+1}$. The true number lies between them, and the later one is nearer. So whatever is nearer still must lie in the gap, and there only large denominators have room.
+## Alice's notebook
 
-How near is that? The next neighbour is at least as large, so a convergent misses the number by less than $\frac1{q^2}$. This also helps in the other direction. If somebody brings you a fraction that misses an irrational number by less than $\frac1{2q^2}$, it is a convergent, whatever way it was found.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Error after one turn | A leap wheel comes home $45$ minutes wrong | To judge a small and a large wheel fairly |
+| Record holders | Five wheels out of a whole box | To know that the convergents are the best |
+| Mixture | $25=29-4$, and the errors add up | To see why no other wheel can win |
+| Steps in between | $\frac{15}{62}$ and $\frac{23}{95}$ on the way to $\frac{31}{128}$ | The nearest fraction when there is a limit |
+| Large next floor | Stop before the $292$ | To find a good fraction at one glance |
+| The test with $\frac1{2q^2}$ | Too little room for two fractions | To recognise a convergent without a tower |
 
-## Try it at home: a spot of your own
+## Think about it
 
-You need a window to the south, a piece of cardboard with a hole as small as a pea, and a floor that nobody wipes. Stick the cardboard to the window. Mark the middle of the spot each day at exactly the same time, and write the date beside it. (When the clocks are changed, change your time as well.) After a week you see which way it walks and how wide its step is. In March and September the steps are large. In June and December it almost stands still. If you leave the marks for a year, you can look for the quarter of a step.
+1. The convergents of $\sqrt2$ begin with $\frac11,\frac32,\frac75$. Is $\frac43$ a record holder? Which mixture is it?
+2. What happens to the proof if the two neighbours are wrong on the same side?
+3. A friend offers $\frac{22}7$ for $\pi$ and does not know what a tower is. How can you find out, with one subtraction, that it is a convergent? You may use $\pi\approx3.14159$.
 
-## Puzzles
-
-1. Edmund offers a wheel with 99 teeth, 24 of them long. He says it is three times as good as the one with 33. Is he right?
-2. Which fraction with the smallest denominator lies between $\frac25$ and $\frac37$? How do you know that there is no smaller one?
-3. Our own calendar puts in 97 days in 400 years. Is that better or worse than the wheel with 33 teeth?
-
-::: answers
-**1.** No. $\frac{24}{99}$ is $\frac8{33}$. The wheel is three times as large and exactly as good. **2.** Crosswise $3\cdot5-2\cdot7=1$, so they are neighbours. Under $5+7=12$ there is nothing, and $\frac5{12}$ lies between them. **3.** 97 in 400 is 0.2425, and this is too much by 0.0003. So it is a day wrong after about 3,300 years, and the wheel with 33 teeth only after more than 4,400. But one can keep the rule with the 400 in one's head.
+::: {.answers}
+**Answers.** 1. No. After one turn $\frac43$ is wrong by $|3\sqrt2-4|\approx0.243$, and $\frac32$ with fewer teeth only by $0.172$. It is $\frac75$ less $\frac32$: $4=7-3$ and $3=5-2$. 2. Then the errors could cancel each other, and a mixture could be better than both. The proof needs the two bells that ring in turn. 3. $\frac{22}7\approx3.14286$, so the error is about $0.0013$. The test asks for less than $\frac1{2\cdot49}\approx0.0102$, and this is fulfilled.
 :::
 
-## Where the story is not quite true
+## History notes
 
-A year is not the same as each other year. The planets pull at the Earth, and the spot comes some minutes early or late. If one always measures in spring, one even gets a slightly longer year, with 365.2424 days, and for that number the wheel with 33 teeth would have won. The 0.2422 is the average over all the seasons. Besides, the days and the years change a little over thousands of years. So nobody can promise the 80,000 years. And there is one wheel that the tower keeps quiet about: 23 long teeth of 95 are better than 8 of 33. It lies on the stairs between two floors, like the 97 and 42 of Tuesday.
+**355 and 113 in the fifth century.** The Chinese mathematician and astronomer Zu Chongzhi, who lived from $429$ to $501$, gave two fractions for $\pi$: $22$ to $7$ as the approximate value, and $355$ to $113$ as the precise one. He also knew that $\pi$ lies between $3.1415926$ and $3.1415927$. His book is lost, so nobody can say for sure how he found the second fraction. According to one suggestion, he mixed: from $\frac31$ and $\frac{22}7$ one gets $\frac{3+16\cdot22}{1+16\cdot7}=\frac{355}{113}$. In this mixture the errors do cancel, because both parts are added.
 
-## On the landing
+*Source: J. J. O'Connor and E. F. Robertson, "Zu Chongzhi", MacTutor History of Mathematics Archive.*
 
-No bell rings on Thursday. So they heard each tooth.
+**The calendar in the kitchen.** Julius Caesar gave the calendar one leap day in four years. This is $0.0078$ of a day too much for each year, and by the sixteenth century the beginning of spring had moved from March $23$ to March $11$. In $1582$ Pope Gregory XIII ordered $97$ leap days in $400$ years: the years $1700$, $1800$ and $1900$ are no leap years, but $1600$ and $2000$ are. The mean year has $365.2425$ days, and only after about $3300$ years will the calendar be one day wrong. That is Caesar's wheel with four teeth, and three pins are pulled out by hand every four hundred years.
 
-Edmund had paid for his wheel with thirty-three teeth and gone away with it in his waistcoat. On the suitcase he had crossed out *almost*, and then he had written it in again. Urradom cut, and the apprentice filed the long teeth. Each fourth one was long. Alice counted thirty-one of them, and she stopped.
-
-"But a quarter of 128 is thirty-two," she said.
-
-"One's missing," said Oliver. "It's *Edmund's* wheel! He has one day too many in a hundred and twenty-eight years. So you leave out one."
-
-The apprentice put down the file. "Which one?" he asked. He had turned quite white. "Which one do you leave out?"
-
-They all looked at him.
-
-"I'm eleven," he said, "and I've had two birthdays."
-
-The professor began to smile. He said slowly, "*I'm made of crumbs from four whole years. When winter ends, the thing appears...*"
-
-"That's me," said the apprentice. "That's the twenty-ninth of February. And next year I'm to have my third."
-
-Urradom pushed up the magnifying glass and turned the wheel until the gap came to lie right at the back. "That one," she said. "In a hundred and twenty-five years. Will that do?"
-
-He calculated. He would be a hundred and thirty-six. "Then I'll take a bigger cake the time before," he said.
-
-![Figure 4. The wheel is cut in one night. Thirty-one teeth are long, and behind the box something has been lying for nine years.](figs/4-night.svg)
-
-At three in the morning it turned. Urradom wanted to put the box of plates away, but it would not go back against the wall. Alice put her arm in behind it, up to the shoulder, and brought out a sheet of paper. It was grey with dust. ORDER, stood on it, and under that: *One square field, as large as my sixty-one.*
-
-Urradom read it, and then she looked at the wall. "I'd hoped the mice had eaten that," she said.
-
-::: verse
-| Three hundred days and sixty-five
-| are put into a year,
-| and still a crumb is left alive
-| that will not disappear.
-| So keep the crumbs of one, two, three,
-| and when the fourth is done,
-| there's cake for you and cake for me
-| and one more day of sun.
-:::
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**It really exists · A gear with 1,151 teeth**
-
-In 1901 people discovered what was left of a Greek calculator made of bronze gears. Of the Antikythera Mechanism there are 82 pieces today, and 30 gearwheels. It showed how the sky moves. For Venus there was a very exact old pair of numbers, 720 and 1,151. But 1,151 is a prime number, so one would have needed a gear with 1,151 teeth. On the cover researchers read another number in 2016, 462. The pair 289 and 462 is almost as exact, and because $462=2\cdot3\cdot7\cdot11$ and $289=17\cdot17$, it can be built from gears of moderate size. How its makers found the pair is still being discussed.
-
-*Source: T. Freeth and others, "A Model of the Cosmos in the ancient Greek Antikythera Mechanism", Scientific Reports 11 (2021).*
-:::
-
-::: card
-**How it happened · Ten days that never were**
-
-Julius Caesar's calendar had a day more in every fourth year, just like Edmund's. So the beginning of spring slipped back in the calendar, about one day in 130 years. By 1500 it fell on the 10th or 11th of March. A commission led by the mathematician Christoph Clavius looked for a cure, and in 1582 Pope Gregory XIII ordered ten days to be dropped from October. Since then three leap years are left out in every 400 years: 1700, 1800 and 1900 were not leap years, but 2000 was. So there are 97 extra days in 400 years. It will take about 3,300 years until this calendar is one day wrong.
-
-*Source: The Galileo Project, Rice University, "The Gregorian Calendar", and U.S. Naval Observatory, "Leap Years".*
-:::
-
-::: links
-**Next tale:** 7.5, *The Pattern in the Roots*, where an old order comes out from behind the box.
-
-**Look back:** T1 7.2, *The Tower Read from the Top*, for the one tooth between neighbours, and T1 7.3, *A Tower without a Last Floor*, for the two sides of the line.
-
-**A postcard from the station C8** (Classical Mechanics): *"Dear Alice, our planets do not keep to whole days either. We have written to them about it. Until they answer, we sell the wheel with 33 teeth, and with each one a small spare tooth. Edmund & Sons, Almost For Ever Branch."*
-
-**In the Math3 Handbook:** T1, section 7.4, theorem `thm:cfr-best-approximation`, theorem `thm:cfr-legendre-criterion` and algorithm `alg:cfr-best`.
-:::
+*Source: United States Naval Observatory, Astronomical Applications Department, "Leap Years".*

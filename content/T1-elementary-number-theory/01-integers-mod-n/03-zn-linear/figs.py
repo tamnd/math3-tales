@@ -1,100 +1,147 @@
-"""The pictures of T1 1.3. A pull turns the drum by 14 notches of 35, as in sums.py."""
+"""The pictures of T1 1.3."""
 from math import cos, pi, sin
 
-from kit import BLUE, GREEN, INK, PAPER, RED, SOFT, WOOD, arrow, cat, line, person, save, text
-
-WALL, STONE, BREAD = '#efe6d2', '#c9c0b0', '#9a7147'
-KARR = ('boris', dict(coat='#6a5136', hair='#8a7a66'))
-N, PULL, SHIFT = 35, 14, 6
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import LEFT, RIGHT, SEEN
 
 
-def belt(x, y, s=1.0):
-    g = line(x-23*s, y-66*s, x+23*s, y-66*s, '#d9c08a', 5*s)
-    return g+''.join(f'<circle cx="{x+(i-5)*4.3*s:.1f}" cy="{y-66*s:.1f}" r="{2.7*s:.1f}" fill="#f3e3b8" stroke="{INK}" stroke-width=".8"/>' for i in range(11))
+def place(cx, cy, r, k, n):
+    """Place k of n on a circle: 0 at the top, then clockwise."""
+    a = 2 * pi * k / n
+    return cx + r * sin(a), cy - r * cos(a)
 
 
-def window(x, y, r, notch, c=INK):
-    """A round window in the wall; behind it one notch of the drum."""
-    g = f'<circle cx="{x}" cy="{y}" r="{r}" fill="{BREAD}" stroke="#7d766a" stroke-width="{r*.24:.1f}"/><rect x="{x-r*.62:.1f}" y="{y+r*.42:.1f}" width="{r*1.24:.1f}" height="{r*.2:.1f}" rx="2" fill="#4a3018"/>'
-    return g+text(x, y+r*.26, notch, r*.86, c, 'middle', 'font-weight="700"')
+def disc(s, x, y, r, fill, stroke=INK, width=1.8):
+    s.add(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{fill}" stroke="{stroke}" stroke-width="{width}"/>')
 
 
-def broom(x, y, a):
-    return f'<g transform="rotate({a} {x} {y})">{line(x, y, x, y-118, WOOD, 5)}<path d="M{x-6} {y-18} h12 l7 34 h-26 Z" fill="#d9b25a" stroke="{INK}" stroke-width="1.3"/></g>'
+def field(s, cx, cy, r1, r2, a, b, n, fill, op=1):
+    """The part of a ring from place a to place b of n."""
+    out = [place(cx, cy, r2, a + (b - a) * i / 12, n) for i in range(13)]
+    s.poly(out + [place(cx, cy, r1, b - (b - a) * i / 12, n) for i in range(13)], fill, INK, 1.4, op)
 
 
-# ---- 1: the passage, the window, the rope and the card
-b = [f'<rect width="760" height="400" fill="{WALL}"/>', *(line(0, y, 760, y, '#dfd3ba', 1.4) for y in range(60, 350, 54)), *(line(x+(27 if j % 2 else 0), 6+j*54, x+(27 if j % 2 else 0), 60+j*54, '#dfd3ba', 1.4) for j in range(6) for x in range(40, 760, 108))]
-b += ['<rect y="360" width="760" height="40" fill="#b9a88a"/>', line(0, 360, 760, 360, '#8d7f66', 2)]
-b += [f'<ellipse cx="462" cy="6" rx="15" ry="7" fill="{INK}"/>', '<path d="M462 4 C464 90 458 150 462 236" fill="none" stroke="#7a5a3a" stroke-width="5"/>', line(462, 206, 462, 252, RED, 10)]
-b += [window(322, 304, 38, 0)]
-b += [f'<g transform="rotate(-1 640 130)"><rect x="560" y="40" width="172" height="168" rx="4" fill="{PAPER}" stroke="{INK}" stroke-width="1.8"/>']
-for i in range(N):
-    x, y = 570+(i % 7)*22, 54+(i//7)*29
-    b += [f'<rect x="{x}" y="{y}" width="20" height="24" fill="none" stroke="#a49c8a" stroke-width="1.1"/>', text(x+10, y+16, i, 11, '#8b8472')]
-b += ['</g>', f'<circle cx="646" cy="38" r="4" fill="{RED}"/>']
-b += [person(KARR, 212, 392, 1.06, 1, 2), belt(212, 392, 1.06)]
-b += [person('oliver', 520, 394, 1.08, -1, 60), person('alice', 412, 394, 1.08, -1, 40), cat(70, 392, .9)]
-b += [f'<rect x="126" y="368" width="40" height="24" rx="3" fill="#a9b3b8" stroke="{INK}" stroke-width="1.5"/><ellipse cx="146" cy="368" rx="20" ry="6" fill="#f3e6b8" stroke="{INK}" stroke-width="1.5"/>']
-save('1-window.svg', 760, 400, b, 'A stone passage; Karrdom points to a small round window in the wall with the number 0; a rope hangs down from the ceiling, and Oliver and Alice stand beside it; on the wall a card has 35 empty boxes, 0 to 34; a tin of grease and the cat are on the floor')
-
-# ---- 2: the drum from the side
-CX, CY, R = 330, 236, 176
-P = [(CX+R*sin(2*pi*i/N), CY-R*cos(2*pi*i/N)) for i in range(N)]
-seen = [PULL*k % N for k in range(5)]
-b = [f'<circle cx="{CX}" cy="{CY}" r="{R+30}" fill="{BREAD}" stroke="{INK}" stroke-width="2.4"/>', f'<circle cx="{CX}" cy="{CY}" r="{R-24}" fill="#ecd9b8" stroke="#6d4f30" stroke-width="1.6"/>']
-for i, (x, y) in enumerate(P):
-    c = '#f6d97a' if i in seen else '#f2b8a0' if i == 20 else '#d9bf97'
-    b += [f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{15 if i in seen or i == 20 else 12}" fill="{c}" stroke="{RED if i == 20 else INK}" stroke-width="{2.6 if i == 20 else 1.4}"/>', text(x, y+5, i, 14.5, RED if i == 20 else INK, 'middle', 'font-weight="700"' if i in seen or i == 20 else '')]
-for k in range(5):
-    (x1, y1), (x2, y2) = P[seen[k]], P[seen[(k+1) % 5]]
-    L = ((x2-x1)**2+(y2-y1)**2)**.5
-    ux, uy = (x2-x1)/L, (y2-y1)/L
-    b.append(arrow(x1+ux*18, y1+uy*18, x2-ux*18, y2-uy*18, BLUE, 3, 14))
-    b.append(f'<circle cx="{x1+ux*L*.32:.1f}" cy="{y1+uy*L*.32:.1f}" r="11" fill="{PAPER}" stroke="{BLUE}" stroke-width="1.4"/>'+text(x1+ux*L*.32, y1+uy*L*.32+5, k+1, 14, BLUE))
-x, y = P[20]
-b += [f'<path d="M{x-10:.0f} {y+26:.0f} q-6 14 -22 14" fill="none" stroke="{RED}" stroke-width="1.6"/>']
-b += [f'<path d="M{x-36+(j % 2)*3:.0f} {y+34+j*8:.0f} q7 -5 12 0 t12 0 t12 0 t{8-j*2} 0" transform="translate(-44 -2)" fill="none" stroke="{RED}" stroke-width="1.8"/>' for j in range(3)]
-save('2-drum.svg', 660, 460, b, 'A wooden drum from the side with 35 notches, 0 to 34; five blue arrows of 14 notches lead from 0 to 14, 28, 7, 21 and back to 0; notch 20 is red, has some writing, and no arrow comes to it')
+TEXT = {
+    'en': dict(t1='The drum and the window', window='window', pull='one pull: 14 notches', come=['Order in the window:', '0, 14, 28, 7, 21, then 0 again'], never='20 never comes',
+               t2='A night at the rope', x='pulls x', y='notch in the window', none='20: no dot', seven='21: seven dots',
+               t3='Seven notches make one field', big=['35 notches', 'a pull: 14', 'wanted: 21'], small=['5 fields', 'a pull: 2', 'wanted: 3'], by=': 7',
+               t45='The cheese, the coins and the note', pay='you pay', get='you get', note='a note of 35', cheese='a cheese for 21', sevens='56 = 35 + 21, and each part is a multiple of 7',
+               t4='Two drums, one pair', first='x + 2y ≡ 5', second='3x + 4y ≡ 1', both='x = 2, y = 7', mod='modulo 11',
+               t5='The road of this tale', road=[('One pull', 'a step of a notches'), ('Common divisor d', 'only multiples come'), ('d divides b?', 'if not, no answer'),
+                                                 ('Divide all three', 'the step is a unit'), ('d answers', 'n/d apart'), ('Two unknowns', 'multiply by units only')]),
+    'vi': dict(t1='Cái trống và ô cửa', window='ô cửa', pull='một lần kéo: 14 nấc', come=['Thứ tự ở ô cửa:', '0, 14, 28, 7, 21, rồi lại 0'], never='không bao giờ gặp 20',
+               t2='Một đêm bên sợi dây', x='số lần kéo x', y='nấc ở ô cửa', none='20: không có chấm', seven='21: bảy chấm',
+               t3='Bảy nấc gộp thành một ô', big=['35 nấc', 'mỗi lần kéo: 14', 'cần tìm: 21'], small=['5 ô', 'mỗi lần kéo: 2', 'cần tìm: 3'], by=': 7',
+               t45='Miếng phô mai, đồng xu và tờ tiền', pay='bạn trả', get='bạn nhận', note='tờ tiền 35', cheese='phô mai giá 21', sevens='56 = 35 + 21, phần nào cũng là bội của 7',
+               t4='Hai cái trống, một cặp số', first='x + 2y ≡ 5', second='3x + 4y ≡ 1', both='x = 2, y = 7', mod='modulo 11',
+               t5='Con đường của truyện này', road=[('Một lần kéo', 'một bước dài a nấc'), ('Ước chung d', 'chỉ gặp bội của d'), ('d chia hết b?', 'nếu không thì vô nghiệm'),
+                                                    ('Chia cả ba số', 'bước đi khả nghịch'), ('d nghiệm', 'cách nhau n/d'), ('Hai ẩn', 'chỉ nhân số khả nghịch')]),
+}
 
 
-# ---- 3: one drum, two windows
-def slab(y, x0, x1):
-    return f'<rect x="{x0}" y="{y}" width="{x1-x0}" height="12" fill="{WOOD}" stroke="{INK}" stroke-width="1.4"/>'
+def draw(lang, t, num):
+    s = Sheet(700, 372)
+    cx, cy, r = 210, 200, 128
+    disc(s, cx, cy, r, SAND)
+    disc(s, cx, cy, 12, '#fff')
+    s.rect(cx - 20, cy - r - 46, 40, 44, 'none', INK, 3, 4)
+    s.text(cx + 32, cy - r - 24, t['window'], at='start', size=15)
+    for k in range(35):
+        x, y = place(cx, cy, r, k, 35)
+        seen = k in SEEN
+        x1, y1 = place(cx, cy, r - (20 if seen else 12), k, 35)
+        s.line(x1, y1, x, y, BLUE if seen else ORANGE if k == 20 else GREY, 5 if seen else 4 if k == 20 else 2)
+        if seen or k == 20:
+            x, y = place(cx, cy, r + 20, k, 35)
+            s.text(x, y + 6, k, BLUE if seen else ORANGE, bold=True)
+    pts = [place(cx, cy, 92, 14 - 14 * i / 40, 35) for i in range(41)]
+    s.curve(pts[:-2], INK, 2)
+    s.arrow(*pts[-4], *pts[-1], INK, 2, head=11)
+    s.text(cx - 30, cy + 44, t['pull'], size=14)
+    s.text(420, 150, t['come'][0], at='start', size=16)
+    s.text(420, 178, t['come'][1], BLUE, at='start', bold=True)
+    s.text(420, 226, t['never'], ORANGE, at='start', bold=True)
+    s.save('01', lang, t['t1'])
+
+    s = Sheet(700, 350)
+    x0, y0, u, v = 70, 300, 13, 7.6
+    s.line(x0, y0, x0 + 34.6 * u, y0, INK, 1.8)
+    s.line(x0, y0, x0, y0 - 35 * v, INK, 1.8)
+    for k in range(0, 35, 5):
+        s.text(x0 + k * u, y0 + 22, k, size=14)
+    for k in (0, 7, 14, 28):
+        s.text(x0 - 10, y0 - k * v + 5, k, at='end', size=14)
+        s.line(x0, y0 - k * v, x0 + 34.6 * u, y0 - k * v, PALE, 1)
+    s.text(x0 + 17 * u, y0 + 42, t['x'], size=15)
+    s.text(x0 - 30, 18, t['y'], at='start', size=15)
+    s.line(x0, y0 - 20 * v, x0 + 34.6 * u, y0 - 20 * v, ORANGE, 2, '6 5')
+    s.line(x0, y0 - 21 * v, x0 + 34.6 * u, y0 - 21 * v, BLUE, 1.6)
+    s.text(x0 + 35 * u + 6, y0 - 21 * v - 3, t['seven'], BLUE, at='start', size=15, bold=True)
+    s.text(x0 + 35 * u + 6, y0 - 20 * v + 15, t['none'], ORANGE, at='start', size=15, bold=True)
+    for x, y in enumerate(SEEN):
+        s.dot(x0 + x * u, y0 - y * v, BLUE if y == 21 else GREY, 5.5 if y == 21 else 4)
+    s.save('02', lang, t['t2'])
+
+    s = Sheet(700, 300)
+    for cx, n, words in ((170, 35, t['big']), (530, 5, t['small'])):
+        cy = 146
+        for f in range(5):
+            field(s, cx, cy, 86, 122, f * n / 5, (f + 1) * n / 5, n, ORANGE if f == 3 else SAND, .45 if f == 3 else 1)
+        for k in range(n):
+            p, q = place(cx, cy, 86 if k % (n // 5) == 0 else 108, k, n), place(cx, cy, 122, k, n)
+            front = k % (n // 5) == 0
+            s.line(*p, *q, ORANGE if k * 35 // n == 21 else INK, 6 if k * 35 // n == 21 else 3 if front else 1.2)
+        for f in range(5):
+            x, y = place(cx, cy, 98 if n == 35 else 104, (f + (.0 if n == 35 else .5)) * n / 5, n)
+            if n == 35:
+                x, y = place(cx, cy, 136, f * 7, 35)
+            s.text(x, y + 6, f * n // 5, bold=True, size=16)
+        for i, w in enumerate(words):
+            s.text(cx, cy - 18 + 24 * i, w, bold=i == 0, size=15)
+    s.arrow(316, 146, 392, 146, INK, 2.4)
+    s.text(352, 134, t['by'], bold=True)
+    s.save('03', lang, t['t3'])
+
+    s = Sheet(700, 190)
+    x0, u = 130, 9
+    s.text(x0 - 14, 62, t['pay'], at='end', size=15)
+    s.text(x0 - 14, 132, t['get'], at='end', size=15)
+    for k in range(4):
+        s.rect(x0 + 14 * u * k, 36, 14 * u, 42, SAND, INK, 1.4, 6)
+        s.text(x0 + 14 * u * k + 7 * u, 63, 14, bold=True)
+    s.cell(x0, 106, 35 * u, 42, t['note'], BLUE, .2, bold=True)
+    s.cell(x0 + 35 * u, 106, 21 * u, 42, t['cheese'], ORANGE, .3, bold=True)
+    for k in range(9):
+        s.line(x0 + 7 * u * k, 82, x0 + 7 * u * k, 102, GREY, 1.4)
+    s.text(x0 + 28 * u, 176, t['sevens'], size=15)
+    s.save('04', lang, t['t45'])
+
+    s = Sheet(700, 372)
+    x0, y0, u = 70, 326, 27
+    for k in range(11):
+        s.line(x0 + k * u, y0, x0 + k * u, y0 - 10 * u, PALE, 1)
+        s.line(x0, y0 - k * u, x0 + 10 * u, y0 - k * u, PALE, 1)
+        s.text(x0 + k * u, y0 + 26, k, size=14)
+        s.text(x0 - 18, y0 - k * u + 5, k, size=14)
+    s.text(x0 + 10 * u + 24, y0 + 27, 'x', italic=True)
+    s.text(x0 - 18, y0 - 10 * u - 20, 'y', italic=True)
+    for x, y in LEFT:
+        s.ring(x0 + x * u, y0 - y * u, 9, 9, BLUE, 2.6, dash=None)
+    for x, y in RIGHT:
+        s.rect(x0 + x * u - 5, y0 - y * u - 5, 10, 10, ORANGE, None)
+    s.ring(x0 + 2 * u, y0 - 7 * u, 16, 16, INK, 2, dash=None)
+    s.ring(420, 120, 9, 9, BLUE, 2.6, dash=None)
+    s.text(442, 126, t['first'], at='start')
+    s.rect(415, 157, 10, 10, ORANGE, None)
+    s.text(442, 168, t['second'], at='start')
+    s.ring(420, 204, 16, 16, INK, 2, dash=None)
+    s.text(446, 210, t['both'], at='start', bold=True)
+    s.text(442, 246, t['mod'], GREY, at='start', size=15)
+    s.save('05', lang, t['t4'])
+
+    s = Sheet(700, 214)
+    s.road(t['road'])
+    s.save('06', lang, t['t5'])
 
 
-b = ['<rect width="700" height="470" fill="#dcebf1"/>', '<path d="M0 440 C160 400 520 400 700 440 V470 H0 Z" fill="#a9c48a"/>']
-b += [f'<path d="M86 452 L104 26 H596 L614 452 Z" fill="{STONE}" stroke="{INK}" stroke-width="2"/>', f'<rect x="126" y="40" width="448" height="400" fill="{WALL}" stroke="{INK}" stroke-width="1.6"/>']
-b += [f'<circle cx="168" cy="240" r="174" fill="{BREAD}" stroke="{INK}" stroke-width="2.4" clip-path="url(#c)"/>', '<clipPath id="c"><rect x="126" y="40" width="224" height="400"/></clipPath>', f'<rect x="350" y="40" width="16" height="400" fill="{STONE}" stroke="{INK}" stroke-width="1.4"/>']
-DX, DY, DR, LOW = 168, 240, 154, 14
-b += [f'<circle cx="{DX}" cy="{DY}" r="6" fill="{INK}"/>']
-step = 2*pi/N
-low, up = 45*pi/180, 45*pi/180-SHIFT*step
-for i in range(N):
-    a = low-(i-LOW)*step
-    x, y = DX+DR*cos(a), DY+DR*sin(a)
-    if not 136 < x: continue
-    hot = i == 20
-    b += [f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{13 if hot or i == LOW else 10.5}" fill="{"#f2b8a0" if hot else "#f6d97a" if i == LOW else "#d9bf97"}" stroke="{RED if hot else INK}" stroke-width="{2.4 if hot else 1.1}"/>', text(x, y+4.5, i, 13, RED if hot else INK, 'middle', 'font-weight="700"' if hot or i == LOW else '')]
-b += [slab(236, 366, 574)]
-YU, YL = DY+DR*sin(up), DY+DR*sin(low)
-b += [line(DX+DR*cos(up)+14, YU, 350, YU, RED, 1.6, 'stroke-dasharray="4 5"'), line(DX+DR*cos(low)+14, YL, 350, YL, INK, 1.6, 'stroke-dasharray="4 5"')]
-b += [window(394, round(YU-6), 24, 20, RED), window(394, round(YL-6), 24, 14)]
-b += [person('alice', 462, 236, .92, -1, 32), cat(516, 235, .66, look=-1), broom(552, 214, 7), broom(560, 214, 14)]
-b += [person('oliver', 470, 438, .98, -1, 58), line(434, 248, 434, 350, '#7a5a3a', 4), line(434, 346, 434, 372, RED, 8)]
-save('3-two-windows.svg', 700, 470, b, 'A tower cut open; on the left the drum, as high as two rooms; Oliver stands below at the rope and his window shows 14; Alice sits above with the cat and the brooms, and her window shows the red notch 20')
-
-# ---- the still picture of the play
-b = []
-for i in range(N):
-    a = 2*pi*i/N
-    x, y, on = 180+92*sin(a), 116-92*cos(a), i in seen
-    b += [f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{8.4 if on or i == 20 else 6.6}" fill="{"#f6d97a" if on else "#f2b8a0" if i == 20 else "#e4d3b4"}" stroke="{RED if i == 20 else INK}" stroke-width="{2 if i == 20 else .9}"/>', text(x, y+3.2, i, 9, INK)]
-for k in range(4):
-    a, c = 2*pi*seen[k]/N, 2*pi*seen[k+1]/N
-    b.append(arrow(180+78*sin(a), 116-78*cos(a), 180+80*sin(c), 116-80*cos(c), BLUE, 2.2, 10))
-for i in range(N):
-    x, y = 12+(i % 18)*18.8, 224+(i//18)*24
-    b += [f'<rect x="{x:.1f}" y="{y}" width="16.4" height="20" fill="{PAPER}" stroke="{SOFT}" stroke-width="1.4"/>', text(x+8.2, y+13.5, i, 8.5, '#8b8472')]
-b += [text(180, 121, '+14', 17, GREEN, 'middle', 'font-weight="700"')]
-save('play-still.svg', 360, 278, b, 'A ring of 35 notches with arrows of 14 notches from 0 to 14, 28, 7 and 21; notch 20 is red; below, a card with 35 empty boxes')
+both(draw, TEXT)
