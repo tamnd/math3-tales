@@ -1,288 +1,219 @@
 ---
-title: The Traveller Who Chose His Road with a Coin
+title: The Traveller Who Asked a Coin
+form: 2
 ---
 
-::: riddle
-| Ask me for tomorrow: I cannot say.
-| Ask for a thousand days: I can.
-| I change my place by night and day,
-| and all my changes keep one plan.
+There are three squares in the city, and each of them believes that it is the middle. Clock Square has the tower. Fountain Square has a marble fountain. Book Square has a row of bookstalls and is proud of having read everything. The city never sleeps, so somebody is always walking from one of them to another, and the lamps burn all night in case he should lose his way.
 
-*Chapter 9. The Man with the Coin*
+Very often that somebody was Arthur. He was a polite man with a long coat, and he had given up making decisions many years ago, because they tired him. A silver coin did it for him. Each time the tower struck the hour, Arthur tossed the coin. If it was heads, he stayed where he was for another hour. If it was tails, he went on to the next square: from Clock Square to Fountain Square, from Fountain Square to Book Square, and from Book Square back to Clock Square.
+
+One morning at eight o'clock Arthur finished his tea in the café in Clock Square, tossed his coin, and forgot his hat. Oliver found it on the chair and ran out, but there was nobody to be seen.
+
+"Where will he be at noon?" asked Oliver.
+
+"Even he does not know that," said the waiter. "He will have to ask the coin."
+
+So nobody could say where to take the hat. But does that mean that nobody can say anything?
+
+## The tree that left the café
+
+Oliver decided to write down everything that could happen. He drew eight o'clock as a dot. From the dot he drew two branches, one for heads and one for tails. From each of those he drew two more.
+
+![Figure 1. The three squares. At each hour half of the chance stays and half goes on.](figs/01-en.svg)
+
+After five hours the tree had $32$ tips, and the table was full. After ten hours it had $2^{10}=1024$ tips, and it had crossed the floor and gone out under the door. After twenty hours it would have had more than a million, and a lady in the street had already tied her dog to it.
+
+![Figure 2. Oliver's tree. Each hour doubles the number of tips. The colour says in which square a tip ends.](figs/02-en.svg)
+
+The tree was correct. It was also useless, because it kept things that nobody wanted. Many of its tips ended in the same square, and to someone who is holding a hat only the square matters.
+
+## Thirty-two lumps of sugar
+
+Alice pushed the tree aside and took the sugar bowl. She drew three circles on the tablecloth, one for each square, and put $32$ lumps into the circle of Clock Square. The lumps were not Arthur. They were his chance of being there, cut into $32$ equal pieces. At eight o'clock he was certainly in Clock Square, so they all lay there.
+
+Then she let an hour go by. Half of each heap stayed, and half moved on to the next circle. She did this five times, always with all three heaps at once.
+
+| Hours after eight | Clock Square | Fountain Square | Book Square |
+|---|---:|---:|---:|
+| 0 | 32 | 0 | 0 |
+| 1 | 16 | 16 | 0 |
+| 2 | 8 | 16 | 8 |
+| 3 | 8 | 12 | 12 |
+| 4 | 10 | 10 | 12 |
+| 5 | 11 | 10 | 11 |
+
+![Figure 3. The sugar after 0, 1, 2 and 5 hours. The lumps move, but there are always 32 of them.](figs/03-en.svg)
+
+There Alice had to stop, because for the sixth hour she would have needed a knife. But Oliver's question had an answer. Noon is four hours after eight, so at noon Arthur would be in Book Square with a chance of $\tfrac{12}{32}$, and in each of the other two with a chance of $\tfrac{10}{32}$. So Book Square was the best guess.
+
+Three numbers that are never negative and that add up to $1$ are called a **probability vector**. A vector is here a list of numbers in a fixed order, and we write it as a column. At eight o'clock, at nine and at ten the vectors were
+
+$$\mathbf x_0=\begin{pmatrix}1\\0\\0\end{pmatrix},\qquad \mathbf x_1=\begin{pmatrix}1/2\\1/2\\0\end{pmatrix},\qquad \mathbf x_2=\begin{pmatrix}1/4\\1/2\\1/4\end{pmatrix}.$$
+
+## The whole coin in one table
+
+The rule never changed, so Alice wrote it down once. She made a table of numbers, a matrix, and called it $P$. Each column belongs to the square where Arthur is now, and says where the chance in that square goes in the next hour.
+
+![Figure 4. The matrix P. Read down the first column: from Clock Square, one half stays and one half goes to Fountain Square.](figs/04-en.svg)
+
+Each column adds up to $1$, because Arthur must be somewhere in the next hour. That is why no sugar was ever lost. A matrix with no negative numbers and with columns that add up to $1$ is called a **stochastic matrix**. It promises that nothing is lost and nothing is made.
+
+To multiply $P$ by a vector is just what Alice did with the sugar: each heap is divided as its column says, and the parts that arrive in one circle are added. So one hour is one multiplication, and $k$ hours are $k$ of them:
+
+$$\mathbf x_{k+1}=P\,\mathbf x_k,\qquad\text{and therefore}\qquad \mathbf x_k=P^k\mathbf x_0.$$
+
+## A coin keeps no diary
+
+Oliver tossed a penny to see how it was done, and four times it was heads. The next toss must surely be tails, he said, because the penny owed him one.
+
+The professor asked him where the penny kept its notes. Oliver turned it over twice. There was a king on one side and a ship on the other, and no room for a diary.
+
+The coin does not know what it did before, so the chance of the next step depends only on the square where Arthur is now. This is the **Markov property**, and a walk that has it is called a **Markov chain**. It is the reason why Alice could melt all the roads that led to one square into a single heap.
+
+Not every walk is like this. Think of a shy man who never goes back to the square that he has just left. If you see him in Fountain Square, you cannot say what he will do until you know where he was an hour ago. For him three heaps are not enough. But one can make the heaps finer, one for each pair of squares, such as "from Clock Square, now in Fountain Square". Then each heap knows enough, and he is a Markov chain too.
+
+## The man walks and the chances rest
+
+After five hours the heaps were $11$, $10$ and $11$, and they seemed to be tired of moving. Alice tried three equal heaps, with a chance of $\tfrac13$ in each square, and let an hour go by. Nothing changed at all.
+
+![Figure 5. The steady state. Each square keeps one sixth, sends out one sixth and gets one sixth.](figs/05-en.svg)
+
+Yet everything had moved. Out of each heap went a half of $\tfrac13$, which is $\tfrac16$, and into each heap came $\tfrac16$ from the square before it. What goes out is equal to what comes in. A probability vector $\mathbf q$ that has this balance is called a **steady state**:
+
+$$P\,\mathbf q=\mathbf q.$$
+
+Readers of the last chapter will know this equation. The machine $P$ does not turn the arrow $\mathbf q$ and does not stretch it, so $\mathbf q$ is an eigenvector, and its eigenvalue is $1$.
+
+It is easy to believe that Arthur himself comes to rest. He does not. At three in the morning he is still tossing his coin. Only our knowledge of him has stopped changing. If you find this strange, think of $900$ Arthurs with $900$ coins. In the steady state about $300$ of them stand in each square, at each hour, although they are never the same $300$.
+
+::: {.verse}
+**The Hat**
+
+| A hat sat waiting on a chair
+|     With nobody inside.
+| Its owner was no longer there.
+|     "Where is he?" someone cried.
+|
+| "He tossed at eight, he tossed at nine,
+|     He tossed again at ten.
+| If heads, he said the square was fine,
+|     If tails, he walked again."
+|
+| "Then tell me where he is at three!"
+|     The waiter shook his head.
+| "One third of him is here for tea,
+|     Two thirds are not," he said.
 :::
 
-::: sofar
-**The story so far.** The regatta is over, and it is Sunday evening. From the tower of the great winch, Alice and Oliver can see the whole town, and in it a man with a suitcase. He tosses a coin, and then he walks to the next square or he stays where he is. They have watched him since eight o'clock. Oliver wants to know where the man is in the end.
-:::
+The waiter had misunderstood the sugar. The chance comes in thirds, but Arthur always comes whole.
 
-It took a long time, for so small a thing. The man tossed only when the town clock struck, and between two strokes he sat on his suitcase and did nothing. At eight he had walked from the square with the fountain to the square with the bookstalls. At nine he had stayed. Now, at ten, he picked up the suitcase and went through the dark street to the square under the clock tower. There he sat down again.
+## Two coins from the joke shop
 
-"He always goes the same way round," said Alice. "Clock Square, Fountain Square, Book Square, and then Clock Square again. Or he stays."
+Does every chain settle down in this way? Oliver had a coin with two tails, which he had bought for reasons of his own, and another with two heads. Suppose that Arthur had one of these.
 
-"So one side of the coin says stay, and the other says go," said Oliver. "Half and half." He had the notebook on his knees. "I'll work out where he is at eight tomorrow morning. Then we go there and ask him."
+With two tails, Arthur goes on at each hour. At eight he is in Clock Square, at nine in Fountain Square, at ten in Book Square, at eleven in Clock Square again. All the sugar goes round in one lump and never spreads. With two heads, he stays for ever in the place where he started. The sugar never moves.
 
-"You can't work out a coin," said Alice.
+![Figure 6. The chance of Clock Square, hour by hour, with three different coins. Only the true coin comes to rest at one third.](figs/06-en.svg)
 
-"I can work out *every* coin," said Oliver.
-
-## The tree
-
-He drew a dot for the man in Clock Square. At eleven o'clock the coin would say one thing or the other, so he drew two branches. At midnight each of the two would have two. By one o'clock he had eight branches, and by two he had turned the notebook sideways. Then he took the back of the drawing of the machine that dries herrings, and after that he took the floor.
-
-"How many tosses are there until eight?" asked the professor, who had come up with a blanket for each of them.
-
-"Ten."
-
-"And how many branches?"
-
-Oliver counted on the fingers of both hands. Two, four, eight, sixteen. At the tenth finger he stopped. "A thousand and twenty-four."
-
-"And until this time tomorrow?"
-
-Oliver did not want to talk about tomorrow. He knelt and drew, and the lamp was moved after him. Euclid sat down on three o'clock and would not get up.
-
-![Figure 1. Oliver's tree on the floor of the tower. Each stroke of the clock splits every branch in two. A branch to the left means "stay", and a branch to the right means "go".](figs/1-tree.svg)
-
-Alice had looked on for some time with her head on one side.
-
-"There are a lot of men in Fountain Square," she said.
-
-"There's *one* man. It's always the same man. These are the ways that he could have gone."
-
-"But look at your row for one o'clock. In two of these branches he's in Clock Square. In three he's in Fountain Square, and in three he's in Book Square. When the clock strikes again, every branch in Clock Square does the same thing. Half of it stays, and half goes on. It doesn't matter how it got there."
-
-"It matters to me. I've drawn them all."
-
-"What do you have to know, to say where he may be at two?" asked the professor.
-
-"Where he may be at one," said Alice.
-
-"And what he did at midnight?"
-
-She thought about it honestly. "No," she said. "The coin doesn't know what he did at midnight."
-
-She took a page of her own and drew three small squares side by side. She wrote 1 in the first and 0 in the others, because at ten o'clock he was in Clock Square, all of him. Then she let the clock strike. From each square one half stays, and one half goes to the next square. She wrote the new numbers underneath, and struck again.
-
-| Strike | Clock Square | Fountain Square | Book Square |
+| Coin | Does $(\tfrac13,\tfrac13,\tfrac13)$ stay as it is? | Does every start go to it? | What is wrong |
 |---|---|---|---|
-| ten | $1$ | $0$ | $0$ |
-| eleven | $\tfrac12$ | $\tfrac12$ | $0$ |
-| midnight | $\tfrac14$ | $\tfrac12$ | $\tfrac14$ |
-| one | $\tfrac14$ | $\tfrac38$ | $\tfrac38$ |
-| two | $\tfrac5{16}$ | $\tfrac5{16}$ | $\tfrac6{16}$ |
-| three | $\tfrac{11}{32}$ | $\tfrac{10}{32}$ | $\tfrac{11}{32}$ |
+| True coin | Yes | Yes | Nothing |
+| Two tails | Yes | No | The chance goes round and never mixes |
+| Two heads | Yes, and so does every other vector | No | The start is never forgotten |
 
-"Three numbers in each row," said Alice. "It doesn't grow."
+So a chain can have a steady state and never arrive there. What did the true coin do that the false coins could not? Take two hours together. With a chance of $\tfrac14$ Arthur tosses two heads and stays, with a chance of $\tfrac14$ he tosses two tails and goes two squares on, and with a chance of $\tfrac12$ he goes one square on. This is the matrix $P^2$, which is $P$ done twice:
 
-Oliver finished his tree. It was long after midnight, and he had chalk in his hair. He counted the ends of the branches square by square, and there were 341 in Clock Square, 341 in Fountain Square and 342 in Book Square. Alice had reached the same three numbers hours before him. She was asleep under the blanket, with the pencil still in her hand.
+$$P^2=\begin{pmatrix}1/4&1/4&1/2\\1/2&1/4&1/4\\1/4&1/2&1/4\end{pmatrix}.$$
 
-## One branch in a thousand
+$P$ still had zeros, but $P^2$ has none. Each column, which means each start, gives at least $\tfrac14$ to every square. So three quarters of the chance lie in the same way wherever Arthur began. Only one last quarter, which makes a $\tfrac12$ out of a $\tfrac14$, lies in a different square for each start, and so it still remembers. Two hours later only a quarter of that quarter remembers. After twenty hours the start counts for one part in $4^{10}$, which is less than one part in a million.
 
-"Book Square," she said on Monday morning, while they ran. "It has one branch more than the others."
+The argument needs no coin, only a little chance in every place after some number of steps. **If some power of $P$ has only positive numbers, there is exactly one steady state, and every start goes to it.** Such a chain is called **regular**. The powers of the two false coins always keep some zeros.
 
-At eight o'clock, under the stroke of the town clock, they stood between the bookstalls. There was the bookseller, and there was a pigeon. The man was not there.
+![Figure 7. Three starts and one end. After six hours it is hard to see where Arthur began.](figs/07-en.svg)
 
-He sat on the edge of the marble fountain in the next square, with the suitcase between his feet. He wore a long grey coat and a hat that had seen much weather, and he was putting a coin into his waistcoat.
+## Where to wait on Sunday
 
-"You were wrong," Oliver said to Alice, out of breath.
+With the true coin, then, all squares are equally good in the long run. On Saturday Oliver waited with the hat in Clock Square for as long as the cakes lasted, which was an hour. The next day there was a book market, and Arthur likes books. On Sundays, when he is in Book Square, he tosses twice and goes on only if both are tails. So he leaves with a chance of $\tfrac14$ and stays with a chance of $\tfrac34$. The third column of $P$ is now different, but after two hours there is again some chance in every square, so the chain is regular.
 
-"I was not. I said *one branch more*."
+To find the new steady state, nobody has to wait. In it each square gets as much as it gives, and here the squares stand in a ring, so the three streams between them are equal. From Clock Square one half goes on, from Fountain Square one half, from Book Square only one quarter. A stream of the same size needs a heap in Book Square that is twice as large. The heaps are as $1:1:2$, and since they add up to $1$:
 
-"Good morning," said the man politely. "Are you looking for me? That's unusual. It's also not easy, I believe." He made room for them on the edge of the fountain. His name was Arthur. No, he did not live here. He did not live anywhere, exactly. He lived in the three squares, one after the other.
+$$\mathbf q=\begin{pmatrix}1/4\\1/4\\1/2\end{pmatrix}.$$
 
-"Where are you going next?" asked Alice.
+![Figure 8. Sunday. The three streams are equal, so the slow square has the largest heap.](figs/08-en.svg)
 
-"I don't know yet," said Arthur. "But my coin will know at nine."
+After a few hours of walking, then, Arthur is in Book Square with a chance of nearly one half. Oliver took the hat there, sat down on a pile of atlases, and at twenty past two put it on the right head. He might have waited longer, because about the hour the matrix had said nothing.
 
-"But don't *you* want to go somewhere?"
+The same equation $P\mathbf q=\mathbf q$ helps wherever something changes by chance, only its present place matters, and the chances themselves stay as they are.
 
-He seemed to turn this over, as one turns over a stone to see what is under it. "If I began to choose," he said, "I would have to choose everything. This is quieter."
+| What moves | The places | What the steady state tells you |
+|---|---|---|
+| The weather | Sun, cloud, rain | How many days in a year are rainy |
+| A machine | Works, broken | For what part of the time it works |
+| Families | City, country | How many will live in each in the end |
+| A letter in a text | Vowel, consonant | How often a vowel comes |
 
-"And when do you sleep?"
+## The road so far
 
-"When I stay."
+![Figure 9. From a coin to a good place to wait. The step to the steady state needs the condition in the box before it.](figs/09-en.svg)
 
-He let them hold the coin. It was silver, and so worn that the edge was thin. On one side was a number. On the other side somebody had once cut a flower with great care, with three petals up and three petals down.
+On his way out Arthur raised his hat to them, now that he had it, and Alice wrote on the tablecloth:
 
-"That's an iris," said Alice.
+::: {.verse}
+**Three Heaps of Sugar**
 
-"The iris means that I stay, and the number means that I go. I got it as change, a long time ago."
-
-"From whom?"
-
-"I'm afraid that I was looking at the coin," said Arthur, "and not at the person."
-
-![Figure 2. Monday, a little after eight, in Fountain Square. The coin has a flower on one side and a number on the other.](figs/2-fountain.svg)
-
-He put it away, and hummed something, and patted the suitcase in time.
-
-::: verse
-| Iris up, I stay and sit,
-| number up, I walk a bit.
-| Where I was, I need not know.
-| Only here says where to go.
+| I cannot tell you where he goes,
+| But only what a gambler knows:
+| A half will stay, a half will stray,
+| And not one crumb is thrown away.
+| Forget the road, look at the square,
+| The coin knows only that he's there.
+| When each heap gives what each heap gains,
+| The man moves on, the share remains.
+| But try it with a two-tailed coin:
+| The sugar runs, and will not join.
 :::
 
-## The man with the notebook
-
-Somebody came round the corner at a walk that was nearly a run. It was Thomas the postman. When he saw who sat on the fountain, he took off his cap and held on to it with both hands.
-
-"Four hundred and twelve," he said. "Steps, from Clock Square. I've done them eleven times since Saturday. Don't move, Arthur. Please don't move."
-
-"I can't, until nine," said Arthur.
-
-"There's a parcel for you."
-
-It became so quiet that you could hear the fountain. Arthur looked at Thomas, and then behind him, as if there might be another person of that name.
-
-"It can't be," he said. "I have no address."
-
-It lay in the sorting shed on Post Island, said Thomas, and it had come with the storm. There were three rules. It had to be signed for by Arthur himself. The rules of the post allowed one attempt to deliver it, and not two. And on Saturday at noon, at the stroke of the clock, the mail ship would take back everything that nobody had signed for.
-
-"Then bring it here now!" said Oliver.
-
-"Sorrel has closed the bridges to the islands. The storm has loosened some of them, and nobody knows which. I hope for Saturday morning." He swallowed. "So I shall have *one* attempt, on Saturday, before twelve. I can carry it to one square. I can't carry it to three."
-
-Everybody looked at Arthur.
-
-"Couldn't you wait for it?" asked Alice. "In one place? Only on Saturday?"
-
-He took the coin out and looked at it, and for a moment it seemed that he would say yes. "I've never told it what to do," he said at last. "I'm sorry."
-
-But Thomas had something under his arm, and now he laid it on Oliver's knees. It was a notebook as thick as a loaf. "I've written him down for a year," he said. "Every hour that I could, and I asked people about the others. Eight thousand seven hundred and sixty lines. You're the ones who can calculate. It must be *in* there."
-
-Oliver opened it with respect. All morning, he looked for the rule. He counted what Arthur did on Mondays, and what he did in the rain, and what he did after he had stayed three times. He found nothing at all.
-
-"How much of it do you need, to say where he may be at nine?" asked the professor, who was feeding the pigeon.
-
-It was Alice who took the book out of Oliver's hands. She turned over a whole year of pages at once, and put her finger on the last line. *Monday, eight o'clock. Fountain Square.*
-
-"This much," she said. "The rest is only where he *was*."
-
-Thomas sat down on the fountain. He had bought that notebook with his own money.
-
-## Saturday at noon
-
-"But then we *can* do it," said Alice. "He's here now. I know this row, and I go on."
-
-From this Monday at eight to Saturday at noon there are 124 strokes of the clock. Oliver's tree would have had more branches than there are drops in the sea. Alice wrote her rows, three numbers and three numbers, and because she had lost the first page she began once more with Clock Square, by mistake. When she noticed it, she did it again with Fountain Square. Then she laid the two pages side by side and frowned.
-
-Where do you think he will be, on Saturday at noon? And how much does it matter that she began in the wrong square? Before you turn the page, strike the clock yourself. In this town, you may even bend the coins.
-
-::: {.play #three-squares}
-![](figs/play-still.svg)
-
-**The three squares.** Strike the clock and watch the three numbers. Then bend the coins: each square can have a coin of its own, which says "stay" more often or less often. Can you make Arthur spend half of his time in Fountain Square, wherever he starts? On paper: draw three boxes and write how much of Arthur is in each. At each stroke, one half of each number stays, and the other half goes to the next box.
-:::
-
-On the first page the last row said $\tfrac13,\ \tfrac13,\ \tfrac13$. On the second page the last row said $\tfrac13,\ \tfrac13,\ \tfrac13$. They were not quite thirds, but you would have needed thirty-seven places after the point to see the difference.
-
-"It's gone," said Alice. "Where he started. It has been washed out."
-
-"Then he's in all three," said Oliver.
-
-"He's in one. But I can tell you nothing about which."
-
-They went over it twice more. They had the coin, the rule and the place, and they had made no mistake. It was as true as anything that they had ever worked out. And it was of no use to a postman with one parcel and one attempt.
-
-![Figure 3. The three numbers from Sunday at ten. The heights of the three colours are the shares of the three squares. After a few strokes nothing moves any more, although Arthur still does.](figs/3-shares.svg)
-
-Then the big clock struck nine. Arthur stood up, tossed the coin, looked at it, and lifted his hat to them. He picked up the suitcase. It was brown and old, and it had good brass corners, and now that he carried it past her, Alice saw that there was a name on the lid. Somebody had pasted a clean piece of paper over it.
-
-"Is that your suitcase?" she called after him.
-
-"No," said Arthur, and he walked away to Book Square.
-
-> *Whoever wants to know what comes next must know where he is, and not how he got there. And whoever waits long enough need not even know that.*
+She read it to the bookseller, who said that it was very good, but that nobody would ever hear of it unless somebody important recommended it. Alice wanted to know how one becomes important. "Important people recommend you," said the bookseller. If a square can pass on its share of Arthur, can people pass on their share of fame?
 
 ## The mathematical secret
 
-Alice's three numbers are an arrow in space. Each stroke of the clock sends it through a machine:
+> A **probability vector** is a column of numbers that are not negative and add up to $1$. A **stochastic matrix** $P$ is a square matrix whose columns are probability vectors. The number in row $i$ and column $j$ is the chance to go from place $j$ to place $i$ in one step.
+>
+> **Markov chain:** $\mathbf x_{k+1}=P\mathbf x_k$, so $\mathbf x_k=P^k\mathbf x_0$.
+>
+> **Steady state:** a probability vector $\mathbf q$ with $P\mathbf q=\mathbf q$. Every stochastic matrix has at least one.
+>
+> **Regular chain:** if all numbers of some power $P^m$ are positive, the steady state $\mathbf q$ is the only one, and $P^k\mathbf x_0$ goes to $\mathbf q$ for every probability vector $\mathbf x_0$.
 
-$$\mathbf x_{n+1}=P\,\mathbf x_n,\qquad P=\begin{pmatrix}\tfrac12&0&\tfrac12\\ \tfrac12&\tfrac12&0\\ 0&\tfrac12&\tfrac12\end{pmatrix}$$
+Read $P^k$ as "do $P$, $k$ times". The small number under $\mathbf x$ counts the hours. To find $\mathbf q$ when the places do not stand in a ring, solve the system $(P-I)\mathbf q=\mathbf 0$ as in Chapter 2, and choose the solution whose numbers add up to $1$. The other eigenvalues say how fast the start is forgotten. For Arthur's coin both have size $\tfrac12$. This agrees with the sugar: after two hours the part that remembers is $\tfrac12\cdot\tfrac12=\tfrac14$. Some books write the same matrix with rows that add up to $1$, so look first at which way a book reads its table.
 
-Read it by columns. The first column says what becomes of a man in Clock Square: one half stays, one half goes to Fountain Square, and nothing goes to Book Square. No number is negative, and each column adds up to 1, because Arthur is always somewhere. Such a matrix is called **stochastic**, and a story in which the next step asks only for the present place is called a **Markov chain**. After $n$ strokes you have $\mathbf x_n=P^n\mathbf x_0$.
+## Alice's notebook
 
-Where does it end? At an arrow that the machine does not change:
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Probability vector | 32 lumps of sugar in three circles | Say what we know when we are not sure |
+| Stochastic matrix | A column that divides one heap | Keep the rule of the walk in one table |
+| Powers $P^k$ | All heaps move at once, k times | Look many steps ahead without a tree |
+| Markov property | A coin without a diary | Know when one heap for each place is enough |
+| Steady state | Equal streams in and out | Say what happens in the long run |
+| Regular chain | Some sugar in each circle | Be sure that the start is forgotten |
 
-$$P\,\mathbf x=\mathbf x,\qquad \mathbf x=\begin{pmatrix}\tfrac13\\ \tfrac13\\ \tfrac13\end{pmatrix}$$
+## Think about it
 
-This is called the **steady state**, and you know it from last week. It is an eigenvector, and its number is 1. A stochastic matrix always has such a road. Arthur's machine has two more numbers. They are complex, like those of the weathervane, and both have the size ½. So with each stroke the wrong part shrinks to one half, as with the boats in the bay, and after 124 strokes nothing is left of it that anybody could measure.
+1. Arthur gets tired and tosses twice in each square. He goes on only after two tails, so he stays with a chance of $\tfrac34$ everywhere. Where is he in the long run? What is different from before?
+2. Why can the third column of $P$ not be $(\tfrac12,\ \tfrac12,\ \tfrac12)$?
+3. Two hats were lost, one by Arthur with a true coin, and one by a man with a two-tailed coin. A week later, for which of the two does it still help to know where he started?
 
-But it is not always like this. In a town with two squares and a man who *never* stays, the numbers jump for ever: all here, all there, all here. And if the coin always says "stay", then the start is never forgotten. It is certain to work if, after some number of strokes, each square can be reached from each square. In Alice's table this is so after two strokes, when the last nought has gone. The matrix is then called **regular**.
-
-The steady state does not say that Arthur comes to rest. He walks for ever. What comes to rest is what we know about him.
-
-## Try it at home: thirty Arthurs
-
-Draw three large circles on a sheet of paper, in a ring, and put thirty coins into the first one. Toss all the coins. Each one that shows heads stays, and each other coin moves on to the next circle. Do this six times and count. You will hardly ever get ten, ten and ten, but you will seldom be far from it. Now put them all in *one* other circle and begin again. Could a friend who sees only the end tell you where you started?
-
-## Puzzles
-
-1. Arthur is in Fountain Square. With what chance is he in each square after two strokes?
-2. In another town there are two squares, and the traveller there goes to the other one at every stroke. Where is he after a thousand strokes? Do the numbers come to rest?
-3. Arthur has now moved on five times in a row. Oliver says: "Then the iris is nearly certain now. It has to catch up." What do you say to him?
-4. In a Russian poem, after a vowel comes a vowel with the chance 0.128, and after a consonant comes a vowel with the chance 0.663. Begin with a vowel and strike the clock a few times. How large is the share of vowels in the end?
-
-::: answers
-**1.** One quarter in Fountain Square, one half in Book Square, one quarter in Clock Square. It is the third row of Alice's table, moved on by one square. **2.** He is at home again, because a thousand is an even number. The numbers never come to rest. They jump between $(1,0)$ and $(0,1)$. **3.** The coin does not know what it did before, so it is still one half. **4.** You get 0.128, then 0.595, 0.345, 0.478, and it settles at 0.432. If $v$ is the share in the end, then $v=0.128\,v+0.663\,(1-v)$. One of the cards below tells you who counted this.
+::: {.answers}
+**Answers.** 1. Still one third in each square, because the three streams are again equal when the heaps are equal. But only a quarter of each heap moves in an hour, so it takes longer to forget the start. 2. The column adds up to $\tfrac32$. One Arthur in Book Square would become one and a half Arthurs in the next hour. 3. For the man with the two-tailed coin. If you know his start and count the hours, you know exactly where he is. For Arthur a week is $168$ hours, and his start no longer tells you anything that you could measure.
 :::
 
-## Where the story is not quite true
+## History notes
 
-A real coin is never perfectly fair, and a real man who has stood in the rain for three hours remembers it at the fourth. Nearly nothing in the world forgets as well as Arthur. That is why the word "chain" is a model: you decide what "here" means. If the past matters, you can put a piece of it into the place, for example "Book Square, and tired". Then the chain has more squares, and it forgets again. And please do not choose your road with a coin near a real street.
+**Markov counts the letters of a poem.** On 23 January 1913, A. A. Markov gave a lecture at the Academy of Sciences in St. Petersburg. He had taken 20,000 letters of Pushkin's *Eugene Onegin*, had written them in squares of ten by ten, and had counted $8638$ vowels. After a vowel the next letter was again a vowel with a chance of about $0.128$. After a consonant the chance was about $0.663$. So the letters do not come like tosses of one coin: the next letter depends on the letter before it, as Arthur's next square depends on the square where he is.
 
-## On the landing
+*Source: A. A. Markov, "An Example of Statistical Investigation of the Text Eugene Onegin Concerning the Connection of Samples in Chains", 1913, translated by G. Custance and D. Link, Science in Context 19, 2006.*
 
-In the evening, Alice and Oliver sat on the stairs of the harbour office with the thick notebook between them. Thomas had not wanted to take it back.
+**A birthday for a law.** In 1913 the Tsar's family celebrated $300$ years of its rule. Markov did not approve. He held a celebration of his own, for the $200$ years of the law of large numbers. That law says that the shares which we count come close to the chances when we count long enough. It is the reason why we may speak of $900$ Arthurs instead of one.
 
-"One third," said Oliver. "We've never been so right."
-
-From somewhere above the roofs came eight slow strokes, and they both looked up, and both of them tried not to.
-
-"He's tossing now," said Alice.
-
-![Figure 4. The iris says stay, and the number says go.](figs/4-coin.svg)
-
-::: verse
-| He may be here, he may be there.
-| A year of notes won't tell you where.
-| But give me now, and I'll tell then,
-| and then, by thirds, is all I can.
-:::
-
-The green door of the newspaper office across the street flew open. Eleanor looked out, with a red pencil behind each ear, and a sheet of paper sailed past her down the steps.
-
-"You two can count, can't you?" she called. "Good. I have eleven letters here, and every one of them is an insult."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**It really happened · Twenty thousand letters**
-
-On 23 January 1913, Andrei Markov gave a lecture in St. Petersburg about a novel in verse, *Eugene Onegin* by Pushkin. He did not speak about the story. He had taken its first 20,000 letters, written them a hundred at a time in squares of ten by ten, and counted the vowels. There were 8,638. After a vowel, another vowel came with the chance 0.128. After a consonant, a vowel came with the chance 0.663. So letters are no coins: each one depends on the letter before it.
-
-*Source: A. A. Markov, "An Example of Statistical Investigation of the Text Eugene Onegin Concerning the Connection of Samples in Chains", 1913, translated in Science in Context 19, 2006.*
-:::
-
-::: card
-**Who was it? · The man with another birthday**
-
-Andrei Markov was born in Ryazan in 1856, and as a child he walked on crutches until he was ten. He became a mathematician and a man who said what he thought. In 1913 the family of the tsars celebrated 300 years on the throne of Russia. Markov did not approve, and he held a celebration of his own in the same year, for the 200th birthday of the law of large numbers. This is the theorem which says that a coin, tossed often enough, comes near to one half. In 1917 he asked to be sent to a poor town, and he taught at the school there without pay.
-
-*Source: MacTutor, "Andrei Andreyevich Markov".*
-:::
-
-::: links
-**Next tale:** 9.2, *The Most Important Person in Town*. Eleven letters, one prize, and two giants who are too polite.
-
-**Look back:** 8.8, *The Arrow That Wins after a Thousand Times*, where a machine shows its strongest road, and 3.3, where Thomas carries letters too.
-
-**A postcard from the station P14** (The Seven Shuffles): *"Dear Alice, our cards forget where they were after seven shuffles. After six they still remember a little, and then we lose money. Edmund & Sons, Card Table Branch."*
-
-**A postcard from the station N16** (The Fair Wanderer): *"Dear Oliver, our wanderer never stays and never tosses. He takes the same step each time, and in the end he has been everywhere equally often. Edmund & Sons, Round Road Branch."*
-
-**In the Math3 Handbook:** A1, section 9.1, definitions `def:stochastic-matrix`, `def:steady-state` and `def:regular-chain`, theorems `thm:stochastic-eigenvalue` and `thm:perron-positive`, and algorithm `alg:markov-iterate`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "Andrei Andreyevich Markov", MacTutor History of Mathematics.*

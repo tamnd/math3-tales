@@ -1,226 +1,188 @@
 ---
-title: The Box in Two Halves
+title: The Mould in Two Halves
+form: 2
 ---
 
-::: sofar
-**The story so far.** Forty bowls were not good, and they went back into the wet clay. So the kiln of Frederick the potter is half empty, and a kiln like that cannot be lit. The big dish is ready, and so are the cups. Saturday at dawn the fire must burn, and now it is Friday.
+Oliver was allowed to make a jug, and he made it exactly as Frederick does, except for one thing. Frederick owns a mould for each kind of jug. It is a hollow block of plaster in two halves. You press clay into both, close them, and when you open them again, there stands a jug.
+
+So Oliver carved the left half on Monday, with half a mouth at one end of the seam and half a handle at the other. On Tuesday he carved the right half. He measured the first one with compasses and copied it to a hair. On Wednesday they opened the mould. The two halves were exactly the same, and that was what was wrong with them. Both had their open side on the right. To close the mould, he had to give one of them half a turn, and then its handle was where the other one had its mouth. So half a mouth met half a handle, at both ends.
+
+![Figure 1. Two jugs from above. For his jug Oliver made the same half twice. In the jug of Frederick the right half is the mirror image of the left one.](figs/01-en.svg)
+
+::: {.verse}
+**The Jug of Oliver**
+
+| On Monday I made half a jug,
+|     And it was neat and thrifty.
+| On Tuesday I made that again,
+|     Which makes it fifty-fifty.
+|
+| But where one half would like to pour,
+|     The other has a handle.
+| I've turned it round, I've turned it back
+|     And burned up half a candle.
+|
+| The halves are just alike, you see,
+|     And each is like its double.
+| Two left-hand gloves, we must agree,
+|     Are not a pair, but trouble.
 :::
 
-The letter came with the bread. It lay on top of the loaves, and the baker's boy did not know who had given it to him.
+Frederick took one of his own jugs from the shelf and laid a finger on the seam. It ran through the middle of the handle and through the middle of the mouth. For the second half he never copies the first one. He puts it in front of a mirror, and copies what he sees there.
 
-Umber read it out, with a red stripe on her nose. It took no time at all, for there was only one line.
+That was how he wanted to cast a matrix too. A bowl has a matrix $A=R^{\mathsf T}R$, a half and its mirror image. But where do you get the half?
 
-*A thousand flower pots, please, if you have them.*
+## A half with nothing on one side
 
-"A *thousand*!" said Oliver.
+There are many such halves. The bowl $\begin{pmatrix}2&1\\1&2\end{pmatrix}$ had one with three rows, and you could make others. Alice wanted the one with the least work in it. A matrix has a natural seam, the diagonal. So she asked for a half $L$ that has numbers only on the seam and below it, and zeros above. Such a matrix is called **lower triangular**. Its mirror image $L^{\mathsf T}$ has its numbers above the seam. The same half twice, $L$ times $L$, would not do: above the seam it has only zeros again. Will that be enough? She tried it with two rows, and put letters where she did not know the numbers:
 
-"We do have them," said Umber, and it was some time before she said anything else. "He makes them in winter when there's nothing to do. They're all in the shed, and they're as dry as biscuits. I've always asked him what they're for. Nobody has ever bought more than two."
+$$\begin{pmatrix}4&2\\2&3\end{pmatrix}=\begin{pmatrix}a&0\\b&c\end{pmatrix}\begin{pmatrix}a&b\\0&c\end{pmatrix}$$
 
-Frederick took the letter, and turned it over, and held it against the light.
+Multiply out the right side, place by place. At the top left you get $a\cdot a$, and this must be $4$. So $a=2$. Below it you get $b\cdot a$, and this must be $2$. So $b=1$. At the bottom right you get $b\cdot b+c\cdot c$, and this must be $3$. The $1$ is already there, $2$ is missing, and $c=\sqrt2\approx1.41$.
 
-"There is no name on it," he said.
+![Figure 2. The matrix and its two halves. The zeros are the empty side of each half, and the diagonal is the seam.](figs/02-en.svg)
 
-That was his sentence for Friday, and there was nothing to add to it. He put the letter behind the clock and went out to open the shed.
+Each equation had only one unknown number in it, thanks to the zeros. If you go through the places in the right order, everything else in the equation is known already. The top right place gives $a\cdot b=2$, the same as the bottom left one. It asks for nothing new, because the matrix is symmetric.
 
-## Three floors
+At $a\cdot a=4$ you could also take $-2$. We agree that the numbers on the diagonal of $L$ are positive, and then there is no choice at any step. This is the **Cholesky factorization** $A=LL^{\mathsf T}$. It is the $A=R^{\mathsf T}R$ of the bowls, with $R=L^{\mathsf T}$.
 
-The kiln has three iron floors, one above the other. Alice went in with the lamp. At the edge of each floor there was a hole in the wall, as wide as a hand, and it was half covered.
+## Three rows
 
-"The fire goes in down below, and it has to get out again up here," said Umber. "On every floor. Only the floors are in the way. That's on purpose. They hang on long springs, a little too high, and when you put something on them, they go down. When the edge is exactly at the mark, the hole is open. A bit too high or a bit too low, and the smoke comes back. Then you get grey pots and a red nose."
+For a larger matrix you work down one column after the other. The columns of $L^{\mathsf T}$ are the rows of $L$. So each number of $A$ is the dot product of two rows of $L$. You take away what the finished columns already give, and then you take a root on the diagonal, or divide below it. Alice did it for
 
-"How far do they have to go down?"
+$$A=\begin{pmatrix}4&2&2\\2&5&3\\2&3&6\end{pmatrix}$$
 
-The dish was already standing there, and so were the cups. Umber measured what was still missing. It was thirty hairs on the lowest floor, thirty-one on the middle floor and thirty-one on the top floor.
+| Step | Place in $A$ | What is known already | What is left | New number in $L$ |
+|---|---|---|---|---|
+| 1 | row 1, column 1: $4$ | $0$ | $4$ | $\sqrt4=2$ |
+| 2 | row 2, column 1: $2$ | $0$ | $2$ | $2/2=1$ |
+| 3 | row 3, column 1: $2$ | $0$ | $2$ | $2/2=1$ |
+| 4 | row 2, column 2: $5$ | $1\cdot1$ | $4$ | $\sqrt4=2$ |
+| 5 | row 3, column 2: $3$ | $1\cdot1$ | $2$ | $2/2=1$ |
+| 6 | row 3, column 3: $6$ | $1\cdot1+1\cdot1$ | $4$ | $\sqrt4=2$ |
 
-"So we put pots on the lowest floor until it's right," said Oliver, "and then on the middle one, and then on the top one."
+![Figure 3. The half grows column by column. The numbers in the grey circles show the order of the six steps.](figs/03-en.svg)
 
-"I thought so too," said Umber. "Last spring." She held up the lamp, and they saw that all the springs hung from the same beam. "If you load one, all three go down. When the middle one is right, the lowest one isn't right any more. We carried pots up and down until three in the morning, and he didn't say a word, and *I* did."
+You can check the result. Row $3$ times row $2$ of $L$ is $1\cdot1+1\cdot2+2\cdot0=3$, as it should be. And a row times itself must give the number on the diagonal of $A$: $4$, then $1+4=5$, then $1+1+4=6$. This has a useful consequence. No number in the third row can ever be larger than $\sqrt6$. In ordinary elimination the numbers can grow very large if you divide by a small one, and then you must exchange rows to keep the errors small. Here they cannot grow, and no exchange is necessary.
 
-Beside the door there was a small plate of brass, black with soot. Alice rubbed it with her sleeve.
+## When the mould breaks
 
-$$\begin{pmatrix}4&2&2\\2&5&3\\2&3&6\end{pmatrix}$$
+Oliver wanted to see it go wrong, and he had a matrix ready: $\begin{pmatrix}1&2\\2&3\end{pmatrix}$. All its numbers are positive. The first steps are $\sqrt1=1$ and $2/1=2$. In the last place $3$ is wanted, but $2\cdot2=4$ is there already. What is left is $-1$, and it has no real root.
 
-"That was the man who built it," said Umber. "It's for a hundred pots each time. If you put a hundred on the lowest floor, it goes down by four hairs, the middle one by two and the top one by two. That's the first column. He said that everything was in there."
+This is no accident of the method. If the numbers on the diagonal of $L$ are positive, then $LL^{\mathsf T}$ belongs to a bowl, by the third door. So a matrix that is not a bowl must break somewhere, and it does so at a root. The numbers under the roots are the pivots of the fifth door. Elimination on Oliver's matrix takes $2$ times the first row from the second, and $3$ becomes $3-2\cdot2=-1$. That is the same subtraction. If all of these numbers are positive, you have a bowl, and you have its half as well. For this reason, a computer that wants to know whether a matrix is positive definite does not look for eigenvalues. It begins with the half, and stops if a number under a root is not positive.
 
-"It *is*," said Alice.
+What if a $0$ stands there? The matrix $\begin{pmatrix}1&3\\3&9\end{pmatrix}$ leaves $9-3\cdot3=0$ in the last place. It is no bowl but a trough. It still has a half, $\begin{pmatrix}1&0\\3&0\end{pmatrix}$, but this half has a $0$ on the seam. In a larger matrix, the next step would have to divide by it.
 
-![Figure 1. The kiln, cut open. Three floors hang from one beam, and each must go down to its mark. A hundred pots on the lowest floor move all three.](figs/1-kiln.svg)
+## Two flights of stairs
 
-The question was simple enough. How many hundreds on the lowest floor, how many on the middle floor and how many on the top floor? But nobody wanted to try it out with a thousand pots. At midnight the door must be shut and walled up, and you can carry them in only once.
+What can you do with the half? You can solve equations. Take $A\mathbf x=\mathbf b$ with $\mathbf b=(8,10,11)$, which asks for the lowest point of a bowl in three variables. Now $A$ is $L$ times $L^{\mathsf T}$. So first find $\mathbf y$ with $L\mathbf y=\mathbf b$, and then $\mathbf x$ with $L^{\mathsf T}\mathbf x=\mathbf y$.
 
-Do you want to try? It takes less strength on paper.
+| Down with $L$ | | Up with $L^{\mathsf T}$ | |
+|---|---|---|---|
+| $2y_1=8$ | $y_1=4$ | $2x_3=2$ | $x_3=1$ |
+| $y_1+2y_2=10$ | $y_2=3$ | $2x_2+x_3=3$ | $x_2=1$ |
+| $y_1+y_2+2y_3=11$ | $y_3=2$ | $2x_1+x_2+x_3=4$ | $x_1=1$ |
 
-::: {.play #fill-kiln}
-![](figs/play-still.svg)
+![Figure 4. Down one flight of stairs and up the other. On each step only one number is new. The right flight begins at its lowest step.](figs/04-en.svg)
 
-**Fill the kiln.** Put pots on the three floors, a hundred at a time, until each floor is at its mark. Each hundred that you carry in or out counts, so try to do it with as few as you can. If you get stuck, go down the stairs and up again, step by step. There are three kilns. On paper: one hundred on the lowest floor is worth $(4,2,2)$, on the middle floor $(2,5,3)$ and on the top floor $(2,3,6)$. Find how many of each you need for $(30,31,31)$.
+Again there is only one new number in each line, so nobody has to eliminate anything. If tomorrow another $\mathbf b$ arrives, the halves are still on the shelf, and only the stairs must be climbed again.
+
+| Work for a matrix with $1000$ rows | Additions and multiplications |
+|---|---|
+| Ordinary elimination | about $667$ million |
+| Cholesky | about $333$ million |
+| The two flights of stairs, for each new $\mathbf b$ | about $2$ million |
+
+Cholesky needs half of the work because it never touches the upper half of $A$. That is also its danger. Give it $\begin{pmatrix}4&9\\2&3\end{pmatrix}$, and it reads only the $4$, the $2$ and the $3$. It gives an answer, but the answer belongs to another matrix, the one with $2$ in both places. So check that your matrix is symmetric before you begin.
+
+## The busy one goes last
+
+Large matrices from real life are mostly empty. If a thousand springs hang in a net, each point touches only a few others, and all other places are $0$. It would be good if the half stayed empty too. That depends on the order.
+
+Imagine eight people who write letters. One of them writes to everybody, and the others write only to him. Try it first with three people. In the first matrix the busy one stands first, in the second he stands last:
+
+$$\begin{pmatrix}4&2&2\\2&5&0\\2&0&6\end{pmatrix}\qquad\begin{pmatrix}5&0&2\\0&6&2\\2&2&4\end{pmatrix}$$
+
+In the first one, take the place with the $0$ in row $3$, column $2$. The first column of $L$ has a $1$ in both rows, so $0-1\cdot1=-1$ is left, and $L$ gets the number $-1/2$ there. In the second one, the $0$ stands in row $2$, column $1$. Nothing has to be taken away yet, and it stays $0$. With eight people, the first order fills $21$ empty places and the second fills none. The equations and their solution are the same in both orders.
+
+![Figure 5. The same matrix in two orders, and its half below. Orange places were empty before. Put the busy one last, and there are none.](figs/05-en.svg)
+
+For a net with a million points, a good order decides whether the half fits into the computer at all.
+
+## Dots that lean
+
+The half has one more use, and there are no equations in it. A computer can throw random numbers that know nothing of each other. But in the weather, for example, two neighbouring towns are often warm on the same day. How do you make random numbers that go together in the right way?
+
+Take two independent random numbers $z_1$ and $z_2$. Their average is $0$, and we choose their size so that the average of $z_1^2$ and of $z_2^2$ is $1$. Then calculate $\mathbf x=L\mathbf z$. For the matrix of Figure 2 this means
+
+$$x_1=2z_1\qquad\text{and}\qquad x_2=z_1+\sqrt2\,z_2$$
+
+Both contain $z_1$, so they tend to be large together. And how much? The product $z_1z_2$ is $0$ on average, because the positive and the negative products cancel. So the average of $x_1^2=4z_1^2$ is $4$, that of $x_1x_2$ is $2$, and that of $x_2^2$ is $1+2=3$. These are exactly the numbers of $A$.
+
+![Figure 6. Left: 200 pairs of independent random numbers. Right: the same pairs after the half has worked on them. The cloud leans to one side.](figs/06-en.svg)
+
+You choose the table $A$, and its half makes numbers that fit it. This is how people try out a thousand possible winters, or a thousand bad days on the stock market, before one of them comes.
+
+## The road so far
+
+![Figure 7. From the bowl to its half, and three things that the half can do.](figs/07-en.svg)
+
+So what comes closest to a root is a half that gives the matrix when it meets its mirror image. Every bowl has one, and you find it column by column.
+
+::: {.verse}
+**One Half Is Work**
+
+| One half is work. The other half
+| Comes from the mirror, with a laugh.
+| So take the root, and then divide,
+| And next, before a root is tried,
+| Take off the squares along its line.
+| If what is left is plus, that's fine.
+| But if it's minus, or it's nought,
+| Then save the plaster that you bought:
+| No bowl will ever come of this.
+| And if it's plus each time, then bliss:
+| You have the half. Now, stair by stair,
+| Go down, go up. The answer's there.
 :::
 
-## The mould
-
-"Three equations," said Oliver. "I can do that. I take a piece of the first one away from the second one." He was already looking for the chalk. "It's only that I always make one mistake. I find it afterwards."
-
-"There is no afterwards," said Umber.
-
-Alice was not listening. In the shed she had seen how a flower pot is made. There is a mould for it, a box of plaster in two halves. You press the clay in, wait, take off the strap and open the box, and there stands the pot. She had fetched the box. She opened it and shut it again.
-
-"They're the same," she said.
-
-"They're not," said Umber. "That's the left one and that's the right one. You try putting two left ones together."
-
-"The same, but in a mirror." She looked at the brass plate. The two in the first row also stood in the first column, and so did the other two, and the three stood there twice. If you laid a mirror from the top left corner to the bottom right one, nothing changed. "It's its own mirror picture. What if it's a box, too? Then it comes apart, into one half and the same half in the mirror."
-
-"And what's that good for?" asked Oliver.
-
-"I don't know yet. But a half is less than a whole."
-
-![Figure 2. The mould for the flower pots, and the table of the kiln. Both of them come apart into a half and its mirror picture.](figs/2-mould.svg)
-
-She drew the half as she thought it had to be, with nothing in the upper corner, because that is where the other half lies. There were six places, and they were all empty.
-
-$$\begin{pmatrix}?&0&0\\?&?&0\\?&?&?\end{pmatrix}\begin{pmatrix}?&?&?\\0&?&?\\0&0&?\end{pmatrix}=\begin{pmatrix}4&2&2\\2&5&3\\2&3&6\end{pmatrix}$$
-
-"The four up here comes from the first row and the first column," she said. "Everything else in there is nought. So it's one number, times itself."
-
-"Two," said Oliver. "That's not a riddle."
-
-"No. But now I know something." She wrote the two into the left half, and into the right half as well, because there it is the same number. "This number here, times two, is two. So it's one. And that one below is one, too."
-
-Then came the five. It was made of the one, times itself, and of something new, times itself. "One and four. So it's two again!" She was writing faster now. There was only ever one new number at a time, and all the others were there already. The three was one times one and two times something. And the six was one and one and *four*.
-
-"It comes out," said Oliver. "It comes out *exactly*!"
-
-$$\begin{pmatrix}2&0&0\\1&2&0\\1&1&2\end{pmatrix}\begin{pmatrix}2&1&1\\0&2&1\\0&0&2\end{pmatrix}$$
-
-The professor had come from the chair under the *i*, with the bread still in his hand. "And if it hadn't come out?" he asked. "What would you have seen?"
-
-Oliver thought of the table of yesterday, the one with the forty bowls, one and two and two and one. He tried it on the door post. "One. Two. And then I need something that gives one, but I've already got four from the two. So it has to be minus three, times itself." He stopped. "It isn't there. No number does that. The box doesn't open."
-
-"The bowl was no bowl," said Alice.
-
-"And I'd have known it after two lines, *without a marble*," said Oliver. It still hurt a little.
-
-## Down and up
-
-"And now?" said Umber. "The clock says four."
-
-Now it was Oliver who saw it. He looked at the left half, and at the noughts in its corner, and he saw stairs.
-
-"It's two machines, one after the other," he said. "The pots go into the right one first, and what comes out of it goes into the left one, and out of that come the hairs. We know the hairs. So we go backwards. First the left one." He pointed at the first row, and there was only a single number in it. "Twice something is thirty. Fifteen!"
-
-He took one step down. In the second row there were two numbers, but one of them he had already. "Fifteen, and twice something, is thirty-one. Eight." Another step. "Fifteen and eight, and twice something, is thirty-one. Four."
-
-"Fifteen, eight and four what?" asked Umber. "Pots?"
-
-"Nothing yet. That's only the landing in the middle." He turned round. "Now the other half. It's the same stairs in the mirror, so you start *below*. Twice something is four. Two! That's the top floor." One step up. "Twice something and two is eight. Three. And twice something, and three, and two, is fifteen."
-
-"Five," said Alice and Umber together.
-
-![Figure 3. Down the left stairs and up the right ones. On each step there is only one number that you do not know yet.](figs/3-stairs.svg)
-
-Alice went over it on her own page, with the brass plate, because she always did that. Five times four and three times two and two times two. It was thirty. The other two were right as well.
-
-"Five hundred, three hundred and two hundred," said Oliver, and then his mouth stayed open.
-
-"What is it?" asked Umber.
-
-"That's a thousand."
-
-They all looked at the clock with the letter behind it. Nobody had put the thousand into the sum. It had come out at the other end.
-
-The professor swept some crumbs from the door post and wrote underneath:
-
-> *A table that is its own mirror picture, and a bowl as well, comes apart into a staircase and its mirror picture. Then you need no more than to go down once and up once.*
+Frederick kept Oliver's jug. It stands in the window, with half a mouth and half a handle at each end, and people ask for it. The next day he tried a new clay, and when he pulled at a round sheet of it, it did not stay round. It gave way in one direction more than in all others. He turned it, and pulled again, and could not find out which direction it was. The eigenvalues would tell, but must you find them all for this? Which direction does a machine like best?
 
 ## The mathematical secret
 
-Each symmetric positive definite matrix can be written in exactly one way as
+> **Cholesky factorization.** Let $A$ be a symmetric positive definite matrix of real numbers. Then there is exactly one lower triangular matrix $L$ with positive numbers on its diagonal and
+> $$A=LL^{\mathsf T}$$
+> The columns of $L$ are found one after the other, for $j=1,\dots,n$:
+> $$\begin{gathered}\ell_{jj}=\sqrt{a_{jj}-\ell_{j1}^2-\dots-\ell_{j,j-1}^2}\\[6pt]\ell_{ij}=\dfrac{a_{ij}-\ell_{i1}\ell_{j1}-\dots-\ell_{i,j-1}\ell_{j,j-1}}{\ell_{jj}}\quad(i>j)\end{gathered}$$
+> If $A$ is symmetric and not positive definite, then for some $j$ the number under the root is $0$ or negative.
+>
+> $A\mathbf x=\mathbf b$ is solved by $L\mathbf y=\mathbf b$ and then $L^{\mathsf T}\mathbf x=\mathbf y$.
 
-$$A=LL^{\mathsf T}$$
+$a_{ij}$ and $\ell_{ij}$ are the numbers in row $i$ and column $j$ of $A$ and of $L$. The two long formulas are the steps of the table: take away what is known, then take the root or divide. $L^{\mathsf T}$ is $L$ mirrored at its diagonal.
 
-where $L$ is lower triangular and has positive numbers on its diagonal. This is the **Cholesky factorization**. You find the numbers column by column, each from those that are there already:
+## Alice's notebook
 
-$$l_{jj}=\sqrt{a_{jj}-\sum_{k<j}l_{jk}^2}\qquad l_{ij}=\frac1{l_{jj}}\Bigl(a_{ij}-\sum_{k<j}l_{ik}l_{jk}\Bigr)\quad(i>j)$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| $A=LL^{\mathsf T}$ | A jug from one half and its mirror image | Find a half of a positive definite matrix |
+| Lower triangular | Stairs with nothing above them | Have one new number in each line |
+| Number under the root | A mould that holds or breaks | Test for a bowl |
+| Two triangular systems | Down the stairs and up again | Solve for each new $\mathbf b$ quickly |
+| The order of the rows | The busy one goes last | Keep the empty places empty |
+| $\mathbf x=L\mathbf z$ | A round cloud that begins to lean | Make random numbers that go together |
 
-If the number under a root is nought or less, stop. Then $A$ is not positive definite. There is no quicker test for a large matrix, and you get the factorization with it for nothing.
+## Think about it
 
-To solve $A\mathbf x=\mathbf b$, first solve $L\mathbf y=\mathbf b$ from the top, and then $L^{\mathsf T}\mathbf x=\mathbf y$ from the bottom. The LU of Chapter 3 also has two staircases, but they are different, and you have to calculate both. Here you get the second one for nothing:
+1. Find the half of $\begin{pmatrix}9&3\\3&5\end{pmatrix}$, and solve $A\mathbf x=(12,8)$ with it.
+2. What happens with $\begin{pmatrix}1&3\\3&9\end{pmatrix}$? What kind of surface is this?
+3. Two people have calculated $L$ for the same matrix and got different results. Both say that $LL^{\mathsf T}=A$ is right. How can this be?
 
-| | work for $n$ rows | for a thousand rows |
-| --- | --- | --- |
-| LU | about $\frac23n^3$ | 667 million steps |
-| Cholesky | about $\frac13n^3$ | 333 million steps |
-
-You also need no exchange of rows. The squares in row $j$ of $L$ add up to $a_{jj}$. So no number in this row can be larger than $\sqrt{a_{jj}}$, and a small error of rounding cannot grow into a large one.
-
-The half is also of use alone. Take numbers $\mathbf z$ from a dice that have nothing to do with each other, each with mean 0 and variance 1. Then the numbers $\mathbf x=L\mathbf z$ depend on each other in just the way that $LL^{\mathsf T}$ says. This is how a computer makes weather, prices or waves that belong together, for a test.
-
-## Puzzles
-
-1. A smaller kiln has only two floors and the plate $\begin{pmatrix}9&3\\3&5\end{pmatrix}$. Find the half of the box. The floors must go down by 21 and 17 hairs. How many hundreds go on each floor?
-2. Split $\begin{pmatrix}4&2\\2&3\end{pmatrix}$. One of the numbers is not a whole number.
-3. Someone has wiped the last number from the plate $\begin{pmatrix}1&2&0\\2&5&3\\0&3&?\end{pmatrix}$. How large must it be at least, so that the box comes apart?
-4. Why can no number in the last row of $L$ be larger than 3, if the matrix has a 9 in its last corner?
-
-::: answers
-**1.** $L=\begin{pmatrix}3&0\\1&2\end{pmatrix}$. Down: $3y_1=21$ gives 7, and $7+2y_2=17$ gives 5. Up: $2x_2=5$ gives $2.5$, and $3x_1+2.5=7$ gives $1.5$. So 150 pots go on the lower floor and 250 on the upper one. **2.** $L=\begin{pmatrix}2&0\\1&\sqrt2\end{pmatrix}$, because $1^2+(\sqrt2)^2=3$. **3.** The half begins with 1, then 2 and 1, then 0 and 3. In the last corner stands $\sqrt{?-0-9}$. So the number must be more than 9. With 10 the last root is 1, and with 8 there would be $-1$ under it. **4.** The squares of the numbers in this row add up to 9. None of them can be more than 9 on its own.
+::: {.answers}
+**Answers.** 1. $L=\begin{pmatrix}3&0\\1&2\end{pmatrix}$. Down: $3y_1=12$ gives $y_1=4$, and $4+2y_2=8$ gives $y_2=2$. Up: $2x_2=2$ gives $x_2=1$, and $3x_1+1=4$ gives $x_1=1$. 2. Under the second root stands $9-3\cdot3=0$. The form is $(x+3y)^2$, so it is a trough and not a bowl. 3. They have chosen different signs at a root. If you turn the sign of a whole column of $L$, the product stays the same. With positive numbers on the diagonal there is only one $L$.
 :::
 
-## Where the story is not quite true
+## History notes
 
-No kiln has floors on springs that open the holes for the smoke. The sum is real all the same. Whenever parts press on each other, in a bridge, in a wing or in a net of measured points, you get such a table with a mirror in it. In those tables the roots do not come out as whole numbers, as they did here. A computer has to round. And nobody needs Cholesky for three floors. You need it for a hundred thousand, and then the order in which you number the floors is important too, because it decides how many of the noughts are still noughts in the half.
+**The officer with the simple method.** André-Louis Cholesky was a French officer who measured land. In 1905 he came to the map service of the army, which was looking for a simple, quick and exact way to fit a large net of triangles together with least squares. He invented one. In the winter of 1907 to 1908 he measured triangles in the snow on the mountains of Crete. He died of his wounds on 31 August 1918. A fellow officer, Commandant Benoit, published the method in 1924, and hardly anybody took notice. Only in 1948 did Fox, Huskey and Wilkinson examine it in a paper.
 
-## On the landing
-
-They stood in a line from the shed to the kiln: Oliver in the shed, Alice at the door, Umber inside and Frederick on the ladder. The pots went from hand to hand, ten in a stack. Oliver had a song for it before the first hundred was in, because without one you lose count.
-
-::: verse
-| Go down the stairs with what you know,
-| and find one number on each stair.
-| Then turn the stairs, and up you go,
-| and what you looked for meets you there.
-:::
-
-When the last stack was on the top floor, it was half past ten. Umber held the lamp to the edge of the lowest floor, then to the middle one and then to the top one. The edges were at the marks. In all three holes one could see the night, and the flame of the lamp leaned over to it.
-
-Frederick licked a finger and held it up. He felt the draught, and he nodded.
-
-![Figure 4. A thousand flower pots go from hand to hand. One is left over.](figs/4-chain.svg)
-
-In front of the big dish there was a hand's breadth of room. Alice asked if there might be a place for something of hers. It was a plate, and she had made it on Monday, her first one. It was not beautiful, but it was round. She had measured that. It was ten fingers from the middle to the rim, wherever you measured, and because she had been so pleased about it, she had scratched twenty-four small marks all the way round, like a clock that is very exact.
-
-Frederick took it in both hands and slid it in.
-
-Then he walled up the door, brick by brick. Umber wiped the chalk from the iron and wrote a new line. *One big dish. A thousand flower pots. Egg cups. One plate.* Behind the clock there was still a letter from somebody who knew what is in Frederick's shed.
-
-In the shed there had been one thousand and one pots. Euclid had got into the last one. It was much too small for him, and he would not come out.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Who was it? · The officer with the staircase**
-
-André-Louis Cholesky was an officer in the French army, and he measured land. In Crete he worked in the winter, when there was much snow on the high mountains. His measurements led to large systems of equations, and he had to solve them with a small calculating machine. On 2 December 1910 he wrote down how he did it. He had solved several systems with more than 30 equations, he wrote, and one with 56. In 1918, shortly before the end of the war, he died of his wounds. Another officer published the method in 1924. The pages of 1910 stayed among the papers of his family until 2005.
-
-*Source: MacTutor History of Mathematics Archive, "André-Louis Cholesky"; R. Mansuy, analysis of the manuscript of 1910, BibNum, OpenEdition Journals.*
-:::
-
-::: card
-**Go and see · The last bottle ovens**
-
-In the 1930s about 2,100 chimneys in the shape of a bottle stood in Stoke-on-Trent in England. Each of them was a kiln for pots, heated with coal. Men called placers filled it. They carried the pots in clay boxes on their heads and stacked the boxes in high columns. Since 1963 it has been against the law to fire such ovens with coal. In August 1978 a museum lit one of them for the last time, to show how it was done. The placers needed three days to fill it. It burned about 12 tons of coal, and nearly 12,000 people came to look. Today 47 of the ovens are still complete, and some of them stand in the Gladstone Pottery Museum.
-
-*Source: "The Potteries Bottle Oven", pages on the last firing and on the ovens that remain, bottleoven.blogspot.com, read on 29 December 2026.*
-:::
-
-::: links
-**Next tale:** 12.6, *In Search of the Strongest Direction*. The kiln is opened, and a round plate is not round any more.
-
-**Look back:** 12.4, *The Bowl That Always Brings the Marble Back*, where the table did not come apart, and 3.7, where a machine has two different staircases.
-
-**A postcard from the station C18** (Continuum Mechanics): *"Dear Alice, our bridge has a hundred thousand floors, and each of them leans on its neighbours. We go down once and up once. Edmund & Sons, Bending Beams Branch."*
-
-**In the Math3 Handbook:** A1, section 12.5, definition `def:cholesky-factorization`, theorem `thm:cholesky` and algorithm `alg:cholesky`.
-:::
+*Source: MacTutor, University of St Andrews, biography of André-Louis Cholesky.*

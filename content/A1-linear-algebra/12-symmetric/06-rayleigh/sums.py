@@ -1,77 +1,80 @@
-"""Check the numbers of A1 12.6: the plate from the fire, the reading along and across a spoke, and the Jacobi turn."""
-from fractions import Fraction as F
-from math import atan2, cos, degrees, hypot, isclose, pi, radians, sin, sqrt
+"""The numbers of A1 12.6: arrows on a round sheet, their scores, guesses for a row of carts, and two turns for a matrix with three rows."""
+from math import atan2, cos, isclose, pi, radians, sin, sqrt
 
-S = [[F(8, 10), F(1, 10)], [F(1, 10), F(8, 10)]]
-
-
-def app(M, v):
-    return [sum(a * b for a, b in zip(r, v, strict=True)) for r in M]
-
-
-def R(M, v):
-    w = app(M, v)
-    return sum(a * b for a, b in zip(v, w, strict=True)) / sum(a * a for a in v)
+SHEET = [[3, 1], [1, 3]]
+CARTS = [[2, -1, 0], [-1, 2, -1], [0, -1, 2]]
+GUESSES = [(1, 1, 1), (2, 3, 2), (1, sqrt(2), 1)]
+LOPSIDED = [[1, 4], [0, 1]]
+ONES = [[2, 1, 1], [1, 2, 1], [1, 1, 2]]
+OFF = (0, 5, 10, 20)
 
 
-def eig(a, b, d):
-    r = sqrt(((a - d) / 2) ** 2 + b * b)
-    return (a + d) / 2 + r, (a + d) / 2 - r
+def times(m, v):
+    return tuple(sum(a * b for a, b in zip(row, v, strict=True)) for row in m)
 
 
-# the first mark, ten fingers to the right, ends 8 along and 1 to the side; the seventh mark does the same upwards
-assert app(S, [10, 0]) == [8, 1] and app(S, [0, 10]) == [1, 8]
-along, side = [], []
-for k in range(24):
-    t = radians(15 * k)
-    x, y = app([[.8, .1], [.1, .8]], [10 * cos(t), 10 * sin(t)])
-    along.append(x * cos(t) + y * sin(t)); side.append(-x * sin(t) + y * cos(t))
-    assert isclose(along[-1], 8 + sin(2 * t)) and isclose(side[-1], cos(2 * t), abs_tol=1e-12)
-# what Oliver reads, in fingers and tenths, for the first thirteen marks
-assert [round(a, 1) for a in along[:13]] == [8.0, 8.5, 8.9, 9.0, 8.9, 8.5, 8.0, 7.5, 7.1, 7.0, 7.1, 7.5, 8.0]
-assert along[:12] == along[:12] and all(isclose(along[k], along[k + 12]) for k in range(12))
-# the sideways part goes through nought at the fourth and the tenth mark only (counted from one)
-assert [k + 1 for k in range(12) if abs(side[k]) < 1e-9] == [4, 10] and side[2] > 0 > side[4]
-# where the ruler with tenths says 9.0: from 36 to 54 degrees, which is about three fingers of the rim
-nine = [d / 10 for d in range(0, 900) if round(8 + sin(2 * radians(d / 10)), 1) == 9.0]
-assert 35.5 < nine[0] < 36.1 and 53.9 < nine[-1] < 54.5 and 3 < 10 * radians(nine[-1] - nine[0]) < 3.3
-# the two roads
-assert app(S, [1, 1]) == [F(9, 10), F(9, 10)] and app(S, [1, -1]) == [F(7, 10), F(-7, 10)] and eig(8, 1, 8) == (9, 7)
-# table of the errors: 15, 5 and 1 degrees off
-assert [round(8 + cos(2 * radians(d)), 4) for d in (15, 5, 1)] == [8.8660, 8.9848, 8.9994]
-assert [round(sin(2 * radians(d)), 3) for d in (15, 5, 1)] == [.5, .174, .035]
-# the plate for the next time: seven along the strong road and nine across, and the fire makes 6.3 both ways
-assert F(9, 10) * 7 == F(7, 10) * 9 == F(63, 10)
-# puzzle 1
-A = [[3, 1], [1, 3]]
-assert [R(A, v) for v in ([1, 0], [1, 1], [1, -1], [2, 1])] == [3, 4, 2, 3.8] and eig(3, 1, 3) == (4, 2)
-# puzzle 2: between 2 and 7, the number 5 with weights 3/5 and 2/5
-assert F(3, 5) * 7 + F(2, 5) * 2 == 5
-# puzzle 3, the Jacobi turn: sum 3, squares 17, tan 2t = 4/3, road (2, 1)
-assert app([[3, 2], [2, 0]], [2, 1]) == [8, 4] and app([[3, 2], [2, 0]], [-1, 2]) == [1, -2] and 9 + 0 + 2 * 4 == 16 + 1 and 4 - 1 == 3
-assert isclose(2 * atan2(1, 2), atan2(4, 3)) and round(degrees(atan2(1, 2)), 1) == 26.6
-c, s = 2 / sqrt(5), 1 / sqrt(5)
-assert isclose(c * (3 * -s + 2 * c) + s * (2 * -s), 0, abs_tol=1e-12)
-# puzzle 4: 9 along and 6 across needs 6 along and 9 across, and the fire makes 5.4
-assert F(9, 10) * 6 == F(6, 10) * 9 == F(54, 10)
-# the turn in the plate: 45 degrees, tan 2t is without bound because 8 = 8, and the square sum 64+64+1+1 = 81+49
-assert 64 + 64 + 1 + 1 == 81 + 49
-# the play: three plates (long, short, road in degrees); the next plate is off by about 2 (long - short) sin(error)
-for lo, sh, d in ((9, 7, 45), (9.5, 7.5, 20), (9, 8, 125)):
-    m, r = (lo + sh) / 2, (lo - sh) / 2
-    best = max(range(0, 180, 5), key=lambda u, m=m, r=r, d=d: m + r * cos(2 * radians(u - d)))
-    assert best == d
-    assert round(m + r * cos(2 * radians(5)), 1) == round(lo, 1)      # five degrees off: the ruler does not see it
-    # press the next plate short along the chosen road, then fire it, and compare its longest and shortest half
-    for e in (0, 5, 10, 15):
-        t = radians(d + e)
-        def fire(u, lo=lo, sh=sh, d=d, t=t):
-            x, y = cos(u), sin(u)
-            p, q = sh * (x * cos(t) + y * sin(t)), lo * (-x * sin(t) + y * cos(t))
-            x, y = p * cos(t) - q * sin(t), p * sin(t) + q * cos(t)
-            g = radians(d)
-            p, q = lo / 10 * (x * cos(g) + y * sin(g)), sh / 10 * (-x * sin(g) + y * cos(g))
-            return hypot(p, q)
-        L = [fire(pi * k / 1800) for k in range(1800)]
-        if e == 0: assert max(L) - min(L) < 1e-9
-        else: assert max(L) - min(L) > .1
+def dot(a, b):
+    return sum(p * q for p, q in zip(a, b, strict=True))
+
+
+def score(m, v):
+    return dot(v, times(m, v)) / dot(v, v)
+
+
+def at(angle):
+    return cos(radians(angle)), sin(radians(angle))
+
+
+def turn(a, p, q):
+    """One step of Jacobi: turn the axes p and q until their mixed number is 0."""
+    n = len(a)
+    if a[p][p] == a[q][q]:
+        w = pi / 4
+    else:
+        w = .5 * atan2(2 * a[p][q], a[p][p] - a[q][q])
+    c, s = cos(w), sin(w)
+    g = [[float(i == j) for j in range(n)] for i in range(n)]
+    g[p][p], g[q][q], g[p][q], g[q][p] = c, c, -s, s
+    half = [[sum(a[i][k] * g[k][j] for k in range(n)) for j in range(n)] for i in range(n)]
+    return [[sum(g[k][i] * half[k][j] for k in range(n)) for j in range(n)] for i in range(n)]
+
+
+def mixed(a):
+    return sum(v * v for i, row in enumerate(a) for j, v in enumerate(row) if i != j)
+
+
+FIRST = turn(ONES, 0, 1)
+SECOND = turn(FIRST, 0, 2)
+
+if __name__ == '__main__':
+    assert [round(score(SHEET, at(w)), 9) for w in (0, 45, 90, 135, 225)] == [3, 4, 3, 2, 4]
+    assert all(isclose(score(SHEET, at(w)), 3 + sin(radians(2 * w))) for w in range(360))
+    assert times(SHEET, (1, 0)) == (3, 1) and times(SHEET, (1, 1)) == (4, 4) and times(SHEET, (1, -1)) == (2, -2)
+    assert score(SHEET, (2, 0)) == score(SHEET, (1, 0)) == 3 and dot((2, 0), times(SHEET, (2, 0))) == 12
+    # shares: 10 degrees beside the top, and 30 degrees beside it
+    assert round(cos(radians(10)) ** 2, 2) == .97 and isclose(score(SHEET, at(75)), 3.5) and isclose(cos(radians(30)) ** 2, .75)
+    assert [round(score(SHEET, at(45 + d)), 3) for d in OFF] == [4, 3.985, 3.94, 3.766]
+    assert [round(4 - score(SHEET, at(45 + d)), 3) for d in OFF] == [0, .015, .06, .234]
+    # the search: each arrow starts where the last one ended
+    walk = [(1, 0)]
+    for _ in range(4):
+        walk.append(times(SHEET, walk[-1]))
+    assert walk == [(1, 0), (3, 1), (10, 6), (36, 28), (136, 120)]
+    assert [round(score(SHEET, v), 2) for v in walk[:4]] == [3, 3.6, 3.88, 3.97]
+    # eigenvalues 2 and -5: the best score is 2
+    assert isclose(max(score([[2, 0], [0, -5]], at(w)) for w in range(360)), 2)
+    # carts
+    assert isclose(score(CARTS, GUESSES[0]), 2 / 3) and isclose(score(CARTS, GUESSES[1]), 10 / 17) and isclose(score(CARTS, GUESSES[2]), 2 - sqrt(2))
+    assert [round(score(CARTS, g), 3) for g in GUESSES] == [.667, .588, .586]
+    assert all(isclose(a, (2 - sqrt(2)) * b) for a, b in zip(times(CARTS, GUESSES[2]), GUESSES[2], strict=True))
+    # a matrix that is not symmetric: its only eigenvalue is 1, and the best score is 3
+    assert isclose(max(score(LOPSIDED, at(w)) for w in range(360)), 3) and times(LOPSIDED, (1, 1)) == (5, 1)
+    assert all(isclose(score(LOPSIDED, at(w)), score([[1, 2], [2, 1]], at(w)), abs_tol=1e-9) for w in range(360)) and times([[1, 2], [2, 1]], (1, 1)) == (3, 3)
+    # two turns
+    want = [[3, 0, sqrt(2)], [0, 1, 0], [sqrt(2), 0, 2]]
+    assert all(isclose(FIRST[i][j], want[i][j], abs_tol=1e-9) for i in range(3) for j in range(3))
+    assert all(isclose(SECOND[i][j], [4, 1, 1][i] if i == j else 0, abs_tol=1e-9) for i in range(3) for j in range(3))
+    assert [round(mixed(a), 9) for a in (ONES, FIRST, SECOND)] == [6, 4, 0]
+    # think about it
+    assert times([[5, 2], [2, 2]], (1, 0)) == (5, 2) and score([[5, 2], [2, 2]], (1, 1)) == 5.5 and score([[5, 2], [2, 2]], (2, 1)) == 6
+    print('ok')

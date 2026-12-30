@@ -1,251 +1,202 @@
 ---
-title: Cái đồng hồ chỉ biết bước kế tiếp
+title: Chiếc đồng hồ cái gì cũng đúng, trừ giờ
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Thừng đã sang bờ, và hôm nay chú Rowan lát ván lên đó. Nhưng đồng hồ thị trấn thì chết từ ba giờ chiều thứ năm. Ông Arthur chỉ tung đồng xu khi chuông đánh, nên ông cứ ngồi với chiếc va li dưới mái bạt ở Quảng trường Sách mà đợi bốn giờ. Bưu kiện của ông ngày mai sẽ sang tới. Từ trên tháp, bà Rosamund thả xuống một mảnh giấy: có một thứ đã gãy, và bà đang cầm nó trong tay.
+Giáo sư Abel có một chiếc đồng hồ cái gì cũng biết, chỉ không biết mấy giờ. Nó biết hôm nay thứ mấy, trăng đã bao nhiêu tuổi, và khi nào nước lên ở một bến cảng mà cả nhà chưa ai từng đến. Đồng hồ chỉ có một kim, phải lên dây thì kim mới chạy. Nhiều năm rồi không ai lên dây, nên cái kim cứ đứng ở số ba. Mỗi khi muốn biết giờ, giáo sư kính cẩn nhìn chiếc đồng hồ một cái, rồi rút đồng hồ quả quýt ra xem.
+
+Tay quay để lên dây nằm ở mặt sau, bên cạnh gắn một tấm biển đồng. Người thợ ngày xưa ghi lên đó cách kim chạy: *Đầu kim đi vuông góc với kim. Nếu cứ đi thẳng thì trong một giờ nó đi được một quãng bằng chiều dài của kim.* Có thêm một mũi tên nhỏ chỉ chiều quay, và là chiều ngược. Thảo nào chẳng ai hỏi giờ chiếc đồng hồ này.
+
+Một buổi tối, còn một giờ mười hai phút nữa thì giáo sư phải ra khỏi nhà để đi giảng bài. Ông vặn tay quay cho kim chạy, rồi nhờ Oliver lấy phấn đánh dấu chỗ đầu kim sẽ đến đúng lúc ông phải đi. Oliver đo, tính, rồi đánh một dấu chéo. Dấu ấy nằm trên giấy dán tường, cách chiếc đồng hồ một đoạn.
+
+## Một bước và nhiều bước
+
+Tấm biển cho biết tốc độ ở mỗi chỗ, mà đã có tốc độ thì Oliver biết phải làm gì. Cậu đặt tâm mặt đồng hồ ở $(0;\ 0)$, đầu kim ở $(1;\ 0)$, nghĩa là lấy chiều dài của kim làm $1$. Nếu đầu kim ở $(x;\ y)$ thì mũi tên vuông góc với kim là $(-y;\ x)$. Dùng dấu phẩy trên để chỉ tốc độ, tấm biển viết thành
+
+$$\mathbf x'=A\mathbf x\qquad\text{với}\qquad A=\begin{pmatrix}0&-1\\1&0\end{pmatrix}.$$
+
+Lúc bắt đầu, tốc độ ấy là $(0;\ 1)$, hướng thẳng lên. Oliver cứ thế đi suốt $1{,}2$ giờ và tới $(1;\ 1{,}2)$. Muốn với tới dấu phấn của cậu, kim phải dài thêm hơn một nửa.
+
+![Hình 1. Chiếc đồng hồ cổ và tấm biển đồng. Đầu kim đi vuông góc với kim. Dấu phấn của Oliver nằm trên tường.](figs/01-vi.svg)
+
+Tốc độ cậu dùng chỉ đúng vào khoảnh khắc đầu, sau đó là sai, vì kim quay và mũi tên phải quay theo. Cô bé Alice, nãy giờ đứng xem, lau dấu phấn đi, bước một bước ngắn hơn, nhìn lại tấm biển, rồi mới bước tiếp. Sau một bước dài $h$, điểm $\mathbf x$ đến $\mathbf x+hA\mathbf x$. Gọi $I$ là ma trận đơn vị, ma trận không làm gì thay đổi, thì chỗ đến là $(I+hA)\mathbf x$. Vậy $n$ bước bằng nhau là nhân với ma trận ấy $n$ lần.
+
+| Số bước | Mỗi bước dài | Đầu kim | Kim phải dài |
+|---:|---:|---:|---:|
+| 1 | 72 phút | (1,000; 1,200) | 1,562 |
+| 2 | 36 phút | (0,640; 1,200) | 1,360 |
+| 4 | 18 phút | (0,468; 1,092) | 1,188 |
+| 12 | 6 phút | (0,389; 0,988) | 1,062 |
+| 72 | 1 phút | (0,366; 0,941) | 1,010 |
+
+![Hình 2. Cùng một khoảng thời gian, đi 1, 2, 4 và 12 bước. Dấu xanh là chỗ đúng. Bước ngắn thì đường đi nằm sát đường tròn.](figs/02-vi.svg)
+
+Các hàng trong bảng tiến dần đến một điểm, và đằng sau các hàng ấy, các ma trận tiến dần đến một ma trận. Ma trận vuông $A$ nào, thời gian $t$ nào cũng vậy. Ma trận ở cuối con đường ấy gọi là **hàm mũ ma trận**, viết là $e^{tA}$:
+
+$$\Bigl(I+\frac tnA\Bigr)^n\longrightarrow e^{tA}\qquad\text{khi }n\text{ tăng mãi}.$$
+
+Gọi như vậy vì các số bình thường cũng làm thế. Với một số $x$, tích $\bigl(1+\frac xn\bigr)^n$ tiến dần đến $e^x$. Lấy $x=-0{,}3$ và $n=1000$ thì được đúng số $0{,}9997^{1000}$ của câu chuyện trước. Và đây chính là chiếc máy ta mong có khi khách đông, mỗi người một điểm xuất phát. Ma trận này chẳng cần biết điểm xuất phát. Nếu trạng thái tuân theo $\mathbf x'=A\mathbf x$ thì sau thời gian $t$ nó là $e^{tA}\mathbf x(0)$, cho dù $\mathbf x(0)$ là gì.
+
+## Đi mãi không có bước cuối
+
+Nhưng chẳng ai bước được vô số bước trước giờ giảng bài. Alice bèn nhân các dấu ngoặc ra xem bên trong có gì. Hai bước thì được
+
+$$\Bigl(I+\frac t2A\Bigr)^2=I+tA+\frac{t^2}4A^2.$$
+
+Với $n$ bước, phần đầu $I+tA$ không đổi. Muốn có $A^2$ thì phải chọn hai trong $n$ dấu ngoặc. Có $\frac{n(n-1)}2$ cách chọn, mỗi cách góp $\frac{t^2}{n^2}A^2$. Khi $n$ lớn, tất cả cộng lại gần đúng bằng $\frac12t^2A^2$. Với $A^3$ thì lấy lần lượt ba dấu ngoặc, có $n(n-1)(n-2)$ cách. Nhưng ba dấu ngoặc có thể lấy theo $1\cdot2\cdot3=6$ thứ tự, mà thứ tự nào cũng là ba dấu ngoặc ấy. Vậy số đứng trước tiến đến $\frac16$, và với $A^4$ là $\frac1{24}$, dưới mẫu là $1\cdot2\cdot3\cdot4$. Càng nhiều bước, ta càng đến gần
+
+$$e^{tA}=I+tA+\frac{t^2}2A^2+\frac{t^3}6A^3+\frac{t^4}{24}A^4+\cdots$$
+
+Tổng này có đúng như tấm biển đòi hỏi không? Hãy nghĩ đến một hình vuông cạnh $t$. Khi $t$ tăng một chút, hình vuông có thêm hai dải mỏng ở hai cạnh, mỗi dải dài $t$. Vậy $t^2$ tăng với tốc độ $2t$, còn $\frac{t^2}2$ tăng với tốc độ $t$. Hình lập phương thì có thêm ba lớp mỏng ở ba mặt, nên $t^3$ tăng với tốc độ $3t^2$, còn $\frac{t^3}6$ với tốc độ $\frac{t^2}2$. Cứ thế, tốc độ của mỗi số hạng bằng $A$ nhân với số hạng đứng trước, và tốc độ của cả tổng bằng $A$ nhân với cả tổng. Đó đúng là điều mà $\mathbf x'=A\mathbf x$ yêu cầu. Ở thời điểm $0$ chỉ có số hạng $I$, và kim ở đúng chỗ ban đầu.
+
+Với chiếc đồng hồ, các số hạng là những mũi tên. Ma trận $A$ quay mũi tên sang trái một góc vuông. Mũi tên đầu là chính cái kim. Mũi tên thứ hai đi lên, dài $1{,}2$. Mũi tên thứ ba sang trái $0{,}72$, thứ tư đi xuống $0{,}288$, thứ năm sang phải $0{,}086$. Mũi tên thứ sáu chỉ dài $0{,}02$, không viên phấn nào vẽ nổi.
+
+![Hình 3. Các số hạng đặt nối đuôi nhau. Mỗi mũi tên rẽ một góc vuông. Mũi tên thứ sáu khó mà nhìn ra. Điểm cuối nằm sát đường tròn.](figs/03-vi.svg)
+
+::: {.verse}
+**Đi mãi không thôi**
+
+| Rẽ ngang, rồi lại rẽ ngang,
+| Bước sau, sau nữa, lại càng ngắn đi.
+| Bước mười bé tí ti ti,
+| Đem soi kính lúp, còn gì nữa đâu?
+| Khoe rằng: "Tớ bước còn lâu,
+| Nghìn năm chưa thấy bước sau cùng mà!"
+| Nối vào đo thử, xem ra
+| Hơn ba một chút, chỉ là thế thôi.
 :::
 
-Thứ bà Rosamund cầm trong tay là nửa cái bánh răng. Nửa kia đã rơi xuống khe ván sàn.
+Tất cả các bước cộng lại dài gấp $3{,}32$ lần cái kim. Ma trận nào, thời gian nào cũng vậy. Các lũy thừa của $tA$ cũng có thể lớn lên, nhưng từ số hạng này sang số hạng sau chỉ lớn gấp nhiều nhất một số lần cố định. Còn dưới mẫu, bước thứ mười nhân thêm $10$, bước thứ một trăm nhân thêm $100$, nên cuối cùng mẫu số thắng. Vì thế tổng bao giờ cũng tới một chỗ xác định. Ở đây chỗ ấy là $(0{,}362;\ 0{,}932)$, và Alice đánh dấu phấn của mình vào đó, trên mặt kính.
 
-"Ba nghìn sáu trăm răng," bà nói. "Mỗi giây một răng. Cô Clara cắt cho bà cái mới được. Cô ấy bảo ba tuần."
+Cosin và sin của $t$ là hai tọa độ của một điểm xuất phát từ $(1;\ 0)$ và đi một quãng dài $t$ dọc theo đường tròn bán kính $1$. Đầu kim ở đây đi đúng như thế. Vậy các số hạng sang phải, sang trái cộng lại thành cosin của $t$, các số hạng lên, xuống cộng lại thành sin. Vậy với ma trận $A$ này
 
-Lúc ấy là hai giờ chiều thứ sáu, và Alice với Oliver đã đếm lại bậc thang. Lần này cả hai đều ra 211. Giáo sư dừng ở chiếu nghỉ, để cho phong cảnh tự đến với mình. Mưa đã tạnh. Từ cửa sổ buồng đồng hồ nhìn thấy lạch nước, và trên sợi thừng có một chú Rowan bé tí đang nằm sấp vặn cái gì đó.
+$$e^{tA}=\begin{pmatrix}\cos t&-\sin t\\\sin t&\cos t\end{pmatrix}.$$
 
-"Bà còn một cái bánh nữa lắp vừa trục," bà Rosamund nói. Bà đặt nó lên bàn. Nó có mười hai răng, răng nào cũng to như răng ngựa. "Edmund & Sons gửi kèm đồng hồ đấy. Để phòng khi khẩn cấp, họ viết thế. Đêm qua bà thử rồi. Bà không khuyên ai dùng."
+Đây là một phép quay, và phép quay giữ nguyên chiều dài của kim. Đầu kim đi hết một vòng mất $6{,}28$ giờ.
 
-## Tấm biển đồng
+## Đồng hồ nhảy khi chưa ai vặn
 
-Mặt đồng hồ làm bằng kính mờ, và từ trong này người ta nhìn thấy nó từ phía sau. Thành ra kim dài đi về bên trái, và Oliver thấy thế thật khó chịu.
+Trong lúc đó Oliver tìm thấy phím $e^x$ trên máy tính bỏ túi. Một ma trận có bốn số, nên cậu đề nghị bấm phím ấy bốn lần rồi đi ăn tối. Giáo sư bảo cậu hãy thử với thời gian $0$ trước đã.
 
-Đó không phải là cây kim thường. Nó kéo dài ra được như cái ống nhòm. Đầu kim gắn vào hai thanh đẩy, một thanh đẩy nó sang phải sang trái, thanh kia đẩy nó lên xuống. Giữa hai thanh đẩy và các bánh răng, trên tường có một tấm biển đồng khắc bốn con số.
+Ở thời điểm $0$, cả bốn số của $tA$ đều bằng $0$, mà $e^0=1$. Vậy ma trận của Oliver là
 
-$$J=\begin{pmatrix}0&-1\\1&0\end{pmatrix}$$
+$$\begin{pmatrix}1&1\\1&1\end{pmatrix}.$$
 
-"Nó chỉ biết có thế thôi," bà Rosamund nói. "Nó xem đầu kim ở đâu, lệch phải bao nhiêu, cao bao nhiêu. Hai số ấy đi qua tấm biển, và đi ra là hướng mà đầu kim phải đi ngay bây giờ. Sang phải thì lấy số đo chiều cao, đổi dấu. Lên trên thì lấy số đo lệch phải. Rồi một răng chạy tới, và hai thanh đẩy cho đầu kim một cái."
+Nó đưa $(1;\ 0)$ đến $(1;\ 1)$. Chưa ai vặn đồng hồ mà kim đã nhảy lên và dài ra. Ma trận đúng ở thời điểm $0$ là $I$. Lũy thừa của $A$ là tích của các ma trận, mà trong một tích như thế, chẳng số nào chịu lo riêng việc của mình.
 
-Alice lấy ngón tay thử. Đầu kim ở bên phải thì phải đi lên. Ở trên cùng thì phải đi sang trái. "Lúc nào cũng quay một góc vuông so với kim," cô nói. "Thế nên nó chạy vòng. Nhưng tấm biển có nói gì đến vòng đâu! Nó chẳng biết hình tròn là gì cả."
+![Hình 4. Thời gian là 0. Với ma trận đúng, kim vẫn chỉ số ba. Với cách bấm phím của Oliver, kim nhảy.](figs/04-vi.svg)
 
-"Nó chỉ biết bước kế tiếp," Oliver nói. "Thế một cú đẩy thì dài bao nhiêu ạ?"
+Có một trường hợp được phép bấm phím. Nếu $D$ chỉ có số trên đường chéo chính thì lũy thừa của $D$ tính riêng từng số. Vậy ở chỗ nào trên đường chéo chính $D$ có $\lambda$ thì $e^{tD}$ có $e^{\lambda t}$, còn các số $0$ bên ngoài vẫn là $0$.
 
-"Với cái bánh cũ của bà thì dài một giây. Với cái này thì dài năm phút." Bà Rosamund gỡ quả lắc ra và đưa cho cậu cái tay quay. "Hơn nửa cây kim một chút. Quay đi. Một vòng là một răng."
+## Trà cho mọi vị khách
 
-Cậu quay. Đầu kim nhảy một cái. Cú nhảy rất đẹp, rất thẳng, đi đúng hướng mà tấm biển đã bảo. Cậu quay nữa. Đến vòng thứ tư thì có tiếng như nĩa cào vào đĩa, chỉ có điều cái đĩa này rộng ba mét, và ở dưới Quảng trường Đồng Hồ có con chó sủa lên.
+Trường hợp ấy giúp được nhiều trường hợp khác. Hãy lấy hai bình trà nối với nhau bằng thanh đồng của bà Clara làm đèn. Với ma trận của hai bình
 
-"Nó cào vào vành số rồi," Alice nói. "Oliver ơi, cây kim *dài ra* kìa."
+$$A=\begin{pmatrix}-0{,}15&0{,}15\\0{,}15&-0{,}15\end{pmatrix}$$
 
-![Hình 1. Đồng hồ nhìn từ bên trong, chạy bằng bánh mười hai răng. Cú đẩy nào cũng thẳng và khởi đầu đúng như tấm biển bảo. Đến cú thứ tư thì đầu kim đã vượt qua vành số.](figs/1-kicks.svg)
+mũi tên $(1;\ 1)$ là vector riêng ứng với trị riêng $0$, còn $(1;\ -1)$ ứng với $-0{,}3$. Xếp hai mũi tên thành hai cột của ma trận $P$, đặt các trị riêng vào ma trận đường chéo $D$. (Đây là $P$ và $D$ của Chương 8, không dính gì đến đồng xu hay cây cầu.) Khi ấy $A=PDP^{-1}$, và ta đọc từ phải sang: $P^{-1}$ tách trạng thái thành hai phần, $D$ lo riêng từng phần, $P$ ghép các phần lại. Trong $A^2=PDP^{-1}PDP^{-1}$, phần ở giữa triệt tiêu, còn lại $PD^2P^{-1}$, và số hạng nào trong tổng cũng thế. Vậy trong $e^{tA}$ chỉ có $D$ đổi thành $e^{tD}$. Với năm phút thì $e^{-0{,}3\cdot5}\approx0{,}223$, và trà đi như sau:
 
-Sau mười hai lần quay, nó đi được gần một vòng. Lúc đầu cây kim dài một mét, bây giờ nó dài bốn mét hai mươi tám và thò cả ra ngoài cửa sổ.
+$$\begin{pmatrix}80\\20\end{pmatrix}\;\xrightarrow{P^{-1}}\;\begin{pmatrix}50\\30\end{pmatrix}\;\xrightarrow{e^{5D}}\;\begin{pmatrix}50\\6{,}7\end{pmatrix}\;\xrightarrow{P}\;\begin{pmatrix}56{,}7\\43{,}3\end{pmatrix}.$$
 
-"Kim của bà cũng dài ra," bà Rosamund nói. "Mỗi ngày hơn một gang tay. Sáng nào lên dây bà cũng ấn nó vào." Bà nhìn hai đứa. "Chẳng phải đồng hồ nào cũng thế à?"
+Nhân cả ba bước lại thì được một ma trận:
 
-## Nhắm mắt
+$$e^{tA}=P\,e^{tD}\,P^{-1}\qquad\text{và với bàn trà}\qquad e^{5A}\approx\begin{pmatrix}0{,}612&0{,}388\\0{,}388&0{,}612\end{pmatrix}.$$
 
-"Vậy thì cứ xong mỗi răng mình lại ấn nó vào," Oliver nói.
+Đó là ma trận của lúc 5 phút, dùng chung cho mọi vị khách. Đọc một hàng: sau năm phút, nhiệt độ bình thứ nhất gồm $0{,}612$ nhiệt độ ban đầu của chính nó và $0{,}388$ nhiệt độ ban đầu của bình kia. Vị khách sau mang đến $90$ và $10$ độ, Alice chỉ phải nhân một lần: $58{,}9$ và $41{,}1$.
 
-Hai đứa thử. Alice ấn, Oliver quay. Cây kim vẫn dài một mét, nhưng sau mười hai răng, tức là đúng một giờ, đồng hồ lại chỉ kém năm phút.
+![Hình 5. Năm phút viết thành một ma trận. Lúc ấy nhiệt độ mỗi bình là pha trộn hai nhiệt độ ban đầu.](figs/05-vi.svg)
 
-"Nó không chỉ dài quá," Alice nói. "Nó còn *chậm* nữa."
+Có những ma trận không đủ vector riêng để lập $P$. Hãy lấy chiếc xe đẩy trà lăn trên sàn nhẵn, không ai đẩy. Vị trí $x$ và vận tốc $v$ của xe thỏa mãn $x'=v$ và $v'=0$. Khi ấy
 
-Oliver ngồi xuống cái tủ đựng quả cân. Cậu nhìn ra cửa sổ bên kia, cửa sổ trông xuống Quảng trường Sách, và cứ ngồi thế một lúc.
+$$A=\begin{pmatrix}0&1\\0&0\end{pmatrix},\qquad A^2=\begin{pmatrix}0&0\\0&0\end{pmatrix},\qquad e^{tA}=I+tA=\begin{pmatrix}1&t\\0&1\end{pmatrix}.$$
 
-"Ông ấy vẫn ở đấy," cậu nói.
+Tổng dừng lại sau hai số hạng, và nó nói một điều người bồi bàn nào cũng biết: vị trí mới bằng vị trí cũ cộng với $t$ lần vận tốc. Tổng ấy không cần đến vector riêng, nên ma trận vuông nào cũng dùng được.
 
-Từ đây thấy được cái mái bạt, và cái mũ ở bên dưới. Cô Clara đang đứng trước mặt ông, tay cầm cái nồi.
+## Tay quay vặn được cả hai chiều
 
-"Cô ấy đem súp cho ông ấy," bà Rosamund nói. "Tối qua, sáng nay, và bây giờ. Ông ấy cảm ơn, rồi hỏi chuông đã đánh chưa."
+Một giờ rồi mười hai phút cũng bằng mười hai phút rồi một giờ, và đều là $1{,}2$ giờ. Nói bằng ma trận thì
 
-"Nếu chuông không đánh," Oliver chậm rãi nói, "thì ông ấy không tung đồng xu. Không tung thì không đi. Vậy là trưa mai mình *biết* ông ấy ở đâu. Ông Thomas cứ thế đem bưu kiện đến. Chẳng ai phải tính gì cả." Cậu nhìn nửa cái bánh răng trên bàn. "Cô ấy bảo ba tuần mà."
+$$e^{sA}\,e^{tA}=e^{(s+t)A}.$$
 
-Không ai trả lời. Con bồ câu trên kim dài đã dọn sang bậu cửa sổ, và trông như nó cũng đang đợi câu trả lời.
+Bây giờ cho $s$ bằng $-t$. Hai khoảng thời gian triệt tiêu, còn lại $e^{0A}=I$. Vậy $e^{tA}$ lúc nào cũng có ma trận nghịch đảo, tức ma trận gỡ lại việc nó đã làm (Chương 3), đó là $e^{-tA}$: vặn tay quay ngược lại đúng chừng ấy thời gian. Nhờ thế có thể hỏi trà về chuyện đã qua. Nếu hai bình $80$ và $20$ độ của bà Clara đã đứng đó được một phút thì lúc đầu chúng phải là $90{,}5$ và $9{,}5$ độ.
 
-"Ông ấy đợi bốn giờ đã hai mươi ba tiếng rồi," Alice nói.
+Nhưng khi có hai ma trận khác nhau thì phải cẩn thận. Đồng hồ có bức tranh bến cảng của nó, vẽ trên một tấm cao su, với hai tay quay nhỏ để kéo. Tay quay $A$ đẩy mỗi điểm sang ngang, càng ở cao càng nhanh, $x'=y$. Tay quay $B$ đẩy điểm lên trên, càng ở bên phải càng nhanh, $y'=x$. Ngọn hải đăng ở $(1;\ 1)$, và vặn một vòng ứng với thời gian $1$.
 
-"Tớ biết."
+| Oliver làm gì | Hải đăng đi đến đâu |
+|---|---|
+| $B$ trước, $A$ sau | (1; 1), (1; 2), (3; 2) |
+| $A$ trước, $B$ sau | (1; 1), (2; 1), (2; 3) |
+| Cả hai cùng một lúc | (1; 1), đi thẳng tới (2,72; 2,72) |
 
-"Ông ấy ngồi đấy vì ông ấy tin là nó sẽ đến."
+![Hình 6. Bến cảng lúc đầu, và sau ba cách vặn cùng hai tay quay ấy. Chấm tròn là ngọn hải đăng.](figs/06-vi.svg)
 
-"Tớ *biết* rồi," Oliver nói. Cậu đứng dậy, lấy ống tay áo quệt mũi. "Tớ nghĩ thế thôi mà. Bây giờ tớ làm cái kim. Bà Rosamund ơi, bà đứng vào giữa giúp cháu với ạ."
+Ở hàng cuối, tốc độ tại $(1;\ 1)$ là $(1;\ 1)$. Vậy hải đăng giữ nguyên hướng, và sau thời gian $1$ thì được nhân với $e\approx2{,}72$.
 
-Bà Rosamund ra đứng giữa buồng. Bình thường thì bà cũng vẫn hay đứng ở đấy. Oliver đứng cách bà ba bước. "Cháu là đầu kim. Luật là bà phải ở đúng bên tay trái cháu. Rồi cháu đi thẳng."
+Với các số thì $e^{a+b}=e^ae^b$. Với ma trận, điều đó chỉ chắc chắn khi $AB=BA$. Trong $e^Ae^B$, thừa số bên phải làm trước, nên đây là hàng đầu của bảng, và chữ $A$ nào cũng đứng bên trái chữ $B$. Nhưng $(A+B)^2$ là $A^2+AB+BA+B^2$, ở đó có cả hai thứ tự. Chỉ khi đổi thứ tự không ảnh hưởng gì thì ta mới được xếp lại, mà ở đây thì có ảnh hưởng.
 
-Cậu nhắm mắt lại, vì đồng hồ làm gì có mắt, rồi bước đi. Được bốn bước thì cậu gặp cái tủ đựng quả cân.
+## Con đường đã đi
 
-"Bây giờ cậu cách bà năm bước," Alice nói, "mà lúc nãy là ba. Nhưng lúc đi thì cậu đi đúng hướng."
+![Hình 7. Từ tấm biển đồng đến mọi thời điểm.](figs/07-vi.svg)
 
-"Đúng hướng *thật* mà!"
+Alice lau tấm biển và thấy dưới lớp bụi có mấy dòng chữ.
 
-"Lúc đầu thôi. Đi được một bước là bà không còn ở bên trái cậu nữa. Bà ở hơi chếch về phía sau. Đáng lẽ cậu phải rẽ vào, mà cậu không biết."
+::: {.verse}
+**Mặt sau đồng hồ**
 
-"Tại chính cái việc *đi* của tớ làm hỏng cái hướng," Oliver nói. Cậu mở mắt ra. "Tấm biển chỉ biết lúc nãy tớ ở đâu. Nó không biết gì về cú đẩy cả."
-
-"Thế có báo cho nó biết được không?" giáo sư hỏi từ cửa vào. Ông đã lên đến bậc 211, và ông đang bám vào nó.
-
-Im lặng một lúc. Một bánh răng chậm quay hết một vòng.
-
-"Có thể đưa cú đẩy vào," Oliver nói. "Đưa vào tấm biển ấy! Mũi tên nào có phần sang phải và phần lên trên thì tấm biển đều nhận. Mình đưa chỗ đứng vào thì ra cú đẩy. Vậy nếu mình đưa *cú đẩy* vào ..." Cậu giơ cánh tay làm cú đẩy, thẳng lên trời, rồi quay nó một góc vuông sang trái. Bây giờ nó chỉ vào bà Rosamund. "Thì ra một cái kéo vào trong. Đấy là cái còn thiếu!"
-
-Bạn có thể dừng ở đây một lát. Cú đẩy thì đi thẳng, và bây giờ tấm biển cho thêm một mũi tên kéo đầu kim trở vào. Phải cộng cả mũi tên ấy, hay chỉ một phần? Bao nhiêu?
-
-## Mấy cái bánh răng thừa
-
-"Cộng cả," Alice nói.
-
-Hai đứa lấy phấn thử trên sàn, đi thẳng hai bước rồi kéo vào hết cả mũi tên. Lần này Oliver ra quá gần bà Rosamund.
-
-"Nhưng lúc đầu thì đã có gì sai đâu," cậu nói, rồi đi lại lần nữa, đi chậm và mở mắt. "Ở đây chưa cần kéo gì hết. Ở đây cần một ít. Mãi đến cuối, ở chỗ này, mới cần cả. Phải có cú đẩy đã, rồi nó mới sai được chứ." Cậu nhìn vết phấn. "Lúc đầu là không, lúc cuối là cả. Vậy tính cho cả đoạn đường là một nửa!"
-
-"Một nửa," bà Rosamund nói, giọng là lạ.
-
-Bà mở ngăn kéo bàn, và bên dưới cuộn dây, mấy cây nến với cái kéo tốt, bà tìm thấy một cái phong bì. Nó đã bốn mươi tuổi mà chưa ai bóc. *4 bánh răng nhỏ, thừa ra. Đồng hồ không cần đến chúng. Edmund & Sons.* Alice dốc ra. Chúng bé như cái khuy, trên mỗi cái có dập một con số. ½. ⅓. ¼. ⅕.
-
-Đằng sau tấm biển có bốn cái trục trống. Bốn mươi năm nay, sáng nào bà Rosamund cũng lau bụi cho chúng.
-
-Họ lắp cái ½ vào. Oliver quay. Kim lại nhảy, nhưng lần này đến cuối cú nhảy có cái gì nhẹ nhàng kéo nó vào trong. Mười hai răng, một vòng. Cây kim dài thêm mười hai xăngtimét, và đồng hồ nhanh hai phút rưỡi.
-
-"Khá hơn rồi," Alice nói. "Nhưng chưa được."
-
-"Tất nhiên là chưa," Oliver nói. Cậu đỏ đến tận chóp tai, và nói nhanh đến nỗi cô viết không kịp. "Vì cái kéo ấy cũng là một cú đẩy! Nó cũng làm đầu kim đi, trong khi nó đang kéo. Nên chính nó cũng phải sửa. Lại đưa *nó* vào tấm biển. Mà lúc đầu thì nó chưa có, sau nó đến từ từ, rồi nhanh dần, nhanh dần ..."
-
-"Một phần ba," Alice nói và giơ cái bánh tiếp theo lên. "Rồi cái ấy lại phải sửa, một phần tư. Rồi cái ấy nữa, một phần năm. Oliver ơi, thế thì bao giờ mới hết!"
-
-"Chẳng bao giờ," cậu nói. "Nhưng cậu xem chúng *bé* đi nhanh chưa kìa."
-
-| Bánh răng nhỏ | Cây kim sau một giờ | Đồng hồ |
-|---|---|---|
-| không có | $428$ cm | chậm gần năm phút |
-| ½ | $111{,}8$ cm | nhanh hai phút rưỡi |
-| ½, ⅓ | $96{,}6$ cm | nhanh chín giây |
-| ½, ⅓, ¼ | $99{,}8$ cm | chậm hai giây |
-| ½, ⅓, ¼, ⅕ | $100{,}03$ cm | đúng |
-
-![Hình 2. Một cú đẩy và những lần sửa. Mỗi mũi tên quay một góc vuông so với mũi tên trước, và ngắn hơn nhiều. Chiếc cầu thang ấy dẫn đến đúng chỗ trên vòng tròn mà đầu kim phải tới.](figs/2-stairs.svg)
-
-Đủ cả bốn bánh răng thì không còn gì cào vào đâu nữa. Mỗi giờ đầu kim đi mười hai bước, những bước to, thẳng, nhắm mắt mà đi, và bước nào cũng dừng đúng trên vòng tròn.
-
-"Vậy là sáng mai bà chẳng có gì mà ấn vào nữa," bà Rosamund nói. Có vẻ như bà chưa biết mình có thích thế hay không.
-
-::: {.play #too-long}
-![](figs/play-still.svg)
-
-**Cây kim dài ra.** Chọn một cái bánh và số bánh răng nhỏ, rồi cho đồng hồ chạy một giờ. Cây kim được phép sai nhiều nhất nửa xăngtimét, giờ được phép sai nhiều nhất một phần tư phút. Nhưng dây cót đã cũ. Mỗi cú đẩy tốn một vòng, mỗi lần sửa cũng tốn một vòng, mà một giờ chỉ có 60 vòng. Đi nhiều bước nhỏ thì hơn, hay đi ít bước mà sửa cho kỹ thì hơn? Trên giấy: vẽ một vòng tròn bán kính 8 cm. Từ đầu bên phải của bán kính, đi lên 4 cm rồi sang trái 1 cm. Bây giờ cách tâm bao nhiêu, và nếu không có 1 cm ấy thì cách bao nhiêu?
+| Tôi dạy kim cách bước,
+| Chẳng nói bước về đâu.
+| Ai hỏi từng li một
+| Sẽ tới, dẫu còn lâu.
+|
+| Vặn lui, về chốn cũ,
+| Vặn tới, giờ cộng vào.
+| Còn hai tay quay nọ,
+| Nhớ vặn trước tay nào.
 :::
 
-> *Bước thẳng bị sai vì đang đi thì luật đã đổi. Vậy hãy đưa cả bước ấy vào luật, rồi lấy một nửa cái đi ra. Đưa cái ấy vào luật, rồi lấy một phần ba. Sửa mãi không hết, nhưng chẳng mấy chốc bạn không còn nhìn thấy nữa.*
+Giáo sư quay lại lấy mũ. Đầu kim nằm ngay dưới dấu phấn, và ông đi giảng bài đúng giờ.
 
-## Tám giờ
-
-Khi họ treo quả lắc vào lại thì mặt trời đã thấp. Bóng tháp nằm trên bậc thứ ba của đài phun nước. "Tám giờ kém mười," bà Rosamund nói, đặt kim cho đúng rồi buông tay.
-
-Năm phút liền không có gì xảy ra. Rồi có một tiếng tách, cây kim nhảy một cái và đứng đúng chỗ nó phải đứng.
-
-Oliver đứng ở cửa sổ trông xuống Quảng trường Sách, hai bàn tay áp vào kính.
-
-Đồng hồ đánh tám tiếng. Tiếng chuông to hơn mọi người vẫn nhớ nhiều. Khắp thị trấn, người ta ra cửa sổ. Bác thợ bánh khóc. Dưới bến, chú Rowan đứng trên tấm ván cuối cùng mà vẫy cái búa.
-
-Dưới mái bạt, người mặc áo khoác xám đứng dậy. Ông trả cô Clara cái bát, nhấc mũ chào. Rồi ông tung đồng xu, và trong chút nắng cuối ngày nó là một đốm lửa nhỏ bay lên rồi rơi xuống. Ông nhìn đồng xu. Ông xách va li lên và đi.
-
-"Bây giờ mình chẳng biết gì nữa rồi," Oliver nói.
-
-"Một phần ba," Alice nói khẽ. "Trưa mai. Một phần ba, một phần ba và một phần ba."
-
-"Chính cậu sửa nó đấy."
-
-"Ừ," Alice nói, và cô đứng cạnh cậu cho đến khi cái mũ khuất sau góc phố.
-
-![Hình 3. Tám giờ tối thứ sáu. Đồng hồ đánh chuông, và Quảng trường Sách không còn ai đợi.](figs/3-eight.svg)
+Oliver ở lại với cái tay quay. Thời gian nào cũng đặt vào ma trận được, nên cậu đặt hẳn một năm. Kim đồng hồ vẫn còn quay. Trà đứng ở $50$ độ và không nhúc nhích nữa. Chiếc xe đẩy đã sang tận nước ngoài. Làm sao nhìn vào ma trận, trước khi vặn tay quay, mà biết được thứ gì rồi sẽ trở về chỗ yên?
 
 ## Bí mật toán học
 
-Tấm biển nói $\mathbf x'=J\mathbf x$, một hệ giống như hệ của hai ấm trà. Lấy một ma trận $A$ bất kỳ và một bước thời gian $t$. Cú đẩy là $tA\mathbf x$. Lần sửa thứ nhất đưa cú đẩy qua $tA$ một lần nữa rồi chia đôi, lần thứ hai lấy một phần ba của cái ấy, cứ thế mà đi. Các bánh răng ½, ⅓, ¼ hóa thành giai thừa, vì một nửa của một phần ba là một phần sáu. Tất cả các mảnh cộng lại là một ma trận:
+> **Hàm mũ ma trận:** với ma trận vuông $A$ và số $t$, $e^{tA}=\sum_{k=0}^{\infty}\dfrac{t^k}{k!}A^k$. Tổng này có giới hạn với mọi $A$ và mọi $t$, và $\bigl(I+\frac tnA\bigr)^n$ cũng có giới hạn ấy.
+>
+> **Dùng để làm gì:** nghiệm duy nhất của $\mathbf x'=A\mathbf x$ với điểm xuất phát $\mathbf x(0)=\mathbf x_0$ là $\mathbf x(t)=e^{tA}\mathbf x_0$.
+>
+> **Các quy tắc:** $e^{0A}=I$, $e^{sA}e^{tA}=e^{(s+t)A}$ và $(e^{tA})^{-1}=e^{-tA}$. Nếu $AB=BA$ thì $e^{A+B}=e^Ae^B$.
+>
+> **Khi có đủ vector riêng:** nếu $A=PDP^{-1}$ và $D$ là ma trận đường chéo thì $e^{tA}=Pe^{tD}P^{-1}$, và trên đường chéo chính của $e^{tD}$ là các số $e^{\lambda_it}$.
 
-$$e^{tA}=I+tA+\frac{(tA)^2}{2!}+\frac{(tA)^3}{3!}+\frac{(tA)^4}{4!}+\cdots$$
+Dấu $\sum$ nghĩa là cộng các số hạng ứng với $k=0,1,2$ và cứ thế tiếp tục. Số $k!$ là $1\cdot2\cdots k$, quy ước $0!=1$, còn $A^0$ là $I$. Vì sao chỉ có một nghiệm? Lấy một nghiệm bất kỳ, từ trạng thái ở thời điểm $t$ quay ngược lại đúng $t$, ta được $e^{-tA}\mathbf x(t)$. Hai tốc độ khử nhau, nên biểu thức này không bao giờ đổi và luôn bằng điểm xuất phát $\mathbf x_0$.
 
-Đó là **hàm mũ ma trận**. Chuỗi này giống hệt chuỗi của số $e^x$, và với ma trận vuông nào nó cũng hội tụ, vì cuối cùng giai thừa bao giờ cũng thắng. Nghiệm của $\mathbf x'=A\mathbf x$ xuất phát từ $\mathbf x(0)$ là
+## Sổ tay của Alice
 
-$$\mathbf x(t)=e^{tA}\,\mathbf x(0)$$
-
-Nghiệm ấy đúng hẳn, không cần bước nhỏ nào. Với tấm biển của đồng hồ thì $J^2=-I$, vì hai lần quay góc vuông là quay nửa vòng. Do đó $J^3=-J$ và $J^4=I$, các số hạng cứ bốn cái lại lặp một lượt. Những số hạng chẵn cộng lại thành cosin, những số hạng lẻ cộng lại thành sin:
-
-$$e^{tJ}=\begin{pmatrix}\cos t&-\sin t\\\sin t&\cos t\end{pmatrix}$$
-
-Đó là phép quay một góc $t$. Tấm biển chẳng biết gì về hình tròn, vậy mà hình tròn vẫn nằm trong nó.
-
-Nếu $A$ có đủ vectơ riêng thì không cần đến chuỗi. Từ $A=PDP^{-1}$ ta được $e^{tA}=Pe^{tD}P^{-1}$, và trong $e^{tD}$ chỉ có các số $e^{\lambda t}$ nằm trên đường chéo. Đó là cách của Alice với hai ấm trà. Cách của Oliver thì chạy được cả khi không đủ vectơ riêng.
-
-| | Đồng xu của ông Arthur | Ấm trà của cô Clara, đồng hồ của bà Rosamund |
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
-| Luật nói gì | tiếng chuông sau, $\mathbf x_{n+1}=P\mathbf x_n$ | tốc độ lúc này, $\mathbf x'=A\mathbf x$ |
-| Sau một thời gian dài | $P^n$ | $e^{tA}$ |
-| Vectơ riêng thay đổi theo | $\lambda^n$ | $e^{\lambda t}$ |
+| $(I+\frac tnA)^n\to e^{tA}$ | Những bước ngắn nằm sát đường tròn | Đi từ tốc độ đến trạng thái |
+| Chuỗi | Những mũi tên vừa rẽ vừa ngắn lại | Tính $e^{tA}$, kể cả khi thiếu vector riêng |
+| $e^{tA}\mathbf x_0$ | Một bảng chung cho lúc 5 phút | Đưa mọi điểm xuất phát đến cùng một thời điểm |
+| $Pe^{tD}P^{-1}$ | Chỉ bấm phím trên đường chéo chính | Tính một lần cho mọi thời điểm |
+| $e^{-tA}$ | Tay quay vặn ngược | Trở về lúc trước |
+| $e^{A+B}$ | Bến cảng và hai tay quay | Nhớ rằng đổi thứ tự có thể đổi kết quả |
 
-![Hình 4. Sửa mấy lần thì đi được bao xa. Đầu kim xuất phát ở bên phải và chỉ đi một bước duy nhất. Càng nhiều bánh răng nhỏ, nó càng theo được vòng tròn lâu rồi mới văng ra.](figs/4-reach.svg)
+## Thử nghĩ xem
 
-## Thử tại nhà: đi vòng quanh cái ghế
+1. Alice có ma trận $e^{5A}$ của bàn trà. Làm sao cô tính được lúc 10 phút mà không cần đến chữ $e$?
+2. Nếu mọi số trong $A$ đều bằng $0$ thì $e^{tA}$ là gì? Chiếc đồng hồ như thế chạy ra sao?
+3. Với kim đồng hồ, có thời gian $t>0$ nào để $e^{tA}=I$ không? Với bàn trà thì sao?
 
-Đặt một cái ghế giữa phòng hoặc giữa sân và buộc vào đó một sợi dây. Đứng cách ghế ba bước, sao cho ghế ở đúng bên tay trái. Bây giờ nhắm mắt lại (nhờ một người trông chừng) và đi thẳng ba bước. Mở mắt ra, xoay người cho ghế lại ở đúng bên trái, rồi đi tiếp. Cứ ba bước lại lấy dây đo xem bạn cách ghế bao xa. Sau đó làm lại, nhưng mỗi lần chỉ đi một bước. Rồi lại đi ba bước, nhưng có sửa: phải bước ngang về phía ghế bao nhiêu thì về đúng vòng tròn của mình?
-
-## Câu đố
-
-1. Trên một tấm biển khác có bốn số không. Đầu kim ở bên phải 3, lên trên 4. Cái đồng hồ này làm gì, và $e^{tA}$ là ma trận nào?
-2. Với bánh mười hai răng mà không có bánh răng nhỏ, mỗi cú đẩy làm cây kim dài gấp 1,129 lần. Sau mấy cú thì nó dài hơn gấp đôi lúc đầu?
-3. Với hai ấm trà của cô Clara và mười phút, $e^{tA}$ có hàng thứ nhất là ¾, ¼ và hàng thứ hai là ¼, ¾. Hãy thử với 80 và 20 độ. Còn 90 và 10 thì thành bao nhiêu?
-4. Một tấm biển có hai hàng là $0;\,1$ và $0;\,0$. Đầu kim xuất phát ở bên phải 2, lên trên 3 thì đi đâu? Đồng hồ này cần những bánh răng nhỏ nào?
-
-::: answers
-**1.** Nó đứng im. Cú đẩy bằng không, lần sửa nào cũng bằng không, vậy $e^{tA}=I$. Chữ $I$ ở đầu chuỗi nói "cứ ở nguyên chỗ cũ", và lúc nào nó cũng có mặt. **2.** Sau sáu cú, khi nó dài gấp khoảng 2,07 lần. **3.** ¾ của 80 cộng ¼ của 20 là 65, còn ấm kia là 35. Từ 90 và 10 ta được 70 và 30. **4.** Cứ mỗi đơn vị thời gian nó sang phải 3, còn chiều cao thì không đổi. Đầu kim chạy theo một đường thẳng. Lần sửa là đưa cú đẩy qua tấm biển, và cái đi ra bằng không. Vậy nó chẳng cần bánh răng nhỏ nào, bước thẳng nào cũng đúng hẳn.
+::: {.answers}
+**Lời giải.** 1. Cô nhân $e^{5A}$ với chính nó, vì các khoảng thời gian cộng lại với nhau. Trong kết quả có $0{,}525$ và $0{,}475$, và từ $80$ và $20$ độ ta được $51{,}5$ và $48{,}5$. 2. Đó là $I$ với mọi $t$. Mọi tốc độ đều bằng $0$, nên kim đứng yên. 3. Với kim thì có: sau $6{,}28$ giờ kim về đúng chỗ ban đầu. Với trà thì không. Độ chênh cứ nhỏ dần, không bao giờ lớn trở lại.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Đồng hồ tháp thật không cần tấm biển nào, vì bánh răng vốn tròn và quay kim trên một cái trục. Nhưng máy tính thì làm y như đồng hồ của bà Rosamund khi nó tính đường bay của tên lửa hay tính thời tiết: nó biết luật cho khoảnh khắc sắp tới, và nó đi từng bước. Nó cũng sửa, có điều thường sửa khôn hơn. Và cũng không thể bước dài bao nhiêu tùy thích. Với một bước rất dài, các số hạng của chuỗi phình lên khổng lồ rồi mới nhỏ lại, và khi ấy máy tính đánh rơi mất những chữ số bé. Vì vậy nó chia đôi bước đi cho đến khi đủ nhỏ, rồi bình phương ma trận hết lần này đến lần khác. Thêm một lời dặn nữa: với ma trận thì $e^{A+B}$ không phải lúc nào cũng bằng $e^Ae^B$, chỉ chắc chắn bằng khi $AB=BA$.
-
-## Trên bến tàu
-
-Chưa ai muốn về nhà, nên họ ngồi ở chiếu nghỉ bậc 120, nơi có cửa sổ trông xuống bến tàu. Bà Rosamund cũng xuống cùng. Mười một năm nay bà mới xuống đây lần đầu, bà nói thế, và từ đây nhìn cũng rõ ra phết.
-
-::: verse
-| Biển đồng bảo hướng nào đi,
-| Đang đi hướng đã khác đi mất rồi.
-| Sửa đi một nửa, bạn ơi,
-| Phần ba, sửa nữa, rồi thôi, đúng đường.
-:::
-
-"Tin thời tiết đấy à?" giáo sư hỏi, vì nó nằm ngay trên bậu cửa sổ.
-
-"Có gió," bà Rosamund nói. "Từ mười giờ."
-
-Cả bốn người nhìn xuống lạch nước. Cây cầu của chú Rowan treo ở đó, mới tinh, hẹp, từ Đảo Cối Xay sang Đảo Dê. Trời gần như không có hơi gió nào. Nó đang đung đưa một chút.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Người ấy là ai? · Vợ người thợ đồng hồ và ngôi sao chổi**
-
-Nicole-Reine Lepaute là vợ một người thợ đồng hồ của nhà vua ở Paris, và bà đã tính một bảng số về dao động của con lắc cho quyển sách của chồng. Tháng 6 năm 1757, nhà thiên văn Jérôme Lalande muốn biết bao giờ sao chổi Halley quay lại. Sao Mộc và sao Thổ lúc nào cũng kéo nó, nên phải theo nó từng bước một, suốt 150 năm. "Sáu tháng trời chúng tôi tính từ sáng đến tối, có khi cả trong bữa ăn," Lalande viết, và ông nói nếu không có bà thì ông không làm nổi. Tháng 11 năm 1758, Alexis Clairaut công bố kết quả, và đúng dịp Giáng sinh người ta nhìn thấy sao chổi. Clairaut cảm ơn những người giúp việc trong một quyển sách. Tên bà không có trong danh sách.
+**Sáu tháng đi từng bước nhỏ.** Bà Nicole-Reine Lepaute là vợ một người thợ đồng hồ ở Paris, và cuốn sách năm 1755 của ông có những bảng về con lắc do bà tính. Tháng 6 năm 1757, Jérôme Lalande nhờ bà giúp tính ngày trở lại của sao chổi Halley. Suốt sáu tháng họ tính "từ sáng đến tối, có khi cả trong bữa ăn": khoảng cách từ sao Mộc và sao Thổ đến sao chổi, riêng cho từng độ trên đường đi, trong 150 năm. Tháng 11 năm 1758 họ có kết quả: giữa tháng 4 năm 1759. Sao chổi đến gần Mặt Trời nhất vào ngày 13 tháng 4. Clairaut, người vạch ra cách tính, không ghi tên bà trong danh sách những người giúp mình. Cũng như Alice, bà đi từ chỗ này sang chỗ kế tiếp bằng những bước ngắn.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Nicole-Reine Etable de Labrière Lepaute", MacTutor.*
-:::
 
-::: card
-**Có người đã nhầm · Năm mươi chín số hạng, công cốc**
-
-Năm 1978, Cleve Moler và Charles Van Loan đăng một bài về mười chín cách tính $e^A$, và gọi cả mười chín cách là đáng ngờ. Cách đầu tiên là chuỗi, đúng như Oliver tìm ra. Họ đưa cho một cái máy tính lớn một ma trận hai hàng mà họ cố tình chọn cho hiểm. Máy cộng 59 số hạng, cho đến khi không còn gì thay đổi nữa, rồi trả lời. Câu trả lời sai bét: hai trong bốn con số còn sai cả dấu. Dọc đường đã có những số lớn hơn một triệu khử lẫn nhau, và cái còn lại là sai số làm tròn. Hai mươi lăm năm sau, hai ông in lại bài ấy kèm phần bổ sung. Vẫn chưa có cách nào hoàn hảo.
+**Năm mươi chín số hạng và một dấu sai.** Năm 1978, Cleve Moler và Charles Van Loan so sánh mười chín cách tính $e^A$, và gọi tất cả là những cách đáng ngờ. Trong một ví dụ, hai ông cộng các số hạng của tổng trên một máy tính chỉ giữ ít chữ số. Phải cộng $59$ số hạng, và hai trong bốn số của kết quả ra sai dấu, vì trên đường đi có những số hơn một triệu phải triệt tiêu lẫn nhau. Với những ma trận lớn, người ta dùng $e^{sA}e^{tA}=e^{(s+t)A}$: lấy một khoảng thời gian thật ngắn, khi đó chỉ cần ít số hạng, rồi gấp đôi nó hết lần này đến lần khác.
 
 *Nguồn: C. Moler và C. Van Loan, "Nineteen Dubious Ways to Compute the Exponential of a Matrix, Twenty-Five Years Later", SIAM Review 45, 2003.*
-:::
-
-::: links
-**Truyện sau:** 9.6, *Cây cầu không chịu đứng yên*. Hôm nay là thứ bảy, trời có gió, và đúng trưa thì tàu thư rời bến.
-
-**Quay lại:** 9.4, *Hai ấm trà và cái giờ đứng im*, và 8.6, nơi phép quay góc vuông không có mũi tên nào giữ nguyên hướng.
-
-**Bưu thiếp từ ga S20** (Cầu thang vô tận): *"Oliver thân mến, cầu thang của chúng tôi không có bậc cuối, nhưng chẳng ai leo quá một phút. Bậc cuối chúng tôi cho thuê. Edmund & Sons, chi nhánh Tầng Trên."*
-
-**Bưu thiếp từ ga C1** (Xưởng sai số nhỏ): *"Bà Rosamund thân mến, thứ gì thừa ra xin bà đừng vứt đi. Bốn mươi năm nay chúng tôi đi tìm bốn cái bánh răng rất nhỏ. Edmund & Sons, chi nhánh Đồ Thừa."*
-
-**Trong Math3 Handbook:** A1, mục 9.5, định nghĩa `def:matrix-exponential`, bốn ví dụ trong `ex:dyn-exp-examples`, và các định lý `thm:exp-diagonal`, `thm:linear-ode`.
-:::

@@ -1,246 +1,173 @@
 ---
-title: Quyển sách quá dày
+title: Cuốn sổ quá dày
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Bóng của Oliver đứng trên bức tường phía xa của gian sảnh, mảnh và méo, nhưng còn nguyên. Dù nó đã đi qua cánh cổng nào thì cũng không phần nào bị quên. Muốn gỡ cái việc cánh cổng đã làm thì phải biết đó là cánh nào. Người giữ sảnh bảo có ghi trong sổ. Ở đâu đó.
+Đến thứ Năm, cuốn danh mục phải có ghế riêng. Sang thứ Sáu, cuốn ấy chiếm luôn chiếc ghế dành cho khách.
+
+Ông Edmund đang ghi lại một cánh cổng không có nhãn. Ai muốn đẩy mũi tên nào thì trong sổ phải có sẵn một dòng cho mũi tên ấy: bên trái là cái đi vào, bên phải là cái đi ra. Ông đã ghi đến $(4,2)$, ra thành $(10,10)$, và ghi hai lần cho chắc. Những mũi tên có phân số thì ông để dành đến thứ Bảy.
+
+| Đi vào | Đi ra |
+|---|---|
+| $(1,0)$ | $(1,2)$ |
+| $(0,1)$ | $(3,1)$ |
+| $(1,1)$ | $(4,3)$ |
+| $(4,2)$ | $(10,10)$ |
+| cứ thế | cứ thế |
+
+Oliver khuyên ông bỏ bớt những mũi tên không quan trọng. Nhưng mũi tên nào mới là quan trọng? Phải giữ lại mấy dòng trong cuốn sổ này thì xé hết phần còn lại cũng không mất gì?
+
+## Hai dòng là đủ
+
+Cô bé Alice mượn cuốn sổ rồi xé hết, chỉ chừa hai dòng đầu. Ông Edmund định ngồi phịch xuống, nhưng chẳng còn chiếc ghế nào.
+
+Cô đã chọn đúng. $(1,0)$ là một bước sang phải, $(0,1)$ là một bước lên trước. Mũi tên nào cũng ghép được từ hai mũi tên này, và hai con số trong ngoặc cho biết phải lấy mỗi mũi tên mấy lần. $(4,2)$ là bốn lần mũi tên thứ nhất cộng hai lần mũi tên thứ hai. Cổng này tuyến tính nên giữ nguyên cách ghép:
+
+$$T(4,2)=4\,T(1,0)+2\,T(0,1)=4\,(1,2)+2\,(3,1)=(10,10)$$
+
+Đó chính là dòng mà ông Edmund đã ghi hai lần. Mọi dòng khác cũng vậy, khi nào có người hỏi thì tính.
+
+![Hình 1. Mũi tên (4, 2) gồm bốn bước sang phải và hai bước lên trước. Qua cổng rồi vẫn ghép như thế: bốn lần kết quả thứ nhất và hai lần kết quả thứ hai.](figs/01-vi.svg)
+
+::: {.verse}
+**Cuốn danh mục**
+
+| Ghi mũi tên hướng đông,
+| Ghi mũi tên hướng bắc.
+| Ghi đến khi cái bàn
+| Khuỵu chân kêu răng rắc.
+|
+| Vẫn còn nhiều mũi tên
+| Như sao đêm mùa hạ.
+| "Đẩy hai cái là xong!"
+| Alice cười ha hả.
+|
+| Bốn con số ghi ra,
+| Cả cánh cổng nằm đó.
+| Còn cuốn sổ thật dày
+| Đem kê chân bàn nhỏ.
 :::
 
-Đến chín rưỡi sáng thứ Tư, họ đã đọc tới trang mười hai.
+Bốn con số ấy là hai kết quả. Alice viết mỗi kết quả thành một cột từ trên xuống, đặt hai cột cạnh nhau rồi đóng ngoặc lại:
 
-"Có bao nhiêu trang ạ?" Oliver hỏi.
+$$A=\begin{pmatrix}1&3\\2&1\end{pmatrix}$$
 
-"Tôi chưa bao giờ đọc đến cuối," người giữ sảnh nói. "Nó cứ dày thêm. Mỗi thanh mà có người từng đẩy qua một cánh cổng, tôi đều ghi lại nó bắt đầu ở đâu và kết thúc ở đâu. Trong trang của cánh cổng kéo dãn có cả em gái cháu đấy, hôm Chủ nhật, sang trái một và lên bốn."
+Đây là **ma trận của cánh cổng**. Cột thứ nhất ghi chỗ mũi tên thứ nhất tới, cột thứ hai ghi chỗ mũi tên thứ hai tới. Muốn biết $(4,2)$ tới đâu, ta lấy cột đầu bốn lần, cột sau hai lần, rồi cộng lại:
 
-Alice nhìn vào trang ấy. Cô đứng giữa một ông khách có cái ô và một thanh bị đẩy qua do nhầm lẫn.
+$$A\begin{pmatrix}4\\2\end{pmatrix}=4\begin{pmatrix}1\\2\end{pmatrix}+2\begin{pmatrix}3\\1\end{pmatrix}=\begin{pmatrix}10\\10\end{pmatrix}$$
 
-"Thế chỗ nào ghi bóng của cháu đi qua *cánh cổng nào* ạ?" Oliver hỏi.
+![Hình 2. Cách đọc ma trận. Mỗi cột trả lời một câu hỏi.](figs/02-vi.svg)
 
-"Ở trang của cánh cổng ấy," người giữ sảnh kiên nhẫn nói. "Hôm Chủ nhật tôi nghe thấy nốt nhạc giật một cái, và tôi ghi ngay. Tôi chỉ không nhớ trang ấy nằm ở đâu." Người giữ sảnh nhấc quyển sách bằng cả hai tay cho biết nặng nhẹ, rồi thở dài. "Giá nó mỏng đi thì mất gì tôi cũng chịu. Ai làm cho nó mỏng được, tôi tìm ra cánh cổng của cháu trong một phút."
+Oliver cũng viết hai kết quả vào ngoặc, nhưng viết theo hàng ngang như viết vở. Cậu được $\begin{pmatrix}1&2\\3&1\end{pmatrix}$, và tính ra $(4,2)$ đi ra thành $(8,14)$. Bốn con số thì đúng cả, nhưng cậu đã tả một cánh cổng khác. Khi dùng ma trận, ta nhân cả một cột với cùng một số, nên hai con số của một kết quả phải đứng chung một cột.
 
-Giáo sư ngồi xuống một bậc thang và lấy ra cái tẩu mà ông không bao giờ châm. Thấy thế là biết ông định sẽ không nói gì trong một lúc lâu.
+## Cổng đặt làm theo ý khách
 
-## Hai thanh là đủ
+Ông Edmund cầm mảnh giấy nhỏ mà ngờ vực. Cả cuốn sổ nằm gọn trong này được sao? Được, nhưng chỉ vì cổng tuyến tính. Ông thử với cổng đỏ, là cái cổng đặt thứ gì cũng lệch sang phải một bước. Ở đó $(1,0)$ ra thành $(2,0)$, còn $(0,1)$ ra thành $(1,1)$. Từ hai dòng ấy ông tính cho mũi tên $(4,2)$ được $4(2,0)+2(1,1)=(10,2)$. Đẩy qua cổng đỏ thì lại ra $(5,2)$. Cổng nào không giữ hai điều thì không có mảnh giấy như thế, muốn ghi lại thì đành dùng cuốn sổ dày.
 
-Với các cổng của mũi tên, họ mất một tiếng đồng hồ.
+Với cổng tuyến tính, ta còn có thể làm ngược lại. Hãy nói trước $(1,0)$ phải tới đâu, $(0,1)$ phải tới đâu. Chọn hai chỗ nào cũng được, kể cả hai lần cùng một chỗ. Khi ấy có một cổng tuyến tính làm đúng như thế, và chỉ một mà thôi, vì mọi mũi tên khác đều ghép từ hai mũi tên này nên phải đi theo.
 
-"Cái này mình biết từ hồi ở nhà kho rồi," Alice nói. "Ở đó máy nào cũng có một tấm biển bốn con số, và tấm biển chỉ là bản kê xem một bước sang phải và một bước lên trên thành cái gì. Mình không cần thanh nào khác. Vậy cũng chẳng cần dòng nào khác."
+Ông Edmund thích lắm, và nghĩ ngay ra tấm biển treo cửa: *Nhận làm cổng theo yêu cầu. Chỉ cần mang đến hai mũi tên.* Một bà cụ đặt cổng quay một phần tư vòng. Mũi tên $(1,0)$ phải tới $(0,1)$, còn $(0,1)$ phải tới $(-1,0)$. Bà chưa kịp cụp ô thì hai cột đã nằm trên giấy. Người khách kế tiếp muốn cả hai mũi tên cùng tới $(2,1)$. Ông ta cũng được như ý, và qua cổng ấy cả mặt phẳng ép lại thành một đường thẳng. (Nếu ông đặt chỗ $(0,0)$ thì mọi thứ đi ra đều là $\mathbf 0$.)
 
-Cô lấy trang dày nhất trong sách, của một cánh cổng có ba trăm linh sáu dòng. Cô chép hai dòng vào một tấm thẻ và đặt nó xuống cạnh quyển sách.
+![Hình 3. Hai đơn đặt hàng. Hai mũi tên cơ sở đi tới chỗ khách muốn, còn tổng (1, 1) của chúng thì không được chọn nữa.](figs/03-vi.svg)
 
-$$(1,0)\mapsto(2,1)\qquad(0,1)\mapsto(1,3)$$
+Mảnh giấy to chừng nào? Mỗi mũi tên của cơ sở trước cổng cho một cột, và trong mỗi cột, mỗi hướng ở sau cổng cho một con số. Cổng đi từ $n$ hướng sang $m$ hướng thì có $m$ hàng và $n$ cột, gọi là ma trận cỡ $m\times n$.
 
-"Thế còn những dòng kia?" người giữ sảnh lo lắng hỏi. "Đây có một dòng hồi mùa xuân năm ngoái, sang phải bốn và lên hai. Một ông chống gậy. Đi ra ở mười và mười."
+| Cổng | Từ | Sang | Ma trận |
+|---|---|---|---|
+| Ép bẹp | $3$ hướng | $2$ hướng | $\begin{pmatrix}1&0&0\\0&1&0\end{pmatrix}$ |
+| Cái cân, $x+y$ | $2$ hướng | $1$ hướng | $\begin{pmatrix}1&1\end{pmatrix}$ |
+| Trải bức vẽ xuống sàn | $2$ hướng | $3$ hướng | $\begin{pmatrix}1&0\\0&1\\0&0\end{pmatrix}$ |
 
-"Bốn lần $(2,1)$ và hai lần $(1,3)$," Alice nói. "Thành $(8,4)$ và $(2,6)$. Mười và mười."
+Ông làm bánh ở nhà bên treo sẵn một mảnh giấy như vậy trên tường mà không biết đó là một cánh cổng. Một ổ bánh mì nhỏ cần $50$ gam bột và $10$ gam đường, một chiếc bánh ngọt cần $200$ và $80$. Hai cột chính là hai công thức. Muốn làm $12$ ổ bánh mì và $3$ chiếc bánh ngọt, ông lấy cột đầu mười hai lần, cột sau ba lần, được $1200$ gam bột và $360$ gam đường.
 
-![Hình 1. Bên trái là trang sách cũ, bên phải là tấm thẻ thay chỗ cho nó. Mũi tên xanh lá là ông chống gậy.](figs/1-two-rods.svg)
+## Độ dốc của đường cong trong sáu con số
 
-Người giữ sảnh thử thêm chín dòng nữa, rồi lén thử dòng thứ mười. Dòng nào cũng đúng. Thế là người giữ sảnh xé ra ba trăm linh bốn dòng, gấp lại, cất vào trong áo choàng xám, vì những thứ như thế không ai nỡ vứt đi.
+Cơ sở không nhất thiết phải gồm các mũi tên. Đường cong $a+bx+cx^2$ nào cũng ghép từ $1$, $x$ và $x^2$, và ba thứ ấy là một cơ sở. Cổng tính độ dốc, tức là phép lấy đạo hàm, đưa $1$ thành $0$, đưa $x$ thành $1$, đưa $x^2$ thành $2x$. (Từ $x$ sang $x+h$, đường cong $x^2$ lên cao thêm $(x+h)^2-x^2=2xh+h^2$. Chia cho quãng $h$ thì được $2x+h$, và khi $h$ nhỏ dần, số này gần $2x$ bao nhiêu cũng được.) Thứ đi ra ghép từ $1$ và $x$. Vậy ta ghi xem trong mỗi kết quả có bao nhiêu $1$ và bao nhiêu $x$, hết cột này sang cột khác:
 
-Đến mười một giờ thì xong hết các cổng của mũi tên. Quyển sách mỏng như một quyển kinh, chỉ còn một cục ở phía sau dày bằng ổ bánh mì.
+$$D=\begin{pmatrix}0&1&0\\0&0&2\end{pmatrix}$$
 
-"Thế còn cái này là gì ạ?" Oliver hỏi.
+Đường cong $5+3x+4x^2$ là bộ số $(5,3,4)$. Lấy $5$ lần cột đầu, $3$ lần cột giữa, $4$ lần cột cuối rồi cộng lại thì được $(3,8)$. Bộ số ấy nghĩa là $3+8x$, đúng là đạo hàm cần tìm.
 
-"Đấy là căn phòng tối," người giữ sảnh nói. "Các cháu khỏi thử. Trong ấy không làm thế được đâu."
+![Hình 4. Cổng tính độ dốc. Ba đường 1, x, x² lần lượt đi vào, kết quả của mỗi đường điền kín một cột.](figs/04-vi.svg)
 
-## Căn phòng tối
+Muốn đọc được một mảnh giấy như thế, phải biết trước hai điều: cơ sở gồm những mũi tên hay đường cong nào, và chúng xếp theo thứ tự nào. Nếu xếp $x^2$ lên đầu và $1$ xuống cuối thì vẫn cổng ấy, mà các cột đổi thứ tự. Ma trận chỉ tả lại cánh cổng, và tả ra sao là tùy cơ sở ta chọn ở trước cổng và sau cổng.
 
-Căn phòng nằm ở một bên, sau tấm rèm, và trong đó không có sàn kẻ ô. Chỉ có một bức tường kẻ ô, trên tường treo những dây đèn nhỏ. Một dây nằm ngang. Một dây đi lên. Một dây võng xuống như dây phơi, chỉ có điều nó võng rất chính xác. Cổng ở đây hẹp như khung tranh. Người ta nhấc một dây đèn khỏi móc, giơ nó ra trước một cánh cổng, và ở phía bên kia hiện ra một dây đèn khác.
+## Hai cổng nối nhau
 
-"Ở đây chẳng ai gửi mũi tên," người giữ sảnh nói. "Người ta gửi dây đèn, mà không dây nào giống dây nào. Dây nào tôi cũng phải vẽ lại."
+Cạnh cánh cổng không nhãn là cánh cổng đầu tiên của chương này, cái cổng nhân đôi số thứ nhất và để yên số thứ hai. Ở truyện 6.1 cổng ấy tên là $T$. Chữ này ở đây đã có chủ, nên ta gọi cổng kéo giãn là $S$. Cổng $S$ đưa $(1,0)$ tới $(2,0)$ và để yên $(0,1)$. Ma trận của cổng cũng mang luôn chữ ấy:
 
-Họ dừng ở cánh cổng đầu tiên. Nó không ngân nga mà như đang huýt sáo. Người giữ sảnh gửi dây nằm ngang qua, và đi ra là cái dây nằm sát đất, ở độ cao không. Một dây cứ mỗi ô lại lên một bước thì đi ra nằm ngang, ở độ cao một. Dây võng thì đi ra thẳng tắp, và mỗi ô lên hai bước.
+$$S=\begin{pmatrix}2&0\\0&1\end{pmatrix}$$
 
-"Nó hỏi dây dốc bao nhiêu," Oliver nói. "Ở từng chỗ một. Dây nằm ngang thì chẳng dốc chỗ nào, nên là không. Dây kia chỗ nào cũng dốc như nhau, nên đi ra nằm ngang. Còn dây cong thì càng đi càng dốc."
+Hai cổng đứng sát nhau đến nỗi mũi tên vừa ra khỏi $T$ đã chui luôn vào $S$. Ma trận của cả hai cổng gộp lại là gì? Chỉ cần hỏi hai mũi tên cơ sở tới đâu. $(1,0)$ qua $T$ thành $(1,2)$, tức là cột đầu của $A$, rồi qua $S$ thành $(2,2)$. $(0,1)$ thành $(3,1)$, tức là cột sau, rồi thành $(6,1)$. Vậy cổng sau cứ lần lượt biến đổi từng cột của cổng trước. Quy tắc **nhân ma trận** từ đó mà ra. "Qua $T$ trước, rồi qua $S$" được viết là $SA$, cổng nào làm trước thì đứng bên phải, sát với mũi tên.
 
-Alice đã đi lấy một thanh, một bước sang phải. Cô giơ nó trước cánh cổng. Nó không chịu vào.
+$AS$ là thứ tự ngược lại, qua $S$ trước, qua $T$ sau. Lần này đến lượt $T$ biến đổi hai cột của $S$: $(2,0)$ tới $2\,(1,2)=(2,4)$, còn $(0,1)$ tới $(3,1)$.
 
-"Thế thì em coi dây đèn là mũi tên," cô nói. "Nó bắt đầu ở đây, cao chừng này, và đi về hướng này. Vậy là một mũi tên. Em chỉ gửi mấy cái đó thôi." Nhưng người giữ sảnh lấy từ trên tường xuống hai dây bắt đầu ở cùng một độ cao và đi cùng một hướng, rồi một dây cứ thẳng, còn dây kia cong đi chỗ khác. Hai dây không giống nhau, và đi ra cũng không giống nhau. Alice cất thanh gỗ về chỗ cũ. "Trong này làm gì có mũi tên," cô nói, và cô bực.
+$$SA=\begin{pmatrix}2&6\\2&1\end{pmatrix},\qquad AS=\begin{pmatrix}2&3\\4&1\end{pmatrix}$$
 
-"Thì tôi đã bảo," người giữ sảnh nói. "Dây nào cũng phải vẽ." Người giữ sảnh hơi tự hào vì cái cục ấy dày đến thế.
+Hai kết quả khác nhau. Ông Edmund phát hiện ra điều này sau khi xê một cánh cổng đi để kê cái tủ, rồi lúc trả về thì đặt nhầm bên.
 
-Người giữ sảnh có nói đúng không? Trên tường treo mọi dây đèn thuộc loại làm được từ một dây nằm ngang, một dây đi lên và một dây võng. Có vô số dây như thế. Phải gửi bao nhiêu dây qua cánh cổng này để biết nó làm gì với *tất cả*? Bạn thử đi đã, rồi hãy đọc tiếp.
+![Hình 5. Vẫn hai cổng ấy, theo hai thứ tự. Mũi tên (1, 0) tới (2, 2) hoặc tới (2, 4).](figs/05-vi.svg)
 
-::: {.play #thin}
-![](figs/play-still.svg)
+## Con đường đã đi
 
-**Điền tấm biển.** Sau cái khung là một cánh cổng mà bạn không nhìn vào trong được. Nó nhận những dây đèn có ba con số và cho ra những dây đèn có hai con số. Bạn gửi bao nhiêu dây tùy thích, rồi viết sáu con số của tấm biển. Hãy dùng càng ít dây càng tốt. Trên giấy, bạn nhờ ai đó nghĩ ra sáu con số bí mật và trả lời các câu hỏi của bạn.
+![Hình 6. Từ cuốn sổ dày đến mảnh giấy nhỏ.](figs/06-vi.svg)
+
+Vậy những mũi tên quan trọng là các mũi tên của một cơ sở, và cổng nhận vào hai hướng thì chỉ cần giữ hai dòng. Cổng biến bộ $100$ số thành bộ $100$ số cần đến $10\,000$ số. Thế cũng tốn giấy, nhưng còn viết hết được, và máy tính cất giữ các cánh cổng của mình đúng theo cách ấy. Trên trang trống cuối cùng của cuốn danh mục, Alice viết:
+
+::: {.verse}
+**Những cái cột**
+
+| Mũi tên thứ nhất tới đâu,
+| Chép ngay thành cột đứng đầu trang ghi.
+| Mũi tên kế tiếp ra gì,
+| Cột hai kề cạnh cũng y cách này.
+| Mũi tên nào khác tới đây,
+| Cứ hai cột ấy mà xây cho vừa.
+| Kê xong chiếc tủ hồi trưa,
+| Cổng sau lên trước, số xưa khác rồi.
 :::
 
-## Ba dây đèn
-
-Oliver nhìn bức tường lâu đến nỗi mắt bắt đầu nổ đom đóm.
-
-"Bác William có một cái bảng để làm việc này," cậu nói. "Để treo dây đèn trên cổng ấy, em nhớ không? Có ba tay vặn. Một cái cho cao bao nhiêu, một cái cho dốc bao nhiêu, một cái cho cong bao nhiêu. Dây nào ở đây bác ấy cũng làm được bằng cái bảng đó."
-
-"Nhưng đấy là bảng của bác William," Alice nói. "Cánh cổng thì quan tâm gì đến bảng của bác William?"
-
-"Cánh cổng quan tâm đến hai điều phải giữ." Oliver nhấc dây nằm ngang khỏi móc, rồi dây đi lên, rồi dây cong. "Mình có bao giờ cần *mũi tên* đâu. Mình cần vài thứ mà từ đó ghép được mọi thứ khác. Ngoài đồng thì đó là một bước sang phải và một bước lên trên, vì ngoài đó cái gì cũng ghép từ bước chân. Còn trong này cái gì cũng ghép từ *mấy cái này*." Cậu giơ chúng lên. Ánh đèn hắt lên cằm cậu từ bên dưới. "Chúng là chìa. Bộ chìa của căn phòng này."
-
-"Vậy nếu em biết ba dây này đi ra thành gì," Alice nói chậm rãi.
-
-"Thì em biết cho tất cả. Năm phần dây này, ba phần dây này, bốn phần dây này đi vào. Thế thì đi ra phải là năm lần cái này, ba lần cái này và bốn lần cái này. Nó *phải* thế. Điều ấy viết ngay trên cầu thang mà."
-
-Dù vậy cậu vẫn muốn tận mắt thấy. Cậu dựng trên tường một dây đèn bắt đầu ở năm, dốc ba và cong bốn, rồi giơ ngón tay ra đếm.
-
-"Năm lần dây nằm ngang. Nó đi ra thành không, vậy là năm lần không. Ba lần dây đi lên thành ba lần dây nằm ngang. Bốn lần dây cong thành bốn lần cái dây lên hai bước. Vậy đi ra nó phải bắt đầu ở ba, và mỗi ô lên tám."
-
-Cậu đẩy dây đèn qua cánh cổng huýt sáo. Nó đi ra thẳng tắp. Lúc đầu nó treo ở ba, và mỗi ô nó lên tám.
-
-![Hình 2. Ba chiếc chìa của căn phòng tối, và cánh cổng độ dốc biến chúng thành gì. Bên dưới là dây đèn ghép từ năm, ba và bốn phần của chúng.](figs/2-garlands.svg)
-
-"Giờ thì viết ra đi," giáo sư nói, và lấy cái tẩu chỉ.
-
-Việc này khó hơn ta tưởng. Phía bên này cần ba chìa: dây nằm ngang, dây đi lên và dây cong. Phía bên kia chẳng có gì cong đi ra, nên hai chìa là đủ. Với mỗi chiếc trong ba chìa, Oliver viết cái đi ra thành một cột, từ trên xuống: bao nhiêu phần nằm ngang, bao nhiêu phần đi lên. Dây nằm ngang cho 0 và 0, dây đi lên cho 1 và 0, dây cong cho 0 và 2.
-
-$$\begin{pmatrix}0&1&0\\0&0&2\end{pmatrix}$$
-
-"Một tấm biển," Alice nói. "Trông y như mấy tấm ở nhà kho. Chỉ rộng hơn."
-
-"Phải biết bộ chìa thì nó mới là tấm biển," Oliver nói. "Biết ở cả hai phía. Không thì nó chỉ là sáu con số."
-
-Người giữ sảnh lấy cái cục ra khỏi quyển sách, hai trăm mười một bức vẽ dây đèn, và đặt tấm thẻ của Oliver vào chỗ ấy. Rồi người giữ sảnh mở ra gập vào mấy lần. Quyển sách khép lại nghe đánh bộp một cái, đã bao năm nay nó không làm được thế.
-
-"Vậy những tối mùa đông tôi biết làm gì đây?" người giữ sảnh hỏi.
-
-## Trang có cánh hoa
-
-"Giờ đến cánh cổng của cháu," người giữ sảnh nói, và đúng là chưa đến một phút, vì ở trang ấy có kẹp một thứ để đánh dấu.
-
-Đó là một cánh hoa khô.
-
-Alice và Oliver nhìn nhau. Hai anh em đã thấy một cánh hoa như thế. Nó nằm trong nhà kho gạch đỏ, trên một ô vuông sạch bong, mỗi góc một lỗ bu lông, ở chỗ thiếu mất một cỗ máy.
-
-"Cái này không phải lúc nào cũng ở đây," người giữ sảnh nói. "Một buổi sáng tôi xách đèn vào thì thấy nó đứng đó. Nó cũng chẳng ngân nga như những cái khác. Nó kêu lạch cạch. Tôi chưa bao giờ biết nó tên là gì."
-
-Cỗ máy đứng giữa hai cánh cổng như một người khách đi dự tiệc mà mặc đồ lao động. Nó sơn màu xanh lá. Nó được bắt xuống nền đá trắng bằng bốn cái bu lông. Mặt trước có một tấm biển, và tấm biển được đánh nhẵn bóng như cái thìa.
-
-"Không có số," Alice nói. "Ở nhà kho cái nào cũng có số."
-
-"Thì mình *làm ra* số," Oliver nói. "Hai thanh."
-
-Một bước sang phải đi ra thành sang phải hai, lên một. Một bước lên trên đi ra thành sang phải một, lên một.
-
-$$\begin{pmatrix}2&1\\1&1\end{pmatrix}$$
-
-![Hình 3. Cỗ máy còn thiếu trong nhà kho. Tấm biển để trống, và hai thanh là đủ để điền nó.](figs/3-machine.svg)
-
-"Thế còn cái bóng?" giáo sư hỏi.
-
-Alice lấy phấn viết lên nền đá. Lúc ra khỏi cánh cổng đỏ, cái bóng có chân ở $(1,0)$, đầu ở $(1,3)$ và bàn tay ở $(2,2)$. Cô đem tấm biển áp vào cả ba.
-
-| | Trước cỗ máy | Sau cỗ máy |
-|---|---|---|
-| Chân | $(1,0)$ | $(2,1)$ |
-| Đầu | $(1,3)$ | $(5,4)$ |
-| Bàn tay | $(2,2)$ | $(6,4)$ |
-
-Không ai phải nói gì. Hôm thứ Ba Alice đã đếm các ô trên bức tường phía xa, trong chừng mực người ta đếm được trên một con tem.
-
-"Là cái này," Oliver nói. "Nó *đã* đi qua đây. Mình biết người ta đã làm gì nó, và chỉ bằng bốn con số." Cậu đã đứng dậy rồi. "Giờ mình đi đón nó."
-
-"Ai mang cỗ máy này đến đây vậy?" giáo sư hỏi người giữ sảnh.
-
-"Tôi cứ mong *ông* cho tôi biết," người giữ sảnh nói.
-
-## Một tiếng rưỡi
-
-Bức tường phía xa đến gần rất chậm. Thoạt đầu nó là con tem, rồi là tấm bưu thiếp, rồi là cánh cửa. Oliver đi trước. Cậu đã nghĩ xem khi đi đón cái bóng của mình thì nên nói gì với nó, và cậu đã chọn câu "Chào buổi chiều".
-
-Lúc ngọn đèn soi sáng cả bức tường thì trên tường không có gì.
-
-Tường có kẻ ô, và trắng từ chân lên đến nóc. Alice đặt tay lên chỗ lúc trước là bàn chân, như thể cái bóng có thể ở phía sau.
-
-"Nó không có ở đây," cô nói, điều mà ai cũng thấy.
-
-Oliver không nói "Chào buổi chiều". Cậu nhìn xuống đất, vì không muốn nhìn ai, và thế nên cậu là người thấy đầu tiên. Trên nền đá trắng trước bức tường có những cái kim ghim. Chúng không nằm lung tung. Chúng nằm thành một hàng, cái này cạnh cái kia, đầu quay về cùng một phía, như thể có người đã rút từng cái từ gối cắm kim ra, dùng mất vài cái, và định sẽ quay lại lấy nốt.
-
-![Hình 4. Bức tường phía xa vào chiều thứ Tư. Các ô vẫn còn đó.](figs/4-pins.svg)
+Khách đặt nhiều quá, ông Edmund làm không xuể, đành nhờ một xưởng trên thành phố làm giúp một cánh cổng. Thứ Hai, bưu điện đưa bản vẽ đến. Thứ Ba lại có một bản vẽ nữa, con số khác hẳn, mà hóa đơn thì chỉ ghi một cổng. Hai ma trận khác nhau có thể cùng tả một cánh cổng không?
 
 ## Bí mật toán học
 
-Cho $T$ là một ánh xạ tuyến tính từ $V$ đến $W$. Chọn một cơ sở $\mathcal{B}=(\mathbf{v}_1,\dots,\mathbf{v}_n)$ của $V$ và một cơ sở $\mathcal{C}$ của $W$, tức là bộ chìa ở hai phía. Khi đó mỗi $\mathbf{v}$ là một tổ hợp $c_1\mathbf{v}_1+\dots+c_n\mathbf{v}_n$, và vì $T$ giữ hai điều nên
+> **Ma trận của ánh xạ tuyến tính.** Cho $T:V\to W$ tuyến tính, $\mathbf b_1,\ldots,\mathbf b_n$ là một cơ sở của $V$ và $\mathbf c_1,\ldots,\mathbf c_m$ là một cơ sở của $W$. Cột thứ $j$ của ma trận $A$ của $T$ gồm các tọa độ của $T(\mathbf b_j)$ trong cơ sở $\mathbf c_1,\ldots,\mathbf c_m$. Vậy $A$ có $m$ hàng và $n$ cột.
+>
+> **Cách dùng.** Nếu $\mathbf x$ là cột tọa độ của $\mathbf v$ thì $A\mathbf x$ là cột tọa độ của $T(\mathbf v)$.
+>
+> **Tự do chọn.** Với các vector $\mathbf w_1,\ldots,\mathbf w_n$ bất kỳ trong $W$, có đúng một ánh xạ tuyến tính $T$ sao cho $T(\mathbf b_j)=\mathbf w_j$ với mọi $j$.
+>
+> **Hai cổng nối nhau.** Nếu $T$ có ma trận $A$ và $S$ có ma trận $B$ thì "qua $T$ trước, qua $S$ sau" có ma trận $BA$. Ở quãng giữa, hai cổng phải dùng chung một cơ sở.
 
-$$T(\mathbf{v})=c_1T(\mathbf{v}_1)+\dots+c_nT(\mathbf{v}_n)$$
+Tọa độ của một vector là những con số cho biết phải lấy mỗi vector cơ sở bao nhiêu lần để ghép ra vector ấy. Chữ $j$ nhỏ là số thứ tự: $\mathbf b_1$ là vector thứ nhất của cơ sở, $\mathbf b_2$ là vector thứ hai, cứ thế đến $\mathbf b_n$. Câu cuối trong khung nói về những mũi tên ở giữa hai cổng. Cổng trước ghi kết quả theo bước chân mà cổng sau lại đọc những số ấy theo thước mét thì tích hai ma trận chẳng tả được cổng nào.
 
-Vậy chỉ cần biết $n$ thứ $T(\mathbf{v}_1),\dots,T(\mathbf{v}_n)$ là biết cả ánh xạ. Viết mỗi thứ ấy theo bộ chìa $\mathcal{C}$ thành một cột. Các cột đặt cạnh nhau là **ma trận của $T$** trong hai cơ sở này, và nó làm với các con số đúng cái việc mà $T$ làm với các thứ thật:
+## Sổ tay của Alice
 
-$$[T\mathbf{v}]_{\mathcal{C}}=[T]_{\mathcal{C}\mathcal{B}}\,[\mathbf{v}]_{\mathcal{B}}$$
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Cơ sở quyết định hết | Cuốn sổ dày chỉ còn hai dòng | Biết cả cánh cổng sau vài lần đẩy |
+| Cột thứ $j$ | Chỗ mũi tên cơ sở thứ $j$ tới | Ghi lại một cánh cổng |
+| Ma trận nhân vector | Cột đầu bốn lần, cột sau hai lần | Tính xem cái gì đi ra |
+| Tự do chọn | *Chỉ cần mang đến hai mũi tên* | Làm cổng theo yêu cầu |
+| Tích hai ma trận | Cổng sau biến đổi từng cột của cổng trước | Gộp hai cổng thành một |
+| Thứ tự | Cánh cổng đặt lại nhầm bên | Nhớ rằng $SA$ và $AS$ có thể khác nhau |
 
-Cánh cổng hỏi độ dốc chính là đạo hàm. Với bộ chìa $1,x,x^2$ và $1,x$ thì nó là tấm biển Oliver đã viết, và dây đèn $5+3x+4x^2$ đi qua như sau:
+## Thử nghĩ xem
 
-$$\begin{pmatrix}0&1&0\\0&0&2\end{pmatrix}\begin{pmatrix}5\\3\\4\end{pmatrix}=\begin{pmatrix}3\\8\end{pmatrix},\qquad D(5+3x+4x^2)=3+8x$$
+1. Ông Edmund quên mất cổng đưa $(1,0)$ và $(0,1)$ tới đâu, nhưng còn nhớ $(1,1)$ ra thành $(4,3)$ và $(1,-1)$ ra thành $(-2,1)$. Có tìm lại được cánh cổng không?
+2. Một người khách đặt cổng sao cho $(1,0)$ và $(0,1)$ đều tới $(3,0)$. Ông Edmund có làm được không, và cái gì sẽ biến mất trong cổng ấy?
+3. Khi nào ma trận của một cánh cổng toàn số $0$, trừ những số $1$ nằm trên đường chéo chính, tức là đường từ góc trên bên trái xuống góc dưới bên phải?
 
-Một bước của giải tích đã thành một bước với tấm biển. Đi qua cổng là mũi tên, là đường cong, hay là thứ chẳng ai vẽ nổi, thì cũng thế. Phía này $n$ chìa, phía kia $m$ chìa, thì một tấm biển $m$ hàng và $n$ cột là đủ.
-
-Còn nếu hai cánh cổng đứng nối nhau thì ta nhân hai tấm biển, đúng như ở nhà kho.
-
-## Thử tại nhà: cửa hàng bí mật
-
-Một người làm cửa hàng. Cửa hàng nghĩ ra ba món, chẳng hạn quả táo, quả trứng và cái bánh, rồi bí mật ghi cho mỗi món một giá tiền và một cân nặng. Người kia làm khách và chỉ được hỏi cả giỏ: "*Ba quả táo và hai cái bánh* giá bao nhiêu, nặng bao nhiêu?" Cửa hàng trả lời bằng hai con số.
-
-![Hình 5. Ba cái giỏ, không giỏ nào chỉ đựng đúng một món. Vậy mà vẫn đủ.](figs/5-baskets.svg)
-
-Bạn cần bao nhiêu giỏ thì mới tính trước được mọi hóa đơn? Hãy thử với ba giỏ này: một táo một trứng, một trứng một bánh, một táo một bánh. Rồi thử một táo một trứng, sau đó hai và hai, rồi ba và ba, và xem vì sao bạn không tiến thêm được chút nào. Khách thắng nếu nói được giá và cân nặng của ba táo, hai trứng và năm bánh trước khi cửa hàng tính xong.
-
-## Câu đố
-
-1. Một cánh cổng của mũi tên đưa $(1,0)$ đến $(3,1)$ và $(0,1)$ đến $(0,2)$. Trên tấm biển của nó viết gì? $(2,5)$ đi đến đâu?
-2. Với một cánh cổng khác, người giữ sảnh chỉ có hai dòng: $(1,0)$ đến $(1,2)$, và $(1,1)$ đến $(3,3)$. Thế có đủ không? Cánh cổng làm gì với $(0,1)$?
-3. Trong căn phòng tối, Oliver có thể chọn bộ chìa khác: các dây đèn $1$, $1+x$ và $1+x+x^2$. Ở phía bên kia cậu vẫn giữ $1$ và $x$. Giờ tấm biển của chính cánh cổng ấy trông thế nào?
-
-::: answers
-**1.** Các cột là những gì hai bước đi ra thành, nên tấm biển có hai hàng $3\ \ 0$ và $1\ \ 2$. Mũi tên $(2,5)$ đi đến $2\cdot(3,1)+5\cdot(0,2)=(6,12)$. **2.** Đủ, vì $(1,0)$ và $(1,1)$ cũng là một bộ chìa tốt. Bước lên trên bằng thanh thứ hai trừ thanh thứ nhất, nên nó đi đến $(3,3)-(1,2)=(2,1)$. **3.** Ba chìa cho $0$, $1$ và $1+2x$. Vậy tấm biển có hai hàng $0\ \ 1\ \ 1$ và $0\ \ 0\ \ 2$. Cánh cổng vẫn là một, mà tấm biển lại khác. Bạn nhớ điều này đến ngày mai nhé.
+::: {.answers}
+**Lời giải.** 1. Tìm lại được. $(1,1)$ và $(1,-1)$ cũng là một cơ sở. Nửa tổng của chúng là $(1,0)$, nên $(1,0)$ ra thành một nửa của $(2,4)$, tức là $(1,2)$. Nửa hiệu của chúng là $(0,1)$, nên $(0,1)$ ra thành một nửa của $(6,2)$, tức là $(3,1)$. 2. Làm được, vì chọn hai chỗ nào cũng được. Ma trận có hai cột $(3,0)$ và $(3,0)$. Mũi tên $(1,-1)$ ra thành $(3,0)-(3,0)$, nên hạt nhân là đường thẳng chứa $(1,-1)$. 3. Nếu cổng đi từ một không gian về chính nó và hai bên dùng chung một cơ sở, thì cột thứ $j$ nói rằng mũi tên thứ $j$ đứng yên. Vậy mọi thứ đều đứng yên, và ma trận ấy gọi là **ma trận đơn vị**. Nếu hai bên dùng hai cơ sở khác nhau thì cổng vẫn có thể làm mọi thứ xê dịch. Lấy cổng nhân đôi mọi mũi tên, trước cổng dùng cơ sở $(1,0)$, $(0,1)$, sau cổng dùng $(2,0)$, $(0,2)$: ma trận của cổng vẫn y như thế.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Căn phòng tối chỉ có những dây đèn cong về một phía. Một làn sóng uốn hai lần thì cần chìa thứ tư, còn dây đèn muốn uốn sao cũng được thì cần vô số chìa. Khi ấy không tấm thẻ nào đủ rộng cho tấm biển, dù cánh cổng độ dốc vẫn giữ hai điều. Và người giữ sảnh còn may là ở đây cổng nào cũng giữ. Với một cánh cổng không giữ điều gì thì hai thanh chỉ cho ta biết về hai thanh, và với cánh cổng như thế thì quyển sách dày mới là đúng.
+**Cái nào làm trước?** Năm 1854, Arthur Cayley viết rằng ký hiệu $xy$ chỉ việc làm liền hai phép, phép $y$ trước, phép $x$ sau, và nói chung $xy$ khác $yx$. Đó đúng là thứ tự của chúng ta, cái làm trước đứng bên phải. Bốn năm sau, ông công bố một công trình trong đó ma trận được cộng và nhân như những đối tượng riêng. Bản thân cái tên thì có trước: bạn ông là James Joseph Sylvester đã dùng từ "ma trận" từ năm 1850.
 
-## Trên bến tàu
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Arthur Cayley", kho tư liệu lịch sử toán học MacTutor.*
 
-Họ về muộn. Người giữ sảnh có gửi cho họ một thứ mang theo. Trang đầu của quyển sách mỏng bây giờ có chỗ trống, và Alice đã viết vào đó một bài thơ, để nó đừng bao giờ dày lên nữa. Cô phải chép lại một bản cho giáo sư.
+**Một tuần suy nghĩ.** Mùa hè năm 1925, Werner Heisenberg đưa cho Max Born một bài báo có một quy tắc lạ để nhân những bảng số tả ánh sáng do nguyên tử phát ra. Đổi thứ tự thì kết quả cũng đổi. Born không sao dứt ra khỏi quy tắc ấy. Trong bài diễn từ Nobel, ông kể rằng sau một tuần suy nghĩ, ông chợt nhớ đến một lý thuyết đại số đã học ở thầy Rosanes tại Breslau. Quy tắc lạ kia là phép nhân ma trận, cũng chính là phép gộp hai cánh cổng của ông Edmund thành một.
 
-::: verse
-| Khách qua cổng có muôn ngàn,
-| chép chi cho chật cả gian sổ dày.
-| Vài chìa ghép được cả bầy,
-| chép vài chìa ấy, vào đây ngồi râm.
-:::
-
-"Ngồi râm," Oliver nói. "Từ hôm Chủ nhật đến giờ anh toàn ngồi râm."
-
-Bà Sorrel cầm danh sách thuyền đi dọc cầu tàu. Bà thấy cái cậu đang xoay xoay trong mấy ngón tay, bèn lấy nó khỏi tay cậu và giơ lên trời.
-
-"Cái này không phải ở lưới của tôi," bà nói. "Tốt quá mà. Kim ghim của thợ may đấy." Bà trả lại cho cậu. "Ở đâu mà nhặt được một cái như thế thì tôi chẳng ủ rũ đâu, cậu bé. Không ai lại đi ghim một thứ mà mình định vứt."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện xảy ra thế nào? · Bài học cũ chợt nhớ ra**
-
-Mùa hè năm 1925, Werner Heisenberg bị dị ứng phấn hoa, xin nghỉ, và để lại cho Max Born ở Göttingen một bài viết. Trong đó ông nhân những bảng số vuông theo một quy tắc đoán ra từ các ví dụ. Quy tắc ấy cứ ám ảnh Born. Một tuần sau, ông bỗng nhớ ra một lý thuyết đại số đã học ở thầy Rosanes hồi còn ở Breslau. Các bảng số ấy là ma trận, và các nhà toán học biết chúng từ lâu. Born kể rằng ông xúc động như người thủy thủ sau chuyến đi dài nhìn thấy đất liền từ xa. Trong lý thuyết mới về nguyên tử, mỗi thứ đo được đều cho bằng một tấm biển như thế.
-
-*Nguồn: Max Born, "The Statistical Interpretation of Quantum Mechanics", diễn từ Nobel, ngày 11 tháng 12 năm 1954, nobelprize.org.*
-:::
-
-::: card
-**Hôm nay, ở chỗ làm · Một phát súng kể hết về căn phòng**
-
-Một căn phòng lớn gần như là một cánh cổng giữ hai điều: hai âm thanh cùng lúc vọng lại thành hai tiếng vọng cộng vào nhau, và tiếng to hơn thì vọng to hơn. Vậy chỉ cần biết căn phòng biến một tiếng nổ ngắn thành cái gì. Kỹ sư âm học Trevor Cox đã làm thế trong một bể chứa dầu bỏ không ở Inchindown, Scotland, từng chứa 5,6 triệu gallon. Tiếng nổ là từ khẩu súng lệnh. Với các nốt trầm quanh 125 héc, phải 112 giây âm thanh mới tắt. Ai có bản ghi âm ấy thì tính ra được một bài hát bất kỳ sẽ vang lên trong đó thế nào.
-
-*Nguồn: Trevor Cox, The Sound Blog, các bài ngày 20 và 31 tháng 1 năm 2014 về bể dầu ở Inchindown.*
-:::
-
-::: links
-**Truyện sau:** 6.5, *Một cánh cổng, hai lời tả*. Ở đó một người thợ dệt và một cô thợ may đã mười chín năm không đồng ý với nhau về bốn con số.
-
-**Quay lại:** 6.3, *Quyển sổ kế toán của những cánh cổng*. Cánh cổng độ dốc nhận ba con số và cho ra hai. Vậy nó quên cái gì?
-
-**Bưu thiếp từ ga S17** (Hàm số và đồ thị): *"Oliver thân mến, ở nhà chúng tôi mỗi đường cong có một tầng riêng, và thang máy dừng ở tất cả các tầng. Bấm 'cao hơn' thì nó đi lên. Còn nếu bấm 'dốc hơn' thì cháu giữ chặt mũ nhé. Edmund & Sons, chi nhánh Nhà Thang Máy."*
-
-**Trong Math3 Handbook:** A1, mục 6.4, định lý `thm:matrix-of-map`, định nghĩa `def:matrix-of-map`, mệnh đề `prop:matrix-coordinates` và định lý `thm:composition-matrix`.
-:::
+*Nguồn: M. Born, "Cách giải thích thống kê của cơ học lượng tử", diễn từ Nobel, 11 tháng 12 năm 1954, NobelPrize.org.*

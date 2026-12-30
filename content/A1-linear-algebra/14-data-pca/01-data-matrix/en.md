@@ -71,7 +71,7 @@ Alice chose two of the features, drew two axes, and made each flower into a poin
 
 When two flowers have nearly the same measurements, their points are close together. The two groups appeared at once, each in its own corner of the paper.
 
-But a flower has four measurements, so its true home is a space with four dimensions. Nobody can draw that space, not even Professor Abel, who had spoiled a good deal of paper in trying. Fortunately, you need not see a place in order to measure the distances in it. On paper, Pythagoras does it: the two differences are the short sides of a right-angled triangle, and the distance is the long side. A third measurement stands at a right angle to the whole sheet of paper, so Pythagoras can be called in again, and for a fourth measurement once more. Each time he adds one more square. So take the difference of each measurement, square it, add the squares, and take the square root. From flower 1 to flower 2:
+But a flower has four measurements, so its true home is a space with four dimensions. Nobody can draw that space, not even Professor Abel, who had spoiled a good deal of paper in trying. Fortunately, you need not see a place in order to measure the distances in it. On paper, Pythagoras does it: the two differences are the short sides of a right-angled triangle, and the distance is the long side. A third measurement stands at a right angle to the whole sheet of paper. So the distance that we have just found and the third difference are again the two short sides of a right-angled triangle, and Pythagoras can be called in once more. The fourth measurement goes the same way. Each time he adds one more square. So take the difference of each measurement, square it, add the squares, and take the square root. From flower 1 to flower 2:
 
 $$\sqrt{0.2^2+0.5^2+0^2+0^2}\approx0.54$$
 
@@ -79,9 +79,9 @@ Do this for every pair, and you have a table of all the distances between the fi
 
 ![Figure 5. The distances between the flowers, calculated from all four measurements. The lighter the cell, the more alike the two flowers are.](figs/05-en.svg)
 
-The light cells had gathered into two blocks: flowers 1 and 2, and flowers 3, 4 and 5. These were the two groups of Figure 2, and this time the numbers had found them. It helped, to be fair, that the flowers of a group stood in neighbouring rows. In another order the distances would be the same, but the light cells would lie scattered over the table. Margaret had asked her question in the language of flowers. Now it was translated into the language of numbers: which points are close to which?
+The light cells had gathered into two blocks: flowers 1 and 2, and flowers 3, 4 and 5. These were the two groups of Figure 2, and this time nobody had looked at a petal. It helped, to be fair, that the flowers of a group stood in neighbouring rows. In another order the distances would be the same, but the light cells would lie scattered over the table. Margaret had asked her question in the language of flowers. Now it was translated into the language of numbers: which points are close to which?
 
-But the margin has three species, and the table has only two blocks. Flower 5 is a virginica, and yet it is nearer to flower 3, a versicolor, than to flower 4 of its own family. A distance knows who is near. It does not know anybody's name, and with these five flowers it cannot tell the last two species apart.
+But the margin has three species, and the table has only two blocks. Flower 5 is a virginica, and yet it is nearer to flower 3, a versicolor, than to flower 4 of its own species. A distance knows who is near. It does not know anybody's name, and with these five flowers it cannot tell the last two species apart.
 
 ## The average flower does not exist
 
@@ -137,7 +137,7 @@ The small $i$ is the number of the flower, so this one line speaks for all five.
 
 ![Figure 7. The centred matrix. The colour shows whether each measurement is above or below the average, and by how much.](figs/07-en.svg)
 
-Now every number could speak for itself. The sepals of flower 3 announced that they were $0.56$ centimetres longer than average. In the petal length column, the first two flowers were as blue as a late evening and the other three glowed orange, so there were the two groups again. Each column added up to $0$, because the plank was still level.
+Now every number said on which side of the average it was. The sepals of flower 3 announced that they were $0.56$ centimetres longer than average. In the petal length column, the first two flowers were as blue as a late evening and the other three glowed orange, so there were the two groups again. Each column added up to $0$, because the plank was still level.
 
 But Oliver was uneasy. Not one number was the same as before. Suppose the flowers that used to be alike had become strangers?
 

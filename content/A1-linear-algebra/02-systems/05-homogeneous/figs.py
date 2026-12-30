@@ -1,79 +1,218 @@
-"""The pictures of A1 2.5: the empty shelf at night, the exchange that is one coin short, and the two wrong exchanges that make a right one."""
-from kit import BLUE, GOLD, GREEN, INK, PAPER, RED, WOOD, arrow, cat, line, person, save, text
+"""The eight pictures of A1 2.5, drawn from the loads of the floating beam."""
+from kit import person
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import BEAM, BURN, FIRST, SECOND, STILL, stairs, times, walk
 
-PERCY = ('dealer', dict(coat='#6b7280', hair='#4b5563', h=146))
+PIVOT, GREEN, PURPLE = (BLUE, .45), '#6f9a52', '#9670b5'
+ATOMS = {'C': ('#4a4f57', 15), 'H': ('#ffffff', 10), 'O': ('#c0503c', 14)}
+TEXT = {
+    'en': dict(
+        weight='weight: +1', balloon='balloon: −1', tips='tips and sinks', sinks='level, sinks', still='stays still', free='free', pivot='pivot',
+        left='left hook', right='right hook', back='middle, back', start='start = end', tip='for tipping', sink='for sinking', alice='Alice', oliver='Oliver', minus='minus', gone='no hat',
+        x='price of an apple cake', y='price of a pear cake', zero='box for 0 coins', ten='box for 10 coins', shift='(5, 5)', slide='(1, −1)',
+        gas='methane', air='pairs of oxygen', smoke='carbon dioxide', water='waters', count=['C', 'H', 'O'],
+        road=[('Ax = 0', 'x = 0 is a solution'), ('r < n', 'there are others'), ('n − r of them', 'special solutions'),
+              ('Sums, multiples', 'give all of them'), ('One solution p', 'of Ax = b'), ('x = p + h', 'all solutions')],
+        titles=['A long beam under a balloon with three hooks, between the professor and Oliver, above the lettuces',
+                'Three beams: one weight tips it, two weights sink it, two weights and two balloons leave it still',
+                'Elimination turns the rows 1 −1 0 and 1 1 1 into 1 −1 0 and 0 2 1; the third column has no pivot',
+                'A closed walk of four arrows in the plane: up right, up left, and two steps down',
+                'The load of Alice minus the load of Oliver: the hat is gone, and two weights at each end and four balloons remain',
+                'Two parallel lines: x + y = 0 through nought and x + y = 10, moved by the arrow (5, 5)',
+                'Molecules before and after the flame: 1 carbon, 4 hydrogen and 4 oxygen atoms on each side',
+                'Six boxes from Ax = 0 to x = p + h']),
+    'vi': dict(
+        weight='quả cân: +1', balloon='bóng bay: −1', tips='nghiêng và chìm', sinks='nằm ngang, chìm', still='đứng yên', free='tự do', pivot='phần tử trụ',
+        left='móc trái', right='móc phải', back='móc giữa, lùi', start='chỗ đi cũng là chỗ về', tip='độ nghiêng', sink='độ chìm', alice='Alice', oliver='Oliver', minus='trừ', gone='không còn mũ',
+        x='giá bánh táo', y='giá bánh lê', zero='hộp giá 0 đồng', ten='hộp giá 10 đồng', shift='(5; 5)', slide='(1; −1)',
+        gas='methane', air='cặp oxygen', smoke='carbon dioxide', water='phân tử nước', count=['C', 'H', 'O'],
+        road=[('Ax = 0', 'x = 0 là nghiệm'), ('r < n', 'còn nghiệm khác'), ('Có n − r', 'nghiệm đặc biệt'),
+              ('Tổng và bội', 'cho mọi nghiệm'), ('Một nghiệm p', 'của Ax = b'), ('x = p + h', 'mọi nghiệm')],
+        titles=['Chiếc đòn dài dưới quả bóng, có ba cái móc, giữa giáo sư và Oliver, phía trên luống xà lách',
+                'Ba chiếc đòn: một quả cân làm nghiêng, hai quả cân làm chìm, hai quả cân với hai quả bóng thì đứng yên',
+                'Phép khử biến các hàng 1 −1 0 và 1 1 1 thành 1 −1 0 và 0 2 1; cột thứ ba không có phần tử trụ',
+                'Một vòng khép kín gồm bốn mũi tên: lên phải, lên trái, rồi hai bước xuống',
+                'Cách treo của Alice trừ cách treo của Oliver: cái mũ biến mất, còn hai quả cân mỗi đầu và bốn quả bóng',
+                'Hai đường thẳng song song: x + y = 0 qua gốc và x + y = 10, dời theo mũi tên (5; 5)',
+                'Các phân tử trước và sau ngọn lửa: mỗi bên 1 carbon, 4 hydrogen và 4 oxygen',
+                'Sáu ô từ Ax = 0 đến x = p + h']),
+}
 
 
-def candle(x, y, s=1.0):
-    """A candle; for all four sorts (x, y) is the middle of the base."""
-    return f'<g transform="translate({x} {y}) scale({s})"><rect x="-6" y="-34" width="12" height="34" rx="2" fill="#fdf3d0" stroke="{INK}" stroke-width="1.4"/><path d="M0 -34 V-40" stroke="{INK}" stroke-width="2"/><path d="M0 -52 C6 -45 5 -39 0 -39 C-5 -39 -6 -45 0 -52 Z" fill="{GOLD}"/></g>'
+def balloon(s, x, y, r=11, colour=ORANGE, foot=None):
+    """A balloon with its centre at (x, y) and its string down to foot."""
+    s.line(x, y + r, *(foot or (x, y + r + 20)), GREY, 1.2)
+    s.ring(x, y, r, r * 1.15, INK, 1.2, '')
+    s.add(f'<ellipse cx="{x}" cy="{y}" rx="{r}" ry="{r * 1.15}" fill="{colour}" fill-opacity=".75" stroke="{INK}" stroke-width="1.2"/>')
 
 
-def jam(x, y, s=1.0):
-    return f'<g transform="translate({x} {y}) scale({s})"><path d="M-13 -26 H13 C16 -22 16 -4 13 0 H-13 C-16 -4 -16 -22 -13 -26 Z" fill="#a8324a" stroke="{INK}" stroke-width="1.4"/><rect x="-14" y="-34" width="28" height="9" rx="2" fill="#f2e6e8" stroke="{INK}" stroke-width="1.4"/><rect x="-8" y="-19" width="16" height="11" fill="#fffdf4"/></g>'
+def weight(s, x, y):
+    """A small iron weight whose ring is at (x, y)."""
+    s.ring(x, y + 4, 4, 4, INK, 1.8, '')
+    s.path(f'M{x - 7} {y + 8}h14l4 18h-22z', '#5d6570', INK, 1.2)
 
 
-def honey(x, y, s=1.0):
-    return f'<g transform="translate({x} {y}) scale({s})"><path d="M-14 -36 C-21 -28 -21 -6 -13 0 H13 C21 -6 21 -28 14 -36 Z" fill="#e0a02c" stroke="{INK}" stroke-width="1.4"/><rect x="-15" y="-45" width="30" height="10" rx="2" fill="#8a5a34" stroke="{INK}" stroke-width="1.4"/><path d="M-6 -24 L0 -28 L6 -24 V-16 L0 -12 L-6 -16 Z" fill="#f6d98a" stroke="{INK}"/></g>'
+def hat(s, x, y):
+    s.line(x, y - 12, x, y, INK, 1.2)
+    s.path(f'M{x - 15} {y + 22}v-22h30v22z', '#3b3f46', INK, 1.2)
+    s.rect(x - 24, y + 21, 48, 5, '#3b3f46', INK, 1.2, r=2)
 
 
-def nuts(x, y, s=1.0):
-    return f'<g transform="translate({x} {y}) scale({s})"><path d="M-14 0 L-12 -30 L-7 -26 L-2 -31 L4 -26 L9 -31 L13 -28 L15 0 Z" fill="#d8c39a" stroke="{INK}" stroke-width="1.4"/><ellipse cx="0" cy="-12" rx="7" ry="6" fill="#9a6434" stroke="{INK}" stroke-width="1.2"/></g>'
+def beam(s, cx, cy, load, half=80, slope=0, hatted=False):
+    """The floating beam. A positive number is weights below a hook, a negative one is balloons above it."""
+    s.line(cx - half, cy + slope, cx + half, cy - slope, '#9a6b3c', 7)
+    balloon(s, cx, cy - 66, 22, PALE, (cx, cy))
+    for x, y, count in ((cx - half + 6, cy + slope, load[0]), (cx + half - 6, cy - slope, load[1]), (cx, cy, load[2])):
+        for k in range(abs(count)):
+            off = k - (abs(count) - 1) / 2
+            if count > 0:
+                s.line(x, y, x + off * 25, y + 14, INK, 1.2)
+                weight(s, x + off * 25, y + 14)
+            elif x == cx:
+                side = -1 if k % 2 else 1
+                balloon(s, cx + side * (36 + 0 * k), cy - 34 - 27 * (k // 2), 10, ORANGE, (cx, cy))
+            else:
+                balloon(s, x + off * 25, y - 38, 10, ORANGE, (x, y))
+    if hatted:
+        hat(s, cx - half + 6, cy + slope + 14)
 
 
-def basket(x, y, things=(), s=1.0):
-    """A basket with straw; things stand in it from left to right."""
-    g = f'<g transform="translate({x} {y}) scale({s})"><path d="M-36 -34 C-30 -96 30 -96 36 -34" fill="none" stroke="#7a5230" stroke-width="4"/>'
-    g += ''.join(f(-27+i*54/max(1, len(things)-1), -28, .8) for i, f in enumerate(things))
-    g += '<path d="M-37 -30 L-30 -40 L-24 -31 L-16 -42 L-9 -31 L-2 -40 L6 -31 L13 -42 L20 -31 L28 -40 L37 -30 Z" fill="#e2c566"/>' if not things else ''
-    return g+f'<path d="M-40 -32 H40 L32 0 H-32 Z" fill="#b98a55" stroke="{INK}" stroke-width="1.5"/>{line(-37, -21, 37, -21, "#8a5f34", 2)}{line(-34, -10, 34, -10, "#8a5f34", 2)}<rect x="-13" y="-25" width="26" height="17" fill="#fffdf4" stroke="{INK}"/><circle cx="8" cy="-8" r="4" fill="{RED}"/></g>'
+def garden(t, num):
+    s = Sheet(700, 300)
+    s.add(person('abel', 80, 262), person('oliver', 625, 262, look=-1))
+    s.line(20, 262, 680, 262, GREY, 1.5)
+    for x in range(180, 551, 46):
+        for turn in (-1, 0, 1):
+            s.add(f'<ellipse cx="{x + turn * 9}" cy="{252 - (turn == 0) * 5}" rx="10" ry="13" fill="{GREEN}" fill-opacity=".7" stroke="{INK}" stroke-width="1"/>')
+    s.line(190, 150, 510, 150, '#9a6b3c', 9)
+    balloon(s, 350, 62, 34, PALE, (350, 150))
+    for x, word in ((200, 'x'), (350, 'z'), (500, 'y')):
+        s.path(f'M{x} 154v12a7 7 0 1 0 7 7', stroke=INK, width=2.5)
+        s.text(x, 212, word, size=20, italic=True, bold=True)
+    weight(s, 420, 34)
+    s.text(444, 56, t['weight'], at='start', size=15)
+    balloon(s, 420, 88, 11, ORANGE, (420, 116))
+    s.text(444, 94, t['balloon'], at='start', size=15)
+    return s
 
 
-def sign(x, y, i, s=1.0):
-    """The three lines of the label: number, weight, price."""
-    if i == 0: g = ''.join(f'<rect x="{dx}" y="{dy}" width="9" height="9" fill="#cdb48a" stroke="{INK}"/>' for dx, dy in ((-11, -9), (1, -9), (-5, -20)))
-    elif i == 1: g = f'<path d="M-11 0 L-9 -17 H9 L11 0 Z" fill="#59606c" stroke="{INK}"/><circle cy="-21" r="4" fill="none" stroke="#59606c" stroke-width="3"/>'
-    else: g = f'<circle cy="-11" r="11" fill="{GOLD}" stroke="{INK}" stroke-width="1.5"/><circle cy="-11" r="6.5" fill="none" stroke="{INK}"/>'
-    return f'<g transform="translate({x} {y}) scale({s})">{g}</g>'
+def trials(t, num):
+    s = Sheet(700, 270)
+    for cx, load, word in ((118, (1, 0, 0), t['tips']), (350, (1, 1, 0), t['sinks']), (582, STILL, t['still'])):
+        tip, sink = times(BEAM, load)
+        beam(s, cx, 120, load, slope=18 * tip)
+        if sink:
+            s.arrow(cx, 134, cx, 134 + 26 * sink ** .5, ORANGE, 3)
+        s.text(cx, 222, f"({'; '.join(num(v) for v in load)})" if ';' in t['shift'] else f"({', '.join(num(v) for v in load)})", size=17)
+        s.text(cx, 248, word, bold=True)
+    return s
 
 
-# ---- 1: the shop at night
-b = ['<rect width="760" height="400" fill="#5a4f42"/>', *(line(0, y, 760, y, '#50463a', 2) for y in range(70, 320, 50)), '<rect y="316" width="760" height="84" fill="#76603f"/>', *(line(0, y, 760, y, '#685436', 1.5) for y in (344, 372))]
-b += ['<path d="M330 70 L170 400 H640 L430 70 Z" fill="#f6dfa0" opacity=".34"/>', line(380, 0, 380, 34, INK, 3), f'<path d="M340 72 L364 34 H396 L420 72 Z" fill="{RED}" stroke="{INK}" stroke-width="1.5"/><ellipse cx="380" cy="72" rx="40" ry="8" fill="#fff4c4" stroke="{INK}"/>']
-b += [f'<path d="M20 112 L46 84 H290 L264 112 Z" fill="#8f7d66" stroke="{INK}"/><path d="M20 112 L32 99 H276 L264 112 Z" fill="#d9a864"/><rect x="20" y="112" width="244" height="12" fill="#8a5a34" stroke="{INK}"/>', line(44, 124, 44, 146, '#6b4526', 7), line(240, 124, 240, 146, '#6b4526', 7)]
-b += [f'<ellipse cx="{x}" cy="106" rx="8" ry="3.4" fill="#b9853f"/>' for x in range(46, 262, 18)]+[f'<circle cx="{x}" cy="{y}" r="1.6" fill="#c9bba4"/>' for x, y in ((66, 92), (92, 88), (118, 94), (150, 89), (176, 93), (204, 88), (232, 92), (262, 90))]
-b += [f'<rect x="556" y="262" width="204" height="14" fill="#8a5a34" stroke="{INK}"/><rect x="568" y="276" width="192" height="80" fill="{WOOD}" stroke="{INK}"/>', *(line(x, 276, x, 356, '#8a5a34', 2) for x in (616, 664, 712)), cat(706, 262, .8, INK, -1)]
-b += [f'<rect x="592" y="250" width="34" height="13" fill="#fffdf4" stroke="{INK}"/>', candle(656, 262, .7)]
-b += ['<circle cx="98" cy="216" r="40" fill="#f6dfa0" opacity=".45"/>', person('edmund', 58, 352, 1.02, 1, 62), f'<path d="M88 226 L92 206 H104 L108 226 Z" fill="#fff4c4" stroke="{INK}" stroke-width="1.4"/><path d="M92 206 C92 194 104 194 104 206" fill="none" stroke="{INK}" stroke-width="2"/>', person('abel', 536, 352, 1, -1, -20), person('alice', 330, 352, 1.02, -1, 20), person('oliver', 392, 352, 1.05, -1, -40)]
-b += [f'<rect x="438" y="322" width="62" height="34" fill="#a57c4e" stroke="{INK}"/>', person(PERCY, 468, 356, .98, -1, 6), nuts(424, 254, .85)]
-full = (candle, jam, jam, jam, honey)
-b += [basket(150+i*60, 354, full, .72) for i in range(2)]
-b += [basket(58+i*82, 394, full, .92) for i in range(3)]+[basket(328+i*82, 394, (), .92) for i in range(5)]
-save('1-shelf.svg', 760, 400, b, 'A dark shop with a hanging lamp; on the wall an empty shelf with a clean stripe in front and dust behind; Edmund points at it, Alice and Oliver look, Percy eats nuts from a bag; on the floor five full baskets and five with only straw; the cat sleeps on the counter')
+def staircase(t, num):
+    s = Sheet(700, 180)
+    done, places = stairs(BEAM)
+    for x0, rows, fill in ((90, BEAM, {}), (370, done, {(i, j): PIVOT for i, j in enumerate(places)})):
+        if fill:
+            s.rect(x0 + 2 * 54 - 3, 24, 56, 92, PURPLE, PURPLE, 2, r=6, opacity=.12)
+        for i, row in enumerate(rows):
+            for j, v in enumerate(row):
+                s.cell(x0 + j * 54, 30 + i * 42, 50, 38, num(int(v)), *fill.get((i, j), (SAND, 1)))
+        for side, turn in ((x0 - 8, 6), (x0 + 3 * 54 + 4, -6)):
+            s.path(f'M{side + turn} 22H{side}V118H{side + turn}', stroke=INK, width=2)
+    s.arrow(280, 70, 340, 70, INK, 2.5)
+    for j, letter in enumerate('xyz'):
+        s.text(115 + j * 54, 146, letter, italic=True)
+        s.text(395 + j * 54, 146, letter, italic=True)
+    s.text(395 + 108, 168, t['free'], bold=True, size=15)
+    s.rect(566, 40, 18, 18, PIVOT[0], opacity=PIVOT[1], r=3)
+    s.text(592, 55, t['pivot'], at='start', size=14)
+    return s
 
-# ---- 2: three jars out, three things in, one coin short
-b = [f'<rect width="640" height="300" fill="{PAPER}"/>', '<rect x="20" y="20" width="250" height="100" rx="12" fill="#f3e0dc"/><rect x="370" y="20" width="250" height="100" rx="12" fill="#e3edda"/>']
-b += [jam(75+i*70, 100, 1.5) for i in range(3)]+[candle(435, 100, 1.4), candle(490, 100, 1.4), honey(560, 100, 1.35), arrow(286, 70, 354, 70, INK, 4, 14)]
-for i, (p, q) in enumerate(((3, 3), (6, 6), (9, 8))):
-    y = 170+i*48; ok = p == q
-    b += [f'<rect x="20" y="{y-32}" width="600" height="42" fill="{"#fffdf4" if ok else "#f8d9cc"}" stroke="{INK if ok else RED}" stroke-width="{1 if ok else 3}"/>', sign(60, y, i, 1.05), text(145, y-2, p, 26), text(320, y-2, '=' if ok else '≠', 28, GREEN if ok else RED), text(495, y-2, q, 26)]
-save('2-short.svg', 640, 300, b, 'Three jars of jam on the left, two candles and a jar of honey on the right, an arrow between them; below three lines compare number, weight and price: three equals three, six equals six, nine is not eight')
 
-# ---- 3: two wrong exchanges and their sum
-b = [f'<rect width="740" height="340" fill="{PAPER}"/>', *(sign(x, 38, i, 1.05) for i, x in enumerate((532, 602, 672)))]
-rows = ((((jam,)*3, (candle, candle, honey)), ('0', '0', '−1')), (((candle,), (nuts,)), ('0', '0', '+1')), (((jam,)*3, (candle, honey, nuts)), ('0', '0', '0')))
-for r, ((out, into), nums) in enumerate(rows):
-    y = 62+r*92; last = r == 2
-    b.append(f'<rect x="20" y="{y}" width="700" height="78" rx="10" fill="{"#e3edda" if last else "#fffdf4"}" stroke="{GREEN if last else INK}" stroke-width="{3 if last else 1}"/>')
-    b += [f(80+i*52+(52 if len(out) == 1 else 0), y+66, 1.05) for i, f in enumerate(out)]+[arrow(232, y+40, 284, y+40, INK, 3.5, 12)]+[f(328+i*52+(52 if len(into) == 1 else 0), y+66, 1.05) for i, f in enumerate(into)]
-    b += [text((532, 602, 672)[i], y+49, v, 27, GREEN if v == '0' else RED) for i, v in enumerate(nums)]
-save('3-both.svg', 740, 340, b, 'Three rows. First: three jars of jam for two candles and a honey, with the differences nought, nought, minus one. Second: a candle for a bag of nuts, with nought, nought, plus one. Third, in green: three jars of jam for a candle, a honey and a bag of nuts, with nought three times')
+def closed(t, num):
+    s = Sheet(700, 380)
+    p = s.plane(290, 320, 115, (-1, 2), (0, 2), names=(t['tip'], t['sink']))
+    spots = walk(BEAM, STILL)
+    for k, colour in enumerate((BLUE, GREEN, ORANGE, ORANGE)):
+        s.arrow(*p(*spots[k]), *p(*spots[k + 1]), colour, 4, head=14)
+    s.dot(*p(0, 0), INK, 7)
+    s.text(p(0, 0)[0] - 14, p(0, 0)[1] - 12, t['start'], at='end', bold=True, size=15)
+    s.text(p(.68, 0)[0], p(0, .5)[1], t['left'], colour=BLUE, at='start', bold=True)
+    s.text(p(.62, 0)[0], p(0, 1.5)[1], t['right'], colour=GREEN, at='start', bold=True)
+    s.text(p(-.08, 0)[0], p(0, 1.45)[1], t['back'], colour=ORANGE, at='end', bold=True)
+    s.text(p(-.08, 0)[0], p(0, .5)[1], t['back'], colour=ORANGE, at='end', bold=True)
+    return s
 
-# ---- the play, standing still
-b = [f'<rect width="420" height="300" fill="{PAPER}"/>', '<path d="M40 182 C52 10 180 10 192 182" fill="none" stroke="#7a5230" stroke-width="7"/>']
-b += [f(62+i*36, 174, 1) for i, f in enumerate((candle, candle, candle, candle))]+[f(50+i*33, 196, 1) for i, f in enumerate((jam, jam, jam, honey, honey))]
-b += [f'<path d="M28 184 H204 L188 250 H44 Z" fill="#b98a55" stroke="{INK}" stroke-width="1.5"/>', line(34, 206, 198, 206, '#8a5f34', 3), line(39, 228, 193, 228, '#8a5f34', 3)]
-b += [f'<rect x="246" y="52" width="156" height="176" fill="#fffdf4" stroke="{INK}" stroke-width="1.5"/>', *(sign(274, 102+i*52, i) for i in range(3))]
-b += [text(336, 100+i*52, v, 24) for i, v in enumerate((9, 18, 25))]+[text(380, 100+i*52, v, 24, c) for i, (v, c) in enumerate((('=', GREEN), ('=', GREEN), ('≠', RED)))]
-b += [f'<circle cx="{x}" cy="272" r="15" fill="#fffdf4" stroke="{BLUE}" stroke-width="2.5"/>'+text(x, 280, v, 24, BLUE) for x, v in ((70, '−'), (120, '+'), (300, '−'), (350, '+'))]
-save('play-still.svg', 420, 300, b, 'A basket with four candles, three jars of jam and two jars of honey, beside it a label with three lines: number nine and weight eighteen agree, the price twenty-five does not')
+
+def difference(t, num):
+    s = Sheet(700, 270)
+    rest = tuple(b - a for a, b in zip(FIRST, SECOND, strict=True))
+    for cx, load, hatted, word in ((112, SECOND, True, t['alice']), (350, FIRST, True, t['oliver']), (588, rest, False, t['gone'])):
+        beam(s, cx, 130, load, half=76, hatted=hatted)
+        s.text(cx, 238, word, bold=True)
+    s.text(231, 136, '−', size=34, bold=True)
+    s.text(469, 136, '=', size=34, bold=True)
+    return s
+
+
+def shifted(t, num):
+    s = Sheet(700, 480)
+    p = s.plane(240, 322, 23, (-6, 12), (-6, 12), names=(t['x'], t['y']), step=2)
+    s.line(*p(-6, 6), *p(6, -6), GREEN, 3)
+    s.line(*p(-2, 12), *p(12, -2), BLUE, 3)
+    for x in (-4, 0, 4):
+        s.arrow(*p(x, -x), *p(x + 5, 5 - x), ORANGE, 3 if x == 0 else 1.5, '' if x == 0 else '5 5')
+    s.arrow(*p(0, 0), *p(1, -1), INK, 3, head=9)
+    s.dot(*p(0, 0), INK, 5)
+    s.dot(*p(5, 5), BLUE, 6)
+    s.text(p(5, 0)[0] + 12, p(0, 5)[1] - 6, t['shift'], at='start', bold=True)
+    s.text(p(2.4, 0)[0], p(0, -1.9)[1], t['slide'], at='start', size=15)
+    s.text(p(6, 0)[0] + 10, p(0, -5.6)[1], t['zero'], colour='#4c7434', at='start', bold=True)
+    s.text(p(9, 0)[0] + 14, p(0, 1.6)[1], t['ten'], colour=BLUE, at='start', bold=True)
+    return s
+
+
+def flame(t, num):
+    s = Sheet(700, 290)
+
+    def atom(x, y, kind):
+        colour, r = ATOMS[kind]
+        s.add(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{colour}" stroke="{INK}" stroke-width="1.5"/>')
+        s.text(x, y + 5, kind, colour=INK if kind == 'H' else '#fff', size=14 if kind != 'H' else 12, bold=True)
+
+    def molecule(x, y, kind):
+        shapes = {'gas': [(-19, -15, 'H'), (19, -15, 'H'), (-19, 15, 'H'), (19, 15, 'H'), (0, 0, 'C')], 'air': [(-12, 0, 'O'), (12, 0, 'O')],
+                  'smoke': [(-25, 0, 'O'), (25, 0, 'O'), (0, 0, 'C')], 'water': [(-16, 12, 'H'), (16, 12, 'H'), (0, 0, 'O')]}
+        for dx, dy, what in shapes[kind]:
+            atom(x + dx, y + dy, what)
+
+    a, b, c, d = BURN
+    for x, count, kind in ((90, a, 'gas'), (240, b, 'air'), (460, c, 'smoke'), (610, d, 'water')):
+        for k in range(count):
+            molecule(x, 80 + (k - (count - 1) / 2) * 60, kind)
+        s.text(x, 160, f'{count} {t[kind]}', bold=True, size=15)
+    s.text(165, 87, '+', size=26, bold=True)
+    s.text(537, 87, '+', size=26, bold=True)
+    s.arrow(310, 80, 385, 80, ORANGE, 4, head=14)
+    for x, counts in ((165, (a, 4 * a, 2 * b)), (535, (c, 2 * d, 2 * c + d))):
+        for k, (kind, count) in enumerate(zip('CHO', counts, strict=True)):
+            s.cell(x - 105 + 72 * k, 200, 66, 40, f'{kind}: {count}', SAND, 1)
+    s.text(350, 228, '=', size=30, bold=True)
+    return s
+
+
+def way(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road'])
+    return s
+
+
+PICTURES = [garden, trials, staircase, closed, difference, shifted, flame, way]
+
+
+def draw(lang, t, num):
+    for n, picture in enumerate(PICTURES, 1):
+        picture(t, num).save(f'{n:02d}', lang, t['titles'][n - 1])
+
+
+both(draw, TEXT)
