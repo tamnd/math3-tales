@@ -19,23 +19,23 @@ Is there a mistake in the book, or a gate that makes something out of nothing?
 
 ## How to count directions
 
-A line has one direction. With one arrow, stretched and turned round, you reach every place on it. A plane needs two arrows that do not lie on one line, and a room needs three. A set of arrows from which you can build every arrow of a space, and in which no arrow could be built from the others, is a **basis** of that space. All bases of one space have the same number of arrows, and this number is the **dimension**, $\dim$. When Edmund said that three directions went in, he meant $\dim=3$.
+A line has one direction. With one arrow, stretched and turned round, you reach every place on it. A plane needs two arrows that do not lie on one line, and a room needs three. A set of arrows from which you can build every arrow of a space, and in which no arrow could be built from the others, is a **basis** of that space. All bases of one space have the same number of arrows, as tale 5.4 showed, and this number is the **dimension**, $\dim$. When Edmund said that three directions went in, he meant $\dim=3$.
 
 Alice went to the window with a pencil. The arrow $(1,0)$ came out as $(1,2)$. The arrow $(0,1)$ came out as $(1,2)$ too. $(2,0)$ came out as $(2,4)$, and $(3,1)$ as $(4,8)$. She pushed for half an hour, and then she drew what she had seen.
 
 ![Figure 1. What the gate at the window gives out. The hall behind it is a plane, but all arrows land on one line.](figs/01-en.svg)
 
-The second number was always twice the first one. Behind the gate there was a whole plane, and the gate used one line of it. Edmund had measured the hall, and he should have measured what came into it. The mistake was in the book.
+The second number was always twice the first one. Behind the gate there was a whole plane, and the gate used one line of it. In the last column Edmund had written the size of the hall, $2$, instead of the size of that line, $1$. So the mistake was in the book.
 
 We need two words so that this does not happen again. The dimension of the image is the **rank** of the gate. The dimension of the kernel is its **nullity**. For the gate at the window the rank is $1$. The nullity is $1$ as well, since exactly the arrows $(t,-t)$ vanish. Then the line reads $2=1+1$, and it balances. For each linear gate that takes in a finite number of directions the same is true:
 
 $$\dim V=\text{nullity}+\text{rank}$$
 
-This is the **rank-nullity theorem**. All that goes in either vanishes or comes out, if you count directions and if you look at the image and not at the size of the hall. Edmund ate two plates of soup.
+This is the **rank-nullity theorem**. The number of directions that vanish and the number of directions that come out add up to the number that went in. The size of the hall does not occur in it. Edmund had his supper.
 
 ## Why the book always balances
 
-Oliver wanted to see it with a gate that has something to hide. The next one packed the first two numbers into one:
+Oliver wanted to see it with a gate that is harder to read. The next one packed the first two numbers into one:
 
 $$Q(x,y,z)=(x+y,\ z)$$
 
@@ -53,11 +53,13 @@ A plane has no room for three. The trouble is that the direction which vanishes,
 
 ![Figure 2. A basis chosen for the gate. The first arrow vanishes, and the other two become a basis of the image.](figs/02-en.svg)
 
-Now the count can be read off. Three arrows went in, one vanished, and two came out in two different directions. This works for every gate. Take a basis of the kernel, say of $k$ arrows, and add $r$ more until you have a basis of the start space. The first $k$ come out as zero. We must see that the other $r$ come out as a basis of the image, and there are two things to check.
+Now the count can be read off. Three arrows went in, one vanished, and two came out in two different directions. This works for every gate. Take a basis of the kernel, say of $k$ arrows, and add $r$ more until you have a basis of the start space. (Tale 5.3 made a basis in this way: as long as there is a place that you cannot reach, add an arrow that goes there.) The first $k$ come out as zero. We must see that the other $r$ come out as a basis of the image, and there are two things to check.
 
-They are enough. Everything that goes in is a mixture of all the arrows. The kernel part of the mixture vanishes, so what comes out is a mixture of the $r$ others. In our gate, $(2,3,7)$ is $-3(1,-1,0)+5(1,0,0)+7(0,0,1)$, and it comes out as $5(1,0)+7(0,1)=(5,7)$.
+First, the $r$ results are enough. Everything that goes in is a mixture of all the arrows. The kernel part of the mixture vanishes, so what comes out is a mixture of the $r$ others. In our gate, $(2,3,7)$ is $-3(1,-1,0)+5(1,0,0)+7(0,0,1)$, and it comes out as $5(1,0)+7(0,1)=(5,7)$.
 
-None is superfluous. Suppose that some mixture of the $r$ results were zero without all its numbers being zero. Then the same mixture before the gate would vanish, so it would lie in the kernel. But then it could be built from the first $k$ arrows, and in a basis no arrow can be built from the others.
+Second, none of them is superfluous. This is the harder half, so we try it with $Q$, and in a way that works for every gate. Suppose that some mixture of the two results were zero, $a\,Q(1,0,0)+b\,Q(0,0,1)=(0,0)$, and that $a$ and $b$ were not both $0$. Mix the two arrows in the same way before the gate, and you get $a(1,0,0)+b(0,0,1)=(a,0,b)$. By the two rules this arrow comes out as zero. So it lies in the kernel, where every arrow is some $c(1,-1,0)=(c,-c,0)$. Compare the second numbers: $c$ is $0$. Then $a$ and $b$ are $0$ too, and we had supposed that they are not.
+
+With more arrows the steps are the same. If a mixture of the $r$ results is zero, then the same mixture of the $r$ arrows lies in the kernel. So it can also be built from the first $k$ arrows. If its numbers were not all $0$, one arrow of the basis could then be built from the others, and in a basis this cannot happen.
 
 So $k$ directions vanish, $r$ come out, and $k+r$ is the dimension of what went in.
 
@@ -73,9 +75,9 @@ Best of all is a gate whose two sides have the same size $n$. If nothing vanishe
 
 ## A curve through three points
 
-Here is something the book can do for you. Is there always a curve $y=a+bx+cx^2$ through three given points, for example over the places $0$, $1$ and $2$? The gate takes the curve $p$ and gives out the three heights $(p(0),p(1),p(2))$. Curves of this kind are given by three numbers, so three directions go in, and three heights are on the far side. The sizes agree.
+Here is something the book can do for you. Is there always a curve $y=a+bx+cx^2$ through three given points, for example over the places $0$, $1$ and $2$? The gate takes the curve $p$ and gives out the three heights $(p(0),p(1),p(2))$. It is linear, because the heights of a sum of two curves are the sums of their heights. Curves of this kind are given by three numbers, so three directions go in, and three heights are on the far side. The sizes agree.
 
-What vanishes? A curve that is zero at three places. But such a curve, if it is not the flat line $y=0$, meets the line $y=0$ at two places at most. So nothing vanishes but zero itself. The nullity is $0$ and the rank is $3$, and every set of three heights comes out for exactly one curve. We know that the answer exists before we look for it. For the heights $1$, $0$, $3$ it is $y=1-3x+2x^2$.
+What vanishes? A curve whose heights at $0$, $1$ and $2$ are all $0$. The height at $0$ is $a$, so $a=0$. Then the heights at $1$ and $2$ are $b+c$ and $2b+4c$. Take the first of them twice away from the second, and $2c=0$ is left. So $c=0$, and then $b=0$. Nothing vanishes but the flat line $y=0$, which is the zero of this space. The nullity is $0$ and the rank is $3$, and every set of three heights comes out for exactly one curve. We know that the answer exists before we look for it. For the heights $1$, $0$, $3$ it is $y=1-3x+2x^2$.
 
 ![Figure 4. The only curve of this kind through the three points.](figs/04-en.svg)
 
@@ -88,16 +90,16 @@ Edmund was so pleased with his book that he wanted to use it for the queue in fr
 
 | There once was a queue without end at a door,
 | And in came a gentleman, wanting one more.
-| "Step back," said the keeper, "each one by a place."
+| "Let each," said the keeper, "go back by one place."
 | So everyone stepped, and in front was a space.
 |
 | Not one had gone missing, not one had gone in,
 | And still there was room where the queue should begin.
-| So count, if you like, any queue that is short.
-| When queues have no end, all your counting is naught.
+| So count any queue, and the count will be right,
+| As long as the last man in line is in sight.
 :::
 
-The gate in the verse takes an endless list of numbers and pushes it back by one place: $(x_1,x_2,x_3,\ldots)$ becomes $(0,x_1,x_2,\ldots)$. Both rules hold. Only the zero list vanishes, and the two sides are the same space. Yet the far side is not filled, since every result has $0$ in front. "Nothing lost" and "nothing left empty" have come apart. The proof began with a basis that you can count to the end, and here there is none. So the theorem asks for a start space of finite dimension.
+The gate in the verse takes an endless list of numbers and pushes it back by one place: $(x_1,x_2,x_3,\ldots)$ becomes $(0,x_1,x_2,\ldots)$. You may add two lists and then step back, or step back and then add, and the result is the same. With stretching it is the same too, so both rules hold. Only the zero list vanishes, and the two sides are the same space. Yet the far side is not filled, since every result has $0$ in front. Here a gate loses nothing and still leaves a place empty. The proof began with a basis that you can count to the end, and here there is none. So the theorem asks for a start space of finite dimension.
 
 ![Figure 5. Everyone steps back by one place. Nobody is lost, and the first place is free.](figs/05-en.svg)
 
@@ -105,7 +107,7 @@ The gate in the verse takes an endless list of numbers and pushes it back by one
 
 ![Figure 6. A line in the account book, for every linear gate that takes in a finite number of directions.](figs/06-en.svg)
 
-There was no gate that made something out of nothing. There was a man who had measured a hall and not what came into it. He crossed out the $2$ and wrote a $1$, very neatly, and underneath he let Alice write:
+Edmund crossed out the $2$ in the last column and wrote a $1$, very neatly, and underneath he let Alice write:
 
 ::: {.verse}
 **The Balance**
@@ -116,11 +118,11 @@ There was no gate that made something out of nothing. There was a man who had me
 | But not the hall, however wide.
 | The last two make the first again,
 | For two or three, for five or ten.
-| If sizes match and nothing's lost,
-| There is no place that none has crossed.
+| If sizes match, and nothing fell
+| Away, the hall is full as well.
 :::
 
-After the soup Edmund had a new idea. He would write a catalogue in which one could look up, for each arrow, what a gate makes of it. By the evening he had filled three books, and he was still at the arrows of length one. Is there a way to write a whole gate on a small piece of paper?
+After supper Edmund had a new idea. He would write a catalogue in which one could look up, for each arrow, what a gate makes of it. By the evening he had filled three books, and he was still at the arrows of length one. Is there a way to write a whole gate on a small piece of paper?
 
 ## The mathematical secret
 
@@ -161,6 +163,6 @@ Here $V$ is the space of things that go in, $W$ is the hall on the far side, $\k
 
 *Source: Jeff Miller and others, "Earliest Known Uses of Some of the Words of Mathematics (N)", MacTutor History of Mathematics Archive; N. Higham, "Arthur Buchheim (1859-1888)", nhigham.com, 2013.*
 
-**A mathematician on book-keeping.** Arthur Cayley worked as a lawyer in London for 14 years, and he wrote about 250 mathematical papers in that time. Later he was a professor in Cambridge. In 1894, near the end of his life, he published a booklet for sixpence, *The Principles of Book-Keeping by Double Entry*. In a book of that kind each amount is written down twice, so that the two sides must agree. Edmund would have paid the sixpence and weighed the booklet twice.
+**A mathematician on book-keeping.** Arthur Cayley worked as a lawyer in London for 14 years, and he wrote about 250 mathematical papers in that time. Later he was a professor in Cambridge. In 1894, near the end of his life, he published a booklet for sixpence, *The Principles of Book-Keeping by Double Entry*. In a book of that kind each amount is written down twice, so that the two sides must agree.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Arthur Cayley", MacTutor History of Mathematics Archive.*

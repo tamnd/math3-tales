@@ -48,6 +48,10 @@ if __name__ == '__main__':
     assert [value(P, x) for x, _ in POINTS] == [y for _, y in POINTS]
     assert rank([[1, x, x * x] for x, _ in POINTS]) == 3
     assert 100 - 30 == 70
+    # a curve bx + cx^2 has the heights b + c and 2b + 4c at 1 and 2, and the second less twice the first is 2c
+    for b in range(-3, 4):
+        for c in range(-3, 4):
+            assert value((0, b, c), 1) == b + c and value((0, b, c), 2) == 2 * b + 4 * c and 2 * b + 4 * c - 2 * (b + c) == 2 * c
     # slope of slope: cubics are lists of four numbers; each step pushes one more direction to zero
     def slope(p):
         return [k * c for k, c in enumerate(p)][1:] + [0]

@@ -7,7 +7,7 @@ BRASS = '#b58b45'
 TEXT = {
     'en': dict(
         inn='before the gate', out='after the gate', line='the image: one line', hall='the hall: a whole plane', twice='twice', x='first number', y='second number',
-        gone='vanishes', stays='comes out', frame='size of the far side', names=dict(flat='Flattening', scales='Scales', floor='Drawing on the floor', window='Gate at the window'),
+        gone='vanishes', stays='comes out', frame='dimension of the far side', names=dict(flat='Flattening', scales='Scales', floor='Drawing on the floor', window='Gate at the window'),
         px='place x', py='height', free='free', before='before', after='after', last='and so on, for ever',
         inw='went in', ker='vanished', im='came out', kn='nullity', rk='rank', dim='dim V', check='count directions, not the hall', ex='for Q:',
         titles=['Four arrows before the gate at the window, and their results, which all lie on one line in a plane',
@@ -17,10 +17,10 @@ TEXT = {
                 'A row of people before and after everyone steps back by one place',
                 'A balance sheet: dim V on the left, nullity and rank on the right, with 3 = 1 + 2 as example']),
     'vi': dict(
-        inn='trước cổng', out='sau cổng', line='ảnh: một đường thẳng', hall='gian phòng: cả mặt phẳng', twice='hai lần', x='số thứ nhất', y='số thứ hai',
-        gone='biến mất', stays='đi ra', frame='cỡ của phía bên kia', names=dict(flat='Ép bẹp', scales='Cái cân', floor='Trải bức vẽ xuống sàn', window='Cổng bên cửa sổ'),
+        inn='trước cổng', out='sau cổng', line='ảnh: một đường thẳng', hall='gian sảnh: cả mặt phẳng', twice='hai lần', x='số thứ nhất', y='số thứ hai',
+        gone='biến mất', stays='đi ra', frame='số chiều của phía bên kia', names=dict(flat='Ép bẹp', scales='Cái cân', floor='Trải bức vẽ xuống sàn', window='Cổng bên cửa sổ'),
         px='vị trí x', py='độ cao', free='trống', before='trước', after='sau', last='và cứ thế mãi',
-        inw='đi vào', ker='biến mất', im='đi ra', kn='số khuyết', rk='hạng', dim='dim V', check='đếm số hướng, đừng đo gian phòng', ex='với Q:',
+        inw='đi vào', ker='biến mất', im='đi ra', kn='số khuyết', rk='hạng', dim='dim V', check='đếm số hướng, đừng đo gian sảnh', ex='với Q:',
         titles=['Bốn mũi tên trước cổng bên cửa sổ và kết quả, tất cả cùng nằm trên một đường thẳng của mặt phẳng',
                 'Ba mũi tên của một cơ sở trước cổng Q, một cái thành dấu chấm, hai cái thành mũi tên trong mặt phẳng',
                 'Bốn thanh chia thành phần biến mất và phần đi ra, mỗi thanh có một khung nét đứt',
@@ -44,7 +44,7 @@ def pt(v):
 def window(t, num):
     s = Sheet(700, 360)
     p = s.plane(90, 270, 40, (-1, 3), (-1, 3), step=1, num=num)
-    q = s.plane(430, 270, 40, (-1, 5), (-2, 8), step=2, unit_y=24, num=num)
+    q = s.plane(470, 270, 24, (-1, 5), (-2, 8), step=2, num=num)
     s.text(p(1, 0)[0], 30, t['inn'], size=16, bold=True)
     s.text(q(2, 0)[0], 30, t['out'], size=16, bold=True)
     s.line(*q(-.9, -1.8), *q(4.3, 8.6), BLUE, 8)
@@ -138,7 +138,7 @@ def curve(t, num):
 
 def queue(t, num):
     s = Sheet(700, 330)
-    who = ['alice', 'oliver', 'clara', 'nell', 'sorrel', 'officer']
+    who = ['alice', 'oliver', 'clara', 'nell', 'sorrel', 'officer', 'dealer']
     for row, y in enumerate((140, 300)):
         s.text(12, y - 116, t['after' if row else 'before'], at='start', size=16, bold=True)
         s.line(10, y, 640, y, GREY, 3)
@@ -148,7 +148,7 @@ def queue(t, num):
             if k - row < 0:
                 s.rect(x - 28, y - 86, 56, 82, 'none', ORANGE, 2)
                 s.text(x, y - 40, t['free'], ORANGE, size=15, bold=True)
-            elif k - row < 6:
+            else:
                 s.add(kit.person(who[k - row], x, y - 2, .74, -1))
                 if row:
                     s.arrow(x - 60, y - 108, x - 14, y - 108, INK, 1.6, head=8)
