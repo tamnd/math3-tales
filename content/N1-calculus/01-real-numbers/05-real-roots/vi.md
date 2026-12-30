@@ -1,241 +1,208 @@
 ---
 title: Cạnh của khu vườn vuông
+form: 2
+quote: "Tôi chẳng có ác cảm gì với toán học. Tôi chỉ xin chừa lại một ít."
+by: "Con dê sau nhà đò"
 ---
 
-::: sofar
-**Chuyện đã qua.** Bà bện dây đã cắt một vạch ở chỗ đầu tiên không quá sớm. Sợi dây có vạch ấy thứ Bảy thì xong, và từ đêm qua đã có một sợi dây mảnh nằm vắt qua sông để kéo nó sang. Sáng thứ Năm, một cậu bé kéo xe trượt tuyết mang phiếu đặt hàng đến. Vạch phải có tên, mà cái ô để ghi tên chỉ bằng con tem. Sau nhà đò có một khu vườn vuông, trên cổng có một cái dấu.
+Sau nhà đò có một con dê có hợp đồng hẳn hoi. Bà Fenoth, người lái đò, viết tờ hợp đồng ấy trong một lúc mủi lòng, vỏn vẹn một dòng: cỏ thừa bao nhiêu thì về phần dê.
+
+Nay bà có hai vạt cỏ hình vuông, mỗi vạt cạnh $10$ mét, và bà muốn gộp thành một khu vườn vuông duy nhất. Cỏ phải dùng cho hết. Bà sẽ xắn cỏ thành từng dải, từng mảnh, cần vụn đến đâu cũng được, rồi lát lại bên trong một hàng rào vuông. Để làm hàng rào, bà có một sợi dây mẫu của xưởng bện. Nó nằm chung thùng với sợi dây đò mới: một sợi mảnh, cùng loại, giống sợi lớn từng vạch một, chỉ nhỏ hơn. Trên sợi lớn, số $1$ nằm ở mét thứ $100$, còn trên sợi mảnh thì ở mét thứ $10$. Bà sẽ cắt một khúc làm cạnh đầu tiên của hàng rào, rồi lấy khúc ấy đo ba cạnh kia. Bà chỉ cần biết phải cắt ở vạch nào.
+
+Oliver bảo chuyện này dễ. Con dê nghe câu ấy nhiều lần rồi, nên tìm bóng râm nằm xuống chờ. Vườn xong thì mới tính phần của nó.
+
+## Phần của con dê
+
+Ta lấy $10$ mét làm đơn vị độ dài. Khi đó mỗi vạt có diện tích $1$, và khu vườn phải có diện tích $2$. Nếu cạnh vườn là $s$ thì diện tích là $s\cdot s=s^2$. Vậy cần một cạnh có $s^2=2$.
+
+Oliver bắt đầu với $1{,}4$, vì bình phương của nó là $1{,}96$, gần đúng rồi còn gì. Hai bạn đóng bốn cái cọc đánh dấu khu vườn, và như thế sẽ thừa bốn mét vuông cỏ. Con dê có vẻ hài lòng. Rồi Oliver sửa số của mình cho tốt hơn, và dời cọc.
+
+| Cạnh hàng rào | Diện tích vườn | Phần thừa cho dê |
+|---:|---:|---|
+| 1,4 | 1,96 | 4 mét vuông |
+| 1,41 | 1,9881 | 1,19 mét vuông |
+| 1,414 | 1,999396 | khoảng 6 đềximét vuông, bằng cái đĩa ăn cơm |
+| 1,4142 | 1,99996164 | khoảng 38 xentimét vuông, bằng một chiếc bánh quy |
+
+![Hình 1. Hai vạt cỏ và một khu vườn. Hàng rào càng chuẩn thì dê càng được ít, và với hàng rào nào trong số này dê cũng còn có phần.](figs/01-vi.svg)
+
+"Thêm một chữ số nữa," Oliver nói, "là nó nhịn đói." Nhưng cậu có viết thêm chữ số đến mùa đông cũng không xong. Một số như $1{,}4142$ là phân số, mà không phân số nào có bình phương bằng $2$. Dùng những số ấy thì lúc nào cũng còn phần cho dê, dù chỉ một nhúm.
+
+Cũng có thể khôn khéo hơn: cắt mỗi vạt theo đường chéo, bốn hình tam giác ghép lại thành một hình vuông, không thừa cọng nào. Vườn thì có đấy, nhưng bà Fenoth hỏi một cái vạch. Vả lại với ba vạt thì mẹo này không dùng được.
+
+Nhưng sợi dây mảnh còn một vạch nữa, và ở sợi lớn thì ai cũng biết vạch ấy rồi: hôm trước then cửa đã sập đúng vào đó. Xưởng bện đặt vạch ấy theo quy tắc thứ mười hai của nhà đò, tức là tiên đề về tính đầy đủ. Hãy lấy mọi số lớn hơn $0$ có bình phương bé hơn $2$. Gọi $s$ là điểm đầu tiên mà không số nào trong đám ấy vượt qua, nói cách khác, $s$ là cận trên đúng của chúng. Đó có phải cạnh khu vườn không? Nghe thì có lý. Nhưng quy tắc chỉ nói rằng có một điểm như vậy. Còn $s^2$ bằng bao nhiêu thì quy tắc không nói một lời.
+
+Nếu $s$ lớn hơn $0$ và $s^2=2$ thì $s$ được gọi là **căn bậc hai** của $2$, viết là $\sqrt2$. Sách ở trường gọi cho đủ là *căn bậc hai số học*, vì còn một số âm nữa cũng có bình phương bằng $2$. Lúc này đó mới là một cái tên chưa có chủ.
+
+Từ đây trở đi có một điều ta dùng nhiều lần: hàng rào dài hơn thì vườn rộng hơn. Nếu $c$ lớn hơn $0$ và $d$ lớn hơn $c$ thì $d^2$ lớn hơn $c^2$.
+
+Với $s^2$ có ba khả năng: bé hơn $2$, lớn hơn $2$, hoặc bằng $2$. Con dê mong khả năng thứ nhất.
+
+## Nếu hàng rào ngắn quá
+
+Lấy một hàng rào ngắn quá, cạnh của nó là $c$. Khi đó $c^2$ bé hơn $2$, và cỏ còn thừa. Alice bảo rằng đã thừa thì có thể nới hàng rào ra một chút mà vẫn thừa. Ta xem thử với $c=1{,}4$, khi còn thừa $0{,}04$.
+
+Nới hàng rào thêm một đoạn ngắn $h$ thì khu vườn rộng thêm hai dải và một góc nhỏ. Mỗi dải có diện tích $c\cdot h$, còn góc có diện tích $h\cdot h$.
+
+![Hình 2. Khu vườn nới thêm h ở hai phía. Nó được thêm hai dải và một góc nhỏ.](figs/02-vi.svg)
+
+$$(c+h)^2-c^2=2ch+h^2=(2c+h)\,h$$
+
+Nới được bao nhiêu mà vẫn đủ cỏ? Cạnh $c$ bé hơn $2$, vì cạnh từ $2$ trở lên thì bình phương đã từ $4$ trở lên. Còn $h$ thì sẽ bé hơn $1$. Vậy $2c+h$ bé hơn $5$, và khu vườn rộng thêm chưa tới $5h$. Ta lấy $h$ bằng một phần năm phần cỏ thừa. Ở đây là $0{,}04:5=0{,}008$. Hàng rào mới có cạnh $1{,}408$, và
+
+$$1{,}408^2=1{,}982464<2.$$
+
+Được rồi, mà lần nào cũng được theo đúng cách ấy: một phần năm phần thừa, lấy năm lần, thì bằng cả phần thừa, còn khu vườn rộng thêm ít hơn thế.
+
+Nhưng hãy nhìn lại việc ta vừa làm. Số $1{,}408$ có bình phương bé hơn $2$, và nó nằm xa hơn $1{,}4$. Vậy $1{,}4$ đã bị vượt qua. Số $c$ nào có $c^2<2$ cũng bị vượt qua theo cách ấy. Còn vạch $s$ của ta thì không ai trong đám ấy vượt qua. Vậy $s$ không phải là một số $c$ như thế, và $s^2$ không bé hơn $2$.
+
+Con dê ngẩng đầu lên.
+
+## Nếu hàng rào dài quá
+
+Bây giờ lấy một hàng rào dài quá. Cạnh $c$ của nó có $c^2$ lớn hơn $2$, nên thiếu cỏ, và có chỗ còn trơ đất. Ta chỉ cần xét những cạnh không quá $2$, vì $s$ của ta không quá $2$. Lấy $c=1{,}5$. Diện tích là $2{,}25$, thiếu $0{,}25$. Lần này ta rút hàng rào ngắn đi một đoạn $h$. Khu vườn mất hai dải diện tích $c\cdot h$, hai dải ấy chồng lên nhau ở góc, nên phần mất đi ít hơn $2ch$. Vì $c$ không quá $2$, phần ấy không quá $4h$.
+
+![Hình 3. Khu vườn thu lại h ở hai phía. Hai dải chồng lên nhau ở góc, nên phần mất đi ít hơn 2ch.](figs/03-vi.svg)
+
+Ta lấy $h$ bằng một phần tư phần còn thiếu. Ở đây là $0{,}25:4=0{,}0625$. Hàng rào mới có cạnh $1{,}4375$, và bình phương của nó khoảng $2{,}066$, vẫn lớn hơn $2$. Số nào vượt qua $1{,}4375$ thì bình phương còn lớn hơn nữa. Vậy mọi số có bình phương bé hơn $2$ đều dừng trước $1{,}4375$. Thế thì $1{,}5$ đâu phải điểm *đầu tiên* mà chúng không vượt qua. Lùi lại vẫn còn điểm khác.
+
+Số $c$ nào có $c^2>2$ cũng còn lùi được theo cách ấy. Nhưng $s$ của ta là điểm đầu tiên, không lùi được nữa. Vậy $s^2$ không lớn hơn $2$.
+
+Không bé hơn, cũng không lớn hơn, thì chỉ còn một khả năng.
+
+$$s^2=2$$
+
+Định nghĩa cận trên đúng có hai vế, và vế nào cũng được việc. "Không ai vượt qua" loại đi những hàng rào quá ngắn. "Điểm đầu tiên" loại đi những hàng rào quá dài.
+
+Bà Fenoth cắt sợi dây mảnh ở vạch ấy rồi dựng hàng rào. Hai bạn lát cỏ, và không thừa một cọng, cũng không hở một khe.
+
+Oliver đi quanh vườn hai vòng. Cậu bảo vạch trên sợi mảnh cũng là vạch trên sợi lớn, chỉ nhỏ đi mười lần. Vậy điểm mà then cửa sập vào hôm trước có bình phương bằng $2$, và đó chính là cánh cổng. Không còn phải nói "có lẽ" nữa.
+
+Phần của dê thành ra chẳng có gì. Nó đón nhận chuyện ấy thế nào, xin để người chứng kiến kể lại.
+
+::: {.verse}
+**Phần cỏ của dê**
+
+| Thứ Hai cỏ hãy còn thừa,
+| Dê nằm tính sẵn bữa trưa ngon lành.
+| Thứ Ba cọc nhích thật nhanh,
+| Phần thừa còn lại bằng khoanh bánh mì.
+| Thứ Tư đo kỹ, còn chi?
+| Một nhành cỏ gãy, khô đi nửa rồi.
+| Thứ Năm, Alice mỉm cười:
+| Vườn vừa khít cỏ, chẳng rơi cọng nào.
+| Dê nhìn, dê chẳng kêu gào,
+| Chứng minh để đấy, gió vào lật trang.
+| Sáng sau tìm khắp nhà ngang,
+| Chỉ còn mấy vụn giấy vàng dưới sân.
 :::
 
-Cái dấu trên cổng làm bằng sắt, nên không thể là viết nhầm được. Chẳng ai nhóm lò rèn để viết nhầm cả.
+![Hình 4. Đường cong của các bình phương. Những số có bình phương bé hơn 2 dừng lại trước một điểm, và ở đó đường cong cao đúng 2.](figs/04-vi.svg)
 
-Nó dài bằng cánh tay, bắt bu lông vào gỗ. Bên trái là một cái móc nhỏ, đi xuống rồi lại đi lên, giống dấu cô giáo đánh vào bài làm đúng. Nhưng rồi nó không dừng. Từ đầu móc có một nét thẳng chạy sang phải, qua một khoảng cổng trống không, và hết ở đó.
+## Ba vạt cỏ và một hộp trà
 
-"Có người làm đúng," Oliver nói, "rồi mừng quá, bút chạy tuột đi luôn."
+May thay, chứng minh thì viết lại được, và lúc viết lại mới thấy rằng số $2$ chẳng đóng vai gì đặc biệt. Ba vạt cỏ cần một cạnh có bình phương bằng $3$. Hãy lấy các số có bình phương bé hơn $3$, đến điểm đầu tiên mà không số nào vượt qua, rồi dùng các dải cỏ để chỉ ra rằng bình phương ở đó không thể bé quá, cũng không thể lớn quá. Với số $x$ lớn hơn $0$ bất kỳ cũng làm được như thế.
 
-"Nó có mái," Alice nói. "Có mái để làm gì nếu bên dưới chẳng có ai?"
+Với cái hộp cũng vậy. Bà Fenoth có một hộp trà hình lập phương, và bà muốn một hộp lập phương đựng được gấp đôi. Cạnh dài gấp đôi thì đựng gấp tám, quá nhiều. Bà cần một cạnh có $s\cdot s\cdot s=s^3=2$. Hình lập phương cạnh $c$ nới thêm $h$ thì được thêm ba tấm, ba thanh và một viên nhỏ, cộng lại là $3c^2h+3ch^2+h^3$. Với $c$ không quá $2$ và $h$ bé hơn $1$, tổng ấy bé hơn $12h+6h+h=19h$. Vậy thay một phần năm bằng một phần mười chín phần thừa thì nửa đầu của chứng minh vẫn chạy như cũ. Còn khi hộp to quá thì ta bớt một phần mười hai phần thiếu.
 
-Dưới mái là một cục băng. Cô hà hơi vào, lấy găng tay xoa, rồi lại hà hơi. Mất một lúc. Cậu bé kéo xe vừa ăn táo vừa xem, vì cậu được trả công theo chuyến chứ không theo giờ. Rồi có cái gì màu đen hiện ra khỏi băng, và đó là số 2.
+![Hình 5. Hình lập phương nới thêm h thì được thêm ba tấm, ba thanh và một viên nhỏ.](figs/05-vi.svg)
 
-Giáo sư đang chăm chú nhìn một cái cây.
+Vậy có **căn bậc ba** của $2$, khoảng $1{,}26$, và với mỗi số nguyên dương $n$ có **căn bậc $n$**. Cây đàn piano cần căn bậc mười hai. Từ phím này sang phím kế bên, người lên dây đàn cho tần số tăng theo cùng một hệ số, và sau mười hai phím thì tần số phải gấp đôi. Hệ số ấy là số có lũy thừa bậc mười hai bằng $2$, khoảng $1{,}0595$.
 
-"Ông biết nó là gì," Oliver nói.
+Một số có thể có hai căn khác nhau không? Hai khu vườn có cạnh khác nhau thì diện tích khác nhau, vì hàng rào dài hơn thì vườn rộng hơn. Vậy chỉ có đúng một căn dương. Số $-\sqrt2$ cũng có bình phương bằng $2$, nhưng hàng rào dài chừng ấy thì chẳng ai bán, và ký hiệu $\sqrt2$ lúc nào cũng chỉ số dương.
 
-"Ở đây ông là khách," giáo sư nói. "Ông đang xem cây."
+Thế có phải căn bao giờ cũng bé hơn số ban đầu không? Oliver nghĩ là phải, vì $\sqrt9=3$ và $\sqrt4=2$. Bạn thử với một phần tư vạt cỏ xem.
 
-![Hình 1. Cái cổng sáng thứ Năm. Hàng rào thì vuông, cái dấu thì bằng sắt, còn giáo sư thì xem cây.](figs/1-gate.svg)
+| Số | 4 | 2 | 1 | 1/4 | 0,01 |
+|---|---:|---:|---:|---:|---:|
+| Căn bậc hai | 2 | khoảng 1,414 | 1 | 1/2 | 0,1 |
 
-Bà Fenoth có một quyển sổ, trong đó Những Người Đo Đất Đầu Tiên đã ghi lại cả nhà ga, và bà giấu nó dưới áo khoác mang ra. Một quyển sổ chán ngắt. *Kho củi, vuông. Rộng 1 thửa. Cạnh 1.* Kho củi của họ chắc phải to lắm. *Bãi cỏ, vuông. Rộng 4 thửa. Cạnh 2.* Và cũng nét chữ sạch sẽ ấy, ở giữa hai dòng: *Vườn, vuông. Rộng 2 thửa. Cạnh*, rồi đến cái dấu có mái, dưới mái là một số 2 nhỏ.
+Hình vuông diện tích $\frac14$ có cạnh $\frac12$, mà $\frac12$ thì lớn hơn. Với số dương bé hơn $1$ thì căn lại lớn hơn số ban đầu.
 
-"Họ không đo," Oliver nói chậm rãi. "Họ có đo được đâu. Thế là họ ghi lại nó *làm được gì*. Nó là cái cạnh làm ra hai."
+![Hình 6. Từ mỗi số có một mũi tên chỉ tới căn bậc hai của số ấy. Mũi tên nào cũng hướng về số 1.](figs/06-vi.svg)
 
-"Một thửa ruộng thì mỗi bề một trăm mét," bà Fenoth nói, "nếu biết thế mà được việc."
+## Nhưng nó ở đâu?
 
-"Mỗi bề một đoạn!" Alice nói. "Vậy cạnh vườn là một số mà đem nhân với chính nó thì được hai. Là đường chéo hôm thứ Hai. Là *cái vạch của mình*." Cô đã đi tìm bút chì. "Mà nó vừa một con tem!"
+Bà Fenoth còn cầm cái kéo trong tay. Bà cắt được là vì vạch nằm sẵn đó. Nhưng một người bạn ở bến thứ ba cũng muốn có khu vườn như thế, mà cái vạch thì không gửi thư được. "Thế là bao nhiêu mét?" bà hỏi. Chứng minh im lặng. Nó nói rằng số ấy có, và không cho lấy một chữ số.
 
-## Có phải là một không?
+Muốn có chữ số thì có một cách mộc mạc, gọi là **chia đôi**. Cạnh vườn nằm giữa $1$ và $2$, vì $1^2<2$ và $2^2>2$. Thử điểm giữa, $1{,}5$. Bình phương của nó lớn hơn $2$, vậy cạnh nằm giữa $1$ và $1{,}5$. Lại thử điểm giữa.
 
-"Bà ấy sẽ hỏi hai cái có phải là một không," cậu bé kéo xe nói.
+| Bước | Ngắn quá | Dài quá | Khoảng cách |
+|---:|---:|---:|---:|
+| 0 | 1 | 2 | 1 |
+| 1 | 1 | 1,5 | 1/2 |
+| 2 | 1,25 | 1,5 | 1/4 |
+| 3 | 1,375 | 1,5 | 1/8 |
+| 7 | khoảng 1,4141 | khoảng 1,4219 | 1/128 |
 
-"Hai cái nào?"
+![Hình 7. Chia đôi. Ở mỗi hàng, cạnh khu vườn nằm trong khúc đậm, và khúc sau dài bằng nửa khúc trước.](figs/07-vi.svg)
 
-"Chỗ bà ấy đã cắt, với cái ở trên cổng. Bà ấy kể có lần người ta ghi nhãn là *cá trích*, vì nó gần như là cá trích." Cậu cắn một miếng táo. "Vụ ấy bà ấy phải ra tòa."
+Sau mười bước, ở khu vườn thật hai đầu cách nhau chưa tới một xentimét, sau hai mươi bước thì chưa tới một phần trăm milimét. Chẳng con dê nào sống nổi bằng chừng ấy. Chứng minh và cách chia đôi có ích theo hai kiểu khác nhau. Chứng minh cho biết có một thứ để mà tìm, còn cách chia đôi thì tìm ra bao nhiêu chữ số cũng được, miễn là bạn đủ kiên nhẫn.
 
-Alice mở miệng định nói *tất nhiên*, rồi cô không nói. Tất nhiên không phải là lý do, và ở Vương quốc Vì Sao hai anh em đã phải nộp phạt vì nó.
+## Con đường đã đi
 
-Cô biết gì về chỗ ấy? Vạch nào có bình phương nhỏ hơn hai thì cô đã buộc chỉ đỏ. Con dao đi qua sau tất cả các sợi đỏ, và không xa thêm một sợi tóc nào. Thế thôi. Chưa ai đem *chính chỗ ấy* nhân với chính nó. Mà nhân thế nào được? Nó làm gì có chữ số. Bình phương của nó có thể đúng bằng hai. Cũng có thể kém một tẹo, hoặc hơn một tẹo, và cô chẳng biết làm sao mà nhận ra.
+![Hình 8. Từ nhúm cỏ thừa đến căn của mọi số dương.](figs/08-vi.svg)
 
-"Em mới xem hàng xóm của nó thôi," cô nói. "Em chưa xem *nó* bao giờ."
+Lá thư gửi bến thứ ba viết: "14,142 mét, và một con dê, nếu bên ấy có." Trước khi dán thư, Alice viết thêm mấy dòng cho người bạn ấy, nghe đâu là người thích việc gì cũng phải ngã ngũ:
 
-"Thì mình xem," Oliver nói.
+::: {.verse}
+**Không hơn, không kém**
 
-"Xem thế nào?"
-
-Cái đó cậu cũng không biết. Nhưng trước mặt cậu là hai thửa ruộng tuyết mới tinh, có hàng rào bao quanh, và bên trong không có một dấu chân nào, trừ dấu chân của Euclid. Có những người nhìn thấy thế mà vẫn đứng ngoài được. Oliver không phải người như vậy.
-
-## Đôi ủng
-
-Cậu bắt đầu từ góc cạnh cổng và giẫm một hình vuông.
-
-Cậu lấy cạnh một trăm bốn mươi mét, vì đó là bảy phần năm, mà cậu vốn quý bảy phần năm. Thước dây của bà Fenoth chỉ dài hai mươi mét nên hơi lâu, và một tiếng sau thì nhìn đã ra. Đó là một hình vuông bị giẫm phẳng, màu xám, còn ở hai phía của nó tuyết vẫn trắng. Một dải trắng dọc hàng rào phía xa, một dải dọc hàng rào bên phải, và chỗ hai dải gặp nhau có một góc trắng nhỏ.
-
-"Bé quá," cậu gọi. "Vẫn còn thừa vườn!"
-
-"Bốn trăm mét vuông," Alice gọi lại, cô đã tính rồi. "Mỗi bề anh đi thêm một mét được đấy!"
-
-Cậu đi thêm mỗi bề một mét. Tức là hai chuyến đi dài và một bước ở góc. Bây giờ là một trăm bốn mươi mốt, vậy mà vẫn còn một dải trắng, rộng bằng hai chiếc ủng.
-
-"Thêm bốn mươi phân nữa!" Alice gọi.
-
-Cậu đi thêm bốn mươi phân. Dải trắng vẫn còn đó. Giờ nó mảnh bằng ngón tay, ủng không đặt vừa nữa. Gom hết chỗ còn trắng lại thì được sáu mét vuông, đúng bằng cái sàn nhà đò.
-
-Cậu đứng ở góc xa, người bốc hơi, và nhìn dọc theo cái vệt trắng mảnh ấy. Vẫn đi tiếp được. Chỉ cần một chiếc ủng hẹp hơn thôi. Thế nếu có ai mang đến một cái cạnh và bảo, *đây, đúng nó rồi*, mà vẫn còn sót lại một chút trắng thì sao?
-
-![Hình 2. Khu vườn nhìn từ trên xuống. Khi hình vuông đã giẫm lớn lên, người ta thêm vào hai dải và một góc.](figs/2-boots.svg)
-
-"Còn nếu anh bắt đầu bằng cái to quá thì sao?" Alice gọi.
-
-Cậu chui vào hàng rào để thử. Trong ấy chẳng dễ chịu gì.
-
-Bây giờ bạn có hàng rào, có tuyết, và có những người khách mang một cái cạnh đến, nói rằng đúng nó đây. Làm sao chỉ cho họ thấy là không phải?
-
-::: {.play #hedge-move}
-![](figs/play-still.svg)
-
-**Không thừa, không thiếu.** Năm người khách nói cạnh vườn dài bao nhiêu. Nếu còn thừa tuyết, hãy dời mép ra ngoài một chút, ít đến mức vẫn còn ở trong vườn. Nếu cạnh dài quá, hãy dời mép vào một chút, ít đến mức vẫn phủ kín vườn. Cả hai trường hợp, người khách thua. Trong năm người có một người không ai thắng nổi. Trên giấy: một người nói một cái cạnh, chẳng hạn 1,41 hoặc 1,42, và người kia phải tìm một cạnh dài hơn mà bình phương vẫn nhỏ hơn 2, hoặc một cạnh ngắn hơn mà bình phương vẫn không nhỏ hơn 2. Dùng máy tính bỏ túi, và mỗi ván đổi vai một lần.
+| Bé quá thì phía trước
+| Còn có người vượt qua.
+| Lớn quá thì lùi lại,
+| Cả bọn vẫn sau ta.
+|
+| Không bé, cũng không lớn,
+| Thì bằng, chứ còn sao?
+| Căn hai đứng ở đó,
+| Chẳng thừa ngọn cỏ nào.
 :::
 
-"Anh ra rồi," Oliver nói. Cậu đang ngồi trong hàng rào. Đó không phải chỗ để phát hiện ra điều gì, nhưng chỗ thì có ai được chọn đâu.
-
-"Nếu còn sót chút trắng," cậu nói, "thì tức là còn chỗ. Chẳng nhiều. Nhưng anh có thể đẩy cả hai mép ra một tí, và anh chỉ tốn hai dải mảnh với một góc bé xíu. Anh làm chúng đủ mảnh thì chúng nằm lọt trong chỗ trắng còn lại. Lúc nào chẳng có một con mèo bước đủ ngắn, hôm qua mình biết rồi. Thế là có một cái cạnh dài hơn mà *vẫn quá ngắn*."
-
-"Một sợi đỏ," Alice nói.
-
-"Một sợi đỏ *ở sau con dao*! Thế là bà ấy đã cắt mất nó! Mà bà ấy có cắt mất của ai bao giờ, người ta trả tiền bà ấy vì thế. Vậy chỗ ấy không thể để sót chút trắng nào. Không thể thừa ra cái gì."
-
-Một cành con rơi vào cổ áo cậu. Cậu không để ý.
-
-"Còn nếu nó to quá, nếu nó lấn vào hàng rào? Thì anh kéo cả hai mép vào một tí, mà nó vẫn phủ kín vườn. Thế là có một cái cạnh ngắn hơn *cũng không quá ngắn*. Mọi sợi đỏ cũng nằm trước cái ấy. Vậy bà ấy cắt ở đó cũng được. *Ngắn hơn cũng được mà!* Nên nó không thể lấn ra." Cậu đếm trên ngón tay, những ngón tay tím ngắt. "Không thể ít hơn, không thể nhiều hơn. Thế còn lại gì?"
-
-"Hai," Alice nói. "Đúng bằng hai. Mà mình chưa xem một chữ số nào của nó cả."
-
-Trong vườn im phăng phắc. Một ít tuyết rơi xuống từ cái cây mà giáo sư đang xem.
-
-"Ông muốn nói thêm một câu," giáo sư nói, "nhưng không thiếu gì cả."
-
-![Hình 3. Cả hai lối đều bị chặn. Còn thừa tuyết thì đặt vừa một cạnh dài hơn. Cạnh mà lấn qua rào thì một cạnh ngắn hơn cũng đủ.](figs/3-both.svg)
-
-## Cái nhãn
-
-Chính cậu viết nó, bằng bàn tay cứng đờ, vào cái ô bằng con tem:
-
-$$\sqrt2$$
-
-Vừa, lại còn rộng chán. Cậu bé đọc, lật tờ phiếu lại, và mặt sau còn một dòng nữa: *Dùng để làm gì?* "Bà ấy hỏi ai cũng thế," cậu nói. "Phòng khi khách quên."
-
-Vậy là mặt sau cũng phải nghĩ ra cái gì mà viết. Hai anh em nghĩ ở bàn bếp, đôi ủng của Oliver thì hong cạnh lò, và đây là những gì bà bện dây được đọc:
-
-::: verse
-| Bốn anh em giống như nhau,
-| ôm hai thửa ruộng, tên đâu xin chào.
-| Hụt sợi tóc, tuyết còn cao,
-| dôi ra sợi tóc, hàng rào kêu ca.
-:::
-
-"Tháng Sáu thì lấy đâu ra tuyết," bà Fenoth nói, nhưng bà cho qua.
-
-Cậu bé cất tờ phiếu vào mũ. Rồi cậu lấy ra một tờ nữa, tờ này đã gấp vào mở ra nhiều lần lắm. "Bà ấy còn một cái chẳng ai đặt được tên," cậu nói. "Dán trên tường từ mùa thu. Của một bác thợ bánh. Bác ấy có cái thùng bột, mỗi bề một đoạn, cao cũng một đoạn. Bác ấy muốn một cái cùng hình dáng mà đựng được *gấp đôi*."
-
-"Mỗi bề hai đoạn," Oliver nói, rồi chưa ai kịp nói gì, cậu nói luôn: "Không! Thế thành tám thùng mất."
-
-"Cạnh nhân cạnh nhân cạnh," Alice nói, "phải bằng hai." Cô thử. Với năm phần tư thì được kém hai một chút, với một phẩy hai sáu thì hơn một chút. "Vậy nhân ba lần mà còn ít quá thì là đỏ. Có sợi chỉ nào không? Một. Có chỗ nào ở sau tất cả không? Hai chẳng hạn, thế là thừa chán. Bà ấy cắt được."
-
-"Còn nếu thiếu ít bột," Oliver nói, "thì mình nới ra một sợi tóc. Lần này là ba tấm mỏng, ba thanh mảnh, và một mẩu vụn ở góc. Vẫn lọt. Y như nhau thôi!" Cậu cầm bút vẽ cái dấu có mái. Rồi cậu nghĩ một lát và viết một số 3 bé tí vào trong cái móc, để người ta biết phải nhân mấy lần.
-
-"Bà ấy cắt được bao nhiêu cái như thế ạ?" cậu bé hỏi.
-
-Hai anh em nhìn nhau. Cạnh của ba thửa. Cạnh của năm thửa. Cạnh của cái thùng đựng bảy. Nhân bốn lần, nhân mười lần.
-
-"Tất cả," Oliver nói.
-
-![Hình 4. Cái thùng của bác thợ bánh. Muốn một khối lập phương to thêm một chút, ta thêm ba tấm, ba thanh và một mẩu vụn.](figs/4-cube.svg)
-
-Cậu ghi vào sổ: *Đã không thể ít hơn, lại không thể nhiều hơn, thì khỏi cần nhìn.*
+Alice cứ nhìn mãi hình vẽ cách chia đôi. Khúc sau nằm trong khúc trước, và ngắn đi một nửa. Ta đã biết trước rằng $\sqrt2$ nằm trong tất cả các khúc ấy. Nhưng giả sử có người đưa cho bạn những khúc như thế, khúc nọ lồng trong khúc kia, không có khúc cuối, mà không cho biết chúng đang khép lại quanh cái gì. Liệu có phải lúc nào cũng có một thứ nằm trong tất cả các khúc ấy không?
 
 ## Bí mật toán học
 
-Cho $x>0$ và một số nguyên $n\ge1$. Khi ấy có đúng một số thực dương $y$ với $y^n=x$. Nó tên là **căn bậc $n$** của $x$ và viết là $\sqrt[n]{x}$. Với $n=2$ thì người ta bỏ con số nhỏ đi.
+> **Định lý.** Cho số thực $x>0$ và số nguyên dương $n$. Khi đó có đúng một số thực $y>0$ sao cho $y^n=x$. Số ấy gọi là **căn bậc $n$** (số học) của $x$, viết là $\sqrt[n]{x}$, với $n=2$ thì viết gọn là $\sqrt x$.
+>
+> **Nó ở đâu.** $y=\sup A$, trong đó $A$ là tập các số $t>0$ có $t^n<x$.
+>
+> **Vì sao.** Nếu $y^n<x$ thì $(y+h)^n<x$ với một $h>0$ đủ nhỏ, nên $y$ không phải là cận trên của $A$. Nếu $y^n>x$ thì với một $h>0$ đủ nhỏ, số $y-h$ cũng là cận trên của $A$, nên $y$ không phải là cận trên bé nhất. Vậy $y^n=x$.
+>
+> **Chia đôi.** Nếu $a^n<x\le b^n$ với $0\le a<b$, đặt $m=\frac{a+b}2$. Giữ $[m;b]$ nếu $m^n<x$, còn không thì giữ $[a;m]$. Sau $k$ bước, ta biết căn với sai số không quá $\frac{b-a}{2^k}$.
 
-Để chứng minh, ta lấy tập $A$ gồm mọi $t>0$ có $t^n<x$. Nó không rỗng và có chặn trên, nên tính đầy đủ cho một supremum $y$. Với $n=2$ và $x=2$ thì hai dải và cái góc của Oliver là
+Cách đọc các ký hiệu: $y^n$ là $y\cdot y\cdots y$ với $n$ thừa số. $[a;b]$ là đoạn trên trục số từ $a$ đến $b$, kể cả hai đầu. Ký hiệu $\sup$ là cận trên đúng.
 
-$$(y+h)^2=y^2+2yh+h^2$$
+Các dải cỏ, các tấm và các thanh đều nằm trong một bất đẳng thức. Với $0\le a<b$ ta có
 
-**Không ít hơn.** Giả sử $y^2<2$. Với $0<h<1$, phần thêm $2yh+h^2$ nhỏ hơn $(2y+1)h$. Lấy $h$ nhỏ đến mức $(2y+1)h$ nhỏ hơn $2-y^2$ thì $(y+h)^2<2$. Vậy $y+h$ nằm trong $A$, và $y$ không phải là chặn trên.
+$$b^n-a^n\le n\,b^{n-1}(b-a).$$
 
-**Không nhiều hơn.** Giả sử $y^2>2$. Lấy $h$ nhỏ hơn $y$ và nhỏ đến mức $2yh$ không vượt quá $y^2-2$ thì $(y-h)^2>y^2-2yh\ge2$. Vậy $y-h$ cũng là chặn trên, và $y$ không phải là chặn trên nhỏ nhất.
+Bất đẳng thức này nói rằng lũy thừa tăng nhiều nhất gấp $n\,b^{n-1}$ lần phần tăng của cạnh. Với $n=2$ thì đó là $b^2-a^2=(b+a)(b-a)\le2b(b-a)$, tức là hai dải cỏ. Với $n=3$ thì trong ngoặc là $b^2+ba+a^2$, có ba số hạng, và không số hạng nào lớn hơn $b^2$. Nói chung trong ngoặc có $n$ số hạng $b^{n-1}$, $b^{n-2}a$, cứ thế cho đến $a^{n-1}$, và không số hạng nào lớn hơn $b^{n-1}$. Để dùng được tiên đề, ta còn phải biết $A$ không rỗng và có cận trên. Tập $A$ chứa số $\frac{x}{1+x}$ và không vượt qua $1+x$.
 
-Chỉ còn lại $y^2=2$. Với $n=3$ trở lên thì nhiều mảnh hơn, nhưng mảnh nào cũng có thừa số $h$, nên mảnh nào cũng làm mỏng được tùy ý. Không thể có hai số như thế, vì cạnh dài hơn thì hình vuông luôn lớn hơn.
+Vậy $\sqrt2$ là một số thực, và không phải là phân số. Tập các số thực chứa nhiều hơn các phân số.
 
-| Cần | Quá nhỏ | Không quá nhỏ | Tên |
-|---|---|---|---|
-| $y^2=2$ | $1{,}41^2=1{,}9881$ | $1{,}42^2=2{,}0164$ | $\sqrt2$ |
-| $y^2=3$ | $1{,}73^2=2{,}9929$ | $1{,}74^2=3{,}0276$ | $\sqrt3$ |
-| $y^3=2$ | $1{,}25^3=1{,}953125$ | $1{,}26^3=2{,}000376$ | $\sqrt[3]{2}$ |
-| $y^2=9/4$ | $1{,}49^2=2{,}2201$ | $1{,}5^2=2{,}25$ | $3/2$ |
+## Sổ tay của Alice
 
-Dòng cuối có mặt để không ai nghĩ rằng căn thì phải là cái gì lạ lùng. Thỉnh thoảng con dao gặp đúng một vạch.
+| Ý tưởng | Hình ảnh cần nhớ | Dùng để làm gì |
+|---|---|---|
+| $\sqrt2=\sup A$ | Hàng rào đầu tiên không quá ngắn | Chứng minh rằng căn có thật |
+| Không thể bé quá | Nới thêm một phần năm phần thừa mà cỏ vẫn còn | Dùng tính chất "không ai vượt qua" |
+| Không thể lớn quá | Rút bớt một phần tư phần thiếu | Dùng tính chất "điểm đầu tiên" |
+| Căn của số bé hơn $1$ | Một phần tư vạt có cạnh bằng nửa cạnh vạt | Đừng vội tin chữ "bé hơn" |
+| Chia đôi | Khúc nọ lồng trong khúc kia | Tìm chữ số |
 
-## Thử tại nhà: khu vườn bằng giấy
+## Thử nghĩ xem
 
-Cắt hai hình vuông bằng nhau từ giấy màu, rồi làm một hình vuông lớn hơn có diện tích đúng bằng cả hai cộng lại. Không cần một con số nào. Cắt mỗi hình vuông màu theo một đường chéo, rồi ghép bốn tam giác lại, góc vuông quay hết vào giữa. Đó là khu vườn của bạn.
+1. Một khu vườn có cạnh $1{,}2$, còn diện tích cần có là $1{,}5$. Thừa bao nhiêu cỏ? Hãy nới hàng rào thêm một phần năm phần thừa rồi kiểm tra rằng vẫn còn ngắn.
+2. Làm hai bước chia đôi cho $\sqrt3$, bắt đầu từ $1$ và $2$.
+3. Với những số $x\ge0$ nào thì $\sqrt x$ bằng $x$?
 
-![Hình 5. Hai thửa ruộng thành một khu vườn. Mỗi cạnh vườn là đường chéo của một thửa.](figs/5-fold.svg)
-
-Bây giờ đo cạnh của một hình vuông màu và cạnh của khu vườn, rồi lấy số sau chia cho số trước. Với cạnh 10 xăng ti mét, bạn sẽ đọc được khoảng 14,1. Rồi thử tìm một số tốt hơn: quá nhỏ, quá lớn, quá nhỏ. Khu vườn giấy thì đã xong từ lâu rồi, và nó ngồi đợi bạn.
-
-## Câu đố
-
-1. Oliver nói cạnh vườn là 1,414. Còn thừa bao nhiêu, tính theo phần của một thửa? Tìm một cạnh dài hơn mà vẫn còn quá ngắn.
-2. Trong quyển sổ có ghi: *Ao, vuông. Rộng 1/4 thửa.* Cạnh dài bao nhiêu? Vì sao cạnh của cái ao lại *lớn hơn* 1/4?
-3. Bác thợ bánh muốn cái thùng thứ ba đựng gấp tám lần cái đầu. Và cái thứ tư đựng gấp bốn lần. Cái nào trong hai cái ấy có thể đặt ở chỗ Edmund?
-
-::: answers
-**1.** $1{,}414^2=1{,}999396$, nên còn thừa $0{,}000604$ thửa, tức là chừng sáu mét vuông. $1{,}4142$ dài hơn, và bình phương của nó là $1{,}99996164$. **2.** Cạnh là $1/2$, vì $1/2\cdot1/2=1/4$. Một số nằm giữa 0 và 1 nhân với chính nó thì nhỏ đi, nên căn của nó phải lớn hơn nó. **3.** Cái thứ ba. Cạnh của nó là $2$, vì $2\cdot2\cdot2=8$. Cạnh của cái thứ tư là $\sqrt[3]4$, khoảng $1{,}587$, và đó không phải là phân số, nên chỉ bà bện dây làm được.
+::: {.answers}
+**Lời giải.** 1. $1{,}2^2=1{,}44$, nên thừa $0{,}06$. Một phần năm của $0{,}06$ là $0{,}012$, và $1{,}212^2=1{,}468944$, bé hơn $1{,}5$. 2. $1{,}5^2=2{,}25<3$, nên giữ $1{,}5$ và $2$. Rồi $1{,}75^2=3{,}0625>3$, nên giữ $1{,}5$ và $1{,}75$. 3. Chỉ có $0$ và $1$. Nếu $x>0$ và $\sqrt x=x$ thì $x=x^2$, chia hai vế cho $x$ được $x=1$.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Hàng rào thật không phải là một đường thẳng, và trên tuyết thật thì chẳng ai thấy được một dải mảnh bằng sợi tóc có còn hay không. Với Oliver thì điều ấy không sao. Cậu không nhìn dải tuyết. Cậu hỏi nếu có nó thì sẽ kéo theo điều gì.
+**Không số nào là vô lý.** Căn bậc hai của tám từng mang tiếng xấu. Năm 1585, trong cuốn L'Arithmétique, Simon Stevin phàn nàn rằng các tác giả gọi những số như thế là vô lý, bất thường, không giải thích được. Ông đưa ra bốn luận điểm để cãi lại. Luận điểm thứ ba nói rằng căn nào cho trước cũng là một số, còn luận điểm thứ tư nói rằng không có số nào vô lý hay bất thường cả. Thời ấy người ta xem các loại số khác nhau là những thứ tách biệt, còn ông muốn tất cả chung một loại: số. Ông không chứng minh rằng căn có thật. Muốn thế phải có một quy tắc về điểm cuối của một tập hợp, mà phải hơn hai trăm năm nữa mới có người viết ra. Nhưng ông tin chắc rằng hàng rào ấy cắt được.
 
-Cái dấu trên cổng ở trong truyện thì cổ hơn ở ngoài đời. Những người xây kim tự tháp và ông Euclid (cái ông không có đuôi) đều phải làm mà không có nó. Tấm thẻ dưới đây kể nó được in lần đầu khi nào.
-
-Và cũng đừng quên các số âm. Bình phương của $-\sqrt2$ cũng là hai. Nhưng chẳng ai đặt một sợi dây dài như thế, và dấu $\sqrt{\phantom2}$ bao giờ cũng chỉ số không âm.
-
-## Trên bến tàu
-
-Cậu bé đã đội mũ và đứng ở cửa. "Còn một thứ nữa, của *ông ấy*," cậu nói.
-
-"Ông nào?"
-
-"Ông chồng. Ông ấy nghe thấy anh chị rồi. Qua cánh cửa ấy cái gì ông ấy cũng nghe, có điều ông ấy không ra. Em phải nói thế này." Cậu nhắm mắt lại cho khỏi sai. "Không cần dao. Cũng không cần chỉ, cũng chẳng cần hỏi cái nào đứng đầu. Ông ấy cũng đến được đấy, mà không đụng vào thứ gì. Mai anh chị đến, và đừng mang cái gì cắt được."
-
-"Thế bà nhà nói sai à?" Oliver hỏi.
-
-"Ông ấy không bao giờ nói thế. Ông ấy chỉ cưa to hơn thôi."
-
-Rồi cậu đặt một vật lên bàn, giữa những cái cốc. Đó là một chiếc hộp gỗ trắng, dài bằng bàn tay, đóng rất khéo, và không có khóa. Đầu bên trái có số 1 đóng bằng sắt nung, đầu bên phải có số 2. Lắc thì nghe lục cục.
-
-Alice bỏ khăn lau cốc xuống và mở ra.
-
-Trong hộp có một cái hộp.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Từ này ở đâu ra? · Cái móc của năm 1525**
-
-Người đầu tiên dùng dấu √ cho căn bậc hai là Christoff Rudolff, trong quyển sách đại số đầu tiên bằng tiếng Đức. Ông viết nó năm 1525, sách in ở Strasbourg, và người ta gọi nó là *Coss*. Từ ấy nghĩa là "cái vật", vì ngày xưa số chưa biết được gọi là cái vật. Trong sách có chỗ ông lấy 12 + √128 trừ đi 5 + √8, và còn lại 7 + √72. Khi cái dấu phải trùm lên nhiều hơn một số, ông đặt một dấu chấm sau nó. Chỗ ông đặt dấu chấm thì ngày nay ta có cái mái.
-
-*Nguồn: MacTutor, "Christoff Rudolff".*
-:::
-
-::: card
-**Lời của chính họ · Cái bàn thờ phải to gấp đôi**
-
-Có một chuyện xưa kể rằng dân đảo Delos hỏi một nhà tiên tri làm sao cho hết bệnh dịch. Họ phải xây một bàn thờ to gấp đôi, cùng hình dáng, và thợ của họ "rơi vào cảnh vô cùng bối rối". Thế là họ đi hỏi Plato. Ông nói rằng thần không cần bàn thờ, mà muốn "làm cho người Hy Lạp hổ thẹn vì đã lơ là toán học và coi thường hình học". Cạnh của bàn thờ ấy là căn bậc ba của hai. Nó chính là cái thùng của bác thợ bánh.
-
-*Nguồn: Theon xứ Smyrna, kể theo Eratosthenes, qua bản tiếng Anh của T. L. Heath; MacTutor, "Doubling the cube".*
-:::
-
-::: links
-**Truyện sau:** 1.6, *Những chiếc hộp khép dần*. Trong hộp có một cái hộp. Đoán xem trong cái ấy có gì.
-
-**Quay lại:** 1.3, *Vạch đầu tiên không quá nhỏ*. Ở đó Alice tìm ra chỗ ấy. Ở đây nó có bình phương.
-
-**Bưu thiếp từ ga S7** (Xưởng gạch lát): *"Oliver thân mến, chúng tôi có gạch cho một thửa, cho bốn thửa và cho chín thửa. Cho hai thửa thì chúng tôi gửi cháu cái kéo. Edmund & Sons, chi nhánh Xưởng Gạch."*
-
-**Bưu thiếp từ ga F1** (Chứng minh): *"Alice thân mến, chúng tôi nghe nói cháu đã không nói TẤT NHIÊN. Cánh cổng nhờ gửi lời hỏi thăm. Edmund & Sons, chi nhánh Vương quốc Vì Sao."*
-
-**Trong Math3 Handbook:** N1, mục 1.5, định lý `thm:reals-nth-root`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "The real numbers: Pythagoras to Stevin", MacTutor History of Mathematics Archive.*
