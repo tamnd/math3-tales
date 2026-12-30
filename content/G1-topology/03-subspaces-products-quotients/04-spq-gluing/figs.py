@@ -25,12 +25,12 @@ TEXT = {
                 'A road that parts at 0 for two inns. The blue piece and the orange piece have a dark piece in common',
                 'Six steps: side by side, rim to rim, a seam, a hat, two inns, and the question of the next tale']),
     'vi': dict(
-        white='bát trắng X', blue='bát xanh Y', crumb='mẩu bánh, hay vùng biển', sew='khâu', sphere='mặt cầu', upper='miếng xanh: đi lên', lower='miếng trắng: đi xuống', cloth='hai miếng vải ép phẳng',
+        white='bát trắng X', blue='bát xanh Y', crumb='bánh, hay biển', sew='khâu', sphere='mặt cầu', upper='miếng xanh: đi lên', lower='miếng trắng: đi xuống', cloth='hai miếng vải ép phẳng',
         rim='mép: độ cao 0', eight='điểm khâu vào điểm', bag='cả mép về một điểm', twice='mép quấn hai vòng quanh vòng', strips='mép khâu vào mép',
         results=['hình số tám', 'mặt cầu', 'mặt phẳng xạ ảnh', 'chai Klein'], tube='cái ống', hat='chiếc mũ', flat='ấn bẹp', lantern='đèn lồng', top='rút', bottom='rút cả hai',
-        maps=['bản thứ nhất', 'bản thứ hai'], sewn='có khâu', free='không khâu', road_new='con đường mới', inn1='quán xanh', inn2='quán cam',
+        maps=['bản thứ nhất', 'bản thứ hai'], sewn='khâu', free='không khâu', road_new='con đường mới', inn1='quán xanh', inn2='quán cam',
         keys=['quãng của Alice', 'quãng của Oliver', 'có trong cả hai'], rests='các chỗ nghỉ chân 1, 1/2, 1/3, 1/4, ...',
-        road=[('Để cạnh nhau', 'hai mà là một'), ('Miệng kề miệng', 'mặt cầu'), ('Đường nối', 'là ánh xạ f'), ('Chiếc mũ', 'thêm một chóp'),
+        road=[('Để cạnh nhau', 'hai thành một'), ('Miệng kề miệng', 'mặt cầu'), ('Đường nối', 'là ánh xạ f'), ('Chiếc mũ', 'thêm một chóp'),
               ('Hai quán trọ', 'không tách được'), ('Tiếp theo', 'bánh xe đồng')],
         titles=['Bát trắng và bát xanh để cạnh nhau, trong mỗi bát có một mảnh tròn viền nét đứt và một con kiến',
                 'Bát xanh úp phía trên bát trắng, có nét chấm nối miệng với miệng, và mặt cầu ghép được với cái ao nằm trên đường nối',
@@ -216,7 +216,11 @@ def draw(lang, t, num):
     s.ring(90, 353, 52, colour=BLUE, width=5, dash='')
     s.arrow(156, 353, 192, 353, INK, 2.2)
     s.ring(262, 353, 32, colour=INK, width=5, dash='')
-    s.curve(drape(262, 353, 41, 2, 15), BLUE, 4)
+    laps = drape(262, 353, 41, 2, 15)
+    s.curve(laps, BLUE, 4)
+    # half way along the rim the line is over its first place again: the points above and below on the rim land on one point
+    for x, y in ((90, 301), (90, 405), laps[0], laps[60], (262, 321)):
+        s.dot(x, y, ORANGE, 6)
     # two strips
     rim = [(k / 60, 0) for k in range(61)], [(k / 60, 1) for k in range(61)]
     for cx, yaw in ((432, .3), (616, 2.2)):
@@ -293,33 +297,30 @@ def draw(lang, t, num):
 
     # 7 two windows
     s = Sheet(700, 350)
-    cx, y, u, gap = 330, 150, 300, 26
-    def piece(reach, side, colour):
-        d = f'M{cx-reach*u:.0f} {y}H{cx-gap}Q{cx-gap/2} {y} {cx} {y-side*26}Q{cx+gap/2} {y} {cx+gap} {y}H{cx+reach*u:.0f}'
-        s.path(d, stroke=colour, width=17)
+    cx, y, u, gap = 330, 150, 300, 13
+    def piece(reach, colour):
+        s.path(f'M{cx-reach*u:.0f} {y}H{cx-gap}M{cx+gap} {y}H{cx+reach*u:.0f}', stroke=colour, width=17)
         for x in (cx - reach * u, cx + reach * u):
             s.line(x, y - 14, x, y + 14, colour, 2.4, '5 4')
     s.line(20, y, cx - gap, y, INK, 2)
     s.line(cx + gap, y, 680, y, INK, 2)
-    for side in (-1, 1):
-        s.path(f'M{cx-gap} {y}Q{cx-gap/2} {y} {cx} {y-side*26}Q{cx+gap/2} {y} {cx+gap} {y}', stroke=INK, width=2)
-    piece(.72, 1, BLUE)
-    piece(.4, -1, ORANGE)
+    piece(.72, BLUE)
+    piece(.4, ORANGE)
     for sign in (-1, 1):
-        s.line(cx + sign * (gap + 8), y, cx + sign * (.4 * u - 9), y, '#5b4a3a', 17)
+        s.line(cx + sign * gap, y, cx + sign * (.4 * u - 9), y, '#5b4a3a', 17)
     for n in range(1, 9):
         s.dot(cx + u / n, y, '#fff' if u / n < .4 * u else INK, 4)
     for n, name in ((1, '1'), (2, '1/2'), (3, '1/3')):
         s.text(cx + u / n, y + 34, name, size=15)
-    s.dot(cx, y - 26, BLUE, 7)
-    s.dot(cx, y + 26, ORANGE, 7)
-    inn(s, cx, y - 46, BLUE)
-    inn(s, cx, y + 70, ORANGE)
+    s.dot(cx, y - 11, BLUE, 8)
+    s.dot(cx, y + 11, ORANGE, 8)
+    inn(s, cx, y - 30, BLUE)
+    inn(s, cx, y + 55, ORANGE)
     s.add(kit.person('alice', cx - 60, y - 34, .55, 1))
     s.add(kit.person('oliver', cx - 60, y + 92, .55, 1))
-    s.text(cx + 28, y - 52, t['inn1'], BLUE, 'start', bold=True)
-    s.text(cx + 28, y + 68, t['inn2'], ORANGE, 'start', bold=True)
-    s.text(cx + u + 20, y - 24, t['rests'], at='end', size=14)
+    s.text(cx + 28, y - 36, t['inn1'], BLUE, 'start', bold=True)
+    s.text(cx + 28, y + 56, t['inn2'], ORANGE, 'start', bold=True)
+    s.text(cx + u + 20, y - 62, t['rests'], at='end', size=14)
     x = 60
     for name, colour in zip(t['keys'], (BLUE, ORANGE, '#5b4a3a'), strict=True):
         s.rect(x, 304, 34, 16, colour)

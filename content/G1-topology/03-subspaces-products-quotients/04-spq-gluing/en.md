@@ -23,7 +23,7 @@ With small worlds you can write the whole list. The small world from the ice cre
 | **$a$** | $a$ | $a,a'$ | $a,a',b'$ |
 | **$a,b$** | $a,b$ | $a,b,a'$ | $a,b,a',b'$ |
 
-Two points and two points make four, but three open sets and three open sets make nine. Look at the lower left corner of the table. The whole white copy is an open set, and so is the whole blue one. What remains when you take away an open set is closed. So the white copy is open and closed at the same time. For a door that would be odd. For a bowl it only means that no ant on its rim leans against the other bowl.
+Two points and two points make four, but three open sets and three open sets make nine. Look at the lower left corner of the table. The whole white copy is an open set, and so is the whole blue one. What remains when you take away an open set is closed. So the white copy is open and closed at the same time. A door cannot be that, but a set can. Here it only means that no ant on the rim of the white bowl leans against the blue one.
 
 ## Rim to rim
 
@@ -31,7 +31,7 @@ Now the needle can start. Each point of the blue rim is sewn to the point of the
 
 ![Figure 2. Point on point, rim to rim. The two halves of a pond meet at the seam, and the two bowls are a sphere.](figs/02-en.svg)
 
-The new world is the sphere $S^2$, the skin of a ball. To see that nothing has gone wrong, press both bowls flat. Each one is now a round piece of cloth, and each of its points has a place $(x,y)$ with $x^2+y^2\le1$. Send the point of the blue cloth at $(x,y)$ up to the height $\sqrt{1-x^2-y^2}$, and the point of the white cloth at the same place down to $-\sqrt{1-x^2-y^2}$. At the place $(0.6,0)$ that gives the heights $0.8$ and $-0.8$, two points of the sphere, one above the other.
+The new world is the sphere $S^2$, the skin of a ball. (The small 2 says that it is a surface.) To see that nothing has gone wrong, press both bowls flat. Each one is now a round piece of cloth, and each of its points has a place $(x,y)$ with $x^2+y^2\le1$. Send the point of the blue cloth at $(x,y)$ up to the height $\sqrt{1-x^2-y^2}$, and the point of the white cloth at the same place down to $-\sqrt{1-x^2-y^2}$. At the place $(0.6,0)$ that gives the heights $0.8$ and $-0.8$, two points of the sphere, one above the other.
 
 ![Figure 3. A cut through the sphere. Over the place 0.6 the blue cloth goes up to 0.8 and the white cloth goes down to −0.8. On the rim both heights are 0.](figs/03-en.svg)
 
@@ -41,7 +41,7 @@ On the rim $x^2+y^2=1$, and the root is 0. So the two cloths send a sewn pair of
 
 Möbius looked for something else to sew, and he found the hole in Oliver's sleeve. A round patch has a rim. But the sleeve is a cloth of its own, and the rim of the patch may come to lie anywhere on it. What must a tailor know before the first stitch? For each point of the rim, he must know the point of the sleeve on which it goes. That is a map.
 
-So let $A$ be the part of $X$ that is sewn, and let $f:A\to Y$ be continuous. Put $X$ and $Y$ side by side and glue each point $a$ of $A$ to the point $f(a)$. The new world is written $X\cup_fY$. The seam is the map $f$, and nobody says that it must send different points to different points. The rim may be pulled together to a single point, or go round a ring twice.
+So let $A$ be the part of $X$ that is sewn, and let $f:A\to Y$ be continuous. Put $X$ and $Y$ side by side and glue each point $a$ of $A$ to the point $f(a)$. The new world is written $X\cup_fY$. Take two rings, for example. Let $X$ be the first ring, let $A$ be one single point of it, and let $f$ send this point to a point of the second ring $Y$. One stitch, and $X\cup_fY$ is a figure eight. The seam is the map $f$, and nobody says that it must send different points to different points. The rim may be pulled together to a single point, or go round a ring twice.
 
 | What is sewn on | The part $A$ | Where $f$ sends it | The new world |
 |---|---|---|---|
@@ -51,11 +51,11 @@ So let $A$ be the part of $X$ that is sewn, and let $f:A\to Y$ be continuous. Pu
 | a round cloth | its rim | twice round a ring | the projective plane |
 | a Möbius strip | its one edge | to the edge of a second Möbius strip | the Klein bottle |
 
-Two spaces that are joined in one point are called a **wedge**, and the figure eight is the wedge $S^1\vee S^1$. The third line is the drawstring from the last tale. At the fifth line Oliver went quiet. He had used up a whole sheet on that bottle, and it was two strips and one seam.
+Two spaces that are joined in one point are called a **wedge**, and the figure eight is the wedge $S^1\vee S^1$. The third line is the drawstring from the last tale. The fourth is the projective plane, which we met there as well: a rim that goes twice round a ring is back at its first place after half its way, so each point of the rim meets the point opposite. At the fifth line Oliver went quiet. He had used up a whole sheet on that bottle, and it can be made from two strips. Puzzle 3 shows why.
 
-![Figure 4. Four seams. The blue part is sewn, and the arrow shows where it goes.](figs/04-en.svg)
+![Figure 4. The last four lines of the table. The blue part is sewn, and the arrow shows where it goes. At the lower left, two opposite points of the rim come to one point of the ring.](figs/04-en.svg)
 
-There is one more pattern that no tailor would leave out. Lay a ring at each height of a string, and you have a tube, which is the product of a ring and a string. Pull a string along its upper rim until the rim is one point. You get a party hat, and in general, for any space $X$, the **cone** $CX$. Put your hand on the hat and press it flat: it is a round cloth, with the tip in the middle. If you pull the lower rim together as well, you get a paper lantern, and that is once more a sphere.
+There is one more pattern that no tailor would leave out. Lay a ring at each height of a string, and you have a tube, which is the product of a ring and a string. Pull a string along its upper rim until the rim is one point. You get a party hat. Any space $X$ can take the place of the ring: put a copy of $X$ at each height, and pull the uppermost copy together to one point. The result is called the **cone** $CX$. Put your hand on the hat and press it flat: it is a round cloth, with the tip in the middle. If you pull the lower rim together as well, you get a paper lantern, and that is once more a sphere.
 
 ![Figure 5. A tube, a hat and a lantern. The upper rim becomes one point, and then the lower rim does.](figs/05-en.svg)
 
@@ -81,14 +81,14 @@ The children wanted to try the new road, and they agreed to meet at milestone 0 
 |     With one less than before.
 |
 | The clock struck four, the clock struck five.
-|     She ate his piece of pie.
+|     The cheese was cut for two.
 | He wondered when she would arrive
-|     And ate hers, by and by.
+|     And ate her half up too.
 |
-| At six they slammed two different doors
-|     And stood there, toe to toe,
-| For all the road that leads from yours
-|     Is mine as well, you know.
+| At six they left by different doors
+|     And stood there, toe to toe:
+| Two inns there are, two roofs, two floors,
+|     But just one road to go.
 :::
 
 "Where have you been?" asked Alice. "At milestone 0," said Oliver, "since three." Both had told the truth. They had been at two different points. Why did it feel like one? Ask for the neighbourhoods. A neighbourhood of the blue inn holds the inn and a piece of road on both sides of it, as short as you like. For the orange inn it is the same. But the road is the same road.
@@ -105,7 +105,7 @@ However short they make their pieces, the shorter one lies in both. On an ordina
 
 You cannot notice this in one inn alone. The blue inn with the whole road is a true copy of the line, and so is the orange one. The world is ordinary near each point, and it was sewn from two ordinary lines.
 
-What went wrong is the part $A$. The road without milestone 0 is not closed. It comes as near to 0 as you like, and 0 is not in it. A tailor would say that the hem was not sewn. That is why $A$ has to be closed in the pattern $X\cup_fY$, as the rim of a cloth is, or a single point of a ring. Then $Y$ lies in the new world as a closed part, with its own list of open sets, and the rest of $X$ lies there as an open part. We state this here and do not prove it.
+Look at the part $A$ of this seam. The road without milestone 0 is not closed. It comes as near to 0 as you like, and 0 is not in it. A tailor would say that the hem was not sewn. That is why $A$ has to be closed in the pattern $X\cup_fY$, as the rim of a cloth is, or a single point of a ring. A closed $A$ does not promise everything, since $X$ or $Y$ may already be odd worlds themselves. But it promises that both keep their shape: $Y$ lies in the new world as a closed part, the rest of $X$ lies there as an open part, and each of the two still has the open sets that it had before. We state this here and do not prove it.
 
 ## The road so far
 
@@ -174,10 +174,10 @@ The hat is pressed flat by the map $(p,t)\mapsto(1-t)\,p$, where $p$ is a point 
 
 ## History notes
 
-**The bottle on the windowsill.** Klein described his bottle in 1882. In the words that Konrad Polthier quotes, one inverts a piece of a rubber tube and lets it pass through itself, "so that outside and inside meet". As a schoolboy Polthier got a glass one from a friend who made glass for physics lessons. He filled it half with red water and used it as a thermometer. In the first cold night the air in it shrank and more air was sucked in. When the morning warmed it up again, the red water ran over the windowsill. A bottle that is sewn to itself has no inside in which to keep anything.
+**The bottle on the windowsill.** Klein described his bottle in 1882. In the words that Konrad Polthier quotes, one inverts a piece of a rubber tube and lets it pass through itself, "so that outside and inside meet". As a schoolboy Polthier got a glass one from a friend who made glass for physics lessons. He filled it half with red water and used it as a thermometer. In the first cold night the air in it shrank and more air was sucked in. When the morning warmed it up again, the red water ran over the windowsill. In a Klein bottle of glass no wall parts the inside from the outside, and the water had found the way.
 
 *Source: Konrad Polthier, "Imaging maths: Inside the Klein bottle", Plus Magazine, 1 September 2003.*
 
-**A name in two letters.** In 1949 Henry Whitehead gave a name to spaces that are built up piece by piece: CW complexes. The two letters stand for two conditions, "closure finiteness" and "weak topology". He was a man who talked mathematics best on a walk. When he inherited his mother's cattle, he and his wife bought a farm north of Oxford, and guests went over it with him and a dog that did not obey him much. The W is an old friend of ours. A set is open in the whole when its part in each piece is open, as with our two bowls.
+**A name in two letters.** In 1949 Henry Whitehead gave a name to spaces that are built up piece by piece: CW complexes. The two letters stand for two conditions, "closure finiteness" and "weak topology". He was a man who talked mathematics best on a walk. When he inherited his mother's cattle, he and his wife bought a farm north of Oxford, and guests went over it with him and a dog that did not obey him much. The C asks that each piece, together with its rim, meets only a finite number of the other pieces. The W is an old friend of ours: a set is open in the whole when its part in each piece, with the rim, is open there, as with our two bowls.
 
 *Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", letter C, and "Henry Whitehead", MacTutor History of Mathematics.*
