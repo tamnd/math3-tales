@@ -120,7 +120,7 @@ def mean(t, num):
     for k, m in enumerate(COUNT, 1):
         v = m / COUNT[m]
         s.dot(*p(k, v), ORANGE, 7)
-        s.text(p(k, v)[0] + 8, p(k, v)[1] + 25, num(v, 1), size=16, bold=True)
+        s.text(p(k, v)[0] + (8 if k < 6 else -4), p(k, v)[1] + 25, num(v, 1), size=16, bold=True)
         s.text(p(k, 0)[0], 322, t['zeros'][k - 1], size=15)
     s.text(92, 34, t['mean'], at='start', size=15)
     s.text(p(3.9, 0)[0], p(0, 11)[1], t['guide'], at='end', size=15)

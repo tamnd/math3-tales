@@ -17,7 +17,7 @@ The rule was old. Whoever lives at stone 2 also owns each second stone after it,
 
 ![Figure 1. The first thirty stones. A house stands where no earlier house has a claim. The lines below a stone show whether 2, 3 or 5 owns it.](figs/01-en.svg)
 
-A stone is free exactly when no smaller number except $1$ divides its number. So the houses stand at the **prime numbers**, and the cabbages grow at the composite ones.
+From stone 2 on, a stone is free exactly when no smaller number except $1$ divides its number. So the houses stand at the **prime numbers**, and the cabbages grow at the composite ones.
 
 ## An order for oil
 
@@ -74,19 +74,19 @@ So a single gap tells you almost nothing. If there is order on this road, it mus
 
 Alice looked at the last column of her table again. She added the line for stone 100,000, where one house comes for 10.4 stones, and then she did not write the numbers one below the other. She drew them.
 
-![Figure 4. The average distance between two houses, for 10, 100, 1,000 and so on. From 100 on, each new zero makes it larger by 2.0 to 2.3, and the points follow the direction of the grey line.](figs/04-en.svg)
+![Figure 4. The average distance between two houses, for 10, 100, 1,000 and so on. From 100 on, each new zero makes it larger by 2.0 to 2.3, and the points run beside the dashed grey line, most of them a little below it.](figs/04-en.svg)
 
-The first step is a little shorter. After that, each time the stone number gets one more zero, the average distance grows by about the same amount, by $2.0$ to $2.3$. The number is multiplied, and the distance is only added to. There is one function that behaves like this, the logarithm. The **natural logarithm** $\log x$ is the exponent that you must give to $e\approx2.718$ to get $x$. For each factor of 10 it grows by $\log10\approx2.303$.
+The first step is a little shorter. After that, each time the stone number gets one more zero, the average distance grows by about the same amount, by $2.0$ to $2.3$. Logarithms behave like this: multiply the number by 10, and the logarithm grows by a fixed amount. The size of this amount depends on the base. With the base $e\approx2.718$ it is $2.303$, which fits our table. This is the **natural logarithm**: $\log x$ is the exponent that you must give to $e$ to get $x$.
 
-So here is a guess: near stone $x$ there is, on average, one house for $\log x$ stones. For the count this means
+The table counts from the start of the road, where the houses are crowded. What about the houses near a far stone? Between 900,000 and 1,000,000 there are 7,224 houses, one for 13.8 stones. That is a little more than the 12.7 in the table, and $\log1{,}000{,}000$ is also about 13.8. So here is a guess: near stone $x$ there is, on average, one house for $\log x$ stones. Most stones up to $x$ have nearly the same logarithm as $x$, so for the whole count this means roughly
 
 $$\pi(x)\approx\frac{x}{\log x}.$$
 
-For 100 stones the formula gives 22 houses, and there are 25. For 1,000 it gives 145, and there are 168. For a million it gives 72,382, which is 8 percent too few. That is good enough for a guess, and too poor for a merchant. A table that fits is also not a reason. This chapter will find reasons, and at its end we shall see what the sign $\approx$ is allowed to mean here.
+For 100 stones the formula gives 22 houses, and there are 25. For 1,000 it gives 145, and there are 168. For a million it gives 72,382, which is 8 percent too few. That is good for a guess, but a table that fits is not a reason. This chapter will find reasons, and at its end we shall see what the sign $\approx$ is allowed to mean here.
 
 It says nothing about one single stone. It does not even promise that each hundred stones have fewer houses than the hundred before. In the first ten hundreds there are 25, 21, 16, 16, 17, 14, 16, 14, 15 and 14 houses. The fifth hundred has more than the fourth, and nobody has done anything wrong.
 
-![Figure 5. The houses in each of the first ten hundreds. The numbers go down, but not at each step. The dashed marks show what the logarithm expects.](figs/05-en.svg)
+![Figure 5. The houses in each of the first ten hundreds. The numbers go down, but not at each step. The dashed marks show what the logarithm expects. In the first hundred it expects 30, which is five too many.](figs/05-en.svg)
 
 ## A weight at each house
 
@@ -94,13 +94,13 @@ There is a way to make the staircase straight. Near stone $p$ there is about one
 
 $$\theta(10)=\log2+\log3+\log5+\log7=\log210\approx5.35.$$
 
-A sum of logarithms is the logarithm of the product. So $\theta(x)$ knows how large the product of all the houses is, and this will be of use to us, because the size of a product can be estimated without a list of its factors.
+Why is this $\log210$? When powers of $e$ are multiplied, their exponents are added. So $\log2+\log3=\log6$, in numbers $0.69+1.10=1.79$, and a sum of logarithms is always the logarithm of the product. This means that $\theta(x)$ measures the size of the product of all the houses. We shall need this, because the size of a product can be estimated without a list of its factors.
 
 A second sum hangs a weight at some cabbage stones too. If a stone is a power of a prime, such as $4$, $8$ or $9$, it gets the weight of that prime. This sum is $\psi(x)$ (say "psi"). Up to stone 10 the 2 counts at 2, 4 and 8, the 3 counts at 3 and 9, and 5 and 7 count once:
 
 $$\psi(10)=\log(2^3\cdot3^2\cdot5\cdot7)=\log2520\approx7.83.$$
 
-And 2520 is the smallest number that all of 1, 2, 3 up to 10 divide. It needs three twos because of the 8, and two threes because of the 9. So $\psi(x)$ is the logarithm of the least common multiple of all the stones up to $x$. Here it comes straight out of the rule of these hills, which is to ask what divides.
+And 2520 is the smallest number that all of 1, 2, 3 up to 10 divide. It needs three twos because of the 8, and two threes because of the 9. So $\psi(x)$ is the logarithm of the least common multiple of all the stones up to $x$.
 
 ![Figure 6. The two sums of weights up to stone 100. Both stairs stay near the grey line, on which each stone counts for exactly 1.](figs/06-en.svg)
 
@@ -127,7 +127,7 @@ Oliver took down his sign and wrote something else on the back of it:
 | It's hard to find a stone your own.
 |
 | Two lamps may shine as near as twins,
-| Or dark may last till patience thins.
+| And then a long dark part begins.
 | But take the mean, and you will see:
 | Each further nought adds two point three.
 |
@@ -137,7 +137,7 @@ Oliver took down his sign and wrote something else on the back of it:
 | Do hammer softly, my dear friend.
 :::
 
-The order still had an empty line. To count the houses up to a million, one stone after the other, would take Tullakarr longer than the oil would last. What they needed was a number whose size they knew, and which had the houses in it. At stone 100 there is a gate, and over the gate somebody has carved the product of all the stones up to there. It has 158 digits. How often is a prime in a number that nobody has ever worked out?
+Alice's table ends at a million, and the road does not. Further out they could only guess. What they needed was a number whose size they knew, and which had the houses in it. At stone 100 there is a gate, and over the gate somebody has carved the product of all the stones up to there. It has 158 digits. How often is a prime in a number that nobody has ever worked out?
 
 ## The mathematical secret
 
@@ -181,6 +181,6 @@ Why does $n!+d$ have the divisor $d$ when $d$ is one of $2,\dots,n$? Both parts 
 
 *Source: Y. Tschinkel, "About the cover: On the distribution of primes, Gauss' tables", Bulletin of the American Mathematical Society 43, 2006, with the letter to J. F. Encke.*
 
-**Nine and two.** How badly behaved is the road on a short piece of it? There are 9 primes in the hundred numbers just before 10,000,000. There are 2 in the hundred just after. The logarithm expects about 6 in both. The two hundreds lie side by side, and no rule that looks only at the size of a number can tell them apart. The order that the table shows belongs to long stretches of the road, and each short stretch does as it pleases.
+**Nine and two.** How badly behaved is the road on a short piece of it? There are 9 primes in the hundred numbers just before 10,000,000. There are 2 in the hundred just after. The logarithm expects about 6 in both. The two hundreds lie side by side, and no rule that looks only at the size of a number can tell them apart. The order that the table shows belongs to long stretches of the road.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Prime numbers", MacTutor.*

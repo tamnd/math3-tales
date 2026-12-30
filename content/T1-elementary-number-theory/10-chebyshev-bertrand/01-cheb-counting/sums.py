@@ -67,6 +67,11 @@ if __name__ == '__main__':
     assert round(log(10), 3) == 2.303
     assert [round(x / log(x)) for x in (100, 1000, 1_000_000)] == [22, 145, 72_382]
     assert round(100 * (1 - 72_382 / 78_498)) == 8
+    # near a million, and the first hundred by the logarithm
+    near = COUNT[1_000_000] - pi(900_000)
+    assert near == 7224 and round(100_000 / near, 1) == round(log(1_000_000), 1) == 13.8
+    assert round(sum(1 / log(m) for m in range(2, 100))) == 30
+    assert round(log(2), 2) == 0.69 and round(log(3), 2) == 1.10 and round(log(6), 2) == 1.79
     assert BLOCKS == [25, 21, 16, 16, 17, 14, 16, 14, 15, 14] and sum(BLOCKS) == 168
     # the weights
     assert prod((2, 3, 5, 7)) == 210 and round(theta(10), 2) == round(log(210), 2) == 5.35
