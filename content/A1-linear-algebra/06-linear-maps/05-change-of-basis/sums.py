@@ -42,6 +42,11 @@ if __name__ == '__main__':
     turn = [[1, -2], [2, 1]]
     assert use(MIRROR, U1) == U1 and use(MIRROR, U2) == (2, -1) and times(MIRROR, MIRROR) == ONE
     assert times(MIRROR, turn) == times(turn, FLIP)
+    for v, (a, b) in (((1, 0), (F(1, 5), F(-2, 5))), ((0, 1), (F(2, 5), F(1, 5)))):
+        assert tuple(a * x + b * y for x, y in zip(U1, U2, strict=True)) == v
+        assert tuple(a * x - b * y for x, y in zip(U1, U2, strict=True)) == use(MIRROR, v)
+    x, y = [[1, 2], [3, 4]], [[0, 1], [5, 1]]
+    assert trace(times(x, y)) == 1 * 0 + 2 * 5 + 3 * 1 + 4 * 1 == 17 == 0 * 1 + 1 * 3 + 5 * 2 + 1 * 4 == trace(times(y, x))
     # think about it
     q = [[2, 1], [1, 1]]
     assert use(q, (-1, 5)) == (3, 4)

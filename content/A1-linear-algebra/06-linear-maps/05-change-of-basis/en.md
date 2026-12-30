@@ -3,9 +3,9 @@ title: One Gate, Two Descriptions
 form: 2
 ---
 
-Professor Abel read both plans, held them against the light, and asked in which corner of the workshop the draughtsmen had been sitting.
+Professor Abel, the old mathematician who came to the shop on most evenings, read both plans, held them against the light, and asked in which corner of the workshop the draughtsmen had been sitting.
 
-It was a strange question, but Edmund knew the answer, because he had paid for the furniture. The first draughtsman had sat on a chair with his back to the wall. The second had drawn everything from a hammock, which hung slantwise across the room from one corner to the other. Both had measured the same gate. Here are their plans:
+It was a strange question, but Edmund knew the answer, because he had paid for the furniture. The first draughtsman had sat on a chair with his back to the wall. The second had drawn everything from a hammock, which hung slantwise across the room from one corner to the other. Both had measured the same gate. Each plan was a matrix, like the ones on Alice's small paper:
 
 $$A=\begin{pmatrix}2&1\\1&2\end{pmatrix}\qquad\text{and}\qquad B=\begin{pmatrix}3&0\\0&1\end{pmatrix}$$
 
@@ -15,13 +15,13 @@ Is that right? Can one arrow come out of one gate at two different places?
 
 ## One arrow, two pairs of numbers
 
-Alice lay down in the hammock. From there the floor looked different. The man in the hammock had not counted steps to the right and steps forward. His first step went along the hammock, and his second step went straight across it. On the floor these two are the arrows $\mathbf b_1=(1,1)$ and $\mathbf b_2=(1,-1)$. They are a basis too, as good as any.
+Alice lay down in the hammock. From there the floor looked different. The man in the hammock had not counted steps to the right and steps forward. His first step went along the hammock, and his second step went straight across it. On the floor these two are the arrows $\mathbf b_1=(1,1)$ and $\mathbf b_2=(1,-1)$. They are a basis too.
 
 Now take the arrow that the wall calls $(3,1)$. From the hammock it is $2$ steps along and $1$ step across, because
 
 $$2\,(1,1)+1\,(1,-1)=(3,1)$$
 
-![Figure 1. One arrow on the floor. From the wall it is 3 and 1, from the hammock it is 2 and 1.](figs/01-en.svg)
+![Figure 1. One arrow on the floor. From the wall it is 3 and 1, from the hammock it is 2 and 1. The dashed lines on the right mark the steps of the hammock.](figs/01-en.svg)
 
 The arrow has not moved. Only the numbers are different, because numbers count steps, and the two men use different steps. That was Oliver's mistake: he gave both plans the same numbers, and so he gave them two different arrows. In the hammock $(3,1)$ means $3(1,1)+(1,-1)$, and that is the arrow $(4,2)$ on the floor.
 
@@ -31,13 +31,13 @@ The arrow has not moved. Only the numbers are different, because numbers count s
 | "From here," said the man with his back to the wall,
 | "I count three to the right, and then one, and that's all."
 | "From here," said the man in the hammock, "I see
-| Just two and then one, and that's plenty for me."
+| Two steps along canvas, and one across me."
 |
-| They argued till supper. The arrow lay there.
-| It pointed as always. It just didn't care.
+| They argued till supper. The arrow lay there
+| And pointed as always between wall and chair.
 :::
 
-So we must translate before we compare. The hammock plan gets the hammock numbers $(2,1)$, and it answers $(6,1)$. That is an answer in hammock numbers. On the floor it means $6(1,1)+1(1,-1)=(7,5)$, which is the place that the first plan gave. One gate, one arrow, one result. Edmund tore up the letter.
+So we must translate before we compare. The hammock plan gets the hammock numbers $(2,1)$, and it answers $(6,1)$. That is an answer in hammock numbers. On the floor it means $6(1,1)+1(1,-1)=(7,5)$, which is the place that the first plan gave. Edmund tore up the letter.
 
 | | From the wall | From the hammock |
 |---|---|---|
@@ -51,7 +51,7 @@ The translation can itself be written down as a matrix. Put the two hammock arro
 
 $$P=\begin{pmatrix}1&1\\1&-1\end{pmatrix},\qquad P\begin{pmatrix}2\\1\end{pmatrix}=\begin{pmatrix}3\\1\end{pmatrix}$$
 
-This is the **change of basis matrix**. It takes hammock numbers and gives wall numbers. Many people expect the opposite, since the hammock arrows are written in it. But look at what it does: it takes so much of the first hammock arrow and so much of the second, and tells you where on the floor you are.
+This is the **change of basis matrix**. It takes hammock numbers and gives wall numbers. Many people expect the opposite, since the hammock arrows are written in it. But look at what it does with $(2,1)$. It takes the first hammock arrow $(1,1)$ twice and the second one $(1,-1)$ once, and so it arrives at $(3,1)$, the place on the floor as the wall counts it.
 
 For the way back we need the inverse matrix $P^{-1}$, which undoes what $P$ has done. Here it takes half the sum and half the difference of the two wall numbers. From $(3,1)$ it makes $\frac{3+1}{2}=2$ and $\frac{3-1}{2}=1$.
 
@@ -61,7 +61,7 @@ $$B=P^{-1}AP$$
 
 ![Figure 2. Two ways from the hammock numbers of an arrow to the hammock numbers of its result. Both end at (6, 1).](figs/02-en.svg)
 
-It is what an interpreter does when a guest wants to buy bread in a foreign town. The question is translated, the baker answers in his own language, and the answer is translated back. Nobody bakes a second loaf.
+So $P$ and $P^{-1}$ do the work of an interpreter between the two draughtsmen.
 
 ## Why anyone would lie in a hammock
 
@@ -71,11 +71,15 @@ Look at the second plan again. Its zeros say something. A step along the hammock
 
 It also saves work. Suppose that ten such gates stand in a row. From the wall you must use the matrix $A$ ten times. From the hammock you multiply the first number ten times by $3$ and leave the second alone. So $(2,1)$ becomes $(2\cdot 59\,049,\ 1)$, since $3^{10}=59\,049$. Then you translate once, and the arrow is $(118\,099,\ 118\,097)$.
 
-Often one goes the other way: the good basis is easy to see, and the plan for the wall is wanted. In the tailor's shop hangs a mirror along the slanted line $y=2x$. What does it do to an arrow? The arrow $(1,2)$ lies along the mirror and stays. The arrow $(-2,1)$ stands square to it and is turned round. In this basis the matrix has only $1$ and $-1$ on the slanting line and zeros elsewhere. Now $P$ has the columns $(1,2)$ and $(-2,1)$, and the way from $B$ back to $A$ is $A=PBP^{-1}$. It gives
+Often one goes the other way: the good basis is easy to see, and the plan for the wall is wanted. In the tailor's shop hangs a mirror along the slanted line $y=2x$. What does it do to an arrow? The arrow $(1,2)$ lies along the mirror and stays. The arrow $(-2,1)$ stands square to it and is turned round. These two are the good basis. For the plan of the wall we ask where $(1,0)$ and $(0,1)$ go. First we write $(1,0)$ in the good basis, then the mirror turns the second part round, and then we add up on the floor:
+
+$$(1,0)=\tfrac15(1,2)-\tfrac25(-2,1)\quad\longrightarrow\quad\tfrac15(1,2)+\tfrac25(-2,1)=\left(-\tfrac35,\tfrac45\right)$$
+
+In the same way $(0,1)=\frac25(1,2)+\frac15(-2,1)$ goes to $\frac25(1,2)-\frac15(-2,1)=\left(\frac45,\frac35\right)$. These are the two columns:
 
 $$A=\frac15\begin{pmatrix}-3&4\\4&3\end{pmatrix}$$
 
-These numbers would be hard to guess. You can test them on the arrow $(1,2)$: $\frac15(-3+8,\ 4+6)=(1,2)$.
+The three steps were a translation, the work in the good basis, and a translation back. With $P$ for the matrix with the columns $(1,2)$ and $(-2,1)$, and $B$ for the plan in the good basis, they are $A=PBP^{-1}$.
 
 ![Figure 4. The slanted mirror. The arrow along it stays, the arrow square to it turns round.](figs/04-en.svg)
 
@@ -88,10 +92,14 @@ Two square matrices $A$ and $B$ with $B=P^{-1}AP$ are called **similar**. They a
 | | Plan $A$ | Plan $B$ | Compared |
 |---|---|---|---|
 | Single numbers | $2,1,1,2$ | $3,0,0,1$ | differ |
-| Sum along the slanting line | $2+2=4$ | $3+1=4$ | the same |
+| Sum along the main diagonal | $2+2=4$ | $3+1=4$ | the same |
 | Rank | $2$ | $2$ | the same |
 
-The sum along the slanting line from the top left to the bottom right is called the **trace**. It is always the same in similar matrices, and so is the rank. For the rank the reason is short: it counts the directions that come out, and those belong to the gate and not to the paper. For the trace there is a small rule: the trace of $XY$ is the trace of $YX$, since both are the sum of the same products. So the $P$ on the right may walk round to the left, where it meets $P^{-1}$, and the two cancel.
+The main diagonal is the slanting line from the top left to the bottom right, and the sum along it is called the **trace**. It is always the same in similar matrices, and so is the rank. For the rank the reason is short: it counts the directions that come out, and those belong to the gate and not to the paper. For the trace there is a small rule: $XY$ and $YX$ have the same trace. Try it with
+
+$$X=\begin{pmatrix}1&2\\3&4\end{pmatrix}\qquad\text{and}\qquad Y=\begin{pmatrix}0&1\\5&1\end{pmatrix}$$
+
+The trace of $XY$ is $(1\cdot0+2\cdot5)+(3\cdot1+4\cdot1)=17$, and the trace of $YX$ is $(0\cdot1+1\cdot3)+(5\cdot2+1\cdot4)=17$. They are the same four products, added in another order, and it is so for all square matrices. Now let $X$ be $P^{-1}$ and let $Y$ be $AP$. Then $P^{-1}AP$ has the same trace as $APP^{-1}$, and that is $A$, because $PP^{-1}$ changes nothing.
 
 Edmund now wanted to put away all plans with the same trace and the same rank as one gate. Alice laid two of them on the table:
 
@@ -105,22 +113,22 @@ Both have trace $2$ and rank $2$. The first gate leaves everything in its place,
 
 ![Figure 6. Wall, hammock and the way between them.](figs/06-en.svg)
 
-The bill was right. There is one gate and there are two plans, and each of them is true in its own numbers. Edmund pinned them side by side on the wall, with $P$ between them, and Alice added:
+The bill was right. There is one gate, and there are two plans of it. Edmund pinned them side by side on the wall, with $P$ between them, and Alice added:
 
 ::: {.verse}
 **The Interpreter**
 
 | Translate the numbers, work the plan,
-| Translate them back, and then you can
-| Be certain that the place you've got
-| Is still the one and only spot.
+| Translate the answer: then you can
+| Compare it with the other sheet,
+| And at one place the two will meet.
 | Two plans may differ, line by line,
-| And both of them be right and fine.
+| And yet describe one gate's design.
 | But when their traces disagree,
 | You have two gates there, certainly.
 :::
 
-That evening the cloakroom of the hall was full of coats, and on each coat there was a ticket. A coat is not a ticket. Yet Edmund ran the whole cloakroom from his chair, looking at nothing but the tickets. Can a whole world be another world in disguise?
+That evening the cloakroom of the hall was full of coats, and on each coat there was a ticket. Edmund ran the whole cloakroom from his chair and looked at nothing but the tickets. When can one thing stand for another so well that nothing gets lost?
 
 ## The mathematical secret
 
@@ -138,7 +146,7 @@ $P^{-1}$ is read "$P$ inverse". It is the matrix that takes back what $P$ does, 
 |---|---|---|
 | New coordinates | One arrow, seen from the wall and from the hammock | Tell the arrow from its numbers |
 | $P$ | The hammock arrows as columns | From new numbers to old ones |
-| $P^{-1}AP$ | Translate, let the baker answer, translate back | Get a plan for another basis |
+| $P^{-1}AP$ | Translate, use the plan, translate back | Get a plan for another basis |
 | A basis that fits | The hammock along which the gate only stretches | See what a gate does, and repeat it cheaply |
 | Trace and rank | What both plans have in common | Prove that two gates differ |
 | False twins | A square that stays and a square that leans | Remember that equal traces prove nothing |

@@ -3,9 +3,9 @@ title: Một cánh cổng, hai lời tả
 form: 2
 ---
 
-Giáo sư Abel đọc hai bản vẽ, giơ lên soi trước đèn, rồi hỏi lúc vẽ thì hai người thợ ngồi ở góc nào của xưởng.
+Giáo sư Abel, nhà toán học già tối nào cũng ghé tiệm, đọc hai bản vẽ, giơ lên soi trước đèn, rồi hỏi lúc vẽ thì hai người thợ ngồi ở góc nào của xưởng.
 
-Câu hỏi thật lạ, nhưng ông Edmund trả lời được ngay, vì chính ông trả tiền mua đồ đạc cho xưởng ấy. Người thợ thứ nhất ngồi ghế, lưng tựa vào tường. Người thứ hai nằm võng mà vẽ, và cái võng mắc chéo từ góc phòng này sang góc phòng kia. Cả hai đo cùng một cánh cổng. Đây là hai bản vẽ:
+Câu hỏi thật lạ, nhưng ông Edmund trả lời được ngay, vì chính ông trả tiền mua đồ đạc cho xưởng ấy. Người thợ thứ nhất ngồi ghế, lưng tựa vào tường. Người thứ hai nằm võng mà vẽ, và cái võng mắc chéo từ góc phòng này sang góc phòng kia. Cả hai đo cùng một cánh cổng. Mỗi bản vẽ là một ma trận, giống như trên mảnh giấy nhỏ của Alice:
 
 $$A=\begin{pmatrix}2&1\\1&2\end{pmatrix}\qquad\text{và}\qquad B=\begin{pmatrix}3&0\\0&1\end{pmatrix}$$
 
@@ -15,28 +15,28 @@ Có đúng thế không? Một mũi tên qua một cánh cổng mà ra được 
 
 ## Một mũi tên, hai cặp số
 
-Alice trèo lên võng nằm thử. Từ đó nhìn xuống, sàn nhà trông khác hẳn. Người nằm võng không đếm bước sang phải và bước lên trước. Bước thứ nhất của anh ta đi dọc theo võng, bước thứ hai đi ngang qua võng. Trên sàn, hai bước ấy là hai mũi tên $\mathbf b_1=(1,1)$ và $\mathbf b_2=(1,-1)$. Chúng cũng là một cơ sở, chẳng kém gì cơ sở nào.
+Alice trèo lên võng nằm thử. Từ đó nhìn xuống, sàn nhà trông khác hẳn. Người nằm võng không đếm bước sang phải và bước lên trước. Bước thứ nhất của anh ta đi dọc theo võng, bước thứ hai đi ngang qua võng. Trên sàn, hai bước ấy là hai mũi tên $\mathbf b_1=(1,1)$ và $\mathbf b_2=(1,-1)$, và hai mũi tên này cũng là một cơ sở.
 
-Bây giờ lấy mũi tên mà người ngồi bên tường gọi là $(3,1)$. Từ trên võng, nó là $2$ bước dọc và $1$ bước ngang, vì
+Bây giờ lấy mũi tên mà người ngồi bên tường gọi là $(3,1)$. Đếm từ trên võng thì được $2$ bước dọc và $1$ bước ngang, vì
 
 $$2\,(1,1)+1\,(1,-1)=(3,1)$$
 
-![Hình 1. Cùng một mũi tên trên sàn. Từ bên tường thì đếm được 3 và 1, từ trên võng thì đếm được 2 và 1.](figs/01-vi.svg)
+![Hình 1. Cùng một mũi tên trên sàn. Từ bên tường thì đếm được 3 và 1, từ trên võng thì đếm được 2 và 1. Những đường nét đứt bên phải kẻ theo bước của người nằm võng.](figs/01-vi.svg)
 
-Mũi tên không hề nhúc nhích. Chỉ có con số là khác, vì con số đếm số bước, mà hai người bước theo hai kiểu. Oliver nhầm đúng ở chỗ ấy: cậu đưa cho hai bản vẽ cùng một cặp số, thành ra đưa hai mũi tên khác nhau. Theo cách đếm trên võng, $(3,1)$ là $3(1,1)+(1,-1)$, tức là mũi tên $(4,2)$ trên sàn.
+Mũi tên không hề nhúc nhích. Chỉ có con số là khác, vì hai người đếm theo hai kiểu bước. Oliver nhầm đúng ở chỗ ấy: cậu đưa cho hai bản vẽ cùng một cặp số, thành ra đưa hai mũi tên khác nhau. Theo cách đếm trên võng, $(3,1)$ là $3(1,1)+(1,-1)$, tức là mũi tên $(4,2)$ trên sàn.
 
 ::: {.verse}
 **Nằm võng**
 
 | Người ngồi tựa vách đếm ra:
-| "Sang ngang ba bước, lên là một thôi."
-| Người trên võng cũng xen lời:
-| "Theo tôi hai dọc, và rồi một ngang."
-| Cãi nhau đến lúc đèn vàng,
-| Mũi tên nằm đó, chẳng màng ai hơn.
+| "Ba ngang, một dọc, thế là tới nơi."
+| Người trên võng cũng góp lời:
+| "Hai theo dọc võng, một thôi là ngang."
+| Cãi nhau tới lúc đêm sang,
+| Mũi tên nằm đó, mơ màng ngủ ngon.
 :::
 
-Vậy phải dịch trước rồi mới so sánh. Bản vẽ trên võng cần cặp số của võng là $(2,1)$, và nó trả lời $(6,1)$. Câu trả lời ấy cũng theo cách đếm trên võng. Trên sàn, đó là $6(1,1)+1(1,-1)=(7,5)$, đúng chỗ mà bản thứ nhất đã chỉ. Một cổng, một mũi tên, một kết quả. Ông Edmund xé lá thư.
+Vậy phải dịch trước rồi mới so sánh. Bản vẽ trên võng phải nhận cặp số đếm từ trên võng, là $(2,1)$, và trả lời $(6,1)$. Câu trả lời ấy cũng theo cách đếm trên võng. Trên sàn, đó là $6(1,1)+1(1,-1)=(7,5)$, đúng chỗ mà bản thứ nhất đã chỉ. Ông Edmund xé lá thư.
 
 | | Từ bên tường | Từ trên võng |
 |---|---|---|
@@ -50,47 +50,55 @@ Việc phiên dịch cũng ghi lại được bằng một ma trận. Ta viết 
 
 $$P=\begin{pmatrix}1&1\\1&-1\end{pmatrix},\qquad P\begin{pmatrix}2\\1\end{pmatrix}=\begin{pmatrix}3\\1\end{pmatrix}$$
 
-Đây là **ma trận chuyển cơ sở**. Nó nhận số của võng và cho ra số của tường. Nhiều người tưởng ngược lại, vì thấy trong ma trận ghi các mũi tên của võng. Nhưng thử xem nó làm gì: nó lấy mũi tên thứ nhất của võng ngần này lần, mũi tên thứ hai ngần kia lần, rồi cho biết ta đang đứng chỗ nào trên sàn.
+Đây là **ma trận chuyển cơ sở**. Đưa vào cặp số đếm từ trên võng, $P$ trả lại cặp số đếm từ bên tường. Nhiều người tưởng ngược lại, vì thấy trong ma trận ghi các mũi tên của võng. Nhưng thử xem $P$ làm gì với $(2,1)$: lấy mũi tên dọc võng $(1,1)$ hai lần, mũi tên ngang võng $(1,-1)$ một lần, thế là tới $(3,1)$, đúng chỗ ấy trên sàn theo cách đếm từ bên tường.
 
-Để dịch ngược lại, ta cần ma trận nghịch đảo $P^{-1}$, là ma trận xóa đi việc mà $P$ đã làm. Ở đây nó lấy nửa tổng và nửa hiệu hai con số của tường. Từ $(3,1)$ nó cho $\frac{3+1}{2}=2$ và $\frac{3-1}{2}=1$.
+Để dịch ngược lại, ta cần ma trận nghịch đảo $P^{-1}$, là ma trận xóa đi việc mà $P$ đã làm. Ở đây $P^{-1}$ lấy nửa tổng và nửa hiệu của hai số đếm từ bên tường. Từ $(3,1)$ ta được $\frac{3+1}{2}=2$ và $\frac{3-1}{2}=1$.
 
-Giờ thì không cần ra chỗ cánh cổng cũng làm được bản vẽ này từ bản vẽ kia. Bắt đầu bằng số của võng. Dùng $P$ dịch sang số của tường. Để bản vẽ thứ nhất $A$ làm việc của mình. Dùng $P^{-1}$ dịch câu trả lời trở lại. Ma trận nào làm trước thì đứng bên phải, nên
+Giờ thì không cần ra chỗ cánh cổng cũng làm được bản vẽ này từ bản vẽ kia. Bắt đầu bằng cặp số đếm từ trên võng. Dùng $P$ dịch cho người ngồi bên tường. Rồi cho qua bản vẽ $A$. Sau cùng dùng $P^{-1}$ dịch câu trả lời trở lại. Ma trận nào làm trước thì đứng bên phải, nên
 
 $$B=P^{-1}AP$$
 
 ![Hình 2. Hai lối đi từ cặp số trên võng của mũi tên đến cặp số trên võng của kết quả. Cả hai đều tới (6, 1).](figs/02-vi.svg)
 
-Người phiên dịch cũng làm như vậy khi khách lạ vào một thị trấn mua bánh mì. Câu hỏi được dịch sang tiếng ở đó, bà hàng bánh trả lời bằng tiếng của bà, rồi câu trả lời được dịch lại cho khách. Trong lò vẫn chỉ có một ổ bánh.
+Vậy $P$ và $P^{-1}$ làm người phiên dịch giữa hai người thợ.
 
 ## Nằm võng để làm gì
 
 Hãy nhìn lại bản vẽ thứ hai. Mấy số $0$ trong đó cho ta biết nhiều điều. Bước dọc theo võng đi ra dài gấp ba, vẫn theo hướng cũ. Bước ngang qua võng đi ra y như lúc vào. Cả cánh cổng chỉ có thế, liếc qua là biết. Trong bản vẽ thứ nhất, hai hướng trộn vào nhau, nhìn vào khó mà đoán ra.
 
-![Hình 3. Hai bước của tường đi ra đều đổi hướng. Hai bước của võng vẫn giữ hướng của mình.](figs/03-vi.svg)
+![Hình 3. Bên trái: bước sang phải và bước lên trước, qua cổng đều đổi hướng. Bên phải: bước dọc võng và bước ngang võng, qua cổng vẫn giữ hướng.](figs/03-vi.svg)
 
 Làm thế còn đỡ tốn công. Giả sử có mười cánh cổng như vậy đứng thành hàng. Ngồi bên tường thì phải dùng ma trận $A$ mười lần. Nằm trên võng thì chỉ việc nhân số thứ nhất với $3$ mười lần, còn số thứ hai để yên. Vậy $(2,1)$ thành $(2\cdot 59\,049,\ 1)$, vì $3^{10}=59\,049$. Sau đó dịch một lần, và mũi tên là $(118\,099,\ 118\,097)$.
 
-Nhiều khi ta đi theo chiều ngược lại: cơ sở tốt thì thấy ngay, còn cái cần tìm là bản vẽ theo tường. Trong tiệm may có một tấm gương đặt chéo theo đường $y=2x$. Gương làm gì với một mũi tên? Mũi tên $(1,2)$ nằm dọc theo gương nên giữ nguyên. Mũi tên $(-2,1)$ vuông góc với gương nên bị quay ngược lại. Theo cơ sở này, ma trận chỉ có $1$ và $-1$ trên đường chéo, còn lại toàn số $0$. Bây giờ $P$ có hai cột $(1,2)$ và $(-2,1)$, và đường đi từ $B$ trở về $A$ là $A=PBP^{-1}$. Kết quả là
+Nhiều khi ta đi theo chiều ngược lại: cơ sở tốt thì thấy ngay, còn cái cần tìm là bản vẽ của người ngồi bên tường. Trong tiệm may có một tấm gương đặt chéo theo đường $y=2x$. Gương làm gì với một mũi tên? Mũi tên $(1,2)$ nằm dọc theo gương nên giữ nguyên. Mũi tên $(-2,1)$ vuông góc với gương nên bị quay ngược lại. Hai mũi tên ấy là cơ sở tốt. Muốn có bản vẽ của người bên tường, ta phải hỏi $(1,0)$ và $(0,1)$ tới đâu. Trước hết viết $(1,0)$ theo cơ sở tốt, rồi để gương quay ngược phần thứ hai, sau đó cộng lại trên sàn:
+
+$$(1,0)=\tfrac15(1,2)-\tfrac25(-2,1)\quad\longrightarrow\quad\tfrac15(1,2)+\tfrac25(-2,1)=\left(-\tfrac35;\tfrac45\right)$$
+
+Cũng làm như thế, $(0,1)=\frac25(1,2)+\frac15(-2,1)$ đi tới $\frac25(1,2)-\frac15(-2,1)=\left(\frac45;\frac35\right)$. Đó là hai cột cần tìm:
 
 $$A=\frac15\begin{pmatrix}-3&4\\4&3\end{pmatrix}$$
 
-Những con số này thì khó mà đoán được. Ta có thể thử lại với mũi tên $(1,2)$: $\frac15(-3+8,\ 4+6)=(1,2)$.
+Có ngồi đoán cũng không ra được những số này. Ba bước vừa rồi là dịch đi, làm việc trong cơ sở tốt, rồi dịch về. Gọi $P$ là ma trận có hai cột $(1,2)$ và $(-2,1)$, gọi $B$ là bản vẽ theo cơ sở tốt, thì ba bước ấy viết gọn là $A=PBP^{-1}$.
 
 ![Hình 4. Tấm gương đặt chéo. Mũi tên nằm dọc theo gương giữ nguyên, mũi tên vuông góc với gương quay ngược lại.](figs/04-vi.svg)
 
 Không phải cổng nào cũng có một chiếc võng tốt như thế. Cổng quay một phần tư vòng không giữ nguyên hướng nào của mặt phẳng, nên chẳng biết phải mắc võng dọc theo hướng nào. Chương 8 sẽ đi tìm những chiếc võng tốt và nói rõ khi nào thì có.
 
-## Hai bản vẽ giống nhau mà không phải một cổng
+## Cùng vết, cùng hạng, vẫn là hai cổng
 
-Hai ma trận vuông $A$ và $B$ có $B=P^{-1}AP$ được gọi là **đồng dạng**. Chúng là hai bản vẽ của cùng một cánh cổng, vẽ từ hai chỗ ngồi. Có gì nhìn thấy được ở cả hai bản? Ông Edmund lấy kính lúp ra so:
+Hai ma trận vuông $A$ và $B$ có $B=P^{-1}AP$ được gọi là **đồng dạng**. Đó là hai bản vẽ của cùng một cánh cổng, vẽ từ hai chỗ ngồi. Có gì nhìn thấy được ở cả hai bản? Ông Edmund lấy kính lúp ra so:
 
 | | Bản $A$ | Bản $B$ | So sánh |
 |---|---|---|---|
 | Từng con số | $2,1,1,2$ | $3,0,0,1$ | khác |
-| Tổng trên đường chéo | $2+2=4$ | $3+1=4$ | bằng nhau |
+| Tổng trên đường chéo chính | $2+2=4$ | $3+1=4$ | bằng nhau |
 | Hạng | $2$ | $2$ | bằng nhau |
 
-Tổng các số trên đường chéo từ góc trên bên trái xuống góc dưới bên phải gọi là **vết**. Hai ma trận đồng dạng luôn có vết bằng nhau, và hạng cũng bằng nhau. Với hạng thì lý do rất ngắn: hạng đếm số hướng đi ra, mà số hướng ấy là chuyện của cánh cổng, không phải chuyện của tờ giấy. Với vết thì có một quy tắc nhỏ: vết của $XY$ bằng vết của $YX$, vì cả hai cùng là tổng của những tích như nhau. Vậy chữ $P$ ở bên phải có thể đi vòng sang bên trái, gặp $P^{-1}$ ở đó, và hai bên triệt tiêu nhau.
+Đường chéo chính đi từ góc trên bên trái xuống góc dưới bên phải, và tổng các số trên đó gọi là **vết**. Hai ma trận đồng dạng luôn có vết bằng nhau, và hạng cũng bằng nhau. Với hạng thì lý do rất ngắn: hạng đếm số hướng đi ra, mà số hướng ấy là chuyện của cánh cổng, không phải chuyện của tờ giấy. Với vết thì có một quy tắc nhỏ: $XY$ và $YX$ có cùng một vết. Hãy thử với
+
+$$X=\begin{pmatrix}1&2\\3&4\end{pmatrix}\qquad\text{và}\qquad Y=\begin{pmatrix}0&1\\5&1\end{pmatrix}$$
+
+Vết của $XY$ là $(1\cdot0+2\cdot5)+(3\cdot1+4\cdot1)=17$, vết của $YX$ là $(0\cdot1+1\cdot3)+(5\cdot2+1\cdot4)=17$. Vẫn bốn tích ấy, chỉ cộng theo thứ tự khác, và với hai ma trận vuông nào cũng vậy. Bây giờ lấy $X$ là $P^{-1}$ và $Y$ là $AP$. Khi ấy $P^{-1}AP$ có cùng vết với $APP^{-1}$, mà $APP^{-1}$ chính là $A$, vì $PP^{-1}$ chẳng làm gì cả.
 
 Ông Edmund định xếp mọi bản vẽ cùng vết, cùng hạng vào một ngăn, coi như một cổng. Alice đặt lên bàn hai bản:
 
@@ -104,23 +112,23 @@ Cả hai có vết $2$ và hạng $2$. Cổng thứ nhất để mọi thứ đ�
 
 ![Hình 6. Tường, võng và lối đi giữa hai bên.](figs/06-vi.svg)
 
-Hóa đơn ghi đúng. Có một cánh cổng và hai bản vẽ, bản nào cũng đúng theo cách đếm của mình. Ông Edmund ghim hai bản cạnh nhau lên tường, để $P$ ở giữa, còn Alice viết thêm bên dưới:
+Hóa đơn ghi đúng. Chỉ có một cánh cổng, được vẽ thành hai bản. Ông Edmund ghim hai bản cạnh nhau lên tường, để $P$ ở giữa, còn Alice viết thêm bên dưới:
 
 ::: {.verse}
 **Người phiên dịch**
 
-| Dịch số sang tiếng tường,
-| Cho đi qua bản vẽ,
-| Rồi dịch về tiếng võng,
-| Không lạc đường đâu nhé.
+| Dịch số trên võng trước,
+| Rồi cho qua bản A,
+| Dịch trở về, so thử:
+| Hai bản khớp thôi mà.
 |
-| Hai bản chẳng giống nhau
-| Vẫn là một cổng đấy.
-| Còn vết mà lệch nhau
-| Thì hai cổng, rõ vậy.
+| Từng con số có khác,
+| Cổng vẫn một mà thôi.
+| Nhưng hễ vết mà lệch
+| Là hai cổng, rõ rồi.
 :::
 
-Tối hôm ấy, phòng giữ áo của gian nhà treo đầy áo khoác, chiếc nào cũng đính một tấm vé. Áo khoác đâu phải là vé. Thế mà ông Edmund ngồi yên trên ghế, chỉ nhìn vé, vẫn trông được cả phòng áo. Có khi nào cả một thế giới lại là một thế giới khác cải trang không?
+Tối hôm ấy, phòng giữ áo bên cạnh gian sảnh treo đầy áo khoác, chiếc nào cũng đính một tấm vé. Ông Edmund ngồi yên trên ghế, chỉ nhìn vé mà trông được cả phòng áo. Khi nào thì thứ này thay được cho thứ kia mà không mất mát gì?
 
 ## Bí mật toán học
 
@@ -138,9 +146,9 @@ $P^{-1}$ đọc là "$P$ nghịch đảo". Đó là ma trận xóa đi việc m�
 |---|---|---|
 | Tọa độ mới | Một mũi tên nhìn từ bên tường và từ trên võng | Phân biệt mũi tên với các con số của nó |
 | $P$ | Hai mũi tên của võng làm hai cột | Đổi số mới ra số cũ |
-| $P^{-1}AP$ | Dịch đi, bà hàng bánh trả lời, dịch về | Có bản vẽ theo cơ sở khác |
-| Cơ sở hợp với cổng | Chiếc võng mà cổng chỉ kéo dài dọc theo nó | Thấy cổng làm gì, và lặp lại nhiều lần mà ít tốn công |
-| Vết và hạng | Thứ mà hai bản vẽ cùng có | Chứng tỏ hai cổng khác nhau |
+| $P^{-1}AP$ | Dịch đi, cho qua bản vẽ, dịch về | Có bản vẽ theo cơ sở khác |
+| Cơ sở hợp với cổng | Chiếc võng mắc đúng hướng cổng kéo giãn | Thấy cổng làm gì, và lặp lại nhiều lần mà ít tốn công |
+| Vết và hạng | Điểm chung của hai bản vẽ | Chứng tỏ hai cổng khác nhau |
 | Cùng vết, cùng hạng | Một hình vuông đứng yên, một hình vuông bị xô nghiêng | Nhớ rằng vết bằng nhau chưa chứng tỏ được gì |
 
 ## Thử nghĩ xem
@@ -159,6 +167,6 @@ $P^{-1}$ đọc là "$P$ nghịch đảo". Đó là ma trận xóa đi việc m�
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Các không gian tuyến tính trừu tượng", kho tư liệu lịch sử toán học MacTutor.*
 
-**Con tàu không có người phiên dịch.** Ngày 23 tháng 9 năm 1999, tàu Mars Climate Orbiter đến Sao Hỏa rồi mất tín hiệu. Ban điều tra tìm ra rằng một tệp dữ liệu ghi các con số theo pound-giây, trong khi chương trình đọc tệp ấy lại chờ các con số theo newton-giây. Hai đơn vị này chênh nhau $4{,}45$ lần. Theo dự định, tàu bay qua hành tinh ở độ cao $226$ kilômét. Về sau người ta ước tính nó chỉ còn cách mặt đất $57$ kilômét. Các con số không sai, chỉ bị đọc theo loại bước khác, y như Oliver đem số của tường đưa cho bản vẽ trên võng.
+**Con tàu không có người phiên dịch.** Ngày 23 tháng 9 năm 1999, tàu Mars Climate Orbiter đến Sao Hỏa rồi mất tín hiệu. Ban điều tra tìm ra rằng một tệp dữ liệu ghi các con số theo pound-giây, trong khi chương trình đọc tệp ấy lại chờ các con số theo newton-giây. Hai đơn vị này chênh nhau $4{,}45$ lần. Theo dự định, tàu bay qua hành tinh ở độ cao $226$ kilômét. Về sau người ta ước tính lúc ấy tàu chỉ còn cách bề mặt Sao Hỏa $57$ kilômét. Các con số không sai, chỉ bị đọc theo loại bước khác, y như Oliver đem cặp số đếm từ bên tường đưa cho bản vẽ trên võng.
 
 *Nguồn: Ban điều tra sự cố Mars Climate Orbiter, Báo cáo giai đoạn I, NASA, 10 tháng 11 năm 1999.*
