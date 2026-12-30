@@ -66,6 +66,8 @@ if __name__ == '__main__':
     assert 1 + 2 * F(3, 4) == F(5, 2)
     # puzzle 4
     assert [sum(F(1, 3) * F(2, 3) ** k for k in range(n)) for n in (1, 2, 3)] == [F(1, 3), F(5, 9), F(19, 27)] and 1 - F(19, 27) == F(8, 27)
+    # puzzle 5, and the two neighbours of the number game
+    assert F(2, 10) + F(7, 10) == F(9, 10) and [thirds(F(k, 100), 1)[0][0] for k in (33, 34)] == [0, 1]
     # puzzle 6
     a, b = [F(1, 4), F(3, 4)], [F(1, 2), F(1, 3), F(1, 6)]
     assert sum(x * y for x in a for y in b) == 1

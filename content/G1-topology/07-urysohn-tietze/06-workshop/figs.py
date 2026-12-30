@@ -1,16 +1,15 @@
 from fractions import Fraction
 
-from kit import cat
-from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sheet import BLUE, GREY, INK, ORANGE, PALE, Sheet, both
 from sums import gap, glasses
 
 TEXT = {
     'en': dict(near='the place round the beetle, enlarged', start='start', round='round {}', tea='tea', water='water', glass='glass', down='downwards', mid='neither', up='upwards', then='then at most 2/3 is missing', add=['take 1/3 away', 'do nothing', 'add 1/3'],
                sugar='sugar', minute='minute', cm='cm to the sugar',
                titles=['A strip from black to white with four outlines after round 2, and a beetle at the shade 1/3', 'Nine glasses in four rows with the number of spoons', 'The numbers from -1 to 1 in three thirds, and an arrow from each third towards 0', 'An ant and the places after 1, 2, 3 and 4 minutes on its way to the sugar']),
-    'vi': dict(near='chỗ quanh con bọ, phóng to', start='lúc đầu', round='lượt {}', tea='trà', water='nước', glass='ly', down='xuống', mid='không bên nào', up='lên', then='sau đó còn thiếu nhiều nhất 2/3', add=['trừ 1/3', 'để nguyên', 'cộng 1/3'],
-               sugar='vệt đường', minute='phút', cm='cm tới vệt đường',
-               titles=['Dải màu từ đen đến trắng với các đường viền sau lượt 2, và một con bọ ở sắc độ 1/3', 'Chín cái ly trong bốn hàng với số thìa', 'Các số từ -1 đến 1 chia ba phần, mỗi phần có mũi tên về phía 0', 'Con kiến và các chỗ sau 1, 2, 3 và 4 phút trên đường tới vệt đường']),
+    'vi': dict(near='chỗ quanh con bọ, phóng to', start='lúc đầu', round='lượt {}', tea='trà', water='nước', glass='ly', down='bớt', mid='để nguyên', up='cộng', then='sau đó còn thiếu nhiều nhất 2/3', add=['lấy tổng trừ 1/3', 'tổng giữ nguyên', 'lấy tổng cộng 1/3'],
+               sugar='đường cát', minute='phút', cm='cm tới chỗ đường cát',
+               titles=['Dải màu từ đen đến trắng với các đường viền sau lượt 2, và một con bọ ở sắc độ 1/3', 'Chín cái ly trong bốn hàng với số thìa', 'Các số từ -1 đến 1 chia ba phần, mỗi phần có mũi tên về phía 0', 'Con kiến và các chỗ sau 1, 2, 3 và 4 phút khi bò tới chỗ đường cát']),
 }
 
 
@@ -109,7 +108,8 @@ def ant(t, num):
     s.text(at(8) - 30, 80, t['minute'], at='start', size=15)
     s.line(at(8), 88, at(8), 104, GREY, 1.5)
     s.text(at(8) - 30, 190, t['cm'], at='start', size=15)
-    s.rect(596, 106, 28, 28, SAND, INK, r=3)
+    for dx, dy in ((-9, 7), (-3, 1), (2, 8), (8, 2), (12, 9), (-1, -6), (5, -5), (17, 5)):
+        s.rect(610 + dx, 116 + dy, 5, 5, '#fff', INK, r=1)
     s.text(610, 92, t['sugar'], size=15)
     x = at(6)
     for dx, r in ((-15, 9), (0, 6), (12, 7)):
@@ -118,7 +118,6 @@ def ant(t, num):
         s.line(x + dx, 110, x + dx - 5, 121, INK, 1.8)
     s.line(x + 15, 103, x + 25, 94, INK, 1.8)
     s.line(x + 13, 102, x + 19, 91, INK, 1.8)
-    s.add(cat(330, 104, .8))
     return s
 
 

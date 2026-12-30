@@ -52,6 +52,6 @@ A painting is a continuous function to the numbers from 0 to 1. Black is 0 and w
 | 7.1 The Sea Between Black and White | A map that comes back from the customer | The cat walks through the black paint | Can the outlines come first and the colours after them? |
 | 7.2 Room for One More Outline | A drawer that is locked with the ruler in it | Oliver wins a bet against a sheet of squared paper | Can one complete a picture that somebody has begun? |
 | 7.3 The Picture in Thin Layers | A promise of Victor to a hotel | The first layer looks worse than nothing | What if six people paint at the same time? |
-| 7.4 Six Painters and One Wall | A river that is blue on the left and green on the right | Six painters who all want the same ladder | Can a painting say where a house is? |
+| 7.4 Six Painters and One Wall | A river that is blue on the left and green on the right | Six ladders on wheels, each tied with a rope to its pillar | Can a painting say where a house is? |
 | 7.5 Each House a List of Greys | A letter with three greys on the envelope | Two postmen in one doorway | What is left on the table after five tales? |
 | 7.6 The Workshop under the Roof | The studio after the work | Nine glasses with exactly eight spoons in each | Does an ant that comes nearer and nearer always need a list with numbers 1, 2, 3? |
