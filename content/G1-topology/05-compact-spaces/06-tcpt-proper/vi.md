@@ -1,304 +1,153 @@
 ---
-title: Cánh cổng giữ cho vali đóng kín
+title: Những cỗ máy đưa sách về nhà
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Cung điện phương bắc xin cả Topolia xếp trong một chiếc vali, cùng tất cả mọi người. Topolia không có điểm cuối, nên mãi không vừa, cho đến khi Alice thêm cho nó một chỗ. Chỗ ấy tên là Xa, và nó là một chiếc cúc trên áo choàng tím của giáo sư. Bây giờ chiếc vali nâu đã đóng kín. Sáu giờ xe chạy, mà trước đó mọi hành lý đều phải qua máy ở biên giới. Máy ấy biến đổi hành lý.
+Hai cỗ thì có, hai cỗ thì không, và tối đầu tiên chẳng ai đoán nổi là cỗ nào. Cả bốn đứng dưới hầm thư viện và làm cùng một việc. Trên đường thẳng vô tận, ở mỗi con số có một độc giả. Độc giả ở $x$ ném một cuốn sách vào máy, và máy đặt cuốn ấy lên kệ ở chỗ $f(x)$. Cái kệ cũng là một đường thẳng vô tận.
+
+Cỗ thứ nhất bình phương, cỗ thứ hai lấy $2$ lũy thừa $x$, cỗ thứ ba đặt sách ở $\frac{1}{1+x^2}$, còn cỗ thứ tư, một cỗ máy có sở thích giản dị, đặt mọi cuốn sách vào chỗ số $5$. Cả bốn đều liên tục: ai ở gần nhau thì sách cũng nằm gần nhau.
+
+Thỉnh thoảng ông Bernard lại gọi hỏi về một đoạn kệ. Ông nêu một đoạn compact, chẳng hạn từ $0$ đến $9$, và muốn biết chủ của những cuốn sách ở đó là ai. Thế là Oliver phải đi bấm chuông từng nhà. Với cỗ máy bình phương, đó là những người từ $-3$ đến $3$, vì $3\cdot3=9$ và $(-3)\cdot(-3)=9$. Lại là một đoạn compact. Có vô số cánh cửa, nhưng con đường thì có hai đầu, và Oliver về kịp giờ uống trà.
+
+![Hình 1. Cỗ máy bình phương. Đoạn kệ từ 0 đến 9 là của các độc giả từ -3 đến 3.](figs/01-vi.svg)
+
+Với cỗ máy lũy thừa, ông Bernard gọi đoạn từ $0$ đến $1$. Độc giả ở $0$ có sách trong đó, vì $2^0=1$. Độc giả ở $-1$ có một cuốn ở $\frac12$, độc giả ở $-2$ có một cuốn ở $\frac14$, độc giả ở $-10$ có một cuốn ở $\frac{1}{1024}$, và cứ thế không bao giờ hết. Oliver cầm danh sách đi về phía tây. Ngày thứ ba có bưu thiếp của cậu gửi về, từ quãng $-40\,000$, báo tin rằng dân ở đó ai cũng rất tốt bụng.
+
+## Phải đến thăm những ai
+
+Cỗ máy nào không thể gây ra cảnh ấy thì có một cái tên. **Một cỗ máy liên tục gọi là proper nếu với mỗi đoạn kệ compact, chủ nhân của những cuốn sách trên đó cũng hợp thành một phần compact.** Vậy thì gọi đoạn nào Oliver cũng không phải đi mãi không dứt.
+
+Trong tiếng Anh, "proper" nghe như tay sạch và nết na, và nghĩa ấy đánh lừa ta. Cỗ máy bình phương ném sách của $3$ và của $-3$ vào cùng một chỗ, vậy mà proper. Cỗ máy lũy thừa không bao giờ để hai cuốn chung một chỗ và giữ trật tự đâu ra đấy, vậy mà không proper. Chữ này chẳng nói gì về trật tự trên kệ. Chữ này nói người ta phải đi xa đến đâu.
+
+| Cỗ máy | Đoạn được gọi | Chủ của những cuốn sách | Kịp giờ trà? |
+|---|---|---|---|
+| $x^2$ | từ $0$ đến $9$ | từ $-3$ đến $3$ | có |
+| $x^2$ | từ $1$ đến $4$ | từ $-2$ đến $-1$ và từ $1$ đến $2$ | có |
+| $2^x$ | từ $0$ đến $1$ | tất cả từ $0$ về phía tây | không |
+| $\frac{1}{1+x^2}$ | từ $0{,}1$ đến $1$ | từ $-3$ đến $3$ | có |
+| luôn là $5$ | chỉ chỗ số $5$ | tất cả mọi người | không |
+
+Dòng thứ tư cần một lời cảnh báo, và lời ấy đã làm ông Bernard mất một đêm. Ông thử cỗ máy thứ ba đúng bằng một lần gọi này, từ $0{,}1$ đến $1$, rồi khen máy tốt. Sáng hôm sau ông gọi đoạn từ $0$ đến $1$. Mọi cuốn sách của cỗ máy này đều nằm ở đó. Chín giờ rưỡi, cả đường thẳng vô tận đứng trước cửa thư viện, không thiếu một ai, và mỗi người đòi một cuốn sách. Cũng như với các tấm thảm, **một lần gọi êm đẹp chẳng chứng tỏ gì: câu hỏi đặt ra cho mọi đoạn compact.**
+
+![Hình 2. Cỗ máy thứ ba. Gọi đoạn từ 0,1 đến 1 thì các độc giả từ -3 đến 3 lên tiếng, gọi đoạn từ 0 đến 1 thì tất cả mọi người.](figs/02-vi.svg)
+
+Thử từng chỗ riêng lẻ cũng chưa đủ. Với cỗ máy lũy thừa, mỗi chỗ có nhiều nhất một người chủ, và ghé một nhà thì nhanh thôi. Phải gọi đoạn từ $0$ đến $1$ mới lộ ra chỗ hỏng.
+
+::: {.verse}
+**Danh sách của Oliver**
+
+| Hôm qua phiếu gọi một tờ,
+| Đi qua ba số, đúng giờ về ăn.
+| Hôm nay phiếu cũng mấy vần,
+| Gọi không đến một, chỉ ngần ấy thôi.
+| Đường tây tôi bước, bước rồi,
+| Nhà này vừa hết, một người lại thưa.
+| Trà pha xin cứ để chờ,
+| Ngày nào về tới, bây giờ biết đâu.
 :::
 
-"Nhưng Topolia làm gì có mép," Oliver nói. "Cả sáng nay mình loay hoay chỉ vì chuyện đó. Không có mép thì lấy đâu ra biên giới ạ?"
+## Nút thắt về với nút thắt
 
-"Cánh cửa thứ hai, qua tiệm bánh," ông Bernard nói. "Mở đến năm rưỡi."
+Chuyện này thì liên quan gì đến nút thắt? Hãy cho mỗi đường thẳng, đường có độc giả và đường có sách, một nút thắt $\infty$. Rồi cho một độc giả dọn nhà đi xa, xa mãi, về phía đông hoặc phía tây. Sách của người ấy đi về đâu?
 
-Đó là một ngôi nhà thấp và dài, trên cửa vẽ một con dấu. Bên trong là gian sảnh lát đá, và trong sảnh có ba cánh cổng đứng nối nhau. Cổng nào cũng cao bằng cái tủ, có một khe ở phía trước, một khe ở phía sau, một tay quay bên hông, và trên nóc là một ô cửa kính nhỏ có những con số. Cổng thứ ba bị trùm bao tải.
+| Độc giả | $x^2$ | $2^x$ | $\frac{1}{1+x^2}$ |
+|---:|---:|---:|---:|
+| $-100$ | $10000$ | nhỏ hơn $10^{-30}$ | khoảng $0{,}0001$ |
+| $-10$ | $100$ | khoảng $0{,}001$ | khoảng $0{,}01$ |
+| $0$ | $0$ | $1$ | $1$ |
+| $10$ | $100$ | $1024$ | khoảng $0{,}01$ |
+| $100$ | $10000$ | lớn hơn $10^{30}$ | khoảng $0{,}0001$ |
 
-Sau chiếc bàn, một người phụ nữ mặc áo khoác xanh lá, cúc đồng, đang gọt bút chì. Bà là nhân viên hải quan. Bút chưa nhọn thì bà chưa ngẩng lên.
+Với cỗ máy bình phương, ai đi xa thì sách cũng đi xa. Với cỗ máy lũy thừa, điều ấy chỉ đúng ở phía đông. Độc giả ở tít phía tây lại có sách nằm sát chỗ số $0$, ngay giữa kệ. Cỗ thứ ba thì kéo sách từ cả hai phía về $0$.
 
-"Một vali, màu nâu," bà nói. "Trong có gì?"
+Nếu ta cho máy gửi nút thắt đến nút thắt thì máy có còn liên tục không? Đó chính là câu hỏi máy có tôn trọng nút thắt hay không. Một tấm thảm phủ nút thắt của kệ sách chỉ để hở một phần compact $K$. Đem tấm thảm ấy đi ngược qua máy thì phần để hở là những người chủ của $K$. Đó là một tấm thảm phủ nút thắt của các độc giả đúng khi những người chủ ấy hợp thành một phần compact. Vậy hai câu hỏi là một. **Một cỗ máy giữa hai đường thẳng như thế là proper khi và chỉ khi máy tôn trọng nút thắt.** Cái gì chạy trốn ở bên này thì cũng phải chạy trốn ở bên kia.
 
-"Topolia," ông Bernard nói.
+![Hình 3. Khi đã buộc nút thắt, cỗ máy bình phương gửi nút thắt đến nút thắt. Cỗ máy lũy thừa gửi miền viễn tây về chỗ số 0.](figs/03-vi.svg)
 
-Bà ghi vào sổ. "Còn gì nữa không?"
+## Không mất chỗ nào ở mép
 
-Con mèo đen đi dọc gian sảnh. Nó ngó vào cổng thứ nhất, rồi đi vòng qua, vòng qua cổng thứ hai, vòng qua cổng thứ ba, và ngồi xuống ở phía bên kia. Chẳng ai bắt nó điền tờ khai.
+Cỗ máy proper thì được ích gì? Món quà đầu tiên dành cho các tập đóng. Tất cả độc giả gộp lại là một tập đóng, vì cả đường thẳng lúc nào cũng đóng. Với cỗ máy lũy thừa, sách của họ nằm ở mọi chỗ trên $0$. Riêng chỗ số $0$ thì trống, dù có những cuốn sách nằm gần đó bao nhiêu cũng được. Vậy là một tập đóng các độc giả lại có một tập sách không đóng. Cái chỗ ở mép đã rơi mất.
 
-## Dòng số bảy
+Cỗ máy proper thì không đánh rơi gì: **máy đưa mỗi tập đóng các độc giả thành một tập đóng các chỗ.** Hãy lấy một chỗ $y$ mà không ai trong số độc giả ấy có sách. Chỗ này có hành lý xách tay, một khoảng mở $U$ nằm trong một đoạn compact $K$. Ai có sách trong $K$? Chỉ một phần compact những con người, vì máy proper. Trong số đó, những người thuộc tập đóng của ta hợp thành một tập compact, nên chỗ sách của họ cũng hợp thành một tập compact, và tập ấy đóng. Ta bỏ tập ấy ra khỏi $U$. Phần còn lại là một tập mở phủ lên $y$ mà không có cuốn sách nào của ta. Vậy $y$ có khoảng trống cần có.
 
-Tờ khai có chín dòng. Họ điền được đến dòng thứ bảy thì dừng.
+![Hình 4. Cỗ máy lũy thừa đánh rơi chỗ số 0. Cỗ máy bình phương giữ được mép.](figs/04-vi.svg)
 
-"*Điểm cao nhất của đồ bên trong*," Oliver đọc. "Nếu không có điểm nào cao nhất thì sao ạ?"
+## Chỗ thấp nhất của một thung lũng
 
-"Lúc nào cũng có," bà hải quan nói. "Bác dùng mẫu này hai mươi năm, chưa ai phải bỏ trống dòng bảy. Mình thử với một món đồ mẫu đã. Các cháu có món nào không?"
+Món quà thứ hai dành cho những ai đi tìm cái thấp nhất, rẻ nhất hay ngắn nhất. Có chắc là có một cái như thế không? Trong thế giới của cỗ máy lũy thừa, các con số tụt từ $1$ xuống $\frac12$, xuống $\frac14$ rồi xuống mãi, số nào cũng còn trên $0$, và chẳng số nào thấp nhất.
 
-Ông Bernard hé vali rộng bằng bàn tay và thò vào lần tìm. Ông lấy ra tờ giấy nằm trong đó từ hôm thứ ba. Từ bữa trưa đến giờ nó phải ở chung vali với cả một xứ, nên nó nhàu nát. Ông đặt nó lên bàn.
+Bây giờ cho độ cao của mặt đất ở chỗ $x$ là $x^2-6x+11$ mét. Ngôi nhà đứng ở chỗ số $0$, trên độ cao $11$ mét. Về cả hai phía, mặt đất rồi cũng lên cao hơn mọi độ cao, nên cỗ máy này proper. Ai ở không cao hơn ngôi nhà? Đó là câu trả lời cho lần gọi "từ $0$ đến $11$", nên là một phần compact. Ở đây là đoạn từ $0$ đến $6$. Trên một phần compact, máy liên tục có giá trị thấp nhất, cũng như sợi dây đủ hai đầu có một chỗ ấm nhất và một chỗ lạnh nhất. Còn ngoài đoạn ấy thì ai cũng ở cao hơn ngôi nhà. Vậy chỗ thấp nhất trong đoạn cũng là chỗ thấp nhất của tất cả. Đó là chỗ số $3$, trên độ cao $2$ mét.
 
-"Đây, điểm cao nhất đây," Oliver nói và chạm ngón tay vào một góc giấy vểnh lên. Rồi cậu dời ngón tay sang một nếp gấp có lẽ cao hơn một chút. "Hoặc là đây. Nhưng cháu chỉ thấy là *tờ này* có. Cháu không thấy vì sao cứ phải có. Trên sợi dây mất núm, lúc nào cũng có chỗ cao hơn nữa, mà chẳng có chỗ nào cao nhất."
+Trong lý lẽ này, chẳng có gì là riêng của công thức kia. **Nếu một cỗ máy proper không bao giờ xuống dưới $0$ thì có một chỗ mang giá trị thấp nhất.** Người ta biết được rằng có chỗ thấp nhất trước khi nhìn thấy chỗ ấy, và khi đó mới đáng công đi tìm.
 
-"Cánh cổng làm gì hả bác?" Alice hỏi. "Cháu hỏi một cánh cổng bất kỳ ấy ạ."
+![Hình 5. Mọi chỗ không cao hơn ngôi nhà hợp thành đoạn từ 0 đến 6. Chỗ thấp nhất của tất cả phải nằm trong đó. Cỗ máy lũy thừa không có chỗ thấp nhất.](figs/05-vi.svg)
 
-"Nó cho mỗi chỗ một địa chỉ. Cháu đưa một chỗ vào đằng này, nó ra ở đằng kia, tại địa chỉ mới. Những chỗ ở gần nhau thì ra cũng gần nhau. Ở đây không ai xé cái gì cả. Đây là hải quan đàng hoàng."
+Hai cỗ máy proper nối đuôi nhau lại là một cỗ máy proper. Ta hỏi ngược từ compact về compact, rồi một lần nữa từ compact về compact. Trong mặt phẳng thì cũng như trên đường thẳng. Gọi đoạn từ $0$ đến $9$, cỗ máy $x^2+y^2$ trả lời bằng một hình tròn bán kính $3$ có cả viền. Cỗ máy đổ bóng, cỗ máy quên độ cao, thì chỉ một chỗ thôi đã trả lời bằng cả một cột vô tận.
 
-"Thế thì độ cao cũng là một cánh cổng," Alice nói. "Mỗi chỗ trên tờ giấy đi vào, và ra là một con số, tức là nó cao bao nhiêu. Vậy cả tờ giấy đi ra thành một đoạn dây." Cô ngừng lại. "Mà nếu thứ đi ra là đồ xếp gọn được, thì đoạn dây còn đủ núm. Cái núm trên chính là dòng bảy."
+| Cỗ máy | Proper? | Lý do trong một dòng |
+|---|---|---|
+| $x^2$ và $x^2-6x+11$ | có | cái ở xa được gửi đi xa |
+| $2^x$ | không | phía tây bị kéo về $0$ |
+| $x^2+y^2$ trên mặt phẳng | có | các người chủ hợp thành hình tròn có viền |
+| Đổ bóng $(x;y)\mapsto x$ | không | một chỗ có cả một cột vô tận |
+| Mọi cỗ máy liên tục từ một thế giới compact đến một thế giới Hausdorff | có | chủ của một phần đóng là một phần đóng của thế giới compact |
 
-"Thứ đi ra *thì* gọn chứ," bà hải quan nói, và bây giờ bà đặt bút xuống. "Gọn vào, gọn ra. Cổng nào cũng thế, ngày nào cũng thế, hai mươi năm nay. Có viết trên cửa kia."
+![Hình 6. Trong mặt phẳng: câu trả lời là một hình tròn, hoặc một cột không dứt.](figs/06-vi.svg)
 
-Trên cửa có viết thật.
+## Con đường đã đi
 
-"Nhưng *vì sao* ạ?" Alice hỏi.
+![Hình 7. Từ một lần gọi sách đến chỗ thấp nhất.](figs/07-vi.svg)
 
-Chưa ai hỏi bà câu ấy bao giờ. Bà nhìn ông Bernard, ông Bernard nhìn giáo sư, còn giáo sư thì lau kính.
+::: {.verse}
+**Máy sạch và máy bừa**
 
-"Giả sử ở phía bên kia có một người ôm một đống thảm," Alice nói. "Người ấy trải kín mọi thứ đi ra. Cháu đứng ở bên này, cầm một tấm lên và hỏi: những ai sẽ rơi xuống tấm này? Cháu cho tất cả những chỗ ấy lên *một* tấm thảm bên này. Đúng là một tấm thảm thật, vì cánh cổng không xé gì cả. Tấm nào cháu cũng làm thế. Vậy là tờ giấy được phủ kín, ở bên này. Mà tờ giấy thì gọn."
-
-"Nên ở đây chỉ cần vài tấm," Oliver nói.
-
-"Rồi em bảo người bên kia giữ lại đúng mấy tấm ấy."
-
-"Đúng quy trình là như vậy," bà hải quan nói, dù đến lúc ấy bà mới biết. Vào dòng bảy bà ghi: *núm trên*.
-
-![Hình 1. Một tấm thảm ở phía sau cổng, và ở phía trước là tất cả những chỗ rơi xuống nó. Phía trước chỉ cần vài tấm, nên phía sau cũng chỉ cần đúng mấy tấm ấy.](figs/1-rugs.svg)
-
-## Tay quay
-
-Cổng thứ nhất tên là Máy Cán Dẹt. Nó chỉ nhìn xem một chỗ lệch về phía đông bao nhiêu, còn lệch về phía bắc bao nhiêu thì nó quên. Mỗi chỗ được một con số làm địa chỉ, thế thôi.
-
-Bà hải quan đút tờ giấy nhàu vào khe. Đầu tiên cổng vuốt cho nó phẳng. Rồi có tiếng như kéo khóa, và từ phía sau chui ra một đoạn dây có hai núm, 0 và 1.
-
-"Gọn vào, gọn ra," bà nói và giơ con dấu lên.
-
-"Thế cung điện làm gì với một đoạn dây ạ?" Oliver hỏi.
-
-"Dĩ nhiên là họ quay ngược tay quay, và lấy lại thứ đã bỏ vào."
-
-"Bác đã quay ngược bao giờ chưa ạ?"
-
-"*Việc ấy* là của cung điện," bà nói. "Hình như họ cũng có viết thư cho bác về chuyện đó." Bà kéo một ngăn bàn. Trong ngăn đầy những lá thư gắn xi xanh to tướng, và chưa lá nào được mở. "Bác cứ tưởng là thư cảm ơn."
-
-Oliver nhìn giáo sư. Giáo sư nhìn lên trần, nhưng không có vẻ gì là không cho phép. Thế là Oliver đặt đoạn dây vào khe sau, nắm tay quay và quay ngược.
-
-Tờ giấy trở lại. Nó ra ở phía trước, trắng tinh phẳng phiu, được một bước, và Oliver đã đưa tay định cầm. Rồi thêm một bước nữa, rồi bước thứ ba. Bề ngang vẫn y như cũ, nhưng nó không dừng. Nó chạy qua mặt bàn và cuốn luôn tờ khai. Nó còn ra cả ở phía bên kia, vừa về hướng bắc *vừa* về hướng nam, rồi dồn lại thành nếp dưới cửa sổ và bắt đầu trèo lên rèm.
-
-"Tắt đi!" bà hải quan kêu.
-
-"Cháu có quay nữa đâu!" Oliver kêu.
-
-Ông Bernard đứng giữa đống giấy ngập đến gối. Ông nắm tờ giấy bằng cả hai tay và xé, lần đầu tiên trong bốn mươi năm.
-
-Im lặng. Trên đỉnh đống giấy là con mèo đen, vừa một lát trước còn ngồi dưới sàn.
-
-"Nó không hỏng đâu," Alice chậm rãi nói. "Nó không biết mình đã bỏ gì vào. Nó chỉ có đoạn dây thôi. Thế là nó trả lại mọi thứ *lẽ ra cũng sẽ đi ra như thế*. Cứ cái gì lệch về phía đông một khoảng từ 0 đến 1. Còn về phía bắc xa đến đâu cũng được."
-
-"Vậy là vào thì gọn, ra cũng gọn," Oliver nói, "mà trở lại thì vô tận."
-
-Bà hải quan đã rút một lá thư trong ngăn ra và mở. Bà đọc vài dòng. Rồi bà đọc lại lần nữa. "*Kính mong bà đến mang nó về giúp cho*," bà đọc khẽ.
-
-![Hình 2. Máy Cán Dẹt. Tờ giấy đi vào, một đoạn dây đi ra. Quay ngược lại thì mọi thứ có thể biến thành đoạn dây này đều trở về, và đó là một dải giấy không có điểm cuối.](figs/2-handle.svg)
-
-## Cánh cổng bà hải quan thích nhất
-
-Đồng hồ trên cửa chỉ năm giờ.
-
-"Vậy thì dùng cái này," bà nói và dẫn họ đến cổng thứ hai. Nó được tra dầu cẩn thận. "Đây là cái bác thích nhất. Nó tên là Máy Thu Nhỏ. Ở đây chưa ai bị quá cân bao giờ. Nó cho *cả* Topolia nằm vừa trong khoảng từ 0 đến 1."
-
-Nó chỉ nhìn xem một chỗ cách thư viện bao xa. Nó nhân khoảng cách ấy với chính nó, cộng thêm một, rồi lấy một chia cho kết quả. Oliver thử với vài căn nhà. Thư viện có địa chỉ 1. Cách một bước thì được một phần hai. Cách hai bước thì được một phần năm, cách ba bước thì một phần mười.
-
-"Một phần hai, một phần năm, một phần mười," Alice nói. "Em biết mấy số này. Đó là quả cầu trên tháp! Một phần hai, bốn phần năm, chín phần mười là độ cao của những căn nhà vẽ trên kính. Còn đây là phần thiếu ở trên. Cánh cổng này nói mỗi căn nhà nằm thấp hơn ngọn đèn bao nhiêu."
-
-"Thế cung điện dỡ nó ra kiểu gì ạ?" Oliver hỏi. Lần này cậu hỏi trước khi có ai kịp chạm vào tay quay.
-
-Bà hải quan đã đọc thêm ba lá thư. "Họ không dỡ hết một lượt," bà nói. "Họ có các phòng. Họ lấy một phần địa chỉ nào đó, một phần gọn, quay ngược tay quay, và thứ gì trở về thì cho vào một phòng. Rồi cửa phòng phải đóng được. Ở đây ghi: *Cúc áo xin trả lại hành khách.*"
-
-"Phải thế chứ," giáo sư nói. Ông đang lấy một tay giữ vạt áo.
-
-"Vậy là chiếc cúc lại bị gỡ ra, và phòng nào cũng phải tự đóng được." Oliver cầm sợi dây giữa mấy ngón tay. "Các địa chỉ từ một phần mười đến 1." Cậu quay. Một khu vườn tròn có hàng rào đi ra, từ giữa đến mép ba bước. Ông Bernard bước quanh một vòng và gật đầu.
-
-"Đấy, thấy chưa!" bà hải quan nói.
-
-"Còn các địa chỉ từ 0 đến một phần mười." Oliver chỉ quay nhích một chút rồi dừng ngay. Từ trong khe có gió nhẹ thổi ra. Đâu đó phía sau nghe có tiếng suối, tiếng bò, và sau đàn bò ấy lại có đàn bò nữa.
-
-"Đó là tất cả những gì cách từ ba bước trở lên," Alice nói. "Là toàn bộ phần còn lại."
-
-"Phòng này đóng được, phòng kia thì không," Oliver nói. "Mà nhìn từ ngoài thì giống hệt nhau." Cậu ngồi xuống đống giấy. "Họ có bao nhiêu phòng ạ?"
-
-"Có bao nhiêu phần gọn thì có bấy nhiêu phòng," giáo sư nói.
-
-"Vậy là vô hạn. Cháu không thử hết được. Mà năm giờ mười rồi." Từ hôm thứ ba, cậu đã nói câu kiểu này nhiều đến mức bây giờ tự cậu cũng nghe thấy. *Mình không thử hết được.* Hồi sợi dây không chịu nằm yên trong vali, lỗi đâu phải ở tấm nào trong một nghìn tấm thảm. Lỗi ở cái đầu dây mà không ai có. "Không bao giờ là tại những căn nhà cả," cậu nói. "Nhà nào cũng gọn. Phòng nào không đóng được thì trong đó phải có thứ gì chạy đi mất, mỗi lúc một xa. Nó chạy lên ngọn đèn. Mà cái gì chạy đi mất cũng chạy về *một* chỗ, và mình đang có chỗ ấy! Mình cắt nó từ áo ông mà!" Cậu chìa tay. "Bác Bernard, cho cháu mượn chiếc cúc ạ."
-
-"Nó đang giữ cho Topolia đóng kín," ông Bernard nói.
-
-"Một lát thôi ạ."
-
-Ông Bernard dồn cả người đè lên nắp vali, còn Oliver đến bên khe của Máy Thu Nhỏ và thả Xa vào.
-
-Có tiếng lách cách. Cả bọn nhìn lên ô kính trên nóc. Những con số trong đó chạy, nhỏ dần, nhỏ dần, rồi đứng yên.
-
-"Số không," Alice đọc.
-
-"Đấy," Oliver nói. "Ở đây Xa có hẳn một *địa chỉ*. Một con số hoàn toàn bình thường, nằm cạnh một phần trăm, cạnh một phần nghìn. Nên ai dỡ một phòng có số không thì trong phòng ấy có Xa, và có mọi thứ chạy về phía Xa. Rồi chiếc cúc quay về áo, thế là cửa không đóng được nữa."
-
-![Hình 3. Chiếc cúc đi đâu? Máy Cán Dẹt không quyết định nổi. Máy Thu Nhỏ thả nó vào một con số bình thường. Ở cổng thứ ba, một ngọn đèn bật sáng.](figs/3-button.svg)
-
-Cậu lấy lại chiếc cúc và quay về Máy Cán Dẹt. Lần này thì ầm ĩ. Ô kính hiện số 0, vì ai đi thẳng về phía bắc thì mãi mãi ở số 0. Rồi nó hiện số 7, cho một người cũng đi về phía bắc nhưng ở bên cạnh. Rồi số chạy lên, lên mãi, cho con đường về phía đông, rồi lại về 0. Có mùi dầu nóng. Cuối cùng bà hải quan phải gắp chiếc cúc ra bằng cái kẹp đường.
-
-"Nó không biết đặt chiếc cúc ở đâu," Oliver nói. "Phải ở hai nơi cùng lúc thì mới được."
-
-Mọi người nhìn sang cổng thứ ba.
-
-## Tạm ngừng phục vụ
-
-"Cái ấy thì không," bà hải quan nói. "Nó làm mọi thứ to ra. Ai ở cách thư viện ba bước thì sang kia thành chín. Mình quay một phần tư vòng thì nó quay cho nửa vòng, thành ra cái gì cũng nằm chồng hai lớp. Người ta kêu ca. Hai mươi năm nay bác chưa gỡ bao tải ra."
-
-"Nhưng nó gửi chiếc cúc đi đâu ạ?"
-
-Đã năm giờ hai mươi. Bà hải quan nhìn ngăn bàn. Rồi bà đứng dậy và tự tay gỡ bao tải.
-
-Dưới lớp bao, cánh cổng xám bụi. Oliver thổi vào khe rồi thả Xa vào. Nó lách cách, rồi cứ lách cách mãi, mỗi lúc một xa, như thể trong cổng dài hơn ngoài cổng rất nhiều. Những con số trong ô kính chạy lên. Chúng chạy đến lúc không đọc nổi nữa, rồi trong ô không còn con số nào. Phía trên ô kính có một ngọn đèn mà trước đó không ai để ý. Ngọn đèn bật sáng.
-
-"Thế nghĩa là gì?" bà hải quan hỏi.
-
-"Là Xa đã đến Xa ạ," Oliver nói.
-
-"Vậy bây giờ cháu biết được gì?"
-
-"Biết tất cả các phòng ạ." Cậu cũng không chắc lắm, nên cậu nói tiếp thật chậm, và vừa nói vừa quay sang Alice. "Lấy một phòng bất kỳ trong cung điện, miễn là phòng gọn, toàn địa chỉ bình thường. Xa không ở trong đó. Vậy mọi thứ ngoài phòng ấy là một khu vườn của Xa, ở bên *kia*. Bây giờ anh làm như em làm với tấm thảm. Anh hỏi những ai sẽ rơi vào khu vườn ấy. Ở bên này đó là một tấm thảm, và chiếc cúc nằm trên nó. Mà tấm thảm nào có Xa nằm trên ..."
-
-"... thì là mọi thứ ở ngoài một hàng rào nào đó," Alice nói.
-
-"Nên ai rơi vào căn phòng thì nhà phải ở *trong* hàng rào. Tất cả bọn họ. Không ai chạy đi mất. Và phòng cũng không thiếu núm nào, vì bên kia nó kín, nên bên này nó cũng kín." Cậu thở ra. "Anh không phải thử hết. Anh chỉ phải thử một thứ."
-
-Dù vậy họ vẫn thử một phòng, vì bà hải quan muốn thế. Oliver lấy các địa chỉ cách tâm không quá chín bước và quay ngược. Một khu vườn tròn có hàng rào trở về, từ giữa đến mép ba bước. Nó nằm yên đó và không lớn thêm.
-
-"Nhưng cái gì nó cũng trả hai," Alice vừa đi quanh khu vườn vừa nói. "Một căn nhà ở bên này thư viện và một căn ở bên kia. Sang đằng ấy hai căn có cùng một địa chỉ. Nếu mình chỉ gửi một căn thì cũng nhận về luôn căn kia."
-
-"Như tất ấy mà," ông Bernard nói. "Cứ phải đủ đôi."
-
-"Nhưng mình gửi tất cả mọi người," Oliver nói, "nên không ai nhận phải thứ không phải của mình."
-
-Alice đã lấy tay áo lau tấm biển đồng dưới ngọn đèn. Trên đó có khắc chữ.
-
-::: verse
-| Gọn vào thì lại gọn ra,
-| cổng nào cũng thế, người ta cứ mừng.
-| Quay tay ngược lại, xin đừng
-| lạ khi núi kéo, suối rừng kéo theo.
-| Trước khi gửi gắm, nhớ điều
-| chỉ cần hỏi cổng bấy nhiêu thôi mà:
-| Chỗ Xa, khi đã đi qua,
-| có còn xa nữa, hay là gần bên?
+| Cỗ này xếp sách lung tung,
+| Hai người hai ngả nằm chung một phòng.
+| Vậy mà gọi hỏi là xong,
+| Đi thăm một chốc, trà trong còn đầy.
+| Cỗ kia ngăn nắp thẳng ngay,
+| Cuốn nào chỗ nấy, chẳng hay xê đi.
+| Gọi từ không đến một thì
+| Mòn chân chưa hết đường về phía tây.
 :::
 
-"Đây là hải quan đàng hoàng," bà nói lại lần nữa. Nhưng lần này nghe như một câu hỏi.
-
-"Bây giờ thì đúng thế," giáo sư nói. "Toán học dùng chính chữ ấy. Cánh cổng nào hễ nhận một thứ gọn là trả về một thứ gọn thì trong tiếng Anh gọi là *proper*, nghĩa là đàng hoàng. Ông vẫn tiếc là chữ ấy không dài hơn. Nó đã gánh bao nhiêu là hành lý."
-
-Ông Bernard cài lại chiếc cúc. Chiếc vali nâu vào cổng thứ ba và ra ở phía sau. Trông nó vẫn như trước, chỉ hơi nặng về một bên. Lúc ấy là năm giờ hai mươi tám phút. Bà hải quan giơ con dấu lên và đóng xuống nắp vali.
-
-![Hình 4. Cổng thứ ba. Thứ gì rơi vào một phòng gọn ở phía sau thì ở phía trước nằm trong một hàng rào.](figs/4-proper.svg)
-
-Đây là gian sảnh cùng những cánh cổng. Hãy chọn một cổng và một phòng, quay ngược tay quay rồi xem thứ gì trở về. Hoặc đỡ mất công hơn: gửi chiếc cúc đi trước.
-
-::: {.play #gates}
-![](figs/play-still.svg)
-
-**Thứ gì trở về?** Chọn một cánh cổng của con đường và kéo hai đầu của căn phòng. Phần mặt đất màu xanh là thứ trở về. Rồi gửi chiếc cúc. Trên giấy, hãy vẽ đường cong $y=x^2$ và bên cạnh là đường cong $y=\tfrac{1}{1+x^2}$. Đặt một cây thước nằm ngang trên hình, rồi một cây nữa cao hơn. Giữa hai cây thước là một căn phòng. Tô màu phần mặt đất nằm dưới đoạn đường cong ở giữa hai thước. Với đường cong nào thì có cách đặt thước để tô mãi không hết? (Đường thứ hai, ngay khi cây thước dưới nằm trùng với mặt đất.)
-:::
+Đến ngày thứ tư thì Oliver về. Cậu kể đã gặp nút thắt ở ngoài ấy và hỏi thăm đường. Ông Bernard tắt ba cỗ máy, để cỗ thứ nhất chạy tiếp. Rồi ông đóng vali. Trong đó có một sợi dây đủ hai đầu, một chiếc vòng, một bức tường, một mảnh mặt phẳng có cả viền và một đường thẳng vô tận có nút thắt, và nắp vali đóng xuống mà không cần ai ngồi lên. Chỉ còn thừa lại vài tấm thảm và một mẩu dây. Có thể thử chuyện này trên bàn bếp được không nhỉ?
 
 ## Bí mật toán học
 
-Cánh cổng là một ánh xạ liên tục $f:X\to Y$. Thứ trở về từ căn phòng $K$ là **nghịch ảnh** $f^{-1}(K)=\{x: f(x)\in K\}$. Đó là một tập hợp, và ánh xạ nào cũng có. Không cần cỗ máy nào phải chạy ngược.
+> **Proper.** Ánh xạ liên tục $f:X\to Y$ là proper nếu với mỗi tập compact $K$ trong $Y$, tập $f^{-1}(K)$ là compact.
+>
+> **Nút thắt.** Cho $X$ và $Y$ là các không gian Hausdorff compact địa phương, và $f:X\to Y$ liên tục. Khi đó $f$ là proper khi và chỉ khi ánh xạ $X^*\to Y^*$ trùng với $f$ trên $X$ và đưa $\infty$ đến $\infty$ là liên tục.
+>
+> **Đóng.** Ánh xạ proper vào một không gian Hausdorff compact địa phương đưa tập đóng thành tập đóng.
+>
+> **Giá trị thấp nhất.** Nếu $X$ khác rỗng thì hàm proper $f:X\to[0,\infty)$ có giá trị nhỏ nhất.
 
-**Gọn vào thì gọn ra.** Nếu $X$ compact thì $f(X)$ compact. Lấy các tập mở $V_i$ phủ $f(X)$. Các tập $f^{-1}(V_i)$ mở và phủ $X$, nên chỉ cần hữu hạn tập trong số đó, và cũng hữu hạn tập $V_i$ ấy phủ $f(X)$.
+Ở đây $f^{-1}(K)$ là tập mọi $x$ có $f(x)$ thuộc $K$, tức là tập những người chủ. Ký hiệu $[0,\infty)$ chỉ mọi số từ $0$ trở lên. Còn $X^*$ là $X$ thêm nút thắt.
 
-**Dòng số bảy.** Cho $X$ compact, khác rỗng, và $f:X\to\mathbb R$ liên tục. Khi ấy $f(X)$ là một tập compact các số thực. Nó đóng và bị chặn, nên có phần tử lớn nhất và phần tử nhỏ nhất. Một hàm liên tục trên không gian compact luôn đạt **giá trị lớn nhất và giá trị nhỏ nhất**.
+## Sổ tay của Alice
 
-**Còn thứ trở về lại là chuyện khác.** Một ánh xạ liên tục gọi là **ánh xạ riêng** (tiếng Anh: *proper map*) nếu $f^{-1}(K)$ compact với mỗi tập compact $K\subseteq Y$.
+| Ý | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| $f^{-1}(K)$ | Chủ của những cuốn sách trên một đoạn kệ | Hỏi ngược một cỗ máy |
+| Proper | Oliver lúc nào cũng về kịp giờ trà | Đưa cả thứ xếp được đi ngược trở lại |
+| Mọi đoạn compact | Hàng người lúc chín giờ rưỡi | Đừng tin vào một lần gọi êm đẹp |
+| Nút thắt | Ở xa thì đi xa | Thử máy bằng cách nhìn về hai phía xa |
+| Ánh xạ đóng | Không mất chỗ nào ở mép | Biết rằng giới hạn vẫn nằm trong ảnh |
+| Giá trị thấp nhất | Thung lũng bên dưới ngôi nhà | Biết rằng có một lời giải tốt nhất |
 
-| Cổng | Phòng $K$ | Thứ trở về | Riêng? | Xa đi đâu |
-|---|---|---|---|---|
-| $x\mapsto x^2$ | $[0,9]$ | $[-3,3]$ | Có | đến Xa |
-| $x\mapsto x^3-x$ | $[-6,6]$ | $[-2,2]$ | Có | đến Xa |
-| Cổng thứ ba, $z\mapsto z^2$ | đĩa bán kính 9 | đĩa bán kính 3 | Có | đến Xa |
-| Máy Thu Nhỏ, $x\mapsto\frac1{1+x^2}$ | $[0,1]$ | cả đường thẳng | **Không** | đến 0 |
-| $x\mapsto e^x$ | $[0,1]$ | $(-\infty,0]$ | **Không** | một đầu về 0, đầu kia đến Xa |
-| $x\mapsto\arctan x$ | $[-2,2]$ | cả đường thẳng | **Không** | một đầu về $-\tfrac\pi2$, đầu kia về $\tfrac\pi2$ |
-| Máy Cán Dẹt, $(x,y)\mapsto x$ | $[0,1]$ | một dải vô tận | **Không** | không quyết định nổi |
+## Thử nghĩ xem
 
-**Phép thử của Oliver.** Cho $X$ và $Y$ là không gian Hausdorff và compact địa phương, còn $X^*$ và $Y^*$ là chính chúng thêm một chỗ, như trong truyện 5.5. Khi ấy $f$ là ánh xạ riêng đúng khi ánh xạ $f^*:X^*\to Y^*$ với $f^*(\infty)=\infty$ liên tục. Oliver đã chứng minh một nửa: nếu $K$ compact thì $Y^*\setminus K$ mở và chứa $\infty$, nên nghịch ảnh của nó mở và chứa $\infty$, và chứa mọi thứ nằm ngoài một tập compact $C$ nào đó. Vậy $f^{-1}(K)$ là một tập con đóng của $C$, do đó compact.
+1. Với cỗ máy $x^3$, những độc giả nào trả lời khi gọi đoạn từ $0$ đến $8$? Máy này có proper không?
+2. Cỗ máy $x^3-x$ đặt ba cuốn sách vào chỗ số $0$. Sách của ai? Đó có phải dấu hiệu máy không proper không?
+3. Một cỗ máy đặt sách của $x$ ở chỗ $x+\frac{1}{x}$, nhưng chỉ độc giả ở trên $0$ tham gia. Trên kệ có chỗ thấp nhất nào có sách không? Chỗ nào?
 
-Bây giờ dễ thấy ánh xạ riêng dùng để làm gì. $X^*$ compact, $Y^*$ là không gian Hausdorff, và theo truyện 5.2 thì cái gì kín trong $X^*$ đi ra cũng kín trong $Y^*$. Suy ra **một ánh xạ riêng giữa những không gian như thế đưa tập đóng thành tập đóng**. Hàm arctan không làm được việc ấy. Nó biến cả đường thẳng thành $(-\tfrac\pi2,\tfrac\pi2)$, mà đoạn này mất cả hai núm.
-
-## Câu đố
-
-1. Cung điện mở phòng $[4,9]$ của cổng $x\mapsto x^2$. Thứ gì trở về? Phòng nào của Máy Thu Nhỏ $x\mapsto\frac1{1+x^2}$ cho đúng thứ ấy?
-2. Một chiếc vali đi qua hai cánh cổng riêng, cái này nối cái kia. Cổng ghép đôi ấy có riêng không? Hãy thử trả lời bằng chiếc cúc, rồi trả lời mà không dùng nó.
-3. Trong một căn phòng có một phòng nhỏ hơn, trong phòng ấy lại có phòng nhỏ hơn nữa, và cứ thế không dừng. Phòng nào cũng xếp gọn được, không phòng nào rỗng, và phòng nào cũng kín. Có chỗ nào nằm trong tất cả các phòng không?
-
-::: answers
-**1.** Hai đoạn, $[-3,-2]$ và $[2,3]$. Máy Thu Nhỏ cho đúng như thế với phòng $[\tfrac1{10},\tfrac15]$. **2.** Có. Xa đến Xa, rồi Xa lại đến Xa. Không dùng chiếc cúc: một phòng ở sau cổng thứ hai trở về thành một phòng ở giữa hai cổng, và phòng này trở về thành một phòng ở trước cổng thứ nhất. **3.** Có. Nếu không có chỗ nào như thế thì mỗi chỗ của phòng đầu tiên đều nằm ngoài một phòng nhỏ nào đó. Vậy phần ngoài của các phòng là những tấm thảm phủ kín phòng đầu tiên, và chỉ cần vài tấm. Nhưng những phần ngoài ấy cứ lớn dần, nên tấm lớn nhất trong vài tấm ấy một mình đã phủ kín, và căn phòng ứng với nó phải rỗng.
+::: {.answers}
+**Lời giải.** 1. Các độc giả từ $0$ đến $2$. Máy này proper, vì tít phía đông được gửi đến tít phía đông, tít phía tây được gửi đến tít phía tây. 2. Sách của $-1$, của $0$ và của $1$. Không phải, vì ba người là một tập compact, và ở đây cái ở xa cũng được gửi đi xa. 3. Có. Ở gần $0$ thì phần $\frac1x$ lớn lên, còn ở tít phía đông thì phần $x$ lớn lên. Vậy lần gọi nào cũng được trả lời bằng một phần compact, và có giá trị thấp nhất. Đó là $2$, của độc giả ở $1$.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Một cỗ máy thật không thể trả lại thứ giấy mà chẳng ai bỏ vào. Nghịch ảnh không phải là trí nhớ. Nó là câu trả lời cho câu hỏi *những ai lẽ ra đã rơi vào đây?*, và câu trả lời còn tùy bạn hỏi xứ nào. Nếu chỉ hỏi trên tờ giấy thì chính tờ giấy trở về.
+**Giá trị thấp nhất mà chưa ai kiểm tra.** Trong luận án năm 1851, Riemann dùng một phương pháp đi tìm hàm số làm cho một đại lượng nào đó nhỏ nhất. Ông học được phương pháp ấy trong các bài giảng của Dirichlet và đặt theo tên thầy. Weierstrass chỉ ra rằng chẳng có gì bảo đảm giá trị nhỏ nhất ấy tồn tại. Nhiều người bèn nghi ngờ các phương pháp của Riemann. Weierstrass thì vẫn tin vào kết quả của Riemann và nhờ học trò là Schwarz tìm những chứng minh khác. Năm 1901, Hilbert sửa được phương pháp này. Weierstrass từng dạy học ở trường phổ thông nhiều năm, và ngoài toán ông còn dạy cả viết chữ đẹp lẫn thể dục.
 
-Chiếc cúc chỉ dùng được ở những xứ có một thế giới nhỏ gọn quanh mỗi ngôi nhà, ở cả hai phía của cổng. Ở những xứ khác, chẳng hạn trong cái tủ treo mũ, chữ *riêng* vẫn có nghĩa, nhưng bạn phải xem chính các căn phòng.
-
-Có sách đòi hỏi thêm một chút khi nói *proper*, và có sách dùng chữ *perfect* cho một thứ tương tự. Với những xứ trong truyện này thì tất cả là một.
-
-## Trên bến tàu
-
-Chiếc xe đợi trước thềm, đen và cao, thắng bốn ngựa. Người đánh xe còn chỗ cho một vali và một hành khách.
-
-"Bàn chải của ông đây, giáo sư," Alice nói.
-
-Giáo sư rút nó ra khỏi túi. "Phải có người đến báo với họ rằng Topolia không vừa," ông nói. "Nhưng nó vừa rồi. Vậy là ông chẳng còn gì để báo nữa." Chính ông cũng có vẻ ngạc nhiên. "Có lẽ ông ở lại được."
-
-"Với lại ông đã ở trong vali rồi mà," Oliver nói. "Cả nhà mình đều ở trong đó."
-
-Chiếc vali nâu được đặt lên chỗ trống, và ông Bernard thắt một sợi đai quanh nó. Ông thắt rất lâu. Chỗ ngồi của người đánh xe chỉ là một tấm ván trơ, mà đường lên phương bắc thì dài. Oliver nhìn tấm ván. Rồi cậu chạy vào thư viện và mang ra chiếc vali tre.
-
-"Nó không đóng được đâu ạ," cậu nói với người đánh xe. "Nhưng ngồi thì êm."
-
-Đồng hồ điểm sáu giờ. Ngựa kéo, và chiếc xe lăn qua quảng trường, ngược con đường, qua khoảng đất sạch bong, qua cánh đồng, về phía dãy đồi thứ nhất. Họ nhìn theo chừng nào còn thấy. Sau đó họ vẫn nhìn thêm một lúc.
-
-"Không biết mình có đang vẫy tay không nhỉ," Alice nói. "Ở trong ấy."
-
-Trên bậc thềm sau lưng họ có tiếng ho. Đó là bác đưa thư với chuyến thư chiều, và chỉ có một lá, gắn xi xanh to tướng. Ông Bernard cẩn thận mở ra.
-
-> *Chúng tôi mong chiếc vali lắm. Trong lúc nó đi đường, xin hỏi một câu. Muốn tìm ai trong đó thì chúng tôi tra ở đâu? Xin quý vị gửi cho cuốn danh bạ của Topolia. Dày bao nhiêu cũng được, nhưng phải đếm được số trang.*
-
-"Topolia có nhiều nhà hơn số mà người ta đếm được," Oliver nói.
-
-"Bác biết," ông Bernard nói. "Việc ấy là của bưu điện."
-
-Nhưng Alice đã lật lá thư lại, vì với thư của cung điện thì phải làm thế. Mặt sau không có gì. Cô lật lại mặt trước và giơ nó ra chỗ ánh sáng từ cửa. Người ta thường ấn một chiếc nhẫn vào sáp. Còn ở đây ai đó đã ấn vào một chiếc chìa khóa nhỏ, có ba răng và một lỗ tròn ở đầu.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Họ là ai? · Thầy giáo thể dục**
-
-Karl Weierstrass rời trường đại học mà không thi tốt nghiệp. Ông đã dành bốn năm ở đó để đấu kiếm và uống rượu. Rồi ông đi dạy học ở những thị trấn nhỏ. Ông dạy toán, nhưng dạy cả thực vật, địa lý, viết chữ đẹp và thể dục. Năm 1854, lúc 38 tuổi, ông công bố một bài báo về các hàm Abel. Tháng ba năm ấy, đại học Königsberg phong ông làm tiến sĩ, và hai năm sau Berlin mời ông làm giáo sư. Những chứng minh cẩn thận trong sách giáo khoa ngày nay trở thành chuẩn mực nhờ các bài giảng của ông ở đó. Một trong số ấy là chứng minh của dòng số bảy: luôn có một điểm cao nhất.
-
-*Nguồn: MacTutor, "Karl Theodor Wilhelm Weierstrass"; Math3 Handbook, N1, ghi chú của Chương 6.*
-:::
-
-::: card
-**Có thật đấy · Cánh cổng dành cho tàu hỏa**
-
-Đường ray ở Tây Ban Nha rộng hơn ở Pháp. Vì thế ở biên giới, tại Port Bou, có một cánh cổng dành cho tàu hỏa. Tàu lăn chậm qua cổng, nhanh nhất là 15 ki-lô-mét một giờ. Hai thanh ray bên hông đỡ lấy thân tàu, bánh xe được mở khóa, hai thanh dẫn đẩy chúng lại gần nhau, rồi khóa lại. Hành khách cứ ngồi yên tại chỗ. Ngày 19 tháng 5 năm 1969 một đoàn tàu mới chạy thử qua đó, và từ ngày 1 tháng 6, tàu *Catalán Talgo* đi lối này từ Barcelona đến Geneva. Lúc về, cũng cánh cổng ấy lại đẩy bánh xe ra xa nhau.
-
-*Nguồn: Alberto García Álvarez, "Automatic Track Gauge Changeover for Trains in Spain", 2010.*
-:::
-
-::: links
-**Truyện sau:** 6.1, *Cuốn danh bạ vô hạn*. Bưu điện của Topolia, một bác thợ đóng sách đã hết kiên nhẫn, và một danh sách cho nhiều ngôi nhà hơn số mà người ta đếm được.
-
-**Quay lại:** 5.1, *Một nghìn tấm thảm phủ thế giới*, nơi sợi dây mất núm. 5.2, *Hai người không thể ở cùng một chỗ*, để xem thứ gì kẹt ở nắp vali. 5.5, *Một thế giới nhỏ gọn quanh mỗi ngôi nhà*, nơi chiếc cúc ra đời. Chuyến xe đến nơi ở Chương 9.
-
-**Bưu thiếp từ dòng sông không bao giờ dừng:** *"Ngày nào của chúng tôi cũng có lúc nước cao nhất, vì một ngày có khoảnh khắc đầu và khoảnh khắc cuối, và chúng tôi tính cả hai. Còn cho mọi thời gian gộp lại thì chúng tôi không dám hứa. Edmund & Sons, chi nhánh Dòng Sông."*
-
-**Trong Math3 Handbook:** G1, mục 5.6, định nghĩa `def:tcpt-proper` và mệnh đề `prop:tcpt-proper-closed`; N5, về ánh xạ $z\mapsto z^2$.
-:::
+*Nguồn: J J O'Connor và E F Robertson, "Georg Friedrich Bernhard Riemann" và "Karl Theodor Wilhelm Weierstrass", MacTutor History of Mathematics Archive.*
