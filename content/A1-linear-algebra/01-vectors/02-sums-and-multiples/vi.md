@@ -77,13 +77,13 @@ Vậy con số 2.000 của Oliver chỉ đúng trong một trường hợp, là 
 
 ## Vẫn mũi tên ấy, nhưng nhiều hơn
 
-Nếu cả hai lực kéo đều là mũi tên $\mathbf a=(3;1)$ thì tổng là $(3+3;\ 1+1)=(6;2)$. Ta viết tổng này là $2\mathbf a$. Nói chung, muốn **nhân** một vector với một số, ta nhân từng thành phần với số đó. Mũi tên khi ấy đổi độ dài mà vẫn nằm trên đường thẳng cũ:
+Nếu cả hai lực kéo đều là mũi tên $\mathbf a=(3;1)$ thì tổng là $(3+3;\ 1+1)=(6;2)$. Ta viết tổng này là $2\mathbf a$. Nói chung, muốn **nhân** một vector với một số, ta nhân từng thành phần với số đó. Mũi tên mới vẫn nằm trên đường thẳng cũ. Nó có thể dài hơn, ngắn hơn, hoặc chỉ về hướng ngược lại:
 
 $$2\mathbf a=(6;2),\qquad \tfrac12\mathbf a=(1{,}5;\ 0{,}5),\qquad -\mathbf a=(-3;-1)$$
 
 ![Hình 4. Các bội của một mũi tên đều nằm trên đường đứt nét. Vài mũi tên được vẽ lệch ra một chút cho dễ nhìn. Dấu trừ quay mũi tên về hướng ngược lại.](figs/04-vi.svg)
 
-Con số đứng trước gọi là **vô hướng**, vì nó không có hướng riêng, chỉ kéo dài hay thu ngắn mũi tên. Nhân với $2$ thì mũi tên dài gấp đôi. Nhân với $\tfrac12$ thì còn một nửa. Nhân với một số âm thì mũi tên còn quay ngược hướng. Nhân với $0$ thì chỉ còn $\mathbf 0$, vector duy nhất có độ dài bằng 0 và không có hướng xác định.
+Con số đứng trước gọi là **vô hướng**, vì nó không có hướng riêng, chỉ kéo dài hay thu ngắn mũi tên. Nhân với $2$ thì mũi tên dài gấp đôi. Nhân với $\tfrac12$ thì còn một nửa. Nhân với một số âm thì mũi tên còn quay ngược hướng, riêng với $-1$ thì nó chỉ quay chứ không đổi độ dài. Nhân với $0$ thì chỉ còn $\mathbf 0$, vector duy nhất có độ dài bằng 0 và không có hướng xác định.
 
 Giáo sư Abel quen vector không từ lâu. Chủ nhật nào ông cũng đi bộ mười kilômét quanh làng rồi về đúng cửa nhà mình. Cộng tất cả các bước dời trong chuyến đi ấy lại thì được $\mathbf 0$. Hai bàn chân ông không đồng ý, vì tổng các bước dời chỉ cho biết chuyến đi kết thúc ở đâu, chứ không cho biết ông đã đi bao xa.
 

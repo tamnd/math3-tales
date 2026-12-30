@@ -134,13 +134,13 @@ Alice picked up the apples, and between the seventh and the eighth she had the l
 **What the Shadow Says**
 
 | Do east times east, do north times north,
-|     And add them when you're done.
-| It is no arrow that comes forth.
-|     It is a number, one.
+|     And add. What do you get?
+| No arrow ever has come forth
+|     From such a product yet.
 |
-| If it is more than zero, then
+| A number comes. If plus, why, then
 |     The pull will help the cart.
-| If less, it pulls it back again
+| If minus, it goes back again
 |     To where it had its start.
 |
 | If it is zero, do not doubt:
@@ -148,10 +148,10 @@ Alice picked up the apples, and between the seventh and the eighth she had the l
 | Then you may pull till stars come out
 |     And still be there at night.
 |
-| No shadow on a lane was longer
-|     Than the rope that threw it.
-| So turn it first, and then pull stronger.
-|     That's the way to do it.
+| A shadow may be long or short,
+|     But not beyond the rope.
+| So turn the rope, you pulling sort,
+|     And give the cart some hope.
 :::
 
 When she stood up, two long white lines were growing across the evening sky. Two aeroplanes had drawn them, and the lines were going to cross just over the chimney. Oliver put down his apple. Would the aeroplanes hit each other? And how does one write down a whole line in the sky, which has no end?

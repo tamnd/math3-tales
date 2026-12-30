@@ -83,7 +83,7 @@ Figure 4 shows the same thing with arrows. All mixtures of red and green lie in 
 
 The attic now smelled of warm cat, so they went on at the kitchen table. Alice drew two arrows on squared paper, $\mathbf u=(2,1)$ and $\mathbf v=(1,3)$. Can we come to any place on the paper if we use only these two directions? Oliver chose a place, $(8,9)$, because it looked difficult.
 
-It can be reached with 3 of the first and 2 of the second:
+Alice drew the net of Figure 5 and counted. From the origin it was 3 steps of the first arrow and then 2 steps of the second:
 
 $$3\mathbf u+2\mathbf v=(6,3)+(2,6)=(8,9)$$
 

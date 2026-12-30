@@ -75,13 +75,13 @@ For each entry of the answer, cover this entry in both arrows and multiply the o
 | Second | 1 and 0 | $2\cdot2-1\cdot0$ | 4 |
 | Third | 2 and 0 | $1\cdot0-1\cdot2$ | −2 |
 
-So the product is $(0,4,-2)$. There is a test for every such calculation. The dot product with $(1,1,2)$ is $4-4=0$, and with $(2,0,0)$ it is 0 as well. This is always so. If one multiplies out $\mathbf u\cdot(\mathbf u\times\mathbf v)$, one gets six products of three numbers, for example $u_1u_2v_3$, and each of them comes once with plus and once with minus.
+So the product is $(0,4,-2)$. There is a test for every such calculation. The dot product with $(1,1,2)$ is $4-4=0$, and with $(2,0,0)$ it is 0 as well. This is always so. If one multiplies out $\mathbf u\cdot(\mathbf u\times\mathbf v)$, one gets six terms. But they are only three different products, for example $u_1u_2v_3$, and each of the three comes once with plus and once with minus.
 
 The formula also gives the right length. If one squares its three entries and sorts them, one finds
 
 $$\|\mathbf u\times\mathbf v\|^2=\|\mathbf u\|^2\|\mathbf v\|^2-(\mathbf u\cdot\mathbf v)^2$$
 
-We leave out the sorting. It is long but contains no trick. If $\theta$ is the angle between the two arrows, then $\mathbf u\cdot\mathbf v=\|\mathbf u\|\,\|\mathbf v\|\cos\theta$. So the right side is $\|\mathbf u\|^2\|\mathbf v\|^2\sin^2\theta$. The mat has the base $\|\mathbf u\|$ and the height $\|\mathbf v\|\sin\theta$, and the product of these two is its area.
+We leave out the sorting. It is long but contains no trick. If $\theta$ is the angle between the two arrows, then $\mathbf u\cdot\mathbf v=\|\mathbf u\|\,\|\mathbf v\|\cos\theta$. So the right side is $\|\mathbf u\|^2\|\mathbf v\|^2(1-\cos^2\theta)$. Now we need the **sine**. In a right triangle, the cosine is the side beside the angle divided by the longest side, and the sine is the side opposite the angle divided by the longest side. Pythagoras then says $\sin^2\theta+\cos^2\theta=1$. An angle larger than 90° takes the sine of the angle that is missing to 180°, and the rule stays true. So the right side is $\|\mathbf u\|^2\|\mathbf v\|^2\sin^2\theta$, and the length of the product is $\|\mathbf u\|\,\|\mathbf v\|\sin\theta$. The mat has the base $\|\mathbf u\|$ and the height $\|\mathbf v\|\sin\theta$, and the product of these two is its area.
 
 If the arrows are parallel, the mat has no width, and the product is $\mathbf 0$. This must be so, for two parallel arrows do not say which way to turn, and many directions make a right angle with both.
 
@@ -91,7 +91,7 @@ There is one more trap, and Oliver found it. He moved the brackets in a product 
 
 ## A pencil for every sheet, and a box
 
-The first use is in geometry. Two arrows in a plane give, by their cross product, a normal of the plane, that is, an arrow at right angles to it. In the glass roof of the observatory lie the arrows $(-3,2,0)$ and $(-3,0,1)$, and their product is $(2,3,6)$. So the equation of the roof begins with $2x+3y+6z$. Nobody has to guess the normal now.
+The first use is in geometry. Two arrows in a plane that are not parallel give, by their cross product, a normal of the plane, that is, an arrow at right angles to it. In the glass roof of the observatory lie the arrows $(-3,2,0)$ and $(-3,0,1)$, and their product is $(2,3,6)$. So the equation of the roof begins with $2x+3y+6z$. Nobody has to guess the normal now.
 
 The second use is a box. Let a third arrow $\mathbf w=(1,1,2)$ stand crooked on the mat. The three arrows make a crooked box, like a pile of books that somebody has pushed. Its volume is the area of the mat times the height, and the height is only the part of $\mathbf w$ in the direction of $\mathbf u\times\mathbf v$. The dot product takes out exactly this part:
 
@@ -116,7 +116,7 @@ A force turns a door better if it works far from the hinge. The measure of the t
 
 ![Figure 6. The door from above. The mat between r and F shows the torque.](figs/06-en.svg)
 
-The torque is the area of the mat between $\mathbf r$ and $\mathbf F$. Close to the hinge the mat is narrow, and Oliver needed eight times the force. If one pushes towards the hinge, the two arrows are parallel, and nothing turns. And the arrow $\boldsymbol\tau$ itself? It lies along the hinge, up or down, and its side says which way the door turns. That is the screw again. The turning is in one plane, and one arrow at right angles to this plane says everything about it. In this way one describes the turning of wheels, tops and planets.
+The torque is the area of the mat between $\mathbf r$ and $\mathbf F$. Close to the hinge the mat is narrow, and Oliver needed eight times the force. If one pushes towards the hinge, the two arrows are parallel, and nothing turns. And the arrow $\boldsymbol\tau$ itself? It lies along the hinge, up or down, and its side says which way the door turns. That is the screw again. The turning is in one plane, and one arrow at right angles to this plane says which plane it is, which way the turning goes, and how strong it is. In this way one describes the turning of wheels, tops and planets.
 
 ## The road so far
 
@@ -134,13 +134,13 @@ At six o'clock the table stood on four legs. Alice had turned the screw, with th
 |
 | The length of the third is the size of the mat.
 |     When both of them point the same way,
-| Then zero is all that is left of the mat,
-|     And the cat has no place there to stay.
+| The mat has no width, not enough for a cat,
+|     And zero is all you can say.
 |
 | Exchange the two arrows, and up becomes down.
-|     Move brackets, and who knows the cost!
-| And push at the handle, professor or clown,
-|     For pushes by hinges are lost.
+|     Move brackets, and all may be lost.
+| Push close to the hinge, and the door, with a frown,
+|     Will open, but count what it cost.
 :::
 
 This product lives in space, with three directions. On a flat sheet there is no room for the third arrow. Oliver at once asked for the opposite. What if there were four directions, or a hundred? The professor said that he had shaken hands with a creature from a hundred dimensions that very morning, and he went to look for a dry chair.

@@ -83,7 +83,7 @@ Hình 4 cho thấy cùng điều đó bằng mũi tên. Mọi màu pha từ đ�
 
 Gác xép lúc này sặc mùi mèo ấm, nên cả nhà xuống bàn bếp làm tiếp. Trên giấy kẻ ô, Alice vẽ hai mũi tên $\mathbf u=(2;1)$ và $\mathbf v=(1;3)$. Chỉ đi theo hai hướng này thì có đến được mọi chỗ trên tờ giấy không? Oliver chọn điểm $(8;9)$, vì trông nó có vẻ khó.
 
-Lấy 3 lần mũi tên thứ nhất và 2 lần mũi tên thứ hai là đến:
+Alice kẻ tấm lưới trong Hình 5 rồi đếm. Từ gốc tọa độ, đi 3 bước theo mũi tên thứ nhất rồi 2 bước theo mũi tên thứ hai là đến:
 
 $$3\mathbf u+2\mathbf v=(6;3)+(2;6)=(8;9)$$
 

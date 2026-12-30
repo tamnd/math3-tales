@@ -79,7 +79,7 @@ Trên bản đồ còn có con đường mòn thẳng dẫn lên đài, $(1;3)+t
 
 $$x+2y=(1+2t)+2\,(3-t)=7$$
 
-Vậy các điểm của đường mòn chính là các điểm có $x+2y=7$. Vế trái là tích vô hướng của $\mathbf n=(1;2)$ với $(x;y)$. Tích vô hướng của hai mũi tên bằng 0 khi chúng vuông góc với nhau, và ở đây $\mathbf n\cdot(2;-1)=2-2=0$. Vì thế bước đi dọc đường mòn không làm $x+2y$ thay đổi, và biểu thức ấy mãi mãi bằng 7. Mũi tên $\mathbf n$ vuông góc với đường mòn, gọi là **vector pháp tuyến** của nó.
+Vậy điểm nào của đường mòn cũng có $x+2y=7$. Ngược lại, lấy một điểm bất kỳ có $x+2y=7$ và đặt $t=3-y$. Khi ấy $y=3-t$ và $x=7-2y=1+2t$, nên điểm ấy nằm trên đường mòn. Đường mòn và phương trình có đúng những điểm như nhau. Vế trái là tích vô hướng của $\mathbf n=(1;2)$ với $(x;y)$. Tích vô hướng của hai mũi tên bằng 0 khi chúng vuông góc với nhau, và ở đây $\mathbf n\cdot(2;-1)=2-2=0$. Vì thế bước đi dọc đường mòn không làm $x+2y$ thay đổi, và biểu thức ấy mãi mãi bằng 7. Mũi tên $\mathbf n$ vuông góc với đường mòn, gọi là **vector pháp tuyến** của nó.
 
 ![Hình 5. Đường mòn x + 2y = 7 và vector pháp tuyến (1; 2).](figs/05-vi.svg)
 
@@ -99,9 +99,9 @@ Mái kính tựa trên ba điểm $(3;0;0)$, $(0;2;0)$ và $(0;0;1)$, tính bằ
 
 $$2x+3y+6z=6$$
 
-Cả ba điểm đều khớp: $2\cdot3=6$, $3\cdot2=6$ và $6\cdot1=6$. Ba con số đứng trước, $(2;3;6)$, là một vector pháp tuyến. Hai mũi tên nằm trong mái là $(-3;2;0)$ và $(-3;0;1)$, tích vô hướng của chúng với $(2;3;6)$ là $-6+6=0$ và $-6+6=0$.
+Cả ba điểm đều khớp: $2\cdot3=6$, $3\cdot2=6$ và $6\cdot1=6$. Ba con số đứng trước, $(2;3;6)$, là một vector pháp tuyến. Hai mũi tên nằm trong mái là $(-3;2;0)$ và $(-3;0;1)$, tích vô hướng của chúng với $(2;3;6)$ là $-6+6=0$ và $-6+6=0$. Mọi mũi tên khác nằm trong mái đều là tổ hợp tuyến tính của hai mũi tên này, nên tích vô hướng với $(2;3;6)$ cũng bằng 0.
 
-Trong không gian, một phương trình như thế luôn là một mặt phẳng chứ không bao giờ là đường thẳng. Ngay cả $x+2y=7$ cũng là một mặt phẳng trong không gian. Phương trình không nhắc đến độ cao $z$, nên $z$ là bao nhiêu cũng được, và trên con đường mòn mọc lên một bức tường. Muốn có một đường thẳng trong không gian, ta cần hai phương trình như thế cùng lúc, tức là hai mặt phẳng cắt nhau.
+Trong không gian, nếu ba con số đứng trước không cùng bằng 0 thì một phương trình như thế luôn là một mặt phẳng chứ không bao giờ là đường thẳng. Ngay cả $x+2y=7$ cũng là một mặt phẳng trong không gian. Phương trình không nhắc đến độ cao $z$, nên $z$ là bao nhiêu cũng được, và trên con đường mòn mọc lên một bức tường. Muốn có một đường thẳng trong không gian, ta cần hai phương trình như thế cùng lúc, tức là hai mặt phẳng cắt nhau.
 
 ## Từ đèn đến mái kính bao xa?
 
@@ -109,7 +109,7 @@ Phía trên mái có treo một ngọn đèn ở điểm $(1;1;1)$. Oliver muố
 
 Ai nhìn cũng thấy chưa đến một mét. Phương trình của mái kính còn có thể viết là $4x+6y+12z=12$, và cũng phép tính ấy lại cho 10. Vậy 5 không thể là khoảng cách. Nó phụ thuộc vào độ dài của vector pháp tuyến.
 
-Đường ngắn nhất từ đèn đến mặt kính đi theo hướng pháp tuyến, vì mọi đường thẳng khác đều là cạnh huyền của một tam giác vuông. Vậy ta lấy mũi tên từ một điểm của mái đến ngọn đèn, rồi tìm bóng của nó, tức hình chiếu, trên phương pháp tuyến. Từ $(3;0;0)$, mũi tên ấy là $(-2;1;1)$. Độ dài hình chiếu bằng tích vô hướng của nó với $(2;3;6)$, chia cho độ dài của $(2;3;6)$:
+Đường ngắn nhất từ đèn đến mặt kính đi theo hướng pháp tuyến, vì mọi đường đi thẳng khác tới mặt kính đều là cạnh huyền của một tam giác vuông. Vậy ta lấy mũi tên từ một điểm của mái đến ngọn đèn, rồi tìm bóng của nó, tức hình chiếu, trên phương pháp tuyến. Từ $(3;0;0)$, mũi tên ấy là $(-2;1;1)$. Độ dài hình chiếu bằng tích vô hướng của nó với $(2;3;6)$, chia cho độ dài của $(2;3;6)$:
 
 $$\frac{2\cdot(-2)+3\cdot1+6\cdot1}{\sqrt{2^2+3^2+6^2}}=\frac{5}{7}\approx0{,}71$$
 

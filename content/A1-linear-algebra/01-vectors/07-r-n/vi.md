@@ -77,15 +77,17 @@ Mũi tên $(1;1;1;1)$ có độ dài $\sqrt4=2$. Khoảng cách giữa hai bộ 
 
 $$\cos\theta=\frac{\mathbf x\cdot\mathbf y}{\|\mathbf x\|\,\|\mathbf y\|}$$
 
-Cả hai bộ số đều phải khác $\mathbf 0$, vì không chia cho 0 được. Còn một điều nữa phải cẩn thận. Côsin không bao giờ lớn hơn 1 hay nhỏ hơn −1, mà chẳng ai hứa trước rằng phân số lập từ những bộ số dài cũng thế. Người đứng ra bảo đảm là bất đẳng thức Cauchy-Schwarz, $|\mathbf x\cdot\mathbf y|\le\|\mathbf x\|\,\|\mathbf y\|$. Muốn chứng minh, chỉ cần tính toán. Lấy $t=\frac{\mathbf x\cdot\mathbf y}{\|\mathbf y\|^2}$ rồi tính bình phương độ dài của $\mathbf x-t\mathbf y$, ta được $\|\mathbf x\|^2-\frac{(\mathbf x\cdot\mathbf y)^2}{\|\mathbf y\|^2}$. Đây là một tổng các bình phương nên không bao giờ âm, và đó chính là bất đẳng thức. Suốt phép tính, chẳng ai hỏi bộ số dài bao nhiêu, nên bất đẳng thức đúng trong mọi $\mathbb R^n$.
+Cả hai bộ số đều phải khác $\mathbf 0$, vì không chia cho 0 được. Còn một điều nữa phải cẩn thận. Côsin không bao giờ lớn hơn 1 hay nhỏ hơn −1, mà chẳng ai hứa trước rằng phân số lập từ những bộ số dài cũng thế. Người đứng ra bảo đảm là bất đẳng thức Cauchy-Schwarz, $|\mathbf x\cdot\mathbf y|\le\|\mathbf x\|\,\|\mathbf y\|$.
 
-Với ngày thứ hai và ngày thứ tư, tích vô hướng là 33, bình phương hai độ dài là 30 và 42. Côsin là $33/\sqrt{30\cdot42}\approx0{,}93$, và góc khoảng 22°. Góc nhỏ cho biết hai ngày ấy mua các thứ theo tỉ lệ gần giống nhau, dù một giỏ có thể đầy hơn. Hai giỏ $(4;0;2;0)$ và $(0;1;0;3)$ thì chẳng có món nào chung. Tích vô hướng của chúng bằng 0, và hai bộ số ấy vuông góc.
+Lý do vẫn là sợi dây và cái bóng. Bóng của $\mathbf x$ trên $\mathbf y$ là $t\,\mathbf y$ với $t=\frac{\mathbf x\cdot\mathbf y}{\|\mathbf y\|^2}$, phần còn lại là $\mathbf x-t\,\mathbf y$. Khai triển bình phương độ dài của phần còn lại, ta được $\|\mathbf x\|^2-\frac{(\mathbf x\cdot\mathbf y)^2}{\|\mathbf y\|^2}$. Mà bình phương độ dài là một tổng các bình phương nên không bao giờ âm. Vậy $(\mathbf x\cdot\mathbf y)^2$ không bao giờ lớn hơn $\|\mathbf x\|^2\|\mathbf y\|^2$, và lấy căn hai vế thì được bất đẳng thức. Không bước nào cần biết bộ số dài bao nhiêu, nên bất đẳng thức đúng trong mọi $\mathbb R^n$.
+
+Với ngày thứ hai và ngày thứ tư, tích vô hướng là 33, bình phương hai độ dài là 30 và 42. Bình phương độ dài của phần còn lại là $30-\frac{33^2}{42}\approx4{,}07$, đúng là không âm. Côsin là $33/\sqrt{30\cdot42}\approx0{,}93$, và góc khoảng 22°. Góc nhỏ cho biết hai ngày ấy mua các thứ theo tỉ lệ gần giống nhau, dù một giỏ có thể đầy hơn. Hai giỏ $(4;0;2;0)$ và $(0;1;0;3)$ thì chẳng có món nào chung. Tích vô hướng của chúng bằng 0, và hai bộ số ấy vuông góc.
 
 Tổng của hai bộ số luôn nằm trong cùng một mặt phẳng với chúng, dù chúng dài đến đâu. Vì vậy ta vẫn vẽ được hai mũi tên và góc giữa chúng lên giấy:
 
 ![Hình 4. Ngày thứ hai và ngày thứ tư, vẽ trong mặt phẳng chứa cả hai.](figs/04-vi.svg)
 
-Nhưng đừng tin hình vẽ trong mọi chuyện. Trong hình vuông, đường chéo tạo với cạnh một góc 45°. Trong $\mathbb R^4$, đường chéo $(1;1;1;1)$ tạo với mỗi cạnh góc 60°, còn trong $\mathbb R^{100}$ là khoảng 84°. Ở đó mỗi cạnh chỉ góp một phần nhỏ vào đường chéo rất dài.
+Nhưng đừng tin hình vẽ trong mọi chuyện. Trong hình vuông, đường chéo tạo với cạnh một góc 45°. Trong $\mathbb R^4$, đường chéo $(1;1;1;1)$ có độ dài 2. Tích vô hướng của nó với cạnh $(1;0;0;0)$ là 1, nên côsin bằng $\tfrac12$ và góc bằng 60°. Trong $\mathbb R^{100}$, đường chéo có độ dài 10, côsin bằng $\tfrac1{10}$ và góc khoảng 84°. Ở đó mỗi cạnh chỉ góp một phần nhỏ vào đường chéo rất dài.
 
 ![Hình 5. Đường chéo và một cạnh khi có 2, 3, 4 và 100 chiều.](figs/05-vi.svg)
 
@@ -107,13 +109,13 @@ Khoảng cách giữa hai bộ số phụ thuộc vào đơn vị đo. Trước 
 
 ## Phương trình như bức tường, và phép nhân ở lại nhà
 
-Những giỏ nào có giá đúng bằng 10? Đó là mọi $\mathbf x$ trong $\mathbb R^4$ thỏa
+Những giỏ nào có giá đúng bằng 10? Ta tìm các bộ số $\mathbf x$ trong $\mathbb R^4$ thỏa
 
 $$0{,}50\,x_1+2\,x_2+4{,}50\,x_3+1{,}25\,x_4=10$$
 
-Giỏ ngày thứ ba là một giỏ như thế, năm ổ bánh mì cũng vậy. Trong $\mathbb R^2$, một phương trình kiểu này cho một đường thẳng, trong $\mathbb R^3$ cho một mặt phẳng. Trong $\mathbb R^n$, tập hợp ấy gọi là **siêu phẳng**. Bảng giá là vector pháp tuyến của nó. Thật vậy, nếu hai giỏ có cùng giá thì hiệu của chúng có giá bằng 0, nên hiệu ấy vuông góc với bảng giá.
+Giỏ ngày thứ ba là một giỏ như thế, năm ổ bánh mì cũng vậy. Trong $\mathbb R^2$, một phương trình kiểu này cho một đường thẳng, trong $\mathbb R^3$ cho một mặt phẳng. Trong $\mathbb R^n$, tập hợp ấy gọi là **siêu phẳng**. Bảng giá là vector pháp tuyến của nó. Thật vậy, nếu hai giỏ có cùng giá thì hiệu của chúng có giá bằng 0, nên hiệu ấy vuông góc với bảng giá. Siêu phẳng còn chứa cả những bộ có số âm. Chúng vẫn thỏa phương trình, chỉ là không ai xách được giỏ như thế về nhà.
 
-Có một thứ không đi theo được. Tích có hướng lấy hai mũi tên trong $\mathbb R^3$ và cho một mũi tên vuông góc với cả hai. Ở đó, không kể độ dài và dấu, chỉ có một mũi tên như thế. Trong $\mathbb R^4$, cả $(0;0;1;0)$ lẫn $(0;0;0;1)$ đều vuông góc với $(1;0;0;0)$ và với $(0;1;0;0)$, mọi tổ hợp của chúng cũng thế. Hai mũi tên ban đầu không còn chọn ra được một hướng duy nhất.
+Có một thứ không đi theo được. Tích có hướng lấy hai mũi tên khác phương trong $\mathbb R^3$ và cho một mũi tên vuông góc với cả hai. Ở đó, không kể độ dài và dấu, chỉ có một mũi tên như thế. Trong $\mathbb R^4$, cả $(0;0;1;0)$ lẫn $(0;0;0;1)$ đều vuông góc với $(1;0;0;0)$ và với $(0;1;0;0)$, mọi tổ hợp của chúng cũng thế. Hai mũi tên ban đầu không còn chọn ra được một hướng duy nhất.
 
 ## Con đường đã đi
 

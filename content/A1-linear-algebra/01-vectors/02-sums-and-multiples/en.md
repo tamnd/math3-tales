@@ -77,13 +77,13 @@ So Oliver's 2,000 was right in one case only, when both ropes point in the same 
 
 ## The same arrow, but more of it
 
-If two pulls are the same arrow $\mathbf a=(3,1)$, their sum is $(3+3,\ 1+1)=(6,2)$. This is called $2\mathbf a$. In general, to **multiply** a vector by a number, we multiply each entry by this number. The arrow then changes its length and keeps its line:
+If two pulls are the same arrow $\mathbf a=(3,1)$, their sum is $(3+3,\ 1+1)=(6,2)$. This is called $2\mathbf a$. In general, to **multiply** a vector by a number, we multiply each entry by this number. The new arrow lies on the same line as the old one. It may be longer or shorter, and it may point the other way:
 
 $$2\mathbf a=(6,2),\qquad \tfrac12\mathbf a=(1.5,\ 0.5),\qquad -\mathbf a=(-3,-1)$$
 
 ![Figure 4. Multiples of one arrow. All of them lie on the dashed line, and some are drawn a little beside it so that we can see them. The minus sign turns the arrow round.](figs/04-en.svg)
 
-The number in front is a **scalar**, because it changes the scale of the arrow. With $2$ the arrow becomes twice as long. With $\tfrac12$ it becomes half as long. With a negative number it also turns to the opposite direction. With $0$ nothing is left but $\mathbf 0$, the only vector that has the length 0 and no direction.
+The number in front is a **scalar**, because it changes the scale of the arrow. With $2$ the arrow becomes twice as long. With $\tfrac12$ it becomes half as long. With a negative number it also turns to the opposite direction, and with $-1$ it only turns. With $0$ nothing is left but $\mathbf 0$, the only vector that has the length 0 and no direction.
 
 The professor knew the zero vector well. Every Sunday he walked ten kilometres round the village and came back to his own front door. If one adds all the moves of this walk, the sum is $\mathbf 0$. His feet did not agree, for a sum of moves tells us only where the walk ends, and not how long it was.
 

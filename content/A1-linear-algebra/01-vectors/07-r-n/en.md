@@ -82,15 +82,17 @@ The **angle** comes from the dot product, as in the plane:
 
 $$\cos\theta=\frac{\mathbf x\cdot\mathbf y}{\|\mathbf x\|\,\|\mathbf y\|}$$
 
-Neither list may be $\mathbf 0$, for one cannot divide by 0. And there is one more care to take. A cosine is never larger than 1 and never smaller than −1, and nobody has promised this for a fraction of long lists. But the inequality of Cauchy and Schwarz promises it, $|\mathbf x\cdot\mathbf y|\le\|\mathbf x\|\,\|\mathbf y\|$. Its proof uses only sums. Take $t=\frac{\mathbf x\cdot\mathbf y}{\|\mathbf y\|^2}$ and work out the size of $\mathbf x-t\mathbf y$. The square of it comes out as $\|\mathbf x\|^2-\frac{(\mathbf x\cdot\mathbf y)^2}{\|\mathbf y\|^2}$. This is a sum of squares, so it is never negative, and that is the inequality. Nobody asked how long the lists are, and so it holds in each $\mathbb R^n$.
+Neither list may be $\mathbf 0$, for one cannot divide by 0. And there is one more care to take. A cosine is never larger than 1 and never smaller than −1, and nobody has promised this for a fraction of long lists. But the inequality of Cauchy and Schwarz promises it, $|\mathbf x\cdot\mathbf y|\le\|\mathbf x\|\,\|\mathbf y\|$.
 
-For Monday and Wednesday the dot product is 33, and the squares of the lengths are 30 and 42. The cosine is $33/\sqrt{30\cdot42}\approx0.93$, and the angle is about 22°. A small angle says that the two days have nearly the same mixture, even if one basket is larger. The baskets $(4,0,2,0)$ and $(0,1,0,3)$ have nothing in common. Their dot product is 0, and they are orthogonal.
+The reason is the rope and its shadow once more. The shadow of $\mathbf x$ on $\mathbf y$ is $t\,\mathbf y$ with $t=\frac{\mathbf x\cdot\mathbf y}{\|\mathbf y\|^2}$, and the rest is $\mathbf x-t\,\mathbf y$. Multiply out the square of the length of this rest, and it comes to $\|\mathbf x\|^2-\frac{(\mathbf x\cdot\mathbf y)^2}{\|\mathbf y\|^2}$. But the square of a length is a sum of squares, so it is never negative. Therefore $(\mathbf x\cdot\mathbf y)^2$ is never larger than $\|\mathbf x\|^2\|\mathbf y\|^2$, and the roots of both sides give the inequality. At no step did it matter how long the lists are, so it holds in each $\mathbb R^n$.
+
+For Monday and Wednesday the dot product is 33, and the squares of the lengths are 30 and 42. The square of the rest is $30-\frac{33^2}{42}\approx4.07$, which is not negative, as promised. The cosine is $33/\sqrt{30\cdot42}\approx0.93$, and the angle is about 22°. A small angle says that the two days have nearly the same mixture, even if one basket is larger. The baskets $(4,0,2,0)$ and $(0,1,0,3)$ have nothing in common. Their dot product is 0, and they are orthogonal.
 
 A sum of two lists lies in one plane with them, however long they are. So one can still draw two arrows and their angle on paper:
 
 ![Figure 4. Monday and Wednesday, drawn in the plane that contains both.](figs/04-en.svg)
 
-But one must not trust the picture for everything. In a square the diagonal makes an angle of 45° with a side. In $\mathbb R^4$ the diagonal $(1,1,1,1)$ makes 60° with each edge, and in $\mathbb R^{100}$ about 84°. Each single edge is only a small part of the long diagonal there.
+But one must not trust the picture for everything. In a square the diagonal makes an angle of 45° with a side. In $\mathbb R^4$ the diagonal $(1,1,1,1)$ has the length 2. Its dot product with the edge $(1,0,0,0)$ is 1, so the cosine is $\tfrac12$ and the angle is 60°. In $\mathbb R^{100}$ the diagonal has the length 10, the cosine is $\tfrac1{10}$, and the angle is about 84°. Each single edge is only a small part of the long diagonal there.
 
 ![Figure 5. The diagonal and one edge in 2, 3, 4 and 100 dimensions.](figs/05-en.svg)
 
@@ -112,13 +114,13 @@ A distance between lists depends on the units. Before one compares, one must dec
 
 ## The equation that is a wall, and the one that stays at home
 
-Which baskets cost exactly 10? They are all $\mathbf x$ in $\mathbb R^4$ with
+Which baskets cost exactly 10? We look for the lists $\mathbf x$ in $\mathbb R^4$ with
 
 $$0.50\,x_1+2\,x_2+4.50\,x_3+1.25\,x_4=10$$
 
-Tuesday's basket is one of them, and five loaves are another. In $\mathbb R^2$ one such equation gives a line, and in $\mathbb R^3$ a plane. In $\mathbb R^n$ the set is called a **hyperplane**. The price list is its normal, for if two baskets cost the same, their difference costs 0, and so it is orthogonal to the prices.
+Tuesday's basket is one of them, and five loaves are another. In $\mathbb R^2$ one such equation gives a line, and in $\mathbb R^3$ a plane. In $\mathbb R^n$ the set is called a **hyperplane**. The price list is its normal, for if two baskets cost the same, their difference costs 0, and so it is orthogonal to the prices. The hyperplane also contains lists with negative numbers. They fit the equation, but nobody can carry them home in a basket.
 
-One thing does not come along. The cross product takes two arrows of $\mathbb R^3$ and gives one that is at right angles to both. Up to its length and its sign there is only one there. In $\mathbb R^4$ the arrows $(0,0,1,0)$ and $(0,0,0,1)$ are both at right angles to $(1,0,0,0)$ and to $(0,1,0,0)$, and so are all their mixtures. The two arrows no longer choose one direction.
+One thing does not come along. The cross product takes two arrows of $\mathbb R^3$ that are not parallel, and gives one that is at right angles to both. Up to its length and its sign there is only one there. In $\mathbb R^4$ the arrows $(0,0,1,0)$ and $(0,0,0,1)$ are both at right angles to $(1,0,0,0)$ and to $(0,1,0,0)$, and so are all their mixtures. The two arrows no longer choose one direction.
 
 ## The road so far
 
@@ -137,7 +139,7 @@ The cat had gone back behind the sofa. Alice wrote on the back of the sheet with
 | You square all the numbers, you add, and you find
 |     The length, with a root at the end.
 | The dot and the angle have not stayed behind,
-|     And each of them still is a friend.
+|     And Cauchy and Schwarz still attend.
 |
 | The cross product only, which knew what to do
 |     When three was the number of ways,

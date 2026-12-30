@@ -41,6 +41,7 @@ if __name__ == '__main__':
     assert [dot(PRICE, d) for d in (MONDAY, TUESDAY, WEDNESDAY, WEEK)] == [16.75, 10, 20.75, 47.5] and 16.75 + 10 + 20.75 == 47.5
     assert dot(PRICE, (0, 5, 0, 0)) == 10
     assert dot(MONDAY, MONDAY) == 30 and dot(WEDNESDAY, WEDNESDAY) == 42 and dot(MONDAY, WEDNESDAY) == 33
+    assert round(30 - 33**2 / 42, 2) == 4.07
     assert round(33 / sqrt(30 * 42), 2) == .93 and round(angle(MONDAY, WEDNESDAY)) == 22
     assert dot((4, 0, 2, 0), (0, 1, 0, 3)) == 0
     assert [round(x) for x in GRAMS] == [70, 61] and [round(x) for x in KILOS] == [5, 61]

@@ -79,7 +79,7 @@ On the sheet with the map there was also the straight path to the observatory, $
 
 $$x+2y=(1+2t)+2\,(3-t)=7$$
 
-So the points of this path are exactly the points with $x+2y=7$. The left side is the dot product of $\mathbf n=(1,2)$ with $(x,y)$. The dot product of two arrows is 0 if they make a right angle, and here $\mathbf n\cdot(2,-1)=2-2=0$. So a step along the path does not change $x+2y$, and it stays 7 for ever. The arrow $\mathbf n$ stands at a right angle to the path and is called a **normal** of it.
+So every point of the path has $x+2y=7$. The other way round, take any point with $x+2y=7$ and put $t=3-y$. Then $y=3-t$ and $x=7-2y=1+2t$, so the point is on the path. The path and the equation have exactly the same points. The left side is the dot product of $\mathbf n=(1,2)$ with $(x,y)$. The dot product of two arrows is 0 if they make a right angle, and here $\mathbf n\cdot(2,-1)=2-2=0$. So a step along the path does not change $x+2y$, and it stays 7 for ever. The arrow $\mathbf n$ stands at a right angle to the path and is called a **normal** of it.
 
 ![Figure 5. The path x + 2y = 7 and its normal (1, 2).](figs/05-en.svg)
 
@@ -99,9 +99,9 @@ The glass roof rested on the three points $(3,0,0)$, $(0,2,0)$ and $(0,0,1)$, in
 
 $$2x+3y+6z=6$$
 
-Each of the three points fits: $2\cdot3=6$, $3\cdot2=6$ and $6\cdot1=6$. The three numbers in front, $(2,3,6)$, are a normal. Two arrows in the roof are $(-3,2,0)$ and $(-3,0,1)$, and their dot products with $(2,3,6)$ are $-6+6=0$ and $-6+6=0$.
+Each of the three points fits: $2\cdot3=6$, $3\cdot2=6$ and $6\cdot1=6$. The three numbers in front, $(2,3,6)$, are a normal. Two arrows in the roof are $(-3,2,0)$ and $(-3,0,1)$, and their dot products with $(2,3,6)$ are $-6+6=0$ and $-6+6=0$. Each other arrow in the roof is a combination of these two, so its dot product with $(2,3,6)$ is 0 as well.
 
-In space, one such equation is always a plane and never a line. Even $x+2y=7$ is a plane in space. The height $z$ is not mentioned, so it may be anything, and a wall stands on the path. To get a line in space, we need two such equations at the same time: two planes that cut each other.
+In space, one such equation is always a plane and never a line, if the three numbers in front are not all 0. Even $x+2y=7$ is a plane in space. The height $z$ is not mentioned, so it may be anything, and a wall stands on the path. To get a line in space, we need two such equations at the same time: two planes that cut each other.
 
 ## How far is it to the glass?
 
@@ -109,7 +109,7 @@ A lamp hung above the roof at the point $(1,1,1)$. Oliver wanted to know its dis
 
 Everybody could see that it was less than one metre. The equation of the roof can also be written as $4x+6y+12z=12$, and then the same sum gives 10. So the 5 cannot be the distance. It depends on the length of the normal.
 
-The shortest way from the lamp to the glass goes along the normal, for every other way is the longest side of a right triangle. So we need the shadow on the normal of the arrow from a point of the roof to the lamp. From $(3,0,0)$ this arrow is $(-2,1,1)$. The length of the shadow is its dot product with $(2,3,6)$, divided by the length of $(2,3,6)$:
+The shortest way from the lamp to the glass goes along the normal, for every other straight way to the glass is the longest side of a right triangle. So we need the shadow on the normal of the arrow from a point of the roof to the lamp. From $(3,0,0)$ this arrow is $(-2,1,1)$. The length of the shadow is its dot product with $(2,3,6)$, divided by the length of $(2,3,6)$:
 
 $$\frac{2\cdot(-2)+3\cdot1+6\cdot1}{\sqrt{2^2+3^2+6^2}}=\frac{5}{7}\approx0.71$$
 
@@ -135,18 +135,18 @@ The rain drummed on the glass, and Oliver used the saucepan for a leak. Alice re
 |
 | Two lines on a map may seem friendly and near
 |     And yet in the air never meet.
-| They are not parallel, and they cross nowhere here:
+| They cross on the paper. They don't cross up here:
 |     They are skew, like a bridge and a street.
 |
-| A plane is a sheet. Put two pens on it, crossed,
-|     And go with them just as you please.
+| A plane is a sheet. With two pens on it, crossed,
+|     You reach every place that is there.
 | Or stand up one pencil, and nothing is lost:
-|     It shows how it tips, by degrees.
+|     One tilt of it tilts the whole square.
 |
-| How far is the lamp from the glass of the roof?
-|     Go straight, as the pencil would do.
-| And then, if you want an arithmetic proof,
-|     Divide by its length, and you're through.
+| How far is the lamp from the glass? Do not guess,
+|     But go as the pencil would stand.
+| And if your sum tells you five metres, no less,
+|     Divide by the pencil in hand.
 :::
 
 On the way down Alice was still thinking about the pencil. If somebody gives us the two pens on the sheet, there must be a pencil that stands upright on both of them. We can see it. But how do we calculate it? The professor said that he would need a screwdriver for that, and that the table in his study had been waiting for one since Easter.

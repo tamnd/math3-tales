@@ -19,6 +19,14 @@ Tấm vải trắng chia làm hai nửa. Nửa bên phải là màu ghi trên th
 **Năm tấm thẻ, năm màu.** Hãy vặn các núm cho đến khi hai nửa tấm vải giống nhau, hoặc nói rằng không thể làm được. Chơi trên giấy thì cần hai người. Một người viết lên thẻ ba con số từ 0 đến 10. Người kia có ba đèn $\mathbf r=(1;0;0)$, $\mathbf g=(0;1;0)$ và $\mathbf y=(1;1;0)$, phải tìm ba số vạch cho tấm thẻ ấy, hoặc nói rõ vì sao không có. Sau đó chơi lại, lần này lấy đèn xanh lam thay cho đèn xanh lá.
 :::
 
+| Thẻ | Ánh sáng ghi trên thẻ | Các đèn trên bàn |
+|---|---|---|
+| Cam | $(6;2;0)$ | Đỏ, xanh lá và vàng |
+| Táo non | $(3;6;0)$ | Xanh lá và vàng, vì đèn đỏ bị cháy bóng |
+| Tím | $(5;0;9)$ | Đỏ, xanh lá và vàng, vì con mèo nằm trên đèn xanh lam |
+| Xanh lá | $(0;5;0)$ | Đỏ, vàng và xanh lam |
+| Trắng | $(9;9;9)$ | Đỏ, xanh lá và xanh lam |
+
 Trước khi chạm vào núm vặn, hãy đọc các con số trên từng thẻ và đoán xem thẻ nào không làm được. Không chỉ có một thẻ như thế, và mỗi thẻ hỏng vì một lý do khác. Lời giải nằm ở cuối phần câu đố.
 
 ### Tiền công của con kiến

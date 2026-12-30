@@ -19,6 +19,14 @@ The white sheet has two halves. On the right half is the colour of a card, and o
 **Five cards for five colours.** Turn the dials until both halves are the same, or say that it cannot be done. On paper this is a game for two. One player writes a card with three numbers from 0 to 10. The other player has the lamps $\mathbf r=(1,0,0)$, $\mathbf g=(0,1,0)$ and $\mathbf y=(1,1,0)$, and finds three dials for this card or gives the reason why there are none. Then play it again with a blue lamp in the place of the green one.
 :::
 
+| Card | Light on the card | Lamps on the table |
+|---|---|---|
+| Orange | $(6,2,0)$ | Red, green and yellow |
+| Apple green | $(3,6,0)$ | Green and yellow, for the red lamp has burnt out |
+| Violet | $(5,0,9)$ | Red, green and yellow, for the cat lies on the blue lamp |
+| Green | $(0,5,0)$ | Red, yellow and blue |
+| White | $(9,9,9)$ | Red, green and blue |
+
 Read the numbers of each card before you touch a dial, and guess which cards cannot be made. There is more than one, and they do not fail for the same reason. The answers are at the end of the puzzles.
 
 ### The wages of the ant

@@ -75,13 +75,13 @@ Muốn tính thành phần nào của kết quả, hãy che thành phần ấy �
 | Thứ hai | 1 và 0 | $2\cdot2-1\cdot0$ | 4 |
 | Thứ ba | 2 và 0 | $1\cdot0-1\cdot2$ | −2 |
 
-Vậy tích là $(0;4;-2)$. Phép tính nào kiểu này cũng thử lại được. Tích vô hướng với $(1;1;2)$ là $4-4=0$, với $(2;0;0)$ cũng bằng 0. Lúc nào cũng vậy. Khai triển $\mathbf u\cdot(\mathbf u\times\mathbf v)$, ta được sáu tích của ba con số, chẳng hạn $u_1u_2v_3$, và mỗi tích xuất hiện một lần với dấu cộng, một lần với dấu trừ.
+Vậy tích là $(0;4;-2)$. Phép tính nào kiểu này cũng thử lại được. Tích vô hướng với $(1;1;2)$ là $4-4=0$, với $(2;0;0)$ cũng bằng 0. Lúc nào cũng vậy. Khai triển $\mathbf u\cdot(\mathbf u\times\mathbf v)$, ta được sáu số hạng. Nhưng chỉ có ba tích khác nhau, chẳng hạn $u_1u_2v_3$, và mỗi tích xuất hiện một lần với dấu cộng, một lần với dấu trừ.
 
 Công thức cũng cho đúng độ dài. Bình phương ba thành phần rồi sắp xếp lại, ta được
 
 $$\|\mathbf u\times\mathbf v\|^2=\|\mathbf u\|^2\|\mathbf v\|^2-(\mathbf u\cdot\mathbf v)^2$$
 
-Ta bỏ qua phần sắp xếp. Nó dài nhưng không có mẹo gì. Nếu $\theta$ là góc giữa hai mũi tên thì $\mathbf u\cdot\mathbf v=\|\mathbf u\|\,\|\mathbf v\|\cos\theta$. Vì vậy vế phải bằng $\|\mathbf u\|^2\|\mathbf v\|^2\sin^2\theta$. Tấm thảm có đáy $\|\mathbf u\|$ và chiều cao $\|\mathbf v\|\sin\theta$, mà tích của hai số này chính là diện tích của nó.
+Ta bỏ qua phần sắp xếp. Nó dài nhưng không có mẹo gì. Nếu $\theta$ là góc giữa hai mũi tên thì $\mathbf u\cdot\mathbf v=\|\mathbf u\|\,\|\mathbf v\|\cos\theta$. Vì vậy vế phải bằng $\|\mathbf u\|^2\|\mathbf v\|^2(1-\cos^2\theta)$. Đến đây ta cần **sin**. Trong tam giác vuông, côsin của một góc bằng cạnh kề chia cho cạnh huyền, còn sin bằng cạnh đối chia cho cạnh huyền. Theo định lý Pythagoras thì $\sin^2\theta+\cos^2\theta=1$. Góc lớn hơn 90° thì có sin bằng sin của góc bù với nó, và quy tắc trên vẫn đúng. Vậy vế phải bằng $\|\mathbf u\|^2\|\mathbf v\|^2\sin^2\theta$, và độ dài của tích là $\|\mathbf u\|\,\|\mathbf v\|\sin\theta$. Tấm thảm có đáy $\|\mathbf u\|$ và chiều cao $\|\mathbf v\|\sin\theta$, mà tích của hai số này chính là diện tích của nó.
 
 Nếu hai mũi tên cùng phương, tấm thảm không còn bề ngang và tích là $\mathbf 0$. Phải như vậy thôi, vì hai mũi tên cùng phương không cho biết xoay về phía nào, và có rất nhiều hướng vuông góc với cả hai.
 
@@ -116,7 +116,7 @@ Một lực làm cửa quay dễ hơn khi nó tác dụng ở xa bản lề. Đ�
 
 ![Hình 6. Cánh cửa nhìn từ trên xuống. Tấm thảm giữa r và F cho biết mômen lực.](figs/06-vi.svg)
 
-Mômen lực là diện tích tấm thảm giữa $\mathbf r$ và $\mathbf F$. Sát bản lề thì tấm thảm hẹp, nên Oliver phải dùng lực gấp tám lần. Còn đẩy về phía bản lề thì hai mũi tên cùng phương, chẳng có gì quay cả. Thế bản thân mũi tên $\boldsymbol\tau$ thì sao? Nó nằm dọc theo bản lề, chỉ lên hoặc chỉ xuống, và cho biết cửa quay về bên nào. Lại đúng là chuyện chiếc đinh vít. Chuyển động quay diễn ra trong một mặt phẳng, và một mũi tên vuông góc với mặt phẳng ấy nói lên tất cả. Người ta tả chuyển động quay của bánh xe, con quay và các hành tinh theo cách này.
+Mômen lực là diện tích tấm thảm giữa $\mathbf r$ và $\mathbf F$. Sát bản lề thì tấm thảm hẹp, nên Oliver phải dùng lực gấp tám lần. Còn đẩy về phía bản lề thì hai mũi tên cùng phương, chẳng có gì quay cả. Thế bản thân mũi tên $\boldsymbol\tau$ thì sao? Nó nằm dọc theo bản lề, chỉ lên hoặc chỉ xuống, và cho biết cửa quay về bên nào. Lại đúng là chuyện chiếc đinh vít. Chuyển động quay diễn ra trong một mặt phẳng, và chỉ một mũi tên vuông góc với mặt phẳng ấy cũng đủ cho biết đó là mặt phẳng nào, quay theo chiều nào và mạnh đến đâu. Người ta tả chuyển động quay của bánh xe, con quay và các hành tinh theo cách này.
 
 ## Con đường đã đi
 
