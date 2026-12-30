@@ -219,7 +219,7 @@ This chapter proved the riddles of 1964, 1978, 1988, 1990, 2005 and 2006. For th
 3. Say for each riddle what you would ask first, and then answer it. (a) Does 11 ever divide $2^n+1$? (b) Is 4,007 a sum of three squares? (c) The numbers 1, 2, 5 solve $x^2+y^2+z^2=3xyz$. Is there a solution with 2, 5 and a larger number?
 
 ::: {.answers}
-**Answers.** 1. We need $4\cdot25$ to divide $6^m(6^k-1)$ with $k=n-m$. The twos ask for $m\ge2$. The number $6^k-1$ has one five for $k=1$, so for two fives $k$ is a multiple of 5. The sum is $2+7=9$, and indeed $6^2=36$ and $6^7=279{,}936$. 2. They are 7, 9 and 11, for $2\cdot7=14$, $3\cdot9=27$ and $6\cdot11=66$ all stop at 1. The sum is $27=2\cdot13+1$, so it stops at 1. This happens at $n=13-2=11$. 3. (a) When does the walk come back, and does it pass 10? Yes, $2^5+1=33$. (b) Which wheel has a gap? The wheel of 8: three squares never stop at 7, and $4007=8\cdot500+7$. So no. (c) Who is the twin of 1? The two roots add up to $3\cdot2\cdot5=30$, so it is 29, and 2, 5, 29 is a solution.
+**Answers.** 1. We need $4\cdot25$ to divide $6^m(6^k-1)$ with $k=n-m$. The twos ask for $m\ge2$. The number $6^k-1$ has one five for $k=1$, so for two fives $k$ is a multiple of 5. The sum is $2+7=9$, and indeed $6^2=36$ and $6^7=279{,}936$. 2. They are 7, 9 and 11, for $2\cdot7=14$, $3\cdot9=27$ and $6\cdot11=66$ all stop at 1. The sum is $27=2\cdot13+1$, so it stops at 1. This happens at $n=13-2=11$. 3. (a) When does the walk come back, and does it pass 10? Yes, $2^5+1=33$. (b) Which wheel has a gap? The wheel of 8: three squares never stop at 7, and $4{,}007=8\cdot500+7$. So no. (c) Who is the twin of 1? The two roots add up to $3\cdot2\cdot5=30$, so it is 29, and 2, 5, 29 is a solution.
 :::
 
 ## History notes

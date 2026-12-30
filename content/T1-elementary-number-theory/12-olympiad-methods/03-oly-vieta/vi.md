@@ -7,7 +7,7 @@ by: "Bà Lennadom, cô giáo dạy nhảy, nói với một học trò mới"
 
 Tiếng vỗ tay vọng xuống từ chiếu nghỉ thứ ba, nơi bà Lennadom mở lớp dạy nhảy. Bà cao, lưng thẳng, và đếm nhịp thành tiếng cả khi chẳng có ai nhảy. Trong phòng của bà, con số của mỗi vũ công cũng là chiều cao của người ấy, đo bằng đốt ngón cái. Người số 30 đứng ngang thắt lưng Alice, người số 8 ngồi gọn trong một chiếc mũ, còn người số 2 sống trong bao diêm. Họ nhảy từng đôi, và không phải đôi nào cũng được vào.
 
-Trên cánh cửa cuối phòng có ghi luật: *Hai vũ công* $a$ *và* $b$ *được vào nếu* $ab+1$ *chia hết* $a^2+b^2$. *Từ trước đến nay thương lúc nào cũng là số chính phương. Ai nói được vì sao thì ta mở.*
+Trên cánh cửa cuối phòng có ghi luật: *Hai vũ công* $a$ *và* $b$ *được vào nếu* $a^2+b^2$ *chia hết cho* $ab+1$. *Từ trước đến nay thương lúc nào cũng là số chính phương. Ai nói được vì sao thì ta mở.*
 
 Đôi 30 và 8 vừa lướt qua. Oliver tính ngay trên cổ tay áo: $900+64=964$, rồi $30\cdot8+1=241$, và 964 chia 241 được đúng bốn. Bốn là hai nhân hai. Cậu bảo: "Ăn may thôi."
 

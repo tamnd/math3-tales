@@ -93,14 +93,14 @@ Với số mũ lẻ nào cũng vậy: số mũ là bao nhiêu thì dấu ngoặc
 
 ## Quy luật cho các số nguyên tố khác, và rắc rối của số hai
 
-Không chỉ số 3 mới nằm như vậy. Lấy hai số $a$, $b$ và một số nguyên tố lẻ $p$ là ước của hiệu của chúng. Khi đó độ sâu của $p$ trong $a^n-b^n$ bằng độ sâu trong $a-b$ cộng với độ sâu trong $n$. Người ta gọi đây là **nâng số mũ**. Phép chứng minh cũng gồm hai loại bước như trên: một dấu ngoặc có $n$ phần, không thêm gì nếu $p$ không chia hết $n$, và một bước với số mũ $p$, thêm đúng một. Trường hợp của ta là $a=2$ và $b=-1$. Hiệu của chúng là 3, còn $(-1)^n$ bằng $-1$ vì $n$ lẻ.
+Không chỉ số 3 mới nằm như vậy. Lấy hai số $a$, $b$ và một số nguyên tố lẻ $p$ là ước của hiệu của chúng. Khi đó độ sâu của $p$ trong $a^n-b^n$ bằng độ sâu trong $a-b$ cộng với độ sâu trong $n$. Người ta gọi đây là **nâng số mũ**. Phép chứng minh cũng gồm hai loại bước như trên: một dấu ngoặc có $n$ phần, không thêm gì nếu $p$ không là ước của $n$, và một bước với số mũ $p$, thêm đúng một. Trường hợp của ta là $a=2$ và $b=-1$. Hiệu của chúng là 3, còn $(-1)^n$ bằng $-1$ vì $n$ lẻ.
 
 Quy luật có ba điều kiện, và bỏ điều kiện nào cũng hỏng.
 
 | Điều kiện | Một trường hợp thiếu nó | Quy luật sẽ nói | Sự thật |
 |---|---|---|---|
 | $p$ là ước của $a-b$ | các số 7 trong $2^{42}-1$ | chưa bắt đầu được, vì $2-1=1$ | hai số 7 |
-| $p$ không chia hết $a$ lẫn $b$ | $6^3-3^3=189=27\cdot7$ | $1+1=2$ số 3 | ba |
+| $p$ không là ước của $a$, cũng không là ước của $b$ | $6^3-3^3=189=27\cdot7$ | $1+1=2$ số 3 | ba |
 | $p$ lẻ | các số 2 trong $3^2-1=8$ | $1+1=2$ số 2 | ba |
 
 Điều kiện đầu thường chữa được. Trên mặt số 7, gấp đôi ba lần thì về 1, nên ta khởi hành từ $2^3=8$ thay vì từ 2. Khi ấy $2^{42}-1=8^{14}-1$. Hiệu $8-1$ có một thừa số 7, số mũ $14$ có một, tất cả là hai.
@@ -130,18 +130,23 @@ Cầu thang sau cánh cửa có một bậc cao gấp đôi các bậc khác, v�
 ::: {.verse}
 **Thêm một**
 
-| Con số chạy quanh tường,
-| Giấy nào ghi cho xuể?
-| Chữ số cứ để đó,
-| Ta cúi nhìn chân tường.
+| Con số dài quanh vách,
+| Giấy nào chép cho vừa.
+| Ta nhìn xuống bậc cuối:
+| Số ba ngồi từ xưa.
 |
-| Bậc cuối có một ba,
-| Số mũ thêm sáu nữa.
-| Cộng lại là ra bảy,
-| Tường kia khỏi phải sờ.
+| Số mũ còn sáu nữa,
+| Cộng vào là bảy ngay.
+| Chẳng sờ vào chữ số,
+| Chìa vẫn đủ vòng xoay.
+|
+| Gặp số hai, cẩn thận:
+| Bậc đầu cao gấp đôi.
+| Ai đi không nhìn xuống,
+| Thì đầu gối biết thôi.
 :::
 
-Ba người ngồi lên bậc thang cao cho Oliver xoa đầu gối, và lắng nghe. Phía trên có ai đang vỗ tay bắt nhịp, rồi nhiều bàn chân cùng dậm xuống một lúc. Đó là lớp học nhảy. Alice nghĩ đến cầu thang trong con số khổng lồ, nơi từ bậc này ta bước được sang bậc kế tiếp. Cầu thang ấy dành cho một con số. Nếu câu đố hỏi hai số cùng lúc thì liệu cả một cặp có đi xuống cầu thang được không, và dưới chân thang có gì đang chờ?
+Ba người ngồi lên bậc thang cao cho Oliver xoa đầu gối, và lắng nghe. Phía trên có ai đang vỗ tay bắt nhịp, rồi nhiều bàn chân cùng giậm xuống một lúc. Đó là lớp học nhảy. Alice nghĩ đến cầu thang trong con số khổng lồ, nơi từ bậc này ta bước được sang bậc kế tiếp. Cầu thang ấy dành cho một con số. Nếu câu đố hỏi hai số cùng lúc thì liệu cả một cặp có đi xuống cầu thang được không, và dưới chân thang có gì đang chờ?
 
 ## Bí mật toán học
 
@@ -157,7 +162,7 @@ Ba người ngồi lên bậc thang cao cho Oliver xoa đầu gối, và lắng 
 >
 > $$v_2(a^n-b^n)=v_2(a-b)+v_2(a+b)+v_2(n)-1$$
 
-Cách đọc ký hiệu: $p\mid ab$ nói rằng $p$ là ước của $a$ hoặc của $b$, còn dấu gạch chéo trong $p\nmid ab$ nói rằng $p$ không chia hết số nào trong hai số ấy. Chữ $v$ lấy từ tên chính thức của độ sâu trong tiếng Anh, valuation, tiếng Việt là định giá $p$-adic. Các quy luật này đúng cả với số âm, miễn là hiệu khác $0$, nên lấy $b=-1$ thì được trường hợp trên bức tường.
+Cách đọc ký hiệu: $p\mid ab$ nói rằng $p$ là ước của $a$ hoặc của $b$, còn dấu gạch chéo trong $p\nmid ab$ nói rằng $p$ không là ước của số nào trong hai số ấy. Chữ $v$ lấy từ tên chính thức của độ sâu trong tiếng Anh, valuation, tiếng Việt là định giá $p$-adic. Các quy luật này đúng cả với số âm, miễn là hiệu khác $0$, nên lấy $b=-1$ thì được trường hợp trên bức tường.
 
 Trong truyện, bước với số mũ $p$ mới được làm cho $p=3$. Với số nguyên tố lẻ khác, viết $a=b+pt$ rồi thay vào dấu ngoặc có $p$ phần. Kết quả là $p\,b^{p-1}$ cộng với một bội của $p^2$, nên có đúng một thừa số $p$. Trong bội ấy có tổng $0+1+\dots+(p-1)=p\,\frac{p-1}{2}$, và ở đây cần $p$ lẻ để $\frac{p-1}{2}$ là số nguyên.
 

@@ -52,7 +52,7 @@ On $7$, $9$ and $11$ it comes home, and the length of the loop is the order of $
 
 This one needs a friend and two sheets of paper. Your friend thinks of a whole number $k$ from $2$ to $5$ and does not tell you. On the hidden sheet stand first $k$ and then $k\cdot k\cdot k$. After that each new number is made from the last two: *$k\cdot k$ times the last one, less the one before it*. Your friend may stop when he likes, but there must be at least two numbers. He shows you only the last two, say $240$ and $2{,}133$. How do you find $k$?
 
-You divide the larger number by the smaller one and round up to a whole number. That is $k\cdot k$. Here $2133:240$ is about $8.9$, so it is $9$, and $k=3$.
+You divide the larger number by the smaller one and round up to a whole number. That is $k\cdot k$. Here $2{,}133:240$ is about $8.9$, so it is $9$, and $k=3$.
 
 ![Figure 2. The chains for k = 2 and k = 3. Under each number stands how it is made.](figs/03-en.svg)
 
@@ -79,7 +79,7 @@ The first three need only one tool. For the last two take a chair and a pot of t
 2. Four times, for the depth is $1$ and three more from $27=3^3$. The second number is $10^{27}-1$. Here $10-1=9$ has two threes already, so it is $2+3=5$ times.
 3. Keep one number and change the other. The two roots add up to $3$ times the number that is kept. With $5$ kept, $2$ becomes $15-2=13$. With $13$ kept, $5$ becomes $39-5=34$. So $(5,13)$ and $(13,34)$ are solutions.
 4. The $11$. The $3$ is in $2^2-1$, and the $31$ is $2^5-1$. The order of $2$ modulo $11$ is $10$, so $11$ comes back in $2^{20}-1$.
-5. No. On the wheel of $16$ a fourth power stops at $0$ or $1$, so fourteen of them stop at $14$ or before. But $2015=16\cdot125+15$ stops at $15$.
+5. No. On the wheel of $16$ a fourth power stops at $0$ or $1$, so fourteen of them stop at $14$ or before. But $2{,}015=16\cdot125+15$ stops at $15$.
 6. Let $p$ be the smallest prime factor of $n$. It is not $3$, because $3^n-1$ is no multiple of $3$. The order of $3$ modulo $p$ divides $n$ and is smaller than $p$, so it is $1$. Then $p$ divides $3-1=2$, so $p=2$.
 7. Only for $x=3$, with $8+1=9$. From $2^x=(y-1)(y+1)$ we get two powers of $2$ at the distance $2$. These are $2$ and $4$, for with $1$ the other one would be $3$.
 8. $171$ is an odd multiple of $9$, so $2^{171}+1=(2^9)^{19}+1$. On a dial of $2^9+1$ places, $2^9$ stands at $-1$, and $(-1)^{19}+1=0$. So $513$ divides $2^{171}+1$, and $171$ divides $513$.

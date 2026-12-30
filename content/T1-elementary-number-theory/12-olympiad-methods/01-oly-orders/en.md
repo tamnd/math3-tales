@@ -201,7 +201,7 @@ Why is the walk at 1 only after multiples of $d$? Take $n$ steps as whole rounds
 
 ## History notes
 
-**A belief that lasted.** Dickson's history of the theory of numbers says that very many early writers believed $2^p-1$ to be a prime for each odd prime $p$. The beginning looks good: 7, 31 and 127 are primes. In 1536 Hudalricus Regius noted that $2^{11}-1=2047$ is $23\cdot89$. He also took $2^9-1=511$ apart into $7\cdot73$. Both factors of 2,047 are one more than a multiple of 11, as they must be. The walk on the dial needs only one trial to find what the belief had missed.
+**A belief that lasted.** Dickson's history of the theory of numbers says that very many early writers believed $2^p-1$ to be a prime for each odd prime $p$. The beginning looks good: 7, 31 and 127 are primes. In 1536 Hudalricus Regius noted that $2^{11}-1=2{,}047$ is $23\cdot89$. He also took $2^9-1=511$ apart into $7\cdot73$. Both factors of 2,047 are one more than a multiple of 11, as they must be. The walk on the dial needs only one trial to find what the belief had missed.
 
 *Source: L. E. Dickson, "History of the Theory of Numbers", volume I, 1919, preface and chapter I; the PrimePages, "Mersenne Primes: History, Theorems and Lists".*
 

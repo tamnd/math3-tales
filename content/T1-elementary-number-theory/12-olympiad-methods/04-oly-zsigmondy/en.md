@@ -53,17 +53,17 @@ Let us ask each guest when he comes. On the first landing we walked round a dial
 
 So each guest keeps his own time. The guest 3 comes every second year, 5 every fourth, 31 every fifth. A prime is a **new face** in year $n$ if the order of 2 on its dial is exactly $n$. In year 6 we would need a prime with a walk of six steps, and none was there.
 
-The first landing also told us that the order of 2 divides $p-1$. So a new face in year $n$ is one more than a multiple of $n$. That helps us look for it. In year 11 the only possible faces are among 12, 23, 34, 45, 56, 67, 78, 89 and so on, and of these eight only 23, 67 and 89 are primes. We need not try 3, 5, 7 or 13 at all. And indeed $2^{11}-1=2047=23\cdot89$, two new faces at once.
+The first landing also told us that the order of 2 divides $p-1$. So a new face in year $n$ is one more than a multiple of $n$. That helps us look for it. In year 11 the only possible faces are among 12, 23, 34, 45, 56, 67, 78, 89 and so on, and of these eight only 23, 67 and 89 are primes. We need not try 3, 5, 7 or 13 at all. And indeed $2^{11}-1=2{,}047=23\cdot89$, two new faces at once.
 
-![Figure 4. Looking for the faces of year 11. A new face is one more than a multiple of 11, and a prime. Of the three that are left, two divide 2047.](figs/04-en.svg)
+![Figure 4. Looking for the faces of year 11. A new face is one more than a multiple of 11, and a prime. Of the three that are left, two divide 2,047.](figs/04-en.svg)
 
 ## Take away the old ones
 
 One can see where a new face should be without knowing it. Take year 10. The old guests are those of the years that divide 10. Year 2 sends 3, year 5 sends 31. We take them out:
 
-$$1023:3:31=11$$
+$$1{,}023:3:31=11$$
 
-Something is left, and here it is a new face. In year 12 the years 2, 3, 4 and 6 send guests. Each earlier year has a *share*, the part that was left over when it was its own turn: 3 for year 2, 7 for year 3, 5 for year 4, and for year 6 the second 3. What is left is the share of year 12, and this is $4095:(3\cdot7\cdot5\cdot3)=13$. It works in the same way for each year.
+Something is left, and here it is a new face. In year 12 the years 2, 3, 4 and 6 send guests. Each earlier year has a *share*, the part that was left over when it was its own turn: 3 for year 2, 7 for year 3, 5 for year 4, and for year 6 the second 3. What is left is the share of year 12, and this is $4{,}095:(3\cdot7\cdot5\cdot3)=13$. It works in the same way for each year.
 
 | Year $n$ | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
 |---|---:|---:|---:|---:|---:|---:|---:|

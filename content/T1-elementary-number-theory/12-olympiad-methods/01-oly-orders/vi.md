@@ -81,7 +81,7 @@ Cấp bao giờ cũng nhỏ hơn số nguyên tố. Mặt số $p$ có $p$ chỗ
 
 ## Số nguyên tố đầu tiên
 
-Bây giờ hãy mời hẳn 77 khách. Số bánh là một số có 24 chữ số. Ta không cần đến chữ số nào. Vì $77=7\cdot11$, số nguyên tố nhỏ nhất chia hết 77 là 7, và ta chỉ cần hỏi số 7.
+Bây giờ hãy mời hẳn 77 khách. Số bánh là một số có 24 chữ số. Ta không cần đến chữ số nào. Vì $77=7\cdot11$, ước nguyên tố nhỏ nhất của 77 là 7, và ta chỉ cần hỏi số 7.
 
 Nếu 77 khách chia được bánh thì số bánh là bội của 7. Khi ấy, trên mặt số 7, sau 77 bước bột phải đứng ở 1, nghĩa là cấp là ước của 77. Số 77 có những ước nào? Chỉ có 1, 7, 11 và 77. Nhưng cấp lại nhỏ hơn 7. Rốt cuộc chỉ còn số 1.
 
@@ -164,7 +164,7 @@ Sau cánh cửa, cầu thang dẫn lên chiếu nghỉ thứ hai. Từ trên ấ
 
 ## Bí mật toán học
 
-> **Cấp.** Cho $p$ là số nguyên tố không chia hết $a$. Cấp $d=\operatorname{ord}_p(a)$ là số nguyên dương $d$ nhỏ nhất sao cho $a^d\equiv1\pmod p$.
+> **Cấp.** Cho $p$ là số nguyên tố và không là ước của $a$. Cấp $d=\operatorname{ord}_p(a)$ là số nguyên dương $d$ nhỏ nhất sao cho $a^d\equiv1\pmod p$.
 >
 > **Khi nào về 1.** $a^n\equiv1\pmod p$ khi và chỉ khi $d\mid n$. Nói riêng, $d\mid p-1$, nên $d<p$.
 >

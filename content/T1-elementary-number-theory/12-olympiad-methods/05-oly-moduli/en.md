@@ -157,7 +157,7 @@ Which modulus should one choose for $k$-th powers? If $p$ is a prime with $p\equ
 3. Find all whole numbers $x\ge1$ and $y\ge0$ with $2^x-3^y=1$. Try the wheel of 8.
 
 ::: {.answers}
-**Answers.** 1. No. On the wheel of 4 a square stops at 0 or 1, so two of them stop at 0, 1 or 2. But $2027=4\cdot506+3$ stops at 3. 2. The result is right, since $9=8+1$. The reason is wrong: 1,730 dice also stopped at a bright place, and it did not work. 3. On the wheel of 8 the powers of 3 stop only at 1 and 3, so $3^y+1$ stops at 2 or 4. But $2^x$ with $x\ge3$ stops at 0. So $x$ is 1 or 2, and the answers are $2-1=1$ and $4-3=1$.
+**Answers.** 1. No. On the wheel of 4 a square stops at 0 or 1, so two of them stop at 0, 1 or 2. But $2{,}027=4\cdot506+3$ stops at 3. 2. The result is right, since $9=8+1$. The reason is wrong: 1,730 dice also stopped at a bright place, and it did not work. 3. On the wheel of 8 the powers of 3 stop only at 1 and 3, so $3^y+1$ stops at 2 or 4. But $2^x$ with $x\ge3$ stops at 0. So $x$ is 1 or 2, and the answers are $2-1=1$ and $4-3=1$.
 :::
 
 ## History notes
