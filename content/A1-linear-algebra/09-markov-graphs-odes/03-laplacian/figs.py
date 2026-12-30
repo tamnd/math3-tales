@@ -7,33 +7,33 @@ from sums import FOUR, JOINED, LINE, START, TRIANGLES, adjacency, degree, eigen,
 WATER = '#cfe3f3'
 TEXT = {
     'en': dict(
-        isles=['Anchor', 'Bell', 'Clover', 'Duck'], river='the river', one='drawing 1', two='drawing 2',
-        start='start', after=['after 1 round', 'after 5 rounds'], mean='mean 35', y='temperature, degrees',
+        isles=['Heron', 'Goose', 'Reed', 'Onion'], river='the river', one='drawing 1', two='drawing 2',
+        start='start', after=['after 1 round', 'after 5 rounds'], mean='mean 35', y='temperature (°C)',
         noise=['start: 10,800 in all', 'after 1 round: 3888 in all'], hum='number on a bridge: how loud it grumbles',
         parts=['6 bridges, 2 parts', '5 bridges, 1 part'], pos='positive', neg='negative', weak='the weak bridge',
         road=[('Map', 'who is joined to whom'), ('L = D − A', 'bridges minus neighbours'), ('Row of Lu', 'sum of the differences'),
               ('Noise uᵀLu', 'sum of the squares'), ('Eigenvalue 0', 'once for each part'), ('Eigenvalue λ₂', 'how well it holds')],
         titles=['A river with four islands and five bridges, and two drawings of four dots and five lines that have the same joins',
-                'Three matrices: D with 3, 2, 2, 3 on the diagonal, A with a 1 for each bridge, and their difference L',
+                'Three matrices: D with 3, 2, 2, 3 on the main diagonal, A with a 1 for each bridge, and their difference L',
                 'Four baths as columns: 80, 20, 20, 20 at the start, then 62 and 26, then 38.5 and 33.8. The mean stays 35',
                 'The map twice. At the start three bridges grumble 3600 each and two are silent. One round later the three grumble 1296 each',
                 'Two rings of three islands with no bridge between them, and six islands in a row with five bridges',
                 'Two rings joined by one bridge. The numbers are 0.46, 0.46, 0.26 on one side and minus 0.26, minus 0.46, minus 0.46 on the other',
                 'Six steps: map, L, differences, noise, eigenvalue zero, second eigenvalue']),
     'vi': dict(
-        isles=['Neo', 'Chuông', 'Cỏ', 'Vịt'], river='dòng sông', one='cách vẽ 1', two='cách vẽ 2',
-        start='lúc đầu', after=['sau 1 lượt', 'sau 5 lượt'], mean='trung bình 35', y='nhiệt độ, độ',
-        noise=['lúc đầu: tổng 10.800', 'sau 1 lượt: tổng 3888'], hum='số trên cầu: tiếng càu nhàu của cầu ấy',
+        isles=['Cò', 'Ngỗng', 'Sậy', 'Hành'], river='dòng sông', one='cách vẽ 1', two='cách vẽ 2',
+        start='lúc đầu', after=['sau 1 lượt', 'sau 5 lượt'], mean='trung bình 35', y='nhiệt độ (°C)',
+        noise=['lúc đầu: tổng 10 800', 'sau 1 lượt: tổng 3888'], hum='số trên cầu: tiếng càu nhàu của cầu ấy',
         parts=['6 cây cầu, 2 phần', '5 cây cầu, 1 phần'], pos='số dương', neg='số âm', weak='cây cầu yếu',
         road=[('Bản đồ', 'ai nối với ai'), ('L = D − A', 'số cầu trừ hàng xóm'), ('Hàng của Lu', 'tổng các độ chênh'),
-              ('Tiếng ồn uᵀLu', 'tổng các bình phương'), ('Trị riêng 0', 'mỗi phần một lần'), ('Trị riêng λ₂', 'gắn chắc hay lỏng')],
+              ('Tiếng ồn uᵀLu', 'tổng các bình phương'), ('Trị riêng 0', 'đếm số phần rời nhau'), ('Trị riêng λ₂', 'gắn chắc hay lỏng')],
         titles=['Dòng sông có bốn hòn đảo và năm cây cầu, cùng hai cách vẽ bốn chấm năm nét nối giống hệt nhau',
-                'Ba ma trận: D có 3, 2, 2, 3 trên đường chéo, A có số 1 cho mỗi cây cầu, và hiệu L của hai ma trận ấy',
+                'Ba ma trận: D có 3, 2, 2, 3 trên đường chéo chính, A có số 1 cho mỗi cây cầu, và hiệu L của hai ma trận ấy',
                 'Bốn bể nước vẽ thành cột: lúc đầu 80, 20, 20, 20, rồi 62 và 26, rồi 38,5 và 33,8. Trung bình vẫn là 35',
                 'Hai lần bản đồ. Lúc đầu ba cây cầu càu nhàu 3600 mỗi cầu, hai cầu im lặng. Sau một lượt ba cầu ấy càu nhàu 1296 mỗi cầu',
                 'Hai vòng ba đảo không có cầu nối với nhau, và sáu hòn đảo thành một hàng với năm cây cầu',
                 'Hai vòng nối nhau bằng một cây cầu. Một bên là các số 0,46; 0,46; 0,26, bên kia là các số ấy với dấu trừ',
-                'Sáu bước: bản đồ, L, độ chênh, tiếng ồn, trị riêng bằng không, trị riêng thứ hai']),
+                'Sáu bước: bản đồ, L, độ chênh, tiếng ồn, trị riêng 0, trị riêng thứ hai']),
 }
 
 
@@ -65,7 +65,7 @@ def maps(t, num):
     s.text(170, 302, t['river'], size=15)
     for x0, place, words in ((362, [(20, 56), (124, 56), (20, 214), (124, 214)], t['one']), (538, [(76, 128), (76, 56), (20, 226), (132, 226)], t['two'])):
         pts = [(x0 + x, y) for x, y in place]
-        graph(s, pts, FOUR[1], labels=[n[0] if n != 'Cỏ' else 'C' for n in t['isles']] if t['isles'][0] == 'Anchor' else ['N', 'Ch', 'C', 'V'])
+        graph(s, pts, FOUR[1], labels=[n[0] for n in t['isles']])
         s.text(x0 + 74, 302, words, size=15)
     return s
 

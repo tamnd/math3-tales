@@ -1,7 +1,7 @@
 """The numbers of A1 9.3: four baths, five bridges, and three ways to join six islands."""
 from math import sqrt
 
-FOUR = (4, [(0, 1), (0, 2), (0, 3), (1, 3), (2, 3)])  # Anchor, Bell, Clover, Duck
+FOUR = (4, [(0, 1), (0, 2), (0, 3), (1, 3), (2, 3)])  # Heron, Goose, Reed, Onion
 TRIANGLES = (6, [(0, 1), (0, 2), (1, 2), (3, 4), (3, 5), (4, 5)])
 LINE = (6, [(i, i + 1) for i in range(5)])
 JOINED = (6, [*TRIANGLES[1], (2, 3)])
@@ -105,6 +105,7 @@ if __name__ == '__main__':
     b = incidence(FOUR)
     assert [[sum(r[i] * r[j] for r in b) for j in range(4)] for i in range(4)] == m
     assert [round(x, 6) for x in eigen(m)[0]] == [0, 2, 4, 4]
+    assert apply(m, [0, 1, -1, 0]) == [0, 2, -2, 0] and apply(b, START) == [60, 60, 60, 0, 0]
     # six islands
     assert [len(g[1]) for g in MAPS] == [6, 5, 7, 6, 15]
     assert [round(x, 6) for x in eigen(laplacian(TRIANGLES))[0]] == [0, 0, 3, 3, 3, 3]

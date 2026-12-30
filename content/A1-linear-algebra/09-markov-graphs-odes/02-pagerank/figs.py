@@ -203,7 +203,7 @@ def poll(t, num):
     s.text(mid + 78, 28, t['weight'], at='start', size=15, bold=True)
     for i, (name, votes, weight) in enumerate(rows):
         y = 48 + i * 47
-        s.text(mid, y + 20, name, size=15, bold=True)
+        s.text(mid, y + 20, name, size=15 if votes else 14, bold=bool(votes))
         if votes:
             s.rect(mid - 72 - votes * 18, y, votes * 18, 28, ORANGE, opacity=.8)
         s.text(mid - 82 - votes * 18, y + 20, votes, at='end', size=16)

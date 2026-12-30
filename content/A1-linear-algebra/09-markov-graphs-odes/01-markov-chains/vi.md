@@ -210,7 +210,7 @@ $P^k$ đọc là "làm $P$, $k$ lần liền". Số nhỏ viết dưới $\mathb
 
 ## Ghi chú lịch sử
 
-**Markov đếm chữ trong một cuốn tiểu thuyết thơ.** Ngày 23 tháng 1 năm 1913, A. A. Markov đọc một bài giảng tại Viện Hàn lâm Khoa học ở Saint Petersburg. Ông đã lấy 20 000 chữ cái trong *Evgeny Onegin* của Pushkin, chép chúng vào những ô vuông mười hàng mười cột, và đếm được 8638 nguyên âm. Sau một nguyên âm, chữ tiếp theo lại là nguyên âm với xác suất khoảng $0{,}128$. Sau một phụ âm, con số ấy là khoảng $0{,}663$. Vậy các chữ cái không giống những lần tung cùng một đồng xu: chữ sau phụ thuộc vào chữ đứng ngay trước, cũng như quảng trường kế tiếp của ông Arthur phụ thuộc vào nơi ông đang đứng.
+**Markov đếm chữ trong một cuốn tiểu thuyết thơ.** Ngày 23 tháng 1 năm 1913, A. A. Markov đọc một bài giảng tại Viện Hàn lâm Khoa học ở Saint Petersburg. Ông đã lấy 20 000 chữ cái trong *Evgeny Onegin* của Pushkin, chép chúng vào những ô vuông mười hàng mười cột, và đếm được 8638 nguyên âm. Sau một nguyên âm, chữ tiếp theo lại là nguyên âm với xác suất khoảng $0{,}128$. Sau một phụ âm, con số ấy là khoảng $0{,}663$. Vậy các chữ cái không giống những lần tung cùng một đồng xu: chữ sau phụ thuộc vào chữ đứng ngay trước, cũng như quảng trường kế tiếp của ông Arthur phụ thuộc vào nơi ông đang đứng.
 
 *Nguồn: A. A. Markov, "An Example of Statistical Investigation of the Text Eugene Onegin Concerning the Connection of Samples in Chains", 1913, bản dịch của G. Custance và D. Link, Science in Context 19, 2006.*
 
