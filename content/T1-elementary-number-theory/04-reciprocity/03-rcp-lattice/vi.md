@@ -7,7 +7,7 @@ by: "Ông Pirrakarr, nói qua vai"
 
 Mười một năm nay thửa ruộng chung không ai cắt cỏ, vì người gác đồi này cứ chờ người gác đồi kia làm trước. Cỏ đã cao bằng Oliver. Giữa đám cỏ, ông Pirrakarr đang đứng với một cái mai, mà cũng chẳng phải để cắt cỏ. Alice vừa đưa ông xem tấm bảng đá của bà Quennadom, trên đó mỗi tiếng chuông là một chấm phấn, và hóa ra ông cũng có một tấm bảng.
 
-Trên mặt đồng hồ 7 vạch của mình, ông đã đi với bước dài 11. Nửa số chuyến là ba chuyến, dài $11$, $22$ và $33$ viên đá, đi được một vòng, ba vòng và bốn vòng. Cộng lại là $1+3+4=8$ tiếng chuông, một số chẵn, cho nên $11$ là số chính phương trên mặt đồng hồ của ông. Số tiếng chuông chẵn thì có số chính phương, lẻ thì không: đó là bổ đề hôm qua, đúng khi độ dài bước là số lẻ. Trên bảng của bà có bảy chấm, số lẻ, và $7$ không phải là số chính phương ở bên bà.
+Trên mặt đồng hồ 7 vạch của mình, ông đã đi với bước dài 11. Nửa số chuyến là ba chuyến, dài $11$, $22$ và $33$ phiến đá, đi được một vòng, ba vòng và bốn vòng. Cộng lại là $1+3+4=8$ tiếng chuông, một số chẵn, cho nên $11$ là số chính phương trên mặt đồng hồ của ông. Số tiếng chuông chẵn thì có số chính phương, lẻ thì không: đó là bổ đề hôm qua, đúng khi độ dài bước là số lẻ. Trên bảng của bà có bảy chấm, số lẻ, và $7$ không phải là số chính phương ở bên bà.
 
 Một chấm phấn thì ống tay áo nào quệt qua cũng mất. Ông Pirrakarr muốn thứ gì bền hơn, và bàn rằng cứ mỗi chấm nên trồng một cái cây. Ông chưa nói hết câu, mọi người đã nghe thấy tiếng một cái mai thứ hai ở phía tây thửa ruộng, bên kia màn sương.
 
@@ -17,7 +17,7 @@ Hai người không nói chuyện với nhau mà cùng trồng cây trên một 
 
 Trên bảng của bà, số thứ tự chuyến đi ghi ở cạnh dưới, từ $1$ đến $5$, còn tiếng chuông chấm dần lên cao. Chấm cao nhất ở mức $3$. Bảng của ông có ba chuyến, còn tiếng chuông lên tới mức $4$. Hai tấm bảng không cùng hình dạng. Nhưng từ tối hôm trước, lúc Oliver xoay ngang tấm bảng, hai bạn đã thấy phải làm gì: các chuyến đi của ông thì đếm từ dưới lên, dọc theo bờ ruộng, còn tiếng chuông chấm dần sang phải.
 
-Thế là tất cả các chấm nằm gọn trong một thửa ruộng năm cột ba hàng. Phần bà cần chỗ cho $5$ chuyến, mỗi chuyến nhiều nhất $3$ tiếng chuông. Phần ông cần chỗ cho $3$ chuyến, mỗi chuyến nhiều nhất $5$ tiếng. Lúc nào cũng vừa như vậy. Một chuyến đi có số bước chưa tới nửa số vạch thì số tiếng chuông cũng chưa tới nửa số viên đá trong một bước.
+Thế là tất cả các chấm nằm gọn trong một thửa ruộng năm cột ba hàng. Phần bà cần chỗ cho $5$ chuyến, mỗi chuyến nhiều nhất $3$ tiếng chuông. Phần ông cần chỗ cho $3$ chuyến, mỗi chuyến nhiều nhất $5$ tiếng. Lúc nào cũng vừa như vậy. Một chuyến đi có số bước chưa tới nửa số vạch thì số tiếng chuông cũng chưa tới nửa số phiến đá trong một bước.
 
 ![Hình 1. Bảng của bà, và bảng của ông xoay ngang. Bảng nào cũng có chỗ cho năm cột và ba hàng.](figs/01-vi.svg)
 
@@ -25,7 +25,7 @@ Oliver thấy lo. Bảy cây với tám cây, do hai người nhất định kh�
 
 ## Sợi dây căng qua ruộng
 
-Muốn biết chuyện gì xảy ra, ta thử một chỗ: cột thứ ba, hàng thứ hai. Ở đấy có cây của bà không? Chuyến thứ $3$ bên bà dài $3\cdot7=21$ viên đá. Muốn nghe tiếng chuông thứ hai phải đi $2\cdot11=22$ viên. Bà thiếu một viên, nên không có tiếng chuông thứ hai, và cũng không có cây. Thế còn ông? Chuyến thứ $2$ bên ông dài $2\cdot11=22$ viên đá. Tiếng chuông thứ ba cần $3\cdot7=21$ viên. Ông đủ, còn thừa một viên. Vậy cây ấy là của ông.
+Muốn biết chuyện gì xảy ra, ta thử một chỗ: cột thứ ba, hàng thứ hai. Ở đấy có cây của bà không? Chuyến thứ $3$ bên bà dài $3\cdot7=21$ phiến đá. Muốn nghe tiếng chuông thứ hai phải đi $2\cdot11=22$ phiến. Bà thiếu một phiến, nên không có tiếng chuông thứ hai, và cũng không có cây. Thế còn ông? Chuyến thứ $2$ bên ông dài $2\cdot11=22$ phiến đá. Tiếng chuông thứ ba cần $3\cdot7=21$ phiến. Ông đủ, còn thừa một phiến. Vậy cây ấy là của ông.
 
 Hai bên đã so cùng hai con số! Ở cột $x$, hàng $y$, câu hỏi luôn là: $7x$ và $11y$, số nào lớn hơn? Nếu $7x$ lớn hơn thì đến cuối chuyến thứ $x$, chuông bên bà đã kêu được $y$ tiếng, và cây là của bà. Nếu $11y$ lớn hơn thì cây là của ông. Không cây nào bị cả hai người nhận, cũng không chỗ nào bị bỏ quên, trừ phi có chỗ hai số bằng nhau.
 
@@ -139,7 +139,7 @@ Ký hiệu $\left(\frac pq\right)$ không phải là phân số. Nó bằng $1$ 
 | Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
 | Hai tấm bảng, một tấm xoay ngang | Chuyến của bà ghi ở cạnh dưới, của ông ghi ở cạnh bên | Đưa hai phép đếm vào một thửa ruộng |
-| $7x$ hay $11y$ | Ai còn thừa một viên đá | Chia mỗi cây cho đúng một người |
+| $7x$ hay $11y$ | Ai còn thừa một phiến đá | Chia mỗi cây cho đúng một người |
 | Sợi dây | Dây đi cách gốc cây mười lăm xăngtimét | Không cây nào bị nhận hai lần, vì $11$ nguyên tố |
 | $T_1+T_2=hk$ | $7+8=15$ | Chứng minh định luật |
 | Lẻ nhân lẻ | Lỗi tại hình dạng thửa ruộng | Giải thích trường hợp cả hai số dư $3$ |

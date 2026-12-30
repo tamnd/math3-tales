@@ -1,117 +1,194 @@
-"""The pictures of T1 4.4: the washhouse, the walk in the ring of five, and the pegs of the ring of seven."""
-from math import cos, pi, radians, sin
+"""The seven pictures of T1 4.4: the cave, the star, the signed walks, the table of pairs, the shift, nine marks, the road."""
 
-from kit import BLUE, GOLD, INK, PAPER, RED, SKIN, SOFT, WOOD, cat, line, person, save, text
+import kit
+from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
+from sums import arrow, sign
 
-HILL, HILL2, WALL, STONE = '#7f9a76', '#8fa888', '#efe6d2', '#d9d2c3'
-ROPE, DARK = '#c9a66b', '#8a6a3a'
-YES, NO = '#fffdf7', '#3b3a36'
-
-
-def quenna(x, y, s=1.0, look=1, arm=20, ear=False):
-    """Quennadom: broad, a green dress, a yellow headscarf; ear: the scarf pushed back from the ear."""
-    a = radians(arm)
-    ax, ay = 11+38*cos(a), -84-38*sin(a)
-    g = f'<g transform="translate({x} {y}) scale({s*look} {s})"><path d="M-7 -14 V-3 H-1 M8 -14 V-3 H14" fill="none" stroke="#5a3a28" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>'
-    g += f'<path d="M-13 -94 H13 C16 -70 24 -40 27 -12 H-27 C-24 -40 -18 -70 -13 -94 Z" fill="#5c7f4a" stroke="{INK}" stroke-width="1.3" stroke-linejoin="round"/><path d="M0 -76 H14 L22 -18 H-4 Z" fill="#efe3c8" stroke="{INK}" stroke-width=".8"/>'
-    g += f'<line x1="11" y1="-84" x2="{ax:.1f}" y2="{ay:.1f}" stroke="{PAPER}" stroke-width="12" stroke-linecap="round"/><line x1="11" y1="-84" x2="{ax:.1f}" y2="{ay:.1f}" stroke="#5c7f4a" stroke-width="9" stroke-linecap="round"/><circle cx="{ax:.1f}" cy="{ay:.1f}" r="5" fill="{SKIN}"/>'
-    g += f'<ellipse cx="1" cy="-111" rx="15" ry="16.5" fill="{SKIN}"/><path d="M-13 -100 C-22 -118 -10 -134 4 -131 C14 -129 17 -122 16 -116 C6 -122 -2 -120 -6 -112 C-6 -104 -2 -98 2 -95 C-4 -93 -10 -95 -13 -100 Z" fill="{GOLD}" stroke="{INK}" stroke-width="1.1"/>'
-    g += (f'<path d="M-15 -128 C-28 -122 -30 -104 -20 -94" fill="none" stroke="{GOLD}" stroke-width="7" stroke-linecap="round"/><path d="M-4 -115 q-7 -2 -6 5 q1 7 6 5" fill="#e6b68c" stroke="{INK}" stroke-width="1.1"/>' if ear else f'<path d="M0 -95 l-5 12 M2 -95 l5 11" stroke="{GOLD}" stroke-width="5" stroke-linecap="round"/>')
-    g += f'<circle cx="6" cy="-112" r="1.7" fill="{INK}"/><circle cx="12" cy="-112" r="1.7" fill="{INK}"/><path d="M5 -103 q4 2.5 7 0" fill="none" stroke="{INK}" stroke-width="1.4" stroke-linecap="round"/></g>'
-    return g
-
-
-def strand(d, w=11):
-    """A thick rope along a path."""
-    return f'<path d="{d}" fill="none" stroke="{DARK}" stroke-width="{w}" stroke-linecap="round"/><path d="{d}" fill="none" stroke="{ROPE}" stroke-width="{w-3}" stroke-linecap="round"/><path d="{d}" fill="none" stroke="{DARK}" stroke-width="{w-3}" stroke-dasharray="1.6 7"/>'
-
-
-def opens(a, p): return a % p in {x*x % p for x in range(1, p)}
-
-
-def heads(*cs):
-    return '<defs>'+''.join(f'<marker id="h{c[1:]}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="{c}"/></marker>' for c in cs)+'</defs>'
-
-
-BLUEP = '#4f7fb0'
-
-
-def way(k, p): return sin(2*pi*k/p), -cos(2*pi*k/p)
+HE = ('bernard', dict(coat='#5d7a3a'))
+ROCK, DARK = '#cdc6b8', '#4a4640'
+SUMS5 = ['#f3e3a9', '#cfe0f2', '#f6d3b0', '#d5e2c4', '#e3d3ea']
+TEXT = {
+    'en': dict(
+        walk='one after another', start='start = end', five='5 marks', eleven='11 marks', sq='square', non='no square, turned round',
+        place='place of a + b', fst='a', snd='b', before='each sings its own part', after='each sings the part of its double', g='g', mg='-g',
+        three='1, 4, 7', others='2, 5, 8', zero='sum 0',
+        road=[('Five arrows', 'evenly spaced: silence'), ('Signs', 'orange is turned round'), ('The chord', 'length: root of p'),
+              ('Sixteen pairs', 'sorted by a + b'), ('Another part', 'the chord may turn over'), ('Nine marks', 'the chord is nothing')],
+        titles=['A cave with five niches in the back wall, numbered 0 to 4. Below each niche a small round shows an arrow, turned by a fifth of a round each time. Pirrakarr stands in the middle and sings. Alice, Oliver and the professor listen',
+                'On the left five arrows of equal length from one point, on the right the same arrows put one after another as a pentagon',
+                'On the left four arrows lead 2.236 to the right. On the right ten arrows lead 3.317 straight up',
+                'A square table with the rows and columns 1 to 4. Each cell has a plus or a minus sign and one of five colours',
+                'Two walks of four arrows. The first ends at the right of its start, the second at the left, equally far away',
+                'A round with nine marks. The arrows 1, 4 and 7 form a triangle that closes, and the turned arrows 2, 5 and 8 form another one',
+                'Six steps: five arrows, signs, the chord, sixteen pairs, another part, nine marks']),
+    'vi': dict(
+        walk='nối tiếp nhau', start='đầu = cuối', five='5 vạch', eleven='11 vạch', sq='số chính phương', non='số khác, bị quay ngược',
+        place='vị trí của a + b', fst='a', snd='b', before='mỗi hốc hát phần mình', after='mỗi hốc hát phần của số gấp đôi', g='g', mg='-g',
+        three='1, 4, 7', others='2, 5, 8', zero='tổng bằng 0',
+        road=[('Năm mũi tên', 'cách đều: im lặng'), ('Các dấu', 'màu cam quay ngược'), ('Hợp âm', 'dài bằng căn của p'),
+              ('Mười sáu cặp', 'xếp theo a + b'), ('Hát phần khác', 'hợp âm có thể lật'), ('Chín vạch', 'hợp âm bằng không')],
+        titles=['Hang đá có năm hốc ở vách trong, đánh số từ 0 đến 4. Dưới mỗi hốc là một vòng tròn nhỏ có mũi tên, mỗi lần xoay thêm một phần năm vòng. Ông Pirrakarr đứng giữa và hát. Alice, Oliver và giáo sư đứng nghe',
+                'Bên trái là năm mũi tên dài bằng nhau từ một điểm, bên phải là năm mũi tên ấy nối tiếp nhau thành ngũ giác',
+                'Bên trái, bốn mũi tên đưa sang phải 2,236. Bên phải, mười mũi tên đưa thẳng lên 3,317',
+                'Bảng vuông có hàng và cột từ 1 đến 4. Mỗi ô có dấu cộng hoặc trừ và một trong năm màu',
+                'Hai đường đi gồm bốn mũi tên. Đường thứ nhất kết thúc ở bên phải điểm đầu, đường thứ hai kết thúc ở bên trái, cách một đoạn bằng nhau',
+                'Vòng tròn chín vạch. Các mũi tên 1, 4 và 7 làm thành một tam giác khép kín, các mũi tên quay ngược 2, 5 và 8 làm thành một tam giác khác',
+                'Sáu bước: năm mũi tên, các dấu, hợp âm, mười sáu cặp, hát phần khác, chín vạch']),
+}
 
 
-def steps(x, y, p, u, signs):
-    """The corners of the walk from (x, y): a step of length u toward (1) or away from (-1) each place."""
-    pts = [(x, y)]
-    for k, s in signs: pts += [(pts[-1][0]+s*u*way(k, p)[0], pts[-1][1]+s*u*way(k, p)[1])]
-    return pts
+def walk(s, x, y, u, parts, width=3, head=10, names=True, side=1):
+    """Arrows one after another. parts: (name, arrow, colour). Gives the end."""
+    z = 0
+    for name, w, colour in parts:
+        a, z = z, z + w
+        s.arrow(x + u * a.real, y - u * a.imag, x + u * z.real, y - u * z.imag, colour, width, head=head)
+        if names:
+            m, n = (a + z) / 2, w * 1j * 15 * side / u
+            s.text(x + u * m.real + n.real * u, y - u * m.imag - n.imag * u + 5, name, colour, size=15, bold=True)
+    return x + u * z.real, y - u * z.imag
 
 
-def sock(x, y, c, s=1.0):
-    return f'<path transform="translate({x:.1f} {y:.1f}) scale({s})" d="M-9 -16 H5 V1 C10 4 16 6 16 11 C16 16 8 17 2 14 C-4 11 -9 8 -9 2 Z" fill="{c}" stroke="{INK}" stroke-width="1.4" stroke-linejoin="round"/>'
-
-
-def peg(x, y, blue, s=1.0):
-    c = BLUEP if blue else '#dcb983'
-    return f'<g transform="translate({x} {y}) scale({s})"><path d="M-6 0 L-4 -26 L-1 -34 L-1 0 Z M6 0 L4 -26 L1 -34 L1 0 Z" fill="{c}" stroke="{INK}" stroke-width="1.2" stroke-linejoin="round"/><path d="M-6 -20 h12" stroke="{INK}" stroke-width="2.4"/></g>'
-
-
-# ---- 1: the washhouse, cut open at door nought
-b = ['<rect width="720" height="420" fill="#dfe6e2"/>', f'<path d="M0 420 V128 Q360 40 720 128 V420 Z" fill="{WALL}" stroke="{INK}" stroke-width="2"/>', f'<path d="M0 340 Q360 270 720 340 V420 H0 Z" fill="{STONE}" stroke="{INK}" stroke-width="1.4"/>']
-for y in (128, 176, 224, 272):
-    b += [f'<path d="M0 {y+30} Q360 {y-46} 720 {y+30}" fill="none" stroke="#d5c8ab" stroke-width="1.6"/>']
-# the open doors 1 and 4: outside the rope with its pegs
-for x0, x1, a in ((36, 128, 1), (592, 684, 4)):
-    yl, yr = (333, 320) if a == 1 else (320, 333)
-    b += [f'<path d="M{x0} {yl} V196 Q{(x0+x1)/2} 140 {x1} 196 V{yr} Z" fill="#c9d8dc" stroke="{INK}" stroke-width="4"/><path d="M{x0+2} 288 Q{(x0+x1)/2} 270 {x1-2} 288 V{yr-2} L{x0+2} {yl-2} Z" fill="{HILL}"/>']
-    b += [strand(f'M{x0+3} 214 Q{(x0+x1)/2} 232 {x1-3} 214', 9)]+[peg(x0+16+i*20, 236+(3 if i in (1, 2) else 0), False, .7) for i in range(4)]
-# the walled doors 2 and 3
-for x0, x1 in ((228, 312), (408, 492)):
-    b += [f'<path d="M{x0} 304 V170 Q{(x0+x1)/2} 118 {x1} 170 V304 Z" fill="#b9a98c" stroke="{INK}" stroke-width="4"/>']
-    b += [f'<rect x="{x0+3+(i % 2)*0+j*26}" y="{172+i*22}" width="25" height="21" fill="{"#c7a98a" if (i+j) % 3 else "#b08f72"}" stroke="#8a7458" stroke-width="1.2"/>' for i in range(6) for j in range(3)]
-for x, y, n in ((82, 138, 1), (270, 112, 2), (450, 112, 3), (638, 138, 4)): b += [f'<circle cx="{x}" cy="{y-9}" r="19" fill="{PAPER}" stroke="{INK}" stroke-width="1.8"/>', text(x, y, n, 26, INK, 'middle', 'font-weight="700"')]
-b += [f'<circle cx="360" cy="399" r="17" fill="{PAPER}" stroke="{INK}" stroke-width="1.8"/>', text(360, 408, 0, 25, INK, 'middle', 'font-weight="700"')]
-b += [quenna(360, 366, 1.35, 1, 40, True)]+[f'<path d="M{400+i*15} {196-i*11} q12 14 2 32" fill="none" stroke="{RED}" stroke-width="3.4" stroke-linecap="round"/>' for i in range(3)]
-b += [person('oliver', 182, 388, 1.12, 1, 60), person('alice', 508, 392, 1.12, -1, 12)]
-b += [f'<path d="M560 340 H678 L668 402 H570 Z" fill="{WOOD}" stroke="{INK}" stroke-width="2"/><path d="M564 358 H674 M567 384 H671" stroke="#8d949b" stroke-width="5"/>', cat(620, 340, .85, INK, -1)]
-save('1-wash.svg', 720, 420, b, 'Inside a round stone washhouse with doors 1 and 4 open and doors 2 and 3 walled up, door 0 in front; Quennadom stands in the middle and sings with her scarf pushed back; Oliver counts the doors, Alice listens, the cat sits on the edge of a wash tub; outside a rope with clothes pegs')
-
-# ---- 2: two walks
-b = [heads(INK, RED, DARK), f'<rect width="720" height="380" fill="{PAPER}"/>', line(360, 24, 360, 356, SOFT, 1.4)]
-u = 84
-for ox, oy, sg in ((180, 190, [(k, 1) for k in range(5)]), (540, 190, [(1, 1), (2, -1), (3, -1), (4, 1)])):
+def cave(t, num):
+    s = Sheet(700, 370)
+    s.rect(0, 0, 700, 370, ROCK, 'none')
+    s.path('M30 370V230C30 60 180 14 350 14S670 60 670 230V370Z', '#e9e4d8', '#8b8375', 2)
     for k in range(5):
-        x, y = way(k, 5)
-        c = '#fffdf7' if sg[0][0] == 0 or k in (1, 4) else '#57544d'
-        b += [sock(ox+146*x, oy+8+146*y, '#d9d2c3' if k == 0 and sg[0][0] else c, 1.0), text(round(ox+146*x-25, 1), round(oy+14+146*y, 1), k, 22, INK, 'middle', 'font-weight="700"')]
-    pts = steps(ox-42 if sg[0][0] == 0 else ox-12, oy+36 if sg[0][0] == 0 else oy+98, 5, u, sg)
-    for i, (_, s) in enumerate(sg):
-        (x0, y0), (x1, y1) = pts[i], pts[i+1]
-        c = INK if s > 0 else RED
-        b += [f'<path d="M{x0:.1f} {y0:.1f} L{x1:.1f} {y1:.1f}" stroke="{c}" stroke-width="4.4" marker-end="url(#h{c[1:]})"/>']
-    b += [f'<circle cx="{pts[0][0]:.1f}" cy="{pts[0][1]:.1f}" r="7" fill="{PAPER}" stroke="{INK}" stroke-width="2.6"/>']
-    if sg[0][0]:
-        b += [f'<path d="M{pts[0][0]-16:.1f} {pts[0][1]:.1f} V{pts[-1][1]:.1f} m-7 0 h14 M{pts[0][0]-23:.1f} {pts[0][1]:.1f} h14" fill="none" stroke="{BLUE}" stroke-width="2.4"/>', text(round(pts[0][0]-26, 1), oy+10, '2.236', 23, BLUE, 'end', 'font-weight="700"')]
-save('2-walk.svg', 720, 380, b, 'Two rings of five socks numbered 0 to 4; on the left five steps toward all socks make a closed figure with five corners; on the right two steps toward 1 and 4 and two red steps away from 2 and 3 lead 2.236 steps straight ahead')
+        x, y = 122 + 114 * k, (128, 88, 74, 88, 128)[k]
+        s.path(f'M{x - 30} {y + 52}V{y}A30 30 0 0 1 {x + 30} {y}V{y + 52}Z', DARK, INK, 1.5)
+        s.text(x, y + 24, k, '#fff', size=20, bold=True)
+        cx, cy = x, y + 84
+        s.ring(cx, cy, 24, 24, GREY, 1.3, '')
+        z = arrow(k, 5)
+        s.arrow(cx, cy, cx + 23 * z.real, cy - 23 * z.imag, BLUE, 3, head=8)
+    # the bat
+    s.path('M240 26C232 40 236 54 244 60C252 54 256 40 248 26Z', '#5b4a44', INK, 1)
+    s.dot(244, 60, '#5b4a44', 5)
+    s.rect(0, 340, 700, 30, '#dccfae', 'none')
+    s.add(kit.person(HE, 350, 346, .98, 1, -20))
+    for r in (16, 26, 36):
+        s.path(f'M{376 + r * .7:.0f} {240 - r * .8:.0f}A{r} {r} 0 0 1 {376 + r * .7:.0f} {240 + r * .5:.0f}', 'none', GREY, 2)
+    s.add(kit.person('alice', 126, 350, .88, 1))
+    s.add(kit.person('oliver', 184, 350, .88, 1))
+    s.add(kit.person('abel', 634, 350, .9, -1))
+    s.add(kit.cat(520, 350, .8))
+    return s
 
-# ---- 3: the seven baskets
-b = [f'<rect width="740" height="300" fill="{PAPER}"/>']
-for m in range(7):
-    x = 62+m*103
-    ps = [opens(a, 7) == opens(m-a, 7) for a in range(1, 7) if (m-a) % 7]
-    ps.sort(reverse=True)
-    b += [f'<path d="M{x-44} 78 H{x+44} L{x+36} 204 H{x-36} Z" fill="#ead9b4" stroke="{INK}" stroke-width="2.2" stroke-linejoin="round"/>']+[f'<path d="M{x-42+j*1.6:.1f} {104+j*25} H{x+42-j*1.6:.1f}" stroke="#cfb780" stroke-width="1.6"/>' for j in range(4)]
-    b += [peg(x-22+(i % 3)*22, 136+(i//3)*52, not v, 1.12) for i, v in enumerate(ps)]
-    b += [text(x, 60, m, 27, INK, 'middle', 'font-weight="700"')]
-    n = sum(1 if v else -1 for v in ps)
-    b += [text(x, 252, f'{n:+d}'.replace('-', '−'), 29, BLUEP if n < 0 else '#8a6a3a', 'middle', 'font-weight="700"')]
-save('3-pegs.svg', 740, 276, b, 'Seven baskets with the numbers 0 to 6; in basket 0 six blue pegs, below it minus 6; in each of the baskets 1 to 6 three plain pegs and two blue ones, below it plus 1')
 
-# ---- the still picture of the play
-b = [heads(INK, RED), f'<rect width="640" height="300" fill="{PAPER}"/>', f'<circle cx="170" cy="150" r="98" fill="{WALL}" stroke="{INK}" stroke-width="2"/>']
-for k in range(7):
-    x, y = way(k, 7)
-    b += [f'<circle cx="{170+98*x:.1f}" cy="{150+98*y:.1f}" r="13" fill="{ROPE if k == 0 else YES if opens(k, 7) else NO}" stroke="{INK}" stroke-width="2"/>', text(round(170+126*x, 1), round(158+126*y, 1), k, 22, INK, 'middle', 'font-weight="700"')]
-pts = steps(372, 206, 7, 90, [(k, 1 if opens(k, 7) else -1) for k in range(1, 7)])
-for i in range(6): b += [f'<path d="M{pts[i][0]:.1f} {pts[i][1]:.1f} L{pts[i+1][0]:.1f} {pts[i+1][1]:.1f}" stroke="{ROPE if opens(i+1, 7) else INK}" stroke-width="5" stroke-linecap="round"/>']
-b += [f'<path d="M{pts[0][0]:.1f} {pts[0][1]:.1f} L{pts[-1][0]:.1f} {pts[-1][1]:.1f}" stroke="{RED}" stroke-width="4" stroke-dasharray="9 7"/>', f'<circle cx="{pts[0][0]:.1f}" cy="{pts[0][1]:.1f}" r="8" fill="{PAPER}" stroke="{INK}" stroke-width="2.6"/><circle cx="{pts[-1][0]:.1f}" cy="{pts[-1][1]:.1f}" r="9" fill="{RED}" stroke="{INK}" stroke-width="2"/>']
-save('play-still.svg', 640, 300, b, 'A ring with the places 0 to 6, of which 1, 2 and 4 are white and 3, 5 and 6 black; beside it a walk of six steps that ends exactly at the right side of its start')
+def star(t, num):
+    s = Sheet(700, 300)
+    x, y, r = 170, 146, 104
+    s.ring(x, y, r, r, GREY, 1.2)
+    for a in range(5):
+        z = arrow(a, 5)
+        s.arrow(x, y, x + r * z.real, y - r * z.imag, BLUE, 3)
+        s.text(x + (r + 18) * z.real, y - (r + 18) * z.imag + 6, a, BLUE, bold=True)
+    s.text(x, 288, '1 + ζ + ζ² + ζ³ + ζ⁴', size=17)
+    px, py, u = 440, 232, 118
+    walk(s, px, py, u, [(k, arrow(k, 5), BLUE) for k in range(5)])
+    s.dot(px, py, INK, 6)
+    s.text(px - 14, py + 6, t['start'], at='end', size=15)
+    s.text(px + u / 2, 288, t['walk'], size=16)
+    return s
+
+
+def signed(p, b=1):
+    return [(a, sign(a, p) * arrow(a * b, p), BLUE if sign(a, p) == 1 else ORANGE) for a in range(1, p)]
+
+
+def chords(t, num):
+    s, u = Sheet(700, 360), 126
+    p = signed(5)
+    x, y = 34, 170
+    q = walk(s, x, y, u, [p[0], p[3], p[1], p[2]])
+    s.line(x, y, *q, INK, 2.5, '7 5')
+    s.dot(x, y, INK, 6)
+    s.dot(*q, INK, 6)
+    s.text(x + 190, y - 12, num(5 ** .5, 3), size=16, bold=True)
+    s.text(x + 140, 30, t['five'], size=17, bold=True)
+    x, y, u = 520, 318, 84
+    q = walk(s, x, y, u, signed(11), names=False)
+
+    s.line(x, y, *q, INK, 2.5, '7 5')
+    s.dot(x, y, INK, 6)
+    s.dot(*q, INK, 6)
+    s.text(x + 14, y - 126, num(11 ** .5, 3), at='start', size=16, bold=True)
+    s.text(x - 130, 30, t['eleven'], size=17, bold=True)
+    for yy, c, words in ((310, BLUE, t['sq']), (338, ORANGE, t['non'])):
+        s.line(34, yy - 5, 66, yy - 5, c, 4)
+        s.text(76, yy, words, at='start', size=15)
+    return s
+
+
+def pairs(t, num):
+    s, u = Sheet(700, 300), 54
+    x0, y0 = 120, 52
+    for k in range(1, 5):
+        s.text(x0 + u * (k - .5), y0 - 10, k, bold=True)
+        s.text(x0 - 16, y0 + u * (k - .5) + 6, k, bold=True)
+        for j in range(1, 5):
+            s.rect(x0 + u * (j - 1), y0 + u * (k - 1), u, u, SUMS5[(k + j) % 5], INK, 1.2)
+            s.text(x0 + u * (j - .5), y0 + u * (k - .5) + 8, '+' if sign(k, 5) * sign(j, 5) == 1 else '−', size=24, bold=True)
+    s.text(x0 + 2 * u, 20, t['snd'], italic=True)
+    s.text(x0 - 48, y0 + 2 * u + 6, t['fst'], italic=True)
+    s.text(420, 46, t['place'], at='start', bold=True)
+    for k in range(5):
+        y = 62 + 40 * k
+        s.rect(420, y, 34, 30, SUMS5[k], INK, 1.2)
+        s.text(437, y + 21, k, bold=True)
+        s.text(476, y + 21, '+ + + +   =  4' if not k else '+ − −   =  −1', at='start')
+    return s
+
+
+def shift(t, num):
+    s, u = Sheet(700, 270), 112
+    for x, b, words, name, up in ((44, 1, t['before'], t['g'], 1), (650, 2, t['after'], t['mg'], -1)):
+        p = signed(5, b)
+        parts = [p[0], p[3], p[1], p[2]]
+        y = 122
+        q = walk(s, x, y, u, parts, side=up)
+        s.line(x, y, *q, INK, 2.5, '7 5')
+        s.dot(x, y, INK, 7)
+        s.arrow(q[0] - up * 14, y, q[0], y, INK, 2.5)
+        s.text((x + q[0]) / 2 + up * 50, y - 10 if up == 1 else y + 26, name.replace('-', '−'), size=20, bold=True, italic=True)
+        s.text((x + q[0]) / 2, 254, words, size=16)
+    return s
+
+
+def nine(t, num):
+    s = Sheet(700, 290)
+    x, y, r = 140, 146, 104
+    s.ring(x, y, r, r, GREY, 1.2)
+    for a in range(9):
+        z, e = arrow(a, 9), sign(a, 9)
+        if e:
+            s.line(x, y, x + (r - 14) * z.real, y - (r - 14) * z.imag, BLUE if e == 1 else ORANGE, 2.5, '' if e == 1 else '6 4')
+        s.dot(x + r * z.real, y - r * z.imag, BLUE if e == 1 else ORANGE if e else '#fff', 14)
+        s.ring(x + r * z.real, y - r * z.imag, 14, 14, INK, 1.2, '')
+        s.text(x + r * z.real, y - r * z.imag + 6, a, '#fff' if e else INK, bold=True)
+    for x, u, take, words, c in ((390, 118, (1, 4, 7), t['three'], BLUE), (570, 118, (2, 5, 8), t['others'], ORANGE)):
+        parts = [(a, sign(a, 9) * arrow(a, 9), c) for a in take]
+        half = [sum(w for _, w, _ in parts[:k]) for k in range(3)]
+        cx, cy = sum(z.real for z in half) / 3, sum(z.imag for z in half) / 3
+        walk(s, x - u * cx, 130 + u * cy, u, [(a, w, c) for a, w, c in parts], names=False)
+        for k, (a, w, _) in enumerate(parts):
+            m = half[k] + w / 2 - complex(cx, cy)
+            m *= 1 + 18 / u / abs(m)
+            s.text(x + u * m.real, 130 - u * m.imag + 6, a, c, bold=True)
+        s.text(x, 246, words, c, bold=True)
+        s.text(x, 270, t['zero'], size=15)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 214)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    for k, make in enumerate((cave, star, chords, pairs, shift, nine, road)):
+        make(t, num).save(f'{k + 1:02d}', lang, t['titles'][k])
+
+
+both(draw, TEXT)

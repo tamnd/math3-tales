@@ -28,14 +28,14 @@ TEXT = {
         steps=[('hai quả chuông', '7 tiếng và', '8 tiếng'), ('hai phần cây', '7 cây dưới dây,', '8 cây trên dây'), ('một thửa ruộng', '5 cột, 3 hàng', '15 cây')],
         odd=['tổng số cây lẻ:', 'một bên chẵn, một bên lẻ,', 'trả lời trái nhau'], even=['tổng số cây chẵn:', 'cùng chẵn hoặc cùng lẻ,', 'trả lời giống nhau'],
         opp='trái nhau', agree='giống nhau', trees='cây', on='cả hai cùng nhận', count='14 + 15 tiếng chuông, mà chỉ có 28 cây',
-        road=[('Hai tấm bảng', 'một tấm xoay ngang'), ('Một viên đá', 'định cây của ai'), ('Sợi dây', 'không chạm cây nào'),
+        road=[('Hai tấm bảng', 'một tấm xoay ngang'), ('Một phiến đá', 'định cây của ai'), ('Sợi dây', 'không chạm cây nào'),
               ('Mười lăm', '7 + 8 = 5 nhân 3'), ('Hình dạng', 'lẻ khi cùng dư 3'), ('Ước chung', 'một cây trên dây')],
         titles=['Hai tấm bảng năm cột ba hàng. Trên bảng của bà các chấm nằm ở góc phải phía dưới, trên bảng của ông ở góc trái phía trên',
                 'Thửa ruộng năm cột ba hàng cây. Sợi dây chạy từ góc ruộng, luồn giữa các cây, về phía điểm (11, 7). Bảy cây dưới dây màu xanh, tám cây trên dây màu cam. Ông Pirrakarr đứng phía trên, bà Quennadom đứng phía dưới. Một khung tròn cho thấy dây đi sát cây ở (3, 2) đến mức nào',
                 'Ba ô nối bằng mũi tên: hai quả chuông, hai phần cây, một thửa ruộng. Bên dưới là hai trường hợp lẻ và chẵn',
                 'Năm thửa ruộng nhỏ với cây xanh và cây cam. Ruộng 15 cây và 3 cây ghi trái nhau, ruộng 6, 10 và 18 cây ghi giống nhau',
                 'Thửa ruộng bảy cột bốn hàng. Sợi dây đi xuyên qua cây ở (5, 3), cây này nửa xanh nửa cam',
-                'Sáu bước: hai tấm bảng, một viên đá, sợi dây, mười lăm, hình dạng, ước chung']),
+                'Sáu bước: hai tấm bảng, một phiến đá, sợi dây, mười lăm, hình dạng, ước chung']),
 }
 
 

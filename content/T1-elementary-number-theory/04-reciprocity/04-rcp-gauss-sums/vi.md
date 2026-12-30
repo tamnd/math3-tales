@@ -1,224 +1,183 @@
 ---
 title: Hợp âm của cái hang
+form: 2
+quote: "Sáng nay bốn giọng của tôi hát rất đều. Giọng thứ năm thì vướng cái mũ."
+by: "Ông Pirrakarr, sau buổi tập hát"
 ---
 
-::: sofar
-**Chuyện đã qua.** Sợi dây mới cho quả chuông thứ tư đã sang được bên kia mương. Mười lăm cái cây đã chỉ ra vì sao mười một năm trước ông Pirrakarr nghe là không còn bà Quennadom nghe là có, và chẳng ai trong hai người nói dối cả. Ông đã về rung chuông của mình. Bây giờ bà giữ sợi dây, và trước thứ Bảy nó phải chui qua cổng 219 của cái hang lớn nhất rồi buộc vào chuông. Nhưng sương mù nên bà chưa nhìn thấy cây nào, mà bà cũng chẳng coi trọng việc nhìn. Bà muốn nghe một cái gì đó. Hôm nay là thứ Tư, ngày 24.
+Ông Pirrakarr từng kể với hai bạn là ông hát trong một dàn hợp xướng, nhưng không nói rằng cả dàn chỉ có mình ông. Dàn hợp xướng ấy tập trong Hang Tiếng Vọng. Vách trong của hang cong tròn và có nhiều hốc đá, tiếng hát vào hốc nào thì một lát sau từ hốc ấy dội ra. Hôm đó dùng năm hốc, đánh số từ $0$ đến $4$. Ông bảo mọi người giữ im lặng, một tay giữ mũ, rồi lấy hết sức ngân một nốt thật trầm, thật dài.
+
+Chẳng ai nghe thấy gì. Râu ông rung lên, mặt ông đỏ bừng, cả năm hốc đều dội tiếng ra, tiếng nào cũng to như nhau. Thế mà trong hang vẫn im phăng phắc. Giáo sư Abel ngập ngừng một lúc rồi vỗ tay. "Đấy mới là bài dễ," ông Pirrakarr bảo. "Bây giờ tôi hát với các số chính phương." Rồi ông treo mũ bịt kín hốc số $0$.
+
+Làm sao năm tiếng vọng to như thế gộp lại thành im lặng, và các số chính phương trên mặt đồng hồ thì dính dáng gì đến chuyện này?
+
+![Hình 1. Năm hốc đá của dàn hợp xướng. Tiếng vọng từ mỗi hốc về chậm hơn hốc trước một phần năm nhịp rung.](figs/01-vi.svg)
+
+## Năm mũi tên
+
+Một nốt nhạc là không khí rung qua rung lại đều đặn. Tiếng vọng từ hốc $1$ về chậm hơn hốc $0$ một phần năm nhịp rung, tiếng từ hốc $2$ về chậm hơn hai phần năm, cứ thế tiếp tục. Muốn vẽ ra, ta coi một nhịp rung trọn vẹn là một vòng tròn. Mỗi tiếng vọng thành một mũi tên: độ dài là độ to, còn hướng cho biết nó đang ở quãng nào của nhịp rung. Cả năm mũi tên đều dài $1$ và chỉ về năm đỉnh của một ngũ giác đều.
+
+Cái mà tai nghe được là tổng của các mũi tên. Muốn cộng, ta đi lần lượt theo từng mũi tên, mũi tên sau bắt đầu ở đầu nhọn của mũi tên trước. Hai tiếng vọng lệch nhau nửa nhịp là hai mũi tên ngược hướng. Tiếng này đẩy không khí thì tiếng kia kéo lại, ta bước tới một bước rồi lùi một bước. Thế là im lặng. Với năm mũi tên, ta đi một vòng quanh ngũ giác rồi về đúng chỗ xuất phát, lại cũng là im lặng.
+
+![Hình 2. Năm mũi tên xếp thành hình sao, và vẫn năm mũi tên ấy nối tiếp nhau. Đường đi trở về chỗ xuất phát.](figs/02-vi.svg)
+
+Có một lý do không cần đến hình vẽ. Xoay cả ngôi sao đi một phần năm vòng. Mũi tên nào cũng rơi đúng vào chỗ của mũi tên bên cạnh, nên ngôi sao trông y như cũ, và tổng cũng y như cũ. Nhưng cái tổng ấy cũng vừa bị xoay một phần năm vòng. Mũi tên xoay đi mà không đổi thì chỉ có thể là mũi tên dài bằng không. Lý do này cần đủ cả năm giọng. Bịt một hốc lại thì bốn mũi tên kia cộng thành một mũi tên dài $1$, ngược hẳn với mũi tên vắng mặt.
+
+Ta viết $\zeta$ cho mũi tên của hốc $1$. Đây là một chữ cái Hy Lạp, đọc là zeta. Nhân hai mũi tên dài $1$ tức là cộng hai góc xoay của chúng, như ta đã biết từ số phức. Vậy mũi tên của hốc $2$ là $\zeta\cdot\zeta=\zeta^2$, của hốc $a$ là $\zeta^a$, và $\zeta^5=1$, trọn một vòng. Bây giờ mới thấy vì sao trong hang có một mặt đồng hồ: các số mũ chính là những số trên mặt đồng hồ năm vạch. Còn sự im lặng thì viết thế này:
+
+$$1+\zeta+\zeta^2+\zeta^3+\zeta^4=0.$$
+
+::: {.verse}
+**Dàn hợp xướng một người**
+
+| Hít vào một cái thật dài,
+|   hát cho đỏ mặt, đỏ tai mới ngừng.
+| Đá năm hốc dội tưng bừng,
+|   mà nghe như thể vách rừng ngủ quên.
+| Hốc này đẩy, hốc kéo lên,
+|   cộng năm hốc lại, im liền như không.
+| Con dơi ngủ dưới vòm cong,
+|   chẳng hay năm giọng hát trong tai mình.
 :::
 
-Trước hết phải phơi khô sợi dây đã. Bà Quennadom căng nó quanh nhà, hai vòng rưỡi, cứ một sải lại một cái kẹp phơi quần áo. Ngôi nhà trông như gói bưu kiện.
+## Các số chính phương lên tiếng
 
-"Hai trăm mười chín cái kẹp," Oliver nói. "Cháu đếm chỉ vì đằng nào cũng phải đi vòng."
+Trên mặt đồng hồ năm vạch, $1$ và $4$ là số chính phương, $2$ và $3$ thì không. Số $0$ không tính, cho nên mới cần cái mũ. Ông Pirrakarr đi tới hốc $2$ và hốc $3$, rút tấm ván chắn phía sau ra. Ông bảo hốc nào thông ra sau thì tiếng vọng về bị ngược: lúc các giọng khác đẩy thì nó kéo. Thế là hai mũi tên của $2$ và $3$ quay ngược nửa vòng và mang dấu trừ. Dấu của mỗi hốc là dấu của số ghi trên hốc: $1$ nếu là số chính phương, $-1$ nếu không phải.
 
-"Cháu lại giẫm xuống mương rồi," bà Quennadom nói mà không ngẩng lên. "Chiếc bên trái kêu chóp chép to hơn chiếc bên phải."
+Alice đoán vẫn im lặng như trước, vì có bao nhiêu dấu cộng thì cũng có bấy nhiêu dấu trừ. Oliver đoán bốn tiếng vọng thì phải to bằng bốn. Ông Pirrakarr hát, và cả hai đều đoán trật. Có một âm thanh vang lên, trong trẻo, không to lắm.
 
-Cậu nhìn xuống giày.
+Ông quỳ xuống để đo. Trên nền cát, ông vẽ bốn mũi tên nối tiếp nhau, mỗi mũi tên dài đúng một thước dây của ông, rồi căng dây từ điểm đầu đến điểm cuối. Hai mũi tên của $1$ và $4$ đối xứng nhau, một cái chếch lên, một cái chếch xuống. Cộng lại, chúng đưa sang phải $0{,}618$ thước. Hai mũi tên quay ngược của $2$ và $3$ cộng lại đưa sang phải $1{,}618$ thước. Tất cả là $2{,}236$ thước. Oliver có tính hễ vớ được số nào là đem nhân, bèn lấy số này nhân với chính nó. Được $5$.
 
-Bà nghe được lúc sữa sắp trào. Bà nghe được ai đang đứng ở bậc thang nào, và người ấy có đang nghĩ đến miếng bánh mộc qua thứ hai hay không. Sáng nay, từ phòng bên, bà bảo giáo sư rằng đồng hồ của ông chậm bốn phút. "Mấy cái cây của các cháu chắc là đúng," bà nói. "Nhưng cái gì đã đúng thì *nghe* cũng phải đúng. Đi nào."
+![Hình 3. Bốn mũi tên mang dấu cho mặt đồng hồ năm vạch, và mười mũi tên cho mặt mười một vạch. Màu xanh là số chính phương, màu cam là những mũi tên bị quay ngược.](figs/03-vi.svg)
 
-"Đến cái hang năm cổng ạ?" Alice hỏi.
+Mặt đồng hồ khác thì cần số hốc khác, và cả buổi chiều hôm ấy trôi qua với cái mũ và cuộn dây.
 
-"Bà gọi nó thế thôi," bà Quennadom nói.
+| Số vạch $p$ | 3 | 5 | 7 | 11 | 13 | 17 |
+|:---|:---:|:---:|:---:|:---:|:---:|:---:|
+| Độ dài của tổng | 1,732 | 2,236 | 2,646 | 3,317 | 3,606 | 4,123 |
+| Độ dài ấy bình phương | 3 | 5 | 7 | 11 | 13 | 17 |
+| Hướng | lên | phải | lên | lên | phải | phải |
 
-Đó là nhà giặt. Nó đứng sau nhà, tròn, xây bằng đá, và có năm cửa cách đều nhau. Ông nội bà muốn thấy ngay ai đang lên đồi, để còn kịp đi ra phía bên kia. Về sau vì gió lùa, cụ xây bít hai cửa.
+Tổng này, $\left(\frac1p\right)\zeta+\left(\frac2p\right)\zeta^2+\dots+\left(\frac{p-1}p\right)\zeta^{p-1}$, gọi là **tổng Gauss** của $p$, giáo sư Abel nói, và viết là $g$. Ký hiệu $\left(\frac ap\right)$ không phải là phân số mà là dấu của $a$ trên mặt đồng hồ $p$ vạch. Như thế có vẻ $g$ dài đúng $\sqrt p$. Ông Pirrakarr không ưa hai chữ "có vẻ". Ông nhìn cuộn dây rồi bảo dây thì có chỗ hết, còn số nguyên tố thì không.
 
-"Y như trong hang," Oliver nói ngay. Cậu đi một vòng và viết số lên các cửa. "Số không là cửa mình đi vào. Cửa ấy không tính. Rồi một, hai, ba, bốn. Mở là các số bình phương, tức là một, và hai lần hai là bốn. Đóng là hai với ba." Đó đúng là hai cửa bị xây bít.
+## Mười sáu cặp
 
-"Cụ là người cẩn thận," bà Quennadom nói.
+Nếu bình phương gọn gàng đến thế thì ta đừng tìm $g$ nữa, hãy tìm $g\cdot g$. Với $p=5$, đó là tích của hai dấu ngoặc,
 
-![Hình 1. Nhà giặt năm cửa. Hai cửa mở, hai cửa xây bít, còn cửa số không là lối vào. Sợi dây đang phơi quanh nhà.](figs/1-wash.svg)
+$$g^2=(\zeta-\zeta^2-\zeta^3+\zeta^4)(\zeta-\zeta^2-\zeta^3+\zeta^4).$$
 
-## Nửa nọ nửa kia
+Chọn số hạng thứ $a$ ở ngoặc đầu, số hạng thứ $b$ ở ngoặc sau. Có mười sáu cặp như vậy. Cặp $(a,b)$ cho mũi tên $\zeta^{a+b}$, mang dấu là tích của hai dấu. Vậy ta xếp các cặp theo vị trí của $a+b$ trên mặt đồng hồ.
 
-"Bà hát trong đó thì tất cả các cửa trả lời cùng một lúc," bà nói. "Cửa mở trả lại tiếng của bà y nguyên. Tường thì trả lại tiếng lộn trái. Tiếng của bà đi lên thì tiếng của tường đi xuống."
+| Vị trí của $a+b$ | Cặp dấu cộng | Cặp dấu trừ | Cộng lại |
+|:---:|:---|:---|:---:|
+| 0 | (1,4), (4,1), (2,3), (3,2) | không có | $4$ |
+| 1 | (3,3) | (2,4), (4,2) | $-1$ |
+| 2 | (1,1) | (3,4), (4,3) | $-1$ |
+| 3 | (4,4) | (1,2), (2,1) | $-1$ |
+| 4 | (2,2) | (1,3), (3,1) | $-1$ |
 
-"To bằng nhau hết ạ?" Oliver hỏi.
+Bốn vị trí từ $1$ đến $4$ cùng cho một số là $-1$. Do đó
 
-"To bằng nhau hết."
+$$g^2=4-(\zeta+\zeta^2+\zeta^3+\zeta^4)=4+1=5,$$
 
-"Thế thì bà chẳng nghe thấy *gì* cả," Oliver nói. "Hai cửa trả lại tiếng phải, hai cửa trả lại tiếng trái. Hai lên, hai xuống. Bằng không!" Cậu đã bỏ xa cái nhà giặt mà sang đến các hang lớn. "Mà lúc nào cũng thế! Hang nào không tách ra được thì cũng nửa cổng mở, nửa cổng đóng. Chúng cháu biết từ hồi ở trong hang. Vậy là hang nào cũng im như tờ. Nhờ đó mà nhận ra. Chính là *sự im lặng!*"
+vì bốn mũi tên trong ngoặc là dàn hợp xướng thiếu hốc $0$, và chúng cộng lại bằng $-1$. Những số lẻ dài dằng dặc biến mất hết, còn lại toàn thứ đếm được.
 
-Bà Quennadom nhìn cậu, rất hiền. Rồi bà ra đứng giữa nhà giặt, đẩy khăn khỏi tai và hát một tiếng, chỉ một tiếng. Không to. Rồi bà ngừng.
+![Hình 4. Tất cả các cặp cho mặt đồng hồ năm vạch. Mỗi ô ghi dấu của cặp, các ô cùng màu có a + b ở cùng một vị trí.](figs/04-vi.svg)
 
-Không hề im như tờ. Có cái gì đứng trong phòng. Một hợp âm mảnh và trong, nó ngân lâu đến nỗi Euclid xoay đủ ba vòng trên mép chậu giặt, rồi nhìn về phía cửa số không.
+Có phải lúc nào cũng vậy không? Lấy một số nguyên tố lẻ $p$ bất kỳ rồi xét từng vị trí.
 
-"Năm đấy," bà Quennadom nói. "Đang ngủ bà cũng nhận ra."
+- **Vị trí 0.** Ở đây $b=-a$. Với mọi $a$, dấu của $a$ nhân dấu của $-a$ luôn bằng dấu của $-1$. Gọi dấu ấy là $\varepsilon$, đọc là epsilon. Có $p-1$ cặp như thế, cộng lại được $\varepsilon(p-1)$.
+- **Các vị trí còn lại đều cho cùng một số.** Nhân cả hai số trong mỗi cặp với cùng một số $t$ khác $0$. Hoặc cả hai dấu cùng đổi, hoặc không dấu nào đổi, nên dấu của cặp giữ nguyên. Các cặp ở vị trí $1$ biến thành các cặp ở vị trí $t$, không sót cặp nào. Vậy vị trí $t$ có cùng tổng với vị trí $1$. Gọi tổng ấy là $c$.
+- **Cả bảng cộng lại bằng 0.** Hàng nào cũng có số dấu cộng bằng số dấu trừ, vì đúng một nửa các số từ $1$ đến $p-1$ là số chính phương. Cho nên $\varepsilon(p-1)+c(p-1)=0$, tức là $c=-\varepsilon$.
 
-"Nhưng hai với hai..." Oliver nói.
+Mà các mũi tên từ $\zeta$ đến $\zeta^{p-1}$ luôn cộng lại bằng $-1$, nên
 
-"Nó từ đâu đến?" giáo sư hỏi. Ông đứng ở cửa, mặc áo sơ mi, vì áo khoác dính nước mương vẫn chưa khô. "Tôi không hỏi cửa nào. Tôi chỉ tò mò muốn biết phải quay đầu về đâu."
+$$g^2=\varepsilon(p-1)-\varepsilon\cdot(-1)=\varepsilon p.$$
 
-Alice đã quay đầu. Cô đang nhìn cùng một phía với Euclid.
+Điều này đúng với mọi số nguyên tố lẻ, khỏi cần đến dây. Nếu $p$ chia cho bốn dư $1$ thì $-1$ là số chính phương, $\varepsilon=1$ và $g^2=p$. Nếu $p$ chia cho bốn dư $3$ thì $g^2=-p$. Bình phương một mũi tên thì góc xoay tăng gấp đôi, nên muốn bình phương chỉ sang trái, bản thân mũi tên phải chỉ thẳng lên hoặc thẳng xuống. Đúng như bảng đã ghi ở các cột $3$, $7$ và $11$.
 
-## Bằng cái chổi
+Bình phương không nói hết mọi chuyện. Nó không cho biết $g$ là $\sqrt5$ hay $-\sqrt5$, chỉ lên hay chỉ xuống. Trong bảng của ta, lần nào cũng là sang phải hoặc lên trên, và thật ra luôn luôn như vậy. Nhưng chứng minh điều đó khó hơn hẳn mọi việc ta vừa làm, nên ta tạm tin. Sau này ta cũng không cần đến.
 
-"Anh quên mất *chúng đứng ở đâu*," Alice nói. "Anh cộng như cộng táo. Nhưng chúng có đứng một chỗ đâu. Chúng đứng quanh vòng tròn cơ mà!"
+## Hát phần của người khác
 
-Họ làm ngoài sân, chỗ có cát. Cái chổi của bà Quennadom dài đúng một cán chổi, và họ lấy nó làm thước. Oliver xếp năm chiếc tất thành vòng tròn, đánh số từ không đến bốn. "Tất chỉ cho biết hướng thôi," cậu quyết định. "Mình đang đứng đâu thì từ đó đi một cán chổi về hướng ấy. Không phải đi đến tận chiếc tất."
+Hợp âm này dùng được vào việc gì? Hãy dời tất cả các hốc cùng một lúc. Với $p=5$, cho mỗi hốc dội tiếng chậm gấp đôi trước, để $a$ mang mũi tên $\zeta^{2a}$ nhưng vẫn giữ dấu của mình. Lúc này hốc $1$ hát phần của $2$, hốc $2$ hát phần của $4$, hốc $3$ hát phần của $1$, hốc $4$ hát phần của $3$. Tổng là
 
-Lần đầu cậu đi không có tường, cho chắc. Một chổi về phía số không, một chổi về phía số một, rồi hai, ba, bốn. Sau chổi thứ năm cậu đứng đúng chỗ lúc đầu. Trên cát có một hình năm góc ngay ngắn.
+$$\zeta^2-\zeta^4-\zeta+\zeta^3=-(\zeta-\zeta^2-\zeta^3+\zeta^4)=-g.$$
 
-"Nếu tất cả nói giống nhau thì im lặng," cậu nói. "Ít ra *chỗ ấy* thì đúng."
+Hợp âm vẫn dài như cũ nhưng chỉ sang hướng ngược lại. Thay $2$ bằng $4$ thì hợp âm không đổi gì cả. Lý do nằm ở phép nhân các dấu. Mũi tên trước đây thuộc về $2a$ bây giờ mang dấu của $a$. Hai dấu ấy hơn kém nhau đúng một thừa số là dấu của $2$. Vì vậy, với mỗi số $b$ khác $0$ trên mặt đồng hồ $p$ vạch, hợp âm ghép từ các mũi tên $\zeta^{ab}$ bằng $\left(\frac bp\right)g$. Muốn biết $b$ có phải là số chính phương không, chỉ cần lắng tai: hoặc chẳng có gì xảy ra, hoặc hợp âm lật ngược.
 
-"Bây giờ đến có tường," Alice nói. "Gặp tường thì đi giật lùi."
+![Hình 5. Hợp âm cho mặt đồng hồ năm vạch, trước và sau khi mỗi hốc hát phần của số gấp đôi. Hợp âm chỉ sang hướng ngược lại.](figs/05-vi.svg)
 
-Số không thì bỏ. Tiến về số một. Lùi khỏi số hai. Lùi khỏi số ba. Tiến về số bốn.
+Với chín vạch thì cách này hỏng. Bỏ $0$, $3$ và $6$ ra vì chúng có ước chung với chín. Các số chính phương là $1$, $4$ và $7$, các số còn lại là $2$, $5$ và $8$. Nhưng $1$, $4$, $7$ đứng đều quanh mặt đồng hồ, cách nhau một phần ba vòng, nên riêng ba giọng ấy đã thành im lặng. Ba giọng kia cũng vậy. Cả hợp âm bằng $0$, không hề dài $\sqrt9$. Trong lập luận của ta, chỗ gãy là bước nhân với $t$: từ vị trí $1$ không thể đi tới vị trí $3$ rồi quay về, vì trên mặt đồng hồ chín vạch không có số nào nhân với $3$ ra $1$.
 
-Trước khi đọc tiếp, bạn lấy bút chì làm thử, hoặc nhìn vào vòng tròn mà xem: nếu cậu quay mặt về số không thì tất số hai và số ba ở phía trước hay phía sau cậu?
+![Hình 6. Chín vạch. Ba số chính phương cộng lại bằng không, ba số kia cũng vậy.](figs/06-vi.svg)
 
-Oliver đứng cách chỗ cũ hơn hai cán chổi, thẳng tắp về hướng số không. Cậu nhìn lại vệt cát sau lưng. "Hai cửa xây bít ở *đằng sau*," cậu nói chậm rãi. "Hai với ba. Lùi khỏi một thứ ở đằng sau thì là tiến lên! Chúng có triệt tiêu nhau đâu. Cả bốn đều đẩy về một phía."
+## Con đường đã đi
 
-Alice lấy thước dây đo. Được hai cán chổi và gần một phần tư. Cô tính trên nắp chậu giặt, ra 2,236.
+![Hình 7. Con đường đã đi.](figs/07-vi.svg)
 
-![Hình 2. Cuộc đi trong vòng năm. Bên trái ai cũng nói giống nhau, và người đi về đến nhà. Bên phải thì lùi khỏi hai và ba, và cuối cùng đứng ở phía trước, cách 2,236.](figs/2-walk.svg)
+::: {.verse}
+**Hợp âm**
 
-## Nhân với chính nó
-
-Bà Quennadom chỉ muốn biết các hang khác có thế không. Họ xếp mười bảy chiếc tất. Muốn thế phải lấy hết quần áo giặt cả tuần xuống. Oliver cầm danh sách đi mười sáu chổi, tám tiến tám lùi, rồi cậu chóng mặt và đứng ở phía trước, cách 4,123.
-
-Rồi đến hang bảy. Đó là cái hang mà mười một năm trước bà nghe được tiếng có. Mở là một, hai và bốn. Ba cổng kia đóng. Cậu đi, mỗi lúc một xiên, và khi dừng lại thì cậu không ở phía trước, cũng không ở phía sau. Cậu đứng ngang hẳn sang bên, ngay trong rổ quần áo, cách 2,646 về bên phải.
-
-"Hang bảy thì nằm ngang," bà Quennadom nói. Bà không ngạc nhiên. "Nghe hang bảy lúc nào bà cũng phải nghiêng đầu. Bà cứ tưởng tại cái tai."
-
-"Tại cửa sau," Alice nói. "Ở vòng năm cửa sau mở, vòng mười bảy cũng vậy. Ở vòng bảy thì nó đóng. Một mở mà sáu đóng, thì cứ một lần tiến lại có một lần lùi, và phần phía trước mất hết. Chỉ còn phần ngang."
-
-Oliver viết các số xuống dưới nhau. Năm, 2,236. Bảy, 2,646. Mười bảy, 4,123. "Bà bảo nghe là biết hang to chừng nào," cậu nói. "Nhưng mười bảy có to gấp ba lần năm đâu. Gấp đôi còn chưa được." Cậu nhai bút chì. Mấy cái hang hôm trước gặp số nào cũng chỉ làm một việc, nên cậu cũng làm thử việc ấy. "Hai phẩy hai ba sáu nhân với chính nó... ra *năm!* Gần đúng. Còn số này ra mười bảy, số này ra bảy. Hợp âm nhân với *chính nó!*"
-
-"Gần đúng," bà Quennadom nói. "Cái gì mới gần đúng thì bà nghe ra được."
-
-"Thế thì phải làm mà không cần thước dây," Alice nói.
-
-## Ba mươi sáu cái kẹp
-
-Cô ngồi khá lâu trên mép chậu giặt, cạnh Euclid. "Nếu không hát một tiếng vào hang thì sao ạ?" cô hỏi. "Nếu hát cả *hợp âm* vào thì sao?"
-
-Bà Quennadom đẩy khăn ra. Bà không trả lời. Bà đang nghe thử rồi.
-
-"Thế thì mỗi tiếng trong hợp âm lại được tất cả các cửa trả lời," Alice nói. "Ở hang bảy hợp âm có sáu tiếng. Mỗi tiếng trở về từ sáu cửa. Vậy là ba mươi sáu! Tiếng nào đã xoay hai chỗ rồi lại xoay thêm ba chỗ thì về từ chỗ số năm. Nếu vượt quá bảy thì lại đếm từ không." Cô nhảy xuống khỏi chậu. "Còn tường thì: lộn trái một lần là trái. Lộn trái *hai lần* thì lại thành phải. Cháu cần kẹp phơi. Và bảy cái rổ."
-
-Kẹp thì có trên sợi dây. Gỡ xong ba mươi sáu cái thì ở phía bắc sợi dây lại nằm dưới cỏ. Kẹp trơn nghĩa là mặt phải. Kẹp có chấm xanh nghĩa là lộn trái. Cửa nào cũng gặp mọi cửa. Hai cửa mở: trơn. Hai bức tường: trơn. Một mở một tường: xanh. Rồi cái kẹp vào rổ của chỗ mà hai cửa cộng lại.
-
-Oliver làm rổ số không. "Một với sáu. Hai với năm. Ba với bốn, rồi đảo lại. Lúc nào cũng một mở một đóng." Cậu nhìn vào rổ. "Sáu cái xanh. Toàn xanh."
-
-Alice làm rổ số một. "Hai với sáu, xanh. Ba với năm, *cả hai* đều đóng, trơn. Bốn với bốn, trơn. Năm với ba, trơn. Sáu với hai, xanh. Ba trơn, hai xanh. Mỗi thứ bỏ đi hai cái thì còn một cái trơn."
-
-Rổ số hai còn một cái trơn. Rổ số ba còn một cái trơn. Họ làm đủ sáu rổ. Bà Quennadom đi từ rổ này sang rổ kia, lắc từng cái, và bảo chúng kêu giống hệt nhau.
-
-![Hình 3. Ba mươi sáu cái kẹp của vòng bảy nằm trong các rổ. Rổ số không có sáu cái xanh. Mỗi rổ khác còn thừa một cái trơn.](figs/3-pegs.svg)
-
-"Vậy là mỗi hướng một cái trơn," Oliver nói. "Trừ số không. Tức là đi một chổi về phía mỗi chiếc tất, đủ một vòng, rồi..." Cậu ngừng lại, rồi chạy ra chỗ cái hình năm góc trên cát. "Cái này *anh đi rồi!* Sáng nay ấy! Đi về phía tất cả, kể cả số không, thì về đến nhà! Còn nếu bỏ số không thì thiếu một chổi. Mình đứng *sau* nhà đúng một chổi!"
-
-"Lùi một," Alice nói. "Mà trong rổ số không có sáu cái xanh, thế là lùi sáu. Lùi bảy." Cô xoay một vòng trên gót chân. "Đúng bảy. Không cần thước."
-
-"Nhưng anh đứng ở bên *phải* cơ mà. Có ở đằng sau đâu."
-
-"Quay phải, rồi quay phải thêm lần nữa thì là gì?" Alice hỏi.
-
-Oliver quay sang phải. Cậu lại quay sang phải lần nữa. Bây giờ cậu đang nhìn cái rổ quần áo từ phía sau.
-
-"Đằng sau," cậu nói.
-
-Cho công bằng, họ làm cả cái nhà giặt. Chỉ mười sáu cái kẹp. Trong rổ số không có bốn cái trơn, vì một và bốn cùng mở, hai và ba cùng đóng. Mỗi rổ khác còn thừa một cái xanh. Lùi một chổi khỏi tất cả những cửa kia thì chính là tiến một chổi. Bốn với một là năm.
-
-::: {.play #broom-walk}
-![](figs/play-still.svg)
-
-**Cuộc đi với cái chổi.** Bạn chọn một cái hang. Cuối cùng Oliver sẽ đứng ở đâu: phía trước, ngang một bên, hay về chỗ cũ? Bạn nói trước, rồi cho cậu đi. Nếu chơi trên giấy, bạn vẽ một vòng có năm số, mỗi lần kẻ một đoạn dài bằng ngón tay về hướng số ấy, còn cổng đóng thì kẻ ngược lại.
+| Số chính phương hát thẳng,
+|   số khác hát ngược chiều.
+| Chỗ vừa rồi im lặng
+|   nay có tiếng ngân theo.
+|
+| Không phải không, chẳng bốn,
+|   dây dừng ở lưng chừng.
+| Đem bình phương, trên cát
+|   số năm hiện sáng trưng.
 :::
+
+Chiều tối, ông Pirrakarr lấy mũ trong hốc ra đội lên đầu. Từ bên kia thung lũng vẳng sang một tiếng chuông. Khó mà biết đấy có phải là một tràng pháo tay hay không.
+
+Alice vẫn ngồi bên cái bảng của mình. Cô nhân hợp âm với chính nó một lần, và nó thành một con số bình thường. Bây giờ cô muốn nhân thêm một lần nữa. Như thế là lũy thừa bậc $3$, mà ba cũng là một số nguyên tố, cũng có mặt đồng hồ của riêng mình. Khi ta nâng hợp âm của $5$ lên lũy thừa bậc $3$, số $3$ có gì để nói về chuyện ấy?
 
 ## Bí mật toán học
 
-Cho $p$ là một số nguyên tố lẻ và $\zeta=\cos\frac{2\pi}{p}+i\sin\frac{2\pi}{p}$. Các số $1,\zeta,\zeta^2,\dots,\zeta^{p-1}$ là hướng đến $p$ chiếc tất. Nhân hai số ấy nghĩa là cộng hai góc xoay, nên $\zeta^a\zeta^b=\zeta^{a+b}$, và $\zeta^p=1$. Đi về phía tất cả thì về đến nhà: $1+\zeta+\dots+\zeta^{p-1}=0$.
+> **Các mũi tên:** cho $p$ là số nguyên tố lẻ và $\zeta=\cos\frac{2\pi}p+i\sin\frac{2\pi}p$. Khi đó $\zeta^p=1$ và
+> $$1+\zeta+\zeta^2+\dots+\zeta^{p-1}=0.$$
+>
+> **Tổng Gauss:**
+> $$g=\sum_{a=1}^{p-1}\left(\frac ap\right)\zeta^a.$$
+>
+> **Bình phương của tổng Gauss:**
+> $$g^2=\left(\frac{-1}p\right)p,$$
+> tức là $g^2=p$ nếu $p$ chia cho $4$ dư $1$, và $g^2=-p$ nếu $p$ chia cho $4$ dư $3$.
+>
+> **Phép dời:** với mỗi số nguyên $b$ không chia hết cho $p$,
+> $$\sum_{a=1}^{p-1}\left(\frac ap\right)\zeta^{ab}=\left(\frac bp\right)g.$$
 
-Hợp âm có tên là **tổng Gauss**:
+Số $i$ là mũi tên dài $1$ chỉ thẳng lên trên, còn $\frac{2\pi}p$ là một phần $p$ của cả vòng. Dấu $\sum$ có $a=1$ ở dưới và $p-1$ ở trên nghĩa là: lần lượt thay $a$ bằng $1,2,\dots,p-1$ rồi cộng lại. Ký hiệu $\left(\frac ap\right)$ bằng $1$ hoặc $-1$, không phải là phân số.
 
-$$g=\sum_{a=1}^{p-1}\left(\frac ap\right)\zeta^a .$$
+## Sổ tay của Alice
 
-**Định lý.** $g^2=\left(\frac{-1}{p}\right)p$. Bình phương ấy là $p$ nếu $p$ chia cho 4 dư 1, và là $-p$ nếu dư 3.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Các giọng đều nhau, cách đều nhau | Ngôi sao xoay đi vẫn như cũ | Làm cho tổng các mũi tên bằng không |
+| Dấu của các số chính phương | Hai hốc đá thông ra sau | Biến im lặng thành hợp âm $g$ |
+| $g^2=\pm p$ | Sợi dây dài $2{,}236$ thước | Tìm thấy $\sqrt p$ trên mặt đồng hồ $p$ vạch |
+| Xếp theo $a+b$ | Mười sáu ô, năm màu | Chứng minh chỉ bằng cách đếm |
+| Phép dời | Mỗi hốc hát phần của hốc khác | Nghe được dấu của $b$ |
+| Chín vạch | Ba giọng tự thành im lặng | Cho thấy vì sao $p$ phải nguyên tố |
 
-*Vì sao?* Cho ai cũng gặp mọi người. Trong rổ $m$ là các tích $\left(\frac ap\right)\left(\frac bp\right)$ với $a+b\equiv m$. Gọi tổng của chúng là $c_m$. Khi đó $g^2=c_0+c_1\zeta+\dots+c_{p-1}\zeta^{p-1}$.
+## Thử nghĩ xem
 
-Trong rổ số không thì $b\equiv-a$, nên mỗi tích là $\left(\frac{-a^2}{p}\right)=\left(\frac{-1}{p}\right)$. Gọi số này là $\varepsilon$. Có $p-1$ tích như thế, vậy $c_0=\varepsilon(p-1)$.
+1. Viết hợp âm $g$ cho $p=7$ cùng các dấu của nó. $g^2$ bằng bao nhiêu, và $g$ có thể chỉ về hai hướng nào?
+2. Với $p=7$, mỗi hốc $a$ hát phần của $3a$. Hợp âm ra sao? Còn nếu hát phần của $2a$?
+3. Ông Pirrakarr quên treo mũ, thế là hốc $0$ cũng hát, với dấu cộng. Bây giờ hợp âm cho $p=5$ dài bao nhiêu, và vì sao bình phương của nó không còn là số nguyên?
 
-Mọi rổ khác có tổng bằng nhau. Nhân cả $a$ và $b$ với $m$ thì rổ 1 thành rổ $m$, còn tích thì giữ nguyên, vì $\left(\frac mp\right)^2=1$. Và tổng của tất cả các rổ là không, vì cửa nào cũng gặp số cửa mở bằng số cửa đóng. Do đó $c_1=\dots=c_{p-1}=-\varepsilon$.
-
-Đi một vòng mà bỏ số không thì được $\zeta+\dots+\zeta^{p-1}=-1$. Vậy $g^2=\varepsilon(p-1)+\varepsilon=\varepsilon p$.
-
-Với $p=7$ thì đó là $-6-1=-7$. Số nào có bình phương âm thì bằng $i$ nhân với một số bình thường, mà nhân với $i$ là quay một góc vuông. Đó chính là cái nằm ngang của hang bảy.
-
-Còn một điều nữa mà ngày mai ta sẽ cần. Nếu mỗi lần đi về phía tất $ab$ thay cho tất $a$, nhưng vẫn giữ dấu của $a$, thì được $\left(\frac bp\right)g$. Cả hợp âm hoặc giữ nguyên, hoặc quay ngược lại.
-
-## Thử tại nhà: năm chiếc tất
-
-Bạn cần năm chiếc tất, một căn phòng và một người không hỏi để làm gì. Xếp tất thành vòng tròn theo thứ tự. Bước một bước dài về hướng mỗi chiếc, lần nào cũng từ chỗ mình đang đứng. Nếu cẩn thận thì bạn về đến chỗ cũ. Rồi làm lại, nhưng đến hai và ba thì bước lùi. Bạn sẽ đứng ở phía trước, cách chừng hai bước và một phần tư. Nên nhìn trước xem phía ấy có tường không. Nếu giặt xong mà chỉ còn một số lẻ chiếc tất thì vừa đẹp.
-
-## Câu đố
-
-1. Cái hang nhỏ nhất có ba chỗ. Cổng 1 mở, cổng 2 đóng. Cuối cùng bạn đứng ở đâu? Bình phương là bao nhiêu?
-2. Hợp âm của hang 13 nằm phía trước hay nằm ngang? Nó dài khoảng bao nhiêu? Bạn đừng đi.
-3. Oliver xếp nhầm vòng năm. Chỗ của tất số 1 cậu lại để số 2, và cứ thế nhảy hai chỗ một: tiến về 2, lùi khỏi 4, lùi khỏi 1, tiến về 3. Cuối cùng cậu đứng ở đâu?
-
-::: answers
-**1.** Đứng ngang bên phải, cách khoảng 1,732. Bình phương là $-3$, và 3 chia cho 4 dư 3. **2.** 13 chia cho 4 dư 1, vậy là phía trước. Số có bình phương bằng 13 là khoảng 3,606. **3.** Cũng xa như thế, nhưng ở phía sau: $-2{,}236$. Trong vòng năm, hai là cổng đóng, nên cả hợp âm quay ngược lại.
+::: {.answers}
+**Lời giải.** 1. Trên mặt đồng hồ này, các số chính phương là $1$, $2$ và $4$. Vậy $g=\zeta+\zeta^2-\zeta^3+\zeta^4-\zeta^5-\zeta^6$. Vì $7$ chia cho bốn dư $3$ nên $g^2=-7$, và $g$ chỉ lên hoặc chỉ xuống. Đo thì thấy chỉ lên. 2. Số $3$ không phải là số chính phương trên mặt đồng hồ $7$ vạch, nên hợp âm lật ngược thành $-g$. Số $2$ là số chính phương, vì $3\cdot3=9$ dừng ở $2$, nên hợp âm giữ nguyên, dù từng mũi tên một đều đã đổi chỗ. 3. Mũi tên của hốc $0$ dài $1$ và chỉ sang phải, nên hợp âm dài $1+\sqrt5$, khoảng $3{,}236$. Bình phương lên được $1+2\sqrt5+5$, vẫn còn $\sqrt5$. Cái mũ là một phần của lập luận: để số $0$ vào bảng thì các dấu không còn cộng lại bằng $0$.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Chẳng bức tường nhà giặt nào trả lại một tiếng đúng y mặt trái và to đúng bằng thế, và chẳng ai nghe ra được một số nguyên tố, có khăn cũng không. Còn một điều hai đứa trẻ chưa để ý. Hợp âm hoàn toàn có thể nằm ở phía sau hay bên trái, vì bình phương của nó vẫn thế. Vậy mà không lần nào như vậy. Vì sao không thì chúng chưa biết. Một trong những người tính giỏi nhất thế giới phải mất bốn năm mới biết, như tấm thẻ đầu tiên sẽ kể.
+**Bốn năm cho một cái dấu.** Tháng 5 năm 1801, Gauss ghi trong nhật ký rằng ông biết giá trị của tổng này, nhưng chưa chứng minh được căn phải lấy dấu cộng hay dấu trừ. Nhiều năm liền ông cứ trở lại với nó. Ngày 30 tháng 8 năm 1805 thì có chứng minh, và vài hôm sau ông viết cho người bạn là Olbers: "Như một tia chớp lóe lên, câu đố được giải xong." Chính ông cũng không nói được điều gì đã dẫn mình tới đó. Chứng minh ấy in năm 1811. Muốn biết bình phương của tổng, chỉ cần đếm các cặp. Muốn biết hướng của nó thì đến Gauss cũng phải chờ.
 
-## Trên bến tàu
+*Nguồn: S. J. Patterson, "Gauss Sums", trong C. Goldstein, N. Schappacher và J. Schwermer (chủ biên), The Shaping of Arithmetic after C. F. Gauss's Disquisitiones Arithmeticae, Springer 2007.*
 
-Chiều nay không có quả chuông nào kêu. Bà Quennadom ngồi trên ghế dài sát tường, kẹp lại từng cái kẹp lên sợi dây, còn Alice ngồi cạnh đưa kẹp cho bà. Chiếc giày trái kêu chóp chép quanh nhà.
+**Số chính phương ở trên đầu ta.** Các vệ tinh của hệ thống định vị GPS phát nhiều tín hiệu, trong đó có một tín hiệu tên là L1C. Mã của tín hiệu này làm từ một dãy $10\,223$ dấu, mỗi dấu cho một số trên mặt đồng hồ $10\,223$ vạch, theo đúng quy tắc trong truyện này: số chính phương nhận một dấu, các số khác nhận dấu kia. Tài liệu mô tả tín hiệu gọi đó là dãy Legendre. Người ta chèn thêm bảy dấu nữa, mỗi vệ tinh chèn ở một chỗ khác nhau. Một dãy như thế hễ dời đi là gần như không còn giống chính nó, cũng như trong bảng của ta, mọi vị trí khác $0$ đều cho cùng một tổng rất nhỏ.
 
-::: verse
-| Cửa nào cũng tiến một lần,
-| hết vòng, lại đứng đúng sân nhà mình.
-| Hai cửa đóng, chớ làm thinh,
-| lùi ra mà ngó: thình lình tiến xa.
-:::
-
-"Vậy là nghe được," bà Quennadom nói. "Bà vẫn bảo thế mà. Chỉ là bà không biết mình đang nghe cái gì." Bà kẹp một cái. "Một cái hang hát lên cỡ của chính nó. Có điều nó không nói thẳng, phải hỏi hai lần." Bà vui. Nhìn là biết, vì cái kẹp tiếp theo bà kẹp lộn ngược.
-
-"Nhưng chỉ là *một* cái hang," Alice nói. "Nó hát về mình nó. Còn mười một của ông ấy với bảy của bà thì bao giờ cũng có hai."
-
-Bà Quennadom giơ cái kẹp giữa không trung. Bà đẩy khăn ra. Dưới kia là thung lũng, và trong thung lũng chẳng có gì ngoài sương.
-
-"Khi nào gió thổi từ bên ấy sang," bà nói, "mà bà hát hang năm, thì một cái hang của ông ấy trả lời. Cái hang nhỏ, hang ba. Bà chưa kể với ai bao giờ. Nó cầm lấy hợp âm của bà rồi làm ra một cái gì đó." Bà lắng nghe. "Không còn là hang năm nữa. Mà cũng chẳng phải cái gì khác. Vẫn là hang năm, chỉ có điều có khi nó lộn ngược."
-
-Rồi rốt cuộc cũng có một tiếng động. Nó vọng lên từ rất sâu, và rất chậm.
-
-*Tách.*
-
-"Trên trống ông ấy có còn gì nữa đâu," bà Quennadom nói. "Ông ấy làm gì dưới kia với cái trống không?"
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Lời của chính họ · Hơn bốn năm trời**
-
-Cuối tháng Năm năm 1801, Carl Friedrich Gauss đoán một điều: hợp âm lúc nào cũng nằm phía trước hoặc nằm về đúng một bên, không bao giờ ở phía sau hay bên kia. Bình phương thì tìm ra nhanh. Nhưng bình phương không cho biết dấu. Ngày 30 tháng Tám năm 1805, ông viết vào nhật ký bằng tiếng Latin rằng cuối cùng ông đã chứng minh được định lý hồi tháng Năm năm 1801, điều mà "chúng tôi đã dốc hết sức tìm kiếm hơn bốn năm trời". Bài viết được in năm 1811. Cũng câu hỏi ấy cho lũy thừa cao hơn bậc bốn thì năm 1981 hai nhà toán học viết rằng vẫn chưa ai giải được.
-
-*Nguồn: B. C. Berndt và R. J. Evans, "The determination of Gauss sums", Bulletin of the American Mathematical Society 5, 1981.*
-:::
-
-::: card
-**Có thật đấy · Máy ảnh không có ống kính**
-
-Làm sao chụp ảnh bằng tia gamma khi không có ống kính cho nó? Người ta đặt trước máy thu một tấm chắn có nhiều lỗ. Mỗi ngôi sao in bóng của cả tấm chắn, và máy tính dựa vào những cái bóng lệch nhau để tìm xem sao ở đâu. Muốn thế thì hoa văn trên tấm chắn chỉ được khớp với chính nó khi không bị dịch đi, còn dịch kiểu nào cũng phải khớp ít như nhau. Mấy cái rổ kẹp phơi cũng làm đúng như vậy. Kính viễn vọng không gian INTEGRAL có một tấm như thế bằng vonfram, hoa văn cơ bản gồm 53 nhân 53 ô. Những hoa văn kiểu này được làm từ các số bình phương theo một số nguyên tố.
-
-*Nguồn: A. Goldwurm và các đồng nghiệp, "Gamma-ray imaging with the coded mask IBIS telescope", arXiv astro-ph/0102386; về các số bình phương: arXiv 2204.14113, mục 2.*
-:::
-
-::: links
-**Truyện sau:** 4.5, *Vẫn luật ấy, vào một ngày khác*, nơi hai người nói với nhau câu đầu tiên sau mười một năm.
-
-**Quay lại:** T1 3.1, *Một nửa số cổng không mở*, nơi nửa số cổng im lặng đúng như người ta chờ đợi.
-
-**Bưu thiếp từ ga N8** (Giải tích Fourier): *"Alice thân mến, ở đây tiếng gì cũng được tháo ra thành những cuộc đi quanh vòng tròn. Rồi người ta lắp lại. Thường thì không thừa ra cái gì. Edmund & Sons, chi nhánh Tháo Rời."*
-
-**Bưu thiếp từ ga S23** (Vectơ và số phức): *"Oliver thân mến, ở đây có người quay phải hai lần và bây giờ đang đi về. Ông ấy bảo đó là một phép nhân. Edmund & Sons, chi nhánh Góc Vuông."*
-
-**Trong Math3 Handbook:** T1, mục 4.4, định nghĩa `def:rcp-gauss-sum`, ví dụ `ex:rcp-gauss-five`, mệnh đề `prop:rcp-shift` và định lý `thm:rcp-gauss-sum-square`.
-:::
+*Nguồn: IS-GPS-800J, NAVSTAR GPS Space Segment, User Segment L1C Interfaces, ngày 1 tháng 8 năm 2022, mục 3.2.2.1.1.*
