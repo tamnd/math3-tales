@@ -170,7 +170,7 @@ Các số $c_1,\dots,c_n$ cho biết trong điểm xuất phát có bao nhiêu p
 | Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
 | $\mathbf x'=A\mathbf x$ | Thanh đồng chuyển nhiệt mỗi lúc một chậm | Mô tả một sự thay đổi không lúc nào ngừng |
-| Nghiệm dọc theo vector riêng | Độ lệch nhỏ dần mà không đổi dạng | Biến cả hệ thành từng con số riêng |
+| Nghiệm dọc theo vector riêng | Độ lệch nhỏ dần mà không đổi dạng | Biến cả hệ thành những con số đứng riêng từng cái |
 | Tách, cho chạy, cộng | Mức giữa và độ lệch | Biết trạng thái ở mọi thời điểm |
 | Chân dung pha | Lá trà trong đĩa | Nhìn mọi điểm xuất phát cùng một lúc |
 | Vị trí và vận tốc | Ngọn đèn đang đi xuống | Biến dao động thành một hệ |
