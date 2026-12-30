@@ -1,272 +1,194 @@
 ---
 title: A Whole Curve from One Point
+form: 2
+quote: "We left the piece under the nail. It tasted of brass."
+by: "The mice, in a letter to the shop"
 ---
 
-::: riddle
-| I know one place, and that is all,
-| its height, its slope, its bend.
-| I walk beside you down the hall.
-| How far am I your friend?
+The mice had begun with the expensive curves. The copyist kept her drawings in a cold room behind the shop, each on one brass nail, and from them she made copies for people who needed a curve: hat makers, boat builders, and once a man who was building a house for a giraffe. In one winter the mice ate every drawing, up to the nail. A scrap as large as a lentil was left under each nail head. Euclid, the black cat, had been lent to her against the mice. Now he sat under the last nail and looked at nobody. He had put on weight.
 
-*Chapter 9. The Copyist*
+That morning Professor Abel came with Alice and Oliver, and with a dented gramophone horn under his arm. The two ends of the horn were still good, but the middle looked as if somebody had sat on it. The tinsmith would not lift a hammer before he saw a drawing. The copyist found the right nail and laid a lentil of paper on the table. There was a hole in it, and through the hole ran a piece of pencil line, shorter than a fly.
+
+How much of a curve can there be in one of its points?
+
+## What the strong glass saw
+
+The copyist first explained how the drawing had been made. The horn lies on its side, and the $x$ axis runs through its middle. The curve gives the radius of the horn at each place. One unit is ten centimetres in both directions. The nail was at $x=0$. The narrow end, where the needle sits, is at $x=-2$, and the wide mouth is at $x=1$.
+
+![Figure 1. The horn, the old drawing on its nail, and what the mice left of it.](figs/01-en.svg)
+
+Then she put a strong glass over the scrap and began to read. The line passed the nail at the height $1$, so the horn has a radius of ten centimetres there. It went up with the slope $1$, and this is what Chapter 7 calls the derivative. To the right the line became steeper, and it did so at a rate of $1$: if this went on, the slope would be greater by $1$ after one unit. That is the derivative of the slope, the second derivative. She called it the **bend**. And the bend was changing too, again at the rate $1$, and this is the third derivative.
+
+Nobody else in the room could see that last number. It took patience, the copyist said, and good lunch. She read a few more numbers, and each of them was $1$. So she wrote on a slip of paper:
+
+$$\text{height }1,\quad\text{slope }1,\quad\text{bend }1,\quad\text{third number }1,\quad\text{fourth number }1.$$
+
+She had seen these numbers before. There is one curve whose derivative is the curve itself, the curve $e^x$, and at $x=0$ its height and all its derivatives are $1$. (Chapter 16 proves this. Here we take it on trust.) But the slip was enough for her. She did not need the name.
+
+## A floor, a ramp and a mistake
+
+With the height alone she could draw only a level line, a horn like a drainpipe. With the slope she drew the ramp $1+x$, the tangent. Near the nail it was good. But at $x=-1$ the radius of this horn is $0$, and nothing gets through. Farther to the left it is less than nothing, and the tinsmith would not know from which side to strike.
+
+So the bend had to go in. The new copy needs a piece that leaves the height and the slope at the nail as they are, and $x^2$ does this: at $x=0$ it is $0$, and it is level there. Oliver saw that the bend is $1$, wrote $1+x+1\cdot x^2$, and asked for the paper to wrap it. Alice looked for a place to test it, one centimetre to the right of the nail.
+
+| One centimetre to the right, $x=0.1$ | Radius in centimetres | Mistake |
+|---|---:|---:|
+| The horn | 11.052 | |
+| The ramp $1+x$ | 11.000 | 0.052 too small |
+| Oliver's copy $1+x+x^2$ | 11.100 | 0.048 too large |
+| With half of the square, $1+x+\frac12x^2$ | 11.050 | 0.002 too small |
+
+![Figure 2. The first two centimetres to the right of the nail, much enlarged. Oliver bends too much, the ramp does not bend. Half of the square stays on the horn.](figs/02-en.svg)
+
+Oliver had bent the line about as much too far as the ramp had bent it too little. Half of the square is right, and the reason lies in the square itself. The slope of $x^2$ is $2x$. This grows by $2$ on each unit, so $x^2$ has the bend $2$. Who wants the bend $1$ must take half of it.
+
+What about the third number? The slope of $x^3$ is $3x^2$, its bend is $6x$, and the third derivative is $6$. The power $x^4$ goes on in the same way, over $4x^3$, $12x^2$ and $24x$ to $24$. Now read only what is left at the nail, where $x=0$:
+
+| At the nail | Height | Slope | Bend | Third number | Fourth number |
+|---|---:|---:|---:|---:|---:|
+| $1$ | 1 | 0 | 0 | 0 | 0 |
+| $x$ | 0 | 1 | 0 | 0 | 0 |
+| $x^2$ | 0 | 0 | 2 | 0 | 0 |
+| $x^3$ | 0 | 0 | 0 | 6 | 0 |
+| $x^4$ | 0 | 0 | 0 | 0 | 24 |
+
+Each power says one number and is silent about all others. Before its turn there is still an $x$ in the derivative, and at the nail this is $0$. After its turn nothing is left. So nobody disturbs anybody: one can choose the piece with $x^3$ for the third number alone, and all earlier numbers stay as they were.
+
+::: {.verse}
+**An Interview with the Cube**
+
+| They asked the cube: "How high? How steep?"
+|     It did not say a word.
+| They asked it for its bend. "Asleep,"
+|     They wrote, and asked the third.
+|
+| "Six!" cried the cube, and was awake,
+|     And then it slept once more.
+| Each power has one speech to make.
+|     The next says twenty-four.
 :::
 
-::: sofar
-**The story so far.** The case is closed. Oliver has paid twelve crowns, for twenty-seven kilometres an hour and for telling the truth, and now the purse is empty. The gate has opened, the flour is in, and the town behind the gate is called Nearly. It is Sunday, and the baker's oven has burned since yesterday noon without a break, because a whole town was hungry. In Oliver's pocket is one corner of the portrait of his drive. More than a corner is not needed, the clerk said, and the copyist lives above the bakery.
+The number that $x^4$ says is $4\cdot3\cdot2\cdot1=24$, because each derivative brings one factor down. This product is written $4!$, and the power $x^k$ says $k!$. So one divides by it. The numbers $1,1,1,1,1$ give the copy
+
+$$1+x+\frac{x^2}{2}+\frac{x^3}{6}+\frac{x^4}{24}.$$
+
+This is called the **Taylor polynomial**. The copy $T_n$ uses the height and the first $n$ derivatives. For a curve $f$ with the nail at $0$ it is
+
+$$T_n(x)=f(0)+f'(0)\,x+\frac{f''(0)}{2!}x^2+\cdots+\frac{f^{(n)}(0)}{n!}x^n,$$
+
+where $f^{(n)}$ is the derivative number $n$. It has the same height and the same first $n$ derivatives at the nail as the curve, and no other polynomial of degree at most $n$ has them all. If the nail is at $a$ and not at $0$, then the way from the nail, $x-a$, takes the place of $x$.
+
+## The horn grows
+
+Now the copyist could build. A better copy does not begin again. It is the old copy and one more piece.
+
+| Copy | At the needle | At $x=-1$ | At the mouth |
+|---|---:|---:|---:|
+| $T_1$ | −10.0 | 0.0 | 20.0 |
+| $T_2$ | 10.0 | 5.0 | 25.0 |
+| $T_3$ | −3.3 | 3.3 | 26.7 |
+| $T_5$ | 0.7 | 3.7 | 27.2 |
+| $T_7$ | 1.3 | 3.7 | 27.2 |
+| The horn | 1.4 | 3.7 | 27.2 |
+
+All these numbers are radii in centimetres. The needle is two units from the nail and the mouth only one, so the needle has to wait longer.
+
+![Figure 3. The horn in grey and four copies in blue. Each new number makes the piece longer on which the copy follows the horn.](figs/03-en.svg)
+
+With $T_7$ the drawing was right everywhere to less than a millimetre, and the line of the pencil is as thick as that. The tinsmith's horn was ready, and it had come out of eight numbers from one scrap.
+
+## Two more orders
+
+Oliver did not trust it yet. He turned his back, drew a secret curve, and let the copyist see it only through the glass, at $x=1$. She read $1,3,6,6$, and after that only zeros. She divided by $1,1,2,6$, wrote $u$ for the way $x-1$ from the nail, and had
+
+$$1+3u+3u^2+u^3=(1+u)^3=x^3.$$
+
+This was Oliver's curve, and it was not only near it. It was the same curve, at each place, even a mile away. The curve $x^3$ is a polynomial. If one puts $x=1+u$ into any polynomial and multiplies out, one has a sum of powers of $u$, and each of its coefficients is told by one number at the nail. So a polynomial of degree at most $n$ is its own copy $T_n$. All of it is in the scrap.
+
+![Figure 4. Oliver's curve in grey, with the nail at 1. The ramp and the bowl leave it. The copy with the third number is the curve itself.](figs/04-en.svg)
+
+The second order was a slide for a park, and the numbers at the nail were $1,1,2,6,24$. They look harmless. Divided by $1,1,2,6,24$ they give
+
+$$1+x+x^2+x^3+x^4.$$
+
+But the slide was the curve $\frac1{1-x}$. It gets steeper and steeper towards a wall at $x=1$, and behind the wall it comes up again from far below.
+
+| Copy | At $x=\frac12$ | At $x=2$ |
+|---|---:|---:|
+| $T_1$ | 1.5 | 3 |
+| $T_2$ | 1.75 | 7 |
+| $T_3$ | 1.875 | 15 |
+| $T_4$ | 1.9375 | 31 |
+| The slide | 2 | −1 |
+
+![Figure 5. The slide in grey. Up to the wall the copies follow it better and better. Behind the wall each new number makes them worse.](figs/05-en.svg)
+
+At $x=\frac12$ each new number halves the mistake. At $x=2$ each new number makes it larger. The mistake has a name: the **remainder** $R_n(x)$ is the curve minus its copy, $f(x)-T_n(x)$. For the slide one can write it down, because in $(1-x)(1+x+x^2+x^3)$ everything cancels up to $1-x^4$. If this is divided by $1-x$, one sees
+
+$$\frac1{1-x}-T_3(x)=\frac{x^4}{1-x}.$$
+
+For a small $x$ the fourth power is tiny, for $x=2$ it is $16$. So the copy is always made at the nail, and how far it holds is another question. It holds everywhere for a polynomial, as far as you like for the horn if you take enough numbers, and for the slide not even up to $x=2$. That it holds for the horn we have only seen in a table. The next tale gives the reason.
+
+What is this good for? A machine that can only add and multiply cannot do $e^x$. But it can do $T_7$. Many programs work out such curves from polynomials, near a well-chosen nail.
+
+## The road so far
+
+![Figure 6. The way of this tale. It forks at the end.](figs/06-en.svg)
+
+::: {.verse}
+**Song of the Copyist**
+
+| One number gives a level floor,
+|     And two a sloping beam.
+| The third one bends it. With one more
+|     It follows like a seam.
+|
+| But do not hang it in its frame
+|     Among the others all
+| Before you know how far it came
+|     And where it starts to fall.
 :::
 
-There was a second line on the sign, and one could read it only from inside.
+The gramophone played again that evening. Euclid was sent home with the horn, and the mice wrote that they had always liked him.
 
-**NEARLY**
-
-*At most three houses missing.*
-
-"Missing from what?" asked Oliver.
-
-"From a town," said the baker. "Come in, it's warm."
-
-It was. It was so warm that the window ran with water. On the shelf the first loaves stood in a row, and in front of each loaf lay a card. *Nearly a pound. At most half an ounce missing.* On the clock it said *Nearly right. At most two minutes.* Even on the cat of the house, who was asleep on the flour chest, there was a label, and it said *Nearly tame*, and then a number that somebody had crossed out and made larger, several times.
-
-"That's the law here," said the baker. "Anybody may say nearly. But then you say how nearly."
-
-"And if you don't?"
-
-"Then you've made a mistake. Nearly isn't one. Nearly without a number is one."
-
-Alice liked that so much that she forgot to eat. Then she thought of something. "We want to go to the spring," she said. "Are we nearly there?"
-
-It became quiet in the bakery. A woman with a basket put down her basket. Everybody looked at Alice in a friendly way, and waited for the rest.
-
-"I haven't got a number," said Alice.
-
-"Somebody at the inn hasn't got one, either," said the woman. "It's on the wall beside the coat hooks. *Nearly there*, and nothing after it. That was six weeks ago. The innkeeper has left the pencil hanging beside it the whole time, in case Lummane comes back and finishes it."
-
-"We thought that was an address," said Oliver. "And that we were there now."
-
-"In *Nearly* you are," said the baker.
-
-Nobody could tell Alice when they would be there. And then something wet and grey fell on the first loaf.
-
-## Wet paper
-
-It fell with the small noise that one makes when one eats soup. The baker looked up. There was a round spot on the ceiling, and it was growing.
-
-"My oven," he said. "The snow on the roof." And then he said, "*The chart!*" and ran up the stairs, faster than one would have thought.
-
-Under the roof lived the copyist. There were curves on all the walls. She stood on a chair in her sleeve protectors, she held up both hands, and what she was holding ran through her fingers. It had hung there on a line for forty years, because it was dry there above the oven. It had been dry there because nobody had ever let the oven burn all night under a week of snow.
-
-"Good morning," she said. "I'm Quilsev, I'm fifty-one, at most half a year wrong, and this was the way to the spring."
-
-A big piece came off and lay down on the floor like a wet towel. She did not look at it. She looked at the corner between her finger and her thumb, which had stayed dry, because it had always hung in the shadow of the beam.
-
-"It's my oven," said the baker. He had gone quite white under the flour.
-
-"It's our flour," said Oliver.
-
-"It's Sunday," said the copyist, "and on Saturday at noon the post comes down. For the first time this year. From the hut up there to the gate here it's two hundred and forty metres, and over all of it the snow is lying as flat as a tablecloth. Under the tablecloth there are hills and holes. She doesn't see them. We have to put poles for her." She held the corner to the light. "Each pole has to be as long as the ground is deep. And how deep the ground is, that was on there."
-
-![Figure 1. The attic above the oven. The snow on the roof melts, the chart falls to pieces, and one corner is still dry.](figs/1-attic.svg)
-
-## What is on a corner
-
-On the corner there was no way and no hill. There was a cross with the word *gate*, and beside it stood numbers, one below the other, each one smaller than the one above, as if somebody had run out of paper. *0, 1, 0, −1, 0, 1*, and on like that, down to where one needed a glass.
-
-"One corner," said Alice. "So the clerk meant it."
-
-"That's *all*?" said Oliver.
-
-"That's a great deal," said Quilsev. "That's the gate. Floor by floor. How high it is there. How steep it is there. How quickly the steep changes there. And then further down the stairs. The old surveyors wrote it in the corner of each chart, for people like me."
-
-"But that's only one *place*. You can't know a whole curve from one place!"
-
-"Think of one," said Quilsev. "Don't tell me which."
-
-Oliver turned to the wall, so that nobody could see his face, and wrote something on a slip of paper. He folded it four times and sat down on it.
-
-"Where shall we stand?" asked the copyist.
-
-"At one," said Oliver.
-
-"How high is it there?"
-
-He counted under his breath. "One."
-
-She took a new sheet and drew a line through that height, from the left edge to the right one, dead level. "My first copy."
-
-"That's *dreadful*," said Oliver, pleased.
-
-"At one it's right. And how steep is it there?"
-
-"Three," said Oliver, because he had learnt that at the mill.
-
-She tilted the line until it climbed by three for each step. "My second. It'll do for a bit longer. And how quickly does the steep change?"
-
-"Six."
-
-"And that?"
-
-"Six as well. And after that nought, and then only noughts."
-
-She nodded and put the pen behind her ear. "Now you," she said. "Write down what you've told me. How many steps to the side, call it $u$. The height is there from the start. The slope counts once for each step. The bend works with $u\cdot u$, as with your cork, and the last one with $u\cdot u\cdot u$."
-
-Oliver wrote it at once, because it was easy: $1+3u+6u^2+6u^3$. He tried it one step to the side, at two. One and three and six and six.
-
-"Sixteen," he said. He lifted himself a little, looked at the slip and sat down again. "It's eight."
-
-Have a look at it before you read on. The 1 and the 3 are right. What has happened to the two sixes?
-
-## The two that falls out
-
-"Too much by eight," said Oliver. "So it doesn't work."
-
-"Wait," said Alice. "It's the cork." She had it before she could say it, and that always made her speak too fast. "The way of the cork was $t\cdot t$ by ten. And how much faster did it get each second? A fifth. Not a tenth, a *fifth*. There's a two that falls out when you go down the stairs, and at the bottom you see it, and it wasn't there on top!"
-
-"Once more for people with buns in their mouths," said the baker.
-
-"If I've got $u\cdot u$ on top, then one floor down it's $2u$, and two floors down it's $2$. So if two floors down it says 6, then on top there are only *three*. And with $u\cdot u\cdot u$ there's a three that falls out and then a two. It's six times too large down there. So if it says 6 three floors down, then on top there's *one*."
-
-Oliver crossed out the sixes. $1+3u+3u^2+u^3$. One and three and three and one. "Eight," he said.
-
-He tried it at three. That was two steps: one, six, twelve, eight. "Twenty-seven," he said, more slowly. He tried it at nought, which was one step back. One, minus three, plus three, minus one.
-
-"Nought," said Quilsev. "I think it's right everywhere. I think you're sitting on $x\cdot x\cdot x$."
-
-He got up and gave her the slip. It was warm.
-
-"Four numbers," he said. "From one place. And you've got the *whole* thing."
-
-"Because after that there were only noughts," said Quilsev. "Then the copy *is* the curve. That doesn't happen every day." And she turned the dry corner to the light again, where after the sixth number there came a seventh, and an eighth.
-
-![Figure 2. Oliver's curve in blue, and the four copies at the place 1. The level one, the tilted one, the bent one, and the fourth lies on the curve.](figs/2-grow.svg)
-
-## Three copies of the way
-
-They cleared the table. Quilsev wrote the numbers on a new sheet, large, so that everybody could see them.
-
-*Height 0. Slope 1. Bend 0. Then −1. Then 0. Then 1.*
-
-"What does one mean?" asked Alice. "One what?"
-
-"A metre up for each rope to the side. A rope is forty metres. That's how they counted."
-
-The noughts gave nothing at all, which was kind of them. The slope gave $x$. The −1 was three floors down, so the six had to come off, and it gave $-x^3/6$. The 1 was five floors down.
-
-"Two times three times four times five," said Alice. "A hundred and twenty."
-
-So first there was a line, and it climbed and climbed. Then there was a line that got tired, turned round after fifty-odd metres and went downhill. Then there was a third one. It ran beside the second as if they were holding hands, and then it let go and went up again.
-
-"A hill," said the baker. He had come closer. "There *is* a hill. My grandmother used to rest there."
-
-"At sixty-three metres," said Quilsev, "at most one metre wrong. The third copy says so. And after it, it goes down into a hollow."
-
-"The third copy says that it goes up into the sky," said Oliver. He had his finger on the right edge of the sheet. "Here, at a hundred and sixty metres, it's *two metres* high, and it's getting steeper. And the second one is six metres under the ground there. And the first one is up four metres, and it doesn't even know that there's a hill!"
-
-They all bent over the sheet. At the gate the three curves were one single line, so exactly that one could not have pushed a hair between them. At the right edge each of them said something else.
-
-"They're all wrong in the end," said Alice.
-
-"They're all right at the beginning," said Quilsev. "A copy always starts true. Each floor that you give it holds it to the way for a little longer. And then it goes off, and it goes off without saying a word."
-
-![Figure 3. The way from the gate, as three copies see it. With one line, with two and with three. The grey piece is the one on which they agree.](figs/3-copies.svg)
-
-::: {.play #grow-a-copy}
-![](figs/play-still.svg)
-
-**Can you build a copy?** The corner tells you a height, a slope, a bend and one floor more. You choose what stands before $1$, $u$, $u^2$ and $u^3$. Then you lay the copy on the curve and see how far it goes along with it. In the last round you have the way to the spring. On paper, take $u^2$ and write down the three numbers of its corner at $u=0$. Then do it the other way round.
-:::
+But the copyist had sold a drawing with the words "right to less than a millimetre", and she knew this only because the old horn lay beside it. Most of her customers have no old horn. How wrong can a copy be, if nobody can see the true curve?
 
 ## The mathematical secret
 
-> **Taylor polynomial.** Let $f$ have $n$ derivatives at the place $a$. Its Taylor polynomial of order $n$ at $a$ is
-> $$T_n(x)=f(a)+f'(a)(x-a)+\frac{f''(a)}{2!}(x-a)^2+\dots+\frac{f^{(n)}(a)}{n!}(x-a)^n.$$
-> At $a$ it has the same height as $f$ and the same derivatives up to the $n$-th one, and it is the only polynomial of degree at most $n$ that can say this.
+> **Taylor polynomial:** let $f$ have $n$ derivatives at $a$. Then $T_n(x)=\sum_{k=0}^{n}\dfrac{f^{(k)}(a)}{k!}(x-a)^k$. Here $f^{(0)}$ is $f$, and $0!=1$.
+>
+> **What it does:** $T_n$ is the only polynomial of degree at most $n$ with $T_n^{(k)}(a)=f^{(k)}(a)$ for $k=0,1,\ldots,n$.
+>
+> **One step more:** $T_{n+1}(x)=T_n(x)+\dfrac{f^{(n+1)}(a)}{(n+1)!}(x-a)^{n+1}$, if this derivative exists.
+>
+> **Polynomials:** if $f$ is a polynomial of degree at most $n$, then $T_n=f$.
+>
+> **Remainder:** $R_n(x)=f(x)-T_n(x)$.
 
-The number below each term is Alice's: if you take the derivative of $u^k$ one floor after the other, then $k$, $k-1$, and so on fall out, and at the end $k!$ stands there. It must be taken off beforehand. What the copy leaves over, $R_n(x)=f(x)-T_n(x)$, is called the *remainder*, and the next tale belongs to it.
+The sign $\sum$ says that one adds the pieces for $k=0,1,2$ and so on up to $n$. The words "at most" are needed. For the wave $\sin x$ the numbers at $0$ are $0,1,0,-1,0,1,0,-1$, so each second piece is missing, and $T_4$ is the same as $T_3=x-\frac{x^3}6$. Its degree is $3$.
 
-If $f$ is itself a polynomial of degree at most $n$, then the copy is $f$. That was Oliver's slip:
+## Alice's notebook
 
-$$x^3=1+3(x-1)+3(x-1)^2+(x-1)^3.$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| The numbers at the nail | A lentil of paper under a glass | Say in a few numbers how a curve runs near a place |
+| $x^k$ says $k!$ | The cube that wakes up once | Know what to divide by |
+| $T_n$ | The horn that grows piece by piece | Put a polynomial in the place of a hard curve |
+| $T_n=f$ for polynomials | Oliver's secret curve | Write a polynomial from another nail |
+| $R_n$ | The slide with the wall | Remember that a copy can fail |
 
-Three more copies at $a=0$, for the wall of your room:
+## Think about it
 
-$$\begin{aligned}
-\frac1{1-x}&:\quad 1+x+x^2+x^3+\dots+x^n\\
-\sqrt{1+x}&:\quad 1+\frac x2-\frac{x^2}8+\frac{x^3}{16}\\
-\sin x&:\quad x-\frac{x^3}{3!}+\frac{x^5}{5!}-\dots
-\end{aligned}$$
+1. A curve has at the nail $0$ the height $5$, the slope $0$ and the bend $4$. What is $T_2$, and what does the curve look like near the nail?
+2. Oliver takes the curve $x^3$ again, but now with the nail at $0$. What does the copyist read, and what are $T_1$, $T_2$ and $T_3$?
+3. Why does the better copy $T_5$ not change anything about the height, the slope and the bend at the nail that $T_2$ had?
 
-The last one is the way from the gate. Whoever knows the sine will not be surprised about the hill.
-
-## Puzzles
-
-1. At the place $0$ a curve has the height 2, the slope −1, the bend 4, and below that only noughts. What does it say at $x=3$?
-2. Write $x^2$ with steps from the place $5$, so with $u=x-5$.
-3. The corner of a curve at $0$ is $1, 1, 2, 6, 24$. What are the numbers in the copy? Which curve could it be?
-
-::: answers
-**1.** The copy is $2-x+2x^2$, and it is the curve. At $3$ it gives $2-3+18=17$. **2.** Height 25, slope 10, bend 2, so $25+10u+u^2$. At $u=1$ this is $36$. **3.** Each number is divided by $0!,1!,2!,3!,4!$, and each time the answer is 1. So the copy is $1+x+x^2+x^3+x^4$, and the curve could be $\frac1{1-x}$.
+::: {.answers}
+**Answers.** 1. $T_2=5+0\cdot x+\frac42x^2=5+2x^2$. Near the nail the curve is a small bowl whose lowest place has the height $5$. 2. She reads $0,0,0,6$. So $T_1=0$ and $T_2=0$: a level line on the ground. $T_3=\frac66x^3=x^3$ is the whole curve. 3. $T_5$ is $T_2$ with pieces in $x^3$, $x^4$ and $x^5$. At the nail each of these has the height $0$, the slope $0$ and the bend $0$, because after two derivatives there is still an $x$ in it.
 :::
 
-## Where the story is not quite true
+## History notes
 
-A real surveyor does not know the bend of the bend at the gate. One can measure a height, and with trouble a slope, and below that the ruler shakes too much. On this river the old surveyors could do it, because they had the curve in front of them.
+**A remark in a coffeehouse.** Brook Taylor published his result in 1715 in a book on increments. But he had written about it before, in a letter to John Machin of 26 July 1712. In it he says that the idea came from a remark that Machin had made in Child's Coffeehouse. James Gregory, Newton, Leibniz, Johann Bernoulli and de Moivre had each found forms of it for themselves. For more than fifty years few people saw how much it was worth, until Lagrange wrote in 1772 that it was the basic principle of differential calculus. The name "Taylor's series" was first used by Lhuilier in 1786, when Taylor had been dead for more than fifty years.
 
-A post that walks from a mountain to a town on snow would also go round a hole. This one does not. She is the post.
-
-## On the landing
-
-It was evening. On the stairs above the bakery it smelt of bread, nearly a pound each. The baker had put buckets under the roof, and they went *plick*.
-
-"When will we be there?" asked Alice.
-
-The professor looked at the cat, and the cat looked at the buckets.
-
-::: verse
-| Give me the height, and I'll draw you a floor.
-| Give me the slope, and I'll lean.
-| Give me the bend, and I'll go a bit more
-| along with a curve I've not seen.
-|
-| Give me one number and one number yet,
-| and I'll hold your hand down the hill.
-| Where I let go of it, that I'll forget
-| to tell you. I hope that *you* will.
-:::
-
-"She drew the hill," said Oliver, "and the hill was right. But after that she drew two metres into the sky, with exactly the same face."
-
-"Because she can't know," said Alice.
-
-"Then how do we know which pole we may cut?"
-
-*Plick*, went the bucket. Upstairs somebody was walking to and fro in slippers. The steps stopped at the end of the room, each time at the same place, and turned round.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · A remark in the coffeehouse**
-
-On 26 July 1712 Brook Taylor wrote a letter to John Machin, and in it stood a first version of his famous theorem. He also wrote where he had the idea from: from a remark that Machin had made in Child's Coffeehouse in London. In 1715 it was printed. But forty-one years before that letter a Scot had known it already. James Gregory made his notes in St Andrews, on the back of a letter from a bookseller, dated 30 January 1671. He heard that Newton had something similar, and he waited politely for Newton to print first. The sheet still exists.
-
-*Source: J. J. O'Connor and E. F. Robertson, "Brook Taylor" and "James Gregory", MacTutor.*
-:::
-
-::: card
-**Somebody was wrong · Newton, and then all the others**
-
-In the first edition of the *Principia* Newton had made a mistake. The question was which resistance makes a heavy body fly along a given curve. Johann Bernoulli saw that the answer was wrong, and his nephew Nicolaus thought that he knew why. Newton had taken the third number of the copy for the second derivative, and it is only half of that. So he had forgotten the two, like Oliver. For most of a century this was repeated. In 1797 Lagrange read the old pages once more and showed that the two was in its place. The mistake was somewhere else.
-
-*Source: J.-L. Lagrange, Théorie des fonctions analytiques, Paris 1797, nos. 5 and 203 to 205.*
-:::
-
-::: links
-**Next tale:** 9.2, *How Wrong Can It Be?* The copyist may not sign, and somebody says the forbidden sentence "I'd have to know the right one first."
-
-**Look back:** 7.6, *How Fast the Fast Gets Faster*. There they found the stairs down which the copyist walks today.
-
-**A postcard from the station T1** (The Secret Life of Numbers): *"Dear Oliver, tell us only the last digit of your number, and we shall copy the number for you. So far each copy has been wrong at the other end. Edmund & Sons, Last Digits."*
-
-**In the Math3 Handbook:** N1, section 9.1, lemma `lem:tay-coefficients`, definitions `def:taylor-polynomial` and `def:taylor-remainder`, examples `ex:tay-polynomials` and `ex:tay-exp-sin`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "Brook Taylor", MacTutor.*

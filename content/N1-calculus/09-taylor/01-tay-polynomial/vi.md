@@ -1,272 +1,192 @@
 ---
 title: Cả đường cong từ một điểm
+form: 2
+quote: "Mẩu dưới mũ đinh chúng tôi xin chừa lại. Ăn vào tanh mùi đồng."
+by: "Lũ chuột, trong thư gửi cửa hiệu"
 ---
 
-::: riddle
-| Tôi chỉ biết một chỗ thôi,
-| cao bao nhiêu, dốc sao rồi, cong sao.
-| Bên anh tôi bước đi vào.
-| Tôi là bạn đến chỗ nào, đố anh?
+Lũ chuột bắt đầu từ những đường cong đắt tiền nhất. Bà chủ cửa hiệu là người sao chép đường cong. Bà cất các bản vẽ gốc trong căn phòng lạnh phía sau, mỗi bản treo trên một cây đinh đồng, ai cần đường nào thì bà chép cho một bản: thợ làm mũ, thợ đóng thuyền, có lần cả một ông đang xây nhà cho hươu cao cổ. Chỉ một mùa đông, chuột gặm sạch các bản vẽ, gặm tới sát chân đinh thì thôi. Dưới mỗi mũ đinh còn một mẩu giấy tròn to bằng hạt đậu. Chú mèo đen Euclid được gửi sang đây từ đầu mùa để canh chuột. Lúc này chú ngồi dưới cây đinh cuối cùng, không nhìn ai, và trông béo hẳn ra.
 
-*Chương 9. Người sao chép đường cong*
+Sáng hôm ấy giáo sư Abel cùng Alice và Oliver đến cửa hiệu, dưới nách ông cắp một chiếc loa kèn của máy hát. Hai đầu loa còn tốt, nhưng khúc giữa móp như vừa có ai ngồi lên. Bác thợ thiếc nói chưa thấy bản vẽ thì chưa cầm búa. Người sao chép tìm đúng cây đinh, gỡ mẩu giấy xuống, đặt lên bàn. Giữa mẩu giấy có một lỗ đinh, chạy qua lỗ là một nét chì ngắn hơn thân con ruồi.
+
+Trong một điểm của đường cong thì giấu được bao nhiêu phần của đường cong ấy?
+
+## Nhìn qua kính lúp
+
+Trước hết bà kể bản vẽ cũ được dựng ra sao. Chiếc loa nằm ngang, trục $x$ chạy dọc chính giữa. Đường cong cho biết bán kính của loa ở từng chỗ. Theo cả hai chiều, một đơn vị là mười xentimét. Cây đinh đóng ở $x=0$. Đầu hẹp, chỗ gắn kim, ở $x=-2$, còn miệng loa ở $x=1$.
+
+![Hình 1. Chiếc loa kèn, bức tường sau mùa đông, và nét chì trên một mẩu giấy còn sót.](figs/01-vi.svg)
+
+Rồi bà đặt kính lúp lên mẩu giấy và bắt đầu đọc. Nét chì đi qua lỗ đinh ở độ cao $1$, vậy chỗ ấy loa có bán kính mười xentimét. Nét chì đi lên với độ dốc $1$. Độ dốc này chính là đạo hàm ở Chương 7. Càng sang phải nét chì càng dốc, và mức tăng ấy cũng là $1$: cứ tăng đều như vậy thì đi hết một đơn vị, độ dốc lớn thêm $1$. Đó là đạo hàm của độ dốc, tức đạo hàm cấp hai. Bà gọi nó là **độ uốn**. Độ uốn cũng đang thay đổi, lại với mức $1$, và đó là đạo hàm cấp ba.
+
+Con số cuối này cả phòng không ai khác nhìn ra. Bà bảo chỉ cần kiên nhẫn, và ăn trưa cho tử tế. Bà đọc thêm vài số nữa, số nào cũng là $1$, rồi ghi lên một mảnh giấy:
+
+$$\text{độ cao }1,\quad\text{độ dốc }1,\quad\text{độ uốn }1,\quad\text{số thứ ba }1,\quad\text{số thứ tư }1.$$
+
+Những số này bà từng gặp. Có một đường cong mà đạo hàm lại bằng chính nó, là đường $e^x$. Tại $x=0$, độ cao và mọi đạo hàm của nó đều bằng $1$. (Chương 16 sẽ chứng minh, ở đây ta tạm tin.) Nhưng với bà, mảnh giấy ghi số là đủ rồi, tên gọi để sau cũng được.
+
+## Một vạch ngang, một vạch dốc và một chỗ nhầm
+
+Nếu chỉ dùng độ cao, bà vẽ được một vạch ngang, và chiếc loa thành một khúc ống máng. Thêm độ dốc thì được vạch dốc $1+x$, tức tiếp tuyến. Gần cây đinh, vạch này khá đúng. Nhưng tại $x=-1$ bán kính đã bằng $0$, loa tịt hẳn. Sang trái nữa thì bán kính còn nhỏ hơn không, bác thợ thiếc chẳng biết phải gõ từ phía nào.
+
+Vậy phải đưa độ uốn vào. Cần thêm một mảnh mà vẫn giữ nguyên độ cao và độ dốc ở chỗ cây đinh. Mảnh $x^2$ làm được việc này: tại $x=0$ nó bằng $0$ và nằm ngang. Oliver thấy độ uốn là $1$ nên viết ngay $1+x+1\cdot x^2$, rồi hỏi mượn giấy gói. Alice thì tìm một chỗ để thử: cách cây đinh một xentimét về bên phải.
+
+| Cách đinh 1 cm về bên phải, $x=0{,}1$ | Bán kính (cm) | Sai số |
+|---|---:|---:|
+| Chiếc loa | 11,052 | |
+| Vạch dốc $1+x$ | 11,000 | thiếu 0,052 |
+| Bản của Oliver $1+x+x^2$ | 11,100 | thừa 0,048 |
+| Với nửa bình phương, $1+x+\frac12x^2$ | 11,050 | thiếu 0,002 |
+
+![Hình 2. Hai xentimét đầu tiên bên phải cây đinh, phóng to nhiều lần. Bản của Oliver cong quá tay, vạch dốc thì không cong. Bản có nửa bình phương bám sát chiếc loa.](figs/02-vi.svg)
+
+Vạch dốc cong thiếu bao nhiêu thì bản của Oliver cong thừa gần bấy nhiêu. Lấy một nửa bình phương thì vừa, và lý do nằm ngay trong bình phương. Độ dốc của $x^2$ là $2x$, đi một đơn vị thì tăng $2$, nên $x^2$ có độ uốn $2$. Muốn độ uốn $1$ thì phải lấy một nửa.
+
+Còn số thứ ba? Độ dốc của $x^3$ là $3x^2$, độ uốn là $6x$, đạo hàm cấp ba là $6$. Với $x^4$ cũng vậy: lần lượt là $4x^3$, $12x^2$, $24x$ rồi $24$. Bây giờ ta chỉ đọc những gì còn lại ở chỗ cây đinh, nơi $x=0$:
+
+| Tại cây đinh | Độ cao | Độ dốc | Độ uốn | Số thứ ba | Số thứ tư |
+|---|---:|---:|---:|---:|---:|
+| $1$ | 1 | 0 | 0 | 0 | 0 |
+| $x$ | 0 | 1 | 0 | 0 | 0 |
+| $x^2$ | 0 | 0 | 2 | 0 | 0 |
+| $x^3$ | 0 | 0 | 0 | 6 | 0 |
+| $x^4$ | 0 | 0 | 0 | 0 | 24 |
+
+Mỗi lũy thừa lên tiếng đúng một lần, ở mọi cột khác thì im. Trước lượt của mình, đạo hàm vẫn còn thừa số $x$, mà ở chỗ cây đinh thì $x$ bằng $0$. Sau lượt của mình thì chẳng còn gì để lấy đạo hàm. Nhờ vậy không mảnh nào quấy rầy mảnh nào: ta chọn mảnh $x^3$ cho vừa số thứ ba, còn các số đứng trước vẫn giữ nguyên.
+
+::: {.verse}
+**Phỏng vấn ngài x mũ ba**
+
+| Hỏi: "Ngài cao bao nhiêu?"
+|     Lặng im. Hỏi độ dốc,
+| Độ uốn, hỏi đủ điều,
+|     Chỉ nghe ngài ngáy khọc.
+|
+| Đến số thứ ba: "Sáu!"
+|     Ngài đáp, rồi ngủ khì.
+| Mỗi lũy thừa một số,
+|     Ngoài ra chẳng nói gì.
 :::
 
-::: sofar
-**Chuyện đã qua.** Vụ án đã khép lại. Oliver nộp mười hai cu-ron, vì hai mươi bảy ki-lô-mét một giờ và vì đã nói thật, và bây giờ túi tiền rỗng không. Cổng đã mở, bột mì đã vào, và thị trấn sau cổng tên là Sắp Đến. Hôm nay là Chủ nhật. Lò của ông thợ bánh cháy không nghỉ từ trưa hôm qua, vì cả một thị trấn đang đói. Trong túi áo Oliver có một góc của bức chân dung chuyến đi hôm nọ. Bác thư ký bảo chỉ cần một góc thôi, và người sao chép thì ở ngay trên tiệm bánh.
+Số mà $x^4$ nói ra là $4\cdot3\cdot2\cdot1=24$, vì mỗi lần lấy đạo hàm lại có một thừa số rơi xuống. Tích này viết là $4!$, và lũy thừa $x^k$ nói ra số $k!$. Vì thế ta chia cho nó. Từ các số $1$, $1$, $1$, $1$, $1$ ta có bản chép
+
+$$1+x+\frac{x^2}{2}+\frac{x^3}{6}+\frac{x^4}{24}.$$
+
+Đây là một **đa thức Taylor**. Bản chép $T_n$ dùng độ cao và $n$ đạo hàm đầu tiên. Với đường cong $f$ và cây đinh ở $0$, nó là
+
+$$T_n(x)=f(0)+f'(0)\,x+\frac{f''(0)}{2!}x^2+\cdots+\frac{f^{(n)}(0)}{n!}x^n,$$
+
+trong đó $f^{(n)}$ là đạo hàm cấp $n$. Tại cây đinh, bản chép có cùng độ cao và cùng $n$ đạo hàm đầu tiên với đường cong, và trong các đa thức bậc không quá $n$ thì chỉ một mình nó có đủ cả. Nếu cây đinh ở $a$ chứ không ở $0$, ta thay $x$ bằng $x-a$, tức quãng đi tính từ cây đinh.
+
+## Chiếc loa dài dần
+
+Giờ thì vẽ được rồi. Muốn có bản tốt hơn, không phải làm lại từ đầu. Cứ giữ bản cũ và thêm một mảnh.
+
+| Bản chép | Ở đầu kim | Tại $x=-1$ | Ở miệng loa |
+|---|---:|---:|---:|
+| $T_1$ | −10,0 | 0,0 | 20,0 |
+| $T_2$ | 10,0 | 5,0 | 25,0 |
+| $T_3$ | −3,3 | 3,3 | 26,7 |
+| $T_5$ | 0,7 | 3,7 | 27,2 |
+| $T_7$ | 1,3 | 3,7 | 27,2 |
+| Chiếc loa | 1,4 | 3,7 | 27,2 |
+
+Các số trong bảng là bán kính tính bằng xentimét. Đầu kim cách đinh hai đơn vị, miệng loa chỉ cách một đơn vị, nên đầu kim phải chờ lâu hơn mới đúng.
+
+![Hình 3. Chiếc loa màu xám và bốn bản chép màu xanh. Dùng thêm số thì đoạn mà bản chép bám được chiếc loa lại dài ra.](figs/03-vi.svg)
+
+Với $T_7$, bản vẽ sai chưa tới một milimét ở mọi chỗ, mà nét bút chì cũng dày chừng ấy. Bác thợ thiếc có bản vẽ để gõ, và cả chiếc loa ấy ra đời từ tám con số đọc trên một mẩu giấy.
+
+## Thêm hai đơn hàng
+
+Oliver vẫn chưa tin. Cậu quay lưng lại, vẽ một đường cong bí mật, rồi chỉ cho bà nhìn qua kính lúp tại $x=1$. Bà đọc được $1$, $3$, $6$, $6$, sau đó toàn số $0$. Bà chia cho $1$, $1$, $2$, $6$, gọi $u$ là quãng $x-1$ tính từ cây đinh, và viết
+
+$$1+3u+3u^2+u^3=(1+u)^3=x^3.$$
+
+Đúng là đường cong của Oliver, và lần này không phải "gần đúng". Hai đường trùng nhau ở mọi chỗ, đi xa cả cây số vẫn trùng. Lý do là $x^3$ vốn là một đa thức. Lấy đa thức nào cũng vậy, thay $x=1+u$ rồi nhân ra, ta được một tổng các lũy thừa của $u$, và mỗi hệ số được một con số ở chỗ cây đinh cho biết. Cho nên một đa thức bậc không quá $n$ là bản chép $T_n$ của chính nó. Cả đường cong nằm gọn trong mẩu giấy.
+
+![Hình 4. Đường cong của Oliver màu xám, đinh đóng ở 1. Vạch dốc và cái bát đều rời khỏi đường cong. Bản có thêm số thứ ba thì trùng với nó.](figs/04-vi.svg)
+
+Đơn hàng thứ hai là chiếc cầu trượt cho công viên, các số ở chỗ cây đinh là $1$, $1$, $2$, $6$, $24$. Trông rất hiền. Chia cho $1$, $1$, $2$, $6$, $24$ thì được
+
+$$1+x+x^2+x^3+x^4.$$
+
+Nhưng chiếc cầu trượt lại là đường $\frac1{1-x}$. Càng gần bức tường ở $x=1$ nó càng dốc đứng, và ở phía sau tường nó trồi lên từ tít bên dưới.
+
+| Bản chép | Tại $x=\frac12$ | Tại $x=2$ |
+|---|---:|---:|
+| $T_1$ | 1,5 | 3 |
+| $T_2$ | 1,75 | 7 |
+| $T_3$ | 1,875 | 15 |
+| $T_4$ | 1,9375 | 31 |
+| Cầu trượt | 2 | −1 |
+
+![Hình 5. Chiếc cầu trượt màu xám. Trước bức tường, các bản chép bám theo mỗi lúc một sát. Sau bức tường, thêm số chỉ làm chúng sai thêm.](figs/05-vi.svg)
+
+Tại $x=\frac12$, thêm một số thì sai số giảm một nửa. Tại $x=2$, thêm một số thì sai số lại lớn lên. Phần sai này có tên: **phần dư** $R_n(x)$ là đường cong trừ bản chép, $f(x)-T_n(x)$. Với cầu trượt ta viết hẳn ra được, vì trong tích $(1-x)(1+x+x^2+x^3)$ mọi thứ triệt tiêu, chỉ còn $1-x^4$. Chia cho $1-x$, ta thấy
+
+$$\frac1{1-x}-T_3(x)=\frac{x^4}{1-x}.$$
+
+Khi $x$ nhỏ, lũy thừa bốn bé tí, còn tại $x=2$ nó là $16$. Vậy bản chép được làm ngay ở chỗ cây đinh, còn nó đúng tới đâu lại là một câu hỏi khác. Với đa thức, nó đúng ở mọi chỗ. Với chiếc loa, muốn đúng xa bao nhiêu cũng được, miễn là dùng đủ nhiều số. Với cầu trượt, nó không tới nổi $x=2$. Riêng điều nói về chiếc loa, ta mới chỉ thấy trong bảng. Lý do để dành cho truyện sau.
+
+Tất cả những thứ này để làm gì? Một cái máy chỉ biết cộng và nhân thì không tính nổi $e^x$. Nhưng $T_7$ thì nó tính được. Nhiều chương trình máy tính đã tính các đường cong loại này bằng đa thức, ở gần một cây đinh chọn khéo.
+
+## Con đường đã đi
+
+![Hình 6. Đường đi của truyện này. Đến cuối thì chia ba ngả.](figs/06-vi.svg)
+
+::: {.verse}
+**Bài ca của người sao chép**
+
+| Độ cao: một vạch nằm ngang.
+| Thêm vào độ dốc, vạch bàng hoàng nghiêng.
+| Uốn cong thì lại bám liền,
+| Cứ thêm một số, thêm miền giống nhau.
+|
+| Khoan treo, hãy đợi hồi lâu:
+| Chưa hay bản chép tới đâu thì lầm.
 :::
 
-Dưới tên thị trấn còn một dòng nữa, mà chỉ đứng ở trong mới đọc được.
+Tối hôm ấy chiếc máy hát lại hát. Euclid được trả về nhà cùng với cái loa, còn lũ chuột viết thư nói rằng xưa nay chúng vẫn quý chú.
 
-**SẮP ĐẾN**
-
-*Còn thiếu nhiều nhất ba căn nhà.*
-
-"Thiếu ba căn nhà là thiếu với cái gì ạ?" Oliver hỏi.
-
-"Với một thị trấn," ông thợ bánh nói. "Vào đi, trong này ấm."
-
-Ấm thật. Ấm đến nỗi nước chảy ròng ròng trên cửa kính. Trên giá là một hàng bánh mì mới ra lò, và trước mỗi ổ có một tấm thẻ. *Gần nửa ki-lô-gam. Thiếu nhiều nhất mười lăm gam.* Trên đồng hồ ghi *Gần đúng. Sai nhiều nhất hai phút.* Ngay cả con mèo của tiệm, đang ngủ trên thùng bột, cũng đeo một cái nhãn. Trên nhãn ghi *Sắp thuần*, rồi đến một con số mà ai đó đã gạch đi viết lại cho to hơn, mấy lần liền.
-
-"Luật ở đây là thế," ông thợ bánh nói. "Ai cũng được nói *sắp*, ai cũng được nói *gần*. Nhưng nói rồi thì phải nói thêm là còn bao nhiêu."
-
-"Nếu không nói thêm thì sao ạ?"
-
-"Thì là nói sai. Nói *gần* không sai. Nói *gần* mà không kèm con số thì mới là sai."
-
-Alice thích câu ấy đến nỗi quên cả ăn. Rồi cô nhớ ra một chuyện. "Chúng cháu muốn lên chỗ con suối đầu nguồn," cô nói. "Chúng cháu sắp đến chưa ạ?"
-
-Trong tiệm bánh bỗng im lặng. Một người đàn bà đặt cái giỏ xuống. Mọi người nhìn Alice, nét mặt rất thân thiện, và chờ nốt phần còn lại.
-
-"Cháu không có con số nào ạ," Alice nói.
-
-"Ở quán trọ cũng có người không có," người đàn bà nói. "Trên tường, cạnh giá treo áo. *Sắp đến*, rồi thôi, chẳng có gì nữa. Sáu tuần rồi đấy. Ông chủ quán vẫn treo cây bút chì ở bên cạnh, phòng khi Lummane quay lại viết cho hết câu."
-
-"Chúng cháu tưởng đấy là địa chỉ," Oliver nói. "Tưởng thế là bây giờ đã đến."
-
-"Đến *Sắp Đến* thì đến rồi," ông thợ bánh nói.
-
-Bao giờ mới đến nơi thì không ai nói được cho Alice. Và đúng lúc ấy có cái gì ướt và xám rơi xuống ổ bánh đầu tiên.
-
-## Giấy ướt
-
-Nó rơi, và nó kêu một tiếng nhỏ như tiếng người ta húp xúp. Ông thợ bánh ngẩng lên. Trên trần có một vết tròn, và cái vết ấy đang to ra.
-
-"Cái lò của tôi," ông nói. "Tuyết trên mái." Rồi ông kêu "*Tấm bản đồ!*" và chạy lên cầu thang, nhanh hơn người ta tưởng nhiều.
-
-Người sao chép ở dưới mái nhà. Trên các bức tường toàn là đường cong. Bà đứng trên ghế, tay đeo ống bọc tay áo, hai tay giơ cao, và cái mà bà đang giữ thì chảy qua kẽ ngón tay. Nó treo trên sợi dây ở đấy đã bốn mươi năm, vì chỗ ấy ở trên lò nên khô. Mà nó khô là vì chưa bao giờ có ai để lò cháy suốt đêm dưới một tuần tuyết.
-
-"Chào mọi người," bà nói. "Tôi là Quilsev, tôi năm mươi mốt tuổi, sai nhiều nhất nửa năm, còn cái này thì trước đây là đường lên suối."
-
-Một mảng to rời ra và nằm xuống sàn như một cái khăn ướt. Bà không nhìn nó. Bà nhìn cái góc giấy giữa ngón cái và ngón trỏ. Góc ấy còn khô, vì xưa nay nó vẫn nấp sau cái xà.
-
-"Tại cái lò của tôi," ông thợ bánh nói. Mặt ông trắng bệch, trắng hơn cả bột.
-
-"Tại bột của chúng cháu," Oliver nói.
-
-"Hôm nay là Chủ nhật," người sao chép nói, "mà trưa thứ Bảy thì chị bưu tá xuống núi. Lần đầu tiên trong năm. Từ cái lều trên kia xuống đến cổng này là hai trăm bốn mươi mét, và khắp cả quãng đường tuyết phủ phẳng như khăn trải bàn. Dưới khăn có đồi, có hố. Chị ấy không thấy. Chúng ta phải cắm cọc cho chị ấy." Bà giơ góc giấy ra trước ánh sáng. "Mỗi cái cọc phải dài cho vừa với chỗ đất sâu. Mà đất sâu bao nhiêu thì *trên này* có ghi."
-
-![Hình 1. Căn gác trên lò bánh. Tuyết trên mái tan ra, tấm bản đồ rã từng mảng, và chỉ còn một góc khô.](figs/1-attic.svg)
-
-## Trên góc giấy có gì
-
-Trên góc giấy chẳng có đường nào, cũng chẳng có ngọn đồi nào. Chỉ có một dấu chữ thập với chữ *cổng*, và bên cạnh là những con số, số nọ dưới số kia, số sau nhỏ hơn số trước, như thể có ai viết mà sắp hết giấy. *0, 1, 0, −1, 0, 1*, cứ thế xuống mãi, đến chỗ phải soi kính mới đọc được.
-
-"Một góc thật," Alice nói. "Hoá ra bác thư ký không nói đùa."
-
-"Chỉ có *thế* thôi ạ?" Oliver nói.
-
-"Thế là nhiều lắm rồi," bà Quilsev nói. "Đây là cái cổng. Từng tầng một. Ở đó cao bao nhiêu. Ở đó dốc bao nhiêu. Ở đó độ dốc thay đổi nhanh đến mức nào. Rồi cứ thế xuống tiếp cầu thang. Các cụ đo đất ngày xưa ghi cái này vào góc mỗi tấm bản đồ, để dành cho người như tôi."
-
-"Nhưng đấy mới là một *chỗ*! Biết có một chỗ thì làm sao biết cả đường cong được ạ!"
-
-"Cháu nghĩ ra một đường đi," bà Quilsev nói. "Đừng nói cho ta biết là đường nào."
-
-Oliver quay mặt vào tường để không ai nhìn thấy mặt mình, viết gì đó lên một mẩu giấy, gấp làm tư, gấp nữa, rồi ngồi lên.
-
-"Mình đứng ở đâu nào?" người sao chép hỏi.
-
-"Ở một ạ," Oliver nói.
-
-"Ở đó cao bao nhiêu?"
-
-Cậu lẩm nhẩm tính. "Một ạ."
-
-Bà lấy một tờ giấy mới và kẻ một đường qua đúng độ cao ấy, từ mép trái sang mép phải, nằm ngang thẳng băng. "Bản sao thứ nhất."
-
-"Bản này thì *dở quá*," Oliver nói, rất khoái chí.
-
-"Ở chỗ một thì nó đúng. Thế ở đó dốc bao nhiêu?"
-
-"Ba ạ," Oliver nói, vì hồi ở cối xay cậu đã học được điều ấy.
-
-Bà xoay đường kẻ cho đến khi cứ mỗi bước nó lên ba. "Bản thứ hai. Bản này dùng được lâu hơn một chút. Còn độ dốc thay đổi nhanh đến mức nào?"
-
-"Sáu ạ."
-
-"Thế cái ấy thì thay đổi nhanh đến mức nào?"
-
-"Cũng sáu ạ. Sau đó là không, rồi toàn là không."
-
-Bà gật đầu và gài cây bút lên tai. "Bây giờ đến cháu," bà nói. "Viết lại những gì cháu vừa nói đi. Bước sang bên mấy bước thì gọi là $u$. Độ cao thì có sẵn từ đầu. Độ dốc thì mỗi bước tính một lần. Độ cong thì đi với $u\cdot u$, như cái nút bấc của cháu, còn số cuối cùng thì đi với $u\cdot u\cdot u$."
-
-Oliver viết ngay, vì dễ quá: $1+3u+6u^2+6u^3$. Cậu thử sang bên một bước, tức là ở chỗ hai. Một với ba với sáu với sáu.
-
-"Mười sáu," cậu nói. Cậu nhổm lên một chút, liếc mẩu giấy, rồi lại ngồi xuống. "Phải là tám cơ."
-
-Trước khi đọc tiếp, bạn thử nhìn xem. Số 1 và số 3 đều đúng. Vậy hai số 6 kia làm sao?
-
-## Số hai rơi ra
-
-"Thừa mất tám," Oliver nói. "Vậy là không được rồi."
-
-"Khoan đã," Alice nói. "Nó là cái nút bấc." Cô hiểu ra trước khi nói được thành lời, mà những lúc ấy cô nói nhanh lắm. "Đường đi của cái nút là $t\cdot t$ chia mười. Mà mỗi giây nó nhanh thêm bao nhiêu? Một phần năm. Không phải một phần mười, một phần *năm*! Xuống cầu thang thì có một số hai rơi ra. Ở dưới thì mình thấy nó, còn ở trên thì làm gì có!"
-
-"Nói lại cho những người đang ngậm bánh trong miệng nghe với," ông thợ bánh nói.
-
-"Ở trên cháu có $u\cdot u$ thì xuống một tầng là $2u$, xuống hai tầng là $2$. Vậy nếu hai tầng dưới ghi 6 thì ở trên chỉ có *ba* thôi. Còn với $u\cdot u\cdot u$ thì rơi ra một số ba, rồi một số hai. Ở dưới đó nó to gấp sáu lần. Vậy nếu ba tầng dưới ghi 6 thì ở trên có *một*."
-
-Oliver gạch hai số sáu. $1+3u+3u^2+u^3$. Một với ba với ba với một. "Tám," cậu nói.
-
-Cậu thử ở chỗ ba. Đó là hai bước: một, sáu, mười hai, tám. "Hai mươi bảy," cậu nói, chậm hơn. Cậu thử ở chỗ không, tức là lùi một bước. Một, trừ ba, cộng ba, trừ một.
-
-"Không," bà Quilsev nói. "Ta nghĩ chỗ nào nó cũng đúng. Ta nghĩ cháu đang ngồi lên $x\cdot x\cdot x$."
-
-Cậu đứng dậy và đưa mẩu giấy cho bà. Nó còn ấm.
-
-"Có bốn con số," cậu nói. "Lấy từ một chỗ. Thế mà bà có *cả* đường cong."
-
-"Vì sau đó toàn là số không," bà Quilsev nói. "Khi ấy bản sao *chính là* đường cong. Chuyện đó không phải ngày nào cũng có." Rồi bà lại xoay góc giấy khô ra ánh sáng. Ở đó, sau con số thứ sáu là con số thứ bảy, rồi thứ tám.
-
-![Hình 2. Đường cong của Oliver màu xanh, và bốn bản sao ở chỗ 1. Bản nằm ngang, bản nghiêng, bản cong, còn bản thứ tư thì nằm đè lên đường cong.](figs/2-grow.svg)
-
-## Ba bản sao của con đường
-
-Mọi người dọn bàn. Bà Quilsev chép những con số ra một tờ giấy mới, viết thật to để ai cũng nhìn thấy.
-
-*Cao 0. Dốc 1. Cong 0. Rồi −1. Rồi 0. Rồi 1.*
-
-"Một là thế nào ạ?" Alice hỏi. "Một cái gì?"
-
-"Cứ sang bên một dây thì lên một mét. Một dây là bốn mươi mét. Các cụ ngày xưa đếm như thế."
-
-Những số không thì chẳng góp gì, thật tử tế. Độ dốc góp $x$. Số −1 nằm ở ba tầng dưới, nên phải trả lại số sáu, và nó góp $-x^3/6$. Số 1 nằm ở năm tầng dưới.
-
-"Hai nhân ba nhân bốn nhân năm," Alice nói. "Một trăm hai mươi."
-
-Vậy là đầu tiên có một đường thẳng, nó lên, lên mãi. Rồi có một đường biết mệt, đi được hơn năm mươi mét thì quay đầu xuống dốc. Rồi có đường thứ ba. Nó chạy sát bên đường thứ hai như thể hai bên nắm tay nhau, rồi nó buông tay và lại đi lên.
-
-"Một ngọn đồi," ông thợ bánh nói. Ông đã lại gần hơn. "*Có* ngọn đồi thật đấy. Bà tôi vẫn hay ngồi nghỉ ở đấy."
-
-"Ở mét thứ sáu mươi ba," bà Quilsev nói, "sai nhiều nhất một mét. Bản sao thứ ba bảo thế. Sau đó thì đường đi xuống một chỗ trũng."
-
-"Bản sao thứ ba bảo là đường đi lên trời thì có ạ," Oliver nói. Cậu chỉ vào mép phải tờ giấy. "Ở đây, chỗ một trăm sáu mươi mét, nó cao *hai mét*, mà càng ngày càng dốc. Còn bản thứ hai thì ở đó nằm dưới đất sáu mét. Còn bản thứ nhất thì ở trên cao bốn mét, và nó còn chẳng biết là có ngọn đồi!"
-
-Mọi người cúi xuống tờ giấy. Ở cổng, ba đường chỉ là một, khít đến nỗi không luồn nổi một sợi tóc vào giữa. Ở mép phải thì mỗi đường nói một kiểu.
-
-"Cuối cùng thì đường nào cũng sai," Alice nói.
-
-"Lúc đầu thì đường nào cũng đúng," bà Quilsev nói. "Bản sao nào cũng khởi đầu rất thật thà. Cứ cho nó thêm một tầng thì nó theo con đường được lâu thêm một chút. Rồi nó đi lạc, mà lúc đi lạc thì nó chẳng nói một lời."
-
-![Hình 3. Con đường từ cổng đi lên, theo ba bản sao. Bản có một số hạng, bản có hai, bản có ba. Đoạn màu xám là đoạn mà cả ba còn đồng ý với nhau.](figs/3-copies.svg)
-
-::: {.play #grow-a-copy}
-![](figs/play-still.svg)
-
-**Bạn có dựng được một bản sao không?** Góc giấy cho bạn biết độ cao, độ dốc, độ cong và thêm một tầng nữa. Bạn chọn những số đứng trước $1$, $u$, $u^2$ và $u^3$. Rồi bạn đặt bản sao lên đường cong và xem nó đi cùng được bao xa. Lượt cuối là con đường từ cổng lên. Chơi trên giấy thì bạn lấy $u^2$ và viết ra ba con số trên góc giấy của nó ở $u=0$. Rồi làm ngược lại.
-:::
+Nhưng người sao chép đã bán bản vẽ kèm lời ghi "sai chưa tới một milimét", và bà biết điều đó chỉ vì chiếc loa cũ nằm ngay bên cạnh. Phần lớn khách của bà không có chiếc loa cũ nào cả. Khi không ai nhìn thấy đường cong thật thì làm sao biết bản chép có thể sai tới đâu?
 
 ## Bí mật toán học
 
-> **Đa thức Taylor.** Giả sử $f$ có $n$ đạo hàm tại $a$. Đa thức Taylor cấp $n$ của $f$ tại $a$ là
-> $$T_n(x)=f(a)+f'(a)(x-a)+\frac{f''(a)}{2!}(x-a)^2+\dots+\frac{f^{(n)}(a)}{n!}(x-a)^n.$$
-> Tại $a$ nó cao bằng $f$ và có cùng các đạo hàm với $f$ cho đến đạo hàm thứ $n$. Trong các đa thức bậc không quá $n$, chỉ có nó làm được như vậy.
+> **Đa thức Taylor:** cho $f$ có $n$ đạo hàm tại $a$. Khi đó $T_n(x)=\sum_{k=0}^{n}\dfrac{f^{(k)}(a)}{k!}(x-a)^k$. Ở đây $f^{(0)}$ là $f$, và $0!=1$.
+>
+> **Đặc điểm:** $T_n$ là đa thức duy nhất bậc không quá $n$ thỏa mãn $T_n^{(k)}(a)=f^{(k)}(a)$ với $k=0,1,\ldots,n$.
+>
+> **Thêm một bước:** $T_{n+1}(x)=T_n(x)+\dfrac{f^{(n+1)}(a)}{(n+1)!}(x-a)^{n+1}$, nếu đạo hàm này tồn tại.
+>
+> **Đa thức:** nếu $f$ là đa thức bậc không quá $n$ thì $T_n=f$.
+>
+> **Phần dư:** $R_n(x)=f(x)-T_n(x)$.
 
-Con số ở dưới mỗi số hạng là con số của Alice. Khi lấy đạo hàm của $u^k$ hết tầng này đến tầng khác thì $k$, rồi $k-1$, cứ thế rơi ra, và cuối cùng còn lại $k!$. Phải chia trước cho nó. Phần mà bản sao bỏ sót, $R_n(x)=f(x)-T_n(x)$, gọi là *phần dư*, và truyện sau là truyện của nó.
+Dấu $\sum$ bảo ta cộng các mảnh ứng với $k=0,1,2$ và tiếp tục cho tới $n$. Phải nói "không quá $n$" vì bậc có thể nhỏ hơn. Với đường sóng $\sin x$, các số tại $0$ là $0,1,0,-1,0,1,0,-1$, cứ cách một mảnh lại thiếu một mảnh, nên $T_4$ trùng với $T_3=x-\frac{x^3}6$. Bậc của nó là $3$.
 
-Nếu bản thân $f$ là một đa thức bậc không quá $n$ thì bản sao chính là $f$. Đó là mẩu giấy của Oliver:
+## Sổ tay của Alice
 
-$$x^3=1+3(x-1)+3(x-1)^2+(x-1)^3.$$
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Các số ở chỗ cây đinh | Mẩu giấy bằng hạt đậu dưới kính lúp | Tả đường cong ở gần một chỗ bằng vài con số |
+| $x^k$ nói ra số $k!$ | Ngài x mũ ba chỉ thức dậy một lần | Biết phải chia cho bao nhiêu |
+| $T_n$ | Chiếc loa dài dần theo từng mảnh | Thay một đường cong khó bằng một đa thức |
+| $T_n=f$ với đa thức | Đường cong bí mật của Oliver | Viết lại một đa thức quanh một cây đinh khác |
+| $R_n$ | Cầu trượt và bức tường | Nhớ rằng bản chép có thể sai |
 
-Thêm ba bản sao tại $a=0$, để bạn treo lên tường phòng mình:
+## Thử nghĩ xem
 
-$$\begin{aligned}
-\frac1{1-x}&:\quad 1+x+x^2+x^3+\dots+x^n\\
-\sqrt{1+x}&:\quad 1+\frac x2-\frac{x^2}8+\frac{x^3}{16}\\
-\sin x&:\quad x-\frac{x^3}{3!}+\frac{x^5}{5!}-\dots
-\end{aligned}$$
+1. Một đường cong có tại cây đinh $0$ độ cao $5$, độ dốc $0$ và độ uốn $4$. $T_2$ là gì, và ở gần đinh đường cong trông ra sao?
+2. Oliver lại lấy đường $x^3$, nhưng lần này đóng đinh ở $0$. Người sao chép đọc được những số nào, và $T_1$, $T_2$, $T_3$ là gì?
+3. Bản chép $T_5$ tốt hơn $T_2$. Vì sao nó vẫn giữ nguyên độ cao, độ dốc và độ uốn của $T_2$ ở chỗ cây đinh?
 
-Bản cuối cùng là con đường từ cổng lên. Ai quen với hàm sin thì chẳng lạ gì ngọn đồi kia.
-
-## Câu đố
-
-1. Tại $0$, một đường cong có độ cao 2, độ dốc −1, độ cong 4, và các tầng dưới toàn là số không. Ở $x=3$ nó cao bao nhiêu?
-2. Hãy viết $x^2$ theo các bước đi từ chỗ $5$, tức là với $u=x-5$.
-3. Góc giấy của một đường cong tại $0$ ghi $1, 1, 2, 6, 24$. Trong bản sao là những số nào? Đó có thể là đường cong nào?
-
-::: answers
-**1.** Bản sao là $2-x+2x^2$, và nó chính là đường cong. Ở $3$ nó cho $2-3+18=17$. **2.** Cao 25, dốc 10, cong 2, vậy là $25+10u+u^2$. Với $u=1$ thì được $36$. **3.** Mỗi số phải chia cho $0!,1!,2!,3!,4!$, và lần nào cũng ra 1. Vậy bản sao là $1+x+x^2+x^3+x^4$, và đường cong có thể là $\frac1{1-x}$.
+::: {.answers}
+**Lời giải.** 1. $T_2=5+0\cdot x+\frac42x^2=5+2x^2$. Ở gần đinh, đường cong là một cái bát nhỏ, đáy bát ở độ cao $5$. 2. Bà đọc được $0$, $0$, $0$, $6$. Vậy $T_1=0$ và $T_2=0$: một vạch nằm sát đất. Còn $T_3=\frac66x^3=x^3$ là cả đường cong. 3. $T_5$ là $T_2$ thêm ba mảnh chứa $x^3$, $x^4$ và $x^5$. Tại cây đinh, ba mảnh này có độ cao $0$, độ dốc $0$ và độ uốn $0$, vì sau hai lần lấy đạo hàm vẫn còn thừa số $x$.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Một người đo đất ngoài đời không biết được độ cong của độ cong ở cổng. Đo độ cao thì được, đo độ dốc thì vất vả mới được, còn xuống dưới nữa thì cái thước run quá. Ở xứ này các cụ làm được vì các cụ có sẵn đường cong trước mặt.
+**Một câu nói trong quán cà phê.** Brook Taylor công bố kết quả của mình năm 1715, trong cuốn sách về các số gia. Nhưng trước đó ông đã nhắc tới nó trong thư gửi John Machin đề ngày 26 tháng 7 năm 1712. Trong thư ông kể ý tưởng này đến từ một nhận xét của Machin ở quán cà phê Child. James Gregory, Newton, Leibniz, Johann Bernoulli và de Moivre mỗi người cũng tự tìm ra một dạng của nó. Suốt hơn năm mươi năm ít ai thấy hết giá trị của kết quả này, cho tới khi Lagrange viết năm 1772 rằng đó là nguyên lý cơ bản của phép tính vi phân. Tên gọi "chuỗi Taylor" xuất hiện lần đầu ở Lhuilier năm 1786, khi Taylor đã mất hơn nửa thế kỷ.
 
-Người đưa thư đi trên tuyết từ núi xuống thị trấn thì gặp hố cũng sẽ đi vòng. Chị này thì không. Chị là bưu tá mà.
-
-## Trên bến tàu
-
-Trời đã tối. Trên cầu thang của tiệm bánh thơm mùi bánh mì, mỗi ổ gần nửa ki-lô-gam. Ông thợ bánh đã đặt mấy cái xô dưới mái nhà, và chúng kêu *tách*.
-
-"Bao giờ thì mình đến nơi ạ?" Alice hỏi.
-
-Giáo sư nhìn con mèo, còn con mèo thì nhìn mấy cái xô.
-
-::: verse
-| Cho tôi độ cao, tôi kẻ một đường ngang.
-| Cho tôi độ dốc, tôi xin nghiêng theo dốc.
-| Cho tôi độ cong, tôi đi thêm một chặng
-| bên con đường mà mắt chẳng nhìn ra.
-|
-| Cho thêm một con số, rồi thêm một con số,
-| tôi nắm tay bạn đi xuống chân đồi.
-| Buông tay ở đâu, tôi sẽ quên không nói.
-| Mong bạn đừng quên hỏi lại tôi.
-:::
-
-"Bà ấy vẽ ra ngọn đồi," Oliver nói, "và ngọn đồi đúng thật. Nhưng rồi bà ấy vẽ lên trời hai mét, mà nét mặt vẫn y nguyên."
-
-"Vì bà ấy có biết được đâu," Alice nói.
-
-"Thế thì làm sao mình biết cọc nào cắt được?"
-
-*Tách*, cái xô kêu. Trên gác có người đi dép lê, đi đi lại lại. Tiếng bước chân dừng ở cuối phòng, lần nào cũng đúng một chỗ, rồi quay lại.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện xảy ra thế nào? · Một câu nói trong quán cà phê**
-
-Ngày 26 tháng 7 năm 1712, Brook Taylor viết thư cho John Machin, và trong thư có bản đầu tiên của định lý nổi tiếng mang tên ông. Ông còn kể ý ấy từ đâu mà có: từ một câu Machin nói ở quán cà phê Child tại London. Năm 1715 định lý được in ra. Nhưng bốn mươi mốt năm trước lá thư ấy đã có một người Scotland biết nó rồi. James Gregory ghi chép ở St Andrews, trên mặt sau lá thư của một người bán sách đề ngày 30 tháng 1 năm 1671. Ông nghe nói Newton cũng có thứ tương tự, nên ông lịch sự chờ Newton in trước. Tờ giấy ấy nay vẫn còn.
-
-*Nguồn: J. J. O'Connor và E. F. Robertson, "Brook Taylor" và "James Gregory", MacTutor.*
-:::
-
-::: card
-**Có người đã nhầm · Newton, rồi đến tất cả những người khác**
-
-Trong lần in đầu của cuốn *Principia*, Newton có một chỗ sai. Câu hỏi là sức cản phải thế nào thì một vật nặng bay theo một đường cong cho trước. Johann Bernoulli thấy đáp số sai, và người cháu Nicolaus tưởng mình biết vì sao. Newton đã lấy con số thứ ba của bản sao làm đạo hàm cấp hai, mà nó chỉ bằng một nửa. Vậy là ông quên số hai, giống như Oliver. Gần cả một thế kỷ người ta nhắc lại điều ấy. Năm 1797 Lagrange đọc lại những trang cũ và chỉ ra rằng số hai vẫn nằm đúng chỗ. Chỗ sai ở nơi khác.
-
-*Nguồn: J.-L. Lagrange, Théorie des fonctions analytiques, Paris 1797, các mục 5 và 203 đến 205.*
-:::
-
-::: links
-**Truyện sau:** 9.2, *Có thể sai tới đâu?* Người sao chép không được ký, và có người nói ra câu bị cấm: "Phải biết cái đúng trước đã chứ."
-
-**Quay lại:** 7.6, *Nhanh lên nhanh đến mức nào*. Ở đó mọi người đã tìm ra cái cầu thang mà hôm nay người sao chép đi xuống.
-
-**Bưu thiếp từ ga T1** (Đời sống bí mật của những con số): *"Oliver thân mến, bạn chỉ cần cho chúng tôi biết chữ số cuối cùng của con số, chúng tôi sẽ sao cả con số cho bạn. Đến nay bản nào cũng sai ở đầu bên kia. Edmund & Sons, Ban Chữ Số Cuối."*
-
-**Trong Math3 Handbook:** N1, mục 9.1, bổ đề `lem:tay-coefficients`, định nghĩa `def:taylor-polynomial` và `def:taylor-remainder`, ví dụ `ex:tay-polynomials` và `ex:tay-exp-sin`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Brook Taylor", MacTutor.*
