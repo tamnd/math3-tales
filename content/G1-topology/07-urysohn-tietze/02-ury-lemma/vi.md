@@ -97,19 +97,19 @@ Luật về nét viền mới là thứ gánh việc nặng. Thử tưởng tư�
 
 ## Một thế giới không có màu xám ở giữa
 
-Thế thì có phải lúc nào cũng còn chỗ không? Giáo sư Abel lấy trong túi ra ba ngôi nhà nhỏ, nhà An, nhà Bình và nhà Chi, rồi viết ra tất cả các tập mở của con phố. Một không gian chỉ cần một danh sách như thế là đủ.
+Thế thì có phải lúc nào cũng còn chỗ không? Giáo sư Abel lấy trong túi ra ba ngôi nhà nhỏ, nhà Ann, nhà Ben và nhà Cora, rồi viết ra tất cả các tập mở của con phố. Một không gian chỉ cần một danh sách như thế là đủ.
 
-| Tập mở | An | Bình | Chi |
+| Tập mở | Ann | Ben | Cora |
 |---|---|---|---|
 | không nhà nào | không | không | không |
-| {Bình} | không | có | không |
-| {An, Bình} | có | có | không |
-| {Bình, Chi} | không | có | có |
+| {Ben} | không | có | không |
+| {Ann, Ben} | có | có | không |
+| {Ben, Cora} | không | có | có |
 | cả ba nhà | có | có | có |
 
-Một tập là đóng nếu phần nằm ngoài tập ấy là mở. Tập {An} đóng, vì {Bình, Chi} có trong danh sách, và {Chi} cũng đóng vì lẽ tương tự. Hai tập ấy không có điểm chung. Bây giờ thử tô nhà An màu đen, nhà Chi màu trắng. Tập mở nào chứa An cũng chứa Bình, nên trong khoảng nào quanh An cũng có Bình. Sắc độ của Bình chỉ được khác sắc độ của An ít hơn mọi đòi hỏi, tức là không được khác chút nào. Cũng vì lẽ ấy, Bình có cùng sắc độ với Chi. Trên con phố này, bức tranh nào không có chỗ gợn thì chỉ có một màu.
+Một tập là đóng nếu phần nằm ngoài tập ấy là mở. Tập {Ann} đóng, vì {Ben, Cora} có trong danh sách, và {Cora} cũng đóng vì lẽ tương tự. Hai tập ấy không có điểm chung. Bây giờ thử tô nhà Ann màu đen, nhà Cora màu trắng. Tập mở nào chứa Ann cũng chứa Ben, nên trong khoảng nào quanh Ann cũng có Ben. Sắc độ của Ben chỉ được khác sắc độ của Ann ít hơn mọi đòi hỏi, tức là không được khác chút nào. Cũng vì lẽ ấy, Ben có cùng sắc độ với Cora. Trên con phố này, bức tranh nào không có chỗ gợn thì chỉ có một màu.
 
-![Hình 8. Các tập mở khác rỗng của con phố. Tập nào cũng chứa Bình.](figs/08-vi.svg)
+![Hình 8. Các tập mở khác rỗng của con phố. Tập nào cũng chứa Ben.](figs/08-vi.svg)
 
 Vậy không thể bỏ lời hứa của không gian chuẩn tắc, mà đòi như vậy cũng không phải là đòi quá. Nếu có một bức tranh không gợn, bằng $0$ trên $A$ và bằng $1$ trên $B$, thì những chỗ có sắc độ nhỏ hơn $\frac12$ và những chỗ có sắc độ lớn hơn $\frac12$ là hai tập mở không có điểm chung, một tập bao quanh $A$, một tập bao quanh $B$. Đường viền cho ra bức tranh, và bức tranh trả lại đường viền.
 
@@ -152,7 +152,7 @@ Cách đọc các ký hiệu. $f:X\to[0,1]$ nói rằng $f$ gán cho mỗi đi�
 | Chia đôi rồi lại chia đôi | Một đường tạo ra hai khe | Mỗi số $\frac k{2^n}$ có một đường viền |
 | $\overline{U_r}\subseteq U_s$ khi $r<s$ | Không hai đường viền nào chung một đoạn nét | Sắc độ không nhảy |
 | $f(x)=\inf\{r:x\in U_r\}$ | Con bọ rùa không có tờ phim riêng | Mỗi chỗ có một sắc độ |
-| Ba ngôi nhà | Bình có mặt trong mọi tập mở khác rỗng | Không chuẩn tắc thì có khi chỉ còn một màu |
+| Ba ngôi nhà | Ben có mặt trong mọi tập mở khác rỗng | Không chuẩn tắc thì có khi chỉ còn một màu |
 
 ## Thử nghĩ xem
 

@@ -13,11 +13,11 @@ TEXT = {
                        'Three outlines that share a piece of edge, and a graph with a leap', 'Three houses with four loops, and the house of Ben is in each loop', 'Six steps of the tale']),
     'vi': dict(black='đen', white='trắng', solid=['viền liền: tập đóng,', 'viền thuộc về tập'], dash=['viền đứt: tập mở,', 'viền không thuộc về tập'], out='tập mở, bao quanh phần ngoài W', rounds=['trước lượt 1: một khe', 'sau lượt 1', 'sau lượt 2', 'sau lượt 3'],
                paints=['lượt 1: 2 màu', 'lượt 2: 4 màu', 'lượt 3: 8 màu', 'lượt 5: 32 màu'], round='lượt {}', yes='có', no='không', lady='con bọ rùa', room='khoảng trống',
-               shared='ba đường viền nhập làm một ở chỗ mũi tên', shade='sắc độ', leap='nhảy', along='dọc theo mũi tên', houses=('An', 'Bình', 'Chi'), everyone='cả ba nhà',
+               shared='ba đường viền nhập làm một ở chỗ mũi tên', shade='sắc độ', leap='nhảy', along='dọc theo mũi tên', houses=('Ann', 'Ben', 'Cora'), everyone='cả ba nhà',
                road_=[('Một đường viền', 'chỉ có trong và ngoài'), ('Chuẩn tắc', 'lời hứa còn chỗ'), ('Chia đôi các khe', '1/2, rồi 1/4 và 3/4'), ('Sắc độ', 'bọ rùa có 1/3'), ('Không gợn', 'bao đóng nằm bên trong'), ('Ba ngôi nhà', 'hết chỗ, một màu')],
                titles=['Đảo đen giữa biển, đất trắng bao quanh, và một đường viền nét đứt mang số một phần hai', 'Một tập đóng nằm trong một tập mở, có đường viền mới ở giữa', 'Bốn bản đồ có một, hai, bốn và tám đường viền',
                        'Bốn bản đồ có hai, bốn, tám và ba mươi hai màu xám', 'Sáu đoạn quanh số một phần ba, đoạn sau dài bằng nửa đoạn trước', 'Con bọ rùa trong một vòng tròn nhỏ giữa hai đường viền 1/4 và 3/8',
-                       'Ba đường viền dùng chung một đoạn nét, và đồ thị có bước nhảy', 'Ba ngôi nhà với bốn vòng, vòng nào cũng có nhà Bình', 'Sáu bước của câu chuyện']),
+                       'Ba đường viền dùng chung một đoạn nét, và đồ thị có bước nhảy', 'Ba ngôi nhà với bốn vòng, vòng nào cũng có nhà Ben', 'Sáu bước của câu chuyện']),
 }
 WET, PAPER = '#dfe9f2', '#fff'
 

@@ -78,7 +78,7 @@ Nhờ đâu mà một bức tranh giúp được ta? Nhờ bức tranh đen ở 
 
 Ta đòi điều này cho cả một thế giới. Xét một thế giới mà mỗi điểm riêng lẻ là một tập đóng, và với mỗi tập đóng $F$, mỗi điểm $x$ ở ngoài $F$, đều có một bức tranh có sắc độ $0$ tại $x$ và sắc độ $1$ trên cả $F$. Thế giới như vậy gọi là **hoàn toàn chính quy**. Bên nào đen bên nào trắng không quan trọng, vì họa sĩ đổi đen với trắng lúc nào cũng được.
 
-Có những thế giới quá ít tranh. Trên con phố của An, Bình và Chi, tập mở nào có nhà ở trong thì cũng có nhà Bình, nên bức tranh nào cũng chỉ có một màu xám. Cả ba nhà nhận cùng một địa chỉ. Người đưa thư ở nhà cho khỏe.
+Có những thế giới quá ít tranh. Trên con phố của Ann, Ben và Cora, tập mở nào có nhà ở trong thì cũng có nhà Ben, nên bức tranh nào cũng chỉ có một màu xám. Cả ba nhà nhận cùng một địa chỉ. Người đưa thư ở nhà cho khỏe.
 
 Nhưng thế giới **chuẩn tắc** nào, tức là nơi hai tập đóng không có điểm chung luôn nằm trong hai tập mở không có điểm chung, thì cũng có đủ tranh. Một điểm riêng lẻ là một tập đóng, và bổ đề Urysohn cho một bức tranh giữa hai tập đóng. Theo chiều ngược lại, từ một bức tranh ta có các tập mở. Mọi chỗ đậm hơn $\frac13$ làm thành một tập mở quanh $x$, mọi chỗ nhạt hơn $\frac23$ làm thành một tập mở quanh $F$, và không chỗ nào nằm trong cả hai.
 

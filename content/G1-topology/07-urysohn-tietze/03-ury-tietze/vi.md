@@ -19,7 +19,7 @@ Với bức tranh này, giáo sư Abel đếm từ giữa ra. Màu xám vừa ma
 
 Oliver chỉ cần liếc qua. Ở mép trái của mảng trắng, sắc độ là $0{,}1$, ở mép phải là $0{,}4$. Kẻ một đường thẳng nối hai số ấy, tới chỗ $5$ thì được $0{,}25$. Chẳng gợn chỗ nào!
 
-Cậu nói đúng. Trên một dải giấy, thế là xong việc. Nhưng bức tranh không phải là dải giấy. Mép của mảng trắng chạy vòng quanh, và chỗ nào trên mép cũng muốn có đường thẳng nối sang mọi chỗ khác. Ngoài bức tranh còn có những thế giới chỉ là một danh sách tập mở, như con phố của An, Bình và Chi. Ở đó không ai nói được đường thẳng là gì.
+Cậu nói đúng. Trên một dải giấy, thế là xong việc. Nhưng bức tranh không phải là dải giấy. Mép của mảng trắng chạy vòng quanh, và chỗ nào trên mép cũng muốn có đường thẳng nối sang mọi chỗ khác. Ngoài bức tranh còn có những thế giới chỉ là một danh sách tập mở, như con phố của Ann, Ben và Cora. Ở đó không ai nói được đường thẳng là gì.
 
 Thứ mà một thế giới như thế có thể có là lời hứa trong câu chuyện về những đường viền. Một không gian là **chuẩn tắc** nếu mỗi điểm là một tập đóng, và nếu hai tập đóng bất kỳ không có điểm chung luôn nằm trong hai tập mở không có điểm chung. Khi ấy **bổ đề Urysohn** cho, với mỗi cặp tập đóng như vậy, một bức tranh liên tục mang một màu trên tập thứ nhất, một màu khác trên tập thứ hai, ở giữa là đủ các màu trung gian. Hai tập, hai màu. Mà riêng thung lũng đã có hàng trăm màu.
 
