@@ -3,9 +3,9 @@ from fractions import Fraction as F
 from math import acos, degrees, isclose, sqrt
 
 A1, A2, U2 = (2, 1), (1, 3), (-1, 2)            # two bars in the plane, and the second one when it is straight
-ONE, TWO, THREE, FOUR = (1, 1, 0), (1, 0, 1), (0, 1, 1), (2, 1, 1)
+ONE, TWO, THREE, FOUR = (1, 1, 0), (0, 1, 1), (1, 0, 1), (1, 2, 1)
 H = F(1, 2)
-NEW2, NEW3, BAD3 = (H, -H, 1), (F(-2, 3), F(2, 3), F(2, 3)), (-1, H, H)
+NEW2, NEW3, BAD3 = (-H, H, 1), (F(2, 3), F(-2, 3), F(2, 3)), (H, -1, H)
 
 
 def dot(u, v):
@@ -38,13 +38,15 @@ if __name__ == '__main__':
     assert dot(THREE, NEW2) == H and share(THREE, NEW2) == F(1, 3) and less(less(THREE, H, ONE), F(1, 3), NEW2) == NEW3
     assert dot(NEW3, ONE) == dot(NEW3, NEW2) == dot(ONE, NEW2) == 0
     assert dot(BAD3, NEW2) == -F(1, 4)
-    # the beams of the shed, and the sparrow once more
-    beam, sparrow = less(THREE, H, ONE), (2, 2, 3)
+    # the roof of the shed, and the sparrow once more
+    beam, sparrow = NEW2, (2, 2, 3)
     assert beam == (-H, H, 1) and (share(sparrow, ONE), share(sparrow, beam)) == (2, 2)
-    assert tuple(2 * a + 2 * b for a, b in zip(ONE, beam, strict=True)) == (1, 3, 2)
+    assert tuple(2 * a + 2 * b for a, b in zip(ONE, beam, strict=True)) == (1, 3, 2) == tuple(a + 2 * b for a, b in zip(ONE, TWO, strict=True))
     # the fourth bar vanishes
     assert FOUR == tuple(a + b for a, b in zip(ONE, TWO, strict=True))
     assert (share(FOUR, ONE), share(FOUR, NEW2)) == (F(3, 2), 1) and less(less(FOUR, F(3, 2), ONE), 1, NEW2) == (0, 0, 0)
+    # a bar nearly on the first one: an error of 0.01 turns the rest by 45 degrees
+    assert less((1, F(1, 100)), 1, (1, 0)) == (0, F(1, 100)) and round(angle((.01, .01), (0, .01))) == 45
     # A = QR for the pair, and a system solved with it
     r5 = sqrt(5)
     q, r = ((2 / r5, -1 / r5), (1 / r5, 2 / r5)), ((r5, r5), (0, r5))

@@ -10,28 +10,28 @@ TEXT = {
     'en': dict(
         bar='bar', shadow='shadow (2, 1)', rest='rest (−1, 2)', place='(3, 4)', old='1a₁ + 1a₂', new='2a₁ + 1u₂', oldname='old bars', newname='new bars',
         first='(2, 1) stays', second='(1, 3) stays', keep1='(2, 1)', get1='(−1, 2)', keep2='(1, 3)', get2='(1.5, −0.5)',
-        wrong='pays the old bar 2', right='pays the new bar 2', before='before', one='bar 1', four='bar 4', a='1.5 of bar 1', b='1 of new bar 2', empty='nothing left',
-        a_='old bars', q_='new bars, length 1', r_='receipts', never='no bar pays a later one',
-        road=[('First bar', 'stays'), ('Next bar', 'gives its shadows'), ('Nothing left?', 'it was a mixture'), ('Cut to length 1', 'orthonormal'), ('Receipts', 'A = QR'), ('Solve', 'from the bottom')],
+        wrong='shadow on old bar 2 off', right='shadow on new bar 2 off', before='before', one='bar 1', four='bar 4', a='1.5 times bar 1', b='1 time new bar 2', empty='nothing left',
+        a_='old bars', q_='new bars, length 1', r_='receipts', never='nothing of a later bar',
+        road=[('First bar', 'stays'), ('Next bar', 'take off its shadows'), ('Nothing left?', 'it was a mixture'), ('Cut to length 1', 'orthonormal'), ('Receipts', 'A = QR'), ('Solve', 'from the bottom')],
         titles=['Three bars go out from one corner and lean on each other. William stands beside them',
                 'The bar (1, 3) is the shadow (2, 1) on the first bar and the rest (−1, 2) at a right angle to it',
                 'The place (3, 4) is reached by one old bar and the other, and also by two first bars and one new bar',
                 'Two frames for one plane. In the first (2, 1) stays, in the second (1, 3) stays, and each has a right angle',
-                'The third bar after paying the old second bar stands at 107 degrees to the first and the hat falls. After paying the new one it stands at 90 degrees',
+                'The third bar without its shadow on the old second bar stands at 107 degrees to the first and the hat falls. Without its shadow on the new one it stands at 90 degrees',
                 'The fourth bar is one and a half first bars and one new second bar, so nothing is left of it',
                 'The matrix of old bars is the matrix of new bars times a triangle of receipts with a zero below the diagonal',
                 'Six steps: first bar, next bar, nothing left, cut to length 1, receipts, solve']),
     'vi': dict(
         bar='thanh', shadow='hình chiếu (2; 1)', rest='còn lại (−1; 2)', place='(3; 4)', old='1a₁ + 1a₂', new='2a₁ + 1u₂', oldname='thanh cũ', newname='thanh mới',
         first='giữ (2; 1)', second='giữ (1; 3)', keep1='(2; 1)', get1='(−1; 2)', keep2='(1; 3)', get2='(1,5; −0,5)',
-        wrong='bớt theo thanh 2 cũ', right='bớt theo thanh 2 mới', before='lúc đầu', one='thanh 1', four='thanh 4', a='1,5 thanh 1', b='1 thanh 2 mới', empty='không còn gì',
-        a_='thanh cũ', q_='thanh mới, dài 1', r_='biên lai', never='không bớt theo thanh đến sau',
+        wrong='bớt hình chiếu lên thanh 2 cũ', right='bớt hình chiếu lên thanh 2 mới', before='lúc đầu', one='thanh 1', four='thanh 4', a='1,5 lần thanh thứ nhất', b='1 lần thanh thứ hai mới', empty='không còn gì',
+        a_='thanh cũ', q_='thanh mới, dài 1', r_='biên lai', never='không có gì của thanh đến sau',
         road=[('Thanh thứ nhất', 'để nguyên'), ('Thanh tiếp theo', 'bớt các hình chiếu'), ('Không còn gì?', 'thanh ấy phụ thuộc'), ('Cắt cho dài 1', 'trực chuẩn'), ('Biên lai', 'A = QR'), ('Giải hệ', 'từ dưới lên')],
         titles=['Ba thanh gỗ đi ra từ một góc và ngả vào nhau. Bác William đứng bên cạnh',
                 'Thanh (1; 3) gồm hình chiếu (2; 1) lên thanh thứ nhất và phần còn lại (−1; 2) vuông góc với thanh ấy',
-                'Tới chỗ (3; 4) bằng hai thanh cũ, mỗi thanh một lần, hoặc bằng hai lần thanh thứ nhất và một thanh mới',
+                'Tới điểm (3; 4) bằng hai thanh cũ, mỗi thanh một lần, hoặc bằng hai lần thanh thứ nhất và một thanh mới',
                 'Hai bộ khung cho một mặt phẳng. Khung đầu giữ (2; 1), khung sau giữ (1; 3), khung nào cũng có góc vuông',
-                'Thanh thứ ba bớt theo thanh thứ hai cũ thì hợp với thanh thứ nhất góc 107 độ và cái mũ rơi. Bớt theo thanh mới thì được 90 độ',
+                'Thanh thứ ba bớt hình chiếu lên thanh thứ hai cũ thì hợp với thanh thứ nhất góc 107 độ và cái mũ rơi. Bớt hình chiếu lên thanh mới thì được 90 độ',
                 'Thanh thứ tư gồm một thanh rưỡi thứ nhất và một thanh thứ hai mới, nên bớt xong không còn gì',
                 'Ma trận các thanh cũ bằng ma trận các thanh mới nhân với tam giác biên lai, dưới đường chéo chính là số 0',
                 'Sáu bước: thanh thứ nhất, thanh tiếp theo, không còn gì, cắt cho dài 1, biên lai, giải hệ']),
@@ -57,19 +57,30 @@ def hat(s, x, y, turn=0):
 
 
 def three(t, num):
-    s = Sheet(700, 370)
+    s = Sheet(700, 392)
+    side, lift = radians(15), radians(14)
 
-    def at(v):
-        return 90 + 200 * (.95 * v[0] + .75 * v[1]), 305 - 200 * (-.12 * v[0] + .3 * v[1] + .95 * v[2])
+    def at(v):  # a true view of space: seen 15 degrees to the side of the x axis, and 14 degrees from above
+        near, up = cos(side) * v[0] + sin(side) * v[1], v[2]
+        return 170 + 215 * (cos(side) * v[1] - sin(side) * v[0]), 262 - 215 * (cos(lift) * up - sin(lift) * near)
     o = at((0, 0, 0))
-    s.poly([(20, 322), (560, 322), (620, 344), (80, 344)], fill=SAND, stroke=GREY, width=1.2)
-    for v, name, d in ((THREE, 3, (-20, -14)), (TWO, 2, (24, -10)), (ONE, 1, (46, 16))):
+    s.poly([(20, 344), (610, 344), (680, 372), (90, 372)], fill=SAND, stroke=GREY, width=1.2)
+    for (u, v), r, d, colour in (((ONE, TWO), .62, (32, 6), BLUE), ((TWO, THREE), .62, (10, -18), GREEN), ((ONE, THREE), .3, (-2, 0), RED)):
+        w = tuple((b - a / 2) / sqrt(1.5) for a, b in zip(u, v, strict=True))  # square to u, in the plane of u and v
+        ring = [at(tuple(r * (cos(radians(q)) * a / sqrt(2) + sin(radians(q)) * b) for a, b in zip(u, w, strict=True))) for q in range(0, 61, 3)]
+        s.poly(ring, stroke=colour, width=2.2, closed=False)
+        if r > .5:
+            s.text(ring[10][0] + d[0], ring[10][1] + d[1], '60°', colour, size=16, bold=True)
+        else:
+            s.text(o[0] - 46, o[1] - 26, '60°', colour, size=16, bold=True)
+            s.line(o[0] - 28, o[1] - 32, *ring[14], colour, 1.2)
+    for v, name, d in ((THREE, 3, (-20, -14)), (TWO, 2, (24, -10)), (ONE, 1, (40, 12))):
         e = at(v)
         wood(s, *o, *e)
         s.text(e[0] + d[0], e[1] + d[1], f"{t['bar']} {name}", size=16, bold=True)
     s.dot(*o, INK, 6)
-    s.text(o[0] - 24, o[1] + 8, '0', size=16, bold=True)
-    s.add(person('bernard', 600, 344, 1.25, look=-1))
+    s.text(o[0] - 22, o[1] + 14, '0', size=16, bold=True)
+    s.add(person('bernard', 610, 362, 1.25, look=-1))
     return s
 
 
@@ -172,14 +183,14 @@ def nothing(t, num):
     x, y = u * 1.5 * sqrt(2), u * sqrt(1.5)
     s.line(x0 - 30, y0, x0 + 560, y0, PALE, 2)
     wood(s, x0, y0, x0 + x, y0 - y, ASH)
-    s.arrow(x0, y0 + 12, x0 + x, y0 + 12, BLUE, 4)
-    s.arrow(x0 + x + 12, y0, x0 + x + 12, y0 - y, GREEN, 4)
+    s.arrow(x0, y0, x0 + x, y0, BLUE, 4)
+    s.arrow(x0 + x, y0, x0 + x, y0 - y, GREEN, 4)
     corner(s, (x0 + x, y0), (x0, y0), (x0 + x, y0 - y))
     s.dot(x0, y0, INK, 5)
-    s.text(x0 + x / 2, y0 + 40, t['a'], BLUE, size=17, bold=True)
-    s.text(x0 + x + 26, y0 - y / 2, t['b'], GREEN, at='start', size=17, bold=True)
+    s.text(x0 + x / 2, y0 + 32, t['a'], BLUE, size=17, bold=True)
+    s.text(x0 + x + 16, y0 - y / 2, t['b'], GREEN, at='start', size=17, bold=True)
     s.text(x0 + x / 2 - 24, y0 - y / 2 - 22, t['four'], '#7a5a30', at='end', size=17, bold=True)
-    s.dot(x0 + x + 6, y0 - y - 2, ORANGE, 8)
+    s.dot(x0 + x, y0 - y, ORANGE, 8)
     s.text(x0 + x + 24, y0 - y + 2, t['empty'], ORANGE, at='start', size=17, bold=True)
     return s
 
