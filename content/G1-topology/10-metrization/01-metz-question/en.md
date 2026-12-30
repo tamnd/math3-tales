@@ -24,7 +24,7 @@ The rules of the trade lay on the counter under glass. A ruler for a city $X$ is
 
 With a ruler one can draw a **ball** around each place $x$. The ball $B(x,r)$ has all the places that are nearer to $x$ than $r$. It keeps this name when it is flat, or square.
 
-But the city has something of its own, from the time before any ruler. In Topolia nobody asks how far it is. There is a list of sets of places that are called **open**, and an open set is one in which each resident has some room on all sides. The list is the **topology** $\mathcal T$ of the city. It says who is near to whom, and what can be kept apart. (Three laws hold for each such list: nothing and the whole city are on it, open sets may be joined, and two of them may be cut with each other.)
+But the city has something of its own, from the time before any ruler. In Topolia nobody asks how far it is. There is a list of sets of places that are called **open**, and in an open set each resident has some room around him. What counts as room, the list alone decides. The list is the **topology** $\mathcal T$ of the city. It says who is near to whom, and what can be kept apart. (Three laws hold for each such list: the empty set $\varnothing$, which has no members, and the whole city are on it, open sets may be joined, and two of them may be cut with each other.)
 
 Now a ruler brings a list too. For the ruler, a set is open if around each of its places some ball, however small, stays inside the set. So there are two lists, the one of the city and the one of the ruler. If they are the same, the ruler *fits* the city. If they differ, the ruler has opened something that was not open, or shut something that was. That is the damage of which Nagata spoke.
 
@@ -32,15 +32,15 @@ A city is called **metrizable** if at least one ruler fits it.
 
 ## The crow, the postman and the crane
 
-On the counter lay the map of a harbour town, with streets that make equal squares. The bakery is at $(0,0)$, and the lighthouse is three blocks east and four blocks north, at $(3,4)$. Each morning the bread goes there in one of three ways. The crow flies straight. The postman keeps to the streets. The crane in the harbour has two motors, one for east and one for north, and both run at the same time, so its way is as long as the longer of the two parts.
+On the counter lay the map of a harbour town, with streets that make equal squares. The bakery is at $(0,0)$, and the lighthouse is three blocks east and four blocks north, at $(3,4)$. Each morning the bread goes there in one of three ways. The crow flies straight. The postman keeps to the streets. The crane in the harbour has two motors, one for east and one for north, and both run at the same time. So the crane does not count the length of its path. It counts the time, and that is the time for the longer of the two parts.
 
 $$d_2=\sqrt{3^2+4^2}=5,\qquad d_1=3+4=7,\qquad d_\infty=\max(3,4)=4.$$
 
-![Figure 1. The same loaf goes to the lighthouse in three ways. Each block is 1 long.](figs/01-en.svg)
+![Figure 1. The same loaf goes to the lighthouse in three ways. Each block is 1 long. The number of the crane is a time: after 3 blocks one motor stops, and after 4 blocks the other.](figs/01-en.svg)
 
 Oliver asked which of the three was the true distance, for he wanted to put that one into the box. All three keep the promises, and all three had delivered the bread.
 
-Their balls do not look alike. With radius $1$ around the bakery, the crow has a round disc, the postman a square that stands on its corner, and the crane a square that lies on its side. But Alice drew them all on one sheet, one inside the other. The crane's way is never longer than the crow's, and the crow's is never longer than the postman's. The postman adds two parts, and neither of them is longer than the crane's way. So for each two places
+Their balls do not look alike. With radius $1$ around the bakery, the crow has a round disc, the postman a square that stands on its corner, and the crane a square that lies on its side. But Alice, who had come with him and had squared paper, drew them all on one sheet, one inside the other. The crane's number is never larger than the crow's, and the crow's is never larger than the postman's. The postman adds two parts, and neither of them is larger than the crane's number. So for each two places
 
 $$d_\infty\le d_2\le d_1\le2d_\infty,$$
 
@@ -48,11 +48,11 @@ and for the lighthouse this reads $4\le5\le7\le8$. So the crane's ball with radi
 
 ![Figure 2. Four balls around the bakery: crane with radius 1, crow with 1, postman with 1, crane with one half. Each lies in the one before. A dashed edge does not belong to the set, so these balls are open.](figs/02-en.svg)
 
-Three rulers, and one list of open sets. All three fit the harbour town. Nagata could make more on the spot. A ruler that says double of everything has the same balls under other names. And a ruler that never says more than $1$, and calls each longer way $1$ as well, has the same small balls, and only the small ones decide what is open. So "what is the distance" is not a question about the city. "Is there a ruler that fits" is one. If somebody bends the city into a new shape without a tear, there and back, then each ruler that fits can be carried along from place to place, and it fits the new shape.
+Three rulers, and one list of open sets. All three fit the harbour town. Nagata could make more on the spot. A ruler that says double of everything has the same balls under other names. And a ruler that never says more than $1$, and calls each longer way $1$ as well, has the same small balls, and only the small ones decide what is open. So "what is the distance" is a question about a ruler. The question about the city is whether any ruler fits. If somebody bends the city into a new shape without a tear, there and back, then each ruler that fits can be carried along from place to place, and it fits the new shape.
 
 ## Two stones in a matchbox
 
-Oliver put the three rulers into the box and wished to be paid. Nagata took a matchbox out of a drawer. In it lay a whole world with two places, the stones $a$ and $b$. Three laws and two stones leave room for four lists.
+Oliver put the three rulers into the box and wished to be paid. Nagata took a matchbox out of a drawer. In it lay a whole world with two places, the stones $a$ and $b$. The three laws allow four lists for two stones. Curly brackets hold the members of a set.
 
 | The open sets | What it is like to live there | Does a ruler fit? |
 |---|---|---|
@@ -63,7 +63,7 @@ Oliver put the three rulers into the box and wished to be paid. Nagata took a ma
 
 The stones in the matchbox lived by the first list. Whatever was open around $a$ had $b$ in it too, and in all their lives they had shared one letter box. Oliver put them at the distance $1$. That was no trouble at all. But then the ball around $a$ with radius $\frac12$ contains $a$ and nobody else, so $\{a\}$ is open for the ruler, and it is not on the list. A letter came for $a$, and $b$ did not hear of it.
 
-He tried one hundredth, and then one millionth. For every distance $r>0$ the ball with radius $\frac r2$ around $a$ has only $a$ in it. The distance $0$ is forbidden by the second promise. There is no number left. No ruler fits this world, and not because the stones are strange. They are too near to each other for any number.
+He tried one hundredth, and then one millionth. For every distance $r>0$ the ball with radius $\frac r2$ around $a$ has only $a$ in it. The distance $0$ is forbidden by the second promise. There is no number left, and no ruler fits this world. The stones share each door, and each number above $0$ gives them two.
 
 ![Figure 3. The four lists for two stones. Each dashed line is the edge of an open set. Only in the last world can a ruler tell the stones apart without doing damage.](figs/03-en.svg)
 
@@ -81,29 +81,31 @@ He tried one hundredth, and then one millionth. For every distance $r>0$ the bal
 |     And no one laughed at it.
 :::
 
-In every world with finitely many places the same thing happens. Among the distances between different places one is the smallest, and a ball with this radius has only its centre in it. So for the ruler each place is open alone, and then every set is open. With three stones one can make $29$ lists that obey the three laws, and a ruler fits exactly one of them.
+In every world with finitely many places the same thing happens. Among the distances between different places one is the smallest, and a ball with this radius has only its centre in it. So for the ruler each place is open alone, and then every set is open.
 
 ## What each ruler brings with it
 
-So the box could not be filled for *any* world. But a bet is a bet, and Alice asked what a world must be like, so that there is hope. She did not look at the worlds. She looked at the rulers, and wrote down what each of them brings along.
+So the box could not be filled for *any* world. Alice asked what a world must be like, so that there is hope. She did not look at the worlds. She looked at the rulers, and wrote down what each of them brings along.
 
 First, let $x$ and $y$ be two different places, with the distance $r$. Take around each the ball with radius $\frac r2$. If a place $z$ lay in both, then the detour over $z$ would be shorter than $\frac r2+\frac r2=r$, and the fourth promise forbids that. So with a ruler each two places can be put into two open sets that do not meet. Such a world is called **Hausdorff**. The first three worlds in the matchbox are not.
 
-Second, take around one place the balls with the radii $1,\frac12,\frac13$ and so on. Each open set around the place contains one of them. So at each place a list of open sets, one for each number $1,2,3,\dots$, is enough to say what is near. Such a world is **first countable**.
+Second, take around one place the balls with the radii $1,\frac12,\frac13$ and so on. Each open set around the place contains one of them. So each place has a numbered list of open sets, and whatever is open around the place contains one of the list. Such a world is **first countable**.
 
-Third, take two sets that do not meet and that are closed, which means that all outside them is open. Each place in one set has some distance to the other set. Give it a ball with half of this distance. All the balls of the one side together and all the balls of the other side together are two open sets, and they do not meet, for the same reason as before. Such a world is **normal**.
+Third, take two sets that do not meet and that are closed, which means that all outside them is open. Around each place in one set there is then a ball that misses the other set, so its distance to the other set is more than $0$. Give it a ball with half of this distance. All the balls of the one side together and all the balls of the other side together are two open sets. If two of these balls met, their centres would be nearer to each other than the larger of the two distances, but one of the centres is at least that far from the whole other set. Such a world is **normal**.
 
 ![Figure 4. Three things that a ruler always brings: balls of half the distance, a list of smaller and smaller balls, and two open sets around two closed ones. A solid edge belongs to the set.](figs/04-en.svg)
 
-These are tests. If a world fails one of them, no ruler fits it, and nobody has to try. Oliver at once believed the opposite too, that a world which passes all tests has a ruler. Nagata had expected this, because everybody believes it for about a quarter of an hour.
+These are three tests. If a world fails one of them, no ruler fits it, and nobody has to try. Oliver at once believed the opposite too, that a world which passes all tests has a ruler. Nagata had expected this, because everybody believes it for about a quarter of an hour.
 
 ## Arrow Street
 
-He led the children to the back door of the shop. It opens on **Arrow Street**. The houses there stand in a row like the numbers on a line, but all windows look to the right. A resident $x$ is content if there is room to the right, however little. To the left nobody needs any. So the open sets are made of pieces $[a,b)$: the first house $a$ is in the piece, the last house $b$ is not, and all between them are.
+He led the children to the back door of the shop. It opens on **Arrow Street**. The houses there stand in a row like the numbers on a line, but all windows look to the right. Room, on this street, means some houses to the right, however few. To the left nobody needs any. So the open sets are made of pieces $[a,b)$: the first house $a$ is in the piece, the last house $b$ is not, and all between them are.
 
-This street passes the three tests. (That it is normal takes some work, and we only say it here.) It has also a list of places that come into every piece, namely the fractions, because between any two numbers there is a fraction. Suppose now that a ruler fits. Draw around each fraction the balls with the radii $1,\frac12,\frac13,\dots$ These are still only so many that one can number them all. And each open set is made of them: if a resident has room $r$ in it, take a radius $\frac1n$ smaller than $\frac r2$ and a fraction $q$ nearer than $\frac1n$ to the resident. The ball $B(q,\frac1n)$ contains the resident and does not leave the open set.
+This street passes the three tests. (That it is normal takes some work, and we only say it here.) It has also a list of places that come into every piece, namely the fractions, because between any two numbers there is a fraction. All fractions can be numbered: first $0$, then those where top and bottom add up to $2$, then to $3$, then to $4$ and so on, with plus and with minus, for each sum gives only finitely many.
 
-So a numbered list of open sets would be enough to make all the open sets of the street. But it is not enough. Each resident $x$ asks for a member of the list that contains $x$ and lies in $[x,x+1)$. In that member $x$ is the first house. So two residents never get the same member, and the list would have to be as long as the street. The numbers on a line cannot be written in such a list, as Georg Cantor found out long ago. So no ruler fits Arrow Street.
+Suppose now that a ruler fits. Draw around each fraction the balls with the radii $1,\frac12,\frac13,\dots$ These can be numbered too, in the same manner. And each open set is made of them. Suppose that the ball with radius $r$ around a resident stays in the open set. Take a radius $\frac1n$ smaller than $\frac r2$, and a fraction $q$ nearer than $\frac1n$ to the resident. The ball $B(q,\frac1n)$ contains the resident, and nobody in it is farther from him than $\frac2n$, so it does not leave the open set.
+
+So if a ruler fitted, one numbered list of open sets would be enough to make all the others. But no numbered list is enough. Each resident $x$ asks for a member of the list that contains $x$ and lies in $[x,x+1)$. In that member $x$ is the first house. So two residents never get the same member, and the list would have to be as long as the street. Now the numbers on a line cannot be written in a numbered list. For each list there is a number that is missing, as Georg Cantor found out: choose a 4 or a 5 for each place after the point, so that the new number differs from the first of the list in the first place, from the second in the second place, and so on. So no ruler fits Arrow Street.
 
 ![Figure 5. Arrow Street. Three residents ask for a piece with room to the right. Each piece has another first house, so three residents need three pieces.](figs/05-en.svg)
 
@@ -130,11 +132,11 @@ Alice wrote this on the back of the label:
 |
 | It passed three tests, and passed them well,
 |     And still no ruler fits.
-| What else it takes, no test can tell.
-|     The box, still empty, sits.
+| The box is empty, light as well,
+|     Upon the shelf it sits.
 :::
 
-Oliver had learned which worlds to avoid. That does not fill a box. The school ruler lay in the window, and passers-by asked for its price. Nagata pulled at the oldest drawer of the shop, for a drawing that he had not used in years. A good ruler, he said, is made from what the city already has. But the city has only its open sets, and no distance anywhere. What can one measure with, if there is nothing yet to measure by?
+Oliver had learned which worlds to avoid, but the box was as empty as before. The school ruler lay in the window, and passers-by asked for its price. Nagata pulled at the oldest drawer of the shop, for a drawing that he had not used in years. A good ruler, he said, is made from what the city already has. But the city has only its open sets, and no distance anywhere. What can one measure with, if there is nothing yet to measure by?
 
 ## The mathematical secret
 
@@ -146,7 +148,7 @@ Oliver had learned which worlds to avoid. That does not fill a box. The school r
 >
 > **They are not sufficient:** the Sorgenfrey line, with the sets $[a,b)$ as basis, is Hausdorff, first countable and normal and has a countable dense set, and it is not metrizable.
 
-The sign $x\in U$ says that $x$ is a member of $U$, and $B\subseteq U$ says that each member of $B$ is in $U$. A set is countable if its members can be numbered $1,2,3,\dots$ It is dense if each open set with something in it has a member of the set. A basis is a family of open sets from which one can make all the others by joining.
+The sign $x\in U$ says that $x$ is a member of $U$, and $B\subseteq U$ says that each member of $B$ is in $U$. A set is countable if its members can be numbered $1,2,3,\dots$ It is dense if each open set with something in it has a member of the set. Two spaces are homeomorphic if one can be changed into the other, there and back, so that open sets become open sets. A basis is a family of open sets from which one can make all the others by joining.
 
 ## Alice's notebook
 
