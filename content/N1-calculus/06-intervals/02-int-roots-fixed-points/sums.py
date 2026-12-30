@@ -27,7 +27,7 @@ def rope(x):
     return 4 - x if x <= 3 else x - 2
 
 
-CHEATS = [lambda x: x + 5 if x < 5 else x - 5, lambda x: x + 1, lambda x: x / 2]
+CHEATS = [lambda x: x + 5 if x < 5 else x - 5, lambda x: x + 2, lambda x: x / 2]
 
 
 def p(x):
@@ -54,7 +54,7 @@ if __name__ == '__main__':
     assert all(0 <= rope(x) <= 10 for x in line) and [x for x in line if rope(x) == x] == [2] and 4 - 3 == 3 - 2
     assert rope(F(5, 2)) == F(3, 2) and rope(F(3, 2)) == F(5, 2)
     cut, over, short = CHEATS
-    assert all(0 <= cut(x) <= 10 and abs(cut(x) - x) == 5 for x in line) and over(10) == 11 and all(0 < short(x) < x for x in line if x)
+    assert all(0 <= cut(x) <= 10 and abs(cut(x) - x) == 5 for x in line) and over(10) == 12 and all(0 < short(x) < x for x in line if x)
     # cosine takes 0 to 1 into itself, and its fixed point is about 0.739
     assert .54 < cos(1) < .5404 and cos(0) == 1
     x = 1.0

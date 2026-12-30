@@ -165,15 +165,15 @@ def cheats(t, num):
             s.ring(*at(5, 10), 5, colour=BLUE, width=2, dash='')
             s.dot(*at(5, 0), BLUE, 5)
         elif k == 1:
-            s.line(*at(0, 1), *at(10, 11), BLUE, 3)
-            s.dot(*at(10, 11), BLUE, 5)
+            s.line(*at(0, 2), *at(10, 12), BLUE, 3)
+            s.dot(*at(10, 12), BLUE, 5)
         elif k == 2:
             s.line(*at(0, 0), *at(10, 5), BLUE, 3)
             s.dot(*at(0, 0), '#fff', 5)
             s.ring(*at(0, 0), 5, colour=BLUE, width=2, dash='')
         else:
-            s.arrow(*at(4, 5), *at(10.6, 11.6), BLUE, 3)
-            s.arrow(*at(6, 7), *at(-1.4, -.4), BLUE, 3)
+            s.arrow(*at(4, 6), *at(10, 12), BLUE, 3)
+            s.arrow(*at(6, 8), *at(-2, 0), BLUE, 3)
     s.arrow(34, 236, 74, 236, GREY, 1.6)
     s.text(82, 241, t['cx'], '#555', at='start', size=14)
     s.arrow(14, 206, 14, 72, GREY, 1.6)
