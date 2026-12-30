@@ -49,5 +49,12 @@ if __name__ == '__main__':
     assert halving(3, F(1), F(2), 2)[-1] == (F(3, 2), F(7, 4))
     assert F('1.25') ** 3 < 2 < F('1.26') ** 3 and F('1.26') ** 3 == F('2.000376')
     assert abs(1.0594630943592953 ** 12 - 2) < 1e-12
+    # the box: a nineteenth of the rest is not too much, a twelfth of what is missing is not too much
+    for n in range(100, 201):
+        c = F(n, 100)
+        if c ** 3 < 2:
+            assert (c + (2 - c ** 3) / 19) ** 3 < 2
+        else:
+            assert (c - (c ** 3 - 2) / 12) ** 3 > 2
     print(100 / 2 ** 10, float(rows[10][0]), float(rows[10][1]))
     print('ok')
