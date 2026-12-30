@@ -1,10 +1,10 @@
 Tales.start('keepers-fork', (box, lang) => {
-  const { el, num } = Tales, vi = lang === 'vi', INK = '#3b3a36', BLUE = '#1d4ed8', ORANGE = '#c2410c', BRASS = '#c79a3b', GREY = '#8a857a', LAST = 120, FAR = 100;
+  const { el, num } = Tales, vi = lang === 'vi', INK = '#3b3a36', BLUE = '#1d4ed8', ORANGE = '#c2410c', BRASS = '#c79a3b', GREY = '#8a857a', LAST = 120, FAR = 100, FURTHEST = 21000; // bell 99 of lock one needs a partner near bell 20 000
   const locks = [
     { name: vi ? 'âu thứ nhất' : 'lock one', piece: k => 1 / k ** 2 },
     { name: vi ? 'âu thứ tám' : 'lock eight', piece: k => (k % 2 ? 1 : -1) / k },
     { name: vi ? 'âu thứ chín' : 'lock nine', piece: k => 1 / k }];
-  for (const lock of locks) { lock.marks = [0]; for (let k = 1; k <= LAST * FAR + 2; k++) lock.marks.push(lock.marks[k - 1] + lock.piece(k)); }
+  for (const lock of locks) { lock.marks = [0]; for (let k = 1; k <= FURTHEST; k++) lock.marks.push(lock.marks[k - 1] + lock.piece(k)); }
   const forks = [[0.5, '50 cm', 2], [0.1, '10 cm', 3], [0.01, '1 cm', 4]];
   let lock = 0, fork = 1, bell = 4;
   // how far apart two marks can be from bell n on: known by reasoning, not by trying
@@ -27,7 +27,7 @@ Tales.start('keepers-fork', (box, lang) => {
     const X = m => 104 + 490 * Math.log(m / bell) / Math.log(FAR), Y = v => LOW - (v - low) * (LOW - HIGH) / wide;
     kids.push(el('rect', { x: 92, y: HIGH, width: 530, height: LOW - HIGH, fill: BRASS, opacity: 0.16 }));
     kids.push(line(60, HIGH, 622, HIGH, BRASS, 6), line(60, LOW, 622, LOW, BRASS, 6), line(60, HIGH, 60, LOW, BRASS, 6), line(16, (LOW + HIGH) / 2, 60, (LOW + HIGH) / 2, BRASS, 10));
-    kids.push(text(78, (LOW + HIGH) / 2 + 6, name, INK, 17, 'start'));
+    kids.push(text(54, (LOW + HIGH) / 2 - 14, name, INK, 17, 'end'));
     const seen = new Set();
     for (let i = 0; i <= 44; i++) { const m = Math.round(bell * FAR ** (i / 44)); seen.add(m); seen.add(m + 1); }
     let above = false;
