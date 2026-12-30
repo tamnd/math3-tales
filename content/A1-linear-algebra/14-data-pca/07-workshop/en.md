@@ -1,6 +1,8 @@
 ---
 title: The Summer of the Arrows
 form: 2
+quote: "I have been sorted twice, the first time as a soup spoon and the second time as a teaspoon."
+by: "A fork, from the bottom of the drawer"
 ---
 
 There was one page left in Alice's notebook, and a whole summer wanted to be on it. Oliver offered to write very small. Professor Abel said that before you draw the map of a place you should walk through it once more, and he sent them into the kitchen.

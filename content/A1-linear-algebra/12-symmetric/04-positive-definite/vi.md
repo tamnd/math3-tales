@@ -1,6 +1,8 @@
 ---
 title: Chiếc bát luôn đưa viên bi về đáy
 form: 2
+quote: "Người ta đi quanh cái đĩa rồi gật gù. Tôi thì chảy thẳng đến chỗ họ quên xem."
+by: "Xúp, thanh tra đồ gốm"
 ---
 
 Ông Frederick chỉ tin một nhà phê bình, và đó là một viên bi. Mỗi khi có chiếc bát mới rời bàn xoay, ông đặt viên bi gần miệng bát rồi thả tay. Viên bi lăn về đáy thì chiếc bát dùng được. Viên bi không về thì chiếc bát trở lại thành đất sét.

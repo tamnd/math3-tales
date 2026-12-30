@@ -1,6 +1,8 @@
 ---
 title: A Bag for Forty Numbers
 form: 2
+quote: "The map was right nearly everywhere, and I am dry nearly everywhere."
+by: "Professor Abel, in borrowed trousers"
 ---
 
 The Tidy Valley was laid out by a gardener who could not bear a number that occurred only once.

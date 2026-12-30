@@ -1,6 +1,8 @@
 ---
 title: Chỉ đủ chỗ cho một con số
 form: 2
+quote: "Giải nhất trao cho cả hai cỗ máy, vì máy nào cũng mạnh hơn máy kia."
+by: "Báo làng Mái Đỏ, trang ba"
 ---
 
 Hội chợ làng năm nào cũng có giải cho củ cải dài nhất và luống cày thẳng nhất. Năm nay có hai bác nông dân đòi thêm một giải nữa, cho cỗ máy mạnh nhất.

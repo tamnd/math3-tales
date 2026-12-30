@@ -1,6 +1,8 @@
 ---
 title: Features That Walk Together
 form: 2
+quote: "I was promised that if I were pressed flat I would grow long. I have kept my part of the bargain."
+by: "Leaf 1, under the dictionary"
 ---
 
 If two guests are late for tea on the same day, it is an accident. If they are late on the same days all summer, somebody ought to ask where they have been. Alice had begun to think this way about petals. In Margaret's notebook, the irises with long petals had long sepals too, and the irises with short petals had short sepals, as if the two lengths had come to some arrangement.

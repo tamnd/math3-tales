@@ -1,6 +1,8 @@
 ---
 title: Which Way Does the Egg Like to Lie?
 form: 2
+quote: "I lie perfectly straight. It is your paper that is crooked."
+by: "The stone egg, by post"
 ---
 
 The egg arrived by post, without the egg. There was a crate as big as a cupboard, it was full of straw, and at the bottom of the straw lay a card. A museum far away owned an egg of stone. It was too precious to travel. So the museum had sent only its equation, and ordered a box for it:

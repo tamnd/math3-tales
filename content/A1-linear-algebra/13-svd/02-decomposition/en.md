@@ -1,6 +1,8 @@
 ---
 title: Three Machines for a Thousand
 form: 2
+quote: "Please send me one machine that can do everything. If that is too much, I will take three that can do almost nothing."
+by: "The tailor, order number 417"
 ---
 
 The thirteenth machine did not fit into the shed.

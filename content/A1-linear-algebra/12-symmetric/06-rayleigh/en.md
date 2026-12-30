@@ -1,6 +1,8 @@
 ---
 title: The Search for the Strongest Direction
 form: 2
+quote: "I went in pointing at my breakfast. After five rounds I was pointing where everybody points after five rounds."
+by: "An arrow, out of breath"
 ---
 
 All twenty-four arrows said that they had won. Alice had painted them on a round sheet of clay, from the middle to the rim, like the hours on the dial of a clock that shows all twenty-four. Then Frederick took hold of the sheet and pulled. It became an oval. Every point $\mathbf x$ went to $A\mathbf x$, with the matrix

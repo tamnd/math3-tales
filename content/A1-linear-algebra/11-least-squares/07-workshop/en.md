@@ -1,6 +1,8 @@
 ---
 title: The Observatory Workshop
 form: 2
+quote: "Until six o'clock the spaghetti is a measuring instrument. After that it is supper."
+by: "Notice on the workbench"
 ---
 
 On the day after the party the observatory was left to itself. Henry slept, the telescope looked at the ceiling, and somebody had put the brass machine to bed under a tea cloth. On the workbench lay the ruler and the table of Sundays, and beside them somebody had put five coins and half a packet of spaghetti. Whoever comes in may try the things out.

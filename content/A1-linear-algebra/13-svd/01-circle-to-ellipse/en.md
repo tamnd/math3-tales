@@ -1,6 +1,8 @@
 ---
 title: The Lunch That Came Out Long
 form: 2
+quote: "Orders for eggs and pears cannot be accepted. Please apply to a hen or a tree."
+by: "Notice beside the back slot of the machines"
 ---
 
 Alice had cut sixty-one circles out of cardboard, and now she needed something to spoil them with.

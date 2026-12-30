@@ -1,6 +1,8 @@
 ---
 title: Chiếc khuôn hai nửa
 form: 2
+quote: "Đánh rơi nửa trên của một ma trận. Ai nhặt được xin cứ giữ, nhà có gương rồi."
+by: "Sổ đồ thất lạc của xưởng gốm"
 ---
 
 Oliver được phép làm một chiếc bình, và cậu làm y như ông Frederick, chỉ khác một điều. Mỗi kiểu bình, ông Frederick có một chiếc khuôn riêng. Đó là khối thạch cao rỗng, tách được thành hai nửa. Ép đất sét vào cả hai nửa, khép lại, đến khi mở ra thì đã có một chiếc bình đứng đó.

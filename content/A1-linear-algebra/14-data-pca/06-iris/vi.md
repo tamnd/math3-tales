@@ -1,6 +1,8 @@
 ---
 title: Bí mật của vườn hoa diên vĩ
 form: 2
+quote: "Các cháu cứ yên tâm, tên hoa còn nguyên cả. Bà đang ngồi lên chúng đây."
+by: "Bà Margaret, khi được hỏi đáp án"
 ---
 
 Bà Margaret cầm kéo cắt phăng hết những cái tên. Mùa hè ấy, dọc lối đi có một trăm năm mươi khóm diên vĩ, mỗi khóm nở một bông, và bên cạnh mỗi bông cắm một chiếc nhãn gỗ, trên ghi số, dưới ghi tên loài. Bà cắt đôi từng chiếc nhãn. Phần ghi số ở lại trên que. Phần ghi tên bà bỏ vào một phong bì, rồi ngồi luôn lên trên để không ai nổi lòng tò mò. Những bông khác trong sổ thì đã tàn từ các mùa xuân trước, mà có ai cắm nhãn bên một bông hoa đã tàn được đâu. Bởi vậy khu vườn trong truyện này chỉ có một trăm năm mươi bông.

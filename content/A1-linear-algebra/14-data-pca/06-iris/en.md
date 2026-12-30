@@ -1,6 +1,8 @@
 ---
 title: The Secret of the Iris Garden
 form: 2
+quote: "The names are perfectly safe. I am sitting on them."
+by: "Margaret, when asked for the answers"
 ---
 
 Margaret took the scissors and cut all the names off. There were a hundred and fifty irises along the path that summer, and beside each of them stood a wooden label with a number and, below the number, the name of the species. She cut every label between the two. The numbers stayed on their sticks. The names went into an envelope, and she sat down on it, so that nobody should be tempted. The other flowers of her notebook had faded in earlier springs, and nobody can stand a label beside a faded flower. So the garden of this tale has a hundred and fifty.

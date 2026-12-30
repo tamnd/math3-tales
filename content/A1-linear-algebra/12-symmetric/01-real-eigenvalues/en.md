@@ -1,6 +1,8 @@
 ---
 title: Arrows That Need No Imaginary Numbers
 form: 2
+quote: "No imaginary numbers. Visitors will be compared with their reflection at the door."
+by: "Notice at the pottery, whose owner does not speak"
 ---
 
 Frederick the potter had not spoken since a Tuesday, and nobody could say of which year. He was a large grey man, and he was not angry with anybody. He had only noticed that clay listens better to hands than to words, and had decided to treat people in the same way. If something had to be said, he wrote it on a slip of paper.

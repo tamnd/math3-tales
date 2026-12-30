@@ -1,6 +1,8 @@
 ---
 title: Hai chìa khóa, ba quả trứng và một viên bi
 form: 2
+quote: "Trong hộp trứng có ba chỗ tôi nằm yên được, nhưng chỉ một chỗ là tôi dám ngủ."
+by: "Viên bi"
 ---
 
 Đất sét của cả một chương thì rửa mãi mới sạch. Ông Frederick còn đứng bên chậu nước khá lâu, đủ lâu để làm xong ba thí nghiệm. Thí nghiệm đầu cần hai chiếc chìa khóa và một sợi dây, thí nghiệm thứ hai cần cây bút chì, thí nghiệm thứ ba cần một hộp trứng và một viên bi. Trước mỗi lần thử, hãy nói to xem mình đoán gì.

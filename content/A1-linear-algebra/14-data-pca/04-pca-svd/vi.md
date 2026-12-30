@@ -1,6 +1,8 @@
 ---
 title: Alice gặp lại ba cỗ máy
 form: 2
+quote: "Xin quý khách gửi lại trung bình ở cửa. Lúc ra về sẽ được trả đủ."
+by: "Giấy dán trên cỗ máy thứ nhất"
 ---
 
 Ba cỗ máy đến muộn mất một tiếng, vì tới cây cầu gỗ thì máy nào cũng dừng lại nhường hai máy kia đi trước. Cuối cùng Oliver phải đẩy cả ba qua cầu một lượt, và chúng cho thế là bất lịch sự. Bây giờ chúng đứng thành hàng giữa đám hoa diên vĩ, trước ngực mỗi máy đeo một tấm thẻ trắng, như người ta vẫn đeo trong những cuộc họp chẳng ai biết ai.

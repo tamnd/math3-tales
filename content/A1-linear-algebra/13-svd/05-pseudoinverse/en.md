@@ -1,6 +1,8 @@
 ---
 title: Three Owners for One Disc
 form: 2
+quote: "I remember everything about myself except how tall I was."
+by: "The disc on Oliver's shelf"
 ---
 
 Three people came for the same disc of clay, and all three could prove that it was theirs.

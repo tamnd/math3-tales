@@ -1,6 +1,8 @@
 ---
 title: Phương hướng kể được nhiều chuyện nhất
 form: 2
+quote: "Chúng cháu có ba mươi mốt bông mà chỉ được một cốc nước. Xin bà bảo cậu ấy lần sau đứng chỗ khác mà đếm."
+by: "Luống diên vĩ dài nhất, thư gửi bà Margaret"
 ---
 
 Đứng ở cổng mà nhìn vào, luống hoa dài nhất vườn bà Margaret chỉ có đúng một bông hoa. Oliver được giao đi đếm diên vĩ, vì mỗi bông cần một cốc nước. Cậu nhìn qua cổng, đếm đến một, rồi quay về với một chiếc cốc.

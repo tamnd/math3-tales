@@ -1,6 +1,8 @@
 ---
 title: Mùa hè của những mũi tên
 form: 2
+quote: "Tôi được xếp loại hai lần, lần đầu là thìa canh, lần sau là thìa cà phê."
+by: "Chiếc nĩa ở đáy ngăn kéo"
 ---
 
 Cuốn sổ của Alice chỉ còn đúng một trang trắng, mà cả mùa hè thì muốn chen vào đấy. Oliver bảo để cậu viết cho, cậu viết chữ nhỏ lắm. Giáo sư Abel thì nói rằng muốn vẽ bản đồ một nơi nào, trước hết phải đi lại nơi ấy một lượt đã. Rồi ông bảo hai bạn xuống bếp.

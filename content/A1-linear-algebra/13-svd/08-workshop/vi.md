@@ -1,6 +1,8 @@
 ---
 title: Chủ nhật của anh điện báo viên
 form: 2
+quote: "Tôi vốn là chiếc áo tử tế, cho đến hôm có người muốn biết các giá trị kỳ dị của tôi."
+by: "Chiếc áo thun cũ"
 ---
 
 Được chứ. Đi dép lê trong nhà cũng làm được.

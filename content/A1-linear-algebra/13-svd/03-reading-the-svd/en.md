@@ -1,6 +1,8 @@
 ---
 title: The Umbrella in the Machine
 form: 2
+quote: "My umbrella went in and nothing came out. They tell me that the machine is in perfect order."
+by: "The farmer, in the rain"
 ---
 
 The farmer had put an umbrella into the machine, and he wanted it back.

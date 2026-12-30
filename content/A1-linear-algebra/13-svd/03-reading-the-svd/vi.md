@@ -1,6 +1,8 @@
 ---
 title: Chiếc ô trong cỗ máy
 form: 2
+quote: "Tôi cho ô vào máy, chẳng thấy gì chui ra. Thế mà người ta bảo máy chạy tốt lắm."
+by: "Bác nông dân, đứng dưới mưa"
 ---
 
 Bác nông dân cho chiếc ô vào máy, và giờ bác đến đòi lại.

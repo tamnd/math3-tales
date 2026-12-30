@@ -1,6 +1,8 @@
 ---
 title: Xưởng thực hành ở đài thiên văn
 form: 2
+quote: "Trước sáu giờ, mì Ý là dụng cụ đo. Sau sáu giờ, mì Ý là bữa tối."
+by: "Giấy dán trên bàn thợ"
 ---
 
 Hôm sau bữa tiệc, đài thiên văn vắng tanh. Bác Henry ngủ bù, kính thiên văn nhìn lên trần nhà, còn chiếc máy đồng thì đã được ai đó đắp cho cái khăn lau chén. Trên bàn thợ còn cây thước và bảng ghi các chủ nhật, bên cạnh là năm đồng xu với nửa gói mì Ý chẳng biết ai để đó. Ai ghé vào cũng được thử.

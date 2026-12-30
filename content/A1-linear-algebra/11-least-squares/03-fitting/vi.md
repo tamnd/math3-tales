@@ -1,6 +1,8 @@
 ---
 title: Đường thẳng đi qua những sai lầm
 form: 2
+quote: "Cứ theo cây thước thì 526 triệu năm nữa tôi lên đến mặt trăng. Chẳng ai hỏi hôm ấy tôi có rảnh không."
+by: "Cây táo, hai chiếc lá"
 ---
 
 Cái cây là do chính tay bác Henry trồng, nên bác muốn giận nó cũng khó. Đài thiên văn nằm lún sâu trong đồi, đến nỗi cỏ ghé được vào cửa sổ, và chiếc kính thiên văn lớn nhìn ra ngoài chỉ cao hơn mặt đất $12$ xen-ti-mét, vừa qua khỏi bậu cửa. Mùa xuân này bác ngắm sao Thổ. Sao Thổ đang ở rất thấp, gần sát dãy đồi phía nam, nên kính phải nằm gần như ngang. Chắn giữa kính và sao bây giờ là một cây táo non, thân mảnh, mới có hai chiếc lá, và cứ mỗi chủ nhật lại đứng cao hơn một chút.

@@ -1,6 +1,8 @@
 ---
 title: The Boy and the Smoke
 form: 2
+quote: "No grain of me looks like the one beside it, and so nobody can afford to send me by telegraph."
+by: "The beach, in reply to the telegraph office"
 ---
 
 The telegraph clerk had never refused a photograph, because until that afternoon nobody had asked him to send one.

@@ -1,6 +1,8 @@
 ---
 title: The Bowl That Brings the Marble Home
 form: 2
+quote: "People walk round a plate and nod. I go straight to the place where they did not look."
+by: "The soup, inspector of plates"
 ---
 
 The only critic whom Frederick trusts is a marble. When a new bowl comes off the wheel, he puts the marble in somewhere near the rim and lets it go. If it comes home to the bottom, the bowl is good. If not, the bowl goes back into the clay.

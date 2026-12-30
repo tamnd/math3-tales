@@ -1,6 +1,8 @@
 ---
 title: The Witnesses Who Would Not Agree
 form: 2
+quote: "All three witnesses swore to tell the truth, and the truth is 10, 12 and 11 centimetres."
+by: "Oliver, lawyer until six o'clock"
 ---
 
 Henry owned one ruler and had borrowed two more, and since breakfast he had not been on speaking terms with any of them. For thirty years he had watched the stars from a small observatory on the north hill, among brass telescopes and star maps as yellow as old cheese. Under the largest telescope stood a short brass rod, which had held up the heavy end for all that time and was now beginning to bend. The smith in the valley could make a new one. He only wanted to know how long it should be, and he shut his shop at six.

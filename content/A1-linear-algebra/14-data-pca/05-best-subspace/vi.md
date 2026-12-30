@@ -1,6 +1,8 @@
 ---
 title: Bản đồ tốt nhất của một thế giới nhiều chiều
 form: 2
+quote: "Trên bản đồ của các vị, chỗ ấy cách có một xen-ti-mét. Tôi đã đi bộ, và lỡ cả bữa trưa."
+by: "Con kiến, trên cuộn giấy"
 ---
 
 Oliver ngồi lên thế giới suốt mười lăm phút, vậy mà lúc cậu đứng dậy, thế giới vẫn tròn. Thế giới này làm bằng cao su màu xanh, là đồ của giáo sư Abel, xì hơi ra thì bỏ được vào túi áo. Oliver được giao đem về một tấm bản đồ của thế giới, mà bản đồ thì ai cũng biết là phải phẳng.

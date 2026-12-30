@@ -1,6 +1,8 @@
 ---
 title: Những mũi tên không cần số ảo
 form: 2
+quote: "Miễn tiếp số ảo. Số nào đến cửa cũng phải soi gương, thấy đúng mình mới được vào."
+by: "Giấy dán cửa xưởng gốm, chữ ông Frederick"
 ---
 
 Ông thợ gốm Frederick không nói câu nào từ một hôm thứ ba, và chẳng ai còn nhớ là thứ ba của năm nào. Ông to lớn, tóc bạc, không giận ai cả. Chỉ là ông nhận thấy đất sét nghe lời đôi tay hơn là nghe lời nói, và ông quyết định đối xử với người ta cũng như vậy. Khi thật cần nói điều gì, ông viết lên một mẩu giấy.

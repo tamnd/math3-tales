@@ -1,6 +1,8 @@
 ---
 title: Những nhân chứng không đồng ý với nhau
 form: 2
+quote: "Cả ba nhân chứng đều thề nói đúng sự thật, và sự thật là 10, 12 và 11 xen-ti-mét."
+by: "Oliver, làm luật sư đến sáu giờ chiều"
 ---
 
 Bác Henry có một chiếc thước, mượn thêm hai chiếc nữa, và từ bữa sáng đến giờ bác giận cả ba. Đã ba mươi năm nay, bác ngắm sao trong đài thiên văn nhỏ trên ngọn đồi phía bắc, giữa những chiếc kính thiên văn bằng đồng và những tấm bản đồ sao ố vàng như phô mai để lâu. Chiếc lớn nhất có một thanh đồng ngắn chống dưới bụng. Chống mãi ba mươi năm, thanh đồng đã bắt đầu cong. Bác thợ rèn dưới thung lũng nhận làm thanh mới, chỉ cần cho biết chiều dài, và đúng sáu giờ chiều thì tắt lò.

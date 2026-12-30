@@ -1,6 +1,8 @@
 ---
 title: Đi tìm phương mạnh nhất
 form: 2
+quote: "Lúc vào tôi chỉ về phía bữa sáng. Qua năm vòng, tôi chỉ về phía mà ai qua năm vòng cũng chỉ."
+by: "Một mũi tên, còn đang thở dốc"
 ---
 
 Cả hai mươi tư mũi tên đều bảo mình đã thắng. Alice vẽ chúng lên một tấm đất sét tròn, từ tâm ra đến mép, như mặt chiếc đồng hồ ghi đủ hai mươi tư giờ. Rồi ông Frederick nắm lấy tấm đất mà kéo. Nó thành hình bầu dục. Mỗi điểm $\mathbf x$ chạy đến $A\mathbf x$, với ma trận

@@ -1,6 +1,8 @@
 ---
 title: Một cái đĩa, ba người nhận
 form: 2
+quote: "Về mình thì cái gì tôi cũng nhớ, chỉ quên mất ngày trước mình cao bao nhiêu."
+by: "Cái đĩa đất sét trên kệ của Oliver"
 ---
 
 Ba người cùng đến nhận một cái đĩa đất sét, ai cũng chứng minh được đó là của mình.
