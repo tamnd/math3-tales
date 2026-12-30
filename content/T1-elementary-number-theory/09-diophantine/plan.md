@@ -25,7 +25,7 @@ T1, Chapter 9, sections 9.1 to 9.6. This page is for writers. The place is a vil
 | 9.4 | Some circles have no rational point | A finer grid must have a point in the end | The window with $x^2+y^2=3$ |
 | 9.4 | The test of Legendre and the idea of Hasse | A test at one prime is enough | A table of circles |
 | 9.5 | $y^2=x^3-2$ has only $x=3$, $y=\pm5$, by factors with $\sqrt{-2}$ | A long search is a proof | 25 blocks and 2 blocks make a cube |
-| 9.5 | Unique factorization must be proved for each new kind of number | New numbers obey the old rules | The number 6 with $\sqrt{-5}$ |
+| 9.5 | Unique factorization must be proved for each new kind of number | New numbers obey the old rules | The number 27 with $\sqrt{-26}$ |
 | 9.5 | $y^2=x^3+7$ has no answer, by remainders | Each equation needs new numbers | The second order |
 | 9.5 | Search with a sieve; Mordell; Catalan | If the first thousand numbers are empty, all are | The answer 5234 for $k=17$ |
 | 9.6 | The statement of Fermat's last theorem, and why 4 and the odd primes are enough | A cube is only a thicker square, so it must work too | Two full barns of boxes and one empty place |
