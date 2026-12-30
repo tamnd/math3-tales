@@ -13,7 +13,7 @@ The letters are the same in all tales: $x$ is the side of the large field, $y$ i
 | 8.1 | If $d$ is not a square the miss is never 0, so 1 is the smallest miss | One metre too many is a mistake in the will | A prime stands an even number of times in a square |
 | 8.1 | A solution is a fraction that lies near $\sqrt d$, and one can say how near | A solution is a curiosity | Points beside a slanted line |
 | 8.1 | The size of the least solution does not follow the size of $d$ | 61 lies between 60 and 62, so its answer does too | A row of bars, and the bar of 13 leaves the page |
-| 8.2 | Numbers $x+y\sqrt d$ keep the two sides apart, and their product is again such a number | One adds two answers | The notary marries two fields, and the child has a miss of $-7$ |
+| 8.2 | Numbers $x+y\sqrt d$ keep the two sides apart, and their product is again such a number | One adds two answers | The notary marries two fields, and the child has a miss of 8 |
 | 8.2 | The norm of a product is the product of the norms, because mirror and product change places | It is a lucky sum | The mirror $x-y\sqrt d$ |
 | 8.2 | So misses multiply. A miss of $-1$ or $\pm2$ can be repaired, a miss of 3 can not in this way | Only true answers are useful | 83, and then 61 |
 | 8.2 | The solutions form a group: the mirror goes one step back | From an answer one can only go up | The chain with $(1, 0)$ in the middle |
