@@ -104,7 +104,7 @@ But if the cake is cut into a thousand equal pieces, 95 per cent of it is 950 pi
 |---|---|---|---|
 | 14.1 | Which flowers are alike? | Each flower is a point, and flowers that are alike are near each other | Another unit can change who is near |
 | 14.2 | Do two features go together? | The sign of the covariance tells it, and the correlation says how near the points are to a straight line | It sees only straight trends, and it gives no cause |
-| 14.3 | From where does one see most? | Along the eigenvector of $S$ with the largest eigenvalue | One wrong number can turn it, and a small difference can be the important one |
+| 14.3 | On which line do the shadows lie farthest apart? | On the line of the eigenvector of $S$ with the largest eigenvalue | One wrong number can turn it, and a small difference can be the important one |
 | 14.4 | Can the table itself give the directions? | Yes, three machines give the directions, the strengths and the places | The table must be centred first |
 | 14.5 | Which flat map loses least? | The one through the average along the same directions | A cloud that is curved does not fit on a flat |
 | 14.6 | What does the map tell? | It shows groups, and the weights say what the axes mean | It knows no names, and what is near on the map can be far apart in the garden |
@@ -188,7 +188,7 @@ Oliver turned the bow 30 degrees to the west, against the current, and Alice hel
 
 From there one could see the reeds. The heron was at the old place, and it stood on one leg. On that leg it wore Oliver's shoe. For a heron one shoe is the right number.
 
-Alice was looking at the water. Near the bank the twigs went by slowly, and out in the middle they were in a hurry. So the river is not one arrow. It has an arrow at every place, and they are different. This evening the slow ones and the quick ones had made up for each other, and that will not always happen. In a very small piece of the river the arrows are nearly equal, and there everything on the page holds. But how does one get from the small pieces to the whole river? How does one draw a map if the world is round, like the professor's blue ball? And what can one say about a coin, which obeys nobody? Those are other books.
+Alice was looking at the water. Near the bank the twigs went by slowly, and out in the middle they were in a hurry. So the river is not one arrow. It has an arrow at every place, and they are not all alike. This evening the slow ones and the quick ones had made up for each other, and that will not always happen. In a very small piece of the river the arrows are nearly equal, and there the page is a good guide. But how does one get from the small pieces to the whole river? How does one draw a map if the world is round, like the professor's blue ball? And what can one say about a coin, which obeys nobody? Those are other books.
 
 "Then that was the last page," said Oliver.
 

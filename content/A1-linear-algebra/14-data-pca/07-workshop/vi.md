@@ -104,7 +104,7 @@ Nhưng nếu cắt bánh thành một nghìn miếng bằng nhau thì 95 phần 
 |---|---|---|---|
 | 14.1 | Những bông hoa nào giống nhau? | Mỗi bông là một điểm, bông nào giống nhau thì nằm gần nhau | Đổi đơn vị thì người ở gần có thể thành người khác |
 | 14.2 | Hai đặc điểm có đi cùng nhau không? | Dấu của hiệp phương sai trả lời, còn hệ số tương quan cho biết các điểm nằm sát một đường thẳng đến đâu | Chỉ thấy xu hướng thẳng, và không cho biết nguyên nhân |
-| 14.3 | Đứng ở phía nào thì thấy được nhiều nhất? | Nhìn theo vector riêng của $S$ có trị riêng lớn nhất | Một số ghi sai cũng làm lệch hướng, và có khi chênh lệch nhỏ mới quan trọng |
+| 14.3 | Trên đường thẳng nào thì các cái bóng nằm xa nhau nhất? | Trên đường thẳng của vector riêng của $S$ có trị riêng lớn nhất | Một số ghi sai cũng làm lệch hướng, và có khi chênh lệch nhỏ mới quan trọng |
 | 14.4 | Có lấy được các hướng ngay từ bảng số không? | Có, ba cỗ máy cho đủ hướng, độ mạnh và chỗ đứng | Phải định tâm bảng số trước |
 | 14.5 | Tấm bản đồ phẳng nào mất ít nhất? | Tấm đi qua trung bình, dọc theo đúng các hướng ấy | Đám mây cong thì không nằm vừa trên một phẳng |
 | 14.6 | Tấm bản đồ kể được gì? | Có những nhóm nào, còn các hệ số cho biết ý nghĩa của các trục | Bản đồ không biết tên, và gần nhau trên bản đồ có khi vẫn xa nhau trong vườn |
@@ -183,7 +183,7 @@ Oliver chếch mũi thuyền 30 độ sang phía tây, ngược dòng nước, c
 
 Từ gốc cây nhìn thấy cả bụi lau. Con diệc vẫn ở chỗ cũ, co một chân. Chân kia đi chiếc giày của Oliver. Với một con diệc thì một chiếc giày là vừa đủ.
 
-Alice thì nhìn mặt nước. Gần bờ, những cành cây nhỏ trôi thong thả, còn ra giữa dòng thì chúng vội vã. Vậy dòng sông không phải là một mũi tên. Mỗi chỗ trên sông có một mũi tên riêng, chẳng chỗ nào giống chỗ nào. Tối nay chỗ chậm và chỗ nhanh vừa khéo bù cho nhau, nhưng không phải lần nào cũng thế. Trong một khúc sông thật nhỏ, các mũi tên gần như bằng nhau, và ở đó mọi điều trên trang giấy đều dùng được. Nhưng làm sao đi từ những khúc nhỏ ra cả dòng sông? Làm sao vẽ bản đồ nếu thế giới tròn như quả bóng xanh của giáo sư? Và nói được gì về một đồng xu chẳng nghe lời ai? Đó là chuyện của những cuốn sách khác.
+Alice thì nhìn mặt nước. Gần bờ, những cành cây nhỏ trôi thong thả, còn ra giữa dòng thì chúng vội vã. Vậy dòng sông không phải là một mũi tên. Mỗi chỗ trên sông có một mũi tên riêng, và không phải chỗ nào cũng như chỗ nào. Tối nay chỗ chậm và chỗ nhanh vừa khéo bù cho nhau, nhưng không phải lần nào cũng thế. Trong một khúc sông thật nhỏ, các mũi tên gần như bằng nhau, và ở đó trang giấy này là một người dẫn đường tốt. Nhưng làm sao đi từ những khúc nhỏ ra cả dòng sông? Làm sao vẽ bản đồ nếu thế giới tròn như quả bóng xanh của giáo sư? Và nói được gì về một đồng xu chẳng nghe lời ai? Đó là chuyện của những cuốn sách khác.
 
 "Thế là hết trang cuối rồi," Oliver nói.
 
