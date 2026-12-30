@@ -54,22 +54,22 @@ Cách làm này gọi là **PageRank**. Người ta nghĩ ra nó cho World Wide 
 
 ## Chín tách trà
 
-Mọi việc đều ổn cho tới khi cậu ra khỏi bốn con phố ấy. Dưới lá phiếu của mình, bác sĩ còn ghi thêm bằng bút chì tên một cô Mận nào đó. Tòa báo không tính cái tên ấy, nhưng Oliver vẫn tìm đến.
+Mọi việc đều ổn cho tới khi cậu ra khỏi bốn con phố ấy. Dưới lá phiếu của mình, bác sĩ còn ghi thêm bằng bút chì tên một cô Fay nào đó. Tòa báo không tính cái tên ấy, nhưng Oliver vẫn tìm đến.
 
 ::: {.verse}
 **Hai chị em**
 
-| Cậu gõ cửa cô Mận:
+| Cậu gõ cửa cô Fay:
 | "Cháu nên đến thăm ai?"
-| "Sang Mơ," cô đáp gọn,
+| "Sang May," cô đáp gọn,
 | Rót trà, thêm bánh khoai.
 |
-| Cậu gõ cửa cô Mơ:
+| Cậu gõ cửa cô May:
 | "Cháu nên thăm ai nữa?"
-| "Sang Mận," cô đáp liền,
+| "Sang Fay," cô đáp liền,
 | Rót trà, thêm bánh sữa.
 |
-| Mận sang Mơ, rồi Mận,
+| Fay sang May, rồi Fay,
 | Cậu uống chín tách đầy.
 | Ngoài kia bao nhiêu cửa,
 | Tiếng tăm quẩn nơi đây.
@@ -82,10 +82,10 @@ Khi mọi người tìm thấy cậu, mỗi nách cậu kẹp một gói bánh. 
 | Trục trặc | Trong thành phố | Trong phép tính |
 |---|---|---|
 | Người không giới thiệu ai | Ông thợ sửa đồng hồ | Mỗi lượt hao đi một ít, rồi mất sạch, trừ phần một nhóm khép kín giữ lại |
-| Nhóm khép kín | Cô Mận và cô Mơ | Nhóm ấy gom hết trọng lượng |
-| Vòng lặp | Cô Mận và cô Mơ, xét riêng hai người | Trọng lượng nhảy qua nhảy lại, không bao giờ ổn định |
+| Nhóm khép kín | Cô Fay và cô May | Nhóm ấy gom hết trọng lượng |
+| Vòng lặp | Cô Fay và cô May, xét riêng hai người | Trọng lượng nhảy qua nhảy lại, không bao giờ ổn định |
 
-Trục trặc cuối cùng chính là đồng xu hai mặt sấp ở truyện trước. Nếu Oliver bắt đầu từ cô Mận thì lần thứ nhất, thứ ba, thứ năm cậu ở nhà cô Mận, còn các lần xen giữa đều ở nhà cô Mơ.
+Trục trặc cuối cùng chính là đồng xu hai mặt sấp ở truyện trước. Nếu Oliver bắt đầu từ cô Fay thì lần thứ nhất, thứ ba, thứ năm cậu ở nhà cô Fay, còn các lần xen giữa đều ở nhà cô May.
 
 ![Hình 4. Ba trục trặc. Người mang dấu hỏi là ông thợ sửa đồng hồ.](figs/04-vi.svg)
 
@@ -142,7 +142,7 @@ Nửa đêm, bà Eleanor trở lại với câu hỏi ban đầu. Bác sĩ đã 
 
 Họ cũng giúp được bác một chút, từ $15{,}5$ lên $19{,}2$ phần trăm, vì thỉnh thoảng bi đen lại đưa Oliver đến nhà một người trong số họ. Nhưng bác thợ bánh giới thiệu bác sĩ, nên được thêm bao nhiêu, bác lại chuyển gần hết sang bác sĩ. Dù có mười hai hay một trăm người anh em họ, bác sĩ vẫn đứng trên.
 
-Bác thợ bánh nhìn bảng tính một lúc rồi hỏi: nếu bác giới thiệu một người anh em họ thì sao? Khi ấy hai người thành một cặp như cô Mận với cô Mơ, và bác sẽ thắng. Vậy cách tính này vẫn có thể bị một nhóm khép kín đánh lừa, và ai dùng nó thì phải để mắt tới những nhóm như thế. Cách tính này còn một chỗ yếu: chỉ cho biết ai được giới thiệu. Một trang web đứng đầu vẫn có thể viết sai.
+Bác thợ bánh nhìn bảng tính một lúc rồi hỏi: nếu bác giới thiệu một người anh em họ thì sao? Khi ấy hai người thành một cặp như cô Fay với cô May, và bác sẽ thắng. Vậy cách tính này vẫn có thể bị một nhóm khép kín đánh lừa, và ai dùng nó thì phải để mắt tới những nhóm như thế. Cách tính này còn một chỗ yếu: chỉ cho biết ai được giới thiệu. Một trang web đứng đầu vẫn có thể viết sai.
 
 ## Con đường đã đi
 
