@@ -7,11 +7,11 @@ Sau mười một năm đi đường, chiếc áo khoác của ông Baire đư�
 
 Sách đi đường loại tốt thường có một tấm bảng như thế ở trang cuối. Các nơi trên đường xếp dọc cạnh dưới, rồi cũng các nơi ấy xếp dọc cạnh trái, từ dưới lên trên. Muốn biết từ nơi $x$ tới nơi $y$ bao xa, bạn sang phải tới $x$, rồi lên cao tới $y$. Con số nằm ở đó. Trên tấm bảng của ông Baire, có người còn cẩn thận tô màu các con số: khoảng cách dưới $1$ ki-lô-mét tô màu cam, dưới nửa ki-lô-mét tô cam đậm hơn, và cứ thế. Các con số đã trôi theo nước xà phòng. Màu thì không phai.
 
-Người giặt là Oliver. Cậu hỏi tấm bảng giờ còn dùng được vào việc gì. Thật ra đó chính là câu cậu tự hỏi tối hôm trước, chỉ có điều lúc ấy cậu chưa biết làm cách nào để bỏ các con số đi.
+Người giặt là Oliver. Cậu hỏi tấm bảng giờ còn dùng được vào việc gì. Tối hôm trước cậu còn hỏi có thứ gì nằm giữa cây thước và các tập mở không. Cậu chưa biết rằng mình vừa vớt được nó ra khỏi chậu.
 
 ## Màu còn biết những gì
 
-Mỗi điểm trên miếng vải là một cặp hai nơi. Dọc theo đường chéo là các cặp $(x;x)$, tức mỗi nơi đi với chính nó. Các cặp cách nhau dưới $1$ làm thành một dải dọc theo đường chéo. Bên trong dải ấy, các cặp cách nhau dưới $\frac12$ làm thành một dải hẹp bằng nửa.
+Mỗi điểm trên miếng vải là một cặp hai nơi. Dọc theo đường chéo là các cặp $(x;x)$, tức mỗi nơi đi với chính nó. Các cặp cách nhau dưới $1$ làm thành một dải dọc theo đường chéo. Bên trong dải ấy, các cặp cách nhau dưới $\frac12$ làm thành một dải chỉ rộng bằng một nửa.
 
 ![Hình 1. Tấm bảng sau khi giặt. Hai dải màu cam là các cặp cách nhau dưới 1 và dưới 1/2. Hai dải này mở nên mép vẽ nét đứt. Phía trên x là mọi nơi ở gần x theo nghĩa của dải rộng.](figs/01-vi.svg)
 
@@ -22,15 +22,15 @@ Nhưng các dải còn biết nhiều hơn. Danh sách các tập mở nói đư
 ::: {.verse}
 **Tấm bảng đem giặt**
 
-| Nước trôi con số đi đâu,
-| Trên khăn còn lại dải màu chéo ngang.
-| Đường dài chẳng rõ mấy gang,
-| Ai gần thì vẫn rõ ràng là ai.
-| Gần đây, gần đó một bài,
-| Cùng chung một dải, chẳng sai nhà nào.
+| Nước xà phòng cuốn số đi,
+| Dải màu ở lại, có gì nhạt đâu.
+| Ai gần ai, hỏi không lâu:
+| Chẳng cần số dặm, nhìn màu biết ngay.
+| Nhà kia cũng giống nhà này,
+| Cùng chung một dải, xưa nay công bằng.
 :::
 
-Muốn thấy các dải quả có biết thêm điều gì đó, ta làm một tấm bảng thứ hai. Trong truyện đầu tiên có chiếc kính ngắm đặt bên con đường vô tận, và khoảng cách giữa hai ngôi nhà là góc giữa chúng. Cây thước ấy cho đúng các tập mở như ki-lô-mét. Giờ hãy xem những cặp nhà cách nhau $1$ ki-lô-mét.
+Để thấy các dải quả thật biết nhiều hơn, ta làm một tấm bảng thứ hai. Trong truyện đầu tiên có chiếc kính ngắm đặt bên con đường vô tận, và khoảng cách giữa hai ngôi nhà là góc giữa chúng. Cây thước ấy cho đúng các tập mở như ki-lô-mét. Giờ hãy xem những cặp nhà cách nhau $1$ ki-lô-mét.
 
 | Từ nhà | tới nhà | trên đường | theo kính ngắm |
 |---:|---:|---:|---:|
@@ -45,48 +45,48 @@ Trên tấm bảng của kính ngắm, dải gồm mọi cặp cách nhau dướ
 
 ![Hình 2. Hai tấm bảng của cùng một con đường. Bên trái là các cặp cách nhau dưới 1 ki-lô-mét, bên phải là các cặp cách nhau dưới 10 độ.](figs/02-vi.svg)
 
-## Luật cho người không có con số
+## Không còn con số thì theo luật nào?
 
-Không còn con số nào thì làm sao biết một miếng vải tô màu là tấm bảng nói ai gần ai, chứ không phải khăn trải bàn? Giáo sư Abel hỏi câu ấy từ phía sau dây phơi. Alice ghi ra những gì các dải của một cây thước làm được, rồi gạch cây thước đi. Còn lại ba luật.
+Số đã trôi hết thì lấy gì để biết miếng vải tô màu này là bảng khoảng cách, chứ không phải khăn trải bàn? Giáo sư Abel hỏi vọng ra từ sau dây phơi. Alice lấy bút ghi lại những điều luôn đúng với các dải của một cây thước, rồi gạch bỏ chữ "thước". Trên giấy còn lại ba luật.
 
-1. Đường chéo phải có màu. Ai cũng ở gần chính mình.
-2. Gấp một dải qua đường chéo thì lại được một dải. Nếu $x$ gần $y$ thì $y$ gần $x$.
-3. Mỗi dải đều có một dải bằng nửa nó: đi hai bước trong dải hẹp thì chưa ra khỏi một bước của dải rộng.
+1. Đường chéo luôn có màu. Ai cũng ở gần chính mình.
+2. Gấp tấm vải theo đường chéo thì mặt kia của mỗi dải cũng là một dải. Nếu $x$ gần $y$ thì $y$ gần $x$.
+3. Dải nào cũng có một dải bằng một nửa của nó: đi liền hai bước trong dải hẹp thì vẫn chưa ra khỏi dải rộng.
 
-Luật thứ ba làm phần việc chính. Có thước thì giữ luật này không khó. Hai bước, mỗi bước ngắn hơn $\frac12$, cộng lại ngắn hơn $1$, vì đi vòng không bao giờ ngắn hơn đi thẳng. Không có thước thì từ điều đó chỉ còn lại đúng luật này.
+Quan trọng nhất là luật thứ ba. Khi còn thước thì luật này dễ hiểu. Bước đầu chưa tới $\frac12$, bước sau cũng chưa tới $\frac12$, vậy đi cả hai bước vẫn chưa tới $1$, vì đường thẳng không bao giờ dài hơn đường vòng. Bỏ thước đi, điều ấy chỉ còn sót lại ở luật này.
 
-![Hình 3. Luật thứ ba. Từ x tới y và từ y tới z là hai bước trong dải hẹp. Khi đó cặp gồm x và z nằm trong dải rộng.](figs/03-vi.svg)
+![Hình 3. Luật thứ ba. Hai cặp (x; y) và (y; z) là hai bước trong dải hẹp. Khi đó cặp (x; z) nằm trong dải rộng. Bên phải là hai bước ấy trên đường.](figs/03-vi.svg)
 
-Còn hai luật nữa để giữ cho mọi thứ ngăn nắp. Tập nào gồm các cặp mà chứa một dải thì cũng được tính là dải, và phần chung của hai dải là một dải. Điều này ta đã gặp ở những cái rây trong Chương 8: các dải làm thành một **bộ lọc**. Một họ các tập gồm các cặp mà giữ đủ những luật trên gọi là một **cấu trúc đều**, và xứ có một cấu trúc như thế gọi là một **không gian đều**. Mỗi tập trong họ ấy gọi là một **entourage**. Đó là từ tiếng Pháp chỉ những người ở quanh một ai đó.
+Phải thêm hai luật nữa. Tập các cặp nào chứa trọn một dải cũng được coi là dải, và phần chung của hai dải cũng là một dải. Họ tập nào theo hai luật này và không có tập rỗng thì gọi là **bộ lọc**. Ở Chương 8 nó là cái rây. Chẳng hạn, hãy lấy mọi tập số nguyên chứa tất cả các số kể từ một số nào đó. Phần chung của "từ $10$ trở đi" và "từ $50$ trở đi" là "từ $50$ trở đi". Một bộ lọc gồm các tập cặp mà theo cả ba luật đầu thì gọi là **cấu trúc đều**, và xứ có một cấu trúc như thế là **không gian đều**. Mỗi tập trong bộ lọc ấy gọi là một **entourage**, từ tiếng Pháp chỉ những người vây quanh một ai đó.
 
-Chữ "dải" chỉ là cách ta hình dung. Theo luật ngăn nắp thứ nhất, tập mọi cặp có $|x-y|<1+|x|$ cũng là một entourage của con đường, dù trông nó há ra như mõm cá sấu. Nó chứa dải $|x-y|<1$, và thế là đủ.
+Gọi là "dải" cho dễ hình dung, chứ entourage có thể có chỗ phình ra rất rộng. Tập mọi cặp có $|x-y|<1+|x|$ há ra như mõm cá sấu, nhưng theo luật thứ nhất trong hai luật thêm này, nó vẫn là một entourage của con đường, vì bên trong có dải $|x-y|<1$. Chỉ cần tìm thấy một dải nằm trong là đủ.
 
 ## Bốn ngôi nhà
 
 Nếu chỉ có bốn ngôi nhà mang số $1;2;3;4$ thì các luật này có còn nghĩa gì không? Oliver tô một tấm bảng mười sáu ô. Theo cậu, hai nhà là gần nếu chúng sát vách nhau, hoặc là cùng một nhà. Làng nào mà chẳng thế.
 
-Đường chéo có màu, và gấp bảng lại thì khớp. Nhưng bảng của Oliver không có dải bằng nửa. Nhà $1$ gần nhà $2$, nhà $2$ gần nhà $3$, nên đi hai bước là tới nhà $3$, mà nhà $3$ lại không gần nhà $1$. Nếu đây là dải hẹp nhất ta có, luật thứ ba bị phạm. Ngoài đời ta vẫn sống như vậy và gọi đó là hàng xóm. Trong một không gian đều thì không được.
+Đường chéo có màu, và gấp bảng lại thì khớp. Nhưng bảng của Oliver không có dải nào bằng một nửa. Nhà $1$ gần nhà $2$, nhà $2$ gần nhà $3$, nên đi hai bước là tới nhà $3$, mà nhà $3$ lại không gần nhà $1$. Nếu đây là dải hẹp nhất ta có, luật thứ ba bị phạm. Ngoài đời ta vẫn sống như vậy và gọi đó là hàng xóm. Trong một không gian đều thì không được.
 
-Alice tô một tấm khác. Cô xếp nhà $1$ và nhà $2$ vào một khu, nhà $3$ và nhà $4$ vào khu kia, rồi coi hai nhà là gần nếu chúng ở cùng khu. Đi hai bước hay một trăm bước cũng không ra khỏi khu. Dải này tự nó là nửa của nó.
+Alice tô một tấm khác. Cô xếp nhà $1$ và nhà $2$ vào một khu, nhà $3$ và nhà $4$ vào khu kia, rồi coi hai nhà là gần nếu chúng ở cùng khu. Đi hai bước hay một trăm bước cũng không ra khỏi khu. Dải này là một nửa của chính mình.
 
-![Hình 4. Hai tấm bảng của bốn ngôi nhà. Bên trái, đi hai bước từ nhà 1 tới nhà 3, mà ô ấy không có màu. Bên phải, không ai ra khỏi khu của mình.](figs/04-vi.svg)
+![Hình 4. Hai tấm bảng của bốn ngôi nhà. Bên trái, đi hai bước từ nhà 1 tới nhà 3, mà ô ấy không có màu. Bên phải, không ai ra khỏi khu của mình. Ở cả hai bảng, đường chéo tô đậm hơn.](figs/04-vi.svg)
 
-| Tấm bảng của bốn nhà | 1 đường chéo | 2 gấp lại | 3 bằng nửa |
+| Tấm bảng của bốn nhà | 1 đường chéo | 2 gấp lại | 3 một nửa |
 |---|---|---|---|
 | sát vách | có | có | không |
 | hai khu $\{1;2\}$ và $\{3;4\}$ | có | có | có |
 | chỉ có đường chéo | có | có | có |
 | cả mười sáu ô | có | có | có |
 
-Khi số nhà hữu hạn thì không còn kiểu nào khác. Lúc ấy phần chung của mọi dải cũng là một dải, dải hẹp nhất, nên nó phải tự là nửa của nó. Ai đi từng bước mà tới được thì vốn đã ở gần, và các nhà chia thành từng khu. Bốn ngôi nhà chia thành khu được theo $15$ cách, nên có $15$ cấu trúc đều. Con đường vô tận thì khác, ở đó dưới mỗi dải lại có một dải hẹp hơn, cứ thế mãi.
+Khi số nhà hữu hạn thì không còn kiểu nào khác. Lúc ấy phần chung của mọi dải cũng là một dải, dải hẹp nhất, nên nó phải là một nửa của chính mình. Vậy nhà nào đi từng bước mà tới được thì vốn đã ở gần, và làng chia thành từng khu. Bốn ngôi nhà chia thành khu được theo $15$ cách, nên có $15$ cấu trúc đều. Con đường vô tận thì khác, ở đó dưới mỗi dải lại có một dải hẹp hơn, cứ thế mãi.
 
 ::: {.verse}
 **Sát vách của sát vách**
 
-| Nhà tôi sát nhà anh,
-| Nhà anh sát nhà chị.
-| Sát thêm nghìn lần nữa,
-| Ra tới biển, ai nghĩ!
+| Nhà tôi sát nhà ông,
+| Nhà ông sát nhà bà.
+| Cứ sát thêm nghìn lượt,
+| Ai ngờ tới biển xa!
 |
 | Muốn đi liền hai bước
 | Mà vẫn ở gần nhau,
@@ -96,7 +96,7 @@ Khi số nhà hữu hạn thì không còn kiểu nào khác. Lúc ấy phần c
 
 ## Tấm bảng đã giặt làm được gì
 
-Ông Baire đã nguôi nguôi. Ông kể ra ba việc trước đây ông vẫn làm bằng các con số, và hóa ra cả ba chưa bao giờ cần tới chúng.
+Ông Baire đã nguôi nguôi. Ông kể ra ba việc mà xưa nay ông cứ tưởng phải có con số mới làm được. Hóa ra chỉ cần các dải.
 
 Việc thứ nhất là một lời hứa có hiệu lực ở mọi nơi. Một cỗ máy biến $x$ thành $f(x)$ là liên tục nếu những nơi gần nhau được đưa tới những nơi gần nhau, nhưng gần bao nhiêu mới đủ thì mỗi nơi có thể một khác. Nó **liên tục đều** nếu một dải là đủ cho tất cả: với mỗi dải $V$ ở cửa ra, có một dải $U$ ở cửa vào sao cho mọi cặp trong $U$ đều được đưa tới một cặp trong $V$. Máy nhân đôi thuộc loại này. Máy $x^2$ trên con đường vô tận thì không, cứ xem một bước dài $0{,}1$ là thấy.
 
@@ -104,7 +104,7 @@ Việc thứ nhất là một lời hứa có hiệu lực ở mọi nơi. Một
 |---|---:|---:|---:|
 | qua máy $x^2$ thành | 0,21 | 2,01 | 20,01 |
 
-Việc thứ hai là phép thử cho một chuyến đi. Trong một dãy Cauchy, kể từ một chặng nào đó, mọi chặng đều gần nhau. Ta gọi tập các chặng ấy là $A$. Mọi cặp gồm hai chặng của $A$ làm thành tập $A\times A$, và trên tấm bảng chúng nằm trong một hình vuông có đường chéo trùng với đường chéo của bảng. Phép thử vì thế nói rằng: dải nào cũng chứa lọt một hình vuông như vậy, miễn là ta bỏ đi đủ nhiều chặng đầu. Nếu không có danh sách các chặng, ta lấy một bộ lọc như ở Chương 8, tức cái rây có mắt mỗi lúc một nhỏ. Đó là **bộ lọc Cauchy** nếu với mỗi dải, bộ lọc có một tập $A$ mà $A\times A$ nằm lọt trong dải ấy.
+Việc thứ hai là phép thử cho một chuyến đi. Trong một dãy Cauchy, kể từ một chặng nào đó, mọi chặng đều gần nhau. Ta gọi tập các chặng ấy là $A$. Mọi cặp gồm hai chặng của $A$ làm thành tập $A\times A$, và trên tấm bảng chúng nằm trong một hình vuông đặt trên đường chéo của bảng. Phép thử vì thế nói rằng: dải nào cũng chứa lọt một hình vuông như vậy, miễn là ta bỏ đi đủ nhiều chặng đầu. Nếu không có danh sách các chặng, ta lấy một bộ lọc. (Chuyến đi nào cũng cho một bộ lọc: mọi tập chứa tất cả các chặng kể từ một chặng nào đó.) Đó là **bộ lọc Cauchy** nếu với mỗi dải, bộ lọc có một tập $A$ mà $A\times A$ nằm lọt trong dải ấy.
 
 ![Hình 5. Phép thử cho một chuyến đi. Các chặng là 1/2, 3/4, 7/8 và cứ thế. Hình vuông của mọi chặng kể từ chặng thứ nhất không lọt vào dải các cặp cách nhau dưới 0,2, còn hình vuông của mọi chặng kể từ chặng thứ ba thì lọt.](figs/05-vi.svg)
 
@@ -117,17 +117,17 @@ Việc thứ ba là tính đầy đủ: bộ lọc Cauchy nào cũng tới đư�
 | Liên tục đều, Cauchy, đầy đủ | có | có | không |
 | Liên tục, tới nơi, liên thông, compact | có | có | có |
 
-Từ trái sang phải thì lúc nào cũng đi được. Thước cho ra các dải, các dải cho ra các tập mở. Mỗi bước quên đi một điều, và không có lối về nào để ta trông cậy.
+Từ trái sang phải thì lúc nào cũng đi được. Thước cho ra các dải, các dải cho ra các tập mở. Bước thứ nhất làm mất các con số, bước thứ hai làm mất cách so những nơi xa nhau. Đừng trông mong có đường quay lại: con đường của ta chỉ có một họ tập mở, mà ta đã thấy hai họ dải khác nhau.
 
-## Những dải ở nơi chưa từng có thước
+## Dải mà không cần đo
 
-Có những xứ được tặng không các dải. Nếu trong xứ ấy ta cộng và trừ được, và cả hai phép đều liên tục, thì chỉ cần các vùng quanh số $0$. Lấy một vùng $V$ như thế và coi $x$ gần $y$ khi $y-x$ nằm trong $V$. Một vùng ở một nơi được mang tới mọi nơi. Bằng cách ấy, nhóm tô pô nào cũng có các dải, và do đó có cả bộ lọc Cauchy lẫn đầy đủ hóa.
+Có những xứ tự dưng mà có dải, chẳng ai phải đo gì. Xứ nào cộng và trừ được, và cả hai phép đều liên tục, thì gọi là một **nhóm tô pô**. Ở đó chỉ cần biết các vùng quanh số $0$. Lấy một vùng $V$ như thế và coi $x$ gần $y$ khi $y-x$ nằm trong $V$. Vậy là một vùng ở một nơi được mang đi khắp mọi nơi. Nhờ thế nhóm tô pô nào cũng có các dải và các bộ lọc Cauchy. Nó cũng có đầy đủ hóa: một xứ lớn hơn, có thêm chỗ cho mỗi bộ lọc Cauchy chưa tới được đâu.
 
-Đầy đủ hóa ra xứ nào thì còn tùy các dải. Trong Vương quốc Phân số ta cộng và trừ được. Với các vùng quen thuộc quanh $0$, ta được các dải quen thuộc, và đầy đủ hóa thì được đường thẳng thực. Nhưng cũng vương quốc ấy còn có một tấm bảng khác. Hãy chọn số $5$. Hai phân số là gần nếu hiệu của chúng bằng $5$ nhân với một phân số không có thừa số $5$ ở mẫu, gần hơn nữa nếu là $25$ nhân với một phân số như thế, rồi $125$, và cứ thế. Trên tấm bảng này, $7$ và $132$ là hàng xóm thân, vì hiệu của chúng bằng $125$, còn $7$ và $8$ là người lạ.
+Đầy đủ hóa ra xứ nào thì còn tùy các dải. Trong Vương quốc Phân số ta cộng và trừ được. Với các vùng quen thuộc quanh $0$, ta được các dải quen thuộc, và đầy đủ hóa thì được đường thẳng thực. Nhưng cũng vương quốc ấy còn có một tấm bảng khác. Hãy chọn số $5$ và bắt đầu với các số nguyên. Hai số là gần nếu hiệu của chúng chia hết cho $5$, gần hơn nữa nếu hiệu chia hết cho $25$, rồi cho $125$, và cứ thế. Trên tấm bảng này, $7$ và $132$ là hàng xóm thân, vì $132-7=125$, còn $7$ và $8$ là người lạ. Với các phân số, luật vẫn vậy. Ta coi $\frac{25}3$ là chia hết cho $25$, vì nó bằng $25$ nhân với $\frac13$, mà mẫu của $\frac13$ không có thừa số $5$.
 
-![Hình 6. Tấm bảng của số 5, vẽ cho các nhà từ 0 tới 49. Màu cam là các cặp có hiệu chia hết cho 5, màu đậm là các cặp có hiệu chia hết cho 25. Đường chéo vẫn còn đó, nhưng chẳng có gì trông giống một dải nữa.](figs/06-vi.svg)
+![Hình 6. Tấm bảng của số 5, vẽ cho các nhà từ 0 tới 49. Màu cam là các cặp có hiệu chia hết cho 5, màu đen là các cặp có hiệu chia hết cho cả 25. Đường chéo vẫn còn đó, nhưng chẳng có gì trông giống một dải nữa.](figs/06-vi.svg)
 
-Cả ba luật đều được giữ, và luật thứ ba chẳng tốn công gì: hai hiệu cùng chia hết cho $25$ thì tổng của chúng cũng vậy. Chưa bao giờ các phân số ở xa ki-lô-mét đến thế, vậy mà ta vẫn hỏi được chuyến đi nào tới nơi. Hãy xem chuyến này.
+Cả ba luật đều được giữ, và luật thứ ba chẳng tốn công gì: hai hiệu cùng chia hết cho $25$ thì tổng của chúng cũng vậy. Khoảng cách này chẳng còn dính dáng gì tới ki-lô-mét, vậy mà ta vẫn hỏi được chuyến đi nào tới nơi. Hãy xem chuyến này.
 
 | Chặng $x$ | hiệu với chặng trước | $x^2+1$ |
 |---:|---:|---|
@@ -137,13 +137,17 @@ Cả ba luật đều được giữ, và luật thứ ba chẳng tốn công g�
 | 182 | $125$ | $33\,125=625\cdot53$ |
 | 2057 | $1875=625\cdot3$ | $4\,231\,250=3125\cdot1354$ |
 
-Ta đi tiếp mãi được, mỗi hàng thêm ít nhất một thừa số $5$. (Vì sao lúc nào cũng có số tiếp theo thì phải chứng minh, và ta bỏ qua phần ấy.) Vậy đây là một dãy Cauchy theo tấm bảng của số $5$. Nơi nó tới phải là một ngôi nhà mà bình phương của địa chỉ bằng $-1$, và không phân số nào như thế. Lại một chỗ trống ở cuối một chuyến đi không chê vào đâu được. Đầy đủ hóa để lấp những chỗ trống này, ta được **các số 5-adic**. Đó là một xứ khác hẳn đường thẳng thực, dù được dựng từ cùng các phân số, theo cùng một cách. Chỉ có các dải là khác.
+Ta đi tiếp mãi được, mỗi hàng thêm ít nhất một thừa số $5$. (Vì sao lúc nào cũng có số tiếp theo thì phải chứng minh, và ta bỏ qua phần ấy.) Vậy đây là một dãy Cauchy theo tấm bảng của số $5$. Nơi nó tới phải là một ngôi nhà mà bình phương của địa chỉ bằng $-1$, và không phân số nào như thế. Lại một chỗ trống ở cuối một chuyến đi không chê vào đâu được. Đầy đủ hóa để lấp những chỗ trống này, ta được **các số 5-adic**. Đó là một xứ khác hẳn đường thẳng thực, dù được dựng từ cùng các phân số, theo cùng một cách. Chỉ có các dải là khác. Trong số học, những số này giúp ta biết một phương trình có nghiệm nguyên hay không.
 
-Vậy những xứ nào có thể có dải? Nếu một xứ Hausdorff có cấu trúc đều thì ở đó ta vẽ tranh được: với mỗi tập đóng và mỗi nơi nằm ngoài nó, có một hàm liên tục bằng $0$ tại nơi ấy và bằng $1$ trên tập đóng. Những xứ như thế gọi là hoàn toàn chính quy. Chiều ngược lại cũng đúng. Khi có đủ tranh, mỗi bức tranh $f$ cho ta các dải gồm mọi cặp có $|f(x)-f(y)|<\varepsilon$, và những dải ấy cùng các phần chung của chúng trả lại đúng các tập mở. Chiều thứ nhất có chứng minh dài hơn, và ta bỏ qua.
+## Những xứ nào có thể có dải?
 
-Lại có những xứ có dải mà không ai làm nổi cho nó một cây thước. Lấy mỗi số thực một công tắc đèn. Một điểm của xứ này cho biết từng công tắc đang bật hay tắt. Hai điểm là gần nếu chúng giống nhau ở một danh sách hữu hạn các công tắc, và mỗi danh sách hữu hạn cho một dải. Giả sử có cây thước cho đúng các tập mở ấy. Hãy nhìn điểm mà mọi công tắc đều tắt, và vùng gồm các điểm cách nó dưới $1$, rồi dưới $\frac12$, dưới $\frac13$, và cứ thế. Mỗi vùng có một danh sách hữu hạn, và ai tắt hết các công tắc trong danh sách thì ở trong vùng. Ta nối các danh sách ấy lại, cái này sau cái kia. Chúng thành một danh sách dài, mà không danh sách nào chứa hết mọi số thực, nên có một công tắc không nằm trong danh sách nào cả. Bạn hãy bật riêng công tắc ấy. Điểm mới nằm trong mọi vùng. Khoảng cách từ nó tới điểm đầu nhỏ hơn mọi $\frac1n$, tức là bằng $0$, dù đó là hai điểm khác nhau. Không cây thước nào nói như vậy. Xứ này được viết là $\{0;1\}^{\mathbb R}$.
+Hãy coi một hàm liên tục là một bức tranh vẽ lên xứ ấy. Mỗi nơi nhận một sắc xám, từ $0$ là trắng tới $1$ là đen, và không chỗ nào đổi màu đột ngột. Nếu một xứ Hausdorff có cấu trúc đều thì ở đó có rất nhiều tranh: với mỗi tập đóng và mỗi nơi nằm ngoài nó, có một bức để trắng nơi ấy và tô đen cả tập đóng. Những xứ như thế gọi là **hoàn toàn chính quy**. Chiều ngược lại cũng đúng. Khi có đủ tranh, mỗi bức tranh $f$ cho ta các dải gồm mọi cặp có $|f(x)-f(y)|<\varepsilon$, và những dải ấy cùng các phần chung của chúng trả lại đúng các tập mở. Chiều thứ nhất có chứng minh dài hơn, và ta bỏ qua.
 
-![Hình 7. Các công tắc. Những danh sách của vùng 1, vùng 1/2, vùng 1/3 và cứ thế để sót một công tắc. Điểm chỉ bật riêng công tắc này nằm trong mọi vùng.](figs/07-vi.svg)
+Lại có những xứ có dải mà không ai làm nổi một cây thước cho hợp. Lấy mỗi số thực một công tắc đèn. Một điểm của xứ này cho biết từng công tắc đang bật hay tắt. Mỗi danh sách hữu hạn các công tắc cho một dải: mọi cặp điểm giống nhau ở các công tắc trong danh sách ấy.
+
+Giả sử có cây thước cho đúng các tập mở ấy. Hãy nhìn điểm mà mọi công tắc đều tắt, và vùng gồm các điểm cách nó dưới $1$, rồi dưới $\frac12$, dưới $\frac13$, và cứ thế. Vùng nào cũng mở, nên có một danh sách hữu hạn mà hễ tắt hết các công tắc trong đó thì ở trong vùng. Ta nối các danh sách ấy lại, cái này sau cái kia. Chúng thành một danh sách dài, mà không danh sách nào chứa hết mọi số thực, nên có một công tắc không nằm trong danh sách nào cả. Bạn hãy bật riêng công tắc ấy. Điểm mới nằm trong mọi vùng. Khoảng cách từ nó tới điểm đầu nhỏ hơn mọi $\frac1n$, tức là bằng $0$, dù đó là hai điểm khác nhau. Thước nào mà lại thế được! Xứ này được viết là $\{0;1\}^{\mathbb R}$, nghĩa là với mỗi số thực ta chọn $0$ hoặc $1$.
+
+![Hình 7. Các công tắc. Mỗi vùng có một danh sách hữu hạn, và ai tắt hết các công tắc trong danh sách thì ở trong vùng. Gộp mọi danh sách lại vẫn sót một công tắc. Điểm chỉ bật riêng công tắc này nằm trong mọi vùng.](figs/07-vi.svg)
 
 ## Con đường đã đi
 
@@ -167,7 +171,7 @@ Lại có những xứ có dải mà không ai làm nổi cho nó một cây th�
 >
 > **Định lý.** Tô pô của một không gian Hausdorff sinh ra từ một cấu trúc đều khi và chỉ khi không gian ấy hoàn toàn chính quy.
 
-Cách đọc các ký hiệu: $X\times X$ là tập mọi cặp. $V\circ V$ là tập mọi cặp $(x;z)$ mà có một $y$ với $(x;y)\in V$ và $(y;z)\in V$, tức là đi hai bước của $V$. Trong một nhóm viết bằng dấu $+$, $x^{-1}y$ chính là $y-x$, và phần tử trung hòa là $0$. Một bộ lọc trên $X\times X$ là một họ các tập gồm các cặp, không có tập rỗng, và hễ có một tập thì có mọi tập lớn hơn, hễ có hai tập thì có phần chung của chúng.
+Cách đọc các ký hiệu: $X\times X$ là tập mọi cặp, $\Delta$ là chữ delta, chỉ đường chéo, còn $U^{-1}$ là $U$ gấp qua đường chéo. $V\circ V$ là tập mọi cặp $(x;z)$ mà có một $y$ với $(x;y)\in V$ và $(y;z)\in V$, tức là đi hai bước của $V$. Phần tử trung hòa của một nhóm là phần tử không làm thay đổi gì. Trong một nhóm viết bằng dấu $+$, đó là $0$, còn $x^{-1}y$ chính là $y-x$. Một bộ lọc trên $X\times X$ là một họ các tập gồm các cặp, không có tập rỗng, và hễ có một tập thì có mọi tập lớn hơn, hễ có hai tập thì có phần chung của chúng.
 
 Nếu phần chung của mọi entourage chỉ là đường chéo thì hai nơi bất kỳ phân biệt được với nhau, và không gian là Hausdorff. Hai khu nhà của Alice là một ví dụ mà điều này không đúng.
 
@@ -176,7 +180,7 @@ Nếu phần chung của mọi entourage chỉ là đường chéo thì hai nơi
 | Ý | Hình để nhớ | Dùng để làm gì |
 |---|---|---|
 | Entourage | Dải dọc theo đường chéo của tấm bảng | Gần theo cùng một nghĩa ở mọi nơi |
-| Ba luật | Đường chéo, gấp lại, bằng nửa | Nói tới gần nhau mà không cần con số |
+| Ba luật | Đường chéo, gấp lại, một nửa | Nói tới gần nhau mà không cần con số |
 | Lát cắt $U[x]$ | Từ $x$ đi lên và nhìn màu | Lấy lại các tập mở |
 | Liên tục đều | Một dải cho cả con đường | Lời hứa có hiệu lực ở mọi nơi |
 | Bộ lọc Cauchy | Hình vuông lọt trong dải | Thử các chuyến đi mà không có thước |
@@ -190,11 +194,11 @@ Nếu phần chung của mọi entourage chỉ là đường chéo thì hai nơi
 3. Cỗ máy $f(x)=\frac1x$ chạy trên con đường từ $0$ tới $1$, không kể hai đầu. Với mỗi dải ở cửa vào, dù hẹp đến đâu, hãy tìm trong dải ấy hai nơi mà kết quả cách nhau hơn $1$.
 
 ::: {.answers}
-**Lời giải.** 1. Luật thứ ba. Từ nhà $1$ tới nhà $3$ rồi từ nhà $3$ tới nhà $5$ là hai bước, mà giữa nhà $1$ và nhà $5$ có tới ba nhà. Hai luật đầu vẫn được giữ. 2. Các hiệu là $-1$; $25$; $50$ và $625$. Số cuối chia được cho $5$ bốn lần, nên $627$ gần nhất. $27$ và $52$ gần như nhau, cùng ở mức $25$, còn $1$ là người lạ. 3. Lấy $\frac1n$ và $\frac1{n+2}$. Kết quả là $n$ và $n+2$, cách nhau $2$. Còn hai nơi ấy cách nhau chưa tới $\frac1n$, nên khi $n$ đủ lớn, chúng nằm lọt trong dải. Vậy trên con đường này $\frac1x$ liên tục mà không liên tục đều.
+**Lời giải.** 1. Luật thứ ba. Từ nhà $1$ tới nhà $3$ rồi từ nhà $3$ tới nhà $5$ là hai bước, mà giữa nhà $1$ và nhà $5$ có tới ba nhà. Hai luật đầu vẫn được giữ. 2. Các hiệu là $-1$; $25$; $50$ và $625$. Số cuối chia được cho $5$ bốn lần, nên $627$ gần nhất. $27$ và $52$ gần $2$ ngang nhau, cùng ở mức $25$, còn $1$ là người lạ. 3. Lấy $\frac1n$ và $\frac1{n+2}$. Kết quả là $n$ và $n+2$, cách nhau $2$. Còn hai nơi ấy cách nhau chưa tới $\frac1n$, nên khi $n$ đủ lớn, chúng nằm lọt trong dải. Vậy trên con đường này $\frac1x$ liên tục mà không liên tục đều.
 :::
 
 ## Ghi chú lịch sử
 
-**Đều mà không cần khoảng cách.** Các dải dọc theo đường chéo có từ một cuốn sách André Weil xuất bản năm 1937. Tên sách đã nói đủ cả hai điều: "Về các không gian có cấu trúc đều và về tô pô đại cương". Hai năm sau, J. H. C. Whitehead viết bài giới thiệu cuốn sách. Theo ông, mục đích của sách là tách ý niệm "đều", dùng cho tính liên tục và sự hội tụ, ra khỏi khoảng cách. Ông viết thêm rằng bắt một tô pô phải sinh ra từ một metric là một điều hạn chế. Weil thuộc nhóm người cùng ký tên Nicolas Bourbaki trên các cuốn sách của mình. Một thành viên khác, Henri Cartan, về sau kể lại cách họ dựng số thực từ các phân số: đó là một trường hợp của việc đầy đủ hóa một nhóm tô pô, và việc này lại dựa trên việc đầy đủ hóa một không gian đều. Vậy là họ chỉ cần một bưu điện cho mọi loại địa chỉ.
+**Đều mà không cần khoảng cách.** Các dải dọc theo đường chéo có từ một cuốn sách André Weil xuất bản năm 1937. Tên sách đã nói đủ cả hai điều: "Về các không gian có cấu trúc đều và về tô pô đại cương". Hai năm sau, J. H. C. Whitehead viết bài giới thiệu cuốn sách. Theo ông, sách muốn nói về liên tục đều và hội tụ đều mà không cần đến khoảng cách. Ông viết thêm rằng bắt một tô pô phải sinh ra từ một metric là một điều hạn chế. Weil thuộc nhóm người cùng ký tên Nicolas Bourbaki trên các cuốn sách của mình. Một thành viên khác, Henri Cartan, về sau kể lại cách họ dựng số thực từ các phân số: đó là một trường hợp của việc đầy đủ hóa một nhóm tô pô, và việc này lại dựa trên việc đầy đủ hóa một không gian đều. Vậy ở đây đường thẳng thực cũng được dựng bằng các dải.
 
 *Nguồn: MacTutor History of Mathematics, "André Weil's books" (có bài của J. H. C. Whitehead) và "Bourbaki: the pre-war years".*

@@ -10,13 +10,13 @@ BAIRE = ('dealer', dict(coat='#4b6b62', hair='#4a3a2c'))
 TEXT = {
     'en': dict(
         wide='nearer than 1', narrow='nearer than 1/2', near='near to x', ground='nearer than 1 km', scope='nearer than 10°', side='near = side by side', block='near = same block',
-        strip='nearer than 0.2', stops=['1/2', '3/4', '7/8'], first='all stops from 1/2 on', third='all stops from 7/8 on', five='divided by 5', more='divided by 25',
+        strip='nearer than 0.2', stops=['1/2', '3/4', '7/8'], first='all stops from 1/2 on', third='all stops from 7/8 on', five='can be divided by 5', more='can be divided by 25',
         regions=['region 1', 'region 1/2', 'region 1/3'], dots='and so on', left='on no list', off='off', on='on',
         boxes=[('Ruler', ['How far is it', 'from x to y?']), ('Strips', ['uniformly continuous', 'Cauchy filter', 'complete']), ('Open sets', ['continuous', 'arriving', 'compact'])],
-        lost=['forgets', 'forgets'], what=['the numbers', 'to compare places'],
+        lost=['forgets', 'forgets'], what=[['the numbers'], ['to compare', 'places']],
         titles=['A cloth on a line with two strips along the diagonal and a vertical slice above x, and Baire beside it',
                 'Two charts. On the left a strip of the same width everywhere, on the right a strip that becomes wider and wider',
-                'A wide strip with a narrow strip inside. A staircase goes from the diagonal at x to y and to z, and the point (x, z) lies in the wide strip',
+                'A wide strip with a narrow strip inside. The points (x, y) and (y, z) lie in the narrow strip and the point (x, z) in the wide one',
                 'Two tables with four rows and four columns, on the left three diagonals are coloured, on the right two blocks of two by two',
                 'A strip along the diagonal and two squares on the diagonal. The large one sticks out of the strip and the small one lies inside',
                 'A square of fifty times fifty cells with many parallel lines in the direction of the diagonal',
@@ -27,10 +27,10 @@ TEXT = {
         strip='cách nhau dưới 0,2', stops=['1/2', '3/4', '7/8'], first='mọi chặng kể từ 1/2', third='mọi chặng kể từ 7/8', five='chia hết cho 5', more='chia hết cho 25',
         regions=['vùng 1', 'vùng 1/2', 'vùng 1/3'], dots='và cứ thế', left='không có trong danh sách nào', off='tắt', on='bật',
         boxes=[('Thước', ['Từ x tới y', 'bao xa?']), ('Dải', ['liên tục đều', 'bộ lọc Cauchy', 'đầy đủ']), ('Tập mở', ['liên tục', 'tới nơi', 'compact'])],
-        lost=['quên mất', 'quên mất'], what=['các con số', 'cách so hai nơi'],
+        lost=['quên mất', 'quên mất'], what=[['các con số'], ['cách so', 'hai nơi']],
         titles=['Tấm vải trên dây phơi có hai dải dọc theo đường chéo và một lát cắt đứng phía trên x, bên cạnh là ông Baire',
                 'Hai tấm bảng. Bên trái là dải rộng như nhau ở mọi chỗ, bên phải là dải càng lúc càng rộng',
-                'Một dải rộng, bên trong có dải hẹp. Bậc thang đi từ đường chéo ở x tới y rồi tới z, và điểm (x; z) nằm trong dải rộng',
+                'Một dải rộng, bên trong có dải hẹp. Hai điểm (x; y) và (y; z) nằm trong dải hẹp, điểm (x; z) nằm trong dải rộng',
                 'Hai bảng bốn hàng bốn cột, bên trái tô ba đường chéo, bên phải tô hai khu hai nhân hai',
                 'Một dải dọc theo đường chéo và hai hình vuông trên đường chéo. Hình lớn thò ra ngoài dải, hình nhỏ nằm gọn bên trong',
                 'Hình vuông năm mươi nhân năm mươi ô với nhiều đường song song theo hướng đường chéo',
@@ -103,14 +103,13 @@ def half(t, num):
     s.line(*p(0, 0), *p(2, 2), INK, 1.8)
     x, y, z = .55, 1, 1.42
     for v, name in ((x, 'x'), (y, 'y'), (z, 'z')):
-        s.text(p(v, 0)[0], 316, name, bold=True)
-        s.text(46, p(0, v)[1] + 5, name, bold=True)
-        s.line(*p(v, 0), *p(v, v), GREY, 1, '3 4')
-        s.line(*p(0, v), *p(v, v), GREY, 1, '3 4')
-        s.dot(*p(v, v), INK, 4)
-    s.arrow(*p(x, x), p(x, y)[0], p(x, y)[1] + 5, BLUE, 2.5)
-    s.arrow(*p(x, y), p(y, y)[0] - 4, p(y, y)[1], BLUE, 2.5)
-    s.arrow(*p(y, y), p(y, z)[0], p(y, z)[1] + 5, BLUE, 2.5)
+        if name != 'z':
+            s.text(p(v, 0)[0], 316, name, bold=True)
+        if name != 'x':
+            s.text(46, p(0, v)[1] + 5, name, bold=True)
+    for a, b in ((x, y), (y, z), (x, z)):
+        s.line(*p(a, 0), *p(a, b), GREY, 1, '3 4')
+        s.line(*p(0, b), *p(a, b), GREY, 1, '3 4')
     for q in ((x, y), (y, z)):
         s.dot(*p(*q), BLUE, 5.5)
     s.dot(*p(x, z), ORANGE, 7)
@@ -215,7 +214,8 @@ def switches(t, num):
         s.text(118, y + 5, name, at='end', size=15)
         s.line(X(0) - 10, y, X(12) + 10, y, PALE, 1.5)
         for m in row:
-            s.dot(X(m), y, BLUE, 7)
+            s.rect(X(m) - 7, y - 13, 14, 26, BLUE, INK, 1.4, r=4, opacity=.45)
+            s.dot(X(m), y + 6, INK, 4)
     s.text(X(3) + 21, 216, t['dots'], GREY, size=14)
     s.line(X(out), 80, X(out), 226, ORANGE, 2, '5 5')
     s.text(X(out), 248, t['left'], bold=True, size=15)
@@ -233,7 +233,7 @@ def way(t, num):
         if k < 2:
             s.arrow(x + 165, 95, x + 257, 95, INK, 2)
             s.text(x + 211, 78, t['lost'][k], size=14)
-            for m, words in enumerate(t['what'][k].split(' ', 1) if k == 0 else t['what'][k].rsplit(' ', 1)):
+            for m, words in enumerate(t['what'][k]):
                 s.text(x + 211, 118 + 18 * m, words, size=14)
     return s
 

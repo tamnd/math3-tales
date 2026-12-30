@@ -5,9 +5,9 @@ form: 2
 
 After eleven years on the road, Baire's coat was washed, and nobody had looked into the pockets first. What came out of the tub besides the coat was a square of cloth, and Baire turned pale when he saw it. It was his chart of distances.
 
-Good road books have such a chart on the last page. The places of the road stand along the lower edge, and the same places stand again along the left edge, from below to above. If you want to know how far it is from the place $x$ to the place $y$, go to the right as far as $x$ and up as far as $y$. There stands the number. On Baire's chart, somebody had also coloured the numbers with care: orange for all distances under $1$ kilometre, a darker orange for all under half a kilometre, and so on. The numbers had gone down the drain. The colours were fast.
+Good road books have such a chart on the last page. The places of the road stand along the lower edge, and the same places stand again along the left edge, from below to above. If you want to know how far it is from the place $x$ to the place $y$, go to the right as far as $x$ and up as far as $y$. There stands the number. On Baire's chart, somebody had also coloured the numbers with care: orange for all distances under $1$ kilometre, a darker orange for all under half a kilometre, and so on. The numbers had gone down the drain. The colours had stayed.
 
-Oliver, who had done the washing, asked what the chart was still good for. This is the question that he had asked himself the evening before, only that he had not yet known how one gets rid of the numbers.
+Oliver, who had done the washing, asked what the chart was still good for. The evening before, he had asked for something between the ruler and the open sets. He did not know yet that he had just pulled it out of the tub.
 
 ## What the colour still knows
 
@@ -23,9 +23,9 @@ But the strips know more. A list of open sets can say of one place what it means
 **The Chart That Was Washed**
 
 | The numbers all went down the drain,
-|     The coloured stripes stayed on.
+|     The stripes are here to stay.
 | I know who's near me, all the same,
-|     Although the miles are gone.
+|     Though not how far away.
 |
 | And what is near for me, right here,
 |     Is near for you, out there.
@@ -56,13 +56,13 @@ If there are no numbers any more, how does one know that a coloured cloth is a c
 2. A strip that is folded over the diagonal is a strip again. If $x$ is near to $y$, then $y$ is near to $x$.
 3. For each strip there is one that is half of it: two steps in the narrow strip make at most one step in the wide one.
 
-The third rule does the work. With a ruler it is easy to keep. Two steps, each shorter than $\frac12$, are together shorter than $1$, since a detour is never shorter than the direct way. Without a ruler it is all that is left of this law.
+The third rule does the work. With a ruler it is easy to keep. Two steps, each shorter than $\frac12$, are together shorter than $1$, since a detour is never shorter than the direct way. Take the ruler away, and this rule is all that is left of the detour.
 
-![Figure 3. The third rule. From x to y and from y to z are steps in the narrow strip. The pair of x and z then lies in the wide strip.](figs/03-en.svg)
+![Figure 3. The third rule. The pairs (x, y) and (y, z) are steps in the narrow strip. The pair (x, z) then lies in the wide strip. On the right, the same steps on the road.](figs/03-en.svg)
 
-Two more rules are for the housekeeping. A set of pairs that contains a strip counts as a strip too, and the common part of two strips is a strip. We know this from the sieves of Chapter 8: the strips form a **filter**. A collection of sets of pairs that keeps all these rules is called a **uniform structure**, and a land with one is a **uniform space**. The sets of pairs in it are called **entourages**, a French word for the people around somebody.
+Two more rules are needed. A set of pairs that contains a strip counts as a strip too, and the common part of two strips is a strip. A collection that keeps these two rules, and has not got the empty set in it, is called a **filter**. We met it as a sieve in Chapter 8. For example, take all sets of whole numbers that contain every number from some number on. The common part of "from $10$ on" and "from $50$ on" is "from $50$ on". A collection of sets of pairs that is a filter and keeps the first three rules is called a **uniform structure**, and a land with one is a **uniform space**. The sets of pairs in it are called **entourages**, a French word for the people around somebody.
 
-"Strip" is only our picture. Because of the first rule of housekeeping, the set of all pairs with $|x-y|<1+|x|$ is an entourage of the road too, though it gapes like the mouth of a crocodile. It contains the strip $|x-y|<1$, and that is enough.
+"Strip" is only our picture. An entourage may be much wider in some places. The set of all pairs with $|x-y|<1+|x|$ opens like the mouth of a crocodile, and it is an entourage of the road, because the strip $|x-y|<1$ is inside. One only has to look for a strip in it.
 
 ## Four houses
 
@@ -72,7 +72,7 @@ The diagonal is coloured, and the chart can be folded. But Oliver's chart has no
 
 Alice coloured another chart. She put $1$ and $2$ in one block, $3$ and $4$ in another, and called two houses near if they are in the same block. Two steps, or a hundred, do not lead out of a block. This strip is its own half.
 
-![Figure 4. Two charts of four houses. On the left, two steps lead from house 1 to house 3, which is not coloured. On the right, nobody leaves the block.](figs/04-en.svg)
+![Figure 4. Two charts of four houses. On the left, two steps lead from house 1 to house 3, which is not coloured. On the right, nobody leaves the block. The diagonal is darker in both.](figs/04-en.svg)
 
 | Chart of four houses | 1 diagonal | 2 fold | 3 half |
 |---|---|---|---|
@@ -88,8 +88,8 @@ For finitely many houses there is nothing else. The common part of all strips is
 
 | "I'm near to you, you're near to him,
 |     So he is near to me."
-| Say this a thousand times or so,
-|     And you are in the sea.
+| Go on like this from door to door,
+|     You end up in the sea.
 |
 | So if you want to take two steps
 |     And still be by my side,
@@ -99,7 +99,7 @@ For finitely many houses there is nothing else. The common part of all strips is
 
 ## What one can do with a washed chart
 
-Baire had calmed down a little. He asked for three things that he used to do with the numbers, and it turned out that he had never needed them.
+Baire had calmed down a little. He asked for three things for which he had always thought one needs the numbers. It turned out that the strips were enough.
 
 The first was a promise that holds everywhere. A machine that turns $x$ into $f(x)$ is continuous if near places go to near places, but how near is near enough may be different at each place. It is **uniformly continuous** if one strip is enough for all: for each strip $V$ at the exit there is a strip $U$ at the entrance, and all pairs in $U$ go to pairs in $V$. The machine that doubles is of this kind. The machine $x^2$ on the endless road is not, as a step of $0.1$ shows.
 
@@ -107,7 +107,7 @@ The first was a promise that holds everywhere. A machine that turns $x$ into $f(
 |---|---:|---:|---:|
 | what $x^2$ makes of it | 0.21 | 2.01 | 20.01 |
 
-The second was the test for a walk. In a Cauchy walk, all stops from some stop on are near to each other. Call these stops $A$. Then all pairs of two stops from $A$ are a set $A\times A$, and on the chart they lie in a square on the diagonal. So the test says: for each strip, some square of late stops fits into it. If one has no list of stops, one takes a filter as in Chapter 8, a sieve with finer and finer meshes. It is a **Cauchy filter** if for each strip it has a set $A$ such that $A\times A$ fits into the strip.
+The second was the test for a walk. In a Cauchy walk, all stops from some stop on are near to each other. Call these stops $A$. Then all pairs of two stops from $A$ are a set $A\times A$, and on the chart they lie in a square on the diagonal. So the test says: for each strip, some square of late stops fits into it. If one has no list of stops, one takes a filter instead. (The walk gives one: all sets that contain every stop from some stop on.) It is a **Cauchy filter** if for each strip it has a set $A$ such that $A\times A$ fits into the strip.
 
 ![Figure 5. The test for a walk. The stops 1/2, 3/4, 7/8 and so on. The square of all stops from the first one on does not fit into the strip of all pairs that are nearer than 0.2, but the square of all stops from the third one on does.](figs/05-en.svg)
 
@@ -120,17 +120,17 @@ The third was completeness: each Cauchy filter arrives at a place. For the strip
 | Uniformly continuous, Cauchy, complete | yes | yes | no |
 | Continuous, arriving, connected, compact | yes | yes | yes |
 
-From left to right one can always go. The ruler makes its strips, and the strips make their open sets. Something is forgotten in each step, and there is no way back that one could rely on.
+From left to right one can always go. The ruler makes its strips, and the strips make their open sets. The first step loses the numbers, and the second one loses the comparison of places that are far apart. One cannot simply go back: the road has one collection of open sets, and we have seen two collections of strips for it.
 
-## Strips where no ruler has ever been
+## Strips without measuring
 
-Some lands get their strips for nothing. If one can add and subtract in a land, and both are continuous, one needs only the regions around $0$. Take such a region $V$ and call $x$ and $y$ near if $y-x$ lies in $V$. One region at one place is carried to all places. Each topological group has strips in this way, and so it also has Cauchy filters and a completion.
+In some lands one gets strips and measures nothing. A land in which one can add and subtract, and both are continuous, is called a **topological group**. There one needs only the regions around $0$. Take such a region $V$ and call $x$ and $y$ near if $y-x$ lies in $V$. In this way one region at one place is carried to all places. So each topological group has strips and Cauchy filters. It also has a completion, a larger land with a place for each Cauchy filter that arrived nowhere.
 
-What the completion looks like depends on the strips. In the Kingdom of Fractions one can add and subtract. With the usual regions around $0$ one gets the usual strips, and their completion is the real line. But here is another chart of the same kingdom. Choose the number $5$. Two fractions are near if their difference is $5$ times a fraction without the factor $5$ below the line, nearer if it is $25$ times such a fraction, then $125$ times, and so on. On this chart $7$ and $132$ are near neighbours, because their difference is $125$, and $7$ and $8$ are strangers.
+What the completion looks like depends on the strips. In the Kingdom of Fractions one can add and subtract. With the usual regions around $0$ one gets the usual strips, and their completion is the real line. But here is another chart of the same kingdom. Choose the number $5$ and begin with whole numbers. Two of them are near if their difference can be divided by $5$, nearer if it can be divided by $25$, then by $125$, and so on. On this chart $7$ and $132$ are near neighbours, because $132-7=125$, and $7$ and $8$ are strangers. For fractions the rule is the same. One says that $\frac{25}3$ can be divided by $25$, since it is $25$ times $\frac13$, and below the line of $\frac13$ there is no factor $5$.
 
-![Figure 6. The chart for 5, for the houses 0 to 49. Light orange are the pairs whose difference can be divided by 5, and dark those whose difference can be divided by 25. The diagonal is there, but nothing looks like a strip any more.](figs/06-en.svg)
+![Figure 6. The chart for 5, for the houses 0 to 49. Orange are the pairs whose difference can be divided by 5, and black those whose difference can even be divided by 25. The diagonal is there, but nothing looks like a strip any more.](figs/06-en.svg)
 
-The three rules are kept, and the third one costs nothing: if two differences can be divided by $25$, their sum can be too. A fraction was never so far from a kilometre, and still it makes sense to ask which walks arrive. Look at this one.
+The three rules are kept, and the third one costs nothing: if two differences can be divided by $25$, their sum can be too. This nearness has nothing to do with kilometres any more, and still it makes sense to ask which walks arrive. Look at this one.
 
 | Stop $x$ | difference to the stop before | $x^2+1$ |
 |---:|---:|---|
@@ -140,13 +140,17 @@ The three rules are kept, and the third one costs nothing: if two differences ca
 | 182 | $125$ | $33125=625\cdot53$ |
 | 2057 | $1875=625\cdot3$ | $4231250=3125\cdot1354$ |
 
-One can go on like this for ever, with at least one more factor $5$ in each line. (That there is always a next number needs a proof, which we leave out.) So it is a Cauchy walk of the chart for $5$. It would have to arrive at a house whose number has the square $-1$, and no fraction is like that. Again there is an empty place at the end of a perfectly good walk. The completion that fills these places is called the **5-adic numbers**. It is a different land from the real line, though it was made from the same fractions, by the same method. Only the strips were different.
+One can go on like this for ever, with at least one more factor $5$ in each line. (That there is always a next number needs a proof, which we leave out.) So it is a Cauchy walk of the chart for $5$. It would have to arrive at a house whose number has the square $-1$, and no fraction is like that. Again there is an empty place at the end of a perfectly good walk. The completion that fills these places is called the **5-adic numbers**. It is a different land from the real line, though it was made from the same fractions, by the same method. Only the strips were different. In number theory these numbers help to find out whether an equation has solutions in whole numbers.
 
-Which lands can have strips at all? If a Hausdorff land has a uniform structure, one can paint in it: for each closed set and each place outside there is a continuous function that is $0$ at the place and $1$ on the set. Such lands are called completely regular. The other direction is also true. If there are enough such paintings, each painting $f$ gives strips, all pairs with $|f(x)-f(y)|<\varepsilon$, and these strips and their common parts give back the open sets. The first direction has a longer proof, and we leave it out.
+## Which lands can have strips?
 
-And there are lands with strips for which no ruler can ever be made. Take one light switch for each real number. A point of the land says for each switch whether it is on or off. Two points are near if they agree at some finite list of switches, and each finite list gives a strip. Suppose that a ruler had the same open sets. Look at the point where all switches are off, and at the region of all points nearer than $1$ to it, then nearer than $\frac12$, than $\frac13$, and so on. For each region there is a finite list of switches, and whoever has these off is inside. Put the lists one behind the other. They make one long list, and no list contains all real numbers, so some switch is on none of them. Turn on this switch and no other. The new point lies in every region. Its distance from the first point would be smaller than each $\frac1n$, so it would be $0$, although they are two different points. No ruler says that. This land is written $\{0,1\}^{\mathbb R}$.
+Think of a continuous function as a picture that is painted on the land. It gives each place a grey, from $0$ for white to $1$ for black, without a jump. If a Hausdorff land has a uniform structure, there are many pictures: for each closed set and each place outside there is one that is white at the place and black on the whole set. Such lands are called **completely regular**. The other direction is also true. If there are enough pictures, each picture $f$ gives strips, all pairs with $|f(x)-f(y)|<\varepsilon$, and these strips and their common parts give back the open sets. The first direction has a longer proof, and we leave it out.
 
-![Figure 7. The switches. The lists for the regions 1, 1/2, 1/3 and so on leave out a switch. The point with only this switch on lies in all the regions.](figs/07-en.svg)
+And there are lands with strips for which no ruler can ever be made. Take one light switch for each real number. A point of the land says for each switch whether it is on or off. Each finite list of switches gives a strip: all pairs of points that agree at the switches of this list.
+
+Suppose that a ruler had the same open sets. Look at the point where all switches are off, and at the region of all points nearer than $1$ to it, then nearer than $\frac12$, than $\frac13$, and so on. Each region is open, so it has a finite list of switches, and whoever has these off is inside. Put the lists one behind the other. They make one long list, and no list contains all real numbers, so some switch is on none of them. Turn on this switch and no other. The new point lies in every region. Its distance from the first point would be smaller than each $\frac1n$, so it would be $0$, although they are two different points. No ruler says that. This land is written $\{0,1\}^{\mathbb R}$, which means one choice of $0$ or $1$ for each real number.
+
+![Figure 7. The switches. Each region has a finite list, and whoever has the switches of this list off is in the region. The lists together leave out a switch. The point with only this switch on lies in all the regions.](figs/07-en.svg)
 
 ## The road so far
 
@@ -170,7 +174,7 @@ Baire folded the chart along the diagonal, where the second rule makes both halv
 >
 > **Theorem.** The topology of a Hausdorff space comes from a uniform structure exactly when the space is completely regular.
 
-How to read the signs: $X\times X$ is the set of all pairs. $V\circ V$ is the set of all pairs $(x,z)$ for which there is a $y$ with $(x,y)\in V$ and $(y,z)\in V$, so two steps of $V$. In a group written with $+$, $x^{-1}y$ is $y-x$, and the neutral element is $0$. A filter on $X\times X$ is a collection of sets of pairs, not containing the empty set, in which each larger set and each common part of two sets is a member too.
+How to read the signs: $X\times X$ is the set of all pairs, $\Delta$ is the letter delta and stands for the diagonal, and $U^{-1}$ is $U$ folded over the diagonal. $V\circ V$ is the set of all pairs $(x,z)$ for which there is a $y$ with $(x,y)\in V$ and $(y,z)\in V$, so two steps of $V$. The neutral element of a group is the one that changes nothing. In a group written with $+$ it is $0$, and $x^{-1}y$ is $y-x$. A filter on $X\times X$ is a collection of sets of pairs, not containing the empty set, in which each larger set and each common part of two sets is a member too.
 
 If the common part of all entourages is only the diagonal, any two places can be told apart, and the space is Hausdorff. Alice's blocks of houses are an example where this fails.
 
@@ -184,7 +188,7 @@ If the common part of all entourages is only the diagonal, any two places can be
 | Uniformly continuous | One strip for the whole road | A promise that holds everywhere |
 | Cauchy filter | A square that fits into the strip | Walks and more, without a ruler |
 | Completion | Two charts of the fractions | Real numbers and 5-adic numbers |
-| Completely regular | Enough paintings | Exactly the lands that can have strips |
+| Completely regular | Enough pictures | Exactly the lands that can have strips |
 
 ## Think about it
 
@@ -198,6 +202,6 @@ If the common part of all entourages is only the diagonal, any two places can be
 
 ## History notes
 
-**Uniformity without distance.** Strips along the diagonal come from a book that André Weil published in 1937, with a title that already names both things: "On spaces with a uniform structure and on general topology". J. H. C. Whitehead reviewed it two years later. He writes that its object is to separate the idea of uniformity, in continuity and in convergence, from the idea of distance, and that it is a restriction if a topology has to be given by a metric. Weil belonged to the group that signed its books with the name Nicolas Bourbaki. Henri Cartan, another member, later described how they made the real numbers from the fractions: as one case of the completion of a topological group, and this one as a case of the completion of a uniform space. So they had only one post office for all addresses.
+**Uniformity without distance.** Strips along the diagonal come from a book that André Weil published in 1937, with a title that already names both things: "On spaces with a uniform structure and on general topology". J. H. C. Whitehead reviewed it two years later. He writes that its object is to separate the idea of uniformity, in continuity and in convergence, from the idea of distance, and that it is a restriction if a topology has to be given by a metric. Weil belonged to the group that signed its books with the name Nicolas Bourbaki. Henri Cartan, another member, later described how they made the real numbers from the fractions: as one case of the completion of a topological group, and this one as a case of the completion of a uniform space. So here the real line, too, was built from strips.
 
 *Source: MacTutor History of Mathematics, "André Weil's books" (with the review by J. H. C. Whitehead) and "Bourbaki: the pre-war years".*
