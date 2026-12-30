@@ -1,76 +1,209 @@
-"""The pictures of N1 8.3: two gentlemen in one coat, two sledges at five instants, the distance between them, and the ruler that is pushed."""
-from kit import BLUE, GOLD, INK, PAPER, RED, SOFT, WOOD, cat, line, person, save, text
-from sums import drawn
+import os
+import sys
+from fractions import Fraction as F
+from math import sqrt
 
-GREY = '#8d8a86'
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), *['..'] * 4, 'figs'))
+import kit
+from sheet import BLUE, GREY, INK, ORANGE, PALE, Plane, Sheet, both
+from sums import DRIVE, EIGHTEEN, east, gap, north, speed
+
+RUST, LAKE, SNOW = '#a8492e', '#cfe3ec', '#eef3f5'
+
+TEXT = {
+    'en': dict(
+        upper='upper post', lower='lower post', first='10:00', last='10:30', way='9 km of road', none='nobody saw anything here', lake='lake',
+        gap='metres ahead', behind='metres behind', minutes='minutes after ten', speed='speed in km/h', mean='18', ahead='gap in metres',
+        chord='chord, slope 1/2', tangent='tangent at 1, slope 1/2', curve='√x',
+        north='km north', east='km east', door='door', bench='bench', crow='line of the crow', walk='1.25 hours',
+        steps=[('Two stamps', '9 km in half an hour, 18'), ('The even sledge', 'the gap is 0 at both ends'), ('Rolle', 'the gap is level once'),
+               ('Mean value theorem', 'tangent as steep as the chord'), ('An unknown c', 'but its limits are known'), ('Cauchy', 'one instant for two')],
+        titles=['A road along a lake with an upper post and a lower post, two stamps with 10:00 and 10:30, and a sledge between them',
+                'Three possible lines for the gap between the two sledges. Each one begins and ends at 0 and is level somewhere',
+                'Above, the speed of Oliver over thirty minutes with four instants at 18. Below, the gap between him and the even sledge',
+                'The curve of the root from 0 to 4 with its chord and with the tangent at 1 that is parallel to it',
+                'The curved walk of the judge from her door to the bench, the straight line of the crow, and her direction after 1.25 hours',
+                'The steps of the tale in six boxes']),
+    'vi': dict(
+        upper='trạm trên', lower='trạm dưới', first='10 giờ', last='10 giờ 30', way='9 km đường', none='khúc này không ai trông thấy gì', lake='hồ',
+        gap='ở trước (mét)', behind='ở sau (mét)', minutes='số phút sau mười giờ', speed='vận tốc (km/h)', mean='18', ahead='độ chênh (mét)',
+        chord='dây cung, hệ số góc 1/2', tangent='tiếp tuyến tại 1, hệ số góc 1/2', curve='√x',
+        north='km về phía bắc', east='km về phía đông', door='cửa nhà', bench='cái ghế', crow='đường chim bay', walk='1,25 giờ',
+        steps=[('Hai con dấu', '9 km trong nửa giờ, 18'), ('Chiếc xe chạy đều', 'độ chênh hai đầu bằng 0'), ('Rolle', 'có lúc độ chênh nằm ngang'),
+               ('Giá trị trung bình', 'tiếp tuyến dốc như dây cung'), ('Chẳng biết c', 'nhưng biết hai mức chặn'), ('Cauchy', 'một thời điểm cho hai')],
+        titles=['Con đường ven hồ có trạm trên và trạm dưới, hai con dấu ghi 10 giờ và 10 giờ 30, và chiếc xe trượt ở giữa',
+                'Ba đường có thể có của độ chênh giữa hai xe. Đường nào cũng bắt đầu và kết thúc ở 0 và có chỗ nằm ngang',
+                'Ở trên là vận tốc của Oliver trong ba mươi phút với bốn thời điểm bằng 18. Ở dưới là độ chênh giữa cậu và chiếc xe chạy đều',
+                'Đường cong căn bậc hai từ 0 đến 4 với dây cung và tiếp tuyến tại 1 song song với dây cung',
+                'Đường đi cong của bà thẩm phán từ cửa nhà đến cái ghế, đường chim bay thẳng, và hướng đi của bà sau 1,25 giờ',
+                'Sáu ô ghi lại các bước của câu chuyện']),
+}
 
 
-def sledge(x, y, s=1.0, seal=True, c='#8f3d2c', edge=INK, dash=''):
-    """The sledge of the miller; (x, y) is the ground below its middle."""
-    g = f'<g transform="translate({x} {y}) scale({s})"><path d="M-62 -4 H44 C62 -4 66 -18 56 -26" fill="none" stroke="{edge}" stroke-width="5" stroke-linecap="round"/>'
-    g += line(-44, -4, -44, -24, edge, 4)+line(28, -4, 28, -24, edge, 4)+f'<path d="M-62 -24 H46 L40 -46 H-58 Z" fill="{c}" stroke="{edge}" {dash} stroke-width="2"/><path d="M-58 -46 L-66 -72 L-52 -72 L-44 -46 Z" fill="{c}" stroke="{edge}" {dash} stroke-width="2"/>'
-    if seal: g += f'<circle cx="-8" cy="-6" r="9" fill="{RED}" stroke="{INK}" stroke-width="1.4"/><circle cx="-8" cy="-6" r="4.6" fill="none" stroke="{PAPER}" stroke-width="1.4"/>'
-    return g+'</g>'
+def sledge(s, x, y, k=1.0):
+    """A sledge with Oliver; (x, y) is the middle of its runner."""
+    s.path(f'M{x - 34 * k} {y - 9 * k}V{y}H{x + 30 * k}Q{x + 44 * k} {y} {x + 44 * k} {y - 14 * k}', stroke=INK, width=2.5)
+    s.rect(x - 38 * k, y - 16 * k, 72 * k, 7 * k, '#b08a5b', INK, 1.2)
+    s.add(kit.person('oliver', x, y - 16 * k, .5 * k, arm=10))
 
 
-def curve(f, a, b, X, Y, n=80):
-    return 'M'+' L'.join(f'{X(a+(b-a)*i/n):.1f} {Y(f(a+(b-a)*i/n)):.1f}' for i in range(n+1))
+def pony(s, x, y, k=1.0):
+    """A small horse that looks to the right; (x, y) is the ground under it."""
+    coat = '#7a5a3a'
+    for dx in (-24, -15, 15, 24):
+        s.line(x + dx * k, y - 26 * k, x + (dx + (3 if dx > 0 else -2)) * k, y, coat, 5.5 * k)
+    s.add(f'<ellipse cx="{x}" cy="{y - 34 * k:.1f}" rx="{31 * k:.1f}" ry="{14 * k:.1f}" fill="{coat}"/>')
+    s.poly([(x + 14 * k, y - 38 * k), (x + 31 * k, y - 66 * k), (x + 41 * k, y - 60 * k), (x + 30 * k, y - 30 * k)], coat, coat, 3)
+    s.poly([(x + 30 * k, y - 67 * k), (x + 37 * k, y - 68 * k), (x + 55 * k, y - 54 * k), (x + 50 * k, y - 48 * k), (x + 36 * k, y - 53 * k)], coat, coat, 3)
+    s.poly([(x + 31 * k, y - 68 * k), (x + 33 * k, y - 77 * k), (x + 37 * k, y - 68 * k)], coat)
+    s.path(f'M{x + 27 * k} {y - 68 * k}Q{x + 12 * k} {y - 62 * k} {x + 10 * k} {y - 44 * k}', stroke=INK, width=4 * k)
+    s.path(f'M{x - 30 * k} {y - 38 * k}Q{x - 44 * k} {y - 30 * k} {x - 40 * k} {y - 14 * k}', stroke=INK, width=4 * k)
+    s.dot(x + 40 * k, y - 60 * k, '#fff', 1.6)
 
 
-# 1: two gentlemen in one coat
-W, H = 640, 360
-body = [f'<rect width="{W}" height="{H}" fill="#efe6d2"/>', f'<rect y="306" width="{W}" height="54" fill="#cdb48a"/>', line(0, 306, W, 306, INK, 1.6)]
-body += [f'<rect x="286" y="60" width="92" height="104" fill="#dce6ee" stroke="{INK}" stroke-width="3"/>', line(332, 60, 332, 164, INK, 2), line(286, 112, 378, 112, INK, 2), line(278, 166, 386, 166, WOOD, 7)]
-# the table with the sheets and the egg
-body += [person('oliver', 84, 330, 1.0, 1, 4), f'<rect x="102" y="240" width="132" height="12" fill="{WOOD}" stroke="{INK}" stroke-width="2"/>', line(114, 252, 114, 326, INK, 4), line(222, 252, 222, 326, INK, 4), f'<path d="M126 239 l8 -9 h42 l-6 9 Z" fill="{PAPER}" stroke="{INK}" stroke-width="1.4"/>', f'<path d="M204 239 v-7 h14 v7 Z" fill="#9fb4c4" stroke="{INK}" stroke-width="1.4"/><ellipse cx="211" cy="226" rx="7" ry="9" fill="#f7efe0" stroke="{INK}" stroke-width="1.4"/>', cat(168, 338, .6)]
-# the coat goes round both of them
-body += [person(('dealer', dict(coat='#4f6b52', h=138, hair='#5a4632')), 424, 332, 1.06, -1, 24), person(('bernard', dict(coat='#4f6b52', h=138, hair='#6b4a2a')), 468, 332, 1.06, 1, 24)]
-body += [f'<path d="M410 222 H482 L492 312 H400 Z" fill="#4f6b52" stroke="{INK}" stroke-width="2" stroke-linejoin="round"/>', line(446, 224, 446, 312, INK, 1.6)]+[f'<circle cx="452" cy="{y}" r="3" fill="{GOLD}"/>' for y in (240, 262, 284)]
-body += [person('edmund', 584, 332, 1.02, -1, 36)]
-for x, y, s in ((410, 134, '12'), (490, 134, '24')):
-    body += [f'<rect x="{x-27}" y="{y-29}" width="54" height="40" rx="10" fill="{PAPER}" stroke="{INK}" stroke-width="2"/><path d="M{x-6} {y+11} l{6 if x < 440 else 4} 16 l8 -16" fill="{PAPER}" stroke="{INK}" stroke-width="2"/>', text(x, y+1, s, 25, BLUE)]
-save('1-coat.svg', W, H, body, 'A kitchen. Oliver sits at a table with sheets of paper. Two gentlemen share one coat, and over their heads stand the numbers twelve and twenty-four. Edmund stands beside them')
+def stamp(s, x, y, words):
+    s.rect(x - 52, y - 19, 104, 38, '#fff', RUST, 2.5, 6)
+    s.text(x, y + 6, words, RUST, bold=True, size=17)
 
-# 2: five instants of two sledges
-W, H = 640, 400
-X = lambda k: 116+k*51                                                         # noqa: E731
-body = [line(X(k), 20, X(k), 366, SOFT, 1.3, 'stroke-dasharray="4 6"') for k in range(10)]
-for i, t in enumerate((0, 10, 15, 20, 30)):
-    y = 66+i*72; a, b = X(drawn(t)), X(.3*t)
-    body += [line(96, y, 624, y, INK, 1.4), text(44, y-8, f'10.{t:02d}', 21)]
-    if abs(a-b) > 5: body += [f'<path d="M{a:.1f} {y+9} V{y+16} H{b:.1f} V{y+9}" fill="none" stroke="{RED}" stroke-width="3"/>']
-    body += [sledge(round(b, 1), y, .44, False, '#d8d5cc', GREY), sledge(round(a, 1), y, .44, False)]
-body += [text(X(k), 390, str(k), 18) for k in (0, 3, 6, 9)]+[text(630, 390, 'km', 18, INK, 'end')]
-save('2-two.svg', W, H, body, 'Five rows of a road, from ten to half past ten. A red sledge and a grey one start together. The red one is behind, then level, then ahead, and at the end they are together again')
 
-# 3: the distance between them
-W, H = 640, 300
-X, Y = lambda t: 60+t*18, lambda d: 150-d*78                                   # noqa: E731
-gap = lambda t: drawn(t)-.3*t                                                  # noqa: E731
-body = [line(60, 20, 60, 270, INK, 1.8), line(60, 150, 616, 150, INK, 1.8)]
-body += [line(X(t)-50, Y(gap(t)), X(t)+50, Y(gap(t)), WOOD, 8) for t in (7.5, 22.5)]+[f'<path d="{curve(gap, 0, 30, X, Y)}" fill="none" stroke="{BLUE}" stroke-width="4.6"/>']
-body += [f'<circle cx="{X(t)}" cy="{Y(gap(t)):.1f}" r="7" fill="{c}" stroke="{PAPER}" stroke-width="1.8"/>' for t, c in ((0, INK), (30, INK), (7.5, RED), (22.5, RED))]
-body += [text(X(0)+34, 142, '10.00', 19), text(X(30), 176, '10.30', 19), text(46, 157, '0', 20)]
-body += [sledge(502, 118, .4, False), sledge(432, 118, .4, False, '#d8d5cc', GREY), sledge(160, 206, .4, False), sledge(232, 206, .4, False, '#d8d5cc', GREY)]
-save('3-gap.svg', W, H, body, 'A wave that begins at nought, goes below the line, crosses it, goes above it and ends at nought. At its lowest and at its highest place a lath lies level')
+def two_stamps(t, num):
+    s = Sheet(700, 280)
+    s.rect(0, 120, 700, 160, SNOW)
+    s.path('M150 280C170 236 260 222 350 224S540 238 560 280Z', LAKE)
+    s.text(350, 262, t['lake'], size=15, italic=True)
+    s.line(70, 186, 630, 186, GREY, 9)
+    for x, who, when in ((70, 'upper', 'first'), (630, 'lower', 'last')):
+        s.rect(x - 24, 124, 48, 50, '#e8d3b5', INK, 1.5)
+        s.poly([(x - 32, 124), (x, 100), (x + 32, 124)], RUST, INK, 1.5)
+        s.rect(x - 8, 146, 16, 28, '#7a5a3a')
+        stamp(s, x + (10 if x < 300 else -10), 62, t[when])
+        s.text(x + (10 if x < 300 else -10), 30, t[who], bold=True)
+    sledge(s, 300, 182, 1.05)
+    pony(s, 412, 182, .82)
+    s.line(340, 160, 388, 156, INK, 1.5)
+    s.text(350, 84, t['none'], size=16, italic=True)
+    s.size(108, 206, 592, 206, '', gap=2)
+    s.text(192, 228, t['way'], size=15)
+    return s
 
-# 4: the ruler is pushed
-W, H = 640, 390
-X, Y = lambda t: 70+t*18, lambda k: 340-k*33                                   # noqa: E731
-body = [line(70, 340, 624, 340, INK, 2), line(70, 340, 70, 20, INK, 2)]
-for t0, back, on in ((7.5, 2.7, 9), (22.5, 9, 4)):
-    body += [line(X(t0-back), Y(drawn(t0)-.3*back), X(t0+on), Y(drawn(t0)+.3*on), WOOD, 8)]
-body += [line(X(0), Y(0), X(30), Y(9), GREY, 4, 'stroke-dasharray="9 7"'), f'<path d="{curve(drawn, 0, 30, X, Y)}" fill="none" stroke="{BLUE}" stroke-width="4.6"/>']
-for t0, sgn in ((7.5, -1), (22.5, 1)):
-    x, y0, y1 = X(t0), Y(.3*t0)-sgn*6, Y(drawn(t0))+sgn*11
-    body += [line(x, y0, x, y1, RED, 2.6), f'<path d="M{x-7} {y1+sgn*9} L{x} {y1} L{x+7} {y1+sgn*9}" fill="none" stroke="{RED}" stroke-width="2.6"/>', f'<circle cx="{x}" cy="{Y(drawn(t0)):.1f}" r="7" fill="{RED}" stroke="{PAPER}" stroke-width="1.8"/>']
-body += [text(X(0), 366, '10.00', 19), text(X(30)-6, 366, '10.30', 19), text(58, Y(9)+7, '9', 20, INK, 'end'), text(58, 26, 'km', 19, INK, 'end'), line(64, Y(9), 76, Y(9))]
-save('4-ruler.svg', W, H, body, 'The curve of a drive from ten to half past ten, and the straight dashed line between its ends. Two laths parallel to the line touch the curve at two places')
 
-# the play without a program
-W, H = 420, 236
-X, Y = lambda t: 44+t*11.6, lambda v: 200-v*4.8                                # noqa: E731
-body = [line(44, 200, 404, 200, INK, 1.6), line(44, 200, 44, 24, INK, 1.6), line(44, Y(18), 400, Y(18), RED, 2, 'stroke-dasharray="6 5"'), text(38, Y(18)+6, '18', 17, RED, 'end'), text(X(0), 224, '10.00', 15), text(X(30)-8, 224, '10.30', 15)]
-body += [f'<circle cx="{X(t):.1f}" cy="{Y(v)}" r="8" fill="{GOLD}" stroke="{INK}" stroke-width="1.8"/>' for t, v in ((0, 5), (6, 14), (12, 14), (18, 24), (24, 30), (30, 24))]
-body += [text(X(15), 44, '?', 24, RED)]
-save('play-still.svg', W, H, body, 'Six points, some below and some above a red line at eighteen. The curve through them is not drawn')
+def unknown(t, num):
+    s = Sheet(700, 300)
+    p = Plane(90, 150, 17.4, .11)
+    s.arrow(90, 150, 672, 150, GREY, 1.5, head=8)
+    s.arrow(90, 280, 90, 22, GREY, 1.5, head=8)
+    shapes = [('', BLUE, lambda u: 900 * u * (1 - u) * 4 * (.55 + .6 * u) * .8), ('9 6', INK, lambda u: -1000 * u * (1 - u) * 4 * (1.2 - .9 * u) * .8),
+              ('2 7', ORANGE, lambda u: 3600 * u * (1 - u) * (1 - 2 * u) * 1.3)]
+    for dash, colour, shape in shapes:
+        pts = [p(30 * k / 200, shape(k / 200)) for k in range(201)]
+        d = 'M' + 'L'.join(f'{x:.1f} {y:.1f}' for x, y in pts)
+        s.path(d, stroke=colour, width=3.2, extra=f'stroke-dasharray="{dash}" stroke-linecap="round"' if dash else '')
+        for k in range(1, 200):
+            if (pts[k][1] - pts[k - 1][1]) * (pts[k + 1][1] - pts[k][1]) <= 0 and pts[k][1] != pts[k - 1][1]:
+                s.line(pts[k][0] - 30, pts[k][1], pts[k][0] + 30, pts[k][1], RUST, 3)
+    for m in (0, 30):
+        s.dot(*p(m, 0), INK, 7)
+    s.text(82, 176, t['first'], at='end', bold=True)
+    s.text(p(30, 0)[0] + 8, 176, t['last'], at='start', bold=True)
+    s.text(80, 155, '0', at='end', size=15)
+    s.text(100, 28, t['gap'], at='start', size=15)
+    s.text(100, 284, t['behind'], at='start', size=15)
+    return s
+
+
+def drive(t, num):
+    s = Sheet(700, 470)
+    p = Plane(80, 170, 19, 4.1)
+    q = Plane(80, 350, 19, .092)
+    for m in EIGHTEEN:
+        s.line(*p(float(m), 18), *q(float(m), float(gap(m))), ORANGE, 1.5, '4 5')
+    s.line(*p(0, 18), *p(30, 18), INK, 1.5, '7 5')
+    for v in (0, 9, 18, 27):
+        s.text(68, p(0, v)[1] + 5, num(v), INK if v == 18 else GREY, at='end', size=14, bold=v == 18)
+    s.arrow(80, 170, 674, 170, GREY, 1.5, head=8)
+    s.arrow(80, 232, 80, 34, GREY, 1.5, head=8)
+    s.text(90, 38, t['speed'], at='start', size=15)
+    s.curve([p(float(a), float(v)) for a, v in DRIVE], BLUE, 3.5)
+    s.arrow(80, 350, 674, 350, GREY, 1.5, head=8)
+    s.arrow(80, 432, 80, 262, GREY, 1.5, head=8)
+    s.text(142, 264, t['ahead'], at='start', size=15)
+    for g in (-600, 0, 600):
+        s.text(68, q(0, g)[1] + 5, num(g), GREY, at='end', size=14)
+    s.curve([q(k / 5, float(gap(F(k, 5)))) for k in range(151)], BLUE, 3.5)
+    for m in EIGHTEEN:
+        s.dot(*p(float(m), float(speed(m))), ORANGE, 6)
+        s.dot(*q(float(m), float(gap(m))), ORANGE, 6)
+    for m in (0, 5, 10, 15, 20, 25, 30):
+        s.line(q(m, 0)[0], 436, q(m, 0)[0], 441, GREY, 1.5)
+        s.text(q(m, 0)[0], 457, num(m), GREY, size=14)
+    s.line(80, 436, 652, 436, GREY, 1.5)
+    s.text(674, 424, t['minutes'], at='end', size=15)
+    return s
+
+
+def tilted(t, num):
+    s = Sheet(700, 340)
+    p = Plane(90, 290, 135, 112)
+    for x in range(5):
+        s.text(p(x, 0)[0], 312, num(x), GREY, size=14)
+        s.line(p(x, 0)[0], 290, p(x, 0)[0], 295, GREY, 1.5)
+    for y in (1, 2):
+        s.line(85, p(0, y)[1], 90, p(0, y)[1], GREY, 1.5)
+        s.text(78, p(0, y)[1] + 5, num(y), GREY, at='end', size=14)
+    s.arrow(90, 290, 668, 290, GREY, 1.5, head=8)
+    s.arrow(90, 290, 90, 24, GREY, 1.5, head=8)
+    s.text(676, 295, 'x', at='start', size=15, italic=True)
+    s.line(*p(1, 0), *p(1, 1), GREY, 1.5, '4 5')
+    s.line(*p(0, 0), *p(4, 2), INK, 2.5, '8 6')
+    s.line(*p(-.0, .5), *p(3.1, 2.05), ORANGE, 3)
+    s.curve([p((k / 100) ** 2, k / 100) for k in range(201)], BLUE, 3.5)
+    for x in (0, 1, 4):
+        s.dot(*p(x, sqrt(x)), INK, 6)
+    s.text(p(2.6, 1.3)[0] + 14, p(2.6, 1.3)[1] + 34, t['chord'], at='start', size=16)
+    s.text(496, 48, t['tangent'], at='end', size=16)
+    s.text(p(3.6, 0)[0], p(0, 1.9)[1] - 14, t['curve'], BLUE, bold=True, size=18)
+    return s
+
+
+def walk(t, num):
+    s = Sheet(700, 360)
+    p = Plane(180, 310, 110)
+    for x in (0, 1, 2):
+        s.line(*p(x, 0), *p(x, 2.5), PALE, 1)
+        s.text(p(x, 0)[0], 332, num(x), GREY, size=14)
+    for y in (0, 1, 2):
+        s.line(*p(0, y), *p(2.4, y), PALE, 1)
+        s.text(168, p(0, y)[1] + 5, num(y), GREY, at='end', size=14)
+    s.arrow(180, 310, 470, 310, GREY, 1.5, head=8)
+    s.arrow(180, 310, 180, 22, GREY, 1.5, head=8)
+    s.text(478, 315, t['east'], at='start', size=15)
+    s.text(170, 30, t['north'], at='end', size=15)
+    s.line(*p(0, 0), *p(1.25, 2.5), INK, 2.5, '8 6')
+    s.curve([p(east(k / 100), north(k / 100)) for k in range(251)], BLUE, 3.5)
+    a = p(east(1.25), north(1.25))
+    s.arrow(a[0] - 26, a[1] + 52, a[0] + 40, a[1] - 80, ORANGE, 3.5)
+    for at in (p(0, 0), p(1.25, 2.5), a):
+        s.dot(*at, INK, 6)
+    s.text(p(0, 0)[0] - 10, 290, t['door'], at='end', bold=True)
+    s.text(p(1.25, 2.5)[0] + 14, p(0, 2.5)[1] + 4, t['bench'], at='start', bold=True)
+    s.text(p(.62, 1.24)[0] + 16, p(0, 1.24)[1] + 4, t['crow'], at='start', size=16)
+    s.text(a[0] + 18, a[1] + 8, t['walk'], at='start', bold=True)
+    s.add(kit.person(('clara', dict(coat='#3c3f52', hair='#8d8a86')), 610, 270, .95, look=-1, arm=25))
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 214)
+    s.road(t['steps'], w=210)
+    return s
+
+
+PICTURES = [two_stamps, unknown, drive, tilted, walk, road]
+
+
+def draw(lang, t, num):
+    for n, picture in enumerate(PICTURES, 1):
+        picture(t, num).save(f'{n:02d}', lang, t['titles'][n - 1])
+
+
+both(draw, TEXT)

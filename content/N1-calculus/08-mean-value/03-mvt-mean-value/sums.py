@@ -1,73 +1,82 @@
-"""The numbers of N1 8.3, and the table of Oliver's drive, which the later tales of the chapter use too.
+"""The numbers of the tale "The Fine without a Witness". The program stops at the first false claim."""
+from fractions import Fraction as F
+from math import sqrt
 
-Nobody in 8.3 may say more about the drive than the two stamps. The table is told in 8.8.
-
-Run: python3 sums.py
-"""
-from bisect import bisect_right
-from itertools import pairwise
-from math import cos, pi, sin, sqrt
-
-WAY, TIME, LAW = 9000, 30, 15                                                  # metres, minutes, kilometres an hour
-MEAN = 18
-FINE_FROM, PURSE = 15, 12                                                      # one crown for each km/h above fifteen
-# minutes after 10.00 and speed in kilometres an hour; in between the speed changes evenly
-TABLE = ((0, 0), (4, 27), (10, 27), (13, 0), (14, -13.5), (15, 0), (19, 27), (26, 27), (30, 0))
+# minute and speed in kilometres an hour; between two of them the speed changes evenly
+DRIVE = [(0, F(0)), (4, F(27)), (10, F(27)), (13, F(0)), (14, F(-27, 2)), (15, F(0)), (19, F(27)), (26, F(27)), (30, F(0))]
+METRES = F(1000, 60)  # metres in a minute at one kilometre an hour
 
 
-def speed(t):
-    """Kilometres an hour, t minutes after 10.00."""
-    i = min(max(bisect_right([a for a, _ in TABLE], t)-1, 0), len(TABLE)-2)
-    (a, u), (b, v) = TABLE[i], TABLE[i+1]
-    return u+(v-u)*(t-a)/(b-a)
+def speed(m):
+    for (a, u), (b, v) in zip(DRIVE, DRIVE[1:], strict=False):
+        if a <= m <= b:
+            return u + (v - u) * (F(m) - a) / (b - a)
+    raise ValueError(m)
 
 
-def place(t):
-    """Metres from the first post, t minutes after 10.00."""
-    s = 0
-    for (a, u), (b, v) in pairwise(TABLE):
-        if t <= a: break
-        e = min(t, b); w = u+(v-u)*(e-a)/(b-a)
-        s += (u+w)/2*1000/60*(e-a)
-    return s
+def way(m):
+    """Metres from the first post after m minutes."""
+    total = F(0)
+    for (a, u), (b, _) in zip(DRIVE, DRIVE[1:], strict=False):
+        if m <= a:
+            break
+        end = min(F(m), F(b))
+        total += (end - a) * (u + speed(end)) / 2 * METRES
+    return total
 
 
-def times(v):
-    """All minutes at which the speed is exactly v, for a v that is not the speed of a level piece."""
-    out = []
-    for (a, p), (b, q) in pairwise(TABLE):
-        if p != q and min(p, q) <= v <= max(p, q):
-            t = a+(b-a)*(v-p)/(q-p)
-            if not out or abs(out[-1]-t) > 1e-9: out.append(t)
-    return out
+def even(m):
+    return 300 * F(m)
 
 
-# the drive of the pictures: somebody's, not Oliver's
-def drawn(t):
-    """Kilometres after t minutes."""
-    return 9*(t/30-sin(2*pi*t/30)/(2*pi))
+def gap(m):
+    return way(m) - even(m)
 
 
-def drawn_speed(t):
-    return 18*(1-cos(2*pi*t/30))
+def meetings():
+    """The minutes at which the speed is 18."""
+    found = []
+    for (a, u), (b, v) in zip(DRIVE, DRIVE[1:], strict=False):
+        if (u - 18) * (v - 18) < 0:
+            found.append(a + (18 - u) * (b - a) / (v - u))
+    return found
+
+
+EIGHTEEN = meetings()
+
+
+def east(t):
+    """Kilometres to the east after t hours of the walk."""
+    return 3 * t - t * t
+
+
+def north(t):
+    return t
 
 
 if __name__ == '__main__':
-    assert [round(place(a), 1) for a, _ in TABLE] == [0, 900, 3600, 4275, 4162.5, 4050, 4950, 8100, 9000]
-    assert WAY/TIME*60/1000 == MEAN and [round(t, 2) for t in times(18)] == [2.67, 11, 17.67, 27.33]
-    assert (MEAN-FINE_FROM, 27-FINE_FROM) == (3, PURSE)
-    # the legs of the guests: three people and a cat
-    assert (3*2+4)/4 == 2.5 and (12+24)/2 == MEAN
-    # the second sledge: at eighteen it makes 300 metres a minute
-    assert MEAN*1000/60 == 300 and 300*TIME == WAY
-    # the drive in the pictures
-    assert drawn(0) == 0 and abs(drawn(30)-9) < 1e-12 and round(.3*7.5-drawn(7.5), 2) == 1.43 and round(drawn(22.5)-.3*22.5, 2) == 1.43
-    assert abs(drawn_speed(7.5)-18) < 1e-9 and abs(drawn_speed(22.5)-18) < 1e-9 and abs(drawn(15)-4.5) < 1e-9
-    # the root of 101
-    assert 10.045 < sqrt(101) < 10.05 and 1/20 == .05 and 1/22 > .045
-    # puzzles: 100 km in 70 minutes; the parabola; two sledges, 9 km and 6 km
-    assert round(100/70*60, 1) == 85.7
-    assert (1**2-0)/1 == 2*.5 and (9-1)/(3-1) == 2*2 and 9/6 == 1.5
-    # the jumping drive of the play: 15 minutes at 12 and 15 minutes at 24
-    assert 12/4+24/4 == 9
+    assert F(9) / F(1, 2) == 18 and 18 - 15 == 3 and 18 * METRES == 300
+    assert [way(m) for m in (0, 4, 10, 13, 14, 15, 19, 26, 30)] == [0, 900, 3600, 4275, F(8325, 2), 4050, 4950, 8100, 9000]
+    assert [gap(m) for m in (0, 4, 10, 13, 15, 19, 26, 30)] == [0, -300, 600, 375, -450, -750, 300, 0]
+    assert EIGHTEEN == [F(8, 3), 11, F(53, 3), F(82, 3)]                      # 2:40, 11:00, 17:40, 27:20
+    assert all(speed(m) == 18 for m in EIGHTEEN)
+    assert max(speed(F(k, 10)) for k in range(301)) == 27 and min(speed(F(k, 10)) for k in range(301)) == F(-27, 2)
+    for m in EIGHTEEN:                                                       # the gap turns there
+        a, b, c = gap(m - F(1, 100)), gap(m), gap(m + F(1, 100))
+        assert (b - a) * (c - b) < 0
+    assert (10 + 26) / 2 == 18
+    # the root
+    f = sqrt
+    assert (f(4) - f(0)) / 4 == .5 and 1 / (2 * f(1)) == .5
+    assert 10 + 1 / 22 < sqrt(101) < 10 + 1 / 20 and round(10 + 1 / 22, 4) == 10.0455 and round(sqrt(101), 5) == 10.04988
+    assert 10 ** 2 < 101 < 11 ** 2 and 10.045 ** 2 < 101 < 10.05 ** 2
+    # the walk
+    assert (east(0), north(0), east(2.5), north(2.5)) == (0, 0, 1.25, 2.5)
+    assert 3 - 2 * 1.25 == .5 and 1.25 / 2.5 == .5 and east(1.25) == 2.1875
+    h = [2 * east(k / 100) - north(k / 100) for k in range(251)]
+    assert h[0] == h[250] == 0 and max(h) == h[125]                          # farthest from the beeline
+    # the questions
+    assert (3 ** 3 - 0) / 3 == 9 and abs(3 * sqrt(3) ** 2 - 9) < 1e-12
+    assert 100 / (70 / 60) > 85.7 and 100 / (70 / 60) < 85.8
+    assert (1 - 0) * 3 * F(2, 3) ** 2 == (1 - 0) * 2 * F(2, 3) and 3 * (1 / sqrt(3)) ** 2 - 1 < 1e-12 and round(1 / sqrt(3), 2) == .58
     print('ok')
