@@ -82,7 +82,7 @@ def wave(t, num):
         s.text(x0 - 12, p(0, r)[1] + 5, num(r), '#555', 'end', size=15)
     s.arrow(x0, p(0, 1.6)[1], x0, p(0, 4.5)[1], GREY, 1.4, head=8)
     s.arrow(x0, p(0, 1.6)[1], p(372, 0)[0], p(0, 1.6)[1], GREY, 1.4, head=8)
-    s.text(x0 + 10, p(0, 4.5)[1] + 8, t['score'], '#555', 'start', size=14)
+    s.text(x0 + 10, p(0, 4.5)[1] - 6, t['score'], '#555', 'start', size=14)
     for w in range(0, 361, 45):
         s.text(p(w, 0)[0], p(0, 1.6)[1] + 20, num(w), '#555', size=14)
     s.text(p(180, 0)[0], p(0, 1.6)[1] + 42, t['angle'], '#555', size=14)
