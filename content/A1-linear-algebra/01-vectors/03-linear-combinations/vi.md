@@ -1,6 +1,8 @@
 ---
 title: Con mèo nằm trên đèn xanh lam
 form: 2
+quote: "Màu tím tạm nghỉ, chờ tôi ngủ dậy."
+by: "Mèo Euclid của giáo sư"
 ---
 
 Alice có bốn mươi mốt lọ màu, mà không lọ nào có màu của bầu trời chiều hôm qua. Cô bé đã thử pha. Pha xong trông giống bát canh. Vì thế tối hôm sau, khi giáo sư Abel bảo rằng ông làm được màu ấy bằng ba chiếc đèn mà không cần chút màu vẽ nào, cô là người đầu tiên chạy lên gác xép.

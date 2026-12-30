@@ -1,6 +1,8 @@
 ---
 title: The City of Pipes
 form: 2
+quote: "I went in at A and came out at B. What happened in between is my own affair."
+by: "Wooden duck number 17, when questioned"
 ---
 
 The mayor had mislaid some water. He knew quite well how much came into his city, and he knew quite well how much came out at the taps. But one of the pipes ran below his bedroom, and at night it hummed. He wished to know how much water was going through under his bed, and by whose permission.

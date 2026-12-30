@@ -1,6 +1,8 @@
 ---
 title: Tấm biển trước cửa hàng Edmund
 form: 2
+quote: "Tôi với anh bạn đồng nghiệp chỉ bất đồng mỗi chuyện ai làm trước. Kết quả đang treo ở cửa sau đấy."
+by: "Cỗ máy kéo giãn, phân trần"
 ---
 
 Ông Edmund cần treo một tấm biển, mà cả cửa hàng chỉ còn đúng một chỗ treo được. Đó là cây trụ gỗ cạnh cửa ra vào, cao lêu nghêu và hẹp đến nỗi con mèo ngồi phía trước là che khuất cả chân trụ. Hình vẽ thì đã có sẵn: một cây nến trên tấm bìa vuông. Ông vẽ lúc đêm khuya, cây nến nằm ngang, vì lúc ấy ông cũng đang nằm nghiêng.

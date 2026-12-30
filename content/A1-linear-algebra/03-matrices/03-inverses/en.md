@@ -1,6 +1,8 @@
 ---
 title: The Giraffe and the Hedgehog
 form: 2
+quote: "Giraffes pressed while you wait. We regret that waiting longer will not unpress them."
+by: "Notice on the old press"
 ---
 
 Oliver found the lever because he was looking for his sandwich. It was on the back of the machine, where nobody had looked before, and under it, in small brass letters, stood the word BACK. The sandwich was there too.

@@ -1,6 +1,8 @@
 ---
 title: The Postman Who Wanted Every Way
 form: 2
+quote: "Dear Thomas, we do not mind how many ways there are. We should only like one of them to end here before supper."
+by: "The people of the castle, to the postman"
 ---
 
 On Monday Thomas the postman went to the castle through the wood, and on Tuesday he went over the bridge. On Wednesday Alice and Oliver found him on the village square at noon. He was still standing there with the letters for the castle, because he had promised himself a new way every day, and both ways were used. The people at the castle had begun to look out of the windows.

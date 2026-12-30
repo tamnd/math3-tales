@@ -1,6 +1,8 @@
 ---
 title: Xứ sở chỉ có số không và số một
 form: 2
+quote: "Mua một chiếc giày, tặng chiếc thứ hai. Đã đủ đôi thì xin đừng mở hộp."
+by: "Khuyến mại trong tuần của tiệm số không và số một"
 ---
 
 Ngôi nhà cuối cùng trên đường người đưa thư đi là nhà một bà cụ. Chiếc hộp ở hành lang nhà bà có bốn công tắc và mười sáu tâm trạng, trong đó chẳng có tâm trạng nào là "hơi hơi".

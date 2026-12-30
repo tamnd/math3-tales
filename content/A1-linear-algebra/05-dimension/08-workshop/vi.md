@@ -1,6 +1,8 @@
 ---
 title: Một ngày vắng bác Edmund
 form: 2
+quote: "Tôi đi bằng dao, về bằng thìa với nĩa. Đi thế mới biết hết cái bàn."
+by: "Hạt đậu, vừa đi dạo về"
 ---
 
 Tìm kính suốt ba ngày không thấy, bác Edmund kết luận rằng cặp kính không lạc mà đã bỏ bác đi hẳn, và bác đáp chuyến tàu sớm lên tỉnh mua cặp khác. Chìa khóa cửa hàng bác giao tận tay Alice. Oliver thì được một mẩu giấy, trong đó dặn rằng thứ gì cũng được sờ vào, trừ chiếc mũ cao treo cạnh tấm bảng, vì chiếc mũ ấy bác thắng cược đàng hoàng mới có.

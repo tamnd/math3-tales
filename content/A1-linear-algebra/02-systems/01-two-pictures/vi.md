@@ -1,6 +1,8 @@
 ---
 title: Hai cách nhìn cùng một bí mật
 form: 2
+quote: "Trên mình tôi, chỗ nào cũng là đáp án đúng. Khổ nỗi người ta chỉ cần một chỗ."
+by: "Đường phấn của lần cân thứ nhất"
 ---
 
 Ông Edmund cân thứ gì cũng hai lần. Trà cân hai lần, quế cân hai lần. Có hôm trong tiệm chẳng còn gì, ông đem con mèo ra cân, cũng hai lần, rồi buồn mất cả tuần vì lần sau con mèo nặng hơn lần trước. Tiệm của ông nằm ở góc quảng trường, dưới tấm biển gỗ đề *Edmund và các con. Gia vị, trà và hàng phương xa.* Chưa ai nhìn thấy các con ông bao giờ.

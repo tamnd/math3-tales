@@ -1,6 +1,8 @@
 ---
 title: No Screw Left Over
 form: 2
+quote: "The clock had one wheel too many. I have put that right."
+by: "Oliver, beside a clock that had stopped"
 ---
 
 Before Edmund sold tea he had been a locksmith, and people still sent for him when a door was in a bad temper. Alice and Oliver sent for him because of a lever. It had come off in Oliver's hand, and the machine that it belonged to stood there with 2 and 1 in the upper windows, 2 and 2 in the lower ones, and a hole in its back.

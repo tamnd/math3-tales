@@ -1,6 +1,8 @@
 ---
 title: Hai căn phòng bí mật của ma trận
 form: 2
+quote: "Cứ thong thả, tôi chờ được. Họ mới bảo không làm được có ba lần thôi mà."
+by: "Vị khách ngồi ghế xếp bên cỗ máy cũ"
 ---
 
 Cỗ máy trong nhà kho của ông Edmund có ba khe ở mặt trước và hai cửa ra ở mặt sau, và cậu bé Oliver muốn biết con số thứ ba đã đi đâu mất.

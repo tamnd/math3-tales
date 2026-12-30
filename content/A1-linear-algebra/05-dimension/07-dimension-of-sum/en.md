@@ -1,6 +1,8 @@
 ---
 title: The Road That Was Paid For Twice
 form: 2
+quote: "Two countries count me as their own. You would think that one of them would mend the holes."
+by: "The road between the two countries"
 ---
 
 The two ambassadors were stuck in Edmund's door. Neither of them would go in second, so they had gone in together, and now Professor Abel pushed from the street while Oliver and Alice pulled from the shop. They came in with a noise like a cork, and each bowed to the other to show that nothing had happened.

@@ -1,6 +1,8 @@
 ---
 title: The Machine That Would Not Go through the Door
 form: 2
+quote: "To let: four windows, no furniture, no influence on the neighbours."
+by: "Notice on the fourth piece, read by a sparrow"
 ---
 
 The sparrows were the first to notice that the new machine was not coming in. It stood in front of the red brick shed like a cow that has changed its mind. Edmund measured the door twice, and it was the same width both times. Then he measured the machine. It had sixteen windows, four rows of four.

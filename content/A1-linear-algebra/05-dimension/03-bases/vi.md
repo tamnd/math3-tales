@@ -1,6 +1,8 @@
 ---
 title: Không thiếu, không thừa
 form: 2
+quote: "Hai người đưa tin cùng nói đúng, mà nói khác nhau. Thế thì phải bắt chứ."
+by: "Lính canh của phu nhân, trong bản báo cáo"
 ---
 
 Chiếc hộp nhung đỏ đến bằng đường bưu điện, bên trong trống trơn. Buộc vào hộp là lá thư của một phu nhân ở tận ga cuối, nơi đường tàu dừng lại vì chẳng nghĩ ra còn chỗ nào để đi. Bà muốn đặt một bộ chìa cho rương báu của bà. Rương có nắp phẳng gắn chốt đồng, như mọi chiếc rương tử tế, và bà ra hai điều kiện.

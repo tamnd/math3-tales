@@ -1,6 +1,8 @@
 ---
 title: None Missing, None Too Many
 form: 2
+quote: "Both messengers were right. That is exactly what made us suspicious."
+by: "One of the guards, in his report"
 ---
 
 The red velvet box came by post, and it was empty. A letter was tied to it, from a lady who lived where the railway line stops because it cannot think of anywhere else to go. She wanted a set of keys for her treasure chest. The chest had a flat lid with a brass pin, like all good chests, and she had two conditions.

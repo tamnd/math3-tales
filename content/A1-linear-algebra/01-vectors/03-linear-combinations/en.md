@@ -1,6 +1,8 @@
 ---
 title: The Cat on the Blue Lamp
 form: 2
+quote: "Violet is closed until I wake up."
+by: "Euclid, the professor's cat"
 ---
 
 Alice owned forty-one jars of paint, but not one of them held the colour of last evening's sky. She had tried to mix it. The result looked like soup. So on the next night, when Professor Abel said that he could make this colour with three lamps and no paint at all, she was the first on the stairs to the attic.

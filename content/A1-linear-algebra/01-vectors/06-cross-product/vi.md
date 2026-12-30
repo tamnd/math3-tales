@@ -1,6 +1,8 @@
 ---
 title: Chiếc đinh vít bí ẩn
 form: 2
+quote: "Người ta xoay tôi sang trái nên tôi đi lên. Thế các bạn tưởng tôi đi đâu, sang trái à?"
+by: "Chiếc đinh vít dài ở chân bàn"
 ---
 
 Bốn giờ hai mươi, chú mèo Euclid đang nằm trên bàn trong phòng làm việc của giáo sư thì đứng dậy, vươn vai rồi chuyển sang cửa sổ. Chẳng ai hỏi vì sao. Dưới gầm bàn, giáo sư Abel đang nằm giữ cái chân bàn lung lay. Trên mặt bàn, Oliver quỳ gối, tay cầm tuốc nơ vít. Chân bàn lung lay từ lễ Phục sinh, và một chiếc đinh vít dài xuyên qua mặt bàn, bắt xuống chân bàn.

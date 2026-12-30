@@ -1,6 +1,8 @@
 ---
 title: The Workshop of the Worlds
 form: 2
+quote: "Missing: one biscuit, second row, third column, chocolate side up. The other fifteen have confessed."
+by: "Police notice on the workshop table"
 ---
 
 On the workshop table stood a card that said PLEASE TOUCH, and Oliver, who had been told the opposite all his life, did not know where to begin.

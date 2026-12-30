@@ -1,6 +1,8 @@
 ---
 title: Xưởng thực hành của những thế giới
 form: 2
+quote: "Mất tích: một cái bánh quy, hàng hai, cột ba, mặt sô-cô-la ngửa. Mười lăm cái còn lại đã khai hết."
+by: "Giấy báo trên bàn xưởng"
 ---
 
 Trên bàn xưởng có dựng một tấm bìa ghi XIN CỨ SỜ VÀO. Oliver cả đời toàn nghe dặn đừng sờ, nên cậu chẳng biết bắt đầu từ đâu.

@@ -1,6 +1,8 @@
 ---
 title: Sinh vật sống trong một trăm chiều
 form: 2
+quote: "Nhặt được sau ghế sô pha: một chiếc khuy áo, nửa cái bánh quy, một con mèo. Chiều thứ tư: chưa thấy."
+by: "Sổ đồ thất lạc nhà giáo sư Abel"
 ---
 
 Từ sau bữa tối, Oliver đi tìm chiều thứ tư, và cậu đã lục cả phía sau ghế sô pha. Không phải chiều thứ Tư trong tuần đâu, chiều ấy cứ ngồi chờ là tới. Trong căn phòng, ba con số cho biết một vật ở đâu: tới trước bao nhiêu, sang ngang bao nhiêu, lên cao bao nhiêu. Vậy con số thứ tư, cậu nghĩ, phải là một lối đi thứ tư, và ai đó đã cất ở chỗ chẳng mấy khi quét bụi. Cậu chui ra với một chiếc khuy áo, nửa cái bánh quy và con mèo.

@@ -1,6 +1,8 @@
 ---
 title: Khi hai thế giới hợp lại
 form: 2
+quote: "Chúng tôi chỉ đi dã ngoại rồi ăn mấy quả trứng. Thế mà về đến cửa khẩu, người ta bảo chúng tôi đã xuất cảnh."
+by: "Sứ giả nước Đông Tây, sau hiệp ước thứ nhất"
 ---
 
 Vương quốc Đông Tây không có từ nào để chỉ phương bắc, mà cũng chưa bao giờ thấy thiếu.

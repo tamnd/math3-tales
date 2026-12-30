@@ -1,6 +1,8 @@
 ---
 title: A Question with Endless Answers
 form: 2
+quote: "All my prices are correct. The customer may choose which."
+by: "The baker, when somebody asked for a price list"
 ---
 
 The baker had never put a price on anything, because in her opinion a person who had to ask was not hungry enough. She had a stall at the corner of the market, between the umbrellas and the goose. If you wanted a cake, you pointed. She packed it, named a sum for everything together, and wrote the sum on a receipt.

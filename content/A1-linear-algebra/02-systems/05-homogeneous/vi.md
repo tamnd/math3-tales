@@ -1,6 +1,8 @@
 ---
 title: Bí mật của số 0
 form: 2
+quote: "Cậu ấy chẳng treo gì lên tôi, rồi cúi chào. Chưa ai bỏ mặc tôi một cách đúng đắn đến thế."
+by: "Chiếc đòn cân trong vườn giáo sư"
 ---
 
 Cái cân trong vườn giáo sư Abel không đứng trên thứ gì cả. Đó chỉ là một chiếc đòn dài và nhẹ, có ba cái móc, hai móc ở hai đầu và một móc ở giữa, lơ lửng phía trên luống xà lách, cao ngang đỉnh đầu Oliver. Một quả bóng bay lớn buộc ở móc giữa nâng vừa đúng sức nặng của chiếc đòn, nên chiếc đòn cứ lơ lửng, không lên mà cũng không xuống.

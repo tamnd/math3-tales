@@ -1,6 +1,8 @@
 ---
 title: Khi một bài hát trở thành vector
 form: 2
+quote: "Đêm ấy hai bài hát gặp nhau ở cầu thang, bài nào cũng to hết cỡ. Tôi ngủ ngon chưa từng thấy."
+by: "Em bé trên gác, nhiều năm về sau"
 ---
 
 Bà Clara làm được đèn đủ mọi màu, chỉ trừ màu đen. Màu đen, bà bảo, là thứ ai cũng có sẵn trước khi bước vào đây.

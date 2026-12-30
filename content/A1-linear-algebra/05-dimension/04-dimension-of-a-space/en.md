@@ -1,6 +1,8 @@
 ---
 title: The Price of a World
 form: 2
+quote: "I own one broom. What do I want with three dimensions?"
+by: "The owner of the broom cupboard, on reading the bill"
 ---
 
 "Worlds, by the key," says the price list on Edmund's door, and under it there are three lines. A railway line that never ends costs one key. The top of a small table costs two. The cupboard for the brooms costs three.

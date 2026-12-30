@@ -1,6 +1,8 @@
 ---
 title: Four Rooms for One Machine
 form: 2
+quote: "There are three of us, and between us we have one idea."
+by: "The third lever, in confidence"
 ---
 
 Three levers, two dials, and no instructions. That was what stood on the table in the college when the last board of the crate had been taken away. Professor Abel looked for the instructions in the straw, did not find them, and was delighted.

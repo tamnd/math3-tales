@@ -1,6 +1,8 @@
 ---
 title: Một cỗ máy, bốn căn phòng
 form: 2
+quote: "Chúng tôi có ba cần gạt mà cả bọn chỉ nghĩ ra được đúng một ý."
+by: "Cần gạt thứ ba, nói nhỏ với giáo sư"
 ---
 
 Ba cần gạt, hai mặt đồng hồ, không có giấy hướng dẫn. Tấm ván cuối cùng của thùng gỗ được tháo ra, và trên bàn của trường chỉ có thế. Giáo sư Abel bới đống rơm tìm tờ hướng dẫn, không thấy, và mừng lắm.

@@ -1,6 +1,8 @@
 ---
 title: Hai người khổng lồ kéo dây
 form: 2
+quote: "Tôi đã ngủ qua bao nhiêu trận kéo trên bức tượng này. Kéo càng khỏe, tôi ngủ càng ngon."
+by: "Con bồ câu trên mũ bức tượng"
 ---
 
 Tiếng quát tháo ngoài quảng trường là của Boris và Magnus, hai người khỏe nhất làng, được cả làng gọi là hai người khổng lồ. Boris tóc đen, mặc áo xanh. Magnus tóc vàng, mặc áo cam, có bộ ria mép mà trước mỗi việc hệ trọng anh đều chải lại. Hai người đã nhận lời dời bức tượng ở giữa quảng trường sang một chỗ khô ráo hơn. Đó là tượng một nhân vật nổi tiếng, nhưng mưa đã rửa trôi mất cái tên, nên bây giờ không ai biết ông ấy nổi tiếng đến mức nào.

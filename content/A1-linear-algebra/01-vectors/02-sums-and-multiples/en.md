@@ -1,6 +1,8 @@
 ---
 title: Two Giants Pull the Ropes
 form: 2
+quote: "I have slept through many efforts on this statue. The strongest ones were the most restful."
+by: "The pigeon on the statue's hat"
 ---
 
 The shouting in the square came from Boris and Magnus, the two strongest men of the village, whom everybody called the giants. Boris was dark and wore blue. Magnus was fair, wore orange, and had a moustache that he combed before anything important. They had promised to move the statue in the middle of the square to a drier place. It was a statue of somebody famous, but the rain had washed away the name, and now nobody could say how famous.

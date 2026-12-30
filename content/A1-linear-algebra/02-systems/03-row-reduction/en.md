@@ -1,6 +1,8 @@
 ---
 title: The Scales That Could Change
 form: 2
+quote: "I have read the notes with care. Nothing in them says that I am not a sack of ginger."
+by: "A whale, at Mr Edmund's counter"
 ---
 
 Mr Edmund did not sleep that night, because somebody had subtracted one of his notes from another. At three in the morning he came down into the shop in his nightshirt, lit a candle, and laid the old notes on the left side of the counter and the changed ones on the right.

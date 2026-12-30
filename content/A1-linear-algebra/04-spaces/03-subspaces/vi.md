@@ -1,6 +1,8 @@
 ---
 title: Vương quốc nằm trong vương quốc
 form: 2
+quote: "Toàn dân đã đến nghe trẫm nói chuyện. Nghe nửa chừng thì ông ấy bỏ về."
+by: "Đức vua ở trang bốn mươi"
 ---
 
 Trang bốn mươi trong tập bản đồ của giáo sư Abel vẽ một vương quốc có đúng một người dân. Người ấy vừa làm vua, vừa nấu bếp, vừa đứng xếp hàng ở cửa khẩu.

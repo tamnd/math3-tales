@@ -1,6 +1,8 @@
 ---
 title: An Afternoon in the Red Brick Shed
 form: 2
+quote: "Mmf. Mmmf mmf. Mmmmf?"
+by: "Professor Abel, with a toffee, keeping his promise to explain nothing"
 ---
 
 Professor Abel had promised that on Saturday afternoon everybody might try things first, and that nobody would explain anything before that. He did not quite trust himself. So he put a large toffee into his mouth when he saw Alice and Oliver at the gate, and sat down on the watering can. A toffee of that size takes about an afternoon.

@@ -1,6 +1,8 @@
 ---
 title: The Laws of a World
 form: 2
+quote: "All my life I have changed nothing, and now they have given me an office for it."
+by: "The plain window glass, on being named zero"
 ---
 
 The clock in Professor Abel's library called like a bird on the hour. Nobody had ever told it which bird it was, so it tried a different one each time, and at ten o'clock on Sunday it was an owl. Under the clock stood a long table, and on the table the professor had laid out five things: a map with arrows on it, a notebook of temperatures, a page of algebra, a box of paints and a sheet of music. A magnifying glass lay on top, to stop the papers from rolling up.

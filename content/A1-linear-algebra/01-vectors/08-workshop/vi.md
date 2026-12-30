@@ -1,6 +1,8 @@
 ---
 title: Xưởng thực hành của những mũi tên
 form: 2
+quote: "Họ bảo tôi vừa vẽ được một cái hộp. Tôi tìm mãi mà chẳng thấy bên trong đâu."
+by: "Con kiến, đang mong có chỗ trú mưa"
 ---
 
 Đến sớm nhất là con kiến. Nó leo ba tầng cầu thang vì một hạt đường, tiền công mà giáo sư Abel đã đặt sẵn trên tờ giấy kẻ ô. Cạnh tờ giấy có một cây bút chì, một cây đèn pin, và phía sau là mấy ngọn đèn.

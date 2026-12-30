@@ -1,6 +1,8 @@
 ---
 title: Những viên gạch xây nên thế giới
 form: 2
+quote: "Cứ lát tôi vào đường bao nhiêu lần cũng được. Con đường chẳng hay biết gì đâu."
+by: "Viên gạch nhỏ nhẵn bóng trên xe của Oliver"
 ---
 
 Bác William thợ xây tin rằng trên đời chỉ có hai loại gạch: loại đưa ta đến chỗ mới và loại chỉ tổ nặng xe.

@@ -1,6 +1,8 @@
 ---
 title: When a Song Becomes a Vector
 form: 2
+quote: "Two very loud songs met on our stairs one night. It was the best sleep of my life."
+by: "The baby on the second floor, years later"
 ---
 
 Clara could make a lamp in any colour you liked, except black. Black, she said, was what you had before you came in.

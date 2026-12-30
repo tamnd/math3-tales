@@ -1,6 +1,8 @@
 ---
 title: The Secret of Nought
 form: 2
+quote: "He hung nothing on me and then he bowed. I have never been left alone so correctly."
+by: "The beam in Professor Abel's garden"
 ---
 
 The scales in Professor Abel's garden were not standing on anything. They were a long light beam with three hooks, one at each end and one in the middle, and they hung in the air above the lettuces, as high as the top of Oliver's head. A large balloon, tied to the middle hook, carried the weight of the beam exactly.

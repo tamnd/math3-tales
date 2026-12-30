@@ -1,6 +1,8 @@
 ---
 title: Bảng giá của các vũ trụ
 form: 2
+quote: "Nhà tôi có mỗi cây chổi. Lấy đâu ra mà dùng hết ba chiều?"
+by: "Ông chủ tủ chổi, lúc nhận hóa đơn"
 ---
 
 "Bán vũ trụ, tính tiền theo chìa." Bảng giá treo ở cửa hàng bác Edmund mở đầu như thế, bên dưới có ba dòng. Một đường tàu dài vô tận: một chìa. Một mặt bàn con: hai chìa. Một cái tủ đựng chổi: ba chìa.

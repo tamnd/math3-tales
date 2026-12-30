@@ -1,6 +1,8 @@
 ---
 title: Một ngôi nhà, hai địa chỉ
 form: 2
+quote: "Địa chỉ thì đúng rồi đấy bác ạ. Chỉ thiếu mỗi cái cửa xanh."
+by: "Con ngỗng dưới ao, nói với bác Thomas"
 ---
 
 Trên gói hàng có hai địa chỉ, vì Oliver viết một cái, Alice viết một cái, và chẳng ai chịu để cái của mình bị gạch đi. Nét chữ tròn vo của Oliver ghi "4, 1". Bên dưới, nét chữ nhỏ của Alice ghi "2, 1". Người nhận là ông chủ tủ chổi, nhà có cửa màu xanh.

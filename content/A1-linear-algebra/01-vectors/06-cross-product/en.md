@@ -1,6 +1,8 @@
 ---
 title: The Mysterious Screw
 form: 2
+quote: "I was turned to the left, so naturally I went up. Where did you expect me to go, to the left?"
+by: "The long screw in the table leg"
 ---
 
 At twenty past four the cat Euclid got up from the table in the professor's study, stretched himself, and moved to the window. Nobody asked him why. Under the table lay Professor Abel, who was holding the loose leg. On the table knelt Oliver with a screwdriver. The leg had been loose since Easter, and a long screw went down into it through the table top.

@@ -1,6 +1,8 @@
 ---
 title: Cỗ máy có bốn con số
 form: 2
+quote: "Ngôi nhà lúc thì nghiêng, lúc thì phình, lúc thì lộn ngược. Tôi ở yên đây. Cũng phải có ai ở yên chứ."
+by: "Gốc tọa độ, ở góc ngôi nhà"
 ---
 
 Cuối vườn nhà giáo sư Abel, khuất sau mấy bụi dâu, có một nhà kho gạch đỏ suốt ngày kêu thình thịch. Đàn sẻ làm tổ trên mái nghe mãi thành quen, cứ thế mà ngủ, chỉ khi nào tiếng thình thịch im bặt chúng mới giật mình bay túa lên. Một buổi sáng nọ nhà kho im bặt. Giáo sư bèn đưa chìa khóa cho cô bé Alice và cậu bé Oliver, nhờ hai bạn ra xem có chuyện gì.

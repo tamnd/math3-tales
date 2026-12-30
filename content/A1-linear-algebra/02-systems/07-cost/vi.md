@@ -1,6 +1,8 @@
 ---
 title: Cuộc thi giữa hai người tính toán
 form: 2
+quote: "Tôi đã là số 0 sẵn rồi. Phiền đi mà khử người khác."
+by: "Một số 0 trong bảng của bà kỹ sư"
 ---
 
 Oliver nghĩ rằng việc nhiều gấp đôi thì làm lâu gấp đôi, mà cậu vốn hào phóng, nên cậu cho Alice đúng gấp đôi thời gian.

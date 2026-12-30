@@ -1,6 +1,8 @@
 ---
 title: Thừa một chiếc chìa khóa
 form: 2
+quote: "Tôi xoay một vòng là chốt đã ở nhà. Có ai hỏi chốt đi được bao xa đâu."
+by: "Chiếc chìa trơn không có răng, treo cạnh cửa"
 ---
 
 Sau lưng thư viện có một con phố ngắn đến nỗi bác đưa thư chỉ coi là một góc đường. Cánh cửa cuối phố là cửa hàng của bác Edmund. Tấm biển trên cửa ghi "Khóa, chìa, và sửa những thứ không sửa được". Bên trong, chìa khóa treo kín các xà nhà, thành ra ông khách nào cao một chút cũng phải vừa đi vừa vén chìa như người đi rừng vén lá.

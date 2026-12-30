@@ -1,6 +1,8 @@
 ---
 title: The Two Clerks
 form: 2
+quote: "We have agreed on all six numbers for years. That is no reason to speak to him."
+by: "The clerk of the shelves, to the candle"
 ---
 
 Edmund did everything twice, and so he had two clerks. They sat at one desk, face to face, with one candle and one bottle of ink between them, and each of them kept a book about the same two parcels. The shop sells a small parcel and a large one. The clerk of the shelves had to know what must be taken from each shelf. The clerk of the parcels had to know what must go into each parcel.

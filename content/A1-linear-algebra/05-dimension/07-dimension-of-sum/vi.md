@@ -1,6 +1,8 @@
 ---
 title: Con đường bị tính tiền hai lần
 form: 2
+quote: "Nước nào cũng bảo tôi là đường của mình. Thế mà ổ gà thì chẳng nước nào chịu vá."
+by: "Con đường giữa hai nước"
 ---
 
 Hai ông đại sứ mắc kẹt ở cửa tiệm của bác Edmund. Không ông nào chịu vào sau, nên hai ông cùng vào một lúc, và bây giờ giáo sư Abel phải đẩy từ ngoài phố, còn Oliver với Alice kéo từ trong nhà. Hai ông bật vào nghe như tiếng mở nút chai, rồi cúi chào nhau, tỏ ra là chưa có chuyện gì.

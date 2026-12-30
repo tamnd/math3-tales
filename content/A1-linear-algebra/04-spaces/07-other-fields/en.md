@@ -1,6 +1,8 @@
 ---
 title: The Land of Only Nought and One
 form: 2
+quote: "Second hat free of charge. It takes the first one with it."
+by: "Offer of the week in the shop of nought and one"
 ---
 
 The last house on the postman's round belonged to an old lady. The box in her hall had four switches, and it could be in sixteen moods, none of which was "a little".

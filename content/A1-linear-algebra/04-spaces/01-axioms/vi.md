@@ -1,6 +1,8 @@
 ---
 title: Những điều luật của một thế giới
 form: 2
+quote: "Cả đời tôi chẳng làm ai thay đổi được chút gì. Thế mà người ta phong chức cho tôi vì đúng chuyện ấy."
+by: "Miếng kính cửa sổ, ngày nhậm chức vector-không"
 ---
 
 Trong thư viện của giáo sư Abel có một chiếc đồng hồ, cứ đúng giờ lại cất tiếng chim. Chưa ai bảo cho đồng hồ biết mình là chim gì, nên mỗi giờ nó thử một giọng, và mười giờ sáng chủ nhật hôm ấy nó làm chim cú. Dưới đồng hồ kê một chiếc bàn dài. Giáo sư đã bày sẵn lên bàn năm món: một tấm bản đồ có vẽ mũi tên, một cuốn sổ ghi nhiệt độ, một trang đại số, một hộp màu vẽ và một bản nhạc. Trên cùng ông đặt chiếc kính lúp, để giấy khỏi cuộn lại.
