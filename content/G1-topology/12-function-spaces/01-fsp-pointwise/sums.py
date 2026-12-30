@@ -1,4 +1,4 @@
-"""The numbers of G1 12.1: the row of machines x, x^2, x^3, the waiting numbers, and cards with finitely many tests."""
+"""The numbers of G1 12.1: the row of machines x, x^2, x^3, the waiting numbers, and slips with finitely many tests."""
 from fractions import Fraction as Q
 from itertools import product
 from math import pi, sin
@@ -6,7 +6,7 @@ from math import pi, sin
 ROWS = [1, 2, 10, 100, 1000]
 INPUTS = [.5, .9, .99, 1]
 TABLE = [[x ** n for x in INPUTS] for n in ROWS]
-CARD = [(.2, .75), (.45, .3), (.8, .6)]  # an input and the answer that the card wants
+CARD = [(.2, .75), (.45, .3), (.8, .6)]  # an input and the answer that the slip wants
 ROOM = .08
 ASKED = [(0, 1), (2 ** .5 / 5, 0), (.5, 1), (2 ** .5 / 2, 0), (1, 1)]  # fractions want the answer 1, the two others want 0
 
@@ -57,7 +57,7 @@ if __name__ == '__main__':
     assert max(WAIT[x] for x in (.5, .9)) == 44
     # no number is large enough for all inputs: for each n there is x < 1 with x^n = 1/2
     assert all(abs((.5 ** (1 / n)) ** n - .5) < 1e-9 and .5 ** (1 / n) < 1 for n in (1, 10, 1000, 10 ** 6))
-    # a card with infinitely many tests: x/n closer to 0 than x^2 fails at x = 1/n and at each smaller input
+    # a slip with infinitely many tests: x/n closer to 0 than x^2 fails at x = 1/n and at each smaller input
     assert all(not Q(1, n) / n < Q(1, n) ** 2 and Q(1, 2 * n) / n >= Q(1, 2 * n) ** 2 for n in range(1, 200))
     # Figure 5: the wild curve passes the three windows and leaves the picture of the calm one between them
     assert all(abs(f(x) - y) < 1e-9 for x, y in CARD for f in (calm_curve, card_curve))

@@ -1,4 +1,4 @@
-"""The eight pictures of G1 12.1: machines, cards with tests, and the row x, x^2, x^3."""
+"""The eight pictures of G1 12.1: machines, slips with tests, and the row x, x^2, x^3."""
 import kit
 from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
 from sums import ASKED, CARD, ROOM, WAIT, calm_curve, card_curve
@@ -10,17 +10,17 @@ TEXT = {
         square='square: (1, 4)', double='double: (2, 4)', square1='square', double1='double', tests='three windows',
         calm='calm machine', wild='wild machine', wait='machines to wait until the answer is below 1/100', inp='input', f1='fractions: 1', f0='others: 0',
         half='√2/5', root='√2/2', jump='jump', line='continuous machine',
-        road=[('Machine', 'only answers count'), ('One point', 'a coordinate per input'), ('Card', 'finitely many tests'),
+        road=[('Machine', 'only answers count'), ('One point', 'a coordinate per input'), ('Slip', 'finitely many tests'),
               ('Row of machines', 'each input waits alone'), ('Limit', 'it can have a jump'), ('Question', 'one hour for all?')],
         titles=['Oliver and the librarian Ascoli beside a brass machine: the number 3 goes in on the left and 9 comes out on the right',
                 'The square machine and the double machine as graphs over the inputs 1 and 2, and as the points (1, 4) and (2, 4) of the plane',
                 'Three windows and two graphs that pass all of them, one calm and one that swings widely between them',
                 'The graphs of x, x squared, x cubed, x to the 10 and x to the 50 from 0 to 1',
                 'The limit: the value 0 below 1, an empty circle at (1, 0) and a full dot at (1, 1)',
-                'Three bars with the lengths 7, 44 and 459', 'Five points at the heights 1, 0, 1, 0, 1 and a line that joins them',
-                'Six steps: machine, one point, card, row of machines, limit, question']),
+                'Three bars with the lengths 7, 44 and 459, and a broken bar with the number 4603', 'Five points at the heights 1, 0, 1, 0, 1 and a line that joins them',
+                'Six steps: machine, one point, slip, row of machines, limit, question']),
     'vi': dict(
-        into='số đưa vào', out='câu trả lời', crank='tay quay', card='x · x', at1='đáp ở số 1', at2='đáp ở số 2', x='x', answer='câu trả lời',
+        into='số đưa vào', out='câu trả lời', crank='tay quay', card='x · x', at1='câu trả lời ở số 1', at2='câu trả lời ở số 2', x='x', answer='câu trả lời',
         square='bình phương: (1; 4)', double='nhân đôi: (2; 4)', square1='bình phương', double1='nhân đôi', tests='ba ô cửa',
         calm='cỗ máy hiền', wild='cỗ máy quậy', wait='số máy phải chờ để câu trả lời nhỏ hơn 1/100', inp='số', f1='phân số: đáp 1', f0='số khác: đáp 0',
         half='√2/5', root='√2/2', jump='cú nhảy', line='cỗ máy liên tục',
@@ -31,7 +31,7 @@ TEXT = {
                 'Ba ô cửa và hai đồ thị cùng lọt qua cả ba, một đồ thị hiền và một đồ thị dao động mạnh ở giữa',
                 'Đồ thị của x, x bình phương, x lập phương, x mũ 10 và x mũ 50 từ 0 đến 1',
                 'Giới hạn: giá trị 0 ở các số nhỏ hơn 1, vòng tròn rỗng tại (1; 0) và chấm đặc tại (1; 1)',
-                'Ba thanh có độ dài 7, 44 và 459', 'Năm điểm ở các độ cao 1, 0, 1, 0, 1 và đường gấp khúc nối chúng',
+                'Ba thanh có độ dài 7, 44, 459 và một thanh ngắt quãng ghi số 4603', 'Năm điểm ở các độ cao 1, 0, 1, 0, 1 và đường gấp khúc nối chúng',
                 'Sáu bước: cỗ máy, một điểm, tờ phiếu, dãy máy, giới hạn, câu hỏi']),
 }
 
@@ -58,6 +58,8 @@ def one(t, num):
     s = Sheet(700, 300)
     s.rect(40, 250, 620, 12, '#b98a55')
     s.add(kit.person('oliver', 110, 250, 1.25, 1, 5), kit.person(ASCOLI, 610, 250, 1.25, -1, 20))
+    for x in (598, 612):  # catalogue cards in the hat band
+        s.rect(x, 70, 10, 15, '#fff', INK, 1.2)
     machine(s, 262, 250, '3', '9', t['card'], 1.45)
     s.text(232, 280, t['into'])
     s.text(470, 280, t['out'])
@@ -78,7 +80,7 @@ def two(t, num):
         s.text(x + 12, 339, name, at='start', size=15)
     q = s.plane(400, 280, 60, (0, 4), (0, 4), unit_y=48, names=('', ''))
     s.text(q(4, 0)[0] - 20, 320, t['at1'], size=15)
-    s.text(392, 26, t['at2'], size=15)
+    s.text(356, 60, t['at2'], size=15)
     for x, c in ((1, BLUE), (2, ORANGE)):
         a, b = q(x, 4)
         s.line(a, 280, a, b, c, 1.5, '4 5')
@@ -144,13 +146,16 @@ def five(t, num):
 
 
 def six(t, num):
-    s = Sheet(700, 230)
+    s = Sheet(700, 280)
     s.text(110, 34, t['wait'], at='start')
-    for i, x in enumerate((.5, .9, .99)):
+    for i, x in enumerate((.5, .9, .99, .999)):
         y = 66 + i * 50
-        s.text(96, y + 17, f"{t['inp']} {num(x)}", at='end', size=15)
-        s.bar(110, y, WAIT[x], 24, BLUE)
-        s.text(110 + max(WAIT[x], 4) + 12, y + 18, str(WAIT[x]), at='start', bold=True)
+        wide = min(WAIT[x], 500)
+        s.text(96, y + 17, f"{t['inp']} {num(x) if x < .999 else num(.99) + '9'}", at='end', size=15)
+        s.bar(110, y, wide, 24, BLUE)
+        s.text(110 + max(wide, 4) + 12, y + 18, str(WAIT[x]), at='start', bold=True)
+        if wide < WAIT[x]:  # the bar is broken
+            s.path(f'M540 {y - 6}l-10 18l10 18h12l-10 -18l10 -18z', '#fff', '#fff')
     return s
 
 
@@ -165,7 +170,7 @@ def seven(t, num):
             s.text(p(x, 0)[0], 284, name, size=15)
     s.text(p(.5, 0)[0], p(0, 1)[1] - 16, t['f1'])
     s.text(p(.5, 0)[0], 308, t['f0'])
-    s.text(p(.9, .5)[0] + 6, p(0, .4)[1] + 5, t['line'], at='start', size=15)
+    s.text(p(.745, .5)[0], p(0, .8)[1], t['line'], size=15)
     return s
 
 
