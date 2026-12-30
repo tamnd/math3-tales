@@ -21,7 +21,7 @@ TEXT = {
                east='đông', north='bắc', before='mũi tên thật', after='mũi tên trên cao su', pull='hướng của sức kéo',
                names=['dài ra', 'như cũ', 'ngắn lại', 'mất hẳn', 'quay ngược', 'cả hai'], goes='đi vào', out='đi ra',
                inn='trước: dài bằng nhau', outt='sau khi qua máy', back='phía bên kia', hatter='tiệm mũ',
-               machines=['Tấm gương', 'Bóng giữa trưa', 'Xô nghiêng', 'Quay 1/4 vòng'], stay=['giữ 2 đường', 'giữ 2 đường', 'giữ 1 đường', 'không giữ đường nào'],
+               machines=['Tấm gương', 'Bóng giữa trưa', 'Xô nghiêng', 'Quay 1/4 vòng'], stay=['giữ 2 đường', 'giữ 2 đường', 'giữ 1 đường', 'không đường nào'],
                axle='dọc theo trục', town='một thành phố', later='sau khi xoay', keep='λ = 1',
                road=[('Mũi tên v', 'khác vector 0'), ('Cỗ máy', 'tính Av'), ('Còn thẳng hàng?', 'các số cùng gấp λ lần'),
                      ('Vector riêng', 'cùng cả đường thẳng'), ('Trị riêng λ', 'số lần gấp lên')],
@@ -42,6 +42,10 @@ def town_map(t, num):
     for x0, y0, m, title in ((90, 238, ((1, 0), (0, 1)), t['true']), (400, 300, A, t['rubber'])):
         p = at(x0, y0, u)
         s.poly([p(go(m, c)) for c in ((-1, -1), (2, -1), (2, 2), (-1, 2))], fill=SAND, stroke=INK, width=1.5)
+        lo, hi = (-1, 2) if m != A else (-3, 6)  # the squares of the ruler, the same on both maps
+        for k in range(lo, hi + 1):
+            s.line(*p((k, lo)), *p((k, hi)), GREY, 1, '1 4')
+            s.line(*p((lo, k)), *p((hi, k)), GREY, 1, '1 4')
         for k in (0, 1):
             s.line(*p(go(m, (k, -1))), *p(go(m, (k, 2))), GREY, 1)
             s.line(*p(go(m, (-1, k))), *p(go(m, (2, k))), GREY, 1)
@@ -67,10 +71,11 @@ def leaning(t, num):
     for i, v in enumerate(PLACES):
         w = go(A, v)
         s.arrow(*p(0, 0), *p(*w), ORANGE, 3.5)
+        dx, dy, how = ((10, 18, 'start'), (4, -12, 'middle'), (12, 6, 'start'), (-10, -8, 'end'), (10, 24, 'start'))[i]
+        s.text(p(*w)[0] + dx, p(*w)[1] + dy, t['places'][i], at=how)
+    for v in PLACES:  # the true arrows lie on top, so no rubber arrow hides one
         s.line(*p(0, 0), *p(*v), BLUE, 3, '5 5')
         s.dot(*p(*v), BLUE, 4.5)
-        dx, dy, how = ((10, 18, 'start'), (4, -12, 'middle'), (12, 6, 'start'), (-10, -8, 'end'), (14, 8, 'start'))[i]
-        s.text(p(*w)[0] + dx, p(*w)[1] + dy, t['places'][i], at=how)
     s.line(464, 60, 504, 60, BLUE, 3, '5 5')
     s.dot(504, 60, BLUE, 4.5)
     s.text(516, 65, t['before'], at='start', size=14)

@@ -7,11 +7,11 @@ By half past ten Oliver had drawn eighty-three chalk lines on the floor of the f
 
 $$A=\begin{pmatrix}2&1\\1&2\end{pmatrix}$$
 
-He had gone about it like a man who has lost a key in a field. He had cut the half circle into eighty-three equal parts, put an arrow into the machine along each line, and laid the arrow that came out beside the line. Number 21 had been so nearly right that he had almost thanked it. But it had turned, by about a third of a degree, and an arrow that turns a little is an arrow that turns.
+He had gone about it like a man who has lost a key in a field. He had cut the half circle into eighty-three equal parts, put an arrow into the machine along each line, and laid the arrow that came out beside the line. Number 21 had been so nearly right that he had almost thanked it. But it had turned, by about a third of a degree.
 
 ![Figure 1. Eighty-three directions. Not one of them is kept. The two directions that the machine does keep are dashed, and they run between the chalk lines.](figs/01-en.svg)
 
-Between any two chalk lines there is always room for a third. He could go on like this until the chalk was gone, and the arrow he wanted would be sitting in one of the gaps with its legs crossed. Is there a way to find the *number* first, without knowing the arrow? Then perhaps the arrow would have to come out by itself.
+Between any two chalk lines there is always room for a third. He could go on like this until the chalk was gone, and the arrow he wanted would be in one of the gaps. Is there a way to find the *number* first, without knowing the arrow? Then perhaps the arrow would have to come out by itself.
 
 ## A radio that subtracts
 
@@ -23,7 +23,7 @@ $$A\mathbf v-\lambda\mathbf v=\mathbf 0,\qquad\text{which is the same as}\qquad(
 
 Here $I$ is the matrix that changes nothing, with ones on the diagonal and zeros elsewhere. So the radio is itself a machine, $A-\lambda I$. To get it, you subtract $\lambda$ from each number on the diagonal and leave the others alone.
 
-Most people who turn the dial of a radio stop where the sound is loudest. Oliver did too, and for a while the factory was not a place for anybody with ears. He had to learn to look for the silence.
+Most people who turn the dial of a radio stop where the sound is loudest. Oliver did too, and people with ears left the factory. On this radio the right place is the silent one.
 
 ::: {.verse}
 **The Silent Station**
@@ -46,9 +46,9 @@ Most people who turn the dial of a radio stop where the sound is loudest. Oliver
 
 ## The square goes flat
 
-But an arrow must be put in before the radio can be silent about it, and which arrow should that be? Here the professor's second repair was a help. On the round glass, where there used to be the names of cities, the radio showed what $A-\lambda I$ does to a whole square of side $1$, with the letter R painted on it. One picture tells us about all arrows at once.
+But an arrow must be put in before the radio can be silent about it, and which arrow should that be? Here the professor's second repair was a help. On the round glass, where there used to be the names of cities, the radio showed what $A-\lambda I$ does to a whole square of side $1$, with the letter R painted on it. Every arrow is so much of $(1,0)$ plus so much of $(0,1)$, so the two sides of the square tell us about all arrows at once.
 
-![Figure 2. The square with the letter R, seen through the radio at six places on the dial. At 1 and at 3 it goes flat. At 2 the letter is inside out.](figs/02-en.svg)
+![Figure 2. The square with the letter R, seen through the radio at six places on the dial. At 1 and at 3 it goes flat, and nothing is left of the R but a line. At 2 the letter is inside out.](figs/02-en.svg)
 
 Alice wrote down the area of each picture. The **determinant** of a matrix is this area, with a minus sign if the picture is turned over (see tale 7.1).
 
@@ -64,7 +64,7 @@ The flat places are the ones we want, and the reason is simple. While the square
 
 When the square goes flat, arrows begin to land on top of each other. At $\lambda=1$ both sides of the square, $(1,0)$ and $(0,1)$, land on $(1,1)$. If two arrows land on the same point, their difference lands on zero. That difference is $(1,-1)$. It is silent at $1$, so it is an eigenvector with $\lambda=1$. At $\lambda=3$ the two sides land on opposite points, $(-1,1)$ and $(1,-1)$, so this time their sum lands on zero. It is $(1,1)$, with $\lambda=3$.
 
-So a number $\lambda$ is an eigenvalue exactly when $\det(A-\lambda I)=0$. The arrow has gone out of the question. There is only one unknown left, and it is a number.
+It always goes like this. When a square is flat, its two sides land on one line. Then some multiple of the one side cancels some multiple of the other, and an arrow $a(1,0)+b(0,1)$ that is not zero lands on zero. So a number $\lambda$ is an eigenvalue exactly when $\det(A-\lambda I)=0$. There is no arrow in this equation, only the number $\lambda$.
 
 ## The curve that crosses zero
 
@@ -74,15 +74,15 @@ $$(2-\lambda)(2-\lambda)-1\cdot1=\lambda^2-4\lambda+3=(\lambda-1)(\lambda-3)$$
 
 ![Figure 3. The area on the glass for every place on the dial. The curve is zero at 1 and at 3 and nowhere else.](figs/03-en.svg)
 
-The curve is zero at $1$ and at $3$ and at no other number, so this machine has no third eigenvalue, however long we search. This is something that chalk could never have told Oliver. Eighty-three failures prove only that eighty-three lines were wrong.
+The curve is zero at $1$ and at $3$ and at no other number, so this machine has no third eigenvalue, however long we search. Chalk could never have told Oliver this. Eighty-three failures prove only that eighty-three lines were wrong.
 
 The expression is called the **characteristic polynomial** of $A$. A polynomial is a sum of powers, each with a number in front, and its degree is the highest power in it (see tale 4.2). Most books write this one as
 
 $$p_A(\lambda)=\det(\lambda I-A)$$
 
-with the subtraction the other way round. Then it always begins with $\lambda^n$, where $n$ is the number of rows. For two rows it is the same expression, and for three rows every sign is changed. The zeros are the same in both cases, and the zeros are all that we want.
+with the subtraction the other way round. Then it always begins with $\lambda^n$, where $n$ is the number of rows. For three rows this changes every sign, but the zeros stay the same, and they are all that we want.
 
-Once the number is known, the arrow is quickly found. Put $\lambda=3$ into $(A-\lambda I)\mathbf v=\mathbf 0$. Both rows say the same thing, namely $y=x$, and there is the line of $(1,1)$. It is no accident that one row is wasted. If both rows had something new to say, only zero would be left.
+Once the number is known, the arrow is quickly found. Put $\lambda=3$ into $(A-\lambda I)\mathbf v=\mathbf 0$. The rows say $-x+y=0$ and $x-y=0$, which is $y=x$ both times, and there is the line of $(1,1)$. One row is always wasted. If both had something new to say, only the zero arrow would be left, and $3$ would not be an eigenvalue.
 
 ## Two numbers on the brass plate
 
@@ -98,7 +98,7 @@ They are the same polynomial. So the eigenvalues add up to the trace, and multip
 
 ![Figure 4. What the brass plate tells you. The trace is the sum of the eigenvalues, and the determinant is their product.](figs/04-en.svg)
 
-For the product there is a reason that you can see. This machine makes everything $3$ times as long along one line and leaves the other line as it is, so every area becomes $3\times1$ times as large. And the sum is a good way to catch a mistake: if the eigenvalues that you found do not add up to the trace, begin again.
+For the product there is a reason that you can see. This machine makes everything $3$ times as long along one line and leaves the other line as it is, so every area becomes $3\times1$ times as large. And the sum is a good way to catch a mistake: if the two zeros that you found do not add up to the trace, begin again.
 
 Oliver read the plate more quickly still. The diagonal said $2$ and $2$, so he announced that the eigenvalues were $2$ and $2$. Their sum is right, but their product is $4$ and not $3$. In general, the numbers on the diagonal are not the eigenvalues. They only have the same sum.
 
@@ -114,21 +114,25 @@ For two rows the equation is a quadratic one. If we write $\operatorname{tr}$ fo
 
 ![Figure 5. Three machines and their curves. One crosses the axis twice, one touches it, and one stays above it.](figs/05-en.svg)
 
-The third curve never comes down to the axis. A machine that turns everything keeps no line, and now the equation says so too. What becomes of the missing numbers is a question for tale 8.6.
+The second curve touches the axis because its zero is double: $\lambda^2-2\lambda+1=(\lambda-1)(\lambda-1)$. Such a number is counted twice in the sum and in the product, and then the plate is right again: $1+1=2$ and $1\cdot1=1$. The third curve never comes down to the axis. The quarter turn keeps no line, so there is nothing to add. What becomes of the missing numbers is a question for tale 8.6.
 
-## Larger machines, and a trap
+## Machines with three rows
 
-With three rows nothing new has to be invented. The determinant of $\lambda I-A$ is a sum of products that take one number from each row (see tale 7.4), and $\lambda$ stands only on the diagonal, once in each row. So no product can hold more than three of them:
+With three rows the glass shows a cube, and the determinant is its volume with a sign. The rule stays the same: when the cube goes flat, some arrow is destroyed. The determinant of $\lambda I-A$ is a sum of products that take one number from each row (see tale 7.4), and $\lambda$ stands only on the diagonal, once in each row. So no product can hold more than three of them:
 
 $$A=\begin{pmatrix}2&1&0\\1&3&1\\0&1&2\end{pmatrix},\qquad p_A(\lambda)=\lambda^3-7\lambda^2+14\lambda-8=(\lambda-1)(\lambda-2)(\lambda-4)$$
 
 ![Figure 6. A machine with three rows. The curve crosses the axis at 1, 2 and 4.](figs/06-en.svg)
 
-A machine with $n$ rows has a polynomial of degree $n$, and such a polynomial has at most $n$ zeros. For each zero $\lambda_1$ lets you split off a factor $(\lambda-\lambda_1)$, and each factor uses up one of the $n$ powers. So there are at most $n$ eigenvalues. The sum and the product still behave: $1+2+4=2+3+2$.
+The sum is the trace again, $1+2+4=2+3+2$. A product that holds two of the $\lambda$ has taken two numbers from the diagonal, and then the third must come from there too. So the number in front of $\lambda^2$ is made of the diagonal alone. The product is the determinant again, $1\cdot2\cdot4=8=2(3\cdot2-1\cdot1)-1(1\cdot2-1\cdot0)$.
+
+A machine with $n$ rows has a polynomial of degree $n$. Each zero lets you split off a factor, as $(\lambda-4)$ was split off above, and each factor uses up one of the $n$ powers. So there are at most $n$ eigenvalues. For a thousand rows nobody writes the polynomial down, because it is slow to find, and a tiny error in it can move its zeros a long way. Tale 8.8 shows what computers do.
+
+## Do not sweep first
 
 Some machines need no work at all. If there are only zeros below the diagonal, the determinant is the product of the diagonal (see tale 7.3). Then the polynomial falls apart into factors such as $(\lambda-2)(\lambda-5)$, and the eigenvalues do stand on the diagonal, where Oliver had wanted them.
 
-This gave him an idea. He knew how to make zeros below a diagonal. You subtract a multiple of one row from another, as we do when we solve equations. So he took half of the first row from the second:
+This gave him an idea. He knew how to make zeros below a diagonal: you subtract a multiple of one row from another, as we do when we solve equations. So he took half of the first row from the second.
 
 | | Before | After |
 |---|:---:|:---:|
@@ -139,8 +143,6 @@ This gave him an idea. He knew how to make zeros below a diagonal. You subtract 
 
 The area was saved, but the eigenvalues were those of some other machine. Row operations keep the solutions of a system of equations. They do not keep what comes out of the machine, and an eigenvector is an arrow that agrees with what comes out. So first subtract $\lambda$, and only then sweep.
 
-And who needs all this? An engineer who describes a small footbridge by two or three moving parts writes an equation of this kind, and its solutions give the rhythms at which the bridge likes to sway. For a machine with a thousand rows nobody writes the polynomial down, because it is slow to find and a tiny error in it can move its zeros a long way. Computers use other ways, and one of them waits in tale 8.8. The equation is for small machines, and for knowing why there can be only so many eigenvalues.
-
 ## The road so far
 
 ![Figure 7. From the plate of a machine to its eigenvectors.](figs/07-en.svg)
@@ -150,8 +152,8 @@ Oliver washed the eighty-three lines off the floor. The professor let him write 
 ::: {.verse}
 **Written on the Factory Floor**
 
-| Take lambda off along the slope,
-| And turn the dial, and live in hope.
+| Take lambda from the slanting row
+| Of numbers. Turn the dial, but slow.
 | The moment that the square goes flat,
 | An arrow's caught, and that is that.
 | The plate gives up, to those who ask,
@@ -162,7 +164,7 @@ Oliver washed the eighty-three lines off the floor. The professor let him write 
 | Or you will catch the ones next door.
 :::
 
-The search had begun with arrows, and it had ended with two numbers on a dial. Alice left the radio at $3$ and put in $(1,1)$. Silence. She put in $(2,2)$, and $(-5,-5)$, and there was silence again. It seemed that a good many arrows were living at the same number. How many live there, and is it always a street?
+Alice left the radio at $3$ and put in $(1,1)$. Silence. She put in $(2,2)$, and $(-5,-5)$, and there was silence again. How many arrows live at one number, and is it always a street?
 
 ## The mathematical secret
 
@@ -170,7 +172,7 @@ The search had begun with arrows, and it had ended with two numbers on a dial. A
 >
 > **Characteristic polynomial:** $p_A(\lambda)=\det(\lambda I-A)$. It begins with $\lambda^n$, and its zeros are the eigenvalues, so there are at most $n$ of them.
 >
-> **Two rows:** $p_A(\lambda)=\lambda^2-\operatorname{tr}(A)\,\lambda+\det A$, where $\operatorname{tr}(A)$ is the sum of the diagonal. If the zeros are $\lambda_1$ and $\lambda_2$, then $\lambda_1+\lambda_2=\operatorname{tr}A$ and $\lambda_1\lambda_2=\det A$.
+> **Two rows:** $p_A(\lambda)=\lambda^2-\operatorname{tr}(A)\,\lambda+\det A$, where $\operatorname{tr}(A)$ is the sum of the diagonal. If the zeros are $\lambda_1$ and $\lambda_2$, where a double zero is written twice, then $\lambda_1+\lambda_2=\operatorname{tr}A$ and $\lambda_1\lambda_2=\det A$.
 >
 > **Real eigenvalues for two rows:** two if $(\operatorname{tr}A)^2-4\det A$ is positive, one if it is zero, none if it is negative.
 >
@@ -182,7 +184,7 @@ In words: subtract $\lambda$ from the diagonal, ask when the area becomes zero, 
 
 | Idea | Picture to remember | What it is for |
 |---|---|---|
-| $A-\lambda I$ | The radio that subtracts | Turn "keeps its line" into "is destroyed" |
+| $A-\lambda I$ | The radio that subtracts | Turn the question $A\mathbf v=\lambda\mathbf v$ into $(A-\lambda I)\mathbf v=\mathbf 0$ |
 | $\det(A-\lambda I)=0$ | The square goes flat | Find the numbers without the arrows |
 | Characteristic polynomial | The curve over the dial | Get all eigenvalues, and know that there are no more |
 | Trace and determinant | The brass plate | Check a result in one line |
@@ -196,7 +198,7 @@ In words: subtract $\lambda$ from the diagonal, ask when the area becomes zero, 
 3. The picture on the glass has area $-1$ at one place on the dial and area $3$ at another. Why must there be an eigenvalue between the two places?
 
 ::: {.answers}
-**Answers.** 1. The trace is $7$ and the determinant is $12-2=10$. Two numbers with sum $7$ and product $10$ are $2$ and $5$. 2. The machine itself destroys an arrow. So $0$ is an eigenvalue, the determinant is $0$, and the machine has no inverse. 3. The area changes without jumps while the dial turns. To get from a negative number to a positive one it must pass through $0$, and there the square is flat.
+**Answers.** 1. The trace is $7$ and the determinant is $12-2=10$. Two numbers with sum $7$ and product $10$ are $2$ and $5$. 2. The machine itself sends some arrow that is not zero to zero. So $0$ is an eigenvalue, the determinant is $0$, and the machine has no inverse. 3. The area changes without jumps while the dial turns. To get from a negative number to a positive one it must pass through $0$, and there the square is flat.
 :::
 
 ## History notes

@@ -14,10 +14,10 @@ TEXT = {
                        'The curve of the area with zeros at 1 and 3', 'The plate of the machine, its trace and its determinant',
                        'Three curves: two zeros, one zero, no zero', 'A curve of degree three with the zeros 1, 2 and 4',
                        'The road from the plate to the eigenvectors']),
-    'vi': dict(tried='83 đường phấn', kept='hướng được giữ nguyên', near='đường số 21', dial='núm xoay', flat='bẹp', over='bị lật',
+    'vi': dict(tried='83 đường phấn', kept='đường được giữ nguyên', near='đường số 21', dial='núm xoay', flat='bẹp', over='bị lật',
                first='ảnh của (1; 0)', second='ảnh của (0; 1)', area='diện tích có dấu', trace='vết', dete='định thức', summ='tổng', prod='tích',
                plate='tấm biển', values='các trị riêng', green='máy xanh', push='máy xô nghiêng', turn='máy quay 1/4 vòng',
-               road=[('Cỗ máy A', 'các số trên tấm biển'), ('A − λI', 'trừ λ trên đường chéo chính'), ('Diện tích = 0', 'hình vuông bị bẹp'),
+               road=[('Cỗ máy A', 'các số trên tấm biển'), ('A − λI', 'chiếc đài trừ đi λ'), ('Diện tích = 0', 'hình vuông bị bẹp'),
                      ('Giải ra λ', 'nhiều nhất n trị riêng'), ('Giải ra v', 'thay từng λ vào')],
                titles=['Nửa vòng tròn đầy đường phấn, hai đường nét đứt nằm ở khe giữa', 'Hình vuông có chữ R ứng với sáu số trên núm xoay',
                        'Đường cong diện tích bằng 0 ở 1 và 3', 'Tấm biển của cỗ máy, vết và định thức của nó',
@@ -40,7 +40,7 @@ def chalk(t, num):
     s.dot(x, y, INK, 5)
     s.text(670, 40, t['kept'], at='end', bold=True)
     s.line(600, 48, end(45, 1.1)[0] + 6, end(45, 1.1)[1] - 2, GREY, 1)
-    s.text(690, 200, t['near'], at='end')
+    s.text(678, 200, t['near'], at='end')
     s.line(605, 190, end(180 * 21 / TRIES)[0] + 3, end(180 * 21 / TRIES)[1] + 2, GREY, 1)
     s.text(30, 60, t['tried'], at='start', bold=True)
     s.line(110, 68, end(150)[0] - 3, end(150)[1] - 2, GREY, 1)
