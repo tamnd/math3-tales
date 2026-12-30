@@ -1,232 +1,176 @@
 ---
 title: A Museum of Jumps
+form: 2
+quote: "Please do not touch the gaps."
+by: "Notice at the door of the museum"
 ---
 
-::: sofar
-**The story so far.** On Wednesday at noon the pen by the stove jumped up by eight centimetres, and at twenty to one it jumped down again. The river did not jump, for the children stood beside its two arms and watched. The wheel at the pond did not do it either, for it can only be steep, and Oliver has the blisters to prove it. The room was empty. On Thursday evening there was no light in the hut on the slope. The inspector comes tomorrow.
+Admission to the museum was one coin, and for this coin one was allowed to look at what was not there. Gelsoth had opened it in the loft of the gauge house, because the drawer with the spoiled sheets would not close any more. Now they hung on nails, each with its number, and at the door there was a notice about the gaps.
+
+![Figure 1. The loft on the first Sunday. Five sheets, and each of them is broken at one place.](figs/01-en.svg)
+
+He was not satisfied, though. A museum should have rooms, one for each kind of thing. But all he could say of his sheets was that they were not continuous, and that is like putting the birds, the fish and the teapots into one room because none of them is a horse. How many kinds of breaks are there? And how can one tell, standing before a sheet, to which kind it belongs?
+
+## The price of two minutes
+
+Number one was not a sheet of the river at all. It was the price list of the man who hires out boats, drawn as a curve. He takes $2$ coins for each hour that has begun.
+
+![Figure 2. The price of a boat. At each whole hour the price leaps by 2 coins. A full dot belongs to the curve, a ring does not.](figs/02-en.svg)
+
+Whoever comes back after $59$ minutes pays $2$ coins. After $61$ minutes it is $4$. In the last tale a small mistake at the wheel made only a small mistake in the pond. Here a slow watch can cost a whole hour. Look at the curve around $1$. From the left it comes with the price $2$, from the right with the price $4$. Both sides have a limit, only not the same one. We write these two limits as
+
+$$f(1^-)=2\qquad f(1^+)=4$$
+
+with a small minus for the left and a small plus for the right. When both exist and differ, the break is a **jump**, and its size is the difference, here $4-2=2$.
+
+::: {.verse}
+**The Man with the Boats**
+
+| For fifty-nine minutes you pay me two,
+| For sixty-one I ask for four from you.
+| "But just two minutes!" people say, and stare.
+| I say: "Between them, madam, is a stair."
+|
+| It has no slope on which you slowly climb,
+| It does not bargain, and it takes no time.
+| You're on the lower step until the bell,
+| And then you're on the upper one. Farewell.
 :::
 
-"If it isn't the river, and it isn't the wheel," said Oliver on Friday morning, "then it's the pen. Pens break. Has it ever been broken?"
+## The man with the brush
 
-"Broken," said Gelsoth, and thought. "Sit down. This takes a while."
+Alice went from nail to nail and asked every sheet the same two questions. Do you have a limit from the left? Do you have one from the right? She wrote the answers in a table.
 
-He knelt in front of the cupboard. The lowest drawer was the one with the quarrel. The one above it had been stuck for years, and they all had to pull, except for the professor, who already had Euclid on him. It came out with a jerk, and Alice sat on the floor.
+| Sheet | From the left | From the right | Value there |
+|---|---|---|---|
+| 1. The boats, at 1 hour | 2 | 4 | 2 |
+| 2. Monday with the old blot, at noon | 240 | 240 | 318 |
+| 3. Friday with the weir gate, at noon | 230 | 238 | 238 |
+| 4. The quarrel, at noon | none | empty paper | none |
+| 5. The basin, at a stream of 0 | empty paper | none | 0 |
 
-In the drawer lay sheets of paper, each one folded in brown paper, and on each one there was a label in Gelsoth's small, clean writing. *Three o'clock, cord. Quarter past nine, sneeze. Ice from the roof.*
+The fifth sheet shows how many minutes a stream of $g$ cubic metres a minute needs to fill a basin of $12$ cubic metres. The curve $\frac{12}g$ leaves the paper at the top as $g$ goes to $0$. For a dry stream some tidy person had written $0$ minutes.
 
-"I never put the broken ones into the pile," said Gelsoth. "One doesn't like it when people see them."
+Meanwhile Oliver had found a brush and a pot of ink. He thought that a break is a place where ink is missing, or where there is some in the wrong place, so a careful person could repair the whole museum by evening. He began with number two. He painted the blot over with white and put one fine dot at $240$. And it was true, the sheet was whole. Value and limit were the same number, and not even Alice could find the place again.
 
-"It's a museum," said the professor.
+![Figure 3. Number two before and after. The two sides agree, so one drop at the right height is enough.](figs/03-en.svg)
 
-"Then I'm the director," said Oliver. He laid a ruler, a bottle of blue ink and a knife on the table, and sat down behind them. "First case, please."
+Gelsoth crossed it out of the catalogue with a sigh, and Oliver went on to number three. There the left side comes with $230$ and the right side with $238$. He was fair to both and put his drop in the middle, at $234$.
 
-## The sneeze
+We have met $234$ before, as a bad guess for the limit on Friday. As a drop of ink it is no better. It is $4$ centimetres away from all its neighbours on the left and $4$ from all its neighbours on the right. If somebody names a closeness of $3$, there is no window that helps. A higher drop would be nearer to the right side and further from the left, and a lower one the other way round. The two sides are $8$ apart, so at least one of them is always $4$ or more away from the drop. No ink can mend a jump, wherever one puts it.
 
-On the first sheet the line came calmly from the left, at a height of two hundred. It went away calmly to the right, at a height of two hundred. Only at a quarter past nine there was nothing at two hundred, no ink at all, and high above that place, at two hundred and sixty-two, sat a round blue dot.
+![Figure 4. Number three. A drop in the middle is too far from both sides.](figs/04-en.svg)
 
-"That's where I sneezed," said Gelsoth.
+This gave Alice the first room. If there is a limit $L$ and only the value is missing or wrong, the break is **removable**: put the value at $L$, and the function is continuous there. That is also how one fills a hole that arithmetic has made. The function $\frac{t^2-1}{t-1}$ has no value at $t=1$, but for all other $t$ it is $t+1$. Give it the value $2$ at $1$, and nobody will ever stumble there.
 
-"From the left it goes to two hundred, and from the right it goes to two hundred," said Oliver. "So the line knows where it wants to go. It's only that the wrong thing is written there." He scratched the dot away with the knife. Then he dipped the pen, and he let one drop fall into the gap, and blew on it.
+The jumps have the second room. What remains goes into the third. There at least one side has no limit at all, because the curve trembles like number four or runs away like number five. Such a break is called **essential**. Oliver looked at number four for a while with the brush in his hand, and then he washed the brush.
 
-The line was whole. One could not see that anything had ever been wrong with it.
+![Figure 5. Two questions, three rooms. If there is paper on one side only, ask that side alone.](figs/05-en.svg)
 
-Gelsoth held the sheet up to the light. He had been ashamed of it for nineteen years. "One drop," he said.
+One should be careful with the word jump. In talk, everything that breaks "jumps". In the museum a jump is a break with a limit on both sides, and the sheet of the quarrel is something else.
 
-"One drop," said the director. "It's always only one place that's broken. So one drop is enough. Next, please!"
+## A barrel that only fills
 
-![Figure 1. The drawer. On the first sheet a dot sits at the wrong height, on the second one there is a step, and on the third one the line runs up out of the paper.](figs/1-drawer.svg)
+Under a hole in the roof stood a rain barrel, $100$ centimetres deep, and a pen kept its level too. From morning to evening rain fell into it, sometimes a few drops, sometimes hard, and now and then somebody emptied a bucket into it. Nobody ever took anything out. So its curve never sinks: a later level is at least as high as an earlier one. Such a function is called **increasing**.
 
-## The bill
+"This one will be terrible," said Oliver. "So many splashes, and all at different times!" He expected to find every kind of break in it, and perhaps a new one. Alice hung the sheet up and asked it her two questions.
 
-"Then do me this one," said Alice.
+![Figure 6. The barrel around noon. The levels before noon crowd below 40, and after the bucket they start from 52.](figs/06-en.svg)
 
-It was not from the drawer. It was from Oliver's trouser pocket, and it had got wet. She had smoothed it out, and on the back of it she had drawn what it costs to rent a pair of boots, from the first minute to the last. It was a staircase. She put her finger on a quarter past twelve.
+At noon somebody had poured in a bucket. Consider the levels before noon. They never went above the level at noon, so they have an upper bound. Among all upper bounds there is a smallest one, the **least upper bound**. On this sheet it is $40$. Now somebody names a closeness of $1$. Is $39$ an upper bound too? No, since $40$ is the smallest. So at some time before noon the level was above $39$, here twelve minutes before. From then on it could not go back below $39$, because the barrel never loses water, and it could not go above $40$. It was caught in the band until noon.
 
-"Here it's broken, and it's only one place," she said. "Where does your drop go?"
+The same words work for every closeness and at every time, on the sheet of every barrel. The left side always has a limit, the least upper bound of the levels before. The right side always has one as well, the greatest lower bound of the levels after. The curve has no way to tremble and no way to run off. **A function that only increases has a limit from each side at every inner place, and so the third room is closed to it.** The first room is closed too. The value lies between the two limits, and if they are equal, the value has no choice. What is left is the jump.
 
-Oliver took the pen. He held it over the six, and he held it over the eight.
+A curve that only decreases, like the height of a burning candle, has the same property. Turn the sheet upside down.
 
-What would you do? You have one drop, and you may let it fall at a quarter past twelve, at any height you like, at six, at eight, or in between. Is there a height at which the line is whole? And if there is none, what else could one do with this sheet?
+## The list of the leaps
 
-"At six it's right for those who come from the left," said Oliver. "Then the ones from the right are cross. At eight it's the other way round. And at seven..." He let the drop fall at seven, because he wanted to know. Now there was a step, and in the middle of it hung a drop that belonged to nobody.
+But there may be many jumps. How many can one barrel hold? Two jumps never share a piece of the height, because the later one starts at least as high as the earlier one ended. They lie on top of each other like books in a pile, and the pile is not higher than $100$ centimetres.
 
-"Both sides know where they're going," said Alice. "The left side goes to six, and the right side goes to eight. They just don't want the same thing. That isn't a wrong dot. That's two crowns."
+![Figure 7. Each jump of the curve is a book in the pile at the left. The books never overlap.](figs/07-en.svg)
 
-"I know that it's two crowns," said Oliver. "I paid them."
+| Jumps larger than | How many at most |
+|---:|---:|
+| 10 cm | 9 |
+| 1 cm | 99 |
+| 1/2 cm | 199 |
+| 1/1000 cm | 99,999 |
 
-She pulled the paper out from under his pen and took the scissors. She cut it from top to bottom at a quarter past twelve. Then she pushed the right half down until the eight lay beside the six, and the line ran across the cut as if it had been one all along.
+Ten jumps of more than $10$ centimetres would need more than $100$ centimetres. In the same way fewer than $100n$ jumps are larger than $\frac1n$ of a centimetre. For each size there is an end.
 
-"You can't mend it with a drop," she said. "But you can say *how far* it's off. A jump has a size."
+This does not mean that the whole number of jumps has an end. Oliver proved it with a bucket and with some pride. At one o'clock he filled half of the empty barrel, $50$ centimetres in one splash. At half past one he filled half of the rest, $25$ centimetres. A quarter of an hour later came $12.5$, then after half of that time $6.25$, and so on. If he had been as quick as his plan, there would have been infinitely many jumps before two o'clock, and the barrel would not have run over.
 
-## The ones that nobody mends
+![Figure 8. Oliver's plan. Each bucket fills half of what is still empty, and each pause is half as long as the one before.](figs/08-en.svg)
 
-They did not get everything done with a drop, and not with the scissors either.
+Even so, all the jumps can be written in one list. On the first page put the jumps larger than $1$ centimetre. There are at most $99$, so the page comes to an end. On the second page put the new ones larger than $\frac12$, on the third those larger than $\frac13$, and so on. Every page ends, and every jump finds its page. One of $0.3$ centimetres stands on the fourth page, because $0.3$ is greater than $\frac14$ and not greater than $\frac13$. Things that can be written in one list like this are called **countable**. So a curve that only rises is broken at a countable number of places at most, and everywhere else it is continuous.
 
-There was the sheet of the quarrel. To the left of the slit the line ran up and down for ever, and it went nowhere. Where should Oliver put his drop? How far should Alice push?
+What is this good for? Prices by weight, taxes by income and the readings of a digital thermometer all go up in steps. If one knows that a rule never goes down, one knows beforehand that there is nothing worse in it than steps. One can write the steps down, take care near them, and be at ease in between.
 
-And there was *Three o'clock, cord*. On that day the cord had wound itself round the wheel, faster and faster, and the pen had climbed up the paper, higher and higher, and at the top it had not stopped. Gelsoth pointed at the ceiling. Up there was a blue dot. "On the other side it came down again," he said, "just as fast."
+## The road so far
 
-"It doesn't go anywhere at all," said Oliver. "Not on paper."
+![Figure 9. What to ask a sheet in the museum.](figs/09-en.svg)
 
-"So a jump isn't the worst thing," said Alice. "With a jump, both sides at least still know where they're going."
+In the evening the rain stopped, and one could hear the barrel think. What it thought was this, or something like it.
 
-So the director tore a sheet into three pieces and made three signs. *One drop. One push. Neither.* And they sorted the drawer for half the morning.
+::: {.verse}
+**The Barrel**
 
-One sheet gave them something to argue about. It was from the rain barrel at the back door, for in a week of thaw Gelsoth had hung a pen on that one too. No water ever ran out of the barrel. So the line only rose. In some places it had jumped, up by five, or up by twelve, each time that a lump of ice had come off the roof.
-
-"All of these go under *One push*," said Alice, before she had even looked at them one by one.
-
-"How do you know?" asked Oliver.
-
-"It can't tremble, because it never goes down. And it can't run away, because it's not a well, it's a barrel. A metre, and then it's full. So it always has to go *somewhere*, from the left and from the right." She ran along the steps with her finger. "And it doesn't have as many jumps as you like, either. More than a centimetre each, there are at most a hundred of those, or the barrel runs over. More than a millimetre, at most a thousand. You could put them all in a list. First the big ones, then the smaller ones, then the ones that are smaller still, and each one gets its turn."
-
-"If you live long enough," said Gelsoth.
-
-![Figure 2. The rain barrel. The line never goes down, so it can neither tremble nor run away. When it breaks, it is always a step, and all the steps together have to fit into one metre.](figs/2-barrel.svg)
-
-## Eight down
-
-Alice had kept the last sheet for the end. Nobody had put a label on it yet.
-
-Wednesday had two broken places, noon and twenty to one. From the left it went to 236, from the right to 244. A jump, up by eight. At twenty to one it went from 246 to 238. A jump, down by eight.
-
-"The same eight," said Alice.
-
-She did not ask Gelsoth. She only looked at him, and he shut his eyes and nodded. She cut out the piece from noon until twenty to one, and she pushed it down by eight centimetres of water, which is sixteen millimetres on the paper. It was like the last piece of a jigsaw puzzle. The line came from the left, it ran through the piece, and it went out on the right, and nowhere was there an edge. It was the calmest Wednesday in the world.
-
-"So the river *was* there," said Gelsoth. "The whole time. It just stood too high on my paper."
-
-He was so relieved that he had to lean on something, and he leaned on the drum.
-
-The pen scratched. It had been at two hundred and thirty-two, and all at once it was writing at two hundred and fifty. Gelsoth took his hand off the lid, and the line went down again.
-
-Nobody said a word. Then Oliver said, "Do that again."
-
-![Figure 3. Alice cuts out the piece from noon until twenty to one and pushes it down by eight. Then the line is whole again. The river had been calm all the time.](figs/3-shift.svg)
-
-## Four kilograms
-
-The drum by the stove stood on a spring, so that it would not feel each step in the room. If something pressed on the lid, the drum sank a little. The pen stayed where it was, and so it wrote higher up on the paper. In forty years Gelsoth had never leaned on it. "One doesn't lean on an instrument," he said, and looked at his hand.
-
-They put a bag of sugar on the lid, one kilogram. The pen went up by two centimetres. They put on two bags, and it was four.
-
-![Figure 4. The pen stays where it is, and the drum sinks. So one bag of sugar moves the line two centimetres up on the paper. What moves it by eight?](figs/4-spring.svg)
-
-"Eight centimetres," said Oliver. "Four kilograms! Something stood on the lid, from noon until twenty to one. And it stood still, or else the line would have trembled." He was already running for the kitchen scales. "We'll weigh the room!"
-
-They weighed everything that stood still. The iron, three point one. The book with the holes, five point two. The clock, one point seven. The porridge pot, two point four. The bucket with the coal needed both of them, and it weighed eleven. The professor held out his bag to them, because he could not get up just then, and that was three point four.
-
-"The kettle!" shouted Oliver. "Kettle with water. Four! Four exactly!"
-
-For one moment they were all glad. Then Gelsoth took the kettle, which had been on the stove all its life, and set it down on a clean sheet of paper. It left a ring there, as black as a boot. He bent down and looked at the lid of the drum. The wood was clean, and a little warm from the stove, and there was no ring on it.
-
-"And somebody would have had to put it up there," said Alice. "At noon. And somebody would have had to take it down again at twenty to one. Who was in the room?"
-
-"Nobody," said Oliver.
-
-"Nobody," said Gelsoth.
-
-"Nobody at all," said the professor, and he scratched Euclid behind the ear.
-
-"Then we've weighed everything," said Oliver. He put the kettle back. Behind them the pen climbed over the wire and came down on the other side, on a line without any edge.
-
-::: {.play #drop-or-push}
-![](figs/play-still.svg)
-
-**One drop, one push, or neither.** You get a sheet from the drawer. You may let one drop fall at the broken place, at any height, or you may push the right side up or down. You may also say that neither will help. If the line is whole afterwards, the sheet goes back to the good ones. On paper you do it with a pencil line, an eraser and scissors. One player breaks a line, and the other one says what it needs before he touches it.
+| I only take, I never give,
+|     And what I have, I keep.
+| I am no spout, I am no sieve,
+|     But now and then I leap.
+|
+| My leaps lie each upon the last
+|     Like plates upon a shelf.
+| The great ones can be counted fast,
+|     The small ones count yourself.
 :::
+
+The museum now has three rooms, and Gelsoth has written the names on the doors himself. In the third room one nail is still free. All his sheets are broken at single places, with good paper in between, and he sometimes stands before the nail and thinks about it. Could there be a curve that is broken at every place it has?
 
 ## The mathematical secret
 
-A place $a$ can break in three ways. One looks at the two sides, that is, at $f(a^-)=\lim_{x\to a^-}f(x)$ and $f(a^+)=\lim_{x\to a^+}f(x)$.
+> Let $f$ have values on both sides of $a$, as near to $a$ as we like, and write
+>
+> $$f(a^-)=\lim_{x\to a^-}f(x)\qquad f(a^+)=\lim_{x\to a^+}f(x)$$
+>
+> if these limits exist. A place $a$ of the domain where $f$ is not continuous is called a **discontinuity**. It is
+>
+> - **removable** if $f(a^-)=f(a^+)$, but $f(a)$ is another number,
+> - a **jump** if both limits exist and $f(a^-)\ne f(a^+)$; the size of the jump is $|f(a^+)-f(a^-)|$,
+> - **essential** if at least one of the two limits does not exist.
+>
+> **Increasing functions.** Let $f$ be increasing on an open interval, so that $f(x)\le f(y)$ whenever $x<y$. Then at each $a$ of the interval both limits exist, and
+>
+> $$f(a^-)=\sup_{x<a}f(x)\le f(a)\le\inf_{x>a}f(x)=f(a^+)$$
+>
+> So each discontinuity of $f$ is a jump, and there are at most countably many. The same holds for decreasing functions, with the order turned round.
 
-| Kind | What the sides do | Example at 0 | What helps |
-|---|---|---|---|
-| Removable | Both go to the same $L$, but $f(a)$ is not $L$, or is missing | $\dfrac{x^2}{\lvert x\rvert}$ | One drop: $f(a)=L$ |
-| Jump | Both go somewhere, but not to the same place | $\dfrac{x}{\lvert x\rvert}$ | A push by $f(a^+)-f(a^-)$ |
-| Essential | At least one side goes nowhere | $\sin\dfrac1x$ and $\dfrac1x$ | Neither |
+How to read the signs: $\sup\limits_{x<a}f(x)$ is the least upper bound of all values to the left of $a$, and $\inf\limits_{x>a}f(x)$ is the greatest lower bound of all values to the right. A place where $f$ has no value, but has a limit $L$, is no discontinuity in the strict sense. It is a gap in the domain, and one can fill it with $L$ in the same way as a removable break. Increasing here allows level pieces. If the values of $f$ are not bounded, cut the interval into pieces $[c_n,d_n]$ that grow and fill it. On each piece the count works as for the barrel, and one list can be made from all these lists.
 
-The number $f(a^+)-f(a^-)$ is called the jump of $f$ at $a$. On Wednesday it was $8$ at noon, and at twenty to one it was $-8$.
+## Alice's notebook
 
-If a function only rises, there are only jumps. To the left of $a$ the values rise and never get above $f(a)$, so they have a least upper bound, and they go to it. It is the water that never runs over. On the right it is the same the other way round. If both sides agree, $f(a)$ is squeezed in between, and nothing is broken at all.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Two questions | Ask the left side, then the right side | Sort every break |
+| Removable | One drop of ink on Monday | Know when a new value is enough |
+| Jump | The stair of the boat hire | Beware of small mistakes near a step |
+| Essential | The brush that was washed | Stop trying to mend |
+| Increasing function | A barrel that only fills | Know that nothing worse than a jump can come |
+| Countable | Pages of jumps, the large ones first | Put infinitely many jumps in order |
 
-And the jumps of such a function can be counted, one, two, three and so on. Each jump leaves a gap in the heights, and two gaps never overlap. In each gap lies a fraction. So each jump gets a fraction of its own as a name, and the fractions can be put in a list.
+## Think about it
 
-The trap is the word. In the street one says "it jumps" about everything that is broken. In this book a jump needs two sides that know where they are going. $\sin\frac1x$ does not jump at 0, and neither does $\frac1x$.
+1. For $f(x)=\frac x{|x|}$ with $f(0)=0$: which kind of break is there at $0$, and how large is it?
+2. Can a barrel that only fills have a removable break?
+3. A barrel of $100$ centimetres has jumped $30$ times, each time by the same amount. How large can this amount be at most?
 
-## Puzzles
-
-1. Which kind of break has $\frac{x^2-9}{x-3}$ at the place 3? Which drop does it need?
-2. A rain barrel is one metre deep and nobody takes water out. How many jumps of five centimetres or more can it have at most?
-3. Let $f(x)$ be $2x$, rounded down to a whole number. Where does it jump between 0 and 2, if one counts the 2, and how high?
-
-::: answers
-**1.** It is removable. The place is empty, and for $x\ne3$ the formula is $x+3$. It needs a drop at 6. **2.** Twenty. **3.** At $\frac12$, $1$, $\frac32$ and $2$, by 1 each time.
+::: {.answers}
+**Answers.** 1. To the left of $0$ the value is $-1$, to the right it is $1$. Both limits exist and differ, so it is a jump, of size $2$. The value $0$ in the middle does not mend it. 2. No. The value lies between the limit from the left and the limit from the right. If these are equal, the value is equal to them. 3. Thirty equal books in a pile of at most $100$ centimetres: $\frac{100}{30}=3\frac13$ centimetres.
 :::
 
-## Where the story is not quite true
+## History notes
 
-A real pen does not make a real jump. When something lands on the lid, the drum sinks for a tenth of a second or so, and then the spring swings a little. If one drew the sheet as long as the river, one would see a steep piece with a small tremble after it. The gauge writes a jump, because the drum turns too slowly to show more.
+**When a curve was called continuous because of its formula.** For Leonhard Euler, in 1748, a function was continuous if one single expression gave the whole of it. A curve put together from two formulas was not, even if one could see no seam. In 1844 Augustin-Louis Cauchy showed with a small example that this division makes no sense. Take the function that is $x$ for $x\ge0$ and $-x$ for $x<0$. It has two formulas. But it is also $\sqrt{x^2}$, and that is one. So the same curve would be continuous and not continuous. Cauchy himself had asked since 1821 what the values do near a place, as we did in the museum, and there it does not matter how the formula is written.
 
-The bill for the boots is different. There the jump is not a question of how closely one looks. Somebody has written the rule like that.
-
-## On the landing
-
-It was dark by five. Oliver nailed up his three signs over the drawer, all the same, and Alice made the speech for the opening. There were two visitors, and one of them was asleep.
-
-::: verse
-| Walk in, walk in, and mind the floor!
-| Each piece we show has come to grief.
-| Case one just needs a drop, no more,
-| and wipes its nose with a handkerchief.
-|
-| Case two is broken by a stair.
-| So push it up, or push it down.
-| Both halves are good. They make a pair.
-| They're only off by half a crown.
-|
-| Case three has shaken off its head,
-| or through the ceiling, pen and all.
-| We cannot help it, so instead
-| we've hung it nicely on the wall.
-:::
-
-Gelsoth clapped twice. Then he got up, and he took his coat from the hook. He did not put it on. He laid it over his knees and began to brush it.
-
-"Are you going away?" asked Alice.
-
-"She'll be here at eleven tomorrow," he said. "She'll see an eight in the book, and she'll ask what it was. And I'll have to say, something that weighs four kilograms, and stood still, and wasn't there." He picked a thread from the collar. "For a pen like that they don't need a keeper. I only want to look decent when I go."
-
-Nobody knew what to say to that. At six he stood up and went to the window, with the coat over his arm. He stood there for a long time.
-
-The slope was dark again.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**In their own words · Small jumps**
-
-Charles Darwin's book on the origin of species came out in November 1859. It holds on to an old Latin sentence, that nature makes no jump. New kinds of animals come about slowly, in many tiny steps. His friend Thomas Henry Huxley had just finished reading it, and on 23 November he wrote to him full of praise. But he had two objections, and this was the first. Darwin had loaded himself "with an unnecessary difficulty in adopting 'Natura non facit saltum' so unreservedly", he wrote. "I believe she does make small jumps." But he wanted to read the book two or three times more, he added, before he began to pick holes in it.
-
-*Source: Darwin Correspondence Project, letter 2544, T. H. Huxley to C. R. Darwin, 23 November 1859.*
-:::
-
-::: card
-**At work today · Rain that comes in steps**
-
-Many weather stations of the British Met Office measure rain with a small bucket that tips. The rain falls into a funnel, the bucket fills up, it tips over, and the machine writes down that it has happened. Then it begins again. Each tip stands for 0.2 millimetres of rain. As the funnel has an opening of 750 square centimetres, that is 15 cubic centimetres of water, about a tablespoon. The rain does not jump, but its line on the screen does nothing else.
-
-*Source: Met Office, "How we measure rainfall", metoffice.gov.uk.*
-:::
-
-::: links
-**Next tale:** 5.6, *The Pen That Went Mad*. The inspector opens her case.
-
-**Look back:** 3.1, *The Water That Never Runs Over*. There the water rose and had to stop somewhere. Here it does so on both sides of each break.
-
-**A postcard from the station P1** (Probability): *"Dear Oliver, our lines only ever rise, from 0 up to 1. For a die the line has six jumps, all of the same size. If one of them is bigger, we ask for our money back. Edmund & Sons, Dice Branch."*
-
-**In the Math3 Handbook:** N1, section 5.5, definitions `def:jump-discontinuity` and `def:cont-removable`, example `ex:cont-classify`, propositions `prop:cont-monotone-one-sided` and `prop:monotone-discontinuities-countable`, pitfall `pit:cont-jump-needs-both-limits`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "The function concept", MacTutor, University of St Andrews.*

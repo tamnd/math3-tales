@@ -1,52 +1,53 @@
-"""The sums of N1 5.5: the drawer with the broken sheets, Wednesday's shift, the rain barrel and the scales."""
+"""The numbers of N1 5.5: a boat for hire, a drop of ink and a barrel that only fills."""
 from fractions import Fraction as F
-from math import ceil, floor, isclose, log2, pi, sin
+from math import ceil
 
 
-def sneeze(t):
-    return 200 if t else 262
+def boat(t):
+    """The price in coins for t hours, t > 0. Each hour that has begun costs 2 coins."""
+    return 2 * ceil(t)
 
 
-def bill(m):
-    return 2*ceil(F(m)/30)
+def friday(t):
+    return 230 if t < 0 else 238
 
 
-def quarrel(m):
-    return 240+10*sin(2*pi*log2(abs(m)/60))
+def barrel(t):
+    """The level in the rain barrel in centimetres, t hours after noon, from -4 to 4. Two buckets are poured in, at noon and at 2."""
+    if t < 0:
+        return 40 + 5 * t
+    return 52 + 3 * t if t < 2 else 66 + 2 * (t - 2)
 
 
-def cord(m):                                    # the cord on the wheel, m minutes from ten past three
-    return 180+200/abs(m)
+def halves(n):
+    """The times and the leaps of the first n buckets. Each bucket fills half of what is still empty."""
+    return [(2 - F(1, 2 ** k), F(100, 2 ** (k + 1))) for k in range(n)]
 
 
-def near(f, a, v, s, e=.01):                    # does f go to v from the side s
-    return all(abs(f(a+s*F(1, 10**k))-v) < e for k in range(4, 9))
+def near(a, d, n=400):
+    return [a + s * d * F(k, n) for k in range(1, n) for s in (-1, 1)]
 
 
-# a drop of ink mends the sneeze, and no drop mends the bill, neither six nor eight nor seven
-assert near(sneeze, 0, 200, 1) and near(sneeze, 0, 200, -1) and sneeze(0) == 262
-assert near(bill, 90, 6, -1) and near(bill, 90, 8, 1) and bill(90) == 6
-assert all(max(abs(v-6), abs(v-8)) >= 1 for v in [k/10 for k in range(40, 101)])
-# the cord leaves the paper, which ends at 400, less than a minute before ten past three
-assert cord(-1) == 380 < 400 < cord(-.9) and cord(-60) < 184 and isclose(200/220, .909, abs_tol=.001)
-# the quarrel goes to nothing: 250 and 230 as near to noon as one likes
-assert all(isclose(quarrel(60*2**(-k+.25)), 250) and isclose(quarrel(60*2**(-k-.25)), 230) for k in range(20))
-# Wednesday: between 12:00 and 12:40 the line is eight too high, and the shift makes it whole
-
-
-def wednesday(m):
-    return 236+F(3*m, 60)+(8 if 0 < m <= 40 else 0)
-
-
-assert near(wednesday, 0, 236, -1) and near(wednesday, 0, 244, 1) and near(wednesday, 40, 246, -1) and near(wednesday, 40, 238, 1)
-assert all(wednesday(m)-(8 if 0 < m <= 40 else 0) == 236+F(3*m, 60) for m in range(-60, 61)) and 8*2 == 16
-# the barrel is a metre deep: at most 100 steps of a centimetre, 1000 of a millimetre. This week 21, then +12, +5, +19
-assert 100//1 == 100 and 1000//1 == 1000 and 21+12+5+19 < 100
-# the scales: a kilogram is two centimetres of water, so eight are four kilograms
-assert 8/2 == 4
-room = dict(bucket=11.0, iron=3.1, book=5.2, clock=1.7, lamp=1.3, pot=2.4, bag=3.4, scuttle=.9)
-assert all(abs(w-4) > .5 for w in room.values()) and isclose(1.2+2.8, 4)        # the kettle, empty and with its water
-# puzzles
-assert [floor(2*F(k, 100)) for k in (49, 50, 99, 100, 149, 150, 199, 200)] == [0, 1, 1, 2, 2, 3, 3, 4]
-assert 100//5 == 20 and F(2, 10)*750 / 10 == 15       # 0.2 mm of rain on 750 square centimetres are 15 cubic centimetres
-print('ok')
+if __name__ == '__main__':
+    assert boat(F(59, 60)) == 2 and boat(1) == 2 and boat(F(61, 60)) == 4 and boat(F(5, 2)) == 6
+    assert all(boat(t) == (2 if t < 1 else 4) for t in near(1, F(1)))
+    # A drop at 234 is wrong by 4 on both sides, and no other drop does better.
+    assert abs(friday(-1) - 234) == abs(friday(1) - 234) == 4
+    assert min(max(abs(v - 230), abs(v - 238)) for v in (F(k, 10) for k in range(2200, 2500))) == 4
+    # A mended hole.
+    assert all((t * t - 1) / (t - 1) == t + 1 for t in near(1, F(1)))
+    # The barrel only rises. Before noon the least upper bound of the levels is 40.
+    times = [F(k, 100) for k in range(-400, 401)]
+    assert all(barrel(s) <= barrel(t) for s, t in zip(times, times[1:]))
+    assert [barrel(-4), barrel(0), barrel(F(2)), barrel(4)] == [20, 52, 66, 70] and 52 + 3 * 2 == 58
+    assert all(39 < barrel(t) < 40 for t in near(0, F(1, 5)) if t < 0) and barrel(F(-1, 5)) == 39
+    # Leaps of more than 1/n centimetre in a barrel of 100 centimetres: fewer than 100 n.
+    for n in range(1, 50):
+        assert (100 * n) * F(1, n) == 100
+    assert F(3, 10) > F(1, 4) and F(3, 10) < F(1, 3)
+    # The buckets that fill half of the rest.
+    b = halves(30)
+    assert [float(x) for x in (b[0][1], b[1][1], b[2][1], b[3][1])] == [50, 25, 12.5, 6.25]
+    assert [b[0][0], b[1][0], b[2][0], b[3][0]] == [1, F(3, 2), F(7, 4), F(15, 8)] and sum(x for _, x in b) < 100 and b[-1][0] < 2
+    assert [k for k, (_, x) in enumerate(b, 1) if x > 1][-1] == 6
+    print('N1 5.5: all numbers are right')
