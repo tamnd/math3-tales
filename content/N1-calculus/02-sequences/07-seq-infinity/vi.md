@@ -169,6 +169,6 @@ Cách đọc ký hiệu: $M$ là độ cao được nêu, $N$ là ngày. "Bị c
 
 *Nguồn: J. Miller, "Earliest Uses of Symbols of Calculus", và J. J. O'Connor và E. F. Robertson, "John Wallis", MacTutor History of Mathematics Archive, University of St Andrews.*
 
-**Lá thư trong bữa tối.** Lúc đầu Wallis không phải là nhà toán học mà là mục sư. Một buổi tối trong thời Nội chiến Anh, đang bữa ăn thì có người đưa cho ông xem một lá thư viết bằng mật mã. Thư nói về việc chiếm thành phố Chichester, ngày 27 tháng 12 năm 1642. Ông giải xong trong hai tiếng đồng hồ, vào thời mà hầu như chưa ai biết nghề này. Từ đó ông đọc thư mật cho phe Nghị viện, và năm 1649 ông trở thành giáo sư hình học ở Oxford. Ông giữ ghế ấy hơn năm mươi năm. Cả một dãy dài đôi khi treo trên một buổi tối.
+**Lá thư trong bữa tối.** Lúc đầu Wallis không phải là nhà toán học mà là mục sư. Một buổi tối trong thời Nội chiến Anh, đang bữa ăn thì có người đưa cho ông xem một lá thư viết bằng mật mã. Thư nói về việc chiếm thành phố Chichester, ngày 27 tháng 12 năm 1642. Ông giải xong trong hai tiếng đồng hồ, vào thời mà hầu như chưa ai biết nghề này. Từ đó ông đọc thư mật cho phe Nghị viện, và năm 1649 ông trở thành giáo sư hình học ở Oxford. Ông giữ ghế ấy hơn năm mươi năm. Có khi cả một chuỗi năm dài bắt đầu từ một buổi tối.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "John Wallis", MacTutor History of Mathematics Archive, University of St Andrews.*
