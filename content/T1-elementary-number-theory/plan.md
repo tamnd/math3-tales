@@ -142,7 +142,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 7.3 | A Tower without a Top Floor | Ngọn tháp không có tầng cuối | Too little, too much, too little, too much, and the true number always stands between |
 | 7.4 | The Best Wheel in the Box | Chiếc bánh răng tốt nhất trong hộp | 8 days in 33 years, 31 days in 128 years. No smaller wheel does it better, and Edmund's calendar is put to the test |
 | 7.5 | The Pattern in the Roots | Hoa văn trong những căn bậc hai | For a square root the tower repeats itself, floor by floor, for ever |
-| 7.6 | The Tower of a Famous Guest | Ngọn tháp của vị khách nổi tiếng | One has a pattern that a child can go on with. The other one is pi, and nobody has found any |
+| 7.6 | The Tower of a Famous Guest | Ngọn tháp của người lạ nổi tiếng | One has a pattern that a child can go on with. The other one is pi, and nobody has found any |
 
 ### Chapter 8: The Field That Is Almost a Square | Thửa ruộng suýt vuông
 

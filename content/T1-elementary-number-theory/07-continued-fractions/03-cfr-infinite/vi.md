@@ -1,228 +1,188 @@
 ---
 title: Ngọn tháp không có tầng cuối
+form: 2
+quote: "Tôi reo trước, thế nên tôi không đời nào chịu im trước."
+by: "Quả chuông bên trái"
 ---
 
-::: sofar
-**Chuyện đã qua.** Bộ chuông nhạc lại chơi được, với 30 và 13 răng thay cho 67 và 29, và từ giờ đến thứ Sáu thế là đủ đúng. Tối thứ Ba, một bà cụ bế cháu hỏi bao giờ hai người đồng, Ngày và Đêm, lại đứng cạnh nhau ở vạch giữa trưa. Oliver bảo dễ thôi. Chỉ cần đúng hai con số. Hôm nay là thứ Tư, ngày 45.
+Khách là một ông thợ lát nền, và ông mang tới nửa viên gạch. Nửa kia ông để ở nhà, vì ông đã cắt đôi một viên gạch vuông theo đường chéo. Ông muốn đặt một cái máy có hai bánh răng để lát nền: bánh lớn lăn một vòng thì hết đường cắt, bánh nhỏ lăn một vòng thì hết cạnh viên gạch. "Tôi chỉ cần biết hai số răng thôi," ông nói. "Tôi chờ được."
+
+Bây giờ ông thợ đã có một chiếc ghế êm để ngồi. Bác Urradom lấy cạnh ngắn đo đường cắt dài, như vẫn làm xưa nay. Được một lần, thừa một mẩu. Mẩu ấy đặt vào cạnh ngắn được hai lần, thừa một mẩu nhỏ hơn. Mẩu nhỏ hơn đặt vào mẩu trước được hai lần. Mẩu tiếp theo được hai lần. Mẩu sau nữa vẫn hai lần.
+
+Bác Urradom viết $1$ lên nóc một ngọn tháp mới, bên dưới viết $2$, rồi $2$, rồi $2$. Dải giấy bò ra khỏi nhà. Oliver cho rằng viên gạch bị cắt lệch. Alice thì không chắc. Liệu ngọn tháp này chỉ dừng muộn hơn mọi khi, hay sẽ không bao giờ dừng? Mà nếu thế thì đó có còn là một con số nữa không?
+
+## Mẩu thừa quay trở lại
+
+Đo thì không trả lời được, vì chừng chín tầng là mẩu thừa đã mảnh hơn sợi tóc. Phải nghĩ thôi.
+
+Cho cạnh ngắn dài $1$. Theo định lý Pythagoras, hình vuông dựng trên đường cắt rộng bằng hai hình vuông dựng trên hai cạnh ngắn gộp lại, tức là $1+1=2$. Vậy độ dài đường cắt là số mà bình phương lên thì được $2$. Số ấy gọi là căn bậc hai của $2$, viết là $\sqrt2$, khoảng $1{,}414$. Phần nguyên là $1$, mẩu thừa là $\sqrt2-1$. Bây giờ phải lấy $1$ chia cho mẩu thừa. Muốn thế, ta nhân mẩu thừa với $\sqrt2+1$:
+
+$$(\sqrt2-1)(\sqrt2+1)=2+\sqrt2-\sqrt2-1=1.$$
+
+Do đó số này là $1$ chia cho số kia:
+
+$$\frac{1}{\sqrt2-1}=\sqrt2+1.$$
+
+Phần nguyên của $\sqrt2+1$ là $2$. Còn thừa bao nhiêu? Thừa $\sqrt2+1-2$, tức là $\sqrt2-1$. Lại đúng mẩu thừa lúc nãy.
+
+Tầng tiếp theo vì thế lại là $2$, bên dưới lại thừa đúng mẩu ấy, và cứ thế mãi mãi:
+
+$$\sqrt2=[1;2,2,2,2,\dots]$$
+
+Điều này nhìn bằng mắt cũng thấy. Lấy một hình chữ nhật có hai cạnh $1$ và $\sqrt2+1$, rồi cắt đi hai hình vuông. Miếng còn lại có hình dáng y hệt, chỉ nhỏ hơn, nên lại cắt được hai hình vuông, và cứ thế tiếp.
+
+![Hình 1. Lấy cạnh ngắn đo đường cắt. Sau bước đầu, mẩu nào cũng đặt vào mẩu trước đúng hai lần.](figs/01-vi.svg)
+
+![Hình 2. Cắt đi hai hình vuông, hình dáng cũ vẫn còn. Vì thế cắt mãi không hết. Số 1 và 2 in đậm chỉ để đếm hình vuông.](figs/02-vi.svg)
+
+Ngọn tháp dừng khi và chỉ khi số của nó là phân số của hai số nguyên. Vì thế $\sqrt2$ không phải là một phân số. Người ta gọi $\sqrt2$ là **số vô tỉ**. Trên đời không có cặp bánh răng nào làm vừa ý ông thợ, và phải một lúc lâu mới có người dám nói cho ông biết.
+
+## Hai quả chuông
+
+Nhưng ta có thể cắt ngang ngọn tháp ở một chỗ nào đó. Những tầng trên cho các giản phân $\frac11,\frac32,\frac75,\frac{17}{12},\frac{41}{29}$. Phía trên bàn thợ, bác Urradom treo hai quả chuông để thử bánh. Quả bên trái tên là Thiếu, reo khi bánh lớn ít răng quá. Quả bên phải tên là Thừa. Sai nhiều thì reo to, sai ít thì reo nhỏ.
+
+Quả nào phải reo, ta biết được mà không cần đến số thập phân. Số $\frac pq$ nhỏ hơn $\sqrt2$ khi và chỉ khi $p^2$ nhỏ hơn $2q^2$.
+
+| Cặp bánh | $p^2$ | $2q^2$ | Cách $\sqrt2$ | Chuông nào reo? |
+|---|---:|---:|---:|---|
+| $\frac11$ | $1$ | $2$ | $0{,}41421$ | Thiếu |
+| $\frac32$ | $9$ | $8$ | $0{,}08579$ | Thừa |
+| $\frac75$ | $49$ | $50$ | $0{,}01421$ | Thiếu |
+| $\frac{17}{12}$ | $289$ | $288$ | $0{,}00245$ | Thừa |
+| $\frac{41}{29}$ | $1681$ | $1682$ | $0{,}00042$ | Thiếu |
+
+Hai quả chuông thay nhau reo, đều đặn, lần sau nhỏ hơn lần trước. (Hai cột bình phương lần nào cũng chỉ lệch nhau $1$. Câu hỏi 3 ở cuối truyện sẽ hỏi vì sao.)
+
+![Hình 3. Các giản phân của căn bậc hai của 2 nằm lần lượt bên dưới rồi bên trên đường kẻ. (Khoảng cách nhỏ được vẽ to hơn thật.)](figs/03-vi.svg)
+
+Vì sao lại thay nhau? Ta thử dừng ở tầng $1$. Kể cả những gì treo bên dưới thì ở tầng này thật ra là $2{,}414$. Ta chỉ giữ $2$, tức là nhỏ quá. Đi lên, ta lấy $1$ chia cho $2$, được $0{,}5$, trong khi đáng lẽ phải lấy $1$ chia cho $2{,}414$, chỉ được $0{,}414$. Bây giờ lại thành lớn quá, và cộng cả nóc vào ta được $1{,}5$ thay vì $1{,}414$.
+
+Lật ngược một số thì nhỏ quá hóa lớn quá, lớn quá hóa nhỏ quá. Dừng ở nóc thì không phải lật lần nào, kết quả nhỏ quá. Từ tầng $1$ lên phải lật một lần, từ tầng $2$ lên phải lật hai lần, nên hai quả chuông cứ đổi phiên. Lý lẽ này không riêng gì $\sqrt2$: số nào có tháp không dừng cũng thế.
+
+::: {.verse}
+**Hai quả chuông**
+
+| Chuông này gọi thiếu, kia thừa,
+| Hai bên đối đáp từ trưa đến giờ.
+| Tiếng sau khẽ tựa sợi tơ,
+| Cái khe ở giữa nào ngờ hẹp đi.
+|
+| Ở trong khe ấy có gì?
+| Có con số đứng lầm lì một thân.
+| Bánh răng cứ tới thật gần,
+| Mà không chiếc bánh nào lần tới nơi.
 :::
 
-Từ dưới đất nhìn lên, họ giống hai quân cờ. Đứng trên thang thì thấy họ to bằng đứa trẻ. Ngày có cái đầu là mặt trời, và đồng của cô màu vàng. Đêm khoác áo choàng xanh, và nhìn là biết suốt chín mươi năm nay tuần nào cũng có người lau bụi cho anh.
+## Còn cách bao xa?
 
-Giữa hai người, đúng trên vạch giữa trưa, treo một cái chuông bạc nhỏ.
+Một giản phân nhỏ quá, giản phân kế tiếp lớn quá, vậy con số thật nằm giữa hai giản phân ấy. Mà hai giản phân cạnh nhau thì cách nhau đúng $1$ chia cho cả hai mẫu số, vì khi nhân chéo, hai tích chỉ lệch $1$. Giữa $\frac{41}{29}$ và giản phân tiếp theo, $\frac{99}{70}$, khoảng cách là $\frac{1}{29\cdot70}=\frac1{2030}$. Vậy $\frac{41}{29}$ cách $\sqrt2$ chưa đến $\frac1{2030}$.
 
-"Bà chưa bao giờ nghe nó kêu," bà Urradom nói. Bà đang giữ thang. "Nó chỉ kêu khi cả hai cùng chạm vào, cô ấy từ dưới, anh ấy từ trên. Đúng cùng một lúc."
+Nhờ thế, ngọn tháp không dừng cũng là một con số. Mẫu số mới bằng số ở tầng mới nhân với mẫu vừa có, cộng với mẫu trước đó. Mỗi tầng ít nhất là $1$, nên mẫu số mới ít nhất cũng bằng tổng hai mẫu số trước. Do đó các mẫu số lớn lên không chậm hơn dãy $1,1,2,3,5,8,13$, và cái khe giữa hai quả chuông hẹp hơn bất cứ bề rộng nào bạn kể ra. Trong một cái khe như thế chỉ có chỗ cho một con số. Con số ấy chính là điều ta muốn nói khi viết $[1;2,2,2,\dots]$.
 
-"Lần cuối là bao giờ ạ?" Alice hỏi.
+![Hình 4. Nhìn ba lần qua kính lúp, lần sau mạnh hơn lần trước. Đoạn màu xám trên trục này được vẽ to ra ở trục dưới. Khe giữa hai giản phân cạnh nhau khép lại vào một điểm.](figs/04-vi.svg)
 
-"Ngày đầu tiên. Bà ngoại của bà đặt cả hai lên vạch rồi thả cho đi."
+Cuối cùng ông thợ chọn cặp $17$ và $12$ răng. Với viên gạch có cạnh một mét, đường cắt sẽ sai $2{,}5$ milimét. Cặp $41$ và $29$ chỉ sai $0{,}4$ milimét. Ông hỏi giá cả hai cặp rồi bảo nền nhà ông làm là để cho người đi giày.
 
-Từ đó Ngày cứ đi trên vòng nhỏ, từ trưa hôm nay đến trưa hôm sau là hết một vòng. Đêm đi nhanh y như thế, nhưng vòng của anh dài hơn, nên anh mất gần ba mươi tư giờ. Lần nào anh tới vạch thì cô cũng đang ở chỗ khác.
+## Oliver tự viết một ngọn tháp
 
-"Hai cái vành nào cũng có một cặp số," bà Urradom nói. "Cô ấy đi từng này vòng, anh ấy đi từng kia vòng, thế là đứng cạnh nhau. Bà cắt bánh răng ba mươi năm rồi, chưa gặp hai cái vành nào mà không có cặp. Trên biển của bà cũng viết thế."
+Từ đầu đến giờ, có số trước rồi mới có tháp. Oliver muốn làm ngược lại. Cậu viết $0,1,2,3,4,5$ rồi cứ thế tiếp xuống một dải giấy. $[0;1,2,3,4,5,\dots]$ là số nào? Biết đâu chẳng là số nào cả. Cậu có hỏi ai đâu.
 
-## Những dải đồng dài bằng con phố
+Theo quy tắc, các giản phân là $\frac01,\frac11,\frac23,\frac7{10},\frac{30}{43},\frac{157}{225}$. Hai quả chuông lại thay nhau reo như trước. Hai giản phân cuối là $0{,}6977$ và $0{,}6978$, chỉ cách nhau $\frac1{9675}$. Đứng giữa chúng là con số của Oliver, $0{,}69777\dots$, một con số chưa có ai đặt mua bao giờ.
 
-Việc này cậu học việc đã quen. Cậu quấn dải đồng quanh từng vòng. Lần này dải nào cũng dài hơn hoặc bằng bốn mét, nên phải mang ra ngoài cửa, trải xuống mặt đường.
+Danh sách dài vô tận nào cũng cho một con số như vậy, miễn là các số dưới nóc đều nguyên và ít nhất là $1$. Mẫu số vẫn lớn dần nên khe khép lại. (Ở chỗ khe khép lại có một điểm thật, chứ đường thẳng không thủng lỗ: điều này ở đây ta tạm tin.) Nhưng điều kiện ấy không bỏ được. Nếu treo số $-1$ dưới số $1$, ở đó ta có $1+\frac1{-1}=0$, mà không ai chia cho $0$ được.
 
-Dải ngắn đặt vào dải dài được một lần. Mẩu dư đặt vào dải ngắn được hai lần. Mẩu dư tiếp theo đặt vào mẩu trước được hai lần. Mẩu sau nữa, hai lần. Rồi lại hai lần.
+Ai đem đo con số của Oliver thì nhận lại đúng danh sách của Oliver. Như vậy mỗi số vô tỉ có đúng một ngọn tháp không dừng, và mỗi ngọn tháp không dừng là của đúng một số vô tỉ.
 
-"Hai, hai, hai," cậu học việc nói. "Chán quá đi mất."
+## Ngọn tháp chậm nhất
 
-"Sắp xong rồi," bà Urradom nói.
+Alice hỏi ngọn tháp nào đơn giản nhất. Đó là ngọn tháp tầng nào cũng là $1$: $[1;1,1,1,\dots]$. Gọi số của ngọn tháp ấy là $\varphi$ (đọc là "phi"). Dưới nóc lại treo chính ngọn tháp ấy, nên $\varphi=1+\frac1\varphi$. Nhân hai vế với $\varphi$, ta được $\varphi^2=\varphi+1$, tức là $\varphi^2-\varphi=1$.
 
-Sau lần dư thứ bảy, trên mặt đường còn một mẩu đồng to bằng hạt đậu. Cậu học việc đeo kính lúp của bà Urradom rồi đếm. Cậu được hai. Bà Urradom được ba. Oliver thổi phù một cái, thế là mất luôn.
+Trong chương này ta còn gặp lại những phương trình có bình phương, nên hãy giải thử một lần bằng giấy. Lấy một hình vuông cạnh $\varphi$. Phương trình nói rằng cắt đi một dải rộng $1$ thì còn lại diện tích $1$. Chẻ đôi dải ấy theo chiều dài, rồi cắt một nửa ở bên phải, một nửa ở phía dưới. Ở góc có một ô vuông nhỏ $\frac12\times\frac12$ bị cắt hai lần, nên phải trả lại $\frac14$. Phần còn lại vẫn là một hình vuông, diện tích $1+\frac14=\frac54$, cạnh $\varphi-\frac12$:
 
-"Phải đo kĩ hơn nữa," bà Urradom nói.
+$$\left(\varphi-\frac12\right)^2=\frac54,\qquad \varphi=\frac12+\frac{\sqrt5}2.$$
 
-Oliver vẫn quỳ dưới đất. Cậu nhớ đến hôm thứ Hai. Hôm ấy phép đo đã dừng lại, và chính cậu đã nói vì sao: răng nguyên, mẩu sau lại ngắn hơn mẩu trước, nên không có chỗ mà làm mãi. Nhưng *ở đây* thì sao phải dừng? Ai bảo trong hai cái vòng này có răng?
+Đây là **tỉ số vàng**, khoảng $1{,}618$.
 
-"Cháu lên đó lần nữa được không ạ?" cậu hỏi.
+![Hình 5. Cắt nửa dải ở bên phải, nửa dải ở phía dưới: hình vuông xanh còn lại có diện tích 1 + 1/4.](figs/05-vi.svg)
 
-## Góc khăn ăn
+Bảng này ghi các mẫu số theo từng tầng, cho tỉ số vàng, cho $\sqrt2$ và cho $\pi=[3;7,15,1,292,\dots]$. (Số $\pi$, khoảng $3{,}14159$, cho biết chu vi hình tròn dài gấp mấy lần đường kính.)
 
-Lên đến nơi, cậu không nhìn hai người đồng. Cậu nhìn cái nằm giữa hai vòng. Ở đó có một tấm đồng vuông. Vòng nhỏ nằm trong tấm vuông, chạm vừa đúng bốn cạnh. Vòng to ôm bên ngoài, chạm vừa đúng bốn góc.
+| Ngọn tháp | Tầng $0$ | Tầng $1$ | Tầng $2$ | Tầng $3$ | Tầng $4$ |
+|---|---:|---:|---:|---:|---:|
+| Tỉ số vàng | $1$ | $1$ | $2$ | $3$ | $5$ |
+| $\sqrt2$ | $1$ | $2$ | $5$ | $12$ | $29$ |
+| $\pi$ | $1$ | $7$ | $106$ | $113$ | $33\,102$ |
 
-"Vậy vòng nhỏ rộng bằng cạnh tấm vuông," cậu nói khi đã xuống đất. "Còn vòng to rộng bằng đường nối hai góc đối nhau. Vòng nào rộng gấp đôi thì cũng dài gấp đôi. Thế thì cháu chẳng cần mấy cái vòng nữa. Cháu chỉ cần một hình vuông. Cái cạnh, với cái đường từ góc này sang góc kia."
+Số trên các tầng càng lớn thì mẫu số càng mau lớn, và khe càng mau khép. Tới tầng $4$, ta đã biết $\pi$ đúng tới chín chữ số thập phân. Tỉ số vàng lúc ấy mới tới $\frac85$ và còn sai $0{,}018$. Mẫu số mới của tháp này chỉ vừa bằng tổng hai mẫu số trước, và đó là dãy số Fibonacci. Không ngọn tháp vô tận nào lớn chậm hơn thế được.
 
-![Hình 1. Vòng nhỏ rộng bằng cạnh của tấm vuông. Vòng to rộng bằng đường nối hai góc đối nhau.](figs/1-rings.svg)
+## Con đường đã đi
 
-Trong gói cơm trưa ông Edmund đã để sẵn bốn cái khăn ăn bằng giấy, và chúng hình vuông. Oliver lấy một cái. Cậu phải đặt cái cạnh lên đường chéo, đó là bước đầu tiên của trò xếp dải. Với khăn giấy thì dễ, vì khăn gấp được. Cậu gấp sao cho cạnh trên nằm đúng lên đường nối hai góc.
+![Hình 6. Từ nửa viên gạch đến một ngọn tháp cho mỗi con số.](figs/06-vi.svg)
 
-Vừa một lần. Phần dư của đường chéo thò ra ở phía dưới, và cùng với nó là một góc khăn bé xíu chẳng có gì che.
+Một số không phải là phân số thì ngọn tháp không dừng, nhưng như vậy cũng chẳng sao. Cắt ngang ở đâu thì sai ở đó, mà ta biết sai về phía nào và sai chừng bao nhiêu.
 
-Bạn hãy làm theo rồi hãy đọc tiếp. Lấy một tờ giấy vuông, gấp một cạnh lên đường chéo. Rồi nhìn cái góc còn hở. Nó hình gì? Và bạn đã thấy hình ấy ở đâu rồi?
+::: {.verse}
+**Ngọn tháp chậm nhất**
 
-![Hình 2. Cạnh trên được gấp lên đường chéo. Góc màu đỏ không bị che. Nó là nửa hình vuông.](figs/2-fold.svg)
-
-"Là nửa hình vuông," Oliver nói.
-
-"Bé thôi," Alice nói.
-
-"Nhưng vẫn là vuông. Cạnh ngắn này là phần dư, chỗ còn lại của đường chéo. Còn cạnh dài của cái góc nhỏ thì là một khúc của mép khăn." Cậu đặt ngón tay lên đó. "Bây giờ anh phải đặt phần dư vào mép khăn. Chỗ giấy gập lại đây, vừa một lần. Rồi còn cạnh dài của cái góc nhỏ. Mà trên cạnh ấy thì..."
-
-Cậu im bặt.
-
-"Trên cạnh ấy anh phải đặt cạnh ngắn," Alice nói.
-
-"Cạnh của hình vuông đặt lên đường chéo của nó," Oliver nói. "Nhưng anh vừa làm đúng thế xong. Đó là chỗ anh *bắt đầu*."
-
-Không ai nói gì. Cậu gấp cái góc nhỏ y như vậy, và trong đó có một góc nhỏ hơn. Cậu gấp luôn cả góc ấy. Đến đấy thì giấy dày quá, không gấp được nữa.
-
-"Một lần, rồi thêm một lần nữa, vậy là hai," cậu nói khẽ. "Rồi lại đúng bức tranh ban đầu, chỉ bé hơn. Thế là lại hai. Rồi lại đúng bức tranh ấy. Không phải nó chán vì mình đo dở. Lúc nào nó cũng là hai. Nó không có tầng cuối!"
-
-$$1+\dfrac{1}{2+\dfrac{1}{2+\dfrac{1}{2+\cdots}}}$$
-
-## Chưa tới, đi mất rồi
-
-"Bà không quan tâm," bà Urradom nói. "Nó muốn bao nhiêu tầng thì cứ việc. Cặp số nào?"
-
-"Không có cặp nào ạ," Oliver nói.
-
-Phải một lúc thì chữ ấy mới đi tới hết mọi góc phòng. Nếu có một cặp, cậu nói, thì hai vòng có răng nguyên, và những mẩu dư phải có lúc xuống còn một răng. Với hai vòng này, chuyện đó không bao giờ xảy ra.
-
-"Thế thì xuống được đến đâu hay đến đấy," bà Urradom nói. "Hôm qua cháu làm thế nào ấy nhỉ, cô bé? Tầng nhân với cái cuối."
-
-Alice lẳng lặng viết ra: hai lần cái cuối, cộng cái trước nó.
-
-$$\frac11,\ \frac32,\ \frac75,\ \frac{17}{12},\ \frac{41}{29},\ \frac{99}{70}$$
-
-"Bảy và năm," bà Urradom nói. "Đêm đi năm vòng thì Ngày đi bảy vòng."
-
-"Bảy vòng và một ít," Oliver nói. "Anh ấy tới vạch thì cô ấy đi mất rồi. Hai mươi tám xăng-ti-mét."
-
-"Mười bảy và mười hai?"
-
-"Thì cô ấy chưa tới. Còn cách mười hai xăng-ti-mét."
-
-"Bốn mươi mốt!"
-
-"Đi mất rồi. Năm xăng-ti-mét."
-
-"Chín mươi chín," bà Urradom nói. Hai cái đĩa cho cặp ấy bà đều có.
-
-"Chưa tới. Hai xăng-ti-mét." Oliver đã viết các số sang hai bên một vạch thẳng. "Cô ấy cứ muộn, sớm, muộn, sớm. Mà lần sau lại gần hơn mọi lần trước. Nhưng cách hai xăng-ti-mét thì chuông không kêu."
-
-![Hình 3. Đêm đang đứng ở vạch giữa trưa. Ngày ở đâu? Sau 3, 7, 17, 41 và 99 ngày, cô lúc ở trước vạch, lúc ở sau vạch, và mỗi lần một gần hơn.](figs/3-misses.svg)
-
-::: {.play #silver-bell}
-![](figs/play-still.svg)
-
-**Chiếc chuông bạc.** Cho Đêm đi hết vòng này đến vòng khác, và xem Ngày đang ở đâu khi anh tới vạch giữa trưa. Trong ba chiếc đồng hồ, có hai chiếc mà một ngày kia chuông sẽ kêu. Trên giấy: viết 1 và 1, rồi 3 và 2, rồi cứ lấy hai lần cái cuối cộng cái trước nó. Bình phương số trên, và so với hai lần bình phương số dưới.
+| Tầng nào cũng số một,
+| Một rồi lại một thôi.
+| Tháp người ta bảy, tám,
+| Vèo một cái, xa rồi.
+|
+| Riêng tháp này thong thả,
+| Bước nhỏ nhất trên đời,
+| Đi hoài không dừng lại
+| Cứ như là đi chơi.
 :::
 
-## Sau lưng đồng hồ
-
-Sau lưng đồng hồ có một cánh cửa nhỏ, dành cho người cầm bình dầu. Bà Urradom đã mở nó cả nghìn lần, lần nào cũng giữa trưa, khi nắng chiếu mặt trước. Nhưng bây giờ là năm giờ chiều, và ánh sáng vào từ bên hông. Nó lướt sát mặt trong cánh cửa, và trên lớp đồng hiện ra những vết khắc.
-
-"Nét chữ của bà ngoại," bà Urradom nói.
-
-Đó là những con số, số nọ dưới số kia. Đầu tiên là 3. Dưới nó là 7, rồi 17, rồi 41, rồi 99, và cạnh mỗi số có một vạch nhỏ, lúc bên trái, lúc bên phải. Bà ấy đã biết. Bà ấy đã ngồi sau đồng hồ với một ngọn đèn mà chờ, và khắc lại từng ngày hai người gần nhau hơn mọi lần trước. Sau con số thứ mười một có mấy dòng chữ.
-
-"*19.601,*" bà Urradom đọc. "*Không còn thấy khe hở nữa. Một tờ giấy thì vừa khít. Chuông không kêu. Mình sẽ không nói với họ.*"
-
-![Hình 4. Mặt trong của cánh cửa nhỏ. Những vạch con cho biết Ngày đứng ở phía nào của vạch giữa trưa.](figs/4-door.svg)
-
-"Hơn năm mươi ba năm," một lúc sau giáo sư nói.
-
-"Khi ấy bà tôi tám mươi tuổi," bà Urradom nói. Bà đặt ngón tay cái lên con số cuối cùng, như thể phải đếm răng của nó.
+Khuya, hai quả chuông vẫn còn reo, nhưng phải ghé tai sát vào mới nghe được. Trong lúc ấy Oliver đã cắt xong một chiếc bánh ba mươi răng. Tháp của $\sqrt2$ nhảy từ $29$ sang $70$, không có chiếc bánh ba mươi răng nào, và cậu khá tự hào về điều đó. Biết đâu một chiếc bánh ngoài tháp lại chạy tốt hơn bánh trong tháp?
 
 ## Bí mật toán học
 
-Hình vuông cạnh 1 có đường chéo dài $\sqrt2$. Chiếc khăn của Oliver cho thấy ngọn tháp của số ấy không bao giờ hết:
+> **Định lý 1.** Cho số vô tỉ $x$ có các giản phân $\frac{p_n}{q_n}$, và gọi $x_{n+1}$ là số đứng ở tầng $n+1$ trước khi lấy phần nguyên. Khi đó với mọi $n\ge0$
+>
+> $$x-\frac{p_n}{q_n}=\frac{(-1)^n}{q_n(x_{n+1}q_n+q_{n-1})}$$
+>
+> và do đó
+>
+> $$\frac1{q_n(q_n+q_{n+1})}<\left|x-\frac{p_n}{q_n}\right|<\frac1{q_nq_{n+1}}\le\frac1{q_n^2}.$$
+>
+> **Định lý 2.** Các giản phân có $n$ chẵn tăng dần và nhỏ hơn $x$, các giản phân có $n$ lẻ giảm dần và lớn hơn $x$. Các mẫu số thỏa mãn $q_n\ge F_{n+1}$, trong đó $F_1=F_2=1$ và $F_{k+2}=F_{k+1}+F_k$.
+>
+> **Định lý 3.** Cho các số nguyên $a_0,a_1,a_2,\dots$ với $a_n\ge1$ khi $n\ge1$. Khi đó tồn tại duy nhất một số vô tỉ $x=[a_0;a_1,a_2,\dots]$, và các thương riêng của $x$ chính là các số $a_n$ ấy.
+>
+> **Ví dụ.** $\sqrt2=[1;2,2,2,\dots]$ và $\dfrac{1+\sqrt5}2=[1;1,1,1,\dots]$.
 
-$$\sqrt2=[1;2,2,2,\dots]$$
+Định lý 3 nói rằng danh sách và con số luôn đi với nhau. Phần treo dưới nóc là $1$ chia cho một số lớn hơn $1$, nên nằm giữa $0$ và $1$. Vì thế nóc phải là phần nguyên, và tầng nào ở dưới cũng thế.
 
-Tính toán cũng thấy được. Vì $(\sqrt2-1)(\sqrt2+1)=1$, phần dư $\sqrt2-1$ chính là một chia cho $\sqrt2+1$. Do đó
+Thừa số $(-1)^n$ chính là quả chuông: bằng $1$ khi $n$ chẵn, lúc giản phân nhỏ quá, và bằng $-1$ khi $n$ lẻ. Công thức trong Định lý 1 có được nhờ con số trong lỗ. Ta viết cả ngọn tháp thành các tầng trên với $x_{n+1}$ treo bên dưới, $x=\frac{x_{n+1}p_n+p_{n-1}}{x_{n+1}q_n+q_{n-1}}$, rồi trừ đi $\frac{p_n}{q_n}$. Dòng thứ hai kẹp sai số vào giữa hai cận, mà cận trái ít nhất bằng một nửa cận phải. Vì thế sai số không bao giờ nhỏ hơn cận phải quá nhiều.
 
-$$\sqrt2+1=2+\frac1{\sqrt2+1}$$
+## Sổ tay của Alice
 
-Bên phải, dưới vạch ngang, lại là đúng con số ở bên trái. Vậy ta có thể thay nó vào hết lần này đến lần khác, và mỗi lần lại hiện ra một tầng 2.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Số vô tỉ | Mẩu thừa cũ quay lại, nên đo mãi không xong | Biết rằng không cặp bánh răng nào khớp hẳn |
+| Sai số đổi chiều | Chuông Thiếu bên trái, chuông Thừa bên phải | Kẹp một số vào giữa hai phân số |
+| Độ lớn của sai số | Cái khe rộng bằng $1$ chia cho cả hai mẫu số | Biết cặp bánh tốt đến đâu mà chưa cần chữ số nào |
+| Danh sách vô tận là một số | Danh sách của Oliver, hai tiếng chuông khép lại | Tự tạo ra số vô tỉ theo ý mình |
+| Tỉ số vàng | Tầng nào cũng là $1$ | Ngọn tháp chậm nhất, để so với các tháp khác |
 
-Số nào không phải là phân số của hai số nguyên thì gọi là **số vô tỉ**. Trong truyện 7.1, ngọn tháp có tầng cuối đúng khi số ấy là phân số. Vậy **các số vô tỉ chính là những số có ngọn tháp không bao giờ hết.** Mỗi số như thế có đúng một ngọn tháp, và mỗi ngọn tháp không bao giờ hết, với các tầng nguyên và từ tầng thứ hai trở đi ít nhất là 1, thuộc về đúng một số vô tỉ.
+## Thử nghĩ xem
 
-Ngọn tháp mà không xuống được tới đáy thì dùng làm gì? Ta dừng ở đâu tùy ý, và luôn biết mình đang đúng đến mức nào. Các giản phân lần lượt nằm dưới rồi trên số thật $x$, và $x$ luôn đứng giữa hai hàng xóm. Hai hàng xóm chỉ cách nhau $\frac1{q_nq_{n+1}}$, như bạn đã thấy ở 7.2. Vậy
+1. $\sqrt2-1$ và $\frac1{\sqrt2}$ có những ngọn tháp nào?
+2. Một người bạn của Oliver viết số $3$ lên mọi tầng: $3,3,3,3,\dots$ Số của ngọn tháp ấy thỏa mãn phương trình nào, và đó là số nào?
+3. Trong bảng, $p^2$ và $2q^2$ luôn lệch nhau $1$. Sau cặp bánh $\frac pq$ là cặp $\frac{p+2q}{p+q}$. Bạn hãy thử vài cặp, rồi xem qua một bước như thế $p^2-2q^2$ trở thành gì.
 
-$$\left|x-\frac{p_n}{q_n}\right|<\frac1{q_n\,q_{n+1}}$$
-
-Các số $q_n$ lớn mãi, còn khe hở giữa hai hàng xóm co lại, nhỏ dần về không. Trong đó không còn chỗ cho số nào khác.
-
-## Thử tại nhà: những hình vuông trong tờ A4
-
-Tờ giấy A4 dài 297 mi-li-mét, rộng 210. Hãy cắt ra hình vuông lớn nhất có thể. Từ dải còn lại, lại cắt những hình vuông lớn nhất, và cứ thế. Bạn được một hình vuông to, rồi hai, rồi hai, rồi hai, lúc nào cũng hai. Phần dư luôn có hình dạng giống dải trước nó. Cuối cùng còn hai hình vuông ba mi-li-mét, rồi hết, dù đáng lẽ không được hết. Những người đặt ra khổ giấy nghĩ đến $\sqrt2$, nhưng họ ghi số mi-li-mét nguyên, nên tờ giấy của bạn chính là cặp 99 và 70.
-
-## Câu đố
-
-1. Trên cánh cửa, sau 99 là hai ngày nào? Và mỗi ngày ấy Ngày đứng ở phía nào của vạch?
-2. Ngọn tháp $[2;4,4,4,\dots]$ sau tầng đầu toàn là số bốn. Hãy tìm bốn phân số đầu rồi bình phương chúng. Đó là số nào?
-3. Có một tờ giấy hình dạng lạ. Cắt đi một hình vuông thì phần còn lại có hình dạng y như cả tờ, chỉ nhỏ hơn. Ngọn tháp của cạnh dài chia cho cạnh ngắn là gì? Và cả hai cạnh có thể cùng là số nguyên xăng-ti-mét không?
-
-::: answers
-**1.** Hai lần 99 thêm 41 là 239, hai lần 239 thêm 99 là 577. Ngày 239 thì cô đã đi mất, ngày 577 thì cô chưa tới. **2.** $\frac21,\frac94,\frac{38}{17},\frac{161}{72}$. Bình phương của chúng là 4, hơn 5 một chút, kém 5 một chút, và $\frac{25921}{5184}$, trong khi 5 là $\frac{25920}{5184}$. Số ấy là $\sqrt5$. **3.** Hình vuông vừa một lần, rồi mọi chuyện bắt đầu lại từ đầu. Vậy ngọn tháp là $[1;1,1,1,\dots]$. Hai cạnh không thể cùng là số nguyên, vì khi ấy việc cắt phải có lúc dừng.
+::: {.answers}
+**Lời giải.** 1. $\sqrt2-1=[0;2,2,2,\dots]$, vì chỉ có cái nóc thay đổi. Còn $\frac1{\sqrt2}=[0;1,2,2,2,\dots]$, vì lấy $1$ chia cho một số lớn hơn $1$ thì chỉ việc đặt thêm nóc $0$ lên trên ngọn tháp của số ấy. 2. $x=3+\frac1x$, nên $x^2=3x+1$ và $x=\frac{3+\sqrt{13}}2$, khoảng $3{,}303$. 3. Từ $\frac75$ ta được $\frac{17}{12}$, và cứ thế. $(p+2q)^2-2(p+q)^2=p^2+4pq+4q^2-2p^2-4pq-2q^2=-(p^2-2q^2)$. Qua mỗi bước chỉ có dấu thay đổi. Lúc đầu là $1-2=-1$, nên về sau chỉ có thể là $1$ hoặc $-1$.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Người bằng đồng thật không phải là một điểm, và chuông thật thì cách một tờ giấy cũng đã kêu rồi. Trên một chiếc đồng hồ thật, Ngày và Đêm chỉ vài năm là gặp nhau, theo cái nghĩa người ta vẫn gọi là gặp. Còn hai con số thì không bao giờ. Và không cây kéo nào, không nếp gấp nào cho thấy được một việc kéo dài mãi mãi. Cái cho ta thấy là ý nghĩ rằng góc nhỏ có hình dạng giống hệt hình lớn.
+**Cataldi và căn bậc hai của 18.** Năm 1613, nhà toán học Pietro Antonio Cataldi ở Bologna in một cuốn sách nhỏ về cách ngắn nhất để tìm căn bậc hai của một số. Trong sách, ông viết căn bậc hai của $18$ thành $4$ cộng với một phân số cứ kéo dài mãi dưới vạch ngang, tầng nào cũng là số $8$, trên mỗi vạch là số $2$. (Tháp của chúng ta chỉ cho phép số $1$ đứng trên vạch, nên tháp của ông là họ hàng.) Ông tính những phân số có được khi dừng giữa chừng, và nhận ra chúng lần lượt lớn hơn rồi nhỏ hơn căn bậc hai ấy.
 
-## Trên bến tàu
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Pietro Antonio Cataldi", MacTutor History of Mathematics Archive.*
 
-Sáu giờ, quả chuông thứ tám kêu từ ngọn đồi bên kia. Bà cụ đến sớm. Bà bế cháu đứng trước đồng hồ, nhìn Oliver, còn Oliver nhìn đôi giày của mình.
+**Ngọn tháp bị nghi ngờ.** Khoảng năm 1655, William Brouncker, người về sau là chủ tịch đầu tiên của Hội Hoàng gia Anh, tìm ra một ngọn tháp vô tận cho $\frac4\pi$. Nóc là $1$, các tầng dưới đều là $2$, còn trên các vạch ngang là bình phương của các số lẻ: $1,9,25,49$ và tiếp nữa. Christiaan Huygens rất nghi ngờ. Ông chỉ chịu tin khi Brouncker dùng ngọn tháp của mình tính đúng mười chữ số thập phân đầu tiên của $\pi$.
 
-"Cháu bảo là dễ," cậu nói. "Không dễ đâu ạ. Họ sẽ không bao giờ gặp lại nhau nữa. Không có hai con số nào như thế cả."
-
-Bà cụ im lặng rất lâu. Đêm đi tới trên vòng của anh, còn Ngày đang ở đâu đó phía bên kia.
-
-"Nhưng họ có gần nhau hơn chứ?" bà hỏi.
-
-"Có ạ. Lần sau gần hơn mọi lần trước."
-
-"Thế lần tới là bao giờ?"
-
-Oliver tính ngay trên cổ tay áo, hai lần cái cuối cộng cái trước nó. "Ngày thứ 47.321 ạ," cậu nói. "Tức là ba mươi chín năm rưỡi nữa."
-
-Bà cụ chuyển đứa bé sang tay kia. "Thế thì *con bé* sẽ xem hộ bà," bà nói. "Cháu ghi lại cho nó nhé. Ghi cả giờ nữa."
-
-Khi họ về tới xưởng, tấm biển đang nằm trên bàn thợ. Bà Urradom cầm cây cọ mảnh nhất. Trên biển chẳng còn mấy chỗ trống, nhưng bà vốn quen làm việc trong chỗ hẹp. Bây giờ nó viết: GẦN NHƯ CÁI GÌ CŨNG CÓ BÁNH RĂNG.
-
-"Nếu không phải cái gì cũng có cặp," cậu học việc nói, "thì còn cái năm thì sao ạ?"
-
-::: verse
-| Nàng đi đường ngắn vòng trong,
-| chàng đi đường lớn, mà không dừng chờ.
-| Chuông kia bạc vẫn đợi giờ,
-| kim quay quay mãi, lặng tờ chuông treo.
-| Chưa tới, rồi lại quá vèo,
-| mỗi lần khe hở lại teo hẹp dần.
-| Chẳng bao giờ gặp, chỉ gần,
-| mà đôi chân vẫn cứ ngần ấy đi.
-:::
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện xảy ra thế nào? · Lớn quá, nhỏ quá, lớn quá**
-
-Năm 1613, Pietro Cataldi ở Bologna in một cuốn sách về "cách rất ngắn để tìm căn bậc hai của các số". Ông lấy số 18 làm ví dụ. Căn của nó là 4 và một ít, rồi ông cứ đặt thêm hàng mới xuống dưới hàng cuối. Ông được $\frac{17}4$, lớn quá, rồi $\frac{140}{33}$, nhỏ quá, rồi $\frac{577}{136}$, lại lớn quá nhưng đã đúng đến năm chữ số thập phân. Ông làm tới phân số thứ mười lăm. Ông nhận ra chúng lần lượt lớn hơn rồi nhỏ hơn căn thật. Trên các vạch ngang của ông không phải lúc nào cũng là số 1 như trong truyện này, nhưng ý thì vẫn thế.
-
-*Nguồn: MacTutor History of Mathematics, "Pietro Cataldi".*
-:::
-
-::: card
-**Lời của chính họ · Đến mười bảy thì dừng**
-
-Plato kể về một buổi học của Theodorus xứ Cyrene. Theodorus lấy các hình vuông ba đơn vị, năm đơn vị, cứ thế, và chứng minh rằng cạnh của chúng không đo được bằng đơn vị độ dài. Ông xét "từng trường hợp một cho đến căn của mười bảy đơn vị vuông, và đến đó, vì một lẽ nào đấy, ông dừng lại". Plato không nói lẽ ấy là gì, và cũng không ai biết Theodorus chứng minh thế nào. Năm 1915, H. G. Zeuthen đoán rằng ông đã lấy độ dài lớn trừ đi độ dài nhỏ, hết lần này đến lần khác, và chỉ ra rằng việc ấy không bao giờ hết.
-
-*Nguồn: MacTutor History of Mathematics, "Theodorus of Cyrene".*
-:::
-
-::: links
-**Truyện sau:** 7.4, *Chiếc bánh răng tốt nhất trong hộp*, nơi một đốm nắng nói lời cuối cùng.
-
-**Quay lại:** T1 7.1, *Phần dư lại đem chia tiếp*, để nhớ vì sao với răng nguyên thì phải dừng, và T1 7.2, *Đọc ngọn tháp từ trên xuống*, nơi có cái luật làm ra những ngày trên cánh cửa.
-
-**Bưu thiếp từ ga N10** (Hệ động lực): *"Oliver thân mến, ở đây lúc nào cũng có người đi vòng quanh mà không bao giờ về đúng chỗ cũ. Chúng tôi thôi không chờ nữa, chỉ đếm xem họ về gần đến đâu. Nghề này cũng hay. Edmund & Sons, chi nhánh Suýt Tới."*
-
-**Trong Math3 Handbook:** T1, mục 7.3, định lí `thm:cfr-error` và mệnh đề `prop:cfr-alternating`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "William Brouncker", MacTutor History of Mathematics Archive.*
