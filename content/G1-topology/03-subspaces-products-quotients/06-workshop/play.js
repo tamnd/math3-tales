@@ -8,7 +8,7 @@ Tales.start('walking-letter', (box, lang) => {
     { name: vi ? 'chai Klein' : 'Klein bottle', flip: true, wall: false }];
   const N = 5, S = 50, X0 = 195, Y0 = 28;
   let world = 0, secret = false, solved = false, row = 3, col = 3, mirror = false, moves = 0, way = [], news = '';
-  const svg = el('svg', { viewBox: '0 0 640 316', role: 'img', 'aria-label': vi ? 'Bàn năm nhân năm ô vuông có chữ R. Các cạnh được dán vào nhau.' : 'A board of five by five squares with the letter R. Its sides are glued.' });
+  const svg = el('svg', { viewBox: '0 0 640 316', role: 'img', 'aria-label': vi ? 'Bàn cờ năm nhân năm ô vuông có chữ R. Các cạnh được dán vào nhau.' : 'A board of five by five squares with the letter R. Its sides are glued.' });
   const say = el('p', { class: 'say', 'aria-live': 'polite' });
   const x = c => X0 + S * (c - 0.5), y = r => Y0 + S * (r - 0.5);
 

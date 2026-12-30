@@ -2,7 +2,7 @@
 from math import cos, hypot, pi, sin
 
 import kit
-from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
 from sums import SIZE, step
 
 FOIL, PEEL, LIGHT, WARM = '#d9dde1', '#e8963a', '#bcd3ec', '#f3cfa6'
@@ -15,20 +15,20 @@ TEXT = {
         titles=['Four flat strips with arrows at the ends and dashed lines for the scissors',
                 'A long ring with four half turns, and a short orange Möbius strip that hangs in a long blue ring',
                 'A sheet with two halves that become one long ring, and a sheet with three stripes that become a long ring and a short one',
-                'The cat runs with an orange paper ring round its neck, a long blue ring hangs in it, and Oliver runs behind',
+                'The cat sits with an orange paper ring round his neck, a long blue ring hangs in it, and Alice and Oliver stand behind',
                 'Four boards of five by five squares with arrows on their sides. On each one the letter R leaves on the right in row 2 and comes in on the left',
                 'A round sheet of foil with a blue border, and an orange wrapped in foil with a blue cap round one point',
                 'A map with a dashed line down the middle, and a letter with a red seal']),
     'vi': dict(
         rings=['1  không xoắn', '2  xoắn nửa vòng', '3  xoắn hai lần nửa vòng', '4  xoắn nửa vòng'], long='một vòng, dài gấp đôi', two='hai vòng móc vào nhau',
-        sheet='trên tờ giấy', laid='các vòng, trải phẳng ra', upper='nửa trên', lower='nửa dưới', over='nửa dưới, lật ngược', top='trên', middle='giữa', bottom='dưới', flip='dải dưới, lật ngược',
+        sheet='trên tờ giấy', laid='các vòng, trải phẳng ra', upper='nửa trên', lower='nửa dưới', over='nửa dưới, lật ngược', top='băng trên', middle='băng giữa', bottom='băng dưới', flip='băng dưới, lật ngược',
         worlds=['mặt trụ', 'dải Möbius', 'mặt xuyến', 'chai Klein'], wall='tường', disc='tấm giấy bạc tròn', ball='bọc quanh quả cam', rim='cả vành, một điểm',
-        left='vương quốc trái', right='vương quốc phải', whose='đường của ai?', dear='Thưa giáo sư,',
+        left='vương quốc trái', right='vương quốc phải', whose='đường này thuộc bên nào?', dear='Thưa giáo sư,',
         titles=['Bốn dải giấy phẳng có mũi tên ở hai đầu và đường nét đứt cho kéo',
                 'Một vòng dài có bốn lần xoắn nửa vòng, và một dải Möbius ngắn màu cam móc vào một vòng dài màu xanh',
-                'Tờ giấy có hai nửa thành một vòng dài, và tờ giấy có ba dải thành một vòng dài và một vòng ngắn',
-                'Con mèo chạy với chiếc vòng giấy cam quanh cổ, một vòng dài màu xanh móc theo, Oliver chạy phía sau',
-                'Bốn bàn năm nhân năm ô có mũi tên trên các cạnh. Trên mỗi bàn, chữ R ra ở bên phải hàng 2 và vào ở bên trái',
+                'Tờ giấy có hai nửa thành một vòng dài, và tờ giấy có ba băng thành một vòng dài và một vòng ngắn',
+                'Con mèo ngồi với chiếc vòng giấy cam quanh cổ, một vòng dài màu xanh móc theo, Alice và Oliver đứng phía sau',
+                'Bốn bàn cờ năm nhân năm ô có mũi tên trên các cạnh. Trên mỗi bàn cờ, chữ R ra ở bên phải hàng 2 và vào ở bên trái',
                 'Tấm giấy bạc tròn có viền xanh, và quả cam bọc giấy bạc có chỏm xanh quanh một điểm',
                 'Bản đồ có đường nét đứt ở chính giữa, và lá thư có dấu sáp đỏ']),
 }
@@ -129,7 +129,7 @@ def draw(lang, t, num):
     # 2 what the scissors leave
     s = Sheet(700, 300)
     bodies(s, 170, 135, 108, [(ring(1.2, .3, 4, .5), '#8fb8e6', '#dfeaf6')], (.5, .95))
-    bodies(s, 505, 135, 100, [(ring(1.2, .21, 4, .5), '#8fb8e6', '#dfeaf6'), (ring(.6, .21, 1, .3, 1.2), '#f0a45a', '#f0a45a')], (.6, .95))
+    bodies(s, 505, 135, 100, [(ring(1.2, .21, 4, .5), '#8fb8e6', '#dfeaf6'), (ring(.6, .24, 1, 1.05, 1.2), '#f0a45a', '#f0a45a')], (.6, .95))
     s.text(170, 285, t['long'], bold=True)
     s.text(520, 285, t['two'], bold=True)
     done(s)
@@ -184,8 +184,7 @@ def draw(lang, t, num):
             continue
         s.path(d, stroke=INK, width=14, extra='stroke-linecap="round"')
         s.path(d, stroke='#8fb8e6' if d == blue else '#f0a45a', width=11, extra='stroke-linecap="round"')
-    for y in (50, 72, 94):
-        s.line(300 + y, y, 370 + y, y, PALE, 4)
+    s.h, s.body = 190, ['<g transform="translate(0 -56)">', *s.body, '</g>']
     done(s)
 
     # 5 four boards

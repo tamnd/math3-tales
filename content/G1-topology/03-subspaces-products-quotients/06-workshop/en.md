@@ -1,5 +1,5 @@
 ---
-title: The Ring That Would Not Fall in Two
+title: Cutting a Ring in Two
 form: 2
 ---
 
@@ -14,11 +14,11 @@ It was Möbius's last evening. The professor had cleared his desk down to the wo
 You need four strips of paper, three fingers wide and as long as your arm, sticky tape, a pencil and scissors.
 
 1. Draw the lines for the scissors first, while the strips are flat. Three strips get a line along the middle. The last one gets two lines, at one third and at two thirds of its breadth.
-2. Close each strip to a ring. The first ring is plain. For the second one, turn one end over before you join the ends: that is one half turn, and you have a Möbius strip. The third ring, with two half turns, looks twisted, but front meets front again. The last ring is a Möbius strip like the second.
+2. Close each strip to a ring. The first ring is plain. For the second one, turn one end over before you join the ends: that is one half turn, and you have a Möbius strip. For the third ring turn the same end over twice, both times in the same direction. It looks twisted, but front meets front again. The last ring is a Möbius strip like the second.
 3. Put tape right across the joint, on both faces. Otherwise the scissors open the seam.
 4. Fold the paper a little on the line, make a small cut, put the point of the scissors in and follow the line until you come back to where you began. On the last ring you will go round twice, and one line will turn out to be both.
 
-![Figure 1. The four strips before the ends are joined. The arrows show how the ends meet, and the dashed lines are for the scissors.](figs/01-en.svg)
+![Figure 1. The four strips before the ends are joined. The arrows show how the ends meet, and the dashed lines are for the scissors. Strips 1 and 3 have the same arrows. That is no mistake: see puzzle 6.](figs/01-en.svg)
 
 Now write down your guess for each ring: how many pieces, and how long? Do not read on before you have cut. The paper gives a better answer than this page.
 
@@ -39,17 +39,17 @@ With three stripes the same rule gives the rest. The top stripe goes on as the b
 
 ![Figure 3. What the arrows do with two halves and with three stripes. Pieces of one colour are one ring.](figs/03-en.svg)
 
-So the sheet with its arrows tells you how many pieces there will be, and how many edges each of them has. It does not tell you that the two rings hang in each other. That is not a property of the rings. It is about how they lie in our room, and a person who lives inside one of them never finds out.
+So the sheet with its arrows tells you how many pieces there will be, and how many edges each of them has. The long ring has two: the old edge of the strip, and the edge that the scissors made. The sheet does not tell you that two rings hang in each other, or that the long ring has four half turns in it. (Those you can count: cut it open across, and turn one end until the strip lies flat.) Such things are about how the rings lie in our room, and a person who lives inside one of them never finds out.
 
-The cat Euclid found out. He had put his head through the short ring, and when Alice reached for it, he left with it. The long ring left too. He looked round, saw something running after him, and ran faster, twice round the desk, through the kitchen and up the curtain. Oliver brought back all three.
+The cat Euclid found out. He had put his head through the short ring, and when Alice reached for it, he left with it. The long ring left too. He looked round, saw something running after him, and ran faster, twice round the desk, through the kitchen and up the curtain. Oliver brought back the cat and both rings.
 
-![Figure 4. The cat has taken one ring.](figs/04-en.svg)
+![Figure 4. The cat has taken one ring. He has not looked round yet.](figs/04-en.svg)
 
 ### Second experiment: a letter goes for a walk
 
 You need squared paper and a thin piece of paper on which you can see the pencil through the back. Draw a board of $5$ by $5$ squares. On the thin piece write a large R, and go over it on the back, so that the back shows an R in the mirror.
 
-The board is a sheet with arrows, and you choose the arrows. That is to say, you choose the world. The R stands in the middle, in row 3 and column 3, and goes one square at a time.
+The board is a sheet with arrows, and with the arrows you choose the world. The R stands in the middle, in row 3 and column 3, and goes one square at a time.
 
 - **All four worlds:** who leaves on the right comes in on the left, and the other way round.
 - **Cylinder and torus:** the row stays the same.
@@ -59,12 +59,12 @@ The board is a sheet with arrows, and you choose the arrows. That is to say, you
 
 Let the R walk straight on to the right until it is home. In which worlds does it come home as its own mirror image? How far must it go before it is an ordinary R again? And if you let it start in row 2?
 
-Then play in pairs. One of you thinks of a world and moves the letter by its rules. The other one only says "right", "left", "up" or "down", and has to name the world. *What is the smallest number of moves with which you can always tell the four worlds apart?*
+Then play in pairs. One of you thinks of a world and moves the letter by its rules. The other one only says "right", "left", "up" or "down". After each move the first one tells the row, the column and "R" or "mirror", or says "wall". The other one has to name the world. *What is the smallest number of moves with which you can always tell the four worlds apart?*
 
 ::: {.play #walking-letter}
 ![Figure 5. The four boards. The grey letter leaves on the right in row 2, and the blue one shows where and how it comes in.](figs/05-en.svg)
 
-On paper: the thin R is your piece, and the list of rules above is the machine. Write down the row, the column and "R" or "mirror" after each move. The answers are at the end of the puzzles.
+On paper: the thin R is your piece, and the rules above take the place of the program. Write down where it is after each move. The answers are at the end of the puzzles.
 :::
 
 A letter that comes home as its own mirror image has met no mirror on the way. Each single step was an ordinary step. In such a world a glove for the right hand can go for a walk and come home as a glove for the left hand. Nobody who lives there can say, once and for all, which hand is the right one. On a cylinder or a torus this never happens, whatever way you go, because no side of these sheets turns anything over.
@@ -103,7 +103,7 @@ Now cut other papers and close them in other ways. Guess first, with a finger ov
 5. The sheet of the Klein bottle has opposite arrows on the left and right and equal arrows above and below. This time cut it along only one level line, at half its height. How many pieces do you get, and what are they?
 6. Oliver says that the third ring, with two half turns, is not a cylinder, because he cannot untwist it. Alice says that it is homeomorphic to one. Who is right?
 7. Lay a paper ring flat, so that its front half lies on its back half. The group with two members, "do nothing" and "swap front and back", moves the points of the circle. What is the orbit space?
-8. Can the string $[0,1]$ be made a topological group by some clever way of putting two points together? Take away the point 0 and look at the rest. Then take away the point $\frac12$.
+8. Can the string $[0,1]$ be made a topological group by some clever operation on its points? Take away the point 0 and look at the rest. Then take away the point $\frac12$.
 
 ::: {.answers}
 **Answers.**
@@ -137,7 +137,7 @@ If the R starts in row 2 of the Möbius strip or of the Klein bottle, it is in r
 | The ice cream | He weaves $X\times Y$ | a union of rectangles $U\times V$ | with infinitely many factors, only finitely many conditions |
 | The arrows | He glues edges, $X/{\sim}$ | the whole share on the sheet is open | half a pond at the seam is not enough |
 | The bowls | He sews $X$ to $Y$ by a map $f$ | its share is open in both cloths | one single point left open makes two inns |
-| The wheel | A group glues, $X/G$ | all copies on the tape, together, are open | a group like $\mathbb Q$ glues too much |
+| The wheel | A group glues, $X/G$ | the set of all its places on the tape is open | a group like $\mathbb Q$ glues too much |
 
 Under the table Alice wrote: "First ask what the points are. Then ask which sets are open. Then you may take the scissors." And Möbius wrote something below it, for all apprentices.
 
@@ -150,9 +150,9 @@ Under the table Alice wrote: "First ask what the points are. Then ask which sets
 |     And scissors, and no clue.
 |
 | I cut one nearer to the side,
-|     And round it twice I went.
-| Two rings came out, and they were tied:
-|     Where one went, both ones went.
+|     And round I went, and round.
+| Two rings came out, and they were tied
+|     With neither string nor sound.
 |
 | At last I took a pen to draw
 |     The arrows, left and right.
