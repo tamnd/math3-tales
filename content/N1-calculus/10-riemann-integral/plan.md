@@ -1,91 +1,57 @@
 # Plan: The Meadow with One Crooked Side
 
-N1, Chapter 10, sections 10.1 to 10.8. This page is for writers. It tells the end.
+N1, Chapter 10, sections 10.1 to 10.8 and the workshop. This page is for writers. The place is a meadow between a straight road and the Long River. The only guest is Mrs Rood, the surveyor, who sells the meadow for the Road Office. Professor Abel buys it. The question of the chapter: how large is a meadow, if one of its sides is crooked?
 
-| Line | Answer |
-| --- | --- |
-| Trouble | The town has eaten its last flour, and it wants to sow barley. The only ground without snow is a meadow by the river, and it is for sale by the square metre. Three sides are straight and the fourth is the river. The buyer has measured it from inside and the seller from outside, and they are far apart |
-| Clock | Somebody has wetted the barley on Sunday, so it is waking up. It must be in the ground on Saturday at noon, or it is only good for soup |
-| Mystery | What is the size of a thing with a crooked side? And the second letter asks: "And how much has gone by?" |
-| Low point | 10.7. In the evening Oliver leaves one strip much too wide. One corner stays without seed, and the goat has eaten the rest |
-| Rescue | The two measures meet, for each difference that the judge can name. Then there is one number between them and no other |
-| Tool | A number that is squeezed from inside and from outside |
-| Door riddle | It is printed over 10.1. The answer is an area |
-| Way out | On Saturday the town pays. The clerk has no form left, so he writes on the back of a note from the archive of the gauge. On the front stand two columns, "how fast" and "how much", and nobody knows how they belong together. This opens Chapter 11 |
+## The place
 
-## The meadow
+The road is the axis, and x is the number of metres from the gate. The meadow is 100 metres long. Its depth, from the road to the river at a right angle, is 20 + x²/100 metres: 20 at the gate, 45 in the middle, 120 at the far end. Its area is 5333⅓ square metres. The price is 3 crowns for 100 square metres, so the meadow costs 160 crowns.
 
-It lies behind the bakery, on the south side of the town. The baker has thrown his ashes on it all winter, and dark snow melts first. The road is the straight side below, and it is 100 metres long. The fence at the gate is 20 metres long, and the fence at the far end is 120 metres. The fourth side is the river. At $x$ metres from the gate the river is
+On the other side of the road lies a garden 60 metres long with the depth x(60 − x)/100. It is 9 metres deep in the middle and has 360 square metres. The bank of earth in 10.6 has the same rule in decimetres.
 
-$$f(x)=20+\frac{x^2}{100}$$
+Boards measure from inside and are orange. Sheets measure from outside and are blue with a broken line. The file `meadow.py` has the numbers and the pictures that the tales share.
 
-metres away from the road. Every ten metres that is 20, 21, 24, 29, 36, 45, 56, 69, 84, 101 and 120. The size is $5333\frac13$ square metres. The price is three crowns for a hundred square metres, so the meadow costs 160 crowns.
+## The knowledge list
 
-| Equal strips | From inside | From outside | Doubt |
+| Section | Idea | Wrong belief | Scene |
 | --- | --- | --- | --- |
-| 1 | 2,000 | 12,000 | 10,000 |
-| 4 | 4,187.5 | 6,687.5 | 2,500 |
-| 5 | 4,400 | 6,400 | 2,000 |
-| 10 | 4,850 | 5,850 | 1,000 |
-| 100 | 5,283.5 | 5,383.5 | 100 |
-| 1,000 | 5,328.335 | 5,338.335 | 10 |
+| 10.1 | Boards inside are never too large, sheets outside are never too small | One of the two must be wrong | Two prices for one meadow |
+| 10.1 | The middle of the two is a guess | The middle is the fair answer | Oliver's middle moves when the strips are cut |
+| 10.1 | The doubt is one strip wide and as high as the last sheet minus the first board, so it gets as small as one likes | More strips only change the numbers | Each sheet is as deep as the next board |
+| 10.1 | At most one number lies between all boards and all sheets, and the third of the square does | A third is read off the table | The skin of a cube |
+| 10.1 | That the crooked thing has an area is the definition, not a discovery | Area is there before anybody defines it | The gap named in the mathematical secret |
+| 10.2 | Partition, lower sum, upper sum | The strips must be equal | Two rows of posts, white and red |
+| 10.2 | The shallowest and the deepest place can lie inside a strip, and the shallowest need not exist | They are always at the posts | The garden, and a corner with a gatepost |
+| 10.2 | One more post raises the boards and lowers the sheets | More posts are always better, also in another row | A post at 80 |
+| 10.2 | No board sum is above any sheet sum, also for two different rows | Clumsy posts can turn the order round | All posts of both rows together |
+| 10.3 | Lower and upper integral as least upper and greatest lower bound | The best board sum is reached | Two crowds on the price line |
+| 10.3 | Integrable means that the two are equal, and the sign of the integral | The two prices become equal with enough posts | Mrs Rood will sign when they are the same |
+| 10.3 | The criterion with a named difference, both directions, and the order of the moves | One row of posts settles it for all | One crown, one penny |
+| 10.3 | The sums come near slowly | Ten times the work gives ten times the digits | A table of prices |
+| 10.4 | If the depth only grows, the errors stack in one column | One needs a formula for the river | Oliver tidies the leftover pieces |
+| 10.4 | No continuity is needed there, also with infinitely many steps | A jump spoils the area | A staircase without a last step |
+| 10.4 | If the edge is continuous on a closed piece, one width of strip serves everywhere | A hill needs its own trick | The garden, with a level of trust: uniform continuity |
+| 10.4 | It fails when the depth has no bound | Continuous is enough | A ditch at the gate |
+| 10.5 | Pieces add up, also in any order of the ends | The walk back also counts as plus | Three buyers |
+| 10.5 | Sums and multiples of functions | The lowest of a sum is the sum of the lowest | A field with a slanting path |
+| 10.5 | Land below the road counts as a debt, and the integral of the size does not | Less than nothing cannot be an area | The garden that is owed |
+| 10.5 | A deeper meadow has no smaller area | | Two rivers |
+| 10.6 | The mean of a function is the height of the level rectangle | The mean of the highest and the lowest, or of the table | A bank of earth for a bowling green |
+| 10.6 | A continuous function takes its mean somewhere, perhaps twice | The place is in the middle | Where nobody has to dig |
+| 10.6 | With a jump the mean may be taken nowhere | | A terrace |
+| 10.6 | A mean with weights | The mean price is the mean of the prices | Land that is cheaper far from the gate |
+| 10.7 | Riemann sums with any points lie between boards and sheets | One must find the shallowest place | Oliver measures where he sits |
+| 10.7 | The widest strip decides, not the number of posts | A thousand posts are enough | One wide strip |
+| 10.7 | If the area exists, all choices come to it, with the reason | One good choice proves that the area exists | A good row inside a fine row |
+| 10.7 | Limits of sums read as integrals | | A sum of fractions |
+| 10.8 | Dirichlet's function has no Riemann integral | Finer posts always help | A blade of grass at each fraction |
+| 10.8 | The fractions can be covered with as little as one likes | Dense means much | Ribbons that are halved |
+| 10.8 | Thomae's function has an integral, although it jumps at each fraction | Too many jumps spoil it | Shorter blades |
+| 10.8 | Lebesgue's criterion, told on trust | | A table of four meadows |
+| 10.8 | A limit of integrable functions need not be integrable | | One blade more each day |
+| 10.9 | Three experiments: squares on a plate, four posts, a tray of rice | | The Road Office wants an account |
 
-The *doubt* is the outside measure less the inside one. For $n$ equal strips it is $10{,}000:n$.
+## What the chapter leaves out
 
-## The other numbers
-
-- **The seed.** There are 27 jugs of barley in the sack, measured with the five-litre jug from F1. One jug is enough for 200 square metres, so all of it is enough for 5,400. Nobody knows on Monday whether that will do. With 75 strips one cannot see it yet, and with 76 one can.
-- **The piece below the road (10.5).** Ulsemm once ploughed across the road, into land of the town. At $x$ metres from the gate the piece goes $x(60-x):100$ metres deep, from 0 to 60. Every ten metres that is 0, 5, 8, 9, 8, 5, 0. It has 360 square metres, and it counts as a debt. So $4973\frac13$ square metres are paid, and that is 149.20 crowns, or 149 crowns and one loaf.
-- **The running measure (10.5).** From the gate to 30 metres there are 690 square metres, to 60 there are 1,920, and to the end $5333\frac13$.
-- **The hump (10.6).** The seed bed along the road is 30 metres long, and its ground is $1+x-0.3x^2$ metres above the river, with $x$ in tens of metres. That is 1, 1.7, 1.8 and 1.3. Level it is 1.6. The ground has this height already at 7.85 and at 25.49 metres.
-- **The bare corner (10.7).** The last strip goes from 80 to 100, and Oliver measures it at 80. So he counts 1,680 square metres for $2026\frac23$. There is no seed for $346\frac23$ of them.
-
-- **The posts of Edmund (10.2).** They stand at 18, 36, 54, 63, 72, 81 and 90 metres. His rod says one metre at 90 centimetres, so on his paper they are at 20, 40, 60, 70, 80, 90 and 100. An honest rod gives 4,778.3 from inside and 5,959.74 from outside. All 15 posts together give 4,958.32 and 5,730.68.
-
-## The chain
-
-| Day | Tale | What happens | Then |
-| --- | --- | --- | --- |
-| Monday | 10.1 From Inside and from Outside | The clerk lays boards that stay in the meadow, and Ulsemm spreads cloths that cover it. Oliver takes the middle, and nobody can say how wrong that is. Alice sees that both of them are right, and that narrower strips bring the two together | so there are two numbers, 4,850 and 5,850. The seed is enough for 5,400 |
-| Tuesday | 10.2 The Fence Posts | Edmund sells Ulsemm a paper: at least 5,899 square metres, from inside. His posts stand at other places than theirs. Oliver puts all the posts into one fence, and the paper falls. Then Alice finds that the rod of Edmund is ten centimetres too short | so no price from inside is ever above a price from outside |
-| Wednesday | 10.3 The Two Prices Meet | The judge names a doubt, and the children name the posts. Alice throws out one number after the other, and one stays | so the contract has its number, if the river keeps to the rule of the eleven posts |
-| Thursday morning | 10.4 The Staircase and the Hill | The judge asks who has told the river the rule. Oliver must put the waste of the cloth into a narrow cupboard, and it fills exactly one strip | so a side that only rises needs no rule. "Granted" |
-| Thursday afternoon | 10.5 The Meadow Is Cut and Sold | Three families share the meadow. Oliver finds the piece in the middle without measuring it. The piece below the road counts as a debt, and the one who walks home gets the opposite of everything | so the price is 149 crowns and a loaf |
-| Friday morning | 10.6 The Level Meadow | Two diggers must level the seed bed and do not know how high. Alice finds the height, and also the two places that nobody has to touch | so the bed is level, and the snowdrops stay |
-| Friday evening | 10.7 Any Point Will Do | Oliver is tired and measures each strip where he happens to stand. It comes out right. Then he leaves one strip as wide as four | so one corner is bare. It is a loss |
-| Saturday | 10.8 The Meadow Nobody Could Buy | Edmund offers a meadow for the bare corner. Oliver stands where he likes and finds a whole meadow. Alice stands where she likes and finds nothing | so the judge says "Not granted", the town pays for the true meadow, and Chapter 11 begins |
-
-The batons are the jug (10.1), a paper of Edmund (10.2), slips from the judge (10.3), the waste of the cloth (10.4), the running measure on a ribbon (10.5), the snowdrops (10.6), the ribbon with the evening marks (10.7) and the note from the archive (10.8).
-
-## Who finds what
-
-| Tale | Who finds the idea | Who is wrong |
-| --- | --- | --- |
-| 10.1 | Alice | Oliver, who takes the middle |
-| 10.2 | Oliver | Oliver, who puts the new posts where they do not help. And Alice, who thinks that two different fences cannot be compared |
-| 10.3 | Alice, that all other numbers fall out. Oliver, how many strips one needs | Alice, who believes the middle of ten strips |
-| 10.4 | Oliver, when he puts the waste away | The judge, a little. And Alice, who is afraid of steep places |
-| 10.5 | Oliver | Oliver, who adds the debt, and Ulsemm on the way home |
-| 10.6 | Alice | The short digger, who takes the middle of high and low |
-| 10.7 | Oliver | Oliver. It is a loss |
-| 10.8 | Alice | Oliver, whose good rule from Friday does not hold here |
-
-## New people
-
-- **Ulsemm**, the seller, a woman of about seventy with a goat that has no name. She has sown the meadow forty times, and now her knees are against it. She gives nothing away, and she takes nothing that is not hers. So she measures from outside, and she is glad when the number gets smaller for a good reason. The name is made of the sounds of the river people. A search of Wikipedia and of Bing on 2026-12-29 found nobody with it.
-- **The clerk** measures for the town. He is afraid of paying for water, and so he measures from inside.
-- The judge Jolumm has a second window, on the side of the meadow. Quilsev the copyist, the baker, the watchman and the two diggers come back. The diggers have no names. One is long and one is short.
-- Edmund of this land rents out measuring rods and shovels by the half hour. The rods get a little shorter every year.
-
-## Things that must agree
-
-- The volume plan speaks of two buyers. Here one side buys and the other sells, because then each has a reason for the way of measuring.
-- In 10.1 to 10.3 the size is never said before the tale has found it. In 10.1 the last word is "between 4,850 and 5,850".
-- *Nearly* must have a number, as the law of the town asks. "Nearly 5,350, at most 500 wrong."
-- To name a doubt and to find the posts is a bet between two people. The exact form with ε and δ comes in N3.
-- That the running measure has a speed is the business of Chapter 11. In 10.5 it is only a ribbon. The note of 10.8 says "how fast" and "how much", and nobody explains it.
-- The one rope length for a whole slope is from 6.4. Oliver may remember it in 10.4.
-- The mad pen of 5.6 writes the meadow of 10.8. Oliver remembers it too late.
-- The purse of the children is empty since 8.8. They work for their food.
-- The number of the stake is 128, and only the last scene of 10.8 says it.
-- 11.1 begins on Monday in the archive of the gauge.
+- The proof that a continuous function on a closed interval is uniformly continuous. Tale 10.4 uses it and says so.
+- The proof of Lebesgue's criterion and of the theorem about bounded limits. Tale 10.8 says so.
+- The way to an area without strips. This is the question that opens Chapter 11.

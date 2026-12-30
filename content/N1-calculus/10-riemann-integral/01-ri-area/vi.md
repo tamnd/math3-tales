@@ -1,223 +1,194 @@
 ---
 title: Đo từ trong, đo từ ngoài
+form: 2
+quote: "Cái gì đứng yên và có góc thì tôi đo được hết."
+by: "Bà Rood, người đo đất, lưng quay về phía sông"
 ---
 
-::: riddle
-| Người ta cắt, quét, sơn tôi,
-| mà không nhấc nổi tôi rời mặt sân.
-| Hai tôi đặt sát thật gần
-| thì ra một, lớn hơn phần mỗi tôi.
+Cánh đồng rao bán theo mét vuông, mà không ai nói được nó có bao nhiêu mét vuông. Ba cạnh thì chẳng có gì phải bàn. Mặt trước là con đường, thẳng băng, dài $100$ mét. Ở cổng có một hàng rào vuông góc với đường, dài $20$ mét. Ở đầu kia có một hàng rào nữa, dài $120$ mét. Cạnh thứ tư là sông Dài, và xưa nay chưa ai dặn con sông phải chảy cho thẳng. Một cánh đồng rộng bao nhiêu, nếu có một cạnh bị cong?
 
-*Chương 10. Cánh đồng có một cạnh cong*
+Giáo sư Abel muốn mua cánh đồng để có chỗ ngồi nghĩ ngoài trời. Giá là $3$ đồng vàng cho $100$ mét vuông. Người đứng ra bán thay cho Sở Đường Bộ là bà Rood, người đo đất. Bà mở chiếc bàn gấp, trải ra một tờ giấy có hai chữ "Diện tích" và "Giá tiền". Rồi bà nhìn con sông một lúc lâu và đậy nắp bút lại.
+
+## Những thứ đo được
+
+Một mét vuông là một viên gạch vuông có cạnh một mét. Hình chữ nhật dài $100$ mét, sâu $20$ mét thì lát hết $2000$ viên như thế. Tam giác là một nửa hình chữ nhật, và hình nào chỉ có cạnh thẳng cũng cắt được thành các tam giác. Nhưng chẳng tam giác nào có cạnh cong. Cắt nhỏ đến mấy thì dọc bờ sông vẫn còn sót lại vài mẩu vụn.
+
+Dù sao bà Rood vẫn đo được **chiều sâu** của cánh đồng, tức là quãng từ đường ra tới sông, đo vuông góc với đường. Cứ hết một phần tư con đường bà lại căng một sợi dây, còn cậu Oliver đọc số mét.
+
+| Số mét tính từ cổng | 0 | 25 | 50 | 75 | 100 |
+|---|---:|---:|---:|---:|---:|
+| Chiều sâu, mét | 20 | 26,25 | 45 | 76,25 | 120 |
+
+![Hình 1. Cánh đồng, phía dưới là đường, phía trên là sông. Ở cổng cánh đồng sâu 20 mét, ở đầu kia 120 mét, và từ đầu này sang đầu kia nó chỉ có sâu thêm.](figs/01-vi.svg)
+
+## Ván và vải
+
+Cô bé Alice đo cho người mua. Cô chia cánh đồng thành bốn dải, dải nào cũng rộng $25$ mét, rồi đặt vào mỗi dải một tấm ván. Ván hình chữ nhật, nên cô biết ngay diện tích. Tấm ván bắt đầu từ đường và vươn ra phía sông xa hết mức, miễn là không thò ra mặt nước. Giáo sư sẵn lòng trả tiền cho ván, vì dưới ván chắc chắn là đất.
+
+Bà Rood đo cho người bán, và bà lấy vải trải giường. Bà cũng dùng bốn dải ấy. Nhưng tấm vải nào của bà cũng trải tới tận ngọn cỏ xa nhất trong dải, thành ra một góc vải thõng xuống sông. Dưới vải là toàn bộ cánh đồng, cộng thêm một ít nước.
+
+![Hình 2. Cùng bốn dải đất, đo hai lần. Tấm ván sâu bằng dải đất ở cọc bên trái, tấm vải sâu bằng dải đất ở cọc bên phải.](figs/02-vi.svg)
+
+Ở dải thứ nhất, ván sâu $20$ mét, vải sâu $26{,}25$ mét. Ở dải cuối cùng, ván sâu $76{,}25$ mét, vải sâu $120$ mét. Tất cả các tấm ván che được
+
+$$25\cdot(20+26{,}25+45+76{,}25)=4187{,}5$$
+
+mét vuông, còn các tấm vải che
+
+$$25\cdot(26{,}25+45+76{,}25+120)=6687{,}5.$$
+
+Cứ $3$ đồng vàng một trăm mét vuông mà tính, Alice trả khoảng $126$ đồng, bà Rood đòi khoảng $201$ đồng. Vậy ai sai?
+
+Không ai sai cả. Hai người chỉ dùng ba điều mà ai cũng trông đợi khi nói đến chuyện rộng hẹp. Hình chữ nhật thì lấy dài nhân rộng. Mảnh nào nằm gọn trong mảnh khác thì không rộng hơn mảnh kia. Cắt một hình thành nhiều mảnh thì cộng các mảnh lại được đúng hình ban đầu. Độ rộng của một mảnh đất phẳng gọi là **diện tích** của nó, và diện tích cánh đồng này ta viết là $A$. Ván nằm trong cánh đồng, cánh đồng nằm trong vải. Vậy
+
+$$4187{,}5\le A\le6687{,}5,$$
+
+mà chẳng ai phải đo thứ gì cong. Còn chuyện một cánh đồng cong quả thật có con số $A$ như thế thì cả hai đều tin sẵn, không hỏi lại.
+
+## Con số ở giữa
+
+Oliver giải quyết vụ này bằng cách lấy số ở giữa. Chính giữa hai số kia là $5437{,}5$. Thế là công bằng cho cả hai bên, và cậu viết luôn vào tờ giấy, dưới chữ "Diện tích".
+
+Sau đó người ta cưa ván, cắt vải, và bây giờ có mười dải, mỗi dải rộng $10$ mét. Ván cộng lại được $4850$, vải cộng lại được $5850$. Số ở giữa là $5350$. Từ nãy đến giờ cánh đồng có nhúc nhích đâu, mà số ở giữa thì đã chạy đi chỗ khác. Đến khi chia thành một trăm dải thì số ấy lại chạy nữa.
+
+| Số dải | Ván | Vải | Số ở giữa | Vải trừ ván |
+|---:|---:|---:|---:|---:|
+| 4 | 4187,5 | 6687,5 | 5437,5 | 2500 |
+| 10 | 4850 | 5850 | 5350 | 1000 |
+| 100 | 5283,5 | 5383,5 | 5333,5 | 100 |
+| 1000 | 5328,335 | 5338,335 | 5333,335 | 10 |
+
+![Hình 3. Ở mỗi hàng, diện tích nằm đâu đó trên thanh xám giữa ván và vải. Dấu chéo là số ở giữa, sang hàng khác thì nó lại dời chỗ.](figs/03-vi.svg)
+
+Vậy số ở giữa chỉ là đoán mò, mà giữa ván và vải thì còn khối số khác đoán cũng hay chẳng kém. Trong bảng, thứ tin được là hai đầu của mỗi thanh.
+
+::: {.verse}
+**Số ở giữa của Oliver**
+
+| Ván rằng ít, vải rằng nhiều,
+| Oliver thấy chia đều là hay.
+| Lấy con số giữa chép ngay,
+| treo lên cột cổng, gió bay mặc lòng.
+|
+| Cưa thêm ván, cắt vải xong,
+| sông nằm yên chỗ, cỏ đồng yên theo.
+| Chỉ riêng số giữa tụt vèo,
+| lần này viết phấn, dễ treo dễ chùi.
 :::
 
-::: sofar
-**Chuyện đã qua.** Người đưa thư đã từ trên lều đi xuống, dọc theo sáu mươi cái cọc mới, và mang theo lá thư thứ hai. Trong thư chỉ có một câu: *Thế đã trôi qua bao nhiêu rồi?* Hai anh em không hiểu câu ấy nghĩa là gì. Còn thị trấn Sắp Đến thì đã ăn hết chỗ bột mì cuối cùng, và nó đang hỏi một câu nghe gần giống hệt. Có bao nhiêu?
+## Phần còn ngờ bé lại được
+
+Cột cuối của bảng cho biết ta còn phải ngờ bao nhiêu mét vuông. Càng xuống dưới, phần còn ngờ càng bé, và chẳng cần cộng trừ cũng thấy vì sao. Bạn nhìn lại hình 2. Tấm vải ở dải thứ nhất sâu đúng bằng tấm ván ở dải thứ hai. Tấm vải ở dải thứ hai sâu bằng tấm ván ở dải thứ ba, và cứ như thế. Cho nên khi lấy vải trừ ván, mọi thứ khử nhau hết, chỉ còn tấm vải cuối cùng và tấm ván đầu tiên. Hai tấm này chênh nhau $120-20=100$ mét, và cả hai đều rộng bằng một dải.
+
+![Hình 4. Tấm vải nào cũng sâu bằng tấm ván kế tiếp. Chỉ có tấm vải cuối cùng và tấm ván đầu tiên là không có cặp.](figs/04-vi.svg)
+
+Chia đều thành $n$ dải thì mỗi dải rộng $\frac{100}n$ mét. Vậy phần còn ngờ là $100\cdot\frac{100}n=\frac{10\,000}n$ mét vuông. Với mười dải thì được $1000$, đúng như trong bảng. Có hơn $10\,000$ dải thì chưa tới một mét vuông. Bạn đòi bé đến đâu, nó cũng xuống được dưới mức ấy.
+
+Từ đó suy ra một điều mà Oliver thấy còn thích hơn cả số ở giữa. Giả sử có hai số khác nhau cùng nhận mình là diện tích. Hai số ấy phải cách nhau một quãng, chẳng hạn nửa mét vuông. Nhưng khi có $20\,001$ dải thì phần còn ngờ bé hơn nửa mét vuông, giữa ván và vải không đủ chỗ cho cả hai. Một trong hai số bị đẩy ra ngoài. Cặp số nào cũng gặp cảnh ấy, dù sát nhau đến mấy. **Nằm giữa mọi lần đặt ván và mọi lần trải vải, có nhiều nhất là một số.**
+
+## Đó là số nào
+
+Nhưng có số nào như thế không, và nếu có thì là số nào? Trước hết Alice bỏ riêng phần dễ ra. Dọc suốt con đường có một dải thẳng sâu $20$ mét, rộng $2000$ mét vuông. Còn lại là một góc cong, ở cổng sâu $0$ mét, ở đầu kia sâu $100$ mét. Góc này nằm trong một hình vuông cạnh $100$ mét, và ở chỗ cách cổng $x$ mét thì sâu $\frac{x^2}{100}$ mét. Bà Rood đem công thức ấy thử với những sợi dây khác thì đều khớp. Chẳng hạn ở mét thứ $50$ được $25$, cộng với dải thẳng là $45$. Bà cho rằng ở quãng giữa các sợi dây, con sông cũng theo đúng công thức này.
+
+![Hình 5. Cánh đồng gồm một dải thẳng và một góc cong. Góc cong nằm trong một hình vuông cạnh 100 mét. Nó chiếm mấy phần hình vuông ấy?](figs/05-vi.svg)
+
+Ta lại chia góc cong thành bốn dải. Tại các cọc, nó chiếm $\frac0{16},\frac1{16},\frac4{16},\frac9{16},\frac{16}{16}$ chiều sâu của hình vuông, và mỗi dải rộng bằng một phần tư hình vuông. Nếu coi cả hình vuông là $4\cdot16=64$ phần thì các tấm ván chiếm $0,1,4,9$ phần, các tấm vải chiếm $1,4,9,16$ phần. Ván được $14$, vải được $30$. Đây toàn là số chính phương. Muốn cộng các số chính phương thì có một mẹo, và mẹo ấy dùng đến hình lập phương.
+
+Lấy một khối lập phương ghép bằng những viên gỗ nhỏ, mỗi chiều hai viên. Phải đắp thêm bao nhiêu để mỗi chiều thành ba viên? Phải bọc thêm một lớp vỏ ở ba mặt. Ba tấm $2\cdot2$ viên thì nằm lọt trong lớp vỏ ấy, nhưng dọc các cạnh còn thiếu mấy viên. Ba tấm $3\cdot3$ viên thì lại thừa, vì ở các cạnh chúng chồng lên nhau. Vậy lớp vỏ nằm giữa $3\cdot4$ và $3\cdot9$. Đếm ra thì nó có $27-8=19$ viên.
+
+![Hình 6. Khối lập phương lớn từ hai viên lên ba viên mỗi chiều. Lớp vỏ có 19 viên, nhiều hơn ba tấm 4 viên và ít hơn ba tấm 9 viên.](figs/06-vi.svg)
+
+Vẫn là trò ván với vải, và lớp vỏ nào cũng chơi được.
+
+| Dải | Ba lần tấm ván | Lớp vỏ | Ba lần tấm vải |
+|---:|---:|---:|---:|
+| 1 | 0 | 1 | 3 |
+| 2 | 3 | 7 | 12 |
+| 3 | 12 | 19 | 27 |
+| 4 | 27 | 37 | 48 |
+| cộng | 42 | 64 | 90 |
+
+Các lớp vỏ bọc lần lượt lên nhau thì thành cả khối lập phương, có $4\cdot4\cdot4=64$ viên. Số ấy lại đúng bằng số phần của hình vuông. Vậy ba lần ván thì ít hơn cả hình vuông, ba lần vải thì nhiều hơn. Nói cách khác, ván chiếm chưa tới một phần ba hình vuông, còn vải chiếm hơn một phần ba. Với $n$ dải thì hình vuông có $n\cdot n^2$ phần, khối lập phương có $n^3$ viên, và hai số ấy vẫn bằng nhau. Thế là với số dải nào, một phần ba cũng nằm giữa ván và vải, mà chỗ ấy chỉ đủ cho một số. Góc cong chiếm đúng một phần ba hình vuông.
+
+$$A=2000+\frac{10\,000}3=5333\tfrac13.$$
+
+Bà Rood mở nắp bút. Cứ $3$ đồng vàng một trăm mét vuông thì cánh đồng giá $160$ đồng vàng.
+
+## Còn dùng được ở đâu
+
+Con sông không nhất thiết phải lúc nào cũng chạy ra xa. Nếu sông lại gần rồi lại ra xa thì tấm ván phải dừng ở chỗ nông nhất của dải, tấm vải phải vươn tới chỗ sâu nhất, và hai chỗ ấy có thể nằm bất cứ đâu trong dải. Các dải cũng không cần rộng bằng nhau. Ván vẫn nằm gọn bên trong và vải vẫn trùm hết.
+
+![Hình 7. Con sông ra xa rồi quay lại, các dải rộng hẹp khác nhau. Tấm ván dừng ở chỗ nông nhất của dải, tấm vải vươn tới chỗ sâu nhất.](figs/07-vi.svg)
+
+Cũng không nhất thiết phải là cánh đồng. Giả sử một đoàn tàu rời ga, mỗi lúc một nhanh, và cứ mười giây có người ghi tốc độ một lần. Trong mỗi mười giây, tàu đi được ít nhất là bằng quãng đường tính theo tốc độ lúc đầu, và nhiều nhất là bằng quãng đường tính theo tốc độ lúc cuối. Lại là ván với vải. Bây giờ con đường là thời gian, chiều sâu là tốc độ, còn diện tích là quãng đường tàu đã chạy.
+
+## Con đường đã đi
+
+![Hình 8. Hai cách đo đều đúng, và việc mà hai cách cùng nhau làm được.](figs/08-vi.svg)
+
+::: {.verse}
+**Điều ta biết**
+
+| Ván nằm lọt trong cỏ,
+| cỏ ít nhất chừng này.
+| Vải trùm lên hết cỏ,
+| nhiều nhất là chừng đây.
+|
+| Dải càng cắt càng hẹp,
+| phần ngờ càng bé dần.
+| Hai số cùng chen đứng
+| thì một số hụt chân.
+|
+| Không cưa theo mép nước,
+| không uốn ván chút nào,
+| mà còn đúng một số
+| ván, vải đều cúi chào.
 :::
 
-Sáng thứ Hai, lúa mạch đã nhú những cái mũi trắng tí xíu.
-
-Nó nằm trong một cái bao ướt ở lò bánh, cả thị trấn đứng vây quanh. Đến tối Chủ nhật nó vẫn còn khô. Rồi bác gác đêm đi ngang qua, và bác thấy hình như nó khát nước.
-
-"Tôi có ý tốt mà," bác gác đêm nói. Bác đã bỏ cả hai cái mũ xuống.
-
-"Sáu ngày nữa là chúng dài chừng này," ông thợ bánh nói, và chìa một cái móng tay ra. Cái móng khá to. "Trưa thứ Bảy là phải nằm dưới đất rồi. Sau đó thì đụng vào là gãy, chỉ còn nấu cháo." Ông nhìn vào bao. "Đây là bánh của mùa đông năm sau. Không còn bao nào khác đâu."
-
-"Được bao nhiêu ạ?" Alice hỏi.
-
-Không ai biết. Thế là giáo sư Abel nhấc bó hoa ra khỏi cái bình năm lít lấy từ tàu hơi nước, còn Oliver thì đếm. Cái bình đi vào rỗng, đi ra đầy, hai mươi bảy lần.
-
-"Một bình gieo được hai trăm mét vuông," ông thợ bánh nói.
-
-"Vậy là đủ cho năm nghìn bốn trăm," Oliver nói. "Thế ruộng rộng bao nhiêu ạ?"
-
-Hỏi thế là hỏng rồi. Cứ nhìn cách mọi người cùng quay ra cửa sổ thì biết.
-
-## Hai tờ giấy
-
-Khắp Sắp Đến, tuyết vẫn còn cao bằng cái bàn. Chỉ có một chỗ không có tuyết, đó là cánh đồng sau lò bánh. Suốt mùa đông ông thợ bánh đổ tro ra đấy, vì gần. Tuyết sẫm màu thì tan trước. Bây giờ cỏ đứng dưới nắng, và có một con dê đứng trong cỏ.
-
-Cánh đồng có ba cạnh thẳng. Con đường chạy dọc bên dưới, đúng một trăm mét. Ở cổng có một hàng rào đi từ đường ra đến sông, dài hai mươi mét. Ở đầu kia cũng có một hàng rào, nhưng dài tới một trăm hai mươi mét, vì con sông không chịu chảy sát con đường. Nó lượn ra xa, lúc đầu chậm, rồi càng lúc càng nhiều. Cạnh thứ tư chính là con sông.
-
-"Bán đấy," bà cụ chủ con dê nói. Tên bà là Ulsemm. "Tôi gieo ở đây bốn mươi lần rồi, bây giờ hai đầu gối không chịu nữa. Ba xu một trăm mét vuông. Nhưng chưa trả tiền thì không hạt nào được xuống đất."
-
-"Thị trấn mua," bác thư ký tòa án nói. Hai bên tai bác, mỗi bên cài một cây bút chì. "Thị trấn muốn mua từ tối qua rồi. Chỉ vướng có thế này." Và bác giơ hai tờ giấy lên.
-
-Trên tờ này viết *4.187,5*. Trên tờ kia viết *6.687,5*.
-
-"Tờ này của tôi," bác thư ký nói. "Tôi cắm ba cái cọc bên đường, thế là được bốn dải, mỗi dải rộng hai mươi lăm mét. Vào mỗi dải tôi đặt một tấm ván. Nó bắt đầu từ con đường và dừng lại trước mép nước. Thị trấn không trả tiền mua nước."
-
-"Còn tờ kia của tôi," bà Ulsemm nói. "Vẫn mấy dải ấy. Nhưng tôi dùng vải, và vải của tôi trải đến tận ngọn cỏ xa nhất. Tôi không cho không ai cái gì."
-
-Cả hai thứ vẫn còn nằm ngoài kia. Ván của bác thư ký nằm trong cỏ, và sau tấm nào cũng còn thừa một mẩu đồng. Những tấm vải của bà Ulsemm thì thõng xuống sông, tấm nào cũng ướt một góc.
-
-![Hình 1. Sáng thứ Hai, sau lò bánh. Ván của bác thư ký nằm gọn trong cánh đồng, còn vải của bà Ulsemm phủ kín cả cánh đồng. Con dê gặm cả hai.](figs/1-meadow.svg)
-
-"Bà ấy đòi hai trăm xu," bác thư ký nói.
-
-"Ông ấy định trả tôi một trăm hai mươi sáu," bà Ulsemm nói. "*Kẻ trộm* là một chữ nặng nề. Nên tôi chỉ nghĩ thôi."
-
-## Ở giữa
-
-"Dễ mà," Oliver nói. "Mình lấy ở giữa! Cộng hai số lại rồi chia đôi. Năm nghìn bốn trăm ba mươi bảy phẩy năm." Cậu thấy hài lòng, vì thế là công bằng. Rồi cậu nhớ đến cái bao, và bớt hài lòng đi. "Thế thì hạt giống không đủ. Thiếu mất ba mươi bảy mét rưỡi."
-
-"Đấy là diện tích đấy à?" bà Ulsemm hỏi.
-
-"Gần đúng ạ," Oliver nói.
-
-Cánh đồng bỗng im phăng phắc. Đến con dê cũng ngừng nhai.
-
-"Gần đúng," bác thư ký nói, giọng rất hiền. "Thế gần đến đâu, cậu ơi? Cậu đang ở Sắp Đến đấy."
-
-Oliver há miệng ra, rồi ngậm lại. Ở đây ai nói *gần đúng* thì phải nói gần đến đâu, và cả thị trấn chỉ có mỗi điều luật ấy. Cậu không biết. Cậu lấy ở giữa vì cậu chẳng biết cách nào hơn, thế mà lúc ấy cậu cứ tưởng mình biết một điều gì.
-
-"Sai một nghìn hai trăm năm mươi," mãi cậu mới nói. "Nhiều nhất là thế. Nó có thể ở tít dưới kia, cũng có thể ở tít trên kia."
-
-"Ổ bánh mà như thế thì tôi không mua," bác thư ký nói.
-
-Alice không nghe họ nói. Cô chắp tay sau lưng đi đi lại lại trên đường, dọc theo ván và vải, rồi lại quay về. "Trong hai người thì ai sai ạ?" cô hỏi.
-
-"Ông ấy!" bà Ulsemm nói.
-
-"Bà ấy," bác thư ký nói.
-
-"Không ai cả," Alice nói. "Ván nào cũng nằm trong cánh đồng. Vậy cánh đồng *ít nhất* phải rộng chừng ấy. Còn vải thì không để thò ra chút đồng nào. Vậy nó *không thể* rộng hơn chừng kia. Cháu không biết nó rộng bao nhiêu. Nhưng cháu biết nó ở đâu. Nó ở giữa hai số này." Cô dừng lại ở dải cuối cùng. "Chỉ có điều ở giữa còn rộng chỗ quá. Bác nhìn này. Ở cổng thì ván với vải gần như bằng nhau. Còn ở đây, trên chỗ cỏ mà bác chừa ra, cháu xây được cả một ngôi nhà."
-
-Ở cổng, cánh đồng sâu 20 mét, sang hết một dải thì sâu 26,25. Giữa mép ván và mép vải chỉ có một mẩu cỏ hẹp. Còn ở dải cuối, một bên là 76,25 mét, bên kia là 120.
-
-Bạn nghĩ sao? Giả sử bạn cưa đôi một dải như thế, từ con đường ra đến sông, rồi đặt lại từng nửa cho thật vừa. Ván có thể thay đổi thế nào, và vải thay đổi thế nào? Có tấm ván nào ngắn đi không? Cái số ở giữa có phải đứng yên không?
-
-## Mười dải
-
-"Mình cưa đi," Alice nói.
-
-Mất cả buổi sáng. Oliver đi dọc con đường, cứ mười mét lại cắm một cái cọc, và ở mỗi cọc, cậu với giáo sư căng một sợi dây từ đường ra đến sông. Bác thư ký ghi số mét. Rồi người ta cưa ván, cắt vải, và mẩu vải đầu tiên rơi ra thì thuộc về con dê.
-
-| Cách cổng (mét) | 0 | 10 | 20 | 30 | 40 | 50 | 60 | 70 | 80 | 90 | 100 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Ra đến sông (mét) | 20 | 21 | 24 | 29 | 36 | 45 | 56 | 69 | 84 | 101 | 120 |
-
-"Nửa gần cổng của dải thì vẫn như cũ," Alice nói. "Nhưng nửa kia có nhiều chỗ hơn. Thế là ván ở đấy dài ra. Không tấm ván nào ngắn đi cả, không bao giờ! Còn vải thì ngược lại. Nửa kia cần cả tấm, nhưng nửa gần cổng thì thõng xuống nước cho vui thôi, cắt đi được."
-
-Bác thư ký cộng các tấm ván, từ 20 đến 101. Được 485, nhân mười. "Bốn nghìn tám trăm năm mươi," bác nói, rồi bác cộng lại lần nữa, vì thị trấn vừa nghèo đi.
-
-Bà Ulsemm cộng các tấm vải, từ 21 đến 120. "Năm trăm tám mươi lăm. Năm nghìn tám trăm năm mươi." Bà nhìn những góc ướt, bây giờ đã bé đi nhiều. "Kém hồi sáng hơn tám trăm đấy," bà nói. "Thôi được. Chỗ ấy là nước. Tôi có bán nước đâu."
-
-"Mà chẳng ai lừa ai," Alice nói. "Cả hai chỉ đến gần nhau hơn thôi."
-
-![Hình 2. Vẫn cánh đồng ấy, với bốn dải và với mười dải. Phần xanh lá chắc chắn là đồng cỏ, còn bên ngoài phần xanh dương thì chắc chắn không còn cỏ nữa. Khoảng ngờ là phần chỉ có màu xanh dương.](figs/2-strips.svg)
-
-Oliver tìm cái số ở giữa của mình. Nó biến mất rồi. Ở giữa hai số mới là năm nghìn ba trăm năm mươi, chứ không phải năm nghìn bốn trăm ba mươi bảy phẩy năm. "Nó dời đi rồi," cậu nói, hơi tủi thân. "Cánh đồng đứng yên, mà cái ở giữa của em lại dời đi."
-
-"Vậy thì nó đâu phải là diện tích cánh đồng," Alice nói.
-
-"Thế bây giờ thì phải à?"
-
-Cô nghĩ thật kỹ. "Em không biết. Em chỉ biết diện tích nằm giữa hai số này. Hồi sáng em cũng biết thế, nhưng biết kém hơn."
-
-"Nếu là năm nghìn ba trăm năm mươi thì hạt giống đủ," Oliver nói. "Nhưng năm nghìn năm trăm cũng nằm giữa hai số, mà thế thì không đủ." Cậu úp cái bình xuống rồi ngồi lên. "Mà này, nhìn mấy số trong bảng xem. Từ số này sang số kế tiếp ấy. Thêm một, rồi thêm ba, rồi thêm năm, rồi bảy..."
-
-"Để mai," bác thư ký nói. "Tôi hết ngón tay cái rồi."
-
-::: {.play #boards-and-cloths}
-![](figs/play-still.svg)
-
-**Tự tay trải thử.** Có năm dải. Trước hết hãy đặt ván cho thật sâu mà không chạm nước. Rồi trải vải sao cho không ngọn cỏ nào thò ra. Chạm vào một dải, rồi kéo hoặc dùng thanh trượt. Với năm dải, khoảng ngờ không thể xuống dưới 2.000 mét vuông. Sau đó cưa đôi mọi dải, và xem cái gì đã đổi, cái gì chưa đổi. Trên giấy thì bạn vẽ cánh đồng theo các số trong bảng rồi tô màu các ô.
-:::
+Giáo sư đã rút ví ra thì một người của Sở Đường Bộ đi ngang. Thấy hàng cọc chưa được ngay ngắn, ông ấy nhổ lên rồi cắm lại vào những chỗ khác, theo ý ông ấy là gọn hơn. Bây giờ có dải rộng, có dải hẹp, ván của Alice đặt theo một hàng cọc, vải của bà Rood lại trải theo hàng cọc khác. Liệu có khi nào ván cộng lại còn nhiều hơn vải không?
 
 ## Bí mật toán học
 
-Diện tích hình chữ nhật thì ta biết. Lấy chiều rộng nhân chiều sâu. Với một hình có cạnh cong thì ta không có quy tắc nào như thế, và trước hết phải nói rõ diện tích của nó nghĩa là gì đã. Nhưng dù nghĩa là gì, nó cũng phải theo ba điều. Hình chữ nhật có diện tích như thường lệ. Cái nằm bên trong thì không lớn hơn cái chứa nó. Và nếu cắt một hình làm đôi thì diện tích hai mảnh cộng lại bằng diện tích cũ.
-
-Bấy nhiêu đã đủ để vây bắt nó. Tất cả ván gộp lại thì nằm bên trong, tất cả vải gộp lại thì phủ kín.
-
-> **Kẹp giữa hai tổng.** Gọi $f(x)\ge0$ là độ sâu ở chỗ $x$. Với một dải từ $a$ đến $b$, lấy độ sâu nhỏ nhất trong dải nhân với $b-a$, và lấy độ sâu lớn nhất nhân với $b-a$. Rồi cộng tất cả các dải. Khi đó
+> **Diện tích dưới đồ thị.** Cho hàm số $f$ trên $[a;b]$ với $f(x)\ge0$, và gọi $A$ là diện tích phần nằm giữa đồ thị và trục $x$. Chia $[a;b]$ thành nhiều đoạn. Trên mỗi đoạn lấy một hình chữ nhật nằm dưới đồ thị và một hình chữ nhật trùm lên đồ thị. Nếu diện tích có ba tính chất dưới đây thì
 >
-> $$\text{tổng với số nhỏ nhất}\;\le\;\text{diện tích}\;\le\;\text{tổng với số lớn nhất}.$$
+> $$\text{tổng các hình trong}\le A\le\text{tổng các hình ngoài}.$$
+>
+> **Ba tính chất của diện tích.** Hình chữ nhật rộng $w$, cao $h$ có diện tích $wh$. Hình nằm trong một hình khác thì diện tích không lớn hơn hình kia. Nếu cắt một hình thành nhiều mảnh thì diện tích của hình bằng tổng diện tích các mảnh.
+>
+> **Ví dụ.** Với $f(x)=x^2$ trên $[0;1]$ và $n$ đoạn bằng nhau, tổng trong $L_n$ và tổng ngoài $U_n$ là
+>
+> $$\begin{gathered}L_n=\tfrac{(n-1)\,n\,(2n-1)}{6n^3},\qquad U_n=\tfrac{n\,(n+1)(2n+1)}{6n^3},\\ U_n-L_n=\tfrac1n.\end{gathered}$$
+>
+> Với mọi $n$ ta có $L_n\le\frac13\le U_n$, và $\frac13$ là số duy nhất có tính chất này. Vậy diện tích bằng $\frac13$.
 
-Với cái bảng của Alice, hai tổng ấy là $10\cdot485=4850$ và $10\cdot585=5850$. Trong cánh đồng của chúng ta, độ sâu là $20+\frac{x^2}{100}$. Số 20 là một hình chữ nhật nằm dọc con đường, và chẳng ai cãi nhau về nó. Phần cong là $x^2$. Người làm toán thích thu nhỏ nó lại, cho con đường chạy từ 0 đến 1. Với $n$ dải bằng nhau, hai tổng của $x^2$ là
+Cách đọc các ký hiệu: $[a;b]$ là đoạn thẳng từ $a$ đến $b$, kể cả hai đầu. $f(x)$ là chiều cao của đồ thị tại điểm $x$. $L_n$ và $U_n$ lấy từ hai chữ tiếng Anh "lower" (dưới) và "upper" (trên), còn chữ $n$ nhỏ là số đoạn.
 
-$$
-\begin{aligned}
-\frac{0^2+1^2+\dots+(n-1)^2}{n^3}&=\frac13-\frac1{2n}+\frac1{6n^2},\\
-\frac{1^2+2^2+\dots+n^2}{n^3}&=\frac13+\frac1{2n}+\frac1{6n^2}.
-\end{aligned}
-$$
+Vì sao chỉ có một số? Nếu $|A-\frac13|$ dương thì có một số $n$ mà $\frac1n<|A-\frac13|$. Nhưng $A$ và $\frac13$ đều nằm giữa $L_n$ và $U_n$, nên khoảng cách giữa chúng không quá $\frac1n$. Góc cong của cánh đồng chính là ví dụ này, phóng to $100$ lần cả bề ngang lẫn bề cao.
 
-Khi $n=4$ thì đó là 0,21875 và 0,46875, khi $n=10$ thì là 0,285 và 0,385. Càng lấy nhiều dải, cả hai càng tiến sát về cùng một số. Nhìn công thức là bạn đã thấy số ấy rồi. Alice thì chưa biết công thức, nên cô còn phải vất vả đến thứ Tư.
+Lý lẽ trên còn một chỗ hổng. Ta mới chỉ ra rằng: *nếu* cánh đồng có diện tích với ba tính chất ấy thì diện tích là $5333\frac13$. Còn chuyện hình cong nào cũng có diện tích thì ta cứ thế mà tin. Toán học đi theo chiều ngược lại. Người ta *định nghĩa* diện tích dưới đồ thị là số duy nhất nằm giữa mọi tổng trong và mọi tổng ngoài, khi quả thật chỉ có một số như thế. Và nếu có chỗ $f(x)<0$ thì những hình chữ nhật nằm dưới trục được tính với dấu trừ.
 
-## Câu đố
+## Sổ tay của Alice
 
-1. Hãy làm với năm dải. Bác thư ký được bao nhiêu, bà Ulsemm được bao nhiêu? Khoảng ngờ giữa hai người lớn chừng nào?
-2. Một cánh đồng khác cũng có 20 mét ở cổng và 120 mét ở đầu kia, nhưng cạnh thứ tư thẳng băng. Với bốn dải thì bác thư ký và bà Ulsemm được bao nhiêu? Diện tích là bao nhiêu, và vì sao lần này số ở giữa lại đúng?
-3. Có người cắm mười một cái cọc vào mười mét đầu tiên, còn chỗ khác thì không cắm cái nào. Hai tờ giấy có tốt lên nhiều không?
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Hình chữ nhật trong | Tấm ván không chạm nước | Có một số chắc chắn không quá lớn |
+| Hình chữ nhật ngoài | Tấm vải trùm hết cỏ | Có một số chắc chắn không quá bé |
+| Phần còn ngờ | Tấm vải cuối và tấm ván đầu | Biết phép đo tốt đến đâu |
+| Một số duy nhất ở giữa | Hai số mà chỉ có chỗ cho một | Nói được diện tích của hình cong là gì |
+| Diện tích dưới đường tốc độ | Đoàn tàu trên con đường thời gian | Từ tốc độ tính ra quãng đường |
 
-::: answers
-**1.** Mỗi dải rộng 20 mét, và ở các cọc thì độ sâu là 20, 24, 36, 56, 84 và 120. Vậy bác thư ký được $20\cdot220=4400$, bà Ulsemm được $20\cdot320=6400$. Khoảng ngờ là 2.000. **2.** Họ được $25\cdot230=5750$ và $25\cdot330=8250$, số ở giữa là 7.000. Đó đúng là diện tích, vì trong mỗi dải, cạnh xiên cắt cái ô giữa ván và vải thành hai nửa bằng nhau. Con sông thì không làm thế. Nó võng xuống. **3.** Hầu như không. Gần cổng vốn đã chẳng có gì để ngờ. Những khoảng ngờ to nằm ở đầu kia, mà ở đó thì chưa có gì thay đổi.
+## Thử nghĩ xem
+
+1. Trong bốn dải của mình, Alice cắm thêm một cọc vào chính giữa dải thứ ba. Ván của cô có thể che được ít hơn trước không?
+2. Với $1000$ dải, số ở giữa là $5333{,}335$. Số này cách diện tích đúng bao xa? Chỉ nhìn bảng thôi thì có biết được diện tích đúng không?
+3. Có một con sông khác, ở cổng cách đường $20$ mét, ở đầu kia cách đường $5$ mét, và cứ thế gần lại dần. Bây giờ lấy vải trừ ván thì còn lại tấm vải nào và tấm ván nào?
+
+::: {.answers}
+**Lời giải.** 1. Không. Ở nửa trái của dải, tấm ván vẫn như cũ. Ở nửa phải, chỗ nào cũng sâu ít nhất bằng trước, nên tấm ván ở đó có thể dài hơn. 2. Lớn hơn $\frac1{600}$ mét vuông. Chỉ nhìn bảng thì ta mới biết diện tích ít nhất là $5328{,}335$ và nhiều nhất là $5338{,}335$. Muốn biết đó là $5333\frac13$ thì cần một lý do đúng với mọi số dải, và đó là mẹo với hình lập phương. 3. Bây giờ tấm vải sâu bằng dải đất ở cọc bên trái, tấm ván sâu bằng dải đất ở cọc bên phải. Tấm vải đầu tiên và tấm ván cuối cùng không có cặp. Phần còn ngờ là $15$ mét nhân với bề rộng một dải.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Con sông thật không có một vạch nào để nói rằng nó bắt đầu từ đây. Có cỏ, rồi cỏ ướt, rồi bùn, và ngày mai nước lại cao thêm một gang tay. Chúng ta đã vẽ một đường thật sắc, mà hỏi một cánh đồng có mép sắc như thế rộng bao nhiêu thì cũng đã đủ khó rồi. Ván dài một trăm mét cũng không có. Bác thư ký có nhiều tấm ngắn, và bác đặt chúng nối đuôi nhau. Còn lúa mạch thật thì không khắt khe về ngày thứ Bảy như ông thợ bánh đâu.
+**Lấp tam giác vào hình cong.** Khoảng năm 225 trước Công nguyên, Archimedes đo phần mà một đường thẳng cắt ra từ một parabol. Góc cong của cánh đồng trong truyện cũng có mép là một đường như vậy. Ông đặt một tam giác vào phần ấy, rồi đặt những tam giác nhỏ hơn vào các khe còn hở, cứ thế mãi không dứt. Ông chứng tỏ được rằng phần ấy có diện tích bằng $\frac43$ diện tích tam giác có cùng đáy và cùng đỉnh. Cách lấp dần một hình từ bên trong của người Hy Lạp có tên là phương pháp vét cạn, vì các mảnh thẳng dần dần chiếm hết diện tích. Khoảng năm 370 trước Công nguyên, Eudoxus đã đặt cho phương pháp này một nền tảng khoa học.
 
-## Trên bến tàu
-
-Buổi tối, ở cổng cánh đồng có treo một tấm biển, vì ở Sắp Đến cái gì cũng có biển.
-
-*BÁN CÁNH ĐỒNG. Gần đúng 5.350 mét vuông, sai nhiều nhất 500.*
-
-"Thế thì sống được rồi," bác thư ký nói.
-
-"Năm trăm mét vuông là mười lăm xu," bà Ulsemm nói. "Bằng một cái mái chuồng. *Ông* thì sống được." Bà gọi con dê, nó đang ngậm nửa tấm vải. "Bao giờ trên giấy chỉ có một số thì hãy đến. Một thôi, không phải hai."
-
-Trên đường về bà hát. Đứng ở lò bánh vẫn còn nghe thấy, và cứ cuối câu là con dê be be theo.
-
-::: verse
-| Tấm ván nằm xuống bên sông,
-| bảo rằng: "Còn nữa, tôi không đủ đầy."
-| Tấm vải nằm xuống cạnh đây,
-| bảo rằng: "Nhiều nhất chừng này mà thôi."
-|
-| Cưa ván, cắt vải một hồi,
-| ván dài thêm chút, vải lùi lại dần.
-| Hai bên mỗi lúc một gần,
-| con dê thì béo bằng phần cả hai.
-:::
-
-Cái bao đứng ở góc lạnh nhất trong lò bánh, và Oliver đặt tay lên nó, như để dặn nó đợi. Những cái mũi trắng đã dài hơn hồi sáng một chút.
-
-"Alice này," cậu nói. "Có đúng là có một số không? Nhỡ ở giữa lúc nào cũng còn chỗ thì sao?"
-
-Cô không trả lời ngay. Cô đang đứng bên cửa sổ phía sau. Ngoài đồng trời đã tối, và có ai đó cầm đèn lồng với một cây thước đang đi dọc con đường. Người ấy dừng lại, ấn cái gì đó xuống đất. Rồi lại đi tiếp. Các bước chân không đều nhau.
-
-"Mình cắm hết cọc rồi mà," Alice nói. "Phải không anh?"
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện xảy ra thế nào? · Khi con sông lấy đi một mẩu đất**
-
-Khoảng 2.400 năm trước, Herodotus đi du lịch ở Ai Cập và chép lại những gì người ta kể cho ông. Họ kể rằng ngày xưa có một ông vua chia cho mỗi người một mảnh đất vuông, mảnh nào cũng rộng như nhau, và mỗi năm mỗi người nộp thuế cho mảnh đất ấy. Nếu con sông lấy mất một phần đất của ai, người ấy có thể đến tâu với vua. Vua bèn sai người đến đo xem mảnh đất đã nhỏ đi bao nhiêu, và từ đó chủ đất nộp ít đi. Herodotus cho rằng môn hình học đã ra đời như thế. Ngày nay không ai kiểm tra được nữa. Nhưng câu hỏi thì thật hay.
-
-*Nguồn: Herodotus, The Histories, quyển 2, chương 109, bản dịch tiếng Anh của G. C. Macaulay, Project Gutenberg.*
-:::
-
-::: card
-**Thời nay cũng gần như thế · Cái kéo và cái cân**
-
-Nhiều máy trong phòng thí nghiệm vẽ ra một đường cong có những cái đỉnh, và diện tích dưới mỗi đỉnh cho biết có bao nhiêu chất. Ngày nay máy tính tính diện tích ấy. Năm 1981, hai nhà khoa học ở New York vẫn làm cách khác, và họ viết hẳn điều đó trong bài báo. Họ chụp lại đường cong bằng máy photocopy, lấy kéo cắt các đỉnh ra, rồi đem cân. Cách ấy khá hay. Giấy tốt thì chỗ nào cũng nặng như nhau, nên nặng gấp đôi là rộng gấp đôi, dù cạnh có cong queo đến đâu. Chỉ cần tay vững và cân nhạy.
-
-*Nguồn: C. Wood và E. A. Kabat, "Immunochemical studies of conjugates of isomaltosyl oligosaccharides to lipid, I", Journal of Experimental Medicine, 1981.*
-:::
-
-::: links
-**Truyện sau:** 10.2, *Những cọc hàng rào*. Buổi sáng, số cọc dưới đất nhiều hơn tối hôm trước.
-
-**Quay lại:** 1.6, *Những chiếc hộp khép dần*. Ở đó lần đầu tiên một con số bị bắt giữa một đầu trái và một đầu phải.
-
-**Bưu thiếp từ ga S7** (Hình, diện tích và thể tích): *"Oliver thân mến, chúng tôi bán thảm theo mét vuông. Có vị khách ở phòng tròn, chỉ chịu trả tiền cho tấm thảm tròn. Chúng tôi cắt tròn cho ông ấy, rồi tính tiền những chỗ bị cắt bỏ. Edmund & Sons, chi nhánh Thảm."*
-
-**Trong Math3 Handbook:** N1, mục 10.1, ví dụ `ex:ri-squares` và nhận xét `rem:ri-why-define`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "The rise of calculus", MacTutor History of Mathematics Archive.*

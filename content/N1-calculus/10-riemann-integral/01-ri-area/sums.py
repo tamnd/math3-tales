@@ -1,49 +1,39 @@
-"""The numbers of N1 10.1: the meadow between the road and the river, measured with boards from inside and with cloths from outside."""
+"""The numbers of tale 10.1: boards inside and sheets outside a meadow with one crooked side, and the one number between them all."""
+import os
+import sys
 from fractions import Fraction as F
-from itertools import pairwise
 
-LONG = 100                                       # metres of road
-TRUE = F(16000, 3)                               # square metres. Nobody says it in 10.1
-JUGS, PER_JUG = 27, 200                          # jugs of barley, square metres for one jug
-PRICE = F(3, 100)                                # crowns for a square metre
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+from meadow import depth, equal, inside, outside, whole
 
-
-def river(x):
-    """Metres from the road to the river, x metres from the gate."""
-    return 20+F(x)*F(x)/100
+FOUR, TEN = equal(4), equal(10)
+AREA = whole(0, 100)
+ROWS = {n: (inside(equal(n)), outside(equal(n))) for n in (4, 10, 100, 1000)}
+SKINS = [(3 * (k - 1) ** 2, k ** 3 - (k - 1) ** 3, 3 * k ** 2) for k in range(1, 5)]
 
 
-def posts(n):
-    return [F(LONG*k, n) for k in range(n+1)]
-
-
-def inside(p, f=river):
-    """Boards: each strip is as deep as the meadow at its nearer end. Right for a side that only rises."""
-    return sum((b-a)*f(a) for a, b in pairwise(p))
-
-
-def outside(p, f=river):
-    return sum((b-a)*f(b) for a, b in pairwise(p))
+def price(area):
+    return 3 * F(area) / 100
 
 
 if __name__ == '__main__':
-    ten = [river(x) for x in posts(10)]
-    assert ten == [20, 21, 24, 29, 36, 45, 56, 69, 84, 101, 120]
-    assert [b-a for a, b in pairwise(ten)] == list(range(1, 20, 2))                                     # the odd numbers
-    assert [river(x) for x in posts(4)] == [20, 26.25, 45, 76.25, 120]
-    assert (inside(posts(4)), outside(posts(4))) == (4187.5, 6687.5)
-    assert (inside(posts(10)), outside(posts(10))) == (4850, 5850) and sum(ten[:-1]) == 485 and sum(ten[1:]) == 585
-    assert (inside(posts(4))+outside(posts(4)))/2 == 5437.5 and (inside(posts(10))+outside(posts(10)))/2 == 5350
-    assert JUGS*PER_JUG == 5400 and inside(posts(10)) < 5400 < outside(posts(10)) and 5437.5 > 5400 > 5350
-    assert inside(posts(4))*PRICE == F(1005, 8) and outside(posts(4))*PRICE == F(1605, 8) and 500*PRICE == 15   # about 126 and 201 crowns
-    assert (inside(posts(5)), outside(posts(5))) == (4400, 6400) and (inside(posts(20)), outside(posts(20))) == (5087.5, 5587.5)
-    # the first strip and the last one, with four strips: 156.25 and 1093.75 square metres of cloth too many
-    assert [25*(river(b)-river(a)) for a, b in pairwise(posts(4))] == [156.25, 468.75, 781.25, 1093.75]
-    for n in (4, 10, 100, 1000):                                                                          # the formulas of the secret
-        assert inside(posts(n)) == 2000+10000*(F(1, 3)-F(1, 2*n)+F(1, 6*n*n)) and outside(posts(n)) == 2000+10000*(F(1, 3)+F(1, 2*n)+F(1, 6*n*n))
-        assert inside(posts(n)) < TRUE < outside(posts(n))
-    sq = [sum(F(k, n)**2 for k in r)/n for n in (4, 10) for r in (range(n), range(1, n+1))]
-    assert sq == [F(14, 64), F(30, 64), F(285, 1000), F(385, 1000)]
-    slant = lambda x: 20+F(x)                                                                              # noqa: E731  puzzle 2
-    assert (inside(posts(4), slant), outside(posts(4), slant)) == (5750, 8250) and (5750+8250)/2 == 7000 == 100*(20+120)/2
+    assert [depth(x) for x in FOUR] == [20, F('26.25'), 45, F('76.25'), 120]
+    assert ROWS[4] == (F('4187.5'), F('6687.5')) and ROWS[10] == (4850, 5850)
+    assert ROWS[100] == (F('5283.5'), F('5383.5')) and ROWS[1000] == (F('5328.335'), F('5338.335'))
+    assert sum(ROWS[4]) / 2 == F('5437.5') and sum(ROWS[10]) / 2 == 5350 and sum(ROWS[100]) / 2 == F('5333.5')
+    assert price(ROWS[4][0]) == F('125.625') and price(ROWS[4][1]) == F('200.625')
+    for n in range(1, 60):
+        low, high = inside(equal(n)), outside(equal(n))
+        assert high - low == F(10000, n) and low < AREA < high
+        # the corner without the strip of 20 metres, as a share of the square of 100 by 100
+        share = F(sum(k * k for k in range(n)), n ** 3), F(sum(k * k for k in range(1, n + 1)), n ** 3)
+        assert low == 2000 + 10000 * share[0] and high == 2000 + 10000 * share[1]
+        assert share[0] == F(1, 3) - F(1, 2 * n) + F(1, 6 * n * n) and share[1] - share[0] == F(1, n)
+        assert all(3 * (k - 1) ** 2 <= k ** 3 - (k - 1) ** 3 <= 3 * k ** 2 for k in range(1, n + 1))
+        assert sum(k ** 3 - (k - 1) ** 3 for k in range(1, n + 1)) == n ** 3
+    assert SKINS == [(0, 1, 3), (3, 7, 12), (12, 19, 27), (27, 37, 48)]
+    assert [sum(c) for c in zip(*SKINS, strict=True)] == [42, 64, 90]
+    assert AREA == F(16000, 3) and price(AREA) == 160
+    assert F(10000, 20001) < F(1, 2) and 10000 * F(1, 3) + 2000 == AREA
+    assert sum(ROWS[1000]) / 2 - AREA == F(1, 600)
     print('ok')
