@@ -74,6 +74,13 @@ if __name__ == '__main__':
     for n in range(3, 120):
         assert any(len(walk(n, k)) == n - 1 and k * walk(n, k)[-1] % n == 1 for k in range(2, n)) == prime(n)
 
+    # 97 beans: with three rows or more the square is at most 17 by 17
+    assert 97 // 3 == 32 and (3 + 32) // 2 == 17 and [x * x - 97 for x in range(10, 18)] == [3, 24, 47, 72, 99, 128, 159, 192]
+    assert all(isqrt(x * x - 97) ** 2 != x * x - 97 for x in range(10, 18)) and 49 ** 2 == 2401
+    assert 1104 == 16 * 69 and strip(1105, 2)[0][0] == 69 and 2 ** 10 == 1024 == 93 * 11 + 1
+    assert [r for _, r in strip(1729, 2)] == [645, 1065, 1, 1, 1, 1, 1] and [r for _, r in strip(1729, 3)] == [664, 1, 1, 1, 1, 1, 1]
+    assert [r for _, r in strip(577, 3)] == [65, 186, 553, 576, 1, 1, 1]
+
     # the puzzles
     assert bin(100) == '0b1100100' and 64 + 32 + 4 == 100 and pow(3, 100, 101) == 1
     assert pow(4, 14, 15) == 1 and pow(2, 14, 15) == 4 and 2 ** 14 == 16384 == 1092 * 15 + 4

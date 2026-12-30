@@ -13,7 +13,7 @@ Tales.start('folded-strip', (box, lang) => {
   const svg = el('svg', { viewBox: '0 0 640 350', role: 'img', 'aria-label': vi ? 'Bốn vị khách trước ô cửa sổ và dải giấy của vị khách đang được hỏi.' : 'Four visitors at the window, and the strip of the visitor who is being asked.' });
   const say = el('p', { class: 'say', 'aria-live': 'polite' });
   const guests = GUESTS.map((n, i) => el('button', { type: 'button', onclick: () => { guest = i; show(); } }, String(n)));
-  const bases = [2, 3, 5].map(a => el('button', { type: 'button', onclick: () => { base = a; show(); } }, vi ? `Hỏi câu số ${a}` : `Question ${a}`));
+  const bases = [2, 3, 5].map(a => el('button', { type: 'button', onclick: () => { base = a; show(); } }, vi ? `Cơ số ${a}` : `Base ${a}`));
   const fold = el('button', { type: 'button', onclick: () => { open = !open; show(); } });
   function show() {
     const n = GUESTS[guest], row = strip(n, base), bad = fault(n, row), last = row[row.length - 1], seen = open || last !== 1, kids = [];
@@ -26,7 +26,7 @@ Tales.start('folded-strip', (box, lang) => {
       if (i === guest) kids[kids.length - 1].setAttribute('stroke-width', 4);
       kids.push(text(x + 70, 58, g, INK, 26, 'middle', 700), text(x + 70, 88, gone ? (vi ? 'ra về' : 'out') : passed.has(g) ? (vi ? 'ở lại' : 'stays') : '?', INK, 17));
     });
-    kids.push(text(20, 146, vi ? `Dải giấy của ${n}, câu hỏi số ${base}` : `The strip of ${n}, question ${base}`, INK, 18, 'start', 700));
+    kids.push(text(20, 146, vi ? `Dải giấy của ${n}, cơ số ${base}` : `The strip of ${n}, base ${base}`, INK, 18, 'start', 700));
     const w = 84, x0 = 620 - w * row.length;
     row.forEach((r, i) => {
       const x = x0 + w * i, end = i === row.length - 1, shown = open || end, guilty = seen && i === bad, minus = open && r === n - 1;

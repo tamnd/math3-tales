@@ -6,13 +6,13 @@ from sums import SLIP, VISITORS, prime, strip, walk
 
 TEXT = {
     'en': dict(
-        ask='The question 2', fold='folded', last='the end', a='10 · 10 − 3 · 3', b='7 · 13', cups='{} cups, times {}', low='remainder', x='n', prime='prime', comp='composite', one='nobody on 1',
+        ask='Base 2', fold='folded', last='the end', a='10 · 10 − 3 · 3', b='7 · 13', cups='{} cups, times {}', low='remainder', x='n', prime='prime', comp='composite', one='nobody on 1',
         titles=['Four visitors, 2047, 1729, 577 and 1105, each with a folded strip. Only the last number is to be seen, and it is 1 each time',
                 'On the left 91 beans as a square of ten by ten without a corner of three by three, on the right as seven rows of thirteen',
                 'Seven cups in a circle, all visited except 0, and nine cups in a circle, where 0, 3 and 6 stay empty',
                 'Dots for the odd numbers from 3 to 35. The primes all stand at height 2, the composite numbers higher, and nobody stands at 1']),
     'vi': dict(
-        ask='Câu hỏi số 2', fold='đang gấp', last='số cuối', a='10 · 10 − 3 · 3', b='7 · 13', cups='{} cốc, nhân {}', low='số dư', x='n', prime='số nguyên tố', comp='hợp số', one='trên vạch 1 không có ai',
+        ask='Cơ số 2', fold='đang gấp', last='số cuối', a='10 · 10 − 3 · 3', b='7 · 13', cups='{} cốc, nhân {}', low='số dư', x='n', prime='số nguyên tố', comp='hợp số', one='trên vạch 1 không có ai',
         titles=['Bốn vị khách 2047, 1729, 577 và 1105, mỗi vị một dải giấy đang gấp. Chỉ thấy số cuối cùng, và số nào cũng là 1',
                 'Bên trái là 91 hạt đậu xếp hình vuông mười nhân mười khuyết góc ba nhân ba, bên phải là bảy hàng mười ba hạt',
                 'Bảy cốc xếp vòng tròn, cốc nào cũng được ghé trừ cốc 0, và chín cốc xếp vòng tròn, các cốc 0, 3 và 6 bị bỏ trống',
@@ -79,8 +79,8 @@ def cups(t, num):
 
 
 def slip(t, num):
-    s = Sheet(700, 330)
-    X, Y = lambda n: 70 + (n - 3) * 18.2, lambda r: 282 - 9.2 * r
+    s = Sheet(700, 420)
+    X, Y = lambda n: 70 + (n - 3) * 18.2, lambda r: 372 - 13 * r
     s.line(54, Y(0), 668, Y(0), INK, 1.8)
     s.line(54, Y(0), 54, 24, INK, 1.8)
     s.line(54, Y(1), 668, Y(1), ORANGE, 2.2, dash='7 5')
@@ -90,15 +90,15 @@ def slip(t, num):
     s.text(46, Y(1) + 4, 1, at='end', size=15, bold=True)
     s.text(62, 32, t['low'], at='start', size=15)
     for n, r in SLIP:
-        s.dot(X(n), Y(r), BLUE if prime(n) else ORANGE, 6.5)
-        s.text(X(n), 304, n, size=14)
-    s.text(682, 305, t['x'], size=15, italic=True)
-    s.dot(190, 60, BLUE, 6.5)
-    s.text(204, 65, t['prime'], at='start', size=16)
-    s.dot(190, 86, ORANGE, 6.5)
-    s.text(204, 91, t['comp'], at='start', size=16)
-    s.line(180, 112, 200, 112, ORANGE, 2.2, dash='7 5')
-    s.text(208, 117, t['one'], at='start', size=16)
+        s.dot(X(n), Y(r), BLUE if prime(n) else ORANGE, 5)
+        s.text(X(n), 394, n, size=14)
+    s.text(682, 395, t['x'], size=15, italic=True)
+    s.dot(190, 145, BLUE, 6.5)
+    s.text(204, 150, t['prime'], at='start', size=16)
+    s.dot(190, 171, ORANGE, 6.5)
+    s.text(204, 176, t['comp'], at='start', size=16)
+    s.line(180, 197, 200, 197, ORANGE, 2.2, dash='7 5')
+    s.text(208, 202, t['one'], at='start', size=16)
     return s
 
 
