@@ -1,53 +1,59 @@
-"""Every number of G1 5.4 that a reader can check: the halving of the string, the dots on paper, the hops back, the road."""
+"""The numbers of G1 5.4: the halved string, the shoeboxes, the coins and the bites.
+
+The theorems are tcpt-prop-compact-implies-limit-point, the comparison of the four conditions and tcpt-thm-metric-equivalence of the
+handbook. The long shelf is the long ray; that it is countably and sequentially compact is cited there and is not checked here.
+"""
 from fractions import Fraction as F
-from itertools import pairwise
-from random import Random
+from itertools import chain, combinations
 
-# ten halvings
-assert F(1, 2)**10 < F(1, 1000) < F(1, 2)**9
+HALVINGS = (0, 1, 3, 7, 10)
+RUGS = [(F(-5), F(35)), (F(22), F(60)), (F(48), F(82)), (F(70), F(105))]  # on a string of 100 cm
+REACH = 5  # each coin reaches 5 cm to each side
+COINS = list(range(0, 100, 9))
 
-# the paper version: 20 dots, 16 cm, three halvings, always the half with more dots
-least, cm = 20, F(16)
-for _ in range(3): least, cm = -(-least//2), cm/2
-assert (least, cm) == (3, 2)
 
-# to and fro: forget every second hop
-hops = [1 if n % 2 else 0 for n in range(1, 101)]
-assert set(hops[1::2]) == {0} and set(hops[::2]) == {1}
+def wild(n):
+    """The place of bite number n of a worm without a plan, from 0 to 1. Each third bite falls between 0.55 and 0.75, where the glue is good."""
+    x = F((n * n * 37 + 11 * n + n // 7) % 1009, 1008)
+    return F(11, 20) + x / 5 if n % 3 == 0 else x
 
-# puzzle 1: inside the string from -2 to 2, near 1 and near -1, never at them
-x = {n: (1 if n % 2 == 0 else -1)*(1+F(1, n)) for n in range(1, 2000)}
-assert all(-2 <= v <= 2 and abs(v) != 1 for v in x.values())
-assert x[1998]-1 < F(1, 1000) and -1-x[1999] < F(1, 1000)
 
-# puzzle 2: one grain on each whole number, a garden of less than one step holds no second grain
-assert all(abs(a-b) >= 1 for a in range(-9, 10) for b in range(-9, 10) if a != b)
+def halve(bites, times):
+    """Halve the string, keep the half with more bites; return the pieces and one bite from each, each later than the one before."""
+    lo, hi, pieces, chosen, last = F(0), F(1), [(F(0), F(1))], [], -1
+    for _ in range(times):
+        mid = (lo + hi) / 2
+        left = [n for n, x in enumerate(bites) if lo <= x <= mid]
+        right = [n for n, x in enumerate(bites) if mid <= x <= hi]
+        (lo, hi), kept = ((lo, mid), left) if len(left) >= len(right) else ((mid, hi), right)
+        last = next(n for n in kept if n > last)
+        pieces.append((lo, hi))
+        chosen.append(last)
+    return pieces, chosen
 
-# the road up to the square of the first infinite number: a house is (m, n), after m times all the numbers come n more
-key = lambda h: h                              # Python compares pairs in the order of the road
-smith, miller = (1, 0), (2, 0)
-assert (0, 10**9) < smith < (1, 1) < miller and max([(0, 1000), (1, 3), (2, 0)], key=key) == miller
 
-# a cricket that only hops back: from house 1000 at most 999 hops; from the third house after the blacksmith 3, then one, then k-1
-def back(h, k):
-    """The longest way back when the cricket takes house k as soon as he must choose a numbered house."""
-    n = 0
-    while h != (0, 1):
-        h = (h[0], h[1]-1) if h[1] > (0 if h[0] else 1) else (h[0]-1, k); n += 1
-    return n
+def under(coin):
+    """The numbers of the rugs under which the coin with this middle lies completely."""
+    return [i for i, (a, b) in enumerate(RUGS, 1) if a <= max(coin - REACH, -5) and min(coin + REACH, 105) <= b]
 
-assert back((0, 1000), 7) == 999
-assert all(back((1, 3), k) == 3+1+k-1 for k in (1, 5, 1000))
 
-# Alice's rugs: a few of them leave the house of the longest one bare
-rng = Random(5)
-for _ in range(200):
-    few = [(rng.randrange(4), rng.randrange(50)) for _ in range(5)]; top = max(few)
-    assert not any(top < a for a in few)
-
-# the wall of switches: whatever hops are kept, some number has 0, 1, 0, 1, ... at those places of its binary digits
-for _ in range(50):
-    kept = sorted(rng.sample(range(1, 200), 12)); on = set(kept[1::2])
-    t = sum(F(1, 2**n) for n in on)
-    digits = [int(t*2**n) % 2 for n in kept]
-    assert all(a != b for a, b in pairwise(digits))
+if __name__ == '__main__':
+    lengths = [F(100, 2 ** k) for k in HALVINGS]
+    assert lengths[:3] == [100, 50, F(25, 2)] and 7.5 < 10 * lengths[3] < 8 and .9 < 10 * lengths[4] < 1  # the last two in millimetres
+    assert 1000 / 2 ** 20 < .001
+    bites = [wild(n) for n in range(20000)]
+    pieces, chosen = halve(bites, 8)
+    assert chosen == sorted(set(chosen)) and all(lo <= bites[n] <= hi for n, (lo, hi) in zip(chosen, pieces[1:], strict=True))
+    # the shoeboxes, the first six of them: each open set over the right shoe of box 5 holds the left shoe of box 5
+    boxes = [frozenset({(k, 'L'), (k, 'R')}) for k in range(1, 7)]
+    opens = [frozenset(chain.from_iterable(c)) for k in range(7) for c in combinations(boxes, k)]
+    assert len(opens) == 64 and all((5, 'L') in o for o in opens if (5, 'R') in o)
+    assert all(frozenset(chain.from_iterable(boxes[:n])) != frozenset(chain.from_iterable(boxes)) for n in range(6))
+    # the coins: each point of the string is under a coin, each coin is under one rug, and 21 middles is the most
+    assert all(any(abs(F(x, 10) - c) < REACH for c in COINS) for x in range(1001)) and all(under(c) for c in COINS)
+    assert all(under(F(x, 10)) for x in range(1001)) and 100 // REACH + 1 == 21
+    # the bites of the first exercise: 1/n and 1 - 1/n in turn
+    turn = [x for n in range(2, 2000) for x in (F(1, n), 1 - F(1, n))]
+    assert turn[:6] == [F(1, 2), F(1, 2), F(1, 3), F(2, 3), F(1, 4), F(3, 4)]
+    assert all(x < F(1, 1000) for x in turn[2 * 1000::2]) and all(1 - x < F(1, 1000) for x in turn[2 * 1000 + 1::2])
+    print('ok')
