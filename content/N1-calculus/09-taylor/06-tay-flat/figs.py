@@ -1,72 +1,159 @@
-"""The pictures of N1 9.6: the poles that climb, thirteen pieces of wood, and the new band round the pond."""
-from math import exp, sin
+"""The six pictures of tale 9.6. The numbers come from sums.py."""
+import os
+import sys
+from math import e, exp
 
-from kit import BLUE, INK, RED, SOFT, WOOD, cat, line, person, save, text
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), *['..'] * 4, 'figs'))
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import floor, horn_copy, island, seam
 
-SNOW, SKY, GROUND, BAND, PALE, GOLDEN = '#f6f8fa', '#dbe6ee', '#b7a78c', '#f3dcae', '#fbf4df', '#8a6510'
-QUILSEV = ('clara', dict(coat='#4b6b58', hair='#a9a29a'))
+TEXT = {
+    'en': dict(copy='the copy', floor='the floor', middle='middle', title1='The floor of the hall over 40 metres. It rises to 78 centimetres at both walls and looks level around the middle',
+               title2='The curves x squared, x to the fourth and the floor for x from 0 to 1', copies='number n of the copy', mistake='mistake of the copy', horn='horn', title3='The mistakes of the copies T0 to T9. For the horn they fall to zero, for the floor they stay at 0.37',
+               both='horn and floor', copy4='T₃ of both', title4='The curves e to the x and e to the x plus the floor from minus 1.5 to 1.2, and their common copy T3', ramp='level, then a ramp', hill='level, a hill, level', title5='A level line that turns into a ramp, and a hill with a level plain on both sides',
+               road=[('One point', ('height, slope, bend,', 'and so on')), ('Copies', ('one more number,', 'one more piece')), ('The remainder', ('what is left between', 'copy and curve')),
+                     ('Polynomial', ('it ends at zero:', 'all is known')), ('Horn and wave', ('it goes to zero:', 'all is known too')), ('Floor', ('it stays: the scrap', 'does not know it'))],
+               title6='From one point come the copies, then the remainder, and there the way has three ends'),
+    'vi': dict(copy='bản chép', floor='mặt sàn', middle='giữa phòng', title1='Mặt sàn dài 40 mét. Ở hai bức tường nó cao 78 xentimét, quanh điểm giữa trông như nằm ngang',
+               title2='Các đường x bình phương, x mũ bốn và mặt sàn với x từ 0 đến 1', copies='số thứ tự n của bản chép', mistake='phần sai của bản chép', horn='chiếc loa', title3='Phần sai của các bản chép T0 đến T9. Với chiếc loa nó dần về không, với mặt sàn nó đứng ở 0,37',
+               both='loa và sàn', copy4='T₃ của cả hai', title4='Đường e mũ x và đường e mũ x cộng mặt sàn từ âm 1,5 đến 1,2, cùng bản chép chung T3', ramp='phẳng, rồi lên dốc', hill='phẳng, một ngọn đồi, phẳng', title5='Một đường nằm ngang chuyển thành lối dốc, và một ngọn đồi có đồng bằng ở hai bên',
+               road=[('Một điểm', ('độ cao, độ dốc, độ uốn,', 'và cứ thế tiếp')), ('Bản chép', ('thêm một số,', 'thêm một mảnh')), ('Phần dư', ('khoảng còn lại giữa', 'bản chép và đường cong')),
+                     ('Đa thức', ('phần dư hết hẳn:', 'biết tất cả')), ('Loa và sóng', ('phần dư dần về không:', 'cũng biết tất cả')), ('Mặt sàn', ('phần dư đứng yên:', 'mẩu giấy không hay'))],
+               title6='Từ một điểm có các bản chép, rồi tới phần dư, và từ đó có ba ngả'),
+}
+WOOD = '#e4c79a'
 
 
-def flat(x):
-    return exp(-1/x**2) if x else 0.0
+def graph(p, f, a, b, low, high, steps=400):
+    """The points of the graph of f from a to b that lie between low and high."""
+    xs = [a + (b - a) * i / steps for i in range(steps + 1)]
+    return [p(x, f(x)) for x in xs if low <= f(x) <= high]
 
 
-def curve(pts, c=BLUE, w=2.4, extra=''):
-    return f'<path d="M{" L".join(f"{x:.1f} {y:.1f}" for x, y in pts)}" fill="none" stroke="{c}" stroke-width="{w}" stroke-linecap="round" stroke-linejoin="round" {extra}/>'
+def boxes(s, items, joins, w=196, h=88):
+    """Boxes with a title and two lines at the places of items, and an arrow for each pair in joins."""
+    for x, y, title, lines in items:
+        s.rect(x, y, w, h, SAND, INK, r=9)
+        s.text(x + w / 2, y + 27, title, bold=True)
+        for i, line in enumerate(lines):
+            s.text(x + w / 2, y + 49 + 20 * i, line, size=14)
+    for i, j in joins:
+        (x, y), (u, v) = items[i][:2], items[j][:2]
+        if y == v:
+            s.arrow(x + w + 4, y + h / 2, u - 4, v + h / 2, INK, 2)
+        else:
+            s.arrow(x + w / 2, y + h + 4, u + w / 2, v - 4, INK, 2)
 
 
-def digger(x, y, wide, high, look, coat):       # a person who is stretched or pressed
-    who = person(('magnus', dict(coat=coat, hair='#5b4632', legs='#4b4a45')), 0, 0, 1, look, None)
-    return f'<g transform="translate({x} {y}) scale({wide} {high})">{who}</g>'
+def couple(s, x, y):
+    """Two dancers, feet at (x, y)."""
+    for dx, colour in ((-7, INK), (7, ORANGE)):
+        s.dot(x + dx, y - 40, colour, 5)
+        s.poly([(x + dx, y - 34), (x + dx - 7, y - 3), (x + dx + 7, y - 3)], colour)
+    s.line(x - 5, y - 28, x + 5, y - 28, INK, 2)
 
 
-if __name__ == '__main__':
-    # 1: the way cut open, poles 44 to 60
-    W, H = 640, 372
-    X, Y = (lambda k: 34+36*(k-44)), (lambda h: 252-76*h)
-    ground = (lambda k: sin(k/10) if k <= 47 else flat((k-47)/10)-1)
-    ks = [43+j/6 for j in range(109)]
-    b = [f'<rect width="{W}" height="{H}" fill="{SKY}"/><rect y="{Y(1.5):.1f}" width="{W}" height="{H-Y(1.5):.1f}" fill="{SNOW}"/>', line(0, Y(1.5), W, Y(1.5), '#b9c9d6', 2)]
-    b += [f'<path d="M{" L".join(f"{X(k):.1f} {Y(ground(k)):.1f}" for k in ks)} V{H} H0 Z" fill="{GROUND}"/>', curve([(X(k), Y(ground(k))) for k in ks], BLUE, 4)]
-    b += [line(X(47), Y(-1), W, Y(-1), INK, 2.4, 'stroke-dasharray="8 6"')]
-    b += [digger(196, 142, .5, .64, 1, '#6d7f8c'), digger(250, 142, .58, .4, 1, '#a0673f')]
-    b += [line(X(k), Y(ground(k)), X(k), Y(2 if k <= 47 else ground(k)+3), '#c9a26b' if k <= 47 else WOOD, 7) for k in range(44, 61)]
-    b += [curve([(0, Y(2))]+[(X(k), Y(2 if k <= 47 else ground(k)+3)) for k in range(44, 61)], RED, 3)]
-    b += [text(X(k), H-12, str(k), 19, '#fff') for k in (47, 60)]
-    save('1-climb.svg', W, H, b, 'A cut through deep snow with a level top. Seventeen poles stand on the ground below it. A red rope lies on their tops. On the left it is level, and on the right it climbs, because the ground under the snow rises there. A broken level line runs through that ground. Two people stand on the snow and look at it')
+def draw(lang, t, num):
+    # 1. the hall
+    s = Sheet(700, 300)
+    p = lambda x, y: (350 + 150 * x, 215 - 150 * y)
+    line = graph(p, floor, -2, 2, -1, 1)
+    s.poly([*line, (650, 245), (50, 245)], WOOD)
+    s.curve(line, '#8a6536', 4)
+    s.line(50, 215, 650, 215, BLUE, 2, '7 5')
+    s.line(50, 40, 50, 245, INK, 4)
+    s.line(650, 40, 650, 245, INK, 4)
+    for x in (-.32, -.11, .11, .32):
+        couple(s, p(x, 0)[0], p(x, floor(x))[1])
+    for x in (-1.35, 1.35):
+        couple(s, *p(x, floor(x)))
+        u, v = p(x, floor(x))
+        s.arrow(u - 22 * (x > 0) + 22 * (x < 0), v - 24, u - 72 * (x > 0) + 72 * (x < 0), v + 4, ORANGE, 2.5)
+    s.text(350, 236, t['copy'], BLUE, size=14)
+    for x in (-2, -1, 0, 1, 2):
+        u = p(x, 0)[0]
+        s.line(u, 250, u, 257, GREY, 1.5)
+        s.text(u, 275, f'{num(abs(10 * x))} m' if x else t['middle'], GREY, size=14)
+    s.text(640, 80, '78 cm', at='end', size=15)
+    s.text(494, p(1, floor(1))[1] - 6, '37 cm', at='end', size=15)
+    s.dot(350, 215, ORANGE, 5)
+    s.save('01', lang, t['title1'])
 
-    # 2: the pieces on the bread table
-    W, H = 640, 410
-    top, S = 330, 460
-    b = [f'<rect width="{W}" height="{H}" fill="#efe6d3"/>', '<rect y="372" width="640" height="38" fill="#c9b48e"/>']
-    b += [person(QUILSEV, 50, 396, 1.12, 1, 40), person('alice', 602, 396, 1.1, -1, 30)]
-    b += [f'<rect x="96" y="{top}" width="460" height="15" rx="3" fill="{WOOD}" stroke="{INK}" stroke-width="2"/>', line(118, top+16, 118, 396, WOOD, 11), line(534, top+16, 534, 396, WOOD, 11)]
-    P = (lambda k: 117+34*(k-1))
-    for k in range(4, 14):
-        h = S*flat(k/10)
-        b += [f'<rect x="{P(k)-12}" y="{top-1-h:.1f}" width="24" height="{h:.1f}" fill="#d9b27a" stroke="{INK}" stroke-width="1.6"/>']
-        if h > 40:
-            b += [f'<path d="M{P(k)-3} {top-8} V{top-h+10:.1f} M{P(k)+5} {top-14} V{top-h+18:.1f}" stroke="#b98f55" stroke-width="1.6"/>', f'<ellipse cx="{P(k)}" cy="{top-1-h:.1f}" rx="12" ry="4.5" fill="#f0d9ad" stroke="{INK}" stroke-width="1.6"/>']
-    b += [cat(150, top+1, .74, INK, 1)]
-    b += [text(P(k), top+38, str(k), 19) for k in (4, 7, 10)]
-    save('2-pieces.svg', W, H, b, 'A long bread table. On it stand sawn pieces of wood in a row, first a shaving, then a thin slice, then higher and higher pieces. Their tops make a curve that begins flat and rises to the right. A black cat sits on the empty places at the left. The copyist stands on the left and Alice on the right')
+    # 2. beside the powers
+    s = Sheet(700, 350)
+    p = lambda x, y: (110 + 480 * x, 295 - 250 * y)
+    s.arrow(110, 295, 625, 295, GREY, 1.5, head=8)
+    s.arrow(110, 295, 110, 25, GREY, 1.5, head=8)
+    for y in (.5, 1):
+        s.line(110, p(0, y)[1], 590, p(0, y)[1], PALE, 1.5)
+        s.text(100, p(0, y)[1] + 5, num(y), GREY, at='end', size=14)
+    for i in (0, 2, 4, 6, 8, 10):
+        s.text(p(i / 10, 0)[0], 317, f'{num(i)} m', GREY, size=14)
+    s.curve(graph(p, lambda x: x * x, 0, 1, -1, 2), INK, 2.5)
+    s.curve(graph(p, lambda x: x**4, 0, 1, -1, 2), BLUE, 2.5)
+    s.curve(graph(p, floor, 0, 1, -1, 2), ORANGE, 4)
+    s.text(p(.5, .25)[0] - 8, p(0, .36)[1], 'x²', at='end', bold=True)
+    s.text(p(.8, .41)[0] + 8, p(0, .33)[1], 'x⁴', BLUE, at='start', bold=True)
+    s.text(p(1, .37)[0] + 10, p(0, .37)[1] + 5, t['floor'], ORANGE, at='start', bold=True)
+    s.save('02', lang, t['title2'])
 
-    # 3: the old signature and the new one
-    W, H = 640, 400
-    X, Y = (lambda x: 66+410*x), (lambda y: 346-240*y)
-    xs = [j/100 for j in range(131)]
-    b = [f'<path d="M{X(0)} {Y(0)} L{X(1.3):.1f} {Y(1.3):.1f} V{Y(0)} Z" fill="{PALE}"/>', line(X(0), Y(0), X(1.3), Y(1.3), GOLDEN, 3.4)]
-    up, lo = [(X(x), Y(flat(x)+.06)) for x in xs], [(X(x), Y(flat(x)-.06)) for x in xs]
-    b += [f'<path d="M{" L".join(f"{x:.1f} {y:.1f}" for x, y in up+lo[::-1])} Z" fill="{BAND}" stroke="{RED}" stroke-width="1.6"/>']
-    b += [line(X(0), Y(0), X(1.3)+14, Y(0), INK, 2.6), line(X(0), Y(0), X(0), Y(1.3), INK, 2), curve([(X(x), Y(flat(x))) for x in xs], BLUE, 4)]
-    b += [f'<circle cx="{X(k/10):.1f}" cy="{Y(flat(k/10)):.1f}" r="5" fill="{BLUE}" stroke="#fff" stroke-width="1.4"/>' for k in range(14)]
-    b += [line(X(0)-7, Y(1), X(0), Y(1), INK, 2), line(X(1), Y(0), X(1), Y(0)+7, INK, 2), text(X(0)-14, Y(1)+7, '1', 21, INK, 'end'), text(X(0)-14, Y(0)+7, '0', 21, INK, 'end'), text(X(1), Y(0)+34, '1', 21), text(X(0), Y(0)+38, '0', 21)]
-    save('3-band.svg', W, H, b, 'A blue curve with fourteen dots starts flat at 0 and rises slowly to more than a half. A narrow band goes round it. High above it a straight golden line rises from 0 to 1.3, and at the bottom there is the level line')
+    # 3. the mistakes
+    s = Sheet(700, 340)
+    p = lambda n, y: (100 + 52 * n, 275 - 135 * y)
+    s.arrow(80, 275, 610, 275, GREY, 1.5, head=8)
+    s.arrow(80, 275, 80, 28, GREY, 1.5, head=8)
+    s.text(40, 18, t['mistake'], at='start', size=15)
+    for y in (.5, 1, 1.5):
+        s.line(80, p(0, y)[1], 590, p(0, y)[1], PALE, 1.5)
+        s.text(70, p(0, y)[1] + 5, num(y), GREY, at='end', size=14)
+    s.text(70, 280, num(0), GREY, at='end', size=14)
+    for f, colour in ((lambda n: e - horn_copy(n, 1), BLUE), (lambda n: floor(1), ORANGE)):
+        s.curve([p(n, f(n)) for n in range(10)], colour, 2)
+        for n in range(10):
+            s.dot(*p(n, f(n)), colour, 5.5)
+    for n in range(10):
+        s.text(p(n, 0)[0], 299, num(n), GREY, size=14)
+    s.text(340, 326, t['copies'], size=15)
+    s.text(p(0, 0)[0] + 18, p(0, 1.7)[1] + 5, t['horn'], BLUE, at='start', bold=True)
+    s.text(p(9, 0)[0], p(0, floor(1))[1] - 14, t['floor'], ORANGE, at='end', bold=True)
+    s.save('03', lang, t['title3'])
 
-    # the play on paper
-    W, H = 620, 220
-    X, Y = (lambda x: 196+176*x), (lambda y: 182-240*y)
-    b = [f'<rect x="184" y="24" width="252" height="170" fill="#fffdf6" stroke="{INK}" stroke-width="1.8"/>', line(196, 182, 424, 182, INK, 2.2)]
-    b += [curve([(X(j/50), Y(.55*(j/50)**4)) for j in range(52)], BLUE, 3.6), curve([(X(j/50), Y(flat(j/50))) for j in range(61)], RED, 4), text(214, 160, '?', 26, RED)]
-    b += [person('oliver', 96, 206, 1.1, 1, 60), person('alice', 530, 206, 1.1, -1, 60), cat(154, 206, .5, INK, 1), line(14, 207, 606, 207, SOFT, 2)]
-    save('play-still.svg', W, H, b, 'A sheet with a level line and two curves that leave it at the same place, a blue one and a red one. Beside the flat start stands a question mark. Oliver is on the left with the cat and Alice on the right')
+    # 4. two curves
+    s = Sheet(700, 370)
+    p = s.plane(330, 310, 165, xs=(-1, 1), ys=(0, 3), unit_y=80, num=num, names=('x', ''), numbers=False)
+    for k in (-1, 0, 1):
+        s.text(p(k, 0)[0], 332, num(k), GREY, size=14)
+    for k in (1, 2, 3):
+        s.text(p(-1, k)[0] - 10, p(0, k)[1] + 5, num(k), GREY, at='end', size=14)
+    s.curve(graph(p, exp, -1.2, 1.2, 0, 4), '#c4c4c4', 9)
+    s.curve(graph(p, lambda x: horn_copy(3, x), -1.2, 1.2, 0, 4), BLUE, 2.5)
+    s.curve(graph(p, lambda x: exp(x) + floor(x), -1.2, 1.12, 0, 4), ORANGE, 3)
+    s.dot(*p(0, 1), INK, 6)
+    s.text(p(1.12, 3.5)[0] - 12, p(0, 3.5)[1] + 4, t['both'], ORANGE, at='end', bold=True)
+    s.text(p(1.2, 3.32)[0] + 12, p(0, 3.3)[1], t['horn'], GREY, at='start', bold=True)
+    s.text(p(1.2, 3.1)[0] + 12, p(0, 3.02)[1], t['copy4'], BLUE, at='start', bold=True)
+    s.save('04', lang, t['title4'])
+
+    # 5. seam and island
+    s = Sheet(700, 260)
+    p = lambda x, y: (165 + 110 * x, 195 - 160 * y)
+    s.poly([*graph(p, seam, -1.2, 1.35, -1, 1), (p(1.35, 0)[0], 215), (p(-1.2, 0)[0], 215)], '#dfe6d3')
+    s.curve(graph(p, seam, -1.2, 1.35, -1, 1), INK, 3)
+    s.dot(*p(0, 0), ORANGE, 6)
+    s.text(172, 246, t['ramp'], size=15)
+    p = lambda x, y: (525 + 100 * x, 195 - 130 * y)
+    s.poly([*graph(p, island, -1.5, 1.5, -1, 1), (675, 215), (375, 215)], '#dfe6d3')
+    s.curve(graph(p, island, -1.5, 1.5, -1, 1), INK, 3)
+    for x in (-1, 1):
+        s.dot(*p(x, 0), ORANGE, 6)
+    s.text(525, 246, t['hill'], size=15)
+    s.save('05', lang, t['title5'])
+
+    # 6. the road
+    s = Sheet(700, 260)
+    r = t['road']
+    boxes(s, [(12 + 240 * (i % 3), 12 + 146 * (i // 3), *r[i]) for i in range(6)], [(0, 1), (1, 2), (2, 3), (2, 4), (2, 5)])
+    s.save('06', lang, t['title6'])
+
+
+both(draw, TEXT)
