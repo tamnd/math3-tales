@@ -92,7 +92,8 @@
 \titlespacing*{\subsection}{0pt}{18pt plus 4pt}{6pt}
 % The \needspace of the package and the headings of LaTeX invite a new page, also when the page has much room left.
 % These two only end a page when the room is too small, so a poem or a box does not stand alone on a page.
-\renewcommand\needspace[1]{\par\begingroup\dimen@=#1\relax\dimen@ii=\pagegoal\advance\dimen@ii-\pagetotal
+% When the text has just run over the foot of the page, the full page goes out first. Otherwise the last line of the text gets a page of its own.
+\renewcommand\needspace[1]{\par\ifdim\pagetotal>\pagegoal\penalty\z@\fi\begingroup\dimen@=#1\relax\dimen@ii=\pagegoal\advance\dimen@ii-\pagetotal
   \ifdim\dimen@>\dimen@ii\ifdim\dimen@ii>\z@\vfil\fi\break\fi\endgroup}
 \@secpenalty=0
 % a table that does not fit goes to the next page: its heading goes with it
