@@ -1,6 +1,8 @@
 ---
 title: One Key Too Many
 form: 2
+quote: "I bring the pin home in one turn. Nobody asks how far it had gone."
+by: "The key without teeth, beside the door"
 ---
 
 Behind the library there is a street so short that the postman counts it as a corner. The last door in it belongs to Edmund. The board above the door says "Locks, keys, and the mending of things that cannot be mended", and inside, keys hang from every beam, so that a tall customer has to come in like a man who walks through a wood.

@@ -1,6 +1,8 @@
 ---
 title: Không thừa một con ốc
 form: 2
+quote: "Cái đồng hồ này người ta lắp thừa một bánh răng. Tớ vừa sửa xong."
+by: "Oliver, bên cái đồng hồ không chạy nữa"
 ---
 
 Trước khi bán trà, ông Edmund là thợ khóa, và đến giờ hễ có cánh cửa nào trở chứng, người ta vẫn cho gọi ông. Cô bé Alice và cậu bé Oliver gọi ông vì một cái cần gạt. Cái cần tuột ra, nằm trong tay Oliver, còn cỗ máy thì đứng đó, hàng cửa sổ trên có số 2 và 1, hàng dưới có 2 và 2, sau lưng thủng một lỗ.

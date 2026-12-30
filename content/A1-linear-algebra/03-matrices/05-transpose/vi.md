@@ -1,6 +1,8 @@
 ---
 title: Hai người thư ký
 form: 2
+quote: "Sáu con số thì tôi với ông ấy khớp nhau cả sáu. Thế không có nghĩa là tôi phải nói chuyện với ông ấy."
+by: "Thầy ký coi kệ, nói với ngọn nến"
 ---
 
 Ông Edmund làm gì cũng làm hai lần, thành ra ông có hai thư ký. Họ ngồi chung một bàn, mặt đối mặt, ở giữa là một ngọn nến và một lọ mực. Mỗi người giữ một cuốn sổ, mà cả hai cuốn đều ghi về cùng hai gói hàng. Cửa hàng bán một loại gói nhỏ và một loại gói lớn. Thầy ký coi kệ cần biết phải lấy mỗi kệ bao nhiêu. Thầy ký coi gói cần biết phải bỏ những gì vào mỗi gói.

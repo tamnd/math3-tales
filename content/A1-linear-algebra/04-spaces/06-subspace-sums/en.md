@@ -1,6 +1,8 @@
 ---
 title: When Two Worlds Join
 form: 2
+quote: "We only went to the picnic and ate the eggs. At the border they tell me that I have emigrated."
+by: "The envoy of East-and-West, after the first treaty"
 ---
 
 The kingdom of East-and-West had no word for north, and it had never missed one.

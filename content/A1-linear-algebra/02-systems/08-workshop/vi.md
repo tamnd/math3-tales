@@ -1,6 +1,8 @@
 ---
 title: Xưởng cân thực hành
 form: 2
+quote: "Cấm hỏi thẳng một túi xem trong túi có gì. Được phép hỏi cả nhóm rồi tính sau lưng chúng."
+by: "Luật chơi đoán đậu"
 ---
 
 Giáo sư Abel đặt năm chiếc túi giấy cạnh cái cân nhà bếp trong phòng thí nghiệm rồi đi mất. Ông coi đó cũng là một cách dạy học.

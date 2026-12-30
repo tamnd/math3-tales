@@ -1,6 +1,8 @@
 ---
 title: Hươu cao cổ và nhím
 form: 2
+quote: "Nhận ép hươu cao cổ lấy ngay. Muốn lấy lại hươu thì xin đừng mang đến."
+by: "Biển treo trên máy ép"
 ---
 
 Cậu bé Oliver tìm ra cái cần gạt là nhờ đi tìm miếng bánh mì kẹp. Cần gạt nằm ở lưng cỗ máy, chỗ trước nay không ai ngó tới, bên dưới gắn mấy chữ nhỏ bằng đồng: TRỞ LẠI. Miếng bánh cũng ở đó.

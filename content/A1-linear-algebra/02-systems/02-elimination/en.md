@@ -1,6 +1,8 @@
 ---
 title: The Detective Who Liked to Eliminate
 form: 2
+quote: "The ginger says to ask the pepper. The pepper says to ask the ginger. I have arrested the chair."
+by: "Oliver, in his detective's notebook"
 ---
 
 On the day Oliver became a detective, he arrested a sack of ginger. He tied a string round its neck, sat it on a chair and turned the lamp on it, for he had read somewhere that this was how one learned the truth. The ginger said nothing. Oliver wrote in his notebook that this was suspicious.

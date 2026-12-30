@@ -1,6 +1,8 @@
 ---
 title: Thành phố đường ống
 form: 2
+quote: "Tôi vào ở A, ra ở B. Quãng ở giữa là chuyện riêng của tôi."
+by: "Chú vịt gỗ số 17, lúc bị tra hỏi"
 ---
 
 Ngài thị trưởng để lạc mất một ít nước. Nước chảy vào thành phố bao nhiêu, ngài biết rõ. Nước ra ở các vòi bao nhiêu, ngài cũng biết rõ. Nhưng có một đường ống chạy ngay dưới phòng ngủ của ngài, và cứ đêm đến là ống kêu ù ù. Ngài muốn biết bao nhiêu nước đang chảy dưới gầm giường mình, và ai cho phép.

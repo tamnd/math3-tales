@@ -1,6 +1,8 @@
 ---
 title: Một chiếc vào, một chiếc ra
 form: 2
+quote: "Họ chê tôi bé rồi cho tôi đi. Thử hỏi từ lúc ấy họ mở được mấy cái hộp?"
+by: "Chiếc chìa lên cao, trong túi bà khách"
 ---
 
 Cửa hàng bác Edmund có một cái lệ còn nhiều tuổi hơn cả bác. Trong tủ lớn treo một tấm bảng gỗ, bảng có ba cái móc, mỗi móc một chiếc chìa, và trên cùng có dòng chữ sơn: "Một chiếc vào, một chiếc ra". Ai muốn treo thêm chìa mới thì phải gỡ một chiếc cũ xuống. Không ai biết người sơn dòng chữ ấy là ai, chỉ đoán rằng người ấy nhiều chìa mà tủ thì chật.

@@ -1,6 +1,8 @@
 ---
 title: Cỗ máy không lọt cửa
 form: 2
+quote: "Cho thuê: bốn ô cửa sổ, trong nhà trống trơn, cam đoan không ảnh hưởng đến hàng xóm."
+by: "Giấy dán trên mảnh thứ tư, chim sẻ đọc thấy"
 ---
 
 Lũ chim sẻ biết trước nhất: cỗ máy mới không chịu vào nhà. Máy đứng trước cửa nhà kho gạch đỏ như con bò giữa đường đổi ý. Ông Edmund đo cái cửa hai lần, cả hai lần cửa vẫn rộng chừng ấy. Rồi ông đo cỗ máy. Máy có mười sáu ô cửa sổ, bốn hàng, mỗi hàng bốn ô.

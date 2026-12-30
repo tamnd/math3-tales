@@ -1,6 +1,8 @@
 ---
 title: Những con đường gặp nhau trên trời
 form: 2
+quote: "Trên bản đồ, đường bay của hai chúng tôi cắt nhau thật. May mà chẳng ai bay trên bản đồ."
+by: "Phi công của chiếc máy bay phía trên"
 ---
 
 Oliver đội một cái nồi trên đầu, vì hai chiếc máy bay sắp rơi xuống làng. Cậu đã thấy hai vệt trắng lao về phía nhau ngay trên ống khói. Thế là cậu vớ thêm cái ô, chạy một mạch lên đài thiên văn trên đồi phía bắc. Cô bé Alice ôm sổ chạy theo sau, còn giáo sư Abel cứ thong thả đi bộ: hai vệt trắng ấy ông cũng nhìn rồi.

@@ -1,6 +1,8 @@
 ---
 title: Một buổi chiều trong nhà kho gạch đỏ
 form: 2
+quote: "Ưm. Ưm ưm. Ưm ưm ưm?"
+by: "Giáo sư Abel ngậm kẹo dừa, giữ đúng lời hứa không giải thích gì"
 ---
 
 Giáo sư Abel đã hứa: chiều thứ bảy cứ làm thử đã, chưa ai thử thì chưa ai được giảng giải. Ông không tin mình cho lắm. Vì thế vừa thấy cô bé Alice và cậu bé Oliver ở cổng vườn, ông bỏ ngay một viên kẹo dừa to tướng vào miệng, rồi ngồi xuống cái thùng tưới úp ngược. Kẹo dừa cỡ ấy nhai đến chiều tối mới hết.

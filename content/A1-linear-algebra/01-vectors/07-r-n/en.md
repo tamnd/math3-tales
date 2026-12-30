@@ -1,6 +1,8 @@
 ---
 title: The Creature with a Hundred Dimensions
 form: 2
+quote: "Found behind the sofa: one button, half a biscuit, one cat. Fourth dimensions: none."
+by: "The lost-property book of the professor's house"
 ---
 
 Oliver had looked for the fourth dimension since supper, and he had already searched behind the sofa. Three numbers say where a thing is in a room: forwards, sideways and up. So a fourth number, he thought, must be a fourth way to go, and somebody had put it where one does not dust. He came out with a button, half a biscuit and the cat.

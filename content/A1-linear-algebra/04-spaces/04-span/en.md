@@ -1,6 +1,8 @@
 ---
 title: The Bricks That Build a World
 form: 2
+quote: "You may lay me in the path as often as you like. The path will not notice."
+by: "The small polished brick from Oliver's cart"
 ---
 
 William the builder believed that there are only two sorts of brick, those that take you somewhere new and those that are heavy.

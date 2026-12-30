@@ -1,6 +1,8 @@
 ---
 title: A Kingdom inside a Kingdom
 form: 2
+quote: "The whole nation came to hear my speech. He left before the end."
+by: "The king on page forty"
 ---
 
 On page forty of Professor Abel's atlas there is a kingdom with one inhabitant, who is the king, the cook and the queue at the border.

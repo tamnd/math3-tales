@@ -1,6 +1,8 @@
 ---
 title: Two Ways to See One Secret
 form: 2
+quote: "Every point of me is a right answer. People find this most unhelpful."
+by: "The chalk line of the first weighing"
 ---
 
 Mr Edmund weighed everything twice. He weighed the tea twice and the cinnamon twice, and once, when nothing else was left in the shop, he had weighed the cat twice, and it had upset him for a week that the cat had been heavier the second time. His shop stood at the corner of the square, under a wooden sign that said *Edmund & Sons. Spices, tea and goods from afar.* Nobody had ever seen the sons.

@@ -1,6 +1,8 @@
 ---
 title: A Sign for Edmund's Door
 form: 2
+quote: "My colleague and I agreed on everything except who should go first. The result is hanging at the back door."
+by: "The stretching machine, in its own defence"
 ---
 
 Edmund needed a sign for his shop, and there was only one place for it. That was the wooden pillar beside the door, which is tall and so narrow that a cat can sit in front of it and hide it. The picture for the sign was ready. It was a candle on a square card. He had painted it late at night, and the candle lay on its side, because he had been lying on his side as well.

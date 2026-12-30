@@ -1,6 +1,8 @@
 ---
 title: The Two Secret Rooms of a Matrix
 form: 2
+quote: "I am in no hurry. It has only been impossible since Tuesday."
+by: "The gentleman on the folding chair, beside the old machine"
 ---
 
 The machine in Edmund's shed has three slots in front and two outlets at the back, and Oliver wanted to know what had become of the third number.

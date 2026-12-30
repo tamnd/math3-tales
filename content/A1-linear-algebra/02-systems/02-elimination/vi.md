@@ -1,6 +1,8 @@
 ---
 title: Chàng thám tử thích khử
 form: 2
+quote: "Gừng bảo đi hỏi tiêu. Tiêu bảo đi hỏi gừng. Tớ đã bắt tạm cái ghế."
+by: "Oliver, trong sổ tay thám tử"
 ---
 
 Vào đúng ngày trở thành thám tử, Oliver bắt giữ một bao gừng. Cậu buộc dây quanh cổ bao, đặt nó ngồi lên ghế rồi chĩa đèn vào, vì đã đọc ở đâu đó rằng muốn biết sự thật thì phải làm như vậy. Bao gừng không nói gì. Oliver ghi vào sổ: thái độ đáng ngờ.

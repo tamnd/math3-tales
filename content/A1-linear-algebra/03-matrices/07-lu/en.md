@@ -1,6 +1,8 @@
 ---
 title: A Hundred Orders
 form: 2
+quote: "He slept through eleven orders. Kindly send your praise to me."
+by: "Oliver's right hand"
 ---
 
 Oliver had sharpened ten pencils, because there were a hundred slips on the mat and he liked to be ready. All of them were orders for Edmund. People had written how much tea, how much sugar and how many candles they wanted. But Edmund does not sell single things by post. He has three kinds of boxes, and for each slip he must know how many boxes of each kind to send.

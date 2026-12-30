@@ -1,6 +1,8 @@
 ---
 title: The Workshop of the Arrows
 form: 2
+quote: "They tell me that I have drawn a box. I looked for the inside, and there was none."
+by: "The ant, who had hoped for a roof"
 ---
 
 The ant was there first. It had climbed three flights of stairs for one grain of sugar, which Professor Abel had laid on a sheet of squared paper as its wages. Beside the sheet lay a pencil and a torch, and behind them stood the lamps.

@@ -1,6 +1,8 @@
 ---
 title: Một trăm đơn hàng
 form: 2
+quote: "Mười một đơn vừa rồi cậu ấy ngủ. Ai khen thì xin khen tôi."
+by: "Bàn tay phải của Oliver"
 ---
 
 Cậu bé Oliver đã gọt sẵn mười cây bút chì, vì trên tấm thảm trước cửa có một trăm tờ phiếu mà cậu thì thích chuẩn bị đâu ra đấy. Tất cả là phiếu đặt hàng gửi ông Edmund. Khách ghi trên phiếu họ muốn bao nhiêu trà, bao nhiêu đường, bao nhiêu nến. Khổ nỗi ông Edmund không gửi hàng lẻ qua bưu điện. Ông có ba loại hộp đóng sẵn, và với mỗi tờ phiếu, ông phải biết cần gửi mấy hộp mỗi loại.

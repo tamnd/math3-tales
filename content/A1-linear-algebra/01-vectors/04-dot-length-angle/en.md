@@ -1,6 +1,8 @@
 ---
 title: The Man Who Pulled for Nothing
 form: 2
+quote: "You stopped pulling, and it was no help. The professor went on with all his might, and helped exactly as much."
+by: "The owner of the apple cart, to his horse"
 ---
 
 The horse gave up first. Then the owner of the apple cart gave up too, sat down on the grass, and ate one of his apples. The cart stood in the lane under the professor's attic, with one wheel in a deep rut. It had to go forward along the lane, and it did not want to.

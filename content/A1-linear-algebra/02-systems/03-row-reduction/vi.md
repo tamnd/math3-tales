@@ -1,6 +1,8 @@
 ---
 title: Những chiếc cân biết biến đổi
 form: 2
+quote: "Tôi đã đọc kỹ mấy tờ phiếu cân. Chẳng chỗ nào bảo tôi không phải là một bao gừng."
+by: "Một con cá voi, trước quầy ông Edmund"
 ---
 
 Đêm ấy ông Edmund không ngủ được, vì có người đã đem một tờ phiếu của ông trừ đi một tờ khác. Ba giờ sáng, ông mặc nguyên áo ngủ xuống tiệm, thắp nến, rồi xếp phiếu cũ ở bên trái quầy, phiếu đã sửa ở bên phải.

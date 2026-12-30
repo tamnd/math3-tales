@@ -1,6 +1,8 @@
 ---
 title: Người kéo xe vô ích
 form: 2
+quote: "Mày nghỉ kéo nên chẳng giúp được gì. Ông giáo sư kéo hết sức, và cũng giúp được đúng chừng ấy."
+by: "Ông chủ xe táo, nói với con ngựa"
 ---
 
 Bỏ cuộc đầu tiên là con ngựa. Rồi ông chủ xe táo cũng bỏ cuộc, ngồi xuống bãi cỏ, lấy một quả táo của chính mình ra ăn. Chiếc xe đứng trên con đường làng ngay dưới gác xép nhà giáo sư, một bánh lọt sâu xuống rãnh. Xe phải đi tới, dọc theo con đường, mà xe thì không muốn.

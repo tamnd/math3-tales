@@ -1,6 +1,8 @@
 ---
 title: The Machine with Four Numbers
 form: 2
+quote: "The house leans, grows and stands on its head. I stay here. Somebody has to."
+by: "The origin, in the corner of the house"
 ---
 
 Behind the currant bushes, at the end of Professor Abel's garden, there was a red brick shed that thumped. The sparrows on its roof had grown so used to the thumping that they slept through it, and flew up in alarm only when it stopped. It stopped on the morning when the professor gave Alice and Oliver the key, and asked them to go and see what was the matter.

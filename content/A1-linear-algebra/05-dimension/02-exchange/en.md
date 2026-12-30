@@ -1,6 +1,8 @@
 ---
 title: One Comes In, One Goes Out
 form: 2
+quote: "They gave me away because I was small. Ask them how many boxes they have opened since."
+by: "The up key, from the customer's pocket"
 ---
 
 In Edmund's shop there is a rule that is older than Edmund. A board hangs in the large cupboard, with three hooks on it and a key on each hook, and whoever wants to hang up a new key must first take down an old one. "One comes in, one goes out" is painted across the top. Nobody knows who painted it. It may have been a person with a lot of keys and a small cupboard.

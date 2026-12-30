@@ -1,6 +1,8 @@
 ---
 title: One House, Two Addresses
 form: 2
+quote: "The address is perfectly correct. It is only the green door that is missing."
+by: "The goose on the pond, to the postman"
 ---
 
 The parcel had two addresses on it, because Oliver had written one and Alice had written the other, and neither of them would let theirs be crossed out. In Oliver's round hand it said "4, 1". Below, in Alice's small one, it said "2, 1". It was for the owner of a broom cupboard, who lived behind a green door.

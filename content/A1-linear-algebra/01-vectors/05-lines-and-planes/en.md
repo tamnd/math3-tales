@@ -1,6 +1,8 @@
 ---
 title: Roads That Meet in the Sky
 form: 2
+quote: "Our two roads cross on the map. Luckily neither of us was flying on the map."
+by: "The pilot of the upper aeroplane"
 ---
 
 Oliver wore a saucepan on his head, because two aeroplanes were about to fall on the village. He had seen their white trails run towards each other over the chimney. Now he ran up the north hill to the observatory with the saucepan and an umbrella. Alice ran behind him with her notebook, and Professor Abel walked, for he had looked at the trails too.

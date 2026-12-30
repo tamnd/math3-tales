@@ -1,6 +1,8 @@
 ---
 title: The Contest of the Two Calculators
 form: 2
+quote: "I am nothing already. Please go and subtract from somebody else."
+by: "A nought in the engineer's table"
 ---
 
 Oliver thought that twice as much work took twice as long, and he was a generous boy. So he offered Alice exactly twice the time.

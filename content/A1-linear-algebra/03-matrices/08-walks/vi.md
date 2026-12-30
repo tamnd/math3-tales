@@ -1,6 +1,8 @@
 ---
 title: Người đưa thư muốn đi mọi ngả
 form: 2
+quote: "Bác Thomas ơi, có bao nhiêu lối cũng được ạ. Chỉ xin một lối đến nơi trước bữa tối."
+by: "Người trên lâu đài, nhắn bác đưa thư"
 ---
 
 Hôm thứ hai, bác đưa thư Thomas lên lâu đài theo lối rừng. Hôm thứ ba, bác đi lối cầu. Đến trưa thứ tư, cô bé Alice và cậu bé Oliver thấy bác vẫn còn ở quảng trường làng, tay cầm mấy lá thư của lâu đài, đứng yên một chỗ. Bác đã tự hứa mỗi ngày phải đi một lối mới, mà cả hai lối đều đi rồi. Trên lâu đài, người ta bắt đầu ngó ra cửa sổ.

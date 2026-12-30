@@ -1,6 +1,8 @@
 ---
 title: The Workshop of the Scales
 form: 2
+quote: "It is forbidden to ask a bag what is in it. It is allowed to ask three bags and work it out behind their backs."
+by: "The rules of the bean game"
 ---
 
 Professor Abel had put five paper bags beside the kitchen scales in the laboratory and gone away, which he considered a form of teaching.

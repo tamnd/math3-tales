@@ -1,6 +1,8 @@
 ---
 title: A Day Without Edmund
 form: 2
+quote: "I went out by the knife and came home by the spoon and the fork. It is the only way to see the table."
+by: "The pea, back from its walk"
 ---
 
 After three days of looking, Edmund decided that his spectacles were not lost but had left him, and he took the early train to town to buy others. He put the keys of the shop into Alice's hand and wrote a note for Oliver. It said that everything might be touched except the tall hat beside the board, which had been won in a fair fight.

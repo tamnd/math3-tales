@@ -1,6 +1,8 @@
 ---
 title: Một câu hỏi có vô số câu trả lời
 form: 2
+quote: "Giá nào cũng đúng cả. Khách cứ chọn lấy một giá."
+by: "Bà bán bánh, khi có người hỏi bảng giá"
 ---
 
 Bà bán bánh chưa bao giờ đề giá lên bất cứ thứ gì, vì theo bà, ai còn phải hỏi giá tức là chưa đủ đói. Quầy của bà nằm ở góc chợ, một bên là hàng ô, một bên là con ngỗng. Muốn ăn bánh nào thì cứ chỉ. Bà gói lại, đọc tổng số tiền, rồi ghi tổng ấy vào hóa đơn.
