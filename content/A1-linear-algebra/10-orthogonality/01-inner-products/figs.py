@@ -27,7 +27,7 @@ TEXT = {
                 'Six steps: two lists, multiply and add, three promises, length and angle, the number 0, one question']),
     'vi': dict(
         one='cho giọng trầm', two='cho giọng cao', sheets='35°: góc của tờ giấy', wind='sau một làn gió: 52°',
-        side='bình phương cạnh thứ ba: ', short='ngắn hơn mức của góc vuông', exact='đúng theo Pythagoras',
+        side='bình phương cạnh thứ ba: ', short='ngắn hơn so với khi góc vuông', exact='đúng theo Pythagoras',
         low='âm trầm', high='âm bổng', time='thời gian', dev='độ lệch khỏi chỗ đứng yên', prod='tích của hai độ lệch', plus='+', minus='−',
         beat='nhịp', rest='nghỉ', oliver='quy tắc của Oliver: 0 × 0 = 0', all='quy tắc đúng: 0 + 25 + 25 + 25 = 75', strength='số ghi được',
         shadow='bóng của v', left='phần còn lại, vuông góc với u', self='âm trầm, với chính mình', both='cả hai cùng kêu', anti='âm trầm, gõ về phía ngược lại', sep='; ',
@@ -59,7 +59,7 @@ def music(s, x, y, turn, words, notes, colour, up=0):
         nx, ny = 36 + i * 27, 82 - 5.5 * n
         out.append(f'<ellipse cx="{nx}" cy="{ny}" rx="7" ry="5" transform="rotate(-20 {nx} {ny})" fill="{colour}"/>'
                    f'<line x1="{nx + 6.5}" x2="{nx + 6.5}" y1="{ny}" y2="{ny - 30}" stroke="{colour}" stroke-width="1.8"/>')
-    s.add(*out, f'<text x="115" y="110" text-anchor="middle" font-size="15" fill="{INK}">{words}</text></g>')
+    s.add(*out, f'<text x="{155 if turn else 115}" y="110" text-anchor="middle" font-size="15" fill="{INK}">{words}</text></g>')
 
 
 def protractor(t, num):
@@ -150,8 +150,8 @@ def band(t, num):
     s.rect(x0 - 12, y - 40, 78, 92, stroke=ORANGE, width=3, r=10)
     s.path(f'M{x0 + 27} {y + 54}V{y + 74}H{x0 + 64}', stroke=ORANGE, width=2)
     s.text(x0 + 72, y + 80, t['oliver'], ORANGE, at='start', size=16, bold=True)
-    s.path('M54 34H396', stroke=GREEN, width=3)
-    s.text(410, 39, t['all'], GREEN, at='start', size=15, bold=True)
+    s.path('M58 26V18H376V26', stroke=GREEN, width=3)
+    s.text(388, 24, t['all'], GREEN, at='start', size=15, bold=True)
     s.add(person(('dealer', dict(h=118, coat='#8f3b3b', legs='#333')), 470, 235, 1.1, -1, 0),
           person(('dealer', dict(h=112, coat='#8f3b3b', legs='#333')), 560, 235, 1.1, -1, 40),
           person(('dealer', dict(h=124, coat='#8f3b3b', legs='#333')), 650, 235, 1.1, -1, 25))
@@ -204,8 +204,8 @@ def questions(t, num):
         x0, y0 = 60, y + 128
         s.arrow(x0, y0, x0 + a[0] * k, y0 - a[1] * k, BLUE, 3)
         s.arrow(x0, y0, x0 + b[0] * k, y0 - b[1] * k, ORANGE, 3)
-        s.rect(212, y + 40, 226, 56, SAND, r=8, opacity=.5)
-        s.text(325, y + 74, words, size=17, bold=True)
+        s.rect(192, y + 40, 246, 56, SAND, r=8, opacity=.5)
+        s.text(315, y + 74, words, size=16, bold=True)
         for i, (ask, n) in enumerate(answers):
             yy = y + 68 + (i * 2 - 1) * 30 * (len(answers) > 1)
             s.arrow(446, yy, 555, yy, INK, 2)

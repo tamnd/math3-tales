@@ -65,6 +65,12 @@ if __name__ == '__main__':
     # the fan of tones
     fan = [low, lambda t: low(t) + high(t), high, lambda t: -low(t)]
     assert [round(tone_angle(low, g), 3) for g in fan] == [0, 45, 90, 180]
+    # the squares of two readings a quarter of a swing apart make 1, and the 45 degrees of both forks together
+    assert all(near(LOW[k] ** 2 + LOW[(k + 2) % 8] ** 2, 1) for k in range(8))
+    assert near(area(low, fan[1]), pi) and near(area(fan[1], fan[1]), 2 * pi) and round(1 / sqrt(2), 3) == .707
+    # the signs of the four areas, and a drum on one beat with the weight 0
+    quarter = [sum(sin(x) * sin(2 * x) for x in (pi / 2 * (q + (k + .5) / 64) for k in range(64))) for q in range(4)]
+    assert [q > 0 for q in quarter] == [True, False, False, True] and dot((0, 1), (0, 1), (2, 0)) == 0
     # the chord
     assert near(area(chord, low) / pi, 3) and near(area(chord, high) / pi, 5)
     # a question with two tones that lean on each other: one part low, one part of both together

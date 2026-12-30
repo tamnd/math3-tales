@@ -9,16 +9,16 @@ TEXT = {
     'en': dict(
         first='first ruler', second='second ruler', post='post', house='duck house', plank='the plank: 5 m', short='1.08 m are missing', sep=', ', m=' m',
         fits=['60°: too short', '90°: it fits', '120°: too long'], way='the way: ', board='5 m plank', key='orange: a plank of 5 m, laid along the way',
-        bad='the rulers of William', good='a pair that one can trust', q=['b₁', 'b₂'], p=['q₁', 'q₂'], length='grey: the length of each ruler', angle='beside it: the angle between the two',
+        bad='the rulers of William', good='a pair that one can trust', q=['b₁', 'b₂'], p=['q₁', 'q₂'], length='grey: the square of each length', angle='beside it: the angle between the two',
         east='east', north='north', frog='frog', c1='2 along q₁', c2='1 backwards along q₂', true='true: 3 and 4', wrong='shadows: 5 and 5.5',
         floor='floor: 1² + 2² = 5', stick='stick: 5 + 2² = 9 = 3²', table='the table of the certificate', ask='all questions at once',
-        five='5 along the bank', out='3.46 over the water', new='√37 ≈ 6.08 m', bank='bank',
+        five='5 along the bank', out='3.46 over the water', jetty='jetty', wide='width 1', long='length 2', high='height 2', new='√37 ≈ 6.08 m', bank='bank',
         road=[('Two rulers', 'each 1 metre long'), ('Third part', 'the angle counts'), ('Orthonormal', 'length 1, angle 90°'),
               ('Ask each ruler', 'one product'), ('Coordinates', 'no equations'), ('Pythagoras', 'the true length')],
         titles=['A pond from above: a way of 3 and 4 metres at 60 degrees round the pond, and a plank of 5 metres that ends before the duck house',
                 'Three triangles with the sides 3 and 4 at 60, 90 and 120 degrees. The third side is 6.08, 5 and 3.61',
                 'Two tables of products: 1, one half, one half, 1 for the leaning rulers, and 1, 0, 0, 1 for the orthonormal pair',
-                'A frog at (2, 1) and a crooked cross of two rulers. The shadows are 2 and minus 1',
+                'A frog at (2, 1) and a crooked corner of two rulers. The shadows are 2 and minus 1',
                 'Two leaning rulers: the shadows 5 and 5.5 are longer than the true numbers 3 and 4',
                 'A box with the sides 1, 2 and 2, the diagonal of its floor and the long diagonal',
                 'The product of Q transpose and Q is the identity matrix, and Q transpose times the frog is (2, minus 1)',
@@ -27,16 +27,16 @@ TEXT = {
     'vi': dict(
         first='thước thứ nhất', second='thước thứ hai', post='cọc', house='nhà vịt', plank='tấm ván: 5 m', short='hụt 1,08 m', sep='; ', m=' m',
         fits=['60°: ván hụt', '90°: vừa khít', '120°: ván thừa'], way='đường đi: ', board='ván 5 m', key='màu cam: tấm ván 5 m đặt dọc theo đường đi',
-        bad='hai thước của bác William', good='cặp thước tin được', q=['b₁', 'b₂'], p=['q₁', 'q₂'], length='ô xám: độ dài của từng thước', angle='ô bên cạnh: góc giữa hai thước',
+        bad='hai thước của bác William', good='cặp thước tin được', q=['b₁', 'b₂'], p=['q₁', 'q₂'], length='ô xám: bình phương độ dài mỗi thước', angle='ô bên cạnh: góc giữa hai thước',
         east='đông', north='bắc', frog='ếch', c1='2 theo q₁', c2='lùi 1 theo q₂', true='đúng: 3 và 4', wrong='bóng: 5 và 5,5',
         floor='đáy: 1² + 2² = 5', stick='gậy: 5 + 2² = 9 = 3²', table='bảng trong giấy chứng nhận', ask='hỏi mọi câu cùng lúc',
-        five='5 dọc theo bờ', out='3,46 ra mặt nước', new='√37 ≈ 6,08 m', bank='bờ ao',
+        five='5 dọc theo bờ', out='3,46 ra mặt nước', jetty='cầu gỗ', wide='rộng 1', long='dài 2', high='cao 2', new='√37 ≈ 6,08 m', bank='bờ ao',
         road=[('Hai chiếc thước', 'đều dài 1 mét'), ('Phần thứ ba', 'góc cũng phải tính'), ('Trực chuẩn', 'dài 1, góc 90°'),
               ('Hỏi từng thước', 'một phép tích'), ('Tọa độ', 'không cần giải hệ'), ('Pythagoras', 'độ dài đúng')],
         titles=['Ao vịt nhìn từ trên: đường vòng 3 mét và 4 mét ở góc 60 độ, và tấm ván 5 mét không tới nhà vịt',
                 'Ba tam giác có hai cạnh 3 và 4 ở góc 60, 90 và 120 độ. Cạnh thứ ba là 6,08, 5 và 3,61',
                 'Hai bảng tích: 1, một phần hai, một phần hai, 1 cho hai thước nằm nghiêng, và 1, 0, 0, 1 cho cặp trực chuẩn',
-                'Con ếch ở (2; 1) và chữ thập gồm hai thước đặt xoay. Hai cái bóng là 2 và trừ 1',
+                'Con ếch ở (2; 1) và khung sắt gồm hai thước đặt xoay. Hai cái bóng là 2 và trừ 1',
                 'Hai thước nằm nghiêng: hai cái bóng 5 và 5,5 dài hơn hai số đúng 3 và 4',
                 'Chiếc thùng có cạnh 1, 2 và 2, đường chéo đáy và đường chéo dài',
                 'Tích của Q chuyển vị và Q là ma trận đơn vị, và Q chuyển vị nhân với con ếch là (2; trừ 1)',
@@ -79,6 +79,11 @@ def pond(t, num):
     hx, hy = x0 + HOUSE[0] * k, y0 - HOUSE[1] * k
     turn = x0 + 3 * k
     s.line(x0, y0, turn, y0, INK, 3, '7 5')
+    c, e = B2
+    s.poly([(turn - 9 * e, y0 - 9 * c), (hx - 9 * e, hy - 9 * c), (hx + 9 * e, hy + 9 * c), (turn + 9 * e, y0 + 9 * c)], fill='#d9c7a8', stroke=INK, width=1.2)
+    for i in range(1, 24):
+        px, py = turn + (hx - turn) * i / 24, y0 + (hy - y0) * i / 24
+        s.line(px - 9 * e, py - 9 * c, px + 9 * e, py + 9 * c, '#8a7350', 1)
     s.line(turn, y0, hx, hy, INK, 3, '7 5')
     ruler(s, x0, y0, (1, 0), k, BLUE, wide=-11)
     ruler(s, x0, y0, B2, k, GREEN)
@@ -94,7 +99,7 @@ def pond(t, num):
     s.text(x0 + 1.1 * k, y0 + 32, t['first'], BLUE, size=15)
     s.text(x0 + 30, y0 - 84, t['second'], GREEN, at='end', size=15)
     s.text(x0 + 2.2 * k, y0 + 54, '3' + t['m'], size=17, bold=True)
-    s.text((turn + hx) / 2 + 18, (y0 + hy) / 2 + 24, '4' + t['m'], at='start', size=17, bold=True)
+    s.text((turn + hx) / 2 + 18, (y0 + hy) / 2 + 24, t['jetty'] + ': 4' + t['m'], at='start', size=17, bold=True)
     s.text(x0 + 46, y0 - 14, '60°', at='start', size=15)
     for x, y, look in ((560, 230, -1), (610, 280, -1), (250, 90, 1), (180, 130, 1), (590, 130, -1)):
         duck(s, x, y, 1, look)
@@ -113,6 +118,9 @@ def three(t, num):
         s.line(x0, y0, cx, cy, INK, 2, '6 4')
         s.line(x0, y0, bx, y0, BLUE, 3)
         s.line(bx, y0, cx, cy, GREEN, 3)
+        s.line(bx, y0, bx + 1.1 * k, y0, GREY, 1.5, '4 4')
+        s.arc(bx, y0, 18, 0, deg, INK, 1.5)
+        s.text(bx + 36 * cos(radians(deg / 2)), y0 - 36 * sin(radians(deg / 2)) + 5, f'{deg}°', size=13)
         s.dot(cx, cy, INK, 6)
         s.text((x0 + bx) / 2, y0 + 20, 3, BLUE, size=16, bold=True)
         s.text((bx + cx) / 2 + 12, (y0 + cy) / 2 + 6, 4, GREEN, at='start', size=16, bold=True)
@@ -213,11 +221,11 @@ def box(t, num):
     s.line(*c[0, 0, 0], *c[1, 1, 0], BLUE, 3, '8 4')
     s.line(*c[0, 0, 0], *c[1, 1, 1], ORANGE, 4)
     a, b = c[0, 0, 0], c[0, 1, 0]
-    s.text((a[0] + b[0]) / 2, y0 + 24, 2, size=17, bold=True)
-    s.text((b[0] + c[1, 1, 0][0]) / 2 + 12, (b[1] + c[1, 1, 0][1]) / 2 + 14, 1, size=17, bold=True)
-    s.text(c[1, 1, 0][0] + 14, (c[1, 1, 0][1] + c[1, 1, 1][1]) / 2, 2, at='start', size=17, bold=True)
-    s.text(440, 215, t['floor'], BLUE, at='start', size=17, bold=True)
-    s.text(440, 110, t['stick'], ORANGE, at='start', size=17, bold=True)
+    s.text((a[0] + b[0]) / 2, y0 + 24, t['long'], size=17, bold=True)
+    s.text((b[0] + c[1, 1, 0][0]) / 2 + 12, (b[1] + c[1, 1, 0][1]) / 2 + 14, t['wide'], at='start', size=17, bold=True)
+    s.text(c[1, 1, 0][0] + 14, (c[1, 1, 0][1] + c[1, 1, 1][1]) / 2, t['high'], at='start', size=17, bold=True)
+    s.text(500, 235, t['floor'], BLUE, at='start', size=17, bold=True)
+    s.text(500, 90, t['stick'], ORANGE, at='start', size=17, bold=True)
     return s
 
 
@@ -259,7 +267,7 @@ def new_plank(t, num):
     s.text(x0 - 14, y0 + 24, t['post'], at='end', size=16, bold=True)
     s.text((x0 + hx) / 2 + 40, y0 + 34, t['five'], BLUE, size=16, bold=True)
     s.text(hx + 12, (y0 + hy) / 2 + 40, t['out'], GREEN, at='start', size=15, bold=True)
-    s.text(x0 + 130, y0 - 150, t['new'], '#7a5b33', size=17, bold=True)
+    s.text(x0 + 92, y0 - 142, t['new'], '#7a5b33', size=17, bold=True)
     for f in (.3, .48, .66):
         duck(s, x0 + (hx - x0) * f, y0 - (y0 - hy) * f - 2, 1.05)
     return s

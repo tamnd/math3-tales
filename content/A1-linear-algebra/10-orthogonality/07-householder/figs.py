@@ -131,8 +131,8 @@ def middle(t, num):
     s.dot(*o, INK, 6)
     s.text(x[0] + 6, x[1] - 16, t['post'], size=17, bold=True)
     s.text(y[0] + 14, y[1] + 6, t['target'], GREEN, at='start', size=17, bold=True)
-    s.text(p((3.55, 3.1))[0] + 12, p((3.55, 3.1))[1], t['v'], RED, at='start', size=17, bold=True)
-    s.text(m[0] + 18, m[1] + 22, t['middle'], ORANGE, at='start', size=16, bold=True)
+    s.text(*p((3.62, 2.5)), t['v'], RED, at='end', size=17, bold=True)
+    s.text(*p((4.2, .72)), t['middle'], ORANGE, at='end', size=16, bold=True)
     s.text(p((6.3, 3.5))[0], p((6.3, 3.5))[1] - 14, t['glass'], '#3d7186', size=16, bold=True)
     return s
 

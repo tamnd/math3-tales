@@ -5,7 +5,7 @@ form: 2
 
 William the builder was standing in the duck pond, up to his knees, with a plank in his arms, and eleven ducks were looking at him as if he had come about the rent. The plank was new. It was exactly five metres long. One end should have been on the post at the edge of the pond and the other end on the doorstep of the duck house, which stands out in the water on four legs.
 
-You cannot lay a tape across a pond, so William had measured round it. From the post he went three metres along the bank, in the direction of his first ruler. There he turned, and went four metres along the jetty in the direction of his second ruler, and that brought him to the duck house. Then he had asked Oliver how long the plank must be, and Oliver had not even slowed down. Three and four make five. He had known this for years.
+A tape across a pond sags into the water, so William had measured round it. From the post he went three metres along the bank, in the direction of his first ruler. There he turned, and went four metres along the old jetty in the direction of his second ruler, and that brought him to the duck house. (The ducks did not use the jetty. The cat Euclid slept on it. That was why they needed a plank.) Then he had asked Oliver how long the plank must be, and Oliver had not even slowed down. Three and four make five. He had known this for years.
 
 Now he came through the gate with Alice and saw what his sum had done.
 
@@ -17,11 +17,13 @@ Now he came through the gate with Alice and saw what his sum had done.
 
 Alice read both certificates twice. There was nothing wrong with either of them, but each spoke of one ruler only. Not a word was said about how the two lay towards each other. She borrowed a protractor from somebody who had one in his pocket, and between the rulers she found $60°$.
 
-Write $\mathbf b_1$ and $\mathbf b_2$ for the rulers, as arrows of length $1$. The way to the duck house is $3\mathbf b_1+4\mathbf b_2$. Its length comes from its product with itself, as for the tunes of Eleanor. Every part meets every part:
+Write $\mathbf b_1$ and $\mathbf b_2$ for the rulers, as arrows of length $1$. The way to the duck house is $3\mathbf b_1+4\mathbf b_2$. Its length comes from its product with itself, as for the tunes of Eleanor. When a sum is multiplied by itself, every part is multiplied by every part, so $3\cdot4=12$ comes twice, once in each order:
 
 $$\|3\mathbf b_1+4\mathbf b_2\|^2=9+16+2\cdot12\,\langle\mathbf b_1,\mathbf b_2\rangle$$
 
 Oliver's $25$ is there, and behind it stands a third part that he had not counted. For rulers of length $1$ the product $\langle\mathbf b_1,\mathbf b_2\rangle$ is the cosine of the angle between them. At $60°$ it is $\tfrac12$, the third part is $12$, and the way is $\sqrt{37}$ metres long.
+
+Both rulers start at the post, but on his way the second one began where the first one ended. So $60°$ is the turn that William made there, away from straight on. The corner of the triangle itself is $180°-60°=120°$. It is wider than a right angle, and a wide corner has a long side opposite to it.
 
 | Angle between the rulers | Third part of the sum | The straight way | A plank of 5 metres |
 |---:|---:|---:|---|
@@ -29,7 +31,7 @@ Oliver's $25$ is there, and behind it stands a third part that he had not counte
 | 90° | 0 | √25 = 5 m | fits |
 | 120° | −12 | √13 ≈ 3.61 m | goes in at the door and across the room |
 
-![Figure 2. The same three metres and the same four metres, for three different angles between the rulers.](figs/02-en.svg)
+![Figure 2. The same three metres and the same four metres, for three different angles between the rulers. The angle is the turn away from the dashed line.](figs/02-en.svg)
 
 So three and four do make five, but only when they meet at a right angle. Two perfect rulers can still be a bad pair.
 
@@ -41,7 +43,7 @@ So three and four do make five, but only when they meet at a right angle. Two pe
 | But lean them close, and five's too short,
 | As ducks and one wet builder taught.
 | Or lean them wide, and five's too long,
-| And pokes the ducks, and that is wrong.
+| And stands where planks do not belong.
 | So ask, before you saw a plank,
 | How three and four stand on the bank.
 :::
@@ -56,11 +58,11 @@ The two numbers $1$ on the diagonal say that each ruler has length $1$. The numb
 
 Both parts are needed. The rulers on the grass had length $1$ and leaned. The arrows $(1,1)$ and $(1,-1)$ stand at a right angle, but each of them is $\sqrt2$ long, so whoever counts three steps of them has gone more than three metres.
 
-William took an iron square out of his shed and screwed the rulers to it. Now they formed a cross that kept its right angle wherever one laid it.
+William took an iron square out of his shed and screwed the rulers to it. Now they formed an iron corner that kept its right angle wherever one laid it.
 
 ## Where is the frog?
 
-A frog sat in the grass, two metres to the east of the post and one metre to the north, at $\mathbf v=(2,1)$. Alice had put the iron cross down crookedly, so its rulers pointed along
+A frog sat in the grass, two metres to the east of the post and one metre to the north, at $\mathbf v=(2,1)$. Alice had put the iron corner down crookedly, so its rulers pointed along
 
 $$\mathbf q_1=\left(\tfrac35,\tfrac45\right),\qquad\mathbf q_2=\left(-\tfrac45,\tfrac35\right)$$
 
@@ -73,7 +75,7 @@ Both have length $1$, because $\tfrac{9}{25}+\tfrac{16}{25}=1$, and their produc
 
 Two metres along the first ruler, then one metre backwards along the second, and there was the frog, who had not expected visitors from that side.
 
-![Figure 4. The frog and the crooked cross. The shadow on each ruler is a coordinate.](figs/04-en.svg)
+![Figure 4. The frog and the crooked corner. The shadow on each ruler is a coordinate.](figs/04-en.svg)
 
 This is the question to the chord once more. In $\langle\mathbf q_1,\mathbf v\rangle=c_1\langle\mathbf q_1,\mathbf q_1\rangle+c_2\langle\mathbf q_1,\mathbf q_2\rangle$ the first product is $1$ and the second is $0$, so only $c_1$ is left. Nothing has to be solved, and nobody needs to know the second ruler in order to use the first.
 
@@ -97,7 +99,7 @@ $$1^2+2^2+2^2=9=3^2$$
 
 ![Figure 6. Pythagoras twice: first across the floor of the box, then up to the far corner.](figs/06-en.svg)
 
-The stick is $3$ metres long. This is Pythagoras for three directions, and it works for any number of them. With orthonormal rulers you can always read a length from the coordinates. The frog shows it too: $2^2+(-1)^2=5$ on the crooked cross, and $2^2+1^2=5$ from east and north.
+The stick is $3$ metres long. This is Pythagoras for three directions, and it works for any number of them. With orthonormal rulers you can always read a length from the coordinates. The frog shows it too: $2^2+(-1)^2=5$ on the crooked corner, and $2^2+1^2=5$ from east and north.
 
 ## A matrix that carries its certificate
 
@@ -107,7 +109,7 @@ If the rulers are the columns of a matrix $Q$, then the rows of the transpose $Q
 
 ## The road so far
 
-Now the plank. William laid the iron cross at the post, with its first ruler along the bank as before. This time the numbers of the duck house were $5$ along the first ruler and about $3.46$ along the second, straight out over the water. The squares are $25$ and $12$, their sum is $37$, and the plank must be $\sqrt{37}\approx6.08$ metres long. He sawed a new one, with a hand's breadth more for the doorstep. It lay there without a sound, and the ducks went over it one after another, as if it had always been there.
+Now the plank. William laid the iron corner at the post, with its first ruler along the bank as before. Even now nobody had to hold a tape over the water. The four metres of the jetty go $4\cdot\tfrac12=2$ metres along the bank and $\sqrt{4^2-2^2}=\sqrt{12}\approx3.46$ metres straight out. So the new numbers of the duck house were $3+2=5$ and $3.46$. Their squares are $25$ and $12$, their sum is $37$, and the plank must be $\sqrt{37}\approx6.08$ metres long. He sawed a new one, with a hand's breadth more for the doorstep. It lay there without a sound, and the ducks went over it one after another, as if it had always been there.
 
 ![Figure 8. The same duck house, measured with rulers at a right angle. Now Pythagoras gives the true length.](figs/08-en.svg)
 
@@ -145,7 +147,7 @@ The small letters $i$ and $j$ are the numbers of the rulers, so $\mathbf q_i$ is
 ## Think about it
 
 1. Are $(1,1)$ and $(1,-1)$ orthonormal? If not, how can one repair them?
-2. The iron cross with $\mathbf q_1=(\tfrac35,\tfrac45)$ and $\mathbf q_2=(-\tfrac45,\tfrac35)$ still lies on the grass. A duck sits at $(5,0)$. What are its coordinates, and does Pythagoras agree?
+2. The iron corner with $\mathbf q_1=(\tfrac35,\tfrac45)$ and $\mathbf q_2=(-\tfrac45,\tfrac35)$ still lies on the grass. A duck sits at $(5,0)$. What are its coordinates, and does Pythagoras agree?
 3. A vector has the coordinates $1$, $2$, $2$ and $4$ for four orthonormal vectors in a space that nobody can draw. How long is it?
 
 ::: {.answers}

@@ -39,13 +39,13 @@ Put a mirror along the old road to the tower. The road has the direction $(2,1)$
 
 How long the normal is does not matter, for if $\mathbf v$ is doubled, then the fraction is halved. It must only not be the arrow $\mathbf 0$, which has no direction.
 
-A mirror keeps every length. The two parts stand at a right angle, so the square of the length is the sum of their two squares, and a square does not care whether its arrow points forwards or backwards. The machine $H$ is therefore an orthogonal matrix, and in the plane it is the flip from the kitchen. The mirror has one more good quality. Whoever looks at the reflection of a reflection sees the thing itself, so $HH=I$. This machine is its own way back.
+A mirror keeps every length. The two parts stand at a right angle, so the square of the length is the sum of their two squares, and a square does not care whether its arrow points forwards or backwards. The machine $H$ is therefore an orthogonal matrix, and in the plane it is the flip from the kitchen. In books a flip is called a **reflection**. The mirror has one more good quality. Whoever looks at the reflection of a reflection sees the thing itself, so $HH=I$. This machine is its own way back.
 
 ## Which mirror brings it level?
 
 Seen from its nail, the signpost was the arrow $(3,4)$. It is $5$ long. Level, and pointing to the garden, it would be $(5,0)$. A mirror could never make $(6,0)$ of it, because it keeps the length. But will it make $(5,0)$?
 
-The mirror stood on rollers. They pushed it with one side against the wall, so that one of its pins came to stand right at the nail, and Oliver tilted the glass a little more and a little less. Each time the signpost in the glass pointed somewhere else, and its end was always on the same circle. Once it pointed at a jar of plums.
+The mirror stood on rollers. They pushed it with one side against the wall, so that one of its pins came to stand right at the nail, and Oliver tilted the glass a little more and a little less. Each time the signpost in the glass pointed somewhere else, and its end was always on the same circle. Once it pointed at a jar of plums on the shelf.
 
 ![Figure 3. Three tilts of the mirror and three images of the signpost. All of them lie on the circle of radius 5.](figs/03-en.svg)
 
@@ -63,7 +63,7 @@ $$\langle\mathbf x+\mathbf y,\ \mathbf x-\mathbf y\rangle=\|\mathbf x\|^2-\|\mat
 
 Four pieces belong to this product, and two of them, $-\langle\mathbf x,\mathbf y\rangle$ and $\langle\mathbf y,\mathbf x\rangle$, have cancelled. So the mirror can go from the nail through this middle. With two arrows of different length the $0$ is missing, and no mirror helps. If $\mathbf x$ and $\mathbf y$ have the same length and are not the same arrow, there is exactly one mirror through the nail that exchanges them. No angle is needed for it, only a subtraction.
 
-They tilted the mirror until it had this direction. In the glass the signpost now pointed level to the garden door, although its words were in mirror writing, as one must expect of a flip. Then Oliver turned the real signpost on its nail until it lay in the same direction as its image. The professor came by and asked who had measured the angle. Nobody had.
+They tilted the mirror until it had this direction. In the glass the signpost now pointed level to the garden door, although its words were in mirror writing, as one must expect of a flip. Alice drew the direction of the image on the wall with chalk. This was necessary, for whoever turns the sign turns the image too. Then they rolled the mirror aside, and Oliver turned the real signpost on its nail until it lay on the chalk line. The professor came by and asked who had measured the angle. Nobody had.
 
 ## The other mirror
 

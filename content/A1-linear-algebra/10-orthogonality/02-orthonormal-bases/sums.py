@@ -3,7 +3,7 @@ from math import cos, radians, sin, sqrt
 
 ALONG = (3, 4)                       # metres along the first ruler and along the second
 B1, B2 = (1.0, 0.0), (.5, sqrt(3) / 2)  # the two rulers of William, 60 degrees apart
-Q1, Q2 = (3 / 5, 4 / 5), (-4 / 5, 3 / 5)  # the iron cross on the grass
+Q1, Q2 = (3 / 5, 4 / 5), (-4 / 5, 3 / 5)  # the iron corner on the grass
 FROG = (2, 1)
 SQUARE = ((1, 1, 1), (1, -1, 0), (1, 1, -2))  # orthogonal, but not of length 1
 BOX = (1, 2, 2)
@@ -32,7 +32,7 @@ if __name__ == '__main__':
     assert round(plank(60) ** 2, 9) == 37 and round(plank(120) ** 2, 9) == 13
     assert round(5 - plank(120), 2) == 1.39 and round(plank(60) - 5, 2) == 1.08
     assert near(B2, (cos(radians(60)), sin(radians(60)))) and abs(dot(B1, B2) - .5) < 1e-12
-    # the iron cross
+    # the iron corner
     assert near((dot(Q1, Q1), dot(Q1, Q2), dot(Q2, Q2)), (1, 0, 1))
     assert near((dot(Q1, FROG), dot(Q2, FROG)), (2, -1)) and near(mix((2, -1), (Q1, Q2)), FROG)
     assert 2 ** 2 + (-1) ** 2 == dot(FROG, FROG) == 5
@@ -46,7 +46,8 @@ if __name__ == '__main__':
     assert near(numbers, (2, -.5, -.5)) and near(mix(numbers, SQUARE), (1, 2, 3)) and [dot(w, w) for w in SQUARE] == [3, 2, 6]
     # the box
     assert dot(BOX, BOX) == 9 and dot(BOX[:2], BOX[:2]) == 5
-    # the duck house, measured square
+    # the duck house, measured square: the jetty goes 2 along the bank and the root of 12 straight out
+    assert 4 * .5 == 2 and 4 ** 2 - 2 ** 2 == 12 and 3 + 2 == 5
     assert near((HOUSE[0], HOUSE[1] ** 2), (5, 12)) and round(HOUSE[1], 2) == 3.46 and round(sqrt(dot(HOUSE, HOUSE)), 2) == 6.08
     # think about it
     assert dot((1, 1), (1, -1)) == 0 and dot((1, 1), (1, 1)) == 2

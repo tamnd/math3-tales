@@ -7,7 +7,7 @@ Oliver had owned a protractor for three weeks, and there was hardly a corner lef
 
 It was Eleanor. She used to give concerts, until her ears became so good that she heard every wrong note in the hall, including the coughs, and had to stop. Two short tunes lay on her desk, one for a low voice and one for a high voice. She wanted both of them sung at the same moment at the harvest supper, and she was afraid that one would get in the way of the other.
 
-"What you need is the angle between them," said Oliver. "Things only get in each other's way when they point in nearly the same direction." And he put his protractor down on the music.
+"What you need is the angle between them," said Oliver. "Things get in each other's way when they lean in the same direction." And he put his protractor down on the music.
 
 | What Oliver measured | Angle | Whose angle it was |
 |---|---:|---|
@@ -61,11 +61,11 @@ But the forks do not stop between the readings. Alice took sixteen readings, and
 
 $$\langle f,g\rangle=\int_0^{2\pi}f(t)\,g(t)\,dt$$
 
-Here $f(t)$ and $g(t)$ are the readings of two tones at the moment $t$, and the low fork needs the time $2\pi$ for one swing.
+Read it like this: the integral, from $0$ to $2\pi$, of $f$ times $g$. Here $f(t)$ and $g(t)$ are the readings of two tones at the moment $t$, and the small $dt$ is the short time that goes with each product. We may choose our unit of time, and we choose it so that one swing of the low fork lasts $2\pi$, as long as the way once round a circle of radius $1$. Then the low reading is the sine of $t$, and the high one is the sine of $2t$.
 
 ![Figure 4. The products at all moments. The two areas above the line are as large as the two areas below it.](figs/04-en.svg)
 
-The areas cancel for a good reason. In the second quarter of its swing, the low fork goes back through the same places, while the high fork does the opposite of what it did before. So each product of the first quarter comes back with a minus sign, and in the second half of the swing the same thing happens again.
+The areas cancel for a good reason. In the second quarter of its swing, the low fork goes back through the same places, while the high fork does the opposite of what it did before, as the moments 2 and 4 of the table show. So each product of the first quarter comes back with a minus sign. In the second half of the swing it is the other way about: the low fork does the opposite, on the other side of rest, and the high fork begins again from the start. This turns every sign of the first half round, and the four areas are plus, minus, minus, plus.
 
 ## The band that was not there
 
@@ -98,7 +98,7 @@ A rule that gives lengths and angles has to keep three promises. A rule that kee
 
 | Promise | In words | Why we need it |
 |---|---|---|
-| Symmetry | Change the places of the two things, and the number stays the same | The angle from one to the other is also the angle back |
+| Symmetry | Change the places of the two things, and the number stays the same | It does not matter from which of the two we begin to measure the angle |
 | Linearity | A tone twice as strong gives twice the number, and a sum of tones gives the sum of the numbers | We can ask about a chord one part at a time |
 | Positivity | A thing with itself gives a number above 0, unless the thing is zero in every place | The square root of this number is the length |
 
@@ -112,13 +112,17 @@ $$|\langle\mathbf u,\mathbf v\rangle|\le\|\mathbf u\|\,\|\mathbf v\|$$
 
 ![Figure 6. The shadow of an arrow is at most as long as the arrow. This is the whole reason for the inequality.](figs/06-en.svg)
 
-This is the **inequality of Cauchy and Schwarz**. It used only the three promises, so with every inner product, for things that are not zero, there is an angle.
+For Alice's first pair this says that $5$ is at most $7.07$. It is the **inequality of Cauchy and Schwarz**. It used only the three promises, so with every inner product, for things that are not zero, there is an angle.
 
 ## Whose right angle?
 
-There is more than one good rule. Suppose the first of two readings stands for $2$ seconds and the second for $3$ seconds. Then it is fair to count the first product twice and the second three times. The numbers $2$ and $3$ are called **weights**. Take $(1,1)$ and $(3,-2)$. With equal weights the sum is $3-2=1$, and with the weights $2$ and $3$ it is $6-6=0$. The same two lists are orthogonal for one rule and not for the other. So whoever says "at a right angle" should also say by which rule. Only the weights must be positive: with a weight of $0$, the brass band disappears again.
+There is more than one good rule. Suppose the first of two readings stands for $2$ seconds and the second for $3$ seconds. Then it is fair to count the first product twice and the second three times. The numbers $2$ and $3$ are called **weights**. Take $(1,1)$ and $(3,-2)$. With equal weights the sum is $3-2=1$, and with the weights $2$ and $3$ it is $6-6=0$. The same two lists are orthogonal for one rule and not for the other. So whoever says "at a right angle" should also say by which rule. Only the weights must be positive. If one beat had the weight $0$, a drum that is struck on this one beat alone would have the length $0$, and it would be gone like the band under Oliver's rule.
 
 With the integral as the rule, Alice could now measure what Oliver's protractor could not. She kept the low fork as the first arm of the angle and compared other tones with it.
+
+First she needed the product of the low tone with itself. Take a reading and the reading a quarter of a swing later, and square both: $0^2+1^2=1$, and $0.71^2+0.71^2$ is $1$ too, but for the rounding. It is so at every moment. Two squares together make $1$, so one square is $\tfrac12$ on the average, and over the time $2\pi$ that gives $\pi$. The high tone with itself gives $\pi$ as well.
+
+Now let both forks sound together. The product of the low tone with this sound is $\pi+0$, and the sound with itself gives $\pi+0+0+\pi=2\pi$. So the cosine is $\pi/(\sqrt\pi\cdot\sqrt{2\pi})=1/\sqrt2\approx0.707$. That is $45°$ again, as with the first pair of arrows.
 
 ![Figure 7. Angles between tones, measured from the low fork. Both forks together lie halfway, at 45 degrees.](figs/07-en.svg)
 
@@ -128,11 +132,11 @@ Eleanor told Oliver to shut his eyes. She made a sound with $3$ parts of the low
 
 $$\langle s,\text{low}\rangle=3\,\langle\text{low},\text{low}\rangle+5\,\langle\text{high},\text{low}\rangle$$
 
-and the second part is $0$, because the two tones are orthogonal. However loud the high tone is, it does not say a word. Now divide by $\langle\text{low},\text{low}\rangle$. This number is $\pi$: the squares of the eight readings of a fork add up to $4$, so a square is $\tfrac12$ on the average, and that during the time $2\pi$ makes $\pi$. Out comes $3$. The same question with the high tone, divided by the same $\pi$, gives $5$.
+and the second part is $0$, because the two tones are orthogonal. However loud the high tone is, it does not say a word. The answer is $3\pi$. Divide it by $\langle\text{low},\text{low}\rangle=\pi$, and out comes $3$. The same question with the high tone, divided by the same $\pi$, gives $5$.
 
 ![Figure 8. Above, each question gets one answer, because the tones are orthogonal. Below, the second tone leans on the first, and the answer is wrong.](figs/08-en.svg)
 
-This fails when the parts are not orthogonal. Mix $1$ part of the low tone with $1$ part of "both together", the tone at $45°$. The question with the low tone now gives $2$, because the leaning tone answers too.
+This fails when the parts are not orthogonal. Mix $1$ part of the low tone with $1$ part of "both together", the tone at $45°$. The question with the low tone now gives $2$ and not $1$, because the leaning tone answers too.
 
 ## The road so far
 
@@ -198,6 +202,6 @@ The pointed brackets hold the two things that the rule compares, and the answer 
 
 *Source: H. Helmholtz, "On the Sensations of Tone", English translation by A. J. Ellis.*
 
-**A word for corners.** "Orthogonal" came into English for corners that you can see: in 1571 a book by Thomas Digges named three kinds of angles, the "Orthogonall", the "Obtuse" and the "Acute". For functions the word is much younger. The mathematician Maxime Bôcher reported that Felix Klein first used it so in his lectures at Göttingen in the summer of 1889. In three hundred years the corner had gone and the right angle had stayed.
+**A word for corners.** "Orthogonal" came into English for corners that you can see: in 1571 a book by Thomas Digges named three kinds of angles, the "Orthogonall", the "Obtuse" and the "Acute". For functions the word is much younger. The mathematician Maxime Bôcher reported that Felix Klein first used it so in his lectures at Göttingen in the summer of 1889. Between 1571 and 1889 the corner had gone, and the right angle had stayed.
 
 *Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", letter O, MacTutor, University of St Andrews.*

@@ -3,11 +3,11 @@ title: Đo góc giữa hai bản nhạc
 form: 2
 ---
 
-Oliver có chiếc thước đo góc mới được ba tuần, mà cả làng đã chẳng còn mấy góc cho cậu đo. Cậu đo mái nhà thờ, đo một miếng pho mát, đo cả mũi giáo sư Abel, và giáo sư đã ngồi rất yên cho cậu đo. Chủ nhật ấy, cậu mang thước leo lên tầng hai nhà hát nhỏ ở quảng trường phía tây, nơi có một ô cửa sổ mở toang và ai đó đang chơi dương cầm.
+Oliver mới có chiếc thước đo góc được ba tuần, mà cả làng đã chẳng còn mấy góc cho cậu đo. Cậu đo mái nhà thờ, đo một miếng pho mát, đo cả mũi giáo sư Abel, và giáo sư đã ngồi rất yên cho cậu đo. Chủ nhật ấy, cậu mang thước leo lên tầng hai nhà hát nhỏ ở quảng trường phía tây, nơi có một ô cửa sổ mở toang và ai đó đang chơi dương cầm.
 
 Người ấy là cô Eleanor. Ngày trước cô vẫn đi biểu diễn, cho đến khi tai cô thính quá, trong khán phòng có nốt nào sai cô cũng nghe thấy, kể cả tiếng ho, và cô đành nghỉ. Trên bàn cô có hai bản nhạc ngắn, một bản cho giọng trầm, một bản cho giọng cao. Cô định cho hát cả hai cùng một lúc trong bữa tiệc mừng mùa gặt, nhưng cứ lo bản này sẽ lấn mất bản kia.
 
-"Vậy thì cô cần biết góc giữa chúng," Oliver nói. "Hai thứ chỉ vướng nhau khi chúng đi về gần cùng một hướng." Nói rồi cậu áp thước lên hai bản nhạc.
+"Vậy thì cô cần biết góc giữa chúng," Oliver nói. "Hai thứ vướng nhau là vì chúng ngả về cùng một hướng." Nói rồi cậu áp thước lên hai bản nhạc.
 
 | Oliver đo cái gì | Góc | Đó là góc của ai |
 |---|---:|---|
@@ -20,7 +20,7 @@ Người ấy là cô Eleanor. Ngày trước cô vẫn đi biểu diễn, cho �
 
 Đo được bốn góc, mà chẳng góc nào là của bản nhạc. In hai bản ấy lên giấy tròn thì nhạc vẫn thế. Nhạc đâu có nằm trong giấy, nhạc ở trong không khí. Oliver cũng thử đo ở đấy rồi. Cậu trèo lên ghế, giơ thước lên trong lúc cô Eleanor đàn, nhưng tìm mãi không thấy cạnh nào để áp thước vào.
 
-Alice không mang thước đo góc. Cô bé mang bút chì, và cô nhớ hồi mới học về mũi tên, người ta từng tìm được góc mà không cần nhìn thấy góc, miễn là có những con số.
+Alice không mang thước đo góc. Cô bé mang bút chì, và cô nhớ bài học đầu tiên về mũi tên: có số trong tay thì chẳng cần nhìn cũng tìm ra góc.
 
 ## Một góc vuông làm bằng số
 
@@ -39,13 +39,13 @@ $$\|\mathbf u-\mathbf v\|^2=\|\mathbf u\|^2+\|\mathbf v\|^2-2\,(u_1v_1+u_2v_2)$$
 
 Với cặp thứ nhất, cạnh thứ ba là $(2;-1)$, và $5=10+5-2\cdot5$. Với cặp thứ hai, cạnh ấy là $(3;-1)$, và $10=5+5-0$.
 
-Theo định lý Pythagoras thuận và đảo, góc là góc vuông khi và chỉ khi bình phương cạnh thứ ba bằng tổng bình phương hai cạnh kia, tức là khi và chỉ khi dấu ngoặc cuối cùng bằng $0$. Dấu ngoặc dương thì cạnh thứ ba ngắn hơn mức của góc vuông, hai mũi tên ngả về phía nhau. Dấu ngoặc âm thì chúng ngả ra xa nhau. Muốn biết góc bao nhiêu độ, ta chia tổng cho hai độ dài, như ở chương 1. Kết quả là **côsin** của góc, bấm máy tính là đổi lại được ra độ: $1$ ứng với $0°$, $0$ ứng với $90°$, còn $-1$ ứng với $180°$. Cặp thứ nhất cho $5/(\sqrt{10}\cdot\sqrt5)\approx0{,}707$, đúng là côsin của $45°$.
+Theo định lý Pythagoras thuận và đảo, góc là góc vuông khi và chỉ khi bình phương cạnh thứ ba bằng tổng bình phương hai cạnh kia, tức là khi và chỉ khi dấu ngoặc cuối cùng bằng $0$. Dấu ngoặc dương thì cạnh thứ ba ngắn hơn so với khi góc vuông, hai mũi tên ngả về phía nhau. Dấu ngoặc âm thì chúng ngả ra xa nhau. Muốn biết góc bao nhiêu độ, ta chia tổng cho hai độ dài, như ở chương 1. Kết quả là **côsin** của góc, bấm máy tính là đổi lại được ra độ: $1$ ứng với $0°$, $0$ ứng với $90°$, còn $-1$ ứng với $180°$. Cặp thứ nhất cho $5/(\sqrt{10}\cdot\sqrt5)\approx0{,}707$, đúng là côsin của $45°$.
 
-Quy tắc này không cần mắt, cũng không cần thấy góc. Chỉ cần hai bộ số nhiều bằng nhau, còn mỗi bộ có bao nhiêu số thì tùy.
+Quy tắc này không cần mắt, cũng không cần thấy góc. Chỉ cần hai bộ có số lượng số bằng nhau, còn mỗi bộ có bao nhiêu số thì tùy.
 
 ## Tám lần ghi của hai chiếc âm thoa
 
-Cô Eleanor có hai chiếc âm thoa, một chiếc kêu trầm, một chiếc kêu bổng. Gõ vào âm thoa thì hai nhánh rung qua rung lại, đẩy không khí, và không khí đẩy vào tai ta. Trong lúc chiếc trầm rung trọn một vòng thì chiếc bổng rung được hai vòng. Alice chọn tám thời điểm cách đều nhau, mỗi thời điểm ghi lại nhánh âm thoa đang lệch khỏi chỗ đứng yên bao nhiêu, và coi chỗ lệch xa nhất là $1$. Một nhánh rung như thế vẽ nên một đường lượn sóng đều đặn, chính là đường hình sin trong lượng giác. Ta chỉ cần độ cao của đường ấy: khi mới hết nửa thời gian đi từ chỗ đứng yên đến chỗ lệch xa nhất, độ cao là $\sqrt{1/2}$, khoảng $0{,}71$.
+Cô Eleanor có hai chiếc âm thoa, một chiếc kêu trầm, một chiếc kêu bổng. Gõ vào âm thoa thì hai nhánh rung qua rung lại, đẩy không khí, và không khí đẩy vào tai ta. Trong lúc chiếc trầm rung trọn một vòng thì chiếc bổng rung được hai vòng. Alice chọn tám thời điểm cách đều nhau, mỗi thời điểm ghi lại nhánh âm thoa đang lệch khỏi chỗ đứng yên bao nhiêu, và coi chỗ lệch xa nhất là $1$. Một nhánh rung như thế vẽ nên một đường lượn sóng đều đặn, chính là đường hình sin trong lượng giác. Ta chỉ cần độ cao của đường ấy: khi đi được nửa thời gian từ lúc đứng yên đến lúc lệch xa nhất, độ cao là $\sqrt{1/2}$, khoảng $0{,}71$.
 
 | Thời điểm | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | Tổng |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -61,17 +61,17 @@ Nhưng giữa hai lần ghi, âm thoa đâu có dừng. Alice ghi mười sáu l
 
 $$\langle f,g\rangle=\int_0^{2\pi}f(t)\,g(t)\,dt$$
 
-Ở đây $f(t)$ và $g(t)$ là độ lệch của hai âm tại thời điểm $t$, và âm trầm rung hết một vòng trong khoảng thời gian $2\pi$.
+Đọc là: tích phân từ $0$ đến $2\pi$ của $f$ nhân $g$. Ở đây $f(t)$ và $g(t)$ là độ lệch của hai âm tại thời điểm $t$, còn $dt$ là quãng thời gian ngắn đi kèm mỗi tích. Đơn vị thời gian thì ta được tự chọn. Ta chọn sao cho âm trầm rung hết một vòng trong thời gian $2\pi$, bằng quãng đường đi hết một vòng tròn bán kính $1$. Khi ấy độ lệch của âm trầm là sin của $t$, của âm bổng là sin của $2t$.
 
 ![Hình 4. Tích của hai âm tại mọi thời điểm. Hai phần diện tích phía trên bằng hai phần phía dưới.](figs/04-vi.svg)
 
-Các diện tích bù hết cho nhau là có lý do. Ở phần tư thứ hai của vòng rung, âm trầm lùi lại qua đúng những chỗ vừa đi, còn âm bổng thì làm ngược hẳn những gì mình vừa làm. Vậy mỗi tích của phần tư thứ nhất đều quay lại với dấu trừ. Sang nửa vòng sau, chuyện ấy lặp lại một lần nữa.
+Các diện tích bù hết cho nhau là có lý do. Ở phần tư thứ hai của vòng rung, âm trầm lùi lại qua đúng những vị trí vừa đi, còn âm bổng thì lệch về phía ngược lại, cứ xem thời điểm 2 và 4 trong bảng thì thấy. Vậy mỗi tích của phần tư thứ nhất đều quay lại với dấu trừ. Sang nửa vòng sau thì đổi vai: âm trầm làm ngược lại, ở phía bên kia chỗ đứng yên, còn âm bổng làm lại từ đầu. Thế là mọi dấu của nửa đầu đều đảo, và bốn phần diện tích lần lượt là dương, âm, âm, dương.
 
 ## Ban nhạc không có thật
 
 Oliver thích lắm. Đã có quy tắc biến hai bản nhạc thành một con số thì cậu cũng nghĩ ra được một quy tắc nhanh hơn. Quy tắc của cậu là nhân hai số ghi đầu tiên với nhau, bỏ hết phần còn lại, rồi đi uống trà.
 
-Thật không may cho quy tắc ấy, đúng lúc đó ban kèn đồng của làng rẽ vào quảng trường. Bản hành khúc của họ mở đầu bằng một nhịp nghỉ, số ghi được là $0;5;5;5$. Oliver nhân ban kèn với chính ban kèn, được $0\cdot0=0$. Độ dài là căn bậc hai của tích ấy, vậy ban kèn có độ dài $0$, và theo quy tắc của cậu thì ngoài quảng trường chẳng có ai. Cái chẳng có ai ấy đi qua dưới cửa sổ mất mấy phút liền.
+Thật không may cho quy tắc ấy, đúng lúc đó ban kèn đồng của làng rẽ vào quảng trường. Bản hành khúc của họ mở đầu bằng một nhịp nghỉ, số ghi được là $0;5;5;5$. Oliver nhân ban kèn với chính ban kèn, được $0\cdot0=0$. Độ dài là căn bậc hai của tích ấy, vậy ban kèn có độ dài $0$, và theo quy tắc của cậu thì ngoài quảng trường chẳng có ai. Cái "chẳng có ai" ấy đi qua dưới cửa sổ mất mấy phút liền.
 
 ![Hình 5. Quy tắc của Oliver chỉ nghe nhịp đầu. Cả một ban kèn đồng có độ dài bằng 0.](figs/05-vi.svg)
 
@@ -89,36 +89,40 @@ Thật không may cho quy tắc ấy, đúng lúc đó ban kèn đồng của l�
 | Vang từ tây sang đông.
 |
 | Muốn biết ai có mặt,
-| Phải nghe trọn bài ca.
+| Phải nghe hết cả bài.
 | Chỉ được ghi số 0
-| Khi chẳng ai đi qua.
+| Khi phố chẳng còn ai.
 :::
 
 Quy tắc nào muốn cho ta độ dài và góc thì phải giữ ba lời hứa. Quy tắc giữ đủ ba lời hứa gọi là **tích trong**. Giá trị của tích trong với $\mathbf u$ và $\mathbf v$ viết là $\langle\mathbf u,\mathbf v\rangle$, như ta vừa viết cho hai âm thoa. Nhiều giáo trình gọi luôn tích trong là "tích vô hướng". Trong truyện này, tích vô hướng là tên của một tích trong cụ thể: nhân từng vị trí rồi cộng.
 
 | Lời hứa | Nói bằng lời | Vì sao cần |
 |---|---|---|
-| Đối xứng | Đổi chỗ hai vật, con số vẫn thế | Góc từ vật này sang vật kia cũng là góc đi ngược lại |
+| Đối xứng | Đổi chỗ hai vật, con số vẫn thế | Bắt đầu đo góc từ vật nào cũng được |
 | Tuyến tính | Âm mạnh gấp đôi thì số gấp đôi, hai âm cộng lại thì hai số cộng lại | Có thể hỏi một hợp âm từng phần một |
 | Xác định dương | Một vật với chính nó luôn cho số lớn hơn 0, trừ khi vật ấy bằng 0 ở mọi vị trí | Căn bậc hai của số ấy là độ dài |
 
 Có tích trong rồi thì độ dài là $\|\mathbf v\|=\sqrt{\langle\mathbf v,\mathbf v\rangle}$, khoảng cách là độ dài của $\mathbf u-\mathbf v$, còn côsin của góc là $\langle\mathbf u,\mathbf v\rangle$ chia cho hai độ dài.
 
-Vẫn còn một chỗ đáng lo. Côsin không bao giờ lớn hơn $1$ hay nhỏ hơn $-1$. Nếu phép chia cho ra $1{,}3$ thì chẳng có góc nào cả. Alice vẽ cái bóng của $\mathbf v$ trên đường thẳng của $\mathbf u$. Cái bóng là một bội số $c\,\mathbf u$, còn phần dư $\mathbf v-c\,\mathbf u$ thì vuông góc với $\mathbf u$. Vậy theo Pythagoras, bình phương cái bóng cộng bình phương phần dư bằng $\|\mathbf v\|^2$. Bình phương thì không âm, nên cái bóng không bao giờ dài hơn $\mathbf v$.
+Vẫn còn một chỗ đáng lo. Côsin không bao giờ lớn hơn $1$ hay nhỏ hơn $-1$. Nếu phép chia cho ra $1{,}3$ thì chẳng có góc nào cả. Alice vẽ cái bóng của $\mathbf v$ trên đường thẳng của $\mathbf u$. Cái bóng là một bội số $c\,\mathbf u$, còn phần còn lại $\mathbf v-c\,\mathbf u$ thì vuông góc với $\mathbf u$. Vậy theo Pythagoras, bình phương cái bóng cộng bình phương phần còn lại bằng $\|\mathbf v\|^2$. Bình phương thì không âm, nên cái bóng không bao giờ dài hơn $\mathbf v$.
 
-Cái bóng dài bao nhiêu? Phần dư vuông góc với $\mathbf u$ nghĩa là $\langle\mathbf u,\mathbf v\rangle-c\,\langle\mathbf u,\mathbf u\rangle=0$. Vậy $c$ bằng $\langle\mathbf u,\mathbf v\rangle/\|\mathbf u\|^2$, và $c\,\mathbf u$ dài $|\langle\mathbf u,\mathbf v\rangle|/\|\mathbf u\|$. Số này không vượt quá $\|\mathbf v\|$. Nhân cả hai vế với $\|\mathbf u\|$:
+Cái bóng dài bao nhiêu? Phần còn lại vuông góc với $\mathbf u$ nghĩa là $\langle\mathbf u,\mathbf v\rangle-c\,\langle\mathbf u,\mathbf u\rangle=0$. Vậy $c$ bằng $\langle\mathbf u,\mathbf v\rangle/\|\mathbf u\|^2$, và $c\,\mathbf u$ dài $|\langle\mathbf u,\mathbf v\rangle|/\|\mathbf u\|$. Số này không vượt quá $\|\mathbf v\|$. Nhân cả hai vế với $\|\mathbf u\|$:
 
 $$|\langle\mathbf u,\mathbf v\rangle|\le\|\mathbf u\|\,\|\mathbf v\|$$
 
-![Hình 6. Bóng của một mũi tên dài nhất cũng chỉ bằng mũi tên. Bất đẳng thức chỉ nói có thế.](figs/06-vi.svg)
+![Hình 6. Bóng của mũi tên có dài lắm cũng chỉ bằng chính mũi tên. Bất đẳng thức chỉ nói có thế.](figs/06-vi.svg)
 
-Đó là **bất đẳng thức Cauchy-Schwarz**, sách phổ thông ở ta quen gọi là bất đẳng thức Bunyakovsky. Lý lẽ trên chỉ dùng ba lời hứa, nên với tích trong nào cũng vậy, hai vật khác $0$ luôn có một góc.
+Với cặp mũi tên đầu tiên của Alice, điều này nói rằng $5$ không vượt quá $7{,}07$. Đó là **bất đẳng thức Cauchy-Schwarz**, sách phổ thông ở ta quen gọi là bất đẳng thức Bunyakovsky. Lý lẽ trên chỉ dùng ba lời hứa, nên với tích trong nào cũng vậy, hai vật khác $0$ luôn có một góc.
 
 ## Vuông góc theo ai?
 
-Quy tắc tốt không chỉ có một. Giả sử trong hai số ghi được, số thứ nhất ứng với $2$ giây, số thứ hai ứng với $3$ giây. Vậy thì tích thứ nhất nên được tính hai lần, tích thứ hai nên được tính ba lần. Hai số $2$ và $3$ ấy gọi là **trọng số**. Lấy $(1;1)$ và $(3;-2)$. Tính đều nhau thì tổng là $3-2=1$. Tính theo trọng số $2$ và $3$ thì tổng là $6-6=0$. Vẫn hai bộ số ấy, theo quy tắc này thì trực giao, theo quy tắc kia thì không. Cho nên nói "vuông góc" thì cũng nên nói rõ theo quy tắc nào. Chỉ có điều trọng số phải dương: để trọng số bằng $0$ thì ban kèn lại biến mất.
+Quy tắc tốt không chỉ có một. Giả sử trong hai số ghi được, số thứ nhất ứng với $2$ giây, số thứ hai ứng với $3$ giây. Vậy thì tích thứ nhất nên được tính hai lần, tích thứ hai nên được tính ba lần. Hai số $2$ và $3$ ấy gọi là **trọng số**. Lấy $(1;1)$ và $(3;-2)$. Tính đều nhau thì tổng là $3-2=1$. Tính theo trọng số $2$ và $3$ thì tổng là $6-6=0$. Vẫn hai bộ số ấy, theo quy tắc này thì trực giao, theo quy tắc kia thì không. Cho nên nói "vuông góc" thì cũng nên nói rõ theo quy tắc nào. Chỉ có điều trọng số phải dương. Nếu có một nhịp mang trọng số $0$ thì tiếng trống chỉ gõ đúng vào nhịp ấy sẽ có độ dài $0$, và biến mất như ban kèn dưới quy tắc của Oliver.
 
 Lấy tích phân làm quy tắc, Alice đo được cái mà thước của Oliver không đo được. Cô coi âm trầm là cạnh thứ nhất của góc, rồi đem các âm khác ra so.
+
+Trước hết cô cần tích trong của âm trầm với chính nó. Lấy một lần ghi và lần ghi sau đó một phần tư vòng rung, bình phương cả hai: $0^2+1^2=1$, còn $0{,}71^2+0{,}71^2$ cũng là $1$, chỉ lệch chút ít do làm tròn. Ở thời điểm nào cũng vậy. Hai bình phương gộp lại được $1$, nên trung bình mỗi bình phương là $\tfrac12$, nhân với thời gian $2\pi$ thì được $\pi$. Âm bổng nhân với chính âm bổng cũng cho $\pi$.
+
+Giờ cho cả hai âm thoa cùng kêu. Tích trong của âm trầm với âm chung ấy là $\pi+0$, còn âm chung với chính âm chung cho $\pi+0+0+\pi=2\pi$. Vậy côsin là $\pi/(\sqrt\pi\cdot\sqrt{2\pi})=1/\sqrt2\approx0{,}707$. Lại là $45°$, như ở cặp mũi tên đầu tiên.
 
 ![Hình 7. Góc giữa các âm, tính từ âm trầm. Hai âm thoa cùng kêu thì nằm đúng ở giữa, tại 45 độ.](figs/07-vi.svg)
 
@@ -128,11 +132,11 @@ Cô Eleanor bảo Oliver nhắm mắt lại. Cô tạo ra một âm thanh gồm 
 
 $$\langle s,\text{trầm}\rangle=3\,\langle\text{trầm},\text{trầm}\rangle+5\,\langle\text{bổng},\text{trầm}\rangle$$
 
-và phần sau bằng $0$ vì hai âm trực giao. Âm bổng có to đến đâu cũng không chen vào được tiếng nào. Giờ đem chia cho $\langle\text{trầm},\text{trầm}\rangle$. Số này là $\pi$: bình phương tám lần ghi của một âm thoa cộng lại được $4$, trung bình mỗi bình phương là $\tfrac12$, nhân với thời gian $2\pi$ thì thành $\pi$. Chia xong ta được $3$. Đem câu ấy hỏi với âm bổng, cũng chia cho $\pi$, thì được $5$.
+và phần sau bằng $0$ vì hai âm trực giao. Âm bổng có to đến đâu cũng không chen vào được tiếng nào. Câu trả lời là $3\pi$. Chia cho $\langle\text{trầm},\text{trầm}\rangle=\pi$ thì được $3$. Đem câu ấy hỏi với âm bổng, cũng chia cho $\pi$, thì được $5$.
 
 ![Hình 8. Phía trên, hai âm trực giao nên hỏi âm nào chỉ âm ấy trả lời. Phía dưới, âm thứ hai ngả về âm thứ nhất nên câu trả lời sai.](figs/08-vi.svg)
 
-Khi các phần không trực giao, cách này hỏng. Trộn $1$ phần âm trầm với $1$ phần "cả hai cùng kêu", tức là âm nằm ở $45°$. Hỏi âm trầm thì lần này được $2$, vì âm nằm nghiêng kia cũng trả lời theo.
+Khi các phần không trực giao, cách này hỏng. Trộn $1$ phần âm trầm với $1$ phần "cả hai cùng kêu", tức là âm nằm ở $45°$. Hỏi âm trầm thì lần này được $2$ chứ không phải $1$, vì âm nằm nghiêng kia cũng trả lời theo.
 
 ## Con đường đã đi
 
@@ -145,7 +149,7 @@ Cô Eleanor lấy bộ số của hai bản nhạc, nhân từng cặp, cộng h
 
 | Hai âm vuông góc với nhau,
 | Hỏi trầm, bổng có nói đâu nửa lời.
-| Nghiêng nhau chỉ một chút thôi,
+| Ngả vào nhau một chút thôi,
 | Hỏi ai cũng thấy cả đôi ùa vào.
 :::
 
@@ -196,6 +200,6 @@ Trong hai dấu ngoặc nhọn là hai vật được đem ra so, kết quả l�
 
 *Nguồn: H. Helmholtz, "On the Sensations of Tone", bản tiếng Anh của A. J. Ellis.*
 
-**Một chữ sinh ra từ góc nhà.** Trong tiếng Anh, chữ "orthogonal" ban đầu chỉ những góc nhìn thấy được: năm 1571, một cuốn sách của Thomas Digges kể tên ba loại góc là "Orthogonall", "Obtuse" và "Acute", tức là vuông, tù và nhọn. Với hàm số thì chữ ấy trẻ hơn nhiều. Nhà toán học Maxime Bôcher kể rằng Felix Klein là người đầu tiên dùng chữ ấy như vậy, trong các bài giảng ở Göttingen mùa hè năm 1889. Hơn ba trăm năm sau, người ta vẫn nói "vuông góc" ở những nơi không còn góc nào để nhìn.
+**Một chữ của những góc nhìn thấy được.** Trong tiếng Anh, chữ "orthogonal" ban đầu chỉ những góc nhìn thấy được: năm 1571, một cuốn sách của Thomas Digges kể tên ba loại góc là "Orthogonall", "Obtuse" và "Acute", tức là vuông, tù và nhọn. Với hàm số thì chữ ấy trẻ hơn nhiều. Nhà toán học Maxime Bôcher kể rằng Felix Klein là người đầu tiên dùng chữ ấy như vậy, trong các bài giảng ở Göttingen mùa hè năm 1889. Từ năm 1571 đến năm 1889, góc đã biến mất mà chữ "vuông góc" vẫn còn.
 
 *Nguồn: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", chữ cái O, MacTutor, Đại học St Andrews.*
