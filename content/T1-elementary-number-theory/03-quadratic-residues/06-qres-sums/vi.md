@@ -116,15 +116,15 @@ Một số như thế, mà chiếc giường không bao giờ phải đi quá, g
 
 ## Điều chưa ai biết
 
-Hình vẽ cho thấy chặn trên này quá cẩn thận. Với các gian nhỏ hơn $1000$, cổng im lặng đầu tiên không bao giờ xa hơn cổng 13, và chuyện ấy chỉ xảy ra một lần, ở gian 479. Trong hơn một nửa số gian đó, chiếc giường dừng ở cổng 2. Nhưng nếu gặp đúng gian, chiếc giường phải đi xa mãi:
+Hình vẽ cho thấy chặn trên này quá cẩn thận. Với các gian nhỏ hơn $1000$, cổng im lặng đầu tiên không bao giờ xa hơn cổng 13, và chuyện ấy chỉ xảy ra một lần, ở gian 479. Trong hơn một nửa số gian đó, chiếc giường dừng ở cổng 2. Nhưng nếu gặp đúng gian, chiếc giường phải đi xa mãi. Bảng này ghi gian đầu tiên mà chiếc giường phải đến từng cổng:
 
-| Gian đầu tiên mà giường phải đến cổng ... | 5 | 7 | 11 | 13 | 17 | 19 | 23 | 29 | 31 |
+| Cổng | 5 | 7 | 11 | 13 | 17 | 19 | 23 | 29 | 31 |
 |---|---|---|---|---|---|---|---|---|---|
-| Cỡ của gian | 23 | 71 | 311 | 479 | 1559 | 5711 | 10 559 | 18 191 | 31 391 |
+| Gian | 23 | 71 | 311 | 479 | 1559 | 5711 | $10\,559$ | $18\,191$ | $31\,391$ |
 
 Chẳng có quãng nào là xa nhất. Bạn chọn khoảng cách nào thì cũng có một gian mà chiếc giường phải đi xa hơn thế. Lúc này ta tạm tin điều ấy, vì chứng minh cần đến chương sau và thêm một sự thật nữa về số nguyên tố.
 
-Vậy chặn trên đúng là bao nhiêu? Năm 1957, David Burgess chứng minh rằng với $p$ lớn, cổng im lặng đầu tiên nằm trước một lũy thừa của $p$ có số mũ chỉ nhỉnh hơn $0{,}152$ một chút. Căn bậc hai là lũy thừa có số mũ $0{,}5$. Số mũ cho ta biết điều gì? Nó cho biết còn lại bao nhiêu phần số chữ số. Nếu $p$ dài $100$ chữ số thì căn bậc hai dài $50$ chữ số, còn lũy thừa với số mũ $0{,}152$ chỉ dài $16$ chữ số. Tính đến tháng 12 năm 2026, chưa ai có số mũ tốt hơn với một chứng minh đã được phản biện. Các nhà toán học tin rằng con số thật nhỏ hơn nhiều. Nếu một giả thuyết nổi tiếng chưa được chứng minh là đúng, giả thuyết Riemann tổng quát, thì cổng ấy nằm dưới $2(\ln p)^2$, trong đó $\ln$ là logarit tự nhiên, bằng khoảng $2{,}3$ lần số chữ số. Với một số nguyên tố dài 100 chữ số, con số này vào khoảng 106 000. Máy tính coi thế là ít, và đó là tin vui cho đường về từ tiếng vọng, vì muốn bắt đầu thì phải có một cánh cổng đóng.
+Vậy chặn trên đúng là bao nhiêu? Năm 1957, David Burgess chứng minh rằng với $p$ lớn, cổng im lặng đầu tiên nằm trước một lũy thừa của $p$ có số mũ chỉ nhỉnh hơn $0{,}152$ một chút. Căn bậc hai là lũy thừa có số mũ $0{,}5$. Số mũ cho ta biết điều gì? Nó cho biết còn lại bao nhiêu phần số chữ số. Nếu $p$ dài $100$ chữ số thì căn bậc hai dài $50$ chữ số, còn lũy thừa với số mũ $0{,}152$ chỉ dài $16$ chữ số. Tính đến tháng 12 năm 2026, chưa ai có số mũ tốt hơn với một chứng minh đã được phản biện. Các nhà toán học tin rằng con số thật nhỏ hơn nhiều. Nếu một giả thuyết nổi tiếng chưa được chứng minh là đúng, giả thuyết Riemann tổng quát, thì cổng ấy nằm dưới $2(\ln p)^2$, trong đó $\ln$ là logarit tự nhiên, bằng khoảng $2{,}3$ lần số chữ số. Với một số nguyên tố dài 100 chữ số, con số này vào khoảng $106\,000$. Máy tính coi thế là ít, và đó là tin vui cho đường về từ tiếng vọng, vì muốn bắt đầu thì phải có một cánh cổng đóng.
 
 Ở gian 479, bác Gunnakarr vác giường đến cổng 13. Con dê già nhất, con đeo chuông số 13, đã nằm sẵn ở đấy. Bà dê già đi thẳng một mạch đến nơi, chẳng cần giường mà cũng chẳng cần định lý.
 
