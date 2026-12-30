@@ -10,28 +10,28 @@ TEXT = {
     'en': dict(
         pair='({}, {})', glass='mirror', up='stays', at='turned round', tower='tower', image='tower in the mirror', once='once', twice='twice', road='road', normal='normal v = (−1, 2)',
         nail='nail', post='signpost x = (3, 4)', target='y = (5, 0)', v='v = x − y', middle='middle (4, 2)', garden='to the garden', broom='to the cupboard', near='near mirror', far='far mirror', now='(5, 0.2)', level='level',
-        start='A', m1='after mirror 1', m2='after mirror 2: R', shadows='shadows taken away', mirrors='mirrors', less='less than 1°', exact='90°',
-        steps=[('Mirror', 'turns one direction'), ('Take away twice', 'to the glass, behind it'), ('v = x − y', 'the wanted mirror'), ('Far side', 'add, not subtract'), ('Next mirror', 'spares what is ready'), ('Triangle R', 'A = QR')],
+        start='A', m1='after mirror 1', m2='after mirror 2: R', shadows='measured on the bar as it came', mirrors='mirrors', less='less than 1°', exact='90°',
+        steps=[('Mirror', 'turns one direction'), ('Take off twice', 'to the glass, behind it'), ('v = x − y', 'the wanted mirror'), ('Far side', 'add, not subtract'), ('Next mirror', 'spares what is ready'), ('Triangle R', 'A = QR')],
         titles=['Oliver before the mirror. Arrows upwards stay the same, arrows towards the glass are turned round',
                 'The tower goes along the normal to the pebble on the mirror and as far again behind it',
-                'Three positions of a mirror send the signpost to three places on one circle',
+                'Three tilts of a mirror send the signpost to three places on one circle',
                 'The difference of (3, 4) and (5, 0) is the normal, and the mirror passes through the middle (4, 2)',
                 'Two mirrors at a right angle send the signpost to (5, 0) and to (−5, 0)',
-                'The near mirror sends (5, 0.2) to (5, −0.2), and the far mirror sends it to (−5, 0)',
+                'The near mirror lies level and sends (5, 0.2) to (5, −0.2). The far mirror stands upright and sends it to (−5, 0)',
                 'The matrix A, the matrix after the first mirror and the triangle after the second mirror',
                 'The two worst of eight new bars: almost on top of each other, and at a right angle',
-                'Six steps: mirror, take away twice, the difference, the far side, the next mirror, the triangle']),
+                'Six steps: mirror, take off twice, the difference, the far side, the next mirror, the triangle']),
     'vi': dict(
         pair='({}; {})', glass='gương', up='ở yên', at='quay ngược', tower='tháp', image='tháp trong gương', once='lần một', twice='lần hai', road='con đường', normal='pháp tuyến v = (−1; 2)',
         nail='đinh', post='tấm biển x = (3; 4)', target='y = (5; 0)', v='v = x − y', middle='điểm giữa (4; 2)', garden='ra vườn', broom='vào tủ', near='gương gần', far='gương xa', now='(5; 0,2)', level='nằm ngang',
-        start='A', m1='sau gương 1', m2='sau gương 2: R', shadows='bớt hình chiếu', mirrors='dùng gương', less='chưa tới 1°', exact='90°',
+        start='A', m1='sau gương 1', m2='sau gương 2: R', shadows='đo trên thanh lúc mới đưa tới', mirrors='dùng gương', less='chưa tới 1°', exact='90°',
         steps=[('Gương', 'quay ngược một hướng'), ('Bớt đi hai lần', 'tới gương, ra sau gương'), ('v = x − y', 'tấm gương cần tìm'), ('Phía xa', 'cộng thay vì trừ'), ('Gương tiếp theo', 'không đụng chỗ đã xong'), ('Tam giác R', 'A = QR')],
         titles=['Oliver trước gương. Mũi tên chỉ lên thì ở yên, mũi tên chỉ vào gương thì quay ngược',
                 'Ngọn tháp đi theo pháp tuyến tới viên sỏi trên gương, rồi ra sau gương một quãng bằng thế',
-                'Ba vị trí của gương đưa tấm biển tới ba chỗ trên một đường tròn',
+                'Ba độ ngả của gương đưa tấm biển tới ba chỗ trên một đường tròn',
                 'Hiệu của (3; 4) và (5; 0) là pháp tuyến, gương đi qua điểm giữa (4; 2)',
                 'Hai tấm gương vuông góc đưa tấm biển tới (5; 0) và (−5; 0)',
-                'Gương gần đưa (5; 0,2) tới (5; −0,2), gương xa đưa tới (−5; 0)',
+                'Gương gần nằm ngang, đưa (5; 0,2) tới (5; −0,2). Gương xa đứng thẳng, đưa tới (−5; 0)',
                 'Ma trận A, ma trận sau gương thứ nhất và tam giác sau gương thứ hai',
                 'Hai thanh lệch nhất trong tám thanh mới: gần như chập vào nhau, và vuông góc',
                 'Sáu bước: gương, bớt đi hai lần, lấy hiệu, phía xa, gương tiếp theo, tam giác']),
@@ -164,10 +164,14 @@ def two(t, num):
 
 
 def level(t, num):
-    s = Sheet(700, 400)
+    s = Sheet(700, 470)
     u, k = 46, 460
-    for y0, end, name, colour in ((130, (5, -.2), t['near'], RED), (350, (-5, 0), t['far'], GREEN)):
+    for y0, end, name, colour in ((125, (5, -.2), t['near'], RED), (365, (-5, 0), t['far'], GREEN)):
         s.line(60, y0, 640, y0, GREY, 1.5, '6 5')
+        if end[1]:                                 # the normal is (0, 0.2): the mirror lies along the level line
+            pane(s, (120, y0), (580, y0))
+        else:                                      # the normal is (10, 0.2): the mirror is upright
+            pane(s, (350, y0 - 105), (350, y0 + 85))
         s.arrow(350, y0, 350 + 5 * u, y0 - .2 * k, INK, 4)
         s.arrow(350, y0, 350 + end[0] * u, y0 - end[1] * k, colour, 4)
         s.dot(350, y0, INK, 5)
@@ -176,9 +180,12 @@ def level(t, num):
             s.text(592, y0 + .2 * k + 6, t['pair'].format(5, num(-.2)), colour, at='start', size=16, bold=True)
         else:
             s.text(120, y0 - 14, t['pair'].format('−5', 0), colour, size=16, bold=True)
-        s.text(60, y0 - 86, name, colour, at='start', size=17, bold=True)
-        s.text(60, y0 + 22, t['level'], '#666', at='start', size=15)
-    s.line(30, 238, 670, 238, PALE, 1.5)
+        if end[1]:
+            s.text(130, y0 - 16, name, '#3d7186', at='start', size=17, bold=True)
+        else:
+            s.text(336, y0 - 84, name, '#3d7186', at='end', size=17, bold=True)
+        s.text(60, y0 + 24, t['level'], '#666', at='start', size=15)
+    s.line(30, 245, 670, 245, PALE, 1.5)
     return s
 
 

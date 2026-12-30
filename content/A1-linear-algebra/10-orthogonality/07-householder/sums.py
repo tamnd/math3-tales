@@ -31,13 +31,16 @@ def fractions(n):
     return [[1 / (i + j + 1) for i in range(n)] for j in range(n)]
 
 
-def straightened(bars):
-    """The Gram-Schmidt process of tale 10.5, in the arithmetic of a computer."""
+def straightened(bars, left=False):
+    """The Gram-Schmidt process of tale 10.5, in the arithmetic of a computer.
+
+    Each shadow is measured on the bar as it came, or, if left is true, on what is still left of it.
+    """
     done = []
     for a in bars:
         u = list(a)
         for q in done:
-            c = dot(q, a)
+            c = dot(q, u if left else a)
             u = [x - c * y for x, y in zip(u, q, strict=True)]
         size = sqrt(dot(u, u))
         done.append([x / size for x in u])
@@ -85,6 +88,7 @@ if __name__ == '__main__':
     assert dot((1, 2, 2), (1, 2, 2)) == 9
     # columns that are nearly dependent
     assert [round(worst(straightened(fractions(n)))) for n in (4, 6)] == [90, 90] and all(worst(straightened(fractions(n))) < 1 for n in (8, 10, 12))
+    assert [round(worst(straightened(fractions(n), True))) for n in (4, 6, 8)] == [90, 90, 90] and 70 < worst(straightened(fractions(12), True)) < 80
     assert all(90 - worst(mirrored(fractions(n))) < 1e-12 for n in range(2, 13))
     # think about it
     assert mirror((-1, 1), (0, 1)) == (1, 0) and mirror((-8, 4), (-3, 4)) == (5, 0) and mirror((1, 1, 1), (1, 2, 3)) == (-3, -2, -1)

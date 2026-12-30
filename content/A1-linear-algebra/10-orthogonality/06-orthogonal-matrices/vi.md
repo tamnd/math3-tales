@@ -127,7 +127,7 @@ Mỗi lần chạy có thể thêm sai số mới, nhưng không sai số cũ n�
 
 Vậy đó là việc của một cỗ máy có các cột là những cây thước hoàn hảo: đưa mọi vật đi chỗ khác mà không làm vật nào đổi hình dạng. Người bánh thứ mười hai được xoay về đúng chiều và nằm cùng hàng với các bạn cho tới bốn giờ. Người bánh xiêu vẹo ăn cũng ngon y như vậy.
 
-Lúc ra về, Alice và Oliver đi ngang tấm biển chỉ đường ngoài hành lang. Trên biển ghi "Lối ra vườn", nhưng từ ngày bác William treo lên, tấm biển cứ chỉ thẳng lên trần nhà. Chắc chắn có một cỗ máy xoay được biển về nằm ngang, nhưng muốn đặt hai cây kim thì phải biết góc. Ngoài hành lang không có thước đo góc, chỉ có một tấm gương cao. Một tấm gương có đưa được tấm biển về nằm ngang không?
+Lúc ra về, Alice và Oliver đi ngang tấm biển chỉ đường ngoài hành lang. Trên biển ghi "Lối ra vườn", nhưng từ ngày bác William treo lên, tấm biển cứ chỉ xiên lên trên, như thể vườn ở trên gác mái. Chắc chắn có một cỗ máy xoay được biển về nằm ngang, nhưng muốn đặt hai cây kim thì phải biết góc. Ngoài hành lang không có thước đo góc, chỉ có một tấm gương cao. Một tấm gương có đưa được tấm biển về nằm ngang không?
 
 ## Bí mật toán học
 

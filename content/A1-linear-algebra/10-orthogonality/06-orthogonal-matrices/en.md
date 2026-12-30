@@ -129,7 +129,7 @@ New errors can be added at every run. But no old one is made larger, and for thi
 
 So this is what a machine does whose columns are perfect rulers. It moves things, and it does not change them. The twelfth man was turned the right way round and lay in the row with the others until four o'clock. The leaning one tasted the same.
 
-On the way out Alice and Oliver passed the signpost in the corridor. It says "To the garden", and since William hung it, it has pointed at the ceiling. A machine that turns it level must exist, but to set its hands one would have to know the angle. In the corridor there is no protractor, only a tall mirror. Can a mirror bring a signpost level?
+On the way out Alice and Oliver passed the signpost in the corridor. It says "To the garden", and since William hung it, it has pointed up askew, as if the garden were in the attic. A machine that turns it level must exist, but to set its hands one would have to know the angle. In the corridor there is no protractor, only a tall mirror. Can a mirror bring a signpost level?
 
 ## The mathematical secret
 
