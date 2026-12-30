@@ -10,7 +10,7 @@ from sums import COLOUR, HAND, KITE, PHOTO, SANDY, WAVES, M, N, built, pieces
 TOP, LEFT, SIDE = 57, 36, 8                                 # the small frame of the first picture
 TEXT = {
     'en': dict(
-        eight='8 rows and 8 columns of the 19,200 numbers', left='left strip', top='upper strip', weight='weight 24439', count=['1 piece', '5 pieces', '10 pieces', '20 pieces'], town='the town', sand='the sand',
+        eight='8 rows and 8 columns of the 19 200 numbers', left='left strip', top='upper strip', weight='weight 24 439', count=['1 piece', '5 pieces', '10 pieces', '20 pieces'], town='the town', sand='the sand',
         axis='weight of the pieces 2 to 20', lines=['lies flat', 'stands upright', 'slants'], needs=['1 piece', '1 piece', '8 pieces'], late=['10 pieces', '20 pieces', '40 pieces', 'photograph'],
         kite='kite', cord='cord', tables=['in colour', 'red table', 'green table', 'blue table'], bright='bright', dark='dark',
         road=[('Photograph', 'a table from 0 to 255'), ('Pieces', 'strip, strip, weight'), ('Heavy ones first', 'k(m + n + 1) numbers'), ('Cut off', 'below 0, above 255'), ('Look at it', 'and send more pieces')],
@@ -24,7 +24,7 @@ TEXT = {
                 'Four squares of eight times eight dots with waves: slow to the right, twice downwards, mixed, and as fine as a chessboard',
                 'Five boxes: photograph, pieces, heavy ones first, cut off, look at it']),
     'vi': dict(
-        eight='8 hàng, 8 cột trong số 19.200 con số', left='dải bên trái', top='dải phía trên', weight='trọng số 24439', count=['1 mảnh', '5 mảnh', '10 mảnh', '20 mảnh'], town='thị trấn', sand='bãi cát',
+        eight='8 hàng, 8 cột trong số 19 200 con số', left='dải bên trái', top='dải phía trên', weight='trọng số 24 439', count=['1 mảnh', '5 mảnh', '10 mảnh', '20 mảnh'], town='thị trấn', sand='bãi cát',
         axis='trọng số của mảnh 2 đến mảnh 20', lines=['nằm ngang', 'thẳng đứng', 'chéo'], needs=['1 mảnh', '1 mảnh', '8 mảnh'], late=['10 mảnh', '20 mảnh', '40 mảnh', 'ảnh gốc'],
         kite='con diều', cord='dây diều', tables=['ảnh màu', 'bảng đỏ', 'bảng lục', 'bảng lam'], bright='sáng', dark='tối',
         road=[('Tấm ảnh', 'bảng số từ 0 đến 255'), ('Tách mảnh', 'hai dải, một trọng số'), ('Mảnh nặng đi trước', 'k(m + n + 1) con số'), ('Cắt phần thừa', 'dưới 0 và trên 255'), ('Nhìn lại', 'rồi gửi thêm mảnh')],

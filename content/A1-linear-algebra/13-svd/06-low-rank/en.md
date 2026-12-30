@@ -177,7 +177,7 @@ Here $B$ is any other map from at most $k$ pieces, and $A-B$ is the table of its
 3. The machine 5 0 / 0 5 is to be replaced by a single piece. Name a best one and its error. Is it the only one?
 
 ::: {.answers}
-**Answers.** 1. In the operator norm $1$, the next singular value. In the Frobenius norm $\sqrt{1+0.25}\approx1.118$. 2. A piece costs $200+300+1=501$ numbers, and ten cost $5010$ instead of $60000$. With $119$ pieces one is still below $60000$, and with $120$ above it. 3. The piece 5 0 / 0 0 has the error $5$. This is best, because the next singular value is $5$. The piece 0 0 / 0 5 is just as good, so it is not the only one.
+**Answers.** 1. In the operator norm $1$, the next singular value. In the Frobenius norm $\sqrt{1+0.25}\approx1.118$. 2. A piece costs $200+300+1=501$ numbers, and ten cost $5010$ instead of $60\,000$. With $119$ pieces one is still below $60\,000$, and with $120$ above it. 3. The piece 5 0 / 0 0 has the error $5$. This is best, because the next singular value is $5$. The piece 0 0 / 0 5 is just as good, so it is not the only one.
 :::
 
 ## History notes

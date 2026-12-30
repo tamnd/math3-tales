@@ -3,7 +3,7 @@ title: Bữa trưa dài ngoẵng
 form: 2
 ---
 
-Alice đã cắt sáu mươi mốt hình tròn bằng bìa cứng, giờ chỉ còn thiếu thứ gì đó để làm hỏng chúng.
+Cô bé Alice đã cắt sáu mươi mốt hình tròn bằng bìa cứng, giờ chỉ còn thiếu thứ gì đó để làm hỏng chúng.
 
 Về khoản này thì không đâu bằng nhà kho gạch đỏ sau vườn giáo sư Abel. Trong kho có mười hai cỗ máy. Máy nào cũng có một khe phía trước, một khe phía sau và một tấm biển đồng khắc bốn con số. Việc của chúng cũng giống nhau: cho một mũi tên vào khe trước, một mũi tên khác sẽ chui ra ở khe sau. Giáo sư tự tay đóng chúng hồi còn trẻ, đến giờ ông vẫn gọi chúng là "lũ nhỏ", tuy đứa lớn nhất nặng ngang một con bò.
 
@@ -11,7 +11,7 @@ Trong lũ nhỏ có vài đứa rất ngoan. Nếu bảng số trên biển đ�
 
 ## Cho cả hình tròn vào
 
-Alice không muốn đút từng mũi tên một. Trên mỗi hình tròn cô vẽ sẵn một chùm mũi tên từ tâm ra đến mép, mũi nào cũng dài đúng một gang tay, và cô lấy gang tay làm đơn vị. Thế là một miếng bìa chứa cùng lúc mọi mũi tên dài $1$. Nó chui ra khỏi máy, liếc một cái là biết máy đã làm gì theo mọi hướng.
+Alice không muốn đút từng mũi tên một. Trên mỗi hình tròn cô vẽ sẵn một chùm mũi tên từ tâm ra đến mép, mũi nào cũng dài đúng một gang tay, và cô lấy gang tay làm đơn vị. Thế là một miếng bìa chứa cùng lúc mọi mũi tên dài $1$. Miếng bìa chui ra khỏi máy, liếc một cái là biết máy đã làm gì theo mọi hướng.
 
 Tấm biển thì đọc được từ trước khi chạy máy. Cột thứ nhất cho biết mũi tên $(1;0)$ đi đến đâu, cột thứ hai cho biết mũi tên $(0;1)$ đi đến đâu. Mọi mũi tên khác đều pha từ hai mũi tên này, và ở khe sau, chúng cũng được pha theo đúng tỉ lệ ấy, như ở chương 3: cho vào hai bước sang phải với một bước lên trên thì nhận được hai lần kết quả thứ nhất cộng một lần kết quả thứ hai.
 
@@ -24,11 +24,11 @@ Tấm biển thì đọc được từ trước khi chạy máy. Cột thứ nh�
 | 2 0 / 0 2 | Hình tròn to gấp đôi mỗi chiều |
 | 2 0 / 0 0 | Một đoạn thẳng, không còn bề rộng |
 
-Đến trưa, hình elip nằm la liệt trên sàn, trên bậu cửa sổ, có cái chui cả vào ủng của Alice. **Elip** là hình tròn bị kéo hoặc nén dọc theo một đường, rồi kéo hoặc nén dọc theo đường vuông góc với nó. Có cái béo, có cái gầy. Nhưng không cái nào giống quả trứng, một đầu to một đầu nhỏ, cũng chẳng cái nào giống quả lê. Trên biển khắc số gì mặc lòng, cả mười hai cỗ máy chỉ biết làm ra đúng một kiểu hình ấy.
+Đến trưa, hình elip nằm la liệt trên sàn, trên bậu cửa sổ, có cái chui cả vào ủng của Alice. **Elip** là hình tròn bị kéo hoặc nén dọc theo một đường, rồi kéo hoặc nén dọc theo đường vuông góc với đường thứ nhất. Có cái béo, có cái gầy. Nhưng không cái nào giống quả trứng, một đầu to một đầu nhỏ, cũng chẳng cái nào giống quả lê. Trên biển khắc số gì mặc lòng, cả mười hai cỗ máy chỉ biết làm ra đúng một kiểu hình ấy.
 
 ## Oliver tính toán bữa trưa
 
-Đúng trưa, Oliver đến, mang theo một ổ bánh mì tròn dẹt và hai quả táo. Ổ bánh từ tâm ra mép vừa đúng một gang. Oliver ngắm nó và thấy nó hơi nhỏ so với hai cái bụng. Rồi cậu ngắm cỗ máy bên cạnh.
+Đúng trưa, Oliver đến, mang theo một ổ bánh mì tròn dẹt và hai quả táo. Ổ bánh từ tâm ra mép vừa đúng một gang. Oliver ngắm nghía và thấy hơi ít cho hai cái bụng. Rồi cậu ngắm cỗ máy bên cạnh.
 
 $$A=\begin{pmatrix}3&0\\4&5\end{pmatrix}$$
 
@@ -36,7 +36,7 @@ Cậu biết đọc biển. Mũi tên $(1;0)$ đi đến $(3;4)$, dài $\sqrt{3^
 
 ![Hình 2. Ổ bánh trước và sau. Hai mũi tên đã khía đều dài 5, đúng như Oliver nói. Nhưng ổ bánh không tròn.](figs/02-vi.svg)
 
-Ổ bánh chui ra dài đến nỗi gạt đổ cả bình sữa trên bàn, và hẹp đến nỗi ngồi sau nó thì không ai giữ được vẻ đàng hoàng. Oliver đo lại hai vết khía. Vết nào cũng dài $5$ gang, đúng như cậu đã hứa. Nhưng ở khoảng giữa, nơi chẳng ai hứa gì, ổ bánh vươn tới $6{,}71$ gang. Còn ở phía bên kia, nó dừng lại ở $2{,}24$.
+Ổ bánh chui ra dài đến nỗi gạt đổ cả bình sữa trên bàn, và hẹp đến nỗi ngồi sau ổ bánh ấy thì không ai giữ được vẻ đàng hoàng. Oliver đo lại hai vết khía. Vết nào cũng dài $5$ gang, đúng như cậu đã hứa. Nhưng ở khoảng giữa, nơi chẳng ai hứa gì, ổ bánh vươn tới $6{,}71$ gang. Còn theo chiều kia, bánh chỉ tới $2{,}24$.
 
 ::: {.verse}
 **Ổ bánh tròn**
@@ -55,7 +55,7 @@ Biết hai mũi tên là đủ để biết cỗ máy. Nhưng như thế chưa �
 
 ## Chữ thập vẫn là chữ thập
 
-Alice bèn đi tìm một cặp tốt hơn. Trên một miếng bìa mới, cô vẽ một chữ thập, hai cánh vuông góc với nhau, rồi cứ mỗi lần thử lại xoay nó thêm một chút.
+Alice bèn đi tìm một cặp tốt hơn. Trên một miếng bìa mới, cô vẽ một chữ thập, hai cánh vuông góc với nhau, rồi cứ mỗi lần thử lại xoay thêm một chút.
 
 | Xoay chữ thập | Cánh thứ nhất ra dài | Cánh thứ hai ra dài | Góc giữa hai cánh |
 |---:|---:|---:|---:|
@@ -69,9 +69,9 @@ Alice bèn đi tìm một cặp tốt hơn. Trên một miếng bìa mới, cô 
 
 ![Hình 3. Ba chữ thập trong bảng. Chỉ chữ thập ở giữa vào vuông góc mà ra vẫn vuông góc.](figs/03-vi.svg)
 
-Xoay $45$ độ thì chữ thập chui ra vẫn là chữ thập. Đây không phải chuyện may rủi của bốn con số. Hãy so dòng đầu với dòng cuối của bảng. Xoay chữ thập $90$ độ thì ta lại được chính chữ thập cũ, chỉ có một cánh quay đầu về phía ngược lại. Vì thế góc quá hẹp $36{,}9$ độ được thay bằng góc kề bù với nó, $180-36{,}9=143{,}1$ độ, tức là quá rộng. Ở giữa, góc ấy thay đổi dần, không nhảy cóc. Mà đã đi từ quá hẹp sang quá rộng không nhảy cóc thì thế nào cũng phải đi qua góc vuông. Bốn con số chỉ quyết định chỗ gặp góc vuông nằm ở đâu. Với máy 1 2 / 0 1, chỗ ấy là $67{,}5$ độ.
+Xoay $45$ độ thì chữ thập chui ra vẫn là chữ thập. Đây không phải chuyện may rủi của bốn con số. Hãy so dòng đầu với dòng cuối của bảng. Xoay chữ thập $90$ độ thì ta lại được chính chữ thập cũ, chỉ có một cánh quay đầu về phía ngược lại. Vì thế góc $36{,}9$ độ, quá hẹp, trở thành góc kề bù là $180-36{,}9=143{,}1$ độ, quá rộng. Ở giữa, góc ấy thay đổi dần, không nhảy cóc. Mà đã đi từ quá hẹp sang quá rộng không nhảy cóc thì thế nào cũng phải đi qua góc vuông. Bốn con số chỉ quyết định chỗ gặp góc vuông nằm ở đâu. Với máy 1 2 / 0 1, chỗ ấy là $67{,}5$ độ.
 
-Đây chính là cặp mũi tên Alice cần. Mọi mũi tên khác trên miếng bìa đều pha từ hai cánh của chữ thập. Máy kéo cánh thứ nhất dài thành $6{,}71$, kéo cánh thứ hai dài thành $2{,}24$, mà hai cánh vẫn vuông góc. Như vậy cả hình tròn được kéo dọc theo một đường, rồi kéo dọc theo đường vuông góc với nó. Hình tạo ra là elip, không thể là quả trứng.
+Đây chính là cặp mũi tên Alice cần. Mọi mũi tên khác trên miếng bìa đều pha từ hai cánh của chữ thập. Máy kéo cánh thứ nhất dài thành $6{,}71$, kéo cánh thứ hai dài thành $2{,}24$, mà hai cánh vẫn vuông góc. Như vậy cả hình tròn được kéo dọc theo một đường, rồi kéo dọc theo đường vuông góc với đường ấy. Hình tạo ra là elip, không thể là quả trứng.
 
 ![Hình 4. Chữ thập đặc biệt của cỗ máy. Hai cánh chui ra là nửa chiều dài và nửa chiều rộng của elip.](figs/04-vi.svg)
 
@@ -79,11 +79,11 @@ Hai độ dài ấy gọi là các **giá trị kỳ dị** của cỗ máy, ký
 
 $$A\mathbf v_1=\sigma_1\mathbf u_1,\qquad A\mathbf v_2=\sigma_2\mathbf u_2$$
 
-Vậy là cỗ máy không đối xứng vẫn có trục. Có điều nó cần một chữ thập cho khe trước và một chữ thập khác cho khe sau. Máy đối xứng thì dùng chung một chữ thập cho cả hai khe.
+Vậy là cỗ máy không đối xứng vẫn có trục. Có điều máy cần một chữ thập cho khe trước và một chữ thập khác cho khe sau. Máy đối xứng thì dùng chung một chữ thập cho cả hai khe.
 
 ## Những mũi tên nổi tiếng khác
 
-Oliver vẫn còn một hi vọng. Hồi chương 8, hai bạn đã gặp các vector riêng, tức là những mũi tên đi vào trên đường thẳng nào thì đi ra trên đúng đường thẳng ấy. Số nhân làm mũi tên dài ra hay ngắn lại gọi là giá trị riêng. Biết đâu đó chính là hai trục của ổ bánh?
+Oliver vẫn còn một hi vọng. Hồi chương 8, hai bạn đã gặp các vector riêng, tức là những mũi tên đi vào trên đường thẳng nào thì đi ra trên đúng đường thẳng ấy. Số nhân làm mũi tên dài ra hay ngắn lại gọi là trị riêng. Biết đâu đó chính là hai trục của ổ bánh?
 
 Cỗ máy này có hai đường thẳng như thế. Mũi tên $(0;1)$ dài ra gấp $5$. Mũi tên $(1;-2)$ thành $(3;-6)$, dài ra gấp $3$. Nhưng nửa chiều dài ổ bánh là $6{,}71$, lớn hơn cả $5$. Hơn nữa hai vector riêng này cũng không vuông góc với nhau.
 
@@ -94,12 +94,12 @@ Hai loại mũi tên ấy trả lời hai câu hỏi khác nhau.
 | | Vector riêng | Vector kỳ dị |
 |---|---|---|
 | Câu hỏi | Mũi tên nào giữ nguyên đường thẳng của mình? | Chữ thập nào vẫn là chữ thập? |
-| Con số đi kèm | Giá trị riêng, ở đây là 5 và 3 | Giá trị kỳ dị, ở đây là 6,71 và 2,24 |
+| Con số đi kèm | Trị riêng, ở đây là 5 và 3 | Giá trị kỳ dị, ở đây là 6,71 và 2,24 |
 | Có thể âm không? | Có, khi mũi tên quay ngược lại | Không, vì là độ dài |
 | Lúc nào cũng có? | Không. Phép quay 90° làm lệch mọi đường thẳng | Có. Phép quay 90° có hai giá trị 1 và 1 |
 | Hợp với việc | Lặp đi lặp lại một bước nhiều lần | Làm một bước rồi xem nó kéo mạnh đến đâu |
 
-Với máy đối xứng thì hai bên trùng nhau, chỉ khác dấu: giá trị riêng $-3$ cho giá trị kỳ dị $3$.
+Với máy đối xứng thì hai bên trùng nhau, chỉ khác dấu: trị riêng $-3$ cho giá trị kỳ dị $3$.
 
 ## Không cần xoay gì cả
 
@@ -107,17 +107,17 @@ Xoay chữ thập cho mười hai cỗ máy thì vui, cho một nghìn cỗ máy
 
 $$(3x)^2+(4x+5y)^2=25x^2+40xy+25y^2$$
 
-Ở xưởng gốm trong chương 12, hai bạn đã học cách nhìn ra một cái bát trong một dòng như thế: trên đầu mỗi mũi tên $(x;y)$, con số tính được cho biết thành bát ở đó cao bao nhiêu. Mỗi cái bát ứng với một ma trận đối xứng. Hai số đứng trước $x^2$ và $y^2$ nằm trên đường chéo, còn $40$ chia đều cho hai góc kia:
+Ở xưởng gốm trong chương 12, hai bạn đã học cách nhìn ra một cái bát trong một dòng như thế: trên đầu mỗi mũi tên $(x;y)$, con số tính được cho biết thành bát ở đó cao bao nhiêu. Mỗi cái bát ứng với một ma trận đối xứng. Hai số đứng trước $x^2$ và $y^2$ nằm trên đường chéo chính, còn $40$ chia đều cho hai góc kia:
 
 $$A^{\mathsf T}A=\begin{pmatrix}25&20\\20&25\end{pmatrix}$$
 
-Ở đây $A^{\mathsf T}$, đọc là "A chuyển vị", là bảng $A$ sau khi đổi hàng thành cột. Mỗi số trong bảng mới là tích vô hướng của hai cột của $A$. Cột thứ nhất với chính nó cho $3\cdot3+4\cdot4=25$. Cột thứ nhất với cột thứ hai cho $3\cdot0+4\cdot5=20$. Nhân cột nào trước cũng ra như nhau, cho nên bảng mới luôn đối xứng, dù cỗ máy ban đầu thế nào.
+Ở đây $A^{\mathsf T}$, đọc là "A chuyển vị", là bảng $A$ sau khi đổi hàng thành cột. Mỗi số trong bảng mới là tích vô hướng của hai cột trong bảng $A$: nhân từng cặp số cùng vị trí rồi cộng lại. Cột thứ nhất nhân với chính cột ấy cho $3\cdot3+4\cdot4=25$. Cột thứ nhất với cột thứ hai cho $3\cdot0+4\cdot5=20$. Nhân cột nào trước cũng ra như nhau, cho nên bảng mới luôn đối xứng, dù cỗ máy ban đầu thế nào.
 
 ![Hình 6. Cách làm trên giấy. Bảng bình phương độ dài là ma trận đối xứng, và trục của nó chính là chữ thập đặc biệt.](figs/06-vi.svg)
 
-Đã đối xứng thì có trục vuông góc, chương 12 đã cho thấy điều đó. Ở đây hai trục là $(1;1)$ và $(-1;1)$, đúng góc $45$ độ lúc nãy. Có thể thử lại ngay: bảng này đưa $(1;1)$ đến $(45;45)$ và đưa $(-1;1)$ đến $(-5;5)$, vậy hai giá trị riêng là $45$ và $5$.
+Đã đối xứng thì có trục vuông góc, chương 12 đã cho thấy điều đó. Ở đây hai trục là $(1;1)$ và $(-1;1)$, đúng góc $45$ độ lúc nãy. Có thể thử lại ngay: bảng này đưa $(1;1)$ đến $(45;45)$ và đưa $(-1;1)$ đến $(-5;5)$, vậy hai trị riêng là $45$ và $5$.
 
-Hai số ấy thì liên quan gì đến ổ bánh? Rút trục thứ nhất về độ dài $1$, được khoảng $(0{,}707;0{,}707)$, rồi thay vào dòng giáo sư vừa viết. Kết quả là $12{,}5+20+12{,}5=45$. Thì ra giá trị riêng chính là bình phương độ dài của cánh đi ra. Trục thứ hai cho $12{,}5-20+12{,}5=5$. Góc vuông cũng có đủ: máy đưa $(1;1)$ đến $(3;9)$, đưa $(-1;1)$ đến $(-3;1)$, và tích vô hướng của chúng là $-9+9=0$. Chỉ còn việc lấy căn:
+Hai số ấy thì liên quan gì đến ổ bánh? Rút trục thứ nhất về độ dài $1$, được khoảng $(0{,}707;0{,}707)$, rồi thay vào dòng giáo sư vừa viết. Kết quả là $12{,}5+20+12{,}5=45$. Thì ra trị riêng chính là bình phương độ dài của cánh đi ra. Trục thứ hai cho $12{,}5-20+12{,}5=5$. Góc vuông cũng có đủ: máy đưa $(1;1)$ đến $(3;9)$, đưa $(-1;1)$ đến $(-3;1)$, và tích vô hướng của hai mũi tên này là $-9+9=0$, dấu hiệu của góc vuông. Chỉ còn việc lấy căn:
 
 $$\sigma_1=\sqrt{45}\approx6{,}71,\qquad\sigma_2=\sqrt5\approx2{,}24$$
 
@@ -127,9 +127,9 @@ Cỗ máy không đối xứng đã mượn trục của một bảng số đố
 
 Cỗ máy cuối cùng, sát cửa ra vào, có biển 2 0 / 0 0. Oliver gọt mẩu bánh còn lại cho tròn rồi đút vào. Thứ chui ra dài $4$ gang và không có chút bề rộng nào. Đứng đối diện thì trông thấy, đứng ở đầu mút thì không, còn chuyện phết bơ thì đành thôi.
 
-Giá trị kỳ dị của nó là $2$ và $0$. Số $0$ có nghĩa là một cánh của chữ thập bị ép đến mất hẳn, và elip xẹp thành một đoạn thẳng. Với cỗ máy lớn hơn có chín con số, ta cho vào một quả cầu và nhận được một **elipxoit**, tức là quả cầu được kéo dọc theo ba đường vuông góc với nhau. Nó có ba giá trị kỳ dị, và mỗi số $0$ trong đó lấy đi một chiều.
+Máy này có hai giá trị kỳ dị là $2$ và $0$. Số $0$ có nghĩa là một cánh của chữ thập bị ép đến mất hẳn, và elip xẹp thành một đoạn thẳng. Với cỗ máy lớn hơn có chín con số, ta cho vào một quả cầu và nhận được một **elipxoit**, tức là quả cầu được kéo dọc theo ba đường vuông góc với nhau. Khi ấy có ba giá trị kỳ dị, và mỗi số $0$ trong đó lấy đi một chiều.
 
-![Hình 7. Khi một giá trị kỳ dị bằng 0, hình tròn xẹp thành đoạn thẳng. Quả cầu có ba giá trị kỳ dị vì nó có ba chiều.](figs/07-vi.svg)
+![Hình 7. Khi một giá trị kỳ dị bằng 0, hình tròn xẹp thành đoạn thẳng. Quả cầu có ba chiều nên có ba giá trị kỳ dị.](figs/07-vi.svg)
 
 Ra khỏi nhà kho, những điều này vẫn dùng được. Bản đồ thế giới thì phẳng, Trái Đất thì không, nên bản đồ nào cũng làm các nước méo đi. Quanh một điểm, bản đồ hoạt động như một cỗ máy trong kho: một vòng tròn tí xíu trên mặt đất thành một elip tí xíu trên giấy. Hai giá trị kỳ dị cho biết ở chỗ ấy bản đồ nói sai bao nhiêu, còn hai trục cho biết sai theo hướng nào.
 
@@ -162,9 +162,9 @@ Rồi cô xếp bốn thứ cạnh nhau: chữ thập đi vào, chữ thập đi
 
 ## Bí mật toán học
 
-> Cho ma trận $A$ có $m$ hàng và $n$ cột. Ma trận $A^{\mathsf T}A$ đối xứng, và mọi giá trị riêng của nó đều không âm.
+> Cho ma trận $A$ có $m$ hàng và $n$ cột. Ma trận $A^{\mathsf T}A$ đối xứng, và mọi trị riêng đều không âm.
 >
-> **Giá trị kỳ dị:** căn bậc hai của các giá trị riêng của $A^{\mathsf T}A$, xếp từ lớn đến nhỏ. Ta giữ $p$ số đầu tiên, trong đó $p$ là số nhỏ hơn trong hai số $m$ và $n$: $\sigma_1\ge\sigma_2\ge\dots\ge\sigma_p\ge0$.
+> **Giá trị kỳ dị:** căn bậc hai của các trị riêng của $A^{\mathsf T}A$, xếp từ lớn đến nhỏ. Ta giữ $p$ số đầu tiên, trong đó $p$ là số nhỏ hơn trong hai số $m$ và $n$: $\sigma_1\ge\sigma_2\ge\dots\ge\sigma_p\ge0$.
 >
 > **Vì sao là bình phương độ dài:** $\lVert A\mathbf x\rVert^2=(A\mathbf x)^{\mathsf T}(A\mathbf x)=\mathbf x^{\mathsf T}(A^{\mathsf T}A)\mathbf x$.
 >
@@ -187,12 +187,12 @@ Ký hiệu $\lVert\mathbf x\rVert$ là độ dài của mũi tên $\mathbf x$. N
 
 ## Thử nghĩ xem
 
-1. Máy 0 2 / 1 0 đổi chỗ hai hướng và kéo dài một hướng. Nó làm gì hình tròn, và có những giá trị kỳ dị nào?
+1. Máy 0 2 / 1 0 đổi chỗ hai hướng và kéo giãn một hướng. Máy làm gì hình tròn, và có những giá trị kỳ dị nào?
 2. Có một cỗ máy mà mọi mũi tên dài $1$ đi vào đều đi ra dài $3$. Ta biết gì về các giá trị kỳ dị của nó? Chữ thập nào vẫn là chữ thập?
 3. Máy 1 1 / 1 1 biến hình tròn thành một đoạn thẳng. Đoạn ấy dài bao nhiêu và nằm theo hướng nào?
 
 ::: {.answers}
-**Lời giải.** 1. Mũi tên $(1;0)$ đi đến $(0;1)$, mũi tên $(0;1)$ đi đến $(2;0)$. Hình tròn thành elip có chiều ngang gấp đôi chiều cao, và các giá trị kỳ dị là $2$ và $1$. 2. Cả hai đều bằng $3$. Hình tròn thành hình tròn lớn hơn, nên chữ thập nào cũng vẫn là chữ thập. Hình tròn không có hướng nào dài nhất. 3. Cả hai cột đều là $(1;1)$, nên mọi thứ đi ra đều nằm trên đường chéo này. Ma trận $A^{\mathsf T}A$ là 2 2 / 2 2, có giá trị riêng $4$ và $0$, nên các giá trị kỳ dị là $2$ và $0$. Đoạn thẳng vươn về mỗi phía $2$ đơn vị, tức là dài $4$.
+**Lời giải.** 1. Mũi tên $(1;0)$ đi đến $(0;1)$, mũi tên $(0;1)$ đi đến $(2;0)$. Hình tròn thành elip có chiều ngang gấp đôi chiều cao, và các giá trị kỳ dị là $2$ và $1$. 2. Cả hai đều bằng $3$. Hình tròn thành hình tròn lớn hơn, nên chữ thập nào cũng vẫn là chữ thập. Hình tròn không có hướng nào dài nhất. 3. Cả hai cột đều là $(1;1)$, nên mọi thứ đi ra đều nằm trên đường chéo này. Ma trận $A^{\mathsf T}A$ là 2 2 / 2 2, có trị riêng $4$ và $0$, nên các giá trị kỳ dị là $2$ và $0$. Đoạn thẳng vươn về mỗi phía $2$ đơn vị, tức là dài $4$.
 :::
 
 ## Ghi chú lịch sử

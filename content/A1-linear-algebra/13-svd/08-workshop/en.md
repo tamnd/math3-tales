@@ -18,7 +18,7 @@ A machine makes an ellipse of a disc. If one draws a cross at right angles on th
 
 **The turner.** Turn the cross on the disc until the corner that comes out has 90 degrees. First guess whether you must turn it a little or a lot. When you think that it is square, press the button. Then read the two lengths. One of the four machines has a surprise in it.
 
-On paper: the machine with 3 and 0, 4 and 5 sends the arrow $(x,\,y)$ to $(3x,\,4x+5y)$. Send three crosses through it, first $(1,\,0)$ and $(0,\,1)$, then $(0.8,\,0.6)$ and $(-0.6,\,0.8)$, last $(0.6,\,0.8)$ and $(-0.8,\,0.6)$. From the two arrows that come out, multiply the first numbers, multiply the second numbers, and add. This is the test for right angles from Chapter 10. You get $20$, then $5.6$, then $-5.6$. Above 0 the corner is too narrow, below 0 it is too wide. So the right place is between the last two crosses. Where?
+On paper: the machine with 3 and 0, 4 and 5 sends the arrow $(x,\,y)$ to $(3x,\,4x+5y)$. Send three crosses through it, first $(1,\,0)$ and $(0,\,1)$, then $(0.8,\,0.6)$ and $(-0.6,\,0.8)$, last $(0.6,\,0.8)$ and $(-0.8,\,0.6)$. From the two arrows that come out, multiply the first numbers, multiply the second numbers, and add. This is the test for right angles from Chapter 10. You get $20$, then $5.6$, then $-5.6$. Above 0 the corner is too narrow, below 0 it is too wide, and at 0 it is square. So the right place is between the last two crosses. Where?
 :::
 
 The clerk noted: *20, too narrow. 5.6, still too narrow. −5.6, too wide.* Somewhere between the last two the number must have been 0, for it does not jump. And this is not luck. After a quarter turn the same cross lies there again, only with one arm the other way round, and the number is $-20$ where it was $20$. On every machine with four numbers the quarter turn changes the sign in this way, so the number passes 0, if it is not 0 from the beginning.
@@ -49,7 +49,7 @@ One piece of a table is a strip at the left and a strip on top. If the strips ha
 ::: {.play #letter-beans}
 ![](figs/03-en.svg)
 
-**The bean letters.** Press the numbers in the two strips, and lay the beans. Lay as few pieces as you can, until the letter is there and no place has two beans. Guess first which of the four letters L, H, X and N is the dearest.
+**The bean letters.** Press the numbers in the two strips, and lay the beans. Lay as few pieces as you can, until the letter is there and no place has two beans. Before you read on, guess which of the four letters L, H, X and N is the dearest.
 
 On paper: draw a table with five rows and five columns, and cut strips with five places for the left and for the top. Write 0 or 1 in each place. Lay the beans of one piece, change the strips, and lay the next.
 :::

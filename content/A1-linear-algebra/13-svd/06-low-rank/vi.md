@@ -15,11 +15,11 @@ Giáo sư Abel được mời đến đó nói chuyện. Ông có bản đồ th
 
 Oliver xếp năm hàng phía trên, vì ở đó có tiệm bánh mì, có một người bạn và một cái xích đu. Ba hàng dưới cậu bỏ trống.
 
-"Thế những người ở dưới ấy thì sao?" Alice hỏi.
+"Thế những người ở dưới ấy thì sao?" cô bé Alice hỏi.
 
 "Dưới ấy có xích đu đâu," Oliver đáp.
 
-Alice thì xếp bốn mươi độ cao lớn nhất, vì cô cho rằng số lớn mới là số quan trọng. Nhưng biết một độ cao mà không biết nó ở thửa nào thì cũng bằng không. Ghi thêm số hàng và số cột thì mỗi độ cao chiếm ba chỗ, và mới được mười ba thửa là túi đã đầy. Mọi người tế nhị làm như không nhận ra.
+Alice thì xếp bốn mươi độ cao lớn nhất, vì cô cho rằng số lớn mới là số quan trọng. Nhưng biết một độ cao mà không biết ở thửa nào thì cũng như chưa biết. Ghi thêm số hàng và số cột thì mỗi độ cao chiếm ba chỗ, và mới được mười ba thửa là túi đã đầy. Mọi người tế nhị làm như không nhận ra.
 
 Giáo sư Abel không chọn thửa ruộng nào cả. Ông giơ bản đồ ra xa hết tầm tay, bỏ kính, rồi nhìn cho đến khi mọi thứ nhòe đi vừa đủ. Lúc này chỉ còn bốn khối lớn: cao, thấp, thấp, cao. Ông ghi lại điều ấy bằng $34$ con số, trong túi còn thừa sáu chỗ.
 
@@ -43,7 +43,7 @@ Mảnh thứ hai có trọng số $10$, mỗi dải gồm bốn số $1$ rồi �
 
 ![Hình 3. Mảnh thứ hai. Ở mỗi thửa, lấy 10 nhân với số bên trái rồi nhân với số phía trên.](figs/03-vi.svg)
 
-Hai dải số ấy không phải do giáo sư nghĩ ra. Một bảng độ cao cũng có thể xem là một cỗ máy, nhận vào tám số và trả ra tám số. Vì thế nó cũng có hai chữ thập, và các dải chính là các cánh của hai chữ thập ấy. Một cánh dài $1$, còn dải gồm tám số $1$ thì dài $\sqrt8$. Muốn rút cả hai dải về độ dài $1$ mà độ cao vẫn như cũ thì phải tăng trọng số lên $8$ lần, và khi đó trọng số chính là giá trị kỳ dị.
+Hai dải số ấy không phải do giáo sư nghĩ ra. Một bảng độ cao cũng có thể xem là một cỗ máy, nhận vào tám số và trả ra tám số. Vì thế bảng cũng có hai chữ thập, và các dải chính là các cánh của hai chữ thập ấy. Một cánh dài $1$, còn dải gồm tám số $1$ thì dài $\sqrt8$. Muốn rút cả hai dải về độ dài $1$ mà độ cao vẫn như cũ thì phải tăng trọng số lên $8$ lần, và khi đó trọng số chính là giá trị kỳ dị.
 
 | Mảnh | Trọng số trên bản đồ | Giá trị kỳ dị | Thêm vào mỗi thửa |
 |---|---|---|---|
@@ -85,13 +85,13 @@ $$\sqrt{32^2+16^2+8^2}=\sqrt{1344}\approx36{,}66$$
 
 Oliver tin chắc rằng người nào thật khéo sẽ tìm được hai dải tốt hơn cho mép trái và hai dải tốt hơn cho mép trên. Cậu tìm đến lúc cơm tối nguội ngắt. Không thể tìm được đâu, và có thể hiểu vì sao.
 
-Hãy bắt đầu với bản đồ chỉ có một mảnh, dải số thì ai muốn chọn thế nào cũng được. Xem như một cỗ máy, nó chỉ có một cái tai. Mũi tên nào đi vào, nó cũng chỉ đo đúng một số, là mũi tên ấy đi được bao xa dọc theo dải trên, rồi mọi thứ khác đều tính từ số ấy. Bây giờ lấy hai cánh mạnh nhất của thung lũng thật, hai cánh được kéo $160$ lần và $80$ lần, rồi xét mọi mũi tên nằm trên mặt phẳng chứa hai cánh ấy. Mặt phẳng có hai chiều, một cái tai nghe không xuể. Thế nào trên đó cũng có một mũi tên mà nó nghe ra số $0$, và bản đồ trả lời $0$. Nhưng thung lũng thật kéo mọi mũi tên trên mặt phẳng ấy ít nhất $80$ lần, vì $80$ là cánh yếu hơn trong hai cánh. Với mũi tên này, bản đồ sai ít nhất là $80$.
+Hãy bắt đầu với bản đồ chỉ có một mảnh, dải số thì ai muốn chọn thế nào cũng được. Xem như một cỗ máy, tấm bản đồ này chỉ có một cái tai. Mũi tên nào đi vào, máy cũng chỉ đo đúng một số, là mũi tên ấy đi được bao xa dọc theo dải trên, rồi mọi thứ khác đều tính từ số ấy. Bây giờ lấy hai cánh mạnh nhất của thung lũng thật, hai cánh được kéo $160$ lần và $80$ lần, rồi xét mọi mũi tên nằm trên mặt phẳng chứa hai cánh ấy. Mặt phẳng có hai chiều, một cái tai nghe không xuể. Thế nào trên đó cũng có một mũi tên mà cái tai nghe ra số $0$, và bản đồ trả lời $0$. Nhưng thung lũng thật kéo mọi mũi tên trên mặt phẳng ấy ít nhất $80$ lần, vì $80$ là cánh yếu hơn trong hai cánh. Với mũi tên này, bản đồ sai ít nhất là $80$.
 
 ![Hình 6. Dù chọn dải số nào, bản đồ một mảnh cũng trả lời 0 trên một đường nét đứt. Còn thung lũng kéo mũi tên trên đường ấy ít nhất 80 lần.](figs/06-vi.svg)
 
-Có hai mảnh thì có hai cái tai, ta lấy ba cánh mạnh nhất. Ba chiều mà chỉ có hai tai thì vẫn không nghe xuể. Lại có một mũi tên được trả lời là $0$, trong khi thung lũng kéo nó ít nhất $32$ lần. Vậy không bản đồ hai mảnh nào có sai số nhỏ hơn $32$, mà sai số ở bản đồ của giáo sư đúng bằng $32$.
+Có hai mảnh thì có hai cái tai, ta lấy ba cánh mạnh nhất. Ba chiều mà chỉ có hai tai thì vẫn không nghe xuể. Lại có một mũi tên được trả lời là $0$, trong khi thung lũng kéo ít nhất $32$ lần. Vậy không bản đồ hai mảnh nào có sai số nhỏ hơn $32$, mà sai số ở bản đồ của giáo sư đúng bằng $32$.
 
-Đo theo cách kia, bằng tổng các bình phương, bản đồ này cũng thắng mọi bản đồ có nhiều nhất hai mảnh. Muốn chứng minh điều đó thì cần một lập luận khác, dài hơn, và nó không có trong truyện này. Cũng nên để ý ai được dự cuộc thi: những bản đồ ghép từ nhiều nhất hai mảnh. Còn ai xếp bốn mươi con số theo một lối hoàn toàn khác thì phép chứng minh không nói gì về người ấy.
+Đo theo cách kia, bằng tổng các bình phương, bản đồ này cũng thắng mọi bản đồ có nhiều nhất hai mảnh. Muốn chứng minh điều đó thì cần một lập luận khác, dài hơn, và truyện này không kể. Cũng nên để ý ai được dự cuộc thi: những bản đồ ghép từ nhiều nhất hai mảnh. Còn ai xếp bốn mươi con số theo một lối hoàn toàn khác thì phép chứng minh không nói gì về người ấy.
 
 ## Trước khi xếp túi
 
@@ -105,7 +105,7 @@ Cái túi nhỏ có đủ hay không, cứ nhìn dãy giá trị kỳ dị là b
 
 ![Hình 7. Ba dãy giá trị kỳ dị. Màu cam là hai mảnh được giữ lại.](figs/07-vi.svg)
 
-Ở dãy cuối, đến một cách chọn tốt nhất duy nhất cũng không có. Nếu mảnh cuối cùng được giữ và mảnh đầu tiên bị bỏ nặng bằng nhau thì đổi chỗ chúng cho nhau, sai số vẫn thế. Người khác sẽ mang theo một tấm bản đồ khác, và nó tốt đúng bằng tấm của bạn.
+Ở dãy cuối, đến một cách chọn tốt nhất duy nhất cũng không có. Nếu mảnh cuối cùng được giữ và mảnh đầu tiên bị bỏ nặng bằng nhau thì đổi chỗ chúng cho nhau, sai số vẫn thế. Người khác sẽ mang theo một tấm bản đồ khác, tốt đúng bằng tấm của bạn.
 
 ## Giáo sư đi dạo
 
@@ -126,9 +126,9 @@ Cái túi nhỏ có đủ hay không, cứ nhìn dãy giá trị kỳ dị là b
 | Ao kia nhớ hộ, ngập hông ông rồi.
 :::
 
-Ở thửa ấy bản đồ sai $3$ mét. Như thế còn ít hơn độ lệch điển hình, và chẳng có lời hứa nào bị phá vỡ. Nhưng tổng các bình phương chỉ biết đếm mét, còn nước là gì thì nó chưa nghe nói bao giờ. Với tấm bản đồ, lệch $3$ mét ở đâu cũng như nhau. Với giáo sư, có một chỗ lệch $3$ mét ngập đến tận hông.
+Ở thửa ấy bản đồ sai $3$ mét. Như thế còn ít hơn độ lệch điển hình, và chẳng có lời hứa nào bị phá vỡ. Nhưng tổng các bình phương chỉ biết đếm mét, còn nước là gì thì con số ấy chưa nghe nói bao giờ. Với tấm bản đồ, lệch $3$ mét ở đâu cũng như nhau. Với giáo sư, có một chỗ lệch $3$ mét ngập đến tận hông.
 
-Cho nên mảnh nhỏ chưa chắc đã là mảnh không quan trọng. Nó chỉ nhỏ thôi. Muốn biết đồi nằm ở đâu thì hai mảnh là đủ. Muốn đi đêm thì hãy mang thêm danh sách các ao. Khi chưa biết tấm bản đồ dùng vào việc gì, không ai nói được mảnh nào có thể để ở nhà.
+Cho nên mảnh nhỏ chưa chắc đã là mảnh không quan trọng. Muốn biết đồi nằm ở đâu thì hai mảnh là đủ. Muốn đi đêm thì hãy mang thêm danh sách các ao. Khi chưa biết tấm bản đồ dùng vào việc gì, không ai nói được mảnh nào có thể để ở nhà.
 
 Buổi nói chuyện vẫn diễn ra, trong một chiếc quần đi mượn. Đề tài là sự chính xác.
 
@@ -136,9 +136,9 @@ Buổi nói chuyện vẫn diễn ra, trong một chiếc quần đi mượn. Đ
 
 ![Hình 9. Cách xếp một cái túi nhỏ.](figs/09-vi.svg)
 
-Chủ nhật, cái túi mở miệng nằm phơi, và mèo Euclid nằm trong túi. Nó vừa khít cái túi, dù chẳng ai chọn nó theo trọng số.
+Chủ nhật, cái túi mở miệng nằm phơi, và mèo Euclid nằm trong túi. Mèo vừa khít cái túi, dù chẳng ai chọn theo trọng số.
 
-Alice ghi vào sổ điều cô muốn biết từ hôm trước. Câu hỏi cho phép bỏ bao nhiêu thì bỏ bấy nhiêu, và giá trị kỳ dị đầu tiên bị để ở nhà cho biết ta sai nhiều nhất là bao nhiêu. Nhưng cô chưa tin hẳn cái thung lũng này. Nó đã được một ông thợ vườn xếp ngay ngắn, nên năm mảnh là đủ cho tất cả. Ngoài đời thì chẳng ai xếp sẵn các con số cho ta. Với một bức ảnh thật, cách này có dùng được không?
+Alice ghi vào sổ điều cô muốn biết từ hôm trước. Câu hỏi cho phép bỏ bao nhiêu thì bỏ bấy nhiêu, và giá trị kỳ dị đầu tiên bị để ở nhà cho biết ta sai nhiều nhất là bao nhiêu. Nhưng cô chưa tin hẳn cái thung lũng này. Một ông thợ vườn đã xếp mọi thứ ngay ngắn, nên năm mảnh là đủ cho tất cả. Ngoài đời thì chẳng ai xếp sẵn các con số cho ta. Với một bức ảnh thật, cách này có dùng được không?
 
 ## Bí mật toán học
 
@@ -154,7 +154,7 @@ Alice ghi vào sổ điều cô muốn biết từ hôm trước. Câu hỏi cho
 >
 > **Nếu $\sigma_k=\sigma_{k+1}$** thì có hơn một ma trận $B$ tốt nhất.
 
-Ở đây $B$ là một tấm bản đồ bất kỳ có nhiều nhất $k$ mảnh, và $A-B$ là bảng các độ lệch của nó. Hai vạch đứng không kèm chữ là chuẩn toán tử, tức lực kéo lớn nhất. Hai vạch đứng kèm chữ $F$ nhỏ là chuẩn Frobenius. Chữ $\mathbf u$ chỉ dải bên trái đã rút về độ dài $1$, còn $\mathbf v^{\mathsf T}$ chỉ dải phía trên.
+Ở đây $B$ là một tấm bản đồ bất kỳ có nhiều nhất $k$ mảnh, và $A-B$ là bảng các độ lệch. Hai vạch đứng không kèm chữ là chuẩn toán tử, tức lực kéo lớn nhất. Hai vạch đứng kèm chữ $F$ nhỏ là chuẩn Frobenius. Chữ $\mathbf u$ chỉ dải bên trái đã rút về độ dài $1$, còn $\mathbf v^{\mathsf T}$ chỉ dải phía trên.
 
 ## Sổ tay của Alice
 
@@ -171,10 +171,10 @@ Alice ghi vào sổ điều cô muốn biết từ hôm trước. Câu hỏi cho
 
 1. Một bảng số có các giá trị kỳ dị $10$, $3$, $1$ và $0{,}5$. Bạn giữ hai mảnh. Sai số theo chuẩn toán tử là bao nhiêu, theo chuẩn Frobenius là bao nhiêu?
 2. Một bảng có $200$ hàng và $300$ cột. Mười mảnh tốn bao nhiêu số? Từ bao nhiêu mảnh trở đi thì hết có lợi?
-3. Thay cỗ máy 5 0 / 0 5 bằng một mảnh duy nhất. Hãy nêu một mảnh tốt nhất và sai số của nó. Có phải chỉ có một mảnh như vậy không?
+3. Thay cỗ máy 5 0 / 0 5 bằng một mảnh duy nhất. Hãy nêu một mảnh tốt nhất và cho biết sai số. Có phải chỉ có một mảnh như vậy không?
 
 ::: {.answers}
-**Lời giải.** 1. Theo chuẩn toán tử là $1$, giá trị kỳ dị kế tiếp. Theo chuẩn Frobenius là $\sqrt{1+0{,}25}\approx1{,}118$. 2. Một mảnh tốn $200+300+1=501$ số, mười mảnh tốn $5010$ số thay cho $60000$ số. Với $119$ mảnh thì vẫn dưới $60000$, với $120$ mảnh thì đã vượt. 3. Mảnh 5 0 / 0 0 có sai số $5$. Không thể tốt hơn, vì giá trị kỳ dị kế tiếp là $5$. Mảnh 0 0 / 0 5 cũng tốt y như thế, nên không phải chỉ có một.
+**Lời giải.** 1. Theo chuẩn toán tử là $1$, giá trị kỳ dị kế tiếp. Theo chuẩn Frobenius là $\sqrt{1+0{,}25}\approx1{,}118$. 2. Một mảnh tốn $200+300+1=501$ số, mười mảnh tốn $5010$ số thay cho $60\,000$ số. Với $119$ mảnh thì vẫn dưới $60\,000$, với $120$ mảnh thì đã vượt. 3. Mảnh 5 0 / 0 0 có sai số $5$. Không thể tốt hơn, vì giá trị kỳ dị kế tiếp là $5$. Mảnh 0 0 / 0 5 cũng tốt y như thế, nên không phải chỉ có một.
 :::
 
 ## Ghi chú lịch sử

@@ -7,7 +7,7 @@ Anh điện báo viên chưa từ chối bức ảnh nào bao giờ, vì đến 
 
 Hôm ấy là ngày hội mùa hè. Cô Eleanor vác máy ảnh lên ngọn đồi phía bắc và chụp gọn cả thị trấn vào một tấm: những mái nhà đỏ, con sông, con đường lát đá, ngọn hải đăng trắng. Đằng trước là Oliver đang thả diều. Một tờ báo lớn bên kia dãy núi muốn in tấm ảnh ngay tối nay. Anh điện báo viên sẵn lòng thôi. Anh lấy tờ mẫu điện, chấm bút vào mực rồi hỏi tấm ảnh nói gì, xin đọc cho anh từng chữ và từng số.
 
-Nó nói nhiều lắm. Một tấm ảnh không màu là một bảng số. Người ta chia nó thành những ô vuông nhỏ gọi là điểm ảnh, và mỗi điểm ảnh có một số cho biết nó sáng đến đâu, từ $0$ là đen đến $255$ là trắng. Tấm ảnh của cô Eleanor có $120$ hàng và $160$ cột, tức là $19200$ con số.
+Tấm ảnh nói nhiều lắm. Một tấm ảnh không màu là một bảng số. Người ta chia ảnh thành những ô vuông nhỏ gọi là điểm ảnh, và mỗi điểm ảnh có một số cho biết chỗ ấy sáng đến đâu, từ $0$ là đen đến $255$ là trắng. Tấm ảnh của cô Eleanor có $120$ hàng và $160$ cột, tức là $19\,200$ con số.
 
 ![Hình 1. Tấm ảnh chụp từ ngọn đồi phía bắc. Bên phải là 64 con số trong khung nhỏ, chỗ mái nhà, bức tường và ô cửa sổ gặp nhau.](figs/01-vi.svg)
 
@@ -15,9 +15,9 @@ Anh điện báo viên mỗi giây gửi được hai số, và không ai giục
 
 ## Mảnh thứ nhất
 
-"Vậy ta chỉ gửi những mảnh nặng thôi," Alice nói.
+"Vậy ta chỉ gửi những mảnh nặng thôi," cô bé Alice nói.
 
-Một mảnh của tấm ảnh cũng làm y như một mảnh của thung lũng Ngăn Nắp. Có một dải $120$ số cho mép trái, một dải $160$ số cho mép trên và một trọng số. Muốn biết một điểm ảnh sáng bao nhiêu thì nhân ba số với nhau: trọng số, số ở đầu hàng bên trái và số ở đầu cột phía trên. Vậy chỉ cần $120+160+1=281$ con số là đã nói được một điều gì đó về cả $19200$ điểm ảnh.
+Một mảnh của tấm ảnh cũng làm y như một mảnh của thung lũng Ngăn Nắp. Có một dải $120$ số cho mép trái, một dải $160$ số cho mép trên và một trọng số. Muốn biết một điểm ảnh sáng bao nhiêu thì nhân ba số với nhau: trọng số, số ở đầu hàng bên trái và số ở đầu cột phía trên. Vậy chỉ cần $120+160+1=281$ con số là đã nói được một điều gì đó về cả $19\,200$ điểm ảnh.
 
 Dĩ nhiên không phải muốn nói gì cũng được. Trong một mảnh, hàng nào cũng giống hàng nào, chỉ sáng hơn hoặc tối hơn. Nhìn mảnh nặng nhất của tấm ảnh thì thấy ngay. Phía trên có một dải sáng, đó là bầu trời, phía dưới là những dải tối hơn. Ta biết được rằng trời đang ban ngày, thế thôi.
 
@@ -35,7 +35,7 @@ Anh điện báo viên lập bảng tính. Độ lệch điển hình vẫn tín
 | 5 | 1405 | 7,3% | 11 phút 43 giây | 17,9 |
 | 10 | 2810 | 14,6% | 23 phút 25 giây | 11,6 |
 | 20 | 5620 | 29,3% | 46 phút 50 giây | 7,8 |
-| đủ 120 | 33720 | 175,6% | 4 giờ 41 phút | 0 |
+| đủ 120 | $33\,720$ | 175,6% | 4 giờ 41 phút | 0 |
 
 Nửa giờ thì vừa cho mười mảnh. Dòng cuối ghi ra để nhắc nhau. Gửi đủ mọi mảnh thì tấm ảnh lại đúng hoàn toàn, nhưng tốn hơn cả gửi thẳng, và cứ từ $69$ mảnh trở lên là đã tốn hơn rồi. Cách này chỉ có lợi khi ta bằng lòng với một số ít mảnh.
 
@@ -52,9 +52,9 @@ Nửa giờ thì vừa cho mười mảnh. Dòng cuối ghi ra để nhắc nhau
 
 ## Vì sao ít mảnh mà đủ
 
-Muốn đúng từng điểm ảnh thì phải có $120$ mảnh, vậy sao chỉ mười mảnh đã xem được? Vì một tấm ảnh hay lặp lại chính mình. Hãy nhìn một hàng bất kỳ rồi nhìn hàng ngay bên dưới. Hai hàng gần như giống hệt nhau. Trên trời chúng chỉ khác nhau chút xíu, còn bức tường thì từ trên xuống dưới vẫn là bức tường. Nếu hai hàng bằng nhau hoàn toàn thì hàng thứ hai không cần thêm mảnh nào, còn nếu chỉ gần bằng nhau thì thêm một mảnh nhẹ là đủ. Vì thế trọng số giảm rất nhanh. Nếu rút mỗi dải về độ dài $1$ như một mũi tên thì trọng số chính là giá trị kỳ dị của bảng. Ở tấm ảnh này, ba trọng số đầu là $24439$, $2076$, $1707$, đến mảnh thứ mười chỉ còn $605$.
+Muốn đúng từng điểm ảnh thì phải có $120$ mảnh, vậy sao chỉ mười mảnh đã xem được? Vì một tấm ảnh hay lặp lại chính mình. Hãy nhìn một hàng bất kỳ rồi nhìn hàng ngay bên dưới. Hai hàng gần như giống hệt nhau. Trên trời chúng chỉ khác nhau chút xíu, còn bức tường thì từ trên xuống dưới vẫn là bức tường. Nếu hai hàng bằng nhau hoàn toàn thì hàng thứ hai không cần thêm mảnh nào, còn nếu chỉ gần bằng nhau thì thêm một mảnh nhẹ là đủ. Vì thế trọng số giảm rất nhanh. Nếu rút mỗi dải về độ dài $1$ như một mũi tên thì trọng số chính là giá trị kỳ dị của bảng. Ở tấm ảnh này, ba trọng số đầu là $24\,439$, $2076$, $1707$, đến mảnh thứ mười chỉ còn $605$.
 
-Không phải ảnh nào cũng được như vậy. Sáng hôm ấy cô Eleanor trượt chân ngoài bãi biển và bấm nhầm một tấm toàn cát, mà trong cát thì mỗi hạt sáng một kiểu. Hàng trên chẳng cho biết gì về hàng dưới. Mảnh thứ nhất cho màu xám trung bình, còn sau đó trọng số gần như không giảm: $17652$, $1714$, $1666$, đến mảnh thứ mười vẫn còn $1483$.
+Không phải ảnh nào cũng được như vậy. Sáng hôm ấy cô Eleanor trượt chân ngoài bãi biển và bấm nhầm một tấm toàn cát, mà trong cát thì mỗi hạt sáng một kiểu. Hàng trên chẳng cho biết gì về hàng dưới. Mảnh thứ nhất cho màu xám trung bình, còn sau đó trọng số gần như không giảm: $17\,652$, $1714$, $1666$, đến mảnh thứ mười vẫn còn $1483$.
 
 ![Hình 4. Thị trấn và bãi cát, mỗi bên mười mảnh. Các thanh là trọng số của mảnh 2 đến mảnh 20, thanh màu cam là những mảnh được gửi đi.](figs/04-vi.svg)
 
@@ -78,7 +78,7 @@ Sao lại đúng là sợi dây? Alice đem thử với những hình vuông nh�
 
 ![Hình 5. Ba đường kẻ và số mảnh cần cho mỗi đường.](figs/05-vi.svg)
 
-Đường nằm ngang chỉ là một mảnh. Dải bên trái cho biết nó ở hàng nào, dải phía trên cho biết nó dài từ đâu đến đâu. Đường thẳng đứng cũng là một mảnh. Nhưng với đường chéo, mỗi hàng tối ở một chỗ khác nhau. Không hàng nào là bản sáng hơn hay tối hơn của hàng khác, cho nên tám hàng cần đủ tám mảnh. Tám mảnh ấy lại nặng bằng nhau, chẳng ai nói được nên gửi mảnh nào trước. Con diều cũng toàn cạnh chéo. Trong tấm ảnh, những thứ này vừa mảnh vừa nhỏ, chẳng nặng bao nhiêu, nên phải đứng tít cuối hàng. Sợi dây chiếm chưa đến một phần trăm số điểm ảnh.
+Đường nằm ngang chỉ là một mảnh. Dải bên trái cho biết đường kẻ ở hàng nào, dải phía trên cho biết từ cột nào đến cột nào. Đường thẳng đứng cũng là một mảnh. Nhưng với đường chéo, mỗi hàng tối ở một chỗ khác nhau. Không hàng nào là bản sáng hơn hay tối hơn của hàng khác, cho nên tám hàng cần đủ tám mảnh. Tám mảnh ấy lại nặng bằng nhau, chẳng ai nói được nên gửi mảnh nào trước. Con diều cũng toàn cạnh chéo. Trong tấm ảnh, những thứ này vừa mảnh vừa nhỏ, chẳng nặng bao nhiêu, nên phải đứng tít cuối hàng. Sợi dây chiếm chưa đến một phần trăm số điểm ảnh.
 
 Cách đo không sai. Nó coi mọi điểm ảnh như nhau rồi cộng các bình phương, và tính như thế thì tấm ảnh nhận được là tốt. Nhưng con mắt đâu có đếm điểm ảnh. Mắt nhìn theo cánh tay cậu bé, tự hỏi cậu đang cầm gì, rồi thấy một đám cháy.
 
@@ -88,7 +88,7 @@ Gửi được ngay, vì đường sắt đã dùng xong đường dây. Những
 
 ![Hình 6. Con diều và đoạn đầu sợi dây sau 10, 20 và 40 mảnh, cuối cùng là trong ảnh gốc.](figs/06-vi.svg)
 
-Vậy đường chéo chỉ tốn kém khi ta nói bằng hàng và cột. Nói bằng cách khác, nó chỉ tốn bốn con số.
+Vậy đường chéo chỉ tốn kém khi ta nói bằng hàng và cột. Nói bằng cách khác thì chỉ tốn bốn con số.
 
 ## Trắng hơn cả trắng
 
@@ -106,17 +106,17 @@ Tấm ảnh của chúng ta còn nhỏ. Ảnh lớn có một nghìn hàng, mộ
 
 | Số mảnh | Bao nhiêu số | So với một triệu |
 |---|---|---|
-| 10 | 20.010 | 2,00% |
-| 20 | 40.020 | 4,00% |
-| 50 | 100.050 | 10,01% |
-| 100 | 200.100 | 20,01% |
-| 500 | 1.000.500 | 100,05% |
+| 10 | $20\,010$ | 2,00% |
+| 20 | $40\,020$ | 4,00% |
+| 50 | $100\,050$ | 10,01% |
+| 100 | $200\,100$ | 20,01% |
+| 500 | $1\,000\,500$ | 100,05% |
 
 Cùng số mảnh ấy, ở ảnh lớn lại chiếm phần nhỏ hơn so với ảnh nhỏ, vì bảng số lớn lên theo cả hai chiều, còn mỗi dải chỉ dài ra theo một chiều.
 
-Oliver đề nghị đi đăng ký phát minh. Đã chứng minh rồi còn gì, không ai làm tốt hơn được nữa. Giáo sư bảo cậu đọc lại phép chứng minh, lần này đọc thật chậm. Nó nói rằng trong các tổng có nhiều nhất mười mảnh, không tổng nào gần bảng số hơn, nếu ta đo độ lệch bằng lực kéo lớn nhất hoặc bằng các bình phương. Còn những cách không dùng dải số thì nó không nhắc đến, và mắt người thì cũng không.
+Oliver đề nghị đi đăng ký phát minh. Đã chứng minh rồi còn gì, không ai làm tốt hơn được nữa. Giáo sư bảo cậu đọc lại phép chứng minh, lần này đọc thật chậm. Ở đó chỉ nói rằng trong các tổng có nhiều nhất mười mảnh, không tổng nào gần bảng số hơn, nếu ta đo độ lệch bằng lực kéo lớn nhất hoặc bằng các bình phương. Còn những cách không dùng dải số thì phép chứng minh không nhắc đến.
 
-Thật ra phần lớn máy ảnh dùng một cách khác, gọi là JPEG. Cách này cắt ảnh thành những ô vuông nhỏ, mỗi ô tám hàng tám cột. Cứ mỗi ô mà đi tìm dải số tốt nhất thì ba mảnh đã tốn $51$ số, bốn mảnh tốn $68$ số, nhiều hơn cả $64$ điểm ảnh. Vì vậy JPEG chẳng tìm gì hết. Nó có sẵn $64$ mẫu sóng cố định, dùng chung cho mọi tấm ảnh trên đời, và chỉ gửi đi mỗi mẫu có mặt bao nhiêu trong ô ấy. Các mẫu thì không phải gửi, vì bên nhận đã cất sẵn trong ngăn kéo từ lâu. Nhiều con số nhỏ đến mức bỏ đi cũng được.
+Thật ra phần lớn máy ảnh dùng một cách khác, gọi là JPEG. Cách này cắt ảnh thành những ô vuông nhỏ, mỗi ô tám hàng tám cột. Cứ mỗi ô mà đi tìm dải số tốt nhất thì ba mảnh đã tốn $51$ số, bốn mảnh tốn $68$ số, nhiều hơn cả $64$ điểm ảnh. Vì vậy JPEG chẳng tìm gì hết. Cách này có sẵn $64$ mẫu sóng cố định, dùng chung cho mọi tấm ảnh trên đời, và chỉ gửi đi mỗi mẫu có mặt bao nhiêu trong ô ấy. Các mẫu thì không phải gửi, vì bên nhận đã cất sẵn trong ngăn kéo từ lâu. Nhiều con số nhỏ đến mức bỏ đi cũng được.
 
 ![Hình 8. Bốn trong 64 mẫu cố định. Mỗi ô của tấm ảnh được ghép từ các mẫu này, mẫu nào cũng có trọng số riêng.](figs/08-vi.svg)
 
@@ -165,7 +165,7 @@ Dải $\mathbf u_1$ đứng ở mép trái, dải $\mathbf v_1^{\mathsf T}$ nằ
 3. Sau năm mảnh, một điểm ảnh có giá trị $-12$. Giá trị thật của nó nằm từ $0$ đến $255$. Vì sao ghi $0$ vào đó thì chắc chắn ảnh gần đúng hơn?
 
 ::: {.answers}
-**Lời giải.** 1. $10\cdot(200+300+1)=5010$ trong số $60000$ con số, khoảng $8{,}4$ phần trăm. 2. Một mảnh là đủ, vì mọi hàng đều bằng nhau. Cầm máy nghiêng thì trong ảnh các sọc chạy chéo, các hàng không còn giống nhau nữa, và phải cần nhiều mảnh, dù tấm khăn vẫn là tấm khăn ấy. 3. Giá trị thật là $0$ hoặc lớn hơn. Vậy số $0$ nằm giữa $-12$ và giá trị thật, hoặc chính là giá trị thật, nên nó gần hơn.
+**Lời giải.** 1. $10\cdot(200+300+1)=5010$ trong số $60\,000$ con số, khoảng $8{,}4$ phần trăm. 2. Một mảnh là đủ, vì mọi hàng đều bằng nhau. Cầm máy nghiêng thì trong ảnh các sọc chạy chéo, các hàng không còn giống nhau nữa, và phải cần nhiều mảnh, dù tấm khăn vẫn là tấm khăn ấy. 3. Giá trị thật là $0$ hoặc lớn hơn. Vậy số $0$ nằm giữa $-12$ và giá trị thật, hoặc chính là giá trị thật, nên $0$ gần hơn.
 :::
 
 ## Ghi chú lịch sử

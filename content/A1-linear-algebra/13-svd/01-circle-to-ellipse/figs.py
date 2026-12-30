@@ -25,10 +25,10 @@ TEXT = {
     'vi': dict(
         disc='Hình tròn', before='Đi vào', after='Đi ra', half1='nửa chiều dài', half2='nửa chiều rộng', turned='xoay', right='góc vuông', narrow='quá hẹp',
         wide='quá rộng', eigen='vector riêng: giữ đường thẳng', axes='trục của elip', longest='mũi tên dài nhất', all3='ba giá trị kỳ dị', two='2 và 0',
-        machine='Cỗ máy', table='Bình phương độ dài', eig='Giá trị riêng', sing='Giá trị kỳ dị', roots='lấy căn', lines='giá trị kỳ dị', ball='quả cầu', ell='elipxoit',
+        machine='Cỗ máy', table='Bình phương độ dài', eig='Trị riêng', sing='Giá trị kỳ dị', roots='lấy căn', lines='giá trị kỳ dị', ball='quả cầu', ell='elipxoit',
         first='cánh thứ nhất', second='cánh thứ hai', cols='cột nhân cột', sym='đối xứng',
         shed='Trong nhà kho', paper='Trên giấy', r=[('Chữ thập trên bìa', 'hai cánh vuông góc'), ('Xoay dần', 'mỗi lần một chút'), ('Vẫn là chữ thập', 'hẹp, vuông, rồi rộng')],
-        q=[('Bảng của cỗ máy', 'bốn con số'), ('Bình phương độ dài', 'bảng đối xứng'), ('Giá trị riêng', '45 và 5, rồi lấy căn')], end='Giá trị kỳ dị', endline='6,71 và 2,24',
+        q=[('Bảng của cỗ máy', 'bốn con số'), ('Bình phương độ dài', 'bảng đối xứng'), ('Trị riêng', '45 và 5, rồi lấy căn')], end='Giá trị kỳ dị', endline='6,71 và 2,24',
         titles=['Hình tròn bán kính 1 và bốn hình mà bốn cỗ máy làm ra: elip nằm ngang, elip ngả sang phải, hình tròn lớn hơn và một đoạn thẳng',
                 'Ổ bánh tròn có hai mũi tên vuông góc, và ổ bánh dài hẹp chui ra với hai mũi tên dài 5 nằm sát nhau',
                 'Ba chữ thập đi vào, xoay 0, 45 và 90 độ. Khi đi ra, góc giữa hai cánh là 36,9, 90 và 143,1 độ',
@@ -36,7 +36,7 @@ TEXT = {
                 'Một elip cùng hai trục của nó, và hai đường thẳng khác chứa các vector riêng',
                 'Từ ma trận 3 0 / 4 5 đến ma trận đối xứng 25 20 / 20 25, đến 45 và 5, rồi đến 6,71 và 2,24',
                 'Hình tròn thành đoạn thẳng dài 4, và quả cầu thành elipxoit có ba nửa trục',
-                'Hai con đường dẫn đến giá trị kỳ dị: xoay chữ thập, hoặc bảng đối xứng và giá trị riêng của nó']),
+                'Hai con đường dẫn đến giá trị kỳ dị: xoay chữ thập, hoặc bảng đối xứng và trị riêng của nó']),
 }
 ONE = ((1, 0), (0, 1))
 

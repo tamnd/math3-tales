@@ -112,13 +112,13 @@ In the pottery of chapter 12 they had learned to see a bowl in such a line: over
 
 $$A^{\mathsf T}A=\begin{pmatrix}25&20\\20&25\end{pmatrix}$$
 
-Here $A^{\mathsf T}$ is $A$ with its rows and columns exchanged, and each number in the new table is the dot product of two columns of $A$. The first column with itself gives $3\cdot3+4\cdot4=25$. The two columns together give $3\cdot0+4\cdot5=20$. First with second is the same as second with first, so the new table is symmetric, whatever the machine is.
+Here $A^{\mathsf T}$ is $A$ with its rows and columns exchanged, and each number in the new table is the dot product of two columns of $A$: multiply place by place and add. The first column with itself gives $3\cdot3+4\cdot4=25$. The two columns together give $3\cdot0+4\cdot5=20$. First with second is the same as second with first, so the new table is symmetric, whatever the machine is.
 
 ![Figure 6. The way on paper. The table of squared lengths is symmetric, and its axes are the special cross.](figs/06-en.svg)
 
 A symmetric table has axes at right angles, as chapter 12 showed. Here they are $(1,1)$ and $(-1,1)$, the same $45$ degrees as before. You can check it: the table sends $(1,1)$ to $(45,45)$ and $(-1,1)$ to $(-5,5)$, so the eigenvalues are $45$ and $5$.
 
-What do these two numbers have to do with the loaf? Cut the first axis to length $1$, which gives about $(0.707,0.707)$, and put it into the line of the professor. The result is $12.5+20+12.5=45$. So the eigenvalue is the squared length of the arm that comes out. The second axis gives $12.5-20+12.5=5$. The right angle is there too: the machine sends $(1,1)$ to $(3,9)$ and $(-1,1)$ to $(-3,1)$, and their dot product is $-9+9=0$. Only the roots are missing:
+What do these two numbers have to do with the loaf? Cut the first axis to length $1$, which gives about $(0.707,0.707)$, and put it into the line of the professor. The result is $12.5+20+12.5=45$. So the eigenvalue is the squared length of the arm that comes out. The second axis gives $12.5-20+12.5=5$. The right angle is there too: the machine sends $(1,1)$ to $(3,9)$ and $(-1,1)$ to $(-3,1)$, and their dot product is $-9+9=0$, the sign of a right angle. Only the roots are missing:
 
 $$\sigma_1=\sqrt{45}\approx6.71,\qquad\sigma_2=\sqrt5\approx2.24$$
 

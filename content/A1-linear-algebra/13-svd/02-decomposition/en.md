@@ -96,7 +96,7 @@ Now the orders could come. The tailor got his leaning machine, although it seems
 
 For the machine 0 −1 / 1 0, which is a quarter turn, Oliver found $20$ degrees to the right and then $110$ degrees to the left. That is correct as well. If the two stretches are equal, every cross stays a cross, and you may choose. Even when they are different, you can let both arms of a pair, $\mathbf v_1$ and $\mathbf u_1$, point the other way, and nothing changes behind the last machine. The two lengths have no such freedom. They are always the same, whoever does the work.
 
-A customer from the post office wanted 0 1 / 1 0, which lays every letter on its face. No turn does this. So the turning machines got a lever on the side that turns things over, as a mirror does, and mathematicians count this among the turns, because it pulls nothing. The lever is needed once if the determinant is negative.
+A customer from the post office wanted 0 1 / 1 0, which lays every letter on its face. No turn does this. So the turning machines got a lever on the side that turns things over, as a mirror does, and mathematicians count this among the turns, because it pulls nothing. The determinant of chapter 7 says when: it tells how many times larger an area becomes, and it is negative if the figure is turned over. Then the lever is needed once.
 
 Then came the sculptor. Her machine had two numbers for what goes in and three for what comes out:
 

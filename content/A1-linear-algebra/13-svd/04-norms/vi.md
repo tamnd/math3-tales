@@ -11,7 +11,7 @@ Cô nhìn tấm biển bên này, nhìn tấm biển bên kia, rồi bật cư�
 
 ## Hai cỗ máy, bốn con số giống nhau
 
-Alice cho một cái đĩa bìa tròn đi qua từng máy. Các cột trên tấm biển cho biết mũi tên $(1;0)$ và mũi tên $(0;1)$ đi đến đâu. Với máy của bác nông dân, đó là $(3;4)$ và $(0;0)$, nên cái đĩa thành một cái que, và các giá trị kỳ dị là $5$ và $0$. Với máy của ông hàng xóm, đó là $(0;4)$ và $(3;0)$. Hai mũi tên này vuông góc sẵn rồi, nên chúng chính là hai cánh của chữ thập đi ra, và các giá trị kỳ dị là $4$ và $3$.
+Cô bé Alice cho một cái đĩa bìa tròn đi qua từng máy. Các cột trên tấm biển cho biết mũi tên $(1;0)$ và mũi tên $(0;1)$ đi đến đâu. Với máy của bác nông dân, đó là $(3;4)$ và $(0;0)$, nên cái đĩa thành một cái que, và các giá trị kỳ dị là $5$ và $0$. Với máy của ông hàng xóm, đó là $(0;4)$ và $(3;0)$. Hai mũi tên này vuông góc sẵn rồi, nên chúng chính là hai cánh của chữ thập đi ra, và các giá trị kỳ dị là $4$ và $3$.
 
 ![Hình 1. Bốn con số giống nhau, đặt ở những chỗ khác nhau. Một máy cho ra cái que, máy kia cho ra hình elip.](figs/01-vi.svg)
 
@@ -21,13 +21,13 @@ Thi bánh thì phải có ba giám khảo, nên thi máy cũng vậy. Oliver, gi
 
 Oliver thích xem đồ vật bay. Cậu lấy những cái que dài $1$, đút vào máy theo mọi độ nghiêng nghĩ ra được, rồi ghi lại cái dài nhất chui ra. Máy của bác nông dân được $5$, máy của ông hàng xóm được $4$. Đó là giá trị kỳ dị lớn nhất. Cậu có thể đọc ngay trên mặt số, nhưng như thế thì mất vui. Con số cho biết một ma trận lớn cỡ nào gọi là **chuẩn**, và chuẩn của Oliver là **chuẩn toán tử**, còn gọi là chuẩn phổ. Đây là một lời cam đoan: không mũi tên nào đi ra dài quá $5$ lần lúc đi vào. Ai đóng cái kệ ở phía sau máy thì biết phải đóng dài bao nhiêu.
 
-Giáo sư Abel không động đến máy. Ông bình phương mọi số trên tấm biển, cộng lại rồi khai căn, giống như khi tính độ dài một mũi tên. Được $\sqrt{9+16}=5$, và tấm biển kia cũng $5$. Đây là **chuẩn Frobenius**. Tính nó chẳng cần chữ thập, cũng chẳng cần mặt số. Nhưng nó không phải độ dài của thứ gì đi ra cả. Với máy 3 0 / 4 5, chuẩn này là $\sqrt{50}\approx7{,}07$, trong khi ta đã biết không mũi tên nào dài $1$ mà ra khỏi máy ấy lại dài hơn $6{,}71$.
+Giáo sư Abel không động đến máy. Ông bình phương mọi số trên tấm biển, cộng lại rồi khai căn, giống như khi tính độ dài một mũi tên. Được $\sqrt{9+16}=5$, và tấm biển kia cũng $5$. Đây là **chuẩn Frobenius**. Tính thế này chẳng cần chữ thập, cũng chẳng cần mặt số. Nhưng con số ấy không phải độ dài của thứ gì đi ra cả. Với máy 3 0 / 4 5, chuẩn này là $\sqrt{50}\approx7{,}07$, trong khi ta đã biết không mũi tên nào dài $1$ mà ra khỏi máy ấy lại dài hơn $6{,}71$.
 
 Alice muốn biết tính cả mọi hướng thì máy kéo được tất cả bao nhiêu, nên cô cộng các giá trị kỳ dị. Được $5+0$ và $4+3$. Tổng này là **chuẩn hạt nhân**. Hai máy có cùng chuẩn Frobenius, nhưng máy thứ nhất dồn hết sức vào một hướng, và phép cộng nhận ra điều đó. Vì thế, khi muốn tìm một bảng số có ít nhạc công, người ta tìm bảng có chuẩn hạt nhân nhỏ.
 
 | Giám khảo | Đo cái gì | Bác nông dân (5 và 0) | Ông hàng xóm (4 và 3) | Giải thuộc về |
 |---|---|---|---|---|
-| Oliver | cú kéo dài nhất | 5 | 4 | bác nông dân |
+| Oliver | lực kéo lớn nhất | 5 | 4 | bác nông dân |
 | Giáo sư Abel | bình phương mọi số trên biển, cộng lại, khai căn | 5 | 5 | cả hai |
 | Alice | tổng các giá trị kỳ dị | 5 | 7 | ông hàng xóm |
 
@@ -35,14 +35,14 @@ Alice muốn biết tính cả mọi hướng thì máy kéo được tất cả
 
 Nhìn hình thì hiểu vì sao ba con số luôn xếp theo thứ tự ấy. Cạnh huyền không bao giờ ngắn hơn một cạnh góc vuông, cũng không bao giờ dài hơn đường vòng qua cả hai cạnh. Riêng máy của bác nông dân có cạnh thứ hai bằng $0$, nên cả ba số bằng nhau.
 
-Nhưng giáo sư chỉ nhìn tấm biển, sao con số của ông lại dính dáng đến giá trị kỳ dị? Đó là vì phép xoay không làm nó thay đổi. Xoay cả cỗ máy thì các số trên biển khác đi, nhưng mỗi cột là một mũi tên, mà xoay thì mũi tên vẫn dài như cũ. Vậy tổng các bình phương giữ nguyên. Với phép xoay ở trước máy giữa cũng thế, chỉ cần thay các cột bằng các hàng. Bỏ cả hai phép xoay đi thì chỉ còn máy giữa, trên biển của nó là hai giá trị kỳ dị. Do đó các bình phương trên tấm biển ban đầu cộng lại đúng bằng $\sigma_1^2+\sigma_2^2$.
+Nhưng giáo sư chỉ nhìn tấm biển, sao con số của ông lại dính dáng đến giá trị kỳ dị? Đó là vì phép xoay không làm con số ấy thay đổi. Xoay cả cỗ máy thì các số trên biển khác đi, nhưng mỗi cột là một mũi tên, mà xoay thì mũi tên vẫn dài như cũ. Vậy tổng các bình phương giữ nguyên. Với phép xoay ở trước máy giữa cũng thế, chỉ cần thay các cột bằng các hàng. Bỏ cả hai phép xoay đi thì chỉ còn máy giữa, mà trên biển máy giữa là hai giá trị kỳ dị. Do đó các bình phương trên tấm biển ban đầu cộng lại đúng bằng $\sigma_1^2+\sigma_2^2$.
 
 ![Hình 3. Máy 3 0 / 4 5 trước và sau khi xoay. Các số khác đi, hai cột vẫn dài 5, và tổng các bình phương vẫn là 50.](figs/03-vi.svg)
 
 ::: {.verse}
 **Chấm giải**
 
-| Người xem cú kéo dài thôi,
+| Người xem sức kéo mà thôi,
 | Người cân tấm biển, xong rồi ngồi ghi.
 | Người kia cộng hết tức thì,
 | Ba con số ấy, lấy gì mà so?
@@ -58,22 +58,22 @@ Cạnh dãy củ cải, Oliver mở một quầy trò chơi. Khách đứng sau 
 
 Máy của cậu có tấm biển 10 0 / 0 0,1. Cô Eleanor cho vào $(1;0)$, và $(10;0)$ đi ra. Nhưng vạch nhỏ nhất trên thước của Oliver là $0{,}01$. Cậu đặt tay lệch một vạch, thành ra đọc là $(10;0{,}01)$. Lệch $0{,}01$ so với độ dài $10$ là lệch một phần nghìn. Cậu chia số thứ nhất cho $10$, chia số thứ hai cho $0{,}1$, rồi dõng dạc tuyên bố $(1;0{,}1)$. Bây giờ độ lệch là $0{,}1$ so với độ dài $1$. Một phần nghìn đã thành một phần mười, và cô Eleanor nhăn mặt như thể vừa có ai ngồi phịch lên phím đàn.
 
-![Hình 4. Lúc đi ra, độ lệch gần như không thấy. Trên đường về, so với mũi tên, nó lớn lên một trăm lần. Trong hình, các độ lệch được vẽ to hơn thật.](figs/04-vi.svg)
+![Hình 4. Lúc đi ra, độ lệch gần như không thấy. Trên đường về, so với mũi tên, độ lệch lớn lên một trăm lần. Trong hình, các độ lệch được vẽ to hơn thật.](figs/04-vi.svg)
 
 Oliver không hề tính sai. Mũi tên nằm dọc theo cánh mạnh, trên đường về bị chia cho $10$. Độ lệch nằm dọc theo cánh yếu, ở đó đường về chia cho $0{,}1$, tức là phóng to lên mười lần. So với mũi tên, độ lệch đã lớn lên $10/0{,}1=100$ lần.
 
-Con số ấy là **số điều kiện**: giá trị kỳ dị lớn nhất chia cho giá trị kỳ dị nhỏ nhất. Nó được ký hiệu là $\kappa$, chữ kappa trong tiếng Hy Lạp. Sai số tương đối là sai số đem so với độ dài của chính vật được đo. Trên đường về, sai số tương đối lớn lên nhiều nhất là $\kappa$ lần. Không phải lần nào cũng tệ đến thế. Nếu mũi tên nằm dọc theo cánh yếu còn độ lệch nằm dọc theo cánh mạnh thì sai số tương đối còn nhỏ đi. Nhưng có ai chọn được mình sẽ đo lệch về phía nào đâu.
+Con số ấy là **số điều kiện**: giá trị kỳ dị lớn nhất chia cho giá trị kỳ dị nhỏ nhất. Người ta ghi số ấy là $\kappa$, chữ kappa trong tiếng Hy Lạp. Sai số tương đối là sai số đem so với độ dài của chính vật được đo. Trên đường về, sai số tương đối lớn lên nhiều nhất là $\kappa$ lần. Không phải lần nào cũng tệ đến thế. Nếu mũi tên nằm dọc theo cánh yếu còn độ lệch nằm dọc theo cánh mạnh thì sai số tương đối còn nhỏ đi. Nhưng có ai chọn được mình sẽ đo lệch về phía nào đâu.
 
-| Máy giữa | κ | Lệch 1 phần 1.000 thành nhiều nhất là | Có thể tin câu trả lời đến đâu |
+| Máy giữa | κ | Lệch 1 phần 1000 thành nhiều nhất là | Có thể tin câu trả lời đến đâu |
 |---|---|---|---|
-| 1 và 1 | 1 | 1 phần 1.000 | chính xác như cái thước |
-| 4 và 2 | 2 | 2 phần 1.000 | gần được như thế |
+| 1 và 1 | 1 | 1 phần 1000 | chính xác như cái thước |
+| 4 và 2 | 2 | 2 phần 1000 | gần được như thế |
 | 10 và 0,1 | 100 | 1 phần 10 | chỉ chữ số đầu là đáng đọc |
-| 10 và 0,0001 | 100.000 | gấp 100 lần chính mũi tên | không tin được gì |
+| 10 và 0,0001 | $100\,000$ | gấp 100 lần chính mũi tên | không tin được gì |
 
 ![Hình 5. Elip của bốn cỗ máy, vẽ sao cho cánh dài bằng nhau. Elip càng dẹt thì κ càng lớn.](figs/05-vi.svg)
 
-Ai định tính đường về thì nên nhìn $\kappa$ trước. Nếu $\kappa$ là $100$ thì kết quả đo mất đi chừng hai chữ số đáng tin, nếu là $100.000$ thì mất chừng năm. Thay cây bút chì tốt hơn cũng không cứu được, phải thay cái thước có vạch nhỏ hơn.
+Ai định tính đường về thì nên nhìn $\kappa$ trước. Nếu $\kappa$ là $100$ thì kết quả đo mất đi chừng hai chữ số đáng tin, nếu là $100\,000$ thì mất chừng năm. Thay cây bút chì tốt hơn cũng không cứu được, phải thay cái thước có vạch nhỏ hơn.
 
 ::: {.verse}
 **Nốt lệch**
@@ -91,9 +91,9 @@ Ai định tính đường về thì nên nhìn $\kappa$ trước. Nếu $\kappa
 
 ## Số nhỏ thì không đáng sợ
 
-Từ đó Oliver nghi ngờ mọi thứ nhỏ bé. Trên kệ có một cỗ máy ghi 0,1 0 / 0 0,1, biến chú lính chì cao mười xentimét thành chú lính cao một xentimét. Định thức của nó là $0{,}01$, trông như sắp ép bẹp cái gì đó đến nơi. Nhưng nó kéo hai hướng đều như nhau, nên $\kappa=1$. Trên đường về, chú lính to lên mười lần, độ lệch cũng to lên mười lần, so với nhau thì không có gì khác trước.
+Từ đó Oliver nghi ngờ mọi thứ nhỏ bé. Trên kệ có một cỗ máy ghi 0,1 0 / 0 0,1, biến chú lính chì cao mười xentimét thành chú lính cao một xentimét. Định thức chỉ có $0{,}01$, trông như sắp ép bẹp cái gì đó đến nơi. Nhưng máy kéo hai hướng đều như nhau, nên $\kappa=1$. Trên đường về, chú lính to lên mười lần, độ lệch cũng to lên mười lần, so với nhau thì không có gì khác trước.
 
-Ngược lại, máy ở quầy đoán có định thức $10\cdot0{,}1=1$, trông khỏe mạnh vô cùng. Định thức chỉ cho biết diện tích thay đổi ra sao, và ở đó một lực kéo lớn có thể che mất một lực kéo nhỏ. Bảng số chia một trăm con số cho mười có định thức với $99$ chữ số $0$ đứng sau dấu phẩy rồi mới đến chữ số $1$, thế mà nó hoàn toàn vô hại.
+Ngược lại, máy ở quầy đoán có định thức $10\cdot0{,}1=1$, trông khỏe mạnh vô cùng. Định thức chỉ cho biết diện tích thay đổi ra sao, và ở đó một lực kéo lớn có thể che mất một lực kéo nhỏ. Bảng số chia một trăm con số cho mười có định thức với $99$ chữ số $0$ đứng sau dấu phẩy rồi mới đến chữ số $1$, thế mà hoàn toàn vô hại.
 
 ![Hình 6. Định thức nhỏ mà κ = 1, định thức bằng 1 mà κ = 100. Cỗ máy thứ hai mới đáng ngại.](figs/06-vi.svg)
 
@@ -109,7 +109,7 @@ Phá khéo hơn cũng không nhanh hơn được. Máy này kéo mọi mũi tên
 
 ![Hình 8. Năm con số có thể hỏi ở một cỗ máy, và mỗi con số trả lời câu hỏi nào.](figs/08-vi.svg)
 
-Cô Eleanor bỏ mục cờ thế, lấy chỗ in cả bảng của ba giám khảo, câu hỏi in trước, con số in sau. Giải thưởng là một chiếc đùi lợn muối, hai bác cắt đôi. Vừa ăn, bác nông dân vừa đẩy máy của mình sang quầy Oliver. Ở máy này phải lấy $5$ chia cho $0$, chẳng ra số nào cả. Các nhà toán học ghi $\kappa=\infty$ rồi lắc đầu.
+Cô Eleanor bỏ mục cờ thế, lấy chỗ in cả bảng của ba giám khảo, câu hỏi in trước, con số in sau. Giải thưởng là một chiếc đùi lợn muối, hai bác cắt đôi. Vừa ăn, bác nông dân vừa đẩy máy của mình sang quầy Oliver. Ở máy này phải lấy $5$ chia cho $0$, chẳng ra số nào cả. Các nhà toán học ghi $\kappa=\infty$.
 
 Nhưng rèm đã kéo, đã có người cho một mũi tên vào, và $(3;4)$ vừa đi ra. Lúc vào có thể là $(1;0)$, có thể là $(1;3)$, có thể là một chiếc ô. Oliver nhìn chiếc bánh gừng cuối cùng. Nếu giá trị kỳ dị nhỏ nhất bằng $0$ thì người đoán thật thà phải trả lời sao đây?
 
@@ -119,17 +119,19 @@ Nhưng rèm đã kéo, đã có người cho một mũi tên vào, và $(3;4)$ v
 >
 > **Chuẩn toán tử:** $\lVert A\rVert=\sigma_1$, và $\lVert A\mathbf x\rVert\le\lVert A\rVert\,\lVert\mathbf x\rVert$ với mọi $\mathbf x$.
 >
-> **Chuẩn Frobenius:** $\lVert A\rVert_F=\sqrt{\text{tổng bình phương mọi phần tử}}=\sqrt{\sigma_1^2+\dots+\sigma_p^2}$.
+> **Chuẩn Frobenius:** $\lVert A\rVert_F$ là căn của tổng bình phương mọi phần tử, và cũng bằng $\sqrt{\sigma_1^2+\dots+\sigma_p^2}$.
 >
 > **Chuẩn hạt nhân:** $\lVert A\rVert_*=\sigma_1+\dots+\sigma_p$.
 >
 > Phép xoay không làm thay đổi các số này, và $\lVert A\rVert\le\lVert A\rVert_F\le\lVert A\rVert_*$.
 >
-> **Số điều kiện:** nếu $A$ là ma trận vuông và $\sigma_n>0$ thì $\kappa(A)=\dfrac{\sigma_1}{\sigma_n}\ge1$. Nếu $A\mathbf x=\mathbf b$ và $A\hat{\mathbf x}=\hat{\mathbf b}$, với $\mathbf b\ne\mathbf 0$, thì $\dfrac{\lVert\hat{\mathbf x}-\mathbf x\rVert}{\lVert\mathbf x\rVert}\le\kappa(A)\,\dfrac{\lVert\hat{\mathbf b}-\mathbf b\rVert}{\lVert\mathbf b\rVert}$.
+> **Số điều kiện:** nếu $A$ là ma trận vuông và $\sigma_n>0$ thì $\kappa(A)=\dfrac{\sigma_1}{\sigma_n}\ge1$. Nếu $A\mathbf x=\mathbf b$ và $A\hat{\mathbf x}=\hat{\mathbf b}$, với $\mathbf b\ne\mathbf 0$, thì
+>
+> $$\dfrac{\lVert\hat{\mathbf x}-\mathbf x\rVert}{\lVert\mathbf x\rVert}\le\kappa(A)\,\dfrac{\lVert\hat{\mathbf b}-\mathbf b\rVert}{\lVert\mathbf b\rVert}$$
 >
 > **Khoảng cách đến chỗ hỏng:** nếu $A$ là ma trận vuông thì ma trận ép bẹp gần nhất cách $A$ đúng $\sigma_n$, đo bằng chuẩn toán tử.
 
-Hai vạch đứng là ký hiệu của độ dài hay độ lớn, chữ nhỏ ghi phía sau cho biết giám khảo nào đã đo. Dấu mũ chỉ những gì có dính sai số: $\hat{\mathbf b}$ là số đọc được, còn $\hat{\mathbf x}$ là kết quả tính từ số ấy. Chữ $p$ là số nhỏ hơn trong hai số: số hàng và số cột.
+Hai vạch đứng là ký hiệu của độ dài hay độ lớn, chữ nhỏ ghi phía sau cho biết giám khảo nào đã đo. Dấu mũ chỉ những gì có dính sai số: $\hat{\mathbf b}$ là số đo có lệch, còn $\hat{\mathbf x}$ là kết quả tính từ số ấy. Chữ $p$ là số nhỏ hơn trong hai số: số hàng và số cột.
 
 ## Sổ tay của Alice
 

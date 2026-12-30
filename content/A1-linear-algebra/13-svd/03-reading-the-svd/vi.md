@@ -22,11 +22,11 @@ Oliver ghé mắt vào khe trước, rồi vòng ra ghé mắt vào khe sau. Nh�
 
 ## Đọc các mặt số
 
-Lắc máy cũng vô ích. Alice tính xem phải chỉnh ba cỗ máy trên bánh xe thế nào để chúng làm đúng việc ấy. Cột thứ nhất trên biển là $(3;4)$, dài $5$. Cột thứ hai là $(0;0)$. Vậy mũi tên nằm ngang được kéo thành $5$, mũi tên đứng bị ép về $0$, và máy đầu không cần xoay gì cả. Máy cuối xoay mũi tên nằm ngang về hướng $(3;4)$, tức là $53{,}1$ độ sang trái.
+Lắc máy cũng vô ích. Cô bé Alice tính xem phải chỉnh ba cỗ máy trên bánh xe thế nào để chúng làm đúng việc ấy. Cột thứ nhất trên biển là $(3;4)$, dài $5$. Cột thứ hai là $(0;0)$. Vậy mũi tên nằm ngang được kéo thành $5$, mũi tên đứng bị ép về $0$, và máy đầu không cần xoay gì cả. Máy cuối xoay mũi tên nằm ngang về hướng $(3;4)$, tức là $53{,}1$ độ sang trái.
 
 Trong hai giá trị kỳ dị có một số bằng $0$, và chiếc ô đã đứng đúng theo hướng ấy. Số lượng giá trị kỳ dị khác $0$ gọi là **hạng** của cỗ máy. Hạng cho biết bao nhiêu hướng còn sống sót. Cỗ máy làm hỏng bữa trưa có hạng $2$, cỗ máy này có hạng $1$.
 
-Đếm số $0$ trên biển thì không biết được hạng. Tấm biển 1 1 / 1 1 chẳng có số $0$ nào, thế mà hai giá trị kỳ dị của nó là $2$ và $0$. Có đủ bốn con số chưa chắc đã giữ được hai hướng.
+Đếm số $0$ trên biển thì không biết được hạng. Tấm biển 1 1 / 1 1 chẳng có số $0$ nào, thế mà hai giá trị kỳ dị lại là $2$ và $0$. Có đủ bốn con số chưa chắc đã giữ được hai hướng.
 
 ![Hình 1. Cỗ máy làm gì với mũi tên nằm ngang và với mũi tên đứng.](figs/01-vi.svg)
 
@@ -47,7 +47,7 @@ Trong cả khu vườn, cậu đã chọn đúng cái chỗ mà không món đ�
 
 Đây là bốn không gian con của chương 5. Hồi đó phải khử hết một trang giấy mới tìm ra. Với ba cỗ máy, chúng bày sẵn trước mắt. Trong chữ thập đi vào, những cánh ứng với giá trị kỳ dị khác $0$ sinh ra không gian hàng, các cánh còn lại sinh ra không gian nghiệm. Các cánh của chữ thập đi ra cũng chia như thế thành không gian cột và không gian nghiệm trái. Những mũi tên này đều dài $1$ và đôi một vuông góc, không gian nào mà chẳng muốn có một cơ sở như vậy. Đếm cũng dễ: hạng bằng $r$ thì mỗi phía có $r$ cánh dùng được. Số cánh còn lại, ở phía trước là những hướng bị mất, ở phía sau là những hướng bỏ trống.
 
-Gian thứ tư không phải vô dụng. Nó cho biết điều gì không thể xảy ra. Mọi thứ đi ra từ máy của cô nặn tượng đều vuông góc với $(1;-1;-1)$, nên số thứ nhất luôn bằng tổng hai số kia. Ai đưa cho bạn $(5;1;1)$ thì bạn biết ngay nó không từ máy này mà ra.
+Gian thứ tư không phải vô dụng. Nhờ gian này ta biết điều gì không thể xảy ra. Mọi thứ đi ra từ máy của cô nặn tượng đều vuông góc với $(1;-1;-1)$, nên số thứ nhất luôn bằng tổng hai số kia. Ai đưa cho bạn $(5;1;1)$ thì bạn biết ngay mũi tên ấy không từ máy này mà ra.
 
 ## Trong máy không có chỗ nào chứa ô
 
@@ -55,7 +55,7 @@ Nếu cầm chiếc ô nghiêng thì sao? Alice thử mũi tên $(1;1)$, tức l
 
 ![Hình 3. Ba chiếc ô khác nhau đi vào, lần nào cũng ra cùng một cây sào.](figs/03-vi.svg)
 
-Vì thế, người đứng sau máy không cách nào biết được chiếc nào đã đi vào. Phần đứng của chiếc ô không kẹt ở đâu cả. Nó đã bị nhân với $0$, mà từ số $0$ thì không ai lần ra được trước đó là số mấy. Cỗ máy vốn chẳng có ngăn nào để giấu. Oliver chui ra khỏi cái rổ. Alice giảng lại cho bác nông dân, bác lịch sự nghe đến hết rồi hỏi bao giờ thì lấy được ô. Giáo sư đưa cho bác chiếc ô của mình.
+Vì thế, người đứng sau máy không cách nào biết được chiếc nào đã đi vào. Phần đứng của chiếc ô không kẹt ở đâu cả. Phần ấy đã bị nhân với $0$, mà từ số $0$ thì không ai lần ra được trước đó là số mấy. Cỗ máy vốn chẳng có ngăn nào để giấu. Oliver chui ra khỏi cái rổ. Alice giảng lại cho bác nông dân, bác lịch sự nghe đến hết rồi hỏi bao giờ thì lấy được ô. Giáo sư đưa cho bác chiếc ô của mình.
 
 ## Ban nhạc hai người
 
@@ -85,7 +85,7 @@ Máy của bác nông dân chỉ có một nhạc công, và ông này điếc v
 
 Từ các mặt số còn đọc được hai điều nữa. Cho một hình vuông cạnh $1$ vào máy 3 0 / 4 5. Phép xoay không làm thay đổi diện tích. Phép kéo thì nhân diện tích với $6{,}71$ rồi với $2{,}24$, tổng cộng là $15$ lần. Vậy với bảng số vuông, tích các giá trị kỳ dị là hệ số nhân của diện tích, và đó cũng là định thức bỏ dấu đi. Bác nông dân cứ nghĩ số trên biển càng lớn thì đồ vật chui ra càng to. Nhưng tấm biển 1000 1000 / 1000 1000 có giá trị kỳ dị $2000$ và $0$, nên cánh đồng nào vào máy cũng thành một đường thẳng, diện tích bằng $0$.
 
-![Hình 6. Qua máy 3 0 / 4 5, hình vuông diện tích 1 thành hình bình hành diện tích 15. Máy của bác nông dân biến nó thành một đoạn thẳng.](figs/06-vi.svg)
+![Hình 6. Qua máy 3 0 / 4 5, hình vuông diện tích 1 thành hình bình hành diện tích 15. Qua máy của bác nông dân, hình vuông chỉ còn là một đoạn thẳng.](figs/06-vi.svg)
 
 Điều thứ hai là đường quay về. Muốn làm ngược ba việc thì phải bắt đầu từ việc cuối cùng, như cởi giày rồi mới cởi tất. Máy cuối xoay trở lại, máy giữa đã nhân ở đâu thì chia ở đó, rồi máy đầu xoay trở lại:
 
@@ -101,7 +101,7 @@ Có một câu hỏi mà các mặt số không trả lời được. Cho ổ b�
 
 ![Hình 8. Những gì đọc được từ ba cỗ máy.](figs/08-vi.svg)
 
-Tạnh mưa, bác nông dân đánh xe về, che chiếc ô của giáo sư, cỗ máy lắc lư phía sau. Từ nay bác chỉ dùng nó để làm cọc đậu. Alice viết lời cho buổi hòa nhạc sắp tới của ban nhạc làng, và bác hứa sẽ tự mình thổi phần của người thứ nhất:
+Tạnh mưa, bác nông dân đánh xe về, che chiếc ô của giáo sư, cỗ máy lắc lư phía sau. Từ nay bác chỉ dùng máy để làm cọc đậu. Alice viết lời cho buổi hòa nhạc sắp tới của ban nhạc làng, và bác hứa sẽ tự mình thổi phần của người thứ nhất:
 
 ::: {.verse}
 **Ban nhạc hai người**
@@ -154,7 +154,7 @@ Không gian nghiệm gồm các $\mathbf x$ có $A\mathbf x=\mathbf 0$. Không g
 3. Một cỗ máy vuông có chín con số, với các giá trị kỳ dị $4$, $2$ và $0{,}5$. Nó làm thể tích của một khối lập phương thay đổi thế nào? Trên đường về, lực kéo mạnh nhất là bao nhiêu?
 
 ::: {.answers}
-**Lời giải.** 1. Hạng bằng $2$, nên không gian hàng và không gian cột cần hai mũi tên mỗi bên. Phía trước có ba hướng, vậy không gian nghiệm cần một. Phía sau có năm hướng, vậy không gian nghiệm trái cần ba. 2. Cầm ngang thì mất, vì $(1;0)$ đi đến $(0;0)$. Cầm đứng thì được kéo mạnh nhất, vì $(0;1)$ đi đến $(3;0)$. Nó đi ra nằm ngang. 3. Thể tích được nhân với $4\cdot2\cdot0{,}5=4$. Trên đường về, lực kéo mạnh nhất là $1/0{,}5=2$, ứng với cánh đã bị ép ngắn lại.
+**Lời giải.** 1. Hạng bằng $2$, nên không gian hàng và không gian cột cần hai mũi tên mỗi bên. Phía trước có ba hướng, vậy không gian nghiệm cần một. Phía sau có năm hướng, vậy không gian nghiệm trái cần ba. 2. Cầm ngang thì mất, vì $(1;0)$ đi đến $(0;0)$. Cầm đứng thì được kéo mạnh nhất, vì $(0;1)$ đi đến $(3;0)$. Ô đi ra nằm ngang. 3. Thể tích được nhân với $4\cdot2\cdot0{,}5=4$. Trên đường về, lực kéo mạnh nhất là $1/0{,}5=2$, ứng với cánh đã bị ép ngắn lại.
 :::
 
 ## Ghi chú lịch sử

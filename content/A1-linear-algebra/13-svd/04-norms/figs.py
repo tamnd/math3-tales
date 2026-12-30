@@ -9,7 +9,7 @@ TEXT = {
     'en': dict(
         comma=', ', farmer="The farmer's machine", other="The neighbour's machine", inn='goes in', out='comes out', oliver='Oliver, longest pull', abel='Professor Abel, all squares', alice='Alice, sum of the pulls',
         before='Before the turn', after='After the turn', long='length 5', sq='sum of the squares', join=' and ', stall=['Goes in', 'Comes out', 'Oliver reads', 'Oliver answers'],
-        slip='slip', part=['1 part in 1,000', '1 part in 10'], back='divided by 10 and 0.1', det='determinant', short='comes out', small='harmless', bad='dangerous', lost='filed off',
+        slip='slip', part=['1 part in 1000', '1 part in 10'], back='divided by 10 and 0.1', det='determinant', short='comes out', small='harmless', bad='dangerous', lost='filed off',
         road=[('Operator norm', 'how long at most?'), ('Frobenius norm', 'how large is the table?'), ('Nuclear norm', 'how much altogether?'), ('κ = σ₁/σₙ', 'how much can errors grow?'), ('Smallest σ', 'how far is the ruin?')],
         titles=['A disc becomes a stick of half-length 5 in one machine, and an ellipse with the arms 4 and 3 in the other',
                 'For 5 and 0 all three measures are 5. For 4 and 3 there is a right triangle with the longer side 4, the slanted side 5 and the way round 7',
@@ -20,9 +20,9 @@ TEXT = {
                 'Four ellipses with the arms 4 and 3, 4 and 2, 4 and 1, 4 and 0',
                 'Five boxes: operator norm, Frobenius norm, nuclear norm, condition number, smallest singular value']),
     'vi': dict(
-        comma='; ', farmer='Máy của bác nông dân', other='Máy của ông hàng xóm', inn='đi vào', out='đi ra', oliver='Oliver, cú kéo dài nhất', abel='Giáo sư Abel, mọi bình phương', alice='Alice, tổng các lực kéo',
+        comma='; ', farmer='Máy của bác nông dân', other='Máy của ông hàng xóm', inn='đi vào', out='đi ra', oliver='Oliver, lực kéo lớn nhất', abel='Giáo sư Abel, mọi bình phương', alice='Alice, tổng các lực kéo',
         before='Trước khi xoay', after='Sau khi xoay', long='dài 5', sq='tổng các bình phương', join=' và ', stall=['Đi vào', 'Đi ra', 'Oliver đọc', 'Oliver trả lời'],
-        slip='độ lệch', part=['1 phần 1.000', '1 phần 10'], back='chia cho 10 và 0,1', det='định thức', short='đi ra', small='vô hại', bad='đáng ngại', lost='mòn đi',
+        slip='độ lệch', part=['1 phần 1000', '1 phần 10'], back='chia cho 10 và 0,1', det='định thức', short='đi ra', small='vô hại', bad='đáng ngại', lost='mòn đi',
         road=[('Chuẩn toán tử', 'dài nhất bao nhiêu?'), ('Chuẩn Frobenius', 'bảng số lớn cỡ nào?'), ('Chuẩn hạt nhân', 'tổng cộng bao nhiêu?'), ('κ = σ₁/σₙ', 'sai số lớn lên mấy lần?'), ('σ nhỏ nhất', 'còn cách chỗ hỏng bao xa?')],
         titles=['Hình tròn thành cái que với nửa độ dài 5 ở một máy, thành elip có hai cánh 4 và 3 ở máy kia',
                 'Với 5 và 0, cả ba cách đo đều cho 5. Với 4 và 3, ta có tam giác vuông với cạnh góc vuông dài 4, cạnh huyền 5 và đường vòng 7',

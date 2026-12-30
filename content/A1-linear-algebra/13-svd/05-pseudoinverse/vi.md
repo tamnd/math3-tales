@@ -3,7 +3,7 @@ title: Một cái đĩa, ba người nhận
 form: 2
 ---
 
-Ba người cùng đến nhận một cục đất sét, ai cũng chứng minh được rằng nó là của mình.
+Ba người cùng đến nhận một cục đất sét, ai cũng chứng minh được đó là của mình.
 
 Đó là buổi sáng đầu tiên ở văn phòng mới của Oliver. Hội chợ vừa tan, cậu chuyển quầy trò chơi vào nhà kho gạch đỏ rồi treo lên một tấm bảng: TRẢ LẠI MỌI THỨ NHƯ CŨ. Trong góc kho có một cái máy ép cũ với bánh quay to tướng, ngày trước mua về để ép hoa khô. Cả kho chỉ có mỗi cỗ máy này là chưa từng bị ai phàn nàn. Đêm qua có ba khối đất sét bị đem ép. Sáng ra thành ba cái đĩa tròn giống hệt nhau, và Oliver xếp chúng lên kệ.
 
@@ -15,11 +15,11 @@ Mỗi điểm trong khối đất có ba con số. Hai số cho biết điểm �
 
 $$P=\begin{pmatrix}1&0&0\\0&1&0\end{pmatrix}$$
 
-và nó biến $(x;y;z)$ thành $(x;y)$. Hướng thẳng đứng là không gian nghiệm của máy này, giống như gian đã nuốt chiếc ô bữa nọ.
+và máy biến $(x;y;z)$ thành $(x;y)$. Hướng thẳng đứng là không gian nghiệm của máy này, giống như gian đã nuốt chiếc ô bữa nọ.
 
 ![Hình 1. Quả cầu, khối trụ và con quay lần lượt vào máy ép. Cả ba lần đều ra cùng một cái đĩa.](figs/01-vi.svg)
 
-Oliver hứa sẽ làm một cỗ máy cho đường quay về. Nhưng nó phải làm gì với cái đĩa? Nếu trả ra quả cầu thì bác thợ mộc giận dữ bỏ về. Nếu trả ra khối trụ thì cô bé khóc. Một cái đĩa đưa vào chỉ cho một câu trả lời, mà máy thì không biết ai trong ba người đang đứng trước mặt. Khéo tay đến mấy cũng vô ích, thay bánh răng tốt hơn cũng vô ích. Độ cao không nấp trong cái đĩa. Nó không còn ở đó nữa.
+Oliver hứa sẽ làm một cỗ máy cho đường quay về. Nhưng máy ấy phải làm gì với cái đĩa? Nếu trả ra quả cầu thì bác thợ mộc giận dữ bỏ về. Nếu trả ra khối trụ thì cô bé khóc. Một cái đĩa đưa vào chỉ cho một câu trả lời, mà máy thì không biết ai trong ba người đang đứng trước mặt. Khéo tay đến mấy cũng vô ích, thay bánh răng tốt hơn cũng vô ích. Độ cao không nấp ở đâu trong cái đĩa. Độ cao đã mất rồi.
 
 ::: {.verse}
 **Lời cái đĩa**
@@ -29,14 +29,14 @@ Oliver hứa sẽ làm một cỗ máy cho đường quay về. Nhưng nó phả
 | Hỏi tôi cao thấp ra sao,
 | Tôi đâu biết được, máy nào biết cho!
 | Xin đừng đoán nhỏ đoán to,
-| Số không ghi xuống, khỏi lo nói lầm.
+| Cái gì đã mất, khỏi lo bịa vào.
 :::
 
 ## Không biết thì ghi số 0
 
 Oliver định trả cho mỗi người một vật cao vừa vừa. Giáo sư hỏi cái chiều cao vừa vừa ấy cậu lấy ở đâu ra. Oliver đành nhận là chẳng lấy ở đâu cả.
 
-Cỗ máy thật thà chỉ quay về đến chỗ nó còn nhìn thấy. Hãy nhớ lại ba cỗ máy trên bánh xe. Phép xoay thì lúc nào cũng xoay ngược lại được. Ở máy giữa, hướng nào bị kéo $5$ lần thì đem chia cho $5$, hướng nào bị kéo $2$ lần thì đem chia cho $2$. Riêng hướng bị nhân với $0$ thì không chia cho $0$ được, vì số nào nhân với $0$ cũng thành $0$, chọn số nào cũng có lý như nhau. Ở hướng ấy, máy thật thà gửi về số $0$. Đây không phải kết quả của một phép chia. Đây là một lựa chọn, có nghĩa là: từ hướng này tôi không mang về được gì.
+Cỗ máy thật thà chỉ quay về đến chỗ còn nhìn thấy. Hãy nhớ lại ba cỗ máy trên bánh xe. Phép xoay thì lúc nào cũng xoay ngược lại được. Ở máy giữa, hướng nào bị kéo $5$ lần thì đem chia cho $5$, hướng nào bị kéo $2$ lần thì đem chia cho $2$. Riêng hướng bị nhân với $0$ thì không chia cho $0$ được, vì số nào nhân với $0$ cũng thành $0$, chọn số nào cũng có lý như nhau. Ở hướng ấy, máy thật thà gửi về số $0$. Đây không phải kết quả của một phép chia. Đây là một lựa chọn, có nghĩa là: từ hướng này tôi không mang về được gì.
 
 | Máy giữa kéo | Trên đường về nhân với | Vì sao |
 |---|---|---|
@@ -48,9 +48,9 @@ Máy giữa mới này được ký hiệu là $\Sigma^+$, có một dấu cộn
 
 $$A^+=V\,\Sigma^+\,U^{\mathsf T}$$
 
-Chữ "giả" ở đây không có nghĩa là lừa dối. Nó nhắc rằng đây chưa hẳn là ma trận nghịch đảo, chỉ là thứ thay thế tốt nhất. Còn nếu bảng số vuông và không giá trị kỳ dị nào bằng $0$ thì chẳng có gì bị mất, và $A^+$ chính là nghịch đảo thông thường.
+Chữ "giả" ở đây không có nghĩa là lừa dối. Chữ ấy nhắc rằng đây chưa hẳn là ma trận nghịch đảo, chỉ là thứ thay thế tốt nhất. Còn nếu bảng số vuông và không giá trị kỳ dị nào bằng $0$ thì chẳng có gì bị mất, và $A^+$ chính là nghịch đảo thông thường.
 
-![Hình 2. Một máy giữa nhận ba số, trả hai số, và đường quay về thật thà của nó.](figs/02-vi.svg)
+![Hình 2. Một máy giữa nhận ba số, trả hai số, và máy làm đường quay về thật thà.](figs/02-vi.svg)
 
 Bây giờ Oliver trả được món nợ ở hội chợ. Cỗ máy có tấm biển 3 0 / 4 0 đã cho ra $(3;4)$. Dọc theo cánh đi ra, mũi tên ấy dài $5$, chia cho $5$ còn $1$, đặt dọc theo cánh đi vào thì được $(1;0)$. Người khách sau rèm đã cho vào $(1;3)$. Vậy câu trả lời không phải mũi tên của khách. Nhưng đó là phần đã đi lọt qua máy, và trong những gì có thể biết được thì cậu không nói sai điều gì. Oliver đền nửa chiếc bánh gừng.
 
@@ -60,7 +60,7 @@ Bây giờ Oliver trả được món nợ ở hội chợ. Cỗ máy có tấm 
 
 Nhìn lại hình vừa rồi. Trong mọi mũi tên có thể đã được cho vào, máy gọi tên mũi tên ngắn nhất. Đây không phải chuyện tình cờ, và lấy táo ra xem thì rõ nhất.
 
-Có sáu quả táo trong hai cái giỏ. Mỗi giỏ có mấy quả? Cỗ máy chỉ biết cộng có tấm biển 1 1, và nó đã trả lời là $6$. Trên đường về có cả một đường thẳng những khả năng. Nếu cho phép ghi nợ thì $(10;-4)$ cũng là một.
+Có sáu quả táo trong hai cái giỏ. Mỗi giỏ có mấy quả? Cỗ máy chỉ biết cộng có tấm biển 1 1, và máy đã trả lời là $6$. Trên đường về có cả một đường thẳng những khả năng. Nếu cho phép ghi nợ thì $(10;-4)$ cũng là một.
 
 | Giỏ thứ nhất | Giỏ thứ hai | Tổng | Độ dài mũi tên |
 |---|---|---|---|
@@ -73,7 +73,7 @@ Giả nghịch đảo trả lời $(3;3)$. Mọi đáp số khác đều là $(3
 
 ![Hình 4. Mọi cặp số có tổng bằng 6 nằm trên một đường thẳng. Mũi tên đến (3; 3) vuông góc với đường ấy.](figs/04-vi.svg)
 
-Như thế không có nghĩa là mỗi giỏ đúng ba quả. Có khi cả sáu quả nằm trong giỏ thứ nhất. Đáp số ngắn nhất chỉ là đáp số khiêm tốn, và nó có ích ở những chỗ ta được quyền chọn. Ví dụ một cánh tay máy nhiều khớp có thể với tới cái cốc theo nhiều cách, và ta muốn các khớp cử động ít nhất. Còn nếu bạn biết thêm điều gì về hai cái giỏ thì hãy nói ra trước khi tính.
+Như thế không có nghĩa là mỗi giỏ đúng ba quả. Có khi cả sáu quả nằm trong giỏ thứ nhất. Đáp số ngắn nhất chỉ là đáp số khiêm tốn, có ích ở những chỗ ta được quyền chọn. Ví dụ một cánh tay máy nhiều khớp có thể với tới cái cốc theo nhiều cách, và ta muốn các khớp cử động ít nhất. Còn nếu bạn biết thêm điều gì về hai cái giỏ thì hãy nói ra trước khi tính.
 
 ## Hai cái cân cãi nhau
 
@@ -87,13 +87,13 @@ Tấm biển là 1 2 / 2 4, và những gì có thể đi ra từ đó đều n�
 | chỉ cái cân thứ hai | (0,5; 1) | (3; 1) | 2,5 |
 | mỗi cái một ít | (1; 2) | (3; 1) | 2,24 |
 
-![Hình 5. Số đo của hai cái cân nằm ngoài đường thẳng của những kết quả có thể có. Đường ngắn nhất đến đường thẳng ấy thì vuông góc với nó.](figs/05-vi.svg)
+![Hình 5. Số đo của hai cái cân nằm ngoài đường thẳng của những kết quả có thể có. Muốn đến đường thẳng ấy thật ngắn thì phải đi vuông góc.](figs/05-vi.svg)
 
-Nhưng $x+2y=1$ lại có cả một đường thẳng nghiệm, và trong số đó giả nghịch đảo lấy nghiệm ngắn nhất, $x=0{,}2$ và $y=0{,}4$. Hai việc này nó làm luôn một lượt. Phép xoay $U^{\mathsf T}$ tách số đo thành hai phần, một phần dọc theo $(1;2)$ và một phần vuông góc với hướng ấy. Phần vuông góc gặp số $0$ rồi biến mất, và đó chính là bước đi đến điểm gần nhất. Với bảng số này, $A^+$ chỉ là $A$ chia cho $25$, nên có thể tính tay để thử lại: $(1\cdot3+2\cdot1)/25=0{,}2$ và $(2\cdot3+4\cdot1)/25=0{,}4$.
+Nhưng $x+2y=1$ lại có cả một đường thẳng nghiệm, và trong số đó giả nghịch đảo lấy nghiệm ngắn nhất, $x=0{,}2$ và $y=0{,}4$. Hai việc này, giả nghịch đảo làm luôn một lượt. Phép xoay $U^{\mathsf T}$ tách số đo thành hai phần, một phần dọc theo $(1;2)$ và một phần vuông góc với hướng ấy. Phần vuông góc gặp số $0$ rồi biến mất, và đó chính là bước đi đến điểm gần nhất. Với bảng số này, $A^+$ chỉ là $A$ chia cho $25$, nên có thể tính tay để thử lại: $(1\cdot3+2\cdot1)/25=0{,}2$ và $(2\cdot3+4\cdot1)/25=0{,}4$.
 
 ![Hình 6. Phía những quả lê có cả một đường thẳng các cặp cân nặng cùng cho (1; 2). Điểm gần gốc tọa độ nhất là (0,2; 0,4).](figs/06-vi.svg)
 
-Quy tắc có hai bước: trước hết là gần nhất, sau đó là ngắn nhất. Nó công bằng khi hai cái cân tốt như nhau. Nếu bạn biết một cái từng bị đem ra chặn cửa thì đừng tin nó một nửa.
+Quy tắc có hai bước: trước hết là gần nhất, sau đó là ngắn nhất. Như thế là công bằng khi hai cái cân tốt như nhau. Nếu bạn biết một cái từng bị đem ra chặn cửa thì đừng chia đều lòng tin như vậy.
 
 ::: {.verse}
 **Hai cái cân**
@@ -103,31 +103,31 @@ Quy tắc có hai bước: trước hết là gần nhất, sau đó là ngắn 
 | Đáp số đúng không có,
 | Chỗ gần nhất thì vừa.
 |
-| Chỗ ấy đông lời giải,
+| Nghiệm ở đấy nhiều lắm,
 | Xếp thành một hàng dài.
-| Hãy chọn lời ngắn nhất,
+| Hãy chọn nghiệm ngắn nhất,
 | Không thêm gì cho ai.
 :::
 
 ## Đi rồi về
 
-Thầy giáo hỏi: nếu đem cái đĩa vừa nhận về ép thêm lần nữa thì sao? Thì ra một cái đĩa, đường về lại cho một cái đĩa, cứ thế đến bữa tối. Độ cao đã mất rồi thì chẳng còn gì để mất thêm. Đi rồi về không giống như chưa từng đi, nhưng nó chỉ làm thay đổi một lần. Ở chương 10, cỗ máy kiểu này gọi là phép chiếu. $A^+A$ chiếu vuông góc mọi mũi tên xuống không gian hàng, còn $AA^+$ chiếu vuông góc mọi số đo xuống không gian cột.
+Thầy giáo hỏi: nếu đem cái đĩa vừa nhận về ép thêm lần nữa thì sao? Thì ra một cái đĩa, đường về lại cho một cái đĩa, cứ thế đến bữa tối. Độ cao đã mất rồi thì chẳng còn gì để mất thêm. Đi rồi về không giống như chưa từng đi, nhưng chỉ lần đầu mới có thay đổi. Ở chương 10, cỗ máy kiểu này gọi là phép chiếu. $A^+A$ chiếu vuông góc mọi mũi tên xuống không gian hàng, còn $AA^+$ chiếu vuông góc mọi số đo xuống không gian cột.
 
 ![Hình 7. Đi rồi về một lần, quả cầu thành cái đĩa. Đi rồi về lần nữa thì không có gì khác.](figs/07-vi.svg)
 
-Có ai làm được một cỗ máy thật thà khác không? Không, nếu nó tuân theo bốn luật. Đi, về rồi lại đi thì phải giống như đi một lần. Về, đi rồi lại về thì phải giống như về một lần. Và cả hai chuyến khứ hồi đều phải chiếu vuông góc, không được chiếu xiên.
+Có ai làm được một cỗ máy thật thà khác không? Không, nếu máy ấy phải theo đủ bốn luật. Đi, về rồi lại đi thì phải giống như đi một lần. Về, đi rồi lại về thì phải giống như về một lần. Và cả hai chuyến khứ hồi đều phải chiếu vuông góc, không được chiếu xiên.
 
-Cứ thử với hai cái cân. Số đo $(3;1)$ đi về rồi lại đi thì phải rơi đúng vào hình chiếu vuông góc của nó là $(1;2)$. Theo luật thứ hai, đường về từ $(3;1)$ khi ấy cũng giống như đường về từ $(1;2)$. Vậy chỉ cần biết câu trả lời cho $(1;2)$. Cặp cân nặng $(1;0)$ cho ra $(1;2)$, cặp $(0{,}2;0{,}4)$ cũng thế, và còn nhiều cặp khác nữa. Chuyến khứ hồi kia phải chiếu vuông góc tất cả các cặp ấy xuống không gian hàng, ở đây là đường thẳng qua $(1;2)$ phía những quả lê, và chúng gặp nhau tại $(0{,}2;0{,}4)$. Chưa ai đóng máy mà câu trả lời đã được định sẵn. Với các tấm biển khác, lý do cũng như vậy.
+Cứ thử với hai cái cân. Số đo $(3;1)$ đi về rồi lại đi thì phải rơi đúng vào hình chiếu vuông góc là $(1;2)$. Theo luật thứ hai, đường về từ $(3;1)$ khi ấy cũng giống như đường về từ $(1;2)$. Vậy chỉ cần biết câu trả lời cho $(1;2)$. Cặp cân nặng $(1;0)$ cho ra $(1;2)$, cặp $(0{,}2;0{,}4)$ cũng thế, và còn nhiều cặp khác nữa. Chuyến khứ hồi kia phải chiếu vuông góc tất cả các cặp ấy xuống không gian hàng, ở đây là đường thẳng qua $(1;2)$ phía những quả lê, và chúng gặp nhau tại $(0{,}2;0{,}4)$. Chưa ai đóng máy mà câu trả lời đã được định sẵn. Với các tấm biển khác, lý do cũng như vậy.
 
 ## Một hạt bụi
 
 Buổi chiều, máy ép bị kẹt. Một hạt bụi chui vào dưới tấm ép, và từ lúc đó độ cao không còn bị nhân với $0$ mà bị nhân với $0{,}000001$. Oliver mừng lắm. Nói cho chặt chẽ thì không có gì bị mất nữa, chia được rồi.
 
-Cậu đo xem cái đĩa tiếp theo dày bao nhiêu, và cái thước lệch mất $0{,}01$. Trên đường về, độ lệch ấy bị chia cho $0{,}000001$. Quả cầu trả cho thầy giáo đáng lẽ rộng hai, cao hai, thì lại rộng hai, cao mười nghìn. Nó là một ngọn núi, và cả ngọn núi chỉ do ngón tay cái đặt lệch mà thành.
+Cậu đo xem cái đĩa tiếp theo dày bao nhiêu, và cái thước lệch mất $0{,}01$. Trên đường về, độ lệch ấy bị chia cho $0{,}000001$. Quả cầu trả cho thầy giáo đáng lẽ rộng hai, cao hai, thì lại rộng hai, cao mười nghìn. Quả cầu thành ngọn núi, mà chỉ vì một ngón tay cái đặt lệch.
 
-![Hình 8. Hệ số nhân trên đường về, ứng với từng lực kéo. Càng gần 0 nó càng vọt lên không giới hạn, còn ở đúng số 0 thì nó bằng 0.](figs/08-vi.svg)
+![Hình 8. Hệ số nhân trên đường về, ứng với từng lực kéo. Lực kéo càng gần 0 thì hệ số càng vọt lên không giới hạn, còn ở đúng số 0 thì hệ số bằng 0.](figs/08-vi.svg)
 
-Lực kéo bằng $0$ thì vô hại, vì ta biết là nó bằng $0$. Lực kéo gần bằng $0$ mới hứa điều nó không giữ được. Vì vậy, trước khi tính, người ta đặt một cái **ngưỡng**, lực nào ở dưới ngưỡng thì coi như bằng $0$. Thước chỉ đúng đến một phần nghìn thì đừng tin một lực kéo yếu hơn lực mạnh nhất cả nghìn lần. Làm thế ta mất một chút sự thật, tức là phần ít ỏi đã lọt qua được. Bù lại, ngọn núi biến mất.
+Lực kéo bằng $0$ thì vô hại, vì ta biết chắc điều đó. Lực kéo gần bằng $0$ mới là thứ hứa mà không giữ lời. Vì vậy, trước khi tính, người ta đặt một cái **ngưỡng**, lực nào ở dưới ngưỡng thì coi như bằng $0$. Thước chỉ đúng đến một phần nghìn thì đừng tin một lực kéo yếu hơn lực mạnh nhất cả nghìn lần. Làm thế ta mất một chút sự thật, tức là phần ít ỏi đã lọt qua được. Bù lại, ngọn núi biến mất.
 
 ## Con đường đã đi
 
@@ -135,15 +135,15 @@ Lực kéo bằng $0$ thì vô hại, vì ta biết là nó bằng $0$. Lực k�
 
 Ba người chủ ra về, mỗi người cầm một cái đĩa và một mẩu giấy ghi "chưa rõ chiều cao". Oliver hạ tấm bảng cũ xuống, viết tấm mới: TRẢ LẠI NHỮNG GÌ CÒN BIẾT. Từ đó ít ai than phiền. Chỉ có cô bé là vui. Cô xuyên một cái que qua giữa đĩa, thế là lại có con quay.
 
-Mèo Euclid nằm cuộn trên máy ép, và phải công nhận là bây giờ cái máy vừa ấm vừa có ích. Alice vẫn nghĩ về cái ngưỡng. Họ đã vứt đi một lực kéo vì nó quá nhỏ, và nhờ vậy mới thoát nạn. Nhưng số $1$ đứng cạnh số $20$ thì đâu phải hạt bụi, thế mà vẫn có lúc người ta muốn bỏ. Nếu được phép bỏ những thứ nhỏ thì bỏ đến đâu là vừa?
+Mèo Euclid nằm cuộn trên máy ép, và phải công nhận là bây giờ cái máy vừa ấm vừa có ích. Cô bé Alice vẫn nghĩ về cái ngưỡng. Họ đã vứt đi một lực kéo vì thấy quá nhỏ, và nhờ vậy mới thoát nạn. Nhưng số $1$ đứng cạnh số $20$ thì đâu phải hạt bụi, thế mà vẫn có lúc người ta muốn bỏ. Nếu được phép bỏ những thứ nhỏ thì bỏ đến đâu là vừa?
 
 ## Bí mật toán học
 
-> Cho $A=U\Sigma V^{\mathsf T}$ có $m$ hàng, $n$ cột và hạng $r$. Bảng $\Sigma^+$ có $n$ hàng, $m$ cột. Trên đường chéo của nó là $1/\sigma_1,\dots,1/\sigma_r$, mọi chỗ khác là $0$.
+> Cho $A=U\Sigma V^{\mathsf T}$ có $m$ hàng, $n$ cột và hạng $r$. Bảng $\Sigma^+$ có $n$ hàng, $m$ cột. Trên đường chéo chính là $1/\sigma_1,\dots,1/\sigma_r$, mọi chỗ khác là $0$.
 >
 > **Giả nghịch đảo:** $A^+=V\Sigma^+U^{\mathsf T}=\dfrac{1}{\sigma_1}\mathbf v_1\mathbf u_1^{\mathsf T}+\dots+\dfrac{1}{\sigma_r}\mathbf v_r\mathbf u_r^{\mathsf T}$.
 >
-> **Nó tìm ra gì:** $\mathbf x^+=A^+\mathbf b$ làm cho $\lVert A\mathbf x-\mathbf b\rVert$ nhỏ nhất. Trong mọi $\mathbf x$ làm được điều đó, nó là vector duy nhất có độ dài $\lVert\mathbf x\rVert$ nhỏ nhất.
+> **Tìm ra được gì:** $\mathbf x^+=A^+\mathbf b$ làm cho $\lVert A\mathbf x-\mathbf b\rVert$ nhỏ nhất. Trong mọi $\mathbf x$ làm được điều đó, đó là vector duy nhất có độ dài $\lVert\mathbf x\rVert$ nhỏ nhất.
 >
 > **Bốn luật:** $AA^+A=A$, $\;A^+AA^+=A^+$, $\;(AA^+)^{\mathsf T}=AA^+$, $\;(A^+A)^{\mathsf T}=A^+A$. Chỉ có một ma trận tuân theo cả bốn.
 >
@@ -164,12 +164,12 @@ Mèo Euclid nằm cuộn trên máy ép, và phải công nhận là bây giờ 
 
 ## Thử nghĩ xem
 
-1. Một cỗ máy có tấm biển 2 0 / 0 0. Có người đưa bạn $(6;4)$ và bảo nó từ máy ấy đi ra. Giả nghịch đảo trả lời thế nào, và phần nào của $(6;4)$ không thể do máy làm ra?
-2. Một quả lê nhỏ và hai quả lê to nặng tất cả là $10$. Tấm biển là 1 2, giả nghịch đảo của nó là một cột gồm $1/5$ và $2/5$. Nó cho biết cân nặng nào? Hãy tìm một cặp khác cũng đúng rồi so độ dài.
+1. Một cỗ máy có tấm biển 2 0 / 0 0. Có người đưa bạn $(6;4)$ và bảo mũi tên này từ máy ấy đi ra. Giả nghịch đảo trả lời thế nào, và phần nào của $(6;4)$ không thể do máy làm ra?
+2. Một quả lê nhỏ và hai quả lê to nặng tất cả là $10$. Tấm biển là 1 2, giả nghịch đảo là một cột gồm $1/5$ và $2/5$. Tính ra được cân nặng nào? Hãy tìm một cặp khác cũng đúng rồi so độ dài.
 3. Một máy giữa kéo $8$ lần, $2$ lần và $0{,}0005$ lần. Thước của bạn chỉ đúng đến một phần nghìn. Trên đường về phải nhân với những số nào?
 
 ::: {.answers}
-**Lời giải.** 1. Nó trả lời $(3;0)$, và $(3;0)$ cho ra $(6;0)$. Phần $(0;4)$ không thể đi ra từ máy, vì hướng ấy không bao giờ có gì đến. 2. $x=2$ và $y=4$, vì $2+2\cdot4=10$. Cặp $(10;0)$ cũng đúng, nhưng nó dài $10$, còn $(2;4)$ chỉ dài $\sqrt{20}\approx4{,}47$. 3. Một phần nghìn của $8$ là $0{,}008$, mà $0{,}0005$ còn nhỏ hơn. Vậy các số là $1/8$, $1/2$ và $0$.
+**Lời giải.** 1. Câu trả lời là $(3;0)$, và $(3;0)$ cho ra $(6;0)$. Phần $(0;4)$ không thể đi ra từ máy, vì hướng ấy không bao giờ có gì đến. 2. $x=2$ và $y=4$, vì $2+2\cdot4=10$. Cặp $(10;0)$ cũng đúng, nhưng dài $10$, còn $(2;4)$ chỉ dài $\sqrt{20}\approx4{,}47$. 3. Một phần nghìn của $8$ là $0{,}008$, mà $0{,}0005$ còn nhỏ hơn. Vậy các số là $1/8$, $1/2$ và $0$.
 :::
 
 ## Ghi chú lịch sử

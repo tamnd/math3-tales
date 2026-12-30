@@ -67,16 +67,16 @@ He had made no mistake in the sums. The arrow lay along the strong arm, and the 
 
 This is the **condition number**, the largest singular value divided by the smallest. It is written $\kappa$, the Greek letter kappa. On the way back a relative error, which is an error compared with the length of the thing itself, can grow at most $\kappa$ times. It need not. If the arrow lies along the weak arm and the slip along the strong one, the error even gets smaller. But who can order his slips?
 
-| Middle machine | κ | A slip of 1 in 1,000 becomes at most | What you may think of the answer |
+| Middle machine | κ | A slip of 1 in 1000 becomes at most | What you may think of the answer |
 |---|---|---|---|
-| 1 and 1 | 1 | 1 in 1,000 | as good as the ruler |
-| 4 and 2 | 2 | 2 in 1,000 | nearly as good |
+| 1 and 1 | 1 | 1 in 1000 | as good as the ruler |
+| 4 and 2 | 2 | 2 in 1000 | nearly as good |
 | 10 and 0.1 | 100 | 1 in 10 | only the first figure is worth reading |
-| 10 and 0.0001 | 100,000 | 100 times the arrow itself | nothing |
+| 10 and 0.0001 | $100\,000$ | 100 times the arrow itself | nothing |
 
 ![Figure 5. The ellipses of four machines, drawn so that all long arms are equal. The thinner the ellipse, the larger κ.](figs/05-en.svg)
 
-Whoever calculates a way back should look at $\kappa$ first. If it is $100$, you lose about two figures of your measurement, and if it is $100{,}000$, about five. A better pencil does not help against this, but a finer ruler does.
+Whoever calculates a way back should look at $\kappa$ first. If it is $100$, you lose about two figures of your measurement, and if it is $100\,000$, about five. A better pencil does not help against this, but a finer ruler does.
 
 ::: {.verse}
 **What Eleanor Heard**
@@ -112,7 +112,7 @@ Cleverer damage does not get there sooner. The machine pulls every arrow of leng
 
 ![Figure 8. Five numbers that one can ask of a machine, and the question that belongs to each.](figs/08-en.svg)
 
-Eleanor left out the chess problem and printed the whole table of the judges, with the questions in front. The prize was a ham, and the two farmers cut it down the middle. As they ate, the farmer pushed his machine across to Oliver's stall. For this one the ratio is $5$ divided by $0$, and that is no number at all. Mathematicians write $\kappa=\infty$ and shake their heads.
+Eleanor left out the chess problem and printed the whole table of the judges, with the questions in front. The prize was a ham, and the two farmers cut it down the middle. As they ate, the farmer pushed his machine across to Oliver's stall. For this one the ratio is $5$ divided by $0$, and that is no number at all. Mathematicians write $\kappa=\infty$.
 
 But the curtain was drawn, somebody had put in an arrow, and out came $(3,4)$. It might have been $(1,0)$, or $(1,3)$, or an umbrella. Oliver looked at his last gingerbread heart. What should an honest guesser say, if the smallest singular value is $0$?
 
@@ -122,13 +122,15 @@ But the curtain was drawn, somebody had put in an arrow, and out came $(3,4)$. I
 >
 > **Operator norm:** $\lVert A\rVert=\sigma_1$, and $\lVert A\mathbf x\rVert\le\lVert A\rVert\,\lVert\mathbf x\rVert$ for each $\mathbf x$.
 >
-> **Frobenius norm:** $\lVert A\rVert_F=\sqrt{\text{sum of the squares of all entries}}=\sqrt{\sigma_1^2+\dots+\sigma_p^2}$.
+> **Frobenius norm:** $\lVert A\rVert_F$ is the root of the sum of the squares of all entries, and it is equal to $\sqrt{\sigma_1^2+\dots+\sigma_p^2}$.
 >
 > **Nuclear norm:** $\lVert A\rVert_*=\sigma_1+\dots+\sigma_p$.
 >
 > No turn changes these numbers, and $\lVert A\rVert\le\lVert A\rVert_F\le\lVert A\rVert_*$.
 >
-> **Condition number:** if $A$ is square and $\sigma_n>0$, then $\kappa(A)=\dfrac{\sigma_1}{\sigma_n}\ge1$. If $A\mathbf x=\mathbf b$ and $A\hat{\mathbf x}=\hat{\mathbf b}$, with $\mathbf b\ne\mathbf 0$, then $\dfrac{\lVert\hat{\mathbf x}-\mathbf x\rVert}{\lVert\mathbf x\rVert}\le\kappa(A)\,\dfrac{\lVert\hat{\mathbf b}-\mathbf b\rVert}{\lVert\mathbf b\rVert}$.
+> **Condition number:** if $A$ is square and $\sigma_n>0$, then $\kappa(A)=\dfrac{\sigma_1}{\sigma_n}\ge1$. If $A\mathbf x=\mathbf b$ and $A\hat{\mathbf x}=\hat{\mathbf b}$, with $\mathbf b\ne\mathbf 0$, then
+>
+> $$\dfrac{\lVert\hat{\mathbf x}-\mathbf x\rVert}{\lVert\mathbf x\rVert}\le\kappa(A)\,\dfrac{\lVert\hat{\mathbf b}-\mathbf b\rVert}{\lVert\mathbf b\rVert}$$
 >
 > **Distance to ruin:** if $A$ is square, the nearest matrix that flattens is $\sigma_n$ away, measured in the operator norm.
 

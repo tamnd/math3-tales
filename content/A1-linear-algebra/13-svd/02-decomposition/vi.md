@@ -5,9 +5,9 @@ form: 2
 
 Cỗ máy thứ mười ba không nhét vừa nhà kho.
 
-Người ta đành để nó ngoài bãi cỏ ướt, tấm biển đồng úp vào tường. Sau lưng nó, ngay giữa lối đi, là cỗ máy thứ mười bốn. Cỗ thứ mười lăm đang nằm trên xe bò, còn cách nhà giáo sư Abel một con dốc. Cả làng nghe tiếng mấy cỗ máy nên ai cũng muốn đặt một cái. Bác thợ bánh cần máy kéo bánh mì cho dài ra. Ông thợ may cần máy làm mọi thứ ngả sang trái. Mỗi người mang đến bốn con số của riêng mình, và cứ có bốn con số mới, giáo sư lại mua sắt về đóng một cỗ máy mới.
+Người ta đành để máy ngoài bãi cỏ ướt, tấm biển đồng úp vào tường. Phía sau, ngay giữa lối đi, là cỗ máy thứ mười bốn. Cỗ thứ mười lăm đang nằm trên xe bò, còn cách nhà giáo sư Abel một con dốc. Cả làng nghe tiếng mấy cỗ máy nên ai cũng muốn đặt một cái. Bác thợ bánh cần máy kéo bánh mì cho dài ra. Ông thợ may cần máy làm mọi thứ ngả sang trái. Mỗi người mang đến bốn con số của riêng mình, và cứ có bốn con số mới, giáo sư lại mua sắt về đóng một cỗ máy mới.
 
-Alice phải trèo qua cỗ thứ mười bốn mới vào được cửa. Trên bàn vẫn còn túi giấy đựng bánh hôm trước, ghi bốn thứ: chữ thập đi vào, chữ thập đi ra, và hai độ dài. Cô nhìn nhà kho, nhìn khu vườn, rồi nhìn chiếc xe bò đang leo dốc. Nếu biết bốn thứ ấy là biết hết về một cỗ máy thì cần gì đến một nghìn cỗ máy. Chỉ cần một thứ có thể chỉnh theo chữ thập nào cũng được, độ dài nào cũng được.
+Cô bé Alice phải trèo qua cỗ thứ mười bốn mới vào được cửa. Trên bàn vẫn còn túi giấy đựng bánh hôm trước, ghi bốn thứ: chữ thập đi vào, chữ thập đi ra, và hai độ dài. Cô nhìn nhà kho, nhìn khu vườn, rồi nhìn chiếc xe bò đang leo dốc. Nếu biết bốn thứ ấy là biết hết về một cỗ máy thì cần gì đến một nghìn cỗ máy. Chỉ cần một thứ có thể chỉnh theo chữ thập nào cũng được, độ dài nào cũng được.
 
 ## Hai máy xoay, một máy kéo
 
@@ -72,13 +72,13 @@ Viết ra giấy thì ba cỗ máy lại đứng theo thứ tự ngược:
 
 $$A=U\,\Sigma\,V^{\mathsf T}$$
 
-Mũi tên $\mathbf x$ viết ở tận cùng bên phải, như trong $A\mathbf x$, nên máy đứng sát nó làm trước. Công thức này phải đọc từ phải sang trái. Đổi thứ tự thì thành cỗ máy khác, giống như đi giày rồi mới xỏ tất.
+Mũi tên $\mathbf x$ viết ở tận cùng bên phải, như trong $A\mathbf x$, nên máy đứng sát mũi tên làm trước. Công thức này phải đọc từ phải sang trái. Đổi thứ tự thì thành cỗ máy khác, giống như đi giày rồi mới xỏ tất.
 
 ![Hình 5. Bốn con số của cỗ máy cũ được tháo ra thành ba ma trận. Mũi tên đi vào từ đầu bên phải.](figs/05-vi.svg)
 
-Những con số trong Hình 5 cũng không có gì lạ. Các cột của $U$ là hai cánh đi ra $\mathbf u_1$ và $\mathbf u_2$, đã co lại cho dài $1$. Các hàng của $V^{\mathsf T}$ là hai cánh đi vào $\mathbf v_1$ và $\mathbf v_2$. Ma trận có các cột là $\mathbf v_1$ và $\mathbf v_2$ thì gọi là $V$. Nó xoay mũi tên nằm ngang và mũi tên đứng thẳng thành chữ thập nghiêng. Ta lại cần chiều ngược lại, từ nghiêng về ngay ngắn. Chương 10 đã cho biết: với một phép xoay, muốn quay ngược lại chỉ cần đổi hàng thành cột. Chữ $\mathsf T$ nhỏ ở trên nói đúng điều đó.
+Những con số trong Hình 5 cũng không có gì lạ. Các cột của $U$ là hai cánh đi ra $\mathbf u_1$ và $\mathbf u_2$, đã co lại cho dài $1$. Các hàng của $V^{\mathsf T}$ là hai cánh đi vào $\mathbf v_1$ và $\mathbf v_2$. Ma trận có các cột là $\mathbf v_1$ và $\mathbf v_2$ thì gọi là $V$. Ma trận này xoay mũi tên nằm ngang và mũi tên đứng thẳng thành chữ thập nghiêng. Ta lại cần chiều ngược lại, từ nghiêng về ngay ngắn. Chương 10 đã cho biết: với một phép xoay, muốn quay ngược lại chỉ cần đổi hàng thành cột. Chữ $\mathsf T$ nhỏ ở trên nói đúng điều đó.
 
-Muốn chỉnh máy theo một tấm biển bất kỳ thì làm ba bước. Bảng đối xứng $A^{\mathsf T}A$ của truyện trước cho hai cánh $\mathbf v_1$, $\mathbf v_2$ và bình phương hai độ dài. Lấy căn thì được hai độ dài. Sau đó cho hai cánh đi qua máy rồi chia cho độ dài: $\mathbf u_1=A\mathbf v_1/\sigma_1$, với $\mathbf u_2$ cũng làm như vậy. Bước cuối này chỉ làm được khi độ dài khác $0$. Nếu $\sigma_2=0$, cánh thứ hai mất hẳn, và ta lấy làm $\mathbf u_2$ một mũi tên dài $1$ bất kỳ vuông góc với $\mathbf u_1$. Đằng nào nó cũng bị nhân với $0$.
+Muốn chỉnh máy theo một tấm biển bất kỳ thì làm ba bước. Bảng đối xứng $A^{\mathsf T}A$ của truyện trước cho hai cánh $\mathbf v_1$, $\mathbf v_2$ và bình phương hai độ dài. Lấy căn thì được hai độ dài. Sau đó cho hai cánh đi qua máy rồi chia cho độ dài: $\mathbf u_1=A\mathbf v_1/\sigma_1$, với $\mathbf u_2$ cũng làm như vậy. Bước cuối này chỉ làm được khi độ dài khác $0$. Nếu $\sigma_2=0$, cánh thứ hai mất hẳn, và ta lấy làm $\mathbf u_2$ một mũi tên dài $1$ bất kỳ vuông góc với $\mathbf u_1$. Đằng nào thì mũi tên ấy cũng bị nhân với $0$.
 
 ## Khách từ khắp nơi
 
@@ -93,13 +93,13 @@ Giờ thì khách cứ việc đến. Ông thợ may nhận được cỗ máy l
 
 Máy 0 −1 / 1 0 chỉ làm một việc là xoay một góc vuông. Oliver tìm ra cách khác: xoay $20$ độ sang phải rồi xoay $110$ độ sang trái. Cũng đúng. Khi hai độ dài bằng nhau, chữ thập nào cũng vẫn là chữ thập, nên muốn chọn chữ thập nào thì chọn. Ngay cả khi hai độ dài khác nhau, ta vẫn có thể cho cả $\mathbf v_1$ lẫn $\mathbf u_1$ quay đầu lại, và thứ chui ra khỏi máy cuối không hề thay đổi. Chỉ có hai độ dài là không chọn được. Ai tính cũng ra đúng hai số ấy.
 
-Một ông khách ở bưu điện cần máy 0 1 / 1 0 để lật sấp mọi lá thư. Xoay kiểu gì cũng không lật được. Thế là máy xoay có thêm một cái cần gạt bên hông để lật mặt đồ vật, giống như soi gương. Các nhà toán học xếp phép lật này chung với phép xoay, vì nó cũng không kéo gì cả. Khi định thức âm thì phải gạt cần một lần.
+Một ông khách ở bưu điện cần máy 0 1 / 1 0 để lật sấp mọi lá thư. Xoay kiểu gì cũng không lật được. Thế là máy xoay có thêm một cái cần gạt bên hông để lật mặt đồ vật, giống như soi gương. Các nhà toán học xếp phép lật này chung với phép xoay, vì lật thì cũng chẳng kéo gì cả. Muốn biết có phải gạt cần không thì xem định thức ở chương 7, con số cho biết diện tích lớn lên mấy lần và mang dấu trừ khi hình bị lật mặt. Định thức âm thì gạt cần một lần.
 
 Rồi đến lượt một cô làm nghề nặn tượng. Máy của cô nhận vào hai số và trả ra ba số:
 
 $$B=\begin{pmatrix}1&1\\0&1\\1&0\end{pmatrix}$$
 
-Cho vào một bức vẽ phẳng, bức vẽ đi ra đứng nghiêng giữa phòng, như chiếc đĩa dựng trên giá. Ba cỗ máy cũng làm được việc này. Máy đầu xoay bức vẽ $45$ độ trên mặt bàn. Máy giữa kéo $\sqrt3\approx1{,}73$ lần và $1$ lần, rồi viết thêm số thứ ba vào sau mỗi cặp số. Đó là độ cao, và nó luôn bằng $0$. Máy cuối nhấc chiếc đĩa còn đang nằm bẹt trên bàn và xoay nó trong không gian.
+Cho vào một bức vẽ phẳng, bức vẽ đi ra đứng nghiêng giữa phòng, như chiếc đĩa dựng trên giá. Ba cỗ máy cũng làm được việc này. Máy đầu xoay bức vẽ $45$ độ trên mặt bàn. Máy giữa kéo $\sqrt3\approx1{,}73$ lần và $1$ lần, rồi viết thêm số thứ ba vào sau mỗi cặp số. Đó là độ cao, lúc nào cũng bằng $0$. Máy cuối nhấc chiếc đĩa còn đang nằm bẹt trên bàn rồi xoay trong không gian.
 
 ![Hình 6. Cỗ máy của cô nặn tượng. Hình tròn được xoay và kéo trên mặt bàn, sau đó máy cuối xoay nó trong không gian.](figs/06-vi.svg)
 
@@ -111,13 +111,13 @@ Mũi tên nào cũng có độ cao bằng $0$, vì vậy hàng số $0$ trong $\
 
 "Nhưng bọn mình đã biết tháo máy rồi mà," Oliver nói. Cậu nói đúng, đó là ở chương 8, với các vector riêng. Khi ấy cỗ máy được viết thành $A=PDP^{-1}$, và các mũi tên trong $P$ dùng cho cả lối vào lẫn lối ra. Cách này rất hợp khi máy phải chạy một trăm lần liên tiếp, vì lối ra của lần này và lối vào của lần sau triệt tiêu nhau. Nhưng các mũi tên trong $P$ có thể xiên xẹo, và có những máy, chẳng hạn 1 2 / 0 1, không có đủ mũi tên như thế. Ba cỗ máy thì cần tới hai chữ thập. Đổi lại, góc nào cũng vuông và không tấm biển nào bị từ chối.
 
-Còn một lời dặn cho ai nhờ máy tính làm hộ. Thử lấy tấm biển 1 1 / 0 0,00001 và một chiếc máy tính chỉ giữ tám chữ số sau dấu phẩy. Trong $A^{\mathsf T}A$ có số $1+0{,}0000000001$, và máy tính ghi là $1$. Kết quả là giá trị kỳ dị thứ hai thành $0$, trong khi đúng ra phải là khoảng $0{,}000007$. Nó quá nhỏ, bình phương lên thì mất hút. Vì vậy các chương trình tốt tìm hai chữ thập mà không tính $A^{\mathsf T}A$ trước. Còn tính tay trên giấy thì cách trên là đúng cách.
+Còn một lời dặn cho ai nhờ máy tính làm hộ. Thử lấy tấm biển 1 1 / 0 0,00001 và một chiếc máy tính chỉ giữ tám chữ số sau dấu phẩy. Trong $A^{\mathsf T}A$ có số $1+0{,}0000000001$, và máy tính ghi là $1$. Kết quả là giá trị kỳ dị thứ hai thành $0$, trong khi đúng ra phải là khoảng $0{,}000007$. Số ấy quá nhỏ, bình phương lên thì mất hút. Vì vậy các chương trình tốt tìm hai chữ thập mà không tính $A^{\mathsf T}A$ trước. Còn tính tay trên giấy thì cách trên là đúng cách.
 
 ## Con đường đã đi
 
 ![Hình 8. Cách chỉnh ba cỗ máy theo một tấm biển bất kỳ.](figs/08-vi.svg)
 
-Chiều tối, xe bò chở lũ nhỏ sang nhà một bác nông dân đang cần vật nặng để chặn đống rơm. Chỉ có cỗ máy làm hỏng bữa trưa được ở lại. Giáo sư vỗ vỗ vào nó, và lúc ấy mọi người đều nhìn đi chỗ khác. Bức tường bỗng trống trơn, Alice bèn viết lên đó mấy dòng nội quy:
+Chiều tối, xe bò chở lũ nhỏ sang nhà một bác nông dân đang cần vật nặng để chặn đống rơm. Chỉ có cỗ máy làm hỏng bữa trưa được ở lại. Giáo sư vỗ vỗ vào lưng máy, và lúc ấy mọi người đều nhìn đi chỗ khác. Bức tường bỗng trống trơn, Alice bèn viết lên đó mấy dòng nội quy:
 
 ::: {.verse}
 **Nội quy nhà kho**
@@ -143,9 +143,9 @@ Nhà kho chưa bao giờ gọn đến thế. Trong đó chỉ có ba cỗ máy, 
 >
 > **$U$ và $V$** là hai ma trận trực giao, có $m$ cột và $n$ cột: các cột dài $1$ và đôi một vuông góc, nên $U^{\mathsf T}U=I$ và $V^{\mathsf T}V=I$.
 >
-> **$\Sigma$** có $m$ hàng và $n$ cột. Trên đường chéo là $\sigma_1\ge\sigma_2\ge\dots\ge0$, mọi vị trí khác là $0$.
+> **$\Sigma$** có $m$ hàng và $n$ cột. Trên đường chéo chính là $\sigma_1\ge\sigma_2\ge\dots\ge0$, mọi vị trí khác là $0$.
 >
-> **Cách tìm:** các cột của $V$ là vector riêng của $A^{\mathsf T}A$, các $\sigma_i$ là căn bậc hai của những giá trị riêng tương ứng, và $\mathbf u_i=A\mathbf v_i/\sigma_i$ nếu $\sigma_i>0$. Các cột còn lại của $U$ được bổ sung bằng những mũi tên dài $1$, vuông góc với các cột đã có và với nhau.
+> **Cách tìm:** các cột của $V$ là vector riêng của $A^{\mathsf T}A$, các $\sigma_i$ là căn bậc hai của những trị riêng tương ứng, và $\mathbf u_i=A\mathbf v_i/\sigma_i$ nếu $\sigma_i>0$. Các cột còn lại của $U$ được bổ sung bằng những mũi tên dài $1$, vuông góc với các cột đã có và với nhau.
 >
 > **Điều gì là duy nhất:** các giá trị kỳ dị. Các cột của $U$ và $V$ thì không.
 
