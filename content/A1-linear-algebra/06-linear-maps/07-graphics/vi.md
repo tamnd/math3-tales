@@ -1,278 +1,187 @@
 ---
 title: Ngôi làng trong màn hình
+form: 2
 ---
 
-::: sofar
-**Chuyện đã qua.** Hôm thứ Sáu, cái bóng của Oliver đã có lại đúng dáng, nhưng nó đứng cách cậu một bước. Trong đại sảnh dưới tiệm ông Edmund, không cánh cổng nào đưa nó qua nổi một bước ấy, vì cổng nào cũng để số không ở yên. Sáu giờ chiều nay sảnh đóng cửa. Ở tít cuối sảnh có một thứ ánh sáng xanh xanh, và ở đó có người đang dời một cái nhà thờ.
+Hơn bốn giờ chiều, tháp chuông Làng Mái Đỏ đổ kềnh ra, mà trong làng không một ai hay biết.
+
+Đó là làng của cô bé Alice, và làng nằm trong một màn hình. Màn hình gắn ở mặt trước một cái hộp gỗ có bàn phím, thứ mà ông thợ khóa Edmund nhận về thay tiền hai chiếc chìa và một ổ khóa. Suốt buổi chiều, Alice ngồi gõ vào đó các góc nhà. Mỗi góc là hai con số: bao nhiêu bước sang phải, bao nhiêu bước lên cao, đếm từ chân cột đèn ở giữa làng. Cái hộp tự kẻ những đoạn thẳng nối góc này với góc kia. Rồi Alice đi lấy trà, và Oliver ngồi vào chỗ bàn phím. Cậu vẫn ao ước được xem một ngọn tháp đổ. Trên bàn phím có một cánh cổng tên là *quay một phần tư vòng*, và cậu cho ngọn tháp đi qua.
+
+| Góc của tháp | Trước | Sau |
+|---|---|---|
+| Chân bên trái | $(2,0)$ | $(0,2)$ |
+| Chân bên phải | $(3,0)$ | $(0,3)$ |
+| Mép mái bên phải | $(3,4)$ | $(-4,3)$ |
+| Đỉnh | $(2{,}5;5)$ | $(-5;2{,}5)$ |
+| Mép mái bên trái | $(2,4)$ | $(-4,2)$ |
+
+Tháp nằm ngang ra thật. Có điều nằm tận phía bên kia cột đèn, lơ lửng cách mặt đất hai bước, chẳng có gì đỡ. Con mèo đen Euclid đi một vòng quanh cái hộp rồi ngó ra phía sau.
+
+![Hình 1. Ngôi làng trước và sau. Tháp đã đổ, nhưng lại nằm lơ lửng ở phía bên kia cột đèn.](figs/01-vi.svg)
+
+Cánh cổng đã làm gì ngọn tháp? Và phải làm thế nào để tháp đổ xong thì nằm trên mặt đất?
+
+## Chỉ cần các góc
+
+Oliver không hề đụng đến một viên gạch. Cậu chỉ đưa năm cặp số qua một cánh cổng tuyến tính. Cổng tuyến tính đưa các điểm thẳng hàng tới các điểm thẳng hàng, hoặc ép tất cả vào một chấm. Vì vậy chỉ cần đưa các góc qua cổng, rồi sang phía bên kia thì kẻ lại các đoạn thẳng. Một bức tường có nhiều điểm đến mức không ai gõ hết được, nhưng cái hộp chỉ cần hai đầu.
+
+Mỗi cánh cổng trong hộp có một ma trận, như ở chỗ ông Edmund: cột thứ nhất cho biết $(1,0)$ tới đâu, cột thứ hai cho biết $(0,1)$ tới đâu. Khi quay một phần tư vòng ngược chiều kim đồng hồ, mũi tên chỉ sang phải thành mũi tên chỉ lên, còn mũi tên chỉ lên thành mũi tên chỉ sang trái.
+
+$$R=\begin{pmatrix}0&-1\\1&0\end{pmatrix}$$
+
+Vậy góc $(3,4)$ tới $3(0,1)+4(-1,0)=(-4,3)$. Với góc quay $\theta$ bất kỳ cũng làm như thế. Mũi tên chỉ sang phải dài $1$. Sau khi quay một góc $\theta$, số bước sang phải của mũi tên được gọi là $\cos\theta$, số bước lên được gọi là $\sin\theta$. Ta có cột thứ nhất. Mũi tên chỉ lên bao giờ cũng đi trước thêm một phần tư vòng. Mà một phần tư vòng làm gì thì ta vừa thấy: đưa $(3,4)$ tới $(-4,3)$, và đưa $(a,b)$ bất kỳ tới $(-b,a)$. Vậy cột thứ hai là $(-\sin\theta,\cos\theta)$.
+
+Trên bàn phím còn nhiều phím khác. Alice đã thử tất cả với một ngôi nhà nhỏ.
+
+| Cổng | Ma trận | Ngôi nhà ra sao |
+|---|---|---|
+| Quay | $\begin{pmatrix}0&-1\\1&0\end{pmatrix}$ | Nằm ngang ra |
+| Kéo giãn | $\begin{pmatrix}2&0\\0&1\end{pmatrix}$ | Rộng gấp đôi |
+| Xô nghiêng (sách gọi là phép trượt) | $\begin{pmatrix}1&1\\0&1\end{pmatrix}$ | Điểm cao bao nhiêu thì xê sang phải bấy nhiêu |
+| Soi gương | $\begin{pmatrix}-1&0\\0&1\end{pmatrix}$ | Phải trái đổi chỗ |
+| Ép bẹp | $\begin{pmatrix}1&0\\0&0\end{pmatrix}$ | Chỉ còn một vạch trên mặt đất |
+
+![Hình 2. Cùng một ngôi nhà nhỏ sau từng cánh cổng. Nhà vẽ nét đứt là nhà lúc đi vào.](figs/02-vi.svg)
+
+Không cánh cổng nào kiểu này uốn cong được một bức tường, vì đường thẳng đi qua vẫn là đường thẳng. Muốn có tháp tròn, Alice phải gõ vào thật nhiều bức tường ngắn.
+
+::: {.verse}
+**Tháp chuông đổ**
+
+| Tháp nằm ngang lơ lửng,
+| Chẳng một ai kêu la.
+| Làng chỉ toàn con số,
+| Nào có ai trong nhà.
+|
+| Cho quay ngược trở lại,
+| Tháp đứng thẳng như thường.
+| Ấm trà còn nóng hổi,
+| Chẳng ai phải khiêng tường.
 :::
 
-Sáng thứ Bảy, cái bóng lại xiêu vẹo như cũ.
+## Nhiều cổng, một ma trận
 
-Oliver nhận ra lúc với tay lấy lọ mứt. Tay cậu đi tới lọ mứt, còn bóng bàn tay thì trườn qua mép bàn, leo lên tường, đến tận chỗ cái đồng hồ.
+Alice bưng trà về, nhìn màn hình, rồi quay ngọn tháp trở lại. Cô không mắng Oliver. Cô đang mải nghĩ xem dùng liền hai cánh cổng thì sẽ ra sao.
 
-"Tất nhiên rồi," người giữ sảnh nói, khi chín giờ họ xuống hết cầu thang. "Hôm qua các cháu đọc nó lên rồi vẽ lại. Vẽ kiểu ấy thì đèn cháy được bao lâu, nó giữ được bấy lâu, mà đèn chỉ cháy một đêm. Phải đi qua cổng thì mới giữ được mãi."
+Oliver cho rằng thứ tự nào cũng thế, như cho đường trước hay cho sữa trước vào cốc trà. Alice để cậu thử. Kéo giãn trước, quay sau: $(3,4)$ tới $(6,4)$, rồi tới $(-4,6)$. Tháp nằm ngang và dày gấp đôi. Quay trước, kéo giãn sau: $(3,4)$ tới $(-4,3)$, rồi tới $(-8,3)$. Tháp nằm ngang và dài gấp đôi. Cổng kéo giãn lúc nào cũng kéo theo chiều ngang. Chiều ngang của tháp là bề dày hay chiều dài thì còn tùy trước đó đã làm gì.
 
-"Vậy mình gọi bà thắp đèn," Alice nói.
+![Hình 3. Hàng trên: kéo giãn trước, quay sau. Hàng dưới: quay trước, kéo giãn sau.](figs/03-vi.svg)
 
-"Thứ Sáu bà ấy đến," người giữ sảnh nói.
+Hai cánh cổng nối nhau là một cánh cổng, và ma trận của cổng chung là tích của hai ma trận. Cổng nào qua trước thì đứng bên phải. Trong truyện này, $S$ là cổng kéo giãn, và ta có
 
-Thế là chân cái bóng lại ở $(2;1)$, từ cái đinh sang phải hai bước, lên một bước, còn cả người nó nằm vắt trên sàn như món đồ ai đánh rơi từ trên thang xuống. Mà cũng chưa đến chỗ ánh sáng xanh ngay được. Không có đèn lồng thì không có bóng, và cây đèn lồng còn phải đi một vòng đã, vì thứ Bảy nào mỗi cánh cổng cũng được phủ một tấm vải. Một trăm mười một tấm, giờ thì cổng đỏ không còn nữa.
+$$RS=\begin{pmatrix}0&-1\\2&0\end{pmatrix}\qquad\text{và}\qquad SR=\begin{pmatrix}0&-2\\1&0\end{pmatrix}$$
 
-Hơn bốn giờ chiều, họ mới đứng trước cánh cửa áp chót.
+Nhờ thế mà cái hộp chạy nhanh. Giả sử một ngôi làng có một triệu góc và phải qua mười cánh cổng. Cái hộp không nhân ma trận mười triệu lần. Mười ma trận được nhân gộp thành một, rồi ma trận ấy được dùng một triệu lần.
 
-## Nhà thờ rơi xuống cảng
+Quay rồi thì quay trả lại được, kéo giãn rồi cũng co về được. Oliver tin rằng cổng nào cũng thế. Cậu ép bẹp ngọn tháp, rồi bấm lần lượt hết các phím còn lại để gọi tháp về. Nhưng cổng ép bẹp đưa cả hai góc $(3,0)$ và $(3,4)$ tới cùng một chỗ là $(3,0)$. Đứng ở phía bên kia, không ai biết được đó vốn là góc nào. Mọi mũi tên dựng đứng đều nằm trong hạt nhân. Thế là Oliver phải ngồi gõ lại cả ngọn tháp.
 
-Sau cánh cửa là một cái xưởng, và ở đó không có gì ngân nga cả. Chỉ có tiếng rè rè. Giữa xưởng kê một cái bàn mặt kính, cao đúng bằng cạnh một ô vuông trên sàn. Ánh sáng xanh từ bên dưới hắt lên. Và trong mặt kính, nhỏ xíu, rõ nét, nhìn từ trên xuống như chim bồ câu vẫn nhìn, là ngôi làng. Kia là những mái nhà đỏ. Kia là cây cầu đá, kia là bến tàu, và Alice tìm ra tiệm ông Edmund nhờ cái ống khói vẹo.
+## Cột đèn và cỗ bài
 
-"Đừng tì vào bàn," một người tai nào cũng gài bút chì nói. "Tôi vừa mới vớt được nhà thờ lên."
+Bây giờ Alice muốn dời cả làng sang phải ba bước và lên cao một bước, để lấy chỗ đào ao. Cô tìm mãi không thấy cánh cổng nào làm được. Chân cột đèn ở $(0,0)$, tức là **gốc tọa độ**, mà ma trận nào cũng đưa $(0,0)$ tới $(0,0)$. Cứ quay, cứ kéo, cứ xô nghiêng tùy thích: bóng đèn có thể nghiêng ngả, chứ chân cột đèn vẫn ở nguyên chỗ cũ. Phép dời chỗ này, sách toán gọi là **phép tịnh tiến**, không tuyến tính. Cánh cổng đỏ của ông Edmund cũng thế, cũng không để yên số $0$.
 
-Người ấy là kỹ sư, và đã dời cái nhà thờ này ba tuần nay. Chuyện là người chơi đàn ngồi đúng luồng gió. Cửa nhà thờ quay sang trái, phía có biển, gió lùa qua cửa rồi chui thẳng vào gáy người chơi đàn. Nên dân làng muốn xem trước, nếu quay cái nhà thờ đi một phần tư vòng cho cửa tránh biển thì trông ra sao.
+Cũng có thể qua mỗi cổng lại cộng thêm số ba và số một bằng tay. Nhưng như vậy thì không nhân gộp mười cánh cổng thành một ma trận được nữa. Mỗi bước, cái hộp phải giữ một ma trận và một mẩu giấy ghi thêm bên cạnh.
 
-"Xem này," kỹ sư nói. "Cổng để quay thì tôi có." Cần gạt kéo xuống. Cái nhà thờ quay, gọn gàng, không thiếu góc nào. Nhưng nó cũng bay qua một con phố, rồi hạ xuống giữa cảng.
+Người gỡ được chuyện này là ông Edmund, và ông gỡ bằng một cỗ bài trong suốt. Ông đặt một lá xuống bàn, đánh số $0$. Lá chồng lên trên là số $1$, rồi đến số $2$. "Cháu vẽ làng lên lá số một đi," ông bảo, "rồi ta xô cho cỗ bài lệch đi."
 
-![Hình 1. Ngôi làng trong mặt bàn. Cái nhà thờ đã quay, và nó không chịu ở lại chỗ cũ.](figs/1-village.svg)
+Ông xô khéo đến mức lá nào cũng lệch sang phải ba bước và lên một bước so với lá ngay dưới nó. Lá $0$ nằm yên. Lá $1$ dời đi $(3,1)$, lá $2$ dời gấp đôi. Với cả cỗ bài thì đây là xô nghiêng, số của lá bài đóng vai độ cao, mà xô nghiêng thì tuyến tính. Điểm không dời được thì nằm ở lá $0$, bên dưới ngôi làng. Trên lá $1$ mọi thứ đều dời đi, và dời đi như nhau, kể cả chân cột đèn.
 
-"Nó quay quanh cái đinh," Alice nói ngay. Cái đinh nằm dưới kính, trên sàn, đúng góc bến cảng. "Cổng nào chẳng thế. Nhà thờ đứng bên cạnh cái đinh nên bị vung đi."
+![Hình 4. Cỗ bài trước và sau khi xô. Lá 0 nằm yên, còn làng trên lá 1 dời đi cùng với cột đèn.](figs/04-vi.svg)
 
-"Cho nên tôi phải đẩy nó về cái đinh trước đã, để cái góc nằm lên trên. Một bước sang trái. Rồi quay. Rồi đẩy trả lại." Kỹ sư thở dài. "Quay thì chỉ một loáng, cổng làm mọi góc cùng một lúc. Nhưng cổng để đẩy thì tôi không có. Chẳng ai có. Nên tôi đẩy bằng tay. Nhà thờ có hai trăm mười bốn cái góc. Góc nào tôi cũng trừ đi một, rồi quay, rồi góc nào cũng cộng lại một. Xong thì người chơi đàn đến xem, bảo rằng để như cũ đẹp hơn."
+Vậy mỗi vị trí có thêm con số thứ ba, là số của lá bài. Vị trí $(x,y)$ được viết là $(x,y,1)$. Đó là **tọa độ thuần nhất** của vị trí ấy, và giờ thì phép tịnh tiến cũng có ma trận.
 
-Oliver nhìn xuống chân mình, rồi nhìn sang chỗ cách đó hai ô, nơi có đôi chân của cái bóng.
+$$\begin{pmatrix}1&0&3\\0&1&1\\0&0&1\end{pmatrix}\begin{pmatrix}x\\y\\1\end{pmatrix}=\begin{pmatrix}x+3\\y+1\\1\end{pmatrix}$$
 
-"Chúng cháu cũng cần một cánh cổng để đẩy," cậu nói.
+Các cổng cũ cũng xếp vừa vào cỗ bài. Bốn con số của cổng đứng ở góc trên bên trái, phép tịnh tiến đứng ở góc trên bên phải, còn hàng dưới luôn là $0\ 0\ 1$ để ngôi làng ở lại trên lá $1$. Ánh xạ tuyến tính rồi đến tịnh tiến, cả hai gộp lại gọi là **ánh xạ afin**. Từ đây ánh xạ afin nào của mặt phẳng cũng có ma trận, và bao nhiêu ma trận cũng nhân gộp thành một được.
 
-"Thế thì xếp hàng đi," kỹ sư nói. "Tôi đợi mười một năm rồi."
+Thế trên lá $0$ thì vẽ gì? Trên nóc tháp có con gà chỉ gió đang chỉ về hướng đông, tức hướng $(1,0)$. Dời làng đi thì tháp đứng chỗ khác, nhưng con gà vẫn chỉ về hướng đông. Xô cỗ bài thì trên lá $0$ không có gì xê dịch, nên hướng thuộc về lá này: $(1,0,0)$ vẫn là $(1,0,0)$. Quay thì khác. Lúc tháp đổ, con gà quay mỏ lên trời, vì quay một phần tư vòng đưa $(1,0,0)$ tới $(0,1,0)$. Bốn con số ở góc trên bên trái tác động cả lên lá $0$, nên đổi được hướng. Hai con số của phép tịnh tiến thì không.
 
-## Cột toàn số một
+Số thứ ba bằng $1$ thì đó là một vị trí, bằng $0$ thì đó là một hướng. Điều này khớp với phép trừ. Đường đi từ vị trí $(2,0,1)$ đến vị trí $(3,4,1)$ là hiệu $(1,4,0)$, và đó là một hướng.
 
-Trên tường treo một bản danh sách dài. Mỗi góc nhà trong làng chiếm một dòng, cả thảy chín nghìn bốn trăm mười hai dòng.
+## Tháp đổ lần nữa
 
-"Nhà thờ đây," kỹ sư nói, đầu bút chì chạy xuống bốn dòng.
+Giờ Alice hiểu ra chuyện lúc bốn giờ sai ở đâu. Cánh cổng quay mọi thứ quanh chân cột đèn, vì đó là nơi duy nhất đứng yên. Còn tháp muốn đổ cho đúng thì phải đổ quanh chân tháp, là $(2,0)$. Cô bèn dời làng cho chân tháp vào đúng gốc tọa độ, quay ngọn tháp, rồi dời tất cả trở lại.
 
-| Góc nhà thờ | sang phải | lên trên | ? |
-|---|---|---|---|
-| cạnh cửa | 1 | 0 | 1 |
-| cạnh đàn | 3 | 0 | 1 |
-| sau đàn | 3 | 1 | 1 |
-| cạnh dây chuông | 1 | 1 | 1 |
+![Hình 5. Dời chân tháp về gốc tọa độ, quay, rồi dời trở lại.](figs/05-vi.svg)
 
-"Sang phải ba, lên không," Oliver đọc. "Còn cái cuối là gì ạ?"
+Đó là ba ma trận, và chúng nhân lại thành một:
 
-"Một."
+$$\begin{pmatrix}1&0&2\\0&1&0\\0&0&1\end{pmatrix}\begin{pmatrix}0&-1&0\\1&0&0\\0&0&1\end{pmatrix}\begin{pmatrix}1&0&-2\\0&1&0\\0&0&1\end{pmatrix}=\begin{pmatrix}0&-1&2\\1&0&-2\\0&0&1\end{pmatrix}$$
 
-"Vâng, nhưng nó là cái gì?"
+Chân tháp $(2,0,1)$ tới $(2,0,1)$, tức là không nhúc nhích. Mép mái $(2,4,1)$ tới $(-2,0,1)$, nằm sát mặt đất. Lần này tháp đổ mới ra đổ. Tháp đổ trúng cột đèn, và Oliver khoái lắm.
 
-"Lúc nào cũng là một. Từ trên xuống dưới." Kỹ sư gãi đầu bằng cây bút chì đang rảnh. "Chắc là nó đếm. Một góc, một góc, một góc. Hồi tôi đến nhận việc thì nó đã ở đấy rồi."
+## Hai cột đèn và một tấm kính
 
-"Còn các tấm biển?" giáo sư hỏi. Ông đã đeo kính vào và đang cúi xuống bên cần gạt. "Sao lại có chín lỗ?"
+Cho đến lúc này ngôi làng vẫn phẳng như tờ giấy. Alice cho mỗi góc thêm một con số nữa là độ sâu: góc ấy ở cách mắt bao nhiêu bước về phía trước. Kể cả số $1$ dành cho vị trí, mỗi góc bây giờ là $(x,y,z,1)$. Màn hình phải cho thấy những gì mắt nhìn được qua một tấm kính dựng trước mắt hai bước.
 
-Đúng là chín lỗ, xếp ba hàng. Bốn lỗ mang những con số của phép quay, 0 −1 ở trên, 1 0 ở dưới. Mấy lỗ kia được bịt bằng một số một ở góc dưới bên phải, còn lại toàn số không. "Để trống thì nó kêu lạch cạch," kỹ sư nói.
+Hai cột đèn, cùng cao $2$ bước, đứng cách mắt $4$ bước và $8$ bước. Hãy nhìn một cột từ bên cạnh. Mắt, chân cột và đỉnh cột làm thành một tam giác, và tấm kính cắt ra ở đó một tam giác nhỏ có cùng hình dạng. Chiều cao trên kính so với $2$ cũng bằng chiều cao cột đèn so với độ sâu của cột. Vậy trên kính, cột gần cao $2\cdot\frac24=1$ bước, cột xa cao $2\cdot\frac28=\frac12$ bước. Cột xa đứng xa gấp đôi và trông cao bằng một nửa.
 
-Giáo sư nói "À", nghe như người vừa tìm thấy chiếc tất thứ ba.
+![Hình 6. Nhìn từ bên cạnh. Trên kính, cột đèn xa chỉ cao bằng nửa cột gần.](figs/06-vi.svg)
 
-## Lá bài dưới cùng
+Vậy góc $(x,y,z)$ hiện ra ở $\left(\frac{2x}{z},\frac{2y}{z}\right)$. Phép này không tuyến tính, cũng không afin: nhân đôi cả ba con số thì vẫn được đúng cái chấm ấy trên kính, chứ không phải một chấm xa gấp đôi. Không ma trận nào chia cho $z$ được. Nhưng ma trận có thể dọn sẵn mọi thứ cho phép chia. Đây là đỉnh cột gần, nếu cột đứng lệch sang phải một bước.
 
-Alice đã ngồi xuống sàn, lưng dựa vào chân bàn. Cô có mang theo cỗ bài cũ ở nhà kho, phòng khi Oliver cần được làm cho vui, mà nhìn cậu thì biết bài bạc chẳng giúp được gì. Cô đặt cỗ bài xuống sàn rồi lấy ngón tay đẩy phía trên, như người ta vẫn nghịch khi đang nghĩ. Cỗ bài nghiêng sang trái. Cô vuốt cho thẳng rồi lại đẩy.
+$$\begin{pmatrix}2&0&0&0\\0&2&0&0\\0&0&1&0\end{pmatrix}\begin{pmatrix}1\\2\\4\\1\end{pmatrix}=\begin{pmatrix}2\\4\\4\end{pmatrix}$$
 
-Rồi cô dừng tay, và cúi xuống đến khi mũi gần chạm sàn.
+Con số cuối cùng đi ra là độ sâu, và đến bước chót thì cái hộp chia cho số ấy: $\left(\frac24,\frac44\right)=\left(\frac12,1\right)$. Độ sâu phải lớn hơn $0$. Góc nằm sau lưng người nhìn sẽ hiện lộn ngược trên kính, nên cái hộp bỏ những góc ấy ra.
 
-"Anh Oliver," cô nói. "Lá dưới cùng làm gì?"
+## Con đường đã đi
 
-"Không làm gì. Nó nằm đấy."
+![Hình 7. Từ các góc nhà đến tấm kính.](figs/07-vi.svg)
 
-"Lá trên nó?"
+Một bộ phim có thành phố và tàu vũ trụ cũng làm như cái hộp của Alice, chỉ có điều nhiều góc hơn hẳn. Người ta quay, dời, nhìn qua tấm kính bằng những ma trận như thế này, rồi chia ở bước cuối.
 
-"Xê đi một tí. Lá trên nữa xê hai tí. Alice, cái này mình *biết* rồi, phép trượt chứ gì, nó làm mọi thứ xiên đi, mà anh thì đang xiên sẵn rồi."
+::: {.verse}
+**Cột đèn**
 
-"Xiên là khi mình đứng bên cạnh mà nhìn," Alice nói. "Nhưng nếu mình là hình vẽ *trên* lá bài cơ! Thì có xiên gì đâu. Cả lá cùng xê đi bằng nhau." Cô rút ra một lá, lá bảy cơ. "Cả bảy trái tim cùng sang trái một bước. Còn số không nằm dưới sàn kia, có ai đụng đến nó đâu."
-
-"Phép trượt là một cánh cổng," Oliver chậm rãi nói. "Nó giữ hai điều. Nó giữ số không."
-
-"Nó *không thể* dời số không. Mà cũng đâu cần! Mấy hôm nay mình cứ hì hục đẩy số không đi. Trong khi chỉ cần thôi đứng lên nó. Mình phải lên một tầng."
-
-![Hình 2. Cỗ bài bị đẩy sang trái. Lá dưới cùng nằm trên cái đinh và ở yên. Hình ở tầng một đi một bước, hình ở tầng hai đi hai bước.](figs/2-pack.svg)
-
-"Lên một tầng," kỹ sư nhắc lại. Mắt nhìn vào bản danh sách, nhìn hết những số một, từ trên cùng xuống đến chỗ tờ giấy cuộn lại trên sàn. "Nó không đếm," kỹ sư nói. "Nó là số *tầng*."
-
-Rồi một vốc đinh vít, một tấm biển chín lỗ. Một bước sang trái, cho tất cả những gì ở trên một tầng:
-
-$$\begin{pmatrix}1&0&-1\\0&1&0\\0&0&1\end{pmatrix}\begin{pmatrix}3\\1\\1\end{pmatrix}=\begin{pmatrix}2\\1\\1\end{pmatrix}$$
-
-"Ba bớt đi một *nhân với số tầng*," Alice nói. "Ở tầng trệt thì là ba bớt đi không. Thảo nào ngoài sảnh kia làm mãi chẳng được. Cả tuần nay mình toàn ở tầng trệt."
-
-Cái nhà thờ trượt sang trái một bước, đủ cả hai trăm mười bốn góc, mà kỹ sư chẳng phải trừ cái gì khỏi cái gì. Người ấy phải ngồi xuống ghế.
-
-## Hai tấm biển, một cái khe
-
-Năm giờ mười.
-
-"Mình cần hai tấm," Oliver nói, tự dưng cậu nói rất nhanh. "Một tấm dựng thẳng lại, là tấm hôm qua, 1 −1 rồi −1 2, thêm một số một với mấy số không viền quanh. Một tấm đi sang trái một bước. Cho cái bóng của cháu qua tấm này, rồi qua tấm kia."
-
-"Qua *một* tấm thôi," kỹ sư nói. "Thứ gì không có trong danh sách thì máy phải hâm mười lăm phút mới chạy. Sáu giờ là các cháu hết giờ. Mà tôi còn cái nhà thờ."
-
-"Thì mình nhân hai tấm thành một," Alice nói. "Nhân được mà. Như máy quay với máy kéo ở nhà kho ấy."
-
-"Được. Lấy tấm nào trước cũng thế," Oliver nói. "Hai việc có dính gì đến nhau đâu. Một tấm chỉ làm cho thẳng, một tấm chỉ đẩy. Như mũ với găng tay thôi."
-
-Alice há miệng định nói, rồi cô nhìn anh mình và đưa cho cậu cây bút chì. Cậu xếp bước đi làm trước, dựng thẳng làm sau. Cậu tính rất sạch sẽ, và kỹ sư cho chạy thử trong mặt kính, vì ở đó thử không mất gì.
-
-Trong mặt kính hiện ra một cậu bé xám nhỏ xíu, chân thẳng, đầu ra đầu, một tay giơ lên. Cậu bé ở đúng phía trên cái đinh, không lệch sang phải cũng không lệch sang trái. Và cậu bé lơ lửng trên không, cao hơn cái đinh tròn một ô.
-
-"Dáng thì đúng rồi," một lúc sau Oliver nói.
-
-![Hình 3. Bước trước, dựng thẳng sau. Cậu bé lành lặn cả, chỉ có điều chưa xuống đất.](figs/3-hover.svg)
-
-Chân cái bóng ở $(2;1)$, đầu ở $(5;4)$, bàn tay ở $(6;4)$. Chúng phải về $(0;0)$, $(0;3)$ và $(1;2)$. Trong hai việc, việc nào phải làm trước, và tấm biển của Oliver hỏng ở đâu? Còn tấm biển duy nhất làm được cả hai việc thì ghi những gì? Bạn thử đi đã, rồi hãy đọc tiếp.
-
-::: {.play #nine-holes}
-![](figs/play-still.svg)
-
-**Chín cái lỗ.** Chỉnh sáu con số của tấm biển cho đến khi hình xám nằm khít lên hình nét đứt. Hàng dưới cùng luôn là 0 0 1. Có ba việc: đẩy nhà thờ một bước, quay nó tại chỗ, và đưa cái bóng về nhà. Hai cột đầu cho biết một bước sang phải và một bước lên trên sẽ đi đâu. Còn cột thứ ba nói gì thì bạn tìm xem. Trên giấy, bạn cho ba góc đi qua tấm biển của mình, và đừng quên số 1.
+| Quay rồi lại kéo, lại xô,
+| Chân đèn cứ đúng chỗ cô vẽ vào.
+| Vẽ lên lá một xem sao:
+| Cỗ bài vừa lệch, đèn nào đứng yên?
+| Con gà chỉ gió ngồi trên
+| Dời theo cả xóm, chẳng quên hướng đông.
 :::
 
-"Anh nhìn cái chân ấy," Alice nói. "Anh cho sang trái một bước trước. Thế là nó ở một, một. Tốt. Nhưng rồi đến lượt dựng thẳng, mà việc dựng thẳng có biết là anh đẩy xong rồi đâu. Người ta đưa gì nó nắn *tất*, nắn luôn cả bước đi của anh. Nó lấy cái sang trái của anh làm ra một ít lên trên."
-
-"Vậy không phải mũ với găng tay," Oliver nói. "Mà là tất với giày." Cậu lật tờ giấy. "Cổng đỏ trước. Rồi đến máy xanh. Thế thì phải cởi máy xanh ra trước, cổng đỏ sau cùng. Dựng thẳng: hai, một thành một, không. Rồi bước: không, không." Cậu viết ra, việc làm trước đứng bên phải, đúng chỗ của nó.
-
-$$\begin{pmatrix}1&0&-1\\0&1&0\\0&0&1\end{pmatrix}\begin{pmatrix}1&-1&0\\-1&2&0\\0&0&1\end{pmatrix}=\begin{pmatrix}1&-1&-1\\-1&2&0\\0&0&1\end{pmatrix}$$
-
-"Tấm của anh lúc nãy, chỗ này là số một chứ không phải số không," cậu nói. "Cuối hàng thứ hai. Chính là cái ô mà anh bị cao quá."
-
-## Sáu giờ kém chín
-
-Kỹ sư vặn chín con số vào. Tấm biển phải nóng lên đã, và họ đứng quanh nhìn nó, một việc xưa nay chưa từng làm cho cái gì nóng nhanh hơn.
-
-Sáu giờ kém tám theo đồng hồ của giáo sư, vốn chạy nhanh một phút, có tiếng cạch.
-
-"Lên đi," kỹ sư nói. "Lên một tầng. Bỏ giày ra."
-
-Oliver đi tất trèo lên mặt kính, đứng ngay phía trên cái đinh. Cái bóng theo sau, vì nó chẳng còn cách nào khác, đầu tiên là một cánh tay dài dằng dặc rồi mới đến phần còn lại. Có một lúc nó phủ lên cả ngôi làng, từ cây cầu đến quả đồi. Rồi từ mọi phía nó dồn lại, như nước trong bồn rửa. Có một cái đầu, một bàn tay, có hai bàn chân, và chúng áp vào chân cậu, gót chạm gót.
-
-Cậu nhấc một chân lên. Cái bóng buông ra, rồi chân đặt xuống thì nó lại bám lấy. Cậu quay phắt lại, xem nó có lẻn đi không. Nó vẫn ở đó.
-
-"Chào," Oliver nói. Và vì ai cũng đang nhìn mình: "Anh chỉ thử xem nó có nghe thấy không thôi."
-
-Sau lưng họ, kỹ sư đã tháo đinh vít ra rồi. Về cái đinh, quay, rồi trở lại, ba việc trên một tấm biển: 0 −1 1, rồi 1 0 −1, rồi 0 0 1. Cần gạt kéo xuống một lần. Cái nhà thờ quay tại chỗ. Cái góc cạnh cửa không xê dịch một sợi tóc, và chẳng có gì rơi xuống cảng.
-
-"Giờ thì từ đây đến cuối năm tôi phải tìm việc khác mà làm," kỹ sư nói.
-
-## Cánh cổng cuối cùng
-
-Họ còn được mấy phút, mà cuối sảnh chỉ cách có ba chục bước.
-
-Cánh cổng cuối cùng cao hơn mọi cánh khác, và nó không ngân. Nó đóng. Oliver tìm tay nắm, Alice tìm lỗ khóa, và chẳng có cái nào trong hai thứ ấy. Suốt mặt cổng có hai đường khắc mảnh, và ở chỗ gặp nhau chúng làm thành một góc vuông vắn như góc quyển sách. Vòng quanh vòm cổng có một dòng chữ. Người giữ sảnh giơ cao đèn lồng, và Alice đọc to lên.
-
-::: verse
-| Đồng xu tròn trịa vào đây,
-| hóa thành quả trứng thon gầy đi ra.
-| Hai căm vuông lúc chưa qua,
-| ta xoay mặc sức vẫn là góc vuông.
-:::
-
-"Ai giữ chìa khóa ạ?" Oliver hỏi.
-
-"Chưa bao giờ có chìa," người giữ sảnh nói. "Chỉ có bài thơ thôi."
-
-Euclid ngồi xuống trước cổng, ngay dưới chỗ hai đường khắc gặp nhau, như thể nó đã gọi món và đang đợi bưng ra.
-
-"Trên kia còn cái gì nữa," giáo sư nói.
-
-Cao phía bên vòm, chỗ mà các cổng khác để trống trơn, có một vật bắt vít vào tường. Không phải tấm biển bốn con số, cũng không phải tấm chín con số. Đó là một con số duy nhất, bằng đồng, để lâu đã đen kịt. Ánh đèn lồng không với tới nó. Alice trèo lên vai Oliver, và đầu ngón tay cô chỉ vừa chạm được hai cái đinh vít.
-
-"Chắc là số thứ tự của cánh cổng," Oliver ở bên dưới nói. "Như số nhà ấy."
-
-"Ở đây có ai đánh số đâu," người giữ sảnh nói. "Hồi tôi đến nó đã đen thế rồi. Tôi chưa gặp ai đọc được nó, cũng chưa gặp ai biết nó là số *của cái gì*."
-
-"Nhưng nó nói gì về cánh cổng được nhỉ?" Alice hỏi. "Bốn con số là nói hết về một cánh cổng rồi. Còn gì nữa mà để cho *một* con số nói?"
-
-Người giữ sảnh mở quyển sách, giở đến trang cuối rồi xoay lại cho họ xem. Trên trang giấy chỉ có bài thơ, ngoài ra không có gì. Đúng lúc ấy đồng hồ điểm sáu giờ. Người giữ sảnh vặn đèn nhỏ xuống, chỉ còn một đốm lửa, và nhờ đốm lửa ấy họ đi bộ về, một tiếng rưỡi đồng hồ, tám bàn chân và tám cái bóng của bàn chân.
-
-![Hình 4. Cánh cổng cuối cùng. Có hai đường khắc, một bài thơ, một con số, và không có lỗ khóa.](figs/4-last-gate.svg)
+Tối đến, Alice sơn đỏ các bức tường trên màn hình, và cái hộp báo cô dùng hết bao nhiêu sơn. Ngôi nhà bị xô nghiêng tốn đúng bằng lúc trước. Ngôi nhà bị kéo giãn tốn gấp đôi, còn ngôi nhà bị ép bẹp thì chẳng tốn giọt nào. Alice nhìn lại các ma trận. Mỗi ma trận có bốn con số, và không con số nào nói gì về sơn. Làm sao nhìn vào bốn số ấy mà biết cánh cổng làm bức tường rộng ra hay hẹp đi bao nhiêu lần?
 
 ## Bí mật toán học
 
-Một bước sang bên không phải là ánh xạ tuyến tính của mặt phẳng, vì nó dời số không. Nhưng ta hãy viết mỗi điểm $(x;y)$ thành $(x;y;1)$. Đó là **tọa độ thuần nhất** của nó. Giờ thì mặt phẳng nằm cao hơn số không một tầng, trong một không gian rộng hơn, và ở đó một phép trượt lo được bước đi:
+> **Hình phẳng.** Muốn cho một hình đi qua cổng của ma trận $2\times2$, ta đưa từng góc của hình qua cổng. Gốc tọa độ luôn đứng yên. Phép quay góc $\theta$ có ma trận $\begin{pmatrix}\cos\theta&-\sin\theta\\\sin\theta&\cos\theta\end{pmatrix}$. Nếu qua $A$ trước rồi đến $B$ thì ma trận là $BA$.
+>
+> **Tọa độ thuần nhất.** Vị trí $\mathbf v$ viết là $(\mathbf v,1)$, hướng $\mathbf v$ viết là $(\mathbf v,0)$. Bộ số $(\mathbf y,w)$ với $w\neq0$ chỉ vị trí $\mathbf y/w$.
+>
+> **Ánh xạ afin.** Ánh xạ $\mathbf v\mapsto A\mathbf v+\mathbf t$ có ma trận $\begin{pmatrix}A&\mathbf t\\\mathbf 0&1\end{pmatrix}$. Tích của hai ma trận như thế ứng với việc làm ánh xạ này rồi đến ánh xạ kia.
+>
+> **Phối cảnh.** Mắt ở gốc tọa độ, tấm kính ở độ sâu $d$ thì điểm $(x,y,z)$ với $z>0$ hiện ra ở $\left(\frac{dx}{z},\frac{dy}{z}\right)$. Ma trận cho $(dx,dy,z)$, sau đó mới chia cho $z$.
 
-$$\begin{pmatrix}1&0&a\\0&1&b\\0&0&1\end{pmatrix}\begin{pmatrix}x\\y\\1\end{pmatrix}=\begin{pmatrix}x+a\\y+b\\1\end{pmatrix}$$
+Trong ma trận lớn, $A$ là khối bốn con số, $\mathbf t$ là cột của phép tịnh tiến, còn $\mathbf 0$ là một hàng gồm hai số $0$. Dấu $\mapsto$ đọc là "tới".
 
-Ánh xạ tuyến tính $A$ rồi đến một bước $\mathbf t$ gọi là một **ánh xạ affine**. Nó cũng vừa trên một tấm biển, và hai tấm như thế ghép với nhau bằng phép nhân bình thường:
+## Sổ tay của Alice
 
-$$M=\begin{pmatrix}A&\mathbf t\\0&1\end{pmatrix}\qquad\text{đưa}\qquad\begin{pmatrix}\mathbf v\\1\end{pmatrix}\quad\text{đến}\quad\begin{pmatrix}A\mathbf v+\mathbf t\\1\end{pmatrix}$$
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Chỉ cần các góc | Năm góc tháp, rồi kẻ lại các đoạn thẳng | Đưa cả bức hình qua cổng bằng vài con số |
+| Tích các cổng | Mười ma trận nhân gộp thành một | Nhiều bước mà chỉ tốn công một bước |
+| Không có lối về | Hai góc rơi vào cùng một chấm | Biết việc gì không gỡ lại được |
+| Tọa độ thuần nhất | Ngôi làng trên lá 1 của cỗ bài bị xô nghiêng | Tịnh tiến cũng bằng ma trận |
+| Số thứ ba bằng $0$ | Con gà chỉ gió vẫn chỉ hướng cũ | Phân biệt hướng với vị trí |
+| Quay quanh một chỗ | Dời chân tháp về gốc tọa độ, quay, dời trở lại | Quay quanh một điểm bất kỳ |
+| Phối cảnh | Hai cột đèn sau tấm kính | Vẽ chiều sâu trên màn hình phẳng |
 
-Đọc cột cuối là biết điểm nằm trên cái đinh sẽ đi đâu. Việc làm trước thì đứng bên phải. Còn mũi tên nối góc này với góc kia thì có số cuối cùng là $1-1=0$. Nó nằm ở tầng trệt, nên một bước dời chẳng làm gì được nó: dời nhà thờ đi thì tường nhà thờ không dài thêm.
+## Thử nghĩ xem
 
-Một chương trình vẽ cảnh trong không gian cần bốn con số cho mỗi góc, và những tấm biển mười sáu lỗ. Nó nhân mọi việc lại thành một tấm, đúng một lần. Sau đó mỗi góc chỉ phải qua một cánh cổng, và có bốn góc hay bốn triệu góc thì cũng thế.
+1. Cho góc $(3,4)$ đi hai lần qua cổng xô nghiêng. Ma trận nào làm cả hai bước một lượt?
+2. Quay nửa vòng quanh vị trí $(1,2)$: ma trận nào làm việc ấy, và $(3,2)$ tới đâu?
+3. Bộ số $(6,9,3)$ chỉ vị trí nào của mặt phẳng? Vì sao $(6,9,0)$ không chỉ vị trí nào cả?
 
-## Thử tại nhà: điểm đứng yên
-
-Bạn lấy hai tờ giấy mỏng. Trên tờ thứ nhất, bạn chấm một trăm chấm bút, rải khắp mặt giấy. Đặt tờ thứ hai lên trên và chấm lại đúng những chấm ấy. Rồi xoay tờ trên đi một chút, ở mép chừng một ngón tay, và đẩy nó đi đâu tùy bạn.
-
-![Hình 5. Cùng những chấm ấy hai lần, lần thứ hai đã xoay đi một chút và bị đẩy. Bạn tìm xem chỗ nào chẳng có gì nhúc nhích.](figs/5-dots.svg)
-
-Bạn sẽ thấy những vòng tròn. Chúng chạy quanh một điểm, và điểm ấy vẫn ở nguyên chỗ cũ, dù bạn đã đẩy tờ giấy đi. Đẩy nữa thì điểm ấy chạy sang nơi khác, nhưng lúc nào cũng có một điểm như vậy, trên tờ giấy hoặc ngoài mép. Quay rồi đẩy thì gộp lại vẫn là quay, chỉ là quanh một cái đinh khác. Chỉ khi bạn đẩy mà không xoay thì mới không có điểm nào như thế, và cũng không có vòng tròn nào.
-
-## Câu đố
-
-1. Tấm biển chín số nào dời mọi thứ sang phải hai và xuống dưới ba? Điểm $(4;5)$ đi đâu? Tấm nào gỡ lại việc ấy?
-2. Kỹ sư muốn quay tiệm ông Edmund sang trái một phần tư vòng, quanh góc $(2;1)$ của tiệm, và góc ấy phải ở yên. Tấm biển ghi những gì?
-3. Người chơi đàn muốn nhà thờ to hơn. Một tấm biển phóng mọi thứ lên gấp đôi, tính từ cái đinh, và một tấm khác đi sang phải một bước. Kỹ sư nhân hai tấm thành một, một lần theo thứ tự này, một lần theo thứ tự kia. Hai cái nhà thờ có đứng cùng một chỗ không?
-
-::: answers
-**1.** Các hàng là 1 0 2, rồi 0 1 −3, rồi 0 0 1. Điểm ấy đến $(6;2)$. Đường về là 1 0 −2, rồi 0 1 3, rồi 0 0 1. **2.** Về cái đinh, quay, rồi trở lại: 0 −1 3, rồi 1 0 −1, rồi 0 0 1. Thử lại: $(2;1;1)$ đi đến $(2;1;1)$. **3.** Không. Phóng to trước thì cột cuối là 1, 0, 1. Bước trước thì cả bước đi cũng bị phóng to, và cột cuối là 2, 0, 1. Cái nhà thờ thứ hai đứng xa hơn một bước về bên phải.
+::: {.answers}
+**Lời giải.** 1. $(3,4)$ tới $(7,4)$ rồi tới $(11,4)$. Tích là $\begin{pmatrix}1&2\\0&1\end{pmatrix}$, và $3+2\cdot4=11$. 2. Dời đi $(-1,-2)$, đổi dấu cả hai con số, rồi dời trở lại. Kết quả là $\begin{pmatrix}-1&0&2\\0&-1&4\\0&0&1\end{pmatrix}$. Vậy $(3,2)$ tới $(-3+2,-2+4)=(-1,2)$, ở bên trái $(1,2)$ và cách $(1,2)$ đúng bằng khoảng cách lúc còn ở bên phải. Vị trí $(1,2)$ đứng yên. 3. Bộ số ấy chỉ vị trí $(2,3)$, vì ta chia cho $3$. Không chia cho $0$ được. Bộ số $(6,9,0)$ chỉ hướng của mũi tên $(6,9)$.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Màn hình thật không có sàn kính, nhưng con số thêm vào thì có, trong mọi cạc đồ họa. Nó cũng không phải lúc nào cũng là 1. Nếu nhân đôi cả ba con số của một điểm, ta quy ước rằng đó vẫn là điểm cũ, và muốn trở lại thì chia cho số cuối cùng. Các chương trình dùng cách này để vẽ vật ở xa nhỏ đi, và phép chia ấy thì không còn là ánh xạ tuyến tính nữa. Với lại, bản thân bước đi cũng không hề trở thành tuyến tính. Ở trong mặt phẳng thì không bao giờ. Nó là một phép trượt, nhìn từ tầng một.
+**Nhà thiên văn vắng học trò.** August Ferdinand Möbius giữ ghế giáo sư thiên văn ở Leipzig. Có vẻ ông giảng bài không hay, nên phải thông báo rằng lớp của ông không lấy tiền thì sinh viên mới thấy đáng học. Năm 1827, ông in cuốn *Der barycentrische Calcul*, viết về hình học bằng con số. Trong sách, ông đưa ra tọa độ thuần nhất và bàn về các phép biến hình, trong đó có các phép biến hình xạ ảnh, là loại ta vừa cần cho tấm kính. Con số thêm vào của ông có trước mọi màn hình rất lâu.
 
-## Trên bến tàu
+*Nguồn: J. J. O'Connor và E. F. Robertson, "August Ferdinand Möbius", kho tư liệu lịch sử toán học MacTutor.*
 
-Trên cầu tàu, cô Clara bắt Oliver đi qua đi lại trước mặt mình hai lượt. Bác Thomas chỉ chào có một câu, và câu ấy dành cho cả hai.
+**Chiếc ấm trà mua ở cửa hàng bách hóa.** Năm 1975, Martin Newell ở Đại học Utah lấy một chiếc ấm trà làm mẫu để lập một bộ tọa độ. Đó là chiếc ấm Melitta ông mua trong một cửa hàng bách hóa. Những tọa độ đầu tiên ông tự tay tìm trên giấy kẻ ô, rồi từ các con số ấy, một chiếc ấm bằng khung dây hiện lên màn hình. Suốt 20 năm, giới lập trình dùng chiếc ấm này để thử ánh sáng, bóng đổ và màu sắc. Cũng như tháp chuông của Alice, chiếc ấm đã thành một loạt tọa độ, muốn quay hay kéo giãn thế nào cũng được.
 
-Oliver ngồi xuống mép cầu. Cái bóng cũng ngồi xuống, cùng một chỗ, cùng một lúc.
-
-::: verse
-| Bóng ngồi đúng chỗ anh ngồi,
-| nắng xen ở giữa hết rồi, còn đâu.
-| Mèo ta ngắm nghía hồi lâu,
-| mèo chê chỗ chật, lên cầu ngủ riêng.
-:::
-
-"Em vẫn muốn biết con số ấy nói gì," Alice nói. "Có một con số, cho cả một cánh cổng."
-
-Giáo sư đã ghi điều đó vào sổ tay, đằng sau có dấu hỏi. Từ quả đồi sau làng vọng xuống tiếng hai người già đang quát nhau. Gió chỉ đưa được một tiếng ra đến mặt nước, hết lần này đến lần khác, và có một con ngỗng quát theo.
-
-"Họ quát gì thế?" Alice hỏi.
-
-Oliver khum tay bên tai. Cái bóng của cậu cũng khum tay.
-
-"Năm," cậu nói.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Người ấy là ai? · Nhà thiên văn có con dao găm**
-
-August Möbius là con một người dạy khiêu vũ. Gia đình muốn ông học luật, và đến giữa năm đầu thì ông chuyển sang học thứ mình thích. Khi có người muốn bắt ông vào quân đội Phổ, ông viết rằng đó là "ý nghĩ kinh khủng nhất mà tôi từng nghe", và kẻ nào dám đề nghị chuyện ấy thì sẽ không "được yên với con dao găm của tôi". Ông thành giáo sư thiên văn ở Leipzig, và ông phải giảng bài không lấy tiền thì mới có người đến nghe. Năm 1827 ông in quyển *Der barycentrische Calcul*, và trong sách ấy ông đưa ra tọa độ thuần nhất. Lúc đó chẳng có màn hình nào đợi chúng cả.
-
-*Nguồn: J. J. O'Connor và E. F. Robertson, "August Ferdinand Möbius", MacTutor.*
-:::
-
-::: card
-**Có thật đấy · Ấm trà làm bằng những con số**
-
-Martin Newell, nhà nghiên cứu ở Đại học Utah, mua một cái ấm trà ở cửa hàng bách hóa. Năm 1975 ông biến nó thành một danh sách số. Những tọa độ đầu tiên ông tính bằng tay, trên giấy kẻ ô. Suốt hai mươi năm, những người lập trình lấy cái ấm của ông ra để thử ánh sáng, bóng và màu. Một giáo sư cùng phòng thí nghiệm là Ivan Sutherland thì đem chiếc Volkswagen Beetle của mình ra cho người ta đo. Sinh viên dán băng dính thành lưới khắp chiếc xe. Bảo tàng Lịch sử Máy tính trưng bày cái ấm, bản vẽ của Newell và chiếc xe cùng các sinh viên trong triển lãm của họ trên mạng.
-
-*Nguồn: "The Utah Teapot", triển lãm Revolution, Computer History Museum, computerhistory.org.*
-:::
-
-::: links
-**Truyện sau:** 7.1, *Mảnh đất biến thành hình bình hành*. Ở đó có người bị nợ năm con ngỗng, và có một con số đứng một mình, bằng đồng.
-
-**Quay lại:** 3.4, *Ba thao tác làm nên mọi chuyện*. Ở đó một cỗ bài làm ngôi nhà nghiêng đi. Ở đây nó dời ngôi nhà mà nhà vẫn thẳng, vì hình vẽ nằm ngay trên lá bài.
-
-**Bưu thiếp từ ga G9** (Tôpô vi phân): *"Oliver thân mến, ở đây thứ gì cũng mềm, và bóng của chúng cũng thế. Đẩy một cái thì nó lún đi một chút. Nhưng chỗ nào cái bóng bị gấp thì ở đó có nếp, và đẩy khẽ kiểu gì cũng không hết nếp. Chúng tôi đã thử cả bàn là. Edmund & Sons, chi nhánh Xứ Bóng Mịn."*
-
-**Trong Math3 Handbook:** A1, mục 6.7, định nghĩa `def:homogeneous-coordinates`, mệnh đề `prop:affine-matrix`.
-:::
+*Nguồn: "The Utah Teapot", triển lãm trực tuyến Revolution, Bảo tàng Lịch sử Máy tính, computerhistory.org.*
