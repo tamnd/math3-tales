@@ -11,10 +11,10 @@ TEXT = {
         washed='washed away', every=['each 2nd stone', 'each 4th stone', 'each 8th stone', 'each 16th stone'], row='row',
         five='one five', two='two fives', none='no five', piece='piece', kept='kept', gives='gives', total='together',
         carry='carry', nothing='nothing is carried', three='three carries', odd='30,045,015 is odd', even='56 = 2 · 2 · 2 · 7',
-        rows=['row 0', 'row 16', 'row 31'], is_odd='odd', is_even='even',
+        rows=['row 0', 'row 8', 'row 16', 'row 31'], cell='3 and 5: 56', is_odd='odd', is_even='even',
         road=[('The zeros', 'a two meets a five'), ('Exponent', 'products add it'), ('Marks in rows', 'n/p + n/p² + n/p³'),
               ('Pieces of n', 'n less its digit sum'), ('A choice', 'only digit sums stay'), ('Carries', 'one carry, one p')],
-        titles=['An arch with the 158 digits of the number in five rows. The last 24 places are empty',
+        titles=['An arch with the 158 digits of the number in five rows. The end of the last row is washed away',
                 'The stones 1 to 30 with one to four marks above the even stones, in rows of 15, 7, 3 and 1',
                 'A table of the numbers 1 to 100. The multiples of 5 are blue, and 25, 50, 75 and 100 are orange',
                 'Four bars of length 16, 8, 4 and 2. Each is cut into halves, and a piece of length 1 stays over',
@@ -24,17 +24,17 @@ TEXT = {
     'vi': dict(
         washed='mưa rửa trôi', every=['cứ 2 mốc', 'cứ 4 mốc', 'cứ 8 mốc', 'cứ 16 mốc'], row='hàng',
         five='một thừa số 5', two='hai thừa số 5', none='không có', piece='mảnh', kept='giữ lại', gives='góp', total='cộng lại',
-        carry='nhớ', nothing='không phải nhớ', three='ba lần nhớ', odd='30 045 015 là số lẻ', even='56 = 2 · 2 · 2 · 7',
-        rows=['hàng 0', 'hàng 16', 'hàng 31'], is_odd='số lẻ', is_even='số chẵn',
-        road=[('Các số 0', 'số 2 gặp số 5'), ('Số mũ', 'nhân thì cộng số mũ'), ('Đếm theo hàng', 'n/p + n/p² + n/p³'),
+        carry='nhớ', nothing='cộng không nhớ', three='nhớ ba lần', odd='30 045 015 là số lẻ', even='56 = 2 · 2 · 2 · 7',
+        rows=['hàng 0', 'hàng 8', 'hàng 16', 'hàng 31'], cell='3 và 5: 56', is_odd='số lẻ', is_even='số chẵn',
+        road=[('Các chữ số 0', 'số 2 gặp số 5'), ('Số mũ', 'nhân thì cộng số mũ'), ('Đếm theo hàng', 'n/p + n/p² + n/p³'),
               ('Các mảnh của n', 'n trừ tổng chữ số'), ('Một cách chọn', 'chỉ còn tổng chữ số'), ('Số lần nhớ', 'mỗi lần nhớ, một p')],
-        titles=['Vòm cổng có 158 chữ số xếp năm hàng. 24 chỗ cuối cùng để trống',
+        titles=['Vòm cổng có 158 chữ số xếp năm hàng. Khúc cuối của hàng dưới cùng đã bị rửa trôi',
                 'Các mốc 1 đến 30, trên các mốc chẵn có từ một đến bốn dấu, thành các hàng 15, 7, 3 và 1 dấu',
                 'Bảng các số từ 1 đến 100. Bội của 5 tô xanh, còn 25, 50, 75 và 100 tô cam',
                 'Bốn thanh dài 16, 8, 4 và 2. Mỗi thanh cắt đôi dần, cuối cùng còn một mẩu dài 1',
-                'Hai phép cộng trong cơ số 2: 01010 cộng 10100 không nhớ, 0101 cộng 0011 có ba lần nhớ',
+                'Hai phép cộng trong cơ số 2: 01010 cộng 10100 không nhớ, 0101 cộng 0011 nhớ ba lần',
                 'Tam giác 32 hàng, các hệ số nhị thức lẻ tô xanh. Tam giác ghép bằng những bản nhỏ của chính nó',
-                'Sáu bước: các số 0, số mũ, đếm theo hàng, các mảnh, một cách chọn, số lần nhớ']),
+                'Sáu bước: các chữ số 0, số mũ, đếm theo hàng, các mảnh, một cách chọn, số lần nhớ']),
 }
 
 
@@ -46,10 +46,8 @@ def gate(t, num):
             x, y = 71 + 18 * j, 92 + 30 * i
             if 32 * i + j < len(DIGITS) - 24:
                 s.text(x, y, d, size=17)
-            else:
-                s.rect(x - 7, y - 15, 14, 20, '#fff', GOLD, 1.5, 6)
+    s.path('M172 200Q186 193 206 198T262 197T330 200T402 196T470 200T540 196T600 199Q622 200 624 212Q622 224 600 222T520 225T440 221T350 225T270 221T200 224Q170 222 172 200Z', '#d3ccba', GREY, 1)
     s.text(395, 260, t['washed'], size=15)
-    s.line(172, 228, 604, 228, GREY, 1.5)
     s.add(kit.person('oliver', 210, 352, .8, 1, 58), kit.cat(470, 352, .75))
     s.rect(246, 326, 30, 26, '#d8d2c2', INK, 1.5, 3)
     s.rect(248, 326, 26, 7, '#f2c230')
@@ -133,8 +131,12 @@ def triangle(t, num):
         for k in range(n + 1):
             x, y = 330 + (k - n / 2) * a, 12 + h * n
             s.rect(x - a / 2 + .7, y, a - 1.4, h - 1.4, BLUE if comb(n, k) % 2 else PALE, r=2)
-    for n, w in zip((0, 16, 31), t['rows'], strict=True):
+    for n, w in zip((0, 8, 16, 31), t['rows'], strict=True):
         s.text(330 - n / 2 * a - 16, 23 + h * n, w, at='end', size=14)
+    x, y = 330 - a, 12 + h * 8
+    s.rect(x - a / 2 - 1, y - 2, a + 2, h + 2, 'none', ORANGE, 3, 3)
+    s.line(x + a / 2 + 2, y + 5, 430, y + 5, ORANGE, 1.5)
+    s.text(437, y + 10, t['cell'], at='start', size=15)
     s.rect(560, 60, 18, 16, BLUE, r=2)
     s.text(588, 74, t['is_odd'], at='start', size=15)
     s.rect(560, 90, 18, 16, PALE, r=2)
