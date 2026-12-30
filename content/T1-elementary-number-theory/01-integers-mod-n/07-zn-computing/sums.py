@@ -38,6 +38,7 @@ if __name__ == '__main__':
     for (e, _), (g, want) in zip(EVENINGS, EVENINGS[1:], strict=False):
         chair = chair * chair % N * (3 if g == 2 * e + 1 else 1) % N
         assert chair == want
+    assert 27 * 27 == 729 == 7 * 97 + 50 and 3 * 50 == 97 + 53
     assert products(1000) == 14 and products(10 ** 6) == 25 and products(10 ** 9) == 41 and products(100) == 8
     assert products(90) == 9 and products(2 ** 16 + 1) == 17
     assert [pow(3, k, N) for k in range(6)] == [1, 3, 9, 27, 81, 49] and pow(3, 412, N) == 16

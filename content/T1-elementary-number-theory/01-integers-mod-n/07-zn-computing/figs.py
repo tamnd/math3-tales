@@ -13,12 +13,12 @@ def place(cx, cy, r, k, n):
 
 TEXT = {
     'en': dict(t1='The first five moves of the salt', chairs='97 chairs', evening='evening', chair='chair', t2='Fourteen products', square='squaring: 9', three='times 3: 5', t3='The weights that make 1000', on='on the scales', off='not needed',
-               t4='The two rows of the inverse', rest='remainder', times='times 36', minus='last × {}', inv='−35 is chair 62', t6='The chairs that the salt visits', yes='salt: 48 chairs', no='none: 48 chairs',
+               t4='The two rows of the inverse', rest='remainder', times='times 36', minus=('less {} times', 'the last'), inv='−35 is chair 62', t6='The chairs that the salt visits', yes='salt: 48 chairs', no='none: 48 chairs', zero='not counted',
                t5='The road of this tale', road=[('Evening 1000', 'three times each evening'), ('Halve and square', '14 products'), ('Weights', 'the binary digits'), ('Rounds of 96', 'for the exponent'),
                                                  ('Two rows', 'the inverse of 36'), ('Forty-eight', 'half of the chairs')]),
     'vi': dict(t1='Năm lần chuyển đầu tiên của lọ muối', chairs='97 ghế', evening='tối', chair='ghế', t2='Mười bốn phép nhân', square='bình phương: 9', three='nhân 3: 5', t3='Những quả cân hợp thành 1000', on='trên đĩa cân', off='không cần',
-               t4='Hai hàng để tìm nghịch đảo', rest='số dư', times='mấy lần 36', minus='trước × {}', inv='−35 là ghế 62', t6='Các ghế lọ muối ghé qua', yes='có muối: 48 ghế', no='không: 48 ghế',
-               t5='Con đường của truyện này', road=[('Tối thứ 1000', 'mỗi tối gấp ba'), ('Chia đôi, bình phương', '14 phép nhân'), ('Quả cân', 'chữ số nhị phân'), ('Vòng 96', 'dành cho số mũ'),
+               t4='Hai hàng để tìm nghịch đảo', rest='số dư', times='mấy lần 36', minus=('bớt {} lần', 'ô trước'), inv='−35 là ghế 62', t6='Các ghế lọ muối ghé qua', yes='có muối: 48 ghế', no='không: 48 ghế', zero='không tính',
+               t5='Con đường của truyện này', road=[('Tối 1000', 'mỗi tối gấp ba'), ('Chia đôi, bình phương', '14 phép nhân'), ('Quả cân', 'chữ số nhị phân'), ('Vòng 96', 'dành cho số mũ'),
                                                     ('Hai hàng', 'nghịch đảo của 36'), ('Bốn mươi tám', 'một nửa số ghế')]),
 }
 
@@ -82,7 +82,7 @@ def draw(lang, t, num):
     s.save('03', lang, t['t3'])
 
     r, c, q = STRIP
-    s = Sheet(700, 240)
+    s = Sheet(700, 254)
     s.text(12, 88, t['rest'], at='start', size=15)
     s.text(12, 148, t['times'], at='start', size=15)
     for i, (a, b) in enumerate(zip(r, c, strict=True)):
@@ -93,8 +93,9 @@ def draw(lang, t, num):
         if i > 1:
             s.path(f'M{x - 133} 52C{x - 118} 22 {x + 16} 22 {x + 29} 48', stroke=GREY if i % 2 else INK, width=1.8)
             s.poly([(x + 31, 56), (x + 25, 45), (x + 35, 44)], fill=GREY if i % 2 else INK)
-            s.text(x + 31, 190, t['minus'].format(q[i - 2]), size=14)
-    s.text(674, 222, t['inv'], at='end', bold=True)
+            s.text(x + 31, 186, t['minus'][0].format(q[i - 2]), size=14)
+            s.text(x + 31, 204, t['minus'][1], size=14)
+    s.text(674, 236, t['inv'], at='end', bold=True)
     s.save('04', lang, t['t4'])
 
     s = Sheet(700, 214)
@@ -104,8 +105,12 @@ def draw(lang, t, num):
     s = Sheet(700, 270)
     for k in range(97):
         x, y, got = 12 + 35 * (k % 14), 12 + 35 * (k // 14), k in VISITED
-        s.rect(x, y, 32, 32, ORANGE if got else '#fff', INK if k else GREY, 1.4, 5)
+        s.rect(x, y, 32, 32, ORANGE if got else '#fff', INK if k else None, 1.4, 5)
         s.text(x + 16, y + 22, k, '#fff' if got else INK if k else GREY, bold=got)
+    for x, y, d in ((12, 12, 32), (522, 176, 26)):
+        s.path(f'M{x} {y}h{d}v{d}h-{d}z', stroke=GREY, width=1.6, extra='stroke-dasharray="4 4"')
+    s.text(535, 194, 0, GREY, size=14)
+    s.text(558, 195, t['zero'], at='start', size=14, bold=True)
     s.rect(522, 88, 26, 26, ORANGE, INK, 1.4, 5)
     s.text(558, 107, t['yes'], at='start', size=14, bold=True)
     s.rect(522, 132, 26, 26, '#fff', INK, 1.4, 5)

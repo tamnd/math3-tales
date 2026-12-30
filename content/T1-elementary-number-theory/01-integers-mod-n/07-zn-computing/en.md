@@ -5,13 +5,13 @@ quote: "I was at four hundred and twelve. Then somebody asked me whether I took 
 by: "Oliver, over a cold cup"
 ---
 
-The table on the upper floor has ninety-seven chairs and one salt cellar, and both numbers are the fault of Domgrun's grandfather. He wanted no quarrel. So he made a rule. *On evening 0 the salt stands before chair 1. Whoever has it passes it on the next evening to the chair with three times his number, counted round the table.*
+The table on the upper floor has ninety-seven chairs and one salt cellar, and both numbers are the fault of Domgrun's grandfather. He wanted no quarrel over the salt. So he made a rule. *After each great feast the count begins anew. On evening 0 the salt stands before chair 1. Whoever has it passes it on the next evening to the chair with three times his number, counted round the table.*
 
 The salt goes from $1$ to $3$, $9$, $27$ and $81$. Three times $81$ is $243$, which is two rounds and $49$, so on evening $5$ it is at chair $49$. After $k$ evenings it stands on $3^k$ modulo $97$, where $3^k$ is the product of $k$ threes.
 
 ![Figure 1. The table with ninety-seven chairs and the first five moves of the salt.](figs/01-en.svg)
 
-Evening $1000$ is the evening of the great feast. Domgrun wants to have the soup carried to the right guest first, and she needs the number of his chair by tea time. Oliver sharpened a pencil and began to multiply by three. Is there a way to evening $1000$ that does not go through all the evenings before it?
+The last great feast was yesterday, so tonight is evening $0$. The next one is on evening $1000$. Domgrun wants the soup to be carried first to the guest who will have the salt then. The cards with the names are written today, and so she needs the number of his chair by tea time. Oliver sharpened a pencil and began to multiply by three. Is there a way to evening $1000$ that does not go through all the evenings before it?
 
 ## The evening in the middle
 
@@ -19,12 +19,14 @@ Suppose that somebody knew the chair of evening $500$, and let it be $a$. From t
 
 The number $125$ is odd. But evening $124$ comes from evening $62$, and then one more passing on is to be done by hand: square and multiply by three. In this way Alice went down to evening $1$, where the salt is at chair $3$, and then up again with numbers.
 
+One step, slowly. On evening $3$ the salt is at chair $27$. Evening $6$ is twice as far, so its chair is $27\cdot27=729$. That is seven rounds and $50$, for $7\cdot97=679$. Evening $7$ is one more passing on: $3\cdot50=150$, and this is chair $53$. All the other steps go like this one.
+
 | Evening | 1 | 3 | 7 | 15 | 31 | 62 | 125 | 250 | 500 | 1000 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | Step | | $a^2\cdot3$ | $a^2\cdot3$ | $a^2\cdot3$ | $a^2\cdot3$ | $a^2$ | $a^2\cdot3$ | $a^2$ | $a^2$ | $a^2$ |
 | Chair $a$ | 3 | 27 | 53 | 85 | 44 | 93 | 48 | 73 | 91 | 36 |
 
-![Figure 2. Fourteen products to evening 1000. A full arrow is a squaring, and a ring is one more passing on, times three.](figs/02-en.svg)
+![Figure 2. Fourteen products to evening 1000. Each arrow is a squaring, and a blue disc is one more passing on, times three.](figs/02-en.svg)
 
 There are nine squarings and five products with $3$, so fourteen products in place of $999$. The method is called **repeated squaring**. The evening is doubled each time, and the chair is squared. Oliver, who had looked over her shoulder, had doubled the chair as well and come from $91$ to $85$. But five hundred more evenings do not carry the salt on by $91$ chairs. They multiply it.
 
@@ -65,27 +67,27 @@ How long does such a way get? With each doubling of the evening only one or two 
 | 1 000 000 | 999 999 | 25 |
 | 1 000 000 000 | 999 999 999 | 41 |
 
-There is a trap in the shortcut that suggests itself next. Whole rounds may be left out, so why not make the $1000$ smaller first? Oliver took off ten rounds of $97$, kept evening $30$, and found chair $47$. But the evenings do not go round with the chairs. By Fermat's little theorem $3^{96}$ is $1$, so evenings may be left out in rounds of $96$. This leaves evening $40$, and there the salt is at $36$.
+There is a trap in the shortcut that suggests itself next. Whole rounds may be left out, so why not make the $1000$ smaller first? Oliver took off ten rounds of $97$, kept evening $30$, and found chair $47$. But only the chairs go in rounds of $97$. By Fermat's little theorem $3^{96}$ is $1$, so the salt is back after $96$ evenings, and evenings may be left out in rounds of $96$. This leaves evening $40$, and there the salt is at $36$.
 
 ## Locks and tests
 
-Letters on the internet are locked with such powers. With the method RSA one raises a number to a power modulo $n$, and $n$ often has about $600$ digits. The exponent may be as long. On two scales with weights this takes some $2000$ weights, and so at most $4000$ products. A computer does that before you have found your glasses. Walking would never end.
+The lock called RSA, which is used for letters on the internet, needs such powers with an exponent of perhaps $600$ digits. How many weights would Domgrun need for that? Ten doublings make $1024$, so ten weights do for about three digits, and some $2000$ weights do for all. That makes at most $4000$ products. A computer does them before you have found your glasses.
 
 Even a prime test comes out of it that is quicker than Wilson's. If $n$ is an odd prime, $2^{n-1}$ leaves $1$ at $n$. For $91$ Alice found $2^{90}\equiv64$ in nine products. So $91$ is not a prime, and she knew it without having seen a divisor. In the other direction one must be careful: $2^{340}$ does leave $1$ at $341$, and $341=11\cdot31$. Who fails the test is no prime. Who passes it may be one.
 
 ## The way back
 
-"I want the salt before my own chair at the feast," said Domgrun, "and I sit on chair $1$." Then it must start on another chair $x$, with $36x\equiv1\pmod{97}$. This is the inverse of $36$. Trying could take ninety-six products. Alice took Euclid's algorithm of the rope tale and wrote below each remainder how many times $36$ it is, up to rounds.
+"I want the salt before my own chair at the feast," said Domgrun, "and I sit on chair $1$." Then it must start on another chair $x$, with $36x\equiv1\pmod{97}$. This is the inverse of $36$. It was not too late, for the salt had not started yet. Trying could take ninety-six products. Alice took Euclid's algorithm of the rope tale and wrote below each remainder how many times $36$ it is, up to rounds.
 
 | Remainder | 97 | 36 | 25 | 11 | 3 | 2 | 1 |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | times $36$ | 0 | 1 | $-2$ | 3 | $-8$ | 27 | $-35$ |
 
-The $25$ is $97-2\cdot36$, so $-2$ times $36$. The $11$ is $36-25$, so $1-(-2)=3$ times. What is done above is done below as well. At the end $1$ is $-35$ times $36$, and $-35$ is chair $62$.
+The $25$ is $97-2\cdot36$, so $-2$ times $36$. The $11$ is $36-25$, so $1-(-2)=3$ times. What is done above is done below as well. This is called the **extended Euclidean algorithm**. At the end $1$ is $-35$ times $36$, and $-35$ is chair $62$.
 
 ![Figure 4. The two rows go down together. Each number is the last but one, less the last one times the number below.](figs/04-en.svg)
 
-This too is quick, for a remainder is less than half of the last but one. Domgrun carried the salt cellar to chair $62$ and told nobody.
+This too is quick, for a remainder is less than half of the last but one. Take $36$ after $97$: it is less than half, and the next one, $25$, is smaller still. Take $25$ after $36$: it is more than half, so it goes in only once, and what is left is less than half. Domgrun carried the salt cellar to chair $62$ and told nobody.
 
 ## The road so far
 
@@ -96,20 +98,20 @@ At tea Oliver was at evening $412$ and chair $16$. He drank with one hand. At a 
 ::: {.verse}
 **The Salt**
 
-| The salt goes on, night after night,
-|     To two, to nine, to eight.
-| It never comes to five, for spite,
-|     And five has learned to wait.
+| To one, to three, to nine it goes,
+|     And on, night after night.
+| The man on five sees, down the rows,
+|     The salt go out of sight.
 |
 | And seven looks, and ten looks too,
-|     Each evening down the row.
-| The soup is hot. The salt is due.
-|     It always answers no.
+|     Each evening, for their share.
+| The soup is hot, the salt is due
+|     On any other chair.
 :::
 
-The list knew something that the fourteen products did not. On evening $48$ the salt had been at chair $1$ again, and from there everything had repeated itself. It has seen $48$ chairs, half of the $96$ that are not chair $0$, and the guests on $5$, $7$ and $10$ have been eating soup without salt since the days of the grandfather.
+The list knew something that the fourteen products did not. On evening $48$ the salt was at chair $1$ again, and from there everything repeated itself. It sees $48$ chairs, half of the $96$ that are not chair $0$, and chair $62$ is one of them. The guests on $5$, $7$ and $10$ have been eating soup without salt since the days of the grandfather.
 
-![Figure 6. The ninety-seven chairs, written in rows. The filled ones get the salt. There are forty-eight of them, and forty-eight others wait. Chair 0 is left out of the count.](figs/06-en.svg)
+![Figure 6. The ninety-seven chairs, written in rows. The filled ones get the salt. There are forty-eight of them, and forty-eight others wait. Chair 0, with a dashed edge, is left out of the count.](figs/06-en.svg)
 
 Forty-eight and forty-eight: can that be chance? Why did the salt visit only half of the chairs?
 
@@ -147,10 +149,10 @@ How to read the signs: $a^e$ is said "a to the power e", and $e$ is the exponent
 
 ## History notes
 
-**Is there a shorter way?** Repeated squaring takes six products to $x^{15}$. Five are enough: $x^2$, $x^3$, $x^6$, $x^{12}$ and $x^{15}$, for $15=12+3$. Such a row of exponents, where each is the sum of two earlier ones, is called an addition chain. A guess of 1937 names a number of steps that is always enough for $2^n-1$, and in 2005 Neill Clift reported that it holds for all $n$ below $5{,}784{,}689$. A sharper guess says that fewer steps are never enough. He refuted this one on 1 July 2024. So the shortest way to be lazy is itself a long piece of work.
+**Is there a shorter way?** Repeated squaring takes six products to $x^{15}$. Five are enough: $x^2$, $x^3$, $x^6$, $x^{12}$ and $x^{15}$, for $15=12+3$. Such a row of exponents, where each is the sum of two earlier ones or twice an earlier one, is called an addition chain. A guess of 1937 names a number of steps that is always enough for $2^n-1$, and in 2005 Neill Clift reported that it holds for all $n$ below $5{,}784{,}689$. A sharper guess says that fewer steps are never enough. He refuted this one on 1 July 2024.
 
 *Source: Achim Flammenkamp, "Shortest Addition Chains", web page.*
 
-**Seventeen products.** Everybody who locks a letter with RSA has to raise to a public exponent. Often it is $65{,}537$. The number looks chosen by chance, but in binary digits it is $10000000000000001$, for it is $2^{16}+1$. Domgrun would need two weights only. That makes sixteen squarings and one more product. Dan Boneh pointed out in 1999 that this costs $17$ products, against roughly $1000$ for an exponent chosen at random. Someone thought of the person who has to do the sums.
+**Seventeen products.** Everybody who locks a letter with RSA has to raise to a public exponent. Often it is $65{,}537$. The number looks chosen by chance, but in binary digits it is $10000000000000001$, for it is $2^{16}+1$. Domgrun would need two weights only. That makes sixteen squarings and one more product. Dan Boneh pointed out in 1999 that this costs $17$ products, against roughly $1000$ for an exponent chosen at random.
 
 *Source: Dan Boneh, "Twenty Years of Attacks on the RSA Cryptosystem", Notices of the American Mathematical Society 46, 1999.*
