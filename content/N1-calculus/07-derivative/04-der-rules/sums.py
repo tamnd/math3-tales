@@ -53,7 +53,7 @@ if __name__ == '__main__':
     # a bicycle: 44 to 11 teeth, 2.1 metres for a turn of the wheel
     assert F(44, 11) * F(21, 10) == F(84, 10)
     # the snail wheels at 1
-    assert snail(F(101, 100)) == F(10201, 10000) and round(float(second(snail(F(101, 100)))), 4) == 1.0615
+    assert snail(F(101, 100)) == F(10201, 10000) and round(float(second(snail(F(101, 100)))), 6) == 1.06152 and round(1.001 ** 6, 6) == 1.006015
     assert [round(float((second(snail(1 + h)) - 1) / h), 3) for h in (F(1, 10), F(1, 100), F(1, 1000))] == [7.716, 6.152, 6.015]
     # at 2: 4 * 48 = 192, not 4 * 12
     assert 2 * 2 == 4 and 3 * snail(2) ** 2 == 48 and 3 * 2 ** 2 == 12 and 6 * 2 ** 5 == 4 * 48 == 192

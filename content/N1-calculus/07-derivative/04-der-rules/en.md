@@ -27,9 +27,9 @@ The strips get ten times smaller when $h$ does, but the corner gets a hundred ti
 
 $$(f\cdot g)'=f'\cdot g+f\cdot g'.$$
 
-It is true for any two functions that have a derivative at $a$. The two strips, divided by $h$, are $\frac{f(a+h)-f(a)}h\cdot g(a)$ and $f(a)\cdot\frac{g(a+h)-g(a)}h$, and they go to the two terms of the rule. The corner, divided by $h$, is the first quotient times the change $g(a+h)-g(a)$. The quotient goes to $f'(a)$, and the change goes to $0$, because by Chapter 7.3 a function with a derivative does not jump. So the corner goes to $0$.
+It is true for any two functions that have a derivative at $a$. The two strips, divided by $h$, are $\frac{f(a+h)-f(a)}h\cdot g(a)$ and $f(a)\cdot\frac{g(a+h)-g(a)}h$, and they go to the two terms of the rule. The corner, divided by $h$, is the first quotient times the change $g(a+h)-g(a)$. The quotient goes to $f'(a)$, and the change goes to $0$, because by Chapter 7.3 a function with a derivative is continuous. So the corner goes to $0$. If one side shrinks, its derivative is negative, and its strip is taken away.
 
-A sum is easier. If two hoppers pour flour into one tub, the speeds are added: $(f+g)'=f'+g'$. If one hopper is made three times as strong, the speed is three times as large: $(c\,f)'=c\,f'$ for each fixed number $c$.
+A sum is easier. If two hoppers pour flour into one tub, the speeds are added: $(f+g)'=f'+g'$. If one hopper is made three times as strong, the speed is three times as large: $(c\,f)'=c\,f'$ for each constant $c$.
 
 ::: {.verse}
 **A Little Flour**
@@ -51,19 +51,19 @@ There were $2400$ cubic centimetres of dough, and this did not change. Spread ov
 
 $$\frac1{g(a+h)}-\frac1{g(a)}=-\frac{g(a+h)-g(a)}{g(a+h)\,g(a)}.$$
 
-Divide by $h$. At the top the difference quotient of $g$ appears, and at the bottom $g(a+h)$ goes to $g(a)$, again because nothing jumps. So
+Divide by $h$. At the top the difference quotient of $g$ appears, and at the bottom $g(a+h)$ goes to $g(a)$, again because $g$ is continuous. So
 
 $$\left(\frac1g\right)'=-\frac{g'}{g^2}.$$
 
 For the dough this gives $-2400\cdot\frac{110}{1200^2}$, about $-0.18$. It loses nearly two millimetres a second. The minus sign says that it gets less, and the square at the bottom says that a dough that is already wide gets thin more slowly.
 
-![Figure 2. The thickness of 2400 cubic centimetres of dough, depending on its area. The tangent at 1200 falls gently, further left, where the dough is small, the curve is steep.](figs/02-en.svg)
+![Figure 2. The thickness of 2400 cubic centimetres of dough, depending on its area. The slope at 1200 is −1/600: so much thickness in centimetres for one square centimetre more. With 110 square centimetres more in each second this gives the −0.18 centimetres a second of the text.](figs/02-en.svg)
 
-If the upper number changes too, because somebody throws in more dough, then $\frac fg$ is the product of $f$ and $\frac1g$, and the product rule does the rest:
+If the upper number changes too, because somebody throws in more dough, then $\frac fg$ is the product of $f$ and $\frac1g$, and we use the product rule:
 
-$$\left(\frac fg\right)'=\frac{f'g-fg'}{g^2}.$$
+$$\left(\frac fg\right)'=f'\cdot\frac1g+f\cdot\left(-\frac{g'}{g^2}\right)=\frac{f'g-fg'}{g^2}.$$
 
-At the place itself $g$ must not be $0$. A dough without area has no thickness.
+In the last step the first piece got $g$ at the top and at the bottom. At the place itself $g$ must not be $0$.
 
 ## One more factor
 
@@ -73,43 +73,43 @@ $$(x^n)'=n\,x^{n-1}.$$
 
 ![Figure 3. A cube grows on three faces at once. Each face has the area x², so the derivative of x³ is 3x².](figs/03-en.svg)
 
-With sums and fixed factors this gives the derivative of every polynomial, term by term. For example, $x^3-5x^2+7x$ has the derivative $3x^2-10x+7$. No table of short times is needed any more. They have done their work once, for all functions.
+With sums and constant factors this gives the derivative of every polynomial, term by term. For example, $x^3-5x^2+7x$ has the derivative $3x^2-10x+7$. For a polynomial nobody needs a table of short times any more.
 
 ## Four times three
 
-Behind the kitchen wall stand the gears. On the axle of the water wheel sits a wheel with $48$ teeth. It drives a small one with $12$ teeth, and so this turns $4$ times as fast. On the axle of the small one sits a wheel with $36$ teeth, and that drives another one with $12$, on which the millstone sits. This turns $3$ times as fast again. Euclid lay on the wooden box above the stone. For one turn of the water wheel the stone under him made $4\cdot3=12$ turns.
+On the other side of the kitchen wall stand the gears. On the axle of the water wheel sits a wheel with $48$ teeth. It drives a small one with $12$ teeth, and so this turns $4$ times as fast. On the axle of the small one sits a wheel with $36$ teeth, and that drives another one with $12$, on which the millstone sits. This turns $3$ times as fast again. Euclid lay on the wooden box above the stone. For one turn of the water wheel the stone under him made $4\cdot3=12$ turns.
 
-![Figure 4. From the water wheel to the stone. The factors 4 and 3 are multiplied.](figs/04-en.svg)
+![Figure 4. From the water wheel to the stone. The numbers on the wheels count their teeth. The factors 4 and 3 are multiplied.](figs/04-en.svg)
 
 It could not be $4+3$, for the second pair takes *each* of the four turns and makes three of it. On a bicycle it is the same: $44$ teeth in front and $11$ behind make $4$ turns of the wheel for each turn of the pedals, and with $2.1$ metres for each turn of the wheel that is $8.4$ metres.
 
-With round wheels the factor is the same everywhere. But the miller also has two wheels for the sieve that are shaped like the shell of a snail, narrow at one place and wide at another. When the first shaft stands at $x$, the second stands at $y=x^2$. When the second stands at $y$, the third stands at $y^3$. The factor now depends on the place. At $x=1$ the first pair has the factor $2x=2$. The second shaft then stands at $1$ too, and there the second pair has the factor $3y^2=3$. Does the whole have the factor $6$?
+With round wheels the factor is the same everywhere. But the miller also has two pairs of wheels for the sieve that are shaped like the shell of a snail, narrow at one place and wide at another. Each of the three shafts carries a hand on a dial, like a clock, and the dial shows how far the shaft has turned. When the first hand points to $x$, the second points to $y=x^2$. When the second points to $y$, the third points to $y^3$. The factor now depends on the place. When the first hand points to $1$, the first pair has the factor $2x=2$. The second hand then points to $1$ too, and there the second pair has the factor $3y^2=3$. Does the whole have the factor $6$?
 
-| First shaft | Second shaft | Third shaft | Change of the third, divided by that of the first |
+| First dial | Second dial | Third dial | Change of the third, divided by that of the first |
 |---:|---:|---:|---:|
-| 1.1 | 1.21 | 1.7716 | 7.716 |
-| 1.01 | 1.0201 | 1.0615 | 6.152 |
-| 1.001 | 1.002001 | 1.0060 | 6.015 |
+| 1.1 | 1.21 | 1.771561 | 7.716 |
+| 1.01 | 1.0201 | 1.061520 | 6.152 |
+| 1.001 | 1.002001 | 1.006015 | 6.015 |
 
-![Figure 5. A piece of one tenth is stretched twice. First it gets about twice as long, then about three times as long again. For shorter pieces "about" gets better and better.](figs/05-en.svg)
+![Figure 5. A piece of one tenth is stretched twice. It gets 2.1 times as long, and then 3.7 times as long again. For shorter pieces the two numbers come nearer to 2 and 3.](figs/05-en.svg)
 
-It goes to $6$. This is the **chain rule**: for a function in a function the factors are multiplied. But look at the place. Oliver tried it at $x=2$, took both factors there, $2\cdot2=4$ and $3\cdot2^2=12$, and got $48$. Now the third shaft stands at $(x^2)^3=x^6$, and this has the derivative $6\cdot2^5=192$. What went wrong? When the first shaft stands at $2$, the second one stands at $4$. Its factor is $3\cdot4^2=48$, and $4\cdot48=192$. Each factor is taken where its own wheel stands:
+The last column goes to $6$. This is the **chain rule**: for a function in a function the factors are multiplied. But look at the place. Oliver tried it at $x=2$, took both factors there, $2\cdot2=4$ and $3\cdot2^2=12$, and got $48$. But the third hand points to $(x^2)^3=x^6$, and this has the derivative $6\cdot2^5=192$. What went wrong? When the first hand points to $2$, the second one points to $4$. There the second pair has the factor $3\cdot4^2=48$, and $4\cdot48=192$. Each factor is taken where its own hand points:
 
 $$\bigl(f(g(x))\bigr)'=f'(g(x))\cdot g'(x).$$
 
 ## When the middle wheel stands still
 
-Why is it always so? One would like to write the quotient of the whole as a product of two quotients and to cancel the change of the middle wheel. But the middle wheel may stand still while the first one turns. Then its change is $0$, and one has divided by $0$. The trembling needle of Chapter 7.3 even crosses its level again and again on the way to the hinge.
+Why is it always so? One would like to write the quotient of the whole as a product of two quotients and to cancel the change of the middle wheel. But the middle wheel may stand still while the first one turns. Then its change is $0$, and one has divided by $0$. The trembling line of Chapter 7.3 even crosses its level again and again on the way to the nail.
 
-Here the thread of Chapter 7.2 helps. Let the middle wheel stand at $b=g(a)$. For the outer function there is the slope $q(y)$ of the thread from the point $b$, and
+Here the thread of Chapter 7.2 helps. Let the middle hand point to $b=g(a)$. Put a pin into the graph of the outer function $f$ at $b$, and let $q(y)$ be the slope of the thread from there to the point $y$. Then
 
 $$f(y)-f(b)=q(y)\,(y-b).$$
 
-This holds for $y=b$ too, for then it says $0=0$. And $q$ does not jump at $b$, and has the value $f'(b)$ there. Now put $y=g(x)$ and divide by $x-a$, which is not $0$:
+When $y$ goes to $b$, these slopes go to $f'(b)$, because that is what a derivative is. So we set $q(b)=f'(b)$, and then $q$ is continuous at $b$. The equation holds for $y=b$ too, for then both sides are $0$. Now put $y=g(x)$ and divide by $x-a$, which is not $0$:
 
 $$\frac{f(g(x))-f(g(a))}{x-a}=q(g(x))\cdot\frac{g(x)-g(a)}{x-a}.$$
 
-When $x$ goes to $a$, then $g(x)$ goes to $b$, because $g$ does not jump. So the first factor goes to $q(b)=f'(b)$, and the second goes to $g'(a)$. Nothing was cancelled, and the middle wheel may stand as long as it likes.
+When $x$ goes to $a$, then $g(x)$ goes to $b$, because $g$ is continuous. So the first factor goes to $q(b)=f'(b)$, and the second goes to $g'(a)$. Nothing was cancelled, and the middle wheel may stand as long as it likes.
 
 What is it good for? The function $(1+x^2)^{10}$ is a polynomial with eleven terms if one multiplies it out. With the chain rule one looks at it from the outside: a tenth power, and in it $1+x^2$. So its derivative is $10\,(1+x^2)^9\cdot2x$.
 
@@ -120,9 +120,9 @@ What is it good for? The function $(1+x^2)^{10}$ is a polynomial with eleven ter
 ::: {.verse}
 **Beneath the Cat**
 
-| The water turns the wooden wheel,
+| The water turns the wheel outside,
 | The wheel turns something small,
-| And that turns something made of steel.
+| And that takes others for a ride.
 | The stone comes last of all.
 |
 | The small one turns four times for one,
@@ -173,6 +173,6 @@ The sign $f\circ g$ means "first $g$, then $f$", so it is read from the right. W
 
 *Source: Vitruvius, "The Ten Books on Architecture", translated by M. H. Morgan, Book X, Chapter V, Project Gutenberg.*
 
-**Rules without reasons.** In a manuscript of 21 November 1675 Gottfried Wilhelm Leibniz wrote down the rule for the derivative of a product. In the autumn of the next year he had the rule for powers, also for exponents that are fractions. He printed the rules in 1684 in the journal Acta Eruditorum, for powers, products and quotients, but without proofs. Jacob Bernoulli called the paper an enigma rather than an explanation. The sign $d$ in it is still in use: in $\frac{dy}{dx}=\frac{dy}{du}\cdot\frac{du}{dx}$ it stands six times.
+**Rules without reasons.** In a manuscript of 21 November 1675 Gottfried Wilhelm Leibniz wrote down the rule for the derivative of a product. In the autumn of the next year he had the rule for powers, also for exponents that are fractions. He printed the rules in 1684 in the journal Acta Eruditorum, for powers, products and quotients, but without proofs. Jacob Bernoulli called the paper an enigma rather than an explanation. The sign $d$ in it is still in use, as in $\frac{dy}{dx}=\frac{dy}{du}\cdot\frac{du}{dx}$.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Gottfried Wilhelm von Leibniz", MacTutor.*

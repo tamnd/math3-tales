@@ -10,17 +10,17 @@ from sums import VOLUME, second, snail
 
 TEXT = {
     'en': dict(titles=['A rectangle of dough with two strips and a corner', 'The thickness of the dough and its tangent', 'A cube that grows on three faces', 'Two pairs of gears between the water wheel and the stone', 'A short piece, stretched twice', 'The steps of the tale'],
-               first='first strip', second='second strip', corner='corner', thick='thickness (cm)', area='area (cm²)', tangent='tangent', faces='three slabs, each x · x · h',
-               teeth='teeth', stone='millstone', turns=('1 turn', '4 turns', '12 turns'), names=('on the water wheel', 'in the middle', 'under the cat'),
-               shafts=('first shaft', 'second shaft', 'third shaft'), about=('about twice as long', 'about three times as long'), road=[
+               first='first strip', second='second strip', corner='corner', thick='thickness (cm)', area='area (cm²)', tangent='slope −1/600', faces='three slabs, each x · x · h',
+               stone='millstone', turns=('1 turn', '4 turns', '12 turns'), names=('on the water wheel', 'in the middle', 'under the cat'),
+               shafts=('first dial', 'second dial', 'third dial'), about=('2.1 times as long', '3.7 times as long'), road=[
                    ('The dough', 'two strips, no corner'), ('Thinner', 'minus, and a square below'), ('One more factor', 'powers and polynomials'), ('The gears', '4 times 3 is 12'),
                    ('Snail wheels', 'each at its own place'), ('The still wheel', 'the thread, no cancelling')]),
     'vi': dict(titles=['Tấm bột chữ nhật với hai dải và một góc', 'Bề dày của tấm bột và tiếp tuyến', 'Khối lập phương lớn lên ở ba mặt', 'Hai cặp bánh răng giữa bánh xe nước và cối đá', 'Một mẩu ngắn, bị kéo giãn hai lần', 'Các bước của câu chuyện'],
-               first='dải thứ nhất', second='dải thứ hai', corner='góc', thick='bề dày (cm)', area='diện tích (cm²)', tangent='tiếp tuyến', faces='ba tấm, mỗi tấm x · x · h',
-               teeth='răng', stone='cối đá', turns=('1 vòng', '4 vòng', '12 vòng'), names=('trục bánh xe nước', 'trục giữa', 'trục dưới bụng mèo'),
-               shafts=('trục thứ nhất', 'trục thứ hai', 'trục thứ ba'), about=('dài khoảng gấp đôi', 'dài khoảng gấp ba'), road=[
+               first='dải thứ nhất', second='dải thứ hai', corner='góc', thick='bề dày (cm)', area='diện tích (cm²)', tangent='độ dốc −1/600', faces='ba tấm, mỗi tấm x · x · h',
+               stone='cối đá', turns=('1 vòng', '4 vòng', '12 vòng'), names=('trục bánh xe nước', 'trục giữa', 'trục dưới bụng mèo'),
+               shafts=('kim thứ nhất', 'kim thứ hai', 'kim thứ ba'), about=('dài gấp 2,1', 'dài gấp 3,7'), road=[
                    ('Tấm bột', 'hai dải, bỏ góc'), ('Mỏng đi', 'dấu trừ, mẫu bình phương'), ('Thêm thừa số', 'lũy thừa và đa thức'), ('Bánh răng', '4 nhân 3 là 12'),
-                   ('Bánh ốc sên', 'mỗi bánh một chỗ'), ('Bánh đứng yên', 'sợi chỉ, không giản ước')]),
+                   ('Bánh ốc sên', 'mỗi cặp một vị trí'), ('Bánh đứng yên', 'sợi chỉ, không giản ước')]),
 }
 
 
@@ -62,31 +62,26 @@ def thickness(s, lang, t, num):
     s.text(X(1400), Y(.6), t['tangent'], ORANGE, bold=True)
 
 
+def box(s, x, y, w, h, d, colour, opacity=1.0):
+    """An oblique box. Its front has the lower left corner (x, y), and d is the depth, drawn to the right and upwards."""
+    u, v = .62 * d, -.4 * d
+    s.poly([(x, y), (x + w, y), (x + w, y - h), (x, y - h)], colour, INK, 1.8, opacity)
+    s.poly([(x, y - h), (x + w, y - h), (x + w + u, y - h + v), (x + u, y - h + v)], colour, INK, 1.8, opacity * .75)
+    s.poly([(x + w, y), (x + w + u, y + v), (x + w + u, y - h + v), (x + w, y - h)], colour, INK, 1.8, opacity * .9)
+
+
 def cube(s, lang, t, num):
-    # an oblique cube with a slab on the front, on the right and on the top
-    a, d, g = 130, 62, 24
-    x, y = 120, 236
-    def face(points, colour, opacity):
-        s.poly(points, colour, INK, 1.8, opacity)
-    # the cube
-    face([(x, y), (x + a, y), (x + a, y - a), (x, y - a)], SAND, 1)
-    # slab on the top
-    top = y - a - 14
-    face([(x, top), (x + a, top), (x + a + d, top - d * .6), (x + d, top - d * .6)], BLUE, .3)
-    face([(x, top - g), (x + a, top - g), (x + a + d, top - g - d * .6), (x + d, top - g - d * .6)], BLUE, .3)
-    face([(x, top), (x + a, top), (x + a, top - g), (x, top - g)], BLUE, .45)
-    # slab on the right
-    r = x + a + 14
-    face([(r, y), (r + d, y - d * .6), (r + d, y - d * .6 - a), (r, y - a)], BLUE, .3)
-    face([(r, y), (r + g, y), (r + g, y - a), (r, y - a)], BLUE, .45)
-    face([(r + g, y), (r + g + d, y - d * .6), (r + g + d, y - d * .6 - a), (r + g, y - a)], BLUE, .3)
-    # slab in front, moved to the left
-    q = 46
-    face([(x - q - g / 2, y + 16), (x - q + a - g / 2, y + 16), (x - q + a - g / 2, y + 16 - a), (x - q - g / 2, y + 16 - a)], BLUE, .4)
-    s.text(x - q + 13, y + 22 - a / 2, 'x · x', bold=True, size=15)
-    s.text(430, 90, t['faces'], at='start', bold=True)
-    s.text(430, 128, '(x³)′ = x² + x² + x²', at='start', size=18)
-    s.text(430, 162, '= 3x²', at='start', size=18)
+    a, g, x, y = 112, 20, 130, 214
+    slab = '#a9c1ec'
+    box(s, x, y, a, a, a, SAND)
+    box(s, x, y - a - 24, a, g, a, slab)
+    box(s, x + a + 26, y, g, a, a, slab)
+    box(s, x - 82, y + 53, a, a, g, slab)
+    for px, py, words in ((x + a / 2 + 22, y - a / 2 + 4, 'x³'), (x - 82 + a / 2, y + 58 - a / 2, 'x · x')):
+        s.text(px, py, words, bold=True)
+    s.text(430, 110, t['faces'], at='start', bold=True)
+    s.text(430, 148, '(x³)′ = x² + x² + x²', at='start', size=18)
+    s.text(430, 182, '= 3x²', at='start', size=18)
 
 
 def gear(s, cx, cy, r, teeth, colour, turn=0.0):
@@ -96,7 +91,8 @@ def gear(s, cx, cy, r, teeth, colour, turn=0.0):
             w = 2 * pi * (k + part + turn) / teeth
             points.append((cx + rad * cos(w), cy + rad * sin(w)))
     s.poly(points, colour, INK, 1.5)
-    s.dot(cx, cy, INK, 4)
+    if teeth > 12:
+        s.dot(cx, cy, INK, 4)
 
 
 def gears(s, lang, t, num):
@@ -108,13 +104,10 @@ def gears(s, lang, t, num):
     s.add('</g>')
     gear(s, 244, y, 24, 12, '#b9c9ee', .5)
     gear(s, 244 + 72 + 24, y, 24, 12, '#b9c9ee', .14)
-    s.text(78, y + 6, f'48 {t["teeth"]}')
-    s.text(262, y - 40, f'36 {t["teeth"]}', size=15)
-    s.text(196, y - 100, f'12 {t["teeth"]}', at='start', size=15)
-    s.line(214, y - 94, 240, y - 22, GREY, 1.5)
-    s.text(344, y - 38, f'12 {t["teeth"]}', at='start', size=15)
+    for x, dy, n in ((78, 0, 48), (244, 52, 36), (244, 0, 12), (340, 0, 12)):
+        s.text(x, y + dy + 6, n, bold=True, size=16)
     # the axle of the stone, and the cat on its box
-    s.line(344, y, 470, y + 30, '#7a5a3c', 6)
+    s.line(369, y, 470, y, '#7a5a3c', 7)
     s.rect(470, y - 14, 180, 78, SAND, INK, 2, 6)
     s.rect(490, y + 14, 140, 36, PALE, INK, 1.5, 4)
     s.text(560, y + 38, t['stone'])
@@ -149,7 +142,7 @@ def road(s, lang, t, num):
 
 
 def draw(lang, t, num):
-    for i, (picture, h) in enumerate(((dough, 262), (thickness, 296), (cube, 268), (gears, 288), (stretch, 236), (road, 215))):
+    for i, (picture, h) in enumerate(((dough, 262), (thickness, 296), (cube, 282), (gears, 288), (stretch, 236), (road, 215))):
         s = Sheet(700, h)
         picture(s, lang, t, num)
         s.save(f'{i + 1:02d}', lang, t['titles'][i])
