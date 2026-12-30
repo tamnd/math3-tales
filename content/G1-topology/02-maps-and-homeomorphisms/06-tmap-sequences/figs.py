@@ -8,27 +8,27 @@ GREEN = '#3d7a4a'
 
 TEXT = {
     'en': dict(sugar='sugar', stop='stop {}', big='six times as large', candle='candle', road1='the road of the ant', wall='the wall', wallmarks='metres on the wall', stops='stops',
-               v='1.  V on the wall is given', u='2.  back: f⁻¹(V) on the road', n='3.  the ant is in it from stop 6 on', w='4.  so her shadow is in V', road='road', time='time', place='place', looks='the looks of Alice', at2='here he is at 2',
-               none='no look in here', rows=['only ∅ and the line', 'the usual sets', 'all but numbered points', 'all sets'], walks='walks', sleeps='sleeps', yes='arrives', no='does not', key='open set', keystop='a stop of the ant',
-               rings='rings round x', out='the images stay outside V', way=[('A sequence', 'stop after stop'), ('It arrives', 'in every open set'), ('Continuous?', 'the image arrives'), ('One bad witness', 'the map is torn'), ('No witness', 'proves nothing yet'), ('Numbered rings', 'then it is a proof')],
+               v='1.  V on the wall is given', u='2.  back: f⁻¹(V) on the road', n='3.  the ant is in it from stop 6 on', w='4.  so her shadow is in V', road='road', scale='the road is drawn twice as large', off='{} away', time='time', place='place', looks='the looks of Alice', at2='here he is at 2',
+               none='no look in here', rows=['only ∅ and the line', 'the usual sets', 'numbered points left out', 'all sets'], walks='walks', sleeps='sleeps', yes='arrives', no='does not', key='open set', keystop='a stop of the ant',
+               rings='rings round x', out='the images stay outside V', no_='no', yes_='yes', way=[('A sequence arrives', 'at a point x'), ('Its images too?', 'at the point f(x)'), ('A witness', 'the map is torn'), ('Never a witness', 'whatever the sequence'), ('Rings are numbered', 'the map is continuous'), ('No such rings', 'this proves nothing')],
                titles=['A road with the stops 1, 1/2, 1/4, 1/8 before the sugar and a ring of radius 0.5. Below, larger, a ring of radius 0.1.',
                        'A candle, the road of the ant and the wall seen from above. Rays go from the candle through the ant and the sugar to the marks 1, 2 and 3.',
                        'Two lines. On the wall the piece from 2.9 to 3.1, on the road the piece 0.05 to both sides of the sugar, and the stops with their shadows.',
                        'Graph of the second postman with the looks at 1, 1.5, 1.67, 1.75 and so on. The strip from 3.5 to 4.5 holds none of them.',
                        'Four rows with the same road and stops. The painted open set is the whole line, an interval, the line without the stops, and the sugar alone.',
                        'Dashed rings round x with one point in each. Their images lie outside the dashed ring V round f(x).',
-                       'Six boxes: a sequence, it arrives, continuous, one bad witness, no witness, numbered rings.']),
-    'vi': dict(sugar='viên đường', stop='trạm {}', big='to gấp sáu lần', candle='nến', road1='con đường của kiến', wall='bức tường', wallmarks='mét trên tường', stops='trạm',
-               v='1.  cho trước V trên tường', u='2.  trở về: f⁻¹(V) trên đường', n='3.  kiến ở trong từ trạm 6', w='4.  nên bóng ở trong V', road='con đường', time='giờ', place='vị trí', looks='những lần Alice nhìn', at2='lúc 2 giờ ông ở đây',
-               none='không lần nào ở đây', rows=['chỉ ∅ và cả đường', 'các tập quen thuộc', 'bỏ sót điểm đánh số', 'tất cả các tập'], walks='kiến đi', sleeps='kiến ngủ', yes='tới nơi', no='không tới', key='tập mở', keystop='một trạm của kiến',
-               rings='các vòng quanh x', out='ảnh đều ở ngoài V', way=[('Một dãy', 'trạm nối trạm'), ('Tới nơi', 'vào mọi tập mở'), ('Liên tục?', 'ảnh cũng tới nơi'), ('Một nhân chứng', 'ánh xạ bị rách'), ('Thiếu nhân chứng', 'chưa chứng minh gì'), ('Vòng đánh số', 'khi ấy là chứng minh')],
-               titles=['Con đường với các trạm 1, 1/2, 1/4, 1/8 trước viên đường và vòng bán kính 0,5. Bên dưới, vẽ to hơn, là vòng bán kính 0,1.',
-                       'Cây nến, con đường của kiến và bức tường nhìn từ trên. Các tia đi từ nến qua kiến và viên đường đến vạch 1, 2 và 3.',
-                       'Hai đường thẳng. Trên tường là quãng từ 2,9 đến 3,1, trên đường là quãng 0,05 về hai phía viên đường, cùng các trạm và bóng.',
+                       'A chart. A sequence arrives. If its images do not, it is a witness and the map is torn. If no sequence is ever a witness, the map is continuous where round each point there are numbered rings, and otherwise nothing is proved.']),
+    'vi': dict(sugar='viên đường', stop='trạm {}', big='to gấp sáu lần', candle='nến', road1='lối đi của kiến', wall='bức tường', wallmarks='mét trên tường', stops='trạm',
+               v='1.  cho trước V trên tường', u='2.  trở về: f⁻¹(V) trên lối đi', n='3.  kiến ở trong từ trạm 6', w='4.  nên bóng ở trong V', road='lối đi', scale='lối đi vẽ to gấp đôi tường', off='cách {}', time='giờ', place='vị trí', looks='những lần Alice nhìn', at2='lúc 2 giờ ông ở đây',
+               none='không lần nào ở đây', rows=['chỉ ∅ và cả đường thẳng', 'các tập quen thuộc', 'chỉ bỏ điểm đánh số được', 'tất cả các tập'], walks='kiến đi', sleeps='kiến ngủ', yes='tới nơi', no='không tới', key='tập mở', keystop='một trạm của kiến',
+               rings='các vòng quanh x', out='ảnh đều ở ngoài V', no_='không', yes_='có', way=[('Một dãy tới nơi', 'tới một điểm x'), ('Ảnh cũng tới chứ?', 'tới điểm f(x)'), ('Một nhân chứng', 'ánh xạ bị rách'), ('Không có nhân chứng', 'dù lấy dãy nào'), ('Có vòng đánh số', 'ánh xạ liên tục'), ('Không có vòng ấy', 'chưa chứng minh được gì')],
+               titles=['Lối đi với các trạm 1, 1/2, 1/4, 1/8 trước viên đường và vòng bán kính 0,5. Bên dưới, vẽ to hơn, là vòng bán kính 0,1.',
+                       'Cây nến, lối đi của kiến và bức tường nhìn từ trên. Các tia đi từ nến qua kiến và viên đường đến vạch 1, 2 và 3.',
+                       'Hai đường thẳng. Trên tường là quãng từ 2,9 đến 3,1, trên lối đi là quãng 0,05 về hai phía viên đường, cùng các trạm và bóng.',
                        'Đồ thị của người đưa thư thứ hai với những lần nhìn lúc 1; 1,5; 1,67; 1,75 và tiếp nữa. Dải từ 3,5 đến 4,5 không chứa lần nào.',
-                       'Bốn hàng với cùng con đường và các trạm. Tập mở được tô là cả đường thẳng, một khoảng, đường thẳng bỏ các trạm, và riêng viên đường.',
+                       'Bốn hàng với cùng lối đi và các trạm. Tập mở được tô là cả đường thẳng, một khoảng, đường thẳng bỏ các trạm, và riêng viên đường.',
                        'Các vòng nét đứt quanh x, mỗi vòng có một điểm. Ảnh của các điểm nằm ngoài vòng nét đứt V quanh f(x).',
-                       'Sáu ô: một dãy, tới nơi, liên tục, một nhân chứng, thiếu nhân chứng, vòng đánh số.']),
+                       'Sơ đồ. Một dãy tới nơi. Nếu ảnh của dãy không tới thì đó là nhân chứng và ánh xạ bị rách. Nếu không dãy nào là nhân chứng thì ánh xạ liên tục khi quanh mỗi điểm có các vòng đánh số, còn không thì chưa chứng minh được gì.']),
 }
 
 
@@ -139,7 +139,8 @@ def back(t, num):
     s.text(o, top - 30, '3', size=15)
     s.text(o, low + 28, '0', size=15)
     for d, words in ((.05, num(.05, 2)), (-.05, num(.05, 2))):
-        s.text(x(d), low + 52, words, size=14)
+        s.text(x(d), low + 52, t['off'].format(words), size=14)
+    s.text(486, 282, t['scale'], at='start', size=14, italic=True)
     for i, k in enumerate('vunw'):
         s.text(486, 72 + 50 * i, t[k], at='start', size=14)
     return s
@@ -192,7 +193,7 @@ def lists(t, num):
             else:
                 s.dot(x, y, ORANGE, 4 if n < 6 else 2.5)
         s.dot(o, y, INK, 5)
-        s.text(o, y - 20, '0', size=14) if i in (0, 2) else s.text(o + 12, y - 16, '0', size=14)
+        s.text(o, y - 20, '0', size=14)
         s.text(556, y + 5, t['yes'] if i < 2 else t['no'], size=14, colour=GREEN if i < 2 else INK, bold=i < 2)
         s.text(646, y + 5, t['yes'], size=14, colour=GREEN, bold=True)
         s.line(14, y + 36, 686, y + 36, PALE, 1)
@@ -232,9 +233,30 @@ def witness(t, num):
     return s
 
 
+def chart(s, boxes, links, w=196, h=62):
+    """Boxes with a title and a short line at (x, y), and arrows between them. An arrow leaves on the side that looks at the other box."""
+    for x, y, fill, (title, line) in boxes:
+        s.rect(x, y, w, h, fill, INK, r=9)
+        s.text(x + w / 2, y + 26, title, bold=True)
+        s.text(x + w / 2, y + 47, line, size=14)
+    for i, j, words in links:
+        (x1, y1), (x2, y2) = boxes[i][:2], boxes[j][:2]
+        if y1 == y2:
+            right = x2 > x1
+            a, b = (x1 + w + 4, x2 - 4) if right else (x1 - 4, x2 + w + 4)
+            s.arrow(a, y1 + h / 2, b, y2 + h / 2, INK, 2)
+            s.text((a + b) / 2, y1 + h / 2 - 9, words, size=14, bold=True)
+        else:
+            a, b = (y1 + h + 4, y2 - 4) if y2 > y1 else (y1 - 4, y2 + h + 4)
+            s.arrow(x1 + w / 2, a, x2 + w / 2, b, INK, 2)
+            s.text((x1 + x2 + w) / 2 + 12, (a + b) / 2 + 5, words, at='start', size=14, bold=True)
+
+
 def road(t, num):
-    s = Sheet(700, 212)
-    s.road(t['way'], w=214)
+    s = Sheet(700, 312)
+    at = [(257, 14), (257, 126), (12, 126), (502, 126), (257, 238), (502, 238)]
+    chart(s, [(x, y, PALE if i in (2, 4, 5) else SAND, words) for i, ((x, y), words) in enumerate(zip(at, t['way'], strict=True))],
+          [(0, 1, ''), (1, 2, t['no_']), (1, 3, t['yes_']), (3, 4, ''), (3, 5, '')], w=186)
     return s
 
 
