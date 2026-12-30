@@ -1,244 +1,169 @@
 ---
 title: The Miller Reads It Backwards
+form: 2
+quote: "Everybody asks when I will be full. Nobody asks whether I would like to be."
+by: "The tenth sack, still empty"
 ---
 
-::: sofar
-**The story so far.** The first new paddle broke, because the wheel stood still and then had to run all at once. So the gate must open slowly. The children and the wheelwright built a train of toothed wheels for it, and it works: one centimetre for each number, and at ten a peg stops it. The town below the mountain has flour until Sunday. And today comes the sledge, which waits for ten minutes and no longer.
+In thirty years nobody had asked the miller how many sacks she fills in an hour. They come to the window and say: "One more, please. How long will it take?" For thirty years she had answered "Not long", and people had missed coaches, dinners and one wedding. Now a driver stood at the window in the snow. His sledge was to leave in $25$ minutes. On it lay nine full sacks, and he wanted a tenth.
+
+The miller opened her book. Since she opened the gate finger by finger, the stone turned faster all day long, and on the left stood the hours and on the right the sacks. After $t$ hours there were $\frac{t^2}4$ sacks. "There is everything in it," she said, "but the wrong way round." She laid her finger on the right column and moved it to the left. *How does one get from a speed in sacks an hour to the time for one sack?*
+
+## The book from right to left
+
+From left to right the book is a function $f$: one puts in the hour and gets the sacks. From right to left it is one too. One puts in the sacks and gets the hour. This is the **inverse function** of Chapter 6. We call it $g$ here.
+
+| Hours $t$ | Sacks $f(t)=\frac{t^2}4$ |
+|---:|---:|
+| 2 | 1 |
+| 4 | 4 |
+| 6 | 9 |
+| 8 | 16 |
+
+Nine sacks belong to the hour six, so $f(6)=9$ and $g(9)=6$. In general the hour for $s$ sacks is $g(s)=2\sqrt s$.
+
+![Figure 1. The same book, read in two directions. The orange way starts at the sacks.](figs/01-en.svg)
+
+At the hour $6$ the stone has the speed $f'(6)=\frac62=3$ sacks an hour. If three sacks come in one hour, then one sack needs a third of an hour, and that is $20$ minutes. One must turn the number over, together with its unit: from sacks an hour we get hours a sack.
+
+## Thirteen minutes
+
+Oliver had been faster. He knew that $f'(t)=\frac t2$. The driver had nine sacks, so he put in nine and got $4.5$ sacks an hour. Turned over, that is a good thirteen minutes. "Thirteen minutes," he called out of the window, and the driver took off one boot and began to warm his foot.
+
+After thirteen minutes the sack was only two thirds full. After $19\frac12$ minutes it was tied up, and the driver had two warm feet and one cold boot. What had gone wrong? Nine was the number of the *sacks*. But $f'$ wants to be asked for an *hour*. At the hour nine the stone would make $4.5$ sacks an hour, only it was not that late yet.
+
+![Figure 2. What thirteen minutes give: a sack that is two thirds full. After nineteen and a half it is full, and the sledge can still leave in time.](figs/02-en.svg)
+
+So the way goes like this: from the nine sacks *back* to the hour six, there read the speed $3$, and turn this over.
+
+The $20$ minutes are not exact either. The stone gets faster while the sack is filled, so the tenth sack needs a little less, and the ninth had needed a little more, $20.6$ minutes. But for a small part $k$ of a sack it fits better and better:
+
+| Sack, a part $k$ | Time for it, divided by $k$ |
+|---:|---:|
+| 1 | 19.47 minutes |
+| 0.1 | 19.94 minutes |
+| 0.01 | 19.99 minutes |
+
+::: {.verse}
+**One Sack More**
+
+| Three sacks an hour leave the stone,
+| So how long lasts just one?
+| A third part of an hour alone,
+| And then the sack is done.
+|
+| But ask the clock and not the pile
+| How fast the stone now turns.
+| Nine sacks, six hours: all the while
+| It's six from which one learns.
 :::
 
-On Friday morning a sledge with two horses stood in the yard, and it had a clock. The clock hung on a pole beside the driver's seat, where nobody could fail to see it. Below it was painted: EDMUND & SONS, WAITING.
+## Up becomes across
 
-"The first ten minutes are free," said Edmund from under a fur hat, and he set the hand to nought. "After that it's two crowns for each half hour begun."
+We can see all this without a stone. The graph of $f$ has the hours across and the sacks up. The graph of $g$ has the sacks across and the hours up. It is the same curve, and only the two axes have changed places. That is a reflection in the slanted line $y=x$. A small triangle under the tangent that goes $1$ across and $3$ up in one picture goes $3$ across and $1$ up in the other.
 
-They carried out what was left from the time before the wheel broke. It was three sacks, and that took one minute.
+![Figure 3. On the left the sacks by the hours, on the right the hours by the sacks. The triangle is the same one, turned over.](figs/03-en.svg)
 
-"Three!" said Edmund. "I've room for thirty."
+So the slope $m$ becomes the slope $\frac1m$, first for lines through two points and then for the tangent. This is how it looks as a calculation. Let $b=f(a)$, and let $b$ change by a small $k\ne0$. Then the hour changes from $a$ to $a+h$, where $f(a+h)=b+k$. So $k=f(a+h)-f(a)$, and
 
-"Tomorrow," said the miller. "Tomorrow the wheel turns, and then there'll be flour."
+$$\frac{g(b+k)-g(b)}k=\frac h{f(a+h)-f(a)}.$$
 
-"Then I'll come tomorrow. At what time?" He licked his pencil. "I need a time. If I come too soon I have to wait, and you know what I'm like when I wait."
+On the right stands the difference quotient of $f$, turned over. When $k$ goes to $0$, then $h$ goes to $0$ too, for $g$ has no jump. So the quotient of $f$ goes to $f'(a)$, and the whole, which is one divided by it, goes to $\frac1{f'(a)}$:
 
-"And if we're loading?" asked Alice.
+$$g'(b)=\frac1{f'(a)}\qquad\text{with }b=f(a).$$
 
-"Loading isn't waiting. As soon as a sack lies on the sledge, the hand goes back to nought."
+The left side is asked at $b$, the right side at $a$. That was the whole matter of the thirteen minutes.
 
-"So if a new sack comes every ten minutes, you don't cost anything?"
+## Three bad days
 
-"That has happened," said Edmund. "It was a sad day."
+The calculation used three things without a word about them, and there is a bad day for each of them.
 
-## The first day of a wheel
+On the first bad day somebody carries sacks *back* to the mill cart. At noon there were nine sacks, then seven, and later nine again. To the question "At what hour were there nine?" there are two answers, and the book cannot be read from right to left at all. So $f$ must go strictly in one direction, always up or always down.
 
-The miller fetched her flour book. It was as thick as a loaf, and she had to go back a long way in it, to the first day of the old wheel.
+On the second bad day a neighbour puts down three sacks at once. The number leaps from nine to twelve. Now nobody can say when there were eleven, for this never happened. So $f$ must have no jump. If $f$ is continuous on an interval and strictly goes one way, then by Chapter 6 $g$ is defined on an interval too, and is continuous. That is where we got our "$h$ goes to $0$".
 
-"A new wheel's stiff," she said. "So is a new stone. In the first hour hardly anything comes, and then it comes, and then you can't tie the sacks fast enough. There. I wrote down how many there were, every time it struck the hour."
+The third bad day is every day, in the morning. At the hour $0$ the stone stands still, $f'(0)=0$. How long does a sack take at this speed? $\frac10$ is not a number. The first hundredth of a sack takes $\frac15$ of an hour, so at this pace a sack would take $20$ hours. With the first ten-thousandth it would be $200$ hours. In the mirror the flat start becomes a wall. The graph of $\sqrt s$ stands upright at $0$, and there is no derivative. The same happened with the crack in the plate in Chapter 7.3, for the cube root is the inverse of $x^3$, and $x^3$ is flat at $0$. So $f'(a)$ must not be $0$.
 
-| Struck | 8.00 | 9.00 | 10.00 | 11.00 | 12.00 |
-|---|---|---|---|---|---|
-| Hours since the start | 0 | 1 | 2 | 3 | 4 |
-| Sacks | 0 | 1 | 4 | 9 | 16 |
+![Figure 4. Three bad days: two hours for nine sacks, no hour for eleven, and a flat start that becomes a wall in the mirror.](figs/04-en.svg)
 
-"That's the cork," said Oliver. "Only ten times as much. After $t$ hours there are $t\cdot t$ sacks."
+::: {.verse}
+**In the Mirror**
 
-"I don't care what it is," said the miller. "I want to know how long *one* takes. Say he's standing here and four sacks are on. How long until the fifth? If it's more than ten minutes, he's too early."
-
-The hand of the clock stood at three.
-
-"I can do that," said Oliver. "Two strips, both the same, that was yesterday. So the speed of $t\cdot t$ is $2t$. At four that makes eight. Eight sacks an hour! Then one takes an eighth of an hour, and that's seven and a half minutes." He beamed. "He can come when there are four."
-
-Edmund wrote down a four. He did it so gladly that Alice looked at the book again.
-
-The miller was counting on her fingers. "At ten o'clock there were four," she said. "At eleven there were nine. That's five sacks in the hour. If the fifth took seven and a half minutes, and those after it came faster still, I'd have had more than eight of them. I had five. I tied them myself."
-
-Something was wrong, and it was neither the book nor the miller.
-
-Do you want to look for it? There are four sacks on the sledge. What time is it then? How fast do the sacks come at that time? And how many minutes does one more take?
-
-## The sheet at the window
-
-The miller did not calculate. She took a sheet of the thin paper that she lays under her loaves, put it on the table and drew the day on it: the hours along the bottom, the sacks up the side, a dot for each stroke of the hour and a line through the dots.
-
-Then she turned the sheet on its side and round to its back, and held it against the window.
-
-"What are you doing?" asked Oliver.
-
-"I'm reading it backwards. I always do. When a sack's empty I turn it inside out and shake it, and then the letters are the wrong way round. After thirty years you can read FLOUR from behind as well as from the front."
-
-The light came through the paper. It was the same line. But now the sacks went along the bottom, and the hours went up the side.
-
-"Four sacks," said the miller. Her finger went along the bottom to four, and from there up to the line. "Two hours. There you are. When there are four, it's ten o'clock."
-
-"Hold it still," said Alice. She laid the wheelwright's ruler along the line, just at that place, as they had learned to do on Tuesday. "From the front, please."
-
-From the front the ruler went up steeply. For one hour along it went up four sacks.
-
-"And now from behind." Nobody had touched the ruler. It lay where it had lain. But now it went up gently. For four sacks along it went up one hour.
-
-"Four sacks in an hour, or an hour for four sacks," said Alice. "That's the same. So one sack is a quarter of an hour."
-
-"Fifteen minutes," said the miller. "*That's* what it was."
-
-![Figure 1. The same sheet from the front and from behind. At the front the hours go along and the sacks go up, and the ruler rises by four for each one. From behind they have changed places, and it rises by one for each four.](figs/1-sheet.svg)
-
-"One over four," said Oliver slowly. "I had one over eight. But I was at four as well!"
-
-"At four *what*?"
-
-He looked at the front of the sheet, along the bottom, where his four was. Over it stood sixteen sacks. "At four hours," he said. "I went to twelve o'clock. The sledge has four sacks on it, so it's ten, and I go and look at noon!"
-
-"The sheet from behind is called the inverse function," said the professor. "From the front you give it an hour, and it gives you sacks. From behind you give it sacks, and it gives you the hour. Its speed is one over the other speed. But both of them at the same dot."
-
-Edmund crossed out his four.
-
-## From nine on
-
-The hand stood at six.
-
-"One sack in ten minutes," said Oliver, and this time he kept his finger on the paper. "That's a sixth of an hour. So on the *front* there must be six sacks an hour. $2t$ is six when $t$ is three. Three hours. And after three hours there are..." His finger went up to the line, and across. "Nine. When there are nine sacks, the next one takes ten minutes."
-
-"A bit less," said Alice. "While you fill it, the stone gets faster."
-
-"And the one after that?"
-
-"Less again."
-
-| Sacks there | Hours | Sacks an hour | One more takes, by the ruler | By the rule |
-|---|---|---|---|---|
-| 1 | 1 | 2 | 30 minutes | 24.9 |
-| 4 | 2 | 4 | 15 minutes | 14.2 |
-| 9 | 3 | 6 | 10 minutes | 9.7 |
-| 16 | 4 | 8 | 7.5 minutes | 7.4 |
-
-"So from nine on he can stand here until his sledge is full," said the miller, "and it costs me nothing at all."
-
-"Three hours after the start," said Edmund. He did not look happy. "And when does it start?"
-
-"At 9.14," said the miller. "That's where it stopped, and that's where it goes on. The clock's been saying so all week."
-
-"So I come at 12.14," said Edmund, and he wrote it down.
-
-![Figure 2. The sheet from behind. With nine sacks the ruler is flatter than with four, so one more sack takes less time. At the very beginning it stands upright.](figs/2-back.svg)
-
-## The first spoonful
-
-"And if I came at the beginning?" asked Edmund. He asked it only out of love for the subject. "When there's nothing there yet? How long would I wait then?"
-
-"An hour," said the miller. "The first sack took an hour."
-
-But Alice had already moved the ruler to the start of the line. From the front it lay flat on the bottom. In the first instant no flour comes at all: the speed is nought. Then she looked from behind. There the ruler stood upright like a post.
-
-"One over nought," said Oliver, and stopped.
-
-"I'll take less than a sack," said Alice. "The first hundredth of one. A spoonful or two. When was that there?" They worked it out. After a tenth of an hour, because a tenth of a tenth is a hundredth. "So a hundredth took six minutes. If it went on like that, a whole sack would take ten hours."
-
-"And the first ten-thousandth?"
-
-"Thirty-six seconds. If *that* went on, a sack would take a hundred hours."
-
-"It gets longer and longer," said Oliver, "and it doesn't close in on anything. There's no number."
-
-"There's one on the front," said Alice. "It's nought. But behind it there isn't one."
-
-"So you may turn the sheet round wherever you like," said the professor, "as long as the line isn't lying flat."
-
-Edmund was still looking at the ruler that stood upright. "A hundred hours," he said softly. "That's two hundred half hours." Then he saw that the hand of his clock was at ten, and he sat up. "Time! Now it begins to..."
-
-The miller laid a loaf of bread on the sledge.
-
-"Loading," she said.
-
-Edmund looked at the loaf for a while. Then he turned the hand back to nought, took up the reins and drove away, before it could happen to him again.
-
-![Figure 3. Loading is not waiting. The clock on the pole goes back to nought for a loaf as well.](figs/3-loaf.svg)
-
-::: {.play #flour-from-behind}
-![](figs/play-still.svg)
-
-**How long does one more sack take?** Put the ruler at the right place on the line, turn the sheet round, and read. Can the sledge wait for ten minutes, or is it too early? One round is about a different mill, and for its book nobody can write down the hours by a rule. In the last round there is nothing on the sledge yet. On paper, draw the line of $t\cdot t$ on thin paper, turn it on its side and over, and hold it against a window.
+| The mirror makes of three for one
+| A gentle one for three.
+| But where the curve has not begun
+| To climb, what will it be?
+|
+| The flat place in the mirror's face
+| Stands upright like a wall.
+| No number measures such a place.
+| It has no slope at all.
 :::
+
+## All roots at once
+
+What is this good for, if one does not sell flour? In Chapter 7.1 we needed a trick for the square root. Now each root comes of itself. The function $x^n$ goes strictly up for $x>0$, and its derivative $n\,x^{n-1}$ is not $0$ there. Its inverse is the $n$-th root. At $y$ we go back to $x=\sqrt[n]y$, take the slope there and turn it over:
+
+$$\bigl(\sqrt[n]y\bigr)'=\frac1{n\,\bigl(\sqrt[n]y\bigr)^{n-1}}=\frac1n\,y^{\frac1n-1}.$$
+
+For example, the cube root has at $8$ the derivative $\frac1{3\cdot2^2}=\frac1{12}$. The last form looks like the power rule with the exponent $\frac1n$. With the chain rule of Chapter 7.4 it then holds for all fractions: $x^{\frac pq}$ is the $p$-th power of a $q$-th root, and for $x>0$ we get $(x^r)'=r\,x^{r-1}$ for each rational number $r$.
+
+## The grandmother's book
+
+On the shelf there was a second book, from the miller's grandmother. She did not start with a standing stone, and she opened the gate more boldly. After $t$ hours she had $t+t^3$ sacks. When did she have $s$ of them? One would have to solve $t+t^3=s$ for $t$, and there is no simple formula for that. Oliver was about to put the book back.
+
+But who needs the formula? We ask at two sacks. One hour gives $1+1=2$, so $g(2)=1$. The speed there is $1+3\cdot1^2=4$ sacks an hour. So $g'(2)=\frac14$, a quarter of an hour for a sack. We know one single value of $g$, and yet we have its slope there.
+
+![Figure 5. The grandmother's book. We go from 2 sacks back to 1 hour, and there the slope is 4. At the hour 2 it would be 13, but nobody asked for that.](figs/05-en.svg)
+
+Who puts in two here gets $1+3\cdot2^2=13$ and promises a sack in under five minutes. The driver had put his boot on again and wanted to know no more about it.
+
+| Asked at | Back to the hour | Speed there | Time for a sack |
+|---|---:|---:|---:|
+| 9 sacks, the miller | 6 | 3 | $\frac13$ hour |
+| 2 sacks, the grandmother | 1 | 4 | $\frac14$ hour |
+| 0 sacks, the miller | 0 | 0 | no number |
+
+In Chapter 16 two famous functions will be read backwards in this way, and their derivatives will be $\frac1y$ and $\frac1{1+y^2}$. Neither of them will need a new trick.
+
+## The road so far
+
+![Figure 6. From the window to the grandmother's book.](figs/06-en.svg)
+
+The tenth sack lay on the sledge five minutes before the time. Next to it sat Professor Abel, who wanted to go down to the town, with a cup of tea that the miller had filled to the brim. When the sledge started, half of the tea jumped into his lap. Later they went much faster, over the flat fields, and the rest of the tea lay in the cup as still as in a cupboard. "So it was not the speed," said the professor and looked at his trousers. What was it then?
 
 ## The mathematical secret
 
-> **The derivative of the inverse.** Let $f$ be continuous and always increasing (or always decreasing) on an open interval, and let $g$ be its inverse function. If $f$ has a derivative at $a$ and $f'(a)\neq0$, then $g$ has one at $b=f(a)$, and $g'(b)=\dfrac1{f'(a)}=\dfrac1{f'(g(b))}$.
+> **Theorem (derivative of the inverse function).** Let $f$ be continuous and strictly monotone on an open interval, and let $g$ be its inverse function. If $f$ is differentiable at $a$ and $f'(a)\ne0$, then $g$ is differentiable at $b=f(a)$, and
+> $$g'(b)=\frac1{f'(a)}=\frac1{f'(g(b))}.$$
+>
+> **Roots and powers.** For each rational number $r$ and each $x>0$,
+> $$(x^r)'=r\,x^{r-1}.$$
 
-To turn the sheet on its side and round to its back is to swap the two axes. The point $(2,4)$ becomes the point $(4,2)$. For each ruler through two points of the line, the rise and the way along change places, so $m$ becomes $1/m$. The tangent is what such rulers close in on, and it does the same.
+"Strictly monotone" means: always up or always down, without a place where the value stays the same. In the last form of the first line the way of the driver can be read from the inside to the outside: from $b$ back to $g(b)$, there take $f'$, and then turn it over.
 
-Look at where the derivative of $f$ is taken: at $a=g(b)$, not at $b$. For four sacks this is $f'(2)=4$. Oliver took $f'(4)=8$. It is the same care as with the lemon on Thursday. Ask a wheel about its own turns.
+## Alice's notebook
 
-The miller's book is $f(t)=t^2$ for $t>0$, and from behind it is the square root:
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Inverse function | The book from right to left | "When?" instead of "How much?" |
+| Slope $\frac1m$ | The triangle that is turned over | The speed of the inverse |
+| The right place | The driver with one boot | Go back to $a$ first, then take $f'(a)$ |
+| $f'(a)\ne0$ | The flat start becomes a wall | Shows where the root has no slope |
+| No formula needed | The grandmother's book | One value and one slope are enough |
 
-$$\big(\sqrt n\,\big)'=\frac1{2\sqrt n}.$$
+## Think about it
 
-In the same way each root gets its derivative, and with the chain rule each power with a fraction in it: $(x^r)'=r\,x^{r-1}$, just as for whole numbers.
+1. Let $f(x)=x^5+2x-1$, and let $g$ be its inverse. It goes strictly up. How large is $g'(2)$?
+2. Find the derivative of $x^{\frac23}$ for $x>0$, and that of $\sqrt[3]{x^2+1}$ for all $x$.
+3. Oliver wants to read $x^2$ backwards on the interval $(-1,1)$. Which of the three bad days is it?
 
-It also works where nobody can write down the inverse. The function $f(x)=x^3+x$ always rises, but its inverse $g$ has no short formula. Still, $f(1)=2$ and $f'(1)=3+1=4$, so $g'(2)=\frac14$. We know how fast it goes at a place, and all we need to know is where on the line we are.
-
-## Puzzles
-
-1. At half past ten there are 12 sacks in another mill, and at that instant 5 sacks an hour are coming. About how long will the thirteenth take?
-2. The root of 100 is 10. About how large is the root of 101? Use the derivative, and no root key.
-3. Let $f(x)=x^3+x$, and let $g$ be its inverse. About how large is $g(2.1)$?
-
-::: answers
-**1.** About $\frac15$ of an hour, 12 minutes. The 12 is needed only to know which place is meant. **2.** At 100 the root rises by $\frac1{2\cdot10}=0.05$ for each one. So it is about 10.05. (More exactly it is 10.0499.) **3.** $g(2)=1$ and $g'(2)=\frac14$, so $g(2.1)\approx1+0.1\cdot\frac14=1.025$.
+::: {.answers}
+**Answers.** 1. We look for the $x$ with $f(x)=2$. It is $1$, for $1+2-1=2$. Now $f'(x)=5x^4+2$, so $f'(1)=7$ and $g'(2)=\frac17$. 2. The first is $\frac23x^{-\frac13}$. The second is a function in a function: $\frac13(x^2+1)^{-\frac23}\cdot2x$. The inner value $x^2+1$ is always at least $1$, so the root never stands at its bad place $0$. 3. It is the first: $x^2$ goes down and then up, and $\frac14$ is the value at $\frac12$ and at $-\frac12$. If one takes only $(0,1)$, it works.
 :::
 
-## Where the story is not quite true
+## History notes
 
-No stone grinds by a rule as smooth as $t\cdot t$, and no miller has sacks without a grain more or less. And the book tells of the *old* wheel. Whether the new one takes the same time to warm up, nobody knows on Friday. Edmund will come at 12.14 all the same.
+**Two points on two lines.** To explain his logarithms, printed in 1614, John Napier used two points that start together with the same speed. One runs evenly along its line. The other has a line of fixed length before it, and at each place its speed is equal to the way that is still left. So it gets slower and slower. Napier called the distance that the even point has covered the logarithm of the way that is left to the other. If one reads this today, the slow point gives the way as a function of the time. The logarithm is this function read backwards, from the way to the time.
 
-The ruler gives the pace of one instant. A whole sack takes a while, and in that while the pace changes. That is why the two last columns of the table are not the same. For a spoonful they would be, as nearly as you like.
-
-## On the landing
-
-They put in the wheel by night, because the race had to be dry for it, and the water is lowest when the frost is hard. The professor held the lantern. First the wheel went down the steps to the race, on two ropes, and then the paddles, one at a time, and each time all of them had to climb up again.
-
-So that nobody missed a step, the miller sang. Going down she sang it from the top. Coming up she sang it from the bottom, line by line, and it was right that way as well.
-
-::: verse
-| Where the front is steep, the sacks come fast.
-| Each of them's quicker than the last.
-| Read it forwards: it tells what you've got.
-| Read it backwards: how long for the lot.
-| Turn the page round and hold it to light.
-| What went up now goes off to the right.
-| Where the front lies flat, you wait all day.
-| It is the same line, the other way.
-:::
-
-Long after midnight the last paddle was in. The wheelwright went round the wheel with the lantern, knocked on each paddle, and listened. "Two," he said to every one of them. "Two. Two."
-
-The miller opened her flour book at a new page. She wrote *Saturday* at the top and a nought below it. Then she put her cup on the millstone, where it always stands when she grinds.
-
-"What's the cup for?" asked Alice.
-
-"For tea," said the miller. "And for listening. You'll see."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**At work today · Miles in a gallon, or gallons for the miles**
-
-In the United States a car is sold with the number of miles that it drives on one gallon. But for the money you need it backwards: how many gallons for the miles? That gives surprises. Over 1,000 miles, a change from 10 to 15 miles per gallon saves about 33 gallons. A change from 30 to 35 is also five more, and it saves only about 5. So the official label now gives both numbers, the miles per gallon and the gallons per 100 miles.
-
-*Source: United States Environmental Protection Agency, "Text Version of the Gasoline Label".*
-:::
-
-::: card
-**Where the word comes from · The day when the sun stands**
-
-*Solstice* is Latin and means that the sun stands. Around the longest day, the height of the sun at noon hardly changes for several days. Its line lies flat there. In March and September it changes fastest. So if you want to read the date from the height of the noon sun, which is the line from behind, you can do it well in March, and in June you can hardly do it at all.
-
-*Source: United States National Weather Service, Louisville, "Why Do We Have Seasons?", and Cleveland, "The Seasons, the Equinox, and the Solstices".*
-:::
-
-::: links
-**Next tale:** 7.6, *How Fast the Fast Gets Faster*. It is Saturday, the wheel turns, and the cup stands on the stone.
-
-**Look back:** 7.4, *The Wheels That Drive Wheels*. From there comes the speed of $t\cdot t$, and the care about the right place.
-
-**A postcard from the station T3** (Analytic Number Theory): *"Dear Alice, we know roughly how many primes there are below a number. Read backwards, that tells us roughly how large the millionth prime is. Nobody had to wait for it. Edmund & Sons, Primes to Order."*
-
-**In the Math3 Handbook:** N1, section 7.5, theorem `thm:inverse-derivative`, corollary `cor:der-rational-power`, examples `ex:der-roots` and `ex:der-inverse`, pitfall `pit:der-inverse-point`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "John Napier", MacTutor.*
