@@ -7,7 +7,7 @@ TEXT = {
         roads=['East-and-West', 'North-and-South'], village=['the village', 'of both'], picnic='picnic', sets=['union', 'sum', 'intersection'], kinds=['no subspace', 'subspace', 'subspace'],
         floor='floor: z = 0', wall='wall: y = 0', board='skirting board', ways=['first way', 'second way'], on=['from the floor', 'from the wall'], street='street (1, 0)', lean='leaning street (1, 1)',
         two='twice (1, 0)', one='once (1, 1)', speakers=['left', 'right'], parts=['what is heard', 'the same', 'opposite'],
-        road=[('Union', 'not closed under sums'), ('Sum', 'smallest with both'), ('Intersection', 'all equations at once'),
+        road=[('Union', 'a sum can be outside'), ('Sum', 'smallest with both'), ('Intersection', 'all equations at once'),
               ('Only 0 shared', 'one address'), ('Three parts', 'test against the sum'), ('Same, opposite', 'split and put together')],
         titles=['Two crossing roads and a place away from both, reached by two steps east and three north', 'A cross, a full plane and a single point',
                 'A floor and a wall that meet in a line', 'Two drawings of a room with two different ways to the same point', 'A leaning grid with a path of two steps along and one step up',
@@ -17,7 +17,7 @@ TEXT = {
         floor='sàn: z = 0', wall='tường: y = 0', board='chân tường', ways=['cách thứ nhất', 'cách thứ hai'], on=['của sàn', 'của tường'], street='phố (1; 0)', lean='phố nghiêng (1; 1)',
         two='hai lần (1; 0)', one='một lần (1; 1)', speakers=['trái', 'phải'], parts=['tiếng nghe được', 'giống nhau', 'đối nhau'],
         road=[('Hợp', 'cộng thì ra ngoài'), ('Tổng', 'nhỏ nhất chứa cả hai'), ('Giao', 'mọi phương trình'),
-              ('Chỉ chung số 0', 'một địa chỉ'), ('Ba phần', 'so với tổng phần kia'), ('Giống và đối', 'tách rồi ghép lại')],
+              ('Chỉ chung vector 0', 'một địa chỉ'), ('Ba phần', 'so với tổng hai phần kia'), ('Giống và đối', 'tách rồi ghép lại')],
         titles=['Hai con đường cắt nhau và một chỗ ở ngoài cả hai, cách hai bước về phía đông và ba bước lên phía bắc', 'Một chữ thập, một mặt phẳng tô kín và một điểm',
                 'Sàn và tường gặp nhau theo một đường thẳng', 'Hai hình vẽ căn phòng với hai lối đi khác nhau đến cùng một điểm', 'Tấm lưới nghiêng với lối đi hai bước ngang và một bước nghiêng',
                 'Ba cặp cột: 5 và 1 bằng 3 và 3 cộng với 2 và trừ 2', 'Sáu bước từ hợp đến phép tách']),
@@ -73,10 +73,10 @@ def three_sets(t, num):
     return s
 
 
-def room(s, x0, y0, u, wide=3.0, deep=3.0, high=3.3):
+def room(s, x0, y0, u, wide=3.0, deep=3.0, high=3.3, lean=(.4, .42)):
     """x runs along the skirting board to the right, y comes to the front, z goes up"""
     def at(x, y, z):
-        return x0 + u * (x - .4 * y), y0 + u * (.42 * y - z)
+        return x0 + u * (x - lean[0] * y), y0 + u * (lean[1] * y - z)
     s.poly([at(0, 0, 0), at(wide, 0, 0), at(wide, deep, 0), at(0, deep, 0)], ORANGE, GREY, 1.5, opacity=.2)
     s.poly([at(0, 0, 0), at(wide, 0, 0), at(wide, 0, high), at(0, 0, high)], BLUE, GREY, 1.5, opacity=.16)
     s.line(*at(0, 0, 0), *at(wide, 0, 0), INK, 5)
@@ -104,14 +104,14 @@ def corner(t, num):
 def two_ways(t, num):
     s = Sheet(700, 370)
     for k, (f, w) in enumerate(WAYS):
-        at = room(s, 118 + 350 * k, 218, 56, 3.2, 3)
+        at = room(s, 142 + 350 * k, 212, 50, 3.6, 3, 3.3, (.78, .5))
         s.text(175 + 350 * k, 26, t['ways'][k], bold=True)
         s.arrow(*at(0, 0, 0), *at(*f), ORANGE, 5, head=15)
         s.arrow(*at(*f), *at(*HOUSE), BLUE, 5, head=15)
         s.dot(*at(*HOUSE), INK, 8)
         s.line(*at(*f), *at(1 - f[0], 2, 0), GREY, 2, '5 5')
-        s.text(at(.62, 2, 0)[0], at(0, 2, 0)[1] + 20, row(num, (1, 0, 0)), size=14)
-        s.text(at(*HOUSE)[0] + 14, at(*HOUSE)[1] + 5, row(num, HOUSE), at='start', bold=True, size=16)
+        s.text(at(.5, 2, 0)[0], at(0, 2, 0)[1] + 19, row(num, (1, 0, 0)), size=14)
+        s.text(at(*HOUSE)[0] - 14, at(*HOUSE)[1] - 6, row(num, HOUSE), at='end', bold=True, size=16)
         s.dot(*at(0, 0, 0), INK, 6)
         for i, (v, colour) in enumerate(((f, ORANGE), (w, BLUE))):
             y = 322 + 25 * i

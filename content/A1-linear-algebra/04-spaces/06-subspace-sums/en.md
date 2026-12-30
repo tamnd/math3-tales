@@ -19,7 +19,7 @@ They sat down at $(2,3)$ and unpacked the eggs. But $(2,3)$ was not on the one r
 
 ![Figure 1. Two roads and a picnic. The sum of an arrow of the one road and an arrow of the other lies on neither.](figs/01-en.svg)
 
-It was not bad luck with the place. Take any two subspaces of which neither lies wholly inside the other. Then there is somebody $\mathbf u$ in $U$ who is not in $W$, and somebody $\mathbf w$ in $W$ who is not in $U$. Where does $\mathbf u+\mathbf w$ live? If it were in $U$, then $(\mathbf u+\mathbf w)-\mathbf u=\mathbf w$ would be in $U$ too, and it is not. For the same reason it is not in $W$. So the picnic is always abroad. A union of two subspaces is a subspace only if one of them had the other inside it from the beginning, and then nobody needs a treaty.
+It was not bad luck with the place. Take any two subspaces of which neither lies wholly inside the other. Then there is somebody $\mathbf u$ in $U$ who is not in $W$, and somebody $\mathbf w$ in $W$ who is not in $U$. Where does $\mathbf u+\mathbf w$ live? If it were in $U$, then $(\mathbf u+\mathbf w)-\mathbf u=\mathbf w$ would be in $U$ too, and it is not. For the same reason it is not in $W$. So the picnic is always abroad. A union of two subspaces is a subspace only if one of them had the other inside it from the beginning.
 
 ## The second treaty
 
@@ -27,9 +27,9 @@ The second treaty was written on the picnic cloth. It let in everybody who is a 
 
 $$U+W=\{\mathbf u+\mathbf w:\ \mathbf u\in U,\ \mathbf w\in W\}$$
 
-The colon is read "where". Now the gates are open. Two such sums can be added part by part, $(\mathbf u+\mathbf w)+(\mathbf u'+\mathbf w')=(\mathbf u+\mathbf u')+(\mathbf w+\mathbf w')$, and the first bracket is in $U$ and the second in $W$. Stretching works part by part as well, and the zero is $\mathbf 0+\mathbf 0$. The old kingdoms are inside, since $\mathbf u=\mathbf u+\mathbf 0$. And nobody has been let in without need, because a subspace that has both kingdoms in it must have all these sums in it. So $U+W$ is the smallest subspace with both in it. For the two roads it is the whole plane, meadows, mice and all.
+The colon is read "where". Now the gates are open. Two such sums can be added part by part, $(\mathbf u+\mathbf w)+(\mathbf u'+\mathbf w')=(\mathbf u+\mathbf u')+(\mathbf w+\mathbf w')$, and the first bracket is in $U$ and the second in $W$. Stretching works part by part as well, and the zero is $\mathbf 0+\mathbf 0$. The old kingdoms are inside, since $\mathbf u=\mathbf u+\mathbf 0$. And nobody has been let in without need, because a subspace that has both kingdoms in it must have all these sums in it. So $U+W$ is the smallest subspace with both in it. For the two roads it is the whole plane, with the meadows between them.
 
-A third set came into the treaty in small print, those who had belonged to both kingdoms already. This is the **intersection** $U\cap W$. It is always a subspace. Two members of both have their sum in $U$ and also in $W$, and with multiples it is the same.
+There is a third set, made of those who had belonged to both kingdoms already. This is the **intersection** $U\cap W$. It is always a subspace. The zero is in both. Two members of both have their sum in $U$ and also in $W$, and with multiples it is the same.
 
 | | Who is in it | For the two roads | Subspace? |
 |---|---|---|---|
@@ -39,7 +39,7 @@ A third set came into the treaty in small print, those who had belonged to both 
 
 ![Figure 2. The union, the sum and the intersection of the two roads.](figs/02-en.svg)
 
-The intersection need not be so small. Look at the corner of a room. The floor is the subspace of all $(x,y,0)$ and the back wall is the subspace of all $(x,0,z)$, if both go on for ever and nobody minds the furniture. They meet along the skirting board, which is the line of all $(x,0,0)$. Being on the floor is one equation, $z=0$. Being on the wall is another one, $y=0$. To be in the intersection means to satisfy both at once. So each system of equations with zeros on the right side is an intersection, with one subspace for each equation. This is why the two cameras of the last tale lost nothing together.
+The intersection need not be so small. Look at the corner of a room. The floor is the subspace of all $(x,y,0)$ and the back wall is the subspace of all $(x,0,z)$, if both go on for ever and nobody minds the furniture. They meet along the skirting board, which is the line of all $(x,0,0)$. Being on the floor is one equation, $z=0$. Being on the wall is another one, $y=0$. To be in the intersection means to satisfy both at once. So each system of equations with zeros on the right side is an intersection, with one subspace for each equation. The two cameras of the last tale were such a case too. What both of them lost was the intersection of their null spaces, and only the zero was in it. The sum of floor and wall, on the other hand, is all of space, since $(x,y,z)=(x,y,0)+(0,0,z)$.
 
 ![Figure 3. Floor and wall meet along the skirting board. Together they give the whole room.](figs/03-en.svg)
 
@@ -56,7 +56,7 @@ The gentleman at $(1,2,3)$ had two addresses. One can go over the floor to $(1,2
 
 | A gentleman lives at the one, two, three
 |     In a room with a wall and a floor.
-| I walked on the carpet as far as I could
+| I went on the carpet one right and two out
 |     And climbed up three to his door.
 |
 | My brother went two on the carpet alone
@@ -65,9 +65,9 @@ The gentleman at $(1,2,3)$ had two addresses. One can go over the floor to $(1,2
 |     And we met on the mat in the hall.
 :::
 
-The whole trouble comes from what is shared. If $\mathbf d$ is in both subspaces, one can always move it from one half to the other, $\mathbf u+\mathbf w=(\mathbf u+\mathbf d)+(\mathbf w-\mathbf d)$. And there is no other trouble. Suppose that somebody has two addresses, $\mathbf u+\mathbf w=\mathbf u'+\mathbf w'$. Then $\mathbf u-\mathbf u'=\mathbf w'-\mathbf w$. The left side is in $U$ and the right side is in $W$, so this one vector is in both. If the two share only $\mathbf 0$, then $\mathbf u=\mathbf u'$ and $\mathbf w=\mathbf w'$, and the two addresses were one.
+The whole trouble comes from what is shared. If a vector $\mathbf c$ is common to both subspaces, one can always move it from one half to the other, $\mathbf u+\mathbf w=(\mathbf u+\mathbf c)+(\mathbf w-\mathbf c)$. And there is no other trouble. Suppose that somebody has two addresses, $\mathbf u+\mathbf w=\mathbf u'+\mathbf w'$. Then $\mathbf u-\mathbf u'=\mathbf w'-\mathbf w$. The left side is in $U$ and the right side is in $W$, so this one vector is in both. If the two share only $\mathbf 0$, then $\mathbf u=\mathbf u'$ and $\mathbf w=\mathbf w'$, and the two addresses were one.
 
-A sum in which each member has only one address is called a **direct sum**, and one writes $U\oplus W$, with a ring round the plus. For two subspaces it means that they share only the zero.
+A sum in which each member has only one address is called a **direct sum**, and one writes $U\oplus W$, with a ring round the plus. (In the first tale the ringed plus was a strange way to add two glasses. Here it stands between two subspaces and has nothing to do with glasses.) For two subspaces it means that they share only the zero.
 
 It does not mean that they meet at a right angle. Let one street go along $(1,0)$ and another one lean along $(1,1)$. To get to $(x,y)$, only the leaning street goes up, so one needs $y$ times $(1,1)$, and then $x-y$ times $(1,0)$. That is one address, for instance $(3,1)=2\,(1,0)+1\,(1,1)$.
 
@@ -77,7 +77,7 @@ With three streets one must take more care. The streets along $(1,0)$, $(0,1)$ a
 
 ## Two loudspeakers
 
-A pair of loudspeakers is a plane too. At each moment the left one gets a number $l$ and the right one a number $r$. There is a kingdom in this plane where both get the same, $(s,s)$, and another where they get opposite numbers, $(d,-d)$. They share only $(0,0)$, for if $s=d$ and $s=-d$, then $d=-d$ and all is zero. And together they give all pairs, with
+A pair of loudspeakers is a plane too. At each moment the left one gets a number $l$ and the right one a number $r$. There is a kingdom in this plane where both get the same, $(s,s)$, and another where they get opposite numbers, $(d,-d)$. They share only $(0,0)$. A pair in both would be $(s,s)$ and also $(d,-d)$, so $d$ and $-d$ would be the same number, and that is only so for $0$. And together they give all pairs, with
 
 $$s=\frac{l+r}{2},\qquad d=\frac{l-r}{2}.$$
 
@@ -124,11 +124,11 @@ How to read the signs: $\cup$ is a bowl that takes in both, and $\cap$ keeps onl
 ## Think about it
 
 1. In space, let $U$ be all vectors with $x+y+z=0$ and $W$ all vectors with $x=y$. What is $U\cap W$?
-2. In the world of the $2\times2$ matrices, the symmetric ones have the same number in the two corners beside the diagonal. The skew ones have opposite numbers there, and noughts on the diagonal. Split $\begin{pmatrix}1&4\\2&3\end{pmatrix}$ into a symmetric and a skew part. Is there a second way?
+2. The diagonal of a $2\times2$ matrix runs from the upper left corner to the lower right one. The symmetric matrices have the same number in the two other corners. The skew ones have opposite numbers there, and zeros on the diagonal. Split $\begin{pmatrix}1&4\\2&3\end{pmatrix}$ into a symmetric and a skew part. Is there a second way?
 3. Is $U+U$ twice as big as $U$?
 
 ::: {.answers}
-**Answers.** 1. $x=y$ and $z=-2x$, so it is the line of all $t(1,1,-2)$. Two planes through zero meet at least in a line. 2. $\begin{pmatrix}1&3\\3&3\end{pmatrix}+\begin{pmatrix}0&1\\-1&0\end{pmatrix}$. It is the splitting of the loudspeakers, with $4$ and $2$ for left and right. There is no second way, because a matrix that is symmetric and skew is zero. 3. No, $U+U=U$. The sum of two members of $U$ is in $U$ already. The plus between two kingdoms adds their members, not their sizes.
+**Answers.** 1. $x=y$ and $z=-2x$, so it is the line of all $t(1,1,-2)$. In space, two planes through zero always share at least a line. 2. $\begin{pmatrix}1&3\\3&3\end{pmatrix}+\begin{pmatrix}0&1\\-1&0\end{pmatrix}$. It is the splitting of the loudspeakers, with $4$ and $2$ for left and right. There is no second way, because a matrix that is symmetric and skew is zero. 3. No, $U+U=U$. The sum of two members of $U$ is in $U$ already.
 :::
 
 ## History notes
