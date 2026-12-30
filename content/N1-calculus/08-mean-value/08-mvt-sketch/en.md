@@ -1,286 +1,163 @@
 ---
 title: The Portrait of a Curve
+form: 2
+quote: "The nose is right. Everything between the ears and the nose I had to guess."
+by: "A police artist, about his first drawing"
 ---
 
-::: sofar
-**The story so far.** At some instant Oliver drove at eighteen, and that is certain. The runner of his sledge sang six times, and nobody knows why. The flour stands sealed in the yard since last night, and there is bread for this morning only. At noon the judge closes her book, and then everything waits for the thaw. But Oliver knows where the songs come from. He has asked for a big sheet of paper.
+The court was looking for somebody whom nobody had ever seen. On the door hung a poster. It said WANTED, below that $x^3-3x$, and below that: one pot of honey for whoever brings the portrait. Oliver put in three numbers, made three dots on a sheet of paper and laid a ruler along them. It fitted perfectly. Five minutes later he stood before the judge with a straight line and a spoon.
+
+She put the spoon aside. How did he know, she asked, what the curve does between the dots?
+
+![Figure 1. The poster, the portrait and the spoon.](figs/01-en.svg)
+
+## Three dots and many suspects
+
+Oliver had chosen $-2$, $0$ and $2$. The formula gives $-2$, $0$ and $2$ there. So the wanted one is the straight line $y=x$, he thought. Then the judge put in $1$ and $-1$ herself.
+
+| $x$ | $-2$ | $-1$ | $0$ | $1$ | $2$ |
+|---|---:|---:|---:|---:|---:|
+| $x^3-3x$ | $-2$ | $2$ | $0$ | $-2$ | $2$ |
+| Oliver's line | $-2$ | $-1$ | $0$ | $1$ | $2$ |
+
+At $1$ the curve is three units below the line. Should one then take five dots, or a hundred? That helps, but it doesn't settle the matter, since between the ninth dot and the tenth there may still be a mountain. Dots tell where the curve has been seen. They don't say what it does in between.
+
+![Figure 2. Three suspects. All of them pass through the same three dots.](figs/02-en.svg)
+
+For that we have better witnesses. The derivative $f'$ says whether the curve goes up or down. The second derivative $f''$, the slope of the slope, says how it bends. And both speak about whole stretches at once. So there are not hundreds of questions to ask a formula but **six questions**, and whoever has the answers can draw the curve.
+
+::: {.verse}
+**Wanted**
+
+| Three dots are all I need, he said,
+| And ran a ruler through.
+| The curve ran high above his thread,
+| And then below it, too.
+|
+| Don't ask for twenty dots, or ten,
+| But where it climbs and falls,
+| And how it bends, and only then
+| What waits outside the walls.
 :::
 
-At eleven on Saturday the last loaf was gone. The baker had brought the paper on which it had been baked. It was as long as a bed, and it smelled good. They pinned it to the stable door.
+## The questioning
 
-"I'll tell everything," said Oliver. He was pale around the nose.
+**Where does it live?** One may put any number into $f(x)=x^3-3x$. So the curve runs over the whole line, without a gap. And it has a habit that saves half the work. If $x$ changes its sign, so does $f(x)$ and nothing else happens: $f(-2)=-f(2)$. A function like this is called **odd**. Its picture looks the same if one turns the paper upside down.
 
-"Telling isn't enough," said the clerk unhappily. He had a form in his hand, and one could see that he had found it a minute ago. "*To close a case, enclose one portrait of the event.* It's the last page. Nobody has ever got to the last page." He coughed. "I've tried it myself."
+**Where does it cross the axis?** From $x^3-3x=x(x^2-3)=0$ one gets $0$ and $\pm\sqrt3$, about $\pm1.73$. Between two neighbouring zeros a continuous curve can't change its side, for on the way it would have to pass through $0$ (that is the intermediate value theorem). One number from each stretch is enough. $f(1)=-2$, so between $0$ and $\sqrt3$ it is below.
 
-He showed them. It was a pony with five legs.
+**Where does it climb, and where does it fall?** The slope is $f'(x)=3x^2-3=3(x-1)(x+1)$, with zeros at $-1$ and $1$. At $0$ it is $-3$, so the curve falls on the whole stretch from $-1$ to $1$, and outside it climbs. At $-1$ it changes from up to down, and that is a local maximum of height $f(-1)=2$. At $1$ stands a local minimum, $f(1)=-2$.
 
-"That's an instant," said Alice. "The event lasted for half an hour."
+**How does it bend?** Here $f''(x)=6x$. To the left of $0$ this is negative, so the slope gets smaller and the curve is concave, arched like a bridge. To the right it is convex and sags like a washing line. At $0$ one bend goes over into the other. Such a place is called an **inflection point**.
 
-"There are seven lines for the answers of the witness," said the clerk. "Seven questions, then. No more."
+| | up to $-1$ | $-1$ | $-1$ to $0$ | $0$ | $0$ to $1$ | $1$ | from $1$ |
+|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| $f'$ | $+$ | $0$ | $-$ | $-3$ | $-$ | $0$ | $+$ |
+| $f''$ | $-$ | $-6$ | $-$ | $0$ | $+$ | $6$ | $+$ |
+| $f$ | climbs | $2$ | falls | $0$ | falls | $-2$ | climbs |
 
-"Seven?" said Oliver. "But a half hour has endlessly many instants! At each one I was somewhere!"
+**What does it do at the ends?** The paper ends somewhere, but the curve doesn't. We write $f(x)=x^3\big(1-\frac3{x^2}\big)$. Far out the bracket is almost $1$, and the curve does what $x^3$ does. It climbs above every bound on the right, with $f(10)=970$, and goes below every bound on the left. So the local maximum $2$ isn't the highest value of all. At $x=3$ the curve is at $18$ already.
 
-Professor Abel gave the pencil to Alice. "You won't ask each instant," he said. "You don't draw a face hair by hair, either."
+**And what does it look like?** Only now does one draw. The dots come first, namely the zeros, the top, the bottom and the inflection point. Then they are joined, and on each stretch the table says whether the line goes up or down and to which side it is bent.
 
-Above them the window was open. The glove lay on the sill, and it was quite still.
+![Figure 3. The first portrait. On the left it is arched, on the right it sags, and in the middle it crosses its own tangent.](figs/03-en.svg)
 
-## Seven lines
+Oliver compared this with his ruler line. It had all three dots right and nearly everything else wrong.
 
-Alice drew two lines. To the right went the minutes, and upward went the poles of the road, for there is a pole every seventy-five metres, and each one has a number. "One," she said. "Where does it begin and where does it end?"
+## A moment upright
 
-"At ten at pole nought. At half past ten at pole a hundred and twenty. That's stamped."
+The inflection point deserves a second look. Imagine that the curve is a road on a map, and you ride along it on a bicycle from left to right. As long as the road is concave, you lean to the right. As soon as it is convex, you lean to the left. In between there is a moment when the bicycle stands upright.
 
-She made two dots, one at the bottom left and one at the top right. Everybody looked at the empty paper in between.
+At this place the curve crosses its tangent. In our portrait the tangent at $0$ is the line $y=-3x$, and the curve is exactly $x^3$ away from it. To the left this is negative and to the right positive. So the curve comes from below, touches and goes on above.
 
-Edmund looked too. "One could draw a straight line there," he said. "It would be done at once. With a frame."
+Oliver drew a conclusion from this. If upright means $f''=0$, one need only look for the zeros of $f''$. He tried it with $x^4$. Its second derivative is $12x^2$, and at $0$ it is $0$. An inflection point, he said. But on both sides of $0$ the number $12x^2$ is positive. The rider leans to the left, sits up for an instant and leans to the left again. The road hasn't changed its bend at all.
 
-"That's the boring one," said Alice. "Two. Was the curve flat anywhere? I mean, did you stand still on the way?"
+So $f''(c)=0$ gives only a suspicion. **An inflection point needs a change of the bend from one side of it to the other.** That is the same caution as with a level place, which needn't be a top either.
 
-It took a while. The pony put its head out of the stable, above the paper, and looked down at him.
+![Figure 4. In both curves the second derivative is zero at the dot. Only the left one changes its bend and crosses its tangent.](figs/04-en.svg)
 
-"Twice," said Oliver. "At pole fifty-seven, at thirteen minutes past ten. And at pole fifty-four, at a quarter past."
+::: {.verse}
+**On the Bicycle**
 
-The clerk wrote it down. Then he crossed it out. "You mean the other way round. Fifty-four comes *before* fifty-seven."
-
-"No," said Oliver. "I don't mean it the other way round."
-
-"And how do you know the time so exactly?" asked the voice above.
-
-"I counted. The whole way. One number each second, the pony likes that. And in between I counted backwards, from a hundred and twenty down, because otherwise it won't go backwards." He swallowed. "At nought it struck a quarter past ten."
-
-Now everybody had understood it. Nobody said it. Alice put in two dots, and she laid a short lath on each, quite level.
-
-"Three," she said softly. "When were you going forward, and when back?"
-
-"Forward until fifty-seven. Then back to fifty-four. Then forward until here. The road's too narrow to turn round."
-
-So it was a hill there, and right behind it a hollow. *I am flat as a table. I last for no time.* She drew it very lightly, as one draws when one wants to rub it out again. But she did not know yet how the line had to get from dot to dot.
-
-![Figure 1. Saturday, a little after eleven. The pony looks at the portrait from above. It was there, but nobody has asked it.](figs/1-door.svg)
-
-## The piece that does not fit
-
-"Four," said Alice. "When did you get faster, and when slower?"
-
-The clerk had to write very small. "Faster for the first four minutes. Then even until ten past. Then slower until I stood. Then faster for a minute, backwards. Then slower for a minute, until I stood again. Then faster until nineteen minutes past. Even until twenty-six. And then slower until the gate."
-
-"Faster means steeper," said Alice. "So the curve sags there, like the rope. And slower means less and less steep, so it bends like a bridge." She had a thin willow rod, and she bent it between the dots and drew along it. Sagging. Straight. A bridge, up to the first level lath. That went well.
-
-"Now faster," she said. "So it sags." She bent the rod the other way and set it to the hill.
-
-The rod went upward.
-
-She turned it round, and she pushed it, and it went upward. The next dot was *below*, at pole fifty-four, and there was no way to get there with it except with a corner.
-
-"But I did get faster," said Oliver. "I know that exactly!"
-
-What do you think? He tells the truth. He stood, and after a minute he was driving faster than before, only backwards. How must the curve bend there? Take a ruler and lay it on a hill that you have drawn. Then push it slowly over the top and down the other side. Which way does it turn?
-
-Alice laid the lath on the curve and pushed it along. On the left of the hill it rose. On the hill it was level. Behind the hill it fell, and then it fell more. All the time it turned the same way.
-
-"One floor down you weren't going up," she said slowly. "You went *below nought*. First twenty-seven, then nought, then minus twelve or so. That's always less, and less again. For the pony you got faster. For the curve it's the same bridge as before, just the other side of it."
-
-She drew the bridge on, over the hill and down. In the middle between the two dots she stopped, at fourteen minutes past. "And here you brake. Backwards and slower. So it goes from minus twelve up to nought." The lath began to turn the other way. "Here it sags. All the way until nineteen past."
-
-"So at fourteen past the bridge becomes a rope," said the professor.
-
-"But there's nothing to see there at all," said Oliver. "No hill, no hollow. I didn't even notice anything."
-
-"The lath noticed it," said Alice. "It crosses over the curve there."
-
-She asked for the poles at the other times, and that was the fifth question. Twelve. Forty-eight. Fifty-five and a half. Sixty-six. A hundred and eight. The rod went through all of them, and nowhere was there a corner.
-
-![Figure 2. The portrait. Under the strong glass one sees the piece from ten past to a quarter past and a bit more. The laths lie level at the hill and in the hollow, and at the red dot the bridge becomes a rope.](figs/2-portrait.svg)
-
-## Ten
-
-"Six," said Alice, and it was only for the sake of neatness. "On the even pieces. How fast?"
-
-"I've got no clock on the sledge," said Oliver. "But I counted from pole to pole. One, two, three. At ten there was the next one. Always at ten."
-
-"Ten seconds for seventy-five metres," said Alice, and she wrote it down. "That's seven and a half metres a second, and that makes..."
-
-She stopped. The pencil stopped too.
-
-"Say it," said Oliver.
-
-"Twenty-seven."
-
-It got so quiet that the watchman opened one eye. He had been sleeping on the flour, and he had slept well, for the first time that week.
-
-"Not eighteen," said Alice.
-
-"Eighteen too," said Oliver. "Four times. But that was only on the way."
-
-She did not look at him. She drew a second picture under the first one, one floor down, and in it was only the speed. Up to twenty-seven, along, down through nought, a little below it, up again, along, and down. Then she drew two thin lines through it, one at the height twelve and one just as far below nought.
-
-"Watchman," she said. "Would you count, please?"
-
-The watchman came on the outer edges of his feet. He laid his finger on the paper. "Here," he whispered. "While he was getting faster. Then nothing for a long time. Here he brakes. Here twice, one close behind the other. That's the soft ones, they're below. Backwards it only hums. Then here. Then nothing for a long time." The finger stood still. "And here. Six."
-
-He took off the top cap. Under it was the second one, and he took that off too.
-
-"They aren't six witnesses," he said. "It's one story."
-
-![Figure 3. One floor down there is only the speed. The runner sings at twelve, forwards and backwards. The line goes through these two heights exactly six times.](figs/3-songs.svg)
-
-## The seventh line
-
-The clerk looked at the form. "There's one line left," he said. "And it's a quarter to twelve."
-
-Alice looked at the hill and the hollow. It was the smallest piece of the whole picture, hardly more than a thick place in the line.
-
-"Why did you go back?" she asked.
-
-Oliver looked at the pony.
-
-"The letter," he said. "The answer for Lummane. It was all going so well. The pony ran, and the poles flew by, and I thought, I'll read it once more. Because it was so good." He spoke to the paper on the door, and not to the people. "I took it out at pole forty-eight. I let the reins hang, and we got slower. And then it was gone. I had it in my hand, and then I didn't have it. I only saw it at fifty-seven, when I wanted to go on reading."
-
-"And then?" asked Alice.
-
-"It lay in the snow at fifty-four. One corner was wet." He wiped his nose with his sleeve. "The whole of last week we worked for it, all of us. And I'd thrown it away because I wanted to look at it. I'd have told you. I was going to tell you at the soup. Then Monday came, and the letter with the fine, and then it was harder every day."
-
-"I stamped that one," said the clerk suddenly. "At 10.31. A wet corner. I filed it under *Snow*."
-
-"So it's gone off?" asked Alice.
-
-"With the post at eleven."
-
-She laughed, and Euclid jumped off the flour. "Then everything's all right!" she cried. "You silly thing, it's *gone off*!"
-
-"But the first twenty-seven was for fun," said Oliver. "Only the second one was for the letter."
-
-"One can see that," said Alice. "They're both equally high."
-
-## One witness
-
-The portrait was rolled up and went up on the rope. It stuck out of the tin box at both ends. Then they heard paper for a long time, and the big clock over the arch stood at six minutes to twelve.
-
-"I've written *Witnesses: none*," said the judge at last. "I wrote it a week ago, and it was wrong. There was somebody there the whole time. I didn't ask him, because I thought that he'd say anything in order not to pay." The pen scratched. "*One.*"
-
-"Now to the fine. Eighteen has been proved, by a reason. That's three crowns. Twenty-seven has only been said."
-
-"Take the three," whispered Edmund. "Take the three, young man! As an expert I beg you."
-
-Three crowns would have left nine in the purse. Oliver took the purse from the professor's hand, and he held it up.
-
-"But I'm saying it," he said. "I was there. Twenty-seven less fifteen is twelve."
-
-It was the whole purse. The box came down, and it went up again, and it rattled.
-
-"For thirty years people have been offering me witnesses," said the voice. It was not quite steady. "Nine hundred of them, some in one coat. This is the first one who pays for what he says. Granted. The case is closed." Something heavy came down on something wooden. In the same moment it began to strike twelve.
-
-The baker had not waited for the last stroke. He had a sack under each arm, and the wax flew.
-
-::: {.play #bend-pieces}
-![](figs/play-still.svg)
-
-**Bridge or rope?** The dots are right, but the pieces between them are still straight. Tap on a piece, and it sags like a rope. Tap once more, and it bends like a bridge. When all pieces are right, there is no corner left. Begin with Oliver's drive, and look out for the piece where he got faster backwards. Then try the other three curves. On paper, put the dots of $x^3-3x$ at −2, −1, 0, 1 and 2, and bend a thin rod through them.
+| First right, then left. While changing sides
+| I sat a moment straight.
+| It happens to whoever rides
+| A bend and then its mate.
+|
+| But left, then straight, then left once more:
+| No side was changed at all.
+| Look what comes after, what before,
+| And then you make your call.
 :::
+
+## The second poster
+
+On the next day a new poster hung on the door: $g(x)=\dfrac x{1+x^2}$. Oliver was well prepared now. In the end every curve goes off somewhere, he said, up or down, for the first one had done so. This time the judge let him ask all six questions himself.
+
+It lives on the whole line, for $1+x^2$ is never $0$. It is odd. It crosses the axis only at $0$ and has the sign of $x$. The quotient rule gives, after some lines of calculation,
+
+$$g'(x)=\frac{1-x^2}{(1+x^2)^2},\qquad g''(x)=\frac{2x\,(x^2-3)}{(1+x^2)^3}.$$
+
+The bottoms are positive, so only the tops decide. The curve falls up to $-1$, climbs from $-1$ to $1$ and falls from there on. Its lowest value is $g(-1)=-\frac12$ and its highest $g(1)=\frac12$. The bend changes three times, at $-\sqrt3$, $0$ and $\sqrt3$.
+
+Now for the ends. We divide top and bottom by $x$: $g(x)=\dfrac1{x+1/x}$. Far out the bottom is huge, so $g(x)$ goes to $0$, with $g(10)\approx0.099$ and $g(100)\approx0.01$. This curve doesn't go off at all. It comes as near to the axis as one likes, and for $x>0$ it never reaches it. A line that a curve approaches like this is called an **asymptote**.
+
+Is $\frac12$ really the highest value of all, and not only near by? Yes, and the table proves it. On the right the curve climbs up to $1$ and falls ever after. On the left it is below the axis.
+
+![Figure 5. The second portrait. It stays between minus one half and one half, and far out it nestles against the axis.](figs/05-en.svg)
+
+The second face is known to doctors. For some medicines one can use it as a simple model: $g(x)$ says how much of it is in the blood $x$ hours after the pill. Then the top says when it works most, after one hour. The inflection point says when it disappears fastest, after $\sqrt3$ hours, which is about an hour and three quarters. From the pill up to there the curve is concave and its slope gets smaller, and afterwards it is convex and the slope grows again. So there the slope is the lowest, and the fall is the steepest.
+
+## A curve with a hole
+
+After two portraits Oliver wanted to skip the first question. The judge gave him $\frac1x$. At $-1$ it is $-1$, and at $1$ it is $1$. He joined the two, and his line went through $0$, where $\frac1x$ has no value. The slope is $-\frac1{x^2}$ and always negative. So this curve falls on the left of $0$ and falls on the right, and yet it is higher at $1$ than at $-1$. There is no contradiction in this. The two pieces aren't connected, and on their way to the hole one goes down without a bound and the other comes from above every bound. A hole counts as an end, and one has to ask there too what the curve does.
+
+![Figure 6. The curve of 1/x. The dashed joint is wrong, for nobody lives at 0.](figs/06-en.svg)
+
+## The road so far
+
+![Figure 7. The six questions, in their order.](figs/07-en.svg)
+
+Oliver got the pot of honey, and he got his spoon back. The judge hung the portraits in the corridor and wrote a line below each. Under the first: "Escapes at both ends." Under the second: "Harmless. Has never been seen outside the strip from minus one half to one half." Under $\frac1x$ she wrote: "Two persons."
+
+The portraits were drawn by hand, and near the inflection point the pencil had simply followed the tangent. For a short piece nobody could see the difference. Oliver thought about this while he licked the spoon. A tangent copies the curve at one place, and it copies the height and the slope. If the copy could also have the bend of the curve, and the bend of the bend, how far would one be able to forge it from a single point?
 
 ## The mathematical secret
 
-Alice's questions work for each curve. Where does it begin and end, and where is it flat? Where does it go up and where down? Where does it sag, and where does it bend like a bridge? The signs of $f'$ and $f''$ answer nearly all of it. The curve $f(x)=x^3-3x$ does the same as Oliver between ten past and nineteen past. For it $f'(x)=3(x-1)(x+1)$ and $f''(x)=6x$.
+> **Inflection point.** Let $f$ be differentiable on an open interval that contains $c$. The point $c$ is an inflection point of $f$ if there is a $\delta>0$ such that $f$ is convex on one of the intervals $(c-\delta,c]$ and $[c,c+\delta)$ and concave on the other.
+>
+> **How to find it.** If $f''$ is continuous and changes its sign at $c$, then $c$ is an inflection point and $f''(c)=0$. The condition $f''(c)=0$ alone isn't enough, as $x^4$ shows at $0$.
+>
+> **The six questions.** 1. Domain, and is $f$ even or odd? 2. Zeros and sign of $f$. 3. Zeros and sign of $f'$: rising, falling, local extrema. 4. Sign of $f''$: convex, concave, inflection points. 5. Limits at the ends of the domain and at its holes. 6. Plot the points and join them.
 
-| $x$ | before −1 | −1 | −1 to 0 | 0 | 0 to 1 | 1 | after 1 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| $f'$ | + | 0 | − | −3 | − | 0 | + |
-| $f''$ | − | −6 | − | 0 | + | 6 | + |
-| $f$ | up, bridge | hill, 2 | down, bridge | turns | down, rope | hollow, −2 | up, rope |
+A function is even if $f(-x)=f(x)$, like $x^4$, and then the left half is the mirror image of the right half. A local extremum is a local maximum or a local minimum.
 
-> **Inflection point.** At $c$ a differentiable function $f$ has an **inflection point** if it is convex just before $c$ and concave just after it, or the other way round. If $f''$ is continuous and changes its sign at $c$, then $c$ is an inflection point, and $f''(c)=0$.
+## Alice's notebook
 
-At such a point the curve crosses its own tangent. At nought the tangent of our curve is $y=-3x$. The difference between the two is $x^3$, and this is below nought on the left and above it on the right. But $f''(c)=0$ alone is not enough. For $x^4$ the second derivative is nought at nought, and the curve sags on both sides.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Dots alone aren't enough | Three suspects through three dots | Not trust a ruler |
+| $f'$ and $f''$ speak about whole stretches | The table with plus and minus | Know what happens between the dots |
+| Inflection point | The rider sits upright and changes sides | Find where a change is fastest or slowest |
+| $f''=0$ is only a suspicion | Left, upright, left again | Check both sides |
+| Ends and holes | "Two persons" | Not join what isn't connected |
 
-![Figure 4. The curve of the table. On the left, up to the nought, it is a bridge, and on the right it is a rope. The lath at the nought goes through the curve.](figs/4-cubic.svg)
+## Think about it
 
-## Puzzles
+1. Where does $f(x)=x^4-4x^3$ climb, and where does it fall? What is its lowest value?
+2. Where does this function have inflection points?
+3. Is the level place at $0$ of this function a local extremum?
 
-1. Draw $x^4-4x^3$. Where does it go down, where up, and where does it sag? At nought it is flat. Is there a hill or a hollow?
-2. How high does $\dfrac x{1+x^2}$ get? And how many inflection points does it have?
-3. How many times would the runner have sung if the letter had stayed in the pocket? And how many times if Oliver had never gone back faster than ten kilometres an hour?
-
-::: answers
-**1.** Here $f'(x)=4x^2(x-3)$ and $f''(x)=12x(x-2)$. So it goes down until 3 and up after that, and the lowest value is −27. It sags up to 0 and from 2 on, and between them it bends like a bridge. At nought it is flat, but it goes down before and after. So there is neither a hill nor a hollow. **2.** $f'(x)=\frac{1-x^2}{(1+x^2)^2}$, so the highest place is at 1, and there it is $\frac12$. The bend changes at three points, at $-\sqrt3$, at 0 and at $\sqrt3$. **3.** Twice, once at the beginning and once at the end. With ten backwards it would have been four, for then the two soft ones are missing.
+::: {.answers}
+**Answers.** 1. $f'(x)=4x^2(x-3)$. The curve falls up to $3$ and climbs from there on. So its lowest value is $f(3)=81-108=-27$. 2. $f''(x)=12x(x-2)$ is positive for $x<0$, negative between $0$ and $2$, and positive for $x>2$. So the bend changes at $0$ and at $2$. 3. No. The curve falls before $0$ and falls after it. The place is level, and at the same time it is an inflection point.
 :::
 
-## Where the story is not quite true
+## History notes
 
-Seven answers do not fix each point of a curve. Between the dots one could still draw it a hair's breadth higher or lower, and all the answers would remain right. The *shape* is certain, and for the shape one draws a portrait. And nobody counts exactly one number a second while the poles fly by. A real Oliver would have been wrong by one or two kilometres an hour. Real courts allow for that.
+**A place without a tangent.** In a letter to Fermat of 22 November 1636 Roberval wrote about an old curve, the conchoid. Up to a certain point it is bent outwards and from there on inwards, and he found this worthy of admiration. At that point, he added, no straight line can be drawn that touches the curve, for the line which comes nearest cuts it. In a text of Fermat that was printed in 1679, after his death, such places are called "puncta inflexionum", and he says that they are needed for drawing the curve perfectly. Today the line that crosses there is called a tangent as well.
 
-## On the landing
+*Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (I)", entry "Inflection point".*
 
-The gate stood open, and it was much thicker than they had thought. Jothsev had put the pony to the miller's sledge. "I'm taking it back to her," he said. "At fifteen. At twelve I'll wait for a moment and listen." The mare stayed, and she looked after him until the first bend.
+**The second poster has a name.** The curve $y=\frac x{1+x^2}$ is one of the serpentines, the curves like a snake. De L'Hôpital and Huygens had studied such curves in 1692, and Newton named and studied them in 1701. They stand in his great list of the cubic curves, printed in London in 1710. That the snake is a cubic curve can't be seen from the fraction. One has to multiply by the bottom first: $x^2y+y=x$.
 
-At three o'clock the whole town smelled of bread. They sat on the steps inside the gate, each with a warm loaf, and Alice read out what she had written on the edge of the baking paper.
-
-::: verse
-| Ask where it starts and where it ends,
-| ask where it lies quite flat,
-| ask how it climbs and how it bends,
-| and wait a bit, and that
-|
-| is all. You need not ask each place
-| what it was like to be it.
-| A few true lines will make a face,
-| and anyone can see it.
-|
-| But if there's something it won't say,
-| some place that it goes round,
-| then ask it *why*. And look away
-| until the word is found.
-:::
-
-"You didn't look away," said Oliver.
-
-"I did," said Alice. "I looked at the pony."
-
-The purse was empty, and it was light in the pocket, and Oliver found that this was not only bad. He leaned his head back. Over the arch, on the inside, big letters were cut into the stone. From outside one could not see them.
-
-"There's the name of the town," he said. "*Nearly.*" He laughed. "What a name! Imagine that you live there. Where are you? In Nearly..."
-
-Alice had stopped chewing.
-
-"The books," she said. "In all the inns. On the wall beside the coat hooks. *Nearly there.*" She stood up. "It never meant that it wasn't far any more. It's an address! Lummane was telling us *where*."
-
-They looked up the street. It was steep and full of snow, and somewhere at the top was the mountain.
-
-"The case has to go into the file twice, by the way," said the clerk. He was sitting two steps above them, and he had flour on his coat. "One picture for the judge and one for the town. We have a copyist for that. Works on Sundays too. You only need to bring one corner of a curve."
-
-"One *corner*?" said Alice. "And the rest?"
-
-"I've never asked," said the clerk. "But from now on I shall."
-
-Beside the lowest step the snow had melted, because the baker had put down a hot tray there. A stake looked out of it, and it had a number and nothing else.
-
-*512.*
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · All trains on one sheet**
-
-In the 1840s the first long railways were built in France, and many had only one track for both directions. An engineer named Charles Ibry looked after the traffic from Paris to Rouen. He drew the hours to the right and the stations upward. Then each train is a line. The steeper it is, the faster the train goes. Where it is level, the train stands. Where two lines cross, two trains meet, and there should be a second track there. An article of 1847 shows his drawing board with a movable ruler. Often somebody else gets the honour, because he printed such a picture in a famous book in 1878.
-
-*Source: Sandra Rendgen, "Historical Infographics: From Paris with Love", 2019.*
-:::
-
-::: card
-**Somebody was wrong · The point that nothing touches**
-
-On 22 November 1636 Gilles de Roberval wrote to Fermat about a curve that bends first one way and then the other. At the point between them, he said, no straight line touches it, and he found this admirable. He knew the right line quite well. It lies closer to the curve there than any angle that one can draw. But it goes through the curve, and Roberval did not want to call that touching. Today we call it the tangent. Fermat had a name for such places, *puncta inflexionum*, points of the bending. It was printed only in 1679, when he was no longer alive.
-
-*Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", inflection point.*
-:::
-
-::: links
-**Next tale:** 9.1, *A Whole Curve from One Point*. It is Sunday in Nearly, and somebody needs only a corner.
-
-**Look back:** 8.1, *Flat at the Top*. There a lath lay level on a curve for the first time.
-
-**A postcard from the station S17** (Functions and Graphs): *"Dear Alice, we now paint portraits by letter too. Seven questions are enough. Yesterday a gentleman answered 'no' to all of them. He has turned out to be a level line, and he likes it very much. Edmund & Sons, Portrait Branch."*
-
-**In the Math3 Handbook:** N1, section 8.8, definition `def:mvt-inflection-point`, examples `ex:mvt-sketch-cubic` and `ex:mvt-sketch-rational`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "Serpentine", MacTutor, Famous Curves.*

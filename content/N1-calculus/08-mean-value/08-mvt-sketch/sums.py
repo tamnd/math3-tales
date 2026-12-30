@@ -1,56 +1,60 @@
-"""The numbers of N1 8.8: the portrait of the drive, the poles of the road, the six songs, and the curves of the secret and the puzzles.
+"""The numbers of the tale "The Portrait of a Curve". The program stops at the first false claim."""
+from fractions import Fraction as F
+from math import isclose, sqrt
 
-Run: python3 sums.py
-"""
-import runpy
-from pathlib import Path
-
-DRIVE = runpy.run_path(str(Path(__file__).parent.parent/'03-mvt-mean-value'/'sums.py'))
-TABLE, speed, place, times = (DRIVE[k] for k in ('TABLE', 'speed', 'place', 'times'))
-POLE, SONG = 75, 12                                                            # metres from pole to pole, and the speed at which the runner sings
+ROOT = sqrt(3)
 
 
-def pole(t):
-    return place(t)/POLE
+def first(x):
+    """The formula on the first poster."""
+    return x ** 3 - 3 * x
 
 
-def songs():
-    return sorted(times(SONG)+times(-SONG))
+def first_slope(x):
+    return 3 * (x - 1) * (x + 1)
 
 
-def cubic(x):
-    return x**3-3*x
+def second(x):
+    """The formula on the second poster."""
+    return x / (1 + x * x)
 
 
-def ratio(x):
-    return x/(1+x*x)
+def second_slope(x):
+    return (1 - x * x) / (1 + x * x) ** 2
 
 
-def quartic(x):
-    return x**4-4*x**3
+def second_bend(x):
+    return 2 * x * (x * x - 3) / (1 + x * x) ** 3
+
+
+def close(f, slope, x, h=1e-4):
+    return isclose((f(x + h) - f(x - h)) / 2 / h, slope(x), rel_tol=1e-5, abs_tol=1e-5)
 
 
 if __name__ == '__main__':
-    near = lambda a, b: abs(a-b) < 1e-9                                        # noqa: E731
-    # the poles that Oliver names
-    assert all(near(pole(t), p) for t, p in ((0, 0), (4, 12), (10, 48), (13, 57), (14, 55.5), (15, 54), (19, 66), (26, 108), (30, 120)))
-    assert 120*POLE == 9000 and (15-13)*60 == 120
-    # ten numbers from pole to pole, one number a second: 27 kilometres an hour; the law wants eighteen numbers
-    assert near(POLE/10*3.6, 27) and near(POLE/18*3.6, 15) and near(pole(4.5)-pole(4), 3) and 27-15 == 12
-    # the songs: four forward, two backward and close together
-    assert [round(t, 2) for t in songs()] == [1.78, 11.67, 13.89, 14.11, 16.78, 28.22] and [t for t in songs() if speed(t) < 0] == songs()[2:4]
-    # flat twice, backwards only between the two places, and the bend changes at 10.14
-    assert near(speed(13), 0) and near(speed(15), 0) and all(speed(13+k/50) < 0 for k in range(1, 100)) and near(speed(14), -13.5)
-    # the letter fell out at pole 54, on the way there
-    first = next(k/1000 for k in range(10000, 13000) if pole(k/1000) >= 54)
-    assert 11.26 < first < 11.28 and 15 < speed(first) < 16
-    # without the letter only the first song and the last one are left; backwards at ten at the most there are four
-    assert len([t for t in songs() if t < 4 or t > 26]) == 2 and len(times(SONG)) == 4
-    # the cubic, the quotient and the quartic
-    assert (cubic(-1), cubic(1), cubic(0), cubic(-2), cubic(2)) == (2, -2, 0, -2, 2)
-    assert all(cubic(x/9)+3*x/9 > 0 for x in range(1, 9)) and all(cubic(-x/9)-3*x/9 < 0 for x in range(1, 9))
-    assert ratio(1) == .5 and max(ratio(k/100) for k in range(-900, 901)) == .5 and all(near(2*x*(x*x-3), 0) for x in (0, 3**.5, -3**.5))
-    assert (quartic(3), quartic(2), quartic(0), quartic(4)) == (-27, -16, 0, 0) and min(quartic(k/100) for k in range(-200, 500)) == -27
-    d1, d2 = lambda x: 4*x**3-12*x*x, lambda x: 12*x*x-24*x                    # noqa: E731
-    assert d1(-1) < 0 and d1(1) < 0 and d1(4) > 0 and d2(-1) > 0 and d2(1) < 0 and d2(3) > 0
+    assert [first(x) for x in (-2, -1, 0, 1, 2)] == [-2, 2, 0, -2, 2]
+    assert first(3) == 18 and first(10) == 970 and first(100) == 999700 and first(-10) == -970
+    places = [F(k, 8) for k in range(-40, 41)]
+    for x in places:
+        assert first(-x) == -first(x) and second(-x) == -second(x)
+        assert close(first, first_slope, float(x)) and close(first_slope, lambda u: 6 * u, float(x))
+        assert (first(x) > 0) == (-ROOT < x < 0 or x > ROOT)
+        assert (first_slope(x) > 0) == (abs(x) > 1) and (first_slope(x) < 0) == (abs(x) < 1)
+        assert first(x) - (-3 * x) == x ** 3                                  # the gap to the tangent at 0
+        assert x == 0 or first(x) == x ** 3 * (1 - F(3) / x ** 2)
+        assert close(second, second_slope, float(x)) and close(second_slope, second_bend, float(x))
+        assert (second_slope(x) > 0) == (abs(x) < 1)
+        assert (second_bend(x) > 0) == (-ROOT < x < 0 or x > ROOT)
+        assert abs(second(x)) <= F(1, 2) and (abs(second(x)) == F(1, 2)) == (abs(x) == 1)
+        assert second_slope(x) >= F(-1, 8)                                    # the fastest fall is at the root of 3
+    assert first_slope(0) == -3 and first(-1) == 2 and first(1) == -2
+    assert isclose(second(ROOT), ROOT / 4) and round(second(ROOT), 2) == .43 and isclose(second_slope(ROOT), -1 / 8)
+    assert second(10) == 10 / 101 and round(second(10), 3) == .099 and round(second(100), 3) == .01
+    assert 1.7 < ROOT < 1.75 and round(.73 * 60) == 44
+    # the question about x^4 - 4x^3
+    for x in places:
+        slope, bend = 4 * x * x * (x - 3), 12 * x * (x - 2)
+        assert close(lambda u: u ** 4 - 4 * u ** 3, lambda u: 4 * u * u * (u - 3), float(x), 1e-5)
+        assert (slope > 0) == (x > 3) and (bend < 0) == (0 < x < 2) and x ** 4 - 4 * x ** 3 >= -27
+    assert 3 ** 4 - 4 * 27 == -27 and 2 ** 4 - 4 * 8 == -16
     print('ok')

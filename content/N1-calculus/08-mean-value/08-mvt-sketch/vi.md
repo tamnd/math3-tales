@@ -1,286 +1,162 @@
 ---
 title: Chân dung một đường cong
+form: 2
+quote: "Cái mũi thì đúng. Còn từ mũi ra đến hai tai là tôi đoán."
+by: "Họa sĩ của đồn cảnh sát, nói về bức vẽ đầu tay"
 ---
 
-::: sofar
-**Chuyện đã qua.** Có một lúc Oliver đã đi đúng mười tám, điều ấy chắc chắn. Càng xe của cậu đã hát sáu lần, mà không ai biết vì sao. Từ tối qua bột mì nằm ngoài sân, bị niêm phong, còn bánh thì chỉ đủ sáng nay. Đến trưa bà thẩm phán đóng sổ, và rồi mọi thứ phải đợi tuyết tan. Nhưng Oliver biết những lần hát ấy từ đâu ra. Cậu đã xin một tờ giấy thật to.
+Tòa án đang tìm một kẻ mà chưa ai thấy mặt. Trên cửa dán một tờ giấy, đề TRUY NÃ, dưới đó là $x^3-3x$, dưới nữa ghi: ai mang được chân dung đến thì thưởng một hũ mật ong. Oliver thay ba con số vào, chấm ba điểm lên giấy rồi đặt cái thước lên. Khít không chê vào đâu được. Năm phút sau cậu đã đứng trước bà thẩm phán, tay cầm một đường thẳng và một cái thìa.
+
+Bà để cái thìa sang một bên. Bà hỏi: giữa các điểm chấm thì đường cong làm gì, sao cậu biết?
+
+![Hình 1. Tờ truy nã, bức chân dung và cái thìa.](figs/01-vi.svg)
+
+## Ba điểm chấm và bao nhiêu nghi phạm
+
+Oliver đã chọn $-2$, $0$ và $2$. Công thức cho ra $-2$, $0$ và $2$. Thế thì kẻ bị truy nã là đường thẳng $y=x$, cậu nghĩ vậy. Bà thẩm phán bèn tự tay thay thêm $1$ và $-1$.
+
+| $x$ | $-2$ | $-1$ | $0$ | $1$ | $2$ |
+|---|---:|---:|---:|---:|---:|
+| $x^3-3x$ | $-2$ | $2$ | $0$ | $-2$ | $2$ |
+| Đường thẳng của Oliver | $-2$ | $-1$ | $0$ | $1$ | $2$ |
+
+Tại $1$, đường cong thấp hơn đường thẳng ba đơn vị. Vậy phải lấy năm điểm, hay một trăm điểm? Thêm điểm thì có đỡ, nhưng chưa xong chuyện, vì giữa điểm thứ chín và điểm thứ mười vẫn có thể có cả một quả núi. Các điểm chấm cho biết người ta đã thấy đường cong ở đâu. Còn lúc không ai thấy thì nó làm gì, chúng không nói.
+
+![Hình 2. Ba nghi phạm. Cả ba cùng đi qua ba điểm chấm ấy.](figs/02-vi.svg)
+
+Về việc này ta có những nhân chứng tốt hơn. Đạo hàm $f'$ cho biết đường cong đi lên hay đi xuống. Đạo hàm cấp hai $f''$, tức độ dốc của độ dốc, cho biết nó cong về phía nào. Mỗi nhân chứng lại nói được về cả một quãng dài cùng lúc. Vì thế không cần hỏi công thức hàng trăm câu. Chỉ cần **sáu câu hỏi**, ai có đủ câu trả lời thì vẽ được đường cong.
+
+::: {.verse}
+**Truy nã**
+
+| Cầm ba cái điểm trong tay,
+| Cậu đem thước kẻ thẳng ngay một hàng.
+| Đường cong đâu có dễ dàng,
+| Bên trên một quãng, rồi sang dưới liền.
+| Xin thêm điểm nữa chỉ phiền,
+| Hỏi xem dốc xuống hay lên chỗ nào,
+| Hỏi xem cong lối ra sao,
+| Hai đầu đi mãi, đi vào tận đâu.
 :::
 
-Mười một giờ sáng thứ Bảy, ổ bánh cuối cùng đã hết. Ông thợ bánh mang tới tờ giấy lót lò của ổ bánh ấy. Nó dài bằng cái giường và thơm phức. Họ ghim nó lên cửa chuồng ngựa.
+## Cuộc thẩm vấn
 
-"Cháu sẽ kể hết," Oliver nói. Quanh mũi cậu tái nhợt.
+**Sống ở đâu?** Số nào cũng thay vào $f(x)=x^3-3x$ được. Vậy đường cong chạy suốt cả trục số, không hở chỗ nào. Nó còn có một thói quen giúp ta đỡ được nửa việc: khi $x$ đổi dấu thì $f(x)$ cũng chỉ đổi dấu, $f(-2)=-f(2)$. Hàm số như vậy gọi là **hàm lẻ**. Quay ngược tờ giấy lại, hình vẽ trông vẫn y như cũ.
 
-"Kể thôi chưa đủ," bác thư ký khổ sở nói. Bác cầm một tờ mẫu, và nhìn là biết bác vừa tìm thấy nó một phút trước. "*Muốn khép lại một vụ án phải nộp kèm một bức chân dung của sự việc.* Đây là trang cuối. Chưa ai đến được trang cuối bao giờ." Bác hắng giọng. "Tôi đã tự vẽ thử."
+**Cắt trục ngang ở đâu?** Từ $x^3-3x=x(x^2-3)=0$ ta được $0$ và $\pm\sqrt3$, khoảng $\pm1{,}73$. Giữa hai nghiệm liền nhau, một đường cong liên tục không đổi bên được, vì muốn đổi thì dọc đường phải đi qua $0$ (đó là định lý giá trị trung gian). Nên mỗi quãng chỉ cần thử một số. Ta có $f(1)=-2$, vậy từ $0$ đến $\sqrt3$ đường cong nằm dưới trục.
 
-Bác cho mọi người xem. Đó là một con ngựa năm chân.
+**Lên ở đâu, xuống ở đâu?** Độ dốc là $f'(x)=3x^2-3=3(x-1)(x+1)$, bằng $0$ tại $-1$ và $1$. Tại $0$ nó bằng $-3$, nên đường cong đi xuống trên cả quãng từ $-1$ đến $1$, còn ở ngoài quãng ấy thì đi lên. Tại $-1$ đường cong đang lên chuyển sang xuống, đó là một cực đại địa phương, cao $f(-1)=2$. Tại $1$ là một cực tiểu địa phương, $f(1)=-2$.
 
-"Đấy mới là một khoảnh khắc," Alice nói. "Sự việc thì kéo dài nửa tiếng cơ ạ."
+**Cong về phía nào?** Ở đây $f''(x)=6x$. Bên trái $0$ số này âm, nên độ dốc giảm dần và đường cong lõm, vồng lên như cây cầu. Bên phải $0$ nó lồi, võng xuống như sợi dây phơi. (Có sách gọi ngược lại. Ở đây đường cong lồi là đường nằm dưới dây cung của mình, như nửa bên phải của Hình 3.) Tại $0$ kiểu cong này chuyển sang kiểu cong kia. Chỗ như thế gọi là **điểm uốn**.
 
-"Có bảy dòng để ghi câu trả lời của nhân chứng," bác thư ký nói. "Vậy là bảy câu hỏi. Không hơn."
+| | trước $-1$ | $-1$ | $-1$ đến $0$ | $0$ | $0$ đến $1$ | $1$ | sau $1$ |
+|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| $f'$ | $+$ | $0$ | $-$ | $-3$ | $-$ | $0$ | $+$ |
+| $f''$ | $-$ | $-6$ | $-$ | $0$ | $+$ | $6$ | $+$ |
+| $f$ | lên | $2$ | xuống | $0$ | xuống | $-2$ | lên |
 
-"Bảy thôi ạ?" Oliver nói. "Nhưng nửa tiếng có vô số khoảnh khắc! Khoảnh khắc nào cháu cũng ở một chỗ mà!"
+**Ở hai đầu thì sao?** Tờ giấy có mép, đường cong thì không. Ta viết $f(x)=x^3\big(1-\frac3{x^2}\big)$. Ra thật xa thì cái ngoặc gần bằng $1$, và đường cong làm giống hệt $x^3$. Bên phải nó vượt lên trên mọi mức, chẳng hạn $f(10)=970$, bên trái nó xuống dưới mọi mức. Vì thế cực đại địa phương $2$ không phải là giá trị lớn nhất. Mới đến $x=3$ đường cong đã ở độ cao $18$.
 
-Giáo sư Abel đưa bút chì cho Alice. "Cháu không cần hỏi từng khoảnh khắc," ông nói. "Vẽ mặt người, ai lại vẽ từng sợi tóc."
+**Vậy mặt mũi ra sao?** Đến lúc này mới vẽ. Chấm các điểm trước: các nghiệm, chỗ cao, chỗ thấp và điểm uốn. Rồi nối lại, và trên mỗi quãng cái bảng cho biết nét bút phải đi lên hay đi xuống, cong về phía nào.
 
-Cửa sổ phía trên đang mở. Chiếc găng nằm trên bệ, không động đậy.
+![Hình 3. Bức chân dung thứ nhất. Bên trái vồng lên, bên phải võng xuống, còn ở giữa đường cong cắt ngang tiếp tuyến của chính mình.](figs/03-vi.svg)
 
-## Bảy dòng
+Oliver đem so với đường kẻ bằng thước. Ba điểm chấm thì cậu đúng cả ba, còn lại sai gần hết.
 
-Alice kẻ hai vạch. Sang phải là các phút, lên trên là các cọc bên đường, vì cứ bảy mươi lăm mét lại có một cái cọc, và cọc nào cũng đánh số. "Một," cô nói. "Nó bắt đầu ở đâu và kết thúc ở đâu?"
+## Một thoáng ngồi thẳng
 
-"Mười giờ ở cọc không. Mười rưỡi ở cọc một trăm hai mươi. Có đóng dấu rồi."
+Điểm uốn đáng được nhìn kỹ thêm. Hãy coi đường cong là con đường trên bản đồ, và bạn đạp xe trên đó từ trái sang phải. Chừng nào đường còn lõm, bạn nghiêng người sang phải. Khi đường lồi, bạn nghiêng sang trái. Ở giữa có một thoáng xe dựng thẳng.
 
-Cô chấm hai chấm, một ở dưới cùng bên trái, một ở trên cùng bên phải. Ai cũng nhìn khoảng giấy trống ở giữa.
+Tại chỗ ấy đường cong cắt ngang tiếp tuyến. Trong bức chân dung của ta, tiếp tuyến tại $0$ là đường thẳng $y=-3x$, và đường cong cách nó đúng $x^3$. Bên trái số này âm, bên phải dương. Đường cong từ phía dưới đi tới, chạm vào, rồi đi tiếp ở phía trên.
 
-Edmund cũng nhìn. "Kẻ một đường thẳng vào đấy là xong," ông ta nói. "Xong ngay. Có cả khung."
+Từ đó Oliver rút ra một kết luận. Nếu xe dựng thẳng nghĩa là $f''=0$ thì chỉ việc tìm nghiệm của $f''$. Cậu thử với $x^4$. Đạo hàm cấp hai là $12x^2$, tại $0$ nó bằng $0$. Điểm uốn đây rồi, cậu nói. Nhưng ở cả hai bên $0$, số $12x^2$ đều dương. Người đi xe nghiêng trái, ngồi thẳng lên một thoáng, rồi lại nghiêng trái. Con đường chẳng hề đổi chiều cong.
 
-"Đấy là chiếc xe buồn tẻ," Alice nói. "Hai. Có chỗ nào đường cong nằm phẳng không? Tức là dọc đường anh có đứng lại không?"
+Cho nên $f''(c)=0$ mới chỉ là một mối nghi. **Muốn có điểm uốn thì chiều cong ở hai bên phải khác nhau.** Với chỗ nằm ngang ta cũng từng phải dè chừng như vậy, vì nằm ngang chưa chắc đã là đỉnh.
 
-Mất một lúc. Con ngựa thò đầu ra khỏi chuồng, ngay phía trên tờ giấy, và nhìn xuống cậu.
+![Hình 4. Ở cả hai đường cong, đạo hàm cấp hai tại điểm chấm bằng không. Chỉ đường bên trái đổi chiều cong và cắt ngang tiếp tuyến.](figs/04-vi.svg)
 
-"Hai lần," Oliver nói. "Ở cọc năm mươi bảy, lúc mười giờ mười ba. Và ở cọc năm mươi tư, lúc mười giờ mười lăm."
+::: {.verse}
+**Trên xe đạp**
 
-Bác thư ký viết xuống. Rồi bác gạch đi. "Cháu nói ngược rồi. Năm mươi tư đến *trước* năm mươi bảy chứ."
-
-"Không ạ," Oliver nói. "Cháu không nói ngược."
-
-"Sao cháu biết giờ chính xác thế?" giọng nói phía trên hỏi.
-
-"Cháu đếm ạ. Suốt cả đường. Mỗi giây một số, con ngựa thích thế. Còn lúc ở giữa thì cháu đếm ngược, từ một trăm hai mươi trở xuống, vì không thì nó không chịu đi lùi." Cậu nuốt nước bọt. "Đếm đến không thì chuông điểm mười giờ mười lăm."
-
-Bây giờ thì ai cũng hiểu. Không ai nói ra. Alice chấm hai chấm nữa và đặt lên mỗi chấm một thanh gỗ ngắn, thật ngang.
-
-"Ba," cô khẽ nói. "Lúc nào anh đi tới, lúc nào đi lùi?"
-
-"Đi tới cho đến cọc năm mươi bảy. Rồi lùi về năm mươi tư. Rồi đi tới cho đến đây. Đường hẹp quá, không quay đầu được."
-
-Vậy ở đó có một ngọn đồi, và ngay sau nó là một chỗ trũng. *Phẳng như mặt ghế, mà cao.* Cô vẽ thật nhạt, như người ta vẽ khi còn muốn tẩy đi. Nhưng cô chưa biết đường cong phải đi từ chấm này sang chấm kia như thế nào.
-
-![Hình 1. Sáng thứ Bảy, hơn mười một giờ một chút. Con ngựa ngắm bức chân dung từ trên xuống. Nó có mặt ở đó, nhưng chưa ai hỏi nó cả.](figs/1-door.svg)
-
-## Cái đoạn không chịu khớp
-
-"Bốn," Alice nói. "Lúc nào anh nhanh lên, lúc nào chậm lại?"
-
-Bác thư ký phải viết chữ thật nhỏ. "Bốn phút đầu thì nhanh lên. Rồi đi đều đến mười phút. Rồi chậm lại cho đến khi đứng hẳn. Rồi nhanh lên một phút, đi lùi. Rồi chậm lại một phút, cho đến khi lại đứng. Rồi nhanh lên đến phút mười chín. Đi đều đến phút hai mươi sáu. Rồi chậm lại cho đến cổng."
-
-"Nhanh lên là dốc hơn," Alice nói. "Vậy chỗ ấy đường cong võng xuống, như sợi dây. Còn chậm lại là bớt dốc dần, nên nó cong lên như cái cầu." Cô có một cành liễu mảnh. Cô uốn nó giữa các chấm rồi vẽ men theo. Võng. Thẳng. Cái cầu, cho đến thanh gỗ nằm ngang đầu tiên. Đến đấy thì ổn.
-
-"Bây giờ nhanh lên," cô nói. "Vậy là võng." Cô uốn cành liễu ngược lại và đặt vào ngọn đồi.
-
-Cành liễu đi lên trên.
-
-Cô xoay nó, cô đẩy nó, nó vẫn đi lên trên. Chấm tiếp theo thì ở *bên dưới*, ở cọc năm mươi tư, và không có cách nào uốn tới đó mà không bị gãy.
-
-"Nhưng đúng là anh có nhanh lên mà," Oliver nói. "Anh biết chắc!"
-
-Bạn nghĩ sao? Cậu nói thật. Cậu đứng yên, rồi một phút sau thì đi nhanh hơn, có điều là đi lùi. Vậy ở đó đường cong phải cong thế nào? Hãy lấy một cái thước áp vào một ngọn đồi bạn vừa vẽ. Rồi đẩy nó chầm chậm qua đỉnh, xuống phía bên kia. Nó quay về phía nào?
-
-Alice áp thanh gỗ vào đường cong rồi đẩy nó đi. Bên trái ngọn đồi nó dốc lên. Trên đỉnh nó nằm ngang. Qua đỉnh nó dốc xuống, rồi dốc xuống nữa. Từ đầu đến cuối nó chỉ quay về một phía.
-
-"Xuống một tầng thì anh có đi lên đâu," cô nói chậm rãi. "Anh đi xuống *dưới không*. Trước là hai mươi bảy, rồi không, rồi trừ mười hai hay gần thế. Càng lúc càng nhỏ đi, rồi lại nhỏ đi nữa. Với con ngựa thì anh nhanh lên. Với đường cong thì vẫn là cái cầu lúc nãy, chỉ là sườn bên kia của nó."
-
-Cô vẽ tiếp cái cầu, qua đỉnh đồi rồi đi xuống. Đến giữa hai chấm, ở phút mười bốn, cô dừng lại. "Còn ở đây thì anh hãm. Đi lùi và chậm lại. Vậy là từ trừ mười hai lên đến không." Thanh gỗ bắt đầu quay về phía kia. "Ở đây nó võng. Võng suốt đến phút mười chín."
-
-"Vậy đến phút mười bốn thì cái cầu thành sợi dây," giáo sư nói.
-
-"Nhưng ở đấy có gì để nhìn đâu," Oliver nói. "Không đồi, không trũng. Anh còn chẳng thấy có gì khác."
-
-"Thanh gỗ thì thấy," Alice nói. "Ở đấy nó đi xuyên qua đường cong."
-
-Cô hỏi các cọc ở những lúc còn lại, và đó là câu hỏi thứ năm. Mười hai. Bốn mươi tám. Năm mươi lăm rưỡi. Sáu mươi sáu. Một trăm linh tám. Cành liễu đi qua hết, và không chỗ nào bị gãy.
-
-![Hình 2. Bức chân dung. Dưới tấm kính lúp mạnh là đoạn từ phút mười đến quá phút mười lăm một chút. Trên đồi và trong chỗ trũng, thanh gỗ nằm ngang, còn ở chấm đỏ thì cái cầu thành sợi dây.](figs/2-portrait.svg)
-
-## Mười
-
-"Sáu," Alice nói, và cô hỏi chỉ cho đủ thôi. "Ở những đoạn đi đều. Nhanh bao nhiêu?"
-
-"Trên xe làm gì có đồng hồ," Oliver nói. "Nhưng anh đếm từ cọc này sang cọc kia. Một, hai, ba. Đến mười thì gặp cọc tiếp theo. Lần nào cũng mười."
-
-"Bảy mươi lăm mét trong mười giây," Alice vừa nói vừa viết. "Tức là bảy mét rưỡi một giây, vậy là..."
-
-Cô ngừng lại. Cây bút chì cũng ngừng.
-
-"Em nói đi," Oliver nói.
-
-"Hai mươi bảy."
-
-Im đến nỗi bác gác đêm mở một mắt ra. Bác đang ngủ trên đống bột, và bác ngủ rất ngon, lần đầu tiên trong tuần.
-
-"Không phải mười tám," Alice nói.
-
-"Mười tám cũng có," Oliver nói. "Bốn lần. Nhưng chỉ là đi ngang qua thôi."
-
-Cô không nhìn cậu. Cô vẽ bức thứ hai bên dưới bức thứ nhất, thấp xuống một tầng, và trong đó chỉ có vận tốc. Lên hai mươi bảy, đi ngang, xuống qua số không, thấp hơn không một chút, lại lên, đi ngang, rồi xuống. Rồi cô kẻ hai vạch mảnh cắt qua nó, một ở độ cao mười hai, một ở dưới số không cũng xa chừng ấy.
-
-"Bác gác đêm ơi," cô nói. "Bác đếm giúp cháu với ạ."
-
-Bác gác đêm đi tới bằng mép bàn chân. Bác đặt ngón tay lên giấy. "Đây," bác thì thầm. "Lúc cậu ấy nhanh lên. Rồi lâu lắm không có gì. Đến đây thì cậu ấy hãm. Chỗ này hai lần, sát nhau. Hai lần khẽ đấy, chúng ở bên dưới. Đi lùi thì nó chỉ ngân nga thôi. Rồi đây. Rồi lại lâu lắm không có gì." Ngón tay dừng lại. "Và đây. Sáu."
-
-Bác bỏ cái mũ trên cùng ra. Dưới nó là cái thứ hai, và bác bỏ luôn cả cái ấy.
-
-"Không phải sáu nhân chứng," bác nói. "Là một câu chuyện."
-
-![Hình 3. Xuống một tầng thì chỉ còn vận tốc. Càng xe hát ở mười hai, đi tới hay đi lùi cũng vậy. Đường vận tốc cắt hai độ cao ấy đúng sáu lần.](figs/3-songs.svg)
-
-## Dòng thứ bảy
-
-Bác thư ký nhìn tờ mẫu. "Còn một dòng," bác nói. "Mà đã mười hai giờ kém mười lăm rồi."
-
-Alice nhìn ngọn đồi và chỗ trũng. Đó là mẩu nhỏ nhất trong cả bức tranh, gần như chỉ là một chỗ nét vẽ dày lên.
-
-"Vì sao anh quay lại?" cô hỏi.
-
-Oliver nhìn con ngựa.
-
-"Bức thư," cậu nói. "Câu trả lời cho Lummane. Lúc ấy mọi thứ đẹp quá. Con ngựa chạy, cọc bay vèo vèo, và anh nghĩ, mình đọc lại một lần nữa nào. Vì nó hay quá mà." Cậu nói với tờ giấy trên cửa chứ không nói với mọi người. "Đến cọc bốn mươi tám anh lấy nó ra. Anh thả lỏng dây cương, và xe chậm dần. Rồi nó biến mất. Vừa còn trong tay, thế mà không còn nữa. Mãi đến cọc năm mươi bảy, lúc định đọc tiếp, anh mới biết."
-
-"Rồi sao nữa?" Alice hỏi.
-
-"Nó nằm trong tuyết ở cọc năm mươi tư. Một góc bị ướt." Cậu lấy tay áo quệt mũi. "Cả tuần trước mọi người làm vì nó. Thế mà anh đánh rơi, chỉ vì muốn ngắm nó. Anh định kể mà. Anh định kể lúc ăn súp. Rồi đến thứ Hai, bức thư phạt đến, và mỗi ngày lại khó nói hơn."
-
-"Bức ấy tôi đóng dấu đây mà," bác thư ký bỗng nói. "Lúc 10.31. Góc bị ướt. Tôi xếp nó vào mục *Tuyết*."
-
-"Vậy là nó đi rồi ạ?" Alice hỏi.
-
-"Đi chuyến mười một giờ."
-
-Cô bật cười, và Euclid nhảy khỏi đống bột. "Thế thì ổn cả rồi!" cô kêu lên. "Anh ngốc ơi, nó *đi rồi* mà!"
-
-"Nhưng lần hai mươi bảy đầu tiên là vì vui," Oliver nói. "Chỉ có lần thứ hai là vì bức thư."
-
-"Nhìn là thấy mà," Alice nói. "Hai lần cao bằng nhau."
-
-## Một nhân chứng
-
-Bức chân dung được cuộn lại và theo dây đi lên. Nó thò ra khỏi cả hai đầu cái hộp thiếc. Rồi nghe thấy tiếng giấy hồi lâu, và chiếc đồng hồ lớn trên vòm cổng chỉ mười hai giờ kém sáu phút.
-
-"Tôi đã viết *Nhân chứng: không có*," cuối cùng bà thẩm phán nói. "Tôi viết một tuần trước, và thế là sai. Có một người có mặt từ đầu đến cuối. Tôi đã không hỏi, vì tôi nghĩ để khỏi nộp phạt thì cậu ấy nói gì mà chẳng được." Tiếng bút sột soạt. "*Một.*"
-
-"Bây giờ đến tiền phạt. Mười tám thì đã chứng minh được, bằng một lý lẽ. Thế là ba xu. Hai mươi bảy thì mới chỉ được nói ra."
-
-"Nhận ba xu đi," Edmund thì thầm. "Nhận ba xu đi, cậu ơi! Với tư cách chuyên gia, tôi xin cậu đấy."
-
-Nộp ba xu thì túi tiền còn chín xu. Oliver cầm túi tiền từ tay giáo sư rồi giơ lên.
-
-"Nhưng chính cháu nói ạ," cậu nói. "Cháu có mặt ở đó mà. Hai mươi bảy trừ mười lăm là mười hai."
-
-Cả túi tiền chỉ có chừng ấy. Cái hộp đi xuống, rồi lại đi lên, kêu lách cách.
-
-"Ba mươi năm nay người ta đến bán nhân chứng cho tôi," giọng nói bảo. Nghe nó không vững lắm. "Chín trăm người, có khi hai người chung một áo. Đây là người đầu tiên trả tiền cho điều mình nói. Chấp nhận. Vụ án khép lại." Có vật gì nặng nện xuống vật gì bằng gỗ. Cùng lúc ấy, đồng hồ bắt đầu điểm mười hai tiếng.
-
-Ông thợ bánh không đợi đến tiếng cuối. Mỗi nách ông kẹp một bao bột, và sáp niêm phong bay tung toé.
-
-::: {.play #bend-pieces}
-![](figs/play-still.svg)
-
-**Cái cầu hay sợi dây?** Các chấm đã đúng, nhưng những đoạn ở giữa còn thẳng. Chạm vào một đoạn thì nó võng xuống như sợi dây. Chạm lần nữa thì nó cong lên như cái cầu. Khi mọi đoạn đều đúng thì không còn chỗ gãy nào. Hãy bắt đầu với chuyến đi của Oliver, và coi chừng cái đoạn mà cậu vừa lùi vừa nhanh lên. Rồi thử ba đường cong còn lại. Trên giấy thì bạn chấm các điểm của $x^3-3x$ tại −2, −1, 0, 1 và 2, rồi uốn một cành cây mảnh qua chúng.
+| Nghiêng phải, rồi nghiêng trái,
+| Đường uốn khúc quanh co.
+| Giữa hai lần nghiêng ấy
+| Ngồi thẳng, khỏi phải lo.
+|
+| Nhưng nghiêng trái, ngồi thẳng,
+| Rồi lại trái như thường,
+| Thì chỉ là ngơi chút,
+| Chứ đâu đã đổi đường.
 :::
+
+## Tờ truy nã thứ hai
+
+Hôm sau trên cửa có tờ giấy mới: $g(x)=\dfrac x{1+x^2}$. Lần này Oliver đã chuẩn bị kỹ. Theo cậu, đường cong nào rồi cuối cùng cũng bỏ đi thật xa, lên hoặc xuống, vì đường thứ nhất đã làm thế. Bà thẩm phán để cậu tự hỏi cả sáu câu.
+
+Nó sống trên cả trục số, vì $1+x^2$ không bao giờ bằng $0$. Nó là hàm lẻ. Nó chỉ cắt trục ngang tại $0$ và cùng dấu với $x$. Quy tắc đạo hàm của thương, sau vài dòng tính, cho
+
+$$g'(x)=\frac{1-x^2}{(1+x^2)^2},\qquad g''(x)=\frac{2x\,(x^2-3)}{(1+x^2)^3}.$$
+
+Hai mẫu đều dương, nên dấu chỉ do tử quyết định. Đường cong đi xuống cho đến $-1$, đi lên từ $-1$ đến $1$, rồi từ đó đi xuống. Giá trị nhỏ nhất là $g(-1)=-\frac12$, giá trị lớn nhất là $g(1)=\frac12$. Chiều cong đổi ba lần, tại $-\sqrt3$, $0$ và $\sqrt3$.
+
+Còn hai đầu. Chia cả tử và mẫu cho $x$: $g(x)=\dfrac1{x+1/x}$. Ra xa thì mẫu rất lớn, nên $g(x)$ dần đến $0$, với $g(10)\approx0{,}099$ và $g(100)\approx0{,}01$. Đường cong này chẳng bỏ đi đâu cả. Nó đến gần trục ngang bao nhiêu cũng được, mà với $x>0$ thì không bao giờ chạm tới. Đường thẳng được một đường cong tiến lại gần như thế gọi là **tiệm cận**.
+
+Số $\frac12$ có đúng là giá trị lớn nhất của tất cả, chứ không chỉ quanh đó? Đúng, và ta chứng minh được ngay từ những gì vừa hỏi. Bên phải, đường cong lên cho đến $1$ rồi sau đó chỉ xuống. Bên trái, nó nằm dưới trục.
+
+![Hình 5. Bức chân dung thứ hai. Đường cong không ra khỏi dải từ âm một nửa đến một nửa, và càng ra xa càng nép sát vào trục.](figs/05-vi.svg)
+
+Khuôn mặt thứ hai này các bác sĩ có quen. Với một số loại thuốc, có thể dùng nó làm mô hình đơn giản: $g(x)$ là lượng thuốc có trong máu $x$ giờ sau khi uống. Khi đó đỉnh cho biết lúc nào thuốc mạnh nhất, là sau một giờ. Điểm uốn cho biết lúc nào thuốc tan đi nhanh nhất, là sau $\sqrt3$ giờ, khoảng một giờ bốn mươi lăm phút. Từ lúc uống đến lúc ấy đường cong lõm, độ dốc giảm dần, sau đó đường cong lồi và độ dốc lại tăng. Vậy ở đó độ dốc nhỏ nhất, tức là xuống nhanh nhất.
+
+## Đường cong có lỗ hổng
+
+Vẽ xong hai bức, Oliver muốn bỏ qua câu hỏi đầu tiên. Bà thẩm phán bèn đưa cho cậu $\frac1x$. Tại $-1$ nó bằng $-1$, tại $1$ nó bằng $1$. Cậu nối hai điểm lại, và nét bút chạy qua $0$, nơi $\frac1x$ không có giá trị. Độ dốc là $-\frac1{x^2}$, luôn luôn âm. Vậy đường cong này đi xuống ở bên trái $0$ và đi xuống ở bên phải, thế mà tại $1$ lại cao hơn tại $-1$. Chẳng có gì mâu thuẫn. Hai mảnh không dính với nhau: đi từ trái sang, mảnh thứ nhất đến gần lỗ hổng thì tụt xuống dưới mọi mức, còn mảnh thứ hai từ trên mọi mức đi xuống. Lỗ hổng cũng tính là một đầu, và ở đó ta cũng phải hỏi đường cong làm gì.
+
+![Hình 6. Đường cong 1/x. Nét nối đứt đoạn là sai, vì ở 0 không có ai sống.](figs/06-vi.svg)
+
+## Con đường đã đi
+
+![Hình 7. Sáu câu hỏi theo đúng thứ tự.](figs/07-vi.svg)
+
+Oliver được hũ mật ong, và được trả lại cái thìa. Bà thẩm phán treo các bức chân dung ngoài hành lang, dưới mỗi bức ghi một dòng. Bức thứ nhất: "Trốn thoát ở cả hai đầu." Bức thứ hai: "Vô hại. Chưa ai thấy ra khỏi dải từ âm một nửa đến một nửa." Dưới $\frac1x$ bà ghi: "Hai người."
+
+Các bức chân dung đều vẽ tay, và ở gần điểm uốn cây bút chì cứ thế đi theo tiếp tuyến. Trên một đoạn ngắn chẳng ai nhìn ra chỗ khác. Oliver vừa liếm thìa vừa nghĩ. Tiếp tuyến chép lại đường cong tại một chỗ, chép được độ cao và độ dốc. Nếu bản chép có thêm cả độ cong, rồi cả độ cong của độ cong, thì từ một điểm duy nhất người ta giả mạo được đường cong đến tận đâu?
 
 ## Bí mật toán học
 
-Những câu hỏi của Alice dùng được cho mọi đường cong. Nó bắt đầu ở đâu, kết thúc ở đâu, và nằm phẳng ở đâu? Ở đâu nó đi lên, ở đâu đi xuống? Ở đâu nó võng xuống, ở đâu nó cong lên như cái cầu? Dấu của $f'$ và $f''$ trả lời gần hết. Đường cong $f(x)=x^3-3x$ làm đúng như Oliver từ phút mười đến phút mười chín. Với nó thì $f'(x)=3(x-1)(x+1)$ và $f''(x)=6x$.
+> **Điểm uốn.** Cho $f$ khả vi trên một khoảng mở chứa $c$. Điểm $c$ là điểm uốn của $f$ nếu có $\delta>0$ sao cho $f$ lồi trên một trong hai khoảng $(c-\delta;c]$, $[c;c+\delta)$ và lõm trên khoảng kia.
+>
+> **Cách tìm.** Nếu $f''$ liên tục và đổi dấu tại $c$ thì $c$ là điểm uốn và $f''(c)=0$. Riêng điều kiện $f''(c)=0$ thì chưa đủ, như $x^4$ cho thấy tại $0$.
+>
+> **Sáu câu hỏi.** 1. Tập xác định, và $f$ chẵn hay lẻ? 2. Nghiệm và dấu của $f$. 3. Nghiệm và dấu của $f'$: tăng, giảm, cực trị địa phương. 4. Dấu của $f''$: lồi, lõm, điểm uốn. 5. Giới hạn ở các đầu của tập xác định và ở các lỗ hổng. 6. Chấm các điểm rồi nối lại.
 
-| $x$ | trước −1 | −1 | −1 đến 0 | 0 | 0 đến 1 | 1 | sau 1 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| $f'$ | + | 0 | − | −3 | − | 0 | + |
-| $f''$ | − | −6 | − | 0 | + | 6 | + |
-| $f$ | lên, cầu | đồi, 2 | xuống, cầu | đổi | xuống, dây | trũng, −2 | lên, dây |
+Hàm số là chẵn nếu $f(-x)=f(x)$, như $x^4$, và khi đó nửa bên trái là ảnh trong gương của nửa bên phải. Cực trị địa phương là tên chung cho cực đại và cực tiểu địa phương.
 
-> **Điểm uốn.** Hàm khả vi $f$ có **điểm uốn** tại $c$ nếu ngay trước $c$ nó lồi còn ngay sau $c$ nó lõm, hoặc ngược lại. Nếu $f''$ liên tục và đổi dấu tại $c$ thì $c$ là điểm uốn, và $f''(c)=0$.
+## Sổ tay của Alice
 
-Tại một điểm như thế, đường cong đi xuyên qua chính tiếp tuyến của nó. Ở số không, tiếp tuyến của đường cong này là $y=-3x$. Hiệu của hai bên là $x^3$, âm ở bên trái và dương ở bên phải. Nhưng chỉ có $f''(c)=0$ thì chưa đủ. Với $x^4$, đạo hàm cấp hai tại số không bằng không, thế mà đường cong võng xuống ở cả hai bên.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Chỉ có điểm chấm thì chưa đủ | Ba nghi phạm qua ba điểm | Đừng vội tin cái thước |
+| $f'$ và $f''$ nói về cả một quãng | Cái bảng dấu cộng, dấu trừ | Biết chuyện xảy ra giữa các điểm |
+| Điểm uốn | Người đi xe ngồi thẳng rồi đổi bên | Tìm lúc thay đổi nhanh nhất hay chậm nhất |
+| $f''=0$ mới là mối nghi | Trái, thẳng, lại trái | Xem cả hai bên |
+| Hai đầu và lỗ hổng | "Hai người" | Không nối những gì rời nhau |
 
-![Hình 4. Đường cong trong bảng. Bên trái, cho đến số không, nó là cái cầu, còn bên phải nó là sợi dây. Ở số không, thanh gỗ đi xuyên qua đường cong.](figs/4-cubic.svg)
+## Thử nghĩ xem
 
-## Câu đố
+1. Hàm số $f(x)=x^4-4x^3$ đi lên ở đâu, đi xuống ở đâu? Giá trị nhỏ nhất là bao nhiêu?
+2. Hàm số ấy có điểm uốn ở đâu?
+3. Chỗ nằm ngang tại $0$ của hàm số ấy có phải là cực trị địa phương không?
 
-1. Hãy vẽ $x^4-4x^3$. Ở đâu nó đi xuống, ở đâu đi lên, ở đâu nó võng? Ở số không nó nằm phẳng. Đó là đồi hay chỗ trũng?
-2. $\dfrac x{1+x^2}$ lên cao đến đâu? Và nó có mấy điểm uốn?
-3. Nếu bức thư nằm yên trong túi thì càng xe đã hát mấy lần? Còn nếu lúc lùi Oliver không bao giờ nhanh hơn mười ki-lô-mét một giờ thì mấy lần?
-
-::: answers
-**1.** Ở đây $f'(x)=4x^2(x-3)$ và $f''(x)=12x(x-2)$. Vậy nó đi xuống cho đến 3, sau đó đi lên, và chỗ thấp nhất là −27. Nó võng xuống cho đến 0 và từ 2 trở đi, còn ở giữa thì cong lên như cái cầu. Ở số không nó phẳng, nhưng trước đó và sau đó nó đều đi xuống. Vậy chẳng phải đồi, cũng chẳng phải chỗ trũng. **2.** $f'(x)=\frac{1-x^2}{(1+x^2)^2}$, nên chỗ cao nhất là tại 1, và ở đó nó bằng $\frac12$. Nó đổi chiều cong ở ba điểm, là $-\sqrt3$, 0 và $\sqrt3$. **3.** Hai lần, một lần lúc đầu và một lần lúc cuối. Nếu lùi chỉ đến mười thì là bốn lần, vì mất hai lần hát khẽ.
+::: {.answers}
+**Lời giải.** 1. $f'(x)=4x^2(x-3)$. Đường cong đi xuống cho đến $3$, từ đó đi lên. Vậy giá trị nhỏ nhất là $f(3)=81-108=-27$. 2. $f''(x)=12x(x-2)$ dương khi $x<0$, âm giữa $0$ và $2$, dương khi $x>2$. Vậy chiều cong đổi tại $0$ và tại $2$. 3. Không. Trước $0$ đường cong đi xuống, sau $0$ vẫn đi xuống. Chỗ ấy nằm ngang, đồng thời là điểm uốn.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Bảy câu trả lời không định được từng điểm của đường cong. Giữa hai chấm, ta vẫn có thể vẽ nó cao hơn hay thấp hơn một sợi tóc, mà mọi câu trả lời vẫn đúng. *Hình dáng* thì chắc chắn, và người ta vẽ chân dung là để thấy hình dáng. Với lại, không ai đếm được đúng mỗi giây một số khi cọc cứ bay vèo vèo. Một Oliver thật sẽ sai một hai ki-lô-mét một giờ. Các toà án thật cũng trừ hao cho chuyện ấy.
+**Một chỗ không có tiếp tuyến.** Trong thư gửi Fermat ngày 22 tháng 11 năm 1636, Roberval viết về một đường cong cổ, đường conchoid. Đến một điểm nào đó nó cong ra ngoài, từ đó trở đi lại cong vào trong, và ông cho điều ấy là đáng khâm phục. Ông nói thêm rằng tại điểm đó không kẻ được đường thẳng nào chạm vào đường cong, vì đường thẳng sát nhất lại cắt ngang. Trong một bài của Fermat in năm 1679, khi ông đã mất, những chỗ như thế được gọi là "puncta inflexionum", và ông bảo phải tìm ra chúng thì mới vẽ được đường cong cho hoàn chỉnh. Ngày nay đường thẳng cắt ngang ở đó cũng gọi là tiếp tuyến.
 
-## Trên bến tàu
+*Nguồn: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (I)", mục "Inflection point".*
 
-Cổng đã mở, và nó dày hơn họ tưởng nhiều. Cụ Jothsev đã thắng con ngựa vào chiếc xe của bác thợ xay. "Ta đem trả bác ấy," cụ nói. "Đi mười lăm thôi. Đến mười hai thì ta sẽ nán lại một chút mà nghe." Con ngựa cái ở lại, và nó nhìn theo cụ cho đến khúc quanh đầu tiên.
+**Tờ truy nã thứ hai có tên hẳn hoi.** Đường cong $y=\frac x{1+x^2}$ thuộc loại "serpentine", nghĩa là đường hình con rắn. De L'Hôpital và Huygens đã nghiên cứu loại đường này năm 1692, còn Newton đặt tên và nghiên cứu chúng năm 1701. Chúng có mặt trong bảng phân loại lớn của ông về các đường cong bậc ba, in ở London năm 1710. Nhìn phân số thì không thấy con rắn này là bậc ba. Phải nhân với mẫu đã: $x^2y+y=x$.
 
-Ba giờ chiều, cả thị trấn thơm mùi bánh mì. Họ ngồi trên bậc đá phía trong cổng, mỗi người một ổ bánh nóng, và Alice đọc những gì cô đã viết ở mép tờ giấy lót lò.
-
-::: verse
-| Hỏi xem nó bắt đầu từ đâu,
-| hỏi chỗ nào nó nằm thật phẳng,
-| hỏi nó leo, nó cong ra sao,
-| rồi chờ một lát, trong im lặng.
-|
-| Thế là xong. Cần chi hỏi hết
-| từng điểm một xem đứng thế nào.
-| Vài nét đúng thôi là ra mặt,
-| ai nhìn vào cũng nhận ra nhau.
-|
-| Nhưng nếu có điều nó không kể,
-| một chỗ nó cứ đi vòng qua,
-| thì hỏi *vì sao*. Rồi quay mặt,
-| đợi đến khi nào nó nói ra.
-:::
-
-"Em có quay mặt đi đâu," Oliver nói.
-
-"Có chứ," Alice nói. "Em nhìn con ngựa mà."
-
-Túi tiền rỗng không, nằm nhẹ tênh trong túi áo, và Oliver thấy thế cũng không đến nỗi. Cậu ngửa đầu ra sau. Phía trên vòm cổng, ở mặt trong, có những chữ lớn khắc vào đá. Đứng ngoài thì không thấy được.
-
-"Tên thị trấn đây này," cậu nói. "*Sắp Đến.*" Cậu cười. "Tên gì lạ thế! Em thử nghĩ mà xem, sống ở đây thì người ta hỏi đang ở đâu, lại phải đáp là Sắp Đến..."
-
-Alice ngừng nhai.
-
-"Những quyển sổ khách," cô nói. "Ở tất cả các quán trọ. Trên tường cạnh giá treo áo. *Sắp đến.*" Cô đứng dậy. "Có phải bảo là không còn xa nữa đâu. Đấy là một cái địa chỉ! Lummane đã cho mình biết là *ở đâu*."
-
-Họ nhìn lên con phố. Nó dốc và đầy tuyết, và tít trên cao là ngọn núi.
-
-"À, vụ án phải lưu làm hai bản," bác thư ký nói. Bác ngồi trên họ hai bậc, áo dính đầy bột. "Một bức cho bà thẩm phán, một bức cho thị trấn. Chúng tôi có người sao chép lo việc ấy. Chủ nhật cũng làm. Chỉ cần mang đến một góc của đường cong thôi."
-
-"Một *góc* thôi ạ?" Alice nói. "Thế phần còn lại?"
-
-"Tôi chưa hỏi bao giờ," bác thư ký nói. "Nhưng từ nay tôi sẽ hỏi."
-
-Cạnh bậc thấp nhất, tuyết đã tan vì ông thợ bánh vừa đặt một cái khay nóng xuống đó. Một cái cọc gỗ nhỏ nhô lên. Trên cọc có một con số, ngoài ra không có gì.
-
-*512.*
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện xảy ra thế nào? · Mọi con tàu trên một tờ giấy**
-
-Vào những năm 1840, nước Pháp xây những tuyến đường sắt dài đầu tiên, và nhiều tuyến chỉ có một đường ray cho cả hai chiều. Kỹ sư Charles Ibry trông coi việc chạy tàu từ Paris đến Rouen. Ông vẽ giờ sang phải và các ga lên trên. Thế là mỗi con tàu thành một đường. Đường càng dốc thì tàu càng nhanh. Chỗ nào nằm ngang thì tàu đang đứng. Chỗ nào hai đường cắt nhau thì hai con tàu gặp nhau, và ở đó nên có thêm một đường ray nữa. Một bài báo năm 1847 cho thấy bàn vẽ của ông với một cái thước xoay được. Người ta hay gán công ấy cho một người khác, vì ông này in một bức như thế trong cuốn sách nổi tiếng năm 1878.
-
-*Nguồn: Sandra Rendgen, "Historical Infographics: From Paris with Love", 2019.*
-:::
-
-::: card
-**Có người đã nhầm · Cái điểm không gì chạm vào**
-
-Ngày 22 tháng 11 năm 1636, Gilles de Roberval viết cho Fermat về một đường cong lúc đầu cong về một phía rồi lại cong về phía kia. Ông bảo rằng ở điểm nằm giữa thì không đường thẳng nào chạm vào nó, và ông thấy điều ấy thật đáng ngạc nhiên. Đường thẳng đúng thì ông biết rõ. Ở đó nó nằm sát đường cong hơn mọi góc mà ta vẽ được. Nhưng nó đi xuyên qua đường cong, và Roberval không muốn gọi thế là chạm. Ngày nay ta gọi nó là tiếp tuyến. Fermat đặt tên cho những chỗ như thế là *puncta inflexionum*, những điểm uốn. Mãi đến năm 1679 tên ấy mới được in, khi ông không còn sống nữa.
-
-*Nguồn: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", mục inflection point.*
-:::
-
-::: links
-**Truyện sau:** 9.1, *Cả đường cong từ một điểm*. Chủ nhật ở Sắp Đến, và có một người chỉ cần một góc.
-
-**Quay lại:** 8.1, *Trên đỉnh thì phẳng*. Ở đó lần đầu tiên một thanh gỗ nằm ngang trên một đường cong.
-
-**Bưu thiếp từ ga S17** (Hàm số và đồ thị): *"Alice thân mến, nay chúng tôi vẽ chân dung cả qua thư. Bảy câu hỏi là đủ. Hôm qua có một vị khách trả lời câu nào cũng là không. Vẽ xong thì ông ấy là một đường nằm ngang, và ông ấy thích lắm. Edmund & Sons, chi nhánh Chân Dung."*
-
-**Trong Math3 Handbook:** N1, mục 8.8, định nghĩa `def:mvt-inflection-point`, ví dụ `ex:mvt-sketch-cubic` và `ex:mvt-sketch-rational`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Serpentine", MacTutor, Famous Curves.*
