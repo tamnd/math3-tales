@@ -139,7 +139,7 @@ def chords(t, num):
     s.dot(x, y, INK, 6)
     s.dot(*q, INK, 6)
     s.text(x - 14, y - 106, num(7 ** .5, 3), at='end', size=16, bold=True)
-    s.text(x - 150, 30, t['seven'], size=17, bold=True)
+    s.text(x - 80, 30, t['seven'], size=17, bold=True)
     for yy, c, words in ((310, BLUE, t['sq']), (338, ORANGE, t['non'])):
         s.line(34, yy - 5, 66, yy - 5, c, 4)
         s.text(76, yy, words, at='start', size=15)

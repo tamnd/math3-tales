@@ -74,6 +74,10 @@ if __name__ == '__main__':
             single[q * a % p] += sign(a, p)
         assert single == [sign(q, p) * sign(a, p) for a in range(p)]
         assert all((x - y) % q == 0 for x, y in zip(power(p, q), single, strict=True))
+    # seven notches for the chord of 3
+    b = bundles(3, 7)
+    assert 2 ** 7 == 128 and len(b) == 2 + 18 and 126 == 7 * 18 and (-3) ** 3 == -27 == 1 - 28 and -3 % 7 == 4 and sign(-3, 7) == sign(7, 3) == 1
+    assert power(3, 7)[1] - power(3, 7)[0] == -27 and power(3, 7)[2] - power(3, 7)[0] == 27 and 5 * (5 - 1) % 3 != 0
     # the questions at the end
     b = bundles(3, 5)
     assert len(b) == 2 + 6 and star(3) == -3 and (-3) ** 2 == 9 and 9 % 5 == 4 and sign(-3, 5) == sign(5, 3) == -1 and 2 ** 5 == 32

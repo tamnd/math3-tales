@@ -11,9 +11,9 @@ TEXT = {
     'en': dict(
         stove='stove', left='four sticks left', tied='20 bundles', bundle='one bundle: 3 equal products', alone='alone',
         cube='the chord to the power 3', short=['short account', '5 · g'], long=['account in sticks', '−g + 3X'], times='times g', end=['25 = −5 + 3Y', '3 divides 5 + 1'],
-        yes='square', no='no square', mirror='mirror',
-        four='four notches: back after 2 turns', five='five notches: steps of 2 reach all',
-        road=[('Sticks', 'a notch for each bracket'), ('Bundles', 'q turns of one stick'), ('Single sticks', 'the sign of q for p'),
+        yes='square', no='no square', mirror='mirror', star='7* = −7 stops at 4',
+        four='four notches: back after 2 shifts', five='five notches: steps of 2 reach all',
+        road=[('Sticks', 'a notch for each bracket'), ('Bundles', 'one stick and its shifts'), ('Single sticks', 'the sign of q for p'),
               ('Short account', 'the sign of p* for q'), ('One law', 'both signs are equal'), ('q is prime', 'or a bundle is too small')],
         titles=['A kitchen with a stove. Quennadom holds a stick in front of it, three more lie on the table, and Alice raises her hand. Twenty bundles are piled up on the right',
                 'Three sticks with the notches 1 1 2, 2 1 1 and 1 2 1 in one bundle, and next to them a stick with 3 3 3',
@@ -24,16 +24,16 @@ TEXT = {
     'vi': dict(
         stove='lò', left='còn thừa bốn que', tied='20 bó', bundle='một bó: 3 tích bằng nhau', alone='đứng một mình',
         cube='hợp âm lũy thừa bậc 3', short=['cách tính ngắn', '5 · g'], long=['tính bằng que củi', '−g + 3X'], times='nhân với g', end=['25 = −5 + 3Y', '5 + 1 chia hết cho 3'],
-        yes='số chính phương', no='không phải', mirror='gương',
-        four='bốn số: 2 lần xoay là như cũ', five='năm số: bước dài 2 tới mọi chỗ',
-        road=[('Que củi', 'mỗi ngoặc khắc một số'), ('Bó củi', 'q cách xoay của một que'), ('Que lẻ', 'dấu của q trên mặt p'),
-              ('Tính cách ngắn', 'dấu của p* trên mặt q'), ('Một định luật', 'hai dấu bằng nhau'), ('q nguyên tố', 'nếu không, bó thiếu que')],
+        yes='số chính phương', no='không phải', mirror='gương', star='7* = −7 dừng ở 4',
+        four='bốn số: 2 lần là như cũ', five='năm số: bước dài 2 tới mọi chỗ',
+        road=[('Que củi', 'mỗi ngoặc khắc một số'), ('Bó củi', 'đưa số cuối lên đầu'), ('Que dôi ra', 'dấu của q trên mặt p'),
+              ('Cách tính ngắn', 'dấu của p* trên mặt q'), ('Một luật', 'hai dấu bằng nhau'), ('q nguyên tố', 'nếu không, bó thiếu que')],
         titles=['Căn bếp có cái lò. Bà Quennadom cầm một que củi trước cửa lò, ba que nữa nằm trên bàn, Alice giơ tay. Hai mươi bó củi xếp bên phải',
                 'Ba que khắc 1 1 2, 2 1 1 và 1 2 1 trong một bó, bên cạnh là một que khắc 3 3 3',
                 'Từ một ô có hai mũi tên dẫn tới hai cách tính, rồi từ đó tới đẳng thức 25 = -5 + 3Y',
                 'Mặt đồng hồ mười một vạch với một đường gương thẳng đứng. Các số chính phương 1, 3, 4, 5 và 9 màu xanh. Một mũi tên dẫn từ 7 sang 4',
                 'Bên trái là vòng tròn bốn chỗ, bước dài hai chỉ tới hai chỗ. Bên phải là vòng tròn năm chỗ, mọi chỗ đều nằm trên một hình sao',
-                'Sáu bước: que củi, bó củi, que lẻ, tính cách ngắn, một định luật, q nguyên tố']),
+                'Sáu bước: que củi, bó củi, que dôi ra, cách tính ngắn, một luật, q nguyên tố']),
 }
 
 
@@ -131,7 +131,7 @@ def mirror(t, num):
         e = sign(k, 11)
         s.add(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="17" fill="{BLUE if e == 1 else ORANGE if e else "#fff"}" stroke="{INK}" stroke-width="1.4"/>')
         s.text(cx, cy + 6, k, '#fff' if e else INK, bold=True)
-    s.text(452, 116, '7* = −7 = 4', at='start', size=20, bold=True)
+    s.text(452, 116, t['star'], at='start', size=20, bold=True)
     for yy, c, words in ((160, BLUE, t['yes']), (192, ORANGE, t['no'])):
         s.dot(462, yy - 5, c, 9)
         s.text(482, yy, words, at='start')
