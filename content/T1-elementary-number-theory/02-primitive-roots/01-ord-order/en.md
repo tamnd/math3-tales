@@ -1,219 +1,174 @@
 ---
 title: When Is the Dancer Home?
+form: 2
+quote: "Whoever is not on stone 1 may smell the soup, but may not eat it."
+by: "House rules of the dance school, rule 4 of 4"
 ---
 
-::: riddle
-| One counts by steps, and one by leaps,
-| and both come home when twelve are done.
-| Put nought beside the place of one,
-| and turn the thing the counter keeps.
+At Lennadom's dance school you get your soup only on stone 1. Lennadom is the mistress of the school, a lady so tall and straight that new pupils sometimes hang their hats on her by mistake, and she has thought about the rule for a long time. A hungry dancer, she says, never forgets where home is.
 
-*Chapter 2. The Dance around the Dial*
+The yard of the school is a dial with thirteen stones, numbered from 0 to 12. Everybody begins on stone 1. Each dancer has a number sewn on the back, and it never changes. At each beat of the drum the dancer multiplies the number of the stone underfoot by the number on the back, and goes to that stone. If the result is too large, full rounds of thirteen are thrown away.
+
+Dancer 5 showed Alice and Oliver how it goes. First beat: $1\cdot5=5$, stone 5. Second beat: $5\cdot5=25$, and $25-13=12$, stone 12. Third beat: $12\cdot5=60$, and $60-52=8$, stone 8. Fourth beat: $8\cdot5=40$, and $40-39=1$. He was home. He bowed and got his soup.
+
+![Figure 1. The way of dancer 5. After four beats he is back on stone 1. The cat Euclid sleeps on stone 0, where no dancer ever comes.](figs/01-en.svg)
+
+After $k$ beats dancer $a$ stands on the stone with the number $a^k$, less all full thirteens. The number of beats until he is home for the first time is called the **order** of $a$ modulo 13, and one writes
+
+$$\operatorname{ord}_{13}(5)=4.$$
+
+The word has two everyday meanings, and neither helps here. The order is not a command, and it is not a place in a queue. It is a time: how long does it take until the first soup?
+
+## The cook wants a list
+
+The cook of the school does not care for dancing, but she must know when to bring which plate. So Alice followed all twelve dancers with a piece of chalk.
+
+| Dancers | Their way | Steps until home |
+|---|---|---:|
+| 1 | 1 | 1 |
+| 12 | 1, 12 | 2 |
+| 3 and 9 | dancer 3: 1, 3, 9 | 3 |
+| 5 and 8 | dancer 5: 1, 5, 12, 8 | 4 |
+| 4 and 10 | dancer 4: 1, 4, 3, 12, 9, 10 | 6 |
+| 2, 6, 7 and 11 | dancer 2: 1, 2, 4, 8, 3, 6, 12, 11, 9, 5, 10, 7 | 12 |
+
+Oliver had expected that a large number runs home quickly, or slowly, or at least that a large number does something. But 12 needs two steps and 11 needs twelve. The number on the back does not tell the time, at least not at first sight.
+
+Something else is strange in the last column. It has 1, 2, 3, 4, 6 and 12 in it. Nobody needs five steps. Nobody needs seven, eight, nine, ten or eleven. The cook had laid out a spoon for each beat, and half of the spoons were never used.
+
+![Figure 2. One square for each step until home. At the beats 5, 7, 8, 9, 10 and 11 nobody comes home for the first time.](figs/02-en.svg)
+
+Why does nobody need five? Before we can answer this, there is a more urgent question, and Alice could not sleep because of it.
+
+## The road that runs into a ring
+
+There are only thirteen stones, so a dancer who goes on and on must some day come to a stone where he has been before. From there on everything repeats. But who says that it is stone 1? Alice drew what she was afraid of: a road that leads away from home, and then a ring in which the poor man goes around until the soup is cold, and the school is closed, and the drum has a hole.
+
+![Figure 3. On the left, what Alice fears. On the right, the neck of the drawing from near: two arrows arrive at the same stone.](figs/03-en.svg)
+
+Look at the neck of her drawing, the place where the road meets the ring. Two arrows arrive there, one from the road and one from the ring. So two different stones, times the same number, would give the same stone. Can this happen?
+
+For dancer 5 it cannot, because his step can be undone. Since $5\cdot8=40$, and 40 is 1 after three rounds, a step "times 5" is taken back by "times 8". If dancer 5 stands on a stone and wants to know where he came from, he multiplies by 8 and gets one stone, and not two. So the stone that comes again first has no neck. It has nothing before it on the road, and that is stone 1. The way of dancer 5 is a ring, and home is on it.
+
+The numbers that can be undone are called **units**, and the number that undoes a unit is its inverse. In Chapter 1 the units were found: $a$ is one modulo $n$ exactly when $a$ and $n$ have no common divisor except 1. Thirteen is a prime, so each stone from 1 to 12 is a unit.
+
+What happens to somebody who cannot be undone? In the back yard there is a dial with only twelve stones, and there dancer 2 went off happily: 1, 2, 4, 8. Then came $16$, less twelve, which is 4. After that he went from 4 to 8 and from 8 to 4. The numbers 2 and 12 have the divisor 2 in common, so each stone that he reaches is even, and 1 is odd. Professor Abel took a sandwich out to him in the evening.
+
+![Figure 4. Dancer 2 on the dial with twelve stones. Two arrows arrive at stone 4, and none leads back to 1.](figs/04-en.svg)
+
+So only units have an order, and each unit has one. Whoever has a step that can be undone comes home.
+
+::: {.verse}
+**The Soup Rule**
+
+| The soup is hot, the drum is loud,
+| And Five steps lightly through the crowd.
+| He takes four steps, he makes his bow:
+| The first who may be eating now.
+|
+| Poor Two went out where twelve stones lie
+| And saw his spoon and saucer dry.
+| From four to eight, from eight to four:
+| He'll never pass the kitchen door.
 :::
 
-::: sofar
-**The story so far.** In the Bell Hills each bell counts the days in a circle of its own. Alice and Oliver have a ticket that is valid up to day 83, a notebook with one stroke of a bell that belongs to no hill, and the habit of throwing away full rounds. Alice wants to hear each bell from near. The bell of the first hill she has heard. So it is Monday, day 8, and they are on their way to the second hill.
+## A thousand beats
+
+On holidays the drum does not stop. Whoever comes home goes on dancing, and the round begins again. Where is dancer 5 after 1000 beats?
+
+Nobody has to dance for this. Dancer 5 is home at the beats 4, 8, 12 and so on. He has a little clock of his own with four hours, and while the stones are counted by thirteens, his beats are counted by fours. Now $1000=250\cdot4$, so he is at home and has eaten 250 plates of soup. Dancer 3 is home every three beats. $1000=333\cdot3+1$, so he has done 333 rounds and one step more, and he stands on stone 3.
+
+![Figure 5. Dancer 5 needs two dials. On the stones one throws away thirteens. On his step clock one throws away fours.](figs/05-en.svg)
+
+These are two different clocks, and people mix them up all the time. On the stones 13 is the same as 0. In the exponent it is not: $5^0$ is stone 1, but $5^{13}$ is stone 5, because $13=3\cdot4+1$.
+
+The step clock gives a rule for every beat $m$. Divide $m$ by the order $d$, so that $m=qd+r$, and the rest $r$ is smaller than $d$. The $q$ full rounds change nothing, and the dancer stands on the stone $a^r$. If $r$ is 0, he is home. If $r$ is not 0, he is not home, for otherwise he would have been home after $r$ beats already, and $d$ was the first time. So a dancer is home exactly at the multiples of his order, and at no other beat.
+
+## Why nobody needs five
+
+Now to the cook's spoons. Dancer 5 has a ring of four stones: 1, 5, 12, 8. What do the other eight stones do all day?
+
+Let him begin somewhere else, for once. From stone 2 he goes to $10$, then to $50-39=11$, then to $55-52=3$, and then $15-13=2$. That is again four stones. Stone 4 has not been visited yet. From there he goes to 7, to 9, to 6 and back to 4.
+
+![Figure 6. The multiplication by 5 cuts the twelve stones into three rings with four stones each. No stone is left over.](figs/06-en.svg)
+
+Three rings, each with four stones, and together they are all the twelve stones. This is no luck.
+
+| Question | Answer for dancer 5 | Why it holds for each unit |
+|---|---|---|
+| Can two rings share a stone? | No | A step can be undone, so no stone has two arrows coming in |
+| Can one ring be shorter than another? | No, each has 4 stones | From stone $s$ he is on $s\cdot5^k$ after $k$ beats. That is $s$ exactly when $5^k$ is 1, for $s$ can be undone too |
+| Is a stone left out? | No | Each unit lies on a ring: let him begin there |
+
+So the twelve stones are cut into rings of equal size, and the size is the order. Rings of three, four or six fit into twelve. Rings of five do not. If somebody needed five steps, he would cut the twelve stones into rings of five, and two stones would be left over with no ring to go to. This is why the drawer is full of clean spoons.
+
+Nothing in this depends on 13. Take any dial with $n$ stones, and count its units. Their number is written $\varphi(n)$, with a Greek letter that is read "phi". A unit cuts these $\varphi(n)$ stones into rings of equal size, so **the order of each unit divides $\varphi(n)$**. And at beat number $\varphi(n)$ each of them is home, some for the first time and some for the hundredth.
+
+The rule does not promise the opposite. The back yard with twelve stones has the units 1, 5, 7 and 11. Four units, so four steps would be allowed. But $5^2=25$, $7^2=49$ and $11^2=121$ are all 1 there, and nobody needs more than two. Which divisors really occur is a new question.
+
+Two small things follow from the step clock, and we shall use them later.
+
+| Somebody does this | What happens | Example |
+|---|---|---|
+| Takes $k$ steps at one beat | The order $d$ becomes $d$ divided by the greatest common divisor of $k$ and $d$ | Dancer 2 needs 12. In threes that is dancer $2^3=8$, who needs 4. In fives it is dancer 6, and he still needs 12, because 5 and 12 share nothing |
+| Dances on two dials at once, whose sizes have no common divisor | He is home on both at the least common multiple of the two orders | Dancer 2 needs 3 steps on the dial of 7 and 10 on the dial of 11, so he needs 30 on the dial of 77 |
+
+## The road so far
+
+![Figure 7. From the first bow to the clean spoons.](figs/07-en.svg)
+
+::: {.verse}
+**Rings of Equal Size**
+
+| If your step can be undone,
+| You will come home to number one.
+| Count the beats until you do:
+| That's the clock that goes with you.
+|
+| Throw full rounds of it away.
+| Only what is left will stay.
+| And your ring must fit, you'll find,
+| With no lonely stone behind.
 :::
 
-On the second hill everybody walks on tiptoe.
-
-They noticed it at the first house. A postman went by on tiptoe with a heavy bag. A woman crossed the road on tiptoe with a goose under her arm, and the goose, when she put it down, did it too. Oliver tried it as far as the well. Then he had a cramp.
-
-"Heels off!" said a voice behind the wall. "And one, and two, and three!"
-
-They looked through the gate. In the yard lay a dial, as large as a threshing floor. It had twelve flat stones around it with the numbers from 1 to 12, like a clock whose hands somebody has taken away for cleaning. On the stones stood people. They had numbers too, sewn on their backs. And in the middle, very long and very straight, on the points of her shoes, stood Mistress Lennadom.
-
-"You're late," she said. "Who are you?"
-
-![Figure 1. Monday morning in the yard of the dance school. The dial looks like a clock, but there are people on it.](figs/1-yard.svg)
-
-## Twelve stones, count by thirteen
-
-It turned out that they were nobody, and so they were allowed to sit on the wall.
-
-"There are twelve dancers," said Mistress Lennadom, "and each has one number. All of them begin on stone 1. At each beat you take the number of the stone on which you stand, times the number on your back. There you go. If it is too much, you throw away thirteens. Five, show them!"
-
-A boy with a 5 on his back stood on stone 1. "One," he said, and went to stone 5. "Five times five is twenty-five." He threw away thirteen and stood on stone 12. "Twelve fives are sixty." He threw away four thirteens, which took him a moment, and stood on stone 8. "Forty." And with three thirteens less he was on stone 1 again. He bowed, and then he stood still.
-
-"Who is home, bows and stays there," said Mistress Lennadom. "That is manners."
-
-"Why thirteens?" asked Oliver. "There are twelve stones."
-
-"Because thirteen is nought," said Alice. She had looked for it at once. "There's no stone nought. Whoever stood there could multiply as long as he liked, and he would never get away."
-
-Mistress Lennadom looked at her for the first time. She had not expected that from anybody on a wall. "My grandmother had a stone nought," she said. "There was always somebody sitting on it. We took it out."
-
-It would have been a happy school if there had not been the farms. Each of the stones, she told them, belongs to a farm. The farm has carried it up the hill, and on the day of the feast the people of the farm stand behind their stone and wait. If a dancer stands on it, the year will be good. If not, they are offended. Last year the 4 and the 5 had danced, one after the other. Stone 12 had seen both of them, and had been unbearable ever since. Stones 2, 6, 7 and 11 had seen nobody. Since then there had been no cheese from 2, no wood from 6 and no eggs from 7. And 11 sent her a letter each month, in which there was nothing at all.
-
-"I want one dancer," said Mistress Lennadom. "*One*, who stands on each stone once. Then nobody can say that his was the worse one. On Saturday is the feast. On Thursday, when our bell rings, I must call the number from the tower, and what has been called has been called."
-
-"And which number is it?" asked Alice.
-
-"If I knew that," said Mistress Lennadom, "would I be speaking to you?"
-
-## The road into the ring
-
-They looked on for an hour. A barrel organ stood by the wall, and an old man turned it. The song was six beats long, and it had always been six beats long.
-
-Dancer 3 went from 1 to 3, to 9, and from there to 27, which is 1. That was three steps, and he bowed. Dancer 12 went one stone to the left, and back again, and bowed. Dancer 1 bowed at once. He had been in the school for forty years, and people said that he had never made a mistake.
-
-![Figure 2. Three ways home. The 5 needs four steps, the 3 needs three, and the 12 needs two.](figs/2-ways.svg)
-
-"I'm afraid for them," said Alice.
-
-"For the dancers? Why?"
-
-She drew it on the wall with a piece of chalk. "There are only twelve stones. So at some time he *must* come to a stone where he has been before. I see that. And from there on it all repeats. But why is it stone 1? He could go from 1 to somewhere, and from there to somewhere else, and *there* he gets into a ring, and in the ring he goes around for ever, and he never comes home." She had drawn a road that ran into a circle, like a tadpole. "He would be dancing still when everybody has gone to bed!"
-
-It was a good drawing. Oliver looked at it for a long time, and he did not like it. They tried dancer 4: 4, 3, 12, 9, 10, 1. He was home. But that was only the fifth of them who got home, and Alice said that she was not afraid for the 4, she was afraid for the next one.
-
-Before you read on, look at the place in Figure 3 where the road meets the ring. Two arrows arrive at that stone. What is wrong with it?
-
-![Figure 3. The road of which Alice is afraid. Below, the same place from near.](figs/3-tadpole.svg)
-
-"Something's wrong at the neck," said Oliver at last.
-
-"Which neck?"
-
-"Of the tadpole. Two arrows come to the same stone there. One from the road and one from the ring." He took the chalk. "Say it's dancer 5. He stands here, and I ask him where he has come from. Then he must be able to *tell* me. Times five can be undone! It's the thing with the coats. If one counts by thirteen, it is times eight, because five times eight is forty, and forty is one. So he takes one step back, and that's *one* stone. Not two."
-
-"But he has been on this stone twice," said Alice slowly. "Once he came from the road..."
-
-"And once from the ring. And if he goes one step back, both times, he must come to the same stone, both times. So the neck is one stone further to the front. And I go one step back again."
-
-"And again," said Alice. She rubbed out the road with her sleeve, stone by stone, from the back to the front. At the end there was no road left, only the ring, and the 1 was on it. "It has no tail! The first stone where he can be for the second time is the one on which he has begun."
-
-"That only works because everybody here can be undone," said Oliver. "All twelve of them. Thirteen is a prime."
-
-The professor had been lying on his stomach next to the rain barrel, and he had let down a line into it. "And if somebody dances who cannot be undone?" he asked the barrel.
-
-They tried it in the sand, with a dial that counts by twelve, and a dancer with the number 2. He went from 1 to 2, to 4, to 8, and then to 16, which is 4. And there they had the tadpole. It went from 4 to 8 and from 8 to 4 for ever, and nobody on earth could call it back to 1.
-
-"Poor thing," said Alice.
-
-::: {.play #dancer-home}
-![](figs/play-still.svg)
-
-**Who is home when?** Choose a dancer and let the organ play. In each job somebody is wanted: one who is home after four steps, one who is home after six, one who is home after five, and one who stands on stone 9 after a thousand steps. For one of the jobs there is nobody. On paper, write the numbers from 1 to 12 in a circle, put a button on 1, and multiply. After six beats the song is over.
-:::
-
-## A thousand steps in one breath
-
-"Now I know something else," said Oliver. He was so pleased that he spoke on tiptoe. "Dancer 5 is home after four steps. If he doesn't bow and simply goes on, then he is home again after eight, and after twelve. So where is he after a thousand?"
-
-"You'll need a long afternoon for that," said Mistress Lennadom, who had listened after all.
-
-"No. Throw away the fours! A thousand is two hundred and fifty times four. He's standing at home." He looked around for more. "And the 3 has a way of three steps. A thousand is three hundred and thirty-three rounds and one step. He's standing on stone 3."
-
-"On the stones he throws away thirteens," said Alice, "and on the *steps* he throws away fours." She wrote that down, because these were two different things, and she could feel already that she would mix them up. "The stones have one circle, and the steps have another one. And everyone has his own!"
-
-Mistress Lennadom said nothing. She was counting something on her fingers, a dancer and a thousand beats, and she came to the end of it without music. Then she clapped her hands.
-
-"All of them now. Once through, from the front! And one!"
-
-The organ played. Twelve dancers went off from stone 1, each to his own place, and it looked like a dropped tray. At the second beat the 12 bowed. At the third the 3 and the 9 bowed, at the fourth the 5 and the 8, at the sixth the 4 and the 10. Then the song was over.
-
-Eight people stood on stone 1 with their hands at their sides and were home. And next door, crowded together on stone 12, stood the other four, one stone away from home and not there. They had numbers 2, 6, 7 and 11 on their backs, and they looked at their shoes.
-
-![Figure 4. After six beats. Eight are home. The four others stand next door, on stone 12.](figs/4-four.svg)
-
-"Again!" cried Mistress Lennadom. "Always the same four! Each time that the song stops they stand one stone too early. *One!* In six beats a person can get home!"
-
-"They haven't been in a tadpole," said Alice quickly. "They *can't* be. They only need longer."
-
-"How much longer?"
-
-Alice opened her mouth, and closed it.
-
-"On Saturday the farms will be standing here," said Mistress Lennadom. "I can't show them anybody who isn't finished when the song is finished. You four may go home. To your *own* home. Leave your chalk on the wall."
-
-The four went on tiptoe across the yard. The last one was the smallest in the whole school. She wore the 2, and it reached from her neck to her belt. At the gate she turned around.
-
-"I wasn't finished," she said.
+In the evening the cook counted plates. One dancer had needed one step, and one had needed two. Then it went on: two with three steps, two with four, two with six, and four with twelve. She said that somebody must have planned this. Alice looked at the row 1, 1, 2, 2, 2, 4 on the kitchen slate. If nobody had planned it, who had?
 
 ## The mathematical secret
 
-Take a number $a$ that can be undone modulo $n$. The **order** of $a$ modulo $n$ is the smallest number $d\ge 1$ of steps after which the dancer is home:
+> **Order.** Let $a$ and $n$ have no common divisor except 1. The order $\operatorname{ord}_n(a)$ is the smallest $k\ge1$ with $a^k\equiv1\pmod n$. It exists, because $a$ has an inverse modulo $n$.
+>
+> **The step clock.** If $d=\operatorname{ord}_n(a)$, then
+>
+> $$a^m\equiv1\pmod n\iff d\mid m,\qquad a^i\equiv a^j\pmod n\iff i\equiv j\pmod d.$$
+>
+> **Rings of equal size.** The order of $a$ divides $\varphi(n)$, the number of units modulo $n$. So $a^{\varphi(n)}\equiv1\pmod n$ for each unit $a$.
+>
+> **Jumps and pairs.** $\operatorname{ord}_n(a^k)=d/\gcd(k,d)$. If $m$ and $n$ have no common divisor except 1, then $\operatorname{ord}_{mn}(a)=\operatorname{lcm}(\operatorname{ord}_m(a),\operatorname{ord}_n(a))$.
 
-$$a^d\equiv 1\pmod n$$
+Read $a\equiv b\pmod n$ as "$a$ and $b$ are the same stone on the dial with $n$ stones". The upright stroke $d\mid m$ says that $d$ divides $m$. The double arrow means "exactly when". The signs gcd and lcm stand for the greatest common divisor and the least common multiple.
 
-There is always such a $d$. The powers $a,a^2,a^3,\dots$ have only finitely many stones to stand on, so two of them are equal, say $a^i\equiv a^j$ with $i<j$. Undo $i$ steps on both sides, and what is left is $1\equiv a^{j-i}$. That is how Alice rubbed out the tail.
+## Alice's notebook
 
-Now let $d$ be the order. Divide a number of steps $m$ by $d$: $m=qd+r$ with $0\le r<d$. Then $a^m=(a^d)^q\cdot a^r\equiv a^r$. So only the rest counts, and
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Order | The first plate of soup | Says when a power is 1 again |
+| Unit | A step that can be taken back | Without it nobody comes home |
+| Step clock | A second dial with $d$ hours, for the beats | Finds $5^{1000}$ in one line |
+| Rings | Twelve stones, three rings of four | The order can only be a divisor of $\varphi(n)$ |
+| Jumps | Several steps at one beat | Turns one known order into many |
 
-$$a^m\equiv 1 \iff d \text{ divides } m,\qquad a^i\equiv a^j \iff i\equiv j \pmod d.$$
+## Think about it
 
-On the stones one counts by $n$, and in the exponent one counts by $d$. In Chapter 1 there was a warning that one must not throw away sevens in the exponent. Here is what one may throw away: whole ways home.
+1. How many steps does dancer 2 need on a dial with 7 stones? Where is he after 100 beats?
+2. A dial with 11 stones has the ten units 1 to 10. Which orders are possible there? Dancer 3 has one of them. Which?
+3. On a dial with 15 stones dancer 3 sets off from stone 1. What happens to him, and which part of the reason fails?
 
-And $d$ cannot be just any number. In 1.8 it turned out that $a^{\varphi(n)}\equiv 1$, where $\varphi(n)$ is the number of the units. So $d$ is a divisor of $\varphi(n)$. On the dial of Mistress Lennadom that is 12, and so there are only ways of 1, 2, 3, 4, 6 or 12 steps. Nobody ever needs five. If you look at this list once more, you know something about the four at the gate that Mistress Lennadom does not know on this Monday.
-
-## Try it at home: a calendar for a dancer
-
-Take a prime number, say 11, and write the numbers from 1 to 10 in a circle. Choose a dancer, begin at 1, and draw his way with a coloured pencil. Then take the next colour. Some ways are stars, some are only a line there and back. Write next to each how many steps it had. You will need only four different numbers for all the ten.
-
-## Puzzles
-
-1. On a dial with six stones one counts by seven. How long is the way home for the 2, and for the 3?
-2. Where does dancer 10 stand on the dial of Mistress Lennadom after a hundred steps, if he never bows?
-3. The last digit of $7^{2026}$ is what a dancer with a 7 finds if he throws away tens. Which digit is it?
-
-::: answers
-**1.** The 2 goes 2, 4, 1 and is home after three steps. The 3 goes 3, 2, 6, 4, 5, 1 and needs six. **2.** The way of the 10 is 10, 9, 12, 3, 4, 1, and that is six steps. A hundred is sixteen rounds and four steps, so he stands on stone 3. **3.** The way of 7 is 7, 9, 3, 1, four steps. $2026=506\cdot 4+2$, and so it is 9.
+::: {.answers}
+**Answers.** 1. His way is 1, 2, 4 and then $8-7=1$, so he needs three steps. $100=33\cdot3+1$, so he stands on stone 2. 2. Only the divisors of 10 are possible: 1, 2, 5 and 10. The way of dancer 3 is 1, 3, 9, 5, 4 and then $12-11=1$, so his order is 5. 3. He goes 1, 3, 9, 12, 6 and then $18-15=3$. He walks around a ring without stone 1. Since 3 and 15 have the divisor 3 in common, times 3 cannot be undone, and stone 3 has two arrows: one from 1 and one from 6.
 :::
 
-## Where the story is not quite true
+## History notes
 
-A dancer who has to throw away four thirteens between two beats needs a slow organ. And Mistress Lennadom could have let the song play a second time. She does not think of it, for the same reason for which nobody ever does: it has always been six beats long.
+**No room for the proof.** On 18 October 1640 Pierre de Fermat wrote to Bernard Frenicle de Bessy about the powers of a number. Without fail, he said, each prime measures one of the powers less one, and the exponent of that power divides the prime less one. Once the first such power is found, all those whose exponents are multiples of the first do the same. That is the soup at beat 4, and then at 8, 12 and 16. How he knew it he did not say. "I would send you the proof," he added, "if I did not fear being too long." The reader of this tale has seen a proof, and it was three rings long.
 
-## On the landing
-
-There is no landing on the second hill. There is the rain barrel. The professor had pulled in his line, because the barrel was needed for the horses.
-
-Far away, one after the other, two bells rang. It was six o'clock on day 8, and those were the first hill and the third. The bell above them was silent. It counts by fours, and it would ring on Thursday.
-
-"She said that she wasn't finished," said Alice. She was still looking at the gate.
-
-"Hm," said the professor. "Did anybody ask her what comes next?"
-
-::: verse
-| Go on by leaps, go round and round,
-| no dancer leaves the dancing ground.
-| Whoever can undo his way
-| comes home to where he was, some day.
-:::
-
-"Tomorrow I'll have eight dancers," said Mistress Lennadom, and she shut the organ. "Eight that I can rely on. One of them will do it."
-
-Oliver had begun to write down the eight ways, from the shortest to the longest. When he came to the last one, he stopped, and he counted the stones in it. Then he counted them again.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**In their own words · Too long for a letter**
-
-On 18 October 1640 Pierre de Fermat wrote to Bernard Frenicle de Bessy about the powers of a number. He said that every prime number divides one of the powers less one, and that the exponent of this power divides the prime number less one. And once the first such power has been found, he went on, all those whose exponents are multiples of the first exponent do the same. This is the way home of the dancers, and its rounds. Fermat did not say how he knew it. He would send the proof, he wrote, "if I did not fear being too long".
-
-*Source: D. Pengelley, "How did Fermat discover his theorem?", 2025, arXiv:2502.11165, with translations from the "Oeuvres de Fermat", volume 2, page 209.*
-:::
-
-::: card
-**How it happened · Eight shuffles and nothing has changed**
-
-Cut a pack of 52 cards into two halves and let the cards fall together one by one, left, right, left, right, so that the top card stays on top. People who can do this call it a perfect shuffle. In each shuffle the place of a card is doubled, and one counts by 51. The powers of 2 are 2, 4, 8, 16, 32, 13, 26, 1, and so after eight perfect shuffles the whole pack lies as it did at the beginning. Fred Black, a rancher in Nebraska, worked out such charts, and it is said that he practised on horseback.
-
-*Source: P. Diaconis, R. L. Graham, W. M. Kantor, "The Mathematics of Perfect Shuffles", Advances in Applied Mathematics 4, 1983, pages 175 to 196.*
-:::
-
-::: links
-**Next tale:** 2.2, *The Head Count by Steps*, where Alice counts four people who are not there.
-
-**Look back:** T1 1.2, *Who Can Be Undone*, where a good number had a way back, and a coat purred.
-
-**A postcard from the station A3** (Groups): *"Dear Alice, we also have a dance school. Our dancers turn squares. A quarter turn is home after four, and a flip after two. Nobody here has numbers, and it works all the same. Edmund & Sons, Mirror Branch."*
-
-**A postcard from the station D1** (Combinatorics): *"Dear Oliver, thirteen pigeons came to our twelve boxes, and two of them had to share one. Your dancer knows this trouble. Ours have no way back, they stay for supper. Edmund & Sons, Pigeon Branch."*
-
-**In the Math3 Handbook:** T1, section 2.1, definition `def:ord-order`, and propositions `prop:ord-divides` and `prop:ord-order-of-power`.
-:::
+*Source: D. Pengelley, "How did Fermat discover his theorem?", 2025, arXiv:2502.11165, with translations from the "Oeuvres de Fermat", volume 2.*
