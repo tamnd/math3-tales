@@ -8,7 +8,7 @@ PENNIES = 10  # for one length
 
 
 def way(points):
-    return sum(abs(b - a) for a, b in zip(points, points[1:]))
+    return sum(abs(b - a) for a, b in zip(points, points[1:], strict=False))
 
 
 def detour(z):
@@ -17,7 +17,7 @@ def detour(z):
 
 if __name__ == '__main__':
     assert way(MONDAY) == F(16, 10) and way([START, GOAL]) == F(14, 10)
-    assert sum(b - a for a, b in zip(MONDAY, MONDAY[1:])) == F(14, 10)
+    assert sum(b - a for a, b in zip(MONDAY, MONDAY[1:], strict=False)) == F(14, 10)
     assert [detour(z) for z in STOPS] == [(F(7, 10), F(7, 10), F(14, 10)), (1, F(4, 10), F(14, 10)),
                                           (F(3, 2), F(1, 10), F(16, 10)), (F(1, 5), F(16, 10), F(18, 10))]
     assert sum(detour(z)[2] for z in STOPS) * PENNIES == 62 and 62 + way(MONDAY) * PENNIES == 78

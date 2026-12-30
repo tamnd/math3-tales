@@ -22,7 +22,7 @@ One length is 100 metres. The river is one length wide. The rope starts at the p
 | 1.2 | Triangle inequality, with the reason and with the case of equality | A clever stop makes the way shorter | Oliver pays for each try |
 | 1.2 | The fractions obey all eleven rules and still have the hole | The rules know about the hole | An empty twelfth nail |
 | 1.3 | Upper bound, bounded | A bound must be near | Lost socks on the rope |
-| 1.3 | Least upper bound: nobody passes it, and each step back is passed. It is a bet with a fixed order of moves | It is the largest member | The queue at 1/2, 2/3, 3/4 |
+| 1.3 | Least upper bound: nobody passes it, and each step back is passed. It is a bet with a fixed order of moves | It is the largest member | The row of socks at 1/2, 2/3, 3/4 |
 | 1.3 | There is at most one. Empty and unbounded sets have none | Each set has one | A table of sets |
 | 1.3 | The twelfth rule: each set that is not empty and has a bound has a least one. This makes the real numbers | One can prove it from the eleven | The nail gets its board |
 | 1.3 | Greatest lower bound, by turning the line round | It needs a new rule | The river seen from the other side |
