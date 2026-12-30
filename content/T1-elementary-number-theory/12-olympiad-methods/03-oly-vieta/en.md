@@ -39,7 +39,7 @@ That is a question with an unknown. Keep 8 and the quotient 4, and call the part
 
 $$z^2-32z+60=0$$
 
-This is an equation of degree two, and such an equation can have two solutions. We know one of them already, since 30 has just danced. The other we need not work out with a long formula. If the solutions are $30$ and $z'$, then the left side is the product $(z-30)(z-z')$. Multiply it out, and in front of $z$ stands the sum of the two, and at the end stands their product. The sum is 32, so the other solution is 2. The product tells the same: $30\cdot2=60$.
+This is an equation of degree two, and such an equation can have two solutions. We know one of them already, since 30 has just danced. The other we need not work out with a long formula. Call it $z'$, read "z prime". Then the left side is the product $(z-30)(z-z')$. Multiply it out. In front of $z$ stands the sum of the two solutions with a minus sign, and at the end stands their product. Here $-32$ stands in front of $z$, so the sum is 32 and the other solution is 2. The product tells the same: $30\cdot2=60$.
 
 ![Figure 3. The curve of z² − 32z + 60. It crosses zero at two places, equally far from the middle, 16. One of them is 30, and the other is its twin.](figs/03-en.svg)
 
@@ -57,7 +57,7 @@ The pair 27 and 240 goes the same way, with the quotient 9: from 240 to 3, from 
 
 ## Oliver goes the wrong way
 
-"Now I," said Oliver. He took the pair 30 and 8 and sent the *small* one away. Keep 30, and the sum of the solutions is $4\cdot30=120$. So the twin of 8 is 112, a gentleman who had to stoop. The quotient was still 4. Oliver was pleased and sent 30 away. Then came 418, who took the lamp down with his forehead. Oliver sent 112 away as well, and number 1,560 looked in through the skylight and asked whether it was here.
+"Now I," said Oliver. He took the pair 30 and 8 and sent the *small* one away. Keep 30, and the sum of the solutions is $4\cdot30=120$. So the twin of 8 is 112, a gentleman who had to stoop. The quotient was still 4. Oliver was pleased and sent 30 away. Then came 418. He took the lamp down with his forehead, and more than half of him stood out above the roof. Oliver sent 112 away as well, and number 1,560 looked down through the hole and asked whether it was here.
 
 ::: {.verse}
 **The Taller Partner**
@@ -73,21 +73,21 @@ The pair 27 and 240 goes the same way, with the quotient 9: from 240 to 3, from 
 |     "If up is where you go."
 :::
 
-![Figure 6. If the smaller number is changed for its twin, the dancers grow. The hall is 200 thumbs high.](figs/06-en.svg)
+![Figure 6. If the smaller number is changed for its twin, the dancers grow. Only the pair 1 and 1 has no taller partner. The hall is 200 thumbs high.](figs/06-en.svg)
 
-Oliver had done nothing false. Each of his pairs obeys the rule. The jump goes up as well as down, and on the way up from 0 and 2 one meets 8, 30, 112, 418, 1,560 and so on, each the partner of the one before. Only the way down has an end, and it is the end that knows the answer.
+Oliver had done nothing false. Each of his pairs obeys the rule. The jump goes up as well as down, and on the way up from 0 and 2 one meets 8, 30, 112, 418, 1,560 and so on, each the partner of the one before. One pair cannot climb. It is 1 and 1, for there the twin of 1 is $1\cdot1-1=0$. Every other pair can. But only the way down has an end, and it is the end that knows the answer.
 
 ## Why every pair must go down
 
-Two stairs that end well are not yet a reason. Now take any pair that may come in, call the larger number $x$ and the smaller $y$ (they may be equal), and call the quotient $k$. The rule is $x^2+y^2=k(xy+1)$. If we keep $y$, then $x$ is a solution of
+Two stairs that end well prove nothing yet. Now take any pair that may come in, call the larger number $x$ and the smaller $y$ (they may be equal), and call the quotient $k$. The rule is $x^2+y^2=k(xy+1)$. If we keep $y$, then $x$ is a solution of
 
 $$z^2-ky\,z+(y^2-k)=0$$
 
-Call its twin $x'$. We know their sum, $x+x'=ky$, and their product, $x\,x'=y^2-k$. That is enough for three questions.
+Call its twin $x'$, read "x prime". We know their sum, $x+x'=ky$, and their product, $x\,x'=y^2-k$. That is enough for three questions.
 
 **Is the twin a whole number?** Yes. It is $ky-x$, and this is one whole number less another. A half dancer never comes.
 
-**Is it smaller?** Yes. The product $x\,x'$ is less than $y^2$. If $x'$ were as large as $y$, then, as $x$ is also at least $y$, the product would be at least $y^2$. So $x'$ is smaller than $y$, and all the more it is smaller than $x$.
+**Is it smaller?** Yes. The product $x\,x'$ is $y^2-k$, so it is less than $y^2$. Now $x$ is at least $y$. If $x'$ were at least $y$ too, then the product would be at least $y\cdot y=y^2$, and it is not. So $x'$ is smaller than $y$, and $y$ is not larger than $x$. The twin is the smallest of the three.
 
 **Can it fall below zero?** No. The new pair still obeys the rule, so $x'^2+y^2=k(x'y+1)$. The left side is larger than 0. If $x'$ were $-1$ or less, then $x'y+1$ would be 0 or less, and the right side with it.
 
@@ -107,11 +107,9 @@ The jump needs an equation in which each unknown appears at most squared, so tha
 
 In the third row the sign in the divisor has changed, and already the square is gone: for 1 and 2 the quotient is $5:1$. Whoever carries the answer of one riddle over to the next will be sent out of the hall.
 
-The jump can do more than give a proof. Going up from the bottom, it makes a list of all solutions. In 1880 Andrei Markov looked at three dancers at once, $x^2+y^2+z^2=3xyz$. Keep two of them, and the third has a twin. From 1, 1, 1 one climbs to 1, 1, 2 and to 1, 2, 5. There the 2 can be changed, which gives 1, 5, 13, or the 1, which gives 2, 5, 29. So a tree grows, and every solution in positive whole numbers is in it.
+The jump can do more than give a proof. Going up from the bottom, it makes a list of solutions. In 1880 Andrei Markov looked at three dancers at once, $x^2+y^2+z^2=3xyz$. Keep two of them, and the third has a twin. So a tree grows from 1, 1, 1. It is known that every solution in positive whole numbers is in this tree, but we do not prove it here.
 
 ![Figure 7. The first triples of Markov's tree. From left to right a number is changed for its larger twin. From right to left the largest number is changed, and each way leads back to 1, 1, 1.](figs/07-en.svg)
-
-Does the largest number of a triple tell the other two? Georg Frobenius thought so in 1913. No counterexample is known, and as of December 2026 no proof for all triples has been accepted either.
 
 ## The road so far
 
@@ -127,7 +125,7 @@ Does the largest number of a triple tell the other two? Georg Frobenius thought 
 |
 | So in the end one dancer stands
 |     And bows to empty air.
-| He multiplies by himself alone,
+| He takes his number times itself,
 |     And so he makes a square.
 :::
 
@@ -147,7 +145,7 @@ Behind the open door someone was driving a nail into a wall. "One new face each 
 
 How to read the signs: $x'$ is read "x prime" and is only a name for the second solution. It has nothing to do with prime numbers. The two equations for the sum and the product are the formulas of François Viète, in Latin Vieta. They come from comparing $(z-x)(z-x')$ with the equation.
 
-Read upwards, the descent gives all pairs with the quotient $m^2$. They are neighbours in the list $0,\ m,\ m^3,\ \dots$, in which each number is $m^2$ times the one before it, less the one before that. For $m=2$ this is 0, 2, 8, 30, 112, 418, 1,560.
+Read upwards, the descent gives all pairs with the quotient $m^2$. For $m=1$ there is only the pair 1 and 1. For $m\ge2$ they are the neighbours in the list $0,\ m,\ m^3,\ \dots$, in which each number is $m^2$ times the one before it, less the one before that. For $m=2$ this is 0, 2, 8, 30, 112, 418, 1,560.
 
 ## Alice's notebook
 
@@ -176,6 +174,6 @@ Read upwards, the descent gives all pairs with the quotient $m^2$. They are neig
 
 *Source: Official site of the International Mathematical Olympiad, results and problems of 1988; A. Engel, "Problem-Solving Strategies", 1998.*
 
-**Markov's triples.** Andrei Markov wrote his master's thesis in 1880 in Saint Petersburg. It was about forms such as $ax^2+bxy+cy^2$, and the equation with the three squares belongs to that work. The numbers in its solutions, 1, 2, 5, 13, 29, 34 and so on, bear his name. In 1913 Georg Frobenius supposed that each of them is the largest number in only one triple. Computers have followed the tree for more than a million numbers without meeting an exception. Climbing the tree is only jumping to a twin, again and again, and still nobody has settled the question.
+**Markov's triples.** Andrei Markov wrote his master's thesis in 1880 in Saint Petersburg. It was about forms such as $ax^2+bxy+cy^2$, and the equation with the three squares belongs to that work. The numbers in its solutions, 1, 2, 5, 13, 29, 34 and so on, bear his name. In 1913 Georg Frobenius supposed that each of them is the largest number in only one triple. The first 1,046,858 numbers of this kind have been compared, and no exception was among them. As of December 2026 no proof for all triples has been accepted. Climbing the tree is only jumping to a twin, again and again, and still the question is open.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Andrei Andreyevich Markov", MacTutor History of Mathematics; E. W. Weisstein, "Markov Number", MathWorld; OEIS, sequence A002559.*

@@ -19,17 +19,17 @@ TEXT = {
                 'Pairs of stacks for k = 1, 2 and 3. The square needs 2, 4 and 6, the number has 2, 3 and 4',
                 'Six steps from the long number to the only answer 3']),
     'vi': dict(
-        key='Bao nhiêu số ba?', metres='mét', cut='cắt làm ba', exponent='số mũ n', always='lúc nào cũng có', ofn='thừa số 3 của n', threes='số thừa số 3',
-        heap='3 phần: đủ một đống', left='5 phần: lẻ ra 2 viên', heap3='đống ba viên', t3='số thừa số 3 trong 2ⁿ + 1', t2='số thừa số 2 trong 3ⁿ − 1', double='bậc cao gấp đôi',
+        key='Bao nhiêu số ba?', metres='mét', cut='cắt làm ba', exponent='số mũ n', always='lúc nào cũng có', ofn='thừa số 3 của n', threes='có mấy thừa số 3',
+        heap='3 phần: đủ một đống', left='5 phần: lẻ ra 2 viên', heap3='đống ba viên', t3='mấy thừa số 3 trong 2ⁿ + 1', t2='mấy thừa số 2 trong 3ⁿ − 1', double='bậc cao gấp đôi',
         square='n² đòi', has='2ⁿ + 1 có', enough='vừa đủ', short='thiếu',
-        road=[('Con số dài', 'chữ số không giúp gì'), ('Độ sâu', 'chia cho 3 được mấy lần'), ('Hỏi các cô em', 'hơn n đúng một'),
+        road=[('Con số dài', 'chữ số không giúp gì'), ('Độ sâu', 'chia cho 3 được mấy lần'), ('Hỏi các cô em', 'nhiều hơn trong n đúng một'),
               ('Lên một bậc', 'số mũ × 3 thì thêm một'), ('Số nguyên tố khác', 'ba điều kiện'), ('So hai độ sâu', 'chỉ còn n = 3')],
         titles=['Bức tường mang 220 chữ số của 2 mũ 729 cộng 1, chữ số 3 in đậm. Bên dưới là ông thợ bện thừng với sợi dây ba nút, con mèo và cánh cửa cắm chìa khóa',
                 'Các sợi thừng 513, 171, 57 và 19 mét. Ba sợi đầu đều được cắt làm ba đoạn bằng nhau',
                 'Những cột khối trên các số lẻ từ 1 đến 27. Cột nào cũng có một khối cam, thêm một khối xanh cho mỗi thừa số 3 của số ấy',
                 'Cầu thang bảy bậc cho các số mũ 1, 3, 9, 27, 81, 243, 729 với độ sâu từ 1 đến 7',
                 'Ba phần cho ba viên sỏi thành một đống. Năm phần cho một đống ba viên và hai viên lẻ',
-                'Hai cầu thang. Số thừa số 3 là 1, 2, 3, 4. Số thừa số 2 là 1, 3, 4, 5',
+                'Hai cầu thang. Các thừa số 3 có 1, 2, 3, 4. Các thừa số 2 có 1, 3, 4, 5',
                 'Từng cặp chồng khối với k = 1, 2, 3. Bình phương đòi 2, 4, 6 còn con số có 2, 3, 4',
                 'Sáu bước từ con số dài đến đáp số duy nhất là 3']),
 }
@@ -130,7 +130,7 @@ def twos(t, num):
             s.text(x + w / 2, base + 22, f'n = {n}', size=15)
         s.line(x0 - 4, base + 2, x0 + 4 * w + 4, base + 2, INK, 1.5)
         s.text(x0 + 2 * w, base + 52, words, size=16)
-    s.arrow(400, base - h - 34, 400, base - 3 * h + 2, INK, 2.5)
+    s.arrow(434, base - h - 4, 434, base - 3 * h + 2, INK, 2.5)
     s.text(372, base - 4 * h - 4, t['double'], at='start', size=15, bold=True)
     return s
 

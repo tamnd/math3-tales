@@ -77,7 +77,7 @@ One more thing about these walks will soon do all the work.
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | Order of 2 modulo $p$ | 2 | 4 | 3 | 10 | 12 | 8 | 5 | 9 |
 
-The order is always smaller than the prime. The dial of $p$ has $p$ places. The walk never stands on $0$, because a number made of twos is not a multiple of an odd prime. So at most $p-1$ places can be visited. And the walk cannot run into its own middle and go round there. If two different places were doubled to the same place, then the odd prime $p$ would divide twice their difference, and so the difference itself, which is too small for that. So the walk can close only where it began, at 1, after at most $p-1$ steps.
+The order is always smaller than the prime. The dial of $p$ has $p$ places. The walk never stands on $0$, because a number made of twos is not a multiple of an odd prime. So at most $p-1$ places can be visited. And the walk cannot run into its own middle and go round there. For that, two different places would have to be doubled to the same place. On the dial of 7 the places 0 to 6 are doubled to 0, 2, 4, 6, 1, 3 and 5, and all of these are different. It is so on each dial of an odd prime. If two places had the same double, then $p$ would divide twice their difference. Since $p$ is odd, it would divide the difference itself. But the difference is smaller than $p$, so this is impossible. The walk can close only where it began, at 1, after at most $p-1$ steps.
 
 ## The first prime
 
@@ -118,17 +118,17 @@ What happened to the proof? It runs as before until the last step. Order 1 now m
 
 The number 2 is special for a humble reason: 1 is the only whole number above zero without a prime factor. Notice also the word "must". With the fourfold dough, 15 guests have the right first prime 3, and still three buns are left over. The right first prime is necessary, but it is not enough.
 
-And if the cat brings a bun instead of taking one? Then three guests share $2^3+1=9$ buns, and nine guests share $2^9+1=513$, with nothing over. The proof still knows the first prime. After $n$ steps the walk stands one place before $0$, which counts as $-1$. After $2n$ steps it stands at $(-1)\cdot(-1)=1$. So the order divides $2n$ and is smaller than $p$. That leaves 1 and 2, and only 2 is possible: $2^2$ and $1$ are the same place, $p$ divides $3$, and the first prime is 3.
+And if the cat brings a bun instead of taking one? Then three guests share $2^3+1=9$ buns, and nine guests share $2^9+1=513$, with nothing over. The proof still knows the first prime. The heap $2^n+1$ is odd, so $n$ is odd, and its first prime $p$ is at least 3. After $n$ steps the walk stands one place before $0$. We call this place $-1$. After $2n$ steps it stands at $(-1)\cdot(-1)=1$. So the order divides $2n$ and is smaller than $p$. Below $p$ the number $2n$ has only the divisors 1 and 2, because $n$ itself has none there but 1. The order is not 1, since 2 and 1 are different places on the dial of $p$. So it is 2. Then $2^2$ and $1$ are the same place, $p$ divides $3$, and the first prime is 3.
 
 ## One trial instead of many
 
 The length of a walk can also take a number apart. Is $2^{11}-1=2{,}047$ a prime? Its root is a little more than 45, so one would try all the primes up to 45, one after another.
 
-Ask the walk first. If a prime $p$ divides 2,047, then the order of 2 divides 11. It is not 1, so it is 11. And in Chapter 1 we saw that $p-1$ steps always lead back to 1 on the dial of a prime. This is the little theorem of Fermat. So 11 divides $p-1$, and $p$ is one more than a multiple of 11.
+Ask the walk first. If a prime $p$ divides 2,047, then the order of 2 divides 11. Now 11 is a prime, so the order is 1 or 11. It is not 1, so it is 11. And in Chapter 1 we saw that $p-1$ steps always lead back to 1 on the dial of a prime. This is the little theorem of Fermat. So 11 divides $p-1$, and $p$ is one more than a multiple of 11.
 
 ![Figure 5. The numbers up to 45. Only 12, 23, 34 and 45 are one more than a multiple of 11, and of these only 23 is a prime.](figs/05-en.svg)
 
-There is one prime to try, and $23\cdot89=2{,}047$. For this we need that 11 is a prime. In $2^{10}-1$ the order may also be 2 or 5, and then we have more to try.
+There is one prime to try, and $23\cdot89=2{,}047$. It went so fast because 11 is a prime. For $2^{10}-1$ the order may also be 2 or 5, and then we have more to try.
 
 ## The road so far
 
@@ -150,9 +150,9 @@ It was late when they had eaten the last attempt. Alice wrote this on a paper ba
 |     And it replied in rhyme:
 |
 | "My walk is shorter than my dial,
-|     And must divide him too.
-| But nothing under me does that
-|     But one, and one won't do."
+|     And must divide you, too.
+| What else so small divides you? One,
+|     And one will never do."
 |
 | The number blushed from end to end
 |     And bolted through the door.

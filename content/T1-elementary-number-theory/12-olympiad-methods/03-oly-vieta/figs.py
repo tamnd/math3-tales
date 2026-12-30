@@ -5,7 +5,7 @@ from sums import PAIRS, TALL, down, markov, quotient
 
 TEXT = {
     'en': dict(
-        door='a² + b² by ab + 1:', why='why a square?', scale='thumbs', a='number a', b='number b', middle='middle 16', left='the twin: 2', right='30',
+        door=['a² + b² by ab + 1:'], why=['why a square?'], scale='thumbs', a='number a', b='number b', middle='middle 16', left='the twin: 2', right='30',
         z='partner z', stays='stays', goes='leaves', comes='comes', quot='quotient', step='step', nobody='nobody', roof='roof of the hall, 200 thumbs', thumbs='height in thumbs',
         road=[('A strange pair', '30 and 8, quotient 4'), ('Keep one, ask again', 'an equation in z'), ('The twin', 'sum 32, product 60'),
               ('Always smaller', 'and never below 0'), ('The stair ends', 'at the pair m and 0'), ('Read the answer', 'the quotient is m²')],
@@ -18,7 +18,7 @@ TEXT = {
                 'A tree of triples from 1, 1, 1 to 1, 1, 2 and 1, 2, 5, and then two branches at each triple',
                 'Six steps from the pair 30 and 8 to the quotient m squared']),
     'vi': dict(
-        door='a² + b² chia ab + 1:', why='vì sao chính phương?', scale='đốt', a='số a', b='số b', middle='điểm giữa 16', left='số song sinh: 2', right='30',
+        door=['a² + b² chia hết', 'cho ab + 1:'], why=['vì sao', 'chính phương?'], scale='đốt', a='số a', b='số b', middle='điểm giữa 16', left='song sinh: 2', right='30',
         z='bạn nhảy z', stays='ở lại', goes='đi ra', comes='bước vào', quot='thương', step='bậc', nobody='chỗ trống', roof='mái phòng, 200 đốt', thumbs='chiều cao (đốt ngón cái)',
         road=[('Một đôi lạ', '30 và 8, thương 4'), ('Giữ một, hỏi lại', 'phương trình ẩn z'), ('Người song sinh', 'tổng 32, tích 60'),
               ('Luôn nhỏ hơn', 'mà không xuống dưới 0'), ('Thang có chỗ hết', 'tại đôi m và 0'), ('Đọc đáp số', 'thương là m²')],
@@ -47,8 +47,9 @@ def hall(t, num):
     s, base = Sheet(700, 292), 262
     s.rect(0, base, 700, 22, '#c9a36f')
     s.rect(536, 66, 154, base - 66, '#e9d9bd', INK, 2, r=4)
-    s.text(613, 104, t['door'], size=14)
-    s.text(613, 128, t['why'], size=14, italic=True)
+    words = [(w, False) for w in t['door']] + [(w, True) for w in t['why']]
+    for i, (line, slant) in enumerate(words):
+        s.text(613, (104 if len(words) == 2 else 90) + 23 * i, line, size=14, italic=slant)
     s.dot(550, 176, INK, 4)
     u = 2.5
     s.add(kit.person(('nell', dict(h=150, coat=RED, hair='#3a2c28')), 90, base, 1.5, 1, 20))
@@ -96,8 +97,10 @@ def curve(t, num):
     for z in (0,):
         s.line(x0 + z * u, y0 - 4, x0 + z * u, y0 + 4, INK, 1.5)
         s.text(x0 + z * u, y0 + 22, z, GREY, size=14)
-    s.arrow(x0 + 15.6 * u, y0 + 40, x0 + 2.4 * u + 12, y0 + 40, INK, 2)
-    s.arrow(x0 + 16.4 * u, y0 + 40, x0 + 29.6 * u - 12, y0 + 40, INK, 2)
+    for z in (2, 30):
+        s.line(x0 + z * u, y0 + 10, x0 + z * u, y0 + 48, GREY, 1.2, '4 4')
+    s.arrow(x0 + 15.6 * u, y0 + 40, x0 + 2.1 * u, y0 + 40, INK, 2)
+    s.arrow(x0 + 16.4 * u, y0 + 40, x0 + 29.9 * u, y0 + 40, INK, 2)
     s.text(x0 + 10 * u, y0 + 60, '14')
     s.text(x0 + 22 * u, y0 + 60, '14')
     s.text(692, y0 + 24, t['z'], at='end', size=15)
@@ -142,7 +145,7 @@ def stair(t, num):
 
 
 def tall(t, num):
-    s, base, u = Sheet(700, 352), 306, .62
+    s, base, u = Sheet(700, 340), 306, .62
     roof = base - 200 * u
     s.rect(60, roof, 560, 200 * u, SAND)
     s.line(60, roof, 620, roof, INK, 4)
@@ -154,7 +157,7 @@ def tall(t, num):
         if i < 3:
             s.arrow(x + 34, base + 18, x + 96, base + 18, GREY, 2)
     s.text(70, roof - 12, t['roof'], at='start', size=15)
-    s.text(676, base + 42, t['thumbs'], at='end', size=15)
+    s.text(70, 24, t['thumbs'], at='start', size=15)
     return s
 
 

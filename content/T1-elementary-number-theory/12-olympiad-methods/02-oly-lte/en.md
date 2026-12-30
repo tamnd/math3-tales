@@ -7,13 +7,13 @@ by: "Karrdom, the rope maker, on the second landing"
 
 On the second landing a number ran along the wall. It had 220 digits and went round the landing four times, and where it ended there was a door with a large key in it. Beside the key somebody had written in the same paint: *I am* $2^{729}+1$. *Turn the key once for each three in me. If you turn it too often or too seldom, I begin again.*
 
-On a coil of rope in front of the wall sat Karrdom the rope maker, who was broad and slow and wore a belt with eleven knots. He had been at it since the spring. He divided the number by three with a piece of chalk, on one strip of paper after another, and for each division that came out he tied a knot in a cord. The cord had three knots. In August the cat had slept on a digit, and he had had to start again.
+In front of the wall stood Karrdom the rope maker, on a coil of rope, so that he could reach the upper rows. He was broad and slow and wore a belt with eleven knots. He had been at it since the spring. He divided the number by three with a piece of chalk, on one strip of paper after another, and for each division that came out he tied a knot in a cord. The cord had three knots. In August the cat had slept on a digit, and he had had to start again.
 
 Oliver was quicker. He walked once round the landing, counted every digit 3 that he could see, and turned the key 25 times. Something behind the door coughed, and the key sprang back.
 
 What is a three *in* a number, if it is not a 3 on the wall? And must one divide a giant to find it?
 
-![Figure 1. The whole number on the second landing. The digits 3 are printed in bold, but they are not the threes that the door means.](figs/01-en.svg)
+![Figure 1. The whole number on the second landing. The digits 3 are printed in bold and in orange, but they are not the threes that the door means.](figs/01-en.svg)
 
 ## Knots in a rope
 
@@ -64,14 +64,14 @@ $$x^3+1=(x+1)(x^2-x+1)$$
 
 For $x=8$ it says $513=9\cdot57$. The first bracket is the old number, $2^3+1$, with its two threes. The second bracket is what is new, and $57=3\cdot19$ brings one three. So there are three.
 
-Why exactly one, and not two or none? Our $x+1$ is a multiple of 3. So $x$ is one less than a multiple of 3, and we can write $x=3s-1$. For 8 that is $3\cdot3-1$. Put this in the second bracket:
+Why exactly one, and not two or none? Our $x+1$ is a multiple of 3. So $x$ is one less than a multiple of 3, and we can write $x=3s-1$. For $x=8$ we have $s=3$, since $8=3\cdot3-1$. Put this in the second bracket. Beside it, do the same with the 8 and the 3:
 
 $$\begin{gathered}
 x^2-x+1=(9s^2-6s+1)-(3s-1)+1\\
 =9s^2-9s+3=3\,(3s^2-3s+1)
 \end{gathered}$$
 
-There is the new three, in front. And what is behind it is one more than a multiple of 3, whatever $s$ may be. No second three can hide in there. So each time the exponent becomes three times as large, the depth grows by one, by exactly one.
+With $x=8$ we begin at $64-8+1=57$ and end at $3\cdot(27-9+1)=3\cdot19$. There is the new three, in front. What is behind it is $3s^2-3s$ and 1 more, and $3s^2-3s$ is a multiple of 3, whatever $s$ may be. For $s=3$ it is 18, and 1 more is 19. No second three can hide in there. So each time the exponent becomes three times as large, the depth grows by one, by exactly one.
 
 Now the giant is a stair. The exponents 1, 3, 9, 27, 81, 243 and 729 are its steps. On the lowest one stands $2+1=3$, with one three. Six times we go up, and each time one three is added.
 
@@ -89,11 +89,11 @@ On the dial of 3 our $x$ stands at $-1$, one place before $0$. So $x^2$ stands a
 
 ![Figure 5. Each part of the second bracket leaves one pebble. With three parts the pebbles fill a heap of three. With five parts there are two left over.](figs/05-en.svg)
 
-It is the same for each odd exponent: the bracket has as many parts as the exponent says, and each part leaves one pebble. If the exponent is not a multiple of 3, the pebbles do not make full heaps, and the bracket has no three. Each odd $n$ is made of its threes and a rest without a three. Take the step with the rest first, which adds nothing, and then one step for each three. That is the whole rule for $2^n+1$ with an odd $n$: the threes of $n$, and one more.
+It is the same for each odd exponent: the bracket has as many parts as the exponent says, and each part leaves one pebble. If the exponent is not a multiple of 3, the pebbles do not make full heaps, and the bracket has no three. Each odd $n$ is made of its threes and a rest without a three. For $45=5\cdot3\cdot3$ the rest is 5. So we go up from the exponent 1 to 5, then to 15 and then to 45. We begin with the one three in $2+1$. The step with the 5 adds nothing, and each step with a 3 adds one, so $2^{45}+1$ has three threes. That is the whole rule for $2^n+1$ with an odd $n$: the threes of $n$, and one more.
 
 ## The same rule for other primes, and the trouble with two
 
-Three is not the only prime that sits in this way. Take two numbers $a$ and $b$, and an odd prime $p$ that divides their difference. Then in $a^n-b^n$ the depth of $p$ is the depth in $a-b$ plus the depth in $n$. It is called **lifting the exponent**, because the exponent lifts the depth. The proof has the same two steps: a bracket with $n$ parts, which adds nothing if $p$ does not divide $n$, and a step with exponent $p$, which adds exactly one. Our case is $a=2$ and $b=-1$. Their difference is 3, and $(-1)^n$ is $-1$ for an odd $n$.
+Three is not the only prime that sits in this way. Take two numbers $a$ and $b$, and an odd prime $p$ that divides their difference, but divides neither $a$ nor $b$. Then in $a^n-b^n$ the depth of $p$ is the depth in $a-b$ plus the depth in $n$. It is called **lifting the exponent**, because the exponent lifts the depth. The proof has the same two steps: a bracket with $n$ parts, which adds nothing if $p$ does not divide $n$, and a step with exponent $p$, which adds exactly one. Our case is $a=2$ and $b=-1$. Their difference is $2-(-1)=3$, and $(-1)^n$ is $-1$ for an odd $n$.
 
 The rule has three conditions, and each of them is needed.
 
@@ -113,11 +113,21 @@ The last one is more serious. Why should two be different? For squares the split
 
 The key turned seven times and the door opened. On its inside there was a line in another hand: *Which whole numbers* $n>1$ *have a square* $n^2$ *that divides* $2^n+1$? It was set at the olympiad in Beijing in 1990. For $n=3$ it is true, because 9 divides 9. Are there more?
 
-On the evening before, we saw that the first prime of such an $n$ is 3. Now count the threes. If there are $k$ of them in $n$, then there are $2k$ in $n^2$. In $2^n+1$ there are only $k+1$.
+The first half of the work needs only what we have.
+
+1. *The first prime.* If $n^2$ divides $2^n+1$, then $n$ divides it too. With the cat that brings a bun we saw that the first prime of such an $n$ is 3.
+2. *The threes.* If there are $k$ threes in $n$, then there are $2k$ in $n^2$. In $2^n+1$ there are only $k+1$. So $2k$ is at most $k+1$, and $k=1$.
 
 ![Figure 7. The square asks for two threes for each three in n, and the number 2ⁿ + 1 offers only one for each, and one more. After k = 1 it is not enough.](figs/07-en.svg)
 
-So $2k$ is at most $k+1$, and $k=1$. A single three, then, and $n=3m$ with an $m$ that has none. Suppose that $m$ is more than 1, and let $q$ be its smallest prime. After $n$ doublings the walk on the dial of $q$ stands at $-1$, so after $2n=6m$ it is back at 1, and the order of 2 divides $6m$. The order is smaller than $q$. So it can have no prime factor from $m$, and it divides 6. Then $q$ divides $2^6-1=63=9\cdot7$, so $q$ is 7. But the walk on the dial of 7 only visits 1, 2 and 4, and never $6$, which is $-1$ there. So there is no such $q$. The only answer is 3.
+A single three, then, and $n=3m$ with an $m$ that has none. For $m=1$ this is the answer 3 that we know. Suppose that $m$ is more than 1, and let $q$ be its smallest prime. It is neither 2 nor 3.
+
+1. *The walk on the dial of* $q$. After $n$ doublings it stands at $-1$, because $q$ divides $2^n+1$. After $2n=6m$ doublings it is back at 1. So the order of 2 divides $6m$.
+2. *The order is small.* It is smaller than $q$, and each prime factor of $m$ is at least $q$. So the order has no prime factor in common with $m$, and it divides 6.
+3. *Who can* $q$ *be?* Now six doublings lead back to 1, and $q$ divides $2^6-1=63=3\cdot3\cdot7$. It is not 3, so it is 7.
+4. *The dial of 7.* There the walk visits only 1, 2 and 4. The place $-1$ is the place 6, and the walk never comes there. But step 1 says that it does.
+
+So there is no such $q$, and $m$ is 1. The only answer is 3.
 
 Neither the first prime nor the depth could have done this without the other.
 
