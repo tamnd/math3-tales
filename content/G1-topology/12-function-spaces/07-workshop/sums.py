@@ -21,7 +21,7 @@ def mountain(n, x):
     return max(0, 1 - abs(n * x - 1))
 
 
-SHOWN = [1, 5, 10, 40]
+SHOWN = [1, 2, 5, 10, 40]
 AT_HALF = {f.__name__: [f(n, INPUT) for n in SHOWN] for f in (shrink, power, mountain)}
 FROM = {'shrink': next(n for n in range(1, 99) if F(1, n) <= STRIP), 'cut': next(n for n in range(1, 99) if F(9, 10)**n <= STRIP)}
 
@@ -54,8 +54,9 @@ def bump(n):
 
 
 if __name__ == '__main__':
-    assert AT_HALF['shrink'] == [F(1, 2), F(1, 10), F(1, 20), F(1, 80)] and AT_HALF['mountain'] == [F(1, 2), 0, 0, 0]
-    assert [round(float(v), 4) for v in AT_HALF['power']] == [.5, .0312, .001, 0]
+    assert AT_HALF['shrink'] == [F(1, 2), F(1, 4), F(1, 10), F(1, 20), F(1, 80)] and AT_HALF['mountain'] == [F(1, 2), 1, 0, 0, 0]
+    assert [round(float(v), 4) for v in AT_HALF['power']] == [.5, .25, .0312, .001, 0]
+    assert mountain(3, INPUT) > 0 and all(mountain(n, INPUT) == 0 for n in range(4, 99))
     assert FROM == {'shrink': 10, 'cut': 22} and round(.9**21, 3) == .109 and round(.9**22, 3) == .098
     for n in range(1, 41):
         assert mountain(n, F(1, n)) == 1 and max(mountain(n, F(i, 200)) for i in range(201)) <= 1

@@ -40,6 +40,7 @@ def one(t, num):
             s.ring(x0 + a, y0, 4.5, 4.5, INK, 2, '')
             s.dot(x0 + a, y0 - a, INK, 4)
         s.text(x0 + a / 2, 200, name)
+        s.text(x0 + 8, 20, 'n = 3', at='start', size=14, colour=BLUE)
     return s
 
 

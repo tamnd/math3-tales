@@ -8,7 +8,7 @@ Tales.start('machine-row', (box, lang) => {
     { name: vi ? 'ngọn núi' : 'mountain', f: (n, x) => Math.max(0, 1 - Math.abs(n * x - 1)), end: 1, most: () => 1 }];
   let row = 0, n = 1, at = 50; const seen = new Set();
   const limit = (r, x) => r === 1 && x === 1 ? 1 : 0;
-  const svg = el('svg', { viewBox: '0 0 640 350', role: 'img', 'aria-label': vi ? 'Đồ thị của một cỗ máy, và dải kính đặt quanh giới hạn của hàng máy' : 'The graph of one machine, and the glass strip round the limit of its row' });
+  const svg = el('svg', { viewBox: '0 0 640 350', role: 'img', 'aria-label': vi ? 'Đồ thị của một cỗ máy, và dải kính đặt quanh giới hạn của dãy máy' : 'The graph of one machine, and the glass strip round the limit of its row' });
   const say = el('p', { class: 'say', 'aria-live': 'polite' }), X = x => 70 + 500 * x, Y = y => 280 - 240 * y;
   const line = (x1, y1, x2, y2, c, w) => el('line', { x1, y1, x2, y2, stroke: c, 'stroke-width': w, 'stroke-linecap': 'round' });
   const text = (x, y, s, c = INK, size = 16, a = 'middle') => el('text', { x, y, fill: c, 'font-size': size, 'text-anchor': a }, s);
@@ -37,10 +37,10 @@ Tales.start('machine-row', (box, lang) => {
     xSlide.max = 20 * r.end; xSlide.value = at / 5;
     const small = v => v < 1e-15 ? '0' : v < .0005 ? (vi ? 'chưa đến 0,001' : 'less than 0.001') : num(v, 3);
     const one = vi ? `Tại số ${num(x, 2)}, máy ${n} sai ${small(miss)}.` : `At the input ${num(x, 2)} machine ${n} misses by ${small(miss)}.`;
-    const all = most === null ? (vi ? ' Trên tất cả các số, sai số gần 1 bao nhiêu tùy ý.' : ' Over all inputs the misses come as near to 1 as you like.')
+    const all = most === null ? (vi ? ' Trên tất cả các số, muốn có sai số gần 1 đến đâu cũng có.' : ' Over all inputs the misses come as near to 1 as you like.')
       : (vi ? ` Trên tất cả các số, sai số lớn nhất là ${num(most, 3)}.` : ` Over all inputs the largest miss is ${num(most, 3)}.`);
-    const end = fits ? (vi ? ' Máy này lọt vào dưới kính.' : ' It fits under the glass.') : (vi ? ' Máy này còn thò ra ngoài kính.' : ' It still looks out from under the glass.');
-    const last = seen.size < 4 ? '' : (vi ? ' Bạn đã thử cả bốn hàng: các lũy thừa được cứu khi bỏ đi một phần mười cuối của con đường, còn ngọn núi thì không bao giờ thấp xuống.' : ' You have tried all four rows: the powers are saved by leaving out the last tenth of the road, and the mountain never gets lower.');
+    const end = fits ? (vi ? ' Máy này nằm gọn dưới kính.' : ' It fits under the glass.') : (vi ? ' Máy này còn thò ra ngoài kính.' : ' It still looks out from under the glass.');
+    const last = seen.size < 4 ? '' : (vi ? ' Bạn đã thử cả bốn dãy: các lũy thừa được cứu khi bỏ đi một phần mười cuối của con đường, còn ngọn núi thì không bao giờ thấp xuống.' : ' You have tried all four rows: the powers are saved by leaving out the last tenth of the road, and the mountain never gets lower.');
     say.textContent = one + all + end + last;
   }
   const nOut = el('span'), xOut = el('span');

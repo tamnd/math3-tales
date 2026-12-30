@@ -12,7 +12,7 @@ Inside the brown paper there was a workbench that fitted on two knees. It unfold
 Each row on the little bench has a limit, and the strip of glass lies over the limit. It reaches $0.1$ above it and $0.1$ below it. A machine fits under the glass if all its answers lie there, for all inputs at once. There are four rows:
 
 - the machines $\frac xn$, with inputs from $0$ to $1$;
-- the powers $x^n$, with inputs from $0$ to $1$;
+- the powers $x^n$, with inputs from $0$ to $1$; at the input $1$ their limit is $1$, so there the glass lies round $1$;
 - the same powers, with inputs only from $0$ to $0.9$;
 - the mountain of Tale 12.4, with its top of height $1$ at $\frac1n$ and with the answer $0$ from $\frac2n$ on.
 
@@ -28,20 +28,20 @@ On paper it goes like this. Draw a square of ten by ten small squares for each r
 
 This is what comes out. Read it after your guess.
 
-| Row | Miss at the input 0.5 for n = 1, 5, 10, 40 | Largest miss of machine n | Under the glass |
+| Row | Miss at the input 0.5 for n = 1, 2, 5, 10, 40 | Largest miss of machine n | Under the glass |
 |---|---|---|---|
-| $\frac xn$ | 0.5, 0.1, 0.05, 0.0125 | $\frac1n$ | from machine 10 on |
-| $x^n$ | 0.5, 0.031, 0.001, almost 0 | none is the largest, they come as near to 1 as you like | never |
+| $\frac xn$ | 0.5, 0.25, 0.1, 0.05, 0.0125 | $\frac1n$ | from machine 10 on |
+| $x^n$ | 0.5, 0.25, 0.031, 0.001, almost 0 | none is the largest, they come as near to 1 as you like | never |
 | $x^n$ up to 0.9 | the same | $0.9^n$ | from machine 22 on |
-| mountain | 0.5, 0, 0, 0 | 1 | never |
+| mountain | 0.5, 1, 0, 0, 0 | 1 | never |
 
-At the input $0.5$ the mountain is the best of all four, for it does not miss at all from machine $4$ on. And still it never comes under the glass. The powers are saved if one cuts the last tenth off their road. It was the inputs close to $1$ that had needed more and more time.
+At the input $0.5$ machine $2$ of the mountain is the worst of all, because its top stands just there. From machine $4$ on the mountain does not miss there at all, and no other row can say that. And still it never comes under the glass. The powers are saved if one cuts the last tenth off their road. The inputs close to $1$ had held them up: the nearer an input is to $1$, the longer one waits until the answers there are small.
 
 ### 2. The wrinkle in the towel
 
-You need a tea towel, a table and two spoons. Spread the towel out flat. Lay one spoon beside it at the left end and the other $45$ centimetres further on. Now make a wrinkle near the left spoon, about as high as your thumb is wide, $2$ centimetres, and push it to the right with the edge of your hand, $10$ centimetres each time. Watch one place first, for example the place $30$ centimetres from the left spoon. Then watch everything between the spoons.
+You need a towel at least $65$ centimetres long, a table and two spoons. Spread the towel out flat. The spoons only mark two places and lie beside the towel, one at the left end and the other $45$ centimetres further on. Now make a wrinkle near the left spoon, about as high as your thumb is wide, $2$ centimetres, and push it to the right with the edge of your hand, $10$ centimetres each time. Watch one place first, for example the place $30$ centimetres from the left spoon. Then watch everything between the spoons.
 
-![Figure 1. The towel from the side, after 1, 3 and 5 pushes. The wrinkle does not get smaller, it only goes away.](figs/02-en.svg)
+![Figure 1. The towel from the side, after 1, 3 and 5 pushes. The spoons lie in front of it on the table. The wrinkle does not get smaller, it only goes away.](figs/02-en.svg)
 
 | Pushes | 1 | 2 | 3 | 4 | 5 | 6 |
 |---|---:|---:|---:|---:|---:|---:|
@@ -53,13 +53,13 @@ Your towel has an end, and there the wrinkle drops over the edge of the table. T
 
 ### 3. Four words on the telephone
 
-This one is for two people, squared paper and two pencils. Each of you marks a piece of paper that is four squares wide, and a starting corner in the middle of its left side. You draw a secret line from the starting corner to the right side, in one sweep. It may be as crooked as you like, but it obeys Ascoli's second rule in this strict form: it is never steeper than the diagonal of a square.
+This one is for two people, squared paper and two pencils. Each of you marks a piece of paper that is four squares wide and eight squares high, and a starting corner in the middle of its left side. You draw a secret line from the starting corner to the right side, in one sweep. It may be as crooked as you like, but it obeys Ascoli's second rule in this strict form: it is never steeper than the diagonal of a square.
 
-Now look at the four upright lines after the start. On each of them take the corner that is nearest to your line. From one to the next, this corner goes one square up, stays level, or goes one square down. Say these four words, and nothing else. The other one draws a zigzag from them. How far apart can your line and the zigzag be?
+Now look at the four upright lines after the start. On each of them take the corner that is nearest to your line, and if two are equally near, the upper one. From one upright line to the next this corner goes one square up, stays level, or goes one square down, as in Tale 12.5. So there are only three words, "up", "level" and "down". Say one of them for each step, four in all, and nothing else. The other one draws a zigzag from them. How far apart can your line and the zigzag be?
 
 ![Figure 2. On the left a line that keeps the rule, and the zigzag from the words "up, up, level, down". On the right a line that breaks the rule. Its words are "level, level, level, level".](figs/03-en.svg)
 
-Lay the two papers over each other and hold them against the window. The gap is never more than one square. On the upright lines it is at most half a square, because the nearest corner is never further away. In between, take a square in which the zigzag goes up. Your line cannot climb faster, so the gap does not grow beyond what it is at one of the two ends. Going down is the same. If the zigzag stays level, your line can leave it by another half square and must then turn back.
+Lay the two papers over each other and hold them against the window. The gap is never more than one square. On the upright lines it is at most half a square, because the nearest corner is never further away. In between, take a step in which the zigzag goes up. It goes up as steeply as the rule allows, so your line can only fall behind it or keep up. The gap therefore moves from its value at the first upright line to its value at the next, and stays within half a square. Going down is the same. If the zigzag stays level, your line can leave it by another half square and must then turn back.
 
 There are $3\cdot3\cdot3\cdot3=81$ messages. So $81$ zigzags are near to all the infinitely many lines that keep the rule, and with smaller squares they are as near as one likes. This is the heart of Ascoli's theorem. Then play a second round in which steep lines are allowed. Now a line can shoot up between two upright lines and be back in time, and the telephone hears nothing of it.
 
@@ -73,7 +73,7 @@ The first ones are easy. The last one is a small proof.
 4. Machine $n$ answers $1-nx$ as long as this is positive, and $0$ after that. The inputs run from $0$ to $1$. What is the limit? Show without any calculation that the row does not converge uniformly.
 5. How many continuous machines take the inputs from $0$ to $1$ and answer only $0$ or $1$? How many are there if the inputs are only the fractions from $0$ to $1$?
 6. Which of these families of machines on the inputs from $0$ to $1$ fit into Ascoli's suitcase, and which rule do the others break? (a) All $x+c$, with any number $c$. (b) All $cx$, with $c$ from $0$ to $1$. (c) The row $x$, $2x$, $3x$ and so on.
-7. The machines $x^n(1-x)$ have inputs from $0$ to $1$. Show that machine $n$ never answers more than $\frac{1}{n+1}$. So this row converges uniformly, although $x^n$ alone does not. Hint: $1+x+x^2+\dots+x^n$ has $n+1$ parts.
+7. The machines $x^n(1-x)$ have inputs from $0$ to $1$. Show that machine $n$ never answers more than $\frac{1}{n+1}$. So this row converges uniformly, although $x^n$ alone does not. Hint: each of the $n+1$ parts of $1+x+x^2+\dots+x^n$ is at least $x^n$. What comes out if you multiply the whole sum by $1-x$?
 8. Machine $n$ is $\left(x+\frac1n\right)^2$, for all inputs on the endless road. What is the limit? Is the convergence uniform on the whole road? Is it uniform on the stretch from $0$ to $10$?
 9. The continuous machines $f_n$ converge uniformly to $f$, and the inputs $x_n$ go to $x$. Show that $f_n(x_n)$ goes to $f(x)$. Where does the reason fail for the rider on the mountain?
 
@@ -100,7 +100,7 @@ The first ones are easy. The last one is a small proof.
 | What is near, if one tests all inputs at once? | Uniform convergence: the largest gap goes to $0$ | On an endless road few rows can do it |
 | What is near, if one tests compact stretches? | The compact-open topology, with the gates $V(K,U)$ | Only stretches count, and the far end may still be wild |
 | May the function and the input move together? | Yes, if $X$ is locally compact and Hausdorff and one tests with gates | With pointwise nearness the rider stays at the top |
-| What is a machine with two slots? | A machine that delivers machines, and a homotopy is a path among them | For the way back the second slot needs the same condition |
+| What is a machine with two slots? | A machine that delivers machines. If the first slot takes the time, it delivers a film, and this path among machines is a homotopy | For the way back the second slot needs the same condition |
 | Which crowds can be packed? | Those that are bounded at each input and equicontinuous | Closed and bounded is not enough |
 
 ::: {.verse}
@@ -111,7 +111,7 @@ The first ones are easy. The last one is a small proof.
 | We held them to a strip of glass,
 |     And two rows fitted right.
 |
-| The powers would not come to rest
+| The powers did not pass the test
 |     Until we cut the end.
 | The mountain, though we did our best,
 |     Stood tall and would not bend.
@@ -123,8 +123,8 @@ The first ones are easy. The last one is a small proof.
 |
 | Four words went down the telephone
 |     And drew a line for me.
-| A crowd with rules, however grown,
-|     Is short to tell, you see.
+| It ran as near beside your own
+|     As two good friends may be.
 :::
 
 ## The next door
@@ -135,8 +135,8 @@ On the frame of this door there are pencil marks. Oliver put his back against it
 
 ![Figure 3. The kitchen door in the morning. The ruler sees two centimetres, and Topolia sees the same Oliver.](figs/04-en.svg)
 
-That was the use of the ruler, and that was the use of leaving it in the pocket. In a place without a ruler one learns which things remain when lengths change. One learns that a brick, a suitcase, a journal and a machine can all be used to say so. After such a summer one takes the ruler out again and knows better what one is asking it.
+That was the use of the ruler, and that was the use of leaving it in the pocket. In a place without a ruler one learns which things remain when lengths change. After such a summer one takes the ruler out again and knows better what one is asking it.
 
-In the evening Alice emptied her pockets on the kitchen table. There was a piece of the paper band with only one side, a thimble that still hummed, and the rest of the ball of string. She tied the string into a ring round the leg of the table and pulled. It did not come off. She tied another one beside the leg, and this one came off at once. Between the two there was a difference that no line in the passport had asked about. She turned the string round the leg twice, and then three times, and began to count.
+In the evening Alice emptied her pockets on the kitchen table. There was a piece of the paper band with only one side, a thimble that still hummed, and the rest of the ball of string. She tied the string into a ring round the leg of the table and pulled. As long as the table stood on the floor, it did not come off. She tied another one beside the leg, and this one came off at once. Between the two there was a difference that no line in the passport had asked about. She turned the string round the leg twice, and then three times, and began to count.
 
 How does one count holes?
