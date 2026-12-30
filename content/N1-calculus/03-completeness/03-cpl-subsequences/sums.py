@@ -1,47 +1,61 @@
-"""Every number of N1 3.3 that a reader can check, and the gull of the play. The gull lands near 64/3 metres and near 16/3 metres again and again."""
+"""The numbers of N1 3.3: the landings of a gull, lines that are kept, a wall that is halved, lookouts."""
 from fractions import Fraction as F
-from math import sqrt
-
-CRACK, STUD, LAST = 64 / 3, 16 / 3, 118
+from math import isqrt
 
 
-def gull(n):
-    """The place of landing n in the play, in metres from the left end."""
-    r, k = n % 6, n // 6 + 1
-    way = (-1) ** k
-    if n <= LAST and r in (1, 3, 4, 5):
-        return 36 + n * 377 % 610 / 610 * 14 + n / 10000        # the crusts of the baker, and then no more
-    if r == 0:
-        return CRACK + way * 10 / k
-    if r == 2:
-        return STUD + way * 5 / k
-    return STUD + way * 4.6 / sqrt(k + .4) if r == 4 else CRACK - way * 9 / sqrt(k + r / 7)
+def first(n):
+    """The gull with a rule: left at odd bells, right at even bells."""
+    return (-1) ** n * (F(1, 2) + F(1, n))
 
 
-def halves(crack):
-    """The pieces that hold the crack: seven cuts of the wall."""
-    a, b, out = F(0), F(64), []
-    for _ in range(7):
-        m = (a + b) / 2
-        a, b = (a, m) if crack < m else (m, b)
-        out.append((a, b))
-    return out
+def wide(n):
+    """A gull who goes a little further each time, so that nobody is a lookout."""
+    return (-1) ** n * (F(3, 2) - F(1, n))
 
 
-KEPT = halves(CRACK)
-assert KEPT == [(0, 32), (16, 32), (16, 24), (20, 24), (20, 22), (21, 22), (21, F(43, 2))] and round(CRACK, 3) == 21.333
-assert F(64, 2 ** 7) == F(1, 2) and halves(STUD)[-1] == (5, F(11, 2)) and halves(STUD)[1] == (0, 16)
-number = [11204, 11310, 11466, 11702, 11815, 11940, 11987]
-red = [29.870, 17.406, 23.115, 20.482, 21.790, 21.121, 21.341]
-assert number == sorted(set(number)) and all(a <= x <= b for x, (a, b) in zip(red, KEPT, strict=True))   # each later than the one before, each in its piece
-assert 4100 + 7900 == 12000 and 7900 / 4100 > 1.9 and number[-1] <= 12000
-assert 11 * 365 * 3 > 12000 > 11 * 365 * 2.9                # a good three landings a day
-assert 4 * 365 * 3 < 6400 < 12000 < 64000                   # centimetres and millimetres on the wall
-assert -(-64 // 5) == 13                                    # five metres a day
-assert (24 * 2 + 19) - (24 * 1 + 3) == 40                   # from Tuesday at three in the morning to Wednesday at seven in the evening
-land = [gull(n) for n in range(1, 3001)]
-assert len(set(land)) == len(land) and all(0 < x < 64 for x in land)                         # never twice at the same place
-assert all(x < 32 for x in land[LAST:]) and sum(x > 32 for x in land[:LAST]) > LAST / 2      # many on the right, and then over
-for a, b in KEPT + halves(STUD):
-    assert sum(a <= x <= b for x in land[2000:]) > 100                                       # in each of these pieces it goes on
-assert [F((-1) ** n * (n + 1), n) for n in (2, 4, 6)] == [F(3, 2), F(5, 4), F(7, 6)]
+def wild(n):
+    """The gull of the second day, for the picture: a place on the wall that looks as if there were no rule."""
+    r = n * 7919 + isqrt(3 * n * n * 10 ** 8)
+    return F((r * r + 101 * r) % 9973, 9973) * 4 - 2
+
+
+# the wall and its pieces in the first list, each the left half if both halves would do
+PIECES = [(F(-2), F(2)), (F(-2), F(0)), (F(-1), F(0)), (F(-1), F(-1, 2)), (F(-3, 4), F(-1, 2)), (F(-5, 8), F(-1, 2))]
+CHOSEN = [1, 3, 5, 7, 9]
+
+
+def lookouts(row):
+    """The bells of a finite list after which nobody lands further to the right."""
+    return [n for n, v in enumerate(row, 1) if all(v >= w for w in row[n:])]
+
+
+if __name__ == '__main__':
+    assert [first(n) for n in range(1, 7)] == [F(-3, 2), 1, F(-5, 6), F(3, 4), F(-7, 10), F(2, 3)]
+    assert [f'{float(first(n)):.3f}' for n in (7, 8, 9, 10)] == ['-0.643', '0.625', '-0.611', '0.600']
+    assert all(-2 <= first(n) <= 2 for n in range(1, 500))
+    # the lines that are kept: line k has the bell 2k - 1, which is at least k
+    for k in range(1, 300):
+        assert 2 * k - 1 >= k and abs(first(2 * k - 1) + F(1, 2)) == F(1, 2 * k - 1)
+        assert abs(first(2 * k) - F(1, 2)) == F(1, 2 * k)
+    assert abs(first(101) + F(1, 2)) < F(1, 100)
+    # halving in the first list
+    for k, (a, b) in enumerate(PIECES):
+        assert b - a == F(4, 2 ** k)
+        if k:
+            c, d = PIECES[k - 1]
+            assert (a, b) in ((c, (c + d) / 2), ((c + d) / 2, d))
+            assert a <= first(CHOSEN[k - 1]) <= b
+        assert a <= F(-1, 2) <= b and all(a <= first(n) <= b for n in range(2 ** (k + 1) + 1, 400, 2))
+    assert F(4, 2 ** 10) == F(1, 256) and 3.9 < 4000 / 1024 < 3.91
+    # the lookouts of the first list are the even bells; a gull who goes further each time has none
+    row = [first(n) for n in range(1, 401)]
+    assert lookouts(row)[:60] == list(range(2, 121, 2)) and first(2) > first(4) > first(6)
+    assert all(wide(n + 2) > wide(n) for n in range(2, 300, 2)) and all(wide(n) < 0 for n in range(1, 300, 2))
+    assert all(-2 <= wild(n) <= 2 for n in range(1, 400))
+    assert [f'{float(first(n)):.3f}' for n in (2, 4, 6, 8)] == ['1.000', '0.750', '0.667', '0.625'] and all(abs(first(n)) > F(1, 2) for n in range(1, 500))
+    assert [f'{float(wide(n)):.3f}' for n in range(1, 7)] == ['-0.500', '1.000', '-1.167', '1.250', '-1.300', '1.333']
+    assert all(any(wide(m) > wide(n) for m in range(n + 1, n + 3)) for n in range(1, 300))      # nobody is a lookout
+    # the questions: 1, 2, 1/3, 4, 1/5 ...; the place of the bells 6k in cos(n pi / 3)
+    odd = [F(1, n) for n in range(1, 40, 2)]
+    assert odd == sorted(odd, reverse=True)
+    print('ok')

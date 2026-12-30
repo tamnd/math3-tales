@@ -142,7 +142,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 7.3 | A Tower without a Top Floor | Ngọn tháp không có tầng cuối | Too little, too much, too little, too much, and the true number always stands between |
 | 7.4 | The Best Wheel in the Box | Chiếc bánh răng tốt nhất trong hộp | 8 days in 33 years, 31 days in 128 years. No smaller wheel does it better, and Edmund's calendar is put to the test |
 | 7.5 | The Pattern in the Roots | Hoa văn trong những căn bậc hai | For a square root the tower repeats itself, floor by floor, for ever |
-| 7.6 | The Tower of a Famous Guest | Ngọn tháp của vị khách nổi tiếng | One has a pattern that a child can go on with. The other one is pi, and nobody has found any |
+| 7.6 | The Tower of a Famous Guest | Ngọn tháp của người lạ nổi tiếng | One has a pattern that a child can go on with. The other one is pi, and nobody has found any |
 
 ### Chapter 8: The Field That Is Almost a Square | Thửa ruộng suýt vuông
 
@@ -196,11 +196,11 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
-| 12.1 | The First Prime Gives It Away | Số nguyên tố đầu tiên làm lộ hết | Does any number divide two to its own power, less one? They look at its smallest prime and laugh |
+| 12.1 | The First Prime Gives It Away | Ước nguyên tố nhỏ nhất làm lộ hết | Does any number divide two to its own power, less one? They look at its smallest prime and laugh |
 | 12.2 | How Deep the Three Sits | Số ba nằm sâu đến đâu | They need not work out a giant. They count how many threes are in it, and one more comes from the exponent |
-| 12.3 | The Jump to the Smaller Twin | Cú nhảy sang người anh em nhỏ hơn | A pair of numbers has a partner, the partner has a partner, and each jump goes down until the riddle is open |
+| 12.3 | The Jump to the Smaller Twin | Cú nhảy sang người song sinh nhỏ hơn | A pair of numbers has a partner, the partner has a partner, and each jump goes down until the riddle is open |
 | 12.4 | Each Year a New Face | Mỗi năm một gương mặt mới | In almost each term there is a prime that has not been there before. The keepers know the few exceptions by heart |
-| 12.5 | Look at It by Sevens | Nhìn nó theo bảy | A sum of cubes that looks possible, until somebody counts by seven or by nine |
+| 12.5 | Look at It by Sevens | Thử trên bánh xe bảy răng | A sum of cubes that looks possible, until somebody counts by seven or by nine |
 | 12.6 | All Twelve | Đủ cả mười hai | A bag of riddles from many countries, one for each keeper. The last lock opens, and all twelve bells ring |
 
 ## Vietnamese words

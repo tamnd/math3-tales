@@ -1,49 +1,54 @@
-"""The numbers of N1 3.5: the restless lock, the hand on the book, the two halves of the fork, and the kitchen."""
+"""The numbers of N1 3.5: a lock that swings for ever, the highest and the lowest that is still to come."""
 from fractions import Fraction as F
+from itertools import accumulate
+from math import log
 
 
 def mark(n):
-    return 3 + (-1)**n*(1 + F(1, n))
+    """Lock eleven: low at odd bells, high at even bells, measured from the painted line."""
+    return (-1) ** n * (1 + F(1, n))
 
 
-def rest(n):
-    """The highest and the lowest mark from bell n on. Both come at once, because the even marks fall and the odd ones rise."""
-    return max(mark(n), mark(n+1)), min(mark(n), mark(n+1))
+def high(n):
+    """The highest mark that comes from bell n on."""
+    return 1 + F(1, n + n % 2)
 
 
-def show(v):
-    return f'{float(v):.3f}'
+def low(n):
+    """The lowest mark that comes from bell n on."""
+    return -1 - F(1, n + 1 - n % 2)
 
 
-bells = (1, 2, 3, 4, 5, 6, 7, 8, 171, 172)
-assert [show(mark(n)) for n in bells] == ['1.000', '4.500', '1.667', '4.250', '1.800', '4.167', '1.857', '4.125', '1.994', '4.006']
-cover = (1, 3, 5, 7, 101, 173)
-assert [show(rest(n)[0]) for n in cover] == ['4.500', '4.250', '4.167', '4.125', '4.010', '4.006']
-assert [show(rest(n)[1]) for n in cover] == ['1.000', '1.667', '1.800', '1.857', '1.990', '1.994']
-for n in range(1, 400):
-    far = [mark(k) for k in range(n, n+200)]
-    assert (max(far), min(far)) == rest(n) and rest(n+1)[0] <= rest(n)[0] and rest(n+1)[1] >= rest(n)[1]
-    assert rest(n)[0] > 4 and rest(n)[1] < 2
-
-# the kitchen: floor 8.3, funnel 4.2, and 1.86 of water under the ship
-floor, funnel, keel = F(83, 10), F(42, 10), F(186, 100)
-assert F(9, 2) + funnel == F(87, 10) > floor and mark(4) + funnel - floor == F(15, 100)
-assert mark(173) > keel > 1 and F(9, 100) < floor - funnel - mark(174) < F(10, 100)
-assert all(mark(n) != 3 for n in range(1, 1000))
-
-# a finger above four, a finger below two
-finger = F(1, 100)
-over = [n for n in range(1, 1000) if mark(n) > 4 + finger]
-assert over == list(range(2, 100, 2)) and mark(100) == 4 + finger
-assert all(mark(n) > 4 - finger for n in range(2, 1000, 2)) and all(mark(n) > 2 - finger for n in range(101, 1000))
-assert F(4, 1000) < mark(173) - (2 - finger) < F(5, 1000)
+def wet(shelf, last=10 ** 4):
+    """How often the water gets above the shelf up to a late bell."""
+    return sum(mark(n) > shelf for n in range(1, last + 1))
 
 
-def hour(n):
-    """The day after Saturday and the hour of bell n."""
-    return (12 + n - 1)//24, (12 + n - 1) % 24
-
-
-assert (hour(3), hour(4), hour(100)) == ((0, 14), (0, 15), (4, 15))
-assert (hour(172), hour(173), hour(174)) == ((7, 15), (7, 16), (7, 17))
-assert 65536//2 == 32768 and 32768//2 == 16384
+if __name__ == '__main__':
+    assert [f'{float(mark(n)):.3f}' for n in range(1, 9)] == ['-2.000', '1.500', '-1.333', '1.250', '-1.200', '1.167', '-1.143', '1.125']
+    row = [mark(n) for n in range(1, 2001)]
+    for n in range(1, 200):
+        assert high(n) == max(row[n - 1:]) and low(n) == min(row[n - 1:])
+        assert high(n + 1) <= high(n) and low(n + 1) >= low(n) and low(n) <= mark(n) <= high(n)
+        assert abs(high(n) - 1) <= F(1, n) and abs(low(n) + 1) <= F(1, n)
+    assert [f'{float(high(n)):.3f}' for n in range(1, 7)] == ['1.500', '1.500', '1.250', '1.250', '1.167', '1.167']
+    assert [f'{float(low(n)):.3f}' for n in range(1, 7)] == ['-2.000', '-1.333', '-1.333', '-1.200', '-1.200', '-1.143']
+    # how often a shelf gets wet
+    assert [wet(F(s, 100)) for s in (150, 130, 120, 110, 105)] == [0, 1, 2, 4, 9]
+    assert wet(1) == 5000 and wet(F(9, 10)) == 5000 and mark(1000) - 1 == F(1, 1000)
+    assert mark(10) == F(11, 10) and all(mark(n) < F(11, 10) for n in range(11, 3000))
+    assert [n for n in range(1, 3000) if mark(n) > F(11, 10)] == [2, 4, 6, 8] and mark(100) == F(101, 100) == high(99)
+    assert .01 < float(-F(11, 10) - mark(9)) < .012 and all(mark(n) > F(-11, 10) for n in range(10, 3000))
+    # Oliver at bell 6
+    jump = [F(3) if n == 6 else mark(n) for n in range(1, 2001)]
+    assert all(max(jump[n - 1:]) == 3 for n in range(1, 7)) and all(max(jump[n - 1:]) == high(n) for n in range(7, 200))
+    # lock eight: both lines go to one place
+    swing = list(accumulate(F((-1) ** (n + 1), n) for n in range(1, 301)))
+    tops, floors = [float(max(swing[n:])) for n in range(200)], [float(min(swing[n:])) for n in range(200)]
+    assert tops[0] == 1 and floors[0] == .5 and tops[199] - floors[199] < .0051 and floors[199] < log(2) < tops[199]
+    # the questions
+    first = [(-1) ** n + F(1, n) for n in range(1, 3000)]
+    assert abs(max(first[1000:]) - 1) < F(1, 900) and abs(min(first[1000:]) + 1) < F(1, 900) and min(first) > -1 and max(first) == F(3, 2)
+    second = [1 + F((-1) ** n, n) for n in range(1, 3000)]
+    assert max(second) == F(3, 2) and second[0] == 0 and abs(max(second[1000:]) - 1) < F(1, 900)
+    print('ok')
