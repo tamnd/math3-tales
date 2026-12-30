@@ -10,7 +10,7 @@ The place is the red brick shed at the end of Professor Abel's garden, where the
 | --- | --- | --- | --- |
 | 3.1 | A matrix is a table with $m$ rows and $n$ columns, and the first number of a place is the row | The table is only a place to keep numbers | The four windows on the front of the machine |
 | 3.1 | The columns are the places where the arrows (1, 0) and (0, 1) land | One must tell the machine about each point | Oliver writes an order for each point of a square and is at point 31 at tea time |
-| 3.1 | $A\mathbf x$ uses the entries of $\mathbf x$ as a recipe for the columns | The product is a rule that somebody made up | The arrow (2, 1) goes through the machine |
+| 3.1 | $A\mathbf x$ uses the entries of $\mathbf x$ as a recipe for the columns | The product is a rule that somebody made up | The arrow (3, 1) goes through the machine |
 | 3.1 | Two arrows are enough because the machine keeps sums and multiples. So lines stay straight, spaces stay even and the origin stays | Two arrows are enough because the square is simple | The sheet with the net goes through the machine |
 | 3.1 | Different numbers give a stretch, a reflection, a shear, a turn or a shadow | Each kind of change needs its own kind of machine | A row of sheets with the same small house |
 | 3.1 | A matrix cannot move the origin, and it cannot bend | A machine for shapes can make each shape | Oliver wants the house one step to the right |
@@ -21,11 +21,11 @@ The place is the red brick shed at the end of Professor Abel's garden, where the
 | 3.2 | The order matters. Some pairs do commute | Multiplication does not care about the order | The sign for Edmund's door comes out low and wide |
 | 3.2 | The inner sizes must be equal, because they count the same things | Each two tables can be multiplied | Boxes, goods, and weight and price |
 | 3.2 | $(AB)C=A(BC)$, $I$ does nothing, and powers repeat a machine | Brackets matter because the order matters | Three machines on the belt |
-| 3.2 | We cannot cancel. $A^2=0$ with $A\ne0$ | A product is zero only if a factor is zero | A machine that needs two runs to lose everything |
+| 3.2 | We cannot cancel. $A^2=0$ with $A\ne0$ | A product is zero only if a factor is zero | A house that goes through the same machine twice: first a line, then a point |
 | 3.3 | $A^{-1}$ undoes $A$ on both sides, and $I$ is the machine that does nothing | The inverse turns each number upside down | The lever with the word BACK |
 | 3.3 | Two different inputs with one output make an inverse impossible | A stronger machine could do it | The giraffe and the hedgehog under the press |
 | 3.3 | The formula for $2\times2$ and the number $ad-bc$ | A matrix without an inverse must have a zero in it | The area of the leaning window |
-| 3.3 | $A\mathbf x=\mathbf b$ has one solution $A^{-1}\mathbf b$ | We must always solve from the start | Edmund's two boxes of tea and biscuits |
+| 3.3 | $A\mathbf x=\mathbf b$ has one solution $A^{-1}\mathbf b$ | We must always solve from the start | Edmund's two bills for tins of tea and biscuits |
 | 3.3 | $(AB)^{-1}=B^{-1}A^{-1}$ | The order stays | Paper and ribbon round a present |
 | 3.3 | $[A\mid I]$ becomes $[I\mid A^{-1}]$ | Large inverses need a large formula | The same work on two tables side by side |
 | 3.3 | No inverse for a sum, and one side is not enough if the matrix is not square | The rules of numbers all hold | Two warnings on the wall of the shed |
@@ -45,20 +45,20 @@ The place is the red brick shed at the end of Professor Abel's garden, where the
 | 3.6 | Blocks multiply as numbers do, if the cuts match, and in their order | Any cuts will do | Four rooms with four small machines |
 | 3.6 | A zero block means that one group has no influence on another | Zero means that a machine is broken | Two villages with a mountain between them |
 | 3.6 | A block diagonal matrix is several small problems | A large problem is always hard as a whole | The two halves work at the same time |
-| 3.6 | A block triangular matrix is solved from the end | The corner block can be inverted by itself | The second room first |
+| 3.6 | A block triangular matrix is solved from the end | The corner block can be inverted by itself | The lower village first. Oliver turns a corner block upside down by itself and gets 13 large parcels in place of 1 |
 | 3.6 | Blocks save the time of a computer that fetches numbers | Only the number of sums counts | Oliver and the cellar stairs |
-| 3.7 | The steps of elimination depend only on $A$ | Each new order is a new problem | Oliver does the same ten subtractions for each order |
+| 3.7 | The steps of elimination depend only on $A$ | Each new order is a new problem | Oliver says "Two. One. Three." in his sleep, the same for each order |
 | 3.7 | $L$ keeps the multipliers and $U$ is what is left, and $A=LU$ | $L$ is new work | The slip on which Alice writes what the hand does |
 | 3.7 | Two triangles: first down, then up | We need the inverse | The stairs down and the stairs up |
 | 3.7 | The large cost comes once: about $\frac23n^3$, and then $2n^2$ for each order | The cost grows with the number of orders | A table of costs |
-| 3.7 | A zero pivot stops it, and $PA=LU$ repairs it | Each matrix has $LU$ | Two lines of the order change places |
+| 3.7 | A zero pivot stops it, and $PA=LU$ repairs it | Each matrix has $LU$ | The order for 3 tea and 10 sugar, and minus 7 boxes |
 | 3.7 | A tiny pivot spoils the answer | Only zero is dangerous | A calculator with three digits |
 | 3.8 | The adjacency matrix of a graph, its symmetry and its row sums | A map must be a picture | Thomas and his four places |
 | 3.8 | A walk can use a road twice. A path cannot use a place twice | The two words mean the same | Thomas forgets a letter |
 | 3.8 | The entry $i,j$ of $M^k$ is the number of walks with $k$ roads | It is the number of roads | Oliver draws walks until the paper is full |
-| 3.8 | The reason: look at the last place before the end | It is a lucky accident | The people who stand one road before the castle |
+| 3.8 | The reason: look at the last place before the end | It is a lucky accident | Whoever comes to the castle stood in the wood or on the bridge one road before |
 | 3.8 | The diagonal, triangles and distance | A zero in $M^k$ means that there is no way at all | The table of $M$, $M^2$ and $M^3$ |
-| 3.8 | One-way roads give a matrix that is not symmetric, and large nets need no drawing | Graphs are only for maps | Buses, pages and friends |
+| 3.8 | One-way roads give a matrix that is not symmetric, and large nets need no drawing | Graphs are only for maps | The slide on tea trays, then stations, people and pages |
 
 ## The titles
 
