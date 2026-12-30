@@ -1,215 +1,182 @@
 ---
 title: Under the Strong Glass
+form: 2
+quote: "I have walked on it all my life, and I have never met a bend."
+by: "A weevil, on the shape of the world"
 ---
 
-::: sofar
-**The story so far.** The wheel of the mill broke on Saturday at 9.14, and by Saturday there has to be a new one. A cork on the first water has shown how fast it was at that instant: two metres a second. Oliver had the rule, and Alice found the number on which all the averages close in. But the wheelwright does not like it. A moment before, the water was slower, and a moment after, it was faster. What good is a number that is true for no time at all?
+In the miller's flour lived a weevil who was sure that the world is straight. He was three millimetres long, and on this day he was walking along a line of ink. The line was the cork's. Alice had drawn it on a sheet as large as the kitchen door: the time to the right, the way of the cork upwards, $\frac{t^2}{10}$ metres after $t$ seconds. Everybody in the kitchen could see that it was bent. Only the one who was walking on it saw nothing of the kind.
+
+Beside the sheet hung the letter from the wheelwright. The cork passes the place of the new wheel after ten seconds, and at that instant its speed is $2$ metres a second. That is the derivative of Chapter 7.1, the number on which the average speeds close in. But a moment later the speed is different. *How long may I trust your number?*
+
+## A line for a curve
+
+To trust the number $2$ means to pretend that from now on the cork keeps this speed. Then after $h$ more seconds it is at $10+2h$ metres. On the sheet this is a straight line, the tangent. The true place is
+
+$$\frac{(10+h)^2}{10}=10+2h+\frac{h^2}{10}.$$
+
+So the tangent forgets exactly one piece, $\frac{h^2}{10}$. How bad is that?
+
+| $h$ in seconds | Cork | Tangent | Error | Error divided by $h$ |
+|---:|---:|---:|---:|---:|
+| 1 | 12.1 | 12 | 0.1 | 0.1 |
+| 0.5 | 11.025 | 11 | 0.025 | 0.05 |
+| 0.1 | 10.201 | 10.2 | 0.001 | 0.01 |
+| 0.01 | 10.02001 | 10.02 | 0.00001 | 0.001 |
+
+![Figure 1. The line of the cork, the tangent at 10 and the weevil. The glass will be held over the dot.](figs/01-en.svg)
+
+The miller has a glass with which she looks for visitors in the flour. She held it over the point of the ten seconds. Through the glass one sees only a short piece of the line, but that piece is as wide as the whole view. Then she took a stronger one, and then the strongest in the house.
+
+![Figure 2. The same place under three glasses. The view goes 5 seconds to each side, then 1 second, then a tenth of a second. The dashed line is the tangent.](figs/02-en.svg)
+
+Under the last glass nobody could tell the curve from the tangent, and the weevil's opinion was found to be a good one, for a weevil. The last column of the table shows why. The glass makes everything larger so that the short time $h$ fills the view. So what one sees of an error is the error divided by $h$, and this gets smaller and smaller too.
+
+Now we can say what is meant. A function has a **straight-line approximation** at a place, in short, it is *straight in the small*, if there is a line whose error, divided by $h$, goes to $0$ with $h$. The rest of this tale says that this is the same thing as having a derivative.
+
+::: {.verse}
+**The Weevil Remembers**
+
+| My grandfather went out this way,
+| And straight ahead he walked all day.
+| My father took the selfsame track,
+| And straight ahead he wandered back.
+| They tell me that it climbs and bends.
+| It may do that for bigger friends.
 :::
 
-In the shed behind the mill hung a wheel that was already finished. Somebody had ordered it and had never fetched it. On its rim one could read, burnt into the wood, *1.8*.
+## The ruler that is right twice
 
-"If one point eight will do," said the wheelwright on Tuesday morning, "I'll put it in today, and I'll sleep at home tonight."
+Oliver had a better line. He laid a ruler through two marks, the one of ten seconds and the one of eleven. This line has the slope $2.1$. It is right at both ends, and the tangent is right at one only. Twice right, he said, is more than once.
 
-"It isn't one point eight," said Oliver. "It's two."
+After one second his ruler wins, in fact: its error there is $0$. After a tenth of a second it says $10.21$, the cork is at $10.201$, and the tangent is nine times nearer. Of course both errors go to $0$ when $h$ does. Each line through the point has that much. So "the error goes to $0$" is a cheap condition. What counts is the error in comparison with $h$.
 
-"It's two for no time. My paddle comes down, it goes into the water, and it comes out again. That takes a third of a second. The rim goes at one speed the whole while, because wood can't do anything else. The water doesn't." He knocked on the *1.8*. "So how do you know that this one isn't better?"
+| $h$ in seconds | Tangent: error divided by $h$ | Oliver's ruler: error divided by $h$ |
+|---:|---:|---:|
+| 1 | 0.1 | 0 |
+| 0.5 | 0.05 | 0.05 |
+| 0.1 | 0.01 | 0.09 |
+| 0.01 | 0.001 | 0.099 |
 
-Oliver opened his mouth, and shut it again. That was a good question.
+![Figure 3. The error in comparison with the step. For the tangent it shrinks, for Oliver's ruler it grows to a tenth and stays there.](figs/03-en.svg)
 
-## A lath round some nails
+The error of his ruler comes nearer and nearer to a tenth of the step, and no glass removes a tenth. This is so for each other slope too. Take a line with the slope $2$ and one with the slope $M$, both through the same point. After the step $h$ they are $(M-2)\,h$ apart, and divided by $h$ this is $M-2$, for all $h$, under all glasses. If the one gap shrinks to $0$, the other cannot. So at each place there is at most one such line.
 
-"We must be able to see it," said Alice.
+It is time for the general sentence. We write the letter $L$ for the slope and $r(h)$ for the error, the rest that the line forgets:
 
-The shed had a big door of planks. Oliver took the hands from yesterday and a box of nails. For each second he went one hand to the right, and for each metre one hand up. So the nail for ten was ten hands to the right and ten hands up, and for the nail for twelve he had to stand on a barrel. Then the wheelwright took a thin lath of ash wood, wetted it, and bent it round the nails, and it lay there in a curve like the runner of a sledge.
+$$f(a+h)=f(a)+L\,h+r(h),\qquad\frac{r(h)}h\to0\quad\text{for }h\to0.$$
 
-"That's the water," said Alice. "Flat when it's slow and steep when it's fast. And what would your rim be?"
+When is there such a slope $L$? Take $f(a)$ to the other side and divide by $h$, which is not $0$:
 
-The wheelwright thought about it. "In each second the same piece more," he said. "That's a straight stick."
+$$\frac{f(a+h)-f(a)}h=L+\frac{r(h)}h.$$
 
-So Alice took a straight stick, held it to the nail at ten, shut one eye, and turned the stick until it looked right. The miller looked, and she shut one eye too. "Just so," she said. "It lies on it like a cat on a stove."
+On the left stands the average speed, the difference quotient. If the last piece goes to $0$, the left side goes to $L$, so the derivative exists and is $L$. And if the derivative exists, take it for $L$. Then the last piece is the difference between the quotient and its limit, and so it goes to $0$. The one is there exactly when the other is there. A derivative is a slope that stands every glass.
 
-Oliver counted what the stick said. One hand to the right, and one hand and eight tenths up.
+## The side of a sieve
 
-"One point eight!" said the wheelwright, and he reached for his coat.
+The miller wants a square sieve with an area of $4.1$ square decimetres. How long must its side be? For $4$ square decimetres it is $2$, that is all she knows by heart. We need the root near $4$, and there the derivative of $\sqrt x$ is $\frac1{2\sqrt4}=\frac14$. So for each bit of area more, the side grows by a quarter of it:
 
-"Wait!" said Oliver. He nailed a second stick to the same nail, and his went up by two hands for each hand to the right. Now there were two sticks and one lath, and they all went through the same nail. Near the nail they lay so close together that one saw only one thick line.
+$$\sqrt{4.1}\approx2+\frac14\cdot0.1=2.025.$$
 
-"Mine looks better," said Alice.
+The true side is about $2.02485$. The difference is about fifteen thousandths of a millimetre, and no saw knows of such a thing. Oliver was delighted, and from now on he found all roots in this way.
 
-"It does," said the miller.
+| Area | Tangent at 4 | True side | Error |
+|---:|---:|---:|---:|
+| 4.1 | 2.025 | 2.0248 | 0.0002 |
+| 4.4 | 2.1 | 2.0976 | 0.0024 |
+| 5 | 2.25 | 2.2361 | 0.0139 |
+| 9 | 3.25 | 3 | 0.25 |
 
-![Figure 1. The lath is the water, and a straight stick is a wheel. Both sticks go through the nail at ten. By eye nobody can say which one is right.](figs/1-door.svg)
+![Figure 4. The root and its tangent at 4. Near the 4 they can hardly be told apart, at 9 the tangent is a quarter too high.](figs/04-en.svg)
 
-## Eyes by the half hour
+In the last row he had a sieve with a side of $3.25$ for a hole of $3$. The tangent promises something for small steps only. How small a step must be depends on the curve, and to know it one needs to look at the error, not at the line. In Chapter 9 we shall learn how large it can be at most.
 
-It knocked. In front of the door stood Edmund, and today he had a black case with three round glasses in it. *Edmund & Sons*, it said on the lid, *Better Eyes by the Half Hour*.
+And that is what the wheelwright needs. A paddle of his wheel is in the water for about a third of a second. In this time, the tangent says, the cork goes two thirds of a metre, and the error is $\frac1{10}\cdot\frac19$ metres, a little more than one centimetre. "For one paddle you may trust the $2$," Alice wrote. "For the next paddle there is new water, and at the wheel it has the speed $2$ again." Once the channel is full, that is so: each piece of water has come down the same ten metres.
 
-"One makes everything ten times as large," he said, "one a hundred times, and one a thousand times. Two crowns. The stronger they are, the less you see."
+## Where no glass helps
 
-"The *less*?" asked Oliver.
+Is everything straight if we look closely enough? Fold a sheet of paper, stand it up like a roof, turn it over, and look at its edge. That is the graph of $|x|$, the distance of $x$ from $0$: on the right it goes up with the slope $1$, and on the left it comes down with the slope $-1$. The weevil was put on the point at $0$. Under the first glass there was a corner. Under the strongest one there was the same corner.
 
-"But you see it larger," said Edmund.
+![Figure 5. The graph of the distance from 0. Under each glass the corner at 0 looks the same. Beside the 0 the weevil is right again.](figs/05-en.svg)
 
-Oliver held the first one in front of the nail. He saw a nail as thick as a thumb, and a lath like a beam, and in the grain of the wood sat a mite, which looked back. That did not help.
+It cannot be otherwise. If $h$ is made ten times smaller, then $|h|$ is ten times smaller too, and the glass makes both large again. Whatever slope $L$ we try at $0$, the error divided by $h$ is $1-L$ on the right and $-1-L$ on the left, and these two are never both $0$. So at $0$ there is no derivative. At each other place there is one, for beside the corner the line is as straight as it can be.
 
-"The wood is in the way," said Alice. "We'll do on paper what the glass does. We take a tenth of a second, and we draw it as large as the whole sheet. And then a hundredth. Oliver knows the rule, so he knows where the water is."
+## A slope without a division
 
-"And who pays for the glass?" asked Edmund.
+The division by $h$ is a nuisance, because $h$ must not be $0$. There is a way to do without it. Put a pin into the point $a$ of the curve, tie a thread to it, and pull the thread to any other point $x$. Call the slope of the thread $q(x)$. Then
 
-"We do," said Alice. "You had the idea."
+$$f(x)-f(a)=q(x)\,(x-a),$$
 
-So they drew. For each sheet Oliver worked out how far the water was above the two sticks at the right edge.
+and here $x$ may even be $a$, for then it says $0=0$. For the cork and $a=10$ the slope is $q(t)=1+\frac t{10}$, because $\frac{t^2}{10}-10=\bigl(1+\frac t{10}\bigr)(t-10)$. At $t=10$ itself there is no thread, but the formula has a value there, and it is $2$.
 
-| Time after ten | 1 s | 0.1 s | 0.01 s |
-|---|---|---|---|
-| Oliver's stick is off by | 10 cm | 1 mm | 0.01 mm |
-| Alice's stick is off by | 30 cm | 2.1 cm | 2 mm |
+![Figure 6. On the left the threads from the pin at 10. On the right their slopes. The dot at 10 closes the line, and its height is the derivative.](figs/06-en.svg)
 
-"Two millimetres," said the wheelwright. "I can plane that off."
+For $x\ne a$ the slope of the thread is the difference quotient again. If it goes to a limit, we put this limit in at $a$, and then $q$ is continuous there, that is, without a jump. So this is the third way to say the same thing: $f$ is differentiable at $a$ exactly when $q$ can be given a value at $a$ that makes it continuous there. This value is $f'(a)$. In 7.4 and 7.5 this will spare us two accidents.
 
-"And in a thousandth of a second I'm only off by a fifth of a millimetre," said Alice. "It goes to nought, Oliver! Mine too! You name how near, and I name how short. *Both* of them are good!"
+## The road so far
 
-"Then a stick with three would be good as well," said Oliver. "Or a flat one. They all go through the nail, so at the nail they're all right."
+![Figure 7. Three ways to say that a curve is straight in the small.](figs/07-en.svg)
 
-"Well, yes," said Alice, and then she was not so happy with it either.
+::: {.verse}
+**Two Rulers**
 
-You can put the two sheets next to each other yourself. On the first one the edge is a tenth of a second away, and on the second one a hundredth. On each of them the water leaves the nail, and Oliver's stick, and Alice's. What will look different on the second sheet? And which stick will *still* be off when Edmund brings out his strongest glass?
-
-## The gap that does not get better
-
-Oliver had laid the sheets on the floor, one beside the other. He walked up and down in front of them. Euclid was sitting on the third one, and had to be lifted.
-
-"The water's getting *straight*," he said. "Look. Here it still has a belly. Here nearly none. And here I can't draw it any more, because it's lying on my stick."
-
-"And mine?" asked Alice.
-
-"Yours is standing off. Here, and here, and here. Always the same! As if the glass did nothing." He knelt down. "That's it. The gap gets smaller, but the *sheet* gets smaller too. Yours gets smaller just as fast as the sheet. Mine gets smaller *faster*. You mustn't ask how big the gap is. You must ask how big it is for the time that you took!"
-
-Alice took the chalk and divided each gap by its time. She did it in metres and seconds, on the shed door, under the nails.
-
-| Time after ten | 1 s | 0.1 s | 0.01 s |
-|---|---|---|---|
-| Oliver's gap for each second | 0.1 | 0.01 | 0.001 |
-| Alice's gap for each second | 0.3 | 0.21 | 0.201 |
-
-"Mine goes to nought point two," she said, "and there it stays. That's what is missing between one point eight and two." She looked at her stick, which had lain on the lath so nicely. "So there's a gap that is still there in the strongest glass."
-
-"And with one point nine nine?"
-
-"Then a hundredth stays. You'd need a stronger glass to see it. But it stays."
-
-"So it's only the one," said Oliver.
-
-![Figure 2. The same nail through three glasses, each ten times as strong as the one before. The water, which is blue, gets straight and lies down on Oliver's stick. Alice's dashed stick stands off by the same piece each time.](figs/2-glasses.svg)
-
-"That stick has a name," said the professor. "It is the tangent. No straight line can keep closer to the water round this nail. And what you see in the glass is the whole secret of this business. Look closely enough at something that has a speed, and it is straight."
-
-"I'm still waiting for my third of a second," said the wheelwright.
-
-They worked it out for him. In a third of a second a rim that is made for two goes 66.7 centimetres, and the water goes 67.8. That is one centimetre and a bit. With the wheel from the shed it is nearly eight centimetres, and the water would hit the wood from behind all the time.
-
-"How much may it be?" asked Alice.
-
-The wheelwright held up a finger. "That much," he said. A finger was two centimetres.
-
-"Then two is good. Not for ever. After a whole second the water is a hand ahead of you."
-
-"By then my paddle is out, and it's dripping," said the wheelwright. "I don't make wheels for *ever*." He looked at the round *2* that he had written on the broken paddle, and this time he looked at it as one looks at a horse that has begun to pull. "It's true for no time," he said slowly, "and it's *good* for a third of a second."
-
-Then he threw a sack over the wheel in the shed, and went to look for a piece of oak.
-
-![Figure 3. Water and rim after a third of a second, and after a whole one. The wheel for 2 is only a little behind at first, and the wheel for 1.8 is far behind already.](figs/3-paddle.svg)
-
-::: {.play #stick-and-glass}
-![](figs/play-still.svg)
-
-**Does the stick still lie on it?** Turn the stick until it lies on the curve. Then take a stronger glass and look again. If you say that it is right, Edmund brings out the strongest glass of all. In the last round the stick does something that many people believe a tangent never does. On paper, draw a large curve with a round plate, choose a point, and lay a ruler to it by eye. Then draw the piece round the point ten times as large.
+| Two rulers lay across one dot,
+| And both were nearly true.
+| The glass was held upon the spot
+| And asked them, "Which of you?"
+|
+| "I miss," said one, "a tenth, no more,
+| Of every step you take."
+| "And I miss less than just before
+| With every cut you make."
+|
+| The glass grew strong. The first still lay
+| A finger's breadth aside.
+| The second's gap had shrunk away
+| As if it liked to hide.
 :::
+
+The wheelwright was content. Three weeks later he wrote that the wheel was ready and was coming by cart. It would do its $2$ metres a second, he had tried it by hand. At the bottom of the page there was one more line: "Before you let the water in, take the plates off the shelf." The miller read it twice and left the plates where they were. What has a plate to do with a slope?
 
 ## The mathematical secret
 
-> **The best straight line.** $f$ is differentiable at $a$ with $f'(a)=L$ exactly if $f(a+h)=f(a)+Lh+h\,\varepsilon(h)$, where $\varepsilon(h)\to0$ for $h\to0$.
+> **Linear approximation.** Let $f$ be defined on an open interval that contains $a$. Then $f$ is differentiable at $a$ with $f'(a)=L$ if and only if
+> $$f(a+h)=f(a)+L\,h+r(h)\qquad\text{with}\qquad\lim_{h\to0}\frac{r(h)}h=0.$$
+> For each $f$ and $a$ there is at most one such number $L$.
+>
+> **Estimate.** For small $h$ we have $f(a+h)\approx f(a)+f'(a)\,h$. How good this is depends on $r(h)$.
+>
+> **Product form.** $f$ is differentiable at $a$ if and only if there is a function $q$ that is continuous at $a$, with $f(x)=f(a)+q(x)\,(x-a)$ for all $x$ of the interval. Then $q(a)=f'(a)$.
 
-The first part, $f(a)+Lh$, is the stick. The rest, $h\,\varepsilon(h)$, is the gap, and $\varepsilon(h)$ is the gap for each second, which is Alice's second table. For the cork it is $h/10$, and it goes to 0. If you take another slope $M$ in place of $L$, the gap for each second goes to $L-M$. This is not 0. The gap itself goes to 0 for *each* line through the point. So "the gap gets small" says nothing. "The gap gets small compared with $h$" says all.
+The $r$ is the rest. It must go to $0$ faster than $h$ itself. So $r(h)=h^2$ will do, but $r(h)=\frac h{10}$ will not. In the first form $L\,h$ is a rule that turns a small step into a small change. Later, when a function depends on many numbers, one can no longer divide by the step, but such a rule still exists.
 
-With this one can do sums in one's head. Near $a$, one takes the straight line in place of the curve.
+## Alice's notebook
 
-- The cork after 10.1 seconds: $10+2\cdot0.1=10.2$. The true way is $10.201$ metres.
-- The root has the slope $\frac14$ at 4 (tale 7.5 shows why). So $\sqrt{4.1}\approx2+\frac{0.1}4=2.025$, and a machine says $2.02485$.
-- For small $h$ one has $(1+h)^n\approx1+nh$. So $1.01^5\approx1.05$, and the true value is $1.05101$.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Straight in the small | The weevil under the strongest glass | To calculate with a line in place of a curve |
+| Error divided by $h$ | What one sees of the error in the glass | To tell the tangent from its rivals |
+| Only one line | Oliver's ruler that is right twice | "The" derivative, not "a" derivative |
+| Estimate | The sieve of $4.1$ | Quick numbers near a known one |
+| Corner | The folded paper under each glass | A place without a derivative |
+| $q(x)$ | A thread from a pin | Slopes without dividing by zero |
 
-A small change of $t$ is often called $dt$, and the change along the straight line is called $ds$. Then $ds=f'(t)\,dt$, and people write the derivative as $\frac{ds}{dt}$. It looks like a fraction. On the tangent it is one.
+## Think about it
 
-## Puzzles
+1. Estimate $1.001^{10}$ and $\frac1{1.02}$ in your head. Which tangent do you use in each case?
+2. Expand $(2+h)^3$. Which piece is the line, which piece is the rest, and what is the derivative of $x^3$ at $2$?
+3. Oliver finds a line with the error $r(h)=\sqrt{|h|}$. "It goes to $0$," he says, "so I have the derivative." What does the glass show?
 
-1. Where is the cork after 9.9 seconds, by the stick for 2? Is it really a bit further, or a bit less far?
-2. For small $h$ one has $\frac1{1+h}\approx1-h$. Find $\frac1{0.98}$ in your head.
-3. Somebody lays the stick at ten with 1.99. Which glass shows without doubt that this is wrong? Compare the gap for each second in the glasses of 0.1 and of 0.001 seconds.
-
-::: answers
-**1.** $10-0.2=9.8$ metres. It is really $9.801$, so a little further. The water lies above the stick on both sides. **2.** $h=-0.02$, so about $1.02$. The true value is $1.0204$. **3.** At 0.1 seconds the right stick is off by $0.01$ for each second, and the wrong one by $0.02$. That is hard to tell apart. At 0.001 seconds it is $0.0001$ against $0.0101$, a hundred times as much.
+::: {.answers}
+**Answers.** 1. The tangent of $x^{10}$ at $1$ has the slope $10$ (we shall prove this in 7.4), so $1.001^{10}\approx1.01$. The true value is $1.0100451$. The tangent of $\frac1x$ at $1$ has the slope $-1$, so $\frac1{1.02}\approx0.98$. The true value is $0.98039$. 2. $(2+h)^3=8+12h+6h^2+h^3$. The line is $8+12h$, the rest is $6h^2+h^3$, and divided by $h$ the rest is $6h+h^2$, which goes to $0$. So the derivative is $12$. 3. $\frac{\sqrt{|h|}}{|h|}=\frac1{\sqrt{|h|}}$ grows without limit when $h$ gets small. Under a stronger glass the gap gets larger, not smaller. The line is not the tangent.
 :::
 
-## Where the story is not quite true
+## History notes
 
-A real line has a thickness, and through a glass it looks like a road. If one looks still closer, there is no line any more, there are only bits of coal in the paper. "It gets straight" is true of the function, not of the pencil.
+**A quarrel about tangents.** Pierre de Fermat had a method for tangents, and René Descartes had one too. Descartes thought that Fermat's work made his own look less important, so he attacked it. Other mathematicians were drawn into the argument, and Desargues had to be the referee. Fermat proved to be right. Then Descartes wrote that Fermat's last method was very good, and that he would not have contradicted it at all if it had been explained like that from the beginning. Even so he told Mersenne that a tangent of Fermat's was wrong, although it was right. The curve in question, the cycloid, has just one tangent at that point, whoever draws it.
 
-Many things in the world do not get straight when one goes nearer. A coast shows new bays in each better map. There are functions like this too, and one of them is waiting in Chapter 14.
+*Source: J. J. O'Connor and E. F. Robertson, "Pierre de Fermat", MacTutor.*
 
-And a wheel does not ask only how fast the water is. It also asks how much there is of it.
+**The triangle of Barrow.** Isaac Barrow taught at Cambridge when Newton was young. In his geometrical lectures he wanted to find tangents "without the trouble or wearisomeness of calculation". His tangent is the limit of a chord whose two ends come near to each other, and the small triangle under this chord is now called the differential triangle. According to MacTutor, this work was the starting point of Newton's work on the calculus. The small triangle has a side for the step and a side for the change, and its slope is their quotient.
 
-## On the landing
-
-In the evening they were allowed to keep the glasses until the half hour was over. Oliver went through the kitchen and looked at everything: the bread, the stairs, his own sock. Alice followed him with the lamp, and in the end there were some lines that fitted.
-
-::: verse
-| Look from the hill, and the road is a bow.
-| Look from the gate, and it bends even so.
-| Look at the piece from your heel to your toe,
-| and that is as straight as a ruler can go.
-|
-| Lay down a ruler that's only near right.
-| Stand by the door, and it's lost in the light.
-| Come with the glass and come close in the night,
-| and off goes the ruler, to left or to right.
-:::
-
-The wheelwright did not sing. He was planing, and the shavings lay up to his ankles. When he was done, he laid a paddle of new oak on the two chairs, on the place of the broken one, and wrote a *2* on it.
-
-Then he went over to the door and pulled out the nail at ten. The lath sprang off all the other nails at once, jumped across the shed and lay there. It was perfectly straight.
-
-"I don't trust it," said the wheelwright.
-
-"The number is right," said Alice.
-
-"The number's right," he said. "Tomorrow I'll hang this one paddle on the old axle. And *then* I'll make the other eleven."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Somebody was wrong · Six miles of canal**
-
-In 1870 John Hampden bet 500 pounds that nobody could show him a bend in the water of a canal. Alfred Russel Wallace took the bet. He used six straight miles of the Old Bedford Canal in England. At the one end he put a telescope, at the other end a mark at the same height above the water, and a disc on a pole in the middle. Through the telescope the disc in the middle stood several feet too high. The water was bent, and the umpire gave Wallace the money. Hampden insulted him for more than fifteen years. Close by, everything looks flat.
-
-*Source: Alfred Russel Wallace, "My Life", volume II, chapter 39, 1905.*
-:::
-
-::: card
-**How it happened · Dots against d's**
-
-Newton wrote a speed with a dot above the letter. Leibniz wrote $\frac{dx}{dt}$. In Cambridge people stayed loyal to Newton's dots. So the student Charles Babbage wrote a joke, a society that spreads the d's as others spread the Bible, and damns the dots. His friends found the joke too good to be wasted, and founded the society, among them John Herschel. For their first book Babbage proposed a title: "The Principles of pure D-ism in opposition to the Dot-age of the University". Deism is a faith, and dotage makes old people childish. Today one meets both signs, and sometimes on one page.
-
-*Source: Charles Babbage, "Passages from the Life of a Philosopher", chapter 4, 1864.*
-:::
-
-::: links
-**Next tale:** 7.3, *The Corner on the Wheel*. The number is right. That is not enough.
-
-**Look back:** 7.1, *The Cork and the Stopwatch*. There the number came from averages. Here it comes from a stick.
-
-**A postcard from the station A1** (Linear Algebra): *"Dear Oliver, here we sell only things that are straight already. Nobody needs a glass, and one measurement is good for ever. We hear that you make such things out of bent ones. Please send a price list. Edmund & Sons, Straight Branch."*
-
-**In the Math3 Handbook:** N1, section 7.2, proposition `prop:linear-approximation`, example `ex:der-estimates`.
-:::
+*Source: J. J. O'Connor and E. F. Robertson, "Isaac Barrow" and "The rise of calculus", MacTutor.*

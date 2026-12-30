@@ -1,214 +1,182 @@
 ---
 title: Dưới tấm kính lúp mạnh
+form: 2
+quote: "Tôi đi trên đó cả đời rồi, có thấy chỗ nào cong đâu."
+by: "Một con mọt, bàn về hình dạng của thế giới"
 ---
 
-::: sofar
-**Chuyện đã qua.** Bánh xe của cối xay gãy hôm thứ Bảy lúc chín giờ mười bốn, và đến thứ Bảy này phải có cái mới. Một nút bấc cưỡi trên dòng nước đầu tiên đã cho biết ở khoảnh khắc ấy nước nhanh bao nhiêu: hai mét mỗi giây. Oliver tìm ra quy tắc, còn Alice tìm ra con số mà mọi tốc độ trung bình cùng tiến về. Nhưng ông thợ bánh xe không ưng. Trước đó một chốc nước chậm hơn, sau đó một chốc nước nhanh hơn. Một con số chẳng đúng trong chút thời gian nào thì dùng làm gì?
+Trong thùng bột của bà thợ xay có một con mọt tin chắc rằng thế giới này thẳng. Mọt ta dài ba milimét, và hôm ấy đang bước dọc theo một vệt mực. Vệt mực là đường đi của nút bấc. Alice đã vẽ đường ấy lên tờ giấy to bằng cánh cửa bếp: thời gian sang phải, quãng đường lên trên, sau $t$ giây là $\frac{t^2}{10}$ mét. Cả bếp ai cũng thấy đường ấy cong. Riêng kẻ đang đi trên đó thì chẳng thấy gì.
+
+Bên cạnh tờ giấy là bức thư của bác thợ đóng bánh xe. Sau mười giây, nút bấc đi qua chỗ sẽ đặt bánh xe, và đúng khoảnh khắc ấy có tốc độ $2$ mét mỗi giây. Đó là đạo hàm ở Chương 7.1, con số mà các tốc độ trung bình khép dần vào. Nhưng chỉ lát sau tốc độ đã khác. *Tôi tin được con số ấy trong bao lâu?*
+
+## Một đường thẳng thay cho đường cong
+
+Tin số $2$ nghĩa là coi như từ lúc này nút bấc giữ nguyên tốc độ. Vậy sau $h$ giây nữa, nút bấc ở mét thứ $10+2h$. Trên tờ giấy, đó là một đường thẳng, chính là tiếp tuyến. Còn chỗ thật thì là
+
+$$\frac{(10+h)^2}{10}=10+2h+\frac{h^2}{10}.$$
+
+Tiếp tuyến bỏ quên đúng một mẩu, $\frac{h^2}{10}$. Mẩu ấy có đáng lo không?
+
+| $h$ (giây) | Nút bấc | Tiếp tuyến | Sai số | Sai số chia cho $h$ |
+|---:|---:|---:|---:|---:|
+| 1 | 12,1 | 12 | 0,1 | 0,1 |
+| 0,5 | 11,025 | 11 | 0,025 | 0,05 |
+| 0,1 | 10,201 | 10,2 | 0,001 | 0,01 |
+| 0,01 | 10,02001 | 10,02 | 0,00001 | 0,001 |
+
+![Hình 1. Đường đi của nút bấc, tiếp tuyến tại 10 và con mọt. Kính sẽ soi vào chấm tròn.](figs/01-vi.svg)
+
+Bà thợ xay có một tấm kính lúp để soi xem trong bột có khách lạ hay không. Bà đưa kính lên điểm ứng với giây thứ mười. Qua kính chỉ thấy một mẩu ngắn của đường cong, nhưng mẩu ấy rộng bằng cả mặt kính. Rồi bà lấy tấm kính mạnh hơn, rồi tấm mạnh nhất trong nhà.
+
+![Hình 2. Vẫn chỗ ấy, dưới ba tấm kính. Mặt kính cho thấy 5 giây về mỗi phía, rồi 1 giây, rồi một phần mười giây. Đường nét đứt là tiếp tuyến.](figs/02-vi.svg)
+
+Dưới tấm kính cuối cùng, chẳng ai phân biệt được đường cong với tiếp tuyến, và mọi người công nhận rằng con mọt nói đúng, ít ra là đối với một con mọt. Cột cuối của bảng cho biết vì sao. Kính phóng to mọi thứ, sao cho khoảng thời gian ngắn $h$ choán hết mặt kính. Vậy phần sai số mà mắt nhìn thấy là sai số chia cho $h$, và số này cũng nhỏ dần.
+
+Bây giờ thì nói rõ được rồi. Một hàm số có **xấp xỉ bằng đường thẳng** tại một chỗ, nói gọn là *thẳng khi nhìn gần*, nếu có một đường thẳng mà sai số đem chia cho $h$ vẫn tiến về $0$ cùng với $h$. Phần còn lại của câu chuyện sẽ chỉ ra rằng điều này cũng chính là có đạo hàm.
+
+::: {.verse}
+**Mọt kể chuyện nhà**
+
+| Ông tôi xưa bước lối này,
+| Đi hoài chẳng có một ngày rẽ ngang.
+| Cha tôi theo lối thênh thang,
+| Thẳng đường cụ bước, thẳng hàng cha theo.
+| Người ta bảo lối cheo leo,
+| Chắc ai to lắm mới trèo dốc cong.
 :::
 
-Trong nhà kho sau cối xay treo một cái bánh xe đã đóng xong. Có người đặt rồi không bao giờ đến lấy. Trên vành bánh có chữ khắc bằng sắt nung: *1,8*.
+## Cây thước đúng hai lần
 
-"Nếu một phẩy tám cũng được," sáng thứ Ba ông thợ nói, "thì hôm nay ông lắp luôn, và tối nay ông ngủ ở nhà."
+Oliver có một đường thẳng khác, theo cậu là tốt hơn. Cậu đặt thước qua hai dấu, dấu của giây thứ mười và dấu của giây thứ mười một. Đường này có độ dốc $2{,}1$. Thước đúng ở cả hai đầu, còn tiếp tuyến chỉ đúng ở một đầu. Cậu bảo: đúng hai lần thì phải hơn đúng một lần.
 
-"Có phải một phẩy tám đâu ạ," Oliver nói. "Là hai."
+Quả thật, sau một giây thì cây thước của cậu thắng: sai số ở đó bằng $0$. Nhưng sau một phần mười giây, thước nói $10{,}21$, nút bấc ở $10{,}201$, và tiếp tuyến gần hơn gấp chín lần. Khi $h$ về $0$, cả hai sai số đều về $0$. Đường thẳng nào đi qua điểm ấy cũng được như thế. Vậy "sai số tiến về $0$" là một điều kiện quá rẻ. Cái đáng kể là sai số so với $h$.
 
-"Hai trong chẳng chút thời gian nào. Cánh của ông hạ xuống, vào nước, rồi lại ra. Mất một phần ba giây. Suốt lúc ấy vành bánh đi với đúng một tốc độ, vì gỗ thì chỉ biết thế. Nước thì không." Ông gõ vào chỗ *1,8*. "Vậy sao cháu biết cái này không hợp hơn?"
+| $h$ (giây) | Tiếp tuyến: sai số chia cho $h$ | Thước của Oliver: sai số chia cho $h$ |
+|---:|---:|---:|
+| 1 | 0,1 | 0 |
+| 0,5 | 0,05 | 0,05 |
+| 0,1 | 0,01 | 0,09 |
+| 0,01 | 0,001 | 0,099 |
 
-Oliver mở miệng, rồi ngậm lại. Hỏi thế thì phải nghĩ thật.
+![Hình 3. Sai số so với bước đi. Với tiếp tuyến, số này teo dần. Với thước của Oliver, số này lớn dần tới một phần mười rồi ở lại đó.](figs/03-vi.svg)
 
-## Cái nẹp uốn quanh mấy chiếc đinh
+Sai số của cây thước ngày càng gần một phần mười bước đi, mà một phần mười thì kính nào cũng không xóa được. Độ dốc khác cũng thế thôi. Lấy một đường có độ dốc $2$ và một đường có độ dốc $M$, cùng đi qua một điểm. Sau bước $h$, hai đường cách nhau $(M-2)\,h$. Chia cho $h$ thì được $M-2$, với mọi $h$, dưới mọi tấm kính. Nếu khe hở của đường này teo về $0$ thì khe hở của đường kia không thể. Vậy ở mỗi chỗ có nhiều nhất một đường thẳng như thế.
 
-"Mình phải nhìn thấy nó mới được," Alice nói.
+Đã đến lúc viết câu tổng quát. Gọi độ dốc là $L$, và gọi sai số, tức phần dư mà đường thẳng bỏ quên, là $r(h)$:
 
-Nhà kho có một cánh cửa ván rất to. Oliver lấy bảng số tấc hôm qua và một hộp đinh. Mỗi giây cậu sang phải một tấc, mỗi mét cậu lên trên một tấc. Vậy chiếc đinh của số mười nằm cách mười tấc về bên phải và mười tấc lên trên, còn muốn đóng chiếc đinh của số mười hai thì cậu phải đứng lên một cái thùng. Rồi ông thợ lấy một cái nẹp gỗ mỏng, nhúng nước, uốn quanh các chiếc đinh, và nó nằm đó, cong như càng xe trượt.
+$$f(a+h)=f(a)+L\,h+r(h),\qquad\frac{r(h)}h\to0\quad\text{khi }h\to0.$$
 
-"Đây là nước," Alice nói. "Chậm thì thoải, nhanh thì dốc. Còn vành bánh của ông thì là gì ạ?"
+Khi nào thì có một độ dốc $L$ như vậy? Chuyển $f(a)$ sang vế kia rồi chia cho $h$, vì $h$ khác $0$:
 
-Ông thợ nghĩ một lúc. "Mỗi giây thêm một đoạn như nhau," ông nói. "Thế là một cái que thẳng."
+$$\frac{f(a+h)-f(a)}h=L+\frac{r(h)}h.$$
 
-Alice bèn lấy một cái que thẳng, giữ nó ở chiếc đinh số mười, nhắm một mắt, và xoay que cho đến khi trông vừa. Bác thợ xay nhìn, rồi cũng nhắm một mắt. "Đúng rồi đấy," bác nói. "Nó nằm sát vào như mèo nằm trên lò."
+Bên trái là tốc độ trung bình, tức tỉ sai phân. Nếu mẩu cuối tiến về $0$ thì vế trái tiến về $L$, nên đạo hàm tồn tại và bằng $L$. Ngược lại, nếu đạo hàm tồn tại, ta lấy ngay số ấy làm $L$. Khi đó mẩu cuối là hiệu giữa tỉ sai phân và giới hạn của tỉ sai phân, nên phải tiến về $0$. Có cái này thì có cái kia, và ngược lại. Đạo hàm là độ dốc chịu được mọi tấm kính.
 
-Oliver đếm xem cái que nói gì. Sang phải một tấc thì lên một tấc tám.
+## Cạnh của cái rây
 
-"Một phẩy tám!" ông thợ nói, và ông với lấy áo khoác.
+Bà thợ xay cần một cái rây hình vuông, diện tích $4{,}1$ đềximét vuông. Cạnh phải dài bao nhiêu? Diện tích $4$ thì cạnh là $2$, bà chỉ thuộc đến đó. Ta cần căn bậc hai ở gần $4$, mà tại đó đạo hàm của $\sqrt x$ là $\frac1{2\sqrt4}=\frac14$. Vậy diện tích thêm chút nào, cạnh dài thêm một phần tư chút ấy:
 
-"Khoan đã ạ!" Oliver nói. Cậu đóng cái que thứ hai vào cùng chiếc đinh ấy, và que của cậu cứ sang phải một tấc thì lên hai tấc. Bây giờ có hai que và một nẹp, tất cả đi qua cùng một chiếc đinh. Ở gần đinh, chúng sát nhau đến nỗi chỉ còn thấy một nét to.
+$$\sqrt{4{,}1}\approx2+\frac14\cdot0{,}1=2{,}025.$$
 
-"Que của em trông hợp hơn," Alice nói.
+Cạnh thật là khoảng $2{,}02485$. Độ lệch chừng mười lăm phần nghìn milimét, chẳng lưỡi cưa nào biết đến một thứ như thế. Oliver mê quá, và từ đó tính căn nào cậu cũng dùng cách này.
 
-"Hợp hơn thật," bác thợ xay nói.
+| Diện tích | Tiếp tuyến tại 4 | Cạnh thật | Sai số |
+|---:|---:|---:|---:|
+| 4,1 | 2,025 | 2,0248 | 0,0002 |
+| 4,4 | 2,1 | 2,0976 | 0,0024 |
+| 5 | 2,25 | 2,2361 | 0,0139 |
+| 9 | 3,25 | 3 | 0,25 |
 
-![Hình 1. Cái nẹp là nước, còn mỗi que thẳng là một bánh xe. Cả hai que đều đi qua chiếc đinh số mười. Nhìn bằng mắt thì không ai nói được que nào đúng.](figs/1-door.svg)
+![Hình 4. Căn bậc hai và tiếp tuyến tại 4. Gần 4 thì khó mà phân biệt, còn ở 9 thì tiếp tuyến cao hơn một phần tư.](figs/04-vi.svg)
 
-## Mắt tính theo nửa giờ
+Đến hàng cuối thì cậu có một cái rây cạnh $3{,}25$ cho một cái lỗ cạnh $3$. Tiếp tuyến chỉ hứa cho những bước nhỏ. Nhỏ đến đâu là tùy đường cong, và muốn biết thì phải nhìn vào sai số chứ nhìn đường thẳng không đủ. Đến Chương 9 ta sẽ biết sai số lớn nhất có thể là bao nhiêu.
 
-Có tiếng gõ cửa. Ngoài cửa là ông Edmund, hôm nay ông mang một cái hộp đen đựng ba tấm kính tròn. *Edmund & Sons*, trên nắp viết thế, *mắt tốt hơn, tính theo nửa giờ*.
+Bác thợ cần đúng điều ấy. Mỗi cánh của bánh xe nằm trong nước chừng một phần ba giây. Trong thời gian đó, theo tiếp tuyến, nút bấc đi hai phần ba mét, còn sai số là $\frac1{10}\cdot\frac19$ mét, hơn một xentimét một chút. "Với một cánh thì bác cứ tin số $2$," Alice viết. "Đến cánh sau đã có nước mới, và nước ấy tới bánh xe lại có tốc độ $2$." Khi máng đã đầy nước thì đúng là như vậy: phần nước nào cũng vừa chảy qua đúng mười mét ấy.
 
-"Một tấm làm mọi thứ to gấp mười," ông nói, "một tấm gấp trăm, và một tấm gấp nghìn. Hai cu-ron. Kính càng mạnh thì cậu thấy càng ít."
+## Chỗ mà kính nào cũng chịu
 
-"Càng *ít* ạ?" Oliver hỏi.
+Có phải cứ nhìn thật gần thì cái gì cũng thẳng? Hãy gập đôi một tờ giấy, dựng lên như mái nhà, lật ngược lại rồi nhìn vào mép. Đó là đồ thị của $|x|$, khoảng cách từ $x$ đến $0$: bên phải đi lên với độ dốc $1$, bên trái đi xuống với độ dốc $-1$. Người ta đặt con mọt vào điểm ở $0$. Dưới tấm kính thứ nhất có một chỗ gãy. Dưới tấm mạnh nhất vẫn chỗ gãy ấy.
 
-"Nhưng thấy to hơn," ông Edmund nói.
+![Hình 5. Đồ thị của khoảng cách đến 0. Dưới tấm kính nào, chỗ gãy ở 0 trông cũng như nhau. Nhích khỏi 0 thì con mọt lại nói đúng.](figs/05-vi.svg)
 
-Oliver giơ tấm thứ nhất trước chiếc đinh. Cậu thấy một chiếc đinh to bằng ngón cái, một cái nẹp to như xà nhà, và trong thớ gỗ có một con mạt đang nhìn lại cậu. Thế thì chẳng được việc gì.
+Không thể khác được. Thu $h$ nhỏ đi mười lần thì $|h|$ cũng nhỏ đi mười lần, và tấm kính lại phóng cả hai lên như cũ. Ta thử độ dốc $L$ nào ở $0$ đi nữa, sai số chia cho $h$ vẫn là $1-L$ ở bên phải và $-1-L$ ở bên trái, mà hai số này không bao giờ cùng bằng $0$. Vậy tại $0$ không có đạo hàm. Ở mọi chỗ khác thì có, vì rời khỏi chỗ gãy là đường thẳng băng.
 
-"Vướng gỗ," Alice nói. "Mình làm trên giấy cái việc mà tấm kính làm. Mình lấy một phần mười giây, rồi vẽ nó to bằng cả tờ giấy. Rồi đến một phần trăm. Anh Oliver có quy tắc, nên anh biết nước ở đâu."
+## Độ dốc không cần phép chia
 
-"Thế tiền kính ai trả?" ông Edmund hỏi.
+Chia cho $h$ thì phiền, vì $h$ không được bằng $0$. Có một cách tránh phép chia. Hãy ghim một cái đinh vào điểm $a$ của đường cong, buộc vào đinh một sợi chỉ, rồi kéo chỉ đến một điểm $x$ bất kỳ khác. Gọi độ dốc của sợi chỉ là $q(x)$. Khi đó
 
-"Chúng cháu trả ạ," Alice nói. "Ý này là của ông mà."
+$$f(x)-f(a)=q(x)\,(x-a),$$
 
-Thế là hai đứa vẽ. Với mỗi tờ, Oliver tính xem ở mép phải, nước cao hơn hai cái que bao nhiêu.
+và ở đây $x$ bằng $a$ cũng được, vì lúc ấy chỉ là $0=0$. Với nút bấc và $a=10$, độ dốc là $q(t)=1+\frac t{10}$, vì $\frac{t^2}{10}-10=\bigl(1+\frac t{10}\bigr)(t-10)$. Đúng tại $t=10$ thì không có sợi chỉ nào, nhưng công thức vẫn có giá trị ở đó, và giá trị ấy là $2$.
 
-| Sau mười | 1 s | 0,1 s | 0,01 s |
-|---|---|---|---|
-| Que của Oliver lệch | 10 cm | 1 mm | 0,01 mm |
-| Que của Alice lệch | 30 cm | 2,1 cm | 2 mm |
+![Hình 6. Bên trái: các sợi chỉ từ cái đinh ở 10. Bên phải: độ dốc của chúng. Chấm ở 10 lấp chỗ hở, và độ cao của chấm là đạo hàm.](figs/06-vi.svg)
 
-"Hai mi-li-mét," ông thợ nói. "Ông bào một cái là hết."
+Khi $x\ne a$, độ dốc của sợi chỉ lại là tỉ sai phân. Nếu độ dốc ấy tiến tới một giới hạn, ta đặt giới hạn này vào chỗ $a$, và thế là $q$ liên tục tại đó, tức là không nhảy. Đây là cách thứ ba để nói cùng một điều: $f$ khả vi tại $a$ khi và chỉ khi có thể gán cho $q$ một giá trị tại $a$ để $q$ liên tục ở đó. Giá trị ấy là $f'(a)$. Ở 7.4 và 7.5, cách nói này sẽ giúp ta tránh hai tai nạn.
 
-"Mà trong một phần nghìn giây thì em chỉ lệch một phần năm mi-li-mét," Alice nói. "Nó về không, anh Oliver ạ! Que của em cũng thế! Anh nói gần bao nhiêu, em nói ngắn bao nhiêu. *Cả hai* đều được!"
+## Con đường đã đi
 
-"Thế thì que ba cũng được," Oliver nói. "Que nằm ngang cũng được. Cái nào chẳng đi qua chiếc đinh, nên ở chiếc đinh thì cái nào cũng đúng."
+![Hình 7. Ba cách nói rằng một đường cong thẳng khi nhìn gần.](figs/07-vi.svg)
 
-"Ừ, đúng thế," Alice nói, và rồi chính cô cũng thấy không yên tâm lắm.
+::: {.verse}
+**Hai cây thước**
 
-Bạn có thể tự đặt hai tờ giấy cạnh nhau. Ở tờ thứ nhất, mép giấy cách chiếc đinh một phần mười giây, ở tờ thứ hai là một phần trăm. Trên cả hai tờ, nước, que của Oliver và que của Alice đều đi ra từ chiếc đinh. Tờ thứ hai trông khác tờ thứ nhất ở chỗ nào? Và que nào *vẫn* còn lệch khi ông Edmund đưa ra tấm kính mạnh nhất?
-
-## Khe hở không chịu nhỏ đi
-
-Oliver đã trải các tờ giấy ra sàn, tờ nọ cạnh tờ kia. Cậu đi đi lại lại trước chúng. Euclid ngồi trên tờ thứ ba nên phải nhấc nó ra.
-
-"Nước đang *thẳng* ra," cậu nói. "Em nhìn này. Ở đây nó còn cái bụng. Ở đây gần hết bụng. Còn ở đây anh không vẽ nổi nữa, vì nó nằm đè lên que của anh."
-
-"Còn que của em?" Alice hỏi.
-
-"Que của em đứng lệch ra. Chỗ này, chỗ này, chỗ này nữa. Lúc nào cũng y như thế! Cứ như tấm kính chẳng làm gì cả." Cậu quỳ xuống. "Đúng rồi! Khe hở nhỏ đi, nhưng *tờ giấy* cũng nhỏ đi. Khe của em nhỏ đi nhanh vừa bằng tờ giấy. Khe của anh nhỏ đi *nhanh hơn*. Không được hỏi khe hở rộng bao nhiêu. Phải hỏi nó rộng bao nhiêu so với quãng thời gian mình lấy!"
-
-Alice cầm phấn, đem mỗi khe hở chia cho quãng thời gian của nó. Cô tính bằng mét và giây, ngay trên cửa nhà kho, dưới mấy chiếc đinh.
-
-| Sau mười | 1 s | 0,1 s | 0,01 s |
-|---|---|---|---|
-| Khe của Oliver, tính cho mỗi giây | 0,1 | 0,01 | 0,001 |
-| Khe của Alice, tính cho mỗi giây | 0,3 | 0,21 | 0,201 |
-
-"Khe của em đi về không phẩy hai," cô nói, "rồi ở lại đó. Từ một phẩy tám đến hai còn thiếu đúng chừng ấy." Cô nhìn cái que của mình, lúc nãy nằm sát cái nẹp đẹp thế. "Vậy là có một khe hở mà kính mạnh nhất vẫn còn thấy."
-
-"Thế một phẩy chín chín thì sao?"
-
-"Thì còn lại một phần trăm. Anh cần kính mạnh hơn mới thấy. Nhưng nó vẫn còn."
-
-"Vậy chỉ có đúng một que thôi," Oliver nói.
-
-![Hình 2. Cùng một chiếc đinh qua ba tấm kính, tấm sau mạnh gấp mười tấm trước. Nước, nét màu xanh, thẳng dần ra và nằm xuống que của Oliver. Que nét đứt của Alice lần nào cũng lệch ra chừng ấy.](figs/2-glasses.svg)
-
-"Cái que ấy có tên," giáo sư nói. "Nó là tiếp tuyến. Không đường thẳng nào ở quanh chiếc đinh này theo sát nước hơn được. Còn điều cháu thấy trong tấm kính là toàn bộ bí mật của nghề này. Cứ nhìn đủ gần vào một thứ có tốc độ, thì nó thẳng."
-
-"Tôi vẫn đang đợi một phần ba giây của tôi," ông thợ nói.
-
-Hai đứa tính cho ông. Trong một phần ba giây, vành bánh đóng cho hai đi được 66,7 xăng-ti-mét, còn nước đi được 67,8. Tức là hơn một xăng-ti-mét một chút. Với cái bánh trong nhà kho thì lệch gần tám xăng-ti-mét, và nước cứ thế mà đập vào lưng cánh gỗ.
-
-"Được phép lệch bao nhiêu ạ?" Alice hỏi.
-
-Ông thợ giơ một ngón tay. "Chừng này," ông nói. Một ngón tay là hai xăng-ti-mét.
-
-"Thế thì hai là được. Không phải được mãi đâu ạ. Sau cả một giây thì nước đã đi trước ông một tấc."
-
-"Lúc ấy cánh của ông đã ra khỏi nước, đang nhỏ giọt rồi," ông thợ nói. "Ông không đóng bánh xe cho *mãi mãi*." Ông nhìn số *2* khoanh tròn trên chiếc cánh gãy, và lần này ông nhìn nó như người ta nhìn một con ngựa đã bắt đầu chịu kéo. "Nó chẳng *đúng* trong chút thời gian nào," ông nói chậm rãi, "mà nó *dùng được* trong một phần ba giây."
-
-Rồi ông trùm một cái bao tải lên bánh xe trong kho, và đi tìm một khúc gỗ sồi.
-
-![Hình 3. Nước và vành bánh sau một phần ba giây và sau cả một giây. Bánh đóng cho 2 lúc đầu chỉ tụt lại một chút, còn bánh đóng cho 1,8 thì đã tụt lại xa.](figs/3-paddle.svg)
-
-::: {.play #stick-and-glass}
-![](figs/play-still.svg)
-
-**Cái que còn nằm sát không?** Bạn xoay que cho đến khi nó nằm trên đường cong. Rồi bạn lấy kính mạnh hơn và nhìn lại. Khi bạn bảo là đúng, ông Edmund sẽ đưa ra tấm kính mạnh nhất. Ở lượt cuối, cái que làm một việc mà nhiều người tin rằng tiếp tuyến không bao giờ làm. Chơi trên giấy thì bạn úp một cái đĩa, vẽ một đường cong lớn, chọn một điểm và áp thước vào theo mắt mình. Rồi bạn vẽ lại khúc quanh điểm ấy to gấp mười.
+| Hai cây thước nằm đó,
+| Cùng đi qua điểm này.
+| Tấm kính soi xuống hỏi:
+| Ai gần hơn, nói ngay?
+|
+| "Tôi," cây thứ nhất nói,
+| "Lệch gần phần mười thôi."
+| "Còn tôi," cây hai đáp,
+| "Lệch vơi gần hết rồi."
+|
+| Kính mạnh thêm, mạnh nữa,
+| Khe kia như lúc đầu.
+| Khe này thì khép lại,
+| Tìm mãi chẳng thấy đâu.
 :::
+
+Bác thợ hài lòng. Ba tuần sau, bác viết rằng bánh xe đã xong và đang trên xe bò chở tới. Bánh xe chạy được $2$ mét mỗi giây, bác đã quay thử bằng tay. Cuối trang có thêm một dòng: "Trước khi cho nước vào, xin bà cất hết đĩa trên kệ xuống." Bà thợ xay đọc hai lần rồi cứ để đĩa ở nguyên chỗ. Đĩa thì liên quan gì đến độ dốc?
 
 ## Bí mật toán học
 
-> **Đường thẳng tốt nhất.** $f$ khả vi tại $a$ với $f'(a)=L$ khi và chỉ khi $f(a+h)=f(a)+Lh+h\,\varepsilon(h)$, trong đó $\varepsilon(h)\to0$ khi $h\to0$.
+> **Xấp xỉ tuyến tính.** Cho $f$ xác định trên một khoảng chứa $a$. Khi đó $f$ khả vi tại $a$ với $f'(a)=L$ khi và chỉ khi
+> $$f(a+h)=f(a)+L\,h+r(h)\qquad\text{với}\qquad\lim_{h\to0}\frac{r(h)}h=0.$$
+> Với mỗi $f$ và mỗi $a$ có nhiều nhất một số $L$ như vậy.
+>
+> **Tính gần đúng.** Với $h$ nhỏ, ta có $f(a+h)\approx f(a)+f'(a)\,h$. Chính xác đến đâu là tùy $r(h)$.
+>
+> **Dạng tích.** $f$ khả vi tại $a$ khi và chỉ khi có một hàm số $q$ liên tục tại $a$ sao cho $f(x)=f(a)+q(x)\,(x-a)$ với mọi $x$ trong khoảng. Khi đó $q(a)=f'(a)$.
 
-Phần đầu, $f(a)+Lh$, là cái que. Phần còn lại, $h\,\varepsilon(h)$, là khe hở, còn $\varepsilon(h)$ là khe hở tính cho mỗi giây, tức là cái bảng thứ hai của Alice. Với nút bấc thì nó bằng $h/10$, và nó về 0. Nếu lấy một độ dốc $M$ khác thay cho $L$, thì khe hở tính cho mỗi giây đi về $L-M$. Số này khác 0. Còn chính khe hở thì về 0 với *mọi* đường thẳng qua điểm ấy. Vậy câu "khe hở nhỏ dần" chẳng nói lên gì. Câu "khe hở nhỏ dần so với $h$" thì nói lên tất cả.
+Chữ $r$ là phần dư. Phần dư phải về $0$ nhanh hơn chính $h$. Vậy $r(h)=h^2$ thì được, còn $r(h)=\frac h{10}$ thì không. Trong dạng thứ nhất, $L\,h$ là một quy tắc biến bước đi nhỏ thành độ thay đổi nhỏ. Sau này, khi hàm số phụ thuộc vào nhiều số cùng lúc, ta không chia cho bước đi được nữa, nhưng một quy tắc như thế vẫn có.
 
-Nhờ thế ta tính nhẩm được. Ở gần $a$, ta lấy đường thẳng thay cho đường cong.
+## Sổ tay của Alice
 
-- Nút bấc sau 10,1 giây: $10+2\cdot0{,}1=10{,}2$. Quãng đường thật là $10{,}201$ mét.
-- Căn có độ dốc $\frac14$ ở 4 (vì sao thì xem truyện 7.5). Vậy $\sqrt{4{,}1}\approx2+\frac{0{,}1}4=2{,}025$, còn máy tính cho $2{,}02485$.
-- Với $h$ nhỏ thì $(1+h)^n\approx1+nh$. Vậy $1{,}01^5\approx1{,}05$, còn giá trị thật là $1{,}05101$.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Thẳng khi nhìn gần | Con mọt dưới tấm kính mạnh nhất | Tính với đường thẳng thay cho đường cong |
+| Sai số chia cho $h$ | Phần sai số nhìn thấy trong kính | Phân biệt tiếp tuyến với các đường khác |
+| Chỉ có một đường | Cây thước đúng hai lần của Oliver | Mỗi chỗ có nhiều nhất một đạo hàm |
+| Tính gần đúng | Cái rây $4{,}1$ | Tính nhanh ở gần một số đã biết |
+| Chỗ gãy | Tờ giấy gập dưới mọi tấm kính | Một chỗ không có đạo hàm |
+| $q(x)$ | Sợi chỉ buộc vào cái đinh | Tính độ dốc mà không chia cho số không |
 
-Một thay đổi nhỏ của $t$ thường được gọi là $dt$, còn thay đổi dọc theo đường thẳng thì gọi là $ds$. Khi ấy $ds=f'(t)\,dt$, và người ta viết đạo hàm là $\frac{ds}{dt}$. Nó trông như một phân số. Trên tiếp tuyến thì nó đúng là phân số.
+## Thử nghĩ xem
 
-## Câu đố
+1. Hãy nhẩm gần đúng $1{,}001^{10}$ và $\frac1{1{,}02}$. Mỗi trường hợp bạn dùng tiếp tuyến nào?
+2. Hãy khai triển $(2+h)^3$. Phần nào là đường thẳng, phần nào là phần dư, và đạo hàm của $x^3$ tại $2$ là bao nhiêu?
+3. Oliver tìm được một đường thẳng có sai số $r(h)=\sqrt{|h|}$. Cậu nói: "Sai số về $0$, vậy là có đạo hàm rồi." Tấm kính cho thấy điều gì?
 
-1. Theo cái que 2 thì sau 9,9 giây nút bấc ở đâu? Thật ra nó xa hơn một chút hay gần hơn một chút?
-2. Với $h$ nhỏ thì $\frac1{1+h}\approx1-h$. Hãy tính nhẩm $\frac1{0{,}98}$.
-3. Có người đặt ở số mười cái que 1,99. Tấm kính nào cho thấy rõ là nó sai? Hãy so khe hở tính cho mỗi giây trong tấm kính 0,1 giây và tấm kính 0,001 giây.
-
-::: answers
-**1.** $10-0{,}2=9{,}8$ mét. Thật ra là $9{,}801$, tức là xa hơn một chút. Ở cả hai bên, nước đều nằm trên cái que. **2.** $h=-0{,}02$, nên được khoảng $1{,}02$. Giá trị thật là $1{,}0204$. **3.** Ở 0,1 giây, que đúng lệch $0{,}01$ cho mỗi giây, còn que sai lệch $0{,}02$. Khó mà phân biệt. Ở 0,001 giây thì là $0{,}0001$ và $0{,}0101$, gấp hơn một trăm lần.
+::: {.answers}
+**Lời giải.** 1. Tiếp tuyến của $x^{10}$ tại $1$ có độ dốc $10$ (điều này sẽ chứng minh ở 7.4), nên $1{,}001^{10}\approx1{,}01$. Giá trị thật là $1{,}0100451$. Tiếp tuyến của $\frac1x$ tại $1$ có độ dốc $-1$, nên $\frac1{1{,}02}\approx0{,}98$. Giá trị thật là $0{,}98039$. 2. $(2+h)^3=8+12h+6h^2+h^3$. Đường thẳng là $8+12h$, phần dư là $6h^2+h^3$. Phần dư chia cho $h$ là $6h+h^2$, tiến về $0$. Vậy đạo hàm là $12$. 3. $\frac{\sqrt{|h|}}{|h|}=\frac1{\sqrt{|h|}}$ lớn lên vô hạn khi $h$ nhỏ dần. Kính càng mạnh thì khe hở càng rộng chứ không hẹp lại. Đường thẳng ấy không phải tiếp tuyến.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Một nét vẽ thật thì có bề dày, và nhìn qua kính nó như một con đường. Nhìn gần hơn nữa thì chẳng còn nét nào, chỉ còn những vụn than chì trong giấy. "Nó thẳng ra" là đúng với hàm số, không đúng với cây bút chì.
+**Cuộc cãi vã về tiếp tuyến.** Pierre de Fermat có một cách tìm tiếp tuyến, René Descartes cũng có một cách. Descartes cho rằng công trình của Fermat làm công trình của mình kém quan trọng đi, nên ông công kích. Nhiều nhà toán học khác bị lôi vào cuộc tranh cãi, và Desargues phải đứng ra làm trọng tài. Fermat được chứng tỏ là đúng. Khi ấy Descartes viết rằng cách làm sau cùng của Fermat rất tốt, và nếu ngay từ đầu được giải thích như thế thì ông đã chẳng phản đối chút nào. Dù vậy, ông vẫn bảo Mersenne rằng một tiếp tuyến của Fermat là sai, tuy tiếp tuyến ấy đúng. Đường cong trong câu chuyện, đường cycloid, tại điểm ấy chỉ có một tiếp tuyến, bất kể ai là người vẽ.
 
-Nhiều thứ trên đời không thẳng ra khi ta lại gần. Bản đồ càng tốt thì bờ biển càng hiện ra thêm vịnh. Cũng có những hàm số như thế, và một hàm đang đợi ở Chương 14.
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Pierre de Fermat", MacTutor.*
 
-Và một bánh xe đâu chỉ hỏi nước nhanh bao nhiêu. Nó còn hỏi có bao nhiêu nước.
+**Tam giác của Barrow.** Isaac Barrow dạy ở Cambridge khi Newton còn trẻ. Trong các bài giảng hình học, ông muốn tìm tiếp tuyến "mà không phải tính toán phiền phức hay mệt mỏi". Tiếp tuyến của ông là giới hạn của một dây cung có hai đầu tiến lại gần nhau, và tam giác nhỏ nằm dưới dây cung ấy ngày nay gọi là tam giác vi phân. Theo MacTutor, công trình này là điểm xuất phát cho phép tính vi tích phân của Newton. Tam giác nhỏ có một cạnh là bước đi, một cạnh là độ thay đổi, và độ dốc là thương của hai cạnh ấy.
 
-## Trên bến tàu
-
-Buổi tối, họ được giữ mấy tấm kính cho đến hết nửa giờ. Oliver đi khắp bếp và soi mọi thứ: ổ bánh mì, bậc cầu thang, chiếc tất của chính mình. Alice cầm đèn đi theo, và cuối cùng có mấy câu vừa khớp.
-
-::: verse
-| Trên đồi ngó xuống, đường cong
-| như con mèo ngủ nằm vòng quanh sân.
-| Cúi nhìn một bước dưới chân,
-| gót sang đến mũi thẳng băng, lạ thay.
-| Thước nào lệch một sợi mây,
-| đứng xa thì vẫn trông ngay, hệt nhau.
-| Kính to soi kỹ hồi lâu,
-| một thanh sát mãi, thanh sau rẽ rồi.
-:::
-
-Ông thợ bánh xe không hát. Ông bào, và vỏ bào phủ đến mắt cá chân ông. Xong việc, ông đặt một chiếc cánh bằng gỗ sồi mới lên hai cái ghế, vào chỗ của chiếc cánh gãy, rồi viết lên đó số *2*.
-
-Rồi ông ra chỗ cánh cửa và nhổ chiếc đinh số mười. Cái nẹp bật ngay khỏi tất cả những chiếc đinh khác, nhảy qua nhà kho rồi nằm đó. Nó thẳng tắp.
-
-"Tôi không tin nó," ông thợ nói.
-
-"Con số đúng mà ông," Alice nói.
-
-"Số thì đúng," ông nói. "Ngày mai ông treo mỗi chiếc cánh này lên cái trục cũ. Rồi *sau đó* ông mới làm mười một chiếc kia."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Có người đã nhầm · Mười ki-lô-mét kênh đào**
-
-Năm 1870, John Hampden cá 500 bảng rằng không ai chỉ cho ông thấy được chỗ cong của mặt nước một con kênh. Alfred Russel Wallace nhận cá. Ông dùng một đoạn thẳng dài sáu dặm, gần mười ki-lô-mét, của con kênh Old Bedford ở nước Anh. Ở một đầu ông đặt ống nhòm, ở đầu kia ông làm một dấu cao đúng bằng thế so với mặt nước, còn ở giữa ông dựng một cái cọc có gắn chiếc đĩa. Nhìn qua ống nhòm, chiếc đĩa ở giữa cao hơn hẳn một mét. Mặt nước cong, và trọng tài trao tiền cho Wallace. Hampden chửi ông hơn mười lăm năm. Nhìn gần thì cái gì cũng phẳng.
-
-*Nguồn: Alfred Russel Wallace, "My Life", tập II, chương 39, 1905.*
-:::
-
-::: card
-**Chuyện xảy ra thế nào? · Dấu chấm và chữ d**
-
-Newton viết tốc độ bằng một dấu chấm trên đầu chữ cái. Leibniz viết $\frac{dx}{dt}$. Ở Cambridge người ta trung thành với dấu chấm của Newton. Cậu sinh viên Charles Babbage bèn viết đùa về một hội đi truyền bá chữ d như người khác truyền bá Kinh Thánh, và nguyền rủa các dấu chấm. Bạn bè thấy câu đùa hay quá, bỏ đi thì phí, nên lập hội thật, trong đó có John Herschel. Cho cuốn sách đầu tiên, Babbage đề nghị một nhan đề chơi chữ: "D-ism", nghe như một tín ngưỡng, chống lại "Dot-age", nghe như tuổi già lẩm cẩm. Ngày nay ta gặp cả hai cách viết, có khi trên cùng một trang.
-
-*Nguồn: Charles Babbage, "Passages from the Life of a Philosopher", chương 4, 1864.*
-:::
-
-::: links
-**Truyện sau:** 7.3, *Chỗ gãy trên bánh xe*. Con số đã đúng. Thế vẫn chưa đủ.
-
-**Quay lại:** 7.1, *Nút bấc và chiếc đồng hồ bấm giờ*. Ở đó con số đến từ các tốc độ trung bình. Ở đây nó đến từ một cái que.
-
-**Bưu thiếp từ ga A1** (Đại số tuyến tính): *"Oliver thân mến, ở đây chúng tôi chỉ bán những thứ đã thẳng sẵn. Chẳng ai cần kính, đo một lần là dùng mãi. Nghe nói các cậu làm ra những thứ ấy từ đồ cong. Xin gửi bảng giá. Edmund & Sons, chi nhánh Hàng Thẳng."*
-
-**Trong Math3 Handbook:** N1, mục 7.2, mệnh đề `prop:linear-approximation`, ví dụ `ex:der-estimates`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Isaac Barrow" và "The rise of calculus", MacTutor.*
