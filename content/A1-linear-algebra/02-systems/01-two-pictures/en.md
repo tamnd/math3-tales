@@ -36,7 +36,7 @@ Several equations that must hold at the same time are called a **system**. A **s
 | 8 | 0 | 8 | 16 | no |
 | 6 | 4 | 10 | 16 | yes |
 
-Look at the column of the first weighing. Three different pairs fit it, and there are many more. One equation alone lets in a whole crowd of guesses. The second equation sends most of them home.
+Look at the column of the first weighing. Three different pairs fit it, and there are many more. One equation alone cannot choose between them.
 
 Perhaps you have seen the answer already: the second weighing has one sack of tea more than the first, and it is $6$ kilograms heavier. That is a good trick, and the next tale makes a method out of it. But is $(6,4)$ the only solution, or only the first one that we met? A list of guesses cannot say. The professor took a piece of chalk and led everybody out into the yard.
 
@@ -66,8 +66,8 @@ They walked towards each other, and both looked only at the chalk, as careful pe
 |
 | One step across, one step straight down,
 |     Went Oliver with care.
-| One step across and two steps down,
-|     Came Alice. Who was there?
+| One step across and two steps down
+|     Brought Alice, unaware.
 |
 | "Excuse me, this is mine!" said he.
 |     "It's also mine," said she.
@@ -79,17 +79,17 @@ This is the **row picture**. Each equation is one row of the system, and it draw
 
 ## The picture of the columns
 
-The professor wiped the yard clean and asked another question. It was no longer "Which guesses does this weighing allow?" It was "What does one kilogram of tea do?"
+The professor wiped the yard clean and asked another question: what does one kilogram of tea do?
 
-Suppose that every sack of tea becomes $1$ kilogram heavier. The first weighing has one sack of tea, so it goes up by $1$. The second weighing has two sacks of tea, so it goes up by $2$. We can write this as an arrow, $1$ to the right and $2$ up. In the same way, one kilogram more in every sack of cinnamon adds $1$ to both weighings, and this is the arrow $1$ to the right and $1$ up.
+Suppose that every sack of tea becomes $1$ kilogram heavier. The first weighing has one sack of tea, so it goes up by $1$. The second weighing has two sacks of tea, so it goes up by $2$. We can write this as an arrow, one of the vectors of chapter 1: $1$ to the right and $2$ up. In the same way, one kilogram more in every sack of cinnamon adds $1$ to both weighings, and this is the arrow $1$ to the right and $1$ up.
 
-The yard has a new meaning now, and we must not mix it up with the old one. A step to the right is a kilogram on the scales in the first weighing. A step up is a kilogram in the second weighing. The place that we want to reach is $10$ to the right and $16$ up. How many tea arrows and how many cinnamon arrows take us there?
+The yard has a new meaning now, and we must not mix it up with the old one. A step to the right is a kilogram on the scales in the first weighing. A step up is a kilogram in the second weighing. The place that we want to reach is $10$ to the right and $16$ up. How many tea arrows and how many cinnamon arrows take us there? In the brackets below, the upper number says how far to the right an arrow goes, and the lower number says how far up.
 
 $$x\begin{pmatrix}1\\2\end{pmatrix}+y\begin{pmatrix}1\\1\end{pmatrix}=\begin{pmatrix}10\\16\end{pmatrix}$$
 
 ![Figure 4. One kilogram of tea, one kilogram of cinnamon, and the target.](figs/04-en.svg)
 
-Alice walked it. Six tea arrows took her to $(6,12)$, and four cinnamon arrows took her from there to $(10,16)$. With another number of arrows she would have ended somewhere else.
+Alice walked it. Six tea arrows took her to $(6,12)$, and four cinnamon arrows took her from there to $(10,16)$. With another number of arrows she would have ended somewhere else. A part of an arrow is allowed too: tea of $6.5$ kilograms would be six arrows and a half.
 
 ![Figure 5. The column picture. Six arrows of tea and four arrows of cinnamon end exactly at the target.](figs/05-en.svg)
 
@@ -106,15 +106,17 @@ This is the **column picture**. It works because every kilogram does the same as
 
 Take the words away from the slip, and keep only the numbers of the sacks. What remains is a small table, a **matrix**. Each row is a weighing, and each column is a kind of sack.
 
-![Figure 6. The matrix A, read in two ways. Along a row we get an equation. Down a column we get an arrow.](figs/06-en.svg)
+We write the whole system as $A\mathbf x=\mathbf b$. Here $A$ is the table of the numbers of sacks, $\mathbf x$ is the pair of unknowns, and $\mathbf b$ is the pair of results from the scales. To multiply $A$ by $\mathbf x$, go along a row, multiply each number of sacks by the weight of its kind, and add. With $6$ and $4$, the first row gives $1\cdot6+1\cdot4=10$, and the second gives $2\cdot6+1\cdot4=16$.
 
-We write the whole system as $A\mathbf x=\mathbf b$. Here $A$ is the table of the numbers of sacks, $\mathbf x$ is the pair of unknowns, and $\mathbf b$ is the pair of results from the scales. The short line means both pictures at the same time. If you read $A$ by rows, you get the two equations. If you read it by columns, you get the walk with the arrows.
+![Figure 6. The line Ax = b, written out. Along a row of A we get an equation. Down a column we get an arrow.](figs/06-en.svg)
+
+Read by rows, $A$ gives the two equations. Read by columns, it gives the walk with the arrows, since $6$ times the first column and $4$ times the second column add up to the same two results.
 
 ## When the lines do not cross
 
 Mr Edmund was so pleased that he made a rule on the spot: two kinds of sacks, two weighings, one answer. The professor shook his head and changed the second weighing. This time there were $2$ sacks of tea and $2$ sacks of cinnamon.
 
-Now the line of Alice goes down one step for each step to the right, just as the line of Oliver does. If the scales show $20$ kilograms, the two lines are the same line, and every place on it is a solution. If the scales show $21$ kilograms, the lines run side by side and never meet, and there is no solution. One of the weighings must be wrong.
+Now the line of Alice goes down one step for each step to the right, just as the line of Oliver does. If the scales show $20$ kilograms, the two lines are the same line, and every place on it is a solution. If the scales show $21$ kilograms, the lines run side by side and never meet, and there is no solution. At least one of the weighings must be wrong.
 
 The column picture shows the same trouble in its own way. The arrow of the tea is $(1,2)$, and the arrow of the cinnamon is $(1,2)$ too. Whoever has only these two arrows can never leave one straight street. The target $(10,20)$ lies on that street, and many walks go there. The target $(10,21)$ lies beside it, and no walk ever reaches it.
 
@@ -128,9 +130,9 @@ With three kinds of sacks there are three unknowns, and a guess is a point in sp
 
 ![Figure 8. Three planes and their common point, as in the corner of a room.](figs/08-en.svg)
 
-With a hundred unknowns nobody can draw a picture, but the words stay the same: a solution fits all the rows, and it says how much of each column to take. A scanner in a hospital uses thousands of unknowns. It sends thin rays through the body, and after a calculation each ray gives one total for all the small cubes on its way. Each ray is a weighing, and each small cube is a sack.
+With a hundred unknowns nobody can draw a picture, but the words stay the same: a solution fits all the rows, and it says how much of each column to take. A scanner in a hospital has far more than a hundred. It sends thin rays through the body, and after a calculation each ray gives one total for all the small cubes on its way. Each ray is a weighing, and each small cube is a sack.
 
-All this needs equations of one kind. In a **linear** equation, each unknown is only multiplied by a fixed number, and the results are added. So $3x-2y=5$ is linear. The equations $xy=24$ and $x^2+y=10$ and $\sin x+y=1$ are not. Their pictures are curves, and a curve can meet a line in two points and not in one: $xy=24$ meets the line of Oliver at $(4,6)$ and again at $(6,4)$.
+All this needs equations of one kind. In a **linear** equation, each unknown is only multiplied by a fixed number, and the results are added. So $3x-2y=5$ is linear. The equations $xy=24$ and $x^2+y=10$ are not. Their pictures are curves, and a curve can meet a line in two points and not in one: $xy=24$ meets the line of Oliver at $(4,6)$ and again at $(6,4)$.
 
 ## The road so far
 
@@ -145,12 +147,12 @@ The ship left at noon with the right weights in its papers. Mr Edmund began a ne
 | Where every guess that fits may walk.
 | And where the lines cross, there you'll find
 | The guess that fits both rows combined.
-| Each column is a step to take:
-| How many of each kind will make
-| The walk that ends, no less, no more,
-| Exactly at the target's door?
-| One table holds them both, you see:
-| Read it across, or down. They agree.
+| Each column is a step. So take
+| Six steps of tea, and after, make
+| Four more of cinnamon, and then
+| You're sixteen up, and right by ten.
+| One table holds both ways to go:
+| By columns, or along a row.
 :::
 
 Under the slip lay another one, and this one had three kinds of sacks on it. A drawing in space is a poor tool for reading off a number, and a drawing with four kinds of sacks does not exist. Is there a way to the answer that needs no picture at all?
@@ -163,7 +165,7 @@ Under the slip lay another one, and this one had three kinds of sacks on it. A d
 >
 > **Matrix form:** $A\mathbf x=\mathbf b$. The matrix $A$ has the number $a_{ij}$ in row $i$ and column $j$.
 >
-> **Row picture:** if $n=2$ and the coefficients of a row are not all $0$, the row is a line. If $n=3$, it is a plane. A solution is a point that lies on all of them.
+> **Row picture:** if $n=2$ and the coefficients of a row (the numbers before the unknowns) are not all $0$, the row is a line. If $n=3$, it is a plane. A solution is a point that lies on all of them.
 >
 > **Column picture:** $x_1\mathbf a_1+x_2\mathbf a_2+\cdots+x_n\mathbf a_n=\mathbf b$, where $\mathbf a_j$ is column $j$ of $A$. The system has a solution exactly when $\mathbf b$ is a linear combination of the columns.
 
@@ -191,10 +193,10 @@ The number $a_{ij}$ has two small numbers at its foot. The first one says which 
 
 ## History notes
 
-**The weight in the vault.** For more than a hundred years, there was one thing in the world that weighed exactly one kilogram, because the kilogram was defined as the mass of this thing. It was a small polished cylinder of platinum and iridium, cast in 1879, and it was kept in a vault with three locks on the outskirts of Paris. Its nickname was *Le Grand K*, the Big K. All other weights depended on a comparison with it. In November 2018, the international scientific community voted to define the kilogram without it. Until then, every pair of scales gave an answer in the same unknown: how many times as heavy as the Big K?
+**The weight in the vault.** For more than a hundred years, there was one thing in the world that weighed exactly one kilogram, because the kilogram was defined as the mass of this thing. It was a small polished cylinder of platinum and iridium, cast in 1879, and it was kept in a vault with three locks on the outskirts of Paris. Its nickname was *Le Grand K*, the Big K. All other weights depended on a comparison with it. In November 2018, the international scientific community voted to define the kilogram without it. As long as the old definition held, every pair of scales gave an answer in the same unknown: how many times as heavy as the Big K?
 
 *Source: "Kilogram: Introduction", National Institute of Standards and Technology.*
 
-**Two lines for "equal".** The sign $=$ appeared in print for the first time in 1557, in *The Whetstone of Witte* by Robert Recorde. He chose two parallel lines of the same length, he wrote, "bicause noe 2, thynges, can be moare equalle". His lines were longer than ours. The sign did not appear in print again until 1618. In Figure 7, two parallel lines mean that a system has no solution. In every equation of this tale, they mean that the two sides weigh the same.
+**Two lines for "equal".** The sign $=$ appeared in print for the first time in 1557, in *The Whetstone of Witte* by Robert Recorde. He chose two parallel lines of the same length, he wrote, "bicause noe 2, thynges, can be moare equalle". His lines were longer than ours. The sign did not appear in print again until 1618.
 
 *Source: J. Miller, "Earliest Uses of Symbols of Relation", MacTutor.*

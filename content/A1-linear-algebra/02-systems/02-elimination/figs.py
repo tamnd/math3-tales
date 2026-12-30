@@ -17,24 +17,24 @@ TEXT = {
         titles=['Three notes with sacks: 1 ginger, 1 pepper, 1 coffee is 12; 2, 1, 1 is 17; 1, 2, 3 is 23',
                 'Note 2 above note 1. The pepper and the coffee are crossed out on both, and one ginger of 5 kilograms is left',
                 'The augmented matrix with the rows 1 1 1 12, 2 1 1 17 and 1 2 3 23', 'Four tables, from the three notes to the triangle',
-                'Three steps of a staircase, from z = 4 at the bottom to x = 5 at the top',
+                'Three steps of a staircase, from z = 4 at the bottom right to x = 5 at the top left',
                 'From two old rows come two new rows, 1 0 0 5 and −1 0 0 −5, which say the same thing',
                 'A table with a zero in the place of the second pivot, and the same table after the swap of rows 2 and 3',
                 'A table with five steps: pivots on the diagonal, any numbers above and zeros below',
                 'Five steps: notes, augmented matrix, down the stairs, up the stairs, check']),
     'vi': dict(
-        s=['G', 'T', 'C'], note='Phiếu', names=['gừng', 'tiêu', 'cà phê', 'cân nặng'], left='còn lại',
+        s=['G', 'T', 'C'], note='Phiếu', names=['gừng', 'tiêu', 'cà phê', 'khối lượng'], left='còn lại',
         ops=['ba tờ phiếu', 'hàng 2 − 2 × hàng 1', 'hàng 3 − hàng 1', 'hàng 3 + hàng 2'], pivot='phần tử trụ (khác 0)', zero='đã thành số 0',
         put='thay vào',
         rows=['x + y + z = 12', '−y − z = −7', 'z = 4'], got=['x = 12 − 3 − 4 = 5', '−y = −7 + 4, nên y = 3', 'z = 4'],
-        old='hai phiếu cũ', alice='Alice: hàng 2 − hàng 1', oliver='Oliver: hàng 1 − hàng 2', same='một điều nói hai lần', lost='mất tiêu và cà phê',
+        old='hai phiếu cũ', alice='Alice: hàng 2 − hàng 1', oliver='Oliver: hàng 1 − hàng 2', same='hai phiếu nói cùng một điều', lost='mất tiêu và cà phê',
         before='hàng 2 không có tiêu', after='sau khi đổi hàng', swap='đổi', any='số bất kỳ', below='số 0',
         road=[('Các tờ phiếu', 'ba lần cân'), ('Ma trận mở rộng', 'hàng và vạch ngăn'), ('Xuống cầu thang', 'số 0 dưới các trụ'),
               ('Lên cầu thang', 'thế ngược'), ('Thử lại', 'hỏi phiếu ban đầu')],
         titles=['Ba tờ phiếu vẽ các bao: 1 gừng, 1 tiêu, 1 cà phê là 12; 2, 1, 1 là 17; 1, 2, 3 là 23',
                 'Phiếu 2 ở trên, phiếu 1 ở dưới. Tiêu và cà phê bị gạch trên cả hai phiếu, còn lại một bao gừng 5 ki-lô-gam',
                 'Ma trận mở rộng có ba hàng 1 1 1 12, 2 1 1 17 và 1 2 3 23', 'Bốn bảng số, từ ba tờ phiếu đến dạng tam giác',
-                'Ba bậc thang, từ z = 4 ở dưới cùng đến x = 5 ở trên cùng',
+                'Ba bậc thang, từ z = 4 ở dưới cùng bên phải đến x = 5 ở trên cùng bên trái',
                 'Từ hai hàng cũ có hai hàng mới, 1 0 0 5 và −1 0 0 −5, nói cùng một điều',
                 'Bảng có số 0 ở chỗ phần tử trụ thứ hai, và bảng ấy sau khi đổi hàng 2 với hàng 3',
                 'Bảng có năm bậc: phần tử trụ trên đường chéo, số bất kỳ ở trên, số 0 ở dưới',
@@ -139,15 +139,15 @@ def four_tables(t, num):
 def ladder(t, num):
     s = Sheet(700, 300)
     for k in range(3):
-        x, y = 40 + 210 * k, 216 - 84 * k
+        x, y = 460 - 210 * k, 216 - 84 * k
         s.rect(x, y, 200, 62, SAND, INK, r=6)
         s.text(x + 100, y + 27, t['rows'][2 - k], bold=True)
         s.text(x + 100, y + 49, t['got'][2 - k] if k else t['names'][2], size=14)
         if k < 2:
-            s.path(f'M{x + 100} {y - 4}V{y - 50}H{x + 196}', stroke=BLUE, width=2.5)
-            s.arrow(x + 190, y - 50, x + 206, y - 50, BLUE, 2.5)
-            s.text(x + 96, y - 60, ('z = 4', 'y = 3')[k], at='middle', bold=True)
-            s.text(x + 92, y - 26, t['put'], at='end', size=14)
+            s.path(f'M{x + 100} {y - 4}V{y - 50}H{x + 4}', stroke=BLUE, width=2.5)
+            s.arrow(x + 10, y - 50, x - 6, y - 50, BLUE, 2.5)
+            s.text(x + 104, y - 60, ('z = 4', 'y = 3')[k], at='middle', bold=True)
+            s.text(x + 108, y - 26, t['put'], at='start', size=14)
     return s
 
 

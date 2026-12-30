@@ -55,4 +55,8 @@ if __name__ == '__main__':
     assert add([[2, 4, 10], [3, 1, 9]], 1, -F(3, 2), 0)[1] == [0, -5, -6]
     # think about it: x + y = 7 and 3x + y = 15; and the notes 2x + y = 11, 4x + y = 17
     assert add([[1, 1, 7], [3, 1, 15]], 1, -3, 0)[1] == [0, -2, -6] and fits([[1, 1, 7], [3, 1, 15]], (4, 3))
+    # a fraction as the multiplier: 2x + 4y = 10 above 3x + 5y = 14
+    assert [low - 1.5 * up for low, up in zip((3, 5, 14), (2, 4, 10), strict=True)] == [0, -1, -1]
+    # after both subtractions at the same moment, pepper 9 and coffee 0 fit
+    assert 5 + 2 * 9 + 3 * 0 == 23 and 5 + 9 + 0 != 12
     print('ok')

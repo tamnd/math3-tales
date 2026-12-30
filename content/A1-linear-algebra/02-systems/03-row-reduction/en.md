@@ -23,9 +23,9 @@ Oliver proposed to make everything three times as much, on the left and on the r
 
 ![Figure 1. Three things that leave the beam level. The grey blocks are what was added.](figs/01-en.svg)
 
-These are the three **row operations**: multiply a row by a number, add a multiple of another row to a row, and swap two rows. To take away a row two times is the second operation with the multiple $-2$. All the steps of the detective were of these three kinds.
+These are the three **row operations**: multiply a row by a number, add a multiple of another row to a row, and swap two rows. To take away a row two times is the second operation with the multiple $-2$: a minus lifts equal loads off both pans. A row may also be multiplied by $-1$, because two equal numbers stay equal when both change their sign. All the steps of the detective were of these three kinds.
 
-So a true note stays true. Whatever fits all the old notes also fits all the new ones, and no answer was lost on the way. The first fear of Mr Edmund was gone, and he sat down. The second fear was still standing.
+So a true note stays true. Whatever fits all the old notes also fits all the new ones, and no answer was lost on the way. One of his two fears was gone, and Mr Edmund sat down on the edge of a chair.
 
 ## The way back
 
@@ -37,7 +37,7 @@ Could an answer have come in from outside? The professor took the changed notes 
 | Add $k$ times another row | row 2 minus $2$ times row 1 | row 2 plus $2$ times row 1 |
 | Swap two rows | row 2 and row 3 | the same swap again |
 
-Now the same argument runs in the other direction. The way back consists of the same three operations, and they too leave true notes true. So whatever fits the changed notes also fits the old ones. Both lists of answers contain each other, and therefore they are the same list. Two systems like these are called **equivalent**.
+Now the same argument runs in the other direction. The way back consists of the same three operations, and they too leave true notes true. So whatever fits the changed notes also fits the old ones. Every answer of one side is an answer of the other side too, so both sides have the same answers. Two systems like these are called **equivalent**.
 
 ![Figure 2. Each step has a way back. So the old and the new notes have the same solutions.](figs/02-en.svg)
 
@@ -59,9 +59,9 @@ For the same reason the second operation says *another* row. If a row is taken a
 **The Whale in the Sack**
 
 | Three notes lay on the counter,
-|     All difficult and new,
+|     Each with a sum to do,
 | So Oliver took nought times each,
-|     And each of them was true.
+|     And every one was true.
 |
 | "Now may I be a feather?"
 |     The ginger asked. "You may."
@@ -78,7 +78,7 @@ For the same reason the second operation says *another* row. If a row is taken a
 
 It helps to see the steps in a picture. With three unknowns this is difficult, so Alice took the slip with the tea and the cinnamon from the first morning: $x+y=10$ and $2x+y=16$. Its two lines cross at $(6,4)$.
 
-She took away row 1 two times from row 2 and got $-y=-4$, that is, $y=4$. This is a level line. Then she took away the new row 2 from row 1 and got $x=6$, an upright line.
+She took away row 1 two times from row 2 and got $-y=-4$. Multiplied by $-1$, this is $y=4$, a level line. Then she took away this new row 2 from row 1 and got $x=6$, an upright line.
 
 ![Figure 4. The lines change, but their crossing stays at tea 6, cinnamon 4.](figs/04-en.svg)
 
@@ -90,19 +90,19 @@ The last step was so pleasant that Alice wanted it for the three sacks too. Afte
 
 Now she went on, from the bottom to the top. First she made each pivot a $1$. Then she used the pivots to remove the numbers *above* them.
 
-![Figure 5. From the staircase to the reduced form. In the last step, row 3 and then row 2 are taken away from row 1.](figs/05-en.svg)
+![Figure 5. From the staircase to the reduced form. In the last step, row 3 and then row 2 are taken away from row 1, and its last number goes from 12 to 8 and then to 5.](figs/05-en.svg)
 
 The result is the **reduced echelon form**: every pivot is $1$, and it is alone in its column. This table needs no back substitution any more. It says $x=5$, $y=3$, $z=4$ and nothing else.
 
 ## Two routes and one table
 
-Oliver had to make up for the whale, so he solved the notes once more, but in his own order. He put note 3 at the top. His numbers were different from the beginning, and at the end there were even thirds in them. Alice was sure that he had made a mistake, and he was sure that she had. They compared their staircases, and not one row was the same, apart from the zeros.
+Oliver had to make up for the whale, so he solved the notes once more, but in his own order. He put note 3 at the top. His numbers were different from the beginning, and at the end there were even thirds in them. Alice was sure that he had made a mistake, and he was sure that she had. They compared their staircases, and not one row of hers was a row of his.
 
 ![Figure 6. Two staircases from the same notes. Below them, both routes end in the same reduced form.](figs/06-en.svg)
 
 Nobody had made a mistake. The staircase depends on the route, because we may choose which row goes to the top. But both children worked with allowed operations, so both tables still have the same solution as the first notes. And the last table does nothing but name this solution. That is why it had to be the same for both.
 
-This is true in general, also for systems that have many solutions: a matrix has many echelon forms, but only one reduced echelon form. It is useful for people who check each other. If two reduced forms are different, somebody has made a mistake.
+The same is true for systems that have many solutions, but our reason does not reach so far, and we take it on trust here: a matrix can have many echelon forms, but it has only one reduced echelon form. This is useful for people who check each other. If two reduced forms are different, somebody has made a mistake.
 
 ## The note that knew nothing new
 
@@ -112,15 +112,15 @@ The fourth row became $0=0$. This time no one had multiplied by zero. The note i
 
 ![Figure 7. Four notes, but only three pivots. The fourth note is the sum of the first two.](figs/07-en.svg)
 
-The number of pivots is called the **rank**. It says how many notes tell us something new. Because every route ends in the same reduced form, the rank does not depend on the route. Here it is $3$, and there are three unknowns, so nothing is left open. A fifth and a sixth note could only repeat what is known, or contradict it. If the fourth weighing had shown $30$, the last row would have been $0=1$, and one of the notes would have been wrong.
+The number of pivots is called the **rank**. It says how many facts are left when all repetitions are struck out. Because every route ends in the same reduced form, the rank does not depend on the route. Here it is $3$, and there are three unknowns, so nothing is left open. A fifth and a sixth note could only repeat what is known, or contradict it. If the fourth weighing had shown $30$, the last row would have been $0=1$, and at least one of the notes would have been wrong.
 
 | What we see in the staircase | What it tells us |
 |---|---|
-| A row with a pivot | This note says something new |
-| A row $0=0$ | This note follows from the others |
+| A row with a pivot | One more fact that the rows above do not contain |
+| A row $0=0$ | One of the notes follows from the others |
 | A row $0=1$ | The notes contradict each other |
 
-So the row operations do more than find answers. They test a pile of notes before anybody believes it. A land surveyor does this with his measurements, and a bank does it with its books.
+So the row operations do more than find answers. They test a pile of notes before anybody believes it.
 
 ## The road so far
 
@@ -129,14 +129,14 @@ So the row operations do more than find answers. They test a pile of notes befor
 ::: {.verse}
 **There and Back**
 
-| A row may grow to three times three,
+| A row may grow to twice its size,
 |     But never shrink to nought.
 | A row may lend to other rows
 |     Whatever it has brought.
 |
 | Two rows may trade their places, too.
-|     And if each step you take
-| Can be walked back, the answer stays,
+|     And since each step you take
+| Can be walked back, no answer goes,
 |     Whatever change you make.
 :::
 
@@ -178,7 +178,7 @@ The sign $\ne$ means "is not equal to". The arrow means "becomes, after some row
 
 ## History notes
 
-**Two men called Jordan.** The method that goes on to the reduced form is called Gauss-Jordan elimination. This Jordan is not the famous mathematician Camille Jordan. He is the surveyor Wilhelm Jordan, and the method stands in the third edition of his handbook, of 1888. In the same year a man named Clasen described it too. In 1964 A. S. Householder wrote that the name of Jordan was an error, because this edition had been prepared after his death. In 1987 two others looked again. Jordan had been very much alive in 1888, and the germ of the idea was already in his second edition of 1877. Like Mr Edmund, they had gone back to the old notes.
+**Two men called Jordan.** The method that goes on to the reduced form is called Gauss-Jordan elimination. This Jordan is not the famous mathematician Camille Jordan. He is the surveyor Wilhelm Jordan, and the method stands in the third edition of his handbook, of 1888. In the same year a man named Clasen described it too. In 1964 A. S. Householder wrote that the name of Jordan was an error, because this edition had been prepared after his death. In 1987 two others looked again. Jordan had been very much alive in 1888, and the germ of the idea was already in his second edition of 1877.
 
 *Source: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (G)", MacTutor, on Althoen and McLaughlin, 1987.*
 

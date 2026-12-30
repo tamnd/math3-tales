@@ -21,15 +21,11 @@ He was right about that. No note tells us the weight of one sack alone. How can 
 
 ## Round and round
 
-Let $x$, $y$ and $z$ be the kilograms of one sack of ginger, pepper and coffee. Oliver asked the ginger first. According to note 1, the ginger weighs what is left of $12$ when pepper and coffee have gone:
+Let $x$, $y$ and $z$ be the kilograms of one sack of ginger, pepper and coffee. Oliver asked the ginger first. Take pepper and coffee away from $12$, said note 1, and the ginger is left: $x=12-y-z$. So he had to know the pepper. He looked at note 1 again, and it told him $y=12-x-z$. He put this into his line for the ginger, and when all had been added and taken away, there stood
 
-$$x=12-y-z.$$
+$$x=x.$$
 
-So he had to know the pepper. He asked the pepper, and looked at note 1 again, and learned that the pepper weighs $12-x-z$. He put this into his line for the ginger:
-
-$$x=12-(12-x-z)-z=x.$$
-
-The ginger weighs as much as the ginger. Oliver underlined it twice before he noticed that he had known it at breakfast. He had put note 1 into note 1, and a witness who is asked the same thing twice only repeats himself. Something new can come only from comparing two *different* notes.
+The ginger weighs as much as the ginger. He had put note 1 into note 1, and that is only the same sentence turned round. Something new can come only from comparing two *different* notes.
 
 ::: {.verse}
 **The Ginger Under the Lamp**
@@ -82,13 +78,15 @@ A sack of minus one pepper cannot be bought in any shop, not even in this one. B
 
 Row 1 is finished, and nobody touches it again. Row 2 now does the same work for $y$. Below its $-1$ stands a $1$, so we add row 2 to row 3, and the $y$ disappears there too.
 
-![Figure 4. Three steps to the triangle. The dark number is the one that removes the numbers below it.](figs/04-en.svg)
+![Figure 4. Three steps to the triangle. The blue number is the one that removes the numbers below it.](figs/04-en.svg)
 
-The number that does the removing in its column is called the **pivot**, after the pin on which a pair of scales turns. The pivots here are $1$, $-1$ and $1$. The multiplier is always the number that we want to remove, divided by the pivot. With a pivot $2$ and a $3$ below it, we take away the row of the pivot $\tfrac32$ times.
+The number that does the removing in its column is called the **pivot**, after the pin on which a pair of scales turns. The pivots here are $1$, $-1$ and $1$. The multiplier is always the number that we want to remove, divided by the pivot. In the last step this was $1$ divided by $-1$, that is $-1$. To take a row away minus one times is to add it, and so we did.
+
+A fraction does no harm. If $2x+4y=10$ stands above $3x+5y=14$, the multiplier is $3$ divided by $2$. One and a half times the upper row is $3x+6y=15$. We take it away from the lower row, and $-y=-1$ is left.
 
 ## Down the stairs and up again
 
-What remains has the shape of a staircase, with only zeros below the steps. Read the last row: $0x+0y+1z=4$. The coffee stands alone at last. It weighs $4$ kilograms.
+What remains has the shape of a staircase, with only zeros below the steps. The other numbers fill a triangle, so it is called the triangular form, or the triangle for short. Read the last row: $0x+0y+1z=4$. The coffee stands alone at last. It weighs $4$ kilograms.
 
 Now we go up. The second row says $-y-z=-7$. We know $z$, so $-y=-3$, and the pepper weighs $3$ kilograms. The first row says $x+y+z=12$, so the ginger weighs $12-3-4=5$ kilograms. This way back is called **back substitution**. At each step only one unknown is still missing, because the rows below have already given us all the others.
 
@@ -108,7 +106,7 @@ Oliver untied the ginger, which was now cleared of all suspicion, and offered to
 
 Alice had: one ginger weighs $5$. Oliver had: minus one ginger weighs minus $5$. The pepper and the coffee had disappeared from both notes. The professor looked over their shoulders and asked them how heavy the pepper was.
 
-They searched for a long time. Two witnesses had copied from each other, and what the notes had said about the sum of pepper and coffee was gone for good. Now a pepper of $9$ kilograms and a coffee of $0$ would fit all three notes on the counter, although it does not fit the old note 1. So we do one step at a time, and each step uses the rows as they are *now*. The row that we subtract stays in the table unchanged. It keeps what it knew.
+They searched for a long time. Two witnesses had copied from each other, and what the notes had said about the sum of pepper and coffee was gone for good. Now a pepper of $9$ kilograms and a coffee of $0$ would fit the note of Alice, the note of Oliver and note 3, although it does not fit the old note 1. So we do one step at a time, and each step uses the rows as they are *now*. The row that we subtract stays in the table unchanged. It keeps what it knew.
 
 ## A zero in the wrong place
 
@@ -123,25 +121,25 @@ What if there is no row below with a number other than zero in this column? Then
 | Trouble | What to do | Why |
 |---|---|---|
 | The pivot is not $1$ | Divide by the pivot to get the multiplier | Then the two numbers cancel exactly |
-| The pivot is $0$ | Swap with a row below | A zero removes nothing |
+| A $0$ in the place of the pivot | Swap with a row below | A zero removes nothing |
 | Only zeros below, too | Stop, and read 2.4 | There is no single answer |
 | Two steps change each other's rows | Do them one after the other | Else one note is lost |
 
-This plan does not ask how many sacks there are. With five kinds of goods the staircase has five steps, and with a hundred kinds it has a hundred. That is why people gave it to machines. An engineer who wants to know the forces in the beams of a bridge writes one equation for each joint, and a computer builds the staircase.
+This plan does not ask how many sacks there are. With five kinds of goods the staircase has five steps, and with a hundred kinds it has a hundred. So it can be left to a machine. An engineer who wants to know the forces in the beams of a bridge writes equations for the joints, and a computer builds the staircase.
 
-![Figure 8. The staircase for five unknowns. The dots are any numbers, the dark cells are pivots, and below them are only zeros.](figs/08-en.svg)
+![Figure 8. The staircase for five unknowns. The dots are any numbers, the blue cells are pivots, and below them are only zeros.](figs/08-en.svg)
 
 ## The road so far
 
 ![Figure 9. The road from the notes to the checked answer.](figs/09-en.svg)
 
-The ginger went back to its shelf. It never spoke about the matter.
+The ginger went back to its shelf.
 
 ::: {.verse}
 **The Rule of the Stairs**
 
-| Take from each note, on left and right,
-| The same amount, and it stays right.
+| From both the pans take equal weight:
+| The note stays true, the beam stays straight.
 | The top note clears the first sack out,
 | The next one turns the next about,
 | And so you go from stair to stair
@@ -162,9 +160,9 @@ Mr Edmund had watched everything, and he had become pale. The notes on the count
 >
 > $$\text{row }i\;\longrightarrow\;\text{row }i-\frac qp\cdot\text{row }j.$$
 >
-> This makes a $0$ in the place of $q$. If $p=0$, first swap with a row below that has a number other than $0$ in this column.
+> This makes a $0$ in the place of $q$. If a $0$ stands in the place of the pivot, first swap with a row below that has a number other than $0$ in this column.
 >
-> **Triangle:** if all $n$ pivots of a system with $n$ equations and $n$ unknowns are different from $0$, back substitution from the last row to the first gives exactly one solution.
+> **Triangular form:** if a system with $n$ equations and $n$ unknowns gets $n$ pivots in this way, back substitution from the last row to the first gives exactly one solution.
 
 The arrow means "becomes". In our notes, the first step had $p=1$ and $q=2$ with $j=1$ and $i=2$: row 2 became row 2 minus two times row 1. The line in $[A\mid\mathbf b]$ is only a fence, so that we do not take the weights for sacks.
 
@@ -195,6 +193,6 @@ The arrow means "becomes". In our notes, the first step had $p=1$ and $q=2$ with
 
 *Source: J. F. Grcar, "How Ordinary Elimination Became Gaussian Elimination", Historia Mathematica 38, 2011.*
 
-**A bee and a wrong name.** Around 1670, Isaac Newton noted that the textbooks of algebra had left this rule out: "Though this bee omitted by all that have writ introductions to this Art, yet I judge it very propper & necessary to make an introduction compleate." The "bee" means "be", and it is no insect. Today the method is called Gaussian elimination. Gauss himself called it the common elimination, for it was old when he was young. His name came to it only after the Second World War, by a misunderstanding. The ginger is not the only one who was suspected of something that he did not do.
+**A bee and a wrong name.** Around 1670, Isaac Newton noted that the textbooks of algebra had left this rule out: "Though this bee omitted by all that have writ introductions to this Art, yet I judge it very propper & necessary to make an introduction compleate." (The "bee" is the word "be".) Today the method is called Gaussian elimination. Gauss himself called it the common elimination, for it was old when he was young. His name came to it only after the Second World War, by a misunderstanding.
 
 *Source: J. F. Grcar, "How Ordinary Elimination Became Gaussian Elimination", Historia Mathematica 38, 2011.*

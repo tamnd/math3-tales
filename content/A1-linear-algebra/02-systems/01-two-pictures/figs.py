@@ -10,7 +10,7 @@ TEXT = {
         oliver='x + y = 10', alice='2x + y = 16', x2='first weighing (kg)', y2='second weighing (kg)', target='target', onetea='1 kg of tea',
         onecin='1 kg of cinnamon', sixtea='6 × tea', fourcin='4 × cinnamon', row='along a row: 2x + 1y = 16', col='down a column: the arrow of the tea',
         rows='rows', cols='columns', heads=['2 T + 1 C = 16 kg', '2 T + 2 C = 21 kg', '2 T + 2 C = 20 kg'],
-        ends=['one solution', 'no solution', 'infinitely many'], both='both arrows', corner='common point', floor='third plane', wall1='first plane',
+        ends=['one solution', 'no solution', 'infinitely many'], corner='common point', floor='third plane', wall1='first plane',
         wall2='second plane', edge='common line of the first two planes', sep=',',
         road=[('The slip', 'two weighings'), ('Two equations', 'letters for unknowns'), ('Row picture', 'lines that cross'),
               ('Column picture', 'a walk with arrows'), ('Solution', 'tea 6, cinnamon 4')],
@@ -19,7 +19,7 @@ TEXT = {
                 'Two lines that cross at the point (6, 4)', 'The arrows (1, 2) and (1, 1) at the origin, and the target (10, 16)',
                 'Six arrows (1, 2) and then four arrows (1, 1) from the origin to (10, 16)',
                 'The matrix with the rows 1 1 and 2 1. One row and one column have a frame',
-                'Three pairs of small pictures: crossing lines, parallel lines, and one line, with their arrows below',
+                'Three pairs of small pictures: crossing lines, parallel lines, and one line, with the walk of the arrows below',
                 'Two walls and a floor that meet in one point',
                 'A map: the slip, two equations, then the row picture or the column picture, and the solution']),
     'vi': dict(
@@ -27,7 +27,7 @@ TEXT = {
         oliver='x + y = 10', alice='2x + y = 16', x2='lần cân thứ nhất (kg)', y2='lần cân thứ hai (kg)', target='đích', onetea='1 kg trà',
         onecin='1 kg quế', sixtea='6 × trà', fourcin='4 × quế', row='đọc ngang một hàng: 2x + 1y = 16', col='đọc dọc một cột: mũi tên của trà',
         rows='hàng', cols='cột', heads=['2 T + 1 Q = 16 kg', '2 T + 2 Q = 21 kg', '2 T + 2 Q = 20 kg'],
-        ends=['một nghiệm', 'vô nghiệm', 'vô số nghiệm'], both='cả hai mũi tên', corner='điểm chung', floor='mặt thứ ba', wall1='mặt thứ nhất',
+        ends=['một nghiệm', 'vô nghiệm', 'vô số nghiệm'], corner='điểm chung', floor='mặt thứ ba', wall1='mặt thứ nhất',
         wall2='mặt thứ hai', edge='đường chung của hai mặt đầu', sep=';',
         road=[('Mảnh giấy', 'hai lần cân'), ('Hai phương trình', 'chữ cái là ẩn'), ('Tranh theo hàng', 'hai đường cắt nhau'),
               ('Tranh theo cột', 'đi bằng mũi tên'), ('Nghiệm', 'trà 6, quế 4')],
@@ -109,7 +109,7 @@ def row_picture(t, num):
 
 
 def second_plane(s, t):
-    return s.plane(120, 400, 34, (0, 11), (0, 17), step=2, unit_y=20, names=(t['x2'], t['y2']))
+    return s.plane(210, 400, 21, (0, 12), (0, 17), step=2, names=(t['x2'], t['y2']))
 
 
 def two_arrows(t, num):
@@ -133,7 +133,7 @@ def walk(t, num):
     for i in range(4):
         s.arrow(*p(6 + i, 12 + i), *p(7 + i, 13 + i), CIN, 3.5)
     s.ring(*p(*B), 11, 11, INK, 2, '')
-    s.text(p(2.6, 0)[0] - 8, p(0, 7)[1], t['sixtea'], at='end', bold=True)
+    s.text(p(3.5, 0)[0] + 14, p(0, 6)[1], t['sixtea'], at='start', bold=True)
     s.text(p(8, 0)[0] + 6, p(0, 13)[1], t['fourcin'], at='start', bold=True)
     s.text(p(6, 0)[0] + 12, p(0, 12)[1] + 22, f"(6{t['sep']} 12)", at='start', size=15)
     s.text(p(10, 0)[0] + 18, p(0, 16)[1] + 5, f"({B[0]}{t['sep']} {B[1]})", at='start', size=15)
@@ -141,10 +141,11 @@ def walk(t, num):
 
 
 def table(t, num):
-    s = Sheet(700, 270)
-    x, y = 250, 74
+    s = Sheet(700, 300)
+    x, y = 250, 104
     s.matrix(x, y, A, 62, 46)
-    s.text(x - 34, y + 54, 'A =', size=18, bold=True, at='end')
+    for place, word in ((x + 64, 'A'), (x + 199, 'x'), (x + 316, 'b')):
+        s.text(place, 40, word, size=20, bold=True, italic=word == 'A')
     s.rect(x - 1, y - 1, 64, 99, 'none', TEA, 3, r=6)
     s.rect(x - 4, y + 47, 137, 52, 'none', BLUE, 3, r=6)
     s.text(x + 31, y - 14, t['tea'], TEA, bold=True)
@@ -152,10 +153,10 @@ def table(t, num):
     s.matrix(x + 176, y, [['x'], ['y']], 46, 46)
     s.text(x + 252, y + 54, '=', size=20, bold=True)
     s.matrix(x + 288, y, [[v] for v in B], 56, 46)
-    s.text(x + 20, 222, t['col'], bold=True, size=15, at='start')
-    s.arrow(x + 31, 204, x + 31, y + 104, TEA, 2, head=8)
-    s.text(200, 256, t['row'], bold=True, size=15, at='start')
-    s.path(f'M{190} 250H{160}V{y + 73}H{x - 20}', stroke=BLUE, width=2)
+    s.text(x + 20, 252, t['col'], bold=True, size=15, at='start')
+    s.arrow(x + 31, 234, x + 31, y + 104, TEA, 2, head=8)
+    s.text(200, 286, t['row'], bold=True, size=15, at='start')
+    s.path(f'M{190} 280H{160}V{y + 73}H{x - 20}', stroke=BLUE, width=2)
     s.arrow(x - 30, y + 73, x - 13, y + 73, BLUE, 2, head=8)
     return s
 
@@ -176,15 +177,14 @@ def fates(t, num):
         q = s.plane(x0, 412, 13, (0, 12), (0, 22), grid=False, numbers=False, unit_y=7)
         if k:
             s.line(*q(0, 0), *q(11.4, 22.8), GREY, 1.5, '4 4')
-        s.arrow(*q(0, 0), *q(1, 2), TEA, 3, head=8)
-        s.arrow(*q(0, 0), *q(1, coeff[1]), CIN if k == 0 else TEA, 3, head=8)
-        if k:
-            s.text(q(1, 0)[0] + 18, q(0, 2)[1] + 4, t['both'], at='start', size=14)
-        else:
-            s.text(q(1, 0)[0] - 2, q(0, 2)[1] - 10, t['tea'], TEA, size=15, bold=True)
-            s.text(q(1, 0)[0] + 12, q(0, 1)[1] + 5, t['cin'], CIN, size=15, bold=True)
-        s.dot(*q(10, right), INK, 4.5)
-        s.text(q(10, 0)[0] - 10, q(0, right)[1] + 2, f"(10{t['sep']} {right})", at='end', size=14)
+        teas = 5 if k else SOLUTION[0]
+        turn, end = (teas, 2 * teas), (10, 2 * teas + (10 - teas) * coeff[1])
+        s.arrow(*q(0, 0), *q(*turn), TEA, 3, head=9)
+        s.arrow(*q(*turn), *q(*end), CIN, 3, head=9)
+        s.text(q(teas / 2, 0)[0] + 12, q(0, teas)[1] + 8, f"{teas} {t['tea']}", TEA, size=15, bold=True, at='start')
+        s.text(q((teas + 10) / 2, 0)[0] + 10, q(0, (turn[1] + end[1]) / 2)[1] + 10, f"{10 - teas} {t['cin']}", CIN, size=15, bold=True, at='start')
+        s.dot(*q(10, right), INK, 3.8)
+        s.text(q(10, 0)[0] - 8, q(0, right)[1] - 5, f"(10{t['sep']} {right})", at='end', size=14)
         s.text(x0 + 80, 450, t['ends'][k], bold=True)
     s.text(10, 130, t['rows'], size=14, colour='#666', at='start')
     s.text(10, 336, t['cols'], size=14, colour='#666', at='start')
