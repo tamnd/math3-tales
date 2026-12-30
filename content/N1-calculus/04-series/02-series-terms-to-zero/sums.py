@@ -51,13 +51,13 @@ if __name__ == '__main__':
         assert len(b) == 2 ** (k - 1) and sum(b) >= F(1, 2) and min(b) == F(1, 2 ** k)
         assert harmonic(2 ** k) >= 1 + F(k, 2)
         assert harmonic(2 ** k - 1) <= k
-    assert [f'{float(sum(bundle(k))):.3f}' for k in (1, 2, 3, 4, 5)] == ['0.500', '0.583', '0.635', '0.663', '0.677']
+    assert [f'{float(sum(bundle(k))):.3f}' for k in (1, 2, 3, 4, 5)] == ['0.500', '0.583', '0.635', '0.663', '0.678']
     assert 1 + F(18, 2) == 10 and 2 ** 18 == 262144
     assert len(str(2 ** 100)) == 31
     assert 2 ** 100 * THICK / 9.46e15 > 6e12          # light years; what we can see is about 9.3e10 across
     for n in range(1, 60):
         assert block(n) >= F(1, 2)
-    assert [f'{float(block(n)):.3f}' for n in (1, 4, 8, 16)] == ['0.500', '0.635', '0.663', '0.677']
+    assert [f'{float(block(n)):.3f}' for n in (1, 4, 8, 16)] == ['0.500', '0.635', '0.663', '0.678']
     assert all(log(n + 1) <= reach(n) <= 1 + log(n) for n in range(1, 500))
     assert round(ALBUM * reach(ALBUM)) == 225
     assert F(1000, 1001) > F(99, 100)
