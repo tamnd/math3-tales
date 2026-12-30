@@ -1,4 +1,4 @@
-"""The seven pictures of T1 4.6: the pear, the dial with 15 marks, four turns, the staircase, two ways to ask, four fields, the road."""
+"""The seven pictures of T1 4.6: the pear, the dial with 15 marks, four swaps, the staircase, two ways to ask, four fields, the road."""
 from math import cos, radians, sin
 
 import kit
@@ -9,10 +9,10 @@ HE = ('bernard', dict(coat='#5d7a3a'))
 STONE, GRASS, SKY, PEACH = '#efece4', '#d5e2c4', '#cfe0f2', '#f6d3b0'
 TEXT = {
     'en': dict(
-        no='No!', yes='square', fake='product says yes, no square', minus='product says no', none='common factor with 15',
+        no='No!', yes='square', fake='product 1, but no square', minus='product −1', none='common factor with 15',
         turn='the sign changes', same='it stays', sum=['two changes', 'cancel out'], leaves=['7 leaves 3', '11 leaves 3'], under=['3 leaves 3', '5 leaves 1'],
-        step=['turn, reduce', 'take out 2', 'turn, reduce', 'turn, reduce', 'turn, reduce', 'turn, reduce', '2 · 2 · 2'], at='for', end='three changes: no',
-        ask='Is 893 prime? Ask it about 2.', stair=['the staircase', '893 leaves 5 by eight', '−1, the place 892'], power=['the power', '2 to the exponent 446', 'stops at 747'], end2='892 is not 747: 893 is not prime',
+        step=['swap, reduce', 'take out 2', 'swap, reduce', 'swap, reduce', 'swap, reduce', 'swap, reduce', '2 · 2 · 2'], at='on dial', end='three changes: no',
+        ask='Is 893 prime? Ask it about 2.', stair=['the staircase', '893 = 8 · 111 + 5', '−1, the place 892'], power=['the power', '2 to the exponent 446', 'stops at 747'], end2='892 is not 747: 893 is not prime',
         says=['19 says yes', '19 says no'], tells=['47 says yes', '47 says no'], symbol='symbol', real='squares', false='false yes',
         road=[('A pear', 'no times no is plus'), ('A symbol', 'multiply the answers'), ('No is certain', 'yes is only perhaps'),
               ('The law stays', 'threes cancel in pairs'), ('Quick stairs', 'no primes needed'), ('A test', 'compare with the power')],
@@ -24,12 +24,12 @@ TEXT = {
                 'A square with four fields of 207 numbers each. The fields yes yes and no no are blue and have the symbol plus one. Only the first holds squares',
                 'Six steps: a pear, a symbol, no is certain, the law stays, quick stairs, a test']),
     'vi': dict(
-        no='Không!', yes='số chính phương', fake='tích nói có, mà không phải', minus='tích nói không', none='có ước chung với 15',
+        no='Không!', yes='số chính phương', fake='tích là 1, mà không chính phương', minus='tích là −1', none='có ước chung với 15',
         turn='đổi dấu', same='giữ nguyên', sum=['đổi hai lần', 'thì như cũ'], leaves=['7 dư 3', '11 dư 3'], under=['3 dư 3', '5 dư 1'],
-        step=['lật, rút gọn', 'bỏ thừa số 2', 'lật, rút gọn', 'lật, rút gọn', 'lật, rút gọn', 'lật, rút gọn', '2 · 2 · 2'], at='trên', end='đổi dấu ba lần: không',
-        ask='893 có nguyên tố không? Hỏi về số 2.', stair=['cầu thang', '893 chia tám dư 5', '−1, tức vị trí 892'], power=['lũy thừa', '2 mũ 446', 'dừng ở 747'], end2='892 khác 747: 893 không nguyên tố',
-        says=['19 nói có', '19 nói không'], tells=['47 nói có', '47 nói không'], symbol='ký hiệu', real='số chính phương', false='chữ có giả',
-        road=[('Quả lê', 'trừ nhân trừ ra cộng'), ('Một ký hiệu', 'nhân các câu trả lời'), ('Không là chắc', 'có mới là có lẽ'),
+        step=['lật ngược, rút gọn', 'bỏ thừa số 2', *['lật ngược, rút gọn'] * 4, '2 · 2 · 2'], at='trên mặt', end='đổi dấu ba lần: không',
+        ask='893 có nguyên tố không? Hỏi về số 2.', stair=['cầu thang', '893 = 8 · 111 + 5', '−1, tức vị trí 892'], power=['lũy thừa', '2 mũ 446', 'dừng ở 747'], end2='892 khác 747: 893 không nguyên tố',
+        says=['19 nói có', '19 nói không'], tells=['47 nói có', '47 nói không'], symbol='ký hiệu', real='số chính phương', false='tiếng “có” giả',
+        road=[('Quả lê', 'trừ nhân trừ ra cộng'), ('Một ký hiệu', 'nhân các câu trả lời'), ('“Không” là chắc', '“có” chỉ là có lẽ'),
               ('Luật vẫn đúng', 'các số dư 3 khử nhau'), ('Cầu thang nhanh', 'chẳng cần thừa số'), ('Một phép thử', 'so với lũy thừa')],
         titles=['Cây lê trụi quả. Oliver đứng dưới cây, tay cầm cái cuống, ông Pirrakarr bên trái và Alice bên phải cùng gọi Không, trên đầu mỗi người có số trừ một',
                 'Mặt đồng hồ mười lăm vạch. 1 và 4 màu xanh, 2 và 8 có viền xanh, 7, 11, 13 và 14 màu cam, các số còn lại màu trắng',
