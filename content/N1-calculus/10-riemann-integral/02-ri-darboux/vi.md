@@ -1,229 +1,168 @@
 ---
 title: Những cọc hàng rào
+form: 2
+quote: "Tôi có dời gì đâu. Tôi chỉ cắm lại cho gọn thôi."
+by: "Người của Sở Đường Bộ, sau khi cắm xong hàng cọc thứ hai"
 ---
 
-::: sofar
-**Chuyện đã qua.** Lúa mạch đang nảy mầm, và trưa thứ Bảy nó phải nằm dưới đất. Cánh đồng bên con sông cong giá ba xu một trăm mét vuông, nhưng không ai biết nó rộng bao nhiêu. Với mười dải thì ít nhất là 4.850, nhiều nhất là 5.850. Tối qua có ai đó cầm đèn lồng ra đấy và đóng cái gì xuống đất.
+Người của Sở Đường Bộ đã dọn cho gọn đến hai lần. Lần đầu ông cắm cọc đỏ ở mét thứ $0$, $50$ và $100$ tính từ cổng. Rồi ông lùi lại ngắm, thấy chưa vừa ý, bèn cắm thêm một hàng cọc trắng ở mét thứ $0$, $20$, $80$ và $100$. Cọc đỏ thì ông để nguyên. Thế là dọc đường có hai hàng cọc. Cô bé Alice đặt ván theo hàng đỏ, còn bà Rood trải vải theo hàng trắng.
+
+Giáo sư Abel nhìn hết hàng này sang hàng kia, tay giữ chặt cái ví. Ông định mua một cánh đồng có một cạnh là dòng sông, và ông trả tiền theo ván. Ván là hình chữ nhật bắt đầu từ đường và nằm trọn trên cỏ. Vải là hình chữ nhật trùm kín cả dải đất, một góc thõng xuống sông. Từ trước đến giờ ván cộng lại lúc nào cũng ít hơn vải. Nhưng từ trước đến giờ hai bên vẫn dùng chung một hàng cọc. Liệu ván của hàng cọc này có thể nhiều hơn vải của hàng cọc kia không?
+
+## Hai hàng cọc, hai tổng
+
+Ở cánh đồng này, chỗ cách cổng $x$ mét thì đất sâu $20+\frac{x^2}{100}$ mét, đo từ đường ra tới nước. Càng đi xa cổng, đất chỉ càng sâu thêm. Vì vậy tấm ván sâu bằng dải đất ở cọc bên trái, còn tấm vải sâu bằng dải đất ở cọc bên phải.
+
+| Số mét tính từ cổng | 0 | 20 | 50 | 80 | 100 |
+|---|---:|---:|---:|---:|---:|
+| Chiều sâu, mét | 20 | 24 | 45 | 84 | 120 |
+
+Hàng cọc đỏ chia cánh đồng thành hai dải, mỗi dải rộng $50$ mét. Ván của Alice che được
+
+$$50\cdot20+50\cdot45=3250$$
+
+mét vuông. Hàng cọc trắng cho ba dải rộng $20$, $60$ và $20$ mét. Vải của bà Rood che
+
+$$20\cdot24+60\cdot84+20\cdot120=7920.$$
+
+![Hình 1. Bên trái là hai tấm ván của Alice theo cọc đỏ, bên phải là ba tấm vải của bà Rood theo cọc trắng. Không dải nào bên trái có dải tương ứng ở bên phải.](figs/01-vi.svg)
+
+Lần này ván ít hơn thật. Nhưng một lần đâu phải là mọi lần, mà nhìn hình thì cũng khó nói thêm được gì. Tấm ván thứ hai của Alice nằm một phần dưới tấm vải này, một phần dưới tấm vải kia, nên không thể đem ra so từng cặp.
+
+Một hàng cọc hữu hạn, đi từ đầu này đến đầu kia con đường, gọi là một **phân hoạch**. Các dải rộng hẹp thế nào cũng được. Mọi tấm ván của một phân hoạch cộng lại cho **tổng dưới**, mọi tấm vải cộng lại cho **tổng trên**. Vậy câu hỏi của giáo sư là: tổng dưới của phân hoạch này có thể lớn hơn tổng trên của phân hoạch kia không?
+
+Oliver trả lời được ngay. Ván nằm trong cánh đồng, cánh đồng nằm dưới vải, thế thì diện tích cánh đồng đứng chắn ở giữa rồi còn gì. Bà Rood lắc đầu. "Cánh đồng này có diện tích hay không thì tôi đang phải đi tìm đây," bà nói. Bà nói đúng. Chuyện một cánh đồng có cạnh cong mà vẫn có diện tích, cho tới giờ ta mới chỉ tin sẵn. Ta cần một lý do chỉ dùng đến hình chữ nhật thôi.
+
+## Chỗ nông nhất
+
+Trước hết phải biết ván là gì khi đất không chỉ có sâu thêm. Bên kia đường có một khu vườn dài $60$ mét, hàng giậu sau vườn uốn như cánh cung. Hai đầu vườn sâu $0$ mét, chính giữa sâu $9$ mét. Ở chỗ cách đầu bên trái $x$ mét, vườn sâu $\frac{x(60-x)}{100}$ mét. Ta cắm cọc ở $0$, $20$, $40$ và $60$.
+
+| Dải | Ở cọc trái | Ở cọc phải | Chỗ nông nhất | Chỗ sâu nhất |
+|---|---:|---:|---:|---:|
+| 0 đến 20 | 0 | 8 | 0 | 8 |
+| 20 đến 40 | 8 | 8 | 8 | 9 |
+| 40 đến 60 | 8 | 0 | 0 | 8 |
+
+Dải giữa sâu $8$ mét ở cả hai cọc. Nếu trải một tấm vải $8$ mét thì vẫn hở ra một chỏm vườn, vì quãng giữa hai cọc có chỗ sâu tới $9$ mét. Vậy muốn biết vải phải dài bao nhiêu thì phải xem cả dải, chứ xem hai cây cọc là chưa đủ. Vải vươn tới chỗ sâu nhất, chỗ ấy ở đâu cũng mặc. Ván thì dừng ở chỗ nông nhất.
+
+![Hình 2. Khu vườn chia thành ba dải. Chỗ sâu nhất của dải giữa nằm giữa hai cọc, và tấm vải phải vươn tới đó.](figs/02-vi.svg)
+
+Có khi một dải chẳng có chỗ nào nông nhất. Cách đầu vườn một mét, vườn sâu $59$ xentimét. Cách một đềximét thì sâu khoảng $6$ xentimét, cách một xentimét thì sâu khoảng $6$ milimét. Bây giờ giả sử ở đúng đầu vườn, trên một đường kẻ không có bề rộng, có một bức tường cũ dài một mét, thành ra chiều sâu đo ngay tại đó là một mét. Dải này nông nhất ở đâu? Không phải ở bức tường. Mà ở chỗ khác cũng không phải, vì nhích lại gần tường một chút thì còn nông hơn. Dù vậy vẫn có một số lớn nhất mà không chiều sâu nào xuống dưới được, ở đây là $0$. Tấm ván lấy số ấy làm chiều sâu. Cũng như thế, tấm vải lấy số bé nhất mà không chiều sâu nào vượt qua.
+
+![Hình 3. Đầu khu vườn phóng to. Chiều sâu gần 0 bao nhiêu cũng được, mà đúng ở đầu vườn lại là một mét. Không chỗ nào sâu 0 mét, thế mà tấm ván vẫn phải lấy số 0.](figs/03-vi.svg)
+
+Ở một chương trước, hai số ấy có tên là cận dưới đúng và cận trên đúng, và chương ấy cũng cho biết khi nào thì có chúng: chiều sâu phải luôn nằm giữa hai số cố định. Khi ấy ta nói chiều sâu **bị chặn**. Đất của ta thì bị chặn. Từ đây trở đi, hễ nói "chỗ nông nhất" là ta nói đến số ấy, kể cả khi chẳng có chỗ nào sâu đúng bằng nó.
+
+## Thêm một cây cọc
+
+Bây giờ trở lại cánh đồng, vào dải đỏ từ $50$ đến $100$. Ván ở đây sâu $45$ mét, vải sâu $120$ mét. Có người đóng thêm một cây cọc ở $80$. Cây cọc cắt cả ván lẫn vải làm đôi.
+
+| Dải từ 50 đến 100 | Nửa trái, rộng 30 | Nửa phải, rộng 20 | Cộng lại |
+|---|---:|---:|---:|
+| Ván lúc trước | 1350 | 900 | 2250 |
+| Ván lúc sau | 1350 | 1680 | 3030 |
+| Vải lúc trước | 3600 | 2400 | 6000 |
+| Vải lúc sau | 2520 | 2400 | 4920 |
+
+Bên trái cọc mới, ván vẫn sâu $45$ mét. Bên phải, chỗ nông nhất bây giờ đã sâu $84$ mét, nên tấm ván ở đó dài ra được. Vải thì ngược lại: bên phải giữ nguyên, bên trái được cắt từ $120$ mét xuống còn $84$ mét.
+
+![Hình 4. Cọc mới ở mét 80. Tấm ván bên phải dài ra, tấm vải bên trái ngắn lại, những chỗ khác giữ nguyên.](figs/04-vi.svg)
+
+Chuyện này không phải chỉ con sông của ta mới có. Bạn gọi mười đứa trẻ lại, ghi chiều cao của đứa thấp nhất, rồi cho năm đứa về. Đứa thấp nhất trong số còn lại có thể vẫn là đứa cũ, có thể là một đứa cao hơn, chứ không bao giờ là một đứa thấp hơn. Một phần của dải thì có ít chỗ hơn cả dải, nên chỗ nông nhất của phần ấy ít nhất cũng sâu bằng trước, còn chỗ sâu nhất thì nhiều nhất cũng chỉ sâu bằng trước. Vậy **thêm một cây cọc thì tổng dưới không bao giờ giảm, tổng trên không bao giờ tăng.** Đóng thêm mười cây, hết cây này đến cây khác, thì điều ấy đúng cả mười lần.
+
+Nhưng phải là *thêm* cọc. Một hàng cọc mới, chỉ được cái đông hơn, có khi lại tệ hơn. Hàng $0$, $5$, $10$, $100$ hơn hàng đỏ một cọc, thế mà ván chỉ che được $2091{,}25$ mét vuông, không được $3250$. Hàng ấy chăm chút quãng gần cổng, nơi chiều sâu hầu như không đổi, rồi bỏ mặc một dải rộng $90$ mét ở nơi chiều sâu đổi nhiều nhất.
+
+![Hình 5. Bốn cọc không phải lúc nào cũng hơn ba cọc. Hai trong bốn cọc này đứng gần cổng, và tấm ván cuối cùng bỏ trống một khoảng lớn của cánh đồng.](figs/05-vi.svg)
+
+## Hàng cọc thứ ba
+
+"Thế rốt cuộc tôi nhổ hàng nào đây?" người của Sở Đường Bộ hỏi. Cứ thấy hai hàng cọc là ông không chịu được. Bà Rood giơ tay định chỉ, rồi lại hạ tay xuống. Chẳng phải nhổ hàng nào cả. Cọc đỏ và cọc trắng gộp lại cũng là một hàng, đứng ở mét thứ $0$, $20$, $50$, $80$ và $100$. Hàng cọc thứ ba ấy vẫn đứng ngay trước mắt mọi người từ nãy.
+
+Từ hàng đỏ, đóng thêm cọc ở $20$ và $80$ thì được hàng thứ ba. Từ hàng trắng, đóng thêm cọc ở $50$ thì cũng được chính hàng ấy. Vậy nhìn từ phía nào ta cũng biết được một điều về hàng thứ ba. Còn ở quãng giữa thì chỉ cần một lẽ này: trong cùng một dải, chỗ nông nhất không sâu hơn chỗ sâu nhất.
+
+| Phân hoạch | Các cọc | Tổng dưới | Tổng trên |
+|---|---|---:|---:|
+| đỏ | 0; 50; 100 | 3250 | 8250 |
+| trắng | 0; 20; 80; 100 | 3520 | 7920 |
+| cả đỏ lẫn trắng | 0; 20; 50; 80; 100 | 4150 | 6750 |
+
+Ta đi từ ván của Alice theo hàng đỏ. Thêm các cọc trắng vào thì ván không ít đi. Từ ván ấy bước sang vải trên cùng các dải ấy thì số cũng không nhỏ đi. Bây giờ tưởng tượng bỏ các cọc đỏ, chỉ giữ những cọc trùng với cọc trắng, thì vải cũng không ít đi. Thế là ta đã đi từ ván của Alice sang tới vải của bà Rood:
+
+$$3250\le4150\le6750\le7920.$$
+
+![Hình 6. Cả năm cọc gộp lại. Ván ở đây ít nhất cũng bằng ván của Alice, vải ở đây nhiều nhất cũng chỉ bằng vải của bà Rood, và tấm ván nào cũng có tấm vải của riêng mình.](figs/06-vi.svg)
+
+Trong ba bước ấy, không bước nào hỏi cọc đứng ở đâu, có bao nhiêu cọc, hay sông chảy ra sao, miễn là chiều sâu bị chặn. Vậy với hai phân hoạch bất kỳ, điều này luôn đúng: **không tổng dưới nào lớn hơn một tổng trên nào.** Mà ta chưa phải nhắc đến hai chữ diện tích.
+
+Với người đo đất thì điều này có ích. Hôm nay bà đo theo hàng cọc này, mai đo theo hàng cọc khác, rồi giữ lại tổng dưới lớn nhất và tổng trên bé nhất trong mọi ngày. Hai số ấy chẳng bao giờ cãi nhau. Giáo sư cất ví vào túi, tạm thời thế đã.
+
+::: {.verse}
+**Ông Sở Đường Bộ**
+
+| Hàng đầu cọc đỏ đứng ngay,
+| hàng sau cọc trắng, ông bày thêm ra.
+| "Hai hàng trông rối quá mà,
+| nhổ đi một dãy cho ta khỏi phiền!"
+|
+| Ván theo cọc đỏ nằm yên,
+| vải theo cọc trắng thõng bên dòng dài.
+| So từng dải, chẳng khớp ai,
+| so đi so lại, vẫn hai hàng rời.
+|
+| Bà Rood: "Cứ để vậy thôi,
+| đỏ chung với trắng ta coi một hàng."
+| Hàng chung đứng giữa đôi đàng,
+| ván bên này ít, vải sang bên nhiều.
 :::
 
-"Chín," Oliver nói. "Hôm qua từ cổng đến đầu kia có chín cái. Chính tay cháu đóng, tay cháu còn phồng đây này."
+## Con đường đã đi
 
-Cậu đi dọc con đường một lượt nữa, và chạm tay vào từng cái cọc, để cái nào cũng phải được đếm.
+![Hình 7. Muốn đi từ ván của hàng này sang vải của hàng kia thì phải đi qua hàng gồm mọi cọc. Hai bước dùng việc thêm cọc, bước ở giữa so ván với vải trong từng dải.](figs/07-vi.svg)
 
-"Mười lăm."
-
-Sáu cái mới sơn đầu đỏ, và chúng đứng ở những chỗ chẳng ai lại đóng cọc. Ở mét mười tám. Ở mét ba mươi sáu. Có cái đứng ở mét sáu mươi ba, giữa nó với cọc sáu mươi của Oliver thì con dê không lọt, trừ khi đi ngang. Cái nào cũng gắn một tấm đồng bé xíu. *Cọc rào. Cho thuê theo tuần. Edmund & Sons.*
-
-"Chào buổi sáng!" bà Ulsemm gọi. Bà vui đến nỗi đã chải lông cho con dê. "Xong rồi nhé. Trên giấy có một số thôi." Và bà đưa tờ giấy cho bác thư ký.
-
-Tờ giấy rất đẹp, có cả dấu niêm phong.
-
-*Ít nhất 5.899 mét vuông. Đo từ trong, bằng cọc riêng của chúng tôi. Không làm tròn.*
-
-"Ông ấy ra đây lúc đêm," bà Ulsemm nói. "Ông ấy đặt ván, y như ông. Chỉ khác chỗ thôi. Mất của tôi hai xu. Ít nhất đấy nhé! Đo từ trong đấy nhé! Thế là tôi phải được ít nhất một trăm bảy mươi bảy xu."
-
-Bác thư ký đọc tờ ấy, rồi đọc tờ của mình, rồi rút cây bút chì ở mỗi bên tai ra mà không biết làm gì với chúng.
-
-"Đo từ ngoài thì được năm nghìn tám trăm năm mươi," bác nói. "Bằng chính vải của bà. *Nhiều nhất* là thế."
-
-"Chuyện hôm qua rồi," bà Ulsemm nói.
-
-## Bánh mì và thứ Ba
-
-Edmund ngồi trên cánh cổng, mặc áo khoác xám. Bên cạnh ông ta dựng một cây thước có núm bạc. Ông ta nhìn người khác cãi nhau với vẻ mặt mà người ta vẫn dành cho một cái lò sưởi ấm.
-
-"Ít nhất 5.899, mà nhiều nhất 5.850," bác thư ký nói. "Làm gì có chuyện đó."
-
-"Xin lỗi nhé," Edmund nói. "Kia là cọc của *các vị*, còn đây là cọc của tôi. Cọc khác thì dải khác. Dải khác thì số khác. Tôi có bao giờ dám đem so đâu."
-
-Tệ nhất là Alice lại gật đầu.
-
-"Ông ấy nói đúng," cô chậm rãi nói. "Nhìn dải đầu của ông ấy mà xem. Nó đi từ cổng đến mét mười tám. Dải của mình thì đến mười, rồi đến hai mươi. Không tấm ván nào của ông ấy nằm gọn trong một dải của mình. Hôm qua mình cưa đôi chính dải của mình, nên dải nào thành ra sao em nói được hết. Còn cái này? Không đặt cái nọ lên cái kia được. Cứ như hỏi bánh mì có nhiều hơn thứ Ba không ấy."
-
-"Cô bé nói hay quá," Edmund nói. "Mỗi người đo có một cánh đồng riêng."
-
-"Tôi chỉ có *một* cánh đồng thôi," bà Ulsemm nói.
-
-![Hình 1. Sáng thứ Ba. Những cọc trơn là cọc hôm qua, còn cọc đỏ thì mọc ra trong đêm. Ở mét chín mươi Edmund không cần đóng cọc, vì ở đấy có sẵn một cái rồi.](figs/1-night.svg)
-
-## Thừa hai cái cọc
-
-Oliver không tham gia. Khi người ta cãi nhau, cậu thích có cái gì đó trong tay, mà bác thư ký thì còn thừa hai cái cọc từ hôm qua. Cậu bèn cầm cái vồ, đóng luôn chúng ở chỗ mình đang đứng, cạnh cổng. Một cái ở mét thứ năm, một cái ở mét mười lăm. Rồi cậu đặt lại ván và vải trong bốn dải ngắn vừa mới có, và cộng lại.
-
-Có đỡ được một chút. Trước thì khoảng ngờ là một nghìn, bây giờ là chín trăm tám mươi.
-
-"Nện mỏi tay mà được có hai mươi," Oliver nói.
-
-Cậu nhìn dọc con đường. Gần cổng, con sông chảy gần như thẳng, và ở đấy ván với vải vốn đã gần khớp nhau, chẳng cần đến cậu. Còn ở tít đầu kia thì nó chạy vọt đi. Thế là cậu nhổ hai cái cọc lên, vác xuống tận đấy, rồi đóng ở mét tám mươi lăm và chín mươi lăm.
-
-Tám trăm hai mươi.
-
-"Ồ," Oliver nói. Thế là cậu bạo gan lên, và muốn biết nếu nhổ cái cọc ở mét chín mươi thì sẽ ra sao. Cậu cất hai cái kia vào kho, nhổ cái này lên, rồi đếm. Bây giờ hai dải đã nhập thành một dải rộng, và khoảng ngờ là một nghìn ba trăm sáu mươi. Cậu vội cắm cái cọc trở lại.
-
-![Hình 2. Thêm một cái cọc ở mét 95. Nửa gần của tấm ván giữ nguyên, nửa xa thì dài ra. Nửa xa của tấm vải giữ nguyên, nửa gần thì co lại.](figs/2-one-post.svg)
-
-Cậu ngồi lên cái vồ và nghĩ về những gì vừa thấy. Có thể đóng cọc vào chỗ hay, cũng có thể đóng vào chỗ dở. Ở chỗ dở thì chẳng được mấy. Nhưng chưa lần nào nó làm hại. Một cái cọc mới cắt một dải làm đôi, và để yên mọi dải khác. Ván trong dải ấy chỉ có thể dài ra, vải chỉ có thể co lại. Nhổ bớt đi thì mới hại. Còn dời một cái sang chỗ khác là vừa nhổ vừa thêm, nên chẳng biết trước được.
-
-*Thêm vào thì không bao giờ hại.* Chuyện bé tí, nên lúc đầu cậu cũng không kể với ai. Rồi cậu lại nhìn sang mấy cái cọc đỏ.
-
-Bạn nghĩ sao? Hai người cùng đo một cánh đồng, mỗi người dùng cọc của mình. Người đo từ trong có thể được nhiều hơn người kia đo từ ngoài không? Bạn không được đo. Bạn chỉ có cái chuyện bé tí của Oliver. Bạn muốn nhìn thấy hàng rào thứ ba nào?
-
-## Tất cả ở lại
-
-"Alice này," Oliver nói. "Sao mình không để chúng lại hết nhỉ?"
-
-"Cái nào cơ?"
-
-"Tất cả! Của ông ấy và của mình. Ông ấy đóng cọc ông ấy, mình đóng cọc mình, và không ai nhổ cái gì hết." Cậu đã đứng dậy, và càng nói càng nhanh. "Đấy cũng là một hàng rào mà. Với *ông ấy* thì nó là hàng rào của ông ấy, có người đóng thêm mấy cọc. Còn với *mình* thì nó là hàng rào của mình, có người đóng thêm mấy cọc. Mà thêm vào thì không bao giờ hại!"
-
-Alice há miệng ra. Nhìn là thấy câu ấy đang chui vào đầu cô.
-
-"Thế thì ván của ông ấy dài ra," cô nói. "Hoặc giữ nguyên. Nếu với cọc của mình ông ấy được 5.899, thì với tất cả các cọc ông ấy được ít nhất 5.899."
-
-"Còn vải của mình thì co lại. Mình được 5.850. Với tất cả các cọc thì nhiều nhất là 5.850."
-
-"Nhưng bây giờ là cùng những dải như nhau rồi!" Alice nói. "Dải *nào* cũng có một tấm ván của ông ấy và một tấm vải của mình. Mà trong cùng một dải thì ván không bao giờ dài hơn vải. Vậy tất cả ván thì nhiều nhất cũng chỉ bằng tất cả vải."
-
-Cô viết xuống lớp tuyết bên vệ đường, từ trái sang phải.
-
-$$5899\;\le\;\text{ván, mọi cọc}\;\le\;\text{vải, mọi cọc}\;\le\;5850$$
-
-Họ nhìn dòng ấy. Yên ắng hẳn, như lúc một cái đĩa đang rơi mà chưa chạm đất.
-
-"Vậy là 5.899 nhỏ hơn 5.850," bác thư ký nói. "Hừm."
-
-"Sai rồi ạ," Alice nói. "Một trong hai tờ giấy là sai! Mình còn chẳng cần đo, mà cháu cũng chưa biết là tờ nào. Nhưng cả hai cùng đúng thì không thể được, dù ai đóng cọc ở đâu. So được chứ! Chỉ cần đặt một hàng rào thứ ba vào giữa." Cô quay sang anh. "Sao anh nghĩ ra được?"
-
-"Anh đang đóng cọc," Oliver nói.
-
-"Cái ấy gọi là cái mịn chung," giáo sư Abel nói, nãy giờ ông vẫn giữ con dê. "Một hàng rào chứa cả hai hàng rào cũ. Ai có hai thứ không khớp nhau thì làm ra thứ thứ ba, trong đó cả hai cùng có chỗ."
-
-## Cây thước có núm bạc
-
-Bây giờ thì họ đo thật. Bác thư ký đặt ván chỉ theo cọc của Edmund, đủ tám tấm, rồi cộng lại.
-
-"Bốn nghìn bảy trăm bảy mươi tám và một chút," bác nói. "Còn xa mới đến 5.899."
-
-"Tôi đo đúng hết sức cây thước của tôi," Edmund nói.
-
-Alice nhìn tờ giấy. Trên đó có một danh sách chữ nhỏ, ghi chỗ đứng của các cọc. *20, 40, 60, 70, 80, 90, 100.* Cô nhìn cái cọc cuối. Theo danh sách thì nó cách cổng một trăm mét, thế mà sau nó vẫn còn cả một mẩu đồng. Theo Oliver thì nó ở mét chín mươi.
-
-"Cho cháu mượn ạ," cô nói, và cô áp cái núm bạc vào cây thước một mét của Oliver.
-
-Thước tốt, vạch khắc rất tinh. Chỉ có điều nó ngắn mất một bề ngang bàn tay.
-
-"Nó phải làm việc nhiều quá mà," Edmund buồn bã nói. "Cho thuê từng nửa giờ một, ai cũng nện nó xuống đất. Mỗi năm nó mòn đi một chút." Ông ta nghĩ ngợi. "Khách hàng của tôi lúc nào cũng hài lòng. Cái gì của họ cũng to hơn."
-
-"Dùng nó thì con đường dài ra, mà độ sâu cũng dài ra," Oliver nói. "Thế là tính hai lần." Cậu tính ngay trên cột cổng. Cây thước bảo một mét, thật ra là chín mươi xen-ti-mét. "4.778,3 chia cho 0,9, rồi lại chia cho 0,9 lần nữa. 5.899. Ông ấy cộng không sai."
-
-"Tôi cộng có bao giờ sai," Edmund nói.
-
-Bà Ulsemm im lặng một lúc. Bà đang cần một trăm bảy mươi bảy xu ấy lắm. Mái chuồng dột nát rồi. "Đấy là cánh đồng của cây thước," cuối cùng bà nói. "Cái gì tôi không có thì tôi không bán. Trả tôi hai xu."
-
-Ông ta trả ngay, còn cúi chào. Bà đặt một đồng lên đồng xu của mình. Nó nhỏ hơn một chút, đều cả vòng.
-
-Mấy cái cọc đỏ được ở lại. Bác thư ký ghi tên cả mười lăm cái, và đến tối, trên tờ giấy của bác có ba dòng.
-
-| Hàng rào | Số cọc ở giữa | Từ trong | Từ ngoài |
-| --- | --- | --- | --- |
-| của mình | 9 | 4.850 | 5.850 |
-| của Edmund, đo bằng thước thật thà | 7 | 4.778,3 | 5.959,74 |
-| tất cả gộp lại | 15 | 4.958,32 | 5.730,68 |
-
-![Hình 3. Ba hàng rào bên cùng một cánh đồng. Ở hình cuối, mọi cọc của hai hình kia đều có mặt, và nó có ván dài nhất, vải ngắn nhất.](figs/3-three-fences.svg)
-
-::: {.play #two-fences}
-![](figs/play-still.svg)
-
-**Bốn cái cọc cho bạn.** Ở trên, có người đã đóng bốn cọc cách đều, và khoảng ngờ là 2.000. Ở dưới, bạn có bốn cọc riêng, muốn đặt đâu thì đặt. Bạn có xuống dưới 1.900 được không? Hãy đoán trước xem chúng phải dời về phía nào. Rồi bấm "Dồn vào một hàng rào", và nhìn bốn con số bên dưới hình. Trên giấy thì bạn chọn bốn cọc trong bảng hôm qua rồi cộng hai tổng.
-:::
+Tối hôm ấy bà Rood kẻ một đường thẳng để ghi giá. Tổng dưới nào nghĩ ra được bà chấm một chấm cam, tổng trên nào nghĩ ra được bà chấm một chấm xanh, và mọi chấm cam đều nằm bên trái mọi chấm xanh. Khi nào hai cái giá bằng nhau thì bà mới ký giấy. Nhưng ở cánh đồng này không hàng cọc nào làm cho hai giá bằng nhau được, vì tấm vải cuối cùng lúc nào cũng thõng xuống nước. Không bao giờ bằng nhau thì làm sao mà gặp nhau?
 
 ## Bí mật toán học
 
-Các cọc của một hàng rào là một **phân hoạch**: hữu hạn chỗ giữa $a$ và $b$, tính cả hai đầu. Chúng không cần cách đều. Trong mỗi dải, lấy giá trị nhỏ nhất $m_k$ và giá trị lớn nhất $M_k$ của hàm số $f$, nhân với chiều rộng $\Delta x_k$. Cộng các số thứ nhất thì được **tổng dưới** $L(f,P)$, cộng các số thứ hai thì được **tổng trên** $U(f,P)$. Đó chính là ván và vải. Chỉ cần $f$ bị chặn thì lúc nào cũng có cả hai.
-
-> **Thêm cọc, bớt ngờ.** Nếu mọi cọc của $P$ đều có mặt trong $R$ thì $R$ gọi là một cái mịn hơn của $P$, và
+> **Tổng dưới và tổng trên.** Cho $f$ là hàm số bị chặn trên $[a;b]$. Một **phân hoạch** $P$ là một dãy hữu hạn các điểm $a=x_0<x_1<\dots<x_n=b$. Trên đoạn từ $x_{k-1}$ đến $x_k$, gọi $m_k$ là cận dưới đúng và $M_k$ là cận trên đúng của các giá trị của $f$. Khi đó
 >
-> $$L(f,P)\le L(f,R)\le U(f,R)\le U(f,P).$$
+> $$L(f,P)=\sum_{k=1}^n m_k\,(x_k-x_{k-1}),\qquad U(f,P)=\sum_{k=1}^n M_k\,(x_k-x_{k-1}).$$
 >
-> **Trong nào cũng dưới ngoài nào.** Với hai phân hoạch $P$ và $Q$ bất kỳ của cùng một đoạn, $L(f,P)\le U(f,Q)$.
+> **Thêm điểm.** Nếu $P'$ có mọi điểm của $P$ và có thể có thêm điểm khác, ta gọi $P'$ là một phân hoạch **mịn hơn** $P$, và
+>
+> $$L(f,P)\le L(f,P')\le U(f,P')\le U(f,P).$$
+>
+> **Hai phân hoạch bất kỳ.** Với mọi phân hoạch $P$ và $Q$ của $[a;b]$,
+>
+> $$L(f,P)\le U(f,Q).$$
 
-Điều thứ hai suy ra từ điều thứ nhất, đúng như Oliver đã làm. Cho $R$ gồm mọi cọc của $P$ và mọi cọc của $Q$. Khi đó
+Cách đọc các ký hiệu: $\sum$ nghĩa là "cộng lại với $k$ từ $1$ đến $n$". Cận dưới đúng là số lớn nhất mà không giá trị nào xuống thấp hơn, cận trên đúng là số bé nhất mà không giá trị nào vượt qua. $L(f,P)$ là tổng dưới của $f$ theo phân hoạch $P$, $U(f,P)$ là tổng trên. $P\cup Q$ là dãy gồm mọi điểm của $P$ và của $Q$.
 
-$$L(f,P)\le L(f,R)\le U(f,R)\le U(f,Q).$$
+Chứng minh dòng cuối cùng chính là hàng cọc thứ ba. Đặt $R=P\cup Q$ thì $L(f,P)\le L(f,R)\le U(f,R)\le U(f,Q)$, vì $R$ mịn hơn cả $P$ lẫn $Q$.
 
-Hãy nhìn lại một lần nữa. $P$ và $Q$ không cần có chung cái cọc nào ở giữa. Chứng minh không hề so chúng với nhau. Nó đi vòng qua một thứ thứ ba, thứ này quen cả hai.
+Một ví dụ mà hàm số giảm rồi mới tăng là $f(x)=x^2$ trên $[-1;2]$ với các điểm $-1$, $0$, $1$, $2$. Trên hai đoạn đầu, giá trị nằm giữa $0$ và $1$, trên đoạn cuối nằm giữa $1$ và $4$. Vậy tổng dưới là $0+0+1=1$, tổng trên là $1+1+4=6$. Nếu $m$ và $M$ là cận dưới đúng và cận trên đúng trên cả $[a;b]$ thì mọi tổng dưới và mọi tổng trên đều nằm giữa $m(b-a)$ và $M(b-a)$. Chỗ nào $f$ âm thì "tấm ván" ở đó tính với dấu trừ. Các chứng minh không phải sửa gì.
 
-Thêm một lời về chữ "nhỏ nhất". Giả sử $f(x)=x$ với mọi $x$ từ 0 đến 1, riêng ở chỗ 0 thì có người viết $f(0)=1$. Khi đó có những giá trị gần 0 bao nhiêu cũng được, nhưng không có số 0. Không có giá trị nào nhỏ nhất cả. Vì thế người ta lấy *cận dưới đúng*, tức là số lớn nhất không vượt quá giá trị nào. Ở đây nó là 0. Với giá trị lớn nhất cũng làm như vậy, và cái ấy gọi là cận trên đúng.
+## Sổ tay của Alice
 
-## Câu đố
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Phân hoạch | Một hàng cọc, dải rộng dải hẹp | Chia con đường theo ý mình |
+| Tổng dưới, tổng trên | Mọi tấm ván, mọi tấm vải | Hai số đo chỉ cần đến hình chữ nhật |
+| Cận dưới đúng | Dải đất tìm mãi không ra chỗ nông nhất | Gặp trường hợp lạ, tấm ván vẫn có chiều sâu |
+| Phân hoạch mịn hơn | Thêm cọc mới, cọc cũ vẫn đứng | Hai tổng chỉ có thể xích lại gần nhau |
+| Gộp hai phân hoạch | Cọc đỏ và cọc trắng thành một hàng | So hai lần đo không có dải nào chung |
 
-1. Một con sông khác có độ sâu cánh đồng là $x^2$, và con đường chạy từ $-1$ đến 2. Có người không đóng cọc nào ở giữa. Tổng dưới và tổng trên là bao nhiêu? Cẩn thận, giá trị nhỏ nhất không nằm ở đầu nào cả.
-2. Bây giờ đóng cọc ở 0 và ở 1. Hai tổng là bao nhiêu? Rồi đóng thêm một cái ở $1\frac12$, và kiểm tra rằng không có gì tệ đi.
-3. Oliver có chín cọc. Cậu nhổ hết lên rồi đóng mười cái ở chỗ khác. Khoảng ngờ có chắc chắn nhỏ đi không?
+## Thử nghĩ xem
 
-::: answers
-**1.** Giá trị nhỏ nhất là 0, ở chỗ 0, còn lớn nhất là 4. Dải rộng 3. Vậy hai tổng là 0 và 12. **2.** Tổng dưới là $0+0+1=1$, tổng trên là $1+1+4=6$. Có thêm cọc ở $1\frac12$ thì chúng là $1\frac58$ và $5\frac18$. Số dưới tăng lên, số trên giảm đi. **3.** Không. Nếu cả mười cái đứng túm tụm ở cổng thì gần như cả cánh đồng là một dải duy nhất, và khoảng ngờ còn lớn hơn trước nhiều. Chỉ chắc chắn khi chín cái cũ ở lại và một cái được thêm vào.
+1. Một lối đi rộng $3-x$ mét ở vị trí $x$, với $x$ từ $0$ đến $2$. Hãy tính tổng dưới và tổng trên khi cọc ở $0$, $\frac12$, $2$. Rồi thêm một cọc ở $1$. Tổng nào thay đổi?
+2. Có khi nào thêm một cây cọc mà cả hai tổng vẫn y nguyên không? Bạn hãy nghĩ đến một mảnh đất có mép thẳng.
+3. Một phân hoạch có cọc ở $0$, $\frac12$, $1$, phân hoạch kia có cọc ở $0$, $\frac13$, $1$. Muốn so hai phân hoạch này thì dùng phân hoạch nào, và phân hoạch ấy có mấy dải?
+
+::: {.answers}
+**Lời giải.** 1. Lối đi hẹp dần, nên ván lấy bề rộng ở cọc bên phải, vải lấy bề rộng ở cọc bên trái. Tổng dưới là $\frac12\cdot2{,}5+\frac32\cdot1=2{,}75$, tổng trên là $\frac12\cdot3+\frac32\cdot2{,}5=5{,}25$. Thêm cọc ở $1$ thì được $3{,}25$ và $4{,}75$, vậy cả hai tổng đều thay đổi. 2. Có. Nếu chỗ nào đất cũng sâu như nhau thì trong mỗi dải, chỗ nông nhất và chỗ sâu nhất bằng nhau, thêm cọc nào cũng không đổi gì. 3. Dùng phân hoạch gồm mọi cọc: $0$, $\frac13$, $\frac12$, $1$. Phân hoạch này có ba dải.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Không ai cầm đèn lồng đo đồng ban đêm mà đặt đúng được ván của tám dải, dù thước có tốt đến mấy. Và một cây thước mòn mất mười xen-ti-mét thì ai cầm vào cũng nhận ra. Những sai sót nhỏ mới đáng sợ. Thước ngắn đi một mi-li-mét thì mắt nào thấy được, thế mà đo một trăm mét là đã lệch mười xen-ti-mét. Vì vậy mới có những cơ quan chuyên áp từng cây thước vào một cây thước tốt hơn.
+**Người dùng cả hai tổng.** Gaston Darboux sinh năm 1842 ở Nîmes, trong một ngôi nhà vốn là nhà nguyện của nhà thờ lớn được sửa lại. Giấy khai sinh ghi ông ra đời lúc một giờ sáng ngày 14 tháng 8. Còn ông thì suốt đời bảo rằng lúc ấy là nửa đêm. Ông đứng đầu kỳ thi vào của cả hai trường lớn ở Paris. Năm 1875 ông công bố cách nhìn của mình về tích phân của Riemann. Cách ấy dùng tổng dưới và tổng trên, và hàm số khả tích nếu hiệu của hai tổng tiến về $0$ khi các đoạn chia nhỏ dần.
 
-## Trên bến tàu
-
-Buổi tối dịu gió, tuyết trên mái nhỏ giọt tong tong. Bà Ulsemm ngồi ở ghế dài trước lò bánh, đan cái gì đó cho con dê. Bác gác đêm cầm đèn lồng đi qua, đếm các cọc, vì người ta bảo bác đếm. Vừa đếm bác vừa hát, cho khỏi quên số.
-
-::: verse
-| Một cọc đứng cổng, hai cọc đứng đồng,
-| ba cọc đứng chỗ con sông lượn vào.
-| Thêm một cọc, có hại nào,
-| đo thưa là tại ai vào nhổ đi.
-|
-| Cọc đỏ cọc trắng đứng ì,
-| cọc khôn cọc dại, cứ thì để nguyên.
-| Ai nhổ một cọc ném lên,
-| hôm qua biết mấy, nay quên mất rồi.
-:::
-
-"4.958 với 5.731," bà Ulsemm nói. "Vẫn là hai số."
-
-"Lúc nào chả thế," bác thư ký rầu rĩ nói. "Bao nhiêu cọc cũng vậy thôi. Đầu tấm vải nào mà chẳng ướt một tí."
-
-Ở mặt này của dãy nhà, trên tầng một, có một ô cửa sổ nhỏ mà chưa ai để ý. Nó mở ra. Trước hết là một chiếc găng, rồi đến một giọng nói.
-
-"Tôi nghe từ hôm qua đến giờ," bà thẩm phán Jolumm nói. "Cái khoảng ngờ ấy không ngủ được, và tôi cũng không. Mai các cháu lên đây, mang theo cọc. Tôi muốn xin một thứ."
-
-"Xin diện tích ạ?" Oliver hỏi.
-
-"Không," bà thẩm phán nói. "Xin một khoảng ngờ."
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện xảy ra thế nào? · Bớt đi một phần chín**
-
-Hơn 3.500 năm trước, một người chép sách Ai Cập tên là Ahmes chép lại những bài toán cũ lên một cuộn giấy cói. Bài số 50 nói về một thửa ruộng tròn, bề ngang 9 khet. Khet là một đơn vị dùng để đo ruộng. Ruộng ấy rộng bao nhiêu? Bớt đi một phần chín, Ahmes viết, thì còn 8. Tám lần tám là 64, và đó là diện tích. Ông không nói rằng đấy chỉ là gần đúng. Tính bằng số π của chúng ta thì được khoảng 63,6. Sai bấy nhiêu trên một thửa ruộng thì khó mà thấy, và ngày nay không ai biết ông, hay những người trước ông, đã tìm ra cái một phần chín ấy bằng cách nào.
-
-*Nguồn: J. J. O'Connor và E. F. Robertson, "Mathematics in Egyptian Papyri", MacTutor.*
-:::
-
-::: card
-**Thời nay cũng thế · Cái máy hỏi chỗ nào tệ nhất**
-
-Máy tính tìm diện tích dưới một đường cong bằng cách nào? Có một cách nổi tiếng làm đúng như Oliver đã làm với hai cái cọc thừa. Nó cắt con đường thành nhiều mẩu, và với mỗi mẩu thì ước lượng xem còn có thể sai bao nhiêu. Rồi nó tìm mẩu sai nhiều nhất và chỉ cưa đôi mẩu ấy. Rồi lại làm như thế. Vậy là các cọc chen nhau ở chỗ đường cong khó tính, còn chỗ nào êm thì chỉ có vài cái. Thư viện chương trình viết ra cách này là phần mềm tự do, ai cũng được đọc xem nó làm thế nào. Cách ấy gọi là thích nghi, vì nó tự uốn mình theo đường cong.
-
-*Nguồn: GNU Scientific Library, sách hướng dẫn, "Numerical Integration", QAG adaptive integration.*
-:::
-
-::: links
-**Truyện sau:** 10.3, *Hai cái giá gặp nhau*. Bà thẩm phán không hỏi cánh đồng rộng bao nhiêu. Bà xin một khoảng ngờ, và nhỏ đến đâu là do bà nói.
-
-**Quay lại:** 1.3, *Vạch đầu tiên không quá nhỏ*. Cận trên đúng từ đó mà ra.
-
-**Bưu thiếp từ ga C1** (Giải tích số): *"Oliver thân mến, máy của chúng tôi cũng đóng mỗi cọc mới vào chỗ đáng ngờ nhất. Nó không bao giờ xong, nhưng biết dừng đúng lúc. Chúng tôi cho thuê theo từng chữ số sau dấu phẩy. Mấy chữ số cuối thì đắt. Edmund & Sons, chi nhánh Làm Tròn."*
-
-**Trong Math3 Handbook:** N1, mục 10.2, các định nghĩa `def:ri-partition`, `def:lower-sum`, `def:upper-sum` và `def:refinement`, các bổ đề `lem:ri-refinement` và `lem:ri-lower-upper`.
-:::
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Jean Gaston Darboux", MacTutor History of Mathematics Archive.*

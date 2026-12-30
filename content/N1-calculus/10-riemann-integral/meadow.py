@@ -122,7 +122,8 @@ def flow(s, boxes, arrows, w=196, h=66):
             s.arrow(x + side * (w / 2 + 4), y + h / 2, u - side * (w / 2 + 5), v + h / 2, INK, 2)
         else:
             shift = max(-w * .3, min(w * .3, (u - x) * .3))
-            s.arrow(x + shift, y + h + 4, u - shift, v - 5, INK, 2)
+            low = y + h + 4 if v > y else y - 4
+            s.arrow(x + shift, low, u - shift, v - 5 if v > y else v + h + 5, INK, 2)
 
 
 __all__ = ['BLUE', 'DARK', 'F', 'GRASS', 'GREY', 'INK', 'ORANGE', 'RUST', 'SAND', 'TENS', 'WATER', 'Field', 'big', 'depth', 'equal', 'flow', 'garden', 'inside', 'key', 'outside', 'whole']
