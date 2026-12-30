@@ -1,62 +1,119 @@
-"""Checks every number of T1 7.5."""
-from fractions import Fraction as F
+"""The numbers of T1 7.5: the scarves of the roots."""
+from decimal import Decimal, getcontext
+from fractions import Fraction
 from math import isqrt, sqrt
 
 
-def slips(n):
-    """The slips (plus, by, floor) of the root of n, up to the end of the first round."""
-    r = isqrt(n); m, d, a = 0, 1, r; out = [(m, d, a)]
-    while len(out) == 1 or d != 1:
-        m = a*d-m; assert (n-m*m) % d == 0
-        d = (n-m*m)//d; a = (r+m)//d; out.append((m, d, a))
-        assert a == int((sqrt(n)+m)/d) and 0 < m <= r and 0 < d <= 2*r
+def walk(d, n):
+    """The first n visitors of the tower of the root of d: (P, Q, floor)."""
+    p, q, out = 0, 1, []
+    for _ in range(n):
+        a = (p + isqrt(d)) // q
+        out.append((p, q, a))
+        p = a * q - p
+        assert (d - p * p) % q == 0
+        q = (d - p * p) // q
     return out
 
 
-def fractions(a):
-    p, q, out = (1, a[0]), (0, 1), [(a[0], 1)]
-    for k in a[1:]:
-        p, q = (p[1], k*p[1]+p[0]), (q[1], k*q[1]+q[0]); out.append((p[1], q[1]))
+def pattern(d):
+    """The roof and the repeating floors of the root of d."""
+    seen, out = walk(d, 2 * d + 3), []
+    for _, q, a in seen[1:]:
+        out.append(a)
+        if q == 1:
+            return seen[0][2], out
+    raise ValueError(d)
+
+
+def chairs(d):
+    """All pairs (P, Q) with 0 < P < root, root - P < Q < root + P, Q divides d - P^2."""
+    r = isqrt(d)
+    return [(p, q) for p in range(1, r + 1) for q in range(r - p + 1, r + p + 1) if (d - p * p) % q == 0]
+
+
+def cube_root_floors(n):
+    """The floors of the cube root of 2, with whole numbers only."""
+    # The number is the only root above 1 of c3 x^3 + c2 x^2 + c1 x + c0.
+    c, out = [1, 0, 0, -2], []
+    for _ in range(n):
+        def f(x, c=c):
+            return ((c[0] * x + c[1]) * x + c[2]) * x + c[3]
+        a, sign = 1, f(1) > 0
+        while (f(a + 1) > 0) == sign and f(a + 1) != 0:
+            a += 1
+        out.append(a)
+        c3, c2, c1, c0 = c
+        s = [c3, 3 * a * c3 + c2, 3 * a * a * c3 + 2 * a * c2 + c1, f(a)]
+        c = s[::-1]
     return out
 
 
-s = slips(61)
-assert s == [(0, 1, 7), (7, 12, 1), (5, 3, 4), (7, 4, 3), (5, 9, 1), (4, 5, 2), (6, 5, 2), (4, 9, 1), (5, 4, 3), (7, 3, 4), (5, 12, 1), (7, 1, 14)]
-t = [a for *_, a in s]
-assert t[1:-1] == t[1:-1][::-1] == [1, 4, 3, 1, 2, 2, 1, 3, 4, 1] and t[-1] == 2*t[0] and len(t[1:]) == 11 and len(t[1:-1]) == 10
-assert 14*1-7 == 7 and (61-49)//1 == 12                                # after the 14 the second slip comes again
-# the first steps in the tale
-assert 61-49 == 12 and 61-25 == 36 == 12*3 and 7+7 == 14 and 7+5 == 12
-r = sqrt(61)
-assert abs(1/(r-7)-(r+7)/12) < 1e-12 and abs((r+7)/12-1-(r-5)/12) < 1e-12 and abs(12/(r-5)-(r+5)/3) < 1e-12 and abs((r+5)/3-4-(r-7)/3) < 1e-12
-assert 7*14 == 98
+def short_calculator(value, digits, n):
+    """The floors that a calculator with so many digits shows."""
+    getcontext().prec = digits
+    x, out = +Decimal(value), []
+    for _ in range(n):
+        a = int(x)
+        out.append(a)
+        if x == a:
+            break
+        x = 1 / (x - a)
+    getcontext().prec = 28
+    return out
 
-# the farm: 61 fields with a side of 20 metres, the pair 125 and 16
-f = fractions(t)
-assert f[3] == (125, 16) and 125 <= 130 and f[4] == (164, 21)
-too_long = F(125, 16)*20-0
-assert 4 < 100*(float(too_long)-20*r) < 5 and 156 < 20*r < 157         # 4.5 centimetres on 156 metres
-# strips of one metre: what is left after each floor, in millimetres
-a, b, rest = r, 1.0, []
-for _ in range(8): a, b = b, a-int(a//b)*b; rest.append(round(1000*b, 1))
-assert rest == [810.2, 189.8, 51.2, 36.0, 15.2, 5.5, 4.2, 1.3]
 
-# other roots
-want = {2: [1, 2], 3: [1, 1, 2], 7: [2, 1, 1, 1, 4], 10: [3, 6], 13: [3, 1, 1, 1, 1, 6], 14: [3, 1, 2, 1, 6], 19: [4, 2, 1, 3, 1, 2, 8],
-         23: [4, 1, 3, 1, 8], 31: [5, 1, 1, 3, 5, 3, 1, 1, 10],
-         46: [6, 1, 3, 1, 1, 2, 6, 2, 1, 1, 3, 1, 12]}
-for n, w in want.items(): assert [a for *_, a in slips(n)] == w
-for n in range(2, 1000):
-    if isqrt(n)**2 != n: a = [x for *_, x in slips(n)]; assert a[1:-1] == a[1:-1][::-1] and a[-1] == 2*a[0]
-# puzzles
-assert [(m, d) for m, d, _ in slips(7)] == [(0, 1), (2, 3), (1, 2), (1, 3), (2, 1)]
-assert abs(3+1/(3+sqrt(10))-sqrt(10)) < 1e-12
-# the cards: Galois was 17 in April 1829; the cube root of 2
-assert 1829-1811-1 == 17
-c, cube = 10**60, []
-lo, hi = c, 2*c
-while hi-lo > 1: mid = (lo+hi)//2; lo, hi = (mid, hi) if mid**3 <= 2*c**3 else (lo, mid)
-x = F(lo, c)
-for _ in range(36): k = x.numerator//x.denominator; cube.append(k); x = 1/(x-k)
-assert cube[:16] == [1, 3, 1, 5, 1, 1, 4, 1, 1, 8, 1, 14, 1, 10, 2, 1] and cube[35] == 534
-print('T1 7.5 ok')
+CUBE = cube_root_floors(40)
+
+if __name__ == '__main__':
+    print(walk(14, 7), pattern(14), chairs(14))
+    assert [(p, q, a) for p, q, a in walk(14, 6)] == [(0, 1, 3), (3, 5, 1), (2, 2, 2), (2, 5, 1), (3, 1, 6), (3, 5, 1)]
+    assert set(chairs(14)) == {(2, 2), (2, 5), (3, 1), (3, 5)}
+    for p, q, a in walk(14, 5):
+        x = (sqrt(14) + p) / q
+        print(p, q, a, round(x, 4), 'back', round((p - sqrt(14)) / q, 4))
+    # Floor one million.
+    roof, per = pattern(14)
+    assert (roof, per) == (3, [1, 2, 1, 6]) and per[(10**6 - 1) % 4] == 6
+    # The calculator.
+    getcontext().prec = 50
+    exact = [3] + [1, 2, 1, 6] * 12
+    for digits in (8, 10, 12):
+        got = short_calculator(Decimal(14).sqrt(), digits, 40)
+        bad = next((i for i, (g, e) in enumerate(zip(got, exact, strict=False)) if g != e), None)
+        print(digits, 'digits: first wrong floor', bad, got[:bad + 3])
+        getcontext().prec = 50
+    want = {2: (1, [2]), 3: (1, [1, 2]), 5: (2, [4]), 6: (2, [2, 4]), 7: (2, [1, 1, 1, 4]), 8: (2, [1, 4]), 13: (3, [1, 1, 1, 1, 6]),
+            14: (3, [1, 2, 1, 6]), 19: (4, [2, 1, 3, 1, 2, 8]), 61: (7, [1, 4, 3, 1, 2, 2, 1, 3, 4, 1, 14]),
+            62: (7, [1, 6, 1, 14]), 63: (7, [1, 14]), 65: (8, [16])}
+    for d, w in want.items():
+        assert pattern(d) == w, (d, pattern(d))
+    for d in range(2, 2000):
+        if isqrt(d)**2 == d:
+            continue
+        roof, per = pattern(d)
+        k, long = len(per), walk(d, 2 * len(per) + 2)
+        assert per[-1] == 2 * roof and per[:-1] == per[:-1][::-1]
+        assert [v[2] for v in long[1:]] == (per * 3)[:2 * k + 1]
+        seats = {(p, q) for p, q, _ in long[1:]}
+        assert len(seats) == k <= len(chairs(d)) < 2 * d and seats <= set(chairs(d))
+        for (p, q, a), (p2, q2, _) in zip(long[1:], long[2:], strict=False):
+            assert p + p2 == a * q and q * q2 == d - p2 * p2 and a == (p2 + isqrt(d)) // q
+    # A chair can stay empty.
+    empty = [d for d in range(2, 40) if isqrt(d)**2 != d and len(chairs(d)) > len(pattern(d)[1])]
+    print('empty chairs at', empty, chairs(empty[0]), pattern(empty[0]))
+    # [2; 1, 2, 1, ...] = 1 + root 3.
+    y = 1 + sqrt(3)
+    assert abs(y - (2 + 1 / (1 + 1 / y))) < 1e-12 and abs(y * y - 2 * y - 2) < 1e-12
+    v = Fraction(2)
+    for _ in range(12):
+        v = 2 + 1 / (1 + 1 / v)
+    assert abs(float(v) - y) < 1e-12
+    print('1 + root 3', y)
+    # [3; 5, 3, 5, ...]
+    y = (15 + sqrt(285)) / 10
+    assert abs(y - (3 + 1 / (5 + 1 / y))) < 1e-12
+    print(CUBE)
+    assert CUBE[:12] == [1, 3, 1, 5, 1, 1, 4, 1, 1, 8, 1, 14]
+    print('longest up to 200', max((len(pattern(d)[1]), -d) for d in range(2, 201) if isqrt(d)**2 != d))
+    print('ok')

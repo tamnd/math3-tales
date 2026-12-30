@@ -1,226 +1,212 @@
 ---
 title: The Pattern in the Roots
+form: 2
+quote: "I have been open since the wedding, and no, thank you, I am not cold."
+by: "The lid of the chest"
 ---
 
-::: sofar
-**The story so far.** The clock on the seventh hill has a wheel for the bit of the year, with 128 teeth. Thirty-one of them are long. It was cut in one night, and at three in the morning Alice pulled a dusty sheet of paper out from behind the box. It is an order from the eighth hill that nobody has ever filled. Now it is Friday, day 47, and nobody got up before ten.
+The chest had belonged to Urradom's grandmother, and in sixty years nobody had managed to close it. It was full of scarves. The grandmother had knitted one for each number that she measured. Each floor of the tower became a stripe, with as many rows as the number on the floor says, and blue and orange took turns. But the tower of $\sqrt2$ has no lowest floor. So its scarf has no last stripe, and the old lady had been a conscientious knitter.
+
+Oliver wanted to see the end of such a scarf all the same. He took the one with the label $\sqrt{14}$ and pulled. When the table was full, he let it down out of the window. It went across the yard, past the shed and over the garden wall, and from outside one could hear him count: three, one, two, one, six, one, two, one, six. After an hour he came back, because it was time for supper.
+
+"It goes on like that," he said. Alice looked out of the window, where the scarf lay over the wall. "You have been as far as the wall," she said. "How do you know what it does behind it?"
+
+## Seven labels
+
+She was right to ask. Nobody can look through a list without an end. But first they took a few more scarves out of the chest and wrote down what they saw.
+
+![Figure 1. The scarf of the root of 14. The first stripe is the roof, and then the pattern 1, 2, 1, 6 comes again and again.](figs/01-en.svg)
+
+| Label | Roof | The floors below it |
+|---|---:|---|
+| $\sqrt2$ | $1$ | $2,2,2,2,2,2,\dots$ |
+| $\sqrt3$ | $1$ | $1,2,1,2,1,2,\dots$ |
+| $\sqrt5$ | $2$ | $4,4,4,4,4,4,\dots$ |
+| $\sqrt6$ | $2$ | $2,4,2,4,2,4,\dots$ |
+| $\sqrt7$ | $2$ | $1,1,1,4,1,1,1,4,\dots$ |
+| $\sqrt8$ | $2$ | $1,4,1,4,1,4,\dots$ |
+| $\sqrt{14}$ | $3$ | $1,2,1,6,1,2,1,6,\dots$ |
+
+(The labels $4$ and $9$ are missing. Their roots are whole numbers. A scarf with two rows is a pot holder, and it hangs in the kitchen.)
+
+All seven repeat. Is this a law? Alice typed $\sqrt{14}$ into a calculator with ten digits and went down floor by floor. For thirteen floors below the roof all was well: $1,2,1,6,1,2,1,6,1,2,1,6,1$. Then the calculator showed a $6$, where a $2$ should have come. Had the scarf made a mistake, or the calculator? On each floor one divides by a small rest, and thus the small error in the tenth digit grows until it is larger than the floor itself. Digits do not get one over the wall. One has to calculate without any digits.
+
+## A number that turns up again
+
+Let us measure $\sqrt{14}$ and leave the root sign where it is. The root lies between $3$ and $4$, so the whole part is $3$ and the rest is $\sqrt{14}-3$. Now $1$ must be divided by this rest. A drawing helps. Take a square of area $14$ and cut off a square of $3$ by $3$. An angle of area $5$ is left. One can cut it once and lay it out as a strip that is $\sqrt{14}-3$ wide and $\sqrt{14}+3$ long.
+
+![Figure 2. What is left of the square is the strip. Its width times its length is 14 less 9.](figs/02-en.svg)
+
+So $(\sqrt{14}-3)(\sqrt{14}+3)=5$, and this gives
+
+$$\frac1{\sqrt{14}-3}=\frac{\sqrt{14}+3}5\approx1.348.$$
+
+This number arrives on the first floor. Let us call it the visitor of that floor. Its whole part is $1$, and the rest is $\frac{\sqrt{14}+3}5-1=\frac{\sqrt{14}-2}5$. We turn it over in the same way. This time $(\sqrt{14}-2)(\sqrt{14}+2)=10$, and the next visitor is $\frac{5(\sqrt{14}+2)}{10}=\frac{\sqrt{14}+2}2$. And so on:
+
+| Floor | Visitor | About | Whole part | Rest |
+|---:|---|---:|---:|---|
+| $0$ | $\sqrt{14}$ | $3.742$ | $3$ | $\sqrt{14}-3$ |
+| $1$ | $\frac{\sqrt{14}+3}5$ | $1.348$ | $1$ | $\frac{\sqrt{14}-2}5$ |
+| $2$ | $\frac{\sqrt{14}+2}2$ | $2.871$ | $2$ | $\frac{\sqrt{14}-2}2$ |
+| $3$ | $\frac{\sqrt{14}+2}5$ | $1.148$ | $1$ | $\frac{\sqrt{14}-3}5$ |
+| $4$ | $\sqrt{14}+3$ | $6.742$ | $6$ | $\sqrt{14}-3$ |
+
+Look at the last rest. It is $\sqrt{14}-3$, the rest from the roof, and not nearly so but exactly so. Hence the visitor of floor $5$ is the visitor of floor $1$, and everything that happened after floor $1$ must happen once more, and after that once more. Behind the garden wall the scarf has no choice. One writes this with a line over the part that repeats:
+
+$$\sqrt{14}=[3;\overline{1,2,1,6}].$$
+
+On floor one million there is a $6$, by the way. Nobody has to go down there to see it.
+
+## Four chairs
+
+That was one scarf. Could it be that with another number the rests are always new, for ever? Look at the visitors once more. All of them look like $\frac{\sqrt{14}+P}Q$ with two whole numbers $P$ and $Q$. Think of a chair for each such pair, and the visitor sits down on the chair with his numbers. The whole secret is that there are few chairs.
+
+*The numbers stay whole.* From the visitor $\frac{\sqrt{14}+P}Q$ take away the whole part $a$. The rest is $\frac{\sqrt{14}-P'}Q$ with $P'=aQ-P$. Turned over, it has $P'$ on top and
+
+$$Q'=\frac{14-P'^2}Q$$
+
+below. Does this division come out even? Our $Q$ divides $14-P^2$, for it was made in this way one floor above. And $P'$ is $-P$ plus a multiple of $Q$, so $14-P'^2$ differs from $14-P^2$ only by a multiple of $Q$. It comes out even.
+
+*The numbers stay small.* Each scarf has a back. The back of a visitor is the same number with $-\sqrt{14}$ in place of $\sqrt{14}$. Front and back go through the same calculation. At the roof the back is $-3.742$. One takes away at least $1$ and gets a number below $-1$, and turned over, this lies between $-1$ and $0$. On the next floor it is the same again. So from the first floor on, each front is above $1$, and each back is between $-1$ and $0$.
+
+![Figure 3. The four visitors on a line. The fronts are above 1, the backs between −1 and 0.](figs/03-en.svg)
+
+This leaves little room. The front plus the back is $\frac{2P}Q$, and the front minus the back is $\frac{2\sqrt{14}}Q$. Both are above zero, so $Q$ and $P$ are positive. The back is negative, so $P$ is smaller than $\sqrt{14}$. The front is above $1$, so $Q$ is smaller than $\sqrt{14}+P$. The back is above $-1$, so $Q$ is larger than $\sqrt{14}-P$. For $P$ only $1$, $2$ and $3$ remain:
+
+- $P=1$: $Q$ must divide $13$ and lie between $2.7$ and $4.7$. There is none.
+- $P=2$: $Q$ must divide $10$ and lie between $1.7$ and $5.7$. That is $2$ or $5$.
+- $P=3$: $Q$ must divide $5$ and lie between $0.7$ and $6.7$. That is $1$ or $5$.
+
+So there are four chairs, for visitors without end.
+
+*Each chair knows the next one.* From $P$ and $Q$ alone one gets the whole part, the rest and the next pair. As soon as a chair is taken for the second time, all repeats.
+
+![Figure 4. The table for 14. On each chair stand P and Q, and on each arrow the floor that is knitted.](figs/04-en.svg)
+
+For any other whole number $d$ that is no square, the same three steps hold with $\sqrt d$ in place of $\sqrt{14}$. There $P$ is below $\sqrt d$ and $Q$ below $2\sqrt d$. So there are fewer than $2d$ chairs, and after at most that many floors the pattern is back. Some chairs can stay empty. More than all of them cannot be taken.
+
+::: {.verse}
+**Four Chairs**
+
+| The table had four chairs that day,
+|     And guests came in, each one in turn.
+| Each chair had on its back the way
+|     To which the next one must adjourn.
+|
+| One took a seat, then two, then three,
+|     The fourth one filled the table. Then
+| The fifth came in and asked for tea
+|     And took the first one's chair again.
 :::
 
-The order was nine years old. It had a stain of oil in one corner and a footprint of a mouse in another one, and it said:
+## The scarf without a label
 
-*One square field, as large as my sixty-one. I am tired of the gates.*
+At the bottom of the chest lay a scarf whose label the moths had eaten. Its stripes were $2,1,2,1,2,1$ and so on. To which number does it belong? Alice called the number $y$. If one cuts off the first two stripes, the scarf looks just as before. So below the first two floors stands the whole tower once more:
 
-"He came himself," said Urradom. She was drinking her third coffee. "An old man, very slow. Sixty-one square fields he has, on the eighth hill, all of the same size, and round each of them a fence with a gate. When he wants to go to his pear tree, he opens eight gates and shuts eight gates. He wanted to swap them all for one. One single square field, just as large, with one gate."
+$$y=2+\frac1{1+\frac1y}.$$
 
-"And why did he come to *you*?" asked Oliver.
+![Figure 5. The tower below the first two floors is the tower itself.](figs/05-en.svg)
 
-"He had heard about the sign." She looked into her cup. "WHEELS FOR EVERYTHING. I was to make a pair for his measuring cart. One wheel runs along the side of a small field, and the other one shows the side of the large one. I thought that would take me until noon."
+The lower part is $\frac y{y+1}$, and if one multiplies all by $y+1$, one gets $y^2+y=2y+2+y$, that is, $y^2=2y+2$. The solution above zero is $y=1+\sqrt3$. Alice wrote a new label.
 
-It had taken her a week. She had found 125 and 16 teeth, and that was very good. On the whole long side of the field it was wrong by as much as a matchbox is long. But the farmer had shaken his head. "*And who gets the matchbox?*" he had asked. Then he had said that there was no hurry, and he had gone home, through all the gates.
+This works with any pattern. However many stripes one cuts off, $y$ stands above and below in a fraction with whole numbers, and if one clears it away, an equation with $y^2$ remains. If there are other stripes before the pattern, it does not matter, for they too only calculate with whole numbers. So a tower that repeats always belongs to a number which solves an equation with squares and is no fraction. Such a number is called a quadratic irrational. It looks like $\frac{P+\sqrt d}Q$.
 
-![Figure 1. On the left the sixty-one fields with their fences. On the right the one square field that the farmer wants. It is exactly as large as all the others together.](figs/1-farm.svg)
+The other direction holds for all of these numbers too: each of their towers repeats at some time. The proof is that of the chairs, only the back may wander about for a few floors before it falls into the place between $-1$ and $0$. We take on trust that it always gets there.
 
-## The root is seven and a bit
+## Forwards and backwards
 
-"The side of the large field is the root of 61," said Oliver. "Seven times seven is 49, and eight times eight is 64. So it's seven sides of a small one, and a bit. We need the tower of that."
+Now look at the scarves of the roots with an eye for beauty. What do the patterns have in common?
 
-The apprentice already had the strips in his hand. One was a metre long, and the other was a long one, for the root of 61. Seven times. Once. Four times. Three times. Once. After that the rest was as narrow as a thumb, and then as a pencil, and a little later Oliver found a three, and Urradom found a four, and the cat had sat down on the long strip.
+| Root | Roof | Pattern | Length |
+|---|---:|---|---:|
+| $\sqrt{13}$ | $3$ | $1,1,1,1,6$ | $5$ |
+| $\sqrt{14}$ | $3$ | $1,2,1,6$ | $4$ |
+| $\sqrt{19}$ | $4$ | $2,1,3,1,2,8$ | $6$ |
+| $\sqrt{61}$ | $7$ | $1,4,3,1,2,2,1,3,4,1,14$ | $11$ |
+| $\sqrt{62}$ | $7$ | $1,6,1,14$ | $4$ |
+| $\sqrt{63}$ | $7$ | $1,14$ | $2$ |
 
-"I only have to measure more exactly," said Oliver. "With a longer strip. With a strip as long as the street."
+Each pattern begins just below the roof. Its last number is twice the roof. And what stands before it reads the same forwards and backwards. Only the length jumps as it likes: $61$ needs eleven stripes, and $63$ two.
 
-"We had that on Wednesday," said the apprentice.
+![Figure 6. The pattern of the root of 61 as a ring of beads. The left half is the mirror image of the right half.](figs/06-en.svg)
 
-"Then twice as long as the street!"
+The mirror comes from two small rules. From one chair to the next we had $P+P'=aQ$ and $QQ'=d-P'^2$. If one walks round the table backwards, $P$ and $P'$ change places, and $Q$ and $Q'$ as well, and both rules say the same as before. The whole part $a$ stays the same too, since $\frac{\sqrt d+P'}Q$ is $a$ plus a bit less than $1$ (the back without its minus sign). So the way back obeys the same rules as the way there.
 
-But Alice shook her head. "On Wednesday the strips didn't help us at all," she said. "What helped was that you had something you *knew* about. You knew that the napkin was square. What do we know about the root of 61?"
+Now look at the chair with $Q=1$. There $P$ has to be closer than $1$ below $\sqrt d$, so $P$ is the roof. Its visitor is $\sqrt d$ plus the roof, the whole part is twice the roof, and the rest is the same as at the roof. So this chair ends the pattern. If one starts from it forwards or backwards, one starts with the same numbers and the same rules, and so one meets the same floors. For $14$ the numbers $Q$ in turn are $1,5,2,5,1$.
 
-"Nothing," said Oliver. "It's seven and a bit. If I press the button, it has more digits than I want."
+## The scarf that nobody finished
 
-"We know one thing," said Alice. "If you multiply it by itself, it's 61. Exactly. Not a bit of a bit missing."
+One needle still stuck in a ball of wool, and on the label was $\sqrt[3]2$, the number whose cube is $2$. The stripes were $1,3,1,5,1,1,4,1,1,8,1,14,1,10,2,1,4,12$, and no pattern was to be seen.
 
-## The parcel that nobody opens
+![Figure 7. The first 36 floors of the cube root of 2. The last one is 534 and does not fit into the picture.](figs/07-en.svg)
 
-She wrote it down as if the root were a parcel. One may carry it about, but one does not open it. Seven goes into it, and what is left over is $\sqrt{61}-7$. Now one has to ask how often that goes into 1.
+It cannot repeat. A tower that repeats belongs to an equation with squares, and the cube root of $2$ solves none with whole numbers (this too we take on trust). There are no chairs with two numbers here. So is there some other order in it? Do the floors stay below some bound, or do larger and larger ones come? Nobody knows. The grandmother had stopped at floor $35$, where there is a $534$. It is said that she put down the needles, looked at the ball of wool and went to make tea.
 
-"One over root minus seven," said Oliver, and he made a face. "Something like that shouldn't be allowed. The parcel is in the cellar."
+## The road so far
 
-"Then bring it up," said Alice. "What must I multiply it by, so that the root goes away down there?"
+![Figure 8. From a scarf out of the window to a mirror in the pattern.](figs/08-en.svg)
 
-Oliver thought of the squares. If one cuts a small square out of a large one, one can lay what is left as a rectangle, difference times sum. So
+An endless tower can be known completely if its visitors have only finitely many chairs. This is so for the numbers that solve an equation with squares, and for no others.
 
-$$(\sqrt{61}-7)(\sqrt{61}+7)=61-49=12$$
+::: {.verse}
+**The Scarf of Fourteen**
 
-"It's twelve!" he said. "A quite ordinary twelve."
-
-$$\frac1{\sqrt{61}-7}=\frac{\sqrt{61}+7}{12}$$
-
-Now the parcel was upstairs again. And one did not have to open it in order to see how often the 12 fits. The root is seven and a bit, and seven more is fourteen and a bit. Once. And $\sqrt{61}-5$ was left, over the twelve.
-
-"Same again," said Alice. "Root minus five, root plus five. 61 minus 25."
-
-"Thirty-six," said Oliver. "And there's still the twelve. Twelve in thirty-six is three. That comes out even!" He wrote quickly.
-
-$$\frac{12}{\sqrt{61}-5}=\frac{\sqrt{61}+5}3$$
-
-"Twelve and a bit, by three. Four times. And root minus seven is left over."
-
-"It comes out even each time," said Alice after a while. "And it's always the same thing. The parcel, plus a number, by a number. I don't even need to write the parcel. Two numbers on a slip of paper are enough."
-
-## The slips on the line
-
-So they did that. Oliver calculated, Alice wrote, and the apprentice hung the slips with clothes pegs on a string right across the workshop. On each of them stood what is added, and what one divides by. *Plus 7, by 12.* Underneath stood the floor.
-
-The fourth slip was *plus 7, by 4*. That was three. Then came *plus 5, by 9*, and that was one. *Plus 4, by 5*: two. *Plus 6, by 5*: two again. *Plus 4, by 9*: one. *Plus 5, by 4*: three. Here the strips had given up, but the slips did not care. On paper nothing gets narrower.
-
-The twelfth slip was *plus 7, by 1*. By one! Fourteen times. The apprentice whistled. So large a floor they had not had before.
-
-"And the next one?" asked Urradom.
-
-Fourteen times one, minus seven, was seven. 61 minus 49 was twelve, by one was twelve.
-
-Oliver opened his mouth. But look at the line yourself first. The next slip says *plus 7, by 12*. What comes after it? And how many more slips does one have to write?
-
-![Figure 2. The slips on the string. On top stands what is added, under it what one divides by, and at the bottom, in red, the floor.](figs/2-slips.svg)
-
-"I've already hung that one up," said the apprentice. "Right at the front. It's the second."
-
-"Then I don't have to calculate any more," said Oliver slowly. "After the second comes the third. It can't do anything else. And then the fourth. And at the end the fourteen, and then the second again." He had to sit down on the bucket. "It has no last floor. But we know them *all*!"
-
-The apprentice took the string at both ends, and he walked round the bench and tied the end behind the fourteen to the front of the second slip. Now it was a ring. Only the 7 was left over, and he hung it on the wall beside the door.
-
-$$\sqrt{61}=[7;\overline{1,4,3,1,2,2,1,3,4,1,14}]$$
-
-"Luck," said Urradom. "What if no slip had come back?"
-
-"One has to," said Alice. She was still standing at the string. "There are only whole numbers on them. And they don't grow. The number that's added is never more than seven, and the one that divides is never more than fourteen. How many different slips can you write with that? Not even a hundred. And you go on hanging up slips for ever. Some time you have to take one that you've had already."
-
-The professor said nothing. He had put on his glasses, and he was looking at one of the slips.
-
-## The barrel the wrong way round
-
-At noon the plate for 67 came back from the fourth hill, wrapped in a towel. So the chimes got wheels with 67 and 29 teeth again, as in the old days. And because the barrel was out in any case, Urradom looked at the ring of slips, and then at the box with the pins.
-
-"I want to hear that," she said.
-
-A chime barrel is a drum with pins in it. For a floor 1 they put in one pin, for a floor 4 four pins one after the other. The song for the baby came out, and the root of 61 went in. The apprentice carried the drum up the stairs, set it into its bearings and let it run. One. Four. Three. One. Two, two. One. Three. Four. One. Then a long roll of fourteen, and again from the beginning.
-
-It was not a pretty tune. But it was one that you kept humming on the stairs.
-
-"You've put it in the wrong way round," said Urradom. "The arrow has to point to the wall."
-
-The apprentice turned red. He lifted the drum out, turned it, put it in again and let it run. One. Four. Three. One. Two, two. One. Three. Four. One. And fourteen.
-
-"That's how it was before," said Urradom.
-
-"No, that's how it was the *other* way," said the apprentice.
-
-They all looked up at the ceiling. Then Oliver ran to the string. He read the floors aloud from the left, and then from the right, and it was the same. "It has a middle!" he shouted. "Between the two twos! Up to the fourteen it's the same from both ends, like the name Anna!"
-
-![Figure 3. The tune of the root of 61 on the barrel, once unrolled. Up to the fourteen it is the same from the left and from the right.](figs/3-barrel.svg)
-
-::: {.play #pin-drum}
-![](figs/play-still.svg)
-
-**The drum with the pins.** Choose a number and hang up one slip after the other, until one comes back. Then turn the drum round. Which roots have a very short tune, and which have a long one? On paper: from *plus m, by d* with the floor $a$ you get the next slip. The new plus is $a\cdot d-m$. Take its square away from your number and divide by $d$, and you have the new *by*.
+| One, two, one, six, the needles said,
+|     One, two, one, six, and round once more.
+| The scarf went out beyond the shed
+|     And past the wall and past the door.
+|
+| "How does it end?" the neighbours cried.
+|     "It doesn't," said the knitter. "But
+| Four stripes are all there is inside.
+|     The trouble is, the lid won't shut."
 :::
+
+They pulled the scarf of $14$ in again, and it took until ten o'clock. All the numbers in the chest had been roots of some kind. But the most famous numbers of all, the one of the circle and the one of growth, are no roots at all. What do the floors of such numbers do?
 
 ## The mathematical secret
 
-Let $N$ be a whole number that is not a square, and let $a_0$ be the whole part of its root. Each slip says $\frac{\sqrt N+m}d$, and one starts with $m=0$ and $d=1$. The rule is
+> A **quadratic irrational** is an irrational number $x$ with $Ax^2+Bx+C=0$ for whole numbers $A,B,C$ that are not all $0$. It has the form $x=\dfrac{P+\sqrt d}Q$. Its **conjugate** is $x'=\dfrac{P-\sqrt d}Q$.
+>
+> **Theorem 1 (Euler, Lagrange).** The continued fraction of $x$ is periodic from some floor on if and only if $x$ is a quadratic irrational.
+>
+> **Theorem 2 (Galois).** It is periodic from the roof on if and only if $x$ is a quadratic irrational with $x>1$ and $-1<x'<0$.
+>
+> **The root of $d$.** Let $d>0$ be a whole number and no square. Start with $P_0=0$ and $Q_0=1$, and calculate
+>
+> $$a_k=\left\lfloor\frac{P_k+\sqrt d}{Q_k}\right\rfloor,\quad P_{k+1}=a_kQ_k-P_k,\quad Q_{k+1}=\frac{d-P_{k+1}^2}{Q_k}.$$
+>
+> Then $\sqrt d=[a_0;\overline{a_1,\dots,a_{n-1},2a_0}]$. The pattern ends at the first $n\ge1$ with $Q_n=1$, and $a_1,\dots,a_{n-1}$ reads the same backwards.
 
-$$\begin{aligned}a&=\text{whole part of }\tfrac{a_0+m}d\\m'&=a\,d-m\\d'&=\frac{N-m'^2}d\end{aligned}$$
+The brackets $\lfloor\ \rfloor$ mean the whole part. The line over the numbers means that they repeat for ever. The conjugate is the back of the scarf. An example for Theorem 2 is $\sqrt{14}+3=[\overline{6;1,2,1}]$. The number $\sqrt{14}$ is none, because its back is $-3.742$. We have proved Theorem 1 for the towers of $\sqrt d$ and in the direction from the pattern to the equation.
 
-The last division always comes out even. For $m'$ and $-m$ differ by a multiple of $d$, so $N-m'^2$ and $N-m^2$ do as well. And $N-m^2$ can be divided by $d$, because it was $d$ times the number under it on the slip before.
+## Alice's notebook
 
-Alice's reason is that there are too few slips. After the first slip the $m$ is at least 1 and at most $a_0$, and the $d$ is at least 1 and at most $2a_0$. So for 61 there are not more than $7\cdot14=98$ different ones, and one of them has to come again. From there on everything repeats. The line over the floors says what repeats:
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Calculate with the root sign | An angle becomes a strip: $(\sqrt{14}-3)(\sqrt{14}+3)=5$ | To know a rest exactly, where a calculator fails |
+| Chairs | Four chairs for endless visitors | To see why the floors must repeat |
+| The back of a number | The other side of the scarf, between $-1$ and $0$ | To see why there are few chairs |
+| From the pattern to the number | The scarf without a label, $y=2+\frac1{1+\frac1y}$ | To find the number that belongs to a pattern |
+| The mirror | A ring of beads with $14$ at the top | To check the pattern of a root |
+| The cube root of $2$ | A needle that is still in the wool | To remember where our knowledge ends |
 
-$$\sqrt N=[a_0;\overline{a_1,a_2,\dots,a_2,a_1,2a_0}]$$
+## Think about it
 
-The last floor of the round is always twice the first one, and what stands before it reads the same from both ends.
+1. Find the pattern of $\sqrt7$ with the table of visitors. The first rest is $\sqrt7-2$, and $(\sqrt7-2)(\sqrt7+2)=3$.
+2. Which number has the tower $[4;4,4,4,\dots]$?
+3. Somebody says that $\sqrt{23}=[4;\overline{1,3,2,8}]$. How do you see at one glance that this is wrong?
 
-This does not only hold for roots of whole numbers. **A tower repeats from some floor on exactly when its number is irrational and solves a quadratic equation with whole coefficients.** One half of this was found by Euler and the other half, which is the harder one, by Lagrange.
-
-Here is the easy half, with a small tower. Let $x=[3;\overline6]$. Then $x+3=[6;6,6,\dots]$ stands also under its own first line, so $x+3=6+\frac1{x+3}$. Multiplied by $x+3$, this is $(x-3)(x+3)=1$. So $x^2=10$.
-
-## Try it at home: a ring of paper
-
-Cut a long strip of paper and write the round of the root of 31 on it, at equal distances: 1, 1, 3, 5, 3, 1, 1, 10. Glue the ends together so that it becomes a ring. Now one person reads the ring to the right and the other one to the left, and both start after the 10. Clap the numbers, both at the same time. Then make a ring with 1, 4, 2, 6, and try the same. You hear at once that this cannot be the root of a whole number.
-
-## Puzzles
-
-1. Hang up the slips for the root of 7. How many are there until one comes back?
-2. In an old notebook stands the tower $[4;\overline{2,1,3,?,2,8}]$ of a root. A mouse has eaten one floor. Which one was it, and of which number is it the root?
-3. Which whole number has the root $[5;\overline{10}]$? And can you say which one has $[100;\overline{200}]$?
-
-::: answers
-**1.** Plus 0 by 1, plus 2 by 3, plus 1 by 2, plus 1 by 3, plus 2 by 1, and then plus 2 by 3 comes back. So there are five, and the tower is $[2;\overline{1,1,1,4}]$. **2.** From the right it is 2, then the eaten one, then 3, and from the left it is 2, 1, 3. So it was a 1. The root lies between 4 and 5, and the slips for 19 give exactly this. **3.** As with the 10: $x^2-25=1$, so 26. And $100\cdot100+1=10{,}001$.
+::: {.answers}
+**Answers.** 1. The visitors are $\frac{\sqrt7+2}3$, $\frac{\sqrt7+1}2$, $\frac{\sqrt7+1}3$ and $\sqrt7+2$, with whole parts $1,1,1,4$. The rest is then $\sqrt7-2$ again. So $\sqrt7=[2;\overline{1,1,1,4}]$. 2. From $y=4+\frac1y$ one gets $y^2=4y+1$, so $y=2+\sqrt5$. 3. Before the $8$ stand $1,3,2$, and backwards this is $2,3,1$. It would have to read the same. The right pattern is $1,3,1,8$.
 :::
 
-## Where the story is not quite true
+## History notes
 
-An afternoon is a short time for a new chime barrel, even with an apprentice. And a drum whose arrow points the wrong way would play each group of pins backwards as well. One does not hear that here, because the pins of a group are all alike. The farmer could also have been helped with ruler and compass, for the root of 61 can be drawn: a triangle with a right angle and the sides 5 and 6 has it as its longest side. But he wanted to have the measure as whole numbers, and there are none.
+**The first paper of a schoolboy.** In April $1829$ a paper on continued fractions appeared in the *Annales de mathématiques*. Its author, Évariste Galois, was seventeen years old and still at school. It was his first paper, and Theorem 2 comes from it, together with the observation that the back of the scarf shows the pattern in reverse. He died at the age of twenty. He became famous for something else, his theory of which equations can be solved with roots. But there too he looked at how the solutions of an equation can change places, as front and back do here.
 
-## On the landing
+*Source: J. J. O'Connor and E. F. Robertson, "Évariste Galois", MacTutor History of Mathematics Archive.*
 
-At six the first bell rang, and then the second. After them the chimes played the root of 61, three rounds. People stopped on the stairs. A child asked when the song would be over, and its mother said that it probably had no end.
+**The needle in the wool.** The towers of the square roots have been understood since the eighteenth century. About those of cube roots little is known. In a paper of $2005$, Boris Adamczewski and Yann Bugeaud write that hardly anything is known about the size of the floors for such numbers. It is often conjectured that the floors have no bound, because computers have calculated many of them and they look like those of a number drawn by chance. The paper proves other things about these towers, but it leaves this question open. The scarf still waits for its knitter.
 
-In the workshop the order lay on the bench.
-
-"So there is no pair," said Urradom. "Not even one that I can't cut. I'd like to have told him. He said there was no hurry." She turned the paper over and back again. "He was old even then."
-
-"Shall I throw it away?" asked the apprentice.
-
-"An order that hasn't been filled stays open," said Urradom. "That's the rule here."
-
-Alice had written the tower on the back, all the floors from the 7 down to the 14. "May I have it?" she asked. "For the tower."
-
-Urradom wiped the oil off her thumb, as well as that is possible, and gave it to her.
-
-The professor wanted to see it once more. He held the sketch under the lamp and looked at it, first at the top, then in the middle, and then for a long time quite far down, just before the fourteen. The cat looked, too.
-
-"What is it?" asked Oliver.
-
-"Don't fold it," said the professor.
-
-![Figure 4. In the evening. The chimes play the root of 61, and the professor looks at the sketch for a long time.](figs/4-sketch.svg)
-
-::: verse
-| One and four and three and one,
-| two and two, and half is done.
-| One and three and four and one,
-| now it's back where it's begun.
-| Fourteen beats upon the drum,
-| then the same old steps will come.
-| Turn it round, you'll hear no change.
-| It has no end. Is that not strange?
-:::
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Who was that? · A paper by a pupil**
-
-Évariste Galois was born on 25 October 1811 and went to the school Louis-le-Grand in Paris. His teacher wrote: "This student works only in the highest realms of mathematics." In April 1829, at the age of 17, Galois published his first paper. It is eight pages long, and it is about towers that repeat from the very first floor. He had studied the works of Lagrange. The theorem says what happens if one reads such a tower backwards. In the same spring he sent his first articles about equations to the Academy. These made him famous, but only after his death. He was only 20 years old when he died.
-
-*Source: MacTutor History of Mathematics, "Évariste Galois", and Numdam, Annales de mathématiques 19 (1828 to 1829), pages 294 to 301.*
-:::
-
-::: card
-**Nobody knows yet · The cube root of 2**
-
-What is the side of a cube that is twice as large as a cube with side 1? It is the cube root of 2, and its tower begins like this: 1; 3, 1, 5, 1, 1, 4, 1, 1, 8, 1, 14, 1, 10, 2. It never repeats, because this number does not solve any quadratic equation. The thirty-sixth floor is 534. But do the floors grow without a limit, or is there a largest one? Nobody can say. Two people who work on this wrote that "very little is known" about the size of the floors of such numbers. Many believe that there is no largest floor.
-
-*Source: B. Adamczewski and Y. Bugeaud, "On the complexity of algebraic numbers II. Continued fractions", Acta Mathematica 195 (2005). The floors are from the Online Encyclopedia of Integer Sequences, A002945.*
-:::
-
-::: links
-**Next tale:** 7.6, *The Tower of a Famous Guest*, where on the open day everybody may bring a number.
-
-**Look back:** T1 7.3, *A Tower without a Last Floor*, for the first tower that goes on for ever, and T1 7.1, *What Is Left Over Is Divided Again*, for the strips.
-
-**A postcard from the station C6** (Signal Processing): *"Dear Alice, we listen to noise all day and wait for something to come again. Yours came after eleven beats. Such an order we would like to have, too. Please send the drum, either way round. Edmund & Sons, Once Again Branch."*
-
-**In the Math3 Handbook:** T1, section 7.5, proposition `prop:cfr-sqrt-algorithm`, theorem `thm:cfr-lagrange-periodic` and proposition `prop:cfr-galois`.
-:::
+*Source: B. Adamczewski and Y. Bugeaud, "On the complexity of algebraic numbers II. Continued fractions", Acta Mathematica 195 (2005).*
