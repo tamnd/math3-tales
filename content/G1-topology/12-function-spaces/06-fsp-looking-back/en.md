@@ -3,19 +3,19 @@ title: The Last Train from Topolia
 form: 2
 ---
 
-Edmund's directory of all addresses was given a table of its own, and when the letter B did not fit on it, a second one.
+Edmund's endless directory took up a table of its own, and when the letter B did not fit on it, a second one.
 
-The King had invited everybody to the square for the last evening. The train was to leave at nine. Each guest laid one thing from his trade on the long table. Oliver laid his ruler beside them. It had come from home in his pocket, and it had not had much to do in this country. Then the King asked the question of the first day again, because he wanted an answer before the children left: if nobody has a ruler, what can one still say about the shape of a place?
+The King had invited everybody to the square for the last evening. The train was to leave at nine. Each guest laid one thing from his trade on the long table, and Edmund laid a single volume there. Oliver put his ruler beside them. In this country it had been a peg for the cat, it had lain in a locked drawer, stirred a painter's tea and stood in a shop window as a pledge, and now and then it had even measured something. Then the King took up the question with which everything had begun, in a shop that sold forty kinds of string: if nobody has a ruler, what can one still say about the shape of a place?
 
 ![Figure 1. The long table on the last evening. From left to right lie the things of the twelve chapters.](figs/01-en.svg)
 
 ::: {.verse}
 **The Long Table**
 
-| A brick, a ring, a pot of glue,
+| A tile, a ring, a pot of glue,
 |     A map that no one folds,
-| A suitcase, and a ticket too
-|     For everything it holds.
+| A suitcase with a lock or two
+|     For all the worlds it holds.
 |
 | The postman's book, the painter's black
 |     That slowly turns to white,
@@ -24,8 +24,8 @@ The King had invited everybody to the square for the last evening. The train was
 |
 | Fine threads, and last a small machine
 |     That hums when it's been fed.
-| There's not a number to be seen,
-|     And look how much was said.
+| The ruler lies there, short and clean,
+|     And waits to go to bed.
 :::
 
 ## Twelve things and what they say
@@ -34,24 +34,24 @@ They walked along the table from the first thing to the last, and each guest sai
 
 | | Guest | On the table | What it says about a place |
 |---:|---|---|---|
-| 1 | the builder with the cart | a brick and a list | A place is known when one knows which sets are open |
+| 1 | the builder with the cart | a round tile and a list | A place is known when one knows which sets are open |
 | 2 | Weyla, the architect | a clay cup and a clay ring | Two places are the same if one can go there and back without a tear |
 | 3 | Möbius, the tailor | scissors and glue | New places come from cutting out, multiplying and gluing |
 | 4 | the King | a crumpled map | One can ask how many pieces a place has |
 | 5 | Bernard, the librarian | the leather suitcase | One can ask whether finitely many of the rugs always suffice |
 | 6 | Edmund, the postmaster | the endless directory | One can ask how well points are kept apart, and how long a list of open sets must be |
 | 7 | Victor, the painter | a picture from black to white | Between two separate closed lands one can often paint without a jump |
-| 8 | Moore and Cartan | a journal and a sieve | One can follow a trip for which the list 1, 2, 3 is too short |
-| 9 | Alexander, the keeper of the keys | a bunch of keys | Compact rooms make a compact palace, however many they are |
-| 10 | Nagata, the ruler maker | a box with nothing in it | Some places can have a ruler and some cannot |
-| 11 | Baire, the traveller | a map with thin threads | A world without lost points is never made of a list of thin parts |
+| 8 | Moore and Cartan | a journal and a sieve | Some places lie beyond every walk with steps 1, 2, 3, and a journal or a sieve still leads there |
+| 9 | Alexander, the keeper of the keys | three keys | Compact rooms make a compact palace, however many they are |
+| 10 | Nagata, the ruler maker | a box with a new label | Some places can have a ruler and some cannot |
+| 11 | Baire, the traveller | a map with thin threads | No list of thin threads can cover a whole map from which no point is missing |
 | 12 | Ascoli | a brass machine | A function can be a point, and two rules decide which crowds can be packed |
 
-Behind the word "often" in line 7 there is a condition. The place must be normal, as Chapter 7 called it: separate closed sets have separate neighbourhoods. The evening was too short for all the conditions, but Victor did not want his to be forgotten.
+Behind the word "often" in line 7 there is a condition. The place must be normal, as Chapter 6 called it: separate closed sets have separate neighbourhoods. The evening was too short for all the conditions, but Victor did not want his to be forgotten.
 
 ## Passports for places
 
-Professor Abel had brought a stack of passports. In a passport there is usually a line for the height. He had crossed it out, because it needs a ruler, and had written four questions instead. Is the place in **one piece**, so that two open parts can never share it between them? Is it **compact**, like a suitcase that closes? Is it **Hausdorff**, so that any two points have neighbourhoods that do not meet? And is it **metrizable**, so that some ruler gives exactly its open sets?
+Professor Abel, in whose house the children had stayed, had brought a stack of passports. In a passport there is usually a line for the height. He had crossed it out, because it needs a ruler, and had written four questions instead. Is the place in **one piece**, or can one divide it into two open parts that have no common point, with neither of them empty? Is it **compact**, like a suitcase that closes? Is it **Hausdorff**, so that any two points have neighbourhoods that do not meet? And is it **metrizable**, so that some ruler gives exactly its open sets?
 
 | Place | One piece | Compact | Hausdorff | Metrizable |
 |---|---|---|---|---|
@@ -63,11 +63,11 @@ Professor Abel had brought a stack of passports. In a passport there is usually 
 | a cube with one direction for each real number | yes | yes | yes | no |
 | the library of machines from 0 to 1 | yes | no | yes | yes |
 
-Some of the entries can be read off at once. The fractions fall apart at the root of $2$: some lie below it, the others above it, and no fraction lies on the border. The library is in one piece, because each machine can be turned slowly into each other one, and it is not compact, as the lamp of Tale 12.5 knows.
+Some of the entries can be read off at once. The fractions fall apart at the root of $2$: some lie below it, the others above it, and no fraction lies on the border. The library has the largest gap of Tale 12.2 as its ruler. It is in one piece, because each machine can be turned slowly into each other one, and it is not compact, as the lamp of Tale 12.5 knows.
 
-The two points are the smallest odd case. In this place the open sets are the empty set, the set $\{b\}$ and the whole. Each neighbourhood of $a$ contains $b$ too. So nobody can keep the two apart, and no ruler fits, because a ruler would give them a distance and with it separate neighbourhoods. The cube is the opposite case, so large that no ruler can manage it. It is compact by Tychonoff's theorem, but no list $1,2,3$ of neighbourhoods is enough for a point in it, and in a place with a ruler one such list always is.
+The two points are the smallest odd case. In this place, as in Tale 12.3, the open sets are the empty set, the set $\{a\}$ and the whole. Each neighbourhood of $b$ contains $a$ too. So nobody can keep the two apart, and no ruler fits, because a ruler would give them a distance and with it separate neighbourhoods. The cube is the opposite case, so large that no ruler can manage it. It is compact by Tychonoff's theorem. But each neighbourhood in it speaks of finitely many directions only, as the postman of Chapter 9 said, so a list $1,2,3$ of neighbourhoods never speaks of them all. With a ruler, the rooms of radius $1,\frac12,\frac13$ and so on round a point would be a list that forgets nothing.
 
-![Figure 2. Six of the places from the table. A dashed end does not belong to the place. The fractions are drawn in rows, one row for each denominator.](figs/02-en.svg)
+![Figure 2. Six of the places from the table. A dashed end does not belong to the place. The fractions from 1 to 2 are drawn in rows, and the number at the left is the denominator. The cube is missing, because it has too many directions for a sheet of paper.](figs/02-en.svg)
 
 **None of these entries changes when a place is bent.** All four questions speak only of open sets, and a homeomorphism carries open sets to open sets, there and back.
 
@@ -99,16 +99,16 @@ This goes to every point of the endless road, and there is a way back without a 
 |---|---|
 | how many pieces there are | how long, how wide, how large |
 | whether it is compact | whether it is bounded |
-| where a row of points arrives | whether each crowding row arrives |
+| where a given row of points arrives, if it arrives | whether every row that crowds together has to arrive |
 | whether some ruler can fit | which of these rulers one takes |
 
 ## A ball of string
 
 Alice had a ball of string. Whenever the reason for one thing on the table used another thing, she tied the two together.
 
-She began with Ascoli's machine. The suitcase of machines closes because a palace of compact rooms is compact, so a string goes to the keys. For the keys one must know how to multiply places, and a string goes to the scissors. One must know the suitcase. And one must have a sieve, since the shortest proof of Tychonoff's theorem catches each trip in the finest sieves, the ultrafilters. If you cut one of these strings, the proof no longer holds, and the case springs open.
+She began with Ascoli's machine. The suitcase of machines closes because a palace of compact rooms is compact, so a string goes to the keys. For the keys one must know how to multiply places, and a string goes to the scissors. One must know the suitcase. And one must have a sieve, since the shortest proof of Tychonoff's theorem catches each trip in the finest sieves, the ultrafilters. If you cut one of these strings, the theorem is still true, but this proof of it falls down and one must look for another. For the machines from 0 to 1, Tale 12.5 has one that needs no keys, only squared paper.
 
-Nagata's box also had a string. A ruler can be put together from many of Victor's pictures, and Victor can paint because separate closed lands have the neighbourhoods that Chapter 6 checks. The bricks and the clay got no string at all, because everything else stands on them.
+Nagata's box also had a string. A ruler can be put together from many of Victor's pictures, and Victor can paint because separate closed lands have the neighbourhoods that Chapter 6 checks. Baire's map got two strings, because his theorem has two proofs, one with a ruler and one with compact rooms. And the King's map was tied to the machine, since in Tale 12.4 a road between two machines is a curve that bends into another. The tile and the clay were not tied to anything on the table, because everything else stands on them.
 
 ![Figure 5. The strings on the table. The orange ones hold up Ascoli's theorem, and the dotted ones hang over the edge.](figs/05-en.svg)
 
@@ -131,13 +131,13 @@ Some strings were longer than the table. Alice looked for the edge of her map an
 
 It was a quarter to nine, and the King had still not had his answer. In the end Oliver gave it, and he forgot to look at his ruler. One can say how many pieces the place has, and how many are left without a point. One can say whether it can be packed, whether its points can be kept apart, where its roads arrive, and whether a ruler could live there at all. One cannot say how big it is. And whoever bends it changes none of these answers.
 
-The King asked him to say it once more, more slowly, for the secretary.
+The King asked him to say it once more, more slowly, because he was writing it down.
 
 Then everybody walked to the station. Möbius had tied a paper band round the luggage, and it had only one side. The cat Euclid lay asleep in the basket on top and said goodbye to nobody. The window of the compartment fell shut each time it was opened, until Oliver put his ruler under it. It had exactly the right length.
 
-They leaned out and waved. The builder was the first who could not be seen any more, then Weyla, then the keys of Alexander, which had glittered longest. The square became as small as a stamp. But "small" is a word for rulers. What the children knew about the square was still true, all of it. It was in one piece. It would have gone into the suitcase. And any two people who stood in it had room to stand apart, and stood together.
+They leaned out and waved. The builder was the first who could not be seen any more, then Weyla, then the keys of Alexander, which had glittered longest. The square became as small as a stamp. But "small" is a word for rulers. What the children knew about the square was still true, all of it. It was in one piece. It would have gone into the suitcase. And any two people who stood in it could have kept apart, but nobody did.
 
-![Figure 8. The ruler holds the window open. The square becomes smaller and stays the same.](figs/08-en.svg)
+![Figure 8. The ruler holds the window open. Far behind lies the square with its lamps.](figs/08-en.svg)
 
 ::: {.verse}
 **From the Window**

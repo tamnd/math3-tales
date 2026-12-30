@@ -9,8 +9,8 @@ from itertools import chain, combinations
 PASSPORTS = {  # One piece, compact, Hausdorff, metrizable.
     'segment': (1, 1, 1, 1), 'open road': (1, 0, 1, 1), 'ring': (1, 1, 1, 1), 'fractions': (0, 0, 1, 1),
     'two points': (1, 1, 0, 0), 'cube': (1, 1, 1, 0), 'library': (1, 0, 1, 1)}
-TWO = [frozenset(), frozenset('b'), frozenset('ab')]  # The open sets of the place with the two points a and b.
-STRINGS = [(3, 9), (5, 9), (8, 9), (9, 12), (5, 12), (5, 11), (6, 7), (7, 10), (10, 11), (11, 12), (4, 12)]
+TWO = [frozenset(), frozenset('a'), frozenset('ab')]  # The open sets of the place with the two points a and b.
+STRINGS = [(3, 9), (5, 9), (8, 9), (9, 12), (5, 12), (5, 11), (6, 7), (7, 10), (10, 11), (4, 12)]
 
 
 def stretch(x):

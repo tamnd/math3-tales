@@ -14,28 +14,28 @@ GUESTS = [('officer', dict(h=132, coat='#8a5a2b', hair='#5a4632')), ('nell', dic
 TEXT = {
     'en': dict(
         places=['segment', 'segment without its ends', 'ring', 'fractions', 'two points', 'machines from 0 to 1'], hole='√2', one='1 piece', two='2 pieces',
-        short='short road', far='endless road', things=['', 'brick', 'clay', 'scissors', 'map', 'suitcase', 'directory', 'painting', 'journal, sieve', 'keys', 'box', 'threads', 'machine'],
+        short='short road', far='endless road', things=['', 'round tile', 'clay', 'scissors', 'map', 'suitcase', 'directory', 'painting', 'journal, sieve', 'keys', 'box', 'threads', 'machine'],
         base='everything else stands on these', out=['algebraic topology', 'manifolds', 'functional analysis', 'measure theory'],
         under='under the town', map='on the map',
         road=[('Open sets', 'a place without a ruler'), ('Bending', 'there and back, no tear'), ('Pieces and packing', 'connected, compact'),
               ('Keeping apart', 'walls, paint, sieves'), ('Rulers', 'who can have one?'), ('Machines', 'functions become points')],
-        titles=['Twelve guests behind a long table. On it lie brick, ring, scissors, map, suitcase, book, painting, sieve, keys, box, map with threads and brass machine, and a ruler at the end',
-                'Six small drawings: a segment with full ends, one with dashed ends, a ring, a row of dots with a gap at the root of 2, two points with a neighbourhood round b and one round both, and three machine curves',
+        titles=['Twelve guests behind a long table. On it lie a round tile, ring, scissors, map, suitcase, book, painting, sieve, keys, box, map with threads and brass machine, and a ruler at the end',
+                'Six small drawings: a segment with full ends, one with dashed ends, a ring, five rows of dots with a gap at the root of 2, two points with a neighbourhood round a and one round both, and three machine curves',
                 'A segment without a point in two colours, and a ring without a point in one colour',
                 'Ten lines go from points of the short road above to points of the endless road below, and they spread towards the ends',
-                'The things of chapters 3 to 12 joined by strings, a board with brick and clay below them, and four dotted strings that leave the table',
+                'The things of chapters 3 to 12 joined by strings, a board with tile and clay below them, and four dotted strings that leave the table',
                 'On the left a crooked net of tunnels with seven stations, on the right the same net with straight lines',
                 'Six steps: open sets, bending, pieces and packing, keeping apart, rulers, machines',
                 'A train window at night, held open by a ruler. Oliver and Alice wave to a small bright square, and the cat sleeps in a basket on the luggage']),
     'vi': dict(
         places=['đoạn thẳng', 'đoạn thẳng bỏ hai đầu', 'chiếc vòng', 'các phân số', 'hai điểm', 'các máy từ 0 đến 1'], hole='√2', one='1 mảnh', two='2 mảnh',
-        short='con đường ngắn', far='con đường vô tận', things=['', 'gạch', 'đất sét', 'kéo', 'bản đồ', 'vali', 'danh bạ', 'bức tranh', 'nhật ký, rây', 'chìa khóa', 'chiếc hộp', 'sợi chỉ', 'cỗ máy'],
-        base='mọi thứ khác đều đứng trên hai món này', out=['tô pô đại số', 'đa tạp', 'giải tích hàm', 'lý thuyết độ đo'],
+        short='con đường ngắn', far='con đường vô tận', things=['', 'gạch tròn', 'đất sét', 'kéo', 'bản đồ', 'vali', 'danh bạ', 'bức tranh', 'nhật ký, rây', 'chìa khóa', 'chiếc hộp', 'sợi chỉ', 'cỗ máy'],
+        base='mọi thứ khác đứng trên hai món này', out=['tô pô đại số', 'đa tạp', 'giải tích hàm', 'lý thuyết độ đo'],
         under='dưới lòng thành phố', map='trên bản đồ',
-        road=[('Tập mở', 'nơi không có thước'), ('Uốn cong', 'đi và về, không rách'), ('Mảnh và vali', 'liên thông, compact'),
-              ('Tách nhau ra', 'tường, màu vẽ, rây'), ('Thước đo', 'nơi nào có được?'), ('Cỗ máy', 'hàm số thành điểm')],
-        titles=['Mười hai vị khách sau chiếc bàn dài. Trên bàn có viên gạch, chiếc vòng, kéo, bản đồ, vali, cuốn sổ, bức tranh, chiếc rây, chìa khóa, chiếc hộp, bản đồ có sợi chỉ và cỗ máy đồng, cuối bàn là chiếc thước',
-                'Sáu hình nhỏ: đoạn thẳng có hai đầu đặc, đoạn thẳng có hai đầu nét đứt, chiếc vòng, hàng chấm có khe ở căn bậc hai của 2, hai điểm với một lân cận quanh b và một lân cận quanh cả hai, và ba đường của ba cỗ máy',
+        road=[('Tập mở', 'vùng đất không có thước'), ('Uốn cong', 'đi và về, không rách'), ('Mảnh và vali', 'liên thông, compact'),
+              ('Tách nhau ra', 'tường, màu vẽ, rây'), ('Thước đo', 'vùng đất nào có được?'), ('Cỗ máy', 'hàm số thành điểm')],
+        titles=['Mười hai vị khách sau chiếc bàn dài. Trên bàn có viên gạch tròn, chiếc vòng, kéo, bản đồ, vali, cuốn sổ, bức tranh, chiếc rây, chìa khóa, chiếc hộp, bản đồ có sợi chỉ và cỗ máy đồng, cuối bàn là chiếc thước',
+                'Sáu hình nhỏ: đoạn thẳng có hai đầu đặc, đoạn thẳng có hai đầu nét đứt, chiếc vòng, năm hàng chấm có khe ở căn bậc hai của 2, hai điểm với một lân cận quanh a và một lân cận quanh cả hai, và ba đường của ba cỗ máy',
                 'Đoạn thẳng thiếu một điểm có hai màu, chiếc vòng thiếu một điểm chỉ có một màu',
                 'Mười đường nối các điểm của con đường ngắn ở trên với các điểm của con đường vô tận ở dưới, càng gần hai đầu càng tỏa ra',
                 'Các món đồ của chương 3 đến 12 nối với nhau bằng dây, bên dưới là tấm ván có gạch và đất sét, và bốn sợi dây nét chấm đi ra khỏi bàn',
@@ -58,9 +58,7 @@ def ruler(s, x, y, long, wide=12, up=False):
 def thing(s, k, x, y):
     """The thing of chapter k, about 40 wide and 34 high; (x, y) is the middle of its base."""
     if k == 1:
-        s.rect(x - 19, y - 17, 38, 17, CLAY, '#7a3b1e', 1.2)
-        for dx in (-9, 0, 9):
-            s.dot(x + dx, y - 9, '#7a3b1e', 2.4)
+        s.add(f'<circle cx="{x}" cy="{y - 17}" r="17" fill="{CLAY}" fill-opacity=".45" stroke="#7a3b1e" stroke-width="1.6" stroke-dasharray="4 3"/>')
     if k == 2:
         s.ring(x + 8, y - 13, 10, 10, CLAY, 7, '')
         s.path(f'M{x - 20} {y - 26}h15l-2 26h-11z', CLAY, '#7a3b1e')
@@ -154,14 +152,15 @@ def two(t, num):
     s.ring(282, 74, 8, 8, BLUE, 2, '4 3')
     s.ring(418, 74, 8, 8, BLUE, 2, '4 3')
     s.ring(576, 70, 38, 38, BLUE, 5, '')
-    for q in (1, 2, 3, 4, 5, 7):  # The fractions p/q between 1 and 2, a row for each q.
+    for q in range(1, 6):  # The fractions p/q between 1 and 2, a row for each q.
+        s.text(36, 180 + 17 * q, str(q), size=14)
         for p in range(q, 2 * q + 1):
-            s.dot(40 + 168 * (p / q - 1), 262 - 9 * q, BLUE if p * p < 2 * q * q else ORANGE, 3.4)
-    r = 40 + 168 * (2 ** .5 - 1)
-    s.line(r, 196, r, 262, INK, 1.4, '5 4')
-    s.text(r, 280, t['hole'], size=15)
+            s.dot(60 + 150 * (p / q - 1), 175 + 17 * q, BLUE if p * p < 2 * q * q else ORANGE, 3.8)
+    r = 60 + 150 * (2 ** .5 - 1)
+    s.line(r, 182, r, 266, INK, 1.4, '5 4')
+    s.text(r, 283, t['hole'], size=14)
     s.ring(350, 228, 78, 42, GREY, 2, '6 5')
-    s.ring(386, 228, 28, 24, ORANGE, 2, '6 5')
+    s.ring(314, 228, 28, 24, ORANGE, 2, '6 5')
     s.dot(314, 228, BLUE, 6)
     s.dot(386, 228, BLUE, 6)
     s.text(314, 216, 'a', italic=True)
@@ -227,8 +226,8 @@ def five(t, num):
         s.add(f'<ellipse cx="{x}" cy="{y - 4}" rx="29" ry="24" fill="#fff"/>')
         thing(s, k, x, y + 11)
         s.text(x - 16 * (k == 12), y - 38 if k in (6, 7, 12) else y + 38, f'{k}  {t["things"][k]}', size=14)
-    s.rect(150, 368, 400, 40, '#fff', DARK, 1.5, r=8)
-    s.text(350, 393, f'1  {t["things"][1]},  2  {t["things"][2]}: {t["base"]}', size=14)
+    s.rect(142, 368, 416, 40, '#fff', DARK, 1.5, r=8)
+    s.text(350, 393, f'{t["things"][1]} (1), {t["things"][2]} (2): {t["base"]}', size=14)
     s.text(684, 434, t['out'][0], at='end', size=14, italic=True)
     s.text(16, 434, t['out'][1], at='start', size=14, italic=True)
     s.text(350, 456, t['out'][3], size=14, italic=True)

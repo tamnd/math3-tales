@@ -3,107 +3,107 @@ title: Chuyến tàu cuối rời Topolia
 form: 2
 ---
 
-Cuốn danh bạ ghi mọi địa chỉ của Edmund được dành riêng một cái bàn, và khi vần B không còn chỗ thì người ta kê thêm cái bàn thứ hai.
+Cuốn danh bạ vô tận của ông Edmund chiếm riêng một cái bàn, và đến vần B thì hết chỗ, phải kê thêm bàn nữa.
 
-Buổi tối cuối cùng, nhà vua mời tất cả mọi người ra quảng trường. Chín giờ tàu chạy. Mỗi vị khách đặt lên chiếc bàn dài một món đồ nghề của mình. Cậu bé Oliver đặt chiếc thước của cậu bên cạnh. Chiếc thước theo cậu từ nhà đến đây trong túi áo, và ở xứ này nó chẳng có mấy việc để làm. Rồi nhà vua nhắc lại câu hỏi của ngày đầu tiên, vì ông muốn nghe câu trả lời trước khi hai bạn nhỏ lên đường: nếu không ai có thước đo, ta còn nói được gì về hình dạng của một nơi?
+Buổi tối cuối cùng, nhà vua mời tất cả mọi người ra quảng trường. Chín giờ tàu chạy. Mỗi vị khách đặt lên chiếc bàn dài một món đồ nghề của mình, ông Edmund cũng góp một tập danh bạ. Cậu bé Oliver đặt chiếc thước của cậu bên cạnh. Ở xứ này chiếc thước ấy đã làm cọc buộc mèo, đã nằm trong ngăn kéo khóa kín, đã khuấy trà cho một họa sĩ, đã đứng trong tủ kính cửa hàng làm vật đặt cược, và thỉnh thoảng cũng có đo vài thứ. Rồi nhà vua nhắc lại câu hỏi đã mở đầu mọi chuyện, trong một cửa hàng bán bốn mươi loại dây: nếu không ai có thước đo, ta còn nói được gì về hình dạng của một vùng đất?
 
 ![Hình 1. Chiếc bàn dài trong buổi tối cuối cùng. Từ trái sang phải là đồ vật của mười hai chương.](figs/01-vi.svg)
 
 ::: {.verse}
 **Chiếc bàn dài**
 
-| Gạch nằm cạnh chiếc vòng nung,
+| Gạch tròn cạnh chiếc vòng nung,
 | Kéo, hồ, tấm bản đồ chung một bàn.
 | Vali, danh bạ hàng ngàn
 | Tên nhà tên phố xếp tràn sang bên.
 |
-| Bức tranh từ trắng sang đen,
-| Cái rây, chùm khóa nằm chen một hàng.
-| Máy con quay khẽ, nhịp nhàng,
-| Kể bao nhiêu chuyện, chẳng mang số nào.
+| Bức tranh sang trắng từ đen,
+| Rây bên nhật ký, khóa bên hộp vuông.
+| Chỉ tơ mấy sợi còn vương,
+| Máy con khẽ hát, thước nhường chỗ nghe.
 :::
 
 ## Mười hai món đồ và điều chúng nói
 
 Mọi người đi dọc chiếc bàn từ món đầu đến món cuối, và mỗi vị khách nói một câu về việc mà món đồ của mình làm được.
 
-| | Vị khách | Trên bàn | Món đồ nói gì về một nơi |
+| | Vị khách | Trên bàn | Món đồ nói gì về một vùng đất |
 |---:|---|---|---|
-| 1 | người thợ xây với chiếc xe đẩy | một viên gạch và một bản danh sách | Biết những tập nào là mở thì đã biết nơi ấy |
-| 2 | kiến trúc sư Weyla | chiếc cốc và chiếc vòng bằng đất sét | Hai nơi là một nếu đi sang rồi đi về được mà không xé rách gì |
-| 3 | thợ may Möbius | kéo và hồ dán | Muốn có nơi mới thì cắt ra, nhân lên hoặc dán lại |
-| 4 | nhà vua | tấm bản đồ nhàu | Có thể hỏi một nơi gồm mấy mảnh |
-| 5 | thủ thư Bernard | chiếc vali da | Có thể hỏi có phải lúc nào cũng chỉ cần hữu hạn tấm thảm |
-| 6 | bưu cục trưởng Edmund | cuốn danh bạ vô tận | Có thể hỏi các điểm tách nhau rõ đến đâu, và danh sách tập mở phải dài đến đâu |
-| 7 | họa sĩ Victor | bức tranh chuyển từ đen sang trắng | Giữa hai vùng đất đóng rời nhau, thường có thể tô màu mà không có cú nhảy nào |
-| 8 | Moore và Cartan | cuốn nhật ký và chiếc rây | Có thể theo dõi cả những chuyến đi mà danh sách 1, 2, 3 không đủ dài để kể |
-| 9 | Alexander, người giữ chìa khóa | một chùm chìa khóa | Các phòng compact thì cả cung điện compact, bao nhiêu phòng cũng được |
-| 10 | Nagata, người làm thước | một chiếc hộp rỗng | Có nơi mang được thước đo, có nơi không |
-| 11 | nhà lữ hành Baire | tấm bản đồ có những sợi chỉ mảnh | Thế giới không có điểm thất lạc thì không thể ghép từ một danh sách phần mỏng |
-| 12 | Ascoli | một cỗ máy bằng đồng thau | Hàm số có thể là một điểm, và hai điều luật cho biết đám đông nào xếp được vào vali |
+| 1 | người thợ xây với chiếc xe đẩy | một viên gạch tròn và một bản danh sách | Biết những tập nào là mở thì đã biết vùng đất ấy |
+| 2 | bà Weyla, kiến trúc sư | chiếc cốc và chiếc vòng bằng đất sét | Hai vùng đất là một nếu đi sang rồi đi về được mà không xé rách gì |
+| 3 | ông Möbius, thợ may | kéo và hồ dán | Muốn có vùng đất mới thì cắt ra, nhân lên hoặc dán lại |
+| 4 | nhà vua | tấm bản đồ nhàu | Hỏi được: vùng đất gồm mấy mảnh? |
+| 5 | ông Bernard, thủ thư | chiếc vali da | Hỏi được: có phải lúc nào vài tấm thảm cũng đủ phủ kín? |
+| 6 | ông Edmund, bưu cục trưởng | một tập của cuốn danh bạ vô tận | Hỏi được: các điểm tách nhau rõ đến đâu, và danh sách tập mở phải dài đến đâu? |
+| 7 | bác Victor, họa sĩ | bức tranh chuyển từ đen sang trắng | Giữa hai phần đất đóng rời nhau, thường có thể tô màu mà không có cú nhảy nào |
+| 8 | ông Moore và ông Cartan | cuốn nhật ký và chiếc rây | Có những chỗ không chuyến đi từng bước 1, 2, 3 nào đến được, nhưng nhật ký hoặc rây vẫn dẫn tới |
+| 9 | ông Alexander, người giữ chìa khóa | ba chiếc chìa khóa | Các phòng compact thì cả cung điện compact, bao nhiêu phòng cũng được |
+| 10 | ông Nagata, thợ làm thước | chiếc hộp có nhãn mới | Có vùng đất mang được thước đo, có vùng đất không |
+| 11 | ông Baire, nhà lữ hành | tấm bản đồ có những sợi chỉ mảnh | Tấm bản đồ không thiếu điểm nào thì không dãy sợi chỉ mảnh nào phủ kín nổi |
+| 12 | ông Ascoli | một cỗ máy bằng đồng | Hàm số có thể là một điểm, và hai điều luật cho biết đám đông nào xếp được vào vali |
 
-Sau chữ "thường" ở dòng 7 là một điều kiện. Nơi ấy phải chuẩn tắc, như cách gọi ở Chương 7: hai tập đóng rời nhau có hai lân cận rời nhau. Một buổi tối thì không đủ để kể hết mọi điều kiện, nhưng họa sĩ Victor không muốn điều kiện của mình bị bỏ quên.
+Sau chữ "thường" ở dòng 7 là một điều kiện. Vùng đất ấy phải chuẩn tắc, như cách gọi ở Chương 6: hai tập đóng rời nhau có hai lân cận rời nhau. Một buổi tối thì không đủ để kể hết mọi điều kiện, nhưng bác Victor không muốn ai quên điều kiện của mình.
 
-## Hộ chiếu cho những nơi chốn
+## Hộ chiếu cho những vùng đất
 
-Giáo sư Abel mang đến một xấp hộ chiếu. Trên hộ chiếu thường có dòng ghi chiều cao. Ông đã gạch dòng ấy đi, vì muốn điền thì phải có thước, và viết vào đó bốn câu hỏi. Nơi này có **liền một mảnh** không, tức là không thể chia trọn nơi ấy thành hai phần mở rời nhau, mà phần nào cũng có điểm? Nơi này có **compact** không, như một chiếc vali đóng được nắp? Nơi này có **Hausdorff** không, để hai điểm nào cũng có hai lân cận không chạm nhau? Và nơi này có **khả metric** không, tức là có một chiếc thước nào đó cho ra đúng các tập mở của nó?
+Giáo sư Abel, người đã cho hai bạn nhỏ ở nhờ, mang đến một xấp hộ chiếu. Trên hộ chiếu thường có dòng ghi chiều cao. Ông đã gạch dòng ấy đi, vì muốn điền thì phải có thước, và viết vào đó bốn câu hỏi. Vùng đất này có **liền một mảnh** không, hay tách được thành hai phần mở rời nhau, phần nào cũng có điểm? Có **compact** không, như một chiếc vali đóng được nắp? Có **Hausdorff** không, để hai điểm nào cũng có hai lân cận không chạm nhau? Và có **khả metric** không, tức là có một chiếc thước nào đó cho ra đúng các tập mở của nó?
 
-| Nơi | Liền một mảnh | Compact | Hausdorff | Khả metric |
+| Vùng đất | Liền một mảnh | Compact | Hausdorff | Khả metric |
 |---|---|---|---|---|
 | đoạn thẳng từ 0 đến 1, kể cả hai đầu | có | có | có | có |
 | cũng đoạn ấy, bỏ hai đầu | có | không | có | có |
 | một chiếc vòng | có | có | có | có |
 | Vương quốc Hữu Tỉ | không | không | có | có |
-| nơi chỉ có hai điểm $a$ và $b$ | có | có | không | không |
+| vùng đất chỉ có hai điểm $a$ và $b$ | có | có | không | không |
 | khối lập phương mà mỗi số thực là một chiều | có | có | có | không |
 | thư viện các máy nhận số từ 0 đến 1 | có | không | có | có |
 
-Vài ô trong bảng có thể đọc ra ngay. Vương quốc Hữu Tỉ rời ra ở căn bậc hai của $2$: một số phân số nằm dưới, số còn lại nằm trên, và không phân số nào đứng đúng ranh giới. Thư viện thì liền một mảnh, vì có thể vặn từ từ cỗ máy này thành bất kỳ cỗ máy nào khác. Thư viện không compact, chiếc đèn ở truyện 12.5 biết rõ điều đó.
+Vài ô trong bảng có thể đọc ra ngay. Vương quốc Hữu Tỉ rời ra ở căn bậc hai của $2$: một số phân số nằm dưới, số còn lại nằm trên, và không phân số nào đứng đúng ranh giới. Thư viện thì dùng độ lệch lớn nhất ở truyện 12.2 làm thước. Thư viện liền một mảnh, vì có thể vặn từ từ cỗ máy này thành bất kỳ cỗ máy nào khác. Nhưng thư viện không compact, chiếc đèn ở truyện 12.5 biết rõ điều đó.
 
-Nơi có hai điểm là trường hợp lạ bé nhất. Ở đó các tập mở là tập rỗng, tập $\{b\}$ và toàn bộ. Lân cận nào của $a$ cũng chứa luôn cả $b$. Vì thế không ai tách được hai điểm ấy ra, và không chiếc thước nào dùng được, bởi có thước thì hai điểm sẽ có khoảng cách, rồi có hai lân cận rời nhau. Khối lập phương là trường hợp ngược lại, lớn đến mức không thước nào lo xuể. Nó compact theo định lý Tychonoff. Nhưng với một điểm trong đó, không danh sách lân cận $1,2,3$ nào là đủ, còn ở nơi có thước thì luôn có một danh sách đủ dùng.
+Vùng đất hai điểm là ví dụ kỳ lạ nhỏ nhất. Cũng như ở truyện 12.3, các tập mở ở đó là tập rỗng, tập $\{a\}$ và toàn bộ. Lân cận nào của $b$ cũng chứa luôn cả $a$. Vì thế không ai tách được hai điểm ấy ra, và không chiếc thước nào dùng được, bởi có thước thì hai điểm sẽ có khoảng cách, rồi có hai lân cận rời nhau. Khối lập phương thì ngược lại, lớn đến mức không thước nào đo xuể. Khối ấy compact theo định lý Tychonoff. Nhưng mỗi lân cận trong đó chỉ nói đến hữu hạn chiều, như người đưa thư ở Chương 9 đã bảo, nên có đánh số lân cận $1,2,3$ mãi cũng không nói hết mọi chiều. Giá có thước thì các lân cận bán kính $1,\frac12,\frac13$, vân vân quanh một điểm đã là một danh sách không bỏ sót gì.
 
-![Hình 2. Sáu nơi trong bảng. Đầu vẽ bằng nét đứt thì không thuộc về nơi ấy. Các phân số được vẽ thành từng hàng, mỗi mẫu số một hàng.](figs/02-vi.svg)
+![Hình 2. Sáu vùng đất trong bảng. Đầu vẽ bằng nét đứt thì không thuộc về vùng đất ấy. Các phân số từ 1 đến 2 được vẽ thành từng hàng, số bên trái là mẫu số. Khối lập phương vắng mặt, vì có quá nhiều chiều để vẽ lên giấy.](figs/02-vi.svg)
 
-**Khi ta uốn một nơi, không ô nào trong bảng thay đổi.** Cả bốn câu hỏi chỉ nói về các tập mở, mà phép đồng phôi thì đưa tập mở thành tập mở, cả lúc đi lẫn lúc về.
+**Khi ta uốn một vùng đất, không ô nào trong bảng thay đổi.** Cả bốn câu hỏi chỉ nói về các tập mở, mà phép đồng phôi thì đưa tập mở thành tập mở, cả lúc đi lẫn lúc về.
 
-## Hai nơi có cùng một hộ chiếu
+## Hai vùng đất có cùng một hộ chiếu
 
-Oliver rất hài lòng. Vậy là hộ chiếu cho biết đó là nơi nào, chỉ cần tra là ra. Rồi cậu nhận thấy đoạn thẳng và chiếc vòng có bốn ô giống hệt nhau.
+Oliver rất hài lòng. Thế là hộ chiếu cho biết đó là vùng đất nào, chỉ cần tra là ra. Rồi cậu nhận thấy đoạn thẳng và chiếc vòng có bốn ô giống hệt nhau.
 
-Phải chăng chúng là cùng một nơi? Ta thử lấy đi một điểm. Nếu điểm ấy nằm bên trong đoạn thẳng thì còn lại hai mảnh. Với chiếc vòng thì lấy điểm nào cũng được, phần còn lại vẫn liền một mảnh, như chuỗi hạt vừa mở móc khóa. Bây giờ giả sử có một phép đồng phôi từ đoạn thẳng đến chiếc vòng. Nó sẽ đưa đoạn thẳng thiếu một điểm thành chiếc vòng thiếu một điểm, và hai mảnh sẽ thành một mảnh. Điều ấy không thể xảy ra. Vậy hai nơi này khác nhau, mà hộ chiếu không hề nhận ra.
+Phải chăng chúng là cùng một vùng đất? Ta thử lấy đi một điểm. Nếu điểm ấy nằm bên trong đoạn thẳng thì còn lại hai mảnh. Với chiếc vòng thì lấy điểm nào cũng được, phần còn lại vẫn liền một mảnh, như chuỗi hạt vừa mở móc khóa. Bây giờ giả sử có một phép đồng phôi từ đoạn thẳng đến chiếc vòng. Nó sẽ đưa đoạn thẳng thiếu một điểm thành chiếc vòng thiếu một điểm, và hai mảnh sẽ thành một mảnh. Điều ấy không thể xảy ra. Hai vùng đất này khác nhau, mà hộ chiếu không hề nhận ra.
 
 ![Hình 3. Thiếu một điểm, đoạn thẳng rời thành hai mảnh. Chiếc vòng vẫn là một mảnh.](figs/03-vi.svg)
 
-Vậy hộ chiếu giống nhau thì chưa chứng tỏ được gì, còn hộ chiếu khác nhau thì chứng tỏ hai nơi khác nhau. Cô bé Alice muốn biết một hộ chiếu hoàn hảo phải có bao nhiêu dòng. Không ai quanh bàn trả lời được cô.
+Hộ chiếu giống nhau thì chưa chứng tỏ được gì, còn hộ chiếu khác nhau thì chứng tỏ hai vùng đất khác nhau. Cô bé Alice muốn biết một hộ chiếu hoàn hảo phải có bao nhiêu dòng. Không ai quanh bàn trả lời được cô.
 
 ## Điều chỉ chiếc thước mới biết
 
-Oliver thấy tội nghiệp cho chiếc thước. Nó biết điều gì mà các món đồ khác không biết?
+Oliver thấy tội nghiệp cho chiếc thước. Thước biết điều gì mà các món đồ khác không biết?
 
-Nó biết độ dài, góc và diện tích. Nhưng còn hai từ nữa cũng thuộc về nó, dù nghe như thể chúng thuộc về nơi chốn. Lấy một con đường ngắn từ $-1$ đến $1$, bỏ hai đầu, rồi đưa mỗi điểm $x$ đến $\frac{x}{1-|x|}$.
+Thước biết độ dài, góc và diện tích. Nhưng còn hai từ nữa cũng thuộc về thước, dù nghe cứ như nói về vùng đất. Lấy một con đường ngắn từ $-1$ đến $1$, bỏ hai đầu, rồi đưa mỗi điểm $x$ đến $\frac{x}{1-|x|}$.
 
 | Điểm trên con đường ngắn | 0 | 0,5 | 0,9 | 0,99 | 0,999 |
 |---|---:|---:|---:|---:|---:|
 | Điểm trên con đường vô tận | 0 | 1 | 9 | 99 | 999 |
 
-Cách đi này đến được mọi điểm của con đường vô tận, và có đường về mà không xé rách gì. Vậy đối với xứ Topolia, con đường ngắn và con đường vô tận là cùng một nơi. Thế nhưng con đường ngắn **bị chặn**, con đường vô tận thì không. Còn các bước $0{,}9$, $0{,}99$, $0{,}999$ chen chúc lại trên con đường ngắn mà không đến đâu cả, vì $1$ không thuộc con đường. Trên con đường vô tận, dãy nào chen chúc lại cũng đến được một nơi, nên con đường vô tận **đầy đủ**, còn con đường ngắn thì không. Cả hai từ đều nói về chiếc thước. Bản thân nơi chốn không biết đến chúng.
+Cách đi này đến được mọi điểm của con đường vô tận, và có đường về mà không xé rách gì. Đối với xứ Topolia, con đường ngắn và con đường vô tận là cùng một vùng đất. Thế nhưng con đường ngắn **bị chặn**, con đường vô tận thì không. Còn các bước $0{,}9$, $0{,}99$, $0{,}999$ dồn lại trên con đường ngắn mà không đến đâu cả, vì $1$ không thuộc con đường. Trên con đường vô tận, dãy nào dồn lại cũng đến được một điểm, nên con đường vô tận **đầy đủ**, còn con đường ngắn thì không. Cả hai từ đều nói về chiếc thước. Vùng đất thì chẳng biết gì về hai từ ấy.
 
 ![Hình 4. Bên trên là con đường ngắn, bên dưới là con đường vô tận. Điểm càng gần đầu đường thì bị đưa đi càng xa.](figs/04-vi.svg)
 
-| Do nơi chốn quyết định | Do chiếc thước quyết định |
+| Do vùng đất quyết định | Do chiếc thước quyết định |
 |---|---|
 | có bao nhiêu mảnh | dài, rộng, lớn bao nhiêu |
 | có compact không | có bị chặn không |
-| một dãy điểm đi đến đâu | dãy nào chen chúc lại cũng đến nơi hay không |
+| một dãy điểm cho trước đi đến đâu, nếu có đến | có phải dãy nào dồn lại cũng phải đến một điểm không |
 | có chiếc thước nào hợp không | chọn chiếc nào trong số các thước hợp ấy |
 
 ## Một cuộn dây
 
-Alice có một cuộn dây. Hễ lý do của món đồ này cần đến món đồ kia, cô lại buộc hai món với nhau.
+Alice có một cuộn dây. Hễ giải thích món này mà phải nhờ đến món kia, cô lại buộc hai món với nhau.
 
-Cô bắt đầu từ cỗ máy của ông Ascoli. Chiếc vali đựng máy đóng được là vì cung điện gồm những phòng compact cũng compact, nên có một sợi dây chạy đến chùm chìa khóa. Muốn hiểu chùm chìa khóa thì phải biết nhân các nơi với nhau, thế là có một sợi dây chạy đến chiếc kéo. Phải biết chiếc vali. Và phải có chiếc rây, vì chứng minh ngắn nhất của định lý Tychonoff hứng mọi chuyến đi bằng những chiếc rây mịn nhất, gọi là siêu lọc. Cắt đứt một trong những sợi dây ấy thì chứng minh không còn đứng vững, và nắp vali bật ra.
+Cô bắt đầu từ cỗ máy của ông Ascoli. Chiếc vali đựng máy đóng được là vì cung điện gồm những phòng compact cũng compact, nên có một sợi dây chạy đến chùm chìa khóa. Muốn hiểu chùm chìa khóa thì phải biết nhân các vùng đất với nhau, thế là có một sợi dây chạy đến chiếc kéo. Phải biết chiếc vali. Và phải có chiếc rây, vì chứng minh ngắn nhất của định lý Tychonoff hứng mọi chuyến đi bằng những chiếc rây mịn nhất, gọi là siêu lọc. Cắt đứt một trong những sợi dây ấy thì định lý vẫn đúng, nhưng chứng minh này đổ, và phải tìm một chứng minh khác. Với các máy nhận số từ 0 đến 1, truyện 12.5 có một chứng minh không cần chìa khóa, chỉ cần giấy kẻ ô.
 
-Chiếc hộp của Nagata cũng có dây buộc. Có thể ghép một chiếc thước từ thật nhiều bức tranh của Victor, và Victor vẽ được là vì các vùng đất đóng rời nhau có những lân cận mà Chương 6 kiểm tra. Viên gạch và chiếc vòng đất sét thì không được buộc sợi nào, vì mọi thứ khác đều đứng trên chúng.
+Chiếc hộp của ông Nagata cũng có dây buộc. Có thể ghép một chiếc thước từ thật nhiều bức tranh của bác Victor, và bác vẽ được là vì các phần đất đóng rời nhau có những lân cận mà Chương 6 kiểm tra. Tấm bản đồ của ông Baire có hai sợi, vì định lý của ông có hai cách chứng minh, một cách dùng thước, một cách dùng những căn phòng compact. Bản đồ của nhà vua thì buộc vào cỗ máy, vì ở truyện 12.4, con đường nối hai cỗ máy là một đường cong uốn dần thành đường cong khác. Viên gạch và chiếc vòng đất sét không buộc vào món nào trên bàn, vì mọi thứ khác đều đứng trên hai món ấy.
 
 ![Hình 5. Những sợi dây trên bàn. Các sợi màu cam giữ cho định lý Ascoli đứng vững, các sợi nét chấm thòng ra ngoài mép bàn.](figs/05-vi.svg)
 
@@ -124,15 +124,15 @@ Có những sợi dây dài hơn cả chiếc bàn. Alice tìm mép tấm bản 
 
 ![Hình 7. Cả tập truyện trong sáu bước.](figs/07-vi.svg)
 
-Chín giờ kém mười lăm, nhà vua vẫn chưa có câu trả lời. Cuối cùng Oliver là người trả lời, và cậu quên cả nhìn chiếc thước. Ta nói được nơi ấy có mấy mảnh, và còn mấy mảnh khi thiếu đi một điểm. Ta nói được nó có xếp vào vali được không, các điểm của nó có tách nhau ra được không, những con đường trong đó đi đến đâu, và ở đó có chiếc thước nào sống nổi không. Ta không nói được nó to chừng nào. Và ai uốn cong nó cũng không làm thay đổi một câu trả lời nào trong số ấy.
+Chín giờ kém mười lăm, nhà vua vẫn chưa có câu trả lời. Cuối cùng Oliver là người trả lời, và cậu quên cả nhìn chiếc thước. Ta nói được vùng đất ấy có mấy mảnh, và còn mấy mảnh khi thiếu đi một điểm. Ta nói được vùng đất có xếp vào vali được không, các điểm ở đó có tách nhau ra được không, những con đường trong đó đi đến đâu, và ở đó có dùng được chiếc thước nào không. Ta không nói được vùng đất to chừng nào. Và ai có uốn cong vùng đất thì cũng không làm thay đổi một câu trả lời nào trong số ấy.
 
-Nhà vua xin cậu nói lại lần nữa, chậm hơn, để viên thư ký kịp ghi.
+Nhà vua bảo cậu nói lại lần nữa, chậm hơn, vì ngài đang ghi.
 
-Rồi mọi người đi bộ ra ga. Möbius đã buộc quanh hành lý một dải giấy chỉ có một mặt. Con mèo Euclid ngủ trong chiếc giỏ trên cùng và không chào tạm biệt ai cả. Cửa sổ toa tàu cứ mở lên lại sập xuống, cho đến khi Oliver chống chiếc thước của cậu vào. Chiếc thước dài vừa khít.
+Rồi mọi người đi bộ ra ga. Ông Möbius đã buộc quanh hành lý một dải giấy chỉ có một mặt. Con mèo Euclid ngủ trong chiếc giỏ trên cùng và không chào tạm biệt ai cả. Cửa sổ toa tàu cứ mở lên lại sập xuống, cho đến khi Oliver chống chiếc thước của cậu vào. Chiếc thước dài vừa khít.
 
-Hai bạn nhoài ra vẫy tay. Người thợ xây khuất trước tiên, rồi đến Weyla, rồi đến chùm chìa khóa của Alexander, thứ còn lấp lánh lâu nhất. Quảng trường chỉ còn bé bằng con tem. Nhưng "bé" là từ của những chiếc thước. Mọi điều hai bạn biết về quảng trường vẫn đúng nguyên. Nó liền một mảnh. Nó xếp vừa vào chiếc vali. Và hai người bất kỳ ở đó đều có đủ chỗ để đứng tách nhau ra, vậy mà họ đứng cạnh nhau.
+Hai bạn nhoài ra vẫy tay. Người thợ xây khuất trước tiên, rồi đến bà Weyla, rồi đến chùm chìa khóa của ông Alexander, thứ còn lấp lánh lâu nhất. Quảng trường chỉ còn bé bằng con tem. Nhưng "bé" là từ của những chiếc thước. Mọi điều hai bạn biết về quảng trường vẫn đúng nguyên. Quảng trường liền một mảnh, và xếp vừa vào chiếc vali. Hai người nào ở đó cũng có thể đứng tách nhau ra, mà chẳng ai làm thế.
 
-![Hình 8. Chiếc thước chống cửa sổ. Quảng trường nhỏ dần đi mà vẫn là nơi ấy.](figs/08-vi.svg)
+![Hình 8. Chiếc thước chống cửa sổ. Xa phía sau là quảng trường còn sáng đèn.](figs/08-vi.svg)
 
 ::: {.verse}
 **Nhìn qua cửa sổ toa tàu**
@@ -140,10 +140,10 @@ Hai bạn nhoài ra vẫy tay. Người thợ xây khuất trước tiên, rồi
 | Quảng trường nhỏ lại dần dần,
 | Bằng đồng xu, hạt đỗ, gần như không.
 | Nhà vua còn đốm đèn lồng
-| Vẫn đưa tay vẫy theo vòng bánh quay.
+| Vẫn giơ cao giữa chốn đông vẫy tay.
 |
 | Thước kêu: "Sắp mất rồi này!"
-| Mà không cầu gãy, chẳng cây nào rời.
+| Mà không cầu gãy, lá cây chẳng rời.
 | Một vùng vẫn một vùng thôi,
 | Dù tàu đi mãi tới nơi cuối trời.
 :::
@@ -169,19 +169,19 @@ Lý do của mệnh đề thứ nhất gói trong một câu: cả bốn từ đ
 | Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
 | Tính chất tô pô | Hộ chiếu không có dòng ghi chiều cao | Nói điều gì vẫn đúng sau khi uốn |
-| Những ô khác nhau | Hai cuốn hộ chiếu đặt cạnh nhau | Chứng minh hai nơi khác nhau |
+| Những ô khác nhau | Hai cuốn hộ chiếu đặt cạnh nhau | Chứng minh hai vùng đất khác nhau |
 | Bỏ đi một điểm | Đoạn thẳng bị cắt và chuỗi hạt mở móc | Tìm chỗ khác nhau mà hộ chiếu bỏ sót |
 | Bị chặn, đầy đủ | Con đường ngắn hóa thành vô tận | Nhớ những từ nào cần đến thước |
 | Dây nối giữa các ý tưởng | Bản đồ tàu điện ngầm | Thấy một chứng minh dựa vào đâu |
 
 ## Thử nghĩ xem
 
-1. Hãy điền hộ chiếu cho các số $1,2,3,\dots$, nếu mọi tập gồm những số ấy đều mở. So sánh với hộ chiếu của các phân số. Đó có phải là cùng một nơi không?
-2. Hình số tám gồm hai chiếc vòng chạm nhau tại một điểm. Nó có phải cùng một nơi với một chiếc vòng không?
+1. Hãy điền hộ chiếu cho các số $1,2,3,\dots$, nếu mọi tập gồm những số ấy đều mở. So sánh với hộ chiếu của các phân số. Đó có phải là cùng một vùng đất không?
+2. Hình số tám gồm hai chiếc vòng chạm nhau tại một điểm. Hình ấy và một chiếc vòng có phải cùng một vùng đất không?
 3. Bỏ đi một điểm thì có phân biệt được đường thẳng với mặt phẳng không? Còn mặt phẳng với không gian ta đang sống thì sao?
 
 ::: {.answers}
-**Lời giải.** 1. Liền một mảnh: không, mỗi số tự làm một mảnh. Compact: không, vì có thể phủ mỗi số bằng một tấm thảm nhỏ riêng, và khi ấy không bỏ bớt được tấm nào. Hausdorff: có. Khả metric: có, với khoảng cách thông thường. Các ô này giống hệt của các phân số. Nhưng với các số $1,2,3$, một điểm đứng riêng là một tập mở, còn với các phân số thì không, vì lúc nào cũng có những phân số khác ở sát bên. Vậy đó là hai nơi khác nhau. 2. Không. Bỏ đi điểm mà hai chiếc vòng chạm nhau thì còn lại hai mảnh. Trên một chiếc vòng, không điểm nào làm được như thế. 3. Đường thẳng rời thành hai mảnh, còn mặt phẳng thiếu một điểm vẫn liền một mảnh, nên chúng khác nhau. Không gian thiếu một điểm cũng liền một mảnh, nên với mặt phẳng và không gian thì mẹo này không giúp được. Hai nơi ấy cũng khác nhau, nhưng muốn thấy điều đó thì cần những vòng dây của tô pô đại số và những thứ tương tự ở số chiều cao hơn.
+**Lời giải.** 1. Liền một mảnh: không, mỗi số tự làm một mảnh. Compact: không, vì có thể phủ mỗi số bằng một tấm thảm nhỏ riêng, và khi ấy không bỏ bớt được tấm nào. Hausdorff: có. Khả metric: có, với khoảng cách thông thường. Các ô này giống hệt của các phân số. Nhưng với các số $1,2,3$, một điểm đứng riêng là một tập mở, còn với các phân số thì không, vì lúc nào cũng có những phân số khác ở sát bên. Đó là hai vùng đất khác nhau. 2. Không. Bỏ đi điểm mà hai chiếc vòng chạm nhau thì còn lại hai mảnh. Trên một chiếc vòng, không điểm nào làm được như thế. 3. Đường thẳng rời thành hai mảnh, còn mặt phẳng thiếu một điểm vẫn liền một mảnh, nên chúng khác nhau. Không gian thiếu một điểm cũng liền một mảnh, nên với mặt phẳng và không gian thì mẹo này không giúp được. Hai vùng đất ấy cũng khác nhau, nhưng muốn thấy điều đó thì cần những vòng dây của tô pô đại số và những thứ tương tự ở số chiều cao hơn.
 :::
 
 ## Ghi chú lịch sử
