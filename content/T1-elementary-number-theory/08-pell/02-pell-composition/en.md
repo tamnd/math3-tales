@@ -44,7 +44,7 @@ $$(x+y\sqrt d)(u+v\sqrt d)=(xu+d\,yv)+(xv+yu)\sqrt d$$
 
 The new large side is long times long, plus $d$ times short times short. The new small side is what the two crosswise products give together. This way to make a new pair is called **composition**. For $(3,\ 2)$ and $(17,\ 12)$ it gives $(51+48,\ 36+34)=(99,\ 70)$, and indeed $9801=9800+1$.
 
-One thing the notary would not allow. A pair for two fields cannot marry a pair for three fields. If $\sqrt2$ meets $\sqrt3$, that makes $\sqrt6$, and there is no place for it in either house.
+One thing the notary would not allow. A pair for two fields cannot marry a pair for three fields. If $\sqrt2$ meets $\sqrt3$, that makes $\sqrt6$, because the square of the product is $2\cdot3$. There is no place for $\sqrt6$ in either house.
 
 ::: {.verse}
 **The Wedding of the Fields**
@@ -54,22 +54,22 @@ One thing the notary would not allow. A pair for two fields cannot marry a pair 
 | The first field had a muddy look,
 |     The second field had mice.
 |
-| "Take long times long," she told the pair,
-|     "And short times short, twice over.
-| That is the long side of your heir,
-|     With pear trees and with clover.
+| "Take long times long," she told them both,
+|     "Add short times short, twice taken.
+| That's the long side. Upon my oath,
+|     I never was mistaken.
 |
 | Then cross the two, the long with short,
-|     And add what comes of it."
+|     And add, to get the other."
 | The child was of the proper sort:
-|     One tile too large to fit.
+|     One tile too large, like mother.
 :::
 
 ## Ask the mirror
 
-Three children have now turned out well. But three good children are no reason why the fourth should be good. Why must the child of two answers be an answer?
+Two children have now turned out well, but that is no reason why the next one should. Why must the child of two answers be an answer?
 
-Each number $x+y\sqrt d$ has a partner in which only the sign in the middle is changed, $x-y\sqrt d$. It is called its **conjugate**, and we may think of it as its picture in a mirror. A number times its mirror picture is $x^2-d\,y^2$, which is the miss. In this role the miss has a name of its own, the **norm** of $x+y\sqrt d$.
+Each number $x+y\sqrt d$ has a partner in which only the sign in the middle is changed, $x-y\sqrt d$. It is called its **conjugate**, and we may think of it as its picture in a mirror. A number times its mirror picture is $x^2-d\,y^2$, which is the miss. When one speaks of the number $x+y\sqrt d$, the miss is also called its **norm**.
 
 Now look at what the mirror does to a product. Oliver was sure that it would spoil everything, and he worked out $(3-2\sqrt2)^2$ to show it. In the part with two roots, minus times minus gives plus, so the $8$ stays an $8$. The two crosswise parts have one minus each. The result is $17-12\sqrt2$, which is the mirror picture of $17+12\sqrt2$. It comes to the same whether we first multiply and then look in the mirror, or first look in the mirror and then multiply. And nothing in this was special to $3$ and $2$.
 
@@ -79,7 +79,7 @@ That is the whole reason. Write $A$ and $B$ for the two numbers and $A'$ and $B'
 
 $$(AB)(A'B')=(AA')(BB')$$
 
-and this is the miss of $A$ times the miss of $B$. **Misses multiply.** If both parents have the miss $1$, the child has the miss $1\cdot1=1$. There is no luck in it.
+and this is the miss of $A$ times the miss of $B$. **Misses multiply.** If both parents have the miss $1$, the child has the miss $1\cdot1=1$.
 
 ## One step up, one step down
 
@@ -89,13 +89,13 @@ So one answer is a staircase. Start from the trivial pair $(1,\ 0)$, which stand
 
 Oliver thought that such a staircase could only go up. But the number $3+2\sqrt2$ times its mirror picture is $1$. Therefore a multiplication by $3-2\sqrt2$ takes back exactly what a multiplication by $3+2\sqrt2$ has done. From $(17,\ 12)$ it leads down to $(3,\ 2)$, from there to $(1,\ 0)$, and even one step further, to $(3,\ -2)$, a field with a side that no surveyor has ever met.
 
-We know this pattern from the remainders in the first chapter of this volume. Two answers have a product that is again an answer. One answer, $(1,\ 0)$, changes nothing. Each answer has a partner that undoes it. Such a collection is called a **group**. The undoing needs the miss $1$. If the miss were $5$, then number times mirror picture would be $5$, and to come back we should have to divide by $5$, which makes fractions of the fields.
+Two answers have a product that is again an answer. One answer, $(1,\ 0)$, changes nothing. Each answer has a partner that undoes it. Such a collection is called a **group**. The remainders on division by $5$ are another one, if one adds them: $0$ changes nothing, and $3$ undoes $2$. For our pairs the undoing needs the miss $1$. If the miss were $5$, then number times mirror picture would be $5$, and to come back we should have to divide by $5$. The sides might then no longer be whole.
 
 ## What to do with an almost
 
 Now the second line on the door. For eighty-three fields there was the pair $(9,\ 1)$. It has the miss $81-83=-2$, and that is why somebody had written "almost". A true answer it is not. But misses multiply, so let it marry itself. The child is $(81+83,\ 9+9)=(164,\ 18)$, and its miss must be $(-2)\cdot(-2)=4$.
 
-Four is no better than minus two, one might think. Yet both sides of the child are even numbers. Cut them in half, and the miss, which is made of squares, becomes a quarter of what it was. The pair is $(82,\ 9)$, and its miss is $1$. We can test it: $6724=6723+1$. Alice wiped away the word "almost".
+Both sides of the child are even numbers. Cut them in half, and the miss, which is made of squares, becomes a quarter of what it was. The pair is $(82,\ 9)$, and its miss is $1$. We can test it: $6724=6723+1$. Alice wiped away the word "almost".
 
 A pair that is nearly right is worth keeping, then. A miss of $-1$ needs one wedding: $(-1)\cdot(-1)=1$. A miss of $2$ or $-2$ needs one wedding and one cut, and the cut always succeeds. The new large side is $x^2+d\,y^2$. Since $d\,y^2$ differs from $x^2$ by $2$, this is $2x^2$ and $2$ more or less, so it is even, and the new small side $2xy$ is even too.
 
@@ -103,15 +103,16 @@ A pair that is nearly right is worth keeping, then. A miss of $-1$ needs one wed
 |---:|---:|---:|---:|---:|---|
 | 2 | $(1,\ 1)$ | −1 | $(3,\ 2)$ | 1 | finished |
 | 83 | $(9,\ 1)$ | −2 | $(164,\ 18)$ | 4 | half of it: $(82,\ 9)$ |
-| 61 | $(8,\ 1)$ | 3 | $(125,\ 16)$ | 9 | thirds of metres |
+| 6 | $(3,\ 1)$ | 3 | $(15,\ 6)$ | 9 | a third of it: $(5,\ 2)$ |
+| 61 | $(8,\ 1)$ | 3 | $(125,\ 16)$ | 9 | sides with thirds of a metre |
 
-The last row is the third line on the door. For sixty-one the nearest small pair is $(8,\ 1)$ with the miss $64-61=3$. Its child has the miss $9$. To bring $9$ down to $1$ we should have to divide both sides by three, and $125$ cannot be divided by three. The notary read the will aloud once more. It said "whole metres" both times.
+The last row is the third line on the door. For sixty-one the nearest small pair is $(8,\ 1)$ with the miss $64-61=3$. Its child has the miss $9$. To bring $9$ down to $1$ we should have to divide both sides by three. For six fields that goes well, as the row above it shows: $25=24+1$. But $125$ cannot be divided by three. With a miss of $3$ one has to try, and for sixty-one it fails.
 
 ![Figure 4. Three pairs marry themselves. Two of the children can be saved, and the third has sides that do not divide by 3.](figs/04-en.svg)
 
 ## Twice as many digits
 
-What is a daughter good for if one has no farm to win? In the last tale the fraction $x/y$ lay close to $\sqrt d$. So let $(3,\ 2)$ marry itself, then let the child marry itself, and so on, and each time write down the fraction. The thick digits agree with $\sqrt2$, which begins $1.41421356237309$.
+In the last tale the fraction $x/y$ lay close to $\sqrt d$. So let $(3,\ 2)$ marry itself, then let the child marry itself, and so on, and each time write down the fraction. The thick digits agree with $\sqrt2$, which begins $1.41421356237309$.
 
 | Pair | Fraction as a decimal | Correct digits |
 |---:|---|---:|
@@ -120,11 +121,11 @@ What is a daughter good for if one has no farm to win? In the last tale the frac
 | $(577,\ 408)$ | **1.41421**5686 | 6 |
 | $(665{,}857,\ 470{,}832)$ | **1.41421356237**4689 | 12 |
 
-Three weddings, twelve correct digits. Each wedding about doubles their number, and the reason is in the sides. The error of a fraction $x/y$ was about $1$ divided by $2\sqrt2\,y^2$. The daughter's small side is $2xy$, which is itself about $2\sqrt2\,y^2$. So the new small side is about as large as the old error is small, and in the new error it is squared once more. An error of a thousandth becomes less than a millionth.
+Each wedding about doubles the number of correct digits. The error of a fraction $x/y$ was about $1$ divided by $2\sqrt2\,y^2$. For $(17,\ 12)$ that is about $1/407$. Its daughter has the small side $2\cdot17\cdot12=408$. That is no accident: $2xy$ is about $2\sqrt2\,y^2$, because $x$ is about $\sqrt2\,y$. Now the daughter's own error is $1$ divided by $2\sqrt2\cdot408^2$, so it is smaller than $1/408^2$. One part in about four hundred has become less than one part in four hundred times four hundred. That is what twice as many digits means.
 
 ![Figure 5. The number of correct digits after each wedding. It grows about twofold.](figs/05-en.svg)
 
-There is an old rule hidden here. The fraction of the daughter is $(x^2+2y^2)/(2xy)$, and that is the number half-way between $x/y$ and $2y/x$. From $\tfrac32$ and $\tfrac43$ one gets $\tfrac{17}{12}$. If one of the two is a little larger than the root, the other is a little smaller, and the middle is much better than both. People who had to stretch a rope across an altar knew that $577/408$ is good enough for a rope, more than two thousand years ago.
+There is an old rule hidden here. The fraction of the daughter is $(x^2+2y^2)/(2xy)$, and that is the number half-way between $x/y$ and $2y/x$, since $x^2/(2xy)$ is half of the first and $2y^2/(2xy)$ is half of the second. From $\tfrac32$ and $\tfrac43$ one gets $\tfrac{17}{12}$. If one of the two is a little larger than the root, the other is a little smaller, and the middle is much better than both. The next one, $577/408$, is hidden in rules for building altars that are more than two thousand years old.
 
 ## The road so far
 
@@ -142,16 +143,16 @@ The notary closed her umbrella and entered the day's weddings under the weather.
 |
 | The mirror tells the reason why:
 | First turn the sign, then multiply,
-| Or multiply and turn it then.
-| It comes to just the same again.
+| Or multiply, then turn it round:
+| The selfsame number will be found.
 |
 | A miss of two can still be cured.
-| A miss of three must be endured.
+| With three the cure is not assured.
 | But where, for sixty-one, to start?
 | To find a first pair is the art.
 :::
 
-And that was where the third line remained, a bright patch of wood with nothing on it. From one answer for sixty-one the whole staircase would follow. But a staircase needs a lowest step, and nobody can marry a pair that has not been found. Is there a place where the first pairs are kept?
+And that was where the third line remained, a bright patch of wood with nothing on it. From one answer for sixty-one the whole staircase would follow, but nobody can marry a pair that has not been found. Is there a place where the first pairs are kept?
 
 ## The mathematical secret
 
@@ -175,7 +176,7 @@ How to read the signs: $\alpha$ and $\beta$, alpha and beta, are short names for
 | Composition | A box with four parts, and in one of them the root is gone | Make a new answer from two old ones |
 | The conjugate | A mirror that changes one sign | See why misses multiply |
 | The group of answers | A staircase that one can also go down | Go from one answer to the next and back |
-| Repair | Marry an almost to itself, then cut it in half | Use misses of $-1$, $2$ and $-2$ |
+| Repair | Marry an almost to itself, then cut it in half | Use misses of $-1$, $2$ and $-2$, and sometimes others |
 
 ## Think about it
 
@@ -193,6 +194,6 @@ How to read the signs: $\alpha$ and $\beta$, alpha and beta, are short names for
 
 *Source: MacTutor, "Pell's equation" and "Brahmagupta".*
 
-**A root made of rope.** Older still are the Sulbasutras, Indian rules for laying out altars with ropes and pegs. Two of them tell how to get the diagonal of a square: "Increase a unit length by its third and this third by its own fourth less the thirty-fourth part of that fourth." Work it out, and it is $1+\tfrac13+\tfrac1{12}-\tfrac1{408}$, which is $577/408$. That is the third fraction of our table. The books do not say how it was found. The first two steps, by the way, end at $17/12$, so perhaps somebody already knew the mother.
+**A root made of rope.** Older still are the Sulbasutras, Indian rules for laying out altars with ropes and pegs. Two of them tell how to get the diagonal of a square: "Increase a unit length by its third and this third by its own fourth less the thirty-fourth part of that fourth." Work it out, and it is $1+\tfrac13+\tfrac1{12}-\tfrac1{408}$, which is $577/408$. That is the third fraction of our table. The books do not say how it was found. The first two steps, by the way, end at $17/12$, so perhaps that fraction was known first.
 
 *Source: MacTutor, "The Indian Sulbasutras".*

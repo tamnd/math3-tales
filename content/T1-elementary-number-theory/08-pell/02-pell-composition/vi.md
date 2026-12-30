@@ -7,7 +7,7 @@ by: "Nhật ký của bà công chứng viên, ở mục Thời tiết"
 
 Đêm qua có ai đó đã làm tính trên cánh cửa nhà kho. Đó là người cháu thứ hai. Anh không ngủ được nên để lại ba dòng phấn. Dòng thứ nhất nói về hai thửa ruộng, ghi $(3;\ 2)$ và $(17;\ 12)$. Dòng thứ hai nói về tám mươi ba thửa, ghi $(9;\ 1)$, bên cạnh là chữ "suýt". Dòng thứ ba nói về sáu mươi mốt thửa, nhưng ở đó không còn đọc được gì, vì viết rồi xóa nhiều đến nỗi mặt gỗ đã bóng lên.
 
-Alice đặt ngón tay lên dòng thứ nhất. Một cặp $(x;\ y)$ là đáp số cho hai thửa ruộng nếu $x^2-2y^2=1$, nghĩa là hình vuông lớn hơn hai hình vuông nhỏ gộp lại đúng một mét vuông. Cặp $(3;\ 2)$ cô bé phải tìm cả buổi sáng. Còn cặp $(17;\ 12)$ thì chẳng ai gọi cũng đến. Trông chúng giống hệt hai mẹ con.
+Alice đặt ngón tay lên dòng thứ nhất. Một cặp $(x;\ y)$ là đáp số cho hai thửa ruộng nếu $x^2-2y^2=1$, nghĩa là hình vuông lớn hơn hai hình vuông nhỏ gộp lại đúng một mét vuông. Cặp $(3;\ 2)$ cô phải tìm cả buổi sáng. Còn cặp $(17;\ 12)$ thì chẳng ai gọi cũng đến. Trông chúng giống hệt hai mẹ con.
 
 Đáp số mà cũng có con được ư? Nếu được, chỉ cần một cặp tốt cho số sáu mươi mốt là sẽ có bao nhiêu cặp tùy thích.
 
@@ -32,7 +32,7 @@ Trước tiên hãy cho $(3;\ 2)$ cưới chính nó. Ta cần diện tích củ
 
 ![Hình 1. Hình vuông cạnh 3 + 2√2 chia thành bốn phần. Ở phần màu cam, hai căn gặp nhau và căn biến mất: 2√2 nhân 2√2 bằng 8.](figs/01-vi.svg)
 
-Bốn phần là $9$, $6\sqrt2$, $6\sqrt2$ và $8$. Phần đáng nhìn là phần cuối. Ở đó $\sqrt2$ gặp $\sqrt2$, thành $2$, nên diện tích lại là một số nguyên. Giờ gom số nguyên với số nguyên, căn với căn:
+Bốn phần là $9$, $6\sqrt2$, $6\sqrt2$ và $8$. Hãy nhìn phần cuối. Ở đó $\sqrt2$ gặp $\sqrt2$, thành $2$, nên diện tích lại là một số nguyên. Giờ gom số nguyên với số nguyên, căn với căn:
 
 $$(3+2\sqrt2)^2=(9+8)+(6+6)\sqrt2=17+12\sqrt2$$
 
@@ -44,7 +44,7 @@ $$(x+y\sqrt d)(u+v\sqrt d)=(xu+d\,yv)+(xv+yu)\sqrt d$$
 
 Cạnh lớn mới bằng dài nhân dài, cộng với $d$ lần ngắn nhân ngắn. Cạnh nhỏ mới là tổng của hai tích nhân chéo. Cách tạo ra cặp mới này gọi là **phép hợp thành**. Với $(3;\ 2)$ và $(17;\ 12)$, nó cho $(51+48;\ 36+34)=(99;\ 70)$, và quả nhiên $9801=9800+1$.
 
-Có một điều bà công chứng viên không cho phép. Một cặp của hai thửa ruộng không cưới được một cặp của ba thửa ruộng. Nếu $\sqrt2$ gặp $\sqrt3$ thì thành $\sqrt6$, mà nhà nào cũng không có chỗ cho nó.
+Có một điều bà công chứng viên không cho phép. Một cặp của hai thửa ruộng không cưới được một cặp của ba thửa ruộng. Nếu $\sqrt2$ gặp $\sqrt3$ thì thành $\sqrt6$, vì bình phương của tích ấy là $2\cdot3$. Mà $\sqrt6$ thì nhà nào cũng không có chỗ chứa.
 
 ::: {.verse}
 **Đám cưới hai thửa ruộng**
@@ -52,7 +52,7 @@ Có một điều bà công chứng viên không cho phép. Một cặp của ha
 | Bà cầm ô đứng giữa,
 | Đọc lời thề hai lần.
 | Chú rể còn dính cỏ,
-| Cô dâu lấm bùn chân.
+| Cô dâu bùn lấm chân.
 |
 | "Dài nhân dài, ghi lấy.
 | Ngắn nhân ngắn, gấp đôi.
@@ -67,9 +67,9 @@ Có một điều bà công chứng viên không cho phép. Một cặp của ha
 
 ## Hỏi chiếc gương
 
-Đã có ba đứa con ngoan. Nhưng ba đứa ngoan chưa phải là lý do để đứa thứ tư cũng ngoan. Vì sao con của hai đáp số nhất định là một đáp số?
+Đã có hai đứa con ngoan, nhưng thế chưa đủ để tin rằng đứa sau cũng ngoan. Vì sao con của hai đáp số nhất định là một đáp số?
 
-Mỗi số $x+y\sqrt d$ có một bạn đi kèm, chỉ khác ở dấu đứng giữa: $x-y\sqrt d$. Bạn ấy gọi là **số liên hợp** của nó, và ta có thể coi đó là hình của nó trong gương. Một số nhân với hình trong gương của mình thì được $x^2-d\,y^2$, chính là độ lệch. Trong vai này, độ lệch có một tên riêng là **chuẩn** của $x+y\sqrt d$.
+Mỗi số $x+y\sqrt d$ có một bạn đi kèm, chỉ khác ở dấu đứng giữa: $x-y\sqrt d$. Bạn ấy gọi là **số liên hợp** của nó, và ta có thể coi đó là hình của nó trong gương. Một số nhân với hình trong gương của mình thì được $x^2-d\,y^2$, chính là độ lệch. Khi nói về số $x+y\sqrt d$, người ta gọi độ lệch là **chuẩn** của nó.
 
 Giờ hãy xem gương làm gì với một phép nhân. Oliver tin chắc gương sẽ làm hỏng hết, và cậu tính $(3-2\sqrt2)^2$ để cho mọi người thấy. Ở phần có hai căn, trừ nhân trừ thành cộng, nên số $8$ vẫn là $8$. Hai phần nhân chéo thì mỗi phần mang một dấu trừ. Kết quả là $17-12\sqrt2$, đúng là hình trong gương của $17+12\sqrt2$. Nhân trước rồi soi gương, hay soi gương trước rồi nhân, cũng đến cùng một chỗ. Và trong phép tính ấy, số $3$ và số $2$ chẳng có gì đặc biệt.
 
@@ -79,7 +79,7 @@ Lý do chỉ có thế. Gọi hai số là $A$ và $B$, hình trong gương củ
 
 $$(AB)(A'B')=(AA')(BB')$$
 
-tức là độ lệch của $A$ nhân với độ lệch của $B$. **Độ lệch thì nhân với nhau.** Nếu bố và mẹ đều có độ lệch $1$ thì con có độ lệch $1\cdot1=1$. Không có may rủi gì ở đây.
+tức là độ lệch của $A$ nhân với độ lệch của $B$. **Độ lệch thì nhân với nhau.** Nếu bố và mẹ đều có độ lệch $1$ thì con có độ lệch $1\cdot1=1$.
 
 ## Một bậc lên, một bậc xuống
 
@@ -89,13 +89,13 @@ Thế là một đáp số cũng là cả một cầu thang. Bắt đầu từ c
 
 Oliver tưởng cầu thang ấy chỉ có lên. Nhưng $3+2\sqrt2$ nhân với hình trong gương của nó thì bằng $1$. Vì vậy, phép nhân với $3-2\sqrt2$ gỡ đi đúng những gì phép nhân với $3+2\sqrt2$ đã làm. Từ $(17;\ 12)$ nó đưa xuống $(3;\ 2)$, từ đó xuống $(1;\ 0)$, rồi xuống thêm một bậc nữa, tới $(3;\ -2)$, một thửa ruộng có cạnh mà chưa người đo đất nào từng gặp.
 
-Ta đã thấy kiểu này ở các số dư trong chương đầu của tập sách. Hai đáp số nhân với nhau lại được một đáp số. Có một đáp số, $(1;\ 0)$, không làm thay đổi gì. Mỗi đáp số có một bạn gỡ được việc nó làm. Một tập hợp như thế gọi là **nhóm**. Muốn gỡ được thì độ lệch phải bằng $1$. Nếu độ lệch bằng $5$ thì số nhân với hình trong gương được $5$, và muốn quay về ta phải chia cho $5$, ruộng sẽ thành phân số.
+Hai đáp số nhân với nhau lại được một đáp số. Có một đáp số, $(1;\ 0)$, không làm thay đổi gì. Đáp số nào cũng có một bạn đưa ta về chỗ cũ. Một tập hợp như thế gọi là **nhóm**. Các số dư khi chia cho $5$ cũng là một nhóm, nếu ta cộng chúng: $0$ không làm thay đổi gì, còn $3$ đưa $2$ về chỗ cũ. Với các cặp của ta, muốn quay về được thì độ lệch phải bằng $1$. Nếu độ lệch bằng $5$ thì số nhân với hình trong gương được $5$, muốn quay về ta phải chia cho $5$, và các cạnh có thể không còn là số nguyên.
 
 ## Làm gì với một cặp suýt đúng
 
 Giờ đến dòng thứ hai trên cửa. Với tám mươi ba thửa ruộng, ở đó có cặp $(9;\ 1)$. Độ lệch của nó là $81-83=-2$, vì thế mới có chữ "suýt". Nó không phải là đáp số. Nhưng độ lệch thì nhân với nhau, vậy cứ cho nó cưới chính nó xem sao. Đứa con là $(81+83;\ 9+9)=(164;\ 18)$, và độ lệch phải là $(-2)\cdot(-2)=4$.
 
-Có thể bạn nghĩ $4$ thì hơn gì $-2$. Thế nhưng cả hai cạnh của đứa con đều là số chẵn. Cắt đôi mỗi cạnh, thì độ lệch, vốn làm bằng các bình phương, chỉ còn một phần tư. Ta được cặp $(82;\ 9)$ với độ lệch $1$. Thử lại nhé: $6724=6723+1$. Alice lau chữ "suýt" đi.
+Cả hai cạnh của đứa con đều là số chẵn. Cắt đôi mỗi cạnh, thì độ lệch, vốn làm bằng các bình phương, chỉ còn một phần tư. Ta được cặp $(82;\ 9)$ với độ lệch $1$. Thử lại nhé: $6724=6723+1$. Alice lau chữ "suýt" đi.
 
 Vậy là một cặp gần đúng cũng đáng giữ. Độ lệch $-1$ chỉ cần một đám cưới: $(-1)\cdot(-1)=1$. Độ lệch $2$ hoặc $-2$ cần một đám cưới và một nhát cắt, mà nhát cắt nào cũng thành công. Cạnh lớn mới là $x^2+d\,y^2$. Vì $d\,y^2$ chỉ hơn kém $x^2$ có $2$ đơn vị, nên cạnh ấy bằng $2x^2$ thêm hoặc bớt $2$, là số chẵn. Cạnh nhỏ mới $2xy$ cũng chẵn.
 
@@ -103,15 +103,16 @@ Vậy là một cặp gần đúng cũng đáng giữ. Độ lệch $-1$ chỉ c
 |---:|---:|---:|---:|---:|---|
 | 2 | $(1;\ 1)$ | −1 | $(3;\ 2)$ | 1 | xong |
 | 83 | $(9;\ 1)$ | −2 | $(164;\ 18)$ | 4 | chia đôi: $(82;\ 9)$ |
-| 61 | $(8;\ 1)$ | 3 | $(125;\ 16)$ | 9 | ra một phần ba mét |
+| 6 | $(3;\ 1)$ | 3 | $(15;\ 6)$ | 9 | chia ba: $(5;\ 2)$ |
+| 61 | $(8;\ 1)$ | 3 | $(125;\ 16)$ | 9 | cạnh lẻ một phần ba mét |
 
-Dòng cuối của bảng chính là dòng thứ ba trên cửa. Với sáu mươi mốt thửa, cặp nhỏ gần đúng nhất là $(8;\ 1)$, có độ lệch $64-61=3$. Con của nó có độ lệch $9$. Muốn đưa $9$ về $1$ thì phải chia cả hai cạnh cho ba, mà $125$ không chia hết cho ba. Bà công chứng viên đọc to bản di chúc thêm một lượt. Lần nào cũng vẫn là "số mét nguyên".
+Dòng cuối của bảng chính là dòng thứ ba trên cửa. Với sáu mươi mốt thửa, cặp nhỏ gần đúng nhất là $(8;\ 1)$, có độ lệch $64-61=3$. Con của nó có độ lệch $9$. Muốn đưa $9$ về $1$ thì phải chia cả hai cạnh cho ba. Với sáu thửa thì chia được, như hàng ngay phía trên cho thấy: $25=24+1$. Nhưng $125$ không chia hết cho ba. Gặp độ lệch $3$ thì phải thử, và với sáu mươi mốt thì hỏng.
 
 ![Hình 4. Ba cặp cưới chính mình. Hai đứa con cứu được, đứa thứ ba có cạnh không chia hết cho 3.](figs/04-vi.svg)
 
 ## Số chữ số đúng tăng gấp đôi
 
-Nếu chẳng có trang trại nào để giành thì đứa con dùng vào việc gì? Trong truyện trước, phân số $x/y$ nằm sát $\sqrt d$. Vậy hãy cho $(3;\ 2)$ cưới chính nó, rồi cho đứa con cưới chính nó, cứ thế mãi, mỗi lần lại viết phân số ra. Những chữ số in đậm trùng với $\sqrt2$, số bắt đầu bằng $1{,}41421356237309$.
+Trong truyện trước, phân số $x/y$ nằm sát $\sqrt d$. Vậy hãy cho $(3;\ 2)$ cưới chính nó, rồi cho đứa con cưới chính nó, cứ thế mãi, mỗi lần lại viết phân số ra. Những chữ số in đậm trùng với $\sqrt2$, số bắt đầu bằng $1{,}41421356237309$.
 
 | Cặp | Phân số viết thập phân | Số chữ số đúng |
 |---:|---|---:|
@@ -120,11 +121,11 @@ Nếu chẳng có trang trại nào để giành thì đứa con dùng vào vi�
 | $(577;\ 408)$ | **1,41421**5686 | 6 |
 | $(665\,857;\ 470\,832)$ | **1,41421356237**4689 | 12 |
 
-Ba đám cưới, mười hai chữ số đúng. Mỗi đám cưới làm số chữ số đúng tăng khoảng gấp đôi, và lý do nằm ở các cạnh. Sai số của phân số $x/y$ vào khoảng $1$ chia cho $2\sqrt2\,y^2$. Cạnh nhỏ của đứa con là $2xy$, mà số này cũng vào khoảng $2\sqrt2\,y^2$. Thế là sai số cũ bé bao nhiêu thì cạnh nhỏ mới lớn bấy nhiêu, và trong sai số mới, cạnh ấy lại được bình phương thêm lần nữa. Sai một phần nghìn thì lần sau sai chưa đến một phần triệu.
+Mỗi đám cưới làm số chữ số đúng tăng khoảng gấp đôi. Sai số của phân số $x/y$ vào khoảng $1$ chia cho $2\sqrt2\,y^2$. Với $(17;\ 12)$ thì đó là khoảng $1/407$. Con của nó có cạnh nhỏ $2\cdot17\cdot12=408$. Hai số gần nhau như vậy không phải ngẫu nhiên: $x$ gần bằng $\sqrt2\,y$, nên $2xy$ gần bằng $2\sqrt2\,y^2$. Còn sai số của chính đứa con là $1$ chia cho $2\sqrt2\cdot408^2$, vậy là nhỏ hơn $1/408^2$. Trước sai khoảng một phần bốn trăm, giờ sai chưa đến một phần của bốn trăm nhân bốn trăm. Vì thế số chữ số đúng tăng gấp đôi.
 
 ![Hình 5. Số chữ số đúng sau mỗi đám cưới. Mỗi lần tăng khoảng gấp đôi.](figs/05-vi.svg)
 
-Trong này còn giấu một quy tắc rất cũ. Phân số của đứa con là $(x^2+2y^2)/(2xy)$, đúng bằng số nằm chính giữa $x/y$ và $2y/x$. Từ $\tfrac32$ và $\tfrac43$ ta được $\tfrac{17}{12}$. Nếu một trong hai số hơi lớn hơn căn thì số kia hơi nhỏ hơn, và điểm giữa tốt hơn hẳn cả hai. Hơn hai nghìn năm trước, những người phải căng dây dựng bàn thờ đã biết rằng $577/408$ là đủ tốt cho một sợi dây.
+Trong này còn giấu một quy tắc rất cũ. Phân số của đứa con là $(x^2+2y^2)/(2xy)$, đúng bằng số nằm chính giữa $x/y$ và $2y/x$, vì $x^2/(2xy)$ là một nửa số thứ nhất, còn $2y^2/(2xy)$ là một nửa số thứ hai. Từ $\tfrac32$ và $\tfrac43$ ta được $\tfrac{17}{12}$. Nếu một trong hai số hơi lớn hơn căn thì số kia hơi nhỏ hơn, và điểm giữa tốt hơn hẳn cả hai. Số kế tiếp, $577/408$, nằm trong những quy tắc dựng bàn thờ có từ hơn hai nghìn năm trước.
 
 ## Con đường đã đi
 
@@ -138,14 +139,16 @@ Bà công chứng viên cụp ô và ghi các đám cưới trong ngày vào m�
 | Cộng vào thì hỏng cả đôi,
 | Nhân lên, căn gặp căn rồi hết căn.
 | Mặt gương giải nỗi băn khoăn:
-| Nhân xong mới đổi, hay nhân sau cùng,
-| Hai đường về một chỗ chung.
-| Lệch hai thì chữa, xin đừng bỏ đi.
-| Lệch ba chưa biết làm gì.
-| Cặp đầu tiên ấy, tìm thì tìm đâu?
+| Nhân xong đổi dấu, khó khăn gì đâu.
+| Dấu kia đổi trước, nhân sau,
+| Hai đường rồi cũng gặp nhau một nhà.
+| Lệch hai thì chữa được mà,
+| Lệch ba có lúc chữa ra, có không.
+| Cặp đầu tiên, vẫn chờ mong:
+| Sáu mươi mốt thửa, long đong kiếm hoài.
 :::
 
-Dòng thứ ba vẫn thế, một mảng gỗ bóng loáng không có chữ nào. Chỉ cần một đáp số cho số sáu mươi mốt là có cả cầu thang. Nhưng cầu thang phải có bậc thấp nhất, và chẳng ai làm lễ cưới được cho một cặp chưa tìm thấy. Có nơi nào cất giữ những cặp đầu tiên không?
+Dòng thứ ba vẫn thế, một mảng gỗ bóng loáng không có chữ nào. Chỉ cần một đáp số cho số sáu mươi mốt là có cả cầu thang, nhưng chẳng ai làm lễ cưới được cho một cặp chưa tìm thấy. Có nơi nào cất giữ những cặp đầu tiên không?
 
 ## Bí mật toán học
 
@@ -157,7 +160,7 @@ Dòng thứ ba vẫn thế, một mảng gỗ bóng loáng không có chữ nào
 >
 > $$\begin{gathered}(x^2-d\,y^2)(u^2-d\,v^2)\\=(xu+d\,yv)^2-d\,(xv+yu)^2\end{gathered}$$
 >
-> **Do đó các nghiệm của $x^2-d\,y^2=1$ lập thành một nhóm.** Tích của hai nghiệm là một nghiệm, $(1;\ 0)$ là phần tử đơn vị, và $(x;\ -y)$ là nghịch đảo của $(x;\ y)$.
+> **Do đó các nghiệm của $x^2-d\,y^2=1$ lập thành một nhóm.** Tích của hai nghiệm là một nghiệm, nhân với $(1;\ 0)$ thì không thay đổi gì, và $(x;\ -y)$ gỡ lại việc của $(x;\ y)$. Người làm toán gọi $(1;\ 0)$ là **phần tử đơn vị** và gọi $(x;\ -y)$ là **nghịch đảo** của $(x;\ y)$.
 
 Cách đọc các ký hiệu: $\alpha$ và $\beta$, đọc là an-pha và bê-ta, là tên gọi tắt của hai số có chứa căn. $N$ là cái mà trong truyện ta gọi là độ lệch. Từ số $x+y\sqrt d$ bao giờ cũng đọc lại được cặp $(x;\ y)$, vì $\sqrt d$ là số vô tỉ, tức là không viết được thành phân số, nên hai cặp khác nhau không bao giờ cho cùng một số.
 
@@ -169,7 +172,7 @@ Cách đọc các ký hiệu: $\alpha$ và $\beta$, đọc là an-pha và bê-ta
 | Phép hợp thành | Chiếc hộp bốn ngăn, trong một ngăn căn biến mất | Tạo đáp số mới từ hai đáp số cũ |
 | Số liên hợp | Chiếc gương đổi một dấu | Hiểu vì sao độ lệch nhân với nhau |
 | Nhóm các đáp số | Cầu thang đi lên được và đi xuống được | Đi từ đáp số này sang đáp số kề bên rồi trở lại |
-| Chữa một cặp | Cho cặp suýt đúng cưới chính nó, rồi cắt đôi | Dùng được độ lệch $-1$, $2$ và $-2$ |
+| Chữa một cặp | Cho cặp suýt đúng cưới chính nó, rồi cắt đôi | Dùng được độ lệch $-1$, $2$ và $-2$, đôi khi cả số khác |
 
 ## Thử nghĩ xem
 
@@ -187,6 +190,6 @@ Cách đọc các ký hiệu: $\alpha$ và $\beta$, đọc là an-pha và bê-ta
 
 *Nguồn: MacTutor, "Pell's equation" và "Brahmagupta".*
 
-**Căn bậc hai làm bằng dây.** Cổ hơn nữa là các bộ Sulbasutra, những quy tắc của Ấn Độ để dựng bàn thờ bằng dây và cọc. Hai bộ trong số đó dạy cách lấy đường chéo của hình vuông: lấy một đơn vị, thêm một phần ba của nó, thêm một phần tư của phần ba ấy, rồi bớt đi một phần ba mươi tư của phần tư này. Tính ra là $1+\tfrac13+\tfrac1{12}-\tfrac1{408}$, tức là $577/408$, phân số thứ ba trong bảng của ta. Sách không nói người ta tìm ra nó bằng cách nào. Hai bước đầu dừng ở $17/12$, nên có lẽ ai đó đã quen biết người mẹ từ trước.
+**Căn bậc hai làm bằng dây.** Cổ hơn nữa là các bộ Sulbasutra, những quy tắc của Ấn Độ để dựng bàn thờ bằng dây và cọc. Hai bộ trong số đó dạy cách lấy đường chéo của hình vuông: lấy một đơn vị, thêm một phần ba của nó, thêm một phần tư của phần ba ấy, rồi bớt đi một phần ba mươi tư của phần tư này. Tính ra là $1+\tfrac13+\tfrac1{12}-\tfrac1{408}$, tức là $577/408$, phân số thứ ba trong bảng của ta. Sách không nói người ta tìm ra nó bằng cách nào. Hai bước đầu dừng ở $17/12$, nên có lẽ phân số ấy đã được biết đến trước.
 
 *Nguồn: MacTutor, "The Indian Sulbasutras".*

@@ -59,6 +59,9 @@ if __name__ == '__main__':
     assert miss(83, (9, 1)) == -2 and wed(83, (9, 1), (9, 1)) == (164, 18) and miss(83, (164, 18)) == 4 and miss(83, (82, 9)) == 1
     assert 82 ** 2 == 6724 and 83 * 81 == 6723
     assert miss(61, (8, 1)) == 3 and wed(61, (8, 1), (8, 1)) == (125, 16) and miss(61, (125, 16)) == 9 and 125 % 3 and 16 % 3
+    assert miss(6, (3, 1)) == 3 and wed(6, (3, 1), (3, 1)) == (15, 6) and miss(6, (15, 6)) == 9 and miss(6, (5, 2)) == 1
+    # the error of 17/12 is about 1/407, and the error of its child is less than 1/408^2
+    assert round(8 ** .5 * 144) == 407 and 2 * 17 * 12 == 408 and 577 / 408 - 2 ** .5 < 1 / 408 ** 2
     # each squaring is the mean of r and 2/r, and gives about twice the digits
     for a, b in zip(SQUARED[:-1], SQUARED[1:], strict=True):
         assert wed(2, a, a) == b and b[0] * 2 * a[0] * a[1] == b[1] * (a[0] ** 2 + 2 * a[1] ** 2)
