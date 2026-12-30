@@ -6,24 +6,24 @@ from sums import LEAST, MISSES
 
 TEXT = {
     'en': dict(plus='+ 1 =', small='two fields, side 2', large='one field, side 3', side='side 6', next='side 7', stone='the one stone', border='13 tiles are needed',
-               line='x = √2 · y, miss 0', good='miss 1', bad='miss −1', y='y', x='x', goal='miss 1', side_y='side y', miss='miss', least='least y', d='d',
+               line='x = √2 · y, miss 0', good='miss 1', bad='miss −1', lens='(3, 2) magnified', y='y', x='x', goal='miss 1', side_y='side y', miss='miss', least='least y', d='d',
                titles=['Two squares of 2 by 2 tiles and one orange tile together make a square of 3 by 3 tiles.',
                        'Four squares of 3 by 3 tiles make a square of 6 by 6. A border of 13 tiles, 6 and 6 and 1, leads to the next square. One orange stone lies beside it.',
-                       'A grid with y to the right and x upwards. The points (1, 0), (3, 2) and (17, 12) lie just above the slanted line, the points (1, 1) and (7, 5) just below it.',
+                       'A grid with y to the right and x upwards. The points (1, 0), (3, 2) and (17, 12) lie just above the slanted line, the points (1, 1) and (7, 5) just below it. A magnifying glass shows the gap between (3, 2) and the line.',
                        'The sides y from 1 to 40. Some of them have a stem whose end shows a miss between −20 and 20, and none ends at 1.',
                        'Bars of the least y for d from 2 to 15. All are at most 6, but the bar of 13 leaves the picture and has the label 180. 4 and 9 have no bar.',
                        'Six boxes: the will, x² − d y² = 1, no square d, the miss, a fraction, 61 stays open.'],
                road=[('The will', 'one square metre more'), ('x² − d y² = 1', 'an answer is a pair'), ('d is not a square', 'or nothing is to be found'),
                      ('The miss', 'never 0, at best 1'), ('A fraction', 'x/y is close to the root'), ('61 stays open', 'neighbours do not help')]),
     'vi': dict(plus='+ 1 =', small='hai thửa cạnh 2', large='một thửa cạnh 3', side='cạnh 6', next='cạnh 7', stone='viên gạch duy nhất', border='phải có 13 viên',
-               line='x = √2 · y, độ lệch 0', good='độ lệch 1', bad='độ lệch −1', y='y', x='x', goal='độ lệch 1', side_y='cạnh y', miss='độ lệch', least='y nhỏ nhất', d='d',
+               line='x = √2 · y, độ lệch 0', good='độ lệch 1', bad='độ lệch −1', lens='(3; 2) phóng to', y='y', x='x', goal='độ lệch 1', side_y='cạnh y', miss='độ lệch', least='y nhỏ nhất', d='d',
                titles=['Hai hình vuông 2 nhân 2 và một viên gạch màu cam gộp lại thành hình vuông 3 nhân 3.',
                        'Bốn hình vuông 3 nhân 3 ghép thành hình vuông 6 nhân 6. Đường viền 13 viên, gồm 6 với 6 với 1, dẫn tới hình vuông kế tiếp. Bên cạnh là một viên gạch màu cam.',
-                       'Lưới điểm với y sang phải và x lên trên. Các điểm (1; 0), (3; 2), (17; 12) nằm sát phía trên đường xiên, các điểm (1; 1) và (7; 5) nằm sát phía dưới.',
+                       'Lưới điểm với y sang phải và x lên trên. Các điểm (1; 0), (3; 2), (17; 12) nằm sát phía trên đường xiên, các điểm (1; 1) và (7; 5) nằm sát phía dưới. Kính lúp cho thấy khe hở giữa điểm (3; 2) và đường xiên.',
                        'Các cạnh y từ 1 đến 40. Một số cạnh có đoạn thẳng đứng cho thấy độ lệch từ −20 đến 20, và không đoạn nào dừng ở 1.',
                        'Các cột y nhỏ nhất với d từ 2 đến 15. Tất cả cao nhất là 6, riêng cột của 13 vượt ra ngoài hình và ghi 180. Số 4 và số 9 không có cột.',
                        'Sáu ô: bản di chúc, x² − d y² = 1, d không là số chính phương, độ lệch, phân số, số 61 còn bỏ ngỏ.'],
-               road=[('Bản di chúc', 'thừa một mét vuông'), ('x² − d y² = 1', 'đáp số là một cặp'), ('d không chính phương', 'nếu không thì khỏi tìm'),
+               road=[('Bản di chúc', 'thừa một mét vuông'), ('x² − d y² = 1', 'đáp số là một cặp'), ('Điều kiện của d', 'không là số chính phương'),
                      ('Độ lệch', 'khác 0, nhỏ nhất là 1'), ('Phân số', 'x/y nằm sát căn'), ('Số 61 còn bỏ ngỏ', 'hàng xóm không giúp được')]),
 }
 
@@ -98,6 +98,15 @@ def grid(t):
             pair = f'({x}; {y})' if t['bad'].startswith('độ') else f'({x}, {y})'
             s.text(a + 14 * side, b + (-6 if side < 0 else 18), pair, at='end' if side < 0 else 'start', bold=True)
     s.text(p(7.2, 0)[0], 280, t['line'], at='start')
+    # the glass: (3, 2) lies 3 - 2 * sqrt(2) above the line, and the glass makes it eight times as large
+    cx, cy, r, slope = 598, 150, 66, sqrt(2) / 1.75
+    low = cy + (3 - 2 * sqrt(2)) * u * 8 / 2
+    s.dot(cx, cy, '#fff', r)
+    half = r * .74
+    s.line(cx - half, low + half * slope, cx + half, low - half * slope, INK, 3)
+    s.dot(cx, low - (3 - 2 * sqrt(2)) * u * 8, BLUE, 9)
+    s.ring(cx, cy, r, colour=GREY, width=4, dash='')
+    s.text(cx, cy + r + 26, t['lens'])
     s.dot(430, 330, BLUE, 7)
     s.text(446, 336, t['good'], at='start')
     s.dot(430, 360, GREY, 7)

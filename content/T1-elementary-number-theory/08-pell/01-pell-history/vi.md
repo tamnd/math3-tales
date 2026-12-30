@@ -15,7 +15,7 @@ Trên đời có thửa ruộng nào như vậy không? Nếu có thì tìm bằ
 
 ## Chín bằng hai lần bốn, thêm một
 
-Alice muốn làm quen với câu hỏi khi nó còn bé. Cô bé gạch số sáu mươi mốt đi và viết số hai. Hai thửa ruộng bằng nhau, cạnh $2$ mét, gộp lại được $4+4=8$ mét vuông. Một thửa cạnh $3$ mét có $9$ mét vuông. Thừa đúng một mét vuông, y như ý ông lão.
+Alice muốn thử câu hỏi ở cỡ nhỏ trước đã. Cô gạch số sáu mươi mốt đi và viết số hai. Hai thửa ruộng bằng nhau, cạnh $2$ mét, gộp lại được $4+4=8$ mét vuông. Một thửa cạnh $3$ mét có $9$ mét vuông. Thừa đúng một mét vuông, y như ý ông lão.
 
 ![Hình 1. Hai thửa nhỏ và một thửa lớn. Viên gạch màu cam là mét vuông thừa ra.](figs/01-vi.svg)
 
@@ -33,11 +33,11 @@ Chỉ cần ba chữ cái là cả bảng gọn vào một dòng. Gọi $d$ là 
 
 $$x^2-d\,y^2=1$$
 
-Đây là **phương trình Pell**. Di chúc cho ta $d$, còn $x$ và $y$ thì ta phải tìm. Từ giờ ta viết mỗi đáp số thành một cặp, cạnh thửa lớn đứng trước, nên đáp số cho hai thửa là $(3;\ 2)$.
+Đây là **phương trình Pell**. Di chúc cho ta $d$, còn $x$ và $y$ thì ta phải tìm. Từ giờ ta viết mỗi đáp số thành một cặp, cạnh thửa lớn đứng trước, nên đáp số cho hai thửa là $(3;\ 2)$. Người làm toán gọi đáp số của một phương trình là **nghiệm**, và trong chương này hai từ ấy chỉ cùng một thứ.
 
-Có một đáp số mà với $d$ nào cũng đúng, và chẳng ai phải mất công tìm: $x=1$ và $y=0$, nghĩa là sáu mươi mốt thửa ruộng có cạnh bằng $0$ và một viên gạch lát. Đó là nghiệm **tầm thường**. Bà công chứng viên đọc lại cả hai câu di chúc rồi phán rằng ruộng rộng $0$ mét thì không phải là ruộng.
+Có một đáp số mà với $d$ nào cũng đúng: $x=1$ và $y=0$, nghĩa là sáu mươi mốt thửa ruộng có cạnh bằng $0$ và một viên gạch lát. Đó là nghiệm **tầm thường**. Bà công chứng viên đọc lại cả hai câu di chúc rồi phán rằng ruộng cạnh $0$ mét thì không phải là ruộng.
 
-Người cháu thứ hai có lối thoát khác. Anh cho mỗi thửa nhỏ rộng một mét. Thửa lớn cần $62$ mét vuông, vậy cứ cho cạnh của nó là $\sqrt{62}$ mét, khoảng $7{,}87$, rồi anh xin chìa khóa nhà kho. Bà công chứng viên không nói gì. Bà đặt đầu chiếc ô lên mấy chữ "số mét nguyên". Cả câu đố nằm ở mấy chữ ấy. Bỏ chúng đi thì chỉ cần một chiếc máy tính bỏ túi. Có chúng thì đây là chuyện của các số nguyên, mà giữa hai số nguyên liền nhau là một khe hở, đáp số rất dễ rơi lọt xuống đó.
+Người cháu thứ hai có lối thoát khác. Anh cho mỗi thửa nhỏ cạnh một mét. Thửa lớn cần $62$ mét vuông, vậy cứ cho cạnh của nó là $\sqrt{62}$ mét, khoảng $7{,}87$, rồi anh xin chìa khóa nhà kho. Bà công chứng viên không nói gì. Bà đặt đầu chiếc ô lên mấy chữ "số mét nguyên". Bỏ mấy chữ ấy đi thì chỉ cần một chiếc máy tính bỏ túi. Có chúng thì đây là chuyện của các số nguyên, mà giữa hai số nguyên liền nhau có một khe hở.
 
 ## Viên gạch không có chỗ ở
 
@@ -49,20 +49,20 @@ Người anh cả muốn tập trước với bốn thửa ruộng, vì anh th�
 
 Hình vuông không lớn lên bằng một viên gạch. Nếu cạnh là $s$ thì hình vuông kế tiếp có cạnh $s+1$, và đường viền ở giữa gồm $s$ viên một bên, $s$ viên bên kia, thêm một viên ở góc, tất cả là $2s+1$. Với cạnh $6$ thì cần $13$ viên. Chỉ hình vuông có cạnh $0$ mới bằng lòng với một viên duy nhất. Vì thế không có hai số chính phương nào hơn kém nhau $1$, trừ $0$ và $1$.
 
-Vậy là xong chuyện bốn thửa ruộng, và không chỉ bốn. Nếu chính $d$ là một số chính phương, chẳng hạn $d=c^2$, thì các thửa nhỏ bao giờ cũng ghép được thành một hình vuông cạnh $c\,y$. Cho nên với $4$, $9$, $16$ và cả họ nhà chúng, chỉ có nghiệm tầm thường. Phương trình Pell chỉ đáng tìm khi **$d$ không phải là số chính phương**. Số sáu mươi mốt đạt yêu cầu, vì nó nằm giữa $49$ và $64$.
+Vậy là xong chuyện bốn thửa ruộng, và cả những số khác nữa. Nếu chính $d$ là một số chính phương, chẳng hạn $d=c^2$, thì các thửa nhỏ bao giờ cũng ghép được thành một hình vuông cạnh $c\,y$. Cho nên với $4$, $9$, $16$ và cả họ nhà chúng, chỉ có nghiệm tầm thường. Phương trình Pell chỉ đáng tìm khi **$d$ không phải là số chính phương**. Số sáu mươi mốt đạt yêu cầu, vì nó nằm giữa $49$ và $64$.
 
 ::: {.verse}
 **Viên gạch thừa**
 
 | Bốn thửa ruộng vuông vức
-| Ghép lại khít như in.
-| Còn viên gạch trên lưng,
-| Anh đi vòng quanh tìm.
+| Khép lại kín bốn bề.
+| Còn một viên gạch lẻ,
+| Anh vác, bước nặng nề.
 |
-| Gạch rằng: "Bên cổng nhỏ
-| Tôi đứng chẳng thành hàng.
-| Mười ba viên một dãy
-| Thì viền mới thẳng ngang."
+| Gạch rằng: "Có một mình,
+| Tôi làm sao thành viền?
+| Sáu dọc rồi sáu ngang,
+| Góc thêm một cho liền."
 |
 | Anh đi từ sáng sớm
 | Đến lúc bóng tròn chân.
@@ -70,15 +70,15 @@ Vậy là xong chuyện bốn thửa ruộng, và không chỉ bốn. Nếu chí
 | Chỉ cỏ mòn dần dần.
 :::
 
-## Phần lệch nhỏ nhất
+## Độ lệch nhỏ nhất
 
 Sao lại có người muốn thừa ra một mét vuông? Oliver cho rằng ông lão viết nhầm, thật ra ông muốn sáu mươi mốt thửa ghép lại vừa khít thành một hình vuông. Thế là hai bạn thử tìm một thửa vừa khít trước.
 
-Không bao giờ có, và lý do nằm ở các số nguyên tố. Lấy một số chính phương, chẳng hạn $36=2\cdot2\cdot3\cdot3$, rồi tách ra thành các số nguyên tố. Số nguyên tố nào cũng có mặt một số chẵn lần, vì cạnh của hình vuông được nhân với chính nó nên mang mỗi thừa số đến hai lượt. Trong $61\,y^2$, phần $y^2$ mang đến một số chẵn lần số $61$, còn số $61$ đứng trước góp thêm một lần nữa. Thành ra số lần là số lẻ. Vì thế $61\,y^2$ không bao giờ là số chính phương, dù $y$ là bao nhiêu. Với $d$ nào không phải số chính phương thì cũng vậy, vì khi ấy trong $d$ có một số nguyên tố đứng một số lẻ lần.
+Không bao giờ có, và lý do nằm ở các số nguyên tố. Lấy một số chính phương, chẳng hạn $36$. Cạnh của nó là $6=2\cdot3$, và $36=6\cdot6=2\cdot3\cdot2\cdot3$. Mỗi thừa số nguyên tố của cạnh đến hai lần, nên trong số chính phương, số nguyên tố nào cũng xuất hiện chẵn lần. Trong $61\,y^2$, phần $y^2$ góp số $61$ chẵn lần, còn số $61$ đứng trước góp thêm một lần nữa. Thành ra số lần là số lẻ. Vì thế $61\,y^2$ không bao giờ là số chính phương, dù $y$ là bao nhiêu. Với $d$ nào không phải số chính phương thì cũng vậy, vì khi ấy $d$ có một thừa số nguyên tố xuất hiện lẻ lần.
 
-Ta gọi số $x^2-d\,y^2$ là **độ lệch** của cặp $(x;\ y)$. Khi $d$ không phải số chính phương, độ lệch là một số nguyên và không bao giờ bằng $0$. Vậy thì gần nhất chỉ có thể là thừa $1$ hoặc thiếu $1$. Ông lão không hề nhầm. Ông đã đòi độ khớp tốt nhất mà các số nguyên cho phép, ở phía hơi thừa một chút.
+Ta gọi số $x^2-d\,y^2$ là **độ lệch** của cặp $(x;\ y)$. Khi $d$ không phải số chính phương, độ lệch là một số nguyên và không bao giờ bằng $0$. Vậy thì gần nhất chỉ có thể là thừa $1$ hoặc thiếu $1$. Ông lão không hề nhầm. Ông đòi điều khít nhất mà số nguyên làm được, chỉ nhích sang phía thừa.
 
-Độ khớp ấy có việc để làm. Nếu $x^2$ gần bằng $d\,y^2$ thì $x/y$ gần bằng $\sqrt d$. Với hai thửa ruộng, ta được những phân số gần bằng $\sqrt2=1{,}414214$. Ngoài đáp số đầu, Alice còn tìm được hai đáp số lớn hơn:
+Độ khớp ấy còn dùng được vào việc khác. Nếu $x^2$ gần bằng $d\,y^2$ thì $x/y$ gần bằng $\sqrt d$. Với hai thửa ruộng, ta được những phân số gần bằng $\sqrt2=1{,}414214$. Ngoài đáp số đầu, Alice còn tìm được hai đáp số lớn hơn:
 
 | Đáp số khi $d=2$ | Phân số | Viết thập phân | Lớn hơn căn |
 |---|---|---:|---:|
@@ -86,13 +86,13 @@ Ta gọi số $x^2-d\,y^2$ là **độ lệch** của cặp $(x;\ y)$. Khi $d$ k
 | $(17;\ 12)$ | 17/12 | 1,416667 | 0,002453 |
 | $(99;\ 70)$ | 99/70 | 1,414286 | 0,000072 |
 
-Sai bao nhiêu cũng tính ra được. Vế trái của phương trình là hiệu của hai bình phương, nên tách được thành $(x-y\sqrt d)(x+y\sqrt d)=1$. Chia cho $y$ và cho dấu ngoặc thứ hai:
+Sai bao nhiêu cũng tính ra được. Thử nhân $(x-y\sqrt d)(x+y\sqrt d)$ ra. Hai số hạng đầu cho $x^2$, hai số hạng sau cho $-d\,y^2$, còn ở giữa $xy\sqrt d$ đến một lần mang dấu cộng, một lần mang dấu trừ, nên mất đi. Tích ấy chính là độ lệch, và ở đây nó bằng $1$. Vậy dấu ngoặc thứ nhất bằng $1$ chia cho dấu ngoặc thứ hai. Chia tiếp cho $y$:
 
 $$\frac xy-\sqrt d=\frac1{y\,(x+y\sqrt d)}$$
 
-Khi $x$ và $y$ lớn, vế phải rất bé. Một bác thợ mộc cần đường chéo mà không có máy tính thì cứ dùng $99/70$ là đủ cho cả đời. Mỗi nghiệm của phương trình Pell là một phân số nằm sát căn, sát hơn hẳn phần lớn các phân số cùng cỡ.
+Khi $x$ và $y$ lớn, vế phải rất bé. Với $(17;\ 12)$ thì nó vào khoảng $1/(12\cdot34)$, tức là $0{,}00245$, đúng như trong bảng. Một bác thợ mộc cần đường chéo mà không có máy tính thì cứ dùng $99/70$ là đủ cho cả đời.
 
-![Hình 3. Mỗi điểm lưới là một cặp số. Trên đường xiên thì độ lệch bằng 0, và không có điểm lưới nào nằm ở đó ngoài điểm góc. Các điểm xanh có độ lệch 1, các điểm xám có độ lệch −1.](figs/03-vi.svg)
+![Hình 3. Mỗi điểm nguyên là một cặp số. Các điểm xanh có độ lệch 1, các điểm xám có độ lệch −1. Trông thì chúng nằm trên đường xiên, chỗ độ lệch bằng 0, nhưng kính lúp cho thấy khe hở. Chỉ có điểm góc nằm đúng trên đường ấy.](figs/03-vi.svg)
 
 ## Bốn mươi lần thử với số sáu mươi mốt
 
@@ -110,21 +110,21 @@ Ba người cháu đọc to các số chính phương, Alice ghi, còn Oliver đ
 
 ![Hình 4. Độ lệch của số 61 khi cạnh chạy từ 1 đến 40, chỉ vẽ những độ lệch từ −20 đến 20. Các cạnh còn lại lệch nhiều hơn. Đường màu cam là chỗ của độ lệch 1, và không có điểm nào nằm trên đó.](figs/04-vi.svg)
 
-Các độ lệch nhảy lung tung như đậu trên mặt trống. Có ba lần chúng đến gần. Cạnh $1$ lệch $3$, cạnh $5$ lệch $-4$, cạnh $21$ lệch $-5$. Đường màu cam vẫn trống. Đến chiều họ đã thử một nghìn cạnh mà đường ấy vẫn trống. Như thế có phải là không có thửa ruộng nào không? Không phải. Một nghìn lần thử trượt chẳng nói được gì về lần kế tiếp. Nếu có đáp số thì đáp số còn ở xa hơn. Nếu không có thì ta phải đưa ra một lý do, chứ không phải một danh sách.
+Các độ lệch nhảy lung tung như đậu trên mặt trống. Có ba lần chúng đến gần. Cạnh $1$ lệch $3$, cạnh $5$ lệch $-4$, cạnh $21$ lệch $-5$. Đến chiều họ đã thử một nghìn cạnh mà đường màu cam vẫn trống. Như thế có phải là không có thửa ruộng nào không? Không phải. Một nghìn lần thử trượt chẳng nói được gì về lần kế tiếp. Muốn biết chắc là không có đáp số thì phải có một lý do.
 
 ## Đừng hỏi hàng xóm
 
-Oliver chán con đường ấy rồi. Cậu nhìn sang hai số đứng cạnh sáu mươi mốt, và cả hai đầu hàng ngay. Với sáu mươi thửa, đáp số là $(31;\ 4)$, vì $961=960+1$. Với sáu mươi hai thửa, đáp số là $(63;\ 8)$, vì $3969=3968+1$. Số sáu mươi mốt nằm chính giữa, cậu bảo, vậy đáp số của nó cũng phải nằm chính giữa, khoảng $(47;\ 6)$. Cậu đem phần lê của mình ra cược.
+Oliver nhìn sang hai số đứng cạnh sáu mươi mốt, và cả hai đầu hàng ngay. Với sáu mươi thửa, đáp số là $(31;\ 4)$, vì $961=960+1$. Với sáu mươi hai thửa, đáp số là $(63;\ 8)$, vì $3969=3968+1$. Số sáu mươi mốt nằm chính giữa, cậu bảo, vậy đáp số của nó cũng phải nằm chính giữa, khoảng $(47;\ 6)$. Cậu đem phần lê của mình ra cược.
 
-Ý ấy không dở, nhưng cậu mất sạch lê. Bình phương của $47$ là $2209$, còn sáu mươi mốt thửa cạnh $6$ gộp lại được $2196$. Thừa tới mười ba mét vuông.
+Thế là cậu mất sạch lê. Bình phương của $47$ là $2209$, còn sáu mươi mốt thửa cạnh $6$ gộp lại được $2196$. Thừa tới mười ba mét vuông.
 
 Alice vẽ đáp số nhỏ nhất của mấy số đầu tiên, để xem trong họ này hàng xóm cư xử với nhau ra sao.
 
 ![Hình 5. Cạnh y nhỏ nhất dùng được, với d từ 2 đến 15. Cột của số 13 phải cao tới 180, xuyên qua mép trên của trang giấy.](figs/05-vi.svg)
 
-Mười hai chỉ cần $y=2$, mười bốn chỉ cần $y=4$. Đứng giữa là mười ba, và đáp số nhỏ nhất của nó là $(649;\ 180)$. Mới bước sang phải một bước mà đã vọt lên một trăm tám mươi. Vậy nhìn $d$ lớn hay nhỏ thì hầu như không biết được gì. Điều quyết định là $\sqrt d$ nằm ở đâu giữa các phân số, và $\sqrt{13}$ nằm ở một chỗ mà các phân số nhỏ không đến gần được.
+Mười hai chỉ cần $y=2$, mười bốn chỉ cần $y=4$. Đứng giữa là mười ba, và đáp số nhỏ nhất của nó là $(649;\ 180)$. Mới bước sang phải một bước mà đã vọt lên một trăm tám mươi. Vậy nhìn $d$ lớn hay nhỏ thì hầu như không biết được gì về đáp số của nó.
 
-Dưới gốc lê, không ai biết cột của số sáu mươi mốt cao bao nhiêu. Biết đâu nó không có ngọn. Có phải $d$ nào không là số chính phương thì cũng có đáp số không? Câu hỏi ấy nghiêm túc lắm, và hai truyện nữa ta sẽ thấy vì sao câu trả lời là có.
+Dưới gốc lê, không ai biết cột của số sáu mươi mốt cao bao nhiêu. Biết đâu nó không có ngọn. Có phải hễ $d$ không phải số chính phương là có đáp số? Hai truyện nữa ta sẽ thấy là có.
 
 ## Con đường đã đi
 
@@ -137,19 +137,19 @@ Bà công chứng viên lên dây đồng hồ báo thức, vì sáng mai bà s�
 
 | Nếu d là số chính phương,
 | Thì xin về nghỉ, hết đường đi quanh.
-| Nếu không, chẳng thể khít thành,
-| Chỉ mong lệch một là lành lắm thay.
-| Chia x cho y, thử ngay:
-| Phân số nằm sát căn này chẳng xa.
-| Chọn y, tính nhẩm trong nhà,
-| Thêm vào một mét xem ra vuông không.
+| Nếu không, khít hẳn chẳng thành,
+| Hỏi bầy nguyên tố, ngọn ngành rõ ngay.
+| Chỉ mong lệch một là may,
+| Đem chia hai cạnh, thương này sát căn.
+| Thử từng y một, nhọc nhằn,
+| Thêm vào một mét, băn khoăn: vuông không?
 | Chớ sang hàng xóm mà trông:
-| Mười hai cần hai là xong tức thì.
+| Mười hai thử một, hai, xong tức thì.
 | Mười ba đứng sát, lạ kỳ,
-| Một trăm tám chục, lê thì chào thua!
+| Một trăm tám chục, ai bì được đâu!
 :::
 
-Có một điều theo Alice về tận nhà. Với hai thửa ruộng, trong sổ cô có ba đáp số, $(3;\ 2)$, $(17;\ 12)$ và $(99;\ 70)$, mà cô chỉ đo mỗi cặp đầu tiên. Hai cặp kia tự hiện ra khi cô nghịch với nó. Chẳng lẽ một đáp số lại sinh được đáp số khác?
+Trên đường về, Alice cứ nghĩ mãi một điều. Với hai thửa ruộng, trong sổ cô có ba đáp số, $(3;\ 2)$, $(17;\ 12)$ và $(99;\ 70)$, mà cô chỉ đo mỗi cặp đầu tiên. Hai cặp kia tự hiện ra khi cô nghịch với nó. Chẳng lẽ một đáp số lại sinh được đáp số khác?
 
 ## Bí mật toán học
 
@@ -180,15 +180,15 @@ Cách đọc các ký hiệu: $d$ đã cho, còn $x$ và $y$ là ẩn. Chuỗi �
 3. Oliver kéo mọi cạnh trong đáp số $(3;\ 2)$ dài gấp mười lần. $(30;\ 20)$ có còn là đáp số cho hai thửa ruộng không?
 
 ::: {.answers}
-**Lời giải.** 1. Chỉ được nghiệm tầm thường. Mười sáu hình vuông bằng nhau ghép thành một hình vuông có cạnh gấp bốn, mà không số chính phương nào lớn hơn một số chính phương khác đúng $1$, trừ $1$ và $0$. 2. Vì $99$ là $100-1$. Lấy các thửa nhỏ cạnh $1$: gộp lại được $99$ mét vuông, thêm một nữa là $10^2$. Với mọi $d=c^2-1$, trong đó $c$ ít nhất bằng $2$, đáp số nhỏ nhất là $(c;\ 1)$. 3. Không. Độ lệch được tính bằng các bình phương nên lớn lên một trăm lần: $900-800=100$. Một mét vuông thì không lớn theo các cạnh. Bởi thế bản di chúc nói về số nguyên, không phải về hình dạng.
+**Lời giải.** 1. Chỉ được nghiệm tầm thường. Mười sáu hình vuông bằng nhau ghép thành một hình vuông có cạnh gấp bốn, mà không số chính phương nào lớn hơn một số chính phương khác đúng $1$, trừ $1$ và $0$. 2. Vì $99$ là $100-1$. Lấy các thửa nhỏ cạnh $1$: gộp lại được $99$ mét vuông, thêm một nữa là $10^2$. Với mọi $d=c^2-1$, trong đó $c$ ít nhất bằng $2$, đáp số nhỏ nhất là $(c;\ 1)$. 3. Không. Độ lệch được tính bằng các bình phương nên lớn lên một trăm lần: $900-800=100$. Một mét vuông thì không lớn theo các cạnh, nên ở đây chỉ biết hình dạng thì chưa đủ.
 :::
 
 ## Ghi chú lịch sử
 
-**Người chẳng liên quan gì.** John Pell là nhà toán học Anh sống ở thế kỷ 17, và phương trình mang tên ông là do nhầm lẫn. Leonhard Euler tưởng rằng một cách giải là của Pell, trong khi cách ấy do một người Anh khác tìm ra, William Brouncker. Nhà toán học Hendrik Lenstra viết rằng những cố gắng đổi tên phương trình "đều đã thất bại". Dù vậy, trong một cuốn sách đại số của Johann Rahn mà Pell có giúp viết, phương trình này có xuất hiện, nên có lẽ Euler cũng không nhầm hẳn. Cái tên cứ thế ở lại, như viên gạch chưa ai tìm được chỗ đặt.
+**Người chẳng liên quan gì.** John Pell là nhà toán học Anh sống ở thế kỷ 17, và phương trình mang tên ông là do nhầm lẫn. Leonhard Euler tưởng rằng một cách giải là của Pell, trong khi cách ấy do một người Anh khác tìm ra, William Brouncker. Nhà toán học Hendrik Lenstra viết rằng những cố gắng đổi tên phương trình "đều đã thất bại". Dù vậy, trong một cuốn sách đại số của Johann Rahn mà Pell có giúp viết, phương trình này có xuất hiện, nên có lẽ Euler cũng không nhầm hẳn. Cái tên thì vẫn ở lại.
 
 *Nguồn: H. W. Lenstra, "Solving the Pell equation", trong Algorithmic Number Theory, MSRI Publications 44, 2008; MacTutor, "Pell's equation" và "John Pell".*
 
-**Số sáu mươi mốt không phải tình cờ.** Năm 1657, Pierre de Fermat, sống ở miền nam nước Pháp, gửi lời thách đố tới các nhà toán học ở Anh và ở các nước khác. Một trong những ví dụ của ông chính là phương trình Pell với $61$. Ông viết rằng ông chờ lời giải, và nếu nước Anh cùng những miền khác của xứ Gaule không giải được thì xứ Gaule vùng Narbonne sẽ giải. Xứ Gaule vùng Narbonne chính là quê ông. Nếu là số $60$, đáp số $(31;\ 4)$ đã nằm trên bàn trước bữa trưa. Ông lại chọn số bên cạnh.
+**Số sáu mươi mốt không phải tình cờ.** Năm 1657, Pierre de Fermat, sống ở miền nam nước Pháp, gửi lời thách đố tới các nhà toán học ở Anh và ở các nước khác. Một trong những ví dụ của ông chính là phương trình Pell với $61$. Ông viết rằng ông chờ lời giải, và nếu nước Anh cùng những miền khác của xứ Gaule không giải được thì xứ Gaule vùng Narbonne sẽ giải. Xứ Gaule vùng Narbonne chính là quê ông. Với số $60$ thì đáp số chỉ là $(31;\ 4)$.
 
 *Nguồn: MacTutor, "Pell's equation".*
