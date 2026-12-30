@@ -62,4 +62,4 @@ A dial with $n$ marks is a round path with the numbers 0 to $n-1$. It is the pic
 | 4.4 | A choir practice in the cave | The choir sings at full strength and is not heard | What does a chord say when one takes it to a power? |
 | 4.5 | An order of 64 sticks | A law is proved that was proved already | What does the law say about a dial that is not prime? |
 | 4.6 | Oliver and the last pear | Two noes make a yes | Which primes come to one door? |
-| 4.7 | A gate with a formula in place of a number | A keeper says two words | The workshop, and then the office of divisors |
+| 4.7 | A door with a formula in place of a number | A keeper says two words in the evening | The workshop, and then the office of divisors |
