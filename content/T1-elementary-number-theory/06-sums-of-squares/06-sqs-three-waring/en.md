@@ -1,264 +1,180 @@
 ---
 title: The Loads That Need a Fourth
+form: 2
+quote: "We do not dance. We stack. It is much quieter, until it falls."
+by: "The mayor of the village behind the quarry"
 ---
 
-::: sofar
-**The story so far.** Each village of the hills sends one tile for each of its people, and Rennagrun has to lay them as square floors. With two floors it did not always work, with four it always does, and he has promised that anybody can come. Now each floor needs a lamp. Oliver has bought three for each village, because one floor is always empty. It is Saturday, day 41, the dance begins tonight, and Alice has counted again.
+On Rennagrun's fourth rope hung seven wet socks.
+
+Before he laid a floor, he always stretched a rope round the place where it would be. For thirty years he had owned two ropes. Since the cake he owned four, but the fourth was seldom wanted, and so his wife had put it up behind the shed for the washing. That was sensible on most days. But again and again a load came for which he had to have it, and then he stood on the green with his arms full of socks and did not know where to put them.
+
+"Fifteen tiles last week: socks down. Twenty-three on Monday: socks down," he said. "Seventeen this morning, and I took them down for nothing. If only somebody could tell me *beforehand*."
+
+Oliver, who was holding two of the socks, asked what fifteen and twenty-three had in common. Which loads are not content with three floors?
+
+## Divided by eight
+
+![Figure 1. Three ropes lie ready for three floors. The fourth is behind the shed, and it is in use.](figs/01-en.svg)
+
+In tale 6.1 the remainder by $4$ gave us an answer without trying. By $4$ there is nothing to be seen this time: three squares can leave $0$, $1$, $2$ or $3$. But look at the squares once more, and divide by $8$.
+
+An odd square floor is one tile in the middle and four equal rectangles round it, as we saw in tale 6.1. The two sides of such a rectangle are neighbours, like $2$ and $3$ or $3$ and $4$. One of them is even, so the rectangle has an even number of tiles, and four of them together have a multiple of $8$. So each odd square leaves $1$. An even side is $2k$, and its square is $4k^2$, which leaves $0$ if $k$ is even and $4$ if $k$ is odd.
+
+| Side | Its square | Remainder by $8$ |
+|---|---|---:|
+| odd | $1,\ 9,\ 25,\ 49,\dots$ | $1$ |
+| twice an odd number | $4,\ 36,\ 100,\dots$ | $4$ |
+| twice an even number | $0,\ 16,\ 64,\dots$ | $0$ |
+
+A square leaves $0$, $1$ or $4$, and nothing else. Take three of these numbers and try to make $7$. Without a $4$ you come to $3$ at most. With one $4$ you come to $4$, $5$ or $6$. With two of them you are at $8$, and that means $0$ or $1$ again. With three you are at $12$, and that is $4$.
+
+![Figure 2. Eight remainders on a dial. One square stops at 0, 1 or 4. Three squares can stop at each mark except 7.](figs/02-en.svg)
+
+*A load that leaves $7$ when it is divided by $8$ cannot be laid on three floors.* Fifteen and twenty-three leave $7$. Seventeen leaves $1$. Oliver hung one of the socks up again.
+
+## Twenty-eight
+
+On Tuesday came $28$. It leaves $4$, so Rennagrun left the socks where they were. By noon he had tried everything with three ropes, and at one o'clock he went behind the shed.
+
+So $7$ is not the only trap. Why does $28$ need four floors? Suppose that three were enough, $28=x^2+y^2+z^2$. By $4$ each square leaves $0$ or $1$. The sum of the three is a multiple of $4$, and with one, two or three odd squares it would leave $1$, $2$ or $3$. So there is no odd one. All three sides are even, and each floor can be divided into blocks of two by two tiles.
+
+![Figure 3. If a multiple of four lies on three floors, then all the sides are even. Each block of four tiles counts as one large tile, and 28 becomes 7.](figs/03-en.svg)
+
+Now count the blocks instead of the tiles. Then $7$ blocks would lie on three floors, and that is impossible. So $28$ is impossible as well. In the same way $112=4\cdot28$ fails, and $448$ after it, and $60$ because of $15$. A load that is bad for three ropes stays bad if you multiply it by $4$.
+
+This is the rule: take out the factor $4$ as often as you can. If what remains leaves $7$ when it is divided by $8$, the socks must come down. In one formula, these are the loads $n=4^a\,(8b+7)$, where $a$ and $b$ are whole numbers and may be $0$.
+
+## A map with fifteen dark places
+
+Alice did not ask if the rule was right. She asked if it was *all*. We have found loads that cannot do without the fourth floor. Perhaps there are others that fail for some different reason. After all, $21$ once left a perfectly good remainder and still had no two floors. So she made a map.
+
+![Figure 4. The loads from 1 to 100 and the number of floors that they need. The fifteen orange ones need four, and they are exactly those of the rule.](figs/04-en.svg)
+
+| Floors needed | How many loads up to $100$ |
+|---:|---:|
+| 1 | 10 |
+| 2 | 33 |
+| 3 | 42 |
+| 4 | 15 |
+
+No sixteenth one. This time the obstacle is the only one: *each load that is not of the form $4^a(8b+7)$ lies on three floors.* It is a true theorem, but the map does not prove it, and I will not pretend that this tale does. The proof is much harder than the one for four floors, although the statement looks so similar. You already know one reason. Four squares times four squares are four squares, and so it was enough to lay the primes. For three squares there is no such rule: $3$ and $21$ lie on three floors, and $3\cdot21=63$ leaves $7$ and does not. So it is not enough to lay the primes.
+
+How often do the socks come down? One load in $8$ leaves $7$: these are $7$, $15$, $23$ and so on. Four times these loads are bad as well: $28$, $60$, $92$ and so on. They come at every $32$nd load. The next ones, $112$, $240$, $368$ and so on, come at every $128$th. Together this is
+
+$$\tfrac18+\tfrac1{32}+\tfrac1{128}+\cdots=\tfrac16$$
+
+So it is one load in six.
+
+## Behind the quarry
+
+Behind the quarry there is a village where nobody dances. There they build. Each of them sends a wooden block with the name on the lower side, and Rennagrun's cousin stacks the blocks into *cubes*: $1$ block, or $2\times2\times2=8$, or $3\times3\times3=27$, or $64$. No block may be left over. How many cubes are enough there for every load?
+
+Alice guessed five. Squares need four, and a cube is only a little more than a square. Then the cousin showed her his load of twenty-three.
+
+![Figure 5. Twenty-three blocks. Two cubes with eight blocks, and seven blocks are left, each a cube by itself.](figs/05-en.svg)
+
+The cube with $27$ blocks is too large already. There are only the cubes with $8$ blocks and with $1$. Two eights make $16$, and then seven single blocks are left. That is nine cubes, and each other way needs even more.
+
+Why is $23$ so bad? With one block more, $24=3\cdot8$, three cubes would do. But $23$ has only two eights in it, and $7$ single blocks are left. More than $7$ can never be left, since $8$ would make a cube. And the next cube, $27$, is too large. The same trap is there for each power:
+
+| Power | Pieces that fit | The trap | Pieces needed |
+|---|---|---|---:|
+| squares | $1$, $4$ | $7=1\cdot4+3\cdot1$ | $4$ |
+| cubes | $1$, $8$ | $23=2\cdot8+7\cdot1$ | $9$ |
+| fourth powers | $1$, $16$ | $79=4\cdot16+15\cdot1$ | $19$ |
+
+A fourth power is $a\cdot a\cdot a\cdot a$. What one could build from it nobody in the quarry could say. But the question can be asked, and Edward Waring asked it in 1770. He claimed that $9$ cubes and $19$ fourth powers are always enough, and he gave no proof. He was right both times. For the nine cubes Arthur Wieferich published a proof in 1909. There was a mistake in it, and Aubrey Kempner corrected it in 1912. The nineteen fourth powers were proved only in 1986. And in 1909 David Hilbert showed something that holds for *every* power at once: there is always some number of pieces that is enough for all loads. It was called **Waring's problem**. It is not obvious at all. The higher the power, the larger are the gaps between $1$, $2^k$, $3^k$ and so on, and one might fear that the number of single blocks grows without end.
+
+## Enough for all, or enough from some place on
+
+Then the cousin brought out a list that he had kept since he was an apprentice. For each load it said how many cubes he had needed.
+
+![Figure 6. The least number of cubes for each load up to 249. Only 23 and 239 need nine.](figs/06-en.svg)
+
+He had needed nine only twice: for $23$ and for $239$. And it has been proved that there is no third such load, however far you go. Eight cubes are needed by only fifteen loads, and the last of them is $454$. After that seven are always enough.
+
+So there are two questions here, and they are easily mistaken for one. How many cubes are enough for *all* loads? Nine, because of two small loads that behave badly. And how many are enough for all loads *from some place on*? With squares the answer is four both times, since $7$, $28$, $112$ and so on never stop. With cubes nobody knows the second answer. It is at most seven. And it is at least four. This comes from the remainders by $9$:
+
+| Side | Its cube | Remainder by $9$ |
+|---|---|---:|
+| $3$, $6$, $9$ | $27$, $216$, $729$ | $0$ |
+| $1$, $4$, $7$ | $1$, $64$, $343$ | $1$ |
+| $2$, $5$, $8$ | $8$, $125$, $512$ | $8$ |
+
+It goes on like this, since $(3k+1)^3=27k^3+27k^2+9k+1$ leaves $1$, and in the same way $(3k-1)^3$ leaves $-1$, that is $8$. So each cube is $0$, $1$ or $-1$ more than a multiple of $9$. Three cubes together are at most $3$ more or $3$ less. A load that leaves $4$ or $5$ is $4$ away from the next multiple of $9$, and so three cubes are not enough for it.
+
+Is the second answer $4$, $5$, $6$ or $7$? In 2015 this was still open. Samir Siksek wrote then that people believe in four, and that the last load that needs more might be $7{,}373{,}170{,}279{,}850$.
+
+Oliver found this shocking. A question about blocks, and nobody can answer it? Professor Abel only asked him how he would like to find out. One cannot try all the loads, and an obstacle that has not been found is no proof that there is none.
+
+But an obstacle that *has* been found saves work. Before a computer looks for three cubes with the sum $n$ for weeks, somebody divides $n$ by $9$. If it leaves $4$ or $5$, the computer may stay switched off. This holds even if negative numbers are allowed, since the cube of a negative number is also $0$, $1$ or $-1$ more than a multiple of $9$.
+
+## The road so far
+
+![Figure 7. Remainders show what cannot be done. Whether everything else can be done is another question.](figs/07-en.svg)
+
+Rennagrun nailed a small board to the shed, beside the fourth rope. The first line is his, and the others are by his wife, who owned the socks:
+
+::: {.verse}
+**Rules for the Fourth Rope**
+
+| Three ropes for five in every six,
+|     The fourth may keep the washing dry.
+| But do not trust to luck or tricks:
+|     Here is the rule for you to try.
+|
+| Divide by four while four goes in,
+|     Then ask what eight has left behind.
+| If that is seven, then begin
+|     To take the socks down. Never mind.
 :::
 
-"Four and one and one and one," said the girl from the Sevens. "And where's the lamp for my aunt?"
+The next load was $92$. Oliver divided by four and got $23$. He divided by eight, went behind the shed without a word, and came back with seven socks and the rope.
 
-Oliver looked at the green. Thirteen loads of tiles lay there in the morning dew, and beside each load lay three lamps. The aunt sat on her single tile with her hands in her lap. In the daylight she looked contented. One could see that this would change at ten.
-
-"Then the Sevens borrow one," he said. "The Fives have only got two floors, four and one. They've got a lamp too many."
-
-They went over to the Fives. The Fives were very willing. But the three lamps hung on one cord, and on the cord hung a small label. *Sun, Moon and Star. Sold only together. If the cord is cut, all three go out. Edmund & Sons.*
-
-"So that's where the discount came from," said Alice.
-
-![Figure 1. Three loads with four floors, and three lamps on each cord. In each load somebody sits in the dark.](figs/1-lamps.svg)
-
-## Two trays
-
-The bill said thirty-nine lamps, and it was right. Only Oliver was not. "How many loads are there that need all four floors?" he asked. "Perhaps it's just the Sevens."
-
-"The choir's got four," said Alice. "Twenty-five, sixteen, one and one."
-
-But Rennagrun was already kneeling among the choir. He picked up sixteen and one and one, and he moved them about a little, like somebody who looks for the cold side of a pillow. Nine and nine. "Twenty-five, nine and nine," he said. "Three floors. I only had to ask it twice."
-
-So that did not help. If three floors lie there, one can see that it works. If they do not, perhaps one has only not asked often enough. Oliver asked the Fifteens, nine times. Then he lay down on his back in the grass.
-
-Alice had taken Rennagrun's tray, the one for four tiles. On Monday the tray had told them everything. She carried off a floor by fours, and there was nothing left, or one. She carried off three floors, and there was nothing left, or one, or two, or three.
-
-"It says yes to everything now," she said. "It's got no opinion any more."
-
-"What do you do with a witness like that?" asked the professor. He was holding the cord of the Tens, and he was trying to find out which of the lamps was the moon.
-
-"I ask it something harder." She looked round. On the other side of the green the tile maker was unloading her barrow, and she had a tray as well. "I take *two* trays. One in each hand. By eights!"
-
-It went faster, too. From a floor of nine there was one tile left when the eight were gone. Sixteen left nothing, and twenty-five left one. Four filled only one of the two trays, and so it left four. Thirty-six left four again. She did all the floors that lay there, and then she made larger ones out of other people's tiles, until the other people complained.
-
-"One, four, one, nothing," said Alice. "One, four, one, nothing. There's never anything else."
-
-![Figure 2. The floors are carried off by eights. What is left is one, or four, or nothing.](figs/2-eights.svg)
-
-"And why?" said Oliver from below.
-
-"If the side's even, it's all blocks of four. Then four are left, or none. And if it's odd..." She thought of a card from the professor's drawer. "Then it's eight triangles and one tile in the middle."
-
-Oliver sat up. "Then I can do three floors at once," he said. "I just take three of your numbers. One and one and one is three. Four and one and one is six. Four and four is eight, that's nothing, and one is one." He went on writing on the back of the bill for quite a while, and then he read it out. "Nothing, one, two, three, four, five, six."
-
-"And seven?"
-
-"Seven isn't there."
-
-They both looked at the board of the Sevens, and then at the board of the Fifteens. Fifteen is one eight and seven.
-
-"I could've asked them nine hundred times," said Oliver.
-
-## The Twenty-eights
-
-So two villages needed a fourth lamp, and there was only one question left. The Twenty-eights had laid sixteen and three times four, because it was cosier. But twenty-eight is three times eight and four, and four was on Oliver's list. "You only have to ask twice, like the choir," said Oliver.
-
-Stop here for a moment, before you go on, and try it, too. Which three squares make twenty-eight? And if you do not find any: how can three of the numbers 0, 1 and 4 leave a four?
-
-The Twenty-eights tried until ten o'clock. Rennagrun asked the load twice and then six times. Then he sat back on his heels, and Alice waited for his "sorry", but he only scratched his ear.
-
-"How do you get your four?" she asked Oliver. "Show me."
-
-"Four and nothing and nothing," he said. "Or four and four and four, that's twelve, that's four as well. There isn't any other way."
-
-"And where's the one?"
-
-"There's no one in it."
-
-"Then there's no odd side," said Alice slowly. "They're *all* even. All three floors."
-
-Oliver took four tiles and pushed them together, so that they made one big tile, and four more, and four more. If all the sides are even, each floor can be laid with big tiles, and nobody has to cut one. He pushed until there were no small ones left. Then he counted.
-
-"Seven," he said. "It's the *Sevens* again. They've only put on a thick coat."
-
-![Figure 3. If all three sides are even, one can lay with big tiles of two by two. Twenty-eight tiles are seven big ones, and seven does not work.](figs/3-coat.svg)
-
-"And a hundred and twelve is the Twenty-eights with a coat on," said Alice. "And so on. For ever."
-
-"Seven, fifteen and twenty-eight, then. Three lamps," said Oliver. He folded the bill. He did not look like somebody with a discount.
-
-"And all the others work with three?" asked Rennagrun. "Can I promise that as well?"
-
-The children looked at the professor. He had got the cord round his neck by now.
-
-"It's true," he said. "Each load that's not a seven over eight, and not one of those in a coat, can be laid with three floors. But I can't show it to you on a green. It needs far more than trays. A man wrote it down in 1801, when he was twenty-four, and the book is rather thick."
-
-"Then I'd rather promise four," said Rennagrun.
-
-## Not flat
-
-The Edmund of this land had his stall by the gate. He sold calendars that were good for almost ever, and lamps, and sugar. Single lamps he did not keep, he said. Nobody wanted a moon without a star. But two were hanging in the stall for decoration, and as it was for a dance...
-
-"Two," said Oliver. "We need three."
-
-"I can do you a very nice calendar," said Edmund.
-
-The girl from the Sevens had come along, because of the sugar. The aunt had bought twenty-four lumps. The girl put them on the counter and began to build. She did not lay them flat. She built two by two by two. One of these takes eight lumps, and out of twenty-four she got three, and they looked very smart.
-
-"And that's the same question," she said. "Only it's not flat. How many dice do I need?"
-
-Then the aunt took one lump for her coffee.
-
-The girl looked at what she had. Twenty-three. The next larger one would be three by three by three, and that takes twenty-seven. So there were only the ones with eight and the ones with one. Two with eight, and then seven single ones.
-
-"Nine!" she said indignantly. "With one *less*!"
-
-![Figure 4. Twenty-four lumps are three cubes. Twenty-three are nine.](figs/4-sugar.svg)
-
-This went round the green in a minute. The eleven children of the Forty-ones came with their windmills in their belts, and somebody fetched the sack of sugar for the whole dance. By four in the afternoon they had tried every number up to two hundred and fifty, and they had a list. Most of the numbers needed fewer than seven. Only two of all of them needed nine. One was twenty-three. The other was two hundred and thirty-nine.
-
-"And after that?" asked Oliver.
-
-"After that there aren't any more," said the professor. "Nine cubes are always enough, and only these two need all nine. But for that, one needs more than one sack."
-
-Nobody took sugar in the coffee that evening. It had been in too many hands.
-
-## The old floor
-
-At five Rennagrun went over to the sail. He took one corner, and he looked round, and he saw that everybody was standing behind him.
-
-"I always do this one alone," he said.
-
-"We know," said the old man of the Elevens, and he took the other corner.
-
-Under it lay the tiles of the midsummer floor, in two heaps, worn and grey. They laid a square with the side of 28 and a square with the side of 15, side by side, as in the picture on the stamp. Six hundred hands are quick. At the end Rennagrun crept once across the whole thing on his knees and listened. One of the tiles clicked. He turned it round. Then he hit it with the hammer, and he also hit his thumb.
-
-Everybody waited.
-
-"What is it?" said Rennagrun.
-
-"You didn't say sorry," said the girl.
-
-He thought about it, with the thumb in his mouth. "Who to?" he asked.
-
-A woman in felt slippers had come across the green. It was the registrar from the fifth hill. She held the paper beside the floor and looked from the one to the other. She was on holiday, and so she whispered a little louder than usual. "It agrees," she said.
-
-At six o'clock two bells rang behind the hills, the first and the fourth. The registrar looked up to the fifth hill. "The clerk is up there watering the plants," she whispered. "I've told him to hang out a towel if he can hear anything."
-
-The bells rang on. And then, very small, at a window under the roof, somebody hung out a towel, and after it a second one, and a tablecloth.
-
-::: {.play #lamp-wall}
-![](figs/play-still.svg)
-
-**The wall of lamps.** Each number from 1 to 96 has a lamp, and the colour says how many square floors the number needs. The red ones need four. Choose how many lamps hang in one row. For which width do the red ones stand in line? Three of them never do. Touch them and look at their floors. On paper: write the numbers in rows of eight and put a ring round 7, 15, 23, 28, 31 and 39.
-:::
+By now there were a good many things lying about in the barn: a tray for four, a box of windmills, a bent wheel, an address, a flight of stairs. It was time that somebody tried them all out.
 
 ## The mathematical secret
 
-**Three squares are enough for a number exactly when it is not of the form $4^a(8b+7)$.** So the numbers that need a fourth are 7, 15, 23, 28, 31, 39, 47, 55, 60 and so on.
+> **Three squares (the obstacle).** If $n=4^a(8b+7)$ with whole numbers $a,b\ge0$, then $n$ is not a sum of three squares.
+>
+> **Theorem (Legendre, Gauss; without proof here).** Each other whole number $n\ge0$ is a sum of three squares.
+>
+> **Waring's problem.** For $k\ge2$ let $g(k)$ be the smallest $s$ for which each positive whole number is a sum of $s$ $k$-th powers of whole numbers $\ge0$. Then $g(k)$ is finite for each $k$ (Hilbert, 1909), and $g(2)=4$, $g(3)=9$, $g(4)=19$.
+>
+> **Large numbers.** Let $G(k)$ be the smallest $s$ that is enough for all numbers from some place on. Then $G(2)=4$ and $4\le G(3)\le7$.
 
-That these numbers cannot be done is Alice's half, and here it is once more, without the grass. An even square is $(2k)^2=4k^2$, and over 8 it leaves 0 or 4. An odd square is
+How to read the signs: $4^a$ is $4$ multiplied by itself $a$ times, and $4^0=1$. A $k$-th power is $x^k$, that is $k$ factors $x$. A power may be $0$, so "a sum of nine cubes" means nine or fewer.
 
-$$(2k+1)^2=4k(k+1)+1$$
+The proof of the obstacle is a small descent. If $n$ is a multiple of $4$ and a sum of three squares, then $n/4$ is one as well, by the halves. Do this $a$ times, and $8b+7$ would be a sum of three squares, and this contradicts the remainder by $8$. The lower bounds for $g$ come from the traps: below $3^k$ there are only $1$ and $2^k$, and the number just below the last multiple of $2^k$ needs the most pieces. That nothing needs more than nine cubes or nineteen fourth powers is not proved here.
 
-and one of two neighbours $k$ and $k+1$ is even, so it leaves 1. Three of the numbers 0, 1 and 4 make these remainders over 8:
+## Alice's notebook
 
-| Left by the three squares | Together |
-|---|---|
-| 0, 0, 0 or 4, 4, 0 | 0 |
-| 1, 0, 0 or 4, 4, 1 | 1 |
-| 1, 1, 0 | 2 |
-| 1, 1, 1 | 3 |
-| 4, 0, 0 or 4, 4, 4 | 4 |
-| 4, 1, 0 | 5 |
-| 4, 1, 1 | 6 |
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Squares leave $0$, $1$, $4$ by $8$ | A dial with three marks | See that three floors never leave $7$ |
+| Halve three even sides | Blocks of four tiles | Carry the obstacle from $7$ to $28$ |
+| $4^a(8b+7)$ | Fifteen dark places on the map | Know when the fourth floor is needed |
+| The trap below $3^k$ | Seven single blocks | See where $4$, $9$ and $19$ come from |
+| For all, or from some place on | Two bad loads in a long list | Keep two questions apart |
+| Remainders by $9$ | A computer that stays off | Do not search where nothing is |
 
-Seven does not come. And if a number that can be divided by 4 is a sum of three squares, all three sides are even, because each odd side would leave a one over 4, and one, two or three of them do not make four. Then $n=(2x)^2+(2y)^2+(2z)^2$, and $\frac n4=x^2+y^2+z^2$ is a sum of three squares, too. So the coat changes nothing. If 7 does not work, then 28 does not work either, nor 112, nor 448.
+## Think about it
 
-The other half says that all the other numbers do work. Legendre wrote a proof in 1798, but it had a gap. Gauss proved it completely in 1801. Why is it so much harder than with two squares or with four? With two and with four, good times good is good. With three this is wrong: $3=1+1+1$ and $5=4+1+0$ are good, and $3\cdot5=15$ is not. So one cannot build the numbers from their primes, and one needs another tool.
+1. Does $240$ need the fourth floor? And $2026$?
+2. Continue the table of traps with fifth powers. Which load is it, and how many pieces does it need?
+3. Oliver says: "A load that leaves $7$ by $8$ needs four floors. So the load with one tile more surely needs four as well." Look at $8$, $16$, $24$ and $32$. Is he right? And can a load and the next one both need four?
 
-The question of the girl from the Sevens is called Waring's problem. In 1770 Edward Waring wrote that nine cubes are always enough, and nineteen fourth powers, and so on. In 1909 David Hilbert proved the "and so on": **for each power there is a number of terms that is always enough.** For squares it is 4, for cubes 9 and for fourth powers 19. Only 23 and 239 need all nine cubes. From 455 on, seven cubes are always enough. Perhaps even four are enough from some number on, but nobody knows.
-
-## Try it at home: the last lump
-
-Count out 24 sugar lumps or dice, and build as few full cubes as you can. Then take one away and begin again. After that, look for a number below 50 that needs eight cubes. There are two.
-
-## Puzzles
-
-1. Which of these loads need a fourth lamp: 39, 44, 60, 100, 112?
-2. Someone wants to make a wall of 79 tiles, but with fourth powers, that is, with 1, 16, 81 and so on. How many terms are needed?
-3. Take any number $n$ and lay $8n+3$ as three squares. Why are all three sides odd? And what does it say about $n$, if you remember the eight triangles and the one in the middle?
-
-::: answers
-**1.** 39, 60 and 112. 39 is four eights and seven. 60 is fifteen in a coat, and 112 is seven in two coats. 44 is $36+4+4$, and 100 is one square. **2.** Nineteen. 81 is too large, so there are only four sixteens and fifteen ones. **3.** Only $1+1+1$ leaves a three over eight. So each square is eight triangles and one, and if you take away the three ones and divide by eight, $n$ is a sum of three triangular numbers, some of them perhaps 0. For $n=11$ this is $91=81+9+1$ and $11=10+1+0$.
+::: {.answers}
+**Answers.** 1. $240=4\cdot60=16\cdot15$, and $15$ leaves $7$ by $8$. So yes: socks down. $2026$ is even but no multiple of $4$, so it stays as it is, and it leaves $2$. Three floors are enough, and in fact $2026=45^2+1^2$. 2. Below $3^5=243$ there are only $1$ and $32$. The last multiple of $32$ before $243$ is $224$, so the trap is $223=6\cdot32+31\cdot1$, and it needs $37$ pieces. 3. He is not right. These loads need one, two or three: $16$ is a square, $8=4+4$ and $32=16+16$, and $24=16+4+4$. But two neighbours can both need four, if one of them is a multiple of $4$: $111=8\cdot13+7$ and $112=16\cdot7$.
 :::
 
-## Where the story is not quite true
+## History notes
 
-There are cords of lamps on which all the lamps go out if one fails, but only Edmund & Sons print it on the label with pride. The list up to two hundred and fifty can be made with sugar, but only if one writes down what one already has. And a load with three floors is not always found by asking twice.
+**A very shy man.** Edward Waring studied medicine and became a doctor in 1767, but by 1770 he had given it up. He was very short-sighted and very shy, which is hard on a doctor. He was also a professor of mathematics in Cambridge, and he never gave a lecture. In 1770 he wrote that every whole number is a sum of at most nine cubes, and of at most nineteen fourth powers. He gave no proof and did not say how he had come to it. It took mathematics more than two hundred years until all of this was settled. The proof for nine cubes that Wieferich published in 1909 had a mistake, and Kempner corrected it in 1912. The nineteen came last, in 1986, from Balasubramanian and others.
 
-## On the landing
+*Source: MacTutor, "Waring"; MathWorld, "Waring's Problem"; S. Siksek, "Every integer greater than 454 is the sum of at most seven positive cubes", arXiv 1505.00647 (2015).*
 
-At nine the lamps were lit. They hung over the green in threes, sun and moon and star, and Edmund's two hung over the Fifteens and over the aunt. Only the Twenty-eights still had one floor in the dark. They had cast lots for it, and they said that it was cosy.
+**Thirty-three.** If cubes of negative numbers are allowed too, one can ask which numbers are a sum of three cubes. $29=3^3+1^3+1^3$ is quickly done, and $32$ is impossible, since it leaves $5$ by $9$. $33$ leaves $6$, so nothing forbids it. But for 64 years nobody found the cubes. In 2019 Andrew Booker let a large computer work for three weeks, and out came three numbers, $8{,}866{,}128{,}975{,}287{,}528$, $-8{,}778{,}405{,}442{,}862{,}239$ and $-2{,}736{,}111{,}468{,}807{,}040$. Their cubes add up to $33$. Booker jumped for joy in his office. The cousin behind the quarry has asked for a list of the wood.
 
-Then somebody came running from the last wagon, out of breath. "It's a girl!" She weighed seven pounds, and she was very loud.
-
-It took a moment. Then Rennagrun turned round to the tile maker, and the tile maker already had a tile in her hand, one of those from yesterday, without a name. "Twenty-*nine*," he said, and he was down on his knees. Five by five for the dancers. Two by two for the mother, for the child and for sitting quietly. That was two floors, and three lamps, and one of the lamps was too many. They put it in the grass, and the cat lay down beside it.
-
-"What shall I write on the tile?" asked the tile maker.
-
-"She hasn't got a name yet," said the oldest of the Twenty-nines.
-
-"Then I'll leave it open," said the tile maker, and she laid it down with the empty side below.
-
-The choir sang the old song, and after that it sang a new one.
-
-::: verse
-| Three lamps for a village will mostly be right,
-| but count it by eights while you still have the light.
-| If seven stay over, or four times a seven,
-| go borrow a lamp from the stars up in heaven.
-:::
-
-They cut the cake as well. It had stood on the fence since Wednesday, and it had been *For next year*, but the girl from the Sevens had already eaten the last two words. Now there was only *For*. "For whom?" asked the old man of the Elevens. Nobody could think of anybody whom it was not for.
-
-Soon after ten a stroke came out of the ground.
-
-It was deep and slow, and the lamps trembled on their cords. No hill has a bell like that. The band stopped. They all stood on their floors and counted, and when it was quiet again nobody said the number aloud. Alice opened her notebook. There it said 1, 1, 4, 1 and 8. She wrote another 8 beside them and looked at it for a while. Then she closed it, because Oliver had fallen over the cat.
-
-![Figure 5. The midsummer floor. One lamp was too many, and the cat has it.](figs/5-night.svg)
-
-They danced until the clock struck midnight.
-
-"That's the seventh hill," said Rennagrun. He was sitting on the fence, and he had cake on his leather knees.
-
-The professor held his watch to the light of the moon, that is, the middle one on the cord. "It's a quarter to twelve," he said.
-
-"Yes," said Rennagrun. "It does that. The gear cutter says that it isn't the clock. It's the year. There's always a bit of it left over."
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Nobody knows yet · Cubes with a minus**
-
-May one also take cubes away? Then 29 is $3^3+1^3+1^3$, but for 33 nobody found three cubes for 64 years. In 2019 Andrew Booker from Bristol let a computer search, and it found three numbers with sixteen digits each. In the same year Booker and Andrew Sutherland found three cubes for 42. A number that leaves 4 or 5 over nine never works. For all the others people believe that there is a way, but nobody has proved it. When 42 was done, the smallest open number was 114.
-
-*Source: J. Pavlus, "Sum-of-Three-Cubes Problem Solved for 'Stubborn' Number 33", Quanta Magazine, 26 March 2019, with an update of September 2019.*
-:::
-
-::: card
-**Who was it? · The doctor who saw badly**
-
-Edward Waring became professor of mathematics in Cambridge in 1760, when he was 23. After that he also studied medicine, and he was a doctor of medicine in 1767. He worked in several hospitals, but by 1770 he had given it up. Somebody wrote about him that he was very short-sighted and very shy. He gave no lectures, and his handwriting was almost impossible to read. In a book with the title *Algebraic Meditations* he put down the sentence about the nine cubes and the nineteen fourth powers. He gave no proof.
-
-*Source: MacTutor History of Mathematics, "Edward Waring".*
-:::
-
-::: links
-**Next tale:** 7.1, *What Is Left Over Is Divided Again*, where a wheel is needed for a year with a bit left over.
-
-**Look back:** T1 6.1, *The Load That Will Not Lie Down*, for the tray that knew only one word, and T1 6.5, *Four Squares Are Always Enough*, for the promise.
-
-**A postcard from the station S8** (Patterns, Rules and Data): *"Dear Oliver, on our fence the boards 7, 15 and 23 are red, and so we have painted 31 red in advance. It was right. Only now somebody asks us about 28. Edmund & Sons, Fence Branch."*
-
-**In the Math3 Handbook:** T1, section 6.6, propositions `prop:sqs-three-squares-obstruction` and `prop:sqs-three-squares`.
-:::
+*Source: J. Pavlus, "Sum-of-Three-Cubes Problem Solved for 'Stubborn' Number 33", Quanta Magazine, 26 March 2019.*

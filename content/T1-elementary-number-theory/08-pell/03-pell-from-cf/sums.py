@@ -1,61 +1,68 @@
-"""The numbers of T1 8.3: the towers of the roots of 7, 13 and 61, floor by floor, and how large the field is."""
+"""Each number of T1 8.3: the towers (continued fractions) of the roots of 7, 13 and 61, their pairs and their misses."""
 from math import isqrt, sqrt
 
 
-def tower(d, n):
-    """The first n floors of the root of d: floor, x, y, miss."""
-    a0 = isqrt(d); m, q, a = 0, 1, a0
-    p0, q0, p, r = 1, 0, a0, 1
-    out = [(a0, p, r, p*p-d*r*r)]
-    while len(out) < n:
-        m = a*q-m; q = (d-m*m)//q; a = (a0+m)//q
-        p0, q0, p, r = p, r, a*p+p0, a*r+q0
-        out.append((a, p, r, p*p-d*r*r))
+def tower(d, floors):
+    """For each floor: (P, Q, a) with the number (root d + P)/Q on it and its whole part a, and the pair (x, y) so far."""
+    root, p, q, out = isqrt(d), 0, 1, []
+    (x0, y0), (x, y) = (0, 1), (1, 0)
+    for _ in range(floors):
+        a = (root + p) // q
+        (x0, y0), (x, y) = (x, y), (a * x + x0, a * y + y0)
+        out.append(((p, q, a), (x, y)))
+        p = a * q - p
+        q = (d - p * p) // q
     return out
 
 
+def period(d):
+    row = [q for (_, q, _), _ in tower(d, 400)]
+    return row.index(1, 1)
+
+
+def misses(d, floors):
+    return [x * x - d * y * y for _, (x, y) in tower(d, floors)]
+
+
 def least(d):
-    y = 1
-    while isqrt(d*y*y+1)**2 != d*y*y+1: y += 1
-    return isqrt(d*y*y+1), y
+    k = period(d)
+    n = k if k % 2 == 0 else 2 * k
+    return n, tower(d, n)[-1][1]
 
 
-# seven: the answer stands on floor 4, just before the double number
-T = tower(7, 5)
-assert [f[0] for f in T] == [2, 1, 1, 1, 4] and [f[1:3] for f in T] == [(2, 1), (3, 1), (5, 2), (8, 3), (37, 14)] and [f[3] for f in T] == [-3, 2, -3, 1, -3]
-assert 64 == 7*9+1 and 5+3 == 8 and 2+1 == 3
-# thirteen: once round is one too few, twice round is one too many
-T = tower(13, 11)
-assert [f[0] for f in T] == [3, 1, 1, 1, 1, 6, 1, 1, 1, 1, 6]
-assert [f[1:3] for f in T[:10]] == [(3, 1), (4, 1), (7, 2), (11, 3), (18, 5), (119, 33), (137, 38), (256, 71), (393, 109), (649, 180)]
-assert [f[3] for f in T[:10]] == [-4, 3, -3, 4, -1, 4, -3, 3, -4, 1] and 18*18 == 324 and 13*25 == 325
-assert 6*18+11 == 119 and 6*5+3 == 33 and 649**2 == 421201 == 13*180**2+1 and 180**2 == 32400 and 13*32400 == 421200
-# sixty-one
-T = tower(61, 24)
-assert [f[0] for f in T] == [7, 1, 4, 3, 1, 2, 2, 1, 3, 4, 1, 14, 1, 4, 3, 1, 2, 2, 1, 3, 4, 1, 14, 1]
-assert T[10][1:] == (29718, 3805, -1) and T[21][1:] == (1766319049, 226153980, 1) and T[11][1:3] == (440131, 56353)
-assert 14*29718+24079 == 440131 and all((f[3] < 0) == (i % 2 == 0) for i, f in enumerate(T))
-assert [f[1:3] for f in T[:4]] == [(7, 1), (8, 1), (39, 5), (125, 16)]
-X, Y = 1766319049, 226153980
-assert X*X == 3119882982860264401 and 61*Y*Y == X*X-1 and [f[3] for f in T].index(1) == 21
-# the rule: the first +1 of the tower is the least answer, and it stands before a double number
-for d in range(2, 60):
-    if isqrt(d)**2 == d: continue
-    T = tower(d, 60); i = [f[3] for f in T].index(1)
-    assert T[i][1:3] == least(d) and T[i+1][0] == 2*isqrt(d)
-    k = next(j for j in range(1, 60) if T[j][0] == 2*isqrt(d))
-    assert i+1 == (k if k % 2 == 0 else 2*k)
-# how large it is, in kilometres
-km = X/1000
-assert int(km) == 1766319 and round(km/384400, 1) == 4.6 and km > 1391000 and round(km/1391000, 2) == 1.27
-assert 40000 < km and km/40000 > 44 and round(km/5/24/365) == 40
-w = 1/(X+Y*sqrt(61))
-assert round((X+Y*sqrt(61))/1000) == 3532638 and 2.8e-10 < w < 2.9e-10
-# puzzles
-assert least(3) == (2, 1) and tower(3, 3)[2][0] == 2
-assert [f[1:] for f in tower(19, 6)][-1] == (170, 39, 1) and [f[0] for f in tower(19, 7)] == [4, 2, 1, 3, 1, 2, 8]
-assert [f[1:3] for f in tower(19, 6)] == [(4, 1), (9, 2), (13, 3), (48, 11), (61, 14), (170, 39)] and 170**2 == 28900 == 19*39**2+1
-assert [f[0] for f in tower(29, 6)] == [5, 2, 1, 1, 2, 10] and tower(29, 10)[4][3] == -1 and tower(29, 10)[9][1:] == (9801, 1820, 1)
-# cards
-assert 32188120829134849**2 == 313*1819380158564160**2+1
-print('T1 8.3 ok')
+GAPS7 = [1.0] + [abs(x - y * sqrt(7)) for _, (x, y) in tower(7, 4)]
+MISS7, MISS13, MISS61 = misses(7, 8), misses(13, 10), misses(61, 22)
+
+if __name__ == '__main__':
+    t = tower(7, 5)
+    assert [f for f, _ in t] == [(0, 1, 2), (2, 3, 1), (1, 2, 1), (1, 3, 1), (2, 1, 4)]
+    assert [p for _, p in t] == [(2, 1), (3, 1), (5, 2), (8, 3), (37, 14)] and MISS7 == [-3, 2, -3, 1] * 2
+    assert [round((sqrt(7) + p) / q, 3) for (p, q, _), _ in t] == [2.646, 1.549, 1.823, 1.215, 4.646]
+    assert [round(g, 3) for g in GAPS7] == [1, .646, .354, .292, .063]
+    assert (3 * 1 + 2, 1 + 1) == (5, 2) and (5 + 3, 2 + 1) == (8, 3) and (4 * 8 + 5, 4 * 3 + 2) == (37, 14)
+    assert [round(g, 4) for g in GAPS7[2:]] == [.3542, .2915, .0627]
+    # the number on a floor says how often the new gap fits into the gap before it, and its denominator is the last miss
+    for d in (7, 13, 61, 62, 109):
+        rows = tower(d, 6)
+        gaps = [1.0] + [abs(x - y * sqrt(d)) for _, (x, y) in rows]
+        for n in range(1, 6):
+            (p, q, _), _ = rows[n]
+            assert abs((sqrt(d) + p) / q - gaps[n - 1] / gaps[n]) < 1e-4
+            assert q == abs(misses(d, 6)[n - 1])
+    assert 28 - 25 == 3 and 15 - 14 == 1
+    assert [a for (_, _, a), _ in tower(13, 6)] == [3, 1, 1, 1, 1, 6]
+    assert [p for _, p in tower(13, 10)] == [(3, 1), (4, 1), (7, 2), (11, 3), (18, 5), (119, 33), (137, 38), (256, 71), (393, 109), (649, 180)]
+    assert MISS13 == [-4, 3, -3, 4, -1, 4, -3, 3, -4, 1] and (324 + 325, 90 + 90) == (649, 180)
+    assert [a for (_, _, a), _ in tower(61, 12)] == [7, 1, 4, 3, 1, 2, 2, 1, 3, 4, 1, 14]
+    assert MISS61[:11] == [-12, 3, -4, 9, -5, 5, -9, 4, -3, 12, -1] and MISS61[-1] == 1
+    assert tower(61, 11)[-1][1] == (29718, 3805) and tower(61, 22)[-1][1] == (1766319049, 226153980)
+    assert 1766319049 ** 2 - 61 * 226153980 ** 2 == 1
+    assert {d: (period(d), *least(d)) for d in (7, 13, 60, 61, 62)} == {
+        7: (4, 4, (8, 3)), 13: (5, 10, (649, 180)), 60: (4, 4, (31, 4)), 61: (11, 22, (1766319049, 226153980)), 62: (4, 4, (63, 8))}
+    # below 200 each d that is not a square has an answer; the text gives the reason for all
+    assert all(least(d)[1][0] ** 2 - d * least(d)[1][1] ** 2 == 1 for d in range(2, 200) if isqrt(d) ** 2 != d)
+    assert least(109)[1][0] == 158070671986249 and period(3) == 2 and least(3)[1] == (2, 1)
+    assert period(17) == 1 and tower(17, 2)[0][1] == (4, 1) and least(17)[1] == (33, 8)
+    # the field in kilometres; the sun is about 1,391,000 km wide, the moon is about 384,000 km away
+    assert 1766319049 // 1000 == 1766319 and round(226153980 / 1000) == 226154 and 1766319 > 1391000 and 226154 > 384000 / 2
+    print('ok')
