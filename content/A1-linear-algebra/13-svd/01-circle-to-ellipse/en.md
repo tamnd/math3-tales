@@ -19,10 +19,10 @@ The brass plate can be read before you start. The first column says where the ar
 
 | Plate of the machine | What happens to the disc |
 |---|---|
-| 3 0 / 0 1 | It becomes three times as wide and stays as high as before |
-| 1 2 / 0 1 | It becomes long and leans to the right |
-| 2 0 / 0 2 | It becomes a disc twice as wide and twice as high |
-| 2 0 / 0 0 | It becomes a line without any width |
+| $\begin{pmatrix}3&0\\0&1\end{pmatrix}$ | It becomes three times as wide and stays as high as before |
+| $\begin{pmatrix}1&2\\0&1\end{pmatrix}$ | It becomes long and leans to the right |
+| $\begin{pmatrix}2&0\\0&2\end{pmatrix}$ | It becomes a disc twice as wide and twice as high |
+| $\begin{pmatrix}2&0\\0&0\end{pmatrix}$ | It becomes a line without any width |
 
 By noon there were ellipses on the floor, on the window sill and inside one of Alice's boots. An **ellipse** is a circle that was pulled along one line and perhaps pushed along another line at a right angle to it. Some were fat and some were thin. But there was never an egg among them, with one end thicker than the other, and never a pear. All twelve machines, whatever was written on them, could make only this one kind of shape.
 
@@ -70,7 +70,7 @@ So Alice looked for a better pair. She drew a cross on a new disc, two arms at a
 
 ![Figure 3. Three crosses from the table. Only the one in the middle goes in with a right angle and comes out with a right angle.](figs/03-en.svg)
 
-At $45$ degrees the cross came out as a cross. This is no accident of the four numbers. Look at the first line of the table and at the last one. A cross that is turned by $90$ degrees is the same cross again, but one of its arms points the other way. So the angle that was too narrow, $36.9$ degrees, has been replaced by the angle on its other side, $180-36.9=143.1$ degrees, which is too wide. In between it changes without a jump. Whatever goes from too narrow to too wide without a jump must pass the right angle on its way. The four numbers only decide where this happens. For the machine 1 2 / 0 1 it happens at $67.5$ degrees.
+At $45$ degrees the cross came out as a cross. This is no accident of the four numbers. Look at the first line of the table and at the last one. A cross that is turned by $90$ degrees is the same cross again, but one of its arms points the other way. So the angle that was too narrow, $36.9$ degrees, has been replaced by the angle on its other side, $180-36.9=143.1$ degrees, which is too wide. In between it changes without a jump. Whatever goes from too narrow to too wide without a jump must pass the right angle on its way. The four numbers only decide where this happens. For the machine $\begin{pmatrix}1&2\\0&1\end{pmatrix}$ it happens at $67.5$ degrees.
 
 And this cross is the pair that Alice wanted. Every other arrow on the disc is mixed from the two arms. The machine pulls the first arm to $6.71$ and the second arm to $2.24$, and the arms are still at a right angle. So the disc is pulled along one line and pulled along another line at a right angle to it. That is an ellipse, and it cannot be an egg.
 
@@ -128,7 +128,7 @@ That works for each machine. The table only multiplies its second axis by a numb
 
 ## The bread that nobody could butter
 
-The last machine by the door had the plate 2 0 / 0 0. Oliver gave it the heel of the loaf that was left, cut round. What came out was $4$ hands long and had no width at all. You could see it from the front, but not from the end, and butter was out of the question.
+The last machine by the door had the plate $\begin{pmatrix}2&0\\0&0\end{pmatrix}$. Oliver gave it the heel of the loaf that was left, cut round. What came out was $4$ hands long and had no width at all. You could see it from the front, but not from the end, and butter was out of the question.
 
 Its singular values are $2$ and $0$. The value $0$ means that one arm of the cross is squashed to nothing, and then the ellipse is a flat line. In a larger machine with nine numbers a ball goes in, and an **ellipsoid** comes out, a ball that was pulled along three lines at right angles. It has three singular values, and each $0$ among them takes away one dimension.
 
@@ -188,12 +188,12 @@ The sign $\lVert\mathbf x\rVert$ means the length of the arrow $\mathbf x$. If t
 
 ## Think about it
 
-1. The machine 0 2 / 1 0 exchanges the two directions and makes one of them longer. What does it do to the disc, and what are its singular values?
+1. The machine $\begin{pmatrix}0&2\\1&0\end{pmatrix}$ exchanges the two directions and makes one of them longer. What does it do to the disc, and what are its singular values?
 2. All the arrows that come out of a certain machine have length $3$ if arrows of length $1$ go in. What do you know about its singular values? Which cross stays a cross?
-3. The machine 1 1 / 1 1 turns the disc into a line. How long is the line, and in which direction does it lie?
+3. The machine $\begin{pmatrix}1&1\\1&1\end{pmatrix}$ turns the disc into a line. How long is the line, and in which direction does it lie?
 
 ::: {.answers}
-**Answers.** 1. The arrow $(1,0)$ goes to $(0,1)$ and the arrow $(0,1)$ goes to $(2,0)$. The disc becomes an ellipse that is twice as wide as it is high, and the singular values are $2$ and $1$. 2. Both are $3$. The disc becomes a larger disc, and every cross stays a cross. A circle has no longest direction. 3. Both columns are $(1,1)$, so everything comes out along this diagonal. The matrix $A^{\mathsf T}A$ is 2 2 / 2 2 with the eigenvalues $4$ and $0$, so the singular values are $2$ and $0$. The line reaches $2$ to each side, and it is $4$ long.
+**Answers.** 1. The arrow $(1,0)$ goes to $(0,1)$ and the arrow $(0,1)$ goes to $(2,0)$. The disc becomes an ellipse that is twice as wide as it is high, and the singular values are $2$ and $1$. 2. Both are $3$. The disc becomes a larger disc, and every cross stays a cross. A circle has no longest direction. 3. Both columns are $(1,1)$, so everything comes out along this diagonal. The matrix $A^{\mathsf T}A$ is $\begin{pmatrix}2&2\\2&2\end{pmatrix}$ with the eigenvalues $4$ and $0$, so the singular values are $2$ and $0$. The line reaches $2$ to each side, and it is $4$ long.
 :::
 
 ## History notes

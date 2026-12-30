@@ -115,14 +115,15 @@
 \newcommand\taleend{\par\addvspace{20pt}{\centering\color{accent}\rule[.4ex]{3.2em}{.5pt}\hspace{.8em}\raisebox{.05ex}{\rotatebox[origin=c]{45}{\rule{3.2pt}{3.2pt}}}\hspace{.8em}\rule[.4ex]{3.2em}{.5pt}\par}\nopagebreak\addvspace{2pt}}
 \newtcolorbox{talesecret}{enhanced,breakable,frame hidden,boxrule=0pt,colback=tint,arc=4pt,left=11pt,right=11pt,top=9pt,bottom=9pt,before skip=8pt,after skip=11pt,before upper={\setlength{\parindent}{0pt}\setlength{\parskip}{6pt plus 1pt}},parbox=false}
 \newenvironment{talehistory}{\setlength{\parindent}{0pt}\setlength{\parskip}{6pt plus 1pt}}{\par}
-\newenvironment{talesource}{\par\nopagebreak\begingroup\footnotesize\color{soft}\raggedright\setlength{\parskip}{2pt}}{\par\endgroup\addvspace{13pt}}
+% The second \nopagebreak comes after the colour, because TeX may end a page after a change of the colour.
+\newenvironment{talesource}{\par\nopagebreak\begingroup\footnotesize\color{soft}\raggedright\setlength{\parskip}{2pt}\nopagebreak}{\par\endgroup\addvspace{13pt}}
 \newtcolorbox{talesofar}{blanker,breakable,borderline west={2pt}{0pt}{rule},left=10pt,before skip=8pt,after skip=14pt,fontupper=\small\color{soft}}
 \newtcolorbox{taleplay}{colback=paper,colframe=rule,boxrule=0.6pt,arc=5pt,left=8pt,right=8pt,top=8pt,bottom=8pt,before skip=12pt,after skip=12pt,fontupper=\small,before upper={\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}\raggedright},parbox=false}
 \newtcolorbox{talecard}{colback=paper,colframe=rule,boxrule=0.5pt,arc=1pt,left=10pt,right=10pt,top=9pt,bottom=7pt,before skip=10pt,after skip=10pt,fontupper=\small,before upper={\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}},parbox=false}
 \newtcolorbox{talelinks}{colback=white,colframe=rule,boxrule=0.5pt,arc=4pt,left=9pt,right=9pt,top=7pt,bottom=7pt,before skip=14pt,fontupper=\small,before upper={\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}},parbox=false}
 % program text is never cut by the end of a page
 \newtcolorbox{talecode}{blanker,left=1em,before skip=8pt,after skip=8pt,fontupper=\small,before upper={\setlength{\parindent}{0pt}\setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}},parbox=false}
-\newenvironment{taleanswers}{\par\addvspace{12pt}\begingroup\small\setlength{\parindent}{0pt}}{\par\endgroup}
+\newenvironment{taleanswers}{\par\addvspace{12pt}\needspace{5\baselineskip}\begingroup\small\setlength{\parindent}{0pt}}{\par\endgroup}
 \renewenvironment{quote}{\list{}{\leftmargin=1.4em\rightmargin=1em}\item\relax}{\endlist}
 
 % ---- links
