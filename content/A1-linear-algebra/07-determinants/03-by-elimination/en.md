@@ -1,214 +1,186 @@
 ---
-title: How to Measure a Crooked Barn
+title: Measuring by Making Simple
+form: 2
 ---
 
-::: sofar
-**The story so far.** By Sunday noon the field of Gregory and Queenie must stand in a deed. The hill has slid, but the field still feeds five geese, because a slide along a wall makes no land and loses none. Oliver has lost a bet about it and has to carry the surveyor's chain. A barn stands on the field as well. Queenie keeps hay in it, and Gregory's geese sleep on the hay.
+The grain store had been designed by a man who disliked right angles, and the builder had not dared to ask him why. No wall stood upright. The door had to be opened uphill. A ball that was laid on the floor went off by itself, and nobody had seen it since. The owner wanted to know only one thing. When the harvest came, how many carts of grain would go in?
+
+One cart fills one cubic metre. So the surveyor needed the volume, and for this he climbed into the lowest corner. Three edges begin there. He wrote each one down as three numbers: how far it goes east, how far north and how far up.
+
+![Figure 1. The grain store and the three edges that begin at its lowest corner.](figs/01-en.svg)
+
+Written under each other, the three edges make a matrix, and the volume is the size of its **determinant**:
+
+$$A=\begin{pmatrix}2&1&1\\4&3&3\\2&2&4\end{pmatrix},\qquad \det A=\ ?$$
+
+This time the edges are the rows and not the columns. The number is the same for both lists. Tale 7.4 gives the reason, and here we only use that rows are easy to calculate with.
+
+## First a field
+
+Oliver looked for a formula for leaning boxes with nine numbers in it. Alice had begun on the back of the paper with something smaller, a field with the edges $(2,1)$ and $(1,3)$. Neither edge lies along the paper, so its area cannot be read off.
+
+She did not measure the field. She pushed it. If the far edge of a field slides along its other edge, the height does not change, and so the area does not change. In numbers, a push adds a multiple of one row to another row. She took half of the first row away from the second:
+
+$$(1,3)-\tfrac12\,(2,1)=(0,\,2.5)$$
+
+Now the second edge stands upright. Then she pushed the first edge along the second, until it lay flat, and it became $(2,0)$.
+
+![Figure 2. Two pushes turn the field into a rectangle. The area is 5 all the time.](figs/02-en.svg)
+
+The field had become a rectangle, $2$ long and $2.5$ high, with the area $5$. A push changes the shape and never the area, so $5$ was the area of the crooked field too. This was the whole plan: do not measure the difficult thing. Change it, in steps that leave the volume alone, until it is an easy thing.
+
+## The staircase
+
+The store has three edges, but a push works there as well. If one edge slides in a direction of the other two, the roof stays at the same height over the floor, and the volume stays the same. We look for pushes that make zeros below the diagonal. This is **elimination**, the method that solved systems of equations in tale 2.2.
+
+![Figure 3. Three pushes. Each one makes a zero, and the volume is the same in all four matrices.](figs/03-en.svg)
+
+The last matrix has only zeros below its diagonal. The numbers $2$, $1$ and $2$ go down through it like a staircase. Such a matrix is called **triangular**, and its determinant needs no more work. It is the product of the stairs:
+
+$$\det A=2\times1\times2=4$$
+
+But the matrix still has some ones in its upper corner. Why may we forget them? Because they could be pushed away too. The last row is $(0,0,2)$. Take half of it away from each of the other rows. They become $(2,1,0)$ and $(0,1,0)$, and only the last column has changed. Then take the second row away from the first, which becomes $(2,0,0)$. What is left is an upright box with the edges $2$, $1$ and $2$.
+
+![Figure 4. The crooked store and the upright box that it can be pushed into. Both hold 4 carts.](figs/04-en.svg)
+
+In the picture the store looks much larger than the box. It is longer, but it is also as thin as a hedge: between its two widest walls there is only about a third of a metre. A drawing shows the length at once and hides the thinness, and this is a good reason to trust the numbers.
+
+The last pushes change no stair, so nobody has to do them. It is enough to know that somebody could.
+
+And if a stair is $0$? Then the product is $0$, and the store is flat. Look at the rows $(2,1,1)$, $(0,0,3)$ and $(0,0,2)$, where the middle stair is missing. The last two edges both go straight up, so they lie on one line. Three edges with only two directions lie in one plane, and not a single grain goes in.
+
+## Half the grain is gone
+
+The owner came to hear the result, and Oliver wished to show him a neat page. In the third row of the store he saw $(2,2,4)$. All three numbers were even, which seemed to him a waste of ink. He wrote $(1,1,2)$ instead and began again, very carefully, and at the end he read out the volume. It was $2$.
+
+An hour before, it had been $4$. The owner went white. Two men were sent to look for mice.
+
+![Figure 5. One edge is half as long, so the store holds half as much.](figs/05-en.svg)
+
+::: {.verse}
+**Who Ate the Grain?**
+
+| The store held four good carts of grain.
+|     By noon there were but two.
+| They searched the roof, they searched the drain,
+|     They asked the cats they knew.
+|
+| "A mouse!" cried one. "A hole!" cried one.
+|     "The moon!" another said.
+| Then Oliver put down his pen
+|     And turned a little red.
+|
+| "I halved a row to make it neat.
+|     I thought it would not mind."
+| "Then write the two outside the door,
+|     Where every man can find."
 :::
 
-The barn leaned to the east. It leaned to the north. And it leaned uphill, which is a thing that no barn ought to be able to do.
+A row is an edge of the store. If one edge becomes half as long, half of the volume is gone. This does not mean that the step is forbidden. It has a price, and the price must be written down. Oliver should have put the factor $2$ in front:
 
-"It got that way little by little," said Gregory, as if he were speaking of an aunt.
+$$\det\begin{pmatrix}2&1&1\\4&3&3\\2&2&4\end{pmatrix}=2\det\begin{pmatrix}2&1&1\\4&3&3\\1&1&2\end{pmatrix}=2\times2=4$$
 
-It had been built without a single nail. The First Surveyors had laid boards flat upon boards, right up to the roof, and as the hill slid, the boards had slid too. From one corner on the ground three edges went out, and not one of them was level, and not one of them was upright. Gwen had painted them, so that nobody could mix them up. The blue one and the red one ran along the floor. The green one was the corner post.
+In a system of equations we may halve a row whenever we like, because the solutions stay the same. Here we do not look for solutions. We look for a volume, and only a push is free.
 
-"For houses we take a smaller square," she said. "Two paces a side. And one small cube of it is one load of hay. Oliver, the chain, please."
+| Step | What happens to the determinant | Why |
+|---|---|---|
+| Add a multiple of one row to another row | It stays the same | The store is pushed, and its height stays |
+| Exchange two rows | It changes its sign | The edges are named in the other order |
+| Multiply a row by $c$ | It is multiplied by $c$ | One edge becomes $c$ times as long |
 
-Oliver, who had it round his neck, unwound himself. They measured each edge three times, how far to the east, how far to the north, how far up, and Alice wrote it down, one edge in each row.
+## The store that would not begin
 
-$$\begin{matrix}\text{blue}\\ \text{red}\\ \text{green}\end{matrix}\quad\begin{pmatrix}2&1&1\\ 2&3&1\\ 2&2&4\end{pmatrix}$$
+The man who disliked right angles had built a second store. Its first edge went neither east nor west:
 
-"And how much hay goes into it?" asked Gwen. "That's what the deed wants."
+$$B=\begin{pmatrix}0&2&1\\1&1&1\\2&0&3\end{pmatrix}$$
 
-![Figure 1. The barn on Wednesday morning, just before the first pull. The geese have been asked to leave.](figs/1-pull.svg)
+The first stair is $0$. No multiple of the first row can make a zero under it, since $0$ times anything is $0$. Oliver was ready to say that this store was flat. But the zero is only in the wrong place. The second row begins with a $1$, so it may go first. This is the second step of the table, and its price is a minus sign.
 
-## The rope
+![Figure 6. The first two rows change places and the sign turns. Then two pushes make the staircase.](figs/06-en.svg)
 
-A field one can draw a box round. They tried that with the barn, and they needed a box for two hundred and sixteen loads, and eight sorts of leftovers in the corners. Alice struck it all out.
+The stairs are $1$, $2$ and $2$. Their product is $4$, and with the price of the exchange we get $\det B=-4$. The store holds $4$ carts. The minus sign says only that the three edges were written down in a left-handed order, like the thumb, the first finger and the middle finger of a left hand.
 
-Oliver was not drawing. He was eating the last slice of quince cheese and looking at the barn over the top of it.
+Sometimes no exchange helps. If every number from the stair downwards is $0$, there is nothing that could go first. The rows from there on have one direction too few, like $(0,0,3)$ and $(0,0,2)$ before. So the store is flat after all, and the determinant is $0$.
 
-"It's a loaf," he said.
+## The race
 
-"It's a barn," said Queenie.
+One could also do without pushing. There is a formula that adds and subtracts products, as $ad-bc$ does for a field. For a store with three edges it has $6$ products. For $n$ edges it has $n!=1\times2\times\dots\times n$ of them. Professor Abel, who made the gates of the last two tales, had come to see the crooked stores, and he and Alice held a race on paper. Alice took the long formula and he took elimination. Every multiplication, division, addition and subtraction counted as one step. Six products of three numbers need $12$ multiplications, and $5$ more steps add them up. That is $17$. Our three pushes need $13$ steps and the product of the stairs needs $2$.
 
-"It's a loaf that somebody has pushed. And if you can push a loaf one way, you can push it back." He licked his thumb. "Yesterday it was the wall. We could take away the wall from the hedge as often as we liked, and the land stayed the same. So we can take the blue edge away from the red one. Or from the green one. Any edge away from any *other* one. We go on until the barn stands so straight that a baby could measure it."
+| Size of the matrix | Products in the long formula | Steps for the long formula | Steps for elimination |
+|---:|---:|---:|---:|
+| 3 | 6 | 17 | 15 |
+| 5 | 120 | 599 | 74 |
+| 10 | 3,628,800 | 36,287,999 | 624 |
+| 20 | 2,432,902,008,176,640,000 | 48,658,040,163,532,799,999 | 5,149 |
 
-Everybody looked at the barn. Then everybody looked down at the harbour, where Boris and Magnus were just carrying a boat up the beach, because it was quicker than emptying it first.
+![Figure 7. The steps of both methods. Each mark on the scale is a thousand times the one before it, and 10⁹ is a one with nine zeros.](figs/07-en.svg)
 
-It took the two giants a quarter of an hour to come up the hill. They wound a rope round the barn, and Magnus spat into his hands.
+For the grain store it is nearly a draw. At size $5$ the long formula is far behind. At size $20$, a computer that does a thousand million steps in each second would need more than $1{,}500$ years for it. Elimination needs about $\tfrac23n^3$ steps for a large matrix, and here that is less than the time of a blink. For a matrix of numbers, computers today usually find the determinant in this way.
 
-"Which way?" asked Boris.
+A computer must be careful with the answer, though. Take a machine that shortens each of $100$ directions to one tenth. Its determinant is $0.1^{100}$, a decimal with ninety-nine zeros after the point before the first other digit. It looks like zero, but nothing is flat, since we can make every direction ten times as long again. A small determinant does not mean that something is nearly flat. It can also mean that there are many directions, or that the unit is large: a garden has a small number in square kilometres. Only a determinant that is exactly $0$ says that there is no way back.
 
-"Red, less one blue," said Oliver. He did it in his head, column by column. *Two less two. Three less one. One less one.* "Nought, two, nought."
+## The road so far
 
-They pulled, slowly and always in the direction of the blue edge. The boards murmured and slid. When the dust had settled, the red edge ran exactly north, and it was level.
+![Figure 8. From the edges to the volume. The exchange is only necessary when a stair is 0.](figs/08-en.svg)
 
-"Now green, less one blue."
+The owner ordered sacks for four carts of grain. On the door of the store, beside a large painted $2$ that nobody wished to remove, Alice pinned the instructions:
 
-*Two less two, two less one, four less one.* Nought, one, three. The corner post swung up. It stood nearly straight, but it still nodded a little to the north, like somebody who is trying not to fall asleep.
+::: {.verse}
+**Down the Stairs**
 
-"And no hay has come out," said Gregory, who had been watching the door.
-
-![Figure 2. Three pulls. After each one, only the row with the light behind it is new.](figs/2-pulls.svg)
-
-## Twice as much hay
-
-"One more," said Oliver. "The green one goes one to the north, and it shouldn't go to the north at all. The red one goes two to the north. So I need *half* a red."
-
-"I don't like halves," said Alice. "With halves I always make mistakes. Wait. I'll double the green row first, and then it comes out even."
-
-She sat down on the chain and wrote. Nought, one, three became nought, two, six. She took away one whole red, nought, two, nought. That left nought, nought, six.
-
-"Two for the blue," she said. "Two for the red. Six for the green. Two times two times six. Twenty-four loads!"
-
-"*Twenty-four*," said Queenie, and she looked at the barn as one looks at a child who has been good at school after all.
-
-"That's odd," said Gregory. "I carried the hay in myself last autumn. It was twelve loads, and for the twelfth I had to use my foot."
-
-Nobody had brought any hay since then. Nobody had taken any away except for the geese. There was not one mistake in Alice's sums. Go through them again, if you like. The other twelve loads came in somewhere, and they did not come in through the door.
-
-Alice went through them three times. Then she turned red up to the ears.
-
-"I haven't pulled it," she said. "I've *built* on it! The first law. If you make one side twice as long, you've got twice the land. When I doubled the green row, I put a second barn on top of the first one."
-
-"In that case it's half of twenty-four," said Oliver kindly. "You're allowed to double. You only have to remember that you've done it."
-
-"Twelve," said Alice.
-
-"Twelve," said Gregory. "With the foot."
-
-So they did it with half a red. The giants pulled once more, only a little. The corner post stood as straight as a candle, nought, nought, three, and one could hear the hay settle down inside with a sigh.
-
-"The floor still slopes," said Magnus.
-
-"It may," said Oliver. "We could pull that straight too, but the two, the two and the three wouldn't change. Two along, two back and three up. That's twelve."
-
-## What was under the barn
-
-Where the barn had leaned over the slope, there was now a strip of ground that had not seen the sun for sixty years. The grass on it was white. And in the grass lay stones, one beside the other, in two neat rows.
-
-"That's a drain," said Gwen. She turned her book this way and that. "It isn't on any of the drawings."
-
-Between the stones ran water. It came out of a hole in the hill, no wider than a bucket, and it was so clear that one saw it only where it hurried. Alice knelt down to wash the ink off her fingers. Then she drew back her hand.
-
-Something had touched it. It was a petal, narrow and pointed and as blue as a bottle. A second one came out of the dark after it, turned round once and went off down the hill. Then there were five at once.
-
-"Who grows blue flowers up here?" asked Oliver.
-
-"Nobody," said Queenie. "Quinces are white, with a little pink."
-
-"Geese don't flower," said Gregory.
-
-They all looked up at the hill above the hole. There was grass on it, and more grass, and on top of it the castle with its hundred roofs.
-
-![Figure 3. The drain that is on none of the drawings.](figs/3-drain.svg)
-
-The professor had come up to see the giants pull. He took one of the petals out of the water, looked at it for a long time, and put it between two pages of his notebook. That was all. When Alice asked him what it was, he said, "Wet."
-
-::: {.play #barn}
-![](figs/play-still.svg)
-
-**Pull it straight.** Each row is one edge of a barn. Take a multiple of one row away from another, and watch the barn and the brass number. The aim is to have only noughts below the slanted line. Two of the buttons are not pulls, and the number notices it. There are three barns. On paper one player writes down a table with three rows, and the other one may say only "take so many of this row away from that one".
+| Write down the edges, row by row,
+| And clear away what stands below.
+| A push is free and moves no grain.
+| Exchange two rows: the sign again.
+| And if you halve a row, take care
+| To keep the two outside somewhere.
+| When only stairs are left to you,
+| Begin on top and walk them through,
+| And as you go down, multiply.
+| A stair of nought? No room for rye.
 :::
+
+The professor had won the race with elimination, but he kept looking at the number $6$ in the table. Where do six products come from, and why exactly six? The answer, he said, was a matter of who sits where, and one should ask some guests to dinner.
 
 ## The mathematical secret
 
-If there are only noughts below the diagonal of a square matrix, or only noughts above it, then its determinant is the product of the numbers on the diagonal. Such a matrix is called **triangular**. The other numbers only say how much the barn leans, and that costs no hay.
+> **Triangular matrices.** If all entries below the diagonal of $U$ are $0$, then $\det U=u_{11}u_{22}\cdots u_{nn}$. The same is true if all entries above the diagonal are $0$.
+>
+> **Row steps.** If a multiple of one row is added to another row, the determinant stays the same. If two rows change places, it changes its sign. If one row is multiplied by $c$, it is multiplied by $c$.
+>
+> **Determinant by elimination.** Suppose that $s$ exchanges and any number of pushes change $A$ into a triangular matrix $U$. Then $\det A=(-1)^s\,u_{11}u_{22}\cdots u_{nn}$.
+>
+> **Cost.** For a large $n\times n$ matrix this takes about $\tfrac23n^3$ steps of calculation.
 
-And one can make every square matrix triangular. That is the **elimination** of Chapter 2, where Percy and the children used it to question the unknowns one after the other. The only new thing is that somebody has to keep the books.
+The number $u_{22}$ is the one in row $2$ and column $2$, and the numbers $u_{11},u_{22},\dots$ are the diagonal, our stairs. The sign $(-1)^s$ is $+1$ if the number $s$ of exchanges is even, and $-1$ if it is odd. If a column has only zeros from the stair downwards, that stair is $0$, and so is $\det A$.
 
-| What you do with the rows | What the number does | What you do in the end |
+## Alice's notebook
+
+| Idea | Picture to remember | What it is for |
 |---|---|---|
-| Take a multiple of one row away from another row | It stays the same | Nothing |
-| Exchange two rows | It changes its sign | Turn the sign back |
-| Multiply one row by $c$, not by 0 | It is multiplied by $c$ | Divide by $c$ |
+| Push | The store leans less and holds the same | Make zeros without changing the volume |
+| Triangular matrix | A staircase of numbers | Read the determinant as a product |
+| Factor of a row | The painted 2 on the door | Keep what a tidy step takes away |
+| Exchange | The second row goes first | Begin although the first stair is 0 |
+| Elimination | A crooked store becomes a box | Measure large matrices in a short time |
+| Small determinant | A hundred directions at one tenth | Do not take a small number for a flat store |
 
-This is the whole barn in one line:
+## Think about it
 
-$$\begin{vmatrix}2&1&1\\2&3&1\\2&2&4\end{vmatrix}=\begin{vmatrix}2&1&1\\0&2&0\\2&2&4\end{vmatrix}=\begin{vmatrix}2&1&1\\0&2&0\\0&1&3\end{vmatrix}=\begin{vmatrix}2&1&1\\0&2&0\\0&0&3\end{vmatrix}=2\cdot2\cdot3=12$$
+1. A matrix has the rows $(3,5,7)$, $(0,2,9)$ and $(0,0,4)$. What is its determinant, and how do the numbers $5$, $7$ and $9$ matter?
+2. A store has the edges $(1,2,3)$, $(2,4,6)$ and $(5,1,1)$. Find its volume with one push.
+3. Oliver finds the determinant of $\begin{pmatrix}1&2\\3&4\end{pmatrix}$. He first multiplies the second row by $2$, then makes a push, and gets $-4$. What did he forget, and what is the correct answer?
 
-Sometimes there is a nought just where you need a number to pull with. Then you look for a better row farther down and exchange the two. If there is none, a nought stays on the diagonal, and the determinant is 0. Such a barn is as flat as a sheet of paper.
-
-It is a quick way as well. A table with 20 rows takes fewer than 3,000 multiplications and divisions. There is another way, which the children will meet tomorrow. For 20 rows it asks for so many products that a machine with a billion of them each second would be busy for 77 years.
-
-## Try it at home: two ways to lean
-
-Take an old cereal box and cut off the top and the bottom, so that only a frame is left. Fill it with dry beans on a tray, and strike them off level at the top. Now push the frame over sideways. Its walls keep their length, and yet beans spill out over the top. With a frame of 6 by 10 it is one eighth when you have pushed it over by 30 degrees, and half of them at 60 degrees.
-
-After that push over a pile of cards or of beer mats. Nothing is lost there. The edge gets longer, and the height stays the same.
-
-![Figure 4. A frame that is pushed over gets lower and holds less. A pile that slides stays as high as it was.](figs/4-frames.svg)
-
-A pull in the sense of the three laws is always the second kind.
-
-## Puzzles
-
-1. Pull this barn straight. How many loads go into it? $\begin{pmatrix}1&1&0\\1&3&2\\2&2&5\end{pmatrix}$
-2. In this barn there is a nought where you would like to begin. What do you do, and what is the number? $\begin{pmatrix}0&3&1\\2&1&1\\0&0&4\end{pmatrix}$
-3. A merchant sells a barn with the edges $(1,0,2)$, $(0,1,1)$ and $(2,3,7)$. "Hardly used!" he says. Should Queenie buy it?
-
-::: answers
-**1.** Red less one blue is $(0,2,2)$. Green less two blue is $(0,0,5)$. The diagonal has 1, 2 and 5, so ten loads. **2.** Exchange the first two rows. The diagonal is then 2, 3, 4 with the product 24, but there was one exchange, and so the determinant is $-24$. The barn holds 24 loads, and its edges are written down in the order that Queenie would have chosen. **3.** No. Green less two blue is $(0,3,3)$, and less three red it is $(0,0,0)$. The third edge lies in the plane of the other two. No straw goes into it, and that is why it has hardly been used.
+::: {.answers}
+**Answers.** 1. It is $3\times2\times4=24$. The numbers $5$, $7$ and $9$ do not matter, because pushes can clear them without touching the stairs. 2. Take twice the first row away from the second, and the second row becomes $(0,0,0)$. An edge of length zero gives the volume $0$. The first two edges were on one line. 3. He forgot the price of the first step. His number is twice too large in size, and the determinant is $-4:2=-2$. Check: $1\times4-2\times3=-2$.
 :::
 
-## Where the story is not quite true
+## History notes
 
-A real barn is a frame and not a pile. Its posts do not get longer or shorter when somebody pulls at it. So when it leans, it really has less room, and when it is pulled up again, it has more. Only a barn of loose boards that slide on one another can be pulled in the way of the three laws, and I would not sleep in it, even as a goose. Two giants with a rope would also have to pull each board just as far as its height asks for. Boris and Magnus say that this is a matter of feeling.
+**Rods on a counting board.** The Chinese book *Nine Chapters on the Mathematical Art* has a chapter called "Calculation by Square Tables". It solves eighteen problems, with up to six equations for six unknown numbers. The numbers of each equation stand in a column. Multiples of one column are taken from another until only a triangle of numbers is left, and negative numbers are used on the way. The book uses the triangle to find unknown amounts and not a volume, but the steps are the steps of Alice.
 
-## On the landing
+*Source: J. J. O'Connor and E. F. Robertson, "Nine Chapters on the Mathematical Art", MacTutor.*
 
-"I don't trust it," Queenie had said when they parted, and Gregory had nodded, and that had not happened for years.
+**The warning of the machines.** NumPy is a program library that many scientists use. Its handbook says that the determinant is computed with an $LU$ factorization, which is elimination with the steps written down. For the matrix with the rows $(1,2)$ and $(3,4)$ it shows the answer $-2.0$ and adds that the result may vary. A computer rounds its numbers, and different machines do not round in the same way. For very small and very large determinants it has a second command, which returns the sign and the logarithm of the size. So the hundred directions at one tenth do not become a false zero.
 
-"It's twelve," Oliver had told them. "You counted twelve yourself."
-
-"I counted hay," Gregory had said. "You've got a number out of a *rope*. Who knows what those two pulled at? If they had pulled in a different order, it might have been thirteen."
-
-"The number must come out of the table," said Queenie, "just as it stands there, without anybody tugging at it. Come to supper tomorrow. There are four chairs. We'll put the numbers on the table and leave them alone."
-
-And now the children sat on the landing and let their feet hang over the water.
-
-::: verse
-| Pull it straight and count the floor,
-| not one straw is less or more.
-| Double it, and mark it well:
-| what you built you may not sell.
-:::
-
-"Alice," said Oliver after a while. "Where does the drain come out?"
-
-She pointed. Beside the last step the hill let a thin stream of water into the harbour. She had never noticed it before. One blue petal floated on the salt water. Then a wave came, and it was gone.
-
-"It must come from *in*side," she said.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**At work today · Minus two, more or less**
-
-NumPy is a free library for calculating with tables of numbers in the language Python. Its page about the determinant says how the machine gets it, and it is Oliver's way: "The determinant is computed via LU factorization". That is elimination with the pulls written down in a second table. The example on the page is the table with the rows 1, 2 and 3, 4. The answer is printed as -2.0, and next to it stands the remark "may vary". A computer rounds when it divides, and so the last digits may come out a little differently on another machine. For large tables, whose number can get too big or too small for the machine, the page recommends a sister function that gives the sign and the logarithm.
-
-*Source: NumPy reference, pages of the functions numpy.linalg.det and numpy.linalg.slogdet.*
-:::
-
-::: card
-**Go and see · The tower that nobody pulled**
-
-The tower of Pisa leans to the south. Early in 1990 it was closed to visitors. In 1993 engineers put 600 tonnes of lead on the north side as a weight, and later 900. But nobody pulled the tower back with a rope. From 1999 to 2001 they took soil away from under the raised side, a little at a time, and the tower settled into the gaps. In the end it had lost half a degree, about one tenth of its lean. The engineers had wanted a change that is too small to see. Since December 2001 people may go up again. It still leans, and for a leaning tower that is as it should be.
-
-*Source: J. B. Burland, M. B. Jamiolkowski, C. Viggiani, "Leaning Tower of Pisa: Behaviour after Stabilization Operations", International Journal of Geoengineering Case Histories, volume 1, issue 3.*
-:::
-
-::: links
-**Next tale:** 7.4, *The Party Where the Numbers Changed Places*, where four people sit on the wrong chairs and may only get up in pairs.
-
-**Look back:** 2.2, *The Detective Who Liked to Eliminate*. There Oliver set one note against another until a single suspect was left. Nobody asked at that time what a pull does to a barn.
-
-**A postcard from the station S7** (The Tile Yard): *"Dear Oliver, we slid a whole row of tiles sideways last week. The floor is as big as before, but the cat has moved out. Edmund & Sons, Tile Branch."*
-
-**A postcard from the station C1** (The Workshop of Small Errors): *"Dear Alice, a factor of two is not a small error. It belongs in the shop next door. We have kept it for you all the same. Edmund & Sons, Error Branch."*
-
-**In the Math3 Handbook:** A1, section 7.3, proposition `prop:triangular-det`, theorem `thm:det-elimination` and algorithm `alg:det-elimination`. The twenty-four loads are the pitfall `pit:scaled-rows`.
-:::
+*Source: NumPy Manual, version 2.5, "numpy.linalg.det" and "numpy.linalg.slogdet".*

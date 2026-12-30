@@ -1,251 +1,203 @@
 ---
-title: One Rod, Three Lengths
+title: The Witnesses Who Would Not Agree
+form: 2
 ---
 
-::: riddle
-| Five of us looked, and none of us lied,
-| and none of us said what another one said.
-| Hear us all out, and send none outside,
-| but fear the two that agree to a thread.
+Henry owned one ruler and had borrowed two more, and since breakfast he had not been on speaking terms with any of them. For thirty years he had watched the stars from a small observatory on the north hill, among brass telescopes and star maps as yellow as old cheese. Under the largest telescope stood a short brass rod, which had held up the heavy end for all that time and was now beginning to bend. The smith in the valley could make a new one. He only wanted to know how long it should be, and he shut his shop at six.
 
-*Chapter 11. The Witnesses Who Did Not Agree*
+Nobody could carry the rod down to him, because the telescope was standing on it. So Henry had crept under the telescope with a candle and measured, three times, with three rulers.
+
+| Ruler | It says |
+|---|---:|
+| Henry's own | 10 cm |
+| William's, from the carpenter's bench | 12 cm |
+| Eleanor's, with painted roses | 11 cm |
+
+"Then two of them are lying," said Oliver.
+
+"Very likely all three are wrong," said Henry. "But I have to send the smith one number. Which?"
+
+![Figure 1. One rod and three rulers. Each ruler puts the end of the rod at another mark.](figs/01-en.svg)
+
+## The trial
+
+Oliver knew what is done with witnesses who do not agree. He put the three rulers on three chairs, made the cat Euclid the judge and himself the lawyer, and asked each ruler to say again, slowly, how long the rod was. Each of them said just what it had said before. A ruler has only one opinion, and it is printed on it.
+
+::: {.verse}
+**The Trial of the Rulers**
+
+| He set three rulers on three chairs
+|     And told them not to lie.
+| "Eleven," one of them declares.
+|     "It's ten," is the reply.
+|
+| "It's twelve," the third one says. "The light
+|     Was poor. The hand took care."
+| The judge had been awake all night
+|     And slept upon his chair.
+|
+| "Then who is wrong?" the lawyer cried.
+|     "We all are, sir, a bit.
+| But none of us has ever lied.
+|     We measured. That was it.
+|
+| So hear us all, and write us down,
+|     And look for what's between.
+| The truth lives somewhere near the town
+|     Where all of us have been."
 :::
 
-::: sofar
-**The story so far.** On Saturday night, in the pause of Eleanor's concert, Henry the astronomer fell in at the stage door without a hat. There is a new light in the sky, he has five numbers for five nights, and they do not agree with each other. Next week the whole village wants to know from him where the light will stand. But he did not want to say more in a hall where nine hundred people were breathing. "Come on Monday," he said.
-:::
+A hand shakes, a candle flickers, the first mark of an old ruler is worn away. An honest measurement is nearly always a little wrong. And yet the three witnesses had said something useful together: the rod is about eleven centimetres long, and it is certainly not fifty.
 
-On Monday Henry had put out five chairs for the witnesses and one for the judge. The judge's chair had a cushion, so the cat was on it.
+Let $x$ be the length of the rod. Every ruler gives one equation:
 
-"I'm the judge," said Oliver to Euclid. The cat closed one eye. Oliver judged standing up.
+$$x=10,\qquad x=12,\qquad x=11$$
 
-The observatory is one round room with a dome for a lid, and in the middle stands the telescope on its three legs. You must not touch it, and you must not breathe on it. Henry pointed at it from the other side of the room.
+There are three equations and only one unknown, and no number obeys them all. Such a system is called **inconsistent**. It is the usual thing when there are more equations than unknowns, because each new measurement brings its own small error. If we throw the system away, the smith gets no number. If we keep one ruler and throw two away, we lose most of what we know. So we keep all three, and we give up only the hope of pleasing them completely. We look for the answer that misses them by as little as possible. The way to do this is called **least squares**, and by the end of the trial we shall know why.
 
-"The new light," he whispered, "is not on my maps."
+## Everything that one number can say
 
-It was a faint one, he said. It stood near the seven stars in a row that the harbour people call the Fence, and each night it stood a little further along. "And you measured it five times," said Oliver.
+Alice had been listening from the window sill. She did not want to know who was guilty, only what the three had said, and she wrote the equations under each other:
 
-"I held the lamp," said Henry. He has watched the sky alone for thirty years. But if one man alone sees a new light, people tell him that he should go to bed earlier. So last week, each night after the moon had gone down, he had asked another honest person to the telescope. Each had turned a brass screw until a thread lay on the light. Each had read one number from the screw. The number said how far the light had walked, and it was in fingers, because a finger at the end of your arm covers a good piece of sky.
+$$\begin{pmatrix}1\\1\\1\end{pmatrix}x=\begin{pmatrix}10\\12\\11\end{pmatrix}$$
 
-"Three days ago the moon grew too bright," said Henry. "It drowns everything now. On Saturday it comes up late, and we get one dark hour. One! The mayor has told the whole village. They'll stand down the stairs and round the hill, and they all want to look through *that*." He pointed again. "It sees a window three fingers wide. If I point it at the wrong place, four hundred people will see nothing, one after the other."
+This has the form $A\mathbf x=\mathbf b$ of Chapter 3: each row of $A$ is multiplied by the unknown, and must give one number of $\mathbf b$. The matrix $A$ is a single column of ones, because each ruler looked at the rod once. The vector $\mathbf b$ is what we heard.
 
-"Then point it at the right one," said Oliver.
+Suppose the rod were exactly $x$ long. Then three perfect rulers would say $(x,x,x)$. The answer $10$ says $(10,10,10)$, the answer $12$ says $(12,12,12)$, and no answer can say $(10,12,11)$. Now let the three measurements be three directions in space: Henry's to the front, William's to the right, Eleanor's upwards. All that an answer can say lies on one straight line. This line is the **column space** of $A$: all the points that $A\mathbf x$ can reach. The point $\mathbf b$ is beside the line, and that is what "no solution" looks like.
 
-"I must know it by Friday night. The dome needs a day to be set." Henry unrolled a long sheet of paper. "There are my five nights. Draw a line and tell me where it is on Saturday."
+![Figure 2. The line has everything that one answer can say. What we heard is not on it. On the right, the numbers are the distances from what we heard to three points of the line.](figs/02-en.svg)
 
-![Figure 1. The five nights of Henry on a sheet of squared paper. To the right are the nights, and upwards are the fingers. Each line goes through two witnesses, and on Saturday the three lines are far apart.](figs/1-nights.svg)
+We cannot move $\mathbf b$, because the measurements are made. But we can walk along the line to the place that is nearest to $\mathbf b$.
 
-Oliver laid the ruler through the first two marks. On Saturday it said thirty-seven and a half. Alice laid it through the second and the third, and it said ten. The last two said thirty-two and a half.
+## Do not add the misses
 
-"That's three skies," said Alice.
-
-"That's one liar," said Oliver. "At least one." He pulled down his jersey. "Call the witnesses."
-
-## The court
-
-Sorrel, the harbour master, had looked on Monday. "One and a half," she said, and her voice made the brass ring. "I have read the depth under ships for thirty years, child. I can read a screw."
-
-Thomas the postman had looked on Tuesday. Four and a half. He counts things all day long, and mostly he counts roads.
-
-On Wednesday it had been Frederick the potter, who is large and grey. He said nothing at all. He took a sheet from his pocket, blew the clay off and gave it to the judge. *5*, it said, in handwriting so clean that you could have eaten from it, and beside the number was the time, the wind, and a small drawing.
-
-On Thursday it had been Yarrow, who looks after the nursery of young trees at the foot of the hill. She had earth on her boots, and she was the only one who had asked the telescope if it minded. Five and a half.
-
-On Friday it had been Edmund the trader. Eight and a half. "And I'd have paid for eight," he said, "but it was eight and a half."
-
-![Figure 2. The court under the dome. Below each witness is the number that the witness read. The judge stands, because his chair is taken.](figs/2-court.svg)
-
-"Were you tired?" asked Oliver. "Did anybody give you money? Did you look at the numbers of the others?"
-
-Nobody was tired, nobody had been paid and nobody had looked. Oliver walked up and down with his hands on his back. It is hard to be a judge when everybody is nice.
-
-"Then it's the telescope," he said.
-
-There was a pause. It was the kind of pause in which somebody picks up a hat and goes home, but Henry still did not know where his was.
-
-"In my telescope," said Henry, and now he did not whisper, "there are two threads. A spider made them. Each has its own screw, and each gives its own number. In thirty years they have never disagreed by more than a hundredth of a finger. *Never.* I am proud of a good many things in this room, young man, but of nothing as much as that."
-
-Oliver wrote it down. Then he looked at his five chairs and did not know what to ask.
-
-## The rod
-
-"May the court borrow William?" said the professor.
-
-William the builder was on a ladder at the shutter of the dome. The brass rod that holds it shut had worn thin, and he had to saw a new one, exactly as long as the old. Eleanor was there too. She had brought back Henry's scarf, which had stayed until the end of the concert and longer.
-
-The professor laid the old rod behind the curtain. "One at a time, please. Each with your own ruler. Come out, and tell the judge how long it is."
-
-Henry came out. "Ten centimetres."
-
-William came out. "Twelve."
-
-"Eleven," said Eleanor. She looked from one to the other. "Isn't it?"
-
-Oliver went behind the curtain himself, to be sure. There was only one rod. It was lying perfectly still.
-
-"Then at least two of them are wrong," he said.
-
-"I should think all three," said Henry. "Perhaps it's eleven and a bit, and none of our rulers knows how large the bit is."
-
-"But nobody *lied*," said Alice.
-
-"No," said Oliver. He sounded sorry about it. "How can I send somebody outside if nobody lied?"
-
-"The rod has a hole for the bolt," said William from the ladder, "and I have one piece of brass. What do I cut, ten, eleven or twelve?"
-
-## How to be wrong as little as possible
-
-"Take the one where the errors go away," said Oliver. "If it's eleven, Henry has one too few and you have one too many. Minus one, plus one, nought. Together they make no error at all."
-
-Alice was thinking of another court. "And if they had said one, eleven and twenty-one?"
-
-"Then..." Oliver counted. "Minus ten, plus ten. Nought."
-
-"So that court is exactly as good as ours?"
-
-It was not. In that court you would call a doctor. A small error to the left eats a small error to the right, and a large one eats a large one, and you see nothing of either.
-
-There was a box of little square tiles on the floor, because William was also mending the floor at the door. Alice took a handful.
-
-"No error gets a minus," she said. "Each of them gets a floor. If you're wrong by one, that's one tile. If you're wrong by two, you must lay a floor of two by two, and that's four."
-
-"Why not two?"
-
-"Because one bad mistake is worse than two small ones. You say so yourself when I drop a plate."
-
-They tried ten. Henry had no error. William was wrong by two, so four tiles, and Eleanor by one. Five tiles. They tried twelve, and that made five as well.
-
-What would you tell William to cut? You may also try numbers in between.
-
-::: {.play #floor-tiles}
-![](figs/play-still.svg)
-
-**The floor of errors.** Move the length and look for the smallest floor. When you have it, let Edmund in with his ruler, and look for it again. On paper: write down a length, take the distance to each of the three rulers, multiply each distance by itself, and add. For ten and a half you get 0.25, 2.25 and 0.25.
-:::
-
-Oliver tried ten and a half, and it was two and three quarters. He tried eleven. "One, and one, and nothing. Two!" He tried a little to the left and a little to the right, and each time the floor grew. "It can't be less than two. It's eleven, and two is what's left over."
-
-![Figure 3. Three lengths for the new rod. Each error is the side of a square floor. For ten and for twelve you need five tiles, and for eleven you need two.](figs/3-tiles.svg)
-
-"Hands and eyes," said the professor, and drew something on the back of the evidence. "Now look at the three numbers as one arrow. Ten along the first street, twelve along the second, eleven up. All rods on which three people agree lie on one straight line: one, one, one, and two, two, two, and so on. Our arrow is not on it."
-
-"So it can't be on it," said Alice. "But something on it is nearest." She put a finger on the paper. "It's the ladder to the roof. It has to stand square."
-
-"And how long is the ladder?"
-
-Oliver remembered how one gets the length of an arrow. You square, and you add. "The square of it is two," he said slowly. "Those are our tiles! The smallest floor is the shortest ladder."
-
-![Figure 4. The three rulers are one arrow, and it is not on the line where all three agree. The nearest place on the line is 11, 11, 11. The short red ladder stands square to the line, and the square of its length is 2.](figs/4-ladder.svg)
-
-## Edmund measures too
-
-"I'll have a go," said Edmund. He sells rulers, and he went behind the curtain with his best one. "A hundred," he said when he came out.
-
-Nobody said anything for a moment.
-
-"The court must hear everybody," said Oliver bravely, and he began to push the number to the right. Eleven was no good now, because Edmund alone wanted a floor of eighty-nine by eighty-nine. Twenty was better. Thirty was better still. The smallest floor of all was at thirty-three and a quarter.
-
-"My shutter is as wide as my arm," said William.
-
-"That's what squares do," said the professor. "They listen most to the one who shouts. If you are afraid of a shouter, you can ask the one in the middle and not the squares. Then you get eleven and a half, and it is all the same to you if he says a hundred or a thousand."
-
-"Or we could send Edmund outside," said Oliver, and his eyes shone.
-
-"Or," said Alice, "you could ask him what he read."
-
-Edmund looked at his ruler. It was a good one, with small marks and large marks. He had counted the small marks.
-
-"A hundred millimetres," he said. "That's ten centimetres. I told you the truth, you know. You didn't ask in what."
-
-So there were four witnesses, ten, twelve, eleven and ten, and the smallest floor was at ten and three quarters. William cut the rod, and the shutter closed with a click.
-
-Alice looked at the five chairs. "Then nobody has to go," she said.
-
-"No," said Oliver. "But the rod lay *still*. The light walks. I can't say one number for all five nights, because there isn't one." He looked at the sheet with the three skies.
-
-William came down from the ladder. He leaned a long thin lath of ash wood against the wall, because he had no use for it any more. It was perfectly straight.
-
-## The mathematical secret
-
-Three rulers give three equations for one unknown length $x$:
-
-$$x=10\qquad x=12\qquad x=11$$
-
-No number solves all three. Such a system is called **inconsistent**, and in most of mathematics that would be the end of it. Write it as $A\mathbf x=\mathbf b$, where $A$ is the column $(1,1,1)$ and $\mathbf b$ is the arrow $(10,12,11)$. For each choice of $\mathbf x$ there is an error
+For each answer, take what we heard and subtract what the answer says. What is left is called the **residual**:
 
 $$\mathbf r=\mathbf b-A\mathbf x$$
 
-It is called the **residual**, which means what is left over. A **least squares solution** is a choice of $\mathbf x$ for which the length of the residual is as small as possible. To look for the least length is to look for the least sum of squares, and here the sum is
+Alice tried the three numbers that they had.
 
-$$(10-x)^2+(12-x)^2+(11-x)^2=3(x-11)^2+2$$
+| Answer | Residual | Sum | Sum of the squares |
+|---:|---:|---:|---:|
+| 10 | 0, 2, 1 | 3 | 5 |
+| 11 | −1, 1, 0 | 0 | 2 |
+| 12 | −2, 0, −1 | −3 | 5 |
 
-On the right you see the answer and also the reason. The first part is never negative, and it is zero only at $x=11$. The 2 stays whatever you do.
+Oliver looked at the third column and closed the case. The answer $11$ had the sum $0$, and nothing can be less wrong than nothing. But three mad rulers that say $1$, $21$ and $11$ have the sum $0$ for the answer $11$ as well. Their residuals are $-10$, $10$ and $0$. The one that says too little hides the one that says too much, and the sum sees neither.
 
-The same holds for any number of rulers. The number with the least sum of squares is always their mean: add them all, and divide by how many there are. And it holds for each table $A$. All the arrows $A\mathbf x$ that you can make fill a line, a plane or a larger flat world, and $\mathbf b$ is somewhere outside. The nearest point is the shadow from the tale of the tower. So a least squares solution always exists, even where no solution does.
+A square is never negative, so squares cannot hide each other. In Figure 3 each miss is the side of a paper square. The best answer is the one that needs the least paper.
 
-## Puzzles
+![Figure 3. The misses of three answers, drawn as squares. The answer 11 needs the smallest area.](figs/03-en.svg)
 
-1. Three rulers say 4, 5 and 9. Which number has the smallest floor, and how many tiles does it need?
-2. William is proud of his ruler. He measures the rod a second time with the same ruler, gets 12 again and says: "Now there are two of us." What is the mean of 10, 12, 12 and 11? And is he right?
-3. Three rulers say 1, 2 and 9. One judge wants the least sum of squares. A second judge wants the least sum of the plain distances. A third judge looks only at the worst error and wants it small. Which numbers do they choose?
+There is a second reason for the squares, and it is in Figure 2. By the theorem of Pythagoras, the sum $r_1^2+r_2^2+r_3^2$ is the square of the length of the arrow $\mathbf r$. This length is the distance from the answer's place on the line to $\mathbf b$. To make the sum of the squares small and to walk to the nearest point are the same thing.
 
-::: answers
-**1.** 6, because $4+5+9=18$. The errors are 2, 1 and 3, and the floor has $4+1+9=14$ tiles. **2.** The mean is 11.25, so the answer has moved towards William. But the same ruler has only said the same thing twice. If it is too short, it is too short both times. One witness who speaks twice is still one witness. **3.** The first chooses the mean, 4. The second chooses the number in the middle, 2. The third chooses the place half way between the ends, 5. None of them is wrong. They have asked different questions.
+## Why the winner is the mean
+
+What about $10.9$, or $11.2$? Nobody wants to try every number between $10$ and $12$. Alice wrote the area for any answer $x$ and opened the brackets. That gave $3x^2-66x+365$. Now $3(x-11)^2$ is $3x^2-66x+363$, which is only $2$ less, and so
+
+$$(x-10)^2+(x-12)^2+(x-11)^2=3(x-11)^2+2$$
+
+The last $2$ is there whatever we choose. The part before it is never negative, and it is $0$ only at $x=11$. So $11$ is the best answer, and there is no other.
+
+![Figure 4. The area for each answer. The curve has one lowest point, at 11, and it does not touch 0, because the witnesses do not agree.](figs/04-en.svg)
+
+The best answer is called the **least squares solution**. It wears a small hat, $\hat x=11$, so that nobody takes it for the true length. And you have met this number before: $(10+12+11)/3=11$. It is the mean. With three other numbers, or with thirty, only the numbers in the brackets change: the lowest point is always at the sum divided by how many there are. So the mean, which most people take out of habit, is also the number with the least sum of squares.
+
+## One nearest place, many ways to it
+
+A straight line always has one point that is nearest to $\mathbf b$. So has a plane. This nearest point $A\hat{\mathbf x}$ is what the best answer says for each witness, in our case $(11,11,11)$, and it is called the **fit**. It is always there, and there is only one. If the witnesses agree, the distance is $0$, and least squares gives the ordinary solution.
+
+But two different answers can lead to the same place. Suppose that the rod wears a brass cap, and that the rulers only measured the rod and the cap together. Now there are two unknowns, $x+y=10$, $x+y=12$ and $x+y=11$. The best total is $11$. It can be a rod of $10$ with a cap of $1$, or a rod of $7$ with a cap of $4$, and no ruler has anything to say about it. Nobody measured the cap alone.
+
+![Figure 5. Three answers with the same total of 11. The three rulers find them all equally good.](figs/05-en.svg)
+
+## The witness from behind the stove
+
+Oliver now brought a fourth ruler, which he had found behind the stove. It said $110$. The mean of the four numbers is $35.75$, and no ruler had said anything like that.
+
+Squares listen most to the one who is farthest away, because a miss that is ten times as large counts a hundred times. Other rules listen in another way. One of them takes the **median**, the number in the middle when all are put in order:
+
+| What we make small | Best for 10, 12, 11 | Best when 110 comes in |
+|---|---:|---:|
+| Sum of the squares | 11, the mean | 35.75 |
+| Sum of the plain distances | 11, the median | 11.5 |
+| The largest single miss | 11, halfway between the ends | 60 |
+
+(With four numbers, each answer from $11$ to $12$ has the same sum of plain distances. The median is taken halfway between the two in the middle, at $11.5$.)
+
+![Figure 6. Where the three rules put the answer when one witness says 110. Only the median stays near the others.](figs/06-en.svg)
+
+So least squares does not find the truth. It finds the best answer by one rule, and we chose the rule. Before you calculate, ask the strange witness what it means. Alice turned the ruler over. On the back was written: millimetres. It had said eleven centimetres all along, and nobody had asked it in what.
+
+## The witness who shouted
+
+William's ruler has a second trick. It can count in half centimetres, and then it does not say $x=12$ but $2x=24$. This is the same truth. But each miss is now twice as large, its square is four times as large, and the best answer moves to $11.5$, although nobody has measured anything again.
+
+![Figure 7. The equation 2x = 24 pulls like four witnesses at 12. The balance point moves from 11 to 11.5.](figs/07-en.svg)
+
+If it happens by accident, this is a trap: whoever multiplies a single equation by a number before least squares has changed the question. If you do it on purpose, it is a tool. Somebody who trusts William's ruler more than the others can let it count four times. This is called **weighted least squares**.
+
+A surveyor who measures one field from many corners has Henry's trouble. So has a telephone that hears more satellites than it needs: it must make one place out of messages that do not quite agree.
+
+## The road so far
+
+![Figure 8. From three voices to one number.](figs/08-en.svg)
+
+At a quarter to six Henry sent the number $11$ down to the smith. Oliver let the witnesses go home, the one from behind the stove first.
+
+::: {.verse}
+**What the Judge Forgot to Say**
+
+| Take what you heard, and take away
+| The thing your answer has to say.
+| Don't add what's left, for less and more
+| Will hide each other, as before.
+| But square each miss, and add them all,
+| And find the place where that is small.
+| One voice can drag it far astray,
+| So ask who shouted, right away.
 :::
 
-## Where the story is not quite true
+For one unknown, a curve with one lowest point was enough. But Henry seldom looks for only one number. With two unknowns the curve becomes a valley, and with six nobody can draw it. Is there a way to walk straight to the nearest point, without a search? That is the next story.
 
-No three rulers in one room differ by two centimetres, unless somebody has sat on them. A light that moves from night to night among the stars could be a comet or a small planet. Such things do not walk at a steady pace along a straight fence, although for two weeks it can look nearly like that. And least squares is a choice and not a law of nature. It is a good choice when the errors are small, have no favourite side and do not know of each other. You have seen in this tale what one large error does to it.
+## The mathematical secret
 
-## On the landing
+> Let $A$ be a matrix with $m$ rows and $n$ columns, and let $\mathbf b$ have $m$ numbers.
+>
+> **Residual of $\mathbf x$:** $\mathbf r=\mathbf b-A\mathbf x$. Its squared length is $\lVert\mathbf r\rVert^2=r_1^2+r_2^2+\cdots+r_m^2$.
+>
+> **Least squares solution:** a vector $\hat{\mathbf x}$ with $\lVert\mathbf b-A\hat{\mathbf x}\rVert\le\lVert\mathbf b-A\mathbf x\rVert$ for every $\mathbf x$.
+>
+> **Theorem.** There is always at least one least squares solution. All of them have the same fit $\mathbf p=A\hat{\mathbf x}$, which is the point of the column space of $A$ that is nearest to $\mathbf b$. If $A\mathbf x=\mathbf b$ has solutions, these are the least squares solutions.
+>
+> **One unknown, $x=b_1,\ \dots,\ x=b_m$:** $\hat x=\dfrac{b_1+b_2+\cdots+b_m}{m}$.
 
-The observatory has a landing too, half way up the stairs. They sat there with their coats on, because Henry heats nothing in which there is a telescope.
+The sign $\lVert\mathbf r\rVert$ is the length of the arrow $\mathbf r$, and $\hat{\mathbf x}$ is read "x hat". The tale leaves out one step: that a space of any dimension through the origin has one nearest point, as a line and a plane have. The reason is the same right angle that we shall see in the next tale.
 
-"I wanted a liar," said Oliver.
+## Alice's notebook
 
-"I know," said Alice.
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Inconsistent system | Three honest rulers | Keep every measurement, although they do not agree |
+| Column space | The line of all answers | See what an answer can say at all |
+| Residual | Heard minus said | Know how much an answer misses |
+| Least squares | The least paper for the squares | Choose one answer from many voices |
+| The mean | The lowest point of the curve | The best single number |
+| One fit, many answers | The rod and its cap | Know what was never measured |
+| Weights | The ruler that counts four times | Trust one voice more than another |
 
-He took out his notebook. For a long time he wrote nothing. Then he wrote one line, and he turned the book round so that she could read it: *Nobody lied. That makes it harder.*
+## Think about it
 
-Alice had written more, on the inside of the box of tiles.
+1. The ruler from behind the stove is allowed to speak again, in centimetres this time, and says $11$. Does the best answer move? What happens to the smallest area?
+2. Oliver says that the best answer must be one of the numbers that were measured. Find three lengths for which this is wrong.
+3. Can the smallest area be $0$? What does that say about the rulers, and does it prove that the answer is right?
 
-::: verse
-| Three rulers, one rod, and no two agree.
-| Don't ask them who lied. Ask how far they all stand.
-| Lay a square on each error and slide till you see
-| the least floor of tiles, and write that down by hand.
+::: {.answers}
+**Answers.** 1. With $10$, $12$, $11$ and $11$ the mean is still $11$, and the new miss is $0$, so the smallest area stays $2$. The answer has one more friend, but it does not move. 2. For example $10$, $12$ and $12.5$. The mean is $11.5$, and no ruler said that. 3. Yes, when all the rulers say the same. Then they agree, but they can all be wrong in the same way, for example if the candle stands in a bad place. A residual shows how the witnesses differ from the answer and not how the answer differs from the truth.
 :::
 
-Above them somebody came down in stocking feet. It was the professor, with the lath over one shoulder, five nails between two fingers and a bag of something that rattled.
+## History notes
 
-"Henry must not know about the nails," said the professor. "It is his wall."
+**The name.** The words "least squares" come from Adrien-Marie Legendre. In 1805, in the appendix of a book on the orbits of comets, he proposed to make the sum of the squares of the errors as small as possible. He wrote that this makes "a sort of equilibrium" among the errors. He also showed what we saw with the three rulers: the mean of several observations is "only a very simple consequence" of the method. Four years later Carl Friedrich Gauss wrote that he had used the same principle since 1795.
 
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Somebody was wrong · The assistant who was too late**
-
-At Greenwich, Nevil Maskelyne and his assistant David Kinnebrook timed the same stars as they crossed the wires of a telescope. In August 1795 Kinnebrook's times were half a second later than Maskelyne's, and early in 1796 they were eight tenths of a second later. Maskelyne did not believe that he could unlearn it. He wrote that he parted "with reluctance" with a "diligent and useful assistant". Twenty years later a note about the case led the astronomer Bessel to compare practised observers. They differed from each other too, each by an amount of their own. Nobody had been careless. Later the difference got a name, the personal equation.
-
-*Source: J. D. Mollon and A. J. Perkins, "Errors of judgement at Greenwich in 1796", Nature 380, 1996; The American Cyclopaedia, "Personal Equation".*
-:::
-
-::: card
-**At work today · The highest and the lowest**
-
-In a skating competition, a row of judges gives marks to the same jump. The rules of the International Skating Union say how the marks become one number: "The trimmed mean is calculated by deleting the highest and the lowest values and calculating the average of the remaining values." So one judge who is much too kind, or much too strict, cannot pull the result far. If there are fewer than five judges, nobody is deleted. It is a treaty between the mean, which listens to everybody, and the middle, which does not mind a shouter.
-
-*Source: International Skating Union, Special Regulations and Technical Rules, Synchronized Skating, 2024, Rule 843.*
-:::
-
-::: links
-**Next tale:** 11.2, *The Answer Nearest to the Truth*. Five nails, five elastic cords, and a lath that finds the answer by itself.
-
-**Look back:** 10.4, *The Shadow of the Tower*, where the shortest ladder stands square to the roof, and 1.4, *The Man Who Pulled for Nothing*, where the length of an arrow comes from squares.
-
-**A postcard from the station S22** (The Counting House of Guesses): *"Dear Oliver, we keep two books, one for the mean and one for the middle. When somebody counts in millimetres, the second book does not even wake up. Edmund & Sons, Guessing Branch."*
-
-**In the Math3 Handbook:** A1, section 11.1, definitions `def:residual` and `def:least-squares-solution`, proposition `prop:lsq-projection`.
-:::
+*Source: A.-M. Legendre, "On the Method of Least Squares" (1805), translated by H. A. Ruger and H. M. Walker, with their introduction.*

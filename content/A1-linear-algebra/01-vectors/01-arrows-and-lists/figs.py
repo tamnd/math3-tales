@@ -1,162 +1,264 @@
-"""The pictures of A1 1.1. On the maps one metre is K pixels, east is right and north is up."""
-from math import cos, sin
+"""The nine pictures of A1 1.1: the river, one second of the boat, arrows in several places, the length and the gull."""
+import kit
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
+from sums import BACK, BOAT, BUOY, GULL, OAK, POST, REEDS, SWAPPED
 
-from kit import BLUE, GOLD, GREEN, HULL, INK, PAPER, RED, SOFT, WOOD, arrow, cat, line, person, save, text
-
-RIVER, BANK, STONE, IRIS = '#cfe4ec', '#dfe8cf', '#c9c5ba', '#5b5bd6'
-
-
-def iris(x, y, s=1.0):
-    g = line(x, y, x, y-16*s, GREEN, 1.8*s)
-    return g + ''.join(f'<ellipse cx="{x+dx*s:.1f}" cy="{y-18*s+dy*s:.1f}" rx="{2.6*s:.1f}" ry="{4*s:.1f}" fill="{IRIS}"/>' for dx, dy in ((-3, 1), (3, 1), (0, -3)))
-
-
-def reeds(x, y, s=1.0, n=9):
-    g = ''
-    for i in range(n):
-        u = x+(i-n/2)*6*s; h = (24+7*sin(i*2.3))*s; lean = 3*cos(i*1.7)*s
-        g += line(u, y, u+lean, y-h, '#7d8f4e', 2*s)
-        if i % 2: g += f'<ellipse cx="{u+lean:.1f}" cy="{y-h:.1f}" rx="{1.9*s:.1f}" ry="{5*s:.1f}" fill="#7a4a2b"/>'
-    return g
-
-
-def willow(x, y, s=1.0):
-    g = f'<rect x="{x-3*s:.1f}" y="{y-34*s:.1f}" width="{6*s:.1f}" height="{34*s:.1f}" fill="{WOOD}"/>'
-    for i in range(9):
-        u = (i-4)*5.5*s
-        g += f'<path d="M{x:.1f} {y-34*s:.1f} C{x+u*.6:.1f} {y-50*s:.1f} {x+u:.1f} {y-44*s:.1f} {x+u*1.15:.1f} {y-9*s:.1f}" fill="none" stroke="#86a061" stroke-width="{3.6*s:.1f}" stroke-linecap="round"/>'
-    return g
-
-
-def gate(x, y, w, h, n=5, c=INK, lw=2.0):
-    """An iron gate with an arch; (x, y) is the middle of its foot."""
-    g = f'<path d="M{x-w/2} {y} V{y-h*.7:.1f} Q{x-w/2} {y-h} {x} {y-h} Q{x+w/2} {y-h} {x+w/2} {y-h*.7:.1f} V{y}" fill="none" stroke="{c}" stroke-width="{lw*1.5}"/>'
-    for i in range(1, n+1):
-        u = -w/2+i*w/(n+1)
-        g += line(x+u, y, x+u, y-h*(.72+.27*(1-(2*u/w)**2)), c, lw)
-    return g + line(x-w/2, y-h*.38, x+w/2, y-h*.38, c, lw)
+WATER = '#dcebf5'
+TEXT = {
+    'en': dict(
+        oak='oak', reeds='reeds', landing='landing', planned='planned', real='what happened', river='river', east='east', north='north', up='up', s='s', c=',',
+        first='first entry: east', second='second entry: north', legs=['1 m east', '2 m north'], buoy='buoy', post='post', a4=['the boat', 'numbers swapped', 'river runs back'],
+        start=['at the landing', 'in the middle', 'near the far bank'], ends=['60 − 20 = 40', '50 − 30 = 20'], square='area', long='length √5', boat='boat (1, 2, 0)', gull='gull (1, 2, 2)',
+        len3='length 3', len5='√5', m='m', road=[('Two motions', 'at the same time'), ('Agree', 'axes, order, unit'), ('Write the list', '(1, 2)'), ('Slide, subtract', 'tip minus tail'), ('Measure', 'Pythagoras: √5')],
+        titles=['The river from above: a straight dashed path from the landing to the oak, and the real path to the reeds 50 metres to the east',
+                'The places of the boat after 10, 20, 30, 40 and 50 seconds lie on one straight line',
+                'An arrow that goes 1 to the east and 2 to the north, and beside it the list with the entries 1 and 2',
+                'Three arrows from one point: (1, 2), (2, 1) and (-1, 2)',
+                'The arrow (1, 2) drawn at three places on the river', 'The arrow from the buoy at (20, 30) to the post at (60, 50) goes 40 east and 20 north',
+                'A triangle with the sides 1, 2 and root 5, and a square on each side with the areas 1, 4 and 5',
+                'The boat moves along the water, and the gull goes 2 metres higher above it, so its arrow has the length 3',
+                'Five steps: two motions, agree, write the list, slide and subtract, measure']),
+    'vi': dict(
+        oak='cây sồi', reeds='bụi lau', landing='bến', planned='đường định đi', real='đường đã đi', river='sông', east='đông', north='bắc', up='lên cao', s='s', c=';',
+        first='thành phần thứ nhất: đông', second='thành phần thứ hai: bắc', legs=['sang đông 1 m', 'lên bắc 2 m'], buoy='phao', post='cọc', a4=['con thuyền', 'đổi chỗ hai số', 'sông chảy ngược'],
+        start=['ở bến', 'ở giữa sông', 'gần bờ bên kia'], ends=['60 − 20 = 40', '50 − 30 = 20'], square='diện tích', long='độ dài √5', boat='thuyền (1; 2; 0)', gull='hải âu (1; 2; 2)',
+        len3='độ dài 3', len5='√5', m='m', road=[('Hai chuyển động', 'cùng một lúc'), ('Thống nhất', 'trục, thứ tự, đơn vị'), ('Viết bộ số', '(1; 2)'), ('Trượt và trừ', 'ngọn trừ gốc'), ('Đo độ dài', 'Pythagoras: √5')],
+        titles=['Dòng sông nhìn từ trên cao: đường đứt nét đi thẳng từ bến đến cây sồi, và đường thật đi đến bụi lau cách 50 mét về phía đông',
+                'Vị trí con thuyền sau 10, 20, 30, 40 và 50 giây nằm trên một đường thẳng',
+                'Một mũi tên sang đông 1 và lên bắc 2, bên cạnh là bộ số có hai thành phần 1 và 2',
+                'Ba mũi tên từ cùng một điểm: (1; 2), (2; 1) và (-1; 2)',
+                'Mũi tên (1; 2) vẽ ở ba chỗ trên dòng sông', 'Mũi tên từ chiếc phao ở (20; 30) đến cây cọc ở (60; 50) sang đông 40 và lên bắc 20',
+                'Tam giác có ba cạnh 1, 2 và căn 5, trên mỗi cạnh có một hình vuông với diện tích 1, 4 và 5',
+                'Con thuyền đi trên mặt nước, con hải âu bay cao thêm 2 mét phía trên, nên mũi tên của hải âu dài 3',
+                'Năm bước: hai chuyển động, thống nhất, viết bộ số, trượt và trừ, đo độ dài']),
+}
 
 
-def skiff(x, y, s=1.0):
-    """A rowing boat from the side, bow to the right."""
-    return (f'<path d="M{x-62*s:.1f} {y-20*s:.1f} L{x+70*s:.1f} {y-24*s:.1f} C{x+60*s:.1f} {y-4*s:.1f} {x+48*s:.1f} {y+2*s:.1f} {x+34*s:.1f} {y+2*s:.1f} L{x-46*s:.1f} {y+2*s:.1f} Z" '
-            f'fill="{HULL[0]}" stroke="{INK}" stroke-width="1.5"/>' + line(x-60*s, y-13*s, x+66*s, y-17*s, '#fff', 2))
+def pair(t, v):
+    return '(' + (t['c'] + ' ').join(str(x).replace('-', '−') for x in v) + ')'
 
 
-def hull(x, y, s=1.0, c=HULL[0]):
-    """The same boat from above; the bow points north."""
-    return (f'<path d="M{x} {y-13*s:.1f} C{x+7*s:.1f} {y-5*s:.1f} {x+6*s:.1f} {y+6*s:.1f} {x+4*s:.1f} {y+10*s:.1f} L{x-4*s:.1f} {y+10*s:.1f} C{x-6*s:.1f} {y+6*s:.1f} {x-7*s:.1f} {y-5*s:.1f} {x} {y-13*s:.1f} Z" '
-            f'fill="{c}" stroke="{INK}" stroke-width="1.2"/>' + line(x-10*s, y+3*s, x+10*s, y+3*s, INK, 1.4))
+def rowing_boat(s, x, y, turn=0, k=1.0):
+    s.add(f'<path d="M0 -20C11 -10 11 10 7 18H-7C-11 10 -11 -10 0 -20Z" fill="#b08a5b" stroke="{INK}" stroke-width="1.5" transform="translate({x:.1f} {y:.1f}) rotate({turn}) scale({k})"/>')
 
 
-def core(x, y, s=1.0):
-    g = f'<path d="M{x-5*s:.1f} {y-7*s:.1f} Q{x:.1f} {y-4*s:.1f} {x+5*s:.1f} {y-7*s:.1f} Q{x:.1f} {y:.1f} {x+5*s:.1f} {y+7*s:.1f} Q{x:.1f} {y+4*s:.1f} {x-5*s:.1f} {y+7*s:.1f} Q{x:.1f} {y:.1f} {x-5*s:.1f} {y-7*s:.1f} Z" fill="#f3e3b0" stroke="{INK}" stroke-width="1"/>'
-    return g + line(x, y-6*s, x+2*s, y-11*s, INK, 1.4)
+def tree(s, x, y):
+    for dx, dy, r in ((-13, 3, 14), (12, 4, 15), (0, -10, 17)):
+        s.add(f'<circle cx="{x + dx}" cy="{y + dy}" r="{r}" fill="#6f9a72"/>')
+    s.add(f'<circle cx="{x}" cy="{y}" r="4" fill="#7a5a3a"/>')
 
 
-def waves(points):
-    return [f'<path d="M{x} {y} q7 -5 14 0 t14 0" fill="none" stroke="#fff" stroke-width="2"/>' for x, y in points]
+def reeds(s, x, y):
+    for i, dx in enumerate((-18, -11, -4, 3, 10, 17)):
+        s.line(x + dx, y + 8, x + dx + (3 if i % 2 else -3), y - 22 - 4 * (i % 3), '#8a8a4a', 2)
 
 
-# ---- 1: the view from the village side
-b = ['<rect width="760" height="400" fill="#eaf3f5"/>', '<path d="M0 118 C120 84 230 104 380 90 C520 78 640 104 760 86 V150 H0 Z" fill="#cbdab9"/>']
-b += ['<rect x="341" y="84" width="78" height="86" fill="#e4ecd2"/>', '<path d="M372 170 C372 150 392 140 384 116 L390 116 C402 142 392 152 398 170 Z" fill="#fff"/>']
-b += [iris(x, y, s) for x, y, s in ((348, 168, .9), (357, 160, .8), (364, 169, 1), (405, 168, 1), (412, 160, .8), (400, 154, .7), (354, 148, .6), (410, 146, .6))]
-for x0, x1 in ((0, 341), (419, 760)):
-    b.append(f'<rect x="{x0}" y="100" width="{x1-x0}" height="74" fill="{STONE}"/>')
-    b.append(line(x0, 100, x1, 100, '#8f8b80', 5))
-    for r in range(4):
-        y = 102+18*r
-        b.append(line(x0, y+18, x1, y+18, '#b3aea0', 1))
-        b += [line(x, y, x, y+18, '#b3aea0', 1) for x in range(x0+(20 if r % 2 else 42), x1, 46)]
-b += [gate(380, 172, 76, 92, 6), f'<circle cx="380" cy="137" r="6" fill="{GOLD}" stroke="{INK}"/><circle cx="380" cy="137" r="1.8" fill="{INK}"/>']
-b += ['<rect y="172" width="760" height="170" fill="#a9cfdd"/>', '<rect y="172" width="760" height="7" fill="#8fbccc"/>']
-b += [reeds(640, 184, 1.15, 14)]
-b += waves(((40, 214), (180, 200), (300, 222), (480, 206), (690, 230), (90, 270), (250, 262), (700, 290), (560, 236)))
-b += [arrow(70, 238, 132, 238, '#fff', 4, 13)]
-b += ['<path d="M0 342 C90 326 180 334 250 336 L250 400 L0 400 Z" fill="#d9cfae"/>', '<path d="M0 342 C90 326 180 334 250 336 C400 340 600 350 760 338 V400 H0 Z" fill="#d9cfae"/>']
-b += [f'<rect x="190" y="318" width="200" height="16" fill="{WOOD}" stroke="{INK}"/>'] + [line(x, 318, x, 334, '#7a5c36', 1) for x in range(215, 390, 25)]
-b += [f'<rect x="{x}" y="334" width="9" height="26" fill="#7a5c36"/>' for x in (200, 290, 372)]
-b += [line(248, 246, 160, 172, INK, 2.2), line(160, 172, 160, 236, INK, 1), '<circle cx="160" cy="238" r="4" fill="#c2410c"/>']
-b += [person('abel', 268, 318, .78, -1, 26), person('alice', 356, 318, .84, 1, 34)]
-b += ['<path d="M300 296 L326 296 L322 318 L304 318 Z" fill="#9aa6ad" stroke="#3b3a36"/>', '<path d="M301 296 C304 280 322 280 325 296" fill="none" stroke="#3b3a36" stroke-width="1.5"/>']
-b += [core(414, 262, .9), '<path d="M402 278 q12 -7 24 0" fill="none" stroke="#fff" stroke-width="2"/>']
-b += [line(520, 262, 470, 318, WOOD, 4), person('oliver', 512, 314, .8, -1, -20), cat(588, 290, .62), skiff(530, 314, 1.12), line(516, 276, 566, 322, WOOD, 4)]
-save('1-gate.svg', 760, 400, b, 'A river between a village landing and a long grey wall with one gate; irises behind the gate; Oliver sits in a rowing boat and the black cat sits in the bow; reeds stand down the river')
-
-# ---- the map
-K = 2.7
+def heron(s, x, y):
+    s.line(x, y, x, y - 24, GREY, 2)
+    s.path(f'M{x} {y - 22}L{x + 8} {y - 16}L{x + 3} {y - 24}', stroke=GREY, width=2)
+    s.path(f'M{x - 18} {y - 24}Q{x - 2} {y - 46} {x + 10} {y - 34}Q{x + 4} {y - 20} {x - 18} {y - 24}Z', '#9fb0bd')
+    s.path(f'M{x + 8} {y - 34}Q{x + 20} {y - 48} {x + 8} {y - 58}', stroke='#9fb0bd', width=5)
+    s.add(f'<circle cx="{x + 7}" cy="{y - 60}" r="5.5" fill="#9fb0bd"/><circle cx="{x + 5}" cy="{y - 61}" r="1.4" fill="{INK}"/>')
+    s.poly([(x + 3, y - 63), (x + 3, y - 58), (x - 16, y - 58)], fill='#d9a441')
 
 
-def chart(ox, oy, w, x0, x1):
-    top = oy-100*K
-    g = [f'<rect x="{x0}" y="{top-34:.1f}" width="{x1-x0}" height="{100*K+76:.1f}" fill="{BANK}"/>', f'<rect x="{x0}" y="{top:.1f}" width="{x1-x0}" height="{100*K:.1f}" fill="{RIVER}"/>']
-    g += [f'<rect x="{x0}" y="{top-9:.1f}" width="{x1-x0}" height="9" fill="{STONE}" stroke="#8f8b80"/>', f'<rect x="{ox-9}" y="{top-11:.1f}" width="18" height="13" fill="{PAPER}"/>', gate(ox, top+2, 18, 26, 3, INK, 1.4)]
-    g += [iris(ox-22, top-12, .75), iris(ox-30, top-14, .6), iris(ox+22, top-12, .75), iris(ox+31, top-14, .6), reeds(ox+50*K+7, top+4, .8, 8)]
-    g += [f'<rect x="{ox-10}" y="{oy-3}" width="20" height="16" fill="{WOOD}" stroke="{INK}"/>']
-    return g
+def ground(s, x1, y1, x2, y2):
+    s.rect(0, 0, 700, y1, SAND)
+    s.rect(0, y1, 700, y2 - y1, WATER)
+    s.rect(0, y2, 700, s.h - y2, SAND)
 
 
-ox, oy = 210, 312
-b = chart(ox, oy, 560, 0, 560)
-b += waves(((30, 100), (90, 190), (40, 270), (440, 130), (480, 240), (420, 290))) + [arrow(420, 180, 490, 180, '#fff', 5, 15)]
-b += [line(ox, oy, ox+50*K, oy-100*K, BLUE, 2, 'stroke-dasharray="2 6"')]
-for t in range(0, 51, 10):
-    x, y = ox+t*K, oy-2*t*K
-    if t: b += [line(x, y+12, x, oy-18, INK, 1, 'stroke-dasharray="3 5"')]
-    b += [core(x, oy-6, .85)]
-    if t: b += [text(x, oy+22, f'{t} s' if t == 50 else f'{t}', 13)]
-    b += [hull(x, y-(6 if t == 0 else 0), .95 if t in (0, 50) else .8, HULL[0] if t in (0, 50) else '#e79b7c')]
-save('2-seconds.svg', 560, 354, b, 'A map of the river: the boat and the apple core after 0, 10, 20, 30, 40 and 50 seconds; the boat is always straight across from the core')
+def river(t, num):
+    s, k, x0, y0 = Sheet(700, 430), 2.5, 260, 360
+    ground(s, 0, y0 - 100 * k, 700, y0)
 
-b = chart(ox, oy, 560, 0, 560) + [willow(ox-50*K, oy+30, 1.0)]
-b += [arrow(420, 180, 490, 180, '#fff', 5, 15)]
-b += [arrow(ox, oy, ox+50*K, oy-100*K, '#93b4f5', 5, 16), arrow(ox-50*K, oy, ox, oy-100*K, BLUE, 5.5, 17)]
-for f in (.25, .5, .75):
-    x, y = ox+50*K*f, oy-100*K*f
-    b.append(arrow(x-8, y, x-50*K+16, y, INK, 1.4, 9))
-b += [text(ox+50*K*.62+14, oy-100*K*.62+16, '(50, 100)', 15, '#4a74d8', 'start'), text(ox-50*K*.62-16, oy-100*K*.38-8, '(50, 100)', 15, BLUE, 'end')]
-b += [text(ox, oy+30, '0', 13), text(ox-50*K+30, oy+30, '−50', 13)]
-save('3-slide.svg', 560, 354, b, 'The arrow (50, 100) from the landing to the reeds, and the same arrow moved fifty metres to the west: now it goes from the willow to the gate')
+    def at(x, y):
+        return x0 + k * x, y0 - k * y
+    tree(s, at(*OAK)[0], at(*OAK)[1] - 14)
+    s.text(at(*OAK)[0] - 36, at(*OAK)[1] - 24, t['oak'], at='end', bold=True)
+    reeds(s, at(*REEDS)[0] + 26, at(*REEDS)[1] - 6)
+    heron(s, at(*REEDS)[0] + 74, at(*REEDS)[1] - 6)
+    s.text(at(*REEDS)[0] + 26, at(*REEDS)[1] - 48, t['reeds'], bold=True)
+    s.arrow(*at(0, 8), *at(0, 97), GREY, 2.5, '8 7')
+    s.arrow(*at(0, 0), *at(50, 100), ORANGE, 4, head=16)
+    rowing_boat(s, *at(20, 40))
+    s.text(at(0, 60)[0] - 12, at(0, 60)[1], t['planned'], at='end', size=15)
+    s.text(at(32, 52)[0] + 14, at(32, 52)[1] + 8, t['real'], at='start', size=15, bold=True)
+    s.size(90, y0 - 100 * k, 90, y0, f"100 {t['m']}")
+    s.size(at(0, 0)[0], 88 + 40, at(50, 0)[0] - 8, 88 + 40, f"50 {t['m']}")
+    s.arrow(500, 290, 590, 290, BLUE, 4, head=14)
+    s.text(545, 316, t['river'], size=15)
+    s.rect(x0 - 26, y0 + 2, 52, 16, '#b08a5b', INK, 1.2)
+    s.text(x0, y0 + 42, t['landing'], bold=True)
+    s.add(kit.person('alice', 345, 424, .56, -1), kit.person('abel', 178, 424, .44, 1, 20), kit.person('oliver', 552, 106, .56, -1))
+    for x, y, word, at in ((364, 416, 'Alice', 'start'), (160, 416, 'Abel', 'end'), (572, 96, 'Oliver', 'start')):
+        s.text(x, y, word, at=at, size=14)
+    s.arrow(640, 410, 640, 372, INK, 2)
+    s.text(652, 386, t['north'], at='start', size=14)
+    s.arrow(570, 410, 614, 410, INK, 2)
+    s.text(564, 415, t['east'], at='end', size=14)
+    return s
 
-# ---- 4: through the bars
-b = [f'<rect width="620" height="400" fill="{STONE}"/>']
-for r in range(10):
-    b.append(line(0, 34*r, 620, 34*r, '#aaa596', 1.4)); b += [line(x, 34*r, x, 34*r+34, '#aaa596', 1.4) for x in range(28 if r % 2 else 66, 620, 78)]
-arch = 'M180 330 V120 Q180 34 310 34 Q440 34 440 120 V330 Z'
-b += [f'<path d="{arch}" fill="#dfeccb"/>', '<path d="M181 120 Q181 35 310 35 Q439 35 439 120 V150 H181 Z" fill="#dff0f5"/>', '<path d="M182 160 C220 126 262 140 300 132 C350 122 400 140 438 128 V210 H182 Z" fill="#8fae78"/>']
-b += ['<path d="M262 330 C276 270 350 236 326 196 C318 184 344 178 366 176 L374 188 C352 190 350 194 356 206 C378 254 330 282 344 330 Z" fill="#fff"/>']
-b += [iris(x, y, s) for x, y, s in ((196, 326, 1.9), (214, 312, 1.6), (236, 328, 1.8), (204, 280, 1.3), (232, 288, 1.4), (252, 270, 1.1), (276, 250, 1), (222, 254, 1), (256, 238, .9), (290, 226, .8), (366, 326, 1.9), (390, 312, 1.7),
-      (416, 328, 1.8), (424, 290, 1.4), (398, 280, 1.3), (374, 288, 1.4), (384, 250, 1.1), (412, 256, 1.1), (380, 226, .9), (420, 226, .9), (300, 208, .7), (274, 212, .7))]
-# the cat from behind, with its tail in the air
-b += [f'<g transform="translate(318 292) scale(.98)" fill="{INK}"><path d="M-11 0 C-16 -22 -10 -34 0 -35 C10 -34 16 -22 11 0 Z"/><circle cx="0" cy="-37" r="9.5"/><path d="M-9 -41 L-8 -53 L-1 -46 Z M9 -41 L8 -53 L1 -46 Z"/>',
-      f'<path d="M0 -16 C8 -34 -6 -52 4 -72" fill="none" stroke="{INK}" stroke-width="5" stroke-linecap="round"/><path d="M0 -14 C8 -34 -6 -52 4 -70" fill="none" stroke="#77736a" stroke-width="1"/>',
-      f'<path d="M-7 -2 V7 M7 -2 V7" stroke="{INK}" stroke-width="5" stroke-linecap="round"/></g>']
-RUST = '#8a4a2f'
-b += [f'<path d="{arch}" fill="none" stroke="{RUST}" stroke-width="9"/>', line(181, 236, 439, 236, RUST, 7)]
-b += [line(x, 330, x, 34+h, RUST, 6) for x, h in ((212, 24), (246, 9), (278, 3), (358, 4), (390, 13), (416, 30))]
-b += [f'<circle cx="416" cy="236" r="17" fill="{GOLD}" stroke="{INK}" stroke-width="2"/><circle cx="416" cy="233" r="4" fill="{INK}"/>', line(416, 234, 416, 244, INK, 3.4)]
-b += ['<rect y="330" width="620" height="14" fill="#aba695"/>', '<rect y="344" width="620" height="56" fill="#a9cfdd"/>'] + waves(((40, 370), (550, 366), (470, 388), (130, 390)))
-b += [person('oliver', 112, 372, 1.1, 1, 16), person('alice', 520, 372, 1.1, -1, 24)]
-b += [f'<path d="M50 352 L594 346 C582 380 560 398 520 400 L96 400 C70 394 56 376 50 352 Z" fill="{HULL[0]}" stroke="{INK}" stroke-width="2"/>', line(56, 366, 588, 361, '#fff', 3)]
-save('4-inside.svg', 620, 400, b, 'Oliver and Alice stand in the boat before a locked iron gate; behind the bars the black cat walks up a white path between the irises with its tail in the air')
 
-# ---- 5: the paper river
-b = []
-for x0, done in ((20, 0), (330, 1)):
-    s = 62*done
-    b += [f'<rect x="{x0+30-s*.45:.1f}" y="60" width="236" height="130" fill="#fff" stroke="{SOFT}" stroke-width="2"/>']
-    X = x0+178
-    if done: b += [line(X-s, 184, X, 66, BLUE, 3)]
-    b += [f'<rect x="{X}" y="26" width="30" height="198" fill="#ecd9a8" stroke="{WOOD}"/>'] + [line(X, 36+13*i, X+(12 if i % 5 == 0 else 7), 36+13*i, INK, 1) for i in range(15)]
-    y = 66 if done else 184
-    b += [f'<g transform="translate({X} {y}) rotate(38)"><path d="M0 0 L-5 -13 L5 -13 Z" fill="#f0cba8"/><path d="M0 0 L-2 -5 L2 -5 Z" fill="{BLUE}"/><rect x="-5" y="-62" width="10" height="49" fill="{RED}"/></g>']
-b += [arrow(438, 212, 368, 212, INK, 2.5, 12), arrow(286, 125, 312, 125, INK, 2.5, 11)]
-save('5-paper.svg', 620, 240, b, 'A pencil goes straight up along a ruler while the paper is pulled to the left; the line on the paper leans to the right')
+def seconds(t, num):
+    s = Sheet(700, 400)
+    p = s.plane(170, 350, 2.9, (0, 100), (0, 100), step=20, names=('', ''))
+    s.text(315, 390, f"{t['east']} (m)", size=15)
+    s.text(100, 200, f"{t['north']} (m)", at='end', size=15)
+    s.line(*p(0, 0), *p(50, 100), ORANGE, 2)
+    for i in range(1, 6):
+        a, b = p(10 * i - 10, 20 * i - 20), p(10 * i, 20 * i)
+        s.line(*a, b[0], a[1], GREY, 1.5, '4 4')
+        s.line(b[0], a[1], *b, GREY, 1.5, '4 4')
+        s.dot(*b, r=7)
+        s.text(b[0] + 9, b[1] + 21, f"{10 * i} {t['s']}", at='start', bold=True, size=15)
+    s.dot(*p(0, 0), INK, 6)
+    x = 520
+    s.line(x, 190, x + 40, 190, BLUE, 2.5)
+    s.line(x + 40, 190, x + 40, 110, ORANGE, 2.5)
+    s.arrow(x, 190, x + 40, 110, INK, 2.5)
+    s.text(x + 20, 210, '10', size=15)
+    s.text(x + 50, 156, '20', at='start', size=15)
+    s.text(x + 20, 236, f"10 {t['s']}", size=15, bold=True)
+    return s
 
-k = 1.5; ox, oy = 210, 196
-b = [f'<rect width="420" height="240" fill="{BANK}"/>', f'<rect y="{oy-100*k}" width="420" height="{100*k}" fill="{RIVER}"/>', f'<rect y="{oy-100*k-8}" width="420" height="8" fill="{STONE}" stroke="#8f8b80"/>',
-     f'<rect x="{ox-9}" y="{oy-100*k-10}" width="18" height="12" fill="{PAPER}"/>', gate(ox, oy-100*k+2, 18, 24, 3, INK, 1.4), reeds(ox+50*k+6, oy-100*k+4, .7, 7), willow(ox-50*k, oy+22, .7)]
-b += [f'<rect x="{ox-8}" y="{oy-2}" width="16" height="13" fill="{WOOD}" stroke="{INK}"/>', arrow(320, 120, 370, 120, '#fff', 4, 13), hull(ox, oy-8, 1), core(ox+16, oy-6, .8)]
-b += [line(ox, oy-26, ox, oy-100*k+30, INK, 1.4, 'stroke-dasharray="4 5"')]
-save('play-still.svg', 420, 240, b, 'The boat waits at the landing with its bow straight across the river; the gate is opposite')
+
+def one_second(t, num):
+    s, u = Sheet(700, 330), 105
+    p = s.plane(70, 270, u, (0, 2), (0, 2), num=num)
+    s.text(p(2, 0)[0] + 24, 275, t['east'], at='start', size=15)
+    s.text(p(0, 2)[0], p(0, 2)[1] - 26, t['north'], size=15)
+    s.line(*p(0, 0), *p(1, 0), BLUE, 5)
+    s.line(*p(1, 0), *p(1, 2), GREY, 5)
+    s.arrow(*p(0, 0), *p(*BOAT), ORANGE, 5, head=18)
+    s.text(p(1, 1)[0] + 12, p(1, 1)[1] - 14, t['legs'][1], at='start', size=15)
+    s.text(p(.5, 0)[0] + 6, 308, t['legs'][0], size=15)
+    s.arrow(345, 165, 405, 165, INK, 3, head=13)
+    s.arrow(405, 165, 345, 165, INK, 3, head=13)
+    s.text(470, 172, 'v =', at='end', size=24, bold=True)
+    for i, (v, colour, word) in enumerate(((1, BLUE, t['first']), (2, GREY, t['second']))):
+        s.cell(500, 105 + 66 * i, 60, 54, '', colour, .22)
+        s.text(530, 141 + 66 * i, v, size=26, bold=True)
+        s.text(530, 88 if i == 0 else 256, word, size=15)
+    s.path('M494 98H484V232H494', stroke=INK, width=2.5)
+    s.path('M566 98H576V232H566', stroke=INK, width=2.5)
+    return s
+
+
+def three_arrows(t, num):
+    s = Sheet(700, 330)
+    p = s.plane(330, 270, 95, (-2, 3), (0, 2), num=num)
+    s.text(p(3, 0)[0] + 24, 275, t['east'], at='start', size=15)
+    s.text(p(0, 2)[0], p(0, 2)[1] - 26, t['north'], size=15)
+    for v, colour, dash, word, (dx, dy), at in ((BOAT, ORANGE, '', t['a4'][0], (12, -14), 'start'), (SWAPPED, BLUE, '', t['a4'][1], (14, 0), 'start'), (BACK, INK, '', t['a4'][2], (-12, -14), 'end')):
+        x, y = p(*v)
+        s.arrow(*p(0, 0), x, y, colour, 4, dash, head=16)
+        s.text(x + dx, y + dy, pair(t, v), at=at, size=18, bold=True)
+        s.text(x + dx, y + dy + 20, word, at=at, size=15)
+    return s
+
+
+def slide(t, num):
+    s = Sheet(700, 370)
+    ground(s, 0, 40, 700, 320)
+    s.rect(60, 322, 52, 14, '#b08a5b', INK, 1.2)
+    for (x, y), word in zip(((86, 320), (270, 230), (470, 150)), t['start'], strict=True):
+        s.line(x, y, x + 50, y, GREY, 2, '5 5')
+        s.line(x + 50, y, x + 50, y - 100, GREY, 2, '5 5')
+        s.arrow(x, y, x + 50, y - 100, ORANGE, 5, head=18)
+        s.text(x + 25, y - 6 if y > 300 else y + 18, 1, size=15)
+        s.text(x + 60, y - 45, 2, at='start', size=15)
+        s.text(x + 78, y - 78, pair(t, BOAT), at='start', size=17, bold=True)
+        s.text(x + 78, y - 58, word, at='start', size=15)
+    s.arrow(560, 285, 640, 285, BLUE, 4, head=14)
+    s.text(600, 309, t['river'], size=15)
+    return s
+
+
+def tip_minus_tail(t, num):
+    s = Sheet(700, 400)
+    p = s.plane(120, 340, 5.2, (0, 80), (0, 50), step=10)
+    s.text(p(80, 0)[0] + 24, 345, t['east'], at='start', size=15)
+    s.text(p(0, 50)[0], p(0, 50)[1] - 26, t['north'], size=15)
+    a, b = p(*BUOY), p(*POST)
+    s.line(*a, b[0], a[1], BLUE, 3)
+    s.line(b[0], a[1], *b, GREY, 3)
+    s.arrow(*a, b[0] - 5, b[1] + 3, ORANGE, 5, head=17)
+    s.dot(*a, '#c0392b', 9)
+    s.rect(b[0] - 4, b[1] - 18, 8, 22, '#7a5a3a', INK, 1)
+    s.text(a[0], a[1] + 28, f"{t['buoy']} {pair(t, BUOY)}", bold=True, size=16)
+    s.text(b[0], b[1] - 28, f"{t['post']} {pair(t, POST)}", bold=True, size=16)
+    s.text((a[0] + b[0]) / 2 + 16, a[1] + 28, t['ends'][0], size=15)
+    s.text(b[0] + 12, (a[1] + b[1]) / 2 + 5, t['ends'][1], at='start', size=15)
+    s.text((a[0] + b[0]) / 2 - 14, (a[1] + b[1]) / 2 - 16, '(40' + t['c'] + ' 20)', at='end', size=18, bold=True)
+    return s
+
+
+def triangle(t, num):
+    s, u, x, y = Sheet(700, 400), 72, 330, 290
+    a, b, c = (x, y), (x + u, y), (x + u, y - 2 * u)
+    s.poly([a, b, (b[0], y + u), (x, y + u)], BLUE, BLUE, 1.5, .25)
+    s.poly([b, c, (c[0] + 2 * u, c[1]), (c[0] + 2 * u, y)], GREY, GREY, 1.5, .25)
+    s.poly([a, c, (c[0] - 2 * u, c[1] - u), (a[0] - 2 * u, a[1] - u)], ORANGE, ORANGE, 1.5, .22)
+    s.poly([(x + u - 13, y), (x + u - 13, y - 13), (x + u, y - 13)], stroke=INK, width=1.5, closed=False)
+    s.line(*a, *b, BLUE, 4)
+    s.line(*b, *c, GREY, 4)
+    s.arrow(*a, *c, ORANGE, 5, head=17)
+    s.text(x + u / 2, y - 8, 1, size=15, bold=True)
+    s.text(x + u - 9, y - u + 6, 2, size=15, at='end', bold=True)
+    s.text(x + u / 2, y + u / 2 + 6, 1, size=20, bold=True)
+    s.text(x + 2 * u, y - u + 6, 4, size=20, bold=True)
+    s.text(x - u / 2, y - 1.5 * u + 6, 5, size=20, bold=True)
+    s.text(500, 330, f"{t['square']}: 1 + 4 = 5", at='start', size=17)
+    s.text(500, 358, t['long'], at='start', size=17, bold=True)
+    return s
+
+
+def gull(t, num):
+    s, ox, oy = Sheet(700, 400), 180, 330
+
+    def at(e, n, u):
+        return ox + 130 * e + 95 * n, oy - 48 * n - 92 * u
+    s.poly([at(0, 0, 0), at(2, 0, 0), at(2, 2.4, 0), at(0, 2.4, 0)], WATER)
+    for i in range(3):
+        s.line(*at(i, 0, 0), *at(i, 2.4, 0), '#b9d2e2', 1)
+        s.line(*at(0, i, 0), *at(2, i, 0), '#b9d2e2', 1)
+    s.arrow(*at(0, 0, 0), *at(2.25, 0, 0), GREY, 1.5, head=9)
+    s.text(at(2.25, 0, 0)[0] + 8, oy + 5, t['east'], at='start', size=15)
+    s.arrow(*at(0, 0, 0), *at(0, 2.7, 0), GREY, 1.5, head=9)
+    s.text(at(0, 2.7, 0)[0] - 6, at(0, 2.7, 0)[1] - 8, t['north'], at='end', size=15)
+    s.arrow(*at(0, 0, 0), *at(0, 0, 2.5), GREY, 1.5, head=9)
+    s.text(*(at(0, 0, 2.5)[0], at(0, 0, 2.5)[1] - 10), t['up'], size=15)
+    foot, top = at(1, 2, 0), at(*GULL)
+    s.line(*at(0, 0, 0), *at(1, 0, 0), BLUE, 3)
+    s.line(*at(1, 0, 0), *foot, GREY, 3)
+    s.text(at(.5, 0, 0)[0], oy + 21, 1, size=16, bold=True)
+    s.text(at(1, 1, 0)[0] + 12, at(1, 1, 0)[1] + 14, 2, size=16, bold=True)
+    s.line(*foot, *top, INK, 2.5, '7 6')
+    k, d = .13, (at(0, 0, 0)[0] - foot[0], at(0, 0, 0)[1] - foot[1])
+    s.poly([(foot[0] + k * d[0], foot[1] + k * d[1]), (foot[0] + k * d[0], foot[1] + k * d[1] - 20), (foot[0], foot[1] - 20)], stroke=INK, width=1.5, closed=False)
+    s.text(foot[0] + 12, (foot[1] + top[1]) / 2 + 5, 2, at='start', size=16, bold=True)
+    s.arrow(*at(0, 0, 0), *foot, BLUE, 4, head=15)
+    s.arrow(*at(0, 0, 0), *top, ORANGE, 5, head=17)
+    s.text(at(.5, 1, 0)[0] + 16, at(.5, 1, 0)[1] - 12, t['len5'], size=16, bold=True)
+    s.text(at(.5, 1, 1)[0] - 12, at(.5, 1, 1)[1] - 14, t['len3'], at='end', size=17, bold=True)
+    s.text(foot[0] + 26, foot[1] + 5, t['boat'], at='start', bold=True)
+    x, y = top
+    s.path(f'M{x - 26} {y - 20}Q{x - 12} {y - 34} {x} {y - 14}Q{x + 12} {y - 34} {x + 26} {y - 20}', stroke=INK, width=3)
+    s.text(x + 36, y - 6, t['gull'], at='start', bold=True)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    pictures = (river, seconds, one_second, three_arrows, slide, tip_minus_tail, triangle, gull, road)
+    for n, (picture, title) in enumerate(zip(pictures, t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)

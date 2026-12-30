@@ -1,275 +1,200 @@
 ---
-title: Hòn đảo trong cuốn sổ
+title: Bí mật của vườn hoa diên vĩ
+form: 2
 ---
 
-::: riddle
-| Người ta chẳng vẽ ra tôi,
-| Rộng ngang gang tấc, giữa nơi chẳng gì.
-| Chấm nào cũng tránh tôi đi,
-| Tránh xong, ai nấy tức thì đúng bên.
+Bà Margaret cầm kéo cắt phăng hết những cái tên. Mùa hè ấy, dọc lối đi có một trăm năm mươi khóm diên vĩ, mỗi khóm nở một bông, và bên cạnh mỗi bông cắm một chiếc nhãn gỗ, trên ghi số, dưới ghi tên loài. Bà cắt đôi từng chiếc nhãn. Phần ghi số ở lại trên que. Phần ghi tên bà bỏ vào một phong bì, rồi ngồi luôn lên trên để không ai nổi lòng tò mò. Những bông khác trong sổ thì đã tàn từ các mùa xuân trước, mà có ai cắm nhãn bên một bông hoa đã tàn được đâu. Bởi vậy khu vườn trong truyện này chỉ có một trăm năm mươi bông.
+
+"Ba loài cả thảy," bà nói. "Nào, tìm đi."
+
+![Hình 1. Một chiếc nhãn trước và sau khi cắt. Những cái tên nằm chờ trong phong bì.](figs/01-vi.svg)
+
+Oliver thấy thế thật nhẫn tâm. Nhưng ai đã biết tên thì nhìn đâu cũng ra ba loài, kể cả ở những chỗ mà số đo chẳng hề cho thấy. Muốn biết các con số làm được đến đâu, phải để chúng làm việc một mình. Thế là chỉ còn một trăm năm mươi số thứ tự, mỗi số kèm bốn số đo, không một cái tên. Liệu bông hoa nào cũng tự tìm về được với loài của mình không?
+
+## Tấm bản đồ trên bãi cỏ
+
+Họ đi lại con đường đã quen từ ba truyện trước. Bông hoa trung bình của khu vườn này là $(5{,}84;\ 3{,}06;\ 3{,}76;\ 1{,}20)$, khác với bông ở truyện 14.1, vì bây giờ có nhiều hoa hơn. Alice lấy từng hàng trừ đi trung bình, rồi tìm bốn phương chính của bảng còn lại. Mọi số đo đều tính bằng xen-ti-mét, và cô để nguyên như thế.
+
+| Phương | 1 | 2 | 3 | 4 |
+|---|---:|---:|---:|---:|
+| Phương sai | 4,23 | 0,24 | 0,08 | 0,02 |
+| Phần giải thích được, tính bằng phần trăm | 92,5 | 5,3 | 1,7 | 0,5 |
+
+Hai phương đầu giữ được 97,8 phần trăm độ phân tán. Vậy bản đồ có thể phẳng, mà bãi cỏ mùa hè thì đủ phẳng rồi. Alice căng hai sợi dây vuông góc với nhau trên cỏ, mỗi sợi là một phương. Chỗ hai dây cắt nhau là bông hoa trung bình. Một xen-ti-mét trong sổ thành một mét trên cỏ, dây nào cũng vậy, vì nếu mỗi dây một tỉ lệ thì khoảng cách sẽ sai hết.
+
+Bây giờ phải tìm chỗ cho từng chiếc nhãn. Việc này cần đến các hệ số.
+
+| Hệ số | Chiều dài lá đài | Chiều rộng lá đài | Chiều dài cánh | Chiều rộng cánh |
+|---|---:|---:|---:|---:|
+| Phương thứ nhất | 0,36 | −0,08 | 0,86 | 0,36 |
+| Phương thứ hai | 0,66 | 0,73 | −0,17 | −0,08 |
+
+Lấy nhãn 57 làm ví dụ. Các độ lệch của bông này so với trung bình là $(0{,}46;\ 0{,}24;\ 0{,}94;\ 0{,}40)$, nên tọa độ thứ nhất bằng
+
+$$0{,}46\cdot0{,}36-0{,}24\cdot0{,}08+0{,}94\cdot0{,}86+0{,}40\cdot0{,}36\approx1{,}10.$$
+
+Tính tương tự, tọa độ thứ hai là $0{,}28$. (Với các hệ số đã làm tròn trong bảng thì được $0{,}29$. Alice tính với nhiều chữ số hơn.) Thế là Oliver bước sang phải $1{,}10$ mét, bước tiếp $0{,}28$ mét về phía đầu bãi cỏ, cắm que xuống cỏ, rồi quay lại lấy chiếc nhãn tiếp theo. Cắm xong thì vừa đến bữa trưa.
+
+![Hình 2. Bản đồ có 150 chiếc nhãn mà không có tên nào. Nhãn 102 và nhãn 143 có bốn số đo y hệt nhau nên chung một chỗ.](figs/02-vi.svg)
+
+## Bên phải là gì, phía trên là gì?
+
+Bản đồ đất nước thì phía trên là hướng bắc. Còn trên tấm bản đồ này, phía trên là gì? Câu trả lời nằm ở các hệ số. Ở phương thứ nhất, chiều dài cánh, chiều rộng cánh và chiều dài lá đài đều có hệ số dương, trong đó chiều dài cánh nặng nhất. Vậy nhìn chung, càng sang phải, hoa càng lớn, cánh càng dài và rộng. Ở phương thứ hai, hai số đo của lá đài có hệ số lớn, còn cánh hầu như không góp gì. Vậy nhìn chung, càng lên trên, lá đài càng dài và rộng.
+
+![Hình 3. Sáu bông hoa, vẽ tại chỗ của mình theo đúng số đo của mình.](figs/03-vi.svg)
+
+Mấy cỗ máy đâu biết cánh hoa là gì. Chúng chỉ tìm ra các hệ số, còn đọc ra ý nghĩa là việc của Alice. Sang một khu vườn khác thì hệ số cũng khác, và "bên phải" với "phía trên" sẽ mang nghĩa khác.
+
+## Hòn đảo và đám mây dài
+
+Trèo lên thang nhìn xuống là thấy ngay. Bên trái có một nhóm nhãn đứng riêng một mình. Giữa nhóm ấy và phần còn lại là một dải cỏ trống rộng $1{,}3$ mét. Oliver nằm thẳng người trong đó mà không đụng phải ai. Cậu đếm số nhãn trên hòn đảo. Đúng năm mươi.
+
+Bên phải là một đám mây dài gồm một trăm chiếc nhãn. Trong phong bì có ba loài, nên Oliver chờ đợi ba hòn đảo. Vậy hẳn có hai loài còn trốn trong đám mây kia. Cậu lấy một sợi dây và hai cái cọc, đi tìm chỗ đám mây tách làm đôi. Cậu thử chỗ gần cây lê, rồi thử chỗ gần máy bơm. Chỗ nào cũng có nhãn đứng sát hai bên dây, và không đâu có khe rộng quá $30$ xen-ti-mét.
+
+"Hay là chỉ có hai loài thôi ạ?" cậu hỏi lúc ăn tối.
+
+Bà Margaret đứng dậy, đưa cho cậu chiếc phong bì còn ấm. Họ buộc cho mỗi bông setosa một dải ruy băng màu xanh dương, mỗi bông versicolor một dải màu cam, mỗi bông virginica một dải màu xanh lá. Hòn đảo toàn màu xanh dương. Cả năm mươi bông setosa đều ở đó, không lẫn một bông nào khác. Còn đám mây dài hóa ra đúng là có hai nửa, cam bên trái, xanh lá bên phải, nhưng chúng mọc lẫn vào nhau như hai hàng giậu trồng quá gần.
+
+::: {.verse}
+**Hai chiếc nhãn trên cỏ**
+
+| Bảy Mươi Mốt hỏi người bên:
+| "Đứng gần thế, chắc cùng tên một nhà?"
+| Rằng: "Tôi bị cắt tên mà,
+| Sáng nay một nhát, bay xa mất rồi."
+| Cậu ta dây rợ, đứng ngồi,
+| Suốt từ trưa tới tối trời còn căng.
+| Khe đâu vừa sợi dây giăng?
+| Bề ngang cánh bướm cũng bằng thế thôi.
 :::
 
-::: sofar
-**Chuyện đã qua.** Tuần cuối cùng của mùa hè, Alice và Oliver ở trong khu vườn của bà Margaret bên kia sông. Bà có một cuốn sổ, mỗi bông hoa diên vĩ được bốn con số, và mùa đông nào cũng có cây chết. Thứ Bảy này củ rễ phải vào chậu, mà chậu nào cũng cần một chỗ khô hoặc một chỗ ướt. Hai đứa đã tìm được hai hướng giữ lại gần hết những gì làm các bông hoa khác nhau. Hôm thứ Hai còn có một con số mà bà Margaret không chịu tin. Và thứ Bảy sẽ có khách.
+Khi đã nhìn thấy màu, Oliver tìm được ngay chỗ tốt nhất cho sợi dây.
+
+![Hình 4. Cũng tấm bản đồ ấy khi đã có tên. Sợi dây ở vị trí 1,15 trên trục thứ nhất, và không sợi dây dọc nào chia tốt hơn.](figs/04-vi.svg)
+
+| Loài | Trên đảo | Giữa đảo và sợi dây | Bên phải sợi dây |
+|---|---:|---:|---:|
+| setosa | 50 | 0 | 0 |
+| versicolor | 0 | 43 | 7 |
+| virginica | 0 | 1 | 49 |
+
+Có tám chiếc nhãn đứng nhầm bên. Muốn không còn chiếc nào nhầm thì cũng được, chỉ cần cho sợi dây lượn vòng qua từng chiếc một. Nhưng sợi dây như thế chỉ hợp với đúng những bông hoa này, bông tiếp theo vừa nở là lại nhầm ngay.
+
+Sao bản đồ không tự vẽ lấy đường ranh giới? Vì có ai nhờ đâu. Các phương chính là những phương mà theo đó cả vườn hoa, tính chung lại, khác nhau nhiều nhất. Chúng không biết trên đời có các loài. Hoa setosa khác những hoa kia đến mức chênh lệch lớn nhất trong cả vườn chính là chênh lệch giữa chúng với phần còn lại, vì thế ta mới nhìn thấy dải cỏ trống. Giữa versicolor và virginica thì chênh lệch nhỏ hơn, và nhiều bông cùng một loài cũng khác nhau đến chừng ấy. Ngay trong không gian bốn chiều cũng không có ranh giới phẳng nào chia được hai loài này, nên bản đồ chẳng có dải cỏ trống nào để cho ta thấy. Còn muốn biết nên đặt sợi dây ở đâu thì phải có tên. Học cách chia ranh giới từ những bông hoa đã biết tên là một việc khác, có những phương pháp riêng.
+
+## Gần nhau trên bản đồ
+
+Hai chiếc nhãn trong bài thơ là có thật. Trên cỏ, nhãn 71 và nhãn 139 cách nhau $10$ xen-ti-mét, và sợi dây lách vừa khéo qua giữa. Một mét trên cỏ là một xen-ti-mét trong sổ, nên trên bản đồ hai bông này cách nhau $0{,}10$ xen-ti-mét. Còn tính theo cả bốn số đo thì chúng cách nhau bao xa? Với nhãn 115 và nhãn 135, cách nhau $20$ xen-ti-mét trên cỏ, Alice cũng tính hai khoảng cách như thế.
+
+| Hai nhãn | Trên bản đồ | Theo cả bốn số đo |
+|---|---:|---:|
+| 71 và 139 | 0,10 cm | 0,22 cm |
+| 115 và 135 | 0,20 cm | 1,17 cm |
+
+Bông 71 và bông 139 giống nhau thật, vậy mà một bông là versicolor, bông kia là virginica. Tấm bản đồ chẳng mách cho ta điều ấy. Còn bông 115 và bông 135 thì chỉ trông giống nhau trên bản đồ mà thôi.
+
+![Hình 5. Trên bản đồ, nhãn 115 và nhãn 135 ở gần nhau, nhưng chúng nằm ở hai phía của tờ giấy. Nhìn cánh hoa thì thấy.](figs/05-vi.svg)
+
+Bản đồ đã bỏ đi hai phương, và hai bông hoa khác nhau đúng ở phần bị bỏ. Cánh của một bông rộng $2{,}4$ xen-ti-mét, cánh của bông kia chỉ rộng $1{,}4$. Bản đồ nào bỏ bớt phương cũng có thể sai như vậy, nhưng chỉ sai về một phía. Chiếu bóng xuống có thể làm hai vật xích lại gần nhau, chứ không bao giờ đẩy chúng ra xa. Nếu trên bản đồ hai chỗ cách nhau $2$ xen-ti-mét thì tính theo cả bốn số đo, hai bông hoa cách nhau ít nhất $2$ xen-ti-mét. Còn nếu hai chỗ gần nhau thì hoa có thể giống nhau, có thể không, và phải giở sổ ra xem.
+
+Ở đây chuyện ấy không hay xảy ra. Một bông hoa điển hình chỉ nằm cách chỗ của mình trên tờ giấy $0{,}32$ xen-ti-mét. Nếu hỏi từng chiếc nhãn xem ai đứng gần mình nhất trên cỏ, thì trong 150 lần hỏi, 144 lần là người cùng loài.
+
+## Ba tấm bản đồ của một khu vườn
+
+Oliver vẫn còn giữ chiếc thước mi-li-mét. Truyện 14.1 đã kể chiếc thước ấy làm gì với phương sai và khoảng cách. Với bản đồ cũng vậy. Mấy cỗ máy tìm chỗ nào có những con số chênh lệch nhiều nhất. Nếu chỉ riêng chiều rộng lá đài được ghi bằng mi-li-mét thì chỗ ấy chính là cột chiều rộng lá đài.
+
+![Hình 6. Cũng khu vườn ấy với ba cách chọn đơn vị, mỗi bản đồ vẽ theo tỉ lệ riêng. Bên dưới là phần giải thích được của hai phương.](figs/06-vi.svg)
+
+| Cách chọn đơn vị | Phần của hai phương đầu | Phương thứ nhất chủ yếu là |
+|---|---|---|
+| Tất cả bằng xen-ti-mét | 92,5 và 5,3 phần trăm | chiều dài cánh |
+| Đã chuẩn hóa | 73,0 và 22,9 phần trăm | hai số đo của cánh và chiều dài lá đài, góp gần đều nhau |
+| Chiều rộng lá đài bằng mi-li-mét | 84,6 và 14,8 phần trăm | chiều rộng lá đài, với hệ số 0,98 |
+
+Tấm thứ ba giữ được hơn 99 phần trăm, vậy mà lại cho ta biết ít nhất. Trục dài của tấm này chiếm 84,6 phần trăm và gần như chỉ cho biết lá đài rộng bao nhiêu. Dọc theo trục ấy, cả ba loài nằm chồng lên nhau. Chỉ nhờ trục ngắn mà các bông setosa còn giữ được một dải hẹp của riêng mình. Phần trăm cao cho biết bản đồ trung thành với bảng số, nhưng chính bảng số ấy đã lệch.
+
+Hai tấm đầu đều dùng được. Ở tấm thứ nhất, một xen-ti-mét là một xen-ti-mét, đo ở đâu cũng thế. Ở tấm thứ hai, đặc điểm nào cũng có tiếng nói ngang nhau. Cả hai tấm đều có hòn đảo của setosa. Vì các bông hoa này đều đo bằng xen-ti-mét, Alice giữ tấm thứ nhất và ghi cách chọn đơn vị ở bên dưới, như người ta ghi tỉ lệ dưới một tấm bản đồ.
+
+## Con đường đã đi
+
+![Hình 7. Cách vẽ bản đồ cho nhiều vật có nhiều đặc điểm, và cách đọc bản đồ ấy.](figs/07-vi.svg)
+
+Trong lúc mọi người dọn dẹp, thêm một bông diên vĩ vừa nở. Oliver đo được $5{,}8$; $2{,}9$; $4{,}4$ và $1{,}3$. Cậu trừ đi trung bình cũ, dùng lại các hệ số cũ, rồi cắm chiếc que số 151 vào vị trí $0{,}58$ và $-0{,}26$. Không phải làm lại từ đầu. Chiếc que đứng ngay giữa những dải ruy băng màu cam, nên bông hoa có lẽ là versicolor. Bà Margaret, vốn đã nhìn tận mắt bông hoa, cũng bảo thế.
+
+Rồi cậu đọc to bài thơ mà Alice viết trên chiếc phong bì đã rỗng:
+
+::: {.verse}
+**Bản đồ nói gì**
+
+| Đơn vị chọn cho rõ,
+| Rồi trừ trung bình đi.
+| Tìm hai phương rộng nhất,
+| Mất bao nhiêu thì ghi.
+|
+| Đọc từng hệ số một
+| Mới rõ nghĩa hai chiều.
+| Xa trên giấy, xa thật,
+| Gần, chớ vội tin nhiều.
+|
+| Tên loài để sau chót,
+| Phong bì mở nhẹ tay.
+| Loài nào đứng lẫn lộn,
+| Phải có tên mới hay.
 :::
 
-Giấy nâu vốn để gói bưu kiện. Bà Margaret đã mua cả cuộn, về đến nhà mới nhớ ra là mình chẳng quen ai. Sáng thứ Sáu, rốt cuộc nó cũng được trải ra trên nền nhà kính, và Alice nằm bò lên đó với cây bút chì.
+Vậy bông hoa nào cũng tìm về được với loài của mình không? Setosa thì có, đủ mặt đến bông cuối cùng. Hai loài kia về ở sát vách nhau, giữa hai nhà không có hàng rào. Bà Margaret chép điều ấy vào sổ, kèm theo số của tám bông đứng nhầm bên sợi dây. Hồi mùa xuân bà đã hỏi những bông hoa của mình giống nhau ở đâu, khác nhau ở đâu, và với một trăm năm mươi bông này thì bà đã có câu trả lời. Một nghìn hàng trong sổ cũng có thể đi đúng con đường ấy.
 
-Oliver đọc hai con số cho mỗi bông hoa. Số thứ nhất là điểm số theo bánh xe dài nhất, sang phải hay sang trái. Số thứ hai là điểm số theo bánh xe kế đó, lên hay xuống. Cứ mười xăng-ti-mét là một. Alice chấm một chấm, rồi viết bên cạnh số dòng trong sổ, nhỏ xíu.
-
-"Năm mươi bảy," Oliver đọc. "Sang phải một phẩy một, lên không phẩy hai tám."
-
-"Đã thành tranh chưa?" bà Margaret hỏi. Cứ mười bông bà lại hỏi một lần.
-
-Chấm xong chấm thứ một trăm năm mươi, Alice đứng dậy và trèo lên một cái chậu để nhìn.
-
-"Nó bị thủng một chỗ," cô nói.
-
-![Hình 1. Cuốn sổ trải trên giấy nâu. Mỗi chấm là một bông hoa, và chưa ai nói cho tờ giấy biết điều gì về giống này giống kia.](figs/1-paper.svg)
-
-Bên trái có năm mươi chấm, đứng sát vào nhau. Rồi đến một khoảng giấy nâu rộng bằng bàn tay, trên đó chẳng có gì. Rồi đến một trăm chấm kia, kéo dài thành một đàn.
-
-"Đấy không phải lỗ thủng," Oliver nói. "Đấy là *nước*. Đây là hòn đảo! Còn kia là đất liền."
-
-Bà Margaret mặc nguyên chiếc áo khoác xanh lá cây nằm xuống sàn, dí mũi vào tờ giấy, rồi đi từ trái sang phải. "Có người," bà nói. "Có người. Có người. Không có ai." Cái mũi đi tiếp. "Không có ai. Không có ai. *À.*" Bà ngồi dậy. "Bà cho cả bọn nằm chung một luống," bà bảo con mèo.
-
-Ở cuối sổ có mười bảy dấu chữ thập, cho những củ rễ không qua nổi mùa đông ở phía luống ướt. Alice lần lượt đánh dấu chúng lên bản đồ. Cả mười bảy đều ở trên đảo.
-
-"Vậy là chưa bao giờ chỉ là *một số*," cô nói. "Lúc nào cũng là *bọn này*. Chúng không chịu được ướt chân."
-
-"Người ta gọi cách này là **phân tích thành phần chính**," giáo sư nói. Chẳng ai chừa chỗ cho ông ngồi. "Tên dài thế, chứ nghĩa là đứng cho đúng chỗ."
-
-## Hai người cùng đúng
-
-"Thế còn hôm thứ Hai?" bà Margaret hỏi.
-
-Hôm thứ Hai, con số cho chiều dài và chiều rộng của cánh rủ là −0,04. Càng dài thì càng hẹp. Bà Margaret bảo như thế là sai, vì cánh dài là cánh rộng, đến trẻ con cũng thấy. Oliver đã tính đi tính lại ba lần.
-
-Con số đúng, mà bà Margaret cũng đúng. Sao lại thế được? Hãy nhìn bản đồ thêm một lần trước khi đọc tiếp. Với một trăm năm mươi bông ấy, bạn sẽ làm gì?
-
-"Một cái bơm," Alice nói chậm rãi. "Mình đã cho tất cả dùng chung *một* cái bơm."
-
-Cô cho hòn đảo một cái bơm riêng, với trung bình riêng của nó, rồi chỉ tính cho năm mươi bông ấy. Được cộng 0,10. Rồi cô tính cho đất liền. Cộng 0,12.
-
-"Cùng nhau!" Oliver kêu lên. "Lại cùng nhau nữa!"
-
-"Trên đảo thì cánh ngắn và rộng," Alice nói. "Trên đất liền thì cánh dài và hẹp. Vun tất cả vào một đống thì phần lớn là mình đi đếm quãng đường từ bên này sang bên kia. Mà quãng *ấy* thì ngược nhau." Cô ngẩng lên nhìn bà Margaret. "Con số nói đúng về cả đống. Còn bà nói đúng về mấy bông hoa."
-
-"Bà thì mỗi lần chỉ nhìn một bông," bà Margaret nói, mặt hơi hồng lên.
-
-![Hình 2. Cánh rủ dài bao nhiêu và rộng bao nhiêu. Đường đứt đoạn đi qua tất cả thì dốc xuống. Đường chỉ đi qua hòn đảo thì dốc lên, đường chỉ đi qua đất liền cũng thế.](figs/2-heaps.svg)
-
-## Rơm để làm gì
-
-Đến trưa, Alice muốn nhiều hơn. "Đất liền có hai giống," cô nói. "Gần như nhìn thấy được. Chỗ này nó thưa đi này." Cô lấy thước kẻ một đường biên cắt ngang.
-
-Mũi bà Margaret đi dọc theo nét bút chì, rồi dừng lại.
-
-"Bảy mươi mốt với một trăm ba mươi chín," bà nói. "Cháu xây tường ngăn hai đứa nó rồi."
-
-Hai chấm ấy cách nhau một xăng-ti-mét. Oliver tra sổ. Một dòng ghi *5,9; 3,2; 4,8; 1,8*, dòng kia ghi *6,0; 3,0; 4,8; 1,8*.
-
-"Chúng nó là chị em đấy," bà Margaret nói. "Đêm nào mà đổi chỗ cho nhau thì bà cũng chẳng biết."
-
-"Nhưng *trông* như hai giống mà!"
-
-"Có phải tờ giấy nói thế không?" giáo sư hỏi.
-
-Alice nhìn tờ giấy một lúc lâu. "Không ạ," cuối cùng cô nói. "*Cháu* nói thế."
-
-Oliver vẫn đang quỳ. Cậu đọc những con số bé tí cạnh các chấm, vì chẳng ai khác chịu đọc. "Lạ nhỉ," cậu nói. "Trên đảo là từ một đến năm mươi. Đủ hết. Mà không lẫn ai khác."
-
-Bà Margaret bỏ kính ra.
-
-"Chúng ra khỏi thùng theo thứ tự ấy," bà nói. "Hồi đó có một trăm năm mươi củ. Còn lại là con cháu chúng. Bà dỡ đến đâu trồng đến đó. Năm mươi củ, rồi một lớp rơm. Năm mươi củ, rồi một lớp rơm. Rồi năm mươi củ." Bà đeo kính vào. "Bà cứ tưởng người ta lót rơm cho chúng nằm êm."
-
-Một lúc lâu chỉ còn nghe thấy tiếng cà chua.
-
-Ba mươi năm trước, có người đã xếp ba giống diên vĩ vào thùng, cẩn thận hết mức, để chúng không bao giờ lẫn vào nhau. Người ấy chỉ quên mỗi cái nhãn.
-
-Alice lấy bút chì xanh tô từ 51 đến 100, bút chì đỏ tô từ 101 đến 150. Vậy là *có* đường biên thật. Nhưng tám chấm nằm sai phía so với đường của cô, còn hai chị em kia thì ra từ hai lớp rơm khác nhau.
-
-![Hình 3. Bản đồ sau khi biết chuyện lớp rơm. Nét bút chì là của Alice. Các vòng tròn đen là tám chấm nằm sai phía, còn mũi tên chỉ vào hai chị em.](figs/3-straw.svg)
-
-"Tờ giấy cho biết chúng khác nhau *nhiều nhất* ở đâu," cô nói. "Còn cháu lại muốn nó cho biết ai là họ hàng của ai. Đấy là câu hỏi khác."
-
-"Thế bọn đỏ có thích gì khác bọn xanh không ạ?" Oliver hỏi.
-
-"Thích ướt chân," bà Margaret nói. "Cả hai. Chúng sống chung một luống ba mươi năm rồi, có kêu ca câu nào đâu."
-
-Vậy là chẳng ai cần đường biên thứ hai. Họ cần khoảng trống kia, và bánh xe dài nhất chỉ luôn cách tìm ra nó mà không cần bản đồ. Trong bánh xe ấy, chiều dài cánh đứng nặng hơn cả. Trên đảo nó không bao giờ quá 1,9 xăng-ti-mét, còn ở mọi chỗ khác ít nhất cũng 3,0.
-
-Cả nghìn dòng, bà Margaret tự đọc lấy. "Một phẩy bốn." "Khô!" "Năm phẩy một." "Ướt!" Oliver viết nhãn đến nửa đêm, như hôm thứ Ba, nhưng lần này mỗi nhãn chỉ có một chữ, và là chữ đúng.
-
-## Hai người, mỗi người một cái đĩa
-
-Chín giờ sáng thứ Bảy, Ivo và Madam đi xuống con ngõ sau vườn, chở một nghìn cái chậu đất. Họ đã đi vòng qua cầu.
-
-"Đơn đặt hàng không có tên," Ivo nói. "Tôi bảo ông Frederick là tôi chỉ biết một người có thể quên rằng mình cũng là một người."
-
-Buổi trưa, cối xay đóng cửa cống, và dòng sông nhớ lại cách chảy chậm. Mười hai giờ mười, có cái gì đó đâm vào bụi lau. Đó là thuyền của giáo sư, người chèo là bác đưa thư Thomas. "Có hai đường đi," bác gọi lên. "Giờ thì tôi đếm đủ cả hai rồi." Ngồi sau bác là bà Eleanor, lưng thẳng tắp, trên đầu gối có một ổ bánh ngọt.
-
-Bà Margaret đi ra cánh cổng cũ. Ba mươi năm nay bà tra dầu cho nó chính là để chờ lúc này. Bà kéo then, và cổng mở ra không một tiếng động, làm Oliver hơi thất vọng.
-
-Bà cầm chiếc tách trắng bằng cả hai tay. "Bà đến muộn đấy," bà nói với chiếc tách.
-
-"Tôi cứ tưởng bà giận tôi," bà Eleanor nói. "Bà nhìn thẳng vào tôi. Lâu bằng tưới hết một bình nước."
-
-"Tôi có nhìn thấy bà *đâu*," bà Margaret nói.
-
-Cả hai cùng nghĩ về chuyện ấy. Lần này họ nghĩ chưa đến ba mươi năm.
-
-"Nghe nói tay trái tôi chậm," rồi bà Eleanor nói.
-
-"Hơi hơi."
-
-"*Không* chậm. Kéo của bà nhanh thì có." Bà chìa ổ bánh ra. "Tôi để đâu được đây?"
-
-"Tôi chỉ có mỗi một cái đĩa," bà Margaret nói.
-
-"Tôi cũng thế," bà Eleanor nói. "Trong máy ảnh ấy. Nên mới chỉ có một tấm hình."
-
-Họ ăn bánh trong chậu đất. Bà Eleanor uống trà bằng chiếc tách trắng viền xanh. Uống xong, trong lòng tách có một vòng nâu, và bà Margaret không rửa nó đi.
-
-![Hình 4. Thứ Bảy, hai giờ mười. Cổng đang mở, và chiếc tách thứ hai đang có người dùng.](figs/4-cup.svg)
-
-Rồi bà dắt bà Eleanor ra cái bơm, chỉ cho xem mấy câu thơ. *Góp từ tất cả mà ra, thế mà tất cả chẳng là ta đâu.* "Mùa xuân nào tôi cũng sơn lại," bà nói, "mà chẳng bao giờ biết đó là ai." Bà vỗ vỗ cái bơm. "Là bông hoa chẳng ai có. Phải có nó thì mới có chỗ mà đứng. Đứng rồi thì phải nhìn những bông khác."
-
-Đến bốn giờ, cả nghìn củ đều có chỗ, đảo ở phía trên, đất liền ở phía dưới. Nước sông tràn vào cuối vườn, và không làm ướt chân ai không muốn ướt.
+Họ nhổ hết que lên, trên cỏ còn lại một trăm rưỡi cái lỗ nhỏ. Kỳ nghỉ chỉ còn một tuần. Cả khu vườn đã nằm gọn trên một bãi cỏ. Liệu cả một mùa hè có nằm gọn được trên một trang giấy không?
 
 ## Bí mật toán học
 
-Cả công thức của chương này có ba bước. Bớt trung bình đi. Tìm các hướng $\mathbf w_1,\mathbf w_2$ có phương sai lớn nhất. Cho mỗi bông hoa $\mathbf y$ hai điểm số $\mathbf w_1\cdot\mathbf y$ và $\mathbf w_2\cdot\mathbf y$. Với một trăm năm mươi bông hoa, ta được
+> Cho $X$ là ma trận dữ liệu có $n$ hàng và $d$ cột, và $k$ là số trục của bản đồ.
+>
+> **1.** Chọn đơn vị, hoặc chuẩn hóa. Sau đó trừ đi trung bình: $Z=X-\mathbf 1\mathbf m^{\mathsf T}$.
+>
+> **2.** Tìm $Z=U\Sigma W^{\mathsf T}$ với $\sigma_1\ge\sigma_2\ge\cdots$, và gọi $W_k$ là ma trận gồm $k$ cột đầu tiên của $W$.
+>
+> **3.** Bản đồ là bảng các tọa độ $T_k=ZW_k$. Hàng $i$ là $\mathbf t_i^{\mathsf T}$, chỗ của vật thứ $i$.
+>
+> **4.** Phần mà bản đồ giữ được là
+>
+> $$\frac{\sigma_1^2+\dots+\sigma_k^2}{\sigma_1^2+\sigma_2^2+\dots+\sigma_d^2}.$$
+>
+> **Khoảng cách:** $\lVert\mathbf t_i-\mathbf t_j\rVert\le\lVert\mathbf x_i-\mathbf x_j\rVert$ với mọi $i$ và $j$.
+>
+> **Một vật mới** $\mathbf x$ có chỗ là $W_k^{\mathsf T}(\mathbf x-\mathbf m)$, với $\mathbf m$ cũ và $W_k$ cũ.
 
-$$\mathbf w_1\approx\begin{pmatrix}0{,}361\\-0{,}085\\0{,}857\\0{,}358\end{pmatrix},\qquad\mathbf w_2\approx\begin{pmatrix}0{,}657\\0{,}730\\-0{,}173\\-0{,}075\end{pmatrix}$$
+Cả phương pháp này gọi là **phân tích thành phần chính**, thường viết tắt theo tiếng Anh là PCA. Công thức cuối cùng hãy đọc từ phải sang trái: trước hết trừ đi trung bình, sau đó lấy bóng trên từng phương trong $k$ phương. Nếu mọi hàng của bảng đều giống hệt nhau thì phần giữ được thành $0$ chia cho $0$, và cũng chẳng có gì để vẽ.
 
-Số thứ ba của $\mathbf w_1$ là chiều dài cánh đứng. Đổi hết dấu của một hướng thì nó vẫn tốt như cũ, chỉ có bản đồ là như soi trong gương.
+Quy tắc về khoảng cách vẫn là định lý Pythagoras. Hiệu của hai vật gồm một phần nằm dọc tờ giấy và một phần vuông góc với tờ giấy. Bản đồ cho thấy phần thứ nhất, mà cạnh góc vuông thì không bao giờ dài hơn cạnh huyền.
 
-- **Nó tìm độ trải rộng, không tìm giống.** Trong bảng không có cột nào ghi giống. Các giống nằm xa nhau thì thường nhìn thấy được trên bản đồ. Nằm gần nhau thì không thấy, hoặc không thấy hết.
-- **Một đống có thể giấu hai đống.** Hiệp phương sai tính chung cho nhiều giống trộn hai thứ vào nhau: bên trong mỗi giống thế nào, và trung bình của các giống nằm so với nhau ra sao. Hai thứ ấy có thể khác dấu.
-- **Đơn vị cũng nặng cân.** Câu hỏi nào có số lớn thì có phương sai lớn, và kéo hướng thứ nhất về phía mình. Chia mỗi câu hỏi cho độ lệch chuẩn của chính nó thì câu nào cũng nặng bằng nhau.
+## Sổ tay của Alice
 
-| Một trăm năm mươi bông hoa | Hướng thứ nhất | Cả hai hướng |
-| --- | --- | --- |
-| tất cả theo xăng-ti-mét | 92,5 % | 97,8 % |
-| câu hỏi nào cũng nặng bằng nhau | 73,0 % | 95,8 % |
-| chỉ riêng chiều rộng cánh rủ theo mi-li-mét | 84,6 % | 99,4 % |
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Bản đồ vẽ từ các con số | Những chiếc nhãn cụt tên cắm trên bãi cỏ | Xem các vật có họp thành nhóm hay không |
+| Hệ số | Cánh lớn ở bên phải, lá đài lớn ở phía trên | Nói được ý nghĩa của các trục |
+| Tên để sau cùng | Chiếc phong bì, rồi những dải ruy băng | Kiểm tra bản đồ mà không tự đánh lừa mình |
+| Xa và gần | Hai bông hoa ở hai phía của một tờ giấy | Biết khoảng cách nào tin được |
+| Đơn vị | Ba tấm bản đồ của một khu vườn | Nhớ ghi cách chọn đơn vị dưới bản đồ |
+| Một vật mới | Chiếc que số 151 | Dùng bản đồ cũ cho bông hoa mới |
 
-Oliver hỏi dòng nào đúng. Dòng nào cũng đúng, cho câu hỏi của riêng nó. Ở dòng cuối, câu hỏi đã biến thành "cánh rủ rộng bao nhiêu?", mà chẳng ai định hỏi câu ấy.
+## Thử nghĩ xem
 
-::: {.play #iris-map}
-![Bản đồ của một trăm năm mươi bông hoa](figs/play-still.svg)
+1. Một bông hoa giống hệt bông trung bình, chỉ có cánh dài hơn một xen-ti-mét. Chiếc que của bông hoa ấy cắm ở đâu trên bãi cỏ?
+2. Hai chiếc que cách nhau $2$ mét trên cỏ. Có thể nói gì về khoảng cách giữa hai bông hoa, tính theo cả bốn số đo? Còn nếu hai que cắm chung một lỗ thì sao?
+3. Oliver bảo: "Phương thứ nhất giữ được 92,5 phần trăm độ phân tán, vậy chỉ cần phương ấy là gọi đúng tên 92,5 phần trăm số hoa." Sai ở đâu?
 
-**Bản đồ không có tên.** Kéo đường biên và đếm xem mỗi phía có bao nhiêu bông. Có chỗ nào bạn thấy chắc chắn không? Rồi nhấc lớp rơm ra, xem ai nằm sai phía so với đường biên của bạn. Bạn có làm được ít hơn tám không? Cuối cùng, đổi đơn vị và xem hòn đảo ra sao. Trên giấy: hái mười chiếc lá của hai cái cây, đo xem mỗi chiếc dài bao nhiêu, rộng bao nhiêu, đánh dấu lên giấy kẻ ô, rồi nhờ một người chưa thấy hai cái cây kẻ đường biên.
+::: {.answers}
+**Lời giải.** 1. Chỉ có độ lệch thứ ba khác $0$, nên hai tọa độ chính là hai hệ số của chiều dài cánh: sang phải $0{,}86$ mét và xuống dưới $0{,}17$ mét. 2. Khoảng cách ấy ít nhất là $2$ xen-ti-mét. Nếu hai que chung một lỗ thì hai bông hoa có tọa độ bằng nhau theo hai phương đã giữ, nhưng vẫn có thể khác nhau theo hai phương đã bỏ. 3. Phần trăm ấy nói về bình phương các độ lệch chứ không nói về tên. Một phương có thể giữ gần hết độ phân tán mà chẳng tách được loài nào, như trục dài của tấm bản đồ thứ ba. Ở đây phương thứ nhất tình cờ tách các loài khá tốt, và phải mở phong bì ra ta mới biết điều đó.
 :::
 
-## Thử tại nhà: bản đồ những chiếc thìa
+## Ghi chú lịch sử
 
-Lấy mười lăm chiếc thìa, dĩa và dao. Với mỗi chiếc, đo xem nó dài bao nhiêu, chỗ rộng nhất rộng bao nhiêu, và cán rộng bao nhiêu. Chọn hai trong ba con số ấy, đánh dấu lên giấy kẻ ô, đừng ghi chiếc nào là chiếc nào. Chỗ nào là nước? Rồi hãy tô màu các chấm. Làm lại lần nữa, một số theo mi-li-mét, số kia theo xăng-ti-mét, trên cùng cỡ ô.
+**Ba con số sai trong một bảng nổi tiếng.** Nhà thực vật học Edgar Anderson thu thập số liệu của 150 bông diên vĩ, và R. A. Fisher in chúng năm 1936. Từ đó đến nay, bảng số được chép đi chép lại khắp nơi. Bản lưu trong kho dữ liệu nổi tiếng của Đại học California ở Irvine có kèm một lời nhắc: hàng 35 và hàng 38 không giống bài báo của Fisher. Hàng đầu sai một số, hàng sau sai hai số. Cũng trang ấy cho biết có một loài tách được khỏi hai loài kia bằng một ranh giới phẳng, còn hai loài kia thì không tách được khỏi nhau bằng cách này. Đó chính là hòn đảo và đám mây dài. Trong sách này ta dùng các hàng đã sửa.
 
-## Câu đố
+*Nguồn: UCI Machine Learning Repository, "Iris"; tài liệu của R, "Edgar Anderson's Iris Data".*
 
-1. Sáu viên sỏi nằm ở $(1;4)$, $(2;5)$, $(3;6)$ và $(6;0)$, $(7;1)$, $(8;2)$. Cộng các hình chữ nhật tính từ trung bình của cả sáu viên, rồi cộng riêng trong từng nhóm ba viên, tính từ trung bình của nhóm ấy. Bạn thấy gì?
-2. Một bông hoa mới có bốn số 5,0; 3,4; 1,5 và 0,2. Điểm số thứ nhất của nó là bao nhiêu, và nó muốn nằm luống nào? Trung bình là (5,84; 3,06; 3,76; 1,20).
-3. Mười hai viên sỏi nằm thành vòng tròn quanh cái bơm, như các giờ trên mặt đồng hồ. Cây sào tốt nhất nằm theo hướng nào?
+**Những chiếc răng không có nhãn.** Khoảng 200 triệu năm trước, xương và răng của những con thú nhỏ bị nước cuốn vào các khe đá ở miền nam xứ Wales. Trong đó có răng của *Kuehneotherium*, một trong những loài thú cổ nhất. Người ta lấy 88 chiếc răng trong cùng một khe, mỗi chiếc đo chín số. Có vẻ như chúng không thuộc về cùng một loài. Hai phương chính đầu tiên giữ được hơn 95 phần trăm độ phân tán. Phương thứ nhất là cỡ răng, phương thứ hai là dáng răng. Trên bản đồ có một nhóm tụ lại khá chặt, được cho là một loài *Kuehneotherium*, và một nhóm tản rộng hơn, thuộc về một con vật có họ hàng mà đến nay chưa ai xác định được. Lần này thì không có phong bì nào để mở.
 
-::: answers
-**1.** Trung bình là $(4{,}5;3)$, và tổng là $-26$. Riêng trong mỗi nhóm thì tổng là $+2$. Trong nhóm thì cùng nhau, còn từ nhóm này sang nhóm kia thì ngược nhau. **2.** Tính từ trung bình, nó là $(-0{,}84;\,0{,}34;\,-2{,}26;\,-1{,}00)$. Vậy điểm số vào khoảng $-2{,}63$, và nó sống trên đảo. Nó muốn luống khô. **3.** Theo hướng nào cũng được. Phương sai bằng $\frac{6}{11}$ suốt cả vòng, nên không có hướng thứ nhất. Bản đồ của mười hai viên này chẳng nói thêm được điều gì, ngoài điều bạn tự đặt vào.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Các con số là thật, còn cái thùng, lớp rơm, những dấu chữ thập và chuyện thích khô thích ướt là bịa. Có được khoảng trống cũng là nhờ may. Nhiều đám dữ liệu có mấy giống ở trong mà chẳng hở ra chỗ nào. Hai hướng cũng chỉ thấy được cái gì phẳng: nếu các chấm nằm trên một đường cong, bản đồ phẳng sẽ đặt hai đầu chồng lên nhau. Và một dòng sai, như con ốc sên hôm thứ Ba, có thể xoay lệch tất cả. Trong bài hát dưới đây, "xoay" cũng có khi là soi gương.
-
-## Trên bến tàu
-
-Năm giờ, họ chèo thuyền về. Bác Thomas đã đi với Ivo, vòng qua cầu. Đi thế mất thêm một ngày, nhưng không có bụi lau nào.
-
-Chẳng ai bảo Oliver phải hướng mũi thuyền vào đâu. Cậu ngoái lại nhìn một lần, chọn một chỗ trên bờ, quá cây liễu một chút về phía thượng lưu, rồi chèo.
-
-Người chèo thuyền ngồi quay lưng về phía mình đang tới. Cho nên cái cậu nhìn thấy là bức tường, trên tường có một cánh cổng để ngỏ, trong cổng có hai người phụ nữ, một người đang vẫy tay hơi lệch hướng. Họ nhỏ dần đi, đúng như phải thế. Con thuyền qua sông theo dáng xiên xiên, như người vác thang đi qua cửa.
-
-Sau năm mươi tám giây, nó chạm vào bến, ngay cạnh cái vòng sắt.
-
-![Hình 5. Đường về. Mũi thuyền chỉ vào một chỗ cách bến 58 mét về phía thượng lưu, dòng sông đẩy, và hai thứ cộng lại thành đường đi thẳng sang bờ.](figs/5-home.svg)
-
-Euclid đã nằm sẵn trên ván bến phơi nắng, cạnh một hòn đá dẹt. Nó khô ráo.
-
-Buổi tối, đèn lên, bên này trước rồi đến bên kia. Sổ của Alice còn đúng một trang, mà cô có những mười bốn tuần. Cô cho mỗi tuần hai câu, và Oliver hát lên thay cho việc rửa bát.
-
-::: verse
-| Sông đưa ngang, mái chèo đưa,
-| Cộng hai thứ lại, thuyền vừa tới nơi.
-| Một trang câu hỏi, trả lời:
-| Một, không, hoặc đếm suốt đời chưa xong.
-| Hộp nhân hộp, một hộp chung,
-| Ai vào trước phải nhớ cùng, chớ sai.
-| Cộng, nhân chẳng lọt ra ngoài,
-| Thế gian nào cũng có ngài Số Không.
-| Chọn chìa đừng thiếu, đừng đông,
-| Đổi chùm, số chiếc vẫn đồng như nhau.
-| Cổng ăn, cổng thả ra sau,
-| Cộng hai phần lại, ban đầu bấy nhiêu.
-| Số kia đo ruộng nở nhiều,
-| Số không, ruộng bẹp, hết chiều quay ra.
-| Mũi tên nọ giữ đường nhà,
-| Chỉ nhân lên mãi, thế là cứ đi.
-| Ông tung xu chẳng biết gì,
-| Ô nào được mấy, ta ghi mỗi ngày.
-| Đường gần nhất tới vạch này
-| Cứ vuông góc tới, chẳng quay chẳng vòng.
-| Năm lời khai, kẻ một dòng,
-| Bình phương cộng lại, nhỏ không đâu bằng.
-| Đôi bên kéo lại đều căng
-| Thì bao nhiêu trục vẫn hằng vuông nhau.
-| Xoay rồi kéo, lại xoay sau,
-| Cổng nào cũng thế, một câu đủ rồi.
-| Đứng ngay giữa, ngắm xa xôi,
-| Thấy hòn đảo nhỏ, và thôi một mùa.
-:::
-
-Gió lật trang giấy. "Em cần cái gì nằng nặng," Alice nói, và cô cầm lấy hòn đá dẹt bên cạnh con mèo.
-
-Dưới hòn đá có một lá thư.
-
-Lá thư khô nguyên. Trên đó không có tên, mặt trước không có tên hai đứa, mặt sau cũng không có tên ai. Con dấu là của ga N1. Chẳng ai thấy người đã đặt nó ở đấy, có lẽ chỉ trừ Euclid, mà nó thì đang bận rửa tai.
-
-Trong thư có một dòng.
-
-*Ở đúng một khoảnh khắc, nó chảy nhanh bao nhiêu?*
-
-"Mỗi giây một mét," Oliver nói ngay.
-
-"Đấy là trong một *giây*," Alice nói. "Thư hỏi ở đúng một *khoảnh khắc* cơ mà."
-
-Oliver mở miệng. Rồi cậu ngậm lại và nhìn ra sông.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chưa ai biết · Ai đã hái những bông diên vĩ ấy?**
-
-Một trăm năm mươi dòng trong sổ của bà Margaret là có thật. Đó là ba loài *Iris setosa*, *versicolor* và *virginica*, mỗi loài 50 bông. R. A. Fisher in chúng năm 1936, trong một bài về cách dùng nhiều số đo để phân biệt các loài, còn người thu thập là nhà thực vật học Edgar Anderson. Từ đó vô số người đã học với chúng. Nhưng một phần các bông hoa mọc ở đâu thì suốt nhiều chục năm vẫn là điều bí ẩn. Năm 2021, Antony Unwin và Kim Kleinman đi tìm gốc gác của loài *virginica*, và họ tin rằng mình đã tìm ra. Một bản chép hay được dùng của bảng này còn có lỗi ở hai dòng, dòng 35 và dòng 38.
-
-*Nguồn: tài liệu của phần mềm R về dữ liệu diên vĩ của Edgar Anderson; kho dữ liệu học máy UCI, mục Iris; A. Unwin và K. Kleinman, tóm tắt bài trên tạp chí Significance, tập 18, số 6, 2021.*
-:::
-
-::: card
-**Đọc thêm · Những chiếc răng trong khe đá**
-
-Khoảng 200 triệu năm trước, xương và răng của một loài thú nhỏ thời đầu, *Kuehneotherium*, bị nước cuốn vào các khe đá ở miền nam xứ Wales. Ian Jolliffe và Jorge Cadima lấy 88 chiếc răng, mỗi chiếc có chín số đo, và hỏi trong đó có phải chỉ một loài hay không. Qua ví dụ ấy họ giải thích các thành phần chính, trước hết là loại thường, rồi đến nhiều loại mới hơn. Họ cũng cho thấy vì sao đơn vị đo lại quan trọng, và vì sao dấu của một hướng chẳng có nghĩa gì. Bài viết đọc được miễn phí, bằng tiếng Anh. Nếu bạn đã theo hết chương này, bạn có thể đọc từ trang đầu.
-
-*Nguồn: I. T. Jolliffe và J. Cadima, bài tổng quan về phân tích thành phần chính, tạp chí Philosophical Transactions of the Royal Society A, tập 374, 2016.*
-:::
-
-::: links
-**Truyện sau:** F1 1.1, *Trạm gác không nhận tiền*, nơi một đoàn tàu rất nhỏ khởi hành sáng thứ Hai, khi trời còn chưa sáng. Chỉ có một tuyến đường sắt đi tới N1.
-
-**Quay lại:** 1.1, *Con thuyền đi về đâu?*, nơi con thuyền đi trượt đúng năm mươi mét. Và 1.7, nơi một trăm tia chớp trong một buổi tối là lá thư đầu tiên từ bờ bên kia.
-
-**Bưu thiếp từ ga N1** (Giải tích): *"Alice thân mến, Oliver thân mến, ở chỗ chúng tôi dòng sông còn bé lắm. Gần như bước một bước là qua. Chúng tôi vẫn đợi một người biết hỏi. Edmund & Sons, chi nhánh Đầu nguồn."*
-
-**Trong Math3 Handbook:** A1, mục 14.6.
-:::
+*Nguồn: I. T. Jolliffe và J. Cadima, "Principal component analysis: a review and recent developments", Philosophical Transactions of the Royal Society A 374, 2016.*

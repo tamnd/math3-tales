@@ -1,38 +1,41 @@
-"""Every number of A1 5.2 that a reader can check. A key of the market is a list of three numbers, for the bolts 3, 4 and 5."""
+"""The numbers of A1 5.2: the swaps on the board with three hooks, and the paint mixtures."""
 from fractions import Fraction as F
 
-R, B, G = (1, 0, 0), (0, 1, 0), (0, 0, 1)                    # the old keys with a red, a blue and a green ribbon
-N, E, S, BAKER = (2, 1, 0), (1, 1, 1), (0, 1, 1), (3, 2, 1)  # Nell, Eleanor, Sorrel, the baker
+E1, E2, E3 = (1, 0, 0), (0, 1, 0), (0, 0, 1)  # one square east, one square north, one step up
+W1, W2, W3 = (2, 1, 0), (1, 1, 1), (0, 1, 1)  # the keys of the three customers
+BAD = (0, 1, 2)                               # the key that is a combination of the first two new keys
+FOURTH = (7, -4, 9)                           # the key that Oliver invents
+PLACE = (3, 5, 1)
+ORANGE, GREEN, VIOLET, BROWN = (1, 1, 0), (0, 1, 1), (1, 0, 1), (1, 1, 1)  # parts of red, yellow and blue
 
 
-def recipe(keys, goal):
-    """The only numbers of turns that bring the bolts to the goal, for independent keys; None if there are none."""
-    n = len(keys)
-    M = [[F(k[i]) for k in keys] + [F(goal[i])] for i in range(len(goal))]
-    r = 0
-    for c in range(n):
-        p = next((i for i in range(r, len(M)) if M[i][c]), None)
-        assert p is not None, 'these keys are dependent'
-        M[r], M[p] = M[p], M[r]
-        M[r] = [x / M[r][c] for x in M[r]]
-        for i in range(len(M)):
-            if i != r: M[i] = [x - M[i][c] * y for x, y in zip(M[i], M[r], strict=True)]
-        r += 1
-    return None if any(row[n] for row in M[r:]) else tuple(row[n] for row in M[:r])
+def mix(weights, keys):
+    return tuple(sum(c * k[i] for c, k in zip(weights, keys, strict=True)) for i in range(3))
 
 
-assert recipe((R, B, G), N) == (2, 1, 0)                     # no green in the key of Nell
-assert recipe((R, B), E) is None                             # red, blue and Nell never move the last bolt
-assert recipe((R, N, G), B) == (-2, 1, 0)                    # blue is Nell without two red
-assert recipe((R, N, G), E) == (-1, 1, 1)
-assert recipe((E, N, G), BAKER) == (1, 1, 0)                 # no green, so the baker can only push out a neighbour
-assert recipe((E, N, G), S) == (2, -1, -1)
-assert recipe((N, E, S), (7, -4, 9)) == (-13, 33, -24)       # the strange key of William
-assert recipe((N, E, S), (2, 0, -1)) == (1, 0, -1)           # the cupboard of the post office
-assert recipe((B, N, G), R) == (F(-1, 2), F(1, 2), 0)        # red could have gone too, but with half turns
-assert recipe((R, N, G), S) == (-2, 1, 1)
-assert recipe((R, B, G), (0, 3, -1)) == (0, 3, -1)           # puzzle 1
-assert recipe(((1, 2), (3, 1)), (1, 0)) == (F(-1, 5), F(2, 5))   # puzzle 3
-assert recipe(((1, 0), (2, 1)), (0, 1)) == (-2, 1)           # the knight: one step up is a jump and two steps back
-reach = {(2 * a, a + b) for a in range(-9, 10) for b in range(-9, 10)}
-assert all(x % 2 == 0 for x, _ in reach)                     # jumps and steps up reach only every second column
+def det(a, b, c):
+    return (a[0] * (b[1] * c[2] - b[2] * c[1]) - b[0] * (a[1] * c[2] - a[2] * c[1]) + c[0] * (a[1] * b[2] - a[2] * b[1]))
+
+
+def recipe(target, keys):
+    """The one list of weights that makes the target from three keys, by the rule of Cramer."""
+    d = det(*keys)
+    return tuple(F(det(*(target if j == i else k for j, k in enumerate(keys))), d) for i in range(3))
+
+
+if __name__ == '__main__':
+    # the first swap: which old key can be made again?
+    assert recipe(W1, (E1, E2, E3)) == (2, 1, 0)
+    assert mix((F(1, 2), F(-1, 2)), (W1, E2)) == E1 and mix((1, -2), (W1, E1)) == E2
+    assert det(W1, E2, E3) and det(E1, W1, E3) and not det(E1, E2, W1)  # without the up key the three lie in one plane
+    assert recipe(PLACE, (E1, E2, E3)) == (3, 5, 1) and recipe(PLACE, (E1, W1, E3)) == (-7, 5, 1)
+    # the second swap: the up key goes
+    assert recipe(W2, (E1, W1, E3)) == (-1, 1, 1) and det(E1, W1, W2)
+    # the third swap: a key that is made of new keys only finds no place, the other one drives out the east key
+    assert recipe(BAD, (E1, W1, W2)) == (0, -1, 2)
+    assert recipe(W3, (E1, W1, W2)) == (-1, 0, 1) and det(W1, W2, W3)
+    # the fourth key
+    assert recipe(FOURTH, (W1, W2, W3)) == (-13, 33, -24)
+    # four mixtures from three pots
+    assert mix((F(1, 2),) * 3, (ORANGE, GREEN, VIOLET)) == BROWN and det(ORANGE, GREEN, VIOLET)
+    print('ok')
