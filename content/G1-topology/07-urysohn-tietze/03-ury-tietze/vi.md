@@ -3,7 +3,7 @@ title: Bức tranh nhiều lớp mỏng
 form: 2
 ---
 
-Khách sạn cạnh nhà ga trả tiền bức tranh từ ba năm trước, và đã mua sẵn cả cái đinh. Bác Victor vẽ xong thung lũng, vì thung lũng thì bác thuộc. Bác cũng vẽ xong tuyết, vì tuyết dễ vẽ. Ở giữa là một mảng trắng rộng bằng cánh cửa. Bao nhiêu buổi sáng bác đã đứng trước mảng trắng ấy với cây cọ đẫm màu. Nghĩ ra màu nào cũng thấy lệch ở một chỗ nào đó trên mép, thế là bác lại quay tranh vào tường.
+Khách sạn cạnh nhà ga trả tiền bức tranh từ ba năm trước, và đã mua sẵn cả cái đinh. Bác Victor vẽ xong thung lũng, vì thung lũng thì bác thuộc. Bác cũng vẽ xong tuyết, vì tuyết dễ vẽ. Ở giữa là một mảng trắng rộng bằng cái khay trà. Bao nhiêu buổi sáng bác đã đứng trước mảng trắng ấy với cây cọ đẫm màu. Nghĩ ra màu nào cũng thấy lệch ở một chỗ nào đó trên mép, thế là bác lại quay tranh vào tường.
 
 "Phần nào vẽ xong rồi thì để nguyên," ông quản lý khách sạn dặn qua điện thoại. Mảng trắng phải biến mất, và ở mép không được có chỗ gợn nào.
 
@@ -11,7 +11,7 @@ Một bức tranh đã vẽ dở thì có phải lúc nào cũng vẽ tiếp cho
 
 ## Chia thang màu làm ba
 
-Với bức tranh này, giáo sư Abel đếm từ giữa ra. Màu xám vừa mang số $0$, màu đen mang số $-1$, màu trắng mang số $1$. Chỗ sâu nhất của thung lũng là $-1$, chỗ tuyết cao nhất là $1$. Ta gọi phần đã vẽ xong là $A$, và $u(x)$ là sắc độ sẵn có ở chỗ $x$. Tập $A$ là tập **đóng**, tức là chứa đủ mọi chỗ mà mình đến gần bao nhiêu cũng được, nên mép của $A$ cũng đã có màu. Trên $A$, màu $u$ **liên tục**: quanh mỗi chỗ đều có một khoảng mà trong đó $u$ đổi ít hơn mức ta đòi hỏi, đòi hỏi nhỏ đến đâu cũng được.
+Với bức tranh này, giáo sư Abel đếm từ giữa ra. Màu xám vừa mang số $0$, màu đen mang số $-1$, màu trắng mang số $1$. Chỗ sâu nhất của thung lũng là $-1$, chỗ tuyết cao nhất là $1$. Ta gọi phần đã vẽ xong là $A$, và $u(x)$ là sắc độ sẵn có ở chỗ $x$. Tập $A$ là tập **đóng**: chỗ nào mà các điểm của $A$ đến gần bao nhiêu cũng được thì chỗ ấy cũng thuộc $A$. Vì thế mép của $A$ cũng đã có màu. Trên $A$, màu $u$ **liên tục**: quanh mỗi chỗ đều có một vùng nhỏ mà trong đó $u$ đổi ít hơn mức ta đòi hỏi, dù đòi hỏi khắt khe đến đâu.
 
 Để bớt thứ phải nhìn, Alice đặt một dải giấy ngang qua bức tranh, dài mười đềximét. Từ $0$ đến $3$, dải giấy cho thấy thung lũng, từ $7$ đến $10$ là tuyết, còn ở giữa chẳng có gì.
 
@@ -21,13 +21,13 @@ Oliver chỉ cần liếc qua. Ở mép trái của mảng trắng, sắc độ 
 
 Cậu nói đúng. Trên một dải giấy, thế là xong việc. Nhưng bức tranh không phải là dải giấy. Mép của mảng trắng chạy vòng quanh, và chỗ nào trên mép cũng muốn có đường thẳng nối sang mọi chỗ khác. Ngoài bức tranh còn có những thế giới chỉ là một danh sách tập mở, như con phố của Ann, Ben và Cora. Ở đó không ai nói được đường thẳng là gì.
 
-Thứ mà một thế giới như thế có thể có là lời hứa trong câu chuyện về những đường viền. Một không gian là **chuẩn tắc** nếu mỗi điểm là một tập đóng, và nếu hai tập đóng bất kỳ không có điểm chung luôn nằm trong hai tập mở không có điểm chung. Khi ấy **bổ đề Urysohn** cho, với mỗi cặp tập đóng như vậy, một bức tranh liên tục mang một màu trên tập thứ nhất, một màu khác trên tập thứ hai, ở giữa là đủ các màu trung gian. Hai tập, hai màu. Mà riêng thung lũng đã có hàng trăm màu.
+Thế giới như vậy chỉ còn trông được vào lời hứa đứng sau những đường viền hôm qua. Con phố không giữ lời hứa ấy, nhưng nhiều thế giới khác thì có. Một không gian là **chuẩn tắc** nếu mỗi điểm là một tập đóng, và nếu hai tập đóng bất kỳ không có điểm chung luôn nằm trong hai tập mở không có điểm chung. Khi ấy **bổ đề Urysohn** cho, với mỗi cặp tập đóng như vậy, một bức tranh liên tục mang số $0$ trên tập thứ nhất, số $1$ trên tập thứ hai, còn ở mọi chỗ khác là những số từ $0$ đến $1$. Thế là có hai màu cho hai tập, mà riêng thung lũng đã có hàng trăm màu.
 
 ## Một lớp cố ý tô sai
 
-Gặp việc này, bác Victor có một ngón nghề. Bác không pha đúng màu cần có. Bác dùng màu nước trong và loãng, một loại làm đậm thêm, một loại làm nhạt đi, rồi quét nhiều lớp chồng lên nhau.
+Gặp việc này, bác Victor có một ngón nghề. Bác không pha đúng màu cần có. Bác dùng màu pha thật loãng, trong veo, một loại làm đậm thêm, một loại làm nhạt đi, rồi quét nhiều lớp chồng lên nhau. Bác không quét lên chính bức tranh, vì ở đó phần đã xong phải để nguyên. Bác lấy một tấm vải vẽ thứ hai cùng cỡ, phủ kín màu xám vừa, tức là số $0$, và dựng bức tranh cũ ngay bên cạnh.
 
-Lớp đầu tiên được dày nhiều nhất $\frac13$, nghĩa là chỉ làm sắc độ đổi nhiều nhất $\frac13$. Giáo sư Abel chia thang màu từ $-1$ đến $1$ thành ba phần bằng nhau, và mọi chỗ của $A$ rơi vào ba loại.
+Lớp đầu tiên được dày nhiều nhất $\frac13$, nghĩa là chỉ làm sắc độ đổi nhiều nhất $\frac13$, tăng lên nếu là màu nhạt, giảm xuống nếu là màu đậm. Lớp màu đậm thì ghi bằng số âm. Giáo sư Abel chia thang màu từ $-1$ đến $1$ thành ba phần bằng nhau, và mọi chỗ của $A$ rơi vào ba loại.
 
 | Sắc độ cần có | Lớp đầu cho | Còn thiếu |
 |---|---|---|
@@ -37,28 +37,28 @@ Lớp đầu tiên được dày nhiều nhất $\frac13$, nghĩa là chỉ làm
 
 ![Hình 2. Thang màu chia làm ba. Hai phần ngoài được trọn bề dày của lớp đầu, còn ở phần giữa, lớp ấy làm gì cũng được.](figs/02-vi.svg)
 
-Những chỗ đậm, nơi $u(x)\le-\frac13$, làm thành một tập đóng, vì $A$ đóng và $u$ không có chỗ gợn. Những chỗ nhạt, nơi $u(x)\ge\frac13$, làm thành một tập đóng nữa, và không chỗ nào thuộc cả hai. Vậy dùng được bổ đề. Bổ đề cho một lớp màu phủ cả bức tranh, kể cả mảng trắng, bằng $-\frac13$ ở những chỗ đậm, bằng $\frac13$ ở những chỗ nhạt, và không đâu dày hơn $\frac13$. Trong phần giữa của thang màu, lớp ấy muốn sao thì tùy. Có khi lớp màu lệch một phần ba về một phía, còn màu cần có lại ở gần một phần ba phía bên kia, mà ngay cả lúc đó sai số vẫn nhỏ hơn $\frac23$.
+Những chỗ đậm, nơi $u(x)\le-\frac13$, làm thành một tập đóng. Thật vậy, nếu chúng đến gần tùy ý một chỗ nào đó thì chỗ ấy cũng thuộc $A$, vì $A$ đóng, và sắc độ ở đó không thể vượt quá $-\frac13$, vì $u$ không có chỗ gợn. Những chỗ nhạt, nơi $u(x)\ge\frac13$, cũng làm thành một tập đóng với cùng lý do, và không chỗ nào thuộc cả hai. Vậy bổ đề cho một bức tranh phủ kín tấm vải, kể cả mảng trắng, mang số $0$ ở những chỗ đậm và số $1$ ở những chỗ nhạt. Lấy hai phần ba của mỗi số rồi trừ đi $\frac13$. Giờ thì thành một lớp màu, bằng $-\frac13$ ở những chỗ đậm, bằng $\frac13$ ở những chỗ nhạt, và không chỗ nào dày hơn $\frac13$. Trong phần giữa của thang màu, lớp ấy muốn sao thì tùy. Chẳng hạn lớp màu là $0{,}33$ mà chỗ ấy cần $-0{,}3$. Ngay cả lúc đó sai số cũng chỉ là $0{,}63$, vẫn dưới $\frac23$.
 
-![Hình 3. Lớp đầu tiên trên dải giấy. Chỗ đậm và chỗ nhạt nhận trọn một phần ba, và lớp màu băng qua mảng trắng mà không gợn.](figs/03-vi.svg)
+![Hình 3. Lớp đầu tiên trên dải giấy. Chỗ đậm và chỗ nhạt nhận trọn một phần ba, và lớp màu băng qua mảng trắng mà không gợn. Có vệt nhạt hẹp ở mép phải của mảng trắng vì tại đó sắc độ bắt đầu từ 0,4.](figs/03-vi.svg)
 
-Sai số $\frac23$ nghe như chuyện đùa. Tuyết đáng lẽ là $1$ thì giờ mới ở mức $\frac13$, xám xịt. Tệ hơn nữa, có một đồng cỏ nhỏ ở chỗ $8$ cần sắc độ $0{,}1$. Lúc chưa quét gì, chỗ ấy lệch $0{,}1$. Sau lớp thứ nhất lệch $0{,}2$, sau lớp thứ hai lệch $0{,}38$. Ông quản lý khách sạn chọn đúng lúc ấy để leo cầu thang lên thăm. Ông nhìn thấy đồng cỏ, và phải ngồi xuống ghế.
+Sai số $\frac23$ nghe như chuyện đùa. Tuyết đáng lẽ là $1$ thì giờ mới ở mức $\frac13$, xám xịt. Tệ hơn nữa, có một đồng cỏ nhỏ ở chỗ $8$ cần sắc độ $0{,}1$. Lúc chưa quét lớp nào, màu xám vừa ở đó chỉ lệch $0{,}1$. Sau lớp thứ nhất lệch $0{,}2$, sau lớp thứ hai lệch $0{,}38$. Ông quản lý khách sạn chọn đúng lúc ấy để leo cầu thang lên thăm. Ông tưởng tấm vải thứ hai là bức tranh của mình, nhìn thấy đồng cỏ, và phải ngồi xuống ghế.
 
 ::: {.verse}
 **Một phần ba thôi**
 
 | Tìm hoài chẳng thấy màu đâu,
-| Quét phần ba đã, còn lâu mới vừa.
-| "Sai rồi!" ai ngó cũng thưa,
-| Sai bao nhiêu, lại quét vừa phần ba.
-| Lớp sau chồng lớp vừa qua,
+| Quét phần ba đã, còn lâu mới xong.
+| "Sai rồi!" Ai cũng bực lòng.
+| Còn sai bao nữa, lại chồng phần ba.
+| Lớp sau phủ lớp hôm qua,
 | Chỗ sai cứ thế dần dà nhỏ đi.
 :::
 
 ## Sai số là một bức tranh mới
 
-Sau lớp đầu tiên, phần còn thiếu ở mỗi chỗ của $A$ lại là một sắc độ. Phần ấy thay đổi mà không gợn, vì màu cần có và lớp màu vừa quét đều không gợn. Và không đâu phần ấy vượt quá $\frac23$. Vậy đó lại là một bức tranh trên $A$, vẫn bài toán lúc nãy, chỉ mờ hơn.
+Sau lớp đầu tiên, phần còn thiếu ở mỗi chỗ của $A$ lại là một sắc độ. Phần ấy thay đổi mà không gợn, vì màu cần có và lớp màu vừa quét đều không gợn. Và không chỗ nào phần ấy vượt quá $\frac23$. Vậy đó lại là một bức tranh trên $A$, vẫn bài toán lúc nãy, chỉ mờ hơn.
 
-Thế thì dùng lại đúng bước ấy. Lớp thứ hai được dày một phần ba của $\frac23$, tức $\frac29$. Ta chia phần còn thiếu làm ba, bổ đề cho một lớp màu, và sai số còn lại nhiều nhất bằng hai phần ba của $\frac23$, tức $\frac49$. Lớp nào cũng chỉ để lại nhiều nhất hai phần ba sai số mà mình gặp.
+Thế thì dùng lại đúng bước ấy. Lớp thứ hai được dày một phần ba của $\frac23$, tức $\frac29$. Ta chia phần còn thiếu làm ba, bổ đề cho một lớp màu, và sai số còn lại nhiều nhất bằng hai phần ba của $\frac23$, tức $\frac49$. Lớp nào cũng chỉ để lại nhiều nhất hai phần ba sai số có trước đó.
 
 | Lớp | Dày nhiều nhất | Sai số trên $A$ nhiều nhất |
 |---:|---:|---:|
@@ -73,12 +73,10 @@ Sau mười lớp, không chỗ nào của thung lũng hay của tuyết còn l�
 | Chỗ trên dải giấy | Cần có | Sau 1 lớp | Sau 2 | Sau 3 | Sau 6 | Sau 10 |
 |---|---:|---:|---:|---:|---:|---:|
 | 0, thung lũng | -1 | -0,33 | -0,56 | -0,70 | -0,91 | -0,98 |
-| 2, sườn núi | -0,2 | -0,31 | -0,34 | -0,46 | -0,25 | -0,21 |
 | 5, trong mảng trắng | | 0,08 | 0,14 | 0,10 | 0,12 | 0,13 |
 | 8, đồng cỏ | 0,1 | 0,30 | 0,48 | 0,33 | 0,12 | 0,11 |
-| 10, tuyết | 1 | 0,33 | 0,56 | 0,70 | 0,91 | 0,98 |
 
-Thung lũng và tuyết nhận ở mỗi lớp đúng bằng mức bảng trên cho phép. Đồng cỏ hai lần đi sai hướng rồi mới tìm được đường về. Trong mảng trắng chẳng ai đòi hỏi gì, vậy mà ở đó cũng dần hiện ra một màu, quanh mức $0{,}13$. Đường thẳng của Oliver thì cho $0{,}25$ ở chỗ này. Cả hai bức tranh đều trọn vẹn và không gợn, vậy lời giải không phải chỉ có một.
+Chỗ sâu nhất của thung lũng nhận ở mỗi lớp đúng bằng mức bảng đầu cho phép, và chỗ tuyết cao nhất ở phía bên kia cũng vậy. Đồng cỏ hai lần đi sai hướng rồi mới tìm được đường về. Trong mảng trắng chẳng ai đòi hỏi gì, vậy mà ở đó cũng dần hiện ra một màu, quanh mức $0{,}13$. Đường thẳng của Oliver thì cho $0{,}25$ ở chỗ này. Cả hai bức tranh đều trọn vẹn và không gợn, vậy lời giải không phải chỉ có một.
 
 ![Hình 4. Sắc độ dọc theo dải giấy sau 1, 3 và 10 lớp. Nét xám dày là phần đã vẽ sẵn.](figs/04-vi.svg)
 
@@ -90,11 +88,11 @@ Mỗi lớp không gợn, và chồng bao nhiêu lớp cũng không gợn, miễ
 
 $$\frac13+\frac29+\frac4{27}+\frac8{81}+\dots=1,$$
 
-và sau chín lớp, tất cả các lớp còn lại gộp vào nhau chỉ dày nhiều nhất $(\frac23)^9$, chưa tới $0{,}027$. Điều này đúng ở mọi chỗ, trong mảng trắng cũng như trên tuyết. Bây giờ có người đặt ngón tay lên tranh và cho phép sắc độ đổi $\frac1{10}$. Chín lớp đầu là một chồng hữu hạn, nên quanh ngón tay có một khoảng mà trong đó cả chín lớp gộp lại đổi chưa tới $0{,}04$. Phần còn lại, dù vô hạn lớp, dày chưa tới $0{,}027$ ngay dưới ngón tay và chưa tới $0{,}027$ ở mọi chỗ khác trong khoảng ấy. Vậy trong khoảng đó, bức tranh trọn vẹn đổi chưa tới
+và sau chín lớp, tất cả các lớp còn lại gộp vào nhau chỉ dày nhiều nhất $(\frac23)^9$, chưa tới $0{,}027$. Điều này đúng ở mọi chỗ, trong mảng trắng cũng như trên tuyết. Bây giờ có người đặt ngón tay lên tranh và cho phép sắc độ đổi $\frac1{10}$. Chín lớp đầu là một chồng hữu hạn, nên quanh ngón tay có một vùng nhỏ mà trong đó cả chín lớp gộp lại đổi chưa tới $0{,}04$. Phần còn lại, dù vô hạn lớp, dày chưa tới $0{,}027$ ngay dưới ngón tay và chưa tới $0{,}027$ ở mọi chỗ khác trong vùng ấy. Vậy trong vùng đó, bức tranh trọn vẹn đổi chưa tới
 
 $$0{,}04+0{,}027+0{,}027=0{,}094.$$
 
-Thế là được phép. Đòi hỏi nhỏ hơn thì ta gom thêm lớp vào chồng hữu hạn. Vậy bức tranh trọn vẹn liên tục ở khắp nơi, còn trên $A$ thì sai số bằng $0$, vì nhỏ hơn mọi số $(\frac23)^n$. Đó là **định lý mở rộng Tietze**: trong một không gian chuẩn tắc, bức tranh liên tục nào trên một tập đóng, với sắc độ từ $-1$ đến $1$, cũng vẽ tiếp được cho trọn.
+Thế là đạt yêu cầu. Đòi hỏi nhỏ hơn thì ta gom thêm lớp vào chồng hữu hạn. Vậy bức tranh trọn vẹn liên tục ở khắp nơi, còn trên $A$ thì sai số bằng $0$, vì nhỏ hơn mọi số $(\frac23)^n$. Đó là **định lý mở rộng Tietze**, có sách gọi là định lý thác triển Tietze: trong một không gian chuẩn tắc, bức tranh liên tục nào trên một tập đóng, với sắc độ từ $-1$ đến $1$, cũng vẽ tiếp được cho trọn.
 
 ![Hình 5. Bề dày của các lớp. Cộng lại đúng bằng 1, và phần đến sau một lớp luôn dày gấp đôi chính lớp ấy.](figs/05-vi.svg)
 
@@ -104,7 +102,7 @@ Bác Victor đang vui, bèn xin những mảng trắng khó hơn. Giáo sư Abel
 
 ![Hình 6. Bên trái, chỉ thiếu một điểm, mà không màu nào vừa. Bên phải, mép của hình tròn mang trọn một vòng màu.](figs/06-vi.svg)
 
-Bài thứ hai do khách sạn đặt. Họ muốn mép một chiếc bàn tròn có đủ các màu thuần của vòng màu, đỏ, vàng, lục, lam rồi trở về đỏ, còn bên trong cũng chỉ dùng màu thuần, không xám, không trắng. Mép bàn là tập đóng, mặt bàn là không gian chuẩn tắc. Vậy mà vẫn không làm được. Màu thuần không phải là một số nằm giữa hai đầu mà là một chỗ trên đường tròn, và trên đường tròn thì không có "phần ba ở giữa". Nhìn hình cũng đoán ra vì sao. Một vòng nhỏ hơn một chút cũng phải mang trọn vòng màu, vòng tiếp theo cũng thế, cho đến những vòng tí xíu quanh tâm, mà tâm thì chỉ có một màu. Muốn chắc rằng trên đường vào tâm một vòng không thể đánh rơi vòng màu thì phải chứng minh hẳn hoi, và việc đó thuộc về một phần khác của tô pô.
+Bài thứ hai do khách sạn đặt. Họ muốn mép một chiếc bàn tròn có đủ các màu thuần của vòng màu, đỏ, vàng, lục, lam rồi trở về đỏ, còn bên trong cũng chỉ dùng màu thuần, không xám, không trắng. Mép bàn là tập đóng, mặt bàn là không gian chuẩn tắc. Vậy mà vẫn không làm được. Màu thuần không phải là một số nằm giữa hai đầu mà là một chỗ trên đường tròn, và trên đường tròn thì không có "phần ba ở giữa". Nhìn hình cũng đoán ra vì sao. Một vòng nhỏ hơn một chút cũng phải mang trọn vòng màu, vòng tiếp theo cũng thế, cho đến những vòng tí xíu quanh tâm, mà tâm thì chỉ có một màu. Vì sao càng thu nhỏ vào tâm, vòng tròn vẫn phải mang đủ các màu? Điều ấy cần một chứng minh hẳn hoi, và chứng minh đó thuộc về một phần khác của tô pô.
 
 Điều định lý hứa được cũng đã đáng giá lắm. Trên một tấm bản đồ độ cao, có thể mây đã che mất một thung lũng lúc chụp ảnh. Độ cao xung quanh đã biết, mép đã biết, và lúc nào cũng có cách vẽ tiếp không gợn. Chỉ có điều định lý không cho biết ngọn đồi nào thật sự nằm ở đó.
 
@@ -119,11 +117,11 @@ Bài thứ hai do khách sạn đặt. Họ muốn mép một chiếc bàn tròn
 | Phần ba chỗ lệch, lại chồng phần ba.
 | Tuyết còn trắng đỉnh non xa,
 | Thung sâu còn thẫm, giữa là rừng thông.
-| Ai vào đứng ngắm mà trông,
+| Người xem đứng ngắm thong dong,
 | Nào hay chỗ ấy từng không có gì.
 :::
 
-Bác Victor dừng tay sau hai mươi lớp, khi sai số đã nhỏ hơn $\frac1{3000}$. Bức tranh về khách sạn vào thứ Sáu, trên vai Oliver và vai bác, và trước bữa tối đã treo lên đúng cái đinh của mình. Ông quản lý tìm mảng trắng mà không thấy. Mừng quá, ông đặt luôn cả bức tường phòng khiêu vũ. Bức tường dài ba mươi sáu mét, và Chủ nhật phải xong. Một họa sĩ thì không kịp. Nếu sáu người cùng vẽ một lúc thì sao?
+Bác Victor dừng tay sau hai mươi lớp, khi sai số đã nhỏ hơn $\frac1{3000}$ và chẳng mắt nào thấy nổi. Rồi bác chép mảng trắng, chỉ mảng trắng thôi, sang bức tranh cũ. Bức tranh về khách sạn vào thứ Sáu, trên vai Oliver và vai bác, và trước bữa tối đã treo lên đúng cái đinh đã mua sẵn. Ông quản lý tìm mảng trắng mà không thấy. Mừng quá, ông đặt luôn cả bức tường phòng khiêu vũ. Bức tường dài ba mươi sáu mét, và Chủ nhật phải xong. Một họa sĩ thì không kịp. Nếu sáu người cùng vẽ một lúc thì sao?
 
 ## Bí mật toán học
 
@@ -135,7 +133,7 @@ Bác Victor dừng tay sau hai mươi lớp, khi sai số đã nhỏ hơn $\frac
 >
 > và $g=h_1+h_2+h_3+\dots$
 
-Cách đọc các ký hiệu. $u:A\to[-1,1]$ nói rằng $u$ gán cho mỗi điểm của $A$ một số từ $-1$ đến $1$. Hàm $h_n$ là lớp màu thứ $n$. Hai gạch đứng chỉ độ lớn của một số khi bỏ dấu đi, nên $|-0{,}2|=0{,}2$. Công thức thứ nhất nói rằng lớp màu mỏng ở mọi điểm của $X$. Công thức thứ hai nói rằng sau $n$ lớp, sai số trên $A$ nhiều nhất là $(\frac23)^n$. Nếu một trong hai tập của một lớp là rỗng, chẳng hạn không có chỗ nào đậm, thì lớp ấy là một màu duy nhất, và các mức chặn vẫn đúng. Định lý cũng đúng với những hàm liên tục $u:A\to\mathbb R$ có giá trị không bị chặn, trong đó $\mathbb R$ là đường thẳng gồm tất cả các số. Khi ấy người ta ép cả đường thẳng vào khoảng từ $-1$ đến $1$, không kể hai đầu. Phần chứng minh này ta bỏ qua.
+Cách đọc các ký hiệu. $u:A\to[-1,1]$ nói rằng $u$ gán cho mỗi điểm của $A$ một số từ $-1$ đến $1$. Hàm $h_n$ là lớp màu thứ $n$. Hai gạch đứng chỉ độ lớn của một số khi bỏ dấu đi, nên $|-0{,}2|=0{,}2$. Công thức thứ nhất nói rằng lớp màu mỏng ở mọi điểm của $X$. Công thức thứ hai nói rằng sau $n$ lớp, sai số trên $A$ nhiều nhất là $(\frac23)^n$. Nếu một trong hai tập của một lớp là rỗng, chẳng hạn không có chỗ nào đậm, thì lớp ấy là một màu duy nhất, và các mức chặn vẫn đúng. Định lý cũng đúng với những hàm liên tục $u:A\to\mathbb R$ có giá trị không bị chặn, trong đó $\mathbb R$ là đường thẳng gồm tất cả các số. Khi ấy người ta ép cả đường thẳng vào khoảng số từ $-1$ đến $1$, không kể hai đầu. Phần chứng minh này ta bỏ qua.
 
 ## Sổ tay của Alice
 
@@ -158,11 +156,11 @@ Cách đọc các ký hiệu. $u:A\to[-1,1]$ nói rằng $u$ gán cho mỗi đi�
 
 1. Sau sáu lớp, vì $(\frac23)^6$ khoảng $0{,}088$. Sau năm lớp thì sai số vẫn có thể là $0{,}132$.
 2. Từ $1$ đến $4$, sắc độ tăng $0{,}6$ trên quãng dài $3$, nên ở chỗ $3$ được $0{,}2+0{,}4=0{,}6$. Nếu bên phải không biết gì, cậu cứ giữ mãi $0{,}2$. Đó cũng là một bức tranh trọn vẹn.
-3. Không. Trong khoảng nào quanh $0$, dù nhỏ đến đâu, cũng có chỗ mang sắc độ $1$ và có chỗ mang sắc độ $-1$. Không màu nào ở $0$ gần được với cả hai. Phần đã tô không phải là tập đóng, vì đến gần $0$ bao nhiêu cũng được mà không chứa $0$, nên định lý không hề sai.
+3. Không. Trong vùng nào quanh $0$, dù nhỏ đến đâu, cũng có chỗ mang sắc độ $1$ và có chỗ mang sắc độ $-1$. Không màu nào ở $0$ gần được với cả hai. Phần đã tô không phải là tập đóng, vì đến gần $0$ bao nhiêu cũng được mà không chứa $0$, nên định lý không hề sai.
 :::
 
 ## Ghi chú lịch sử
 
-**Một bài báo giữa thời chiến.** Heinrich Tietze là giáo sư ở Brünn, ngày nay là Brno. Khi Chiến tranh thế giới thứ nhất nổ ra năm 1914, ông bị gọi vào quân đội Áo và phục vụ cho đến khi chiến tranh kết thúc. Bài báo của ông về những hàm liên tục trên một tập đóng được in năm 1915, và làm việc mở rộng ấy trong các không gian có khoảng cách. Với mọi không gian chuẩn tắc thì định lý nằm trong một bài của Pavel Urysohn, in năm 1925, một năm sau khi ông mất. Vì thế định lý thường mang cả hai tên. Sáu trang giấy của một người lính đã đủ để vẽ tiếp mọi bức tranh có mép, ít ra là ở nơi đo được khoảng cách.
+**Một bài báo giữa thời chiến.** Heinrich Tietze là giáo sư ở Brünn, ngày nay là Brno. Khi Thế chiến thứ nhất nổ ra năm 1914, ông bị gọi vào quân đội Áo và phục vụ cho đến khi chiến tranh kết thúc. Bài báo của ông về những hàm liên tục trên một tập đóng được in năm 1915, và chứng minh điều đó cho các không gian có khoảng cách. Với mọi không gian chuẩn tắc thì định lý nằm trong một bài của Pavel Urysohn, in năm 1925, một năm sau khi ông mất. Vì thế định lý thường mang cả hai tên. Bài báo năm 1915 dài sáu trang, và chừng ấy là đủ cho mọi thế giới có khoảng cách để đo.
 
 *Nguồn: J J O'Connor và E F Robertson, Heinrich Franz Friedrich Tietze, MacTutor History of Mathematics Archive, Đại học St Andrews. H. Tietze, Über Funktionen, die auf einer abgeschlossenen Menge stetig sind, Journal für die reine und angewandte Mathematik 145 (1915), trang 9 đến 14. Encyclopedia of Mathematics, Urysohn-Brouwer lemma, encyclopediaofmath.org.*

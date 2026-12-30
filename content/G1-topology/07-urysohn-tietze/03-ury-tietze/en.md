@@ -3,7 +3,7 @@ title: The Picture in Thin Layers
 form: 2
 ---
 
-The hotel at the station had paid for the picture three years ago, and it had already bought the nail. Victor had painted the valley, because he knew the valley, and he had painted the snow, because snow is easy. Between them was a white hole as broad as a door. He had stood in front of it with a full brush on many mornings. Whatever colour he thought of, it was wrong somewhere at the rim, and then he had turned the canvas to the wall again.
+The hotel at the station had paid for the picture three years ago, and it had already bought the nail. Victor had painted the valley, because he knew the valley, and he had painted the snow, because snow is easy. Between them was a white hole as broad as a tea tray. He had stood in front of it with a full brush on many mornings. Whatever colour he thought of, it was wrong somewhere at the rim, and then he had turned the canvas to the wall again.
 
 "The parts that are ready stay as they are," said the manager on the telephone. The hole has to go, he said, and there must be no edge at its rim.
 
@@ -21,13 +21,13 @@ Oliver needed one look. At the left rim of the hole the strip has the colour $0.
 
 He was right. On a strip this finishes the job. But the canvas is not a strip. Its hole has a rim that runs all the way round, and each place of the rim would like a straight line to each other place. And beyond the canvas there are worlds that are only a list of open sets, like the street of Ann, Ben and Cora. There nobody can say what a straight line is.
 
-What such a world can have is the promise from yesterday's outlines. A space is **normal** if its single points are closed, and if any two closed sets without a common point lie in two open sets without a common point. Then **Urysohn's lemma** gives a continuous painting for each such pair of closed sets, with one colour on the first, another colour on the second, and all greys between. Two sets, two colours. The valley alone had hundreds.
+There one can only hope for the promise behind yesterday's outlines. The street does not keep it, but many worlds do. A space is **normal** if its single points are closed, and if any two closed sets without a common point lie in two open sets without a common point. Then **Urysohn's lemma** gives a continuous painting for each such pair of closed sets, with $0$ on the first, $1$ on the second and numbers from $0$ to $1$ everywhere else. That makes two colours for two sets, and the valley alone had hundreds.
 
 ## A layer that is wrong on purpose
 
-Victor has a trade secret for this. He does not mix the right colour. He takes thin, clear paint, one kind that makes things darker and one that makes them paler, and he lays many coats on top of each other.
+Victor has a trade secret for this. He does not mix the right colour. He takes thin, clear paint, one kind that makes things darker and one that makes them paler, and he lays many coats on top of each other. He did not do it on the picture itself, where the ready parts had to stay as they were. He took a second canvas of the same size, all in middle grey, which is $0$, and stood the old one beside it.
 
-The first coat may be at most $\frac13$ thick. That means it can change a colour by $\frac13$ and no more. Professor Abel cut the scale from $-1$ to $1$ into three equal parts, and all places of $A$ fell into three kinds.
+The first coat may be at most $\frac13$ thick. That means it can change a colour by $\frac13$ and no more, upwards with the pale paint and downwards with the dark one. A coat of dark paint gets a minus sign. Professor Abel cut the scale from $-1$ to $1$ into three equal parts, and all places of $A$ fell into three kinds.
 
 | Colour that is wanted | The first coat gives | What is still missing |
 |---|---|---|
@@ -37,11 +37,11 @@ The first coat may be at most $\frac13$ thick. That means it can change a colour
 
 ![Figure 2. The scale in three thirds. The first coat gives the outer thirds the full thickness, and nobody asks what it does in the middle third.](figs/02-en.svg)
 
-The dark places, where $u(x)\le-\frac13$, are a closed set, since $A$ is closed and $u$ has no edge. The pale places, where $u(x)\ge\frac13$, are another, and no place is in both. So the lemma works. It gives a coat over the whole canvas, the hole as well, that is $-\frac13$ on the dark places, $\frac13$ on the pale ones and never thicker than $\frac13$. In the middle third the coat does what it likes. It can be wrong there by a third in one direction while the colour lies a third in the other, and even then the error is less than $\frac23$.
+The dark places, where $u(x)\le-\frac13$, are a closed set. For if they come arbitrarily near to some place, this place is in $A$ too, since $A$ is closed, and its colour can't be above $-\frac13$, since $u$ has no edge. The pale places, where $u(x)\ge\frac13$, are closed for the same reason, and no place is in both. So the lemma gives a painting of the whole canvas, the hole as well, with $0$ on the dark places and $1$ on the pale ones. Take two thirds of each number and subtract $\frac13$. Now it is a coat, with $-\frac13$ on the dark places, $\frac13$ on the pale ones and nowhere thicker than $\frac13$. In the middle third the coat does what it likes. Say it gives $0.33$ where $-0.3$ is wanted. Even then the error is only $0.63$, less than $\frac23$.
 
-![Figure 3. The first coat on the strip. The dark places and the pale places have their full third, and the coat crosses the hole without an edge.](figs/03-en.svg)
+![Figure 3. The first coat on the strip. The dark places and the pale places have their full third, and the coat crosses the hole without an edge. The narrow pale stripe on the right rim of the hole is there because the colour starts at 0.4.](figs/03-en.svg)
 
-An error of $\frac23$ sounds like a bad joke. The snow, which should be $1$, was now a dirty $\frac13$. Worse, there was a small meadow at the place $8$ that wanted the colour $0.1$. On the bare canvas it had been wrong by $0.1$. After the first coat it was wrong by $0.2$, and after the second by $0.38$. The manager of the hotel chose this moment to come up the stairs. He saw the meadow, and he had to sit down.
+An error of $\frac23$ sounds like a bad joke. The snow, which should be $1$, was now a dirty $\frac13$. Worse, there was a small meadow at the place $8$ that wanted the colour $0.1$. Before the first coat the middle grey had been wrong there by $0.1$. After the first coat it was wrong by $0.2$, and after the second by $0.38$. The manager of the hotel chose this moment to come up the stairs. He took the second canvas for his picture, saw the meadow, and had to sit down.
 
 ::: {.verse}
 **Just a Third**
@@ -52,7 +52,7 @@ An error of $\frac23$ sounds like a bad joke. The snow, which should be $1$, was
 | I smiled and took their word.
 |
 | I painted what was wrong with it,
-| One third of that, and then once more,
+| A third, and then once more,
 | And every time what still was wrong
 | Was smaller than before.
 :::
@@ -76,12 +76,10 @@ After ten coats no place of the valley or the snow is wrong by more than $\frac1
 | Place on the strip | Wanted | After 1 | After 2 | After 3 | After 6 | After 10 |
 |---|---:|---:|---:|---:|---:|---:|
 | 0, valley | -1 | -0.33 | -0.56 | -0.70 | -0.91 | -0.98 |
-| 2, slope | -0.2 | -0.31 | -0.34 | -0.46 | -0.25 | -0.21 |
 | 5, in the hole | | 0.08 | 0.14 | 0.10 | 0.12 | 0.13 |
 | 8, meadow | 0.1 | 0.30 | 0.48 | 0.33 | 0.12 | 0.11 |
-| 10, snow | 1 | 0.33 | 0.56 | 0.70 | 0.91 | 0.98 |
 
-The valley and the snow get in each coat exactly what the table allows. The meadow goes the wrong way twice and then comes home. In the hole nobody asked for anything, and yet a colour settles there, near $0.13$. Oliver's line had $0.25$ at this place. Both pictures are complete and have no edge, so the answer is not the only one.
+The deepest valley gets in each coat exactly what the first table allows, and so does the highest snow on the other side. The meadow goes the wrong way twice and then comes home. In the hole nobody asked for anything, and yet a colour settles there, near $0.13$. Oliver's line had $0.25$ at this place. Both pictures are complete and have no edge, so the answer is not the only one.
 
 ![Figure 4. The colour along the strip after 1, 3 and 10 coats. The thick grey line is the part that was ready.](figs/04-en.svg)
 
@@ -129,7 +127,7 @@ What the theorem does promise is worth a lot. On a map of heights, clouds may ha
 | As if they'd always been.
 :::
 
-Victor stopped after twenty coats, when the error was less than $\frac1{3000}$. The picture went to the hotel on a Friday, on Oliver's shoulder and Victor's, and it hung on its nail before supper. The manager looked for the hole and could not find it. He was so pleased that he ordered the wall of the ballroom as well. It is thirty-six metres long, and it has to be ready on Sunday. For one painter that is not possible. What happens if six people paint at the same time?
+Victor stopped after twenty coats, when the error was less than $\frac1{3000}$ and nobody could see it any more. Then he copied the hole, and only the hole, onto the old canvas. The picture went to the hotel on a Friday, on Oliver's shoulder and Victor's, and it hung on its nail before supper. The manager looked for the hole and could not find it. He was so pleased that he ordered the wall of the ballroom as well. It is thirty-six metres long, and it has to be ready on Sunday. For one painter that is not possible. What happens if six people paint at the same time?
 
 ## The mathematical secret
 
@@ -169,6 +167,6 @@ How to read the signs. $u:A\to[-1,1]$ says that $u$ gives each point of $A$ a nu
 
 ## History notes
 
-**A paper in the middle of a war.** Heinrich Tietze was professor in Brünn, which is Brno today. When the First World War began in 1914, he was called up to the Austrian army, and he served until the war was over. His paper about functions that are continuous on a closed set was printed in 1915. It completed them in spaces with a distance. For all normal spaces the theorem stands in a paper of Pavel Urysohn, which came out in 1925, a year after his death. So one often finds both names on it. Six pages by a soldier were enough to complete every picture that has a rim, at least where one can measure.
+**A paper in the middle of a war.** Heinrich Tietze was professor in Brünn, which is Brno today. When the First World War began in 1914, he was called up to the Austrian army, and he served until the war was over. His paper about functions that are continuous on a closed set was printed in 1915. It completed them in spaces with a distance. For all normal spaces the theorem stands in a paper of Pavel Urysohn, which came out in 1925, a year after his death. So one often finds both names on it. The paper of 1915 has six pages, and they are enough for every world in which one can measure.
 
 *Source: J J O'Connor and E F Robertson, Heinrich Franz Friedrich Tietze, MacTutor History of Mathematics Archive, University of St Andrews. H. Tietze, Über Funktionen, die auf einer abgeschlossenen Menge stetig sind, Journal für die reine und angewandte Mathematik 145 (1915), pages 9 to 14. Encyclopedia of Mathematics, Urysohn-Brouwer lemma, encyclopediaofmath.org.*

@@ -55,7 +55,7 @@ def line(x):
 
 
 SUMS, ERRORS = paint(12)
-PLACES = [0, 2, 5, 8, 10]  # valley, slope, the middle of the gap, meadow, snow
+PLACES = [0, 2, 5, 8, 10]  # valley, slope, the middle of the gap, meadow, snow. The table of the tale shows 0, 5 and 8
 LAYERS = [1, 2, 3, 6, 10]
 
 

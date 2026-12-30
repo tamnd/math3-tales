@@ -7,13 +7,13 @@ TEXT = {
     'en': dict(hole='the hole', strip='the strip', ready='ready', shade='colour', oliver='the line of Oliver', want='wanted', coat='the first coat', dark='dark: at most -1/3', pale='pale: at least 1/3', mid='the middle third',
                gives='the coat gives', error='missing: at most 2/3', nobody='anything from -1/3 to 1/3', coats=['after 1 coat', 'after 3 coats', 'after 10 coats'], num='coat {}', rest='all coats after 4', black='black', white='white', gap='the place 1',
                centre='which colour?', hues=['red', 'yellow', 'green', 'blue'],
-               road_=[('A white hole', 'the rim is ready'), ('A straight line', 'right on a strip only'), ('A thin coat', 'error at most 2/3'), ('Once more', 'the error is a picture'), ('Endless coats', '1 thick, no edge'), ('The limits', 'closed set, numbers')],
+               road_=[('A white hole', 'the rim is ready'), ('A straight line', 'right on a strip only'), ('A thin coat', 'error at most 2/3'), ('Once more', 'paint the error too'), ('Endless coats', '1 thick, no edge'), ('The limits', 'closed set, numbers')],
                titles=['A mountain picture in greys with a white hole in the middle, and the colours along a strip', 'A scale from -1 to 1 cut into three thirds, with the thickness of the first coat', 'The wanted colours and the first coat along the strip',
                        'Three graphs along the strip that come nearer to the wanted colours', 'A bar of length 1 cut into the coats 1/3, 2/9, 4/27, 8/81 and a rest', 'A strip that is black and white with one missing point, and a disc with a colour wheel on its rim', 'Six steps of the tale']),
-    'vi': dict(hole='mảng trắng', strip='dải giấy', ready='đã xong', shade='sắc độ', oliver='đường thẳng của Oliver', want='cần có', coat='lớp đầu tiên', dark='đậm: nhiều nhất -1/3', pale='nhạt: ít nhất 1/3', mid='phần ba ở giữa',
+    'vi': dict(hole='mảng trắng', strip='dải giấy', ready='đã xong', shade='sắc độ', oliver='đường thẳng của Oliver', want='cần có', coat='lớp đầu tiên', dark='đậm: từ -1/3 trở xuống', pale='nhạt: từ 1/3 trở lên', mid='phần ba ở giữa',
                gives='lớp màu cho', error='còn thiếu: nhiều nhất 2/3', nobody='số nào từ -1/3 đến 1/3 cũng được', coats=['sau 1 lớp', 'sau 3 lớp', 'sau 10 lớp'], num='lớp {}', rest='mọi lớp sau lớp 4', black='đen', white='trắng', gap='chỗ 1',
                centre='màu nào đây?', hues=['đỏ', 'vàng', 'lục', 'lam'],
-               road_=[('Mảng trắng', 'mép đã có màu'), ('Đường thẳng', 'chỉ đúng trên dải giấy'), ('Một lớp mỏng', 'sai nhiều nhất 2/3'), ('Thêm lần nữa', 'sai số là bức tranh'), ('Vô hạn lớp', 'dày 1, không gợn'), ('Giới hạn', 'tập đóng, giá trị số')],
+               road_=[('Mảng trắng', 'mép đã có màu'), ('Đường thẳng', 'chỉ đúng trên dải giấy'), ('Một lớp mỏng', 'sai nhiều nhất 2/3'), ('Thêm lần nữa', 'vẽ tiếp phần sai số'), ('Vô hạn lớp', 'dày 1, không gợn'), ('Giới hạn', 'tập đóng, giá trị số')],
                titles=['Bức tranh núi màu xám có mảng trắng ở giữa, và sắc độ dọc theo dải giấy', 'Thang màu từ -1 đến 1 chia làm ba, kèm bề dày của lớp đầu tiên', 'Sắc độ cần có và lớp đầu tiên dọc theo dải giấy',
                        'Ba đồ thị dọc theo dải giấy, càng lúc càng gần sắc độ cần có', 'Một thanh dài 1 chia thành các lớp 1/3, 2/9, 4/27, 8/81 và phần còn lại', 'Một dải đen trắng thiếu một điểm, và một hình tròn có vòng màu ở mép', 'Sáu bước của câu chuyện']),
 }
@@ -188,16 +188,15 @@ def tower(t, num):
 
 def hopeless(t, num):
     s = Sheet(700, 316)
-    s.rect(20, 110, 150, 56, grey(-1))
-    s.rect(182, 110, 150, 56, '#fff')
+    s.rect(20, 110, 156, 56, grey(-1))
+    s.rect(176, 110, 156, 56, '#fff')
     s.line(20, 110, 332, 110, INK, 1.5)
     s.line(20, 166, 332, 166, INK, 1.5)
     s.line(332, 110, 332, 166, INK, 1.5)
-    s.line(170, 110, 170, 166, INK, 1.5, '4 4')
-    s.line(182, 110, 182, 166, INK, 1.5, '4 4')
+    s.line(176, 100, 176, 170, ORANGE, 2.5, '5 4')
     s.text(95, 143, t['black'], '#fff', bold=True)
     s.text(257, 143, t['white'], bold=True)
-    s.text(176, 145, '?', ORANGE, bold=True, size=18)
+    s.text(176, 91, '?', ORANGE, bold=True, size=20)
     s.arrow(176, 216, 176, 176, ORANGE, 2)
     s.text(176, 236, t['gap'], bold=True, size=15)
     cx, cy, r = 514, 158, 108
