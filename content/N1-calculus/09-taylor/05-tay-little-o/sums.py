@@ -55,7 +55,7 @@ if __name__ == '__main__':
     assert bell_copy(.5) == .8125 and bell(.5) == .8 and round(bell(.1) - bell_copy(.1), 9) == -9.9e-7
     fourth = lambda x: 24 * (5 * x**4 - 10 * x**2 + 1) / (1 + x * x)**5
     h = 1e-2
-    around = sum(c * bell(k * h) for k, c in zip((-2, -1, 0, 1, 2), (1, -4, 6, -4, 1))) / h**4
+    around = sum(c * bell(k * h) for k, c in zip((-2, -1, 0, 1, 2), (1, -4, 6, -4, 1), strict=True)) / h**4
     assert abs(around - fourth(0)) < .1 and fourth(0) == 24
     # the product
     whole = times(ROOT, SLIDE)

@@ -78,7 +78,7 @@ def draw(lang, t, num):
     s = Sheet(700, 310)
     for x, words, pieces in ((185, t['left'], ('h²', '100h²', 'h³')), (515, t['right'], ('h/10', '7h', '3h + h²'))):
         basket(s, x, 140)
-        for (dx, y), piece in zip(((-72, 98), (0, 48), (66, 98)), pieces):
+        for (dx, y), piece in zip(((-72, 98), (0, 48), (66, 98)), pieces, strict=True):
             s.rect(x + dx - 44, y - 22, 88, 34, 'white', GREY, 1.5, 4)
             s.text(x + dx, y + 1, piece)
         s.text(x, 296, words, bold=True)
