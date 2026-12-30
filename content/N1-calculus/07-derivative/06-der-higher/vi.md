@@ -1,240 +1,158 @@
 ---
 title: Nhanh lên nhanh đến mức nào
+form: 2
+quote: "Tôi vẫn ngồi yên một chỗ đấy chứ. Chính cái chén mới bỏ đi."
+by: "Nửa chén trà, khai từ trên một chiếc quần"
 ---
 
-::: sofar
-**Chuyện đã qua.** Bánh xe cũ gãy lúc chín giờ mười bốn, và cái đồng hồ trên trục của nó đứng ở 9.14 từ hôm ấy. Bây giờ bánh xe mới đã treo trong máng, đóng cho hai mét mỗi giây. Cửa máng thì lên từ từ nhờ một tay quay và một cái tang tròn, mỗi tiếng đếm một xăng-ti-mét. Đến 9.14 bánh xe phải quay. Từ lúc đó đến bao thứ chín là ba giờ. Còn bức thư trong túi Oliver thì vẫn chưa có câu trả lời.
+Trên đường từ cối xay xuống thị trấn có bốn thùng thư, và xe trượt phải dừng ở cả bốn. Kéo xe là con la bà thợ xay cho mượn, mà con la này có bốn kiểu khởi hành. Giáo sư Abel vẫn còn nửa chén trà. Đằng nào ông cũng ướt rồi, nên ông tuyên bố từ nay trà là dụng cụ đo, cấm ai uống. Alice và Oliver ngồi sau ông, trên mấy bao bột, nhìn vào chén. Trên đường vắng, khi tốc độ giữ nguyên, mặt trà phẳng, dù xe chạy nhanh đến đâu. Mỗi lần khởi hành, trà leo lên thành sau của chén, và mỗi lần dừng thì trà leo lên thành trước. *Trà đo cái gì, nếu không phải đo tốc độ?*
+
+## Tốc độ của tốc độ
+
+Ta ghi lại tốc độ của xe trượt trong vài giây, một lần trên đường vắng, một lần lúc khởi hành và một lần lúc dừng.
+
+| | Tốc độ, từng giây một (m/s) | Thay đổi trong mỗi giây | Mặt trà |
+|---|---|---:|---|
+| Đường vắng | 4; 4; 4; 4 | 0 | phẳng |
+| Khởi hành | 0; 2; 4 | 2 | dâng ở phía sau |
+| Dừng | 4; 2; 0 | −2 | dâng ở phía trước |
+
+Trà không để ý tới cột số thứ nhất, chỉ để ý tới cột thứ hai. Trà cho thấy tốc độ thay đổi nhanh đến mức nào. Tốc độ là hàm số của thời gian, nên bản thân tốc độ cũng có thể có đạo hàm. Đó là đạo hàm của đạo hàm, gọi là **đạo hàm cấp hai**. Với quãng đường $f(t)$, ta viết $f'(t)$ cho tốc độ và $f''(t)$ cho tốc độ của tốc độ. Trong trường hợp này, $f''$ còn gọi là **gia tốc**, tính bằng mét trên giây, cho mỗi giây.
+
+![Hình 1. Ba chiếc chén trên cùng một xe trượt đang đi sang phải. Chỉ khi tốc độ thay đổi, mặt trà mới nghiêng.](figs/01-vi.svg)
+
+Mặt trà nghiêng bao nhiêu? Ở đây ta tin lời vật lí một câu: với gia tốc $a$, mặt trà có độ dốc khoảng $\frac a{10}$. Với $a=2$, độ dốc là $\frac15$. Trong chiếc chén rộng $8$ xentimét, trà ở thành sau khi ấy cao hơn lúc đầu $0{,}8$ xentimét. Chén đầy tới miệng thì không giữ nổi chừng ấy.
+
+Nút bấc của Chương 7.1 cũng có gia tốc. Quãng đường là $\frac{t^2}{10}$, tốc độ là $\frac t5$, và đạo hàm của tốc độ là $\frac15$, khoảnh khắc nào cũng như nhau. Mỗi giây, nút bấc nhanh thêm một phần năm mét trên giây. Sau đó là gì nữa? Đạo hàm của hằng số $\frac15$ là $0$.
+
+![Hình 2. Nút bấc: quãng đường, tốc độ và gia tốc, xếp chồng từ trên xuống. Mỗi đồ thị cho biết độ dốc của đồ thị ngay phía trên.](figs/02-vi.svg)
+
+::: {.verse}
+**Nửa chén trà**
+
+| Xe đi vun vút, đường dài,
+| Nước trà vẫn phẳng, chẳng ai ướt quần.
+| Chỉ khi nhanh chậm đổi dần,
+| Trà nghiêng một phía, bước chân lên thành.
+| Chẳng đo đường, chẳng đo nhanh,
+| Chỉ đo nhanh đổi ra thành nhanh hơn.
 :::
 
-Tám giờ rưỡi sáng thứ Bảy, theo đồng hồ của giáo sư, mọi người đứng trong tuyết sau sợi dây, và không ai nói gì. Đồng hồ của cối xay chỉ 9.14. Nó chỉ như thế đã một tuần nay.
+## Ba thùng thư
 
-"Lần này không tính," bác thợ xay nói qua cửa sổ, tay đặt lên tay quay. "Lần này để thử thôi." Rồi bác bắt đầu. "Một. Hai."
+"Thế thì khởi hành nào chẳng là khởi hành," Oliver nói. "Lúc đầu tốc độ là không, sau đó là một số khác không." Giáo sư đưa bút chì cho cậu và bắt cậu ghi lại con la đã làm gì. Lần nào cũng vậy, trước khoảnh khắc $0$, xe trượt đứng yên.
 
-Cửa máng lên, không một tiếng động. Dưới nó nước chảy ra, lúc đầu là một sợi, rồi thành một dải. Chiếc cánh đầu tiên nhúc nhích, như thể có ai vừa chào nó buổi sáng. "Năm. Sáu." Chiếc thứ hai theo sau, rồi chiếc thứ ba. "Chín. Mười." Cái chốt sập vào. Bánh xe quay, to, sẫm màu, nước nhỏ ròng ròng, vành đi mỗi giây hai mét. Không có gì kêu rắc. Đếm đến mười một không có gì kêu rắc, đến ba mươi cũng không.
+| Thùng thư | Quãng đường sau $t$ giây | Tốc độ | Đạo hàm cấp hai | Ở khoảnh khắc $0$ |
+|---|---:|---:|---:|---|
+| thứ nhất | $2t$ | $2$ | $0$ | tốc độ nhảy từ 0 lên 2 |
+| thứ hai | $t^2$ | $2t$ | $2$ | tốc độ không nhảy, đạo hàm cấp hai thì có |
+| thứ ba | $\frac{t^3}3$ | $t^2$ | $2t$ | cả hai đều không nhảy |
 
-"Nó chịu được," ông thợ bánh xe nói. Ông phải nói hai lần, vì lần đầu chỉ ra hơi trắng. Rồi ông cất bút chì vào hộp. Đến lúc ấy mọi người mới biết là nó có hộp. "Tôi đi ngủ đây."
+Ở thùng thư thứ nhất, con la đã chạy hết đà rồi dây mới căng. Đồ thị quãng đường có chỗ gãy, và tại $0$ không có tốc độ, như chiếc bánh xe ở Chương 7.3. Một phần tư chỗ trà đi mất. Ở thùng thư thứ hai, khoảnh khắc nào xe cũng có tốc độ, và tốc độ ấy bắt đầu từ $0$. Nhưng chỉ trong một khoảnh khắc mặt trà đã nghiêng hẳn, và trà bắn ra. Ở thùng thư thứ ba, con la đang mải nghĩ chuyện khác. Con vật ghì dây từng chút một, trà cũng ngả ra sau từng chút một, và không rơi giọt nào.
 
-"Ông chưa đi được," bác thợ xay nói.
+![Hình 3. Ba lần khởi hành. Hàng trên là quãng đường, dưới đó là tốc độ, dưới nữa là đạo hàm cấp hai. Mỗi lần, chỗ gãy màu cam lùi xuống một bậc, và ngay dưới đó là bước nhảy.](figs/03-vi.svg)
 
-Bác đứng ở cửa. Bác cầm cái tách trong tay, và ống tay áo của bác ướt đến tận khuỷu.
+Ở hàng trên cùng, lần thứ hai và lần thứ ba trông gần như nhau. Mắt không thấy chỗ khác, còn trà thì thấy.
 
-## Hai lần
+## Về tới không, hoặc không bao giờ
 
-"Lúc cối chạy, trên thớt có một tách trà," bác thợ xay nói, "đầy đến miệng, đặt gần chính giữa. Nó quay theo thớt, và tôi nhìn nó. Trà còn yên thì mọi thứ đều ổn. Vừa rồi nó sánh ra ngoài. Hai lần."
+Ta có thể đi tiếp. Đạo hàm của $f''$ là $f'''$, và vì các dấu phẩy chẳng mấy chốc khó đếm, từ khoảng cấp bốn trở đi người ta viết một con số trong ngoặc: $f^{(4)}$, và nói chung là $f^{(n)}$. Dấu ngoặc báo rằng đây không phải lũy thừa. Thử với hai hàm số:
 
-"Lúc nào?" ông thợ hỏi.
+| | $f$ | $f'$ | $f''$ | $f'''$ | $f^{(4)}$ |
+|---|---:|---:|---:|---:|---:|
+| một đa thức | $x^3-2x$ | $3x^2-2$ | $6x$ | $6$ | $0$ |
+| một chia $x$ | $\frac1x$ | $-\frac1{x^2}$ | $\frac2{x^3}$ | $-\frac6{x^4}$ | $\frac{24}{x^5}$ |
 
-"Lúc không, khi tôi bắt đầu. Và lúc mười."
+Đa thức mỗi bước mất một bậc, và cuối cùng chẳng còn gì. Với $\frac1x$ thì ngược lại. Mỗi bước mang thêm một thừa số, đầu tiên là $1$, rồi $2$, rồi $3$, kèm một dấu trừ mới. Vậy đạo hàm cấp $n$ là $\frac{n!}{x^{n+1}}$, có dấu trừ nếu $n$ lẻ. Ở đây $n!$ nghĩa là $1\cdot2\cdot3\cdots n$.
 
-"Còn ở giữa?"
+Với tích, quy tắc hai dải được dùng hai lần. Từ $f'g+fg'$ ta được $f''g+f'g'$ và $f'g'+fg''$, cộng lại là
 
-"Không một giọt. Ở giữa nó nghiêng về một bên một chút rồi cứ yên như thế."
+$$(fg)''=f''g+2f'g'+fg''.$$
 
-"Một giọt trà!" ông thợ nói.
+Đó là các số $1,2,1$ của $(a+b)^2$. Không phải tình cờ, vì ở đây mỗi bước cũng chọn một trong hai thừa số.
 
-"Đấy không phải giọt trà, đấy là một cú va. Có cái gì đó chạy qua cả cối xay, mỗi sáng hai lần. Hôm nay là trà. Một tháng nữa là một cái nêm. Đến mùa xuân là một chiếc cánh." Bác đặt cái tách xuống trước mặt ông. "Ông đóng cho tôi một bánh xe chịu được hai mét. Nó chịu được. Bây giờ ai đó làm cho tôi một cối xay chịu được ba mươi năm đi."
+## Thùng thư thứ tư
 
-"Nhưng ở chỗ mười bây giờ đâu còn chỗ gãy ạ!" Alice nói. Chính cô đã tính ra điều đó hôm thứ Tư, nên cô hơi tủi. "Đến mười thì đường đi là $t\cdot t$ chia mười, sau đó thì lúc nào cũng là hai. Khớp mà. Từ hai phía cái thước đều nằm áp vào."
+Đến thùng thư thứ tư, con la đi quá đà. Xe phải lùi bốn mét, dừng lại, rồi khởi hành lần nữa. Ta tính quãng đường từ thùng thư, và lấy khoảnh khắc $0$ là lúc xe đứng đúng ở đó. Cho tới lúc ấy quãng đường là $t^2$, từ lúc ấy trở đi là $t^3$.
 
-"Vậy là cái tách nhầm," giáo sư nói, giọng hiền từ.
+Oliver tính cẩn thận. Ở khoảnh khắc $0$, cả hai công thức đều cho quãng đường $0$. Hai tốc độ là $2t$ và $3t^2$, cũng đều cho $0$. "Khớp rồi," cậu nói. "Một chuyến đi êm ru." Và cậu cầm lấy chén trà, đầy tin tưởng giơ ngay trên đầu gối mình.
 
-Mọi người nhìn cái tách.
+Giờ tới bước tiếp theo. Đạo hàm cấp hai bên trái là $2$, bên phải là $6t$. Tại $0$, bên này nói $2$, bên kia nói $0$. Mặt trà đang nghiêng, thế mà chỉ trong một khoảnh khắc phải nằm phẳng. Bây giờ Oliver có chiếc quần giống hệt quần giáo sư.
 
-"Trà sánh ra là khi bánh xe chạy *nhanh lên*," Oliver nói. "Ai chẳng biết thế. Xe vừa đi một cái là trà đổ vào lòng."
+![Hình 4. Lần khởi hành thứ tư. Quãng đường khớp, tốc độ khớp, còn đạo hàm cấp hai thì không.](figs/04-vi.svg)
 
-"Từ không đến mười nó nhanh lên suốt," bác thợ xay nói. "Mà lúc ấy trà vẫn yên."
+Ở chỗ nối, chỉ so hai công thức thì chưa đủ. Phải hỏi tỉ sai phân, và ở mỗi cấp hỏi lại một lần. Với tốc độ tại $0$, tỉ số là $\frac{f(h)}h$, bên trái bằng $h$, bên phải bằng $h^2$. Cả hai dần tới $0$, nên $f'(0)=0$. Với đạo hàm cấp hai, tỉ số là $\frac{f'(h)}h$, bên trái bằng $2$, bên phải bằng $3h$. Không có giới hạn chung, vậy $f''(0)$ không tồn tại.
 
-Alice viết các tốc độ lên cửa, bên dưới những cái đinh hôm thứ Ba. Lúc đầu bánh xe đứng yên, sau một giây nó đi mỗi giây một phần năm mét, sau hai giây là hai phần năm, cứ thế. Cô viết bằng xăng-ti-mét, vì cô chán dấu phẩy lắm rồi.
+::: {.verse}
+**Ở chỗ nối**
 
-| Tiếng đếm | −2 | −1 | 0 | 1 | 2 | 3 | ... | 9 | 10 | 11 | 12 |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| Tốc độ, xăng-ti-mét mỗi giây | 0 | 0 | 0 | 20 | 40 | 60 | ... | 180 | 200 | 200 | 200 |
-
-Trước khi đọc tiếp, bạn hãy nhìn hàng số này. Ở giữa thì mọi thứ đều yên, dù ở đó bánh xe mỗi lúc một nhanh. Còn ở không và ở mười thì có chuyện. Chuyện gì vậy?
-
-## Xuống một tầng
-
-"Em uốn thử xem," Alice nói, và đi lấy cái nẹp.
-
-Lần này trên cửa không phải là đường đi nữa, mà là *tốc độ*. Các cái đinh nằm dọc cạnh dưới cho đến số không. Từ đó chúng đi lên theo một đường thẳng, như mái nhà, rồi từ mười trở đi chúng chạy ngang ở hai trăm. Trên cả ba đoạn, cái nẹp nằm rất vừa. Nhưng ở số không nó không chịu cong theo, và ở mười nó cũng không chịu. Nó kêu cót két.
-
-"Đây rồi," Alice nói. "Cả hai. Chúng có đi đâu đâu. Chúng chỉ dọn xuống một tầng thôi."
-
-Oliver đặt ngón tay lên mái nhà. "Ở đây mỗi giây nó thêm hai mươi," cậu nói chậm rãi. "Còn ở đây, trước số không, nó chẳng thêm gì. Sau mười cũng chẳng thêm gì. Vậy thì tốc độ..." Cậu dừng lại, rồi mọi thứ tuôn ra một lượt. "*Tốc độ* cũng có tốc độ! Nhanh lên nhanh đến mức nào! Cứ làm lại y như thế một lần nữa thôi! Lúc đầu là không, rồi chẳng báo trước gì cả nó thành hai mươi, đến mười thì lại về không, rầm một cái. Cái tách thấy *chính cái ấy*."
-
-"Thế còn lúc nó cứ là hai mươi mãi?"
-
-"Thì trà nghiêng về một bên rồi quen đi. Trà sánh ra không phải vì nhanh, cũng không phải vì nhanh lên. Mà là vì cái nhanh lên ấy *nhảy*."
-
-"Đạo hàm cấp hai," giáo sư nói. "Cái tên chỉ có thế thôi. Ta lấy đạo hàm, rồi lấy đạo hàm của cái vừa được. Ngoài đường thì người ta gọi nó là gia tốc."
-
-"Thế sau đó là gì ạ?" Alice hỏi.
-
-"Cấp ba."
-
-"Rồi sau nữa ạ?"
-
-"Cháu hiểu rồi đấy," giáo sư nói.
-
-![Hình 1. Cái tang tròn. Tốc độ đi lên như mái nhà. Chỗ mái bắt đầu và chỗ mái hết là hai chỗ gãy, và ở đó trà sánh ra. Ở giữa thì tách trà nghiêng một chút mà vẫn yên.](figs/1-round.svg)
-
-## Quả chanh được việc gì
-
-"Vậy tốc độ không được bắt đầu như mái nhà," ông thợ nói. Ông lại lấy bút chì ra khỏi hộp. "Nó phải bắt đầu bằng không. Mà không chỉ tốc độ đâu. Cả cái *nhanh lên* cũng phải bắt đầu bằng không, và hết cũng bằng không."
-
-"Đầu bằng không, cuối bằng không," Alice nói. Cô đã nghe câu ấy ở đâu rồi. Cô còn thấy nó nữa kia, tối thứ Năm, lúc đứng trên thang, tay cầm đèn. Nó đưa sang một bên, chậm dần, và chẳng va vào đâu cả.
-
-"Ở giữa là sáu mươi," Oliver nói cùng lúc ấy, "còn ở hai đầu nhọn..."
-
-Hai đứa nhìn nhau, rồi cùng chạy. Cái thang lên gác xép chỉ vừa một người, nên hai đứa vừa leo vừa cãi nhau.
-
-Quả chanh vẫn treo trên đinh.
-
-Ở đầu nhọn, một vòng quay chẳng tốn chút dây nào. Vì thế lúc đầu cửa máng gần như không lên, sau đó lên mỗi lúc một nhanh cho đến chỗ phình ở giữa, rồi lại chậm dần, chậm dần cho đến đầu nhọn bên kia. Oliver đưa ngón tay đi dọc cả dãy bánh răng, còn Alice thì viết.
-
-| Tiếng đếm | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| Tốc độ khi dùng tang tròn | 0 | 20 | 40 | 60 | 80 | 100 | 120 | 140 | 160 | 180 | 200 |
-| Tốc độ khi dùng quả chanh | 0 | 6 | 21 | 43 | 70 | 100 | 130 | 157 | 179 | 194 | 200 |
-| Mỗi giây nhanh thêm bao nhiêu, với quả chanh | 0 | 11 | 19 | 25 | 29 | 30 | 29 | 25 | 19 | 11 | 0 |
-
-"Đến mười cũng được hai mét," Oliver nói. "Mà hàng thứ ba bắt đầu bằng không, hết cũng bằng không!"
-
-"*Khôn*," ông thợ nói. "Thầy bảo nó khôn đấy. Thế mà tôi treo nó bốn mươi năm như treo một cái giăm bông."
-
-"Còn cái bếp của tôi?" bác thợ xay nói. "Hôm nọ là sáu mươi lăm."
-
-"Rộng bốn mươi, nhân một rưỡi thì được sáu mươi," Alice nói. "Năm kia là của tấm ván bên. Nó có còn trượt ra không ạ?"
-
-Bác thợ xay ra đá vào tấm ván bên một cái. Nó không nhúc nhích. Ban đêm nó đã đông cứng lại, đúng ở chỗ cái lỗ rộng bốn mươi, và nó sẽ cứng như thế cho đến khi băng tan.
-
-"Sáu mươi," bác thợ xay nói. "Vậy là chân tôi khô đến tháng Ba."
-
-![Hình 2. Mỗi cái tang có ba tầng: đường đi, tốc độ, và tốc độ tăng nhanh đến mức nào. Với tang tròn, tầng giữa có hai chỗ gãy, và tầng dưới có hai cú nhảy. Với quả chanh, chỗ gãy nằm ở tầng dưới cùng.](figs/2-floors.svg)
-
-Họ thay tang. Bác thợ xay rót tách trà đầy đến nỗi trà cao hơn cả miệng tách, rồi nín thở bưng nó đến thớt cối. Giáo sư nhìn đồng hồ của mình và giơ tay lên. Đúng chín giờ mười bốn, ông hạ tay xuống. "Một," bác thợ xay nói.
-
-Bánh xe bắt đầu chuyển động, mà không ai nói được là từ lúc nào. Chỉ biết là nó không còn đứng yên nữa. Đến năm thì nó đang lăn. Đến chín thì bạn có thể thề là nó quay như thế từ xưa đến nay. Đến mười thì cái chốt sập vào, và không ai để ý.
-
-Cái đồng hồ trên trục kêu tích một tiếng. Cả tuần nay nó sai, trừ mỗi ngày hai lần, còn bây giờ nó đúng, và nó đi tiếp từ đó.
-
-Mọi người xúm quanh thớt cối. Ở giữa, cái tách đang quay, trà vẫn cao hơn miệng tách, và trong trà có một ngọn đèn nhỏ, chính là ngọn đèn trên trần. Nó không hề run.
-
-::: {.play #still-tea}
-![](figs/play-still.svg)
-
-**Bạn có làm được mà không đổ giọt nào không?** Bạn chọn xem bánh xe nhanh lên bao nhiêu ở các tiếng đếm 0, 2, 4, 6, 8 và 10. Phía trên là tốc độ sinh ra từ đó. Đến cuối, tốc độ phải đúng bằng số người ta đặt, và trà phải còn nguyên trong tách. Mấy lượt sau có thêm một giới hạn không được vượt qua, và có một lượt bánh xe phải dừng lại. Chơi trên giấy thì bạn đặt một cốc nước đầy lên khay, bưng đi quanh bàn, và để ý xem nước sánh ra lúc nào.
+| Hai đường nối khít rồi,
+| Hai tốc độ bằng nhau.
+| Thế mà trà vẫn đổ,
+| Hỏng ở tầng phía sau.
+|
+| Cứ mỗi tầng một lần,
+| Lấy tỉ số mà đo.
+| Tầng trên dù có khớp,
+| Tầng dưới vẫn phải dò.
 :::
+
+## Một cái thang
+
+Vậy là trơn cũng có nhiều mức, và mỗi mức có tên. Hàm số trên một khoảng thuộc **lớp $C^0$** nếu liên tục. Hàm số thuộc lớp $C^1$ nếu có đạo hàm ở mọi điểm và đạo hàm ấy liên tục, thuộc lớp $C^2$ nếu đạo hàm cấp hai cũng như thế. Với mỗi $k$ ta lại có một lớp. Hàm nào thuộc $C^2$ thì cũng thuộc $C^1$, vì theo Chương 7.3, chỗ nào có đạo hàm cấp hai thì đạo hàm cấp một không có bước nhảy.
+
+![Hình 5. Cái thang của độ trơn. Mỗi lần khởi hành của con la đứng ở nấc cao nhất mà lần ấy với tới.](figs/05-vi.svg)
+
+Các lần khởi hành của con la cho thấy nấc nào cũng là nấc thật. Lần thứ nhất chỉ thuộc $C^0$, lần thứ hai và thứ tư thuộc $C^1$ mà không thuộc $C^2$, lần thứ ba thuộc $C^2$ mà không thuộc $C^3$. Đa thức đứng cao hơn mọi nấc. Lấy đạo hàm bao nhiêu lần cũng được, và như thế gọi là $C^\infty$, hay **trơn**.
+
+Vì sao phải đòi đạo hàm liên tục? Vì không phải lúc nào cũng được như vậy. Hàm số $x^2\sin\frac1x$ của Chương 7.3, với giá trị $0$ tại $0$, có đạo hàm ở mọi điểm, và tại $0$ đạo hàm bằng $0$. Nhưng ở gần $0$, độ dốc cứ đu đưa giữa gần $-1$ và gần $1$, hết lần này đến lần khác. Vậy đạo hàm có mặt ở mọi điểm mà vẫn không liên tục. (Đạo hàm của sin là cos, điều này Chương 16 sẽ chứng minh.)
+
+Tất cả những thứ ấy để làm gì? Lực sinh ra gia tốc chứ không sinh ra tốc độ, vì vậy vật lí được viết bằng đạo hàm cấp hai. Còn người đặt đường ray thì không được nối thẳng một đoạn thẳng vào một đường tròn. Vị trí và hướng đều khớp, nhưng độ cong bắt đầu đột ngột, và chén nào trên tàu cũng biết ngay. Vì thế người ta đặt ở giữa một đoạn mà độ cong tăng lên từng chút một.
+
+## Con đường đã đi
+
+![Hình 6. Bốn thùng thư và một cái thang.](figs/06-vi.svg)
+
+Dưới chân đồi có hai cây cột bên đường, cách nhau một kilômét. Cạnh mỗi cột có một người thư kí ngồi trong chòi nhỏ, hễ xe trượt nào đi qua thì ghi giờ vào sổ, chính xác tới từng giây. Việc của họ chỉ có thế. Giữa hai cột là một khu rừng, đoạn đường trong ấy chẳng ai nhìn thấy. Giáo sư giơ chiếc chén không ra trước gió cho khô. Rồi ông hỏi người thư kí thứ hai, lúc ở trong rừng xe chạy nhanh bao nhiêu. Người thư kí nhìn hai con số chỉ giờ và mỉm cười. Ông ta biết được điều gì?
 
 ## Bí mật toán học
 
-> **Đạo hàm cấp cao.** Nếu đạo hàm $f'$ lại có đạo hàm, thì đạo hàm ấy gọi là đạo hàm cấp hai $f''$. Cứ thế ta được $f'''$, và nói chung là $f^{(n)}$. Một hàm thuộc lớp $C^k$ nếu nó có $k$ đạo hàm và đạo hàm thứ $k$ liên tục. Nếu điều đó đúng với mọi $k$, hàm gọi là trơn.
+> **Đạo hàm cấp cao.** Cho $f$ khả vi trên một khoảng. Nếu $f'$ khả vi tại $a$ thì
+> $$f''(a)=(f')'(a)$$
+> là **đạo hàm cấp hai** của $f$ tại $a$. Tương tự, $f^{(n)}=\bigl(f^{(n-1)}\bigr)'$, và $f^{(0)}=f$.
+>
+> **Các lớp.** $f$ thuộc **lớp $C^k$** trên một khoảng nếu $f^{(k)}$ tồn tại tại mọi điểm của khoảng ấy và liên tục. $f$ gọi là **trơn**, hay thuộc lớp $C^\infty$, nếu điều đó đúng với mỗi $k$. Khi đó
+> $$C^\infty\subseteq\dots\subseteq C^2\subseteq C^1\subseteq C^0,$$
+> và mỗi bước từ $C^{k+1}$ sang $C^k$ đều có thêm những hàm số mới.
 
-$C^0$ nghĩa là: không có cú nhảy. $C^1$ nghĩa là: ở đâu đường đi cũng có tốc độ, và tốc độ không nhảy. Đó là bài học hôm thứ Tư, và cái tang tròn qua được. $C^2$ nghĩa là: tốc độ cũng có tốc độ, và cái đó cũng không nhảy. Đến đây tang tròn trượt, còn quả chanh thì qua.
+Dấu $\subseteq$ nghĩa là "nằm trong". Vậy mỗi lớp nằm trong lớp ngay bên phải, còn các hàm trơn nằm trong tất cả.
 
-Với tang tròn, đường đi là $0$ trước lúc bắt đầu, sau đó là $t^2/10$. Vậy tốc độ là $0$ rồi $t/5$, gãy ở $0$, và đạo hàm cấp hai từ bên trái phải là $0$, từ bên phải phải là $\frac15$. Với quả chanh, đường đi là
+## Sổ tay của Alice
 
-$$\frac{t^3}{50}-\frac{t^4}{1000},$$
+| Ý | Hình để nhớ | Dùng để làm gì |
+|---|---|---|
+| Đạo hàm cấp hai | Mặt trà nghiêng | Tốc độ thay đổi nhanh đến mức nào |
+| $f^{(n)}$ | Các dấu phẩy, rồi một số trong ngoặc | Đi tiếp chừng nào còn đi được |
+| $(fg)''$ | 1, 2, 1 | Quy tắc của tích, dùng hai lần |
+| Chỗ nối | Chiếc quần của Oliver | Kiểm tra bằng tỉ sai phân ở mỗi cấp |
+| Lớp $C^k$ | Cái thang của con la | Để nói một hàm số trơn đến mức nào |
 
-và đạo hàm cấp hai của nó là $\frac{3t}{25}-\frac{3t^2}{250}$. Nó bằng $0$ tại $t=0$ và tại $t=10$, nên ở cả hai phía nó nối khớp với số không.
+## Thử nghĩ xem
 
-Xuống thêm một tầng thì quả chanh cũng có chỗ gãy. Chúng chỉ nằm sâu hơn. Tương tự, $x\,|x|$ thuộc $C^1$ mà không thuộc $C^2$, còn $|x|^3$ thuộc $C^2$ mà không thuộc $C^3$, và với bậc thang nào bạn cũng dựng được một hàm như thế. Ở những chỗ hai mảnh gặp nhau, bạn phải tự xem lấy, từng tầng một. Công thức bên trái và bên phải không làm việc ấy thay bạn.
+1. Một xe trượt chạy $5$ mét mỗi giây và mặt trà phẳng. Bạn nói được gì về gia tốc? Còn nếu mặt trà phẳng trên một xe trượt đứng yên?
+2. Hàm số $x\,|x|$ bằng $x^2$ ở bên phải $0$ và bằng $-x^2$ ở bên trái. Hàm này đứng ở nấc nào của cái thang?
+3. Tìm đạo hàm cấp hai của $x^2\cdot x^3$, một lần bằng quy tắc của tích, một lần tính thẳng.
 
-Đa thức thì trơn, và mỗi bước nó mất một bậc. $t^4$ thành $4t^3$, $12t^2$, $24t$, $24$, rồi mãi mãi là số không. Còn đạo hàm cấp hai của một tích thì có một số hai ở trong, vì dải nào cũng lại mọc thêm dải mới: $(fg)''=f''g+2f'g'+fg''$.
-
-## Câu đố
-
-1. Tìm tất cả các đạo hàm của $t^3-2t^2+5$. Từ cấp nào trở đi thì chỉ còn số không?
-2. Sau $t$ giây, một chiếc xe trượt đã đi được $20t-t^3$ mét. Tại $t=2$ nó nhanh bao nhiêu? Lúc ấy nó đang nhanh lên hay chậm lại?
-3. Cho $f(x)=x^2$ khi $x\le0$ và $f(x)=x^3$ khi $x>0$. Ở $0$ nó có gãy không? Đạo hàm cấp một của nó có gãy không?
-
-::: answers
-**1.** $3t^2-4t$, rồi $6t-4$, rồi $6$, và từ cấp bốn trở đi là số không. **2.** Tốc độ là $20-3t^2$, tức là 8 mét mỗi giây. Đạo hàm cấp hai là $-6t=-12$, vậy nó đang chậm lại. **3.** $f$ thì không, vì từ hai phía độ dốc đều đi về $0$. Nhưng $f'$ là $2x$ ở bên trái và $3x^2$ ở bên phải, với độ dốc $2$ và $0$. Vậy $f'$ có chỗ gãy, và $f$ thuộc $C^1$ mà không thuộc $C^2$.
+::: {.answers}
+**Lời giải.** 1. Cả hai lần gia tốc đều bằng $0$. Trà không phân biệt được hai chiếc xe ấy. 2. Đạo hàm là $2x$ ở bên phải và $-2x$ ở bên trái. Tại $0$, tỉ sai phân là $\frac{h\,|h|}h=|h|$, dần tới $0$. Vậy $f'(x)=2\,|x|$ ở mọi điểm. Hàm này liên tục nhưng gãy tại $0$. Vậy $x\,|x|$ thuộc $C^1$ mà không thuộc $C^2$. 3. Quy tắc cho $2\cdot x^3+2\cdot2x\cdot3x^2+x^2\cdot6x=20x^3$. Tính thẳng: $x^5$ có đạo hàm $5x^4$, và đạo hàm của hàm này là $20x^3$.
 :::
 
-## Chỗ câu chuyện nói chưa thật
+## Ghi chú lịch sử
 
-Mỗi giây chỉ nhanh thêm một phần năm mét mỗi giây thì trà trong một cái tách thật nghiêng rất ít, phải tinh mắt mới thấy. Và trên một thớt cối đang quay, nó còn chịu cả việc đi vòng nữa. Dù sao thì một tách trà đầy hơn cả miệng tách vẫn là một giám khảo tốt.
+**Tăng đều trong những khoảng thời gian bằng nhau.** Trong cuốn "Hai khoa học mới", Galileo Galilei định nghĩa chuyển động nhanh dần đều: trong những khoảng thời gian bằng nhau, tốc độ tăng thêm những lượng bằng nhau. Một nhân vật trong sách đề nghị cách khác, cho rằng tốc độ tăng theo *quãng đường* đã đi. Người kia đáp rằng như thế là sai, và chính tác giả cũng từng mắc sai lầm ấy một thời gian. Nói theo lời của ta, định nghĩa đúng bảo rằng đạo hàm của tốc độ không đổi. Nút bấc trên máng nước chuyển động đúng như vậy.
 
-Với đồ vật thật thì chẳng có gì nhảy ngay tức khắc. Gỗ thì uốn, dây thì giãn, và chỗ gãy nào cũng hơi tròn đi một chút. Nhưng với người đang chịu nó, một cú nhảy và một thay đổi rất nhanh thì như nhau.
+*Nguồn: Galileo Galilei, "Two New Sciences", bản dịch của H. Crew và A. de Salvio, Ngày thứ ba, Galileo and Einstein, University of Virginia.*
 
-## Trên bến tàu
+**Dấu phẩy và chữ cái.** Các dấu phẩy trong $f'$ và $f''$ là của Joseph-Louis Lagrange. Ông dùng chúng năm 1797 trong cuốn "Théorie des fonctions analytiques". Gottfried Wilhelm Leibniz thì đã viết $dx$ và $dy$ từ một bản thảo tháng 11 năm 1675, sớm hơn cả trăm năm. Ngày nay cả hai cách vẫn được dùng. Theo lối chữ cái của Leibniz, đạo hàm cấp hai viết là $\frac{d^2f}{dx^2}$. Dấu phẩy thì ngắn hơn, còn chữ cái cho biết đạo hàm được lấy theo biến nào.
 
-"Bây giờ mình trả lời được rồi," Oliver nói.
-
-Cậu đặt bức thư lên nắp hòm bột. *Trong đúng một khoảnh khắc, nó chảy nhanh bao nhiêu? Tôi chờ ở đầu nguồn.* Hôm nhận được thư, cậu đã định viết bên dưới "mỗi giây một mét", rồi bỏ vào thùng thư ở góc đường gần nhất.
-
-"Lên đến trên ấy thì nó ướt mất," Alice nói. "Phải là cái gì người ta giữ được trong đầu cơ." Rồi cô viết, cậu bảo cô còn thiếu chỗ nào, và cô bảo cậu là chỗ ấy không có vần.
-
-::: verse
-| Trong khoảnh khắc, chẳng đi đâu,
-| thế mà vẫn có chậm mau rõ ràng.
-| Trước, sau ép lại hai hàng,
-| thời gian càng ngắn, khoảng càng hẹp đi.
-| Cuối cùng một số còn ghi.
-| Tốc độ của cái đường đi đã đành,
-| tốc độ lại có chậm nhanh.
-| Hỏi gì cũng đáp, nói rành *lúc nào*.
-:::
-
-Bên dưới Oliver viết: *Ví dụ, mỗi giây hai mét, trong máng nước của cối xay, lúc đếm mười.*
-
-"Thùng thư ở trên kia, chỗ cổng thị trấn," bác thợ xay nói. "Mười một giờ người ta đến lấy thư."
-
-"Còn ông Edmund ạ?" Alice hỏi. "12.14 ông ấy đến mà."
-
-Bác thợ xay chỉ ra cửa. Ở đó có dán một mẩu giấy. *Edmund & Sons lấy làm tiếc. Sau khi xem lại các con số, chúng tôi thôi nhận đợi. Bán xe trượt.*
-
-"Vậy là chỉ còn xe của bác," bác thợ xay nói. "Cháu lấy mà đi, nhưng lúc bác buộc bao thứ chín thì phải có mặt ở đây. Chín ki-lô-mét. Dọc đường có hai trạm, một trạm ở dưới này, một trạm trước cổng. Trạm nào cũng có một người ngồi đóng dấu giờ vào thẻ của cháu."
-
-"Người ấy còn ghi gì nữa ạ?"
-
-"Không ghi gì nữa. Chỉ có giờ."
-
-"Vậy ông ấy đâu có thấy cháu đi nhanh bao nhiêu," Oliver nói. Cậu đã ngồi sẵn trên xe. "Chỉ thấy lúc nào cháu đến thôi."
-
-"Cái đó thì bác cũng chẳng thấy," bác thợ xay nói. "Mà con ngựa lùn này chậm lắm. Bác đếm một số thì nó bước một bước. Xưa nay vẫn thế. Một, hai, ba. Rồi cháu xem."
-
-Oliver cầm lấy dây cương. "Một," cậu nói, và con ngựa lùn bước một bước. Cậu nghĩ một lát. "Bốn," cậu nói. "Chín. Mười sáu!"
-
-Con ngựa lùn vểnh tai lên. Chưa ai đếm cho nó nghe như thế bao giờ. "Hai mươi lăm!" mọi người nghe thấy từ phía cổng sân, "ba mươi sáu!", rồi chỉ còn tiếng hai càng trượt, và một chiếc đang hát.
-
-Chỗ chiếc xe quẹo sát góc, tuyết đã tuột khỏi một cái cọc. Alice bước lại gần. Trên cọc có một con số, ngoài ra không có gì, và cô chép nó vào sổ, dưới những số kia.
-
-*1.024.*
-
-![Hình 3. Thứ Bảy, hơn chín giờ rưỡi một chút. Bánh xe quay, cái cọc có một con số, và con ngựa lùn vừa biết số chính phương đi như thế nào.](figs/3-yard.svg)
-
-"Cậu ấy đi nhanh bao nhiêu nhỉ?" giáo sư hỏi, tay che trên mắt.
-
-"Ở khoảnh khắc nào ạ?" Alice nói.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Hôm nay vẫn dùng · Hai mét mỗi giây, mỗi giây, mỗi giây**
-
-Gia tốc đổi nhanh hay chậm thì cái bụng của ta biết. Đạo hàm cấp ba của đường đi có tên trong tiêu chuẩn quốc tế ISO 2041: *jerk*, tiếng Anh nghĩa là cú giật. Người thiết kế tàu hỏa thường phải giữ nó dưới 2 mét trên giây mũ ba, cho hành khách được dễ chịu. Đường ray cũng không đang thẳng mà bỗng nhiên thành cung tròn. Ở giữa có một đường cong lúc đầu chưa cong chút nào, rồi cong dần lên thật đều. Nó tên là clothoid, và nó là quả chanh của đường sắt.
-
-*Nguồn: Physics FAQ, "What term is used for the third derivative of displacement?"; D. Eager, A.-M. Pendrill, N. Reistad, European Journal of Physics 37 (2016) 065008.*
-:::
-
-::: card
-**Từ này ở đâu ra? · Snap, crackle và pop**
-
-Tốc độ, gia tốc, jerk. Rồi sao nữa? Đạo hàm cấp bốn không có cái tên nào mà mọi người đều chịu. Có người gọi là *jounce*, nhiều người gọi là *snap*. Ai đã gọi snap thì gọi cấp năm và cấp sáu là *crackle* và *pop*. Có một bài báo của ba tác giả dùng các từ ấy rất nghiêm túc, để nói về tàu lượn và bạt nhún. Họ lập luận y như Alice: tốc độ không bật lên ngay, nên phải có gia tốc. Gia tốc cũng không bật lên ngay, nên phải có jerk. Cứ thế mà đi xuống thang.
-
-*Nguồn: D. Eager, A.-M. Pendrill, N. Reistad, "Beyond velocity and acceleration: jerk, snap and higher derivatives", European Journal of Physics 37 (2016) 065008.*
-:::
-
-::: links
-**Truyện sau:** 8.1, *Trên đỉnh thì phẳng*. Thứ Hai có một bức thư gửi cho Oliver, mà nó không phải là thư trả lời.
-
-**Quay lại:** 7.3, *Chỗ gãy trên bánh xe*. Hôm ấy chỗ gãy nằm ở tầng trên cùng, và nó làm mất một chiếc cánh.
-
-**Bưu thiếp từ ga N7** (Đại dương hàm số): *"Alice thân mến, dưới này có thứ nước không gãy ở tầng nào cả, chúng tôi lặn sâu đến đâu cũng thế. Chuông lặn nào của chúng tôi thả xuống đủ êm thì không ai biết nó bắt đầu lúc nào. Edmund & Sons, Chuông lặn."*
-
-**Trong Math3 Handbook:** N1, mục 7.6, định nghĩa `def:higher-derivative` và `def:class-ck`, ví dụ `ex:der-higher` và `ex:der-ck-ladder`, chỗ dễ nhầm `pit:der-ck-check-point`.
-:::
+*Nguồn: J. Miller, "Earliest Uses of Symbols of Calculus", MacTutor.*
