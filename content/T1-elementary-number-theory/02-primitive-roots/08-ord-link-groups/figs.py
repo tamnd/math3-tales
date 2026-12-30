@@ -1,31 +1,32 @@
-"""The pictures of T1 2.8: two positions of the plates, one clock and two dials, two switches, six rings, twelve corners."""
+"""The pictures of T1 2.8: two positions of the plates, one clock and two dials, two switches, the units of 15, six rings."""
 import runpy
 from pathlib import Path
 
-from kit import person
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
-from sums import RINGS, STONES, way
+from sums import FIFTEEN, RINGS, STONES, way
 
 Dial = runpy.run_path(str(Path(__file__).parent.parent / 'dial.py'))['Dial']
 LAMP = '#f2c230'
+HOURS = (ORANGE, BLUE, '#8fce9f', LAMP)
 
 TEXT = {
     'en': dict(wrong='does not turn', good='turns', hour='white: hours', stone='colour: stones', five='units of 5', ten='units of 10', clock='clock with 4 hours', times2='times 2', times3='times 3', plus='plus 1',
-               left='3: left switch', right='5: right switch', ring1='1 hour', ring='{} hours', times='times', outside='outside: stones', inside='inside: hours', one='one twelfth',
+               left='3: left switch', right='5: right switch', ring1='ring of 1 hour', ring='ring of {} hours',
                t1='Two pairs of plates. On the left hour 1 lies beside stone 1, on the right hour 0 lies beside stone 1 and hour 1 beside stone 2',
                t2='The units of 5, the clock with four hours and the units of 10, with an arrow from each place to the next', t3='The four states of two lamps, named 1, 3, 5 and 7, joined by the switches 3 and 5',
-               t4='Six small clocks with 1, 2, 3, 4, 6 and 12 marked hours', t5='A circle with twelve corners. Inside the hours 0 to 11, outside the stones 1, 2, 4, 8, 3, 6, 12, 11, 9, 5, 10, 7',
-               t6='The road of the tale in six boxes',
+               t4='The units of 15 in two rows and four columns: 1, 7, 4, 13 and 11, 2, 14, 8. Dancer 2 goes from 1 to 2, 4 and 8', foot3='foot on 3', foot5='foot on 5',
+               t5='Six small clocks with 1, 2, 3, 4, 6 and 12 marked hours', t6='The road of the tale in six boxes',
                road_=[('Two plates', '1 beside 1: creaks'), ('What they do', 'hour 0 beside stone 1'), ('Isomorphic', 'plus and times fit'), ('Cyclic groups', 'one clock for each size'),
-                      ('Units of 8', 'two switches'), ('In a field', 'always one clock')]),
-    'vi': dict(wrong='không xoay', good='xoay', hour='trắng: giờ', stone='có màu: phiến đá', five='phần tử khả nghịch của 5', ten='phần tử khả nghịch của 10', clock='đồng hồ 4 giờ', times2='nhân 2', times3='nhân 3', plus='cộng 1',
-               left='3: công tắc trái', right='5: công tắc phải', ring1='1 giờ', ring='{} giờ', times='nhân', outside='ngoài: phiến đá', inside='trong: giờ', one='một phần mười hai vòng',
+                      ('Units of 8', 'two switches'), ('Rings', 'one for each divisor')]),
+    'vi': dict(wrong='không xoay', good='xoay', hour='trắng: giờ', stone='có màu: phiến đá', five='mặt số 5', ten='mặt số 10', clock='đồng hồ 4 giờ', times2='nhân 2', times3='nhân 3', plus='cộng 1',
+               left='3: công tắc trái', right='5: công tắc phải', ring1='vòng 1 giờ', ring='vòng {} giờ',
                t1='Hai cặp đĩa. Bên trái giờ 1 nằm cạnh phiến 1, bên phải giờ 0 nằm cạnh phiến 1 và giờ 1 cạnh phiến 2',
                t2='Các phần tử khả nghịch của 5, đồng hồ bốn giờ và các phần tử khả nghịch của 10, có mũi tên từ mỗi chỗ sang chỗ kế tiếp', t3='Bốn trạng thái của hai bóng đèn, mang tên 1, 3, 5 và 7, nối với nhau bằng công tắc 3 và công tắc 5',
-               t4='Sáu đồng hồ nhỏ, lần lượt có 1, 2, 3, 4, 6 và 12 giờ được tô', t5='Đường tròn có mười hai đỉnh. Bên trong là giờ 0 đến 11, bên ngoài là các phiến 1, 2, 4, 8, 3, 6, 12, 11, 9, 5, 10, 7',
-               t6='Con đường của câu chuyện trong sáu ô',
+               t4='Các phần tử khả nghịch của mặt số 15 xếp thành hai hàng, bốn cột: 1, 7, 4, 13 và 11, 2, 14, 8. Vũ công số 2 đi từ 1 đến 2, 4 và 8',
+               foot3='chân trên mặt số 3', foot5='chân trên mặt số 5',
+               t5='Sáu đồng hồ nhỏ, lần lượt có 1, 2, 3, 4, 6 và 12 giờ được tô', t6='Con đường của câu chuyện trong sáu ô',
                road_=[('Hai chiếc đĩa', '1 cạnh 1: kẹt'), ('Ai làm việc gì', 'giờ 0 cạnh phiến 1'), ('Đẳng cấu', 'cộng khớp với nhân'), ('Nhóm cyclic', 'mỗi cỡ một đồng hồ'),
-                      ('Số 8', 'hai công tắc'), ('Trong một trường', 'luôn là một đồng hồ')]),
+                      ('Số 8', 'hai công tắc'), ('Các vòng', 'mỗi ước một vòng')]),
 }
 
 
@@ -52,12 +53,10 @@ def second(t, num):
     s = Sheet(700, 268)
     for x, names, words, how, colour in ((120, way(2, 5), t['five'], t['times2'], BLUE), (350, [0, 1, 2, 3], t['clock'], t['plus'], INK), (580, way(3, 10), t['ten'], t['times3'], BLUE)):
         d = Dial(s, x, 118, 80, 4, 23)
-        d.stones({k: colour for k in range(1, 4)} | {0: ORANGE}, names=names, sleeper=False, face=20)
+        d.stones(dict(enumerate(HOURS)), names=names, sleeper=False, face=20)
         d.way([0, 1, 2, 3, 0], colour)
         s.text(x, 124, how, size=16, bold=True)
         s.text(x, 246, words, size=15)
-    for x in (235, 465):
-        s.text(x, 128, '=', GREY, size=30, bold=True)
     return s
 
 
@@ -82,6 +81,29 @@ def third(t, num):
 
 
 def fourth(t, num):
+    s = Sheet(700, 262)
+    walk = way(2, 15)
+
+    def at(a, b):
+        return 236 + 128 * way(2, 5).index(b), 98 + 104 * (a - 1)
+    s.text(150, 32, t['foot5'], BLUE, at='end', size=15, bold=True)
+    for b in way(2, 5):
+        s.text(at(1, b)[0], 33, b, BLUE, size=18, bold=True)
+    s.text(16, 62, t['foot3'], '#3d8b57', at='start', size=15, bold=True)
+    for a in (1, 2):
+        s.text(150, at(a, 1)[1] + 7, a, '#3d8b57', at='end', size=18, bold=True)
+    for (a, b), unit in FIFTEEN.items():
+        x, y = at(a, b)
+        s.rect(x - 40, y - 28, 80, 56, ORANGE if unit in walk else '#fff', INK, 1.8, 10)
+        s.text(x, y + 9, unit, '#fff' if unit in walk else INK, size=24, bold=True)
+    spots = [at(u % 3, u % 5) for u in walk]
+    for (x1, y1), (x2, y2) in zip(spots[:3], spots[1:], strict=True):
+        down = 1 if y2 > y1 else -1
+        s.arrow(x1 + 34, y1 + 30 * down, x2 - 34, y2 - 30 * down, ORANGE, 3)
+    return s
+
+
+def fifth(t, num):
     s = Sheet(700, 470)
     for i, (d, own) in enumerate(RINGS.items()):
         x, y = 122 + 228 * (i % 3), 108 + 226 * (i // 3)
@@ -93,23 +115,6 @@ def fourth(t, num):
             s.poly([c.at(k) for k in ring], PALE, BLUE, 2.5)
         c.stones({k: '#d9730d' if k in own else BLUE for k in ring}, sleeper=False, face=14)
         s.text(x, y + 118, t['ring1'] if d == 1 else t['ring'].format(d), size=15, bold=True)
-    return s
-
-
-def fifth(t, num):
-    s = Sheet(700, 372)
-    c = Dial(s, 270, 186, 128, 12, 16)
-    s.poly([c.at(k) for k in range(12)], SAND, INK, 1.5)
-    s.poly([(270, 186), c.at(0), c.at(1)], ORANGE, ORANGE, 2, .35)
-    c.stones({0: ORANGE}, sleeper=False)
-    for k in range(12):
-        x, y = c.at(k, 164)
-        s.text(x, y + 7, STONES[k], BLUE, size=20, bold=True)
-    s.text(470, 90, t['one'], '#a8520a', at='start', size=15, bold=True)
-    s.line(464, 86, 316, 100, ORANGE, 1.5, '4 4')
-    s.text(470, 126, t['outside'], BLUE, at='start', size=15, bold=True)
-    s.text(470, 156, t['inside'], at='start', size=15)
-    s.add(person('oliver', 560, 340, .9, look=-1), person('alice', 632, 340, .9, look=-1))
     return s
 
 

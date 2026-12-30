@@ -1,6 +1,5 @@
-"""The numbers of T1 2.8: the clock with twelve hours and the dial of thirteen, the dials of 5, 8 and 10, the rings in a clock, and twelve corners."""
+"""The numbers of T1 2.8: the clock with twelve hours and the dial of thirteen, the dials of 5, 8 and 10, and the rings in a clock."""
 import runpy
-from cmath import exp, isclose, pi
 from collections import Counter
 from math import gcd
 from pathlib import Path
@@ -25,6 +24,8 @@ def fits(plate, m, n):
 
 RINGS = {d: [k for k in range(12) if hour_order(k, 12) == d] for d in (1, 2, 3, 4, 6, 12)}
 
+FIFTEEN = {(u % 3, u % 5): u for u in units(15)}      # where the two feet are -> the unit
+
 
 if __name__ == '__main__':
     assert STONES == [1, 2, 4, 8, 3, 6, 12, 11, 9, 5, 10, 7] and fits(STONES, 12, 13)
@@ -46,10 +47,9 @@ if __name__ == '__main__':
         assert all(hour_order(k, m) == m // gcd(k, m) for k in range(m))
     assert [STONES[k] for k in (0, 3, 6, 9)] == [1, 8, 12, 5] and [x for x in range(1, 13) if x ** 4 % 13 == 1] == [1, 5, 8, 12]
     assert [x for x in range(8) if x * x % 8 == 1] == [1, 3, 5, 7]
-    # twelve corners
-    z = exp(2j * pi / 12)
-    assert isclose(z ** 3, 1j) and isclose(z ** 12, 1) and isclose(z ** 5 * z ** 9, z ** 2) and (5 + 9) % 12 == 2 and STONES[5] * STONES[9] % 13 == STONES[2]
-    assert 6 * 5 == 30 == 2 * 13 + 4
+    assert (3 + 4 + 10) % 12 == 5 == 3 + (4 + 10) % 12 and 3 * 4 * 10 % 13 == 3 == 3 * (4 * 10 % 13)
+    assert len(units(15)) == 8 and max(order(a, 15) for a in units(15)) == 4 == len(way(2, 15)) and way(2, 15) == [1, 2, 4, 8]
+    assert len(FIFTEEN) == 8 and [FIFTEEN[a, b] for a in (1, 2) for b in (1, 2, 4, 3)] == [1, 7, 4, 13, 11, 2, 14, 8]
     # the questions
     assert way(3, 14) == [1, 3, 9, 13, 11, 5] and way(3, 7) == [1, 3, 2, 6, 4, 5] and units(12) == [1, 5, 7, 11] and 5 * 7 % 12 == 11
     print('ok')

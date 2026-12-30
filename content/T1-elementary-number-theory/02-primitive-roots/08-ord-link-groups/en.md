@@ -7,9 +7,9 @@ by: "The clock on the wall"
 
 Two things go around in the dance school every evening, and until now nobody had asked them if they knew each other.
 
-One is the hand of the clock on the wall. It has twelve hours, 0 to 11, because the school writes 0 at the top where others write 12, and it adds one hour each time. The other is dancer 2 on the dial with thirteen stones. He starts on stone 1, multiplies by 2 at each beat, throws away full rounds of thirteen, and after twelve beats he is home. One of them adds. The other one multiplies. But both have twelve places, and both come back to the beginning.
+One is the hand of the clock on the wall. It has twelve hours, 0 to 11, because the school writes 0 at the top where others write 12, and it adds one hour each time. The other is dancer 2 on the dial with thirteen stones. He starts on stone 1, multiplies by 2 at each beat, throws away full rounds of thirteen, and after twelve beats he is home. One of them adds and the other one multiplies, but both have twelve places, and both come back to the beginning.
 
-In the hall hangs the lock with the two round plates, and Oliver still had the silver key. He put the twelve stones on the left plate and the twelve hours on the right plate. Then he pushed the plates together so that each place of one touched a place of the other. He did it as tidily as he could: 1 beside 1, 2 beside 2, and so on up to 11. Stone 12 was left over, and hour 0 was left over, and he put these two together with a bad conscience.
+In the hall hangs the lock with the two round plates, and Oliver still had the silver key. He put the twelve stones around the edge of the large plate and the twelve hours around the edge of the small one. Then he laid the small plate on the large one, so that each hour lay beside a stone. He did it as tidily as he could: 1 beside 1, 2 beside 2, and so on up to 11. Stone 12 was left over, and hour 0 was left over, and he put these two together with a bad conscience.
 
 The key did not turn. It creaked.
 
@@ -22,25 +22,28 @@ Before one can say why, one must look at what each of them can do.
 | The things | the hours 0 to 11 | the stones 1 to 12 |
 | How two of them make a third | add, throw away twelves | multiply, throw away thirteens |
 | The one that changes nothing | hour 0 | stone 1 |
+| Three of them, 3, 4 and 10, in two ways | $7+10$ and $3+2$ are both hour 5 | $12\cdot10$ and $3\cdot1$ are both stone 3 |
 | How one undoes 5 | with 7, for $5+7=12$ | with 8, for $5\cdot8=40=3\cdot13+1$ |
 
-The table has the same four lines on both sides. A collection of things with such a rule is called a **group**: two of its things always make a third one of the same collection, one thing changes nothing, each one can be undone, and in $a\cdot b\cdot c$ it does not matter which pair one takes first. That is all. In everyday life a group is a few people who stand together. Here it is not enough to stand together. Without the rule there is no group.
+In the fourth line one puts three things together. One can begin with the first two or with the last two, and the result is the same. That is why one may write $2\cdot2\cdot2$ without brackets and speak of powers.
+
+Both sides pass each line of the table. A collection of things with such a rule is called a **group**. It has four conditions: two of its things always make a third one of the same collection, one thing changes nothing, with three things it does not matter whether one begins at the left or at the right, and each thing can be undone.
 
 Each condition does some work. If one took stone 0 to the other twelve, it would no longer be a group. For 0 times anything is 0, and nobody can undo this. That is why the cat Euclid sleeps there undisturbed.
 
-## Not equal beside equal, but nothing beside nothing
+## Do not go by the names
 
-Now Oliver's mistake can be seen. In his position hour 1 lies beside stone 1. If one lets the hand go on by one hour twice, it is at 2. If one multiplies by stone 1 twice, one is still at 1. The clock has moved and the dance has not, so the plates cannot go around together. Stone 1 looks like the 1 of the clock, but it does the work of the 0. "You have put equal names together," said Professor Abel, who had come because of the creaking. "Ask them what they do."
+Now Oliver's mistake can be seen. In his position hour 1 lies beside stone 1. If one lets the hand go on by one hour twice, it is at 2. If one multiplies by stone 1 twice, one is still at 1. So the plates cannot go around together. Stone 1 looks like the 1 of the clock, but it does the work of the 0. "You have put equal names together," said Professor Abel, who had come because of the creaking. "Ask them what they do."
 
 ![Figure 1. On the left Oliver's position: hour 1 beside stone 1. On the right the position in which the key turns: hour 0 beside stone 1, hour 1 beside stone 2.](figs/01-en.svg)
 
-So the thing that does nothing must lie beside the thing that does nothing: hour 0 beside stone 1. And then? If hour 1 lies beside stone 2, everything else is settled. One hour further on the clock must be one doubling on the dial, so hour 2 gets stone 4, hour 3 gets stone 8, hour 4 gets stone 3, and hour $k$ gets the stone $2^k$. This is the list of beats from the dressing room, on which the index stood.
+So hour 0 must lie beside stone 1, for neither of them changes anything. And then? If hour 1 lies beside stone 2, everything else is settled. One hour further on the clock must be one doubling on the dial, so hour 2 gets stone 4, hour 3 gets stone 8, hour 4 gets stone 3, and hour $k$ gets the stone $2^k$. This is the list of beats from the dressing room, on which the index stood.
 
 Alice tested it. Hours 3 and 4 make hour 7. The stones beside them are 8 and 3, and $8\cdot3=24$ is 11. Beside hour 7 lies stone 11. It does not matter if one first adds and then goes over to the stones, or first goes over and then multiplies. It must be so for every pair of hours, because $i$ doublings and $j$ doublings are $i+j$ doublings.
 
 Oliver put the key in again. It turned with the click that Alice likes. Two groups whose plates fit together like this, each thing beside exactly one other, are called **isomorphic**. The long word is Greek and means "of the same shape".
 
-Then something happened that is not in any book. The plates had taken hold of each other, and the clock on the wall was connected to the lock. It began to strike the stones and not the hours.
+The clock on the wall was connected to the lock. Now that the plates had taken hold of each other, it began to strike the stones and not the hours.
 
 ::: {.verse}
 **The Clock That Struck the Stones**
@@ -60,9 +63,9 @@ Then something happened that is not in any book. The plates had taken hold of ea
 
 A group is called **cyclic** if one of its things, taken again and again, gives all the others. Such a thing is a **generator**. On the clock hour 1 is one. On a dial a generator is what we have called a primitive root. The key can be put in with each of them: 2, 6, 7 and 11 are the four generators on thirteen stones, so there are four positions in which it turns, and four lists.
 
-Whoever has a generator has a clock. If its order, the number of steps until home, is $m$, then one counts its steps, and the group is a clock with $m$ hours. Therefore two cyclic groups with the same finite number of things are always isomorphic. The units of the dial of 5 are 1, 2, 4, 3, in the order of dancer 2. The units of the dial of 10 are 1, 3, 9, 7, in the order of dancer 3. The names are different, but both are the clock with four hours. What one knows about the one, one knows about the other. At hour 2 there is the only one who is home after two steps: 4 on the dial of 5, and 9 on the dial of 10.
+Whoever has a generator has a clock. If its order, the number of steps until home, is $m$, then one counts its steps, and the group is a clock with $m$ hours. Therefore two cyclic groups with the same finite number of things are always isomorphic. The units of the dial of 5 are 1, 2, 4, 3, in the order of dancer 2. The units of the dial of 10 are 1, 3, 9, 7, in the order of dancer 3. The names are different, but both are the clock with four hours. At hour 2 there is the only one who is home after two steps: 4 on the dial of 5, and 9 on the dial of 10.
 
-![Figure 2. In the middle the clock with four hours. On the left the units of 5 beside it, on the right the units of 10. Equal places do equal things.](figs/02-en.svg)
+![Figure 2. In the middle the clock with four hours. On the left the units of 5 beside it, on the right the units of 10. The same colour means the same hour.](figs/02-en.svg)
 
 ## Four things that are no clock
 
@@ -77,25 +80,25 @@ There is a way to see it without a key. One counts how many of the four have whi
 | the units of 10 | 1 | 1 | 2 |
 | the units of 8 | 1 | 3 | 0 |
 
-If two plates fit together, then things that lie side by side need equally many steps. On the dial of 8 nobody needs four steps, so there is nobody to lie beside hour 1.
+If two plates fit together, then things that lie side by side need equally many steps. For suppose hour $h$ lies beside stone $s$. Then $h$ added twice lies beside $s$ multiplied twice, and so on with each further step. So the hand is at 0 in the same step in which the dancer is at 1. On the dial of 8 nobody needs four steps, so there is nobody to lie beside hour 1.
 
 But the units of 8 are not a mess either. They are like two light switches. Let 3 mean "press the left one", and 5 "press the right one". Then 7 is both, because $3\cdot5=15$ is 7, and 1 is none. Whoever presses the same switch twice has done nothing.
 
 ![Figure 3. The units of 8 as two switches. A yellow lamp is on. Pressing twice leads back to 1.](figs/03-en.svg)
 
-On 16, 32 and all the later floors of the tower of two the units are one switch and one clock. The clock goes 1, 5, 25 and so on, and the switch changes to the other side of 0. For any dial, one takes one foot for each prime power, and the units are a row of such clocks beside each other, with switches as clocks with two hours. The bell for all of them, Carmichael's function, is the least common multiple of the numbers of their hours. The units are one single clock exactly when this bell rings only after as many beats as there are units.
+On 16, 32 and all the later floors of the tower of two the units are one switch and one clock. The clock goes 1, 5, 25 and so on, and the switch changes to the other side of 0.
+
+And the other dials? The dial of 15 is made of 3 and 5, so a dancer has one foot on the dial of 3 and one on the dial of 5. The first foot moves on a clock with two hours, the second on a clock with four hours. Both are at the beginning again after 4 beats at the latest. But 15 has 8 units, so no dancer visits all of them. The units are two clocks side by side.
+
+![Figure 4. The eight units of 15. The row shows the foot on the dial of 3, the column the foot on the dial of 5. Dancer 2 visits only the four orange ones.](figs/04-en.svg)
+
+It goes like this for each dial. There is one foot for each prime power, and each foot has its clock, where a switch counts as a clock with two hours. The bell for all of them, Carmichael's function, is the least common multiple of the numbers of their hours. The units are one single clock exactly when this bell rings only after as many beats as there are units.
 
 ## The rings inside a clock
 
-Look at the clock with twelve hours again. Whoever goes in steps of three hours visits 0, 3, 6 and 9. That is a small clock inside the large one. In the same way there is one ring of six, one of three, one of two, and the hour 0 alone. For each divisor $d$ of 12 there is one ring with $d$ hours, and exactly $\varphi(d)$ hours go around on just this ring. This is the head count of the cloakroom again: $1+1+2+2+2+4=12$. Since all cyclic groups are clocks, one has to count only once.
+Look at the clock with twelve hours again. Whoever goes in steps of three hours visits 0, 3, 6 and 9. That is a small clock inside the large one. In the same way there is one ring of six, one of three, one of two, and the hour 0 alone. For each divisor $d$ of 12 there is one ring with $d$ hours, and by the jump rule exactly $\varphi(d)$ hours go around on the whole of it. On the ring of four these are the hours 3 and 9. This is the head count of the cloakroom again: $1+1+2+2+2+4=12$. Since all cyclic groups are clocks, one has to count only once.
 
-![Figure 4. The six rings in the clock with twelve hours. Orange are the hours that go around the whole ring when they are repeated.](figs/04-en.svg)
-
-And this can be turned round. When we proved that each prime dial has a primitive root, we used only one thing: an equation $x^d=1$ has at most $d$ solutions there. This is true wherever one can add, subtract, multiply, and undo each number except 0. Such a world of numbers is called a **field**. The argument stays the same, too. For each $d$ there are at most $\varphi(d)$ things of order $d$. All these places together are just as many as there are things, so no place may stay empty, also not the one for the full round. Therefore finitely many nonzero numbers of a field that form a group under multiplication are always one clock. The dial of 8 is no field, for 2, 4 and 6 cannot be undone there, and $x^2=1$ has four solutions in place of two.
-
-One such field are the complex numbers, the points of a plane. To multiply by a point of the circle with radius 1 is to turn around the middle. The twelve solutions of $z^{12}=1$ are twelve corners at equal distances, and to multiply by the first one after 1 is to turn by one twelfth. That is the dial of the clock itself. Oliver could have hung it on the wall.
-
-![Figure 5. Twelve corners on the circle. At each corner stand its hour and, outside, the stone that belongs to it on the dial of thirteen. Turning by one twelfth is doubling.](figs/05-en.svg)
+![Figure 5. The six rings in the clock with twelve hours. Orange are the hours that go around the whole ring when they are repeated.](figs/05-en.svg)
 
 ## The road so far
 
@@ -106,8 +109,8 @@ One such field are the complex numbers, the points of a plane. To multiply by a 
 
 | One adds an hour, one multiplies,
 | One climbs the wall, one sweeps the floor.
-| They look as different to the eyes
-| As half a dozen and a door.
+| They look so different to the eyes,
+| You'd think they had not met before.
 |
 | But turn the key, and hand in hand
 | They walk one ring from place to place.
@@ -127,7 +130,7 @@ At midnight the clock struck once, because hour 0 lies beside stone 1, and every
 >
 > $$g^i\longleftrightarrow i,\qquad g^i\cdot g^j=g^{i+j}.$$
 >
-> **Clocks everywhere.** All cyclic groups with $m$ elements are isomorphic, and each has exactly $\varphi(d)$ elements of order $d$ for each divisor $d$ of $m$. Each finite group of nonzero elements of a field under multiplication is cyclic.
+> **Clocks everywhere.** All cyclic groups with $m$ elements are isomorphic, and each has exactly $\varphi(d)$ elements of order $d$ for each divisor $d$ of $m$.
 
 $\mathbb Z/n\mathbb Z$ is the dial with $n$ stones, and the small cross marks that only the units are taken. The number of elements of a group is called its order too. That is the same word for a second thing: a cyclic group of order 12 has a generator of order 12. The bell $\lambda_C(n)$ is called the exponent of the group.
 
@@ -135,12 +138,12 @@ $\mathbb Z/n\mathbb Z$ is the dial with $n$ stones, and the small cross marks th
 
 | Idea | Picture to remember | What it is for |
 |---|---|---|
-| Group | Four lines that fit the clock and the dance | One proof for many things |
+| Group | One table that fits the clock and the dance | One proof for many things |
 | Isomorphism | Two plates that turn together | Turning times into plus and back |
-| Nothing beside nothing | Hour 0 beside stone 1 | Finding the right position |
-| Cyclic group | One clock for the dials of 5 and 10 | Knowing one means knowing all |
+| The one that changes nothing | Hour 0 beside stone 1 | Finding the right position |
+| Cyclic group | One clock for the dials of 5 and 10 | Knowing one cyclic group means knowing all of the same size |
 | Units of 8 | Two light switches | Four things need not be a clock |
-| Groups in a field | Twelve corners on a circle | Why each prime dial has a sweeper |
+| Rings in a clock | Six rings for the six divisors of 12 | One head count for all cyclic groups |
 
 ## Think about it
 
@@ -154,10 +157,10 @@ $\mathbb Z/n\mathbb Z$ is the dial with $n$ stones, and the small cross marks th
 
 ## History notes
 
-**A definition that came too early.** In 1854 Arthur Cayley wrote two papers in which a group is simply a set of things with a multiplication, given by a table, and nobody has to say what the things are. This was far ahead of its time, and it made little impression. Cayley came back to it in 1878 with four papers, and by then the time was ripe for it. The school had the same trouble on a small scale: the right position of the plates was in the lock already on the evening with the butter, and only now did somebody ask what it means.
+**A definition that came too early.** In 1854 Arthur Cayley wrote two papers in which a group is simply a set of things with a multiplication, given by a table, and nobody has to say what the things are. This was far ahead of its time, and it made little impression. Cayley came back to it in 1878 with four papers, and by then the time was ripe for it.
 
 *Source: J. J. O'Connor and E. F. Robertson, "The development of group theory", MacTutor History of Mathematics Archive.*
 
-**When the clock got its name.** The groups were older than the word for them. The collection "Earliest Known Uses of Some of the Words of Mathematics" finds "cyclical group" in a text by Cayley from 1891, and "cyclic group" in a book by J. Harkness and F. Morley from 1898. The word comes from the Greek word for a circle. Gauss had worked with powers of a primitive root almost a hundred years before that, and had no need of the word. One can go around a yard for a long time before somebody writes on the gate what one is doing there.
+**When the clock got its name.** The groups were older than the word for them. The collection "Earliest Known Uses of Some of the Words of Mathematics" finds "cyclical group" in a text by Cayley from 1891, and "cyclic group" in a book by J. Harkness and F. Morley from 1898. The word comes from the Greek word for a circle. Gauss had worked with powers of a primitive root almost a hundred years before that, and had no need of the word.
 
 *Source: "Earliest Known Uses of Some of the Words of Mathematics (C)", MacTutor History of Mathematics Archive.*

@@ -46,7 +46,7 @@ The dance is the same in each tale. A dancer has one number on the back. The dan
 | 2.8 | The index is a map that turns times into plus, both ways. 1 goes to 0 | Equal numbers belong together | Oliver puts 1 beside 1 |
 | 2.8 | All cyclic groups of the same size are the same clock | One must learn each dial anew | The dials of 5 and of 10 on one clock with four hours |
 | 2.8 | The units modulo 8 are two switches and not a clock | Four things always make a clock with four hours | Two light switches |
-| 2.8 | A clock has one ring for each divisor. In a field each finite group of nonzero numbers is a clock | The complex numbers are another story | The twelve corners on a circle |
+| 2.8 | A clock has one ring for each divisor, and one head count is enough for all cyclic groups | One must count anew on each dial | Six rings in the clock with twelve hours |
 | 2.9 | The chapter with the hands: guess and dance, deal cards, wind a thread | More cards need more shuffles | The yard after the feast |
 
 ## Things that agree in the chapter
