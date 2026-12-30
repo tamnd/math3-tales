@@ -17,10 +17,10 @@ TEXT = {
                 'The old lady with slippers and a row of other people with the same slippers, and more behind them',
                 'A shop window with straight, round and egg-shaped rulers and a glass case with a ruler without marks, and Oliver in front of it']),
     'vi': dict(
-        first='Thảm theo ngọn đèn sáng đầu tiên', sleeper='Thảm của ông Ngủ', read='bác đưa thư đọc', spare='cất lại vào tủ', cuts=['chưa đọc', '0', '0, 1', '0, 1, 1'], cm='cm',
+        first='Thảm theo ngọn đèn sáng đầu tiên', sleeper='Thảm của người ngủ', read='bác đưa thư đọc', spare='cất lại vào tủ', cuts=['chưa đọc', '0', '0, 1', '0, 1, 1'], cm='cm',
         cup='chén', lady='bà cụ',
         neighbours='và vô hạn người khác', shop='BÁN THƯỚC',
-        titles=['Tám cánh cửa, cửa 1 đến 4 mở và đèn tắt. Bên dưới, thảm 1 đến 4 được tô màu, thảm 5 đến 8 chỉ có viền, dưới cùng là thảm của ông Ngủ',
+        titles=['Tám cánh cửa, cửa 1 đến 4 mở và đèn tắt. Bên dưới, thảm 1 đến 4 được tô màu, thảm 5 đến 8 chỉ có viền, dưới cùng là thảm của người ngủ',
                 'Bốn dải giấy xếp từ trên xuống. Mỗi lần giữ lại một phần ba, từ 27 xuống 9, 3 rồi 1 xăng ti mét',
                 'Một cái cây mọc từ trái sang phải qua bảy chiếc chén. Phần lớn các nhánh dừng ở dấu chéo, hai nhánh đi tiếp',
                 'Bà cụ đi đôi dép mới, bên cạnh là một hàng người đi đôi dép giống hệt, phía sau còn nhiều người nữa',

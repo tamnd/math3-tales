@@ -27,7 +27,7 @@ The question of the chapter: does a palace with infinitely many rooms still fit 
 | 9.3 | Alexander's subbase lemma and the second proof | All rugs must be tested | Rugs that name one door each, and a place that they miss in each room |
 | 9.3 | Kelley: the theorem gives the axiom back. One adds one point to each room | The theorem is weaker than the axiom | A card "sold out" in each box |
 | 9.3 | The price list: nothing for finitely many rooms, the ultrafilter lemma for Hausdorff rooms, the full axiom for all | There is one price | Bernard's bill |
-| 9.4 Uses | A colouring, a function and a row of answers are addresses in a palace | A palace is only a building | A carpet without a last tile |
+| 9.4 Uses | A colouring, a function and a row of answers are addresses in a palace | A palace is only a building | A floor without a last tile |
 | 9.4 | De Bruijn and Erdős: if each finite part can be coloured with $k$ colours, the whole can | One can glue the finite colourings together | Each morning a longer piece, and each time with other colours |
 | 9.4 | The same with rules that look at finitely many places. This is compactness in logic | Rules that agree in finite groups always agree | A rule book for lamps |
 | 9.4 | It fails if the rooms are not compact | The number of colours does not matter | "Say a number greater than 1, greater than 2, and so on" |
@@ -46,7 +46,7 @@ The question of the chapter: does a palace with infinitely many rooms still fit 
 | 9.1 | An envelope that has no place for the stamp | Bernard must pack the palace, because the residents want to go to the sea | How do you find a resident whose address nobody has read to the end? |
 | 9.2 | A voice in the speaking tube | A keeper of the keys who talks in limericks and has three keys | Who chooses in infinitely many foggy rooms? |
 | 9.3 | A parcel of socks | Nobody can say which sock | What can one do with a theorem that cost so much? |
-| 9.4 | A carpet that is laid again each morning | The rule book that has no first mistake | What does one do with a road that does not fit into the suitcase? |
+| 9.4 | A floor that is laid again each morning | The rule book that has no first mistake | What does one do with a road that does not fit into the suitcase? |
 | 9.5 | Two travellers who go apart and meet | The end of the road is asked if it is even | Try it on the kitchen table |
 | Workshop | The last evening in the palace | Lamps, a strip of paper, cups with beans | Which worlds can be measured after all? |
 

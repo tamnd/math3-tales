@@ -72,7 +72,7 @@ A floor that lies in $C_F$ for the tiles 1 and 4 may be a dead end. A floor that
 
 First, the rooms have to be compact. Alice was asked to name a whole number, with these rules: it is greater than 1, it is greater than 2, it is greater than 3, and so on without end. She can keep any ten of the rules, and any million. She cannot keep them all. There is only one door here, but behind it are all whole numbers, each with a patch to itself, and this room does not go into a suitcase.
 
-Second, each rule may look at finitely many doors only. In the palace of lamps, let rule 0 say *somewhere a lamp burns*, and let rule $n$ say *door $n$ is dark*. If only finitely many of the rules are read out, one lamp behind a door that is not named keeps them all. The whole list cannot be kept. The rooms are compact, but rule 0 is a rule for somebody who reads infinitely many lines. The set of those who keep it is not closed. The sleeper breaks the rule, and in every district round the sleeper there are people who keep it.
+Second, each rule may look at finitely many doors only. In the palace of lamps, let rule 0 say *somewhere a lamp burns*, and let rule $n$ say *door $n$ is dark*. If only finitely many of the rules are read out, one lamp behind a door that is not named keeps them all. The whole list cannot be kept. The rooms are compact, but rule 0 is a rule for somebody who reads infinitely many lines. The set of those who keep it is not closed. The sleeper, resident $0000\dots$, breaks the rule, and in every district round him there are people who keep it.
 
 ## The rule book
 

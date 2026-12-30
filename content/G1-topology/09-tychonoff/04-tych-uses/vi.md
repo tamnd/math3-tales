@@ -71,7 +71,7 @@ Một sàn chỉ thuộc $C_F$ ứng với viên 1 và viên 4 thì có thể l�
 
 Thứ nhất, các căn phòng phải compact. Người ta bảo Alice nói ra một số nguyên dương, với những luật sau: số ấy lớn hơn 1, số ấy lớn hơn 2, số ấy lớn hơn 3, cứ thế không dứt. Lấy mười luật bất kỳ thì cô theo được, một triệu luật cô cũng theo được. Nhưng tất cả thì không. Ở đây chỉ có một cửa, song sau cửa là mọi số nguyên dương, mỗi số có riêng một mảnh mở, và căn phòng ấy không vào được vali.
 
-Thứ hai, mỗi luật chỉ được nhìn vào hữu hạn cửa. Trong cung điện của những ngọn đèn, cho luật 0 là *có ít nhất một ngọn đèn sáng*, còn luật $n$ là *đèn ở cửa $n$ tắt*. Nếu chỉ đọc lên hữu hạn luật thì thắp một ngọn đèn ở một cửa không ai nhắc đến là theo được hết. Còn cả danh sách thì không ai theo nổi. Phòng nào cũng compact, nhưng luật 0 là luật dành cho người đọc vô hạn dòng. Tập những người theo luật ấy không đóng. Ông Ngủ phạm luật, vậy mà trong khu nào quanh ông Ngủ cũng có người theo đúng luật.
+Thứ hai, mỗi luật chỉ được nhìn vào hữu hạn cửa. Trong cung điện của những ngọn đèn, cho luật 0 là *có ít nhất một ngọn đèn sáng*, còn luật $n$ là *đèn ở cửa $n$ tắt*. Nếu chỉ đọc lên hữu hạn luật thì thắp một ngọn đèn ở một cửa không ai nhắc đến là theo được hết. Còn cả danh sách thì không ai theo nổi. Phòng nào cũng compact, nhưng luật 0 là luật dành cho người đọc vô hạn dòng. Tập những người theo luật ấy không đóng. Người ngủ, tức cư dân $0000\dots$, phạm luật, vậy mà trong khu nào quanh ông cũng có người theo đúng luật.
 
 ## Cuốn sổ luật
 

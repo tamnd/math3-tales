@@ -103,10 +103,10 @@ Ta lấy một giọng nói đáp "có" cho mọi điều đúng kể từ một
 | | Bản của bác đưa thư | Bản của Oliver |
 |---|---|---|
 | Sau mỗi cửa, giọng nói dồn về | "tắt" | "tắt" |
-| Địa chỉ duy nhất phải xét | ông Ngủ $0000\dots$ | ông Ngủ $0000\dots$ |
-| Những khu nhỏ nhất quanh địa chỉ ấy | cửa 1 đến cửa $n$ tắt, còn lại tùy ý | chỉ một mình ông Ngủ |
+| Địa chỉ duy nhất phải xét | người ngủ $0000\dots$ | người ngủ $0000\dots$ |
+| Những khu nhỏ nhất quanh địa chỉ ấy | cửa 1 đến cửa $n$ tắt, còn lại tùy ý | chỉ một mình người ngủ |
 | Giọng nói có nhận những khu ấy không? | có, với mọi $n$ | không |
-| Vậy giọng nói dồn về | ông Ngủ | không đâu cả |
+| Vậy giọng nói dồn về | người ngủ | không đâu cả |
 
 Trên bản của Oliver, giọng nói có giới hạn trong từng phòng mà không có giới hạn trong cung điện, nên cung điện ấy không compact. Đến đây ta lại thấy hai chữ "hữu hạn" trong luật của bác đưa thư được việc đến thế nào.
 

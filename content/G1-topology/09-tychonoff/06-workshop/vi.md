@@ -15,16 +15,16 @@ Tám thì còn xa mới tới vô hạn. Nhưng bác đưa thư có bao giờ đ
 
 ### Thí nghiệm thứ nhất: đọc thêm một dòng thì tốn bao nhiêu
 
-Xếp tám cái chén thành một hàng. Đó là cửa 1 đến cửa 8, phần hành lang còn lại bạn phải tự hình dung. Một hạt đậu trong chén là một ngọn đèn sáng. Lúc này chén nào cũng trống, vậy đây là địa chỉ của ông Ngủ.
+Xếp tám cái chén thành một hàng. Đó là cửa 1 đến cửa 8, phần hành lang còn lại bạn phải tự hình dung. Một hạt đậu trong chén là một ngọn đèn sáng. Lúc này chén nào cũng trống, vậy đây là địa chỉ của người ngủ.
 
-Thảm 1 dành cho những ai có ngọn đèn sáng đầu tiên ở cửa 1, thảm 2 cho những ai có ngọn đèn sáng đầu tiên ở cửa 2, cứ thế, giống như trong truyện đầu tiên. Ông Ngủ có một tấm riêng. Bác đưa thư quyết định tấm ấy hỏi ở những cửa nào, và ở những cửa đó đèn phải tắt. Khi ấy còn cần đến những tấm nào trong các tấm kia?
+Thảm 1 dành cho những ai có ngọn đèn sáng đầu tiên ở cửa 1, thảm 2 cho những ai có ngọn đèn sáng đầu tiên ở cửa 2, cứ thế, giống như trong truyện đầu tiên. Người ngủ có một tấm riêng. Bác đưa thư quyết định tấm ấy hỏi ở những cửa nào, và ở những cửa đó đèn phải tắt. Khi ấy còn cần đến những tấm nào trong các tấm kia?
 
 Hãy đoán trước rồi hẵng thử. Bác đưa thư muốn đọc đúng ba cửa. Ba cửa nào thì tốn ít thảm, ba cửa nào thì tốn nhiều?
 
 ::: {.play #address-book}
-![Hình 1. Bác đưa thư đọc cửa 1 đến cửa 4. Ai tắt đèn ở cả bốn cửa ấy đều đứng được trên thảm của ông Ngủ, còn các tấm 1 đến 4 vẫn phải giữ.](figs/01-vi.svg)
+![Hình 1. Bác đưa thư đọc cửa 1 đến cửa 4. Ai tắt đèn ở cả bốn cửa ấy đều đứng được trên thảm của người ngủ, còn các tấm 1 đến 4 vẫn phải giữ.](figs/01-vi.svg)
 
-Làm trên giấy: hãy úp những cái chén mà bác đưa thư đọc. Tấm thảm $n$ cất đi được nếu tất cả những người đứng trên đó cũng có chỗ trên thảm của ông Ngủ, tức là khi bác không đọc cửa nào từ cửa $n$ trở đi. Đọc cửa 1 đến cửa 4 thì cần năm tấm. Chỉ đọc mỗi cửa 4 cũng cần năm tấm. Cửa 1, 2 và 3 tốn bốn tấm, cửa 1, 3 và 7 tốn tám tấm, còn riêng cửa 8 đã tốn chín tấm. Không đọc gì thì một tấm là đủ. Theo bản của Oliver, thảm của ông Ngủ hỏi mọi cửa cùng một lúc, không cất được tấm nào, và phải cần vô hạn tấm.
+Làm trên giấy: hãy úp những cái chén mà bác đưa thư đọc. Tấm thảm $n$ cất đi được nếu tất cả những người đứng trên đó cũng có chỗ trên thảm của người ngủ, tức là khi bác không đọc cửa nào từ cửa $n$ trở đi. Đọc cửa 1 đến cửa 4 thì cần năm tấm. Chỉ đọc mỗi cửa 4 cũng cần năm tấm. Cửa 1, 2 và 3 tốn bốn tấm, cửa 1, 3 và 7 tốn tám tấm, còn riêng cửa 8 đã tốn chín tấm. Không đọc gì thì một tấm là đủ. Theo bản của Oliver, thảm của người ngủ hỏi mọi cửa cùng một lúc, không cất được tấm nào, và phải cần vô hạn tấm.
 :::
 
 Bác đưa thư đọc nhiều hay ít cửa không quan trọng. Chỉ có cửa cuối cùng là đáng kể: nếu cửa ấy mang số $n$ thì cần $n+1$ tấm thảm. Ba cửa rẻ nhất là 1, 2 và 3. Số thảm lúc nào cũng hữu hạn, vì trong hữu hạn cánh cửa thì phải có một cửa cuối cùng. Trong bản của Oliver không có cửa cuối cùng, và hai tòa cung điện khác nhau chỉ ở chỗ ấy.
@@ -73,7 +73,7 @@ Qua chén 7 thì dễ rồi, có thể đi tiếp mãi, chẳng hạn *trống, 
 ## Câu đố
 
 1. Những cung điện nào sau đây vào được vali của ông Bernard? (a) Một nghìn cửa, sau mỗi cửa là một sợi dây có đủ hai đầu. (b) Hai mươi cửa, sau mỗi cửa là một ngọn đèn, theo bản của Oliver. (c) Vô hạn cửa, sau mỗi cửa là tất cả các số nguyên, mỗi số tự nó là một tập mở. (d) Giống (c), nhưng có thêm một căn phòng rỗng.
-2. Bác đưa thư đọc cửa 2 và cửa 6 trong địa chỉ của ông Ngủ. Cần bao nhiêu tấm thảm? Hãy kể ra một cư dân đứng trên thảm của ông Ngủ mà đèn ở cửa 1 lại sáng.
+2. Bác đưa thư đọc cửa 2 và cửa 6 trong địa chỉ của người ngủ. Cần bao nhiêu tấm thảm? Hãy kể ra một cư dân đứng trên thảm của người ngủ mà đèn ở cửa 1 lại sáng.
 3. Một cung điện tí hon có ba cửa, sau mỗi cửa một ngọn đèn. Có bao nhiêu cư dân? Theo bản của bác đưa thư thì có bao nhiêu tập mở, theo bản của Oliver thì bao nhiêu?
 4. Sau mỗi cửa trong vô hạn cánh cửa có một gói quà, và bạn muốn lấy từ mỗi gói một món. Với loại gói nào thì bạn có quy tắc để chọn? (a) Một đôi găng tay, một chiếc trái, một chiếc phải. (b) Hai cái thìa không ai phân biệt được. (c) Ba quyển sách dày mỏng khác nhau.
 5. Một giọng nói đáp có với câu *đèn ở cửa 1 có sáng không?* và đáp không với câu *đèn ở cửa 1 và cửa 2 có cùng sáng không?* Hỏi *đèn ở cửa 2 có tắt không?* thì giọng nói đáp gì?

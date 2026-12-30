@@ -58,9 +58,9 @@ Oliver bảo thế này thì khu gì, thế này là nửa tòa cung điện r�
 
 Giờ thì trải thảm. Đứng trên tấm thảm 1 là những cư dân có ngọn đèn sáng đầu tiên ở cửa 1. Trên tấm thảm 2 là những người có ngọn đèn sáng đầu tiên ở cửa 2, cứ thế, mỗi cửa một tấm. Muốn biết mình có thuộc tấm thảm 5 hay không, bạn chỉ phải đọc năm dòng địa chỉ. Vậy những tấm thảm này mở trên cả hai bản thiết kế.
 
-Chỉ còn đúng một người đứng chân trần. Đó là người mà đèn trong phòng nào cũng tắt, $0000\dots$ Ta cứ gọi người ấy là ông Ngủ. Ông Ngủ cần thêm một tấm thảm, và đến đây hai bản thiết kế rẽ sang hai ngả.
+Chỉ còn đúng một người đứng chân trần. Đó là ông cư dân mà đèn trong phòng nào cũng tắt, $0000\dots$ Ta cứ gọi ông là người ngủ. Người ngủ cần thêm một tấm thảm, và đến đây hai bản thiết kế rẽ sang hai ngả.
 
-Theo luật của bác đưa thư, tấm thảm dành cho ông Ngủ phải chứa trọn một khu quanh ông, chẳng hạn: *đèn ở các cửa 1 đến 4 đều tắt, còn ở mọi cửa khác thế nào cũng được.* Nhưng thế thì ông đâu có đứng một mình. Ai có ngọn đèn sáng đầu tiên ở sau cửa 4 cũng đứng cả trên đó. Vậy là tấm thảm 5 cất được vào tủ, tấm 6 cũng thế, tấm 7 cũng thế, và mọi tấm sau nữa.
+Theo luật của bác đưa thư, tấm thảm dành cho người ngủ phải chứa trọn một khu quanh ông, chẳng hạn: *đèn ở các cửa 1 đến 4 đều tắt, còn ở mọi cửa khác thế nào cũng được.* Nhưng thế thì ông đâu có đứng một mình. Ai có ngọn đèn sáng đầu tiên ở sau cửa 4 cũng đứng cả trên đó. Vậy là tấm thảm 5 cất được vào tủ, tấm 6 cũng thế, tấm 7 cũng thế, và mọi tấm sau nữa.
 
 | Thảm | Ai đứng trên đó | Ví dụ |
 |---|---|---|
@@ -68,15 +68,15 @@ Theo luật của bác đưa thư, tấm thảm dành cho ông Ngủ phải ch�
 | 2 | tắt, rồi sáng | $0110\dots$ |
 | 3 | tắt, tắt, rồi sáng | $0010\dots$ |
 | 4 | ba lần tắt, rồi sáng | $0001\dots$ |
-| của ông Ngủ | cửa 1 đến cửa 4 đều tắt | $0000\,1\dots$ và $0000\,0\dots$ |
+| của người ngủ | cửa 1 đến cửa 4 đều tắt | $0000\,1\dots$ và $0000\,0\dots$ |
 
 Còn lại năm tấm, và năm tấm phủ kín mọi người. Nếu bác đưa thư đọc tới nghìn dòng rồi mới xỏ găng thì cần $1001$ tấm. Đống thảm ấy cao lắm, nhưng vẫn hữu hạn, vì rồi bác cũng phải thôi đọc.
 
-![Hình 3. Bản thiết kế của bác đưa thư. Thảm của ông Ngủ chứa luôn mọi người có bốn ngọn đèn đầu đều tắt, nên từ tấm số 5 trở đi không cần nữa.](figs/03-vi.svg)
+![Hình 3. Bản thiết kế của bác đưa thư. Thảm của người ngủ chứa luôn mọi người có bốn ngọn đèn đầu đều tắt, nên từ tấm số 5 trở đi không cần nữa.](figs/03-vi.svg)
 
-Theo luật của Oliver thì được phép nói: *cửa 1 tắt, cửa 2 tắt, cửa 3 tắt, và mọi cửa khác đều tắt.* Đó là một khu hẳn hoi, và trong khu ấy chỉ có mỗi ông Ngủ. Bây giờ bạn thử bỏ tấm thảm 100 đi. Những ai có ngọn đèn sáng đầu tiên ở cửa 100 lập tức phải đứng trên sàn lạnh, vì không tấm nào khác có họ. Bỏ tấm nào cũng vậy. Không tấm nào thừa, thành ra phải cần đến vô hạn tấm.
+Theo luật của Oliver thì được phép nói: *cửa 1 tắt, cửa 2 tắt, cửa 3 tắt, và mọi cửa khác đều tắt.* Đó là một khu hẳn hoi, và trong khu ấy chỉ có mỗi người ngủ. Bây giờ bạn thử bỏ tấm thảm 100 đi. Những ai có ngọn đèn sáng đầu tiên ở cửa 100 lập tức phải đứng trên sàn lạnh, vì không tấm nào khác có họ. Bỏ tấm nào cũng vậy. Không tấm nào thừa, thành ra phải cần đến vô hạn tấm.
 
-![Hình 4. Bản thiết kế của Oliver. Ông Ngủ có một tấm thảm riêng, và mọi tấm khác đều phải giữ lại.](figs/04-vi.svg)
+![Hình 4. Bản thiết kế của Oliver. Người ngủ có một tấm thảm riêng, và mọi tấm khác đều phải giữ lại.](figs/04-vi.svg)
 
 Thế là cung điện thứ hai không vào được vali, dù phòng nào của cung điện ấy cũng vào được. Còn với cung điện thứ nhất, ta mới thử có một cách phủ, trong khi compact nghĩa là *mọi* cách phủ đều phải qua được. Quả là đều qua được. Đó là **định lý Tychonoff**: tích của các căn phòng compact, với tô pô tích, là compact, dù chỉ có hai cánh cửa hay có vô hạn cánh cửa. Vì sao không cách phủ nào làm khó được cung điện thì phải kể thành một truyện riêng, truyện ngay sau đây.
 
@@ -150,12 +150,12 @@ Dấu $\prod$ là chữ P hoa của tiếng Hy Lạp, viết tắt cho "tích" (
 | Tích | Bà cụ có một chỗ trong mọi căn phòng | Gộp nhiều thế giới làm một |
 | Tô pô tích | Bác đưa thư thôi đọc giữa chừng | Nói ai là hàng xóm chỉ bằng hữu hạn câu hỏi |
 | Định lý Tychonoff | Năm tấm thảm, và một tủ đầy thảm thừa | Có tính compact cho tích lớn tùy ý |
-| Tô pô hộp | Tấm thảm chỉ có mỗi ông Ngủ | Nhắc ta rằng thêm tập mở có thể làm hỏng không gian |
+| Tô pô hộp | Tấm thảm chỉ có mỗi người ngủ | Nhắc ta rằng thêm tập mở có thể làm hỏng không gian |
 | Tích hữu hạn | Hành lang bớt một cửa vẫn dài như cũ | Cho thấy vì sao đi từng bước là chưa đủ |
 
 ## Thử nghĩ xem
 
-1. Bác đưa thư chỉ đọc mỗi cửa 4 trong địa chỉ của ông Ngủ và thấy đèn tắt. Vậy thảm của ông Ngủ là *cửa 4 tắt, còn lại thế nào cũng được.* Trong các tấm thảm kia, những tấm nào vẫn phải giữ?
+1. Bác đưa thư chỉ đọc mỗi cửa 4 trong địa chỉ của người ngủ và thấy đèn tắt. Vậy thảm của người ngủ là *cửa 4 tắt, còn lại thế nào cũng được.* Trong các tấm thảm kia, những tấm nào vẫn phải giữ?
 2. Sau một cánh cửa của cung điện có một sợi dây bị mất cả hai đầu mút, tức là một phòng không compact. Sau mọi cửa khác đều là đèn. Cung điện ấy có thể compact không?
 3. Xét tập các cư dân có đèn sáng sau ít nhất một cánh cửa. Theo luật của bác đưa thư, tập ấy có mở không? Có đóng không?
 
@@ -164,7 +164,7 @@ Dấu $\prod$ là chữ P hoa của tiếng Hy Lạp, viết tắt cho "tích" (
 
 2. Không. Hãy lấy một cách phủ của căn phòng hỏng mà không phần hữu hạn nào đủ kín, rồi biến mỗi mảnh phủ thành tấm thảm *ở cửa hỏng thì nằm trong mảnh này, còn lại thế nào cũng được.* Hữu hạn tấm thảm như thế luôn để hở một chỗ trong căn phòng hỏng, nên cũng để hở vài cư dân.
 
-3. Tập ấy mở, vì chính là các tấm thảm 1, 2, 3 và mọi tấm sau nữa gộp lại. Tập ấy không đóng, vì người còn lại bên ngoài là ông Ngủ, mà quanh ông Ngủ khu nào cũng có người có đèn sáng.
+3. Tập ấy mở, vì chính là các tấm thảm 1, 2, 3 và mọi tấm sau nữa gộp lại. Tập ấy không đóng, vì người còn lại bên ngoài là người ngủ, mà quanh người ngủ khu nào cũng có người có đèn sáng.
 :::
 
 ## Ghi chú lịch sử

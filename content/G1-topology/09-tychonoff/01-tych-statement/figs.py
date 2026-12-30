@@ -20,7 +20,7 @@ TEXT = {
                 'Six steps from the address to the theorem of Tychonoff']),
     'vi': dict(
         door='cửa', every='cứ thế mãi', half='½', three='ba giờ', bed='giường', chair='ghế', top='đỉnh', end='0',
-        any='tùy ý', isopen='mép nét đứt: không thuộc tập', rug='thảm', sleeper='thảm của ông Ngủ', away='không cần nữa', keep='phải giữ', dots='cứ thế mãi, không có tấm cuối',
+        any='tùy ý', isopen='mép nét đứt: không thuộc tập', rug='thảm', sleeper='thảm của người ngủ', away='không cần nữa', keep='phải giữ', dots='cứ thế mãi, không có tấm cuối',
         below=['dưới 1', 'dưới ½', 'dưới ⅓', 'dưới ¼', 'dưới ⅕'], walker='người đi dạo, ở 0,3', outside='ở ngoài', inside='ở trong',
         whole='cung điện', first='cửa 1', rest='phần còn lại: lại đúng hành lang ấy',
         road=[('Địa chỉ', 'mỗi phòng một chỗ'), ('Khu', 'chỉ hỏi hữu hạn cửa'), ('Những ngọn đèn', 'năm tấm thảm là đủ'),
