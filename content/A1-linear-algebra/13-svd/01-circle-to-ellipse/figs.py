@@ -9,13 +9,13 @@ DOUBLE = ((2, 0), (0, 2))
 TEXT = {
     'en': dict(
         disc='The disc', before='In', after='Out', half1='half the length', half2='half the width', turned='turned by', right='right angle', narrow='too narrow',
-        wide='too wide', eigen='eigenvectors: they keep their line', axes='axes of the ellipse', longest='longest arrow', all3='three singular values', two='2 and 0',
+        wide='too wide', eigen='eigenvectors: they keep their line', long='long half axis', short='short half axis', names=('wide', 'leaning', 'twice as large', 'flat: (0, 1) goes to 0'), all3='three singular values', two='2 and 0',
         machine='Machine', table='Squared lengths', eig='Its eigenvalues', sing='Singular values', roots='roots', lines='singular values', ball='ball', ell='ellipsoid',
         first='first arm', second='second arm', cols='columns with columns', sym='symmetric',
         shed='In the shed', paper='On paper', r=[('A cross on a disc', 'two arms, right angle'), ('Turn it', 'a little each time'), ('It stays a cross', 'too narrow, right, too wide')],
         q=[('Table of the machine', 'four numbers'), ('Squared lengths', 'symmetric table'), ('Eigenvalues', '45 and 5, take the roots')], end='Singular values', endline='6.71 and 2.24',
         titles=['A disc of radius 1, and what four machines make of it: a wide ellipse, a leaning ellipse, a larger disc and a line',
-                'A round loaf with two arrows at a right angle, and the long narrow loaf that comes out with two arrows of length 5 close together',
+                'A round loaf with two arrows at a right angle, and the long loaf that comes out, with two arrows of length 5 close together',
                 'Three crosses go in, turned by 0, 45 and 90 degrees. They come out with 36.9, 90 and 143.1 degrees between the arms',
                 'The arms v1 and v2 of a disc go to the long and the short half axis of an ellipse',
                 'An ellipse with its two axes, and two other lines on which the eigenvectors lie',
@@ -24,13 +24,13 @@ TEXT = {
                 'Two roads lead to the singular values: turning a cross, or the symmetric table and its eigenvalues']),
     'vi': dict(
         disc='Hình tròn', before='Đi vào', after='Đi ra', half1='nửa chiều dài', half2='nửa chiều rộng', turned='xoay', right='góc vuông', narrow='quá hẹp',
-        wide='quá rộng', eigen='vector riêng: giữ đường thẳng', axes='trục của elip', longest='mũi tên dài nhất', all3='ba giá trị kỳ dị', two='2 và 0',
+        wide='quá rộng', eigen='vector riêng: giữ đường thẳng', long='nửa trục dài', short='nửa trục ngắn', names=('rộng gấp ba', 'ngả sang phải', 'to gấp đôi', 'xẹp: (0; 1) thành 0'), all3='ba giá trị kỳ dị', two='2 và 0',
         machine='Cỗ máy', table='Bình phương độ dài', eig='Trị riêng', sing='Giá trị kỳ dị', roots='lấy căn', lines='giá trị kỳ dị', ball='quả cầu', ell='elipxoit',
         first='cánh thứ nhất', second='cánh thứ hai', cols='cột nhân cột', sym='đối xứng',
         shed='Trong nhà kho', paper='Trên giấy', r=[('Chữ thập trên bìa', 'hai cánh vuông góc'), ('Xoay dần', 'mỗi lần một chút'), ('Vẫn là chữ thập', 'hẹp, vuông, rồi rộng')],
         q=[('Bảng của cỗ máy', 'bốn con số'), ('Bình phương độ dài', 'bảng đối xứng'), ('Trị riêng', '45 và 5, rồi lấy căn')], end='Giá trị kỳ dị', endline='6,71 và 2,24',
         titles=['Hình tròn bán kính 1 và bốn hình mà bốn cỗ máy làm ra: elip nằm ngang, elip ngả sang phải, hình tròn lớn hơn và một đoạn thẳng',
-                'Ổ bánh tròn có hai mũi tên vuông góc, và ổ bánh dài hẹp chui ra với hai mũi tên dài 5 nằm sát nhau',
+                'Ổ bánh tròn có hai mũi tên vuông góc, và ổ bánh dài chui ra, có hai mũi tên dài 5 nằm sát nhau',
                 'Ba chữ thập đi vào, xoay 0, 45 và 90 độ. Khi đi ra, góc giữa hai cánh là 36,9, 90 và 143,1 độ',
                 'Hai cánh v1 và v2 của hình tròn biến thành nửa trục dài và nửa trục ngắn của elip',
                 'Một elip cùng hai trục của nó, và hai đường thẳng khác chứa các vector riêng',
@@ -63,7 +63,7 @@ def plate(s, m, x, y):
 
 def machines(t, num):
     s, u = Sheet(700, 460), 36
-    for m, x, y in ((ONE, 80, 100), (WIDE, 280, 100), (SLANT, 560, 100), (DOUBLE, 230, 300), (FLAT, 500, 300)):
+    for m, x, y in ((ONE, 80, 100), (WIDE, 280, 100), (SLANT, 530, 100), (DOUBLE, 230, 300), (FLAT, 500, 300)):
         blob(s, m, x, y, u, SAND, INK)
         for p in ((1, 0), (0, 1)):
             q = go(m, p)
@@ -73,6 +73,9 @@ def machines(t, num):
             s.text(x, 182, t['disc'], bold=True)
         else:
             plate(s, m, x, 156 if y == 100 else 382)
+            s.text(x + 44, 184 if y == 100 else 410, t['names'][(WIDE, SLANT, DOUBLE, FLAT).index(m)], at='start', size=15)
+        if m == FLAT:
+            s.dot(x, y, BLUE, 5)
     for x, y, c, w in ((30, 300, ORANGE, '(1, 0)'), (30, 326, BLUE, '(0, 1)')):
         s.arrow(x, y, x + 30, y, c, 3)
         s.text(x + 40, y + 5, w.replace(',', ';') if num(.5) == '0,5' else w, at='start', size=15)
@@ -176,15 +179,12 @@ def famous(t, num):
     square(s, go(A, a), go(A, b), cx, y)
     s.text(cx - 100, y - 172, '(1, −2)' if num(.5) == '0.5' else '(1; −2)', at='end', size=15)
     s.text(cx - 12, y - 176, '(0, 1)' if num(.5) == '0.5' else '(0; 1)', at='end', size=15)
-    for k, (c, w, d) in enumerate(((GREY, t['eigen'], '8 6'), (ORANGE, f"{t['longest']}: {num(S1, 2)}", ''), (BLUE, f"{t['axes']}: {num(S1, 2)}; {num(S2, 2)}", ''))):
+    for k, (c, w, d) in enumerate(((GREY, t['eigen'], '8 6'), (ORANGE, f"{t['long']}: {num(S1, 2)}", ''), (BLUE, f"{t['short']}: {num(S2, 2)}", ''))):
         yy = 180 + 36 * k
         if k == 0:
             s.line(385, yy, 420, yy, c, 2.5, d)
-        elif k == 1:
-            s.arrow(385, yy, 420, yy, c, 4)
         else:
-            s.arrow(385, yy - 5, 420, yy - 5, ORANGE, 4)
-            s.arrow(385, yy + 9, 412, yy + 9, BLUE, 4)
+            s.arrow(385, yy, 420, yy, c, 4)
         s.text(432, yy + 5, w, at='start', size=15)
     return s
 

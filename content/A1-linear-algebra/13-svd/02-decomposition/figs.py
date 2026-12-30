@@ -13,7 +13,7 @@ TEXT = {
         comma=', ', first='First', second='Second', last='Last', turns='turns', pulls='stretches', left='to the left', right='to the right',
         biscuit='The biscuit', old='The lunch machine', lazy="Oliver's two machines", stage=['Goes in', 'After the first turn', 'After the stretch', 'After the last turn'],
         inn='the arrow goes in here', order=['3. turn', '2. stretch', '1. turn'], table='on the table', room='in the room', full='Full', thin='Reduced', out='comes out', height='height',
-        nothing='multiplied by 0', road=[('The plate', 'the numbers of A'), ('Squared lengths', 'the table AᵀA'), ('V and Σ', 'its axes and the roots'),
+        nothing='multiplied by 0', zero='the number 0', two='After turn and stretch', road=[('The plate', 'the numbers of A'), ('Squared lengths', 'the table AᵀA'), ('V and Σ', 'its axes and the roots'),
                                          ('U', 'send v through, divide by σ'), ('Turn, stretch, turn', 'x meets Vᵀ first')],
         titles=['Three machines on wheels. The first turns 45 degrees to the right, the second stretches by 6.71 and 2.24, the last turns 71.6 degrees to the left',
                 'The special cross in four stages: slanted, straight, stretched, and turned to its place',
@@ -27,7 +27,7 @@ TEXT = {
         comma='; ', first='Máy đầu', second='Máy giữa', last='Máy cuối', turns='xoay', pulls='kéo', left='sang trái', right='sang phải',
         biscuit='Chiếc bánh quy', old='Cỗ máy cũ', lazy='Hai máy của Oliver', stage=['Đi vào', 'Sau máy đầu', 'Sau máy giữa', 'Sau máy cuối'],
         inn='mũi tên đi vào từ đây', order=['3. xoay', '2. kéo', '1. xoay'], table='trên mặt bàn', room='trong không gian', full='Đầy đủ', thin='Rút gọn', out='đi ra', height='độ cao',
-        nothing='bị nhân với 0', road=[('Tấm biển', 'các số của A'), ('Bình phương độ dài', 'bảng AᵀA'), ('V và Σ', 'trục và căn bậc hai'),
+        nothing='bị nhân với 0', zero='số 0', two='Sau khi xoay và kéo', road=[('Tấm biển', 'các số của A'), ('Bình phương độ dài', 'bảng AᵀA'), ('V và Σ', 'trục và căn bậc hai'),
                                        ('U', 'cho v qua máy, chia cho σ'), ('Xoay, kéo, xoay', 'x gặp Vᵀ trước tiên')],
         titles=['Ba cỗ máy trên bánh xe. Máy đầu xoay 45 độ sang phải, máy giữa kéo 6,71 và 2,24, máy cuối xoay 71,6 độ sang trái',
                 'Chữ thập đặc biệt qua bốn chặng: nghiêng, ngay ngắn, được kéo, và về đúng chỗ',
@@ -211,7 +211,7 @@ def room(t, num):
         s.arrow(cx - q[0] * u * .3, cy + q[1] * u * .3, cx + q[0] * u, cy - q[1] * u, GREY, 1.5, head=8)
     s.text(cx + 10, cy - 1.9 * u + 6, t['height'], at='start', size=14)
     shape(cx, cy, u, B, DOUGH, False)
-    for x, a, b in ((100, t['stage'][0], t['table']), (325, t['stage'][2], t['table']), (580, t['stage'][3], t['room'])):
+    for x, a, b in ((100, t['stage'][0], t['table']), (325, t['two'], t['table']), (580, t['stage'][3], t['room'])):
         s.text(x, 28, a, bold=True, size=15)
         s.text(x, 296, b, size=15)
     return s
@@ -229,7 +229,7 @@ def sizes(t, num):
 
     for y, name, full in ((26, 'full', True), (186, 'thin', False)):
         s.text(20, y + 54, t[name], at='start', bold=True)
-        block(140, y, B, colour=INK)
+        block(140, y, B, colour=VIOLET)
         s.text(236, y + 54, '=', size=22)
         block(270, y, UB if full else [r[:2] for r in UB], lambda i, j, f=full: f and j == 2)
         block(410, y, SB if full else SB[:2], lambda i, j, f=full: f and i == 2, ORANGE)
@@ -238,8 +238,9 @@ def sizes(t, num):
             s.text(x, y + 122, w, size=14)
     for x, w in ((172, 'B'), (319, 'U'), (442, 'Σ'), (548, 'Vᵀ')):
         s.text(x if x != 319 else 319, 18, w, bold=True)
-    s.rect(600, 34, 16, 16, GREY, r=3, opacity=.35)
-    s.text(690, 74, t['nothing'], at='end', size=14)
+    for k, (c, o, w) in enumerate(((GREY, .35, t['nothing']), (BLUE, .1, t['zero']))):
+        s.rect(546, 246 + 30 * k, 18, 18, c, r=3, opacity=o)
+        s.text(572, 260 + 30 * k, w, at='start', size=14)
     return s
 
 

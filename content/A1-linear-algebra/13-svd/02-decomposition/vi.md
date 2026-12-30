@@ -5,13 +5,13 @@ form: 2
 
 Cỗ máy thứ mười ba không nhét vừa nhà kho.
 
-Người ta đành để máy ngoài bãi cỏ ướt, tấm biển đồng úp vào tường. Phía sau, ngay giữa lối đi, là cỗ máy thứ mười bốn. Cỗ thứ mười lăm đang nằm trên xe bò, còn cách nhà giáo sư Abel một con dốc. Cả làng nghe tiếng mấy cỗ máy nên ai cũng muốn đặt một cái. Bác thợ bánh cần máy kéo bánh mì cho dài ra. Ông thợ may cần máy làm mọi thứ ngả sang trái. Mỗi người mang đến bốn con số của riêng mình, và cứ có bốn con số mới, giáo sư lại mua sắt về đóng một cỗ máy mới.
+Người ta đành để máy ngoài bãi cỏ ướt, tấm biển đồng úp vào tường. Phía sau, ngay giữa lối đi, là cỗ máy thứ mười bốn. Cỗ thứ mười lăm đang nằm trên xe bò, còn cách nhà giáo sư Abel một con dốc. Cả làng nghe tiếng mấy cỗ máy nên ai cũng muốn đặt một cái. Bác thợ bánh cần máy kéo bánh mì cho dài ra. Ông thợ may cần máy làm mọi thứ ngả sang phải. Sổ đặt hàng đã dài một nghìn mục, mục nào cũng có bốn con số riêng, mà xưa nay cứ thêm một tấm biển là giáo sư lại phải mua sắt về đóng thêm một cỗ máy.
 
 Cô bé Alice phải trèo qua cỗ thứ mười bốn mới vào được cửa. Trên bàn vẫn còn túi giấy đựng bánh hôm trước, ghi bốn thứ: chữ thập đi vào, chữ thập đi ra, và hai độ dài. Cô nhìn nhà kho, nhìn khu vườn, rồi nhìn chiếc xe bò đang leo dốc. Nếu biết bốn thứ ấy là biết hết về một cỗ máy thì cần gì đến một nghìn cỗ máy. Chỉ cần một thứ có thể chỉnh theo chữ thập nào cũng được, độ dài nào cũng được.
 
 ## Hai máy xoay, một máy kéo
 
-Ba người làm hết buổi sáng, và tháo dùng gần hết cỗ máy thứ mười ba. Cuối cùng, giữa nhà kho có ba cỗ máy nhỏ đứng trên bánh xe. Mỗi máy chỉ biết làm một việc, và cái hay nằm ở chính chỗ đó.
+Ba người làm hết buổi sáng, và tháo dùng gần hết cỗ máy thứ mười ba. Cuối cùng, giữa nhà kho có ba cỗ máy nhỏ đứng trên bánh xe. Mỗi máy chỉ biết làm một việc đơn giản.
 
 | Vị trí | Việc phải làm | Chỉnh bằng gì | Ký hiệu |
 |---|---|---|---|
@@ -23,7 +23,7 @@ Máy xoay giữ nguyên mọi độ dài và mọi góc vuông. Ký hiệu $\Sig
 
 ![Hình 1. Ba cỗ máy trên bánh xe, chỉnh để thay cho máy 3 0 / 4 5. Vật đi vào từ bên trái và đi ra ở bên phải.](figs/01-vi.svg)
 
-Kế hoạch là thế này. Chữ thập đặc biệt của cỗ máy đã làm hỏng bữa trưa đi vào với tư thế nghiêng $45$ độ. Máy giữa thì quá đơn giản, chỉ biết nắm vật nằm ngang hoặc đứng thẳng. Vậy máy đầu phải xoay chữ thập $45$ độ sang phải, cho một cánh nằm ngang, một cánh đứng thẳng. Bây giờ máy giữa kéo cánh nằm thành $6{,}71$ và cánh đứng thành $2{,}24$. Cuối cùng, máy thứ ba xoay cả hai cánh về đúng chỗ. Cánh dài phải chỉ theo hướng $(1;3)$, tức là xoay $71{,}6$ độ sang trái.
+Kế hoạch là thế này. Xoay sang trái là xoay ngược chiều kim đồng hồ, xoay sang phải là xoay cùng chiều kim đồng hồ. Chữ thập đặc biệt của cỗ máy đã làm hỏng bữa trưa đi vào với tư thế nghiêng $45$ độ. Máy giữa thì quá đơn giản, chỉ biết nắm vật nằm ngang hoặc đứng thẳng. Vậy máy đầu phải xoay chữ thập $45$ độ sang phải, cho một cánh nằm ngang, một cánh đứng thẳng. Bây giờ máy giữa kéo cánh nằm thành $6{,}71$ và cánh đứng thành $2{,}24$. Cuối cùng, máy thứ ba xoay cả hai cánh về đúng chỗ. Cánh dài đang nằm ngang, mà phải chỉ theo hướng $(1;3)$, tức là ngang một bước thì lên ba bước. Muốn vậy phải xoay $71{,}6$ độ sang trái.
 
 ![Hình 2. Chữ thập đặc biệt đi qua ba cỗ máy: máy đầu xoay cho ngay ngắn, máy giữa kéo, máy cuối đưa về đúng chỗ.](figs/02-vi.svg)
 
@@ -37,9 +37,9 @@ Oliver đã khiêng gần hết chỗ sắt nên có quyền ngồi nghĩ. Cậu
 
 Thoạt nhìn thì đúng là không có gì sai. Alice cho một chiếc bánh quy tròn đi qua hai máy còn lại, một chiếc nữa đi qua cỗ máy cũ, rồi đặt hai chiếc bánh chồng lên nhau. Hai đường viền trùng khít.
 
-Khổ nỗi đây là bánh của bác thợ bánh, mà bác ấy lại quý Euclid, nên chiếc nào bác cũng vẽ một con mèo bằng đường đen. Từ cỗ máy cũ chui ra một con mèo cao, gầy, chúi về phía trước như vừa thấy chim. Từ hai cỗ máy của Oliver chui ra một con mèo nằm ngửa, bề ngang rộng đến mức chưa con mèo nào từng dám.
+Khổ nỗi đây là bánh của bác thợ bánh, mà bác ấy lại quý Euclid, con mèo của giáo sư, nên chiếc nào bác cũng vẽ hình mèo ta bằng đường đen. Từ cỗ máy cũ chui ra một con mèo cao, gầy, chúi về phía trước như vừa thấy chim. Từ hai cỗ máy của Oliver chui ra một con mèo nằm ngửa, bề ngang rộng đến mức chưa con mèo nào từng dám.
 
-![Hình 3. Cùng một chiếc bánh quy, đi qua cỗ máy cũ và đi qua hai cỗ máy của Oliver. Đường viền giống nhau, con mèo thì không.](figs/03-vi.svg)
+![Hình 3. Cùng một chiếc bánh quy, đi qua cỗ máy cũ và đi qua hai cỗ máy của Oliver. Hai đường viền giống nhau. Con mèo bên phải nằm ngửa, đầu quay sang trái.](figs/03-vi.svg)
 
 ::: {.verse}
 **Lời hình tròn**
@@ -91,27 +91,35 @@ Giờ thì khách cứ việc đến. Ông thợ may nhận được cỗ máy l
 | 0 −1 / 1 0 | 0° | 1 và 1 | 90° |
 | 2 0 / 0 0 | 0° | 2 và 0 | 0° |
 
-Máy 0 −1 / 1 0 chỉ làm một việc là xoay một góc vuông. Oliver tìm ra cách khác: xoay $20$ độ sang phải rồi xoay $110$ độ sang trái. Cũng đúng. Khi hai độ dài bằng nhau, chữ thập nào cũng vẫn là chữ thập, nên muốn chọn chữ thập nào thì chọn. Ngay cả khi hai độ dài khác nhau, ta vẫn có thể cho cả $\mathbf v_1$ lẫn $\mathbf u_1$ quay đầu lại, và thứ chui ra khỏi máy cuối không hề thay đổi. Chỉ có hai độ dài là không chọn được. Ai tính cũng ra đúng hai số ấy.
+Máy 0 −1 / 1 0 chỉ làm một việc là xoay một góc vuông. Oliver tìm ra cách khác: xoay $20$ độ sang phải rồi xoay $110$ độ sang trái. Cũng đúng. Khi hai độ dài bằng nhau, chữ thập nào cũng vẫn là chữ thập, nên muốn chọn chữ thập nào thì chọn. Chỉ có hai độ dài là không chọn được. Ai tính cũng ra đúng hai số ấy.
 
-Một ông khách ở bưu điện cần máy 0 1 / 1 0 để lật sấp mọi lá thư. Xoay kiểu gì cũng không lật được. Thế là máy xoay có thêm một cái cần gạt bên hông để lật mặt đồ vật, giống như soi gương. Các nhà toán học xếp phép lật này chung với phép xoay, vì lật thì cũng chẳng kéo gì cả. Muốn biết có phải gạt cần không thì xem định thức ở chương 7, con số cho biết diện tích lớn lên mấy lần và mang dấu trừ khi hình bị lật mặt. Định thức âm thì gạt cần một lần.
+Một ông khách ở bưu điện cần máy 0 1 / 1 0 để lật sấp mọi lá thư. Xoay kiểu gì cũng không lật được. Thế là máy xoay có thêm một cái cần gạt bên hông để lật mặt đồ vật, giống như soi gương. Lật thì cũng chẳng kéo gì cả, nên từ đây hễ nói máy xoay là tính cả phép lật. Muốn biết có phải gạt cần không thì xem định thức ở chương 7: định thức âm nghĩa là hình bị lật mặt, và phải gạt cần một lần.
 
-Rồi đến lượt một cô làm nghề nặn tượng. Máy của cô nhận vào hai số và trả ra ba số:
+## Tấm biển của cô nặn tượng
+
+Người khách cuối cùng là một cô làm nghề nặn tượng. Máy của cô nhận vào hai số và trả ra ba số:
 
 $$B=\begin{pmatrix}1&1\\0&1\\1&0\end{pmatrix}$$
 
-Cho vào một bức vẽ phẳng, bức vẽ đi ra đứng nghiêng giữa phòng, như chiếc đĩa dựng trên giá. Ba cỗ máy cũng làm được việc này. Máy đầu xoay bức vẽ $45$ độ trên mặt bàn. Máy giữa kéo $\sqrt3\approx1{,}73$ lần và $1$ lần, rồi viết thêm số thứ ba vào sau mỗi cặp số. Đó là độ cao, lúc nào cũng bằng $0$. Máy cuối nhấc chiếc đĩa còn đang nằm bẹt trên bàn rồi xoay trong không gian.
+Cho vào một bức vẽ phẳng, bức vẽ đi ra đứng nghiêng giữa phòng, như chiếc đĩa dựng trên giá. Ba cỗ máy cũng làm được việc này. Máy đầu xoay bức vẽ $45$ độ trên mặt bàn. Máy giữa kéo $\sqrt3\approx1{,}73$ lần và $1$ lần, và lần này cần thêm hàng thứ ba, vì phải trả ra ba số:
 
-![Hình 6. Cỗ máy của cô nặn tượng. Hình tròn được xoay và kéo trên mặt bàn, sau đó máy cuối xoay nó trong không gian.](figs/06-vi.svg)
+$$\Sigma=\begin{pmatrix}\sqrt3&0\\0&1\\0&0\end{pmatrix}$$
+
+Hàng thứ ba tạo ra số thứ ba, tức là độ cao. Cả hàng toàn số $0$ nên độ cao lúc nào cũng bằng $0$. Máy cuối nhấc chiếc đĩa còn đang nằm bẹt trên bàn rồi xoay trong không gian.
+
+Thử lại với mũi tên $(1;1)$. Sau máy đầu là $(1{,}41;0)$, sau máy giữa là $(2{,}45;0;0)$, còn máy cuối đưa tới $(2;1;1)$. Tấm biển của $B$ cũng cho đúng như thế, và độ dài cũng khớp: $\sqrt{4+1+1}\approx2{,}45$.
+
+![Hình 6. Cỗ máy của cô nặn tượng. Hình tròn được xoay và kéo trên mặt bàn, sau đó máy cuối xoay cả đĩa trong không gian.](figs/06-vi.svg)
 
 Mũi tên nào cũng có độ cao bằng $0$, vì vậy hàng số $0$ trong $\Sigma$ và cột thứ ba của $U$ chẳng làm gì. Gạch chúng đi, ta được phân tích **rút gọn**, viết ngắn hơn. Giữ chúng lại, ta có phân tích **đầy đủ**, và khi đó $U$ là một phép xoay thật sự của cả căn phòng.
 
-![Hình 7. Phân tích đầy đủ và phân tích rút gọn của máy nặn tượng. Phần màu xám bị nhân với 0.](figs/07-vi.svg)
+![Hình 7. Phân tích đầy đủ và phân tích rút gọn của máy nặn tượng. Ô nhạt màu là số 0. Phần màu xám chỉ toàn bị nhân với 0.](figs/07-vi.svg)
 
 ## Cách tháo máy đã học từ trước
 
 "Nhưng bọn mình đã biết tháo máy rồi mà," Oliver nói. Cậu nói đúng, đó là ở chương 8, với các vector riêng. Khi ấy cỗ máy được viết thành $A=PDP^{-1}$, và các mũi tên trong $P$ dùng cho cả lối vào lẫn lối ra. Cách này rất hợp khi máy phải chạy một trăm lần liên tiếp, vì lối ra của lần này và lối vào của lần sau triệt tiêu nhau. Nhưng các mũi tên trong $P$ có thể xiên xẹo, và có những máy, chẳng hạn 1 2 / 0 1, không có đủ mũi tên như thế. Ba cỗ máy thì cần tới hai chữ thập. Đổi lại, góc nào cũng vuông và không tấm biển nào bị từ chối.
 
-Còn một lời dặn cho ai nhờ máy tính làm hộ. Thử lấy tấm biển 1 1 / 0 0,00001 và một chiếc máy tính chỉ giữ tám chữ số sau dấu phẩy. Trong $A^{\mathsf T}A$ có số $1+0{,}0000000001$, và máy tính ghi là $1$. Kết quả là giá trị kỳ dị thứ hai thành $0$, trong khi đúng ra phải là khoảng $0{,}000007$. Số ấy quá nhỏ, bình phương lên thì mất hút. Vì vậy các chương trình tốt tìm hai chữ thập mà không tính $A^{\mathsf T}A$ trước. Còn tính tay trên giấy thì cách trên là đúng cách.
+Còn một lời dặn cho ai nhờ máy tính làm hộ. Thử lấy tấm biển 1 1 / 0 0,00001 và một chiếc máy tính chỉ giữ tám chữ số sau dấu phẩy. Trong $A^{\mathsf T}A$ có số $1+0{,}0000000001$, và máy tính ghi là $1$. Kết quả là giá trị kỳ dị thứ hai thành $0$, trong khi đúng ra phải là khoảng $0{,}000007$. Bản thân số ấy thì máy tính ghi được, nhưng bình phương của số ấy thì quá nhỏ. Vì vậy các chương trình tốt tìm hai chữ thập mà không tính $A^{\mathsf T}A$ trước. Còn tính tay trên giấy thì cách trên là đúng cách.
 
 ## Con đường đã đi
 
@@ -133,7 +141,7 @@ Chiều tối, xe bò chở lũ nhỏ sang nhà một bác nông dân đang cầ
 | Ra mặt dài, thân ngang.
 :::
 
-Nhà kho chưa bao giờ gọn đến thế. Trong đó chỉ có ba cỗ máy, việc của mỗi máy đứa trẻ nào cũng hiểu, vậy mà ghép lại thì thành cỗ máy nào cũng được. Oliver cứ đi vòng quanh chúng mãi. Cậu ngờ rằng chúng còn giấu điều gì. Một cỗ máy đã tháo rời, từng phần bày ra trước mắt, thì còn đọc được gì ở nó nữa?
+Nhà kho chưa bao giờ gọn đến thế. Trong đó chỉ có ba cỗ máy, việc của mỗi máy đứa trẻ nào cũng hiểu, vậy mà ghép lại thì thành cỗ máy nào cũng được. Oliver cứ đi vòng quanh chúng mãi. Cậu ngờ rằng chúng còn giấu điều gì. Một cỗ máy đã tháo rời, từng phần bày ra trước mắt, thì còn đọc được gì ở đó nữa?
 
 ## Bí mật toán học
 
@@ -147,7 +155,7 @@ Nhà kho chưa bao giờ gọn đến thế. Trong đó chỉ có ba cỗ máy, 
 >
 > **Cách tìm:** các cột của $V$ là vector riêng của $A^{\mathsf T}A$, các $\sigma_i$ là căn bậc hai của những trị riêng tương ứng, và $\mathbf u_i=A\mathbf v_i/\sigma_i$ nếu $\sigma_i>0$. Các cột còn lại của $U$ được bổ sung bằng những mũi tên dài $1$, vuông góc với các cột đã có và với nhau.
 >
-> **Điều gì là duy nhất:** các giá trị kỳ dị. Các cột của $U$ và $V$ thì không.
+> **Điều gì là duy nhất:** các giá trị kỳ dị. Các cột của $U$ và $V$ thì không. Chẳng hạn, có thể đổi dấu cùng lúc cả $\mathbf u_i$ lẫn $\mathbf v_i$, vì trong tích hai dấu trừ triệt tiêu nhau.
 
 Chữ $I$ là cỗ máy không làm thay đổi gì cả, nên $U^{\mathsf T}U=I$ có nghĩa là $U^{\mathsf T}$ làm ngược lại đúng việc $U$ vừa làm. Từ "trực giao" chỉ chung các phép xoay và các phép xoay có kèm lật gương.
 
@@ -165,7 +173,7 @@ Chữ $I$ là cỗ máy không làm thay đổi gì cả, nên $U^{\mathsf T}U=I
 ## Thử nghĩ xem
 
 1. Máy đầu đặt ở $0$ độ, máy giữa kéo $3$ lần và $2$ lần, máy cuối xoay $90$ độ sang trái. Cỗ máy ghép lại có tấm biển thế nào? Các mũi tên $(1;0)$ và $(0;1)$ đi đến đâu?
-2. Giả sử Oliver bỏ máy cuối chứ không bỏ máy đầu. Chiếc bánh quy sai ở đâu: hình dạng đường viền, hướng của nó, hay con mèo?
+2. Giả sử Oliver bỏ máy cuối chứ không bỏ máy đầu. Chiếc bánh quy sai ở đâu: hình dạng đường viền, hướng của đường viền, hay con mèo?
 3. Có người tính được $\sigma_1=4$ và $\sigma_2=4$ cho một cỗ máy bốn con số. Cỗ máy ấy làm gì với hình vẽ một con mèo?
 
 ::: {.answers}
@@ -174,10 +182,10 @@ Chữ $I$ là cỗ máy không làm thay đổi gì cả, nên $U^{\mathsf T}U=I
 
 ## Ghi chú lịch sử
 
-**Một bài viết cho sinh viên.** Eugenio Beltrami công bố phân tích đầu tiên thuộc loại này năm 1873, trên một tạp chí dành cho sinh viên các trường đại học Ý. Ông muốn khuyến khích sinh viên làm quen với dạng song tuyến tính, một cách khác để viết một bảng số. Ông chỉ xét những bảng vuông có nghịch đảo và có các giá trị kỳ dị đôi một khác nhau. Năm sau, Camille Jordan công bố công trình của mình, độc lập với Beltrami và đầy đủ hơn. Vậy là trong hai năm, ba cỗ máy được tìm ra hai lần, và lần đầu là để cho sinh viên tập làm quen.
+**Một bài viết cho sinh viên.** Eugenio Beltrami công bố phân tích đầu tiên thuộc loại này năm 1873, trên một tạp chí dành cho sinh viên các trường đại học Ý. Ông muốn khuyến khích sinh viên làm quen với dạng song tuyến tính. Đó là những công thức như $3xu+4yu+5yv$, các số trong đó xếp lại thành một bảng, ở đây là 3 0 / 4 5. Ông chỉ xét những bảng vuông có nghịch đảo và có các giá trị kỳ dị đôi một khác nhau. Năm sau, Camille Jordan công bố công trình của mình, độc lập với Beltrami và đầy đủ hơn. Vậy là trong hai năm, ba cỗ máy được tìm ra hai lần.
 
 *Nguồn: G. W. Stewart, "On the Early History of the Singular Value Decomposition", SIAM Review 35, 1993, trang 551 đến 566.*
 
-**Ma trận trên tàu Enterprise.** Năm 1976, Cleve Moler cùng nhóm làm phim của phòng thí nghiệm Los Alamos dựng một cuốn phim máy tính dài sáu phút, tên là "Matrices and Their Singular Values" (Ma trận và các giá trị kỳ dị). Trong mấy năm đầu, phim chỉ được chiếu vài chục lần. Năm 1979 nó ra rạp cùng bộ phim Star Trek đầu tiên: trên đài chỉ huy tàu Enterprise, màn hình của sĩ quan khoa học đang chiếu cuốn phim ấy. Chắc rất ít người trong rạp biết mình đang nhìn một ma trận. Ai từng đẩy ba cỗ máy có bánh xe qua bãi cỏ thì sẽ biết nên nhìn vào đâu.
+**Ma trận trên tàu Enterprise.** Năm 1976, Cleve Moler cùng nhóm làm phim của phòng thí nghiệm Los Alamos dựng một cuốn phim máy tính dài sáu phút, tên là "Matrices and Their Singular Values" (Ma trận và các giá trị kỳ dị). Trong mấy năm đầu, phim chỉ được chiếu vài chục lần. Năm 1979 cuốn phim ra rạp cùng bộ phim Star Trek đầu tiên: trên đài chỉ huy tàu Enterprise, màn hình của sĩ quan khoa học đang chiếu cuốn phim ấy. Chắc rất ít người trong rạp biết mình đang nhìn một ma trận.
 
 *Nguồn: C. Moler, "1976 Matrix Singular Value Decomposition Film", Cleve's Corner, MathWorks, 10 tháng 12 năm 2012.*

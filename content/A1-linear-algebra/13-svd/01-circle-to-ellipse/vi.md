@@ -7,7 +7,7 @@ Cô bé Alice đã cắt sáu mươi mốt hình tròn bằng bìa cứng, giờ
 
 Về khoản này thì không đâu bằng nhà kho gạch đỏ sau vườn giáo sư Abel. Trong kho có mười hai cỗ máy. Máy nào cũng có một khe phía trước, một khe phía sau và một tấm biển đồng khắc bốn con số. Việc của chúng cũng giống nhau: cho một mũi tên vào khe trước, một mũi tên khác sẽ chui ra ở khe sau. Giáo sư tự tay đóng chúng hồi còn trẻ, đến giờ ông vẫn gọi chúng là "lũ nhỏ", tuy đứa lớn nhất nặng ngang một con bò.
 
-Trong lũ nhỏ có vài đứa rất ngoan. Nếu bảng số trên biển đọc theo hàng hay theo cột đều như nhau thì cỗ máy ấy gọi là **đối xứng**, và máy đối xứng thì có trục. Đó là những phương vuông góc với nhau mà dọc theo chúng, máy chỉ kéo hoặc nén chứ không làm lệch hướng. Nhưng phần lớn các tấm biển trong kho không đối xứng, và phần lớn các cỗ máy làm lệch gần hết những gì chui vào. Vậy chúng có trục không?
+Trong lũ nhỏ có vài đứa rất ngoan. Nếu bảng số trên biển đọc theo hàng hay theo cột đều như nhau thì cỗ máy ấy gọi là **đối xứng**, và máy đối xứng thì có trục. Đó là những phương vuông góc với nhau mà mũi tên nào nằm trên đó thì ra khỏi máy vẫn nằm trên đó: có thể dài ra, ngắn lại hay quay ngược đầu, nhưng không lệch sang bên. Nhưng phần lớn các tấm biển trong kho không đối xứng, và phần lớn các cỗ máy làm lệch gần hết những gì chui vào. Vậy chúng có trục không?
 
 ## Cho cả hình tròn vào
 
@@ -36,7 +36,7 @@ Cậu biết đọc biển. Mũi tên $(1;0)$ đi đến $(3;4)$, dài $\sqrt{3^
 
 ![Hình 2. Ổ bánh trước và sau. Hai mũi tên đã khía đều dài 5, đúng như Oliver nói. Nhưng ổ bánh không tròn.](figs/02-vi.svg)
 
-Ổ bánh chui ra dài đến nỗi gạt đổ cả bình sữa trên bàn, và hẹp đến nỗi ngồi sau ổ bánh ấy thì không ai giữ được vẻ đàng hoàng. Oliver đo lại hai vết khía. Vết nào cũng dài $5$ gang, đúng như cậu đã hứa. Nhưng ở khoảng giữa, nơi chẳng ai hứa gì, ổ bánh vươn tới $6{,}71$ gang. Còn theo chiều kia, bánh chỉ tới $2{,}24$.
+Ổ bánh chui ra dài đến nỗi gạt đổ cả bình sữa trên bàn. Bề ngang cũng rộng hơn trước, nhưng chẳng được gấp năm, và bánh không còn tròn nữa mà nằm dài trên bàn như một con thuyền. Oliver đo lại hai vết khía. Vết nào cũng dài $5$ gang, đúng như cậu đã hứa. Nhưng ở khoảng giữa hai vết, nơi chẳng ai hứa gì, mép bánh cách tâm tới $6{,}71$ gang. Còn đo theo bề ngang, mép bánh chỉ cách tâm $2{,}24$ gang.
 
 ::: {.verse}
 **Ổ bánh tròn**
@@ -51,7 +51,7 @@ Cậu biết đọc biển. Mũi tên $(1;0)$ đi đến $(3;4)$, dài $\sqrt{3^
 | Còn bao hướng khác, ai người nhắc cho?
 :::
 
-Biết hai mũi tên là đủ để biết cỗ máy. Nhưng như thế chưa đủ để thấy mũi tên nào ra dài nhất, mũi tên nào ra ngắn nhất. Hai vết khía lúc vào thì vuông góc, lúc ra bị ép lại còn $36{,}9$ độ, như hai người nép chung một chiếc ô. Muốn biết ổ bánh dài rộng bao nhiêu, một cặp xiêu vẹo như thế chẳng giúp được gì.
+Biết hai mũi tên là đủ để biết cỗ máy, nhưng chưa thấy được mũi tên nào ra dài nhất, mũi tên nào ra ngắn nhất. Hai vết khía lúc vào thì vuông góc, lúc ra bị ép lại còn $36{,}9$ độ. Muốn biết ổ bánh dài rộng bao nhiêu, một cặp xiêu vẹo như thế chẳng giúp được gì.
 
 ## Chữ thập vẫn là chữ thập
 
@@ -79,7 +79,7 @@ Hai độ dài ấy gọi là các **giá trị kỳ dị** của cỗ máy, ký
 
 $$A\mathbf v_1=\sigma_1\mathbf u_1,\qquad A\mathbf v_2=\sigma_2\mathbf u_2$$
 
-Vậy là cỗ máy không đối xứng vẫn có trục. Có điều máy cần một chữ thập cho khe trước và một chữ thập khác cho khe sau. Máy đối xứng thì dùng chung một chữ thập cho cả hai khe.
+Vậy là cỗ máy không đối xứng vẫn có trục. Có điều máy cần một chữ thập cho khe trước và một chữ thập khác cho khe sau. Máy đối xứng thì hai khe dùng chung một cặp đường thẳng, tuy có khi một cánh ra lại quay ngược đầu.
 
 ## Những mũi tên nổi tiếng khác
 
@@ -107,7 +107,7 @@ Xoay chữ thập cho mười hai cỗ máy thì vui, cho một nghìn cỗ máy
 
 $$(3x)^2+(4x+5y)^2=25x^2+40xy+25y^2$$
 
-Ở xưởng gốm trong chương 12, hai bạn đã học cách nhìn ra một cái bát trong một dòng như thế: trên đầu mỗi mũi tên $(x;y)$, con số tính được cho biết thành bát ở đó cao bao nhiêu. Mỗi cái bát ứng với một ma trận đối xứng. Hai số đứng trước $x^2$ và $y^2$ nằm trên đường chéo chính, còn $40$ chia đều cho hai góc kia:
+Ở xưởng gốm trong chương 12, hai bạn đã học cách nhìn ra một cái bát trong một dòng như thế: trên đầu mỗi mũi tên $(x;y)$, con số tính được cho biết thành bát ở đó cao bao nhiêu. Mỗi cái bát ứng với một ma trận đối xứng. Hai số đứng trước $x^2$ và $y^2$ nằm trên đường chéo chính. Trong bảng, $x$ gặp $y$ hai lần, một lần là $x$ nhân $y$, một lần là $y$ nhân $x$, nên số $40$ chia đôi cho hai góc còn lại:
 
 $$A^{\mathsf T}A=\begin{pmatrix}25&20\\20&25\end{pmatrix}$$
 
@@ -117,11 +117,13 @@ $$A^{\mathsf T}A=\begin{pmatrix}25&20\\20&25\end{pmatrix}$$
 
 Đã đối xứng thì có trục vuông góc, chương 12 đã cho thấy điều đó. Ở đây hai trục là $(1;1)$ và $(-1;1)$, đúng góc $45$ độ lúc nãy. Có thể thử lại ngay: bảng này đưa $(1;1)$ đến $(45;45)$ và đưa $(-1;1)$ đến $(-5;5)$, vậy hai trị riêng là $45$ và $5$.
 
-Hai số ấy thì liên quan gì đến ổ bánh? Rút trục thứ nhất về độ dài $1$, được khoảng $(0{,}707;0{,}707)$, rồi thay vào dòng giáo sư vừa viết. Kết quả là $12{,}5+20+12{,}5=45$. Thì ra trị riêng chính là bình phương độ dài của cánh đi ra. Trục thứ hai cho $12{,}5-20+12{,}5=5$. Góc vuông cũng có đủ: máy đưa $(1;1)$ đến $(3;9)$, đưa $(-1;1)$ đến $(-3;1)$, và tích vô hướng của hai mũi tên này là $-9+9=0$, dấu hiệu của góc vuông. Chỉ còn việc lấy căn:
+Hai số ấy thì liên quan gì đến ổ bánh? Rút trục thứ nhất về độ dài $1$, được khoảng $(0{,}707;0{,}707)$, rồi thay vào dòng giáo sư vừa viết. Kết quả là $12{,}5+20+12{,}5=45$. Thì ra trị riêng chính là bình phương độ dài của cánh đi ra. Trục thứ hai cho $12{,}5-20+12{,}5=5$. Chỉ còn việc lấy căn:
 
 $$\sigma_1=\sqrt{45}\approx6{,}71,\qquad\sigma_2=\sqrt5\approx2{,}24$$
 
-Cỗ máy không đối xứng đã mượn trục của một bảng số đối xứng.
+Còn vì sao chữ thập này đi ra vẫn vuông? Hai mũi tên vuông góc với nhau khi và chỉ khi tích vô hướng bằng $0$, đó là phép thử ở chương 10. Máy đưa $(1;1)$ đến $(3;9)$, đưa $(-1;1)$ đến $(-3;1)$, mà $3\cdot(-3)+9\cdot1=0$. Bảng số đối xứng biết trước điều này, vì trong đó cất sẵn các tích vô hướng. Muốn có tích vô hướng của hai mũi tên đi ra, hãy lấy mũi tên thứ nhất lúc đi vào là $(1;1)$, nhân với thứ mà bảng làm ra từ mũi tên thứ hai là $(-5;5)$. Kết quả là $-5+5$, cũng bằng $0$.
+
+Máy nào cũng thế cả. Bảng chỉ nhân trục thứ hai với một con số, nên thứ làm ra vẫn nằm trên trục thứ hai và vẫn vuông góc với trục thứ nhất. Tích vô hướng bằng $0$, và hai cánh đi ra vuông góc với nhau.
 
 ## Miếng bánh không ai phết bơ được
 
@@ -164,13 +166,13 @@ Rồi cô xếp bốn thứ cạnh nhau: chữ thập đi vào, chữ thập đi
 
 > Cho ma trận $A$ có $m$ hàng và $n$ cột. Ma trận $A^{\mathsf T}A$ đối xứng, và mọi trị riêng đều không âm.
 >
-> **Giá trị kỳ dị:** căn bậc hai của các trị riêng của $A^{\mathsf T}A$, xếp từ lớn đến nhỏ. Ta giữ $p$ số đầu tiên, trong đó $p$ là số nhỏ hơn trong hai số $m$ và $n$: $\sigma_1\ge\sigma_2\ge\dots\ge\sigma_p\ge0$.
+> **Giá trị kỳ dị:** căn bậc hai của $n$ trị riêng của $A^{\mathsf T}A$, xếp từ lớn đến nhỏ. Nếu $n$ lớn hơn $m$ thì $n-m$ số cuối chắc chắn bằng $0$, và ta bỏ đi. Còn lại $p$ số, trong đó $p$ là số nhỏ hơn trong hai số $m$ và $n$: $\sigma_1\ge\sigma_2\ge\dots\ge\sigma_p\ge0$.
 >
 > **Vì sao là bình phương độ dài:** $\lVert A\mathbf x\rVert^2=(A\mathbf x)^{\mathsf T}(A\mathbf x)=\mathbf x^{\mathsf T}(A^{\mathsf T}A)\mathbf x$.
 >
 > **Kéo mạnh nhất và yếu nhất:** trong mọi $\mathbf x$ có $\lVert\mathbf x\rVert=1$, giá trị lớn nhất của $\lVert A\mathbf x\rVert$ là $\sigma_1$. Nếu $m\ge n$, giá trị nhỏ nhất là $\sigma_n$.
 >
-> **Chữ thập đặc biệt:** nếu $\mathbf v_1,\dots,\mathbf v_n$ là các vector riêng của $A^{\mathsf T}A$, dài $1$ và đôi một vuông góc, thì $A\mathbf v_1,\dots,A\mathbf v_n$ cũng đôi một vuông góc, và $\lVert A\mathbf v_i\rVert=\sigma_i$ khi $i\le p$.
+> **Chữ thập đặc biệt:** nếu $\mathbf v_1,\dots,\mathbf v_n$ là các vector riêng của $A^{\mathsf T}A$, dài $1$, đôi một vuông góc và xếp cùng thứ tự với các giá trị kỳ dị, thì $A\mathbf v_1,\dots,A\mathbf v_n$ cũng đôi một vuông góc, và $\lVert A\mathbf v_i\rVert=\sigma_i$ khi $i\le p$.
 
 Ký hiệu $\lVert\mathbf x\rVert$ là độ dài của mũi tên $\mathbf x$. Nếu số cột nhiều hơn số hàng, thế nào cũng có những hướng bị mất, vì sau khe ra không đủ chỗ cho tất cả. Khi đó lực kéo yếu nhất bằng $0$, dù không giá trị kỳ dị nào bắt buộc phải bằng $0$.
 
@@ -188,7 +190,7 @@ Ký hiệu $\lVert\mathbf x\rVert$ là độ dài của mũi tên $\mathbf x$. N
 ## Thử nghĩ xem
 
 1. Máy 0 2 / 1 0 đổi chỗ hai hướng và kéo giãn một hướng. Máy làm gì hình tròn, và có những giá trị kỳ dị nào?
-2. Có một cỗ máy mà mọi mũi tên dài $1$ đi vào đều đi ra dài $3$. Ta biết gì về các giá trị kỳ dị của nó? Chữ thập nào vẫn là chữ thập?
+2. Có một cỗ máy mà mọi mũi tên dài $1$ đi vào đều đi ra dài $3$. Ta biết gì về các giá trị kỳ dị của máy ấy? Chữ thập nào vẫn là chữ thập?
 3. Máy 1 1 / 1 1 biến hình tròn thành một đoạn thẳng. Đoạn ấy dài bao nhiêu và nằm theo hướng nào?
 
 ::: {.answers}
@@ -201,6 +203,6 @@ Ký hiệu $\lVert\mathbf x\rVert$ là độ dài của mũi tên $\mathbf x$. N
 
 *Nguồn: J. P. Snyder, "Map Projections: A Working Manual", U.S. Geological Survey Professional Paper 1395, 1987, trang 20 và 21.*
 
-**Cái tên đến muộn.** Những con số này ra đời trước tên gọi của chúng. Eugenio Beltrami viết về chúng năm 1873, Camille Jordan năm 1874, James Joseph Sylvester năm 1889, và Sylvester gọi chúng là "canonical multipliers", tức là số nhân chính tắc. Cụm từ "singular value", giá trị kỳ dị, xuất hiện trong lĩnh vực này từ năm 1908, lúc đầu chưa hẳn mang nghĩa như bây giờ. Nghĩa ngày nay có trong một bài báo của F. Smithies năm 1938. Suốt hơn sáu mươi năm, người ta đo ổ bánh mà chưa thống nhất được nên gọi chiều dài của nó là gì.
+**Cái tên đến muộn.** Những con số này ra đời trước tên gọi của chúng. Eugenio Beltrami viết về chúng năm 1873, Camille Jordan năm 1874, James Joseph Sylvester năm 1889, và Sylvester gọi chúng là "canonical multipliers", tức là số nhân chính tắc. Cụm từ "singular value", giá trị kỳ dị, xuất hiện trong lĩnh vực này từ năm 1908, lúc đầu chưa hẳn mang nghĩa như bây giờ. Nghĩa ngày nay có trong một bài báo của F. Smithies năm 1938.
 
 *Nguồn: J. Aldrich, trong "Earliest Known Uses of Some of the Words of Mathematics", mục chữ S, MacTutor.*

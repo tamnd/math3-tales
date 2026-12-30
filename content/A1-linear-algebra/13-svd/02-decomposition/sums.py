@@ -67,6 +67,8 @@ if __name__ == '__main__':
     assert mul(flip(B), B) == ((2, 1), (1, 2)) and go(B, (1, 0)) == (1, 0, 1) and go(B, (0, 1)) == (1, 1, 0)
     assert close(mul(mul(UB, SB), flip(V)), B) and close(mul(flip(UB), UB), ((1, 0, 0), (0, 1, 0), (0, 0, 1)))
     assert round(r3, 2) == 1.73
+    after = go(mul(SB, flip(V)), (1, 1))
+    assert [round(x, 2) for x in after] == [2.45, 0, 0] and go(B, (1, 1)) == (2, 1, 1) and round(sqrt(6), 2) == 2.45
     # signs go in pairs
     minus = ((-1, 0), (0, 1))
     assert close(mul(mul(mul(U, minus), S), flip(mul(V, minus))), A)

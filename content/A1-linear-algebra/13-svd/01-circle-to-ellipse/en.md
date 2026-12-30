@@ -7,7 +7,7 @@ Alice had cut sixty-one circles out of cardboard, and now she needed something t
 
 There was no better place for this than the red brick shed behind Professor Abel's garden. Twelve machines stood in it, each with a slot in the front, a slot in the back, and a brass plate with four numbers. They all did the same kind of work. An arrow went in at the front, and another arrow came out at the back. The professor had built them when he was young, and he still called them the children, although the largest weighed as much as a cow.
 
-A few of the children were well behaved. If the numbers on the plate read the same along the rows as down the columns, the machine is called **symmetric**, and a symmetric machine has axes. These are directions at right angles to each other in which it only pulls or pushes, and never turns. But most of the plates in the shed were not symmetric, and most of the machines turned nearly everything that went in. Did they have axes too?
+A few of the children were well behaved. If the numbers on the plate read the same along the rows as down the columns, the machine is called **symmetric**, and a symmetric machine has axes. These are directions at right angles to each other in which an arrow stays on its own line: the machine makes it longer or shorter, or sends it out backward, but never turns it aside. But most of the plates in the shed were not symmetric, and most of the machines turned nearly everything that went in. Did they have axes too?
 
 ## A circle goes in
 
@@ -36,7 +36,7 @@ He could read a plate. The arrow $(1,0)$ goes to $(3,4)$, and that arrow is $\sq
 
 ![Figure 2. The loaf before and after. Both marked arrows are 5 long, as Oliver said. The loaf is not round.](figs/02-en.svg)
 
-The loaf that came out was so long that it swept the milk off the bench. It was also so narrow that neither of them could sit behind it with any dignity. Oliver measured his two marks. Each of them was $5$ hands long, just as he had promised. Between them, where nobody had promised anything, the loaf went on to $6.71$. On the other side it stopped at $2.24$.
+The loaf that came out was so long that it swept the milk off the bench. It was wider than before too, but not five times, and it was not round any more. It lay on the bench like a boat. Oliver measured his two marks. Each of them was $5$ hands long, just as he had promised. Between them, where nobody had promised anything, the loaf reached $6.71$ hands from its middle. Straight across, it reached only $2.24$.
 
 ::: {.verse}
 **The Round Loaf**
@@ -52,7 +52,7 @@ The loaf that came out was so long that it swept the milk off the bench. It was 
 |     Of all the directions between.
 :::
 
-Two arrows are enough to know the machine. They are not enough to see the longest and the shortest arrow. The two marks had gone in at a right angle, and they came out squeezed to $36.9$ degrees, like two people under one umbrella. A crooked pair like that is no help if you want to know how long and how wide a loaf is.
+Two arrows are enough to know the machine, but they do not show which arrow comes out longest and which comes out shortest. The two marks had gone in at a right angle, and they came out squeezed to $36.9$ degrees. A crooked pair like that is no help if you want to know how long and how wide a loaf is.
 
 ## The cross that stays a cross
 
@@ -80,7 +80,7 @@ The two lengths are called the **singular values** of the machine. They are writ
 
 $$A\mathbf v_1=\sigma_1\mathbf u_1,\qquad A\mathbf v_2=\sigma_2\mathbf u_2$$
 
-So a machine that is not symmetric does have axes. It has one cross for what goes in and another cross for what comes out. A symmetric machine can use the same cross for both.
+So a machine that is not symmetric does have axes. It has one cross for what goes in and another cross for what comes out. A symmetric machine can use the same two lines for both, although an arm may come out pointing backward.
 
 ## The other famous arrows
 
@@ -108,7 +108,7 @@ Turning a cross is pleasant for twelve machines and terrible for a thousand. Pro
 
 $$(3x)^2+(4x+5y)^2=25x^2+40xy+25y^2$$
 
-In the pottery of chapter 12 they had learned to see a bowl in such a line: over each arrow $(x,y)$ stands its number, as high as the wall of the bowl is there. A symmetric matrix belongs to each bowl. The numbers in front of the squares stand on its diagonal, and the $40$ is shared by the other two corners:
+In the pottery of chapter 12 they had learned to see a bowl in such a line: over each arrow $(x,y)$ stands its number, as high as the wall of the bowl is there. A symmetric matrix belongs to each bowl. The numbers in front of the squares stand on its diagonal. The table meets $x$ and $y$ twice, once as $x$ times $y$ and once as $y$ times $x$, so each of the other two corners gets half of the $40$:
 
 $$A^{\mathsf T}A=\begin{pmatrix}25&20\\20&25\end{pmatrix}$$
 
@@ -118,11 +118,13 @@ Here $A^{\mathsf T}$ is $A$ with its rows and columns exchanged, and each number
 
 A symmetric table has axes at right angles, as chapter 12 showed. Here they are $(1,1)$ and $(-1,1)$, the same $45$ degrees as before. You can check it: the table sends $(1,1)$ to $(45,45)$ and $(-1,1)$ to $(-5,5)$, so the eigenvalues are $45$ and $5$.
 
-What do these two numbers have to do with the loaf? Cut the first axis to length $1$, which gives about $(0.707,0.707)$, and put it into the line of the professor. The result is $12.5+20+12.5=45$. So the eigenvalue is the squared length of the arm that comes out. The second axis gives $12.5-20+12.5=5$. The right angle is there too: the machine sends $(1,1)$ to $(3,9)$ and $(-1,1)$ to $(-3,1)$, and their dot product is $-9+9=0$, the sign of a right angle. Only the roots are missing:
+What do these two numbers have to do with the loaf? Cut the first axis to length $1$, which gives about $(0.707,0.707)$, and put it into the line of the professor. The result is $12.5+20+12.5=45$. So the eigenvalue is the squared length of the arm that comes out. The second axis gives $12.5-20+12.5=5$. Only the roots are missing:
 
 $$\sigma_1=\sqrt{45}\approx6.71,\qquad\sigma_2=\sqrt5\approx2.24$$
 
-A machine without symmetry borrows its axes from a table that has symmetry.
+And why does this cross come out square? Two arrows stand at a right angle exactly when their dot product is $0$. That was the test of chapter 10. The machine sends $(1,1)$ to $(3,9)$ and $(-1,1)$ to $(-3,1)$, and $3\cdot(-3)+9\cdot1=0$. The table knows this beforehand, because it stores dot products: for two arrows that come out, take the first arrow that went in, $(1,1)$, and what the table makes of the second, $(-5,5)$. Their dot product is $-5+5$, the same $0$.
+
+That works for each machine. The table only multiplies its second axis by a number, so what it makes of the second axis still lies on the second axis, at a right angle to the first. The dot product is $0$, and the two arms come out square.
 
 ## The bread that nobody could butter
 
@@ -148,8 +150,8 @@ They ate the loaf in slices. It was the first time that they had needed a ladder
 | But something long and something thin,
 | With axes, like the cross put in.
 |
-| For there's one cross that keeps its square
-| While others lean against the air.
+| One cross there is, a lucky pair,
+| That goes in square and comes out square.
 | How long its arms are, coming through,
 | Is sigma one and sigma two.
 |
@@ -163,13 +165,13 @@ Then she put four things side by side: the cross that goes in, the cross that co
 
 > Let $A$ be a matrix with $m$ rows and $n$ columns. The matrix $A^{\mathsf T}A$ is symmetric, and none of its eigenvalues is negative.
 >
-> **Singular values:** the roots of the eigenvalues of $A^{\mathsf T}A$, largest first. We keep the first $p$ of them, where $p$ is the smaller of $m$ and $n$: $\sigma_1\ge\sigma_2\ge\dots\ge\sigma_p\ge0$.
+> **Singular values:** the roots of the $n$ eigenvalues of $A^{\mathsf T}A$, largest first. If $n$ is larger than $m$, the last $n-m$ of them are certainly $0$, and we leave them out. So $p$ numbers stay, where $p$ is the smaller of $m$ and $n$: $\sigma_1\ge\sigma_2\ge\dots\ge\sigma_p\ge0$.
 >
 > **Why the square lengths:** $\lVert A\mathbf x\rVert^2=(A\mathbf x)^{\mathsf T}(A\mathbf x)=\mathbf x^{\mathsf T}(A^{\mathsf T}A)\mathbf x$.
 >
 > **Largest and smallest pull:** among all $\mathbf x$ with $\lVert\mathbf x\rVert=1$, the largest $\lVert A\mathbf x\rVert$ is $\sigma_1$. If $m\ge n$, the smallest is $\sigma_n$.
 >
-> **The special cross:** if $\mathbf v_1,\dots,\mathbf v_n$ are eigenvectors of $A^{\mathsf T}A$ of length $1$ at right angles to each other, then the arrows $A\mathbf v_1,\dots,A\mathbf v_n$ are at right angles too, and $\lVert A\mathbf v_i\rVert=\sigma_i$ for $i\le p$.
+> **The special cross:** if $\mathbf v_1,\dots,\mathbf v_n$ are eigenvectors of $A^{\mathsf T}A$ of length $1$ at right angles to each other, in the same order as the singular values, then the arrows $A\mathbf v_1,\dots,A\mathbf v_n$ are at right angles too, and $\lVert A\mathbf v_i\rVert=\sigma_i$ for $i\le p$.
 
 The sign $\lVert\mathbf x\rVert$ means the length of the arrow $\mathbf x$. If there are more columns than rows, some directions must vanish, because the machine has not enough room for them behind the slot. Then the smallest pull is $0$, although no singular value has to be.
 
@@ -200,6 +202,6 @@ The sign $\lVert\mathbf x\rVert$ means the length of the arrow $\mathbf x$. If t
 
 *Source: J. P. Snyder, "Map Projections: A Working Manual", U.S. Geological Survey Professional Paper 1395, 1987, pages 20 and 21.*
 
-**A name that came late.** The numbers are older than their name. Eugenio Beltrami wrote about them in 1873, Camille Jordan in 1874 and James Joseph Sylvester in 1889, who spoke of "canonical multipliers". The words "singular value" have been used in this field since 1908, at first not quite in the sense of today. The modern sense is in a paper by F. Smithies of 1938. So for more than sixty years people measured the loaf without agreeing what to call its length.
+**A name that came late.** The numbers are older than their name. Eugenio Beltrami wrote about them in 1873, Camille Jordan in 1874 and James Joseph Sylvester in 1889, who spoke of "canonical multipliers". The words "singular value" have been used in this field since 1908, at first not quite in the sense of today. The modern sense is in a paper by F. Smithies of 1938.
 
 *Source: J. Aldrich in "Earliest Known Uses of Some of the Words of Mathematics", letter S, MacTutor.*

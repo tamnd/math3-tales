@@ -5,13 +5,13 @@ form: 2
 
 The thirteenth machine did not fit into the shed.
 
-It stood in the wet grass with its brass plate turned to the wall, and behind it on the garden path stood the fourteenth, and a cart with the fifteenth was on its way. People had heard of Professor Abel's machines and had begun to order their own. The baker wanted one that made his buns longer. The tailor wanted one that leaned everything to the left. Each of them had four numbers of his own, and for each four numbers the professor had always built a new machine out of new iron.
+It stood in the wet grass with its brass plate turned to the wall, and behind it on the garden path stood the fourteenth, and a cart with the fifteenth was on its way. People had heard of Professor Abel's machines and had begun to order their own. The baker wanted one that made his buns longer. The tailor wanted one that leaned everything to the right. The list of orders had a thousand lines, with four numbers in each, and until now every new plate had meant a new machine out of new iron.
 
 Alice climbed over the fourteenth to get to the door. On the bench lay the paper bag from yesterday's lunch, with four things on it: the cross that goes in, the cross that comes out, and two lengths. She thought about the shed, the garden and the cart. If these four things were all there is to know about a machine, then nobody needed a thousand machines. One needed something that could be set to any cross and to any two lengths.
 
 ## Two that turn and one that stretches
 
-It took them the whole morning, and they used up most of the thirteenth. In the end three small machines stood on wheels in the middle of the shed. None of them could do much, and that was the good thing about them.
+It took them the whole morning, and they used up most of the thirteenth. In the end three small machines stood on wheels in the middle of the shed. Each of them had only one simple job.
 
 | Place | What it does | What you set on it | Letter |
 |---|---|---|---|
@@ -23,11 +23,11 @@ A machine that turns leaves each length and each right angle as it was. The lett
 
 ![Figure 1. The three machines on wheels, set for the lunch machine 3 0 / 4 5. What you put in on the left comes out on the right.](figs/01-en.svg)
 
-Here is the plan. The special cross of the lunch machine stands at a slant of $45$ degrees when it goes in. The stretching machine is too simple for that. It can only take hold of something that lies along the floor or stands upright. So the first machine must turn the cross back, by $45$ degrees to the right, until one arm lies flat and the other stands up. Now the second machine pulls the flat arm to $6.71$ and the upright arm to $2.24$. The last machine turns both arms to where they belong. The long arm must point to $(1,3)$, and that is $71.6$ degrees to the left.
+Here is the plan. A turn to the left means against the hands of the clock, and a turn to the right means with them. The special cross of the lunch machine stands at a slant of $45$ degrees when it goes in. The stretching machine is too simple for that. It can only take hold of something that lies along the floor or stands upright. So the first machine must turn the cross back, by $45$ degrees to the right, until one arm lies flat and the other stands up. Now the second machine pulls the flat arm to $6.71$ and the upright arm to $2.24$. The last machine turns both arms to where they belong. The long arm lies flat and must point one step along and three steps up, to $(1,3)$. For this it needs a turn of $71.6$ degrees to the left.
 
 ![Figure 2. The special cross goes through the three machines. The first one lays it straight, the second one stretches it, and the last one brings it into its place.](figs/02-en.svg)
 
-So the two arms of the cross arrive exactly where the lunch machine puts them. And all other arrows? Each of them is mixed from the two arms. A machine of this kind keeps the mixture: if an arrow has two parts of the first arm and one part of the second, then what comes out has two parts of the stretched first arm and one part of the stretched second arm. Whoever is right about the two arms is therefore right about everything.
+So the two arms of the cross arrive exactly where the lunch machine puts them. And all other arrows? Each of them is mixed from the two arms. A machine of this kind keeps the mixture: if an arrow has two parts of the first arm and one part of the second, then what comes out has two parts of the stretched first arm and one part of the stretched second arm. So it is enough to check the two arms.
 
 ## Oliver removes a machine
 
@@ -37,9 +37,9 @@ Oliver, who had carried most of the iron, looked at the first machine for some t
 
 Alice had to admit that it looked well. She sent a round biscuit through the two machines that were left and another through the old lunch machine, and she laid the results on top of each other. The two rims were the same all the way round.
 
-But these biscuits had come from the baker, who was fond of Euclid and had drawn him on every one of them in black icing. From the old machine came a cat who was long and thin and leaned forward, as if he had seen a bird. From Oliver's two machines came a cat who lay on his back, and was a great deal wider than any cat has a right to be.
+But these biscuits had come from the baker. He was fond of Euclid, the professor's cat, and had drawn him on every one of them in black icing. From the old machine came a cat who was long and thin and leaned forward, as if he had seen a bird. From Oliver's two machines came a cat who lay on his back, and was a great deal wider than any cat has a right to be.
 
-![Figure 3. The same biscuit from the lunch machine and from Oliver's two machines. The rims agree, and the cats do not.](figs/03-en.svg)
+![Figure 3. The same biscuit from the lunch machine and from Oliver's two machines. The rims are the same. The cat on the right lies on his back, with his head to the left.](figs/03-en.svg)
 
 ::: {.verse}
 **What the Circle Said**
@@ -94,27 +94,35 @@ Now the orders could come. The tailor got his leaning machine, although it seems
 | 0 −1 / 1 0 | 0° | 1 and 1 | 90° |
 | 2 0 / 0 0 | 0° | 2 and 0 | 0° |
 
-For the machine 0 −1 / 1 0, which is a quarter turn, Oliver found $20$ degrees to the right and then $110$ degrees to the left. That is correct as well. If the two stretches are equal, every cross stays a cross, and you may choose. Even when they are different, you can let both arms of a pair, $\mathbf v_1$ and $\mathbf u_1$, point the other way, and nothing changes behind the last machine. The two lengths have no such freedom. They are always the same, whoever does the work.
+For the machine 0 −1 / 1 0, which is a quarter turn, Oliver found $20$ degrees to the right and then $110$ degrees to the left. That is correct as well. If the two stretches are equal, every cross stays a cross, and you may choose. The two lengths have no such freedom. They are always the same, whoever does the work.
 
-A customer from the post office wanted 0 1 / 1 0, which lays every letter on its face. No turn does this. So the turning machines got a lever on the side that turns things over, as a mirror does, and mathematicians count this among the turns, because it pulls nothing. The determinant of chapter 7 says when: it tells how many times larger an area becomes, and it is negative if the figure is turned over. Then the lever is needed once.
+A customer from the post office wanted 0 1 / 1 0, which lays every letter on its face. No turn does this. So the turning machines got a lever on the side that turns things over, as a mirror does. It pulls nothing either, so from now on the word turn includes the mirror. The determinant of chapter 7 is negative if a machine turns figures over, and then the lever is needed once.
 
-Then came the sculptor. Her machine had two numbers for what goes in and three for what comes out:
+## The sculptor's plate
+
+The last customer was a sculptor. Her machine had two numbers for what goes in and three for what comes out:
 
 $$B=\begin{pmatrix}1&1\\0&1\\1&0\end{pmatrix}$$
 
-A flat drawing goes in, and it comes out standing at a slant in the room, like a plate that leans in a rack. The three machines manage this too. The first turns the drawing by $45$ degrees on the table. The second stretches it by $\sqrt3\approx1.73$ and $1$, and then writes a third number behind each pair, a height, which is always $0$. The last machine takes the plate, still flat on the table, and turns it in the room.
+A flat drawing goes in, and it comes out standing at a slant in the room, like a plate that leans in a rack. The three machines manage this too. The first turns the drawing by $45$ degrees on the table. The second stretches it by $\sqrt3\approx1.73$ and $1$, and it needs a third row, because three numbers must come out:
+
+$$\Sigma=\begin{pmatrix}\sqrt3&0\\0&1\\0&0\end{pmatrix}$$
+
+The third row makes a third number, a height, and with a row of zeros this height is always $0$. The last machine takes the plate, still flat on the table, and turns it in the room.
+
+Take the arrow $(1,1)$ once more. After the first turn it is $(1.41,0)$, after the stretch it is $(2.45,0,0)$, and the last turn puts it at $(2,1,1)$. That is what the plate of $B$ says, and the length is right: $\sqrt{4+1+1}\approx2.45$.
 
 ![Figure 6. The sculptor's machine. The disc is turned and stretched on the table, and then the last machine turns it in the room.](figs/06-en.svg)
 
-The height is $0$ for every arrow, so the row of zeros in $\Sigma$ and the third column of $U$ do no work. You may cross them out, and you have the **reduced** decomposition. Sculptors like it because it is shorter. With the third column you have the **full** one, and then $U$ is a real turn of the whole room.
+The height is $0$ for every arrow, so the row of zeros in $\Sigma$ and the third column of $U$ do no work. You may cross them out, and you have the **reduced** decomposition. With the third column you have the **full** one, and then $U$ is a real turn of the whole room.
 
-![Figure 7. Full and reduced decomposition of the sculptor's machine. The grey parts are multiplied by 0.](figs/07-en.svg)
+![Figure 7. Full and reduced decomposition of the sculptor's machine. A pale field is a number 0. The grey parts are only ever multiplied by 0.](figs/07-en.svg)
 
 ## What the professor knew already
 
 "But we have taken machines apart before," said Oliver. That was in chapter 8, with eigenvectors, and he was right. There a machine is written as $A=PDP^{-1}$, and the arrows in $P$ serve for the way in and for the way out. This is excellent if a machine has to work a hundred times, because the way out and the next way in cancel each other. But the arrows in $P$ can be crooked, and some machines, such as 1 2 / 0 1, do not have enough of them. The three machines need two crosses, and for that price they have right angles and never refuse a plate.
 
-One warning is for people who let a computer do it. Take the plate 1 1 / 0 0.00001 and a calculator that keeps eight places. In $A^{\mathsf T}A$ stands the number $1+0.0000000001$, and the calculator writes $1$. Then the second singular value comes out as $0$, although it is about $0.000007$. The squares have swallowed it. Good programs therefore find the two crosses without computing $A^{\mathsf T}A$ first. For paper and pencil it is the right way.
+One warning is for people who let a computer do it. Take the plate 1 1 / 0 0.00001 and a calculator that keeps eight digits after the point. In $A^{\mathsf T}A$ stands the number $1+0.0000000001$, and the calculator writes $1$. Then the second singular value comes out as $0$, although it is about $0.000007$. The number itself would have fitted into the calculator, but its square is too small. Good programs therefore find the two crosses without computing $A^{\mathsf T}A$ first. For paper and pencil it is the right way.
 
 ## The road so far
 
@@ -130,10 +138,10 @@ In the evening the cart took the old children to a farmer who needed something h
 | That is all you need to fetch
 | For a thousand jobs a day.
 |
-| Do not send the last one first,
-| Do not leave the first one out.
-| That is how a cat was cursed
-| With a sideways sort of snout.
+| Never let the last begin,
+| Never leave the first outside,
+| Or the cat that you put in
+| Comes out on his back, and wide.
 :::
 
 The shed had never been so tidy. Three machines stood there, each with a job that a child can understand, and together they are any machine at all. Oliver still walked round them, for he had a feeling that they were hiding something. If a machine lies open in its parts, what else can one read from them?
@@ -150,7 +158,7 @@ The shed had never been so tidy. Three machines stood there, each with a job tha
 >
 > **How to find it:** the columns of $V$ are eigenvectors of $A^{\mathsf T}A$, the $\sigma_i$ are the roots of its eigenvalues, and $\mathbf u_i=A\mathbf v_i/\sigma_i$ if $\sigma_i>0$. Fill up the rest of $U$ with arrows of length $1$ at right angles.
 >
-> **What is unique:** the singular values are. The columns of $U$ and $V$ are not.
+> **What is unique:** the singular values are. The columns of $U$ and $V$ are not. You may, for example, put a minus sign before $\mathbf u_i$ and $\mathbf v_i$ together, because the two signs cancel in the product.
 
 The letter $I$ is the machine that changes nothing, and $U^{\mathsf T}U=I$ says that $U^{\mathsf T}$ undoes what $U$ has done. The word orthogonal means turns together with mirrors.
 
@@ -177,10 +185,10 @@ The letter $I$ is the machine that changes nothing, and $U^{\mathsf T}U=I$ says 
 
 ## History notes
 
-**A lesson for students.** Eugenio Beltrami published the first of these decompositions in 1873, in a journal for the students of the Italian universities. He wanted to encourage them to become familiar with bilinear forms, which are another way to write a table of numbers. He treated only square tables whose inverse exists and whose singular values are all different. In the next year Camille Jordan published his own work, which did not depend on Beltrami's and was more complete. So the three machines were discovered twice within two years, and the first time it was meant as an exercise.
+**A lesson for students.** Eugenio Beltrami published the first of these decompositions in 1873, in a journal for the students of the Italian universities. He wanted to encourage them to become familiar with bilinear forms. These are formulas such as $3xu+4yu+5yv$, and the numbers in them make up a table, here 3 0 / 4 5. He treated only square tables whose inverse exists and whose singular values are all different. In the next year Camille Jordan published his own work, which did not depend on Beltrami's and was more complete. So the three machines were discovered twice within two years.
 
 *Source: G. W. Stewart, "On the Early History of the Singular Value Decomposition", SIAM Review 35, 1993, pages 551 to 566.*
 
-**The matrix on the bridge of the Enterprise.** In 1976 Cleve Moler and the film group of the laboratory in Los Alamos made a computer film of six minutes. Its title was "Matrices and Their Singular Values", and until then it had been shown only a few dozen times. In 1979 it came to the cinema with the first Star Trek film, where it runs on a display of the science officer on the bridge of the Enterprise. Very few of the people in the cinema can have known that they were looking at a matrix. Whoever has pushed three machines on wheels through the grass will know what to look for.
+**The matrix on the bridge of the Enterprise.** In 1976 Cleve Moler and the film group of the laboratory in Los Alamos made a computer film of six minutes. Its title was "Matrices and Their Singular Values", and until then it had been shown only a few dozen times. In 1979 it came to the cinema with the first Star Trek film, where it runs on a display of the science officer on the bridge of the Enterprise. Very few of the people in the cinema can have known that they were looking at a matrix.
 
 *Source: C. Moler, "1976 Matrix Singular Value Decomposition Film", Cleve's Corner, MathWorks, 10 December 2012.*
