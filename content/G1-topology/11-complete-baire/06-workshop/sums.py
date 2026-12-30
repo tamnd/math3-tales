@@ -59,7 +59,12 @@ if __name__ == '__main__':
     assert all(any(safe((turn, k / 20), w, .25) for w in WAYS) for turn in range(0, 360, 5) for k in range(21))  # a safe way for each straight thread
     assert [round(r, 4) for r in RADII] == [40, 10, 2.5, .625, .1562, .0391, .0098]
 
+    # why one of four directions is safe: the four centres make a square, and in each direction it is wider than the strip of 1/2
+    assert all(max(abs(cos(radians(a))), abs(sin(radians(a)))) >= .5**.5 - 1e-9 for a in range(91))
+    assert round(.5**.5, 1) == .7 and (8 * .5, round(8 * .3, 1), 8 * .25) == (4, 2.4, 2)
+
     # the dial
+    assert 9 < 30 * atan(1 / 3) < 10  # the mark of post 3 is in the last ten millimetres
     assert {n: (round(a, 1), round(m, 1)) for n, (a, m) in DIAL.items()} == {
         1: (45.0, 23.6), 2: (63.4, 13.9), 3: (71.6, 9.7), 5: (78.7, 5.9), 9: (83.7, 3.3), 100: (89.4, .3)}
     assert round(10 * POST * pi / 2) == 47

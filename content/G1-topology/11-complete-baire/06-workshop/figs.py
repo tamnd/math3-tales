@@ -9,16 +9,16 @@ BAIRE = ('dealer', dict(coat='#4b6b62', hair='#4a3a2c'))
 
 TEXT = {
     'en': dict(
-        old='the disc of the last turn', half='half as large?', quarter='a quarter as large?', thread='thread', needle='needle', road='road', dial='dial',
-        last='the last machine',
+        old='the disc of the last turn', half='half the radius?', quarter='a quarter?', thread='thread', needle='needle', road='road', dial='dial',
+        last='the last machine', high='height 1', floor='height 0', large='the last 10 mm of the dial', more='and so on',
         titles=['A disc with a dashed edge and an upright thread through its centre, and beside it a new disc in two sizes with question marks',
                 'A road with ten posts, a needle below post 0, threads from the needle to the posts and a quarter circle on which the threads make marks',
                 'A sheet of A4 paper cut into one large square and two squares of each smaller size',
                 'The graphs of x, x to the power 2, 5, 20 and 100 from 0 to 1. They all end at the height 1, and the later ones lie longer near 0']),
     'vi': dict(
-        old='hình tròn của lượt trước', half='nhỏ bằng nửa?', quarter='nhỏ bằng một phần tư?', thread='sợi chỉ', needle='cây kim', road='con đường', dial='mặt số',
-        last='máy cuối cùng',
-        titles=['Một hình tròn mép nét đứt có sợi chỉ đứng đi qua tâm, bên cạnh là hình tròn mới với hai cỡ và dấu hỏi',
+        old='hình tròn của lượt trước', half='cỡ 1/2?', quarter='cỡ 1/4?', thread='sợi chỉ', needle='cây kim', road='con đường', dial='mặt số',
+        last='máy cuối cùng', high='độ cao 1', floor='độ cao 0', large='10 mm cuối của mặt số', more='và cứ thế',
+        titles=['Một hình tròn mép nét đứt có sợi chỉ dọc đi qua tâm, bên cạnh là hình tròn mới với hai cỡ và dấu hỏi',
                 'Con đường có mười cột, cây kim ở dưới cột 0, các sợi chỉ căng từ kim tới các cột và một phần tư đường tròn có các vạch',
                 'Tờ giấy A4 được cắt thành một hình vuông lớn và mỗi cỡ nhỏ hơn hai hình vuông',
                 'Đồ thị của x, x mũ 2, mũ 5, mũ 20 và mũ 100 từ 0 tới 1. Tất cả đều kết thúc ở độ cao 1, và máy càng về sau càng nằm lâu ở gần 0']),
@@ -42,12 +42,12 @@ def game(t, num):
     circle(s, 440, 28, 16, BLUE, dash='5 4', width=2)
     s.text(486, 33, t['old'], at='start', size=15)
     s.text(200, 316, t['thread'], at='start', size=15)
-    s.add(kit.person(BAIRE, 600, 300, .75, -1))
+    s.add(kit.person(BAIRE, 630, 306, .7, -1))
     return s
 
 
 def dial(t, num):
-    s, x0, top, u = Sheet(700, 180), 40, 50, 66
+    s, x0, top, u = Sheet(700, 270), 40, 50, 66
     pin = top + u
     s.line(x0 - 14, top, x0 + 9.4 * u, top, INK, 3)
     for n in range(10):
@@ -64,6 +64,17 @@ def dial(t, num):
     s.line(x0 + u * .98, pin + 2, x0 + 1.4 * u, pin + 40, BLUE, 1.2)
     s.text(x0 + 1.4 * u + 6, pin + 48, t['dial'], BLUE, at='start', size=15)
     s.text(x0 + 8.8 * u, top + 26, t['road'], size=15, at='end')
+    # the last ten millimetres of the dial in large: 60 for each millimetre
+    y, X = 222, lambda n: 660 - 60 * 30 * atan(1 / n)
+    s.text(60, y - 28, t['large'], BLUE, at='start', size=15)
+    s.line(60, y, 660, y, BLUE, 3)
+    for n in range(3, 61):
+        s.line(X(n), y - (10 if n < 10 else 6), X(n), y + (10 if n < 10 else 6), ORANGE if n < 10 else GREY, 3 if n < 10 else 1)
+        if n < 10:
+            s.text(X(n), y + 30, str(n), bold=True, size=15)
+    s.line(660, y - 14, 660, y + 14, INK, 3)
+    s.text(660, y + 30, '90°', size=15)
+    s.text(560, y - 18, t['more'], GREY, size=14)
     return s
 
 
@@ -101,7 +112,8 @@ def row(t, num):
     s.line(x0, 300, x0 + 200, 300, INK, 4)
     s.add(f'<circle cx="{x0 + 200}" cy="300" r="6" fill="#fff" stroke="{INK}" stroke-width="2.5"/>')
     s.dot(x0 + 200, 100, INK, 6.5)
-    s.text(x0 + 186, 105, '1', at='end', bold=True, size=15)
+    s.text(x0 + 186, 105, t['high'], at='end', size=15)
+    s.text(x0 + 100, 290, t['floor'], size=15)
     s.text(x0, 322, '0', GREY, size=14)
     s.text(x0 + 200, 322, '1', GREY, size=14)
     return s

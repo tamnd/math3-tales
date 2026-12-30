@@ -8,7 +8,7 @@ Tales.start('six-threads', (box, lang) => {
   const text = (x, y, s, c = INK, z = 16, a = 'start') => el('text', { x, y, fill: c, 'font-size': z, 'text-anchor': a }, s);
   const names = vi ? ['trái', 'phải', 'lên', 'xuống'] : ['left', 'right', 'up', 'down'];
   const ask = (s, f) => el('button', { type: 'button', onclick: f }, s);
-  const sizes = (vi ? ['nhỏ bằng 1/2', 'nhỏ bằng 1/4'] : ['half as large', 'a quarter as large']).map((s, k) => ask(s, () => { size = k; way = -1; draw(); }));
+  const sizes = (vi ? ['cỡ 1/2', 'cỡ 1/4'] : ['half the radius', 'a quarter of the radius']).map((s, k) => ask(s, () => { size = k; way = -1; draw(); }));
   const ways = names.map((s, k) => ask(s, () => { way = k; const caught = judge(); if (caught) lost++; draw(); if (!caught) (turn < 5 ? next : again).focus(); }));
   const next = ask(vi ? 'Sợi tiếp theo' : 'Next thread', () => { turn++; way = -1; draw(); sizes[size].focus(); });
   const again = ask(vi ? 'Chơi lại' : 'Start again', () => { turn = 0; way = -1; lost = 0; draw(); });
