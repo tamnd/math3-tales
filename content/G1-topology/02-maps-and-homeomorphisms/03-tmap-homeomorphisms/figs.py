@@ -79,7 +79,7 @@ def knot(t, num):
         return ox + z * (sin(u) + 2 * sin(2 * u)), oy - z * (cos(u) - 2 * cos(2 * u))
 
     pieces = 120
-    arcs = sorted(range(pieces), key=lambda k: -sin(3 * 2 * pi * (k + .5) / pieces))
+    arcs = sorted(range(pieces), key=lambda k: round(-sin(3 * 2 * pi * (k + .5) / pieces), 6))
     for k in arcs:
         pts = [at(2 * pi * (k + j / 4) / pieces) for j in range(-2, 7)]
         s.curve(pts, INK, 15)
