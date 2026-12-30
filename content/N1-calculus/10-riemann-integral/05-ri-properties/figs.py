@@ -83,11 +83,11 @@ def path(s, lang, t, num):
     s.line(*m.at(x, near(x)), *m.at(x, depth(x)), INK, 2.5, '5 4')
     s.text(m.at(x, 0)[0] + 10, 286, '20', at='start', bold=True)
     s.text(m.at(x, 0)[0] + 10, 190, '64', at='start', bold=True)
-    s.text(m.at(x, 0)[0], 108, '20 + 64 = 84', bold=True)
+    s.text(m.at(x, 0)[0] - 6, 108, '20 + 64 = 84', at='end', bold=True)
     s.text(178, 280, t['elder'], bold=True)
     s.text(m.at(91, 0)[0], 180, t['younger'], bold=True)
     s.text(m.at(66, 0)[0] - 4, 206, t['path'], RUST, at='start', italic=True)
-    s.text(190, 70, t['river'], DARK, italic=True)
+    s.text(190, 60, t['river'], DARK, italic=True)
     s.text(320, 346, t['road'], size=15)
 
 
