@@ -3,9 +3,9 @@ title: Bản đồ tốt nhất của một thế giới nhiều chiều
 form: 2
 ---
 
-Oliver ngồi lên thế giới suốt mười lăm phút, vậy mà lúc cậu đứng dậy, thế giới vẫn tròn. Thế giới này làm bằng cao su màu xanh, là đồ của giáo sư Abel, xì hơi ra thì bỏ được vào túi áo. Oliver được giao đem về một tấm bản đồ của nó, mà bản đồ thì ai cũng biết là phải phẳng.
+Oliver ngồi lên thế giới suốt mười lăm phút, vậy mà lúc cậu đứng dậy, thế giới vẫn tròn. Thế giới này làm bằng cao su màu xanh, là đồ của giáo sư Abel, xì hơi ra thì bỏ được vào túi áo. Oliver được giao đem về một tấm bản đồ của thế giới, mà bản đồ thì ai cũng biết là phải phẳng.
 
-Alice có cách khác. Cô giơ quả bóng ra trước ngọn đèn đọc sách. Cao su mỏng, ánh sáng lọt qua, và trên tường hiện ngay một tấm bản đồ. Tấm này phẳng, làm chẳng tốn chút công nào, chỉ có điều Tây Ban Nha và New Zealand nằm đè lên nhau.
+Alice có cách khác. Cô bé giơ quả bóng ra trước ngọn đèn đọc sách. Cao su mỏng, ánh sáng lọt qua, và trên tường hiện ngay một tấm bản đồ. Tấm này phẳng, làm chẳng tốn chút công nào, chỉ có điều Tây Ban Nha và New Zealand nằm đè lên nhau.
 
 ![Hình 1. Ngọn đèn vẽ bản đồ phẳng của một thế giới tròn. Hai nơi ở hai phía đối nhau của quả bóng rơi vào cùng một điểm trên tường.](figs/01-vi.svg)
 
@@ -74,15 +74,15 @@ Tờ giấy nào là tốt nhất? Không cần tìm lại từ đầu. Lấy ph
 | Tổng bình phương bị mất của năm bông diên vĩ | 23,712 | 0,336 | 0,055 | 0,005 | 0 |
 | Khoảng cách điển hình từ bông hoa đến bản đồ, tính bằng cm | 2,18 | 0,26 | 0,11 | 0,03 | 0 |
 
-Khi $k=0$, mọi bông hoa dồn vào một điểm là trung bình. Dòng cuối dễ hiểu hơn dòng bình phương. Hãy chia đều tổng bị mất cho năm bông hoa rồi lấy căn bậc hai, ta sẽ biết một bông hoa nằm cách chỗ của mình trên bản đồ chừng bao xa. Với hai hướng thì khoảng một mi-li-mét.
+Khi $k=0$, mọi bông hoa dồn vào một điểm là trung bình. Hàng cuối dễ hiểu hơn hàng bình phương. Hãy chia đều tổng bị mất cho năm bông hoa rồi lấy căn bậc hai, ta sẽ biết một bông hoa nằm cách chỗ của mình trên bản đồ chừng bao xa. Với hai hướng thì khoảng một mi-li-mét.
 
-Sao không chọn luôn hai trong bốn số đo cho đơn giản? Cũng được. Cặp tốt nhất là chiều dài và chiều rộng cánh hoa, mất $2{,}24$. Tờ giấy theo hai phương chính chỉ mất $0{,}055$, ít hơn khoảng bốn mươi lần, vì mỗi trục của nó pha cả bốn số đo.
+Sao không chọn luôn hai trong bốn số đo cho đơn giản? Cũng được. Cặp tốt nhất là chiều dài và chiều rộng cánh hoa, mất $2{,}24$. Tờ giấy theo hai phương chính chỉ mất $0{,}055$, ít hơn khoảng bốn mươi lần, vì mỗi trục trên tờ này pha cả bốn số đo.
 
 ![Hình 4. Phần bị mất trên những tấm bản đồ khác nhau của năm bông diên vĩ. Bản đồ nào cũng có hai trục.](figs/04-vi.svg)
 
 Từ một chỗ trên bản đồ ta còn có thể đi ngược về. Xuất phát từ trung bình, đi theo hướng thứ nhất một đoạn bằng tọa độ thứ nhất, rồi theo hướng thứ hai một đoạn bằng tọa độ thứ hai. Ta sẽ đến cái bóng của bông hoa, chứ không đến đúng bông hoa. Ở truyện trước, khi dựng lại bông 3 từ hai lớp, chúng ta đã đi đúng con đường này.
 
-Nên giữ bao nhiêu hướng? Không quy tắc nào trả lời thay được nếu chưa biết bản đồ dùng làm gì. Để vẽ lên giấy thì lấy hai. Để cất giữ số liệu thì lấy thêm cho đến khi phần mất nhỏ hơn sai số của cây thước. Dù thế nào cũng nên ghi bên cạnh bản đồ rằng nó đã làm mất bao nhiêu.
+Nên giữ bao nhiêu hướng? Không quy tắc nào trả lời thay được nếu chưa biết bản đồ dùng làm gì. Để vẽ lên giấy thì lấy hai. Để cất giữ số liệu thì lấy thêm cho đến khi phần mất nhỏ hơn sai số của cây thước. Dù thế nào cũng nên ghi bên cạnh bản đồ phần đã mất là bao nhiêu.
 
 ## Hai đường thẳng dễ nhầm
 
@@ -102,7 +102,7 @@ Thi theo luật của đường nào thì đường ấy thắng. Biết chiều
 
 ## Những thứ không chịu nằm phẳng
 
-Quả bóng của Oliver lại được đặt lên bàn. Tâm của nó nằm bên trong lớp cao su, nơi chẳng có ai ở. Nếu các địa điểm rải đều trên mặt bóng thì mỗi hướng giữ một phần ba độ phân tán, nên tờ giấy nào qua tâm cũng giữ được hai phần ba và làm mất một phần ba. Không tờ nào hơn tờ nào. Mà thứ bị mất ở đây không phải là một sai số nhỏ. Đó là quãng đường từ Tây Ban Nha sang New Zealand.
+Quả bóng của Oliver lại được đặt lên bàn. Tâm quả bóng nằm bên trong lớp cao su, nơi chẳng có ai ở. Nếu các địa điểm rải đều trên mặt bóng thì mỗi hướng giữ một phần ba độ phân tán, nên tờ giấy nào qua tâm cũng giữ được hai phần ba và làm mất một phần ba. Không tờ nào hơn tờ nào. Mà thứ bị mất ở đây không phải là một sai số nhỏ. Đó là quãng đường từ Tây Ban Nha sang New Zealand.
 
 Một tờ giấy cuộn tròn còn đáng ngại hơn, vì trông rất hiền lành.
 
@@ -110,13 +110,13 @@ Một tờ giấy cuộn tròn còn đáng ngại hơn, vì trông rất hiền 
 
 Một con kiến bò trên giấy sẽ bảo hai dấu ấy ở xa nhau lắm. Tấm bản đồ chỉ biết khoảng cách đường chim bay, nên đặt chúng sát cạnh nhau. Cuộn giấy thật ra chỉ có một hướng, là hướng dọc theo giấy, nhưng hướng ấy uốn cong, còn phép chiếu thì chỉ biết những thứ phẳng. Có những phương pháp biết trải các đám mây như thế ra, nhưng muốn học chúng thì một mùa hè không đủ.
 
-Vì vậy, trước khi tin một tấm bản đồ, hãy hỏi ba câu. Đám mây có gần phẳng không, nghĩa là các độ mạnh bị bỏ đi có nhỏ không? Có điểm nào nằm xa hẳn các điểm khác, khiến bình phương của nó kéo cả tờ giấy về phía mình không? Các đặc điểm có đơn vị sao cho bình phương của chúng so sánh được với nhau không? Nếu có một câu trả lời đáng ngờ thì tờ giấy tìm được vẫn là tờ tốt nhất, nhưng có thể vẫn là một tấm bản đồ kém.
+Vì vậy, trước khi tin một tấm bản đồ, hãy hỏi ba câu. Đám mây có gần phẳng không, nghĩa là các độ mạnh bị bỏ đi có nhỏ không? Có điểm nào nằm xa hẳn các điểm khác, đến nỗi bình phương khoảng cách ấy kéo cả tờ giấy về phía điểm đó không? Các đặc điểm có đơn vị sao cho bình phương của chúng so sánh được với nhau không? Nếu có một câu trả lời đáng ngờ thì tờ giấy tìm được vẫn là tờ tốt nhất, nhưng có thể vẫn là một tấm bản đồ kém.
 
 ## Con đường đã đi
 
-![Hình 7. Cách làm tấm bản đồ phẳng tốt nhất, và cách biết nó đã làm mất bao nhiêu.](figs/07-vi.svg)
+![Hình 7. Cách làm tấm bản đồ phẳng tốt nhất, và cách biết bản đồ đã làm mất bao nhiêu.](figs/07-vi.svg)
 
-Giáo sư xì hơi thế giới rồi gấp lại. Alice viết lên chiếc phong bì đựng nó:
+Giáo sư xì hơi thế giới rồi gấp lại. Alice viết lên chiếc phong bì đựng quả bóng:
 
 ::: {.verse}
 **Cách đặt tờ giấy**
@@ -145,7 +145,7 @@ Tờ giấy trải các bông hoa ra rộng nhất có phải cũng là tờ là
 >
 > $$\lVert\mathbf z_i\rVert^2=\lVert Q^{\mathsf T}\mathbf z_i\rVert^2+\lVert\mathbf z_i-QQ^{\mathsf T}\mathbf z_i\rVert^2.$$
 >
-> **Hai mục tiêu là một:** tổng các số hạng thứ nhất ở vế phải lớn nhất đúng khi tổng các số hạng thứ hai nhỏ nhất.
+> **Hai mục tiêu là một:** tổng các số hạng thứ nhất ở vế phải lớn nhất khi và chỉ khi tổng các số hạng thứ hai nhỏ nhất.
 >
 > **Phẳng tốt nhất:** $Q=W_k$ cho phần mất nhỏ nhất, và phần mất ấy bằng $\sigma_{k+1}^2+\sigma_{k+2}^2+\cdots=(n-1)(\lambda_{k+1}+\lambda_{k+2}+\cdots)$.
 >
@@ -184,6 +184,6 @@ Vì sao $W_k$ tốt nhất? Phần giữ được của một $Q$ bất kỳ là
 
 *Nguồn: K. Pearson, "On Lines and Planes of Closest Fit to Systems of Points in Space", Philosophical Magazine, loạt 6, tập 2, 1901, trang 559 đến 572.*
 
-**Bản đồ châu Âu mà không cần bản đồ.** Năm 2008, John Novembre và các đồng nghiệp xem xét 1.387 người châu Âu. Với mỗi người, họ có dữ liệu ở gần hai trăm nghìn vị trí trong bộ gene. Đó là một bảng có 1.387 hàng và 197.146 cột. Họ vẽ tọa độ theo hai phương chính đầu tiên rồi xoay hình đi một chút. Hình ấy trông giống bản đồ châu Âu. Người cùng vùng đứng gần nhau, và có thể nhận ra bán đảo có Tây Ban Nha và Bồ Đào Nha, nhận ra cả nước Ý. Không ai cho phương pháp này biết gì về các nước. Hai hướng đã giữ lại được một điều mà rất nhiều đặc điểm cùng có chung.
+**Bản đồ châu Âu mà không cần bản đồ.** Năm 2008, John Novembre và các đồng nghiệp xem xét 1387 người châu Âu. Với mỗi người, họ có dữ liệu ở gần hai trăm nghìn vị trí trong bộ gene. Đó là một bảng có 1387 hàng và $197\,146$ cột. Họ vẽ tọa độ theo hai phương chính đầu tiên rồi xoay hình đi một chút. Hình ấy trông giống bản đồ châu Âu. Người cùng vùng đứng gần nhau, và có thể nhận ra bán đảo có Tây Ban Nha và Bồ Đào Nha, nhận ra cả nước Ý. Không ai cho phương pháp này biết gì về các nước. Hai hướng đã giữ lại được một điều mà rất nhiều đặc điểm cùng có chung.
 
 *Nguồn: J. Novembre và các tác giả khác, "Genes mirror geography within Europe", Nature 456, 2008, trang 98 đến 101.*

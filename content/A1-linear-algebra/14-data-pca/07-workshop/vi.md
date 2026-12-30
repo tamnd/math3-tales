@@ -3,7 +3,7 @@ title: Mùa hè của những mũi tên
 form: 2
 ---
 
-Cuốn sổ của Alice chỉ còn đúng một trang trắng, mà cả mùa hè thì muốn chen vào đấy. Oliver bảo để cậu viết cho, cậu viết chữ nhỏ lắm. Giáo sư Abel thì nói rằng muốn vẽ bản đồ một nơi nào, trước hết phải đi lại nơi ấy một lượt đã. Rồi ông bảo hai anh em xuống bếp.
+Cuốn sổ của cô bé Alice chỉ còn đúng một trang trắng, mà cả mùa hè thì muốn chen vào đấy. Oliver bảo để cậu viết cho, cậu viết chữ nhỏ lắm. Giáo sư Abel thì nói rằng muốn vẽ bản đồ một nơi nào, trước hết phải đi lại nơi ấy một lượt đã. Rồi ông bảo hai bạn xuống bếp.
 
 Vậy nên hôm nay có một buổi sáng với ba thí nghiệm, một buổi chiều với tám câu đố, và một buổi tối ở bến thuyền cũ, nơi mùa hè đã bắt đầu.
 
@@ -47,7 +47,7 @@ Phương thứ nhất nằm gần như dọc theo chiều dài và giữ 96 ph�
 
 Nếu là bạn, bạn sẽ xếp ngay theo chiều rộng, vì bạn biết con dao là gì. Phương pháp này thì không biết. Nó đi tìm những chênh lệch lớn, chứ không nói được chênh lệch nào khiến con dao là con dao.
 
-Dưới đáy ngăn kéo còn một chiếc nĩa dài $20$ xen-ti-mét, rộng $2{,}5$ xen-ti-mét. Hãy giữ nguyên các trung bình cũ và hai mũi tên cũ. Chiếc nĩa có hai tọa độ là $1{,}0$ và $-0{,}4$. Theo số thứ nhất, nó đứng giữa đám thìa canh. Theo số thứ hai, nó đứng giữa đám thìa cà phê. Trên bản đồ có đủ hai phương thì nó đứng riêng một mình.
+Dưới đáy ngăn kéo còn một chiếc nĩa dài $20$ xen-ti-mét, rộng $2{,}5$ xen-ti-mét. Hãy giữ nguyên các trung bình cũ và hai mũi tên cũ. Chiếc nĩa có hai tọa độ là $1{,}0$ và $-0{,}4$. Theo số thứ nhất, chiếc nĩa đứng giữa đám thìa canh. Theo số thứ hai, chiếc nĩa lại đứng giữa đám thìa cà phê. Trên bản đồ có đủ hai phương thì chiếc nĩa đứng riêng một mình.
 
 Nếu ai đó ghi chiều rộng bằng mi-li-mét, mọi chênh lệch về chiều rộng sẽ lớn gấp mười. Khi ấy phương thứ nhất nằm gần như dọc theo chiều rộng, và các đống đồ đổi chỗ. Hãy thử xem, rồi hẵng cất thìa vào ngăn kéo.
 
@@ -57,7 +57,7 @@ Với khu vườn, hai phương là đủ. Nếu có tới một nghìn phương
 
 Người khách thứ nhất lấy một phần hai mươi chiếc bánh. Người thứ hai lấy một phần hai mươi chỗ bánh còn lại, và những người sau ai cũng làm như thế. Có một nghìn người xếp hàng. Đến lúc 95 phần trăm chiếc bánh đã hết thì bao nhiêu người đã có phần? Hãy đoán và ghi lại.
 
-| Số khách đã lấy bánh | 1 | 14 | 28 | 59 | 1.000 |
+| Số khách đã lấy bánh | 1 | 14 | 28 | 59 | 1000 |
 |---|---:|---:|---:|---:|---:|
 | Phần bánh đã hết | 5% | 51,2% | 76,2% | 95,2% | chỉ còn vụn |
 
@@ -105,7 +105,7 @@ Nhưng nếu cắt bánh thành một nghìn miếng bằng nhau thì 95 phần 
 | 14.1 | Những bông hoa nào giống nhau? | Mỗi bông là một điểm, bông nào giống nhau thì nằm gần nhau | Đổi đơn vị thì người ở gần có thể thành người khác |
 | 14.2 | Hai đặc điểm có đi cùng nhau không? | Dấu của hiệp phương sai trả lời, còn hệ số tương quan cho biết các điểm nằm sát một đường thẳng đến đâu | Chỉ thấy xu hướng thẳng, và không cho biết nguyên nhân |
 | 14.3 | Trên đường thẳng nào thì các cái bóng nằm xa nhau nhất? | Trên đường thẳng của vector riêng của $S$ có trị riêng lớn nhất | Một số ghi sai cũng làm lệch hướng, và có khi chênh lệch nhỏ mới quan trọng |
-| 14.4 | Có lấy được các hướng ngay từ bảng số không? | Có, ba cỗ máy cho đủ hướng, độ mạnh và chỗ đứng | Phải định tâm bảng số trước |
+| 14.4 | Liệu có lấy được các hướng ngay từ bảng số? | Có, ba cỗ máy cho đủ hướng, độ mạnh và chỗ đứng | Phải định tâm bảng số trước |
 | 14.5 | Tấm bản đồ phẳng nào mất ít nhất? | Tấm đi qua trung bình, dọc theo đúng các hướng ấy | Đám mây cong thì không nằm vừa trên một phẳng |
 | 14.6 | Tấm bản đồ kể được gì? | Có những nhóm nào, còn các hệ số cho biết ý nghĩa của các trục | Bản đồ không biết tên, và gần nhau trên bản đồ có khi vẫn xa nhau trong vườn |
 
@@ -123,7 +123,7 @@ Dưới bảng này, Alice viết một bài thơ cho cả cuốn sách:
 | Phương trình vô nghiệm? Xin thưa:
 | Lấy ngay hình chiếu, gần chưa ai bằng.
 | Riêng vài mũi vẫn thẳng băng,
-| Dài ra, ngắn lại, chẳng màng rẽ ngang.
+| Dài ra, ngắn lại, chẳng văng sang ngang.
 | Xoay rồi kéo, lại xoay sang:
 | Máy nào cũng chỉ ba chàng ấy thôi.
 | Mùa hè nào phẳng, than ôi,
@@ -136,7 +136,7 @@ Buổi tối, họ ra ngồi ở bến thuyền cũ. Alice làm với mùa hè �
 
 | Chương | Đã đến những đâu | Bây giờ nói được điều gì |
 |---:|---|---|
-| 1 | Dòng sông và con thuyền | Mũi tên là một dãy số, cộng được và kéo giãn được |
+| 1 | Dòng sông và con thuyền | Mũi tên là một bộ số, cộng được và kéo giãn được |
 | 2 | Những chiếc cân trong tiệm ông Edmund | Một hệ phương trình tuyến tính vô nghiệm, có đúng một nghiệm, hoặc có vô số nghiệm |
 | 3 | Nhà kho gạch đỏ | Ma trận là một cỗ máy, tích là hai cỗ máy nối nhau |
 | 4 | Vương quốc có mười điều luật | Thứ gì tuân theo các luật cộng và kéo giãn thì là vector |

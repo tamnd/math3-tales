@@ -17,7 +17,7 @@ TEXT = {
                 'Nine steps: arrows, machines, keys, lines that stay, right angles, nearest answer, symmetry, three machines, the map', 'Two maps of the river. With the bow due north the boat lands in the reeds, and with the bow to the north-west side it lands at the oak']),
     'vi': dict(
         variance='phương sai', angle='góc của đường thẳng', long='chiều dài', wide='chiều rộng', first='tọa độ thứ nhất', second='tọa độ thứ hai', fork='nĩa', kinds=['thìa cà phê', 'thìa canh', 'dao ăn'], cm='1 cm',
-        gone='phần bánh đã hết', guests='số khách đã lấy bánh', small='miếng sau nhỏ hơn miếng trước', equal='các miếng bằng nhau', thousand='1.000', slong='Đài: dài (cm)', swide='Đài: rộng (cm)', all='cả 150 bông',
+        gone='phần bánh đã hết', guests='số khách đã lấy bánh', small='miếng sau nhỏ hơn miếng trước', equal='các miếng bằng nhau', thousand='1000', slong='Đài: dài (cm)', swide='Đài: rộng (cm)', all='cả 150 bông',
         road=[('Mũi tên', 'ch. 1: cộng và kéo giãn'), ('Cỗ máy', 'ch. 3: biến đổi mũi tên'), ('Chìa khóa', 'ch. 5: đổi cách ghi số'), ('Đường đứng yên', 'ch. 8: vector riêng'), ('Góc vuông', 'ch. 10: cái bóng'), ('Đáp án gần nhất', 'ch. 11: sai số nhỏ nhất'), ('Đối xứng', 'ch. 12: trục vuông góc'), ('Ba cỗ máy', 'ch. 13: mọi ma trận'), ('Tấm bản đồ', 'ch. 14: khu vườn trên giấy')],
         days=['ngày đầu tiên', 'buổi tối cuối cùng'], oak='cây sồi', reeds='bụi lau', landing='bến thuyền', north='bắc', oars='mái chèo', river='dòng sông', way='thuyền',
         titles=['Năm điểm xanh với một đường thẳng ở góc 20 độ, năm cái bóng màu cam trên đường ấy, và bên dưới là thang góc có chín chấm', 'Chín món đồ trong ngăn kéo chia thành ba nhóm, hai mũi tên vuông góc, và hai trục số ghi các tọa độ',

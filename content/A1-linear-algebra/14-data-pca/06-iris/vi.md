@@ -13,7 +13,7 @@ Oliver thấy thế thật nhẫn tâm. Nhưng ai đã biết tên thì nhìn đ
 
 ## Tấm bản đồ trên bãi cỏ
 
-Họ đi lại con đường đã quen từ ba truyện trước. Bông hoa trung bình của khu vườn này là $(5{,}84;\ 3{,}06;\ 3{,}76;\ 1{,}20)$, khác với bông ở truyện 14.1, vì bây giờ có nhiều hoa hơn. Alice lấy từng hàng trừ đi trung bình, rồi tìm bốn phương chính của bảng còn lại. Mọi số đo đều tính bằng xen-ti-mét, và cô để nguyên như thế.
+Họ đi lại con đường đã quen từ ba truyện trước. Bông hoa trung bình của khu vườn này là $(5{,}84;\ 3{,}06;\ 3{,}76;\ 1{,}20)$, khác với bông ở truyện 14.1, vì bây giờ có nhiều hoa hơn. Alice lấy từng hàng trừ đi trung bình, rồi tìm bốn phương chính của bảng còn lại. Mọi số đo đều tính bằng xen-ti-mét, và cô bé để nguyên như thế.
 
 | Hướng | 1 | 2 | 3 | 4 |
 |---|---:|---:|---:|---:|
@@ -92,7 +92,7 @@ Nhãn 115 và nhãn 135 lại là chuyện khác. Trên cỏ chúng chỉ cách 
 
 Bản đồ đã bỏ đi hai hướng, và hai bông hoa khác nhau đúng ở phần bị bỏ. Cánh của một bông rộng $2{,}4$ xen-ti-mét, cánh của bông kia chỉ rộng $1{,}4$. Bản đồ nào bỏ bớt hướng cũng có thể gặp chuyện như vậy, nhưng chỉ theo một chiều. Chiếu bóng xuống có thể làm hai vật xích lại gần nhau, chứ không bao giờ đẩy chúng ra xa. Hai nhãn đứng xa nhau trên cỏ thì hai bông hoa ngoài vườn cũng xa nhau ít nhất chừng ấy. Hai nhãn đứng gần nhau thì hoa có thể giống nhau, có thể không, và phải giở sổ ra xem.
 
-Ở đây chuyện ấy không hay xảy ra. Một bông hoa điển hình chỉ nằm cách chỗ của mình trên tờ giấy $0{,}32$ xen-ti-mét. Nếu hỏi từng chiếc nhãn xem ai đứng gần mình nhất trên cỏ, thì trong 150 lần hỏi có 144 lần người láng giềng ấy cùng tên loài với nó.
+Ở đây chuyện ấy không hay xảy ra. Một bông hoa điển hình chỉ nằm cách chỗ của mình trên tờ giấy $0{,}32$ xen-ti-mét. Nếu hỏi từng chiếc nhãn xem ai đứng gần mình nhất trên cỏ, thì trong 150 lần hỏi có 144 lần người láng giềng ấy cùng tên loài với chiếc nhãn được hỏi.
 
 ## Ba tấm bản đồ của một khu vườn
 
@@ -106,7 +106,7 @@ Oliver vẫn còn giữ chiếc thước mi-li-mét. Truyện 14.1 đã kể chi
 | Đã chuẩn hóa | 73,0 và 22,9 phần trăm | hai số đo của cánh và chiều dài đài, góp gần đều nhau |
 | Chiều rộng đài bằng mi-li-mét | 84,6 và 14,8 phần trăm | chiều rộng đài, với hệ số 0,98 |
 
-Tấm thứ ba giữ được hơn 99 phần trăm, vậy mà lại kém nhất. Trục dài của nó gần như chỉ cho biết đài hoa rộng bao nhiêu, và dọc theo trục ấy cả ba loài nằm chồng lên nhau. Phần trăm cao chỉ cho biết bản đồ trung thành với bảng số, còn chính bảng số ấy thì đã lệch.
+Tấm thứ ba giữ được hơn 99 phần trăm, vậy mà lại kém nhất. Trục dài của tấm này gần như chỉ cho biết đài hoa rộng bao nhiêu, và dọc theo trục ấy cả ba loài nằm chồng lên nhau. Phần trăm cao chỉ cho biết bản đồ trung thành với bảng số, còn chính bảng số ấy thì đã lệch.
 
 Hai tấm đầu đều dùng được. Ở tấm thứ nhất, một xen-ti-mét là một xen-ti-mét, đo ở đâu cũng thế. Ở tấm thứ hai, đặc điểm nào cũng có tiếng nói ngang nhau. Cả hai tấm đều có hòn đảo của setosa. Vì các bông hoa này đều đo bằng xen-ti-mét, Alice giữ tấm thứ nhất và ghi cách chọn đơn vị ở bên dưới, như người ta ghi tỉ lệ dưới một tấm bản đồ.
 
@@ -178,7 +178,7 @@ Quy tắc về khoảng cách vẫn là định lý Pythagoras. Hiệu của hai
 
 1. Một bông hoa giống hệt bông trung bình, chỉ có cánh dài hơn một xen-ti-mét. Chiếc que của bông hoa ấy cắm ở đâu trên bãi cỏ?
 2. Hai chiếc que cách nhau $2$ mét trên cỏ. Có thể nói gì về khoảng cách giữa hai bông hoa ngoài vườn? Còn nếu hai que cắm chung một lỗ thì sao?
-3. Oliver bảo: "Hướng thứ nhất giữ được 92,5 phần trăm độ phân tán, vậy chỉ cần nó là gọi đúng tên 92,5 phần trăm số hoa." Sai ở đâu?
+3. Oliver bảo: "Hướng thứ nhất giữ được 92,5 phần trăm độ phân tán, vậy chỉ cần phương ấy là gọi đúng tên 92,5 phần trăm số hoa." Sai ở đâu?
 
 ::: {.answers}
 **Lời giải.** 1. Chỉ có chênh lệch thứ ba khác $0$, nên hai tọa độ chính là hai hệ số của chiều dài cánh: sang phải $0{,}86$ mét và xuống dưới $0{,}17$ mét. 2. Khoảng cách ấy ít nhất là $2$ xen-ti-mét. Nếu hai que chung một lỗ thì hai bông hoa có tọa độ bằng nhau theo hai hướng đã giữ, nhưng vẫn có thể khác nhau theo hai hướng đã bỏ. 3. Phần trăm ấy nói về bình phương các chênh lệch chứ không nói về tên. Một hướng có thể giữ gần hết độ phân tán mà chẳng tách được loài nào, như trục dài của tấm bản đồ thứ ba. Ở đây hướng thứ nhất tình cờ tách các loài khá tốt, và phải mở phong bì ra ta mới biết điều đó.

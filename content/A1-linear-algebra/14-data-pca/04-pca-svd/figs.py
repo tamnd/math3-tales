@@ -20,11 +20,11 @@ TEXT = {
         machine=['xoay', 'kéo', 'xoay'], card=['công thức', 'độ mạnh', 'chỗ đứng'], letter=['Wᵀ', 'Σ', 'U'], sub=['pha thế nào', 'mạnh đến đâu', 'ai đứng ở đâu'], table='bảng đã định tâm Z', width='rộng', length='dài', leaf='Lá',
         size='cỡ', shape='dáng', x='chiều dài đài hoa', y='chiều dài cánh hoa', raw='bảng chưa định tâm:', raw2='mũi tên chỉ tới đám mây', own='bảng đã định tâm:', own2='mũi tên nằm dọc đám mây', middle='bông hoa trung bình', origin='gốc',
         whole='bảng đã định tâm', one='lớp 1', two='lớp 2', rest='lớp 3 và lớp 4', columns='các cột: Đài: dài, Đài: rộng, Cánh: dài, Cánh: rộng', flower='bông',
-        photos='bảng số', rows='100 hàng', cols='4.096 cột', s='ma trận S', rs='4.096 hàng', entries='409.600 ô', many='16.777.216 ô',
+        photos='bảng số', rows='100 hàng', cols='4096 cột', s='ma trận S', rs='4096 hàng', entries='409 600 ô', many='16 777 216 ô',
         road=[('Định tâm', 'trung bình về gốc'), ('Xoay', 'đến khi các cột vuông góc'), ('Đo', 'độ dài cột là độ mạnh'), ('Chia', 'còn lại là chỗ đứng'), ('Tọa độ mới', 'chỗ đứng nhân độ mạnh'), ('Giữ lại', 'những lớp mạnh')],
         titles=['Ba cỗ máy trên bánh xe đứng giữa những bông diên vĩ. Ba tấm thẻ ghi công thức, độ mạnh và chỗ đứng', 'Bảng đã định tâm của năm chiếc lá là tích của bảng chỗ đứng U, hai độ mạnh 6 và 2, và bảng công thức',
                 'Năm bông diên vĩ theo chiều dài đài và chiều dài cánh. Một mũi tên đi từ gốc tới đám mây, mũi tên kia nằm dọc theo đám mây',
-                'Bảng đã định tâm của năm bông diên vĩ là tổng của lớp 1, lớp 2 và một phần dư rất nhạt', 'Một dải mỏng có 100 hàng và một hình vuông lớn có 4.096 hàng, cả hai đều có 4.096 cột', 'Sáu bước: định tâm, xoay, đo, chia, tọa độ mới, giữ lại']),
+                'Bảng đã định tâm của năm bông diên vĩ là tổng của lớp 1, lớp 2 và một phần dư rất nhạt', 'Một dải mỏng có 100 hàng và một hình vuông lớn có 4096 hàng, cả hai đều có 4096 cột', 'Sáu bước: định tâm, xoay, đo, chia, tọa độ mới, giữ lại']),
 }
 
 

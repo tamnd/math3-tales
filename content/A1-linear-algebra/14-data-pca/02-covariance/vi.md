@@ -3,7 +3,7 @@ title: Những đặc điểm thường đi cùng nhau
 form: 2
 ---
 
-Hai vị khách cùng đến trễ bữa trà một hôm thì đó là chuyện tình cờ. Nhưng nếu suốt mùa hè, hễ người này trễ là người kia cũng trễ, thì phải có ai đó hỏi xem họ đã ở đâu. Alice bắt đầu nghĩ như thế về những bông diên vĩ. Trong sổ của bà Margaret, bông nào cánh dài thì đài cũng dài, bông nào cánh ngắn thì đài cũng ngắn, cứ như hai chiều dài ấy đã hẹn nhau từ trước.
+Hai vị khách cùng đến trễ bữa trà một hôm thì đó là chuyện tình cờ. Nhưng nếu suốt mùa hè, hễ người này trễ là người kia cũng trễ, thì phải có ai đó hỏi xem họ đã ở đâu. Cô bé Alice bắt đầu nghĩ như thế về những bông diên vĩ. Trong sổ của bà Margaret, bông nào cánh dài thì đài cũng dài, bông nào cánh ngắn thì đài cũng ngắn, cứ như hai chiều dài ấy đã hẹn nhau từ trước.
 
 "Diên vĩ thì cháu có hỏi cả ngày chúng cũng chẳng nói," bà Margaret bảo. "Hỏi mấy cây bí ấy. Bí thật thà lắm." Bà là chủ khu vườn, đã tự tay đo từng bông hoa ở đây, nên cây nào đáng tin bà đều biết.
 
@@ -26,7 +26,7 @@ Cậu đã so nhầm thứ. Không ai hỏi chiều rộng có *bằng* chiều 
 | 5 | 7 | 6 | +3 | +1 | 3 |
 | **Tổng** | | | **0** | **0** | **16** |
 
-Bây giờ lá 5 kể một chuyện khác hẳn. So với cả nhóm, nó vừa rộng hơn, vừa dài hơn.
+Bây giờ lá 5 kể một chuyện khác hẳn. So với cả nhóm, chiếc lá ấy vừa rộng hơn, vừa dài hơn.
 
 ## Dấu của tích cho biết hai số đứng về phía nào
 
@@ -44,7 +44,7 @@ Nếu đem chiều rộng nhân với chính nó thì mỗi tích là một bìn
 
 ## Chiếc lá dưới cuốn từ điển
 
-Oliver tin ngay, và lần này cậu tin quá đà. Lá rộng thì dài, cậu bảo, vậy cứ làm cho lá rộng ra là nó sẽ dài thêm. Cậu ngắt chiếc lá nhỏ nhất, kẹp dưới cuốn từ điển của bà Margaret, rồi ngồi lên cuốn từ điển đến tận giờ đi ngủ.
+Oliver tin ngay, và lần này cậu tin quá đà. Lá rộng thì dài, cậu bảo, vậy cứ làm cho lá rộng ra thì lá sẽ dài thêm. Cậu ngắt chiếc lá nhỏ nhất, kẹp dưới cuốn từ điển của bà Margaret, rồi ngồi lên cuốn từ điển đến tận giờ đi ngủ.
 
 Sáng hôm sau, chiếc lá phẳng phiu không chê vào đâu được. Nó thoang thoảng mùi giấy cũ, và vẫn dài đúng $2$ xen-ti-mét.
 
@@ -95,7 +95,7 @@ Tưới đến ba cốc thì càng nhiều nước cây càng lớn. Quá ba c�
 
 ## Mọi cặp trong một bảng
 
-Mỗi bông diên vĩ trong sổ có bốn số đo, mà bốn đặc điểm thì ghép được sáu cặp. Tính riêng sáu lần thì mất toi một buổi chiều. Nhưng hãy nhìn bảng đã định tâm của năm chiếc lá và gọi nó là $Z$. Chép thêm một bản rồi đặt nằm ngang, để cột biến thành hàng. Bản chép ấy ký hiệu là $Z^{\mathsf T}$, gọi là ma trận chuyển vị của $Z$. Bây giờ đem nhân hai bảng. Như ở Chương 3, nhân ma trận nghĩa là lấy từng hàng bên trái nhân với từng cột bên phải rồi cộng lại, đúng cái việc ta vừa làm bằng tay.
+Mỗi bông diên vĩ trong sổ có bốn số đo, mà bốn đặc điểm thì ghép được sáu cặp. Tính riêng sáu lần thì mất toi một buổi chiều. Nhưng hãy nhìn bảng đã định tâm của năm chiếc lá, và đặt tên cho bảng là $Z$. Chép thêm một bản rồi đặt nằm ngang, để cột biến thành hàng. Bản chép ấy ký hiệu là $Z^{\mathsf T}$, gọi là ma trận chuyển vị của $Z$. Bây giờ đem nhân hai bảng. Như ở Chương 3, nhân ma trận nghĩa là lấy từng hàng bên trái nhân với từng cột bên phải rồi cộng lại, đúng cái việc ta vừa làm bằng tay.
 
 ![Hình 4. Một phép nhân tìm ra mọi tổng các tích. Chia cho 4, ta được ma trận hiệp phương sai.](figs/04-vi.svg)
 
@@ -103,17 +103,17 @@ Mỗi bông diên vĩ trong sổ có bốn số đo, mà bốn đặc điểm th
 
 $$S=\frac1{n-1}Z^{\mathsf T}Z=\begin{bmatrix}5&4\\4&5\end{bmatrix}.$$
 
-Ở đây $n$ là số chiếc lá. Các phương sai nằm trên đường chéo, từ góc trên bên trái xuống góc dưới bên phải. Các hiệp phương sai nằm hai bên, mỗi số xuất hiện hai lần, vì rộng với dài hay dài với rộng thì cũng là một. Ma trận có hai nửa soi gương qua đường chéo như vậy gọi là **ma trận đối xứng**.
+Ở đây $n$ là số chiếc lá. Các phương sai nằm trên **đường chéo chính**, từ góc trên bên trái xuống góc dưới bên phải. Các hiệp phương sai nằm hai bên, mỗi số xuất hiện hai lần, vì rộng với dài hay dài với rộng thì cũng là một. Ma trận có hai nửa soi gương qua đường chéo chính như vậy gọi là **ma trận đối xứng**.
 
 Có bảng ấy trong tay, Alice quay lại với năm bông diên vĩ đầu tiên của cuốn sổ. Bảng định tâm của chúng có năm hàng và bốn cột, nên $S$ có bốn hàng và bốn cột.
 
 ![Hình 5. Ma trận hiệp phương sai của năm bông diên vĩ. Các phương sai được in đậm.](figs/05-vi.svg)
 
-Chiều dài cánh hoa và chiều dài đài hoa có hiệp phương sai $1{,}45$, một số dương. Riêng chiều rộng đài hoa thì ngang bướng. Hiệp phương sai của nó với ba đặc điểm kia đều âm, nghĩa là trong năm bông này, đài càng rộng thì cánh thường càng ngắn.
+Chiều dài cánh hoa và chiều dài đài hoa có hiệp phương sai $1{,}45$, một số dương. Riêng chiều rộng đài hoa thì ngang bướng. Hiệp phương sai của đặc điểm này với ba đặc điểm kia đều âm, nghĩa là trong năm bông này, đài càng rộng thì cánh thường càng ngắn.
 
 ## Bảng số trả lời cả những câu chưa ai hỏi
 
-Mỗi chiếc lá có chiều rộng $w$ và chiều dài $l$. Sao phải dừng ở đó? Alice ghép chúng thành hai đặc điểm mới. Tổng $w+l$ lớn khi lá to, nên nó đo cỡ lá. Hiệu $w-l$ lớn khi lá bè ngang và nhỏ khi lá thon dài, nên nó đo dáng lá.
+Mỗi chiếc lá có chiều rộng $w$ và chiều dài $l$. Sao phải dừng ở đó? Alice ghép chúng thành hai đặc điểm mới. Tổng $w+l$ lớn khi lá to, nên dùng để đo cỡ lá. Hiệu $w-l$ lớn khi lá bè ngang và nhỏ khi lá thon dài, nên dùng để đo dáng lá.
 
 | Lá | Cỡ $w+l$, đã định tâm | Dáng $w-l$, đã định tâm |
 |---|---:|---:|
@@ -130,11 +130,11 @@ Thật ra cô chẳng cần lập bảng. Bình phương của một tổng là 
 
 Ghép cách nào cũng thế. Cứ nhân chiều rộng với một hệ số $a$, chiều dài với một hệ số $b$ rồi cộng lại. Cũng bình phương như trên, ta được phương sai $5a^2+5b^2+2ab\cdot4$, và mọi số cần dùng đều có trong $S$.
 
-Phương sai ấy không bao giờ âm, vì nó là một tổng bình phương chia cho một số dương. Do đó không phải bảng nào cũng dùng được. Ma trận có số $1$ trên đường chéo và số $3$ ở hai bên trông rất hiền lành, nhưng hiệu của hai đặc điểm sẽ có phương sai $1+1-2\cdot3=-4$. Không có đám lá nào trên đời cho ra ma trận hiệp phương sai như vậy. Ma trận đối xứng không bao giờ cho kết quả âm gọi là **nửa xác định dương**, và ma trận hiệp phương sai nào cũng có tính chất ấy.
+Phương sai ấy không bao giờ âm, vì đó là một tổng bình phương chia cho một số dương. Do đó không phải bảng nào cũng dùng được. Ma trận có số $1$ trên đường chéo chính và số $3$ ở hai bên trông rất hiền lành, nhưng hiệu của hai đặc điểm sẽ có phương sai $1+1-2\cdot3=-4$. Không có đám lá nào trên đời cho ra ma trận hiệp phương sai như vậy. Ma trận đối xứng không bao giờ cho kết quả âm gọi là **nửa xác định dương**, và ma trận hiệp phương sai nào cũng có tính chất ấy.
 
-## Con số không cần xen-ti-mét
+## Một con số chẳng cần xen-ti-mét
 
-Hiệp phương sai bằng $4$ là chặt hay lỏng? Thử ghi chiều rộng bằng mi-li-mét. Mỗi chiều rộng lớn gấp $10$ lần, và hiệp phương sai thành $40$. Lá thì vẫn nguyên đó. Vậy độ lớn của hiệp phương sai phụ thuộc vào chiếc thước, nên tự nó không nói được chặt hay lỏng.
+Hiệp phương sai bằng $4$ là chặt hay lỏng? Thử ghi chiều rộng bằng mi-li-mét. Mỗi chiều rộng lớn gấp $10$ lần, và hiệp phương sai thành $40$. Lá thì vẫn nguyên đó. Vậy độ lớn của hiệp phương sai phụ thuộc vào chiếc thước, nên tự con số ấy không nói được chặt hay lỏng.
 
 Cách chữa vẫn là cách của truyện 14.1: chia cho hai độ lệch chuẩn, tức căn bậc hai của hai phương sai. Đổi đơn vị thì cả tử và mẫu cùng tăng như nhau, nên đơn vị biến mất. Kết quả gọi là **hệ số tương quan**:
 
@@ -142,7 +142,7 @@ $$r=\frac{4}{\sqrt5\cdot\sqrt5}=0{,}8,\qquad\text{tính bằng mi-li-mét}\qquad
 
 ![Hình 7. Đổi đơn vị làm hình giãn ra và hiệp phương sai thay đổi. Hệ số tương quan vẫn giữ nguyên.](figs/07-vi.svg)
 
-Hệ số tương quan luôn nằm từ $-1$ đến $1$, và hai cách ghép lúc nãy cho biết vì sao. Chia mỗi đặc điểm cho độ lệch chuẩn của nó thì cả hai có phương sai $1$ và hiệp phương sai $r$. Khi đó tổng của chúng có phương sai $2+2r$, hiệu có phương sai $2-2r$. Hai số này không thể âm, nên $r$ không xuống dưới $-1$ và không vượt quá $1$. Nếu $r=1$ thì phương sai của hiệu bằng $0$, và mọi điểm nằm trên một đường thẳng đi lên. Nếu $r=-1$, chúng nằm trên một đường thẳng đi xuống.
+Hệ số tương quan luôn nằm từ $-1$ đến $1$, và hai cách ghép lúc nãy cho biết vì sao. Chia mỗi đặc điểm cho độ lệch chuẩn của chính đặc điểm ấy thì cả hai có phương sai $1$ và hiệp phương sai $r$. Khi đó tổng của chúng có phương sai $2+2r$, hiệu có phương sai $2-2r$. Hai số này không thể âm, nên $r$ không xuống dưới $-1$ và không vượt quá $1$. Nếu $r=1$ thì phương sai của hiệu bằng $0$, và mọi điểm nằm trên một đường thẳng đi lên. Nếu $r=-1$, chúng nằm trên một đường thẳng đi xuống.
 
 | Dùng | Khi nào |
 |---|---|
@@ -153,7 +153,7 @@ Dùng hệ số tương quan cũng phải trả giá như khi chuẩn hóa: đ�
 
 ![Hình 8. Ma trận tương quan của năm bông diên vĩ.](figs/08-vi.svg)
 
-Vậy hoa có biết hẹn nhau không? Chiều dài cánh và chiều dài đài có hệ số tương quan $0{,}958$. Đúng như Alice ngờ, chúng đi cùng nhau gần như đều bước. Ai xếp đặt chuyện ấy thì các con số không nói. Lề cuốn sổ có một gợi ý: bông 1 và bông 2 thuộc cùng một loài, ba bông còn lại thuộc hai loài khác có hoa lớn hơn. Chiều dài và chiều rộng cánh hoa còn đạt tới $0{,}999$. Biết số này là đoán gần trúng số kia, nên có lẽ khu vườn không cần đến bốn cột.
+Vậy hoa có biết hẹn nhau không? Chiều dài cánh và chiều dài đài có hệ số tương quan $0{,}958$. Đúng như Alice ngờ, chúng đi cùng nhau gần như đều bước. Ai xếp đặt chuyện ấy thì nhìn vào các con số chẳng thể biết. Lề cuốn sổ có một gợi ý: bông 1 và bông 2 thuộc cùng một loài, ba bông còn lại thuộc hai loài khác có hoa lớn hơn. Chiều dài và chiều rộng cánh hoa còn đạt tới $0{,}999$. Biết số này là đoán gần trúng số kia, nên có lẽ khu vườn không cần đến bốn cột.
 
 ## Con đường đã đi
 
@@ -188,7 +188,7 @@ Cỡ lá có phương sai $18$, còn dáng lá chỉ có $2$. Có cách ghép t�
 >
 > **Hệ số tương quan:** $r_{jk}=\dfrac{s_{jk}}{s_js_k}$ khi $s_j\ne0$ và $s_k\ne0$, và $-1\le r_{jk}\le1$.
 
-Dấu $\sum$ có $i=1$ ở dưới và $n$ ở trên đọc là: làm như vậy với từng vật, từ vật thứ nhất đến vật cuối cùng, rồi cộng lại. Hai cặp gạch đứng trong $\lVert Z\mathbf w\rVert$ chỉ độ dài của một dãy số, tức căn bậc hai của tổng các bình phương. Như ở truyện 14.1, trong công thức $\mathbf w$ đứng thẳng thành cột, còn $\mathbf w^{\mathsf T}$ là dãy số ấy đặt nằm ngang. Với cỡ lá thì $\mathbf w=(1;1)$, và $\mathbf w^{\mathsf T}S\mathbf w=5+4+4+5=18$. Công thức phương sai của tổ hợp đúng vì mỗi cột của $Z$ có trung bình bằng $0$, nên $Z\mathbf w$ cũng vậy, và tổng bình phương các số trong đó là $(Z\mathbf w)^{\mathsf T}Z\mathbf w=\mathbf w^{\mathsf T}Z^{\mathsf T}Z\mathbf w$.
+Dấu $\sum$ có $i=1$ ở dưới và $n$ ở trên đọc là: làm như vậy với từng vật, từ vật thứ nhất đến vật cuối cùng, rồi cộng lại. Hai cặp gạch đứng trong $\lVert Z\mathbf w\rVert$ chỉ độ dài của một bộ số, tức căn bậc hai của tổng các bình phương. Như ở truyện 14.1, trong công thức $\mathbf w$ đứng thẳng thành cột, còn $\mathbf w^{\mathsf T}$ là bộ số ấy đặt nằm ngang. Với cỡ lá thì $\mathbf w=(1;1)$, và $\mathbf w^{\mathsf T}S\mathbf w=5+4+4+5=18$. Công thức phương sai của tổ hợp đúng vì mỗi cột của $Z$ có trung bình bằng $0$, nên $Z\mathbf w$ cũng vậy, và tổng bình phương các số trong đó là $(Z\mathbf w)^{\mathsf T}Z\mathbf w=\mathbf w^{\mathsf T}Z^{\mathsf T}Z\mathbf w$.
 
 ## Sổ tay của Alice
 
@@ -197,7 +197,7 @@ Dấu $\sum$ có $i=1$ ở dưới và $n$ ở trên đọc là: làm như vậy
 | Hiệp phương sai | Hình chữ nhật giữa một điểm và hai đường trung bình | Biết hai đặc điểm có cùng tăng hay không |
 | Hiệp phương sai bằng 0 | Chậu đậu thiếu nước và chậu đậu úng nước | Nhớ rằng chỉ thiếu xu hướng thẳng |
 | Ma trận hiệp phương sai | Bảng số nhân với bản chép đặt nằm | Giữ mọi cặp ở một chỗ |
-| Tổ hợp | Cỡ và dáng của chiếc lá | Tạo đặc điểm mới và biết phương sai của nó |
+| Tổ hợp | Cỡ và dáng của chiếc lá | Tạo đặc điểm mới và biết phương sai của đặc điểm ấy |
 | Hệ số tương quan | Hình giãn ra mà vẫn là 0,8 | So sánh những cặp khác đơn vị |
 | Chưa phải nguyên nhân | Cây thêm tuổi thì lá vừa rộng vừa dài | Nhắc ta hỏi tiếp vì sao |
 

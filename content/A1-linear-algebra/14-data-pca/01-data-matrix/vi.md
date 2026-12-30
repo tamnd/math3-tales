@@ -31,7 +31,7 @@ Alice chép ra năm bông. Mọi số đo đều tính bằng xen-ti-mét.
 | 4 | 6,5 | 3,0 | 5,8 | 2,2 |
 | 5 | 5,9 | 3,0 | 5,1 | 1,8 |
 
-Rồi cô gọt bút chì và gọi từng bông hoa trở lại. Số bảo dài rộng bao nhiêu, cô vẽ đúng bấy nhiêu. Năm bông hoa đã tàn từ lâu lần lượt hiện ra trên giấy, đúng với kích thước ngày chúng nở.
+Rồi cô bé gọt bút chì và gọi từng bông hoa trở lại. Số bảo dài rộng bao nhiêu, cô vẽ đúng bấy nhiêu. Năm bông hoa đã tàn từ lâu lần lượt hiện ra trên giấy, đúng với kích thước ngày chúng nở.
 
 ![Hình 2. Một đài hoa và một cánh hoa của mỗi bông, vẽ lại từ các số đo theo cùng một tỉ lệ.](figs/02-vi.svg)
 
@@ -180,9 +180,9 @@ Alice thấy có gì không ổn, bèn tính lại khoảng cách từ bông 1. 
 | Chiều rộng đài bằng mi-li-mét | 5,00 | 4,28 | 7,09 | 6,47 | bông 3 |
 | Đã chuẩn hóa | 2,19 | 2,87 | 4,18 | 3,45 | bông 2 |
 
-Ở dòng thứ hai, bông 1 đã bỏ bông 2, người bạn giống mình như đúc bấy lâu, để kết thân với bông 3. Bà Margaret hỏi những bông nào giống nhau, vậy mà câu trả lời lại tùy vào cây bút của một cậu bé thương một cột số.
+Ở hàng thứ hai, bông 1 đã bỏ bông 2, người bạn giống mình như đúc bấy lâu, để kết thân với bông 3. Bà Margaret hỏi những bông nào giống nhau, vậy mà câu trả lời lại tùy vào cây bút của một cậu bé thương một cột số.
 
-Cách chữa nằm ở dòng thứ ba. Ta chia mỗi cột cho độ lệch chuẩn của chính cột ấy. Việc này gọi là **chuẩn hóa**. Đơn vị có mặt cả trong số đo lẫn trong độ lệch chuẩn, nên khi chia thì mất đi, và dù đo bằng xen-ti-mét hay mi-li-mét ta cũng được đúng một bảng như nhau. Cột nào có độ lệch chuẩn $2{,}12$ thì chia xong còn $2{,}12/2{,}12=1$, nên mọi cột đều có phương sai bằng $1$, như ở phần cuối của Hình 9.
+Cách chữa nằm ở hàng thứ ba. Ta chia mỗi cột cho độ lệch chuẩn của chính cột ấy. Việc này gọi là **chuẩn hóa**. Đơn vị có mặt cả trong số đo lẫn trong độ lệch chuẩn, nên khi chia thì mất đi, và dù đo bằng xen-ti-mét hay mi-li-mét ta cũng được đúng một bảng như nhau. Cột nào có độ lệch chuẩn $2{,}12$ thì chia xong còn $2{,}12/2{,}12=1$, nên mọi cột đều có phương sai bằng $1$, như ở phần cuối của Hình 9.
 
 Nếu một cột tính bằng xen-ti-mét còn cột kia tính bằng gam, ta phải chuẩn hóa trước khi so sánh. Nếu mọi cột cùng một đơn vị thì tùy ta chọn, và chọn chuẩn hóa thì phải trả giá: đặc điểm gần như không chênh lệch cũng lên tiếng to bằng đặc điểm chênh lệch rất nhiều, và hai nhóm hoa không còn cách xa nhau như trước. Bù lại, bông ở gần bông 5 nhất bây giờ là bông 4, cùng loài với nó. Cách nhìn nào hay hơn còn tùy ta muốn biết điều gì.
 
@@ -250,11 +250,11 @@ Chia cho $n-1$ còn một lý do nữa. Năm bông hoa nói thay cho cả cuốn
 
 ## Ghi chú lịch sử
 
-**Người phi công trung bình.** Năm 1950, Không quân Mỹ có số đo của 4.063 người. Nhiều người nghĩ rằng chỉ cần làm đồ dùng vừa với người trung bình. Gilbert Daniels thử đi tìm người ấy. Ở mỗi số đo, ông chọn một khoảng quanh mức giữa, và ai lọt vào khoảng ấy thì được tính là trung bình. Riêng chiều cao, cứ bốn người thì chừng một người lọt vào. Sau mỗi bước, ông chỉ giữ lại những người vẫn còn trung bình.
+**Người phi công trung bình.** Năm 1950, Không quân Mỹ có số đo của 4063 người. Nhiều người nghĩ rằng chỉ cần làm đồ dùng vừa với người trung bình. Gilbert Daniels thử đi tìm người ấy. Ở mỗi số đo, ông chọn một khoảng quanh mức giữa, và ai lọt vào khoảng ấy thì được tính là trung bình. Riêng chiều cao, cứ bốn người thì chừng một người lọt vào. Sau mỗi bước, ông chỉ giữ lại những người vẫn còn trung bình.
 
 | Trung bình ở | Số người còn lại |
 |---|---:|
-| Chiều cao | 1.055 |
+| Chiều cao | 1055 |
 | và vòng ngực | 302 |
 | và tay | 143 |
 | và chân | 73 |
@@ -265,6 +265,6 @@ Giống như Oliver trong khu vườn, Daniels phát hiện ra rằng trung bìn
 
 *Nguồn: G. S. Daniels, "The 'Average Man'?", báo cáo kỹ thuật, Wright Air Development Center, tháng 12 năm 1952.*
 
-**Những bông hoa này có thật.** Năm dòng trong sổ của bà Margaret lấy từ một bảng nổi tiếng gồm 150 bông diên vĩ thuộc ba loài: setosa, versicolor và virginica. Nhà thực vật học Edgar Anderson thu thập số liệu, và R. A. Fisher in bảng ấy vào năm 1936. Từ đó, rất nhiều người học thống kê và học máy đã bắt đầu với chính những bông hoa này. Ta sẽ gặp cả khu vườn ở truyện 14.6.
+**Những bông hoa này có thật.** Năm hàng trong sổ của bà Margaret lấy từ một bảng nổi tiếng gồm 150 bông diên vĩ thuộc ba loài: setosa, versicolor và virginica. Nhà thực vật học Edgar Anderson thu thập số liệu, và R. A. Fisher in bảng ấy vào năm 1936. Từ đó, rất nhiều người học thống kê và học máy đã bắt đầu với chính những bông hoa này. Ta sẽ gặp cả khu vườn ở truyện 14.6.
 
 *Nguồn: tài liệu của phần mềm R, "Edgar Anderson's Iris Data"; UCI Machine Learning Repository, "Iris".*

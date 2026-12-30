@@ -5,7 +5,7 @@ form: 2
 
 Ba cỗ máy đến muộn mất một tiếng, vì tới cây cầu gỗ thì máy nào cũng dừng lại nhường hai máy kia đi trước. Cuối cùng Oliver phải đẩy cả ba qua cầu một lượt, và chúng cho thế là bất lịch sự. Bây giờ chúng đứng thành hàng giữa đám hoa diên vĩ, trước ngực mỗi máy đeo một tấm thẻ trắng, như người ta vẫn đeo trong những cuộc họp chẳng ai biết ai.
 
-Alice quen chúng lắm. Chúng ở trong nhà kho gạch đỏ sau vườn giáo sư Abel. Hồi Chương 13, ba máy hợp sức thì làm thay được bất cứ cỗ máy nào: máy đầu xoay, máy giữa kéo, máy cuối lại xoay. Giáo sư đưa chúng sang đây vì cuốn sổ của bà Margaret. Nhưng cuốn sổ đâu phải cỗ máy. Nó chẳng làm cái gì chuyển động cả. Ba cỗ máy thì làm được gì với một bảng số đầy hoa? Và liệu chúng có tìm ra các hướng ở truyện trước mà không cần lập ma trận $S$ không?
+Cô bé Alice quen chúng lắm. Chúng ở trong nhà kho gạch đỏ sau vườn giáo sư Abel. Hồi Chương 13, ba máy hợp sức thì làm thay được bất cứ cỗ máy nào: máy đầu xoay, máy giữa kéo, máy cuối lại xoay. Giáo sư đưa chúng sang đây vì cuốn sổ của bà Margaret. Nhưng cuốn sổ đâu phải cỗ máy. Nó chẳng làm cái gì chuyển động cả. Ba cỗ máy thì làm được gì với một bảng số đầy hoa? Và liệu chúng có tìm ra các hướng ở truyện trước mà không cần lập ma trận $S$ không?
 
 ![Hình 1. Ba cỗ máy giữa vườn diên vĩ, mỗi máy một tấm thẻ.](figs/01-vi.svg)
 
@@ -29,7 +29,7 @@ $$0{,}47\cdot6\cdot0{,}71+0{,}71\cdot2\cdot(-0{,}71)\approx2-1=1.$$
 
 Lá 4 to, nên rộng thêm $2$ xen-ti-mét. Nhưng lá 4 cũng thon, nên lại hẹp đi $1$ xen-ti-mét.
 
-Vậy ra bảng số cũng là một thứ máy. Cho vào các hệ số để pha, bảng số trả về tọa độ của cả năm chiếc lá. Ở truyện trước, $Z\mathbf w$ đã làm đúng việc ấy, chỉ là khi đó chẳng ai nghĩ đến chuyện gọi nó là máy.
+Vậy ra bảng số cũng là một thứ máy. Cho vào các hệ số để pha, bảng số trả về tọa độ của cả năm chiếc lá. Ở truyện trước, $Z\mathbf w$ đã làm đúng việc ấy, chỉ là khi đó chẳng ai nghĩ đến chuyện gọi bảng số là máy.
 
 ## Chúng làm thế nào
 
@@ -42,7 +42,7 @@ Máy đầu chưa từng nghe nói đến ma trận $S$. Máy cầm hai cột c�
 | Cột thứ nhất sau khi xoay | −4,24 | −1,41 | 0 | 2,83 | 2,83 | 6 |
 | Cột thứ hai sau khi xoay | 0 | 0 | 0 | 1,41 | −1,41 | 2 |
 
-Hai dòng cuối trông quen quen. Đó chính là tọa độ của các chiếc lá theo cỡ và theo dáng.
+Hai hàng cuối trông quen quen. Đó chính là tọa độ của các chiếc lá theo cỡ và theo dáng.
 
 Máy giữa đo độ dài từng cột mới, tức là căn bậc hai của tổng các bình phương trong cột. Hai độ dài ấy, $6$ và $2$, là các **giá trị kỳ dị**. Máy cuối chia mỗi cột cho độ dài của cột. Phần còn lại chỉ cho biết chỗ đứng. Nếu bảng có hơn hai cột, máy đầu lấy từng đôi một, hết đôi này sang đôi khác, lặp đi lặp lại cho đến khi đôi nào cũng vuông góc.
 
@@ -99,7 +99,7 @@ Alice đem công thức của máy so với bông hoa trung bình. Bông hoa ấ
 | Mũi tên chỉ về bông hoa trung bình | 0,75 | 0,42 | 0,48 | 0,16 |
 | Hướng máy tìm được, bảng đã định tâm | 0,28 | −0,04 | 0,88 | 0,39 |
 
-Hai dòng đầu gần như nhau. Máy đã làm việc vất vả để tìm ra rằng đám hoa nằm ở chỗ đám hoa.
+Hai hàng đầu gần như nhau. Máy đã làm việc vất vả để tìm ra rằng đám hoa nằm ở chỗ đám hoa.
 
 ![Hình 3. Hai đặc điểm của năm bông diên vĩ. Khi chưa định tâm, mũi tên đi từ gốc tới đám mây. Khi đã định tâm, mũi tên nằm dọc theo đám mây.](figs/03-vi.svg)
 
@@ -131,7 +131,7 @@ Cả hai con đường cùng dẫn tới những hướng như nhau, vậy cần
 
 Chỗ yếu thứ nhất là độ chính xác. Giả sử có người đo bốn cọng hoa bằng hai chiếc thước, và hai thước gần như khớp nhau. Hai cột đã định tâm là $(1;\ -1;\ 0{,}0001;\ -0{,}0001)$ và $(1;\ -1;\ -0{,}0001;\ 0{,}0001)$. Lập $Z^{\mathsf T}Z$ thì phải cộng các tích, được $2{,}00000002$ và $1{,}99999998$. Máy tính bỏ túi chỉ giữ tám chữ số sẽ ghi cả hai là $2{,}0000000$. Thế là hai cột trông giống hệt nhau, và chênh lệch nhỏ giữa hai chiếc thước mất hẳn. Còn ba cỗ máy thì xoay các cột của chính bảng số. Xoay xong, chênh lệch nhỏ ấy đứng riêng một cột và đo được. Hai độ mạnh là $2$ và $0{,}0002$, máy tính bỏ túi tám chữ số giữ được cả hai.
 
-Chỗ yếu thứ hai là kích thước. Hãy nghĩ tới một trăm bức ảnh, mỗi bức có $64$ hàng, mỗi hàng $64$ điểm. Mỗi bức ảnh là một vật, mỗi điểm là một đặc điểm, nên bảng số có $100$ hàng và 4.096 cột.
+Chỗ yếu thứ hai là kích thước. Hãy nghĩ tới một trăm bức ảnh, mỗi bức có $64$ hàng, mỗi hàng $64$ điểm. Mỗi bức ảnh là một vật, mỗi điểm là một đặc điểm, nên bảng số có $100$ hàng và 4096 cột.
 
 ![Hình 5. Bảng số của một trăm bức ảnh và ma trận S, vẽ theo cùng tỉ lệ.](figs/05-vi.svg)
 
@@ -208,6 +208,6 @@ Vì sao $ZW=U\Sigma$? Hãy nhân $Z=U\Sigma W^{\mathsf T}$ với $W$ về bên p
 
 ## Ghi chú lịch sử
 
-**Mười sáu khuôn mặt.** Năm 1991, Matthew Turk và Alex Pentland ở Viện Công nghệ Massachusetts muốn máy tính nhận ra người quen. Mỗi bức ảnh của họ có 128 hàng, mỗi hàng 128 điểm, nên mỗi khuôn mặt là một vật với 16.384 đặc điểm. Một ma trận hiệp phương sai 16.384 hàng thì họ không kham nổi. Nhưng họ chỉ có mười sáu khuôn mặt, và họ viết rằng ít ảnh như thế thì chỉ có nhiều nhất mười lăm hướng có ý nghĩa. Vậy chỉ cần giải một ma trận mười sáu hàng. Khi vẽ thành ảnh, các hướng ấy trông cũng giống khuôn mặt, nên hai tác giả gọi chúng là eigenface, tức là "khuôn mặt riêng". Và trước tất cả những việc đó, họ làm điều mà Oliver đã quên: trừ đi khuôn mặt trung bình.
+**Mười sáu khuôn mặt.** Năm 1991, Matthew Turk và Alex Pentland ở Viện Công nghệ Massachusetts muốn máy tính nhận ra người quen. Mỗi bức ảnh của họ có 128 hàng, mỗi hàng 128 điểm, nên mỗi khuôn mặt là một vật với $16\,384$ đặc điểm. Một ma trận hiệp phương sai $16\,384$ hàng thì họ không kham nổi. Nhưng họ chỉ có mười sáu khuôn mặt, và họ viết rằng ít ảnh như thế thì chỉ có nhiều nhất mười lăm hướng có ý nghĩa. Vậy chỉ cần giải một ma trận mười sáu hàng. Khi vẽ thành ảnh, các hướng ấy trông cũng giống khuôn mặt, nên hai tác giả gọi chúng là eigenface, tức là "khuôn mặt riêng". Và trước tất cả những việc đó, họ làm điều mà Oliver đã quên: trừ đi khuôn mặt trung bình.
 
 *Nguồn: M. Turk và A. Pentland, "Eigenfaces for Recognition", Journal of Cognitive Neuroscience 3 (1), 1991, trang 71 đến 86.*

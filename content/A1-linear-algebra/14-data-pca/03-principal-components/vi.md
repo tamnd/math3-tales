@@ -22,7 +22,7 @@ Bà Margaret đặt tay lên vai cậu, dắt cậu vòng sang lối đi bên c�
 | Chỉ do chỗ đứng ban đầu mà thôi.
 :::
 
-Alice thì vẫn nghĩ về mấy chiếc lá bí hôm trước. Chúng cũng là một đám mây điểm, mà đám mây thì nhìn được từ nhiều phía. Nhìn từ phía nào thì các điểm đứng cách xa nhau nhất? Và có phải đi hết một vòng mới biết được không?
+Cô bé Alice thì vẫn nghĩ về mấy chiếc lá bí hôm trước. Chúng cũng là một đám mây điểm, mà đám mây thì nhìn được từ nhiều phía. Nhìn từ phía nào thì các điểm đứng cách xa nhau nhất? Và có phải đi hết một vòng mới biết được không?
 
 ## Mỗi chiếc lá một con số
 
@@ -67,7 +67,7 @@ $$\begin{bmatrix}5&4\\4&5\end{bmatrix}\begin{bmatrix}1\\1\end{bmatrix}=\begin{bm
 
 ![Hình 4. Ma trận S xoay mũi tên đầu tiên. Hai mũi tên kia chỉ dài ra hoặc giữ nguyên.](figs/04-vi.svg)
 
-Mũi tên không bị ma trận đẩy ra khỏi đường thẳng của mình gọi là **vector riêng**, và số lần nó dài ra gọi là **trị riêng**. Ta đã quen chúng từ Chương 8, và ở đó cũng có cách tìm chúng mà không cần thước. Ở đây, mũi tên thứ nhất nghiêng 45° và có trị riêng $9$. Mũi tên thứ hai nghiêng 135° và có trị riêng $1$. Hai trị riêng đúng bằng hai phương sai mà cô vừa tìm được bằng thước.
+Mũi tên không bị ma trận đẩy ra khỏi đường thẳng của mình gọi là **vector riêng**, và số lần mũi tên dài ra gọi là **trị riêng**. Ta đã quen chúng từ Chương 8, và ở đó cũng có cách tìm chúng mà không cần thước. Ở đây, mũi tên thứ nhất nghiêng 45° và có trị riêng $9$. Mũi tên thứ hai nghiêng 135° và có trị riêng $1$. Hai trị riêng đúng bằng hai phương sai mà cô vừa tìm được bằng thước.
 
 Không phải tình cờ đâu. Hãy lấy một mũi tên bất kỳ dài $1$. Muốn tới đầu mũi tên, ta đi một đoạn $c$ theo vector riêng thứ nhất, rồi một đoạn $s$ theo vector riêng thứ hai. Hai hướng này vuông góc, nên theo định lý Pythagoras $c^2+s^2=1$. Ma trận kéo đoạn thứ nhất dài gấp $9$, đoạn thứ hai gấp $1$. Theo truyện trước, phương sai dọc theo mũi tên là tích của mũi tên với chính nó sau khi bị kéo. Trong tích ấy, đoạn nào chỉ gặp đoạn cùng hướng với mình, vì hai đoạn vuông góc nhân nhau được $0$. Vậy $c$ gặp $9c$, $s$ gặp $1s$, và phương sai là
 
@@ -75,7 +75,7 @@ $$9c^2+1s^2,\qquad\text{với}\qquad c^2+s^2=1.$$
 
 Lấy mũi tên $(0{,}6;\ 0{,}8)$ làm ví dụ: ở đó $c^2=0{,}98$ và $s^2=0{,}02$, nên ta được $8{,}82+0{,}02=8{,}84$. Tính thẳng từ năm tọa độ trên mũi tên này cũng ra đúng phương sai ấy.
 
-Công thức trên là một trung bình của $9$ và $1$, trong đó $c^2$ và $s^2$ cho biết mỗi số nặng bao nhiêu. Trung bình thì không bao giờ vượt quá số lớn hơn. Muốn đạt tới $9$ phải dồn hết trọng lượng cho nó, tức là $c^2=1$: mũi tên phải nằm đúng theo vector riêng thứ nhất. Trục chiều rộng nằm chính giữa hai vector riêng, nên $c^2=s^2=\tfrac12$ và trung bình là $5$, đúng như Alice đã tính.
+Công thức trên là một trung bình của $9$ và $1$, trong đó $c^2$ và $s^2$ cho biết mỗi số nặng bao nhiêu. Trung bình thì không bao giờ vượt quá số lớn hơn. Muốn đạt tới $9$ phải dồn hết trọng lượng cho số $9$, tức là $c^2=1$: mũi tên phải nằm đúng theo vector riêng thứ nhất. Trục chiều rộng nằm chính giữa hai vector riêng, nên $c^2=s^2=\tfrac12$ và trung bình là $5$, đúng như Alice đã tính.
 
 Lập luận này chỉ cần các vector riêng vuông góc với nhau và có đủ số lượng. Chương 12 đã hứa cả hai điều ấy cho mọi ma trận đối xứng, mà ma trận hiệp phương sai thì luôn đối xứng. Có bốn đặc điểm thì có bốn vector riêng. Vector riêng ứng với trị riêng lớn nhất là phương chính thứ nhất, và chẳng ai phải đi vòng quanh cái gì cả.
 
@@ -93,7 +93,7 @@ Hai trục mới có làm đám mây phân tán hơn trước không? Không. L�
 
 ![Hình 6. Tổng phương sai giữ nguyên. Hai trục mới chia phần không đều, và chính vì thế mới có ích.](figs/06-vi.svg)
 
-Riêng tọa độ thứ nhất giữ $9/10$ tổng phương sai. Người ta nói nó **giải thích** được 90 phần trăm phương sai. Nếu không cần đến phần còn lại, ta có thể bỏ số thứ hai đi. Khi có nhiều đặc điểm, ta lấy lần lượt từng hướng, cho đến khi tổng các phần đủ lớn cho việc mình cần.
+Riêng tọa độ thứ nhất giữ $9/10$ tổng phương sai. Người ta nói tọa độ này **giải thích** được 90 phần trăm phương sai. Nếu không cần đến phần còn lại, ta có thể bỏ số thứ hai đi. Khi có nhiều đặc điểm, ta lấy lần lượt từng hướng, cho đến khi tổng các phần đủ lớn cho việc mình cần.
 
 ## Mỗi bông diên vĩ một con số
 
@@ -117,7 +117,7 @@ Oliver đã nhớ đời chuyện cái cổng. Lần sau, khi được cử đi 
 | Một số bị ghi sai | Mũi tên chạy theo đúng một điểm, từ 45° sụp xuống còn khoảng 11° | Tìm những điểm nằm xa hẳn các điểm khác và kiểm tra lại |
 | Hai hàng dài | 91 phần trăm phương sai nằm dọc theo luống, còn hai màu lại khác nhau theo chiều ngang | Xem cả những hướng có phương sai nhỏ |
 
-Chuyện ở dòng thứ hai ta đã gặp với số trung bình ở truyện 14.1: bình phương khiến một điểm ở xa trở nên rất nặng. Dòng thứ ba quan trọng nhất. Phương pháp này tìm ra chỗ các vật khác nhau *nhiều*. Nó không thể biết chỗ nào là *đáng quan tâm* đối với bạn.
+Chuyện ở hàng thứ hai ta đã gặp với số trung bình ở truyện 14.1: bình phương khiến một điểm ở xa trở nên rất nặng. Hàng thứ ba quan trọng nhất. Phương pháp này tìm ra chỗ các vật khác nhau *nhiều*. Nó không thể biết chỗ nào là *đáng quan tâm* đối với bạn.
 
 Rắc rối về đơn vị cũng còn nguyên. Nếu các đặc điểm khác đơn vị, hãy chuẩn hóa các cột trước đã.
 
@@ -151,7 +151,7 @@ Alice viết bài này lên mặt sau mười bảy chiếc nhãn cây, mỗi nh
 | Vẫn có khi không rõ.
 :::
 
-Vậy nhìn từ phía nào thì các điểm đứng cách xa nhau nhất? Dọc theo mũi tên mà $S$ kéo dài ra nhiều nhất, và không cần đi vòng quanh mới tìm được. Nhưng trước hết phải lập $S$, tức là đem cả bảng số nhân với bản chép của chính nó. Sổ của bà Margaret có tới một nghìn bông hoa. Có cách nào lấy các hướng ra ngay từ bảng số không?
+Vậy nhìn từ phía nào thì các điểm đứng cách xa nhau nhất? Dọc theo mũi tên mà $S$ kéo giãn nhiều nhất, và không cần đi vòng quanh mới tìm được. Nhưng trước hết phải lập $S$, tức là đem cả bảng số nhân với bản chép của chính nó. Sổ của bà Margaret có tới một nghìn bông hoa. Liệu có thể lấy các hướng ra ngay từ bảng số?
 
 ## Bí mật toán học
 
@@ -183,7 +183,7 @@ Vì sao hiệp phương sai của hai tọa độ bằng $0$? Vì nó bằng $\m
 ## Thử nghĩ xem
 
 1. Ở một khu vườn khác, các chiếc lá có $S=\begin{bmatrix}3&0\\0&7\end{bmatrix}$, trong đó chiều rộng đứng trước. Nếu chỉ ghi một con số lên nhãn thì bạn ghi số nào, và số ấy giữ được bao nhiêu phần phương sai?
-2. Một chiếc lá bí mới rộng $6$ xen-ti-mét, dài $9$ xen-ti-mét. Dùng các trung bình cũ là $4$ và $5$, hãy tìm hai tọa độ của nó. Lá này có to không? Có thon không?
+2. Một chiếc lá bí mới rộng $6$ xen-ti-mét, dài $9$ xen-ti-mét. Dùng các trung bình cũ là $4$ và $5$, hãy tìm hai tọa độ của lá này. Lá có to không? Có thon không?
 3. Mọi điểm của một đám mây nằm trên cùng một đường thẳng nghiêng. Nếu có hai đặc điểm thì hai trị riêng bằng bao nhiêu?
 
 ::: {.answers}
