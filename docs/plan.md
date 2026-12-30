@@ -73,6 +73,8 @@ The writer of a volume adds the ladder of the volume to its plan, and checks eac
 - A minor release, for example v0.4.0, comes when all lines of a milestone are ticked or moved to a later milestone with a reason.
 - Each release has a PDF and an EPUB of each volume in each language, and the web edition.
 - The notes of the release say what nobody has checked.
+- A release by hand makes only the books whose content changed. The file `books.json` of each release has a checksum of all that a book is made of: the text, the pictures, the templates, the versions of the tools and the code that makes the book. If the checksum is the same, the new release gets the same file, and the table in the notes says in which release it changed. The page checks in Chrome use the same rule.
+- The release on Monday makes all books again. To do this by hand, choose `full` when you start the workflow.
 
 ## When the handbook moves
 
