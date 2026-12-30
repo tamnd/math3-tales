@@ -12,23 +12,23 @@ It had gone on for years, in writing. The brick that had come through the window
 
 | "Dear Smiths, we watch the stars all night
 |     And go to bed at six.
-| Your hammers then begin to ring.
-|     We'd rather hear the ticks."
+| And then your hammers start to fall
+|     Like forty tons of bricks."
 |
 | "Dear Stars, we go to bed at ten
 |     And rise as fresh as bread.
 | Your telescopes squeak all night long
 |     Above the blacksmith's bed."
 |
-| So each has asked the other side
-|     To move, and take its din,
-| And both have asked for hedges, please,
-|     With neither side let in.
+| So each has told the other one
+|     To hush, or to begin
+| A hedge so long, a hedge so thick
+|     That nobody gets in.
 :::
 
 Edmund had been told to build the fence, because it was his window. Alice, Oliver and Professor Abel went with him, partly to help and partly to see what he would do with the brick.
 
-In the last tale the council wrote down what such a fence is. Each of the two groups gets an open district, a neighbourhood in which each resident has some room on all sides. The first district holds all the smiths, the second holds all the astronomers, and the two districts do not meet. A space is **normal** if it is $T_1$, so that each single point is closed, and if any two closed sets with no common point have such a fence. The question is in which towns one can count on it.
+In the last tale the council wrote down what such a fence is. Each of the two groups gets an open district. (On a map, a street or a clock, a district is open if everybody in it can take a small step to any side and is still inside.) The first district holds all the smiths, the second holds all the astronomers, and the two districts do not meet. A space is **normal** if it is $T_1$, so that each single point is closed, and if any two closed sets with no common point have such a fence. The question is in which towns one can count on it.
 
 ## Why only closed groups may apply
 
@@ -38,7 +38,7 @@ Look at the clock instead of the map. The night belongs to the astronomers up to
 
 ![Figure 1. The night ends before 6, and the day begins at 6. Any open district around the day also holds a piece of the night. A dashed edge is open, a solid edge is closed.](figs/01-en.svg)
 
-The night is not closed, because the moment six is in its closure and not in it. A group that comes so close to a point of its neighbours that it cannot be kept away from it has no right to a fence. If both groups are closed, this cannot happen: each smith has some open district without astronomers, and each astronomer has one without smiths. Everybody has a hedge of his own. The work is to make one fence out of all these hedges.
+The night is not closed, because the moment six is in its closure and not in it. If a group comes that close to a point of its neighbours, no fence can keep them apart. Without closed groups this may happen. If both groups are closed, it cannot: each smith has some open district without astronomers, and each astronomer has one without smiths. Everybody has a hedge of his own. The work is to make one fence out of all these hedges.
 
 ## A fence of one width
 
@@ -53,7 +53,7 @@ Oliver had a ruler in his pocket. Topolia does not use rulers, but this one came
 
 If each strip is $0.04$ miles wide, the two need $0.08$ miles, and beyond mile $12.5$ they overlap. A thinner strip only moves the trouble further east. The two sets have distance $0$: there are smiths and astronomers as close together as you like, and yet no smith is an astronomer. "Closed and without a common point" does not mean "some distance apart".
 
-![Figure 2. The road, the canal, and two strips of one width, each 0.04 miles. East of mile 12.5 they overlap. Heights are drawn much larger than lengths.](figs/02-en.svg)
+![Figure 2. The road, the canal, and two strips of one width, each 0.04 miles. East of mile 12.5 they overlap. The picture begins at mile 5, and heights are drawn much larger than lengths.](figs/02-en.svg)
 
 "Then don't measure the fence," said Alice. "Measure the house."
 
@@ -65,29 +65,29 @@ No house is in both, because no number is smaller and larger than another. Each 
 
 ![Figure 3. Each house joins the side that is nearer. The border gets closer and closer to both, and it never touches either. The houses exactly on the border belong to nobody.](figs/03-en.svg)
 
-The fence is as wide as the place allows, and nobody has to say how wide that is. So every space whose open sets come from a distance is normal. Edmund wrote it down and asked what he should do in towns without a ruler, which is to say in all of his.
+The fence is as wide as the place allows, and nobody has to say how wide that is. So every space whose open sets come from a distance is normal. Edmund wrote it down and asked what he should do in towns without a ruler. He had many of those.
 
 ## Bernard's two folds
 
 For this there was a letter from Bernard, the librarian. He looks after towns that are compact: whenever a family of open districts covers the town, finitely many of them already do. If the town is also Hausdorff, so that any two different points have districts that do not meet, he needs no ruler. He folds the problem twice.
 
-First take one astronomer $y$ against all the smiths. For each smith $x$ there are two districts that do not meet, $U_x$ around him and $V_x$ around $y$. The smiths are a closed set in a compact town, so finitely many of the $U_x$ cover them all. Join these few. On the other side keep only the part that the matching $V_x$ have in common. It holds $y$, and it meets none of the few.
+First take one astronomer $y$ against all the smiths. For each smith $x$ there are two districts that do not meet, $U_x$ around him and $V_x$ around $y$. Do finitely many of the $U_x$ cover all the smiths? Compact speaks only of the whole town. So add one more district: everybody who is not a smith. It is open, because the smiths are closed. Now the whole town is covered, finitely many districts are enough, and the added one holds no smith and may go again. Join the few $U_x$ that are left. On the other side keep only the part that the matching $V_x$ have in common. It holds $y$, and it meets none of the few.
 
 ![Figure 4. The first fold. Three districts cover all the smiths, and the astronomer y keeps the part that is common to his three matching districts.](figs/04-en.svg)
 
-Now every astronomer has a district and a fence of his own against all the smiths. The second fold is the same with the roles exchanged: finitely many of these districts cover all the astronomers, so join them, and on the smiths' side keep the part that the matching districts have in common.
+Now every astronomer has a district and a fence of his own against all the smiths. The second fold is the same with the roles exchanged. Finitely many of these districts cover all the astronomers. Join them, and that is the astronomers' side of the fence. Each of the few came with a district around all the smiths. The common part of those is the smiths' side.
 
 Finitely many: the whole trick hangs on that. A common part of three open districts is open. A common part of infinitely many may not be. The intervals $(-\frac1n,\frac1n)$ for $n=1,2,3$ and so on share the single point $0$, and a point on Long Street has no room at all. So compact and Hausdorff together give normal. Neither is enough alone. The suburb of the last tale is compact, and any two of its districts meet. The street of the trombone is Hausdorff, and it is not even regular.
 
 ## Two foremen take turns
 
-Many towns are not compact. But some have the more modest property of the lamps: from any open cover one can keep a countable list. Such a town is called Lindelöf. Suppose it is also regular, which gives each smith a district whose closure touches no astronomer, and each astronomer one whose closure touches no smith. Then the smiths have a list of districts $U_1,U_2,U_3,\ldots$ that covers all of them, and the astronomers have a list $V_1,V_2,V_3,\ldots$ The two lists overlap in many places, and they are too long for Bernard's folds.
+Many towns are not compact. But some have the more modest property of the lamps: from any open cover one can keep a countable list. Such a town is called Lindelöf. Suppose it is also regular, which gives each smith a district whose closure touches no astronomer, and each astronomer one whose closure touches no smith. With the same added district as before, the smiths then have a list of districts $U_1,U_2,U_3,\ldots$ that covers all of them, and the astronomers have a list $V_1,V_2,V_3,\ldots$ The two lists overlap in many places, and they are too long for Bernard's folds.
 
-So the lists were given to two foremen with garden shears, who take turns. In turn $n$ the smiths' foreman plants $U_n$, after he has cut away the closures of $V_1$ to $V_n$. Then the astronomers' foreman plants $V_n$, after he has cut away the closures of $U_1$ to $U_n$.
+So the lists were given to two foremen with garden shears, who take turns. In turn $n$ the smiths' foreman puts a hedge round $U_n$, after he has cut away the closures of $V_1$ to $V_n$. Then the astronomers' foreman puts one round $V_n$, after he has cut away the closures of $U_1$ to $U_n$.
 
-![Figure 5. Two turns on a street. Above, the districts before the cuts, which overlap. Below, what is planted. Each group is still covered, and nothing overlaps any more.](figs/05-en.svg)
+![Figure 5. Two turns on a street. Above, the districts before the cuts, which overlap. Below, what is left of them. Each group is still covered, and nothing overlaps any more.](figs/05-en.svg)
 
-Has anybody lost his place? No: only closures of the other side were cut away, and these never touched him. Can a piece of the one side meet a piece of the other? One of the two was planted later, or at least second, and before it was planted, the whole of the other was cut out of it. So nothing meets.
+Has anybody lost his place? No: only closures of the other side were cut away, and these never touched him. Can a piece of the one side meet a piece of the other? One of the two got its hedge after the other, and before that, the whole of the other was cut out of it. So nothing meets.
 
 But why take turns at all? The foreman of the smiths wanted to cut away all the $V_n$ on the first morning and go home. He may not. What he cuts away must be closed, or his own district may stop being open, and infinitely many closed sets together need not be closed. The closed pieces $[\frac12,1],\ [\frac13,1],\ [\frac14,1]$ and so on make up all of $(0,1]$. Cut that out of $(-1,1)$, and what is left ends at the house $0$, which has lost all its room on the right.
 
@@ -95,13 +95,15 @@ So every regular Lindelöf space is normal. The slots $[a,b)$ from the clock of 
 
 ## The queue at the counter
 
-When they came back, there was a queue at Edmund's counter, and it was one of the long ones. It is **well-ordered**: whatever group of people you pick out of it, that group has a first person. It has more people than any list can hold, no ruler fits it, and it is neither compact nor Lindelöf. An open district in it is one in which everybody, except the very first person in the queue, also has a stretch of people directly in front of him. Room behind him is no worry, because the next one behind him comes after a gap.
+When they came back, there was a queue at Edmund's counter, and it was one of the long ones. It is **well-ordered**: whatever group of people you pick out of it, that group has a first person. It has more people than any list can hold (we believe that there are such queues), no ruler fits it, and it is neither compact nor Lindelöf.
 
-There were smiths in this queue, and astronomers too, and each of the two groups was closed. Must Edmund send for the foremen? Alice only asked each of them to look towards the counter. As the astronomers are closed, each smith has a stretch in front of him without astronomers. He puts his hat on the places of that stretch, and on his own. Each astronomer does the same with a stretch that has no smiths.
+What is open in a queue? Number $5$ alone is an open district, because number $4$ stands right in front of him and number $6$ right behind, with nobody in between. But behind all the numbers $1,2,3,\ldots$ stands a person, let us call him $\omega$, who has nobody right in front of him: between him and each number there are endlessly many others. An open district with $\omega$ in it must hold everybody from some number on. So the rule is: with each person, an open district also holds a stretch of the queue that ends at him, and the stretch may be this person alone if somebody stands right in front of him, or if he is the first of all. Behind him no room is needed, because there is always a next person.
 
-![Figure 6. A piece of the queue, with the counter on the left. Each person claims his own place and a stretch in front of him that is free of the other group.](figs/06-en.svg)
+There were smiths in this queue, and astronomers too, and each of the two groups was closed. Must Edmund send for the foremen? Alice only asked each of them to look towards the counter. As the astronomers are closed, each smith has a stretch without astronomers that ends at him. He spreads out his coat and claims all of it. Each astronomer does the same with a stretch that has no smiths.
 
-Could a smith and an astronomer claim the same place? Say the smith stands further forward. Then the astronomer's stretch runs from the astronomer, without a gap, to a place that is not behind the smith. So it runs over the smith himself. But it was chosen without smiths. In the shortest proof of the day, everybody had looked the same way, and nobody had needed to count.
+![Figure 6. The queue, with the counter on the left. Each person claims a stretch that ends at him and is free of the other group. The astronomer ω has nobody right in front of him, so his stretch holds endlessly many places.](figs/06-en.svg)
+
+Could a smith and an astronomer claim the same place? Say the smith stands further forward. Then the astronomer's stretch runs from the astronomer, without a gap, to a place that is not behind the smith. So it runs over the smith himself. But it was chosen without smiths. It was the shortest proof of the day: everybody had looked the same way.
 
 ## The road so far
 
@@ -111,7 +113,7 @@ Four sorts of towns now have a certain fence, and each for its own reason.
 
 | Town | What makes the fence | Where it would go wrong |
 |---|---|---|
-| With a ruler | Each house joins the nearer side | If a group is not closed, one of its neighbours is at distance $0$ |
+| With a ruler | Each house joins the nearer side | If a group is not closed, a neighbour of the other group may be at distance $0$ |
 | Compact and Hausdorff | Two folds with finitely many districts | The common part of infinitely many need not be open |
 | Regular and Lindelöf | Two foremen take turns | Cut away everything at once, and a district may lose its room |
 | A well-ordered queue | Everybody looks towards the counter | In other queues, a stretch in front may not be all the room that one needs |
@@ -126,11 +128,11 @@ Four sorts of towns now have a certain fence, and each for its own reason.
 |
 | If no ruler can be had,
 |     Fold it twice, as Bernard may.
-| If the list is long, my lad,
+| If the list is long, be glad:
 |     Clip by turns, and clip all day.
 |
 | If they stand in line instead,
-|     All may look towards the door.
+|     Let them look ahead, no more.
 | "That makes three," our Edmund said.
 |     Alice counted. It was four.
 :::
@@ -149,9 +151,9 @@ The fence along the road and the canal is still being built, since it has no eas
 >
 > 3. a metric space, with $U=\{z:d(z,F)<d(z,G)\}$ and $V=\{z:d(z,G)<d(z,F)\}$,
 >
-> 4. a well-ordered set with its order topology.
+> 4. a well-ordered set with its order topology, that is, with the open sets of the queue.
 >
-> For the lists in 2 one plants
+> For the lists in 2 one takes
 >
 > $$U_n'=U_n\setminus(\overline{V_1}\cup\cdots\cup\overline{V_n}),\qquad V_n'=V_n\setminus(\overline{U_1}\cup\cdots\cup\overline{U_n}).$$
 
@@ -163,7 +165,7 @@ The four sorts are different. The slots have no ruler and are not compact, and t
 
 | Idea | Picture to remember | What it is for |
 |---|---|---|
-| Both sets must be closed | Six o'clock in the morning | See who has a right to a fence |
+| Both sets must be closed | Six o'clock in the morning | See how a fence can fail |
 | Distance $0$, no common point | The road and the canal | Not trust a fence of one width |
 | Metric gives normal | Each house joins the nearer side | Make both districts with one rule |
 | Compact and Hausdorff give normal | Bernard folds twice | Go from single points to whole sets |

@@ -7,7 +7,7 @@ TEXT = {
     'en': dict(
         night='the night: up to 6, without 6', day='the day: from 6 on', hour='o’clock', around='an open district around the day', takes='a piece of the night',
         road='the road, y = 0', canal='the canal, y = 1/x', overlap='here the strips overlap', miles='miles', near_canal='nearer to the canal: V', near_road='nearer to the road: U', border='the border',
-        all_smiths='the smiths, a closed set', common='the common part', before='before the cuts', after='what is planted', turn='turn', smiths='smiths', stars='astronomers', counter='counter',
+        all_smiths='the smiths, a closed set', common='the common part', before='before the cuts', after='after the cuts', turn='turn', smiths='smiths', stars='astronomers', counter='counter',
         gate='A fence between any two closed sets: normal',
         ways=[('a ruler', 'each house joins', 'the nearer side'), ('compact, Hausdorff', 'fold twice,', 'finitely many'), ('regular, Lindelöf', 'take turns', 'with the shears'), ('well-ordered queue', 'look towards', 'the counter')],
         titles=['A time line: the night ends before 6 with a dashed edge, the day begins at 6 with a solid edge, and an open district around the day begins a little before 6',
@@ -15,20 +15,20 @@ TEXT = {
                 'The road and the canal with the border half way between them. At mile 10 the house at 0.02 is on the side of the road and the house at 0.07 on the side of the canal',
                 'Left: a closed set of smiths covered by three dashed districts. Right: three dashed districts around y, with their common part filled',
                 'Two rows of intervals on a street: above four districts that overlap, below the four pieces that are left, with gaps between them',
-                'Twelve people in a queue behind a counter. Smiths stand at places 3, 4, 8 and 12, astronomers at 6 and 10, and each has claimed a stretch towards the counter',
+                'A queue behind a counter: the numbers 1 to 7, three dots, then ω and three more. Smiths stand at 3 and ω + 2, astronomers at 5 and ω, and each has claimed a stretch that ends at him',
                 'Four stairs with the names of the four sorts of towns lead to one gate with the word normal']),
     'vi': dict(
         night='đêm: đến 6 giờ, không tính 6 giờ', day='ngày: từ 6 giờ trở đi', hour='giờ', around='một khu mở chứa trọn ngày', takes='lấn sang đêm',
         road='con đường, y = 0', canal='con kênh, y = 1/x', overlap='ở đây hai dải chồng lên nhau', miles='dặm', near_canal='gần kênh hơn: V', near_road='gần đường hơn: U', border='ranh giới',
-        all_smiths='các ông thợ rèn, một tập đóng', common='phần chung', before='trước khi cắt', after='phần được trồng', turn='lượt', smiths='thợ rèn', stars='nhà thiên văn', counter='quầy',
+        all_smiths='các ông thợ rèn, một tập đóng', common='phần chung', before='trước khi cắt', after='sau khi cắt', turn='lượt', smiths='thợ rèn', stars='nhà thiên văn', counter='quầy',
         gate='Hàng rào giữa hai tập đóng bất kỳ: chuẩn tắc',
-        ways=[('có thước đo', 'mỗi nhà về', 'phía gần hơn'), ('compact, Hausdorff', 'gấp hai lần,', 'hữu hạn khu'), ('chính quy, Lindelöf', 'thay phiên nhau', 'cầm kéo'), ('sắp thứ tự tốt', 'cùng nhìn', 'về phía quầy')],
+        ways=[('có thước đo', 'mỗi nhà về', 'phía gần hơn'), ('compact, Hausdorff', 'gập hai lượt,', 'hữu hạn khu'), ('chính quy, Lindelöf', 'thay phiên nhau', 'cầm kéo'), ('sắp thứ tự tốt', 'cùng nhìn', 'về phía quầy')],
         titles=['Trục thời gian: đêm hết trước 6 giờ với viền nét đứt, ngày bắt đầu lúc 6 giờ với viền nét liền, khu mở chứa ngày bắt đầu trước 6 giờ một chút',
                 'Con đường ở dưới và con kênh hạ dần về phía đường, mỗi bên một dải cùng bề rộng. Từ dặm 12,5 hai dải chồng lên nhau',
                 'Con đường, con kênh và ranh giới ở giữa. Ở dặm 10, nhà ở độ cao 0,02 thuộc phía con đường, nhà ở độ cao 0,07 thuộc phía con kênh',
                 'Bên trái: tập đóng các ông thợ rèn được ba khu nét đứt phủ hết. Bên phải: ba khu nét đứt quanh y, phần chung được tô màu',
                 'Hai hàng khoảng trên một con phố: ở trên bốn khu chồng lên nhau, ở dưới bốn mảnh còn lại, giữa chúng có khe hở',
-                'Mười hai người xếp hàng trước quầy. Thợ rèn đứng ở chỗ 3, 4, 8 và 12, nhà thiên văn ở chỗ 6 và 10, mỗi người nhận một đoạn về phía quầy',
+                'Hàng người trước quầy: các số 1 đến 7, ba dấu chấm, rồi ω và ba người nữa. Thợ rèn ở chỗ 3 và ω + 2, nhà thiên văn ở chỗ 5 và ω, mỗi người giữ một đoạn dừng lại ở mình',
                 'Bốn bậc thang mang tên bốn loại thành phố dẫn lên một chiếc cổng có chữ chuẩn tắc']),
 }
 OPEN = 'stroke-dasharray="7 6"'
@@ -132,7 +132,7 @@ def nearer(t, num):
         s.poly([(px - 13, up(y) - 4), (px, up(y) - 16), (px + 13, up(y) - 4)], INK)
         side = 'end' if dx < 0 else 'start'
         s.text(px + dx * .8, up(y / 2) + 4, num(to_road(x, y), 2), at=side, size=14)
-        s.text(px + dx * .8, up((y + 1 / x) / 2) + (0 if dx < 0 else 2), num(to_canal(x, y), 2), at=side, size=14)
+        s.text(px + (dx * .8 if dx < 0 else 17), up((y + 1 / x) / 2) if dx < 0 else up(y) - 1, num(to_canal(x, y), 2), at=side, size=14)
     s.text(at(13.2), up(.012), t['near_road'], at='start', bold=True, size=15)
     s.text(at(10.9), up(.112), t['near_canal'], at='start', bold=True, size=15)
     s.text(at(6.2), up(.045), t['border'], at='start', size=14)
@@ -198,29 +198,26 @@ def foremen(t, num):
 
 
 def queue(t, num):
-    s = Sheet(700, 268)
-    smiths, stars = (3, 4, 8, 12), (6, 10)
+    s = Sheet(700, 262)
+    names = ('1', '2', '3', '4', '5', '6', '7', 'ω', 'ω + 1', 'ω + 2', 'ω + 3')
+    smiths, stars = (3, 10), (5, 8)
 
     def at(k):
-        return 104 + 48 * (k - 1)
+        return 104 + 46 * (k - 1) + (56 if k > 7 else 0)
     s.rect(14, 104, 44, 66, SAND, INK, 1.5)
     s.rect(8, 96, 56, 10, INK)
     s.text(36, 192, t['counter'], size=14)
     who = {k: ('boris', dict(coat='#d95f0e', hair='#4a3b30', legs='#4d5562')) for k in smiths} | {k: ('abel', dict(coat='#2166ac', hair='#8a8f98', legs='#4d5562')) for k in stars}
-    for k in range(1, 13):
+    for k, name in enumerate(names, 1):
         s.add(kit.person(who.get(k, ('officer', dict(coat='#cfd4da', hair='#b4bac2', legs='#b4bac2'))), at(k), 170, .62, look=-1))
-        s.text(at(k), 192, k, size=14, bold=k in who)
-    for group, others, y, colour in ((smiths, stars, 216, ORANGE), (stars, smiths, 62, BLUE)):
+        s.text(at(k), 192, name, size=14, bold=k in who)
+    s.text((at(7) + at(8)) / 2, 152, '. . . . .', size=18, bold=True)
+    s.text(at(11) + 26, 152, '. .', at='start', size=18, bold=True)
+    for group, others, y, colour, name, below in ((smiths, stars, 212, ORANGE, 'smiths', 32), (stars, smiths, 66, BLUE, 'stars', -8)):
         for a, r in reserve(group, others).items():
-            first = max(r.start, 1)
-            yy = y + (18 if a == 4 else 0)
-            band(s, at(first) - 20, at(a) + 20, yy, 12, colour, .35, 'open', 'open')
-    s.text(at(6), 48, t['stars'], BLUE, size=14)
-    s.text(at(10), 48, t['stars'], BLUE, size=14)
-    s.text(at(8) - 24, 256, t['smiths'], ORANGE, size=14)
-    s.text(at(12) - 24, 256, t['smiths'], ORANGE, size=14)
-    s.text(at(5) + 6, 238, t['smiths'], ORANGE, at='start', size=14)
-    s.text(at(12) + 40, 160, '. . .', size=18, bold=True)
+            yy = y - (34 if a == 8 else 0)
+            band(s, at(max(r.start, 1)) - 20, at(a) + 20, yy, 12, colour, .35, 'open', 'open')
+            s.text(at(a) + 20, yy + below, t[name], colour, at='end', size=14)
     return s
 
 
