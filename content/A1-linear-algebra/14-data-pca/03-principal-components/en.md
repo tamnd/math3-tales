@@ -61,19 +61,21 @@ Turning a ruler is good enough for two features. An iris has four, and in a spac
 
 ## Arrows that will not turn
 
-It lies in the covariance matrix $S$. We can multiply an arrow by $S$, and usually the arrow that comes out points in another direction. The arrow $(1,\ 0)$ becomes $(5,\ 4)$. But two arrows keep their line:
+It lies in the covariance matrix $S$. We can multiply an arrow by $S$, and usually the arrow that comes out points in another direction. The arrow $(1,\ 0)$ becomes $(5,\ 4)$. But the two arrows that Alice met at 45° and at 135° keep their line:
 
 $$\begin{bmatrix}5&4\\4&5\end{bmatrix}\begin{bmatrix}1\\1\end{bmatrix}=\begin{bmatrix}9\\9\end{bmatrix}=9\begin{bmatrix}1\\1\end{bmatrix},\qquad\begin{bmatrix}5&4\\4&5\end{bmatrix}\begin{bmatrix}-1\\1\end{bmatrix}=\begin{bmatrix}-1\\1\end{bmatrix}.$$
 
 ![Figure 4. The matrix S turns the first arrow. The other two only become longer or stay as they are.](figs/04-en.svg)
 
-An arrow that a matrix does not turn away from its line is an **eigenvector**, and the number by which it is stretched is the **eigenvalue**. We know them from Chapter 8. Here the first arrow lies at 45° and its eigenvalue is $9$. The second lies at 135° and its eigenvalue is $1$. These are the two lines that Alice found with her ruler, and the two variances.
+An arrow that a matrix does not turn away from its line is an **eigenvector**, and the number by which it is stretched is the **eigenvalue**. We know them from Chapter 8, which also shows how to find them without a ruler. Here the first arrow lies at 45° and its eigenvalue is $9$. The second lies at 135° and its eigenvalue is $1$. The two eigenvalues are the two variances that she found with her ruler.
 
-This is no accident. Take any other arrow of length $1$. To reach its tip, go a distance $c$ along the first eigenvector and then a distance $s$ along the second. The two are at a right angle, so Pythagoras says that $c^2+s^2=1$. The matrix stretches the first part by $9$ and the second by $1$, and the variance along the arrow comes out as
+This is no accident. Take any other arrow of length $1$. To reach its tip, go a distance $c$ along the first eigenvector and then a distance $s$ along the second. The two are at a right angle, so Pythagoras says that $c^2+s^2=1$. The matrix stretches the first part by $9$ and the second by $1$. By the last tale, the variance along the arrow is the product of the arrow with this stretched arrow. In that product each part meets only its own copy, because parts at a right angle give $0$. So $c$ meets $9c$, $s$ meets $1s$, and the variance is
 
 $$9c^2+1s^2,\qquad\text{with}\qquad c^2+s^2=1.$$
 
-This is an average of $9$ and $1$, in which $c^2$ and $s^2$ say how much each of them counts. An average is never larger than the larger number. To reach $9$ you must put all the weight on it, and that means $c^2=1$: the arrow must lie along the first eigenvector itself. The axis of the width is halfway between the two, so $c^2=s^2=\tfrac12$, and the average is $5$, just as it should be.
+For the arrow $(0.6,\ 0.8)$, for example, $c^2=0.98$ and $s^2=0.02$. This gives $8.82+0.02=8.84$, and the five scores along this arrow have the same variance.
+
+The formula is an average of $9$ and $1$, in which $c^2$ and $s^2$ say how much each of them counts. An average is never larger than the larger number. To reach $9$ you must put all the weight on it, and that means $c^2=1$: the arrow must lie along the first eigenvector itself. The axis of the width is halfway between the two, so $c^2=s^2=\tfrac12$, and the average is $5$, just as it should be.
 
 The argument needs only that the eigenvectors stand at right angles to each other and that there are enough of them. Chapter 12 promised both for every symmetric matrix, and a covariance matrix is always symmetric. With four features there are four eigenvectors. The one with the largest eigenvalue is the first principal direction, and nobody has to walk round anything.
 
@@ -95,11 +97,11 @@ The first score alone holds $9/10$ of the total. This is its **explained varianc
 
 ## One number for an iris
 
-Alice did the same with the five irises. Their matrix $S$ has four eigenvalues: $5.844$, $0.070$, $0.013$ and $0.001$. The first alone holds 98.6 per cent of the total, so one number for each flower tells nearly everything that the four measurements tell.
+Alice did the same with the five irises. Their matrix $S$ has four eigenvalues: $5.844$, $0.070$, $0.013$ and $0.001$. The first alone holds 98.6 per cent of the total, so one number for each flower keeps nearly all of the spread in the four measurements.
 
 ![Figure 7. The five irises on their first principal direction, and the recipe for the score.](figs/07-en.svg)
 
-The weights are a recipe that one can read. The petal length has by far the largest part, and the sepal width hardly takes part at all. A flower with a large score has long petals, wide petals and long sepals. Flowers 1 and 2 are far to the left and the other three on the right, so the two groups of Margaret's garden can be seen on a single line.
+The weights are a recipe that one can read. The petal length has by far the largest part, and the sepal width hardly takes part at all. A flower with a large score has, as a rule, long petals, wide petals and long sepals. Flowers 1 and 2 are far to the left and the other three on the right, so the two groups of Margaret's garden can be seen on a single line.
 
 Another person, or another computer, may get the same recipe with every sign turned round. Then flowers 1 and 2 are on the right. That is not a mistake, since the arrow and its opposite lie on the same line.
 

@@ -40,6 +40,9 @@ if __name__ == '__main__':
     # the play
     assert best(LEAVES) == 45 and best(SLIP) == 11 and round(along(cov(LEAVES), unit(45)), 9) == 9
     assert r([along(cov(LEAVES), unit(t)) for t in (30, 40, 50, 60)]) == [8.46, 8.94, 8.94, 8.46]
+    angles = (0, 11, 20, 45, 70, 90, 135)  # the table for a reader on paper
+    assert r([along(cov(LEAVES), unit(t)) for t in angles]) == [5, 6.5, 7.57, 9, 7.57, 5, 1]
+    assert r([along(cov(SLIP), unit(t)) for t in angles]) == [25, 25.77, 25.23, 19, 9.91, 5, 11]
     assert round(along(cov(SLIP), unit(11)), 1) == 25.8 and round(along(cov(SLIP), unit(45)), 9) == 19
     # the drawer
     assert tuple(mean(DRAWER)) == (19, 3) and cov(DRAWER) == [[16.5, -1.125], [-1.125, .75]]

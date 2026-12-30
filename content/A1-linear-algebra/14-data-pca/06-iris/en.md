@@ -39,7 +39,7 @@ In the same way the second score is $0.28$. So Oliver walked $1.10$ metres to th
 
 ## What is right, and what is up?
 
-A map of a country has north at the top. What is at the top of this one? The answer is in the weights. To the right they are positive for the length and width of the petals and for the length of the sepals, and the petal length counts most. A step to the right means longer, wider petals on a larger flower. In the second direction both measurements of the sepals have large weights and the petals hardly any. A step up means longer and wider sepals.
+A map of a country has north at the top. What is at the top of this one? The answer is in the weights. To the right they are positive for the length and width of the petals and for the length of the sepals, and the petal length counts most. As a rule, a step to the right means longer, wider petals on a larger flower. In the second direction both measurements of the sepals have large weights and the petals hardly any. A step up, as a rule, means longer and wider sepals.
 
 ![Figure 3. Six of the flowers, drawn at their places from their own measurements.](figs/03-en.svg)
 
@@ -83,17 +83,17 @@ Now that he could see the colours, Oliver soon had the best place for his string
 
 Eight labels stand on the wrong side. One could wind the string round each of them in turn until none was left, but such a string would only fit these flowers, and the next one that opened would make a fool of it.
 
-Why did the map not draw the border itself? Because nobody had asked it to. The principal directions are those in which all the flowers together differ most. They do not know that there are species. The setosas are so different from the others that the largest differences in the whole garden run between them and the rest, and so the gap could be seen. Between versicolor and virginica the difference is smaller, and many flowers of the same family differ just as much. The map cannot show a border where the flowers have none. And where to put the string could be decided only with the names. To learn a border from flowers whose names are known is a different task, and it has its own methods.
+Why did the map not draw the border itself? Because nobody had asked it to. The principal directions are those in which all the flowers together differ most. They do not know that there are species. The setosas are so different from the others that the largest differences in the whole garden run between them and the rest, and so the gap could be seen. Between versicolor and virginica the difference is smaller, and many flowers of the same family differ just as much. No flat border divides these two families, not even in four dimensions, so the map has no empty strip to show. And where to put the string could be decided only with the names. To learn a border from flowers whose names are known is a different task, and it has its own methods.
 
 ## Near on the map
 
-The two labels in the poem are real. On the lawn, 71 and 139 are $10$ centimetres apart, and the string just passes between them. In the garden they are truly alike: their distance over all four measurements is $0.22$. One is a versicolor and the other a virginica, and no map could have told us.
+The two labels in the poem are real. On the lawn, 71 and 139 are $10$ centimetres apart, and the string just passes between them. In the garden they are truly alike: their distance over all four measurements is $0.22$. One is a versicolor and the other a virginica, and the map gives no hint of it.
 
 With labels 115 and 135 it is another matter. They are only $20$ centimetres apart on the lawn. In the garden, their distance is $1.17$.
 
 ![Figure 5. Labels 115 and 135 are near each other on the map, but they lie on different sides of the sheet. Their petals show it.](figs/05-en.svg)
 
-The map has left out two directions, and just there the two flowers differ. One has petals that are $2.4$ centimetres wide, and the petals of the other are $1.4$. This can happen on every flat map, and it goes only one way. A shadow can bring two things together, but it can never push them apart. Labels that are far from each other on the lawn belong to flowers that are at least as far apart in the garden. Labels that are near may be alike or not, and one has to look in the notebook.
+The map has left out two directions, and just there the two flowers differ. One has petals that are $2.4$ centimetres wide, and the petals of the other are $1.4$. This can happen on every map that leaves directions out, and it goes only one way. A shadow can bring two things together, but it can never push them apart. Labels that are far from each other on the lawn belong to flowers that are at least as far apart in the garden. Labels that are near may be alike or not, and one has to look in the notebook.
 
 It does not happen often here. A typical flower is only $0.32$ centimetres away from its place on the sheet. If you ask each label for its nearest neighbour on the lawn, the neighbour has the same name in 144 cases out of 150.
 

@@ -63,12 +63,12 @@ Xoay, kéo, rồi xoay ngược về như cũ. Dọc theo $\mathbf w_1$, phép n
 
 Giá trị kỳ dị là một độ dài, không phải phương sai. Muốn biết một hướng giải thích được bao nhiêu thì phải lấy bình phương. Hướng thứ nhất giữ $36$ phần trong $40$ phần, tức là 90 phần trăm. Nếu lấy $6$ phần trong $8$ phần thì ra 75 phần trăm, và nhiều người đã nhầm như thế.
 
-## Cỗ máy tự hào
+## Cỗ máy đắc ý
 
 Đến lượt hoa diên vĩ, Oliver muốn làm cho nhanh. Cậu chép năm bông hoa thẳng từ trong sổ ra rồi cho vào máy, không trừ trung bình. Máy đầu quay một hồi, huýt còi, rồi chỉ kim về một phía. Theo tấm thẻ thứ hai, riêng hướng này đã giữ 96 phần trăm của tất cả. Oliver chạy đi lấy xẻng, phòng khi ở đó có kho báu.
 
 ::: {.verse}
-**Cỗ máy tự hào**
+**Cỗ máy đắc ý**
 
 | Cỗ máy quay, rồi hát,
 | Rồi chỉ kim thật nhanh:
@@ -160,7 +160,7 @@ Trước khi về, ba cỗ máy tặng Alice ba tấm thẻ. Cô ghim chúng lê
 | Thẻ ba chỉ chỗ đứng vào
 | Của từng bông một, thấp cao rõ ràng.
 | Đem nhân ba thẻ theo hàng,
-| Vườn hoa trở lại khang trang như thường.
+| Vườn hoa trở lại dọc ngang như thường.
 | Khỏi nhân bảng với bảng gương,
 | Trừ trung bình đã, nhường đường máy đi.
 :::

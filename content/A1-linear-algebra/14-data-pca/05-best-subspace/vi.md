@@ -9,7 +9,7 @@ Alice có cách khác. Cô giơ quả bóng ra trước ngọn đèn đọc sác
 
 ![Hình 1. Ngọn đèn vẽ bản đồ phẳng của một thế giới tròn. Hai nơi ở hai phía đối nhau của quả bóng rơi vào cùng một điểm trên tường.](figs/01-vi.svg)
 
-Hễ ép cho phẳng thì phải mất một cái gì đó. Với hoa cũng vậy thôi. Hoa sống trong không gian bốn chiều, còn tờ giấy chỉ có hai. Ba cỗ máy đã tìm ra những hướng mà theo đó các bông hoa khác nhau nhiều nhất. Nhưng tờ giấy đặt theo những hướng ấy có phải là tờ làm mất ít nhất không? Muốn biết, trước hết phải nói cho rõ thế nào là mất.
+Ép một vật tròn cho phẳng thì phải mất một cái gì đó. Với hoa cũng chẳng khá hơn mấy. Hoa sống trong không gian bốn chiều, còn tờ giấy chỉ có hai. Ba cỗ máy đã tìm ra những hướng mà theo đó các bông hoa khác nhau nhiều nhất. Nhưng tờ giấy đặt theo những hướng ấy có phải là tờ làm mất ít nhất không? Muốn biết, trước hết phải nói cho rõ thế nào là mất.
 
 ## Tấm bản đồ làm mất cái gì
 
@@ -61,13 +61,13 @@ Mối băn khoăn của Alice đã được giải đáp, nhưng vẫn còn mộ
 |---|---:|---:|---:|
 | Tổng bình phương bị mất | 4 | 9 | 24 |
 
-Vừa dịch đi đã thấy tệ hơn. Trung bình là điểm mà chênh lệch ở hai bên cân bằng nhau. Khi đường thẳng lùi ra xa một đoạn $h$, tổng bình phương của năm chiếc lá tăng thêm $5h^2$, còn các chênh lệch bên trái và bên phải thì bù trừ cho nhau hết. Vậy đường tốt nhất phải đi qua trung bình, và đây là thêm một lý do để định tâm.
+Vừa dịch đi đã thấy tệ hơn. Trung bình là điểm mà chênh lệch ở hai bên cân bằng nhau. Khi đường thẳng lùi ra xa một đoạn $h$, chiếc lá vốn cách nó $a$ bây giờ cách $a-h$, và bình phương $a^2$ thành $a^2-2ah+h^2$. Cộng cả năm chiếc lá lại, các số hạng $2ah$ bù trừ hết cho nhau vì khoảng cách ở hai bên cân bằng, chỉ còn $5h^2$ là phần tăng thêm. Vậy đường tốt nhất phải đi qua trung bình, và đây là thêm một lý do để định tâm.
 
 ## Tờ giấy cho những bông hoa
 
 Khi có bốn đặc điểm, bản đồ không nhất thiết là một đường thẳng. Bản đồ có thể là một tờ giấy có hai hướng, hay một không gian có ba hướng. Giáo trình hình học gọi chung chúng là các **phẳng**, và ta ký hiệu số hướng là $k$. Tam giác vuông vẫn như cũ, chỉ khác là cạnh nằm trong phẳng bây giờ gồm nhiều tọa độ. Với bông 3, tọa độ $1{,}20$ và tọa độ $0{,}29$ đều thuộc về tờ giấy.
 
-Tờ giấy nào là tốt nhất? Không cần tìm lại từ đầu. Lấy phương chính thứ nhất, thêm phương thứ hai, rồi phương thứ ba, muốn dừng lúc nào thì dừng. Mỗi hướng mới lấy phần lớn nhất trong những gì các hướng trước để lại. Phần mất là tổng bình phương của các độ mạnh không dùng đến.
+Tờ giấy nào là tốt nhất? Không cần tìm lại từ đầu. Lấy phương chính thứ nhất, thêm phương thứ hai, rồi phương thứ ba, muốn dừng lúc nào thì dừng. Mỗi hướng mới lấy phần lớn nhất trong những gì các hướng trước để lại. Vì sao không tờ giấy nào khác làm tốt hơn thì phần Bí mật toán học bên dưới sẽ nói. Phần mất là tổng bình phương của các độ mạnh không dùng đến.
 
 | Số hướng giữ lại, $k$ | 0 | 1 | 2 | 3 | 4 |
 |---|---:|---:|---:|---:|---:|
@@ -86,7 +86,7 @@ Nên giữ bao nhiêu hướng? Không quy tắc nào trả lời thay được 
 
 ## Hai đường thẳng dễ nhầm
 
-Giáo sư nhớ lại hồi Chương 11, cả ba cũng từng kẻ một đường thẳng tốt nhất qua một đám điểm. Hai đường ấy có phải là một không? Alice tính cả hai cho mấy chiếc lá.
+Giáo sư nhớ lại hồi Chương 11, cả ba cũng từng kẻ một đường thẳng tốt nhất qua một đám điểm, gọi là đường hồi quy. Đường ấy làm cho tổng bình phương các sai số đo theo chiều thẳng đứng nhỏ nhất. Hai đường ấy có phải là một không? Alice tính cả hai cho mấy chiếc lá.
 
 ![Hình 5. Hai đường thẳng tốt nhất qua cùng những chiếc lá. Một đường đo phần mất theo phương vuông góc với nó, đường kia đo theo phương thẳng đứng.](figs/05-vi.svg)
 
@@ -98,7 +98,7 @@ Giáo sư nhớ lại hồi Chương 11, cả ba cũng từng kẻ một đườ
 | Câu hỏi | Đám mây nằm dọc theo đâu? | Đã biết chiều rộng, lá dài chừng nào? |
 | Chiều rộng và chiều dài | có vai trò như nhau | có vai trò khác nhau |
 
-Thi theo luật của đường nào thì đường ấy thắng. Biết chiều rộng của lá mà muốn đoán chiều dài thì chỉ sai số của chiều dài là đáng kể, nên phải dùng đường hồi quy. Muốn một đường thẳng thay cho cả đám lá thì dùng đường theo phương chính. Còn nếu biết chiều dài mà muốn đoán chiều rộng thì lại ra đường thứ ba, có hệ số góc $1{,}25$. Đường theo phương chính nằm giữa hai đường kia.
+Thi theo luật của đường nào thì đường ấy thắng. Biết chiều rộng của lá mà muốn đoán chiều dài thì chỉ sai số của chiều dài là đáng kể, nên phải dùng đường hồi quy. Muốn một đường thẳng thay cho cả đám lá thì dùng đường theo phương chính. Còn nếu biết chiều dài mà muốn đoán chiều rộng thì lại ra đường thứ ba, cứ rộng thêm $1$ thì dài thêm $1{,}25$. Đường theo phương chính nằm giữa hai đường kia.
 
 ## Những thứ không chịu nằm phẳng
 
@@ -137,13 +137,13 @@ Giáo sư xì hơi thế giới rồi gấp lại. Alice viết lên chiếc pho
 | Cũng không sao vẽ xong.
 :::
 
-Tờ giấy trải các bông hoa ra rộng nhất có phải cũng là tờ làm mất ít nhất không? Phải, lúc nào cũng thế, vì hai phần có tổng không đổi. Năm bông diên vĩ nằm rất sát tờ giấy của mình. Nhưng trong vườn bà Margaret có ba loài hoa, và chậu nào cũng cắm một chiếc nhãn ghi tên. Nếu tháo hết nhãn ra, chỉ dùng các con số mà vẽ bản đồ, liệu những bông hoa có tự tìm về được với họ hàng của mình không?
+Tờ giấy trải các bông hoa ra rộng nhất có phải cũng là tờ làm mất ít nhất không? Trong các tờ giấy đi qua trung bình thì phải, vì với chúng hai phần có tổng không đổi. Tờ nào không qua trung bình thì chỉ mất nhiều hơn. Năm bông diên vĩ nằm rất sát tờ giấy của mình. Nhưng trong vườn bà Margaret có ba loài hoa, và chậu nào cũng cắm một chiếc nhãn ghi tên. Nếu tháo hết nhãn ra, chỉ dùng các con số mà vẽ bản đồ, liệu những bông hoa có tự tìm về được với họ hàng của mình không?
 
 ## Bí mật toán học
 
 > Cho $Z$ là bảng đã định tâm với các hàng $\mathbf z_1^{\mathsf T},\dots,\mathbf z_n^{\mathsf T}$ và các giá trị kỳ dị $\sigma_1\ge\sigma_2\ge\dots\ge0$. Gọi $W_k$ là ma trận có các cột là $k$ phương chính đầu tiên, và $Q$ là một ma trận bất kỳ có $k$ cột đơn vị, đôi một vuông góc. Khi đó
 >
-> $$\lVert\mathbf z_i\rVert^2=\lVert Q^{\mathsf T}\mathbf z_i\rVert^2+\lVert\mathbf z_i-QQ^{\mathsf T}\mathbf z_i\rVert^2,$$
+> $$\lVert\mathbf z_i\rVert^2=\lVert Q^{\mathsf T}\mathbf z_i\rVert^2+\lVert\mathbf z_i-QQ^{\mathsf T}\mathbf z_i\rVert^2.$$
 >
 > **Hai mục tiêu là một:** tổng các số hạng thứ nhất ở vế phải lớn nhất đúng khi tổng các số hạng thứ hai nhỏ nhất.
 >
@@ -155,7 +155,7 @@ Tờ giấy trải các bông hoa ra rộng nhất có phải cũng là tờ là
 
 Hãy đọc công thức đầu như định lý Pythagoras trong không gian nhiều chiều. Hai cặp vạch đứng là độ dài của mũi tên. $Q^{\mathsf T}\mathbf z_i$ là danh sách $k$ tọa độ, thứ ta ghi được lên giấy, còn $QQ^{\mathsf T}\mathbf z_i$ là cái bóng trong không gian lớn. Dấu mũ trên $\hat{\mathbf x}_i$ nhắc rằng đây là bản sao, không phải chính vật ấy. Nếu $\sigma_k=\sigma_{k+1}$, như với quả bóng, thì có nhiều phẳng cùng tốt nhất.
 
-Vì sao $W_k$ tốt nhất? Phần giữ được của một $Q$ bất kỳ là $\sigma_1^2c_1+\sigma_2^2c_2+\cdots$, trong đó $c_j$ cho biết hướng $j$ nằm trong phẳng nhiều đến đâu. Mỗi số $c_j$ nằm giữa $0$ và $1$, và cộng tất cả lại được $k$. Muốn tổng lớn nhất thì phải dành trọn số $1$ cho $k$ bình phương lớn nhất.
+Vì sao $W_k$ tốt nhất? Phần giữ được của một $Q$ bất kỳ là $\sigma_1^2c_1+\sigma_2^2c_2+\cdots$, trong đó $c_j$ là bình phương độ dài cái bóng của mũi tên đơn vị $\mathbf w_j$ trên phẳng. Bóng không bao giờ dài hơn mũi tên, nên mỗi số $c_j$ nằm từ $0$ đến $1$. Cộng theo mọi hướng thì được $k$, vì mỗi cột đơn vị trong $k$ cột của $Q$ góp đúng $1$. Muốn tổng lớn nhất thì phải dành trọn số $1$ cho $k$ bình phương lớn nhất.
 
 ## Sổ tay của Alice
 

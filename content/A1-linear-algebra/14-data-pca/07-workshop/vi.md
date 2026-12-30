@@ -21,7 +21,14 @@ Trên đường thẳng nào thì bóng của năm chiếc lá bí nằm cách x
 
 Hãy nhìn các chấm ở gần đỉnh dốc. Từ 40° đến 50°, phương sai lúc nào cũng trên $8{,}9$, mà lớn nhất cũng chỉ là $9$. Lệch khỏi đường tốt nhất vài độ thì hầu như chẳng mất gì.
 
-Bây giờ hãy bấm nút "Cho bút lỡ tay". Chiều rộng của lá 3 thành $14$ chứ không còn là $4$, mọi số khác giữ nguyên. Ở góc 45°, phương sai là $19$, nhưng đường tốt nhất đã dời xuống góc 11°, nơi phương sai là $25{,}8$. Đường thẳng ấy không còn cho biết các chiếc lá khác nhau thế nào nữa. Nó chỉ ra chỗ bị ghi sai. Phương sai làm bằng các bình phương, nên một điểm nằm tít ngoài xa nặng hơn cả bốn điểm ở gần. Bởi vậy hãy xem các điểm trước rồi hẵng tin mũi tên.
+Bây giờ hãy bấm nút "Cho bút lỡ tay". Chiều rộng của lá 3 thành $14$ chứ không còn là $4$, mọi số khác giữ nguyên. Ở góc 45°, phương sai là $19$, nhưng đường tốt nhất đã dời xuống góc 11°, nơi phương sai là $25{,}8$. Đường thẳng ấy giờ chỉ gần thẳng vào chiếc lá bị ghi sai và chẳng nói được mấy về bốn lá kia. Phương sai làm bằng các bình phương, nên một điểm nằm tít ngoài xa có thể nặng hơn cả bốn điểm ở gần. Bởi vậy hãy xem các điểm trước rồi hẵng tin mũi tên.
+
+Nếu làm trên giấy, bạn có thể so kết quả của mình với các phương sai sau:
+
+| Góc của đường thẳng | 0° | 11° | 20° | 45° | 70° | 90° | 135° |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Năm chiếc lá | 5 | 6,50 | 7,57 | 9 | 7,57 | 5 | 1 |
+| Khi bút lỡ tay | 25 | 25,77 | 25,23 | 19 | 9,91 | 5 | 11 |
 
 ### Ngăn kéo tự xếp
 
@@ -136,7 +143,7 @@ Buổi tối, họ ra ngồi ở bến thuyền cũ. Alice làm với mùa hè �
 | 5 | Chiếc hộp đựng chìa khóa | Cơ sở là bộ chìa không thừa chiếc nào, không thiếu chiếc nào |
 | 6 | Những cánh cổng kỳ lạ | Số chiều mà ánh xạ tuyến tính làm mất cộng với số chiều giữ được thì bằng số chiều lúc vào |
 | 7 | Những mảnh đất co giãn | Một con số cho biết diện tích lớn lên bao nhiêu lần, và số $0$ báo rằng không có đường về |
-| 8 | Tấm bản đồ cao su | Có những mũi tên giữ nguyên đường thẳng của mình, và trên đường ấy cỗ máy chỉ còn là một con số |
+| 8 | Tấm bản đồ cao su | Với mũi tên nào giữ nguyên đường thẳng của mình, cỗ máy chỉ còn là một con số |
 | 9 | Thành phố không bao giờ ngủ | Vẫn cỗ máy ấy, chạy mãi, có thể đi đến đứng yên, lớn mãi, hoặc quay không dứt |
 | 10 | Tháp đồng hồ và cái bóng | Điểm gần nhất trên một đường thẳng hay một mặt phẳng là chân đường vuông góc |
 | 11 | Những nhân chứng cãi nhau | Khi không có đáp án nào đúng hẳn, đáp án tốt nhất để lại một sai số vuông góc |

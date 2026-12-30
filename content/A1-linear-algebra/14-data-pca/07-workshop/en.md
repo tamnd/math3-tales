@@ -21,7 +21,14 @@ On which line do the shadows of the five pumpkin leaves lie farthest apart? In t
 
 Look at the dots near the top of the hill. Between 40° and 50° the variance is always more than $8.9$, and the best is $9$. If you miss the best line by a few degrees, you lose almost no spread.
 
-Now press "Let the pen slip". The width of leaf 3 becomes $14$ in place of $4$, and nothing else is changed. At 45° the variance is $19$, and the best line has moved to 11°, where it is $25.8$. The line no longer shows how the leaves differ. It shows where the mistake is. A variance is made of squares, so one point that lies far away counts for more than four that lie near. This is why you should look at the points before you trust the arrow.
+Now press "Let the pen slip". The width of leaf 3 becomes $14$ in place of $4$, and nothing else is changed. At 45° the variance is $19$, and the best line has moved to 11°, where it is $25.8$. The line now points almost at the leaf with the mistake and tells little about the other four. A variance is made of squares, so one point that lies far away can count for more than four that lie near. This is why you should look at the points before you trust the arrow.
+
+If you have worked on paper, you can compare your results with these variances:
+
+| Angle of the line | 0° | 11° | 20° | 45° | 70° | 90° | 135° |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| The five leaves | 5 | 6.50 | 7.57 | 9 | 7.57 | 5 | 1 |
+| With the slip of the pen | 25 | 25.77 | 25.23 | 19 | 9.91 | 5 | 11 |
 
 ### The drawer that sorts itself
 
@@ -141,7 +148,7 @@ In the evening they sat on the old landing, and Alice did with the summer what M
 | 5 | The box of keys | A basis has no key too many and none too few |
 | 6 | The hall of gates | The dimensions that a linear map loses and keeps add up to those that went in |
 | 7 | The fields that stretched | One number says how much an area grows, and $0$ says that there is no way back |
-| 8 | The rubber map | Some arrows keep their line, and on that line the machine is only a number |
+| 8 | The rubber map | If an arrow keeps its line, the machine is only a number for it |
 | 9 | The city that never slept | The same machine, again and again, can lead to rest, to growth or to an endless turn |
 | 10 | The clock tower and its shadow | The nearest point of a line or a plane is the foot of a right angle |
 | 11 | The witnesses who disagreed | If no answer is exact, the best one leaves an error at a right angle |

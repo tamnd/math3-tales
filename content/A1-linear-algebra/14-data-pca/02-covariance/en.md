@@ -30,9 +30,9 @@ Now leaf 5 tells a different story. It is wide for a leaf, and it is long for a 
 
 ## The product knows which side you are on
 
-The last column of the table multiplies the two differences. If a leaf is above both averages, both differences are positive, and so is the product. If a leaf is below both, minus times minus is again positive. The product is negative only when the leaf is above one average and below the other. In a picture, the product is the area of a rectangle between the point and the two averages.
+The last column of the table multiplies the two differences. If a leaf is above both averages, both differences are positive, and so is the product. If a leaf is below both, minus times minus is again positive. The product is negative only when the leaf is above one average and below the other. In a picture, the size of the product is the area of a rectangle between the point and the two averages.
 
-![Figure 2. Each leaf makes a rectangle with the two averages, and its area is the product. Leaf 3 is exactly average, so it has no rectangle.](figs/02-en.svg)
+![Figure 2. Each leaf makes a rectangle with the two averages, and its area is the size of the product. Leaf 3 is exactly average, so it has no rectangle.](figs/02-en.svg)
 
 A sum of the two differences would not do. For leaf 1 it is $-6$ and for leaf 5 it is $+4$, although both leaves agree that wide goes with long.
 
@@ -95,7 +95,7 @@ Up to three cups, more water helps. After that it harms, and the two halves canc
 
 ## All pairs in one table
 
-An iris in the notebook has four measurements, and four features make six pairs. Six separate calculations would be a dull afternoon. But look at the centred table of the leaves, and call it $Z$. Lay a copy of it on its side, so that its columns become rows. The copy is written $Z^{\mathsf T}$. Now multiply the two. A matrix product multiplies each row on the left with each column on the right and adds up, and that is just what we did by hand.
+An iris in the notebook has four measurements, and four features make six pairs. Six separate calculations would be a dull afternoon. But look at the centred table of the leaves, and call it $Z$. Lay a copy of it on its side, so that its columns become rows. The copy is written $Z^{\mathsf T}$. Now multiply the two. A matrix product, as in Chapter 3, multiplies each row on the left with each column on the right and adds up, and that is just what we did by hand.
 
 ![Figure 4. One multiplication finds all the sums of products. Divided by 4, they form the covariance matrix.](figs/04-en.svg)
 
@@ -128,7 +128,7 @@ She could have saved herself the table. When we square a sum, $(a+b)^2=a^2+b^2+2
 
 ![Figure 6. Two mixtures of the same two features. The leaves differ much in size and only a little in shape.](figs/06-en.svg)
 
-It works for every mixture. Give the features any weights, and $S$ knows the variance of the result.
+It works for every mixture. Give the width any weight $a$ and the length any weight $b$. The same squaring gives the variance $5a^2+5b^2+2ab\cdot4$, and $S$ holds all that one needs.
 
 The answer is never negative, since a variance is a sum of squares divided by a positive number. This is a real restriction on the table. The matrix with $1$ on the diagonal and $3$ beside it looks innocent, but the difference would have the variance $1+1-2\cdot3=-4$. No leaves in the world have such a covariance matrix. A symmetric matrix that never gives a negative answer is called **positive semidefinite**, and every covariance matrix is one.
 
@@ -190,7 +190,7 @@ The size of the leaves had the variance $18$ and the shape only $2$. Some mixtur
 >
 > **Correlation:** $r_{jk}=\dfrac{s_{jk}}{s_js_k}$ when $s_j\ne0$ and $s_k\ne0$, and $-1\le r_{jk}\le1$.
 
-The sign $\sum$ with $i=1$ below and $n$ above means: do this for each object, from the first to the last, and add. The bars in $\lVert Z\mathbf w\rVert$ mean the length of a list of numbers, the square root of the sum of the squares. As in tale 14.1, $\mathbf w$ stands upright as a column in a formula, and $\mathbf w^{\mathsf T}$ is the same list laid down as a row. For the size of the leaves, $\mathbf w=(1,1)$, and $\mathbf w^{\mathsf T}S\mathbf w=5+4+4+5=18$.
+The sign $\sum$ with $i=1$ below and $n$ above means: do this for each object, from the first to the last, and add. The bars in $\lVert Z\mathbf w\rVert$ mean the length of a list of numbers, the square root of the sum of the squares. As in tale 14.1, $\mathbf w$ stands upright as a column in a formula, and $\mathbf w^{\mathsf T}$ is the same list laid down as a row. For the size of the leaves, $\mathbf w=(1,1)$, and $\mathbf w^{\mathsf T}S\mathbf w=5+4+4+5=18$. The formula for the variance of a mixture holds because each column of $Z$ has the average $0$, so $Z\mathbf w$ has it too, and the sum of its squares is $(Z\mathbf w)^{\mathsf T}Z\mathbf w=\mathbf w^{\mathsf T}Z^{\mathsf T}Z\mathbf w$.
 
 ## Alice's notebook
 

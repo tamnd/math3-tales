@@ -9,7 +9,7 @@ Alice held the ball in front of the reading lamp instead. The rubber was thin, t
 
 ![Figure 1. The lamp makes a flat map of a round world. Two places on opposite sides of the ball fall on the same point of the wall.](figs/01-en.svg)
 
-Whoever makes something flat loses something. For the flowers it is no better. They live in a space with four dimensions, and a sheet of paper has two. The three machines found the directions in which the flowers differ most. But is the sheet along these directions also the one that loses least? To find out, one must first say how much is lost.
+Whoever makes a round thing flat loses something. For the flowers it is hardly better. They live in a space with four dimensions, and a sheet of paper has two. The three machines found the directions in which the flowers differ most. But is the sheet along these directions also the one that loses least? To find out, one must first say how much is lost.
 
 ## What a map loses
 
@@ -61,13 +61,13 @@ Alice's doubt was settled, but there was one more thing to try. All these lines 
 |---|---:|---:|---:|
 | Lost squares | 4 | 9 | 24 |
 
-It gets worse at once. The average is the point where the differences on both sides are in balance. If the line moves away by $h$, the squares of the five leaves grow by $5h^2$ together, and the differences to the left and to the right cancel each other. So the best line goes through the average, and that is one more reason for centring.
+It gets worse at once. The average is the point where the differences on both sides are in balance. If the line moves away by $h$, a leaf that was at the distance $a$ is now at $a-h$, and its square $a^2$ becomes $a^2-2ah+h^2$. For the five leaves together the terms with $2ah$ cancel, because the distances on the two sides are in balance, and $5h^2$ is added. So the best line goes through the average, and that is one more reason for centring.
 
 ## A sheet for the flowers
 
 With four features the map can be more than a line. It can be a sheet with two directions, or a space with three. We call each of them a **flat**, and the number of its directions is $k$. The triangle is the same as before, only the short side that lies in the flat now holds several scores. For flower 3, the score $1.20$ and the score $0.29$ belong to the sheet.
 
-Which sheet is the best? You need not begin again. Take the first principal direction, add the second, then the third, and stop when you like. Each new direction takes the largest share of what the others have left over. The loss is the sum of the squares of the strengths that you did not use.
+Which sheet is the best? You need not begin again. Take the first principal direction, add the second, then the third, and stop when you like. Each new direction takes the largest share of what the others have left over, and the mathematical secret below says why no other sheet can do better. The loss is the sum of the squares of the strengths that you did not use.
 
 | Directions kept, $k$ | 0 | 1 | 2 | 3 | 4 |
 |---|---:|---:|---:|---:|---:|
@@ -86,7 +86,7 @@ How many directions should one keep? No rule can decide it without knowing what 
 
 ## Two lines that are easy to confuse
 
-The professor remembered Chapter 11, where they had drawn another best line through some points. Is it the same one? Alice calculated both for the leaves.
+The professor remembered Chapter 11, where they had drawn another best line through some points, the regression line. It makes the squares of the errors straight up and down as small as possible. Is it the same one? Alice calculated both for the leaves.
 
 ![Figure 5. Two best lines through the same leaves. One measures the loss at a right angle to the line, the other straight up and down.](figs/05-en.svg)
 
@@ -98,11 +98,11 @@ The professor remembered Chapter 11, where they had drawn another best line thro
 | The question | Where does the cloud lie? | The width is known. How long is the leaf? |
 | Width and length | are treated alike | have different parts |
 
-Each line wins its own contest. If you know the width of a leaf and want to guess its length, only the error in the length counts, and you need the regression line. If you want one line to stand for the leaf as a whole, you need the principal line. And if you ask for the width instead, you get a third line, with the slope $1.25$. The principal line lies between the two.
+Each line wins its own contest. If you know the width of a leaf and want to guess its length, only the error in the length counts, and you need the regression line. If you want one line to stand for the leaf as a whole, you need the principal line. And if you ask for the width instead, you get a third line, which climbs $1.25$ in length for each $1$ in width. The principal line lies between the two.
 
 ## Things that will not lie flat
 
-Now Oliver's ball came back to the table. Its middle is inside the rubber, where nobody lives. If places are spread evenly over the ball, each direction has one third of the spread, so any sheet through the middle keeps two thirds and loses one third. No sheet is the best. And what a sheet loses here is not a small error. It is the difference between Spain and New Zealand.
+Now Oliver's ball came back to the table. Its middle is inside the rubber, where nobody lives. If places are spread evenly over the ball, each direction has one third of the spread, so any sheet through the middle keeps two thirds and loses one third. No sheet is better than another. And what a sheet loses here is not a small error. It is the difference between Spain and New Zealand.
 
 A rolled sheet of paper is worse, because it looks harmless.
 
@@ -137,13 +137,13 @@ The professor let the air out of the world and folded it up. Alice wrote on the 
 |     Can ever show the whole.
 :::
 
-Is the sheet with the largest spread also the sheet that loses least? Yes, always, because the two parts have a fixed sum. The five irises lie very near to their sheet. But Margaret has three species in her garden, and on each pot there is a label with a name. If one took the labels off and drew the map from the numbers alone, would the flowers still find their families?
+Is the sheet with the largest spread also the sheet that loses least? Among all sheets through the average, yes, because for them the two parts have a fixed sum. A sheet that misses the average only loses more. The five irises lie very near to their sheet. But Margaret has three species in her garden, and on each pot there is a label with a name. If one took the labels off and drew the map from the numbers alone, would the flowers still find their families?
 
 ## The mathematical secret
 
 > Let $Z$ be a centred table with rows $\mathbf z_1^{\mathsf T},\dots,\mathbf z_n^{\mathsf T}$ and singular values $\sigma_1\ge\sigma_2\ge\dots\ge0$. Let $W_k$ be the matrix of the first $k$ principal directions, one in each column, and let $Q$ be any matrix of $k$ unit columns at right angles to each other. Then
 >
-> $$\lVert\mathbf z_i\rVert^2=\lVert Q^{\mathsf T}\mathbf z_i\rVert^2+\lVert\mathbf z_i-QQ^{\mathsf T}\mathbf z_i\rVert^2,$$
+> $$\lVert\mathbf z_i\rVert^2=\lVert Q^{\mathsf T}\mathbf z_i\rVert^2+\lVert\mathbf z_i-QQ^{\mathsf T}\mathbf z_i\rVert^2.$$
 >
 > **Two aims in one:** the sum of the first terms on the right is largest exactly when the sum of the second terms is smallest.
 >
@@ -155,7 +155,7 @@ Is the sheet with the largest spread also the sheet that loses least? Yes, alway
 
 Read the first formula as Pythagoras in many dimensions. The double bars mean the length of an arrow. $Q^{\mathsf T}\mathbf z_i$ is the list of the $k$ scores, which one can write on paper, and $QQ^{\mathsf T}\mathbf z_i$ is the shadow in the large space. The hat on $\hat{\mathbf x}_i$ says that this is not the object itself but its copy. If $\sigma_k=\sigma_{k+1}$, as for the ball, more than one flat is the best.
 
-Why is $W_k$ the best? The kept part of any $Q$ is $\sigma_1^2c_1+\sigma_2^2c_2+\cdots$, where $c_j$ says how much of direction $j$ lies in the flat. Each $c_j$ is between $0$ and $1$, and together they make $k$. You get most if you give the full $1$ to the $k$ largest squares.
+Why is $W_k$ the best? The kept part of any $Q$ is $\sigma_1^2c_1+\sigma_2^2c_2+\cdots$, where $c_j$ is the squared length of the shadow that the unit arrow $\mathbf w_j$ throws on the flat. A shadow is never longer than its arrow, so each $c_j$ is between $0$ and $1$. Over all directions they add up to $k$, because each of the $k$ unit columns of $Q$ adds $1$. You get most if you give the full $1$ to the $k$ largest squares.
 
 ## Alice's notebook
 

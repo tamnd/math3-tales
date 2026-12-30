@@ -39,7 +39,7 @@ Tính tương tự, tọa độ thứ hai là $0{,}28$. Thế là Oliver bước
 
 ## Bên phải là gì, phía trên là gì?
 
-Bản đồ đất nước thì phía trên là hướng bắc. Còn trên tấm bản đồ này, phía trên là gì? Câu trả lời nằm ở các hệ số. Ở hướng thứ nhất, chiều dài cánh, chiều rộng cánh và chiều dài đài đều có hệ số dương, trong đó chiều dài cánh nặng nhất. Vậy càng sang phải, hoa càng lớn, cánh càng dài và rộng. Ở hướng thứ hai, hai số đo của đài có hệ số lớn, còn cánh hầu như không góp gì. Vậy càng lên trên, đài hoa càng dài và rộng.
+Bản đồ đất nước thì phía trên là hướng bắc. Còn trên tấm bản đồ này, phía trên là gì? Câu trả lời nằm ở các hệ số. Ở hướng thứ nhất, chiều dài cánh, chiều rộng cánh và chiều dài đài đều có hệ số dương, trong đó chiều dài cánh nặng nhất. Vậy nhìn chung, càng sang phải, hoa càng lớn, cánh càng dài và rộng. Ở hướng thứ hai, hai số đo của đài có hệ số lớn, còn cánh hầu như không góp gì. Vậy nhìn chung, càng lên trên, đài hoa càng dài và rộng.
 
 ![Hình 3. Sáu bông hoa, vẽ tại chỗ của mình theo đúng số đo của mình.](figs/03-vi.svg)
 
@@ -80,17 +80,17 @@ Khi đã nhìn thấy màu, Oliver tìm được ngay chỗ tốt nhất cho s�
 
 Có tám chiếc nhãn đứng nhầm bên. Muốn không còn chiếc nào nhầm thì cũng được, chỉ cần cho sợi dây lượn vòng qua từng chiếc một. Nhưng sợi dây như thế chỉ hợp với đúng những bông hoa này, bông tiếp theo vừa nở là lại nhầm ngay.
 
-Sao bản đồ không tự vẽ lấy đường ranh giới? Vì có ai nhờ đâu. Các phương chính là những hướng mà theo đó cả vườn hoa, tính chung lại, khác nhau nhiều nhất. Chúng không biết trên đời có các loài. Hoa setosa khác những hoa kia đến mức chênh lệch lớn nhất trong cả vườn chính là chênh lệch giữa chúng với phần còn lại, vì thế ta mới nhìn thấy dải cỏ trống. Giữa versicolor và virginica thì chênh lệch nhỏ hơn, và nhiều bông cùng một họ cũng khác nhau đến chừng ấy. Hoa không có ranh giới thì bản đồ lấy đâu ra mà vẽ. Còn muốn biết nên đặt sợi dây ở đâu thì phải có tên. Học cách chia ranh giới từ những bông hoa đã biết tên là một việc khác, có những phương pháp riêng.
+Sao bản đồ không tự vẽ lấy đường ranh giới? Vì có ai nhờ đâu. Các phương chính là những hướng mà theo đó cả vườn hoa, tính chung lại, khác nhau nhiều nhất. Chúng không biết trên đời có các loài. Hoa setosa khác những hoa kia đến mức chênh lệch lớn nhất trong cả vườn chính là chênh lệch giữa chúng với phần còn lại, vì thế ta mới nhìn thấy dải cỏ trống. Giữa versicolor và virginica thì chênh lệch nhỏ hơn, và nhiều bông cùng một họ cũng khác nhau đến chừng ấy. Ngay trong không gian bốn chiều cũng không có ranh giới phẳng nào chia được hai họ này, nên bản đồ chẳng có dải cỏ trống nào để cho ta thấy. Còn muốn biết nên đặt sợi dây ở đâu thì phải có tên. Học cách chia ranh giới từ những bông hoa đã biết tên là một việc khác, có những phương pháp riêng.
 
 ## Gần nhau trên bản đồ
 
-Hai chiếc nhãn trong bài thơ là có thật. Trên cỏ, nhãn 71 và nhãn 139 cách nhau $10$ xen-ti-mét, và sợi dây lách vừa khéo qua giữa. Ngoài vườn, hai bông hoa ấy cũng giống nhau thật: khoảng cách tính theo cả bốn số đo chỉ là $0{,}22$. Vậy mà một bông là versicolor, bông kia là virginica, và không bản đồ nào mách trước cho ta được.
+Hai chiếc nhãn trong bài thơ là có thật. Trên cỏ, nhãn 71 và nhãn 139 cách nhau $10$ xen-ti-mét, và sợi dây lách vừa khéo qua giữa. Ngoài vườn, hai bông hoa ấy cũng giống nhau thật: khoảng cách tính theo cả bốn số đo chỉ là $0{,}22$. Vậy mà một bông là versicolor, bông kia là virginica, và tấm bản đồ chẳng mách cho ta điều gì.
 
 Nhãn 115 và nhãn 135 lại là chuyện khác. Trên cỏ chúng chỉ cách nhau $20$ xen-ti-mét. Nhưng ngoài vườn, khoảng cách giữa hai bông là $1{,}17$.
 
 ![Hình 5. Trên bản đồ, nhãn 115 và nhãn 135 ở gần nhau, nhưng chúng nằm ở hai phía của tờ giấy. Nhìn cánh hoa thì thấy.](figs/05-vi.svg)
 
-Bản đồ đã bỏ đi hai hướng, và hai bông hoa khác nhau đúng ở phần bị bỏ. Cánh của một bông rộng $2{,}4$ xen-ti-mét, cánh của bông kia chỉ rộng $1{,}4$. Bản đồ phẳng nào cũng có thể gặp chuyện như vậy, nhưng chỉ theo một chiều. Chiếu bóng xuống có thể làm hai vật xích lại gần nhau, chứ không bao giờ đẩy chúng ra xa. Hai nhãn đứng xa nhau trên cỏ thì hai bông hoa ngoài vườn cũng xa nhau ít nhất chừng ấy. Hai nhãn đứng gần nhau thì hoa có thể giống nhau, có thể không, và phải giở sổ ra xem.
+Bản đồ đã bỏ đi hai hướng, và hai bông hoa khác nhau đúng ở phần bị bỏ. Cánh của một bông rộng $2{,}4$ xen-ti-mét, cánh của bông kia chỉ rộng $1{,}4$. Bản đồ nào bỏ bớt hướng cũng có thể gặp chuyện như vậy, nhưng chỉ theo một chiều. Chiếu bóng xuống có thể làm hai vật xích lại gần nhau, chứ không bao giờ đẩy chúng ra xa. Hai nhãn đứng xa nhau trên cỏ thì hai bông hoa ngoài vườn cũng xa nhau ít nhất chừng ấy. Hai nhãn đứng gần nhau thì hoa có thể giống nhau, có thể không, và phải giở sổ ra xem.
 
 Ở đây chuyện ấy không hay xảy ra. Một bông hoa điển hình chỉ nằm cách chỗ của mình trên tờ giấy $0{,}32$ xen-ti-mét. Nếu hỏi từng chiếc nhãn xem ai đứng gần mình nhất trên cỏ, thì trong 150 lần hỏi có 144 lần người láng giềng ấy cùng tên loài với nó.
 

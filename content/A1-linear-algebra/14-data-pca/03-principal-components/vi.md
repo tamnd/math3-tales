@@ -61,19 +61,21 @@ Với hai đặc điểm thì xoay thước còn được. Nhưng mỗi bông di
 
 ## Những mũi tên không chịu xoay
 
-Cách ấy nằm trong ma trận hiệp phương sai $S$. Ta có thể đem $S$ nhân với một mũi tên, và thường thì mũi tên nhận được chỉ sang hướng khác. Chẳng hạn mũi tên $(1;\ 0)$ biến thành $(5;\ 4)$. Nhưng có hai mũi tên giữ nguyên đường thẳng của mình:
+Cách ấy nằm trong ma trận hiệp phương sai $S$. Ta có thể đem $S$ nhân với một mũi tên, và thường thì mũi tên nhận được chỉ sang hướng khác. Chẳng hạn mũi tên $(1;\ 0)$ biến thành $(5;\ 4)$. Nhưng hai mũi tên Alice gặp ở góc 45° và góc 135° thì giữ nguyên đường thẳng của mình:
 
 $$\begin{bmatrix}5&4\\4&5\end{bmatrix}\begin{bmatrix}1\\1\end{bmatrix}=\begin{bmatrix}9\\9\end{bmatrix}=9\begin{bmatrix}1\\1\end{bmatrix},\qquad\begin{bmatrix}5&4\\4&5\end{bmatrix}\begin{bmatrix}-1\\1\end{bmatrix}=\begin{bmatrix}-1\\1\end{bmatrix}.$$
 
 ![Hình 4. Ma trận S xoay mũi tên đầu tiên. Hai mũi tên kia chỉ dài ra hoặc giữ nguyên.](figs/04-vi.svg)
 
-Mũi tên không bị ma trận đẩy ra khỏi đường thẳng của mình gọi là **vector riêng**, và số lần nó dài ra gọi là **trị riêng**. Ta đã quen chúng từ Chương 8. Ở đây, mũi tên thứ nhất nghiêng 45° và có trị riêng $9$. Mũi tên thứ hai nghiêng 135° và có trị riêng $1$. Đó đúng là hai đường thẳng Alice vừa tìm được bằng thước, kèm theo hai phương sai.
+Mũi tên không bị ma trận đẩy ra khỏi đường thẳng của mình gọi là **vector riêng**, và số lần nó dài ra gọi là **trị riêng**. Ta đã quen chúng từ Chương 8, và ở đó cũng có cách tìm chúng mà không cần thước. Ở đây, mũi tên thứ nhất nghiêng 45° và có trị riêng $9$. Mũi tên thứ hai nghiêng 135° và có trị riêng $1$. Hai trị riêng đúng bằng hai phương sai mà cô vừa tìm được bằng thước.
 
-Không phải tình cờ đâu. Hãy lấy một mũi tên bất kỳ dài $1$. Muốn tới đầu mũi tên, ta đi một đoạn $c$ theo vector riêng thứ nhất, rồi một đoạn $s$ theo vector riêng thứ hai. Hai hướng này vuông góc, nên theo định lý Pythagoras $c^2+s^2=1$. Ma trận kéo đoạn thứ nhất dài gấp $9$, đoạn thứ hai gấp $1$, và phương sai dọc theo mũi tên là
+Không phải tình cờ đâu. Hãy lấy một mũi tên bất kỳ dài $1$. Muốn tới đầu mũi tên, ta đi một đoạn $c$ theo vector riêng thứ nhất, rồi một đoạn $s$ theo vector riêng thứ hai. Hai hướng này vuông góc, nên theo định lý Pythagoras $c^2+s^2=1$. Ma trận kéo đoạn thứ nhất dài gấp $9$, đoạn thứ hai gấp $1$. Theo truyện trước, phương sai dọc theo mũi tên là tích của mũi tên với chính nó sau khi bị kéo. Trong tích ấy, đoạn nào chỉ gặp đoạn cùng hướng với mình, vì hai đoạn vuông góc nhân nhau được $0$. Vậy $c$ gặp $9c$, $s$ gặp $1s$, và phương sai là
 
 $$9c^2+1s^2,\qquad\text{với}\qquad c^2+s^2=1.$$
 
-Đây là một trung bình của $9$ và $1$, trong đó $c^2$ và $s^2$ cho biết mỗi số nặng bao nhiêu. Trung bình thì không bao giờ vượt quá số lớn hơn. Muốn đạt tới $9$ phải dồn hết trọng lượng cho nó, tức là $c^2=1$: mũi tên phải nằm đúng theo vector riêng thứ nhất. Trục chiều rộng nằm chính giữa hai vector riêng, nên $c^2=s^2=\tfrac12$ và trung bình là $5$, đúng như Alice đã tính.
+Lấy mũi tên $(0{,}6;\ 0{,}8)$ làm ví dụ: ở đó $c^2=0{,}98$ và $s^2=0{,}02$, nên ta được $8{,}82+0{,}02=8{,}84$. Tính thẳng từ năm tọa độ trên mũi tên này cũng ra đúng phương sai ấy.
+
+Công thức trên là một trung bình của $9$ và $1$, trong đó $c^2$ và $s^2$ cho biết mỗi số nặng bao nhiêu. Trung bình thì không bao giờ vượt quá số lớn hơn. Muốn đạt tới $9$ phải dồn hết trọng lượng cho nó, tức là $c^2=1$: mũi tên phải nằm đúng theo vector riêng thứ nhất. Trục chiều rộng nằm chính giữa hai vector riêng, nên $c^2=s^2=\tfrac12$ và trung bình là $5$, đúng như Alice đã tính.
 
 Lập luận này chỉ cần các vector riêng vuông góc với nhau và có đủ số lượng. Chương 12 đã hứa cả hai điều ấy cho mọi ma trận đối xứng, mà ma trận hiệp phương sai thì luôn đối xứng. Có bốn đặc điểm thì có bốn vector riêng. Vector riêng ứng với trị riêng lớn nhất là phương chính thứ nhất, và chẳng ai phải đi vòng quanh cái gì cả.
 
@@ -95,11 +97,11 @@ Riêng tọa độ thứ nhất giữ $9/10$ tổng phương sai. Người ta n�
 
 ## Mỗi bông diên vĩ một con số
 
-Alice làm y như vậy với năm bông diên vĩ. Ma trận $S$ của chúng có bốn trị riêng: $5{,}844$; $0{,}070$; $0{,}013$ và $0{,}001$. Riêng trị riêng đầu đã chiếm 98,6 phần trăm của tổng, nên mỗi bông hoa chỉ cần một con số là kể được gần hết những gì bốn số đo kể.
+Alice làm y như vậy với năm bông diên vĩ. Ma trận $S$ của chúng có bốn trị riêng: $5{,}844$; $0{,}070$; $0{,}013$ và $0{,}001$. Riêng trị riêng đầu đã chiếm 98,6 phần trăm của tổng, nên mỗi bông hoa chỉ cần một con số là giữ được gần hết độ phân tán của cả bốn số đo.
 
 ![Hình 7. Năm bông diên vĩ trên phương chính thứ nhất, và công thức pha ra tọa độ của chúng.](figs/07-vi.svg)
 
-Các hệ số giống như một công thức nấu ăn, đọc lên là hiểu. Chiều dài cánh hoa góp phần nhiều nhất, còn chiều rộng đài hoa hầu như không góp gì. Bông nào có tọa độ lớn thì cánh dài, cánh rộng và đài dài. Bông 1 và bông 2 nằm tít bên trái, ba bông kia nằm bên phải, vậy là chỉ cần một đường thẳng cũng thấy được hai nhóm hoa trong vườn bà Margaret.
+Các hệ số giống như một công thức nấu ăn, đọc lên là hiểu. Chiều dài cánh hoa góp phần nhiều nhất, còn chiều rộng đài hoa hầu như không góp gì. Nhìn chung, bông nào có tọa độ lớn thì cánh dài, cánh rộng và đài dài. Bông 1 và bông 2 nằm tít bên trái, ba bông kia nằm bên phải, vậy là chỉ cần một đường thẳng cũng thấy được hai nhóm hoa trong vườn bà Margaret.
 
 Một người khác, hay một máy tính khác, có thể tìm ra đúng công thức ấy nhưng mọi dấu đều ngược lại. Khi đó bông 1 và bông 2 sang bên phải. Như thế không sai, vì mũi tên và mũi tên ngược với nó cùng nằm trên một đường thẳng.
 
@@ -139,12 +141,12 @@ Alice viết bài này lên mặt sau mười bảy chiếc nhãn cây, mỗi nh
 | Cho bóng trải thênh thang.
 |
 | Hướng sau đứng vuông góc,
-| Kể thêm chuyện chưa nghe.
-| Cộng hết từng phần lại,
-| Tổng vẫn thế, chẳng nhòe.
+| Kể thêm điều còn thiếu.
+| Cộng phương sai các phía,
+| Tổng vẫn đúng bấy nhiêu.
 |
 | Nhưng nếu bút ghi lầm
-| Hay khe tìm quá nhỏ,
+| Hay điều tìm quá nhỏ,
 | Nhìn rộng nhất trần gian
 | Vẫn có khi không rõ.
 :::

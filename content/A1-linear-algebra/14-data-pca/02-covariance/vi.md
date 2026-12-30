@@ -32,7 +32,7 @@ Bây giờ lá 5 kể một chuyện khác hẳn. So với cả nhóm, nó vừa
 
 Cột cuối của bảng nhân hai chênh lệch với nhau. Lá nào lớn hơn cả hai trung bình thì hai chênh lệch đều dương, nên tích dương. Lá nào nhỏ hơn cả hai trung bình thì âm nhân âm, tích vẫn dương. Tích chỉ âm khi chiếc lá hơn trung bình ở số đo này mà kém trung bình ở số đo kia. Trên hình vẽ, độ lớn của tích là diện tích hình chữ nhật nằm giữa điểm và hai đường trung bình.
 
-![Hình 2. Mỗi chiếc lá tạo với hai đường trung bình một hình chữ nhật, diện tích của nó chính là tích. Lá 3 đúng bằng trung bình nên không có hình nào.](figs/02-vi.svg)
+![Hình 2. Mỗi chiếc lá tạo với hai đường trung bình một hình chữ nhật, diện tích hình ấy là độ lớn của tích. Lá 3 đúng bằng trung bình nên không có hình nào.](figs/02-vi.svg)
 
 Sao không cộng hai chênh lệch cho nhanh? Vì cộng thì lá 1 được $-6$, lá 5 được $+4$, trong khi cả hai lá đều nói cùng một điều: rộng thì đi với dài.
 
@@ -95,7 +95,7 @@ Tưới đến ba cốc thì càng nhiều nước cây càng lớn. Quá ba c�
 
 ## Mọi cặp trong một bảng
 
-Mỗi bông diên vĩ trong sổ có bốn số đo, mà bốn đặc điểm thì ghép được sáu cặp. Tính riêng sáu lần thì mất toi một buổi chiều. Nhưng hãy nhìn bảng đã định tâm của năm chiếc lá và gọi nó là $Z$. Chép thêm một bản rồi đặt nằm ngang, để cột biến thành hàng. Bản chép ấy ký hiệu là $Z^{\mathsf T}$, gọi là ma trận chuyển vị của $Z$. Bây giờ đem nhân hai bảng. Nhân ma trận nghĩa là lấy từng hàng bên trái nhân với từng cột bên phải rồi cộng lại, đúng cái việc ta vừa làm bằng tay.
+Mỗi bông diên vĩ trong sổ có bốn số đo, mà bốn đặc điểm thì ghép được sáu cặp. Tính riêng sáu lần thì mất toi một buổi chiều. Nhưng hãy nhìn bảng đã định tâm của năm chiếc lá và gọi nó là $Z$. Chép thêm một bản rồi đặt nằm ngang, để cột biến thành hàng. Bản chép ấy ký hiệu là $Z^{\mathsf T}$, gọi là ma trận chuyển vị của $Z$. Bây giờ đem nhân hai bảng. Như ở Chương 3, nhân ma trận nghĩa là lấy từng hàng bên trái nhân với từng cột bên phải rồi cộng lại, đúng cái việc ta vừa làm bằng tay.
 
 ![Hình 4. Một phép nhân tìm ra mọi tổng các tích. Chia cho 4, ta được ma trận hiệp phương sai.](figs/04-vi.svg)
 
@@ -128,7 +128,7 @@ Thật ra cô chẳng cần lập bảng. Bình phương của một tổng là 
 
 ![Hình 6. Hai cách ghép từ cùng hai đặc điểm. Năm chiếc lá khác nhau nhiều về cỡ và chỉ khác chút ít về dáng.](figs/06-vi.svg)
 
-Ghép cách nào cũng thế. Cứ nhân mỗi đặc điểm với một hệ số tùy ý rồi cộng lại, $S$ sẽ cho biết phương sai của kết quả.
+Ghép cách nào cũng thế. Cứ nhân chiều rộng với một hệ số $a$, chiều dài với một hệ số $b$ rồi cộng lại. Cũng bình phương như trên, ta được phương sai $5a^2+5b^2+2ab\cdot4$, và mọi số cần dùng đều có trong $S$.
 
 Phương sai ấy không bao giờ âm, vì nó là một tổng bình phương chia cho một số dương. Do đó không phải bảng nào cũng dùng được. Ma trận có số $1$ trên đường chéo và số $3$ ở hai bên trông rất hiền lành, nhưng hiệu của hai đặc điểm sẽ có phương sai $1+1-2\cdot3=-4$. Không có đám lá nào trên đời cho ra ma trận hiệp phương sai như vậy. Ma trận đối xứng không bao giờ cho kết quả âm gọi là **nửa xác định dương**, và ma trận hiệp phương sai nào cũng có tính chất ấy.
 
@@ -170,8 +170,8 @@ Alice chép các quy tắc vào mặt trong bìa cuốn từ điển, chỗ Oliv
 | Tích âm chen đến, tổng vơi ít nhiều.
 | Tổng bằng không, chớ nói liều:
 | Đường cong còn giấu bao điều bấy lâu.
-| Muốn quên cây thước đi mau,
-| Chia hai độ lệch, trước sau một lời.
+| Đổi đơn vị, chớ lo âu:
+| Chia hai độ lệch, trước sau bằng nhau.
 :::
 
 Cỡ lá có phương sai $18$, còn dáng lá chỉ có $2$. Có cách ghép tách các chiếc lá ra thật xa, có cách ghép khiến chúng gần như giống hệt nhau. Vậy cách ghép nào tách giỏi nhất? Và làm sao tìm ra mà không phải thử hết mọi cách?
@@ -188,7 +188,7 @@ Cỡ lá có phương sai $18$, còn dáng lá chỉ có $2$. Có cách ghép t�
 >
 > **Hệ số tương quan:** $r_{jk}=\dfrac{s_{jk}}{s_js_k}$ khi $s_j\ne0$ và $s_k\ne0$, và $-1\le r_{jk}\le1$.
 
-Dấu $\sum$ có $i=1$ ở dưới và $n$ ở trên đọc là: làm như vậy với từng vật, từ vật thứ nhất đến vật cuối cùng, rồi cộng lại. Hai cặp gạch đứng trong $\lVert Z\mathbf w\rVert$ chỉ độ dài của một dãy số, tức căn bậc hai của tổng các bình phương. Như ở truyện 14.1, trong công thức $\mathbf w$ đứng thẳng thành cột, còn $\mathbf w^{\mathsf T}$ là dãy số ấy đặt nằm ngang. Với cỡ lá thì $\mathbf w=(1;1)$, và $\mathbf w^{\mathsf T}S\mathbf w=5+4+4+5=18$.
+Dấu $\sum$ có $i=1$ ở dưới và $n$ ở trên đọc là: làm như vậy với từng vật, từ vật thứ nhất đến vật cuối cùng, rồi cộng lại. Hai cặp gạch đứng trong $\lVert Z\mathbf w\rVert$ chỉ độ dài của một dãy số, tức căn bậc hai của tổng các bình phương. Như ở truyện 14.1, trong công thức $\mathbf w$ đứng thẳng thành cột, còn $\mathbf w^{\mathsf T}$ là dãy số ấy đặt nằm ngang. Với cỡ lá thì $\mathbf w=(1;1)$, và $\mathbf w^{\mathsf T}S\mathbf w=5+4+4+5=18$. Công thức phương sai của tổ hợp đúng vì mỗi cột của $Z$ có trung bình bằng $0$, nên $Z\mathbf w$ cũng vậy, và tổng bình phương các số trong đó là $(Z\mathbf w)^{\mathsf T}Z\mathbf w=\mathbf w^{\mathsf T}Z^{\mathsf T}Z\mathbf w$.
 
 ## Sổ tay của Alice
 
