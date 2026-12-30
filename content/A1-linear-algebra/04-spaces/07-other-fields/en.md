@@ -3,9 +3,9 @@ title: The Land of Only Nought and One
 form: 2
 ---
 
-The box in the hall of the last house had four switches, and it could be in sixteen moods, none of which was "a little".
+The last house on the postman's round belonged to an old lady. The box in her hall had four switches, and it could be in sixteen moods, none of which was "a little".
 
-Alice wrote $1$ for a switch that is on and $0$ for one that is off, and so a mood of the box was a list such as $(1,0,1,1)$. A list of four numbers is a vector, if one is allowed to add such lists and to stretch them. But stretch them by what? Half of on is not anything that a switch can do. Before one can say if the box is a world, one must know which numbers it uses. So far these have always been the real numbers. Nobody had asked the others.
+Alice wrote $1$ for a switch that is on and $0$ for one that is off, and so a mood of the box was a list such as $(1,0,1,1)$. A list of four numbers is a vector, if one is allowed to add such lists and to stretch them. But stretch them by what? Half of on is not anything that a switch can do. Before one can say if the box is a world, one must know which numbers it uses. So far these have always been the real numbers.
 
 ## What a number must be able to do
 
@@ -24,9 +24,9 @@ How small can a field be? It needs $0$ and $1$, and the two must be different. T
 | $1$ | $0$ | $1$ | $0$ |
 | $1$ | $1$ | $0$ | $1$ |
 
-This is the field $\mathbb F_2$. It has all that is needed. The opposite of $1$ is $1$ itself, since $1+1=0$, and dividing by $1$ is no trouble.
+This is the field $\mathbb F_2$. Each sum and each product in the table is $0$ or $1$ again. The opposite of $1$ is $1$ itself, since $1+1=0$, and dividing by $1$ changes nothing. The usual rules hold as well, because they hold for even and odd numbers, and $0$ and $1$ add and multiply just as *even* and *odd* do.
 
-It is a strange country for shopping. Buy a shoe in the morning and one more in the afternoon, and you own no shoes. The word *pair* means "nothing" there, and people hop. But a switch understands it at once. To add $1$ is to press the switch, and to add $0$ is to leave it alone. Pressing twice is the same as not pressing.
+It is a strange country for shopping. Buy a shoe in the morning and one more in the afternoon, and you own no shoes. But a switch understands it at once. To add $1$ is to press the switch, and to add $0$ is to leave it alone. Pressing twice is the same as not pressing.
 
 ::: {.verse}
 **The Shop of Nought and One**
@@ -38,8 +38,8 @@ It is a strange country for shopping. Buy a shoe in the morning and one more in 
 |
 | I went to the shop to complain of the trick.
 |     The lady was patient and kind.
-| "You give it a click, and you give it a click.
-|     What else did you hope to find?"
+| "One click and there's light, and a second such click
+|     And there's none. They are hats of that kind."
 :::
 
 ## The box is a world
@@ -48,7 +48,7 @@ Now two settings of the box can be added, place by place, each place with $1+1=0
 
 $$(1,0,1,1)+(0,1,1,0)=(1,1,0,1)$$
 
-Read the second list as a hand that presses the second and the third switch. The third was on, so it goes off. All ten laws hold for such lists, for the old reason that they hold in each single place. The lists of $n$ noughts and ones are a vector space over $\mathbb F_2$, written $\mathbb F_2^{\,n}$. *Over* names the field from which the stretching numbers come.
+Read the second list as a hand that presses the second and the third switch. The third was on, so it goes off. All ten laws hold for such lists, for the old reason that they hold in each place by itself. The lists of $n$ noughts and ones are a vector space over $\mathbb F_2$, written $\mathbb F_2^{\,n}$. *Over* names the field from which the stretching numbers come.
 
 ![Figure 2. Two settings of the box are added. Where both have a one, there is nought in the sum.](figs/02-en.svg)
 
@@ -60,17 +60,19 @@ This world is not without end. The first switch has two positions, for each of t
 
 And each vector is its own opposite, because $\mathbf v+\mathbf v=\mathbf 0$. The plane of this country, $\mathbb F_2^{\,2}$, has four points. A line through zero has two, the zero and one more, since one can stretch only by $0$ and by $1$.
 
-![Figure 3. The whole plane over the field with two numbers. It has four points and three lines through 0, and each line has two points.](figs/03-en.svg)
+![Figure 3. The whole plane over the field with two numbers. It has four points and three lines through 0. The dots only show which two points make a line, for there is nothing between them.](figs/03-en.svg)
 
-The gates are easier here, too. A part must have the zero and all sums. The third gate asks for the multiples, but $0\mathbf v$ is the zero and $1\mathbf v$ is $\mathbf v$, so it has nothing left to ask. Take the words of three digits that have an even number of ones, $000$, $110$, $101$ and $011$. The zero is there. Add two of them, and each pair of ones that meet vanishes, two at a time, so the number of ones stays even. The even words are a subspace, and they are the span of $110$ and $101$.
+The gates are easier here, too. A part must have the zero and all sums. The third gate asks for the multiples, but $0\mathbf v$ is the zero and $1\mathbf v$ is $\mathbf v$, so it has nothing left to ask. From now on we write such lists without brackets and commas, $110$ for $(1,1,0)$, and call them *words*. Take the words of three digits that have an even number of ones, $000$, $110$, $101$ and $011$. The zero is there. Add two of them, and each pair of ones that meet vanishes, two at a time, so the number of ones stays even. The even words are a subspace, and they are the span of $110$ and $101$.
 
 ## The telegram with a smudge
 
-The lady of the last house had worked at a telegraph office, and she knew what this subspace is for. Someone wants to send the word $1011$, and on the way a digit may be smudged, so that a $1$ is read as a $0$ or the other way round. She sent $10111$. The extra digit makes the number of ones even. All words that are sent then lie in the subspace of the even words, and one smudge always leads out of it, because it changes the number of ones by one. If an odd word arrives, something is wrong. This works for one smudge. Two of them lead back into the subspace, and nobody notices.
+The old lady had once worked at a telegraph office, and she knew what this subspace is for. Someone wants to send the word $1011$, and on the way a digit may be smudged, so that a $1$ is read as a $0$ or the other way round. She sent $10111$. The extra digit makes the number of ones even. All words that are sent then lie in the subspace of the even words, and one smudge always leads out of it, because it changes the number of ones by one. If an odd word arrives, something is wrong. This works for one smudge. Two of them lead back into the subspace, and nobody notices.
 
 ![Figure 4. The eight words of three digits. The even words are blue, and one smudge is a step along an edge, which always ends at an odd word.](figs/04-en.svg)
 
-Then she knew *that* there was a smudge, but not where. For this she used more digits. The word gets seven places, and the four digits $1,0,1,1$ go to the places $3$, $5$, $6$ and $7$. The places $1$, $2$ and $4$ are for checking. Each of them belongs to a group of places, and it is chosen so that its group has an even number of ones. This gives $0110011$. Now let a smudge fall on place $5$, so that $0110111$ arrives. The receiver looks at the groups.
+Then she knew *that* there was a smudge, but not where. For this she used more digits. The word gets seven places, and the four digits $1,0,1,1$ go to the places $3$, $5$, $6$ and $7$. The places $1$, $2$ and $4$ are for checking. Each of them leads a group. Group $1$ is made of the places $1,3,5,7$, group $2$ of the places $2,3,6,7$, and group $4$ of the places $4,5,6,7$. Each group must have an even number of ones. In group $1$ the places $3,5,7$ have $1,0,1$ already, so place $1$ gets $0$. In group $2$ the places $3,6,7$ have $1,1,1$, so place $2$ gets $1$. In group $4$ the places $5,6,7$ have $0,1,1$, so place $4$ gets $0$. The whole word is $0110011$.
+
+Now let a smudge fall on place $5$, so that $0110111$ arrives. The receiver looks at the groups.
 
 | Group | Looks at the places | Reads | Ones | Answer |
 |---|---|---|---|---:|
@@ -78,15 +80,21 @@ Then she knew *that* there was a smudge, but not where. For this she used more d
 | 2 | 2, 3, 6, 7 | 1, 1, 1, 1 | even | $0$ |
 | 4 | 4, 5, 6, 7 | 0, 1, 1, 1 | odd | $1$ |
 
-Add the names of the groups that are odd, $1+4=5$, now with the ordinary plus. The smudge is on place $5$. This is no luck, for the groups were made for it. Each place from $1$ to $7$ is a sum of some of the numbers $1$, $2$ and $4$ in one way only, and it sits in exactly those groups. A smudge on place $5=1+4$ upsets group $1$ and group $4$ and no other. And in a country with two numbers, one who knows where the mistake is knows how to repair it. If it is not $1$, it is $0$.
+Add the names of the groups that are odd, $1+4=5$, now with the ordinary plus. The smudge is on place $5$. Alice put her thumb on each of the seven places in turn, and the groups named it each time. They were made for this. Each place from $1$ to $7$ is a sum of some of the numbers $1$, $2$ and $4$ in one way only, and it sits in exactly those groups. A smudge on place $5=1+4$ upsets group $1$ and group $4$ and no other. And whoever knows the wrong place can repair it, for there is only one other digit.
+
+Then Alice used both thumbs, on the places $5$ and $6$. Group $4$ was upset twice and looked even, the groups $1$ and $2$ were odd, and the receiver would have repaired place $3$, which had been right. So the rule may be trusted only when at most one digit is wrong.
 
 ![Figure 5. The seven places and the three groups. The smudge on place 5 lies in the groups 1 and 4.](figs/05-en.svg)
 
-It is an old acquaintance. Three checks are three equations with nought on the right side, so the good words are a null space, this time over $\mathbb F_2$. The answers $1,0,1$ are what the machine gives for a word that is not in it.
+We have met this before. Three checks are three equations with zero on the right side, and they make a machine with seven slots and three outlets.
+
+$$H=\begin{pmatrix}1&0&1&0&1&0&1\\0&1&1&0&0&1&1\\0&0&0&1&1&1&1\end{pmatrix}$$
+
+Each row has ones at the places of one group. The good words are the null space of $H$, this time over $\mathbb F_2$, and the answers $1,0,1$ are what $H$ gives for the word with the smudge.
 
 ## What stays behind
 
-Combinations, spans, subspaces, column space and null space need only the four operations. They come along to each field, with all their proofs. Other things stay at the border. There are no lengths and angles here. If one tried to test a right angle as with ordinary arrows, by multiplying place by place and adding, then $(1,1)$ would give $1+1=0$ and stand at a right angle to itself. There is no "between", because nothing lies between $0$ and $1$. And one must not halve, because $2=1+1=0$. The splitting of the loudspeakers breaks down here. The same and the opposite are one and the same, since $-d=d$.
+Combinations, spans, subspaces, column space and null space need only the four operations. They come along to each field, and so do their proofs. But some things that we are used to do not come along to $\mathbb F_2$. There are no lengths and angles here. If one tried to test a right angle as with ordinary arrows, by multiplying place by place and adding, then $(1,1)$ would give $1+1=0$ and stand at a right angle to itself. There is no "between", because nothing lies between $0$ and $1$. And one must not halve, because $2=1+1=0$. So the splitting of the loudspeakers breaks down. Here $-d=d$, and each opposite pair $(d,-d)$ is a pair $(d,d)$ of two equal numbers.
 
 ![Figure 6. What comes along to the field with two numbers, and what stays at the border.](figs/06-en.svg)
 
@@ -104,7 +112,7 @@ Alice emptied her pockets on the workshop table. A chapter's worth of arrows lay
 >
 > **Example.** $\mathbb F_2=\{0,1\}$ with $1+1=0$ is a field, and $\mathbb F_2^{\,n}$ is a vector space over it with $2^n$ vectors. A subset of it is a subspace exactly when it has $\mathbf 0$ in it and the sum of any two of its members.
 >
-> **Theorem.** A word of seven digits that satisfies the three checks of Figure 5 is sent, and at most one digit arrives wrong. If all three answers are $0$, no digit is wrong. Otherwise the sum $1a+2b+4c$, where $a$, $b$, $c$ are the answers of the groups $1$, $2$ and $4$, is the place of the wrong digit.
+> **Theorem.** Suppose that a word of seven digits that satisfies the three checks of Figure 5 is sent, and suppose that at most one of its digits arrives wrong. If all three answers are $0$, no digit is wrong. Otherwise the sum $1a+2b+4c$, where $a$, $b$, $c$ are the answers of the groups $1$, $2$ and $4$, is the place of the wrong digit.
 
 How to read the signs: the $F$ stands for *field*, the small $2$ under it says how many numbers the field has, and the small $n$ above it says how many places a list has.
 
@@ -114,7 +122,7 @@ How to read the signs: the $F$ stands for *field*, the small $2$ under it says h
 |---|---|---|
 | Field | Two children and one cake | Know which numbers may stretch vectors |
 | $1+1=0$ | A switch that is pressed twice | Calculate with on and off |
-| $\mathbb F_2^{\,n}$ | A box with $n$ switches | Treat words of noughts and ones as vectors |
+| $\mathbb F_2^{\,n}$ | A box with $n$ switches | Treat words made of $0$ and $1$ as vectors |
 | Even words | One smudge leads out of the subspace | Notice an error |
 | Three groups | The smudge is where the odd groups meet | Find the error and repair it |
 | What stays behind | The border with the angles on the far side | Not to use a picture where it does not hold |

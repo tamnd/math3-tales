@@ -7,7 +7,7 @@ TEXT = {
     'en': dict(
         cakes=['with fractions', 'with whole numbers'], half='½ + ½ = 1', none='? + ? = 1', on='on', off='off', press='press', leave='leave', sums='and the sum',
         lines='the three lines through 0', even='even word', odd='odd word', smudge='one smudge', place='place', got='received', group='group', answer=['odd', 'even'], here='1 + 4 = 5', check='for checking',
-        comes='comes along', stays='stays behind', bring=['linear combination', 'span', 'subspace', 'C(A) and N(A)', 'direct sum'], leave_list=['length', 'angle', 'between', 'halves', 'infinitely many vectors'],
+        comes='comes along', stays='not in F₂', bring=['linear combination', 'span', 'subspace', 'C(A) and N(A)', 'direct sum'], leave_list=['length', 'angle', 'numbers between', 'halves'],
         road=[('Field', 'the four operations'), ('Two numbers', '1 + 1 = 0'), ('n switches', '2ⁿ vectors'),
               ('Even words', 'notice an error'), ('Three groups', 'find the place'), ('The border', 'no length, no angle')],
         titles=['Two children with a cake cut into halves, and two children with a whole cake that only one has', 'Three boxes with four switches each: the third is the sum of the first two',
@@ -15,12 +15,12 @@ TEXT = {
                 'Seven digits, and three rows that show which of them each group looks at', 'Two lists with a border between them', 'Six steps from the field to the border']),
     'vi': dict(
         cakes=['có phân số', 'chỉ có số nguyên'], half='½ + ½ = 1', none='? + ? = 1', on='bật', off='tắt', press='bấm', leave='để yên', sums='và tổng',
-        lines='ba đường thẳng qua 0', even='từ chẵn', odd='từ lẻ', smudge='một vết nhòe', place='chỗ', got='nhận được', group='nhóm', answer=['lẻ', 'chẵn'], here='1 + 4 = 5', check='để kiểm tra',
-        comes='đi theo được', stays='phải ở lại', bring=['tổ hợp tuyến tính', 'không gian sinh', 'không gian con', 'C(A) và N(A)', 'tổng trực tiếp'], leave_list=['độ dài', 'góc', 'ở giữa', 'một nửa', 'vô số vector'],
+        lines='ba đường thẳng qua 0', even='dãy chẵn', odd='dãy lẻ', smudge='một vết mực', place='chỗ', got='nhận được', group='nhóm', answer=['lẻ', 'chẵn'], here='1 + 4 = 5', check='để kiểm tra',
+        comes='đi theo được', stays='không có trong F₂', bring=['tổ hợp tuyến tính', 'không gian sinh', 'không gian con', 'C(A) và N(A)', 'tổng trực tiếp'], leave_list=['độ dài', 'góc', 'số nằm ở giữa', 'một nửa'],
         road=[('Trường', 'cộng trừ nhân chia'), ('Hai con số', '1 + 1 = 0'), ('n công tắc', '2ⁿ vector'),
-              ('Từ chẵn', 'nhận ra có lỗi'), ('Ba nhóm', 'tìm ra chỗ sai'), ('Biên giới', 'không độ dài, góc')],
+              ('Dãy chẵn', 'nhận ra có lỗi'), ('Ba nhóm', 'tìm ra chỗ sai'), ('Biên giới', 'không có độ dài và góc')],
         titles=['Hai đứa trẻ với cái bánh cắt đôi, và hai đứa trẻ với cái bánh nguyên mà chỉ một đứa có', 'Ba chiếc hộp, mỗi hộp bốn công tắc: hộp thứ ba là tổng của hai hộp đầu',
-                'Bốn điểm ở góc hình vuông và ba đường thẳng qua điểm không', 'Khối lập phương có các đỉnh là những từ ba chữ số, bốn từ chẵn màu xanh',
+                'Bốn điểm ở góc hình vuông và ba đường thẳng qua điểm 0', 'Khối lập phương có các đỉnh là những dãy ba chữ số, bốn dãy chẵn màu xanh',
                 'Bảy chữ số, và ba hàng cho biết mỗi nhóm xem những chữ số nào', 'Hai danh sách với đường biên giới ở giữa', 'Sáu bước từ trường số đến biên giới']),
 }
 

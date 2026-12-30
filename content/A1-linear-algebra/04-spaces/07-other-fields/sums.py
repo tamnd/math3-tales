@@ -53,6 +53,9 @@ if __name__ == '__main__':
             assert a + 2 * b + 4 * c == k
     assert sum(ask(w) == (0, 0, 0) for w in product((0, 1), repeat=7)) == 16
     assert ask((1, 0, 0, 0, 1, 1, 0)) == (0, 1, 0) and encode((0, 1, 1, 0)) == (1, 1, 0, 0, 1, 1, 0)
+    # two smudges, on places 5 and 6, lead to a wrong repair of place 3
+    two = tuple(d ^ (k in (5, 6)) for k, d in enumerate(SENT, 1))
+    assert ask(two) == (1, 1, 0) and SENT[2] == two[2]
     # the clock with four hours: 2 has no partner
     assert [2 * k % 4 for k in range(4)] == [0, 2, 0, 2]
     print('ok')
