@@ -25,7 +25,7 @@ def parts(m, row=None, col=None, signs=True):
 
 
 def work(n):
-    """The multiplications of the complete method, the last one by one step included."""
+    """The multiplications and additions of the complete method."""
     return 0 if n == 0 else n * work(n - 1) + n
 
 

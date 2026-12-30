@@ -3,7 +3,7 @@ title: Chia lâu đài thành những mảnh nhỏ
 form: 2
 ---
 
-Lâu đài đã qua chín đời chủ, và đời nào cũng thấy còn thiếu một căn phòng. Vì thế phòng nọ chồng lên phòng kia, có cầu thang dẫn thẳng vào tủ áo, và có một cái tháp nghiêng hẳn ra mặt hồ vì người xây nó thích ngắm nước. Ông chủ thứ mười không cần thêm phòng. Ông chỉ ghét tiếng vang, và ông quyết định nhồi lông vũ cho đầy tháp.
+Lâu đài đã qua chín đời chủ, và đời nào cũng thấy còn thiếu một căn phòng. Vì thế phòng nọ chồng lên phòng kia, có cầu thang dẫn thẳng vào tủ áo, và có một cái tháp nghiêng hẳn ra mặt hồ vì người xây tháp thích ngắm nước. Ông chủ thứ mười không cần thêm phòng. Ông chỉ ghét tiếng vang, và ông quyết định nhồi lông vũ cho đầy tháp.
 
 Lông vũ bán theo bao, mỗi bao một mét khối. Bác đo đất đã đo ba cạnh bắt đầu từ chân tháp và ghi thành ba hàng:
 
@@ -11,11 +11,11 @@ $$A=\begin{pmatrix}2&0&1\\3&4&0\\1&2&5\end{pmatrix}$$
 
 Với một mảnh ruộng thì bác thuộc lòng cách tính, chỉ cần $ad-bc$. Liệu có tìm được một định thức lớn khi ta chỉ biết tính những định thức nhỏ?
 
-![Hình 1. Cái tháp nghiêng và ba cạnh của nó.](figs/01-vi.svg)
+![Hình 1. Cái tháp nghiêng và ba cạnh của tháp.](figs/01-vi.svg)
 
 ## Ai ngồi ghế đầu tiên
 
-Với ma trận này, công thức dài ở truyện 7.4 có sáu tích. Mỗi tích lấy một số ở mỗi hàng và mỗi cột, như khách chia nhau ghế ngồi. Alice xếp sáu tích ấy thành nhóm, tùy theo hàng thứ nhất chọn số nào.
+Với ma trận này, công thức dài ở truyện 7.4 có sáu tích. Mỗi tích lấy một số ở mỗi hàng và mỗi cột, như khách chia nhau ghế ngồi. Cô bé Alice xếp sáu tích ấy thành nhóm, tùy theo hàng thứ nhất chọn số nào.
 
 Giả sử hàng 1 lấy số ở cột 1, tức là số $2$. Thế là cột 1 đã có chủ. Hàng 2 và hàng 3 chỉ còn cột 2 và cột 3 để chọn. Hai hàng ấy chọn thế nào thì gộp lại cũng thành một định thức, nhưng nhỏ hơn, chỉ có bốn số. Muốn thấy bốn số ấy, ta gạch bỏ hàng 1 và cột 1.
 
@@ -25,13 +25,13 @@ Bỏ hàng $i$ và cột $j$, rồi lấy định thức của phần còn lại
 
 $$M_{11}=4\times5-0\times2=20,\quad M_{12}=3\times5-0\times1=15,\quad M_{13}=3\times2-4\times1=2$$
 
-Sau đó nhân mỗi định thức con với con số của nó rồi gộp ba kết quả lại. Ở giữa có một dấu trừ, lát nữa ta sẽ biết vì sao.
+Sau đó nhân mỗi định thức con với con số đã chọn ở hàng 1 rồi gộp ba kết quả lại. Ở giữa có một dấu trừ, lát nữa ta sẽ biết vì sao.
 
 $$\det A=2\times20-0\times15+1\times2=42$$
 
-Tháp cần $42$ bao lông vũ. Số $0$ thật dễ chịu. Nó xóa luôn cả định thức con đi kèm, nên thật ra chẳng cần tính số $15$ làm gì.
+Tháp cần $42$ bao lông vũ. Số $0$ thật dễ chịu. Số ấy xóa luôn cả định thức con đi kèm, nên thật ra chẳng cần tính số $15$ làm gì.
 
-Có thể nhìn tận mắt các phần này. Cạnh thứ nhất $(2,0,1)$ đi $2$ về phía đông và $1$ lên cao. Vậy ta tách tháp thành hai cái tháp có chung cạnh thứ hai và cạnh thứ ba. Một tháp có cạnh thứ nhất là $(2,0,0)$, tháp kia có $(0,0,1)$. Ở tháp đầu, ta đẩy hai cạnh còn lại theo phương đông cho đến khi chúng không lệch về phía đông chút nào nữa. Khi đó mặt đáy là một mảnh nằm trong mặt phẳng bắc và cao, có hai cạnh $(4,0)$ và $(2,5)$, diện tích đúng bằng định thức con $20$. Đi về phía đông $2$ mét thì được $40$. Tháp kia được $2$. Trong hình trông nó cũng to chẳng kém, nhưng nó mỏng như một cánh cửa.
+Có thể nhìn tận mắt các phần này. Cạnh thứ nhất $(2,0,1)$ đi $2$ về phía đông và $1$ lên cao. Vậy ta tách tháp thành hai cái tháp có chung cạnh thứ hai và cạnh thứ ba. Một tháp có cạnh thứ nhất là $(2,0,0)$, tháp kia có $(0,0,1)$. Ở tháp đầu, ta đẩy hai cạnh còn lại theo phương đông cho đến khi chúng không lệch về phía đông chút nào nữa. Khi đó mặt đáy là một mảnh nằm trong mặt phẳng bắc và cao, có hai cạnh $(4,0)$ và $(2,5)$, diện tích đúng bằng định thức con $20$. Đi về phía đông $2$ mét thì được $40$. Tháp kia được $2$. Trong hình trông cũng to chẳng kém, nhưng tháp này mỏng như một cánh cửa.
 
 ![Hình 3. Tháp lớn bằng hai cái tháp đơn giản hơn gộp lại.](figs/03-vi.svg)
 
@@ -68,13 +68,13 @@ $$2\times20-3\times(-2)+1\times(-4)=40+6-4=42$$
 
 ## Vì sao có một bàn cờ
 
-Đổi chỗ hai hàng cạnh nhau, hoặc hai cột cạnh nhau, thì định thức đổi dấu. Chỗ đầu tiên của ma trận, ở hàng 1 cột 1, giữ nguyên dấu cộng. Nếu số được chọn nằm ở hàng $i$, cột $j$ thì ta đưa nó về chỗ ấy. Hàng của nó đi lên, vượt qua $i-1$ hàng. Cột của nó đi sang trái, vượt qua $j-1$ cột. Các hàng, các cột còn lại vẫn theo thứ tự cũ, nên định thức con không hề hấn gì. Cả thảy đổi dấu $i+j-2$ lần, và dấu cuối cùng là $(-1)^{i+j}$.
+Đổi chỗ hai hàng cạnh nhau, hoặc hai cột cạnh nhau, thì định thức đổi dấu. Chỗ đầu tiên của ma trận, ở hàng 1 cột 1, giữ nguyên dấu cộng. Nếu số được chọn nằm ở hàng $i$, cột $j$ thì ta đưa số ấy về chỗ đầu tiên. Hàng chứa số ấy đi lên, vượt qua $i-1$ hàng. Cột chứa số ấy đi sang trái, vượt qua $j-1$ cột. Các hàng, các cột còn lại vẫn theo thứ tự cũ, nên định thức con không hề hấn gì. Cả thảy đổi dấu $i+j-2$ lần, và dấu cuối cùng là $(-1)^{i+j}$.
 
 Chẳng cần lần nào cũng đếm. Bước sang ô bên cạnh, sang phải hay xuống dưới, là thêm một lần đổi chỗ, nên dấu lại đổi. Vì vậy các dấu nằm trên ma trận như màu ô trên bàn cờ, ô góc đầu tiên mang dấu cộng. Ô trắng là cộng, ô đen là trừ.
 
 ![Hình 4. Dấu của từng chỗ. Cứ bước sang ô bên cạnh là dấu đổi.](figs/04-vi.svg)
 
-Định thức con kèm theo dấu của chỗ nó đứng gọi là **phần bù đại số**:
+Định thức con kèm theo dấu của chỗ đã chọn gọi là **phần bù đại số**:
 
 $$C_{ij}=(-1)^{i+j}M_{ij}$$
 
@@ -95,17 +95,17 @@ Có phần bù đại số rồi thì đi theo hàng nào, cột nào cũng ra c
 
 Cách tháo một định thức ra như vậy gọi là **khai triển Laplace**.
 
-## Tìm hàng nhiều số không nhất
+## Tìm hàng nhiều số 0 nhất
 
 Hàng nào, cột nào cũng cho một đáp số thì cứ chọn chỗ đỡ phải làm nhất. Hãy xem một ma trận cỡ 4, mỗi hàng bốn số. Không ai xây nổi cái tháp có bốn phương, nhưng tờ giấy thì không phàn nàn:
 
 $$\begin{pmatrix}2&0&1&0\\3&4&0&0\\1&2&5&0\\7&8&9&3\end{pmatrix}$$
 
-Cột cuối chỉ có một số khác $0$. Nó nằm ở hàng 4, cột 4, trên một ô trắng. Vậy định thức bằng $3$ nhân với một định thức con, mà định thức con ấy chính là cái tháp lúc nãy: $3\times42=126$. Các số $7$, $8$, $9$ chẳng góp vào chút gì.
+Cột cuối chỉ có một số khác $0$. Số ấy nằm ở hàng 4, cột 4, trên một ô trắng. Vậy định thức bằng $3$ nhân với một định thức con, mà định thức con ấy chính là cái tháp lúc nãy: $3\times42=126$. Các số $7$, $8$, $9$ chẳng góp vào chút gì.
 
 ![Hình 6. Ba trong bốn định thức con bị nhân với 0. Cái còn lại là tòa tháp lúc nãy.](figs/06-vi.svg)
 
-Không có hàng nào đủ nhiều số không thì ta tự tạo ra. Đẩy không làm đổi định thức, mà cột cũng đẩy được như hàng. Trong ma trận của cái tháp, lấy cột đầu trừ đi hai lần cột cuối. Hàng đầu trở thành $(0,0,1)$, và chỉ còn phải tính một định thức nhỏ có hai hàng $(3,4)$ và $(-9,2)$. Nó bằng $3\times2-4\times(-9)=42$. Người tính giỏi làm cả hai việc: đẩy trước, gạch sau.
+Hàng nào cũng ít số $0$ thì ta tự tạo thêm. Đẩy không làm đổi định thức, mà cột cũng đẩy được như hàng. Trong ma trận của cái tháp, lấy cột đầu trừ đi hai lần cột cuối. Cột đầu trở thành $2-2\times1=0$, $3-2\times0=3$ và $1-2\times5=-9$. Vậy hàng đầu bây giờ là $(0,0,1)$, và chỉ còn phải tính một định thức nhỏ có hai hàng $(3,4)$ và $(-9,2)$. Định thức nhỏ ấy bằng $3\times2-4\times(-9)=42$. Người tính giỏi làm cả hai việc: đẩy trước, gạch sau.
 
 ## Quá nhiều phòng
 
@@ -113,12 +113,12 @@ Oliver đã định vẽ một bản kế hoạch cho cỡ 20. Cậu nghĩ cứ 
 
 ![Hình 7. Một định thức cỡ 4 tách thành 4 định thức cỡ 3, 12 định thức cỡ 2 và 24 con số.](figs/07-vi.svg)
 
-Ở cỡ 20, bản kế hoạch ấy cần chừng $6.600.000.000.000.000.000$ phép nhân. Máy tính làm một tỷ phép nhân mỗi giây cũng phải chạy hơn hai trăm năm. Phép khử chỉ cần khoảng năm nghìn phép tính để ra cùng con số ấy. Vậy chọn cách nào là tùy ma trận.
+Ở cỡ 20, bản kế hoạch ấy cần chừng $6\,600\,000\,000\,000\,000\,000$ phép tính, kể cả nhân lẫn cộng. Máy tính làm một tỷ phép tính mỗi giây cũng phải chạy hơn hai trăm năm. Phép khử chỉ cần khoảng năm nghìn phép tính để ra cùng con số ấy. Vậy chọn cách nào là tùy ma trận.
 
 | Ma trận | Nên dùng | Vì sao |
 |---|---|---|
 | Cỡ 2 hoặc 3 | Khai triển | Chỉ có vài tích |
-| Nhiều số không | Khai triển theo hàng hoặc cột vắng nhất | Cả định thức con biến mất |
+| Nhiều số 0 | Khai triển theo hàng hoặc cột vắng nhất | Cả định thức con biến mất |
 | Có chữ | Khai triển | Khử thì phải chia cho một chữ có thể bằng 0 |
 | Lớn và đầy số | Phép khử | Số định thức con tăng nhanh như $n!$ |
 
@@ -155,7 +155,7 @@ Chiều tối, lông vũ được chở đến, đúng bốn mươi hai bao, và
 >
 > **Khai triển Laplace.** Với mỗi hàng $i$, $\det A=a_{i1}C_{i1}+a_{i2}C_{i2}+\dots+a_{in}C_{in}$. Với mỗi cột $j$, $\det A=a_{1j}C_{1j}+a_{2j}C_{2j}+\dots+a_{nj}C_{nj}$.
 >
-> **Số phép tính.** Với một ma trận đầy số, nếu khai triển mọi định thức con đến tận những con số cuối cùng thì cần hơn $n!$ phép nhân.
+> **Số phép tính.** Với một ma trận đầy số và $n\ge3$, nếu khai triển mọi định thức con đến tận những con số cuối cùng thì cần hơn $n!$ phép nhân.
 
 Số $a_{ij}$ nằm ở hàng $i$, cột $j$, và chỉ số đứng trước luôn là hàng. Dấu $(-1)^{i+j}$ là cộng nếu $i+j$ chẵn, là trừ nếu $i+j$ lẻ. Chẳng hạn $C_{23}$ mang dấu trừ vì $2+3=5$.
 
@@ -164,11 +164,11 @@ Số $a_{ij}$ nằm ở hàng $i$, cột $j$, và chỉ số đứng trước lu
 | Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
 | Định thức con | Hai vạch gạch chéo nhau và phần còn lại | Đưa một định thức lớn về định thức nhỏ hơn |
-| Phần bù đại số | Định thức con nằm trên ô bàn cờ của nó | Đưa mỗi định thức con vào với đúng dấu |
+| Phần bù đại số | Định thức con nằm trên đúng ô bàn cờ | Đưa mỗi định thức con vào với đúng dấu |
 | Khai triển Laplace | Sáu cách viết trên tường, cách nào cũng ra 42 | Bắt đầu từ hàng nào, cột nào cũng được |
-| Hàng nhiều số không | Phòng mới sau ba cánh cửa trống | Đỡ phải tính cả định thức con |
-| Tạo số không trước | Đẩy một cái rồi bút chì mới gạch | Kết hợp phép khử với khai triển |
-| Số phép tính | Cái cây có 24 chiếc lá | Chỉ dùng cho ma trận nhỏ, nhiều số không hoặc có chữ |
+| Hàng nhiều số 0 | Phòng mới sau ba cánh cửa trống | Đỡ phải tính cả định thức con |
+| Tạo số 0 trước | Đẩy một cái rồi bút chì mới gạch | Kết hợp phép khử với khai triển |
+| Số phép tính | Cái cây có 24 chiếc lá | Chỉ dùng cho ma trận nhỏ, nhiều số 0 hoặc có chữ |
 
 ## Thử nghĩ xem
 
@@ -177,12 +177,12 @@ Số $a_{ij}$ nằm ở hàng $i$, cột $j$, và chỉ số đứng trước lu
 3. Hàng 1 của một ma trận là $(0,0,7)$. Oliver nói định thức bằng $7$ nhân với một định thức con. Alice đòi biết cỡ của ma trận rồi mới chọn dấu. Có cần hỏi thế không?
 
 ::: {.answers}
-**Lời giải.** 1. Gạch bỏ hàng 2 và cột 3. Phần còn lại có các hàng $(1,2)$ và $(7,8)$, nên $M_{23}=1\times8-2\times7=-6$. Chỗ ấy là ô đen, nên $C_{23}=6$. 2. Hàng thứ nhất có hai số không. Định thức bằng $5\times(2\times1-3\times0)=10$. 3. Không cần hỏi. Hàng có ba số nên ma trận cỡ 3. Số $7$ nằm ở hàng 1, cột 3, trên ô trắng, nên mang dấu cộng: $\det A=7M_{13}$.
+**Lời giải.** 1. Gạch bỏ hàng 2 và cột 3. Phần còn lại có các hàng $(1,2)$ và $(7,8)$, nên $M_{23}=1\times8-2\times7=-6$. Chỗ ấy là ô đen, nên $C_{23}=6$. 2. Hàng thứ nhất có hai số $0$. Định thức bằng $5\times(2\times1-3\times0)=10$. 3. Không cần hỏi. Hàng có ba số nên ma trận cỡ 3. Số $7$ nằm ở hàng 1, cột 3, trên ô trắng, nên mang dấu cộng: $\det A=7M_{13}$.
 :::
 
 ## Ghi chú lịch sử
 
-**Hai nơi cùng bắt đầu.** Nhà toán học Nhật Bản Seki Takakazu là người đầu tiên nghiên cứu định thức, vào năm 1683. Ông không có từ nào để gọi nó, chỉ giảng bằng những ví dụ từ cỡ 2 đến cỡ 5. Mười năm sau, ở một nơi rất xa, Leibniz viết về định thức trong một bức thư gửi l'Hôpital. Ông tìm ra nó mà không dựa vào Seki. Seki dùng định thức để khử một ẩn trong các phương trình. Ông không nghĩ đến thể tích hay lông vũ, nhưng ông cũng phải tìm xem tích nào mang dấu cộng, tích nào mang dấu trừ, và đó là câu hỏi của bàn cờ.
+**Hai nơi cùng bắt đầu.** Nhà toán học Nhật Bản Seki Takakazu là người đầu tiên nghiên cứu định thức, vào năm 1683. Ông không đặt tên cho định thức, chỉ giảng bằng những ví dụ từ cỡ 2 đến cỡ 5. Mười năm sau, ở một nơi rất xa, Leibniz viết về định thức trong một bức thư gửi l'Hôpital. Ông tự tìm ra, không dựa vào Seki. Seki dùng định thức để khử một ẩn trong các phương trình. Ông không nghĩ đến thể tích hay lông vũ, nhưng ông cũng phải tìm xem tích nào mang dấu cộng, tích nào mang dấu trừ, và đó là câu hỏi của bàn cờ.
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Takakazu Seki" và "Matrices and determinants", MacTutor.*
 

@@ -3,9 +3,9 @@ title: Khi cả thế giới co lại
 form: 2
 ---
 
-Thị trấn nằm trên một tấm ván dài bằng cái giường, và nhà thờ của nó cao bằng cái ấm trà. Giáo sư dựng nó vào một mùa đông ông tìm mãi không ra cặp kính, nên phố xá hơi xiêu vẹo, còn tiệm bánh thì có đến hai cửa trước. Thứ gì ở đây cũng được đo vừa khít. Quanh quảng trường quấn một dải ruy băng, mái tiệm bánh mới sơn, và trong lò có một cái khuôn đựng đúng một thìa bột.
+Thị trấn nằm trên một tấm ván dài bằng cái giường, còn nhà thờ thì cao bằng cái ấm trà. Giáo sư dựng thị trấn vào một mùa đông ông tìm mãi không ra cặp kính, nên phố xá hơi xiêu vẹo, còn tiệm bánh thì có đến hai cửa trước. Thứ gì ở đây cũng được đo vừa khít. Quanh quảng trường quấn một dải ruy băng, mái tiệm bánh mới sơn, và trong lò có một cái khuôn đựng đúng một thìa bột.
 
-Cái núm bên mép ván đang chỉ số $1$. Oliver chưa ăn sáng. Cậu nhìn ổ bánh, rồi vặn núm sang số $2$. Lập tức thị trấn dài gấp đôi, rộng gấp đôi, cao gấp đôi, và không còn nhét vừa cái tủ nữa. Chỉ có ruy băng, sơn và bột là không lớn lên, vì chúng được lấy từ căn bếp thật. Thế là phải đặt mua lại. Thị trấn gấp đôi, Oliver ghi, vậy ruy băng gấp đôi, sơn gấp đôi, bột gấp đôi. Khi cả thế giới quanh nó to gấp đôi thì một vật to lên bao nhiêu?
+Cái núm bên mép ván đang chỉ số $1$. Oliver chưa ăn sáng. Cậu nhìn ổ bánh, rồi vặn núm sang số $2$. Lập tức thị trấn dài gấp đôi, rộng gấp đôi, cao gấp đôi, và không còn nhét vừa cái tủ nữa. Chỉ có ruy băng, sơn và bột là không lớn lên, vì chúng được lấy từ căn bếp thật. Thế là phải đặt mua lại. Thị trấn gấp đôi, Oliver ghi, vậy ruy băng gấp đôi, sơn gấp đôi, bột gấp đôi. Khi cả thế giới to gấp đôi thì mỗi vật trong đó to lên bao nhiêu?
 
 ![Hình 1. Một đoạn ruy băng, một mảng mái và một ổ bánh, khi núm ở số 1 và khi núm ở số 2.](figs/01-vi.svg)
 
@@ -36,7 +36,7 @@ Bột còn thiếu nhiều hơn. Khuôn mới chứa được tám ổ bánh cũ
 | Bánh mới đầy khuôn này.
 :::
 
-Cổng nào kéo mọi chiều theo cùng một hệ số $s$ thì có ma trận $sI$: trên đường chéo chính là $s$, các chỗ khác là $0$. Theo truyện 7.3, định thức của nó là tích các số trên đường chéo, và mỗi chiều góp một thừa số $s$:
+Cổng nào kéo mọi chiều theo cùng một hệ số $s$ thì có ma trận $sI$: trên đường chéo chính là $s$, các chỗ khác là $0$. Theo truyện 7.3, định thức là tích các số trên đường chéo chính, và mỗi chiều góp một thừa số $s$:
 
 $$\det(sI_n)=s^n$$
 
@@ -53,13 +53,13 @@ Cho nên nói "to gấp đôi" thì chưa nói được gì, chừng nào chưa 
 
 ## Chín phần mười của mọi thứ
 
-Ai cắt đi một phần mười cái bánh thì còn lại chín phần mười. Bác đo đất cho rằng tính bánh như thế là đủ. Nhưng cái núm không cắt bánh thành miếng. Ở số $0{,}9$, nó làm cái bánh ngắn đi, hẹp đi và thấp đi, chiều nào cũng bớt một phần mười, và bánh chỉ còn $0{,}9^3=0{,}729$. Hơn một phần tư đã biến mất.
+Ai cắt đi một phần mười cái bánh thì còn lại chín phần mười. Bác đo đất cho rằng tính bánh như thế là đủ. Nhưng cái núm không cắt bánh thành miếng. Ở số $0{,}9$, cái núm làm bánh ngắn đi, hẹp đi và thấp đi, chiều nào cũng bớt một phần mười, và bánh chỉ còn $0{,}9^3=0{,}729$. Hơn một phần tư đã biến mất.
 
-Một danh sách có một trăm con số là một mũi tên có một trăm chiều. Không ai nướng được cái bánh nhiều chiều đến thế, nhưng người làm việc với những danh sách dài thì ngày nào cũng gặp nó trên giấy. Bớt mỗi chiều một phần mười, ta còn lại
+Một danh sách có một trăm con số là một mũi tên có một trăm chiều. Không ai nướng được cái bánh nhiều chiều đến thế, nhưng người làm việc với những danh sách dài thì ngày nào cũng gặp trên giấy. Bớt mỗi chiều một phần mười, ta còn lại
 
 $$0{,}9^{100}\approx0{,}000027$$
 
-Như vậy là chưa đến ba phần nghìn của một phần trăm. Hầu như mọi thứ trong cái hộp ấy đều nằm sát vách. Ai chỉ gọt đi một lớp mỏng ở mọi phía thì đã vứt gần hết cả hộp.
+Như vậy là chưa đến ba phần nghìn của một phần trăm. Hầu như mọi thứ trong cái hộp ấy đều nằm sát vách. Ai gọt ở mỗi phía một lớp chỉ dày bằng một phần hai mươi bề ngang thì đã vứt gần hết cả hộp.
 
 ![Hình 2. Phần còn lại khi mỗi chiều giữ chín phần mười. Đường cong xuống sát số 0.](figs/02-vi.svg)
 
@@ -69,7 +69,7 @@ Bác đo đất chẳng để ý gì đến tiệm bánh. Bác đứng trước 
 
 $$A=\begin{pmatrix}2&1\\0{,}5&1{,}5\end{pmatrix},\qquad\det A=2\times1{,}5-1\times0{,}5=2{,}5$$
 
-và ở bên kia hiện ra một cái ao hình bầu dục, tức là một hình elip. Con số $2{,}5$ vốn nói về một ô vuông biến thành hình bình hành. Nó lấy quyền gì mà nói về ao?
+và ở bên kia hiện ra một cái ao hình bầu dục, tức là một hình elip. Con số $2{,}5$ vốn nói về một ô vuông biến thành hình bình hành. Một con số như thế lấy quyền gì mà nói về ao?
 
 Alice giăng lên mặt ao một tấm lưới ô vuông nhỏ. Mỗi ô nhỏ chỉ là ô vuông đơn vị vẽ bé lại và đặt ở chỗ khác. Cổng làm với ô nào cũng như nhau: mỗi ô thành một hình bình hành nhỏ, và các hình bình hành ấy bằng nhau cả. Mỗi hình rộng gấp $2{,}5$ lần ô vuông của mình. Vì thế gộp tất cả các ô nằm trọn trong nước, ta cũng được gấp $2{,}5$ lần, và gộp tất cả các ô có chạm vào nước cũng vậy. Diện tích ao nằm giữa hai tổng ấy, trước cổng cũng thế mà sau cổng cũng thế.
 
@@ -86,21 +86,21 @@ Lưới càng mau thì hai con số càng sát nhau. Chỉ có một số nằm 
 
 Nếu định thức âm, thị trấn hiện ra như trong gương. Khi ấy kim đồng hồ nhà thờ quay ngược, nhưng cái ao chỉ có độ lớn chứ không có dấu. Vậy ta bỏ dấu trừ đi: $\operatorname{area}(A(S))=|\det A|\operatorname{area}(S)$. Ở đây $S$ là một mảnh đất bất kỳ, $A(S)$ là cái hiện ra sau cổng, và $\operatorname{area}$ là diện tích. Trong không gian, thể tích cũng theo đúng công thức ấy.
 
-## Điều con số không nói
+## Điều mà con số chẳng nói
 
 Trong tủ có ba cánh cổng cùng mang số $4$. Hai cổng chỉ kéo dọc theo các trục, một cổng kéo $2$ và $2$, cổng kia kéo $4$ và $1$. Người ta viết các ma trận ấy là $\operatorname{diag}(2,2)$ và $\operatorname{diag}(4,1)$: các số này nằm trên đường chéo chính, chỗ khác là $0$. Cổng thứ ba có hai hàng $(1,3)$ và $(0,4)$. Oliver cho cái ao tròn đi qua cả ba, và cậu chờ ba cái ao giống hệt nhau.
 
 ![Hình 4. Ba cánh cổng cùng số 4, và cái ao tròn sau khi qua từng cổng.](figs/04-vi.svg)
 
-Cổng thứ nhất cho một hình tròn lớn hơn, cổng thứ hai cho một con mương, cổng thứ ba cho một hình elip nằm nghiêng. Cả ba có diện tích mặt nước bằng nhau. Định thức là một con số tính ra từ bốn con số, nên không thể nhớ hết cả bốn. Nó cho biết nhiều hay ít, và hình có bị lật hay không. Nó không cho biết hình dạng.
+Cổng thứ nhất cho một hình tròn lớn hơn, cổng thứ hai cho một con mương, cổng thứ ba cho một hình elip nằm nghiêng. Cả ba có diện tích mặt nước bằng nhau. Định thức là một con số tính ra từ bốn con số, nên không thể nhớ hết cả bốn. Con số ấy cho biết nhiều hay ít, và hình có bị lật hay không. Hình dạng thì không.
 
-Khi bằng $0$, nó cũng không cho biết còn lại cái gì. Giáo sư bấm nút, và cổng $\operatorname{diag}(2,3,0)$ lấy mất chiều cuối cùng của thị trấn. Nhà thờ, tiệm bánh và ổ bánh thành một tấm bản đồ phố. Định thức là $2\times3\times0=0$, và đúng là trên tờ giấy chẳng còn chút bột nào. Nhưng bản thân tờ giấy lại rộng gấp $6$ lần tấm ván lúc trước. Số $0$ chỉ nói về thể tích. Diện tích thì vẫn có thể còn.
+Khi bằng $0$, định thức cũng không cho biết còn lại cái gì. Giáo sư bấm nút, và cổng $\operatorname{diag}(2,3,0)$ lấy mất chiều cuối cùng của thị trấn. Nhà thờ, tiệm bánh và ổ bánh thành một tấm bản đồ phố. Định thức là $2\times3\times0=0$, và đúng là trên tờ giấy chẳng còn chút bột nào. Nhưng bản thân tờ giấy lại rộng gấp $6$ lần tấm ván lúc trước. Số $0$ chỉ nói về thể tích. Diện tích thì vẫn có thể còn.
 
 ![Hình 5. Thị trấn thành một tờ giấy. Thể tích bằng 0, nhưng tờ giấy vẫn có diện tích.](figs/05-vi.svg)
 
 ## Cánh cổng cong
 
-Từ đầu đến giờ, qua cổng nào thì phố thẳng vẫn thẳng, và những ô bằng nhau vẫn thành những hình bằng nhau. Cánh cổng cuối cùng trong tủ thì khác. Nó giữ nguyên bề ngang $x$ và bình phương độ cao:
+Từ đầu đến giờ, qua cổng nào thì phố thẳng vẫn thẳng, và những ô bằng nhau vẫn thành những hình bằng nhau. Cánh cổng cuối cùng trong tủ thì khác. Cổng này giữ nguyên bề ngang $x$ và bình phương độ cao:
 
 $$F(x,y)=(x,y^2)\qquad\text{với }y\ge0$$
 
@@ -117,9 +117,9 @@ Nhưng ta thử nhìn một ô vuông thật nhỏ ở độ cao $y$, cạnh $h$
 | 2 | 4,1 | 4,01 | 4 |
 | 3 | 6,1 | 6,01 | 6 |
 
-Ở gần mỗi chỗ, cổng cong làm gần giống một cổng có ma trận, ở đây là ma trận có $1$ và $2y$ trên đường chéo chính. Định thức của ma trận này, $2y$, là con số của riêng chỗ ấy. Tên của nó là **định thức Jacobi**. Điều kiện $y\ge0$ là cần thiết: nếu có cả độ cao âm thì phố ở $-1$ và phố ở $1$ cùng rơi vào độ cao $1$, và thị trấn chồng lên chính mình.
+Ở gần mỗi chỗ, cổng cong làm gần giống một cổng có ma trận, ở đây là ma trận có $1$ và $2y$ trên đường chéo chính. Định thức của ma trận này, $2y$, là con số của riêng chỗ ấy. Người ta gọi đó là **định thức Jacobi**. Điều kiện $y\ge0$ là cần thiết: nếu có cả độ cao âm thì phố ở $-1$ và phố ở $1$ cùng rơi vào độ cao $1$, và thị trấn chồng lên chính mình.
 
-Bạn đã gặp một cánh cổng như vậy trên tường lớp học. Tấm bản đồ phẳng của trái đất tròn không thể giữ đúng cả độ lớn lẫn hình dạng. Bản đồ đi biển thường dùng giữ hình dạng của những vùng nhỏ và để cho diện tích phình ra. Ở vĩ độ bốn mươi lăm, con số của nó là $2$, còn ở vĩ độ sáu mươi là $4$. Vậy một nước ở đó được vẽ rộng gấp bốn lần một nước bằng nó nằm ở xích đạo. Biết con số của từng nơi, ta chỉ việc chia.
+Bạn đã gặp một cánh cổng như vậy trên tường lớp học. Tấm bản đồ phẳng của trái đất tròn không thể giữ đúng cả độ lớn lẫn hình dạng. Bản đồ đi biển thường dùng giữ hình dạng của những vùng nhỏ và để cho diện tích phình ra. Ở vĩ độ bốn mươi lăm, con số của bản đồ là $2$, còn ở vĩ độ sáu mươi là $4$. Vậy một nước ở đó được vẽ rộng gấp bốn lần một nước cũng rộng như thế ở xích đạo. Biết con số của từng nơi, ta chỉ việc chia.
 
 ![Hình 7. Ba nước rộng bằng nhau, và hình của chúng trên bản đồ đi biển.](figs/07-vi.svg)
 
@@ -138,13 +138,13 @@ Buổi tối, Oliver vặn núm về số $1$. Thị trấn lại chui vào tủ
 | Trăm chiều gộp lại còn gần như không.
 | Ao tròn chia nhỏ mà trông,
 | Ô sao ao vậy, khỏi mong khác gì.
-| Số không, mọi thứ phẳng lì,
+| Số 0, mọi thứ phẳng lì,
 | Thành tờ giấy mỏng, bột mì còn đâu.
 | Cổng cong, số chẳng như nhau,
 | Phố nào số ấy, trước sau rạch ròi.
 :::
 
-Vậy là một con số đã đủ cho khu vườn, kho thóc, ngọn tháp, bãi cỏ và cái ao, và từ nay chương nào nó cũng sẽ đi cùng chúng ta. Giáo sư đi ngủ, để lại trên bàn chiếc chìa khóa của gian nhà lớn. Bên cạnh là một cỗ bài, bốn cọng rơm và mấy chữ cho bọn trẻ: trước khi mở một cánh cổng, các cháu có nói được nó sẽ làm gì không?
+Vậy là một con số đã đủ cho khu vườn, kho thóc, tòa tháp, bãi cỏ và cái ao, và ta sẽ còn gặp lại trong nhiều chương sau. Giáo sư đi ngủ, để lại trên bàn chiếc chìa khóa của sảnh. Bên cạnh là một cỗ bài, bốn cái ống hút và mấy chữ cho bọn trẻ: trước khi mở một cánh cổng, các cháu có nói trước được cổng sẽ làm gì không?
 
 ## Bí mật toán học
 
@@ -152,9 +152,9 @@ Vậy là một con số đã đủ cho khu vườn, kho thóc, ngọn tháp, b�
 >
 > **Dấu.** Nếu $\det A>0$ thì ánh xạ giữ nguyên hướng. Nếu $\det A<0$ thì ánh xạ đảo hướng.
 >
-> **Ánh xạ cong.** Nếu ánh xạ trơn $F$ của $\mathbb R^n$ có ma trận các hệ số góc $J_F(\mathbf p)$ ở gần điểm $\mathbf p$ thì $|\det J_F(\mathbf p)|$ là hệ số thể tích tại $\mathbf p$.
+> **Ánh xạ cong.** Nếu ánh xạ trơn $F$ của $\mathbb R^n$ có ma trận các hệ số góc (hay độ dốc) $J_F(\mathbf p)$ tại điểm $\mathbf p$ thì $|\det J_F(\mathbf p)|$ là hệ số thể tích tại $\mathbf p$.
 
-$\mathbb R^n$ là tập hợp mọi mũi tên có $n$ con số, $\operatorname{vol}$ là thể tích, còn $A(S)$ là tập hợp mọi mũi tên $A\mathbf x$ với $\mathbf x$ thuộc $S$. Muốn chứng minh trọn vẹn cho tập hợp có bờ cong, trước hết phải nói rõ thể tích là gì. Việc ấy thuộc về lý thuyết độ đo, ở một tập sau của bộ sách. Truyện này đã cho thấy ý chính, là hai tổng ô vuông nhỏ kẹp lấy cái ao. Ma trận không vuông, chẳng hạn ma trận đặt một tờ giấy vào không gian, thì không có định thức. Các cột của nó vẫn dựng nên một diện tích, và Chương 11 có đồ nghề để tính.
+$\mathbb R^n$ là tập hợp mọi mũi tên có $n$ con số, $\operatorname{vol}$ là thể tích, còn $A(S)$ là tập hợp mọi mũi tên $A\mathbf x$ với $\mathbf x$ thuộc $S$. Cột $j$ của $J_F(\mathbf p)$ cho biết $F$ dời đi nhanh thế nào khi ta rời $\mathbf p$ mà chỉ thay đổi con số thứ $j$. Muốn chứng minh trọn vẹn cho tập hợp có bờ cong, trước hết phải nói rõ thể tích là gì. Việc ấy thuộc về lý thuyết độ đo, ở một tập sau của bộ sách. Truyện này đã cho thấy ý chính, là hai tổng ô vuông nhỏ kẹp lấy cái ao. Ma trận không vuông, chẳng hạn ma trận đặt một tờ giấy vào không gian, thì không có định thức. Các cột vẫn dựng nên một mảnh có diện tích, và Chương 11 có đồ nghề để tính.
 
 ## Sổ tay của Alice
 
@@ -170,7 +170,7 @@ $\mathbb R^n$ là tập hợp mọi mũi tên có $n$ con số, $\operatorname{v
 ## Thử nghĩ xem
 
 1. Một chiếc xe mô hình được làm to gấp $1{,}5$ lần theo mọi chiều. Cần sơn gấp mấy lần, và kim loại gấp mấy lần nếu xe đặc ruột?
-2. Cổng $\operatorname{diag}(2,3)$ biến cái ao tròn bán kính $1$ thành hình elip. Diện tích của nó là bao nhiêu? Cổng $\operatorname{diag}(-2,3)$ thì làm gì?
+2. Cổng $\operatorname{diag}(2,3)$ biến cái ao tròn bán kính $1$ thành hình elip. Hình elip ấy có diện tích bao nhiêu? Cổng $\operatorname{diag}(-2,3)$ thì làm gì?
 3. Hai cổng biến cái ao tròn thành hai cái ao có diện tích bằng nhau. Oliver kết luận rằng hai cổng là một, hay ít ra định thức của chúng bằng nhau. Cậu có đúng không?
 
 ::: {.answers}
@@ -179,10 +179,10 @@ $\mathbb R^n$ là tập hợp mọi mũi tên có $n$ con số, $\operatorname{v
 
 ## Ghi chú lịch sử
 
-**Ngôi làng trong vườn.** Ở Bourton-on-the-Water, nước Anh, năm 1936, một ông chủ quán trọ dựng mô hình cả ngôi làng trong vườn nhà mình để hút khách. Mọi chiều dài đều bằng một phần chín chiều dài thật. Thành ra mỗi bức tường ở đó chỉ có $1/81$ diện tích, và mỗi ngôi nhà chỉ có $1/729$ thể tích. Trong hai nhà thờ nhỏ có tiếng hát thánh ca. Và vì mô hình nằm trong làng, nên trong mô hình phải có mô hình của chính nó. Quả là có thật.
+**Ngôi làng trong vườn.** Ở Bourton-on-the-Water, nước Anh, năm 1936, một ông chủ quán trọ dựng mô hình cả ngôi làng trong vườn nhà mình để hút khách. Mọi chiều dài đều bằng một phần chín chiều dài thật. Thành ra mỗi bức tường ở đó chỉ có $1/81$ diện tích, và mỗi ngôi nhà chỉ có $1/729$ thể tích. Trong hai nhà thờ nhỏ có tiếng hát thánh ca. Và vì mô hình nằm trong làng, nên trong mô hình lại phải có một mô hình nhỏ hơn nữa. Quả là có thật.
 
 *Nguồn: The Model Village, Bourton-on-the-Water, trang của ngôi làng. Hai con số 81 và 729 là chúng tôi tự tính.*
 
-**Bữa ăn cho người khổng lồ.** Trong "Gulliver du ký" của Jonathan Swift, chàng thủy thủ Gulliver lạc đến xứ sở của những người tí hon. Các nhà toán học ở đó đo được rằng chàng cao gấp mười hai lần họ. Vì hai cơ thể đồng dạng, họ kết luận chàng cần lượng thức ăn của $1.724$ người. Cách nghĩ ấy giống chuyện khuôn bánh: gấp mười hai theo mỗi chiều trong ba chiều. Chỉ có điều con số chưa đúng hẳn, vì $12^3=1.728$. Thiếu mất bốn suất ăn, và cuốn sách không nói ai đã ăn.
+**Bữa ăn cho người khổng lồ.** Trong "Gulliver du ký" của Jonathan Swift, chàng thủy thủ Gulliver lạc đến xứ sở của những người tí hon. Các nhà toán học ở đó đo được rằng chàng cao gấp mười hai lần họ. Vì hai cơ thể đồng dạng, họ kết luận chàng cần lượng thức ăn của $1724$ người. Cách nghĩ ấy giống chuyện khuôn bánh: gấp mười hai theo mỗi chiều trong ba chiều. Chỉ có điều con số chưa đúng hẳn, vì $12^3=1728$. Thiếu mất bốn suất ăn, và cuốn sách không nói ai đã ăn.
 
 *Nguồn: J. Swift, "Gulliver's Travels", phần I, chương 3, Project Gutenberg, eBook 829.*

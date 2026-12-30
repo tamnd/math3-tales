@@ -22,7 +22,7 @@ TEXT = {
                area='diện tích', garden='mảnh vườn', box='khung 4 × 3 = 12', left='quay sang trái', right='quay sang phải', front='Mặt trước bản đồ', back='Mặt sau bản đồ',
                turns='cạnh thứ hai quay dần', flat='bẹp', det='det', land='Hình vuông và hai điểm', line='Sau khi qua cổng', lower='dưới', upper='trên', floor='nền 4', height='cao 1,5', same='cao bằng nhau', comma=',',
                road=[('Hai cạnh', 'hai cột của A'), ('ad − bc', 'khung trừ phần ngoài'), ('Độ lớn', 'gấp bao nhiêu lần'),
-                     ('Dấu', 'quay trái hay phải'), ('Số không', 'bẹp, không đường về')],
+                     ('Dấu', 'quay trái hay phải'), ('Số 0', 'bẹp, không đường về')],
                titles=['Hình vuông cạnh 1 thành mảnh vườn nghiêng có hai cạnh (3, 1) và (1, 2)',
                        'Ba cái khung ghép từ thanh gỗ dài 2 và 5: đứng thẳng có diện tích 10, nghiêng có diện tích 6, bẹp có diện tích 0. Con mèo ngồi trong hai khung đầu',
                        'Khung rộng 4, cao 3 vây quanh mảnh vườn nghiêng. Sáu mảnh bên ngoài có diện tích 1,5; 1,5; 1; 1; 1 và 1',
@@ -30,7 +30,7 @@ TEXT = {
                        'Hình vuông thành một đoạn thẳng, hai điểm (2, 0) và (0, 1) cùng rơi vào (2, 4)',
                        'Thửa ruộng bốn góc được cắt thành hai tam giác có diện tích 5,5 và 10,5',
                        'Nhà kho thẳng và nhà kho xiêu có cùng nền và cùng chiều cao',
-                       'Năm bước: hai cạnh, ad trừ bc, độ lớn, dấu, số không']),
+                       'Năm bước: hai cạnh, ad trừ bc, độ lớn, dấu, số 0']),
 }
 
 

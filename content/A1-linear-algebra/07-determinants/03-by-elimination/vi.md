@@ -1,9 +1,9 @@
 ---
-title: Đo đất bằng cách làm cho nó đơn giản
+title: Đẩy cho đơn giản rồi mới đo
 form: 2
 ---
 
-Kho thóc ấy do một ông không ưa góc vuông vẽ kiểu, và người thợ xây đã không dám hỏi vì sao. Chẳng bức tường nào đứng thẳng. Muốn mở cửa phải đẩy ngược lên dốc. Đặt quả bóng xuống nền thì nó tự lăn đi, và từ hôm đó chưa ai thấy lại quả bóng. Ông chủ kho chỉ cần biết một điều. Đến mùa gặt, kho chứa được mấy xe thóc?
+Kho thóc ấy do một ông không ưa góc vuông vẽ kiểu, và người thợ xây đã không dám hỏi vì sao. Chẳng bức tường nào đứng thẳng. Muốn mở cửa phải đẩy ngược lên dốc. Có quả bóng vừa đặt xuống nền đã tự lăn đi, và từ hôm đó chưa ai thấy lại. Ông chủ kho chỉ cần biết một điều. Đến mùa gặt, kho chứa được mấy xe thóc?
 
 Mỗi xe thóc đầy đúng một mét khối. Vậy phải tính thể tích, và bác đo đất chui vào góc thấp nhất của kho. Ba cạnh bắt đầu từ góc ấy. Mỗi cạnh bác ghi thành ba con số: đi về phía đông bao nhiêu, về phía bắc bao nhiêu, lên cao bao nhiêu.
 
@@ -17,33 +17,33 @@ Lần này các cạnh nằm theo hàng chứ không theo cột. Hai cách viế
 
 ## Thử với một mảnh ruộng trước
 
-Oliver đi tìm một công thức cho những cái hộp nghiêng, có đủ chín con số. Alice thì lật mặt sau tờ giấy và bắt đầu từ thứ nhỏ hơn: một mảnh ruộng có hai cạnh $(2,1)$ và $(1,3)$. Không cạnh nào nằm ngang, nên nhìn vào chưa đọc ngay được diện tích.
+Oliver đi tìm một công thức cho những cái hộp nghiêng, có đủ chín con số. Cô bé Alice thì lật mặt sau tờ giấy và bắt đầu từ thứ nhỏ hơn: một mảnh ruộng có hai cạnh $(2,1)$ và $(1,3)$. Không cạnh nào nằm ngang, nên nhìn vào chưa đọc ngay được diện tích.
 
-Cô không đo mảnh ruộng. Cô đẩy nó. Khi một cạnh trượt theo phương của cạnh kia, chiều cao vẫn giữ nguyên, nên diện tích cũng giữ nguyên. Nói bằng số, đẩy là cộng vào một hàng một bội của hàng khác. Cô lấy hàng thứ hai trừ đi một nửa hàng thứ nhất:
+Cô không đo mảnh ruộng. Cô đẩy cho mảnh ruộng đổi hình. Khi một cạnh trượt theo phương của cạnh kia, chiều cao vẫn giữ nguyên, nên diện tích cũng giữ nguyên. Nói bằng số, đẩy là cộng vào một hàng một bội của hàng khác. Cô lấy hàng thứ hai trừ đi một nửa hàng thứ nhất:
 
 $$(1,3)-\tfrac12\,(2,1)=(0;\ 2{,}5)$$
 
-Cạnh thứ hai đã đứng thẳng. Rồi cô đẩy cạnh thứ nhất dọc theo cạnh thứ hai cho đến khi nó nằm ngang, và nó thành $(2,0)$.
+Cạnh thứ hai đã đứng thẳng. Rồi cô đẩy cạnh thứ nhất dọc theo cạnh thứ hai cho đến khi cạnh ấy nằm ngang và thành $(2,0)$.
 
 ![Hình 2. Hai lần đẩy biến mảnh ruộng thành hình chữ nhật. Diện tích lúc nào cũng bằng 5.](figs/02-vi.svg)
 
-Mảnh ruộng giờ là một hình chữ nhật dài $2$, cao $2{,}5$, diện tích $5$. Đẩy làm đổi hình dạng mà không làm đổi diện tích, nên mảnh ruộng xiên lúc đầu cũng có diện tích $5$. Toàn bộ kế hoạch chỉ có thế: đừng đo cái khó. Hãy biến đổi nó, bằng những bước giữ nguyên thể tích, cho đến khi còn lại một thứ dễ đo.
+Mảnh ruộng giờ là một hình chữ nhật dài $2$, cao $2{,}5$, diện tích $5$. Đẩy làm đổi hình dạng mà không làm đổi diện tích, nên mảnh ruộng xiên lúc đầu cũng có diện tích $5$. Toàn bộ kế hoạch chỉ có thế: đừng đo cái khó. Hãy biến đổi bằng những bước giữ nguyên thể tích, cho đến khi còn lại một thứ dễ đo.
 
 ## Bậc thang
 
-Kho thóc có ba cạnh, nhưng vẫn đẩy được như vậy. Cho một cạnh trượt theo phương của một trong hai cạnh kia, mái kho vẫn cách nền như cũ, nên thể tích không đổi. Ta chọn những lần đẩy tạo ra số không ở phía dưới đường chéo. Đó là **phép khử Gauss**, chính là phép khử vẫn dùng để giải hệ phương trình.
+Kho thóc có ba cạnh, nhưng vẫn đẩy được như vậy. Cho một cạnh trượt theo phương của một trong hai cạnh kia, mái kho vẫn cách nền như cũ, nên thể tích không đổi. Ta chọn những lần đẩy tạo ra số $0$ ở phía dưới đường chéo chính. Đó là **phép khử Gauss**, chính là cách giải hệ phương trình ở truyện 2.2.
 
-![Hình 3. Ba lần đẩy. Mỗi lần được thêm một số không, và cả bốn ma trận cùng một thể tích.](figs/03-vi.svg)
+![Hình 3. Ba lần đẩy. Mỗi lần được thêm một số 0, và cả bốn ma trận cùng một thể tích.](figs/03-vi.svg)
 
-Ở ma trận cuối, phía dưới đường chéo chỉ còn số không. Các số $2$, $1$, $2$ đi xuống như những bậc thang. Ma trận như thế gọi là **ma trận tam giác**, và định thức của nó chẳng cần tính gì thêm. Cứ nhân các bậc thang với nhau:
+Ở ma trận cuối, phía dưới đường chéo chính chỉ còn số $0$. Các số $2$, $1$, $2$ đi xuống như những bậc thang. Ma trận như thế gọi là **ma trận tam giác**, và định thức thì đọc được ngay. Cứ nhân các bậc thang với nhau:
 
 $$\det A=2\times1\times2=4$$
 
-Nhưng ở góc trên của ma trận vẫn còn mấy số một. Sao lại được phép bỏ qua chúng? Vì chúng cũng đẩy đi được. Hàng cuối là $(0,0,2)$. Lấy mỗi hàng trên trừ đi một nửa hàng này, cột cuối sẽ sạch hết phía trên bậc thang mà các số khác vẫn y nguyên. Sau đó hàng thứ hai dọn cột thứ hai cũng theo cách ấy. Cuối cùng còn lại một cái hộp đứng thẳng, ba cạnh dài $2$, $1$ và $2$.
+Nhưng ở góc trên của ma trận vẫn còn mấy số $1$. Sao lại được phép bỏ qua chúng? Vì chúng cũng đẩy đi được. Hàng cuối là $(0,0,2)$. Lấy mỗi hàng trên trừ đi một nửa hàng này, cột cuối sẽ sạch hết phía trên bậc thang mà các số khác vẫn y nguyên. Sau đó hàng thứ hai dọn cột thứ hai cũng theo cách ấy. Cuối cùng còn lại một cái hộp đứng thẳng, ba cạnh dài $2$, $1$ và $2$.
 
-![Hình 4. Cái kho xiên và cái hộp thẳng mà ta đẩy nó thành. Cả hai đều chứa 4 xe thóc.](figs/04-vi.svg)
+![Hình 4. Cái kho xiên và cái hộp thẳng có được sau khi đẩy. Cả hai đều chứa 4 xe thóc.](figs/04-vi.svg)
 
-Nhìn hình thì cái kho to hơn cái hộp nhiều. Nó dài hơn thật, nhưng lại mỏng như một hàng rào: hai bức tường rộng nhất chỉ cách nhau chừng một phần ba mét. Hình vẽ cho thấy ngay chiều dài mà giấu mất chỗ mỏng, thế nên tin vào các con số vẫn hơn.
+Nhìn hình thì cái kho to hơn cái hộp nhiều. Kho dài hơn thật, nhưng lại mỏng như một hàng rào: hai bức tường rộng nhất chỉ cách nhau chừng một phần ba mét. Hình vẽ cho thấy ngay chiều dài mà giấu mất chỗ mỏng, thế nên tin vào các con số vẫn hơn.
 
 Những lần đẩy sau cùng không chạm tới bậc thang nào, nên chẳng ai phải làm. Biết rằng có thể làm được là đủ.
 
@@ -53,7 +53,7 @@ Nếu một bậc thang bằng $0$ thì sao? Khi đó tích bằng $0$ và kho b
 
 Ông chủ kho đến nghe kết quả, và Oliver muốn đưa ông xem một trang giấy thật gọn. Ở hàng thứ ba của kho, cậu thấy $(2,2,4)$. Cả ba đều là số chẵn, viết thế thật phí mực. Cậu ghi lại thành $(1,1,2)$, tính từ đầu hết sức cẩn thận, rồi đọc to thể tích. Bằng $2$.
 
-Một giờ trước nó còn bằng $4$. Ông chủ kho tái mặt. Hai người được cử đi tìm chuột.
+Một giờ trước thể tích còn bằng $4$. Ông chủ kho tái mặt. Hai người được cử đi tìm chuột.
 
 ![Hình 5. Một cạnh ngắn đi một nửa thì kho chỉ còn chứa được một nửa.](figs/05-vi.svg)
 
@@ -90,11 +90,11 @@ Khi giải hệ phương trình, ta chia đôi một hàng lúc nào cũng đư�
 
 ## Cái kho không chịu bắt đầu
 
-Ông không ưa góc vuông còn xây một kho thứ hai. Cạnh đầu tiên của nó chẳng đi về phía đông chút nào:
+Ông không ưa góc vuông còn xây một kho thứ hai. Cạnh đầu tiên của kho này chẳng đi về phía đông chút nào:
 
 $$B=\begin{pmatrix}0&2&1\\1&1&1\\2&0&3\end{pmatrix}$$
 
-Bậc thang đầu tiên là $0$. Không bội nào của hàng thứ nhất tạo được số không ở bên dưới, vì $0$ nhân với số nào cũng bằng $0$. Oliver sắp kết luận là kho này bẹp. Nhưng số không ấy chỉ đứng sai chỗ. Hàng thứ hai bắt đầu bằng số $1$, vậy cứ để hàng thứ hai lên trước. Đó là bước thứ hai trong bảng, giá của nó là một dấu trừ.
+Bậc thang đầu tiên là $0$. Không bội nào của hàng thứ nhất tạo được số $0$ ở bên dưới, vì $0$ nhân với số nào cũng bằng $0$. Oliver sắp kết luận là kho này bẹp. Nhưng số $0$ ấy chỉ đứng sai chỗ. Hàng thứ hai bắt đầu bằng số $1$, vậy cứ để hàng thứ hai lên trước. Đó là bước thứ hai trong bảng, và phải trả giá bằng một dấu trừ.
 
 ![Hình 6. Hai hàng đầu đổi chỗ và dấu đổi theo. Sau đó chỉ cần hai lần đẩy là có bậc thang.](figs/06-vi.svg)
 
@@ -110,14 +110,14 @@ Không đẩy cũng tính được. Có một công thức cộng và trừ các
 |---:|---:|---:|
 | 3 | 6 | 15 |
 | 5 | 120 | 74 |
-| 10 | 3.628.800 | 624 |
-| 20 | 2.432.902.008.176.640.000 | 5.149 |
+| 10 | $3\,628\,800$ | 624 |
+| 20 | $2\,432\,902\,008\,176\,640\,000$ | 5149 |
 
 ![Hình 7. Mỗi vạch trên thang số lớn gấp một nghìn lần vạch trước.](figs/07-vi.svg)
 
-Với kho thóc này, công thức dài thắng. Đến cỡ $5$ nó đã thua. Đến cỡ $20$, một máy tính làm được một tỷ phép nhân mỗi giây sẽ phải chạy công thức ấy suốt $77$ năm. Phép khử cần khoảng $\tfrac23n^3$ phép tính khi ma trận lớn, và ở đây chỉ mất chưa tới một cái chớp mắt. Máy tính ngày nay tìm định thức chính bằng cách này.
+Với kho thóc này, công thức dài thắng. Đến cỡ $5$ thì đã thua. Đến cỡ $20$, một máy tính làm được một tỷ phép nhân mỗi giây sẽ phải chạy công thức ấy suốt $77$ năm. Phép khử cần khoảng $\tfrac23n^3$ phép tính khi ma trận lớn, và ở đây chỉ mất chưa tới một cái chớp mắt. Với ma trận toàn con số, máy tính ngày nay thường tìm định thức bằng cách này.
 
-Nhưng máy cũng phải cẩn thận khi đọc đáp số. Lấy một cái máy ép $100$ phương, mỗi phương chỉ còn một phần mười. Định thức của nó là $0{,}1^{100}$, sau dấu phẩy có chín mươi chín số không rồi mới đến một chữ số khác. Trông như bằng không, vậy mà chẳng có gì bẹp cả, vì ta kéo mỗi phương dài ra gấp mười là được như cũ. Định thức nhỏ không có nghĩa là sắp bẹp. Có thể chỉ vì đơn vị đo quá lớn, hoặc vì có quá nhiều phương. Chỉ khi định thức đúng bằng $0$ thì mới hết đường quay lại.
+Nhưng máy cũng phải cẩn thận khi đọc đáp số. Lấy một cái máy ép $100$ phương, mỗi phương chỉ còn một phần mười. Định thức khi ấy là $0{,}1^{100}$, sau dấu phẩy có chín mươi chín số $0$ rồi mới đến một chữ số khác. Trông như bằng $0$, vậy mà chẳng có gì bẹp cả, vì ta kéo mỗi phương dài ra gấp mười là được như cũ. Định thức nhỏ không có nghĩa là sắp bẹp. Có thể chỉ vì đơn vị đo quá lớn, hoặc vì có quá nhiều phương. Chỉ khi định thức đúng bằng $0$ thì mới hết đường quay lại.
 
 ## Con đường đã đi
 
@@ -158,7 +158,7 @@ Số $u_{22}$ nằm ở hàng $2$, cột $2$. Các số $u_{11},u_{22},\dots$ l�
 
 | Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
 |---|---|---|
-| Đẩy | Kho bớt nghiêng mà vẫn chứa chừng ấy | Tạo số không mà thể tích vẫn nguyên |
+| Đẩy | Kho bớt nghiêng mà vẫn chứa chừng ấy | Tạo số 0 mà thể tích vẫn nguyên |
 | Ma trận tam giác | Các con số xếp thành bậc thang | Đọc định thức bằng một phép nhân |
 | Thừa số của một hàng | Số 2 sơn trên cửa kho | Giữ lại phần bị bước làm gọn lấy đi |
 | Đổi chỗ | Hàng thứ hai lên trước | Bắt đầu được dù bậc đầu tiên bằng 0 |
@@ -172,7 +172,7 @@ Số $u_{22}$ nằm ở hàng $2$, cột $2$. Các số $u_{11},u_{22},\dots$ l�
 3. Oliver tính định thức của $\begin{pmatrix}1&2\\3&4\end{pmatrix}$. Cậu nhân hàng thứ hai với $2$, rồi đẩy một lần, và được $-4$. Cậu đã quên gì, và đáp số đúng là bao nhiêu?
 
 ::: {.answers}
-**Lời giải.** 1. Định thức bằng $3\times2\times4=24$. Các số $5$, $7$, $9$ không ảnh hưởng gì, vì có thể đẩy chúng đi mà không chạm tới bậc thang. 2. Lấy hàng thứ hai trừ đi hai lần hàng thứ nhất, hàng thứ hai thành $(0,0,0)$. Một cạnh dài bằng không thì thể tích bằng $0$. Hai cạnh đầu vốn nằm trên cùng một đường thẳng. 3. Cậu quên cái giá của bước đầu. Con số của cậu có độ lớn gấp đôi, vậy định thức là $-4:2=-2$. Thử lại: $1\times4-2\times3=-2$.
+**Lời giải.** 1. Định thức bằng $3\times2\times4=24$. Các số $5$, $7$, $9$ không ảnh hưởng gì, vì có thể đẩy chúng đi mà không chạm tới bậc thang. 2. Lấy hàng thứ hai trừ đi hai lần hàng thứ nhất, hàng thứ hai thành $(0,0,0)$. Một cạnh dài bằng $0$ thì thể tích bằng $0$. Hai cạnh đầu vốn nằm trên cùng một đường thẳng. 3. Cậu quên cái giá của bước đầu. Con số của cậu có độ lớn gấp đôi, vậy định thức là $-4:2=-2$. Thử lại: $1\times4-2\times3=-2$.
 :::
 
 ## Ghi chú lịch sử
@@ -181,6 +181,6 @@ Số $u_{22}$ nằm ở hàng $2$, cột $2$. Các số $u_{11},u_{22},\dots$ l�
 
 *Nguồn: J. J. O'Connor và E. F. Robertson, "Nine Chapters on the Mathematical Art", MacTutor.*
 
-**Lời dặn trong sách hướng dẫn của máy.** NumPy là một thư viện chương trình được nhiều nhà khoa học sử dụng. Sách hướng dẫn ghi rằng định thức được tính bằng phân tích $LU$, tức là phép khử có ghi lại từng bước. Với ma trận có hai hàng $(1,2)$ và $(3,4)$, sách in đáp số $-2.0$ kèm lời dặn rằng kết quả có thể hơi khác. Máy tính làm tròn số, và không phải máy nào cũng làm tròn như nhau. Với định thức rất nhỏ hoặc rất lớn, NumPy có một lệnh thứ hai, trả về dấu và lôgarit của độ lớn. Nhờ vậy một trăm phương còn một phần mười không biến thành số không giả.
+**Lời dặn trong sách hướng dẫn của máy.** NumPy là một thư viện chương trình được nhiều nhà khoa học sử dụng. Sách hướng dẫn ghi rằng định thức được tính bằng phân tích $LU$, tức là phép khử có ghi lại từng bước. Với ma trận có hai hàng $(1,2)$ và $(3,4)$, sách in đáp số $-2.0$ kèm lời dặn rằng kết quả có thể hơi khác. Máy tính làm tròn số, và không phải máy nào cũng làm tròn như nhau. Với định thức rất nhỏ hoặc rất lớn, NumPy có một lệnh thứ hai, trả về dấu và lôgarit của độ lớn. Nhờ vậy một trăm phương còn một phần mười không bị đọc nhầm thành số $0$.
 
 *Nguồn: Sách hướng dẫn NumPy, bản 2.5, các mục "numpy.linalg.det" và "numpy.linalg.slogdet".*

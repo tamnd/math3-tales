@@ -15,7 +15,7 @@ TEXT = {
                        'The table of cofactors is turned, multiplied by (5, 5, 2) and divided by 7. The result is (1, 2, 1)', 'A block of 101 small squares and one single square', 'Five steps: columns, first field, exchange, divide, next stone']),
     'vi': dict(hands='gang', secret=['Phương pháp bí mật,', 'xem phụ lục'], red='viên đá đỏ: x', grey='viên đá xám: y', rs='bước đỏ (2; 1)', gs='bước xám (1; 3)', b='b = (7; 11)', field='con số', rail='đường ray', first='như trên giấy', two='b thay cho đỏ', three='b thay cho xám',
                push='đẩy', one='một điểm: (2; 3)', all='hai đường trùng nhau', none='không gặp nhau', rowa='hàng thứ nhất', rowb='hàng thứ hai', cof='phần bù đại số', turn='chuyển vị', adj='đã chuyển vị', slip='mảnh giấy', by='chia cho 7', len='chiều dài',
-               rule='Quy tắc Cramer: 101 lần', elim='Phép khử: một lần', steps='670.000 phép tính',
+               rule='Quy tắc Cramer: 101 lần', elim='Phép khử: một lần', steps='670\u00a0000 phép tính',
                road=[('Các cột', 'làm cạnh mảnh đất'), ('Mảnh thứ nhất', 'khác 0 thì đi tiếp'), ('Thay chỗ', 'b vào một cột'), ('Chia', 'mảnh mới cho mảnh đầu'), ('Viên tiếp theo', 'hoặc dùng phép khử')],
                titles=['Mảnh giấy có hai hàng đá: hai đỏ một xám dài 7 gang, một đỏ ba xám dài 11 gang',
                        'Đường đi gồm hai bước (2; 1) và ba bước (1; 3) từ gốc tọa độ đến điểm (7; 11)', 'Ba hình bình hành có các con số 5, 10 và 15',

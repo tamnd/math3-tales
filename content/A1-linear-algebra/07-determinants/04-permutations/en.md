@@ -101,13 +101,15 @@ In tale 7.2 three laws had left only one possible number, but there it was still
 | Two equal rows give 0 | The products go in pairs, equal in size and with opposite coins, and cancel |
 | The unit box gives 1 | Only the order 1 2 3 meets no 0, and its product is 1 |
 
-One guest was still waiting for an answer. The surveyor had always written his edges as columns, and Alice wrote them as rows. Why did they agree? Turn the strings upside down. A string that led from chair 1 to number 2 now leads from 2 to 1, so rows and columns have changed their parts. But no crossing has gone and none has come. Each product keeps its sign, and the sum stays the same. This is $\det A^{\mathsf T}=\det A$, where $A^{\mathsf T}$ is $A$ with its rows written as columns.
+Why do the products go in pairs? Suppose that rows 1 and 2 are equal. Take any order and let the guests in chairs 1 and 2 exchange. The same numbers are multiplied, but the coin has been turned over once. If both rows are $(2,1,0)$ and the third row ends in $3$, then the orders 1 2 3 and 2 1 3 give $2\times1\times3=6$ and $-1\times2\times3=-6$.
+
+One guest was still waiting for an answer. The surveyor had always written his edges as columns, and Alice wrote them as rows. Why did they agree? Turn the strings upside down. A string that led from chair 1 to number 2 now leads from 2 to 1, so rows and columns have changed their parts. But no crossing has gone and none has come. Each product keeps its sign, and the sum stays the same. This is $\det A^{\mathsf T}=\det A$, where $A^{\mathsf T}$ is the transpose of tale 3.5, that is, $A$ with its rows written as columns.
 
 ![Figure 6. Upside down, the strings of 2 3 1 become those of 3 1 2. They still have two crossings.](figs/06-en.svg)
 
 ## What it is good for, and what not
 
-Many people learn the six products as a pattern of diagonals: three diagonals down with plus, and three up with minus. For size 3 this is correct. For size 4 the pattern has only $8$ products, and the formula needs $4!=24$. The loss is real. Take the unit box in four dimensions and exchange its first two edges. Its determinant is $-1$. The pattern of diagonals never meets the four ones together and says $0$, as if the box were flat.
+Many people learn the six products as a pattern of diagonals: three diagonals down with plus, and three up with minus. This is the rule of Sarrus, and for size 3 it is correct. For size 4 the pattern has only $8$ products, and the formula needs $4!=24$. The loss is real. Take the unit box in four dimensions and exchange its first two edges. Its determinant is $-1$. The pattern of diagonals never meets the four ones together and says $0$, as if the box were flat.
 
 ![Figure 7. On the left the diagonals work. On the right no diagonal of the pattern goes through all four ones.](figs/07-en.svg)
 

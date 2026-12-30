@@ -19,7 +19,7 @@ TEXT = {
                titles=['Cái tháp nghiêng có ba cạnh (2, 0, 1), (3, 4, 0) và (1, 2, 5), và một bao chứa một mét khối',
                        'Ba bản của ma trận. Mỗi bản gạch bỏ hàng 1 và một cột, các định thức con là 20, 15 và 2',
                        'Tháp có thể tích 42 bằng tháp có thể tích 40 gộp với tháp có thể tích 2', 'Bàn cờ dấu cộng và dấu trừ, 5 nhân 5, có đường đi từ góc đầu tiên đến hàng 4, cột 3',
-                       'Khai triển theo cột 1. Quên dấu thì 40 - 6 - 4 = 30, đủ dấu thì 40 + 6 - 4 = 42', 'Ma trận cỡ 4. Cột cuối có ba số không và số 3. Khối 3 nhân 3 còn lại là tòa tháp',
+                       'Khai triển theo cột 1. Quên dấu thì 40 - 6 - 4 = 30, đủ dấu thì 40 + 6 - 4 = 42', 'Ma trận cỡ 4. Cột cuối có ba số 0 và số 3. Khối 3 nhân 3 còn lại là tòa tháp',
                        'Một cái cây có 1, 4, 12 và 24 nhánh', 'Năm bước: chọn một hàng hoặc cột, gạch bỏ, định thức con, bàn cờ, cộng lại']),
 }
 

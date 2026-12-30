@@ -13,7 +13,7 @@ TEXT = {
     'vi': dict(area='diện tích', height='cao', push='đẩy', gate='cổng số 5', before='80 gang vuông', after='400 gang vuông', small='2 hoặc 3 hàng', easy='mọi tích, hoặc ad − bc', zeros='một hàng hay cột nhiều số 0', expand='khai triển theo hàng, cột ấy',
                large='nhiều hàng, số lộn xộn', elim='phép khử', chain='tích của những cổng đã biết', times='nhân các con số', what='Ma trận', do='Cách nên dùng', turned='bị xoay', same='vẫn hướng cũ', into='trước cổng', out='sau cổng',
                titles=['Thửa ruộng nghiêng có hai cạnh (3, 1) và (1, 2) trên giấy kẻ ô', 'Cỗ bài bị đẩy mà diện tích vẫn thế. Khung ống hút nghiêng dần từ độ cao 6 xuống 3 và 0',
-                       'Cái ao tròn trên tấm ván vuông, và hình elip mà nó biến thành', 'Bốn loại ma trận và cách nên dùng để tìm định thức của từng loại', 'Bốn mũi tên trước và sau cánh cổng có hai hàng (2, 1) và (1, 2)']),
+                       'Cái ao tròn trên tấm ván vuông, và hình elip sau khi qua cổng', 'Bốn loại ma trận và cách nên dùng để tìm định thức của từng loại', 'Bốn mũi tên trước và sau cánh cổng có hai hàng (2, 1) và (1, 2)']),
 }
 
 

@@ -31,7 +31,7 @@ The field had become a rectangle, $2$ long and $2.5$ high, with the area $5$. A 
 
 ## The staircase
 
-The store has three edges, but a push works there as well. If one edge slides in a direction of the other two, the roof stays at the same height over the floor, and the volume stays the same. We look for pushes that make zeros below the diagonal. This is **elimination**, the same that solves systems of equations.
+The store has three edges, but a push works there as well. If one edge slides in a direction of the other two, the roof stays at the same height over the floor, and the volume stays the same. We look for pushes that make zeros below the diagonal. This is **elimination**, the method that solved systems of equations in tale 2.2.
 
 ![Figure 3. Three pushes. Each one makes a zero, and the volume is the same in all four matrices.](figs/03-en.svg)
 
@@ -115,7 +115,7 @@ One could also do without pushing. There is a formula that adds and subtracts pr
 
 ![Figure 7. Each mark on the scale is a thousand times the one before it.](figs/07-en.svg)
 
-For the grain store the long formula wins. At size $5$ it has already lost. At size $20$, a computer that does a thousand million products in each second would need $77$ years for the formula. Elimination needs about $\tfrac23n^3$ steps for a large matrix, and here that is less than the time of a blink. This is how computers find determinants today.
+For the grain store the long formula wins. At size $5$ it has already lost. At size $20$, a computer that does a thousand million products in each second would need $77$ years for the formula. Elimination needs about $\tfrac23n^3$ steps for a large matrix, and here that is less than the time of a blink. For a matrix of numbers, computers today usually find the determinant in this way.
 
 A computer must be careful with the answer, though. Take a machine that shortens each of $100$ directions to one tenth. Its determinant is $0.1^{100}$, a decimal with ninety-nine zeros after the point before the first other digit. It looks like zero, but nothing is flat, since we can make every direction ten times as long again. A small determinant does not mean that something is nearly flat. It can also mean that the unit is large or that there are many directions. Only a determinant that is exactly $0$ says that there is no way back.
 

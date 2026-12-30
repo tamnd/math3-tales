@@ -98,9 +98,9 @@ Next day the surveyor had measured the first row again, and it was seven and a h
 
 $$x=\frac{3b_1-b_2}{5},\qquad y=\frac{-b_1+2b_2}{5}$$
 
-This answers every slip with the same stones in the same rows. For $7.5$ and $11$ it gives $x=2.3$ and $y=2.9$. We also see what a mistake does. Half a hand too much in the first row makes the red stone $0.3$ longer and the grey one $0.1$ shorter. If the number below the line were much smaller than $5$, the same mistake would do much more harm.
+This answers every slip with the same stones in the same rows. For $7.5$ and $11$ it gives $x=2.3$ and $y=2.9$. We also see what a mistake does. Half a hand too much in the first row makes the red stone $0.3$ longer and the grey one $0.1$ shorter. If the number below the line were much smaller than $5$ and the numbers above it stayed as they are, the same mistake would do much more harm.
 
-The four numbers $3$, $-1$, $-1$, $2$, divided by $5$, are the inverse of the matrix. They are the cofactors of tale 7.5, and this is no accident. In the field for $x$, the column $\mathbf b$ stands where column 1 had been. If we expand along it, each $b$ is multiplied by the cofactor of its place. So the cofactors of *column* 1 make *row* 1 of the inverse. The whole table of cofactors has to be turned, rows into columns, and then divided by the determinant:
+The four numbers $3$, $-1$, $-1$, $2$, divided by $5$, are the inverse of the matrix, the way back of tale 7.6. They are the cofactors of tale 7.5, and this is no accident. In the field for $x$, the column $\mathbf b$ stands where column 1 had been. If we expand along it, each $b$ is multiplied by the cofactor of its place. So the cofactors of *column* 1 make *row* 1 of the inverse. The whole table of cofactors has to be turned, rows into columns, and then divided by the determinant:
 
 $$A=\begin{pmatrix}1&2&0\\0&1&3\\1&0&1\end{pmatrix},\qquad A^{-1}=\frac17\begin{pmatrix}1&-2&6\\3&1&-3\\-1&2&1\end{pmatrix}$$
 

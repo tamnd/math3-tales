@@ -9,13 +9,13 @@ Gọi $x$ là chiều dài một viên đỏ, $y$ là chiều dài một viên x
 
 $$\begin{aligned}2x+y&=7\\x+3y&=11\end{aligned}$$
 
-Ở góc giấy có dòng chữ "Phương pháp bí mật, xem phụ lục". Giáo sư biết phụ lục ấy. Nó ở cuối một cuốn sách về các đường cong của ông Cramer, người Geneva, và ông có cuốn sách ấy trên giá. Làm sao biết một viên đá dài bao nhiêu khi ta chỉ gặp nó lúc nó đứng chung với những viên khác?
+Ở góc giấy có dòng chữ "Phương pháp bí mật, xem phụ lục". Giáo sư biết phụ lục ấy, ở cuối một cuốn sách về các đường cong của ông Cramer, người Geneva, và ông có cuốn sách ấy trên giá. Làm sao biết một viên đá dài bao nhiêu khi ta chỉ thấy viên ấy xếp chung với những viên khác?
 
 ![Hình 1. Hai hàng đá trên mảnh giấy. Ta chỉ biết chiều dài của cả hàng.](figs/01-vi.svg)
 
 ## Ba mảnh đất
 
-Oliver có thể giải bằng phép khử, và cậu nói ngay như vậy. Nhưng phụ lục làm cách khác: nó biến mảnh giấy thành những mảnh đất. Ta đọc các con số theo cột. Đá đỏ có hai viên ở hàng trên, một viên ở hàng dưới. Đá xám có một viên ở hàng trên, ba viên ở hàng dưới. Hai chiều dài ở vế phải cũng làm thành một cột.
+Oliver có thể giải bằng phép khử, và cậu nói ngay như vậy. Nhưng phụ lục làm cách khác: biến mảnh giấy thành những mảnh đất. Ta đọc các con số theo cột. Đá đỏ có hai viên ở hàng trên, một viên ở hàng dưới. Đá xám có một viên ở hàng trên, ba viên ở hàng dưới. Hai chiều dài ở vế phải cũng làm thành một cột.
 
 $$\mathbf a_1=\begin{pmatrix}2\\1\end{pmatrix},\qquad \mathbf a_2=\begin{pmatrix}1\\3\end{pmatrix},\qquad \mathbf b=\begin{pmatrix}7\\11\end{pmatrix}$$
 
@@ -41,7 +41,7 @@ $$x=\frac{10}{5}=2,\qquad y=\frac{15}{5}=3$$
 
 ## Mảnh đất thì liên quan gì đến hòn đá
 
-Đáp số đúng mà không hiểu vì sao đúng, Alice không thích thế. Hòn đá đâu phải là mảnh đất. Chiều dài viên đá đỏ lọt vào mảnh đất thứ hai bằng lối nào?
+Đáp số đúng mà không hiểu vì sao đúng, cô bé Alice không thích thế. Hòn đá đâu phải là mảnh đất. Chiều dài viên đá đỏ lọt vào mảnh đất thứ hai bằng lối nào?
 
 Mảnh thứ hai có hai cạnh $\mathbf b$ và $\mathbf a_2$. Trong $\mathbf b$ có $x$ bước đỏ và $y$ bước xám. Ở truyện 7.2 ta đã thấy: đẩy một cạnh dọc theo cạnh kia thì diện tích giữ nguyên. Vậy ta đẩy $\mathbf b$ lùi lại dọc theo $\mathbf a_2$ cho đến khi mọi bước xám trong đó biến mất. Ta không biết có bao nhiêu bước xám, nhưng không sao, vì đẩy xa bao nhiêu diện tích cũng không đổi. Phần còn lại của $\mathbf b$ là $x\mathbf a_1$.
 
@@ -98,9 +98,9 @@ Hôm sau bác đo đất đo lại hàng thứ nhất, và lần này được b
 
 $$x=\frac{3b_1-b_2}{5},\qquad y=\frac{-b_1+2b_2}{5}$$
 
-Hai công thức này trả lời mọi mảnh giấy có cùng số viên đá trong từng hàng. Với $7{,}5$ và $11$, ta được $x=2{,}3$ và $y=2{,}9$. Ta còn thấy một sai số gây ra chuyện gì. Hàng thứ nhất đo dư nửa gang thì viên đỏ dài thêm $0{,}3$ gang, viên xám ngắn bớt $0{,}1$ gang. Nếu số ở mẫu nhỏ hơn $5$ nhiều thì cũng sai số ấy sẽ tai hại hơn nhiều.
+Hai công thức này trả lời mọi mảnh giấy có cùng số viên đá trong từng hàng. Với $7{,}5$ và $11$, ta được $x=2{,}3$ và $y=2{,}9$. Ta còn thấy một sai số gây ra chuyện gì. Hàng thứ nhất đo dư nửa gang thì viên đỏ dài thêm $0{,}3$ gang, viên xám ngắn bớt $0{,}1$ gang. Nếu số ở mẫu nhỏ hơn $5$ nhiều mà các số ở tử vẫn thế thì cũng sai số ấy sẽ tai hại hơn nhiều.
 
-Bốn số $3$, $-1$, $-1$, $2$ đem chia cho $5$ làm thành ma trận nghịch đảo. Chúng là các phần bù đại số ở truyện 7.5, và đó không phải chuyện tình cờ. Trong mảnh đất dùng để tìm $x$, cột $\mathbf b$ đứng ở chỗ của cột 1. Khai triển theo cột ấy thì mỗi số $b$ được nhân với phần bù đại số của chỗ nó đứng. Vậy các phần bù đại số của *cột* 1 làm thành *hàng* 1 của ma trận nghịch đảo. Phải chuyển vị cả bảng phần bù đại số, đổi hàng thành cột, rồi chia cho định thức:
+Bốn số $3$, $-1$, $-1$, $2$ đem chia cho $5$ làm thành ma trận nghịch đảo, tức là đường về ở truyện 7.6. Chúng là các phần bù đại số ở truyện 7.5, và đó không phải chuyện tình cờ. Trong mảnh đất dùng để tìm $x$, cột $\mathbf b$ đứng ở chỗ của cột 1. Khai triển theo cột ấy thì mỗi số $b$ được nhân với phần bù đại số của chỗ ấy. Vậy các phần bù đại số của *cột* 1 làm thành *hàng* 1 của ma trận nghịch đảo. Phải chuyển vị cả bảng phần bù đại số, đổi hàng thành cột, rồi chia cho định thức:
 
 $$A=\begin{pmatrix}1&2&0\\0&1&3\\1&0&1\end{pmatrix},\qquad A^{-1}=\frac17\begin{pmatrix}1&-2&6\\3&1&-3\\-1&2&1\end{pmatrix}$$
 
@@ -112,7 +112,7 @@ Bảng phần bù đại số sau khi chuyển vị gọi là **ma trận phụ 
 
 Oliver nảy ra một ý cuối cùng. Từ nay cậu sẽ dùng cách này để làm hết bài tập về nhà, và làm luôn bài tính của một xưởng đóng tàu mà cậu đọc được trên báo, có một trăm ẩn số.
 
-Với một trăm ẩn, quy tắc cần $101$ định thức: định thức đầu tiên, rồi mỗi ẩn thêm một định thức. Tính bằng phép khử thì mỗi định thức mất chừng $670.000$ phép tính, tất cả là $67$ triệu. Nhưng nếu khử ngay trên hệ phương trình thì cả trăm ẩn cùng hiện ra, mà chỉ tốn hơn $670.000$ phép tính một chút. Khi các con số đã bị làm tròn, quy tắc này còn có thể mất nhiều chữ số đúng hơn một phép khử cẩn thận.
+Với một trăm ẩn, quy tắc cần $101$ định thức: định thức đầu tiên, rồi mỗi ẩn thêm một định thức. Tính bằng phép khử thì mỗi định thức mất chừng $670\,000$ phép tính, tất cả là $67$ triệu. Nhưng nếu khử ngay trên hệ phương trình thì cả trăm ẩn cùng hiện ra, mà chỉ tốn hơn $670\,000$ phép tính một chút. Khi các con số đã bị làm tròn, quy tắc này còn có thể mất nhiều chữ số đúng hơn một phép khử cẩn thận.
 
 ![Hình 7. Khối lượng tính toán cho 100 ẩn. Mỗi ô vuông nhỏ là một lần khử.](figs/07-vi.svg)
 
@@ -134,7 +134,7 @@ Vậy là phương pháp ấy chưa bao giờ bí mật. Cuốn sách viết v�
 
 | Đem từng cột dựng ruộng nương,
 | Ghi con số ấy lên tường cho ngay.
-| Số không thì gấp sách này,
+| Số 0 thì gấp sách này,
 | Quay về phép khử, chớ xoay xở gì.
 | Khác không, nhấc một cột đi,
 | Để cho vế phải tức thì thế chân.
@@ -148,13 +148,13 @@ Lúc cất sách, giáo sư mở nhầm cánh tủ. Sau cánh cửa ấy là m�
 
 ## Bí mật toán học
 
-> **Quy tắc Cramer.** Cho $A$ là ma trận $n\times n$ với $\det A\ne0$, và $\mathbf b$ là vectơ có $n$ số. Khi đó $A\mathbf x=\mathbf b$ có đúng một nghiệm, và $x_i=\dfrac{\det A_i}{\det A}$ với $i=1,\dots,n$. Ở đây $A_i$ là ma trận $A$ sau khi thay cột $i$ bằng $\mathbf b$.
+> **Quy tắc Cramer.** Cho $A$ là ma trận $n\times n$ với $\det A\ne0$, và $\mathbf b$ là vector có $n$ số. Khi đó $A\mathbf x=\mathbf b$ có đúng một nghiệm, và $x_i=\dfrac{\det A_i}{\det A}$ với $i=1,\dots,n$. Ở đây $A_i$ là ma trận $A$ sau khi thay cột $i$ bằng $\mathbf b$.
 >
 > **Ma trận nghịch đảo.** Số ở hàng $i$, cột $j$ của $\operatorname{adj}A$ là phần bù đại số $C_{ji}$. Với mọi ma trận $A$ cỡ $n\times n$, $A\operatorname{adj}A=(\det A)\,I$. Nếu $\det A\ne0$ thì $A^{-1}=\dfrac{1}{\det A}\operatorname{adj}A$.
 >
-> **Số không.** Nếu $\det A=0$ thì $A\mathbf x=\mathbf b$ vô nghiệm hoặc có vô số nghiệm.
+> **Định thức bằng 0.** Nếu $\det A=0$ thì $A\mathbf x=\mathbf b$ vô nghiệm hoặc có vô số nghiệm.
 
-Chữ $i$ nhỏ trong $x_i$ đánh số các ẩn, còn trong $A_i$ nó cho biết cột nào đã bị thay. Trong $C_{ji}$ hai chỉ số đứng theo thứ tự ngược lại, vì bảng đã được chuyển vị.
+Chữ $i$ nhỏ trong $x_i$ đánh số các ẩn, còn trong $A_i$ thì cho biết cột nào đã bị thay. Trong $C_{ji}$ hai chỉ số đứng theo thứ tự ngược lại, vì bảng đã được chuyển vị.
 
 ## Sổ tay của Alice
 
@@ -171,7 +171,7 @@ Chữ $i$ nhỏ trong $x_i$ đánh số các ẩn, còn trong $A_i$ nó cho bi�
 
 1. Giải hệ $x+2y=4$ và $3x-y=5$ bằng quy tắc Cramer.
 2. Một ma trận có hai hàng $(4,3)$ và $(1,1)$. Hãy tìm ma trận nghịch đảo. Vì sao trong đó không có phân số?
-3. Một mảnh giấy ghi $x+2y=3$ và $2x+ty=6$, còn số $t$ bị vết bơ che mất. Quy tắc cho biết gì, và với $t$ nào thì nó im lặng?
+3. Một mảnh giấy ghi $x+2y=3$ và $2x+ty=6$, còn số $t$ bị vết bơ che mất. Quy tắc cho biết gì, và với $t$ nào thì quy tắc im lặng?
 
 ::: {.answers}
 **Lời giải.** 1. Mảnh thứ nhất là $1\times(-1)-2\times3=-7$. Hai mảnh kia là $4\times(-1)-2\times5=-14$ và $1\times5-4\times3=-7$. Vậy $x=2$ và $y=1$. 2. Định thức là $4\times1-3\times1=1$, và ma trận nghịch đảo có hai hàng $(1,-3)$ và $(-1,4)$. Các phần bù đại số đều là số nguyên, và ta chỉ chia cho $1$. 3. Mảnh thứ nhất là $t-4$, hai mảnh kia là $3t-12$ và $0$. Với $t\ne4$ ta được $x=3$ và $y=0$, dù $t$ là số nào. Với $t=4$ thì mảnh thứ nhất bằng $0$. Khi ấy hàng thứ hai chính là hàng thứ nhất kể hai lần, và có vô số đáp số.

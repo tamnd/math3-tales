@@ -48,7 +48,7 @@ The surveyor laid the turf on the place that he had dug. It covered the place. T
 |     And four are left for you."
 :::
 
-Two gates in a row are one new gate, and its matrix is the product of the two. We write $BA$, with the first gate on the right, because it stands next to the arrow that comes in: $BA\mathbf v$ means that $A$ takes the arrow $\mathbf v$ first, and then $B$ takes the result.
+Two gates in a row are one new gate, and its matrix is the product of the two matrices, as in tale 3.2. We write $BA$, with the first gate on the right, because it stands next to the arrow that comes in: $BA\mathbf v$ means that $A$ takes the arrow $\mathbf v$ first, and then $B$ takes the result.
 
 $$BA=\begin{pmatrix}2&3\\0&6\end{pmatrix},\qquad \det(BA)=2\times6-3\times0=12$$
 
@@ -82,7 +82,7 @@ This lawn has the sides $(2,0)$ and $(2,6)$. It has another shape, and $AB$ is a
 
 ## The way home
 
-What if one wants the old square of turf back? The way back through the gate $A$ is called $A^{-1}$, the inverse. It makes everything half as wide and a third as long. Out and home again is the same as staying where one is, and this has the number $1$. So the product rule says
+What if one wants the old square of turf back? The way back through the gate $A$ is called $A^{-1}$, the inverse of tale 3.3. It makes everything half as wide and a third as long. Out and home again is the same as staying where one is, and this has the number $1$. So the product rule says
 
 $$\det(A^{-1})\,\det A=1,\qquad \det(A^{-1})=\frac{1}{\det A}=\frac16$$
 
@@ -100,7 +100,7 @@ The signs are multiplied too. A gate that turns the turf over, like the picture 
 
 ![Figure 5. After one mirror we see the roots. After two mirrors the turf has only been turned.](figs/05-en.svg)
 
-The turf does not have to lie as it lay before. In the picture the first mirror (the dashed line) stands upright and exchanges left and right. The second one stands aslant and exchanges the two directions of the sides. Together they make a quarter turn. All gates that keep every length are of these two kinds. They make a square with side $1$ out of a square with side $1$, so their number can only be $1$ or $-1$: turns have $1$, and mirrors have $-1$.
+The turf does not have to lie as it lay before. In the picture the first mirror (the dashed line) stands upright and exchanges left and right. The second one stands aslant and exchanges the two directions of the sides. Together they make a quarter turn. In the plane, all gates that keep every length are of these two kinds. They make a square with side $1$ out of a square with side $1$, so their number can only be $1$ or $-1$: turns have $1$, and mirrors have $-1$.
 
 | The gate | Its number | Used twice |
 |---|---:|---:|
@@ -168,7 +168,7 @@ A lawn needs an edge. The surveyor had red stones and grey stones in his shed, b
 >
 > **Turns and mirrors.** If $Q^{\mathsf T}Q=I$, then $\det Q=1$ or $\det Q=-1$.
 
-The product $AB$ means first $B$ and then $A$. The matrix $S$ goes over to another map, and $S^{-1}$ goes back. The line about $Q$ is the rule for gates that keep all lengths: $Q^{\mathsf T}$ has the same determinant as $Q$, so $(\det Q)^2=\det I=1$.
+The product $AB$ means first $B$ and then $A$. The matrix $S$ goes over to another map, and $S^{-1}$ goes back. The condition $Q^{\mathsf T}Q=I$ says that the columns of $Q$ have the length $1$ and stand at right angles to each other. These are the gates that keep all lengths. Their rule has a short proof: $Q^{\mathsf T}$ has the same determinant as $Q$, so $(\det Q)^2=\det I=1$.
 
 ## Alice's notebook
 

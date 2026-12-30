@@ -3,7 +3,7 @@ title: Ba điều luật của người đo đất
 form: 2
 ---
 
-Cứ thứ Hai đầu tháng, bác đo đất phân xử chuyện tranh chấp ruộng đất, và người đang tức nhau thì chẳng bao giờ đến muộn. Mới chín giờ, sân nhà bác đã đầy những láng giềng không thèm chào nhau. Bác đo đất đứng lên một cái thùng gỗ. Alice giữ danh sách. Oliver giữ cái chuông, và được dặn là chỉ rung một lần thôi.
+Cứ thứ Hai đầu tháng, bác đo đất phân xử chuyện tranh chấp ruộng đất, và người đang tức nhau thì chẳng bao giờ đến muộn. Mới chín giờ, sân nhà bác đã đầy những láng giềng không thèm chào nhau. Bác đo đất đứng lên một cái thùng gỗ. Cô bé Alice giữ danh sách. Cậu Oliver giữ cái chuông, và được dặn là chỉ rung một lần thôi.
 
 Vụ thứ nhất là về một thửa ruộng nhỏ nằm nghiêng. Ông thợ bánh đi một vòng quanh ruộng, đo hàng rào, bảo là $10{,}8$. Ông thợ may nhân hai cạnh với nhau, bảo là $7{,}07$. Ông chủ cối xay thì đo gì cũng bằng bò, cứ hai ô cỏ là một con bò, nên ông bảo là hai con bò rưỡi. Người nào cũng đo cẩn thận, người nào cũng tin chắc mình đúng.
 
@@ -19,9 +19,9 @@ Thửa ruộng có hai cạnh xuất phát từ một góc. Ta gọi hai cạnh 
 
 | Điều luật | Nói bằng lời | Viết bằng ký hiệu |
 |---|---|---|
-| Thứ nhất | Giữ yên một cạnh. Cạnh kia dài gấp $k$ lần thì con số cũng gấp $k$ lần. Cạnh kia gồm hai mũi tên nối đuôi nhau thì con số bằng tổng hai con số của hai thửa | $\det(\mathbf u,k\mathbf v)=k\det(\mathbf u,\mathbf v)$ và $\det(\mathbf u,\mathbf v+\mathbf w)=\det(\mathbf u,\mathbf v)+\det(\mathbf u,\mathbf w)$ |
-| Thứ hai | Hai cạnh trùng nhau (cùng một mũi tên) thì con số là $0$ | $\det(\mathbf u,\mathbf u)=0$ |
-| Thứ ba | Hình vuông có hai cạnh $(1,0)$ và $(0,1)$ mang con số $1$ | $\det(\mathbf e_1,\mathbf e_2)=1$ |
+| Điều thứ nhất | Giữ yên một cạnh. Cạnh kia dài gấp $k$ lần thì con số cũng gấp $k$ lần. Cạnh kia gồm hai mũi tên nối đuôi nhau thì con số bằng tổng hai con số của hai thửa | $\det(\mathbf u,k\mathbf v)=k\det(\mathbf u,\mathbf v)$ và $\det(\mathbf u,\mathbf v+\mathbf w)=\det(\mathbf u,\mathbf v)+\det(\mathbf u,\mathbf w)$ |
+| Điều thứ hai | Hai cạnh trùng nhau (cùng một mũi tên) thì con số là $0$ | $\det(\mathbf u,\mathbf u)=0$ |
+| Điều thứ ba | Hình vuông có hai cạnh $(1,0)$ và $(0,1)$ mang con số $1$ | $\det(\mathbf e_1,\mathbf e_2)=1$ |
 
 Điều thứ nhất áp dụng cho cạnh nào cũng được, miễn là cạnh còn lại đứng yên. Ta nói con số ấy **tuyến tính** theo từng cạnh.
 
@@ -29,11 +29,11 @@ Nửa đầu của điều này không ai cãi. Kéo một cạnh dài gấp ba,
 
 ![Hình 2. Hai thửa ruộng trên cùng một cạnh. Nối đuôi nhau thì chiều cao cộng lại, diện tích cũng cộng lại.](figs/02-vi.svg)
 
-Điều thứ hai nói về thửa ruộng nằm giữa một bờ giậu và chính bờ giậu ấy. Chưa ai trồng được gì ở đó. Điều thứ ba trông hiển nhiên đến mức chẳng đáng viết lên bảng, nhưng bác đo đất đã có lần cần đến nó. Cách đếm bò của ông chủ cối xay theo rất đúng hai điều đầu. Không có điều nào quy định thế nào là $1$ thì chẳng ai bắt bẻ được ông.
+Điều thứ hai nói về thửa ruộng nằm giữa một bờ giậu và chính bờ giậu ấy. Chưa ai trồng được gì ở đó. Điều thứ ba trông hiển nhiên đến mức chẳng đáng viết lên bảng, nhưng đã có lần bác đo đất phải nhờ đến điều ấy. Cách đếm bò của ông chủ cối xay theo rất đúng hai điều đầu. Không có điều nào quy định thế nào là $1$ thì chẳng ai bắt bẻ được ông.
 
 ## Oliver viết hóa đơn
 
-Vụ thứ nhất tạm gác lại, vì có bác nông dân đang vội. Ruộng của bác có hai cạnh $(3,1)$ và $(1,2)$, tức là năm ô vuông, và bác vừa nới cho cả hai cạnh dài gấp đôi. Tiền thuê tính theo ô. Oliver vốn giỏi nhân đôi. Chưa ai nhờ, cậu đã viết xong hóa đơn mười ô, và bác nông dân cất nó vào túi nhanh lạ thường.
+Vụ thứ nhất tạm gác lại, vì có bác nông dân đang vội. Ruộng của bác có hai cạnh $(3,1)$ và $(1,2)$, tức là năm ô vuông, và bác vừa nới cho cả hai cạnh dài gấp đôi. Tiền thuê tính theo ô. Oliver vốn giỏi nhân đôi. Chưa ai nhờ, cậu đã viết xong hóa đơn mười ô, và bác nông dân cất tờ giấy vào túi nhanh lạ thường.
 
 ![Hình 3. Cả hai cạnh dài gấp đôi, và thửa cũ xếp vừa bốn lần.](figs/03-vi.svg)
 
@@ -70,7 +70,7 @@ Phần cuối là thửa ruộng giữa bờ giậu và chính bờ giậu ấy,
 
 Tấm bảng không nói chuyện gì xảy ra nếu $\mathbf u$ và $\mathbf v$ đổi chỗ cho nhau. Alice hỏi có phải ai đó quên mất điều thứ tư không. Bác đo đất không đáp, chỉ đưa cho cô cây bút chì.
 
-Lấy thửa ruộng có cả hai cạnh đều là $\mathbf u+\mathbf v$. Theo điều thứ hai, con số của nó là $0$. Theo điều thứ nhất, ta được phép tách mỗi cạnh thành hai mũi tên, và một thửa thành bốn.
+Lấy thửa ruộng có cả hai cạnh đều là $\mathbf u+\mathbf v$. Theo điều thứ hai, con số của thửa ấy là $0$. Theo điều thứ nhất, ta được phép tách mỗi cạnh thành hai mũi tên, và một thửa thành bốn.
 
 ![Hình 5. Thửa ruộng có hai cạnh trùng nhau, tách làm bốn. Cả bốn cộng lại bằng 0, trong đó hai thửa đã bằng 0 sẵn.](figs/05-vi.svg)
 
@@ -98,7 +98,7 @@ Gọi $\mathbf e_1$ là một bước sang đông, $\mathbf e_2$ là một bư�
 | $1$ bước bắc | $2$ bước bắc | $1\times2\times\det(\mathbf e_2,\mathbf e_2)$ | 0 |
 | **Mảnh ruộng** | | | **5** |
 
-Suốt phép tính ấy, không có chỗ nào ông ta được chọn. Thay bốn số bằng bốn chữ, cũng những bước đó cho ra $ad-bc$. Vậy hai người cùng giữ ba điều luật thì bao giờ cũng ra một con số. Công thức không phải là mẹo ai đó tình cờ nghĩ ra. Nó là thứ duy nhất mà tấm bảng cho phép.
+Suốt phép tính ấy, không có chỗ nào ông ta được chọn. Thay bốn số bằng bốn chữ, cũng những bước đó cho ra $ad-bc$. Vậy hai người cùng giữ ba điều luật thì bao giờ cũng ra một con số. Công thức không phải là mẹo ai đó tình cờ nghĩ ra. Đó là thứ duy nhất mà tấm bảng cho phép.
 
 Với ba cạnh hay ba mươi cạnh cũng vậy: ba điều luật chỉ chừa chỗ cho một con số. Còn con số ấy có tồn tại hay không lại là chuyện khác. Với hai cạnh thì có, vì $ad-bc$ giữ đúng cả ba điều. Với nhiều cạnh hơn, phải có người viết ra một công thức rồi kiểm tra, và truyện 7.4 sẽ làm việc đó.
 
@@ -106,12 +106,12 @@ Bây giờ thì vụ thứ nhất xử xong trong bốn phút.
 
 | Người đo | Con số cho thửa ruộng | Phạm điều nào |
 |---|---:|---|
-| Ông thợ bánh, theo hàng rào | 10,8 | Thứ nhất. Nhân đôi một cạnh, ông được 17,1 chứ không phải 21,6 |
-| Ông thợ may, cạnh nhân cạnh | 7,07 | Thứ hai. Giữa bờ giậu và chính bờ giậu ấy, ông tìm ra 10 ô |
-| Ông chủ cối xay, theo bò | 2,5 | Thứ ba. Một ô vuông chỉ được nửa con bò |
+| Ông thợ bánh, theo hàng rào | 10,8 | Điều thứ nhất. Nhân đôi một cạnh, ông được 17,1 chứ không phải 21,6 |
+| Ông thợ may, cạnh nhân cạnh | 7,07 | Điều thứ hai. Giữa bờ giậu và chính bờ giậu ấy, ông tìm ra 10 ô |
+| Ông chủ cối xay, theo bò | 2,5 | Điều thứ ba. Một ô vuông chỉ được nửa con bò |
 | Tấm bảng | 5 | Không phạm điều nào |
 
-Ông chủ cối xay gần đúng nhất. Con số nào giữ đúng hai điều đầu thì cũng là định thức nhân với một hệ số cố định, nên ông chỉ việc nhân số bò với hai. Ông thợ bánh và ông thợ may có đo thật, đo kỹ là khác, nhưng thứ họ đo không phải là đất. Tấm bảng có ích là ở chỗ ấy. Có ai mang đến một cách đo mới, không cần đem ra thử trên từng thửa ruộng. Chỉ cần hỏi nó có giữ đúng ba điều luật hay không.
+Ông chủ cối xay gần đúng nhất. Con số nào giữ đúng hai điều đầu thì cũng là định thức nhân với một hệ số cố định, nên ông chỉ việc nhân số bò với hai. Ông thợ bánh và ông thợ may có đo thật, đo kỹ là khác, nhưng thứ họ đo không phải là đất. Tấm bảng có ích là ở chỗ ấy. Có ai mang đến một cách đo mới, không cần đem ra thử trên từng thửa ruộng. Chỉ cần hỏi cách đo ấy có giữ đúng ba điều luật hay không.
 
 ## Con đường đã đi
 
@@ -143,7 +143,7 @@ Khi sân đã vắng, Alice chép tấm bảng vào sổ. Có vần thì dễ nh
 | Cũng ra số như nhau.
 :::
 
-Trên bàn chỉ còn một tờ giấy. Có một kho thóc do một ông không ưa góc vuông xây nên, và chủ kho muốn biết nó chứa được bao nhiêu thóc. Tách kho ra từng phần như đã tách mảnh ruộng thì được hai mươi bảy phần. Nhưng con mèo vừa được dời đi cả một quãng mà chồng giấy không hao tấm nào. Liệu có thể đẩy cho cái kho đứng thẳng lên không?
+Trên bàn chỉ còn một tờ giấy. Có một kho thóc do một ông không ưa góc vuông xây nên, và chủ kho muốn biết trong đó chứa được bao nhiêu thóc. Tách kho ra từng phần như đã tách mảnh ruộng thì được hai mươi bảy phần. Nhưng con mèo vừa được dời đi cả một quãng mà chồng giấy không hao tấm nào. Liệu có thể đẩy cho cái kho đứng thẳng lên không?
 
 ## Bí mật toán học
 
@@ -153,11 +153,11 @@ Trên bàn chỉ còn một tờ giấy. Có một kho thóc do một ông khôn
 > 2. Bằng $0$ nếu có hai cột bằng nhau.
 > 3. $\det I=1$.
 >
-> **Những điều suy ra.** Đổi chỗ hai cột thì định thức đổi dấu. Cộng vào một cột một bội của cột khác thì định thức không đổi. Có một cột bằng không thì định thức bằng $0$.
+> **Những điều suy ra.** Đổi chỗ hai cột thì định thức đổi dấu. Cộng vào một cột một bội của cột khác thì định thức không đổi. Có một cột toàn số $0$ thì định thức bằng $0$.
 >
 > **Những điều không suy ra được.** $\det(cA)=c^n\det A$, còn $\det(A+B)$ nói chung khác $\det A+\det B$.
 
-Chữ $n$ là số cột, và $\mathbf a_1$ là cột thứ nhất. $I$ là ma trận đơn vị, các cột của nó là những bước đơn vị, chẳng hạn trong mặt phẳng là $(1,0)$ và $(0,1)$. Khung trên nói "có đúng một". Truyện này cho thấy với $n=2$ thì không thể có hai. Với $n$ lớn hơn, truyện 7.3 tìm ra con số ấy từng bước một, còn truyện 7.4 cho thấy nó tồn tại. Nhiều sách lấy việc đổi dấu khi đổi chỗ hai cột làm điều luật thứ hai. Với các số thông thường, hai cách nói ấy như nhau.
+Chữ $n$ là số cột, và $\mathbf a_1$ là cột thứ nhất. $I$ là ma trận đơn vị, có các cột là những bước đơn vị, chẳng hạn trong mặt phẳng là $(1,0)$ và $(0,1)$. Khung trên nói "có đúng một". Truyện này cho thấy với $n=2$ thì không thể có hai. Với $n$ lớn hơn, truyện 7.3 tìm ra con số ấy từng bước một, còn truyện 7.4 cho thấy con số ấy tồn tại. Nhiều sách lấy việc đổi dấu khi đổi chỗ hai cột làm điều luật thứ hai. Với các số thông thường, hai cách nói ấy như nhau.
 
 ## Sổ tay của Alice
 
@@ -174,7 +174,7 @@ Chữ $n$ là số cột, và $\mathbf a_1$ là cột thứ nhất. $I$ là ma t
 
 1. Tính định thức của ma trận có hai cột $(0,2)$ và $(3,0)$. Chỉ dùng ba điều luật và những điều suy ra từ đó.
 2. Bác đo đất đẩy mảnh vườn mười lần dọc theo cạnh thứ nhất. Cạnh thứ hai thành $(1,2)+10\,(3,1)=(31,12)$, dài tới $33{,}2$ đơn vị. Trước kia vườn cần năm bao hạt, bây giờ cần mấy bao?
-3. Một căn phòng có ba cạnh, cạnh thứ ba bằng tổng hai cạnh kia. Thể tích của nó là bao nhiêu, vì sao?
+3. Một căn phòng có ba cạnh, cạnh thứ ba bằng tổng hai cạnh kia. Căn phòng có thể tích bao nhiêu, vì sao?
 
 ::: {.answers}
 **Lời giải.** 1. Hai cột là $2\mathbf e_2$ và $3\mathbf e_1$. Điều thứ nhất cho đưa thừa số $2\times3=6$ ra ngoài. Còn lại $\det(\mathbf e_2,\mathbf e_1)=-1$, vì hai bước đơn vị đã đổi chỗ. Đáp số là $-6$. 2. Vẫn năm bao. Cạnh thì dài ra, nhưng mảnh vườn cũng mỏng đi, và mỗi lần đẩy dọc theo cạnh thứ nhất đều giữ nguyên diện tích. 3. Bằng $0$. Theo điều thứ nhất, $\det(\mathbf u,\mathbf v,\mathbf u+\mathbf v)=\det(\mathbf u,\mathbf v,\mathbf u)+\det(\mathbf u,\mathbf v,\mathbf v)$, mà phần nào cũng có hai cạnh trùng nhau. Cạnh thứ ba nằm ngay trên nền, nên căn phòng không có chiều cao.
@@ -182,6 +182,6 @@ Chữ $n$ là số cột, và $\mathbf a_1$ là cột thứ nhất. $I$ là ma t
 
 ## Ghi chú lịch sử
 
-**Chia đất theo hàng rào.** Khoảng 1.500 năm trước, triết gia Proclus viết một cuốn sách bình chú Euclid. Ông nhận xét rằng có người đánh giá thành phố lớn hay nhỏ bằng độ dài tường thành. Ông còn kể về những người cùng thời sống chung và chia nhau ruộng đất. Có kẻ nhường cho bạn mảnh đất có chu vi dài hơn, còn mình giữ mảnh có diện tích lớn hơn. Thế mà họ còn được khen là thật thà. Ông thợ bánh trong sân cũng đo theo kiểu ấy. Chu vi dài hơn không có nghĩa là nhiều đất hơn.
+**Chia đất theo hàng rào.** Khoảng 1500 năm trước, triết gia Proclus viết một cuốn sách bình chú Euclid. Ông nhận xét rằng có người đánh giá thành phố lớn hay nhỏ bằng độ dài tường thành. Ông còn kể về những người cùng thời sống chung và chia nhau ruộng đất. Có kẻ nhường cho bạn mảnh đất có chu vi dài hơn, còn mình giữ mảnh có diện tích lớn hơn. Thế mà họ còn được khen là thật thà. Ông thợ bánh trong sân cũng đo theo kiểu ấy. Chu vi dài hơn không có nghĩa là nhiều đất hơn.
 
 *Nguồn: T. L. Heath, "The Thirteen Books of Euclid's Elements", tập 1, chú thích cho Mệnh đề I.37, trang 332 và 333.*

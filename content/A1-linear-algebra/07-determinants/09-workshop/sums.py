@@ -39,6 +39,7 @@ def bounds(k):
 if __name__ == '__main__':
     assert det(FIELD) == 5 and [det(m) for m in PONDS] == [5, 4, 1, -5, 0]
     assert R < min(1 - CX, CY) and all(lo < 80 < hi for lo, hi in map(bounds, (10, 20, 40)))
+    assert (bounds(10), bounds(40)) == ((48, 128), (71, 92))
     # one square with two long sides
     assert det([[4, 3], [1, 1]]) == 1 and hypot(4, 1) > 3 and hypot(3, 1) > 3
     # the straws: sides 10 and 6, the height is 6, 3 or 0

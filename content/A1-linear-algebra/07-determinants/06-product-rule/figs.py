@@ -16,12 +16,12 @@ TEXT = {
                        'Drawing, space, drawing gives the number 1. Block, sheet, flat block gives the number 0', 'Five steps: one gate, two gates, other order, way home, zero']),
     'vi': dict(tray='1 mét vuông', place='khoảnh đất 8 ô', area='diện tích', first='qua', second='rồi qua', out='đi ra', home='trở về', start='nhìn từ trên', once='một tấm gương', twice='hai tấm gương', grass='mặt cỏ', roots='mặt rễ',
                hall='sảnh: 32 m × 32 m', times='số lần', times2='diện tích', m='m²', sheet='trên giấy', space='trong không gian', lost='Mất bề dày.', same='Không mất gì.', side1='cạnh thứ nhất', side2='cạnh thứ hai',
-               road=[('Một cánh cổng', 'có một con số'), ('Hai cánh cổng', 'nhân hai con số'), ('Đổi thứ tự', 'hình khác, đất bằng'), ('Đường về', 'một chia cho số ấy'), ('Số không', 'không có đường về')],
+               road=[('Một cánh cổng', 'có một con số'), ('Hai cánh cổng', 'nhân hai con số'), ('Đổi thứ tự', 'hình khác, đất bằng'), ('Đường về', 'một chia cho số ấy'), ('Số 0', 'không có đường về')],
                titles=['Oliver bê khay có tấm cỏ vuông, hai cánh cổng đề số 6 và số 2, và khoảnh đất cho tám ô',
                        'Ô vuông diện tích 1, hình chữ nhật sáu ô, và mảnh nghiêng gồm sáu miếng diện tích 2, tất cả là 12',
                        'Hai hình bình hành diện tích 12: cạnh (2, 0) và (3, 6), cạnh (2, 0) và (2, 6)', 'Ô vuông đi ra qua cổng số 6 thành hình chữ nhật, rồi trở về qua cổng số 1/6',
-                       'Tấm cỏ nhìn từ trên, sau một tấm gương thì rễ ngửa lên, sau tấm gương thứ hai thì cỏ lại ngửa lên và quay một phần tư vòng', 'Các hình chữ nhật gấp đôi mười lần trong hình vuông của sảnh, đến 1.024 mét vuông',
-                       'Hình vẽ, không gian, hình vẽ cho số 1. Khối đất, tờ giấy, khối bẹp cho số 0', 'Năm bước: một cánh cổng, hai cánh cổng, đổi thứ tự, đường về, số không']),
+                       'Tấm cỏ nhìn từ trên, sau một tấm gương thì rễ ngửa lên, sau tấm gương thứ hai thì cỏ lại ngửa lên và quay một phần tư vòng', 'Các hình chữ nhật gấp đôi mười lần trong hình vuông của sảnh, đến 1024 mét vuông',
+                       'Hình vẽ, không gian, hình vẽ cho số 1. Khối đất, tờ giấy, khối bẹp cho số 0', 'Năm bước: một cánh cổng, hai cánh cổng, đổi thứ tự, đường về, số 0']),
 }
 
 
@@ -153,7 +153,7 @@ def mirrors(t, num):
 
 def big(n, num):
     words = f'{2 ** n:,}'
-    return words.replace(',', '.') if num(2.5) == '2,5' else words
+    return words.replace(',', '') if num(2.5) == '2,5' else words
 
 
 def hall(t, num):

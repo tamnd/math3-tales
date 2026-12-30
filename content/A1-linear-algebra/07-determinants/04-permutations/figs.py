@@ -20,7 +20,7 @@ TEXT = {
                titles=['Bàn tiệc có ba ghế 1, 2, 3. Alice, Oliver và bác đo đất ngồi đúng thứ tự, đồng xu hiện dấu cộng',
                        'Sáu thứ tự vẽ bằng dây, có 0, 1, 1, 2, 2 và 3 chỗ cắt', 'Năm lần đổi chỗ cạnh nhau đưa 1 2 3 4 thành 4 2 3 1',
                        'Ba bảng, mỗi bảng 9 cách chọn. Trong 27 cách có 6 ô tô màu và 21 ô xám', 'Sáu bản của ma trận, mỗi bản đánh dấu ba số: 24, -12, -16, 6, 8, -6',
-                       'Chùm dây của 2 3 1 và chính chùm dây ấy lộn ngược, thành của 3 1 2', 'Các đường chéo trong ma trận cỡ 3 và cỡ 4. Bốn số một của ma trận thứ hai không cùng nằm trên một đường chéo',
+                       'Chùm dây của 2 3 1 và chính chùm dây ấy lộn ngược, thành của 3 1 2', 'Các đường chéo trong ma trận cỡ 3 và cỡ 4. Bốn số 1 của ma trận thứ hai không cùng nằm trên một đường chéo',
                        'Năm bước: thứ tự, chỗ cắt, dấu, tích, cộng hết']),
 }
 

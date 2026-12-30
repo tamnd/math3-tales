@@ -59,7 +59,7 @@ Now a list with a hundred numbers is an arrow with a hundred directions. Nobody 
 
 $$0.9^{100}\approx0.000027$$
 
-That is less than three thousandths of one per cent. So nearly the whole content of such a box lies near its walls. Somebody who cuts only a thin layer off all sides has thrown nearly everything away.
+That is less than three thousandths of one per cent. So nearly the whole content of such a box lies near its walls. Somebody who cuts a layer off every side, only one twentieth of the width thick, has thrown nearly everything away.
 
 ![Figure 2. What is left if every direction keeps nine tenths. The curve comes close to 0.](figs/02-en.svg)
 
@@ -146,7 +146,7 @@ In the evening Oliver turned the knob back to $1$. The town went into its cupboa
 | Its number for each bit of space.
 :::
 
-So one number was enough for the garden, the store, the tower, the lawn and the pond, and it will be with us in every chapter after this one. The professor went to bed and left the key of the hall on the table. Beside it lay a pack of cards, four straws and a note for the children: before you open a gate, can you say what it will do?
+So one number was enough for the garden, the store, the tower, the lawn and the pond, and we shall meet it again in many later chapters. The professor went to bed and left the key of the hall on the table. Beside it lay a pack of cards, four straws and a note for the children: before you open a gate, can you say what it will do?
 
 ## The mathematical secret
 
@@ -154,9 +154,9 @@ So one number was enough for the garden, the store, the tower, the lawn and the 
 >
 > **The sign.** If $\det A>0$, the map keeps the orientation. If $\det A<0$, it turns the orientation over.
 >
-> **Curved maps.** If a smooth map $F$ of $\mathbb R^n$ has near $\mathbf p$ the matrix of slopes $J_F(\mathbf p)$, then $|\det J_F(\mathbf p)|$ is its local factor for volumes at $\mathbf p$.
+> **Curved maps.** If a smooth map $F$ of $\mathbb R^n$ has at $\mathbf p$ the matrix of slopes $J_F(\mathbf p)$, then $|\det J_F(\mathbf p)|$ is its local factor for volumes at $\mathbf p$.
 
-$\mathbb R^n$ is the set of all arrows with $n$ numbers, and $A(S)$ is the set of all arrows $A\mathbf x$ with $\mathbf x$ in $S$. The full proof for sets with a curved edge says exactly what a volume is. It belongs to measure theory, in a later volume of the handbook. The story has shown its idea, the two heaps of small squares. A matrix that is not square, such as a sheet placed in space, has no determinant. Its columns still span an area, and Chapter 11 has the tools for it.
+$\mathbb R^n$ is the set of all arrows with $n$ numbers, and $A(S)$ is the set of all arrows $A\mathbf x$ with $\mathbf x$ in $S$. Column $j$ of $J_F(\mathbf p)$ says how fast $F$ moves if one goes from $\mathbf p$ in the direction of the $j$-th number alone. The full proof for sets with a curved edge says exactly what a volume is. It belongs to measure theory, in a later volume of the handbook. The story has shown its idea, the two heaps of small squares. A matrix that is not square, such as a sheet placed in space, has no determinant. Its columns still span an area, and Chapter 11 has the tools for it.
 
 ## Alice's notebook
 

@@ -15,9 +15,9 @@ TEXT = {
                        'Three equal squares on the earth, and squares with the areas 1, 2 and 4 on the sea map', 'Five steps: knob, small squares, any shape, shape and rest, curved gate']),
     'vi': dict(knob='núm ở số', ribbon='ruy băng', roof='sơn', loaf='bột', dirs='số chiều', left='phần còn lại', pond='ao tròn', ellipse='hình elip', inside='nằm trọn trong nước', edge='bị bờ ao cắt',
                gate='cổng', number='số 4', before='trước cổng', after='sau cổng', vol='thể tích 0', area='diện tích gấp 6 lần', town='thị trấn', earth='trên trái đất', chart='trên bản đồ', degree='độ',
-               road=[('Núm vặn', 'mỗi chiều một số s'), ('Ô vuông nhỏ', 'cùng một hệ số'), ('Mọi hình', 'gấp |det A| lần'), ('Dạng, phần còn lại', 'số không cho biết'), ('Cổng cong', 'mỗi nơi một số')],
+               road=[('Núm vặn', 'mỗi chiều một số s'), ('Ô vuông nhỏ', 'cùng một hệ số'), ('Mọi hình', 'gấp |det A| lần'), ('Dạng, phần còn lại', 'con số chẳng nói'), ('Cổng cong', 'mỗi nơi một số')],
                titles=['Một đoạn ruy băng, một tấm mái và một ổ bánh thành hai đoạn, bốn tấm và tám ổ', 'Đường cong của lũy thừa của 0,9 từ 0 đến 100 chiều đi xuống sát 0',
-                       'Hình tròn trên lưới ô vuông nhỏ và hình elip trên lưới hình bình hành nhỏ', 'Ao tròn và ba ảnh của nó: hình tròn, hình elip dẹt và hình elip nghiêng, diện tích bằng nhau',
+                       'Hình tròn trên lưới ô vuông nhỏ và hình elip trên lưới hình bình hành nhỏ', 'Ao tròn và ba ảnh của ao: hình tròn, hình elip dẹt và hình elip nghiêng, diện tích bằng nhau',
                        'Một thị trấn nhỏ bằng khối thành một tấm bản đồ phẳng', 'Ba dải bằng nhau ở độ cao từ 0 đến 3 thành ba dải từ 0 đến 1, từ 1 đến 4 và từ 4 đến 9',
                        'Ba ô vuông bằng nhau trên trái đất, và ba ô vuông có diện tích 1, 2 và 4 trên bản đồ đi biển', 'Năm bước: núm vặn, ô vuông nhỏ, mọi hình, dạng và phần còn lại, cổng cong']),
 }

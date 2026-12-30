@@ -105,7 +105,7 @@ The last column has only one number that is not $0$. It stands in row 4 and colu
 
 ![Figure 6. Three of the four minors are multiplied by 0. The one that is left is the old tower.](figs/06-en.svg)
 
-If no line has enough zeros, we can make some. A push does not change a determinant, and we may push columns as well as rows. In the matrix of the tower, take twice the last column away from the first. The first row becomes $(0,0,1)$, and the rest is one small determinant with the rows $(3,4)$ and $(-9,2)$. It is $3\times2-4\times(-9)=42$. Good calculators do both: first they push, then they cross out.
+If no line has enough zeros, we can make some. A push does not change a determinant, and we may push columns as well as rows. In the matrix of the tower, take twice the last column away from the first. The first column becomes $2-2\times1=0$, $3-2\times0=3$ and $1-2\times5=-9$. So the first row is now $(0,0,1)$, and the rest is one small determinant with the rows $(3,4)$ and $(-9,2)$. It is $3\times2-4\times(-9)=42$. Good calculators do both: first they push, then they cross out.
 
 ## Too many rooms
 
@@ -113,7 +113,7 @@ Oliver was already making a plan for size 20. Each step makes the problem smalle
 
 ![Figure 7. One determinant of size 4 becomes 4 of size 3, 12 of size 2 and 24 single numbers.](figs/07-en.svg)
 
-At size 20 the plan needs about $6{,}600{,}000{,}000{,}000{,}000{,}000$ multiplications. A computer that does a thousand million in a second would work for more than two hundred years. Elimination needs about five thousand steps for the same number. So it depends on the matrix.
+At size 20 the plan needs about $6{,}600{,}000{,}000{,}000{,}000{,}000$ steps of calculation, multiplications and additions together. A computer that does a thousand million in a second would work for more than two hundred years. Elimination needs about five thousand steps for the same number. So it depends on the matrix.
 
 | The matrix | Better way | Why |
 |---|---|---|
@@ -157,7 +157,7 @@ The way home from the castle led through two gates, one close behind the other. 
 >
 > **Laplace expansion.** For each row $i$, $\det A=a_{i1}C_{i1}+a_{i2}C_{i2}+\dots+a_{in}C_{in}$. For each column $j$, $\det A=a_{1j}C_{1j}+a_{2j}C_{2j}+\dots+a_{nj}C_{nj}$.
 >
-> **Cost.** For a full matrix, the expansion of every minor down to single numbers needs more than $n!$ multiplications.
+> **Cost.** For a full matrix with $n\ge3$, the expansion of every minor down to single numbers needs more than $n!$ multiplications.
 
 The number $a_{ij}$ stands in row $i$ and column $j$, and the first index is always the row. The sign $(-1)^{i+j}$ is plus if $i+j$ is even, and minus if it is odd. So $C_{23}$ has a minus, because $2+3=5$.
 

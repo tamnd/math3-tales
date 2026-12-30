@@ -5,7 +5,7 @@ form: 2
 
 Bác đo đất có mười một cây thước, và cây nào bác cũng từng giận. Bác sống ngoài thị trấn, trong căn nhà nhỏ có lúa mì vây ba mặt. Bản đồ treo kín tường, có tấm cũ đến mức vài con sông trên đó nay đã chảy lối khác. Bác không giữ bí mật gì, cũng chẳng nhận mình là người học rộng. Bác chỉ có một nghề: người ta hỏi ruộng nhà mình rộng bao nhiêu, bác đo rồi trả lời.
 
-Hôm Alice và Oliver đến chơi, trên bàn bác có hai tấm bản đồ, cùng vẽ một mảnh vườn, chính là vườn nhà bác. Ở tấm thứ nhất, mảnh vườn là hình vuông. Ở tấm thứ hai, nó vừa đi qua một cánh cổng của giáo sư Abel và nghiêng hẳn đi, như người ghé tai nghe trộm sau cửa. Hồi còn vuông, vườn gieo vừa hết một bao hạt cỏ.
+Hôm cô bé Alice và cậu bạn Oliver đến chơi, trên bàn bác có hai tấm bản đồ, cùng vẽ một mảnh vườn, chính là vườn nhà bác. Ở tấm thứ nhất, mảnh vườn là hình vuông. Ở tấm thứ hai, mảnh vườn vừa đi qua một cánh cổng của giáo sư Abel và nghiêng hẳn đi, như người ghé tai nghe trộm sau cửa. Hồi còn vuông, vườn gieo vừa hết một bao hạt cỏ.
 
 "Bây giờ thì cần mấy bao?" bác đo đất hỏi. "Bác đo kiểu gì cũng thấy còn sót một cái góc."
 
@@ -36,7 +36,7 @@ Bác đo đất không cãi. Bác lấy bốn thanh gỗ, hai thanh dài $2$, ha
 
 ![Hình 2. Một cái khung ở ba tư thế. Các thanh gỗ vẫn dài như cũ, còn diện tích bên trong là 10, rồi 6, rồi 0.](figs/02-vi.svg)
 
-Không thanh gỗ nào ngắn đi, vậy mà ruộng đã hết sạch. Mảnh ruộng nghiêng có cạnh dài y như mảnh ruộng thẳng, nhưng nó thấp hơn, mà diện tích thì bằng đáy nhân chiều cao. Hai bao hạt thừa của Oliver là từ đó mà ra. Biết độ dài các cạnh thì chưa đủ, còn phải biết mảnh ruộng nghiêng đến đâu.
+Không thanh gỗ nào ngắn đi, vậy mà ruộng đã hết sạch. Mảnh ruộng nghiêng có cạnh dài y như mảnh ruộng thẳng, nhưng thấp hơn, mà diện tích thì bằng đáy nhân chiều cao. Hai bao hạt thừa của Oliver là từ đó mà ra. Biết độ dài các cạnh thì chưa đủ, còn phải biết mảnh ruộng nghiêng đến đâu.
 
 ::: {.verse}
 **Con mèo trong khung gỗ**
@@ -59,7 +59,7 @@ Không thanh gỗ nào ngắn đi, vậy mà ruộng đã hết sạch. Mảnh r
 
 ## Mười hai trừ bảy
 
-Giờ đến mảnh vườn nghiêng. Bác đo đất vẽ một khung chữ nhật thẳng thớm vừa khít quanh nó, rộng $4$, cao $3$. Khung thì dễ tính: $12$ ô vuông. Phần nằm trong khung mà ngoài vườn chia được thành mấy hình tam giác và hai ô vuông. Diện tích tam giác bằng nửa đáy nhân chiều cao.
+Giờ đến mảnh vườn nghiêng. Bác đo đất vẽ một khung chữ nhật thẳng thớm vừa khít quanh vườn, rộng $4$, cao $3$. Khung thì dễ tính: $12$ ô vuông. Phần nằm trong khung mà ngoài vườn chia được thành mấy hình tam giác và hai ô vuông. Diện tích tam giác bằng nửa đáy nhân chiều cao.
 
 ![Hình 3. Khung có 12 ô vuông. Sáu mảnh nhạt cộng lại là 7, nên mảnh vườn còn 5.](figs/03-vi.svg)
 
@@ -82,11 +82,11 @@ Con số ấy không chỉ dành cho mảnh vườn. Cho một đồng cỏ sáu
 
 ![Hình 4. Đồng cỏ 6 ô vuông thành 6 mảnh như nhau, mỗi mảnh rộng 5 ô, nên diện tích mới là 30.](figs/04-vi.svg)
 
-Ô vuông nào cũng thành năm, dù nằm ở đâu. Thế nên cả cánh cổng chỉ cần một con số. Bác đo đất viết nó lên cột cổng và từ đó khỏi phải ra đo nữa. Cái ao tròn thì không ghép được từ những ô vuông nguyên vẹn. Nó cũng tuân theo con số này, và truyện 7.8 sẽ giải thích vì sao.
+Ô vuông nào cũng thành năm, dù nằm ở đâu. Thế nên cả cánh cổng chỉ cần một con số. Bác đo đất viết con số lên cột cổng và từ đó khỏi phải ra đo nữa. Cái ao tròn thì không ghép được từ những ô vuông nguyên vẹn. Vậy mà ao cũng tuân theo con số này, và truyện 7.8 sẽ giải thích vì sao.
 
 ## Mảnh vườn ở mặt sau tấm bản đồ
 
-Cánh cổng tiếp theo là một tấm gương. Nó đổi trái thành phải, ngoài ra không đụng vào gì:
+Cánh cổng tiếp theo là một tấm gương. Tấm gương đổi trái thành phải, ngoài ra không đụng vào gì:
 
 $$B=\begin{pmatrix}-1&0\\0&1\end{pmatrix},\qquad \det B=(-1)\times1-0\times0=-1$$
 
@@ -106,7 +106,7 @@ Cánh cổng thứ ba có hai cột $(1,2)$ và $(2,4)$. Cột sau gấp đôi c
 
 $$\det\begin{pmatrix}1&2\\2&4\end{pmatrix}=1\times4-2\times2=0$$
 
-Oliver hỏi cánh cổng nào biến nó trở lại thành hình vuông. Không có cánh cổng nào như thế. Hai điểm $(2,0)$ và $(0,1)$ cùng rơi vào $(2,4)$. Người đứng ở $(2,4)$ không thể biết mình đã từ đâu tới, nên cũng không biết đường mà về. Cánh cổng có định thức bằng $0$ thì không đảo ngược được.
+Oliver hỏi cánh cổng nào biến đoạn thẳng ấy trở lại thành hình vuông. Không có cánh cổng nào như thế. Hai điểm $(2,0)$ và $(0,1)$ cùng rơi vào $(2,4)$. Người đứng ở $(2,4)$ không thể biết mình đã từ đâu tới, nên cũng không biết đường mà về. Cánh cổng có định thức bằng $0$ thì không đảo ngược được.
 
 | Định thức | Cánh cổng làm gì với mảnh đất |
 |---:|---|
@@ -131,7 +131,7 @@ Ruộng thật ít khi là hình bình hành. Nhưng tam giác là nửa hình b
 
 Bác đọc tọa độ bốn góc trên bản đồ, nhân, trừ, chia đôi, thế là có diện tích. Mười một cây thước vẫn nằm nguyên trong ngăn kéo.
 
-Trong không gian cũng vậy. Ba mũi tên dựng nên một cái hộp xiêu. Xếp ba mũi tên thành ba cột của một ma trận, định thức của nó là thể tích cái hộp, cũng kèm theo dấu. Dấu bây giờ phân biệt găng tay trái với găng tay phải. Nhà kho của bác đo đất có nền rộng $4$ ô vuông và cao $1{,}5$, nên thể tích là $6$, xiêu đến đâu cũng thế. Lên bốn chiều thì không ai vẽ nổi cái hộp, nhưng định thức vẫn là thể tích của nó.
+Trong không gian cũng vậy. Ba mũi tên dựng nên một cái hộp xiêu. Xếp ba mũi tên thành ba cột của một ma trận, định thức của ma trận ấy là thể tích cái hộp, cũng kèm theo dấu. Dấu bây giờ phân biệt găng tay trái với găng tay phải. Nhà kho của bác đo đất có nền rộng $4$ ô vuông và cao $1{,}5$, nên thể tích là $6$, xiêu đến đâu cũng thế. Lên bốn chiều thì không ai vẽ nổi cái hộp, nhưng định thức vẫn là thể tích của hộp.
 
 ![Hình 8. Nhà kho xiêu, nhưng thể tích vẫn bằng diện tích nền nhân chiều cao.](figs/08-vi.svg)
 
@@ -166,7 +166,7 @@ Còn một điều làm bác băn khoăn. Mảnh vườn thì bác cắt ra từ
 >
 > **Thể tích.** Nếu ma trận $A$ cỡ $3\times3$ có các cột $\mathbf u,\mathbf v,\mathbf w$ thì $\det A=\mathbf u\cdot(\mathbf v\times\mathbf w)$, và hình hộp có ba cạnh ấy có thể tích $|\det A|$.
 
-Hai vạch trong $|ad-bc|$ là giá trị tuyệt đối: chỉ lấy độ lớn, bỏ dấu. Chữ đậm là mũi tên, tức là vector. Ở dòng cuối, $\mathbf v\times\mathbf w$ là tích có hướng: một mũi tên vuông góc với mặt đáy của hình hộp, dài đúng bằng diện tích mặt đáy. Dấu chấm là tích vô hướng, nó nhân diện tích ấy với chiều cao.
+Hai vạch trong $|ad-bc|$ là giá trị tuyệt đối: chỉ lấy độ lớn, bỏ dấu. Chữ đậm là mũi tên, tức là vector. Ở dòng cuối, $\mathbf v\times\mathbf w$ là tích có hướng: một mũi tên vuông góc với mặt đáy của hình hộp, dài đúng bằng diện tích mặt đáy. Dấu chấm là tích vô hướng, ở đây nhân diện tích ấy với chiều cao.
 
 ## Sổ tay của Alice
 
@@ -176,7 +176,7 @@ Hai vạch trong $|ad-bc|$ là giá trị tuyệt đối: chỉ lấy độ lớ
 | Độ nghiêng | Cái khung đổ bẹp quanh con mèo | Thấy vì sao biết độ dài các cạnh là chưa đủ |
 | $ad-bc$ | Khung chữ nhật bỏ đi sáu mảnh ngoài | Tính diện tích từ bốn con số |
 | Dấu | Tấm bản đồ nhìn từ mặt sau | Biết trái phải có bị đổi chỗ không |
-| Số không | Hình vuông ép thành đoạn thẳng | Biết là không có đường về |
+| Số 0 | Hình vuông ép thành đoạn thẳng | Biết là không có đường về |
 | Một nửa | Thửa ruộng cắt từ góc sang góc | Tính diện tích từ tọa độ các góc |
 
 ## Thử nghĩ xem
@@ -186,7 +186,7 @@ Hai vạch trong $|ad-bc|$ là giá trị tuyệt đối: chỉ lấy độ lớ
 3. Trong Hình 2, khung đã đổ bẹp. Vì sao chỉ nhìn khung bẹp thì không ai biết trước đó diện tích là $10$ hay $6$?
 
 ::: {.answers}
-**Lời giải.** 1. Định thức thành $1\times1-3\times2=-5$. Mảnh vườn vẫn là mảnh vườn ấy. Chỉ có điều bây giờ đi từ cạnh thứ nhất sang cạnh thứ hai phải quay sang phải. 2. Không. Cánh cổng có hai cột $(2,0)$ và $(0,\tfrac12)$ cho ra một hình chữ nhật dài và thấp, diện tích vẫn là $1$. Con số cho biết diện tích, không cho biết hình dạng. 3. Các thanh gỗ lúc nào cũng dài như nhau, mà khung bẹp thì không giữ lại dấu vết gì về chiều cao. Nhiều mảnh ruộng khác nhau cùng đổ thành một khung bẹp, nên nhìn khung bẹp không biết được nó từng là mảnh nào.
+**Lời giải.** 1. Định thức thành $1\times1-3\times2=-5$. Mảnh vườn vẫn là mảnh vườn ấy. Chỉ có điều bây giờ đi từ cạnh thứ nhất sang cạnh thứ hai phải quay sang phải. 2. Không. Cánh cổng có hai cột $(2,0)$ và $(0,\tfrac12)$ cho ra một hình chữ nhật dài và thấp, diện tích vẫn là $1$. Con số cho biết diện tích, không cho biết hình dạng. 3. Các thanh gỗ lúc nào cũng dài như nhau, mà khung bẹp thì không giữ lại dấu vết gì về chiều cao. Nhiều mảnh ruộng khác nhau cùng đổ thành một khung bẹp, nên nhìn khung bẹp thì không biết trước đó là mảnh nào.
 :::
 
 ## Ghi chú lịch sử
@@ -195,6 +195,6 @@ Hai vạch trong $|ad-bc|$ là giá trị tuyệt đối: chỉ lấy độ lớ
 
 *Nguồn: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics (D)", MacTutor.*
 
-**Thửa ruộng có một cạnh bằng không.** Đền thờ thần Horus ở Edfu, Ai Cập, có những dòng chữ khắc ghi lại các thửa ruộng mà vua Ptolemy XI ban cho các tư tế, khoảng 100 năm trước Công nguyên. Người ghi chép có một quy tắc cho ruộng bốn cạnh, và dùng luôn cho ruộng tam giác, coi cạnh thứ tư là "không". Có thửa được ghi là "không với 5, và 17 với 17". Quy tắc ấy lấy nửa tổng của mỗi cặp cạnh đối diện rồi nhân hai số với nhau, ra $42{,}5$. Diện tích đúng là khoảng $42{,}04$. Cũng như Oliver, họ chỉ dùng độ dài các cạnh.
+**Thửa ruộng thiếu mất một cạnh.** Đền thờ thần Horus ở Edfu, Ai Cập, có những dòng chữ khắc ghi lại các thửa ruộng mà vua Ptolemy XI ban cho các tư tế, khoảng 100 năm trước Công nguyên. Người ghi chép có một quy tắc cho ruộng bốn cạnh, và dùng luôn cho ruộng tam giác, coi cạnh thứ tư là "không có gì". Có thửa được ghi là "không có gì với 5, và 17 với 17". Quy tắc ấy lấy nửa tổng của mỗi cặp cạnh đối diện rồi nhân hai số với nhau, ra $42{,}5$. Diện tích đúng là khoảng $42{,}04$. Cũng như Oliver, họ chỉ dùng độ dài các cạnh.
 
 *Nguồn: J. Gow, "A Short History of Greek Mathematics", 1884, trang 130 đến 132. Hai diện tích do chúng tôi tự tính.*

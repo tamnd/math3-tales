@@ -11,13 +11,13 @@ Trên cổng thứ nhất đề số $6$, trên cổng thứ hai đề số $2$.
 
 ## Mười hai ô cỏ trên khoảnh đất tám ô
 
-Cổng thứ nhất, $A$, làm mọi vật rộng gấp đôi và dài gấp ba. Cổng thứ hai, $B$, vừa kéo dài theo một phương vừa xô lệch sang bên.
+Cổng thứ nhất, $A$, làm mọi vật rộng gấp đôi và dài gấp ba. Cổng thứ hai, $B$, vừa kéo giãn theo một phương vừa xô lệch sang bên.
 
 $$A=\begin{pmatrix}2&0\\0&3\end{pmatrix},\qquad B=\begin{pmatrix}1&1\\0&2\end{pmatrix}$$
 
-Mỗi cột cho biết một cạnh của ô vuông đơn vị đi đến đâu. Vậy ra khỏi cổng thứ nhất, tấm cỏ thành hình chữ nhật $2$ mét nhân $3$ mét, diện tích là $6$. Rồi nó đi tiếp vào cổng thứ hai.
+Mỗi cột cho biết một cạnh của ô vuông đơn vị đi đến đâu. Vậy ra khỏi cổng thứ nhất, tấm cỏ thành hình chữ nhật $2$ mét nhân $3$ mét, diện tích là $6$. Rồi tấm cỏ đi tiếp vào cổng thứ hai.
 
-Cổng chẳng bao giờ hỏi khách vừa ở đâu tới. Cổng $B$ thấy sáu ô cỏ nằm sát nhau, và nó làm với từng ô điều nó vẫn làm với mọi ô vuông: biến ô ấy thành một miếng nghiêng có diện tích $2$. Sáu miếng, mỗi miếng $2$ mét vuông, là $12$ mét vuông chứ không phải $8$.
+Cổng chẳng bao giờ hỏi khách vừa ở đâu tới. Cổng $B$ thấy sáu ô cỏ nằm sát nhau, và làm với từng ô điều vẫn làm với mọi ô vuông: biến ô ấy thành một miếng nghiêng có diện tích $2$. Sáu miếng, mỗi miếng $2$ mét vuông, là $12$ mét vuông chứ không phải $8$.
 
 ![Hình 2. Cổng thứ nhất cho ra sáu ô cỏ. Cổng thứ hai biến mỗi ô thành một miếng có diện tích 2.](figs/02-vi.svg)
 
@@ -27,7 +27,7 @@ Cổng chẳng bao giờ hỏi khách vừa ở đâu tới. Cổng $B$ thấy s
 | Sau cổng $A$ | $(2,0)$ và $(0,3)$ | 6 |
 | Sau cả cổng $B$ | $(2,0)$ và $(3,6)$ | 12 |
 
-Bác đo đất trải cỏ lên khoảnh đất vừa dọn. Cỏ phủ kín khoảnh đất. Rồi nó phủ luôn lối đi trong vườn, cái cuốc, và cái ghế dài có con mèo đang ngủ.
+Bác đo đất trải cỏ lên khoảnh đất vừa dọn. Cỏ phủ kín khoảnh đất. Rồi cỏ phủ luôn lối đi trong vườn, cái cuốc, và cái ghế dài có con mèo đang ngủ.
 
 ::: {.verse}
 **Bãi cỏ**
@@ -48,7 +48,7 @@ Bác đo đất trải cỏ lên khoảnh đất vừa dọn. Cỏ phủ kín kh
 | Bác dọn thiếu bốn rồi!"
 :::
 
-Hai cánh cổng nối nhau làm thành một cánh cổng mới, và ma trận của nó là tích của hai ma trận. Ta viết $BA$, cổng đi trước đứng bên phải, vì nó đứng cạnh mũi tên sắp bước vào: $BA\mathbf v$ nghĩa là $A$ nhận mũi tên $\mathbf v$ trước, rồi $B$ nhận kết quả.
+Hai cánh cổng nối nhau làm thành một cánh cổng mới, có ma trận là tích của hai ma trận, như ở truyện 3.2. Ta viết $BA$, cổng đi trước đứng bên phải, vì cổng ấy đứng cạnh mũi tên sắp bước vào: $BA\mathbf v$ nghĩa là $A$ nhận mũi tên $\mathbf v$ trước, rồi $B$ nhận kết quả.
 
 $$BA=\begin{pmatrix}2&3\\0&6\end{pmatrix},\qquad \det(BA)=2\times6-3\times0=12$$
 
@@ -58,9 +58,9 @@ $$\det(BA)=\det B\,\det A$$
 
 ## Khi không còn ô vuông nào để đếm
 
-Vừa rồi đếm được dễ dàng vì cổng thứ nhất để lại những ô vuông nguyên vẹn. Phần lớn các cổng để lại một mảnh nghiêng, và trong đó không có ô vuông trọn vẹn nào nữa. Alice muốn một lý do không cần đến việc đếm ô.
+Vừa rồi đếm được dễ dàng vì cổng thứ nhất để lại những ô vuông nguyên vẹn. Phần lớn các cổng để lại một mảnh nghiêng, và trong đó không có ô vuông trọn vẹn nào nữa. Cô bé Alice muốn một lý do không cần đến việc đếm ô.
 
-Hãy lấy hai cạnh $\mathbf a_1$ và $\mathbf a_2$ tùy ý, cho đi qua $B$, rồi đo mảnh đất ở phía bên kia. Mỗi cặp cạnh như thế cho một con số. Ta thử con số ấy bằng các điều luật ở truyện 7.2. Nếu một cạnh dài gấp ba thì ảnh của nó sau cổng cũng dài gấp ba, nên diện tích gấp ba. Nếu một cạnh gồm hai mũi tên nối đuôi nhau thì ảnh của nó cũng gồm hai mũi tên nối đuôi nhau, và hai diện tích cộng lại. Nếu hai cạnh trùng nhau thì hai ảnh cũng trùng nhau, và diện tích bằng $0$.
+Hãy lấy hai cạnh $\mathbf a_1$ và $\mathbf a_2$ tùy ý, cho đi qua $B$, rồi đo mảnh đất ở phía bên kia. Mỗi cặp cạnh như thế cho một con số. Ta thử con số ấy bằng các điều luật ở truyện 7.2. Nếu một cạnh dài gấp ba thì ảnh của cạnh ấy sau cổng cũng dài gấp ba, nên diện tích gấp ba. Nếu một cạnh gồm hai mũi tên nối đuôi nhau thì ảnh của cạnh ấy cũng gồm hai mũi tên nối đuôi nhau, và hai diện tích cộng lại. Nếu hai cạnh trùng nhau thì hai ảnh cũng trùng nhau, và diện tích bằng $0$.
 
 Vậy sau cổng các điều luật vẫn đúng y như trước cổng. Chỉ khác một chỗ: ô vuông đơn vị cho $\det B$ chứ không cho $1$. Ở truyện 7.2, các điều luật dẫn ta từng bước đến con số của một mảnh đất, và mãi bước cuối cùng mới dùng đến ô vuông đơn vị. Mọi bước ấy đều lặp lại được ở đây. Chỉ đến cuối, chỗ nào trước kia viết $1$ thì nay viết $\det B$, nên cả kết quả được nhân với $\det B$.
 
@@ -76,13 +76,13 @@ Bác đo đất thích một bãi cỏ bớt nghiêng hơn. Thế là cỏ đư�
 
 $$AB=\begin{pmatrix}2&2\\0&6\end{pmatrix},\qquad \det(AB)=2\times6-2\times0=12$$
 
-Bãi cỏ này có hai cạnh $(2,0)$ và $(2,6)$. Hình của nó khác, và $AB$ là một cánh cổng khác hẳn $BA$. Nhưng diện tích vẫn là $12$. Không thể khác được, vì $6\times2$ và $2\times6$ là cùng một số. Đổi thứ tự thì có thể mất hình dạng cũ, còn diện tích thì không.
+Bãi cỏ này có hai cạnh $(2,0)$ và $(2,6)$. Hình dạng thì khác, và $AB$ là một cánh cổng khác hẳn $BA$. Nhưng diện tích vẫn là $12$. Không thể khác được, vì $6\times2$ và $2\times6$ là cùng một số. Đổi thứ tự thì có thể mất hình dạng cũ, còn diện tích thì không.
 
 ![Hình 3. Hai bãi cỏ đều rộng mười hai mét vuông. Chỉ có thứ tự hai cánh cổng là khác.](figs/03-vi.svg)
 
 ## Đường về
 
-Nếu muốn lấy lại tấm cỏ vuông ban đầu thì sao? Đường quay về qua cổng $A$ gọi là $A^{-1}$, ma trận nghịch đảo. Nó thu chiều rộng còn một nửa và chiều dài còn một phần ba. Đi ra rồi trở về thì cũng như đứng yên, mà đứng yên có số $1$. Vậy theo quy tắc nhân,
+Nếu muốn lấy lại tấm cỏ vuông ban đầu thì sao? Đường quay về qua cổng $A$ gọi là $A^{-1}$, ma trận nghịch đảo của truyện 3.3. Đường về thu chiều rộng còn một nửa và chiều dài còn một phần ba. Đi ra rồi trở về thì cũng như đứng yên, mà đứng yên có số $1$. Vậy theo quy tắc nhân,
 
 $$\det(A^{-1})\,\det A=1,\qquad \det(A^{-1})=\frac{1}{\det A}=\frac16$$
 
@@ -90,9 +90,9 @@ $$\det(A^{-1})\,\det A=1,\qquad \det(A^{-1})=\frac{1}{\det A}=\frac16$$
 
 Nếu cánh cổng có số $0$ thì đường về phải có một con số nhân với $0$ mà ra $1$. Không có số nào như thế, nên không có đường về. Tấm cỏ đã bị ép thành một vạch, và nhìn cái vạch thì chẳng ai biết được tấm cỏ từng rộng bao nhiêu.
 
-Nếu con số khác $0$ thì lúc nào cũng có đường về. Khi ấy phép khử tìm được ở mỗi cột một số để làm việc, như trong truyện 7.3, và nó đi mãi cho đến khi chỉ còn ma trận đơn vị. Bước nào của nó cũng làm ngược lại được, nên cả cánh cổng cũng đi ngược lại được. Ta chỉ cần hỏi một con số: ma trận nghịch đảo tồn tại đúng khi $\det A\ne0$.
+Nếu con số khác $0$ thì lúc nào cũng có đường về. Khi ấy phép khử tìm được ở mỗi cột một số để làm việc, như trong truyện 7.3, và cứ thế đi tiếp cho đến khi chỉ còn ma trận đơn vị. Bước khử nào cũng làm ngược lại được, nên cả cánh cổng cũng đi ngược lại được. Ta chỉ cần hỏi một con số: ma trận nghịch đảo tồn tại khi và chỉ khi $\det A\ne0$.
 
-Đường về còn giải được một nỗi băn khoăn cũ của bác đo đất. Bác vẽ bản đồ theo hướng bắc, còn ông hàng xóm vẽ theo dòng sông. Với cùng một cánh cổng, hai người có tìm ra cùng một con số không? Gọi $S$ là phép chuyển từ bản đồ của ông hàng xóm sang bản đồ của bác. Ông hàng xóm có thể chuyển sang bản đồ kia, đi qua cổng, rồi trở lại bản đồ của mình. Ba con số lần lượt là $\det S$, $6$ và $1/\det S$, nhân lại được $6$. Con số ấy là của cánh cổng, không phải của bản đồ.
+Đường về còn giải được một nỗi băn khoăn cũ của bác đo đất. Bác vẽ bản đồ theo hướng bắc, còn ông hàng xóm vẽ theo dòng sông. Với cùng một cánh cổng, hai người có tìm ra con số như nhau không? Gọi $S$ là phép chuyển từ bản đồ của ông hàng xóm sang bản đồ của bác. Ông hàng xóm có thể chuyển sang bản đồ kia, đi qua cổng, rồi trở lại bản đồ của mình. Ba con số lần lượt là $\det S$, $6$ và $1/\det S$, nhân lại được $6$. Con số ấy là của cánh cổng, không phải của bản đồ.
 
 ## Một tấm gương, rồi thêm một tấm gương
 
@@ -100,7 +100,7 @@ Dấu cũng được nhân với nhau. Cánh cổng lật úp tấm cỏ, giốn
 
 ![Hình 5. Qua một tấm gương, ta thấy rễ. Qua hai tấm gương, tấm cỏ chỉ bị xoay đi.](figs/05-vi.svg)
 
-Tấm cỏ không nhất thiết phải nằm y như cũ. Trong hình, tấm gương thứ nhất (nét đứt) đứng thẳng và đổi trái thành phải. Tấm thứ hai đặt chéo, nó đổi phương ngang thành phương dọc. Cả hai gộp lại là một phần tư vòng quay. Mọi cánh cổng giữ nguyên các độ dài đều thuộc hai loại này. Chúng biến một hình vuông cạnh $1$ thành một hình vuông cạnh $1$, nên con số của chúng chỉ có thể là $1$ hoặc $-1$: phép quay có số $1$, phép soi gương có số $-1$.
+Tấm cỏ không nhất thiết phải nằm y như cũ. Trong hình, tấm gương thứ nhất (nét đứt) đứng thẳng và đổi trái thành phải. Tấm thứ hai đặt chéo và đổi phương ngang thành phương dọc. Cả hai gộp lại là một phần tư vòng quay. Trong mặt phẳng, mọi cánh cổng giữ nguyên các độ dài đều thuộc hai loại này. Chúng biến một hình vuông cạnh $1$ thành một hình vuông cạnh $1$, nên con số của chúng chỉ có thể là $1$ hoặc $-1$: phép quay có số $1$, phép soi gương có số $-1$.
 
 | Cánh cổng | Con số | Đi qua hai lần |
 |---|---:|---:|
@@ -113,19 +113,19 @@ Tấm cỏ không nhất thiết phải nằm y như cũ. Trong hình, tấm gư
 
 ## Mười lần qua cùng một cánh cổng
 
-Trong sảnh còn cánh cổng thứ ba, trông khiêm tốn, đề số $2$. Nó kéo một cạnh của tấm cỏ dài gấp đôi rồi quay tấm cỏ một phần tư vòng, để lần sau đến lượt cạnh kia được nhân đôi. Oliver tự hỏi đi qua đó mười lần thì sao. Cậu đã cẩn thận hơn trước, nhưng việc này xem ra chắc chắn: mười lần gấp đôi là hai mươi.
+Trong sảnh còn cánh cổng thứ ba, trông khiêm tốn, đề số $2$. Cổng này kéo một cạnh của tấm cỏ dài gấp đôi rồi quay tấm cỏ một phần tư vòng, để lần sau đến lượt cạnh kia được nhân đôi. Oliver tự hỏi đi qua đó mười lần thì sao. Cậu đã cẩn thận hơn trước, nhưng việc này xem ra chắc chắn: mười lần gấp đôi là hai mươi.
 
-Sau lần thứ năm, tấm cỏ rộng $32$ mét vuông, và Oliver thôi không bê nữa. Sau lần thứ tám nó rộng $256$ mét vuông, và giáo sư trèo lên bàn. Sau lần thứ mười nó nằm kín từ tường này sang tường kia. Sảnh dài $32$ mét và rộng $32$ mét.
+Sau lần thứ năm, tấm cỏ rộng $32$ mét vuông, và Oliver thôi không bê nữa. Sau lần thứ tám, tấm cỏ rộng $256$ mét vuông, và giáo sư trèo lên bàn. Sau lần thứ mười, cỏ nằm kín từ tường này sang tường kia. Sảnh dài $32$ mét và rộng $32$ mét.
 
-![Hình 6. Mỗi lần qua cổng, tấm cỏ rộng gấp đôi. Sau mười lần, nó phủ kín sảnh.](figs/06-vi.svg)
+![Hình 6. Mỗi lần qua cổng, tấm cỏ rộng gấp đôi. Sau mười lần, cỏ phủ kín sảnh.](figs/06-vi.svg)
 
-$$\det(A^{10})=(\det A)^{10},\qquad 2^{10}=1.024$$
+$$\det(A^{10})=(\det A)^{10},\qquad 2^{10}=1024$$
 
-Bác đo đất cho cỏ đi ngược lại qua cổng nghịch đảo, mỗi lần cỏ hẹp đi một nửa, nhưng trong lúc bối rối bác đếm đến hai mươi thay vì mười. Thế là thừa mười lần, và cỏ chỉ còn $1/1.024$ mét vuông. Đó là một ô vuông mỗi cạnh chừng ba xăng-ti-mét, ở giữa có một bông cúc dại.
+Bác đo đất cho cỏ đi ngược lại qua cổng nghịch đảo, mỗi lần diện tích chỉ còn một nửa, nhưng trong lúc bối rối bác đếm đến hai mươi thay vì mười. Thế là thừa mười lần, và cỏ chỉ còn $1/1024$ mét vuông. Đó là một ô vuông mỗi cạnh chừng ba xăng-ti-mét, ở giữa có một bông cúc dại.
 
 ## Cánh cửa quá hẹp
 
-Bên hông sảnh có một cánh cửa dẹt như khe hòm thư. Một khối đất cỏ dày chui vào đó thì khi ra chỉ còn là một hình vẽ trên giấy. Ma trận $C$ của nó nhận ba số đo và để lại hai. Cạnh đó là cánh cửa $D$, đưa hình vẽ trở lại không gian, với bề dày $0$.
+Bên hông sảnh có một cánh cửa dẹt như khe hòm thư. Một khối đất cỏ dày chui vào đó thì khi ra chỉ còn là một hình vẽ trên giấy. Ma trận $C$ của cánh cửa này nhận ba số đo và để lại hai. Cạnh đó là cánh cửa $D$, đưa hình vẽ trở lại không gian, với bề dày $0$.
 
 $$C=\begin{pmatrix}1&0&0\\0&1&0\end{pmatrix},\qquad D=\begin{pmatrix}1&0\\0&1\\0&0\end{pmatrix}$$
 
@@ -150,7 +150,7 @@ Bác đo đất giữ lại bãi cỏ ít nghiêng hơn. Giáo sư viết các q
 | Dáng hình dẫu khác, đất đai bằng nhau.
 | Đi ra gấp sáu, quay đầu,
 | Đem chia cho sáu, trước sau vẹn nguyên.
-| Số không đã ép bẹp liền,
+| Số 0 đã ép bẹp liền,
 | Chẳng còn lối cũ, chẳng phiền tìm chi.
 | Soi gương một lượt, ngược đi,
 | Soi thêm lượt nữa tức thì lại xuôi.
@@ -168,7 +168,7 @@ Bãi cỏ thì phải có viền. Trong kho bác đo đất có đá đỏ và �
 >
 > **Quay và soi gương.** Nếu $Q^{\mathsf T}Q=I$ thì $\det Q=1$ hoặc $\det Q=-1$.
 
-Tích $AB$ nghĩa là qua $B$ trước rồi qua $A$. Ma trận $S$ chuyển sang bản đồ khác, còn $S^{-1}$ chuyển trở lại. Dòng về $Q$ là quy tắc cho những cánh cổng giữ nguyên mọi độ dài: $Q^{\mathsf T}$ có cùng định thức với $Q$, nên $(\det Q)^2=\det I=1$.
+Tích $AB$ nghĩa là qua $B$ trước rồi qua $A$. Ma trận $S$ chuyển sang bản đồ khác, còn $S^{-1}$ chuyển trở lại. Điều kiện $Q^{\mathsf T}Q=I$ nói rằng các cột của $Q$ dài $1$ và vuông góc với nhau từng đôi một. Đó là những cánh cổng giữ nguyên mọi độ dài. Quy tắc cho chúng chứng minh rất ngắn: $Q^{\mathsf T}$ có cùng định thức với $Q$, nên $(\det Q)^2=\det I=1$.
 
 ## Sổ tay của Alice
 
@@ -177,7 +177,7 @@ Tích $AB$ nghĩa là qua $B$ trước rồi qua $A$. Ma trận $S$ chuyển san
 | Quy tắc nhân | Sáu ô cỏ, mỗi ô thành hai | Biết con số của cả một dãy cổng dài |
 | Đổi thứ tự | Hai bãi cỏ khác hình, đều rộng mười hai | So sánh $AB$ với $BA$ |
 | Nghịch đảo | Đi ra gấp sáu, trở về còn một phần sáu | Xem có đường về hay không |
-| Số không | Tấm cỏ bị ép thành một vạch | Biết là không có ma trận nghịch đảo |
+| Số 0 | Tấm cỏ bị ép thành một vạch | Biết là không có ma trận nghịch đảo |
 | Dấu | Một tấm gương thấy rễ, hai tấm gương thấy cỏ | Biết cả dãy cổng có lật úp mọi vật không |
 | Lũy thừa | Gấp đôi mười lần, cỏ kín từ tường này sang tường kia | Ước lượng một việc lặp lại nhiều lần |
 | Giới hạn | Cánh cửa khe hòm thư không có số | Chỉ dùng quy tắc cho ma trận vuông cùng cỡ |
@@ -185,7 +185,7 @@ Tích $AB$ nghĩa là qua $B$ trước rồi qua $A$. Ma trận $S$ chuyển san
 ## Thử nghĩ xem
 
 1. Hai ma trận cỡ 4 có $\det A=3$ và $\det B=-2$. Hãy tìm $\det(AB)$, $\det(A^{-1}B)$ và $\det(2A)$.
-2. Cánh cổng $C$ khác ma trận không, nhưng đi qua nó hai lần thì mũi tên nào cũng thành $\mathbf 0$. Hỏi $\det C$ bằng bao nhiêu?
+2. Ma trận của cánh cổng $C$ có ít nhất một số khác $0$, nhưng đi qua cổng hai lần thì mũi tên nào cũng thành $\mathbf 0$. Hỏi $\det C$ bằng bao nhiêu?
 3. Oliver tìm trong không gian một cánh cổng mà đi qua hai lần thì mọi mũi tên $\mathbf v$ thành $-\mathbf v$. Có cánh cổng nào như thế không? Còn trong mặt phẳng thì sao?
 
 ::: {.answers}

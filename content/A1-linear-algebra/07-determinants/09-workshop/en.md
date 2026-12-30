@@ -16,7 +16,7 @@ People write to the surveyor and order fields by number. A field is given by two
 ::: {.play #field-maker}
 ![The garden of tale 7.1, with the sides (3, 1) and (1, 2)](figs/01-en.svg)
 
-**A field to order.** The orders are the numbers $5$, $7$ and $-6$, then a field without any grass although it has two real sides, and last a field of size $1$ whose sides are both longer than $3$. On paper you need squared paper and two pencils. One player lays the two pencils from one crossing of the lines to two others. The other player says the number. Then you calculate, and the better guess gets a point.
+**A field to order.** The orders are the numbers $5$, $7$ and $-6$, then a field without any grass although it has two real sides, and last a field of size $1$ whose sides are both longer than $3$. On paper you need squared paper and two pencils. One player lays the two pencils from one crossing of the lines to two others. Then both write down a guess for the number, with its sign, and only then you calculate $ad-bc$. The closer guess gets a point. If both are equally close, both get one. If the pencils lie on one line, the number is $0$, and the turn counts like any other.
 :::
 
 The last order looks impossible, because the small square has the size $1$ and sides of length $1$. But a field may lean. Its size depends on its height above the first side, and long sides can lie so close together that hardly any height is left.

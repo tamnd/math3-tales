@@ -22,14 +22,14 @@ TEXT = {
     'vi': dict(first='cạnh thứ nhất', second='cạnh thứ hai', third='cạnh thứ ba', east='đông', north='bắc', up='cao', cart='một xe, 1 mét khối', ask='Mấy xe thóc?', area='diện tích', carts='4 xe', two='2 xe',
                row='hàng', price='dấu đổi', swap='đổi chỗ', first2='hàng 1 và 2', size='cỡ', long='số tích trong công thức dài', short='số phép tính khi khử', one='1', thousand='nghìn', million='triệu', big=['10⁹', '10¹²', '10¹⁵', '10¹⁸'],
                stairs='bậc thang', push='đẩy', times=['đẩy 1 lần', 'đẩy 2 lần', 'đẩy 3 lần'],
-               road=[('Ba cạnh', 'viết thành ba hàng'), ('Đẩy', 'để có số không'), ('Đổi chỗ', 'chỉ khi có bậc bằng 0'), ('Nhân', 'từng bậc thang'), ('Thể tích', 'tính đủ mọi giá')],
+               road=[('Ba cạnh', 'viết thành ba hàng'), ('Đẩy', 'để có số 0'), ('Đổi chỗ', 'chỉ khi có bậc bằng 0'), ('Nhân', 'từng bậc thang'), ('Thể tích', 'tính đủ mọi giá')],
                titles=['Kho thóc xiên có ba cạnh (2, 1, 1), (4, 3, 3) và (2, 2, 4), bên cạnh là chiếc xe chứa một mét khối',
                        'Mảnh ruộng có hai cạnh (2, 1) và (1, 3), rồi cạnh thứ hai đứng thẳng, rồi thành hình chữ nhật 2 nhân 2,5. Diện tích luôn bằng 5',
-                       'Ba lần đẩy biến ma trận của kho thành ma trận có số không dưới đường chéo 2, 1, 2',
+                       'Ba lần đẩy biến ma trận của kho thành ma trận có số 0 dưới đường chéo chính 2, 1, 2',
                        'Kho lúc chưa đẩy, sau một lần, sau ba lần và sau mọi lần đẩy. Cuối cùng là cái hộp thẳng 2 nhân 1 nhân 2',
                        'Kho có cạnh thứ ba (2, 2, 4) chứa 4 xe. Kho có cạnh thứ ba (1, 1, 2) chỉ chứa 2 xe',
                        'Hàng 1 và hàng 2 của ma trận thứ hai đổi chỗ và hiện ra dấu trừ. Hai lần đẩy cho bậc thang 1, 2, 2',
-                       'Các thanh cho cỡ 3, 5, 10 và 20. Công thức dài tăng từ 6 lên hơn 10 mũ 18, phép khử từ 15 lên 5.149',
+                       'Các thanh cho cỡ 3, 5, 10 và 20. Công thức dài tăng từ 6 lên hơn 10 mũ 18, phép khử từ 15 lên 5149',
                        'Năm bước: ba cạnh, đẩy, chỉ đổi chỗ khi có bậc bằng 0, nhân, thể tích']),
 }
 
@@ -80,7 +80,7 @@ def field(t, num):
     s, k = Sheet(700, 300), 46
     names = ((40, FIELD, '(2, 1)', '(1, 3)'), (285, FIELD2, '(2, 1)', f'(0, {num(2.5)})'), (515, FIELD3, '(2, 0)', f'(0, {num(2.5)})'))
     if num(2.5) == '2,5':
-        names = (names[0], (285, FIELD2, '(2; 1)', '(0; 2,5)'), (515, FIELD3, '(2; 0)', '(0; 2,5)'))
+        names = ((40, FIELD, '(2; 1)', '(1; 3)'), (285, FIELD2, '(2; 1)', '(0; 2,5)'), (515, FIELD3, '(2; 0)', '(0; 2,5)'))
     for x0, (u, v), a, b in names:
         u, v = [float(c) for c in u], [float(c) for c in v]
 
@@ -183,7 +183,7 @@ def race(t, num):
         s.text(66, y + 31, f"{t['size']} {n}" if i == 0 else str(n), at='end', bold=True, size=16)
         for value, colour, dy in ((factorial(n), ORANGE, 0), (work(n), BLUE, 25)):
             s.rect(x0, y + dy, log10(value) * k, 21, colour, opacity=.75)
-            word = f'{value:,}' if num(2.5) == '2.5' else f'{value:,}'.replace(',', '.')
+            word = f'{value:,}' if num(2.5) == '2.5' else (f'{value:,}'.replace(',', '\u00a0') if value > 9999 else str(value))
             if value > 1e15:
                 s.text(x0 + log10(value) * k - 10, y + dy + 16, word, at='end', size=15, bold=True, colour='#ffffff')
             else:
