@@ -9,7 +9,7 @@ Forty-eight bowls of soup stood on the long table, and the cook stood beside the
 
 Outside, forty-eight children were dancing on the dial with 65 stones, one child for each unit. The dance was the usual one: start on stone 1, multiply by the number on the back at each beat, throw away full rounds of 65. Stone 1 is home. The number of beats until a child is home for the first time is its **order**, and after that the child is home again at each multiple of this order. The bell should ring when all forty-eight are at home at the same beat.
 
-Oliver was sent out to see and to call when it was time. At beat 4 he saw a crowd on stone 1 and rang. Sixteen children came in, and sixteen children can empty forty-eight bowls if nobody stops them.
+Oliver was sent out to see and to call when it was time. At beat 4 he saw a crowd on stone 1 and rang. Sixteen children came in, and they emptied all forty-eight bowls.
 
 ::: {.verse}
 **The Bell at Number Four**
@@ -17,7 +17,7 @@ Oliver was sent out to see and to call when it was time. At beat 4 he saw a crow
 | He rang the bell at number four.
 | Sixteen came running through the door,
 | And sixteen children, left alone,
-| Eat forty-eight bowls to the bone.
+| Leave forty-eight bowls clean and lone.
 |
 | "Who ate my soup?" the others cried.
 | "The bell was early," he replied.
@@ -35,31 +35,35 @@ Alice went from child to child and wrote down the orders.
 |---|---:|---:|---:|---:|---:|---:|
 | Children | 1 | 3 | 2 | 12 | 6 | 24 |
 
-Nobody needs more than twelve beats, and each of the six orders divides 12. So at beat 12 the last child comes home, and all the others happen to be there too, some of them for the second or the sixth time.
+Nobody needs more than twelve beats, and each of the six orders divides 12. So at beat 12 all the children are at home, some of them for the second or the sixth time.
 
 ![Figure 1. One line for each order. A full dot means that these children are at home. At beat 12 the whole column is full, and again at beat 24.](figs/01-en.svg)
 
-The first beat at which all units are at home has a name of its own. It is called **Carmichael's function** and is written $\lambda_C(n)$, with the Greek letter lambda. So $\lambda_C(65)=12$, and $\varphi(65)=48$ is only a later stroke of the same bell, the fourth one.
+The first beat at which all units are at home has a name of its own. It is called **Carmichael's function** and is written $\lambda_C(n)$, with the Greek letter lambda and a C for Carmichael. So $\lambda_C(65)=12$, and $\varphi(65)=48$ is only a later stroke of the same bell, the fourth one.
 
 How does one find it? A bell that is right for a child of order 4 must ring at a multiple of 4, and one that is right for a child of order 6 at a multiple of 6. For all of them it must be a common multiple of all the orders, and the first such beat is their **least common multiple**. This holds on each dial.
 
 ## Is there always a child who needs it all?
 
-At 65 the bell rings for the slowest child. One could think that this is always so: wait for the slowest one and then ring. But take only two dancers on the small dial with thirteen stones. Dancer 3 is home every 3 beats, dancer 5 every 4 beats. The slower one is home at beat 4, but then the other one is just out. They meet at home only at beat 12. A group may have to wait longer than its slowest member.
+At 65 the bell rings for the slowest child. One could think that this is always so: wait for the slowest one and then ring. But take only two dancers on the small dial with thirteen stones. Dancer 3 is home every 3 beats, dancer 5 every 4 beats. The slower one is home at beat 4, but then the other one is just out. They meet at home only at beat 12.
 
-All the units together are a special group, however. If dancers 3 and 5 are among them, then their product is there as well, and $3\cdot5=15$ is dancer 2. How long does he need?
+But if all the units dance, there are more of them. If dancers 3 and 5 are among them, then their product is there as well, and $3\cdot5=15$ is dancer 2. How long does he need?
 
-Dancer 2 is home at beat $k$ if $3^k\cdot5^k\equiv1$. Suppose he is. Then he is also home at four times this beat. Dancer 5 is home at each fourth beat, so his part can be left out, and dancer 3 must be home at beat $4k$ on his own. So 3 divides $4k$, and since 3 and 4 have no common divisor, 3 divides $k$. In the same way one takes three times the beat, dancer 3 falls out, and 4 divides $3k$, so 4 divides $k$. Therefore $k$ is a multiple of 12. The product has the order 12, exactly the beat at which the two of them meet.
+Dancer 2 is home at beat $k$ if $3^k\cdot5^k\equiv1$. Suppose he is. Then he is also home at beat $4k$. At this beat dancer 5 is home too, so the factor $5^{4k}$ is 1 and can be left out, and $3^{4k}\equiv1$ remains. So dancer 3 is home at beat $4k$, and 3 divides $4k$. Since 3 and 4 have no common divisor, 3 divides $k$. In the same way one looks at beat $3k$. Dancer 3 is home then, dancer 5 must be home too, and 4 divides $k$. Therefore $k$ is a multiple of 12. The product has the order 12, exactly the beat at which the two of them meet.
 
 ![Figure 2. Dancer 3 is home every 3 beats, dancer 5 every 4 beats. Their product, dancer 2, is home only when both of them are.](figs/02-en.svg)
 
 The two orders must have no common divisor. Dancers 5 and 8 both need 4 beats, and $5\cdot8=40$ is dancer 1, who never leaves home.
 
-But this condition can always be reached. If the bell rings at beat 12, then $12=4\cdot3$, and some order brought the 4 and some order brought the 3. Take a child of order 12 and let it make three steps at once. Its new number is its cube, and it is home after 4 such jumps. So there is a child of order exactly 4, and with jumps of four one gets a child of order exactly 3. On dial 65 these are, for example, child 8 and child 16. Their product is $128$, which is child 63, and it needs all 12 beats. On each dial one collects the prime powers of the bell like this, one child for each, and multiplies them. So there is always a child for whom alone the bell must wait as long as it does, and $\lambda_C(n)$ is not only the least common multiple of the orders but also the **largest order**.
+But among all the children one can always find a suitable pair. Take the dial of 65 again. The bell rings at beat 12, and $12=4\cdot3$. The 4 must have come from the order of some child, for otherwise the least common multiple would not contain it. Child 8 is such a child, with order 4. The 3 must have come from some child too, for example from child 4, whose order is 6. The 6 has a factor 2 too many. So let child 4 take two steps at once. Its new number is $4\cdot4=16$, and child 16 is home after 3 of these jumps.
+
+Now the orders are 4 and 3, without a common divisor, and $8\cdot16=128$ is child 63. So child 63 has the order 12. It needs all the beats of the bell alone.
+
+On each dial it goes in the same way. One writes the beat of the bell as a product of powers of different primes. For each of these powers there is a child whose order contains it. If the order is $r$ times too large, the child takes $r$ steps at once. At the end one multiplies all these children. So $\lambda_C(n)$ is also the **largest order**.
 
 ## Three small dials for a large one
 
-To write down forty-eight orders is still a lot of work. It can be done more cheaply, with one foot on each small dial, as in the tale of the lock: 65 is 5 times 13, and a child on 65 stones dances with one foot on the dial of 5 and with the other on the dial of 13. The left foot has its own bell at beat 4, for on a prime dial there is always somebody who needs all the $p-1$ beats. The right foot has its bell at beat 12. The whole child is home when both feet are, so the large bell rings when both small bells ring together for the first time.
+To write down forty-eight orders is a lot of work. It is easier with one foot on each small dial, as in the tale of the lock: 65 is 5 times 13, and a child on 65 stones dances with one foot on the dial of 5 and with the other on the dial of 13. The left foot has its own bell at beat 4, for on a prime dial there is always somebody who needs all the $p-1$ beats. The right foot has its bell at beat 12. The child is home when both feet are, so the large bell rings when both small bells ring together for the first time. With three small dials one needs three feet, but the rule is the same.
 
 | Dial | Its parts | Their bells | Bell of the dial | Units |
 |---:|---|---|---:|---:|
@@ -77,7 +81,7 @@ The last line of the table made the cook unhappy. On the dial with 24 stones the
 
 ## The guest with the good papers
 
-In the evening Lennadom, the tall mistress of the school, gave a party for prime dials. At the door one had to show a paper. On a prime dial with $p$ stones all units are at home at beat $p-1$. So a guest with $n$ stones is asked if all of its units are at home at beat $n-1$.
+On the evening before the dance Lennadom had given a party for prime dials. At the door each guest had to show a paper. On a prime dial with $p$ stones all units are at home at beat $p-1$. So a guest with $n$ stones was asked if all of its units are at home at beat $n-1$.
 
 Number 15 was refused at once. Its bell rings at 4, 8, 12 and 16, and 14 is not among them. At beat 14 child 2 stood on stone 4.
 
@@ -87,7 +91,7 @@ $$560=7\cdot80.$$
 
 ![Figure 4. The paper of the number 561. Its bell rings at beat 80, and the seventh stroke falls exactly on beat 560.](figs/04-en.svg)
 
-So the paper says something true, but it does not say "prime". All primes pass this test. Not everybody who passes is a prime. With $\varphi(561)=320$ one would not have understood the case, for 320 does not divide 560. It is the smaller number, the first stroke of the bell, that shows how the guest got in.
+So the paper is true, but it does not say "prime". Each prime passes this test, and 561 passes it as well. The number $\varphi(561)=320$ does not explain this, for 320 does not divide 560. The bell explains it.
 
 ::: {.verse}
 **Six Thin Legs**
@@ -103,23 +107,25 @@ So the paper says something true, but it does not say "prime". All primes pass t
 | As any prime there in the hall.
 :::
 
-## A lock that opens at the second bell
+## A lock that opens after the second bell
 
-The early bell is also of use for locks. The cook wants to send the number of peppercorns in her soup to her sister, and nobody else may read it. The number is 2. She lets dancer 2 dance five beats on the dial of 65 and writes down only where he is then: $2^5=32$. Her sister takes 32 as a dancer and lets him dance five beats as well. That is twenty-five beats of dancer 2, and
+The bell is also of use for locks. The cook's sister wants to know how many peppercorns are in the soup, and nobody else may read the answer. The sister takes a dial with $33=3\cdot11$ stones. The small bells ring at 2 and 10, so the large one rings at beat 10. She tells everybody the dial and the number 3, but she keeps the number 7 to herself.
 
-$$25=12+12+1.$$
+The answer is 4 peppercorns. The cook lets dancer 4 dance three beats and writes down only where he is then: $4^3=64$ is stone 31. The sister takes 31 as a dancer and lets him dance seven beats. That is seven times three beats of dancer 4, and
 
-At beat 24 the bell has rung twice and he is at home, whoever he is. One beat later he stands on his own number. So the sister reads 2, and it would work for each other unit in the same way.
+$$21=10+10+1.$$
 
-![Figure 5. Five beats to lock, five times five beats to open. After two bells there is one beat left, and it shows the number.](figs/05-en.svg)
+At beat 20 the bell has rung twice and dancer 4 is at home. One beat later he stands on his own number. So the sister reads 4. Each other unit works in the same way, because at beat 20 all of them are at home.
 
-The two exponents, here 5 and 5, must be inverse to each other modulo the beat of the bell. Whoever calculates with $\varphi(65)=48$ instead finds 29 as the way back, since $5\cdot29=145=3\cdot48+1$. That opens the lock too, only with a longer walk. In real locks $n$ is the product of two very large primes $p$ and $q$. Then everybody may know $n$ and the first exponent. But the bell rings at the least common multiple of $p-1$ and $q-1$, and to know this one needs the two primes. Whoever has only $n$ hears no bell.
+![Figure 5. Three beats to lock, seven times three beats until it is open. After two bells there is one beat left, and it shows the number.](figs/05-en.svg)
+
+Everybody can lock with the 3. But one opens with the 7, and it was found with the bell: $3\cdot7$ is one more than a multiple of 10. In real locks $n$ is the product of two very large primes $p$ and $q$. The bell rings at the least common multiple of $p-1$ and $q-1$, and whoever knows $p$ and $q$ finds this beat at once. Whoever has only $n$ would first have to take it apart, and for large $n$ nobody has found a quick way to do that with ordinary computers.
 
 ## The road so far
 
 ![Figure 6. From the orders of all the children to one bell, and what the bell is good for.](figs/06-en.svg)
 
-The new soup was served at beat 12, hot. Then there was still the music to pay: one gold coin for seven musicians. Professor Abel tore a strip from the paper roll in the kitchen and began to divide 1 by 7. After six digits he stopped, looked at what remained, and it was 1 again. He put down the pencil and listened. It looked as if somebody had come home on the strip of paper. Who?
+This time the bell was rung at beat 12, and the new soup was hot. Then there was still the music to pay, one gold coin for seven musicians. Professor Abel tore a strip from the paper roll in the kitchen and began to divide 1 by 7. After six digits he stopped, looked at what remained, and it was 1 again. It looked as if somebody had come home on the strip of paper. Who?
 
 ## The mathematical secret
 
@@ -131,7 +137,7 @@ The new soup was served at beat 12, hot. Then there was still the music to pay: 
 >
 > **Product of two units.** If the orders of $a$ and $b$ have no common divisor except 1, then the order of $ab$ is the product of the two orders.
 
-The sign lcm is the least common multiple. The dial $n$ has a primitive root exactly when $\lambda_C(n)=\varphi(n)$. A composite number $n$ for which $\lambda_C(n)$ divides $n-1$ is called a **Carmichael number**, and 561 is the smallest one. Most books write $\lambda(n)$. The small C stands here because another function in this book has the same letter.
+The sign lcm is the least common multiple. The dial $n$ has a primitive root exactly when $\lambda_C(n)=\varphi(n)$. A composite number $n$ for which $\lambda_C(n)$ divides $n-1$ is called a **Carmichael number**, and 561 is the smallest one. Most books write $\lambda(n)$, but in this book another function has the same letter.
 
 ## Alice's notebook
 
@@ -155,6 +161,6 @@ The sign lcm is the least common multiple. The dial $n$ has a primitive root exa
 
 ## History notes
 
-**How many guests in an overcoat?** Robert Carmichael was an American number theorist. In 1910 he found the first number of this kind, 561, and since then such numbers carry his name. For a long time nobody knew if there are infinitely many of them or if the list ends somewhere. It was settled only in 1994, by W. R. Alford, A. Granville and C. Pomerance, and the title of their paper is the answer: "There are infinitely many Carmichael numbers". So Lennadom's rule for the door does not become safe for large numbers either. However late the evening is, there is always another guest with a true paper, a long coat and too many legs.
+**How many guests in an overcoat?** In 1885 Václav Šimerka printed a list of seven such guests: 561, 1105, 1729, 2465, 2821, 6601 and 8911. Hardly anybody noticed it. The American number theorist Robert Carmichael found 561 in 1910, was long believed to be the first, and gave the numbers their name. For a long time nobody knew if there are infinitely many of them or if the list ends somewhere. It was settled only in 1994, by W. R. Alford, A. Granville and C. Pomerance, and the title of their paper is the answer: "There are infinitely many Carmichael numbers". So Lennadom's rule for the door does not become safe for large numbers either.
 
-*Source: J. J. O'Connor and E. F. Robertson, "Robert Daniel Carmichael", MacTutor History of Mathematics Archive.*
+*Source: J. J. O'Connor and E. F. Robertson, "Robert Daniel Carmichael", MacTutor History of Mathematics Archive; F. Lemmermeyer, "Václav Šimerka: quadratic forms and factorization", arXiv 1201.0282.*

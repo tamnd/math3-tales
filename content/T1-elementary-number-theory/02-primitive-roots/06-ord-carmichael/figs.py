@@ -6,22 +6,22 @@ from sums import HOW_MANY, bell
 TEXT = {
     'en': dict(order='order {}', many='{} children', one='1 child', beat='beat', bell='bell', d3='dancer 3', d5='dancer 5', d2='dancer 2', times='3 · 5 is 2 (mod 13)', dial='dial of {}', big='dial of 105',
                paper='PAPER OF NUMBER 561', all='At beat 560 all 320 units are at home.', yes='true', prime='prime?', no='not said', below='under the coat', number='561', seven='seventh stroke',
-               lock='lock: 5 beats', open='open: 5 times 5 beats', shows='the number 2', stone='stone', send='32 is sent', home='home',
+               lock='lock: 3 beats', open='open: 7 times 3 beats', shows='the number 4', stone='stone', send='31 is sent', home='home',
                t1='Six rows of dots for the orders 1, 2, 3, 4, 6 and 12 over the beats 1 to 24. The columns 12 and 24 are full',
                t2='The beats 1 to 12 for dancer 3, dancer 5 and dancer 2. Only at beat 12 all three are at home', t3='The bells of the dials 3, 5 and 7 over twelve beats and the common bell at 12',
-               t4='A paper for the number 561 with a stamp, and a line with the seven strokes of its bell from 80 to 560', t5='Twenty-five beats in five jumps of five. The bell rings at 12 and 24, one beat is left',
+               t4='A paper for the number 561 with a stamp, and a line with the seven strokes of its bell from 80 to 560', t5='Twenty-one beats in seven jumps of three. The bell rings at 10 and 20, one beat is left',
                t6='The road of the tale in six boxes',
                road_=[('48 children', 'orders 1, 2, 3, 4, 6, 12'), ('One bell', 'least common multiple'), ('One who needs all', 'the largest order'), ('Small dials', 'one bell for each foot'),
-                      ('561', 'passes, but is not prime'), ('The lock', '25 = 12 + 12 + 1')]),
+                      ('561', 'passes, but is not prime'), ('The lock', '21 = 10 + 10 + 1')]),
     'vi': dict(order='cấp {}', many='{} em', one='1 em', beat='nhịp', bell='chuông', d3='vũ công số 3', d5='vũ công số 5', d2='vũ công số 2', times='3 · 5 là 2 (mod 13)', dial='mặt số {}',
                big='mặt số 105', paper='GIẤY CỦA SỐ 561', all='Vào nhịp 560, cả 320 phần tử khả nghịch ở nhà.', yes='đúng', prime='nguyên tố?', no='không nói', below='dưới áo choàng', number='561',
-               seven='lần rung thứ bảy', lock='khóa: 5 nhịp', open='mở: 5 lần 5 nhịp', shows='con số 2', stone='phiến', send='gửi đi số 32', home='nhà',
+               seven='lần rung thứ bảy', lock='khóa: 3 nhịp', open='mở: 7 lần 3 nhịp', shows='con số 4', stone='phiến', send='gửi đi số 31', home='nhà',
                t1='Sáu dòng chấm cho các cấp 1, 2, 3, 4, 6 và 12, từ nhịp 1 đến nhịp 24. Cột 12 và cột 24 đặc cả',
                t2='Các nhịp từ 1 đến 12 của vũ công số 3, số 5 và số 2. Chỉ ở nhịp 12 cả ba cùng ở nhà', t3='Chuông của các mặt số 3, 5 và 7 trong mười hai nhịp, và chuông chung ở nhịp 12',
-               t4='Tờ giấy của số 561 có đóng dấu, và một vạch ghi bảy lần rung chuông từ 80 đến 560', t5='Hai mươi lăm nhịp chia thành năm bước nhảy, mỗi bước năm nhịp. Chuông rung ở nhịp 12 và 24, còn thừa một nhịp',
+               t4='Tờ giấy của số 561 có đóng dấu, và một vạch ghi bảy lần rung chuông từ 80 đến 560', t5='Hai mươi mốt nhịp chia thành bảy bước nhảy, mỗi bước ba nhịp. Chuông rung ở nhịp 10 và 20, còn thừa một nhịp',
                t6='Con đường của câu chuyện trong sáu ô',
-               road_=[('48 em nhỏ', 'cấp 1, 2, 3, 4, 6, 12'), ('Một hồi chuông', 'bội chung nhỏ nhất'), ('Một em cần đủ', 'cấp lớn nhất'), ('Mặt số nhỏ', 'mỗi chân một chuông'),
-                      ('561', 'qua cửa, không nguyên tố'), ('Ổ khóa', '25 = 12 + 12 + 1')]),
+               road_=[('48 em nhỏ', 'cấp 1, 2, 3, 4, 6, 12'), ('Một hồi chuông', 'bội chung nhỏ nhất'), ('Một em lâu nhất', 'cấp lớn nhất'), ('Mặt số nhỏ', 'mỗi chân một chuông'),
+                      ('561', 'vào được, vẫn là hợp số'), ('Ổ khóa', '21 = 10 + 10 + 1')]),
 }
 GOLD = '#e2a72e'
 
@@ -133,23 +133,23 @@ def fifth(t, num):
     s = Sheet(700, 226)
 
     def at(beat):
-        return 36 + 25 * beat
+        return 36 + 29.5 * beat
     y = 130
-    s.line(at(0), y, at(25), y, GREY, 2)
-    for beat in range(26):
-        s.dot(at(beat), y, PALE if beat % 5 else BLUE, 5 if beat % 5 else 8)
-    for k in range(5):
-        a, b = at(5 * k), at(5 * k + 5)
+    s.line(at(0), y, at(21), y, GREY, 2)
+    for beat in range(22):
+        s.dot(at(beat), y, PALE if beat % 3 else BLUE, 5 if beat % 3 else 8)
+    for k in range(7):
+        a, b = at(3 * k), at(3 * k + 3)
         s.path(f'M{a} {y - 10}Q{(a + b) / 2} {y - 66} {b} {y - 10}', stroke=ORANGE if k == 0 else BLUE, width=3)
-    s.text((at(0) + at(5)) / 2, 62, t['lock'], '#a8520a', bold=True, size=15)
-    s.text((at(5) + at(25)) / 2, 62, t['open'], BLUE, bold=True, size=15)
-    for beat, label in ((0, t['home']), (5, t['send']), (25, t['shows'])):
-        s.text(at(beat) if beat < 25 else 692, 214, label, at='start' if beat == 0 else 'end' if beat == 25 else 'middle', size=15, bold=beat == 25)
-    for beat in (12, 24):
+    s.text((at(0) + at(3)) / 2 + 6, 62, t['lock'], '#a8520a', bold=True, size=15)
+    s.text((at(0) + at(21)) / 2, 30, t['open'], BLUE, bold=True, size=15)
+    for beat, label in ((0, t['home']), (3, t['send']), (21, t['shows'])):
+        s.text(at(beat) if beat < 21 else 692, 214, label, at='middle' if beat < 21 else 'end', size=15, bold=beat == 21)
+    for beat in (10, 20):
         ring_bell(s, at(beat), y + 28, .95)
-        s.text(at(beat) - (8 if beat == 24 else 0), 190, beat, bold=True, size=15)
-    for beat in (0, 5, 25):
-        s.text(at(beat) + (6 if beat == 25 else 0), 190 if beat != 25 else 158, beat, bold=True, size=15)
+        s.text(at(beat), 190, beat, bold=True, size=15)
+    for beat in (0, 3, 21):
+        s.text(at(beat) + (6 if beat == 21 else 0), 190, beat, bold=True, size=15)
     return s
 
 

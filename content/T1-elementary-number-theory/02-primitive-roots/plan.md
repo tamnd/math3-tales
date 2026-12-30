@@ -36,7 +36,7 @@ The dance is the same in each tale. A dancer has one number on the back. The dan
 | 2.6 | It is the least common multiple of the orders, and one child needs it alone | One must wait longer than the slowest child | Two dancers whose ways have no common divisor |
 | 2.6 | It is calculated from the prime powers | One must dance to find it | Three small dials for a large one |
 | 2.6 | 561 passes the test of Fermat for each unit | A number that passes is prime | The guest with the false papers |
-| 2.6 | The exponents of a lock need only be inverse modulo λ | One needs φ | A lock on the dial of sixty-five |
+| 2.6 | The exponents of a lock multiply to one more than a multiple of λ | One needs φ | A lock on the dial of thirty-three |
 | 2.7 | The remainders of the division 1 : n are the way of dancer 10 | The digits have no rule | A bill for seven musicians on a roll of paper |
 | 2.7 | The period of 1/n is the order of 10 modulo n, if n has no factor 2 or 5 | A large denominator has a long period | 1/7, 1/13, 1/11, 1/37 and 1/101 |
 | 2.7 | A factor 2 or 5 gives a tail | Each fraction starts its ring at once | 1/12 and the road with a tail |

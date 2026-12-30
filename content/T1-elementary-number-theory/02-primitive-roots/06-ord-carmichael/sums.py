@@ -43,7 +43,7 @@ if __name__ == '__main__':
     assert home[4] == 16 and home[6] == 12 and home[12] == 48 and [b for b in home if home[b] == 48] == [12, 24, 36, 48]
     # two dancers with ways of 3 and 4 beats on the dial of thirteen
     assert order(3, 13) == 3 and order(5, 13) == 4 == order(8, 13) and 3 * 5 == 15 and order(2, 13) == 12 and 5 * 8 == 40 == 3 * 13 + 1
-    assert (order(16, 65), order(8, 65), 16 * 8 % 65, order(63, 65)) == (3, 4, 63, 12) and order(3, 65) == 12
+    assert (order(16, 65), order(8, 65), 16 * 8 % 65, order(63, 65)) == (3, 4, 63, 12) and order(3, 65) == 12 and order(4, 65) == 6 and 8 * 16 == 128
     for n in range(3, 80):
         for a in units(n):
             for b in units(n):
@@ -63,8 +63,8 @@ if __name__ == '__main__':
     low = [n for n in range(4, 1200) if not prime(n) and (n - 1) % bell(n) == 0]
     assert low == [561, 1105]
     # the lock
-    assert 5 * 5 == 25 == 2 * 12 + 1 and 5 * 29 == 145 == 3 * 48 + 1 and 2 ** 5 == 32 and 32 ** 5 % 65 == 2 == 32 ** 29 % 65
-    assert all(pow(m, 25, 65) == m for m in range(65))
+    assert bell(33) == 10 == lcm(bell(3), bell(11)) and 3 * 7 == 21 == 2 * 10 + 1 and 4 ** 3 == 64 == 33 + 31 and 31 ** 7 % 33 == 4
+    assert all(pow(m, 21, 33) == m for m in range(33)) and all(pow(m, 20, 33) == 1 for m in units(33))
     # the questions
     assert 1001 == 7 * 11 * 13 and lcm(6, 10, 12) == 60 == bell(1001) and phi(1001) == 720 and order(2, 15) == 4
     assert parts(1105) == [5, 13, 17] and lcm(4, 12, 16) == 48 and 1104 == 23 * 48
