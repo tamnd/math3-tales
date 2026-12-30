@@ -143,7 +143,7 @@ Tối đến, bà bếp ngồi đếm bát. Một người cần một bước, 
 >
 > **Đồng hồ đếm bước.** Nếu $d=\operatorname{ord}_n(a)$ thì
 >
-> $$a^m\equiv1\pmod n\iff d\mid m,\qquad a^i\equiv a^j\pmod n\iff i\equiv j\pmod d.$$
+> $$\begin{gathered}a^m\equiv1\pmod n\iff d\mid m,\\a^i\equiv a^j\pmod n\iff i\equiv j\pmod d.\end{gathered}$$
 >
 > **Các vòng bằng nhau.** Cấp của $a$ là ước của $\varphi(n)$, số phần tử khả nghịch modulo $n$. Do đó $a^{\varphi(n)}\equiv1\pmod n$ với mọi phần tử khả nghịch $a$.
 >
