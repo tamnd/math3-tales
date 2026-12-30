@@ -44,6 +44,12 @@ if __name__ == '__main__':
     assert 2 ** 2 == 1 + 3 and 2 ** 6 == 1 + 9 * 7 and 2 ** 18 == 262144 == 1 + 27 * 9709 and 9709 % 3
     assert [order(2, 3 ** k) for k in (1, 2, 3, 4)] == [2, 6, 18, 54] == [phi(3 ** k) for k in (1, 2, 3, 4)]
     assert all((1 + 3 * u) ** 3 == 1 + 9 * u + 27 * u * u + 27 * u ** 3 for u in range(20))
+    assert 4 ** 3 == 64 and 7 ** 3 == 343 == 1 + 9 * 38 and 38 % 3 and phi(9) == 6 and phi(27) == 18
+    assert all(1 + 25 * u + 250 * u ** 2 + 1250 * u ** 3 + 3125 * u ** 4 + 3125 * u ** 5 == (1 + 5 * u) ** 5 for u in range(20))
+    assert 250 % 125 == 1250 % 125 == 3125 % 125 == 0
+    assert [sum(n % d == 0 for d in range(1, n + 1)) for n in (18, 12, 8)] == [6, 6, 4]
+    assert all((n - a) * (n - b) % n == 1 and a != n - a for n in range(3, 60) for a in units(n) for b in units(n) if a * b % n == 1)
+    assert all((pow(g + p, p - 1, p * p) - pow(g, p - 1, p * p) - (p - 1) * g ** (p - 2) * p) % (p * p) == 0 for p in (3, 5, 7, 11) for g in range(1, p))
     assert all((1 + 2 * u) ** 2 == 1 + 4 * u * (u + 1) and u * (u + 1) % 2 == 0 for u in range(50))
     assert all(comb(p, i) % p == 0 for p in (3, 5, 7, 11, 13) for i in range(1, p)) and [comb(5, i) for i in range(1, 5)] == [5, 10, 10, 5]
     assert [longest(2 ** k) for k in range(1, 8)] == [1, 2, 2, 4, 8, 16, 32] and [phi(2 ** k) for k in range(1, 8)] == [1, 2, 4, 8, 16, 32, 64]

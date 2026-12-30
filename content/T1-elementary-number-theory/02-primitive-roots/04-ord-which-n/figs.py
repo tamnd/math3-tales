@@ -12,22 +12,22 @@ STEEL = '#aab4bd'
 TEXT = {
     'en': dict(left='units of 8', right='clock with 4 hours', empty='empty', key='does not turn', way='longest way', units='units', turns='turns', stays='refused', beat='beat',
                lfoot='left foot, dial of 3', rfoot='right foot, dial of 5', both='both home', three='the tower of 3', two='the tower of 2', needed='white: missing beats',
-               five='powers of 5', other='the other side of 0', legend='longest way / units',
+               five='powers of 5', other='in the mirror', legend='longest way / units',
                t1='A lock with two plates. On the left the units 1, 3, 5, 7 and the way of dancer 3, on the right a clock with four hours, two of them empty',
                t2='The dials from 2 to 20 as tiles with the longest order and the number of units. Refused are 8, 12, 15, 16 and 20', t3='Dancer 2 on the dials of three and of five at the beats 0 to 4',
                t4='Two towers of dials. In each floor a bar for the longest way and a bar for the number of units', t5='The dial of sixteen with the powers of 5 in blue and their negatives in orange',
                t6='The road of the tale in six boxes',
-               road_=[('The lock', 'order = φ(n)?'), ('Two parts > 2', 'home at half-time: no'), ('A part 2', 'does no harm: yes'), ('Tower of 3', 'one floor each time: yes'),
-                      ('Tower of 2', 'one floor too many: no'), ('What remains', '2, 4, a power, twice it')]),
-    'vi': dict(left='phần tử khả nghịch của 8', right='đồng hồ 4 giờ', empty='trống', key='không xoay', way='đường dài nhất', units='phần tử khả nghịch', turns='xoay', stays='từ chối', beat='nhịp',
+               road_=[('The lock', 'order = φ(n)?'), ('Two parts > 2', 'home at half-time: no'), ('A part 2', 'does no harm: yes'), ('Tower of 3', 'floor by floor: yes'),
+                      ('Tower of 2', 'passes a floor: no'), ('What remains', '2, 4, power, twice it')]),
+    'vi': dict(left='phần tử khả nghịch của mặt số 8', right='đồng hồ 4 giờ', empty='trống', key='không xoay', way='đường dài nhất', units='phần tử khả nghịch', turns='xoay', stays='từ chối', beat='nhịp',
                lfoot='chân trái, mặt số 3', rfoot='chân phải, mặt số 5', both='cùng ở nhà', three='tháp của số 3', two='tháp của số 2', needed='trắng: số nhịp còn thiếu',
-               five='lũy thừa của 5', other='phía bên kia phiến 0', legend='đường dài nhất / số phần tử khả nghịch',
+               five='lũy thừa của 5', other='hình trong gương', legend='đường dài nhất / số phần tử khả nghịch',
                t1='Ổ khóa có hai chiếc đĩa. Bên trái là 1, 3, 5, 7 với đường đi của vũ công số 3, bên phải là đồng hồ bốn giờ, hai giờ bỏ trống',
                t2='Các mặt số từ 2 đến 20, mỗi ô ghi cấp lớn nhất và số phần tử khả nghịch. Bị từ chối là 8, 12, 15, 16 và 20', t3='Vũ công số 2 trên mặt số ba phiến và mặt số năm phiến, từ nhịp 0 đến nhịp 4',
                t4='Hai ngọn tháp mặt số. Mỗi tầng có một thanh cho đường đi dài nhất và một thanh cho số phần tử khả nghịch', t5='Mặt số mười sáu với các lũy thừa của 5 màu xanh và các số đối màu cam',
                t6='Con đường của câu chuyện trong sáu ô',
-               road_=[('Ổ khóa', 'cấp = φ(n)?'), ('Hai phần > 2', 'về ở nửa chừng: không'), ('Có phần 2', 'chẳng phiền ai: xoay'), ('Tháp của số 3', 'mỗi lần một tầng: xoay'),
-                      ('Tháp của số 2', 'vượt một tầng: không'), ('Còn lại', '2, 4, lũy thừa, gấp đôi')]),
+               road_=[('Ổ khóa', 'cấp = φ(n)?'), ('Hai phần > 2', 'về nhà quá sớm: không xoay'), ('Có phần 2', 'luôn ở nhà: xoay'), ('Tháp của số 3', 'mỗi lần một tầng: xoay'),
+                      ('Tháp của số 2', 'vượt một tầng: không xoay'), ('Còn lại', '2, 4, lũy thừa, hai lần nó')]),
 }
 
 
@@ -89,7 +89,7 @@ def third(t, num):
                 s.arrow(cx + 25, y + 6, cx + 80, y + 6, GREY, 2)
     for k in range(5):
         s.text(230 + 105 * k, 285, f'{t["beat"]} {k}', size=15)
-    s.rect(606, 58, 88, 192, 'none', ORANGE, 3, 14)
+    s.rect(601, 58, 98, 192, 'none', ORANGE, 3, 14)
     s.text(650, 154, t['both'], ORANGE, size=14, bold=True)
     return s
 
