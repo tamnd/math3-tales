@@ -11,7 +11,7 @@ The book that the ferry office had sent to the first landing had a first page bu
 
 ## The fractions behave well
 
-They began with the passengers at the fractions, and there the first trouble was waiting. Who comes first? The one at $0$, that is clear. And who is next? There is no next one, because between two fractions there is always another. Whoever goes along the rope from left to right does not even get to line $2$.
+They began with the passengers at the fractions, and there the first trouble was waiting. Who comes first? The one at $0$, that is clear. And who is next? Is it the one at $\frac1{100}$? But $\frac1{200}$ comes before him, and $\frac1{400}$ before that one. Between $0$ and any fraction there is always another. So there is no next one, and whoever goes along the rope from left to right does not even get to line $2$.
 
 But nobody had said that the book must follow the rope. Alice went by the denominators. First come $0$ and $1$, then the halves, the thirds, the quarters. A passenger who is already in the book, as $\frac24$ is under the name $\frac12$, is not entered again.
 
@@ -27,7 +27,7 @@ An endless book is also very obliging. If somebody was forgotten, all others mov
 
 ## The inspector
 
-Alice did not trust the plan. But how does one show that a book without a last page is not complete? She could not look through it. So she turned the matter round. "Suppose that you are finished," she said. "There is your book, and each line is filled. You read it to me, line by line. I look for somebody who is not in it."
+In doubtful cases the ferry office sends an inspector. None was to be had at such short notice, so Alice took the post herself, for she did not trust the plan. But how does one show that a book without a last page is not complete? She could not look through it. So she turned the matter round. "Suppose that you are finished," she said. "There is your book, and each line is filled. You read it to me, line by line. I look for somebody who is not in it."
 
 For that she needed no list of her own, but a box: a piece of the rope with both ends belonging to it. It starts as the whole piece from $0$ to $1$. She cuts it into three equal parts, the thirds, each with its ends. Oliver reads out a place. Then she keeps a third in which this place does not lie, and throws the other two away.
 
@@ -79,7 +79,7 @@ She started again with the whole piece. The new line $1$ sent her into another t
 | And one man is standing there, hat in his hand.
 :::
 
-It is not that Oliver works badly, and it is not a matter of patience. The order of the moves is what decides. First comes the whole book, whichever it is, with all its lines. Then Alice names one passenger who is not in it. She does not claim that this one can never be on a list. He can. But any list has somebody of its own that it has missed.
+Oliver works well, and he has patience. But look at the order of the moves. First comes the whole book, whichever it is, with all its lines. Then Alice names one passenger who is not in it. This one can be entered, but then it is another book, and that book has missed somebody else. No book has them all.
 
 So the places between $0$ and $1$ cannot be put in a list. They are **uncountable**. This is another kind of "endless" than that of the fractions. Those have room in the book.
 
@@ -87,11 +87,11 @@ So the places between $0$ and $1$ cannot be put in a list. They are **uncountabl
 
 Now Alice became suspicious of herself. Did she not prove too much? She could have the list of the fractions read to her, too, and would find somebody who is not on it. But the list of the fractions is complete.
 
-![Figure 4. The boxes that avoid the list of all fractions. They close in on a place at which there is no fraction.](figs/04-en.svg)
+![Figure 4. The first four boxes that avoid the list of all fractions. The boxes close in on a place at which there is no fraction.](figs/04-en.svg)
 
 Both are right. The place that she finds is then no fraction. The boxes exist on a line of fractions as well, only there is nothing in all of them. That a passenger really stands at the end is the work of the twelfth rule, and nobody else can do it.
 
-It also matters that she cuts into three. With two halves she would have been stuck at once if Oliver had read out $0.5$, for this place lies in both halves. Leaving out the ends does not help either. Boxes without ends can close in on nothing.
+It also matters that she cuts into three. With two halves she would have been stuck at once if Oliver had read out $0.5$, for this place lies in both halves. Leaving out the ends does not help either. Boxes without ends can close in on nothing, as Oliver's pea has shown.
 
 ## The same with digits
 
@@ -107,15 +107,17 @@ Fenoth had been listening while she cleaned the lamp. She does not care for thir
 
 ![Figure 5. The digits on the diagonal, and a row of digits that differs from each line in one place.](figs/05-en.svg)
 
-One takes the first digit of line $1$, the second of line $2$, the third of line $3$, and changes each: a $5$ becomes a $4$, and anything else becomes a $5$. This gives $0.54554\ldots$ It is not on line $1$, for its first digit is different. It is not on line $2$, for its second is different. This is called the **diagonal argument**. One has to be careful at one point only: some places have two addresses, as $1=0.999\ldots$ does. This happens only with rows that end in nothing but $0$ or nothing but $9$. The new row has only fours and fives, and so it has only one address.
+One takes the first digit of line $1$, the second of line $2$, the third of line $3$, and changes each: a $5$ becomes a $4$, and anything else becomes a $5$. This gives $0.54554\ldots$ It is not on line $1$, for its first digit is different. It is not on line $2$, for its second is different. This is called the **diagonal argument**. One has to be careful at one point only: some places have two addresses, as $1=0.999\ldots$ does. When does this happen? A place gets a second address only if at some step it lies on the border of two boxes, so that one may choose. Whoever takes the box on the right has the place at its left end, and from then on the digits are all $0$. Whoever takes the box on the left has it at the right end, and then they are all $9$. The new row has only fours and fives, and so it has only one address.
 
 ## Who are the others?
 
 The fractions fit in a book. If the places without a fraction fitted in a second book, one could merge the two, line by line in turn, and would have all of them in one. This cannot be. So most of the passengers stand where there is no fraction. $\sqrt2-1$ is one of them, and it has endless company.
 
-It goes further. A computer program is a text of finitely many letters. All such texts can be listed: first the ones with one letter, then those with two, and so on, and within each length by the alphabet. So the programs fit in a book, and with them all places whose digits some program can print. The rest do not. For most of the places there is no program, no formula and no recipe that gives the digits. A computer can calculate as many digits of $\pi$ as you like, but $\pi$ is one of the few that are so kind.
+Perhaps they are all roots? No, for the roots of the fractions fit in a book as well. To name such a root one needs three whole numbers: for $\sqrt[n]{p/q}$ these are $n$, $p$ and $q$. Take first those whose sum is $3$, then those whose sum is $4$, and so on. For each sum there are only finitely many, so each root has its turn at some time.
 
-![Figure 6. What has room in a book: fractions, roots, places with a program. All the places together do not.](figs/06-en.svg)
+There is a still thicker book. A place can also be given by a recipe for its digits, and a recipe that a machine can follow is a computer program. A program is a text of finitely many letters. All such texts can be listed: first the ones with one letter, then those with two, and so on, and within each length by the alphabet. So the programs fit in a book, and with them all places whose digits some program can print. The rest do not. For most of the places there is no program, no formula and no recipe that gives the digits. A computer can calculate as many digits of $\pi$ as you like, but $\pi$ is one of the exceptions.
+
+![Figure 6. What has room in a book: fractions, roots, places whose digits a program can print. All the places together do not.](figs/06-en.svg)
 
 ## The road so far
 
@@ -133,16 +135,16 @@ Fenoth sent the book back to the office, empty, with a polite letter. She wrote 
 |
 | You'd like to have a line for all.
 | The rope is short, the book not small,
-| But read me any book you've got:
-| I'll name you one who's in it not.
+| But read me any book right through:
+| I'll find you one it never knew.
 |
 | His name is long. It has no end.
 | He's not the sort of man you'd send
-| A bill to. Close the office door.
-| He's paid. He is on board. And more.
+| A bill to. Kindly close the case.
+| He's paid his fare. He has a place.
 :::
 
-That evening Oliver looked at the rope for a long time. Most of its places had no name and no recipe. Nobody had ever pointed at one of them and nobody ever would. "How did the rope makers put them in?" he asked. It is a fair question. Somebody must have made all these places, out of something. Out of what?
+That evening Oliver sat by the crate and looked at the new rope for a long time. For most of its places there is no recipe, so nobody will ever write down for one of them which place it is. "How did the rope makers put them in?" he asked. It is a fair question. Somebody must have made all these places, out of something. Out of what? He wrote to the makers the same evening.
 
 ## The mathematical secret
 
@@ -170,7 +172,7 @@ The box $I_n$ has the length $\frac1{3^n}$, which falls below each number above 
 | Thirds | A box that gets out of the way of each passenger | Find somebody who is not listed |
 | First the list, then $y$ | The voice from the crowd | Understand why adding does not help |
 | Diagonal | A finger from the upper left to the lower right | The same proof for rows of digits |
-| Uncountable | Places without a recipe | Know that names run out before numbers do |
+| Uncountable | Places without a recipe | Know that most numbers have no program |
 
 ## Think about it
 
@@ -184,6 +186,6 @@ The box $I_n$ has the length $\frac1{3^n}$, which falls below each number above 
 
 ## History notes
 
-**What the title did not say.** In 1873 Georg Cantor showed that the fractions can be listed. By December of the same year he had proved that the real numbers cannot. The proof appeared in 1874, in a paper with a title about the "algebraic numbers". These are the roots of equations with whole numbers in them, such as $x^2=2$. They, too, can be listed, as Cantor showed. So almost all numbers are not even roots of such equations. The diagonal argument is a second proof, which he found many years later. Exactly the same turn, applied to a list of all computer programs, was used by Alan Turing in 1936, when he wrote about the numbers that a machine can print.
+**What the title did not say.** In 1873 Georg Cantor showed that the fractions can be listed. By December of the same year he had proved that the real numbers cannot. The proof appeared in 1874, in a paper with a title about the "algebraic numbers". These are the roots of equations with whole numbers in them, such as $x^2=2$. They, too, can be listed, as Cantor showed. So almost all numbers are not even roots of such equations. The diagonal argument is a second proof, which he found many years later. In 1936 Alan Turing wrote about the numbers whose digits a machine can print. He, too, worked with a list and its diagonal, this time a list of machines.
 
 *Source: J. J. O'Connor and E. F. Robertson, "Georg Cantor" and "The real numbers: Attempts to understand", MacTutor History of Mathematics Archive.*

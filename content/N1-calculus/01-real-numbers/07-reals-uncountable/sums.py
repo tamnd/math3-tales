@@ -46,4 +46,7 @@ if __name__ == '__main__':
     assert diagonal(PAGE) == '54554'
     roots = (2.718281828 / 10, 2 ** .5 / 4, 3.14159265 - 3, .5, 3 ** -.5)
     assert [f'{int(v * 10 ** 5):05d}' for v in roots] == PAGE
+    # the roots by the sum of their three numbers: for each sum there are finitely many, and the first is the root of 1
+    by_sum = [[(n, p, q) for n in range(1, k) for p in range(1, k) for q in range(1, k) if n + p + q == k] for k in range(3, 9)]
+    assert by_sum[0] == [(1, 1, 1)] and [len(r) for r in by_sum] == [1, 3, 6, 10, 15, 21]
     print('ok')

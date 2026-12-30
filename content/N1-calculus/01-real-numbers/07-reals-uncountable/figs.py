@@ -11,8 +11,8 @@ GREEN, WOOD, DARK = '#6c8a4a', '#e2c79c', '#8a5a2b'
 
 TEXT = {
     'en': dict(
-        parts='denominator', line='line', nobody='on no line', read='line', only='only fractions', full='all places', none='nobody here', here='passenger y',
-        new='new row', frac='fractions', roots='roots', prog='places with a program', every='all places between 0 and 1', book='fits in a book', no='fits in no book',
+        parts='denominator', line='line', nobody='on no line', read='line', box='box', only='only fractions', full='all places', none='nobody here', here='passenger y',
+        new='new row', frac='fractions', roots='roots', prog='digits printed by a program', every='all places between 0 and 1', book='fits in a book', no='fits in no book',
         steps=[('A list', 'the fractions have lines'), ('One is missing?', 'all others move on'), ('Three thirds', 'one of them is free'),
                ('y in all boxes', 'y is on no line'), ('Put him in', 'then another is missing'), ('Uncountable', 'more places than recipes')],
         titles=['The fractions from 0 to 1 in rows by their denominators, each with the number of its line',
@@ -23,16 +23,16 @@ TEXT = {
                 'A book with the fractions, the roots and the places with a program, in a field of all places',
                 'The steps of the tale in six boxes']),
     'vi': dict(
-        parts='mẫu số', line='dòng', nobody='không ở dòng nào', read='dòng', only='chỉ có phân số', full='mọi chỗ', none='không có ai', here='người khách y',
-        new='hàng mới', frac='phân số', roots='căn', prog='các chỗ có chương trình', every='mọi chỗ giữa 0 và 1', book='vừa một cuốn sổ', no='không sổ nào vừa',
+        parts='mẫu số', line='dòng', nobody='không ở dòng nào', read='dòng', box='hộp', only='chỉ có phân số', full='mọi điểm', none='không có ai', here='người khách y',
+        new='hàng mới', frac='phân số', roots='căn', prog='số có chương trình tính', every='mọi số giữa 0 và 1', book='vừa một cuốn sổ', no='không sổ nào vừa',
         steps=[('Một danh sách', 'phân số nào cũng có dòng'), ('Thiếu một người?', 'mọi người lùi xuống'), ('Chia ba', 'luôn có một phần trống'),
-               ('y trong mọi hộp', 'y không ở dòng nào'), ('Ghi thêm vào', 'thì lại thiếu người khác'), ('Không đếm được', 'chỗ nhiều hơn cách tính')],
+               ('y trong mọi hộp', 'y không ở dòng nào'), ('Ghi thêm vào', 'thì lại thiếu người khác'), ('Không đếm được', 'số nhiều hơn cách tính')],
         titles=['Các phân số từ 0 đến 1 xếp thành hàng theo mẫu số, mỗi phân số có số dòng của nó',
-                'Bốn hàng chia ba, với chỗ được đọc và phần được giữ lại',
-                'Những hộp ngắn dần, mỗi hộp có một người khách ở ngoài, và chỗ y nằm trong tất cả',
+                'Bốn hàng chia ba, với số được đọc và phần được giữ lại',
+                'Những hộp ngắn dần, mỗi hộp có một người khách ở ngoài, và điểm y nằm trong tất cả',
                 'Cùng những hộp ấy trên đường thẳng chỉ có phân số, không ai ở trong tất cả, và trên đường thẳng đủ, có một người',
                 'Năm hàng chữ số với đường chéo được đánh dấu, và hàng mới ở dưới',
-                'Cuốn sổ chứa phân số, căn và các chỗ có chương trình, trong một cánh đồng gồm mọi chỗ',
+                'Cuốn sổ chứa phân số, căn và các số có chương trình tính, trong một cánh đồng gồm mọi số',
                 'Sáu ô ghi lại các bước của câu chuyện']),
 }
 
@@ -116,17 +116,18 @@ def dropped(t, num):
 
 
 def gap(t, num):
-    s = Sheet(700, 268)
+    s = Sheet(700, 316)
 
     def at(v):
         return 190 + (float(v) - 1 / 3) * 1450
     rows = thirds(fractions(9))
     end = float(thirds(fractions(400))[-1][1])
-    for top, words, fine in ((34, t['only'], False), (158, t['full'], True)):
-        s.text(26, top + 53, words, at='start', bold=True)
+    for top, words, fine in ((30, t['only'], False), (182, t['full'], True)):
+        s.text(26, top + 79, words, at='start', bold=True)
         for i, (_, a, b) in enumerate(rows[:4]):
-            s.rect(at(a), top - 14 + i * 12, at(b) - at(a), 10, WOOD, DARK, 1.2)
-        y = top + 48
+            s.rect(at(a), top - 14 + i * 20, at(b) - at(a), 14, WOOD, DARK, 1.2)
+            s.text(at(a) - 10, top - 2 + i * 20, f"{t['box']} {i + 1}", at='end', size=14)
+        y = top + 74
         s.line(at(1 / 3), y, at(2 / 3), y, BLUE, 3.5, '' if fine else '2 5')
         if fine:
             s.dot(at(end), y, GREEN, 7)
