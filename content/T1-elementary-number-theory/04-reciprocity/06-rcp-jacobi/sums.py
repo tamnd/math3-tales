@@ -1,69 +1,80 @@
-"""All numbers of the tale T1 4.6."""
+"""T1 4.6: the symbol for a bottom that is not prime. It keeps the law, a no is certain, a yes is not."""
 from math import gcd, prod
 
 
-def primes(n):
-    out, p = [], 2
+def primes(bound):
+    return [p for p in range(2, bound) if all(p % d for d in range(2, int(p ** .5) + 1))]
+
+
+def factors(n):
+    out, d = [], 2
     while n > 1:
-        while n % p == 0:
-            out.append(p)
-            n //= p
-        p += 1
+        while n % d == 0:
+            out.append(d)
+            n //= d
+        d += 1
     return out
 
 
-def sign(a, p): return 0 if a % p == 0 else 1 if a % p in {x*x % p for x in range(1, p)} else -1
+def sign(a, p):
+    return 0 if a % p == 0 else 1 if pow(a, (p - 1) // 2, p) == 1 else -1
 
 
-def product(a, n): return prod(sign(a, p) for p in primes(n))
+def jacobi(a, n):
+    """By the definition, with the prime factors of n."""
+    return prod(sign(a, p) for p in factors(n))
 
 
 def quick(a, n):
-    """The quick answer: turn around, throw away, take out the twos."""
-    a, t, seen = a % n, 1, []
+    """By the law, without a factor. Gives the sign and the pairs (top, bottom) that were met."""
+    a, t, seen = a % n, 1, [(a % n, n)]
     while a:
-        seen.append((a, n))
         while a % 2 == 0:
             a //= 2
-            if n % 8 in (3, 5): t = -t
-        if a % 4 == 3 and n % 4 == 3: t = -t
+            t = -t if n % 8 in (3, 5) else t
+        t = -t if a % 4 == n % 4 == 3 else t
         a, n = n % a, a
+        seen.append((a, n))
     return (t if n == 1 else 0), seen
 
 
-def calls(a, n): return [x for x in range(n) if (x*x-a) % n == 0]
+def squares(n):
+    return sorted({x * x % n for x in range(1, n) if gcd(x, n) == 1})
 
 
-# the quick answer is the product of the answers of the small halls
-assert all(quick(a, n)[0] == product(a, n) for n in range(3, 160, 2) for a in range(1, n))
-assert all(not calls(a, n) for n in range(3, 160, 2) for a in range(1, n) if quick(a, n)[0] == -1)
-# yesterday's gate, with 219 in one piece
-assert 219 == 3*73 and 219 % 4 == 3 and 73 % 4 == 1 and 21 % 4 == 1 and quick(219, 383)[0] == 1 and calls(219, 383) == [169, 214]
-assert all((u*v) % 4 == (1 if u % 4 == v % 4 else 3) for u in range(1, 60, 2) for v in range(1, 60, 2))
-# the hall of fifteen: three noes in the morning, all right
-assert [quick(a, 15)[0] for a in (7, 11, 13)] == [-1]*3 and not any(calls(a, 15) for a in (7, 11, 13))
-assert [x*x % 15 for x in range(1, 15)] == [1, 4, 9, 1, 10, 6, 4, 4, 6, 10, 1, 9, 4, 1]
-assert quick(2, 15)[0] == 1 and not calls(2, 15) and sign(2, 3) == sign(2, 5) == -1 and 15 % 8 == 7
-units = [a for a in range(1, 15) if gcd(a, 15) == 1]
-assert [a for a in units if quick(a, 15)[0] == 1] == [1, 2, 4, 8] and [a for a in units if calls(a, 15)] == [1, 4]
-# the hall of 893
-assert quick(219, 893) == (1, [(219, 893), (17, 219), (15, 17), (2, 15), (1, 1)][:4]+quick(219, 893)[1][4:])
-assert 893 % 4 == 1 and 893-4*219 == 17 and 219-12*17 == 15 and 17 % 15 == 2 and 17 % 4 == 1
-assert (893-1)//2 == 446 and not calls(219, 893) and 44 < 446*6/60 < 45 and 446/60 < 7.5
-assert primes(893) == [19, 47] and [p for p in range(3, 20, 2) if len(primes(p)) == 1].index(19) == 6
-assert 219 % 19 == 10 and 219 % 47 == 31 and sign(10, 19) == sign(31, 47) == -1
-assert 19 % 8 == 3 and 19 % 5 == 4 and 47 % 4 == 31 % 4 == 3 and 47 % 31 == 16
-# the hall of 1537
-assert 1537 % 4 == 1 and 1537 % 219 == 4 and primes(1537) == [29, 53] and [p for p in range(3, 30, 2) if len(primes(p)) == 1].index(29) == 8
-assert 219 % 29 == 16 and 219 % 53 == 7 and 53 % 4 == 1 and 53 % 7 == 4 and sign(219, 29) == sign(219, 53) == 1
-assert 22*22 == 9*53+7 and calls(16, 29) == [4, 25] and calls(7, 53) == [22, 31]
-assert calls(219, 1537) == [402, 605, 932, 1135] and 402*402 == 105*1537+219 and 402 % 29 == 25 and 402 % 53 == 31
-# the puzzles
-assert quick(2, 21)[0] == -1 and quick(5, 21)[0] == 1 and not calls(5, 21) and sign(5, 3) == sign(5, 7) == -1
-assert quick(1001, 9907)[0] == -1 and [a for a, _ in quick(1001, 9907)[1]][:5] == [1001, 898, 103, 37, 29] and primes(9907) == [9907]
-assert [a for a in range(1, 9) if quick(a, 9)[0] == 1] == [1, 2, 4, 5, 7, 8] and [a for a in range(1, 9) if gcd(a, 3) == 1 and calls(a, 9)] == [1, 4, 7]
-# the play
-for n in (15, 21, 33, 35, 55, 77):
-    u = [a for a in range(1, n) if gcd(a, n) == 1]
-    assert 4*sum(bool(calls(a, n)) for a in u) == len(u) == 2*sum(quick(a, n)[0] == 1 for a in u)
-print('T1 4.6 ok')
+UNITS = [a for a in range(1, 15) if gcd(a, 15) == 1]
+ROWS = [(a, sign(a, 3), sign(a, 5), jacobi(a, 15), a in squares(15)) for a in UNITS]
+CATCH = [(a, jacobi(a, 15), pow(a, 7, 15)) for a in (2, 4, 7, 14)]
+QUARTERS = {(s, t): sum(1 for a in range(1, 893) if (sign(a, 19), sign(a, 47)) == (s, t)) for s in (1, -1) for t in (1, -1)}
+
+if __name__ == '__main__':
+    assert ROWS == [(1, 1, 1, 1, True), (2, -1, -1, 1, False), (4, 1, 1, 1, True), (7, 1, -1, -1, False), (8, -1, -1, 1, False),
+                    (11, -1, 1, -1, False), (13, 1, -1, -1, False), (14, -1, 1, -1, False)]
+    assert squares(15) == [1, 4] and jacobi(6, 15) == 0
+    assert (jacobi(77, 15), jacobi(15, 77), 77 % 15) == (1, 1, 2) and [p % 4 for p in (7, 11, 3, 5)] == [3, 3, 3, 1] and 77 % 4 == 1 and 15 % 4 == 3
+    t, seen = quick(1001, 9907)
+    assert t == -1 == sign(1001, 9907) and 9907 in primes(10000) and [x for x, _ in seen][:6] == [1001, 898, 103, 37, 29, 8]
+    assert 9907 % 1001 == 898 == 2 * 449 and 1001 % 449 == 103 and 449 % 103 == 37 and 103 % 37 == 29 and 37 % 29 == 8 and (1001 % 8, 29 % 8) == (1, 5)
+    assert [n % 4 for n in (1001, 449, 103, 37, 29)] == [1, 1, 3, 1, 1] and 1001 == 7 * 11 * 13
+    odd = range(3, 200, 2)
+    for n in odd:
+        assert jacobi(2, n) == (1 if n % 8 in (1, 7) else -1)
+        for m in range(1, 200, 2):
+            assert quick(m, n)[0] == jacobi(m, n)
+            if gcd(m, n) == 1 and m > 1:
+                assert jacobi(m, n) * jacobi(n, m) == (-1 if m % 4 == n % 4 == 3 else 1)
+                a, b = (sum(p % 4 == 3 for p in factors(v)) for v in (m, n))
+                assert (a * b % 2 == 1) == (m % 4 == n % 4 == 3) and (a % 2 == 1) == (m % 4 == 3)
+        assert all(jacobi(a, n) == 1 for a in squares(n))
+    assert CATCH == [(2, 1, 8), (4, 1, 4), (7, -1, 13), (14, -1, 14)]
+    assert 893 == 19 * 47 and jacobi(2, 893) == -1 and pow(2, 446, 893) == 747 and set(QUARTERS.values()) == {207} and 4 * 207 == 18 * 46 == 828
+    # at least half of the numbers without a common factor expose an odd number that is not prime
+    for n in odd:
+        if n not in primes(200):
+            units = [a for a in range(1, n) if gcd(a, n) == 1]
+            assert 2 * sum(pow(a, (n - 1) // 2, n) != jacobi(a, n) % n for a in units) >= len(units)
+    # the questions at the end
+    assert jacobi(2, 21) == -1 and jacobi(5, 21) == 1 and 5 not in squares(21) and jacobi(2, 9) == 1 and 2 not in squares(9) and squares(9) == [1, 4, 7]
+    assert quick(21, 55)[0] == -1 == jacobi(21, 55) and 55 % 21 == 13 and 21 % 13 == 8 and 13 % 8 == 5
+    assert pow(2, 10, 21) == 16
+    print('ok')

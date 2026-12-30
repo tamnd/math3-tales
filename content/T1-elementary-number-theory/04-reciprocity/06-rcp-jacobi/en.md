@@ -1,258 +1,168 @@
 ---
 title: The Quick Answer That May Be Wrong
+form: 2
+quote: "I asked two people, and both of them said no. I have never had such good permission."
+by: "Oliver, about the last pear of the year"
 ---
 
-::: sofar
-**The story so far.** The rope for the fourth bell is through gate 219 of Quennadom's large hall. Pirrakarr and Quennadom speak again, and now they argue about the reason for the law. The rope lies at the foot of the stairs that go up to the bell. At the top of the first stairs there is a door with 893 on it. Nobody has ever called in that hall, because the grandfather of Quennadom said that it was too large to take apart. Tomorrow evening the bell must ring. It is Friday, day 26.
+The last pear of the year hung on Pirrakarr's tree, and Oliver asked if he might have it. "No," said Pirrakarr. "No," said Alice, who had seen it first. Oliver thought for a moment. In this valley a no was written as $-1$. He had two of them, and he multiplied. Then he ate the pear.
+
+Pirrakarr had come out in order to help them with a question from the other hill: is $2$ a square on a dial with $15$ marks? The law speaks about primes only, and $15$ is $3\cdot5$. "So ask the $3$ and the $5$," he had just said, "and multiply what they answer." Now he looked at the stalk in Oliver's hand and was no longer sure of his advice.
+
+May one multiply two noes and call it a yes?
+
+![Figure 1. Two noes, and Oliver's way of dealing with them.](figs/01-en.svg)
+
+::: {.verse}
+**The Last Pear**
+
+| "Not yours," the keeper of the pear
+|   said firmly from his door.
+| "Not yours," said Alice from the stair,
+|   as she had said before.
+|
+| "A no times no," said Oliver,
+|   "is yes, as people know."
+| He ate. And both of them aver
+|   that each had told him no.
 :::
 
-By eight o'clock all the rope was up at the door. It was two hundred and nineteen ells long, and each of them had carried the heaviest part.
+## A dial with two masters
 
-There was no paint on the sills behind the door, and there were no tracks on the floor. The dust was as thick as a blanket. Pirrakarr leafed through his book of answers from the front to the back. "893 isn't in here," he said.
+A number on the dial with $15$ marks is known if one knows where it stands on the dial of $3$ and on the dial of $5$. That was the Chinese remainder theorem. With squares it is the same. If $a$ stops at the place of $x^2$ on the large dial, then it does so on both small ones. And if it is a square on both small dials, the two roots can be put together to one root for $15$. So $a$ is a square for $15$ if both say yes, and only then.
 
-"Of course not," said Quennadom. "It's mine."
+Let us ask all numbers that have no common factor with $15$. A plus is a yes, a minus is a no, and we also multiply, as Oliver does.
 
-Euclid did not even come in. He went to the bottom of the other stairs, which nobody used, and lay down on the lowest step.
+| $a$ | For $3$ | For $5$ | Multiplied | A square for $15$? |
+|:---:|:---:|:---:|:---:|:---|
+| 1 | $+$ | $+$ | $+$ | yes |
+| 2 | $-$ | $-$ | $+$ | no |
+| 4 | $+$ | $+$ | $+$ | yes |
+| 7 | $+$ | $-$ | $-$ | no |
+| 8 | $-$ | $-$ | $+$ | no |
+| 11 | $-$ | $+$ | $-$ | no |
+| 13 | $+$ | $-$ | $-$ | no |
+| 14 | $-$ | $+$ | $-$ | no |
 
-"First we need to know what it's made of," said Oliver. "Last Friday it was two halls in one, and there was a seam."
+There is Oliver's pear, in the rows of $2$ and $8$. Two noes have become a plus, and it is not true. But look at the minus signs. Where the product is $-1$, one of the two has said no, and one no is enough. So the product is a judge with an odd habit. Its no is certain. Its yes only means "perhaps".
 
-"That could take all day," said Alice. "It's too large. I'd like to know if we need it at all."
+![Figure 2. The dial with fifteen marks. For 2 and 8 the product says yes, but they are no squares.](figs/02-en.svg)
 
-## Without taking apart
+Professor Abel told them that the product has a name. For an odd number $n$, one asks each of its prime factors about $a$ and multiplies the answers. If a prime divides $n$ twice, it is asked twice. The result is called the **Jacobi symbol**, and it is written $\left(\frac an\right)$, just like the sign for primes. For a prime $n$ it is the old sign. It is no fraction either. If $a$ and $n$ have a common factor, it is $0$, because the prime that divides both answers $0$.
 
-She sat down in the dust with the chalk. "Yesterday's 219 isn't a prime either," she said. "It's 3 times 73. So we've always asked for the 3 and for the 73. Two questions, turned around one at a time. But why don't we ask for the 219 in one piece?"
+"And what does one want with a judge who is right only when he says no?" asked Alice.
 
-"Because the law's for primes."
+## The law does not notice
 
-"And what does the law want to know? Only if both are three over four. If one of them isn't, nothing gets turned." She wrote 3 and 7. "Both of these are three over four. And together they make 21, and that's *one* over four! Two shut back doors, and together they're an open one. With three of them it's shut again. So a large number shows on the outside if there's an odd number of threes in it. I don't have to look inside!"
+To know the symbol by its definition, one has to take $n$ apart into primes. For a number with three hundred digits nobody can do that. But what if one could get the symbol without the primes?
 
-"And if it's the *hall* that comes apart?" asked Oliver.
+Try to turn $\left(\frac{77}{15}\right)$ over. We have $77=7\cdot11$ and $15=3\cdot5$. The signs of products multiply, so four pairs of primes must be turned: $7$ with $3$, $7$ with $5$, $11$ with $3$, $11$ with $5$. A turn changes the sign only if both primes leave $3$ on division by four. That happens for $7$ with $3$ and for $11$ with $3$. Two changes cancel each other. So $\left(\frac{77}{15}\right)=\left(\frac{15}{77}\right)$.
 
-"The same. Outside is outside."
+In general, let there be $A$ primes above that leave $3$, and $B$ primes below. The sign changes $A\cdot B$ times, and that is odd only if $A$ and $B$ are odd. Now comes the point at which the primes can go home. Two numbers that leave $3$ have a product that leaves $1$, for $3\cdot3=9$. The threes cancel in pairs. So $A$ is odd exactly when the whole number on top leaves $3$, and $B$ is odd exactly when the whole number below leaves $3$. The sign changes if both numbers leave $3$ on division by four, and otherwise it does not. That is word for word the old law, and nobody has to know the primes.
 
-Oliver did what he always did, and tried it on something that they knew already. He asked for 219 in the hall of 383, but in one piece. Both were three over four, so he turned the answer. Then he threw away full halls and turned the question around again and again, until only a one was left. It came out as yes. He had been through that gate yesterday.
+![Figure 3. Four pairs of primes for 77 and 15. The sign changes twice, and so it stays.](figs/03-en.svg)
 
-"And now a hall that comes apart," said Alice. "A small one, so that we can count it." She took 15. She asked for gate 7, and the quick answer was no. She asked for 11 and for 13. No, and no. Then she squared all the calls of the hall of 15, one by one. No seven, no eleven and no thirteen.
+The rule for $2$ survives in the same way. On top of $n$ the number $2$ gives a plus if $n$ leaves $1$ or $7$ on division by eight, and a minus if it leaves $3$ or $5$. Two factors that give a minus have a product that leaves $1$ or $7$, since $3\cdot3=9$, $3\cdot5=15$ and $5\cdot5=25$.
 
-"Three times right," she said, and she was so pleased that she nearly had a voice again.
+## Down the stairs
 
-"Is that one hall, in there?" asked the professor. He was looking through the door of 893. "I only ask because there's a draught."
+On the first day we wanted to know if $219$ is a square for $383$, and we first had to take $219$ apart. Now a longer staircase: is $1001$ a square for the prime $9907$? We do three things, again and again. We take out the twos, turn over, and reduce.
 
-"The rule doesn't need to know," said Alice. "That's the good thing about it."
+| Symbol | What we do | Sign |
+|:---|:---|:---:|
+| $\left(\frac{1001}{9907}\right)$ | $1001$ leaves $1$: turn, and $9907$ stops at $898$ | $+$ |
+| $\left(\frac{898}{1001}\right)$ | $898=2\cdot449$, and $1001$ leaves $1$ by eight | $+$ |
+| $\left(\frac{449}{1001}\right)$ | $449$ leaves $1$: turn, and $1001$ stops at $103$ | $+$ |
+| $\left(\frac{103}{449}\right)$ | turn, and $449$ stops at $37$ | $+$ |
+| $\left(\frac{37}{103}\right)$ | turn, and $103$ stops at $29$ | $+$ |
+| $\left(\frac{29}{37}\right)$ | turn, and $37$ stops at $8$ | $+$ |
+| $\left(\frac{8}{29}\right)$ | $8=2\cdot2\cdot2$, and $29$ leaves $5$ by eight: three changes | $-$ |
 
-## Yes
+The answer is no, $1001$ is no square for $9907$. At no step did anybody notice that $1001$ is $7\cdot11\cdot13$. The numbers shrink as they do when one looks for a common factor by dividing again and again. Even with three hundred digits there are only a few thousand steps, which a computer does before one has sat down.
 
-It took her four lines.
+And the bad habit? On the way there are numbers that are not prime, such as $1001$ below in the second row. This does no harm. We never say there that something is a square. We only say that one symbol is equal to the next. At the end we have the symbol with which we began, and it stands over a prime. There a yes is a yes.
 
-Gate 219 in the hall of 893. The hall was one over four, so nothing was turned, and one could ask for 893 in the hall of 219. That left 17. The 17 was one over four too. 219 in the hall of 17 left 15. Again it was not turned, and 17 in the hall of 15 left 2.
+![Figure 4. The staircase from 9907 down to 8. Each step is a turn and a reduction.](figs/04-en.svg)
 
-"And with a two you only look at the size," said Alice. "One or seven over eight, and it opens. Fifteen is seven over eight." She drew a ring around it. "*Yes!*"
+## What a wrong answer is good for
 
-![Figure 1. The quick answer. Each time the hall becomes the gate, and full halls are thrown away. At the end one asks for gate 2 in the hall of 15.](figs/1-quick.svg)
+Pirrakarr said that he would like a judge better who could be caught when he was wrong. Oliver, who had some experience with being caught, had an idea.
 
-"Good," said Pirrakarr. "And what do we call?"
+There is a second way to ask a prime $n$ about $a$. By Euler's criterion the power $a^{\frac{n-1}2}$ stops at $1$ or at $-1$, and that is the sign. This too can be calculated quickly, by squaring again and again. If $n$ is prime, the staircase and the power must give the same. So if they do not, $n$ is not prime! Let us look at $15$, where $\frac{n-1}2=7$ and $-1$ is the place $14$.
 
-That was the other question. In a hall that is three over four Oliver had his short cut. But this one was one over four.
+| $a$ | Symbol by the staircase | $a^7$ stops at | |
+|:---:|:---:|:---:|:---|
+| 2 | $1$ | 8 | caught |
+| 4 | $1$ | 4 | caught |
+| 7 | $-1$ | 13 | caught |
+| 14 | $-1$ | 14 | not caught |
 
-"Then I'll go through them," said Pirrakarr. "It's 446. The other half are the mirrors." He sat down on his drum, shut his eyes and began to square. One saw it only by his beard, which nodded each time. After three quarters of an hour, exactly at noon, he opened his eyes.
+Take $893$. The symbol of $2$ is $-1$, and that is the place $892$. But $2^{446}$ stops at $747$. So $893$ is not prime, and we know this without knowing a single factor. One question may fail, as $14$ shows. But if $n$ is not prime, then at least half of all numbers without a common factor with $n$ catch it. This we take on trust here, and its proof belongs to a later chapter. Whoever asks twenty numbers chosen at random overlooks a number that is not prime at most once in a million times.
 
-"None," he said.
+![Figure 5. Two ways to ask 893 about the number 2. For a prime they would agree.](figs/05-en.svg)
 
-"What do you mean, none?" asked Alice.
+Then the professor took out a sheet with four fields. If $n$ is the product of two different odd primes, he said, each pair of answers appears equally often. In half of all cases the symbol is $1$, and only in half of these is there a square. Who knows the two primes can tell the true yes from the false one at once. Who does not know them has the symbol and nothing else. Until this year, 2026, nobody has found a quick way, and there are secret codes that rely on it.
 
-"There's no call for it. I've looked at all of them. It doesn't open."
+![Figure 6. The 828 numbers without a common factor with 893 = 19 times 47. The symbol cannot tell the two blue fields apart.](figs/06-en.svg)
 
-"But the answer's *yes*."
+## The road so far
 
-"You've miscounted," said Quennadom.
+![Figure 7. The road so far.](figs/07-en.svg)
 
-"I do not miscount."
+::: {.verse}
+**Turn It Over**
 
-"You counted a pear tree twice in the year of the hail."
-
-Alice went through her four lines again, and then again from the bottom to the top. There was no mistake in them. "It *has* to open," she said. "It's the law. We've proved it twice."
-
-"I'd rather hear it anyway," said Quennadom, and pushed back her scarf. "All of them. Aloud."
-
-## Four hundred and forty-six
-
-They began at twenty past four, because first there was lunch, and then the pear tree.
-
-Oliver called the one, and the hall gave back a one. He called the two and got a four. A large hall is slow. One had to wait until it was quiet again, and for each call that was a minute. After each ten somebody else had a turn, first Oliver, then Pirrakarr, then Quennadom. Alice stood at gate 219 with one hand on the stone, so that she would feel it at once.
-
-At six the first and the eighth bell rang into the middle of a call, and it had to be done again.
-
-By eight o'clock Oliver's voice was jumping on every second number. At nine Quennadom's syrup was empty. At ten Pirrakarr no longer called. He growled, and the hall growled back squared.
-
-"It'll be one of the last ones," said Alice. "It's always like that when one is looking for something."
-
-Four hundred and forty-four. Four hundred and forty-five. The last call was Oliver's, and it was hardly more than breath. The hall sent back a noise like a drawer. Alice pressed her hand to the stone.
-
-The gate was as cold as at twenty past four.
-
-![Figure 2. Midnight at the door of 893. There is a stroke on the wall for every ten calls, and Euclid is still lying on the other stairs.](figs/2-midnight.svg)
-
-Nobody said anything. After a while they noticed that nobody could.
-
-## Three noes
-
-It was midnight. Quennadom lit a second lantern. Alice sat against the wall and looked at her four lines as one looks at a dog that has bitten.
-
-Oliver took the chalk. He had no wish to begin at the top, where everything was large. So he began at the bottom, with the last line: gate 2 in the hall of 15, yes. The squares of 15 were still there on the floor from the morning.
-
-*1, 4, 9, 1, 10, 6, 4*, and then the same back again.
-
-He looked for the two. He looked for it once more, with his finger. Then he pulled Alice by the sleeve.
-
-"There's no two," he whispered.
-
-"But it's seven over eight," whispered Alice.
-
-"There's *no two*. The rule says yes, and it doesn't open. It's not the big hall. It's the *rule*." He wrote 3 and 5 under the 15. "Last Friday. A call has to be right in both small halls. In the three, the two is shut. In the five, it's shut too." He wrote two crosses. "And your rule doesn't tell us both. It only tells us one thing for the two of them together."
-
-"No and no," whispered Alice. She thought of a sock that one turns inside out, and then once more. "It *multiplies* them. No times no is yes."
-
-"It only tells us if they agree," whispered Oliver. "And they do."
-
-"But I *tried* it! Seven, eleven and thirteen!"
-
-They both looked at the floor. Seven, no. Eleven, no. Thirteen, no.
-
-"You only tried noes," whispered Oliver.
-
-It was quiet for a while. "A no's right," Alice said slowly. "If it says no, then one of them says no and the other yes, and one no is enough. Then it's shut. But a yes..." She did not finish the sentence.
-
-Before you read on, look at the hall of 15 yourself. The quick answer says yes for four gates: 1, 2, 4 and 8. Which of them really open? And what do the hall of 3 and the hall of 5 say to the others?
-
-![Figure 3. The hall of 15. The light gates open. Gate 2 is shut in the hall of 3 and in the hall of 5, and so is gate 8, and for both of them the quick answer is yes.](figs/3-two-noes.svg)
-
-"So this one has a seam too," whispered Oliver, and pointed at the door. "If it were a prime, then a yes would be a yes. It says yes, and it's shut. So it *does* come apart. We've called for seven hours, and that's what we've found out."
-
-Quennadom had heard it, of course. "Grandfather said that it was too large," she whispered.
-
-Oliver divided. Three did not go into it, and five did not, nor seven, eleven, thirteen or seventeen. Nineteen went into it forty-seven times. He did not need five minutes. He could have done it at breakfast, and he was kind enough not to say so.
-
-In the hall of 19 the 219 is gate 10, and it is shut. In the hall of 47 it is gate 31, and it is shut.
-
-## The other stairs
-
-The cat still lay on the lowest step. Now Quennadom held the lantern over him. High up, where the other stairs ended, there was a second door.
-
-"That's the long way," she whispered. "It goes around the whole hill. My grandmother took the washing up there. It says 1537."
-
-Alice did the quick answer, because it was quick. 1537 was one over four, and in the hall of 219 it left 4, which is two times two. *Yes.* She looked at the word, and then she put the chalk down.
-
-"That means nothing," she whispered.
-
-"It means that it isn't no," whispered Oliver. "Now we take it apart."
-
-This time the twenty-nine was the first that went in, and it went in fifty-three times. In the hall of 29 the 219 left 16, and that is four times four. Alice did the other one. In the hall of 53 it left 7, and there one could turn it around: 53 in the hall of 7 left 4. Open. And open.
-
-"*Two* yeses," whispered Alice. She did them both again.
-
-For the 29 one had to call 4 or 25. For the 53 Oliver found 22 and 31. Then they put them together as they had done for the goats, one from here and one from there, and the smallest number that was right in both was 402.
-
-Pirrakarr shut his eyes. His beard nodded once. "A hundred and five full halls," he breathed, "and two hundred and nineteen left. It is."
-
-![Figure 4. Two halls, and the quick answer is yes for both. In the left one the two small halls both say no. In the right one both say yes.](figs/4-two-halls.svg)
-
-So they carried the rope down again, two hundred and nineteen ells of it, and then up the other stairs. The other stairs were longer. When the last coil lay in front of 1537, it was after three.
-
-Quennadom opened the door. They all looked at the calling stone, and then at one another.
-
-Oliver stepped up. He opened his mouth, and there was some air in it. Pirrakarr tried, and it was a scraping noise without a number. Quennadom only shook her head. Then Alice stood on the stone. She had called nothing all night, because hers was not good for halls. What came out sounded like a shoe on gravel. The hall listened politely, and nothing moved.
-
-They had the right door and the right number, and nobody who could say it.
-
-::: {.play #quick-yes}
-![](figs/play-still.svg)
-
-**Can you trust it?** Choose a hall. You see a gate and the quick answer. Say if the gate opens or stays shut. Then the two small halls show what they think. On paper, take the hall of 15 and the gates 2, 4 and 7.
+| Turn it over, make it small,
+|   cast the twos away,
+| and no factor, none at all,
+|   need be found today.
+|
+| If the answer is a no,
+|   it is no for good.
+| If it's yes, then do not go
+|   further than you should.
 :::
+
+Oliver gave Alice the stalk and the pips, which was all he had left, and she planted them. It would take about seven years, said Pirrakarr, and then the question of the pear could be put again.
+
+He had thought about something else. All these days one dial had been asked about many numbers. On the other hill, at the back, there was said to be a gate at which it was the other way round. There a single formula stood, $n^2+1$, and all sorts of primes came to it. Others had never been seen there. Which primes come, and who sends the others away?
 
 ## The mathematical secret
 
-Let $n$ be odd and positive, and $n=p_1p_2\cdots p_r$ with primes, which may repeat. The **Jacobi symbol** is the product of the Legendre symbols:
+> **Jacobi symbol:** let $n=p_1p_2\cdots p_r$ be an odd positive integer, taken apart into primes. For an integer $a$
+> $$\left(\frac an\right)=\left(\frac a{p_1}\right)\left(\frac a{p_2}\right)\cdots\left(\frac a{p_r}\right).$$
+> It is $0$ if $a$ and $n$ have a common factor, and otherwise $1$ or $-1$.
+>
+> **What it says:** if $\left(\frac an\right)=-1$, then $a$ is not a square modulo $n$. If it is $1$ and $n$ is not prime, $a$ may be a square or not.
+>
+> **The law again:** for odd positive integers $m$ and $n$ without a common factor
+> $$\begin{gathered}\left(\frac mn\right)\left(\frac nm\right)=(-1)^{\frac{m-1}2\cdot\frac{n-1}2},\\ \left(\frac{-1}n\right)=(-1)^{\frac{n-1}2},\qquad\left(\frac2n\right)=(-1)^{\frac{n^2-1}8}.\end{gathered}$$
 
-$$\left(\frac an\right)=\left(\frac a{p_1}\right)\left(\frac a{p_2}\right)\cdots\left(\frac a{p_r}\right).$$
+The primes $p_1,\dots,p_r$ need not be different: for $n=9$ the prime $3$ is asked twice. Each symbol on the right is $1$ for a square on the dial of that prime and $-1$ for a number that is none. It is not a fraction.
 
-It is 0 if $a$ and $n$ have a common divisor. For a prime $n$ it is the old symbol.
+## Alice's notebook
 
-**It has the same rules.** For odd positive $m$ and $n$ without a common divisor
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Multiply the answers | Oliver's pear | Makes one symbol for a number that is not prime |
+| No is certain | One no is enough | Lets us trust $-1$ |
+| Yes is "perhaps" | $2$ and $8$ on the dial with 15 marks | Warns us of $1$ |
+| Threes cancel in pairs | Two changes for $77$ and $15$ | Keeps the law without the primes |
+| Twos out, turn, reduce | The staircase from $9907$ to $8$ | Finds the symbol quickly |
+| Two ways to ask | $747$ instead of $892$ | Shows that a number is not prime |
 
-$$\left(\frac mn\right)\left(\frac nm\right)=(-1)^{\frac{m-1}2\cdot\frac{n-1}2},\qquad\left(\frac{2}{n}\right)=(-1)^{\frac{n^2-1}8}.$$
+## Think about it
 
-The reason is what Alice saw. If one writes $m$ and $n$ as products of primes, each pair of primes that are both 3 modulo 4 gives one minus. The number of these pairs is the number of threes in $m$ times the number of threes in $n$. And a product of odd numbers is 3 modulo 4 exactly if an odd number of the factors are. So one sees on the outside if the number of minus signs is odd. The rule for 2 works in the same way modulo 8.
+1. Find $\left(\frac{21}{55}\right)$ with the staircase, without taking a number apart, except for the twos. Is $21$ a square for $55$?
+2. Is $5$ a square on the dial with $21$ marks? What does the symbol say, and what do $3$ and $7$ say?
+3. For $n=9$ the symbol is $1$ for each $a$ without a common factor. Why? Which of these numbers are squares for $9$?
 
-**It is quick.** One takes out twos, turns around and throws away full halls. These are the steps of Euclid's algorithm. Numbers with hundreds of digits need no more than some thousands of steps, and one never takes them apart.
-
-**What it says.** If $\left(\frac an\right)=-1$, then at least one factor is $-1$, and $a$ is not a square modulo $n$. If it is $1$, the number of noes is even, and that is all. For $n=pq$ with two different primes, half of the yeses are two noes. For example $\left(\frac2{15}\right)=(-1)(-1)=1$, and 2 is not a square modulo 15.
-
-## Try it at home: the doorman
-
-You need three people and four cards, two red and two black. Two of the people each get a red and a black card, choose one of them secretly and show it only to the doorman. Red means no. The doorman says "yes" if the two cards have the same colour, and otherwise "no". Now you say if you may go in, and you may go in only if both are black. After a "no" you know it at once. After a "yes" you know as much as the friends did at noon.
-
-## Puzzles
-
-1. The hall of 21 is made of 3 and 7. What is the quick answer for gate 2, and for gate 5? Which of the two can you believe at once?
-2. 9907 is a prime. Does gate 1001 open in the hall of 9907? Do not take 1001 apart.
-3. In the hall of 9, which is 3 times 3, the quick answer is yes for each gate that is not divisible by 3. Why? And which of these six gates really open?
-
-::: answers
-**1.** For 2 it is no, because 21 is five over eight, and you can believe it. For 5 it is yes, because 21 in the hall of 5 leaves 1. But 5 is shut in the hall of 3 and in the hall of 7, so it stays shut. **2.** No. 1001 is one over four, and 9907 leaves 898, which is 2 times 449. The 2 opens, since 1001 is one over eight. Then it goes on with 103 in 449, 37 in 103, 29 in 37 and 8 in 29. That is three times the 2, and 29 is five over eight. Here the hall is a prime, so also a yes would have been true. **3.** The hall of 3 is asked twice, and the same answer times itself is always yes. Only 1, 4 and 7 open.
+::: {.answers}
+**Answers.** 1. $21$ leaves $1$, so turn: $55$ stops at $13$, and we have $\left(\frac{13}{21}\right)$. Turn: $21$ stops at $8$, and we have $\left(\frac8{13}\right)$. As $13$ leaves $5$ on division by eight, the sign changes three times. The symbol is $-1$, and a no is certain. 2. The symbol is $1$. But $5$ stops at $2$ on the dial of $3$, and that is no square, and on the dial of $7$ the squares are $1$, $2$ and $4$. Both say no, so $5$ is no square for $21$. 3. The prime $3$ is asked twice and gives the same answer twice, and a sign times itself is $1$. The squares are only $1$, $4$ and $7$. So $2$, $5$ and $8$ get a false yes.
 :::
 
-## Where the story is not quite true
+## History notes
 
-Nobody has to call 446 times. One takes the hall apart and looks at the small halls, and for 893 this is the work of a few minutes. But for a number with hundreds of digits nobody knows how to take it apart quickly. Then the quick yes is all that one has. Only the part about lunch is completely true.
+**An agreeable relief.** Carl Gustav Jacob Jacobi introduced this symbol in a paper in the autumn of 1837. Gauss had already found that a sign can be calculated by a chain of divisions. Jacobi remarked that this way does not need primes at all: it still works if the two numbers are only free of common factors. He made similar symbols for cubes and fourth powers as well, and wrote that the use of symbols generalized in this way "affords, with some practice, agreeable relief". That was meant for people with a pen. A computer that asks a number of three hundred digits is relieved of the same work: nobody has to take the number apart.
 
-## On the landing
-
-They sat on the other stairs, one above the other, because the steps were narrow. In a few hours it would be Saturday, and then it already was.
-
-Alice opened the notebook. Under the four lines she wrote something, tore out the page and stuck it to the door of 893 with some quince jam.
-
-::: verse
-| When it says no, the gate is shut,
-| and you can go to bed.
-| When it says yes, it may be, but
-| ask what its caves have said.
-:::
-
-Quennadom read it with the lantern. Then she took the chalk and wrote *19* and *47* on the door, a little under grandfather's number, and rather small.
-
-Pirrakarr touched her on the arm. He moved his lips, and nothing came. He tried it a second time.
-
-"None," he whispered. "I said it at noon."
-
-"I heard you," whispered Quennadom.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**At work today · A yes that hides a bit**
-
-In 1982 Shafi Goldwasser and Silvio Micali made a secret writing out of exactly this trouble. Everybody gets a large number that is a product of two primes, but not the primes. Then everybody can work out the quick answer. If it is no, one knows that there is no square. If it is yes, it may be a square or a double no, and without the primes nobody knows a quick way to tell. So one can hide one bit in it: a square for the one, a double no for the other. Whoever knows the primes reads it at once. The two of them wanted to play poker by telephone, without cards and without cheating.
-
-*Source: S. Goldwasser and S. Micali, "Probabilistic encryption and how to play mental poker keeping secret all partial information", STOC 1982.*
-:::
-
-::: card
-**Somebody was wrong · Yeah, yeah**
-
-This story is told by philosophers all over the world. In the 1950s J. L. Austin from Oxford gave a lecture at Columbia University in New York. He explained that in many languages two noes make a yes: "he is not unlike his sister". But there was no language, he said, in which two yeses make a no. In the audience sat Sidney Morgenbesser, who taught there for half a century. He waved his arm and said: "Yeah, yeah."
-
-*Source: The Independent, "Professor Sidney Morgenbesser", obituary, August 2004.*
-:::
-
-::: links
-**Next tale:** 4.7, *Which Primes Come to This Door*, where the last lock wants to know the year.
-
-**Look back:** T1 3.5, *A Cave Made of Caves*, where a call had to be right in two halls at the same time.
-
-**A postcard from the station D5** (Codes): *"Dear Alice, two mistakes in one word, and our test says that all is well. We now test twice. Since then there have been four. Edmund & Sons, Parity Branch."*
-
-**In the Math3 Handbook:** T1, section 4.6, definition `def:rcp-jacobi`, pitfall `pit:rcp-jacobi-not-square`, proposition `prop:rcp-jacobi-rules`, theorem `thm:rcp-jacobi-reciprocity`, algorithm `alg:rcp-jacobi`, example `ex:rcp-jacobi-1001`.
-:::
+*Source: E. Bach and B. Sandlund, "On Euclidean Methods for Cubic and Quartic Jacobi Symbols", arXiv 1807.07719, 2018, section 3, which quotes Jacobi's paper of 1837.*

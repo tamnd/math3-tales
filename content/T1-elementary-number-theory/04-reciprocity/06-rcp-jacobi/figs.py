@@ -1,120 +1,179 @@
-"""The pictures of T1 4.6: the quick answer, midnight, the hall of 15, and the two halls."""
-from math import cos, pi, radians, sin
+"""The seven pictures of T1 4.6: the pear, the dial with 15 marks, four turns, the staircase, two ways to ask, four fields, the road."""
+from math import cos, radians, sin
 
-from kit import BLUE, GOLD, INK, PAPER, RED, SKIN, cat, person, save, text
+import kit
+from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
+from sums import QUARTERS, ROWS, quick
 
-HILL, HILL2, WALL, STONE = '#7f9a76', '#8fa888', '#efe6d2', '#d9d2c3'
-ROPE, DARK = '#c9a66b', '#8a6a3a'
-YES, NO = '#fffdf7', '#3b3a36'
-
-
-def pirra(x, y, s=1.0, look=1, arm=10):
-    """Pirrakarr: small and square, a brown waistcoat, a plaited grey beard, a knitted cap."""
-    a = radians(arm)
-    ax, ay = 14+34*cos(a), -66-34*sin(a)
-    g = f'<g transform="translate({x} {y}) scale({s*look} {s})"><path d="M-9 -26 V-3 H-2 M9 -26 V-3 H16" fill="none" stroke="#3b3a36" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>'
-    g += f'<path d="M-22 -76 H20 L24 -20 H-24 Z" fill="#6f8f8a" stroke="{INK}" stroke-width="1.3" stroke-linejoin="round"/><path d="M-20 -76 H18 L21 -30 H-23 Z" fill="#7a5638" stroke="{INK}" stroke-width="1"/>'
-    g += f'<line x1="14" y1="-66" x2="{ax:.1f}" y2="{ay:.1f}" stroke="{PAPER}" stroke-width="13" stroke-linecap="round"/><line x1="14" y1="-66" x2="{ax:.1f}" y2="{ay:.1f}" stroke="#6f8f8a" stroke-width="10" stroke-linecap="round"/><circle cx="{ax:.1f}" cy="{ay:.1f}" r="5.6" fill="{SKIN}"/>'
-    g += f'<ellipse cx="1" cy="-93" rx="16" ry="17" fill="{SKIN}"/><path d="M-15 -90 C-14 -72 -4 -66 3 -66 C12 -67 18 -76 17 -88 C10 -82 -4 -82 -15 -90 Z" fill="#b9b4a8" stroke="{INK}" stroke-width=".7"/>'
-    g += ''.join(f'<ellipse cx="{4+(1.6 if i % 2 else -1.6)}" cy="{-63+i*7}" rx="6" ry="4.6" transform="rotate({24 if i % 2 else -24} 4 {-63+i*7})" fill="#c8c3b8" stroke="{INK}" stroke-width=".8"/>' for i in range(4))
-    g += f'<circle cx="4" cy="-34" r="3.4" fill="{RED}"/><path d="M-17 -96 C-17 -120 17 -122 18 -98 C8 -102 -6 -102 -17 -96 Z" fill="#8f4331" stroke="{INK}" stroke-width="1"/><circle cx="6" cy="-92" r="1.8" fill="{INK}"/><circle cx="13" cy="-92" r="1.8" fill="{INK}"/><path d="M2 -98 h7 M11 -98 h6" stroke="#8d897f" stroke-width="2.4"/></g>'
-    return g
-
-
-def quenna(x, y, s=1.0, look=1, arm=20, ear=False):
-    """Quennadom: broad, a green dress, a yellow headscarf; ear: the scarf pushed back from the ear."""
-    a = radians(arm)
-    ax, ay = 11+38*cos(a), -84-38*sin(a)
-    g = f'<g transform="translate({x} {y}) scale({s*look} {s})"><path d="M-7 -14 V-3 H-1 M8 -14 V-3 H14" fill="none" stroke="#5a3a28" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>'
-    g += f'<path d="M-13 -94 H13 C16 -70 24 -40 27 -12 H-27 C-24 -40 -18 -70 -13 -94 Z" fill="#5c7f4a" stroke="{INK}" stroke-width="1.3" stroke-linejoin="round"/><path d="M0 -76 H14 L22 -18 H-4 Z" fill="#efe3c8" stroke="{INK}" stroke-width=".8"/>'
-    g += f'<line x1="11" y1="-84" x2="{ax:.1f}" y2="{ay:.1f}" stroke="{PAPER}" stroke-width="12" stroke-linecap="round"/><line x1="11" y1="-84" x2="{ax:.1f}" y2="{ay:.1f}" stroke="#5c7f4a" stroke-width="9" stroke-linecap="round"/><circle cx="{ax:.1f}" cy="{ay:.1f}" r="5" fill="{SKIN}"/>'
-    g += f'<ellipse cx="1" cy="-111" rx="15" ry="16.5" fill="{SKIN}"/><path d="M-13 -100 C-22 -118 -10 -134 4 -131 C14 -129 17 -122 16 -116 C6 -122 -2 -120 -6 -112 C-6 -104 -2 -98 2 -95 C-4 -93 -10 -95 -13 -100 Z" fill="{GOLD}" stroke="{INK}" stroke-width="1.1"/>'
-    g += (f'<path d="M-15 -128 C-28 -122 -30 -104 -20 -94" fill="none" stroke="{GOLD}" stroke-width="7" stroke-linecap="round"/><path d="M-4 -115 q-7 -2 -6 5 q1 7 6 5" fill="#e6b68c" stroke="{INK}" stroke-width="1.1"/>' if ear else f'<path d="M0 -95 l-5 12 M2 -95 l5 11" stroke="{GOLD}" stroke-width="5" stroke-linecap="round"/>')
-    g += f'<circle cx="6" cy="-112" r="1.7" fill="{INK}"/><circle cx="12" cy="-112" r="1.7" fill="{INK}"/><path d="M5 -103 q4 2.5 7 0" fill="none" stroke="{INK}" stroke-width="1.4" stroke-linecap="round"/></g>'
-    return g
-
-
-def coil(x, y, s=1.0, n=4):
-    """A coil of rope that lies flat, seen from the side."""
-    g = f'<g transform="translate({x} {y}) scale({s})">'
-    for i in range(n): g += f'<ellipse cx="{2 if i % 2 else -1}" cy="{-7-i*10}" rx="{40-i}" ry="12" fill="{ROPE}" stroke="{DARK}" stroke-width="1.6"/>'+''.join(f'<path d="M{-32+k*11} {-2-i*10} l6 -8" stroke="{DARK}" stroke-width="1.3"/>' for k in range(7))
-    t = -7-(n-1)*10
-    return g+f'<ellipse cx="0" cy="{t-1}" rx="20" ry="5.4" fill="#5a4632"/></g>'
-
-
-def opens(a, p): return a % p in {x*x % p for x in range(1, p)}
+HE = ('bernard', dict(coat='#5d7a3a'))
+STONE, GRASS, SKY, PEACH = '#efece4', '#d5e2c4', '#cfe0f2', '#f6d3b0'
+TEXT = {
+    'en': dict(
+        no='No!', yes='square', fake='product says yes, no square', minus='product says no', none='common factor with 15',
+        turn='the sign changes', same='it stays', sum=['two changes', 'cancel out'], leaves=['7 leaves 3', '11 leaves 3'], under=['3 leaves 3', '5 leaves 1'],
+        step=['turn, reduce', 'take out 2', 'turn, reduce', 'turn, reduce', 'turn, reduce', 'turn, reduce', '2 · 2 · 2'], at='for', end='three changes: no',
+        ask='Is 893 prime? Ask it about 2.', stair=['the staircase', '893 leaves 5 by eight', '−1, the place 892'], power=['the power', '2 to the exponent 446', 'stops at 747'], end2='892 is not 747: 893 is not prime',
+        says=['19 says yes', '19 says no'], tells=['47 says yes', '47 says no'], symbol='symbol', real='squares', false='false yes',
+        road=[('A pear', 'no times no is plus'), ('A symbol', 'multiply the answers'), ('No is certain', 'yes is only perhaps'),
+              ('The law stays', 'threes cancel in pairs'), ('Quick stairs', 'no primes needed'), ('A test', 'compare with the power')],
+        titles=['A bare pear tree. Oliver stands under it with a stalk in his hand, Pirrakarr on the left and Alice on the right call No, and minus one stands above each of them',
+                'A dial with fifteen marks. 1 and 4 are blue, 2 and 8 have a blue ring, 7, 11, 13 and 14 are orange, the others are white',
+                'A table with 7 and 11 on the left and 3 and 5 at the top. In the column of 3 the sign changes twice, in the column of 5 it stays',
+                'A staircase of symbols from 1001 for 9907 down to 8 for 29. The last step has three changes of sign and ends with no',
+                'From one question two arrows lead to two boxes, one with the place 892 and one with the place 747. Below them stands that 893 is not prime',
+                'A square with four fields of 207 numbers each. The fields yes yes and no no are blue and have the symbol plus one. Only the first holds squares',
+                'Six steps: a pear, a symbol, no is certain, the law stays, quick stairs, a test']),
+    'vi': dict(
+        no='Không!', yes='số chính phương', fake='tích nói có, mà không phải', minus='tích nói không', none='có ước chung với 15',
+        turn='đổi dấu', same='giữ nguyên', sum=['đổi hai lần', 'thì như cũ'], leaves=['7 dư 3', '11 dư 3'], under=['3 dư 3', '5 dư 1'],
+        step=['lật, rút gọn', 'bỏ thừa số 2', 'lật, rút gọn', 'lật, rút gọn', 'lật, rút gọn', 'lật, rút gọn', '2 · 2 · 2'], at='trên', end='đổi dấu ba lần: không',
+        ask='893 có nguyên tố không? Hỏi về số 2.', stair=['cầu thang', '893 chia tám dư 5', '−1, tức vị trí 892'], power=['lũy thừa', '2 mũ 446', 'dừng ở 747'], end2='892 khác 747: 893 không nguyên tố',
+        says=['19 nói có', '19 nói không'], tells=['47 nói có', '47 nói không'], symbol='ký hiệu', real='số chính phương', false='chữ có giả',
+        road=[('Quả lê', 'trừ nhân trừ ra cộng'), ('Một ký hiệu', 'nhân các câu trả lời'), ('Không là chắc', 'có mới là có lẽ'),
+              ('Luật vẫn đúng', 'các số dư 3 khử nhau'), ('Cầu thang nhanh', 'chẳng cần thừa số'), ('Một phép thử', 'so với lũy thừa')],
+        titles=['Cây lê trụi quả. Oliver đứng dưới cây, tay cầm cái cuống, ông Pirrakarr bên trái và Alice bên phải cùng gọi Không, trên đầu mỗi người có số trừ một',
+                'Mặt đồng hồ mười lăm vạch. 1 và 4 màu xanh, 2 và 8 có viền xanh, 7, 11, 13 và 14 màu cam, các số còn lại màu trắng',
+                'Bảng có 7 và 11 bên trái, 3 và 5 ở trên. Trong cột 3 dấu đổi hai lần, trong cột 5 dấu giữ nguyên',
+                'Cầu thang ký hiệu từ 1001 trên mặt 9907 vạch xuống 8 trên mặt 29 vạch. Bậc cuối đổi dấu ba lần và kết thúc bằng không',
+                'Từ một câu hỏi có hai mũi tên dẫn tới hai ô, một ô có vị trí 892, một ô có vị trí 747. Bên dưới ghi 893 không nguyên tố',
+                'Hình vuông có bốn ô, mỗi ô 207 số. Ô có có và ô không không màu xanh, ký hiệu bằng cộng một. Chỉ ô đầu chứa số chính phương',
+                'Sáu bước: quả lê, một ký hiệu, không là chắc, luật vẫn đúng, cầu thang nhanh, một phép thử']),
+}
 
 
-def spot(cx, cy, r, i, n=12, ry=None):
-    a = 2*pi*i/n
-    return cx+r*sin(a), cy-(ry or r)*cos(a)
+def at(x, y, r, k, n):
+    a = radians(360 * k / n)
+    return x + r * sin(a), y - r * cos(a)
 
 
-def heads(*cs):
-    return '<defs>'+''.join(f'<marker id="h{c[1:]}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="{c}"/></marker>' for c in cs)+'</defs>'
+def pear(t, num):
+    s = Sheet(700, 350)
+    s.rect(0, 0, 700, 300, '#eaf1f3', 'none')
+    s.path('M0 292Q350 262 700 292V350H0Z', GRASS)
+    s.path('M392 306C400 230 388 190 396 120H416C414 190 420 230 428 306Z', '#7a5a3c', INK, 1.5)
+    for x, y, r in ((340, 84, 46), (400, 60, 56), (462, 82, 48), (402, 108, 50)):
+        s.dot(x, y, '#7f9b52', r)
+    for x, y in ((330, 66), (372, 92), (418, 44), (446, 100), (476, 66), (396, 118)):
+        s.path(f'M{x} {y}q10 -8 18 0q-8 8 -18 0Z', '#a9bd76')
+    s.line(470, 112, 474, 134, '#5b4630', 2.5)
+    s.add(kit.person(HE, 130, 330, 1.05, 1, 40))
+    s.add(kit.person('oliver', 320, 326, .92, 1, 40))
+    s.add(kit.person('alice', 560, 326, .92, -1, 40))
+    hx, hy = 356, 222
+    s.path(f'M{hx} {hy}Q{hx + 3} {hy - 14} {hx + 11} {hy - 20}', stroke='#4a3521', width=3.5)
+    s.path(f'M{hx - 6} {hy + 5}Q{hx} {hy - 6} {hx + 6} {hy + 5}Q{hx} {hy + 11} {hx - 6} {hy + 5}Z', '#e3c65a', INK, 1)
+    for x in (130, 600):
+        s.rect(x - 56, 20, 112, 70, '#fff', INK, 1.8, 14)
+        s.text(x, 48, t['no'], size=18, bold=True)
+        s.text(x, 78, '−1', ORANGE, size=22, bold=True)
+    s.poly([(122, 90), (138, 90), (130, 108)], '#fff', INK, 1.5)
+    s.poly([(576, 90), (592, 90), (574, 110)], '#fff', INK, 1.5)
+    return s
 
 
-BLUEP = '#4f7fb0'
+def dial(t, num):
+    s = Sheet(700, 350)
+    x, y, r = 190, 176, 134
+    s.add(f'<circle cx="{x}" cy="{y}" r="{r + 28}" fill="{STONE}" stroke="{INK}" stroke-width="2"/>')
+    kind = {a: 'yes' if q else 'fake' if m == 1 else 'minus' for a, _, _, m, q in ROWS}
+    look = {'yes': (BLUE, INK, 1.4, '#fff'), 'fake': (SKY, BLUE, 4, INK), 'minus': (ORANGE, INK, 1.4, '#fff'), 'none': ('#fff', GREY, 1.4, INK)}
+    for k in range(15):
+        fill, edge, w, ink = look[kind.get(k, 'none')]
+        cx, cy = at(x, y, r, k, 15)
+        s.add(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="19" fill="{fill}" stroke="{edge}" stroke-width="{w}"/>')
+        s.text(cx, cy + 6, k, ink, bold=True)
+    for k, what in enumerate(('yes', 'fake', 'minus', 'none')):
+        fill, edge, w, _ = look[what]
+        yy = 104 + 48 * k
+        s.add(f'<circle cx="408" cy="{yy}" r="14" fill="{fill}" stroke="{edge}" stroke-width="{w}"/>')
+        s.text(434, yy + 6, t[what], at='start')
+    return s
 
 
-def arch(x, y, w, h, fill, sw=2.4):
-    return f'<path d="M{x-w/2} {y} V{y-h+w/2} A{w/2} {w/2} 0 0 1 {x+w/2} {y-h+w/2} V{y} Z" fill="{fill}" stroke="{INK}" stroke-width="{sw}"/>'
+def pairs(t, num):
+    s = Sheet(700, 260)
+    x0, y0, w, h = 180, 66, 170, 76
+    for j, p in enumerate((3, 5)):
+        s.text(x0 + w * (j + .5), 28, p, size=20, bold=True)
+        s.text(x0 + w * (j + .5), 52, t['under'][j], size=15)
+    for i, q in enumerate((7, 11)):
+        s.text(60, y0 + h * (i + .5) + 7, q, size=20, bold=True)
+        s.text(122, y0 + h * (i + .5) + 6, t['leaves'][i], size=15)
+        for j, p in enumerate((3, 5)):
+            flips = q % 4 == p % 4 == 3
+            s.rect(x0 + w * j, y0 + h * i, w, h, PEACH if flips else SKY, INK, 1.5)
+            s.text(x0 + w * (j + .5), y0 + h * (i + .5) - 2, '−' if flips else '+', ORANGE if flips else BLUE, size=26, bold=True)
+            s.text(x0 + w * (j + .5), y0 + h * (i + .5) + 24, t['turn' if flips else 'same'], size=15)
+    s.arrow(530, 142, 566, 142, INK, 2.5)
+    s.text(636, 126, '(−) · (−) = +', size=17, bold=True)
+    for k, words in enumerate(t['sum']):
+        s.text(636, 156 + 22 * k, words, size=16)
+    s.text(265, 246, '77 = 7 · 11,  15 = 3 · 5', size=16)
+    return s
 
 
-# ---- 1: the quick answer, five doors
-b = [heads(RED), f'<rect width="720" height="330" fill="{PAPER}"/>', f'<path d="M20 292 H700" stroke="{INK}" stroke-width="2"/>']
-for i, (n, a) in enumerate(((893, 219), (219, 17), (17, 15), (15, 2))):
-    x, w = 100+i*172, 128-i*10
-    h = 246-i*16
-    b += [arch(x, 292, w, h, WALL), text(x, 292-h+52, n, 28, INK, 'middle', 'font-weight="700"'), arch(x, 292, 66, 108, '#fffdf7'), text(x, 254, a, 28, BLUE, 'middle', 'font-weight="700"')]
-    if i: b += [f'<path d="M{x-172+36} 236 C{x-120} 200 {x-80} {292-h+76} {x-30} {292-h+48}" fill="none" stroke="{RED}" stroke-width="3" marker-end="url(#h{RED[1:]})"/>']
-save('1-quick.svg', 720, 330, b, 'Four doors, each smaller than the one before: hall 893 with gate 219, hall 219 with gate 17, hall 17 with gate 15, hall 15 with gate 2; an arrow leads from each gate to the next hall')
+def stairs(t, num):
+    s = Sheet(700, 420)
+    tops = ((1001, 9907), (898, 1001), (449, 1001), (103, 449), (37, 103), (29, 37), (8, 29))
+    met = quick(1001, 9907)[1]
+    assert (898, 1001) in met and (103, 449) in met and (8, 29) in met
+    for k, (a, n) in enumerate(tops):
+        x, y = 20 + 66 * k, 24 + 54 * k
+        last = k == 6
+        s.rect(x, y, 170, 42, PEACH if last else SKY if k % 2 else '#fff', INK, 1.6, 6)
+        s.text(x + 85, y + 27, f'{a} {t["at"]} {n}', bold=True)
+        if not last:
+            s.path(f'M{x + 172} {y + 21}H{x + 204}V{y + 48}', stroke=INK, width=2.2)
+            s.poly([(x + 204, y + 53), (x + 199, y + 44), (x + 209, y + 44)], INK)
+            s.text(x + 214, y + 26, t['step'][k], at='start', size=16)
+        else:
+            s.text(x + 85, y + 64, t['step'][k] + ',  ' + t['end'], ORANGE, size=16, bold=True)
+    return s
 
-# ---- 2: midnight
-b = ['<rect width="720" height="420" fill="#4a4d55"/><rect y="336" width="720" height="84" fill="#6b655c"/>', '<circle cx="372" cy="250" r="230" fill="#f1d58a" opacity=".10"/><circle cx="372" cy="250" r="150" fill="#f1d58a" opacity=".12"/>']
-# the other stairs at the left
-b += [f'<path d="M0 {336-i*30} H{190-i*38} V{366-i*30} H0 Z" fill="#8d877b" stroke="{INK}" stroke-width="1.6"/>' for i in range(5)]
-b += [cat(152, 334, .62, 1)]
-# the door
-b += [arch(590, 350, 170, 270, STONE, 3), arch(590, 350, 126, 214, '#23242a', 2), text(590, 118, 893, 30, INK, 'middle', 'font-weight="700"')]
-# strokes on the wall: 44 tens
-for i in range(44):
-    g, r = divmod(i, 5)
-    x, y = 236+(g % 5)*50, 72+(g//5)*42
-    b += [f'<path d="M{x+r*8} {y} v26" stroke="#efe6d2" stroke-width="2.6" stroke-linecap="round"/>' if r < 4 else f'<path d="M{x-5} {y+21} L{x+31} {y+5}" stroke="#efe6d2" stroke-width="2.6" stroke-linecap="round"/>']
-# the lantern on the floor and the rope
-b += [f'<rect x="361" y="318" width="26" height="34" rx="4" fill="#f6dc94" stroke="{INK}" stroke-width="2.4"/><path d="M364 318 Q374 296 384 318" fill="none" stroke="{INK}" stroke-width="2.4"/>', coil(500, 394, .8, 3)]
-b += [person('alice', 440, 366, .9, -1, -20), person('oliver', 306, 370, .9, 1, -30), pirra(228, 380, .95, 1, -40), quenna(666, 384, .95, -1, -30)]
-save('2-midnight.svg', 720, 420, b, 'Midnight at the open door of 893, with many strokes in bundles of five on the wall; Alice, Oliver, Pirrakarr and Quennadom stand around a lantern, and the cat lies on the other stairs')
 
-# ---- 3: the hall of fifteen
-b = [heads(RED), f'<rect width="720" height="420" fill="{PAPER}"/>', f'<circle cx="220" cy="212" r="140" fill="{WALL}" stroke="{INK}" stroke-width="2"/>', text(220, 226, 15, 40, INK, 'middle', 'font-weight="700"')]
-sq = {x*x % 15 for x in range(1, 15)}
-for i in range(15):
-    x, y = spot(220, 212, 140, i, 15)
-    lx, ly = spot(220, 212, 174, i, 15)
-    b += [f'<circle cx="{x:.1f}" cy="{y:.1f}" r="21" fill="none" stroke="{RED}" stroke-width="3.4"/>' if i in (2, 8) else '', f'<circle cx="{x:.1f}" cy="{y:.1f}" r="14" fill="{ROPE if i == 0 else YES if i in sq else NO}" stroke="{INK}" stroke-width="2"/>', text(round(lx, 1), round(ly+8, 1), i, 22, RED if i in (2, 8) else INK, 'middle', 'font-weight="700"')]
-for cy, p, r in ((116, 3, 48), (306, 5, 60)):
-    b += [f'<circle cx="570" cy="{cy}" r="{r}" fill="{WALL}" stroke="{INK}" stroke-width="2"/>', text(570, cy+9, p, 28, INK, 'middle', 'font-weight="700"')]
-    for i in range(p):
-        x, y = spot(570, cy, r, i, p)
-        lx, ly = spot(570, cy, r+28, i, p)
-        hit = i in (2 % p, 8 % p)
-        b += [f'<circle cx="{x:.1f}" cy="{y:.1f}" r="19" fill="none" stroke="{RED}" stroke-width="3.2"/>' if hit else '', f'<circle cx="{x:.1f}" cy="{y:.1f}" r="12" fill="{ROPE if i == 0 else YES if opens(i, p) else NO}" stroke="{INK}" stroke-width="2"/>', text(round(lx+(6 if x > 571 else -6 if x < 569 else 0), 1), round(ly+7, 1), i, 20, RED if hit else INK, 'middle', 'font-weight="700"')]
-save('3-two-noes.svg', 720, 420, b, 'The ring of 15 with the open gates 1, 4, 6, 9 and 10 in white; the dark gates 2 and 8 have a red ring; beside it the small rings of 3 and of 5, where the places of 2 and of 8 are dark as well')
+def ways(t, num):
+    s = Sheet(700, 300)
+    s.rect(180, 14, 340, 44, STONE, INK, 2, 8)
+    s.text(350, 42, t['ask'], size=17, bold=True)
+    for x, words, fill, edge in ((60, t['stair'], SKY, BLUE), (390, t['power'], PEACH, ORANGE)):
+        s.rect(x, 104, 250, 104, fill, edge, 2, 8)
+        for k, v in enumerate(words):
+            s.text(x + 125, 133 + 29 * k, v, size=17, bold=k == 2, italic=k == 0)
+    s.arrow(290, 62, 210, 100, INK, 2.5)
+    s.arrow(410, 62, 490, 100, INK, 2.5)
+    s.text(350, 166, '≠', size=30, bold=True)
+    s.arrow(350, 184, 350, 234, INK, 2.5)
+    s.rect(160, 238, 380, 44, '#fff', INK, 2, 8)
+    s.text(350, 266, t['end2'], size=17, bold=True)
+    return s
 
-# ---- 4: two halls
-b = [f'<rect width="720" height="370" fill="{PAPER}"/>', f'<path d="M20 330 H700" stroke="{INK}" stroke-width="2"/>']
-for x, n, small in ((186, 893, ((19, 10), (47, 31))), (534, 1537, ((29, 16), (53, 7)))):
-    b += [arch(x, 330, 290, 300, WALL), text(x, 92, n, 36, INK, 'middle', 'font-weight="700"')]
-    for j, (p, a) in enumerate(small):
-        cx, y = x-66+132*j, opens(219, p)
-        ink = INK if y else '#fffdf7'
-        b += [arch(cx, 330, 104, 180, YES if y else NO), text(cx, 208, p, 26, ink, 'middle', 'font-weight="700"'), text(cx, 282, a, 38, BLUE if y else '#e79a86', 'middle', 'font-weight="700"')]
-save('4-two-halls.svg', 720, 370, b, 'Two large halls; in 893 the small halls 19 and 47 are dark, with the gates 10 and 31; in 1537 the small halls 29 and 53 are light, with the gates 16 and 7')
 
-# ---- the still of the play
-b = [f'<rect width="640" height="340" fill="{PAPER}"/>', arch(320, 320, 440, 296, WALL), text(320, 84, 15, 40, INK, 'middle', 'font-weight="700"')]
-for cx, p, a in ((226, 3, 2), (414, 5, 2)):
-    b += [arch(cx, 320, 140, 190, NO), text(cx, 192, p, 28, '#fffdf7', 'middle', 'font-weight="700"'), text(cx, 270, a, 44, '#fffdf7', 'middle', 'font-weight="700"')]
-save('play-still.svg', 640, 340, b, 'The hall of 15 with the two small halls of 3 and 5 inside, both dark, both with gate 2')
+def fields(t, num):
+    s = Sheet(700, 290)
+    x0, y0, w, h = 190, 44, 220, 110
+    for j, (e, words) in enumerate(zip((1, -1), t['tells'], strict=True)):
+        s.text(x0 + w * (j + .5), 30, words, size=16, bold=True)
+        for i, d in enumerate((1, -1)):
+            x, y, good = x0 + w * j, y0 + h * i, d * e == 1
+            s.rect(x, y, w, h, SKY if good else PEACH, INK, 1.6)
+            s.text(x + w / 2, y + 40, QUARTERS[d, e], size=22, bold=True)
+            s.text(x + w / 2, y + 66, f'{t["symbol"]} {"+1" if good else "−1"}', BLUE if good else '#b5521b', size=16)
+            if good:
+                s.text(x + w / 2, y + 92, t['real'] if d == 1 else t['false'], size=16, bold=True)
+    for i, words in enumerate(t['says']):
+        s.text(178, y0 + h * (i + .5) + 6, words, at='end', size=16, bold=True)
+    return s
+
+
+def road(t, num):
+    s = Sheet(700, 214)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    for k, make in enumerate((pear, dial, pairs, stairs, ways, fields, road)):
+        make(t, num).save(f'{k + 1:02d}', lang, t['titles'][k])
+
+
+both(draw, TEXT)
