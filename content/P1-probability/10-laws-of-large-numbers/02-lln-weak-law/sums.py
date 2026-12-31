@@ -2,7 +2,7 @@
 import random
 from fractions import Fraction as F
 from itertools import accumulate, product
-from math import atan, comb, pi, sqrt, tan
+from math import atan, comb, log, pi, sqrt, tan
 
 START = 1713  # the fixed start of the generator that fills the logbook
 
@@ -74,6 +74,10 @@ if __name__ == '__main__':
     # the lantern
     assert abs(2 / pi * atan(1) - .5) < 1e-12
     assert [round(ring(d), 6) for d in (10, 100, 1000)] == [.031647, .003183, .000318] and [round(d * ring(d), 2) for d in (10, 100, 1000)] == [.32] * 3
+    # left and right do not cancel to a number: twice as far on the right as on the left gives log(2)/pi instead of 0
+    part = log((1 + 4e12) / (1 + 1e12)) / (2 * pi)
+    assert abs(part - log(2) / pi) < 1e-9 and round(part, 2) == .22
+    assert JETTY[:12] == [-1, 0, 1, 2, 1, 0, 1, 2, 1, 0, 1, 0]
     r = random.Random(1)
     outside = sum(abs(sum(tan(pi * (r.random() - .5)) for _ in range(50)) / 50) > 1 for _ in range(4000)) / 4000
     assert abs(outside - .5) < .03  # the mean of 50 spots is outside of -1 to 1 as often as one spot
