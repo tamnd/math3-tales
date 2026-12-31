@@ -121,11 +121,11 @@ Bác thợ làm đèn trả công bằng ánh sáng. Tối hôm ấy, một tră
 
 ## Bí mật toán học
 
-> **Khi $X\ge0$.** Đồng hồ thứ $n$ làm tròn $X$ xuống bội số của $\frac1{2^n}$, và nếu được số lớn hơn $n$ thì ghi $n$. Gọi kết quả là $X_n$. Nó chỉ có hữu hạn giá trị, và
+> **Khi biến ngẫu nhiên $X\ge0$.** Đồng hồ thứ $n$ làm tròn $X$ xuống bội số của $\frac1{2^n}$, và nếu được số lớn hơn $n$ thì ghi $n$. Gọi kết quả là $X_n$. Nó chỉ có hữu hạn giá trị, và
 >
 > $$\mathbb{E}[X]=\lim_{n\to\infty}\mathbb{E}[X_n]$$
 >
-> là một số hoặc là $\infty$.
+> là một số hoặc là $\infty$. Đó là kỳ vọng (trung bình) của $X$.
 >
 > **Khi $X$ bất kỳ.** Sổ lãi là $X^+=\max(X,0)$, sổ lỗ là $X^-=\max(-X,0)$. Nếu cả hai có trung bình hữu hạn thì $X$ gọi là **khả tích**, và
 >

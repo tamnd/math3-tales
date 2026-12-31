@@ -121,11 +121,11 @@ The lamp maker paid his fee in light, and that evening his hundred lamps, or tho
 
 ## The mathematical secret
 
-> **For $X\ge0$.** Watch number $n$ rounds $X$ down to a multiple of $\frac1{2^n}$, and shows $n$ if this is more than $n$. Call the result $X_n$. It has finitely many values, and
+> **For a random variable $X\ge0$.** Watch number $n$ rounds $X$ down to a multiple of $\frac1{2^n}$, and shows $n$ if this is more than $n$. Call the result $X_n$. It has finitely many values, and
 >
 > $$\mathbb{E}[X]=\lim_{n\to\infty}\mathbb{E}[X_n]$$
 >
-> which is a number or $\infty$.
+> which is a number or $\infty$. This is the mean (the expected value) of $X$.
 >
 > **For every $X$.** The book of gains is $X^+=\max(X,0)$, and the book of losses is $X^-=\max(-X,0)$. If both have a finite mean, $X$ is called **integrable**, and
 >
