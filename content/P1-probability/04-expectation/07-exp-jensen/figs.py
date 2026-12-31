@@ -12,7 +12,7 @@ TEXT = {
         speed='speed in kilometres an hour', time='hours', times=['mean time 3 h', 'at the mean speed 2 h 40 min'],
         cube=['a hill: the line runs below', 'a bowl: the line runs above'],
         road=[('Two clerks', 'four pennies or five?'), ('Up and down', '5 more, 3 less'), ('A curved price', 'the line runs above'),
-              ('A stick below', 'every weight lies above it'), ('Bowl or hill', 'the direction turns'), ('Mean last', 'calculate first, then weigh')],
+              ('A stick below', 'no weight lies below it'), ('Bowl or hill', 'the direction turns'), ('Mean last', 'calculate first, then weigh')],
         titles=['The glazier with a pane of side 1 and a pane of side 3, and below two panes of side 2',
                 'The curve of the square with the points (1, 1) and (3, 9). The middle of their line is at 5, the curve at 4',
                 'The curve of the square and the line 4x minus 4, which touches it at 2. At 1 and 3 the curve is higher',
@@ -20,13 +20,13 @@ TEXT = {
                 'Twice the curve of the cube. From -3 to -1 the line lies below the curve, from 1 to 3 above it',
                 'Six steps from two clerks to the rule: mean last']),
     'vi': dict(
-        real='kính vỡ thật', dream='kính của người thư ký thứ nhất', sums=['1 + 9 = 10 xu', '4 + 4 = 8 xu'],
+        real='kính vỡ thật', dream='kính theo người thư ký thứ nhất', sums=['1 + 9 = 10 xu', '4 + 4 = 8 xu'],
         mean='trung bình của hai giá: 5', curve='trên đường cong: 4', side='cạnh', price='giá',
         stick='chiếc gậy', bowl='cái bát', touch='chạm ở chỗ trung bình',
         speed='tốc độ, ki-lô-mét một giờ', time='giờ', times=['thời gian trung bình: 3 giờ', '2 giờ 40 phút ở tốc độ 4,5'],
         cube=['ngọn đồi: đoạn thẳng nằm dưới', 'cái bát: đoạn thẳng nằm trên'],
         road=[('Hai thư ký', 'bốn xu hay năm xu?'), ('Lên và xuống', 'thêm 5, bớt 3'), ('Đường cong giá', 'đoạn thẳng nằm trên'),
-              ('Gậy ở dưới', 'mọi quả cân nằm cao hơn'), ('Bát hay đồi', 'dấu đổi chiều'), ('Trung bình sau', 'tính trước rồi mới cân')],
+              ('Gậy ở dưới', 'không quả cân nào thấp hơn'), ('Bát hay đồi', 'dấu đổi chiều'), ('Trung bình để sau', 'tính trước rồi mới cân')],
         titles=['Bác thợ lắp kính với tấm cạnh 1 và tấm cạnh 3, bên dưới là hai tấm cạnh 2',
                 'Đường cong bình phương với các điểm (1; 1) và (3; 9). Điểm giữa đoạn thẳng cao 5, đường cong cao 4',
                 'Đường cong bình phương và đường thẳng 4x trừ 4 chạm nó tại 2. Tại 1 và 3 đường cong cao hơn',
@@ -98,12 +98,12 @@ def below(t, num):
     s = Sheet(700, 370)
     p = axes(s, 130, 320, 130, 28, (1, 2, 3), (1, 4, 8, 9), num, (t['side'], t['price']))
     s.curve([p(k / 20, square(k / 20)) for k in range(65)], BLUE, 3)
-    s.line(*p(.8, stick(.8)), *p(3.25, stick(3.25)), '#8a5a2b', 6)
+    s.line(*p(.8, stick(.8)), *p(3.25, stick(3.25)), '#8a5a2b', 3)
     for x in (1, 3):
         s.line(*p(x, stick(x)), *p(x, square(x)), GREY, 2, '4 3')
         s.dot(*p(x, square(x)), BLUE, 7)
         s.dot(*p(x, stick(x)), '#8a5a2b', 6)
-    s.dot(*p(2, 4), ORANGE, 8)
+    s.dot(*p(2, 4), ORANGE, 5)
     x, y = p(2, 4)
     s.text(x - 16, y - 14, t['touch'], ORANGE, at='end', bold=True)
     s.text(p(2.5, 0)[0] + 16, p(0, 5.4)[1], t['stick'], '#8a5a2b', at='start', bold=True)
@@ -143,6 +143,10 @@ def cube(t, num):
         for v in xs:
             s.line(x0 + v * u, y0 - 4, x0 + v * u, y0 + 4, INK, 1.4)
             s.text(x0 + v * u, y0 + (-12 if k == 0 else 23), num(v), size=15)
+        for v in (10, 20):                                                       # a scale on the upright axis
+            w = v if k else -v
+            s.line(p(0, w)[0] - 4, p(0, w)[1], p(0, w)[0] + 4, p(0, w)[1], INK, 1.4)
+            s.text(p(0, w)[0] + (-10 if k else 10), p(0, w)[1] + 5, num(w), at='end' if k else 'start', size=15)
         s.curve([p(j / 20 * (1 if k else -1), (j / 20) ** 3 * (1 if k else -1)) for j in range(61)], BLUE, 3)
         a, b = xs[0], xs[2]
         s.line(*p(a, a ** 3), *p(b, b ** 3), ORANGE, 2.5)

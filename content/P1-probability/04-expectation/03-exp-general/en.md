@@ -88,7 +88,7 @@ The first watch has jumps of $\frac12$ hour and gives up at 1. The second has ju
 
 ![Figure 4. One lamp of 1.7 hours and the first four watches. Each watch shows the last mark that the lamp has reached.](figs/04-en.svg)
 
-At first the watch gives up too early. After that only the jump is missing, and it shrinks to nothing. This happens with each finite time. So whatever the chance number $X\ge0$ is, every watch has a finite table and a mean from 4.1. These means never go down. Then there are only two cases (N1, the volume on calculus, proves it): either they climb towards one number, their **limit**, or they grow beyond every number. Mr Edmund wrote it on a new card: **the mean of $X$ is the limit of the means of the watches.** In the second case we say that it is infinite.
+At first the watch gives up too early. After that only the jump is missing, and it shrinks to nothing. This happens with each finite time. So whatever the random variable $X\ge0$ is, every watch has a finite table and a mean from 4.1. These means never go down. Then there are only two cases (N1, the volume on calculus, proves it): either they climb towards one number, their **limit**, or they grow beyond every number. Mr Edmund wrote it on a new card: **the mean of $X$ is the limit of the means of the watches.** In the second case we say that it is infinite.
 
 Is this a third kind of mean, beside the two that we had? No. For a number on hooks it gives the sum of 4.1. For a board it gives the integral of 4.2, where Alice also rounded down and then took thinner strips. We take both facts on trust. The proofs are in N6, the volume on measure.
 
