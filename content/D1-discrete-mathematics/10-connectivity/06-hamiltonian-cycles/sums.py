@@ -87,6 +87,15 @@ if __name__ == '__main__':
                     assert pieces(rest, [e for e in es if e[0] in rest and e[1] in rest]) <= k
         if min(len(v) for v in near('12345', es).values()) >= 3:
             assert yes
+    # the map of Petersen passes the test of the pieces, and has no round trip
+    five = [a + b for a, b in combinations('01234', 2)]
+    name = dict(zip(five, 'abcdefghij', strict=True))
+    petersen = [name[p] + name[q] for p, q in combinations(five, 2) if not set(p) & set(q)]
+    assert len(petersen) == 15 and all(len(v) == 3 for v in near('abcdefghij', petersen).values()) and not round_trips('abcdefghij', petersen)
+    for k in range(1, 10):
+        for s in combinations('abcdefghij', k):
+            rest = [p for p in 'abcdefghij' if p not in s]
+            assert pieces(rest, [e for e in petersen if e[0] in rest and e[1] in rest]) <= k
     # Dirac's six
     assert all(len(v) == 3 for v in near(*SIX).values()) and marks(ROPE, SIX[1]) == ({1, 3, 4}, {5, 3, 2})
     assert RING in round_trips(*SIX)

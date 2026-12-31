@@ -7,7 +7,7 @@ by: "A guest at supper"
 
 Twenty cards lay on the table, and they all said the same: *Do come to supper. Do not come twice.*
 
-The second sentence is good manners in the Archipelago. A guest who comes again shows that he did not get enough the first time. So the twenty islands had agreed on a supper with twenty courses, one on each island. Soup and coats were on island A, and there the four guests had to be back at the end of the evening to fetch the coats. In between they were to visit each other island exactly once. The order was left to them, which was generous, and a mistake.
+The second sentence is good manners in the Archipelago. A guest who comes again shows that he did not get enough the first time. So the twenty islands had agreed on a supper with twenty courses, one on each island. Soup and coats were on island A, and there the four guests had to be back at the end of the evening to fetch the coats. In between they were to visit each other island exactly once. The order was left to them.
 
 ![Figure 1. The twenty islands with the letters from A to T. The thirty bridges are the lines. Three of them end at each island.](figs/01-en.svg)
 
@@ -27,16 +27,16 @@ A round trip over twenty islands has twenty bridges. The other ten nobody needs.
 
 So the numbers of the bridges say nothing here. Four small maps show it. For two of them all numbers are even, so that a walk over all bridges leads home again, and for two they are not. And in both pairs there is one map with a round trip over all islands, and one without.
 
-![Figure 2. Four small maps. Even numbers do not decide whether there is a round trip over all islands.](figs/02-en.svg)
+![Figure 2. Four small maps. The first line says whether one can cross each bridge once and come home, the second whether one can visit each island once and come home.](figs/02-en.svg)
 
 | Map | Bridges at the islands | Each bridge once and home | Each island once and home |
 |---|---|---|---|
-| ring | 2, 2, 2, 2 | yes | yes |
+| ring of four | 2, 2, 2, 2 | yes | yes |
 | bow | 2, 2, 4, 2, 2 | yes | **no**, the middle comes twice |
 | square with cross | 3, 3, 3, 3 | **no** | yes, round the outside |
 | star | 1, 1, 1, 3 | no | no |
 
-A round trip that visits each place exactly once and ends where it began is called a **Hamiltonian cycle**. If it does not come home, but visits each place once, it is a **Hamiltonian path**.
+In this tale a round trip always means this: it visits each place exactly once and ends where it began. Its name is **Hamiltonian cycle**. A way that visits each place once, but does not come home, is a **Hamiltonian path**.
 
 ## Twenty courses and no coat
 
@@ -52,7 +52,7 @@ So Alice went back step by step and tried other turns, and at last she had it:
 
 *A, B, C, D, E, N, M, L, K, J, I, H, G, P, Q, R, S, T, O, F, A.*
 
-**Whoever says "yes" has only to show the round trip.** The others can check it in two minutes. One reads the twenty letters and sees that none is missing and none stands there twice, and one finds each of the twenty bridges on the map. To check is easy. To find is the hard part.
+**Whoever says "yes" has only to show the round trip.** The others can check it in two minutes. One reads the twenty letters and sees that none is missing and none stands there twice, and one finds each of the twenty bridges on the map.
 
 ## How long is the search?
 
@@ -67,9 +67,9 @@ From A there are three ways to go. At each later island one has come over one br
 | 40 | 824 633 720 832 |
 | 100 | a number with 30 digits |
 
-Each ten islands more mean ten more choices between two, and so the number grows by the factor $2^{10}=1024$. Cleverer searches leave out a great deal of this. But a method that is fast on *every* map, as the counting of odd places was in the last tale, nobody knows. And nobody has proved that there is none. This we have to take on trust from the people who have looked for it. They have looked for a long time.
+Each ten islands more mean ten more choices between two, and so the number grows by the factor $2^{10}=1024$. Cleverer searches leave out a great deal of this. But a method that is fast on *every* map, as the counting of odd places was in the last tale, nobody knows. And nobody has proved that there is none. This we have to take on trust from the people who study such searches.
 
-![Figure 4. Each ten islands more make the search about a thousand times longer.](figs/04-en.svg)
+![Figure 4. Ten islands more make the search about a thousand times longer. The bars seem to grow only a little, because each step to the right means "times 1000".](figs/04-en.svg)
 
 ## How one says no
 
@@ -83,11 +83,13 @@ But what is left of a round trip, if one takes two places out of it? A ring with
 
 **If one removes some places, and more pieces are left than one has removed places, then there is no round trip.** The bow from the table is such a case as well: remove the one island in the middle, and two pieces are left.
 
-This is a good reason for a "no", but it does not always come when it is needed. There are maps on which no such places can be found, and still there is no round trip. If the test finds nothing, we know nothing.
+This is a good reason for a "no", but it is not always there. A well-known map is named after Julius Petersen: five islands in a ring outside, five inside that are joined like a five-pointed star, and from each outer island a bridge to the inner one beside it. Whatever one removes there, never more pieces are left than places are gone. And yet it has no round trip, as one finds by trying all ways. So if the test finds nothing, we know nothing.
 
 ## How one can promise a yes
 
-At the cheese, on island R, the hostess asked how the islands ought to build, so that every guest finds a round trip, on whatever map. Professor Abel put down his fork, for to this there is an answer. **If each of $n$ islands, three or more, has bridges to at least half of $n$ islands, there is always a round trip.** Six islands with three bridges each, for example.
+At the cheese, on island R, the hostess asked how the islands ought to build, so that every guest finds a round trip, on whatever map. Professor Abel put down his fork, for to this there is an answer. **If there are $n$ islands, three or more, and each one has bridges to at least $n/2$ other islands, there is always a round trip.** Six islands with three bridges each, for example.
+
+The reason is the longest one of this chapter. Whoever wants to believe the professor for today can go on at the cake on island F.
 
 To see why, one lays a rope over the map, along bridges from island to island, and over no island twice. It shall be a rope that is as long as possible. On the six islands of the picture it has passed 1, 2, 3, 4, 5 and 6.
 
@@ -98,9 +100,9 @@ Look at the left end. All bridges from there lead to islands under the rope. If 
 | left end, 1 | 2, 4, 5 | before the island | 1-2, 3-4, 4-5 |
 | right end, 6 | 5, 3, 2 | behind the island | 5-6, 3-4, 2-3 |
 
-These are six marks, but the rope has only five gaps. So some gap has two marks, here the one between 3 and 4. That means: there is a bridge from 1 to 4, and there is a bridge from 6 to 3. Now one cuts the rope in this gap and lays it anew, from 1 to 3 as before, from 3 over to 6, back to 4, and from 4 home to 1.
+These are six marks, but the rope has only five gaps. So some gap has two marks, here the one between 3 and 4. One end alone never marks a gap twice, because its bridges lead to different islands. So one mark comes from the left end and one from the right end. That means: there is a bridge from 1 to 4, and there is a bridge from 6 to 3. Now one cuts the rope in this gap and lays it anew, from 1 to 3 as before, from 3 over to 6, back to 4, and from 4 home to 1.
 
-![Figure 6. Above: the rope with the marks. The gap between 3 and 4 has two. Below: the rope is cut there and becomes a ring.](figs/06-en.svg)
+![Figure 6. Above: the rope with the marks. The gap between 3 and 4 has two. The marks 1-2 and 5-6 come from bridges on the rope itself. Below: the rope is cut there and becomes a ring.](figs/06-en.svg)
 
 It works in the same way for $n$ islands. The two ends give at least half of $n$ marks each, together at least $n$. The rope covers at most $n$ islands, so it has at most $n-1$ gaps. One gap must have two marks, and the rope becomes a ring.
 
@@ -117,15 +119,15 @@ On F, the twentieth island, there was cake, and Alice gave a toast, because some
 ::: {.verse}
 **A Toast at the Twentieth Table**
 
-| To cross each bridge, just count them right,
-|     And off you go, and that is all.
-| To see each island in one night,
+| One piece, two odd at most: you may
+|     Cross every bridge, and that is all.
+| To see each island in one day,
 |     You try, and turn, and hit a wall.
 |
 | If someone shows a way, you see
 |     In two short minutes that it's true.
-| If no one does, it still may be
-|     That there is one that no one knew.
+| If no one does, then wait and see:
+|     There may be one that no one knew.
 |
 | So here's to those who search and trace
 |     And start again from A, unbowed,
@@ -153,14 +155,14 @@ How to read the signs: $n$ is the number of the vertices, and $k$ the number of 
 | Not Euler's question | The third bridge may rest | To keep the two rules apart |
 | Yes | Show the list of letters | Checked in two minutes |
 | No | Two landings gone, three huts left | A reason in place of a long search |
-| No fast method is known | Ten islands more, a thousand times longer | To be patient with timetables |
+| No fast method is known | Ten islands more, a thousand times longer | To know why the search takes so long |
 | Dirac | Six marks in five gaps | A promise if there are many bridges |
 
 ## Think about it
 
 1. Eight islands lie like the corners of a cube, and the edges are the bridges. Is there a round trip? Does the promise with the half hold here?
 2. Three landings and four huts: each hut has a bridge to each landing, and there are no others. Is there a round trip?
-3. Why is "half of $n$" in the promise not simply a little less? Look at the two landings and the three huts.
+3. Why can the $n/2$ in the promise not be made a little smaller? Look at the two landings and the three huts.
 
 ::: {.answers}
 **Answers.** 1. Yes: go round three edges of the floor, up, round three edges of the ceiling, and down. The promise asks for four bridges at each of the eight islands, and there are only three, so it says nothing. 2. No. Without the three landings four pieces are left. 3. There $n=5$, and each place has at least two bridges. That is only a little less than $2.5$, and there is already no round trip.

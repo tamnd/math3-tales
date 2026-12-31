@@ -1,22 +1,22 @@
 """The seven pictures of D1 10.6. The islands, the ways and the marks come from sums.py."""
-from math import cos, pi, sin
+from math import cos, log, pi, sin
 
 from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
 from sums import BRIDGES, HUTS, INN, MID, OUT, RING, ROPE, SIX, SMALL, SPIRAL, TRIP, marks
 
 TEXT = {
-    'en': dict(names=dict(ring='ring', bow='bow', square='square with cross', star='star'), all_='each bridge once: yes', not_='each bridge once: no', yes='each island once: yes', no='each island once: no',
+    'en': dict(names=dict(ring='ring of four', bow='bow', square='square with cross', star='star'), all_='all bridges, home: yes', not_='all bridges, home: no', yes='all islands, home: yes', no='all islands, home: no', step='times 1000',
                one='no bridge home', two='home again', ways='ways to try, at most', axis='islands', L='landing', hut='hut', before='two landings, three huts', gone='three pieces', cut='two pieces', left='left end: before the island', right='right end: behind the island',
-               road=[('The odd numbers', 'say nothing here'), ('To say yes', 'show the round trip'), ('The search', 'no fast method is known'), ('To say no', 'too many pieces left'), ('The long rope', 'six marks, five gaps'), ('Many bridges', 'then always a round trip')],
+               road=[('Odd numbers', 'three at each, and it works'), ('To say yes', 'show the 20 letters'), ('The search', '10 islands more: times 1024'), ('To say no', '2 places gone, 3 pieces'), ('The long rope', '6 marks, 5 gaps'), ('Many bridges', 'n/2 at each: always yes')],
                titles=['The twenty islands in three rings: A to E outside, F to O between, P to T inside', 'Four small maps: a square, two triangles with one common corner, a square with both diagonals, a star with three rays',
                        'Left: a way over all islands from A to T. Right: a closed way over all islands', 'Bars for 20, 30 and 40 islands on a scale on which each step means a thousand times more',
                        'The map with two landings and three huts, the three huts alone, and a ring with two places taken out', 'The rope 1 to 6 with three marks from each end, and the ring 1, 2, 3, 6, 5, 4', 'Six steps from the odd numbers to the promise']),
-    'vi': dict(names=dict(ring='chiếc vòng', bow='chiếc nơ', square='vuông có hai đường chéo', star='ngôi sao'), all_='mỗi cầu một lần: có', not_='mỗi cầu một lần: không', yes='mỗi đảo một lần: có', no='mỗi đảo một lần: không',
-               one='không có cầu về nhà', two='về đến nhà', ways='số lối phải thử, nhiều nhất là', axis='đảo', L='cầu tàu', hut='lều', before='hai cầu tàu, ba lều', gone='ba mảnh', cut='hai mảnh', left='đầu trái: ngay trước đảo', right='đầu phải: ngay sau đảo',
-               road=[('Các số lẻ', 'ở đây không cho biết gì'), ('Nói "có"', 'đưa ra một vòng'), ('Đi tìm', 'chưa ai biết cách nhanh'), ('Nói "không"', 'còn lại quá nhiều mảnh'), ('Sợi dây dài nhất', 'sáu dấu, năm khoảng'), ('Có nhiều cầu', 'thì luôn có một vòng')],
-               titles=['Hai mươi hòn đảo xếp thành ba vòng: A đến E ở ngoài, F đến O ở giữa, P đến T ở trong', 'Bốn bản đồ nhỏ: hình vuông, hai tam giác chung một góc, hình vuông có hai đường chéo, ngôi sao ba cánh',
+    'vi': dict(names=dict(ring='vòng bốn đảo', bow='chiếc nơ', square='hình vuông có hai đường chéo', star='ngôi sao'), all_='mọi cầu, về nhà: có', not_='mọi cầu, về nhà: không', yes='mọi đảo, về nhà: có', no='mọi đảo, về nhà: không', step='gấp 1000 lần',
+               one='không có cầu về nhà', two='về đến nhà', ways='số lối phải thử, nhiều nhất là', axis='đảo', L='bến', hut='lều', before='hai bến, ba lều', gone='ba mảnh', cut='hai mảnh', left='đầu trái: ngay trước đảo', right='đầu phải: ngay sau đảo',
+               road=[('Số lẻ', 'đảo nào cũng 3, vẫn được'), ('Nói "có"', 'đưa ra 20 chữ cái'), ('Đi tìm', 'thêm 10 đảo: gấp 1024 lần'), ('Nói "không"', 'bỏ 2 nơi, còn 3 mảnh'), ('Sợi dây dài nhất', '6 dấu, 5 khoảng'), ('Có nhiều cầu', 'mỗi đảo n/2: luôn có')],
+               titles=['Hai mươi hòn đảo xếp thành ba vành: A đến E ở ngoài, F đến O ở giữa, P đến T ở trong', 'Bốn bản đồ nhỏ: hình vuông, hai tam giác chung một góc, hình vuông có hai đường chéo, ngôi sao ba cánh',
                        'Bên trái: một lối qua mọi đảo từ A đến T. Bên phải: một lối khép kín qua mọi đảo', 'Các cột cho 20, 30 và 40 đảo trên một thang mà mỗi nấc là gấp nghìn lần',
-                       'Bản đồ có hai cầu tàu và ba túp lều, ba túp lều còn lại, và một vòng bỏ đi hai nơi', 'Sợi dây 1 đến 6 với ba dấu từ mỗi đầu, và vòng 1, 2, 3, 6, 5, 4', 'Sáu bước từ các số lẻ đến lời hứa']),
+                       'Bản đồ có hai bến và ba túp lều, ba túp lều còn lại, và một vòng bỏ đi hai nơi', 'Sợi dây 1 đến 6 với ba dấu từ mỗi đầu, và vòng 1, 2, 3, 6, 5, 4', 'Sáu bước từ các số lẻ đến lời hứa']),
 }
 PLAIN = '#b9b2a2'
 
@@ -80,13 +80,19 @@ def draw(lang, t, num):
     s.text(525, 362, t['two'], bold=True)
     s.save('03', lang, t['titles'][2])
 
-    s = Sheet(700, 200)
+    s = Sheet(700, 236)
+    for i in range(5):
+        s.line(150 + 100 * i, 42, 150 + 100 * i, 206, PLAIN, 1.2, '4 4')
+        if i:
+            s.arrow(54 + 100 * i, 210, 146 + 100 * i, 210, GREY, 1.6)
+            s.text(100 + 100 * i, 229, t['step'], size=14)
     s.text(150, 28, t['ways'], at='start', bold=True)
     for i, n in enumerate((20, 30, 40)):
         y = 48 + 50 * i
         s.text(132, y + 23, f"{n} {t['axis']}", at='end')
-        s.bar(150, y, 100 * (i + 2) - 20, 34, BLUE, .75)
-        s.text(150 + 100 * (i + 2) - 8, y + 23, f'{3 * 2 ** (n - 2):,}'.replace(',', '\u2009'), at='start', bold=True)
+        long = 100 * log(3 * 2 ** (n - 2)) / log(1000)
+        s.bar(150, y, long, 34, BLUE, .75)
+        s.text(150 + long + 8, y + 23, f'{3 * 2 ** (n - 2):,}'.replace(',', '\u2009'), at='start', bold=True)
     s.save('04', lang, t['titles'][3])
 
     s = Sheet(700, 270)
