@@ -1,237 +1,173 @@
 ---
 title: At Most This Late
+form: 2
+quote: The lamp ship arrives at 4.10, probably. Complaints about the word probably are received at 4.10, certainly.
+by: The timetable on the quay
 ---
 
-::: sofar
-**The story so far.** Oliver and Alice earn ten coins at the ferry, for the new lamp of the hotel. They can count guests who are not there yet, and one roll of tickets is enough for two queues. Yesterday evening a letter came. The ship with the lamps is due on Sunday, at ten past four, at the long mole. Eight people in the town have a ticket for a lamp. At noon on Sunday the ferryman must know if he takes the barge along. He has asked the letter how late the ship will be. Today is Wednesday.
+Three people stood in front of the hut, and each wanted to know something else about the same ship.
+
+The hotel cook asked how likely it was that the ship would be in by 5.10, because then he could still light the lamps in time. The piano tuner asked how likely it was that it would come later than 6.10, because then he would rather have supper first. The boy who scrubs the plank only wanted to know if it would come at 4.10 exactly. He had bet the washing-up on it.
+
+The ship is called the lamp ship, because it brings the oil for all the lamps in town. The ferryman scratched his beard under the yellow hat. Three questions, three sums. And behind the tuner the next people were already standing in line.
+
+## The harbour book
+
+The ship is due at 4.10, and it never comes earlier. The oil quay has a small basin of its own behind a chain, and the chain drops at 4.10. Other boats use other quays and come when they like. If the lamp ship lies in front of the chain in time, it glides in at 4.10 exactly. Otherwise it is still out in the fog and feels its way. By 7.10 it has always been in so far.
+
+The harbour master has written down 200 afternoons, and he irons his figures.
+
+| When the lamp ship came | Afternoons |
+|---|---:|
+| at 4.10 exactly | 50 |
+| after 4.10, by 4.40 | 25 |
+| after 4.40, by 5.10 | 25 |
+| after 5.10, by 5.40 | 25 |
+| after 5.40, by 6.10 | 25 |
+| after 6.10, by 6.40 | 25 |
+| after 6.40, by 7.10 | 25 |
+
+![Figure 1. The 200 ships of the harbour book. A quarter of them stands on one single point of time, and the others are spread evenly over three hours.](figs/01-en.svg)
+
+From this Alice made a model. With the chance $\tfrac14$ the ship comes at 4.10 exactly. With the chance $\tfrac34$ it comes later, and then all moments of the three hours are equally likely. This is an assumption about the ship. The harbour book speaks for it, but it is no proof.
+
+## A jar with peas
+
+The ferryman had an empty pickle jar and a sack of dried peas. He let the afternoon pass once more in his thoughts, for all 200 ships at the same time. Whenever a ship was in, he threw a pea into the jar.
+
+At 4.10, 50 peas fell in with one rattle. After that they fell one by one. At any time, one glance at the jar tells how many ships are in **by then**.
+
+![Figure 2. The jar at four times. The level shows how many of the 200 ships are in by then.](figs/02-en.svg)
+
+| By | 4.10 | 4.40 | 5.10 | 5.40 | 6.10 | 6.40 | 7.10 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Ships that are in | 50 | 75 | 100 | 125 | 150 | 175 | 200 |
+| Share of all ships | 1/4 | 3/8 | 1/2 | 5/8 | 3/4 | 7/8 | 1 |
+
+Now the times between. Let $t$ be the delay in hours, so that $t=0$ is 4.10 and $t=1$ is 5.10. Take $t=1$ first. The punctual ships are in, and they are a quarter of all ships. The late ships are three quarters of all. They spread evenly over three hours, and one hour has passed, so a third of them is in. A third of three quarters is a quarter. Together this makes $\tfrac14+\tfrac14=\tfrac12$, as in the table.
+
+For any $t$ from 0 to 3, the share $\tfrac t3$ of the late ships is in. Of all ships this is $\tfrac t3\cdot\tfrac34=\tfrac t4$. So
+
+$$F(t)=\tfrac14+\tfrac t4=\frac{1+t}4$$
+
+Before 4.10 no ship is in, so $F(t)=0$ for negative $t$. After 7.10 all of them are in, so $F(t)=1$ for $t>3$.
+
+![Figure 3. The distribution function of the delay. Up to 4.10 it lies at 0, there it jumps to a quarter, and then it climbs to 1.](figs/03-en.svg)
+
+This is the **distribution function**: for each number $t$ it gives the chance that the delay is at most $t$. It is one curve for all the people in the line.
+
+## The ship that sailed backwards
+
+Oliver drew his own curve, without peas. He let it climb until five o'clock and then come down again, gently, towards evening. He could explain it too. Late in the evening hardly any ship comes in. So the chance gets smaller there, and so the curve goes down.
+
+The ferryman looked at the paper for a long time. "WHICH SHIP," he asked, "DO YOU SEND BACK TO SEA?"
+
+![Figure 4. Oliver's curve says: at 5.10 more ships are in than at 7.10. Then one of them must have left again.](figs/04-en.svg)
+
+Oliver had mixed up two questions. "How likely is it that the ship comes in just now?" can become smaller in the evening. "How likely is it that the ship is in by now?" cannot. If a ship is in by five, it is in by six as well. So the set "by six" has all the ships of "by five" and a few more, and a larger set never has a smaller chance.
+
+![Figure 5. A strip is the set of all times up to one hour. It reaches back as far as one likes, also to times at which no ship comes. Each strip lies inside the next one.](figs/05-en.svg)
+
+So a distribution function never goes down. It may stay level for a while, when no ship comes in, and it may jump. Far to the right it comes as near to 1 as one likes, because sooner or later "by then" takes in every ship. Far to the left it comes as near to 0 as one likes, because no ship is earlier than all times. The curve of the lamp ship even reaches both values.
+
+::: {.verse}
+**The Falling Line**
+
+| He drew a hill. It climbed till five,
+| And after five he let it fall.
+| "So late," he said, "few ships arrive,
+| And soon there will be none at all."
+|
+| "The ships that came by half past four
+| Are in the port at eight o'clock.
+| Which one of them shall leave the shore
+| And sail out backwards from the dock?"
+|
+| The line that counts them, one by one,
+| Can jump, can climb, can lie there still,
+| But no arrival is undone:
+| It does not sink, and never will.
 :::
 
-At seven o'clock in the morning there was a queue in front of the hut. It didn't want to go across. It wanted to know something.
+## Three answers from one curve
 
-"Is she on time?" asked the baker, who had a ticket for a lamp and flour in his eyebrows.
+Now the line in front of the hut moved quickly.
 
-"Will she come between five and six?" asked Corlod. "Before that I'm driving, and after that I'm eating."
+The cook wants "by 5.10". That is $F(1)=\tfrac12$. The tuner wants "later than 6.10". That is everything that does not belong to "by 6.10", so $1-F(2)=1-\tfrac34=\tfrac14$. A lady wanted to know if the ship would come after 4.40 and by 5.40, because at this time she would be at the window. She gets what is in by 5.40, without what was already in by 4.40: $\tfrac58-\tfrac38=\tfrac14$.
 
-"Later than six?" asked the man from the lamp office. "I only want to know if it's later than six." He wanted to go home on Sunday too.
+![Figure 6. "By 5.10" is a height, "later than 6.10" is the part that is missing up to 1, "between" is the difference of two heights, and "exactly 4.10" is the jump.](figs/06-en.svg)
 
-"I have written a number on a board," said the ferryman, with the voice for the other shore. "It's behind you."
+The boy with the washing-up is left. "At 4.10 exactly" is the jump. Just before 4.10 the curve is at 0, at 4.10 it is at $\tfrac14$, and the difference is the chance of this one moment. Just before 5.10 the curve is already as near to $\tfrac12$ as one likes. So nothing is left for "at 5.10 exactly", and its chance is 0. A single moment gets a chance only where the curve jumps.
 
-They turned round. On the board stood: *Ship with the lamps. Late.*
+At a jump one must read slowly. "Before 4.10" has the chance 0. "By 4.10" has the chance $\tfrac14$. The cook calculated once more: from 4.10 to 5.10, that is $F(1)-F(0)=\tfrac12-\tfrac14=\tfrac14$. But by this subtraction he had thrown out all the ships that come at 4.10 on the dot, and they were the best of all. With them it is $\tfrac12$.
 
-"That isn't a number," said Corlod.
+| Question | From the curve | Chance |
+|---|---|---:|
+| by 5.10 | $F(1)$ | 1/2 |
+| later than 6.10 | $1-F(2)$ | 1/4 |
+| after 4.40, by 5.40 | $F(1{.}5)-F(0{.}5)$ | 1/4 |
+| exactly 4.10 | the jump at 0 | 1/4 |
+| from 4.10 to 5.10, both ends counted | $F(1)$ minus the value just before 4.10 | 1/2 |
 
-"It's what I know."
+## The full dot and the empty dot
 
-He knew more than that. In the hut lay a thick book with a cover of oilcloth, and in it stood every ship that had ever come to the long mole. The ship with the lamps had been there forty times. Alice read out the lines, and Oliver wrote them down. It took them half an hour, because of the handwriting. She had never been too early. She had never been more than three hours late. Ten times stood there: *4.10, on time.*
+In Figure 3 there are two dots above 4.10: an empty one at the height 0 and a full one at $\tfrac14$. The full one is the value. Is that a matter of taste?
 
-## A number for each minute
+Let us come from the right. How many ships are in by one hour after 4.10, by half an hour after it, by one minute after it? Each time the punctual quarter is in, and a part $\tfrac t4$ of late ships is added.
 
-"I'll make them a list," said Oliver. "The roll for *how many* had a weight for nought, one, two and three. This one gets a weight for each minute. Then everybody can look it up."
+![Figure 7. From one hour down to one minute after 4.10. The punctual quarter stays, and the late part shrinks to nothing.](figs/07-en.svg)
 
-He began with ten past four. Ten ships of forty, that is one quarter. The baker nodded and went home with it.
+The late part goes to 0, so the heights go down to $\tfrac14$. That is also the value at 4.10, and so the full dot lies there. This is so for each distribution function. When the time after the jump shrinks, each late ship drops out at some moment. A ship that is one second late is missing already in "by half a second after 4.10". What stays is the ships at 4.10. In tale 1.5 we saw that the chances of shrinking sets go to the chance of what is left.
 
-Then came eleven minutes past four. No ship. Twelve past, no ship. Thirteen, fourteen and fifteen past, nothing. At sixteen past stood one. After that there was nothing again.
+From the left it is different. "By one second before 4.10" has the chance 0, and so has each earlier time. However near to 4.10 one comes, the punctual ships are missing. So the curve may have a gap on its left side, and never on its right side. We need this in tale 3.7, when we read the curve backwards.
 
-When he had come to ten past seven, he had a hundred and fifty minutes with nought and thirty minutes with one lonely ship each. He looked at it with his head on one side.
+## The road so far
 
-"She came once at 5.22 and never at 5.23," he said. "That doesn't mean that 5.22 is a good minute. If he had forty other ships, the ones would all stand somewhere else."
+![Figure 8. One curve, and what it says without a new sum.](figs/08-en.svg)
 
-"All but the ten," said Alice.
+Does the curve know everything about the delay? For each interval we have just seen it. For all the other sets that one can ask about it is true as well: **two numbers with the same distribution function have the same distribution.** The proof builds these sets from intervals, and it needs more tools than we have here. The handbook proves it in volume N6, and until then we take it on trust.
 
-"All but the ten. What is it about ten past four?"
-
-"The chain," said the ferryman. "The harbour isn't opened earlier. If she's there at three, she waits outside, and at ten past four she's on time." He thought about it. "On the sea the fog keeps its own hours. But at the chain there's a clock."
-
-So one minute had a weight, and to all the others one could hardly give one. Corlod had waited patiently. "And between five and six?" she asked.
-
-## A board for each question
-
-"Then we don't take minutes," said Oliver. "We take what people ask." He took a new board and wrote: *Between 5 and 6.* He counted in the book. Ten ships, one quarter.
-
-He wrote the second board for the man from the lamp office. *Later than 6.* He had to count again from the beginning.
-
-Then came the witness who sells spectacles. He wanted to know if she would come between half past four and a quarter to six, because of the light. That was the third board. The lady from the customs house asked about between twenty to five and twenty past six. The tea house asked about *not before five*. At nine o'clock there were eleven boards leaning on the hut, and the ferryman could no longer get out.
-
-"How many boards are there going to be?" he called from inside.
-
-Oliver worked it out. If one took only the seven moments that lie half an hour apart, from ten past four to ten past seven, then there were twenty-one questions with *between*. And the tea house already wanted quarters of an hour.
-
-"This isn't going to end," he said, and put down the chalk.
-
-## Is she in by then?
-
-Alice had sat down on the coil of rope, next to the cat, and she was reading the boards. It took her a while to see what annoyed her about them.
-
-"All of these are windows," she said. "Each window has two sides. For seven moments that's twenty-one windows, but it's only seven *sides*." She stood up. "I'd like to ask them something else. For each moment only one thing. *Is she in by then?*"
-
-"By ten past four," said Oliver, and looked it up. "Ten of forty."
-
-"By twenty to five?"
-
-"Those ten, and five more. Fifteen."
-
-It went quickly now, because one never had to begin again. One only had to add what was new. Twenty, twenty-five, thirty, thirty-five. By ten past seven all forty had come.
-
-"That's one row," said Alice, "and a window is the difference of two sides. Between ten past five and ten past six? In by ten past six, that's thirty. In by ten past five, that's twenty. Those had come already, so they aren't in the window. Ten remain. One quarter."
-
-Oliver looked at his first board. One quarter. He looked at the others, all eleven, one after the other. Then, without a word, he began to help the ferryman out.
-
-They knocked seven nails into the wall of the hut, side by side, one for each half hour. From the ground they measured upwards. A quarter of the height for the first, all of it for the last. And because there was so much rope lying around, Alice stretched one from nail to nail. It went up as straight as a gangway.
-
-![Figure 1. The rope on the wall of the hut. On the left stands the clock, and above it one reads how sure one can be that the ship is in by then.](figs/3-rope.svg)
-
-"And to the left of the first nail?" asked Oliver.
-
-"Before ten past four she's never in. So the rope lies on the ground." She let it lie there. At the first nail it went straight up into the air, a quarter of the wall, and only then did it begin to climb.
-
-"There's a step," said the ferryman.
-
-"That's your chain," said Alice.
-
-Now it is your turn, too. The witness has his glasses on his forehead and can't read it from there. He asks for the chance that the ship comes later than ten past five, but not later than twenty to seven. What do you tell him?
-
-By twenty to seven, seven eighths. By ten past five, one half. "Three eighths," said Alice. The witness wrote it on his cuff.
-
-## By or before
-
-By noon one half of the town had read the rope. One person went away, and the next one came. Nobody had to ask any more.
-
-There was only one quarrel. The baker said that the ship was in at ten past four with a quarter. The postman said that at ten past four it was nought. Both stood in front of the same nail, and each of them pointed at the rope with his finger. The baker pointed to the top of the step, and the postman to its foot.
-
-"What did you ask?" asked Alice.
-
-"If she's in *by* ten past four," said the baker.
-
-"If she's in *before* ten past four," said the postman.
-
-"For any other time it doesn't matter," said Oliver. "But here ten ships are sitting in between." He hung a brass disc on the upper end of the step. On the lower end he hung a curtain ring, which is mostly hole. "The one that counts for *by* is the full one."
-
-Then it was quiet until three o'clock. At three there was a noise outside, and it was Murloda, with her felt hammer under her arm. She strikes the gong at nine, and she always wants to know exactly how much time there is before it.
-
-"By ten past five she's in with one half," she read. "And by five twenty-five... only with two fifths?" She stepped closer. "So she comes, and then she goes away again?"
-
-They all ran out. Between two nails the rope hung down like a hammock. On it hung two shirts.
-
-"It was a good rope," said the washerwoman.
-
-"It *can't* go down," said Alice. "If she's in by ten past five, then she's also in by twenty-five past. Whoever has come has come!"
-
-"With wet washing everything goes down," said the washerwoman. But she took it off again. She was no enemy of mathematics.
-
-![Figure 2. The rope at three in the afternoon. No ship in the world has such a rope.](figs/3-shirts.svg)
+At 4.10 the chain dropped, and no ship was to be seen. The boy went to do the washing-up. Alice noticed that he counted the plates, one, two, three, and that between two plates there never was a half one. If a number moves only in whole steps, what does its curve look like?
 
 ## The mathematical secret
 
-::: verse
-| It starts at nothing, ends at all,
-| and on the way it does not fall.
-| It may lie flat, it may climb steep,
-| and now and then it makes a leap.
+> The **distribution function** of a random variable $X$ is
+>
+> $$F(x)=\mathbb P(X\le x)\qquad\text{for each real number }x.$$
+>
+> 1. $F$ never goes down: if $a\le b$, then $F(a)\le F(b)$.
+> 2. $F(x)$ goes to $0$ for $x\to-\infty$ and to $1$ for $x\to\infty$.
+> 3. $F$ is **continuous from the right**: if $x$ comes down to $a$, then $F(x)$ goes to $F(a)$.
+>
+> Let $F(a-)$ be the limit from the left. Then $F(a-)=\mathbb P(X<a)$, and for $a<b$
+>
+> $$\begin{gathered}\mathbb P(X=a)=F(a)-F(a-),\\ \mathbb P(X>a)=1-F(a),\\ \mathbb P(a<X\le b)=F(b)-F(a),\\ \mathbb P(a\le X\le b)=F(b)-F(a-).\end{gathered}$$
 
-*On a label, tied to the end of the rope. The knot is Oliver's, the rhyme is Alice's.*
+How to read the signs: $\mathbb P(X\le x)$ is the chance that the random number $X$ is at most the fixed number $x$. $x\to\infty$ means that $x$ grows beyond every bound, and $F(a-)$, read "F of a minus", is the height just to the left of $a$. The letters in $F(t)$ and $F(x)$ do not matter. Only the place counts at which one reads the curve.
+
+## Alice's notebook
+
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Distribution function | The jar with peas | One curve for each question of the kind "by then" |
+| It never goes down | The ship that sails backwards | Find a wrong curve at once |
+| Later than | The part that is missing up to 1 | Answer without a new sum |
+| Between | The difference of two heights | Get each interval |
+| Jump | The chain drops at 4.10 | See the chance of a single moment |
+| Full dot | The punctual quarter stays, the late part shrinks | Tell "before" from "by" |
+
+## Think about it
+
+1. A fair die shows $X$. What is $F(4{.}7)$? And how large is the jump at $4{.}7$?
+2. The fog lets no ship through between 5.10 and 5.40, but all the other ships come as before. What does the curve look like in this half hour?
+3. Oliver draws a curve that starts at 0, climbs without a jump and stops at the height 0.9 for all later times. What would it say about the ship?
+
+::: {.answers}
+**Answers.** 1. "At most 4.7" means 1, 2, 3 or 4, so $F(4{.}7)=\tfrac46=\tfrac23$. The jump there is 0, because a die never shows 4.7. 2. It is level. By 5.40 no more ships are in than by 5.10. A level piece means that the number never falls there. 3. With the chance 0.1 the ship would never come at all, however long one waits. Then the delay is not always a number, and the curve is not a distribution function: on the far right it must come as near to 1 as one likes.
 :::
 
-Let $T$ be a random variable. Its **distribution function** is the function
+## History notes
 
-$$F(t) = P(T \le t).$$
+**One point of a curve in the newspaper.** A railway that reports its punctuality reads its distribution function at one place. For German railways, a train is "on time" if it is at most 5 minutes and 59 seconds late. For November 2026, Deutsche Bahn gives 55.0 percent for its long distance trains and 85.6 percent for its regional trains. So 55.0 percent is the height of the curve at 5 minutes and 59 seconds, taken from the trains of one month. It does not say how late the other 45.0 percent were. For this one would need the curve further to the right.
 
-For each number $t$ it answers only one question: how much weight lies at $t$ or to the left of it? Let $T$ be the delay of the ship in hours, counted from 4.10. Then the rope is
-
-$$F(t) = \begin{cases} 0 & \text{if } t < 0, \\ \dfrac{1+t}{4} & \text{if } 0 \le t < 3, \\ 1 & \text{if } t \ge 3. \end{cases}$$
-
-**What every such function has in common.** It never goes down, because whoever was there at $t$ is there later as well. Far to the left it comes as near to 0 as one likes, and far to the right as near to 1. And if one comes towards a point from the right, the values run into the value at this point. That is the full disc on top of the step. Whoever has these three properties is the rope of some random variable. How to build it, tale 3.7 will tell.
-
-**Windows are differences.** For $a < b$ we have
-
-$$P(a < T \le b) = F(b) - F(a), \qquad P(T > a) = 1 - F(a).$$
-
-**A step is a weight.** Let $F(t-)$ be the height that one reaches from the left. It belongs to the question *before*, so $F(t-) = P(T < t)$. The height of the step is the chance of exactly this one point:
-
-$$P(T = t) = F(t) - F(t-).$$
-
-At $t = 0$ this is $\frac14 - 0$. For every other moment it is nought, because there the rope has no step. So if the window begins with a step, one has to ask if the step belongs to it:
-
-| The question | The chance |
-| --- | --- |
-| at 4.10 or later, but by 5.10 | $F(1) - F(0-) = \frac12$ |
-| later than 4.10, but by 5.10 | $F(1) - F(0) = \frac14$ |
-| before 4.10 | $F(0-) = 0$ |
-| by 4.10 | $F(0) = \frac14$ |
-
-**The rope knows everything.** If two random variables have the same distribution function, then they have the same distribution. No question about the number remains that the rope couldn't answer. In place of a chance for each heap of numbers, one single curve is enough.
-
-![Figure 3. The function $F$. The full dot belongs to it, and the hollow one doesn't. The window from 5.10 to 6.10 is a difference of heights.](figs/3-curve.svg)
-
-## Try it at home: up by then
-
-Ask ten people when they got up last Sunday. Don't sort the times into a list of minutes. Ask instead for each half hour: how many were up *by then*? Draw it as a curve on squared paper, with one square for each person.
-
-Look for the steep places and for the flat ones. If somebody always gets up at exactly seven because of a dog, there is a step at seven. And then hold the paper up to the light, together with a second one about going to bed. One of them shows people, and the other one shows a dog.
-
-::: {.play #ship-window}
-![](figs/play-still.svg)
-
-**The window for the ship.** Move the two sides of the window. Both sides belong to it. The people in the queue want a certain chance, and some of them don't want to wait long. The last one wants to wait even less. *On paper: draw the curve on squared paper, 16 squares high, 12 wide, and measure how much it climbs in the window.*
-:::
-
-## Puzzles
-
-1. Draw the curve $F$ for the number of guests at noon, with 1/8, 3/8, 3/8 and 1/8 on 0, 1, 2 and 3. How high is it at 1? How high at 1.7? How large is the step at 1?
-2. Two dice are thrown, and $M$ is the larger number. Then $F(k) = \frac{k^2}{36}$ for $k = 1, \ldots, 6$. What is the chance that the larger number is exactly 4?
-3. Murloda wants to stay in bed until she can say with a chance of three fifths that the ship is in. How late can she get up on Sunday?
-
-::: answers
-**1.** Half high at 1, because nought and one together have 4/8. At 1.7 it is still a half, because between 1 and 2 nothing is added. The step at 1 is 3/8. **2.** $F(4) - F(3) = \frac{16}{36} - \frac{9}{36} = \frac{7}{36}$. Nobody has to count pairs. **3.** $\frac{1+t}{4} = \frac35$ gives $t = 1.4$ hours, which is 84 minutes. So 5.34 in the afternoon. She is used to that.
-:::
-
-## Where the story is not quite true
-
-Forty ships are only forty ships. Between two nails the rope is straight because the children stretched it. The book knows nothing about 5.23, and the forty-first ship has not read the book. In which sense such a curve becomes better with more ships, that is a tale of the station P2.
-
-And there are countries where the hollow ring counts. Some older books, among them the famous one by Kolmogorov from 1933, ask *earlier than* and not *at most*. Their curves are the same, except at the steps. So if you read a strange book, look for the sign first: $<$ or $\le$.
-
-## On the landing
-
-In the evening the fog came and took the upper half of the rope. Oliver counted how many people had been there. All eight with a ticket had read it. All eight had nodded.
-
-"That's good," he said. "Now everybody knows how late she is."
-
-"Nobody knows how late she is," said Alice. "Everybody knows how sure they can be."
-
-"I know it too now," said the ferryman. "I have a rope for *how late*." He counted on his fingers, and he stopped at the second one. "And how many come?"
-
-They looked at each other. Eight people had read the rope and gone home again. Not one of them had said if they would come on Sunday.
-
-"The baker said that he'd see," said Oliver.
-
-"Corlod said perhaps."
-
-"The one with the spectacles said neither yes nor no," said the ferryman, "but he said it for a long time."
-
-Professor Abel hung up his line, as he does each evening, on the nail for twenty to six. A small fish hung on it, and it was looking up along the rope.
-
-"If the rope is for the ship," he said, "then what does one hang up for people?"
-
-"The same," said Oliver. "Only..." He put his hand on the rope, between two nails, at about two and a half. "Only there can't be two and a half of them."
-
-## A card from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**At work today · When is a train on time?**
-
-The German railway answers this question with a point on a curve. A stop counts as punctual if the train comes less than six minutes after the time in the timetable, so 5 minutes and 59 seconds are still on time. In November 2026 this was so for 55.0 percent of the stops of the long-distance trains, and for 85.6 percent with the regional trains. For travellers there is a second number with another point: do they reach the end of their journey less than fifteen minutes late? For the long-distance trains of that month this was 60.9 percent. Same trains, other question. Whoever had the whole curve could choose the minutes for themselves.
-
-*Source: Deutsche Bahn, "Erläuterung Pünktlichkeitswerte für den November 2026", deutschebahn.com.*
-:::
-
-::: links
-**Next tale:** 3.4, *Only Whole People*, where Oliver pours 256 shells from bowl to bowl, and the rope turns into stairs.
-
-**Look back:** 1.5, *One Fifth of the Mist*. There the chances of growing heaps ran towards their limit. That is why the rope fits so well on the right of each nail.
-
-**A postcard from the station N6** (Measure): *"Dear Alice, we heard that you have hung up a rope. Here we make a ruler out of each rope that never goes down. Where it is steep, a finger's breadth is long. At your chain a single point is as long as one hour is anywhere else on the rope."*
-
-**In the Math3 Handbook:** P1, section 3.3, definition `def:distribution-function`, theorems `thm:cdf-properties` and `thm:cdf-determines-distribution`, and the pitfall `pit:rv-less-or-equal`.
-:::
+*Source: Deutsche Bahn, "Erläuterung Pünktlichkeitswerte für den November 2026", deutschebahn.com, opened on 31 December 2026.*

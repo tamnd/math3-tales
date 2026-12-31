@@ -1,242 +1,177 @@
 ---
 title: Now You Know a Little
+form: 2
+quote: "I only crossed out the ones who were not there. I cannot help it if the others look guiltier now."
+by: "The clerk of the court, cleaning his ruler"
 ---
 
-::: riddle
-| I never add a single thing.
-| I only take away.
-| And all that I have left for you
-| weighs more than yesterday.
+The hammer of the judge was wrapped in felt, so that nobody in court would be frightened, and on Tuesday morning it was gone. Without the hammer the court of small matters could not open. Outside the door waited two neighbours with one umbrella, a man who had been called a turnip, and a missing bun. The judge, who was old and small and very exact, knew where the hammer was. He had left it in a cab.
 
-*Chapter 2. The Witness in the Fog*
+He had been driven home in a fog so thick that he had wished a lamp post good night. Of the cab he had seen nothing, and so he did not know whom to ask. The town has 100 cabs. Ninety are blue and belong to the Blue Company, ten are yellow and belong to the Yellow Company. Each company keeps the things that people leave behind in an office of its own, and the two offices are at opposite ends of the town. Alice and Oliver, who were visiting the court with Professor Abel, offered to run. But where to first?
+
+## Seventy lines with a ruler
+
+First they said what can happen: it was one of the 100 cabs. The judge had taken the first that came, and nobody knew a reason why one cab should come more easily than another. So each cab got the same weight, $\frac1{100}$. This is an assumption. If the yellow cabs always waited at the door of the court, it would be a bad one. With it, the chance that the cab was yellow is $\frac{10}{100}$.
+
+"The lamp on the roof was round," said the judge. He had just remembered it.
+
+The clerk of the court has a register of all cabs, and the shape of the lamp is in it.
+
+| Cabs | Round lamp | Square lamp | Together |
+|---|---:|---:|---:|
+| Yellow | 6 | 4 | 10 |
+| Blue | 24 | 66 | 90 |
+| Together | 30 | 70 | 100 |
+
+The clerk took a ruler and crossed out all cabs with a square lamp. That was a line through seventy cabs, and thirty were left.
+
+![Figure 1. The 100 cabs of the town. The ten yellow ones stand in the first row.](figs/01-en.svg)
+
+![Figure 2. The same cabs after the judge has remembered the round lamp. Thirty are left, and six of them are yellow.](figs/02-en.svg)
+
+Six of the thirty are yellow, so the chance of yellow is now $\frac6{30}=\frac15$. It is twice as large as before, although the clerk had just crossed out four yellow cabs. The blue ones had lost more, sixty-six of ninety.
+
+What has happened to the weights? Each of the thirty cabs still weighs $\frac1{100}$, and together that makes only $\frac{30}{100}$. But the cab is certainly among them, if we trust the memory of the judge, and the chances of everything that can happen must have the sum $1$. So one divides each weight by the sum of all weights that are left. From $\frac1{100}$ comes $\frac1{100}:\frac{30}{100}=\frac1{30}$.
+
+![Figure 3. The weights before and after. The part without a round lamp goes, and the rest is made larger until it has the length 1 again.](figs/03-en.svg)
+
+The new number is called a **conditional probability**. Let $A$ be the event "the cab is yellow" and $B$ the event "the lamp is round". The letter $\mathbb P$ stands for "probability", another word for chance. One writes $\mathbb P(A\mid B)$ and reads it "the chance of $A$, given $B$". The event $A\cap B$ is "yellow and with a round lamp". Then
+
+$$\mathbb P(A\mid B)=\frac{\mathbb P(A\cap B)}{\mathbb P(B)}=\frac{6/100}{30/100}=\frac15.$$
+
+Above the line is what is left of $A$, and below it everything that is left.
+
+## The bun and the four suspects
+
+If all weights are equal, one can also count. But they need not be equal, and this was shown by the bun that had disappeared from the kitchen of the court. The clerk had made a list of all who had been near it, and had written beside each one how strongly he suspected him.
+
+| Suspect | Weight on Monday | After news of the cat | Divided by the sum |
+|---|---:|---:|---:|
+| The cat | 1/2 | crossed out | |
+| The doorman | 1/4 | 1/4 | 1/2 |
+| The clerk himself | 1/8 | 1/8 | 1/4 |
+| Oliver | 1/8 | 1/8 | 1/4 |
+| Sum | 1 | 1/2 | 1 |
+
+Then it turned out that the cat had been shut in the archive all night. The clerk crossed it out and divided by $\frac12$. Oliver stood by the window with his hands in his pockets and did nothing whatever, and while he did it his suspicion doubled from $\frac18$ to $\frac14$. He complained. But nobody had accused him of anything new. The doorman was twice as suspicious as Oliver before, and he still is. Counting heads would have been wrong: three suspects are left, and yet the chance is not $\frac13$ for each.
+
+![Figure 4. The list of the bun before and after the cat was let off. The bars that stay all grow by the same factor 2.](figs/04-en.svg)
+
+::: {.verse}
+**Two Voices in the Court**
+
+| My ruler goes through all who were
+|     Elsewhere when it was done.
+| The others need not speak or stir,
+|     Their weights still come to one.
+|
+| I touched no bun, I told no lie,
+|     I stood and held my hat.
+| Yet twice as black a sheep am I
+|     Since they let off the cat.
 :::
 
-::: sofar
-**The story so far.** Oliver and Alice have a stamp on their form, and at last they have a key. It is for room 12, with two beds, a sofa, and a window over a dark garden. Last night they heard the gong close by for the first time. This morning Murloda, who strikes it, showed them a fresh print of a paw and wrote one letter into her book. Now it is the first Monday of July, and they are on their way back to the hotel. In front of the door two people are quarrelling about a cab.
+## The poster of the Yellow Company
+
+Oliver wanted to be of use somewhere else, and ran off. At the first corner he stopped in front of a poster: *Six of ten Yellow cabs have a round lamp!* Six of ten, he thought, that is more than a half. A round lamp, so probably a yellow cab. He turned round and ran towards the Yellow Company.
+
+The poster tells the truth. But it answers another question.
+
+| Question | Which cabs count | How many of them are yellow with a round lamp | Chance |
+|---|---|---:|---:|
+| Given yellow, is the lamp round? | the 10 yellow ones | 6 | 6/10 |
+| Given a round lamp, is the cab yellow? | the 30 with a round lamp | 6 | 6/30 |
+
+They are the same six cabs both times. In the first question they are six of ten, in the second six of thirty. So $\mathbb P(B\mid A)$ and $\mathbb P(A\mid B)$ are two different numbers, and whoever takes the one for the other runs to the wrong end of the town. Alice caught him at the bridge.
+
+![Figure 5. The same six cabs in two crowds. Left the crowd of the yellow cabs, right the crowd of the round lamps. The six have an orange frame.](figs/05-en.svg)
+
+## The bell
+
+Meanwhile the judge had remembered something else: the cab had a bell. Of the thirty cabs with a round lamp twelve have one, and three of these are yellow. So the chance is now $\frac3{12}=\frac14$. Would it have been different if he had remembered the bell first? In the whole town $30$ cabs have a bell, and $5$ of them are yellow. These are not the same thirty as those with a round lamp. Only twelve cabs have both.
+
+| What he remembers | Cabs left | Yellow ones | Chance of yellow |
+|---|---:|---:|---:|
+| nothing | 100 | 10 | 1/10 |
+| the lamp | 30 | 6 | 1/5 |
+| the lamp, then the bell | 12 | 3 | 1/4 |
+| the bell | 30 | 5 | 1/6 |
+| the bell, then the lamp | 12 | 3 | 1/4 |
+
+![Figure 6. Two ways to the same twelve cabs. On the way the chances differ, at the end they agree.](figs/06-en.svg)
+
+At the end it is the same twelve cabs. To learn $B$ and then $C$ is to learn $B\cap C$ at once. One can go on like this because after each crossing out one has a proper list of chances again: no number is below $0$, together they are $1$, and events that do not overlap may be added. All rules of Chapter 1 hold for it. For example, given lamp and bell the cab is blue with $1-\frac14=\frac34$.
+
+## The thing in the fist
+
+Does "given" mean that $B$ came first? In the court two people who both want to speak first draw from a bag with three red and two blue tokens. Alice drew one and kept it in her fist. Nobody had seen it, and the chance that it was red was $\frac35$. Then Oliver drew one of the other four and held it up. It was red.
+
+There are $5\cdot4=20$ ways to draw two tokens one after the other, all with the same weight. How many of them have a red second token? It can be any of the three red ones, and before it any of the four others may have been drawn. That makes $3\cdot4=12$ ways. Before each red one there may have been one of the other two red ones, so in $3\cdot2=6$ of these ways the first is red too. So the chance for Alice's token is now $\frac6{12}=\frac12$. Nothing had happened in her fist. What had changed was what the others knew, and they had learnt it from something that came later.
+
+![Figure 7. All 20 ways to draw two tokens. The condition keeps the twelve ways whose second token is red. Here r is a red token and b a blue one.](figs/07-en.svg)
+
+One wish of the clerk remained unfulfilled. For the sake of completeness he wanted to know the chance of yellow, given a triangular lamp. No cab has one. The ruler goes through all hundred, the sum that is left is $0$, and one cannot divide by $0$. For $\mathbb P(A\mid B)$ one needs $\mathbb P(B)>0$. Some conditions with the chance $0$ get a meaning after all, but with other tools, in Chapter 8.
+
+## The road so far
+
+![Figure 8. From a list of cases to a chance that knows a little more.](figs/08-en.svg)
+
+The clerk has hung a copy of the poster in the court, as a warning. Under it stands in small letters:
+
+::: {.verse}
+**Six Out of What?**
+
+| Of yellow cabs the lamps are round
+|     On six in every ten.
+| But where the lamps were round, I found
+|     One fifth were yellow then.
+|
+| The same six cabs came either way,
+|     The crowd around had grown.
+| A six has not got much to say
+|     While it is on its own.
 :::
 
-The lamp of the hotel lay on the steps. Most of it did.
+Three chances of four spoke for blue, so they ran to the Blue Company first. The hammer was not there. It lay with the Yellow Company, in a drawer full of gloves. The decision had still been right. Both offices are equally far away, and with what they knew in the morning, blue was the better place to begin. A chance of a quarter comes true one time in four.
 
-For years it had hung from a green post beside the door and had shone on the sign *Welcome, probably.* Now the post stood at a slant, and Bodmur was sweeping up the glass. He laid the pieces on a tray and sorted them by size.
-
-"Ten coins," said a man with a satchel. On his cap one could read *Lamp Office*. "One lamp, hotel, ten coins. Somebody drove into it last night in the fog, and then he drove on. It was a cab. One can see the wheels."
-
-"Wheels," said the woman in front of him. "I have wheels. The whole town has wheels." She wore a long yellow scarf, and behind her stood a cab with a bell, two pedals and a lamp. It was yellow too, from top to bottom. "That's no reason to look at me like that."
-
-"I'm only looking at something yellow," said the man.
-
-"When was it?" asked Alice.
-
-"Five minutes before the gong," said Bodmur sadly. "I heard it. I thought it was my keys."
-
-The woman was called Corlod, and she owned the twenty-four yellow cabs of the town. One of them she drove herself. All the other cabs were blue and belonged to the town. A few minutes before nine they all hurry home, because nobody is outside after the gong, and in the fog a driver can see his own hands and not much more. The man from the lamp office had been awake since five. He had asked all seventy-two drivers. Each of them had heard something clink at some time, and each of them had said the same sentence: "It was probably not me."
-
-"One of them is," Oliver began, and then he shut his mouth. He had cleaned a hundred and twenty cups last week because of a sentence like this. "All seventy-two are right," he said, and it sounded tired.
-
-"Then what is the quarrel about?" asked Alice.
-
-The man took a paper out of his satchel. The court of small matters had a rule for such a case. If it was *probably* a yellow cab, then the licence for yellow cabs was over, and from tomorrow on all the cabs of the town were blue. "It sits today at five," he said. "It likes to be done before the gong."
-
-"I've painted every one of them myself," said Corlod. "It took me twenty years." She was not loud any more. "And I don't know if it was one of mine. I can't even say that it wasn't."
-
-Professor Abel had been looking at the post for some time, with his hat in his hand. "This paint is fresh," he said.
-
-"Since yesterday noon," said Bodmur. "Two coats."
-
-"There is a ring in it."
-
-![Figure 1. The morning after. In the fresh paint of the post there is a round mark.](figs/1-lamp.svg)
-
-They all bent down. As high as the lamp of a cab there was a mark in the green paint. It was as large as a saucer, and quite round.
-
-"A round one," said the man from the lamp office, and for the first time he looked pleased, because he knew about lamps. "Cabs have round lamps or square ones. A square one would have made a square."
-
-"Then we look for the cab with green paint on its lamp!" said Oliver.
-
-"They're all washed at six in the morning," said Corlod. "Each day. This is a clean town."
-
-## Seventy-two cards
-
-The register of the cabs hung in the cab hall, down in the town. It was a wall with seventy-two nails, and on each nail hung a card with a small picture of a cab in its right colour. Corlod had taken them all there in her own cab, with the professor on the back seat and the cat on the roof, and she was not even out of breath.
-
-Oliver counted. "Twenty-four yellow ones and forty-eight blue ones. So yellow is one third. A third is less than a half, so it was probably not a yellow one, and we can go and have breakfast."
-
-"That was before the ring," said Alice. "Now we know a little."
-
-She went to the first card with a square lamp and turned its face to the wall. Then she did the next one. Oliver began at the other end, and for a while one heard nothing but small clicks. When they met in the middle, half of the wall was grey.
-
-"Nine yellow ones are left," said Oliver. "Nine of seventy-two. That's an eighth! That's very good for you, Corlod."
-
-"And the blue ones?" asked Alice.
-
-"Twenty-seven. That's three eighths."
-
-"An eighth and three eighths," she said, "is a half. And what is the other half doing?"
-
-He looked at the wall. "It's hanging there with its face to the wall."
-
-"On the form all the weights together had to be one. Yours are only a half."
-
-"But each card weighs a seventy-second! I haven't touched them."
-
-Now it is your turn, too. There were seventy-two cards, and none of them was better than another. All those with a square lamp have been turned round. Nine yellow ones and twenty-seven blue ones are left. How sure can one be now that it was a yellow cab?
-
-Alice had not touched them either. She walked slowly along the wall. "They've got heavier by themselves," she said. "It was one of these cabs, that's certain. So all of the one has to sit on the cards that are left. There are thirty-six, so each of them is a thirty-sixth now. Each is twice as heavy as before, the yellow ones and the blue ones alike, because the ring doesn't like one of them more than another." She counted once more. "Nine thirty-sixths. That's a quarter."
-
-"From a third to a quarter," said Oliver. "Because of a ring."
-
-"Because of a ring," said the professor, "and two coats of paint."
-
-![Figure 2. The square lamps are turned to the wall. The strips below show what is left, before and after it gets its new size.](figs/1-cards.svg)
-
-## The wrong question
-
-The man from the lamp office had come on foot, and so he had only just arrived. He had started to count as well, but at the other end.
-
-"I have twenty-four yellow cabs here," he said, "and nine of them have a round lamp. That is three eighths. So it's *more* than a third. It gets worse for the lady."
-
-Oliver looked at him, and at the cards, and at Alice. It was the same nine. It sounded just as good.
-
-"You've asked the yellow ones how many of them are round," said Alice. "But nobody has told us that it was a yellow one. We know that it was a round one. So we must ask the round ones how many of them are yellow."
-
-"Is there a difference?" asked the man.
-
-She looked round for help, and she found it below the wall, where it was washing its ears. "All the cats in this hall are black," she said. "Aren't they?"
-
-"All of them," said Oliver. There was only one.
-
-"And how many of the black things in this hall are cats?"
-
-The man looked round too. The tyres were black, and so were the seats and the pedals. His satchel was black, and so were the nails in the wall, all seventy-two of them. "I see," he said, and he crossed something out on his paper. He was a fair man. He only wanted to go home.
-
-## The washing shed
-
-"Twelve of them weren't outside at all," said Corlod suddenly. "It was the evening for the big wash. From eight o'clock on there were twelve cabs in the shed, and the door was locked."
-
-She knew each of them. Four were yellow, all with round lamps. Eight were blue, two with a round lamp and six with a square one.
-
-Oliver went along the wall and turned round four yellow cards and two blue ones. The others from the shed were turned already. "Five yellow ones are left, and twenty-five blue ones," he said. This time he did not even look at the seventy-two. "Thirty together. Five thirtieths. That's a sixth!"
-
-"You took the ring first," said the man from the lamp office. "But first a cab is out in the street, and *then* it drives into my lamp. Is that allowed?"
-
-It was a good question, and so they turned all the cards back and began again with the shed. Now sixty cards were left, and twenty of them were yellow.
-
-"That's still a third," said Oliver. "Twelve cards are gone, and nothing has happened!"
-
-"For the yellow ones," said Alice. "Each card has got heavier. But in the shed there were a third of yellow ones too. So it's all the same to them." Then she turned round the square ones. There was a click, and one more, and at the end of it five yellow cards and twenty-five blue ones hung there.
-
-"A sixth," said Oliver. "Again."
-
-"They are the same thirty cards," said Alice. "They don't know who went first."
-
-![Figure 3. First the ring and then the shed, or first the shed and then the ring. Both ways end at the same thirty cards.](figs/1-ways.svg)
+So the court opened at noon, and the first case was again about a cab. In the fog somebody had seen it drive through a flower bed, and he is right four times of five. He says that it was yellow. If a round lamp can double the chance of yellow, what can such a witness do with it?
 
 ## The mathematical secret
 
-::: verse
-| The cards that turn to face the wall
-| have nothing more to weigh.
-| The others carry one in all,
-| and share it the old way.
+> **Conditional probability:** let $B$ be an event with $\mathbb P(B)>0$. The conditional probability of an event $A$ given $B$ is $\mathbb P(A\mid B)=\dfrac{\mathbb P(A\cap B)}{\mathbb P(B)}$.
+>
+> **In a list of weights:** cross out all cases outside $B$, and divide each weight that stays by the sum of the weights that stay.
+>
+> **It is a probability again:** for a fixed $B$ the numbers $\mathbb P(A\mid B)$ obey all three rules of a probability: none is below $0$, together they make $1$, and events that do not overlap are added. So $\mathbb P(\text{not }A\mid B)=1-\mathbb P(A\mid B)$.
+>
+> **Two facts:** if one learns $B$ and then $C$, the result is $\mathbb P(A\mid B\cap C)$, in either order, provided that $\mathbb P(B\cap C)>0$.
+>
+> **Attention:** in general $\mathbb P(A\mid B)$ and $\mathbb P(B\mid A)$ are different.
 
-*In pencil on the back of a card in the cab hall. The writing is Alice's.*
+The upright line is read "given". It divides nothing: on its left is what one asks about, on its right is what one knows. The sign $\cap$ means that both events happen.
+
+## Alice's notebook
+
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| $\mathbb P(A\mid B)$ | A ruler that goes through seventy cabs | Say how sure one is after a new fact |
+| Divide by the sum that stays | Oliver at the window, twice as suspicious | Work with weights that are not equal |
+| $\mathbb P(A\mid B)\ne\mathbb P(B\mid A)$ | The poster: six of ten, six of thirty | See which question a number answers |
+| First $B$, then $C$ | Lamp and bell | Take in facts one after the other |
+| A condition is knowledge | A token in a fist | Learn something about earlier things from later ones |
+
+## Think about it
+
+1. Suppose the judge had remembered a square lamp. What is the chance of yellow then, and why is it now smaller than $\frac1{10}$?
+2. Somebody says: "A new fact makes the thing that I suspect more likely, or at least not less." Which case of this tale shows that this is wrong?
+3. What is $\mathbb P(A\mid B)$ if everything in $B$ also lies in $A$? And if $A$ and $B$ have nothing in common?
+
+::: {.answers}
+**Answers.** 1. There are 70 cabs with a square lamp, and 4 are yellow. So the chance is $\frac4{70}=\frac2{35}\approx0.057$. Round lamps are common among yellow cabs and rarer among blue ones, so a square lamp speaks for blue. 2. The token in Alice's fist: after Oliver's red token the chance of red fell from $\frac35$ to $\frac12$. The news of the cat made the cat itself less suspect, down to $0$. 3. In the first case all that stays is in $A$, and the chance is $1$. In the second nothing of $A$ stays, and the chance is $0$.
 :::
 
-Take a heap $\Omega$ with weights, as on the form, and two events $A$ and $B$. We learn that $B$ is true. So all that lies outside $B$ is crossed out. Of $A$ only the part inside $B$ is left, and this is $A \cap B$. What is left has the weight $P(B)$ and not one, and so we divide everything by $P(B)$. This is the **conditional probability** of $A$ given $B$:
+## History notes
 
-$$P(A \mid B) = \frac{P(A \cap B)}{P(B)}.$$
+**The upright line.** The idea is older than its sign. In 1931 Harold Jeffreys wrote $P(p\mid q)$ for "the probability of the proposition $p$ on the data $q$". Before that he had used a colon, and older writers in Cambridge had used a slash. In 1933 Andrei Kolmogorov, from whom we have the three rules, wrote the condition small and a little lower, at the foot of the $P$: $P_B(A)$. Harald Cramér did the same in 1937 and spoke of a "relative probability". The upright line became usual through the textbook of William Feller of 1950.
 
-One reads the small upright line as "given" or "if one knows that". For the ring this is
-
-$$P(\text{yellow} \mid \text{round}) = \frac{9/72}{36/72} = \frac14.$$
-
-There is only one condition. $P(B)$ must not be nought, because then nothing would be left that could get a new size.
-
-**It is a form again.** No new weight is below nought, all together they are one, and pieces that do not overlap are added as before. So all the rules of Chapter 1 stay true under a condition. For example, $P(\text{blue} \mid \text{round}) = 1 - \frac14$, and nobody has to count the blue cards.
-
-**Two facts.** Whoever learns first $B$ and then $C$ ends with the same weights as somebody who learns both at once. The order does not matter:
-
-$$P(A \mid B \text{ and } C) = \frac{P(A \cap B \cap C)}{P(B \cap C)}.$$
-
-**Two directions.** $P(A \mid B)$ and $P(B \mid A)$ have the same top, and they are divided by different heaps:
-
-| Question | Among | Answer |
-| --- | --- | --- |
-| Round, if yellow? | 24 yellow | 9/24 = 3/8 |
-| Yellow, if round? | 36 round | 9/36 = 1/4 |
-
-The formula says nothing about time or about a reason. The ring did not make any cab blue. It only told us where we do not have to look any more.
-
-## Try it at home: a card with a face
-
-Take a pack of 52 cards. One person draws a card and looks at it, and says one true thing about it. The others say how sure they are that it is a king.
-
-Before anybody says a word it is 4/52. If you hear "it has a face", twelve cards are left, and a third of them are kings. If you hear "it is red", half of the pack is gone, and the king has moved by nothing at all. Look for a sentence that makes the king as sure as possible, but does not contain the word "king". And then ask the other way round: it is a king, so how sure is it that it has a face?
-
-::: {.play #cab-register}
-![](figs/play-still.svg)
-
-**The register.** All seventy-two cards hang on the wall. The man from the lamp office wants to have a certain share of yellow, and you may choose what is known about the lamp and about the shed. Which facts give this share? *On paper: draw the cards as small squares, and lay a sheet over those which are crossed out.*
-:::
-
-## Puzzles
-
-1. Two dice are thrown behind the counter of the customs house. The officer looks and says only: "The sum is at least ten." How sure can you be now that the first die shows a six?
-2. In Oliver's box there are three smoked herrings and two fresh ones, all wrapped in newspaper. He takes out one, and it is a smoked one. He puts it aside and takes the next one. How sure is it that this one is smoked too? And how sure would he be of the second one if he had not looked at the first?
-3. Somebody has scratched the wall of the washing shed from inside, with a round lamp. How sure is it that this was a yellow cab?
-
-::: answers
-**1.** Six of the 36 throws have a sum of at least ten: 4 and 6, 5 and 5, 6 and 4, 5 and 6, 6 and 5, 6 and 6. In three of them the first die shows a six. So it is a half, and before it was a sixth. **2.** Two smoked ones and two fresh ones are left, so it is a half. If he has not looked, the second herring is any of the five, and it is three fifths. The fish has not changed. He knows less about it. **3.** In the shed there were four yellow cabs with a round lamp and two blue ones. So it is four sixths, that is two thirds. The same yellow, the same ring, and another list.
-:::
-
-## Where the story is not quite true
-
-Alice gave each card the same weight. That is right if one knows nothing but the register. But perhaps some drivers go home past the hotel, and others never do. Then their cards would be heavier from the start, and the sixth would be another number.
-
-And a card may only be turned round if one is sure. The ring is sure, and the locked door is sure. Most things that one hears are not like this. If somebody says "I think it was round", one must not turn a single card. What one has to do then is in the next tale.
-
-## On the landing
-
-At noon they sat on the steps in front of the hotel, a hundred and forty of them, and ate bread. Over the door hung an old kitchen lantern. Bodmur had fetched it from the cellar, and he was ashamed of it.
-
-Alice had written it down for the court in large letters. *The lamp was round, and the cab was outside. So it was a yellow one with one sixth.* The man from the lamp office had read it twice, and he had found nothing. He had even eaten a piece of the bread.
-
-"One sixth," said Corlod, and she wound her scarf round her neck again. "That's like a die. That's nearly nobody."
-
-"It's a sixth," said Alice. She wanted to be exact.
-
-Then they heard somebody on the steps. It was a boy from the court with a paper cap, and he had run up all the hundred and forty steps, so that for a while he could only hold up one finger.
-
-"A witness," he said at last. "There's a witness! He saw it from his window. He says that it was a yellow one."
-
-Corlod's scarf stopped.
-
-"In the fog?" asked Alice.
-
-"They've tested him in the fog," said the boy. "This morning, with a kettle. He's right four times of five."
-
-Nobody said anything. The man from the lamp office folded up his piece of paper, slowly, and he did not look at anybody.
-
-"Four fifths," said Oliver. He would have liked not to know this number. "That's a lot more than a half."
-
-## A card from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**Where the word comes from · The small upright line**
-
-The line in the middle of $P(A \mid B)$ is young, and so is the name. In the essay of Thomas Bayes from 1763 one still reads "the probability of the second [event] on supposition the 1st happens". Only in the 20th century did this get a fixed name. Kolmogorov wrote it in German in 1933, "die bedingte Wahrscheinlichkeit", with the condition as a small letter below the P. "Conditional probability" is found in English books and papers from 1937. The upright line is a little older. Harold Jeffreys used it in 1931, and before that he had tried two points, $P(p : q)$. It became popular only in 1950, with the textbook of William Feller.
-
-*Source: Jeff Miller, Earliest Uses of Symbols in Probability and Statistics, and Earliest Known Uses of Some of the Words of Mathematics (C), MacTutor, mathshistory.st-andrews.ac.uk.*
-:::
-
-::: links
-**Next tale:** 2.2, *A Yellow Cab, Probably*, where a man who is mostly right is probably wrong.
-
-**Look back:** 1.4, *Five Signs*. There five people said "probably not here", and all of them were right. Here seventy-two drivers do it.
-
-**A postcard from the station P5** (Information Theory): *"Dear Alice, your ring has turned round thirty-six of seventy-two cards. Here we have a name for a message that takes away exactly a half. We call it one bit, and we sell it by the metre."*
-
-**In the Math3 Handbook:** P1, section 2.1, definition `def:conditional-probability`, theorem `thm:conditional-is-probability` and example `ex:cp-cards`.
-:::
+*Source: Jeff Miller, "Earliest Uses of Symbols in Probability and Statistics", MacTutor.*
