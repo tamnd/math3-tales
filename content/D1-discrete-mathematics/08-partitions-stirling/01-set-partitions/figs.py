@@ -7,7 +7,7 @@ WOOD = '#c9a878'
 WOMAN = ('clara', dict(coat='#446', hair='#222'))
 TEXT = {
     'en': dict(
-        board='THE FERRY', rules=['Everybody comes along.', 'No boat goes out empty.', 'Any number in a boat.', 'The bench does not matter.'],
+        board='THE FERRY', rules=['Everybody comes along.', 'No boat goes out empty.', 'Any number in a boat.', 'The boats look alike.', 'The bench does not matter.'],
         people=['1 baker', '2 tailor', '3 gardener', '4 postwoman'], alone='one alone', pairs='two and two',
         left='left', right='right', empty='empty boat', same='same company',
         join='He sits down with others', new='He takes a new boat', joins='3 boats to choose from', news='1 way, the boats are alike', before='the four before him',
@@ -17,13 +17,13 @@ TEXT = {
         titles=['The ferrywoman, the board with the rules and two boats', 'Seven crossings of four people in two boats', 'Sixteen answers in seven pairs, and two with an empty boat',
                 'The fifth passenger joins a boat or takes a new one', 'The triangle of Stirling numbers of the second kind', 'The 64 answers sorted by the number of boats', 'The road of the tale']),
     'vi': dict(
-        board='BẾN THUYỀN', rules=['Ai cũng phải đi.', 'Không thuyền nào đi trống.', 'Mỗi thuyền mấy người tùy ý.', 'Ngồi ghế nào cũng thế.'],
-        people=['1 thợ bánh', '2 thợ may', '3 làm vườn', '4 đưa thư'], alone='một người riêng', pairs='hai và hai',
-        left='trái', right='phải', empty='thuyền trống', same='ai vẫn đi với người ấy',
+        board='BẾN THUYỀN', rules=['Ai cũng phải đi.', 'Không thuyền nào đi trống.', 'Mỗi thuyền mấy người tùy ý.', 'Các thuyền giống hệt nhau.', 'Ngồi ghế nào cũng thế.'],
+        people=['1 thợ bánh', '2 thợ may', '3 làm vườn', '4 đưa thư'], alone='một người ngồi riêng', pairs='hai và hai',
+        left='trái', right='phải', empty='thuyền trống', same='vẫn đi với những người ấy',
         join='Bác ngồi ghép', new='Bác lấy thuyền mới', joins='chọn một trong 3 thuyền', news='1 cách, thuyền giống nhau', before='bốn người trước',
         people_n='số người', boats='số thuyền', times='3 · 25', plus='+ 15', ask='Có ngồi với số 1 không?', yes='có', no='không', no_boat='thuyền thứ hai trống',
         lists='8 dãy câu trả lời', seven='7 chuyến', one='1 thuyền', two='2 thuyền', three='3 thuyền', perm=['1 cách chia', '3 cách chia', '1 cách chia'], pier='bến',
-        steps=[('Tấm vé', 'ai đi với ai?'), ('Phân hoạch', '7 chứ không phải 16'), ('Người cuối cùng', 'ngồi ghép, thuyền mới'), ('Bảng tam giác', '3 · 25 + 15 = 90'), ('Lối tắt', 'mỗi người một câu hỏi'), ('Lũy thừa', '64 = 4 + 36 + 24')],
+        steps=[('Tấm vé', 'ai đi với ai?'), ('Phân hoạch', '7 chứ không phải 16'), ('Người cuối cùng', 'ngồi ghép, hay thuyền mới'), ('Bảng tam giác', '3 · 25 + 15 = 90'), ('Lối tắt', 'mỗi người một câu hỏi'), ('Lũy thừa', '64 = 4 + 36 + 24')],
         titles=['Bà lái đò, tấm bảng nội quy và hai chiếc thuyền', 'Bảy chuyến của bốn người trên hai thuyền', 'Mười sáu câu trả lời: bảy cặp và hai câu có thuyền trống',
                 'Người khách thứ năm ngồi ghép hoặc lấy thuyền mới', 'Bảng tam giác các số Stirling loại hai', '64 câu trả lời xếp theo số thuyền', 'Con đường của câu chuyện']),
 }
@@ -48,9 +48,9 @@ def pier(t, num):
     s.rect(14, 20, 236, 140, SAND, INK, 1.5, 4)
     s.rect(60, 160, 8, 40, WOOD, INK, 1.2)
     s.rect(196, 160, 8, 40, WOOD, INK, 1.2)
-    s.text(132, 46, t['board'], INK, size=17, bold=True)
+    s.text(132, 42, t['board'], INK, size=17, bold=True)
     for i, rule in enumerate(t['rules']):
-        s.text(26, 74 + 24 * i, rule, INK, 'start', 15)
+        s.text(26, 65 + 21.5 * i, rule, INK, 'start', 15)
     boat(s, 430, 208, [1, 3], 17)
     boat(s, 590, 208, [2, 4], 17)
     for i, name in enumerate(t['people']):
@@ -95,7 +95,7 @@ def sixteen(t, num):
     s.text(131, 26, t['right'], GREY, size=15)
     s.text(272, 244, f"7 · 2 = 14: {t['same']}", ORANGE, bold=True)
     s.text(610, 244, t['empty'], INK)
-    s.text(350, 296, '16 − 2 = 14,   14 : 2 = 7', INK, size=20, bold=True)
+    s.text(350, 296, '16 − 2 = 14,   14 / 2 = 7', INK, size=20, bold=True)
     return s
 
 
