@@ -31,11 +31,11 @@ The clerk took a ruler and crossed out all cabs with a square lamp. That was a l
 
 Six of the thirty are yellow, so the chance of yellow is now $\frac6{30}=\frac15$. It is twice as large as before, although the clerk had just crossed out four yellow cabs. The blue ones had lost more, sixty-six of ninety.
 
-What has happened to the weights? Each of the thirty cabs still weighs $\frac1{100}$, and together that makes only $\frac{30}{100}$. But the cab is certainly among them, and the chances of everything that can happen must have the sum $1$. So one divides each weight by the sum of all weights that are left. From $\frac1{100}$ comes $\frac1{100}:\frac{30}{100}=\frac1{30}$.
+What has happened to the weights? Each of the thirty cabs still weighs $\frac1{100}$, and together that makes only $\frac{30}{100}$. But the cab is certainly among them, if we trust the memory of the judge, and the chances of everything that can happen must have the sum $1$. So one divides each weight by the sum of all weights that are left. From $\frac1{100}$ comes $\frac1{100}:\frac{30}{100}=\frac1{30}$.
 
 ![Figure 3. The weights before and after. The part without a round lamp goes, and the rest is made larger until it has the length 1 again.](figs/03-en.svg)
 
-The new number is called a **conditional probability**. Let $A$ be the event "the cab is yellow" and $B$ the event "the lamp is round". One writes $\mathbb P(A\mid B)$ and reads it "the chance of $A$, given $B$". The event $A\cap B$ is "yellow and with a round lamp". Then
+The new number is called a **conditional probability**. Let $A$ be the event "the cab is yellow" and $B$ the event "the lamp is round". The letter $\mathbb P$ stands for "probability", another word for chance. One writes $\mathbb P(A\mid B)$ and reads it "the chance of $A$, given $B$". The event $A\cap B$ is "yellow and with a round lamp". Then
 
 $$\mathbb P(A\mid B)=\frac{\mathbb P(A\cap B)}{\mathbb P(B)}=\frac{6/100}{30/100}=\frac15.$$
 
@@ -82,13 +82,13 @@ The poster tells the truth. But it answers another question.
 | Given yellow, is the lamp round? | the 10 yellow ones | 6 | 6/10 |
 | Given a round lamp, is the cab yellow? | the 30 with a round lamp | 6 | 6/30 |
 
-They are the same six cabs both times. Once they are compared with ten others, and once with thirty. So $\mathbb P(B\mid A)$ and $\mathbb P(A\mid B)$ are two different numbers, and whoever takes the one for the other runs to the wrong end of the town. Alice caught him at the bridge.
+They are the same six cabs both times. In the first question they are six of ten, in the second six of thirty. So $\mathbb P(B\mid A)$ and $\mathbb P(A\mid B)$ are two different numbers, and whoever takes the one for the other runs to the wrong end of the town. Alice caught him at the bridge.
 
-![Figure 5. The same six cabs in two crowds. Left the crowd of the yellow cabs, right the crowd of the round lamps.](figs/05-en.svg)
+![Figure 5. The same six cabs in two crowds. Left the crowd of the yellow cabs, right the crowd of the round lamps. The six have an orange frame.](figs/05-en.svg)
 
 ## The bell
 
-Meanwhile the judge had remembered something else: the cab had a bell. Of the thirty cabs with a round lamp twelve have one, and three of these are yellow. So the chance is now $\frac3{12}=\frac14$. Would it have been different if he had remembered the bell first?
+Meanwhile the judge had remembered something else: the cab had a bell. Of the thirty cabs with a round lamp twelve have one, and three of these are yellow. So the chance is now $\frac3{12}=\frac14$. Would it have been different if he had remembered the bell first? In the whole town $30$ cabs have a bell, and $5$ of them are yellow. These are not the same thirty as those with a round lamp. Only twelve cabs have both.
 
 | What he remembers | Cabs left | Yellow ones | Chance of yellow |
 |---|---:|---:|---:|
@@ -106,9 +106,9 @@ At the end it is the same twelve cabs. To learn $B$ and then $C$ is to learn $B\
 
 Does "given" mean that $B$ came first? In the court two people who both want to speak first draw from a bag with three red and two blue tokens. Alice drew one and kept it in her fist. Nobody had seen it, and the chance that it was red was $\frac35$. Then Oliver drew one of the other four and held it up. It was red.
 
-There are $5\cdot4=20$ ways to draw two tokens one after the other, all with the same weight. In $12$ of them the second is red, and in $6$ of these the first is red too. So the chance for Alice's token is now $\frac6{12}=\frac12$. Nothing had happened in her fist. What had changed was what the others knew, and they had learnt it from something that came later.
+There are $5\cdot4=20$ ways to draw two tokens one after the other, all with the same weight. How many of them have a red second token? It can be any of the three red ones, and before it any of the four others may have been drawn. That makes $3\cdot4=12$ ways. Before each red one there may have been one of the other two red ones, so in $3\cdot2=6$ of these ways the first is red too. So the chance for Alice's token is now $\frac6{12}=\frac12$. Nothing had happened in her fist. What had changed was what the others knew, and they had learnt it from something that came later.
 
-![Figure 7. All 20 ways to draw two tokens. The condition keeps the twelve ways whose second token is red.](figs/07-en.svg)
+![Figure 7. All 20 ways to draw two tokens. The condition keeps the twelve ways whose second token is red. Here r is a red token and b a blue one.](figs/07-en.svg)
 
 One wish of the clerk remained unfulfilled. For the sake of completeness he wanted to know the chance of yellow, given a triangular lamp. No cab has one. The ruler goes through all hundred, the sum that is left is $0$, and one cannot divide by $0$. For $\mathbb P(A\mid B)$ one needs $\mathbb P(B)>0$. Some conditions with the chance $0$ get a meaning after all, but with other tools, in Chapter 8.
 
@@ -126,13 +126,13 @@ The clerk has hung a copy of the poster in the court, as a warning. Under it sta
 | But where the lamps were round, I found
 |     One fifth were yellow then.
 |
-| Both times the same six cabs went by,
-|     And yet the answers part.
-| So ask each six, before you fly:
-|     Six out of what, to start?
+| The same six cabs came either way,
+|     The crowd around had grown.
+| A six has not got much to say
+|     While it is on its own.
 :::
 
-Three chances of four spoke for blue, so they ran to the Blue Company first. The hammer was not there. It lay with the Yellow Company, in a drawer full of gloves. The decision had still been right: with what they knew in the morning, anybody would do well to run to blue first. A quarter is a chance too, and this time it had come.
+Three chances of four spoke for blue, so they ran to the Blue Company first. The hammer was not there. It lay with the Yellow Company, in a drawer full of gloves. The decision had still been right. Both offices are equally far away, and with what they knew in the morning, blue was the better place to begin. A chance of a quarter comes true one time in four.
 
 So the court opened at noon, and the first case was again about a cab. In the fog somebody had seen it drive through a flower bed, and he is right four times of five. He says that it was yellow. If a round lamp can double the chance of yellow, what can such a witness do with it?
 
@@ -142,7 +142,7 @@ So the court opened at noon, and the first case was again about a cab. In the fo
 >
 > **In a list of weights:** cross out all cases outside $B$, and divide each weight that stays by the sum of the weights that stay.
 >
-> **It is a probability again:** for a fixed $B$ the numbers $\mathbb P(A\mid B)$ obey all three rules of a probability. So $\mathbb P(\text{not }A\mid B)=1-\mathbb P(A\mid B)$.
+> **It is a probability again:** for a fixed $B$ the numbers $\mathbb P(A\mid B)$ obey all three rules of a probability: none is below $0$, together they make $1$, and events that do not overlap are added. So $\mathbb P(\text{not }A\mid B)=1-\mathbb P(A\mid B)$.
 >
 > **Two facts:** if one learns $B$ and then $C$, the result is $\mathbb P(A\mid B\cap C)$, in either order, provided that $\mathbb P(B\cap C)>0$.
 >
@@ -172,6 +172,6 @@ The upright line is read "given". It divides nothing: on its left is what one as
 
 ## History notes
 
-**The upright line.** The idea is older than its sign. In 1931 Harold Jeffreys wrote $P(p\mid q)$ for "the probability of the proposition $p$ on the data $q$". Before that he had used a colon, and older writers in Cambridge had used a slash. In 1933 Andrei Kolmogorov, from whom we have the three rules, wrote the condition as a small letter below the line: $P_B(A)$. Harald Cramér did the same in 1937 and spoke of a "relative probability". The upright line became usual through the textbook of William Feller of 1950.
+**The upright line.** The idea is older than its sign. In 1931 Harold Jeffreys wrote $P(p\mid q)$ for "the probability of the proposition $p$ on the data $q$". Before that he had used a colon, and older writers in Cambridge had used a slash. In 1933 Andrei Kolmogorov, from whom we have the three rules, wrote the condition small and a little lower, at the foot of the $P$: $P_B(A)$. Harald Cramér did the same in 1937 and spoke of a "relative probability". The upright line became usual through the textbook of William Feller of 1950.
 
 *Source: Jeff Miller, "Earliest Uses of Symbols in Probability and Statistics", MacTutor.*

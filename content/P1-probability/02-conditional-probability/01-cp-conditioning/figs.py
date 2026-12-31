@@ -8,22 +8,22 @@ TEXT = {
         round='round lamp', square='square lamp', yellow='yellow', blue='blue', left='30 are left: 6 yellow, 24 blue', before='before', after='after',
         cut='square lamp: 0.70, crossed out', wide='all divided by 0.30', people=dict(cat='the cat', doorman='the doorman', clerk='the clerk', oliver='Oliver'), out='crossed out', sum='sum', monday='on Monday', news='after the news',
         crowd1='10 yellow cabs', crowd2='30 cabs with a round lamp', six='6 of 10', thirty='6 of 30',
-        cabs='cabs', nothing='nothing known', lamp='lamp', bell='bell', of='yellow', first='first token (Alice)', second='second token (Oliver)', r='R', b='B', red='red', stays='second token red: 12 ways', both='both red: 6 ways',
-        road=[('The cases', '100 cabs, equal weights'), ('A new fact', 'cross out the others'), ('Divide', 'by the sum that stays'), ('Two directions', 'six of ten, six of thirty'), ('One more fact', 'the order is free'), ('Knowledge', 'it has no clock')],
+        cabs='cabs', nothing='nothing known', lamp='lamp', bell='bell', of='yellow', first='first token (Alice)', second='second token (Oliver)', r='r', b='b', red='red', stays='second token red: 12 ways', both='both red: 6 ways',
+        road=[('The cases', '100 cabs, equal weights'), ('A new fact', 'cross out the others'), ('Divide', 'by the sum that stays'), ('Two directions', 'six of ten, six of thirty'), ('One more fact', 'the order is free'), ('Knowledge', 'also from later things')],
         titles=['A hundred small cabs in ten rows. The first row is yellow, the others are blue. Some have a round lamp and some a square one', 'The same hundred cabs. Seventy with a square lamp are pale and crossed out. Six yellow and twenty-four blue ones are left',
                 'A bar of length 1 with the parts 0.06, 0.24 and 0.70. Below it the first two parts are stretched to the whole length, 0.20 and 0.80', 'Bars for four suspects. Before: cat 1/2, doorman 1/4, clerk 1/8, Oliver 1/8. After: the cat is crossed out, doorman 1/2, clerk 1/4, Oliver 1/4',
-                'Two crowds of cabs. Left ten yellow cabs, six with a round lamp. Right thirty cabs with a round lamp, six of them yellow', 'From 100 cabs two ways lead to the same 12: by the lamp over 30 cabs with the chance 1/5, or by the bell over 30 cabs with 1/6. At the end the chance is 1/4',
+                'Two crowds of cabs. Left ten yellow cabs, six with a round lamp. Right thirty cabs with a round lamp, six of them yellow. The six are framed both times', 'From 100 cabs two ways lead to the same 12: by the lamp over 30 cabs with the chance 1/5, or by the bell over 30 cabs with 1/6. At the end the chance is 1/4',
                 'A square of five rows and five columns for two tokens. Twelve fields with a red second token stay, and six of them have a red first token too', 'Six steps: the cases, a new fact, divide, two directions, one more fact, knowledge']),
     'vi': dict(
         round='đèn tròn', square='đèn vuông', yellow='xe vàng', blue='xe xanh', left='còn 30 xe: 6 vàng, 24 xanh', before='trước', after='sau',
         cut='đèn vuông: 0,70, bị gạch', wide='chia tất cả cho 0,30', people=dict(cat='con mèo', doorman='người gác cửa', clerk='viên thư ký', oliver='Oliver'), out='đã gạch', sum='tổng', monday='hôm thứ hai', news='sau tin về con mèo',
         crowd1='10 xe vàng', crowd2='30 xe đèn tròn', six='6 trên 10', thirty='6 trên 30',
-        cabs='xe', nothing='chưa biết gì', lamp='cái đèn', bell='cái chuông', of='xe vàng', first='thẻ đầu (Alice)', second='thẻ thứ hai (Oliver)', r='Đ', b='X', red='đỏ', stays='thẻ thứ hai đỏ: 12 cách', both='cả hai đỏ: 6 cách',
-        road=[('Các trường hợp', '100 xe, trọng số bằng nhau'), ('Biết thêm', 'gạch những xe khác'), ('Chia', 'cho tổng còn lại'), ('Hai chiều hỏi', '6 trên 10, 6 trên 30'), ('Biết thêm nữa', 'thứ tự nào cũng được'), ('Điều ta biết', 'không kể trước sau')],
+        cabs='xe', nothing='chưa biết gì', lamp='đèn', bell='chuông', of='xe vàng', first='thẻ đầu (Alice)', second='thẻ thứ hai (Oliver)', r='đ', b='x', red='đỏ', stays='thẻ thứ hai đỏ: 12 cách', both='cả hai đỏ: 6 cách',
+        road=[('Các trường hợp', '100 xe, trọng số bằng nhau'), ('Biết thêm', 'gạch những xe khác'), ('Chia', 'cho tổng còn lại'), ('Hỏi hai chiều', '6 trên 10, 6 trên 30'), ('Biết thêm nữa', 'thứ tự nào cũng được'), ('Điều ta biết', 'kể cả từ việc xảy ra sau')],
         titles=['Một trăm chiếc taxi nhỏ xếp thành mười hàng. Hàng đầu màu vàng, các hàng khác màu xanh. Xe có đèn tròn, xe có đèn vuông', 'Vẫn một trăm chiếc ấy. Bảy mươi xe đèn vuông mờ đi và bị gạch. Còn sáu xe vàng và hai mươi bốn xe xanh',
                 'Một thanh dài 1 chia thành ba phần 0,06, 0,24 và 0,70. Bên dưới, hai phần đầu được phóng cho dài bằng cả thanh, thành 0,20 và 0,80', 'Các thanh của bốn kẻ tình nghi. Trước: con mèo 1/2, người gác cửa 1/4, thư ký 1/8, Oliver 1/8. Sau: con mèo bị gạch, người gác cửa 1/2, thư ký 1/4, Oliver 1/4',
-                'Hai đám xe. Bên trái là mười xe vàng, sáu xe có đèn tròn. Bên phải là ba mươi xe đèn tròn, sáu xe màu vàng', 'Từ 100 xe có hai đường dẫn đến cùng 12 xe: qua cái đèn, còn 30 xe, xác suất 1/5, hoặc qua cái chuông, còn 30 xe, xác suất 1/6. Cuối cùng xác suất là 1/4',
-                'Một ô vuông năm hàng năm cột cho hai tấm thẻ. Mười hai ô có thẻ thứ hai đỏ được giữ lại, trong đó sáu ô có thẻ đầu cũng đỏ', 'Sáu bước: các trường hợp, biết thêm, chia, hai chiều hỏi, biết thêm nữa, điều ta biết']),
+                'Hai đám xe. Bên trái là mười xe vàng, sáu xe có đèn tròn. Bên phải là ba mươi xe đèn tròn, sáu xe màu vàng. Cả hai bên, sáu xe ấy đều được đóng khung', 'Từ 100 xe có hai đường dẫn đến cùng 12 xe: qua cái đèn, còn 30 xe, xác suất 1/5, hoặc qua cái chuông, còn 30 xe, xác suất 1/6. Cuối cùng xác suất là 1/4',
+                'Một ô vuông năm hàng năm cột cho hai tấm thẻ. Mười hai ô có thẻ thứ hai đỏ được giữ lại, trong đó sáu ô có thẻ đầu cũng đỏ', 'Sáu bước: các trường hợp, biết thêm, chia, hỏi hai chiều, biết thêm nữa, điều ta biết']),
 }
 
 
@@ -115,10 +115,14 @@ def crowds(t, num):
     s.rect(312, 40, 372, 206, SAND, GREY, 1.5, 12)
     for i in range(10):
         row, col = divmod(i, 4)
-        cab(s, 58 + 61 * col, 88 + 62 * row, 'yellow', 'round' if i < 6 else 'square', i >= 6)
+        if i < 6:
+            s.rect(30 + 61 * col, 50 + 62 * row, 56, 43, '#fbe3cc', ORANGE, 2.5, 5)
+        cab(s, 58 + 61 * col, 88 + 62 * row, 'yellow', 'round' if i < 6 else 'square')
     for i in range(30):
         row, col = divmod(i, 6)
-        cab(s, 348 + 60 * col, 78 + 39 * row, 'yellow' if i < 6 else 'blue', 'round')
+        if i < 6:
+            s.rect(320 + 60 * col, 45, 56, 40, '#fbe3cc', ORANGE, 2.5, 5)
+        cab(s, 348 + 60 * col, 82 + 39 * row, 'yellow' if i < 6 else 'blue', 'round')
     s.text(150, 278, t['six'], bold=True, size=20)
     s.text(500, 278, t['thirty'], bold=True, size=20)
     return s
