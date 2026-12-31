@@ -1,238 +1,190 @@
 ---
 title: Hai chiếc bình
+form: 2
+quote: "Tôi vẫn đong đủ bốn lít đấy chứ. Chỉ có điều là không giữ được lâu."
+by: "Cái ca thủng"
 ---
 
-::: sofar
-**Chuyện đã qua.** Đêm mai băng giá đến, và đến lúc ấy bức tường bên cánh cổng thứ tám phải đứng được. Hai trăm hòn đá đã nằm sẵn, hòn nào cũng dài như hòn nào, đủ cho tám hàng. Cạnh nhà kho có chín bao vôi. Mỗi bao cần bốn lít nước, không phải ba, không phải năm. Mà từ tối qua, nhìn qua cái can bốn lít thì thấy được ngọn đèn.
+Vữa của bác thợ đá phải trộn với đúng bốn lít nước. Ba lít thì vữa bở ra, năm lít thì vữa chảy đi mất. Để đong nước, bác có một cái ca khắc vạch, và một buổi sáng cái ca bị thủng, lỗ thủng nho nhỏ, tròn xoe, nằm ngay dưới vạch thấp nhất. Trong bãi chỉ còn cái máy bơm, một cái chậu to, và hai chiếc bình trơn, không có vạch nào. Một bình chứa $3$ lít, bình kia chứa $5$ lít.
+
+"Thì lấy bình năm lít, đổ bớt đi một ít, bác ạ," Oliver nói.
+
+"Một ít là bao nhiêu?" bác thợ hỏi, và chẳng ai trả lời được câu ấy.
+
+Có đong được $4$ lít bằng hai chiếc bình như thế không? Và còn đong được những lượng nào nữa?
+
+![Hình 1. Tất cả những gì còn lại: máy bơm, chậu, bình 3 lít và bình 5 lít. Cái ca thì hỏng rồi.](figs/01-vi.svg)
+
+## Chiếc bình chỉ biết nói một câu
+
+Bình không có vạch chỉ biết chắc một lượng nước, mà cũng chỉ biết chắc khi đã đầy đến miệng. Vậy ta được phép làm hai việc. Một là đổ một bình đầy **vào chậu**. Hai là múc đầy một bình **từ chậu ra** rồi hắt xuống cỏ. Việc thứ nhất thêm $3$ hoặc $5$ lít, việc thứ hai bớt $3$ hoặc $5$ lít. Ở đây không được rót từ bình này sang bình kia, vì không rót thì tính sổ dễ hơn. Phần ghi chú lịch sử kể chuyện hai người đã làm như vậy.
+
+Alice đổ vào chậu ba bình nhỏ. Rồi cô bé múc đầy bình to từ chậu ra và hắt đi.
+
+$$3\cdot3-1\cdot5=4$$
+
+![Hình 2. Nước trong chậu sau mỗi bước: 3, 6, 9 rồi còn 4 lít.](figs/02-vi.svg)
+
+Rốt cuộc chỉ cần tính sổ: mỗi loại bình đã đổ vào mấy lần, trừ đi số lần múc ra. Con số có được từ $a$ và $b$ theo cách ấy gọi là một **tổ hợp nguyên** của $a$ và $b$, tên đầy đủ là tổ hợp tuyến tính với hệ số nguyên. Nó có dạng $a\cdot x+b\cdot y$, với $x$ và $y$ là số nguyên. Số nào âm thì loại bình đó được múc ra nhiều hơn đổ vào. Vậy $4$ là một tổ hợp nguyên của $3$ và $5$, với $x=3$ và $y=-1$. Khi làm thật thì đổ vào trước, múc ra sau, vì cái chậu không biết ghi nợ nước cho ai.
+
+Alice làm tiếp, được gì cô ghi nấy.
+
+| Số lít | Bình $3$ lít | Bình $5$ lít |
+|---:|---:|---:|
+| $1$ | $2$ | $-1$ |
+| $2$ | $-1$ | $1$ |
+| $3$ | $1$ | $0$ |
+| $4$ | $3$ | $-1$ |
+| $5$ | $0$ | $1$ |
+| $6$ | $2$ | $0$ |
+| $7$ | $4$ | $-1$ |
+| $8$ | $1$ | $1$ |
+
+Thật ra xong dòng đầu là cô có thể nghỉ tay. Đổ vào hai bình nhỏ, múc ra một bình to, trong chậu còn **một lít**. Đã đong được một lít thì đong được lần nữa, rồi lần nữa, nên số lít nguyên nào cũng đong được, miễn là chậu đủ lớn. Một trăm lít là $200$ bình nhỏ đổ vào và $100$ bình to múc ra. Có những cách ngắn hơn, nhưng ta chỉ hỏi có đong được hay không.
+
+![Hình 3. Hai bình nhỏ vào, một bình to ra, lặp đi lặp lại. Sau mỗi vòng, chậu thêm được một lít.](figs/03-vi.svg)
+
+## Đôi giày ướt của Oliver
+
+Hôm sau, bác thợ đá đem cả hai bình ra chân cầu. Trong kho còn hai chiếc khác, loại $6$ lít và loại $15$ lít. Oliver muốn có sẵn bốn lít nước trước khi mọi người về. Cậu đổ vào, cậu múc ra, sau mỗi bước lại ghi xem trong chậu có bao nhiêu:
+
+$$6,\ 12,\ 18,\ 3,\ 9,\ 24,\ 18,\ 3,\ 9,\ \dots$$
+
+::: {.verse}
+**Sáu mươi lượt đổ**
+
+| Bình to đổ, nhỏ lại vơi,
+| Nước thì vào chậu, nước rơi ra thềm.
+| Sáu mươi lượt, ướt giày mềm,
+| Bút ghi "chưa bốn", lại thêm một bình.
 :::
 
-Họ lấy một cái nút bần bịt lỗ thủng. Nước tìm ngay ra một lỗ khác.
+Danh sách của cậu có sáu mươi con số, và không có số $4$. "Tớ chưa tìm ra thôi," cậu nói, rồi định làm tiếp.
 
-"Cái can ấy già hơn bác," bác Jorvane nói. "Nó có quyền."
+Có phải chỉ cần kiên nhẫn là được? Danh sách không trả lời câu hỏi ấy. Sáu mươi lần không gặp số $4$ chẳng nói được gì về lần thứ sáu mươi mốt. Nhưng nhìn hai chiếc bình thì biết ngay. $3$ chia hết $6$, và $3$ chia hết $15$. Theo truyện 8.2, $3$ cũng chia hết mọi tổng và hiệu của chúng, dù mỗi loại lấy bao nhiêu lần:
 
-Thế là sáng thứ Sáu bác vào bếp, rồi mang ra hai chiếc bình. Bình bằng đất nung, màu nâu, không có vạch nào, vì xưa nay chúng chỉ dùng để đựng sữa. "Cái này ba lít," bác nói, "còn cái này năm lít." Bác đặt chúng xuống cạnh cái máng. Rồi bác nhìn mặt trời, nhìn mấy bao vôi, nhìn đống đá, và sau đó bác nhìn chiếc bình to.
+$$6x+15y=3\cdot(2x+5y)$$
 
-"Năm," bác Jorvane nói, "thì cũng gần bằng bốn."
+Vậy Oliver có đổ kiểu gì thì số lít trong chậu vẫn là bội của $3$. Mà $4$ thì không phải. Cậu có bơm cạn cả giếng, trong chậu cũng chẳng bao giờ có đúng bốn lít. Từ giờ không ai phải thử nữa.
 
-Không ai nói gì cả. Về sau Alice cứ nghĩ đi nghĩ lại mãi chuyện ấy, rằng lúc đó không ai nói gì cả.
+![Hình 4. Với bình 6 lít và 15 lít, chỉ các bội của 3 mới xuất hiện. Mọi số của Oliver đều rơi vào những vạch lớn.](figs/04-vi.svg)
 
-Họ trộn một bao vôi với cát và năm lít nước. Vữa màu xám, bóng loáng, phết rất êm tay. Êm quá. Đến chín giờ thì hàng mới đầu tiên đã nằm xong cả bên trái lẫn bên phải, hai mươi lăm hòn, trông rất được. Đến chín rưỡi thì trông nó như đang khóc. Vữa chảy ra khỏi mọi mạch, chậm rãi, đều đặn, qua hàng đá chân rồi xuống cỏ. Rồi các hòn đá lún xuống, hòn này một chút, hòn bên cạnh nhiều hơn một chút, và hàng đá không còn là hàng đá nữa.
+Thế có gặp được mọi bội của $3$ không? Có, vì gặp được chính số $3$: lấy một bình mười lăm, bớt hai bình sáu, còn $15-2\cdot6=3$. Lặp lại thì được $6$, $9$, $12$, muốn bao nhiêu cũng được.
 
-![Hình 1. Chín rưỡi sáng thứ Sáu. Năm không hề gần bằng bốn.](figs/1-tub.svg)
+## Lượng nhỏ nhất
 
-Bác Jorvane dỡ hết xuống. Bác rửa từng hòn một. Mất đến tận mười một giờ, và bác không cho ai giúp.
+Với hai bình đầu, lượng nhỏ nhất là $1$, và mọi lượng đều là bội của $1$. Với hai bình sau, lượng nhỏ nhất là $3$, và mọi lượng đều là bội của $3$. Với hai bình nào chứa số lít nguyên cũng sẽ như vậy.
 
-"Lỗi ở bác," rửa xong bác nói. "Bốn mươi năm nay lúc nào bác cũng bảo *chẵn, hoặc là thôi*. Thế mà hôm nay bác lại bảo *gần bằng*." Bác dốc ngược cái bao rỗng, và chẳng có gì rơi ra. "Tám bao. Tám hàng. Bây giờ thì không còn bao nào dư nữa."
+Để hiểu vì sao, hãy giả sử có người nhầm về lượng nhỏ nhất. Người ấy chưa thấy dòng đầu của bảng và bảo rằng với $3$ và $5$ thì lượng nhỏ nhất là $2$ lít, vì $5-3=2$. Vậy ta thử lấy $2$ lít ấy đo bình $5$ lít. Đo được hai lần thì còn thừa: $5=2\cdot2+1$. Nhưng chỗ thừa cũng đong được. Đổ vào một bình năm, rồi lấy bớt hai lít, hai lần như thế. Lấy bớt hai lít nghĩa là làm ngược lại cách ban nãy: một bình năm múc ra, một bình ba đổ vào.
 
-Bác đưa thư đi ngang qua và mang đến một tấm thẻ vàng. *Chúng tôi được biết thời tiết đang ẩm. Đề nghị quý vị đóng cửa sổ. Bưu điện.* Lần này bác Jorvane thậm chí không nhìn ngón tay mình nữa.
+$$5-2\cdot(5-3)=2\cdot3-5=1$$
 
-## Ba và năm
+Vậy $2$ chưa phải là lượng nhỏ nhất. **Chính số dư đã tố cáo điều đó.**
 
-"Vậy mình cần bốn," Oliver nói. "Đúng bốn. Mà mình có ba với năm."
+Giờ đến hai bình bất kỳ. Gọi $d$ là lượng nhỏ nhất lớn hơn $0$ mà hai bình đong được. Lượng ấy có thật, theo Điều 8 trên tấm bảng ở truyện 8.1, vì mỗi bình đầy đã là một lượng như thế rồi. Lấy một lượng $m$ bất kỳ đong được, rồi đem $d$ đo $m$. Theo truyện 8.3, đo được $q$ lần và còn số dư $r$ nhỏ hơn $d$. Mà số dư ấy là $m-q\cdot d$. Tức là: đong $m$, rồi làm ngược cách đong $d$, $q$ lần. Vậy $r$ cũng đong được. Nếu $r$ lớn hơn $0$ thì ta có một lượng đong được mà nhỏ hơn cả lượng nhỏ nhất. Không thể có chuyện đó. Vậy $r=0$, và $d$ đo vừa khít $m$.
 
-"Ba rồi thêm một," anh Jexver nói.
+![Hình 5. Ở trên, bình 5 lít được đo bằng 2 lít. Ở dưới, lượng m bất kỳ được đo bằng d. Số dư màu cam cũng đong được, mà lại nhỏ hơn.](figs/05-vi.svg)
 
-"Thế lấy đâu ra một ạ?"
+**Lượng nhỏ nhất chia hết mọi lượng đong được.** Nói riêng, $d$ chia hết cả hai bình, vì một bình đầy cũng là một lượng. Vậy $d$ là ước chung của hai bình. Có ước chung nào lớn hơn không? Số nào chia hết cả hai bình thì chia hết mọi tổ hợp nguyên của chúng, nên chia hết cả $d$. Thế thì số ấy không lớn hơn $d$. Vậy lượng nhỏ nhất mà hai bình đong được chính là ước chung lớn nhất của chúng. Từ truyện 8.4, Alice đã biết tìm số ấy bằng hai sợi dây.
 
-Sau nhà kho có một con suối nhỏ, nước đủ dùng cho cả một vương quốc. Khó không phải ở chỗ ấy. Muốn đổ đầy bình bao nhiêu lần cũng được. Muốn hắt xuống cỏ cũng được. Nhưng bình mà lưng nửa thì chẳng ai nói được là đúng nửa hay hơn nửa một chút. Chỉ có đầy, và có cạn. Rồi còn có thể rót từ bình nọ sang bình kia, cho đến khi bình này cạn hoặc bình kia đầy.
+| Hai bình | Lượng nhỏ nhất | Cách đong | Đong được những gì |
+|---|---:|---|---|
+| $3$ và $5$ | $1$ | $2\cdot3-1\cdot5$ | mọi số lít nguyên |
+| $6$ và $15$ | $3$ | $-2\cdot6+1\cdot15$ | các bội của $3$ |
+| $4$ và $6$ | $2$ | $-1\cdot4+1\cdot6$ | các bội của $2$ |
+| $5$ và $10$ | $5$ | $1\cdot5+0\cdot10$ | các bội của $5$ |
 
-"Mà bốn lít ấy phải đổ vào máng cùng một lúc," bác Jorvane nói. "Bác mà cho nước làm hai lần là vữa vón cục."
+Ở dòng đầu, lượng nhỏ nhất là $1$. Hai số có ước chung lớn nhất bằng $1$ gọi là hai số **nguyên tố cùng nhau**. $4$ và $9$ cũng nguyên tố cùng nhau, vì $1=9-2\cdot4$. Hai chiếc bình như thế đong được mọi số lít nguyên.
 
-Oliver xách cả hai chiếc bình ra suối. Cậu múc đầy bình năm. Rồi cậu rót từ bình năm sang bình ba cho đến khi bình ba đầy, vì cậu chỉ muốn xem thử chuyện gì sẽ xảy ra.
+## Cách đong lấy ở đâu ra
 
-"Bây giờ trong này có hai," cậu nói và nhìn vào bình to. "Năm bớt ba. Tớ có đo đâu. Tự nhiên nó ra thế." Cậu ôm chiếc bình trên đầu gối. "Hai thì tốt. Hai là một nửa rồi."
+Lượng nhỏ nhất đong được, điều đó đã chắc. Nhưng đong bằng cách nào? Với $252$ và $198$ thì chẳng ai muốn vừa đổ nước vừa mò. Cũng không cần mò, vì cây kéo ở truyện 8.4 đã chép sẵn cách đong. Ở đó, mỗi số dư được làm từ hai sợi dây đứng trước, nên truy đến cùng thì đều làm từ hai sợi đầu tiên.
 
-"Hai lần hai," Alice nói.
+Số dư đầu tiên được làm ngay từ hai sợi dây:
 
-"Ừ, nhưng trong lúc chờ thì tớ để nó ở đâu?"
+$$54=252-198$$
 
-Cậu nhìn bình to có hai lít bên trong, nhìn bình nhỏ đang đầy, rồi nhìn con suối. Nếu bạn có một cây bút chì, hoặc có một gian bếp và một người lớn dễ tính, thì hãy làm ngay bây giờ, trước khi cậu ấy làm. Hai chiếc bình, một cái ba lít, một cái năm lít. Nước thì bao nhiêu cũng có. Làm thế nào để có đúng bốn lít trong một bình?
+Số dư thứ hai là $36=198-3\cdot54$. Thay $54$ bằng $252-198$:
 
-Oliver hắt bình nhỏ xuống cỏ.
+$$36=198-3\cdot252+3\cdot198$$
 
-"Vào đây," cậu nói, và rót hai lít kia sang. "Chúng nó chỉ đứng chờ thôi." Bây giờ bình to cạn, và cậu lại múc đầy. Năm. Còn trong bình nhỏ là hai. Cậu kê bình nọ vào miệng bình kia, rồi dừng lại. "Bình nhỏ chỉ còn chỗ cho đúng một lít nữa," cậu nói chậm rãi.
+$$36=4\cdot198-3\cdot252$$
 
-"Thế thì rót đi," anh Jexver nói.
+Vốn đã có một sợi $198$, thêm ba sợi thành bốn. Số dư thứ ba là $18=54-36$. Lần này ta thay cả hai số:
 
-"Vâng, em đang rót đây. Nhưng anh nhìn này! Em rót *một* lít ra khỏi *năm* lít!"
+$$18=(252-198)-(4\cdot198-3\cdot252)$$
 
-Cậu rót cho đến khi bình nhỏ đầy. Không hơn một giọt. Rồi cậu đặt nó xuống, hai tay giơ bình to lên như giơ chiếc cúp vừa thắng được, và nước sóng cả vào cổ áo cậu.
+$$18=4\cdot252-5\cdot198$$
 
-"Cẩn thận!" tất cả cùng kêu.
+Ở đây $-(-3\cdot252)$ là $+3\cdot252$, theo quy tắc ở truyện 8.1. Vậy có $1+3=4$ sợi dài, còn sợi ngắn thì bớt cả thảy $1+4=5$ sợi. Thử lại: $4\cdot252=1008$, $5\cdot198=990$, hiệu là $18$.
 
-![Hình 2. Sáu bước của Oliver. Bên trái là bình nhỏ, bên phải là bình to.](figs/2-six-steps.svg)
+Cách đong không phải chỉ có một. Hãy múc ra năm bình nhỏ và đổ vào ba bình to. Nước trong chậu không đổi, vì $3\cdot5-5\cdot3=0$. Ghép việc ấy vào $3\cdot3-5$ thì được $2\cdot5-2\cdot3$, và đó cũng là $4$ lít.
 
-Đó là bốn lít. Họ trộn vữa, và vữa màu xám, không bóng tí nào. Bác Jorvane xúc một bay rồi lật úp cái bay xuống. Vữa vẫn ở nguyên chỗ cũ.
+## Hai chậu bằng nhau
 
-"Đấy," bác nói, "đấy mới là bốn."
+Alice bèn lấy riêng một chậu, chỉ dùng bình $6$ lít mà đổ vào. Oliver lấy chậu khác, chỉ dùng bình $15$ lít. Khi nào hai chậu có lượng nước bằng nhau?
 
-## Anh Jexver ghi được gì
+Chậu của cô lần lượt có $6,12,18,24,30$ lít, chậu của cậu có $15$ rồi $30$ lít. Vậy lần đầu tiên là ở $30$ lít, rồi sẽ đến $60$, $90$ và cứ thế. Số mà cả $a$ lẫn $b$ đều chia hết gọi là bội chung của $a$ và $b$. Bội chung nhỏ nhất lớn hơn $0$ gọi là **bội chung nhỏ nhất**, ở trường viết tắt là BCNN. Với $6$ và $15$, số ấy là $30$.
 
-Anh Jexver ghi lại từng bước một. Sau máng thứ hai anh nảy ra một ý, và anh bắt đầu cộng.
+## Con đường đã đi
 
-"Em múc đầy bình to hai lần," anh nói. "Vậy là lấy mười lít từ suối. Còn bình nhỏ đầy hai lần, và chỗ ấy bỏ đi. Là sáu. Mười bớt sáu." Anh nhìn dòng chữ một lúc. "Thứ tự thế nào cũng không quan trọng. Anh chỉ cần đếm xem mấy lần."
+![Hình 6. Không thể có số dư, nên lượng nhỏ nhất là ước chung. Ước chung nào cũng chia hết nó, nên nó là ước chung lớn nhất.](figs/06-vi.svg)
 
-$$2\cdot5-2\cdot3=4$$
+Oliver định cứ đổ mãi để xem lượng nào không đong được. Bây giờ chỉ cần tìm ước chung lớn nhất của hai bình là biết cho mọi lượng cùng một lúc. Giày của cậu nằm trên bờ tường chờ khô.
 
-"Thế thì em cũng làm được một cái," Alice nói. "Bình nhỏ hai lần, rồi bỏ đi một bình to. Sáu bớt năm."
+::: {.verse}
+**Lượng nhỏ nhất**
 
-Họ ngồi xuống cái bao rỗng và lập một danh sách, trong lúc máng vữa thứ ba khô dần trong tường.
+| "Tôi đây nhỏ nhất, xin thưa,
+| Đo hai bình ấy đều vừa, mới hay.
+| Giả như còn sót chút này,
+| Thì đong được nó, xong ngay, khó gì.
 
-$$\begin{aligned}1&=2\cdot3-1\cdot5\\2&=1\cdot5-1\cdot3\\4&=2\cdot5-2\cdot3\\7&=2\cdot5-1\cdot3\end{aligned}$$
+| Bé hơn bé nhất là chi?
+| Thôi đừng mơ nữa, mang đi phơi giày."
+:::
 
-"Mà đã có một thì có tất," Oliver nói. "Muốn năm trăm thì làm năm trăm lần."
-
-"Hôm nay thì không," bác Jorvane nói.
-
-## Hai chiếc bình sang
-
-Đến chiều tối thì bốn hàng đã đứng đó, và không hàng nào chảy ra cái gì. Nhưng việc làm chậm quá. Cứ mỗi bao lại phải có người ra suối, rót đủ sáu bước và đếm to thành tiếng, rồi đến máng thứ tư Oliver hắt hơi một cái, thế là phải làm lại từ đầu.
-
-Lúc ấy bác đánh xe xách đèn đến. Bác đã nghe chuyện. Ở trong làng thì chuyện gì cũng nghe thấy, bác bảo, và bác đã nghĩ ra một cách. Bác mượn của quán trọ hai chiếc bình. Bình to, trắng, quai cái nào cũng rộng đến mức treo được cả áo khoác. "Sáu lít," bác nói. "Còn đây mười lăm. Dùng cái này thì xong sớm hơn."
-
-"Thế này mới ra cái bình chứ," anh Jexver nói.
-
-Anh nhận ngay, rồi lấy cả đèn và cuốn sổ. "Mọi người vào ăn đi," anh nói. "Để anh tìm cách ra bốn lít, rồi mai mình chỉ mất nửa thời gian thôi." Từ thứ Hai đến giờ anh chỉ toàn khuân vác, và anh cũng muốn mình tìm ra được một cái gì.
-
-Ăn tối xong, Alice ra gọi anh. Anh đang đứng ngoài suối, nước ngập đến mắt cá chân. Anh đã viết kín hai trang giấy. "Anh có chín rồi," anh nói. "Có ba. Có mười hai, hai lần. Rồi lại sáu. Ba thì cũng được đấy nhỉ? Ba thì cũng gần..."
-
-Anh nhìn quanh xem bác Jorvane có ở đó không, và không nói hết câu.
-
-"Anh định làm đến bao giờ ạ?" Alice hỏi.
-
-"Đến khi nào được. Anh mà làm hết mọi cách thì thế nào nó cũng phải ra." Răng anh đánh vào nhau lập cập. "Anh cẩn thận lắm."
-
-Alice ngồi xuống bờ suối, thò tay vào chiếc bình trắng to và nghĩ đến mấy sợi dây. "Chín," cô nói. "Ba. Mười hai. Sáu." Rồi cô nói: "Anh Jexver ơi, anh có mang theo cây thước ba ngón không?"
-
-Lúc nào anh chẳng mang theo đủ mọi cây thước.
-
-"Nó chia vừa sáu," Alice nói. "Hai lần. Và nó chia vừa mười lăm, năm lần. Vậy anh múc đầy thì nó chia vừa chỗ anh có. Anh hắt đi thì chẳng còn gì, mà không còn gì thì nó cũng chia vừa. Còn anh rót bình nọ sang bình kia cho đến khi đầy, thì chỗ còn lại là cái này bớt cái kia."
-
-"Hòn đá bị che," anh Jexver nói.
-
-"Hòn đá bị che ạ. Nó chia vừa cái này, chia vừa cái kia, nên nó chia vừa cả chỗ còn lại. Thế nên trong bình của anh có bao nhiêu đi nữa, bất cứ lúc nào, cây thước ba cũng chia vừa. Tối nay, ngày mai, và cả khi anh đứng đây đến mùa xuân." Cô đợi một lát. "Thế nó có chia vừa bốn không ạ?"
-
-Anh Jexver không cần lấy thước ra. "Thừa một," anh nói.
-
-Nước chảy qua giày anh. Anh nhìn hai trang giấy của mình, nhìn hai chiếc bình trắng rất sang. "Vậy là anh không cần thử nữa," anh nói. "Không phải vì khó. Mà vì trong ấy không có bốn."
-
-"Vâng, không có ạ," Alice nói.
-
-Anh ghi lại, kèm một ngôi sao: *không thử hết, mà biết*. Rồi anh gấp sổ, đi ngủ. Từ thứ Hai đến giờ, đây là lần đầu tiên anh Jexver bỏ dở một việc, và Alice nói với anh như thế. "Anh có bỏ dở đâu," anh Jexver nói. "Việc này xong rồi."
-
-Oliver vẫn còn đứng đó. "Thế còn ba với năm?" cậu hỏi. "Cây thước nào chia vừa cả hai?"
-
-Họ nghĩ khá lâu. "Chỉ có khúc gỗ nhỏ thôi," Alice nói. "Cái khúc mà trẻ con lấy để chơi bán hàng ấy."
-
-"Mà nó là một. Có khúc gỗ nhỏ thì cái gì cũng làm được." Oliver nhìn hai chiếc bình nâu, rồi nhìn hai chiếc bình trắng. "Với hai cái trắng thì số nhỏ nhất anh ấy có được là mấy?"
-
-"Ba," Alice nói. Rồi cô quay lại nhìn nhà kho, chỗ dựng bó thước, và im lặng một lúc. "Cây thước *dài nhất* vừa cả hai," cô nói, "và ngụm nước *ít nhất* đong được. Là cùng một con số."
-
-"Lúc nào cũng thế à?" Oliver hỏi.
-
-Giáo sư kéo một chiếc khăn ra khỏi miệng. "Cháu còn giữ mấy sợi dây không?" ông hỏi Alice.
+Bác thợ đá đã từ chân cầu về. Bác chẳng bao giờ viết ra số viên đá đem vào kho. Cứ mỗi viên, bác khắc một vạch lên tường, và bức tường sắp hết chỗ. Phải viết một số lớn thế nào để vừa một bức tường?
 
 ## Bí mật toán học
 
-Cho $a$ và $b$ là hai số nguyên lớn hơn không. Nếu ta đổ đầy rồi hắt bỏ những bình $a$ lít và $b$ lít, thì cuối cùng ta có một số dạng
+> **Đẳng thức Bézout.** Cho hai số nguyên $a$ và $b$ không đồng thời bằng $0$. Số dương nhỏ nhất có dạng $ax+by$, với $x$ và $y$ nguyên, là $\gcd(a,b)$. Vậy có hai số nguyên $x$ và $y$ sao cho
+>
+> $$ax+by=\gcd(a,b).$$
+>
+> **Những gì đong được.** Phương trình $ax+by=c$ có nghiệm nguyên khi và chỉ khi $\gcd(a,b)\mid c$.
+>
+> **Nguyên tố cùng nhau.** $a$ và $b$ **nguyên tố cùng nhau** nếu $\gcd(a,b)=1$. Điều đó xảy ra khi và chỉ khi $ax+by=1$ có nghiệm nguyên. Nếu $a$ và $b$ nguyên tố cùng nhau và $a\mid bc$ thì $a\mid c$.
+>
+> **Bội chung nhỏ nhất.** Với $a,b>0$, gọi $m$ là số dương nhỏ nhất mà cả $a$ lẫn $b$ đều chia hết. Mọi bội chung đều là bội của $m$, và $\gcd(a,b)\cdot m=a\cdot b$.
 
-$$a\cdot x+b\cdot y,$$
+Cách đọc các ký hiệu: $ax+by$ là lượng nước trong chậu, $x$ đếm số bình $a$ lít, $y$ đếm số bình $b$ lít. Vì sao $a\mid bc$ thì $a\mid c$, khi $a$ và $b$ nguyên tố cùng nhau? Lấy $a=5$ và $b=3$. Từ $1=2\cdot3-5$ suy ra $c=2\cdot3c-5c$. Nếu $5$ chia hết $3c$ thì $5$ chia hết cả hai phần, nên chia hết $c$. Với bội chung, lý do giống như với lượng nhỏ nhất: số dư, nếu có, sẽ là một bội chung còn nhỏ hơn. Đẳng thức cuối cùng thì ở đây ta tạm tin. Với $6$ và $15$, đẳng thức nói rằng $3\cdot30=90=6\cdot15$. Chứng minh nằm trong cuốn cẩm nang đi kèm tập này, ở mục 8.5 của cuốn ấy.
 
-trong đó $x$ và $y$ là số nguyên. Dấu cộng nghĩa là "múc ở suối", dấu trừ nghĩa là "hắt xuống cỏ". **Số nhỏ nhất lớn hơn không có thể đạt được theo cách này chính là ước chung lớn nhất của $a$ và $b$.** Vậy luôn có hai số nguyên $x$ và $y$ thỏa mãn
+## Sổ tay của Alice
 
-$$ax+by=\gcd(a,b).$$
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Tổ hợp nguyên $ax+by$ | Bình đầy đổ vào, bình đầy múc ra | Tả hết những gì hai bình đong được |
+| Chia hết cả hai thì chia hết tất cả | Những vạch lớn ở các bội của $3$ | Biết ngay lượng nào không đong được |
+| Lượng nhỏ nhất | Số dư nhỏ quá mức cho phép | Hiểu vì sao đong được ước chung lớn nhất |
+| Cách đong | Các nhát kéo được chép lại | Tìm $x$ và $y$ mà khỏi phải mò |
 
-Đẳng thức này gọi là **đẳng thức Bézout**.
+## Thử nghĩ xem
 
-*Không thể nhỏ hơn.* Đó là Alice bên bờ suối. Số $g=\gcd(a,b)$ chia hết $a$ và $b$, nên nó chia hết mọi số dạng $ax+by$. Mà giữa $0$ và $g$ thì không số nào chia hết cho $g$.
+1. Với bình $3$ lít và bình $4$ lít, ta đong được $2\cdot3-4=2$ lít. Có phải vì thế mà $2$ là ước chung lớn nhất của $3$ và $4$ không?
+2. $8$ chia hết $6\cdot4$ mà không chia hết $6$, cũng không chia hết $4$. Vì sao điều này không trái với câu về hai số nguyên tố cùng nhau?
+3. Bội chung nhỏ nhất của $4$ và $6$ là số nào? Nhân số ấy với ước chung lớn nhất của chúng thì được bao nhiêu, và vì sao $4\cdot6$ không phải là bội chung nhỏ nhất?
 
-*Và lúc nào cũng làm ra được chính $g$.* Muốn thấy điều này thì cần mấy sợi dây hôm qua. Sợi nào Alice từng cầm trong tay cũng được cắt ra từ hai sợi đầu tiên. Vậy với mỗi sợi ta nói được nó làm từ những gì:
-
-$$\begin{aligned}54&=252-198\\36&=198-3\cdot54\\18&=54-36\end{aligned}$$
-
-Bây giờ hãy đọc từ dưới lên, và thay mỗi sợi bằng những gì làm ra nó:
-
-$$\begin{aligned}18&=54-(198-3\cdot54)\\&=4\cdot54-198\\&=4\cdot(252-198)-198\\&=4\cdot252-5\cdot198.\end{aligned}$$
-
-Vậy thuật toán Euclid không chỉ tìm ra cây thước. Nó còn cho biết làm cây thước ấy từ hai bên bằng cách nào.
-
-Làm ra được $g$ thì làm ra được mọi bội của nó, vì ta cứ làm đi làm lại bấy nhiêu lần. Còn những số khác thì không có cách nào. Thế nên phương trình $ax+by=c$ có nghiệm nguyên **đúng khi $\gcd(a,b)$ chia hết $c$**. Nếu $\gcd(a,b)=1$ thì số nguyên *nào* cũng làm ra được. Hai số như thế gọi là **nguyên tố cùng nhau**. Bình ba lít và bình năm lít là như vậy, còn hai chiếc bình trắng thì không.
-
-::: {.play #exact-litres}
-![](figs/play-still.svg)
-
-**Không hơn một giọt.** Bạn có một con suối, hai chiếc bình không vạch và năm đơn đặt hàng. Hãy đổ đầy, hắt bỏ, rót sang, cho đến khi một trong hai bình có đúng số lít cần. Có đơn thì chẳng có cách nào cả. Nếu bạn nghĩ thế thì hãy nói ra, trước khi lạnh chân. Trên giấy, sau mỗi bước hãy ghi lại hai số, mỗi bình một số.
+::: {.answers}
+**Lời giải.** 1. Không. Đong được $2$ lít thì mới biết ước chung lớn nhất chia hết $2$. Ở đây ước ấy bằng $1$, vì $4-3=1$. Chỉ lượng nhỏ nhất mới là ước chung lớn nhất. 2. Câu ấy chỉ nói về hai số nguyên tố cùng nhau. Còn $8$ và $6$ có ước chung $2$, $8$ và $4$ có ước chung $4$. Bình $8$ lít và bình $6$ lít không đong được một lít, nên chứng minh kia không áp dụng được. 3. Là $12$, vì các bội của $6$ bắt đầu bằng $6$ và $12$, mà $4$ không chia hết $6$. Ước chung lớn nhất là $2$, và $2\cdot12=24=4\cdot6$. Số $24$ cũng là một bội chung, nhưng $12$ nhỏ hơn.
 :::
 
-## Thử tại nhà: tiến năm, lùi ba
+## Ghi chú lịch sử
 
-Hãy tìm một nền nhà lát gạch hay một lối đi lát phiến, rồi đứng lên một ô. Ô ấy là số không. Bạn được nhảy những bước năm ô và những bước ba ô, tiến hay lùi, bao nhiêu bước tùy thích. Bạn có nhảy đến được đúng ô sát bên ô xuất phát không? Và đến mọi ô khác thì sao? Rồi hãy đổi luật: chỉ được nhảy bước bốn ô và bước sáu ô. Bây giờ nhờ một người khác chọn ô cho bạn nhảy đến. Với một nửa số ô thì bạn chẳng cần nhảy bước nào cũng biết là vô ích. Đó là những ô nào?
+**Hai chiếc bình và một quả bom.** Trong bộ phim "Die Hard: With a Vengeance" năm 1995, có hai người đàn ông đứng bên một đài phun nước công cộng. Họ phải đong đúng $4$ gallon nước, trong tay chỉ có một bình $5$ gallon và một bình $3$ gallon. Không làm được thì bom sẽ nổ. Họ không có chậu, nước nằm ngay trong hai bình, và họ rót từ bình này sang bình kia. Nhưng cách tính sổ vẫn thế: số bình đầy lấy từ đài phun, trừ đi số bình đã đổ bỏ. $5+5-3-3=4$. Giá như hai bình chứa $6$ và $15$ gallon thì phim đã ngắn hơn nhiều.
 
-## Câu đố
+*Nguồn: E. W. Weisstein, "Three Jug Problem", MathWorld.*
 
-1. Bạn có một bình bốn lít, một bình bảy lít và một con suối. Làm thế nào để có đúng một lít?
-2. Ở một nước nọ chỉ có đồng 6 và đồng 10, và ai cũng có rất nhiều. Bạn mua một chiếc bánh, và cô bán bánh trả lại tiền thừa được. Có trả được giá 8 không? Còn giá 15?
-3. Hãy tìm hai số nguyên $x$ và $y$ sao cho $17x+5y=1$, bằng những sợi dây của Alice đọc từ dưới lên. Còn với $3x+5y=1$ thì ta đã biết $x=2$, $y=-1$. Hãy tìm thêm hai nghiệm nữa.
+**Một cuốn sách toàn bài toán vui.** Câu đố rót nước đã có từ lâu. Năm 1612, người Pháp Claude Gaspar Bachet cho in một tuyển tập "những bài toán vui và thú vị làm bằng các con số". Một bài yêu cầu chia $24$ ounce chất lỏng thành ba phần bằng nhau, mà chỉ có các bình $5$, $11$ và $13$ ounce. Cuốn sách được in lại nhiều lần, lần cuối vào năm 1959. Đẳng thức trong khung mang tên một người Pháp khác, Étienne Bézout, người viết sách giáo khoa cho hải quân và pháo binh. Trong ba số $5$, $11$ và $13$ của Bachet, hai số nào cũng nguyên tố cùng nhau.
 
-::: answers
-**1.** Múc đầy bình bốn, rót sang bình bảy, lại múc đầy bình bốn, rồi rót cho đến khi bình bảy đầy. Chỗ ấy hết ba lít, và trong bình bốn còn lại một lít: $2\cdot4-7=1$. **2.** Được: bạn đưa ba đồng 6 và nhận lại một đồng 10, vì $3\cdot6-10=8$. Giá 15 thì không trả được, vì $\gcd(6,10)=2$ mà 15 là số lẻ. **3.** $17=3\cdot5+2$ và $5=2\cdot2+1$. Vậy $1=5-2\cdot2=5-2\cdot(17-3\cdot5)=7\cdot5-2\cdot17$, tức là $x=-2$, $y=7$. Với phương trình thứ hai: $x=7$, $y=-4$ và $x=-3$, $y=2$. Lúc nào cũng có thể thêm năm vào $x$ và bớt ba ở $y$, hoặc ngược lại.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Vữa cần bao nhiêu nước là tùy cát, tùy vôi và tùy thời tiết, và thợ xây thật nhìn cái bay là biết. Chẳng ai phải rót sáu bước cả. Ngoài ra, mỗi lần hắt nước thì trong bình vẫn đọng lại một ít, nên sau nhiều bước, bốn lít không còn đúng là bốn lít nữa. Và vữa vôi không cứng trong một ngày. Nó cần nhiều tuần. Nhưng cánh cổng này không đòi cứng, chỉ đòi đứng.
-
-## Trên bến tàu
-
-Bốn hàng đá đứng dưới ánh trăng. Giáo sư đã đi ngủ với một hòn đá hơ nóng, còn bác đánh xe chở hai chiếc bình trắng về quán trọ, đi rất chậm, vì mấy cái quai.
-
-Anh Jexver ngủ trên bốn bao vôi còn lại. Anh chưa về được đến giường.
-
-"Anh ấy sẽ trắng toát từ đầu đến chân cho mà xem," Alice nói.
-
-"Không sao," bác Jorvane nói. "Bằng tuổi nó bác cũng thế." Bác đặt chiếc bình nâu năm lít trên đầu gối và xoay nó. "Cái này của mẹ bác," bác nói. "Bốn mươi năm bác đựng sữa trong này. Bác có biết đâu là trong nó có số bốn."
-
-![Hình 3. Đêm thứ Sáu. Bốn hàng đã đứng, còn bốn bao vôi, và anh Jexver ngủ trên đó.](figs/3-night.svg)
-
-Bác nhìn một lúc về phía mẩu tường cũ bên trái, chỗ tối om, sau đống đá cuối cùng. "Hôm nào cũng phải có người dọn chỗ kia đi," bác nói. "Từ trận bão đến giờ bác chưa ra sau ấy." Rồi bác vào nhà. Alice viết mấy câu thơ lên cái bao đã rỗng từ sáng.
-
-::: verse
-| Bình năm múc đến ngang đầu,
-| rót sang bình bé, còn sâu hai phần.
-| Bình ba hắt cạn xuống sân,
-| hai phần sang đó đứng chân đợi chờ.
-| Bình năm lại múc đến bờ,
-| một phần rót nốt, không ngờ đầy ba.
-| Bốn đâu có sẵn trong nhà,
-| ba, năm rót mãi mới ra bốn này.
-:::
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện xảy ra thế nào? · Tên trên cánh cửa**
-
-Étienne Bézout sống ở Pháp từ năm 1730 đến năm 1783 và viết sách giáo khoa cho các sĩ quan tương lai của hải quân và pháo binh. Đẳng thức này mang tên ông. Nhưng với số nguyên thì nó đã được chứng minh từ lâu trước khi ông ra đời. Người làm việc ấy là Claude Gaspar Bachet de Méziriac, một người sưu tầm câu đố, trong bản in lần thứ hai của cuốn sách những bài toán số "vui và thú vị", năm 1624. Ông bắt đầu bằng thuật toán Euclid rồi đi ngược trở lại, như Alice. Một ví dụ của ông là $43\cdot67=48\cdot60+1$.
-
-*Nguồn: Leonard E. Dickson, Lịch sử lý thuyết số, tập II, chương II; các bài tiểu sử trong MacTutor.*
-:::
-
-::: card
-**Đến mà xem · Hai chiếc bình và rất ít thời gian**
-
-Trong bộ phim Mỹ *Die Hard: With a Vengeance* năm 1995, hai người đàn ông tên là John McClane và Zeus Carver cần đúng bốn ga-lông nước. Không có thì một quả bom có thể nổ. Họ có một đài phun nước công cộng, một bình ba ga-lông, một bình năm ga-lông, và không có thời gian. Hai vai ấy do Bruce Willis và Samuel L. Jackson đóng. Bây giờ mà xem thì bạn có thể làm xong trước họ. Ga-lông là đơn vị đo của Mỹ, gần bằng bốn lít. Với lời giải thì điều đó chẳng quan trọng gì.
-
-*Nguồn: Eric W. Weisstein, "Bài toán ba chiếc bình", MathWorld.*
-:::
-
-::: links
-**Truyện sau:** 8.6, *Những vạch khắc trên tường*. Hai người đếm cùng một bức tường, một người được 148, người kia được 200. Và có người dọn đống đá cuối cùng.
-
-**Quay lại:** 8.4, *Cây thước dài nhất vừa cả hai*, để xem mấy sợi dây. Và 8.2, *Chia vào không thừa mẩu nào*, để gặp hòn đá không ai nhìn thấy.
-
-**Bưu thiếp từ ga A4** (Vành): *"Alice thân mến, thứ khác cũng cắt được. Có ông khách đặt $x^2-1$ cạnh $x^3-1$ rồi cắt đến khi không còn gì thò ra. Ông còn lại $x-1$, và nó chia vừa cả hai. Ông tự hào lắm. Edmund & Sons, chi nhánh Cối Xay Đôi."*
-
-**Trong Math3 Handbook:** F1, mục 8.5, định lý `thm:bezout`, thuật toán `alg:extended-euclid`, mệnh đề `prop:div-linear-solvable`, định nghĩa `def:coprime`, hình `fig:bezout-line`, và chỗ dễ sai `pit:div-bezout-converse`.
-:::
+*Nguồn: MacTutor, "Claude Gaspar Bachet de Méziriac" và "Étienne Bézout".*

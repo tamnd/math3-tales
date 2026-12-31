@@ -148,7 +148,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | Section | English title | Vietnamese title | The scene |
 | --- | --- | --- | --- |
 | 8.1 | The Rules of the Yard | Nội quy của bãi đá | The mason has a short list of rules and gets all the others from it, even that nothing lies between 0 and 1 |
-| 8.2 | What Goes In without a Rest | Chia vào không thừa mẩu nào | Which rods fit into the long stone, and what then fits into sums |
+| 8.2 | What Goes In without a Rest | Vừa khít, không thừa mẩu nào | Which rods fit into the long stone, and what then fits into sums |
 | 8.3 | The Last Cart | Chiếc xe cuối cùng | Each load fills some carts and leaves one rest, and the rest is smaller than a cart. Also for debts |
 | 8.4 | The Longest Rod That Fits Both | Cây thước dài nhất vừa cả hai | Alice cuts the short from the long, again and again, and the last piece is the answer |
 | 8.5 | The Two Jugs | Hai chiếc bình | Jugs of 3 and 5 make each litre. Jugs of 6 and 15 never make 4, and nobody has to try |
@@ -201,7 +201,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 12.3 | Six Ways to Fall off a Bridge | Sáu cách ngã khỏi cầu | Before they knock, they look for the six common faults in their own page, and Oliver has made three of them |
 | 12.4 | From Chalk to Brass | Từ phấn sang đồng | The gate reads only the language of the clerk, so each line is cast in brass |
 | 12.5 | The Drawer of Old Reasons | Ngăn kéo những lý do cũ | The missing line, "if the square is even, the number is even", has long been in the drawer. One must know how to ask for it |
-| 12.6 | What the Clerk Cannot Know | Điều người thư ký không thể biết | The clerk checks that the proof is right, and not that it says what you meant. A proof can be right and prove less than its title says |
+| 12.6 | What the Clerk Is Not Asked | Điều không ai hỏi người thư ký | The clerk checks that the proof is right, and not that it says what you meant. A proof can be right and prove less than its title says |
 
 ## Vietnamese words
 
