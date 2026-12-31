@@ -4,13 +4,13 @@ from sheet import GREY, INK, ORANGE, SAND, Sheet, both
 from sums import BEFORE, BRIDGES, LOW, NUM, ONLY, SIDE, THREAD
 
 TEXT = {
-    'en': dict(stage=['on island 4', 'on island 5', 'on island 8', 'at the end'], number='number of arrival', second='second number', two='two pieces', round='a way round',
-               road=[('Into the Reeds', 'no map, only chalk'), ('Go on, or go back', 'depth-first search'), ('Side bridges', 'they lead back: a ring'), ('The second number', 'how far back from here?'), ('Larger than before', 'then no way round'), ('Graph bridges', '3 to 6 and 4 to 5')],
+    'en': dict(stage=['on island 4', 'on island 5', 'on island 8', 'at the end'], number='number of arrival', second='second number', alone='no way round', two='two pieces', round='a way round',
+               road=[('Into the Reeds', '10 islands, 13 bridges'), ('Go on, or go back', 'one walk, 26 crossings'), ('Side bridges', 'four, each on a ring'), ('The second number', 'the smallest within reach'), ('Larger than before', 'then no way round'), ('Graph bridges', '3 to 6 and 4 to 5')],
                titles=['Alice walks into the reeds with a piece of chalk; a green thread runs back to the jersey that Oliver wears', 'Four small maps: islands 1 to 4, islands 1 to 5, islands 1 to 8, and all ten islands',
                        'Left: the ring 1, 2, 3, 4. Right: islands 1 to 6 with a crossed-out dashed line from 5 to 6', 'The map of the Reeds with two numbers at each island: 1 (1), 2 (1), 3 (1), 4 (1), 5 (5), 6 (6), 7 (6), 8 (6), 9 (7), 10 (8)',
                        'Above: without the bridge from 3 to 6 the map falls apart. Below: without the bridge from 7 to 8 one goes 7, 9, 8', 'Six steps from the Reeds to the graph bridges']),
-    'vi': dict(stage=['ở đảo 4', 'ở đảo 5', 'ở đảo 8', 'lúc kết thúc'], number='số thứ tự đến', second='số thứ hai', two='hai mảnh', round='có lối vòng',
-               road=[('Vào Bãi Sậy', 'chỉ có phấn, không bản đồ'), ('Đi tới hoặc quay lui', 'tìm kiếm theo chiều sâu'), ('Cầu phụ', 'dẫn ngược về: một vòng'), ('Con số thứ hai', 'về được sớm đến đâu?'), ('Lớn hơn đảo trước', 'thì không có lối vòng'), ('Cạnh cầu', '3 sang 6 và 4 sang 5')],
+    'vi': dict(stage=['ở đảo 4', 'ở đảo 5', 'ở đảo 8', 'lúc kết thúc'], number='số thứ tự đến', second='số thứ hai', alone='không có lối vòng', two='hai mảnh', round='có lối vòng',
+               road=[('Vào Bãi Sậy', '10 đảo, 13 cây cầu'), ('Đi tới hoặc quay lui', 'một chuyến, 26 lượt cầu'), ('Cầu phụ', 'bốn cây, đều khép vòng'), ('Con số thứ hai', 'lùi về đến đảo số mấy?'), ('Lớn hơn đảo trước', 'thì không có lối vòng'), ('Cạnh cầu', '3 sang 6 và 4 sang 5')],
                titles=['Alice cầm phấn đi vào đám sậy; một sợi len xanh chạy về áo len của Oliver', 'Bốn bản đồ nhỏ: đảo 1 đến 4, đảo 1 đến 5, đảo 1 đến 8, và cả mười đảo',
                        'Bên trái: vòng 1, 2, 3, 4. Bên phải: đảo 1 đến 6 với một nét đứt bị gạch chéo từ 5 sang 6', 'Bản đồ Bãi Sậy, mỗi đảo hai số: 1 (1), 2 (1), 3 (1), 4 (1), 5 (5), 6 (6), 7 (6), 8 (6), 9 (7), 10 (8)',
                        'Bên trên: thiếu cây cầu từ 3 sang 6 thì bản đồ rời ra. Bên dưới: thiếu cây cầu từ 7 sang 8 thì đi 7, 9, 8', 'Sáu bước từ Bãi Sậy đến các cạnh cầu']),
@@ -85,7 +85,7 @@ def draw(lang, t, num):
     cross(s, (p[5][0] + p[6][0]) / 2, (p[5][1] + p[6][1]) / 2)
     s.save('03', lang, t['titles'][2])
 
-    s = Sheet(700, 330)
+    s = Sheet(700, 346)
     p = {n: (AT[n][0], AT[n][1] + 22) for n in AT}
     for a, b in ONLY:
         s.line(*p[a], *p[b], ORANGE, 15)
@@ -96,10 +96,13 @@ def draw(lang, t, num):
     for n, (x, y) in p.items():
         s.rect(x - 31, y - 16, 62, 32, SAND, INK, 1.6, 8)
         s.text(x, y + 6, f'{NUM[n]} ({LOW[n]})', bold=True)
-    s.rect(196, 293, 62, 28, SAND, INK, 1.4, 8)
-    s.text(227, 313, '6 (6)', bold=True)
-    s.text(186, 313, t['number'], at='end', size=15)
-    s.text(268, 313, t['second'], at='start', size=15)
+    s.rect(196, 307, 62, 28, SAND, INK, 1.4, 8)
+    s.text(227, 327, '6 (6)', bold=True)
+    s.text(186, 327, t['number'], at='end', size=15)
+    s.text(268, 327, t['second'], at='start', size=15)
+    s.line(440, 321, 500, 321, ORANGE, 15)
+    s.line(440, 321, 500, 321, WOOL, 6)
+    s.text(512, 327, t['alone'], at='start', size=15)
     s.save('04', lang, t['titles'][3])
 
     s = Sheet(700, 420)
@@ -112,6 +115,7 @@ def draw(lang, t, num):
         if i:
             for a, b in ((7, 9), (9, 8)):
                 s.line(*q[a], *q[b], ORANGE, 13)
+        s.line(*q[e[0]], *q[e[1]], PLAIN, 2.5, '3 6')
         map_(s, k, 120, dy, range(1, 11), thread, side, 14, WOOL)
         mx, my = (q[e[0]][0] + q[e[1]][0]) / 2, (q[e[0]][1] + q[e[1]][1]) / 2
         cross(s, mx, my, 9)

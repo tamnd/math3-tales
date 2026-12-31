@@ -7,17 +7,17 @@ by: "Một người cắt sậy"
 
 Tấm ván thứ nhất kêu *cốc*. Tấm ván thứ hai kêu *cốc*. Tấm ván thứ ba kêu *phụp*, và bà Brennisk cất búa, nét mặt giống hệt bác sĩ vừa nghe thấy một tiếng ho.
 
-Bà dẫn Alice và Oliver đến Bãi Sậy, một góc Quần đảo không có trên bản đồ nào. Ở đó có mười hòn đảo và mười ba cây cầu cũ, chung quanh là sậy mọc cao quá đầu một người cao đứng trên ghế. Đứng trên một đảo thì chỉ thấy chân mình, bầu trời, và đầu của vài cây cầu. Cầu dẫn đến đâu, phải đi mới biết. Mỗi đảo có một người cắt sậy sinh sống. Các đảo không có tên, vì chưa người cắt sậy nào từng nhìn thấy hai đảo cùng một lúc.
+Bà dẫn Alice và Oliver đến Bãi Sậy, một vùng của Quần đảo không có trên bản đồ nào. Ở đó có mười hòn đảo và mười ba cây cầu cũ, chung quanh là sậy mọc cao quá đầu một người cao đứng trên ghế. Đứng trên một đảo thì chỉ thấy chân mình, bầu trời, và đầu của vài cây cầu. Cầu dẫn đến đâu, phải đi mới biết. Các đảo không có tên, vì chưa người cắt sậy nào từng nhìn thấy hai đảo cùng một lúc.
 
-Cả mười ba cây cầu đều phải thay ván, nên cây nào cũng phải đóng một ngày. Với phần lớn các cây cầu thì chẳng sao: người ta đi vòng lối khác. Nhưng nếu không có lối vòng, sẽ có người bị cắt rời khỏi những người còn lại, sữa và thư không đến nơi. **Những cây cầu nào không có lối vòng?** Bà Brennisk muốn bắt đầu từ những cây ấy, và muốn sửa vào ban đêm.
+Cả mười ba cây cầu đều phải thay ván, nên cây nào cũng phải đóng một ngày. Với phần lớn các cây cầu thì chẳng sao: người ta đi vòng lối khác. Nhưng nếu không có lối vòng, sẽ có người bị cắt rời khỏi những người còn lại, sữa và thư không đến nơi. **Những cây cầu nào không có lối vòng?** Bà Brennisk muốn sửa những cây ấy vào ban đêm.
 
-Cách thử đơn giản nhất thì thật thà mà chậm. Đóng một cây cầu, đi khắp Bãi Sậy, xem còn đến được mọi nơi không. Rồi mở cây ấy ra và đóng cây kế tiếp. Thế là mười ba chuyến lội bùn. Alice xin làm việc ấy trong một chuyến.
+Cách thử đơn giản nhất thì chậm. Đóng một cây cầu, đi khắp Bãi Sậy, xem còn đến được mọi nơi không. Rồi mở cây ấy ra và đóng cây kế tiếp. Thế là mười ba chuyến lội bùn. Alice xin làm việc ấy trong một chuyến.
 
 ## Cái áo len
 
 Muốn vậy cô cần một viên phấn và một sợi dây dài. Dây thì có sẵn. Dây màu xanh, và lúc ấy vẫn còn là cái áo len của Oliver.
 
-Alice buộc đầu sợi len vào cọc của hòn đảo đầu tiên và viết lên cọc số 1. Quy tắc của cô rất ngắn:
+Oliver đứng lại bên cọc của hòn đảo đầu tiên. Alice viết lên cọc số 1, cầm đầu sợi len rồi đi. Quy tắc của cô rất ngắn:
 
 - **Nếu ở đảo này còn cây cầu chưa đi qua thì đi qua cây ấy.** Nếu đảo bên kia là đảo mới thì viết số kế tiếp lên cọc, rồi đi tiếp từ đó. Nếu đảo ấy đã có số thì quay lại ngay.
 - **Nếu không còn cây cầu nào như thế thì lần theo sợi len trở lại**, qua chính cây cầu đã dẫn mình đến đây lần đầu.
@@ -33,31 +33,35 @@ Qua cây cầu nào, cô cũng đánh dấu phấn ở cả hai đầu, để kh
 | 5 | hết cầu | quay về 4, rồi từ 4 về 3 |
 | 3 | một cây đến đảo mới | đi tiếp, viết 6 |
 | 6, 7 | lần nào cũng đến một đảo mới | đi tiếp, viết 7, 8 |
-| 8 | một cây về 6, một cây đến đảo mới | từ 6 quay lại, đi tiếp, viết 9 |
+| 8 | một cây về 6, một cây đến đảo mới, cây thứ ba để sau | từ 6 quay lại, đi tiếp, viết 9 |
 | 9 | một cây về 7, một cây đến đảo mới | từ 7 quay lại, đi tiếp, viết 10 |
 | 10 | một cây về 8 | từ 8 quay lại, rồi lần theo sợi len về tận 1 |
 
+Cây cầu thứ ba của đảo 8 là cây sang 10. Alice đã đi qua nó từ phía 10, nên khi cô về lại 8 thì cầu đã có dấu phấn.
+
 ![Hình 2. Bốn thời điểm của chuyến đi. Sợi len xanh nằm trên những cây cầu dẫn đến đảo mới, nét đứt là các cây cầu phụ.](figs/02-vi.svg)
 
-Cách đi này bạn đã gặp. Hôm qua Oliver cũng chạy như thế, lúc nào cũng tới chỗ mới, và muốn đo khoảng cách thì đó là một cách dở. Tên của cách đi này là **tìm kiếm theo chiều sâu**: vào sâu hết mức đã, chỉ quay lui khi không còn việc gì khác để làm. Cuối cùng Alice đã đến đủ mười đảo. Vì Bãi Sậy liền một mảnh, nên nếu còn sót một đảo thì ở đâu đó phải có một cây cầu nối đảo có số với đảo chưa có số, mà cây cầu ấy thì cô đã đi qua rồi.
+Hôm qua Oliver cũng chạy như thế, lúc nào cũng tới chỗ mới. Tên của cách đi này là **tìm kiếm theo chiều sâu**: vào sâu hết mức đã, chỉ quay lui khi không còn việc gì khác để làm. Cuối cùng Alice đã đến đủ mười đảo. Thật vậy, giả sử còn sót một đảo. Bãi Sậy liền một mảnh, nên phải có cây cầu nối một đảo đã có số với một đảo chưa có số. Nhưng ở đảo nào có số, Alice cũng đã đi qua hết mọi cây cầu.
 
-Mỗi cây cầu trong mười ba cây, cô qua đúng hai lần, mỗi chiều một lần, tất cả là hai mươi sáu lượt. Chín cây cầu có sợi len nằm trên, mỗi đảo mới một cây. Bốn cây còn lại ta gọi là cầu phụ. Còn cái áo len thì chỉ còn mỗi cổ áo. Oliver vẫn mặc, rất đàng hoàng.
+Mỗi cây cầu trong mười ba cây, cô qua đúng hai lần, mỗi chiều một lần, tất cả là hai mươi sáu lượt. Chín cây cầu có sợi len nằm trên, mỗi đảo mới một cây. Bốn cây còn lại ta gọi là cầu phụ. Cái áo len thì chỉ còn mỗi cổ áo.
 
 ## Các cây cầu phụ cho biết điều gì
 
-Bây giờ ta nhìn một cây cầu phụ, chẳng hạn cây nối 4 với 1. Từ 1, sợi len đi qua 2 và 3 rồi đến 4, còn cầu phụ dẫn thẳng về 1. Hai thứ ấy ghép lại thành một chu trình. Vì vậy trên cả vòng này, cây cầu nào cũng có lối vòng, đó là phần còn lại của vòng.
+Bây giờ ta nhìn một cây cầu phụ, chẳng hạn cây nối 4 với 1. Từ 1, sợi len đi qua 2 và 3 rồi đến 4, còn cầu phụ dẫn thẳng về 1. Hai thứ ấy ghép lại thành một vòng. Trên vòng này, cây cầu nào cũng có lối vòng, đó là phần còn lại của vòng.
 
-Cầu phụ nào cũng làm được như thế, vì nó luôn dẫn *ngược về theo sợi len*, đến một đảo mà sợi len đã đi qua trên đường từ 1 đến đây. Không bao giờ có cầu phụ băng ngang, chẳng hạn từ 6 sang 5. Ta hãy xem vì sao. Lúc Alice rời đảo 5 lần cuối, ở đó không còn cây cầu nào chưa thử. Nếu có cây cầu sang 6 thì khi ấy cô đã đi qua, và hòn đảo kia đã nhận số 6 ngay tại chỗ, từ phía 5. Vậy **không cây cầu nào nối hai góc của Bãi Sậy mà góc này đã đi xong trước khi góc kia bắt đầu**.
+Cầu phụ nào cũng làm được như thế, vì nó luôn dẫn *ngược về theo sợi len*, đến một đảo mà sợi len đã đi qua trên đường từ 1 đến đây. Không bao giờ có cầu phụ băng ngang, chẳng hạn từ 6 sang 5. Lúc Alice rời đảo 5 lần cuối, ở đó không còn cây cầu nào chưa thử. Nếu có cây cầu sang đảo 6 thì cô đã đi qua nó từ trước, và đảo ấy đã nhận số từ phía 5. Vậy **không cây cầu nào nối hai đảo mà Alice đã rời hẳn đảo này rồi mới tìm ra đảo kia**.
 
-![Hình 3. Bên trái: cầu phụ và sợi len làm thành một vòng. Bên phải: không thể có cầu nối 6 với 5, vì đảo 5 đã đi xong trước khi tìm ra đảo 6.](figs/03-vi.svg)
+![Hình 3. Bên trái: cầu phụ và sợi len làm thành một vòng. Bên phải: không thể có cầu nối 6 với 5, vì Alice đã rời hẳn đảo 5 rồi mới tìm ra đảo 6.](figs/03-vi.svg)
 
-Nhờ thế câu hỏi của chúng ta dễ hẳn đi. Lấy một cây cầu có sợi len, chẳng hạn cây từ 3 sang 6. Phía sau cây ấy là mọi đảo Alice đã đến nhờ nó: 6, 7, 8, 9 và 10. Từ đó còn lối nào khác để ra không? Lối ấy chỉ có thể là một cây cầu phụ bắt đầu ở phía sau và dẫn về 3 hoặc về một đảo sớm hơn nữa. Có cầu phụ như thế thì có lối vòng. Không có thì cây cầu từ 3 sang 6 là lối ra duy nhất.
+Bây giờ lấy một cây cầu có sợi len, chẳng hạn cây từ 3 sang 6. Bên kia cầu là mọi đảo Alice đã đến nhờ nó: 6, 7, 8, 9 và 10. Muốn ra khỏi đó bằng lối khác thì phải có một cây cầu phụ bắt đầu ở bên kia và dẫn về 3 hoặc về một đảo mang số nhỏ hơn nữa. Có cầu phụ như thế thì có lối vòng. Không có thì cây cầu từ 3 sang 6 là lối ra duy nhất.
 
 ## Con số thứ hai
 
-Vậy là trên mỗi cọc Alice còn cần thêm một điều: **từ đây, nếu cứ đi tiếp theo sợi len bao xa cũng được, rồi dùng nhiều nhất một cây cầu phụ, thì về được sớm đến đâu?** Số đảo nhỏ nhất đến được bằng cách ấy là con số thứ hai.
+Chỉ cây cầu phụ nào lùi về xa nhất mới đáng kể, nên trên mỗi cọc chỉ cần thêm một con số. **Từ đây, chỉ đi tới theo sợi len, sang những đảo mang số lớn hơn, bao xa cũng được. Rồi dùng nhiều nhất một cây cầu phụ. Đảo mang số nhỏ nhất có thể đến là đảo số mấy?** Đó là con số thứ hai.
 
-Cô không phải đi thêm chuyến nào nữa. Mỗi khi rời một đảo lần cuối cùng, cô viết luôn con số ấy, vì lúc đó cô đã biết hết những gì nằm phía sau. Cô lấy số nhỏ nhất trong các số sau: số của chính đảo ấy, số ở đầu bên kia các cây cầu phụ của đảo, và con số thứ hai của những đảo tiếp theo trên sợi len.
+Alice viết con số ấy khi rời một đảo lần cuối. Ta hãy làm cùng cô ở đảo 10. Số của đảo là 10. Từ đó sợi len không đi tới đâu nữa, còn cầu phụ dẫn về 8. Số nhỏ hơn là 8, vậy số thứ hai của đảo 10 là 8. Rồi cô lùi về đảo 9. Số của đảo là 9, cầu phụ dẫn về 7, còn đi qua 10 thì về được đến 8, như cọc của đảo 10 đã ghi. Số nhỏ nhất trong 9, 7 và 8 là 7.
+
+Đảo nào cũng làm như thế. Cô lấy số nhỏ nhất trong các số sau: số của chính đảo ấy, số ở đầu bên kia các cây cầu phụ của đảo, và con số thứ hai của những đảo tiếp theo trên sợi len.
 
 | Đảo, theo thứ tự rời đi | Cầu phụ về | Số thứ hai của đảo tiếp theo | Số thứ hai | Đảo ngay trước | Có lớn hơn đảo trước không? |
 |---:|---:|---:|---:|---:|---|
@@ -72,38 +76,38 @@ Cô không phải đi thêm chuyến nào nữa. Mỗi khi rời một đảo l�
 | 2 | không có | 1 | 1 | 1 | không |
 | 1 | không có | 1 | 1 | không có | |
 
-Lấy đảo 8. Số của đảo là 8, cầu phụ dẫn về 6, và từ 9 thì về được đến 7. Số nhỏ nhất trong ba số là 6. Cây cầu đưa Alice đến 8 bắt đầu ở 7, mà 6 không lớn hơn 7. Vậy vòng qua được: từ 8 về thẳng 6, rồi từ 6 sang 7.
+Lấy đảo 8. Số thứ hai của đảo là 6, còn cây cầu đưa Alice đến 8 bắt đầu ở 7. Vì 6 không lớn hơn 7 nên có lối vòng qua cây cầu ấy: từ 8 về thẳng 6, rồi từ 6 sang 7. Ở đảo 7 thì hai số bằng nhau, 6 và 6. Như thế cũng là có lối vòng, vì ta về được đến đúng đầu gần của cây cầu: từ 7 đi tới 8, rồi theo cầu phụ về 6.
 
-Bây giờ lấy đảo 6. Từ mọi chỗ phía sau, giỏi lắm cũng chỉ về được đến 6, không bao giờ về được đến 3. Cây cầu từ 3 sang 6 không có lối vòng. Cây cầu từ 4 sang 5 cũng vậy.
+Bây giờ lấy đảo 6. Từ mọi đảo bên kia cầu, giỏi lắm cũng chỉ về được đến 6, không bao giờ về được đến 3. Cây cầu từ 3 sang 6 không có lối vòng. Cây cầu từ 4 sang 5 cũng vậy.
 
-![Hình 4. Trên mỗi cọc là số thứ tự đến, và trong ngoặc là con số thứ hai. Có hai cây cầu không có lối vòng.](figs/04-vi.svg)
+![Hình 4. Trên mỗi cọc là số thứ tự đến, và trong ngoặc là con số thứ hai. Hai cây cầu màu cam không có lối vòng.](figs/04-vi.svg)
 
 **Một cây cầu có sợi len không có lối vòng khi và chỉ khi con số thứ hai ở đầu xa lớn hơn số của đảo ở đầu gần.** Cầu phụ thì luôn có lối vòng, vì nằm trên một vòng.
 
-Bà Brennisk gõ thử cả hai cây. Cây từ 3 sang 6 kêu *phụp*.
+Bà Brennisk gõ thử cả hai cây. Cây từ 4 sang 5 kêu *cốc*. Cây từ 3 sang 6 kêu *phụp*.
 
 ## Một cái tên cho chúng
 
-Trong sách, một cạnh của đồ thị mà mất đi thì một mảnh vỡ làm hai cũng gọi là *cầu*. Người coi cầu nghe vậy thì khó xử: ở Bãi Sậy bà có mười ba cây cầu, bây giờ lại nghe nói chỉ hai cây trong số ấy là cầu. Ta sẽ gọi một cạnh như thế là **cạnh cầu**, còn những cây cầu gỗ thì cứ giữ tên cũ.
+Trong sách, một cạnh của đồ thị mà mất đi thì một mảnh vỡ làm hai cũng gọi là *cầu*. Ở đây nói thế thì khó xử, vì trong mười ba cây cầu chỉ có hai cây là cầu. Nên ta sẽ gọi một cạnh như thế là **cạnh cầu**.
 
 ![Hình 5. Đóng một ngày: thiếu cây cầu từ 3 sang 6 thì còn hai mảnh, thiếu cây cầu từ 7 sang 8 thì đi vòng qua 9.](figs/05-vi.svg)
 
-Có hai cách nhận ra cạnh cầu, và thật ra đó là một điều nhìn từ hai phía:
+Cũng có thể nhận ra cạnh cầu nhờ các vòng trên bản đồ:
 
-| Khi đóng cây cầu | Thì trên bản đồ |
+| Cây cầu | Có lối vòng không? |
 |---|---|
-| hai đầu cầu không còn đến được với nhau | không chu trình nào chứa cây cầu ấy |
-| vẫn còn lối đi từ đầu này sang đầu kia | lối ấy cùng với cây cầu làm thành một chu trình |
+| nằm trên một vòng | có, đó là phần còn lại của vòng |
+| không nằm trên vòng nào | không |
 
-Nếu còn lối vòng, cây kéo ở truyện 10.1 sẽ rút lối ấy thành một đường đi đơn, và cây cầu khép đường ấy lại thành chu trình. Còn nếu cây cầu nằm trên một chu trình, phần còn lại của chu trình chính là lối vòng. Thiệt hại cũng không bao giờ quá một: mất một cạnh cầu thì đúng một nhóm tách thành hai. Mỗi nửa vẫn liền một mảnh, vì từ trước đến nay ai cũng đến được đầu này hoặc đầu kia của cây cầu mà chưa cần bước lên nó.
+Hàng thứ hai đúng vì có lối vòng thì phải có vòng. Cây kéo ở truyện 10.1 rút lối vòng thành một đường đi đơn, và cây cầu khép đường ấy lại thành vòng. Thiệt hại cũng không bao giờ quá một: mất một cạnh cầu thì đúng một nhóm tách thành hai. Mỗi phần vẫn liền một mảnh, vì đảo nào cũng đi được đến một trong hai đầu cầu mà không cần qua chính cây cầu ấy.
 
-Nỗi lo tối qua cũng có câu trả lời. Trên bản đồ các đảo phía trong, cây cầu từ Diều sang Rêu không nằm trên chu trình nào. Đó là một cạnh cầu, và cây cầu từ Chuông sang Ốc cũng thế. Mười một cây còn lại có thể thay phiên nhau nghỉ một ngày.
+Nỗi lo tối qua cũng có câu trả lời. Trên bản đồ các đảo phía trong, cây cầu từ Diều sang Rêu không nằm trên vòng nào. Đó là một cạnh cầu, và cây cầu từ Chuông sang Ốc cũng thế. Mười một cây còn lại thì không.
 
 ## Con đường đã đi
 
 ![Hình 6. Một chuyến đi, hai con số, một phép so sánh.](figs/06-vi.svg)
 
-Oliver bị lạnh bụng, nên hai bạn và bà Brennisk lần theo sợi len về thật nhanh. Trên đường, Alice nghĩ ra mấy câu:
+Oliver hở cả bụng, rét run, nên hai bạn và bà Brennisk lần theo sợi len về thật nhanh. Trên đường, Alice nghĩ ra mấy câu:
 
 ::: {.verse}
 **Sợi len của Oliver**
@@ -115,11 +119,11 @@ Oliver bị lạnh bụng, nên hai bạn và bà Brennisk lần theo sợi len 
 |
 | Hết đảo mới thì quay,
 | Lần theo len trở lại,
-| Hỏi từng cây cầu gỗ
-| Đang đỡ sợi len này:
+| Qua mỗi cây cầu gỗ
+| Tôi lại hỏi câu này:
 |
 | "Bên kia còn lối khác
-| Vòng về phía sau không?
+| Quay về bên này không?
 | Có thì cầu cứ gãy,
 | Không thì xin bền lòng."
 :::
@@ -128,11 +132,11 @@ Buổi tối, bà Brennisk nhẩm lại số lượt qua cầu: hai mươi sáu.
 
 ## Bí mật toán học
 
-> **Tìm kiếm theo chiều sâu.** Từ một đỉnh, đi sang một đỉnh kề chưa có số, cho đỉnh ấy số kế tiếp, rồi đi tiếp từ đó. Không còn đỉnh kề nào như thế thì quay về đỉnh mà từ đó ta đã đến. Các cạnh dẫn đến đỉnh mới gọi là **cạnh có sợi len**. Mọi cạnh khác đều dẫn về một đỉnh nằm trên sợi len giữa điểm xuất phát và đỉnh đang đứng.
+> **Tìm kiếm theo chiều sâu.** Từ một đỉnh, đi sang một đỉnh kề chưa có số, cho đỉnh ấy số kế tiếp, rồi đi tiếp từ đó. Không còn đỉnh kề nào như thế thì quay về đỉnh mà từ đó ta đã đến. Các cạnh dẫn đến đỉnh mới gọi là **cạnh có sợi len** (sách khác gọi là *cạnh của cây tìm kiếm*). Mọi cạnh khác đều dẫn về một đỉnh nằm trên sợi len giữa điểm xuất phát và đỉnh đang đứng.
 >
 > Một cạnh là **cạnh cầu** nếu bỏ cạnh ấy thì hai đầu của nó không còn đến được với nhau. **Một cạnh là cạnh cầu khi và chỉ khi không chu trình nào chứa nó.** Bỏ một cạnh cầu thì số thành phần liên thông tăng đúng $1$.
 >
-> Gọi $\operatorname{low}(v)$ là số nhỏ nhất đến được từ $v$ bằng cách đi tiếp theo các cạnh có sợi len, rồi dùng nhiều nhất một cạnh khác. **Cạnh có sợi len từ $u$ đến đỉnh mới $v$ là cạnh cầu khi và chỉ khi**
+> Gọi $\operatorname{low}(v)$ là số nhỏ nhất đến được từ $v$ bằng cách đi theo các cạnh có sợi len sang những đỉnh mang số lớn hơn, bao nhiêu lần cũng được, rồi dùng nhiều nhất một cạnh khác. **Cạnh có sợi len từ $u$ đến đỉnh mới $v$ là cạnh cầu khi và chỉ khi**
 >
 > $$\operatorname{low}(v)>\text{số của }u.$$
 >
@@ -147,8 +151,8 @@ Cách đọc các ký hiệu: $\operatorname{low}(v)$ là con số thứ hai tr�
 | Tìm kiếm theo chiều sâu | Áo len ngắn dần | Đến mọi nơi mà không cần bản đồ |
 | Sợi len | Mỗi đảo mới một cây cầu | Tìm lối quay về |
 | Cầu phụ | Dẫn về một chỗ quen | Chỉ ra một vòng |
-| Góc đã đi xong | Không có cầu từ 6 sang 5 | Biết chắc không bỏ sót |
-| Con số thứ hai | Về được sớm đến đâu? | Thử mọi cây cầu trong một chuyến |
+| Không có cầu băng ngang | Không có cây nào từ 6 sang 5 | Biết rằng lối vòng phải nhờ cầu phụ |
+| Con số thứ hai | Đi tới theo sợi len, rồi một cầu phụ | Thử mọi cây cầu trong một chuyến |
 | Cạnh cầu | Tấm ván kêu *phụp* | Biết cây nào không được phép gãy |
 
 ## Thử nghĩ xem

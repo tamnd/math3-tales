@@ -55,6 +55,9 @@ if __name__ == '__main__':
     assert [(BEFORE[v], v) for v in range(2, 11)] == sorted(THREAD, key=lambda e: e[1]) and CROSSED == 26
     assert LOW == {1: 1, 2: 1, 3: 1, 4: 1, 5: 5, 6: 6, 7: 6, 8: 6, 9: 7, 10: 8} and LEFT == [5, 4, 10, 9, 8, 7, 6, 3, 2, 1]
     assert sorted(ONLY) == [(3, 6), (4, 5)]
+    # the bridge from 8 to 10 is crossed from the side of 10; island 10 and then 9, by hand; island 7 is the equal case
+    assert (10, 8) in BACK and TRY[8] == [6, 7, 9, 10]
+    assert LOW[10] == min(10, 8) and LOW[9] == min(9, 7, LOW[10]) == 7 and LOW[7] == NUM[BEFORE[7]] == 6
     # close each bridge in turn: exactly these two make one more piece, and never more than one more
     for e in BRIDGES:
         p = pieces(range(1, 11), [f for f in BRIDGES if f != e])
