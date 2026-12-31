@@ -100,7 +100,7 @@ def walks(t, num):
             elif (a, b) == (1, 5):
                 link(s, (x[a], y), (x[b], y), ORANGE, 15, 46, 2.4)
             else:
-                link(s, (x[a], y), (x[b], y), BLUE, 15, -70 if (a, b) == (1, 9) else (-62 if b == 1 else 46), 2)
+                link(s, (x[a], y), (x[b], y), BLUE, 15, -70 if (a, b) == (1, 9) else (-62 if b == 1 else -46), 2)
         for n in sorted({n for p in arrows for n in p}):
             s.dot(x[n], y, INK, 12)
             s.text(x[n], y + 5, n, '#fff', size=14, bold=True)

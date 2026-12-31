@@ -7,13 +7,13 @@ by: "Người thợ bánh kia"
 
 Chiều nào trên con ngõ mười hai nóc nhà cũng có mười ba ống khói bốc khói. Chẳng ai nhắc đến chuyện ấy. Người ta chỉ thấy những gì có trong danh sách của mình, mà ở thị trấn này danh sách nào cũng ghi mười hai nhà, mười hai người.
 
-Sáng thứ Tư, ông thị trưởng vui lắm. Trong tủ tòa thị chính đã có sẵn bốn lá cờ, và bây giờ ông có thêm một quy tắc chia người thành bốn phường. Hôm trước cả thị trấn đã nghĩ ra ba câu để hỏi những quy tắc như thế: mỗi người có đi với chính mình không, có đúng cả hai chiều không, có bắc cầu không. Quy tắc này chẳng sợ câu nào. Nó có từ ngày có con ngõ, và trẻ con vẫn dùng nó để chơi:
+Sáng thứ Tư, ông thị trưởng vui lắm. Quy tắc "sinh cùng tháng" của người thợ đồng hồ hôm thứ Ba đã qua cả ba câu hỏi, nhưng nó có thể chia ra đến mười hai phường, mà trong tủ tòa thị chính chỉ có bốn lá cờ. Bây giờ ông có một quy tắc chia thành bốn phường. Nó có từ ngày có con ngõ, và trẻ con vẫn dùng nó để chơi:
 
 *Hai người đi với nhau nếu từ cửa nhà người này đến được cửa nhà người kia bằng những bước dài bốn nhà.*
 
 ## Những bước dài bốn nhà
 
-Cô bé Alice và cậu bé Oliver cùng giáo sư Abel đi thử dọc con ngõ. Bước tới cũng được, bước lùi cũng được, và không bước bước nào cũng được.
+Cô bé Alice và cậu bé Oliver cùng giáo sư Abel đi thử dọc con ngõ. Bước tới cũng được, bước lùi cũng được, đứng yên một chỗ cũng được. Ở đây *đi đến* là đi bằng chân, còn *đi với* nghĩa là ở cùng một nhóm.
 
 | Từ nhà | Đến nhà | Cách đi | Hiệu hai số nhà |
 | --- | --- | --- | --- |
@@ -23,7 +23,7 @@ Cô bé Alice và cậu bé Oliver cùng giáo sư Abel đi thử dọc con ngõ
 | 1 | 5 | một bước tới | $4=4\cdot1$ |
 | 2 | 5 | không đến được | $3$ không phải bội của $4$ |
 
-Rồi hai bạn đem ba câu ra hỏi, và câu nào cũng trả lời được bằng chân. Mỗi người có đi với chính mình không? Có, cứ đứng yên là đã đến nơi. Có đúng cả hai chiều không? Có, đi được thì về được. Có bắc cầu không? Nếu có đường đi từ nhà $1$ đến nhà $9$, lại có đường đi từ nhà $9$ đến nhà $5$, thì nối hai đường lại, ta có đường đi từ nhà $1$ đến nhà $5$.
+Rồi hai bạn đem ba câu hỏi hôm thứ Ba ra, và câu nào cũng trả lời được bằng chân. Mỗi người có đi với chính mình không? Có, cứ đứng yên là đã đến nơi. Có đúng cả hai chiều không? Có, đi được thì về được. Có bắc cầu không? Nếu có đường đi từ nhà $1$ đến nhà $9$, lại có đường đi từ nhà $9$ đến nhà $5$, thì nối hai đường lại, ta có đường đi từ nhà $1$ đến nhà $5$.
 
 ![Hình 1. Ba lần trả lời "có". Đứng yên, đi về, và hai chặng nối thành một.](figs/01-vi.svg)
 
@@ -31,7 +31,7 @@ Chân đã đi được thì tay cũng viết được. Người $a$ đi với n
 
 $$c-a=(b-a)+(c-b)=4k+4m=4(k+m).$$
 
-Điều này đúng với mọi số nguyên, kể cả số của những ngôi nhà chưa xây. Một quan hệ vừa phản xạ, vừa đối xứng, vừa bắc cầu gọi là **quan hệ tương đương**, và người ta hay viết nó bằng một dấu ngã, $a\sim b$. Riêng quan hệ này được dùng nhiều đến nỗi có tên riêng: $a$ và $b$ **đồng dư modulo** $4$. Bước dài $3$ nhà hay $7$ nhà thì cũng làm được y như vậy.
+Điều này đúng với mọi số nguyên, kể cả số của những ngôi nhà chưa xây. Một quan hệ vừa phản xạ, vừa đối xứng, vừa bắc cầu gọi là **quan hệ tương đương**, và người ta hay viết nó bằng một dấu ngã, $a\sim b$. Riêng quan hệ này được dùng nhiều đến nỗi có tên riêng: $a$ và $b$ **đồng dư modulo** $4$. Thay số $4$ bằng số khác thì cũng làm được như vậy. Mặt đồng hồ dùng số $12$: ba giờ và mười lăm giờ nằm ở cùng một chỗ.
 
 ::: {.verse}
 **Bước bốn nhà**
@@ -40,7 +40,7 @@ $$c-a=(b-a)+(c-b)=4k+4m=4(k+m).$$
 | Hỏi ra mới biết: tôi rồi, còn ai?
 | Sang nhà bác, bước khoan thai,
 | Bước lùi từng ấy, về ngay cửa nhà.
-| Bác sang bà ấy rồi à?
+| Bác đi sang được nhà bà,
 | Nối hai chặng lại, thế là tôi sang.
 :::
 
@@ -50,7 +50,7 @@ Bây giờ hãy chọn một người và gom tất cả những ai đi với ng
 
 $$[1]=\{1;\ 5;\ 9\}.$$
 
-Ông thị trưởng đã mua cho mỗi nhà trong mười hai nhà một cuốn sổ. Bìa cuốn đầu đề *Phường của số 1*, bìa cuốn sau đề *Phường của số 2*, cứ thế mà đi, và trong mỗi cuốn ông chép lớp của nhà ấy. Ông chép hết cả buổi tối thứ Ba. Đến trưa thứ Tư, giữa sảnh tòa thị chính đã có một hàng người đứng bực bội. Bà chăn ngỗng ở nhà số $11$ có tên trong phường của số $3$, trong phường của số $7$ và trong phường của chính bà, và cả ba phường đều đòi bà tiền may cờ.
+Ông thị trưởng đã mua cho mỗi nhà trong mười hai nhà một cuốn sổ. Bìa cuốn đầu đề *Phường của số 1*, bìa cuốn sau đề *Phường của số 2*, và cứ như vậy cho đến số 12. Trong mỗi cuốn ông chép lớp của nhà ấy. Ông chép hết cả buổi tối thứ Ba. Đến trưa thứ Tư, giữa sảnh tòa thị chính đã có một hàng người đứng bực bội. Bà chăn ngỗng ở nhà số $11$ có tên trong phường của số $3$, trong phường của số $7$ và trong phường của chính bà, và cả ba phường đều đòi bà tiền may cờ.
 
 Oliver muốn xem cho ra chuyện ngay. Nhưng Alice đang đứng bên cửa sổ đếm ống khói.
 
@@ -66,27 +66,29 @@ Oliver muốn xem cho ra chuyện ngay. Nhưng Alice đang đứng bên cửa s�
 
 $$[0]=\{0;\ 4;\ 8;\ 12\}.$$
 
-Đây không phải chuyện may rủi. Quy tắc đã trả lời "có" cho câu thứ nhất, nên phần tử *nào* cũng nằm trong lớp của chính mình. Không lớp nào rỗng, không ai bị bỏ lại. Danh sách thì có thể quên một người. Một quan hệ phản xạ trên cả thị trấn thì không quên được, miễn là thị trấn chịu nhận rằng ông ấy có sống ở đây.
+Ông thị trưởng viết cho ông cuốn sổ thứ mười ba. Và vì đi được thì về được, số $0$ cũng phải ghi thêm vào sổ của số $4$, số $8$ và số $12$.
+
+Quy tắc có chỗ cho ông không phải nhờ may rủi. Nó đã trả lời "có" cho câu thứ nhất, nên phần tử *nào* cũng nằm trong lớp của chính mình. Không lớp nào rỗng, không ai bị bỏ lại, miễn là thị trấn chịu nhận rằng người ấy có sống ở đây.
 
 ## Hai cuốn sổ cùng đòi một người
 
-Vừa tìm ra ông thì đã có hai người đến đòi. Bác gác đêm cầm cuốn *Phường của số 4* đến, bảo trong sổ này có tên ông. Ông thị trưởng lấy cuốn *Phường của số 12* của mình ra, bảo tên ông ở trong sổ này cơ. Mỗi người nắm lấy một tay áo. Bác gác đêm nói một người không thể ở hai phường, ông thị trưởng cũng nói đúng như thế, và chỉ chút nữa là hai bên đánh nhau.
+Mực chưa khô thì đã có hai người đến đòi ông. Bác gác đêm cầm cuốn *Phường của số 4* đến, bảo trong sổ này có tên ông. Ông thị trưởng lấy cuốn *Phường của số 12* của mình ra, bảo tên ông ở trong sổ này cơ. Mỗi người nắm lấy một tay áo. Bác gác đêm nói một người không thể ở hai phường, ông thị trưởng cũng nói đúng như thế, và chỉ chút nữa là hai bên đánh nhau.
 
 ![Hình 3. Hai cuốn sổ cùng đòi người thợ bánh kia. Mở ra đặt cạnh nhau thì cả hai có đúng bốn cái tên như nhau.](figs/03-vi.svg)
 
-Alice cầm cả hai cuốn, mở ra và đặt cạnh nhau. Cuốn này ghi $0$, $4$, $8$, $12$. Cuốn kia cũng ghi $0$, $4$, $8$, $12$. Làm gì có hai phường. Có một phường thôi, mà phường ấy có hai cái tên.
+Alice cầm cả hai cuốn, mở ra và đặt cạnh nhau. Cuốn này ghi $0$, $4$, $8$, $12$. Cuốn kia cũng ghi $0$, $4$, $8$, $12$. Đó là một phường mang hai cái tên.
 
-Có phải tình cờ không? Cứ cho là một người $x$ nào đó vừa có tên trong sổ của $a$, vừa có tên trong sổ của $b$. Thế thì $a$ đi được đến $x$, và $x$ đi được đến $b$. Vậy $a$ đi được đến $b$, qua ngả nhà $x$. Giờ lấy một người $y$ bất kỳ trong sổ của $a$. Người ấy đi được đến $a$, rồi từ đó đến $b$, nên cũng có tên trong sổ của $b$. Làm ngược lại cũng thế, ai có tên trong sổ của $b$ thì có tên trong sổ của $a$. Hai cuốn sổ là một.
+Có phải tình cờ không? Cứ cho là một người $x$ nào đó vừa có tên trong sổ của $a$, vừa có tên trong sổ của $b$. Thế thì $x$ đi được đến $a$ và đến $b$. Quy tắc đúng cả hai chiều, nên $a$ cũng đi được đến $x$. Quy tắc lại bắc cầu, nên $a$ đi được đến $b$, qua ngả nhà $x$. Giờ lấy một người $y$ bất kỳ trong sổ của $a$. Người ấy đi được đến $a$, rồi từ đó đến $b$, nên cũng có tên trong sổ của $b$. Làm ngược lại cũng thế, ai có tên trong sổ của $b$ thì có tên trong sổ của $a$. Hai cuốn sổ là một.
 
-![Hình 4. Nếu lớp của a và lớp của b có chung một người x thì có đường đi từ a đến b. Khi ấy ai ở lớp này cũng đến được với lớp kia.](figs/04-vi.svg)
+![Hình 4. Lớp của a và lớp của b, vẽ như thể chúng khác nhau, có chung một người x. Nhưng khi ấy có đường đi từ a đến b, và ai ở lớp này cũng đến được lớp kia. Vậy hai đám mây thật ra là một.](figs/04-vi.svg)
 
-Vậy hai lớp hoặc có đúng những người như nhau, hoặc không có chung một ai. Chuyện chung nhau một ít thì không có. Và $[a]=[b]$ khi và chỉ khi $a$ đi với $b$, tức là $a\sim b$.
+Vậy hai lớp hoặc có đúng những người như nhau, hoặc không có chung một ai. Chuyện chung nhau một ít thì không có. Từ đó cũng biết khi nào hai cái tên chỉ cùng một lớp. Nếu $a$ đi với $b$ thì $a$ có tên trong sổ của $b$ và trong sổ của chính mình. Hai cuốn sổ có người chung, nên chúng là một. Ngược lại, nếu sổ của $a$ và sổ của $b$ là một thì $a$, vốn có tên trong sổ của mình, cũng có tên trong sổ của $b$, nên $a$ đi với $b$. Nói gọn: $[a]=[b]$ khi và chỉ khi $a\sim b$.
 
 Không phải quan hệ nào cũng được như thế. Thử lấy quy tắc "cách nhau nhiều nhất một nhà", là quy tắc không bắc cầu. Quanh nhà số $1$ nó gom được $0$, $1$, $2$. Quanh nhà số $2$ nó gom được $1$, $2$, $3$. Hai nhóm này có người chung mà lại không bằng nhau.
 
 ![Hình 5. Bên trái là quy tắc bước bốn nhà: hai cuốn sổ có người chung thì là một. Bên phải là quy tắc cách nhau nhiều nhất một nhà: hai nhóm có người chung mà vẫn khác nhau.](figs/05-vi.svg)
 
-Ông thị trưởng bây giờ có mười ba cuốn sổ, kể cả cuốn của người vừa tìm được. Ông xếp những cuốn giống nhau thành chồng.
+Ông thị trưởng xếp những cuốn sổ giống nhau thành chồng.
 
 | Trên bìa | Trong sổ |
 | --- | --- |
@@ -95,7 +97,7 @@ Không phải quan hệ nào cũng được như thế. Thử lấy quy tắc "c
 | phường của 2, của 6, của 10 | 2; 6; 10 |
 | phường của 3, của 7, của 11 | 3; 7; 11 |
 
-Mười ba cái tên, bốn phường. Người được lấy tên để gọi cả phường là một **phần tử đại diện**, và lấy ai trong phường cũng được. Bà chăn ngỗng đóng ba lần tiền thì được trả lại hai. Phân số cũng vậy: $\frac12$, $\frac24$ và $\frac36$ là ba cái tên, mà mua nửa cân đường thì chỉ trả tiền nửa cân một lần.
+Mười ba cái tên, bốn phường. Người được lấy tên để gọi cả phường là một **phần tử đại diện**, và lấy ai trong phường cũng được. Bà chăn ngỗng đóng ba lần tiền thì được trả lại hai. Phân số cũng vậy: $\frac12$, $\frac24$ và $\frac36$ là ba cái tên của một số. Mua $\frac24$ cân đường thì được đúng bằng mua $\frac12$ cân, và trả cùng một số tiền.
 
 ## Con đường đã đi
 
@@ -105,14 +107,14 @@ Mười ba cái tên, bốn phường. Người được lấy tên để gọi 
 **Hai cuốn sổ**
 
 | Hai ông, hai sổ, một người,
-| Bên lôi tay áo, bên mời vào trong.
+| Mỗi ông nắm áo, đôi lời chưa xong.
 | Đặt kề hai sổ mà trông,
 | Từng dòng đều khớp, uổng công cãi rồi.
-| Một phường hai cái tên thôi,
+| Một phường, lắm cái tên thôi,
 | Gọi tên nào cũng là người phường ta.
 :::
 
-Chiều hôm ấy, bác thợ sơn trèo lên tấm biển ở nhà ga, xóa số $12$ đi và viết lại: *13 người dân*. Người thợ bánh kia đứng dưới đọc đi đọc lại mấy lần. Ông hỏi có thể cho ông xin quy tắc cũ viết ra giấy được không, và ông thị trưởng chép cho ông vào một tờ giấy mỏng. Đó là bản duy nhất trong thị trấn, vì trẻ con đã thuộc lòng, còn người khác thì xưa nay chưa ai cần đến.
+Chiều hôm ấy, bác thợ sơn trèo lên tấm biển ở nhà ga, xóa số $12$ đi và viết lại: *13 người dân*. Người thợ bánh kia đứng dưới đọc đi đọc lại mấy lần. Ông hỏi có thể cho ông xin quy tắc cũ viết ra giấy được không, và ông thị trưởng chép cho ông vào một tờ giấy mỏng. Đó là bản duy nhất trong thị trấn, vì trẻ con thì đã thuộc lòng.
 
 Bốn phường, mỗi người ở một phường, và một quy tắc trên tờ giấy. Nhỡ mất tờ giấy, trong tay chỉ còn bốn nhóm người thì sao? Từ bốn nhóm ấy có tìm lại được một quy tắc không?
 
@@ -148,7 +150,7 @@ Bốn phường, mỗi người ở một phường, và một quy tắc trên t
 3. Viết phân số thành cặp, chẳng hạn $(1;\ 2)$ là $\frac12$. Hai cặp $(a,b)$ và $(c,d)$, với $b$ và $d$ khác $0$, tương đương với nhau nếu $a\cdot d=b\cdot c$. Trong các cặp $(1;\ 2)$, $(2;\ 4)$, $(2;\ 3)$, $(3;\ 6)$, $(4;\ 6)$, những cặp nào ở cùng một lớp?
 
 ::: {.answers}
-**Lời giải.** 1. Số $13$ đi với $1$, số $14$ với $2$, số $15$ với $3$, số $16$ với $4$, vì lùi một bước bốn nhà là tới. Vẫn chỉ có bốn phường. Cứ bốn nhà liền nhau thì mỗi phường được một nhà. 2. Tất cả những bạn sinh cùng tháng với bạn, kể cả chính bạn. Có thể có ít hơn mười hai, nếu có tháng mà cả lớp học không ai sinh. Tháng ấy khi đó không có lớp tương đương nào cả. Lớp tương đương bao giờ cũng là lớp của một người nào đó, nên không bao giờ rỗng. 3. $(1;\ 2)$, $(2;\ 4)$ và $(3;\ 6)$ cùng một lớp, vì $1\cdot4=2\cdot2$ và $1\cdot6=2\cdot3$. Hai cặp $(2;\ 3)$ và $(4;\ 6)$ ở một lớp khác, vì $2\cdot6=3\cdot4$.
+**Lời giải.** 1. Số $13$ đi với $1$, số $14$ với $2$, số $15$ với $3$, số $16$ với $4$, vì lùi một bước bốn nhà là tới. Vẫn chỉ có bốn phường. Bốn nhà liền nhau bao giờ cũng thuộc bốn phường khác nhau. 2. Tất cả những bạn sinh cùng tháng với bạn, kể cả chính bạn. Có thể có ít hơn mười hai, nếu có tháng mà cả lớp học không ai sinh. Tháng ấy khi đó không có lớp tương đương nào cả. Lớp tương đương bao giờ cũng là lớp của một người nào đó, nên không bao giờ rỗng. 3. $(1;\ 2)$, $(2;\ 4)$ và $(3;\ 6)$ cùng một lớp, vì $1\cdot4=2\cdot2$ và $1\cdot6=2\cdot3$. Hai cặp $(2;\ 3)$ và $(4;\ 6)$ ở một lớp khác, vì $2\cdot6=3\cdot4$.
 :::
 
 ## Ghi chú lịch sử
