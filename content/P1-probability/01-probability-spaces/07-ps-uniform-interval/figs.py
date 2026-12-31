@@ -136,7 +136,7 @@ def areas(s, t, num):
             s.text(x0 + 10, y0 - h + 22, t['dist'], GREY, at='start', size=14)
     x0, n = 552, 9                                         # the rim in equal steps, and the height of each step on the radius
     spots = [(x0 + h * sin(pi / 2 * i / n), y0 - h * cos(pi / 2 * i / n)) for i in range(n + 1)]
-    for i, ((xa, ya), (xb, yb)) in enumerate(zip(spots, spots[1:])):
+    for i, ((xa, ya), (xb, yb)) in enumerate(zip(spots, spots[1:], strict=False)):
         colour = BLUE if i % 2 else ORANGE
         s.line(x0, yb, xb, yb, GREY, 1, '3 4')
         s.line(xa, ya, xb, yb, colour, 4)
