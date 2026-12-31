@@ -106,7 +106,7 @@ Vậy số phòng nhảy từ vô hạn xuống $0$. Phép đếm phòng giữ �
 
 Người khuân hành lý ghi số $1$ bên cạnh câu văn rồi ký tên. Tiếng cồng vang lên, ông tung đồng xu. Mặt sấp, và ai về giường nấy. Tối thứ hai lại mặt sấp. Tối thứ ba ra mặt ngửa, ông thở dài, xoa hai bàn tay vào nhau và hỏi xin chìa khóa phòng số $3$.
 
-Ông Bodmur quay lại tấm bảng sau lưng. Trên đó treo vô số chìa khóa, mỗi chiếc đeo một quả cân nhỏ bằng chì. Cả tấm bảng chịu đúng một cân, không hơn không kém. Phải tay Oliver thì cậu làm mọi quả cân nặng bằng nhau cho công bằng. Có làm được không?
+Ông Bodmur quay lại tấm bảng sau lưng. Trên đó treo vô số chìa khóa, mỗi chiếc đeo một cục chì nhỏ. Cả tấm bảng chịu đúng một cân, không hơn không kém. Phải tay Oliver thì cậu làm mọi cục chì nặng bằng nhau cho công bằng. Có làm được không?
 
 ## Bí mật toán học
 

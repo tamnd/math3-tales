@@ -65,7 +65,12 @@ if __name__ == '__main__':
     # baskets: 2/3, 4/15, 16/255 on the first board
     big = [sum(half(n) for n in range(1, 400) if basket(n) == k) for k in range(1, 9)]
     assert all(abs(a - b) < F(1, 10 ** 12) for a, b in zip(big, [F(2, 3), F(4, 15), F(16, 255)], strict=False))
-    assert 1 - sum(big) < half(200)
+    assert 1 - sum(big) < half(200) and F(2, 3) + F(4, 15) + F(16, 255) == F(254, 255)
+    handfuls = [sum(half(n) for n in keys) for keys in ((1, 3, 5, 7), (2, 4, 6, 8))]
+    assert handfuls == [F(85, 128), F(85, 256)] and sum(handfuls) == F(255, 256)
+    assert [round(float(x), 3) for x in handfuls + [sum(handfuls)]] == [.664, .332, .996]
+    for first, times, s in ((F(1, 2), 4, F(2, 3)), (F(1, 4), 16, F(4, 15)), (F(1, 16), 256, F(16, 255))):
+        assert s == first + s / times
     assert [basket(n) for n in range(1, 13)] == [1, 2, 1, 3, 1, 2, 1, 4, 1, 2, 1, 3]
     # question 2: weights c/3^n from n = 0 on
     assert abs(sum(F(2, 3) * F(1, 3 ** n) for n in range(60)) - 1) < F(1, 10 ** 12)

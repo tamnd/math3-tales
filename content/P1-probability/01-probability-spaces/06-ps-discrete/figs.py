@@ -4,7 +4,7 @@ from sums import ORDER, basket, half, slow
 
 TEXT = {
     'en': dict(
-        keys='keys', each='each 1/1000', none='each 0', pound='1 pound', nail='the nail gives way',
+        keys='keys', each='each 1/1000', none='each 0', pound='1 pound', nail='full at key 1000, too much at key 1001',
         rest='rest', key='key', room='room', halves='halves', slow_='the slow board', from10='10 on', pounds='share of the pound',
         old='order of the board', new='order of the floor', basket='basket {}', holds='holds {}',
         road=[('One pound', 'all weights together'), ('Not alike', 'the nail or nothing'), ('Falling weights', 'halves, the slow board'), ('Any order', 'finite bunches'), ('Baskets', 'the third rule'), ('Weights say it all', 'on a list')],
@@ -15,10 +15,10 @@ TEXT = {
                 'Three baskets with the keys 1, 3, 5, 7, then 2, 6, 10, 14, then 4, 12, 20, 28',
                 'Six steps: one pound, not alike, falling weights, any order, baskets, weights say it all']),
     'vi': dict(
-        keys='số chìa', each='mỗi chìa 1/1000', none='mỗi chìa 0', pound='1 cân', nail='đinh bật ra',
+        keys='số chìa', each='mỗi chìa 1/1000', none='mỗi chìa 0', pound='1 cân', nail='chìa 1000 thì đầy, chìa 1001 thì quá',
         rest='còn lại', key='chìa', room='phòng', halves='bảng chia đôi', slow_='bảng chậm', from10='từ 10', pounds='phần của một cân',
         old='thứ tự trên bảng', new='thứ tự trên sàn', basket='giỏ {}', holds='giữ {}',
-        road=[('Một cân', 'gộp mọi quả cân'), ('Không chia đều được', 'đinh bật, hoặc chỉ có 0'), ('Nhẹ dần', 'chia đôi, bảng chậm'), ('Thứ tự tùy ý', 'những nắm hữu hạn'), ('Những cái giỏ', 'điều luật thứ ba'), ('Biết hết', 'nhờ từng trọng số')],
+        road=[('Một cân', 'gộp mọi phần nặng'), ('Không chia đều được', 'đinh bật, hoặc chỉ có 0'), ('Nhẹ dần', 'chia đôi, bảng chậm'), ('Thứ tự tùy ý', 'những nắm hữu hạn'), ('Những cái giỏ', 'điều luật thứ ba'), ('Biết hết', 'nhờ từng phần nặng')],
         titles=['Một đường thẳng đi lên đều và vượt qua mức một cân sau 1000 chìa. Đường thứ hai nằm yên ở 0',
                 'Dải giấy từ 0 đến 1 bị cắt ở 1/2, 2/3, 3/4 và 4/5. Phần còn lại màu xám',
                 'Từng cặp cột cho các phòng 1 đến 9 và một cặp cho mọi phòng từ 10 trở đi. Ở đó bảng chậm có 0,1 còn bảng chia đôi gần như không có gì',
