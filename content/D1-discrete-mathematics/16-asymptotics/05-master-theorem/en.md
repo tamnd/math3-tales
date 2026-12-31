@@ -130,7 +130,7 @@ So the answer to Oliver's question is that halving saves work only if there are 
 | The lowest floor then wears the crown.
 :::
 
-At noon the Bureau closed, because the ferry came back for its passengers. The pilot had to go out herself, to bring something to each island, and on her desk lay a chart with the minutes for each way on the water. A bundle can be cut in the middle, and a number too. But what is the shortest way to each island, and in which order does one find it?
+At noon the Bureau closed, because the ferry came back for its passengers. The pilot went to the harbour kitchen, for a new order had come in. Six islands wanted soup on the next day, each a pot of its own. A bundle can be cut in the middle, and a number too. But who finds the shortest way to each of six islands, so that the soup arrives hot?
 
 ## The mathematical secret
 

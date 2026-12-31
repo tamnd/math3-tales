@@ -130,7 +130,7 @@ Vậy câu trả lời cho Oliver là: chia đôi chỉ đỡ công khi số vi�
 | Công tốn chừng ngần ấy.
 :::
 
-Đến trưa thì Phòng Chia Đôi đóng cửa, vì phà đã quay lại đón khách. Bác hoa tiêu phải tự mình ra khơi, mang cho mỗi đảo một thứ, và trên bàn bác có một tấm hải đồ ghi số phút của từng lối nước. Một tập giấy thì cắt đôi được, một con số cũng cắt đôi được. Nhưng đường ngắn nhất tới từng đảo là đường nào, và phải tìm theo thứ tự nào?
+Đến trưa thì Phòng Chia Đôi đóng cửa, vì phà đã quay lại đón khách. Bác hoa tiêu sang nhà bếp của cảng, vì có đơn hàng mới. Hôm sau, sáu đảo muốn ăn súp, mỗi đảo một nồi riêng. Một tập giấy thì cắt đôi được, một con số cũng cắt đôi được. Nhưng ai tìm được đường ngắn nhất tới từng đảo trong sáu đảo, để súp đến nơi hãy còn nóng?
 
 ## Bí mật toán học
 
