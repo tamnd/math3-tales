@@ -1,235 +1,155 @@
 ---
 title: Kẹo và những que diêm ngăn giữa
+form: 2
+quote: "Chưa bao giờ có ai hỏi tôi muốn về với ai. Tôi bảo: với đứa giữa."
+by: "Viên kẹo thứ tư, về cuộc trò chuyện với một cậu bé rất kỹ tính"
 ---
 
-::: sofar
-**Chuyện đã qua.** Hôm thứ Hai, thứ tự là tất cả, và 120 chiếc thuyền có 120 tín hiệu. Sang thứ Ba thì thứ tự chẳng là gì, và từ hôm đó mười người thay nhau chèo chiếc thuyền vàng của thị trưởng, mỗi lượt bốn người. Trong phòng may người ta đang may cờ, còn ba đứa trẻ thì mang cờ ra cảng. Tối qua ba đứa ngồi trên bậc thềm với một cái túi rỗng, và không đứa nào nói với đứa nào.
+Ông Fendrisk xếp bảy viên kẹo thành một hàng trên bàn, vì thứ gì ông cũng xếp thành hàng, rồi nhờ Oliver tìm xem ba đứa trẻ có thể chia kẹo theo bao nhiêu cách. Ba đứa đứng ở phía bên kia bàn. Đó là những đứa vẫn ôm cờ chạy lên cầu thang của tháp, và ai cũng gọi chúng là đứa lớn, đứa giữa và đứa nhỏ. Theo chúng thì chuyện này chẳng cần phải tính.
+
+Các viên kẹo giống hệt nhau. Viên nào cũng gói trong giấy vàng, không ai phân biệt nổi viên này với viên kia. Chính điều đó quyết định ta phải đếm cái gì. Nếu đứa lớn được ba viên, hai đứa kia mỗi đứa hai viên, thì ba viên ấy là ba viên nào cũng chẳng sao. Một **cách chia** chỉ cho biết mỗi đứa được mấy viên, ngoài ra không có gì khác. Ta viết nó bằng ba con số theo thứ tự lớn, giữa, nhỏ, chẳng hạn $(3,2,2)$. Cách chia $(2,3,2)$ là một cách khác, vì ba đứa trẻ không giống nhau, và đứa giữa sẽ nói cho bạn biết ngay điều ấy.
+
+![Hình 1. Cách chia (3, 2, 2). Chỉ có số kẹo trên mỗi đĩa là đáng kể.](figs/01-vi.svg)
+
+## Oliver hỏi ý kiến từng viên kẹo
+
+Oliver bắt đầu từ viên thứ nhất. Cậu cúi xuống, lễ phép hỏi viên kẹo muốn về với ai. Có ba câu trả lời: đứa lớn, đứa giữa hoặc đứa nhỏ. Viên thứ hai cũng có ba câu trả lời, và cứ thế cho đến viên thứ bảy. Theo quy tắc nhân của Chương 1, có
+
+$$3\cdot3\cdot3\cdot3\cdot3\cdot3\cdot3=3^7=2187$$
+
+danh sách trả lời. Nếu bảy viên kẹo đều khác nhau thì đó chính là số cách chia. Ở đây như thế là thừa rất nhiều, vì chỉ có Oliver biết viên nào nói gì, còn bọn trẻ chỉ thấy mình được mấy viên.
+
+Nhưng ở mục 2.2 cậu đã học được một điều. Đếm thừa thì chia cho số cách xếp thứ tự. Bảy viên kẹo có $7!=5040$ thứ tự, thế là cậu chia:
+
+$$\frac{2187}{5040}=0{,}43\ldots$$
+
+Hóa ra không có nổi nửa cách để chia chỗ kẹo này. Ông Fendrisk ngắm con số một lúc. Ông là người tin vào kết quả tính toán, nên ông báo với bọn trẻ rằng không chia được, và kéo cái túi về phía mình.
+
+Quy tắc ở mục 2.2 có một điều kiện: thứ nào cũng phải bị đếm số lần như nhau. Vậy hãy xem mỗi cách chia đã bị đếm mấy lần.
+
+| Cách chia | Phải chọn những gì | Số danh sách trả lời |
+|---|---|---|
+| $(7,0,0)$ | không phải chọn, cả bảy viên đều nói "đứa lớn" | 1 |
+| $(6,1,0)$ | viên nào về với đứa giữa | 7 |
+| $(5,1,1)$ | một viên cho đứa giữa, rồi một viên cho đứa nhỏ | $7\cdot6=42$ |
+| $(3,2,2)$ | ba trong bảy viên cho đứa lớn, rồi hai trong bốn viên còn lại cho đứa giữa | $\binom73\binom42=35\cdot6=210$ |
+
+![Hình 2. Bốn cách chia và chồng danh sách trả lời của từng cách. Các chồng không bằng nhau.](figs/02-vi.svg)
+
+Có chồng chỉ gồm một danh sách, có chồng gồm 210 danh sách. Không có con số nào để chia chung cho tất cả các chồng ấy. Lối làm "đếm có thứ tự rồi chia" hỏng ngay ở bước thứ hai, và đổi sang số chia nào khác cũng không cứu được.
+
+## Oliver dốc hết túi áo
+
+Cậu dốc túi áo ra, mong tìm được ý gì hay hơn, và thấy một sợi dây, một chiếc cúc và hai que diêm. Cậu đặt hai que diêm chen vào giữa hàng kẹo, rồi bỗng im lặng.
+
+Kẹo nằm trước que diêm thứ nhất là phần của đứa lớn. Kẹo nằm giữa hai que là phần của đứa giữa. Kẹo nằm sau que thứ hai là phần của đứa nhỏ.
+
+![Hình 3. Ba cách chia viết thành những dòng có bảy viên kẹo và hai que diêm. Nếu hai que diêm nằm sát nhau thì đứa giữa không được viên nào.](figs/03-vi.svg)
+
+Từ mỗi cách chia, ta xếp được đúng một dòng như thế. Nhìn mỗi dòng, ta đọc lại được đúng một cách chia: chỉ cần đếm số kẹo đứng trước, đứng giữa và đứng sau hai que diêm. Khi mỗi thứ ở bên này ghép với đúng một thứ ở bên kia, và ngược lại, người ta gọi đó là một **song ánh**. Nhờ vậy, đếm dòng cũng là đếm cách chia. Ở Việt Nam, bài này quen gọi là bài toán chia kẹo Euler.
+
+Hai viên kẹo và ba đứa trẻ là trường hợp đủ nhỏ để vẽ ra cho hết. Mỗi dòng có $2+2=4$ chỗ, và hai que diêm chiếm hai chỗ. Có $\binom42=6$ cách đặt.
+
+![Hình 4. Mọi cách chia hai viên kẹo cho ba đứa trẻ, mỗi cách kèm theo dòng của nó.](figs/04-vi.svg)
+
+Với bảy viên kẹo, mỗi dòng có $7+2=9$ chỗ. Biết hai que diêm nằm ở hai chỗ nào là biết cả dòng, cho nên có
+
+$$\binom92=\frac{9\cdot8}{2\cdot1}=36$$
+
+cách chia. Không ai phải chia những chồng cao thấp khác nhau nữa, vì trên dòng ấy các chỗ khác nhau, dù kẹo thì giống nhau.
+
+::: {.verse}
+**Hai que diêm**
+
+| Bảy viên kẹo xếp một hàng,
+| Hai que diêm đặt xen ngang làm ngăn.
+| Đầu hàng đứa lớn được ăn,
+| Cuối hàng đứa nhỏ, giữa phần đứa kia.
 :::
 
-Sáng thứ Tư chúng lại nói chuyện với nhau, và ngoài cảng cũng nghe thấy.
+Alice thử lại con số. Cô xếp mọi cách chia thành một hình tam giác. Nếu đứa lớn được bảy viên thì có 1 cách chia. Được sáu viên thì có 2 cách, vì viên còn lại về với đứa giữa hoặc đứa nhỏ. Được năm viên thì có 3 cách, cứ thế xuống đến 8 cách. Cộng lại là $1+2+3+4+5+6+7+8=36$.
 
-Có một đứa cao, một đứa vừa và một đứa bé. Chúng mang cờ của cả đoàn diễu hành từ phòng may ra thuyền, và phòng may trả cho chúng mỗi ngày bảy viên kẹo. Vì sao lại là bảy? Có bảy cây cầu, và ở thị trấn này chẳng ai nghĩ về một chuyện như thế lâu hơn thế. Đó là kẹo chanh, viên nào cũng gói giấy vàng, xoắn hai đầu, và viên nào cũng giống hệt viên nào.
+![Hình 5. Đủ 36 cách chia. Trên mỗi dòng, đứa lớn được cùng một số kẹo. Ba chữ số lần lượt là phần của đứa lớn, đứa giữa, đứa nhỏ.](figs/05-vi.svg)
 
-"Hôm qua chị ấy lấy năm viên," đứa bé nói.
+Với $k$ viên kẹo và $n$ đứa trẻ, lý lẽ vẫn vậy. Số que diêm ít hơn số đứa trẻ một que, tức là $n-1$. Dòng có $k+n-1$ chỗ, và ta chọn chỗ cho que diêm hoặc chọn chỗ cho kẹo. Cũng như chuyện người chèo và người ở lại, hai cách chọn ấy cho cùng một con số:
 
-"Tại em mang nhiều nhất," đứa cao nói.
+$$\binom{n+k-1}{n-1}=\binom{n+k-1}{k}$$
 
-"Em đi nhiều nhất," đứa bé nói. "Chân em ngắn hơn. Số bước phải gấp đôi."
+Mua bánh cũng là chuyện như thế. Tiệm có bốn loại bánh, và có người mua sáu cái. Người ấy sáu lần gọi tên một loại bánh. Loại nào cũng được gọi lại, và gọi theo thứ tự nào cũng được. Cách chọn như vậy là một **tổ hợp lặp** chập $k$ của $n$: lấy $k$ lần, mỗi lần một trong $n$ loại, và chỉ cần biết mỗi loại được lấy mấy lần. Ở đây $n=4$ và $k=6$. Trong một tập hợp, mỗi thứ chỉ có mặt một lần. Trong túi bánh, một loại có thể có mặt nhiều lần, và một bộ như thế gọi là **đa tập hợp**.
 
-Đứa giữa không nói gì. Chẳng ai hỏi nó cả.
+Với bảy viên kẹo, ba đứa trẻ đóng vai các loại bánh. Ta bảy lần gọi tên một đứa, vậy $n=3$ và $k=7$. Và ai đi tìm mọi số nguyên $x,y,z$ từ $0$ trở lên (các số tự nhiên) sao cho $x+y+z=7$ thì người ấy cũng đang chia kẹo.
 
-## Một người ở thật xa
+## Bọn trẻ ra điều kiện
 
-Túi kẹo hôm nay đặt trên cái thùng ở giữa ba đứa, và vẫn còn dán kín. Xung quanh là cả bến tàu, và bến tàu thì lắm ý kiến. Brennisk muốn chia theo cân nặng của đồ đã mang. Ông thợ làm bánh muốn chia theo cái bụng đói. Nhưng tính theo cân thì đứa cao thắng, tính theo bụng đói thì đứa bé thắng, nên lần nào cũng có đứa hét lên.
+Trong lúc đó bọn trẻ bắt đầu ra điều kiện, mà điều kiện nào nghe cũng có lý.
 
-"Phải là một người không thèm kẹo," Dallisk nói, "và ở thật xa."
+Điều kiện thứ nhất: không đứa nào phải về tay không. Vậy trước hết cho mỗi đứa một viên. Còn bốn viên thì chia thế nào cũng được, có $\binom{4+2}2=\binom62=15$ cách. Nhìn vào dòng kẹo cũng thấy điều đó. Giữa bảy viên kẹo có sáu khe, và hai que diêm phải nằm ở hai khe khác nhau, nếu không sẽ có đứa chẳng được gì. Lại là $\binom62$. Nói chung, có $\binom{k-1}{n-1}$ cách chia $k$ viên kẹo cho $n$ đứa trẻ sao cho đứa nào cũng được ít nhất một viên.
 
-Mọi người quay lại nhìn Fendrisk. Ông lùi một bước.
+Điều kiện thứ hai là của đứa lớn: nó muốn được ít nhất ba viên. Mẹo ấy vẫn dùng được. Đưa trước cho nó ba viên rồi chia bốn viên còn lại. Lại có 15 cách.
 
-"Đứng trên kia ông nhìn thấy đứa nào làm việc," Dallisk nói. "Sáng sáng ông báo xuống mỗi đứa được mấy viên, thế là xong."
+Điều kiện thứ ba: đứa nhỏ chỉ được nhiều nhất hai viên, vì nó có cái răng đang lung lay. Với điều kiện "nhiều nhất" thì không có gì để đưa trước. Nhưng ta có thể đếm những cách chia hỏng, tức là những cách mà đứa nhỏ được từ ba viên trở lên. Có 15 cách như thế, đúng bằng số cách của đứa lớn, và phần còn lại là những cách dùng được: $36-15=21$. Nếu nhiều đứa cùng bị giới hạn, sẽ có những cách chia hỏng theo hai kiểu một lúc, và phải đếm cẩn thận hơn. Đó là chuyện của Chương 5.
 
-"Tôi sẽ gửi từ trên tháp!" Fendrisk hét, và ai cũng thấy ông nhẹ cả người. Rồi ông lại hết nhẹ. "Nhưng gửi bằng gì? Có 120 tín hiệu thì thuyền nào cũng nhận một cái rồi. Tôi mà kéo đỏ, trắng, xanh lên vì một viên kẹo thì mấy bác chở than sẽ ghé vào ăn trưa mất."
+| Điều kiện | Cách làm | Số cách chia |
+|---|---|---|
+| không có | chọn 2 trong 9 chỗ | 36 |
+| đứa nào cũng được ít nhất một viên | đưa trước 3 viên, chia 4 viên | 15 |
+| đứa lớn được ít nhất ba viên | đưa trước 3 viên, chia 4 viên | 15 |
+| đứa nhỏ được nhiều nhất hai viên | bỏ đi 15 cách có từ ba viên trở lên | 21 |
 
-"Vậy phải có cờ mới," ông thư ký tòa thị chính nói, lượt này ông được nghỉ chèo. Ông đã lấy bút ra. "Mỗi cách chia một lá. Cờ thì phải có ý nghĩa, mà một ý nghĩa mất mười một tháng. Tất cả có bao nhiêu cách?"
+![Hình 6. Ba điều kiện trong tam giác 36 cách chia. Chấm cam là những cách chia được phép.](figs/06-vi.svg)
 
-![Hình 1. Sáng thứ Tư. Bảy viên kẹo, ba đứa trẻ, và một bến tàu đầy những người biết thế nào là công bằng.](figs/3-bag.svg)
+Về con số 36, xin dặn thêm một điều. Có 36 cách chia, nhưng nếu nhắm mắt ném từng viên kẹo cho một trong ba đứa thì các cách chia ấy không xuất hiện thường xuyên như nhau. Trong 2187 danh sách trả lời, chỉ 1 danh sách cho đứa lớn cả bảy viên, còn cách chia $(3,2,2)$ có tới 210 danh sách. Những chồng không bằng nhau của Oliver cho biết mỗi cách chia dễ hay khó xảy ra khi chia kẹo bằng may rủi.
 
-Oliver mừng vì có người hỏi. "Viên thứ nhất có thể về tay một trong ba đứa," cậu nói. "Viên thứ hai cũng vậy, viên thứ ba cũng vậy. Đứa đã có rồi vẫn được thêm, nên cái ngăn kéo này không vơi đi. 3 · 3 · 3 · 3 · 3 · 3 · 3." Cậu viết lên thùng. "2.187!"
+## Con đường đã đi
 
-Ông thư ký cất bút đi.
+![Hình 7. Từ những câu hỏi dành cho viên kẹo đến một dòng có hai que diêm.](figs/07-vi.svg)
 
-"Nhưng viên nào cũng giống viên nào mà," Alice nói. "Em lấy viên này, anh lấy viên kia, hay là ngược lại, thì có ai nhìn ra đâu."
+Có 36 cách chia, vì mỗi cách là một dòng gồm bảy viên kẹo và hai que diêm, và hai que diêm chiếm hai trong chín chỗ.
 
-"Thế thì mình chia," Oliver nói, vì từ hôm qua cậu thích chia lắm. "Bảy viên kẹo có 5.040 thứ tự. Vậy lấy 2.187 chia cho 5.040." Cậu bắt đầu chia, rồi cậu dừng lại. "Chưa được một nửa."
+Khi Oliver ngẩng lên thì trên bàn đã sạch kẹo. Trước mặt đứa lớn có ba mảnh giấy vàng, trước mặt hai đứa kia mỗi đứa hai mảnh. Không ai hỏi xem 35 cách còn lại là những cách nào.
 
-"Nửa cách chia bảy viên kẹo," Fendrisk nói, và ông nghĩ xem cái đó thì giơ tay nào.
-
-"Không được đâu anh," Alice chậm rãi nói. "Hôm qua đội nào cũng quay lại hai mươi bốn lần, đội nào cũng như đội nào. Còn đây thì anh xem. Nếu bạn cao lấy cả bảy viên thì trong danh sách của anh có mấy lần?"
-
-"Một lần. Viên nào cũng bảo: về tay bạn cao."
-
-"Còn nếu bạn cao sáu viên, em bé một viên?"
-
-Oliver mở miệng rồi lại ngậm vào. Viên về tay đứa bé có thể là viên thứ nhất, có thể là viên thứ hai, hay bất cứ viên nào. "Bảy lần," cậu nói. "Cái này có một lần, cái kia có bảy lần. Thế thì anh biết chia cho mấy."
-
-"Tại anh đi hỏi kẹo," Alice nói. "Kẹo thì biết gì. Anh phải hỏi ba đứa kia chứ."
-
-Vừa lúc ấy chiếc thuyền vàng cập bến, và bà hoa tiêu gọi Oliver. Đến lượt cậu chèo.
-
-## Hàng rào
-
-Trong chín phút bốn mươi giây, trên bến không còn ai làm tính. Và trong lúc đó túi kẹo rốt cuộc cũng được mở ra, chỉ để xem thôi.
-
-Đứa cao bày kẹo lên ván. "Chị bốn viên, em hai viên, còn em một viên," nó đề nghị. Nhưng bến tàu chẳng bao giờ phẳng hẳn, và khi ông thợ làm bánh bước ngang qua thì kẹo lăn dồn lại với nhau. Giờ chúng nằm thành một hàng dài, và đứa nào cũng bảo viên thứ ba là của mình.
-
-Đứa bé không hét. Nó lấy trong túi áo ra một que diêm và đặt sau viên kẹo đầu tiên, như một hàng rào. "Của chị đến đây là hết," nó bảo đứa cao. Rồi nó lấy que thứ hai, đặt cách đó hai viên. "Của anh ấy đến đây là hết. Còn lại là của em."
-
-$$\circ \mid \circ\,\circ \mid \circ\,\circ\,\circ\,\circ$$
-
-Mọi người im lặng, vì bây giờ ai cũng nhìn ra. Alice quỳ xuống trước hàng kẹo. Trên đó chẳng ai viết tên, cũng chẳng ai viết số. Vậy mà nhìn vào hàng là biết đứa nào được mấy viên. Và trong hàng chỉ có hai thứ: kẹo và que diêm.
-
-"Bác Fendrisk ơi," cô nói mà không ngẩng lên, "với hai cánh tay, bác làm được mấy động tác khác nhau mà từ xa vẫn nhìn rõ ạ?"
-
-Fendrisk nhìn hai cánh tay mình. Bốn mươi năm nay ông cũng tự hỏi điều đó. "Tôi giơ được một tay," ông nói. "Và tôi giơ được cả hai."
-
-"Một tay là một viên kẹo," Alice nói. "Hai tay là: sang đứa tiếp theo. Bác chẳng cần lá cờ nào."
-
-![Hình 2. Hai động tác. Bên trái là "một viên kẹo", bên phải là "đứa tiếp theo". Bên dưới là hàng kẹo của đứa bé: một, hai, bốn.](figs/3-arms.svg)
-
-Fendrisk thử luôn. Một tay. Hai tay. Một tay, một tay. Hai tay. Một tay, một tay, một tay, một tay. Ông không lùi bước nào, ông quên mất. "Nó có chỗ bắt đầu," ông nói, "nó có chỗ kết thúc, và ở giữa thì tôi biết phải làm gì với chúng." Ông nói về hai cánh tay. Rồi ông chạy lên tháp.
-
-"Thế bây giờ là bao nhiêu cách?" ông thư ký hỏi. Ông vẫn muốn biết có phải dùng đến cây bút hay không.
-
-Đến lượt bạn. Hãy lấy bảy đồng xu và hai que diêm, xếp thành một hàng. Mỗi hàng là một cách chia, và mỗi cách chia là một hàng. Với chín thứ ấy thì xếp được bao nhiêu hàng khác nhau?
-
-## Chín chỗ ngồi
-
-Khi Oliver trở về, giày cậu ướt sũng, còn Alice đã lấy phấn vẽ chín vòng tròn lên ván.
-
-"Đây là chiếc thuyền à?" cậu hỏi.
-
-"Vâng," Alice nói, và chính cô cũng ngạc nhiên, vì đến lúc ấy cô mới biết. "Là chiếc thuyền chín chỗ! Bảy viên kẹo muốn ngồi vào, và hai que diêm nữa. Biết hai que diêm ngồi đâu là em biết hết, vì các chỗ còn lại đều là kẹo."
-
-"Vậy hai que diêm là thủy thủ đoàn," Oliver nói. "Mà chẳng ai hỏi que nào ngồi chỗ nào, vì que cũng giống nhau nốt." Cậu nói luôn, chẳng cần ngồi xuống. "Que đầu có chín chỗ, que sau có tám. Và cặp nào cũng đến hai lần, cặp nào cũng thế thật, chứ không phải khi thì một, khi thì bảy. Vậy lần này anh được chia!"
-
-$$\frac{9 \cdot 8}{2} = 36$$
-
-"Ba mươi sáu," ông thư ký nói. "Nhân với mười một tháng. Suýt nữa thì mất ba mươi ba năm." Ông ngước nhìn ngọn tháp, và ánh mắt ông gần như là âu yếm.
-
-![Hình 3. Cả 36 hàng. Vòng tròn trắng là viên kẹo, vạch đen là que diêm. Ở những hàng màu vàng, không đứa nào phải ra về tay không.](figs/3-all.svg)
-
-## Đứa ở giữa
-
-Trên đỉnh tháp đã hiện ra một bóng người nhỏ màu xanh. Ba đứa trẻ đứng cạnh nhau trên bến, đứa nào cũng chìa một bàn tay. Oliver nhìn và đọc to.
-
-"Một viên. Một viên. Một viên. Một viên." Đứa cao đếm và gật đầu. "Đứa tiếp theo."
-
-Đứa giữa giơ bàn tay lên cao hơn một chút.
-
-"Đứa tiếp theo," Oliver gọi. "Một viên. Một viên. Một viên."
-
-Đứa bé được ba viên. Thế là hết, và trên tháp Fendrisk đợi có người nói "đã nhận".
-
-Đứa giữa nhìn vào lòng bàn tay. "Ở giữa chẳng có gì cả," nó nói. "Bác ấy giơ hai tay, rồi bác ấy lại giơ hai tay." Nghe giọng thì nó không giận. "Ở giữa thì bao giờ cũng thế ạ."
-
-$$\circ\,\circ\,\circ\,\circ \mid\;\mid \circ\,\circ\,\circ$$
-
-Alice nhìn chín vòng tròn của mình. Đúng thế. Hai que diêm được phép ngồi cạnh nhau, và khi ấy giữa chúng không có viên nào. Que diêm cũng được ngồi ngay đầu hàng, và khi ấy đứa cao chẳng được gì. Hàng kẹo thì không áy náy. Với nó, hàng nào cũng là hàng.
-
-Rồi đứa cao làm một việc không ai ngờ. Nó lấy một trong bốn viên của mình đặt vào bàn tay ở giữa. "Cái này không tính đâu nhé," nó nói. "Nhưng bảo bác ấy là không đứa nào được tay không."
-
-"Thế thì mới đúng," đứa bé nói.
-
-"Vậy em phải hỏi cách khác," Alice nói. Cô lại xếp bảy viên kẹo thành hàng, chưa có que diêm nào, và để hở một chút giữa các viên. "Ai là kẹo thì mời ngồi trước. Bây giờ giữa chúng có kẽ hở. Một, hai, ba, bốn, năm, sáu. Que diêm phải đứng vào kẽ, không được đứng ngoài rìa. Và một kẽ không bao giờ có hai que."
-
-"Chọn hai trong sáu kẽ," Oliver nói. "Sáu nhân năm, chia hai. Mười lăm!"
-
-Cậu lấy khăn lau bát vẫy tin ấy lên tháp. Mất một lúc, vì trong sách không có chữ nào nghĩa là "không đứa nào tay không". Fendrisk trả lời rằng ông đã ghi cả mười lăm cách và sẽ thử từng cách, mỗi ngày một cách. Sau đó ông mới quyết định.
-
-"Thứ Bảy là diễu hành rồi," ông thư ký nói.
-
-"Nhưng sau đó phải có người mang cờ về chứ ạ," đứa giữa nói. Đây là lần đầu nó lên tiếng khi chưa ai hỏi, và mọi người đồng ý ngay.
-
-![Hình 4. Ba hàng kẹo và phần trong ba bàn tay. Từ trái sang phải là đứa cao, đứa giữa và đứa bé. Ở hàng giữa, hai que diêm đứng sát nhau.](figs/3-hands.svg)
+Ông Fendrisk vẫn chăm chú nhìn dòng mà Oliver đã vẽ vào sách. Trong mắt ông, đó chẳng phải kẹo, mà là một sợi dây treo bảy lá cờ vàng và hai lá cờ đen, thế là ông có thêm 36 tín hiệu mới. Ông mở ngăn kéo xem còn loại cờ nào có nhiều hơn một lá. Nếu trên dây không chỉ có hai loại cờ mà có nhiều loại, mỗi loại vài lá, thì được bao nhiêu tín hiệu?
 
 ## Bí mật toán học
 
-Bạn có $k$ vật giống hệt nhau, và bạn chia cho $n$ người, mà người thì không giống nhau. Bạn đừng hỏi từng vật xem nó về đâu. Hãy xếp tất cả thành một hàng rồi đặt $n-1$ que vào giữa. Từ đầu hàng đến que thứ nhất là của người thứ nhất, sau đó là của người thứ hai, cứ thế cho đến hết. Không sót gì cả: mỗi hàng là một cách chia, và mỗi cách chia là một hàng.
+> **Tổ hợp lặp.** Lấy $k$ lần, mỗi lần một trong $n$ loại. Loại nào cũng được lấy lại, và thứ tự không tính. Số kết quả có thể có là
+>
+> $$\binom{n+k-1}{k}=\binom{n+k-1}{n-1}$$
+>
+> Đó cũng là số cách chia $k$ thứ giống nhau cho $n$ người khác nhau, và là số nghiệm của $x_1+x_2+\cdots+x_n=k$ trong các số nguyên từ $0$ trở lên.
+>
+> Nếu mỗi người trong $n$ người phải được ít nhất một thứ thì có $\binom{k-1}{n-1}$ cách, với $k\ge n$.
 
-Vậy có $k + n - 1$ chỗ, và bạn chọn xem chỗ nào dành cho que:
+*Cách đọc các ký hiệu.* Trong chuyện chia kẹo, $k=7$ là số thứ giống nhau, $n=3$ là số đứa trẻ. $x_1$ là phần của đứa thứ nhất, $x_2$ là phần của đứa thứ hai, và cứ thế tiếp tục. Con số ở trên, $n+k-1$, là số chỗ trên dòng: $k$ chỗ cho kẹo và $n-1$ chỗ cho que diêm.
 
-$$\binom{k+n-1}{n-1}, \qquad\text{ở đây}\quad \binom{7+3-1}{3-1} = \binom{9}{2} = 36.$$
+*Vì sao đúng.* Mỗi cách chia ứng với đúng một dòng, và mỗi dòng ứng với đúng một cách chia. Một dòng là một lựa chọn chỗ. Lối đếm này có tên là phương pháp vách ngăn. Không được lấy $n^k$ chia cho $k!$, vì trong $n^k$ các cách chia không bị đếm số lần như nhau.
 
-Nếu không ai được phép tay không thì các que phải đứng vào những kẽ khác nhau. Giữa $k$ vật có $k-1$ kẽ, và ta được
+## Sổ tay của Alice
 
-$$\binom{k-1}{n-1}, \qquad\text{ở đây}\quad \binom{6}{2} = 15.$$
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Song ánh | Cách chia nào cũng có dòng của nó, dòng nào cũng có cách chia của nó | Đếm thứ này bằng cách đếm thứ kia |
+| Phương pháp vách ngăn | Bảy viên kẹo và hai que diêm trên chín chỗ | Chia những thứ giống nhau, mua nhiều cái thuộc vài loại |
+| Chồng không bằng nhau | Một danh sách cho (7, 0, 0), nhưng 210 danh sách cho (3, 2, 2) | Nhận ra lúc nào không được phép chia |
+| Ít nhất | Đưa trước, rồi chia phần còn lại | Giới hạn dưới |
+| Nhiều nhất | Tất cả các cách, bỏ đi những cách hỏng | Một giới hạn trên |
 
-Đó cũng là số cách viết 7 thành $x_1 + x_2 + x_3$ khi có kể thứ tự: 36 cách nếu cho phép số 0, và 15 cách nếu không. Đó còn là số cách nhặt một túi bảy viên từ ba loại kẹo, nếu loại nào cũng có đủ nhiều. Khi ấy cái que có nghĩa là "sang loại tiếp theo".
+## Thử nghĩ xem
 
-::: verse
-| Bảy viên kẹo xếp một hàng,
-| hai que diêm đến đứng ngang làm rào.
-| Bên này kẹo của người cao,
-| bên kia kẹo của đứa nào bé hơn.
-|
-| Đứa ngồi giữa nhìn mà buồn:
-| hai que dính lại, kẹo tuôn đi rồi.
-| Nhích que sang một chút thôi,
-| một viên, thế cũng là tôi có phần.
+1. Mười một viên kẹo cùng loại được chia cho ba đứa trẻ, đứa nào cũng phải được ít nhất hai viên. Có bao nhiêu cách chia?
+2. Tiệm bánh có bốn loại bánh, bạn mua sáu cái. Bạn có thể mang về bao nhiêu túi bánh khác nhau?
+3. Gieo cùng lúc ba con xúc xắc giống hệt nhau và chỉ xem ra những số nào. Có bao nhiêu kết quả? Oliver bảo là $\frac{216}6=36$, vì có $6^3=216$ lần gieo khác nhau. Cậu sai ở đâu?
 
-*Ba đứa trẻ mang cờ hát bài này trên cầu thang. Nửa sau thì đứa giữa hát một mình.*
+::: {.answers}
+**Lời giải.** 1. Trước hết cho mỗi đứa hai viên, hết sáu viên. Còn năm viên thì chia tự do: $\binom{5+2}2=\binom72=21$ cách. 2. Chia sáu viên kẹo cho bốn đứa trẻ cũng là câu hỏi này. Ba que diêm và sáu cái bánh chiếm chín chỗ, nên có $\binom93=\frac{9\cdot8\cdot7}{6}=84$ túi. 3. Mỗi kết quả là một tổ hợp lặp chập 3 của 6, nên có $\binom{6+3-1}3=\binom83=56$ kết quả. Oliver chia cho $3!=6$, làm như thể mỗi kết quả bị đếm sáu lần trong 216 lần gieo. Với 1, 2, 3 thì đúng thế, nhưng 1, 1, 2 chỉ bị đếm ba lần, còn 1, 1, 1 chỉ một lần.
 :::
 
-## Thử tại nhà: trò chơi hàng rào
+## Ghi chú lịch sử
 
-Bạn cần mười quả óc chó, ba cái bát và hai que diêm. Một người sang phòng bên. Những người còn lại xếp óc chó thành hàng, đặt hai que diêm vào đâu đó trong hàng, rồi ghi ra giấy bát nào được mấy quả. Sau đó họ gửi hàng ấy qua cánh cửa: vỗ tay một cái là một quả, giậm chân một cái là "sang bát tiếp theo". Người ở phòng bên cứ thế mà bỏ vào bát.
+**Một chứng minh như trò đùa.** Năm 1900, Max Planck dùng số cách chia những phần năng lượng giống nhau. Năm 1914, hai nhà vật lý Paul Ehrenfest và Heike Kamerlingh Onnes đưa ra một chứng minh rất ngắn cho con số ấy. Họ viết các phần năng lượng và các vách ngăn giữa chúng thành những ký hiệu trên một dòng, rồi đếm các dòng. Theo triết gia Simon Saunders, Ehrenfest đã viết cho đồng nghiệp Lorentz rằng ông ấy sẽ cười vì chứng minh này "như cười một trò đùa", và rằng "chúng tôi cùng mọi người đã xem đều thấy rất vui". Đó chính là chứng minh bằng kẹo và que diêm.
 
-Hầu như lần đầu đã được. Bây giờ hãy thử cho bát giữa trống không, rồi nhìn mặt người vừa quay lại. Sau đó hãy gửi hàng ấy mà không giậm chân. Khi đó bạn phải vỗ tay thế nào?
+*Nguồn: Simon Saunders, The concept "indistinguishable", 2020, arXiv 2007.14214.*
 
-::: {.play #matchstick-fence}
-![](figs/play-still.svg)
+**Những hạt giống như kẹo.** Năm 1924, Satyendranath Bose, một thầy giáo vật lý ở Dhaka, gửi cho Albert Einstein một bài viết dài bốn trang. Ông viết rằng ông mạnh dạn gửi bài để Einstein đọc và cho ý kiến. Einstein tự tay dịch bài ấy sang tiếng Đức và cho in. Bose đã đếm các hạt ánh sáng theo một lối mới. Mỗi hạt ở vào một trong nhiều trạng thái, như mỗi viên kẹo về với một trong ba đứa trẻ. Với mỗi trạng thái, ông chỉ cần biết có bao nhiêu hạt, không cần biết đó là những hạt nào. Những hạt được đếm đúng theo lối này ngày nay mang tên ông, gọi là boson.
 
-**Tháp muốn gì?** Chín chỗ, bảy viên kẹo và hai que diêm. Bấm vào một viên kẹo thì chỗ ấy thành que diêm, còn que cũ hơn trong hai que lại thành kẹo. Bên dưới là số kẹo của đứa cao, đứa giữa và đứa bé. Tháp gửi xuống năm lời nhắn. Với mỗi lời, hãy xếp hàng cho đúng rồi gửi đi. Nhưng có một lời nhắn mà không ai làm nổi. Bạn có nhận ra lời nào không? *Trên giấy: vẽ chín vòng tròn, gạch hai vòng, rồi đếm xem trước, giữa và sau hai chỗ gạch có mấy vòng.*
-:::
-
-## Câu đố
-
-1. Thứ Năm có thêm đứa thứ tư đến mang cờ giúp. Vẫn bảy viên kẹo, và có thể có đứa không được viên nào. Có bao nhiêu cách chia? Con số này bạn đã quen rồi.
-2. Đứa giữa muốn cả ba đứa, đứa nào cũng được ít nhất *hai* viên. Còn lại bao nhiêu cách?
-3. Ông thợ làm bánh chia bảy cái bánh *khác nhau* cho ba đứa trẻ, và có thể có đứa không được cái nào. Con số nào trong truyện này là đáp số?
-
-::: answers
-**1.** 120. Bây giờ có ba que diêm và mười chỗ, và (10 · 9 · 8) : (3 · 2 · 1) = 120. Đúng bằng số tín hiệu của đoàn diễu hành. **2.** Ba. Hãy đưa trước cho mỗi đứa hai viên. Còn thừa một viên, và nó về tay một trong ba đứa. **3.** 2.187. Bánh khác nhau thì ta được phép hỏi từng cái xem nó về đâu. Oliver không tính sai. Cậu đã tính cho bánh.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Bảy viên kẹo chẳng bao giờ giống hệt nhau. Viên này bị móp, viên kia to hơn một chút, và trẻ con đứng bên kia đường cũng thấy. Ở đây "giống nhau" nghĩa là không ai để ý đến chuyện ấy.
-
-Và 36 cách không phải là 36 cách *dễ gặp như nhau*. Nếu mỗi viên kẹo rơi ngẫu nhiên vào một trong ba bàn tay, thì cách chia hai, ba, hai sẽ hay gặp hơn nhiều so với cách một đứa bảy viên và hai đứa kia không có gì. Xúc xắc cũng thế. Ba con xúc xắc cùng màu cho 56 kết quả khác nhau, nhưng ba mặt một thì hiếm hơn một, hai, ba. Ai muốn cá cược thì hãy hỏi con số 2.187 của Oliver.
-
-## Trên bến tàu
-
-Chiều tối, túi kẹo đã hết, và ba đứa trẻ ngồi trên bậc thềm nói chuyện với nhau bằng tay. Chúng vui đến nỗi đã mang hết cờ chỉ trong một ngày. Trên 119 chiếc thuyền, cờ cho ngày thứ Bảy đã treo sẵn, mỗi dây ba lá, đúng thứ tự.
-
-"Sớm mất hai ngày," ông thư ký nói. "Nhưng quy định thì không cấm."
-
-Đứa giữa đã tặng giáo sư Abel một viên kẹo, và ông gói nó vào khăn tay. Ở một góc khăn có cái nút thắt. "Nút này để nhắc thầy một việc," ông nói. "Thầy thắt nó từ mùa xuân. Ngày nào thầy cũng nhìn nó, và thầy nhớ rất rõ là mình đã thắt."
-
-"Thế nó nhắc việc gì ạ?" Oliver hỏi.
-
-"Rồi thầy sẽ nhớ ra," giáo sư nói và cất khăn đi.
-
-Lũ mòng biển đậu trên các cột buồm, con nọ cạnh con kia, và nhìn xuống những lá cờ sạch tinh. Tít đằng xa, trên một chiếc thuyền chở hoa quả, còn một ngọn đèn thức. Sáu lá cờ được kéo lên cột, hạ xuống, rồi lại kéo lên. Alice nhìn qua ống nhòm. Theo cô thấy thì vẫn sáu lá ấy, vẫn thứ tự ấy.
-
-"Đã nhận," cô nói, nhưng nói khẽ thôi, vì cô không biết mình vừa nhận cái gì.
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện xảy ra thế nào? · Hàng rào giữa những hạt năng lượng**
-
-Tháng 10 năm 1914, P. Ehrenfest và H. Kamerlingh Onnes trình bốn trang giấy lên Viện Hàn lâm ở Amsterdam. Planck đã dựa lý thuyết bức xạ của mình vào một công thức, cho biết có bao nhiêu cách chia $P$ hạt năng lượng như nhau cho $N$ vật. Công thức ấy đúng, nhưng theo hai tác giả thì cách chứng minh trong sách không cho ta thấy nó từ đâu mà ra. Vì vậy họ viết ra một hàng ký hiệu: $P$ lần ký hiệu của hạt, và $N-1$ lần ký hiệu của vách ngăn. Trong ví dụ của họ có bốn vật, lần lượt được 4, 2, 0 và 1 hạt. Ở một chú thích, họ so sánh hàng ấy với hai loại hạt cườm xâu trên một sợi chỉ.
-
-*Nguồn: P. Ehrenfest và H. Kamerlingh Onnes, bài báo về cách suy ra đơn giản hơn cho công thức tổ hợp trong lý thuyết bức xạ của Planck, Kỷ yếu Viện Hàn lâm Hoàng gia Hà Lan, tập 17 II, 1914, trang 870 đến 873, bản tiếng Anh.*
-:::
-
-::: card
-**Người ấy là ai? · Bốn trang giấy gửi Einstein**
-
-Năm 1924, Satyendranath Bose dạy vật lý ở Dacca. Ông tìm được một con đường mới dẫn đến định luật bức xạ của Planck, và trên con đường ấy ông đếm các hạt ánh sáng. Ông gửi bài viết cho Albert Einstein, và bức thư mở đầu rằng ông mạnh dạn gửi kèm một bài báo để xin Einstein đọc và cho ý kiến. Bài báo chỉ dài bốn trang. Einstein dịch nó sang tiếng Đức và gửi đến một tạp chí, kèm lời giới thiệu nồng nhiệt. Một năm sau, Bose gặp Einstein ở Berlin. Những hạt được đếm theo quy tắc này ngày nay mang tên *boson*, đặt theo tên ông.
-
-*Nguồn: MacTutor, kho tư liệu lịch sử toán học của Đại học St Andrews, bài về Satyendranath Bose.*
-:::
-
-::: links
-**Truyện sau:** 2.4, *Lá cờ có chữ lặp lại*. Một chiếc thuyền không đánh vần nổi tên mình, và Oliver muốn giúp giặt đồ.
-
-**Quay lại:** 2.2, *Thủy thủ đoàn không có thứ tự*. Hai que diêm chính là thủy thủ đoàn trên một chiếc thuyền chín chỗ.
-
-**Bưu thiếp từ ga S15** (Đa thức và Phương trình bậc hai): *"Alice thân mến, tôi nhân bảy cái ngoặc với nhau, mỗi cái là x − 1, x − 2 hoặc x − 3. Thứ tự không quan trọng. Vậy tôi được đúng 36 đa thức. Tôi đã viết hết lên thành đài phun nước. Edmund & Sons, Quảng trường Đài phun nước."*
-
-**Trong Math3 Handbook:** D1, mục 2.3, định nghĩa `def:multiset-selection`, định lý `thm:stars-and-bars`, hệ quả `cor:sel-positive`, các ví dụ `ex:sel-candy` và `ex:sel-dice`, và chỗ dễ nhầm `pit:sel-identical-or-not`.
-:::
+*Nguồn: MacTutor History of Mathematics Archive, Đại học St Andrews, tiểu sử Satyendranath Bose.*

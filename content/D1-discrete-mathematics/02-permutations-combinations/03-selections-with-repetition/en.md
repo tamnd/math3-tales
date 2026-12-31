@@ -1,235 +1,157 @@
 ---
 title: Sweets, and Matchsticks between Them
+form: 2
+quote: "Nobody had ever asked me where I wished to go. I said: to the middle one."
+by: "The fourth sweet, about its talk with a very thorough boy"
 ---
 
-::: sofar
-**The story so far.** On Monday the order was everything, and 120 boats got 120 signals. On Tuesday it was nothing, and ten people have been rowing the golden boat of the mayor ever since, always four at a time. In the sewing room flags are being made, and three children carry them to the harbour. Yesterday evening these three were sitting on the steps with an empty bag, and they were not speaking to each other.
+Fendrisk had laid the seven sweets on the table in a row, because he lays everything in a row, and he asked Oliver to find out in how many ways three children can share them. The three children stood on the other side of the table. They were the ones who carry the flags up the stairs of the tower, and they were called the big one, the middle one and the small one. They did not think that a calculation was needed.
+
+The sweets were all alike. They were wrapped in the same yellow paper, and nobody could tell one from another. This decides what is to be counted. If the big child gets three sweets and the other two children get two each, then it is all the same which three they are. A **sharing** says how many sweets each child gets, and nothing else. We write it as three numbers in the order big, middle, small, for example $(3,2,2)$. The sharing $(2,3,2)$ is a different one, for the children are not alike, as the middle child would tell you at once.
+
+![Figure 1. The sharing (3, 2, 2). Only the numbers on the plates count.](figs/01-en.svg)
+
+## Oliver asks the sweets
+
+Oliver began with the first sweet. He bent down to it and asked politely to whom it wished to go. It had three possible answers: the big one, the middle one or the small one. The second sweet had three as well, and so on up to the seventh. The product rule of Chapter 1 gives
+
+$$3\cdot3\cdot3\cdot3\cdot3\cdot3\cdot3=3^7=2187$$
+
+lists of answers. If the seven sweets were all different, this would be the number of ways to share them. Here far too many are counted, because Oliver knows which sweet has said what, and the children only see how many they get.
+
+But he had learnt something in Section 2.2. If one has counted too much, one divides by the number of orders. Seven sweets have $7!=5040$ orders, and so he divided:
+
+$$\frac{2187}{5040}=0.43\ldots$$
+
+There was less than half a way to share the sweets. Fendrisk looked at the number for a while. He believes in calculated results, so he told the children that it could not be done, and he pulled the bag to his side of the table.
+
+The rule of Section 2.2 had a condition: each thing must have been counted equally often. So let us see how often the sharings were counted.
+
+| Sharing | What the lists of answers have to choose | Lists of answers |
+|---|---|---|
+| $(7,0,0)$ | nothing, all seven sweets say "the big one" | 1 |
+| $(6,1,0)$ | which sweet goes to the middle child | 7 |
+| $(5,1,1)$ | one sweet for the middle child, then one for the small child | $7\cdot6=42$ |
+| $(3,2,2)$ | three of seven for the big child, then two of the other four for the middle child | $\binom73\binom42=35\cdot6=210$ |
+
+![Figure 2. Four sharings and the piles of answers that belong to them. The piles are not equal.](figs/02-en.svg)
+
+One pile has a single list, and another has 210. There is no number by which one could divide all of them. The recipe "count with the order and divide" fails here at its second step, and no other divisor would save it.
+
+## Oliver empties his pockets
+
+He turned out his pockets to look for a better idea, and found a string, a button and two matchsticks. He laid the two matchsticks between the sweets in the row, and then he became quiet.
+
+What lies before the first matchstick is for the big child. What lies between the two is for the middle child, and what lies behind the second one is for the small child.
+
+![Figure 3. Three sharings as rows of seven sweets and two matchsticks. If the matchsticks lie side by side, the middle child gets nothing.](figs/03-en.svg)
+
+Every sharing gives one such row, and every row gives one sharing: one only has to count the sweets before, between and behind the matchsticks. Such a relation, in which each thing on one side has exactly one partner on the other side, is called a **bijection**. It lets us count the rows instead of the sharings.
+
+Two sweets and three children make a case that is small enough to be drawn completely. The rows have $2+2=4$ places, and the two matchsticks take two of them. That can be done in $\binom42=6$ ways.
+
+![Figure 4. All sharings of two sweets among three children, each with its row.](figs/04-en.svg)
+
+With seven sweets the rows have $7+2=9$ places. A row is known as soon as one knows on which two places the matchsticks lie, so there are
+
+$$\binom92=\frac{9\cdot8}{2\cdot1}=36$$
+
+sharings. Nobody has to divide unequal piles any more, for in the row the places are different from one another even though the sweets are not.
+
+::: {.verse}
+**Two Matchsticks**
+
+| Seven sweets lie in a line.
+| Lay two matches: that makes nine.
+| What comes first is for the tall,
+| What is last is for the small.
+| What lies in between is due
+| To the child between the two.
 :::
 
-On Wednesday they began to speak again, and one could hear it as far as the harbour.
+Alice tested the number. She laid out all the sharings in the form of a triangle. If the big child gets seven, there is 1 sharing. With six, there are 2, because the one sweet that is left goes to the middle child or to the small one. With five, there are 3, and so on down to 8. The sum is $1+2+3+4+5+6+7+8=36$.
 
-There was a tall child, a middle one and a small one. They carried the flags of the whole parade from the sewing room to the boats, and for that the sewing room paid them seven sweets a day. Why seven? There are seven bridges, and in this town nobody thinks about such a thing for longer than that. They were lemon sweets, each in yellow paper with a twist at both ends, and each was exactly like the others.
+![Figure 5. All 36 sharings. In each row the big child gets the same number. Three digits stand for big, middle and small.](figs/05-en.svg)
 
-"Yesterday she took five," said the small child.
+The same reason works for $k$ sweets and $n$ children. One needs one matchstick fewer than there are children, so $n-1$. The row has $k+n-1$ places, and one chooses the places of the matchsticks or those of the sweets. As with the rowers and those who stay, both give the same number:
 
-"I carried the most," said the tall one.
+$$\binom{n+k-1}{n-1}=\binom{n+k-1}{k}$$
 
-"I walked the most," said the small one. "My legs are shorter. It's twice as many steps."
+Buying buns is a question of the same sort. A bakery has four kinds, and somebody buys six buns. Six times the name of a kind is said. A kind may be named again, and the order does not matter. Such a choice is called a **combination with repetition** of $k$ things out of $n$: one takes $k$ times one of $n$ kinds, and only the number of each kind counts. Here $n=4$ and $k=6$. In a set each thing is there once. In the bag a kind may be there several times, and a collection of this sort is called a **multiset**.
 
-The middle child said nothing. Nobody had asked him.
+With the sweets, the children play the part of the kinds. Seven times one says the name of a child, so $n=3$ and $k=7$. And whoever looks for all whole numbers $x,y,z$ from $0$ on with $x+y+z=7$ is sharing sweets, too.
 
-## Somebody who is far away
+## The children have wishes
 
-The new bag stood on a barrel between them, and it was still closed. Around it stood the landing, and the landing had opinions. Brennisk wanted to pay by weight. The baker wanted to pay by hunger. But by weight the tall child would win, and by hunger the small one, and so each time somebody shouted.
+By now the children had begun to make conditions, and each of them was reasonable.
 
-"It must be somebody who doesn't want any sweets," said Dallisk, "and who is far away."
+The first condition: nobody shall go without. So one first gives one sweet to each child. Four are left, and they can be shared as one likes. That gives $\binom{4+2}2=\binom62=15$ sharings. One can see this in the row as well. Between seven sweets there are six gaps, and the two matchsticks must lie in two different gaps, for otherwise somebody would get nothing. That is again $\binom62$. In general there are $\binom{k-1}{n-1}$ ways to give each of $n$ children at least one of $k$ sweets.
 
-Everybody turned round and looked at Fendrisk. He took a step back.
+The second condition came from the big child, who wanted at least three. The same trick helps. One gives this child three sweets first and shares the other four. Again there are 15.
 
-"From up there," said Dallisk, "you can see who works. In the morning you say who gets how many, and that's that."
+The third condition was that the small child must get at most two, because of a loose tooth. One cannot give an upper limit away first. But one can count the bad sharings, in which the small child gets three or more. There are 15 of them, just as many as with the big child, and the good ones are the rest: $36-15=21$. If several children have an upper limit at the same time, some sharings are bad in two ways, and one has to take more care. That is the subject of Chapter 5.
 
-"I'll send it from the tower!" shouted Fendrisk. One could see how much better he felt. Then he felt worse again. "With what? There are 120 signals, and each one has its boat. If I hoist red, white and blue because of a sweet, the coal men will come in for lunch."
+| Condition | What one does | Sharings |
+|---|---|---|
+| none | choose 2 of 9 places | 36 |
+| at least one for each | give 3 sweets first, share 4 | 15 |
+| at least three for the big child | give 3 sweets first, share 4 | 15 |
+| at most two for the small child | take away the 15 with three or more | 21 |
 
-"Then we need new flags," said the clerk of the town hall, who was sitting out this round. He had already taken out his pen. "One for each way of sharing. A flag needs a meaning, and a meaning takes eleven months. How many ways are there?"
+![Figure 6. The three conditions in the triangle of the 36 sharings. The orange dots are the sharings that are allowed.](figs/06-en.svg)
 
-![Figure 1. Wednesday morning. Seven sweets, three children, and a landing full of people who know what is fair.](figs/3-bag.svg)
+One warning belongs to the number 36. There are 36 sharings, but if each sweet were thrown blindly to one of the children, they would not all turn up equally often. All seven sweets go to the big child in 1 of the 2187 lists of answers, and the sharing $(3,2,2)$ comes in 210 of them. The unequal piles of Oliver tell how likely a sharing is when chance shares the sweets.
 
-Oliver was glad that somebody had asked. "The first sweet can go to three children," he said. "The second one can too, and the third. A child who has one can get another, so this drawer never gets emptier. 3 · 3 · 3 · 3 · 3 · 3 · 3." He wrote it on the barrel. "2,187!"
+## The road so far
 
-The clerk put his pen away again.
+![Figure 7. From the questions to the sweets to a row with two matchsticks.](figs/07-en.svg)
 
-"But they're all alike," said Alice. "If I get this one and you get that one, or the other way round, nobody can see it."
+There are 36 sharings, because each of them is a row of seven sweets and two matchsticks, and the matchsticks take two of nine places.
 
-"Then we divide," said Oliver, for since yesterday he liked to divide. "Seven sweets have 5,040 orders. So 2,187 divided by 5,040." He began, and he stopped. "That isn't even a half."
+When Oliver looked up, the table was empty. In front of the big child lay three yellow papers, in front of the other two lay two each. Nobody had asked for the list of the other 35.
 
-"Half a way to share seven sweets," said Fendrisk, and he thought about which arm it would be.
-
-"It can't work," said Alice slowly. "Yesterday each crew came back twenty-four times, one like the other. But look. If she gets all seven, how often is that in your list?"
-
-"Once. Each sweet says: to the tall one."
-
-"And if she gets six, and the small one gets one?"
-
-Oliver opened his mouth and shut it again. It could be the first sweet that went to the small child, or the second, or any other. "Seven times," he said. "One thing comes once and the other thing comes seven times. Then I don't know what to divide by."
-
-"Because you asked the sweets," said Alice. "They don't know anything. You must ask the children."
-
-At this moment the golden boat came in, and the pilot called for Oliver. It was his turn to row.
-
-## The fence
-
-For nine minutes and forty seconds nobody was there who calculated. During this time the bag was opened after all, only to look.
-
-The tall child laid out the sweets on the planks. "Four for me, two for you, one for you," she said to the others, as a proposal. But a landing is never quite level, and when the baker walked past, the sweets rolled together. Now they lay in one long row, and everybody said that the third one was theirs.
-
-The small child did not shout. She took a matchstick out of her pocket and laid it behind the first sweet, like a fence. "Here yours stop," she said to the tall one. Then she took a second matchstick and laid it two sweets farther on. "And here his stop. The rest is mine."
-
-$$\circ \mid \circ\,\circ \mid \circ\,\circ\,\circ\,\circ$$
-
-It became quiet, because now everybody could see it. Alice knelt down in front of the row. Nobody had written a name on it, and nobody had written a number. All the same the row said who got how many. And there were only two things in it, a sweet and a matchstick.
-
-"Mr Fendrisk," she said without looking up, "how many different things can you do with your arms so that one sees it from far away?"
-
-Fendrisk looked at his arms. He had wondered about that for forty years. "I can lift one," he said. "And I can lift both."
-
-"One arm is a sweet," said Alice. "Both arms means: next child. You don't need any flag."
-
-![Figure 2. The two movements. On the left "a sweet", and on the right "next child". Below lies the row of the small child: one, two, four.](figs/3-arms.svg)
-
-Fendrisk tried it at once. One arm. Both arms. One arm, one arm. Both arms. One arm, one arm, one arm, one arm. He had not taken a step back, he had forgotten to. "It has a beginning," he said, "and it has an end, and in between I know what to do with them." He meant his arms. Then he ran to the tower.
-
-"So how many ways are there now?" asked the clerk, who still wanted to know if he would need his pen.
-
-Now it is your turn. Take seven coins and two matchsticks and lay them in a row. Each row is a way to share, and each way to share is a row. How many different rows can be made from these nine things?
-
-## Nine seats
-
-When Oliver came back, his shoes were wet, and Alice had drawn nine circles on the planks with chalk.
-
-"Is that a boat?" he asked.
-
-"Yes," said Alice, and she was surprised, for until then she had not known it. "It's a boat with nine seats! Seven sweets want to sit in it and two matchsticks. And if I know where the two matchsticks sit, I know everything, because on the other seats there's a sweet."
-
-"Then the matchsticks are the crew," said Oliver. "And nobody asks which matchstick sits where, because they're alike as well." He did not even sit down for it. "Nine for the first one, eight for the second one. And each pair comes twice, really each one, not once and then seven times. So this time I may divide!"
-
-$$\frac{9 \cdot 8}{2} = 36$$
-
-"Thirty-six," said the clerk. "Times eleven months. That would have been thirty-three years." He looked up at the tower with something like love.
-
-![Figure 3. All 36 rows. A white circle is a sweet, and a black stroke is a matchstick. In the yellow ones nobody goes away with nothing.](figs/3-all.svg)
-
-## The middle one
-
-Up on the tower a small blue figure had arrived. The three children stood side by side on the landing, and each held out a hand. Oliver called out what he saw.
-
-"A sweet. A sweet. A sweet. A sweet." The tall child counted and nodded. "Next child."
-
-The middle child held his hand a little higher.
-
-"Next child," called Oliver. "A sweet. A sweet. A sweet."
-
-The small one got three. Then it was finished, and Fendrisk waited on his tower for somebody to say "received".
-
-The middle child looked into his hand. "There was nothing between them," he said. "He lifted both arms, and then he lifted both arms." He did not sound angry. "It's always like that in the middle."
-
-$$\circ\,\circ\,\circ\,\circ \mid\;\mid \circ\,\circ\,\circ$$
-
-Alice looked at her nine circles. It was true. Two matchsticks may sit next to each other, and then there is no sweet between them. One may also sit at the very front, and then the tall one gets nothing. The row does not mind. It is a row like any other.
-
-Then the tall child did something that nobody had expected. She put one of her four sweets into the hand in the middle. "That doesn't count," she said. "But tell him up there that nobody gets nothing."
-
-"Now they're all right," said the small child.
-
-"Then I must ask differently," said Alice. She laid the seven sweets in a row again, without any matchsticks, and left a little room everywhere. "First everybody sits down who is a sweet. Now there are gaps between them. One, two, three, four, five, six. A matchstick must go into a gap, not to the outside. And never two into the same one."
-
-"Two gaps out of six," said Oliver. "Six times five, and through two. Fifteen!"
-
-He waved it up with the dishcloth. It took a while, because there is no word in the book for "nobody gets nothing". Fendrisk answered that he had written down all fifteen and would try them, one each day. Afterwards he would decide.
-
-"The parade is on Saturday," said the clerk.
-
-"Somebody has to carry the flags home again," said the middle child. It was the first time that he had said something before he was asked, and everybody agreed at once.
-
-![Figure 4. Three rows, and what lies in the three hands. From left to right: the tall, the middle and the small child. In the middle row the two matchsticks stand side by side.](figs/3-hands.svg)
+Fendrisk was still looking at the row that Oliver had drawn in the book. For him it showed no sweets at all but a rope with seven yellow flags and two black ones, and so he had 36 new signals. He opened the drawer to see what else was in there more than once. How many signals does a rope have if it carries not two kinds of flags but many, and several of each kind?
 
 ## The mathematical secret
 
-You have $k$ things that are all alike, and you share them among $n$ people, who are not alike. You do not ask each thing where it goes. You lay all things in a row and put $n-1$ sticks between them. Up to the first stick everything belongs to the first person, then to the second, and so on. Nothing gets lost: each row is one way to share, and each way to share is one row.
+> **Combinations with repetition.** One takes $k$ times one of $n$ kinds. A kind may come again, and the order does not count. The number of possible results is
+>
+> $$\binom{n+k-1}{k}=\binom{n+k-1}{n-1}$$
+>
+> It is also the number of ways to share $k$ like things among $n$ different people, and the number of solutions of $x_1+x_2+\cdots+x_n=k$ in whole numbers from $0$ on.
+>
+> If each of the $n$ people must get at least one thing, there are $\binom{k-1}{n-1}$ ways, for $k\ge n$.
 
-So there are $k + n - 1$ places, and you choose which of them get a stick:
+*How to read the signs.* For the sweets, $k=7$ is the number of like things and $n=3$ is the number of children. $x_1$ is what the first child gets, $x_2$ what the second one gets, and so on. The upper number $n+k-1$ is the number of places in the row: $k$ for sweets and $n-1$ for matchsticks.
 
-$$\binom{k+n-1}{n-1}, \qquad\text{here}\quad \binom{7+3-1}{3-1} = \binom{9}{2} = 36.$$
+*Why it is true.* Each sharing belongs to exactly one row, and each row to exactly one sharing. A row is a choice of places. This way of counting is known by the name "stars and bars". One may not take $n^k$ and divide by $k!$, because the sharings are not all counted equally often in $n^k$.
 
-If nobody may go away with nothing, the sticks must go into different gaps. Between $k$ things there are $k-1$ gaps, and that gives
+## Alice's notebook
 
-$$\binom{k-1}{n-1}, \qquad\text{here}\quad \binom{6}{2} = 15.$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Bijection | Each sharing has its row, and each row its sharing | Counting one thing by counting another |
+| Stars and bars | Seven sweets and two matchsticks on nine places | Sharing like things, buying several of each kind |
+| Unequal piles | One list for (7, 0, 0), but 210 for (3, 2, 2) | To notice when dividing is not allowed |
+| At least | Give it first, then share the rest | Lower limits |
+| At most | All sharings without the bad ones | One upper limit |
 
-This is also the number of ways to write 7 as $x_1 + x_2 + x_3$, if the order counts: 36 ways with zeros, and 15 without. And it is the number of ways to fill a bag with seven sweets of three sorts, if there are enough of each sort. For then a stick means "next sort".
+## Think about it
 
-::: verse
-| Seven alike, and we lay them in line.
-| Two little matchsticks, and that makes it nine.
-| Left of the first is for somebody tall,
-| right of the last is for somebody small.
-|
-| What is between them belongs to the middle.
-| Nothing between them? Then that is no riddle:
-| move up a matchstick, and move it by one.
-| One is not many. But one isn't none.
+1. Eleven sweets of the same kind are shared among three children, and each of them is to get at least two. In how many ways can this be done?
+2. A bakery has four kinds of buns, and you buy six. How many different bags can you bring home?
+3. Three dice that look alike are thrown at the same time, and one looks only at which numbers have come. How many results are there? Oliver says $\frac{216}6=36$, because there are $6^3=216$ throws. Where is his mistake?
 
-*The three carriers sing it on the stairs. The middle one sings the second half alone.*
+::: {.answers}
+**Answers.** 1. One gives two sweets to each child first, and that is six. Five are left, and they are shared freely: $\binom{5+2}2=\binom72=21$. 2. Six sweets for four children would be the same question. Three matchsticks and six buns make nine places, so there are $\binom93=\frac{9\cdot8\cdot7}{6}=84$ bags. 3. The results are combinations with repetition of 3 things out of 6, and there are $\binom{6+3-1}3=\binom83=56$. Oliver divides by $3!=6$ as if each result had been counted six times among the 216 throws. This is so for 1, 2, 3, but 1, 1, 2 is counted only three times, and 1, 1, 1 only once.
 :::
 
-## Try it at home: the fence game
+## History notes
 
-You need ten walnuts, three bowls and two matchsticks. One person goes into the next room. The others lay the walnuts in a row, put the two matchsticks somewhere between them, and write down who gets how many. Then they send the row through the door, with one clap for a walnut and a stamp of the foot for "next bowl". The person in the next room fills the bowls.
+**A proof as a joke.** In 1900 Max Planck used the number of ways to share like portions of energy, and in 1914 the physicists Paul Ehrenfest and Heike Kamerlingh Onnes gave a very short proof for it. They wrote the portions and the walls between them as signs in a row and counted the rows. The philosopher Simon Saunders reports that Ehrenfest wrote to his colleague Lorentz that he would laugh at the proof "as at a joke", and that it had been "a lot of fun for us, and everyone who saw it". The proof is the one with the sweets and the matchsticks.
 
-It goes well almost at once. Now try it with nothing in the middle bowl, and look at the face of the person who comes back. After that, send the same thing without a stamp. How would you have to clap then?
+*Source: Simon Saunders, The concept "indistinguishable", 2020, arXiv 2007.14214.*
 
-::: {.play #matchstick-fence}
-![](figs/play-still.svg)
+**Particles that are like sweets.** In 1924 Satyendranath Bose, a teacher of physics in Dhaka, sent a paper of four pages to Albert Einstein. "Respected Sir," he wrote, "I have ventured to send you the accompanying article for your perusal and opinion." Einstein translated it into German himself and had it printed. Bose had counted particles of light in a new way. Each particle is in one of several states, as each sweet is with one of the children. It only matters how many particles are in each state, and not which ones. Particles for which this count is right are called bosons today, after him.
 
-**What the tower wants.** Nine places, seven sweets and two matchsticks. Tap on a sweet, and a matchstick stands there; the older of the two matchsticks becomes a sweet again. Below you see what the tall, the middle and the small child get. The tower has five wishes. Lay the row for each and send it. But one of the wishes cannot be fulfilled by anybody. Do you see which one? *On paper: draw nine circles, cross out two of them, and count what lies before, between and behind.*
-:::
-
-## Puzzles
-
-1. On Thursday a fourth child helps with the carrying. There are still seven sweets, and somebody may get nothing. In how many ways can they be shared? You know the number already.
-2. The middle child wants each of the three to get at least *two* sweets. How many ways are left?
-3. The baker shares out seven *different* cakes among the three children, and somebody may get nothing. Which of the numbers in this tale is the answer?
-
-::: answers
-**1.** 120. Now there are three matchsticks and ten places, and (10 · 9 · 8) : (3 · 2 · 1) = 120. That is as many as the signals in the parade. **2.** Three. Give two to each child first. One sweet is left over, and it goes to one of three. **3.** 2,187. Cakes that are different may be asked where they are going. Oliver had not calculated badly. He had calculated for the cakes.
-:::
-
-## Where the story is not quite true
-
-Seven sweets are never quite alike. One has a dent, and one is a little larger, and children see it from the other side of the street. "Alike" means here that nobody makes anything of it.
-
-And 36 ways are not 36 *equally likely* ways. If each sweet fell into one of the three hands by chance, then a share like two, three, two would turn up much more often than seven for one and nothing for the others. With dice it is the same. Three dice of one colour show 56 different results, but three ones are rarer than one, two, three. If you want to bet, ask Oliver's 2,187.
-
-## On the landing
-
-In the evening the bag was empty, and three children sat on the steps and spoke to each other with their arms. They were so satisfied that they had carried everything in one day. On 119 boats the flags for Saturday were hanging already, three on each rope, in the right order.
-
-"Two days too early," said the clerk. "But there's nothing in the rules against it."
-
-Professor Abel had been given a sweet by the middle child, and he had wrapped it in his handkerchief. There was a knot in one corner of it. "That's there to remind me of something," he said. "I tied it in the spring. I look at it every day, and I remember very well that I tied it."
-
-"And what's it for?" asked Oliver.
-
-"It'll come to me," said the professor, and he put it away.
-
-The gulls sat on the masts, all in a row, and looked down at the clean flags. Far back, on a fruit boat, a lamp was still burning. Six flags went up on the mast, came down and went up again. Alice looked through the telescope. As far as she could see, they were the same six flags in the same order.
-
-"Received," she said, but quietly, because she did not know what.
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**How it happened · Fences between the grains of energy**
-
-In October 1914 P. Ehrenfest and H. Kamerlingh Onnes laid four pages before the Academy in Amsterdam. Planck had based his theory of radiation on a formula that says in how many ways $P$ equal grains of energy can be shared among $N$ bodies. The formula was right, but the proof in the books, the two wrote, gives no insight into where it comes from. So they made a row of signs: $P$ times a sign for a grain, and $N-1$ times a sign for a wall. In their example there are four bodies, and they get 4, 2, 0 and 1 grains. In a note they compare it with beads of two kinds on a thread.
-
-*Source: P. Ehrenfest and H. Kamerlingh Onnes, "Simplified deduction of the formula from the theory of combinations which Planck uses as the basis of his radiation-theory", Proceedings of the Royal Netherlands Academy, volume 17 II, 1914, pages 870 to 873.*
-:::
-
-::: card
-**Who was it? · Four pages in a letter to Einstein**
-
-In 1924 Satyendranath Bose was teaching physics in Dacca. He had found a new way to get Planck's law of radiation, and he counted there with grains of light. He sent the paper to Albert Einstein, and the letter began: "Respected Sir, I have ventured to send you the accompanying article for your perusal and opinion." The paper was only four pages long. Einstein translated it into German and sent it to a journal, with a strong recommendation. A year later Bose met him in Berlin. Particles that are counted by this rule are called *bosons* today, after him.
-
-*Source: MacTutor History of Mathematics Archive, University of St Andrews, "Satyendranath Bose".*
-:::
-
-::: links
-**Next tale:** 2.4, *The Flag Word with Double Letters*, where a boat cannot spell its own name, and Oliver wants to help with the washing.
-
-**Look back:** 2.2, *The Crew Has No Order*. The two matchsticks are a crew in a boat with nine seats.
-
-**A postcard from the station S15** (Polynomials and Quadratic Equations): *"Dear Alice, I multiply seven brackets, and each is x − 1, x − 2 or x − 3. The order makes no difference. So I can get exactly 36 polynomials. I have written them all on the fountain. Edmund & Sons, The Fountain Square."*
-
-**In the Math3 Handbook:** D1, section 2.3, the definition `def:multiset-selection`, the theorem `thm:stars-and-bars`, the corollary `cor:sel-positive`, the examples `ex:sel-candy` and `ex:sel-dice`, and the pitfall `pit:sel-identical-or-not`.
-:::
+*Source: MacTutor History of Mathematics Archive, University of St Andrews, biography of Satyendranath Bose.*
