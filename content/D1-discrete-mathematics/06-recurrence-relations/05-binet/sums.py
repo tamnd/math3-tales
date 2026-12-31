@@ -38,6 +38,7 @@ if __name__ == '__main__':
     near = [str(round(PHI**n / ROOT, 3)) for n in range(1, 9)]
     assert near == ['0.724', '1.171', '1.894', '3.065', '4.960', '8.025', '12.985', '21.010']
     assert Decimal('0.447') < 1 / ROOT < Decimal('0.448')
+    assert str(round(PSI / ROOT, 3)) == '-0.276' and all(abs(PSI**n / ROOT) < abs(PSI / ROOT) for n in range(2, 60))
     # The rounded number 1.618: good up to 16, wrong at 17.
     rough = [Decimal('1.618')**n / ROOT for n in range(40)]
     assert all(round(rough[n]) == F[n] for n in range(17)) and str(round(rough[17], 2)) == '1596.43' and F[17] == 1597 == P[16]

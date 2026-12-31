@@ -8,25 +8,25 @@ TEXT = {
     'en': dict(
         phi='a stone of φ metres', one='a stone of 1 metre', rest='what is left', same='the same in both',
         joint='with a joint in the middle', across='with a long stone across the middle', any5='any 5 metres', any4='any 4 metres', ways='paths',
-        road=[('An order with a root', 'no whole root'), ('Exchange the square', 'φ² = φ + 1'), ('Two equal tables', 'for φ and for ψ'),
+        road=[('An order for x metres', 'x is not whole'), ('Exchange the square', 'φ² = φ + 1'), ('Two equal tables', 'for φ and for ψ'),
               ('Subtract', 'only √5 is left'), ('The nearest number', 'the small root is small'), ('Cut in the middle', '100 metres')],
         titles=['The curve of x squared and the line of x plus 1 cross at about minus 0.618 and 1.618',
-                'Bars for phi squared to phi to the fifth: 1 and 1, 2 and 1, 3 and 2, 5 and 3 stones of the two kinds',
+                'Bars for phi to phi to the sixth: 1 and 0, 1 and 1, 2 and 1, 3 and 2, 5 and 3, 8 and 5 stones of the two kinds',
                 'Phi to the fifth is 5 phi and 3, psi to the fifth is 5 psi and 3. The difference is 5 times the root of 5',
                 'The distances minus 0.276, 0.171, minus 0.106, 0.065, minus 0.040, 0.025, inside the band from minus a half to a half',
                 'Two paths of ten metres: 5 metres and 5 metres with a joint, or 4 metres, a long stone and 4 metres',
-                'Six steps: an order with a root, the exchanged square, two tables, subtraction, the nearest number, the cut in the middle']),
+                'Six steps: an order for x metres, the exchanged square, two tables, subtraction, the nearest number, the cut in the middle']),
     'vi': dict(
         phi='viên dài φ mét', one='viên dài 1 mét', rest='phần còn lại', same='giống nhau ở hai dòng',
         joint='có mạch ở giữa', across='có viên dài nằm vắt qua giữa', any5='5 mét tùy ý', any4='4 mét tùy ý', ways='lối',
-        road=[('Đơn hàng có căn', 'không nghiệm nguyên'), ('Đổi bình phương', 'φ² = φ + 1'), ('Hai bảng giống nhau', 'cho φ và cho ψ'),
+        road=[('Đơn đặt x mét', 'x không nguyên'), ('Đổi bình phương', 'φ² = φ + 1'), ('Hai bảng giống nhau', 'cho φ và cho ψ'),
               ('Đem trừ', 'chỉ còn lại √5'), ('Số nguyên gần nhất', 'nghiệm kia rất nhỏ'), ('Cắt ở giữa', 'dài 100 mét')],
         titles=['Đường cong x bình và đường thẳng x cộng 1 cắt nhau ở khoảng âm 0,618 và 1,618',
-                'Các thanh từ phi mũ 2 đến phi mũ 5: 1 và 1, 2 và 1, 3 và 2, 5 và 3 viên của hai loại',
+                'Các thanh từ phi đến phi mũ 6: 1 và 0, 1 và 1, 2 và 1, 3 và 2, 5 và 3, 8 và 5 viên của hai loại',
                 'Phi mũ 5 bằng 5 phi và 3, psi mũ 5 bằng 5 psi và 3. Hiệu bằng 5 lần căn bậc hai của 5',
                 'Các độ lệch âm 0,276, 0,171, âm 0,106, 0,065, âm 0,040, 0,025, nằm trong dải từ âm nửa đến nửa đơn vị',
                 'Hai lối đi mười mét: 5 mét và 5 mét có mạch ở giữa, hoặc 4 mét, một viên dài và 4 mét',
-                'Sáu chặng: đơn hàng có căn, đổi bình phương, hai bảng, phép trừ, số nguyên gần nhất, cắt ở giữa']),
+                'Sáu chặng: đơn đặt x mét, đổi bình phương, hai bảng, phép trừ, số nguyên gần nhất, cắt ở giữa']),
 }
 
 
@@ -54,9 +54,9 @@ def crossing(t, num):
 
 
 def powers(t, num):
-    s, k, x0 = Sheet(700, 262), 52, 66
-    for i, n in enumerate(range(2, 6)):
-        y, x = 18 + i * 48, x0
+    s, k, x0 = Sheet(700, 306), 34, 66
+    for i, n in enumerate(range(1, 7)):
+        y, x = 12 + i * 42, x0
         s.text(x0 - 12, y + 24, 'φ' + UP[n - 1], at='end', size=19, bold=True)
         for count, length, fill, word in ((F[n], float(PHI), WARM, 'φ'), (F[n - 1], 1, SAND, '1')):
             for _ in range(count):
@@ -64,8 +64,8 @@ def powers(t, num):
                 s.text(x + length * k / 2 - 1, y + 23, word, size=16)
                 x += length * k
     for x, fill, word in ((120, WARM, t['phi']), (390, SAND, t['one'])):
-        s.rect(x, 222, 24, 18, fill, INK, 1.3)
-        s.text(x + 34, 237, word, at='start')
+        s.rect(x, 272, 24, 18, fill, INK, 1.3)
+        s.text(x + 34, 287, word, at='start')
     return s
 
 

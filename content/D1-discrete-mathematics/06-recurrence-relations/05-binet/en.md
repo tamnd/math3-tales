@@ -5,29 +5,31 @@ quote: "The length goes on behind the point, sir, and it does not stop. I charge
 by: "The stone cutter, in a letter to City Hall"
 ---
 
-The stone cutter had seen many orders, but never one with a root in it. She read it twice. Then she took her longest saw and an empty box for the crumbs, and went over to the Paving Branch to find out who had written it.
+The stone cutter had seen many orders, but never an equation. One stone was wanted, $x$ metres long, and for the $x$ the paper said $x^2=x+1$, exactly, please. She read it twice. Then she took her longest saw and an empty box for the crumbs, and went over to the Paving Branch to find out who had written it.
 
-It had been Oliver. The old letter from City Hall lay on the table and asked for the number of paths of a hundred metres, laid with plain short and long stones. The rule was $p_n=p_{n-1}+p_{n-2}$, there was nothing extra in it, and so one could guess a power and divide, as with the painted stones:
+It had been Oliver. The old letter from City Hall lay on the table and asked for the number of paths of a hundred metres, laid with plain short and long stones. The rule was $p_n=p_{n-1}+p_{n-2}$, there was nothing extra in it, and so one could guess a power and divide, as with the painted stones. That had given him $x^2=x+1$.
 
-$$x^2=x+1.$$
-
-Oliver had tried all whole numbers that he liked. With 1 the left side is 1 and the right side 2. With 2 the left side is 4 and the right side 3. So the root had to lie in between, and there he had got into difficulties. That was when he had sent for a specialist.
+Oliver had tried all whole numbers that he liked. With 1 the left side is 1 and the right side 2. With 2 the left side is 4 and the right side 3. So the root had to lie in between, and there he had got stuck. That was when he had sent for a specialist.
 
 ## The two roots
 
-One can find it exactly. Take $x$ away on both sides and add $\frac14$. Then on the left there is a square, $(x-\frac12)^2$, and on the right there is $\frac54$. So $x-\frac12$ is half the root of 5, or minus that. The larger solution is called $\varphi$ and the other one $\psi$. These are the Greek letters phi and psi.
+The word root has two meanings here. A root of the equation is a solution of it, and the root of 5 is the number whose square is 5. The first is found with the help of the second. Take $x$ away on both sides, and $x^2-x$ is on the left. That is nearly the square of $x-\frac12$, which is $x^2-x+\frac14$. Only the $\frac14$ is missing, so it is added on both sides:
+
+$$\begin{aligned}x^2-x&=1\\x^2-x+\tfrac14&=1+\tfrac14\\\bigl(x-\tfrac12\bigr)^2&=\tfrac54\end{aligned}$$
+
+So $x-\frac12$ is $\frac{\sqrt5}2$ or $-\frac{\sqrt5}2$. The larger solution is called $\varphi$ and the other one $\psi$. These are the Greek letters phi and psi.
 
 $$\begin{gathered}\varphi=\frac{1+\sqrt5}2=1{.}61803\ldots\\\psi=\frac{1-\sqrt5}2=-0{.}61803\ldots\end{gathered}$$
 
 ![Figure 1. The curve of $x^2$ and the line of $x+1$. They meet at two places, and neither of them is a whole number.](figs/01-en.svg)
 
-Both are crooked numbers. By this Oliver meant a number whose digits behind the point go on for ever and never fall into a pattern that repeats. And their powers looked no better: $1{.}618$, $2{.}618$, $4{.}236$, $6{.}854$, $11{.}090$, all of them cut off after three digits. Out of such rows one was now to mix the numbers of the paths, 1, 2, 3, 5, 8. Oliver could not believe it. If one mixes two endless tails, he said, one gets a third one. Nobody has ever laid half a path, and certainly not one with a root in it.
+Both are crooked numbers. By this Oliver meant a number whose digits behind the point go on for ever and never fall into a pattern that repeats. (That the root of 5 is such a number, we take on trust here.) And their powers looked no better: $1{.}618$, $2{.}618$, $4{.}236$, $6{.}854$, $11{.}090$, all of them cut off after three digits. Out of such rows one was now to mix the numbers of the paths, 1, 2, 3, 5, 8. Oliver could not believe it. If one mixes two endless tails, he said, one gets a third one. Nobody has ever laid half a path, and certainly not one with a root in it.
 
 The stone cutter put her box on the floor. There would be crumbs, that was clear to her.
 
 ## Nothing falls into the box
 
-She cut a stone of $\varphi$ metres, as well as one can. For a stone of $\varphi^2$ metres she already had the saw in her hand when Alice stopped her. One does not have to cut that one at all. For what had been the question that led to $\varphi$? It was a number whose square is that number and 1 more:
+She cut a stone of $\varphi$ metres, as well as one can. For a stone of $\varphi^2$ metres she already had the saw in her hand when Alice stopped her. One does not have to cut that one at all. The order itself said so, for the square of this number is the number and 1 more:
 
 $$\varphi^2=\varphi+1.$$
 
@@ -48,9 +50,9 @@ That is two stones of $\varphi$ metres and one of one metre. In the same way it 
 | $\varphi^5$ | 5 | 3 |
 | $\varphi^6$ | 8 | 5 |
 
-Oliver ran his finger down the columns. There were the paths. So nothing gets more and more crooked here. All the crookedness is in the one stone, $\varphi$, and one only counts how often it is needed.
+Oliver ran his finger down the columns. There were the paths. All the crookedness is in the one stone, $\varphi$, and one only counts how often it is needed.
 
-It must go on like that. If a power needs, say, 8 stones of $\varphi$ metres and 5 of one metre, then multiplying by $\varphi$ turns the eight into eight squares, that is into 8 stones of $\varphi$ and 8 of one metre. The five turn into 5 stones of $\varphi$. Together that is $8+5=13$ and 8. So the new number in the first column is the sum of the old line, and the second column always follows one line behind the first.
+It must go on like that. If a power needs, say, 8 stones of $\varphi$ metres and 5 of one metre, then multiplying by $\varphi$ turns the eight into eight squares, that is into 8 stones of $\varphi$ and 8 of one metre. The five turn into 5 stones of $\varphi$. Together that is $8+5=13$ and 8. So the first number of the new line is the sum of the two old ones, $8+5$, and the second is the old first one, 8. The second column always follows one line behind the first.
 
 The first column, 1, 1, 2, 3, 5, 8, is the row of the **Fibonacci numbers** $F_n$, with $F_0=0$ and $F_1=1$. It is the row of the paths with one more 1 in front, so $p_n=F_{n+1}$. For each $n$ from 1 on, the table says
 
@@ -80,13 +82,13 @@ Take the second from the first. The 3 drops out, and $5(\varphi-\psi)$ is left. 
 
 $$F_n=\frac{\varphi^n-\psi^n}{\sqrt5}.$$
 
-![Figure 3. The two lines for the fifth power. What is the same in both drops out, and a whole number of times the root of 5 remains.](figs/03-en.svg)
+![Figure 3. The two lines for the fifth power. What is the same in both drops out, and a whole number of times the root of 5 remains. The boxes only count. They do not show how long a stone is, for $\psi$ is less than nothing.](figs/03-en.svg)
 
-That is why the formula full of roots gives whole numbers. There is no miracle in it and no rounding. The difference of the powers contains the root of 5 a whole number of times, and one divides by the root of 5. In the words of the painted stones, the amounts are $\frac1{\sqrt5}$ and $-\frac1{\sqrt5}$.
+That is why the formula full of roots gives whole numbers. The difference of the powers contains the root of 5 a whole number of times, and one divides by the root of 5. Up to here nothing has been rounded. In the words of the painted stones, the amounts are $\frac1{\sqrt5}$ and $-\frac1{\sqrt5}$.
 
 ## Seventeen
 
-The number $\psi$ lies between $-1$ and 0, so its powers come closer and closer to 0, and divided by $\sqrt5$ they are always less than a half away from it. If one leaves them out, one misses the right number by less than a half, and the nearest whole number is the right one.
+The number $\psi$ lies between $-1$ and 0, so its powers come closer and closer to 0. Divided by $\sqrt5$, the first of them is $-0{.}276$, and all later ones are smaller than that in size. If one leaves them out, one misses the right number by less than a half, and the nearest whole number is the right one.
 
 | $n$ | 1 | 2 | 3 | 4 | 5 | 6 |
 |---|---:|---:|---:|---:|---:|---:|
@@ -95,9 +97,9 @@ The number $\psi$ lies between $-1$ and 0, so its powers come closer and closer 
 
 ![Figure 4. How far the quotient lies from the Fibonacci number. It lies by turns below and above it, and it never leaves the band of a half.](figs/04-en.svg)
 
-Oliver was reconciled at once and wanted to calculate the hundred metres, with $1{.}618$ for $\varphi$. It went well for a long time. But for $n=17$ he got $1596{.}43$, and so 1596, and the rule says 1597. He had cut off the tail after three digits, and with each multiplication the small error had grown. For a hundred metres one would need more than twenty digits of $\varphi$. The formula explains the numbers, and it says how fast they grow. For counting them all exactly the stone cutter knew something better.
+Oliver was reconciled at once and wanted to calculate the hundred metres, with $1{.}618$ for $\varphi$. It went well for a long time. But for $n=17$ he got $1596{.}43$, and so 1596, and the rule says 1597. He had cut off the tail after three digits, and with each multiplication the small error had grown. For a hundred metres one would need more than twenty digits of $\varphi$. For an exact count the stone cutter knew something better.
 
-She cuts long pieces in the middle, she said. So look at the middle of a path of ten metres. Either there is a joint, and then there are any 5 metres before it and any 5 metres behind it, which makes $8\cdot8$ paths. Or a long stone lies across the middle, with 4 metres before it and 4 metres behind it, and that makes $5\cdot5$. Together it is $64+25=89$, the number from the first letter. For any two lengths $m$ and $n$ from two metres on,
+She cuts long pieces in the middle, she said. So look at the middle of a path of ten metres. Either there is a joint, and then there are any 5 metres before it and any 5 metres behind it, which makes $8\cdot8$ paths. Or a long stone lies across the middle, with 4 metres before it and 4 metres behind it, and that makes $5\cdot5$. Together it is $64+25=89$, the number from the first letter. The cut need not be in the middle. After $m$ metres of a path of $m+n$ metres there is again a joint or a long stone across. So for any two lengths from two metres on,
 
 $$p_{m+n}=p_m\,p_n+p_{m-1}\,p_{n-1}.$$
 
@@ -110,15 +112,16 @@ The rule gave them $p_{10}$ to $p_{13}$, which are 89, 144, 233 and 377. From th
 | 23 | $144\cdot233+89\cdot144$ | 46 368 |
 | 24 | $233\cdot233+144\cdot144$ | 75 025 |
 | 25 | $233\cdot377+144\cdot233$ | 121 393 |
-| 49 | 24 and 25 | 12 586 269 025 |
-| 50 | 25 and 25 | 20 365 011 074 |
-| 100 | 50 and 50 | 573 147 844 013 817 084 101 |
 
-There are twenty-one digits, and all of them are right. Alice wrote them in the box of City Hall, which was still very small. The last nine went on the back.
+Three more cuts were enough: 49 metres into 24 and 25, then 50 into 25 and 25, and 100 into 50 and 50.
+
+$$\begin{aligned}p_{49}&=p_{24}\,p_{25}+p_{23}\,p_{24}\\&=75\,025\cdot121\,393+46\,368\cdot75\,025\\&=12\,586\,269\,025\\[4pt]p_{50}&=p_{25}\,p_{25}+p_{24}\,p_{24}\\&=121\,393^2+75\,025^2\\&=20\,365\,011\,074\\[4pt]p_{100}&=p_{50}\,p_{50}+p_{49}\,p_{49}\\&=20\,365\,011\,074^2+12\,586\,269\,025^2\\&=573\,147\,844\,013\,817\,084\,101\end{aligned}$$
+
+The last number has twenty-one digits, and all of them are right. Alice wrote them in the box of City Hall, which was still very small. The last nine went on the back.
 
 ## The road so far
 
-![Figure 6. From an order with a root to a whole number.](figs/06-en.svg)
+![Figure 6. From an order for $x$ metres to a whole number.](figs/06-en.svg)
 
 ::: {.verse}
 **Two Crooked Numbers**
@@ -130,13 +133,13 @@ There are twenty-one digits, and all of them are right. Alice wrote them in the 
 
 | So count how often each is used:
 |     As often here as there.
-| Take line from line, and what remains
-|     Is roots of five to share.
+| Take line from line, and all the ones
+|     Have vanished from the pair.
 
-| Divide by one. The root is gone,
-|     And whole the numbers stand:
-| As many paths as anyone
-|     Has ever laid by hand.
+| Now only roots of five remain,
+|     A whole amount, no less.
+| Divide them out, and you have all
+|     The paths, without a guess.
 :::
 
 The stone cutter took her empty box home. In the last lines, Oliver had noticed, they had almost only multiplied numbers by themselves. That had been fast. What happens if a rule does nothing else, and each new number is the old one times itself?
@@ -149,7 +152,7 @@ The stone cutter took her empty box home. In the last lines, Oliver had noticed,
 >
 > The last line is **Binet's formula**. $F_n$ is the whole number nearest to $\varphi^n:\sqrt5$. The number of paths of $n$ metres is $p_n=F_{n+1}$.
 
-The three dots behind $1{.}61803$ mean that the digits go on without end. In the first line of formulas $F_n$ and $F_{n-1}$ are whole numbers. All that is not whole is in $\varphi$ and $\psi$.
+A number whose digits go on without end and without a pattern that repeats is called **irrational**. The three dots behind $1{.}61803$ stand for such a tail. In the first line of formulas $F_n$ and $F_{n-1}$ are whole numbers. All that is not whole is in $\varphi$ and $\psi$.
 
 ## Alice's notebook
 
