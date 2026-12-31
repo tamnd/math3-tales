@@ -1,7 +1,7 @@
 ---
 title: Không có gì, và cái kế tiếp
 form: 2
-quote: "Tôi đã giao đúng hẹn một thùng không có gì bên trong, không sứt mẻ, và tôi cần một chữ ký."
+quote: "Tôi đã giao đúng hẹn một chiếc hộp không có gì bên trong, không sứt mẻ, và tôi cần một chữ ký."
 by: "Bác đánh xe, trước cổng của bãi đất trống"
 ---
 
