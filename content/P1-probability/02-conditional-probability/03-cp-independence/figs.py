@@ -1,87 +1,142 @@
-"""The pictures of P1 2.3: the cat and the evening book, the two squares, the two coins with the cup, and the play."""
-import math
+"""The pictures of P1 2.3: a book of a hundred evenings, two squares, two coins and three lamps. All numbers come from sums.py."""
+from kit import cat as cat_glyph
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import COINS, EVENTS, SUMMER, WINTER, cat, lamp, lamp_if
 
-from kit import BLUE, GOLD, INK, RED, SKIN, WOOD, cat, line, person, save, text
-
-GREY, LAMP, FOG = '#8b8f98', '#f5cf5b', '#d9dbe0'
-YELLOW, TOWN, VIOLET = '#f2c230', '#5b86b8', '#7c3aed'
-
-
-def fog(x, y, w, h, o=.8):
-    return ''.join(f'<ellipse cx="{x+u*w:.1f}" cy="{y+v*h:.1f}" rx="{r*w:.1f}" ry="{.32*h:.1f}" fill="{FOG}" opacity="{o}"/>'
-                   for u, v, r in ((.12, .5, .2), (.36, .32, .24), (.62, .6, .28), (.88, .4, .2), (.3, .75, .3), (.75, .8, .3)))
-
-
-def bodmur(x, y, s=1.0, look=1, arm=-60):
-    """The keeper of the hotel: tall, thin and sad, in a dark green tail coat, with his hair combed flat."""
-    a = math.radians(arm); ax, ay, k = 5 + 46 * math.cos(a), -128 - 46 * math.sin(a), '#24483c'
-    return (f'<g transform="translate({x} {y}) scale({s*look} {s})"><path d="M-5 -52 V-3 H2 M5 -52 V-3 H12" fill="none" stroke="#26262b" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>'
-            f'<path d="M-8 -134 H7 L9 -62 H2 L-6 -34 L-15 -36 L-11 -70 Z" fill="{k}" stroke="{k}" stroke-width="5" stroke-linejoin="round"/><path d="M4 -136 H9 L7 -108 Z" fill="#fff"/><path d="M4 -133 l7 5 v-6 l-7 4 Z" fill="{RED}"/>'
-            f'<line x1="3" y1="-128" x2="{ax:.1f}" y2="{ay:.1f}" stroke="#fff" stroke-width="10" stroke-linecap="round"/><line x1="3" y1="-128" x2="{ax:.1f}" y2="{ay:.1f}" stroke="{k}" stroke-width="7.4" stroke-linecap="round"/><circle cx="{ax:.1f}" cy="{ay:.1f}" r="4.6" fill="{SKIN}"/>'
-            f'<ellipse cy="-156" rx="12.5" ry="18" fill="{SKIN}"/><path d="M-13 -150 C-16 -180 10 -182 12 -164 C4 -168 -4 -168 -8 -162 C-9 -156 -10 -152 -13 -150 Z" fill="#26211f"/>'
-            f'<circle cx="3" cy="-156" r="1.6" fill="{INK}"/><circle cx="9" cy="-156" r="1.6" fill="{INK}"/><path d="M0 -161 l5 -2 M8 -163 l4 2 M3 -145 q4 -4 8 0" fill="none" stroke="{INK}" stroke-width="1.4" stroke-linecap="round"/></g>')
-
-
-def lantern(x, y, s=1.0, lit=True):
-    """The old kitchen lantern from the cellar; it hangs at (x, y)."""
-    g = f'<circle cy="30" r="34" fill="{LAMP}" opacity=".3"/>' if lit else ''
-    return (f'<g transform="translate({x} {y}) scale({s})">{g}<path d="M-9 12 C-9 -4 9 -4 9 12" fill="none" stroke="{INK}" stroke-width="2"/><rect x="-12" y="12" width="24" height="32" rx="3" fill="{LAMP if lit else GREY}" stroke="{INK}" stroke-width="2"/>'
-            f'<path d="M-15 12 H15 M-15 44 H15 M-4 12 V44 M4 12 V44" stroke="{INK}" stroke-width="2"/></g>')
+GOLD, NIGHT = '#f7d774', '#4a5568'
+TEXT = {
+    'en': dict(
+        cat='with the cat: 30 pages', nocat='without her: 70 pages', on='lamp on', off='lamp off', count='{} of {}', summer='summer', winter='winter', c='cat: 0.3', n='no cat: 0.7',
+        rows=[('the lamp is on', 'news: the cat is there'), ('the lamp is on', 'news: no cat'), ('the lamp is off', 'news: the lamp is on')], before='before', after='after',
+        events=dict(alice='Alice has heads', oliver='Oliver has heads', agree='they agree'), h='H', t='T', each='any two of them: 1/4', all='all three: also 1/4, and not 1/8', heads='H: heads, T: tails',
+        own='a pipe for each lamp', one='one pipe for all', out='all out: 0.001', out1='all out: 0.1', tap='tap',
+        road=[('A book', 'four fields, 100 evenings'), ('Empty news', '18 of 30 is 60 of 100'), ('The product rule', 'no division needed'), ('Exclude each other', 'not independent at all'), ('Pairs', 'are not enough for three'), ('One pipe', 'why may I multiply?')],
+        titles=['A hundred small windows. In the upper thirty, eighteen are light. In the lower seventy, forty-two are light', 'Two squares with a cat column of width 0.3. In summer the lamp is on up to the height 0.6 in both columns. In winter up to 0.93 and 0.46',
+                'Three pairs of bars. The first two pairs stay at 0.6. The third one falls from 0.4 to 0', 'Three squares with the four cases of two coins. Each event covers two fields, and all three cover the field with two heads',
+                'Left three lamps that hang on three pipes. Right three lamps that hang on one pipe with one tap', 'Six steps: a book, empty news, the product rule, exclude each other, pairs, one pipe']),
+    'vi': dict(
+        cat='có mèo: 30 trang', nocat='vắng mèo: 70 trang', on='đèn sáng', off='đèn tắt', count='{} trên {}', summer='mùa hè', winter='mùa đông', c='có mèo: 0,3', n='vắng mèo: 0,7',
+        rows=[('đèn sáng', 'tin: có mèo'), ('đèn sáng', 'tin: vắng mèo'), ('đèn tắt', 'tin: đèn sáng')], before='trước', after='sau',
+        events=dict(alice='Alice ngửa', oliver='Oliver ngửa', agree='giống nhau'), h='N', t='S', each='hai biến cố bất kỳ: 1/4', all='cả ba: cũng 1/4, không phải 1/8', heads='N: ngửa, S: sấp',
+        own='mỗi ngọn một ống', one='chung một ống', out='cả ba tắt: 0,001', out1='cả ba tắt: 0,1', tap='vòi',
+        road=[('Cuốn sổ', 'bốn ô, 100 tối'), ('Tin rỗng', '18 trên 30, 60 trên 100'), ('Quy tắc tích', 'không cần chia'), ('Xung khắc', 'là phụ thuộc rất mạnh'), ('Từng đôi một', 'chưa đủ cho ba'), ('Chung một ống', 'sao lại được nhân?')],
+        titles=['Một trăm ô cửa nhỏ. Trong ba mươi ô bên trên có mười tám ô sáng. Trong bảy mươi ô bên dưới có bốn mươi hai ô sáng', 'Hai hình vuông có cột con mèo rộng 0,3. Mùa hè, đèn sáng đến độ cao 0,6 ở cả hai cột. Mùa đông, đến 0,93 và 0,46',
+                'Ba cặp thanh. Hai cặp đầu vẫn ở 0,6. Cặp thứ ba rơi từ 0,4 xuống 0', 'Ba hình vuông gồm bốn trường hợp của hai đồng xu. Mỗi biến cố phủ hai ô, và cả ba cùng phủ ô có hai mặt ngửa',
+                'Bên trái, ba ngọn đèn treo trên ba ống. Bên phải, ba ngọn đèn treo trên một ống có một cái vòi', 'Sáu bước: cuốn sổ, tin rỗng, quy tắc tích, xung khắc, từng đôi một, chung một ống']),
+}
 
 
-def coin(x, y, heads, r=17):
-    """A coin: a crown for heads, a wave for tails."""
-    m = f'<path d="M-8 5 L-9 -6 L-4 -1 L0 -8 L4 -1 L9 -6 L8 5 Z" fill="{INK}"/>' if heads else f'<path d="M-10 -2 q5 -6 10 0 t10 0 M-10 5 q5 -6 10 0 t10 0" fill="none" stroke="{INK}" stroke-width="2"/>'
-    return f'<g transform="translate({x} {y})"><circle r="{r}" fill="{GOLD if heads else "#c9ccd2"}" stroke="{INK}" stroke-width="2"/>{m}</g>'
+def pages(t, num):
+    s = Sheet(700, 416)
+    for y, c, name in ((36, 1, t['cat']), (180, 0, t['nocat'])):
+        s.text(20, y - 14, name, at='start', bold=True)
+        on, both_ = SUMMER[c, 1], SUMMER[c, 1] + SUMMER[c, 0]
+        rows = both_ // 10
+        for i in range(both_):
+            row, col = i % rows, i // rows
+            x, y1 = 20 + 30 * col, y + 32 * row
+            s.rect(x, y1, 25, 27, GOLD if i < on else NIGHT, INK, 1, 3)
+        s.text(342, y + 16 * rows + 3, t['on'] + ': ' + t['count'].format(on, both_), at='start', bold=True)
+    s.add(cat_glyph(630, 134, 1.3, INK, -1))
+    return s
 
 
-def cup(x, y, ring, s=1.0):
-    k = f'<path d="M-19 -13 H19" stroke="{BLUE}" stroke-width="7"/>' if ring else ''
-    return f'<g transform="translate({x} {y}) scale({s})">{k}<path d="M-20 -22 H20 C20 6 13 18 0 18 C-13 18 -20 6 -20 -22 Z" fill="{"none" if ring else "#fff"}" stroke="{INK}" stroke-width="2.2"/><path d="M20 -14 C34 -16 30 6 15 6" fill="none" stroke="{INK}" stroke-width="2.6"/></g>'
+def squares(t, num):
+    s = Sheet(700, 344)
+    w = 250
+    for x0, book, name in ((70, SUMMER, t['summer']), (400, WINTER, t['winter'])):
+        s.text(x0 + w * .65, 28, name, bold=True)
+        a = w * float(cat(book))
+        for x, wide, c in ((x0, a, 1), (x0 + a, w - a, 0)):
+            h = w * float(lamp_if(book, c))
+            s.rect(x, 42, wide, w - h, NIGHT, INK, 1.5)
+            s.rect(x, 42 + w - h, wide, h, GOLD, INK, 1.5)
+            s.text(x + wide / 2, 42 + w - h / 2 + 6, num(book[c, 1] / 100, 2), bold=True)
+            if w - h > 24:
+                s.text(x + wide / 2, 42 + (w - h) / 2 + 6, num(book[c, 0] / 100, 2), '#fff', bold=True)
+            else:
+                s.text(x + wide / 2, 34, num(book[c, 0] / 100, 2), bold=True)
+        s.text(x0 + a / 2 - 6, 314, t['c'], size=14)
+        s.text(x0 + a + (w - a) / 2 + 6, 314, t['n'], size=14)
+    s.size(56, 42 + w * .4, 56, 42 + w)
+    s.text(42, 42 + w * .7 + 5, num(.6), at='end', size=15)
+    s.rect(210, 326, 16, 14, GOLD, INK, 1)
+    s.text(234, 339, t['on'], at='start', size=15)
+    s.rect(380, 326, 16, 14, NIGHT, INK, 1)
+    s.text(404, 339, t['off'], at='start', size=15)
+    return s
 
 
-def mosaic(x, y, s, a, l, r, c, d, e, g):
-    """A square: the left part of width a is filled up to l, the right part up to r."""
-    w = s * a
-    return [f'<rect x="{x}" y="{y}" width="{w:.1f}" height="{s}" fill="{d}"/><rect x="{x+w:.1f}" y="{y}" width="{s-w:.1f}" height="{s}" fill="{g}"/>',
-            f'<rect x="{x}" y="{y+s*(1-l):.1f}" width="{w:.1f}" height="{s*l:.1f}" fill="{c}"/><rect x="{x+w:.1f}" y="{y+s*(1-r):.1f}" width="{s-w:.1f}" height="{s*r:.1f}" fill="{e}"/>',
-            f'<rect x="{x}" y="{y}" width="{s}" height="{s}" fill="none" stroke="{INK}" stroke-width="2.4"/>', line(x + w, y, x + w, y + s, INK, 2.4)]
+def news(t, num):
+    s = Sheet(700, 288)
+    x0, w = 250, 380
+    values = ((lamp(SUMMER), lamp_if(SUMMER, 1)), (lamp(SUMMER), lamp_if(SUMMER, 0)), (1 - lamp(SUMMER), 0))
+    s.line(x0, 14, x0, 244, GREY, 1.5)
+    for i, ((what, told), (a, b)) in enumerate(zip(t['rows'], values, strict=True)):
+        y = 22 + 78 * i
+        s.text(236, y + 20, what, at='end', bold=True)
+        s.text(236, y + 44, told, at='end', size=15)
+        s.bar(x0, y, w * a, 22, '#b5b5b5')
+        s.text(x0 + w * float(a) + 10, y + 17, num(float(a)), at='start')
+        if b:
+            s.bar(x0, y + 28, w * b, 26, ORANGE)
+        s.text(x0 + w * float(b) + 10, y + 47, num(float(b)), at='start', bold=True)
+    s.rect(280, 262, 20, 14, '#b5b5b5')
+    s.text(308, 275, t['before'], at='start', size=15)
+    s.rect(420, 262, 20, 14, ORANGE)
+    s.text(448, 275, t['after'], at='start', size=15)
+    return s
 
 
-# ---- 1: the accused
-b = ['<rect width="720" height="360" fill="#e6e9ea"/>', f'<rect x="0" y="16" width="226" height="262" fill="#efe6d2" stroke="{INK}" stroke-width="2"/>', f'<rect x="28" y="106" width="78" height="172" fill="{WOOD}" stroke="{INK}" stroke-width="2"/>', f'<circle cx="94" cy="198" r="4" fill="{GOLD}"/>',
-     f'<rect x="20" y="44" width="186" height="38" rx="3" fill="#fff" stroke="{WOOD}" stroke-width="4"/>', text(113, 69, 'Welcome, probably.', 17, INK), fog(340, 0, 400, 130, .9)]
-b += [f'<path d="M226 58 H262" stroke="{INK}" stroke-width="4"/>', lantern(260, 60, 1.05)]
-b += ['<rect y="278" width="720" height="82" fill="#c9c3b4"/>', line(0, 278, 720, 278, INK, 1.6)]
-b += [f'<rect x="226" y="176" width="252" height="104" fill="#b8a98f" stroke="{INK}" stroke-width="2"/><rect x="218" y="166" width="268" height="12" fill="#d8ccb4" stroke="{INK}" stroke-width="2"/>'] + [f'<path d="M226 {y} H478" stroke="{INK}" stroke-width="1" opacity=".5"/>' for y in (202, 228, 254)] + [line(u, y, u, y + 26, INK, 1) for y, us in ((176, (270, 350, 430)), (202, (310, 390)), (228, (270, 350, 430)), (254, (310, 390))) for u in us]
-b += [cat(330, 166, .95, look=-1), bodmur(560, 346, 1.0, -1, 14), person('alice', 432, 350, 1.1, 1, 34), person(('magnus', dict(coat='#6d5b45', hair='#5b4a3a', h=138)), 660, 350, 1.0, -1, 10)]
-b += [f'<g transform="translate(494 224) rotate(-4)"><path d="M-40 -26 H0 V28 H-40 Z M0 -26 H40 V28 H0 Z" fill="#fff" stroke="{INK}" stroke-width="2"/>' + ''.join(line(u, v, u + 26, v, GREY, 1.6) for u in (-33, 7) for v in (-16, -7, 2, 11, 20)) + '</g>']
-save('3-cat.svg', 720, 360, b, 'A cat sits on the wall under a lantern, and three people look into a large book')
+def coins(t, num):
+    s = Sheet(700, 300)
+    w = 82
+    for k, (name, event) in enumerate(EVENTS.items()):
+        x0 = 28 + 232 * k
+        s.text(x0 + w, 30, t['events'][name], bold=True)
+        for i, c in enumerate(COINS):
+            row, col = divmod(i, 2)
+            x, y = x0 + (w + 6) * col, 46 + (w + 6) * row
+            s.rect(x, y, w, w, '#fbe3cc' if c in event else PALE, ORANGE if c == 'HH' else GREY, 3.5 if c == 'HH' else 1.2, 8)
+            for j, side in enumerate(c):
+                s.dot(x + 24 + 34 * j, y + 42, (BLUE if side == 'H' else '#767676'), 14, t['h'] if side == 'H' else t['t'])
+    s.text(350, 252, t['each'] + '. ' + t['all'][0].upper() + t['all'][1:], bold=True)
+    s.text(350, 284, t['heads'], size=15)
+    return s
 
-# ---- 2: a cross and a step
-b, S = ['<rect width="720" height="330" fill="#faf8f3"/>'], 230
-b += mosaic(96, 34, S, .45, .2, .2, '#5b5e68', '#e9c95a', '#8a8d96', '#f7e7a8') + mosaic(430, 34, S, .8, 1, 0, YELLOW, '#fae9ac', YELLOW, '#cfdeec')
-b += [cat(96 + S * .225, 314, .56), text(96 + S * .725, 306, '55', 17, GREY), text(96 + S * .225 + 34, 306, '45', 17), text(84, 34 + S * .9 + 6, '20', 17, INK, 'end'), text(84, 34 + S * .4 + 6, '80', 17, INK, 'end')]
-b += [text(96 + S * .225, 34 + S * .9 + 6, '9', 18, '#fff'), text(96 + S * .725, 34 + S * .9 + 6, '11', 18, '#fff'), text(96 + S * .225, 34 + S * .4 + 6, '36', 18), text(96 + S * .725, 34 + S * .4 + 6, '44', 18)]
-b += [text(430 + S * .4, 34 + S * .5 + 6, '40', 22), text(430 + S * .9, 34 + S * .5 + 6, '10', 22), line(430, 34 + S * .2, 430 + S, 34 + S * .2, RED, 2.6, 'stroke-dasharray="8 6"'), text(430 + S + 10, 34 + S * .2 + 6, '4/5', 17, RED, 'start')]
-b += [line(96, 34 + S * .8, 96 + S, 34 + S * .8, INK, 2.4), text(430 + S * .4, 306, '40', 17), text(430 + S * .9, 306, '10', 17)]
-save('3-cross.svg', 720, 330, b, 'Two squares; in the left one the lines meet in a cross, in the right one the first part is full and the second part is empty')
 
-# ---- 3: two coins and the ring
-b = ['<rect width="720" height="330" fill="#faf8f3"/>']
-for i, (p, c) in enumerate(((1, 1), (1, 0), (0, 1), (0, 0))):
-    y = 44 + 62 * i
-    b += [f'<rect x="60" y="{y-27}" width="270" height="54" rx="5" fill="{"#e2ebf5" if p == c else "#fff"}" stroke="{GREY}" stroke-width="1.4"/>', coin(110, y, p), coin(195, y, c), cup(280, y + 2, p == c, .9)]
-b += [line(152, 14, 152, 260, GREY, 1.2, 'stroke-dasharray="4 4"'), line(238, 14, 238, 260, GREY, 1.2, 'stroke-dasharray="4 4"')]
-for i, (u, v) in enumerate(((0, 1), (0, 2), (1, 2))):
-    y = 58 + 92 * i
-    m = (lambda x, y: coin(x, y, 1), lambda x, y: coin(x, y, 1), lambda x, y: cup(x, y + 2, True, .9))
-    b += [m[u](420, y), m[v](486, y), text(556, y + 6, '1/4 = 1/2 · 1/2', 17, INK, 'start')]
-b += [text(195, 304, '1/4', 20, RED), text(556, 304, '1/8', 20, RED, 'start'), f'<path d="M372 288 L392 308 M392 288 L372 308" stroke="{RED}" stroke-width="3"/>']
-save('3-cup.svg', 720, 330, b, 'Four rows with two coins and a cup; the cup has a blue ring if the coins show the same')
+def stairs(t, num):
+    s = Sheet(700, 270)
 
-# ---- the still picture of the play
-b = ['<rect width="640" height="290" fill="#faf8f3"/>', *mosaic(60, 22, 220, .45, 14 / 45, 6 / 55, '#5b5e68', '#e9c95a', '#8a8d96', '#f7e7a8')]
-b += [line(60, 22 + 220 * (1 - 14 / 45), 159, 22 + 220 * (1 - 14 / 45), RED, 4), line(159, 22 + 220 * (1 - 6 / 55), 280, 22 + 220 * (1 - 6 / 55), RED, 4), cat(110, 284, .5)]
-b += [lantern(400, 60, 1.6, False), cat(520, 160, 1.3), text(460, 236, '14', 44, VIOLET)]
-save('play-still.svg', 640, 290, b, 'A square with two pieces of a line at different heights, a dark lantern, a cat, and the number fourteen')
+    def light(x, y, on=True):
+        s.path(f'M{x - 13} {y + 34}L{x - 18} {y + 8}H{x + 18}L{x + 13} {y + 34}z', GOLD if on else NIGHT, INK, 1.8)
+        s.path(f'M{x - 20} {y + 8}L{x} {y - 6}L{x + 20} {y + 8}z', INK)
+    for x0, name, chance, joined in ((30, t['own'], t['out'], False), (370, t['one'], t['out1'], True)):
+        s.rect(x0, 44, 300, 176, SAND, GREY, 1.2, 10)
+        s.text(x0 + 150, 28, name, bold=True)
+        if joined:
+            s.line(x0 + 14, 74, x0 + 250, 74, GREY, 6)
+            s.line(x0 + 36, 60, x0 + 36, 74, INK, 5)
+            s.line(x0 + 26, 60, x0 + 46, 60, INK, 5)
+            s.text(x0 + 56, 64, t['tap'], at='start', size=14)
+        for i in range(3):
+            x, y = x0 + 90 + 80 * i - (0 if joined else 40), 112 + 24 * i
+            if joined:
+                s.line(x, 74, x, y - 4, GREY, 5)
+            else:
+                s.line(x, 60, x, y - 4, GREY, 5)
+                s.line(x - 9, 60, x + 9, 60, INK, 5)
+            light(x, y, not joined)
+        s.text(x0 + 150, 250, chance, bold=True)
+    return s
+
+
+def draw(lang, t, num):
+    made = [f(t, num) for f in (pages, squares, news, coins, stairs)]
+    s = Sheet(700, 204)
+    s.road(t['road'])
+    for n, (page, title) in enumerate(zip([*made, s], t['titles'], strict=True), 1):
+        page.save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)

@@ -210,7 +210,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | --- | --- | --- | --- |
 | 13.1 | Six Exams, Few Mornings | Sáu môn thi, ít buổi sáng | Two exams with a common pupil need two mornings. How few are enough? Four, and Alice can show it |
 | 13.2 | The First Free Bucket | Thùng sơn đầu tiên còn dùng được | Oliver paints island by island and takes the first colour that fits. It works, but the order decides the bill |
-| 13.3 | Red and White, or Not at All | Đỏ trắng, hoặc không xong | On an odd ring the last island stands between a red one and a white one |
+| 13.3 | Red and White, or Not at All | Đỏ trắng, hay là chịu | On an odd ring the last island stands between a red one and a white one |
 | 13.4 | One Colour Saved | Bớt được một màu | They can always save one bucket, but not for an odd ring and not if all are joined to all |
 | 13.5 | Islands Minus Bridges Plus Waters | Đảo trừ cầu cộng vùng nước | 20 minus 30 plus 12. The painter does it for each map in one piece, and the answer is always two |
 | 13.6 | Three Houses and Three Wells | Ba ngôi nhà, ba cái giếng | Nine paths, and none may cross another. They try it all evening, and then they count |
