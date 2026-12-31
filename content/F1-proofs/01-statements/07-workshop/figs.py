@@ -7,10 +7,10 @@ from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
 TEXT = {
     "en": dict(titles=["Four tickets on the bench: rain, sun, flooded, dry", "A strip of paper with eight fields, seven of them crossed out", "Alice in the corridor of the train, before a row of doors"],
                tickets=["rain", "sun", "flooded", "dry"], back="on the back: ?", sign="If it rains, the left road is flooded.", letters="TF",
-               folds=["fold 1", "fold 2", "fold 3"], stays="stays", key=["1:  t or p", "2:  if p then q", "3:  not q"], locked="locked", next="?"),
+               folds=["fold 1", "fold 2", "fold 3"], stays="stays", key=["1:  t or p", "2:  if p then q", "3:  not q"], next="?"),
     "vi": dict(titles=["Bốn tấm vé trên bàn thợ: mưa, nắng, ngập, khô", "Một dải giấy có tám ô, bảy ô đã bị gạch", "Alice trong hành lang trên tàu, trước một dãy cửa"],
                tickets=["mưa", "nắng", "ngập", "khô"], back="mặt sau: ?", sign="Nếu trời mưa thì đường bên trái ngập nước.", letters="ĐS",
-               folds=["gấp lần 1", "gấp lần 2", "gấp lần 3"], stays="còn lại", key=["1:  t hoặc p", "2:  nếu p thì q", "3:  không q"], locked="khóa", next="?"),
+               folds=["gấp lần 1", "gấp lần 2", "gấp lần 3"], stays="còn lại", key=["1:  t hoặc p", "2:  nếu p thì q", "3:  không q"], next="?"),
 }
 WATER, EARTH, WOOD, DARK = "#a9d0ea", "#e5cfa4", "#c9a36b", "#8a6236"
 
@@ -63,7 +63,8 @@ def strip(t, num):
         by = 1 if not (a or b) else 2 if b and not c else 3 if c else 0
         s.rect(x, y, w, 132, ORANGE if by else BLUE, INK, 1.5, opacity=.12 if by else .22)
         if by:
-            s.line(x + 6, y + 126, x + w - 6, y + 6, "#f0b98a", 3)
+            for a1, a2 in ((0, .33), (.67, 1)):
+                s.line(x + 6 + a1 * (w - 12), y + 126 - a1 * 120, x + 6 + a2 * (w - 12), y + 126 - a2 * 120, "#f0b98a", 3)
         for k, v in enumerate((a, b, c)):
             s.text(x + w / 2, y + 34 + k * 40, t["letters"][0 if v else 1], bold=True, size=19)
         if by:
@@ -101,8 +102,7 @@ def corridor(t, num):
         s.dot(x + 72, 102, "#f7e6b0", 6)
         s.text(x + 54, 56, num(i + 1), bold=True, size=18)
         s.line(x + 84, 190, x + 100, 190, INK, 4)
-        s.rect(x + 14, 160, 58, 24, "#fff", INK, 1, r=3)
-        s.text(x + 43, 177, t["locked"], size=14)
+
     s.add(person("alice", 528, 308, look=-1, arm=48))
     s.rect(0, 318, 700, 12, SAND, opacity=.35)
     return s
