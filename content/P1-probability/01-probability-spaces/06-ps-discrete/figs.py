@@ -1,79 +1,124 @@
-"""The pictures of P1 1.6: bags that are all alike, the jar after each key, and the same pound cut in two ways."""
-import math
+"""The six pictures of P1 1.6: equal weights, a slow strip, two boards, two orders, baskets."""
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import ORDER, basket, half, slow
 
-from kit import GOLD, INK, RED, WOOD, cat, line, person, save, text
-
-VIOLET, LIGHT, GREY, LAMP, SAND = '#7c3aed', '#c9b7ee', '#8b8f98', '#f5cf5b', '#e3c27a'
-
-
-def key(x, y, s=1.0, a=0, c=GOLD):
-    return f'<g transform="translate({x:.1f} {y:.1f}) rotate({a:.1f}) scale({s:.3f})"><circle cy="8" r="7" fill="none" stroke="{c}" stroke-width="3.6"/><path d="M0 15 V38 M0 36 H8 M0 29 H6" fill="none" stroke="{c}" stroke-width="3.6"/></g>'
-
-
-def bag(x, y, r, c=SAND):
-    """A paper bag that hangs at (x, y); its area is as r squared."""
-    return (f'<g transform="translate({x:.1f} {y:.1f}) scale({r/20:.3f})"><path d="M-5 0 C-6 6 -20 14 -19 28 C-18 42 18 42 19 28 C20 14 6 6 5 0 Z" fill="{c}" stroke="{INK}" stroke-width="1.8"/>'
-            f'<path d="M-9 -6 L-4 1 H4 L9 -6 L3 -4 L0 -8 L-3 -4 Z" fill="{c}" stroke="{INK}" stroke-width="1.6"/></g>')
-
-
-def jar(x, y, w, h, p):
-    """A glass jar with its foot at (x, y); p is the part that is full."""
-    f = (h - 8) * p
-    return (f'<rect x="{x-w/2+3:.1f}" y="{y-3-f:.1f}" width="{w-6}" height="{f:.1f}" fill="{SAND}"/>'
-            f'<path d="M{x-w/2} {y-h} V{y-8} Q{x-w/2} {y} {x-w/2+8} {y} H{x+w/2-8} Q{x+w/2} {y} {x+w/2} {y-8} V{y-h}" fill="#dcecf3" fill-opacity=".3" stroke="{INK}" stroke-width="2.4"/><path d="M{x-w/2-5} {y-h} H{x+w/2+5}" stroke="{INK}" stroke-width="4" stroke-linecap="round"/>')
-
-
-def chain(x, y0, y1, c='#4d5159'):
-    n = round((y1 - y0) / 13)
-    return ''.join(f'<ellipse cx="{x}" cy="{y0+(k+.5)*(y1-y0)/n:.1f}" rx="{5 if k % 2 else 2.4}" ry="8.4" fill="none" stroke="{c}" stroke-width="2.8"/>' for k in range(n))
-
-
-# ---- 1: all alike
-b = ['<rect width="720" height="380" fill="#6b4a38"/>', '<rect y="326" width="720" height="54" fill="#4c342a"/>', chain(360, 0, 40, '#c4c8cf')]
-b += [f'<rect x="16" y="40" width="720" height="52" fill="{WOOD}" stroke="{INK}" stroke-width="2"/>', f'<rect x="334" y="48" width="52" height="20" rx="3" fill="{LAMP}" stroke="{INK}" stroke-width="1.4"/>', text(360, 63, '1', 15)]
-x, w, k = 48, 56.0, 0
-while x < 716:
-    r = w / 56
-    b += [f'<circle cx="{x:.1f}" cy="80" r="{max(1.2, 3.4*r):.1f}" fill="{INK}"/>', key(x, 82, r)]
-    if k < 8: b += [bag(x, 82 + 47 * r, 13 * r)]
-    x += w; w *= .932; k += 1
-b += [f'<rect x="300" y="252" width="190" height="13" fill="{WOOD}" stroke="{INK}" stroke-width="2"/><rect x="314" y="265" width="162" height="80" fill="#8f6a48" stroke="{INK}" stroke-width="2"/>', jar(400, 252, 50, 70, .0)]
-b += [person('oliver', 268, 358, 1.25, 1, 40), person('alice', 120, 358, 1.25, 1, 62), cat(345, 252, .62)]
-b += [f'<path d="M590 224 V350 M590 292 H660 M656 292 V350" fill="none" stroke="{WOOD}" stroke-width="8"/>']
-b += [person(('edmund', dict(coat='#39424e', hair='#b9b5ab', legs='#39424e', h=142)), 622, 308, 1.1, -1), '<path d="M622 286 L588 290 L588 350 L576 350" fill="none" stroke="#2d2d33" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>']
-b += ['<g transform="translate(592 274)"><ellipse rx="25" ry="6" fill="#1f1f24"/><path d="M-16 0 C-16 -24 16 -24 16 0 Z" fill="#1f1f24"/></g>']
-save('6-alike.svg', 720, 380, b, 'A long board with keys hangs on a chain; the first eight keys have bags of the same size, the others have none, and the jar on the desk is empty')
-
-# ---- 2: what stays in the jar
-b = ['<rect width="720" height="352" fill="#faf8f3"/>', '<rect y="306" width="720" height="46" fill="#e4d9c4"/>']
-for k in range(5):
-    x = 66 + 130 * k
-    b += [jar(x, 306, 74, 158, 1 / (k + 1)), text(x, 336, ['1', '1/2', '1/3', '1/4', '1/5'][k], 21, VIOLET)]
-    if k < 4:
-        r = 40 * math.sqrt(1 / ((k + 1) * (k + 2)))
-        b += [line(x + 65, 24, x + 65, 34, INK, 3), key(x + 65, 32, .9), bag(x + 65, 78, r), text(x + 65, 78 + 2 * r + 24, ['1/2', '1/6', '1/12', '1/20'][k], 19)]
-b += [f'<rect x="24" y="10" width="672" height="16" fill="{WOOD}" stroke="{INK}" stroke-width="2"/>', cat(668, 306, .8, look=-1)]
-save('6-jar.svg', 720, 352, b, 'Five jars with one, a half, a third, a quarter and a fifth of the sand; between them hang bags with a half, a sixth, a twelfth and a twentieth')
+TEXT = {
+    'en': dict(
+        keys='keys', each='each 1/1000', none='each 0', pound='1 pound', nail='full at key 1000, too much at key 1001',
+        rest='rest', key='key', room='room', halves='halves', slow_='the slow board', from10='10 on', pounds='share of the pound',
+        old='order of the board', new='order of the floor', basket='basket {}', holds='holds {}',
+        road=[('One pound', 'all weights together'), ('Not alike', 'the nail or nothing'), ('Falling weights', 'halves, the slow board'), ('Any order', 'finite bunches'), ('Baskets', 'the third rule'), ('Weights say it all', 'on a list')],
+        titles=['A line rises evenly and goes above the height of one pound after 1000 keys. A second line stays at 0',
+                'A strip from 0 to 1 that is cut at 1/2, 2/3, 3/4 and 4/5. The rest is grey',
+                'Pairs of columns for the rooms 1 to 9 and one pair for all rooms from 10 on. There the slow board has 0.1 and the halves nearly nothing',
+                'Two strips with the same pieces for the keys 1 to 6. In the lower one the pieces 2 and 1, 4 and 3, 6 and 5 have changed places',
+                'Three baskets with the keys 1, 3, 5, 7, then 2, 6, 10, 14, then 4, 12, 20, 28',
+                'Six steps: one pound, not alike, falling weights, any order, baskets, weights say it all']),
+    'vi': dict(
+        keys='số chìa', each='mỗi chìa 1/1000', none='mỗi chìa 0', pound='1 cân', nail='chìa 1000 thì đầy, chìa 1001 thì quá',
+        rest='còn lại', key='chìa', room='phòng', halves='bảng chia đôi', slow_='bảng chậm', from10='từ 10', pounds='phần của một cân',
+        old='thứ tự trên bảng', new='thứ tự trên sàn', basket='giỏ {}', holds='giữ {}',
+        road=[('Một cân', 'gộp mọi phần nặng'), ('Không chia đều được', 'đinh bật, hoặc chỉ có 0'), ('Nhẹ dần', 'chia đôi, bảng chậm'), ('Thứ tự tùy ý', 'những nắm hữu hạn'), ('Những cái giỏ', 'điều luật thứ ba'), ('Biết hết', 'nhờ từng phần nặng')],
+        titles=['Một đường thẳng đi lên đều và vượt qua mức một cân sau 1000 chìa. Đường thứ hai nằm yên ở 0',
+                'Dải giấy từ 0 đến 1 bị cắt ở 1/2, 2/3, 3/4 và 4/5. Phần còn lại màu xám',
+                'Từng cặp cột cho các phòng 1 đến 9 và một cặp cho mọi phòng từ 10 trở đi. Ở đó bảng chậm có 0,1 còn bảng chia đôi gần như không có gì',
+                'Hai dải giấy có cùng các mảnh của chìa 1 đến 6. Ở dải dưới các mảnh 2 và 1, 4 và 3, 6 và 5 đổi chỗ',
+                'Ba cái giỏ đựng các chìa 1, 3, 5, 7, rồi 2, 6, 10, 14, rồi 4, 12, 20, 28',
+                'Sáu bước: một cân, không chia đều được, nhẹ dần, thứ tự nào cũng được, những cái giỏ, biết hết']),
+}
 
 
-# ---- 3: the same pound twice
-def strip(y, ends, h=62, x0=30, w=660):
-    b, a = [f'<rect x="{x0}" y="{y}" width="{w}" height="{h}" fill="#ece8df"/>'], 0
-    for n, e in enumerate(ends, 1):
-        b += [f'<rect x="{x0+w*a:.2f}" y="{y}" width="{max(w*(e-a), .3):.2f}" height="{h}" fill="{VIOLET if n % 2 else LIGHT}"/>']
-        if w * (e - a) > 15: b += [text(x0 + w * (a + e) / 2, y + h / 2 + 7, n, 20 if w * (e - a) > 30 else 13, '#fff' if n % 2 else INK)]
-        a = e
-    return b + [f'<rect x="{x0}" y="{y}" width="{w}" height="{h}" fill="none" stroke="{INK}" stroke-width="2"/>']
+def alike(s, t, _):
+    x0, y0, h, w = 90, 226, 160, 400
+    s.line(x0, y0, 640, y0, INK, 2)
+    s.line(x0, y0, x0, 24, INK, 2)
+    s.line(x0, y0 - h, 640, y0 - h, INK, 2, '6 5')
+    s.text(x0 - 12, y0 - h + 5, t['pound'], at='end', size=15)
+    s.text(x0 - 12, y0 + 5, '0', at='end')
+    for n in (250, 500, 750, 1000):
+        x = x0 + w * n / 1000
+        s.line(x, y0 - 4, x, y0 + 4, INK, 1.5)
+        s.text(x, y0 + 22, n, size=15)
+    s.text(620, y0 + 22, t['keys'], size=15)
+    s.line(x0, y0, x0 + w * 1.2, y0 - h * 1.2, ORANGE, 3)
+    s.dot(x0 + w, y0 - h, ORANGE)
+    s.text(x0 + w * .5, y0 - h * .5 - 14, t['each'], ORANGE, at='end', bold=True)
+    s.text(x0 + w - 10, y0 - h - 14, t['nail'], at='end', size=15)
+    s.line(x0, y0 - 3, 640, y0 - 3, BLUE, 4)
+    s.text(620, y0 - 16, t['none'], BLUE, at='end', bold=True)
 
 
-b = ['<rect width="720" height="300" fill="#faf8f3"/>'] + strip(44, [1 - .5**n for n in range(1, 25)]) + strip(186, [1 - 1 / (n + 1) for n in range(1, 60)])
-for y, e in ((44, 1 - .5**9), (186, .9)):
-    x = 30 + 660 * e
-    b += [f'<path d="M{x:.1f} {y+70} V{y+80} H690 V{y+70}" fill="none" stroke="{RED}" stroke-width="2.4"/>', text((x + 690) / 2, y + 98, '10, 11, 12 ...', 14, RED, 'middle' if e < .95 else 'end')]
-save('6-two.svg', 720, 300, b, 'Two strips of the same length: the upper one is cut in halves again and again, the lower one into a half, a sixth, a twelfth and so on; the far rooms have a tenth below and almost nothing above')
+def strip(s, t, _):
+    x0, w = 30, 640
+    for n in range(1, 5):
+        a, b = 1 - 1 / n, 1 - 1 / (n + 1)
+        s.rect(x0 + w * a, 40, w * (b - a), 54, BLUE if n % 2 else ORANGE, '#fff', 2, opacity=.5)
+        s.text(x0 + w * (a + b) / 2, 72, f'1/{n * (n + 1)}', size=16 if n < 4 else 14, bold=n < 4)
+        s.text(x0 + w * (a + b) / 2, 30, n, GREY, size=15)
+        s.line(x0 + w * b, 94, x0 + w * b, 104, INK, 1.5)
+        s.text(x0 + w * b, 122, f'{n}/{n + 1}', size=16 if n < 3 else 14)
+    s.rect(x0 + w * 4 / 5, 40, w / 5, 54, SAND, GREY)
+    s.text(x0 + w * 9 / 10, 72, f'{t["rest"]} 1/5', GREY, size=15)
+    s.text(x0, 122, '0')
+    s.text(x0 + w, 122, '1')
+    s.text(x0 + 4, 30, t['key'], GREY, at='start', size=15)
 
-# ---- the still picture of the play
-b = ['<rect width="640" height="290" fill="#faf8f3"/>', chain(320, 0, 34), f'<rect x="40" y="34" width="560" height="34" fill="{WOOD}" stroke="{INK}" stroke-width="2"/>']
-b += [f'<circle cx="{80+68*k}" cy="58" r="4" fill="{INK}"/>' + bag(80 + 68 * k, 68, 46 * math.sqrt(.5 / 3**k)) for k in range(8)]
-b += [f'<rect x="60" y="216" width="440" height="30" fill="#f4f5f7" stroke="{INK}" stroke-width="1.6"/><rect x="60" y="216" width="330" height="30" fill="{SAND}" stroke="{INK}" stroke-width="1.6"/><path d="M500 202 V260" stroke="{RED}" stroke-width="3.4"/>', text(500, 280, '1', 18, RED), text(225, 238, '3/4', 18), cat(570, 262, .9, look=-1)]
-save('play-still.svg', 640, 290, b, 'A board on a chain with bags that get smaller, and below it a strip of sand that is three quarters full')
+
+def two(s, t, num):
+    x0, y0, h = 80, 240, 400
+    s.line(x0, y0, 670, y0, INK, 2)
+    for v in (.1, .2, .3, .4, .5):
+        s.line(x0, y0 - h * v, 670, y0 - h * v, PALE, 1.5)
+        s.text(x0 - 10, y0 - h * v + 5, num(v), at='end', size=14)
+    for n in range(1, 11):
+        x = x0 + 14 + (n - 1) * 56 + (20 if n == 10 else 0)
+        a, b = (float(half(n)), float(slow(n))) if n < 10 else (1 / 512, 1 / 10)
+        s.rect(x, y0 - h * a, 20, h * a, BLUE, opacity=.6)
+        s.rect(x + 22, y0 - h * b, 20, h * b, ORANGE, opacity=.7)
+        s.text(x + 21, y0 + 22, n if n < 10 else t['from10'], size=15, bold=n == 10)
+    s.text(x0 - 10, y0 + 22, t['room'], at='end', size=15)
+    s.rect(360, 48, 18, 18, BLUE, opacity=.6)
+    s.text(388, 63, t['halves'], at='start')
+    s.rect(360, 80, 18, 18, ORANGE, opacity=.7)
+    s.text(388, 95, t['slow_'], at='start')
+
+
+def orders(s, t, _):
+    x0, w = 40, 620
+    for y, order, name in ((36, sorted(ORDER[:6]), t['old']), (122, ORDER[:6], t['new'])):
+        s.text(x0, y - 10, name, at='start', bold=True, size=15)
+        x = x0
+        for n in order:
+            p = w * float(half(n))
+            s.rect(x, y, p, 46, BLUE if n % 2 else ORANGE, '#fff', 1.5, opacity=.5)
+            if n < 6:
+                s.text(x + p / 2, y + 29, n, size=16 if n < 5 else 14, bold=True)
+            x += p
+        s.rect(x, y, x0 + w - x, 46, '#fff', GREY)
+        s.line(x0 + w, y - 8, x0 + w, y + 54, INK, 2)
+        s.text(x0 + w, y - 12, '1', size=15)
+
+
+def baskets(s, t, _):
+    for k, share in ((1, '2/3'), (2, '4/15'), (3, '16/255')):
+        x = 30 + (k - 1) * 205
+        s.path(f'M{x} 60H{x + 176}L{x + 156} 170H{x + 20}Z', SAND, INK, 2)
+        s.text(x + 88, 34, t['basket'].format(k), bold=True)
+        for j, n in enumerate([n for n in range(1, 40) if basket(n) == k][:4]):
+            s.dot(x + 38 + j * 33, 96 if j % 2 else 126, BLUE if k % 2 else ORANGE, 15, n)
+        s.text(x + 88, 158, '. . .', GREY)
+        s.text(x + 88, 196, t['holds'].format(share))
+    s.text(660, 116, '. . .', GREY, size=20)
+
+
+def draw(lang, t, num):
+    for i, (make, height) in enumerate([(alike, 262), (strip, 138), (two, 276), (orders, 190), (baskets, 212)]):
+        s = Sheet(700, height)
+        make(s, t, num)
+        s.save(f'0{i + 1}', lang, t['titles'][i])
+    s = Sheet(700, 215)
+    s.road(t['road'])
+    s.save('06', lang, t['titles'][5])
+
+
+both(draw, TEXT)

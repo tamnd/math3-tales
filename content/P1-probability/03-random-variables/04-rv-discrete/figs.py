@@ -1,76 +1,179 @@
-"""The pictures of P1 3.4: the wrong pour and the right one, the nine bowls on the jetty, bars and stairs, and the play."""
-from kit import BLUE, GREEN, INK, RED, WOOD, arrow, cat, line, person, save, text
-from sums import BARS, GAME, STAIRS, F, pour
+"""The seven pictures of P1 3.4, drawn from the bars of the noon ferry, the Sunday ferry, the first noon and the lamp ship."""
+import kit
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Plane, Sheet, both
+from sums import NOON, SUNDAY, first, fractions, stair
 
-LAMP, SHELL, WATER = '#f5cf5b', '#5d6b8a', '#b9c9cf'
+LAMP = '#f5cf5b'
+TEXT = {
+    'en': dict(
+        people='passengers', most='at most x', half='height at 1/2: 1/8', nojump='no jump here', stair='the stair F', curve='the curve F', bars='the bars p', eight='people in the boat', out='stories out of 256', enough='four cushions are enough', borrow='borrow cushions: 93 of 256',
+        noon='noon', loaf='the ribbon', rest='rest', where='no bars here', climbs='climbs, no jump', h='.',
+        road=[('Stair F', 'heights: at most'), ('Jumps', 'exactly this number'), ('Bars', 'add up to 1'), ('Short list', 'eight tickets'), ('Endless list', 'the first noon'), ('No list', 'the lamp ship')],
+        titles=['A stair with jumps at 0, 1, 2 and 3 to the heights 1/8, 4/8, 7/8 and 1. At one half it is level at the height 1/8',
+                'Above, the stair with its four jumps. Below, the four jumps stand on the floor as bars', 'Nine bars: 1, 8, 28, 56, 70, 56, 28, 8 and 1. The last four are orange',
+                'Bars for the noons 1 to 7, each half as long as the one before, and a ribbon cut into the same parts', 'Bars at the fractions between 0 and 1. The longest one stands at one half',
+                'Above, a curve that jumps to one quarter at 4.10 and then climbs to 1 without a jump. Below, one bar of a quarter at 4.10 and no other bar', 'Six steps: stair, jumps, bars, short list, endless list, no list']),
+    'vi': dict(
+        people='số khách', most='không quá x', half='độ cao tại 1/2: 1/8', nojump='ở đây không nhảy', stair='cầu thang F', curve='đường cong F', bars='các cột p', eight='số khách', out='số câu chuyện trên 256', enough='bốn chiếc đệm là đủ', borrow='phải mượn đệm: 93 trên 256',
+        noon='buổi trưa thứ', loaf='dải ruy băng', rest='còn lại', where='ở đây không có cột', climbs='đi lên, không nhảy', h='h',
+        road=[('Cầu thang F', 'độ cao: không quá'), ('Bước nhảy', 'đúng bằng số ấy'), ('Các cột', 'cộng lại bằng 1'), ('Danh sách ngắn', 'tám tấm vé'), ('Danh sách vô tận', 'buổi trưa đầu tiên'), ('Không danh sách', 'tàu dầu đèn')],
+        titles=['Cầu thang có bước nhảy tại 0, 1, 2 và 3, lên các độ cao 1/8, 4/8, 7/8 và 1. Tại một phần hai, cầu thang nằm ngang ở độ cao 1/8',
+                'Phía trên là cầu thang với bốn bước nhảy. Phía dưới, bốn bước nhảy đứng trên sàn thành bốn cột', 'Chín cột: 1, 8, 28, 56, 70, 56, 28, 8 và 1. Bốn cột cuối màu cam',
+                'Các cột cho buổi trưa thứ 1 đến thứ 7, cột sau bằng nửa cột trước, và một dải ruy băng cắt thành những phần như thế', 'Các cột tại những phân số nằm giữa 0 và 1. Cột cao nhất ở một phần hai',
+                'Phía trên, đường cong nhảy lên một phần tư tại 4h10 rồi đi lên đến 1 mà không nhảy nữa. Phía dưới, một cột cao một phần tư tại 4h10, ngoài ra không có cột nào', 'Sáu bước: cầu thang, bước nhảy, cột, danh sách ngắn, danh sách vô tận, không danh sách']),
+}
 
 
-def bowl(x, y, w=54):
-    return f'<path d="M{x-w/2} {y-20} C{x-w/2+4} {y+6} {x+w/2-4} {y+6} {x+w/2} {y-20} Z" fill="#fff" stroke="{INK}" stroke-width="2" stroke-linejoin="round"/><path d="M{x-9} {y} H{x+9}" stroke="{INK}" stroke-width="3" stroke-linecap="round"/>'
+def steps(s, p, jumps=ORANGE, low=-.7, high=3.7):
+    """The stair F over the plane p."""
+    edge = [low, 0, 1, 2, 3, high]
+    for a, b in zip(edge, edge[1:], strict=False):
+        h = float(stair(NOON, a))
+        s.line(*p(a, h), *p(b, h), BLUE, 3.5)
+    for k in range(4):
+        a, b = float(stair(NOON, k - .5)), float(stair(NOON, k))
+        s.line(*p(k, a), *p(k, b), jumps, 5)
+        x, y = p(k, a)
+        s.add(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="5" fill="#fff" stroke="{BLUE}" stroke-width="2"/>')
+        s.dot(*p(k, b), BLUE, 6)
 
 
-def shell(x, y, s=1.0, c=SHELL):
-    return f'<path transform="translate({x} {y}) scale({s})" d="M-9 0 C-9 -9 7 -10 10 -2 C8 5 -7 6 -9 0 Z" fill="{c}" stroke="{INK}" stroke-width="1.2"/>'
+def grid(s, p, y0, left=-.7, right=3.7, marks=((1, '1/8'), (4, '4/8'), (7, '7/8'), (8, '1'))):
+    for n, words in marks:
+        s.line(*p(left, n / 8), *p(right, n / 8), PALE, 1)
+        s.text(p(left, 0)[0] - 10, p(0, n / 8)[1] + 5, words, at='end', size=15)
+    s.arrow(*p(left, 0), *p(right + .3, 0), GREY, 1.5, head=8)
+    for k in range(4):
+        s.line(*p(k, 0), p(k, 0)[0], y0 + 6, GREY, 1.5)
+        s.text(p(k, 0)[0], y0 + 26, k, size=16)
 
 
-def heap(x, y, n, unit, w=40, c=SHELL):
-    """A heap of n shells, drawn as a block whose height is n times unit."""
-    return f'<rect x="{x-w/2}" y="{y-n*unit:.1f}" width="{w}" height="{n*unit:.1f}" fill="{c}" stroke="{INK}" stroke-width="1.6"/>'
+def staircase(t, num):
+    s = Sheet(700, 360)
+    p = Plane(200, 304, 118, 250)
+    grid(s, p, 304)
+    s.arrow(*p(.5, 0), *p(.5, .112), INK, 2)
+    s.text(p(.5, 0)[0], 330, '1/2', size=15)
+    steps(s, p)
+    s.text(p(.2, 0)[0], p(0, .28)[1], t['half'], size=15, bold=True)
+    s.text(p(.2, 0)[0], p(0, .2)[1], t['nojump'], size=15)
+    s.text(676, 350, t['people'], at='end', size=15)
+    return s
 
 
-if __name__ == '__main__':
-    # ---- 1: the two ways to pour
-    b = ['<rect width="720" height="420" fill="#faf8f3"/>', line(20, 210, 700, 210, '#c9c3b4', 1.6)]
-    start = [F(128), F(128)]
-    for top, right, c, mark in ((0, False, RED, '✗'), (210, True, GREEN, '✓')):
-        base, order = top + 168, ('2', '1') if right else ('1', '2')
-        b += [text(38, top + 116, mark, 40, c)]
-        for x0, hs in ((130, [*start, F(0)]), (470, pour(start, right_first=right))):
-            for k, n in enumerate(hs):
-                b += [heap(x0 + 80 * k, base, int(n), .58), text(x0 + 80 * k, base - float(n) * .58 - 8, int(n), 18, INK), bowl(x0 + 80 * k, base + 18), text(x0 + 80 * k, base + 37, k, 15, INK)]
-        b += [arrow(338, base - 40, 402, base - 40, INK, 3, 10)]
-        for k in (0, 1):
-            xa, n = 130 + 80 * k, order[k]
-            b += [f'<path d="M{xa+12} {base-108} Q{xa+42} {base-146} {xa+70} {base-112 if k == 0 else base-96}" fill="none" stroke="{c}" stroke-width="3"/><path d="M{xa+70} {(base-112 if k == 0 else base-96)+6} l-9 -11 l13 -1 Z" fill="{c}"/>']
-            b += [f'<circle cx="{xa+42}" cy="{base-140}" r="12" fill="#fff" stroke="{c}" stroke-width="2.4"/>', text(xa + 42, base - 134, n, 17, c)]
-    save('4-pour.svg', 720, 420, b, 'Two ways to ask Corlod: with the left bowl first the heaps become 64, 96 and 96, which is wrong; with the right bowl first they become 64, 128 and 64')
+def fall(t, num):
+    s = Sheet(700, 520)
+    top, low = Plane(200, 250, 118, 200), Plane(200, 470, 118, 200)
+    grid(s, top, 250)
+    grid(s, low, 470, marks=((1, '1/8'), (3, '3/8')))
+    for k in range(4):
+        a = float(stair(NOON, k))
+        s.line(*top(k, 0), *low(k, float(NOON[k])), GREY, 1.5, '3 6')
+        assert abs(a - sum(map(float, NOON[:k + 1]))) < 1e-9
+        s.rect(low(k, 0)[0] - 11, low(0, float(NOON[k]))[1], 22, 200 * float(NOON[k]), ORANGE, INK, 1.3)
+    for k in range(4):
+        s.rect(top(k, 0)[0] - 14, 257, 28, 24, '#fff')
+        s.text(top(k, 0)[0], 276, k, size=16)
+    steps(s, top)
+    s.text(24, 30, t['stair'], at='start', size=17, bold=True)
+    s.text(24, 330, t['bars'], at='start', size=17, bold=True)
+    s.text(676, 512, t['people'], at='end', size=15)
+    return s
 
-    # ---- 2: the nine bowls on the jetty
-    b = ['<rect width="720" height="400" fill="#e4ebec"/>', f'<rect y="300" width="720" height="100" fill="{WATER}"/>', *(f'<path d="M{x} {y} q9 -6 18 0 t18 0" fill="none" stroke="#fff" stroke-width="2"/>' for x, y in ((40, 384), (250, 390), (470, 380), (640, 388)))]
-    b += [f'<rect x="0" y="296" width="720" height="44" fill="{WOOD}" stroke="{INK}" stroke-width="2.4"/>', *(line(x, 297, x, 339, '#8d6d45', 1.6) for x in range(60, 720, 60)), *(f'<rect x="{x}" y="340" width="15" height="60" fill="#8d6d45" stroke="{INK}" stroke-width="1.8"/>' for x in (70, 350, 630))]
-    for k, n in enumerate(BARS):
-        x = 180 + 54 * k
-        b += [heap(x, 280, n, 2.4, 32) if k else '', bowl(x, 294, 46), text(x, 326, k, 19, '#fff')]
-        if k:
-            b += [text(x, 280 - 2.4 * n - 8, n, 18, INK)]
-    b += [text(180, 266, '?', 24, RED), person('oliver', 40, 296, 1.05, 1, 10), person('alice', 100, 296, 1.05, 1, 20), cat(660, 296, .95, look=-1), shell(664, 296, 1.1, '#c2410c')]
-    save('4-bowls.svg', 720, 400, b, 'Nine bowls on the jetty with 1, 8, 28, 56, 70, 56, 28 and 8 shells for eight to one people; the bowl for nobody is empty, and the cat sits on a shell')
 
-    # ---- 3: bars and stairs
-    def X(k): return 116 + 66 * k
-    def Y(n): return 470 - .94 * n
-    b = ['<rect width="720" height="520" fill="#faf8f3"/>', line(70, 170, 690, 170, INK, 2), line(70, 470, 690, 470, INK, 2)]
-    b += [text(28, 60, 'p', 24, INK, extra=' font-style="italic"'), text(28, 260, 'F', 24, INK, extra=' font-style="italic"')]
-    for k, n in enumerate(BARS):
-        c = RED if k == 3 else SHELL
-        b += [heap(X(k), 170, n, 1.8, 30, c), text(X(k), 170 - 1.8 * n - 7, n, 17, c), text(X(k), 190, k, 17, INK), text(X(k), 494, k, 17, INK)]
-    lo = [0, *STAIRS]
-    b += [line(60, 470, X(0) - 5, 470, BLUE, 4.5)]
-    for k, n in enumerate(STAIRS):
-        end = X(k + 1) - 5 if k < 8 else 696
-        b += [line(X(k), Y(lo[k]), X(k), Y(n), RED if k == 3 else '#b9b3a4', 4 if k == 3 else 1.6, '' if k == 3 else ' stroke-dasharray="4 4"'), line(X(k), Y(n), end, Y(n), BLUE, 4.5)]
-        b += [f'<circle cx="{X(k)}" cy="{Y(lo[k]):.1f}" r="4.6" fill="#fff" stroke="{BLUE}" stroke-width="2"/><circle cx="{X(k)}" cy="{Y(n):.1f}" r="5" fill="{BLUE}"/>', text(X(k) - 9, Y(n) - 7, n, 16, INK, 'end')]
-    b += [text(X(3) + 10, (Y(37) + Y(93)) / 2 + 22, '56', 18, RED, 'start')]
-    save('4-stairs.svg', 720, 520, b, 'Above nine bars with the heights 1, 8, 28, 56, 70, 56, 28, 8, 1; below a staircase with the heights 1, 9, 37, 93, 163, 219, 247, 255, 256; the step at three is 56 high')
+def sunday(t, num):
+    s, x0, y0 = Sheet(700, 370), 74, 304
+    s.arrow(30, y0, 684, y0, GREY, 1.5, head=8)
+    for k, n in enumerate(SUNDAY):
+        x = x0 + k * 68
+        s.rect(x - 20, y0 - 3 * n, 40, 3 * n, ORANGE if k > 4 else BLUE, INK, 1.2, opacity=.9 if k > 4 else .45)
+        s.text(x, y0 - 3 * n - 9, n, size=16, bold=True)
+        s.text(x, y0 + 24, k, size=16)
+    s.text(24, 28, t['out'], at='start', size=15)
+    s.text(676, 356, t['eight'], at='end', size=15)
+    s.rect(446, 42, 16, 16, ORANGE, INK, 1, opacity=.9)
+    s.text(470, 56, t['borrow'], at='start', size=15)
+    s.rect(24, 60, 16, 16, BLUE, INK, 1, opacity=.45)
+    s.text(48, 74, t['enough'], at='start', size=15)
+    return s
 
-    # ---- the play
-    h = [F(64)]
-    for p, q in GAME[:2]:
-        h = pour(h, F(p, q))
-    b = ['<rect width="640" height="260" fill="#faf8f3"/>', line(20, 214, 620, 214, INK, 2)]
-    for k in range(5):
-        n = int(h[k]) if k < len(h) else 0
-        x = 90 + 115 * k
-        b += [heap(x, 190, n, 3.4, 56) if n else '', bowl(x, 212, 80), text(x, 244, k, 20, INK), text(x, 190 - 3.4 * n - 9, n, 20, INK)]
-    b += [arrow(346, 96, 412, 150, GREEN, 3.4, 11), text(398, 104, '¼ ?', 24, GREEN)]
-    save('play-still.svg', 640, 260, b, 'Five bowls with 16, 32 and 16 shells; the next person comes one time in four')
+
+def noons(t, num):
+    s, x0, y0 = Sheet(700, 400), 150, 244
+    s.arrow(40, y0, 684, y0, GREY, 1.5, head=8)
+    for n in range(1, 8):
+        x, h = x0 + (n - 1) * 72, 200 * 2 * float(first(n)) * .98
+        s.rect(x - 18, y0 - h, 36, h, ORANGE, INK, 1.2, opacity=.85)
+        s.text(x, y0 - h - 9, f'1/{2 ** n}', size=15, bold=True)
+        s.text(x, y0 + 24, n, size=16)
+    s.text(650, y0 - 14, '. . .', size=20, bold=True)
+    s.text(24, y0 + 24, t['noon'], at='start', size=15)
+    s.text(24, 302, t['loaf'], at='start', size=15)
+    x, w = 24, 652
+    s.rect(x, 322, w, 46, SAND, INK, 2)
+    left = x
+    for n in range(1, 8):
+        part = w * float(first(n))
+        if n < 7:
+            s.line(left + part, 322, left + part, 368, INK, 1.8)
+        if n < 6:
+            s.text(left + part / 2, 351, n, size=16, bold=True)
+        left += part
+    s.arrow(620, 298, 664, 317, INK, 1.8, head=8)
+    s.text(612, 300, t['rest'], at='end', size=15)
+    return s
+
+
+def dense(t, num):
+    s = Sheet(700, 330)
+    p = Plane(50, 274, 600, 420)
+    s.arrow(30, 274, 684, 274, GREY, 1.5, head=8)
+    row = fractions(400)
+    for n, q in enumerate(row, 1):
+        h = float(first(n))
+        if n < 9:
+            s.line(*p(float(q), 0), *p(float(q), h), ORANGE, 6)
+        s.line(p(float(q), 0)[0], 275, p(float(q), 0)[0], 283, GREY, .7)
+    for n, q in enumerate(row[:8], 1):
+        s.text(p(float(q), 0)[0], p(0, float(first(n)))[1] - 9, f'1/{2 ** n}', size=13 if n > 5 else 15, bold=True)
+        s.text(p(float(q), 0)[0], 304, str(q), size=15)
+    for v in (0, 1):
+        s.text(p(v, 0)[0], 304, v, size=16)
+    return s
+
+
+def ship(t, num):
+    s = Sheet(700, 480)
+    top, low = Plane(190, 236, 130, 170), Plane(190, 440, 130, 170)
+    for p, marks in ((top, ((.25, '1/4'), (1, '1'))), (low, ((.25, '1/4'),))):
+        for h, words in marks:
+            s.line(*p(-.8, h), *p(3.5, h), PALE, 1)
+            s.text(p(-.8, 0)[0] - 10, p(0, h)[1] + 5, words, at='end', size=15)
+        s.arrow(*p(-.8, 0), *p(3.7, 0), GREY, 1.5, head=8)
+        for k in range(4):
+            s.line(*p(k, 0), p(k, 0)[0], p(0, 0)[1] + 6, GREY, 1.5)
+            s.text(p(k, 0)[0], p(0, 0)[1] + 26, f'{4 + k}{t["h"]}10', size=16)
+    s.curve([top(0, .25), top(3, 1), top(3.5, 1)], BLUE, 3.5)
+    s.curve([top(-.8, 0), top(0, 0)], BLUE, 3.5)
+    s.line(*top(0, 0), *top(0, .25), ORANGE, 5)
+    x, y = top(0, 0)
+    s.add(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="5" fill="#fff" stroke="{BLUE}" stroke-width="2"/>')
+    s.dot(*top(0, .25), BLUE, 6)
+    s.rect(low(0, 0)[0] - 11, low(0, .25)[1], 22, 170 * .25, ORANGE, INK, 1.3)
+    s.text(24, 30, t['curve'], at='start', size=17, bold=True)
+    s.text(24, 320, t['bars'], at='start', size=17, bold=True)
+    s.text(*low(1.75, .1), t['where'], size=16, bold=True)
+    s.text(*top(1.8, .5), t['climbs'], at='start', size=15)
+    s.add(kit.boat(top(0, 0)[0], 130, '#c2410c', .8, -1))
+    return s
+
+
+def draw(lang, t, num):
+    for i, picture in enumerate((staircase, fall, sunday, noons, dense, ship)):
+        picture(t, num).save(f'{i + 1:02d}', lang, t['titles'][i])
+    s = Sheet(700, 214)
+    s.road(t['road'])
+    s.save('07', lang, t['titles'][6])
+
+
+both(draw, TEXT)

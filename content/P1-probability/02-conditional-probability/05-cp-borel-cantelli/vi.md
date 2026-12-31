@@ -1,207 +1,175 @@
 ---
-title: Rồi sẽ có hay không bao giờ nữa
+title: Còn nữa, hay chẳng bao giờ nữa?
+form: 2
+quote: "Đã khép. Đã khép. Đã khép. Chưa khép. Riêng tập này thì tôi thôi không gọt bút chì nữa."
+by: "Viên thư ký tòa án, trước kệ hồ sơ cuối cùng"
 ---
 
-::: sofar
-**Chuyện đã qua.** Trong sương mù có ai đó đã làm vỡ ngọn đèn của khách sạn. Tính ra thì bốn phần chín là taxi vàng của bà Corlod, mà thế chưa phải là "có lẽ", nên không ai kết thúc được vụ này. Ngọn đèn giá mười đồng. Tối qua đã có một lúc bà Corlod cầm được tám đồng, rồi sau đó bà cầm một cái bánh quy. Vụ nào quá ba ngày chưa xong thì phải vào trống quay. Bốc trúng quả đỏ thì vụ ấy lại được gọi, và mỗi ngày trong trống lại thêm một quả trắng.
+Thứ gì đã xuống hầm của tòa án thì không bao giờ trở lên, nên viên thư ký chỉ cất xuống đó những gì ông đã chắc. Hôm thứ tư, ông kẹp dưới nách tập hồ sơ về hai con xúc xắc. Tập này thì dễ. Khách sạn đã cho hai con xúc xắc đi nghỉ mát, rồi treo vào chỗ ấy một tờ thông báo.
+
+*Bắt đầu từ tối nay: hai trò chơi không cần xúc xắc. Tối nào cũng chơi, chơi mãi mãi. Ai tìm được vàng thì được mời bữa sáng. Ai không tìm được thì lau khô một cái tách.*
+
+Trò bên trái có một cái bát. Tối thứ nhất trong bát có một quả bóng, quả ấy bằng vàng. Tối thứ hai có hai quả, một quả vàng. Tối thứ ba có ba quả, cũng một quả vàng. Người chơi nhắm mắt lấy ra một quả. Trò bên phải có một tấm bảng. Tối thứ nhất bảng có một ô, ô ấy màu vàng. Tối thứ hai bảng có hai hàng, mỗi hàng hai ô, tối thứ ba có ba hàng, mỗi hàng ba ô, và bao giờ cũng chỉ có một ô vàng. Người chơi rút thăm để lấy một hàng và một cột. Đến tối thứ hai mươi thì bảng sẽ có $400$ ô, nên khách sạn đã sang hỏi mượn trước bức tường nhà bên cạnh.
+
+![Hình 1. Hai trò chơi vào các tối thứ 1, 2, 3 và 10. Bao giờ cũng chỉ có một chỗ vàng.](figs/01-vi.svg)
+
+Ông quan tòa định tối nào cũng chơi cả hai trò. Viên thư ký lấy hai tập hồ sơ mới, đề "Bát" lên một tập, "Bảng" lên tập kia, rồi dừng bút. Bao giờ thì khép lại được? Ông cần một buổi tối mà từ đó về sau ông quan tòa không bao giờ trúng nữa.
+
+| Tối thứ | 1 | 2 | 10 | 100 | n |
+|---|---:|---:|---:|---:|---:|
+| Xác suất trúng ở bát | 1 | 1/2 | 1/10 | 1/100 | 1/n |
+| Xác suất trúng ở bảng | 1 | 1/4 | 1/100 | 1/10 000 | 1/n² |
+
+Cả hai xác suất đều nhỏ dần về $0$. Bạn đoán thế nào? Oliver bảo trò nào rồi cũng đến ngày hết trúng, chỉ là bảng hết sớm hơn. Rồi cậu lấy thăm bỏ vào mũ và chơi thử trước cả hai trò, đủ $200$ tối, và làm lại từ đầu mười hai lượt.
+
+![Hình 2. Mười hai lượt chơi thử, mỗi lượt 200 tối, với từng trò. Mỗi chấm là một lần trúng. Trong hình này, máy tính rút thăm thay cho người. Đây chỉ là một ví dụ, nó không chứng minh điều gì.](figs/02-vi.svg)
+
+Ở bảng, phần lớn các hàng dừng rất sớm, tuy có một hàng còn trúng ở tối thứ $79$. Ở bát, các chấm thưa dần, nhưng đây đó vẫn hiện ra một chấm, có lượt còn trúng ở tối thứ $196$. Về sau có dừng hẳn không? Không hình nào trả lời được, vì hình nào cũng phải dừng ở một chỗ.
+
+## "Mãi vẫn còn" nghĩa là gì?
+
+Trước hết viên thư ký cần một câu chính xác để ghi ngoài bìa. "Ông quan tòa hay trúng" thì không dùng được. Trúng một nghìn lần là nhiều, nhưng một nghìn lần vẫn có thể có lần cuối, và sau lần ấy thì hồ sơ khép lại.
+
+Alice bảo hãy hình dung một cuốn sổ, mỗi tối một trang. Ta nói biến cố "trúng" **xảy ra vô số lần** nếu bạn mở sổ ở trang nào cũng được, mà lật tiếp về sau vẫn gặp thêm một lần trúng. Điều ngược lại là: có một trang mà từ đó về sau không còn lần trúng nào. Khi ấy chỉ có hữu hạn lần trúng, có thể là hai, có thể là một triệu, và trong đó có một lần là lần cuối.
+
+![Hình 3. Hai cuốn sổ ghi các buổi tối. Ở cuốn trên, sau trang nào cũng còn một lần trúng. Ở cuốn dưới có một lần trúng cuối cùng.](figs/03-vi.svg)
+
+Gọi $A_n$ là biến cố "tối thứ $n$ trúng". Khi ấy "xảy ra vô số lần" được viết như sau:
+
+$$\bigcap_{m\ge1}\,\bigcup_{n\ge m}A_n.$$
+
+Hãy đọc từ trong ra ngoài. Trước hết chọn một trang $m$. Dấu hợp lớn $\bigcup$ gộp các biến cố $A_m$, $A_{m+1}$, $A_{m+2}$ và cứ thế thành một biến cố: ít nhất một trong số đó xảy ra. Nói bằng lời: có một lần trúng ở tối thứ $m$ hoặc muộn hơn. Dấu giao lớn $\bigcap$ đứng bên ngoài và nói rằng điều ấy đúng với mọi $m$, tức là với mọi trang. Trong sách, biến cố này còn có tên là **giới hạn trên** của dãy biến cố.
+
+::: {.verse}
+**Mãi vẫn còn**
+
+| Nghìn lần trúng, vẫn có ngày
+| Trúng lần chót, để từ nay thôi chờ.
+| Còn như vô số: bao giờ
+| Cũng còn lần nữa ở tờ phía sau.
 :::
 
-Sáng thứ Năm, người ta quay trống lần đầu tiên.
+## Tấm bảng
 
-Cái trống đứng trong tòa, ngay cạnh bồn tắm. Nó làm bằng gỗ và có một tay quay. Ông ở Sở Đèn bỏ quả bóng đỏ vào. Ông quay mười một vòng, đúng theo điều lệ số chín. Rồi ông nhắm mắt lại cho công bằng, thò tay vào, và lấy ra quả bóng duy nhất trong đó.
+Ta xét tấm bảng trước. Vào tối thứ $100$, ta hỏi: khả năng ông quan tòa còn trúng ở đây lần nào nữa là bao nhiêu? Ông có thể trúng tối thứ $101$, hoặc tối thứ $102$, hoặc cả hai tối. Nếu cứ cộng xác suất của mọi buổi tối về sau thì có những trường hợp bị tính hai lần. Vậy tổng ấy có thể quá lớn, nhưng không bao giờ quá nhỏ:
 
-"Đỏ!" ông kêu lên. Nghe giọng thì ông ngạc nhiên thật.
+$$\mathbb P(\text{còn trúng sau tối thứ }100)\le\frac1{101^2}+\frac1{102^2}+\frac1{103^2}+\cdots$$
 
-Thế là vụ kiện được gọi. Bà thẩm phán hỏi có gì mới không. Chẳng có gì mới. Vẫn bốn phần chín, và ai về nhà nấy.
+Cái tổng không có điểm dừng này lớn chừng nào? Có một mẹo nhỏ để đo. Trong $\frac1{101^2}$, ta giảm một thừa số ở mẫu đi một chút, phân số liền lớn lên một chút:
 
-"Thế là qua ngày tệ nhất rồi," ông ở Sở Đèn nói tử tế, và ông thả quả bóng trắng đầu tiên vào trống. "Ngày mai còn một nửa. Tuần sau còn một phần tám. Một năm nữa còn một phần ba trăm sáu mươi sáu. Nó đi về số không, bà Corlod ạ, vậy là nó sẽ dừng."
+$$\frac1{101\cdot101}<\frac1{100\cdot101}=\frac1{100}-\frac1{101}.$$
 
-"Bao giờ?" bà Corlod hỏi.
+Số tiếp theo nhỏ hơn $\frac1{101}-\frac1{102}$, số sau nữa nhỏ hơn $\frac1{102}-\frac1{103}$. Khi cộng lại, phần nào vừa bị trừ đi thì được trả lại ngay. Có cộng bao lâu đi nữa, ta vẫn ở dưới $\frac1{100}$.
 
-"Khi nào nó đủ nhỏ."
+![Hình 4. Các đoạn giữa 1, 1/2, 1/3, 1/4 lấp đầy một dải dài 1. Trong mỗi đoạn đều đủ chỗ cho xác suất của một buổi tối ở bảng. Cũng như thế, các tối từ 101 trở đi nằm gọn giữa 0 và 1/100.](figs/04-vi.svg)
 
-## Chiếc ô
+Vậy sau tối thứ $100$, xác suất để ông quan tòa còn trúng ở bảng là dưới $\frac1{100}$. Cũng như thế, sau tối thứ $1000$ nó dưới $\frac1{1000}$, và sau tối thứ $m$ nó dưới $\frac1m$. Giờ quay lại chuyện vô số lần. Muốn thế thì phải còn lần trúng sau tối thứ $100$, sau tối thứ $1000$, sau mọi buổi tối. Vậy xác suất của biến cố này nhỏ hơn $\frac1{100}$, nhỏ hơn $\frac1{1000}$, nhỏ hơn mọi $\frac1m$. Chỉ còn số $0$ là vừa. **Hầu chắc chắn**, tức là với xác suất $1$, ở bảng có một lần trúng cuối cùng.
 
-Ông không phải người khó tính, và ông muốn cho họ thấy là ông nói đúng. Ông đi lấy cuốn sổ trống, một cuốn dày có dây da buộc ngoài. "Đây. Vụ chiếc ô ướt. Chính ông nội tôi bỏ nó vào trống. Có người mở ô trong quán trà, còn người khác thì đang ăn súp." Ông dò ngón tay xuống trang giấy. "Đỏ vào ngày thứ nhất. Ngày thứ hai. Rồi ngày thứ năm, mười bốn, ba mươi ba. Thấy nó thưa dần chưa? Rồi ngày một trăm hai mươi, rồi mãi đến ngày ba trăm bảy mươi mốt."
+Trong lập luận này ta chỉ dùng một điều: xác suất của tất cả các buổi tối cộng lại là một số hữu hạn. Khi ấy phần còn lại sau tối thứ $m$ nhỏ đến đâu tùy ý, miễn là $m$ đủ lớn. Tập N1 gọi phần ấy là đuôi của tổng. Đó là **bổ đề Borel-Cantelli thứ nhất**: nếu tổng các xác suất hữu hạn thì hầu chắc chắn chỉ có hữu hạn biến cố xảy ra. Không ai hỏi các buổi tối có độc lập hay không, vì cộng dư chỉ làm ước lượng lớn hơn, không bao giờ sai.
 
-"Rồi sao nữa ạ?" Alice hỏi.
+## Cái bát
 
-"Rồi ngày một nghìn linh hai."
+Với cái bát thì cách cộng ấy không cho ta biết gì. Từ tối thứ $101$ đến tối thứ $200$ là một trăm buổi tối, mỗi tối có xác suất ít nhất $\frac1{200}$. Cộng lại đã được ít nhất $\frac12$. Hai trăm buổi tối tiếp theo lại góp thêm ít nhất $\frac12$, bốn trăm buổi tối sau đó cũng vậy. Tổng $1+\frac12+\frac13+\frac14+\cdots$ vượt qua mọi con số.
 
-"Rồi sao nữa ạ?"
+Nhưng tổng vô hạn chưa phải là trúng. Xác suất không bao giờ quá $1$, nên cái tổng ấy chỉ báo rằng ước lượng như vậy là quá thô. Phải có cách khác, và ta đã biết nó từ chiếc áo choàng hai mươi tư cúc: tính theo kiểu trượt.
 
-Ông lật thêm mấy trang. "Ngày hai nghìn chín trăm chín mươi chín," ông nói, chậm hơn trước. "Và ngày chín nghìn một trăm mười. Tức là mùa xuân vừa rồi. Hôm ấy có tôi ở đấy. Chiếc ô thì nằm trong viện bảo tàng."
+Muốn thế phải giả thiết một điều. Tối nào bóng cũng được xáo lại, và không buổi tối nào biết gì về buổi tối khác. Các buổi tối độc lập, nên ta được phép nhân. Tối thứ $101$ ông quan tòa trượt với xác suất $\frac{100}{101}$, tối thứ $102$ với $\frac{101}{102}$, và cứ thế. Ông trượt suốt từ tối thứ $101$ đến tối thứ $N$ với xác suất
 
-"Vậy là nó đâu có dừng ạ," Alice nói.
+$$\frac{100}{101}\cdot\frac{101}{102}\cdot\frac{102}{103}\cdots\frac{N-1}{N}=\frac{100}{N}.$$
 
-"Nhưng nó *gần như không còn* nữa!"
+Mỗi số trên tử gặp lại chính nó dưới mẫu của phân số liền trước, và hai số ấy rút gọn cho nhau. Chỉ còn số đầu và số cuối.
 
-"Gần như không còn thì chưa phải là hết," bà Corlod nói. Bà đã bắt đầu lấy đầu khăn quàng đánh bóng cái chuông xe, việc bà vẫn làm mỗi khi có điều không muốn nói to.
+| Không trúng từ tối 101 đến tối thứ | 200 | 1000 | 10 000 | 1 000 000 |
+|---|---:|---:|---:|---:|
+| Xác suất | 1/2 | 1/10 | 1/100 | 1/10 000 |
 
-![Hình 1. Ngày đầu tiên của trống quay. Trong trống có một quả bóng.](figs/5-drum.svg)
+![Hình 5. Xác suất để cái bát không cho lần trúng nào sau tối thứ 100, tính đến tối ghi ở bên trái. Số thứ tự của buổi tối gấp đôi thì xác suất còn một nửa.](figs/05-vi.svg)
 
-## Xóa hết cả
+"Sau tối thứ $100$ không bao giờ trúng nữa" còn khó xảy ra hơn mọi số trong bảng, nên nó có xác suất $0$. Thay $100$ bằng một tối thứ $m$ bất kỳ, phép tính ấy cho $\frac mN$, cũng dần về $0$. Nếu có một lần trúng cuối cùng thì nó phải rơi vào tối thứ nhất, hoặc tối thứ hai, hoặc một tối nào đó. Với từng tối, xác suất để tối ấy có lần trúng cuối cùng là $0$, vì sau đó không được trúng nữa. Vậy xác suất để có một lần cuối nhiều nhất là tổng của tất cả các số $0$ ấy, tức là bằng $0$. Hầu chắc chắn ở bát không có lần trúng cuối cùng. Chỉ là mỗi lần lại phải chờ lâu hơn.
 
-Oliver đã ngồi xuống thành bồn tắm với cây bút chì. "Cháu muốn biết một điều rất nhỏ thôi ạ," cậu nói. "Cứ cho là hôm nay ngày thứ một trăm. Bác ấy được yên đến tận ngày hai trăm thì chắc đến đâu?"
+## Khi nào thì được như thế?
 
-"Chắc lắm chứ," ông ở Sở Đèn nói. "Mỗi ngày chỉ có một phần trăm thôi mà."
+Với các xác suất khác, các phân số không rút gọn đẹp như vậy. Khi ấy có một chứng minh ngắn dùng đường cong $e^{-x}$ của tập N1. Bạn nào chưa gặp đường cong này thì cứ bỏ qua, đọc tiếp từ chữ **bổ đề Borel-Cantelli thứ hai** ở dưới. Số $e$ vào khoảng $2{,}718$, và $e^{-x}$ là $1$ chia cho $e^x$. Nhân các lũy thừa như thế thì số mũ cộng lại: $e^{-a}\cdot e^{-b}=e^{-(a+b)}$. Còn đường thẳng $1-x$ chạm vào đường cong tại $0$. Ở mọi chỗ khác đường thẳng nằm bên dưới, vì đường cong lúc nào cũng uốn lên trên. Vậy
 
-"Hôm sau có một trăm linh một quả, trong đó một trăm quả trắng." Oliver viết ra. "Hôm sau nữa là một trăm linh một trên một trăm linh hai. Trống không nhớ gì, nên cháu được nhân các số lại. Cứ thế cho đến một trăm chín mươi chín trên hai trăm." Dòng chữ dài đến nỗi chạy đúng một vòng quanh bồn tắm. Cậu nhìn nó, và đã hít một hơi để bắt đầu tính.
+$$1-x\le e^{-x}\quad\text{với mọi số }x.$$
 
-"Khoan," cậu tự nói với mình. "Ở dưới có một trăm linh một. Mà ở trên cũng có một trăm linh một, ngay bên cạnh. *Hai số ấy xóa nhau.*" Cậu gạch đi. "Một trăm linh hai cũng thế. Một trăm linh ba cũng thế. Xóa hết cả!"
+Nếu các biến cố có xác suất $p_1,p_2,p_3$ và cứ thế, lại độc lập, thì ta được nhân các xác suất trượt với nhau. Mỗi thừa số $1-p$ không vượt quá $e^{-p}$. Vậy xác suất để không biến cố nào từ thứ $m+1$ đến thứ $N$ xảy ra là
 
-Cậu bò dọc theo bồn tắm và gạch, gạch mãi, cho đến khi chỉ còn một số ở tận đầu và một số ở tận cuối.
+$$(1-p_{m+1})\cdots(1-p_N)\le e^{-(p_{m+1}+\cdots+p_N)}.$$
 
-Bây giờ đến lượt bạn. Phân số đầu là một trăm trên một trăm linh một, phân số cuối là một trăm chín mươi chín trên hai trăm. Ở giữa xóa nhau hết. Bà Corlod được yên suốt cả trăm ngày thì chắc đến đâu?
+Khi tổng trên số mũ vượt qua mọi con số thì vế phải dần về $0$. Đó là **bổ đề Borel-Cantelli thứ hai**: nếu các biến cố độc lập và tổng các xác suất của chúng vô hạn thì hầu chắc chắn có vô số biến cố xảy ra.
 
-"Một trăm trên hai trăm," Alice đọc. "*Thế là một nửa à?*"
+![Hình 6. Đường thẳng 1 - x không bao giờ vượt lên trên đường cong e mũ -x. Chúng chạm nhau tại 0.](figs/06-vi.svg)
 
-"Chỉ một nửa," Oliver nói. Chính cậu cũng không tin nổi. "Mà từ hai trăm đến bốn trăm cũng là một nửa, vì phép tính y như thế. Từ bốn trăm đến tám trăm cũng thế. Lúc nào cũng một nửa!"
+::: {.verse}
+**Cộng lại mà xem**
 
-"Như bác khuân vác với đồng xu," Alice nói. "Sấp thì bác ấy nghỉ, lại sấp thì lại nghỉ. Nhưng có sấp *mãi mãi* không?"
+| Đêm sau số nhỏ đi rồi,
+| Nhìn riêng từng số, chịu thôi, biết gì.
+| Cộng dồn các số lại đi:
+| Có trần chặn lại, trúng thì phải ngưng.
+|
+| Còn như vượt hết mọi chừng,
+| Đêm đêm độc lập, xin đừng khép trang.
+| Trúng rồi, sẽ lại gặp vàng,
+| Có điều chẳng biết phải sang đêm nào.
+:::
 
-"Cái đó có xác suất bằng không," Oliver nói. "Rồi bác ấy lại đứng lên, rồi lại đứng lên nữa. Chỉ có điều mỗi lần nghỉ một lâu hơn." Cậu nhìn cái trống. "Nó sẽ trở lại. Dù đã trở lại bao nhiêu lần, nó vẫn còn trở lại thêm một lần nữa."
+Có phải chữ "độc lập" chỉ thêm vào cho giáo sư Abel vui lòng không? Chính khách sạn đã cho câu trả lời. Ở đó có một anh bồi lười, không thích ngồi đếm bóng. Để đỡ việc, tối đầu tiên anh bốc một số duy nhất trong khoảng từ $0$ đến $1$, chỗ nào cũng dễ bốc phải như nhau, rồi bỏ mẩu giấy vào túi. Tối thứ $n$, người chơi trúng nếu số trên mẩu giấy nhỏ hơn $\frac1n$.
 
-Ông ở Sở Đèn gấp cuốn sổ lại. Ông gấp rất nhẹ tay. "Nhưng nó đi về số không cơ mà," ông nói.
+Tờ thông báo vẫn đúng. Các số nhỏ hơn $\frac1n$ chiếm đúng một phần $n$ của đoạn từ $0$ đến $1$, nên tối thứ $n$ xác suất trúng là $\frac1n$, hệt như ở bát, và tổng vẫn vô hạn. Nhưng giả sử mẩu giấy ghi $0{,}03$. Khi ấy người chơi trúng từ tối thứ $1$ đến tối thứ $33$, vì $\frac1{33}$ còn lớn hơn $0{,}03$. Tối thứ $34$ thì trượt, và từ đó trượt mãi, vì $\frac1n$ chỉ có nhỏ đi. Mẩu giấy ghi số nào cũng vậy, chỉ trừ số $0$, mà bốc đúng số $0$ thì có xác suất $0$. Hầu chắc chắn có một lần trúng cuối cùng.
 
-"Vâng ạ," Alice nói. "Nhưng nó đi chậm quá."
+![Hình 7. Một mẩu giấy định đoạt mọi buổi tối. Với số 0,03 thì sau tối thứ 33 là hết trúng. Sáu chấm đầu nằm cao hơn khung hình.](figs/07-vi.svg)
 
-## Những gì còn ở phía trước
+| Trò chơi | Tổng các xác suất | Các tối có độc lập không? | Lần trúng |
+|---|---|---|---|
+| Bảng | hữu hạn | không cần biết | hầu chắc chắn có lần cuối |
+| Bát, tối nào cũng xáo lại | vô hạn | có | hầu chắc chắn xảy ra vô số lần |
+| Mẩu giấy của anh bồi lười | vô hạn | không | hầu chắc chắn có lần cuối |
 
-"Vậy thì đến năm chín mươi tuổi tôi vẫn phải đạp xe đến cái bồn tắm này," bà Corlod nói.
+## Con đường đã đi
 
-"Chỉ là thưa hơn một chút thôi," bà thẩm phán nói. Bà là người duy nhất đã biết chuyện này từ trước. Chẳng ai hỏi bà cả.
+![Hình 8. Từ một tập hồ sơ không khép được đến một cái tổng quyết định tất cả.](figs/08-vi.svg)
 
-Alice đi vòng quanh cái trống. "Mỗi ngày đều nhỏ thì vẫn chưa đủ," cô nói. "Phải nhìn vào *tất cả những gì còn ở phía trước*. Với cái trống này thì có một phần một trăm linh một, rồi một phần một trăm linh hai, cứ thế mãi. Cháu bỏ hết vào một cái nồi thì đến ngày hai trăm trong nồi đã có hơn một nửa. Sau đó lại thêm một nửa nữa. Những gì ở phía trước chẳng bao giờ vơi đi." Cô dừng lại. "Thế nếu nó hiếm *thật sự* thì sao nhỉ? Hiếm đến mức tất cả những gì còn lại bỏ vừa một cái nồi nhỏ?"
+Giờ thì viên thư ký đã biết phải ghi gì. Trên tập "Bảng": "Khép lại sau tối thứ $100$. Xác suất nhầm: dưới $\frac1{100}$." Trên tập "Bát" ông không ghi gì, và đặt nó cạnh lọ mực, nơi nó sẽ nằm mãi.
 
-"Hai cái trống!" Oliver nói. "Chỉ tính khi *cả hai* cùng ra đỏ trong một ngày. Khi ấy ngày thứ mười không phải là một phần mười, mà là một phần trăm."
-
-"Mười lần mười," Alice nói. "Và ngày mười một là một phần một trăm hai mươi mốt. Thế thì còn có bao giờ gặp ngày đỏ nữa không, chắc đến đâu?"
-
-Hai đứa tính trên sàn nhà. Ở đây các số cũng xóa nhau, chỉ phải tìm lâu hơn một chút. Từ ngày thứ mười trở đi, tính cho mọi ngày có trên đời, kết quả là một phần mười. Không phải mỗi ngày một phần mười. Một phần mười cho cả thời gian vô tận.
-
-![Hình 2. Những gì còn ở phía trước. Với một trống, cứ hết nửa này lại đến nửa khác. Với hai trống, mọi mảnh đều bỏ vừa một cái hộp.](figs/5-pots.svg)
-
-"Nhưng điều lệ số chín ghi là *một* trống," ông ở Sở Đèn khổ sở nói.
-
-"Mỗi ngày nhà vua được cho phép một điều," bà thẩm phán nói. "Hôm nay ai làm vua?"
-
-Đó là một cậu bé sáu tuổi. Cậu ngồi ở cuối phòng, vương miện trùm xuống tận tai, và cậu chưa dùng đến quyền cho phép của mình. Cậu để dành đến tối, vì cậu muốn được thức đến mười giờ, điều mà cả thành phố không ai được làm. Cậu nghĩ rất lâu. Nhìn cái vương miện là biết cậu đang nghĩ.
-
-"Bác ấy có bấm chuông cho cháu nghe không ạ?" cuối cùng cậu hỏi.
-
-"Bấm suốt đường về nhà," bà Corlod nói.
-
-"Vậy thì cho hai cái," nhà vua nói.
-
-## Lần cuối cùng
-
-Ông Bodmur cho mang lên cái trống thứ hai. Thật ra nó dùng để rửa khoai tây. Từ thứ Sáu trở đi, người ta quay cả hai trống, và mỗi ngày mỗi trống được thêm một quả trắng.
-
-"Vậy bao giờ thì xong hẳn?" bà Corlod hỏi. Một chân bà đã đặt lên bàn đạp, còn nhà vua ngồi phía sau, hai tay giữ vương miện.
-
-"Sau ngày thứ nhất, nó không bao giờ trở lại nữa thì được một nửa ạ," Oliver nói. "Sau ngày thứ chín là chín phần mười. Sau ngày chín mươi chín là chín mươi chín phần trăm. Rồi sẽ có một lần cuối cùng, điều đó chắc chắn. Xác suất bằng một."
-
-"Thế làm sao tôi biết lần ấy *là* lần cuối?"
-
-Oliver nhìn Alice. Alice nhìn hai cái trống.
-
-"Bác không biết được đâu ạ," Alice nói. "Một ngày kia sẽ là lần cuối cùng. Chẳng có ai đến báo cho bác. Bác chỉ nhận ra là đã lâu lắm rồi không thấy gì."
-
-Bà Corlod nghĩ một lúc. "Với chiếc xe của bà tôi cũng thế," bà nói. "Có một hôm tôi tra dầu cho nó lần cuối, mà lúc ấy tôi đâu có biết." Rồi bà bấm chuông, bấm khá lâu, và nhà vua cười đến nỗi vương miện tụt xuống tận mũi.
-
-![Hình 3. Mỗi dòng là một vụ, mỗi chấm là một ngày đỏ. Cứ sang phải một nấc thì số ngày tăng gấp đôi. Bên trên là một trống, bên dưới là hai trống.](figs/5-cases.svg)
+Ông nghĩ lâu nhất về mẩu giấy. Tối nào bát và mẩu giấy cũng có xác suất như nhau, vậy mà một bên có lần cuối, một bên thì không. Vậy chỉ biết xác suất của từng tối thì chưa đủ. Còn phải hỏi các buổi tối có phụ thuộc vào nhau không. Ông đang ghi dở điều ấy thì có người gõ cửa báo một vụ mới. Vụ này có một bữa sáng, ba cánh cửa, và hai người, người nào cũng tin chắc là mình đúng. Họ đã quên hỏi điều gì?
 
 ## Bí mật toán học
 
-::: verse
-| Ông rằng nó xuống số không,
-| thế là sớm muộn cũng xong thôi mà.
-| Số không thì đúng, không ngoa,
-| nhưng đi chậm thế còn qua chơi hoài.
+> **Xảy ra vô số lần:** các biến cố $A_1,A_2,\dots$ xảy ra vô số lần nếu với mọi $m$ vẫn còn một $n\ge m$ mà $A_n$ xảy ra. Viết bằng ký hiệu: $\bigcap_{m\ge1}\bigcup_{n\ge m}A_n$. Điều ngược lại là chỉ có hữu hạn biến cố xảy ra.
+>
+> **Bổ đề Borel-Cantelli thứ nhất:** nếu $\sum_{n}\mathbb P(A_n)$ hữu hạn thì hầu chắc chắn chỉ có hữu hạn $A_n$ xảy ra.
+>
+> **Bổ đề Borel-Cantelli thứ hai:** nếu các $A_n$ độc lập và $\sum_{n}\mathbb P(A_n)$ vô hạn thì hầu chắc chắn có vô số $A_n$ xảy ra.
 
-*Hôm thứ Sáu người ta thấy bài này trong cuốn sổ trống, ngay dưới vụ chiếc ô ướt. Chưa ai nhận là mình viết.*
+Hãy đọc $\sum_n\mathbb P(A_n)$ là "xác suất của mọi buổi tối, cộng lại". Bổ đề thứ nhất không cần độc lập. Bổ đề thứ hai thì cần, mẩu giấy đã cho thấy điều đó. "Hầu chắc chắn" nghĩa là "với xác suất $1$", và không bổ đề nào cho biết lần trúng cuối cùng hay lần trúng kế tiếp rơi vào tối nào.
+
+## Sổ tay của Alice
+
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Xảy ra vô số lần | Cuốn sổ, sau trang nào cũng còn một lần trúng | Nói cho đúng thế nào là "mãi vẫn còn" |
+| Tổng hữu hạn | Tấm bảng, và cái đuôi dưới 1/m | Khép một tập hồ sơ |
+| Tổng vô hạn và độc lập | Cái bát, và 100/N | Biết rằng một việc sẽ luôn trở lại |
+| Không độc lập | Một mẩu giấy cho mọi buổi tối | Kiểm tra trước khi dùng bổ đề thứ hai |
+
+## Thử nghĩ xem
+
+1. Ở trò chơi thứ ba, tối thứ $n$ trúng với xác suất $\frac1{2^n}$. Xác suất còn trúng sau tối thứ $10$ nhiều nhất là bao nhiêu? Rồi có hết trúng không?
+2. Ở trò chơi thứ tư, tối thứ $n$ trúng với xác suất $\frac1{\sqrt n}$, và các buổi tối độc lập. Rồi có hết trúng không?
+3. Một con khỉ gõ máy chữ có $26$ chữ cái. Chữ cái nào cũng có xác suất như nhau, và các lần gõ độc lập với nhau. Hãy cắt dãy chữ cái thành từng nhóm bốn chữ cái. Xác suất để một nhóm là từ MATH là bao nhiêu? Từ ấy có xuất hiện vô số lần không?
+
+::: {.answers}
+**Lời giải.** 1. Nhiều nhất là $\frac1{2^{11}}+\frac1{2^{12}}+\cdots=\frac1{2^{10}}=\frac1{1024}$. Tổng hữu hạn, nên hầu chắc chắn có một lần trúng cuối cùng. 2. Không hết. $\frac1{\sqrt n}$ không nhỏ hơn $\frac1n$, nên tổng cũng vô hạn, mà các buổi tối độc lập. Hầu chắc chắn không có lần trúng cuối cùng. 3. Có $26^4=456\,976$ nhóm bốn chữ cái khác nhau, nên mỗi nhóm là MATH với xác suất $\frac1{456\,976}$. Số này không nhỏ đi, và cộng nó mãi thì tổng vượt qua mọi con số. Các nhóm lại độc lập. Vậy hầu chắc chắn MATH xuất hiện vô số lần. Chỉ cần một con khỉ kiên nhẫn.
 :::
 
-Gọi $A_n$ là biến cố ngày $n$ ra đỏ. "Nó trở lại mãi mãi" nghĩa là sau bất cứ ngày $m$ nào cũng còn một ngày đỏ:
+## Ghi chú lịch sử
 
-$$\limsup_{n\to\infty} A_n = \bigcap_{m\ge1}\ \bigcup_{n\ge m} A_n.$$
+**Người dò lại những ngôi sao của Dante.** Hai bổ đề được gọi theo tên Émile Borel và Francesco Paolo Cantelli. Cantelli không bắt đầu bằng xác suất. Thoạt đầu ông làm việc ở đài thiên văn Palermo. Tại đó ông xem xét vị trí các ngôi sao mà Dante nhắc đến trong *Thần khúc*, để biết chúng hợp với năm 1300 hay năm 1301. Kết quả nghiêng về năm 1301. Về sau ông chuyển sang thống kê và toán học bảo hiểm.
 
-**Bổ đề Borel và Cantelli thứ nhất.** Nếu $\sum P(A_n)$ hữu hạn thì với xác suất một, chỉ có hữu hạn biến cố $A_n$ xảy ra. Xác suất để sau ngày $m$ vẫn còn gặp ngày đỏ không vượt quá tổng của mọi thứ còn ở phía trước, và phần còn lại ấy tiến về không. Với hai trống, $\frac14 + \frac19 + \frac1{16} + \dots$ luôn ở dưới 0,645.
+*Nguồn: J. J. O'Connor và E. F. Robertson, "Francesco Paolo Cantelli", MacTutor History of Mathematics, Đại học St Andrews.*
 
-**Bổ đề thứ hai.** Nếu $\sum P(A_n)$ vô hạn *và các biến cố độc lập* thì với xác suất một, có vô hạn biến cố $A_n$ xảy ra. Với một trống,
+**Khỉ thật thì gõ gì.** Năm 2003, sinh viên và giảng viên ở Plymouth đặt một máy tính vào chuồng của sáu con khỉ ở vườn thú Paignton. Elmo, Gum, Heather, Holly, Mistletoe và Rowan có nó trong một tháng. Chúng làm hỏng một phần cái máy và gõ được năm trang, phần lớn là chữ cái s. Về cuối còn có thêm các chữ cái A, J, L và M. Không tìm thấy từ nào cả. Vậy trong câu hỏi 3, giả thiết "chữ cái nào cũng có xác suất như nhau" là nói về một con khỉ trên giấy.
 
-$$\frac{100}{101}\cdot\frac{101}{102}\cdots\frac{199}{200} = \frac12, \qquad \frac{100}{101}\cdots\frac{N-1}{N} = \frac{100}{N} \to 0.$$
-
-| Không trở lại nữa sau ngày | Một trống | Hai trống |
-| --- | --- | --- |
-| 1 | 0 | 1/2 |
-| 9 | 0 | 9/10 |
-| 99 | 0 | 99/100 |
-| $n$ | 0 | $n/(n+1)$ |
-
-**Người thư ký lười.** Vì sao các ngày phải độc lập? Có một người thư ký lười không muốn ngày nào cũng bốc bóng. Ông ta quay kim trên một mặt đồng hồ đúng *một lần*, rồi ghi: ngày $n$ là đỏ nếu kim dừng trong $\frac1n$ đầu tiên của mặt đồng hồ. Ngày nào cũng có đúng xác suất $\frac1n$, và ai chỉ xem một ngày thì chẳng nhận ra điều gì. Nhưng nếu kim dừng ở 0,03 thì ngày 33 là đỏ, và sau đó không còn ngày đỏ nào nữa. Bổ đề thứ nhất không ngại thư ký lười. Bổ đề thứ hai thì có.
-
-## Thử tại nhà: cọc bài lớn dần
-
-Lấy một cỗ bài, trong đó có một lá đánh dấu chéo đỏ. Bắt đầu với một mình lá ấy, và trước mỗi lần rút tiếp theo thì thêm một lá thường. Xáo kỹ, rút một lá, rồi trả lại. Ghi lại những ngày rút trúng dấu đỏ, cho đến ngày 32. Trung bình có khoảng bốn ngày.
-
-Bây giờ làm như thế với hai cọc bài, và chỉ ghi những ngày cả hai cọc cùng ra dấu đỏ. Ngày thứ nhất lúc nào cũng được tính. Trong khoảng một nửa số ván, đó là ngày duy nhất.
-
-::: {.play #two-drums}
-![](figs/play-still.svg)
-
-**Cuốn sổ trống.** Bạn quay trống suốt bốn mươi lăm năm. Mỗi hàng có số ngày gấp đôi hàng trước. Đầu tiên bạn có một trống, rồi hai trống, và cuối cùng bạn cho biết từ ngày nào bà Corlod được ngủ yên. *Trên giấy: với một trống, cứ mỗi hàng thì tung một đồng xu. Ngửa nghĩa là hàng ấy có ít nhất một ngày đỏ.*
-:::
-
-## Câu đố
-
-1. Hôm nay là ngày thứ mười và có một trống. Vụ kiện không bị gọi lần nào cho đến ngày bốn mươi thì chắc đến đâu?
-2. Một người tung đồng xu mãi mãi. Ngày thứ $n$ người ấy tung $n$ lần, và ngày ấy là đỏ nếu lần nào cũng ra ngửa. Những ngày đỏ cứ trở lại mãi, hay sẽ dừng?
-3. Một con mèo đi trên bàn phím mãi mãi. Có 26 phím, mỗi bước chân trúng một phím, phím nào cũng như phím nào và không nhớ gì bước trước. Có lúc nào nó gõ ra chữ MATH không? Mấy lần?
-
-::: answers
-**1.** $\frac{10}{11}\cdot\frac{11}{12}\cdots\frac{39}{40} = \frac{10}{40} = \frac14$. Số ngày tăng gấp đôi hai lần, nên đó là một nửa của một nửa. **2.** Sẽ dừng. Các xác suất là $\frac12, \frac14, \frac18, \dots$, và tất cả cộng lại bằng một. Từ ngày thứ năm trở đi, mọi thứ còn ở phía trước chỉ là $\frac1{16}$. **3.** Hãy cắt dòng chữ thành từng mẩu bốn chữ cái. Mỗi mẩu là MATH với xác suất $\frac{1}{26^4} = \frac{1}{456976}$. Số ấy nhỏ, nhưng nó không nhỏ dần đi, nên tổng là vô hạn. Các mẩu độc lập với nhau. Vậy với xác suất một, nó gõ ra MATH, và gõ ra vô hạn lần. Euclid bảo nó chẳng đời nào làm thế.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Không có cái trống nào quay mãi mãi, và chẳng thành phố nào bền đến thế. "Trở lại mãi mãi" là một câu nói về vô tận ngày, mà chưa ai có nhiều ngày như vậy. Điều ta kiểm tra được là câu về một trăm ngày: đó là một nửa, hôm nay cũng thế mà một nghìn năm nữa cũng thế.
-
-Và ngay trong truyện này, vẫn có thể có một vụ không bao giờ trở lại dù chỉ có một trống. Chuyện ấy có thể xảy ra. Chỉ là nó có xác suất bằng không, cũng như đồng xu cứ sấp mãi mãi.
-
-## Trên bến tàu
-
-Thứ Sáu, cả hai trống đều im. Thứ Bảy cũng im, và bà Corlod ngủ đến tận tám giờ.
-
-"Thế này thì dễ chịu," bà nói, "nhưng vẫn chưa ai biết là xe nào."
-
-Đúng thế. Hóa đơn ngọn đèn vẫn nằm chỗ ông ở Sở Đèn, bốn phần chín vẫn là bốn phần chín, và trước khách sạn vẫn treo chiếc đèn lồng lấy dưới hầm lên.
-
-Tối thứ Bảy, ông Bodmur đặt lên mỗi bàn ăn sáng một tờ giấy. Ông vẽ trên đó ba cánh cửa, và mất đúng một giờ, vì ông là người kỹ tính. *Chín giờ sáng mai*, bên dưới ghi như thế. *Sau một trong ba cánh cửa này là bữa sáng lớn có bánh quế. Một vị khách được chọn. Rồi tôi sẽ giúp một chút.*
-
-"Ông ấy nói *giúp* là giúp thế nào nhỉ?" Alice hỏi.
-
-"Thì là giúp thôi," Oliver nói. "Chuyện ấy thì rắc rối vào đâu được?"
-
-## Một tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chưa ai biết · Hai số nguyên tố, rồi sao nữa?**
-
-Với mỗi số nguyên tố lẻ $p$, số $2^{p-1}-1$ là bội của $p$. Rất hiếm khi nó còn là bội của $p^2$. Năm 1913, Waldemar Meissner tìm ra số nguyên tố đầu tiên như thế, là 1093, và năm 1922, N. G. W. H. Beeger tìm ra số thứ hai, là 3511. Chúng được gọi là số nguyên tố Wieferich. Từ đó đến nay người ta đã xem hết các số nguyên tố đến $2^{64}$, tức là khoảng 18 kèm theo mười tám số không, mà không có số thứ ba. Rồi sẽ có, hay không bao giờ nữa? Ta có thể coi đó như một cái trống ra đỏ ở số $p$ với xác suất $\frac1p$. Khi ấy sẽ có vô hạn số, nhưng chúng đến rất chậm. Từ điển số nguyên tố trả lời câu hỏi có vô hạn số như thế hay không, tạm dịch: "Có lẽ, nhưng người ta biết rất ít về cách chúng phân bố."
-
-*Nguồn: Bách khoa toàn thư trực tuyến về các dãy số nguyên (OEIS), A001220; mục "Wieferich" của từ điển số nguyên tố trên t5k.org. Cuộc tìm kiếm đến $2^{64}$ xong vào tháng 12 năm 2022.*
-:::
-
-::: links
-**Truyện sau:** 2.6, *Ba cánh cửa và một chủ nhà*, có bánh quế, và có một người chỉ muốn giúp.
-
-**Quay lại:** 2.4, *Người chơi trụ được bao lâu?*, để gặp những đồng xu không nhớ gì. Và 1.2, *Đồng xu không buộc phải dừng*, nơi bác khuân vác ngồi nghỉ lần đầu tiên.
-
-**Bưu thiếp từ ga P3** (Lý thuyết xác suất): *"Hai em thân mến, bọn anh có cả một ngăn kéo những câu đúng với xác suất một. Không câu nào có xác suất một phần ba cả. Với những thứ độc lập, chuyện xảy ra ở tận cuối bao giờ cũng là chắc chắn hoặc vô vọng. Nhớ mang bánh quế đến nhé."*
-
-**Trong Math3 Handbook:** P1, mục 2.5, định nghĩa `def:limsup-events`, các định lý `thm:borel-cantelli-first` và `thm:borel-cantelli-second`, cùng ví dụ `ex:cp-monkey`.
-:::
+*Nguồn: "No words to describe monkeys' play", BBC News, ngày 9 tháng 5 năm 2003.*
