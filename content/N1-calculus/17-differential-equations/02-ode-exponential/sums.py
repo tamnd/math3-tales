@@ -38,6 +38,8 @@ if __name__ == '__main__':
     assert round(log(100) / K, 1) == 46.1 and round(log(1000) / K) == 69 and snow(46) > 10 > snow(47)
     assert [round(tea(t), 1) for t in (0, 5, 10, 15, 20)] == [90, 80, 71.4, 64.1, 57.8]
     assert round(COOL, 4) == .0308 and abs(tea(5) - 80) < 1e-12 and round(log(70 / 30) / COOL, 1) == 27.5 and round(tea(40)) == 40
+    assert [round(v, 3) for v in (log(6 / 7), log(3 / 7))] == [-.154, -.847] and round(log(3 / 7) / log(6 / 7), 1) == 5.5
+    assert round(log(.3) / log(.5), 2) == 1.74
     assert all(abs(slope(tea, t) + COOL * (tea(t) - ROOM)) < 1e-5 for t in range(1, 40))
     assert round(AGE) == 9953 and round(AGE / CARBON, 2) == 1.74 and .3 > .25 and .3 < .5
     # questions: 5 percent interest in 10 years, and y' = -3y with y(1) = 2

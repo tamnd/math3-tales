@@ -15,7 +15,7 @@ How long does such a heap last? Professor Abel had not weighed it. He had held a
 | 800 | 80 |
 | 500 | 50 |
 
-A large heap has a lot of surface and loses a lot, a small one loses little. In this hollow it is always one tenth of what lies there, per day. Alice looked at the heap for a week, and at the end of the week half of it was gone. Then she filled in the date. If half goes in one week, the whole heap goes in two, she reckoned, and she wrote down day 14.
+A large heap loses a lot, a small one loses little. In this hollow it is always one tenth of what lies there, per day. That is what the measurement says, and we take it as our rule. Alice looked at the heap for a week, and at the end of the week half of it was gone. Then she filled in the date. If half goes in one week, the whole heap goes in two, she reckoned, and she wrote down day 14.
 
 ![Figure 1. Alice's plan: a straight line from day 0 through day 7 to the ground. The heap follows the curve.](figs/01-en.svg)
 
@@ -29,7 +29,7 @@ $$y'=-\frac{y}{10}.$$
 
 The minus sign is there because the snow gets less. It is a differential equation as in the basin of 17.1, and we look for the curve that starts at 1,000. Does it perhaps lie at 900 after one day, since a tenth goes in a day?
 
-That is close, but it is too low. The stream carries 100 tonnes per day only at the first moment. At noon the heap is already smaller, and the stream is thinner. Whoever looks twice in the day and takes a twentieth each time gets $1000\cdot0.95\cdot0.95=902.5$. Whoever looks each hour gets a little more again.
+That is close, but it is too low. The stream carries 100 tonnes per day only at the first moment. At noon the heap is already smaller, and the stream is thinner. If one looks again at noon and takes a twentieth each time, one gets $1000\cdot0.95\cdot0.95=902.5$. If one looks each hour, one gets a little more again.
 
 | How often one looks in the first day | Snow left after the day |
 |---|---:|
@@ -44,13 +44,13 @@ $$y=1000\,e^{-t/10}$$
 
 has the slope $-\frac{y}{10}$ at each moment. It starts at 1,000, and after one day it is at about 904.8. After 7 and 14 days it gives 496.6 and 246.6, as in the hollow.
 
-![Figure 2. The first day, enlarged. One look gives a straight line to 900. Two looks give a bent line, and the curve looks at each moment.](figs/02-en.svg)
+![Figure 2. The first day from noon to midnight, enlarged, so the axis begins at 900. With one look the line goes straight on to 900. With a second look at noon it bends. The curve looks at each moment.](figs/02-en.svg)
 
 ## Could it be another one?
 
 One curve has been found that starts at 1,000 and obeys. But for the invitation this is not enough. Perhaps there is a second curve that also starts at 1,000 and also obeys, and the snow follows that one. In 17.1 we took on trust that there is none. Now we can prove it.
 
-Next to the heap we put a glass in which water rises. At the start it holds 1 litre, and it always grows by one tenth of its content per day. So it grows by the same rule by which the snow shrinks, and we know its content: $e^{t/10}$ litres. Each week we multiply the snow by the glass.
+Next to the heap we put a glass in which water rises. At the start it holds 1 litre, and it always grows by one tenth of its content per day. So it grows by the same rule by which the snow shrinks, and we know its content: $e^{t/10}$ litres. One of the two gets smaller in the same proportion in which the other gets larger. So perhaps the changes cancel if we multiply the two. We try it once a week.
 
 | Day | Snow (tonnes) | Glass (litres) | Snow times glass |
 |---:|---:|---:|---:|
@@ -63,7 +63,7 @@ The numbers for the snow and the glass are rounded, but the product stays at 1,0
 
 $$(yw)'=y'w+yw'=-\frac{yw}{10}+\frac{yw}{10}=0.$$
 
-What the snow takes away from the product, the glass gives back, at each moment. A thing with the slope 0 does not change (Chapter 8). It begins with $1000\cdot1$, so it is always 1,000, and the snow must be 1,000 divided by the glass. That is our curve. There is no second one, because we did not ask which curve $y$ was.
+What the snow takes away from the product, the glass gives back, at each moment. A thing with the slope 0 does not change (Chapter 8). It begins with $1000\cdot1$, so it is always 1,000, and the snow must be 1,000 divided by the glass. That is our curve. We never asked which curve $y$ was, so every curve that starts at 1,000 and obeys is this one.
 
 ![Figure 3. The snow shrinks and the glass grows, and their product stays on one level.](figs/03-en.svg)
 
@@ -75,10 +75,10 @@ What the snow takes away from the product, the glass gives back, at each moment.
 | The glass said, "When my load is small,
 |     I, too, am rather slow."
 |
-| The heap said, "I shall hide my weight
-|     And hold it to my chest."
-| The glass said, "Tell me but the date,
-|     And I shall know the rest."
+| The heap said, "Nobody can weigh
+|     A heap as big as me."
+| The glass said, "Only name the day,
+|     Divide by me, and see."
 :::
 
 ## Seven days for every half
@@ -95,7 +95,7 @@ So on which date is the hollow empty? The curve gives none, because $1000e^{-t/1
 
 ## The tea sinks to twenty degrees
 
-They were cold after the picnic, and in the wash house there was tea. The room had 20 degrees, the tea 90. After five minutes it had 80. Oliver likes his tea at 50 degrees, and since it had lost 10 degrees in five minutes, he wanted to come back after twenty.
+They were cold after the picnic, and in the wash house there was tea. The room had 20 degrees, the tea 90. After five minutes it had 80. Oliver likes his tea at 50 degrees, and since it had lost 10 degrees in five minutes, he planned twenty minutes from the pouring.
 
 Would the tea obey the same rule? Not with its temperature: tea does not fall to 0 degrees in a warm room. What dies away is the excess over the room. It was 70 degrees at first and 60 after five minutes. The rule says that the excess always loses the same part of itself, so it has the factor $\frac67$ in each five minutes.
 
@@ -109,7 +109,7 @@ Would the tea obey the same rule? Not with its temperature: tea does not fall to
 
 ![Figure 5. The tea sinks toward the room, not toward zero. It passes 50 degrees after about 27.5 minutes.](figs/05-en.svg)
 
-After twenty minutes the tea was still too hot, and Oliver sat down to find out the right time. The excess must be 30, so he needed the power of $\frac67$ that is $\frac37$. He found 27.5 minutes. He was proud of the result, and when he looked up, 40 minutes had passed and the tea was at 40 degrees.
+After twenty minutes the tea was still too hot, and Oliver sat down to find out the right time. After $n$ times five minutes the excess is $70\cdot\left(\frac67\right)^n$, and it must be 30. So $\left(\frac67\right)^n=\frac37$. The logarithm brings $n$ down from the exponent: $n\ln\frac67=\ln\frac37$, that is $-0.154\,n=-0.847$, and $n\approx5.5$. That makes 27.5 minutes. He was proud of the result, and when he looked up, 40 minutes had passed and the tea was at 40 degrees.
 
 That the excess dies away in this way is again a rule from measurements. It holds well for a cup in a calm room, and it fails when somebody blows on it.
 
@@ -117,7 +117,7 @@ That the excess dies away in this way is again a rule from measurements. It hold
 
 On day 14 a black trunk had looked out of the edge of the snow. Lummane had a splinter of it with them. While a tree lives, it takes in carbon from the air, and a tiny part of that is a kind that decays, carbon-14. After the death of the tree nothing new comes in, and what is there goes by the rule of the snow, but with a half-life of about 5,730 years.
 
-The splinter had only 30 percent of the carbon-14 of fresh wood. That is less than a half and more than a quarter, so between one and two half-lives have gone by. The logarithm gives the place between them: about 1.74 half-lives, or 9,950 years. The sum trusts that the air contained as much carbon-14 then as now. That is not quite true, and laboratories correct for it with old trees whose rings one can count.
+The splinter had only 30 percent of the carbon-14 of fresh wood. That is less than a half and more than a quarter, so between one and two half-lives have gone by. Here $\left(\frac12\right)^n=0.3$, so $n=\frac{\ln0.3}{\ln0.5}\approx1.74$ half-lives, or 9,950 years. The sum trusts that the air contained as much carbon-14 then as now. That is not quite true, and laboratories correct for it with old trees whose rings one can count.
 
 ## The road so far
 
@@ -161,6 +161,6 @@ This closes the gap of 17.1: there the distance from the stick obeyed $g'=g$, so
 
 ## History notes
 
-**A test with things whose age was known.** In 1960 Willard Libby received the Nobel Prize in Chemistry for his method of finding ages with carbon-14. The speech at the ceremony tells how he tested it. His group took charcoal and wood from Egyptian graves whose dates were known from other sources, some of them about 5,000 years old and others about 2,000. They also took heartwood of redwoods and Douglas firs, whose rings can be counted. The half-life used in the speech is 5,600 years: after this time one half is left, and after another 5,600 years a quarter.
+**A test with things whose age was known.** In 1960 Willard Libby received the Nobel Prize in Chemistry for his method of finding ages with carbon-14. The speech at the ceremony tells how he tested it. His group took charcoal and wood from Egyptian graves whose dates were known from other sources, some of them about 5,000 years old and others about 2,000. They also took heartwood of redwoods and Douglas firs, whose rings can be counted. The half-life used in the speech is 5,600 years: after this time one half is left, and after another 5,600 years a quarter. Later measurements gave the 5,730 years of this tale.
 
 *Source: Presentation speech, The Nobel Prize in Chemistry 1960, nobelprize.org.*

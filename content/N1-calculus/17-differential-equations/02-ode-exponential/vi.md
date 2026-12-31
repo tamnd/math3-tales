@@ -1,5 +1,5 @@
 ---
-title: Tuyết tan theo độ lớn của nó
+title: Đống càng to, tan càng nhanh
 form: 2
 quote: "Nhớ mang theo ghế. Bàn thì để hôm khác."
 by: "Dòng ghi thêm dưới tờ giấy mời, nét chữ của Alice"
@@ -7,7 +7,7 @@ by: "Dòng ghi thêm dưới tờ giấy mời, nét chữ của Alice"
 
 Trên tờ giấy mời đã có chỗ, có giờ, có cả bánh ngọt, chỉ thiếu ngày. Chỗ hẹn là khoảng đất trũng sau nhà giặt, nơi có một cái bàn đá. Lúc này chưa ai thấy cái bàn, vì một đống tuyết đang nằm đè lên. Đống tuyết nặng chừng 1000 tấn, và tuyết chưa tan thì chưa có buổi dã ngoại nào.
 
-Một đống tuyết như thế nằm được bao lâu? Giáo sư Abel không đem tuyết ra cân. Ông hứng một cái xô dưới dòng nước nhỏ chảy ra ở chân đống. Nước chảy đi bao nhiêu thì vừa có bấy nhiêu tuyết tan, nên dòng nước cho biết đống tuyết đang nhỏ đi nhanh chừng nào. Chỗ trũng ấy khuất nắng, và tháng này ngày nào cũng ấm như ngày nào.
+Một đống tuyết như thế nằm được bao lâu? Giáo sư Abel không đem tuyết ra cân. Ông hứng một cái xô dưới dòng nước nhỏ chảy ra ở chân đống. Nước chảy đi bao nhiêu thì vừa có bấy nhiêu tuyết tan, nên dòng nước cho biết đống tuyết đang nhỏ đi nhanh chừng nào. Chỗ trũng ấy khuất nắng, và tháng này ngày nào cũng ấm như nhau.
 
 | Tuyết trong đống (tấn) | Dòng nước mang đi, tính bằng tấn mỗi ngày |
 |---:|---:|
@@ -15,7 +15,7 @@ Một đống tuyết như thế nằm được bao lâu? Giáo sư Abel không 
 | 800 | 80 |
 | 500 | 50 |
 
-Đống to phơi ra nhiều nên mất nhiều, đống nhỏ mất ít. Ở chỗ trũng này, lúc nào mức hao mỗi ngày cũng bằng một phần mười chỗ tuyết đang có. Cô bé Alice theo dõi suốt một tuần, và đến cuối tuần thì một nửa đã tan. Cô liền điền ngày vào giấy mời. Một tuần tan một nửa thì hai tuần tan hết, cô nhẩm như vậy, rồi viết: ngày 14.
+Đống to mất nhiều, đống nhỏ mất ít. Ở chỗ trũng này, lúc nào mức hao mỗi ngày cũng bằng một phần mười chỗ tuyết đang có. Phép đo cho biết như thế, và ta lấy đó làm chỉ dẫn. Alice theo dõi suốt một tuần, và đến cuối tuần thì một nửa đã tan. Cô liền điền ngày vào giấy mời. Một tuần tan một nửa thì hai tuần tan hết, cô nhẩm như vậy, rồi viết: ngày 14.
 
 ![Hình 1. Kế hoạch của Alice: một đường thẳng từ ngày 0 qua ngày 7 xuống đến đất. Đống tuyết thì đi theo đường cong.](figs/01-vi.svg)
 
@@ -27,16 +27,16 @@ Gọi $t$ là thời gian tính bằng ngày, $y$ là lượng tuyết tính b�
 
 $$y'=-\frac{y}{10}.$$
 
-Có dấu trừ vì tuyết mỗi lúc một ít. Đây là một phương trình vi phân, giống như trong bồn nước ở truyện 17.1, và ta tìm đường cong xuất phát từ 1000. Mỗi ngày mất một phần mười, vậy sau một ngày có phải còn 900 không?
+Có dấu trừ vì tuyết mỗi lúc một ít. Đây là một phương trình vi phân như ở truyện 17.1. Từ nay ta cũng gọi phương trình như thế là một **chỉ dẫn**. Ta tìm đường cong xuất phát từ 1000. Mỗi ngày mất một phần mười, vậy sau một ngày có phải còn 900 không?
 
-Gần đúng, nhưng hơi thấp. Dòng nước chỉ mang đi 100 tấn mỗi ngày ở đúng lúc đầu tiên. Đến trưa đống tuyết đã nhỏ hơn và dòng nước cũng yếu hơn. Ai nhìn lại hai lần trong ngày, mỗi lần trừ đi một phần hai mươi, sẽ được $1000\cdot0{,}95\cdot0{,}95=902{,}5$. Ai nhìn lại từng giờ thì được nhiều hơn một chút nữa.
+Gần đúng, nhưng hơi thấp. Dòng nước chỉ mang đi 100 tấn mỗi ngày ở đúng lúc đầu tiên. Đến trưa đống tuyết đã nhỏ hơn và dòng nước cũng yếu hơn. Nếu đến trưa tính lại, mỗi nửa ngày trừ đi một phần hai mươi, thì được $1000\cdot0{,}95\cdot0{,}95=902{,}5$. Nếu tính lại từng giờ thì được nhiều hơn một chút nữa.
 
-| Ngày đầu nhìn lại mấy lần | Tuyết còn lại sau một ngày |
+| Ngày đầu tính mấy lần | Tuyết còn lại sau một ngày |
 |---|---:|
 | Một lần | 900,0 |
 | Hai lần | 902,5 |
-| Từng giờ | 904,6 |
-| Từng lúc một | 904,8 |
+| Tính lại từng giờ | 904,6 |
+| Tính lại từng lúc một | 904,8 |
 
 Dòng cuối lấy từ một hàm số ta đã biết. Độ dốc của $e^x$ là $e^x$. Thay $x$ bằng $-\frac{t}{10}$ thì quy tắc đạo hàm của hàm hợp thêm vào thừa số $-\frac1{10}$, cho nên
 
@@ -44,13 +44,13 @@ $$y=1000\,e^{-t/10}$$
 
 lúc nào cũng có độ dốc $-\frac{y}{10}$. Hàm này xuất phát từ 1000, và sau một ngày còn khoảng 904,8. Sau 7 và 14 ngày, công thức cho 496,6 và 246,6, đúng như ở chỗ trũng.
 
-![Hình 2. Ngày đầu tiên, phóng to. Nhìn một lần cho đường thẳng xuống 900. Nhìn hai lần cho đường gãy. Đường cong thì nhìn lại từng lúc một.](figs/02-vi.svg)
+![Hình 2. Nửa sau của ngày đầu tiên, phóng to, nên trục bắt đầu từ 900. Tính một lần thì đường đi thẳng xuống 900. Tính lại lúc trưa thì đường gãy ở đó. Đường cong được tính lại từng lúc một.](figs/02-vi.svg)
 
 ## Biết đâu còn đường khác?
 
 Ta đã có một đường cong xuất phát từ 1000 và biết nghe lời. Nhưng để ghi giấy mời thì thế chưa đủ. Biết đâu còn đường thứ hai cũng xuất phát từ 1000, cũng nghe lời, và tuyết lại đi theo đường ấy. Ở truyện 17.1 ta đã tạm tin là không có. Bây giờ ta chứng minh được.
 
-Ta đặt cạnh đống tuyết một cái cốc có nước dâng lên. Lúc đầu cốc chứa 1 lít, và lúc nào mức tăng mỗi ngày cũng bằng một phần mười chỗ nước đang có. Tuyết giảm theo kiểu nào thì nước trong cốc tăng theo đúng kiểu ấy, nên ta biết lượng nước: $e^{t/10}$ lít. Cứ mỗi tuần ta lấy số tấn tuyết nhân với số lít nước.
+Ta đặt cạnh đống tuyết một cái cốc có nước dâng lên. Lúc đầu cốc chứa 1 lít, và lúc nào mức tăng mỗi ngày cũng bằng một phần mười chỗ nước đang có. Tuyết giảm theo kiểu nào thì nước trong cốc tăng theo đúng kiểu ấy, nên ta biết lượng nước: $e^{t/10}$ lít. Một bên giảm theo tỉ lệ nào thì bên kia tăng theo đúng tỉ lệ ấy. Vậy nếu nhân hai bên với nhau, có thể hai thay đổi sẽ bù cho nhau. Cứ mỗi tuần ta thử một lần.
 
 | Ngày | Tuyết (tấn) | Cốc nước (lít) | Tuyết nhân cốc nước |
 |---:|---:|---:|---:|
@@ -63,9 +63,9 @@ Số tấn tuyết và số lít nước đã làm tròn, còn tích thì đúng
 
 $$(yw)'=y'w+yw'=-\frac{yw}{10}+\frac{yw}{10}=0.$$
 
-Tuyết lấy đi của tích bao nhiêu thì cốc nước trả lại bấy nhiêu, ở từng lúc một. Đại lượng có độ dốc 0 thì không thay đổi (Chương 8). Lúc đầu tích là $1000\cdot1$, vậy lúc nào cũng là 1000, và lượng tuyết buộc phải bằng 1000 chia cho lượng nước trong cốc. Đó chính là đường cong của ta. Không có đường thứ hai, vì suốt phép tính ta không hề hỏi $y$ là đường nào.
+Tuyết lấy đi của tích bao nhiêu thì cốc nước trả lại bấy nhiêu, ở từng lúc một. Đại lượng có độ dốc 0 thì không thay đổi (Chương 8). Lúc đầu tích là $1000\cdot1$, vậy lúc nào cũng là 1000, và lượng tuyết buộc phải bằng 1000 chia cho lượng nước trong cốc. Đó chính là đường cong của ta. Ta không hề hỏi $y$ là đường nào, nên mọi đường xuất phát từ 1000 và biết nghe lời đều là đường này.
 
-![Hình 3. Tuyết giảm, nước trong cốc tăng, còn tích của chúng nằm yên ở một mức.](figs/03-vi.svg)
+![Hình 3. Tuyết giảm, nước trong cốc tăng, còn tích của chúng không đổi.](figs/03-vi.svg)
 
 ::: {.verse}
 **Đống tuyết và cốc nước**
@@ -73,20 +73,20 @@ Tuyết lấy đi của tích bao nhiêu thì cốc nước trả lại bấy nh
 | Tuyết rằng: "Tôi lớn hao nhiều,
 | Càng vơi càng chậm, sớm chiều tan lâu."
 | Cốc rằng: "Tôi chậm lúc đầu,
-| Càng đầy càng gấp, về sau càng nhiều."
-| Tuyết rằng: "Nặng mấy, tôi liều
-| Giấu không cho biết, xem nhiều ít sao."
-| Cốc rằng: "Chỉ hỏi ngày nào,
-| Lấy nghìn chia nước, ra bao nhiêu liền."
+| Càng đầy càng gấp, về sau dâng trào."
+| Tuyết rằng: "Chẳng có cân nào
+| Cân tôi cho nổi, biết sao mà lần."
+| Cốc rằng: "Nào có cần cân,
+| Lấy nghìn chia nước, ra phần tuyết đây."
 :::
 
-## Bảy ngày cho mỗi nửa
+## Cứ bảy ngày lại vơi một nửa
 
 Bao giờ thì một nửa đống tuyết tan hết? Ta phải giải $e^{-t/10}=\frac12$. Logarit tự nhiên ở Chương 11 làm ngược lại phép lũy thừa của $e$, và cho
 
 $$t=10\ln2\approx6{,}93.$$
 
-Con số 1000 đã biến mất khỏi phép tính. Một đống 40 tấn nằm ở chỗ trũng ấy cũng cần 6,93 ngày để tan nửa đầu. Qua những ngày đó, phần còn lại cũng là một đống tuyết như bao đống khác, nên lại cần 6,93 ngày để tan một nửa. Khoảng thời gian này gọi là **chu kỳ bán rã**, nghĩa là thời gian để còn lại một nửa. Bác Lummane mỗi ngày đi một nửa quãng đường còn lại cũng theo đúng đường cong ấy, với chu kỳ là một ngày.
+Con số 1000 đã biến mất khỏi phép tính. Một đống 40 tấn nằm ở chỗ trũng ấy cũng cần 6,93 ngày để tan nửa đầu. Qua những ngày đó, phần còn lại cũng là một đống tuyết như bao đống khác, nên lại cần 6,93 ngày để tan một nửa. Khoảng thời gian này gọi là **chu kỳ bán rã**, nghĩa là thời gian để còn lại một nửa. Bác Lummane mỗi ngày đi một nửa quãng đường còn lại cũng theo đúng đường cong ấy, với chu kỳ bán rã là một ngày.
 
 ![Hình 4. Cứ 6,93 ngày tuyết lại còn một nửa, dù trước đó có bao nhiêu.](figs/04-vi.svg)
 
@@ -94,11 +94,11 @@ Vậy ngày nào chỗ trũng sạch tuyết? Đường cong không cho ngày n�
 
 ## Trà nguội về hai mươi độ
 
-Sau buổi dã ngoại ai cũng lạnh, may mà trong nhà giặt có trà. Trong phòng 20 độ, trà 90 độ. Năm phút sau, trà còn 80 độ. Oliver thích uống trà ở 50 độ. Năm phút nguội đi 10 độ, vậy hai mươi phút nữa cậu quay lại là vừa.
+Sau buổi dã ngoại ai cũng lạnh, may mà trong nhà giặt có trà. Trong phòng 20 độ, trà 90 độ. Năm phút sau, trà còn 80 độ. Oliver thích uống trà ở 50 độ. Năm phút nguội đi 10 độ, vậy tính từ lúc rót, đủ hai mươi phút là vừa.
 
-Trà có theo cùng một chỉ dẫn với tuyết không? Nhiệt độ của trà thì không: để trong phòng ấm, trà không thể nguội xuống 0 độ. Thứ tắt dần là phần nóng hơn phòng. Lúc đầu phần ấy là 70 độ, sau năm phút là 60. Chỉ dẫn nói rằng phần nóng hơn lúc nào cũng mất đi cùng một tỉ lệ của chính mình, nên cứ năm phút lại được nhân với $\frac67$.
+Trà có theo cùng một chỉ dẫn với tuyết không? Nhiệt độ của trà thì không: để trong phòng ấm, trà không thể nguội xuống 0 độ. Cái giảm dần là **độ chênh** giữa trà và phòng. Lúc đầu độ chênh là 70 độ, sau năm phút là 60. Chỉ dẫn nói rằng độ chênh lúc nào cũng mất đi cùng một tỉ lệ của chính mình, nên cứ năm phút lại được nhân với $\frac67$.
 
-| Phút | Oliver tính | Phần nóng hơn phòng | Trà |
+| Phút | Oliver tính | Độ chênh | Trà |
 |---:|---:|---:|---:|
 | 0 | 90 | 70 | 90 |
 | 5 | 80 | 60 | 80 |
@@ -108,15 +108,15 @@ Trà có theo cùng một chỉ dẫn với tuyết không? Nhiệt độ của 
 
 ![Hình 5. Trà nguội dần về nhiệt độ phòng, không phải về 0 độ. Sau khoảng 27,5 phút trà đi qua mức 50 độ.](figs/05-vi.svg)
 
-Sau hai mươi phút trà vẫn còn quá nóng, nên Oliver ngồi xuống tìm cho ra đúng lúc. Phần nóng hơn phải còn 30 độ, vậy cậu cần biết lũy thừa nào của $\frac67$ thì bằng $\frac37$. Cậu tìm được 27,5 phút. Đang lúc đắc ý, cậu ngẩng lên thì đã qua 40 phút, và trà còn 40 độ.
+Sau hai mươi phút trà vẫn còn quá nóng, nên Oliver ngồi xuống tìm cho ra đúng lúc. Sau $n$ lần năm phút, độ chênh là $70\cdot\left(\frac67\right)^n$, và phải còn 30 độ. Vậy $\left(\frac67\right)^n=\frac37$. Logarit đưa $n$ từ số mũ xuống: $n\ln\frac67=\ln\frac37$, tức là $-0{,}154\,n=-0{,}847$, nên $n\approx5{,}5$. Đó là 27,5 phút. Đang lúc đắc ý, cậu ngẩng lên thì đã qua 40 phút, và trà còn 40 độ.
 
-Phần nóng hơn tắt dần theo kiểu ấy cũng lại là một chỉ dẫn lấy từ phép đo. Với một tách trà trong phòng lặng gió thì khá khớp, còn có người thổi vào thì hỏng.
+Độ chênh giảm như thế lại là một chỉ dẫn lấy từ phép đo. Với một tách trà trong phòng lặng gió thì khá khớp, còn có người thổi vào thì hỏng.
 
 ## Chiếc đồng hồ trong thớ gỗ
 
 Hôm ngày 14, ở mép đống tuyết ló ra một thân cây đen. Bác Lummane mang về một mảnh dăm. Khi còn sống, cây lấy cacbon từ không khí, và một phần rất nhỏ trong đó là loại sẽ phân rã, gọi là cacbon-14. Cây chết rồi thì không có gì thêm vào nữa, chỗ đang có giảm dần theo chỉ dẫn của tuyết, nhưng chu kỳ bán rã là khoảng 5730 năm.
 
-Mảnh dăm chỉ còn 30 phần trăm lượng cacbon-14 của gỗ tươi. Số ấy bé hơn một nửa và lớn hơn một phần tư, vậy đã qua hơn một mà chưa đến hai chu kỳ. Logarit chỉ đúng chỗ nằm giữa: khoảng 1,74 chu kỳ, tức là 9950 năm. Phép tính này tin rằng không khí thời ấy có nhiều cacbon-14 như bây giờ. Điều đó không hẳn đúng, và các phòng thí nghiệm sửa lại nhờ những cây già mà ta đếm được vòng gỗ.
+Mảnh dăm chỉ còn 30 phần trăm lượng cacbon-14 của gỗ tươi. Số ấy bé hơn một nửa và lớn hơn một phần tư, vậy đã qua hơn một mà chưa đến hai chu kỳ bán rã. Ở đây $\left(\frac12\right)^n=0{,}3$, nên $n=\frac{\ln0{,}3}{\ln0{,}5}\approx1{,}74$ chu kỳ bán rã, tức là 9950 năm. Phép tính này tin rằng không khí thời ấy có nhiều cacbon-14 như bây giờ. Điều đó không hẳn đúng, và các phòng thí nghiệm hiệu chỉnh nhờ những cây già mà ta đếm được vòng gỗ.
 
 ## Con đường đã đi
 
@@ -135,7 +135,7 @@ Cách đọc các ký hiệu: $k$ là tỉ lệ mà $y$ thay đổi trong một 
 
 *Chứng minh.* Quy tắc đạo hàm của hàm hợp cho thấy $Ce^{kx}$ là nghiệm. Bây giờ cho $y$ là một nghiệm bất kỳ và đặt $g=ye^{-kx}$. Khi đó $g'=(y'-ky)e^{-kx}=0$, nên $g$ bằng một hằng số $C$ trên khoảng ấy, tức là $y=Ce^{kx}$. Giá trị ban đầu cho $C=y_0e^{-kx_0}$.
 
-Chỗ còn thiếu ở truyện 17.1 nay đã đủ: ở đó khoảng cách đến cây gậy thỏa mãn $g'=g$, vậy khoảng cách ấy là $Ce^x$. Với một mức $R$ không đổi, chẳng hạn nhiệt độ phòng, phương trình là $y'=-k(y-R)$. Phần chênh $u=y-R$ có đạo hàm $u'=y'=-ku$, nên $y=R+Ce^{-kt}$.
+Chỗ còn thiếu ở truyện 17.1 nay đã đủ: ở đó khoảng cách đến cây gậy thỏa mãn $g'=g$, vậy khoảng cách ấy là $Ce^x$. Với một mức $R$ không đổi, chẳng hạn nhiệt độ phòng, phương trình là $y'=-k(y-R)$. Độ chênh $u=y-R$ có đạo hàm $u'=y'=-ku$, nên $y=R+Ce^{-kt}$.
 
 ## Sổ tay của Alice
 
@@ -145,7 +145,7 @@ Chỗ còn thiếu ở truyện 17.1 nay đã đủ: ở đó khoảng cách đ�
 | Độ dốc thuộc về từng lúc | 904,8 chứ không phải 900 | Khỏi lẫn tốc độ với lượng mất trong cả ngày |
 | Cốc nước dâng | Tuyết nhân cốc nước luôn là 1000 | Chứng minh không còn nghiệm nào khác |
 | Chu kỳ bán rã | 6,93 ngày cho mỗi nửa | Tính mà không cần biết có bao nhiêu |
-| Phần chênh so với một mức | Tách trà trong phòng 20 độ | Nguội đi và ấm lên |
+| Độ chênh so với một mức | Tách trà trong phòng 20 độ | Nguội đi và ấm lên |
 | Mô hình có giới hạn | Mảng tuyết cuối cùng trên bàn đá | Biết lúc nào thôi tin đường cong |
 
 ## Thử nghĩ xem
@@ -160,6 +160,6 @@ Chỗ còn thiếu ở truyện 17.1 nay đã đủ: ở đó khoảng cách đ�
 
 ## Ghi chú lịch sử
 
-**Thử trên những vật đã biết tuổi.** Năm 1960, Willard Libby nhận giải Nobel Hóa học cho phương pháp dùng cacbon-14 để xác định tuổi. Bài diễn văn ở lễ trao giải kể ông đã thử phương pháp ấy ra sao. Nhóm của ông lấy than và gỗ trong những ngôi mộ Ai Cập đã biết niên đại từ nguồn khác, có ngôi khoảng 5000 năm tuổi, có ngôi khoảng 2000 năm. Họ còn lấy lõi gỗ của cây củ tùng và linh sam Douglas, những cây có thể đếm được vòng gỗ. Chu kỳ bán rã nêu trong diễn văn là 5600 năm: sau từng ấy năm còn một nửa, thêm 5600 năm nữa thì còn một phần tư.
+**Thử trên những vật đã biết tuổi.** Năm 1960, Willard Libby nhận giải Nobel Hóa học cho phương pháp dùng cacbon-14 để xác định tuổi. Bài diễn văn ở lễ trao giải kể ông đã thử phương pháp ấy ra sao. Nhóm của ông lấy than và gỗ trong những ngôi mộ Ai Cập đã biết niên đại từ nguồn khác, có ngôi khoảng 5000 năm tuổi, có ngôi khoảng 2000 năm. Họ còn lấy lõi gỗ của cây hồng sam và linh sam Douglas, những cây có thể đếm được vòng gỗ. Chu kỳ bán rã nêu trong diễn văn là 5600 năm: sau từng ấy năm còn một nửa, thêm 5600 năm nữa thì còn một phần tư. Con số 5730 năm trong truyện là của những phép đo về sau.
 
 *Nguồn: Diễn văn trao giải Nobel Hóa học năm 1960, nobelprize.org.*
