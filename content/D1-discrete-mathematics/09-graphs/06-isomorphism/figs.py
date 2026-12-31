@@ -7,29 +7,27 @@ from sums import BUTANE, HEXAGON, ISOBUTANE, PRISM, RING, STAR, WELLS, gas, tria
 
 TEXT = {
     'en': dict(
-        ring='the ring', star='the star', start='the ring', swap=['swap 2 and 3', 'swap 3 and 5', 'swap 4 and 5'], plates=['first', 'second', 'third'], two='first: two triangles', rows='third: two rows',
+        ring='the ring', star='the pentagram', start='the ring', swap=['swap 2 and 3', 'swap 3 and 5', 'swap 4 and 5'], plates=['first', 'second', 'third'], two='first: two triangles', rows='third: two rows',
         gas=['butane', 'isobutane'], none='no line', one='one line', pair='two lines', full='three lines',
-        road=[('Two drawings', 'one coin or two?'), ('Pins move', 'threads stay'), ('A pairing', 'lines on lines, gaps on gaps'),
-              ('Three plates', 'all numbers equal?'), ('Invariant', 'it can only say no'), ('The register', 'eight maps become four')],
-        titles=['On the left five dots in a ring. On the right the same five dots with the lines 13, 24, 35, 14, 25, a star',
-                'Four plates with five pins. The threads 12, 23, 34, 45, 51 stay, and three exchanges of pins turn the ring into a star',
+        road=[('Ring, pentagram', 'one map: 1, 3, 5, 2, 4'), ('First, second plate', '2 triangles and 0: two maps'), ('Three dots', '8 maps, 4 without names')],
+        titles=['On the left five dots in a ring. On the right the same five dots with the lines 13, 24, 35, 14, 25, a pentagram',
+                'Four plates with five pins. The threads 12, 23, 34, 45, 51 stay, and three exchanges of pins turn the ring into a pentagram',
                 'Three plates with six pins and nine threads. The first and the third are drawn as rings of six with three more threads, the second in two rows',
                 'The first plate as two orange triangles joined by three lines. The third plate with 1, 3, 5 above and 2, 4, 6 below, and all nine lines between',
                 'Two molecules with four large and ten small dots. On the left the large dots are a path, on the right a star',
                 'Eight small graphs on the dots 1, 2, 3 in four frames: one without lines, three with one line, three with two lines, one with three lines',
-                'Six steps from the two drawings to the register']),
+                'Three boxes. Ring and pentagram are one map, 1, 3, 5, 2, 4. The first and the second plate have 2 triangles and 0. Three dots give 8 maps with names, 4 without']),
     'vi': dict(
-        ring='chiếc vòng', star='ngôi sao', start='chiếc vòng', swap=['đổi 2 và 3', 'đổi 3 và 5', 'đổi 4 và 5'], plates=['thứ nhất', 'thứ hai', 'thứ ba'], two='thứ nhất: hai tam giác', rows='thứ ba: hai dãy',
+        ring='chiếc vòng', star='sao năm cánh', start='chiếc vòng', swap=['đổi 2 và 3', 'đổi 3 và 5', 'đổi 4 và 5'], plates=['thứ nhất', 'thứ hai', 'thứ ba'], two='thứ nhất: hai tam giác', rows='thứ ba: hai dãy',
         gas=['butan', 'isobutan'], none='không đường nào', one='một đường', pair='hai đường', full='ba đường',
-        road=[('Hai hình vẽ', 'một đồng hay hai đồng?'), ('Ghim đi', 'chỉ ở lại'), ('Cách ghép', 'đường vào đường'),
-              ('Ba tấm gỗ', 'mọi con số bằng nhau?'), ('Bất biến', 'chỉ biết nói "không"'), ('Quyển sổ cái', 'tám bản đồ còn bốn')],
-        titles=['Bên trái là năm chấm xếp thành vòng. Bên phải vẫn năm chấm ấy với các đường 13, 24, 35, 14, 25, một ngôi sao',
-                'Bốn tấm gỗ với năm ghim. Các sợi chỉ 12, 23, 34, 45, 51 giữ nguyên, ba lần đổi chỗ ghim biến chiếc vòng thành ngôi sao',
+        road=[('Vòng, sao năm cánh', 'một bản đồ: 1, 3, 5, 2, 4'), ('Tấm thứ nhất, thứ hai', '2 và 0 tam giác: khác'), ('Ba chấm', '8 bản đồ, bỏ tên còn 4')],
+        titles=['Bên trái là năm chấm xếp thành vòng. Bên phải vẫn năm chấm ấy với các đường 13, 24, 35, 14, 25, hình sao năm cánh',
+                'Bốn tấm gỗ với năm ghim. Các sợi chỉ 12, 23, 34, 45, 51 giữ nguyên, ba lần đổi chỗ ghim biến chiếc vòng thành sao năm cánh',
                 'Ba tấm gỗ với sáu ghim và chín sợi chỉ. Tấm thứ nhất và thứ ba vẽ thành vòng sáu chấm thêm ba sợi, tấm thứ hai xếp thành hai dãy',
                 'Tấm thứ nhất vẽ thành hai tam giác màu cam nối nhau bằng ba đường. Tấm thứ ba có 1, 3, 5 ở trên, 2, 4, 6 ở dưới, và đủ chín đường ở giữa',
                 'Hai phân tử với bốn chấm lớn và mười chấm nhỏ. Bên trái các chấm lớn xếp thành đường đi, bên phải thành ngôi sao',
                 'Tám đồ thị nhỏ trên các chấm 1, 2, 3 trong bốn khung: một không có đường, ba có một đường, ba có hai đường, một có ba đường',
-                'Sáu bước từ hai hình vẽ đến quyển sổ cái']),
+                'Ba ô. Vòng và sao năm cánh là một bản đồ, 1, 3, 5, 2, 4. Tấm thứ nhất và thứ hai có 2 và 0 tam giác. Ba chấm có 8 bản đồ có tên, bỏ tên còn 4']),
 }
 WOOD, STRAW, CARBON = '#a87b4f', '#f4ead8', '#3b3a36'
 
@@ -163,7 +161,7 @@ def eight(t, num):
 
 
 def road(t, num):
-    s = Sheet(700, 215)
+    s = Sheet(700, 96)
     s.road(t['road'])
     return s
 
