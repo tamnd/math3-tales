@@ -14,7 +14,7 @@ TEXT = {
                 'For 2266 evenings the walk is in rooms 1 and 2, then it passes the cupboard and stays in rooms 4 and 5, with one more look into the cupboard',
                 'The road of the tale in six steps'],
         road=[('Two tags', 'only the ratio'), ('Ask next door', 'go, or perhaps stay'), ('Each door', 'as many over as back'),
-              ('A stay', 'counts once more'), ('Long run', 'the right shares'), ('Pieces', 'an honest error')]),
+              ('A stay', 'counts once more'), ('Long run', 'the right shares'), ('Pieces', 'the wider fence')]),
     'vi': dict(
         one='1 phần', two='2 phần', light='phòng 1', heavy='phòng 2', room='phòng', evening='buổi tối', nights='theo buổi tối', moves='theo lần dọn', piece='khúc',
         narrow='coi như độc lập', honest='tính từ các khúc', cupboard='phòng để chổi',
@@ -26,7 +26,7 @@ TEXT = {
                 'Trong 2266 buổi tối, vị khách ở phòng 1 và phòng 2, sau đó đi qua phòng để chổi rồi ở phòng 4 và phòng 5, có thêm một lần ghé lại phòng để chổi',
                 'Con đường của truyện qua sáu bước'],
         road=[('Hai miếng chì', 'chỉ cần tỉ số'), ('Hỏi bên cạnh', 'dọn đi hoặc ở lại'), ('Mỗi cánh cửa', 'sang bằng về'),
-              ('Ở lại', 'tính thêm một lần'), ('Về lâu dài', 'đúng tỉ lệ'), ('Các khúc', 'sai số trung thực')]),
+              ('Ở lại', 'tính thêm một lần'), ('Về lâu dài', 'đúng tỉ lệ'), ('Các khúc', 'hàng rào rộng hơn')]),
 }
 
 

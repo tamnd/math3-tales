@@ -19,7 +19,7 @@ Professor Abel suggested to let the guest look for his room himself, first on pa
 - If the next room weighs as much as his own or more, he moves in.
 - If it weighs less, he takes a second fair number. He moves if this is below the ratio of the two weights, and otherwise he stays.
 
-They tried it on the first floor, where there are only four doors. The weights are there as $1$ to $2$ to $3$ to $4$. Alice knew that this makes $10$, but the paper guest was not told. He knew three ratios, $\frac12$, $\frac23$ and $\frac34$, and he began in room $1$, the worst. So that nobody lost count, the crank was turned twice for each evening, also when the second number was not needed.
+They tried it on the first floor, where there are only four doors. The tag of room $2$ is twice as heavy as that of room $1$, the tag of room $3$ three times and that of room $4$ four times. So the weights can be written $1,2,3,4$. Alice knew that this makes $10$, but the paper guest was not told. He knew three ratios, $\frac12$, $\frac23$ and $\frac34$, and he began in room $1$, the worst. So that nobody lost count, the crank was turned twice for each evening, also when the second number was not needed.
 
 | Evening | First number | He asks at | Second number | He sleeps in |
 |---:|---|---|---|---:|
@@ -33,7 +33,7 @@ They tried it on the first floor, where there are only four doors. The weights a
 | 8 | 0.2694, left | room 2 | 0.3704, below 0.667 | 2 |
 | 9 | 0.4137, left | room 1 | 0.1662, below 0.5 | 1 |
 
-![Figure 2. The first nine evenings of the paper guest. He climbs to room 4, stays there twice, and comes down again.](figs/02-en.svg)
+![Figure 2. The first nine evenings of the paper guest. He climbs to room 4, stays there twice, and comes down again. An orange dot marks an evening on which he stayed where he was.](figs/02-en.svg)
 
 If he only ever moved to better rooms, he would sit in room $4$ for good. But he goes down as well, only more seldom. The chance to accept the room next door can be written on one line:
 
@@ -47,7 +47,11 @@ Between room $1$ and room $2$: half of the $100$ in room $1$ turn right, and the
 
 ![Figure 3. One thousand guests, placed according to the weights. Through each door as many go over as come back.](figs/03-en.svg)
 
-This is no accident of the four numbers. Take any two neighbours, a light room and a heavy one. From the light one, half of its guests set out, and all of them arrive. From the heavy one, half set out, and of these the share light divided by heavy arrives. Half of heavy, times light, divided by heavy, is half of light. So the numbers on both sides are equal, and nobody had to know the sum.
+This is no accident of the four numbers. Take any two neighbours, a light room and a heavy one. In the light one are $L$ guests and in the heavy one $H$, as many as the weights demand. From the light room half set out, and all of them move in. From the heavy room half set out too, but only the share $\frac LH$ of them moves in. These are
+
+$$ \tfrac12 L \quad\text{on the way over and}\quad \tfrac12 H\cdot\frac LH=\tfrac12 L \quad\text{on the way back.} $$
+
+For rooms $1$ and $2$ this is $\frac12\cdot100$ and $\frac12\cdot200\cdot\frac12$, both times $50$. The two numbers are equal, and nobody had to know the sum.
 
 If at each door as many go over as come back, the rooms stay as full as they were. These are weights that stay, like those of the tiger in Chapter 12. There they also learned what follows for one single guest who walks for a long time. If he can get from each room to each other one, then with probability $1$ his shares of the evenings tend to these weights, wherever he began. In practice it looked like this:
 
@@ -65,8 +69,8 @@ The walk gives away even the sum. Room $1$ has about $0.0957$ of the evenings, s
 
 | He asked next door, on either hand,
 |     If life was better there.
-| If so, he moved. If not, he let
-|     A number say how rare.
+| If so, he moved. If not, he drew
+|     A number that was fair.
 |
 | And sometimes he would pack and go,
 |     And sometimes he would stay,
@@ -92,31 +96,37 @@ Oliver had kept a notebook of his own about the same walk. "If he stays, nothing
 
 ![Figure 4. The shares of the evenings, and the shares of the moves. In the notebook of the moves the best room is far too low.](figs/04-en.svg)
 
-In his notebook room $3$ is the best of the house, and room $4$ is no better than room $2$. The reason is in the fourth column. In room $4$ the guest stays with the chance $0.625$, and in room $3$ only with $0.167$. That he does not want to leave is the very thing by which one sees that a room is good. So a stay is an evening like any other, and the same room gets one more line.
+In his notebook room $3$ is the best of the house, and room $4$ is no better than room $2$. The reason is in the fourth column. In room $4$ the guest stays with the chance $0.625$, and in room $3$ only with $0.167$. In the good rooms he stays often, and by this one sees that they are good. So a stay is an evening like any other, and the same room gets one more line.
 
 ## The fence is too narrow
 
 Room $4$ had the share $0.3967$. Give or take what? Alice took the rule of the evening before. The standard deviation of one evening is the root of $0.3967\cdot0.6033$, about $0.489$. Divided by the root of $10\,000$, and times $1.96$, it gives $0.0096$.
 
-But that rule was for independent rounds. Whoever sleeps in room $4$ tonight will sleep there tomorrow with the chance $0.625$, not $0.4$. Two evenings side by side tell nearly the same story, so $10\,000$ of them know less than $10\,000$ rounds that do not know each other. Therefore she cut the row into $20$ pieces of $500$ evenings. One piece hardly remembers the piece before, only at the seam. The means of the pieces lay between $0.296$ and $0.466$. She treated these $20$ means like $20$ independent rounds, and they gave $0.0182$, nearly twice as much.
+But that rule was for independent rounds. Whoever sleeps in room $4$ tonight will sleep there tomorrow with the chance $0.625$, not $0.4$. The second evening partly repeats the first, so $10\,000$ such evenings tell less than $10\,000$ independent rounds. Therefore she cut the row into $20$ pieces of $500$ evenings. Where he slept many evenings ago makes hardly any difference today, so only the first evenings of a piece still depend on the piece before. The means of the pieces lay between $0.296$ and $0.466$. She treated these $20$ means like $20$ independent rounds, and they gave $0.0182$, nearly twice as much.
 
-![Figure 5. The share of room 4 in each of the 20 pieces. Below them the narrow fence for independent evenings, and the honest one from the pieces.](figs/05-en.svg)
+![Figure 5. The share of room 4 in each of the 20 pieces. Below them the narrow fence for independent evenings, and the wider one from the pieces.](figs/05-en.svg)
 
 ## The broom cupboard
 
-On the second floor there are two good rooms at the left and two good rooms at the right, all with the weight $1000$. Between them is a broom cupboard with the weight $1$, and there is no other way across. The paper guest began in room $1$. After $2000$ evenings he had slept $1016$ times in room $1$ and $984$ times in room $2$. The pieces agreed well with each other. Everything looked as calm as one could wish, and half of the floor was missing.
+On the second floor there are two good rooms at the left and two good rooms at the right, all with the weight $1000$. Between them is a broom cupboard with the weight $1$, and there is no other way across. The paper guest began in room $1$. After $2000$ evenings he had slept $1016$ times in room $1$ and $984$ times in room $2$. The pieces agreed well with each other, and nothing in the row looked wrong. But he had not yet seen half of the floor.
 
-![Figure 6. The first 5000 evenings on the second floor. On evening 2267 the guest gets into the cupboard, and from there to the other side.](figs/06-en.svg)
+![Figure 6. The first 5000 evenings on the second floor. On evening 2267 the guest gets into the cupboard, and from there to the other side. On evening 3400 he looks into it once more and turns back.](figs/06-en.svg)
 
-From room $2$ he gets into the cupboard only with the chance $\frac12\cdot\frac1{1000}$. That he will cross some day is certain. But the theorem does not say when, and even after $40\,000$ evenings he had spent $0.79$ of them on the left, where it should be nearly $0.5$. His row cannot warn anybody of rooms that he has not seen. For this reason one begins such walks in several places and compares them. And one may change the question. If he asks each time at one of the two next doors on each side, all four with the chance $\frac14$, then he can pass the cupboard. Only one thing must be kept: from here to there he must ask as often as from there to here.
+From room $2$ he gets into the cupboard only with the chance $\frac12\cdot\frac1{1000}$. That he will cross some day is certain. But the theorem does not say when, and even after $40\,000$ evenings he had spent $0.79$ of them on the left, where it should be nearly $0.5$. His row cannot warn anybody of rooms that he has not seen. For this reason one begins such walks in several places and compares them. One may also let him ask further away: at the next door or at the one after it, to the left or to the right, each of the four with the chance $\frac14$. Then he can go from room $2$ straight to room $4$, past the cupboard. Only one thing must be kept: from here to there he must ask with the same chance as from there to here.
 
 ## The road so far
 
 ![Figure 7. From two lead tags to the shares of all rooms.](figs/07-en.svg)
 
-The real guest had been sitting on his suitcase all this time. For him they had written on the wall beforehand: *first floor, begin in room 1, evening 100 counts.* By then the beginning is forgotten. They had calculated that after $50$ evenings the four chances agree with $0.1$, $0.2$, $0.3$ and $0.4$ to four places. On evening $100$ the paper guest slept in room $4$, and the real one took the key with the heaviest tag.
+The real guest had been sitting on his suitcase all this time. For him they chose the corridor behind the linen room, where Bodmur had given up adding. It has twelve doors, and Bodmur read eleven ratios from his ruler, each tag against the one before it:
 
-When he was gone, two sheets of paper lay on the counter. On each of them somebody had written down two hundred throws of a coin. One guest swore that he had thrown both. Bodmur believed only one of them. Can one see from a page whether chance has written it?
+$$ 2,\ \tfrac34,\ 2,\ \tfrac23,\ \tfrac12,\ \tfrac32,\ 2,\ \tfrac56,\ \tfrac45,\ \tfrac32,\ \tfrac12. $$
+
+How long must the paper guest walk until it no longer matters where he began? They calculated his chances from these ratios twice, once for a start at the first door and once for a start at the last. After $100$ evenings the two answers still differed by as much as $0.03$. After $500$ evenings they agreed for each room to five places. So they wrote on the wall, before anybody turned the crank: *begin at door 1, new start 1953, evening 500 counts.*
+
+On evening $500$ the paper guest slept behind door $12$, and the real one took his key. "The last room of the corridor," said Oliver. "So far," said Bodmur.
+
+When the guest was gone, two sheets of paper lay on the counter. On each of them somebody had written down two hundred throws of a coin. One guest swore that he had thrown both. Bodmur believed only one of them. Can one see from a page whether chance has written it?
 
 ## The mathematical secret
 
@@ -132,7 +142,7 @@ There are finitely many rooms, and room $i$ has a weight $w_i>0$. Of these one k
 >
 > **In the long run:** if one can ask one's way from each room to each other one, then with probability $1$ the shares of the evenings tend to these numbers.
 
-Read $\min$ as "the smaller of the two". The balance has one line of proof: both sides are $q_{ij}$ times the smaller one of $w_i$ and $w_j$. That a *single* late evening has nearly the right chances needs one thing more, namely that the walk has no fixed rhythm. One room in which it sometimes stays is enough for this, as in Chapter 12. The method also works with a density in place of the weights: from a point one proposes another point nearby and compares the two heights. It needs no lid above the curve, and so it helps where a box in many directions would be nearly empty. For the error one takes pieces that are much longer than the memory of the walk; with $20$ pieces, $2.09$ in place of $1.96$ is more careful. In books this is the *Metropolis algorithm*.
+Read $\min$ as "the smaller of the two". The balance has one line of proof: both sides are $q_{ij}$ times the smaller one of $w_i$ and $w_j$. That one *single* evening far along the walk has nearly the right chances needs one thing more, namely that the walk has no fixed rhythm. One room in which it sometimes stays is enough for this, as in Chapter 12. The method also works with a density in place of the weights: from a point one proposes another point nearby and compares the two heights. It needs no lid above the curve as in tale 4. So it still helps where many numbers must be drawn at once and nearly every pea would miss. For the error one takes pieces that are much longer than the memory of the walk; with $20$ pieces, $2.09$ in place of $1.96$ is more careful. In books this is the *Metropolis algorithm*.
 
 ## Alice's notebook
 
@@ -141,7 +151,7 @@ Read $\min$ as "the smaller of the two". The balance has one line of proof: both
 | Ratios | Two tags on a ruler | To draw without knowing the sum |
 | Balance | As many over as back | To see that the shares stay |
 | Staying counts | Oliver's notebook | Not to rob the best room |
-| Pieces | 20 times 500 evenings | To get an honest error |
+| Pieces | 20 times 500 evenings | To get an error that is not too small |
 | Broom cupboard | Two wings and a narrow way | To be careful with a calm row |
 
 ## Think about it
@@ -160,6 +170,6 @@ Read $\min$ as "the smaller of the two". The balance has one line of proof: both
 
 *Source: N. Metropolis, A. W. Rosenbluth, M. N. Rosenbluth, A. H. Teller and E. Teller, Equation of State Calculations by Fast Computing Machines, Journal of Chemical Physics 21, 1953, pages 1087 to 1092.*
 
-**Six hundred directions.** W. Keith Hastings had worked for a computer firm in Toronto before he became a statistician. Later, at the university there, chemists asked him for advice who used the walk of Metropolis. A system of only $100$ particles with $6$ numbers for each had $600$ directions. When he saw how easily such a walk gives samples there, he gave all his time to it. His paper of 1970 also allows questions that are asked more often in one direction than in the other, and it corrects the ratio for that.
+**Six hundred dimensions.** W. Keith Hastings had worked for a computer firm in Toronto before he became a statistician. Later, at the university there, chemists asked him for advice who used the walk of Metropolis. A system of only $100$ particles with $6$ numbers for each had $600$ dimensions. When he saw how easily such a walk gives samples there, he gave all his time to it. His paper of 1970 also allows that one asks from here to there more often than from there to here, and it corrects the ratio for that.
 
 *Source: Jeffrey S. Rosenthal, W. K. Hastings, Statistician and Developer of the Metropolis-Hastings Algorithm, 2005, probability.ca.*

@@ -88,7 +88,18 @@ if __name__ == '__main__':
         here = [sum(here[i] * float(P[i][j]) for i in range(4)) for j in range(4)]
         if n in (10, 20, 30, 50, 100):
             print('after', n, [round(a, 5) for a in here])
-    print('evening 100 in room', ROW[99] + 1)
+    # the corridor behind the linen room: only eleven ratios, the two starts agree, and evening 500 with the start 1953
+    tags = [Q(2)]
+    for r in (Q(2), Q(3, 4), Q(2), Q(2, 3), Q(1, 2), Q(3, 2), Q(2), Q(5, 6), Q(4, 5), Q(3, 2), Q(1, 2)):
+        tags.append(tags[-1] * r)
+    q = [[float(a) for a in line] for line in table(tags)]
+    first, last = [1.0] + [0] * 11, [0] * 11 + [1.0]
+    for n in range(1, 501):
+        first, last = ([sum(h[i] * q[i][j] for i in range(12)) for j in range(12)] for h in (first, last))
+        gap = max(abs(a - b) for a, b in zip(first, last, strict=True))
+        assert (n != 100 or round(gap, 2) == .03) and (n != 500 or gap < .000005)
+    assert walk(tags, 500, seed=1953)[0][-1] + 1 == 12
+    assert [n + 1 for n, k in enumerate(WING[:5000]) if k == 2] == [2267, 3400] and WING[3398] > 2 and WING[3400] > 2
     # one more room changes one ratio only, and no coin at the end walls gives another law
     five = table([*WEIGHTS, 5])
     assert [five[i][:4] for i in range(3)] == [P[i][:4] for i in range(3)] and sum([*WEIGHTS, 5]) == 15
