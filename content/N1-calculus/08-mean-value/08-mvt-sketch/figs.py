@@ -12,8 +12,8 @@ WOOD, WALL = '#9a7448', '#eef0ea'
 
 TEXT = {
     'en': dict(
-        wanted='WANTED', reward='1 pot of honey', dots='the three dots', suspects=['x', 'x³ − 3x', 'another one'], odd='x³ − 3x', top='maximum 2 at −1', bottom='minimum −2 at 1', bend='inflection point', tangent='tangent',
-        concave='concave', convex='convex', changes='x³: changes its bend', stays='x⁴: does not', g='x/(1 + x²)', hole='hole', wrong='wrong', most='½ at 1', least='−½ at −1', mark='inflection at √3', piece=['first piece', 'second piece'],
+        wanted='WANTED', reward='1 pot of honey', dots='the three dots', suspects=['x', 'x³ − 3x', 'another one'], odd='x³ − 3x', top='local maximum 2', bottom='local minimum −2', bend='inflection point', tangent='tangent',
+        concave='concave', convex='convex', changes='x³: changes its bend', stays='x⁴: does not', g='x/(1 + x²)', hole='hole', wrong='wrong', most='½ at 1', least='−½ at −1', mark='inflection at √3', asym='asymptote: the axis', piece=['first piece', 'second piece'],
         steps=[('1. Where?', 'domain, odd or even'), ('2. Zeros', 'and the sign of f'), ('3. Up or down', "the sign of f'"), ('4. Which bend', "the sign of f''"),
                ('5. The ends', 'and the holes'), ('6. Draw', 'dots first, then the line')],
         titles=['A poster on a door asks for x cubed minus 3x, Oliver shows the judge a sheet with a straight line and holds a spoon',
@@ -24,8 +24,8 @@ TEXT = {
                 'The two pieces of 1 over x and a dashed joint through the hole at 0, marked as wrong',
                 'The six questions in six boxes']),
     'vi': dict(
-        wanted='TRUY NÃ', reward='1 hũ mật ong', dots='ba điểm chấm', suspects=['x', 'x³ − 3x', 'một đường khác'], odd='x³ − 3x', top='cực đại 2 tại −1', bottom='cực tiểu −2 tại 1', bend='điểm uốn', tangent='tiếp tuyến',
-        concave='lõm', convex='lồi', changes='x³: đổi chiều cong', stays='x⁴: không đổi', g='x/(1 + x²)', hole='lỗ hổng', wrong='sai', most='½ tại 1', least='−½ tại −1', mark='điểm uốn tại √3', piece=['mảnh thứ nhất', 'mảnh thứ hai'],
+        wanted='TRUY NÃ', reward='1 hũ mật ong', dots='ba điểm chấm', suspects=['x', 'x³ − 3x', 'một đường khác'], odd='x³ − 3x', top='cực đại địa phương 2', bottom='cực tiểu địa phương −2', bend='điểm uốn', tangent='tiếp tuyến',
+        concave='lõm', convex='lồi', changes='x³: đổi chiều cong', stays='x⁴: không đổi', g='x/(1 + x²)', hole='lỗ hổng', wrong='sai', most='½ tại 1', least='−½ tại −1', mark='điểm uốn tại √3', asym='đường tiệm cận: trục ngang', piece=['mảnh thứ nhất', 'mảnh thứ hai'],
         steps=[('1. Ở đâu?', 'tập xác định, chẵn hay lẻ'), ('2. Nghiệm', 'và dấu của f'), ('3. Lên hay xuống', "dấu của f'"), ('4. Cong phía nào', "dấu của f''"),
                ('5. Hai đầu', 'và các lỗ hổng'), ('6. Vẽ', 'chấm điểm trước, nối sau')],
         titles=['Tờ giấy trên cửa truy nã x lập phương trừ 3x, Oliver cầm thìa đưa cho bà thẩm phán xem tờ giấy vẽ một đường thẳng',
@@ -97,7 +97,7 @@ def suspects(t, num):
 def portrait(t, num):
     s = Sheet(700, 440)
     p = Plane(330, 215, 105, 48)
-    axes(s, p, (), (-2, 2), -2.5, 2.6, -4.2, 4.2, num)
+    axes(s, p, (-1, 1), (-2, 2), -2.5, 2.6, -4.2, 4.2, num)
     s.line(*p(-1.25, 3.75), *p(1.25, -3.75), GREY, 2.2, '8 6')
     plot(s, p, first, -2.2, 0, ORANGE, 4.2)
     plot(s, p, first, 0, 2.2, BLUE, 4.2)
@@ -142,7 +142,9 @@ def strip(t, num):
         s.dot(*p(x, second(x)), ORANGE, 6.5)
     s.text(p(1, 0)[0], 38, t['most'], bold=True, at='start')
     s.text(p(-1, 0)[0], 274, t['least'], bold=True, at='end')
-    s.text(p(r, 0)[0] + 16, p(0, second(r))[1] + 4, t['mark'], ORANGE, at='start', bold=True)
+    s.line(p(r, 0)[0], p(0, second(r))[1] + 8, p(r, 0)[0], p(0, .165)[1], ORANGE, 1.5)
+    s.text(p(r, 0)[0] - 12, p(0, .085)[1], t['mark'], ORANGE, at='start', bold=True)
+    s.text(p(-6, 0)[0], p(0, .05)[1], t['asym'], at='start', size=15)
     s.text(p(-4.2, 0)[0], p(0, .22)[1], t['g'], BLUE, bold=True)
     return s
 

@@ -34,15 +34,15 @@ For that we have better witnesses. The derivative $f'$ says whether the curve go
 | The curve ran high above his thread,
 | And then below it, too.
 |
-| Don't ask for twenty dots, or ten,
-| But where it climbs and falls,
-| And how it bends, and only then
-| What waits outside the walls.
+| Don't ask for twenty dots, or ten.
+| Ask where it climbs and bends,
+| And where it falls, and only then
+| What happens at the ends.
 :::
 
 ## The questioning
 
-**Where does it live?** One may put any number into $f(x)=x^3-3x$. So the curve runs over the whole line, without a gap. And it has a habit that saves half the work. If $x$ changes its sign, so does $f(x)$ and nothing else happens: $f(-2)=-f(2)$. A function like this is called **odd**. Its picture looks the same if one turns the paper upside down.
+**Where does it live?** One may put any number into $f(x)=x^3-3x$. So the curve runs over the whole line, without a gap. And it has a habit that saves half the work. If $x$ changes its sign, so does $f(x)$ and nothing else happens: $f(-2)=-f(2)$. A function like this is called **odd**. Give the paper half a turn, and its picture looks the same as before.
 
 **Where does it cross the axis?** From $x^3-3x=x(x^2-3)=0$ one gets $0$ and $\pm\sqrt3$, about $\pm1.73$. Between two neighbouring zeros a continuous curve can't change its side, for on the way it would have to pass through $0$ (that is the intermediate value theorem). One number from each stretch is enough. $f(1)=-2$, so between $0$ and $\sqrt3$ it is below.
 
@@ -56,13 +56,13 @@ For that we have better witnesses. The derivative $f'$ says whether the curve go
 | $f''$ | $-$ | $-6$ | $-$ | $0$ | $+$ | $6$ | $+$ |
 | $f$ | climbs | $2$ | falls | $0$ | falls | $-2$ | climbs |
 
-**What does it do at the ends?** The paper ends somewhere, but the curve doesn't. We write $f(x)=x^3\big(1-\frac3{x^2}\big)$. Far out the bracket is almost $1$, and the curve does what $x^3$ does. It climbs above every bound on the right, with $f(10)=970$, and goes below every bound on the left. So the local maximum $2$ isn't the highest value of all. At $x=3$ the curve is at $18$ already.
+**What does it do at the ends?** The paper has an edge, but the curve goes on. So we ask the formula. We write $f(x)=x^3\big(1-\frac3{x^2}\big)$. Far out the bracket is almost $1$, and the curve does what $x^3$ does. It climbs above every bound on the right, with $f(10)=970$, and goes below every bound on the left. So the local maximum $2$ isn't the highest value of all. At $x=3$ the curve is at $18$ already.
 
-**And what does it look like?** Only now does one draw. The dots come first, namely the zeros, the top, the bottom and the inflection point. Then they are joined, and on each stretch the table says whether the line goes up or down and to which side it is bent.
+**And what does it look like?** This last question is for the pencil. The dots come first, namely the zeros, the top, the bottom and the inflection point. Then they are joined, and on each stretch the table says whether the line goes up or down and to which side it is bent.
 
 ![Figure 3. The first portrait. On the left it is arched, on the right it sags, and in the middle it crosses its own tangent.](figs/03-en.svg)
 
-Oliver compared this with his ruler line. It had all three dots right and nearly everything else wrong.
+Oliver compared this with his ruler line. The three dots were right. All the rest he had made up.
 
 ## A moment upright
 
@@ -85,34 +85,38 @@ So $f''(c)=0$ gives only a suspicion. **An inflection point needs a change of th
 | A bend and then its mate.
 |
 | But left, then straight, then left once more:
-| No side was changed at all.
-| Look what comes after, what before,
-| And then you make your call.
+| I never changed my side.
+| The road bends as it bent before
+| That moment in my ride.
 :::
 
 ## The second poster
 
 On the next day a new poster hung on the door: $g(x)=\dfrac x{1+x^2}$. Oliver was well prepared now. In the end every curve goes off somewhere, he said, up or down, for the first one had done so. This time the judge let him ask all six questions himself.
 
-It lives on the whole line, for $1+x^2$ is never $0$. It is odd. It crosses the axis only at $0$ and has the sign of $x$. The quotient rule gives, after some lines of calculation,
+It lives on the whole line, for $1+x^2$ is never $0$. It is odd. It crosses the axis only at $0$ and has the sign of $x$. The quotient rule gives
 
-$$g'(x)=\frac{1-x^2}{(1+x^2)^2},\qquad g''(x)=\frac{2x\,(x^2-3)}{(1+x^2)^3}.$$
+$$g'(x)=\frac{1\cdot(1+x^2)-x\cdot2x}{(1+x^2)^2}=\frac{1-x^2}{(1+x^2)^2}.$$
 
-The bottoms are positive, so only the tops decide. The curve falls up to $-1$, climbs from $-1$ to $1$ and falls from there on. Its lowest value is $g(-1)=-\frac12$ and its highest $g(1)=\frac12$. The bend changes three times, at $-\sqrt3$, $0$ and $\sqrt3$.
+We use the rule once more, and a factor $1+x^2$ cancels:
 
-Now for the ends. We divide top and bottom by $x$: $g(x)=\dfrac1{x+1/x}$. Far out the bottom is huge, so $g(x)$ goes to $0$, with $g(10)\approx0.099$ and $g(100)\approx0.01$. This curve doesn't go off at all. It comes as near to the axis as one likes, and for $x>0$ it never reaches it. A line that a curve approaches like this is called an **asymptote**.
+$$g''(x)=\frac{-2x\,(1+x^2)-(1-x^2)\cdot4x}{(1+x^2)^3}=\frac{2x\,(x^2-3)}{(1+x^2)^3}.$$
+
+Below the fraction lines all is positive, so only the sign above them counts. The curve falls up to $-1$, climbs from $-1$ to $1$ and falls from there on. Its lowest value is $g(-1)=-\frac12$ and its highest $g(1)=\frac12$. The bend changes three times, at $-\sqrt3$, $0$ and $\sqrt3$.
+
+Now for the ends. We divide above and below by $x$: $g(x)=\dfrac1{x+1/x}$. Far out $x+1/x$ is huge, so $g(x)$ goes to $0$, with $g(10)\approx0.099$ and $g(100)\approx0.01$. This curve doesn't go off at all. Far out it comes as near to the axis as one likes, and stays that near. A line that a curve approaches like this is called an **asymptote**. (Here the curve meets the axis only at $0$. Other curves may cross their asymptote again and again.)
 
 Is $\frac12$ really the highest value of all, and not only near by? Yes, and the table proves it. On the right the curve climbs up to $1$ and falls ever after. On the left it is below the axis.
 
 ![Figure 5. The second portrait. It stays between minus one half and one half, and far out it nestles against the axis.](figs/05-en.svg)
 
-The second face is known to doctors. For some medicines one can use it as a simple model: $g(x)$ says how much of it is in the blood $x$ hours after the pill. Then the top says when it works most, after one hour. The inflection point says when it disappears fastest, after $\sqrt3$ hours, which is about an hour and three quarters. From the pill up to there the curve is concave and its slope gets smaller, and afterwards it is convex and the slope grows again. So there the slope is the lowest, and the fall is the steepest.
+Oliver made up a use for the second face. Suppose that $g(x)$ says how much of a medicine is in the blood $x$ hours after the pill. (A real medicine has its own formula, but the questions are the same.) Then the top says when there is most of it, after one hour. The inflection point says when it disappears fastest, after $\sqrt3$ hours, which is about an hour and three quarters. From the pill up to there the curve is concave and its slope gets smaller, and afterwards it is convex and the slope grows again. So there the slope is the lowest, and the fall is the steepest.
 
 ## A curve with a hole
 
-After two portraits Oliver wanted to skip the first question. The judge gave him $\frac1x$. At $-1$ it is $-1$, and at $1$ it is $1$. He joined the two, and his line went through $0$, where $\frac1x$ has no value. The slope is $-\frac1{x^2}$ and always negative. So this curve falls on the left of $0$ and falls on the right, and yet it is higher at $1$ than at $-1$. There is no contradiction in this. The two pieces aren't connected, and on their way to the hole one goes down without a bound and the other comes from above every bound. A hole counts as an end, and one has to ask there too what the curve does.
+After two portraits Oliver wanted to skip the first question. The judge gave him $\frac1x$. At $-1$ it is $-1$, and at $1$ it is $1$. He joined the two, and his line went through $0$, where $\frac1x$ has no value. The slope is $-\frac1{x^2}$ and always negative. So this curve falls on the left of $0$ and falls on the right, and yet it is higher at $1$ than at $-1$. There is no contradiction in this. The two pieces aren't connected, and on their way to the hole one goes down without a bound, and the other climbs without a bound. A hole counts as an end, and one has to ask there too what the curve does.
 
-![Figure 6. The curve of 1/x. The dashed joint is wrong, for nobody lives at 0.](figs/06-en.svg)
+![Figure 6. The curve of 1/x. The dashed joint is wrong. At 0 the function has no value.](figs/06-en.svg)
 
 ## The road so far
 

@@ -44,6 +44,7 @@ if __name__ == '__main__':
         assert x == 0 or first(x) == x ** 3 * (1 - F(3) / x ** 2)
         assert close(second, second_slope, float(x)) and close(second_slope, second_bend, float(x))
         assert (second_slope(x) > 0) == (abs(x) < 1)
+        assert -2 * x * (1 + x * x) - (1 - x * x) * 4 * x == 2 * x * (x * x - 3)
         assert (second_bend(x) > 0) == (-ROOT < x < 0 or x > ROOT)
         assert abs(second(x)) <= F(1, 2) and (abs(second(x)) == F(1, 2)) == (abs(x) == 1)
         assert second_slope(x) >= F(-1, 8)                                    # the fastest fall is at the root of 3
