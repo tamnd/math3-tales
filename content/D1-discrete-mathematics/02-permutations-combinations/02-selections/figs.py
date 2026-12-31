@@ -1,165 +1,151 @@
-"""The pictures of D1 2.2. The 24 seatings of one crew and the crews of the small case are computed."""
-from itertools import combinations, permutations
+"""The seven pictures of D1 2.2, drawn from the crews, the courses and the numbers at the buoys in sums.py."""
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import CAPS, CREW, EAST, MORNING, NORTH, PAIRS, SIZES, buoys, course
 
-from kit import GOLD, INK, PAPER, RED, SKIN, SOFT, line, person, save, text
-
-NAVY, BLUE = '#26365e', '#1d4ed8'
-SEA, SKY = '#a9cfdd', '#e6f1f5'
-OIL, HEMP = '#8f9a3c', '#c9a66b'
-COAT = dict(B=OIL, D='#4a6a8a', Y='#f3ecd9', W='#b8372e', R='#6b5b4a', C='#4a6a78', P='#1f7a70', K='#2b2a2e', E='#4a5560', O='#2f6f8f')
-
-
-def fendrisk(x, y, s=1.0, look=1, arm=-50):
-    """The officer of the flags: a thin man in a long blue coat with a flat cap."""
-    return person(('officer', dict(h=146, coat=NAVY, hair='#d9d4c8', legs='#3b3a36')), x, y, s, look, arm)
-
-
-def waves(spots):
-    return [f'<path d="M{x} {y} q7 -6 14 0 t14 0" fill="none" stroke="#fff" stroke-width="2"/>' for x, y in spots]
-
-
-def brennisk(x, y, s=1.0, look=1, arm=None):
-    """The bridge master in oilskins, with a rope as a belt, the hammer in it and the seal of the ropemaker at the end."""
-    g = person(('clara', dict(h=112, coat=OIL, hair='#7b4b2a')), x, y, s, look, arm)
-    hat = f'<path d="M-19 -100 C-22 -132 15 -130 16 -101 L25 -96 C10 -99 -14 -98 -27 -91 Z" fill="{OIL}" stroke="{INK}" stroke-width="1.3" stroke-linejoin="round"/>'
-    coat = f'<path d="M-2 -62 L13 -62 L16 -16 L-7 -16 Z" fill="{OIL}"/><path d="M3 -74 L4 -17" stroke="{INK}" stroke-width="1.1"/>'
-    hammer = '<path d="M-10 -52 L-14 -24" stroke="#8a6a48" stroke-width="4" stroke-linecap="round"/><rect x="-18" y="-58" width="17" height="8" rx="2" fill="#6b7280"/>'
-    belt = f'<path d="M-14 -44 H15 M9 -44 C12 -36 9 -32 12 -26" stroke="{HEMP}" stroke-width="5" fill="none"/><path d="M-14 -44 H15" stroke="#8a6a3c" stroke-width="5" stroke-dasharray="1.5 4"/><circle cx="12" cy="-22" r="6" fill="{RED}" stroke="{INK}"/>'
-    front = person(('clara', dict(h=112, coat=OIL, hair='#7b4b2a')), 0, 0, 1, 1, arm)
-    a = front[front.index('<line x1="7" y1="-70.0"'):front.index('<circle cx="0"')]
-    return g + f'<g transform="translate({x} {y}) scale({s*look} {s})">{coat}{hammer}{belt}{a}{hat}</g>'
-
-
-def dallisk(x, y, s=1.0, look=1):
-    """The ropemaker, standing, with a roll of ropes under her arm."""
-    g = person(('clara', dict(h=134, coat='#4a6a8a', hair='#8d5a35')), 0, 0, 1.08, 1, -52)
-    bulk = '<path d="M-19 -102 C-42 -86 -42 -44 -34 -16 H36 C42 -48 38 -86 19 -102 Z" fill="#4a6a8a"/>'
-    roll = ''.join(f'<ellipse cx="{24+3*i}" cy="{-62+3*i}" rx="17" ry="11" fill="{HEMP}" stroke="#6d4f30" stroke-width="1.3"/>' for i in range(3)) + '<ellipse cx="30" cy="-56" rx="7" ry="4" fill="#5a4632"/>'
-    front = g[g.index('<line x1="7"'):]
-    front = front[:front.index('<circle cx="0"')]
-    return f'<g transform="translate({x} {y}) scale({s*look} {s})">{g}{bulk}{roll}<g transform="scale(1.08)">{front}</g></g>'
+COATS = ('#5f7f9a', '#d8a24a', '#8a6fa0', '#6b8f5e', '#2f6b8f', '#a8735a', '#55606e', '#b58b45', '#2f7f8f', '#8d8a86')
+TEXT = {
+    'en': dict(
+        shore='on the landing', called='24 times in one morning', crew='crew', pile='24 papers, one crew',
+        seats='seats in the boat', crews='crews', landing='landing', house='lighthouse', east='east', north='north',
+        road=[('Lists', '10 · 9 · 8 · 7 = 5040'), ('Equal piles', '4! = 24 papers each'), ('Combination', '5040 / 24 = 210'), ('Who stays', '4 go, 6 stay'), ('Courses', '4 stretches north'), ('Left plus below', '126 + 84 = 210')],
+        titles=['Ten people with the caps 1 to 10. The caps 2, 5, 7 and 9 are marked',
+                'Six piles with two papers each. The papers of a pile show the same two numbers in both orders',
+                'Twenty-four papers with the numbers 2, 5, 7 and 9 in all orders, in four rows of six',
+                'Eleven bars for 0 to 10 seats with the heights 1, 10, 45, 120, 210, 252, 210, 120, 45, 10, 1',
+                'A grid of buoys, six to the east and four to the north. The course goes north on the stretches 2, 5, 7 and 9',
+                'The same grid with a number at each buoy. The number is 1 along two edges and 210 at the lighthouse',
+                'The steps of the tale: lists, equal piles, combination, who stays, courses, left plus below']),
+    'vi': dict(
+        shore='trên bến', called='24 lượt trong một buổi sáng', crew='đội', pile='24 tờ giấy, một đội',
+        seats='số chỗ trong thuyền', crews='số đội', landing='bến', house='hải đăng', east='đông', north='bắc',
+        road=[('Danh sách', '10 · 9 · 8 · 7 = 5040'), ('Chồng bằng nhau', 'mỗi chồng 4! = 24 tờ'), ('Tổ hợp', '5040 : 24 = 210'), ('Người ở lại', '4 đi, 6 ở'), ('Đường đi', '4 chặng về phía bắc'), ('Trái cộng dưới', '126 + 84 = 210')],
+        titles=['Mười người đội mũ số 1 đến 10. Bốn chiếc mũ 2, 5, 7 và 9 được đánh dấu',
+                'Sáu chồng, mỗi chồng hai tờ giấy ghi cùng hai số theo hai thứ tự',
+                'Hai mươi bốn tờ giấy ghi các số 2, 5, 7 và 9 theo mọi thứ tự, bốn hàng, mỗi hàng sáu tờ',
+                'Mười một cột ứng với 0 đến 10 chỗ ngồi, cao 1, 10, 45, 120, 210, 252, 210, 120, 45, 10, 1',
+                'Lưới phao, sáu chặng về phía đông và bốn chặng về phía bắc. Đường đi hướng về phía bắc ở các chặng 2, 5, 7 và 9',
+                'Cũng lưới ấy, bên mỗi phao có một con số. Dọc hai mép là số 1, ở hải đăng là 210',
+                'Các bước của truyện: danh sách, chồng bằng nhau, tổ hợp, người ở lại, đường đi, trái cộng dưới']),
+}
 
 
-TALL = f'<g transform="translate(0 -119)"><path d="M-13 -8 L-15 -46 H15 L13 -8 Z" fill="#2b2a2e" stroke="{INK}"/><path d="M-13 -13 H13" stroke="#8c8794" stroke-width="4"/><path d="M-23 -7 H23" stroke="#2b2a2e" stroke-width="5" stroke-linecap="round"/></g>'
+def row(t, num):
+    s = Sheet(700, 220)
+    s.line(14, 176, 686, 176, '#b58b45', 7)
+    for i, cap in enumerate(CAPS):
+        x, hot = 48 + 67 * i, cap in CREW
+        s.path(f'M{x - 20} 172 L{x - 16} 112 Q{x} 98 {x + 16} 112 L{x + 20} 172 Z', COATS[i], INK, 1.4)
+        s.add(f'<circle cx="{x}" cy="86" r="17" fill="#f0cba8" stroke="{INK}" stroke-width="1.4"/>', f'<circle cx="{x - 6}" cy="88" r="1.8" fill="{INK}"/><circle cx="{x + 6}" cy="88" r="1.8" fill="{INK}"/>')
+        s.path(f'M{x - 20} 78 Q{x - 22} 48 {x} 48 Q{x + 22} 48 {x + 20} 78 Z', '#ffffff', ORANGE if hot else INK, 4 if hot else 1.6)
+        s.text(x, 72, cap, size=19, bold=True)
+        if hot:
+            s.arrow(x, 12, x, 40, ORANGE, 2.6)
+    s.text(350, 208, t['called'], ORANGE, size=17, bold=True)
+    return s
 
 
-def watch(x, y, s=1.0, look=1, arm=(24, -62)):
-    """The night watch in the red coat and the tall hat."""
-    c, (ax, ay) = COAT['W'], arm
-    g = '<path d="M-7 -26 V-3 H0 M7 -26 V-3 H14" fill="none" stroke="#3b3a36" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>'
-    g += f'<path d="M-10 -100 H10 L19 -22 H-19 Z" fill="{c}" stroke="{c}" stroke-width="6" stroke-linejoin="round"/><path d="M4 -98 L6 -24" stroke="#fff" stroke-width="1.4" opacity=".7"/>'
-    g += ''.join(f'<circle cx="{9+d/40}" cy="{-90+d}" r="1.8" fill="{PAPER}"/>' for d in (0, 16, 32))
-    g += f'<path d="M8 -92 L{ax} {ay}" stroke="{PAPER}" stroke-width="11" stroke-linecap="round"/><path d="M8 -92 L{ax} {ay}" stroke="{c}" stroke-width="8" stroke-linecap="round"/><circle cx="{ax}" cy="{ay}" r="4.5" fill="{SKIN}"/>'
-    g += f'<circle cx="0" cy="-119" r="14" fill="{SKIN}"/><path d="M13 -121 l6 5 l-6 2 Z" fill="{SKIN}"/><path d="M-14 -120 C-14 -108 -10 -106 -7 -106 L-9 -122 Z" fill="#6f6a63"/>'
-    g += f'<circle cx="4" cy="-120" r="1.7" fill="{INK}"/><circle cx="10" cy="-120" r="1.7" fill="{INK}"/><path d="M3 -111 q4 3 8 0" fill="none" stroke="{INK}" stroke-width="1.4" stroke-linecap="round"/>'
-    return f'<g transform="translate({x} {y}) scale({s*look} {s})">{g}{TALL}</g>'
+def paper(s, x, y, w, h, words, size=18, bold=False, edge=INK):
+    s.rect(x, y, w, h, '#ffffff', edge, 1.5, r=2)
+    s.text(x + w / 2, y + h / 2 + size * .36, words, size=size, bold=bold)
 
 
-def clerk(kind, x, y, s=1.0, look=1, arm=(32, -66)):
-    """A clerk of the town hall, standing: 'R' is broad, 'C' is tall, and 'K' signs for the mayor."""
-    h, w = dict(R=(120, 21), C=(144, 12), K=(128, 13))[kind]
-    c, top, (ax, ay) = COAT[kind], -h+17, arm
-    g = f'<path d="M-7 -20 V-3 H0 M7 -20 V-3 H14" fill="none" stroke="#3b3a36" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M-{w*.75:.0f} {top+22} H{w*.75:.0f} L{w} -18 H-{w} Z" fill="{c}" stroke="{c}" stroke-width="8" stroke-linejoin="round"/>'
-    if kind == 'K': g += f'<path d="M2 {top+17} L10 {top+17} L6 {top+34} Z" fill="#fff"/><path d="M-13 {top+26} L12 -34" stroke="{GOLD}" stroke-width="4"/>'
-    g += f'<path d="M6 {top+27} L{ax} {ay}" stroke="{PAPER}" stroke-width="12" stroke-linecap="round"/><path d="M6 {top+27} L{ax} {ay}" stroke="{c}" stroke-width="9" stroke-linecap="round"/><circle cx="{ax}" cy="{ay}" r="5" fill="{SKIN}"/><circle cx="0" cy="{top}" r="15" fill="{SKIN}"/>'
-    g += {'R': f'<path d="M-15 {top+4} C-20 {top-14} -8 {top-18} -3 {top-16} C-8 {top-6} -8 {top} -15 {top+4} Z" fill="#8d8a86"/><path d="M6 {top+7} q8 -4 14 2 q-8 3 -14 -2" fill="#8d8a86"/>',
-          'C': f'<path d="M-15 {top+5} C-20 {top-18} 10 {top-24} 15 {top-5} C4 {top-8} -6 {top-8} -15 {top+5} Z" fill="#8d4a2a"/><circle cx="-11" cy="{top-13}" r="8" fill="#8d4a2a"/>',
-          'K': f'<path d="M-15 {top+5} C-19 {top-4} -16 {top-10} -9 {top-10} C-8 {top-4} -9 {top+2} -15 {top+5} Z" fill="#b9a27a"/><path d="M-9 {top-12} q8 -5 16 -1" fill="none" stroke="#b9a27a" stroke-width="2"/>'}[kind]
-    g += f'<circle cx="5" cy="{top-1}" r="1.7" fill="{INK}"/><circle cx="11" cy="{top-1}" r="1.7" fill="{INK}"/>'
-    if kind != 'R': g += f'<path d="M4 {top+6} q4 {3 if kind == "C" else 1} 7 0" fill="none" stroke="{INK}" stroke-width="1.4" stroke-linecap="round"/>'
-    return f'<g transform="translate({x} {y}) scale({s*look} {s})">{g}</g>'
+def small(t, num):
+    s = Sheet(700, 172)
+    for i, (crew, lists) in enumerate(PAIRS.items()):
+        x = 24 + 114 * i
+        s.rect(x - 8, 10, 98, 112, SAND, GREY, r=6)
+        for k, a in enumerate(lists):
+            paper(s, x + 4, 22 + 48 * k, 74, 38, f'{a[0]}, {a[1]}')
+        s.text(x + 41, 150, f'{t["crew"]} {crew[0]} {crew[1]}', size=16, bold=True)
+    return s
 
 
-def baker(x, y, s=1.0, look=1, arm=None):
-    """The baker: a white coat and a soft white hat."""
-    hat = f'<path d="M-15 -120 C-30 -128 -22 -146 -8 -142 C-2 -154 14 -150 14 -140 C26 -140 26 -124 14 -120 Z" fill="#fff" stroke="{INK}" stroke-width="1.4"/><path d="M-15 -120 H14" stroke="{INK}" stroke-width="3"/>'
-    return person(('edmund', dict(h=130, coat=COAT['Y'], hair='#5a4632')), x, y, s, look, arm) + f'<g transform="translate({x} {y}) scale({s*look} {s})">{hat}</g>'
+def pile(t, num):
+    s = Sheet(700, 240)
+    s.rect(14, 10, 672, 186, SAND, GREY, r=8)
+    for i, a in enumerate(MORNING):
+        paper(s, 28 + 109 * (i % 6), 22 + 42 * (i // 6), 99, 34, ' '.join(map(str, a)), 18)
+    s.text(350, 226, t['pile'], size=17, bold=True)
+    return s
 
 
-def pilot(x, y, s=1.0, look=1, arm=None):
-    """The pilot of the harbour: a green coat, a white cap and a telescope under her arm."""
-    cap = f'<path d="M-17 -115 C-20 -132 14 -134 15 -116 Z" fill="#fff" stroke="{INK}" stroke-width="1.3"/><path d="M-17 -115 L21 -113" stroke="{INK}" stroke-width="4" stroke-linecap="round"/>'
-    g = person(('clara', dict(h=126, coat=COAT['P'], hair='#5a4632')), x, y, s, look, arm)
-    return g + f'<g transform="translate({x} {y}) scale({s*look} {s})">{cap}</g>'
+def bars(t, num):
+    s = Sheet(700, 330)
+    base, unit = 270, .84
+    for k, n in enumerate(SIZES):
+        x = 44 + 58 * k
+        hot = k in (4, 6)
+        s.rect(x, base - n * unit, 40, n * unit, ORANGE if hot else BLUE, r=1, opacity=.85 if hot else .45)
+        s.text(x + 20, base - n * unit - 8, n, size=16, bold=hot)
+        s.text(x + 20, base + 22, k, size=16)
+    s.line(34, base, 676, base, INK, 1.6)
+    s.text(350, 318, t['seats'], GREY, size=15)
+    s.text(40, 30, t['crews'], GREY, at='start', size=15)
+    return s
 
 
-def sort(k, x, y, s=1.0, look=1):
-    """One of the ten people of the notice."""
-    if k == 'B': return brennisk(x, y, s, look)
-    if k == 'D': return dallisk(x, y, s, look)
-    if k == 'Y': return baker(x, y, s, look)
-    if k == 'P': return pilot(x, y, s, look)
-    if k == 'W': return watch(x, y, s*.95, look, (22, -52))
-    if k in 'RCK': return clerk(k, x, y, s*.96, look, (22, -48))
-    return person(dict(E='edmund', O='oliver')[k], x, y, s, look)
+X0, Y0, U, V = 110, 276, 82, 56
 
 
-def shell(x, y, ks, s=1.0, n=4, w=150, gap=30):
-    """A rowing boat from above, bow to the right; ks are the coats of the people, and None is a free seat."""
-    h = 21
-    g = ''.join(line(-w/2+34+gap*i, -44, -w/2+34+gap*i, 44, '#8a6a48', 3.4) for i in range(n))
-    g += f'<path d="M{-w/2} {-h+4} C{-w/4} {-h-4} {w/4} {-h-4} {w/2+12} 0 C{w/4} {h+4} {-w/4} {h+4} {-w/2} {h-4} Z" fill="{GOLD}" stroke="{INK}" stroke-width="2.4"/>'
-    for i, k in enumerate(ks):
-        u = -w/2+34+gap*i
-        g += f'<circle cx="{u}" cy="0" r="12" fill="{COAT.get(k, k)}" stroke="{INK}" stroke-width="2"/>' if k else f'<circle cx="{u}" cy="0" r="11" fill="{PAPER}" stroke="{SOFT}" stroke-width="2" stroke-dasharray="4 4"/>'
-    return f'<g transform="translate({x} {y}) scale({s})">{g}</g>'
+def at(x, y):
+    return X0 + U * x, Y0 - V * y
 
 
-def side(x, y, w=300):
-    """The hull of the golden boat from the side; it hides the legs of the crew."""
-    g = f'<path d="M{x-w/2} {y} C{x-w/2+6} {y+44} {x-w/2+34} {y+56} {x-w/2+60} {y+56} H{x+w/2-70} C{x+w/2-30} {y+56} {x+w/2} {y+30} {x+w/2+16} {y-14} C{x+w/2-20} {y+2} {x+w/2-60} {y+4} {x+w/2-90} {y+4} H{x-w/2+30} Z" fill="{GOLD}" stroke="{INK}" stroke-width="2.4" stroke-linejoin="round"/>'
-    return g + f'<path d="M{x-w/2+6} {y+16} C{x} {y+30} {x+w/4} {y+24} {x+w/2-6} {y+8}" fill="none" stroke="#fff" stroke-width="3" opacity=".7"/>'
+def grid(s, t):
+    for x in range(EAST + 1):
+        s.line(*at(x, 0), *at(x, NORTH), PALE, 2)
+    for y in range(NORTH + 1):
+        s.line(*at(0, y), *at(EAST, y), PALE, 2)
+    s.arrow(X0 + 200, Y0 + 44, X0 + 270, Y0 + 44, GREY, 2)
+    s.text(X0 + 280, Y0 + 49, t['east'], GREY, at='start', size=15)
+    s.arrow(36, Y0 - 90, 36, Y0 - 150, GREY, 2)
+    s.text(36, Y0 - 68, t['north'], GREY, size=15)
+    s.text(X0, Y0 + 40, t['landing'], size=16, bold=True)
+    s.text(X0 + U * EAST, Y0 - V * NORTH - 28, t['house'], size=16, bold=True)
 
 
-FIVE = [OIL, '#b8372e', '#1f7a70', '#2f6f8f', '#6b5b8c']
+def way(t, num):
+    s = Sheet(700, 330)
+    grid(s, t)
+    points = course(CREW)
+    for k, (a, b) in enumerate(zip(points, points[1:], strict=False), 1):
+        north = a[0] == b[0]
+        (x1, y1), (x2, y2) = at(*a), at(*b)
+        s.line(x1, y1, x2, y2, ORANGE if north else BLUE, 6 if north else 3.5)
+        if north:
+            s.text(x1 + 12, (y1 + y2) / 2 + 6, k, ORANGE, at='start', size=19, bold=True)
+        else:
+            s.text((x1 + x2) / 2, y1 + 20, k, BLUE, size=16)
+    for x in range(EAST + 1):
+        for y in range(NORTH + 1):
+            s.dot(*at(x, y), INK if (x, y) in points else GREY, 5 if (x, y) in points else 3.5)
+    return s
 
 
-if __name__ == '__main__':
-    # ---- 1: the landing on Tuesday
-    b = [f'<rect width="800" height="470" fill="{SKY}"/><rect y="150" width="800" height="320" fill="{SEA}"/>', '<path d="M0 150 C80 118 170 124 240 150 Z" fill="#bcd0a4"/>']
-    b += [f'<path d="M92 132 L98 52 H126 L132 132 Z" fill="#d8ccb4" stroke="{INK}" stroke-width="1.8"/><path d="M90 52 H134 V42 H90 Z" fill="#b9a98a" stroke="{INK}" stroke-width="1.8"/><path d="M112 42 V6" stroke="#7a5a3a" stroke-width="4"/><path d="M108 132 V114 q5 -8 10 0 V132 Z" fill="#6d4f30"/><rect x="108" y="72" width="8" height="13" fill="#6d4f30"/>']
-    b += ['<path d="M420 58 q6 -22 28 -16 q14 -20 34 -4 q24 -4 24 20 Z" fill="#fff"/><path d="M640 92 q5 -16 21 -12 q11 -15 26 -3 q18 -3 18 15 Z" fill="#fff"/><path d="M300 92 q8 -8 14 0 q6 -8 14 0 M560 40 q8 -8 14 0 q6 -8 14 0" fill="none" stroke="#6b7280" stroke-width="2.4"/>']
-    b += waves(((330, 186), (610, 176), (460, 206), (40, 190), (180, 200), (700, 212)))
-    b += [f'<g transform="translate(560 172)"><path d="M-15 -26 H15 L17 6 H-17 Z" fill="{RED}" stroke="{INK}" stroke-width="2"/><path d="M-16 -10 H16" stroke="#fff" stroke-width="5"/><path d="M-26 8 q8 -6 16 0 t16 0 t16 0" fill="none" stroke="#fff" stroke-width="2.4"/></g>']
-    b += ['<path d="M0 322 H800 V352 H0 Z" fill="#c79a63" stroke="#6d4f30" stroke-width="2.5"/>', *(line(x, 322, x, 352, '#8a6a48', 1.6) for x in range(40, 800, 48)), *(f'<rect x="{x}" y="352" width="16" height="118" fill="#8a6a48" stroke="#6d4f30"/>' for x in (24, 760))]
-    b += ['<rect x="664" y="176" width="15" height="148" fill="#8a6a48" stroke="#6d4f30" stroke-width="2"/>', f'<rect x="646" y="184" width="50" height="60" fill="{PAPER}" stroke="{INK}" stroke-width="1.6"/>', *(line(653, 195+10*i, 689-6*(i % 2), 195+10*i, SOFT, 2) for i in range(5))]
-    for i, k in enumerate('BDYWRCPKEO'): b += [sort(k, 40+60*i, 330, .98, 1)]
-    b += [fendrisk(742, 330, 1.04, -1, 52), f'<path d="M672 286 C700 304 716 292 730 284 M672 280 C700 298 716 286 730 278" fill="none" stroke="{HEMP}" stroke-width="4.5"/><path d="M727 281 H757" stroke="{HEMP}" stroke-width="7"/>']
-    b += [side(400, 392, 420)]
-    b += [f'<g transform="translate({250+84*i} 386)"><path d="M0 0 L74 -22" stroke="{PAPER}" stroke-width="9" stroke-linecap="round"/><path d="M10 -8 l5 9 M28 -13 l5 9 M46 -18 l5 9" stroke="{SOFT}" stroke-width="1.8"/></g>' for i in range(4)]
-    b += waves(((60, 430), (640, 420), (700, 446), (150, 452), (420, 462)))
-    save('2-landing.svg', 800, 470, b, 'Ten people stand in a row on a landing. In front of them lies a golden boat with four oars in paper. A thin man in a blue coat is tied to a post with a rope, and far out in the water floats a red barrel')
+def numbers(t, num):
+    s = Sheet(700, 330)
+    grid(s, t)
+    n = buoys()
+    for (x, y), v in n.items():
+        cx, cy = at(x, y)
+        hot = (x, y) == (EAST, NORTH)
+        near = (x, y) in ((EAST - 1, NORTH), (EAST, NORTH - 1))
+        s.add(f'<circle cx="{cx}" cy="{cy}" r="19" fill="{ORANGE if hot else "#ffffff"}" stroke="{ORANGE if near else INK}" stroke-width="{3 if near else 1.5}"/>')
+        s.text(cx, cy + 6, v, '#ffffff' if hot else INK, size=17, bold=hot or near)
+    s.arrow(X0 + U * 5 + 22, Y0 - V * 4, X0 + U * 6 - 22, Y0 - V * 4, ORANGE, 2.5)
+    s.arrow(X0 + U * 6, Y0 - V * 3 - 21, X0 + U * 6, Y0 - V * 4 + 21, ORANGE, 2.5, head=8)
+    return s
 
-    # ---- 2: one crew, 24 times
-    b = []
-    for i, ks in enumerate(permutations('BDYO')):
-        b += [shell(86+126*(i % 6), 46+84*(i//6), [NAVY if k == 'D' else k for k in ks], .72)]
-    save('2-same.svg', 800, 344, b, 'Twenty-four golden boats from above, in four rows of six. In each one sit the same four people, a green, a dark blue, a white and a lighter blue one, and the order is different each time')
 
-    # ---- 3: four go and six stay
-    b = [f'<rect width="800" height="330" fill="{SKY}"/><rect y="170" width="800" height="160" fill="{SEA}"/>']
-    b += [sort(k, 520+66*i, 262, .9, 1) for i, k in enumerate('RCPE')]
-    b += [f'<path d="M{505+66*i} 236 L{464+66*i} 304" stroke="#8a6a48" stroke-width="5" stroke-linecap="round"/><ellipse cx="{461+66*i}" cy="309" rx="6" ry="12" fill="#8a6a48" transform="rotate(30 {461+66*i} 309)"/>' for i in range(4)]
-    b += [side(616, 236, 326)]
-    b += ['<path d="M0 262 H424 V290 H0 Z" fill="#c79a63" stroke="#6d4f30" stroke-width="2.5"/>', *(line(x, 262, x, 290, '#8a6a48', 1.6) for x in range(30, 420, 44)), *(f'<rect x="{x}" y="290" width="14" height="40" fill="#8a6a48"/>' for x in (30, 380))]
-    b += [sort(k, 36+68*i, 268, .92, 1) for i, k in enumerate('BDYWKO')]
-    b += waves(((440, 200), (760, 196), (446, 322), (740, 318)))
-    b += [text(206, 40, 6, 44), text(616, 40, 4, 44)]
-    save('2-stay.svg', 800, 330, b, 'Four people have pushed off in the golden boat, and six people stand on the landing')
+def road(t, num):
+    s = Sheet(700, 210)
+    s.road(t['road'])
+    return s
 
-    # ---- 4: five people, two seats
-    b = []
-    for i, two in enumerate(combinations(range(5), 2)):
-        x, y = 80+160*(i % 5), 20+190*(i//5)
-        b += [f'<rect x="{x-70}" y="{y-10}" width="140" height="172" rx="10" fill="{PAPER}" stroke="{SOFT}" stroke-width="2"/>']
-        b += [shell(x-4, y+32, [FIVE[j] for j in two], .8, 2, 100, 32), shell(x-4, y+108, [FIVE[j] for j in two[::-1]], .8, 2, 100, 32)]
-    save('2-small.svg', 800, 392, b, 'Ten cards with two small boats each. On each card the two boats have the same two people, and only the seats are changed')
 
-    # ---- the play, before it starts
-    b = [f'<rect width="418" height="250" fill="{SEA}"/><path d="M0 0 H418 V92 H0 Z" fill="#c79a63"/>', *(line(x, 0, x, 92, '#a5774a', 1.6) for x in range(20, 418, 42)), line(0, 92, 418, 92, '#6d4f30', 4)]
-    b += [f'<circle cx="{49+80*i}" cy="46" r="27" fill="{FIVE[i]}" stroke="{INK}" stroke-width="2.4"/>' + text(49+80*i, 56, 'ABCDE'[i], 28, '#fff') for i in (0, 2, 3)]
-    b += [f'<circle cx="{49+80*i}" cy="46" r="27" fill="none" stroke="{PAPER}" stroke-width="3" stroke-dasharray="6 6"/>' for i in (1, 4)]
-    b += [f'<path d="M66 134 C140 116 300 116 376 170 C300 224 140 224 66 206 Z" fill="{GOLD}" stroke="{INK}" stroke-width="3"/>']
-    b += [f'<circle cx="{118+76*i}" cy="170" r="27" fill="{FIVE[j]}" stroke="{INK}" stroke-width="2.4"/>' + text(118+76*i, 180, 'ABCDE'[j], 28, '#fff') for i, j in ((0, 1), (1, 4))]
-    b += [f'<circle cx="270" cy="170" r="26" fill="{PAPER}" stroke="{INK}" stroke-width="2.4" stroke-dasharray="6 6"/>']
-    save('play-still.svg', 418, 250, b, 'A golden boat with three seats. Two of five people already sit in it, and three stand on the landing')
+def draw(lang, t, num):
+    for n, (picture, title) in enumerate(zip((row, small, pile, bars, way, numbers, road), t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)
