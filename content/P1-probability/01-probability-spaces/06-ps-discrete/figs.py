@@ -18,7 +18,7 @@ TEXT = {
         keys='số chìa', each='mỗi chìa 1/1000', none='mỗi chìa 0', pound='1 cân', nail='đinh bật ra',
         rest='còn lại', key='chìa', room='phòng', halves='bảng chia đôi', slow_='bảng chậm', from10='từ 10', pounds='phần của một cân',
         old='thứ tự trên bảng', new='thứ tự trên sàn', basket='giỏ {}', holds='giữ {}',
-        road=[('Một cân', 'gộp mọi quả cân'), ('Không chia đều được', 'đinh bật, hoặc chỉ có 0'), ('Nhẹ dần', 'chia đôi, bảng chậm'), ('Thứ tự nào cũng được', 'những nắm hữu hạn'), ('Những cái giỏ', 'điều luật thứ ba'), ('Biết hết', 'nhờ từng trọng số')],
+        road=[('Một cân', 'gộp mọi quả cân'), ('Không chia đều được', 'đinh bật, hoặc chỉ có 0'), ('Nhẹ dần', 'chia đôi, bảng chậm'), ('Thứ tự tùy ý', 'những nắm hữu hạn'), ('Những cái giỏ', 'điều luật thứ ba'), ('Biết hết', 'nhờ từng trọng số')],
         titles=['Một đường thẳng đi lên đều và vượt qua mức một cân sau 1000 chìa. Đường thứ hai nằm yên ở 0',
                 'Dải giấy từ 0 đến 1 bị cắt ở 1/2, 2/3, 3/4 và 4/5. Phần còn lại màu xám',
                 'Từng cặp cột cho các phòng 1 đến 9 và một cặp cho mọi phòng từ 10 trở đi. Ở đó bảng chậm có 0,1 còn bảng chia đôi gần như không có gì',
