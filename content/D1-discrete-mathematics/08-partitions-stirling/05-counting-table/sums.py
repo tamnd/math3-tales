@@ -52,7 +52,8 @@ if __name__ == '__main__':
         for n in range(1, 6):
             assert all(rule(r, c, k, n) == listed(r, c, k, n) for r in range(4) for c in range(3)), (k, n)
     # the half way
-    assert 81 / 6 == 13.5 and SHARES == [(1, 1, 3), (2, 7, 6), (3, 6, 6)] and [a * b for _, a, b in SHARES] == [3, 42, 36] and 3 + 42 + 36 == 81 and 1 + 7 + 6 == 14 and 36 // 6 == 6
+    assert 81 / 6 == 13.5 and SHARES == [(1, 1, 3), (2, 7, 6), (3, 6, 6)]
+    assert [a * b for _, a, b in SHARES] == [3, 42, 36] and 3 + 42 + 36 == 81 and 1 + 7 + 6 == 14 and 36 // 6 == 6
     # buns that look alike
     seen = {}
     for w in combinations_with_replacement(range(3), 4):

@@ -30,7 +30,7 @@ D1, Chapter 8, sections 8.1 to 8.5 and the workshop. This page is for writers. T
 | 8.4 | A heap that is turned on its side is a heap again, and two turns bring it back | Counting rows and counting columns are two problems | Two notes about one heap |
 | 8.4 | As many heaps with k rows as heaps whose longest row has k crates | One needs a formula for it | Two lists with the same length |
 | 8.4 | Heaps that do not change when they are turned, and heaps with odd, different rows | One must turn all heaps to find them | The corner hooks |
-| 8.4 | The line for heaps: one factor for each size | It is a new kind of sum | The washing line of Chapter 7 |
+| 8.4 | The line for heaps: one factor for each size | It is a new kind of sum | The product of Chapter 7 pays the fare |
 | 8.5 | Three questions make the twelve cases: are the balls alike, are the boxes alike, how many go into a box? | One rule is enough for all of them | The chest that was left on the barge |
 | 8.5 | The four empty drawers are partitions of sets and of numbers | The hard cases need new ideas | Alice finds that boats and heaps are boxes too |
 | 8.5 | To divide by n! is right only when all n! changes of the boxes are different | Boxes without names: divide by n! | 81 divided by 6 is thirteen and a half ways |
@@ -42,4 +42,4 @@ D1, Chapter 8, sections 8.1 to 8.5 and the workshop. This page is for writers. T
 
 - The regular passengers are the baker (1), the tailor (2), the gardener (3), the postwoman (4), the clockmaker (5) and the piano teacher (6).
 - The ferrywoman is paid in coins, before the crossing.
-- The chest belongs to the Office of Flags. It is the cabinet of Chapter 2: four rows of three drawers. The row says who has a name (balls and boxes, balls, boxes, nobody), the column says how many go into a box (any number, at most one, at least one). Eight drawers have a rule before 8.5, one of them since Chapter 5. The four that are empty belong to boxes that look alike.
+- The chest belongs to the Office of Flags. It is the cabinet of Chapter 2: four rows of three drawers. The row says who has a name (balls and boxes, boxes only, balls only, neither), the column says how many go into a box (any number, at most one, at least one). Eight drawers have a rule before 8.5, one of them since Chapter 5. The four that are empty belong to boxes that look alike.

@@ -140,7 +140,7 @@ def triangle(t, num):
 def piers(t, num):
     s = Sheet(700, 290)
     y = 30
-    for k, (name, who, share, value, how) in enumerate(zip((t['one'], t['two'], t['three']), ([[1, 2, 3]], [[1, 2], [3]], [[1], [2], [3]]), t['perm'], PIERS, ('1 · 4', '3 · 4 · 3', '1 · 4 · 3 · 2'), strict=True)):
+    for k, (who, share, value, how) in enumerate(zip(([[1, 2, 3]], [[1, 2], [3]], [[1], [2], [3]]), t['perm'], PIERS, ('1 · 4', '3 · 4 · 3', '1 · 4 · 3 · 2'), strict=True)):
         y = 50 + 72 * k
         x = 60
         for b in who:
