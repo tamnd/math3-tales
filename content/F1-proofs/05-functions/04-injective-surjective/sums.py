@@ -1,63 +1,51 @@
-"""Every number of F1 5.4, checked."""
-from itertools import combinations, product
+"""The sums of F1 5.4: the four evenings, the long rail, the seventh coat, the drawers and four versions of the square."""
+from itertools import product
 
-ROWS, SIDES = 'ABCDEFGHIJKLM', 'LR'
-
-
-def hook(row, side, k): return row, 2*k if side == 'R' else 2*k-1
+EVENINGS = (((1, 2, 4), 4), ((1, 2, 2, 3), 3), ((2, 3, 1), 3), ((1, 3, 3), 3))  # the hook of each coat, and how many hooks there are
+GUESTS, HOOKS, TICKETS = 6, 7, 120
 
 
-def shared(vals): return len(set(vals)) < len(vals)
-def missed(vals, hooks): return set(hooks)-set(vals)
+def shared(values):
+    """True if two coats have the same hook."""
+    return len(set(values)) < len(values)
 
 
-# the two small rooms: 20 musicians on 12 hooks, 3 singers and 8 hooks
-assert all(12 < 20 for _ in 'x') and 8-3 == 5
-for people, hooks in ((4, 3), (5, 3)): assert all(shared(v) for v in product(range(hooks), repeat=people))
-assert not any(not missed(v, range(4)) for v in product(range(4), repeat=3))
+def empty(values, hooks):
+    """The hooks without a coat."""
+    return [h for h in range(1, hooks + 1) if h not in values]
 
-# the large room: 312 seats, one of them not sold
-seats = [(r, s, k) for r in ROWS for s in SIDES for k in range(1, 13)]
-hooks = [(r, h) for r in ROWS for h in range(1, 25)]
-sold = [s for s in seats if s != ('M', 'R', 12)]
-assert (len(seats), len(hooks), len(sold)) == (312, 312, 311)
-vals = [hook(*s) for s in sold]
-assert not shared(vals) and missed(vals, hooks) == {('M', 24)}
-assert not shared([hook(*s) for s in seats]) and not missed([hook(*s) for s in seats], hooks)
 
-# Oliver moves coats: whoever moves one coat to the empty hook empties another one. K15, F2 and A9 are hooks with a coat.
-free = ('M', 24); place = set(vals)
-for h in (('K', 15), ('F', 2), ('A', 9)):
-    assert h in place and free not in place
-    place = (place-{h}) | {free}; free = h
-    assert len(place) == 311 and set(hooks)-place == {free}
+def coat_hook(n):
+    return 2 * n - 1
 
-# as many places as people: one wish brings the other. With other numbers it does not
-for n in range(1, 6): assert all(shared(v) == bool(missed(v, range(n))) for v in product(range(n), repeat=n))
-assert any(not shared(v) and missed(v, range(4)) for v in product(range(4), repeat=3))
-assert any(shared(v) and not missed(v, range(3)) for v in product(range(3), repeat=4))
 
-# functions after one another, on all small cases
-for a, b, c in product(range(1, 4), repeat=3):
-    for f in product(range(b), repeat=a):
-        for g in product(range(c), repeat=b):
-            gf = [g[x] for x in f]
-            if not shared(f) and not shared(g): assert not shared(gf)
-            if not missed(f, range(b)) and not missed(g, range(c)): assert not missed(gf, range(c))
+def answer(h):
+    """What hangs on hook h of the long rail when all tickets are out."""
+    return ('coat', (h + 1) // 2) if h % 2 else ('umbrella', h // 2)
 
-# puzzles
-Z = range(-40, 41)
-assert not shared([n+1 for n in Z]) and {n+1 for n in Z} >= set(range(-39, 41))
-assert not shared([2*n for n in Z]) and 1 not in {2*n for n in Z}
-assert shared([n//2 for n in Z]) and {n//2 for n in Z} >= set(range(-20, 21))
-assert (-2)**2 == 2**2 and all(x*x != -1 for x in Z)
 
-# the play: coats, hooks, the start, the wishes
-assert any(not shared(v) for v in product(range(6), repeat=4))
-assert any(not missed(v, range(3)) for v in product(range(3), repeat=5))
-start = (0, 0, 1, 2)
-one = {v for v in product(range(4), repeat=4) if sum(a != b for a, b in zip(v, start, strict=True)) == 1 and not shared(v) and not missed(v, range(4))}
-assert len(one) == 2 and all(v[2:] == (1, 2) and set(v[:2]) == {0, 3} for v in one)
-assert not any(not shared(v) and missed(v, range(4)) for v in product(range(4), repeat=4))
-assert len(list(combinations(range(4), 2))) == 6
-print('F1 5.4: all sums are right')
+if __name__ == '__main__':
+    assert [(shared(v), bool(empty(v, h))) for v, h in EVENINGS] == [(False, True), (True, False), (False, False), (True, True)]
+    coats = [coat_hook(n) for n in range(1, TICKETS + 1)]
+    assert not shared(coats) and empty(coats, 2 * TICKETS) == list(range(2, 241, 2))
+    for h in range(1, 2 * TICKETS + 1):
+        what, n = answer(h)
+        assert 1 <= n <= TICKETS and h == (coat_hook(n) if what == 'coat' else 2 * n)
+    # Counting, for all rules with up to four coats and four hooks.
+    for a, b in product(range(5), range(1, 5)):
+        rules = list(product(range(1, b + 1), repeat=a))
+        assert any(not shared(r) for r in rules) == (a <= b)
+        assert any(not empty(r, b) for r in rules) == (a >= b)
+        assert all(shared(r) for r in rules) == (a > b)
+        if a == b:
+            assert all(shared(r) == bool(empty(r, b)) for r in rules)
+    assert HOOKS - GUESTS == 1 and 13 > 12 and 367 > 366
+    # Composites keep each of the two properties; three things, three things, three things.
+    for f, g in product(product(range(1, 4), repeat=3), repeat=2):
+        gf = [g[v - 1] for v in f]
+        assert shared(f) or shared(g) or not shared(gf)
+        assert empty(f, 3) or empty(g, 3) or not empty(gf, 3)
+    assert (-1) ** 2 == 1 ** 2 and 3 * ((11 - 2) / 3) + 2 == 11
+    half = [n // 2 for n in range(12)]
+    assert half[:6] == [0, 0, 1, 1, 2, 2] and all(half[2 * m] == m for m in range(6))
+    print('F1 5.4: the sums are right')
