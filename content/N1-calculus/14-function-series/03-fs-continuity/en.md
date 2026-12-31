@@ -23,9 +23,9 @@ The cliff is there, and in the last row of the table are only zeros. "The ramp o
 
 Vessolm took the pencil from behind her ear. Any model without a jump, she said, that is at 0 here and at 30 there must be at 15 somewhere on its way (Chapter 6). What does the plan say at that place? It knows only 0 and 30. So the gap at that place is 15 centimetres, on day 20 and on day 2000. Alice found the place at once: it is the middle of the ramp, at $50+\frac{10}n$.
 
-One day for all places would mean this: for each width that one names, also for 10 centimetres, there is one day from which on the gap is less than that width *everywhere*. We call it a common day, and its proper name is **uniform convergence** (Tale 14.2). Oliver's ramps do not have it, and it is not his fault. No ramp and no other model without a jump can come nearer than 15 centimetres to a cliff of 30.
+One day for all places would mean this: for each width that one names, also for 10 centimetres, there is one day from which on the gap is less than that width *everywhere*. We call it a **common day**, and its proper name is **uniform convergence** (Tale 14.2). Oliver's ramps do not have it, and it is not his fault. No ramp and no other model without a jump can come nearer than 15 centimetres to a cliff of 30.
 
-![Figure 2. A strip of 10 centimetres around the plan. A curve inside the strip would have to jump from the lower part to the upper one.](figs/02-en.svg)
+![Figure 2. A strip that reaches 10 centimetres up and 10 down from the plan. A curve inside the strip would have to jump from the lower part to the upper one.](figs/02-en.svg)
 
 So the scraper is safe from everybody with a cliff. But a plan can be torn in wilder ways. Its heights can shake faster and faster toward a place and never settle there. For this one needs a reason that does not know what the tear looks like, and it gives the theorem of this chapter:
 
@@ -33,7 +33,7 @@ So the scraper is safe from everybody with a cliff. But a plan can be torn in wi
 
 ## Three steps
 
-Take a place $c$ on the plan and a second place $x$ close to it. We want to show that the two heights on the plan are close together, for example less than 3 centimetres apart. But about the plan itself we know nothing. We only know the models. So we do not go across the plan. We go down to a model, along the model, and up again.
+Take a place $c$ on the plan and a second place $x$ close to it. We want to show that the two heights on the plan are close together, for example less than 3 centimetres apart. But about the plan itself we know nothing. We only know the models. So we go down from the plan to a model, along the model, and up again.
 
 | Step | From | To | Why it is less than 1 cm |
 |---|---|---|---|
@@ -47,7 +47,7 @@ Together that is less than 3 centimetres. If somebody asks for 3 millimetres, ea
 
 The order in which one chooses things matters here. First comes the day, and it is good for all places. With the day one model is fixed. Only then does one ask how close $x$ must be to $c$, and one asks only this one model.
 
-What happens without a common day? Try it with the board that was scraped down to $x^n$ metres. It has a cliff at the end, $c=1$. On day 22 take $x=0.999$. Step 2 is good, from 0.978 to 1. Step 3 is good too, from 1 to 1. But step 1 goes from 0 on the plan up to 0.978 on the model. If one waits for a later day, until this $x$ is ready, the model has become steeper, and in step 2 one must move $x$ closer to the end. There it is not ready again. The two wishes chase each other, and with a common day they do not even meet.
+What happens without a common day? Try it with the board that was scraped down to $x^n$ metres. It has a cliff at the end, $c=1$. On day 22 take $x=0.999$. Step 2 is good, from 0.978 to 1. Step 3 is good too, from 1 to 1. But step 1 goes from 0 on the plan up to 0.978 on the model. So let us wait until day 5000. Now the model is only 0.007 high at this $x$, and step 1 is good. But step 2 has to climb from 0.007 to 1. If we move $x$ closer to the end, to 0.99999, step 2 is good again, from 0.951 to 1, and step 1 is bad again. Whatever mends one step spoils the other. With a common day step 1 is good for all $x$ together, and then only step 2 is left to care for.
 
 ::: {.verse}
 **Three Short Steps**
@@ -58,9 +58,9 @@ What happens without a common day? Try it with the board that was scraped down t
 |     On plaster, firm and true.
 |
 | One step went down, one step along,
-|     One step went up again.
-| And if each step is not too long,
-|     No tear is in the plain.
+|     And one went up once more.
+| With all three short, what could go wrong?
+|     No tear is in the floor.
 :::
 
 The theorem also saves work when one reads it backwards. The plan of the scraped board has a cliff, and its models have none. So they have no common day, and one does not need to look for a single latecomer.
@@ -71,9 +71,11 @@ The next parcel came without a sender. In it was the board with the molehill: on
 
 That is the theorem turned round, and turned round it is wrong. Each day the largest gap is half a metre. A common day gives a plan without a tear, but a plan without a tear does not give a common day.
 
-Is there some extra promise under which it does? Compare the two boards that failed. The mole pushes plaster about: at one place the height goes up and later down again. The scraper only takes away, but there the plan is torn. If *both* faults are missing, and the board has both its ends, there is a common day. This is **Dini's theorem**. The board is closed, with both ends. Models and plan have no jump. And at each place the height only sinks from day to day, or at each place it only rises.
+Is there some extra promise under which it does? Two boards have failed, each with its own fault. On the board of the mole the heights do not only sink: at one place the height goes up and later down again. On the scraped board they only sink, but there the plan has a jump. If a board has *neither* fault, and if it has both its ends, there is a common day. This is **Dini's theorem**. Models and plan have no jump, the board is closed, with both ends, and at each place the height only sinks from day to day, or at each place it only rises.
 
-Here is the reason, for a width of 1 centimetre. Suppose there were a latecomer on every day, a place where the gap is still 1 centimetre or more. Then there are infinitely many latecomers on a board with both ends, and so some of them crowd closer and closer around one place $c$ of the board (Chapter 3). This $c$ itself is ready some day, say on day 40. The model of day 40 has no jump and the plan has none, so in a small piece around $c$ the gap is less than 1 centimetre too. And since the heights only sink toward the plan, this gap never gets larger again. From day 40 on nobody in this piece is late. But that is where the later latecomers were crowding. So there is no such crowd, and there is a common day.
+Here is the reason, for a width of 1 centimetre and heights that only sink. Suppose that there is no common day. Then on every day there is a latecomer, a place where the gap is still 1 centimetre or more. Mark all of them on the board. Now we need one thing from Chapter 3. Cut the board into halves. In one half lie the latecomers of infinitely many days. Cut this half again, and go on. The pieces shrink to one place $c$, and as near to $c$ as one likes there are latecomers of later and later days.
+
+But $c$ itself is ready some day, say on day 40. The model of day 40 has no jump and the plan has none, so in a small piece around $c$ the gap is less than 1 centimetre too. The heights only sink toward the plan, so this gap never gets larger again. From day 40 on nobody in this piece is late. But in just this piece there should be latecomers of later days. That is a contradiction. So there is a common day.
 
 ![Figure 4. Around c the gap of day 40 is less than the width, and it only shrinks. The latecomers have no place to crowd.](figs/04-en.svg)
 
@@ -91,11 +93,11 @@ $$p\quad\text{by}\quad p+\tfrac12\,(x-p^2).$$
 | 8 | 0.136 | 0.493 | 1.000 | 0.068 |
 | 16 | 0.187 | 0.500 | 1.000 | 0.034 |
 
-The true roots are 0.2, 0.5 and 1. If $p$ is below the root, then $x-p^2$ is above 0, and $p$ rises. Does it ever rise too far? The new gap to the root is the old one times a number:
+The true roots are 0.2, 0.5 and 1. If $p$ is below the root, then $x-p^2$ is above 0, and $p$ rises. Does it ever rise too far? Since $x-p^2=(\sqrt x-p)(\sqrt x+p)$, the new gap to the root is the old one times a number:
 
 $$\sqrt x-p_{\text{new}}=(\sqrt x-p)\Big(1-\tfrac12(\sqrt x+p)\Big).$$
 
-Both $\sqrt x$ and $p$ are at most 1, so the bracket is between 0 and 1. The gap stays at least 0 and does not grow. So at each $x$ the numbers rise and stay below the root, and they have a limit. At the limit nothing is added any more, so $x-p^2=0$ there, and the limit is $\sqrt x$. Each day's model is a polynomial in $x$, without a jump, and the root has none either. Dini's theorem says that there is a common day. The school may build the calculator before it knows which number will be typed.
+Both $\sqrt x$ and $p$ are at most 1, so the bracket is between 0 and 1. The gap stays at least 0 and does not grow. So at each $x$ the numbers rise and stay below the root, and they have a limit. At the limit nothing is added any more, so $x-p^2=0$ there, and the limit is $\sqrt x$. Each day's model is a polynomial in $x$, without a jump, and the root has none either. Dini's theorem says that there is a common day. The table says that it comes slowly: after 16 days the gap is still 0.034 at one place. But for each accuracy the school can fix the number of steps before it knows which number will be typed.
 
 ![Figure 5. The models of the square root on days 1, 2, 4 and 16. They rise at each place and stay below the root.](figs/05-en.svg)
 
@@ -115,7 +117,7 @@ Vessolm took the sheet off the gate and kept her scraper. Behind it the postman 
 >
 > **Dini's theorem.** Let $f_n$ and $f$ be continuous on a closed interval $[a,b]$, and let $f_n\to f$ pointwise. If at each $x$ the numbers $f_n(x)$ never increase with $n$, or at each $x$ they never decrease, the convergence is uniform.
 
-The first line of the proof is the walk in three steps, and $\varepsilon$ is the width that somebody names. The sign $\delta$ (delta) says how close $x$ must be to $c$. It may depend on $N$, because $N$ was chosen first. In Dini's theorem each condition is needed. The functions $x^n$ sink on $[0,1]$, but their limit has a jump. On $[0,1)$ the limit is continuous, but the end is missing. And the mole on $[0,1]$ has everything except the sinking.
+The first line of the proof is the walk in three steps, and $\varepsilon$ is the width that somebody names. The sign $\delta$ (delta) says how close $x$ must be to $c$. It may depend on $N$, because $N$ was chosen first. In Dini's theorem each condition is needed. The functions $x^n$ sink on $[0,1]$, but their limit has a jump. On $[0,1)$ the limit is continuous, but the end is missing. The mole on $[0,1]$ has everything except the sinking. And if the models may jump, let $f_n$ be 1 for $0<x<\frac1n$ and 0 at all other places. At each place this sinks to 0, but the largest gap is 1 on every day.
 
 ## Alice's notebook
 
@@ -135,11 +137,11 @@ The first line of the proof is the walk in three steps, and $\varepsilon$ is the
 3. Oliver has models with jumps on every day, and they have a common day. Must the plan have a jump?
 
 ::: {.answers}
-**Answers.** 1. Not less than 4 centimetres, because the model is at height 4 somewhere, and there the plan is 4 away. And 4 can be reached: put a short ramp so that its middle lies exactly at the cliff. 2. Yes. The plan is 0 before the end and 1 at the end, so it has a jump, while each $x^n$ has none. With a common day this would be impossible. 3. No. Take on day $n$ a flat board with one step of height $\frac1n$. The largest gap is at most $\frac1n$, and the plan is flat. A common day passes on that there is no jump. It does not pass on the jumps.
+**Answers.** 1. Not less than 4 centimetres, because the model is at height 4 somewhere, and there the plan is 4 away. And 4 can be reached: put a short ramp so that its middle lies exactly at the cliff. 2. Yes. The plan is 0 before the end and 1 at the end, so it has a jump, while each $x^n$ has none. With a common day this would be impossible. 3. No. Take on day $n$ a flat board with one step of height $\frac1n$. The largest gap is at most $\frac1n$, and the plan is flat. With a common day the plan keeps the property of having no jump, but it may lose the jumps.
 :::
 
 ## History notes
 
-**Exactly the right promise.** A common day is enough for a continuous sum, but it is more than one needs, as the mole shows. The Italian mathematician Cesare Arzelà asked for a promise that is neither too much nor too little. In 1883 he found one and called it "stepwise uniform convergence": a series of continuous functions has a continuous sum exactly when it converges in this weaker way. Ulisse Dini, whose name the theorem about sinking models bears, came from Pisa, went to Paris in 1865 with a scholarship, and published his book on the foundations of functions of a real variable in 1878.
+**Exactly the right promise.** For a series the models are the sums of the first terms, and the plan is the whole sum. A common day is enough for a continuous sum, but it is more than one needs, as the mole shows. The Italian mathematician Cesare Arzelà asked for a promise that is neither too much nor too little. In 1883 he found one and called it "stepwise uniform convergence": a series of continuous functions has a continuous sum exactly when it converges in this weaker way. Ulisse Dini, whose name the theorem about sinking models bears, came from Pisa, went to Paris in 1865 with a scholarship, and published his book on the foundations of functions of a real variable in 1878.
 
 *Source: "Cesare Arzelà" and "Ulisse Dini", MacTutor History of Mathematics Archive.*

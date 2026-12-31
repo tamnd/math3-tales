@@ -5,7 +5,7 @@ quote: "Đến nay đã có mười bốn gói gửi tới. Dây buộc thì tô
 by: "Bác Vessolm, nói với người đưa thư"
 ---
 
-Tờ giấy trên cổng viết: *Ai đem tới những mô hình không có bước nhảy, có một ngày chung cho mọi chỗ, mà bản vẽ lại có vách đá, tôi tặng con dao nạo tốt nhất của tôi.* Bên dưới là chữ ký của bác Vessolm, thợ làm mô hình. Cậu Oliver lần nào đi ngang cũng dừng lại đọc. Cậu thích con dao ấy lắm. Tối thứ ba, cậu mang đến một gói của chính mình.
+Tờ giấy trên cổng viết: *Ai đem tới những mô hình không có bước nhảy, có một ngày chung cho mọi chỗ, mà bản vẽ lại có vách đá, tôi tặng con dao nạo tốt nhất của tôi.* Bên dưới là chữ ký của bác Vessolm. Cậu Oliver lần nào đi ngang cũng dừng lại đọc. Cậu thích con dao ấy lắm. Tối thứ ba, cậu mang đến một gói của chính mình.
 
 Trong gói là một loạt mô hình cho tấm ván dài 100 xentimét. Từ đầu ván đến chỗ 50, mặt đất cao 0. Từ đó có một con dốc, ngày $n$ dài $\frac{20}n$ xentimét, dẫn lên một mặt bằng cao 30. Ngày 1 còn phải đi 20 xentimét trên dốc, ngày 4 chỉ còn 5, ngày 20 còn đúng 1. Không mô hình nào có bước nhảy. Còn bản vẽ thì có vách đá 30 xentimét: cho đến chỗ 50 độ cao là 0, qua khỏi chỗ ấy thì ở đâu cũng cao 30.
 
@@ -23,9 +23,9 @@ Vách đá có rồi, hàng cuối của bảng cũng toàn số 0. "Chỉ cần
 
 Bác Vessolm rút cây bút chì gài sau tai. Bác bảo: một mô hình không có bước nhảy, đầu này cao 0, đầu kia cao 30, thì dọc đường phải có chỗ cao 15 (Chương 6). Tại chỗ ấy bản vẽ ghi gì? Bản vẽ chỉ biết có 0 và 30. Vậy khe hở ở đó là 15 xentimét, ngày 20 cũng thế mà ngày 2000 cũng thế. Cô bé Alice tìm ra ngay chỗ ấy: chính giữa con dốc, tại $50+\frac{10}n$.
 
-Một ngày cho mọi chỗ nghĩa là: bạn nêu một khe hẹp bao nhiêu cũng được, 10 xentimét cũng được, thì đều có một ngày mà từ đó trở đi khe hở *ở khắp nơi* nhỏ hơn khe đã nêu. Ta gọi tắt đó là ngày chung, còn tên chính thức là **hội tụ đều** (Truyện 14.2). Mấy con dốc của Oliver không có ngày chung, và đấy không phải lỗi của cậu. Đã không có bước nhảy thì dốc hay mô hình nào khác cũng không thể đến gần một vách đá 30 xentimét hơn 15 xentimét.
+Một ngày cho mọi chỗ nghĩa là: bạn nêu một độ rộng nhỏ bao nhiêu cũng được, 10 xentimét cũng được, thì đều có một ngày mà từ đó trở đi khe hở *ở khắp nơi* nhỏ hơn độ rộng ấy. Ta gọi tắt đó là **ngày chung**, còn tên chính thức là **hội tụ đều** (Truyện 14.2). Mấy con dốc của Oliver không có ngày chung, và đấy không phải lỗi của cậu. Mô hình nào đã không có bước nhảy thì trước vách đá 30 xentimét, thế nào cũng có chỗ lệch ít nhất 15 xentimét.
 
-![Hình 2. Dải rộng 10 xentimét quanh bản vẽ. Đường cong nằm gọn trong dải thì phải nhảy từ phần dưới lên phần trên.](figs/02-vi.svg)
+![Hình 2. Dải trải 10 xentimét về mỗi phía của bản vẽ. Đường cong nằm gọn trong dải thì phải nhảy từ phần dưới lên phần trên.](figs/02-vi.svg)
 
 Vậy ai mang vách đá đến cũng không lấy được con dao. Nhưng một bản vẽ còn có thể rách theo những kiểu dữ dội hơn, chẳng hạn độ cao cứ rung mỗi lúc một nhanh khi tới gần một chỗ mà không ổn định ở đó. Cần một lý do không phụ thuộc vào hình dạng của vết rách. Lý do ấy cho ta định lý chính của chương này:
 
@@ -33,7 +33,7 @@ Vậy ai mang vách đá đến cũng không lấy được con dao. Nhưng mộ
 
 ## Ba bước
 
-Trên bản vẽ, lấy một chỗ $c$ và một chỗ $x$ ở gần đó. Ta muốn chứng tỏ hai độ cao trong bản vẽ gần nhau, chẳng hạn cách nhau chưa đến 3 xentimét. Nhưng về bản vẽ, ta chưa biết gì. Ta chỉ biết về các mô hình. Vì thế ta không đi ngang qua bản vẽ. Ta xuống một mô hình, đi dọc mô hình ấy, rồi lên lại.
+Trên bản vẽ, lấy một chỗ $c$ và một chỗ $x$ ở gần đó. Ta muốn chứng tỏ hai độ cao trong bản vẽ gần nhau, chẳng hạn cách nhau chưa đến 3 xentimét. Nhưng về bản vẽ, ta chưa biết gì. Ta chỉ biết về các mô hình. Vì thế từ bản vẽ ta xuống một mô hình, đi dọc mô hình ấy, rồi lên lại.
 
 | Bước | Từ | Đến | Vì sao chưa đến 1 cm |
 |---|---|---|---|
@@ -41,25 +41,25 @@ Trên bản vẽ, lấy một chỗ $c$ và một chỗ $x$ ở gần đó. Ta m
 | 2 | mô hình tại $x$ | mô hình tại $c$ | mô hình này không có bước nhảy, và $x$ đủ gần $c$ |
 | 3 | mô hình tại $c$ | bản vẽ tại $c$ | có ngày chung |
 
-Cộng lại là chưa đến 3 xentimét. Nếu ai đòi 3 milimét, mỗi bước được một milimét. Người ta nêu độ rộng nào thì ta chia cho mỗi bước một phần ba.
+Cộng lại là chưa đến 3 xentimét. Nếu ai đòi 3 milimét, mỗi bước được một milimét. Ai nêu độ rộng nào, mỗi bước nhận một phần ba độ rộng ấy.
 
 ![Hình 3. Từ bản vẽ tại x xuống mô hình, đi dọc mô hình đến c, rồi lên lại bản vẽ.](figs/03-vi.svg)
 
 Ở đây thứ tự chọn lựa rất đáng để ý. Chọn ngày trước, và ngày ấy dùng được cho mọi chỗ. Có ngày thì có một mô hình cố định. Lúc đó ta mới hỏi $x$ phải gần $c$ đến mức nào, và chỉ hỏi riêng mô hình ấy thôi.
 
-Không có ngày chung thì sao? Hãy thử với tấm ván đã nạo, ngày $n$ có độ cao $x^n$ mét. Vách đá nằm ở mép cuối, $c=1$. Ngày 22, lấy $x=0{,}999$. Bước 2 ổn, từ 0,978 đến 1. Bước 3 cũng ổn, từ 1 đến 1. Nhưng bước 1 đi từ 0 trên bản vẽ lên tận 0,978 trên mô hình. Nếu chờ thêm cho đến khi chỗ $x$ này xong, thì mô hình đã dốc hơn, và ở bước 2 ta phải đưa $x$ lại gần mép hơn. Ở đó thì lại chưa xong. Hai điều mong muốn cứ đuổi nhau. Có ngày chung thì chuyện ấy không xảy ra.
+Không có ngày chung thì sao? Hãy thử với tấm ván đã nạo, ngày $n$ có độ cao $x^n$ mét. Vách đá nằm ở mép cuối, $c=1$. Ngày 22, lấy $x=0{,}999$. Bước 2 ổn, từ 0,978 đến 1. Bước 3 cũng ổn, từ 1 đến 1. Nhưng bước 1 đi từ 0 trên bản vẽ lên tận 0,978 trên mô hình. Vậy ta chờ đến ngày 5000. Bây giờ tại $x$ ấy mô hình chỉ còn cao 0,007, bước 1 đã ổn. Nhưng bước 2 lại phải leo từ 0,007 lên 1. Nếu đưa $x$ lại gần mép hơn, đến 0,99999, thì bước 2 ổn, từ 0,951 đến 1, còn bước 1 lại hỏng. Được bước này thì hỏng bước kia, cứ thế mãi. Có ngày chung thì bước 1 ổn với mọi $x$ cùng một lúc, và ta chỉ còn phải lo bước 2.
 
 ::: {.verse}
 **Ba bước ngắn**
 
 | Bản vẽ, đâu dám bước,
-| E có rách ở trên.
+| E chỗ rách ở trên.
 | Tôi xuống mô hình trước,
 | Đi một đoạn, lại lên.
 |
 | Ba bước đều thật ngắn,
 | Mỗi bước một phần ba.
-| Bản vẽ gần đến thế,
+| Hai đầu gần đến thế,
 | Kẽ nứt nào lọt qua?
 :::
 
@@ -71,11 +71,13 @@ Gói tiếp theo không ghi tên người gửi. Bên trong là tấm ván có c
 
 Đó là định lý bị lật ngược, và lật ngược lại thì sai. Ngày nào khe hở lớn nhất cũng là nửa mét. Có ngày chung thì bản vẽ không rách, nhưng bản vẽ không rách chưa chắc đã có ngày chung.
 
-Có thể hứa thêm điều gì để chiều ngược lại cũng đúng không? Hãy so hai tấm ván bị hỏng. Con chuột chũi đẩy thạch cao đi lại: có chỗ độ cao lên rồi sau lại xuống. Con dao nạo thì chỉ bớt đi, nhưng bản vẽ ở đó lại rách. Nếu *cả hai* lỗi đều không có, và tấm ván có đủ hai mép, thì có ngày chung. Đó là **định lý Dini**. Tấm ván là một đoạn, có đủ hai mép. Các mô hình và bản vẽ đều không có bước nhảy. Và ở mọi chỗ, độ cao chỉ giảm theo ngày, hoặc ở mọi chỗ, độ cao chỉ tăng.
+Có thể hứa thêm điều gì để chiều ngược lại cũng đúng không? Đã có hai tấm ván bị hỏng, mỗi tấm một lỗi. Trên tấm ván của con chuột chũi, độ cao không phải chỉ có giảm: có chỗ lên rồi sau lại xuống. Trên tấm ván đã nạo, độ cao chỉ giảm, nhưng bản vẽ lại có bước nhảy. Nếu *cả hai* lỗi đều không có, và tấm ván có đủ hai mép, thì có ngày chung. Đó là **định lý Dini**. Các mô hình và bản vẽ đều không có bước nhảy, tấm ván là một đoạn có đủ hai mép, và ở mọi chỗ độ cao chỉ giảm theo ngày, hoặc ở mọi chỗ độ cao chỉ tăng.
 
-Đây là lý do, với khe hở 1 xentimét và độ cao chỉ giảm. Giả sử ngày nào cũng còn một kẻ đến muộn, tức một chỗ có khe hở từ 1 xentimét trở lên. Thế thì có vô số kẻ đến muộn trên một tấm ván đủ hai mép, nên một số trong đó phải tụ lại ngày càng sát quanh một chỗ $c$ của tấm ván (Chương 3). Bản thân chỗ $c$ có ngày xong của mình, giả sử là ngày 40. Mô hình ngày 40 không có bước nhảy, bản vẽ cũng không, nên trong một khúc nhỏ quanh $c$ khe hở cũng chưa đến 1 xentimét. Vì độ cao chỉ giảm dần về phía bản vẽ, khe hở ấy về sau không rộng ra nữa. Từ ngày 40, trong khúc này không còn ai muộn. Nhưng đấy đúng là nơi những kẻ đến muộn hơn đang tụ lại. Vậy không thể có đám đông ấy, và ngày chung là có thật.
+Đây là lý do, với độ rộng 1 xentimét và độ cao chỉ giảm. Giả sử không có ngày chung. Thế thì ngày nào cũng còn một kẻ đến muộn, tức một chỗ có khe hở từ 1 xentimét trở lên. Hãy đánh dấu tất cả lên ván. Bây giờ ta cần một điều của Chương 3. Chia đôi tấm ván. Có một nửa chứa kẻ đến muộn của vô số ngày. Lại chia đôi nửa ấy, và cứ thế tiếp tục. Các khúc co dần về một chỗ $c$. Sát quanh $c$, gần bao nhiêu cũng được, luôn có kẻ đến muộn của những ngày mỗi lúc một xa.
 
-![Hình 4. Quanh c, khe hở ngày 40 nhỏ hơn khe đã cho và chỉ hẹp thêm. Những kẻ đến muộn không còn chỗ để tụ lại.](figs/04-vi.svg)
+Nhưng chính chỗ $c$ cũng có ngày xong, giả sử là ngày 40. Mô hình ngày 40 không có bước nhảy, bản vẽ cũng không, nên trong một khúc nhỏ quanh $c$ khe hở cũng chưa đến 1 xentimét. Vì độ cao chỉ giảm dần về phía bản vẽ, khe hở ấy về sau không rộng ra nữa. Từ ngày 40, trong khúc này không còn ai muộn. Thế mà đúng trong khúc này lại phải có kẻ đến muộn của những ngày sau. Mâu thuẫn. Vậy phải có ngày chung.
+
+![Hình 4. Quanh c, khe hở ngày 40 nhỏ hơn độ rộng đã nêu và chỉ hẹp thêm. Những kẻ đến muộn không còn chỗ để tụ lại.](figs/04-vi.svg)
 
 ## Căn bậc hai không cần phím căn
 
@@ -91,11 +93,11 @@ $$p\quad\text{bằng}\quad p+\tfrac12\,(x-p^2).$$
 | 8 | 0,136 | 0,493 | 1,000 | 0,068 |
 | 16 | 0,187 | 0,500 | 1,000 | 0,034 |
 
-Các căn đúng là 0,2; 0,5 và 1. Nếu $p$ còn dưới căn thì $x-p^2$ lớn hơn 0, và $p$ tăng. Có khi nào tăng quá không? Khoảng cách mới đến căn bằng khoảng cách cũ nhân với một số:
+Các căn đúng là 0,2; 0,5 và 1. Nếu $p$ còn dưới căn thì $x-p^2$ lớn hơn 0, và $p$ tăng. Có khi nào tăng quá không? Vì $x-p^2=(\sqrt x-p)(\sqrt x+p)$, khoảng cách mới đến căn bằng khoảng cách cũ nhân với một số:
 
 $$\sqrt x-p_{\text{mới}}=(\sqrt x-p)\Big(1-\tfrac12(\sqrt x+p)\Big).$$
 
-Cả $\sqrt x$ lẫn $p$ đều không quá 1, nên số trong ngoặc nằm giữa 0 và 1. Khoảng cách không xuống dưới 0 và cũng không lớn thêm. Vậy tại mỗi $x$, các số tăng dần mà vẫn ở dưới căn, nên có giới hạn. Đến giới hạn thì không còn gì để cộng thêm, tức là $x-p^2=0$, và giới hạn chính là $\sqrt x$. Mô hình của mỗi ngày là một đa thức theo $x$, không có bước nhảy, mà hàm căn cũng không. Định lý Dini bảo rằng có ngày chung. Nhà trường có thể đóng máy ngay, chưa cần biết người ta sẽ bấm số nào.
+Cả $\sqrt x$ lẫn $p$ đều không quá 1, nên số trong ngoặc nằm giữa 0 và 1. Khoảng cách không xuống dưới 0 và cũng không lớn thêm. Vậy tại mỗi $x$, các số tăng dần mà vẫn ở dưới căn, nên có giới hạn. Đến giới hạn thì không còn gì để cộng thêm, tức là $x-p^2=0$, và giới hạn chính là $\sqrt x$. Mô hình của mỗi ngày là một đa thức theo $x$, không có bước nhảy, mà hàm căn cũng không. Định lý Dini bảo rằng có ngày chung. Bảng số thì cho biết ngày ấy đến chậm: sau 16 ngày, có chỗ khe hở vẫn còn 0,034. Nhưng muốn chính xác đến đâu, nhà trường cũng định trước được số bước, chưa cần biết người ta sẽ bấm số nào.
 
 ![Hình 5. Các mô hình của căn bậc hai trong ngày 1, 2, 4 và 16. Ở mọi chỗ, chúng cao dần lên mà vẫn nằm dưới căn.](figs/05-vi.svg)
 
@@ -103,7 +105,7 @@ Cả $\sqrt x$ lẫn $p$ đều không quá 1, nên số trong ngoặc nằm gi�
 
 ![Hình 6. Có ngày chung thì đi đến được bản vẽ không rách. Lối về chỉ mở khi có thêm những lời hứa của Dini.](figs/06-vi.svg)
 
-Bác Vessolm gỡ tờ giấy trên cổng, con dao vẫn là của bác. Sau cánh cổng, người đưa thư còn để lại một gói nữa, nhỏ mà nặng, trong có một cục đất sét và một câu: *Mỗi ngày hãy cân tôi, rồi cân cả bản vẽ.* Bản vẽ được các mô hình truyền cho một mặt đất liền lạc. Vậy cân nặng có truyền sang luôn không?
+Bác Vessolm gỡ tờ giấy trên cổng, con dao vẫn là của bác. Sau cánh cổng, người đưa thư còn để lại một gói nữa, nhỏ mà nặng, trong có một cục đất sét và một câu: *Mỗi ngày hãy cân tôi, rồi cân cả bản vẽ.* Các mô hình đã truyền cho bản vẽ mặt đất liền lạc. Vậy cân nặng có truyền sang luôn không?
 
 ## Bí mật toán học
 
@@ -115,7 +117,7 @@ Bác Vessolm gỡ tờ giấy trên cổng, con dao vẫn là của bác. Sau c�
 >
 > **Định lý Dini.** Cho $f_n$ và $f$ liên tục trên đoạn $[a;b]$, và $f_n\to f$ hội tụ điểm. Nếu tại mọi $x$ các số $f_n(x)$ không bao giờ tăng theo $n$, hoặc tại mọi $x$ chúng không bao giờ giảm, thì hội tụ ấy là hội tụ đều.
 
-Dòng chứng minh chính là chuyến đi ba bước, còn $\varepsilon$ là độ rộng người ta nêu ra. Chữ $\delta$ (delta) cho biết $x$ phải gần $c$ đến mức nào. Số này được phép phụ thuộc vào $N$, vì $N$ đã chọn trước. Trong định lý Dini, điều kiện nào cũng cần. Các hàm số $x^n$ giảm trên $[0;1]$, nhưng giới hạn có bước nhảy. Trên $[0;1)$ giới hạn liên tục, nhưng thiếu mất một đầu. Còn con chuột chũi trên $[0;1]$ thì có đủ mọi thứ, trừ việc chỉ giảm.
+Dòng chứng minh chính là chuyến đi ba bước, còn $\varepsilon$ là độ rộng người ta nêu ra. Chữ $\delta$ (delta) cho biết $x$ phải gần $c$ đến mức nào. Số này được phép phụ thuộc vào $N$, vì $N$ đã chọn trước. Trong định lý Dini, điều kiện nào cũng cần. Các hàm số $x^n$ giảm trên $[0;1]$, nhưng giới hạn có bước nhảy. Trên $[0;1)$ giới hạn liên tục, nhưng thiếu mất một đầu. Con chuột chũi trên $[0;1]$ có đủ mọi thứ, trừ việc chỉ giảm. Còn nếu cho phép các mô hình có bước nhảy, hãy lấy $f_n$ bằng 1 khi $0<x<\frac1n$ và bằng 0 ở mọi chỗ khác. Tại mỗi chỗ, độ cao giảm về 0, nhưng ngày nào khe hở lớn nhất cũng là 1.
 
 ## Sổ tay của Alice
 
@@ -135,11 +137,11 @@ Dòng chứng minh chính là chuyến đi ba bước, còn $\varepsilon$ là đ
 3. Oliver có những mô hình mà ngày nào cũng có bước nhảy, và chúng có ngày chung. Bản vẽ có buộc phải có bước nhảy không?
 
 ::: {.answers}
-**Lời giải.** 1. Không dưới 4 xentimét, vì có chỗ mô hình cao 4, và ở đó bản vẽ cách 4. Con số 4 đạt được: hãy đặt một con dốc ngắn sao cho điểm giữa của dốc nằm đúng chỗ vách đá. 2. Có. Bản vẽ bằng 0 trước mép cuối và bằng 1 tại mép cuối, tức là có bước nhảy, còn mỗi $x^n$ thì không. Nếu có ngày chung thì không thể như thế. 3. Không. Ngày $n$, hãy lấy một nền phẳng có một bậc cao $\frac1n$. Khe hở lớn nhất không quá $\frac1n$, và bản vẽ phẳng lì. Ngày chung truyền lại việc không có bước nhảy, chứ không truyền lại các bước nhảy.
+**Lời giải.** 1. Không dưới 4 xentimét, vì có chỗ mô hình cao 4, và ở đó bản vẽ cách 4. Con số 4 đạt được: hãy đặt một con dốc ngắn sao cho điểm giữa của dốc nằm đúng chỗ vách đá. 2. Có. Bản vẽ bằng 0 trước mép cuối và bằng 1 tại mép cuối, tức là có bước nhảy, còn mỗi $x^n$ thì không. Nếu có ngày chung thì không thể như thế. 3. Không. Ngày $n$, hãy lấy một nền phẳng có một bậc cao $\frac1n$. Khe hở lớn nhất không quá $\frac1n$, và bản vẽ phẳng lì. Có ngày chung thì tính liền lạc được truyền lại, còn bước nhảy thì không.
 :::
 
 ## Ghi chú lịch sử
 
-**Lời hứa vừa đủ.** Có ngày chung thì tổng của một chuỗi hàm số liên tục là hàm số liên tục, nhưng như con chuột chũi cho thấy, đòi hỏi ấy hơi quá mức cần. Nhà toán học người Ý Cesare Arzelà muốn có một điều kiện không thừa cũng không thiếu. Năm 1883 ông tìm ra và gọi là "hội tụ đều từng bậc": một chuỗi hàm số liên tục có tổng liên tục khi và chỉ khi nó hội tụ theo kiểu yếu hơn này. Ulisse Dini, người mà định lý về các mô hình chỉ giảm mang tên, quê ở Pisa. Năm 1865 ông được học bổng sang Paris, và năm 1878 ông cho in cuốn sách về nền tảng của hàm số một biến thực.
+**Lời hứa vừa đủ.** Với một chuỗi, các mô hình là tổng của những số hạng đầu, còn bản vẽ là tổng của cả chuỗi. Có ngày chung thì tổng của các hàm số liên tục là hàm số liên tục, nhưng như con chuột chũi cho thấy, đòi hỏi ấy hơi quá mức cần. Nhà toán học người Ý Cesare Arzelà muốn có một điều kiện không thừa cũng không thiếu. Năm 1883 ông tìm ra và gọi là "hội tụ đều từng bậc": một chuỗi hàm số liên tục có tổng liên tục khi và chỉ khi nó hội tụ theo kiểu yếu hơn này. Ulisse Dini, người mà định lý về các mô hình chỉ giảm mang tên, quê ở Pisa. Năm 1865 ông được học bổng sang Paris, và năm 1878 ông cho in cuốn sách về nền tảng của hàm số một biến thực.
 
 *Nguồn: "Cesare Arzelà" và "Ulisse Dini", MacTutor History of Mathematics Archive.*

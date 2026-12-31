@@ -12,7 +12,7 @@ frame, fork, key, hole = yard['frame'], yard['fork'], yard['key'], yard['hole']
 TEXT = {
     'en': dict(
         place='place (cm)', height='height (cm)', day='day {}', plan='the plan', number='number x', value='value', root='the root',
-        strip='10 cm around the plan', way='a curve without a jump', out='here it leaves the strip', model='the model of one day', steps=['step 1', 'step 2', 'step 3'],
+        strip='10 cm around the plan', way='a curve without a jump', out='this place is outside the strip', model='the model of one day', steps=['step 1', 'step 2', 'step 3'],
         gap='gap to the plan', width='the width that was named', d40='day 40', later='later days', piece='nobody is late here',
         titles=['Three ramps that begin at 50 and lead up to height 30, each steeper than the one before, and the plan with a cliff at 50',
                 'A coloured strip around a low line on the left and a high line on the right. A curve that goes from the low part to the high part must leave the strip on its way',
@@ -24,16 +24,16 @@ TEXT = {
               ('Not always', 'the mole'), ('Dini', 'only sinking, both ends')]),
     'vi': dict(
         place='vị trí (cm)', height='độ cao (cm)', day='ngày {}', plan='bản vẽ', number='số x', value='giá trị', root='căn bậc hai',
-        strip='dải 10 cm quanh bản vẽ', way='đường cong không có bước nhảy', out='ra khỏi dải ở đây', model='mô hình của một ngày', steps=['bước 1', 'bước 2', 'bước 3'],
-        gap='khe hở so với bản vẽ', width='khe đã cho', d40='ngày 40', later='các ngày sau', piece='ở đây không ai muộn',
+        strip='dải 10 cm quanh bản vẽ', way='không có bước nhảy', out='chỗ này ở ngoài dải', model='mô hình của một ngày', steps=['bước 1', 'bước 2', 'bước 3'],
+        gap='khe hở so với bản vẽ', width='độ rộng đã nêu', d40='ngày 40', later='các ngày sau', piece='ở đây không ai muộn',
         titles=['Ba con dốc bắt đầu từ chỗ 50 và lên đến độ cao 30, dốc sau đứng hơn dốc trước, cùng bản vẽ có vách đá tại 50',
                 'Một dải màu quanh đoạn thẳng thấp bên trái và đoạn thẳng cao bên phải. Đường cong đi từ phần thấp lên phần cao phải ra khỏi dải ở giữa đường',
                 'Hai đường cong, đường này trên đường kia. Mũi tên thứ nhất đi từ đường trên tại x xuống đường dưới, mũi tên thứ hai đi dọc đến c, mũi tên thứ ba đi lên lại',
-                'Khe hở ngày 40 là một đường cong nằm dưới khe đã cho trong một khúc nhỏ quanh c. Đường của các ngày sau nằm thấp hơn nữa',
+                'Khe hở ngày 40 là một đường cong nằm dưới độ rộng đã nêu trong một khúc nhỏ quanh c. Đường của các ngày sau nằm thấp hơn nữa',
                 'Bốn đường cong từ 0, mỗi ngày một cao hơn, tiến lên đường cong của căn bậc hai',
                 'Sơ đồ: mô hình trơn có ngày chung thì dẫn đến bản vẽ không rách. Từ đó một lối về bị con chuột chũi chặn, một lối về khác mở ra nhờ các lời hứa của Dini'],
         road=[('Ngày chung', 'mô hình không bước nhảy'), ('Ba bước', 'mỗi bước một phần ba'), ('Bản vẽ không rách', 'giới hạn liên tục'), ('Còn lối về?', 'từ bản vẽ đến ngày chung'),
-              ('Không phải luôn có', 'con chuột chũi'), ('Dini', 'chỉ giảm, đủ hai mép')]),
+              ('Có khi không có', 'con chuột chũi'), ('Dini', 'chỉ giảm, đủ hai mép')]),
 }
 
 

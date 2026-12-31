@@ -32,6 +32,9 @@ if __name__ == '__main__':
     # three steps at the end of the scraped board, day 22
     x = F(999, 1000)
     assert round(float(x**22), 3) == .978 and x**22 > F(1, 2)
+    assert round(.999**5000, 3) == .007 and round(.99999**5000, 3) == .951
+    # models with a jump: 1 for 0 < x < 1/n, else 0; each place sinks to 0, but the place 1/(2n) is 1 high on day n
+    assert all([int(0 < x < F(1, n)) for n in range(1, 9)] == sorted((int(0 < x < F(1, n)) for n in range(1, 9)), reverse=True) for x in (F(0), F(1, 7), F(1)))
     # the root: the gap is multiplied by 1 - (sqrt(x) + p)/2
     for k in range(101):
         r = F(k, 100)
