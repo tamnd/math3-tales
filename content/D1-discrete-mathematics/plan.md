@@ -78,7 +78,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 1.3 | Three Coats and Four Hats | Ba áo khoác, bốn mũ | How many ways to dress for the rain? Oliver adds, and Alice hangs them in a rectangle |
 | 1.4 | In or Out, for Each Nail | Vào hay ra, hỏi từng cái đinh | Each nail of the box is asked one question. Ten nails give 1024 handfuls, with the empty one |
 | 1.5 | Count the Rows, Count the Columns | Đếm theo hàng, đếm theo cột | Two clerks count the same table in two directions, and if they do not agree, one of them is asleep |
-| 1.6 | Nine People and an Odd Number of Hands | Chín người và số bàn tay lẻ | Nine guests each say that they have shaken three hands. Brennisk knows without asking that somebody is wrong |
+| 1.6 | Nine People and an Odd Number of Hands | Chín người, hai mươi bảy bàn tay | Nine guests each say that they have shaken three hands. Brennisk knows without asking that somebody is wrong |
 
 ### Chapter 2: The Office of Flags | Phòng cờ hiệu
 
