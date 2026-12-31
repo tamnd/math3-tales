@@ -29,7 +29,7 @@ So $T-2xT=x+x^2+x^3+\cdots$. The right side is the line of ones moved by one peg
 
 $$T=\frac{x}{(1-x)(1-2x)}.$$
 
-The endless rule has become one short fraction. This works because the rule is the same on all pegs, so one subtraction uses it everywhere at once.
+This works because the rule is the same on all pegs, so one subtraction uses it everywhere at once.
 
 ## Two cards on one peg
 
@@ -49,32 +49,38 @@ For $n=4$ this is $16-1=15$, as above. For $50$ discs it is $2^{50}-1$, and no o
 **Two Cards on a Peg**
 
 | On every peg two cards were hung,
-| And side by side the two were strung:
-| One, two, four, eight, and then sixteen,
-| With minus one behind each seen.
-| The paver added, pair by pair:
-| Nought, one, three, seven, fifteen there.
-| He looked at them and scratched his chin:
-| One line, and two old friends within.
+| From two old lines together strung.
+| Take one from one, and nought is there.
+| Take one from two, there's one to spare.
+| Take one from four, and three remain,
+| Take one from eight: the tower again!
+| The paver scratched his chin. "And so
+| One line was two, and did not show."
 :::
 
 ## The brackets of the paver
 
-The paver wanted his own line taken apart in the same way. But his label has no brackets below. It has $1-x-x^2$, and Oliver said at once that this cannot be split, because no two whole numbers fit.
-
-They need not be whole. We look for two numbers $g$ and $h$ with $(1-gx)(1-hx)=1-x-x^2$. If one multiplies out, there is $-(g+h)$ on peg $1$ and $gh$ on peg $2$. So we need
+The paver wanted his own line taken apart in the same way. But his label has no brackets below. It has $1-x-x^2$, and the brackets must first be found. We look for two numbers $g$ and $h$ with $(1-gx)(1-hx)=1-x-x^2$. If one multiplies out, there is $-(g+h)$ on peg $1$ and $gh$ on peg $2$. So we need
 
 $$g+h=1,\qquad g\cdot h=-1.$$
 
-Put $h=1-g$ into the second equation: $g(1-g)=-1$, or $g^2=g+1$. This is the equation that Chapter 6 found for the same paths, the characteristic equation, and it has the two solutions
+Oliver tried whole numbers, found none, and wanted to give up. But nobody said that they must be whole. Put $h=1-g$ into the second equation: $g(1-g)=-1$, or $g^2=g+1$. This is the characteristic equation of Chapter 6. There we asked for a number $t$ whose powers $1,t,t^2,\dots$ obey the rule of the paver. It has the two solutions
 
 $$g=\frac{1+\sqrt5}2\approx1.618,\qquad h=\frac{1-\sqrt5}2\approx-0.618.$$
 
-This is no chance meeting. For the rule "each card is the sum of the two before it" Chapter 6 wrote $t^2-t-1$, and the label has $1-x-x^2$. The numbers $1,-1,-1$ are the same. They only stand in the opposite order, and so a bracket $t-g$ there becomes a bracket $1-gx$ here.
+Chapter 6 wrote $t^2-t-1$, and the label has $1-x-x^2$. The numbers $1,-1,-1$ are the same, in the opposite order. To get from one to the other, divide $t^2-t-1=(t-g)(t-h)$ by $t^2$ and write $x$ for $\frac1t$. Each bracket gets one $t$, and so $t-g$ becomes $1-gx$.
 
 ![Figure 3. The polynomial of Chapter 6 and the bottom of the label have the same numbers in opposite order.](figs/03-en.svg)
 
-Two pegs again give the mixture. On peg $0$ we need $A+B=1$, and on peg $1$ we need $gA+hB=1$. Put $B=1-A$ into the second: $(g-h)A=1-h$. Here $g-h=\sqrt5$ and $1-h=g$, so $A=\dfrac g{\sqrt5}\approx0.724$. Then $B=1-A=\dfrac{-h}{\sqrt5}\approx0.276$. The card on peg $n$ is $Ag^n+Bh^n$, that is
+## Two lines without a whole number
+
+Two pegs again give the mixture. On peg $0$ we need $A+B=1$, and on peg $1$ we need $gA+hB=1$. Put $B=1-A$ into the second: $(g-h)A=1-h$. Here $g-h=\sqrt5$ and $1-h=g$, so $A=\dfrac g{\sqrt5}\approx0.724$. Then $B=1-A=\dfrac{-h}{\sqrt5}\approx0.276$.
+
+This fits on two pegs. For all the others Alice added the two fractions, as with the tower:
+
+$$\frac A{1-gx}+\frac B{1-hx}=\frac{(A+B)-(Ah+Bg)x}{(1-gx)(1-hx)}.$$
+
+Here $A+B=1$ and $Ah+Bg=\frac{gh-hg}{\sqrt5}=0$. So the top is $1$, the bottom is $1-x-x^2$, and this is the label of the paver. The card on peg $n$ of his line is $Ag^n+Bh^n$, that is
 
 $$\frac{g^{\,n+1}-h^{\,n+1}}{\sqrt5}.$$
 
@@ -84,9 +90,9 @@ $$\frac{g^{\,n+1}-h^{\,n+1}}{\sqrt5}.$$
 | Second line, $Bh^n$ | 0.276 | −0.171 | 0.106 | −0.065 | 0.040 | −0.025 |
 | Together | 1 | 1 | 2 | 3 | 5 | 8 |
 
-Neither of the two lines has a whole number on it, and yet the sum is whole on each peg. It must be so, for the mixture has the same label as the line of the paver. The second line gets smaller from peg to peg, because $h$ is smaller than $1$ in size. It starts at $0.276$, so it is never as large as a half. So **the card on peg $n$ is the whole number nearest to $Ag^n$**.
+Neither of the two lines has a whole number on it, and yet the sum is whole on each peg, because the label is the same. The second line gets smaller from peg to peg, because $h$ is smaller than $1$ in size. It starts at $0.276$, so it is never as large as a half. So **the card on peg $n$ is the whole number nearest to $Ag^n$**.
 
-![Figure 4. The paver's line is the sum of two lines. The first grows 1.618 times from peg to peg, and the second changes its sign and fades.](figs/04-en.svg)
+![Figure 4. The paver's line is the sum of two lines. The first grows 1.618 times from peg to peg. The second changes its sign and fades, and it is drawn 20 times taller.](figs/04-en.svg)
 
 For peg $10$ this gives $88.998$, so the card is $89$. For peg $50$ Oliver asked his pocket calculator, and it said $20\,365\,011\,074$. The paver sat down. At the rate of one path a second, he said, the customer would be choosing for more than six hundred years.
 
@@ -94,29 +100,25 @@ For peg $10$ this gives $88.998$, so the card is $89$. For peg $50$ Oliver asked
 
 The tower and the paver had two different brackets below. What if both are the same?
 
-The paver has a sample line for this. He lays $n$ stones in a row, each of them red or blue, and he puts one gate before them, between two of them or after them. There are $2^n$ ways to choose the colours and $n+1$ places for the gate. The cards are $(n+1)2^n$: $1,4,12,32$ and so on. On the line one sees it like this: before the gate is a row of coloured stones, after the gate is another one, and the lengths add up to $n$. So the line is a product,
+The paver has a sample line for this. He lays $n$ stones in a row, each of them red or blue, and he puts one gate before them, between two of them or after them. There are $2^n$ ways to choose the colours and $n+1$ places for the gate, so the cards are $(n+1)2^n$: $1,4,12,32$ and so on. Before the gate is a row of coloured stones, after the gate is another one, and the lengths add up to $n$. So the line is a product,
 
 $$\frac1{1-2x}\cdot\frac1{1-2x}=\frac1{(1-2x)^2}.$$
 
 ![Figure 5. Two stones, red or blue, and a gate: 3 places times 4 colourings are 12 rows.](figs/05-en.svg)
 
-Oliver mixed as before: $A$ times $\frac1{1-2x}$ and $B$ times $\frac1{1-2x}$. But this is only $(A+B)$ times one line. With $1$ on peg $0$ it has $2$ on peg $1$, and not $4$. A double bracket needs a second old friend, the line $\frac1{(1-2x)^2}$ itself. Its cards come from $1+2x+3x^2+\cdots=\frac1{(1-x)^2}$ if one puts $2x$ in the place of $x$. So **a bracket $1-cx$ that comes twice brings the cards $c^n$ and $(n+1)c^n$ into the mixture**.
+Oliver mixed as before: $A$ times $\frac1{1-2x}$ and $B$ times $\frac1{1-2x}$. But this is only $(A+B)$ times one line. With $1$ on peg $0$ it has $2$ on peg $1$, and not $4$. A double bracket needs a second line, $\frac1{(1-2x)^2}$ itself. Its cards come from $1+2x+3x^2+\cdots=\frac1{(1-x)^2}$ if one puts $2x$ in the place of $x$. More is not needed: $\frac A{1-cx}+\frac B{(1-cx)^2}$ has the top $(A+B)-Acx$, and with $c\ne0$ this can be any top that ends at peg $1$. So **a bracket $1-cx$ that comes twice brings the cards $c^n$ and $(n+1)c^n$ into the mixture**.
 
-## A yellow shirt somewhere in the row
+## A rule with a tail
 
-A last rule on the wall had a tail. The laundress hangs rows of shirts in the loft, white, blue or yellow, and she wants at least one yellow shirt in each row. Let $a_n$ be the number of such rows with $n+1$ shirts. If the last shirt is yellow, the other $n$ are free, which gives $3^n$ rows. If it is white or blue, the yellow one must be among the others, which gives $2a_{n-1}$ rows:
+The laundress hangs rows of shirts in the loft, white, blue or yellow, and she wants at least one yellow shirt in each row. Let $a_n$ be the number of such rows with $n+1$ shirts. If the last shirt is yellow, the other $n$ are free, which gives $3^n$ rows. If it is white or blue, the yellow one must be among the others, which gives $2a_{n-1}$ rows:
 
 $$a_n=2a_{n-1}+3^n,\qquad a_0=1.$$
 
-The cards are $1$, $2\cdot1+3=5$, $2\cdot5+9=19$, $2\cdot19+27=65$. The tail $3^n$ does no harm. Alice took away the doubled line, and what was left on the pegs was $1,3,9,27$ and so on, once more an old friend. So the line $S$ of these rows has
-
-$$(1-2x)\,S=\frac1{1-3x},\qquad\text{so}\qquad S=\frac1{(1-2x)(1-3x)}.$$
-
-Two pegs give the mixture: $A+B=1$ and $2A+3B=5$, so $B=3$ and $A=-2$. The card on peg $n$ is $3\cdot3^n-2\cdot2^n=3^{n+1}-2^{n+1}$. This can be said without any line: of all $3^{n+1}$ rows take away the $2^{n+1}$ rows without yellow.
+The cards are $1$, $2\cdot1+3=5$, $2\cdot5+9=19$, $2\cdot19+27=65$. Alice took away the doubled line, and the tail $1,3,9,27,\dots$ was left, with the label $\frac1{1-3x}$. So the line of these rows has the label $\frac1{(1-2x)(1-3x)}$, and the tail has only brought one more bracket. The mixture is $3\cdot3^n-2\cdot2^n=3^{n+1}-2^{n+1}$. One can check it without any line: of all $3^{n+1}$ rows take away the $2^{n+1}$ rows without yellow.
 
 ![Figure 6. The nine rows of two shirts. Four have no yellow shirt, and five have at least one.](figs/06-en.svg)
 
-The work was the same each time, and it fits into four steps.
+The work was the same each time.
 
 | Step | What one does | For the tower |
 |---|---|---|
@@ -124,6 +126,8 @@ The work was the same each time, and it fits into four steps.
 | 2 | Write the label | $\dfrac{x}{(1-x)(1-2x)}$ |
 | 3 | Split it by its brackets | $\dfrac1{1-2x}-\dfrac1{1-x}$ |
 | 4 | Read the card on peg $n$ | $2^n-1$ |
+
+It works if each card is made from a fixed number of cards before it, always with the same factors, and if a tail has such a label too. It does not work for the rule $a_n=n\cdot a_{n-1}$ with the cards $1,1,2,6,24$. There the factor is a new one on each peg, so no moved copy of the line takes everything away at once.
 
 ## The road so far
 
@@ -145,19 +149,19 @@ The customer took the straight path of fifty short stones, because it was the fi
 |     At fifty or elsewhere.
 :::
 
-All these rules were kind. Each card was made from one or two cards just before it. But in the loft the laundress was putting shirts into shirts, to save space, and there the rule for a card asked for all the cards before it, multiplied in pairs. Can a line like that have a label too?
+In all these rules each card was made from one or two cards just before it. But in the loft the laundress was putting shirts into shirts, to save space, and there the rule for a card asked for all the cards before it, multiplied in pairs. Can a line like that have a label too?
 
 ## The mathematical secret
 
 > **Linear recurrence:** $a_n=c_1a_{n-1}+c_2a_{n-2}+\cdots+c_ka_{n-k}$ for all $n\ge k$, with fixed numbers $c_1,\dots,c_k$.
 >
-> **Its generating function is a fraction:** $\displaystyle\sum_{n\ge0}a_nx^n=\frac{P(x)}{1-c_1x-c_2x^2-\cdots-c_kx^k}$, where $P$ has only terms before $x^k$. The first $k$ numbers $a_0,\dots,a_{k-1}$ decide what $P$ is. The other way round, each such fraction gives a sequence with this recurrence.
+> **Its generating function is a fraction:** $\displaystyle\sum_{n\ge0}a_nx^n=\frac{P(x)}{1-c_1x-c_2x^2-\cdots-c_kx^k}$, where $P$ ends before peg $k$. For $k=2$ it is $P=p_0+p_1x$. The first $k$ numbers $a_0,\dots,a_{k-1}$ decide what $P$ is. The other way round, each such fraction gives a sequence with this recurrence.
 >
-> **Partial fractions:** if the bottom is $(1-r_1x)\cdots(1-r_kx)$ with different numbers $r_1,\dots,r_k$, then $a_n=A_1r_1^n+\cdots+A_kr_k^n$. If a bracket $1-rx$ comes $m$ times, its part is a polynomial in $n$ of degree less than $m$, times $r^n$.
+> **Partial fractions:** if the bottom is $(1-r_1x)\cdots(1-r_kx)$ with different numbers $r_1,\dots,r_k$, then $a_n=A_1r_1^n+\cdots+A_kr_k^n$. If a bracket $1-rx$ comes twice, its part is $(A+Bn)\,r^n$. If it comes $m$ times, the bracket before $r^n$ goes up to $n^{m-1}$.
 >
 > **Fibonacci numbers:** $\dfrac1{1-x-x^2}$ has the coefficients $\dfrac{g^{n+1}-h^{n+1}}{\sqrt5}$ with $g=\dfrac{1+\sqrt5}2$ and $h=\dfrac{1-\sqrt5}2$.
 
-Read the big sign $\sum_{n\ge0}$ as "the cards of all pegs from $0$ on, tied together". The bottom of the fraction is the characteristic polynomial of Chapter 6, written backwards, and the $r_i$ are its roots. That such a bottom always splits into brackets, if one allows complex numbers, is a theorem of algebra that we take on trust here. An extra term in the recurrence adds one more fraction. $g$ is the golden ratio.
+Read the big sign $\sum_{n\ge0}$ as "the cards of all pegs from $0$ on, tied together". The bottom of the fraction is the characteristic polynomial of Chapter 6, written backwards, and the $r_i$ are its roots. That such a bottom always splits into brackets, if one allows complex numbers, is a theorem of algebra that we take on trust here. An extra term such as $1$ or $3^n$ in the recurrence brings its own bracket into the bottom. $g$ is the golden ratio.
 
 ## Alice's notebook
 

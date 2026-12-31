@@ -21,7 +21,7 @@ Giáo sư Abel cho rằng không nên bắt đầu từ sợi dây của ngườ
 
 $$0,\quad 2\cdot0+1=1,\quad 2\cdot1+1=3,\quad 2\cdot3+1=7,\quad 2\cdot7+1=15.$$
 
-Quy tắc tính mỗi số của một dãy từ những số đứng trước nó gọi là **hệ thức truy hồi**. Alice gọi sợi dây này là $T$ và treo dưới nó dây $2xT$: vẫn các thẻ ấy, đã gấp đôi, và chậm một kẹp. Rồi cô lấy dây trên trừ dây dưới. Còn lại những gì thì quy tắc đã nói sẵn. Từ kẹp số $1$ trở đi, thẻ nào cũng bằng hai lần thẻ trước cộng $1$, nên ở đó còn đúng $1$. Ở kẹp số $0$ vẫn là $0$.
+Quy tắc tính mỗi số của một dãy từ những số đứng trước nó gọi là **hệ thức truy hồi**. Alice gọi sợi dây này là $T$ và treo dưới nó dây $2xT$: vẫn các thẻ ấy, đã gấp đôi, và chậm một kẹp. Rồi cô lấy dây trên trừ dây dưới. Quy tắc cho biết ngay còn lại những gì. Từ kẹp số $1$ trở đi, thẻ nào cũng bằng hai lần thẻ trước cộng $1$, nên ở đó còn đúng $1$. Ở kẹp số $0$ vẫn là $0$.
 
 ![Hình 2. Dây của tháp đĩa, dây gấp đôi treo chậm một kẹp, và hiệu của chúng. Từ kẹp số 1 trở đi chỉ còn toàn số 1.](figs/02-vi.svg)
 
@@ -29,11 +29,11 @@ Vậy $T-2xT=x+x^2+x^3+\cdots$. Vế phải là dây toàn số một dời đi 
 
 $$T=\frac{x}{(1-x)(1-2x)}.$$
 
-Một quy tắc dài vô tận đã thành một phân số ngắn. Làm được như thế vì quy tắc ở kẹp nào cũng như nhau, nên chỉ một phép trừ là dùng được nó ở mọi kẹp cùng lúc.
+Làm được như thế vì quy tắc ở kẹp nào cũng như nhau, nên chỉ một phép trừ là dùng được nó ở mọi kẹp cùng lúc.
 
 ## Hai thẻ trên một kẹp
 
-Bây giờ Alice nhìn mẫu số của cái nhãn. Ở đó có hai ngoặc, và cả hai cô đều đã gặp hôm trước. $\dfrac1{1-2x}$ là dây $1,2,4,8,\dots$, còn $\dfrac1{1-x}$ là dây toàn số một. Biết đâu dây của tháp đĩa pha từ hai dây ấy, gồm $A$ lần dây thứ nhất và $B$ lần dây thứ hai?
+Bây giờ Alice nhìn mẫu số của cái nhãn. Ở đó có hai ngoặc, và hôm trước Alice đã gặp cả hai. $\dfrac1{1-2x}$ là dây $1,2,4,8,\dots$, còn $\dfrac1{1-x}$ là dây toàn số một. Biết đâu dây của tháp đĩa là $A$ lần dây thứ nhất cộng $B$ lần dây thứ hai? Cộng như thế, ta gọi là **pha** hai dây.
 
 Muốn tìm $A$ và $B$ thì chỉ cần hai kẹp. Ở kẹp số $0$, dây pha có $A+B$, và số này phải bằng $0$. Ở kẹp số $1$ nó có $2A+B$, và số này phải bằng $1$. Số sau lớn hơn số trước đúng $A$, vậy $A=1$ và $B=-1$. Hai kẹp đầu thế là khớp, nhưng các kẹp khác thì chưa nói lên điều gì. Cho nên cô cộng hai phân số như ở trường, bằng cách quy đồng mẫu số:
 
@@ -48,33 +48,45 @@ Với $n=4$ thì được $16-1=15$, đúng như trên. Với $50$ đĩa thì đ
 ::: {.verse}
 **Hai thẻ một kẹp**
 
-| Kẹp nào cũng có một đôi:
-| Thẻ thì gấp bội, thẻ ngồi trừ đi.
-| Một, hai, bốn, tám, thầm thì:
-| Thẻ nào cũng bớt, tức thì hiện ra
-| Số không, rồi một, rồi ba,
-| Bảy, mười lăm nữa, đúng là tháp cao.
-| Tưởng đâu một sợi, thế nào
-| Hai người bạn cũ nấp vào bên trong.
+| Mỗi kẹp treo hai thẻ,
+| Cứ trừ nhau từng đôi:
+| Một trừ một là hết,
+| Hai trừ một, một thôi.
+|
+| Bốn trừ một còn ba,
+| Tám trừ một còn bảy.
+| Đúng số của tháp mà!
+| Kẹp nào cũng như vậy.
+|
+| Người lát đường gãi cằm,
+| Ngó sợi dây trước mặt:
+| Tưởng là một, hóa ra
+| Hai dây quen buộc chặt.
 :::
 
 ## Hai ngoặc của người lát đường
 
-Người lát đường cũng muốn dây của mình được tách ra như thế. Nhưng mẫu số trên nhãn của ông không có ngoặc nào. Ở đó chỉ có $1-x-x^2$, và Oliver nói ngay là không tách được, vì chẳng có hai số nguyên nào hợp.
-
-Đâu cần phải là số nguyên. Ta tìm hai số $g$ và $h$ sao cho $(1-gx)(1-hx)=1-x-x^2$. Nhân ra thì ở kẹp số $1$ có $-(g+h)$, ở kẹp số $2$ có $gh$. Vậy ta cần
+Người lát đường cũng muốn dây của mình được tách ra như thế. Nhưng mẫu số trên nhãn của ông không có ngoặc nào. Ở đó chỉ có $1-x-x^2$, nên trước hết phải tìm ra các ngoặc. Ta tìm hai số $g$ và $h$ sao cho $(1-gx)(1-hx)=1-x-x^2$. Nhân ra thì ở kẹp số $1$ có $-(g+h)$, ở kẹp số $2$ có $gh$. Vậy ta cần
 
 $$g+h=1,\qquad g\cdot h=-1.$$
 
-Thay $h=1-g$ vào đẳng thức thứ hai: $g(1-g)=-1$, tức là $g^2=g+1$. Đó là phương trình mà Chương 6 đã tìm ra cho chính những lối đi này, phương trình đặc trưng, và nó có hai nghiệm
+Oliver thử các số nguyên, chẳng thấy cặp nào hợp, và định bỏ cuộc. Nhưng có ai bảo phải là số nguyên đâu. Thay $h=1-g$ vào đẳng thức thứ hai: $g(1-g)=-1$, tức là $g^2=g+1$. Đó là phương trình đặc trưng của Chương 6. Ở đó ta tìm số $t$ sao cho các lũy thừa $1,t,t^2,\dots$ tuân theo quy tắc của người lát đường. Phương trình có hai nghiệm
 
 $$g=\frac{1+\sqrt5}2\approx1{,}618,\qquad h=\frac{1-\sqrt5}2\approx-0{,}618.$$
 
-Đây không phải là cuộc gặp tình cờ. Với quy tắc "mỗi thẻ bằng tổng hai thẻ đứng trước", Chương 6 viết $t^2-t-1$, còn trên nhãn là $1-x-x^2$. Vẫn là các số $1,-1,-1$ ấy, chỉ xếp theo thứ tự ngược lại, và vì thế ngoặc $t-g$ ở bên kia thành ngoặc $1-gx$ ở bên này.
+Chương 6 viết $t^2-t-1$, còn trên nhãn là $1-x-x^2$. Vẫn là các số $1,-1,-1$ ấy, xếp theo thứ tự ngược lại. Muốn từ bên này sang bên kia, ta chia $t^2-t-1=(t-g)(t-h)$ cho $t^2$ rồi viết $x$ thay cho $\frac1t$. Mỗi ngoặc được chia cho một $t$, nên $t-g$ thành $1-gx$.
 
 ![Hình 3. Đa thức của Chương 6 và mẫu số trên nhãn có cùng những con số, xếp ngược thứ tự.](figs/03-vi.svg)
 
-Lại chỉ cần hai kẹp để biết cách pha. Ở kẹp số $0$ ta cần $A+B=1$, ở kẹp số $1$ ta cần $gA+hB=1$. Thay $B=1-A$ vào đẳng thức sau: $(g-h)A=1-h$. Mà $g-h=\sqrt5$ và $1-h=g$, vậy $A=\dfrac g{\sqrt5}\approx0{,}724$. Từ đó $B=1-A=\dfrac{-h}{\sqrt5}\approx0{,}276$. Thẻ ở kẹp số $n$ là $Ag^n+Bh^n$, tức là
+## Hai dây không có số nguyên nào
+
+Lại chỉ cần hai kẹp để biết cách pha. Ở kẹp số $0$ ta cần $A+B=1$, ở kẹp số $1$ ta cần $gA+hB=1$. Thay $B=1-A$ vào đẳng thức sau: $(g-h)A=1-h$. Mà $g-h=\sqrt5$ và $1-h=g$, vậy $A=\dfrac g{\sqrt5}\approx0{,}724$. Từ đó $B=1-A=\dfrac{-h}{\sqrt5}\approx0{,}276$.
+
+Thế là khớp ở hai kẹp. Để biết chắc về các kẹp khác, Alice cộng hai phân số như đã làm với tháp đĩa:
+
+$$\frac A{1-gx}+\frac B{1-hx}=\frac{(A+B)-(Ah+Bg)x}{(1-gx)(1-hx)}.$$
+
+Ở đây $A+B=1$ và $Ah+Bg=\frac{gh-hg}{\sqrt5}=0$. Vậy tử là $1$, mẫu là $1-x-x^2$, đúng cái nhãn của người lát đường. Thẻ ở kẹp số $n$ trên dây của ông là $Ag^n+Bh^n$, tức là
 
 $$\frac{g^{\,n+1}-h^{\,n+1}}{\sqrt5}.$$
 
@@ -84,9 +96,9 @@ $$\frac{g^{\,n+1}-h^{\,n+1}}{\sqrt5}.$$
 | Dây thứ hai, $Bh^n$ | 0,276 | −0,171 | 0,106 | −0,065 | 0,040 | −0,025 |
 | Cộng lại | 1 | 1 | 2 | 3 | 5 | 8 |
 
-Trên cả hai dây không có lấy một số nguyên, vậy mà ở kẹp nào tổng cũng là số nguyên. Phải thế thôi, vì dây pha mang cùng một nhãn với dây của người lát đường. Dây thứ hai cứ qua mỗi kẹp lại nhỏ dần, vì nếu bỏ dấu đi thì $h$ bé hơn $1$. Nó bắt đầu từ $0{,}276$ nên không bao giờ lớn tới một nửa. Vậy **thẻ ở kẹp số $n$ là số nguyên gần $Ag^n$ nhất**.
+Trên cả hai dây không có lấy một số nguyên, vậy mà ở kẹp nào tổng cũng là số nguyên, vì hai bên cùng một nhãn. Dây thứ hai cứ qua mỗi kẹp lại nhỏ dần, vì giá trị tuyệt đối của $h$ nhỏ hơn $1$. Nó bắt đầu từ $0{,}276$ nên không bao giờ lớn tới một nửa. Vậy **thẻ ở kẹp số $n$ là số nguyên gần $Ag^n$ nhất**.
 
-![Hình 4. Dây của người lát đường là tổng của hai dây. Dây thứ nhất cứ mỗi kẹp lại tăng 1,618 lần, dây thứ hai đổi dấu luân phiên và tắt dần.](figs/04-vi.svg)
+![Hình 4. Dây của người lát đường là tổng của hai dây. Dây thứ nhất cứ mỗi kẹp lại tăng 1,618 lần, dây thứ hai đổi dấu luân phiên, tắt dần, và được vẽ cao gấp 20 lần.](figs/04-vi.svg)
 
 Ở kẹp số $10$, cách này cho $88{,}998$, vậy thẻ ghi $89$. Ở kẹp số $50$, Oliver hỏi chiếc máy tính bỏ túi, và nó trả lời $20\,365\,011\,074$. Người lát đường phải ngồi xuống. Ông bảo nếu mỗi giây xem một cách lát thì ông khách sẽ ngồi chọn hơn sáu trăm năm.
 
@@ -94,29 +106,25 @@ Trên cả hai dây không có lấy một số nguyên, vậy mà ở kẹp nà
 
 Với tháp đĩa và với người lát đường, mẫu số có hai ngoặc khác nhau. Nếu hai ngoặc giống hệt nhau thì sao?
 
-Người lát đường có sẵn một dây mẫu cho chuyện này. Ông xếp $n$ viên đá thành một hàng, mỗi viên màu đỏ hoặc màu xanh, rồi đặt một cái cổng vào trước, vào sau, hoặc vào giữa hai viên nào đó. Có $2^n$ cách chọn màu và $n+1$ chỗ đặt cổng. Vậy các thẻ là $(n+1)2^n$: $1,4,12,32$ và cứ thế tiếp. Trên dây thì ta thấy điều ấy như sau: trước cổng là một hàng đá màu, sau cổng là một hàng nữa, và hai độ dài cộng lại bằng $n$. Vậy dây này là một tích,
+Người lát đường có sẵn một dây mẫu cho chuyện này. Ông xếp $n$ viên đá thành một hàng, mỗi viên màu đỏ hoặc màu xanh, rồi đặt một cái cổng vào trước, vào sau, hoặc vào giữa hai viên nào đó. Có $2^n$ cách chọn màu và $n+1$ chỗ đặt cổng, vậy các thẻ là $(n+1)2^n$: $1,4,12,32$ và cứ thế tiếp. Trước cổng là một hàng đá màu, sau cổng là một hàng nữa, và hai độ dài cộng lại bằng $n$. Vậy dây này là một tích,
 
 $$\frac1{1-2x}\cdot\frac1{1-2x}=\frac1{(1-2x)^2}.$$
 
 ![Hình 5. Hai viên đá, đỏ hoặc xanh, và một cái cổng: 3 chỗ đặt cổng nhân 4 cách tô màu là 12 hàng.](figs/05-vi.svg)
 
-Oliver pha như lúc nãy: $A$ lần $\frac1{1-2x}$ và $B$ lần $\frac1{1-2x}$. Nhưng thế thì cũng chỉ là $(A+B)$ lần của một dây duy nhất. Nếu ở kẹp số $0$ nó có $1$ thì ở kẹp số $1$ nó có $2$, chứ không có $4$. Ngoặc lặp hai lần cần thêm một người bạn cũ nữa, chính là dây $\frac1{(1-2x)^2}$. Các thẻ của dây ấy có được từ $1+2x+3x^2+\cdots=\frac1{(1-x)^2}$ khi đặt $2x$ vào chỗ của $x$. Vậy **ngoặc $1-cx$ xuất hiện hai lần thì trong phép pha có cả thẻ $c^n$ lẫn thẻ $(n+1)c^n$**.
+Oliver pha như lúc nãy: $A$ lần $\frac1{1-2x}$ và $B$ lần $\frac1{1-2x}$. Nhưng thế thì cũng chỉ là $(A+B)$ lần của một dây duy nhất. Nếu ở kẹp số $0$ nó có $1$ thì ở kẹp số $1$ nó có $2$, chứ không có $4$. Ngoặc lặp hai lần cần thêm một dây nữa, chính là dây $\frac1{(1-2x)^2}$. Các thẻ của dây ấy có được từ $1+2x+3x^2+\cdots=\frac1{(1-x)^2}$ khi đặt $2x$ vào chỗ của $x$. Thế là đủ: tử của $\frac A{1-cx}+\frac B{(1-cx)^2}$ là $(A+B)-Acx$, và với $c\ne0$ thì đó có thể là bất kỳ tử nào chỉ dùng đến kẹp số $0$ và kẹp số $1$. Vậy **ngoặc $1-cx$ lặp hai lần thì trong phép pha có cả thẻ $c^n$ lẫn thẻ $(n+1)c^n$**.
 
-## Ít nhất một chiếc áo vàng
+## Quy tắc có đuôi
 
-Quy tắc cuối cùng trên tường có một cái đuôi. Trên gác phơi, bà thợ giặt treo áo thành hàng, áo trắng, áo xanh hoặc áo vàng, và bà muốn hàng nào cũng có ít nhất một chiếc áo vàng. Gọi $a_n$ là số hàng như thế có $n+1$ chiếc áo. Nếu chiếc cuối màu vàng thì $n$ chiếc kia tùy ý, được $3^n$ hàng. Nếu chiếc cuối màu trắng hoặc xanh thì áo vàng phải nằm trong số những chiếc kia, được $2a_{n-1}$ hàng:
+Trên gác phơi, bà thợ giặt treo áo thành hàng, áo trắng, áo xanh hoặc áo vàng, và bà muốn hàng nào cũng có ít nhất một chiếc áo vàng. Gọi $a_n$ là số hàng như thế có $n+1$ chiếc áo. Nếu chiếc cuối màu vàng thì $n$ chiếc kia tùy ý, được $3^n$ hàng. Nếu chiếc cuối màu trắng hoặc xanh thì áo vàng phải nằm trong số những chiếc kia, được $2a_{n-1}$ hàng:
 
 $$a_n=2a_{n-1}+3^n,\qquad a_0=1.$$
 
-Các thẻ là $1$, $2\cdot1+3=5$, $2\cdot5+9=19$, $2\cdot19+27=65$. Cái đuôi $3^n$ chẳng gây phiền gì. Alice trừ đi dây gấp đôi, và trên các kẹp còn lại $1,3,9,27$, cứ thế tiếp, lại một người bạn cũ. Vậy dây $S$ của các hàng áo này thỏa mãn
-
-$$(1-2x)\,S=\frac1{1-3x},\qquad\text{nên}\qquad S=\frac1{(1-2x)(1-3x)}.$$
-
-Hai kẹp cho biết cách pha: $A+B=1$ và $2A+3B=5$, vậy $B=3$ và $A=-2$. Thẻ ở kẹp số $n$ là $3\cdot3^n-2\cdot2^n=3^{n+1}-2^{n+1}$. Điều này không cần dây cũng nói được: trong tất cả $3^{n+1}$ hàng, bỏ đi $2^{n+1}$ hàng không có áo vàng.
+Các thẻ là $1$, $2\cdot1+3=5$, $2\cdot5+9=19$, $2\cdot19+27=65$. Alice trừ đi dây gấp đôi, và còn lại đúng cái đuôi $1,3,9,27,\dots$ với nhãn $\frac1{1-3x}$. Vậy dây của các hàng áo này có nhãn $\frac1{(1-2x)(1-3x)}$, cái đuôi chỉ mang thêm một ngoặc vào mẫu. Pha ra thì được $3\cdot3^n-2\cdot2^n=3^{n+1}-2^{n+1}$. Không cần dây cũng thử lại được: trong tất cả $3^{n+1}$ hàng, bỏ đi $2^{n+1}$ hàng không có áo vàng.
 
 ![Hình 6. Chín hàng hai chiếc áo. Bốn hàng không có áo vàng, năm hàng có ít nhất một chiếc.](figs/06-vi.svg)
 
-Lần nào cũng làm từng ấy việc, và chúng gói vừa trong bốn bước.
+Lần nào cũng làm từng ấy việc.
 
 | Việc | Cách làm | Với tháp đĩa |
 |---|---|---|
@@ -124,6 +132,8 @@ Lần nào cũng làm từng ấy việc, và chúng gói vừa trong bốn bư�
 | 2 | Viết cái nhãn | $\dfrac{x}{(1-x)(1-2x)}$ |
 | 3 | Tách nhãn theo các ngoặc | $\dfrac1{1-2x}-\dfrac1{1-x}$ |
 | 4 | Đọc thẻ ở kẹp số $n$ | $2^n-1$ |
+
+Cách này dùng được khi mỗi thẻ tính từ một số thẻ cố định đứng trước, lúc nào cũng nhân với những số ấy, và cái đuôi, nếu có, cũng mang một nhãn như thế. Với quy tắc $a_n=n\cdot a_{n-1}$ và các thẻ $1,1,2,6,24$ thì không dùng được. Ở đó mỗi kẹp nhân với một số khác, nên không có bản sao nào trừ được mọi kẹp cùng một lúc.
 
 ## Con đường đã đi
 
@@ -134,29 +144,29 @@ Lần nào cũng làm từng ấy việc, và chúng gói vừa trong bốn bư�
 ::: {.verse}
 **Đọc kẹp năm mươi**
 
-| Lấy dây trừ bản sao dời,
-| Thẻ ngoài xa hết, vài lời đầu dây.
-| Viết lên nhãn bấy nhiêu đây,
-| Mẫu đem tách nhỏ, cầm tay từng phần.
-| Phần nào cũng gặp bạn thân,
-| Thuộc lòng từng thẻ, xa gần như nhau.
-| Năm mươi hay một nghìn sau,
-| Chẳng cần đi bộ, qua cầu làm chi.
+| Đem dây trừ bản sao đi,
+| Đầu dây vài thẻ, còn gì nữa đâu.
+| Thẻ còn thì viết lên đầu,
+| Dưới ghi cách đã trừ nhau lúc này.
+| Rồi đem tách mẫu ra ngay,
+| Ngoặc nào cũng có một dây quen rồi.
+| Năm mươi, kẹp ấy xa xôi,
+| Đọc bên cửa sổ, ủng thôi khỏi cần.
 :::
 
-Những quy tắc hôm nay đều hiền lành. Mỗi thẻ chỉ tính từ một hai thẻ đứng ngay trước. Nhưng trên gác phơi, bà thợ giặt đang lồng áo vào trong áo cho đỡ chật, và ở đó, quy tắc của mỗi tấm thẻ đòi đến tất cả những thẻ đứng trước, nhân với nhau từng cặp. Một sợi dây như thế liệu có nhãn không?
+Trong những quy tắc hôm nay, mỗi thẻ chỉ tính từ một hai thẻ đứng ngay trước. Nhưng trên gác phơi, bà thợ giặt đang lồng áo vào trong áo cho đỡ chật, và ở đó, quy tắc của mỗi tấm thẻ đòi đến tất cả những thẻ đứng trước, nhân với nhau từng cặp. Một sợi dây như thế liệu có nhãn không?
 
 ## Bí mật toán học
 
 > **Hệ thức truy hồi tuyến tính:** $a_n=c_1a_{n-1}+c_2a_{n-2}+\cdots+c_ka_{n-k}$ với mọi $n\ge k$, trong đó $c_1,\dots,c_k$ là các số cố định.
 >
-> **Hàm sinh của dãy là một phân thức:** $\displaystyle\sum_{n\ge0}a_nx^n=\frac{P(x)}{1-c_1x-c_2x^2-\cdots-c_kx^k}$, trong đó $P$ chỉ có các số hạng đứng trước $x^k$. Tử $P$ do $k$ số đầu tiên $a_0,\dots,a_{k-1}$ quyết định. Ngược lại, mỗi phân thức như vậy cho một dãy số thỏa mãn hệ thức truy hồi này.
+> **Hàm sinh của dãy là một phân thức:** $\displaystyle\sum_{n\ge0}a_nx^n=\frac{P(x)}{1-c_1x-c_2x^2-\cdots-c_kx^k}$, trong đó $P$ dừng trước kẹp số $k$. Với $k=2$ thì $P=p_0+p_1x$. Tử $P$ do $k$ số đầu tiên $a_0,\dots,a_{k-1}$ quyết định. Ngược lại, mỗi phân thức như vậy cho một dãy số thỏa mãn hệ thức truy hồi này.
 >
-> **Phân thức đơn giản:** nếu mẫu là $(1-r_1x)\cdots(1-r_kx)$ với các số $r_1,\dots,r_k$ khác nhau thì $a_n=A_1r_1^n+\cdots+A_kr_k^n$. Nếu ngoặc $1-rx$ xuất hiện $m$ lần thì phần của nó là $r^n$ nhân với một đa thức theo $n$ có bậc nhỏ hơn $m$.
+> **Phân thức đơn giản:** nếu mẫu là $(1-r_1x)\cdots(1-r_kx)$ với các số $r_1,\dots,r_k$ khác nhau thì $a_n=A_1r_1^n+\cdots+A_kr_k^n$. Nếu ngoặc $1-rx$ lặp hai lần thì phần của nó là $(A+Bn)\,r^n$. Nếu lặp $m$ lần thì ngoặc đứng trước $r^n$ có đến $n^{m-1}$.
 >
 > **Số Fibonacci:** các hệ số của $\dfrac1{1-x-x^2}$ là $\dfrac{g^{n+1}-h^{n+1}}{\sqrt5}$ với $g=\dfrac{1+\sqrt5}2$ và $h=\dfrac{1-\sqrt5}2$.
 
-Đọc ký hiệu lớn $\sum_{n\ge0}$ là "các thẻ ở mọi kẹp từ $0$ trở đi, buộc lại với nhau". Mẫu của phân thức là đa thức đặc trưng của Chương 6 viết ngược lại, và các số $r_i$ là nghiệm của đa thức ấy. Mẫu như vậy lúc nào cũng tách được thành các ngoặc, nếu cho phép dùng số phức. Đó là một định lý của đại số mà ở đây ta tạm tin. Hệ thức có thêm một số hạng phụ thì nhãn có thêm một phân thức. Số $g$ là tỉ số vàng.
+Đọc ký hiệu lớn $\sum_{n\ge0}$ là "các thẻ ở mọi kẹp từ $0$ trở đi, buộc lại với nhau". Mẫu của phân thức là đa thức đặc trưng của Chương 6 viết ngược lại, và các số $r_i$ là nghiệm của đa thức ấy. Mẫu như vậy lúc nào cũng tách được thành các ngoặc, nếu cho phép dùng số phức. Đó là một định lý của đại số mà ở đây ta tạm tin. Nếu hệ thức có thêm một số hạng như $1$ hay $3^n$ thì số hạng ấy đem thêm ngoặc của nó vào mẫu. Số $g$ là tỉ số vàng.
 
 ## Sổ tay của Alice
 

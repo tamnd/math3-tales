@@ -32,7 +32,7 @@ TEXT = {
         poly='Chương 6:  t² − t − 1', label='trên nhãn:  1 − x − x²', powers=['không có t', 't', 't²'], pegs=['kẹp 0', 'kẹp 1', 'kẹp 2'],
         first='dây thứ nhất: 0,724 · 1,618ⁿ', second='dây thứ hai, vẽ cao gấp 20 lần', peg='kẹp',
         places=['cổng ở trước', 'cổng ở giữa', 'cổng ở sau'], yes='có áo vàng: 5', no='không có: 4',
-        road=[('Quy tắc', 'thẻ sau tính từ thẻ trước'), ('Trừ đi bản sao', 'chỉ còn vài thẻ'), ('Cái nhãn', 'một phân số'),
+        road=[('Quy tắc', 'tính từ thẻ trước'), ('Trừ đi bản sao', 'chỉ còn vài thẻ'), ('Cái nhãn', 'một phân số'),
               ('Tách ngoặc', 'phân thức đơn giản'), ('Bạn cũ', 'lũy thừa của một số'), ('Thẻ ở kẹp n', 'không phải đi bộ')],
         titles=['Năm cách lát lối đi bốn bước bằng đá ngắn và đá dài',
                 'Ba sợi dây: 0, 1, 3, 7, 15; rồi 0, 0, 2, 6, 14; và hiệu của chúng 0, 1, 1, 1, 1',
@@ -136,7 +136,7 @@ def gates(t, num):
             for k, c in enumerate(row):
                 x = x0 + 38 + k * 57
                 if c:
-                    s.dot(x, y, c, 15)
+                    s.rect(x - 23, y - 14, 46, 28, c, INK, 1.2, 5, .6)
                 else:
                     gate(s, x, y)
     return s
