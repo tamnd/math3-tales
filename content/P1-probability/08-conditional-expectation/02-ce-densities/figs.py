@@ -75,12 +75,18 @@ def cloud(t, num):
 
 
 def strips(t, num):
-    s = Sheet(700, 340)
+    s = Sheet(700, 360)
     for k, i in enumerate((0, 2, 3)):
         a, b = map(float, STRIPS[i])
-        x0, u = 30 + k * 226, 110
+        x0, u = 34 + k * 230, 110
         ys = inside(*STRIPS[i])
         s.rect(x0, 50, 196, 208, PALE, r=6)
+        for v in range(4):
+            s.line(x0 - 5, 258 - v * 52, x0, 258 - v * 52, INK, 1.4)
+            s.text(x0 - 13, 263 - v * 52, v, size=14)
+        for v in (2.7, 3.2, 3.7):
+            s.line(x0 + 98 + (v - 3.2) * u, 258, x0 + 98 + (v - 3.2) * u, 264, INK, 1.4)
+            s.text(x0 + 98 + (v - 3.2) * u, 281, num(v, 1), size=14)
         s.text(x0 + 98, 34, t['strip'][k], bold=True)
         w = (b - a) * u
         s.rect(x0 + 98 - w / 2, 50, w, 208, BLUE, opacity=.22)
@@ -89,8 +95,8 @@ def strips(t, num):
                 s.dot(x0 + 98 + (x - 3.2) * u, 258 - y * 52, ORANGE, 3)
         m = sum(ys) / len(ys)
         s.line(x0 + 14, 258 - m * 52, x0 + 182, 258 - m * 52, INK, 2, '6 4')
-        s.text(x0 + 98, 286, t['found'].format(len(ys)), size=15)
-        s.text(x0 + 98, 310, t['mean'].format(num(m)), bold=True)
+        s.text(x0 + 98, 311, t['found'].format(len(ys)), size=15)
+        s.text(x0 + 98, 336, t['mean'].format(num(m)), bold=True)
     return s
 
 
@@ -106,9 +112,13 @@ def roof(t, num):
     s.poly([p(3.2, 0), p(3.2, 3.2), p(3.2, 3.2, 3.2 * h)], BLUE, BLUE, 2.4, opacity=.55)
     for v in (1, 2, 4):
         s.text(p(v, 0)[0], 326, v, size=14)
+    for v in (1, 2, 3, 4):
+        a = p(4, v)
+        s.line(a[0], a[1], a[0] + 7, a[1], INK, 1.4)
+        s.text(a[0] + 16, a[1] + 5, v, size=14)
     s.text(p(3.2, 0)[0] - 4, 326, t['here'], BLUE, size=15, bold=True)
     s.text(p(1.9, 0)[0], 348, t['x'], size=15)
-    s.text(p(4, 2)[0] + 14, p(4, 2)[1] + 10, t['y'], at='start', size=15)
+    s.text(690, p(4, 0)[1] + 20, t['y'], at='end', size=15)
     s.text(150, 60, t['slice'], BLUE, at='start', bold=True)
     s.text(150, 82, t['edge'], at='start', size=15)
     s.text(150, 103, t['area'], at='start', size=15)
@@ -127,8 +137,10 @@ def larger(t, num):
         s.text(x0 + 3.2 * u - 6, y - top * 300 - 8, num(top, 3).rstrip('0'), at='end', size=15)
         for v in range(4):
             s.line(x0 + v * u, y, x0 + v * u, y + 6, INK, 1.5)
-            if colour == ORANGE:
-                s.text(x0 + v * u, y + 24, v, size=14)
+            if colour == ORANGE or v != 2:
+                s.text(x0 + v * u - (6 if v == 3 else 0), y + 24, v, size=14)
+        s.line(x0 + 3.2 * u, y, x0 + 3.2 * u, y + 6, INK, 1.5)
+        s.text(x0 + 3.2 * u + 10, y + 24, t['here'], size=14, bold=True)
     m = 390 + 82 * 32 / 15
     s.line(390 + 1.6 * 82, 262, 390 + 1.6 * 82, 170, GREY, 2, '5 4')
     s.text(390 + 1.6 * 82 - 4, 162, t['middle'], GREY, size=15, at='end')

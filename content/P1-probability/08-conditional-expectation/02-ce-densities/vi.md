@@ -5,37 +5,39 @@ quote: "Tôi chỉ ba phẩy hai, vậy mà chẳng ai hỏi trong đó có bao 
 by: "Cây kim của chiếc cân nhỏ"
 ---
 
-Quán trà trong phố mua hoa táo để ướp trà xuân, và quán trả tiền hoa chứ không trả tiền nước. Hoa khô thì cứ đặt lên cân. Nhưng chùm hoa này còn đẫm sương đêm, năm phút nữa xe chạy, mà bà đan giỏ thì phải ghi một con số lên nhãn. Kim chỉ $3{,}2$ gam. Oliver muốn giúp nên chúm môi thổi vào cánh hoa, thổi mãi. Kim không nhúc nhích, còn cậu phải ngồi xuống vì hoa cả mắt.
+Quán trà trong phố mua hoa táo để ướp trà xuân, và quán trả tiền hoa chứ không trả tiền nước. Hoa khô thì cứ đặt lên cân. Nhưng chùm hoa này còn đẫm sương đêm, năm phút nữa xe chạy, mà bà đan giỏ thì phải ghi một con số lên nhãn. Chiếc cân nhỏ đo được đến phần nghìn gam, và kim chỉ đúng $3{,}200$. Oliver muốn giúp nên chúm môi thổi vào cánh hoa, thổi mãi. Kim không nhúc nhích, còn cậu phải ngồi xuống vì hoa cả mắt.
 
-Bác làm vườn đưa cuốn sổ bốn trăm chùm hoa ra. Chùm nào bác cũng cân hai lần, buổi sáng còn sương và buổi chiều đã khô. Alice, cô bé có ngón tay dò sổ nhanh nhất khách sạn, dò hết cột thứ nhất. Có $3{,}196$ gam, có $3{,}209$ gam, nhưng $3{,}2$ thì không. Biết ghi gì lên nhãn bây giờ?
+Bác làm vườn đưa cuốn sổ bốn trăm chùm hoa ra. Chùm nào bác cũng cân hai lần, buổi sáng còn sương và buổi chiều đã khô. Alice đưa ngón tay dò hết cột thứ nhất. Có $3{,}196$ gam, có $3{,}209$ gam, nhưng $3{,}200$ thì không. Biết ghi gì lên nhãn bây giờ?
 
 ![Hình 1. Cân chỉ biết tổng của hai số. Cái nhãn thì hỏi ranh giới giữa hoa và sương.](figs/01-vi.svg)
 
 ## Dòng không ai có
 
-Ở chuyện trước, ta tìm đúng dòng, gạch hết các dòng khác rồi lấy trung bình. Gọi $X$ là cân nặng lúc ướt, $Y$ là cân nặng lúc khô, đều tính bằng gam. Dòng $X=3{,}2$ để trống, và sổ có dày hơn cũng không khá hơn mấy. Cân nặng có thể là bất cứ số nào trên một đoạn thẳng, mà ở Chương 6 ta đã thấy một điểm riêng lẻ trên đó có xác suất $0$. Đem quy tắc của chuyện trước ra dùng thì phải lấy $0$ chia cho $0$.
+Ở chuyện trước, ta tìm đúng dòng, gạch hết các dòng khác rồi lấy trung bình. Gọi $X$ là cân nặng lúc ướt, $Y$ là cân nặng lúc khô, đều tính bằng gam. Dòng $X=3{,}2$ để trống. Sổ dày hơn nhiều thì có thể gặp $3{,}200$ một hai lần, vì cân này chỉ đo đến phần nghìn. Nhưng điều ta hỏi là cân nặng chính xác. Nó có thể là bất cứ số nào trên một đoạn thẳng, mà ở Chương 6 ta đã thấy một điểm riêng lẻ trên đó có xác suất $0$. Đem quy tắc của chuyện trước ra dùng thì phải lấy $0$ chia cho $0$.
 
 Oliver còn hơi chóng mặt nhưng đã có hai đề nghị. Lúc khô, chùm hoa nặng từ $0$ đến $3{,}2$ gam, thế thì lấy số chính giữa, $1{,}6$, là công bằng. Hoặc cứ chọn chùm gần nhất trong sổ. Chùm gần nhất nặng $3{,}196$ gam lúc ướt và $2{,}668$ gam lúc khô. Nhưng chùm gần thứ nhì, $3{,}192$ gam lúc ướt, khô rồi chỉ còn $2{,}021$. Hai chùm sát nhau trong sổ mà hai câu trả lời chênh nhau hơn nửa gam!
 
 Alice chấm mỗi chùm hoa một chấm, sang phải là nặng lúc ướt, lên cao là nặng lúc khô.
 
-![Hình 2. Bốn trăm chùm hoa. Không chấm nào nằm trên đường gạch đứt, vì hoa khô không thể nặng hơn lúc còn ướt.](figs/02-vi.svg)
+![Hình 2. Bốn trăm chùm hoa. Không chấm nào nằm phía trên đường gạch đứt, vì hoa khô không thể nặng hơn lúc còn ướt.](figs/02-vi.svg)
 
-Các chấm làm thành một đám mây nép trong góc, bên dưới đường gạch đứt. (Chẳng có bác làm vườn nào cho chúng tôi mượn sổ. Bốn trăm cặp số này do máy tính bốc từ mô hình ở phần sau, với số khởi đầu $8$, để ai muốn cũng tạo lại được đúng những chấm ấy.)
+Các chấm làm thành một đám mây nép trong góc, bên dưới đường gạch đứt. (Chẳng có bác làm vườn nào cho chúng tôi mượn sổ. Bốn trăm cặp số này do máy tính bốc từ mô hình ở phần sau. Máy lấy số $8$ làm hạt giống ngẫu nhiên, ai dùng lại hạt giống ấy cũng được đúng những chấm này.)
 
 Một đường mảnh ở $3{,}2$ không chạm chấm nào. Một dải thì có. Alice lấy mọi chùm từ $2{,}7$ đến $3{,}7$ gam, được $207$ chùm, trung bình lúc khô là $2{,}22$. Nhưng chùm $3{,}7$ gam đâu có giống chùm trên cân, nên cô thu hẹp dải lại.
 
-![Hình 3. Dải càng hẹp thì các chùm trong đó càng giống chùm của ta, và càng ít đi.](figs/03-vi.svg)
+![Hình 3. Dải càng hẹp thì các chùm trong đó càng giống chùm của ta, và càng ít đi. Đường gạch đứt là trung bình của các chấm trong dải.](figs/03-vi.svg)
 
 Dải rộng $0{,}2$ gam có $40$ chùm, trung bình $2{,}27$. Dải rộng $0{,}02$ gam còn $3$ chùm, trung bình $2{,}37$. Dải rộng thì hỏi nhầm chùm, dải hẹp thì hỏi quá ít chùm. Chỉ có cuốn sổ trong tay, Alice không gỡ được thế kẹt này.
 
 ## Từ đám mây đến mái nhà
 
-Cô cần đến chính thứ mà các chấm mới chỉ cho thấy lờ mờ: ở mỗi chỗ, đám mây dày bao nhiêu. Đó là mật độ đồng thời của Chương 7. Hãy hình dung một mái nhà lợp trên hình tam giác gồm mọi cặp có thể có, mái cao bao nhiêu thì đám mây ở đó dày bấy nhiêu. Thể tích dưới một phần mái là xác suất để một chùm hoa rơi vào phần ấy. Bác làm vườn ngắm các chấm một hồi rồi đề nghị cái mái này:
+Cô cần đến chính thứ mà các chấm mới chỉ cho thấy lờ mờ: ở mỗi chỗ, đám mây dày bao nhiêu. Đó là mật độ đồng thời của Chương 7. Hãy hình dung một mái nhà lợp trên hình tam giác gồm mọi cặp có thể có, mái cao bao nhiêu thì đám mây ở đó dày bấy nhiêu. Thể tích dưới một phần mái là xác suất để một chùm hoa rơi vào phần ấy. Các chấm thưa ở dưới, dày ở trên. Bác làm vườn bèn muốn một cái mái bắt đầu từ mặt đất, chỗ cân nặng lúc khô bằng $0$, rồi cao dần đều theo $y$. Độ cao khi ấy là một số cố định nhân với $y$, và bác phải tìm số đó.
+
+Toàn bộ thể tích phải bằng $1$. Tam giác có ba đỉnh $(0;0)$, $(4;0)$, $(4;4)$ và diện tích $8$. Trọng tâm của nó nằm ở trung bình của ba đỉnh, bạn có thể thử bằng một miếng bìa đặt trên đầu ngón tay. Vậy xét trung bình thì $y$ bằng $(0+0+4)/3=\tfrac43$, và nếu mái cao đúng bằng $y$ thì thể tích là $8\cdot\tfrac43=\tfrac{32}3$. Thừa ra đúng ngần ấy lần, nên số phải tìm là $\tfrac3{32}$:
 
 $$f(x;y)=\frac{3y}{32}\quad\text{khi }0<y<x<4$$
 
-Ngoài tam giác, độ cao bằng $0$. Mái bắt đầu từ mặt đất, chỗ cân nặng lúc khô bằng $0$, rồi cao dần đều. Như thế hợp với một đám mây thưa ở dưới, dày ở trên, và toàn bộ thể tích là $1$. Dù vậy đó vẫn là mô hình. Bác làm vườn khác có thể lợp mái khác.
+Ngoài tam giác, độ cao bằng $0$. Cái mái này là một mô hình. Bác làm vườn khác có thể lợp mái khác.
 
 Bây giờ thì cắt được, đúng ở $3{,}2$, bằng một con dao không có bề dày.
 
@@ -47,11 +49,11 @@ Chuyện trước chia cả dòng cho tổng của dòng. Ở đây ta chia lát
 
 ![Hình 5. Lát cắt trước và sau khi chia. Hình dáng giữ nguyên, tam giác lớn thăng bằng ở 2,13.](figs/05-vi.svg)
 
-Trung bình của một mật độ là điểm thăng bằng của nó. Trọng tâm của tam giác nằm ở trung bình của ba đỉnh, mà ba đỉnh ở đây nằm tại $0$, $3{,}2$ và $3{,}2$ gam:
+Trung bình của một mật độ là điểm thăng bằng của nó. Với tam giác, đó lại là trung bình của ba đỉnh, mà ba đỉnh ở đây nằm tại $0$, $3{,}2$ và $3{,}2$ gam:
 
 $$E[Y\mid X=3{,}2]=\frac{0+3{,}2+3{,}2}{3}\approx2{,}13$$
 
-Số này vẫn gọi là kỳ vọng có điều kiện như ở chuyện trước. Dùng tích phân cũng ra như vậy: cắt tam giác thành thật nhiều tấm ván mỏng, nhân mỗi tấm với vị trí của nó rồi cộng lại. Số $1{,}6$ của Oliver sẽ đúng nếu mọi cân nặng cho đến $3{,}2$ đều dày như nhau. Nhưng lát cắt nặng về bên phải, vì chùm hoa phần nhiều là hoa. Bà đan giỏ ghi $2{,}13$ lên nhãn, và xe chạy.
+Số này vẫn gọi là kỳ vọng có điều kiện. Dùng tích phân, tức là cộng thật nhiều tấm ván mỏng, cũng ra như vậy. Số $1{,}6$ của Oliver sẽ đúng nếu mọi cân nặng từ $0$ đến $3{,}2$ đều có khả năng như nhau. Nhưng lát cắt nặng về bên phải, vì chùm hoa phần nhiều là hoa. Bà đan giỏ ghi $2{,}13$ lên nhãn, và xe chạy.
 
 ## Sao lại được chia cho diện tích?
 
@@ -59,7 +61,7 @@ Ta không thể ngồi đợi $X=3{,}2$ xảy ra như một biến cố có xác
 
 $$\frac{0{,}21\cdot0{,}02}{0{,}48\cdot0{,}02}=\frac{0{,}21}{0{,}48}=\frac7{16}$$
 
-Bề dày có ở cả tử lẫn mẫu nên mất đi. Dải hẹp bằng một nửa cũng cho thương ấy, chỉ có sai số nhỏ hơn, vì trong dải hẹp mái ít thay đổi hơn. Thế nên lát cắt là chỗ các dải tiến tới. Trung bình dưới mái cũng tính được cho từng dải (chúng tôi đã tính riêng bằng tích phân), và có thể nhìn nó đứng yên dần.
+Bề dày có ở cả tử lẫn mẫu nên mất đi. Dải hẹp bằng một nửa cũng cho thương ấy, chỉ có sai số nhỏ hơn, vì trong dải hẹp mái ít thay đổi hơn. Lát cắt chính là giới hạn của các dải. Trung bình dưới mái cũng tính được cho từng dải, bằng một tích phân mà ở đây ta bỏ qua, và có thể nhìn nó đứng yên dần.
 
 | Dải (gam) | Số chùm trong sổ | Trung bình trong sổ | Trung bình dưới mái |
 |---|---:|---:|---:|
@@ -68,7 +70,7 @@ Bề dày có ở cả tử lẫn mẫu nên mất đi. Dải hẹp bằng một
 | 3,1 đến 3,3 | 40 | 2,27 | 2,135 |
 | 3,19 đến 3,21 | 3 | 2,37 | 2,133 |
 
-Cột cuối tiến về $2{,}133$, điểm thăng bằng của lát cắt. Cột của cuốn sổ thì chẳng về đâu, vì ba chùm hoa là quá ít.
+Cột cuối tiến về $2{,}133$, điểm thăng bằng của lát cắt. Cột của cuốn sổ thì qua bốn dòng vẫn chưa đứng yên, mà ba chùm hoa là quá ít để tin.
 
 ## Mỗi cân nặng một phỏng đoán
 
@@ -81,7 +83,7 @@ Tuần sau trên cân sẽ là những chùm hoa khác. Dao cắt được ở b
 | 2 | 0,188 | 0,188 | 1 | 1,33 |
 | 3,2 | 0,3 | 0,48 | 0,625 | 2,13 |
 
-Oliver chỉ vào số $4$ và bảo làm gì có xác suất $400$ phần trăm. Cậu nói phải, và số $4$ ấy không phải xác suất. Đó là độ dày, còn xác suất là diện tích. Lát cắt của chùm hoa nhẹ chỉ rộng nửa gam, nên phải đứng cao mới đủ diện tích $1$.
+Oliver chỉ vào số $4$ và bảo làm gì có xác suất $400$ phần trăm. Cậu nói đúng: số $4$ ấy đâu có là xác suất. Đó là độ dày, còn xác suất là diện tích. Lát cắt của chùm hoa nhẹ chỉ rộng nửa gam, nên phải đứng cao mới đủ diện tích $1$.
 
 ![Hình 6. Chùm nhẹ có lát cắt hẹp mà cao, chùm nặng có lát cắt rộng mà thấp. Diện tích hai bên bằng nhau.](figs/06-vi.svg)
 
@@ -106,11 +108,11 @@ Bác sĩ nhi dùng những lát cắt như thế. Trên biểu đồ tăng trư�
 
 | Lật hoài cuốn sổ bốn trăm,
 | Ba gam hai ấy biệt tăm nơi nào.
-| Dải to thì lắm người vào,
-| Dải con ba mống, hỏi sao bây giờ?
+| Dải to trăm chấm lọt vào,
+| Dải con ba chấm, làm sao hở bà?
 |
-| Lợp lên mái chéo sương mờ,
-| Đưa dao một nhát, lát chờ phóng to.
+| Lợp mây một mái như nhà,
+| Đưa dao một nhát, lát mà chưa to,
 | Chia cho diện tích, khỏi lo,
 | Hai phần ba đáy, kê cho cân bằng.
 |
@@ -118,7 +120,7 @@ Bác sĩ nhi dùng những lát cắt như thế. Trên biểu đồ tăng trư�
 | Xin xoay dao đã, đừng băng lối này.
 :::
 
-Bà đan giỏ ưng cái quy tắc lắm, rồi quay sang việc khác. Bà rút trong túi tạp dề ra một mảnh giấy gấp tư. Bác làm vườn đã ghi vào đó lời mách cho Alice, tức là loại đất của cây cô được, và chưa ai mở ra xem. "Thế phỏng đoán tốt nhất cho số giỏ của cô là bao nhiêu?", bà hỏi. Lời mách đã ghi sẵn, nằm ngay trong tay bà, vậy mà vẫn không ai nói ra được một con số. Hay là có thể nói phỏng đoán tốt nhất trước cả khi biết điều mình sẽ biết?
+Bà đan giỏ ưng cái quy tắc lắm, rồi quay sang việc khác. Bà rút trong túi tạp dề ra một mảnh giấy gấp tư. Bác làm vườn đã ghi vào đó cây của Alice mọc trên đất nào, và chưa ai mở ra xem. "Thế phỏng đoán tốt nhất cho số giỏ của con bé là bao nhiêu?", bà hỏi. Lời mách nằm ngay trong tay bà, vậy mà vẫn không ai nói ra được một con số. Giấy chưa mở thì có nói được gì về phỏng đoán tốt nhất không?
 
 ## Bí mật toán học
 
@@ -131,7 +133,7 @@ Bà đan giỏ ưng cái quy tắc lắm, rồi quay sang việc khác. Bà rút
 > **Kỳ vọng có điều kiện.** Nếu $E|Y|<\infty$ thì
 > $$g(x)=E[Y\mid X=x]=\int y\,f(y\mid x)\,dy$$
 
-Dấu $\int$ cộng các tấm ván mỏng qua mọi $y$. Số $f_X(x)$ là mật độ của riêng $X$, như ở Chương 7. Với mái $f(x;y)=3y/32$ ta có $f_X(x)=3x^2/64$, rồi $f(y\mid x)=2y/x^2$ khi $0<y<x$, và $g(x)=2x/3$. Tại $x=3{,}2$ và $y=3{,}2$, đó là độ cao $0{,}625$ ở trên. Đổi một hàm mật độ đồng thời ở vài điểm lẻ thì không xác suất nào thay đổi, nên một lát cắt tại đúng một $x$, đứng một mình, chưa phải là thứ chắc chắn. Nếu mái không có chỗ nhảy bậc bên trong tam giác, như ở đây, các dải mỏng cho biết phải lấy lát nào. Câu chuyện thứ sáu sẽ trở lại chỗ này.
+Dấu $\int$ cộng các tấm ván mỏng qua mọi $y$. Số $f_X(x)$ là mật độ của riêng $X$, như ở Chương 7. Với mái $f(x;y)=3y/32$ ta có $f_X(x)=3x^2/64$, rồi $f(y\mid x)=2y/x^2$ khi $0<y<x$, và $g(x)=2x/3$. Tại $x=3{,}2$ và $y=3{,}2$, đó là độ cao $0{,}625$ ở trên. Có một điều phải dè chừng. Nếu ai đó chỉ nâng mái lên dọc theo đường $x=3{,}2$ thì không thể tích nào thay đổi, nên không xác suất nào thay đổi, nhưng lát cắt ở đó thì khác đi. Riêng các xác suất chưa đủ để định ra một lát cắt. Nếu mái không có chỗ nhảy bậc bên trong tam giác, như ở đây, các dải mỏng cho biết phải lấy lát nào. Câu chuyện thứ sáu sẽ trở lại chỗ này.
 
 ## Sổ tay của Alice
 
@@ -156,6 +158,6 @@ Dấu $\int$ cộng các tấm ván mỏng qua mọi $y$. Số $f_X(x)$ là mậ
 
 ## Ghi chú lịch sử
 
-**Hai đường thẳng trong một đám mây gia đình.** Năm 1886, Francis Galton in một bảng ghi chiều cao của $928$ người con đã trưởng thành và của cha mẹ họ, $205$ cặp vợ chồng. Ông đếm số cặp trong từng ô vuông nhỏ, làm trơn các số, rồi nối những chỗ có số bằng nhau. Các đường cong trông như những hình elip cùng một tâm. Ông còn thấy hai đường thẳng khác nhau, một đường đi từ cha mẹ sang con, một đường đi từ con về cha mẹ. Nhà toán học J. Hamilton Dickson chỉ được cho ba số đo và quy tắc của sai số, vậy mà tính ra gần đúng những đường cong ấy. Galton viết rằng chưa bao giờ ông thấy lòng mình trung thành và kính phục giải tích toán học đến thế, như lúc nhận được lời giải.
+**Hai đường thẳng trong một đám mây gia đình.** Năm 1886, Francis Galton in một bảng ghi chiều cao của $928$ người con đã trưởng thành và của cha mẹ họ, $205$ cặp vợ chồng. Ông đếm số cặp trong từng ô vuông nhỏ, làm trơn các số, rồi nối những chỗ có số bằng nhau. Các đường cong trông như những hình elip cùng một tâm. Ông còn thấy hai đường thẳng khác nhau, một đường đi từ cha mẹ sang con, một đường đi từ con về cha mẹ. Nhà toán học J. Hamilton Dickson chỉ được cho ba số đo và luật sai số, vậy mà tính ra gần đúng những đường cong ấy. Galton viết rằng chưa bao giờ ông thấy lòng mình trung thành và kính phục giải tích toán học đến thế, như lúc nhận được lời giải.
 
 *Nguồn: F. Galton, "Regression towards mediocrity in hereditary stature", Journal of the Anthropological Institute 15 (1886), galton.org.*

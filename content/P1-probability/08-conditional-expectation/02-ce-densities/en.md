@@ -5,15 +5,15 @@ quote: "I read three point two, and nobody asks me how much of it was only passi
 by: "The pointer of the small scale"
 ---
 
-The tea house in the town buys apple blossom for its spring tea, and it pays for blossom, not for water. A dry cluster can be weighed. But this cluster was wet from the night, the cart would leave in five minutes, and the weaver had to write a number on the label. The scale said $3.2$ grams. Oliver tried to help and blew on the petals as long as he could. The pointer did not move, and Oliver had to sit down.
+The tea house in the town buys apple blossom for its spring tea, and it pays for blossom, not for water. A dry cluster can be weighed. But this cluster was wet from the night, the cart would leave in five minutes, and the weaver had to write a number on the label. The scale, which shows thousandths of a gram, stood exactly at $3.200$. Oliver tried to help and blew on the petals as long as he could. The pointer did not move, and Oliver had to sit down.
 
-The gardener brought his book with four hundred clusters. He had weighed each one twice, in the morning with the dew and in the evening without it. Alice went down the first column with her finger. She found $3.196$ grams and $3.209$ grams, but no $3.2$. What dry weight should be on the label?
+The gardener brought his book with four hundred clusters. He had weighed each one twice, in the morning with the dew and in the evening without it. Alice went down the first column with her finger. She found $3.196$ grams and $3.209$ grams, but no $3.200$. What dry weight should be on the label?
 
 ![Figure 1. The scale knows the sum of two numbers. The border between blossom and dew is what the label asks for.](figs/01-en.svg)
 
 ## A row that nobody has
 
-In the last tale one looked for the right row, crossed out the rest and took the mean. Write $X$ for the wet weight and $Y$ for the dry weight, both in grams. The row $X=3.2$ is empty, and a thicker book would not help much. A weight can be any number on a piece of a line, and in Chapter 6 we saw that a single point there has the chance $0$. The rule of the last tale would have to divide $0$ by $0$.
+In the last tale one looked for the right row, crossed out the rest and took the mean. Write $X$ for the wet weight and $Y$ for the dry weight, both in grams. The row $X=3.2$ is empty. A much thicker book might show $3.200$ once or twice, because this scale stops at thousandths. But we want to know the exact weight. It can be any number on a piece of a line, and in Chapter 6 we saw that a single point there has the chance $0$. The rule of the last tale would have to divide $0$ by $0$.
 
 Oliver, still a little dizzy, had two suggestions. The dry weight lies between $0$ and $3.2$ grams, so the middle, $1.6$, must be fair. Or one takes the nearest cluster in the book. The nearest one weighed $3.196$ grams wet and $2.668$ dry. But the next one, $3.192$ grams wet, weighed only $2.021$ dry. Two neighbours in the book, and more than half a gram between their answers!
 
@@ -21,21 +21,23 @@ Alice drew a dot for each cluster, the wet weight to the right and the dry weigh
 
 ![Figure 2. Four hundred clusters. No dot lies above the broken line, because a cluster is not heavier dry than wet.](figs/02-en.svg)
 
-The dots make a cloud in the corner under the broken line. (No gardener has lent us such a book. A computer made these four hundred pairs from the model that comes below, with the fixed start $8$, so that everybody can get the same dots again.)
+The dots make a cloud in the corner under the broken line. (No gardener has lent us such a book. A computer made these four hundred pairs from the model that comes below. Its random numbers were started with the number $8$, so whoever starts them there gets the same dots.)
 
 A thin line at $3.2$ meets no dot. A strip does. Alice took all clusters between $2.7$ and $3.7$ grams, there were $207$, and the mean of their dry weights was $2.22$. But a cluster of $3.7$ grams is not much like ours, so she made the strip narrower.
 
-![Figure 3. The narrower the strip, the more its clusters are like ours, and the fewer there are.](figs/03-en.svg)
+![Figure 3. The narrower the strip, the more its clusters are like ours, and the fewer there are. The broken line is the mean of the dots in the strip.](figs/03-en.svg)
 
 In the strip of $0.2$ grams there were $40$ clusters with the mean $2.27$, and in the strip of $0.02$ grams there were $3$ with the mean $2.37$. A wide strip asks the wrong clusters, and a narrow one asks too few. With the book alone Alice could not get out of this.
 
 ## From the cloud to a roof
 
-So she needed the thing that the dots only show roughly, the thickness of the cloud at each place. This is the joint density of Chapter 7. Over the triangle of all possible pairs lies a roof, and its height says how thick the cloud is there. The volume under a part of the roof is the chance that a cluster falls into this part. The gardener looked at the dots for a while and offered this roof:
+So she needed the thing that the dots only show roughly, the thickness of the cloud at each place. This is the joint density of Chapter 7. Over the triangle of all possible pairs lies a roof, and its height says how thick the cloud is there. The volume under a part of the roof is the chance that a cluster falls into this part. The dots are few below and many above. So the gardener wanted a roof that starts at the ground, where the dry weight is $0$, and rises evenly with $y$. Its height is then a fixed number times $y$, and he had to find this number.
+
+The whole volume must be $1$. The triangle has the corners $(0,0)$, $(4,0)$ and $(4,4)$ and the area $8$. Its balance point is the mean of the corners, as one can try with a piece of cardboard on a fingertip. So on average $y$ is $(0+0+4)/3=\tfrac43$, and under the height $y$ there would be the volume $8\cdot\tfrac43=\tfrac{32}3$. That is too much by just this factor. The number is $\tfrac3{32}$:
 
 $$f(x,y)=\frac{3y}{32}\quad\text{for }0<y<x<4$$
 
-Outside the triangle the height is $0$. The roof starts at the ground, where the dry weight is $0$, and rises evenly. That fits a cloud with few dots below and many above, and the whole volume is $1$. It is a model all the same. Another gardener might build another roof.
+Outside the triangle the height is $0$. This roof is a model. Another gardener might build another one.
 
 Now one can cut at $3.2$ with a knife that has no thickness at all.
 
@@ -47,11 +49,11 @@ In the last tale the row was divided by its sum. Here the slice is divided by it
 
 ![Figure 5. The slice before and after the division. The shape stays, and the larger one balances at 2.13.](figs/05-en.svg)
 
-The mean of a density is its balance point. A triangle balances at the mean of its three corners, and here they lie at $0$, $3.2$ and $3.2$ grams:
+The mean of a density is its balance point, for a triangle again the mean of the corners. Here they lie at $0$, $3.2$ and $3.2$ grams:
 
 $$E[Y\mid X=3.2]=\frac{0+3.2+3.2}{3}\approx2.13$$
 
-This number is again called a conditional expectation, as in the last tale. With an integral one gets the same. One cuts the triangle into many thin boards, multiplies each board by its place and adds up. Oliver's middle of $1.6$ would be right if all dry weights up to $3.2$ were equally thick. But the slice is heavy on the right, since a cluster is mostly blossom. The weaver wrote $2.13$ on the label, and the cart left.
+This number is again called a conditional expectation. An integral, which adds up many thin boards, gives the same. Oliver's middle of $1.6$ would be right if all dry weights from $0$ to $3.2$ were equally likely. But the slice is heavy on the right, since a cluster is mostly blossom. The weaver wrote $2.13$ on the label, and the cart left.
 
 ## Why may one divide by the area?
 
@@ -59,7 +61,7 @@ One cannot see $X=3.2$ happen as an event with a chance above $0$. A thin strip 
 
 $$\frac{0.21\cdot0.02}{0.48\cdot0.02}=\frac{0.21}{0.48}=\frac7{16}$$
 
-The thickness is above and below, and it goes away. A strip half as wide gives the same quotient, only with a smaller error, because the roof changes less inside it. So the slice is what the strips tend to. The mean under the roof can also be worked out for each strip (we did it elsewhere with integrals), and one can watch it settle down.
+The thickness is above and below, and it goes away. A strip half as wide gives the same quotient, only with a smaller error, because the roof changes less inside it. So the slice is what the strips tend to. The mean under the roof can also be worked out for each strip, with an integral that we leave out here, and one can watch it settle down.
 
 | Strip in grams | Clusters in the book | Mean in the book | Mean under the roof |
 |---|---:|---:|---:|
@@ -68,7 +70,7 @@ The thickness is above and below, and it goes away. A strip half as wide gives t
 | 3.1 to 3.3 | 40 | 2.27 | 2.135 |
 | 3.19 to 3.21 | 3 | 2.37 | 2.133 |
 
-The last column goes to $2.133$, the balance point of the slice. The column of the book goes nowhere, because three clusters are too few.
+The last column goes to $2.133$, the balance point of the slice. The column of the book does not settle in these four rows, and three clusters are too few to trust.
 
 ## A guess for each weight
 
@@ -109,7 +111,7 @@ Doctors use such slices for children. On a growth chart the age goes to the righ
 | A wide strip held too much to see,
 | A narrow strip had only three.
 |
-| Now lay a roof on all the dew
+| Now lay a roof on all we drew
 | And cut it there, at three point two.
 | The slice is small. Divide with care,
 | Until a whole of one is there.
@@ -120,7 +122,7 @@ Doctors use such slices for children. On a growth chart the age goes to the righ
 | Another line is what you get.
 :::
 
-The weaver was pleased with the rule and turned to other things. Out of her apron she took a folded piece of paper. The gardener had written Alice's word on it, the soil of her tree, and nobody had opened it yet. "What is the best guess for her baskets?" she asked. The word was fixed and in her hand, and still nobody could name one number. Or could one say the best guess before one knows what one knows?
+The weaver was pleased with the rule and turned to other things. Out of her apron she took a folded piece of paper. On it the gardener had written the soil of Alice's tree, and nobody had opened it yet. "What is the best guess for her baskets?" she asked. The word was already in her hand, and still nobody could name one number. Can one say anything about the best guess before the note is open?
 
 ## The mathematical secret
 
@@ -133,7 +135,7 @@ The weaver was pleased with the rule and turned to other things. Out of her apro
 > **Conditional expectation.** If $E|Y|<\infty$, then
 > $$g(x)=E[Y\mid X=x]=\int y\,f(y\mid x)\,dy$$
 
-The sign $\int$ adds up thin boards over all $y$. The number $f_X(x)$ is the density of $X$ alone, as in Chapter 7. For the roof $f(x,y)=3y/32$ one has $f_X(x)=3x^2/64$, then $f(y\mid x)=2y/x^2$ for $0<y<x$, and $g(x)=2x/3$. At $x=3.2$ and $y=3.2$ this is the height $0.625$ of the text. A joint density may be changed at single points without changing any chance, so a slice at one single $x$ is no safe thing by itself. With a roof that has no jumps inside the triangle, as here, the thin strips tell us which slice is meant. The sixth tale comes back to this.
+The sign $\int$ adds up thin boards over all $y$. The number $f_X(x)$ is the density of $X$ alone, as in Chapter 7. For the roof $f(x,y)=3y/32$ one has $f_X(x)=3x^2/64$, then $f(y\mid x)=2y/x^2$ for $0<y<x$, and $g(x)=2x/3$. At $x=3.2$ and $y=3.2$ this is the height $0.625$ of the text. One warning is needed. If somebody raises the roof only along the line $x=3.2$, no volume changes, and so no chance changes, but the slice there does. The chances alone do not settle a single slice. If the roof has no jumps inside the triangle, as here, the thin strips tell us which slice is meant. The sixth tale comes back to this.
 
 ## Alice's notebook
 
