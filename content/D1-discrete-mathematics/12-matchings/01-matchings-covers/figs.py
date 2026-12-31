@@ -62,7 +62,7 @@ def board(s, t, people, jobs, lines, x1, x2, y0, dy, pairs=(), guards=(), loose=
         else:
             s.add(f'<circle cx="{x}" cy="{y}" r="8" fill="#fff" stroke="{INK}" stroke-width="2"/>')
         away = 24 if name in guards else 18
-        s.text(x - away if x == x1 else x + away, y + 6, t['names'][name], at='end' if x == x1 else 'start', size=17, bold=name in loose)
+        s.text(x - away - 4 * (name in loose) if x == x1 else x + away, y + 6, t['names'][name], at='end' if x == x1 else 'start', size=17, bold=name in loose)
     return at
 
 
@@ -86,7 +86,7 @@ def oliver(t, num):
     s = Sheet(700, 290)
     at = board(s, t, PEOPLE, JOBS, LINES, 290, 520, 30, 57, OLIVER, loose=('gardener', 'sailor'))
     for p in ('gardener', 'sailor'):
-        s.ring(*at[p], 16, colour=ORANGE, width=2.5)
+        s.ring(*at[p], 13, colour=ORANGE, width=2.5)
     s.path('M168 196C146 200 146 262 168 266', stroke=INK, width=1.5)
     s.text(142, 236, t['stuck'], at='end', size=14)
     return s
