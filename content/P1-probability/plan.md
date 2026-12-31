@@ -78,7 +78,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 1.5 | A Little More Each Night | Mỗi đêm thêm một chút | The chance that the first head has come after one throw, after two, after three. The growing chances run to the chance of "at some time" |
 | 1.6 | A Weight on Each Thing | Mỗi thứ một quả cân | Bodmur has endlessly many keys, and each hangs with a weight. All weights alike does not work, and he is not surprised |
 | 1.7 | A Moment Has No Weight | Một khoảnh khắc không nặng gì | The kettle sings at some time between eight and nine. For each exact moment the chance is 0, and yet it sings |
-| 1.8 | The Room without a Weight | Căn phòng không cân được | A round corridor, and a set of points on it that no weight fits. It comes from a proof, and nobody can show it |
+| 1.8 | The Red Nails | Những cái đinh đỏ | A round corridor, and a set of points on it that no weight fits. It comes from a proof, and nobody can show it |
 
 ### Chapter 2: The Witness in the Fog | Nhân chứng trong sương
 
