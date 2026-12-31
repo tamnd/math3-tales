@@ -5,7 +5,7 @@ quote: "Ra vào xin khép cửa, khi nào nhà kho lại có cửa."
 by: "Mẩu giấy trên nhà kho của bác thợ sơn"
 ---
 
-Sáng thứ hai, bạn đứng trước nhà kho, tay cầm cây cọ sạch. Cửa vẫn chưa có, vì nó đã thành cây cầu nhỏ, nên từ ngoài nhìn vào thấy hết. Bác thợ sơn đã bắc một tấm ván lên hai cái thùng rỗng. Trên ván có tấm bản đồ tám đảo, một cuộn giấy gói hàng và một bát đậu khô ngâm nước từ tối hôm trước.
+Sáng thứ hai, bạn đứng trước nhà kho, tay cầm cây chổi sạch. Cửa vẫn chưa có, vì nó đã thành cây cầu nhỏ, nên từ ngoài nhìn vào thấy hết. Bác thợ sơn đã bắc một tấm ván lên hai cái thùng rỗng. Trên ván có tấm bản đồ tám đảo, một cuộn giấy gói hàng và một bát đậu khô ngâm nước từ tối hôm trước.
 
 "Đánh cược trước đã," bác nói. "Rồi đến giấy. Đậu để sau cùng, nó còn phải mềm."
 
@@ -57,7 +57,7 @@ Bây giờ hãy tô các mảnh. Hai mảnh có chung một đoạn đường th
 
 "Số mảnh lúc nào cũng hơn số chỗ cắt là hai," Oliver nói, "và hai thùng thì lúc nào cũng đủ." Cậu vẽ thêm sáu đường nữa, đường sau rối hơn đường trước, và lần nào cũng đúng. Alice thì muốn biết vì sao.
 
-Với số mảnh, quy tắc ở 13.5 là đủ. Coi các chỗ cắt là đảo và các đoạn đường nối chúng là cầu. Ở mỗi chỗ cắt có bốn đầu đoạn gặp nhau, mà mỗi đoạn có hai đầu. Vậy với $c$ chỗ cắt thì có $2c$ đoạn. Cứ đi theo đường vẽ là tới được mọi nơi, nên bản đồ liền một khối, và với $f$ mảnh ta có
+Với số mảnh, quy tắc ở 13.5 là đủ. Coi các chỗ cắt là đảo và các đoạn đường nối chúng là cầu. Ở mỗi chỗ cắt có bốn đầu đoạn gặp nhau, mà mỗi đoạn có hai đầu. Vậy với $c$ chỗ cắt thì có $2c$ đoạn. Cứ đi theo đường vẽ là tới được mọi nơi, nên bản đồ không có phần nào rời ra, và với $f$ mảnh ta có
 
 $$c-2c+f=2,\qquad\text{nên}\qquad f=c+2$$
 
@@ -112,13 +112,13 @@ Khối mười hai hạt cần bốn màu, và bốn màu thì làm được. V�
 ## Câu đố
 
 1. Bảy câu lạc bộ muốn họp ở phòng trong của quán cà phê. Chúng đứng thành một vòng, và mỗi câu lạc bộ có chung một thành viên với câu lạc bộ đứng trước và một thành viên với câu lạc bộ đứng sau. Không ai kịp dự hai cuộc họp trong một buổi tối. Cần mấy buổi tối, nếu phòng đủ rộng cho ba câu lạc bộ họp cùng lúc?
-2. Một đảo có chín cây cầu, dẫn sang chín đảo nhỏ không có cầu nào khác. Chặn trên $\Delta+1$ nói gì? Theo luật thùng trống đầu tiên, thứ tự tệ nhất mở mấy thùng?
+2. Một đảo có chín cây cầu, dẫn sang chín đảo nhỏ không có cầu nào khác. Chặn trên $\Delta+1$ nói gì? Theo luật lấy thùng đầu tiên còn dùng được, thứ tự tệ nhất mở mấy thùng?
 3. Một khu vườn lát $5$ hàng, mỗi hàng $5$ viên gạch vuông. Con ốc sên muốn đi qua mỗi viên đúng một lần, lần nào cũng bò qua một cạnh sang viên kế bên, và dừng ở viên nằm cạnh viên xuất phát để còn bò về nhà. Nó làm được không? Còn trong khu vườn $4$ hàng, mỗi hàng $5$ viên?
-4. Một bản đồ liền một khối có mười hai đảo, đảo nào cũng có đúng bốn cầu. Bác thợ sơn đã mua năm thùng để phòng xa. Bác có thể đem trả thùng nào trước khi bắt đầu?
-5. Một bản đồ liền một khối, không có cầu cắt nhau, đảo nào cũng có ba cầu. Mỗi vùng nước, kể cả biển, có bốn hoặc sáu cầu bao quanh. Có bao nhiêu vùng nước có bốn cầu? (Không ai cho bạn biết có mấy đảo.)
+4. Một bản đồ liền một mảnh có mười hai đảo, đảo nào cũng có đúng bốn cầu. Bác thợ sơn đã mua năm thùng để phòng xa. Bác có thể đem trả thùng nào trước khi bắt đầu?
+5. Một bản đồ liền một mảnh, không có cầu cắt nhau, đảo nào cũng có ba cầu. Mỗi vùng nước, kể cả biển, có bốn hoặc sáu cầu bao quanh. Có bao nhiêu vùng nước có bốn cầu? (Không ai cho bạn biết có mấy đảo.)
 6. Có tám đảo, mỗi đảo có cầu sang sáu đảo khác. Có vẽ được bản đồ này mà không có cầu nào cắt nhau không?
 7. Oliver vẽ năm đường thẳng chạy suốt tờ giấy, từ mép này sang mép kia, tùy ý. Các mảnh cần mấy màu, nếu hai mảnh có chung một đoạn đường phải khác màu?
-8. Mười đội chèo thuyền, đội nào cũng gặp mọi đội khác một lần, mỗi đội mỗi ngày nhiều nhất một cuộc. Cần mấy ngày? Hãy đặt chín cái chén lên đĩa, ấm trà là đội $10$ ở giữa, chén $1$ ở trên cùng. Ngày thứ nhất ai đấu với đội $4$?
+8. Mười đội chèo thuyền, đội nào cũng gặp mọi đội khác một lần, mỗi đội mỗi ngày nhiều nhất một cuộc. Cần mấy ngày? Hãy đặt chín cái chén lên đĩa, ấm trà là đội $10$ ở giữa, chén $1$ ở trên cùng. Ngày thứ nhất ai đua với đội $4$?
 9. "Có bảy đảo thì bác chẳng dám cuộc như thế," bác thợ sơn nói. "Với bản đồ không có vòng thì không." Bác nói có đúng không?
 
 ::: {.answers}
@@ -131,7 +131,7 @@ Khối mười hai hạt cần bốn màu, và bốn màu thì làm được. V�
 5. Sáu, lúc nào cũng thế. Gọi số đảo là $v$. Khi đó có $\frac{3v}2$ cầu và $2+\frac v2$ vùng nước. Với $a$ vùng nước bốn cầu và $b$ vùng nước sáu cầu, ta có $4a+6b=3v$ và $a+b=2+\frac v2$. Sáu lần đẳng thức thứ hai là $6a+6b=12+3v$. Trừ đi đẳng thức thứ nhất, còn lại $2a=12$. Với các đỉnh và các cạnh của hình lập phương thì $b$ bằng $0$.
 6. Không. Có $8\cdot6:2=24$ cầu, mà không cắt nhau thì nhiều nhất chỉ được $3\cdot8-6=18$.
 7. Hai. Vẽ từng đường một, và với mỗi đường mới, đổi hai màu cho nhau ở một phía của nó. Lý do giống hệt như với đường vẽ biết về nhà.
-8. Chín ngày, cho $45$ cuộc đua, mỗi ngày năm cuộc. Các chén chèo ngang qua đĩa là 2-9, 3-8, 4-7 và 5-6. Vậy đội $4$ đấu với đội $7$, còn ấm trà đấu với đội $1$.
+8. Chín ngày, cho $45$ cuộc đua, mỗi ngày năm cuộc. Các chén chèo ngang qua đĩa là 2-9, 3-8, 4-7 và 5-6. Vậy đội $4$ đua với đội $7$, còn ấm trà đua với đội $1$.
 9. Đúng. Hãy lần ngược từ hòn đảo mở thùng vàng. Nó có một hàng xóm đỏ, một hàng xóm trắng, một hàng xóm xanh. Đảo trắng trước đó đã có một hàng xóm đỏ. Đảo xanh đã có một hàng xóm đỏ và một hàng xóm trắng, mà đảo trắng này lại có một hàng xóm đỏ. Nếu hai trong số các đảo ấy là một thì bản đồ có vòng. Vậy đó là $1+1+2+4=8$ đảo khác nhau.
 
 *Vụ cược của bác thợ sơn.* Với vòng sáu đảo, chẳng hạn hãy đi theo thứ tự A, F, G, C, E, K. A và F thành đỏ, G và C thành trắng, còn E đứng giữa một đảo trắng và một đảo đỏ nên phải mở thùng xanh. Với tám đảo, hãy đi A, C, F, L, M, K, E, G. Bốn đảo đầu là các đảo cuối đường và đều thành đỏ. M và K mỗi đảo có một hàng xóm đỏ nên thành trắng. E có một hàng xóm đỏ và một hàng xóm trắng nên thành xanh. Còn G thấy đỏ ở A, trắng ở M và xanh ở E. Thế là nó mở thùng vàng, và cuộc thắng.
@@ -144,11 +144,11 @@ Khi trời tối, không còn nhìn rõ hạt đậu nữa, Alice chép cả ch�
 | Truyện | Câu hỏi | Điều gì quyết định | Nhớ cẩn thận |
 |---|---|---|---|
 | Các buổi thi | Ít nhất mấy buổi sáng? | Một lịch thi, và lý do vì sao ít hơn thì hỏng | Riêng lịch thi mới chứng minh được một nửa |
-| Thùng trống đầu tiên | Có khi nào bị kẹt không? | $\chi\le\Delta+1$, với mọi thứ tự | Thứ tự quyết định hóa đơn |
+| Thùng đầu tiên còn dùng được | Có khi nào bị kẹt không? | $\chi\le\Delta+1$, với mọi thứ tự | Thứ tự quyết định hóa đơn |
 | Đỏ và trắng | Hai màu có đủ không? | Đủ, nếu không có vòng lẻ | Không có tam giác thì vẫn chưa chắc |
 | Bớt được một màu | Có để thùng cuối lại cửa hàng được không? | Sơn từ xa về gần, $\chi\le\Delta$ | Vòng lẻ, và khi tất cả nối với nhau |
-| Đảo, cầu, vùng nước | Có mấy vùng nước? | $v-e+f=2$ | Đếm cả biển, và chỉ khi liền một khối |
-| Nhà và giếng | Có đủ chỗ cho chín lối đi không? | Cần $20$ mép, chỉ có $18$ | Chặn trên chỉ cấm chứ không hứa |
+| Đảo, cầu, vùng nước | Có mấy vùng nước? | $v-e+f=2$ | Đếm cả biển, và chỉ khi liền một mảnh |
+| Nhà và giếng | Có đủ chỗ cho chín lối đi không? | Cần $20$ bên, chỉ có $18$ | Chặn trên chỉ cấm chứ không hứa |
 | Năm thùng sơn | Năm thùng có đủ cho mọi bản đồ không? | Hòn đảo trong túi, và cái hàng rào | Bốn màu cũng đủ, điều ấy ta tạm tin |
 | Sơn những cây cầu | Các cuộc đua cần mấy ngày? | $\Delta$ hoặc $\Delta+1$, và cái đĩa bánh | Số đội lẻ thì cần thêm một ngày |
 

@@ -79,7 +79,7 @@ Bác lấy ngón tay cái dò lại cả mười đường, và thế là thứ 
 
 Alice tìm lý do ở chấm có nhiều đường nhất. Toán có đường nối với mọi môn khác, nên ai xếp lịch kiểu gì thì Toán cũng thi một mình một buổi. Còn lại hai buổi sáng cho năm môn kia. Năm môn trong hai buổi thì phải có một buổi từ ba môn trở lên.
 
-Mà năm môn này đứng thành một vòng: Lý, Hóa, Sinh, Sử, Vẽ, rồi trở về Lý, môn nào cũng nối với môn kế tiếp. Có chọn được ba môn trong vòng mà không môn nào đứng cạnh nhau không? Hãy đi dọc vòng, từ một chấm đã chọn đến chấm đã chọn tiếp theo. Ở giữa phải có ít nhất một chấm không chọn. Trên cả vòng, chuyện này xảy ra ba lần, nên cần ba chấm được chọn và ba chấm khác nữa, tất cả là sáu. Vòng chỉ có năm.
+Mà năm môn này đứng thành một vòng: Lý, Hóa, Sinh, Sử, Vẽ, rồi trở về Lý, môn nào cũng nối với môn kế tiếp. Có chọn được ba môn trong vòng mà không có hai môn nào đứng cạnh nhau không? Hãy đi dọc vòng, từ một chấm đã chọn đến chấm đã chọn tiếp theo. Ở giữa phải có ít nhất một chấm không chọn. Trên cả vòng, chuyện này xảy ra ba lần, nên cần ba chấm được chọn và ba chấm khác nữa, tất cả là sáu. Vòng chỉ có năm.
 
 ![Hình 5. Hai chấm trên vòng có thể tránh nhau. Thêm chấm thứ ba thì thế nào cũng có hai chấm cạnh nhau.](figs/05-vi.svg)
 

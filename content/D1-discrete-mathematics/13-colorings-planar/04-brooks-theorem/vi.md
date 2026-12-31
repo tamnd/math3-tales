@@ -1,7 +1,7 @@
 ---
 title: Bớt được một màu
 form: 2
-quote: "Thùng vàng này đi qua nhiều đảo hơn cả tôi. Chỉ tội chẳng ai cho nó ra khỏi nắp."
+quote: "Thùng vàng này đi qua nhiều đảo hơn cả tôi. Chỉ tội chưa ai mở nắp cho nó ra."
 by: "Bác thợ sơn, nói với cô bán hàng ở cửa hàng sơn"
 ---
 
