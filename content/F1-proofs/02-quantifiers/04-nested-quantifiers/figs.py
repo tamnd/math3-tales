@@ -9,7 +9,7 @@ STREET = runpy.run_path(str(Path(__file__).parents[1] / 'street.py'))
 door, key, planks = (STREET[k] for k in ('door', 'key', 'planks'))
 TEXT = {
     'en': dict(
-        tooth='tooth', each='For each door there is a key', one='There is a key for all doors', yes='true', no='false', mark='a mark in each column', full='no row is full', gap='gap',
+        tooth='tooth', each='For every door there is a key', one='There is a key for every door', yes='true', no='false', mark='a mark in each column', full='no row is full', gap='gap',
         first='first', second='second', alice='Alice names a door', oliver='Oliver picks a key', door='door', sees='he sees the door', blind='he does not know the door yet', she='she sees the key', open='opens', shut='does not open',
         above='for each x there is a y: x < y', below='there is a y for all x: x < y', caught='y < y is false',
         now='full row: E', all_='and so a mark in each column',
@@ -19,11 +19,11 @@ TEXT = {
         titles=['Five keys, A to E, with three teeth each. The heights are A 2-3-4, B 4-3-1, C 2-1-1, D 4-2-2 and E 2-3-1',
                 'The table of five keys and five doors twice. On the left one dot in each column is marked. On the right the gap in each row is marked, and no row is full',
                 'Two games in two lines. Above, Alice names door 11 and then Oliver lays down key B. Below, Oliver lays down key E and then Alice names door 11',
-                'Above, arrows from each number to the next one. Below, one number on the right with arrows from all others, and an arrow from itself to itself that is crossed out',
+                'Above, arrows from each number to the next one. Below, one number on the right with an arrow from the bracket over all others, and an arrow from itself to itself that is crossed out',
                 'The table after the change at door 11. The row of key E is full, and under each column there is a mark',
                 'Planks: read from the left at the bottom, then who chooses first, on top one key for all and each its own, with an arrow from the first to the second']),
     'vi': dict(
-        tooth='răng', each='Mỗi cửa có một chìa', one='Có một chìa cho mọi cửa', yes='đúng', no='sai', mark='cột nào cũng có dấu', full='không hàng nào đầy', gap='chỗ hở',
+        tooth='răng', each='Cửa nào cũng có một chiếc chìa mở được', one='Có một chiếc chìa cửa nào cũng mở được', yes='đúng', no='sai', mark='cột nào cũng có dấu', full='không hàng nào đầy', gap='chỗ hở',
         first='đi trước', second='đi sau', alice='Alice gọi tên cửa', oliver='Oliver chọn chìa', door='cửa', sees='cậu đã biết cửa', blind='cậu chưa biết cửa nào', she='cô đã thấy chìa', open='mở được', shut='không mở được',
         above='với mỗi x, tồn tại y: x < y', below='tồn tại y cho mọi x: x < y', caught='y < y là sai',
         now='hàng đầy: E', all_='vậy cột nào cũng có dấu',
@@ -33,7 +33,7 @@ TEXT = {
         titles=['Năm chiếc chìa từ A đến E, mỗi chiếc ba răng. Độ cao của A là 2-3-4, B là 4-3-1, C là 2-1-1, D là 4-2-2, E là 2-3-1',
                 'Bảng năm chìa và năm cửa, vẽ hai lần. Bên trái, mỗi cột có một dấu được khoanh. Bên phải, chỗ hở của từng hàng được đánh dấu, và không hàng nào đầy',
                 'Hai ván chơi trên hai dòng. Ở trên, Alice gọi cửa 11 rồi Oliver đặt chìa B. Ở dưới, Oliver đặt chìa E rồi Alice gọi cửa 11',
-                'Ở trên, mỗi số có mũi tên tới số kế tiếp. Ở dưới, một số ở bên phải nhận mũi tên từ mọi số khác, và mũi tên từ nó tới chính nó bị gạch chéo',
+                'Ở trên, mỗi số có mũi tên tới số kế tiếp. Ở dưới, một số ở bên phải nhận mũi tên từ dấu ngoặc phía trên mọi số khác, và mũi tên từ nó tới chính nó bị gạch chéo',
                 'Bảng sau khi sửa cửa 11. Hàng của chìa E đầy, và dưới mỗi cột có một dấu',
                 'Những tấm ván: đọc từ trái sang ở dưới cùng, rồi ai chọn trước, trên cùng là một chìa cho tất cả và mỗi cửa một chìa, có mũi tên từ tờ mạnh sang tờ yếu']),
 }
@@ -65,7 +65,7 @@ def grid(s, x0, y0, opened, unit=48, row=None, filled=BLUE):
 def two(t):
     s, opened = Sheet(700, 372), table(LOCKS)
     for x0, title in ((56, t['each']), (412, t['one'])):
-        s.text(x0 + 120, 26, title, bold=True, size=16)
+        s.text(x0 + 120, 26, title, bold=True, size=15)
         grid(s, x0, 66, opened)
     for c, r in enumerate((0, 0, 1, 1, 1)):                                    # the marks that the text reads off
         s.ring(56 + (c + .5) * 48, 66 + (r + .5) * 48, 19, colour=ORANGE, width=4, dash='')
@@ -124,8 +124,8 @@ def numbers(t):
         x = 60 + i * 84
         s.dot(x, 274, BLUE, 15)
         s.text(x, 279.5, i - 2 if i < 5 else '...', '#fff', bold=True, size=14)
-        s.path(f'M{x} 256Q{(x + 560) / 2} {190 + i * 9} 546 {262 - i}', stroke=GREY, width=1.8)
-    s.arrow(536, 258, 549, 264, GREY, 2)
+    s.path('M42 252v-12h456v12M270 240v-16h296', stroke=GREY, width=2.5)
+    s.arrow(566, 224, 566, 250, GREY, 2.5)
     s.dot(570, 274, ORANGE, 21)
     s.text(570, 280, 'y', '#fff', italic=True, bold=True, size=18)
     s.path('M584 258c26 -46 66 -6 14 12', stroke=ORANGE, width=3)
