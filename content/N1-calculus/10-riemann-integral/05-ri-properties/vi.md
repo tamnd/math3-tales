@@ -104,7 +104,7 @@ Nhưng đừng đưa con số $4973\frac13$ cho người cắt cỏ. Người �
 
 ![Hình 8. Ba cách cắt và ba lý do. Tất cả dẫn đến cùng một quy tắc: diện tích cộng lại thì khớp.](figs/08-vi.svg)
 
-Giáo sư lại ngồi trên khoảnh đất của mình. Phía sau là một mô đất, cao ở giữa, thấp dần về hai đầu, và ông muốn có ở đó một bãi cỏ phẳng để chơi lăn bóng gỗ. Không ai được chở đất đến, cũng không ai được chở đất đi. Bãi cỏ sẽ cao bao nhiêu, và trên mô đất có chỗ nào chẳng cần đụng đến xẻng không?
+Giáo sư lại ngồi trên khoảnh đất của mình. Bên kia đường, phía sau khu vườn, ông thấy một mô đất, cao ở giữa, thấp dần về hai đầu, và ông muốn có ở đó một bãi cỏ phẳng để chơi lăn bóng gỗ. Không ai được chở đất đến, cũng không ai được chở đất đi. Bãi cỏ sẽ cao bao nhiêu, và trên mô đất có chỗ nào chẳng cần đụng đến xẻng không?
 
 ## Bí mật toán học
 

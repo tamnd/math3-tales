@@ -104,7 +104,7 @@ But the number $4973\frac13$ must not be given to the man who mows. He has to mo
 
 ![Figure 8. Three ways to cut, and three reasons. All of them lead to the same rule: the areas add up.](figs/08-en.svg)
 
-The professor sat on his patch again. Behind it lies a bank of earth, high in the middle and flat at both ends, and he would like to have a level lawn there for playing bowls. Nobody is to bring earth, and nobody is to cart any away. How high will the lawn be, and is there a place on the bank where one need not dig at all?
+The professor sat on his patch again. Across the road, behind the garden, he saw a bank of earth, high in the middle and flat at both ends, and he would like to have a level lawn there for playing bowls. Nobody is to bring earth, and nobody is to cart any away. How high will the lawn be, and is there a place on the bank where one need not dig at all?
 
 ## The mathematical secret
 

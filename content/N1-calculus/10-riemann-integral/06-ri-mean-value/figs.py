@@ -12,12 +12,12 @@ EARTH, HILL = '#e6cfa6', '#c98f4e'
 TEXT = {
     'en': dict(titles=['The bank from the side, 60 metres long, with its heights every ten metres', 'The bank with a string at 4.5 decimetres', 'The bank with a level at 6 decimetres, a hill above it and two hollows below it',
                        'The two places where the level of 6 decimetres meets the edge of the bank', 'The meadow and the rectangle of 53 1/3 metres', 'A terrace of 3 and of 5 decimetres and the line at 4', 'The road of the tale: from the earth to the mean, and then a fork'],
-               long='metres from the left end', high='heights in decimetres', above='{} above', below='{} below, in all', nobody='nobody digs here', mean='mean depth', middle='halfway: 45', gate='metres from the gate', fill='fill', dig='dig', line='mean 4',
-               flow=[('The earth stays', 'none in, none out'), ('The mean', 'integral by length'), ('No jump', 'with both ends'), ('A jump', 'the terrace'), ('Some place', 'has the mean'), ('Perhaps no place', 'has the mean')], trust='two theorems on trust'),
-    'vi': dict(titles=['Mô đất nhìn từ bên cạnh, dài 60 mét, với chiều cao ở mỗi mười mét', 'Mô đất với sợi dây ở 4,5 đề-xi-mét', 'Mô đất với mặt phẳng ở 6 đề-xi-mét, một ngọn đồi ở trên và hai chỗ trũng ở dưới',
-                       'Hai chỗ mặt phẳng 6 đề-xi-mét gặp mép mô đất', 'Cánh đồng và hình chữ nhật sâu 53 1/3 mét', 'Khoảnh sân cao 3 và 5 đề-xi-mét, với đường kẻ ở 4', 'Đường đi của câu chuyện: từ đất đến giá trị trung bình, rồi rẽ hai ngả'],
-               long='số mét tính từ đầu bên trái', high='chiều cao tính bằng đề-xi-mét', above='trên dây {}', below='dưới dây {} cả thảy', nobody='ở đây không ai phải đào', mean='sâu trung bình', middle='chính giữa: 45', gate='số mét tính từ cổng', fill='đắp', dig='đào', line='trung bình 4',
-               flow=[('Đất giữ nguyên', 'không thêm, không bớt'), ('Giá trị trung bình', 'tích phân chia chiều dài'), ('Không có chỗ nhảy', 'kể cả hai đầu'), ('Có chỗ nhảy', 'khoảnh sân có bậc'), ('Có một chỗ', 'đạt trung bình'), ('Có khi không chỗ nào', 'đạt trung bình')], trust='tin hai định lý'),
+               long='metres from the left end', high='heights in decimetres', above='{} above', below='room below the string: {}', nobody='nobody digs here', mean='mean depth', middle='halfway: 45', gate='metres from the gate', fill='fill', dig='dig', line='mean 4',
+               flow=[('The earth stays', 'none in, none out'), ('The mean', 'integral : length'), ('No jump', 'with both ends'), ('A jump', 'the terrace'), ('Some place', 'has the mean'), ('Perhaps no place', 'has the mean')], trust='two theorems on trust'),
+    'vi': dict(titles=['Mô đất nhìn từ bên cạnh, dài 60 mét, với chiều cao ở mỗi mười mét', 'Mô đất với sợi dây ở 4,5 đề-xi-mét', 'Mô đất với mức san phẳng ở 6 đề-xi-mét, một ngọn đồi ở trên và hai chỗ trũng ở dưới',
+                       'Hai chỗ mức san phẳng 6 đề-xi-mét gặp mép mô đất', 'Cánh đồng và hình chữ nhật sâu 53 1/3 mét', 'Khoảnh sân cao 3 và 5 đề-xi-mét, với đường kẻ ở 4', 'Đường đi của câu chuyện: từ đất đến giá trị trung bình, rồi rẽ hai ngả'],
+               long='số mét tính từ đầu bên trái', high='chiều cao tính bằng đề-xi-mét', above='trên dây {}', below='chỗ trống dưới dây: {}', nobody='ở đây không ai phải đào', mean='sâu trung bình', middle='chính giữa: 45', gate='số mét tính từ cổng', fill='đắp', dig='đào', line='trung bình 4',
+               flow=[('Đất giữ nguyên', 'không thêm, không bớt'), ('Giá trị trung bình', 'tích phân chia cho chiều dài'), ('Không có chỗ nhảy', 'kể cả hai đầu'), ('Có chỗ nhảy', 'khoảnh sân có bậc'), ('Có một chỗ', 'đạt trung bình'), ('Có khi không chỗ nào', 'đạt trung bình')], trust='tin hai định lý'),
 }
 
 
@@ -51,9 +51,9 @@ def level(s, h, words, t, num, lang):
     s.line(*m.at(-1, h), *m.at(61, h), INK, 3)
     s.text(m.at(61.5, 0)[0], m.at(0, h)[1] + 5, num(h), at='start', bold=True)
     s.text(342, m.at(0, (h + 9) / 2)[1] + 8, t['above'].format(num(words[0])), bold=True)
-    s.text(342, 214, t['below'].format(num(words[1])), DARK, bold=True)
-    s.arrow(240, 208, m.at(4, 0)[0] + 2, m.at(0, h)[1] + 24, DARK, 1.5)
-    s.arrow(444, 208, m.at(56, 0)[0] - 2, m.at(0, h)[1] + 24, DARK, 1.5)
+    s.text(342, 34, t['below'].format(num(words[1])), DARK, bold=True)
+    s.arrow(222, 38, m.at(2, 0)[0], m.at(0, h)[1] + 26, DARK, 1.5)
+    s.arrow(462, 38, m.at(58, 0)[0], m.at(0, h)[1] + 26, DARK, 1.5)
     s.text(342, 288, t['long'], size=15)
 
 
