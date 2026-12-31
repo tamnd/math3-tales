@@ -16,9 +16,9 @@ The baker and the lamplighter have been measured. Now you may make up a witness 
 ::: {.play #another-witness}
 ![](figs/01-en.svg)
 
-**Of ten blue cabs, how many may he call yellow at most, so that his word "yellow" makes a yellow cab at least one half likely?** Say a number first. Then set the witness and let him be counted.
+**Of ten blue cabs, how many may he call yellow at most, so that his word "yellow" makes a yellow cab at least one half likely?** Say a number first. Then check it, with the sliders on the screen or with a table on paper.
 
-On paper it goes like this. Make a table with a column for yellow and one for blue. In the first line write how many cabs there are, in the second how often each kind makes him say yellow. Multiply down the columns. The left product divided by the sum of both is the answer. Try it with your number, and then with one more and one less.
+On paper it goes like this. Make a table for your witness with a column for yellow and one for blue. In the first line write how many cabs there are, in the second how often each kind makes him say yellow. Multiply down the columns. The left product divided by the sum of both is the answer. Try it with your number, and then with one more and one less.
 :::
 
 Then measure two more. The first never misses a yellow cab, but calls two of ten blue ones yellow. The second misses every second yellow cab, but never calls a blue one yellow. Which of the two would you rather believe when he calls "yellow"?
@@ -37,21 +37,21 @@ When both rows of strokes are finished, compare them with the answers behind the
 
 Take a sheet of paper and write down a row of $50$ throws of a coin, H and T, without throwing. It should look as real as possible. Then throw a real coin $50$ times and write this row under it. Give both to somebody who has not watched. Can he say which one is real?
 
-Here are two such rows. One was invented, and the other was thrown by a computer with a fixed start.
+Here are two such rows. One was invented, and the other was thrown by a computer.
 
-![Figure 1. Two rows of 50 throws. Which one is invented?](figs/02-en.svg)
+![Figure 1. Two rows of 50 throws, each written in two lines. The second line goes on where the first one stops. Which row is invented?](figs/02-en.svg)
 
-If you find no trick, look at your own invented row and at the one that you have thrown. What does the coin dare to do that you did not dare? This answer stands behind the puzzles too.
+If you find no trick, look at your own invented row and at the one that you have thrown. In which of the two does one side come more often without a break? This answer stands behind the puzzles too.
 
 ## Puzzles
 
 The first ones are for the garden chair. For the last ones better sit at the table.
 
 1. In a drawer lie two coins. One is good, the other has a head on both sides. You take one without looking and throw it. It shows a head. With what chance is it the false one? And if it shows a head a second time?
-2. Two dice are thrown under a cup. The clerk looks and says truthfully: "At least one shows a six." With what chance are both sixes? What if he looks only at the red die and says: "The red one shows a six"?
+2. Two dice are thrown under a cup. Only the clerk can look, and he always tells the truth. You ask: "Is there a six?" He says yes. With what chance are both sixes? And what if you ask: "Does the red one show a six?", and he says yes?
 3. Two dice are thrown. $A$ is "the first number is even". Is $A$ independent of "the sum is $7$"? And of "the sum is $6$"?
 4. How often must one throw a die so that at least one six comes with a chance of at least $0.9$?
-5. The baker and the postwoman both have seen the same cab, and both say "yellow". Of ten yellow cabs the baker calls eight yellow and the postwoman seven. Of ten blue ones he calls two yellow and she one. Of $100$ cabs $10$ are yellow. With what chance was it yellow? What must one assume?
+5. On another evening in the fog the baker and the postwoman both have seen the same cab, and both say "yellow". Of ten yellow cabs the baker calls eight yellow and the postwoman seven. Of ten blue ones he calls two yellow and she one. Of $100$ cabs $10$ are yellow. With what chance was it yellow? What must one assume?
 6. Alice and Oliver throw one die in turn, Alice first. Whoever has a six first need not wash up. With what chance is it Alice? Hint: what is the situation if both have failed once?
 7. On evening $n$ the hotel lets somebody throw $n$ dice at once. He wins if all of them show a six. Do the wins stop some time? With what chance at most does one still come after the second evening?
 8. Bodmur is tired of throwing coins. He knows where the breakfast is and always opens an empty door that the guest has not chosen. But if he has a choice, he now always takes door $3$. You point at door $1$. What is changing worth if he opens door $3$? If he opens door $2$? And over all mornings together?
@@ -65,11 +65,11 @@ The first ones are for the garden chair. For the last ones better sit at the tab
 | Blue cabs called yellow | 0 | 9 | 18 | 27 | 45 |
 | Yellow, given his word | 1 | **1/2** | 1/3 | 1/4 | 1/6 |
 
-One single mistake in ten is all that he may make. The witness who never misses a yellow cab, but calls two of ten blue ones yellow, gets only to $\frac{10}{28}\approx0.36$. The one who misses every second yellow cab, but never calls a blue one yellow, can be believed every time that he calls "yellow". With rare things it does not matter so much how many of them a witness recognizes. It matters how seldom he sees one where there is none.
+One single mistake in ten is all that he may make. The witness who never misses a yellow cab, but calls two of ten blue ones yellow, gets only to $\frac{10}{28}\approx0.36$. The one who misses every second yellow cab, but never calls a blue one yellow, can be believed every time that he calls "yellow". In this town there are nine blue cabs for each yellow one. So a mistake about the blue ones weighs nine times as much as the same mistake about the yellow ones.
 
 If $30$ cabs of $100$ are yellow, your witness may be mistaken about three blue ones of ten, because $27$ stands against $21$. With four it is $27$ against $28$, and he falls just below the half.
 
-**The three cups.** The first host leaves the raisin under your cup in $10$ rounds of $30$, and in the other $20$ changing wins. The second host lifts the raisin itself in half of these $20$ rounds.
+**The three cups.** The first host leaves the raisin under your cup in $10$ rounds of $30$, and in the other $20$ changing wins. The second host lifts the raisin itself in half of these $20$ rounds. They do not count. So $20$ rounds count, and you win $10$ of them, one half.
 
 ![Figure 2. Thirty rounds with each host, shared out as the chances say.](figs/03-en.svg)
 
@@ -81,23 +81,23 @@ If $30$ cabs of $100$ are yellow, your witness may be mistaken about three blue 
 
 Your strokes will not come out exactly like that. With the host who knows, exactly $20$ wins of $30$ come only about once in seven times, but between $15$ and $25$ wins come with the chance $0.97$. If you have $8$, check whether the host has kept the rules.
 
-**The invented row.** The trick is to look for the longest stretch of equal sides. In the upper row it has the length $3$, in the lower one $5$. The upper one is invented. Whoever invents a row soon feels that now the other side is due, but the coin feels nothing of the kind.
+**The invented row.** The trick is to look for the longest stretch of equal sides. In the upper row it has the length $3$, in the lower one $5$. The upper one is invented. Whoever invents a row soon feels that now the other side is due. The coin does not remember what has come.
 
 | Somewhere in 50 throws there are | at least 4 equal ones | at least 5 | at least 6 |
 |---|---:|---:|---:|
 | Chance with a good coin | 0.98 | 0.82 | 0.54 |
 
-These three numbers were counted by a computer, by going through all rows of $50$ throws in groups. So a row without four equal ones in succession is itself the suspicious thing. It is no proof, for it happens to a real coin too, about twice in a hundred rows.
+A computer has counted, for rows of $1$, $2$, $3$ and up to $50$ throws, how many have no such stretch. The table shows what is left for $50$. So a row without four equal ones in succession is itself the suspicious thing. It is no proof, for it happens to a real coin too, about twice in a hundred rows.
 
 **The puzzles.**
 
 1. The good coin has the weight $\frac12\cdot\frac12=\frac14$, the false one $\frac12\cdot1=\frac12$. So it is $\frac{1/2}{3/4}=\frac23$. After two heads the good one has only $\frac12\cdot\frac14=\frac18$, and it is $\frac{1/2}{5/8}=\frac45$.
-2. Of $36$ cases $11$ have at least one six, and one of them has two, so it is $\frac1{11}$. If he looks only at the red die, $6$ cases are left, and it is $\frac16$. It is the family with two children again.
+2. Of $36$ cases $11$ have at least one six, and one of them has two, so it is $\frac1{11}$. If you ask only about the red die, $6$ cases are left, and it is $\frac16$. It is the family with two children again.
 3. Of the sum $7$, yes: both together happen in $3$ of $36$ cases, and $\frac12\cdot\frac16=\frac1{12}$ is the same. Of the sum $6$, no: $(2,4)$ and $(4,2)$ are $2$ of $36$ cases, but $\frac12\cdot\frac5{36}$ would be $\frac{2.5}{36}$.
 4. Count the losers. $\left(\frac56\right)^{12}\approx0.112$ is still too much, and $\left(\frac56\right)^{13}\approx0.093$ is enough. So $13$ times.
 5. Yellow: $10\cdot0.8\cdot0.7=5.6$. Blue: $90\cdot0.2\cdot0.1=1.8$. So it is $\frac{5.6}{7.4}=\frac{28}{37}\approx0.76$. Two weak witnesses together are worth much more than one. But for the multiplication one must assume that among yellow cabs, and also among blue ones, what the one says does not depend on what the other says. If the postwoman has only repeated what the baker called, her word adds nothing.
-6. Let the chance be $x$. Alice succeeds at once with $\frac16$. With $\frac56\cdot\frac56=\frac{25}{36}$ both fail, and then everything is as at the beginning. So $x=\frac16+\frac{25}{36}x$, and $x=\frac6{11}$.
-7. The chances are $\frac16,\frac1{36},\frac1{216}$ and so on, with the finite sum $\frac15$. By the first lemma there are almost surely only finitely many wins. After the second evening it is at most $\frac1{216}+\frac1{1296}+\cdots=\frac1{180}$.
+6. Let the chance be $x$. Alice succeeds at once with $\frac16$. With $\frac56\cdot\frac56=\frac{25}{36}$ both fail. Then it is her turn again, and from there she has the chance $x$ once more. So her second way of winning has the chance $\frac{25}{36}x$. Together $x=\frac16+\frac{25}{36}x$, and so $x=\frac6{11}$.
+7. The chances are $\frac16,\frac1{36},\frac1{216}$ and so on, and each is a sixth of the one before. Call their sum $s$. Without its first number the sum is $\frac s6$, so $s=\frac16+\frac s6$, and $s=\frac15$. It is finite. By the first lemma there are almost surely only finitely many wins. After the second evening the chance of a win is at most $r=\frac1{216}+\frac1{1296}+\cdots$, and in the same way $r=\frac1{216}+\frac r6$ gives $r=\frac1{180}$.
 8. Take $300$ mornings. Behind door $1$ and behind door $2$ there are $100$ each, and in both cases he now opens door $3$. So changing is worth only $\frac12$ if door $3$ opens. He opens door $2$ only if the breakfast is behind door $3$, and then changing wins for certain. Together changing wins on $100+100$ of $300$ mornings, so again $\frac23$. The coin was part of the model.
 :::
 
@@ -116,27 +116,27 @@ These three numbers were counted by a computer, by going through all rows of $50
 **While the Judge Is Away**
 
 | Before you ask him what he saw,
-|     Go out and count the cabs.
-| A rare one needs a careful eye,
-|     Not one that sees and grabs.
+|     Count all the cabs in town.
+| If yellow ones are rare, be slow
+|     To write his "yellow" down.
 |
 | Then draw a branch for every case
 |     And write its chance along.
 | The ends that fit are all you keep,
 |     The word may still be wrong.
 |
-| And if two people cannot meet,
-|     Each certain and each clever,
-| Ask what the man behind the door
-|     Does sometimes, and does ever.
+| And when two people disagree,
+|     Go over it again:
+| What does the host do every time,
+|     And what just now and then?
 :::
 
 ## The next door
 
-In the evening Alice and Oliver went down to the harbour, where the ferry lands. The ferryman had a queue in front of him, and in his hand a roll of tickets. Oliver told him about the coin that falls three times, about its eight rows and what each of them looks like. The ferryman was not interested. "How many heads?" he asked. "I need the number of seats."
+In the evening Alice and Oliver went down to the harbour, where the ferry lands. The ferryman had a queue in front of him, and in his hand a roll of tickets. Oliver told him about the coin that falls three times, about its eight rows and what each of them looks like. "Three people want to cross at noon tomorrow," said the ferryman. "Each of them comes or stays at home, like your heads and tails. So how many heads? I need the number of seats."
 
 So Oliver sorted the eight rows by their number of heads. One row has none, three rows have one, three have two, and one has three. Eight stories became four numbers, with the chances $\frac18,\frac38,\frac38,\frac18$.
 
 ![Figure 3. Eight rows become four numbers. What the row looked like can no longer be read off.](figs/04-en.svg)
 
-If the ferryman hears "two", he does not know which throw was the tail. The clerk would have despaired of it. The judge asks who and why. The ferryman asks only how many. What is lost, and what gets easier?
+If the ferryman hears "two", he does not know who has stayed at home. The judge asks who and why. The ferryman asks only how many. What is lost, and what gets easier?

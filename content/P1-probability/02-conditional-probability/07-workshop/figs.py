@@ -12,10 +12,10 @@ TEXT = {
         titles=['A rectangle for 100 cabs, a narrow yellow part and a wide blue part. In the blue part there is a question mark', 'Two rows of 50 coins each, written in two lines of 25',
                 'Two strips of 30 rounds. With the host who knows it: 20 and 10. With the other: 10, 10, and 10 rounds that do not count', 'Eight rows of three throws, sorted under the numbers 0, 1, 2 and 3 of heads, with the chances 1/8, 3/8, 3/8 and 1/8']),
     'vi': dict(
-        yellow='10 xe vàng', blue='90 xe xanh', nine='mười xe gọi đúng chín', ask='còn ở đây, mười xe gọi nhầm mấy?', half='một nửa', called='khả năng xe vàng khi nghe nói "vàng":',
-        hosts=['Chủ nhà biết chỗ', 'Chủ nhà không biết'], win='đổi thì được', lose='đổi thì mất', seen='hạt nho lộ ra', h='N', t='S', upper='dãy trên', lower='dãy dưới', key='N: ngửa, S: sấp', heads='{} lần ngửa', head='1 lần ngửa',
+        yellow='10 xe vàng', blue='90 xe xanh', nine='mười xe, người ấy gọi đúng chín', ask='còn ở đây, mười xe gọi nhầm mấy?', half='một nửa', called='khả năng xe vàng khi nghe nói "vàng":',
+        hosts=['Người dẫn trò biết chỗ', 'Người dẫn trò không biết'], win='đổi thì được', lose='đổi thì hỏng', seen='hạt nho lộ ra', h='N', t='S', upper='dãy trên', lower='dãy dưới', key='N: ngửa, S: sấp', heads='{} lần ngửa', head='1 lần ngửa',
         titles=['Một hình chữ nhật cho 100 chiếc taxi, phần vàng hẹp và phần xanh rộng. Trong phần xanh có một dấu hỏi', 'Hai dãy, mỗi dãy 50 đồng xu, viết thành hai dòng 25 đồng',
-                'Hai dải, mỗi dải 30 lượt. Với chủ nhà biết chỗ: 20 và 10. Với người kia: 10, 10 và 10 lượt không tính', 'Tám dãy của ba lần tung, xếp dưới các số lần ngửa 0, 1, 2 và 3, với các xác suất 1/8, 3/8, 3/8 và 1/8']),
+                'Hai dải, mỗi dải 30 lượt. Với người dẫn trò biết chỗ: 20 và 10. Với người kia: 10, 10 và 10 lượt không tính', 'Tám dãy của ba lần tung, xếp dưới các số lần ngửa 0, 1, 2 và 3, với các xác suất 1/8, 3/8, 3/8 và 1/8']),
 }
 
 
