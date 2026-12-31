@@ -1,212 +1,184 @@
 ---
-title: One for Its Own, Nought for the Rest
+title: The Gauge Next Door
+form: 2
+quote: "If the neighbour changes his furniture, kindly do not complain to me."
+by: "Small plate under a gauge"
 ---
 
-::: sofar
-**The story so far.** The four hundred gauges of the Dark Works have labels, all but one. A gauge is fair to sums, and so one try for each dial is enough to know it. On Friday at noon the inspector comes. But now it is Wednesday evening, and there is oil on the floor, and it is on its way to the stairs.
+"Two," said the meter reader. "Minus one."
+
+He had read two small gauges that hang to the right of gauge 19, and he was already writing. Alice looked at the machine. Since the morning two long rods were bolted over the handles, so that one can work both handles from the gallery. One pull on rod 1 moves the left handle two notches forward and the right handle one notch. One pull on rod 2 moves each handle one notch. In the night somebody had played with the rods, and now the left handle stood at 3 and the right one at 1.
+
+"Three and one," said Oliver. "Not two and minus one. He must have read the wrong gauges."
+
+"Two pulls on the first rod," said the meter reader without turning round. "Then the second one, pushed back once."
+
+They put the handles to rest and tried it. The handles went to 3 and 1. So the two gauges had seen what nobody had seen: which rod was pulled, and how often. How can a gauge look at two handles and count the pulls of one rod?
+
+## Two rods instead of two handles
+
+Call the pushes of the rods $b_1=(2,1)$ and $b_2=(1,1)$. Neither is a multiple of the other, so each push of the machine can be made from the two rods in exactly one way. Together they are a **basis**, and the amounts are the coordinates of the push with respect to this basis. For the push in the night the amounts are 2 and $-1$:
+
+$$2\,(2,1)-1\,(1,1)=(4-1,\ 2-1)=(3,1)$$
+
+![Figure 1. Two rods over two handles. The numbers say how many notches one pull moves each handle.](figs/01-en.svg)
+
+![Figure 2. The handles stand at (3, 1). The way there is twice rod 1 and then rod 2 once backwards.](figs/02-en.svg)
+
+Oliver could find the amounts too. He called them $a$ and $b$ and solved $2a+b=3$ and $a+b=1$. The second equation taken away from the first gave $a=2$, and then $b=-1$. "But I must begin again for each new push," he said. "And he only looks up."
+
+It is time to look at what is written under the two gauges. The first one shows $x-y$. The second one shows $-x+2y$.
+
+| Gauge | One pull on rod 1, $(2,1)$ | One pull on rod 2, $(1,1)$ | The handles at $(3,1)$ |
+|---|---:|---:|---:|
+| $x$ | 2 | 1 | 3 |
+| $y$ | 1 | 1 | 1 |
+| $x-y$ | **1** | **0** | 2 |
+| $-x+2y$ | **0** | **1** | $-1$ |
+
+Look at the fat numbers. The gauge $x-y$ shows 1 for its own rod and 0 for the other. And a gauge is fair to sums. For $a$ pulls on rod 1 and $b$ pulls on rod 2 it must show $a\cdot1+b\cdot0$, and this is $a$. It counts the pulls of rod 1 and is deaf to rod 2. Its neighbour does the same the other way round.
+
+Two such gauges are called the **dual basis** of $b_1,b_2$. One writes $\varphi_1$ and $\varphi_2$ for them, and all their good behaviour stands in one line:
+
+$$\varphi_i(b_j)=\begin{cases}1&\text{if }i=j\\0&\text{if }i\neq j\end{cases}$$
+
+The right side has a short name, $\delta_{ij}$, the Kronecker delta. So $\varphi_1(v)$ and $\varphi_2(v)$ are the coordinates of $v$. We have used coordinates since our first arrows, and all the time each of them was a gauge.
+
+## How to build one
+
+The gauge for rod 1 has the form $px+qy$. It must show 1 for $(2,1)$ and 0 for $(1,1)$. These are two wishes, $2p+q=1$ and $p+q=0$, and they give $p=1$, $q=-1$. For rod 2 the wishes are $2p+q=0$ and $p+q=1$, and they give $p=-1$, $q=2$. One has to solve this only once. After that the gauges answer for each push.
+
+The pictures of the two gauges show the same thing without a calculation.
+
+![Figure 3. Left: the lines of gauge 1 run along rod 2, and rod 1 ends on line 1. Right: the lines of gauge 2 run along rod 1, and rod 2 ends on line 1.](figs/03-en.svg)
+
+Gauge 1 must not see rod 2, so its line 0 runs along rod 2. That gives the direction of all its lines. It must show 1 for rod 1, so line 1 goes through the tip of rod 1, and that gives the distance. Then no freedom is left.
+
+If the rods are the columns of a matrix and the gauges are the rows of another, all four conditions become one product:
+
+$$\begin{pmatrix}1&-1\\-1&2\end{pmatrix}\begin{pmatrix}2&1\\1&1\end{pmatrix}=\begin{pmatrix}1&0\\0&1\end{pmatrix}$$
+
+![Figure 4. Each row is a gauge, each column is a rod, and each number on the right is one reading.](figs/04-en.svg)
+
+You know such a pair of matrices: each is the inverse of the other. The inverse matrix is not only a tool for solving equations. Its rows are the gauges of the dual basis. And when there is no inverse, there are no such gauges. A second rod with the push $(4,2)$ would be only a stronger rod 1. Nobody could tell one pull on it from two pulls on rod 1.
+
+## Rod 2 has been borrowed
+
+After the tea break rod 2 was gone. The boilerman had taken it to stir his soup. In its place he had bolted a shorter rod from the store, which moves only the right handle, by one notch: $(0,1)$. Rod 1 was in its place, and gauge 1 had not been touched by anyone.
+
+Alice wanted to know whether this mattered. She asked how often one has to pull rod 1 now to bring the handles from rest to $(3,1)$.
+
+"Twice," said Oliver. "At $(3,1)$ gauge 1 shows 2, and gauge 1 looks after rod 1."
+
+He pulled rod 1 twice. The handles went to $(4,2)$, and with the new rod 2 only the right one can be changed. The left handle stayed at 4, one notch too far. The boilerman's rod had made an honest gauge wrong. With the new pair the true amounts are
+
+$$(3,1)=\tfrac32\,(2,1)-\tfrac12\,(0,1)$$
+
+How can gauge 1 be wrong, when only its neighbour was changed? Look at its two duties again. It must show 1 for rod 1, and it still does. But it must also show 0 for rod 2, and for the new rod $(0,1)$ it shows $-1$. The gauge for rod 1 belongs to the whole basis. Half of its work is to be deaf to all the *other* rods. The right gauges for the new pair are $\frac12x$ and $y-\frac12x$.
+
+| Gauge | rod 1, $(2,1)$ | old rod 2, $(1,1)$ | new rod 2, $(0,1)$ | at $(3,1)$ |
+|---|---:|---:|---:|---:|
+| old gauge 1, $x-y$ | 1 | 0 | $-1$ | 2 |
+| new gauge 1, $\frac12x$ | 1 | $\frac12$ | 0 | $\frac32$ |
+| new gauge 2, $y-\frac12x$ | 0 | $\frac12$ | 1 | $-\frac12$ |
+
+![Figure 5. Rod 1 is the same in both pictures. Its gauge is not, because its lines must run along the other rod.](figs/05-en.svg)
+
+That is why the small plate is there. A single push does not have "its" gauge. Only a whole basis has a dual basis.
+
+::: {.verse}
+**The Neighbour**
+
+| I count the pulls of my own rod,
+| And for the other I am blind.
+| So if you change him, please don't nod
+| And say that I have changed my mind.
+|
+| My dial is clean, my hand is true,
+| I stand exactly where I stood.
+| The furniture next door is new,
+| And that is why I am no good.
 :::
 
-"The pump has to stand on nought," said Dunmirra. "Then it's quiet. As long as it doesn't stand on nought, it pumps."
+## All gauges from two
 
-It stood on three and one. Oliver put his finger to the left dial, to push it back, and the dial did not move. In the morning a brake had been on it, and with the brake on one can turn a dial with one finger. Now the pump was running. When it runs, only the levers move the dials.
+The meter reader has forty gauges for these two handles. Are the two from next door enough to make the other thirty-eight? Take gauge 19 and the old rods. It shows 4 for $(2,1)$ and 3 for $(1,1)$. Then it must be four times the first and three times the second:
 
-There were two of them, one with a red knob and one with a green knob. Oliver pushed the red one away from him. The dials went to one and nought. "Nearly," he said. He pushed the green one. Now they stood on nought and on minus one.
+$$4(x-y)+3(-x+2y)=x+2y$$
 
-"It's sucking," said Alice. The pump drank a bit of oil off the floor, and that was decent of it, but it was not what they wanted.
+It works, and it works for each gauge $\psi$. The mixture $\psi(b_1)\varphi_1+\psi(b_2)\varphi_2$ shows the same as $\psi$ for both rods, and all other pushes are made of the rods. So the dual basis makes the whole dual space. None of its members is superfluous: if some mixture $c\varphi_1+d\varphi_2$ is the nailed gauge, then it shows 0 for rod 1, but there it shows $c$, and for rod 2 it shows $d$. Both are 0. So the dual basis is really a basis of $V^{*}$.
 
-So he pulled the green one back, and then the red one. The dials stood on three and one. A puddle lay round his shoes, and it had an edge that crept.
+With $n$ rods the same words give $n$ gauges. A space of finite dimension and its dual space have the same dimension.
 
-"That's where I started," said Oliver.
+Is it always so? Think of the endless shelf of Chapter 1, where the recipes $1,t,t^2,\dots$ are a basis for all polynomials. For each power there is a gauge that shows its coefficient, and these gauges are independent. But look at the gauge $\sigma$ (say "sigma") that shows the value at $t=1$. This value is the sum of *all* coefficients. A mixture may use only finitely many coefficient gauges. If the last one is that of $t^{100}$, the mixture shows 0 for $t^{101}$. But $\sigma$ shows 1 there. So $\sigma$ is no mixture of coefficient gauges. On an endless shelf the coordinates are still gauges, but they do not make all the gauges.
 
-"Both of them turn both dials," said Alice. "Whatever you do for the left one, you do to the right one as well."
+![Figure 6. A mixture looks at finitely many coefficients and misses each later power. The value at 1 looks at all of them.](figs/06-en.svg)
 
-"My father did it in three moves," said Dunmirra. "Always. And he never looked at the dials."
+## Two dyes in one glass
 
-"At what, then?" asked Oliver.
+A laboratory has the same question every day. In a glass there are two dyes, and nobody can pick them apart. One sends light through the glass and measures how much of it is kept. Suppose that in a thin solution each gram of the first dye keeps 2 units of the blue light and 1 of the red, and each gram of the second keeps 1 of each. Together the glass keeps 8 of the blue and 5 of the red. How much is there of each dye?
 
-She shut her eyes and tried to remember. "He used to wait for Isolka," she said.
+Our two gauges answer at once: $8-5=3$ grams of the first and $-8+2\cdot5=2$ grams of the second. Check it: $3\cdot2+2\cdot1=8$ and $3\cdot1+2\cdot1=5$. Real instruments work with such rows. But remember the soup. If one of the dyes is replaced, *all* the rows must be calculated again.
 
-## What Isolka calls
+## The road so far
 
-Isolka was on her ladder again. When something ran out, she read the gauges aloud, because that calmed her.
+![Figure 7. From two rods to a basis of the dual space.](figs/07-en.svg)
 
-"Number 7, five," she read. "Red rim, two. Green rim, minus one."
+The boilerman brought the old rod back in the evening. It smelled of onions, but its push was $(1,1)$ again, and gauge 1 was right again without having moved.
 
-![Figure 1. Wednesday evening. The dials stand on three and one, and the oil is on its way.](figs/1-oil.svg)
+::: {.verse}
+**Inventory**
 
-Oliver pushed the red lever. "Number 7, one," read Isolka. "Red rim, one. Green rim, minus one."
-
-"Wait," said Oliver. He pulled the red lever back again, and it was as before. Then he pulled the green lever, and she read: "Red rim, two. Green rim, nought."
-
-He stood there with the oil up to his laces and looked as if he heard music.
-
-"When I pull the red one, the red one goes up by one, and the green one doesn't even notice," he said. "When I pull the green one, it's the other way round. They don't show the dials at all. They show *me*. They count how often somebody has pulled." He turned round to Isolka. "What did it say before I did all this? Two, and minus one?"
-
-"Two and minus one."
-
-"Then somebody has pulled the red lever twice and pushed the green one back once. That makes three and one." He worked it out on his fingers to be sure. The red lever turned the left dial by two and the right one by one. The green lever turned both by one. Twice red is four and two. Take away one green, and there it was.
-
-The green one he had already put right. So he pushed the red one away twice. The dials went to two and one, and then they stood on nought and nought, and the pump gave a sigh and was quiet.
-
-"Three moves," said Dunmirra.
-
-"That's what the minus is for," said Alice. She had the red label in her hand, *1, −1*. "Left take away right. The green lever turns both by the same amount, and so this comes to nothing. They built it so that it doesn't see the green one."
-
-![Figure 2. Each dot is a setting. Left: twice red and one green back lead to three and one. The thin lines are those of the red gauge, and they run along the green arrow. Right: the lines of the green gauge run along the red arrow.](figs/2-levers.svg)
-
-Then they all wiped, and that took longer than three moves.
-
-## A lighter lever
-
-"It has to run once more tonight," said Dunmirra towards ten o'clock. "At midnight, for an hour. Otherwise Number Eight gets stiff. Red two, green one." And she looked at the green lever as one looks at a relative.
-
-The red one went like butter. The green one had always been stiff. Isolka had to hang on it with her whole weight, and she had not much of that.
-
-Oliver could not stand it when a machine was unkind. He had two hours, a lamp and a spanner. The green lever turned two little gears, one for the left dial and one for the right dial, and the one on the left had a bent tooth. He took it out. Now the lever turned only the right dial, by one, and one could move it with two fingers.
-
-"You've changed something," said Alice.
-
-"Only the green lever," said Oliver. "And only for the better. I haven't touched the red one."
-
-At midnight he stood at the pump. Isolka stood on the ladder, and Dunmirra held the lamp.
-
-He pulled red twice. "Red rim, two," read Isolka. "Green rim, nought."
-
-He pulled green once, with two fingers. He looked round to see whether everybody had seen it.
-
-"Red rim, *one*," read Isolka.
-
-"One? But I've pulled it twice."
-
-"One," said Isolka. "And green rim, two."
-
-"But I've pulled *that* only once!"
-
-What do the two gauges need, so that they count again as they should? Must one change only the green label, or the red one too, although nobody has touched the red lever? Try it before you read on.
-
-::: {.play #two-levers}
-![](figs/play-still.svg)
-
-**Labels for two levers.** The two arrows show what one pull does to the dials. Find a label for the red gauge: it has to show 1 for a red pull and 0 for a green pull. Then find the label for the green gauge, which has to do it the other way round. The thin lines join the settings for which your gauge shows the same. Then come Oliver's levers, and after that a pair of levers from a cheap shop. On paper: draw the two arrows and a ruler's edge. Along which arrow must the lines of the red gauge run?
+| One for my own rod, and nought for the rest:
+| That is the whole of the art.
+| Hang enough neighbours like this, and you test
+| Any old soup part by part.
 :::
 
-It got no better. Red showed one, and it should show two, so he pulled red once more. Now red was right, and green still showed two instead of one. He pushed green back. Green went to nought, without ever saying one on the way, and red went up to three.
-
-"I haven't touched it!" said Oliver.
-
-By then the pump had long been doing what the dials told it, and not what Oliver meant. It was pumping on six and three, instead of five and three. Something came over the rim again, and it knew the way already.
-
-"Off," said Dunmirra.
-
-It took him five moves, because he now counted himself, aloud, and did not listen to anybody. Three times red back. Then he pushed green too, and that was one too many, and he had to pull it again.
-
-## With a ruler, on the floor
-
-The others wiped. Oliver lay on his stomach in the dry corner with a piece of chalk and a ruler and drew dots, a hundred of them, one for each setting. Nobody disturbed him. Euclid sat down on eight and two.
-
-"Here is where the red one shows nought," he said after some time. "Nought and nought, one and one, two and two, up and to the right. And here it shows one. Always the same line, only pushed along. And the old green lever goes" (he laid down the ruler) "exactly along there. One pull, and you're still on the same line. *That's* why it didn't notice."
-
-"And yours?" asked Alice.
-
-He did not turn the ruler at once.
-
-"Mine goes straight up," he said. "Up the page, from one line to the next. For the red gauge that's a step back each time." He put down the chalk. "If it shouldn't notice my lever, its lines have to go straight up as well. Then the label is a different one. A half and nought. It would only look at the left dial." He lay there a moment longer. "It never was the gauge of the red lever at all. It's the gauge of the red lever *next to the green one*. Change one, and you've changed the other."
-
-![Figure 3. Oliver's levers. Left: the lines of the old red gauge. The new green arrow goes across them, and so the gauge falls by one with each pull. Right: the lines that would fit, with the label ½ and 0.](figs/3-lighter.svg)
-
-"One could put up two new labels," said Professor Abel. "*A half, nought* and *minus a half, one*. It would be quite correct."
-
-"And two new gauges, because of the lines," said Isolka. She said it very quietly. She was holding the cloth for the red one in her hand.
-
-Oliver looked at the ladder, and then he took the spanner and lay down in the oil again. He filed the bent tooth straight. He put the gear back on the left. It was ten past one when he had finished, and the lever was exactly as stiff as before.
-
-Dunmirra handed him a piece of pipe, as long as an arm. She said nothing. He looked at it. Then he pushed it over the green lever, so that the lever was twice as long, and pulled. It went with one hand.
-
-"And it still does the same," he said.
-
-"It does the same," said Dunmirra. "You only have a longer way."
-
-Isolka read. "Red rim, two. Green rim, one." The dials stood on five and three. It was like a train that arrives.
+One thing remained open. The gauge $x-y$ and the push $(3,1)$ make the number 2 together. Alice had said that the gauge reads the push. But couldn't one say with the same right that the push reads the gauge?
 
 ## The mathematical secret
 
-The two levers are a basis of the plane, $\mathbf b_1=(2,1)$ and $\mathbf b_2=(1,1)$. Each setting is made of them in exactly one way, and the two numbers of pulls are its coordinates. The red gauge $\varphi_1$ and the green gauge $\varphi_2$ read these coordinates:
+> **Dual basis.** Let $b_1,\dots,b_n$ be a basis of the vector space $V$ over $F$. For each $i$ there is exactly one linear functional $\varphi_i$ on $V$ with $\varphi_i(b_j)=\delta_{ij}$, that is, 1 for $j=i$ and 0 for $j\neq i$. The list $\varphi_1,\dots,\varphi_n$ is a basis of $V^{*}$, the dual basis of $b_1,\dots,b_n$.
+>
+> **Two formulas.** For each $v$ in $V$ and each $\psi$ in $V^{*}$
+> $$v=\sum_{i=1}^{n}\varphi_i(v)\,b_i,\qquad \psi=\sum_{i=1}^{n}\psi(b_i)\,\varphi_i$$
+>
+> **Dimension.** If $V$ has finite dimension, then $\dim V^{*}=\dim V$.
+>
+> **Matrix.** If $V=F^n$ and the $b_j$ are the columns of $B$, then the $\varphi_i$ are the rows of $B^{-1}$.
+>
+> **Infinite dimension.** For an infinite basis the functionals $\varphi_i$ still exist and are linearly independent, but they do not span $V^{*}$.
 
-$$\varphi_1(\mathbf b_1)=1,\quad\varphi_1(\mathbf b_2)=0,\qquad\varphi_2(\mathbf b_1)=0,\quad\varphi_2(\mathbf b_2)=1$$
+Read $\sum_{i=1}^{n}$ as "the sum of these terms for $i$ from 1 to $n$". The first formula takes a vector apart with gauges, and the second takes a gauge apart with vectors.
 
-One for its own and nought for the rest. They are called the **dual basis** of $\mathbf b_1,\mathbf b_2$. For each setting $\mathbf v$ and each gauge $f$ that is fair to sums we have
+## Alice's notebook
 
-$$\mathbf v=\varphi_1(\mathbf v)\,\mathbf b_1+\varphi_2(\mathbf v)\,\mathbf b_2,\qquad f=f(\mathbf b_1)\,\varphi_1+f(\mathbf b_2)\,\varphi_2$$
+| Idea | Picture to remember | What it is for |
+|---|---|---|
+| Dual basis | One for the own rod, 0 for the neighbour | To read off coordinates |
+| Lines | Gauge 1 has its lines along rod 2 | To draw a dual basis |
+| Inverse matrix | Gauges are rows, rods are columns | To calculate all gauges at once |
+| Belongs to the whole basis | The rod in the soup | Not to trust old gauges after a change |
+| Same dimension | Forty gauges from two | To count gauges without looking |
+| Endless shelf | A gauge that looks at all powers | To know where the counting stops |
 
-The first line says how a setting is made of levers. The second one says how a gauge is made of the two gauges, and this works for each gauge. So there are as many gauges in the dual basis as there are levers, and $V^*$ has the same dimension as $V$.
+## Think about it
 
-To find the labels, put the levers into a box as columns and take the box that undoes it:
+1. The rods are $(1,2)$ and $(1,3)$. Find the two gauges of the dual basis. How often must one pull each rod to bring the handles to $(4,9)$?
+2. One gauge of a dual basis was lost. Can one build it again from the rods alone? And from the other gauges alone?
+3. A gauge $f$ on the plates with two rows and two columns shows the same for $XY$ as for $YX$, for all plates $X$ and $Y$. Let $E_{ij}$ be the plate with 1 in row $i$ and column $j$ and 0 elsewhere. What does $f$ show for $E_{12}$, and how do its readings for $E_{11}$ and $E_{22}$ compare?
 
-$$\begin{pmatrix}2&1\\1&1\end{pmatrix}^{-1}=\begin{pmatrix}1&-1\\-1&2\end{pmatrix}$$
-
-The rows are the labels. If one column of the box changes, then the whole inverse can change, and not only one of its rows. That is what Oliver found on the floor: **there is no gauge that belongs to one lever alone**. There is only a set of gauges that belongs to a set of levers.
-
-## Puzzles
-
-1. The dials stand on $(4,1)$. How often has somebody pulled red, and how often green?
-2. On another pump one lever turns the dials by $(1,0)$ and the other one by $(1,1)$. Which labels do the two gauges need? What do they show at $(5,3)$?
-3. A firm offers a pump on which red turns the dials by $(2,1)$ and green by $(4,2)$. Why is there no red gauge for it?
-
-::: answers
-**1.** Red shows $4-1=3$ and green shows $-4+2=-2$. So three times red, and green back twice. Check it: $(6,3)-(2,2)=(4,1)$. **2.** The first one needs $1,-1$ and the second one needs $0,1$. At $(5,3)$ they show 2 and 3, and $2\cdot(1,0)+3\cdot(1,1)=(5,3)$. **3.** One green pull is the same as two red pulls. A gauge that shows 1 for red shows 2 for green, whether it wants to or not. It cannot show nought there.
+::: {.answers}
+**Answers.** 1. The gauges are $3x-y$ and $-2x+y$. They show 1 and 0 for the first rod, 0 and 1 for the second. For $(4,9)$ they show 3 and 1, and indeed $3(1,2)+(1,3)=(4,9)$. 2. From the rods, yes: its values on all of them are prescribed. From the other gauges alone, no. In our example the second gauge $-x+2y$ serves the rods $(2,1),(1,1)$ and also the rods $(2,1),(3,2)$. But the first gauge is $x-y$ for the one pair and $2x-3y$ for the other. 3. $E_{11}E_{12}=E_{12}$ and $E_{12}E_{11}=0$, so $f$ shows 0 for $E_{12}$. $E_{12}E_{21}=E_{11}$ and $E_{21}E_{12}=E_{22}$, so both readings are equal. In the same way $f$ shows 0 for $E_{21}$. So $f$ is a multiple of the trace.
 :::
 
-## Where the story is not quite true
+## History notes
 
-With a real pump one would not get back the oil by pushing the lever the other way. And a longer handle does not make the work less. It lets you pull with less force over a longer way, and in the end the two come to the same. Everything about the labels is true, for two dials and for two thousand.
+**The reciprocal arrows of Gibbs.** In 1881 Josiah Willard Gibbs had a small book on vectors printed in New Haven, for his students. In it he takes three arrows in space and makes three others from them, which he calls the reciprocals. "The coefficients by which any vector is expressed in terms of three other vectors are the direct products of that vector with the reciprocals of the three", he writes. This is our dual basis for space, with arrows in the place of gauges. He also notes when nobody has to calculate: a system of three perpendicular arrows of length 1 is its own reciprocal system, and no other system is.
 
-## On the landing
+*Source: J. W. Gibbs, Elements of Vector Analysis, New Haven 1881, no. 38, scan of the Internet Archive.*
 
-Under the pump, where nobody looks who still has clean clothes, there was a brass plate. Oliver had lain with his nose in front of it, twice. He read it aloud while they washed their hands.
+**The banker with the delta.** The sign $\delta_{ij}$ bears the name of Leopold Kronecker. His biography at MacTutor tells that as a young man he went home from Berlin to manage the bank business of his mother's brother, and later a family estate. He worked on mathematics in his free hours, for his own enjoyment. In 1855 he came back to Berlin. He had enough money of his own and did not want a post at the university. So the sign that sorts the diagonal from the rest is named after a man who knew how to keep books.
 
-::: verse
-| It's one for its own and nought for the rest,
-| and so each hand can tell.
-| But if you turn the green one's path,
-| you turn the red's as well.
-:::
-
-"That was there all the time?" asked Alice.
-
-"I've been telling him for thirty years that he should hang it higher," said Isolka, and she meant Dunmirra's father.
-
-It was Thursday, half past five in the morning. The stairs were clean. The oil in the bucket had a skin, and a moth was looking at itself in it. Oliver had just fallen asleep on the lowest step when somebody knocked, three times, at exactly the same distance from each other.
-
-In the door stood a hat, a black case, and a handkerchief.
-
-"I am a day early," said the man, and he sneezed. "It is on purpose. Which of you is number 19?"
-
-## Two cards from the professor's drawer
-
-*Everything on a card is true. Everything else is a tale.*
-
-::: card
-**In their own words · Paragraph 38**
-
-Josiah Willard Gibbs taught at Yale, and his students got a small book from him about arrows. It was printed in New Haven in 1881 and 1884, and on the title page stood "Not published". In paragraph 38 the red and the green gauge are there already, only for three levers instead of two. Gibbs calls them the *reciprocals*: "The coefficients by which any vector is expressed in terms of three other vectors are the direct products of that vector with the reciprocals of the three." Then he says which three levers need no new gauges at all, because they are their own. It is three arrows of length one, each at a right angle to the others, "and only such a system".
-
-*Source: J. W. Gibbs, "Elements of Vector Analysis, Arranged for the Use of Students in Physics", New Haven, 1881 to 1884, no. 38, archive.org.*
-:::
-
-::: card
-**Who was it? · The man who did not want a post**
-
-"One for its own, nought for the rest" has a sign of its own in mathematics, a small Greek *delta* with two letters at its foot. It is called the Kronecker delta. Leopold Kronecker had written a good thesis in Berlin and then left the city for the sake of the family. For about ten years Kronecker helped to run an uncle's bank, looked after an estate, and did mathematics in the time that was left, for pleasure. After that there was enough money for a whole life. In 1855 Kronecker went back to Berlin, not for a post at the university, but to be near the other mathematicians and to talk to them.
-
-*Source: MacTutor History of Mathematics, "Leopold Kronecker".*
-:::
-
-::: links
-**Next tale:** 3.3, *Who Reads Whom?*, where a book says that number 19 is wrong.
-
-**Look back:** 3.1, *One Gauge, One Number*, where the labels are made. And A1 3.3, *The Machine That Ran Backwards*, where a box is undone for the first time.
-
-**A postcard from the station N2** (Multivariable Calculus): *"Dear Oliver, up here we ask how fast the ground rises if one walks east only. It depends on which other direction is on the map. Nobody believes us. Edmund & Sons, Slope Branch."*
-
-**In the Math3 Handbook:** A2, section 3.2, definition `def:dual-basis`, theorem `thm:dual-basis`, algorithm `alg:dual-basis`, example `ex:dual-skew`, pitfall `pit:dual-depends-on-all`.
-:::
+*Source: MacTutor History of Mathematics Archive, "Leopold Kronecker".*

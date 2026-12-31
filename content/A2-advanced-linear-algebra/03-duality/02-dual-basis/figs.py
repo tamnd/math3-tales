@@ -1,114 +1,164 @@
-"""The pictures of A2 3.2: two levers, the lines of the two gauges, and what a lighter lever does to the lines of the other gauge."""
-from math import cos, radians, sin
+"""The seven pictures of A2 3.2: two rods, their two gauges, and an exchanged rod."""
+from sheet import BLUE, GREY, INK, ORANGE, SAND, Sheet, both
+from sums import G1, G2, H1, NEW, ROD1, ROD2, STAND, read
 
-from kit import GREEN, INK, PAPER, RED, WOOD, arrow, cat, line, person, save, text
-
-DARK, FLOOR, STEAM, IRON, BRICK, TIN = '#3f454d', '#2f343b', '#eef2f3', '#6d7680', '#5b463e', '#c9ced3'
-DUNMIRRA = ('clara', dict(h=158, coat='#4b5a52', hair='#3b3a36'))
-ISOLKA = ('nell', dict(h=126, coat='#7b5a74', hair='#5b4634'))
-IRMIRK = ('dealer', dict(coat='#3f4f5c', hair='#35302c'))
-
-
-def rect(x, y, w, h, c, extra=''):
-    return f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" fill="{c}" {extra}/>'
-
-
-def poly(pts, c, extra=''):
-    return '<path d="M'+' L'.join(f'{x:.1f} {y:.1f}' for x, y in pts)+f' Z" fill="{c}" {extra}/>'
-
-
-def dot(x, y, r, c, extra=''):
-    return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{c}" {extra}/>'
-
-
-def minus(n):
-    return str(n).replace('-', '−')
-
-
-def gauge(x, y, r, n, rim=INK, lo=-10, hi=10, size=None, show=True):
-    """A gauge with a hand. Nought is at the top when lo = -hi."""
-    a = radians(-130+260*(n-lo)/(hi-lo))
-    b = [dot(x, y, r, PAPER, f'stroke="{rim}" stroke-width="{max(2, r*.12):.1f}"')]
-    b += [line(x+(r*.76)*sin(t), y-(r*.76)*cos(t), x+(r*.88)*sin(t), y-(r*.88)*cos(t), INK, 1.1) for t in (radians(-130+260*k/10) for k in range(11))]
-    b += [line(x, y, x+r*.7*sin(a), y-r*.7*cos(a), INK, max(2, r*.07)), dot(x, y, max(2.5, r*.09), INK)]
-    return b+([text(x, y+r*.68, minus(n), size or r*.5, INK, 'middle', 'font-weight="700"')] if show else [])
-
-
-def tin(x, y, row, w=34, h=30, size=20, c=INK):
-    """A label: a strip of tin with one window for each dial. (x, y) is the middle."""
-    n = len(row); x0 = x-n*w/2
-    b = [rect(x0-7, y-h/2-5, n*w+14, h+10, TIN, f'rx="4" stroke="{INK}" stroke-width="1.6"')]
-    for i, v in enumerate(row):
-        b += [rect(x0+i*w+3, y-h/2, w-6, h, PAPER, f'stroke="{INK}" stroke-width="1.2"'), text(x0+i*w+w/2, y+size*.35, minus(v), size, c)]
-    return b
+GREEN = '#398d76'
+TEXT = {
+    'en': dict(
+        rod1='rod 1', rod2='rod 2', old2='old rod 2', new2='new rod 2', left='left handle', right='right handle', pull='one pull', stand='(3, 1)', back='rod 2, backwards',
+        g1='Gauge 1: x − y', g2='Gauge 2: −x + 2y', h1='New gauge 1: x/2', pair1='With the old rod 2', pair2='With the new rod 2',
+        gauges='gauges', rods='rods', readings='readings', coefficient='coefficient of', mixture='mixture of three gauges', missed='missed', sigma='value at 1: looks at all',
+        road=[('Two rods', 'a basis of pushes'), ('One and nought', 'own rod 1, other rod 0'), ('Inverse matrix', 'its rows are gauges'),
+              ('Borrowed rod', 'new neighbour, new gauge'), ('All gauges', 'mixtures of the two'), ('Endless shelf', 'coordinates miss some')],
+        titles=['Two rods with arrows to two handles. Rod 1 moves them by 2 and 1 notches, rod 2 by 1 and 1',
+                'A path in the plane: two arrows (2, 1) lead to (4, 2), then one arrow back by (1, 1) leads to (3, 1)',
+                'Two planes with both rods. Left the lines of gauge 1 along rod 2, right the lines of gauge 2 along rod 1',
+                'The matrix with rows 1 −1 and −1 2 times the matrix with columns (2, 1) and (1, 1) is the identity matrix',
+                'Two planes with rod 1. Left the slanting lines x − y, right the upright lines of x/2 along the new rod (0, 1)',
+                'A row of boxes for the coefficients of 1, t, t², t³, t⁴, t⁵. A mixture reaches the first three, the value at 1 reaches all',
+                'Six steps: two rods, one and nought, inverse matrix, borrowed rod, all gauges, endless shelf']),
+    'vi': dict(
+        rod1='thanh 1', rod2='thanh 2', old2='thanh 2 cũ', new2='thanh 2 mới', left='tay gạt trái', right='tay gạt phải', pull='kéo một lần', stand='(3; 1)', back='thanh 2, đi ngược',
+        g1='Đồng hồ 1: x − y', g2='Đồng hồ 2: −x + 2y', h1='Đồng hồ 1 mới: x/2', pair1='Với thanh 2 cũ', pair2='Với thanh 2 mới',
+        gauges='đồng hồ', rods='thanh nối', readings='số chỉ', coefficient='hệ số của', mixture='tổ hợp của ba đồng hồ', missed='bỏ sót', sigma='giá trị tại 1: nhìn tất cả',
+        road=[('Hai thanh nối', 'một cơ sở'), ('Một và không', 'mình 1, hàng xóm 0'), ('Ma trận nghịch đảo', 'hàng là đồng hồ'),
+              ('Thanh bị mượn', 'thay một là sai'), ('Mọi đồng hồ', 'tổ hợp của hai chiếc'), ('Kệ vô tận', 'tọa độ không đủ')],
+        titles=['Hai thanh nối có mũi tên đến hai tay gạt. Thanh 1 làm chúng đi 2 và 1 nấc, thanh 2 làm chúng đi 1 và 1 nấc',
+                'Một đường đi trên mặt phẳng: hai mũi tên (2; 1) dẫn đến (4; 2), rồi một mũi tên lùi (1; 1) dẫn về (3; 1)',
+                'Hai mặt phẳng có cả hai thanh nối. Bên trái các đường của đồng hồ 1 chạy dọc theo thanh 2, bên phải các đường của đồng hồ 2 chạy dọc theo thanh 1',
+                'Ma trận có hai hàng 1 −1 và −1 2 nhân với ma trận có hai cột (2; 1) và (1; 1) được ma trận đơn vị',
+                'Hai mặt phẳng có thanh 1. Bên trái là các đường xiên x − y, bên phải là các đường đứng của x/2, dọc theo thanh mới (0; 1)',
+                'Một dãy ô cho các hệ số của 1, t, t², t³, t⁴, t⁵. Tổ hợp chỉ với tới ba ô đầu, giá trị tại 1 với tới mọi ô',
+                'Sáu bước: hai thanh nối, một và không, ma trận nghịch đảo, thanh bị mượn, mọi đồng hồ, kệ vô tận']),
+}
 
 
-def field(x0, y0, k, nx, ny, lines, hot=None):
-    """Dots of the settings, and the lines (a, b, value) where a*x+b*y has the value. The field is cut at its edge."""
-    at = lambda x, y: (x0+k*x, y0-k*y)
-    b = [rect(x0-k*.6, y0-k*(ny+.6), k*(nx+1.2), k*(ny+1.2), '#f6f1e3')]
-    for a, c, v, col in lines:
-        lo, hi, pts = -.6, (nx+.6, ny+.6), []
-        for x in (lo, hi[0]):
-            if c and lo <= (v-a*x)/c <= hi[1]:
-                pts.append((x, (v-a*x)/c))
-        for y in (lo, hi[1]):
-            if a and lo <= (v-c*y)/a <= hi[0]:
-                pts.append(((v-c*y)/a, y))
-        if len(pts) >= 2:
-            p, q = min(pts), max(pts)
-            b.append(line(*at(*p), *at(*q), col, 3.4 if v == hot else 1.7, '' if v == hot else 'opacity=".75"'))
-    b += [dot(*at(x, y), 3, IRON) for x in range(nx+1) for y in range(ny+1)]
-    b += [text(at(x, 0)[0], y0+k*.6+18, str(x), 15) for x in range(nx+1)]+[text(x0-k*.6-10, at(0, y)[1]+5, str(y), 15) for y in range(ny+1)]
-    return at, b
+def level(s, p, gauge, k, xs, ys, colour, width=2):
+    """The part of the line ax + by = k that lies in the box."""
+    (a, b), out = gauge, []
+    if b:
+        out += [(float(x), float((k - a * x) / b)) for x in xs]
+    if a:
+        out += [(float((k - b * y) / a), float(y)) for y in ys]
+    inside = sorted((x, y) for x, y in out if xs[0] - 1e-9 <= x <= xs[1] + 1e-9 and ys[0] - 1e-9 <= y <= ys[1] + 1e-9)
+    if not inside:
+        return 0, 999
+    s.line(*p(*inside[0]), *p(*inside[-1]), colour, width)
+    return p(*inside[-1])
 
 
-def lever(x, y, c, tip=(0, -58)):
-    return [line(x, y, x+tip[0], y+tip[1], IRON, 8), dot(x+tip[0], y+tip[1], 11, c, f'stroke="{INK}" stroke-width="2.4"')]
+def scene(t, num):
+    s = Sheet(700, 330)
+    for y, name, rod, colour in ((70, 'rod1', ROD1, ORANGE), (150, 'rod2', ROD2, GREEN)):
+        s.rect(130, y - 9, 500, 18, colour, INK, 1.2, r=8, opacity=.8)
+        s.text(118, y + 6, t[name], at='end', bold=True)
+        s.arrow(150, y - 24, 200, y - 24, INK, 2)
+        s.text(208, y - 19, t['pull'], at='start', size=15)
+        for x, n in ((330, rod[0]), (550, rod[1])):
+            x += 0 if y == 70 else 36
+            s.line(x, y + 9, x, 236, colour, 4, '' if y == 70 else '7 5')
+            s.dot(x, y + 34, colour, 14, num(n))
+    for x, name in ((348, 'left'), (568, 'right')):
+        s.rect(x - 46, 236, 92, 26, SAND, INK, 2, r=8)
+        for k in range(5):
+            s.line(x - 36 + 18 * k, 268, x - 36 + 18 * k, 276, GREY, 2)
+        s.text(x, 302, t[name], bold=True)
+    return s
 
 
-def pump(x, y, a, b_, s=1.0):
-    """The red pump with its dials on a and b_. (x, y) is the left upper corner."""
-    b = lever(x+48, y, RED, (-10, -52))+lever(x+112, y, GREEN, (10, -52))
-    b += [rect(x, y, 160, 92, '#b5533c', f'rx="10" stroke="{INK}" stroke-width="3"')]
-    return b+gauge(x+42, y+46, 29, a, INK, -9, 9, 17)+gauge(x+118, y+46, 29, b_, INK, -9, 9, 17)
+def path(t, num):
+    s = Sheet(700, 330)
+    p = s.plane(130, 260, 95, (0, 5), (0, 2), names=('x', 'y'), num=num)
+    s.arrow(*p(0, 0), *p(2, 1), ORANGE, 4)
+    s.arrow(*p(2, 1), *p(4, 2), ORANGE, 4)
+    s.arrow(*p(4, 2), *p(3, 1), GREEN, 4)
+    for x, y in ((1, .5), (3, 1.5)):
+        a, b = p(x, y)
+        s.text(a - 12, b - 12, t['rod1'], at='end', bold=True)
+    a, b = p(3.5, 1.5)
+    s.text(a + 16, b + 8, t['back'], at='start', bold=True)
+    a, b = p(*STAND)
+    s.dot(a, b, INK, 7)
+    s.text(a + 12, b + 22, t['stand'], at='start', bold=True)
+    return s
 
 
-if __name__ == '__main__':
-    # ---- 1: Wednesday evening, the oil
-    W, H, FL = 760, 400, 330
-    b = [rect(0, 0, W, H, BRICK), rect(0, FL, W, H-FL, '#4a4f57')]+[line(0, y, W, y, '#6a544a', 1.5) for y in range(20, FL, 20)]
-    b += gauge(430, 74, 34, 5, IRON, -9, 9, 19)+gauge(526, 74, 34, 2, RED, -9, 9, 19)+gauge(622, 74, 34, -1, GREEN, -9, 9, 19)
-    b += tin(430, 130, (1, 2), 26, 22, 15)+tin(526, 130, (1, -1), 26, 22, 15)+tin(622, 130, (-1, 2), 26, 22, 15)
-    b += [line(676, FL+30, 692, 150, WOOD, 6), line(730, FL+30, 716, 150, WOOD, 6)]+[line(678+i*2, FL+6-34*i, 728-i*2, FL+6-34*i, WOOD, 4) for i in range(5)]+[person(ISOLKA, 700, 262, .95, -1, 40)]
-    b += ['<path d="M20 356 C80 330 330 334 440 350 C540 344 610 362 640 378 C560 392 300 398 150 392 C60 392 0 376 20 356 Z" fill="#23262b"/>', '<path d="M90 362 C160 350 260 352 320 360" fill="none" stroke="#5d6570" stroke-width="4" stroke-linecap="round"/>']
-    b += pump(56, 262, 3, 1)+[person('oliver', 262, 372, 1.1, -1, 22), person('alice', 356, 376, 1.1, 1, 40), person(DUNMIRRA, 456, 366, .98, 1), cat(560, 338, .7)]
-    save('1-oil.svg', W, H, b, 'The red pump with a red and a green lever stands in a puddle of oil, and its dials are on 3 and 1. Isolka reads three gauges from the ladder. Number 7 shows 5, the gauge with the red rim shows 2, and the one with the green rim shows minus 1')
+def panel(s, t, num, x0, gauge, title, others, xs=(-1, 3), ys=(-1, 2)):
+    """A plane with the lines of a gauge and the rods on top."""
+    s.text(x0 + 74, 26, title, bold=True)
+    p = s.plane(x0, 240, 72, xs, ys, grid=False, num=num)
+    for k in range(-2, 4):
+        x, y = level(s, p, gauge, k, xs, ys, BLUE, 3.5 if k == 0 else 1.5)
+        if k in (0, 1, 2) and y < 238:
+            x += 14 if abs(x - x0) < 2 else 0
+            s.text(x + (7 if x > p(2.9, 0)[0] else 0), y + (6 if x > p(2.9, 0)[0] else -8), num(k), at='start' if x > p(2.9, 0)[0] else 'middle', bold=True)
+    for rod, colour, name, dx, dy, at in others:
+        s.arrow(*p(0, 0), *p(*rod), colour, 5)
+        x, y = p(*rod)
+        s.rect(x + dx - (len(t[name]) * 8 + 4 if at == 'end' else 2), y + dy - 14, len(t[name]) * 8 + 6, 19, '#fff', opacity=.9)
+        s.text(x + dx, y + dy, t[name], at=at, bold=True)
+    return p
 
-    # ---- 2: the lines of the two gauges and the two arrows
-    W, H, K = 760, 400, 50
-    b = []
-    at, f = field(66, 330, K, 5, 4, [(1, -1, v, RED) for v in range(-4, 6)], 2)
-    b += f+[arrow(*at(0, 0), *at(2, 1), RED, 5, 16), arrow(*at(2, 1), *at(4, 2), RED, 5, 16), arrow(*at(4, 2), *at(3, 1), GREEN, 5, 16), dot(*at(3, 1), 8, INK)]
-    b += gauge(66+K*2.5, 48, 40, 2, RED, -5, 5, 22)
-    at, f = field(444, 330, K, 5, 4, [(-1, 2, v, GREEN) for v in range(-5, 9)], -1)
-    b += f+[arrow(*at(0, 0), *at(2, 1), RED, 5, 16), arrow(*at(2, 1), *at(4, 2), RED, 5, 16), arrow(*at(4, 2), *at(3, 1), GREEN, 5, 16), dot(*at(3, 1), 8, INK)]
-    b += gauge(444+K*2.5, 48, 40, -1, GREEN, -5, 5, 22)
-    save('2-levers.svg', W, H, b, 'Two fields of dots. In both, two red arrows lead from the corner to (4, 2), and one green arrow goes back to (3, 1). On the left red lines run in the direction of the green arrow, and the red gauge shows 2. On the right green lines run in the direction of the red arrow, and the green gauge shows minus 1')
 
-    # ---- 3: the lighter lever
-    b = []
-    at, f = field(66, 330, K, 5, 4, [(1, -1, v, RED) for v in range(-4, 6)], 1)
-    b += f+[arrow(*at(0, 0), *at(2, 1), RED, 5, 16), arrow(*at(2, 1), *at(4, 2), RED, 5, 16), arrow(*at(4, 2), *at(4, 3), GREEN, 5, 16), dot(*at(4, 3), 8, INK)]
-    b += gauge(66+K*2.5-52, 48, 40, 1, RED, -5, 5, 22)+tin(66+K*2.5+52, 48, (1, -1))
-    at, f = field(444, 330, K, 5, 4, [(.5, 0, v, RED) for v in range(3)], 2)
-    b += f+[arrow(*at(0, 0), *at(2, 1), RED, 5, 16), arrow(*at(2, 1), *at(4, 2), RED, 5, 16), arrow(*at(4, 2), *at(4, 3), GREEN, 5, 16), dot(*at(4, 3), 8, INK)]
-    b += gauge(444+K*2.5-52, 48, 40, 2, RED, -5, 5, 22)+tin(444+K*2.5+52, 48, ('½', 0))
-    save('3-lighter.svg', W, H, b, 'The same field twice, with two red arrows to (4, 2) and a green arrow straight up to (4, 3). On the left the red lines are slanted, the green arrow goes from one line to the next, and the gauge with the label 1, −1 shows 1. On the right the red lines go straight up like the green arrow, and the gauge with the label ½, 0 shows 2')
+def lines(t, num):
+    s = Sheet(700, 340)
+    rods = ((ROD1, ORANGE, 'rod1', 8, 20, 'start'), (ROD2, GREEN, 'rod2', -8, -8, 'end'))
+    panel(s, t, num, 100, G1, t['g1'], rods)
+    panel(s, t, num, 450, G2, t['g2'], rods)
+    return s
 
-    # ---- the play
-    W, H = 460, 250
-    b = [rect(0, 0, W, H, '#f6f1e3')]+pump(22, 118, 0, 0)
-    at, f = field(262, 200, 40, 4, 3, [(1, -1, v, RED) for v in range(-3, 5)])
-    b += f+[arrow(*at(0, 0), *at(2, 1), RED, 5, 15), arrow(*at(0, 0), *at(1, 1), GREEN, 5, 15)]+[*tin(102, 34, ('?', '?'))]
-    save('play-still.svg', W, H, b, 'The pump with a red and a green lever. Beside it a field of dots with a red arrow to (2, 1) and a green arrow to (1, 1), and thin lines that run along the green arrow')
+
+def matrices(t, num):
+    s = Sheet(700, 190)
+    names = [t['gauges'], t['rods'], t['readings']]
+    data = [(G1, G2), tuple(zip(ROD1, ROD2, strict=True)), tuple(tuple(read(g, r) for r in (ROD1, ROD2)) for g in (G1, G2))]
+    fills = [lambda i, j: (BLUE, .28 if i == 0 else .12), lambda i, j: ((ORANGE, GREEN)[j], .28), lambda i, j: (SAND, 1)]
+    for x, name, rows, fill in zip((70, 290, 510), names, data, fills, strict=True):
+        s.text(x + 59, 34, name, bold=True)
+        s.matrix(x, 62, [[num(v) for v in row] for row in rows], fill=fill)
+    s.text(239, 110, '·', size=26)
+    s.text(459, 110, '=', size=22)
+    s.text(320, 172, t['rod1'])
+    s.text(384, 172, t['rod2'])
+    return s
+
+
+def swap(t, num):
+    s = Sheet(700, 370)
+    s.text(174, 356, t['g1'], bold=True)
+    s.text(524, 356, t['h1'], bold=True)
+    panel(s, t, num, 100, G1, t['pair1'], ((ROD1, ORANGE, 'rod1', 8, 20, 'start'), (ROD2, GREEN, 'old2', -8, -8, 'end')))
+    panel(s, t, num, 450, H1, t['pair2'], ((ROD1, ORANGE, 'rod1', 8, 20, 'start'), (NEW, GREEN, 'new2', -8, -4, 'end')))
+    return s
+
+
+def shelf(t, num):
+    s = Sheet(700, 300)
+    s.text(645, 158, t['coefficient'], size=15)
+    for k, name in enumerate(('1', 't', 't²', 't³', 't⁴', 't⁵')):
+        x = 40 + 96 * k
+        s.cell(x, 170, 76, 44, name, ORANGE if k < 3 else SAND, .25 if k < 3 else 1, bold=True)
+        s.line(x + 38, 218, 340, 262, BLUE, 2)
+        if k < 3:
+            s.line(x + 38, 166, 174, 72, ORANGE, 2.5)
+    s.text(648, 198, '…', size=22)
+    s.line(650, 218, 340, 262, BLUE, 2, '5 5')
+    s.text(174, 60, t['mixture'], bold=True)
+    s.text(462, 128, t['missed'], italic=True)
+    s.path('M334 166V140H590V166', stroke=GREY, width=1.5)
+    s.text(340, 286, t['sigma'], bold=True)
+    return s
+
+
+def way(t, num):
+    s = Sheet(700, 214)
+    s.road(t['road'])
+    return s
+
+
+def draw(lang, t, num):
+    for n, (picture, title) in enumerate(zip((scene, path, lines, matrices, swap, shelf, way), t['titles'], strict=True), 1):
+        picture(t, num).save(f'{n:02d}', lang, title)
+
+
+both(draw, TEXT)
