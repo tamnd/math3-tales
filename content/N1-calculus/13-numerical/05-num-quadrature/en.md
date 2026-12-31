@@ -11,9 +11,9 @@ He had measured well. When the small basin is emptied, the water runs out more a
 
 | Time | 1:00 | 1:15 | 1:30 | 1:45 | 2:00 |
 |---|---:|---:|---:|---:|---:|
-| Flow, in barrels an hour | 1,000 | 800 | 667 | 571 | 500 |
+| Flow, in barrels an hour | 1,000 | 800 | 666.7 | 571.4 | 500 |
 
-But which of these numbers is the hour? With 1,000 it would be too much, for the flow was so strong only at the first instant, and with 500 too little. If the flow stood still at 800 for a quarter of an hour, 200 barrels would pass. The flow never stands still.
+How many barrels is that for the whole hour? 1,000 would be too many, for the flow was so strong only at the first instant, and 500 too few. If the flow stood still at 800 for a quarter of an hour, 200 barrels would pass. But it never stands still.
 
 Chapter 10 has a picture for this. Draw the time to the right and the flow upwards. A strip a quarter of an hour wide and 800 high has the area 200, and so in this picture an area is a number of barrels. What ran out in the whole hour is the area under the curve of the flow, the **integral**
 
@@ -33,7 +33,7 @@ Oliver had used only the first, the middle and the last nail, for two planks are
 
 ![Figure 2. The same hour under one plank, under two and under four. The planks lie above the curve, and the space between is what they give too much.](figs/02-en.svg)
 
-Which of them is right, and by how much is it wrong? Usually nobody can say, because nobody knows the curve. This once it was different. Professor Abel had seen that all five readings lie on one curve, 1,000 divided by the hours since noon. We believe that it holds between the readings too. Then Chapter 11 has the exact area. It is 1,000 times the natural logarithm of 2, about 693.147 barrels. We take it only for judging the planks.
+Which of them is right, and by how much is it wrong? Usually nobody can say, because nobody knows the curve. This once it was different. Professor Abel had seen that all five readings lie on one curve, 1,000 divided by the hours since noon. We believe that it holds between the readings too. Then Chapter 11 has the exact area. It is 1,000 times the natural logarithm of 2, about 693.147 barrels. We take it only for judging the planks. From here on, and in the next tale too, all results are worked out with this curve and rounded only at the end. With the rounded readings of the table the last digit can come out differently.
 
 | Planks | Area | Too much by |
 |---:|---:|---:|
@@ -64,19 +64,19 @@ So twice the work gives a quarter of the error. That is not bad, but for one mor
 |
 | I took two laths that like to bend
 |     And pressed them on the nails.
-| A tenth too much, from end to end,
-|     Is all by which this fails.
+| And what they miss, from end to end,
+|     Would hardly fill two pails.
 :::
 
 ## A lath that bends
 
-"It is not the number of nails," said Alice. "It is the wood."
+"We have enough nails," said Alice. "The wood is too stiff."
 
-The curve is bent and the plank is not. So she wanted something that bends. The keeper had a thin lath, and it took three people to press it to the first three nails, with the keeper in the middle. Then Euclid walked along the wall, the keeper looked down, and the lath snapped straight and took his cap with it, across the yard and into the basin.
+She wanted something that bends. The keeper had a thin lath, and it took three people to press it to the first three nails, with the keeper in the middle. Then the cat Euclid walked along the wall, the keeper looked down, and the lath snapped straight and took his cap with it, across the yard and into the basin.
 
 At the second try it held. Through three nails that do not stand in a line there goes exactly one parabola, the simplest bent curve. A real lath does not keep to it exactly, but we shall work as if it did. How much area lies under it?
 
-Take the first three nails, 1,000, 800 and 667. A plank from the left one to the right one would have the mean height 833.3. But the middle nail is 33.3 lower than that, so the lath sags by 33.3 in the middle. At the ends it does not sag at all. How much does it sag on average? For a parabola it is two thirds of the greatest sag. One can work this out with Chapter 11: the mean of $1-x^2$ from $-1$ to $1$ is $\frac23$. So the lath has the mean height
+Take the first three nails, 1,000, 800 and 666.7. A plank from the left one to the right one would have the mean height 833.3. But the middle nail is 33.3 lower than that, so the lath sags by 33.3 in the middle. At the ends it does not sag at all. How much does it sag on average? For a parabola it is two thirds of the greatest sag. Take $1-x^2$ from $-1$ to $1$, with the greatest height 1. By Chapter 11 the area under it is $2-\frac23=\frac43$, and divided by the width 2 this is a mean height of $\frac23$. So the lath has the mean height
 
 $$833.3-\frac23\cdot33.3=811.1$$
 
@@ -84,13 +84,13 @@ and in half an hour 405.6 barrels ran out. The half hour after it gives 287.7 in
 
 ![Figure 4. One lath over three nails. It lies below the plank by 33.3 in the middle, and by two thirds of this on average.](figs/04-en.svg)
 
-They were the same five readings. The planks were wrong by 3.9 barrels, and the laths are wrong by 0.11.
+From the same five readings, the planks were wrong by 3.9 barrels, and the laths are wrong by 0.11.
 
 One need not go through the sag each time. Put the plank and the two thirds together, and for each lath there remains a short rule:
 
 $$\text{mean height}=\frac{\text{left}+4\cdot\text{middle}+\text{right}}{6}$$
 
-Try it: 1,000 and 3,200 and 667 make 4,867, and a sixth of it is 811.1. The middle nail counts four times, because that is where the sag is measured. This is **Simpson's rule**.
+Try it: 1,000 and 3,200 and 666.7 make 4,866.7, and a sixth of it is 811.1. The middle nail counts four times, because that is where the sag is measured. This is **Simpson's rule**.
 
 ## More than was promised
 
@@ -100,29 +100,31 @@ Try it: 1,000 and 3,200 and 667 make 4,867, and a sixth of it is 811.1. The midd
 | 4 | 3.9 | 0.11 |
 | 8 | 0.97 | 0.0074 |
 
-The errors of the laths shrink much faster, from the second row to the third by a factor of about 14. If one goes on, the factor comes nearer and nearer to 16. A lath is made for parabolas. That it is better than a plank one had to expect, but why so much better?
+The errors of the laths shrink much faster, from the second row to the third by a factor of about 14. If one goes on, the factor comes nearer and nearer to 16. A lath is made for parabolas, so it had to be better than a plank. But why so much better?
 
-The next kind of curve after the parabola is the cubic, with an $x^3$ in it. Take the middle nail as 0. Then $x^3$ is a seesaw: as much as it lies above 0 on the right, it lies below 0 on the left, and its area is 0. The rule asks left, middle and right, gets $-1$, 0 and 1, and also says 0. Each cubic is a parabola plus some number of such seesaws. So the rule is right for cubics without being made for them, and the errors begin only with the fourth power.
+The next kind of curve after the parabola is the cubic, with an $x^3$ in it. Take the middle nail as 0. Then $x^3$ is a seesaw: as much as it lies above 0 on the right, it lies below 0 on the left, and its area is 0. The rule asks left, middle and right, gets $-1$, 0 and 1, and also says 0. Each cubic is a parabola plus some number times this seesaw. So the rule is right for cubics without being made for them. The first power for which it is wrong is $x^4$.
 
 ![Figure 5. The seesaw of x³. The two areas cancel, and the two outer nails cancel too.](figs/05-en.svg)
 
-That explains the 16. If the pieces are half as wide, a fourth power is 16 times smaller. The areas are half as wide too, but there are twice as many of them, and this cancels. The box below gives an exact bound, and its number 180 we take on trust.
+How wrong is it there? One lath from $-1$ to $1$ has the heights 1, 0 and 1. The mean is $\frac26$, and with the width 2 the rule gives $\frac23$. The true area under $x^4$ is $\frac25$, so the error is about 0.267. Now a lath half as wide, from $-\frac12$ to $\frac12$. Its outer heights are $\frac1{16}$, the rule gives $\frac1{48}$, the true area is $\frac1{80}$, and the error is about 0.0083.
+
+That is 32 times smaller: 16 times because the heights are, and twice because the width is. But over the old width one needs two such laths, and so 16 remains. The box below gives an exact bound for all smooth curves, and its number 180 we take on trust.
 
 ## Where bending does not help
 
-For all this the curve must have a gentle bend everywhere. On Sunday at noon, when the basin was opened, the flow did not sag. It shot up. Suppose it grew in the first hour like $1000\sqrt t$. This curve starts straight upwards, and the parabola of a lath never does that. With four pieces the laths are wrong by 10.1 barrels here, with eight pieces by 3.6. Twice as many readings make the error only about 2.8 times smaller, and for the planks it is no better.
+For all this the curve must have a gentle bend everywhere. On Sunday at noon, when the basin was opened, the flow shot up. Suppose it grew in the first hour like $1000\sqrt t$. This curve starts straight upwards, and the parabola of a lath never does that. With four pieces the laths are wrong by 10.1 barrels here, with eight pieces by 3.6. Twice as many readings make the error only about 2.8 times smaller, and for the planks it is no better.
 
-![Figure 6. A steep start. The lath through three nails cannot follow the curve upwards.](figs/06-en.svg)
+![Figure 6. A steep start. The lath through three nails cannot follow the curve upwards. After the middle nail it lies a little too high.](figs/06-en.svg)
 
 A corner spoils it as well, for example if somebody pushes the gate half shut at twenty past one. Then one must put a nail exactly at the corner and begin a new lath there. At a steep place one sets the nails closer.
 
 ## The road so far
 
-![Figure 7. From the same nails go two ways. The straight one gains a factor of 4, the bent one a factor of 16, as long as the curve is gentle.](figs/07-en.svg)
+![Figure 7. From the same nails go two ways. With twice as many pieces the straight one divides the error by about 4, the bent one by about 16, as long as the curve is gentle.](figs/07-en.svg)
 
-The bill says 694 pennies. With planks it would have been 698, and somebody would have paid for four barrels that never ran.
+The bill says 694 pennies. With Oliver's two planks it would have been 709, and somebody would have paid for fifteen barrels that never ran.
 
-At noon the man with the post bag came to fetch it. He looked at the wall, he looked at the lath, and then he took out the rules of the Office and read aloud from them: bent rulers are not allowed. He wanted a number that had been measured straight, and right to a tenth of a barrel, and he would come again tomorrow at noon. Behind him the lath snapped once more, and this time it broke.
+At noon the man with the post bag came to fetch it. He looked at the wall for a while. Then he took out the rules of the Office and read aloud from them: bent rulers are not allowed. He wanted a number that had been measured straight, and right to a tenth of a barrel, and he would come again tomorrow at noon. Behind him the lath snapped once more, and this time it broke.
 
 So on Friday evening there was no lath left, and two people had one straight number each, 708.3 and 697.0. Both were wrong. Can one make a better number out of two wrong ones?
 
@@ -146,7 +148,7 @@ $$\int_c^d\frac{(t-c)(d-t)}2\,f''(t)\,dt$$
 
 The factor before $f''$ is 0 at both ends and nowhere below 0, and its area is $\dfrac{h^3}{12}$. There are $n$ pieces, and $n\cdot h=b-a$. What remains is $h^2$, and also the sign: if $f''\ge0$, no piece is too small.
 
-For Simpson's rule the calculation is longer, with three integrations one after another, and we take the number 180 on trust. That $h^4$ stands there and not $h^3$ comes from the seesaw.
+For Simpson's rule the calculation is longer, with three integrations one after another, and we take the number 180 on trust. That $h^4$ stands there and not $h^3$ comes from the seesaw, which has no error.
 
 ## Alice's notebook
 
