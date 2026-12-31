@@ -77,6 +77,8 @@ if __name__ == '__main__':
     # the bottle top
     assert [bound(t) for t in THROWS] == [1, F(1, 4), F(1, 16), F(1, 400)]
     assert all(F(q, 100) * (1 - F(q, 100)) == F(1, 4) - (F(q, 100) - F(1, 2)) ** 2 for q in range(101))
+    assert [F(q, 10) * (1 - F(q, 10)) * 100 for q in (1, 3, 5, 7, 9)] == [9, 21, 25, 21, 9]
+    assert all((1 - q) ** 2 * q + q ** 2 * (1 - q) == q * (1 - q) for q in (F(1, 10), F(3, 10), F(1, 2), F(3, 5)))
     assert round(.8 ** 10, 3) == .107
     # puzzles
     two = list(product('HT', repeat=2))
@@ -88,6 +90,8 @@ if __name__ == '__main__':
     assert larger == {1: 1, 2: 3, 3: 5, 4: 7, 5: 9, 6: 11} and mean(larger) == F(161, 36) and round(161 / 36, 2) == 4.47
     wet, dry = F(1, 10) * F(9, 10) ** 2, F(9, 10) * F(2, 10) ** 2
     assert (wet, dry) == (F(81, 1000), F(36, 1000)) and wet / (wet + dry) == F(9, 13) and round(9 / 13, 2) == .69
+    fall = F(1, 10) * F(9, 10) + F(9, 10) * F(2, 10)
+    assert fall == F(27, 100) and wet + dry == F(117, 1000) and round(float(fall ** 2), 3) == .073
     toss = {'H': F(1, 2), 'TH': F(1, 4), 'TTH': F(1, 8), 'TTT': F(1, 8)}
     assert sum(len(w) * p for w, p in toss.items()) == F(7, 4)
     assert sum(w.count('H') * p for w, p in toss.items()) == sum(w.count('T') * p for w, p in toss.items()) == F(7, 8)
