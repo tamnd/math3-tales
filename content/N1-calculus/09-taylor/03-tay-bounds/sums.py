@@ -26,6 +26,19 @@ def promise(n):
     return 3 / factorial(n + 1)
 
 
+def missing(n):
+    """What Alice's sum with the last piece 1/n! still lacks."""
+    return EXACT_E - sum(F(1, factorial(k)) for k in range(n + 1))
+
+
+def zeros(v):
+    """The number of zeros after the point before the first other digit, for 0 < v < 1."""
+    k = 0
+    while v * 10 ** (k + 1) < 1:
+        k += 1
+    return k
+
+
 def parts(n):
     """Oliver's way with n parts."""
     return (1 + F(1, n)) ** n
@@ -41,6 +54,10 @@ def band(x):
 
 
 if __name__ == '__main__':
+    assert [zeros(missing(n)) for n in (3, 4, 12, 13, 14)] == [1, 2, 9, 10, 12]
+    assert [zeros(EXACT_E - parts(n)) for n in (1, 12, 13, 134, 135)] == [0, 0, 1, 1, 2]
+    for n, line in ((5, '.0042'), (8, '.0000083'), (10, '.000000076'), (12, '.00000000049'), (13, '.000000000035')):
+        assert F(3, factorial(n + 1)) < F(line)
     print([f'{p / ONE:.12f}' for p in COLUMN], SUM, LOW, HIGH)
     assert SUM == 2718281828447 and (LOW, HIGH) == (2718281828437, 2718281828492)
     assert LOW < EXACT_E * ONE < HIGH and str(LOW)[:11] == str(HIGH)[:11] == '27182818284'

@@ -1,22 +1,22 @@
 """The six pictures of tale 9.3. The numbers come from sums.py."""
 import os
 import sys
-from math import e, log10, sin, sqrt
+from math import e, sin, sqrt
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), *['..'] * 4, 'figs'))
 from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
-from sums import HIGH, LOW, SUM, band, promise, root
+from sums import EXACT_E, HIGH, LOW, SUM, band, missing, parts, root, zeros
 
 TEXT = {
-    'en': dict(zeros='zeros of the mistake after the point', steps='steps', alice='Alice, one line for each step', oliver='Oliver, one part for each step', goal='enough for ten digits',
-               title1='The number of zeros of the mistake after 1 to 14 steps, for the two ways', safe='Ten digits are safe', open='no digit is safe', truth='e is somewhere here', small='smallest', large='largest', space='0.000000000055',
+    'en': dict(zeros='zeros of the mistake after the point', steps='steps', alice='Alice, one line for each step', oliver='Oliver, one factor for each step', goal='ten zeros',
+               title1='The number of zeros of the mistake after 1 to 14 steps, for the two ways', safe='Ten digits are safe', open='No digit is safe', truth='e is somewhere here', small='smallest', large='largest', space='0.000000000055',
                title2='Two pairs of ends on a line. The first pair has ten equal digits after the point, the second has none', root='root curve', nail='nail', title3='The root of 1 plus x from minus 1 to 3 with the copies T1 and T2',
                wave='wave', copy='copy', bandw='band', title4='The copy of the wave from minus 3 to 3 with its band, and the wave inside', side='1.0488 m', lock='LOCK TWO', title5='A square brass plate with the number e in ten digits after the point',
                road=[('A number', ('is the height of a', 'curve at some place')), ('A near nail', ('where all numbers', 'are known')), ('The promise', ('a cap says how many', 'pieces are needed')),
                      ('Digits', ('add the rounding,', 'compare both ends')), ('Side', ('the sign says: too', 'small or too large')), ('Stretch', ('one promise for all', 'places: a band'))],
                title6='A number becomes a height, a near nail gives a copy, and the promise has three uses'),
-    'vi': dict(zeros='số chữ số 0 của phần sai sau dấu phẩy', steps='số bước', alice='Alice, mỗi bước một dòng', oliver='Oliver, mỗi bước một phần', goal='đủ cho mười chữ số',
-               title1='Số chữ số 0 của phần sai sau 1 đến 14 bước, theo hai cách', safe='Mười chữ số chắc chắn', open='không chữ số nào chắc chắn', truth='e nằm đâu đó ở đây', small='nhỏ nhất', large='lớn nhất', space='0,000000000055',
+    'vi': dict(zeros='số chữ số 0 của phần sai sau dấu phẩy', steps='số bước', alice='Alice, mỗi bước một dòng', oliver='Oliver, mỗi bước một lần nhân', goal='mười chữ số 0',
+               title1='Số chữ số 0 của phần sai sau 1 đến 14 bước, theo hai cách', safe='Mười chữ số chắc chắn', open='Không chữ số nào chắc chắn', truth='e nằm đâu đó ở đây', small='nhỏ nhất', large='lớn nhất', space='0,000000000055',
                title2='Hai cặp đầu mút. Cặp trên giống nhau mười chữ số sau dấu phẩy, cặp dưới không giống chữ số nào', root='đường căn', nail='đinh', title3='Căn bậc hai của 1 cộng x từ âm 1 đến 3 cùng hai bản chép T1 và T2',
                wave='con sóng', copy='bản chép', bandw='dải', title4='Bản chép của con sóng từ âm 3 đến 3 với dải bao quanh, con sóng nằm bên trong', side='1,0488 m', lock='ÂU THỨ HAI', title5='Tấm biển đồng hình vuông khắc số e với mười chữ số sau dấu phẩy',
                road=[('Một con số', ('là độ cao của một', 'đường cong ở một chỗ')), ('Cây đinh gần', ('nơi đã biết', 'mọi con số')), ('Lời hứa', ('cái trần cho biết cần', 'bao nhiêu mảnh')),
@@ -69,15 +69,14 @@ def draw(lang, t, num):
     s.text(p(7, 0)[0], y0 + 44, t['steps'], size=15)
     s.line(*p(0, 10), *p(14, 10), ORANGE, 1.5, '6 5')
     s.text(p(.4, 10)[0], p(0, 10)[1] - 8, t['goal'], at='start', size=15)
-    zeros = lambda v: max(0, int(-log10(v)))
-    mine = [(n, zeros(promise(n))) for n in range(1, 15)]
-    his = [(n, zeros(e / 2 / n)) for n in range(1, 15)]
+    mine = [(n, zeros(missing(n))) for n in range(1, 15)]
+    his = [(n, zeros(EXACT_E - parts(n))) for n in range(1, 15)]
     for x, y in his:
-        s.dot(*p(x, y), INK, 5)
+        s.dot(*p(x, y), INK, 8)
     for x, y in mine:
-        s.dot(*p(x, y), BLUE, 6)
+        s.dot(*p(x, y), BLUE, 5)
     s.text(p(9.3, 6)[0] + 8, p(0, 6)[1] + 26, t['alice'], at='start')
-    s.text(p(13.4, 1)[0], p(0, 1)[1] - 4, t['oliver'], at='end')
+    s.text(p(12.4, 1)[0], p(0, 1)[1] - 4, t['oliver'], at='end')
     s.save('01', lang, t['title1'])
 
     # 2. both ends
@@ -107,7 +106,9 @@ def draw(lang, t, num):
 
     # 3. the root
     s = Sheet(700, 330)
-    p = s.plane(200, 270, 125, xs=(-1, 3), ys=(0, 2), unit_y=100, num=num, names=('x', ''))
+    p = s.plane(200, 270, 125, xs=(-1, 3), ys=(0, 2), unit_y=100, num=lambda v: '' if v == 1 else num(v), names=('x', ''))
+    s.text(p(1, 0)[0], p(0, 0)[1] + 20, num(1), GREY, size=14)
+    s.text(p(-1, 1)[0] - 8, p(0, 1)[1] + 5, num(1), GREY, at='end', size=14)
     s.curve(graph(p, lambda x: sqrt(1 + x), -1, 3, -1, 3, 1200), '#c4c4c4', 9)
     s.curve(graph(p, lambda x: root(1, x), -1, 2.6, -.2, 2.3), INK, 2)
     s.curve(graph(p, lambda x: root(2, x), -1, 3, -.2, 2.3), BLUE, 2.5)

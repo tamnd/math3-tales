@@ -5,15 +5,15 @@ quote: "I have cut a wrong seven only once. It is still there, and people come t
 by: "An engraver, about a tombstone"
 ---
 
-The order had been written with the left hand, because the right hand was holding a lock gate. *Need the number of lock two for a brass plate. Ten digits after the point. Square plate, 1.1 square metres, that is all the brass I have. The engraver begins at midnight and cannot rub out. Kolumm.*
+The keeper of the locks had written the order with his left hand, because the right one was holding a lock gate. *Need the number of lock two for a brass plate. Ten digits after the point. Square plate, 1.1 square metres, that is all the brass I have. The engraver begins at midnight and cannot rub out. Kolumm.*
 
 It was nine in the evening when the paper came under the door. The number of lock two is $e$, about $2.718$. Chapter 3 found it in the water of the lock, as the place where $(1+\frac1n)^n$ settles down when $n$ grows. The copyist had oil in the lamp for one more hour, one pencil, and Alice and Oliver, who had missed the last tram.
 
-How can one get ten digits of a number that nobody has ever seen to its end, and be sure of the tenth?
+The digits of $e$ never end. How can one get ten of them and be sure of the tenth?
 
 ## Eight hundred years or thirteen lines
 
-Oliver knew the way from Chapter 3 and began at once. He took $n=13$, multiplied for a while and had $2.62$. With $n=100$ the mistake is about $0.014$, with $n=1000$ about $0.0014$. Each new digit costs ten times as many steps. For ten safe digits after the point he would need about $27$ thousand million of them, and with one step in a second that takes more than $800$ years. The engraver would not wait so long.
+Oliver knew the way from Chapter 3 and began at once. He took $n=13$, multiplied for a while and had $2.62$. With $n=100$ the mistake is about $0.014$, with $n=1000$ about $0.0014$. So the mistake is about $1.36$ divided by $n$, and each new digit costs ten times as many steps. If he wants to be sure to half a unit of the tenth digit, to $0.00000000005$, he needs about $27$ thousand million of them, and with one step in a second that takes more than $800$ years. The engraver would not wait so long.
 
 Alice looked for a curve that has $e$ as its height at some place. The horn of the first tale is $e^x$, and at its mouth, at $x=1$, it is $e$. And the horn has a nail where nothing has to be calculated: at $x=0$ its height and all its derivatives are $1$. So the copy $T_n$ of the horn, read at the mouth, is a sum of plain fractions:
 
@@ -27,13 +27,13 @@ $$\frac1{(n+1)!}<e-T_n(1)<\frac3{(n+1)!}.$$
 |---|---:|
 | $\frac1{5!}$ | 0.0042 |
 | $\frac1{8!}$ | 0.0000083 |
-| $\frac1{10!}$ | 0.000000075 |
-| $\frac1{12!}$ | 0.00000000048 |
-| $\frac1{13!}$ | 0.000000000034 |
+| $\frac1{10!}$ | 0.000000076 |
+| $\frac1{12!}$ | 0.00000000049 |
+| $\frac1{13!}$ | 0.000000000035 |
 
 In the last row the first ten places after the point are zeros. So Alice decided on the piece with $13!$, before she had divided one single time. That is fourteen numbers in all.
 
-![Figure 1. How many zeros the mistake has after the point. Alice's mistake shrinks with each line. Oliver's needs ten times as many steps for one more zero.](figs/01-en.svg)
+![Figure 1. How many zeros the mistake has after the point. Alice's mistake shrinks with each line. Oliver gets his first zero at step 13, and the second only at step 135.](figs/01-en.svg)
 
 ## The column
 
@@ -70,15 +70,15 @@ The work was short. Nobody has to divide by $13!$, because each piece is the pie
 |     We know it, and we sign.
 :::
 
-Oliver wanted to run with the paper. The mistake is less than $0.000000000034$, he said, so the first ten digits are right.
+Oliver wanted to run with the paper. The mistake is less than $0.000000000035$, he said, so the first ten digits are right.
 
-Professor Abel had come to fetch the two and had been reading over their shoulders for some time. He raised two objections. The first was the pencil. The formula promises something about the true pieces, but Alice had added rounded ones. Each of the eleven lines from $\frac1{3!}$ on is wrong by less than one unit in the twelfth place. (The small mistake that a line takes over from the line before is counted in this.) Together that makes less than eleven units, and with a sharper look less than ten: $0.00000000001$. This belongs to the promise too.
+Professor Abel had come to fetch the two and had been reading over their shoulders for some time. He raised two objections. The first was the pencil. The formula promises something about the true pieces, but Alice had added rounded ones. In each of the eleven lines from $\frac1{3!}$ on, the rounding costs at most half a unit in the twelfth place. A line also takes over a part of the mistake of the line before, a quarter or less. So each line is wrong by less than $0.7$ units, and all together by less than eight. Alice allowed ten: $0.00000000001$. This belongs to the promise too.
 
 ## When is a digit safe?
 
 The second objection was worse. The professor wrote down $1.9999$ and $2.0001$. The two are very near each other, and not one digit is the same. If all one knows is that a number lies between them, one does not even know whether it begins with a $1$ or a $2$. So a small mistake alone does not make a digit safe.
 
-What does make it safe? One writes down both ends, the smallest and the largest number that the true one can be. Then one reads from the left, as long as both say the same. Alice did it. Downwards only the rounding counts, because the sum is too small and not too large. Upwards the rounding and the missing pieces count.
+What does make it safe? One writes down both ends, the smallest and the largest number that the true one can be. Then one reads from the left, as long as both say the same. Alice did it. Downwards only the rounding counts, because the sum is too small and not too large. Upwards the rounding and the missing pieces count, and $10$ and $35$ units make $45$.
 
 $$\begin{gathered}2.718281828447-0.000000000010=2.718281828437\\2.718281828447+0.000000000045=2.718281828492\end{gathered}$$
 
@@ -104,27 +104,27 @@ Both begin with $2.7182818284$. The number $e$ lies between them, so it begins l
 
 The lamp was still burning, and the plate had to be cut. A square of $1.1$ square metres has the side $\sqrt{1.1}$ metres. The coppersmith, who has the shears, works to a tenth of a millimetre.
 
-This time the curve is $\sqrt{1+x}$, at the place $x=0.1$. And why this one? Because of the nail. One looks for a place near by where all the numbers are known. The root of $1$ is $1$, and the way to $1.1$ is short. At the nail the height is $1$, the slope $\frac12$ and the bend $-\frac14$, so
+This time the curve is $\sqrt{1+x}$, at the place $x=0.1$. And why this one? Because of the nail. One looks for a place near by where all the numbers are known. The root of $1$ is $1$, and the way to $1.1$ is short. The root is the power $\frac12$, so the rule for powers gives the slope $\frac12(1+x)^{-1/2}$ and the bend $-\frac14(1+x)^{-3/2}$. At the nail the height is $1$, the slope $\frac12$ and the bend $-\frac14$, so
 
 $$T_2(x)=1+\frac x2-\frac{x^2}8,\qquad T_2(0.1)=1+0.05-0.00125=1.04875.$$
 
-The third derivative is $\frac38$ at the nail and becomes smaller to the right, but it stays positive. So $\frac38$ is a cap, and the promise is $\frac38\cdot\frac{0.1^3}{6}=0.0000625$. That is a sixteenth of a millimetre, from a sum that fits on a thumbnail.
+The third derivative is $\frac38(1+x)^{-5/2}$. At the nail it is $\frac38$, and to the right it becomes smaller, but it stays positive. So $\frac38$ is a cap, and the promise is $\frac38\cdot\frac{0.1^3}{6}=0.0000625$. That is a sixteenth of a millimetre.
 
 The sign of the derivative tells one thing more. The mistake has the sign of the next piece, and this is positive here. So the copy is too small, and the side lies between $1.04875$ and $1.0488125$ metres. With the ramp $1+\frac x2$ it is the other way round. The bend of the root curve is negative at every place, so the ramp is never too small:
 
 $$\sqrt{1+x}\le1+\frac x2\qquad\text{for each }x>-1.$$
 
-![Figure 3. The root curve in grey, with two copies. At 0.1 they are too near to be told apart. Towards minus 1 the curve falls steeply, and no copy follows.](figs/03-en.svg)
+![Figure 3. The root curve in grey, with two copies. At 0.1 they are too near to be told apart. Towards minus 1 the curve falls steeply, and these two copies do not follow it.](figs/03-en.svg)
 
-At $x=1$ the same copy gives $1.375$ for the root of $2$, and there the promise is only $0.0625$. If one wants the root of $2$, it is better to look for a nearer nail than for more pieces. In question 2 you can do it.
+At $x=1$ the same copy gives $1.375$ for the root of $2$, and there the promise is only $0.0625$. If one wants the root of $2$, it is better to look for a nearer nail than for more pieces. It is done like this: $4.1$ is $4\cdot1.025$, so the root of $4.1$ is $2\cdot\sqrt{1.025}$, and from $1$ to $1.025$ it is a short way. In question 2 you can do the same for $2$.
 
 ## One promise for a whole stretch
 
-So far each promise was for one place. But the way $s$ stands in it as a letter, so it can be read as a curve. For the wave of the swimming bath the last tale found that
+So far each promise was for one place. But the way $s$ stands in it as a letter, so it can be read as a curve. For the wave of the swimming pool the last tale found that
 
 $$\left|\sin x-\Bigl(x-\frac{x^3}6\Bigr)\right|\le\frac{|x|^5}{120}\qquad\text{at each place }x.$$
 
-If one draws the copy and, above and below it, this much air, the result is a **band**, and the wave runs inside it. Whoever needs the wave from $-1$ to $1$ can use the copy on the whole stretch, and it is never wrong by more than $\frac1{120}$, less than one hundredth. This is how a table or a calculator is made: one stretch, one copy, one promise for all numbers in it.
+If one draws the copy and, above and below it, this much air, the result is a **band**, and the wave runs inside it. Whoever needs the wave from $-1$ to $1$ can use the copy on the whole stretch, and it is never wrong by more than $\frac1{120}$, less than one hundredth. One can make a table or a calculator in this way: one stretch, one copy, one promise for all numbers in it.
 
 ![Figure 4. The band around the copy of the wave. Near the nail it is thinner than the line. Farther out it opens like a trumpet.](figs/04-en.svg)
 
@@ -137,7 +137,7 @@ Farther out the band gets wide. At $x=10$ the promise says that the sine is $-15
 | $x=2$ | 0.6667 | 0.2667 | 0.9093 |
 | $x=10$ | −156.7 | 833 | −0.5440 |
 
-At ten minutes to ten Oliver ran to the locks with the paper. The side of the plate was $1.0488$ metres, and on it stood $2.7182818284$. Then the lamp went out by itself, as it had promised.
+At ten minutes to ten Oliver ran to the locks with the paper. The side of the plate was $1.0488$ metres, and the number for it was $2.7182818284$. Ten minutes later the lamp went out.
 
 ![Figure 5. The plate of lock two.](figs/05-en.svg)
 
