@@ -1,94 +1,161 @@
-"""The pictures of P1 4.1: the board in the office, the rod with eight rings, three fingers under it, and the play."""
-from kit import BLUE, GOLD, INK, PAPER, RED, SOFT, WOOD, arrow, cat, line, person, save, text
-from sums import DAYS, pull
+"""The six pictures of P1 4.1, drawn from the tables in sums.py."""
+from math import cos, radians, sin
 
-GREY, LAMP, WALL, GREEN = '#8b8f98', '#f5cf5b', '#e3dfe6', '#3f6b57'
-BOLD = ' font-weight="700"'
+from sheet import BLUE, GREY, INK, ORANGE, PALE, SAND, Sheet, both
+from sums import BIG, BOOK, GRAND, MEAN, first_head, hiccups
 
-
-def edmund(x, y, s=1.0, look=1, arm=None):
-    """Edmund of the Branch for Perhaps, in his grey coat."""
-    return person(('edmund', dict(coat=GREY)), x, y, s, look, arm) + (
-        f'<g transform="translate({x} {y}) scale({s*look} {s})"><path d="M0 -82 L12 -82 L15 -19.2 L-4 -19.2 Z" fill="{GREY}"/><path d="M4 -92 V-20" stroke="{INK}" stroke-width="1.4"/>'
-        + ''.join(f'<circle cx="8" cy="{v}" r="1.8" fill="{PAPER}"/>' for v in (-82, -66, -50)) + '</g>')
-
-
-def customer(x, y, s=1.0, look=1, arm=None):
-    """The lady with the string bag: small and upright, white hair, a green hat."""
-    return person(('clara', dict(h=112, coat=GREEN, hair='#e9e6de')), x, y, s, look, arm) + (
-        f'<g transform="translate({x} {y}) scale({s*look} {s})"><path d="M0 -62 L12 -62 L15 -16.7 L-5 -16.7 Z" fill="{GREEN}"/><path d="M-15 -103 C-16 -122 13 -123 14 -103 Z" fill="#2f5a3a" stroke="{INK}" stroke-width="1.4"/>'
-        f'<path d="M-22 -102 H21" stroke="{INK}" stroke-width="4" stroke-linecap="round"/><path d="M-4 -118 q-12 -10 -14 -2 q4 6 14 4" fill="{RED}"/></g>')
-
-
-def bag(x, y, s=1.0):
-    """A string bag that hangs from (x, y)."""
-    b = f'<g transform="translate({x} {y}) scale({s})"><path d="M0 0 C-4 10 -12 12 -12 24 C-12 44 12 44 12 24 C12 12 4 10 0 0" fill="{PAPER}" stroke="{WOOD}" stroke-width="2"/>'
-    return b + ''.join(f'<path d="M{-11+u} 20 L{-3+u} 38 M{11-u} 20 L{3-u} 38" stroke="{WOOD}" stroke-width="1.2"/>' for u in (0, 7)) + '</g>'
-
-
-def hand(x, y, s=1.0):
-    """A finger from below, with its tip at (x, y)."""
-    return f'<g transform="translate({x} {y}) scale({s})"><path d="M-6 8 C-6 -3 6 -3 6 8 V30 H-6 Z" fill="#f0cba8" stroke="{INK}" stroke-width="1.8"/><path d="M-13 30 H13 V46 H-13 Z" fill="{SOFT}" stroke="{INK}" stroke-width="1.8"/></g>'
-
-
-def rod(x0, y, step, values, tilt=0, about=0, marks=16, numbers=True):
-    """A rod with the marks 0 to marks and a ring for each value; it is tilted about the mark `about`."""
-    X = lambda v: x0 + step * v                          # noqa: E731
-    b = f'<g transform="rotate({tilt} {X(about):.1f} {y})"><path d="M{x0-20} {y} H{X(marks)+20}" stroke="{INK}" stroke-width="10" stroke-linecap="round"/><path d="M{x0-20} {y} H{X(marks)+20}" stroke="{WOOD}" stroke-width="6.4" stroke-linecap="round"/>'
-    for v in range(marks + 1):
-        b += line(X(v), y - 4, X(v), y + 4, PAPER, 1.8) + (text(X(v), y + 26, v, 16, INK) if numbers and v % 2 == 0 else '')
-    for v in set(values):
-        for k in range(values.count(v)):
-            b += f'<circle cx="{X(v):.1f}" cy="{y-13-19*k}" r="9.5" fill="none" stroke="{INK}" stroke-width="7"/><circle cx="{X(v):.1f}" cy="{y-13-19*k}" r="9.5" fill="none" stroke="{GOLD}" stroke-width="4"/>'
-    return b + '</g>'
+BRASS, SKIN = '#c9a24a', '#f0c9a4'
+TEXT = {
+    'en': dict(
+        quiet='90 umbrellas: 0 pennies', rib='6 with a broken rib: 10 pennies', sea='4 lost at sea: 50 pennies',
+        at='finger at {}', gram='{} g', left='pull to the left: {}', right='pull to the right: {}', pennies='payment in pennies',
+        before='the book as it is', after='one line changed: a grand umbrella',
+        coin='coin until the first head', hic='hiccups', hooks='hooks added so far', total='sum of the pulls', two='2',
+        road=[('What can happen?', 'one list of all cases'), ('How much weight?', 'chances, sum 1'), ('Hang them up', 'each at its value'),
+              ('The finger', 'value times chance, added'), ('Check the pulls', 'left equals right'), ('Check the far end', 'is the sum finite?')],
+        titles=['A hundred small umbrellas in rows. Ninety are grey, six are orange, four are blue',
+                'Two brass rods with weights at 0, 10 and 50. With the finger at 0 the rod falls to the right, with the finger at 25 to the left',
+                'A level brass rod with the finger at 2.6. The pull to the left is 234, the pull to the right is 234',
+                'Two rods. The finger stands at 2.6 on the short one and at 7.6 on the one that goes to 500',
+                'Two curves of points over the number of hooks. One stays under the line at 2, the other goes on rising',
+                'Six steps from the list of the cases to the check of the far end']),
+    'vi': dict(
+        quiet='90 chiếc không sao: 0 xu', rib='6 chiếc gãy gọng: 10 xu', sea='4 chiếc bay ra biển: 50 xu',
+        at='ngón tay ở {}', gram='{} g', left='sức kéo bên trái: {}', right='sức kéo bên phải: {}', pennies='số tiền trả (xu)',
+        before='cuốn sổ lúc đầu', after='đổi một dòng: chiếc ô sang trọng',
+        coin='tung đến mặt ngửa đầu tiên', hic='cơn nấc cụt', hooks='số móc đã cộng', total='tổng các sức kéo', two='2',
+        road=[('Điều gì có thể xảy ra?', 'liệt kê mọi trường hợp'), ('Nặng bao nhiêu?', 'các xác suất, tổng là 1'), ('Treo lên thanh', 'mỗi quả ở giá trị của nó'),
+              ('Đặt ngón tay', 'giá trị nhân xác suất, cộng'), ('Thử sức kéo', 'trái bằng phải'), ('Nhìn ra đầu xa', 'tổng có hữu hạn không?')],
+        titles=['Một trăm chiếc ô nhỏ xếp hàng. Chín mươi chiếc màu xám, sáu chiếc màu cam, bốn chiếc màu xanh',
+                'Hai thanh đồng treo quả cân ở 0, 10 và 50. Ngón tay ở 0 thì thanh đổ sang phải, ở 25 thì đổ sang trái',
+                'Thanh đồng nằm ngang, ngón tay ở 2,6. Sức kéo bên trái là 234, bên phải cũng là 234',
+                'Hai thanh. Ngón tay ở 2,6 trên thanh ngắn và ở 7,6 trên thanh dài đến 500',
+                'Hai dãy điểm theo số móc. Một dãy nằm dưới vạch 2, dãy kia tăng mãi',
+                'Sáu bước, từ liệt kê các trường hợp đến nhìn ra đầu xa']),
+}
 
 
-BOARD = [('There is a tiger', '1'), ('There is no tiger', '1'), ('Umbrella', '2'), ('Brass band', '1½'), ('Turning lamp', '5'), ('Lamp goes out', '3'), ('Town clock', '2'), ('Harbour fee', '½'), ('A letter', '2')]
+def umbrella(s, x, y, colour, broken=False):
+    s.path(f'M{x - 13} {y}a13 12 0 0 1 26 0q-3.2 -3.5 -6.5 0t-6.5 0t-6.5 0t-6.5 0z', fill=colour)
+    s.path(f'M{x} {y - 1}v11q0 4 -5 3', stroke=INK, width=1.6)
+    if broken:
+        s.line(x + 6, y - 3, x + 15, y - 9, INK, 2)
 
-if __name__ == '__main__':
-    # ---- 1: the office; the names of the lines are drawn as strokes, so that both languages can use the picture
-    b = [f'<rect width="720" height="440" fill="{WALL}"/>', '<rect y="392" width="720" height="48" fill="#b8a98f"/>', *(line(x, 392, x - 24, 440, '#a3947a', 1.4) for x in range(40, 760, 70))]
-    b += [f'<rect x="262" y="26" width="216" height="230" rx="4" fill="#37423d" stroke="{WOOD}" stroke-width="8"/>']
-    signs = {2: '<path d="M0 0 C2 -13 26 -13 28 0 Z M14 -1 V8 q0 4 5 3" fill="none" stroke="#fff" stroke-width="2.2"/>', 3: '<path d="M0 0 H16 L28 -8 V6 L16 0 M6 0 v5 M11 0 v5" fill="none" stroke="#fff" stroke-width="2.2"/>',
-             4: '<path d="M14 4 L2 -8 M14 4 L26 -8 M14 4 V-11 M9 5 H19" fill="none" stroke="#fff" stroke-width="2.2"/>', 5: '<path d="M8 5 L6 -7 H22 L20 5 Z M5 -7 L14 -13 L23 -7" fill="none" stroke="#fff" stroke-width="2.2"/>',
-             6: '<circle cx="14" cy="-3" r="9" fill="none" stroke="#fff" stroke-width="2.2"/><path d="M14 -9 V-3 L19 -1" fill="none" stroke="#fff" stroke-width="2.2"/>', 7: '<path d="M2 0 H26 L21 7 H7 Z M14 0 V-12 L23 -3 H14" fill="none" stroke="#fff" stroke-width="2.2"/>',
-             8: '<path d="M2 -10 H26 V5 H2 Z M2 -10 L14 -1 L26 -10" fill="none" stroke="#fff" stroke-width="2.2"/>'}
-    for i, (_, price) in enumerate(BOARD):
-        y = 56 + 23.4 * i
-        paws = ''.join(f'<circle cx="{8+u}" cy="{v}" r="{r}" fill="#fff"/>' for u, v, r in ((6, 0, 5), (-2, -6, 2.3), (3, -9, 2.3), (9, -9, 2.3), (14, -6, 2.3)))
-        b += [f'<g transform="translate(284 {y+2:.1f}) scale(.82)">{signs.get(i, paws)}' + ('<path d="M-2 5 L28 -13" stroke="#c2410c" stroke-width="3"/>' if i == 1 else '') + '</g>']
-        b += [line(322, y - 2, 322 + (62, 78, 58, 74, 84, 66, 70, 60, 46)[i], y - 2, '#9fb0a6', 3), f'<ellipse cx="440" cy="{y-3:.1f}" rx="22" ry="8" fill="#6d7a72" opacity=".55"/>', text(440, y + 4, price, 18, '#fff', extra=BOLD)]
-    # window with the short curtain on its rod
-    b += [f'<rect x="548" y="60" width="138" height="150" fill="#cfd4dc" stroke="{INK}" stroke-width="3"/>', line(617, 60, 617, 210, INK, 2.4), line(548, 135, 686, 135, INK, 2.4), f'<path d="M534 48 H700" stroke="{INK}" stroke-width="7" stroke-linecap="round"/><path d="M534 48 H700" stroke="{WOOD}" stroke-width="4" stroke-linecap="round"/>']
-    b += [f'<path d="M546 58 Q560 66 566 58 Q578 66 588 58 L584 150 Q566 142 548 152 Z" fill="#8a7a9c" stroke="{INK}" stroke-width="1.8"/>', *(f'<circle cx="{x}" cy="50" r="7" fill="none" stroke="{GOLD}" stroke-width="3.4"/>' for x in (548, 566, 586, 668, 684))]
-    # the open door on the left
-    b += [f'<rect x="26" y="96" width="110" height="298" fill="#b9bdc6" stroke="{INK}" stroke-width="3"/>', f'<path d="M136 96 L166 116 V392 H136 Z" fill="{WOOD}" stroke="{INK}" stroke-width="2.4"/>', *(f'<ellipse cx="{x}" cy="{y}" rx="40" ry="16" fill="#d9dbe0"/>' for x, y in ((72, 200), (92, 260), (68, 330)))]
-    b += [edmund(374, 356, 1.06, -1, 24)]
-    b += [f'<rect x="250" y="306" width="250" height="90" fill="{WOOD}" stroke="{INK}" stroke-width="2.6"/><rect x="240" y="296" width="270" height="13" fill="#c8a272" stroke="{INK}" stroke-width="2.4"/>']
-    b += [f'<rect x="{x}" y="{294-5*k}" width="38" height="4.4" fill="{PAPER}" stroke="{INK}" stroke-width=".9"/>' for x in (412, 458) for k in range(7)] + [f'<rect x="254" y="272" width="44" height="24" fill="#6b5b4a" stroke="{INK}" stroke-width="2"/><path d="M268 279 h16" stroke="{GOLD}" stroke-width="3"/>']
-    b += [customer(208, 402, 1.06, 1, -40), bag(238, 344, 1), person('alice', 562, 402, 1, -1, 50), person('oliver', 606, 402, 1, -1), person('abel', 680, 402, .98, -1, -20), f'<path d="M634 308 q-9 6 -6 15 q6 8 13 0 q3 -9 -7 -15 l2 -7" fill="#b9c25a" stroke="{INK}" stroke-width="1.6"/>', cat(318, 294, .62, look=-1)]
-    save('1-board.svg', 720, 440, b, 'An office with a price board of nine lines; a man in a grey coat stands behind the counter with two equally high piles of paper, a small lady with a green hat and an empty string bag reads the board, and Alice points at it')
 
-    # ---- 2: Alice and the rod
-    x0, st, y = 74, 36, 196
-    b = [f'<rect width="720" height="430" fill="{WALL}"/>', '<rect y="396" width="720" height="34" fill="#b8a98f"/>', rod(x0, y, st, DAYS)]
-    fx = x0 + 3 * st
-    b += [f'<path d="M{fx-64} 361 H{fx+30} M{fx-56} 361 V398 M{fx+22} 361 V398" stroke="{INK}" stroke-width="9" stroke-linecap="round"/><path d="M{fx-64} 361 H{fx+30} M{fx-56} 361 V398 M{fx+22} 361 V398" stroke="{WOOD}" stroke-width="5.4" stroke-linecap="round"/>', f'<path d="M{fx-4} 268 L{fx} 214" stroke="#d9a41c" stroke-width="11" stroke-linecap="round"/><circle cx="{fx}" cy="209" r="6.6" fill="#f0cba8"/>', person('alice', fx - 22, 358, 1.3, 1), person('oliver', 352, 400, 1.3, -1, 40), edmund(486, 402, 1.3, -1, 0), cat(640, 398, 1, look=-1)]
-    b += [arrow(fx, 58, fx, 172, RED, 3, 10), text(fx, 46, '3', 30, RED, extra=BOLD), text(x0 + 16 * st, 160, '16', 18, INK, extra=BOLD)]
-    b += [f'<path d="M424 300 h52 v34 h-52 Z M450 300 v34" fill="{GREY}" stroke="{INK}" stroke-width="2"/>']
-    save('1-rod.svg', 720, 430, b, 'Alice holds one finger under a rod with marks from 0 to 16; four rings hang at 0, two at 2, one at 4 and one far out at 16, and the rod lies level on the mark 3 where no ring is')
+def finger(s, x, y):
+    """A finger whose tip is at (x, y)."""
+    s.path(f'M{x - 7} {y + 44}v-36q0 -8 7 -8q7 0 7 8v36z', fill=SKIN, stroke=INK, width=1.5)
+    s.path(f'M{x - 3.5} {y + 12}q0 -7 3.5 -7q3.5 0 3.5 7z', fill='#fbe6d3', stroke=INK, width=1)
 
-    # ---- 3: three fingers
-    b = ['<rect width="720" height="536" fill="#faf8f3"/>']
-    for i, (m, tilt) in enumerate(((8, -9), (2, 7), (3, 0))):
-        y, left_right = 112 + 170 * i, pull(DAYS, m)
-        st, x0 = 27, 150
-        b += [rod(x0, y, st, DAYS, tilt, m), hand(x0 + st * m, y + 6, .9), text(x0 + st * m, y + 72, m, 22, RED if m == 3 else INK, extra=BOLD)]
-        hot = [BLUE if left_right[0] >= left_right[1] else GREY, BLUE if left_right[1] >= left_right[0] else GREY]
-        b += [text(66, y - 6, left_right[0], 30, hot[0], extra=BOLD), arrow(96, y + 14, 36, y + 14, hot[0], 3, 9), text(662, y - 6, left_right[1], 30, hot[1], extra=BOLD), arrow(632, y + 14, 692, y + 14, hot[1], 3, 9)]
-        b += [line(20, y + 90, 700, y + 90, SOFT, 1.6)] if i < 2 else []
-    save('1-pulls.svg', 720, 536, b, 'The same rod on three fingers: under 8 the pulls are 48 to the left and 8 to the right, under 2 they are 8 and 16, and under 3 they are 14 and 14, and only there it is level')
 
-    # ---- the play
-    b = ['<rect width="640" height="270" fill="#faf8f3"/>', rod(64, 150, 32, DAYS, 5, 2), hand(128, 157, 1), text(128, 232, '?', 30, RED, extra=BOLD), arrow(150, 226, 196, 226, RED, 3, 9), arrow(106, 226, 60, 226, RED, 3, 9)]
-    save('play-still.svg', 640, 270, b, 'A rod with eight rings lies on a finger and tips to the right; a question mark and two arrows ask where the finger has to go')
+def weight(s, x, y, grams, words, string=22):
+    """A weight on a string below the point (x, y) of the rod. Its area goes with the grams."""
+    side = max(12, 5.2 * grams ** .5)
+    s.line(x, y, x, y + string, GREY, 1.5)
+    s.rect(x - side / 2, y + string, side, side, INK, r=3)
+    if side > 30:
+        s.text(x, y + string + side / 2 + 5, words, '#fff', size=15, bold=True)
+    else:
+        s.text(x, y + string + side + 17, words, size=15, bold=True)
+
+
+def rod(s, x, y, long, at, table, t, num, top=50, tilt=0, step=10, marks=True):
+    """A rod with marks 0 to top. The finger at the value `at` stays at its place and the rod turns round it."""
+    u, a = long / top, radians(tilt)
+    fx = x + at * u
+
+    def p(v, up=0):
+        d = (v - at) * u
+        return fx + d * cos(a) + up * sin(a), y + d * sin(a) - up * cos(a)
+    s.poly([p(-top * .025, 0), p(top * 1.03, 0), p(top * 1.03, 9), p(-top * .025, 9)], BRASS, INK, 1.5)
+    for v in range(0, top + 1, step):
+        s.line(*p(v, 0), *p(v, 9), INK, 1.5)
+        if marks:
+            s.text(*p(v, 16), num(v), size=14)
+    finger(s, fx, y + 1)
+    for v, g in table.items():
+        weight(s, *p(v), g, t['gram'].format(g))
+    return p
+
+
+def book(t, num):
+    s, k = Sheet(700, 236), 0
+    for v, n in BOOK.items():
+        for _ in range(n):
+            umbrella(s, 32 + 33.5 * (k % 20), 30 + 36 * (k // 20), {0: '#b9b9b9', 10: ORANGE, 50: BLUE}[v], v == 10)
+            k += 1
+    for x, c, w in ((24, '#b9b9b9', 'quiet'), (232, ORANGE, 'rib'), (478, BLUE, 'sea')):
+        s.rect(x, 207, 14, 14, c, r=3)
+        s.text(x + 20, 219, t[w], at='start', size=14)
+    return s
+
+
+def offers(t, num):
+    s = Sheet(700, 330)
+    rod(s, 40, 130, 265, 0, BOOK, t, num, tilt=17)
+    rod(s, 395, 130, 265, 25, BOOK, t, num, tilt=-17)
+    for x, v in ((172, 0), (527, 25)):
+        s.text(x, 34, t['at'].format(num(v)), size=17, bold=True)
+    s.line(350, 20, 350, 310, PALE, 2)
+    # the ink pot under the 90 grams
+    s.path('M372 312v-22h12v-8h22v8h12v22z', fill='#fff', stroke=INK, width=2)
+    s.rect(374, 298, 42, 13, BLUE)
+    return s
+
+
+def level(t, num):
+    s = Sheet(700, 270)
+    p = rod(s, 60, 110, 580, float(MEAN), BOOK, t, num)
+    x, y = p(float(MEAN))
+    s.text(x - 8, 194, t['at'].format(num(float(MEAN))), at='start', bold=True)
+    s.arrow(x, 40, p(0)[0], 40, BLUE, 3)
+    s.arrow(x, 40, p(50)[0], 40, ORANGE, 3)
+    s.line(x, 32, x, 76, GREY, 1.5, '4 4')
+    s.text(60, 246, t['left'].format(num(90 * float(MEAN), 0)), BLUE, 'start', 16, True)
+    s.text(640, 246, t['right'].format(num(sum(w * (v - float(MEAN)) for v, w in BOOK.items() if v), 0)), ORANGE, 'end', 16, True)
+    return s
+
+
+def grand(t, num):
+    s = Sheet(700, 372)
+    s.text(40, 26, t['before'], at='start', bold=True)
+    rod(s, 40, 78, 58, float(MEAN), {0: 90, 10: 6, 50: 4}, dict(t, gram=''), num, step=50)
+    s.text(116, 136, t['at'].format(num(float(MEAN))), at='start', size=15)
+    s.text(40, 210, t['after'], at='start', bold=True)
+    rod(s, 40, 262, 580, float(BIG), {0: 89, 10: 6, 50: 4, 500: 1}, dict(t, gram=''), num, top=500, step=50)
+    s.text(116, 320, t['at'].format(num(float(BIG))), at='start', size=15)
+    s.text(620, 318, t['gram'].format(1), size=15, bold=True)
+    return s
+
+
+def sums_(t, num):
+    s = Sheet(700, 330)
+    p = s.plane(70, 280, 14, (0, 40), (0, 4), step=10, unit_y=60, num=num, numbers=False)
+    for i in range(0, 41, 10):
+        s.text(*p(i, 0)[:1], 300, num(i), GREY, size=14)
+    for j in range(1, 5):
+        s.line(*p(0, j), *p(40, j), PALE, 1)
+        s.text(58, p(0, j)[1] + 5, num(j), GREY, 'end', 14)
+    s.line(*p(0, 2), *p(40, 2), BLUE, 1.5, '6 5')
+    for n in range(1, 41):
+        s.dot(*p(n, float(first_head(n))), BLUE, 4)
+        s.dot(*p(n, hiccups(n)), ORANGE, 4)
+    s.text(p(40, 2)[0], p(0, 2)[1] + 24, t['coin'], BLUE, 'end', 16, True)
+    s.text(p(28, 0)[0], p(0, 3.35)[1], t['hic'], ORANGE, 'end', 16, True)
+    s.text(p(40, 0)[0], 322, t['hooks'], at='end', size=15)
+    s.text(84, 30, t['total'], at='start', size=15)
+    return s
+
+
+def way(t, num):
+    s = Sheet(700, 215)
+    s.road(t['road'], w=206)
+    return s
+
+
+def draw(lang, t, num):
+    for i, make in enumerate((book, offers, level, grand, sums_, way)):
+        make(t, num).save(f'{i + 1:02d}', lang, t['titles'][i])
+
+
+both(draw, TEXT)

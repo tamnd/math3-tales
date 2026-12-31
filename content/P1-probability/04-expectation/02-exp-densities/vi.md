@@ -1,238 +1,147 @@
 ---
 title: Thanh cân không kẽ hở
+form: 2
+quote: "Tôi đặt một tấm ván biết giữ thăng bằng. Họ gửi đến một tấm ván và một tờ hóa đơn, và chỉ tờ hóa đơn là cân đối."
+by: "Ông Edmund, thư gửi bác thợ mộc"
 ---
 
-::: sofar
-**Chuyện đã qua.** Ông Edmund ở Chi nhánh Có Lẽ bảo hiểm mọi thứ có thể xảy ra. Giá của ông đến từ kinh nghiệm, và vì thế mà sai. Một bà khách xách túi lưới đến vào giữa trưa và mua đúng dòng rẻ quá. Hôm qua Alice treo tám ngày gió thành những chiếc vòng trên đòn rèm. Cái đòn thăng bằng ở số ba, và ba là giá công bằng. Bây giờ phải cân cả cái bảng. Dòng tiếp theo là đội kèn của lính cứu hỏa. Họ bắt đầu lúc sáu giờ và thích nghỉ lúc nào thì nghỉ.
+Hãng phà chỉ có một nguyện vọng giản dị. Phà trễ bao nhiêu phút thì họ muốn được trả bấy nhiêu xu, tiền trả sau chuyến đi, còn giá thì phải biết trước chuyến đi. Thế là ông Edmund phải treo độ trễ lên thanh đồng của mình, và rắc rối bắt đầu từ đó. Ông cầm cái móc của vạch 10 phút. Nhưng có bao giờ phà trễ tròn 10 phút đâu. Nó trễ 9 phút và một tí, hoặc 10 phút và một tí, mà mỗi lần cái "một tí" ấy lại một khác.
+
+Độ trễ có thể là bất cứ số nào từ 0 đến 60, và không số riêng lẻ nào có trọng lượng. Xác suất để phà trễ đúng 10 phút, đúng đến từng phần nghìn tỉ của giây, là 0. Cứ treo từng quả cân như thế thì thanh đồng trống trơn đến muôn đời.
+
+## Một cái nêm bằng gỗ
+
+Thứ ông Edmund có trong tay là nhật ký của 36 chuyến phà, chia theo từng mười phút:
+
+| Độ trễ (phút) | 0 đến 10 | 10 đến 20 | 20 đến 30 | 30 đến 40 | 40 đến 50 | 50 đến 60 |
+|---|---:|---:|---:|---:|---:|---:|
+| Số chuyến | 11 | 9 | 7 | 5 | 3 | 1 |
+
+Số sau kém số trước đúng 2, nên ta chọn một mô hình đơn giản. Xác suất có một **độ dày**, dày nhất ở 0 rồi giảm theo một đường thẳng, đến 60 thì hết. Ở phút thứ $x$, độ dày là $\frac{60-x}{1800}$. Số $1800$ có mặt ở đó để tất cả cộng lại bằng 1: tam giác dài $60$, cao $\frac{60}{1800}=\frac1{30}$ có diện tích đúng bằng 1. Độ dày không phải là xác suất. Xác suất là diện tích: phà trễ từ 0 đến 10 phút với xác suất $\frac{11}{36}$, bằng diện tích của mảnh đầu tiên, khớp với nhật ký.
+
+Bác thợ mộc đẽo cho ông một cái mẫu bằng gỗ dài bằng cánh tay, một đầu dày, đầu kia mỏng dần thành một cạnh sắc. Vật như thế gọi là cái nêm. Bây giờ chẳng còn quả cân nào treo trên móc. Chính gỗ là trọng lượng, và chỗ nào cũng có một ít.
+
+![Hình 1. Các cột của nhật ký và cái nêm thay cho chúng. Diện tích trên mỗi đoạn là xác suất độ trễ rơi vào đoạn ấy.](figs/01-vi.svg)
+
+Phải đặt ngón tay ở đâu? Oliver bảo ở 30, vì cái nêm chạy từ 0 đến 60. Nó đổ ngay về đầu dày, trúng vò mực, vì ba phần tư số gỗ nằm bên trái vạch 30. Cậu bèn nghĩ ra một cách khôn hơn. Cậu tìm cái vạch chia đôi số gỗ, mỗi bên một nửa, ở khoảng $17{,}6$ phút, rồi đặt ngón tay vào đó. Cái nêm lại đổ, lần này về phía đầu mỏng.
+
+Ai cũng ngạc nhiên. Hai nửa nặng bằng nhau mà vẫn không thăng bằng! Nhưng hai nửa ấy không ở cách ngón tay như nhau. Nửa trái thì ngắn và nằm sát ngón tay. Nửa phải thì dài, những mẩu cuối nằm tít ngoài xa. Ngón tay không chỉ hỏi có bao nhiêu gỗ. Nó hỏi bao nhiêu gỗ, nhân với cách bao xa.
+
+![Hình 2. Ba chỗ đặt ngón tay. Chỉ ở vạch 20 cái nêm mới nằm ngang.](figs/02-vi.svg)
+
+## Cưa thành từng lát
+
+Ở 4.1 ta đã biết cách làm: giá trị nhân trọng lượng, rồi cộng lại. Vậy là Alice cưa. Cô bé cưa cái nêm ở mỗi vạch mười phút và được sáu lát, nặng $\frac{11}{36},\frac9{36},\frac7{36},\frac5{36},\frac3{36},\frac1{36}$. Rồi cô treo mỗi lát vào một cái móc ở mép trái của nó, tức là ở 0, 10, 20, và tiếp tục như thế. Làm vậy nghĩa là cô bớt mọi độ trễ xuống số tròn chục. Bây giờ thanh đồng lại có móc, và cô tính như cũ:
+
+$$\frac{0\cdot11+10\cdot9+20\cdot7+30\cdot5+40\cdot3+50\cdot1}{36}=\frac{550}{36}\approx15{,}28$$
+
+Giá này quá thấp, vì cô đã rút ngắn mọi độ trễ. Nhưng không độ trễ nào bị rút quá 10 phút, nên giá đúng chỉ có thể cao hơn nhiều nhất 10 xu. Muốn tốt hơn thì cưa mỏng hơn. Bảng dưới đây cho biết kết quả với những lát ngày càng mỏng. Các tổng được tính theo đúng cách trên, bằng một cái máy không biết mệt.
+
+| Bề rộng một lát | Giá khi làm tròn xuống | Thấp hơn giá đúng nhiều nhất |
+|---|---:|---:|
+| 10 phút | 15,28 | 10 |
+| 5 phút | 17,57 | 5 |
+| 1 phút | 19,50 | 1 |
+| 6 giây | 19,95 | 0,1 |
+
+![Hình 3. Những lát mười phút và năm phút. Mỗi lát treo ở mép trái của nó, nên lát càng mỏng thì thanh đồng càng giống cái nêm.](figs/03-vi.svg)
+
+Giá cứ tăng dần, và khoảng trống còn lại cho giá đúng thu nhỏ dần về 0. Chỉ có một số nằm vừa trong khoảng trống của mọi hàng, dù lát có mỏng đến đâu. Đó là 20, ở một phần ba quãng từ đầu dày sang đầu mỏng. (Bạn cứ lấy một miếng phô mai hình nêm mà thử.)
+
+Hãy nhìn một lát mỏng ở vạch $x$. Trọng lượng của nó là độ dày nhân bề rộng. Sức kéo của nó là $x$ nhân độ dày nhân bề rộng. Cả cái nêm là tổng của mọi sức kéo ấy, khi các lát mỏng dần, mỏng mãi. Một tổng như vậy gọi là **tích phân**. Nó là một diện tích ghép từ những tấm ván mỏng, và tập N1 kể cách tìm ra nó mà không cần cưa. Nếu $f(x)$ là độ dày ở $x$, ta viết
+
+$$\mathbb{E}[X]=\int_{-\infty}^{\infty}x\,f(x)\,dx$$
+
+Dấu $\int$ là chữ S kéo dài, chữ đầu của "summa", tiếng Latinh nghĩa là tổng. Ký hiệu $dx$ là bề rộng của một lát. Hai đầu nói rằng ta đi hết cả đường thẳng, còn chỗ nào không có gỗ thì $f$ bằng 0 và chẳng góp gì. Với cái nêm, $\int_0^{60}x\cdot\frac{60-x}{1800}\,dx=20$. Hãng phà trả 20 xu, và quy tắc của thanh đồng vẫn còn nguyên: giá trị nhân trọng lượng, cộng tất cả lại.
+
+::: {.verse}
+**Cái nêm**
+
+| Cái nêm đầu nhỏ đầu to,
+| Kê vào chính giữa, đổ vò mực đen.
+| Chia đôi gỗ, lại kê lên,
+| Lần này đầu nhọn chúi liền xuống sân.
+| Mạt cưa cũng có phần cân,
+| Nằm xa thì sức kéo dần lớn thêm.
+| Một phần ba, đặt tay êm:
+| Cái nêm nằm thẳng, im lìm không nghiêng.
 :::
 
-Đêm qua có gió. Cái ô của bà khách xách túi lưới về nhà không một vết xước, thế là bà mất hai xu chẳng được gì. Ông đưa thư thấy bà bên cửa sổ, và ông bảo trông bà rất hài lòng.
+## Ba chỗ không giống nhau
 
-"Vậy là bà ấy tính sai!" ông Edmund nói.
+Vậy một tấm ván có ba chỗ đáng để ý: chỗ dày nhất, chỗ chia đôi số gỗ, và chỗ giữ thăng bằng. Khi nói "thường thì", người ta hay lẫn chỗ nọ với chỗ kia. Với cái nêm, ba chỗ ấy là 0; $17{,}6$ và 20.
 
-"Không ạ," Alice nói. "Bà ấy tính đúng, và gió không vào bà ấy. Đó là hai chuyện khác nhau."
+![Hình 4. Tấm ván phẳng, cái nêm, và tấm ván có đuôi dài. Ngón tay chỉ trung bình, đường gạch đứt chia số gỗ thành hai nửa bằng nhau.](figs/04-vi.svg)
 
-Ông Edmund ghi câu ấy lại để nghĩ sau. Rồi ông đẩy cuốn sổ xám qua quầy. Ông đã ngồi bên cửa sổ mở nghe đội kèn ba mươi sáu buổi tối, tay cầm đồng hồ. Nhìn mặt ông là biết.
+Nếu tấm ván dày như nhau từ 0 đến 60 thì chỗ chia đôi và chỗ thăng bằng cùng ở chính giữa, ở vạch 30. Tấm ván thứ ba là của bưu điện. Một lá thư có thể đi bao nhiêu ngày cũng được, và cứ sau $6{,}9$ ngày thì độ dày còn một nửa, mà không bao giờ về hẳn 0. Sau $6{,}9$ ngày, một nửa số thư đã đến nơi. Nhưng trung bình lại là 10 ngày, vì có vài lá lang thang cả tháng. (Tấm ván này gọi là phân phối **mũ**, và N1 có công cụ để tính tích phân của nó.) Nếu ông trưởng bưu cục nói "một nửa số thư của chúng tôi đi chưa đến một tuần", còn ông Edmund nói "trung bình tôi phải chờ mười ngày", thì cả hai đều nói thật mà vẫn cãi nhau được.
 
-"Họ không bao giờ chơi quá chín giờ," ông nói. "Tiếng cồng to hơn. Vậy là từ không đến ba tiếng. Tôi lấy điểm giữa, một rưỡi." Ông nhìn hai anh em. "Tôi biết rồi. Mỗi số mấy lần. Nhưng ở đây không làm thế được. Xem này."
+## Ngọn đèn và bức tường dài
 
-## Ba mươi sáu chiếc vòng
+Vị khách cuối cùng trong ngày là ông trưởng bến cảng. Trên bến có một ngọn đèn xoay, trước mặt nó là một bức tường thẳng chạy dọc bờ biển về cả hai phía, dài đến mức chưa ai đi hết. Đèn cách tường một trăm bước. Tối đến, có người đẩy cho đèn quay. Nó dừng ở một hướng bất kỳ, mọi hướng về phía tường đều như nhau, và rọi một đốm sáng lên tường. Ông trưởng bến muốn một hợp đồng về đốm sáng ấy: cứ mỗi trăm bước về bên phải điểm giữa thì văn phòng trả ông 1 xu, cứ mỗi trăm bước về bên trái thì ông trả văn phòng 1 xu.
 
-Tối đầu tiên đội kèn nghỉ lúc 8 giờ 17. Tối thứ hai lúc 7 giờ 41. Rồi đến 8 giờ 52, 6 giờ 38, 8 giờ 36. Oliver treo vòng lên cái đòn mà cậu đã vạch từ sáu giờ đến chín giờ. Sau chiếc thứ mười, cậu phải vạch thêm vào giữa các vạch. Sau chiếc thứ hai mươi thì giữa các vòng không còn kẽ hở nào, và chiếc nọ giẫm lên chân chiếc kia.
+"Cái này thì miễn phí," Oliver nói. "Trái phải như nhau. Nó phải thăng bằng ở số 0."
 
-"Chỗ nào cũng có một chiếc," cậu nói.
+Nghe rất có lý. Bác thợ mộc bắt tay làm tấm ván, dày ở giữa, mỏng dần về hai bên. Nhưng khi đèn gần như chiếu dọc theo tường thì đốm sáng văng ra rất xa, nên tấm ván không có đầu nào là đầu cuối. Bốn giờ chiều, nó thò ra ngoài cửa sổ. Năm rưỡi, nó chạm đến bưu điện và làm đổ một chồng thư hỏa tốc. Ông Edmund không gửi lời xin lỗi.
 
-"Mà chẳng chỗ nào có hai," Alice nói. "Mỗi chiếc nặng một phần ba mươi sáu. Nhưng nếu ông ấy nghe thêm một năm nữa thì mỗi chiếc gần như chẳng nặng gì."
+![Hình 5. Ngọn đèn và bức tường nhìn từ trên xuống. Góc tăng những bước bằng nhau thì trên tường là những bước ngày càng dài.](figs/05-vi.svg)
 
-"Vậy cả cái đòn chẳng nặng gì à?"
+Trong lúc ấy, Alice hỏi riêng sức kéo của nửa bên phải. Ta đo bằng đơn vị một trăm bước. Khi đó độ dày ở $x$ là $\frac1{\pi(1+x^2)}$, một kết quả về các góc mà ta mượn của cuốn cẩm nang. Có nó, máy cộng được các lát từ 0 đến một vạch nào đó:
 
-"Không. Cả cái đòn nặng một."
+| Nửa phải, tính đến vạch | 10 | 100 | 1000 | 10 000 |
+|---|---:|---:|---:|---:|
+| Sức kéo | 0,73 | 1,47 | 2,20 | 2,93 |
 
-Chuyện này hai anh em đã biết từ con tàu thư. Một khoảnh khắc riêng lẻ không có xác suất nào cả, chỉ một quãng mới có. Thế là Alice thôi nhìn từng chiếc vòng. Cô dồn chúng thành đống, mỗi nửa giờ một đống. Đống đầu có một chiếc. Đống thứ hai có ba, rồi năm, bảy, chín và mười một.
+Mỗi chặng mới dài gấp mười chặng trước và lại góp thêm chừng ấy, khoảng $0{,}73$. Lý do nằm ở độ dày. Xa gấp mười thì gỗ mỏng đi khoảng một trăm lần. Nhưng chặng ấy rộng gấp mười, gỗ trên đó lại cách ngón tay xa gấp mười, thế là bù lại vừa đủ. Có vô số chặng như vậy, nên sức kéo của nửa phải lớn hơn mọi con số. Nửa trái cũng thế.
 
-"Càng chơi lâu họ càng thích nhạc," cô nói.
+Và bây giờ số 0 của Oliver không đứng vững nữa. Cưa tấm ván vô tận ở hai chỗ cách đều điểm giữa thì phần còn lại thăng bằng ở 0. Nhưng nếu bên phải cưa xa gấp đôi bên trái thì tổng các sức kéo là khoảng $0{,}22$, dù cưa xa đến đâu. Xa gấp mười thì được $0{,}73$. Đốm sáng vẫn là đốm sáng ấy, chỉ có chỗ cưa đổi. Một con số còn tùy người ta cưa ở đâu thì không phải là con số của ngọn đèn. Vậy tấm ván này **không có trung bình**, dù hai bên trông giống hệt nhau.
 
-"Tôi thì không," ông Edmund nói.
+![Hình 6. Máy chọn ngẫu nhiên 10 000 độ trễ và 10 000 góc (số khởi đầu là 7), sau mỗi lần chọn lại tính trung bình. Trung bình của độ trễ ổn định dần ở gần 20. Trung bình của đốm sáng vẫn nhảy mỗi khi có một đốm văng ra xa. Đây là hình minh họa, không chứng minh điều gì.](figs/06-vi.svg)
 
-Oliver lùi lại một bước. Các đống cao dần từ trái sang phải, đều đặn, như một con dốc. Và cậu có cảm giác hôm nay đã gặp con dốc này rồi. Cậu đã vấp phải nó.
+Vì thế mà điều kiện ở 4.1 trở lại. Hãy đổi mọi sức kéo thành số dương rồi cộng trên cả đường thẳng. Chỉ khi tổng ấy hữu hạn, tấm ván mới có trung bình. Ông trưởng bến không mua được hợp đồng. Ông được mời một chén trà, còn bác thợ mộc nhận lại tấm ván, hay đúng hơn là phần mà bưu điện chịu trả.
 
-"Ông Edmund ơi," cậu nói, "ông cho cháu mượn cái cửa được không ạ?"
+## Con đường đã đi
 
-"Cái cửa?"
+![Hình 7. Đường đi từ nhật ký đến cái giá.](figs/07-vi.svg)
 
-"Chỉ cái ở dưới nó thôi ạ."
+Vậy là ông Edmund có hai cách. Thứ gì đếm được thì dùng thanh đồng có móc, thứ gì trôi liền một mạch thì dùng tấm ván. Ông ghi mỗi cách vào một tấm thẻ.
 
-## Cái nêm
-
-Từ hôm thứ Hai cánh cửa mới đóng không khít, và từ hôm thứ Hai dưới cửa có một cái nêm bằng gỗ sồi. Đầu này mỏng như tờ giấy, đầu kia dày bằng nắm tay, còn ở giữa thì dày lên đều đều. Nó dài ba gang tay.
-
-Oliver đặt nó lên quầy, bên cạnh các đống vòng. "Một gang là một giờ," cậu nói. "Ở đầu mỏng là sáu giờ, và gần như không có gỗ, vì chẳng mấy khi đội kèn nghỉ lúc ấy. Ở đầu dày là chín giờ. Cháu có cưa nó thành từng khúc hay không thì vẫn là con dốc ấy. Nhưng cái này không có kẽ hở!"
-
-"Và nó có trọng lượng," Alice nói.
-
-"Còn anh thì có ngón tay."
-
-Bây giờ cũng đến lượt bạn. Cái nêm dài ba gang và dày lên đều đều. Ngón tay phải kê dưới chính giữa, ở một rưỡi? Hay lệch về phía đầu dày, và lệch bao nhiêu?
-
-Ông Edmund muốn xem một rưỡi thì sao. Cái nêm rơi xuống ngón cái của ông, đầu dày rơi trước. Oliver dời ngón tay sang phải, qua một gang ba phần tư. Đúng hai gang thì cái nêm nằm yên. Cậu bỏ tay kia ra.
-
-"Tám giờ," cậu nói. "Hai tiếng. Hai xu!"
-
-![Hình 1. Ba mươi sáu buổi tối, xếp thành đống theo từng nửa giờ, và cái nêm có cùng một con dốc. Cả hai thăng bằng ở tám giờ.](figs/2-wedge.svg)
-
-"Hai phần ba quãng đường," giáo sư nói. Trước mặt ông là một lát pho mát cũng cắt hình nêm, và ông vừa kiểm lại trên cái nĩa. "Cái nêm nào cũng vậy."
-
-Ông Edmund xóa một rưỡi và viết số hai. Đồng hồ thành phố đánh chuông, và chuông cửa reo. Bà khách mũ xanh chào rồi đọc cái bảng từ trên xuống dưới. Đến dòng đội kèn bà dừng một thoáng. Bà nhìn số hai mới viết, rồi nhìn cái nêm trên quầy. Bà gật đầu với nó, như người ta gật đầu với hàng xóm.
-
-"Cây đèn quay," bà nói. Bà đặt năm xu lên quầy.
-
-"Nhưng đó là dòng đắt nhất của tôi!" ông Edmund nói khi bà đã đi.
-
-Chẳng ai nói gì. Cánh cửa đóng sầm lại, vì dưới nó không còn gì kê.
-
-## Cây đèn quay quá xa
-
-Dưới cảng, đối diện con đê dài, có một cây đèn trên cột. Cả ngày nó quay tròn, và rọi một đốm sáng lên bức tường của con đê. Bức tường cách cây đèn đúng một cuộn dây. Tám giờ tối thì một bộ máy đồng hồ nhả ra, và cây đèn dừng lại, đang ở đâu dừng ở đó. Nội quy cảng ghi rằng ban đêm người gác phải đứng trong ánh sáng. Vì thế tối nào ông cũng đi từ giữa tường đến chỗ đốm sáng. Cứ mỗi cuộn dây ông phải đi thì tờ bảo hiểm trả một xu.
-
-"Các tối trước ông ấy phải đi bao xa ạ?" Alice hỏi.
-
-"Một cuộn dây. Nửa cuộn. Ba. Gần như không. Một," ông Edmund đọc. "Năm xu là nhiều lắm!"
-
-"Thế bức tường dài bao nhiêu ạ?"
-
-Ông Edmund nhìn cô. "Đó là con đê dài," ông nói. "Hai đầu nó đi vào sương mù. Chưa ai đi đến tận cùng."
-
-Giáo sư Abel đặt cái đèn lồng lên quầy, cách tường văn phòng một bước, và úp quanh nó một vỏ hộp thiếc có khe. Ông xoay từ từ. Lúc đầu đốm sáng bò trên tường như ốc sên. Khi cái khe lệch đi nửa góc vuông thì đốm sáng cách điểm giữa một bước. Rồi nó nhanh dần. Nó chạy qua bảng giá, chạy qua cửa sổ, bay ra khỏi cánh cửa mở, và sau đó họ thấy nó trong chớp mắt ở tít trên mái khách sạn.
-
-"Nó nhanh lên," Oliver nói.
-
-"Mà ông có xoay nhanh hơn đâu ạ," Alice nói với giáo sư.
-
-"Ông xoay như kim đồng hồ," giáo sư nói.
-
-"Nhưng ít ra nó thích hai bên như nhau," Alice nói. Cô đã giơ sẵn ngón tay. "Trái và phải giống hệt nhau. Vậy nó thăng bằng ở giữa. Nếu hỏi *ông ấy đứng ở đâu* thì là không, còn hỏi *bao xa* thì mình chỉ lấy một nửa thôi."
-
-"Vậy em tính một nửa ấy đi," Oliver nói.
-
-Cô bắt đầu. Muốn đi xa quá mười cuộn dây thì cây đèn phải dừng lúc gần song song với bức tường, trong một khe hẹp. Mười sáu tối mới có một tối như thế. Muốn xa quá một trăm cuộn thì khe ấy phải hẹp hơn mười lần. Một trăm năm mươi bảy tối mới có một. Cô đặt viên phấn xuống. "Gần như chẳng bao giờ. Mình bỏ đi được."
-
-"Cái bánh cưới cũng gần như chẳng bao giờ," ông Edmund nói. Ông nói khá nhỏ.
-
-Thế là họ không bỏ. Oliver viết thành một hàng. "Từ mười đến một trăm cuộn. Hiếm, nhưng xa. Được gần một xu rưỡi. Từ một trăm đến một nghìn. Hiếm hơn mười lần." Cậu tính. Cậu nhăn trán rồi tính lại. "Lại một rưỡi. Hiếm hơn mười lần, nhưng *xa* hơn mười lần. Bù cho nhau hết."
-
-"Còn từ một nghìn đến mười nghìn?"
-
-"Một rưỡi." Bây giờ cậu viết nhanh hơn. "Lúc nào cũng một rưỡi. Quãng nào cũng kéo mạnh bằng quãng trước. Mà bức tường thì không hết."
-
-![Hình 2. Mỗi quãng tường dài gấp mười quãng trước, và đốm sáng dừng ở đó ít đi mười lần. Vì thế quãng nào cũng kéo như nhau.](figs/2-stretches.svg)
-
-Alice nhìn ngón tay mình. Cô vẫn giơ nó ở giữa. "Bên trái nó kéo mãi không thôi," cô nói chậm rãi. "Bên phải nó cũng kéo mãi không thôi. Em cứ nghĩ thế thì chẳng bên nào thắng."
-
-"Cháu dời sang một cuộn dây xem," giáo sư nói.
-
-Cô dời ngón tay. "Bên trái vẫn mãi không thôi. Bên phải cũng vậy ạ."
-
-"Còn sang một trăm cuộn?"
-
-"Vẫn thế." Cô hạ ngón tay xuống. "Nếu chỗ nào cũng là điểm giữa thì chẳng chỗ nào là điểm giữa cả."
-
-Mặt ông Edmund đã xám ngoét, nhưng nhờ cái áo khoác nên khó nhận ra. "Vậy nó giá bao nhiêu?" ông hỏi.
-
-"Chẳng bao nhiêu," Oliver nói. "À không, không phải là không xu. Nó không có giá. Giá nào thì cũng có một bức tường đủ dài làm cho giá ấy thành rẻ quá."
-
-## Tám giờ
-
-Tối ấy cả bọn đứng trên con đê. Sương dày như dạ. Cây đèn quay, và đốm sáng từ trong màn xám bên trái hiện ra, bò qua chỗ họ, rồi bay vào màn xám bên phải. Người gác đi đôi ủng tốt.
-
-Bà khách mũ xanh ngồi trên một cọc buộc tàu, cái túi lưới đặt trên lòng.
-
-Đúng tám giờ có tiếng tách. Đốm sáng đứng yên, cách điểm giữa hai cuộn dây. Người gác đi đến đó, chưa hết một phút, và đặt cái ghế đẩu xuống.
-
-"Hai xu," ông Edmund nói. Ông đưa cho bà. Ông đã thu của bà năm xu, vậy là lãi ba. Mặt ông tái đến nỗi Oliver phải đỡ tay ông.
-
-![Hình 3. Thứ Ba, tám giờ. Đốm sáng đã dừng cách điểm giữa hai cuộn dây.](figs/2-mole.svg)
-
-Bà bỏ hai xu vào túi lưới. "Đáng tiền lắm," bà nói. Đó là câu đầu tiên bà nói với họ mà không có trên bảng. Rồi bà về nhà.
-
-Ông Edmund xách đèn lồng leo dốc về văn phòng. Ông lấy cọ sơn kín dòng cây đèn quay, sơn hai lượt.
+Sáng hôm sau, một bác thợ làm đèn bước vào. "Đèn của tôi có dầu đủ cho mười giờ," bác nói. "Có cái không chịu cháy. Nó sáng đúng 0 giờ. Có cái tắt vào một lúc bất kỳ. Lại có cái cháy đến cùng, đúng 10 giờ. Vậy trung bình một cái đèn của tôi sáng được bao lâu?" Ông Edmund nhìn tấm thẻ thứ nhất, nhìn tấm thẻ thứ hai, rồi lật xem mặt sau của cả hai. Biết làm thế nào với một con số vừa thuộc loại này, vừa thuộc loại kia?
 
 ## Bí mật toán học
 
-::: verse
-| Xa mười lần, hiếm mười lần,
-| đoạn nào cũng góp một phần như nhau.
-| Tường dài có hết được đâu,
-| trung bình chẳng có, buồn rầu ích chi.
+> Cho biến ngẫu nhiên $X$, tức một con số phụ thuộc vào ngẫu nhiên, có hàm mật độ (độ dày) $f$. Nghĩa là $\mathbb{P}(a\le X\le b)$ bằng diện tích dưới $f$ từ $a$ đến $b$.
+>
+> **Trung bình:** nếu $\displaystyle\int_{-\infty}^{\infty}\lvert x\rvert\,f(x)\,dx$ hữu hạn thì $\displaystyle\mathbb{E}[X]=\int_{-\infty}^{\infty}x\,f(x)\,dx$. Nếu không hữu hạn thì $X$ không có trung bình. Khi đó, riêng với $X\ge0$, ta viết $\mathbb{E}[X]=\infty$.
+>
+> **Phân phối đều từ $a$ đến $b$:** độ dày là $\dfrac1{b-a}$, trung bình là $\dfrac{a+b}2$.
+>
+> **Phân phối mũ, $\lambda>0$:** độ dày là $\lambda e^{-\lambda x}$ với $x\ge0$, trung bình là $\dfrac1\lambda$.
+>
+> **Ngọn đèn (phân phối Cauchy):** độ dày là $\dfrac1{\pi(1+x^2)}$, không có trung bình.
 
-*Tối thứ Ba, ông Edmund vừa sơn kín dòng ấy vừa đọc mấy câu này, và ông đọc hai lần.*
+Chữ $\lambda$, đọc là "lam-đa", là một tốc độ. Thư của bưu điện có $\lambda=\frac1{10}$ cho mỗi ngày, nên trung bình là 10 ngày. Số $e\approx2{,}718$ là cơ số của sự tăng trưởng tự nhiên, bạn đã gặp ở N1.
+
+## Sổ tay của Alice
+
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| Trung bình của một độ dày | Một ngón tay dưới cái nêm | Tìm giá công bằng cho thời gian, độ dài |
+| Các lát | Lưỡi cưa cắt ngày càng mỏng | Thấy rằng tích phân vẫn là tổng quen thuộc |
+| Chỗ chia đôi và chỗ thăng bằng | Cái nêm đổ về đầu mỏng | Không lẫn "một nửa số lần" với "trung bình" |
+| Không có trung bình | Tấm ván đi sang bưu điện | Thử sức kéo từng bên trước khi tin vào sự đối xứng |
+
+## Thử nghĩ xem
+
+1. Quay ngược cái nêm lại, để đầu mỏng ở 0 và đầu dày ở 60. Nó thăng bằng ở đâu? Vì sao không cần tính?
+2. Vì sao Alice treo mỗi lát ở mép trái? Nếu cô treo tất cả ở mép phải thì sao?
+3. Một tấm ván bắt đầu ở 1, có độ dày $\frac1{x^2}$ với mọi $x\ge1$. Diện tích của nó là 1. Nó có trung bình không?
+
+::: {.answers}
+**Lời giải.** 1. Ở 40. Vẫn là cái nêm ấy nhìn trong gương, nên ngón tay ở một phần ba quãng tính từ đầu dày, tức là cách 60 đúng 20. 2. Treo ở mép trái thì giá nào cũng quá thấp, treo ở mép phải thì giá nào cũng quá cao, nhưng lệch không quá bề rộng một lát. Giá đúng kẹp ở giữa. Cả hai cách đều dẫn đến 20. 3. Không có trung bình hữu hạn. Sức kéo của một lát là $x\cdot\frac1{x^2}=\frac1x$ nhân với bề rộng. Từ 1 đến 10, từ 10 đến 100 và cứ thế, mỗi chặng góp thêm chừng ấy như nhau, giống ngọn đèn. Vậy trung bình là vô cực.
 :::
 
-Cho $X$ có mật độ $f$. Khi ấy xác suất của một quãng là diện tích phía trên nó, và mỗi giá trị riêng lẻ có xác suất bằng không. **Kỳ vọng** của $X$ là
+## Ghi chú lịch sử
 
-$$E[X] = \int_{-\infty}^{\infty} x \, f(x)\, dx, \quad \text{nếu} \quad \int_{-\infty}^{\infty} |x|\, f(x)\, dx < \infty.$$
+**Đường cong bị gọi nhầm tên.** Đường viền của tấm ván cho ngọn đèn đã có từ lâu. Guido Grandi nêu cách dựng nó năm 1703, và về sau gọi nó là *versiera*, từ một chữ Latinh chỉ sợi dây xoay cánh buồm. Maria Gaetana Agnesi dùng tên ấy trong cuốn giáo khoa tiếng Ý năm 1748. Người dịch sách sang tiếng Anh, John Colson, đọc nhầm thành *l'aversiera*, nghĩa là "mụ phù thủy", và từ đó trong tiếng Anh nó mang tên "phù thủy Agnesi". Năm 1824 Poisson dùng nó để nói về xác suất, năm 1853 Cauchy trở lại với nó. Ngày nay, phân phối của ngọn đèn, cái phân phối không có trung bình, mang tên Cauchy.
 
-Đó vẫn là cái tổng của truyện 4.1. Chỉ có trọng lượng $p(x)$ của một chiếc vòng đã thành trọng lượng $f(x)\,dx$ của một lát mỏng.
-
-**Đội kèn.** Với số giờ tính từ sáu giờ, mật độ là $f(t) = \frac{2t}{9}$ từ 0 đến 3. Vậy
-
-$$E[T] = \int_0^3 t \cdot \frac{2t}{9}\, dt = \left[ \frac{2t^3}{27} \right]_0^3 = 2.$$
-
-Có thể nhìn ra tích phân từ đâu mà đến. Hãy cắt ba tiếng thành các lát, rồi dời mỗi buổi tối về đầu bên trái của lát chứa nó. Với mỗi lát một giờ ta được $\frac{13}{9}$, ít quá. Với đầu bên phải ta được $\frac{22}{9}$, nhiều quá. Với 300 lát thì hai kết quả chỉ còn cách nhau $\frac{1}{100}$, và số 2 nằm ở giữa.
-
-**Hai tấm gỗ nên nhớ.** Nếu mọi giá trị từ $a$ đến $b$ đều như nhau thì tấm gỗ phẳng, và nó thăng bằng ở chính giữa, tại $\frac{a+b}{2}$. Nếu một sự chờ đợi có mật độ $\lambda e^{-\lambda x}$ với $x \ge 0$ thì tấm gỗ cứ mỏng dần mãi, nhưng nó vẫn thăng bằng, tại $\frac{1}{\lambda}$.
-
-**Cây đèn quay.** Góc trải đều, và đốm sáng ở $x = \tan(\text{góc})$. Theo truyện 3.6 ta được **phân phối Cauchy**, với mật độ
-
-$$f(x) = \frac{1}{\pi(1 + x^2)}.$$
-
-Khi $x$ lớn, số này xấp xỉ $\frac{1}{\pi x^2}$. Vậy $x f(x)$ xấp xỉ $\frac{1}{\pi x}$, và thế là dày quá:
-
-$$\int_0^b \frac{x}{\pi(1+x^2)}\, dx = \frac{1}{2\pi} \ln(1 + b^2) \longrightarrow \infty.$$
-
-Biến ngẫu nhiên như thế không có kỳ vọng. Mật độ hai bên giống hệt nhau, vậy mà số không vẫn không phải trung bình của nó. **Nếu trung bình tồn tại thì mật độ đối xứng có trung bình ở chính giữa. Nhưng trước hết phải kiểm tra xem nó có tồn tại không.**
-
-## Thử tại nhà: hình tam giác trên cây bút chì
-
-Cắt từ bìa cứng một hình tam giác vuông thật dài, dài 30 xăng-ti-mét, một đầu cao 10 xăng-ti-mét. Đặt nằm ngang bên dưới một cây bút chì tròn, rồi lăn qua lăn lại cho đến khi tam giác không nghiêng về bên nào. Đánh dấu chỗ ấy và đo. Nó cách đầu nhọn 20 xăng-ti-mét.
-
-Rồi cắt một hình bất kỳ, đường viền một ngọn núi hay một con mèo, và đoán trước. Chỗ bạn tìm được là trung bình của mật độ có hình ấy.
-
-::: {.play #long-wall}
-![](figs/play-still.svg)
-
-**Ba tấm gỗ và một bức tường.** Hãy kê ngón tay dưới ba tấm gỗ, một tấm phẳng và hai cái nêm. Rồi đến cây đèn. Bạn đặt giá, một trăm tối trôi qua, rồi một trăm tối nữa. Bạn có tìm được cái giá nào đúng mãi không? *Trên giấy: với cây đèn, hãy nhắm mắt xoay cây bút chì quanh một chấm cách một đường thẳng dài một xăng-ti-mét. Kẻ theo hướng bút, và đo xem nó cắt đường thẳng cách điểm giữa bao xa.*
-:::
-
-## Câu đố
-
-1. Một chiếc xe ngựa sẽ đến vào lúc nào đó từ hai đến sáu phút nữa, lúc nào cũng như nhau. Thời gian chờ trung bình là bao nhiêu?
-2. Một đội kèn khác mau mệt. Họ hay nghỉ sớm hơn là nghỉ muộn, và tấm gỗ của họ vẫn là cái nêm ấy, nhưng đầu dày ở sáu giờ. Nó thăng bằng ở đâu?
-3. Một bức tường dài mười cuộn dây về mỗi phía, và nếu đốm sáng trượt ra ngoài thì không phải trả gì. Khi ấy giá công bằng khoảng một xu rưỡi. Với một trăm cuộn thì là bao nhiêu, với một nghìn cuộn thì là bao nhiêu?
-
-::: answers
-**1.** Bốn phút. Tấm gỗ phẳng. **2.** Ở bảy giờ. Cái nêm chỉ quay ngược lại, và bây giờ chỗ ấy cách đầu mỏng ở chín giờ hai gang. **3.** Khoảng 2,9 và 4,4 xu. Mỗi lần bức tường dài gấp mười thì thêm khoảng 1,47 xu, tức là $\frac{2}{\pi} \ln 10$. Năm xu mà ông Edmund thu thì đúng với bức tường dài khoảng 2.600 cuộn dây về mỗi phía.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Một bức tường thật thì cũng hết ở đâu đó, và khi ấy lại có giá công bằng. Nhưng giá này phụ thuộc vào chỗ bức tường hết, chứ hầu như không phụ thuộc vào những gì ta thấy gần cây đèn. Trong thực tế, phân phối này cũng gây phiền như thế: ai xem một trăm buổi tối thì vẫn biết rất ít về cái giá.
-
-Đội kèn thì lại ngoan quá. Trong 36 tối mà có đúng 1, 3, 5, 7, 9 và 11 tối, đó là điều người ta trông đợi, chứ không phải điều người ta nhận được. Đống vòng thật thì thế nào cũng lõm ở đâu đó. Còn cái nêm thì phải dày lên đều. Không thì hai phần ba sẽ sai.
-
-## Trên bến tàu
-
-"Tôi có mất gì đâu," ông Edmund nói. Ông ngồi trước hộp tiền mà không mở. "Hôm nay tôi lãi ba xu. Sao tôi cứ thấy như vừa ngã khỏi con đê?"
-
-"Vì cả ngày ông đứng trên đó ạ," Oliver nói.
-
-Họ đi xuống khách sạn. Sương trên đồi màu xám, còn trước cửa khách sạn thì đáng lẽ phải màu vàng. Thế mà không. Ông Bodmur đứng dưới cây đèn mới, lấy một ngón tay gõ vào nó.
-
-"Nó tắt rồi," ông nói. "Tắt ngay lúc tiếng cồng vang lên. Không chậm một phút nào. Ông ở Sở Đèn bảo nó bị ẩm trên tàu. Bốn cây thì một cây như vậy, còn những cây kia thì tắt trong đêm, thích lúc nào thì tắt lúc ấy."
-
-Alice dừng lại trên bậc thềm. "Bốn cây thì một cây tắt đúng vào một lúc," cô nói. "Còn lại thì lúc nào cũng được."
-
-"Vậy là một chiếc vòng," Oliver nói, "*và* một tấm gỗ."
-
-"Ông Edmund có dòng này trên bảng," Alice nói. "Giá ba cây nến."
-
-## Một tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Có người đã nhầm · Bà phù thủy vốn là sợi dây**
-
-Trong tiếng Anh, đường cong của cây đèn quay có một cái tên lạ: *phù thủy của Agnesi*. Năm 1718 Guido Grandi đặt tên cho nó theo chữ *versoria*, sợi dây dùng để xoay buồm, và trong tiếng Ý chữ ấy thành *versiera*. Năm 1748 Maria Gaetana Agnesi viết về nó trong bộ sách giải tích lớn của bà. Khi John Colson dịch sách ra tiếng Anh, ông đọc *la versiera* thành *l'aversiera*, nghĩa là nữ quỷ. Thế là sợi dây hóa phù thủy, và cái tên ở lại. Năm 1824 chính Poisson nhận ra đường cong này làm gì với các trung bình. Nhưng ngày nay phân phối ấy mang tên Cauchy.
-
-*Nguồn: J. Miller, "Earliest Known Uses of Some of the Words of Mathematics", mục "Witch of Agnesi" và "Cauchy distribution"; "Maria Gaëtana Agnesi", MacTutor, Đại học St Andrews. Dịch từ tiếng Anh.*
-:::
-
-::: links
-**Truyện sau:** 4.3, *Một định nghĩa cho cả hai*, nơi một cây đèn vừa treo vừa nằm trên cái đòn.
-
-**Quay lại:** 3.5, *Không phải xác suất mà là độ dày*. Ở đó một khoảnh khắc không có xác suất, còn con tàu thư thì có độ dày.
-
-**Bưu thiếp từ ga P3** (Lý thuyết xác suất): *"Alice thân mến, chúng tôi lấy trung bình một trăm tối với cây đèn của cô, rồi một triệu tối. Nó chẳng yên hơn chút nào. Thường thì nhiều buổi tối dỗ nhau yên. Mấy buổi này thì không."*
-
-**Trong Math3 Handbook:** P1, mục 4.2, định nghĩa `def:expectation-density`, các ví dụ `ex:exp-density-examples`, `ex:exp-cauchy` và `ex:exp-density-worked`, và cạm bẫy `pit:exp-symmetric-mean`.
-:::
+*Nguồn: MacTutor, Đại học St Andrews: "Maria Gaëtana Agnesi"; Earliest Known Uses of Some of the Words of Mathematics, các mục "Witch of Agnesi" và "Cauchy distribution".*
