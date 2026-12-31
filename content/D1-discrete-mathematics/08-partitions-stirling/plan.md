@@ -22,15 +22,15 @@ D1, Chapter 8, sections 8.1 to 8.5 and the workshop. This page is for writers. T
 | 8.3 | A permutation falls into cycles, because each hand is taken by exactly one other. The first one that comes back is the first one of all | A walk can end in a loop that it did not start in | Everybody takes a left hand that is still free |
 | 8.3 | The cycles do not depend on where one starts. Direction counts, the start does not | (1 4 3) and (3 1 4) are two dances | Three ways to call the same ring |
 | 8.3 | After as many beats as the least common multiple everybody stands at home again | One must try all beats | The song of the dance lasts six beats |
-| 8.3 | c(n,k) = (n-1) c(n-1,k) + c(n-1,k-1): a new dancer goes in behind one of the others, or turns alone | It is the rule of the boats | A late dancer |
+| 8.3 | c(n,k) = (n-1) c(n-1,k) + c(n-1,k-1): a new dancer goes in after one of the others, or turns alone | It is the rule of the boats | A late dancer |
 | 8.3 | The rows add up to n!, and the first column is (n-1)! | There are as many ring dances as boat parties | One table beside the other |
 | 8.3 | x(x+1)(x+2) has the numbers c(3,k) in front of its powers. With signs the two tables undo each other | The two kinds of Stirling numbers have only the name in common | Coloured scarves for each ring |
 | 8.4 | A partition of a number: only the sizes of the groups, and no order | 3+1 and 1+3 are two heaps | Crates that look alike |
 | 8.4 | The smallest row has one crate, or one can take a crate from each row: p(n,k) = p(n-1,k-1) + p(n-k,k) | The rule of 8.1 works here too | Oliver tries four crates in two rows |
-| 8.4 | A heap that is turned on its side is a heap again, and two turns bring it back | Counting rows and counting columns are two problems | Two notes about one heap |
+| 8.4 | A heap that is turned on its side (flipped over the slanting line through its corner, not turned by a quarter) is a heap again, and two turns bring it back | Counting rows and counting columns are two problems | Two notes about one heap |
 | 8.4 | As many heaps with k rows as heaps whose longest row has k crates | One needs a formula for it | Two lists with the same length |
 | 8.4 | Heaps that do not change when they are turned, and heaps with odd, different rows | One must turn all heaps to find them | The corner hooks |
-| 8.4 | The line for heaps: one factor for each size | It is a new kind of sum | The product of Chapter 7 pays the fare |
+| 8.4 | Coins up to size 3 are the heaps with at most three rows | One must list all ways to pay | The freight of eight crates at the ticket window |
 | 8.5 | Three questions make the twelve cases: are the balls alike, are the boxes alike, how many go into a box? | One rule is enough for all of them | The chest that was left on the barge |
 | 8.5 | The four empty drawers are partitions of sets and of numbers | The hard cases need new ideas | Alice finds that boats and heaps are boxes too |
 | 8.5 | To divide by n! is right only when all n! changes of the boxes are different | Boxes without names: divide by n! | 81 divided by 6 is thirteen and a half ways |

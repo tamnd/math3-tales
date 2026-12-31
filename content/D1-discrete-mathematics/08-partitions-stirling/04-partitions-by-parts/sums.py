@@ -26,11 +26,6 @@ def hooks(heap):
     return [2 * (row - i) - 1 for i, row in enumerate(heap) if row > i]
 
 
-def times(a, b):
-    """The product of two series, up to the power 8."""
-    return [sum(a[i] * b[m - i] for i in range(m + 1)) for m in range(9)]
-
-
 HEAP = [5, 3, 3, 1]
 TABLE = [[rule(n, k) for k in range(1, n + 1)] for n in range(1, 9)]
 THREES = [h for h in heaps(8) if len(h) == 3]
@@ -56,8 +51,7 @@ if __name__ == '__main__':
     # the coins
     assert 1 + 4 + 5 == 10 == sum(max(h) <= 3 for h in heaps(8)) == sum(len(h) <= 3 for h in heaps(8))
     assert [sum(h.count(3) == t and max(h) <= 3 for h in heaps(8)) for t in range(3)] == [5, 3, 2]
-    one, two, three = ([int(m % c == 0) for m in range(9)] for c in (1, 2, 3))
-    assert times(times(one, two), three)[8] == 10
+    assert rule(8, 5) == rule(7, 4) + rule(3, 5) == 3 + 0 and len(heaps(20)) == 627
     # the heaps with a mirror
     assert MIRRORS == [[4, 2, 1, 1], [3, 3, 2]] and [hooks(h) for h in MIRRORS] == [[7, 1], [5, 3]]
     assert [h for h in heaps(8) if all(r % 2 for r in h) and len(set(h)) == len(h)] == [[7, 1], [5, 3]]

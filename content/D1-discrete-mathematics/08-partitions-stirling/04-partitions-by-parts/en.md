@@ -1,7 +1,7 @@
 ---
 title: Turn the Heap on Its Side
 form: 2
-quote: "From below I am the longest row. From the side I am five times the lowest. I try to think of the first."
+quote: "She calls me the longest row. He calls me the feet of five stacks. I have not moved."
 by: "The bottom row of a heap of crates"
 ---
 
@@ -15,24 +15,26 @@ Can one heap have two right notes?
 
 All crates are alike. They are put in rows against the wall of the shed, the longest row at the bottom, and no row is longer than the one below it. Otherwise the crates would hang in the air. The ferrywoman had counted the lying rows from the bottom to the top: $5$, $3$, $3$ and $1$. Oliver had counted the standing stacks from the wall outwards: $4$, $3$, $3$, $1$ and $1$. Both had counted every crate once.
 
-![Figure 1. One heap and two notes: four rows for the ferrywoman, five stacks for Oliver.](figs/01-en.svg)
+![Figure 1. One heap and two notes: four rows for the ferrywoman, five stacks for Oliver. The dashed line goes up slantwise from the corner at the wall.](figs/01-en.svg)
 
 Whoever writes a number as a sum of positive whole numbers, without regard to their order, makes a **partition of the number**. The single numbers are its **parts**. In 8.1 we divided people into groups, and it mattered who was with whom. Here nobody has a name, and only the sizes remain. The crossings $12\mid34$, $13\mid24$ and $14\mid23$ all become $2+2$. We always write the largest part first, as the crates demand.
 
-Now turn the heap on its side, so that each stack becomes a row. The heap stays a heap, because the stacks, too, get lower and lower from the wall outwards. The new partition is called the **conjugate** of the old one. If one turns once more, the old one is back. The two notes on the pier were conjugates, and nobody had made a mistake.
+Now turn the heap on its side, so that each stack becomes a row. This is the turn we mean: flip the heap over the dashed line in Figure 1, as one flips a card. The stack at the wall becomes the bottom row, the second stack becomes the second row, and so on. A quarter turn of the paper would not do, for then the crates would hang from the wall or lean to the wrong side.
+
+The flipped heap obeys the rule of the crates, because the stacks, too, get lower and lower from the wall outwards. The new partition is called the **conjugate** of the old one. If one flips once more, the old one is back. The two notes on the pier were conjugates, and nobody had made a mistake.
 
 ::: {.verse}
 **The Missing Heap**
 
-| Her note says five, three, three and one.
-| His note says four, three, three, one, one.
-| Twelve crates in each. So where is his?
-| They search the pier for where it is.
+| The woman wrote down rows, and four
+| Were all the rows she found.
+| The boy wrote stacks, and he had more:
+| Five, standing on the ground.
 |
-| They lift the nets, they wake the cat,
-| They look beneath the place she sat.
-| One heap looked on and said no word.
-| Both notes were right. It had not stirred.
+| They searched the nets, they searched the shed,
+| They looked beneath the cat.
+| One heap was all. He bent his head,
+| And stacks were lying flat.
 :::
 
 ## Why the rule of the boats fails
@@ -65,10 +67,13 @@ For eight crates in three rows that is $p_2(7)+p_3(5)=3+2=5$. Here are all five.
 | $4+2+2$ | 2 | $3+3+1+1$ |
 | $3+3+2$ | 2 | $3+3+2$ |
 
-We need the same edges as before: no crate in no row is one heap. Then the table fills itself, and its last column gives the answer to Oliver's question. Eight crates can be stacked in $22$ ways.
+To begin the table we need one agreement, as with the boats: no crate in no row counts as one heap. Then each number comes from two numbers further up. An empty place in the table means $0$, for three crates cannot lie in five rows. So $p_5(8)=p_4(7)+p_5(3)=3+0=3$. The last column gives the answer to Oliver's question: eight crates can be stacked in $22$ ways.
 
 | Crates | 1 row | 2 | 3 | 4 | 5 | 6 | 7 | 8 | All |
 |---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 1 | 1 | | | | | | | | 1 |
+| 2 | 1 | 1 | | | | | | | 2 |
+| 3 | 1 | 1 | 1 | | | | | | 3 |
 | 4 | 1 | 2 | 1 | 1 | | | | | 5 |
 | 5 | 1 | 2 | 2 | 1 | 1 | | | | 7 |
 | 6 | 1 | 3 | 3 | 2 | 1 | 1 | | | 11 |
@@ -79,29 +84,25 @@ We need the same edges as before: no crate in no row is one heap. Then the table
 
 ## Two questions, one number
 
-Look at the right column of the table with the five heaps. If a heap has three rows, its stack at the wall has three crates. On its side, this stack is the bottom row. So the five turned heaps are exactly the heaps of eight crates whose longest row is $3$. None is missing, because such a heap turned back has three rows. In general:
+Go back to the table with the five heaps and look at its right column. If a heap has three rows, its stack at the wall has three crates. After the flip this stack is the bottom row. So the five turned heaps are exactly the heaps of eight crates whose longest row is $3$. None is missing, because such a heap has three rows when it is flipped back. In general:
 
 There are as many partitions of $n$ with $k$ parts as partitions of $n$ with the largest part $k$.
 
-Nobody had to count for this. A turn of the head pairs the heaps off, one with one.
+Nobody had to count for this, because the flip pairs the heaps off, one with one.
 
-![Figure 4. The five heaps with three rows above, and below each its partner with the longest row 3.](figs/04-en.svg)
+![Figure 4. The five heaps with three rows above, and below each its partner with the longest row 3. Each heap is flipped over the dashed line.](figs/04-en.svg)
 
-This is of use at the ticket window. A crossing costs $8$, and there are coins of $1$, $2$ and $3$. In how many ways can one pay, if the order of the coins does not matter? One wants the partitions of $8$ with no part larger than $3$. Turned on their side, these are the heaps with at most three rows, and the table has them: $1+4+5=10$.
+This is of use at the ticket window. The freight for the eight crates is $8$, and there are coins of $1$, $2$ and $3$. In how many ways can one pay, if the order of the coins does not matter? One wants the partitions of $8$ with no part larger than $3$. Turned on their side, these are the heaps with at most three rows, and the table has them: $1+4+5=10$.
 
-One can check it with the product from Chapter 7, with one factor for each kind of coin:
-
-$$(1+x+x^2+\cdots)(1+x^2+x^4+\cdots)(1+x^3+x^6+\cdots).$$
-
-From the first bracket one takes the ones, from the second the twos, and from the third the threes. The number in front of $x^8$ is the number of ways to pay. With no coin of $3$ there are $5$ ways, with one there are $3$, with two there are $2$, and $5+3+2=10$.
+One can check it with the coins of $3$. With none of them, $8$ is paid in ones and twos, with $0$ to $4$ twos: $5$ ways. With one of them, $5$ is left, with $0$ to $2$ twos: $3$ ways. With two of them, $2$ is left: $2$ ways. That makes $5+3+2=10$.
 
 ## Heaps with a mirror
 
-One of the five heaps, $3+3+2$, stays the same when it is turned. Which others of the $22$ do that? One could turn all of them. It is easier to take such a heap apart.
+One of the five heaps, $3+3+2$, stays the same when it is turned. The dashed line is a mirror for it: both sides look alike. Which others of the $22$ do that? One could turn all of them, but for twenty crates there would already be $627$. It is easier to take such a heap apart.
 
 The bottom row and the stack at the wall together form a hook. They are equally long, and the crate in the corner belongs to both, so the hook has an odd number of crates. Take it away. What is left is again a heap that stays the same when it is turned, and it has a smaller hook. So the hooks are odd and all different.
 
-Conversely, every odd number can be bent in the middle into a hook, and different ones fit into each other. For eight one needs different odd numbers with the sum $8$. These are $7+1$ and $5+3$ and no others. So exactly two heaps have a mirror, $4+2+1+1$ and $3+3+2$.
+Conversely, every odd number can be bent in the middle into a hook. A smaller hook has shorter arms, at least one crate shorter, so it fits into the corner of the larger one. For eight one needs different odd numbers with the sum $8$. These are $7+1$ and $5+3$ and no others. So exactly two heaps have a mirror, $4+2+1+1$ and $3+3+2$.
 
 ![Figure 5. The two heaps of eight crates that stay the same when they are turned, and their hooks.](figs/05-en.svg)
 
@@ -109,20 +110,20 @@ Conversely, every odd number can be bent in the middle into a hook, and differen
 
 ![Figure 6. From two notes to the hooks.](figs/06-en.svg)
 
-If a question about rows is hard, turn it on its side and ask about stacks.
+A question about the number of rows is also a question about the longest row, and one may answer the easier of the two.
 
 ::: {.verse}
 **Ask the Top Row**
 
-| One single crate lies on the top?
+| The top row has one crate, no more?
 | Then lift it off and put it by.
-| One row is gone, and there we stop:
+| You have one row less than before,
 | A smaller heap is left to try.
 |
 | Two crates or more? Then from each row
 | Take one. The rows are all still there.
 | Both kinds are numbers that we know
-| From rows above. We add the pair.
+| From lines above. We add the pair.
 :::
 
 When the crates had been carried away, something was left on the barge that no note had mentioned: an old chest with twelve drawers. On its side stood "Office of Flags". Eight drawers were full of papers. On the other four stood the word *Empty*, and when Alice pulled at them, she found only slips with questions. What rules belong in them, and why did nobody ever find them?
@@ -134,7 +135,7 @@ When the crates had been carried away, something was left on the barge that no n
 > **Rule.** $p_0(0)=1$, $p_0(n)=0$ for $n\ge1$, $p_k(n)=0$ for $n<k$, and for $n\ge k\ge1$
 > $$p_k(n)=p_{k-1}(n-1)+p_k(n-k).$$
 >
-> **Turning.** The conjugate of a partition has as its $j$th part the number of parts that are at least $j$. Two turns give back the partition. So there are as many partitions of $n$ with exactly $k$ parts as with the largest part $k$, and as many with at most $k$ parts as with no part above $k$.
+> **Turning.** To turn a heap means to flip it over the slanting line through its corner. The conjugate of a partition has as its $j$th part the number of parts that are at least $j$. Two turns give back the partition. So there are as many partitions of $n$ with exactly $k$ parts as with the largest part $k$, and as many with at most $k$ parts as with no part above $k$.
 >
 > **Mirror.** There are as many partitions of $n$ that are their own conjugates as partitions of $n$ into different odd parts.
 
@@ -167,6 +168,6 @@ In the heap $5+3+3+1$, four rows have at least $1$ crate, three have at least $2
 
 *Source: J. J. O'Connor and E. F. Robertson, "Norman Macleod Ferrers", MacTutor History of Mathematics Archive.*
 
-**Two hundred rows by hand.** Percy MacMahon, who had been a major in the artillery, worked out by hand in how many ways each number up to $200$ can be partitioned. His table was printed in 1918, and with it G. H. Hardy and Srinivasa Ramanujan could test their new formula. In 1919 Ramanujan asked him whether the number for $1000$ is even or odd. MacMahon replied that he had found in about five minutes that it is odd. Hardy wrote that in calculating MacMahon was "in general, slightly the quicker and more accurate of the two".
+**Two hundred rows by hand.** Percy MacMahon, who had been a major in the artillery, worked out by hand in how many ways each number up to $200$ can be partitioned. His table was printed in 1918, and with it G. H. Hardy and Srinivasa Ramanujan could test their new formula. In 1919 Ramanujan asked him whether the number for $1000$ is even or odd. MacMahon replied that he had found in about five minutes that it is odd. Hardy compared him with Ramanujan and wrote that in calculating MacMahon was "in general, slightly the quicker and more accurate of the two".
 
 *Source: Paul Garcia, "The life and work of Major Percy Alexander MacMahon", PhD thesis, The Open University, 2006, arXiv:1607.01321.*
