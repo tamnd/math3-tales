@@ -115,7 +115,7 @@ Trong lúc khúc củi cuối cháy dần, Alice chép cả chương vào một 
 | Cộng hai ngọn gió | Cái móc chịu bao nhiêu? | $\int f_X(x)f_Y(s-x)\,dx$ | Phân phối của tổng | Chỉ khi hai số độc lập |
 | Cùng lên cùng xuống | Hai thứ đi cùng nhau đến mức nào? | $\operatorname{Cov}(X;\,Y)$ và $\rho$ | Phương sai của tổng | Bằng 0 chưa phải là độc lập |
 | Cọng rơm trên bàn tròn | Chọn bằng cách nào? | $f\cdot\lvert J\rvert$ | Con số mới cho cùng một điểm | Độ dày không phải là xác suất |
-| Cha cao, con bớt cao | Số này nói gì về số kia? | $y=\rho x$, theo đơn vị chuẩn | Đường thẳng tốt nhất | Nó ít dốc hơn Oliver nghĩ |
+| Cha cao, con bớt cao | Số này nói gì về số kia? | $y=\rho x$, đơn vị là độ lệch chuẩn | Đường thẳng tốt nhất | Nó ít dốc hơn Oliver nghĩ |
 
 ::: {.verse}
 **Hai ngọn gió trên một sợi dây**
