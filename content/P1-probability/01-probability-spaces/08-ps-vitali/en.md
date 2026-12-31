@@ -1,5 +1,5 @@
 ---
-title: The Room without a Weight
+title: The Red Nails
 form: 2
 quote: "Applications without a number will be kept until the number is found."
 by: "Rule 9 of the customs house, printed in very small letters"
@@ -19,11 +19,11 @@ For stretches this fits well. The stretch from $0.7$ to $0.9$ is $0.2$ long. Tur
 
 ![Figure 1. A stretch of the ring, and the same stretch turned by 0.25. It passes the fire bucket and is as long as before.](figs/01-en.svg)
 
-So far there was nothing for a spider. But the empty box belonged to a question that a guest had asked long ago, a lady with a bottle of red nail varnish. She had not asked about stretches. She had asked about families.
+But the empty box belonged to a question that a guest had asked long ago, a lady with a bottle of red nail varnish. She had not asked about stretches. She had asked about families.
 
 ## Families
 
-Two nails belong to the same **family** if the way from one to the other is a fraction of the corridor. The nails at $\tfrac13$ and at $\tfrac56$ are related, because half a corridor lies between them. The nail at $0$ has all the fractions as its family. The nail at $\sqrt2-1=0.4142\ldots$ is no fraction. It has a family of its own, for example $0.6642\ldots$, a quarter further on, and $0.1642\ldots$, a quarter back.
+Two nails belong to the same **family** if the way from one to the other is a fraction of the corridor. The nails at $\tfrac13$ and at $\tfrac56$ are related, because half a corridor lies between them. The nail at $0$ has all the fractions as its family. The nail at $\sqrt2-1=0.4142\ldots$ is no fraction (the reason stands below the box). It has a family of its own, for example $0.6642\ldots$, a quarter further on, and $0.1642\ldots$, a quarter back.
 
 Can a nail have a foot in two families? No. If I get from one nail to a second by a fraction, and from there to a third by a fraction, then the whole way is a fraction too, as $\tfrac13+\tfrac14=\tfrac7{12}$. So everybody who is related to my relatives is related to me. **Each nail belongs to exactly one family.**
 
@@ -31,9 +31,13 @@ Can a nail have a foot in two families? No. If I get from one nail to a second b
 
 Now the lady had said: *I take one single nail out of each family, no matter which, and paint it red. How likely is it that the cap will hang on a red nail?*
 
-Oliver's hand went up at once. One nail out of a family of endlessly many, that is next to nothing. So he would write $0$ and give the spider notice.
+Oliver's hand went up at once. One nail out of a family of endlessly many, that is next to nothing. So he would write $0$.
 
-Alice hesitated at another place. How does one do that, take a nail out of *each* family? With the family of $0$ it is easy, I take the $0$. But there are endlessly many families, far too many for a list, because otherwise all the nails would fit on a list as well. And the family of $\sqrt2-1$ has no first nail and no smallest that would offer itself. Nobody has ever been able to state a rule that picks one from each. That it can be done all the same, for all families at one stroke, is a principle of its own in mathematics. It is called the **axiom of choice**, and we take it on trust. Bodmur took it on trust as well. The lady had looked very determined.
+Alice hesitated at another place. How does one do that, take a nail out of *each* family? With the family of $0$ it is easy, one takes the $0$. But the family of $\sqrt2-1$ has no smallest nail that would offer itself. In steps of a thousandth one gets from any member to one that lies in the first thousandth behind the bucket, and with shorter steps still nearer.
+
+Besides, there are too many families for a list. Each family is a list, because the fractions are one. If the families stood on a list too, one could write all the nails on one single list. First comes the first nail of the first family. Then come the second nail of the first and the first of the second family, then the third of the first, the second of the second and the first of the third, and so on. No nail would be forgotten. But yesterday we saw that all the points of a ribbon fit on no list.
+
+No rule is known that picks a nail from each family, and the last history note says what has been proved about this. That it can be done all the same, for all families at one stroke, is a principle of its own in mathematics. It is called the **axiom of choice**, and we take it on trust. Bodmur did the same. The lady had looked very determined.
 
 ## A corridor with twelve nails
 
@@ -50,7 +54,7 @@ In the table every number from $0$ to $11$ stands exactly once. So the four copi
 
 ![Figure 3. The small corridor with its red pattern and the three turned copies. Each nail is used once.](figs/03-en.svg)
 
-It would have been the same with any other choice, as long as she took one from each family. "Then in the big one it is the same," said Oliver, "only with more turns." He was quite right, and he did not suspect what he had said.
+It would have been the same with any other choice, as long as she took one from each family. "Then in the big one it is the same," said Oliver, "only with more turns." He was right.
 
 ## The same thing with endlessly many turns
 
@@ -62,9 +66,9 @@ In the big corridor we may turn by every fraction: by $0$, by $\tfrac12$, by $\t
 
 ![Figure 4. The two halves of the reason. On the left, the red nail of the family is turned onto the nail y. On the right, two turns would need two red nails in one family.](figs/04-en.svg)
 
-So here as well the copies share out the whole wall. They exclude each other in pairs, there is a list of them, and all of them are equally likely. For lists we have the third rule. If $w$ is the number in the box, then
+So here as well the copies share out the whole wall. They exclude each other in pairs, there is a list of them, and all of them are equally likely. For lists we have the third rule. If $p$ is the number in the box, then
 
-$$1=w+w+w+w+\cdots .$$
+$$1=p+p+p+p+\cdots .$$
 
 Bodmur dipped the third pen into the ink.
 
@@ -75,7 +79,7 @@ Bodmur dipped the third pen into the ink.
 | any number above 0 | after some number of copies more than 1 | too much |
 | 0 | 0 + 0 + 0 + ... = 0 | too little |
 
-Oliver read his own $0$ in the last line. He had thought it modest. But if the red nails had the chance $0$, then every copy had it too, the whole wall would weigh nothing, and the cap would hang nowhere. It hangs somewhere every morning.
+Oliver read his own $0$ in the last line. But if the red nails had the chance $0$, then every copy had it too, the whole wall would weigh nothing, and the cap would hang nowhere. It hangs somewhere every morning.
 
 The board with the keys had fallen down in the same way. There one could help oneself by hanging lighter weights further back. Here this is forbidden, because the copies are the same pattern, only turned.
 
@@ -83,9 +87,9 @@ The board with the keys had fallen down in the same way. There one could help on
 **The Empty Box**
 
 | *Put in a crumb,* the pen proposed.
-|     The copies came in line,
+|     Each copy took its share,
 | And long before the list was through
-|     They weighed as much as nine.
+|     Too many crumbs were there.
 |
 | *Put in a nought.* They came again,
 |     As many as before,
@@ -100,7 +104,7 @@ The board with the keys had fallen down in the same way. There one could help on
 
 ## What one gives up
 
-There is no mistake in the sum. So at least one of the things that we wanted cannot be had together with the others. Bodmur made a list of what there was to give up, and he read it out as if it were the inventory of a sunken ship.
+No step of this reason is wrong. So the things that we wanted cannot all be had together, and at least one must go. Bodmur made a list.
 
 | We wanted | If we give it up |
 |---|---|
@@ -109,11 +113,11 @@ There is no mistake in the sum. So at least one of the things that we wanted can
 | One nail out of each family | The lady may not paint, and many proofs elsewhere fall as well |
 | A number for *every* set of nails | Some questions get no number |
 
-They thought about it until the lamp needed oil. The first two are what a chance on a ring *is*. The third is used all over mathematics. The last had only been a wish. So most people give up the last one: **not every set of points gets a chance.** That is the reason for the cabinet with the drawers. In it lie the stretches, and all that one can make from them with *not* and with *or* along a list, as often as one likes. For these sets everything goes well, with lengths and with turning. That is the theorem that we took on trust yesterday. The red nails are not in the cabinet. If they were, there would be a number for the box.
+They thought about it until the lamp needed oil. Without the first rule most of the earlier tales would fall. The second only says that the sleepwalker has no favourite place. The third is used all over mathematics. The last had only been a wish. So most people give up the last one: **not every set of points gets a chance.** That is the reason for the cabinet with the drawers. In it lie the stretches, and all that one can make from them with *not* and with *or* along a list, as often as one likes. For these sets everything goes well, with lengths and with turning. That is the theorem that we took on trust yesterday. The red nails are not in the cabinet. If they were, there would be a number for the box.
 
-![Figure 5. The cabinet of events. The red nails are a set, but they lie outside.](figs/05-en.svg)
+![Figure 5. The cabinet of events. The red nails are a set, but they lie outside. The eight dots only stand for it, since nobody can draw it.](figs/05-en.svg)
 
-*No number* is not the same as the number $0$. The moment of the kettle has a chance, and it is $0$. The red nails have none, just as the colour of a Tuesday has none.
+*No number* is not the same as the number $0$. The moment of the kettle has a chance, and it is $0$. The red nails have none, just as a Tuesday has no colour.
 
 And is it a loss? Whoever describes a set step by step, with stretches and lists, never leaves the cabinet. In Figure 2 there are three red nails of three families. The whole red set has never been drawn, and it cannot be, for it comes only from the principle that one may choose.
 
@@ -131,11 +135,11 @@ In the morning the nightcap hung somewhere to the left of the fire bucket. After
 >
 > **Theorem (Vitali).** There is no $\mathbb P$ that gives each set $A\subseteq[0,1)$ a number, keeps the three rules and has $\mathbb P(A_r)=\mathbb P(A)$ for all $A$ and $r$.
 >
-> **Proof.** Call $x$ and $y$ related if $x-y$ is a fraction, $x-y\in\mathbb Q$. This cuts $[0,1)$ into classes. By the axiom of choice there is a set $V$ with exactly one point of each class. Let $r_1,r_2,r_3,\dots$ be a list of all fractions in $[0,1)$.
+> **Proof.** Call $x$ and $y$ related if $x-y$ is a fraction, $x-y\in\mathbb Q$. This cuts $[0,1)$ into families. By the axiom of choice there is a set $V$ with exactly one point of each family. Let $r_1,r_2,r_3,\dots$ be a list of all fractions in $[0,1)$.
 >
-> *The sets $V_{r_k}$ fill $[0,1)$.* Let $y$ be a point and $v$ the point of $V$ in its class. Then $q=y-v$ is a fraction between $-1$ and $1$. If $q\ge0$, then $y\in V_q$. If $q<0$, then $y\in V_{q+1}$.
+> *The sets $V_{r_k}$ fill $[0,1)$.* Let $y$ be a point and $v$ the point of $V$ in its family. Then $q=y-v$ is a fraction between $-1$ and $1$. If $q\ge0$, then $y\in V_q$. If $q<0$, then $y\in V_{q+1}$, because a quarter back is the same as three quarters forward.
 >
-> *They are disjoint.* Let $y$ be in $V_r$ and in $V_s$, reached from $v$ and from $w$ in $V$. Then $v$ and $w$ are related to $y$ and so to each other, and $v=w$. So $r-s$ is a whole number, and since both lie in $[0,1)$, $r=s$.
+> *They are disjoint.* Let $y$ be in $V_r$ and in $V_s$: the point $v$ of $V$ turned by $r$ gives $y$, and the point $w$ of $V$ turned by $s$ gives $y$ too. Then $v$ and $w$ are related to $y$ and so to each other, and $v=w$. So the turns by $r$ and by $s$ take the same point to the same place, and they can differ only by whole rounds. Since both are less than one round, $r=s$.
 >
 > By the third rule and by turning,
 >
@@ -145,14 +149,16 @@ In the morning the nightcap hung somewhere to the left of the fire bucket. After
 >
 > **On trust** we take the axiom of choice, and from the tale before this one the theorem that lengths give one probability, which turning does not change, on all sets built from stretches.
 
-How to read the signs: $[0,1)$ is the stretch from $0$ to $1$ with the $0$ and without the $1$, because at the fire bucket both are the same nail. $\mathbb Q$ stands for all fractions, positive, negative and $0$. The arrow $\mapsto$ says where a point goes. $V$ is called a **Vitali set**.
+How to read the signs: $[0,1)$ is the stretch from $0$ to $1$ with the $0$ and without the $1$, because at the fire bucket both are the same nail. $\mathbb Q$ stands for all fractions, positive, negative and $0$. The arrow $\mapsto$ says where a point goes. A family is called an **equivalence class** in books, and $V$ is called a **Vitali set**.
+
+Why is $\sqrt2-1$ no fraction? If it were one, $\sqrt2$ would be one too, say $\tfrac pq$, shortened as far as possible. Then $p^2=2q^2$, so $p$ is even, $p=2k$. This gives $q^2=2k^2$, so $q$ is even as well, and one could have shortened by $2$ once more.
 
 ## Alice's notebook
 
 | Idea | Picture to remember | What it is for |
 |---|---|---|
 | Turning changes nothing | The sleepwalker in the round corridor | Say what fair means on a ring |
-| Families | Nails with a fraction between them | Cut the ring into endlessly crowded classes |
+| Families | Nails with a fraction between them | Cut the ring into parts that lie everywhere |
 | One from each | The red varnish | A set that comes from choosing alone |
 | Copies fill the wall | The table with twelve nails | See the reason in small first |
 | No number | The box with a line through it | Know why the cabinet has rules |

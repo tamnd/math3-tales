@@ -23,13 +23,13 @@ TEXT = {
         family=['họ của 0', 'họ của √2 − 1', 'họ của π − 3'], turn='xoay {}', together='gộp lại',
         some='nằm trong một bản', two_='không nằm trong hai bản', red='đỏ', way='một phân số', same='cùng một họ', nail='y',
         sets='mọi tập hợp đinh', cabinet='cái tủ', rows=['các quãng', 'từng cái đinh, từng danh sách đinh', 'làm từ các thứ ấy bằng “không”, “hoặc”'], out='nhóm đinh đỏ',
-        road=[('Vòng tròn', 'xoay đi vẫn thế'), ('Các họ', 'cách nhau một phân số'), ('Một đinh đỏ', 'cho mỗi họ'), ('Các bản chép', 'phủ kín tường một lần'), ('Cái ô', 'không thừa thì thiếu'), ('Cái tủ', 'không chứa mọi tập hợp')],
+        road=[('Vòng tròn', 'xoay đi vẫn thế'), ('Các họ', 'cách nhau một phân số'), ('Một đinh đỏ', 'cho mỗi họ'), ('Các bản sao', 'phủ kín tường một lần'), ('Cái ô', 'không thừa thì thiếu'), ('Cái tủ', 'không chứa mọi tập hợp')],
         titles=['Hai vòng tròn. Trên vòng thứ nhất có cung từ 0,7 đến 0,9, trên vòng thứ hai chính cung ấy xoay thành từ 0,95 đến 1 và từ 0 đến 0,15',
                 'Ba hàng điểm của ba họ, rải khắp chiều dài. Mỗi hàng có một điểm đỏ',
                 'Năm vòng tròn nhỏ có mười hai đinh. Bốn vòng cho thấy nhóm đinh đỏ sau khi xoay 0, 3, 6 và 9 đinh, vòng thứ năm gộp cả bốn',
                 'Hai vòng tròn. Bên trái có mũi tên từ một đinh đỏ đến đinh y. Bên phải có hai mũi tên từ hai đinh đỏ đến cùng đinh y, mũi tên thứ hai bị gạch chéo',
                 'Một khung lớn cho mọi tập hợp, trong đó có khung của cái tủ với ba ngăn kéo. Nhóm đinh đỏ nằm ngoài cái tủ',
-                'Sáu bước: vòng tròn, các họ, một đinh đỏ, các bản chép, cái ô, cái tủ']),
+                'Sáu bước: vòng tròn, các họ, một đinh đỏ, các bản sao, cái ô, cái tủ']),
 }
 
 
