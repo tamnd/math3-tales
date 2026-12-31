@@ -5,7 +5,9 @@ D1, Chapter 14, sections 14.1 to 14.6 and the workshop. This page is for writers
 ## Agreements for the whole chapter
 
 - A dot is a guest, and each pair of guests has one line. A red full line says that the two know each other. A blue dashed line says that they are strangers. From 14.3 a purple dotted line says that they are cousins. Vietnamese: "nét đỏ liền", "nét xanh đứt", "nét tím chấm".
-- A plan is one choice of colour for each line. A trio is a group of three guests with one colour on all its lines. Larger groups are "four of a kind", "five of a kind". Vietnamese: "sơ đồ", "bộ ba cùng màu", "nhóm bốn cùng màu".
+- A plan is one choice of colour for each line. A trio is a group of three guests with one colour on all its lines. Larger groups are "four of a kind", "five of a kind". Vietnamese: "sơ đồ", "bộ ba cùng màu", "nhóm bốn cùng màu". The Vietnamese word for monochromatic is "đơn sắc", and for an upper bound "cận trên".
+- One Vietnamese word for one thing: the fork is "nĩa", the plate "đĩa", the spoon "thìa", a club "câu lạc bộ", a dot in a proof "đỉnh". "Con dấu" is the tool of 14.4 and "dấu" is its print. The endless list is "vô tận" in the tales and "vô hạn" in the secrets, and 14.6 says so.
+- The Vietnamese titles of 14.3 and 14.6 are "Người quen, người lạ và họ hàng" and "Rốt cuộc vẫn là trật tự".
 - The seats do not matter. Only who knows whom matters.
 - The clock: six Thursdays, one tale on each. The workshop is in the kitchen after the last dinner.
 - Bounds that move come from "Small Ramsey Numbers" by S. P. Radziszowski, revision 18, 24 April 2026. The text gives the year with them.

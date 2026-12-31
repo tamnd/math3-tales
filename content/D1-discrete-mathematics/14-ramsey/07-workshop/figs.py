@@ -12,7 +12,7 @@ TEXT = {
                 'Fifteen throws of a coin and the plan that they give', 'Plans for five, six and seven guests with 0, 2 and 4 trios']),
     'vi': dict(
         guests='{} vị khách, {} nét', stripes='các sọc của tấm khăn', no='không được', trios='{} bộ ba', side={'H': 'ngửa', 'T': 'sấp'},
-        titles=['Ba sơ đồ còn trống, cho năm, sáu và bảy vị khách', 'Tấm khăn lau bát có chín sọc, dĩa nằm ở các sọc 1, 2 và 4',
+        titles=['Ba sơ đồ còn trống, cho năm, sáu và bảy vị khách', 'Tấm khăn lau bát có chín sọc, nĩa nằm ở các sọc 1, 2 và 4',
                 'Mười lăm lần tung đồng xu và sơ đồ thu được', 'Các sơ đồ cho năm, sáu và bảy vị khách với 0, 2 và 4 bộ ba']),
 }
 

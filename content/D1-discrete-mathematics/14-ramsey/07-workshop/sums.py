@@ -62,7 +62,7 @@ if __name__ == '__main__':
     # the throws of a coin: how often each number of trios comes, and the mean
     assert sum(six.values()) == 2 ** 15 == 32768 and min(six) == 2
     assert [six[k] for k in range(2, 7)] == [1760, 5760, 7500, 6264, 5040] and sum(v for k, v in six.items() if k > 6) == 6444
-    assert sum(k * v for k, v in six.items()) == 20 * 32768 // 4 == 163840 == 5 * 32768
+    assert sum(k * v for k, v in six.items()) == 20 * 32768 // 4 == 20 * 8192 == 163840 == 5 * 32768
     # the plans of the pictures
     assert [len(trios(RED[n].split(), n)) for n in (5, 6, 7)] == [0, 2, 4]
     red = [p for p, side in zip(lines(6), THROW, strict=True) if side == 'H']
