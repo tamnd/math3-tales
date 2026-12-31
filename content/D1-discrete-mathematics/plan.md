@@ -190,7 +190,7 @@ The titles and the scenes are proposals. The writer of a chapter may change them
 | 11.3 | The Net inside the Net | Tấm lưới trong tấm lưới | From all the bridges they keep just enough to get everywhere |
 | 11.4 | Always the Cheapest One | Lúc nào cũng chọn sợi rẻ nhất | Oliver is greedy and takes the cheapest cable that closes no ring. For once greed is right |
 | 11.5 | The Tree of Questions | Cái cây câu hỏi | Yes to the left, no to the right. With twenty questions one finds one island in a million |
-| 11.6 | A Letter for Each Tree | Mỗi cây một lá thư | Four islands have sixteen nets. Alice writes each one as a word of two island names and can read it back |
+| 11.6 | A Telegram for Each Tree | Mỗi cây một bức điện | Four islands have sixteen nets. Alice writes each one as a word of two island names and can read it back |
 | 11.7 | The Machine That Counts Trees | Cỗ máy đếm cây | Put the bridges into a table, strike one row and one column, and one number tells how many nets there are |
 
 ### Chapter 12: A Job for Everybody | Việc cho mọi người
