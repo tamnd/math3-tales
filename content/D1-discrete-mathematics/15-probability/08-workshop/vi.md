@@ -90,7 +90,7 @@ Vậy là bản dự báo vẫn thử được. Hãy gom mọi ngày mà bác gi
 4. Bác giữ trạm treo thêm một phong vũ biểu nữa. Nếu hôm sau mưa thì mỗi kim tụt với xác suất $0{,}9$, nếu không mưa thì $0{,}2$. Trong những tối trước ngày mưa, hai kim độc lập với nhau; trong những tối trước ngày không mưa cũng vậy. Tối nay cả hai cùng tụt. Xác suất mưa bây giờ là bao nhiêu? Còn nếu kim thứ hai chỉ chép lại kim thứ nhất?
 5. Oliver muốn được nhiều ngửa hơn sấp. Cậu tung một đồng xu cân đối và dừng ngay khi có mặt ngửa, hoặc sau lần thứ ba. Trung bình cậu tung mấy lần? Và tính trung bình, cậu có được nhiều ngửa hơn sấp không?
 6. Với mười cái lọ và mười cái nắp trộn một lần, số nắp đúng có trung bình $1$ và phương sai $1$. Markov và Chebyshev nói gì về xác suất có ít nhất năm nắp đúng?
-7. Bây giờ trong trà có ba loại hình, mỗi gói có mỗi loại với xác suất $\frac13$. Muốn trọn bộ thì trung bình cần mấy gói? Xác suất để chỉ ba gói đã đủ là bao nhiêu?
+7. Bây giờ trong trà có ba loại thẻ, mỗi gói có đúng một thẻ, loại nào cũng với xác suất $\frac13$. Muốn trọn bộ thì trung bình cần mấy gói? Xác suất để chỉ ba gói đã đủ là bao nhiêu?
 8. Trong làng có bốn hội, mỗi hội ba người. Nhiều người ở trong mấy hội một lúc. Mỗi người sẽ được phát một chiếc khăn đỏ hoặc xanh, sao cho không hội nào có cả ba chiếc cùng màu. Có phải lúc nào cũng làm được không? (Gợi ý: phát khăn bằng cách tung đồng xu, và nghĩ cả đến ngôi làng mà ai cũng quàng khăn đỏ.)
 
 ::: {.answers}

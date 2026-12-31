@@ -90,7 +90,7 @@ And so the forecast can be tested after all. Collect all days for which the keep
 4. The keeper hangs up a second barometer. If it rains the next day, each needle falls with the chance $0.9$, and if not, with $0.2$. Among the evenings before rain the two needles are independent, and among the evenings before no rain they are independent too. This evening both have fallen. How likely is rain now? And what if the second one only copies the first?
 5. Oliver would like to have more heads than tails. So he throws a fair coin and stops as soon as heads comes, or after the third throw. How many throws does he need on average? And does he have more heads than tails on average?
 6. For ten jars and ten lids, mixed once, the mean of the right lids is $1$ and the variance is $1$. What do Markov and Chebyshev say about the chance of at least five right lids?
-7. There are three pictures in the tea now, and each packet has each of them with the chance $\frac13$. How many packets does the full set take on average? How likely is it that three packets are enough?
+7. There are only three kinds of tea card now. Each packet has one card, and it is of each kind with the chance $\frac13$. How many packets does the full set take on average? How likely is it that three packets are enough?
 8. In a village there are four clubs with three members each. Many people are in several clubs. Each person is to get a red or a blue scarf, so that in no club all three scarves have the same colour. Can that always be done? (A hint: give out the scarves by coins, and think also of the village in which everybody wears red.)
 
 ::: {.answers}

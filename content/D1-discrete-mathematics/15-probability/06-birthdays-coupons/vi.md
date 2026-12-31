@@ -61,7 +61,7 @@ Mỗi cặp trùng ngày với xác suất $\frac1{365}$, vì dù người thứ
 | Một khuôn bánh nhỏ, biết nên nhường người?
 | Thư ngài thị trưởng: "Lạ đời!
 | Trăm lần chỉ sáu, chuyện trời bày ra!"
-| Cô bày từng cặp, đếm qua:
+| Alice ghép cặp, đếm qua:
 | Hai trăm năm chục, rồi ba cặp liền.
 | Cặp nào, ngày mấy, tùy duyên,
 | Có đôi trùng bữa, tự nhiên quá mà.
