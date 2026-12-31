@@ -68,6 +68,14 @@ if __name__ == '__main__':
     assert max(min(min(k * a % 60, -k * a % 60) for k in range(1, 10)) for a in range(60)) == 6
     assert max(dark(a / 100)[0] for a in range(36000)) == 36
     assert deal(QUEUE) == [[4, 2, 1], [7, 5, 3], [9, 8, 6], [10]] and deal(QUEUE[:5]) == [[4, 2], [7, 5], [9]]
+    assert longest((3, 8, 5, 1)) == ([1, 2, 2, 1], [1, 1, 2, 3])         # the row of Figure 1
+    back, lying = {}, []        # which card lies on top of the pile to the left when a card comes
+    for x in QUEUE:
+        p = next((k for k, pile in enumerate(lying) if pile[-1] > x), len(lying))
+        back[x] = lying[p - 1][-1] if p else None
+        lying = deal(QUEUE[:QUEUE.index(x) + 1])
+    assert (back[10], back[8], back[5], back[2]) == (8, 5, 2, None)
+    assert [c for c in range(1, 10) if all(c * k % 10 for k in range(1, 10))] == [1, 3, 7, 9] and 2 * 5 % 10 == 0
     for row in permutations(range(7)):
         up, down = longest(row)
         piles = deal(row)

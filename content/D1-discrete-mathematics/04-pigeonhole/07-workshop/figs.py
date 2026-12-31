@@ -1,26 +1,27 @@
 """The five pictures of the workshop D1 4.7: the ferry game before it begins, the lamp at the bedroom window, patience after five cards, patience at the end, and a sheet of stamps."""
 from math import cos, radians, sin
 
-from sheet import GREY, INK, ORANGE, Sheet, both
-from sums import QUEUE, deal
+from sheet import BLUE, GREY, INK, ORANGE, Sheet, both
+from sums import QUEUE, deal, longest
 
 WOOD, STRAW, FEATHER, LIGHT, NIGHT = '#ead9b5', '#d9b65a', '#8fa3b5', '#f6d873', '#dfe9ee'
+ROW = (3, 8, 5, 1)       # the game of Figure 1 after four cards
 STAMPS = ('RLR', 'LLR', 'RRR', 'LRL', 'RLR', 'LLL', 'RRL')
 TEXT = {
     'en': dict(
-        row='the row', free='the free cards', window='bedroom window', step='step: 51 degrees', pile='pile {}', next='the fifth card',
-        titles=['Ten empty places in a row, below them the ten free cards 1 to 10, and a pigeon beside them',
-                'A lamp in the middle of a circle, with the bedroom window at the top and the rays of the flashes 1 to 9 for a step of 51 degrees',
+        row='the row after four cards', up='Up', down='Down', free='the free cards', window='bedroom window', step='step: 51 degrees', pile='pile {}', next='the fifth card',
+        titles=['A row with the cards 3, 8, 5 and 1 and six empty places. Under the cards stand Up and Down: 1 1, 2 1, 2 2, 1 3. Below are the free cards 2, 4, 6, 7, 9 and 10, and a pigeon beside them',
+                'A lamp in the middle of a circle, with the bedroom window at the top a dashed ray for flash 0 and the rays of the flashes 1 to 9 for a step of 51 degrees',
                 'Three piles. The first has 4 and 2, the second has 7, the third has 9. The fifth card, a 5, goes to the second pile',
                 'Four piles, from the bottom to the top: 4, 2, 1, then 7, 5, 3, then 9, 8, 6, then 10',
-                'Three rows and seven columns of stamps with pigeons that look to the left or to the right. Four that look to the right are framed, in the first and third row and in the first and fifth column']),
+                'Three rows and seven columns of stamps with pigeons that look to the left or to the right. From the top, the columns are RLR, LLR, RRR, LRL, RLR, LLL, RRL']),
     'vi': dict(
-        row='hàng bài', free='các quân còn lại', window='cửa sổ phòng ngủ', step='mỗi bước 51 độ', pile='chồng {}', next='quân thứ năm',
-        titles=['Mười chỗ trống xếp thành hàng, bên dưới là mười quân bài từ 1 đến 10, bên cạnh có một con bồ câu',
-                'Ngọn đèn ở giữa vòng tròn, cửa sổ phòng ngủ ở phía trên, và các tia của lần lóe 1 đến 9 với mỗi bước 51 độ',
+        row='hàng bài sau bốn quân', up='Lên', down='Xuống', free='các quân còn lại', window='cửa sổ phòng ngủ', step='mỗi bước 51 độ', pile='chồng {}', next='quân thứ năm',
+        titles=['Hàng bài có các quân 3, 8, 5, 1 và sáu chỗ trống. Dưới mỗi quân ghi số Lên và số Xuống: 1 1, 2 1, 2 2, 1 3. Bên dưới là các quân còn lại 2, 4, 6, 7, 9 và 10, bên cạnh có một con bồ câu',
+                'Ngọn đèn ở giữa vòng tròn, cửa sổ phòng ngủ ở phía trên, một tia nét đứt cho lần lóe số 0, và các tia của lần lóe 1 đến 9 với mỗi bước 51 độ',
                 'Ba chồng bài. Chồng thứ nhất có 4 và 2, chồng thứ hai có 7, chồng thứ ba có 9. Quân thứ năm là quân 5, đi về chồng thứ hai',
                 'Bốn chồng bài, kể từ dưới lên: 4, 2, 1, rồi 7, 5, 3, rồi 9, 8, 6, rồi 10',
-                'Ba hàng và bảy cột tem có hình bồ câu nhìn sang trái hoặc sang phải. Bốn con nhìn sang phải được đóng khung, ở hàng một và hàng ba, cột một và cột năm']),
+                'Ba hàng và bảy cột tem có hình bồ câu nhìn sang trái (T) hoặc sang phải (P). Kể từ trên xuống, các cột là PTP, TTP, PPP, TPT, PTP, TTT, PPT']),
 }
 
 
@@ -39,15 +40,24 @@ def playing(s, x, y, n, w=46, h=64, hot=False):
 
 
 def table(t, num):
-    s = Sheet(700, 262)
-    s.rect(14, 14, 672, 236, WOOD, INK, 1.2, r=10)
+    s = Sheet(700, 318)
+    s.rect(14, 14, 672, 292, WOOD, INK, 1.2, r=10)
     s.text(32, 42, t['row'], at='start', bold=True)
-    s.text(32, 158, t['free'], at='start', bold=True)
+    s.text(32, 214, t['free'], at='start', bold=True)
+    s.text(32, 145, t['up'], '#a34f00', at='start', bold=True)
+    s.text(32, 169, t['down'], BLUE, at='start', bold=True)
+    cards = list(zip(ROW, *longest(ROW), strict=True))
     for k in range(10):
-        x = 58 + k * 54
+        x = 114 + k * 54
         s.rect(x - 23, 56, 46, 64, 'none', GREY, 1.6, r=6)
-        playing(s, x, 172, k + 1)
-    pigeon(s, 628, 236, 1.5, look=-1)
+        if k < len(ROW):
+            n, up, down = cards[k]
+            playing(s, x, 56, n)
+            s.text(x, 145, up, '#a34f00', bold=True)
+            s.text(x, 169, down, BLUE, bold=True)
+    for k, n in enumerate(n for n in range(1, 11) if n not in ROW):
+        playing(s, 58 + k * 54, 228, n)
+    pigeon(s, 628, 290, 1.5, look=-1)
     return s
 
 
@@ -65,7 +75,8 @@ def lamp(t, num):
         s.line(*at(x, y, r, 6 * k), *at(x, y, r - (10 if k % 5 == 0 else 5), 6 * k), GREY, 1)
     for k in range(1, 10):
         s.line(x, y, *at(x, y, r - 12, 51 * k), '#c99a1e', 3)
-    for words, angle in (('1, 8', 52), ('2, 9', 101), ('3', 153), ('4', 204), ('5', 255), ('6', 306), ('7', 357)):
+    s.line(x, y, x, 65, ORANGE, 3, '7 5')
+    for words, angle in (('0', 6), ('1, 8', 52), ('2, 9', 101), ('3', 153), ('4', 204), ('5', 255), ('6', 306), ('7', 353)):
         px, py = at(x, y, r + (24 if ',' in words else 17), angle)
         s.text(px, py + 6, words, size=17, bold=True)
     s.dot(x, y, LIGHT, 14)
@@ -108,8 +119,7 @@ def sheet(t, num):
     for c, kind in enumerate(STAMPS):
         for r, look in enumerate(kind):
             x, y = x0 + c * u, y0 + r * u
-            hot = c in (0, 4) and r in (0, 2)
-            s.rect(x + 3, y + 3, u - 6, u - 6, '#fdf3da' if hot else '#fff', ORANGE if hot else GREY, 4 if hot else 1.4, r=3)
+            s.rect(x + 3, y + 3, u - 6, u - 6, '#fff', GREY, 1.4, r=3)
             pigeon(s, x + u / 2 + (1 if look == 'R' else -1), y + 64, 1.1, FEATHER if look == 'R' else '#cdb79c', 1 if look == 'R' else -1)
     return s
 
