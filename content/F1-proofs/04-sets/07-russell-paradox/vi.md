@@ -1,284 +1,186 @@
 ---
 title: Bản danh sách không thể viết xong
+form: 2
+quote: "Ai nhặt được tờ giấy này, xin trả lại cho chính tờ giấy này."
+by: "Mẩu giấy giắt sau cây bút chì bên trái của bà Quonna"
 ---
 
-::: sofar
-**Chuyện đã qua.** Sáu giờ chiều thứ Bảy, ngôi nhà của ông Loxenn có chủ mới, và những gì còn ở trong nhà lúc ấy sẽ là của người đó, kể cả đoàn tàu. Chín tầng đã đóng hộp xong. Trong sảnh chỉ còn chiếc hộp đựng áo khoác, trước một cánh cổng xanh lục không chịu mở. Nhưng mặt sau bản hợp đồng lại ghi rằng danh sách nào cũng phải có tên trong một danh sách. Cô Quonna đã viết một danh sách cho các danh sách, rồi một danh sách cho tờ ấy, cứ thế cho đến nửa đêm.
+Trưa thứ Sáu, cả ngôi nhà đã nằm trong hộp. Chỉ còn một tập hồ sơ trên cầu thang, và trong tập hồ sơ là các bản danh sách.
+
+Có năm bản. Bà Quonna chẳng ghét bỏ gì danh sách, nhưng trong năm bản ấy có hai bản ghi cả tên của chính mình. Một bản danh sách như thế rất phiền. Muốn đánh dấu từng thứ ghi trên đó thì trước hết phải tìm ra bản danh sách, mà lúc ấy thì nó đã ở trong tay rồi. "Tôi muốn để riêng những bản như thế ra," bà nói, và đưa cho Oliver một tờ giấy trắng.
+
+Bà viết lên đầu tờ giấy một nhan đề: *Danh sách mọi bản danh sách không ghi tên chính mình.*
+
+Lúc ấy là hai giờ. Ba cái tên thôi, Oliver nghĩ, xong là được uống trà. Đến ba giờ rưỡi cậu vẫn ngồi trên cầu thang, và tờ giấy đã thủng một lỗ. Chuyện gì đã xảy ra?
+
+![Hình 1. Năm bản danh sách trong tập hồ sơ. Hai bản có ghi tên của chính mình.](figs/01-vi.svg)
+
+## Năm bản danh sách
+
+| Danh sách | Trên đó ghi gì | Có ghi tên chính mình không? |
+|---|---|---|
+| danh sách đồ bếp | ấm đun nước, thìa, cuộn dây, vịt gỗ, nến | không |
+| danh sách mũ | ba chiếc mũ | không |
+| danh sách các bản có vết cà phê | danh sách đồ bếp, danh sách mọi bản | không |
+| danh sách mọi bản trong tập hồ sơ | cả năm bản | có |
+| danh sách đồ bằng giấy | cả năm bản, giấy gói, cuộn hợp đồng | có |
+
+Phần lớn danh sách không ghi tên chính mình. Danh sách đồ bếp đâu phải là một cái ấm. Nhưng cũng có bản ghi, và như thế chẳng có gì sai. Danh sách đồ bằng giấy thì phải ghi tên chính nó, vì nó cũng bằng giấy.
+
+Thế là Oliver viết lên tờ giấy trắng: danh sách đồ bếp, danh sách mũ, danh sách các bản có vết cà phê. Cậu đặt dấu chấm rồi đứng dậy.
+
+Giáo sư Abel ngồi cao hơn hai bậc. Ông hỏi bản danh sách mới thuộc loại nào.
+
+## Viết vào, xóa đi
+
+Bản mới không ghi tên chính nó. Oliver nhìn là thấy, vì trên đó có ba cái tên, và tên của nó không có trong ba tên ấy. Nhưng như thế thì nó là một bản không ghi tên chính mình, mà *mọi* bản như vậy đều phải được ghi vào đây. Cậu lại ngồi xuống và viết nó vào dòng thứ tư.
+
+Bây giờ thì có tên nó rồi. Vậy là nó ghi tên chính mình. Mà bản nào ghi tên chính mình thì không có chỗ trên tờ giấy này. Cậu xóa đi.
+
+Bây giờ nó lại không ghi tên chính mình. Cậu viết vào. Cậu xóa đi. Sau lần thứ chín, chỗ ấy thủng một lỗ, và Oliver nhìn Alice qua cái lỗ. "Thủng thì tính là có hay là không?" cậu hỏi.
+
+![Hình 2. Việc Oliver làm từ hai giờ đến ba giờ rưỡi.](figs/02-vi.svg)
+
+Cũng có thể cậu chỉ vụng tay, và ai có cục tẩy tốt hơn sẽ làm được. Vậy ta hãy gác tờ giấy sang một bên và chỉ hỏi: giả sử có một bản danh sách như thế, đã viết xong. Trên đó có tên của nó không? Có hai câu trả lời, và ta thử cả hai.
+
+| Ta giả sử | Nhan đề đòi hỏi gì | Kết quả |
+|---|---|---|
+| Nó ghi tên chính mình | Trên đó chỉ có những bản không ghi tên chính mình, nên không có nó | Nó không ghi tên chính mình |
+| Nó không ghi tên chính mình | Trên đó có mọi bản không ghi tên chính mình, nên có cả nó | Nó ghi tên chính mình |
+
+Câu trả lời nào cũng kéo theo điều ngược lại. Câu trả lời thứ ba thì không có. Vậy điều giả sử là sai, mà điều ta giả sử là có một bản danh sách như thế. Đây là chứng minh phản chứng, như ở Chương 3. Có cục tẩy tốt hơn cũng vô ích. *Không có bản danh sách nào như vậy*.
+
+![Hình 3. Đi đường nào cũng đến điều ngược lại với lúc bắt đầu.](figs/03-vi.svg)
+
+"Vậy thì nó là một bản danh sách kì lạ," Oliver nói, "nhưng nó vẫn có đấy chứ." Không. Nếu có nó, thì trên đó hoặc có tên của nó, hoặc không. Người ta có thể viết nhan đề cho một thứ không tồn tại. Bà Quonna cũng chỉ làm có thế.
+
+## Bác thợ cạo
+
+Alice từng gặp câu đố này dưới một lốt khác. Ở một làng nọ có một bác thợ cạo, chính bác cũng là đàn ông trong làng. Trên cửa nhà bác đề rằng bác cạo râu cho đúng những người đàn ông trong làng không tự cạo râu cho mình. Vậy ai cạo râu cho bác thợ cạo?
+
+::: {.verse}
+**Tấm biển của bác thợ cạo**
+
+| "Ai mà không tự cạo râu,
+|     Thì tôi cạo hộ, bắt đầu hôm nay.
+| Còn ai đã tự ra tay,
+|     Thì tôi không cạo, xin quay về nhà."
+| Đêm soi gương thấy râu ra,
+|     Cạo thì sai biển, bỏ qua cũng lầm.
+| Dao cầm, dao đặt, lại cầm,
+|     Sáng ra râu vẫn âm thầm mọc thêm.
 :::
 
-Một giờ sáng, Oliver ngồi bật dậy trên giường tàu và nói: "Nó tự làm được mà."
+Chuyện này chẳng làm ai hoảng sợ. Người ta bảo không có bác thợ cạo nào như thế, và tấm biển là chuyện đùa. Một tấm biển vẫn có thể hứa điều mà chẳng ai giữ nổi.
 
-Lát sau cậu đã đứng ở sảnh, chân đi tất. Cô Quonna ngồi dưới sàn, giữa mười chín dải giấy dán tường, và đang định xé dải thứ hai mươi. Ông Loxenn ngủ ngồi trên chiếc hộp đựng áo khoác, đôi giày trượt đặt trên đầu gối.
+Với tập hợp thì nghiêm trọng hơn. Thoạt đầu, nhiều người thấy hiển nhiên là mỗi lời mô tả đều cho một tập hợp: cứ nêu một tính chất, thì mọi thứ có tính chất ấy họp thành một tập hợp. Đó là một quy tắc thả cửa, nói cho nghiêm túc là một quy tắc không hạn chế. Nó không nói các thứ ấy được lấy từ chiếc hộp nào:
 
-"Khoan đã cô ơi," Oliver nói. "Dải đầu tiên đâu ạ?"
+$$R=\{x\mid x\notin x\}$$
 
-Đầu dải thứ nhất ghi *Danh sách mọi danh sách*, bên dưới là sáu mươi mốt danh sách của cả tuần. Oliver quỳ xuống. Cậu ghi thêm mười tám dải kia vào, hết dải này đến dải khác. Rồi cậu viết thêm một dòng nữa. *Danh sách mọi danh sách.*
+Đây là tờ giấy của Oliver viết bằng ký hiệu. $x$ là một tập hợp bất kì, và "$x\notin x$" nói rằng $x$ không phải là phần tử của chính nó. Có phải $R\in R$ không? Nếu có thì không. Nếu không thì có. Đó là **nghịch lí Russell**, và nó cho thấy quy tắc thả cửa không thể đúng.
 
-"Nhưng đấy là tên của chính nó," cô Quonna nói.
+Một bản danh sách có thể ghi tên chính nó. Còn một *chiếc hộp* có thể nằm trong chính nó không? Trong chương này chẳng có hộp nào như thế. $\varnothing$ thì không chứa gì cả, còn các phần tử của $\mathbb N$ là số, không phải là $\mathbb N$. Các quy tắc thường dùng cho tập hợp còn cấm hẳn chuyện ấy. Nhưng như vậy cũng không cứu được quy tắc thả cửa. Nếu không tập hợp nào nằm trong chính nó thì $R$ phải chứa *mọi* tập hợp, tức là phải chứa cả $R$.
 
-"Vâng. Bây giờ thì nó có tên trong một danh sách rồi. Trong chính nó."
+Có người sẽ bảo đây chỉ là một trường hợp hỏng, và ta cứ đừng hỏi đến $R$ là xong. Nhưng mâu thuẫn không chịu nằm yên một chỗ. Ai có cả "$P$" lẫn "không $P$" thì rút ra được bất kì câu nào, chẳng hạn $1=2$. Thứ nhất: $P$ đúng, nên "$P$ hoặc $1=2$" đúng. Thứ hai: $P$ không đúng, nên phải là vế còn lại. Với quy tắc như thế thì điều gì cũng chứng minh được, và khi ấy một chứng minh chẳng còn giá trị gì.
 
-Cô Quonna tìm xem sai ở đâu, vì đó là nghề của cô. "Danh sách mọi danh sách có ở trong này không?" cô hỏi dải giấy, rồi đọc xuống tận cuối. "Có." Cô nhíu mày. "Danh sách mà làm thế thì có được phép không?"
+## Đường chéo
 
-"Có ai cấm đâu," giáo sư nói. Ông đang thò đầu ra khỏi cửa sổ tàu, đội mũ ngủ. Giọng ông như giọng một người vừa thấy có tấm ván bắc qua vực.
+Alice kẻ một cái bảng, trong đó mỗi bản danh sách có một hàng và cũng có một cột. Dấu chấm nghĩa là: bản ở hàng này có ghi tên bản ở cột này.
 
-"Tám mươi dòng," Oliver nói. "Tám mươi danh sách, và danh sách nào cũng có tên."
+![Hình 4. Bản nào ghi tên bản nào. Lật ngược từng ô trên đường chéo, bạn được một hàng mới không có trong bảng.](figs/04-vi.svg)
 
-Cô Quonna rút cây bút chì sau tai, vì bây giờ cô có thể viết chữ *xong*. Cô vừa đặt bút xuống giấy thì ngủ mất.
+Câu hỏi "có ghi tên chính mình không" nằm trên đường chéo của bảng, từ góc trên bên trái xuống góc dưới bên phải. Tờ giấy mới phải nói ngược lại ở từng ô ấy: chỗ nào có chấm thì nó không có, chỗ nào không có thì nó có. Vì thế nó khác bản thứ nhất ở ô thứ nhất, khác bản thứ hai ở ô thứ hai, và cứ thế tiếp tục. Nó không phải là bản nào trong bảng.
 
-## Người đánh xe đòi một tờ giấy
+Điều đó không phụ thuộc vào con số năm. Bạn kẻ bảng kiểu này thế nào đi nữa, lật ngược đường chéo cũng được một hàng không có trong bảng. Hãy nhớ mẹo này. Nó được gọi là **lập luận đường chéo**, và ở Chương 10 nó sẽ làm được một việc rất lớn.
 
-Chín giờ sáng, người đánh xe đến lấy các danh sách, vì danh sách cũng là một vật và cũng phải ra khỏi nhà. Chúng treo trên một sợi dây căng ngang sảnh.
+## Điều 4 dùng để làm gì
 
-"Không có tờ kê hàng thì bác không chở gì hết," người đánh xe nói. "Đến trạm thu phí, món nào họ cũng đòi xem có trong giấy không."
+Oliver đúng ở một điểm: cậu *đã* viết được một bản danh sách có ba cái tên, và nó vẫn là một bản tốt cho đến lúc có người hỏi về chính nó. Chỗ sai là nhan đề.
 
-"Tờ này có giấy rồi ạ," Oliver nói và nâng đầu dưới của dải giấy dài lên. "Nó tự ghi tên nó."
+Bà Quonna mở cuộn hợp đồng và đọc lại điều 4, như hôm thứ Hai: "Đồ cho hộp mới chỉ được lấy từ một chiếc hộp đã có." Rồi bà rút cây bút chì sau tai trái và thêm mấy chữ vào nhan đề: *Danh sách mọi bản **trong tập hồ sơ** không ghi tên chính mình.*
 
-Người đánh xe đọc rồi gật đầu. "Tờ này mang sẵn giấy của mình. Cho qua. Còn tờ kia thì chỉ kể chuyện ấm nước. Với loại ấy thì bác cần một tờ kê. Ghi mọi danh sách không tự ghi tên mình." Người đánh xe giơ một ngón tay. "Và không ghi tờ nào đã tự ghi. Không thì bác phải trả tiền hai lần."
+Bây giờ thì câu hỏi của giáo sư Abel có câu trả lời. Bản mới nằm trên cầu thang, không nằm trong tập hồ sơ. Mà nhan đề bây giờ chỉ nói về các bản trong tập hồ sơ, nên nó chẳng nói gì đến bản mới. Bản mới không ghi tên mình, và cũng không ai đòi phải viết nó vào. Ba cái tên, chấm hết.
 
-"Tờ nào không tự ghi thì có, tờ nào tự ghi thì không," cô Quonna nói. Đơn hàng này hợp ý cô quá. Cô xé dải giấy dán tường cuối cùng trên tường xuống và viết lên đầu: *Danh sách mọi danh sách không tự ghi tên mình.* Rồi cô đi dọc sợi dây, hỏi tờ nào cũng cùng một câu. Tờ có ấm nước không tự ghi tên mình. Tờ có mấy cái tách cũng không. Từ dải thứ hai đến dải thứ mười chín, dải nào cũng ghi tên dải trước nó, chứ không ghi tên mình. Gần trưa thì cô đi đến cuối dây, và cô đếm.
+Viết bằng ký hiệu: từ một tập hợp $A$ đã có, ta được phép chọn ra theo một tính chất.
 
-"Bảy mươi chín," cô nói.
+$$R_A=\{x\in A\mid x\notin x\}$$
 
-"Bằng tuổi tôi," ông Loxenn nói.
+Đây là một tập hợp, và không có mâu thuẫn nào. Nhưng bản thân $R_A$ có phải là một phần tử của $A$ không? Giả sử là có. Khi đó lại có hai trường hợp.
 
-Cô đặt bút chì xuống mép dưới. Cô viết chữ *X*. Cô viết chữ *O*. Rồi cô dừng lại, vì Oliver vừa kêu lên một tiếng.
+- Nếu $R_A\in R_A$ thì nó có tính chất của mọi phần tử của $R_A$, tức là $R_A\notin R_A$.
+- Nếu $R_A\notin R_A$ thì nó là một phần tử của $A$ có tính chất ấy, nên nó được chọn: $R_A\in R_A$.
 
-Nãy giờ cậu vẫn đọc theo. Giá mà đừng nhìn thấy điều ấy thì mất gì cậu cũng chịu.
+Cả hai trường hợp đều hỏng. Vậy điều giả sử rằng $R_A$ thuộc $A$ là sai, và ta có $R_A\notin A$. Với *mỗi* tập hợp $A$ đều có một thứ không thuộc nó. Do đó không có tập hợp của mọi tập hợp, và không có chiếc hộp nào đựng được tất cả. Từ cái kệ ở 4.5 ta vẫn còn nợ điều này.
 
-"Tờ cô đang cầm ấy ạ," cậu nói. "Nó có tự ghi tên nó không?"
+![Hình 5. Bản mới được viết từ những thứ trong tập hồ sơ, còn nó thì nằm ngoài.](figs/05-vi.svg)
 
-Cô Quonna rà ngón tay từ trên xuống dưới. "Không."
+Còn một lối ra thứ hai, và một số chương trình máy tính chuyên kiểm tra chứng minh đi theo lối này. Hãy hình dung một viên thư kí ngồi sau ô cửa nhỏ. Với mỗi thứ, viên thư kí hỏi trước hết nó thuộc loại nào. Số $7$ có thuộc $\{1,7,9\}$ không? Bên trái là một số, bên phải là một tập hợp số. Viên thư kí nhận câu hỏi này, và câu trả lời là có. $\{1,7,9\}$ có thuộc $\{1,7,9\}$ không? Bây giờ ở chỗ cần một số lại là một tập hợp. Câu hỏi bị trả lại, chẳng có câu trả lời "có", cũng chẳng có câu trả lời "không". Vì thế không bao giờ hỏi được $x\in x$. Một loại như thế gọi là **kiểu**.
 
-"Thế thì nó phải có trong ấy. Nó là một danh sách không tự ghi tên mình. Bác đánh xe bảo mọi tờ như thế."
+![Hình 6. Hai câu hỏi ở ô cửa. Viên thư kí xem kiểu trước, và chỉ câu hỏi bên trên được trả lời.](figs/06-vi.svg)
 
-Đúng vậy. Cô ghi nó vào, thành dòng thứ tám mươi.
+## Con đường đã đi
 
-"Bây giờ thì nó lại tự ghi tên nó," Oliver nói chậm rãi. "Nên nó không được ở trong ấy nữa. Tờ nào tự ghi thì không."
+![Hình 7. Quy tắc thả cửa dẫn đến mâu thuẫn, và có hai lối đi ra.](figs/07-vi.svg)
 
-Cũng đúng. Cô quay ngược bút chì, tẩy dòng thứ tám mươi đi.
+::: {.verse}
+**Bản danh sách cuối cùng**
 
-"Và bây giờ thì nó lại không tự ghi," Alice nói.
+| "Tôi không ghi tên mình,
+| Vậy cho tôi vào ngay."
+| Ghi vào thì thành có,
+| Lại phải xóa liền tay.
+|
+| Viết vào rồi lại xóa,
+| Tờ giấy thủng mất rồi.
+| Không có bản nào thế,
+| Dù viết đến hết đời.
+|
+| Nhưng hãy nói cho rõ
+| Tên lấy từ chồng nào,
+| Viết vài dòng là đủ,
+| Bản mới chớ cho vào.
+:::
 
-Ghi vào. Tẩy đi. Ghi vào. Tẩy đi. Được một lúc thì chẳng ai cần nói gì nữa. Chỉ còn nghe tiếng bút chì và tiếng cục tẩy, và Oliver nhận ra âm thanh ấy. *Tích*, bút chì kêu. *Tắc*, cục tẩy kêu.
+Bà Quonna buộc tập hồ sơ lại. Bản mới không được cho vào, vì nếu vào thì rắc rối lại bắt đầu từ đầu. Bà gấp nó làm tư rồi giắt sau tai.
 
-"Cái hòm ở trạm gác," cậu thì thầm. "*Câu này sai.* Hôm ấy nó cũng kêu thế này, suốt cả đêm."
-
-Đến hai giờ chiều, chỗ dòng thứ tám mươi trên dải giấy đã thủng một lỗ.
-
-![Hình 1. Trưa thứ Bảy. Bảy mươi chín dòng đều đúng. Dòng thứ tám mươi có, rồi không có, rồi lại có.](figs/1-eighty.svg)
-
-Bạn cầm hộ bút chì một lát nhé. Bảy mươi chín dòng kia đúng, không ai nghi ngờ gì. Vậy danh sách cuối cùng có nên tự ghi tên mình không? Hãy thử cả hai cách. Nếu cách nào cũng hỏng, hãy đọc lại đơn hàng của người đánh xe, và tự hỏi cô Quonna đã lấy bảy mươi chín dòng ấy từ đâu.
-
-## Tấm biển đầu tiên nói sai
-
-Chuyến thư trưa có mang đến một gói dẹt. Bây giờ ông Loxenn mở nó ra, vì ông không chịu nổi tiếng tẩy nữa. Đó là tấm biển của thứ Bảy. Ông treo nó phía trên đoàn tàu, vào cái đinh mọi khi. NGÔI NHÀ NÀY TRỐNG KHÔNG.
-
-Mọi người nhìn tấm biển. Rồi họ nhìn chiếc hộp đựng áo khoác, nhìn sợi dây treo danh sách, nhìn đoàn tàu, và nhìn nhau.
-
-"Có đúng đâu," ông Loxenn nói. Ông thất vọng. Cả tuần nay, mấy tấm biển vẫn đáng tin lắm.
-
-"Biển ấy nói về lúc sáu giờ," giáo sư nói. "Đến lúc đó mọi thứ đã ra hết rồi."
-
-"Sáu giờ nó cũng không đúng đâu ạ," Alice nói. "Cứ cho là mình khiêng ra hết. Cái hộp, các danh sách, cả mình, cả đoàn tàu. Thế thì trong này vẫn còn một thứ." Cô chỉ lên trên. "Tấm biển."
-
-Cô trèo lên bậc tàu và gỡ nó xuống. Cô cầm nó xoay một vòng, như thể trong sảnh còn cái đinh nào khác mà treo vào đó thì nó sẽ đúng. Rồi cô mang nó ra cửa trước, kéo cửa đóng lại sau lưng, và mọi người nghe tiếng búa của cô.
-
-Ai cũng ra xem. Tấm biển treo ở mặt ngoài cánh cửa, ngay dưới tấm ĐÂY LÀ MỘT CÁI CỬA.
-
-"Ở đây thì nó *có thể* đúng," Alice nói. "Nó nói về mọi thứ ở trong nhà. Nên nó không thể ở trong ấy cùng với những thứ kia."
-
-Cô Quonna ra sau cùng. Cô đứng ở ngưỡng cửa, một chân trong một chân ngoài, tay cầm dải giấy. Cô nhìn tấm biển, rồi nhìn dải giấy.
-
-"Mấy dòng này tôi lấy từ đâu nhỉ?" cô hỏi.
-
-"Từ sợi dây ạ," Oliver nói. "Cô đi dọc sợi dây."
-
-"Từ sợi dây." Bây giờ cô nói rất nhanh. "Tờ nào treo ở đó cô cũng đã hỏi. Với những tờ ấy thì đúng, đúng cả bảy mươi chín. Nhưng tờ này có treo ở đó đâu. Lúc cô bắt đầu thì đã làm gì có nó." Cô chìa dải giấy cho Oliver. "Cháu hỏi cô đi."
-
-"Nó có tự ghi tên nó không ạ?"
-
-"Không."
-
-"Nó có phải có trong ấy không ạ?"
-
-"Không! Nó có ở trên dây đâu."
-
-Mọi người nín thở lắng nghe. Chẳng có gì tích tắc cả.
-
-"Vậy để tôi treo nó lên với mấy tờ kia," ông Loxenn nói, tay đã cầm sẵn cái kẹp, và ba người cùng giữ tay ông lại.
-
-"Treo lên thì thành một sợi dây mới," cô Quonna nói, "mà dây mới thì cần một danh sách mới. Và tờ ấy lại ở ngoài."
-
-Oliver ngước nhìn ngôi nhà, nhìn hết cả chín tầng. "Vậy là dây dài bao nhiêu cũng thế thôi," cậu nói. "Cứ đi dọc dây mà hỏi, đến cuối thì trong tay mình có một tờ không ở trên dây. Thế thì không ai có được sợi dây treo *mọi* danh sách. Cũng không ai có được chiếc hộp đựng tất cả mọi thứ."
-
-"Ba mươi năm," cô Quonna nói. "Ba mươi năm nay cô vẫn cố đặt mua một chiếc như thế." Cô ngồi xuống bậc cửa, lấy trong túi ra một tấm thẻ và viết lên đó một quy định mới cho công ty. *Hộp mới chỉ được lấy đồ từ một chiếc hộp đã có sẵn.* "Trước nay cô vẫn bảo khách: cứ nói muốn trong hộp có gì, tôi sẽ xếp. Thế là cẩu thả."
-
-Ở đầu dải giấy dài của mình, Oliver sửa *mọi danh sách* thành *mọi danh sách trên dây này*, vì nó đúng là như thế.
-
-"Còn bản hợp đồng?" giáo sư hỏi. "*Danh sách nào cũng phải có tên trong một danh sách.*"
-
-"Hợp đồng nói về những thứ ở trong nhà ạ," Alice nói. "Mà tờ này thì ở ngoài rồi."
-
-Người đánh xe ngồi trên xe, đợi từ chín giờ sáng đến giờ. "Tờ kê hàng của bác đấy à? Đưa đây. Nó đi với bác ở ghế trước."
-
-"Không để chung với hàng ạ?" Oliver hỏi.
-
-"Ai lại để tờ kê vào chung với hàng. Để thế thì được tích sự gì?"
-
-"Sao bác *không nói*?"
-
-"Có ai hỏi đâu," người đánh xe nói. "Bác cứ tưởng mọi người đang viết tiểu thuyết."
-
-Cô Quonna xin lại dải giấy một lát. Ở cuối dải, sau chữ *X* và chữ *O*, cô viết nốt *N* và *G*.
-
-![Hình 2. Trên dây treo các danh sách của ngôi nhà. Tấm biển và danh sách cuối cùng thì ở ngoài.](figs/2-outside.svg)
-
-## Sáu giờ
-
-Năm rưỡi chiều, sợi dây cùng các danh sách đã nằm trên xe. Chỉ còn ông Loxenn vẫn ngồi trên chiếc hộp cuối cùng. Chiếc này đi tàu, đến nhà hát.
-
-"Chúng đến cả trong một buổi tối," ông nói. "Buổi tối cuối cùng của tháng Năm. Trời ấm đến mức chẳng ai cần áo khoác để đi về. Chỉ gửi đến mai thôi." Ông đứng dậy, cởi dây và mở nắp. Vật nào trong nhà này ông cũng biết ai đã mang đến, và hôm ấy trời ra sao. Bây giờ ông nhìn vào hộp thật lâu. "Ba trăm mười hai chiếc," ông nói, "mà chiếc nào đến trước thì tôi không nói được. Hộp cũng không nói được." Những chiếc áo nằm vai kề vai, tay áo gấp vào trong, giữa các hàng cúc có lót giấy lụa. Ông vuốt cho phẳng. "Nhưng xếp khéo thật," ông nói.
-
-Cô Quonna không đáp. Cô rút cây bút chì sau tai trái, gài sang tai phải, nơi đã có sẵn một cây.
-
-Họ đẩy chiếc hộp lên toa cuối. Thế là trong sảnh không còn gì nữa, chỉ có đen với trắng, từ tường này sang tường kia, và một vết xước dài.
-
-Ông Loxenn ngồi xuống bậc tàu, buộc giày trượt vào chân. Đó là giày của một cậu bé. Ông đã kéo nó dài ra hết cỡ mà gót chân vẫn thò ra đằng sau. Ông đặt một chân lên vết xước, hơi khuỵu gối xuống, rồi buông tay.
-
-Ông lướt qua cầu thang, vào khúc cong, vạt áo bay phía sau. Một con vịt gỗ rơi ra khỏi áo và trượt theo bên cạnh ông một quãng. Ông bảy mươi chín tuổi, và ông lên chín. Khi ông đến cuối vết xước thì cánh cổng xanh lục mở ra. Nó mở vào trong, mở rộng, không một tiếng động, lướt trên mặt sàn nơi quả núi từng đứng. Ông Loxenn lăn bánh qua chính giữa cổng mà ra ngoài. Người ta nghe thấy tiếng sỏi, rồi nghe thấy tiếng ông cười.
-
-![Hình 3. Sáu giờ kém một phút. Vết xước chạy ra đến tận cửa.](figs/3-skates.svg)
-
-Đồng hồ điểm sáu giờ. Ở phía trước nhà có ai đang đếm.
-
-"Năm chữ," một giọng nói cất lên. "Năm chữ, và chỉ một phút nữa thôi là đúng cả năm."
-
-Trước cửa là một người đàn ông xách chiếc cặp to và dẹt. "Edmund," bác nói. "Edmund và các con trai."
-
-"Chủ mới là *bác* ạ?" Oliver hỏi.
-
-"Trong hợp đồng có ghi đấy thôi."
-
-"Có ai đọc được cái tên đâu ạ."
-
-"Bác bán chữ, tính tiền từng chữ một," bác Edmund nói. "Nên bác ký nhỏ." Bác ngước nhìn tấm biển của mình. "Tấm này bác sơn từ ba mươi năm trước mà không sao bán được. Ai có nhà thì trong nhà cũng có đồ. Cuối cùng bác đành phải mua một ngôi nhà cho vừa với tấm biển." Bác cố nhìn qua vai mọi người. "Trống chưa?"
-
-"Bọn cháu ra là trống ạ," Alice nói.
-
-"Thế thì bác không giữ mọi người lại nữa."
-
-"Bác không vào à?" giáo sư hỏi.
-
-Bác Edmund đặt chiếc cặp xuống rồi ngồi lên nó, cách cửa một bước. "Vào ư?" bác nói. "Vào thì nó hết đúng còn gì."
+Đến thứ Bảy, ngôi nhà trống trơn, chỉ còn ít dây, vài chiếc tách và ba chiếc mũ mà rốt cuộc ông khách không mang theo. Với chừng ấy thứ thì còn làm được gì?
 
 ## Bí mật toán học
 
-Giả sử $R$ là tập hợp của mọi tập hợp không phải là phần tử của chính nó:
+> **Nghịch lí Russell:** Không có tập hợp $R$ nào sao cho với mọi tập hợp $x$: $x\in R$ khi và chỉ khi $x\notin x$. Vì với $x=R$ điều đó sẽ nói rằng: $R\in R$ khi và chỉ khi $R\notin R$.
+>
+> **Quy tắc tách**, còn gọi là tiên đề tách: Nếu $A$ là một tập hợp và $P(x)$ là một tính chất thì $\{x\in A\mid P(x)\}$ là một tập hợp. Quy tắc không có $A$ thì không được dùng.
+>
+> **Hệ quả:** Với mọi tập hợp $A$, tập hợp $\{x\in A\mid x\notin x\}$ không phải là phần tử của $A$. Vậy không có tập hợp của mọi tập hợp.
 
-$$x\in R\iff x\notin x\qquad\text{với mọi tập hợp }x.$$
+Ký hiệu $\{x\in A\mid P(x)\}$ đọc là "tập hợp mọi $x$ thuộc $A$ có tính chất $P(x)$". Mấy chữ "thuộc $A$" rất ngắn, nhưng thiếu chúng thì quy tắc không còn an toàn. Một tập hợp nhỏ cũng có thể được viết ra từng phần tử, còn hợp, tập lũy thừa và tích thì làm ra tập hợp mới từ những tập hợp đã có. Các quy tắc khác cho phép những cách làm đó. Những quy tắc đầu tiên như thế gọi là **tiên đề**.
 
-"Với mọi tập hợp" nghĩa là với cả $R$ nữa. Thay $x$ bằng $R$ thì được $R\in R\iff R\notin R$. Đó là một câu đúng khi và chỉ khi nó sai, mà không có câu nào như thế. Vậy **không có tập hợp $R$ nào như vậy.** Đó là nghịch lý Russell.
+## Sổ tay của Alice
 
-Nhìn vào một cái bảng thì rõ. Ở hàng $a$, cột $b$ có dấu tích nếu danh sách $a$ ghi tên danh sách $b$. Danh sách cuối cùng muốn làm ngược lại những gì nằm trên đường chéo. Ở mỗi cột cũ thì việc ấy làm được. Ở cột của chính nó thì nó phải ngược với chính nó.
+| Ý tưởng | Hình ảnh để nhớ | Dùng để làm gì |
+|---|---|---|
+| $R=\{x\mid x\notin x\}$ | Cái lỗ thủng trên tờ giấy | Có lời mô tả chưa chắc đã có tập hợp |
+| "$P$ khi và chỉ khi không $P$" | Tấm biển của bác thợ cạo | Sai với mọi $P$, nên có điều giả sử nào đó sai |
+| Lập luận đường chéo | Đường chéo của bảng, lật ngược từng ô | Làm ra một thứ không có trong bảng |
+| $\{x\in A\mid P(x)\}$ | Mấy chữ thêm vào nhan đề | Quy tắc an toàn |
+| Kiểu | Viên thư kí hỏi thuộc loại nào | Có những câu hỏi bị trả lại ngay ở ô cửa |
 
-![Hình 4. Hàng cuối cùng là đường chéo lật ngược lại. Ở góc bảng, hai thứ ấy rơi vào cùng một ô.](figs/4-diagonal.svg)
+## Thử nghĩ xem
 
-Vậy không phải câu nào bắt đầu bằng "mọi $x$ sao cho ..." cũng cho ta một tập hợp. Lối ra chính là quy định của công ty. Ta lấy một tập hợp $A$ **đã có sẵn** rồi nhặt từ đó ra: $\{x\in A\mid P(x)\}$ thì luôn là một tập hợp. Nếu ta nhặt ra $R_A=\{x\in A\mid x\notin x\}$ thì chẳng có gì tích tắc cả. Có điều, chứng minh ở trên bây giờ nói một chuyện khác: $R_A$ không nằm trong $A$. Vì nếu nằm trong đó thì ta lại có $R_A\in R_A\iff R_A\notin R_A$.
+1. Trong một tập hồ sơ có ba bản danh sách. Bản thứ nhất ghi tên bản thứ nhất và bản thứ hai. Bản thứ hai ghi tên bản thứ nhất. Bản thứ ba ghi tên chính nó. Danh sách mọi bản trong tập hồ sơ không ghi tên chính mình gồm những tên nào? Hãy so nó với ba bản kia.
+2. Người thợ cạo trong làng là phụ nữ, và tấm biển chỉ nói về đàn ông. Có còn mâu thuẫn không?
+3. Cho $A=\{\varnothing,\{\varnothing\}\}$. Hãy tìm $\{x\in A\mid x\notin x\}$ và kiểm tra rằng nó không phải là phần tử của $A$.
 
-Điều này đúng với mọi tập hợp $A$. **Vậy không tập hợp nào chứa tất cả mọi thứ.** Với mỗi tập hợp, ta đều chỉ ra được một thứ nằm ngoài nó.
-
-Còn một lối ra thứ hai: cho mỗi vật một bậc, và mỗi chiếc hộp chỉ được đựng những thứ ở bậc ngay dưới nó. Khi ấy không ai còn hỏi được một chiếc hộp có nằm trong chính nó hay không. Lean, thứ tiếng của ô cửa nhỏ, làm theo cách này.
-
-::: {.play #last-list}
-![](figs/play-still.svg)
-
-**Danh sách cuối cùng.** Bốn danh sách treo trên dây, các dấu tích của chúng đã có sẵn. Hãy điền hàng của danh sách cuối cùng: tích vào mỗi danh sách không tự ghi tên mình, còn những tờ khác thì để trống. Rồi đến ô cuối. Khi nào thấy chán, bạn hãy treo danh sách ấy ra ngoài. Trên giấy, bạn tự kẻ bảng rồi nhờ người khác tích vào bốn hàng đầu.
+::: {.answers}
+**Lời giải.** 1. Chỉ có bản thứ hai. Bản mới có đúng một tên là "thứ hai". Bản thứ nhất có hai tên, bản thứ hai chỉ có tên "thứ nhất", bản thứ ba chỉ có tên "thứ ba", nên bản mới không phải bản nào trong ba bản ấy. 2. Không. Tấm biển chẳng nói gì về cô ấy. Cô cạo râu cho những người đàn ông không tự cạo, còn cằm của mình thì cô muốn làm gì cũng được. 3. $\varnothing\notin\varnothing$, vì trong đó không có gì. $\{\varnothing\}\notin\{\varnothing\}$, vì phần tử duy nhất của nó là $\varnothing$, mà $\{\varnothing\}\neq\varnothing$. Vậy tập hợp cần tìm là cả $A$. Nó có hai phần tử, còn các phần tử của $A$ thì một cái không có phần tử nào, một cái có một. Vậy nó không phải là cái nào trong hai cái ấy.
 :::
 
-## Thử tại nhà: hàng không có trong bảng
+## Ghi chú lịch sử
 
-Nhờ ai đó vẽ một hình vuông bốn hàng bốn cột rồi điền dấu nhân và dấu tròn vào các ô, muốn điền thế nào cũng được. Bạn được nhìn một lần, rồi viết ra một hàng bốn dấu chắc chắn không trùng với hàng nào trong bốn hàng kia. Cứ làm như danh sách cuối cùng: đi dọc đường chéo và lần nào cũng viết dấu ngược lại. Hàng của bạn khác hàng thứ nhất ở chỗ thứ nhất, khác hàng thứ hai ở chỗ thứ hai, cứ thế mà đi. Với một trăm hàng, mỗi hàng một trăm dấu, cách này vẫn dùng được. Bạn chỉ cần nhìn một trăm ô, không phải mười nghìn ô.
+**Lá thư tháng Sáu.** Năm 1902, tập hai của công trình về nền tảng số học của Gottlob Frege đang ở nhà in thì ông nhận được thư của Bertrand Russell, đề ngày 16 tháng 6. Trong thư là nghịch lí này, và một quy tắc của Frege đã để cho nó lọt vào. Ông viết thêm một phụ lục, trong đó có câu: "Đối với một nhà khoa học, khó có điều gì tệ hại hơn là thấy nền móng sụp xuống đúng lúc công trình vừa xong."
 
-## Câu đố
+*Nguồn: tiểu sử Gottlob Frege và bài A history of set theory (Beginnings of set theory), MacTutor, Đại học St Andrews.*
 
-1. Một người khách qua đường kể: "Làng tôi có một người thợ cạo. Ai không tự cạo râu thì người ấy cạo cho, còn ai tự cạo thì không. Mọi người ấy đều sống trong làng, kể cả người thợ cạo." Vậy ai cạo râu cho người thợ cạo?
-2. Trong hộp $A$ có hai thứ: chiếc hộp rỗng, và một chiếc hộp chỉ đựng một chiếc hộp rỗng. Cô Quonna xếp hộp $R_A$, tức là cô nhặt từ $A$ ra mọi thứ không nằm trong chính nó. Trong $R_A$ có gì? $R_A$ có phải là một trong hai thứ của $A$ không?
-3. Người đánh xe muốn thêm một tờ nữa: mọi danh sách *có* tự ghi tên mình, và chỉ những tờ ấy thôi. Tờ này có phải tự ghi tên nó không?
+**Người thấy mà không công bố.** Ernst Zermelo tự mình nhận ra một mâu thuẫn tương tự, nhưng ông không công bố. Năm 1908 ông công bố bảy tiên đề cho tập hợp. Một trong số đó là quy tắc có mấy chữ "thuộc $A$". Ông vốn muốn chứng minh trước rằng từ các tiên đề ấy không thể rút ra mâu thuẫn. Ông không làm được, và vẫn cho in.
 
-::: answers
-**1.** Không ai cả, vì không có người thợ cạo nào như thế. Nếu người ấy tự cạo thì không được phép, còn nếu không tự cạo thì lại phải cạo. Người khách đã bịa chuyện. **2.** Có cả hai thứ, vì chẳng thứ nào nằm trong chính nó. Vậy $R_A$ đựng đúng những thứ mà $A$ đựng, tức là $R_A$ chính là $A$. Còn $A$ thì không phải là một trong hai thứ của $A$. **3.** Tùy nó. Nếu nó tự ghi tên thì nó thuộc về tờ ấy, nếu không ghi thì nó không thuộc. Cách nào cũng đúng, và chẳng có gì tích tắc. Nhưng đơn hàng thì không cho biết là cách nào.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-Một danh sách có thể tự ghi tên mình, vì cái tên chỉ là vết mực. Một chiếc hộp thì không thể nằm trong chính nó, và theo các quy tắc thường dùng cho tập hợp thì cũng không tập hợp nào làm thế. Khi ấy $R_A$ lúc nào cũng là cả tập $A$, như ở câu đố 2. Chứng minh thì không cần biết điều đó, nên nó đúng với cả giấy dán tường. Ngoài ra, hai tờ của cô Quonna có các dòng giống hệt nhau vẫn là hai danh sách, nhưng chỉ là một tập hợp.
-
-## Trên bến tàu
-
-Đoàn tàu chậm rãi lăn bánh qua cổng, và trong nhà không còn ai. Cô Quonna chạy theo bên cạnh, đưa qua cửa sổ một cái gói. Nó dẹt và xám.
-
-"Tiền công của các cháu đây," cô nói. "Cô lấy nó ra từ giữa mấy cái đồng hồ. Chỉ có một chiếc thôi đấy."
-
-Oliver lắc thử. "Trong này có gì đâu ạ."
-
-"Đúng thế," cô Quonna nói. "Danh sách đúng mà."
-
-Mặt ngoài cánh cổng có bốn dòng chữ ai đó sơn từ lâu lắm, và Alice chỉ kịp đọc dòng cuối. "*Vật không là nó, vào ngay trong này*," cô đọc. Rồi cô nhìn chiếc hộp trên đầu gối. "Là bạn đấy," cô nói với nó.
-
-Cô Vernaxa bấm lỗ thứ tư lên tấm vé.
-
-"Lỗ này là vì sao ạ?" Oliver hỏi.
-
-"Vì trống rồi," cô Vernaxa nói.
-
-![Hình 5. Sáu giờ một phút. Ngôi nhà trống không, tấm biển nói đúng, và tấm vé có bốn lỗ.](figs/5-empty.svg)
-
-Chiếc xe ngựa chạy song song với đường ray. Ông Loxenn ngồi ghế trước, cạnh người đánh xe, ôm con vịt. Ông thợ kim hoàn ở phố Cối Xay có một phòng cho ông, ở tầng trệt. Danh sách cuối cùng ghim bên ngoài thùng xe, bay phần phật. Ở mặt sau, Alice đã viết hộ nó những lời nó muốn nói.
-
-::: verse
-| Ghi tôi thì phải xóa ra,
-| xóa ra thì lại đúng là phải ghi.
-| Vào ra mãi chẳng ích gì.
-| Muốn thêm hộp mới, lấy đi từ đâu?
-| Từ trong hộp có lúc đầu.
-| Còn tôi tờ chót, ở đâu? Bên ngoài.
-| Gói cho kỹ, gói cho dài,
-| vẫn còn một thứ ở ngoài hộp kia.
-:::
-
-Trời tối dần, rồi trời lạnh dần. Oliver rụt hai tay vào trong ống tay áo. "Biết thế thì giữ lại một chiếc áo khoác," cậu nói.
-
-"Mình có ba trăm mười hai chiếc cơ mà," Alice nói.
-
-"Ừ," Oliver nói. "Nhưng của ai?"
-
-## Hai tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Chuyện xảy ra thế nào? · Lá thư tháng Sáu**
-
-Suốt nhiều năm, Gottlob Frege tìm cách dựng số học trên nền logic. Tháng 6 năm 1902, tập hai của bộ sách đang ở nhà in. Đúng lúc ấy có một lá thư của Bertrand Russell, đề ngày 16 tháng 6. Lá thư đầy lòng khâm phục, và trong thư có mấy dòng về những lớp không phải là phần tử của chính mình. Sáu ngày sau Frege trả lời: "Việc ông phát hiện ra mâu thuẫn ấy làm tôi ngạc nhiên không nói nên lời, và tôi gần như muốn nói là làm tôi như bị sét đánh, vì nó đã làm rung chuyển mảnh đất mà tôi định dựng số học lên." Ông không giấu chuyện ấy đi. Ông viết thêm một phụ lục vào sách, để ai cũng đọc được về phát hiện của Russell.
-
-*Nguồn: "Russell's Paradox", Stanford Encyclopedia of Philosophy; Michael Beaney (chủ biên), The Frege Reader, 1997, tr. 254.*
-:::
-
-::: card
-**Đọc thêm · Cuốn sách hỏi tên của chính nó**
-
-Ngày 1 tháng 4 năm 1925, Raymond Smullyan còn là một cậu bé và đang ốm nằm trên giường. Anh trai cậu là Emile bảo rằng hôm nay anh sẽ lừa cậu một vố chưa từng có. "Tôi đợi cả ngày để anh ấy lừa tôi, nhưng anh ấy không lừa," sau này Smullyan viết. Tối hôm ấy cậu nằm thao thức rất lâu, tự hỏi rốt cuộc mình có bị lừa hay không. Lớn lên, ông là nhà logic, nghệ sĩ dương cầm và nhà ảo thuật. Ông kể chuyện này trong một cuốn sách câu đố ra năm 1978. Nhan đề của nó là một câu hỏi về chính nó: *What Is the Name of This Book?*, nghĩa là *Cuốn sách này tên là gì?*
-
-*Nguồn: "Raymond Smullyan", MacTutor History of Mathematics; Raymond Smullyan, What Is the Name of This Book?, 1978.*
-:::
-
-::: links
-**Truyện sau:** 5.1, *Mỗi chiếc áo một cái móc*. Nhà hát có 312 chiếc áo khoác và 312 cái móc. Còn đòi gì hơn nữa, Oliver bảo thế.
-
-**Quay lại:** 1.1, *Trạm gác không nhận tiền*. Ở đó có một câu tự nói rằng nó sai, và một cái hòm kêu tích tắc suốt đêm.
-
-**Bưu thiếp từ ga F3** (Lý thuyết tập hợp): *"Oliver thân mến, có một vị khách muốn mua chiếc hộp đựng mọi chiếc hộp. Chúng tôi bán cho khách chiếc to nhất. Hôm sau chúng tôi bán một chiếc to hơn nữa, để đựng chiếc ấy. Ngày mai chắc khách lại đến. Edmund & Sons, chi nhánh Hộp."*
-
-**Trong Math3 Handbook:** F1, mục 4.7, định lý `thm:russell`, hình `fig:russell-table` và bài tập `exr:sets-no-universal-set`.
-:::
+*Nguồn: tiểu sử Ernst Zermelo, MacTutor, Đại học St Andrews; Russell's Paradox, Stanford Encyclopedia of Philosophy.*
