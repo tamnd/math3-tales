@@ -1,243 +1,166 @@
 ---
 title: Chỉ có người nguyên
+form: 2
+quote: Hai trưa thì tôi đi một trưa, ở nhà một trưa. Chưa ai thấy tôi làm cả hai việc ấy trong cùng một ngày.
+by: Bà thợ giặt, nói vọng qua mấy bao quần áo
 ---
 
-::: sofar
-**Chuyện đã qua.** Chủ nhật sẽ có một con tàu chở đến tám cây đèn cho thành phố và một cây cho khách sạn. Đúng trưa hôm đó người lái đò phải biết có kéo theo cái sà lan hay không. Cho câu *muộn bao nhiêu*, ông đã có một sợi dây trên vách lều. Nó đi từ đinh này lên đinh khác và cho biết có thể tin đến đâu rằng lúc ấy tàu đã vào. Cho câu *bao nhiêu người*, ông chưa có gì. Tám người đã đọc sợi dây rồi về nhà, và chẳng ai nói mình có đi hay không. Hôm nay là thứ Năm.
+Oliver đã cắt đôi một chiếc đệm, và phải đợi cậu quét xong đám lông vũ mới hỏi được vì sao.
+
+Lí do treo ngay trên vách chòi. Hàm phân phối dùng cho hàng khách cũng được, không riêng gì cho tàu, nên Alice đã vẽ một đường cong cho chuyến đò trưa: phía trên mỗi số $x$ là xác suất để có không quá $x$ hành khách. Oliver đặt ngón tay vào chỗ $\tfrac12$ rồi lần thẳng lên. Ở đó đường cong cao $\tfrac18$. Vậy nửa hành khách sẽ đến với xác suất $\tfrac18$, cậu bảo, tức là khoảng tám ngày một lần, thế mà xưa nay chẳng ai nghĩ đến vị ấy.
+
+## Cầu thang trên vách
+
+Người lái đò biết buổi trưa ai có thể đến: bà thợ giặt, ông chỉnh đàn và bà dắt hai con ngỗng. Trung bình hai ngày thì mỗi người đi một ngày, và ông giả thiết là họ độc lập. Như vậy có tám câu chuyện nặng bằng nhau, và ông đếm số hành khách trong từng câu chuyện:
+
+| Số hành khách | 0 | 1 | 2 | 3 |
+|---|---:|---:|---:|---:|
+| Số câu chuyện trên tám | 1 | 3 | 3 | 1 |
+
+Giờ hãy đi dọc theo đường cong. Tại $x=0$ ta hỏi về không quá 0 hành khách, được một câu chuyện trên tám. Tại $x=\tfrac12$ ta hỏi về không quá nửa hành khách. Đó là những câu chuyện nào? Vẫn chỉ có câu chuyện không ai đến. Tại 0,9 cũng thế. Đến số 1 thì ba câu chuyện cùng nhập vào một lúc, và đường cong nhảy từ $\tfrac18$ lên $\tfrac48$. Rồi lại nằm ngang, vì không câu chuyện nào có 1,4 hành khách. Đường cong nhảy tiếp ở 2, ở 3, và tới đó thì đã lên đến 1.
+
+![Hình 1. Hàm phân phối của chuyến đò trưa là một cầu thang, chỉ lên bậc ở 0, 1, 2 và 3. Tại một phần hai, cầu thang nằm ngang.](figs/01-vi.svg)
+
+Vậy là Oliver tìm được một phần tám thật, có điều đó là phần của những buổi trưa không ai đến. *Độ cao* phía trên một số là xác suất của "không quá số ấy". Còn xác suất của riêng số ấy là *bước nhảy* tại đó, giống như với con tàu ở truyện 3.3. Tại $\tfrac12$ không có bước nhảy nào, nên nửa hành khách có xác suất 0.
+
+Cậu bé cọ ván cầu hỏi xin một nửa chiếc đệm. Từ đó cậu quỳ lên nó mà cọ ván.
+
+::: {.verse}
+**Nửa vị khách**
+
+| Đệm này cậu cắt làm hai,
+| Phòng khi nửa vị khách nài sang sông.
+| Bậc thang cao thấp ngồi trông,
+| Thì ra phần tám là không khách nào.
+|
+| Chỗ thang có bậc nhô cao
+| Là nơi có khách bước vào đò ta.
+| Còn nơi thang phẳng lướt qua,
+| Đợi thêm nửa vị cũng là uổng công.
 :::
 
-"Thế thì các cháu phải đi hỏi thôi," người lái đò nói.
+## Cho các bước nhảy rơi xuống
 
-Vậy là Oliver và Alice đi gõ cửa từng nhà. Mất cả buổi sáng, và Alice ghi lại từng câu trả lời.
+Nếu chỉ có bước nhảy là đáng kể thì bỏ phần còn lại đi cũng được. Alice cắt bốn bước nhảy ra khỏi cầu thang, để mỗi bước rơi thẳng xuống sàn. Trên sàn giờ có bốn chiếc **cột**, cao $\tfrac18$, $\tfrac38$, $\tfrac38$ và $\tfrac18$.
 
-Bác thợ bánh nói: "Để xem đã." Bà Corlod nói: "Có lẽ." Ông đưa thư nói: "Nếu không có thư." Ông ở Sở Đèn nói rằng còn tùy vào tờ đơn. Cô hải quan nói rằng cô không được phép cho biết trước. Cô thợ giặt nói: "Nếu trời khô." Ở quán trà, nhà trước nói có, nhà bếp nói không. Còn người làm chứng bán kính thì chẳng nói có cũng chẳng nói không, và ông cần mười lăm phút để nói điều đó.
+![Hình 2. Mỗi bước nhảy của cầu thang rơi xuống thành một cột. Cột ở số 2 dài đúng bằng bước nhảy ở số 2.](figs/02-vi.svg)
 
-Người lái đò nghe hết danh sách. Đến dòng nào ông cũng gật đầu, như thể đó là câu trả lời rõ ràng lắm.
+Các cột cũng làm thành một hàm số, gọi là **hàm khối xác suất**. Với mỗi số $x$, hàm này cho xác suất $p(x)=\mathbb P(X=x)$. Tại $\tfrac12$ hàm bằng 0, còn tại 2 thì bằng $\tfrac38$.
 
-"Ba mươi năm nay tôi nghe suốt," ông nói. "Ai nói kiểu ấy thì hai lần đến một lần. Lần kia thì đến thứ Hai họ bảo tôi là suýt nữa họ đã đi." Ông kéo sụp cái mũ xuống. "Thế rốt cuộc bao nhiêu người đi?"
+Làm vậy không mất mát gì. Cộng tất cả các cột tính đến số 2 thì được độ cao của cầu thang tại 2: $\tfrac18+\tfrac38+\tfrac38=\tfrac78$. Mọi câu hỏi khác cũng là một phép cộng cột. Số hành khách là số lẻ? Lấy cột ở 1 và cột ở 3, được $\tfrac38+\tfrac18=\tfrac12$. Tất cả các cột gộp lại bằng 1, vì trưa nào cũng có một số hành khách nào đó.
 
-"Còn cây đèn của bọn cháu?" Alice hỏi.
+Một biến ngẫu nhiên được gọi là **rời rạc** nếu lúc nào cũng làm được như thế: có một danh sách các số, số thứ nhất, số thứ hai, số thứ ba, cứ thế tiếp tục, và các cột tại những số ấy cộng lại bằng 1. Danh sách có thể ngắn như ở đây. Lát nữa ta sẽ thấy danh sách cũng có thể dài vô tận.
 
-"Đèn của các cháu ngồi cạnh tôi. Nó chẳng chiếm chỗ của ai."
+## Tám tấm vé Chủ nhật
 
-## Hai trăm năm mươi sáu
+Chuyến đò Chủ nhật thì khác. Có tám người mua vé Chủ nhật, trung bình hai Chủ nhật mỗi người đi một lần, và ta lại giả thiết là họ độc lập. Người lái đò chỉ có bốn chiếc đệm coi được cho ngày Chủ nhật. Bao lâu ông lại phải đi mượn thêm một lần?
 
-"Với ba người khách buổi trưa thì mình viết ra tất cả các câu chuyện," Alice nói. "Mỗi người hoặc đi hoặc ở nhà. Được hai nhân hai nhân hai."
+Có $2^8=256$ câu chuyện, mỗi câu chuyện có xác suất $\tfrac1{256}$, và chẳng ai muốn chép hết ra thẻ. Nhưng ta chỉ cần biết các cột dài bao nhiêu: có mấy câu chuyện mà trên đò có đúng $k$ người?
 
-"Giờ là tám người," Oliver nói. Cậu bấm đốt ngón tay mà nhân đôi, và hết cả ngón. "Hai trăm năm mươi sáu câu chuyện."
+Với một người thì có 8. Với hai người, chọn người thứ nhất có 8 cách, người thứ hai còn 7 cách, được 56. Nhưng cặp gồm ông chỉnh đàn và ông đầu bếp đã bị đếm hai lần, mỗi thứ tự một lần, nên chỉ có $56:2=28$ cặp. Với ba người, $8\cdot7\cdot6=336$ là số cách xếp có thứ tự, mỗi nhóm ba người bị đếm theo 6 thứ tự, nên còn 56 nhóm. Số nhóm $k$ người chọn từ 8 người viết là $\binom8k$, ở trường gọi là số tổ hợp chập $k$ của 8, và nhiều sách viết là $C_8^k$. Đếm từ phía bên kia cũng ra như vậy, vì chọn ba người ở nhà cũng nhiều cách như chọn ba người đi.
 
-Alice gọt bút chì. Cô viết *Không ai cả*. Cô viết *Chỉ bác thợ bánh*. Cô viết *Chỉ bà Corlod*. Được mười một dòng thì cô nhìn cây bút chì, rồi nhìn ra ngoài xem mặt trời đã cao đến đâu.
+| Số người trên đò | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Số câu chuyện trên 256 | 1 | 8 | 28 | 56 | 70 | 56 | 28 | 8 | 1 |
 
-"Mình có cần các câu chuyện đâu," Oliver nói. "Bác ấy không muốn biết là ai. Bác ấy muốn biết bao nhiêu. Anh muốn dồn mọi câu chuyện có cùng con số vào một đống *trước khi* anh viết chúng ra."
+![Hình 3. Các cột của chuyến đò Chủ nhật. Cột đậm là những Chủ nhật mà bốn chiếc đệm không đủ.](figs/03-vi.svg)
 
-"Chuyện chưa viết ra thì dồn kiểu gì?"
+Có hơn bốn người trong $56+28+8+1=93$ câu chuyện. Xác suất là $\tfrac{93}{256}$, khoảng 0,36. Vậy cứ ba Chủ nhật thì có hơn một lần ông phải đi mượn đệm.
 
-Cái đó thì cậu chưa biết. Cậu đi vòng quanh lều. Phía sau có cả một núi vỏ sò, vì thứ Năm nào người lái đò cũng ăn sò, mà thứ Năm thì đã có rất nhiều.
+Đến mùa đông, giả sử mỗi người trong tám người chỉ đi với xác suất $\tfrac13$. Khi ấy các câu chuyện không còn nặng bằng nhau. Câu chuyện có hai người đã chỉ rõ là đi, còn sáu người kia ở nhà, nặng $(\tfrac13)^2\cdot(\tfrac23)^6=\tfrac{64}{6561}$. Vẫn có 28 câu chuyện như thế, nên cột ở số 2 dài $28\cdot\tfrac{64}{6561}$, khoảng 0,27. Tổng quát, nếu có $n$ người và mỗi người đi với xác suất $p$ thì cột ở số $k$ là
 
-Cậu quay lại với một cái xô. "Mỗi vỏ là một câu chuyện," cậu nói. Hai anh em đếm lấy hai trăm năm mươi sáu cái. Rồi cậu xếp chín cái bát thành một hàng trên cầu gỗ, và lấy phấn viết trước mỗi bát một số, từ không đến tám. Cậu trút hết vỏ vào bát đầu tiên.
+$$\binom nk\,p^k(1-p)^{n-k}$$
 
-"Đây là lúc chưa gõ cửa nhà nào," cậu nói. "Chưa có ai đi. Giờ đến bác thợ bánh. Trong một nửa số câu chuyện thì bác ấy đi." Cậu đếm một trăm hai mươi tám vỏ và chuyển sang bát bên phải, bát số một.
+Thừa số đầu cho biết có bao nhiêu câu chuyện, phần còn lại cho biết một câu chuyện nặng bao nhiêu.
 
-"Một trăm hai mươi tám chuyện không có ai," Alice nói chậm rãi, "và một trăm hai mươi tám chuyện có một người. Tiếp theo là ai ạ?"
+## Buổi trưa đầu tiên
 
-"Bà Corlod. Bà ấy chẳng để ý đến bác thợ bánh. Nên bà ấy đi trong một nửa số chuyện *này* và một nửa số chuyện *kia*." Cậu lấy một nửa bát đầu tiên, sáu mươi tư vỏ, cho vào bát thứ hai. Bát thứ hai giờ có một trăm chín mươi hai. Cậu lấy một nửa, chín mươi sáu vỏ, cho vào bát thứ ba.
+Bà thợ giặt không bao giờ báo trước trưa nào bà sẽ đi. Người lái đò muốn biết một điều khác: tính từ ngày mai, buổi trưa **đầu tiên** có mặt bà là buổi thứ mấy? Ta giả thiết là các buổi trưa của bà cũng độc lập với nhau.
 
-![Hình 1. Đến lượt bà Corlod. Ở trên, Oliver bắt đầu từ bên trái. Ở dưới, cậu bắt đầu từ bên phải.](figs/4-pour.svg)
+Đó là buổi thứ nhất với xác suất $\tfrac12$. Muốn là buổi thứ hai thì bà phải ở nhà một buổi rồi mới đi: $\tfrac12\cdot\tfrac12=\tfrac14$. Buổi thứ ba thì $\tfrac18$. Cột sau dài bằng nửa cột trước, và không có cột cuối cùng, vì chẳng có buổi trưa nào muộn đến mức bà nhất định đã phải đi rồi.
 
-## Cái vỏ có chấm đỏ
+Vô số cột như thế có xếp vừa vào xác suất 1 không? Hãy nghĩ đến một ổ bánh mì. Cột thứ nhất lấy nửa ổ, cột thứ hai lấy nửa phần còn lại, cứ thế mãi. Sau 10 buổi trưa, ổ bánh còn $\tfrac1{1024}$; sau $n$ buổi, còn $\tfrac1{2^n}$. Bạn nói ra mẩu vụn nhỏ đến đâu thì rồi phần còn lại cũng sẽ nhỏ hơn mẩu ấy. Vậy tất cả các cột gộp lại vừa đúng bằng 1, không còn phần nào dành cho chuyện bà không bao giờ đi.
 
-Trông rất đẹp mắt. Sáu mươi tư, chín mươi sáu, chín mươi sáu.
+![Hình 4. Các cột của buổi trưa đầu tiên, và ổ bánh mì đã cắt ra chúng. Mỗi cột lấy nửa phần còn lại.](figs/04-vi.svg)
 
-"Hai người cũng hay đến như một người," Alice nói. "Có thể thế được không? Chuyện cả hai cùng đi thì chỉ có một. Còn chuyện chỉ một người đi thì có hai, một chuyện là bác thợ bánh, một chuyện là bà Corlod."
+Ổ bánh còn trả lời được câu hỏi. Muộn hơn buổi trưa thứ ba? Đó là phần còn lại sau ba nhát cắt, $\tfrac18$. Nếu thay $\tfrac12$ bằng một xác suất $p$ khác thì cột ở số $n$ dài $(1-p)^{n-1}p$: bà ở nhà $n-1$ buổi rồi mới đi. Sau $n$ buổi còn lại $(1-p)^n$, và phần này cũng tiến về 0, miễn là $p$ khác 0.
 
-"Chỗ nào anh cũng chia đôi cẩn thận mà."
+## Cầu thang không có chỗ bằng phẳng
 
-"Em biết." Cô nhặt từ bát thứ ba ra một cái vỏ có chấm đỏ. "Em để ý cái này, vì cái chấm. Lúc nãy nó còn nằm trong bát đầu tiên, tức là trong chuyện này bác thợ bánh ở nhà. Rồi nó sang bát thứ hai cùng bà Corlod. Rồi nó sang bát thứ ba. Cùng ai?"
+Oliver vẫn chưa nguôi chuyện chiếc đệm. Nửa hành khách không có phần, cậu nghĩ, vì các số 0, 1, 2, 3 đứng cách xa nhau quá. Vậy cậu sẽ dựng một thứ mà ở đó các số không xa nhau nữa.
 
-Oliver nhìn cái vỏ. "Cùng bà Corlod," cậu nói.
+Cậu viết mọi phân số nằm giữa 0 và 1 thành một dãy, trước hết là mẫu số 2, rồi mẫu số 3, rồi 4, số nào đã có thì bỏ qua: $\tfrac12,\tfrac13,\tfrac23,\tfrac14,\tfrac34,\tfrac15$ và cứ thế tiếp tục. Phân số nào rồi cũng đến lượt. Sau đó cậu đợi bà thợ giặt. Nếu bà đi lần đầu vào buổi trưa thứ $n$ thì đọc phân số thứ $n$ trong dãy. Vậy $\tfrac12$ được cột dài $\tfrac12$, $\tfrac13$ được cột dài $\tfrac14$, $\tfrac23$ được cột dài $\tfrac18$, và đến cả $\tfrac{17}{40}$ cũng có một cột, tuy phải dùng kính lúp thật tốt mới thấy.
 
-"Bà ấy đi hai lần."
+![Hình 5. Những cột dài nhất trong dãy của Oliver. Giữa hai chỗ bất kì vẫn còn vô số chỗ khác.](figs/05-vi.svg)
 
-"Thế thì bà ấy thích lắm," người lái đò nói. "Có thể tự vẫy tay chào mình."
+Giữa hai số bất kì từ 0 đến 1 luôn có một phân số, và tại mỗi phân số đường cong đều nhảy. Cho nên trong quãng từ 0 đến 1, cầu thang này không có lấy một chỗ bằng phẳng. Con số ấy có còn rời rạc không? Có. Các giá trị nằm trong một danh sách, và các cột cộng lại bằng 1, vì đó chính là những cột của bà thợ giặt. Ngày thường, nói *rời rạc* là người ta nghĩ đến những thứ nằm xa nhau. Trong toán học, **rời rạc nghĩa là liệt kê được các giá trị thành một danh sách**, còn chúng có thể nằm sát nhau đến đâu cũng được.
 
-Oliver trả mọi thứ về như lúc xong lượt bác thợ bánh. Cậu đút tay túi quần đứng trước hàng bát một lúc. Khi cậu đến lượt một cái bát, thì những vỏ cậu trút từ bên trái sang không được nằm sẵn ở đó. Vậy là cậu phải xong cái bát ấy từ trước rồi.
+## Con tàu chỉ có một cột
 
-"Anh bắt đầu nhầm đầu," cậu nói.
+Còn tàu dầu đèn của truyện 3.3 thì sao? Với xác suất $\tfrac14$, tàu vào đúng 4 giờ 10. Ở đó đường cong nhảy, nên ở đó có một cột dài $\tfrac14$. Sau đó đường cong đi lên suốt ba giờ mà không nhảy lần nào. Vậy không thời điểm nào khác có cột.
 
-Cậu bắt đầu từ bên phải. Một nửa bát thứ hai sang bát thứ ba. Một nửa bát đầu tiên sang bát thứ hai. Sáu mươi tư, một trăm hai mươi tám, sáu mươi tư. Cái vỏ chấm đỏ nằm trong bát thứ hai, và bà Corlod đã đi đúng một lần.
+![Hình 6. Tàu dầu đèn. Tại 4 giờ 10 có một cột bằng một phần tư. Ba phần tư còn lại không thấy ở đâu cả.](figs/06-vi.svg)
 
-"Giờ đến ông đưa thư," Alice nói.
+Hay là tại ta tìm chưa kĩ? Cứ để ai đó viết một danh sách các thời điểm sau 4 giờ 10, dài bao nhiêu tùy ý, vô tận cũng được. Mỗi thời điểm trong đó có xác suất 0, mà cộng toàn số 0 thì vẫn được 0. Vậy không danh sách nào bắt được các chuyến tàu muộn. Độ trễ của tàu dầu đèn không rời rạc, và cột của con tàu này mới chỉ nói được một phần tư sự thật.
 
-Bây giờ đến lượt bạn. Trước lượt ông đưa thư, ba bát đầu có 64, 128 và 64 vỏ. Sau lượt ông thì có bao nhiêu vỏ, và ở những bát nào?
+## Bốn cái tên
 
-Được ba mươi hai, chín mươi sáu, chín mươi sáu và ba mươi hai. Alice nhìn một lúc.
+Có những dãy cột gặp nhiều đến nỗi người ta đặt tên cho chúng. Bạn đã gặp ba dãy. Dãy thứ tư thì đến chương 5 mới có lời giải thích.
 
-"Em biết cái này," cô nói. "Một phần tám, ba phần tám, ba phần tám, một phần tám. Chuyến đò trưa đây mà!"
+| Tên | Đếm cái gì | Các cột |
+|---|---|---|
+| Bernoulli | riêng một người có đi hay không, 1 hoặc 0 | $p$ tại 1 và $1-p$ tại 0 |
+| nhị thức | trong $n$ người có mấy người đi | $\binom nk p^k(1-p)^{n-k}$ tại $k$ |
+| hình học | buổi trưa đầu tiên có mặt bà thợ giặt | $(1-p)^{n-1}p$ tại $n$ |
+| Poisson | một việc hiếm, như số chiếc mũ rơi xuống nước trong một tháng | $e^{-\lambda}\dfrac{\lambda^k}{k!}$ tại $k$ |
 
-"Ở đó là một cô thợ giặt, một ông thợ đàn và một bà nuôi ngỗng," Oliver nói. "Mấy cái bát có nhận ra đâu."
+Ở dòng cuối, $\lambda$ là một số dương, cho biết thường thì có khoảng bao nhiêu chiếc mũ rơi, còn $k!$ là tích $1\cdot2\cdots k$, với $0!=1$. Các cột này cộng lại cũng bằng 1, vì các số $\tfrac{\lambda^k}{k!}$ cộng lại bằng $e^\lambda$. Tổng ấy được chứng minh ở tập N1, còn ở đây ta tạm tin.
 
-## Thiếu mất một
+## Con đường đã đi
 
-Sau người thứ tám, hàng bát nằm trên cầu gỗ trong nắng chiều. Nó thấp ở hai đầu và cao ở giữa, như lưng một con mèo. Oliver đếm, Alice viết các số lên ván.
+![Hình 7. Từ cầu thang tới các cột, và ba loại danh sách.](figs/07-vi.svg)
 
-"Tám người, một vỏ. Bảy người, tám vỏ. Sáu người, hai mươi tám. Rồi năm mươi sáu, bảy mươi, năm mươi sáu, hai mươi tám, tám. Còn không ai..." Cậu cúi xuống cái bát. "Bát không ai thì chẳng có gì."
+Nửa chiếc đệm còn lại nằm trong chòi. Oliver giữ lại, phòng khi có người tìm ra chỗ sai trong phép tính.
 
-"Vậy là không thể có chuyện chẳng ai đi," người lái đò nói. "Hay quá."
-
-"Nhưng *có thể* chứ ạ. Chỉ cần ai cũng ở nhà. Việc ấy thì họ giỏi lắm." Alice cộng các số trên ván, rồi cộng lại từ đầu kia. "Hai trăm năm mươi lăm. Lúc đầu mình có hai trăm năm mươi sáu. Một câu chuyện đâu thể tự nhiên mất được!"
-
-Họ tìm dưới khe ván, tìm trong xô. Rồi cả ba cùng lúc nhìn về cùng một chỗ. Euclid ngồi dưới nắng ngắm mặt nước, với vẻ mặt của một con mèo không hề ngồi lên cái gì.
-
-![Hình 2. Chín cái bát sau người thứ tám. Cái vỏ dành cho buổi chiều chẳng có ai đi vẫn còn hơi ấm.](figs/4-bowls.svg)
-
-"Một phần hai trăm năm mươi sáu," Oliver nói và đặt cái vỏ vào bát không ai. "Còn ấm này."
-
-## Nhiều nhất ba không phải là ba
-
-"Thế cái này treo lên kiểu gì?" người lái đò hỏi. "Cái kia treo trên vách. Tôi quen thế rồi."
-
-Alice đã cầm sẵn sợi dây. "Vẫn câu hỏi ấy," cô nói. "Không phải *lúc ấy tàu đã vào chưa*, mà là *có nhiều nhất chừng này người không*. Nhiều nhất không người, một vỏ. Nhiều nhất một, một với tám là chín. Rồi ba mươi bảy, chín mươi ba..." Cô đóng đinh. Rồi cô căng dây thẳng từ đinh này sang đinh khác, như hôm qua.
-
-Oliver đặt ngón tay lên sợi dây, giữa số hai và số ba. "Nhiều nhất hai người rưỡi. Dây của em bảo là sáu mươi lăm."
-
-"Thế nhiều nhất hai người rưỡi thì bao lâu một lần?"
-
-"Cũng như nhiều nhất hai người thôi. Ba mươi bảy! Ở giữa làm gì có ai đến thêm."
-
-"Có lần tôi chở nửa bác thợ bánh," người lái đò nói. "Bác ấy quên cái giỏ nên lại xuống. Nhưng tôi tính bác ấy là không."
-
-Thế là họ tháo dây xuống. Bây giờ nó nằm ngang cho đến số nguyên tiếp theo, và đến đó thì dựng đứng lên. Ngang, rồi lên. Đó là một cái cầu thang chín bậc, dưới cùng bậc thấp, ở giữa bậc cao, trên cùng lại thấp. Chiều đến cô thợ giặt ghé qua, và cô rất hài lòng. Trên sợi dây này thì đồ phơi không bị dồn lại một chỗ.
-
-Người lái đò bước đến trước cầu thang, muốn tự mình thử. Ông tìm số ba, đưa ngón tay lên và đọc độ cao. "Chín mươi ba. Trên hai trăm năm mươi sáu. Vậy là có ba người đi thì ba lần được hơn một lần." Ông ngẫm nghĩ. "Thế thì tôi kê ba cái ghế."
-
-"Trong bát có năm mươi sáu vỏ thôi ạ," Oliver nói.
-
-"Trên vách ghi chín mươi ba."
-
-Họ đi đi lại lại, từ vách ra bát rồi từ bát vào vách. Cả hai đều đếm đúng. Người lái đò tin chắc vào số chín mươi ba của ông, Oliver tin chắc vào số năm mươi sáu của cậu.
-
-"Trên vách là *nhiều nhất* ba," cuối cùng Oliver nói. "Trong đó có cả hai người, cả một người, cả cái vỏ dưới con mèo nữa. Trong bát thì là *đúng* ba." Cậu áp hai tay vào sợi dây, một tay ở chân bậc, một tay ở mép trên. "Từ ba mươi bảy lên chín mươi ba. Đó là năm mươi sáu. Số ba của bác không phải là chỗ bậc ấy cao đến đâu. Nó là bác phải nhấc chân lên bao nhiêu!"
-
-Người lái đò nhấc chân lên thử.
-
-"Thế còn hơn bốn?" ông hỏi. "Bốn cây đèn thì tôi chở hai chuyến là xong. Hơn bốn là muộn đấy."
-
-"Nhiều nhất bốn là một trăm sáu mươi ba," Alice nói. "Còn lại là hơn bốn. Lại chín mươi ba."
-
-"Ba buổi thì hơn một buổi," người lái đò nói. Trông ông không còn hài lòng như lúc nãy.
+Nhưng người lái đò vẫn nhìn mãi bức hình con tàu. Ba phần tư số tàu dầu đèn vào sau 4 giờ 10. Tàu vào thật, ở bến nghe rõ tiếng chuông. Vậy mà sau 4 giờ 10 không một thời điểm nào có xác suất của riêng mình. Thế thì xác suất nằm ở đâu?
 
 ## Bí mật toán học
 
-::: verse
-| Đúng ba là một bậc thôi,
-| nhiều nhất ba, tính từ hồi còn không.
-| Ai mà nhầm bậc với chồng,
-| thì trên bến lại đứng trông theo đò.
+> Biến ngẫu nhiên $X$ là **rời rạc** nếu có một danh sách các số $x_1,x_2,x_3,\ldots$, hữu hạn hoặc vô hạn, sao cho
+>
+> $$\mathbb P(X=x_1)+\mathbb P(X=x_2)+\cdots=1.$$
+>
+> **Hàm khối xác suất** của $X$ là $p(x)=\mathbb P(X=x)$. Đó là bước nhảy của hàm phân phối $F$ tại $x$. Với mỗi tập hợp số $B$ có thể hỏi đến,
+>
+> $$\mathbb P(X\in B)=\sum_{x_i\in B}p(x_i),\qquad F(x)=\sum_{x_i\le x}p(x_i).$$
+>
+> Ngược lại, cho một danh sách số bất kì kèm các trọng số không âm có tổng bằng 1. Khi đó có một biến ngẫu nhiên rời rạc nhận các trọng số ấy làm hàm khối xác suất.
 
-*Viết bằng phấn trên vách lều, bên phải cầu thang. Người lái đò đọc nó trước khi kê ghế.*
+Cách đọc các kí hiệu: $\sum$ nghĩa là "cộng lại", và phía dưới ghi rõ cộng những gì: mọi cột có vị trí $x_i$ thuộc $B$, hoặc không quá $x$. Cộng theo thứ tự nào cũng được, vì không cột nào âm. Tổng thứ nhất đúng vì các câu chuyện ứng với những giá trị khác nhau thì không có gì chung, mà các tập hợp tách rời thì được phép cộng xác suất, kể cả khi có vô số tập hợp (truyện 1.3). Danh sách liệt kê được như thế, sách toán gọi là *đếm được*. Câu cuối cùng chính là chiếc hộp trà của truyện 3.2: rút một vị trí trong danh sách theo các trọng số ấy, rồi đọc số.
+
+## Sổ tay của Alice
+
+| Ý tưởng | Hình ảnh cần nhớ | Dùng để làm gì |
+|---|---|---|
+| Độ cao và bước nhảy | Chiếc đệm bị cắt đôi | Không lẫn "không quá $x$" với "đúng bằng $x$" |
+| Hàm khối xác suất | Các bước nhảy rơi xuống sàn | Trả lời mọi câu hỏi bằng cách cộng cột |
+| Đếm câu chuyện | Tám tấm vé Chủ nhật | Tìm các cột cho câu hỏi "có mấy người đi" |
+| Vô số cột | Nửa phần còn lại của ổ bánh | Tính được tổng của một dãy không có số cuối |
+| Rời rạc | Dãy phân số của Oliver | Có danh sách là đủ, không cần khoảng cách |
+| Không rời rạc | Con tàu một cột | Biết khi nào các cột chưa nói hết |
+
+## Thử nghĩ xem
+
+1. Gieo hai con xúc xắc. Xác suất để hai số chênh nhau từ 3 trở lên là bao nhiêu?
+2. Các cột tại $0,1,2,3,\ldots$ là $\tfrac23,\tfrac29,\tfrac2{27}$ và cứ thế, cột sau bằng một phần ba cột trước. Xác suất của "ít nhất 2" bằng bao nhiêu?
+3. Cậu bé chỉ ghi độ trễ của tàu dầu đèn theo số giờ đã trọn: 0, 1, 2 hoặc 3. Con số của cậu có rời rạc không? Các cột là gì?
+
+::: {.answers}
+**Lời giải.** 1. Trong 36 cặp, có 6 cặp chênh nhau 3, 4 cặp chênh nhau 4 và 2 cặp chênh nhau 5. Được $\tfrac{12}{36}=\tfrac13$. 2. Đừng cộng phần vô tận phía sau. Hãy lấy 1 trừ hai cột đầu: $1-\tfrac23-\tfrac29=\tfrac19$. 3. Có, vì chỉ có bốn giá trị. Đến 5 giờ 10 một nửa số tàu đã vào, đến 6 giờ 10 là ba phần tư, đến 7 giờ 10 là tất cả. Một thời điểm đơn lẻ sau đó, như 5 giờ 10, có xác suất 0, nên xếp vào giờ nào cũng vậy. Các cột là $\tfrac12$ tại 0, $\tfrac14$ tại 1, $\tfrac14$ tại 2, còn tại 3 thì không có gì.
 :::
 
-Một biến ngẫu nhiên $X$ được gọi là **rời rạc** nếu các giá trị của nó xếp được vào một danh sách $x_1, x_2, x_3, \ldots$ Danh sách có thể hữu hạn, cũng có thể kéo dài mãi. **Hàm khối xác suất** của nó cho mỗi số một trọng lượng:
+## Ghi chú lịch sử
 
-$$p(x) = P(X = x).$$
+**Những chiếc cột cho một tai nạn hiếm.** Năm 1898, Ladislaus von Bortkiewicz cho in một cuốn sách về những sự kiện hiếm. Một bảng trong sách đếm số lính Phổ chết vì bị ngựa đá, ở mười bốn quân đoàn trong hai mươi năm, tức là 280 kết quả. Có 144 lần không ai chết, 91 lần có một người, 32 lần có hai người, 11 lần có ba người và hai lần có bốn người. Tổng cộng là 196 người, tức 0,7 cho mỗi kết quả. Các cột Poisson với $\lambda=0{,}7$, nhân với 280, là 139, 97, 34, 8 và 1. Mấy số này do chúng tôi tự tính. Tác giả thì cho mỗi quân đoàn một con số riêng, và dãy của ông là 143,1; 92,1; 33,8; 8,9 và 2,0.
 
-Đó là số vỏ sò trong các bát. Với $N$ là số người đi vào Chủ nhật:
-
-| $k$ | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| $256 \cdot p(k)$ | 1 | 8 | 28 | 56 | 70 | 56 | 28 | 8 | 1 |
-| $256 \cdot F(k)$ | 1 | 9 | 37 | 93 | 163 | 219 | 247 | 255 | 256 |
-
-**Cái vỏ dưới con mèo.** Không trọng lượng nào âm, và tất cả cộng lại được một:
-
-$$p(x_1) + p(x_2) + p(x_3) + \cdots = 1.$$
-
-Đó không chỉ là một cách hay để tìm cái vỏ bị mất. Người ta cũng chỉ đòi hỏi có thế. Ai viết ra một danh sách số, rồi cho chúng những trọng lượng không âm có tổng bằng một, thì đã có một phân phối rời rạc. Chẳng ai hỏi đằng sau nó là câu chuyện gì.
-
-**Từ bát lên cầu thang.** Mọi xác suất khác đều là tổng của các trọng lượng. Với một đám số $B$ bất kỳ, ta cộng những trọng lượng nằm trong $B$. Với câu "nhiều nhất $x$", ta được hàm phân phối:
-
-$$F(x) = \sum_{x_k \le x} p(x_k).$$
-
-Đó là một cái cầu thang. Giữa hai giá trị nó nằm ngang, và tại $x_k$ nó nhảy lên đúng $p(x_k)$. Vậy cũng có thể đi ngược lại, từ cầu thang về bát. Với các số nguyên:
-
-$$p(k) = F(k) - F(k-1).$$
-
-**Nhầm lẫn với mấy cái ghế.** $F(3)$ và $p(3)$ là hai câu trả lời khác nhau cho hai câu hỏi khác nhau. $p(3) = \frac{56}{256}$ nói "đúng ba", còn $F(3) = \frac{93}{256}$ nói "nhiều nhất ba". Các số $p(k)$ cộng lại bằng một. Các số $F(k)$ thì không cần cộng nữa. Chúng đã được cộng sẵn rồi.
-
-**Trút vỏ.** Gọi $h$ là các trọng lượng trước khi có thêm một người, người này hai lần thì đến một lần và không để ý đến những người khác. Khi đó trọng lượng mới tại $k$ là
-
-$$\tfrac12\, h(k) + \tfrac12\, h(k-1).$$
-
-Một nửa ở lại, một nửa từ bên trái sang. Vế phải chỉ toàn những trọng lượng *cũ*, vì thế mà Oliver phải bắt đầu từ bên phải.
-
-![Hình 3. Ở trên là các trọng lượng, ở dưới là cầu thang. Bậc ở số ba cao đúng bằng cái cột phía trên nó.](figs/4-stairs.svg)
-
-## Thử tại nhà: năm người bạn và một nắm đậu
-
-Lấy 32 hạt đậu và sáu cái cốc ghi số từ 0 đến 5. Cho hết đậu vào cốc 0. Với mỗi người trong năm người bạn, hãy trút một nửa mỗi cốc sang cốc tiếp theo, bắt đầu từ bên phải. Cuối cùng bạn được 1, 5, 10, 10, 5, 1.
-
-Rồi lấy năm đồng xu, tung cả năm một lúc, 32 lần, và mỗi lần bỏ một hạt đậu loại khác vào cái cốc ứng với số mặt ngửa. Hai dãy số sẽ không trùng nhau. Nhưng trông chúng giống nhau như anh em. Bạn được năm mặt ngửa mấy lần? Ở dãy đầu chỉ có một hạt, và rất có thể hạt của bạn đang nằm dưới một con mèo.
-
-::: {.play #half-heaps}
-![](figs/play-still.svg)
-
-**Vỏ sò từ bát này sang bát khác.** Bốn người lần lượt được hỏi. Mỗi lần hãy trút đúng phần của mỗi bát sang bát bên phải, theo đúng thứ tự. Người thứ ba bốn lần mới đến một lần. Còn người thứ tư thì chắc chắn đến. Trước khi trút, hãy nghĩ xem dãy số sẽ ra sao. *Trên giấy: vẽ năm cái ô rồi dùng 64 hạt gạo, hoặc cứ viết số.*
-:::
-
-## Câu đố
-
-1. Chỉ có bốn người giữ vé, mỗi người hai lần thì đến một lần. Xác suất để đúng hai người đi là bao nhiêu? Còn nhiều nhất hai người?
-2. Một cái cầu thang nằm dưới đất cho đến 1. Ở đó nó lên 0,2, ở 4 nó lên 0,7, và ở 6 nó lên 1. Biến ngẫu nhiên có những giá trị nào, với trọng lượng bao nhiêu? Xác suất để nó nhiều nhất bằng 5 là bao nhiêu? Còn đúng bằng 5?
-3. Người lái đò tung một đồng xu cho đến lần đầu tiên ra mặt ngửa. $W$ là số lần tung. $W$ có những giá trị nào, và trọng lượng của chúng là gì? Xác suất để $W \le 4$ là bao nhiêu? Bậc ở số 5 cao bao nhiêu?
-
-::: answers
-**1.** Với 16 vỏ sò thì dãy số là 1, 4, 6, 4, 1. Đúng hai: 6/16. Nhiều nhất hai: 11/16. **2.** Các giá trị là 1, 4 và 6, với trọng lượng 0,2; 0,5 và 0,3. Nhiều nhất bằng 5 có xác suất 0,7, còn đúng bằng 5 có xác suất không, vì ở 5 sợi dây nằm ngang. **3.** Các giá trị là 1, 2, 3 và cứ thế mãi, với trọng lượng 1/2, 1/4, 1/8 và cứ thế mãi. Cộng lại được một. Nhiều nhất bốn: 15/16. Bậc ở số 5 cao 1/32. Một cầu thang có vô tận bậc mà vẫn lọt dưới trần nhà.
-:::
-
-## Chỗ câu chuyện nói chưa thật
-
-"Hai lần đến một lần" là điều người lái đò rút ra sau ba mươi năm. Chưa ai đếm xem cô thợ giặt thế nào khi trời mưa. Nếu cô bốn lần mới đến một lần, thì vẫn trút được, nhưng không phải trút một nửa.
-
-Và những cái bát tin rằng chẳng ai để ý đến ai. Ở một thành phố nhỏ thì nghĩ thế là liều. Nếu bà Corlod chạy xe, thì có lẽ ba người nữa cũng đi theo. Khi đó các cột ở giữa thấp xuống, còn các cột ở hai đầu cao lên. Khi người này có dính dáng đến người kia thì sao, đó là chuyện của một chương khác.
-
-## Trên bến tàu
-
-Người lái đò ngồi trước bức vách, nhìn từ sợi dây sang cầu thang rồi lại nhìn về. "Đây là muộn bao nhiêu," ông nói, "còn đây là bao nhiêu người. Thế nếu cả hai cùng xấu?"
-
-"Thì là cả hai ạ," Alice nói. "Bọn cháu chưa có sợi dây nào cho cả hai."
-
-Có người đi dọc cầu gỗ, bước ngắn và đều. Bà gầy, mặc áo khoác xanh thẫm, tay kẹp một cây thước đồng. Đó là bà cảng trưởng. Bà không chào. Bà đặt thước vào cầu thang và đo cái bậc ở số ba.
-
-"Sạch sẽ," bà nói. "Ai làm đây?"
-
-Người lái đò chỉ Oliver, Oliver chỉ Alice, còn Alice chỉ mấy cái bát.
-
-"Ngày mai thuyền thư đến," bà cảng trưởng nói. "Bốn giờ mười, theo bảng giờ. Ban quản lý cảng muốn biết xác suất để nó đến lúc bốn giờ mười. Một con số, viết lên bảng, treo ở cổng. Tám giờ sáng." Bà lại kẹp cây thước vào nách. "Và xin nhớ là đúng bốn giờ mười. *Khoảng chừng* không phải là giờ."
-
-Rồi bà đi, vẫn bước đều như thế. Giáo sư Abel nhích cái xô của mình ra khỏi lối đi. Trong xô có sò, và nãy giờ ông vẫn đếm vỏ, theo thói quen.
-
-"Việc ấy thì bọn mình làm được," Oliver nói. "Chỉ cần một cái bát cho bốn giờ mười."
-
-"Một buổi chiều thì cần bao nhiêu cái bát?" giáo sư hỏi. Và vì chẳng ai trả lời, ông ăn một con sò.
-
-## Một tấm thẻ trong ngăn kéo của giáo sư
-
-*Điều gì viết trên thẻ đều có thật. Còn lại là truyện.*
-
-::: card
-**Có thật đấy · Cú đá của con ngựa**
-
-Năm 1898 Ladislaus von Bortkiewicz xuất bản một cuốn sách mỏng về những việc hiếm khi xảy ra. Một bảng trong sách đếm số lính của quân đội Phổ bị ngựa đá chết, ở mười bốn quân đoàn trong hai mươi năm. Tất cả có 280 dòng, mỗi quân đoàn mỗi năm một dòng. Có 144 dòng ghi số không, 91 dòng ghi một, 32 dòng ghi hai, 11 dòng ghi ba và 2 dòng ghi bốn. Tức là 196 người lính chết, trung bình mỗi dòng 0,7. Một công thức của Poisson từ năm 1837 chỉ cần đúng số trung bình ấy, và nó đặt năm con số gần như vào đúng chỗ: 139,0; 97,3; 34,1; 7,9 và 1,4. Ông gọi đó là luật số nhỏ.
-
-*Nguồn: L. von Bortkiewicz, "Das Gesetz der kleinen Zahlen", Teubner, 1898, § 12, bản chụp ở archive.org.*
-:::
-
-::: links
-**Truyện sau:** 3.5, *Không phải xác suất mà là độ dày*, nơi con số đúng cho bốn giờ mười là không, mà ở cổng lại treo tấm bảng ghi một rưỡi.
-
-**Quay lại:** 3.1, *Người lái đò chỉ hỏi bao nhiêu*. Ở đó chỉ có tám câu chuyện, và ta còn viết ra hết được.
-
-**Bưu thiếp từ ga D12** (Thuật toán): *"Oliver thân mến, khi xếp ba lô, chúng tôi cũng đi dọc hàng từ phải sang trái. Bắt đầu từ bên trái thì cùng một cái xúc xích sẽ bị xếp vào hai lần. Chẳng ai phàn nàn, nhưng thế là sai."*
-
-**Trong Math3 Handbook:** P1, mục 3.4, định nghĩa `def:rv-discrete` và `def:pmf`, mệnh đề `prop:pmf-sums-to-one`, ví dụ `ex:rv-pmf-examples`, và cạm bẫy `pit:rv-pmf-cdf`.
-:::
+*Nguồn: L. von Bortkiewicz, "Das Gesetz der kleinen Zahlen", Leipzig 1898, § 12, bản quét tại archive.org, đọc ngày 31 tháng 12 năm 2026.*
