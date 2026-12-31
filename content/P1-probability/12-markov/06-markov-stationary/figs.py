@@ -83,7 +83,7 @@ def saucers(t, num):
     s.text(404, 354, f"{t['places'][3]}, 6", at='start', bold=True)
     s.text(590, 242, f"{t['places'][2]}, 6", at='start', bold=True)
     s.text(110, 242, f"{t['places'][4]}, 6", at='end', bold=True)
-    s.text(334, 136, f"{t['places'][0]}, 16", at='end', bold=True)
+    s.text(337, 139, f"{t['places'][0]}, 16", at='end', bold=True, size=14)
     return s
 
 
