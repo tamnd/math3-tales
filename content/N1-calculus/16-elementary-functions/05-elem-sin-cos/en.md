@@ -11,13 +11,13 @@ They stood side by side in the dark, tank 3 behind the third tap and tank 4 behi
 
 *Tank 4 rises by as many metres per minute as the level of tank 3 says. Tank 3 falls by as many metres per minute as the level of tank 4 says.* If a level is negative, everything turns round: when tank 3 is below its mark, tank 4 sinks, and when tank 4 is below its mark, tank 3 rises.
 
-One feeds the other, and is robbed for it. At the start tank 3 stands one metre above the mark, and tank 4 exactly at the mark. What will the levels be after $x$ minutes?
+So tank 3 feeds tank 4, and tank 4 robs tank 3. At the start tank 3 stands one metre above the mark, and tank 4 exactly at the mark. What will the levels be after $x$ minutes?
 
 ![Figure 1. Both tanks at the start and one minute later. The arrows say how each level changes.](figs/01-en.svg)
 
 ## Who pays whom
 
-With the first tap we counted what each pipe brings and what it asks for. The same way works here. Only the bills go back and forth.
+With the first tap we counted what each pipe brings and what it asks for. The same way works here, only the two tanks take turns.
 
 At the start tank 3 has 1. So tank 4 rises by 1 metre per minute, and after $x$ minutes it has $x$. Now tank 3 has to pay for these $x$: it falls with the speed $x$, and that makes $\frac{x^2}2$ less. But if tank 3 has less, tank 4 rises more slowly, and it lacks $\frac{x^3}{6}$. As tank 4 lacks something, tank 3 falls more slowly, and gets $\frac{x^4}{24}$ back. And so on.
 
@@ -38,13 +38,13 @@ $$
 \sin' x=\cos x,\qquad \cos' x=-\sin x .
 $$
 
-Alice knew the two names from school. There they belong to a triangle with an angle. Here there is no triangle and no angle, only a clock, and $x$ is a number of minutes. Whether they are the same sine and cosine must stay open for now. We use nothing about them except the two sums.
+Alice knew the two names from school. There they belong to a triangle with an angle. Here there is no triangle and no angle, only a clock, and $x$ is a number of minutes. Whether they are the same sine and cosine must stay open for now. We use nothing about them except the two sums. But one can see already what they are good for: they describe whatever goes to and fro by such rules, a weight on a spring, a violin string, or the current from a wall socket.
 
 After one minute three pipes are enough to see the tanks nearly at their places: $1-0.5+0.0417$ is 0.5417, and tank 3 stands at 0.5403.
 
 ## A cake of soap
 
-Nobody can look at two tanks at once. So the plumber led two rods from the tanks to the round pool in the middle of the room, under its floor. Tank 3 pushes a magnet to the right or to the left, tank 4 pushes it up or down on her plan, always by the level of the tank in metres. On top, in the shallow water, a cake of soap with a nail in it follows the magnet. The drain is in the middle, and there both levels are 0.
+Nobody can look at two tanks at once. So the plumber led two rods from the tanks to a magnet under the floor of the round pool in the middle of the room. Tank 3 moves the magnet to the right and to the left: at the level 0.5 the magnet is half a metre to the right of the drain, at −0.5 half a metre to the left. Tank 4 moves it in the same way up and down, as one sees it on her plan of the pool. In the shallow water above, a cake of soap with a nail in it follows the magnet. The drain is in the middle, and there both levels are 0.
 
 They opened the taps. The soap set off, one metre to the right of the drain, and swam upwards on the plan. Oliver wanted to wash his hands. He sat down on the cover of the drain, from which his arm reached 80 centimetres in each direction, and waited until the soap would come nearer.
 
@@ -58,11 +58,11 @@ They opened the taps. The soap set off, one metre to the right of the drain, and
 | 5 | 0.2837 | −0.9589 | 0.0805 | 0.9195 |
 | 6 | 0.9602 | −0.2794 | 0.9219 | 0.0781 |
 
-After six minutes he had turned round once and had no soap. Alice added the last two columns, line by line. She got 1 each time.
+After six minutes he had turned round nearly once and had no soap. Alice added the last two columns, line by line. She got 1 each time.
 
 ![Figure 3. The soap at the minutes 0 to 6, seen from above. In the middle sits Oliver, and the grey ring is as far as he can reach.](figs/03-en.svg)
 
-By Pythagoras, $\cos^2x+\sin^2x$ is the square of the distance from the drain. So the soap kept its distance of one metre at each of these seven moments. But between them? A table cannot say. The rules can. By the product rule, the slope of $\cos^2x$ is $2\cos x\cdot(-\sin x)$, and the slope of $\sin^2x$ is $2\sin x\cdot\cos x$. What one square gains, the other one loses:
+By Pythagoras, $\cos^2x+\sin^2x$ is the square of the distance from the drain. So the soap kept its distance of one metre at each of these seven moments. For the time between them the table says nothing, but the rules do. By the product rule, the slope of $\cos^2x$ is $2\cos x\cdot(-\sin x)$, and the slope of $\sin^2x$ is $2\sin x\cdot\cos x$. What one square gains, the other one loses:
 
 $$
 (\cos^2x+\sin^2x)'=-2\cos x\sin x+2\sin x\cos x=0 .
@@ -84,15 +84,15 @@ Oliver could have stayed on the drain for a year. (The plumber threw him a secon
 | It passed him on the right at six,
 |     And at the top at eight.
 |
-| It never hurried, never stopped,
-|     It never came in reach.
-| So wait, if you have time to wait.
-|     A soap is hard to teach.
+| It never hurried, never stopped.
+|     His hands stayed as before.
+| His arm reached eighty centimetres.
+|     It needed twenty more.
 :::
 
 ## Minute ten
 
-Neither level can ever be more than 1 or less than −1, for a square cannot be larger than 1 if the other one is not negative. That sounds harmless. Now look at what the pipes bring to tank 4 at minute 10:
+The two squares add up to 1, and neither of them is negative. So neither square is more than 1, and each level always stays between −1 and 1. Now look at what the pipes bring to tank 4 at minute 10:
 
 | Pipe | It brings, in metres | Sum so far |
 |---:|---:|---:|
@@ -103,12 +103,14 @@ Neither level can ever be more than 1 or less than −1, for a square cannot be 
 | 9 | 2755.73 | 1448.27 |
 | 11 | −2505.21 | −1056.94 |
 | 13 | 1605.90 | 548.97 |
+| ... | ... | ... |
 | 19 | −82.21 | −16.81 |
+| ... | ... | ... |
 | 29 | 0.01 | −0.54 |
 
-Two and a half kilometres up, two and a half kilometres down. Whoever sees this list for the first time expects a flood. But after pipe 9 the terms get smaller, the jumps die away, and with pipe 29 the level is −0.54. In the end it is −0.544.
+(The dots stand for pipes that are left out here, but they are counted in the sums.) Pipe 9 brings more than two and a half kilometres, and pipe 11 takes two and a half kilometres away. Whoever sees this list for the first time expects a flood. But after pipe 9 the terms get smaller, the jumps die away, and with pipe 29 the level is −0.54. In the end it is −0.544.
 
-Nothing in the list itself tells you that the monsters will cancel so well. The soap tells you, because it has to be somewhere on its ring at minute 10 too. *Large terms say nothing about a large sum when the signs change.*
+From the list alone one would not guess that these large numbers cancel so well. We know it from the soap, because at minute 10 too it has to be somewhere on its ring. *Large terms say nothing about a large sum when the signs change.*
 
 ![Figure 4. Tank 4 at minute 10, pipe by pipe: the sum after each pipe. All the leaps end at −0.544.](figs/04-en.svg)
 
@@ -120,7 +122,13 @@ Alice knew the levels at minute 1. Can one get those at minute 2 from them, with
 
 Now think of two starts. If the soap starts at the right, at $(1,0)$, it is at $(\cos x,\sin x)$ after $x$ minutes. If it starts at the top, at $(0,1)$, it is at $(-\sin x,\cos x)$. Check it with the rules: the slope of $-\sin x$ is $-\cos x$, minus the second level, and the slope of $\cos x$ is $-\sin x$, the first level. And at $x=0$ it is $(0,1)$.
 
-At minute $y$ the soap is at $(\cos y,\sin y)$. That is $\cos y$ times the first start plus $\sin y$ times the second. Let it swim for $x$ more minutes. The rules let us multiply levels by a fixed number and add them up. So the soap is now at $\cos y$ times the first run plus $\sin y$ times the second run:
+At minute $y$ the soap is at $(\cos y,\sin y)$. That is $\cos y$ times the first start plus $\sin y$ times the second. Let it swim for $x$ more minutes. Here the rules help. If both levels are doubled, both speeds are doubled, and the rules still hold. If two runs are added, their speeds are added too: 0.3 and 0.2 metres in tank 3 make tank 4 rise by 0.3 and 0.2, together 0.5. So we may take $\cos y$ times the first run plus $\sin y$ times the second run, and the soap is now at
+
+$$
+\cos y\cdot(\cos x,\ \sin x)+\sin y\cdot(-\sin x,\ \cos x).
+$$
+
+The first numbers of the two brackets give the way to the right, the second numbers the way up:
 
 $$
 \begin{aligned}
@@ -131,15 +139,15 @@ $$
 
 ![Figure 6. The place at minute y is a mixture of two starts. After x more minutes it is the same mixture of the two runs.](figs/06-en.svg)
 
-There is one gap in this. Two pairs of levels obey the same rules and start at the same place. Must they stay together? Yes, and the soap has shown us why. The differences of the levels obey the rules as well, so the sum of their squares never changes, and at the start it is 0. Then it is always 0, and there is no difference. *One law and one start allow one motion.*
+There is one gap in this. Two pairs of levels obey the same rules and start at the same place. Must they stay together? Yes, and the soap has shown us why. The differences of the levels obey the rules as well, so the sum of their squares never changes, and at the start it is 0. Then it is always 0. *Two runs that obey the same rules and start at the same place are the same run.*
 
-For minute 2 this gives $2\cdot0.8415\cdot0.5403=0.9093$ for tank 4, and $0.2919-0.7081=-0.4162$ for tank 3. The table has −0.4161, for we calculated with rounded numbers. From minute 2 one gets minute 4 in the same way, then minute 8. Astronomers have made long tables with rules of this kind since ancient times: a few values with much work, and then all the others by adding.
+For minute 2 we put $x=1$ and $y=1$. This gives $2\cdot0.8415\cdot0.5403=0.9093$ for tank 4, and $0.2919-0.7081=-0.4162$ for tank 3. The table has −0.4161, for we calculated with rounded numbers. From minute 2 one gets minute 4 in the same way, with $x=y=2$, then minute 8. Astronomers have made long tables with rules of this kind since ancient times: a few values with much work, and then all the others by adding.
 
 ## The road so far
 
 ![Figure 7. From the rules of the quarrel three roads go out.](figs/07-en.svg)
 
-At minute 6 the soap was almost where it had started, but not exactly. Will it ever pass there again? Alice looked at the level of tank 3. It had been 0.54 at minute 1 and −0.42 at minute 2. So somewhere in between, tank 3 was exactly at its mark, and the soap stood exactly up from the drain on the plan. She asked the plumber for the time of this moment. The plumber said that it was a number with a famous relative, and that nobody would get it from her without work. Which number is it?
+At minute 6 the soap was almost where it had started, but not exactly. Will it ever pass there again? Alice looked at the level of tank 3. It had been 0.54 at minute 1 and −0.42 at minute 2. So somewhere in between, tank 3 was exactly at its mark, and the soap stood exactly up from the drain on the plan. She asked the plumber for the time of this moment. The plumber said only that it was a number with a famous relative. Which number is it?
 
 ## The mathematical secret
 
@@ -174,7 +182,7 @@ The cosine has only even powers, so $\cos(-x)=\cos x$. The sine has only odd one
 
 | Idea | Picture to remember | What it is for |
 |---|---|---|
-| $\sin'=\cos$, $\cos'=-\sin$ | Two tanks quarrel by rules | Everything else follows from it |
+| $\sin'=\cos$, $\cos'=-\sin$ | Two tanks quarrel by rules | All the other rules follow from it |
 | The two sums | The pipes of tap 1, dealt out in turn | Calculating values |
 | $\cos^2x+\sin^2x=1$ | Oliver sits on the drain | Both stay between −1 and 1 |
 | Slope 0 everywhere | What one gains, the other loses | To show that something never changes |

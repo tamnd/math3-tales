@@ -7,8 +7,8 @@ from sums import PLACES, TEN
 TEXT = {
     'en': dict(
         tank='tank {}', minute='minute {}', mark='mark', stands='stands still', falls='falls', rises='rises', first='tap 1', x='minutes', y='metres', pipe='number of the pipe', c='tank 3: cos x', s='tank 4: sin x',
-        reach='reach', at_y='minute y', later='x minutes later', one='1: start (1, 0)', two='2: start (0, 1)',
-        boxes=dict(law=('The rules', 'sin′ = cos, cos′ = −sin'), sums=('Two sums', 'the pipes, dealt out'), ring=('One distance', 'cos² + sin² = 1'), add=('Two runs', 'values at x + y')),
+        reach='reach', at_y='minute y', later='x minutes later', one='start 1: (1, 0)', two='start 2: (0, 1)', start='start {}',
+        boxes=dict(law=('The rules', 'sin′ = cos, cos′ = −sin'), sums=('Two sums', 'the pipes, dealt out'), ring=('One distance', 'cos² + sin² = 1'), add=('Rule for adding', 'values at x + y')),
         titles=['Two tanks with a red mark. At the start tank 3 stands one metre above the mark and tank 4 at the mark. After one minute they stand at 0.54 and 0.84. Tank 3 falls, tank 4 rises',
                 'A row of the pipes 0 to 7. The even ones go to tank 3 with the signs plus, minus, plus, minus, the odd ones to tank 4 with plus, minus, plus, minus',
                 'Seven places on a circle with radius 1 around Oliver, numbered 0 to 6. A smaller grey ring shows the reach of 0.8',
@@ -18,8 +18,8 @@ TEXT = {
                 'A map: the rules lead to the two sums, to the constant distance and to the values at x plus y. The constant distance also leads to the values at x plus y']),
     'vi': dict(
         tank='bể {}', minute='phút {}', mark='vạch', stands='đứng yên', falls='tụt', rises='dâng', first='vòi 1', x='phút', y='mét', pipe='số thứ tự của ống', c='bể 3: cos x', s='bể 4: sin x',
-        reach='tầm tay', at_y='phút y', later='x phút sau', one='1: xuất phát (1; 0)', two='2: xuất phát (0; 1)',
-        boxes=dict(law=('Luật cãi nhau', 'sin′ = cos, cos′ = −sin'), sums=('Hai chuỗi', 'các ống, chia lần lượt'), ring=('Một khoảng cách', 'cos² + sin² = 1'), add=('Hai chặng nối nhau', 'giá trị tại x + y')),
+        reach='tầm tay', at_y='phút y', later='x phút sau', one='chỗ 1: (1; 0)', two='chỗ 2: (0; 1)', start='chỗ {}',
+        boxes=dict(law=('Luật cãi nhau', 'sin′ = cos, cos′ = −sin'), sums=('Hai chuỗi', 'các ống, chia lần lượt'), ring=('Một khoảng cách', 'cos² + sin² = 1'), add=('Công thức cộng', 'giá trị tại x + y')),
         titles=['Hai bể có vạch đỏ. Lúc đầu bể 3 cao hơn vạch một mét, bể 4 ngang vạch. Sau một phút hai mức là 0,54 và 0,84. Bể 3 tụt, bể 4 dâng',
                 'Hàng ống từ 0 đến 7. Ống chẵn về bể 3 với dấu cộng, trừ, cộng, trừ, ống lẻ về bể 4 cũng với dấu cộng, trừ, cộng, trừ',
                 'Bảy vị trí đánh số từ 0 đến 6 trên đường tròn bán kính 1 quanh Oliver. Vòng xám nhỏ hơn là tầm tay 0,8',
@@ -93,9 +93,9 @@ def dealt(t, num):
         s.text(20, 52 + 98 * k, name, at='start', bold=True)
     for n, term in enumerate(terms):
         x, row = 94 + 75 * n, 1 + n % 2
-        s.cell(x, 26, 67, 42, term, GREY, .15)
+        s.cell(x, 26, 71, 42, term, GREY, .15)
         colour = ORANGE if n % 4 > 1 else BLUE
-        s.cell(x, 26 + 98 * row, 67, 42, ('−' if n % 4 > 1 else '+') + term, colour, .22, bold=True)
+        s.cell(x, 26 + 98 * row, 71, 42, ('−' if n % 4 > 1 else '+') + term, colour, .22)
         if n < 7:
             y1, y2 = 26 + 98 * row, 26 + 98 * (3 - row)
             s.arrow(x + 46, y1 + (46 if row == 1 else -4), x + 75 + 20, y2 + (-5 if row == 1 else 47), INK, 1.8, head=9)
@@ -126,7 +126,7 @@ def soap(t, num):
 
 def ten(t, num):
     s = Sheet(700, 380)
-    numbers = tuple(range(1, 28, 2))
+    numbers = tuple(range(1, 30, 2))
     at = frame(s, (80, 40, 570, 280), numbers, (-1500, -1000, -500, 0, 500, 1000, 1500), t['pipe'], t['y'], num)
     places, total = [], 0
     for n, v in zip(numbers, TEN, strict=False):
@@ -169,8 +169,8 @@ def mixture(t, num):
         s.arrow(x0, y0, *spot(a, b), INK, 2.5)
         s.dot(*spot(a, b), INK, 7)
         p, q = spot(1, 0), spot(0, 1)
-        s.text(p[0] + 8 if turn else p[0] - 6, p[1] + (4 if turn else 22), '1', bold=True, at='start')
-        s.text(q[0] - 14, q[1] + 2, '2', bold=True)
+        s.text(p[0] + 8, p[1] + 5, t['start'].format(1), at='start', size=15)
+        s.text(q[0] - 10, q[1] + 2, t['start'].format(2), at='end', size=15)
         u, v = spot(a / 2, 0), spot(a, b / 2)
         s.text(u[0] + (16 if turn else 0), u[1] + 22, 'cos y', BLUE, at='start' if turn else 'middle', bold=True)
         s.text(v[0] + (10 if not turn else 6), v[1] + (6 if not turn else -6), 'sin y', ORANGE, at='start', bold=True)
