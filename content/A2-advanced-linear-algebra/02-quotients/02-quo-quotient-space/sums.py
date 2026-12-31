@@ -1,48 +1,83 @@
-"""Check the numbers of tale 2.2: two orders with one pin, the rule of Gilmirk, and thirty turns that nobody sent."""
-from fractions import Fraction
+"""The numbers of A2 2.2: two walks each, sums of cosets, a rule that fails, a tune, and the clock with five hours."""
 from itertools import product
 
-HOLES = [(x, y) for x in range(10) for y in range(6)]
+W = (2, 1)
+OLIVER, ALICE = ((1, 1), (0, 2)), ((3, 2), (4, 4))
+TUNES, NAME = [(2, 3, 5), (4, 5, 7)], (0, 1, 3)
+HOURS, LINE = 5, (1, 2)
 
 
-def mark(p):
-    return p[0]-2*p[1]
+def slat(p):
+    return 2 * p[1] - p[0]
 
 
-def add(p, q):
-    return p[0]+q[0], p[1]+q[1]
+def plus(p, q):
+    return tuple(a + b for a, b in zip(p, q, strict=True))
 
 
-slat = {s: [p for p in HOLES if mark(p) == s] for s in range(-10, 10)}
+def minus(p, q):
+    return tuple(a - b for a, b in zip(p, q, strict=True))
 
-# the two orders are three and two. Oliver, Alice, and the pair of Dunmirra with the chalk on the floor
-assert add((5, 1), (2, 0)) == (7, 1) and mark((7, 1)) == 5
-assert add((3, 0), (6, 2)) == (9, 2) and mark((9, 2)) == 5
-assert add((9, 3), (8, 3)) == (17, 6) and mark((17, 6)) == 5 and (17, 6) not in HOLES
-assert slat[5] == [(5, 0), (7, 1), (9, 2)]
-# whoever is taken from the slats, the sum is on the slat five
-assert all(mark(add(p, q)) == 5 for p in slat[3] for q in slat[2]) and len(slat[3])*len(slat[2]) == 16
-# Oliver takes (5, 1) and Alice (3, 0): the difference is one step along the light. The other one is two steps back
-assert (5-3, 1-0) == (2, 1) and (2-6, 0-2) == (-4, -2) and (7-9, 1-2) == (-2, -1)
 
-# the question to the reader: four and minus one
-assert all(mark(add(p, q)) == 3 for p in slat[4] for q in slat[-1])
-assert add((6, 1), (1, 1)) == (7, 2)
+def times(c, p):
+    return tuple(c * a for a in p)
 
-# the rule of Gilmirk: 0 and 1 are the same, 2 and 3 are the same, and so on
-tin = lambda n: n//2
-assert tin(0) == tin(1) and tin(2) == tin(3) and tin(1) != tin(2)
-assert {tin(a+b) for a in (0, 1) for b in (2, 3)} == {1, 2}
-assert 0+2 == 2 and 1+3 == 4
 
-# a quarter turn in each hour for five days
-quarter = Fraction(1, 4)
-assert 5*24 == 120 and 120*quarter == 30 and 24*quarter == 6 and 4*quarter == 1
+def in_w(d):
+    return d == times(d[1], W)
 
-# one hole in the front row for each mark from 0 to 9, and none for the marks below nought
-assert all((s, 0) in slat[s] for s in range(10)) and all(p[1] > 0 for s in range(-10, 0) for p in slat[s])
-# puzzle 1: 4 and 3 are 7. Puzzle 2: the slat of nought changes nothing. Puzzle 3: last digits may be added
-assert mark(add((4, 0), (5, 1))) == 7 and mark(add((6, 3), (4, 0))) == 4
-assert all((a+b) % 10 == (a % 10+b % 10) % 10 for a, b in product(range(60), repeat=2))
-assert (34+58) % 10 == 2 and (4+8) % 10 == 2
-print('sums of 2.2: ok')
+
+def swap(p):
+    return (p[1], p[0])
+
+
+def normal(tune):
+    return tuple(a - tune[0] for a in tune)
+
+
+def name(p):
+    """The normal form on the clock with five hours: the member of the coset of p whose first number is 0."""
+    return (0, (p[1] - 2 * p[0]) % HOURS)
+
+
+ENDS = [plus(*OLIVER), plus(*ALICE)]
+SPAN = [tuple(t * a % HOURS for a in LINE) for t in range(HOURS)]
+
+if __name__ == '__main__':
+    assert ENDS == [(1, 3), (7, 6)] and [slat(p) for p in ENDS] == [5, 5]
+    assert [slat(p) for p in OLIVER] == [slat(p) for p in ALICE] == [1, 4]
+    d1, d2 = minus(ALICE[0], OLIVER[0]), minus(ALICE[1], OLIVER[1])
+    assert (d1, d2) == ((2, 1), (4, 2)) and minus(ENDS[1], ENDS[0]) == (6, 3) == plus(d1, d2) == times(3, W)
+    assert times(3, (1, 1)) == (3, 3) and times(3, (3, 2)) == (9, 6) and slat((3, 3)) == slat((9, 6)) == 3
+    # adding and stretching never leave the line, whoever chooses: all representatives in a window
+    window = list(product(range(-3, 4), repeat=2))
+    for p, q in product(window, repeat=2):
+        assert slat(plus(p, q)) == slat(p) + slat(q) and slat(times(3, p)) == 3 * slat(p)
+    # the rule that exchanges the two numbers fails, because it takes (2, 1) out of W
+    assert swap((1, 1)) == (1, 1) and swap((3, 2)) == (2, 3) and (slat((1, 1)), slat((2, 3))) == (1, 4)
+    assert swap(W) == (1, 2) and not in_w((1, 2)) and slat((1, 2)) == 3
+    # each line meets the blind once, at n/2 times (0, 1): (2y - x)/2 = y - x/2
+    for x, y in window:
+        assert in_w(minus((2 * x, 2 * y), (0, slat((x, y)))))
+    # opposite of slat 1: (-1, -1) on slat -1
+    assert slat((-1, -1)) == -1
+    # tunes
+    assert [normal(t) for t in TUNES] == [NAME, NAME] and minus(TUNES[1], TUNES[0]) == (2, 2, 2)
+    for t in product(range(-2, 4), repeat=3):
+        for h in (-3, 1, 5):
+            assert normal(plus(t, (h, h, h))) == normal(t) == plus(times(normal(t)[1], (0, 1, 0)), times(normal(t)[2], (0, 0, 1)))
+    assert normal((1, 1, 3)) == (0, 0, 2) and plus(NAME, (0, 0, 2)) == (0, 1, 5)
+    assert plus((2, 3, 5), (1, 1, 3)) == (3, 4, 8) and normal((3, 4, 8)) == (0, 1, 5)
+    # the clock with five hours
+    points = list(product(range(HOURS), repeat=2))
+    cosets = {}
+    for p in points:
+        cosets.setdefault(name(p), set()).add(p)
+        assert name(p) in {tuple((a + b) % HOURS for a, b in zip(p, w, strict=True)) for w in SPAN}
+    assert len(points) == 25 and len(cosets) == 5 and all(len(c) == 5 for c in cosets.values())
+    assert set(SPAN) == {(0, 0), (1, 2), (2, 4), (3, 1), (4, 3)} == cosets[(0, 0)]
+    assert name((1, 4)) == name((3, 3)) == (0, 2)
+    # questions
+    assert [slat(p) for p in ((1, 1), (3, 2))] == [1, 1] and [p[0] for p in ((1, 1), (3, 2))] == [1, 3]
+    assert normal((5, 4, 9)) == normal((1, 0, 5)) == (0, -1, 4) and normal((3, 2, 6)) == (0, -1, 3)
+    print('ok')
